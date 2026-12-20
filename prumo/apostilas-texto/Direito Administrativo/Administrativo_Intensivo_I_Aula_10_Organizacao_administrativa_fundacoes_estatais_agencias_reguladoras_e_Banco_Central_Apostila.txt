@@ -1,0 +1,791 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+BARNEY BICHARA 
+DIREITO ADMINISTRATIVO 
+AULA 10 
+________________________________________________________________________________________
+ROTEIRO DE AULA 
+ 
+ 
+ 
+Tema: Organização Administrativa (continuação) 
+ 
+ 
+Sumário 
+ORGANIZAÇÃO ADMINISTRATIVA 
+M. 
+Agências Reguladoras 
+N. 
+Banco Central 
+O. 
+Consórcios Públicos 
+ 
+8. 
+FUNDAÇÕES PÚBLICAS 
+A. 
+Conceito 
+B. 
+Criação e Extinção 
+C. 
+Natureza Jurídica 
+D. 
+Objeto 
+ 
+9. 
+EMPRESAS PÚBLICAS E SOCIEDADE DE ECONOMIA MISTA 
+A. 
+Conceito de Empresa Pública 
+B. 
+Conceito de Sociedade de Economia Mista  
+C. 
+Finalidade 
+D. 
+Função Social 
+E. 
+Criação e Extinção 
+F. 
+Regime Jurídico 
+G. 
+Patrimônio 
+H. 
+Falência  
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+I. 
+Pessoal 
+J. 
+Regime Tributário  
+K. 
+Atos e Contratos 
+L. 
+Responsabilidade Civil 
+M. 
+Diferenças 
+ 
+BLOCO 1 
+ 
+ORGANIZAÇÃO ADMINISTRATIVA 
+ 
+M. 
+Agências Reguladoras 
+ 
+A partir da década de 1990, inicia-se no Brasil a chamada “Reforma do Estado”, marcada por três direções 
+principais: (i) a quebra dos monopólios estatais, como nos setores de petróleo, telecomunicações e energia, 
+em grande parte viabilizada pelo Plano Nacional de Desestatização; (ii) a expansão das grandes concessões de 
+serviços públicos, contexto no qual surgem as agências reguladoras; (iii) a implementação do Plano Nacional 
+de Publicização, voltado à criação e fortalecimento das organizações sociais. 
+ 
+Conceito: as agências reguladoras têm origem nos Estados Unidos, com a criação da Interstate Commerce 
+Commission, experiência que influenciou o Direito brasileiro. O termo designa qualquer órgão da 
+administração direta ou entidade da administração indireta que receba da lei competência para regular 
+setores econômicos ou serviços públicos concedidos. 
+ 
+Em sentido amplo, agência reguladora é a denominação atribuída tanto a órgãos da administração direta 
+quanto a pessoas jurídicas da administração indireta, desde que investidos, por lei, de poderes regulatórios 
+sobre setores econômicos ou serviços públicos concedidos. 
+ 
+Portanto, qualquer órgão ou entidade que exerça atividade regulatória pode ser denominado agência 
+reguladora. 
+ 
+Obs.: quando a União instituiu suas agências reguladoras, conferiu-lhes a natureza jurídica de autarquias de 
+regime especial. 
+ 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+Os Estados e Municípios também podem criar suas próprias agências reguladoras, dentro de suas respectivas 
+competências constitucionais. Contudo, diferentemente daquelas instituídas pela União, a lei do ente poderá 
+atribuir natureza jurídica diversa, não sendo obrigatória a adoção do regime de autarquia de regime especial. 
+Assim, a natureza jurídica das agências reguladoras depende da lei que as institui em cada nível federativo. 
+ 
+Lei 9.986/2000 
+ 
+Dispõe sobre a gestão de recursos humanos das Agências Reguladoras e dá outras providências.  
+ 
+Lei 13.848/2019  
+ 
+Dispõe sobre a gestão, a organização, o processo decisório e o controle social das agências reguladoras 
+ 
+São leis que tratam das agências reguladoras da União. Os demais entes federativos (Estados e Municípios) 
+editam suas próprias leis para disciplinar a criação e o funcionamento de suas respectivas agências. 
+ 
+Atenção: embora as normas que regem as agências federais sejam de natureza federal, costumam ser 
+cobradas também em concursos estaduais, como os da Magistratura e do Ministério Público.  
+ 
+BLOCO 02 
+ 
+ Lei 13.848/2019 
+ 
+Art. 2º Consideram-se agências reguladoras, para os fins desta Lei e para os fins da Lei nº 9.986, de 18 de julho 
+de 2000: 
+ 
+I - a Agência Nacional de Energia Elétrica (Aneel); 
+ 
+II - a Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP); 
+ 
+III - a Agência Nacional de Telecomunicações (Anatel); 
+ 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+IV - a Agência Nacional de Vigilância Sanitária (Anvisa); 
+ 
+V - a Agência Nacional de Saúde Suplementar (ANS); 
+ 
+VI - a Agência Nacional de Águas (ANA); 
+ 
+VII - a Agência Nacional de Transportes Aquaviários (Antaq); 
+ 
+VIII - a Agência Nacional de Transportes Terrestres (ANTT); 
+ 
+IX - a Agência Nacional do Cinema (Ancine); 
+ 
+X - a Agência Nacional de Aviação Civil (Anac); 
+ 
+XI - a Agência Nacional de Mineração (ANM). 
+ 
+Art. 3º A natureza especial conferida à agência reguladora é caracterizada pela ausência de tutela ou de 
+subordinação hierárquica, pela autonomia funcional, decisória, administrativa e financeira e pela 
+investidura a termo de seus dirigentes e estabilidade durante os mandatos, bem como pelas demais 
+disposições constantes desta Lei ou de leis específicas voltadas à sua implementação. 
+ 
+Tais características são justamente o que diferenciam as agências reguladoras das autarquias comuns, sendo 
+essenciais para garantir que o exercício de suas competências regulatórias não fique sujeito a pressões ou 
+interferências políticas indevidas. 
+ 
+Obs.: qualquer autarquia que a lei reconheça mais autonomia administrativa é qualificada como autarquia de 
+regime especial, inclusive as agências reguladoras.  
+ 
+§ 2º A autonomia administrativa da agência reguladora é caracterizada pelas seguintes competências: 
+ 
+I - solicitar diretamente ao Ministério da Economia: 
+ 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+a) autorização para a realização de concursos públicos; 
+ 
+b) provimento dos cargos autorizados em lei para seu quadro de pessoal, observada a disponibilidade 
+orçamentária; 
+ 
+c) alterações no respectivo quadro de pessoal, fundamentadas em estudos de dimensionamento, bem como 
+alterações nos planos de carreira de seus servidores; 
+ 
+II - conceder diárias e passagens em deslocamentos nacionais e internacionais e autorizar afastamentos do 
+País a servidores da agência; 
+ 
+III - celebrar contratos administrativos e prorrogar contratos em vigor relativos a atividades de custeio, 
+independentemente do valor. 
+ 
+§ 3º As agências reguladoras devem adotar práticas de gestão de riscos e de controle interno e elaborar e 
+divulgar programa de integridade, com o objetivo de promover a adoção de medidas e ações institucionais 
+destinadas à prevenção, à detecção, à punição e à remediação de fraudes e atos de corrupção. 
+ 
+Lei 9.986/2000 
+ 
+Art. 4º  As agências terão como órgão máximo o Conselho Diretor ou a Diretoria Colegiada, que será composto 
+de até 4 (quatro) Conselheiros ou Diretores e 1 (um) Presidente, Diretor-Presidente ou Diretor-Geral.   
+ 
+§ 1º Os mandatos dos membros do Conselho Diretor ou da Diretoria Colegiada serão não coincidentes, de 
+modo que, sempre que possível, a cada ano, ocorra o término de um mandato e uma consequente nova 
+indicação.    
+ 
+§ 2º Os mandatos que não forem providos no mesmo ano em que ocorrer sua vacância terão a duração 
+reduzida, a fim de viabilizar a observância à regra de não coincidência de que trata o § 1º deste artigo.    
+ 
+Art. 5º  O Presidente, Diretor-Presidente ou Diretor-Geral (CD I) e os demais membros do Conselho Diretor ou 
+da Diretoria Colegiada (CD II) serão brasileiros, indicados pelo Presidente da República e por ele nomeados, 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+após aprovação pelo Senado Federal, nos termos da alínea “f” do inciso III do art. 52 da Constituição 
+Federal,  entre cidadãos de reputação ilibada e de notório conhecimento no campo de sua especialidade, 
+devendo ser atendidos 1 (um) dos requisitos das alíneas “a”, “b” e “c” do inciso I e, cumulativamente, o inciso 
+II:    
+ 
+ I - ter experiência profissional de, no mínimo:   
+ 
+a) 10 (dez) anos, no setor público ou privado, no campo de atividade da agência reguladora ou em área a ela 
+conexa, em função de direção superior; ou   
+ 
+b) 4 (quatro) anos ocupando pelo menos um dos seguintes cargos:    
+ 
+1. cargo de direção ou de chefia superior em empresa no campo de atividade da agência reguladora, 
+entendendo-se como cargo de chefia superior aquele situado nos 2 (dois) níveis hierárquicos não estatutários 
+mais altos da empresa;   
+ 
+2. cargo em comissão ou função de confiança equivalente a DAS-4 ou superior, no setor público;   
+ 
+3. cargo de docente ou de pesquisador no campo de atividade da agência reguladora ou em área conexa; ou    
+ 
+c) 10 (dez) anos de experiência como profissional liberal no campo de atividade da agência reguladora ou em 
+área conexa; e    
+ 
+II - ter formação acadêmica compatível com o cargo para o qual foi indicado.   
+ 
+§ 7º Ocorrendo vacância no cargo de Presidente, Diretor-Presidente, Diretor-Geral, Diretor ou Conselheiro no 
+curso do mandato, este será completado por sucessor investido na forma prevista no caput e exercido pelo 
+prazo remanescente, admitida a recondução se tal prazo for igual ou inferior a 2 (dois) anos 
+ 
+§ 8º O início da fluência do prazo do mandato dar-se-á imediatamente após o término do mandato anterior, 
+independentemente da data de indicação, aprovação ou posse do membro do colegiado.   
+ 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+Art. 6º O mandato dos membros do Conselho Diretor ou da Diretoria Colegiada das agências reguladoras será 
+de 5 (cinco) anos, vedada a recondução, ressalvada a hipótese do § 7º do art. 5º.  
+ 
+Parágrafo único. Em caso de vacância no curso do mandato, este será completado por sucessor investido na 
+forma prevista no art. 5o. 
+ 
+Art. 8º Os membros do Conselho Diretor ou da Diretoria Colegiada ficam impedidos de exercer atividade ou 
+de prestar qualquer serviço no setor regulado pela respectiva agência, por período de 6 (seis) meses, contados 
+da exoneração ou do término de seu mandato, assegurada a remuneração compensatória.    
+ 
+§ 1o Inclui-se no período a que se refere o caput eventuais períodos de férias não gozadas. 
+ 
+ 
+Art. 8º-A. É vedada a indicação para o Conselho Diretor ou a Diretoria Colegiada:   
+ 
+I - de Ministro de Estado, Secretário de Estado, Secretário Municipal, dirigente estatutário de partido político 
+e titular de mandato no Poder Legislativo de qualquer ente da federação, ainda que licenciados dos cargos;  
+ 
+II - de pessoa que tenha atuado, nos últimos 36 (trinta e seis) meses, como participante de estrutura decisória 
+de partido político ou em trabalho vinculado a organização, estruturação e realização de campanha eleitoral;   
+ 
+III - de pessoa que exerça cargo em organização sindical;    
+ 
+IV - de pessoa que tenha participação, direta ou indireta, em empresa ou entidade que atue no setor sujeito 
+à regulação exercida pela agência reguladora em que atuaria, ou que tenha matéria ou ato submetido à 
+apreciação dessa agência reguladora;    
+ 
+V - de pessoa que se enquadre nas hipóteses de inelegibilidade previstas no inciso I do caput do art. 1º da Lei 
+Complementar nº 64, de 18 de maio de 1990;    
+ 
+VII - de membro de conselho ou de diretoria de associação, regional ou nacional, representativa de interesses 
+patronais ou trabalhistas ligados às atividades reguladas pela respectiva agência.   
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+Parágrafo único. A vedação prevista no inciso I do caput estende-se também aos parentes consanguíneos ou 
+afins até o terceiro grau das pessoas nele mencionadas.  
+ 
+Art. 8º-B.  Ao membro do Conselho Diretor ou da Diretoria Colegiada é vedado:    
+ 
+I - receber, a qualquer título e sob qualquer pretexto, honorários, percentagens ou custas;    
+ 
+II - exercer qualquer outra atividade profissional, ressalvado o exercício do magistério, havendo 
+compatibilidade de horários;    
+ 
+III - participar de sociedade simples ou empresária ou de empresa de qualquer espécie, na forma de 
+controlador, diretor, administrador, gerente, membro de conselho de administração ou conselho fiscal, 
+preposto ou mandatário;    
+ 
+IV - emitir parecer sobre matéria de sua especialização, ainda que em tese, ou atuar como consultor de 
+qualquer tipo de empresa;   
+ 
+V - exercer atividade sindical;   
+ 
+VI - exercer atividade político-partidária;    
+ 
+VII - estar em situação de conflito de interesse, nos termos da  Lei nº 12.813, de 16 de maio de 2013.      
+ 
+Art. 9º  O membro do Conselho Diretor ou da Diretoria Colegiada somente perderá o mandato: 
+    
+I - em caso de renúncia;  
+  
+II - em caso de condenação judicial transitada em julgado ou de condenação em processo administrativo 
+disciplinar;    
+ 
+III - por infringência de quaisquer das vedações previstas no art. 8º-B desta Lei.    
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+STJ: As agências reguladoras podem editar normas e regulamentos no seu âmbito de atuação quando 
+autorizadas por lei. 
+ 
+N. 
+Banco Central 
+ 
+Lei Complementar nº 179/2021 
+ 
+Art. 6º O Banco Central do Brasil é autarquia de natureza especial caracterizada pela ausência de vinculação 
+a Ministério, de tutela ou de subordinação hierárquica, pela autonomia técnica, operacional, administrativa 
+e financeira, pela investidura a termo de seus dirigentes e pela estabilidade durante seus mandatos, bem 
+como pelas demais disposições constantes desta Lei Complementar ou de leis específicas destinadas à sua 
+implementação. 
+ 
+Assim, o Banco Central compartilha as características próprias das agências reguladoras, mas distingue-se 
+delas por um ponto adicional relevante: não está vinculado a qualquer Ministério. 
+ 
+BLOCO 03 
+ 
+O. 
+Consórcios Públicos 
+ 
+O art. 241 da Constituição Federal prevê a figura do federalismo cooperativo, permitindo que os entes 
+federativos, embora autônomos, atuem de forma articulada e cooperem entre si para a prestação de serviços 
+públicos de competência comum e de interesse geral. 
+ 
+Dessa forma, ainda que a autonomia federativa seja preservada, a Constituição instituiu instrumentos de 
+cooperação federativa, voltados a garantir maior eficiência na prestação dos serviços públicos compartilhados. 
+ 
+A figura dos consórcios públicos está prevista no art. 241 da Constituição Federal e trata-se de instrumento 
+jurídico para viabilizar a gestão associada de serviços públicos.  
+ 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+A Lei nº 11.107/2005 foi editada para regulamentar o art. 241 da Constituição Federal, que trata dos 
+consórcios públicos. Importante destacar que essa lei não cria consórcios públicos de forma automática, mas 
+sim estabelece normas gerais que disciplinam a sua constituição, organização e funcionamento. 
+ 
+Conceito: consórcio público é uma pessoa jurídica formada pela associação de entes federados para gestão 
+associada de serviços públicos comuns.  
+ 
+O consórcio é uma figura que sempre existiu, mas sem personalidade jurídica. Um exemplo clássico está na 
+legislação de licitações, que permite a participação conjunta de pessoas jurídicas em consórcio. Nesse caso, o 
+consórcio configura apenas um acordo de vontades. 
+ 
+Com a edição da Lei nº 11.107/2005, surge a figura do consórcio público dotado de personalidade jurídica. 
+Assim, o consórcio público possui direitos, obrigações, patrimônio e servidores próprios, sendo uma pessoa 
+jurídica formada por entes federados para a gestão associada de serviços públicos. 
+ 
+A Lei nº 11.107/2005 admite a formação de consórcios públicos em todas as formas de associação, desde que 
+participem pelo menos dois entes federativos. 
+ 
+Como toda pessoa jurídica, o consórcio público pode assumir apenas duas naturezas possíveis: de direito 
+público ou de direito privado. Assim, ao se associarem para constituir um consórcio, sua natureza jurídica será 
+definida pela lei dos entes que formarem o consórcio. 
+ 
+A União somente participará de consórcio público com Municípios quando o Estado ao qual esses Municípios 
+pertençam também integrar o consórcio. 
+ 
+Obs.: A Lei nº 11.107/2005 estabelece que, se o consórcio público tiver natureza jurídica de direito privado, 
+ele será considerado uma associação pública e integrará a administração indireta de todos os entes federados 
+que o compõem simultaneamente. 
+ 
+Lei 11.107/2005 
+ 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+Art. 1º Esta Lei dispõe sobre normas gerais para a União, os Estados, o Distrito Federal e os Municípios 
+contratarem consórcios públicos para a realização de objetivos de interesse comum e dá outras providências. 
+ 
+§ 1º O consórcio público constituirá associação pública ou pessoa jurídica de direito privado. 
+ 
+§ 2º A União somente participará de consórcios públicos em que também façam parte todos os Estados em 
+cujos territórios estejam situados os Municípios consorciados. 
+ 
+Lei nº 13.822, de 3 de maio de 2019 
+ 
+Altera o § 2º do art. 6º da Lei nº 11.107, de 6 de abril de 2005, para estabelecer que, no consórcio público com 
+personalidade jurídica de direito público, o pessoal será regido pela Consolidação das Leis do Trabalho (CLT). 
+ 
+BLOCO 04 
+ 
+8. 
+FUNDAÇÕES PÚBLICAS 
+ 
+A. Conceito 
+ 
+ 
+É uma função instituída pelo Poder Público.  
+ 
+O que torna uma fundação pública é o sujeito de direito que a institui (critério subjetivo).  
+ 
+Fundação é um patrimônio personalizado com uma destinação instituída.  
+ 
+DL 200/1967 
+ 
+Art. 5º Para os fins desta lei, considera-se: 
+ 
+IV - FUNDAÇÃO PÚBLICA - a entidade dotada de personalidade jurídica de direito privado, sem fins lucrativos, 
+criada em virtude de autorização legislativa, para o desenvolvimento de atividades que não exijam execução 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+por órgãos ou entidades de direito público, com autonomia administrativa, patrimônio próprio gerido pelos 
+respectivos órgãos de direção, e funcionamento custeado por recursos da União e de outras fontes. 
+ 
+O conceito do Decreto é o mesmo do professor Hely Lopes Meirelles. Assim, de acordo com o Decreto Lei, a 
+natureza jurídica das fundações públicas é de direito privado, pois, conforme o Código Civil, é este que define 
+a natureza jurídica das pessoas jurídicas. No Código Civil, a fundação é classificada como pessoa jurídica de 
+direito privado. 
+ 
+Segundo Celso Antônio Bandeira de Mello, após a Constituição de 1988, as fundações públicas passaram a ter 
+natureza jurídica de direito público, deixando de ser consideradas de direito privado. Isso ocorreu porque 
+passaram a ser tratadas como fundações autárquicas, equiparando-se, sob certos aspectos, às autarquias no 
+exercício de suas funções públicas. 
+ 
+Para Maria Sylvia Di Pietro, adota-se uma posição intermediária: a natureza jurídica da fundação pública é 
+definida pela lei que a institui. Essa é a realidade jurídica no Brasil, de modo que algumas fundações possuem 
+natureza jurídica de direito privado, enquanto outras têm natureza de direito público, dependendo do que for 
+previsto na legislação específica. 
+ 
+Nesse contexto, a fundação for pública, será uma fundação autárquica. Por outro lado, se for privada, será 
+uma fundação estatal.  
+ 
+B. Criação e Extinção 
+ 
+Constituição 1988 
+ 
+Art. 37, XIX – somente por lei específica poderá ser criada autarquia e autorizada a instituição de empresa 
+pública, de sociedade de economia mista e de fundação, cabendo à lei complementar, neste último caso, 
+definir as áreas de sua atuação;   
+ 
+• 
+Se a fundação é pública de direito público – a lei específica cria  
+• 
+Se a fundação é pública de direito privado – a lei específica autoriza a criação  
+  
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+Obs.: Prescinde de controle pelo Ministério Público. 
+ 
+C. Natureza Jurídica 
+ 
+Diante da discussão doutrinária (exposta no item A), a questão da natureza jurídica das fundações públicas foi 
+objeto de decisão pelo STF em repercussão geral: 
+ 
+RE 716378 - 07/08/2019 
+ 
+1. A qualificação de uma fundação instituída pelo Estado como sujeita ao regime público ou privado depende 
+(i) do estatuto de sua criação ou autorização e (ii) das atividades por ela prestadas. As atividades de conteúdo 
+econômico e as passíveis de delegação, quando definidas como objetos de dada fundação, ainda que essa seja 
+instituída ou mantida pelo Poder público, podem-se submeter ao regime jurídico de direito privado.  
+ 
+A fundações, portanto, podem ser de direito público ou privado, o que definirá sua natureza jurídica são dois 
+critérios: a lei de sua criação ou autorização e a sua atividade.  
+ 
+D. Objeto 
+ 
+Constituição 1988 
+ 
+ Art. 37, XIX – somente por lei específica poderá ser criada autarquia e autorizada a instituição de empresa 
+pública, de sociedade de economia mista e de fundação, cabendo à lei complementar, neste último caso, 
+definir as áreas de sua atuação;   
+ 
+O objeto das fundações públicas será definido por lei. Se a fundação for de direito privado, ela só pode atuar 
+em áreas que seja possível delegar ou de natureza econômica.  
+ 
+BLOCO 04 
+ 
+9. 
+EMPRESAS PÚBLICAS E SOCIEDADE DE ECONOMIA MISTA 
+ 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+Empresa estatal é empresa de propriedade do Estado.  
+ 
+Não existe um conceito jurídico técnico para empresa estatal.  
+ 
+Portanto, empresa estatal é uma denominação que se refere a um gênero de empresas que pertencem ou são 
+controladas pelo Estado.  
+ 
+No universo das empresas estatais, estão a empresa pública e a sociedade de economia mista, que integram 
+a administração indireta. 
+ 
+A Lei 13.303/2016 disciplina as empresas estatais. 
+ 
+A. Conceito de Empresa Pública 
+ 
+Obs.: Espécies de empresas públicas 
+Lei 13.303/2016  
+ 
+Art. 3º Empresa Pública é a entidade dotada de personalidade jurídica de direito privado, com criação 
+autorizada por lei e com patrimônio próprio, cujo capital social é integralmente detido pela União, pelos 
+Estados, pelo Distrito Federal ou pelos Municípios.  
+ 
+Parágrafo único.  Desde que a maioria do capital votante permaneça em propriedade da União, do Estado, do 
+Distrito Federal ou do Município, será admitida, no capital da empresa pública, a participação de outras 
+pessoas jurídicas de direito público interno, bem como de entidades da administração indireta da União, 
+dos Estados, do Distrito Federal e dos Municípios.  
+ 
+Dessa forma, a lei prevê duas espécies de empresa pública: 
+• 
+Empresa pública unipessoal – prevista no caput, com apenas um sócio (ente federado). 
+• 
+Empresa pública com mais de um sócio – prevista no parágrafo único, com participação de outros 
+entes públicos, desde que a maioria do capital votante permaneça com o ente federado principal. 
+ 
+B. Conceito de Sociedade de Economia Mista  
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+Lei 13.303/2016  
+ 
+ Art. 4º Sociedade De Economia Mista é a entidade dotada de personalidade jurídica de direito privado, com 
+criação autorizada por lei, sob a forma de sociedade anônima, cujas ações com direito a voto pertençam em 
+sua maioria à União, aos Estados, ao Distrito Federal, aos Municípios ou a entidade da administração indireta.  
+ 
+§ 1º A pessoa jurídica que controla a sociedade de economia mista tem os deveres e as responsabilidades do 
+acionista controlador, estabelecidos na Lei nº 6.404, de 15 de dezembro de 1976, e deverá exercer o poder de 
+controle no interesse da companhia, respeitado o interesse público que justificou sua criação. 
+ 
+§ 2º Além das normas previstas nesta Lei, a sociedade de economia mista com registro na Comissão de Valores 
+Mobiliários sujeita-se às disposições da Lei no 6.385, de 7 de dezembro de 1976.  
+   
+C. Finalidade 
+ 
+As finalidades da empresa pública e da sociedade de economia mista são: 
+1º Prestar serviços públicos 
+2º Explorar atividade econômica 
+ 
+RE 599628 - Sociedades de economia mista que desenvolvem atividade econômica em regime concorrencial 
+não se beneficiam do regime de precatórios, previsto no art. 100 da Constituição da República 
+  
+Ao contrário, se a sociedade explorar atividade econômica em regime de monopólio, poderá ter direito ao 
+benefício dos precatórios. 
+ 
+STJ: Aplica-se a prescrição quinquenal do Decreto n. 20.910/32 às empresas públicas e às sociedades de 
+economia mista responsáveis pela prestação de serviços públicos próprios do Estado e que não exploram 
+atividade econômica. 
+   
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+STJ: As empresas públicas e as sociedades de economia mista prestadoras de serviços públicos possuem 
+legitimidade ativa ad causam para a propositura de pedido de suspensão, quando na defesa de interesse 
+público primário. 
+  
+STJ: Não é possível a aplicação de sanções pecuniárias por sociedade de economia mista, facultado o exercício 
+do poder de polícia fiscalizatório. 
+ 
+D. Função Social 
+ 
+Lei 13.303/2016  
+ 
+ Art. 27.  A empresa pública e a sociedade de economia mista terão a função social de realização do interesse 
+coletivo ou de atendimento a imperativo da segurança nacional expressa no instrumento de autorização 
+legal para a sua criação.  
+ 
+§ 1º A realização do interesse coletivo de que trata este artigo deverá ser orientada para o alcance do bem-
+estar econômico e para a alocação socialmente eficiente dos recursos geridos pela empresa pública e pela 
+sociedade de economia mista, bem como para o seguinte: 
+ 
+I - ampliação economicamente sustentada do acesso de consumidores aos produtos e serviços da empresa 
+pública ou da sociedade de economia mista;  
+ 
+II - desenvolvimento ou emprego de tecnologia brasileira para produção e oferta de produtos e serviços da 
+empresa pública ou da sociedade de economia mista, sempre de maneira economicamente justificada.  
+ 
+§ 2º A empresa pública e a sociedade de economia mista deverão, nos termos da lei, adotar práticas de 
+sustentabilidade ambiental e de responsabilidade social corporativa compatíveis com o mercado em que 
+atuam.  
+ 
+§ 3º A empresa pública e a sociedade de economia mista poderão celebrar convênio ou contrato de patrocínio 
+com pessoa física ou com pessoa jurídica para promoção de atividades culturais, sociais, esportivas, 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+educacionais e de inovação tecnológica, desde que comprovadamente vinculadas ao fortalecimento de sua 
+marca, observando-se, no que couber, as normas de licitação e contratos desta Lei. 
+ 
+E. Criação e Extinção 
+ 
+Constituição 1988  
+ 
+Art. 37, XIX – somente por lei específica poderá ser criada autarquia e autorizada a instituição de empresa 
+pública, de sociedade de economia mista e de fundação, cabendo à lei complementar, neste último caso, 
+definir as áreas de sua atuação;   
+  
+No julgamento da ADI 234/RJ, ao apreciar dispositivos da Constituição do Rio de Janeiro que vedavam a 
+alienação de ações de sociedades de economia mista estaduais, o STF conferiu interpretação conforme à 
+Constituição da República, no sentido de serem admitidas essas alienações, condicionando-as à autorização 
+legislativa, por lei em sentido formal, tão somente quando importarem em perda do controle acionário por 
+parte do Estado. Naquela assentada, se decidiu também que o chefe do Poder Executivo estadual não poderia 
+ser privado da competência para dispor sobre a organização e o funcionamento da administração estadual. 
+Conteúdo análogo das normas impugnadas nesta ação; distinção apenas na vedação dirigida a uma sociedade 
+de economia mista estadual específica, o Banco do Estado do Rio de Janeiro S.A. (Banerj). ADI 1.348, rel. min. 
+Cármen Lúcia, j. 21-2-2008, P, DJE de 7-3-2008. 
+ 
+O ente federado pode vender ações na Bolsa de Valores, desde que essa operação não resulte na perda do 
+controle da sociedade. Para alienar o controle, é necessária a edição de lei específica, o que equivale, na 
+prática, à extinção da participação majoritária do ente federado. 
+ 
+F. Regime Jurídico 
+ 
+Regime jurídico híbrido – não aplicadas normas de direito público e normas de direito privado.  
+ 
+A concentração de normas – direito privado ou direito público – dependerá da finalidade. Se criada para 
+prestar serviços públicos, a incidência de normas de direito público é maior, para assegurar a continuidade do 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+serviço. Por outro lado, se criada para desempenhar atividade econômica, a incidência de normas de direito 
+público é menor, para assegurar liberdade operacional e viabilidade econômica da atividade explorada. 
+ 
+G. Patrimônio 
+ 
+Código Civil/2002 
+ 
+Art. 98. São públicos os bens do domínio nacional pertencentes às pessoas jurídicas de direito público interno; 
+todos os outros são particulares, seja qual for a pessoa a que pertencerem. 
+ 
+H. Falência  
+ 
+Não se aplica a lei de falência às empresas públicas e sociedades de economia mista.  
+ 
+Lei 11.101/2005 
+ 
+Art. 2º Esta Lei não se aplica a: 
+ 
+I – Empresa Pública e Sociedade de Economia Mista 
+ 
+I. 
+Pessoal 
+ 
+O regime é sempre celetista e o ingresso é por concurso público  
+ 
+J. Regime Tributário  
+ 
+Constituição 1988 
+ 
+ Art. 173. § 1º A lei estabelecerá o estatuto jurídico da empresa pública, da sociedade de economia mista e de 
+suas subsidiárias que explorem atividade econômica de produção ou comercialização de bens ou de prestação 
+de serviços, dispondo sobre: 
+ 
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+II - a sujeição ao regime jurídico próprio das empresas privadas, inclusive quanto aos direitos e obrigações 
+civis, comerciais, trabalhistas e tributários (...) 
+ 
+§ 2º As empresas públicas e as sociedades de economia mista não poderão gozar de privilégios fiscais não 
+extensivos às do setor privado. 
+ 
+RE 1320054 - 07/05/2021 - As empresas públicas e as sociedades de economia mista delegatárias de serviços 
+públicos essenciais, que não distribuam lucros a acionistas privados nem ofereçam risco ao equilíbrio 
+concorrencial, são beneficiárias da imunidade tributária recíproca prevista no artigo 150, VI, a, da Constituição 
+Federal, independentemente de cobrança de tarifa como contraprestação do serviço. 
+ 
+RE 773992 - A imunidade tributária recíproca reconhecida à Empresa Brasileira de Correios e Telégrafos - ECT 
+alcança o IPTU incidente sobre imóveis de sua propriedade e por ela utilizados, não se podendo estabelecer, 
+a priori, nenhuma distinção entre os imóveis afetados ao serviço postal e aqueles afetados à atividade 
+econômica 
+ 
+ARE 638315 - A Empresa Brasileira de Infraestrutura Aeroportuária - INFRAERO, empresa pública prestadora 
+de serviço público, faz jus à imunidade recíproca prevista no art. 150, VI, a, da Constituição Federal. 
+ 
+K. Atos e Contratos 
+ 
+As empresas públicas e sociedades de economia mista têm que licitar, mas o procedimento licitatório está na 
+lei das estatais (art. 31), não se aplicando a elas a nova lei de licitações, nem subsidiariamente.  
+ 
+Lei 13.303/2016 
+ 
+ Art. 31.  As licitações realizadas e os contratos celebrados por empresas públicas e sociedades de economia 
+mista destinam-se a assegurar a seleção da proposta mais vantajosa, inclusive no que se refere ao ciclo de 
+vida do objeto, e a evitar operações em que se caracterize sobrepreço ou superfaturamento, devendo 
+observar os princípios da impessoalidade, da moralidade, da igualdade, da publicidade, da eficiência, da 
+probidade administrativa, da economicidade, do desenvolvimento nacional sustentável, da vinculação ao 
+instrumento convocatório, da obtenção de competitividade e do julgamento objetivo. 
+
+ 
+ 
+20 
+www.g7juridico.com.br 
+ 
+L. Responsabilidade Civil 
+ 
+Só é objetiva quando presta serviço público. 
+ 
+Constituição 1988 
+ 
+Art. 37, § 6º As pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos 
+responderão pelos danos que seus agentes, nessa qualidade, causarem a terceiros, assegurado o direito de 
+regresso contra o responsável nos casos de dolo ou culpa.;   
+  
+RE 591874 - A responsabilidade civil das pessoas jurídicas de direito privado prestadoras de serviço público é 
+objetiva relativamente a terceiros usuários e não usuários do serviço, segundo decorre do art. 37, § 6º, da 
+Constituição Federal. 
+ 
+Lei 13.303/2016 - Responsabilidade do Acionista 
+ 
+Art. 15. O acionista controlador da empresa pública e da sociedade de economia mista responderá pelos atos 
+praticados com abuso de poder, nos termos da Lei nº 6.404, de 15 de dezembro de 1976. 
+ 
+§ 1º A ação de reparação poderá ser proposta pela sociedade, nos termos do art. 246 da Lei no 6.404, de 15 
+de dezembro de 1976, pelo terceiro prejudicado ou pelos demais sócios, independentemente de autorização 
+da assembleia-geral de acionistas. 
+ 
+§ 2º Prescreve em 6 (seis) anos, contados da data da prática do ato abusivo, a ação a que se refere o § 1º. 
+ 
+Controle: 
+1º. Controle administrativo  
+2º. Controle legislativo 
+3º. Controle judicial 
+ 
+M. Diferenças 
+
+ 
+ 
+21 
+www.g7juridico.com.br 
+ 
+ DIFERENÇAS 
+ EMPRESA PÚBLICA 
+SOCIEDADE DE ECONOMIA MISTA 
+CAPITAL 
+100% público 
+público + privado 
+FORMA JURÍDICA 
+qualquer 
+S/A 
+FORO 
+justiça federal 
+justiça estadual 
+ 
+ 

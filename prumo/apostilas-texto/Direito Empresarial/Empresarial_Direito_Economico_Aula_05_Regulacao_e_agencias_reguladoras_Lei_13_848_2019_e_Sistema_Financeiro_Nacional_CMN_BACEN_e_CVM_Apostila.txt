@@ -1,0 +1,1642 @@
+ 
+ 
+ 
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+DISCIPLINAS COMPLEMENTARES 
+DIREITO ECONÔMICO 
+FERNANDO OLIVEIRA  
+AULA 5 
+________________________________________________________________________________ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Tema: Regulação e Sistema Financeiro Nacional 
+ 
+ 
+Sumário 
+Leitura legislativa imprescindível (?!) 
+Aspectos Gerais 
+ 
+Regulação 
+Agências reguladoras 
+Lei das Agências Reguladoras Federais (Lei 13.848/2019). 
+Agências Reguladoras e o Judiciário. Doutrina Chevron. 
+Agências Reguladoras e o Judiciário. Poder Normativo. 
+Regulação e Concorrência – Conflito de Competência. 
+Sandbox regulatório. 
+Resolução de questões, revisão e comentários (Regulação). 
+Leitura legislativa imprescindível (?!) 
+Aspectos gerais do sistema financeiro nacional 
+Conselho Monetário Nacional, BACEN e Instituições Financeiras 
+Lei Complementar nº 179/2021, objetivos e autonomia do BACEN 
+Política Monetária 
+CVM e demais agentes que atuam no mercado de capitais 
+Resolução de questões 
+ 
+ 
+ 
+BLOCO 01 
+ 
+ÍNDICE  
+Leitura legislativa imprescindível (?!) 
+
+ 
+ 
+ 
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+Aspectos Gerais 
+Regulação 
+Agências reguladoras 
+ 
+Leitura legislativa imprescindível (?!) 
+ 
+• 
+Lei   9.427/1996, Lei da ANEEL 
+• 
+Lei 9.472/1997, Lei ANATEL 
+• 
+Lei 9.478/1997, Lei ANP 
+• 
+Lei 9.782/1999, Lei ANVISA 
+• 
+Lei 9.961/2000, Lei ANS 
+• 
+Lei 9,984/2000, Lei ANA 
+• 
+Lei 10.233/2001, Lei ANTAQ e ANTT 
+• 
+MP nº 2.219/2001, revogada e reeditada pela MP 2.228-1/2001 (antes da EC nº 32/2001), 
+Lei ANCINE 
+• 
+Lei 11.182/2005, Lei ANAC 
+• 
+Lei 13.575/2017, Lei ANM 
+• 
+Lei 13.848/2019, Lei das Agências Reguladoras Federais 
+• 
+Decreto 10.411/2020, regulamenta AIR (Análise de Impacto Regulatório) 
+ 
+São tantos textos normativos e tão pouca incidência histórica de questões sobre esses temas que 
+não se aconselha a leitura dos dispositivos, sobretudo em uma reta final, quando o tema ainda não 
+tinha sido estudado. De toda forma, as leis sublinhadas são aquelas que se acredita mais propensas 
+a serem cobradas. 
+ 
+Aspectos gerais 
+ 
+O intervencionismo estatal, caracterizado por forte interferência do Poder Público na atividade 
+econômica, apresentava-se sob duas vertentes dominantes: o Estado Socialista e o Estado do Bem-
+Estar Social, este último consolidado nas democracias ocidentais após a Segunda Guerra Mundial. 
+O Estado intervencionista, em virtude do superdimensionamento da máquina estatal, gerou 
+déficits nos orçamentos públicos, uma vez que as despesas a serem realizadas pelo Poder Público 
+
+ 
+ 
+ 
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+ultrapassaram o volume de receitas arrecadadas, o que fez com que ele cedesse lugar ao Estado 
+neoliberal, ou Estado regulador. 
+ 
+Algumas características do Estado Regulador: (i) pluralização das fontes normativas, que não mais 
+são titularizadas apenas pelo Poder Legislativo (“deslegalização”); (ii) descentralização do aparato 
+estatal, com órgãos e entidades dotados de autonomia/independência face ao poder central do 
+Estado; (iii) emergência de mecanismos gerenciais e finalísticos de organização, como contratos de 
+gestão, acordos de programa; (iv) incentivo à solução de conflitos por meio da consensualidade. 
+ 
+ 
+ 
+Caracteriza-se numa nova concepção para a presença do Estado na economia, como ente 
+garantidor e regulador da atividade econômica, que volta a se basear na livre-iniciativa e na 
+liberdade de mercado, bem como na desestatização das atividades econômicas e redução 
+sistemática dos encargos sociais. “Desestatização”, expressão aqui compreendida em seu sentido 
+geral, o qual engloba o sentido específico de serviços públicos delegados à iniciativa privada, bem 
+como o sentido de “privatização”, que são as atividades econômicas que deixaram de ser exploradas 
+por entidades estatais e foram transferidas para a esfera privada. 
+ 
+Essa ligação entre agências reguladoras e desestatização é forte no Brasil, mas nos outros países 
+não necessariamente foi assim.  Por exemplo, nos Estados Unidos, as agências reguladoras se 
+desenvolveram bastante no período do New Deal, talvez um dos mais intervencionistas da História 
+dos Estados Unidos. 
+  
+Regulação 
+ 
+O sentido de regulação aqui adotado é o de Alexandre Santos de Aragão, que seria o de regulação 
+estatal da economia: conjunto de medidas legislativas, administrativas, convencionais, materiais 
+ou econômicas, abstratas ou concretas, pelas quais o Estado, de maneira restritiva da autonomia 
+empresarial ou meramente indutiva, determina, controla ou influencia o comportamento dos 
+agentes econômicos, evitando que lesem os interesses sociais definidos na Constituição e fazendo 
+com que sejam orientados para direções socialmente desejáveis.  
+
+ 
+ 
+ 
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+ 
+Há três poderes inerentes à regulação: (i) editar a regra, (ii) assegurar sua aplicação e (iii) reprimir 
+as infrações, que podem ser voltar mesmo que para empresas públicas ou ao próprio Estado ao agir 
+economicamente de forma direta em atividades típicas do setor privado. 
+ 
+Em regra, afirma-se que empresas privadas operando em um regime de livre iniciativa e livre 
+concorrência produzem resultados melhores, sob o ponto de vista de eficiência, do que empresas 
+estatais. No entanto, em determinadas situações específicas, uma economia livre apresenta 
+problemas (“falhas de mercado”) que precisam ser corrigidos pela intervenção estatal (“regulação 
+econômica”). Assim, outra forma de definir a regulação econômica é: a atividade estatal destinada 
+a corrigir as chamadas “falhas de mercado”. São exemplos: (i) Monopólios naturais; (ii) Bens 
+públicos; (iii) Externalidades negativas; (iv) Assimetria de informação; (v) Poder de mercado, 
+dentre outros. 
+ 
+Há quem tente distinguir “regulação”, que trataria também de mecanismos maleáveis (indutivos) 
+de normatização da economia, de “regulamentação”, que consistiria nos mecanismos de caráter 
+preponderantemente interventivo ou sancionatório. É uma diferenciação que, na verdade, não é de 
+natureza, mas apenas de grau e de estratégia interventiva, podendo, dessa forma, uma ou outra 
+medida, indutiva ou sancionatória, ser simplesmente chamada de “regulação”.  
+ 
+Ainda, tenta-se também distinguir “regulação” de “poder de polícia”, por exemplo: poder de polícia 
+(aplicado à atividade econômica) teria caráter externo e visaria obstar que a atividade prejudicasse 
+o meio ambiente, a saúde pública, a segurança etc., enquanto a regulação se refere à normatização 
+nas condições econômicas em que a atividade se desenvolve. Novamente, não é uma distinção que 
+faça muito sentido, a não ser que nos atenhamos a um conceito de poder de polícia tradicional, 
+oitocentista, consistente na mera fiscalização da atividade para que não cause prejuízo à 
+coletividade. Contudo, compreendido o conceito de poder de polícia de maneira mais moderna, é 
+possível enquadrá-lo não apenas com o enfoque de que o particular não deve ferir direitos dos 
+demais, mas também para direcionar a sua atividade na realização de interesses públicos 
+juridicamente definidos. 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+Em síntese, a noção de regulação aqui trabalhada é mais abrangente do que a regulamentação e de 
+poder de polícia. Dito de outro modo, a regulação pressupõe tanto a regulamentação, quanto o 
+poder de polícia, mas a eles não se limita. 
+ 
+A regulação estatal da economia é uma das formas de regulação lato sensu da economia. Esta 
+enumeração ajudará a compreender o tema: (i) regulação estatal, (ii) regulação pública não estatal, 
+(iii) autorregulação e (iv) desregulação.  
+ 
+A (i) regulação estatal é a feita por órgãos e entidades do próprio Estado, mesmo que deles 
+participem representantes de organismos da sociedade (regulação realizada pelas agências 
+reguladoras como ANATEL, ANEEL, ANAC etc).  
+ 
+A (ii) regulação pública não estatal é feita por entidades da própria sociedade, seja por delegação 
+legislativa, seja por meio de incorporação de suas normas ao ordenamento jurídico estatal 
+(conselhos profissionais, entidades desportivas, Operador Nacional do Sistema Elétrico – ONS, 
+Associação Brasileira de Normas Técnicas – ABNT ou Academia Brasileira de Letras).  
+ 
+Já a (iii) autorregulação é formatada autonomamente por instituições privadas, geralmente 
+associativas, sem qualquer delegação ou chancela estatal (autorregulação publicitária ou selos de 
+qualidade criados por associações de produtores).  
+ 
+Por fim, a (iv) desregulação, consistente na ausência de regulação institucionalizada, pública ou 
+privada, ficando os agentes sujeitos apenas ao livre desenvolvimento do mercado. 
+ 
+Duas observações importantes relacionadas à desregulação. Primeira, apesar da ilusão semântica, 
+ela não é o inverso de regulação, mas uma reestruturação das normas segundo outros mecanismos, 
+mais opacos e complexos. Segunda, como as normas oriundas da desregulação ou autorregulação 
+se desenvolvem em um campo mais aberto e heterogêneo, por vezes, acarretam sua proliferação 
+de maneira dispersa e indeterminável, com riscos à segurança jurídica. 
+ 
+BLOCO 02 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+Agências Reguladoras 
+ 
+O Estado, verificando a impotência dos instrumentos jurídicos tradicionais de atuação, adotou 
+mecanismos administrativos mais ágeis e tecnicamente especializados. Até então, predominava 
+uma regulação genérica, abrangente, que passou a ser substituída por uma regulação específica, 
+setorial. Assim são desenvolvidas as agências reguladoras, entes e órgãos independentes, 
+encarregados de supervisão e normatização. A formatação jurídica pode ser diversa, a depender de 
+cada ordenamento jurídico, mas em comum, como ressaltar Alexandre Santos de Aragão, existe o 
+traço de autonomia ou independência face ao poder central estatal.  
+ 
+Mas quais seriam as principais características que definem essa autonomia diferenciada ou 
+independência das agências reguladoras? Seriam, segundo a doutrina: (i) impossibilidade de 
+exoneração ad nutum dos seus dirigentes, (ii) a organização colegiada, (iii) a formação técnica, (iv) 
+competências regulatórias e (v) impossibilidade de recurso hierárquico impróprio. Dentre as (iv) 
+competências regulatórias, deve-se destacar (iv.a) atividade normativa, (iv.b) atividade 
+fiscalizatória, (iv.c) atividade sancionatória e (iv.d) atividade julgadora. Ainda segundo Alexandre 
+Aragão, apenas a conjunção desses elementos resultará na conceituação de uma entidade como 
+agência reguladora independente. 
+ 
+Trecho de Alexandre Santos de Aragão: “Condensando o presente Capítulo, podemos afirmar que 
+não são agências reguladoras independentes: (a) o Conselho Monetário Nacional e o Banco Central 
+em razão de, apesar de serem reguladores, não possuírem independência; (b) a Comissão de Valores 
+Mobiliários – CVM, porque, malgrado ser uma entidade reguladora e possuir autonomia orgânica, 
+não tem autonomia funcional, estando sujeita a recursos para a Administração Direta; (c) o CADE é 
+independente e, a nosso ver, apesar de ser matéria bastante discutida, também possui 
+competências regulatórias; (d) as universidades públicas são entes até mais independentes que as 
+agências, mas não são reguladores; (e) os Conselhos Profissionais, sem embargo da sua elevada 
+independência, por serem manifestação da autorregulação, não da regulação em sentido estrito; e 
+(f) as agências executivas não constituem espécie de pessoa jurídica da Administração Pública, 
+sendo mera qualificação dada pelo Poder Executivo para tornar possível aumento da autonomia de 
+órgãos ou entidades da União”. 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+A Lei 13.848/2019 (“Lei Geral das Agências Reguladoras”), no seu art. 3º, trata da autonomia das 
+agências reguladoras nos seguintes termos: “a natureza especial conferida à agência reguladora é 
+caracterizada pela ausência de tutela ou de subordinação hierárquica, pela autonomia funcional, 
+decisória, administrativa e financeira e pela investidura a termo de seus dirigentes e estabilidade 
+durante os mandatos”. 
+ 
+O próprio dispositivo, no seu §2º, esclarece o que se entende por autonomia administrativa: “I - 
+solicitar diretamente ao Ministério da Economia: a) autorização para a realização de concursos 
+públicos; b) provimento dos cargos autorizados em lei para seu quadro de pessoal, observada a 
+disponibilidade orçamentária; c) alterações no respectivo quadro de pessoal, fundamentadas em 
+estudos de dimensionamento, bem como alterações nos planos de carreira de seus servidores; II - 
+conceder diárias e passagens em deslocamentos nacionais e internacionais e autorizar afastamentos 
+do País a servidores da agência; III - celebrar contratos administrativos e prorrogar contratos em 
+vigor relativos a atividades de custeio, independentemente do valor.” 
+ 
+RECURSO HIERÁRQUICO IMPRÓPRIO, PODE?! Um ponto que merece atenção especial é a 
+possibilidade ou não do chamado recurso hierárquico impróprio (possibilidade de revisão de decisão 
+proferida pela agência reguladora por meio de recurso interposto ao Ministro de Estado ou outra 
+autoridade da Administração Direta a que a agência reguladora esteja ligada). Como visto, a 
+doutrina defende a impossibilidade de recurso hierárquico impróprio, uma vez que esse expediente 
+contraria a ideia de autonomia diferenciada/independência das agências reguladoras. Entretanto, a 
+AGU tem um parecer normativo AGU AC 051/06  (assinado pelo então AGU e referendado pelo 
+então presidente da República, portanto de caráter vinculativo para a Administração Pública 
+Federal), caso envolvendo a ANTAQ, que prevê a possibilidade de recurso hierárquico impróprio 
+contra atos praticados por agências reguladoras, restritos a três hipóteses específicas: matéria 
+administrativa, desrespeito aos limites de suas competências materiais definidas em lei ou 
+regulamento e violação de políticas públicas definidas para o setor regulado pela Administração 
+Direta. 
+ 
+Na própria AGU, após a Lei 13.848/2019, existe o entendimento de que o Parecer normativo AGU 
+AC 051/06 teria sido revogado por esse diploma legal, o qual teria garantido a autonomia funcional 
+e decisória das agências reguladoras. Trata-se de matéria ainda não pacificada, haja vista que o 
+
+ 
+ 
+ 
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+Parecer normativo AGU AC 051/06 ainda não foi formalmente revogado. Vide em 
+<https://www.jota.info/tributos-e-empresas/regulacao/autonomia-agencias-reguladoras-
+23092020>. Acesso em 05 de set. 2024. Em publicação de janeiro de 2020, em que constam os 
+pareceres vinculantes da AGU, consta o Parecer normativo AC 051/06. Vide em: 
+<https://www.gov.br/agu/pt-br/composicao/consultoria-geral-da-uniao-
+1/arquivos/Consolidacaodepareceresvinculantesatualizacaoam08.pdf/view>. Acesso em: 05 de set. 
+de 2024. 
+ 
+Parecer da PGF defende autonomia 
+ 
+A PGF rebateu os argumentos apresentados pela Consultoria Jurídica do Ministério da Justiça e 
+Segurança Pública. Em parecer obtido pelo JOTA, o órgão defende que a nova lei das agências 
+“categoricamente” prevê a “ausência de tutela” por parte do ministério supervisor. 
+ 
+Dessa forma, segundo a Procuradoria-Geral Federal, levando-se em conta que “tutela” no contexto 
+das relações entre ministérios e autarquias se reporta a controle administrativo, houve revisão das 
+interpretações jurídicas fixadas no Parecer AC-051 da AGU por parte da nova lei das agências 
+reguladoras. 
+ 
+Segundo a PGF, “não é possível chegar a outra conclusão senão a afirmação da derrogação dos 
+efeitos normativos do Parecer AGU AC-051 naquilo que contraria a impossibilidade de exercício de 
+controle administrativo (tutela) sobre as agências reguladoras”. 
+ 
+Além disso, a PGF defende que esse argumento sustentado pela Conjur-MJSP, segundo o qual o 
+Parecer AGU AC-051 teria invocado o “locus constitucional do tema”, não poderia ser validado “sob 
+pena de se viciar o sistema de freios e contrapesos que garante o equilíbrio entre os poderes”. 
+ 
+ÍNDICE  
+Lei das Agências Reguladoras Federais (Lei 13.848/2019). 
+Agências Reguladoras e o Judiciário. Doutrina Chevron. 
+Agências Reguladoras e o Judiciário. Poder Normativo. 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+Lei das Agências Reguladoras Federais (Lei nº 13848/2019) 
+ 
+ 
+ 
+A Lei das Agências Reguladoras pretende estabelecer um regramento geral relativo à gestão, 
+organização, processo decisório e controle social das agências federais (lembrem que pode haver 
+também agências reguladoras estaduais e municipais). O art. 2º dispõe que “consideram-se agências 
+reguladoras para os fins desta lei” e elenca na ordem: ANEEL, ANP, ANATEL, ANVISA, ANS, ANA, 
+ANTAQ, ANTT, ANCINE, ANAC e ANM. Essas são todas as agências reguladoras federais existentes 
+hoje.  
+ 
+Três observações: 
+ 
+Primeira, atentem que não foram revogadas as legislações particulares de cada setor (apenas um 
+ou outro dispositivo expressamente previsto). Por exemplo, a Lei 9.427/1997 (da ANEEL), a Lei 
+9.472/1997 (da ANATEL) e Lei 9.478/1997 (da ANP) continuam em vigor. A nova lei, expressamente, 
+ressalvou o que dispuser a legislação específica e previu sua aplicação para as agências reguladoras 
+futuramente criadas (parágrafo único do art. 1º). 
+ 
+Segunda, lembrem-se que a Lei 9.986/2000 já dispunha de forma genérica acerca da gestão de 
+recursos humanos das agências reguladoras, mas não havia uma lei geral que sistematizasse os 
+demais aspectos em comum delas. Ainda que existam particularidades de cada setor regulado, as 
+quais justificam uma ou outra distinção, é indiscutível que existe uma identidade material, pela 
+similitude da natureza jurídica e atuação. Dessa maneira, a padronização de comportamentos afina-
+se com a ideia de segurança jurídica. 
+ 
+Terceira, não consta o CADE como uma “agência reguladora”. O tema é controverso. A autoridade 
+antitruste não tem o poder normativo, que é característico das agências reguladoras, pois exerce 
+suas atribuições por meio de atividades adjudicatórias: analisa casos concretos e profere decisões. 
+Alexandre Santos de Aragão, por exemplo, até a 2ª edição do seu livro “Agências Reguladoras”, 
+entendia que o CADE não tinha poderes regulatórios. Contudo, na 3ª edição (publicada antes da Lei 
+13.848/2019), muda de entendimento, para dizer que: “embora o CADE não expeça normas gerais 
+
+ 
+ 
+ 
+ 
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+e abstratas, em seus regimentos internos, de fato o CADE estabelece regras aplicáveis às atividades 
+privadas, e a própria reiteração de sua jurisprudência, inclusive por meio de edição de súmulas, 
+acaba por ter algum efeito geral e abstrato sobre os agentes econômicos”. 
+ 
+Recomenda-se a leitura do texto legal, mas seguem comentários sobre dez pontos considerados os 
+mais importantes: 
+ 
+Primeiro, já comentei sobre o caput do art. 3º, o qual lista quais são as características de autarquia 
+especial das agências reguladoras, mas atentem que o §3º do art. 3º traz a previsão de uma política 
+de compliance anticorrupção para as agências, nos seguintes termos: “As agências reguladoras 
+devem adotar práticas de gestão de riscos e de controle interno e elaborar e divulgar programa de 
+integridade, com o objetivo de promover a adoção de medidas e ações institucionais destinadas à 
+prevenção, à detecção, à punição e à remediação de fraudes e atos de corrupção”. 
+ 
+Segundo, houve preocupação com as consequências práticas das decisões proferidas pelas agências 
+reguladoras, em diálogo com o que dispõe o art. 20 da LINDB, ao se prever a necessidade de análises 
+de impacto regulatório (AIR), no art. 6º, nos seguintes termos: “A adoção e as propostas de 
+alteração de atos normativos de interesse geral dos agentes econômicos, consumidores ou usuários 
+dos serviços prestados serão, nos termos de regulamento, precedidas da realização de AIR, que 
+conterá informações e dados sobre os possíveis efeitos do ato normativo”. O caput do art. 20 da 
+LINDB assim prevê: “nas esferas administrativa, controladora e judicial, não se decidirá com base 
+em valores jurídicos abstratos sem que sejam consideradas as consequências práticas da decisão”. 
+ 
+As AIRs da Lei de Liberdade Econômica e da Lei das Agências Reguladoras foram regulamentados 
+pelo Decreto 10.411/2020, o qual assim define a AIR: “procedimento, a partir da definição de 
+problema regulatório, de avaliação prévia à edição dos atos normativos de que trata este 
+Decreto, que conterá informações e dados sobre os seus prováveis efeitos, para verificar a 
+razoabilidade do impacto e subsidiar a tomada de decisão”. 
+ 
+Um dispositivo importante do Decreto nº 10.411/2020: 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+Art. 4º A AIR poderá ser dispensada, desde que haja decisão fundamentada do órgão ou da 
+entidade competente, nas hipóteses de: 
+ 
+I - urgência; 
+ 
+II - ato normativo destinado a disciplinar direitos ou obrigações definidos em norma 
+hierarquicamente superior que não permita, técnica ou juridicamente, diferentes alternativas 
+regulatórias; 
+ 
+III - ato normativo considerado de baixo impacto; 
+ 
+IV - ato normativo que vise à atualização ou à revogação de normas consideradas obsoletas, sem 
+alteração de mérito; 
+ 
+V - ato normativo que vise a preservar liquidez, solvência ou higidez: 
+ 
+a) dos mercados de seguro, de resseguro, de capitalização e de previdência complementar; 
+ 
+b) dos mercados financeiros, de capitais e de câmbio; ou 
+ 
+c) dos sistemas de pagamentos; 
+ 
+VI - ato normativo que vise a manter a convergência a padrões internacionais; 
+ 
+VII - ato normativo que reduza exigências, obrigações, restrições, requerimentos ou especificações 
+com o objetivo de diminuir os custos regulatórios; e 
+ 
+VIII - ato normativo que revise normas desatualizadas para adequá-las ao desenvolvimento 
+tecnológico consolidado internacionalmente, nos termos do disposto no Decreto nº 10.229, de 5 de 
+fevereiro de 2020. 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+§ 1º Nas hipóteses de dispensa de AIR, será elaborada nota técnica ou documento equivalente que 
+fundamente a proposta de edição ou de alteração do ato normativo. 
+ 
+§ 2º Na hipótese de dispensa de AIR em razão de urgência, a nota técnica ou o documento 
+equivalente de que trata o § 1º deverá, obrigatoriamente, identificar o problema regulatório que se 
+pretende solucionar e os objetivos que se pretende alcançar, de modo a subsidiar a elaboração da 
+ARR (Avaliação de Resultado Regulatório), observado o disposto no art. 12. 
+ 
+§ 3º Ressalvadas informações com restrição de acesso, nos termos do disposto na Lei nº 12.527, de 
+18 de novembro de 2011, a nota técnica ou o documento equivalente de que tratam o § 1º e o § 2º 
+serão disponibilizados no sítio eletrônico do órgão ou da entidade competente, conforme definido 
+nas normas próprias. 
+ 
+Terceiro, estabelece-se a obrigatoriedade de consulta pública prévia para criar ou alterar atos 
+normativos, nos termos do art. 9º: “Serão objeto de consulta pública, previamente à tomada de 
+decisão pelo conselho diretor ou pela diretoria colegiada, as minutas e as propostas de alteração de 
+atos normativos de interesse geral dos agentes econômicos, consumidores ou usuários dos serviços 
+prestados”. E o legislador também teve a preocupação de, no §1º, conceituar o que seria essa 
+consulta pública: “a consulta pública é o instrumento de apoio à tomada de decisão por meio do 
+qual a sociedade é consultada previamente, por meio do envio de críticas, sugestões e contribuições 
+por quaisquer interessados, sobre proposta de norma regulatória aplicável ao setor de atuação da 
+agência reguladora”. 
+ 
+Quarto, houve a previsão de controle social concomitante ao controle externo. Nos termos do art. 
+14, “o controle externo das agências reguladoras será exercido pelo Congresso Nacional, com auxílio 
+do Tribunal de Contas da União” e, para tanto, as agências precisarão elaborar relatório anual de 
+suas atividades (vide art. 16). Contudo, para além desse controle externo, há previsão ainda do 
+controle social no art, 16, nos seguintes termos: “A agência reguladora deverá implementar, em 
+cada exercício, plano de comunicação voltado à divulgação, com caráter informativo e educativo, 
+de suas atividades e dos direitos dos usuários perante a agência reguladora e as empresas que 
+compõem o setor regulado”. 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+Quinto, previsão de documentos de gestão das agências reguladoras, quais sejam o (i) plano 
+estratégico, o (ii) plano de gestão anual e a (iii) agenda regulatória. O plano estratégico será 
+quadrienal e conterá os objetivos, as metas e os resultados estratégicos esperados das ações da 
+agência reguladora relativos a sua gestão e a suas competências regulatórias, fiscalizatórias e 
+normativas  (art. 17), enquanto o plano de gestão anual, que deverá estar alinhado ao plano 
+estratégico, será o instrumento anual do planejamento consolidado da agência reguladora e 
+contemplará ações, resultados e metas relacionados aos processos finalísticos e de gestão (art. 18). 
+Por fim, a agenda regulatória será o instrumento de planejamento da atividade normativa que 
+conterá o conjunto dos temas prioritários a serem regulamentados pela agência durante sua 
+vigência. 
+ 
+Sexto, a previsão de um ouvidor independente dentro da agência para fiscalizar a sua atuação, 
+sobretudo com fins de zelar pela qualidade e tempestividade dos serviços prestados. Veja que o art. 
+22 fala que “haverá, em cada agência reguladora, 1 (um) ouvidor, que atuará sem subordinação 
+hierárquica e exercerá suas atribuições sem acumulação com outras funções”. E o art. 23 prevê 
+condições semelhantes de nomeação dos ouvidores a dos dirigentes das agências: serão nomeados 
+pelo Presidente da República, após prévia aprovação do Senado, para cumprirem mandatos de 03 
+(três) anos, vedada a recondução, no curso do qual somente perderá o cargo em caso de renúncia, 
+condenação judicial transitada em julgado ou condenação em processo administrativo disciplinar. 
+ 
+Sétimo, foi expressamente prevista a relação entre agências reguladoras e CADE, sendo 
+consolidado no texto legal o entendimento que já era praticado na defesa da concorrência do país: 
+o CADE é responsável pela aplicação da legislação de defesa da concorrência nos setores regulados, 
+incumbindo-lhe a análise de atos de concentração, bem como a instauração e a instrução de 
+processos administrativos para apuração de infrações contra a ordem econômica. Além disso, o 
+CADE poderá solicitar às agências reguladoras pareceres técnicos relacionados a seus setores de 
+atuação, os quais serão utilizados como subsídio à análise de atos de concentração e à instrução de 
+processos administrativos (§§o art. 26). 
+ 
+Oitavo, foi prevista a necessária articulação entre as agências reguladoras, que não apenas poderão 
+editar atos normativos conjuntos (art. 29), como também poderão constituir comitês para o 
+intercâmbio de experiências e informações entre si ou com os órgãos integrantes do Sistema 
+
+ 
+ 
+ 
+ 
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+Brasileiro de Defesa da Concorrência (SBDC), visando a estabelecer orientações e procedimentos 
+comuns para o exercício da regulação nas respectivas áreas e setores e a permitir a consulta 
+recíproca quando da edição de normas que impliquem mudanças nas condições dos setores 
+regulados (art. 30). 
+ 
+Nono, foi prevista também a necessária articulação entre as agências reguladoras e os órgãos de 
+defesa do consumidor e de proteção ao meio ambiente. Neste capítulo, há a previsão específica 
+de as agências poderem firmar TACs (o que já lhes era facultado, pela própria redação do art. 5º, 
+inciso IV, §6º da Lei de ACP). Atenção para o detalhamento do procedimento do TAC, que se soma 
+aos requisitos já estabelecidos no art. 4º-A da Lei nº 9.469/1997, ao ficar previsto que “Enquanto 
+perdurar a vigência do correspondente termo de ajustamento de conduta, ficará suspensa, em 
+relação aos fatos que deram causa a sua celebração, a aplicação de sanções administrativas de 
+competência da agência reguladora à pessoa física ou jurídica que o houver firmado” (§1º do art. 
+32). Além disso, quaisquer TACs firmados por quaisquer legitimados que tenham por objeto matéria 
+de natureza regulatória da Agência, devem ser a ela comunicados. É o que consta no § 2º do art. 32. 
+Lei 13.848/2019.  
+ 
+Décimo, reforçando a necessidade de diálogo entre as agências reguladoras federais, estaduais e 
+municipais, o art. 34 prevê a possibilidade de acordo de cooperação para descentralização de 
+atividades fiscalizatórias, sancionatórias e arbitrais, excetuando expressamente as atividades do 
+SUS, que tem regramento próprio. 
+ 
+BLOCO 03 
+ 
+Agências reguladoras e o Judiciário – a doutrina Chevron 
+ 
+Ao julgar o Recurso Extraordinário nº 1083955 AgR, relatoria do Ministro Luiz Fux, o STF, em caso 
+envolvendo o CADE , reafirmou o dever de deferência do Judiciário às decisões técnicas adotadas 
+por entidades reguladoras, em razão da (i) falta de expertise e de capacidade institucional de 
+tribunais para decidir sobre intervenções regulatórias, que envolvem questões policêntricas e 
+prognósticos especializados e (ii) possibilidade de a revisão judicial ensejar efeitos sistêmicos 
+nocivos à coerência e dinâmica regulatória administrativa. Dessa forma, a expertise técnica e a 
+
+ 
+ 
+ 
+ 
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+capacidade institucional das agências em questões de regulação econômica demanda uma postura 
+deferente do Poder Judiciário ao mérito das suas decisões proferidas, de forma que o controle 
+jurisdicional deve cingir-se ao exame da legalidade ou de abusividade dos atos administrativos, 
+consoante a jurisprudência desta Suprema Corte. 
+ 
+Esse modelo de revisão judicial se assemelha à abordagem de deferência da Suprema Corte dos 
+Estados Unidos, notadamente articulada no caso Chevron v. Natural Resources Defense Council, de 
+1984 (o caso envolvia a interpretação de normas de controle da poluição, Clean Air Act). Em síntese, 
+restou estabelecido que uma agência governamental deve, ao interpretar e aplicar uma lei, 
+obedecer a quaisquer declarações legislativas claras, entretanto, quando houver situações 
+ambíguas, os tribunais darão deferência a interpretação da agência, desde que sua interpretação 
+seja razoável. Percebe-se, portanto, duas etapas de análise: a primeira, para aferir se existe 
+ambiguidade normativa; a segunda, para verificar a razoabilidade na interpretação dada pela 
+agência. No Brasil, o tema é conhecido como “doutrina Chevron”, enquanto nos Estados Unidos 
+fala-se em “Chevron deference”. 
+ 
+Atenção: no final do mês de junho de 2024, a Suprema Corte dos EUA superou o precedente do caso 
+Chevron no julgamento do caso Loper Bright Enterprises et.al. vs. Raimondo, Secretary of Commerce 
+et. al. (o caso envolvia empresas do setor de pesca que contestavam interpretação dada à lei federal 
+pela National Marine Fisheries Service), entendendo-se pela possibilidade de o Judiciário rever atos 
+de agências independentes, não lhes competindo o monopólio do preenchimento das lacunas 
+legais, mesmo em matéria técnica. Alguns argumentos: a separação de poderes, pois a deferência 
+excessiva às agências administrativas poderia ocasionar a transferência indevida do poder 
+legislativo à esfera executiva e, ainda, a responsabilidade democrática por parte do Poder Judiciário, 
+ao se considerar que interpretação legal constitui parcela essencial da atividade jurisdicional. 
+ 
+Agências reguladoras e o Judiciário – poder normativo 
+ 
+Ao julgar a ADI 5.906/DF, relacionada à competência normativa da ANTT (vide Informativo STF 
+1085/2023), o STF decidiu que as agências reguladoras não podem, no exercício de seu poder 
+normativo, inovar primariamente a ordem jurídica sem expressa delegação, regulamentar 
+matéria para a qual inexista um prévio conceito genérico em sua lei instituidora, assim como criar 
+
+ 
+ 
+ 
+ 
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+ou aplicar sanções não previstas em lei. Contudo, isso não impede que os regulamentos emanados 
+das agências reguladoras inovem, acrescentando e complementando, desde que seu conteúdo 
+normativo não traduza desbordamento dos limites que lhe foram delegados. 
+ 
+ÍNDICE 
+Regulação e Concorrência – Conflito de Competência. 
+Sandbox regulatório. 
+Resolução de questões, revisão e comentários (Regulação). 
+ 
+Regulação e concorrência – conflito de competência 
+ 
+Sobre o conflito de competências entre normas concorrenciais e regulatórias, duas doutrinas 
+surgidas nos Estados Unidos vez ou outra são discutidas no Direito da Concorrência e Direito 
+Regulatório brasileiros: Teoria da Ação Política (State Action Doctrine) e a Teoria do Poder Amplo 
+(Pervasive Power Doctrine). 
+Teoria da Ação Política (State Action Doctrine): criada a fim de resolver o conflito de competência 
+entre agências estaduais e federais, para que a competência concorrencial seja afastada, é 
+necessário que (i) o Estado claramente articule e afirmativamente expresse seu desejo de substituir 
+o processo competitivo por alguma forma de regulação e que (ii) a conduta seja supervisionada de 
+forma ativa por agência competente. 
+ 
+Teoria do Poder Amplo (Pervasive Power Doctrine): criada a fim de dirimir conflitos apenas no 
+âmbito federal, são (i) a clara substituição pela competência regulatória e, ainda, (ii) que o poder 
+conferido à agência seja amplo o suficiente para afastar a competência de qualquer outro órgão ou 
+denso o suficiente de modo que a própria agência disponha da competência concorrencial. 
+ 
+Sandbox regulatório 
+ 
+Do que se trata? Sandbox regulatório é um ambiente regulatório experimental, criado com a 
+finalidade de suspender temporariamente a obrigatoriedade de cumprimento de normas exigidas 
+para atuação em determinados setores, permitindo que os agentes econômicos possam usufruir de 
+
+ 
+ 
+ 
+ 
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+um regime diferenciado para lançar produtos e serviços inovadores no mercado, com menos 
+burocracia e mais flexibilidade, mas com o monitoramento e a orientação dos órgãos reguladores. 
+ 
+Onde surgiu? O modelo de “Sandbox Regulatório” foi desenvolvido pela entidade reguladora 
+britânica Financial Conduct Authority (FCA) e lançado em 2016, como forma de acelerar a chegada 
+de ideias inovadoras ao mercado financeiro, que é um mercado de grande regulamentação. No 
+mundo, diversos países, como Estados Unidos, Canadá, Suíça e Singapura possuem diretrizes para a 
+utilização do sandbox regulatório.  
+ 
+Qual o seu objetivo? Criar um ambiente de negócios em que as empresas possam testar produtos 
+e serviços inovadores sem as limitações e restrições impostas pelas regras vigentes, estimulando, 
+dessa forma, o ambiente de inovação tecnológica, sem que se perca o controle sobre os novos 
+negócios que estão surgindo, a fim de mitigar eventuais riscos às empresas, à economia e aos 
+clientes. A regulação dos negócios baseados em soluções inovadoras e disruptivas não acompanha 
+a velocidade de transformação desses negócios, então, essa ferramenta veio para auxiliar na 
+adequação das regras à nova realidade imposta por essas empresas, possibilitando que regras sejam 
+testadas em pequenos grupos antes que tenham alcance geral. 
+ 
+Existem limitações? Em geral essas limitações são estabelecidas pelos órgãos reguladores no 
+momento da abertura de editais para participação das empresas em programas que utilizam a 
+ferramenta. As limitações mais comuns são: definição de número máximo de clientes; volume 
+máximo a ser transacionado/administrado; perfil de cliente a ser atendido; produtos elegíveis. 
+  
+Como isso está hoje no Brasil? A Comissão de Valores Mobiliários (CVM), por exemplo, aprovou, 
+em maio de 2020, ato normativo sobre o tema, a Instrução CVM 626, que regulamentava a 
+constituição e o funcionamento do sandbox regulatório para o mercado de capitais brasileiro. A 
+Resolução CVM 29/2021 revogou a Instrução 626/2020 (essa mudança decorreu provavelmente de 
+uma adequação do instrumento normativo à luz do Decreto nº 10.139/2019). A Resolução CVM 
+29/2021 estabelece critérios mínimos de eligibilidade para participação no Sandbox, como: 
+atividade baseada em negócio inovador; capacidade técnica e financeira suficientes para 
+desenvolver a atividade pretendida; o modelo de negócio inovador não pode ser puramente 
+conceitual, devendo existir provas de conceito ou protótipos; e os administradores e sócios 
+
+ 
+ 
+ 
+ 
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+controladores da empresa não podem ter sido inabilitados ao exercício de cargos ou ter sido 
+condenados por crimes estabelecidos na norma (vide art. 5º da Resolução 29/2021). Suas regras se 
+assemelham às aplicadas, por exemplo, pelo Banco Central do Brasil (Resolução BCB nº 29, de 26 de 
+outubro de 2020) e pela Superintendência de Seguros Privados (Resolução CNSP nº 381, de 04 de 
+março de 2020). Cada instituição tem sua regulamentação própria. Recentemente, foi aprovada a 
+Lei Complementar 182/2021, Lei das startups e do empreendedorismo inovador, que dispõe sobre 
+os critérios para utilização dessa ferramenta pelas startups brasileiras de forma geral. Essa lei trata 
+do tema superficialmente, estabelecendo apenas que os órgãos e entidades da administração 
+pública com competência regulatório poderão estabelecer critérios para seleção ou qualificação do 
+regulado, além de duração e alcance da suspensão de incidência das normas e quais serão as normas 
+abrangidas.  
+ 
+Lei Complementar nº 182/2021 (Marco Legal da Startups) 
+Art. 2º [...] II - ambiente regulatório experimental (sandbox regulatório): conjunto de condições 
+especiais simplificadas para que as pessoas jurídicas participantes possam receber autorização 
+temporária dos órgãos ou das entidades com competência de regulamentação setorial para 
+desenvolver modelos de negócios inovadores e testar técnicas e tecnologias experimentais, 
+mediante o cumprimento de critérios e de limites previamente estabelecidos pelo órgão ou 
+entidade reguladora e por meio de procedimento facilitado. 
+ 
+CAPÍTULO V 
+DOS PROGRAMAS DE AMBIENTE REGULATÓRIO EXPERIMENTAL 
+(SANDBOX REGULATÓRIO)  
+ 
+Art. 11. Os órgãos e as entidades da administração pública com competência de regulamentação 
+setorial poderão, individualmente ou em colaboração, no âmbito de programas de ambiente 
+regulatório experimental (sandbox regulatório), afastar a incidência de normas sob sua 
+competência em relação à entidade regulada ou aos grupos de entidades reguladas.  
+ 
+§ 1º A colaboração a que se refere o caput deste artigo poderá ser firmada entre os órgãos e as 
+entidades, observadas suas competências.  
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+§ 2º Entende-se por ambiente regulatório experimental (sandbox regulatório) o disposto no inciso 
+II do caput do art. 2º desta Lei Complementar.  
+ 
+§ 3º O órgão ou a entidade a que se refere o caput deste artigo disporá sobre o funcionamento do 
+programa de ambiente regulatório experimental e estabelecerá:  
+ 
+I - os critérios para seleção ou para qualificação do regulado;  
+ 
+II - a duração e o alcance da suspensão da incidência das normas; e  
+ 
+III - as normas abrangidas.  
+ 
+Resolução de questões, revisão e comentários (Regulação). 
+ 
+MPF - 28 Concurso 
+ 
+63. As agências reguladoras foram criadas com a finalidade de normatizar os mercados econômicos 
+e equilibrar as relações entre os agentes, com fundamento na lei, na doutrina especializada e na 
+jurisprudência do Supremo Tribunal Federal, pode-se afirmar que: 
+ 
+a) A independência das agências reguladoras é mitigada pelo controle de juridicidade prévio 
+exercido pelas procuradorias, que são vinculadas à Advocacia-Geral da União; pela possibilidade de 
+reexame a posteriori de seus atos pelo Poder Judiciário; pela vinculação de seu poder normativo à 
+lei; e pelo controle financeiro realizado pelo Tribunal de Contas. 
+ 
+b) A autonomia financeira e administrativa das agencias se caracterizam pela liberdade de gestão, 
+sendo-lhes permitido arrecadar receitas próprias e organizar suas despesas, sem ingerência dos 
+Poderes Executivos ou Legislativo nos aspectos financeiros e contábeis das despesas relativas às 
+atividades meio e fim. 
+ 
+c) O sistema constitucional brasileiro não adota o princípio da deslegalização. Nesse sentido, o 
+Supremo Tribunal Federal declarou inconstitucional o poder normativo delegado às agências 
+
+ 
+ 
+ 
+ 
+ 
+ 
+20 
+www.g7juridico.com.br 
+ 
+reguladoras, impedindo-as de editar atos que normatizem obrigações a serem observadas pelos 
+entes que compõem o mercado regulado. 
+ 
+d) No plano federal, as agências reguladoras estão previstas no texto constitucional e foram 
+constituídas como autarquias, integrantes da administração direta, vinculadas à Presidência da 
+República, com subordinação hierárquica entre elas e o Ministério competente para tratar da 
+respectiva atividade. 
+ 
+Gabarito: A 
+ 
+Cespe – Cebraspe – TRF5 – 2015 
+ 
+QUESTÃO 39. Assinale a opção correta acerca do papel do Estado como agente regulador e da 
+competência para a atividade regulatória. 
+ 
+A. A regulação econômica exercida pelo Estado consiste na intervenção direta nos setores 
+econômicos considerados estratégicos para o desenvolvimento nacional, ora por meio de indução 
+(incentivo e planejamento), ora por meio de direção (fiscalização e controle). 
+ 
+B. Apenas duas agências reguladoras brasileiras possuem previsão constitucional específica: a 
+ANATEL e a ANP. 
+ 
+C. As empresas estatais que exercem atividade econômica em regime de monopólio sujeitam-se às 
+normas de regulação do setor correspondente, estando isentas, porém, da aplicação de 
+penalidades. 
+ 
+D. No Brasil, diferentemente das agencies do direito norteamericano, cujos atos não se submetem 
+ao judicial review, as agências reguladoras estão submetidas ao controle jurisdicional de seus atos, 
+da mesma forma que quaisquer outros órgãos estatais. 
+ 
+E. Predomina no Brasil a modalidade regulatória denominada autorregulação, na qual o agente 
+estatal assume as funções de normatização, fiscalização e fomento dos setores econômicos. 
+
+ 
+ 
+ 
+ 
+ 
+ 
+21 
+www.g7juridico.com.br 
+ 
+ 
+Gabarito: B 
+ 
+MPF – 31 Concurso (2025)  
+ 
+76. Sobre as Agências Reguladoras, examine os enunciados abaixo e assinale a opção correta:  
+ 
+I - As agências reguladoras são pessoas jurídicas de público, com natureza jurídica de autarquias 
+especiais, que se caracterizam pela autonomia administrativa e financeira, ausência de 
+subordinação hierárquica, mandato fixo e estabilidade de dirigentes, e devem atuar em estreita 
+cooperação com os órgãos de defesa da concorrência.  
+ 
+II - As normas gerais de proteção à ordem econômica são aplicáveis ao setor de telecomunicações, 
+sendo submetidos à aprovação do Conselho Administrativo de Defesa Econômica (CADE) os atos 
+envolvendo prestadora de serviço de telecomunicações, no regime público ou privado, que visem a 
+qualquer forma de concentração econômica, inclusive mediante fusão ou incorporação de 
+empresas, constituição de sociedade para exercer o controle de empresas ou qualquer forma de 
+agrupamento societário.  
+ 
+III - Apesar de inexistir no texto constitucional norma específica sobre as agências reguladoras, foi 
+prevista, expressamente, a criação de órgão regulador para o setor de telecomunicações, nas 
+competências da União (art. 21, XI), e para o petróleo (art. 177, § 2°, III). 
+ 
+IV - Dentre as atribuições da Agência Nacional de Energia Elétrica (ANEEL), destaca-se a de gerir os 
+contratos de concessão ou de permissão de serviços públicos de energia elétrica, de concessão de 
+uso de bem público, estabelecendo também a lei que a suspensão, por falta de pagamento, do 
+fornecimento de energia elétrica a consumidor que preste serviço público ou essencial à população 
+e cuja atividade sofra prejuízo será comunicada com antecedência de quinze dias ao Poder Público 
+local ou ao Poder Executivo Estadual.  
+ 
+(a) Somente a alternativa III é falsa.  
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+22 
+www.g7juridico.com.br 
+ 
+(b) Somente a alternativa IV é falsa.  
+ 
+(c) As alternativas I, II e III são falsas.  
+ 
+(d) Todas as alternativas são verdadeiras. 
+ 
+Gabarito: D  
+ 
+BLOCO 04 
+ 
+ÍNDICE  
+Leitura legislativa imprescindível (?!) 
+Aspectos gerais do sistema financeiro nacional 
+Conselho Monetário Nacional, BACEN e Instituições Financeiras 
+ 
+Leitura legislativa imprescindível (?!) 
+ 
+• 
+Lei 4.380/1964 (Sistema Financeiro de Habitação) 
+• 
+Lei 4.595/1964 (Lei do Sistema Financeiro Nacional) 
+• 
+Lei 4.728/1965 (Mercado de Capitais) 
+• 
+Decreto-Lei 73/1966 (Sistema Nacional de Seguros Privados) 
+• 
+Lei 6.024/1974 (Intervenção e Liquidação Extrajudicial de Instituições Financeiras). 
+• 
+Lei 6.385/1976 (Mercado de Valores Mobiliários e CVM). 
+• 
+Lei 6.404/1976 (Lei das SAs) 
+• 
+Decreto-Lei 2.312/1987 -Regime de Administração Especial Temporária – RAET. 
+• 
+Lei 9.447/1997 (responsabilidade dos controladores de instituições financeiras submetidas 
+ao regime interventivo). 
+• 
+Lei 10.214/2001 (Dispõe sobre o sistema de pagamentos) 
+• 
+Lei complementar nº 109/2001 (Dispõe sobre o regime de previdência complementar) 
+• 
+Lei 12.254/2009 (Lei que dispõe sobre o CNPC e cria a PREVIC) 
+• 
+Lei 13.506/2017 (processo administrativo sancionador do BACEN e da CVM). 
+• 
+Lei Complementar 179/2021 (objetivos e autonomia do BACEN). 
+
+ 
+ 
+ 
+ 
+ 
+ 
+23 
+www.g7juridico.com.br 
+ 
+• 
+Lei 14.286/2021 (dispõe sobre o mercado de câmbio e outros). 
+• 
+Lei 14.478/2022, de 21 de dezembro de 2022 (Lei do marco legal dos criptoativos). 
+ 
+São tantos textos normativos e tão pouca incidência histórica de questões sobre esses temas que 
+não se aconselha a leitura de todos os dispositivos, sobretudo em uma reta final, quando o tema 
+ainda não tinha sido estudado. De toda forma, as leis sublinhadas são aquelas mais propensas a 
+serem cobradas. 
+ 
+Aspectos gerais do Sistema Financeiro Nacional 
+ 
+Cuidado com o caráter equívoco do termo “financeiro”: 
+i. 
+Direito Financeiro e Ordem Econômica e Financeira (Sistema Financeiro Nacional). 
+ii. 
+Mercado Financeiro e de Capitais (Lei 4.728/1965) 
+iii. 
+Mercado financeiro como gênero, dentro dos quais fazem parte os mercados (i) de crédito, 
+(ii) monetário, (iii) cambial e (iv) de capitais. 
+iv. 
+Neste curso, será privilegiado o último sentido (mercado financeiro como gênero, dentro 
+do qual está o mercado de capitais). Em oposição ao mercado de capitais, para se referir 
+aos demais mercados regulados pelo CMN e pelo BACEN, será utilizada a expressão 
+“mercado bancário”. 
+v. 
+Sistema Financeiro Nacional parece ter sentido mais amplo do que o de “mercado 
+financeiro”, por englobar também seguros privados e previdência complementar 
+ 
+Dispositivos Constitucionais mais relevantes sobre o tema: 
+ 
+Art. 192. O sistema financeiro nacional, estruturado de forma a promover o desenvolvimento 
+equilibrado do País e a servir aos interesses da coletividade, em todas as partes que o compõem, 
+abrangendo as cooperativas de crédito, será regulado por leis complementares que disporão, 
+inclusive, sobre a participação do capital estrangeiro nas instituições que o integram. (lembrar que 
+todos os incisos foram revogados pela EC 40/2003). 
+ 
+ADI 2.591/DF e RE 286.963/MG: a exigência de lei complementar veiculada pelo art. 192 abrange 
+exclusivamente a regulamentação da estrutura do sistema financeiro. 
+
+ 
+ 
+ 
+ 
+ 
+ 
+24 
+www.g7juridico.com.br 
+ 
+ 
+Art. 164. A competência da União para emitir (art. 21, VII) moeda será exercida exclusivamente 
+pelo banco central.  
+ 
+§ 1º É vedado ao banco central conceder, direta ou indiretamente, empréstimos ao Tesouro 
+Nacional e a qualquer órgão ou entidade que não seja instituição financeira.  
+ 
+§ 2º O banco central poderá comprar e vender títulos de emissão do Tesouro Nacional, com o 
+objetivo de regular a oferta de moeda ou a taxa de juros. 
+ 
+Funções - O mercado financeiro cumpre as funções de (i) financiamento das atividades econômicas, 
+(ii) repartição dos riscos e (iii) redução dos custos de transação. 
+ 
+ 
+ 
+O Sistema Financeiro Nacional, na forma como hoje está estruturado, começou a ser moldado na 
+década de 1960, com a promulgação das Leis n° 4.595/1964 e n° 4.728/1965. A primeira, também 
+conhecida como “Lei do Sistema Financeiro”, extinguiu o Conselho da SUMOC – Superintendência 
+de Moeda e do Crédito, substituindo-o pelo Conselho Monetário Nacional – CMN (art. 2º da Lei 
+4.595/1964), e criou o Banco Central do Brasil - BACEN, a partir da transformação da SUMOC (art. 
+8º da Lei 4.595/1964), dispondo acerca da política monetária, bancária e creditícia do Governo 
+federal. A segunda trata do mercado de capitais no Brasil. Àquela época, nos termos do art. 1° da 
+
+ 
+ 
+ 
+ 
+ 
+ 
+25 
+www.g7juridico.com.br 
+ 
+Lei n°4.728/1965, tanto o “mercado financeiro”, quanto o “mercado de capitais” eram disciplinados 
+pelo CMN e fiscalizados pelo BACEN. 
+ 
+ 
+Na década de 1970, duas outras normas alterariam substancialmente a dinâmica do sistema 
+financeiro brasileiro, mais especificamente do mercado de capitais, a Lei n° 6.404/1976, que 
+disciplinou as sociedades anônimas, e a Lei n° 6.385/1976, que cria a Comissão de Valores 
+Mobiliários – CVM. A partir de então, funções de fiscalização do mercado de capitais, antes 
+atribuídas ao BACEN, passam à CVM. Aqui fica firmado o modelo de especialidade das instituições 
+financeiras: a separação básica, decorrente da legislação, ocorre entre as atividades de crédito e 
+de investimento, seguindo, neste particular, o Direito brasileiro, o modelo de organização do 
+sistema financeiro adotado nos Estados Unidos. 
+ 
+ 
+Para complementar a estrutura do sistema financeiro, existe o conjunto de entidades que cuidam 
+da atividade de seguros e da previdência complementar. 
+ 
+As atividades de seguro e de previdência complementar aberta (acessíveis a qualquer pessoa) 
+foram especificamente disciplinadas pelo Decreto-Lei 73/1966, o qual criou o CNSP – Conselho 
+Nacional de Seguros Privados e a SUSEP – Superintendência de Seguros Privados, vinculação ao 
+Ministério da Economia. 
+ 
+As atividades de previdência complementar fechada (acessíveis a empregados de empresa, grupo 
+de empresas, servidores, associados ou membros de pessoas jurídicas de caráter profissional, 
+classista ou setorial, nos termos do art. 31 da Lei Complementar nº 109/2001) estão previstas na Lei 
+12.154/2009, a qual dispõe sobre o Conselho Nacional de Previdência Complementar (CNPC) e cria 
+a Superintendência Nacional de Previdência Complementar – PREVIC, vinculação ao Ministério da 
+Previdência Social. Sobre o CNPC, vide ainda o Decreto nº 7.123/2010. 
+ 
+É importante compreender a segmentação do mercado financeiro: mercados de moeda, câmbio, 
+crédito e capitais.  
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+26 
+www.g7juridico.com.br 
+ 
+No mercado monetário são realizadas transferências de recursos a curtíssimo prazo, em regra com 
+prazo de um dia, entre as próprias instituições financeiras ou entre essas e o Banco Central. Verifica-
+se, pois, que é um mercado relacionado ao controle da liquidez da economia, caracterizado pela 
+intervenção direta do Banco Central, com a finalidade de conduzir a política monetária.  
+No mercado cambial, são negociadas as trocas de moedas estrangeiras por moeda nacional. 
+Participam desse mercado todos os agentes econômicos que realizam transações com o exterior, 
+ou seja, aqueles que têm recebimentos ou pagamentos a realizar em moeda estrangeira. Esse 
+mercado é regulado e fiscalizado pelo Banco Central do Brasil, que dele também participa para 
+execução de sua política cambial. Vide lei 14.286/2021 (dispõe sobre o mercado de câmbio e 
+outros). 
+ 
+O mercado de crédito, talvez o mais conhecido para a população em geral, é o segmento no qual as 
+instituições financeiras captam recursos dos agentes superavitários e os emprestam às pessoas 
+físicas ou jurídicas, sendo remuneradas pela diferença entre seu custo de captação e o que cobram 
+dos tomadores. Essa diferença é conhecida como spread. As instituições financeiras nesse mercado 
+têm como atividade principal a intermediação financeira propriamente dita. 
+ 
+ 
+Ocorre que o mercado de crédito é insuficiente para suprir as necessidades de financiamento de 
+todos os agentes econômicos. Isso pode ocorrer, por exemplo, quando determinada empresa 
+necessita de um volume de recursos muito superior ao que uma instituição financeira poderia, 
+sozinha, emprestar. Além disso, pode acontecer de os custos dos empréstimos no mercado de 
+crédito, em virtude dos riscos assumidos pelas instituições nas operações, serem demasiadamente 
+altos, de forma a inviabilizar os investimentos pretendidos. Isso ocorre, em regra, para 
+investimentos produtivos de duração mais longa, de valores mais altos e, que, portanto, envolvem 
+riscos maiores. Entretanto, esse tipo de investimento é essencial para o crescimento econômico. 
+Desenvolveu-se, assim, para atender essas finalidades, o mercado de capitais, também conhecido 
+como mercado de valores mobiliários. 
+ 
+O mercado de capitais se refere à realização de operações que não são de natureza creditícia 
+(dicotomia entre crédito e investimento), mas que buscam angariar recursos para as empresas, 
+basicamente, por meio de capital de risco, mediante a emissão e a distribuição pública de valores 
+mobiliários, dentre os quais se destacam as ações. Daí também ser conhecido por “mercado de 
+
+ 
+ 
+ 
+ 
+ 
+ 
+27 
+www.g7juridico.com.br 
+ 
+valores mobiliários” ou “mercado de ações”, registrando-se que o termo “mercado de ações” é 
+reducionista, porquanto não espelha de maneira adequada a gama de “produtos” abarcados pelo 
+conceito valores mobiliários conforme a legislação estabelece. 
+ 
+ 
+ 
+Lei 6385/1976, Art. 2o São valores mobiliários sujeitos ao regime desta Lei:  
+ 
+I - as ações, debêntures e bônus de subscrição;    
+ 
+II - os cupons, direitos, recibos de subscrição e certificados de desdobramento relativos aos valores 
+mobiliários referidos no inciso II;  
+ 
+III - os certificados de depósito de valores mobiliários;   
+ 
+IV - as cédulas de debêntures;     
+ 
+V - as cotas de fundos de investimento em valores mobiliários ou de clubes de investimento em 
+quaisquer ativos;     
+ 
+VI - as notas comerciais;      
+ 
+VII - os contratos futuros, de opções e outros derivativos, cujos ativos subjacentes sejam valores 
+mobiliários;     
+ 
+VIII - outros contratos derivativos, independentemente dos ativos subjacentes; e          
+ 
+IX - quando ofertados publicamente, quaisquer outros títulos ou contratos de investimento coletivo, 
+que gerem direito de participação, de parceria ou de remuneração, inclusive resultante de prestação 
+de serviços, cujos rendimentos advêm do esforço do empreendedor ou de terceiros. 
+ 
+CMN, Bacen e instituições financeiras 
+
+ 
+ 
+ 
+ 
+ 
+ 
+28 
+www.g7juridico.com.br 
+ 
+ 
+O CMN (hoje composto pelo Ministro da Fazenda; Ministro Planejamento, Orçamento e Gestão; e 
+pelo Presidente do BACEN, vide MP 1.158/2023). O art. 2º da Lei 4.595/1964 prevê que sua 
+finalidade é formular “a política de moeda e crédito”, com o objetivo do “progresso econômico e 
+social do país”, bem como o art. 3º estabelece os seguintes objetivos remanescentes (após a edição 
+da LC 179/2021) no incisos de IV a VII: IV - Orientar a aplicação dos recursos das instituições 
+financeiras, quer públicas, quer privadas; tendo em vista propiciar, nas diferentes regiões do País, 
+condições favoráveis ao desenvolvimento harmônico da economia nacional; V - Propiciar o 
+aperfeiçoamento das instituições e dos instrumentos financeiros, com vistas à maior eficiência do 
+sistema de pagamentos e de mobilização de recursos; VI - Zelar pela liquidez e solvência das 
+instituições financeiras; VII - Coordenar as políticas monetária, creditícia, orçamentária, fiscal e 
+da dívida pública, interna e externa. 
+ 
+Dois dispositivos tratam das competências do CMN: o art. 4º da Lei 4.585/1964 (mercado bancário) 
+e o art.3º da Lei 6.385/1976 (mercado de capitais). De uma maneira geral, essa competência é 
+normativa, nos termos do que foi decidido pelo STF na Adin 2.591/DF: “O Conselho Monetário 
+Nacional é titular de capacidade normativa – a chamada capacidade normativa de conjuntura – no 
+exercício da qual lhe incumbe regular, além da constituição e fiscalização, o funcionamento das 
+instituições financeiras, isto é, o desempenho de suas atividades no plano do sistema financeiro”. 
+ 
+O BACEN, criado pela Lei 4.595/1964, é autarquia federal integrante do Sistema Financeiro 
+Nacional. Antes de sua criação, a autoridade monetária nacional era desempenhada pela 
+Superintendência da Moeda e Crédito (SUMOC), pelo Banco do Brasil e pelo Tesouro Nacional. O 
+BACEN tem sede em Brasília e possui representações em Porto Alegre (RS), Curitiba (PR), São Paulo 
+(SP), Rio de Janeiro (RJ), Belo Horizonte (BH), Salvador (BA), Recife (PE), Fortaleza (CE) e Belém (PA). 
+O art. 1º da Lei 4.595/1964 prevê que “o sistema Financeiro Nacional, estruturado e regulado pela 
+presente Lei, será constituído: I – do Conselho Monetário Nacional; II – do Banco Central do Brasil; 
+III – do Banco do Brasil S.A.; IV – do Banco Nacional de Desenvolvimento Econômico; V – das 
+demais instituições financeiras públicas e privadas”. 
+ 
+Compete ao BACEN, nos termos do art. 9º a Lei 4.595/1964, executar as normas emanadas do CMN, 
+bem como cumprir com os seguintes objetivos: um fundamental, de assegurar a estabilidade de 
+
+ 
+ 
+ 
+ 
+ 
+ 
+29 
+www.g7juridico.com.br 
+ 
+preços, bem como os de zelar pela estabilidade e pela eficiência do sistema financeiro, suavizar 
+as flutuações do nível de atividade econômica e fomentar o pleno emprego (art. 1º da Lei 
+Complementar nº 179/2021).  
+ 
+Dentre as principais atribuições do BACEN, constam (exemplos extraídos do art. 10 da Lei 
+4.595/1964): (i) emitir moeda-papel e moeda metálica; (ii) receber os recolhimentos compulsórios 
+e, ainda, os depósitos voluntários à vista das instituições financeiras; (iii) realizar operações de 
+redesconto e empréstimo com instituições financeiras públicas e privadas; (iv) exercer o controle 
+do crédito sob todas as suas formas; (v) efetuar o controle dos capitais estrangeiros, nos termos da 
+lei; (vi) ser depositário das reservas oficiais de ouro e moeda estrangeira e de direitos especiais de 
+saque; (vii) exercer a fiscalização das instituições financeiras e aplicar as penalidades previstas; (viii) 
+conceder autorização às instituições financeiras, a fim de que possam: (viii.a) funcionar no País; 
+(viii.b) instalar ou transferir suas sedes, ou dependências, inclusive no exterior; (viii.c) ser 
+transformadas, fundidas, incorporadas ou encampadas; (viii.d) praticar operações de câmbio, 
+crédito real e venda habitual de títulos da dívida pública federal, estadual ou municipal, ações, 
+debêntures, letras hipotecárias e outros títulos de crédito ou mobiliários; (viii.e) ter prorrogados os 
+prazos concedidos para funcionamento; (viii.f) alterar seus estatutos; ou (viii.g) alienar ou, por 
+qualquer outra forma, transferir o seu controle acionário. 
+ 
+BLOCO 05 
+ 
+Instituições Financeiras - Lei 4595/1964 
+ 
+Art. 17. Consideram-se instituições financeiras, para os efeitos da legislação em vigor, as pessoas 
+jurídicas públicas ou privadas, que tenham como atividade principal ou acessória a coleta, 
+intermediação ou aplicação de recursos financeiros próprios ou de terceiros, em moeda nacional 
+ou estrangeira, e a custódia de valor de propriedade de terceiros. 
+ 
+Parágrafo único. Para os efeitos desta lei e da legislação em vigor, equiparam-se às instituições 
+financeiras as pessoas físicas que exerçam qualquer das atividades referidas neste artigo, de 
+forma permanente ou eventual. 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+30 
+www.g7juridico.com.br 
+ 
+Art. 18. As instituições financeiras somente poderão funcionar no País mediante prévia 
+autorização do Banco Central da República do Brasil ou decreto do Poder Executivo, quando 
+forem estrangeiras. 
+ 
+§ 1º Além dos estabelecimentos bancários oficiais ou privados, das sociedades de crédito, 
+financiamento e investimentos, das caixas econômicas e das cooperativas de crédito ou a seção 
+de crédito das cooperativas que a tenham, também se subordinam às disposições e disciplina 
+desta lei no que for aplicável, as bolsas de valores, companhias de seguros e de capitalização, as 
+sociedades que efetuam distribuição de prêmios em imóveis, mercadorias ou dinheiro, mediante 
+sorteio de títulos de sua emissão ou por qualquer forma, e as pessoas físicas ou jurídicas que 
+exerçam, por conta própria ou de terceiros, atividade relacionada com a compra e venda de ações 
+e outros quaisquer títulos, realizando nos mercados financeiros e de capitais operações ou 
+serviços de natureza dos executados pelas instituições financeiras. 
+ 
+§ 2º O Banco Central da República do Brasil, no exercício da fiscalização que lhe compete, regulará 
+as condições de concorrência entre instituições financeiras, coibindo-lhes os abusos com a 
+aplicação da pena (Vetado) nos termos desta lei. 
+ 
+§ 3º Dependerão de prévia autorização do Banco Central da República do Brasil as campanhas 
+destinadas à coleta de recursos do público, praticadas por pessoas físicas ou jurídicas abrangidas 
+neste artigo, salvo para subscrição pública de ações, nos termos da lei das sociedades por ações. 
+ 
+Instituições Financeiras - Lei 7.492/1986 
+ 
+Art. 1º Considera-se instituição financeira, para efeito desta lei, a pessoa jurídica de direito público 
+ou privado, que tenha como atividade principal ou acessória, cumulativamente ou não, a captação, 
+intermediação ou aplicação de recursos financeiros (Vetado) de terceiros, em moeda nacional ou 
+estrangeira, ou a custódia, emissão, distribuição, negociação, intermediação ou administração de 
+valores mobiliários. 
+ 
+Parágrafo único. Equipara-se à instituição financeira:   
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+31 
+www.g7juridico.com.br 
+ 
+I - a pessoa jurídica que capte ou administre seguros, câmbio, consórcio, capitalização ou qualquer 
+tipo de poupança, ou recursos de terceiros;  
+ 
+I-A - a pessoa jurídica que ofereça serviços referentes a operações com ativos virtuais, inclusive 
+intermediação, negociação ou custódia (Lei 14.478/2022, de 21 de dezembro de 2022, vacatio de 
+180 dias); 
+ 
+II - a pessoa natural que exerça quaisquer das atividades referidas neste artigo, ainda que de forma 
+eventual. 
+ 
+Fintechs 
+ 
+“Duas são as acepções mais comuns do termo fintech: os serviços financeiros prestados por meio 
+de tecnologias digitais e as empresas (embrionárias ou bancos tradicionais) que desenvolvem esses 
+serviços. O termo, ademais, não se restringe a uma área ou um serviço específico”.   
+ 
+“Os órgãos reguladores brasileiros adaptaram algumas regras para as novas realidades tecnológicas. 
+Trata-se da Instrução CVM 558/2017, que disciplina a atividade de Plataformas Eletrônicas de 
+Investimento Participativo e a oferta pública de valores mobiliários do modelo de negócios de equity 
+e debt-crowdfunding, e a Resolução 4.656/2018, que dispõe sobre a SCD – Sociedade de Crédito 
+Direto (modelo balance sheet) e a SEP – Sociedade de Empréstimo entre pessoas (modelo P2P)”.  
+ 
+“Observa-se, em face das fintechs no mundo, respostas regulamentares diversas, que variam em 
+virtude do tamanho do mercado e dos problemas possíveis já enfrentados em cada jurisdição, e da 
+opção de estimular, conter ou simplesmente ignorá-las. [...] Em linhas gerais, o levantamento 
+corrobora a afirmativa de que os reguladores no Brasil apresentam uma visão amigável diante das 
+fintechs”. 
+ 
+Vide: GOUVEIA, Marcus Freitas. FINTECHS: Respostas regulatórias brasileiras. Pub. 2020. 
+https://revistapgbc.bcb.gov.br/revista/issue/download/33/A2%20V.14%20-%20N.2 
+ 
+Shadow Banking 
+
+ 
+ 
+ 
+ 
+ 
+ 
+32 
+www.g7juridico.com.br 
+ 
+ 
+“Um dos fatores de amplificação da última crise financeira internacional foi a existência de ativos 
+financeiros escriturados fora do balanço dos bancos. Além disso, várias entidades, com pouca ou 
+nenhuma regulação, empreendiam intermediação financeira similar à bancária, mas ficavam “à 
+sombra” da regulação e da supervisão. Nesse contexto, surgiu o termo shadow banking system 
+para designar o conjunto de tais entidades e atividades”. 
+ 
+“A definição atualmente adotada por esses organismos estabelece o shadow banking como um 
+sistema de intermediação de crédito que envolve atividades e entidades fora do sistema bancário 
+tradicional. Por um lado, tais atividades podem ser complementares ou concorrentes às 
+desempenhadas pelo sistema bancário tradicional, ampliando o acesso ao crédito e provendo fontes 
+alternativas de investimento, contribuindo, dessa forma, para uma maior eficiência do mercado 
+financeiro. Por outro lado, o shadow banking pode ser fonte de risco sistêmico, por envolver, sem 
+a devida supervisão e regulação, riscos tipicamente bancários, tais como alavancagem, 
+transformações de maturidade e de liquidez e transferência de risco de crédito. Além disso, suas 
+conexões com os bancos podem implicar na transferência de riscos desse setor para o sistema 
+bancário tradicional, razão pela qual os organismos internacionais têm desenvolvido estudos e 
+recomendações com o objetivo de reduzir as oportunidades de arbitragem regulatória e de mitigar 
+a disseminação de riscos entre os diversos setores do sistema financeiro”. 
+ 
+“O perímetro regulatório brasileiro é bastante abrangente e as entidades identificadas no shadow 
+banking, inclusive em sua estimativa ampla, estão sob regulação e supervisão de autoridades com 
+jurisdição nacional, principalmente do CMN, da CVM e do próprio BCB”. 
+ 
+“Diferentemente de outros países, o shadow banking brasileiro compreende basicamente 
+entidades que são reguladas e supervisionadas pelo BCB e pela CVM. A regulação dessas 
+entidades segue as melhores práticas internacionais, demonstrando ser um eficiente mitigador 
+dos riscos potenciais do shadow banking, fato também verificável pela experiência empírica 
+durante as crises financeiras recentes”. 
+ 
+Vide: BACEN. Shadow Banking no Brasil, pub. 2015.  
+https://www.bcb.gov.br/content/publicacoes/ref/201503/RELESTAB201503-refC6P_1.pdf 
+
+ 
+ 
+ 
+ 
+ 
+ 
+33 
+www.g7juridico.com.br 
+ 
+ 
+ÍNDICE 
+Lei Complementar nº 179/2021, objetivos e autonomia do BACEN 
+Política Monetária 
+CVM e demais agentes que atuam no mercado de capitais 
+Resolução de questões 
+ 
+Lei Complementar nº 179/2021, objetivos e autonomia do BACEN 
+ 
+A Lei Complementar nº 179/2021 dispõe sobre a autonomia do BACEN e sobre o processo de 
+nomeação e exoneração de seu presidente e diretores. Segundo o seu art. 6º, o BACEN é uma 
+“autarquia de natureza especial caracterizada pela ausência de vinculação a Ministério, de tutela 
+ou de subordinação hierárquica, pela autonomia técnica, operacional, administrativa e financeira, 
+pela investidura a termo de seus dirigentes e pela estabilidade durante seus mandatos, bem como 
+pelas demais disposições constantes desta Lei Complementar ou de leis específicas destinadas à sua 
+implementação”. 
+ 
+Nos termos do art. 1º, o Banco Central do Brasil tem por objetivo fundamental assegurar a 
+estabilidade de preços e, sem prejuízo de seu objetivo fundamental, o Banco Central do Brasil 
+também tem por objetivos zelar pela estabilidade e pela eficiência do sistema financeiro, suavizar 
+as flutuações do nível de atividade econômica e fomentar o pleno emprego. Ainda, segundo o art. 
+2º, as metas de política monetária serão estabelecidas pelo Conselho Monetário Nacional, 
+competindo privativamente ao Banco Central do Brasil conduzir a política monetária necessária 
+para cumprimento das metas estabelecidas. 
+ 
+A diretoria do Banco Central é um colegiado composto por 9 (nove) membros, sendo um deles o 
+seu presidente, todos nomeados pelo Presidente da República entre brasileiros idôneos, de 
+reputação ilibada e de notória capacidade em assuntos econômico-financeiros ou com 
+comprovados conhecimentos que os qualifiquem para a função (art. 3º da LC 179/2021). Ao 
+presidente da República compete indicar e nomear o Presidente e os Diretores do Banco Central do 
+Brasil, após aprovação de seus nomes pelo Senado Federal (art. 4º da LC 179/2021). Os mandatos 
+foram previstos para um prazo de 04 (quatro) anos, de forma escalonada, com a possibilidade de 
+
+ 
+ 
+ 
+ 
+ 
+ 
+34 
+www.g7juridico.com.br 
+ 
+uma recondução e com início, de cada dois mandatos, em cada ano do mandato do presidente da 
+República. Assim o primeiro ano de governo terá o início do mandato de dois diretores, o segundo 
+ano de mais dois e, assim, sucessivamente, com a observância de que o presidente do BACEN terá 
+o mandato iniciado no terceiro ano do mandato do presidente (vide §§ 1º, 2º e 3º do art. 4º da LC 
+179/2021). 
+ 
+As hipóteses de exoneração estão expressamente previstas, nos seguintes termos: (i) a pedido; (ii) 
+no caso de acometimento de enfermidade que incapacite o titular para o exercício do cargo; (iii) 
+quando sofrerem condenação, mediante decisão transitada em julgado ou proferida por órgão 
+colegiado, pela prática de ato de improbidade administrativa ou de crime cuja pena acarrete, ainda 
+que temporariamente, a proibição de acesso a cargos públicos; e (iv) quando apresentarem 
+comprovado e recorrente desempenho insuficiente para o alcance dos objetivos do Banco Central 
+do Brasil (vide art. 5º e incisos). No caso da hipótese (iv), compete ao Conselho Monetário Nacional 
+submeter ao Presidente da República a proposta de exoneração, cujo aperfeiçoamento ficará 
+condicionado à prévia aprovação, por maioria absoluta, do Senado Federal. Em casos de vacância, 
+o respectivo mandato deve ser completado pelo novo nomeado, com a observância de que, na 
+vacância do presidente, ele será temporariamente substituído pelo diretor com mais tempo de 
+colegiado e, caso haja empate nesse critério, pelo mais idoso (vide §§2º e 3º do art. 5º da LC 
+179/2021). 
+ 
+Próximo mandato de presidente do BACEN: 2025 – 2028. 
+ 
+Vale mencionar que o STF validou a LC nº 179/2021. Questionava-se possível vício de iniciativa 
+(originada de um PL proposto por um senador), se a matéria não seria de iniciativa privativa do 
+Presidente da República. O STF, por maioria, entendeu que não houve vício (08 votos a 02). O art. 
+192 exige que o tema seja por lei complementar, mas não trata de iniciativa privativa do 
+presidente (ADI 6696).  
+ 
+Política Monetária 
+ 
+A moeda é elemento essencial de qualquer sistema financeiro e desempenha três funções: (i) meio 
+de pagamento (obrigatoriedade de o credor aceitar o pagamento realizado na moeda), (ii) unidade 
+
+ 
+ 
+ 
+ 
+ 
+ 
+35 
+www.g7juridico.com.br 
+ 
+de valor (preços e obrigações expressos em moeda) e (iii) reserva de valor (poupança e manutenção 
+do poder de compra). 
+A emissão da moeda compete ao BACEN, mas a sua mera impressão (ato de execução da ordem do 
+BACEN) é feita pela Casa da Moeda. 
+ 
+A política monetária está relacionada ao conjunto de medidas adotadas pelo Governo para controlar 
+a emissão de moedas e, assim, evitar a inflação. Quanto maior a quantidade de moedas em 
+circulação, maior tende a ser a inflação. 
+ 
+Alguns instrumentos de política monetária: 
+ 
+Depósitos compulsórios: obrigação das instituições financeiras depositarem no BACEN parte dos 
+valores recebidos dos seus clientes. A medida tem uma importante função de também garantir a 
+liquidez do sistema financeiro. Quanto maior o compulsório, menos dinheiro circula do mercado, 
+tende-se, portanto, a diminuir a inflação. Na época da COVID, para fomentar os investimentos, a 
+alíquota do depósito compulsório havia sido reduzida para 17%, mas hoje está em torno de 20% 
+para a maioria das operações (recursos à vista, a prazo e de depósito de poupança) vide 
+https://www.bcb.gov.br/content/estabilidadefinanceira/aliquotascompulsorios/Resumo_aliquota
+s_compuls%C3%B3rios.pdf, tabela atualizada em 23 de mai. 2024, acesso em 05 de set. 2024). 
+ 
+Open Markets: ou operações de mercados abertos (OMA), refere-se à negociação de compra ou 
+venda de títulos públicos no mercado. O BACEN negocia os títulos públicos emitidos pelo Tesouro 
+Nacional (art. 164, §2º da Constituição Federal). 
+ 
+Redesconto: operações de crédito que ocorrem entre o BACEN e as instituições financeiras com o 
+objetivo de resolver problemas pontuais de liquidez de curto prazo ou de fomentar linhas de crédito 
+específicas. 
+ 
+Controle de Taxa de Juros: O BACEN define a meta da taxa de juros básica da economia, Selic (que 
+significa Sistema Especial de Liquidação e Custódia), por meio de um dos seus órgãos, o COPOM – 
+Comitê de Política Monetária (formado pelo presidente do BACEN e seus diretores). Cuidado para 
+não confundir com a meta da inflação, estabelecida pelo CMN. 
+
+ 
+ 
+ 
+ 
+ 
+ 
+36 
+www.g7juridico.com.br 
+ 
+ 
+Moedas virtuais e a lei do marco legal dos criptoativos, Lei 14.478/2022, de 21 de dezembro de 
+2022 (vacatio de 180 dias). 
+ 
+Art. 3º Para os efeitos desta Lei, considera-se ativo virtual a representação digital de valor que pode 
+ser negociada ou transferida por meios eletrônicos e utilizada para realização de pagamentos ou 
+com propósito de investimento, não incluídos: 
+ 
+I - moeda nacional e moedas estrangeiras; 
+ 
+II - moeda eletrônica, nos termos da Lei nº 12.865, de 9 de outubro de 2013; * 
+ 
+III - instrumentos que provejam ao seu titular acesso a produtos ou serviços especificados ou a 
+benefício proveniente desses produtos ou serviços, a exemplo de pontos e recompensas de 
+programas de fidelidade; e 
+ 
+IV - representações de ativos cuja emissão, escrituração, negociação ou liquidação esteja prevista 
+em lei ou regulamento, a exemplo de valores mobiliários e de ativos financeiros. 
+ 
+Parágrafo único. Competirá a órgão ou entidade da Administração Pública federal definido em ato 
+do Poder Executivo estabelecer quais serão os ativos financeiros regulados, para fins desta Lei. 
+ 
+* Lei 12.865/2013. Art. 6º [...] VI - moeda eletrônica - recursos armazenados em dispositivo ou 
+sistema eletrônico que permitem ao usuário final efetuar transação de pagamento.  
+ 
+O Decreto nº 11.563, de 13 de junho de 2023 estabeleceu o BACEN como responsável para 
+regulamentar a referida Lei. 
+ 
+Autoridade Bancária Europeia sobre moeda virtual: "a representação digital de valor que não foi 
+emitida por um banco central ou por uma autoridade pública (utilização de criptografia), nem é 
+necessariamente atrelada à moeda fiat, mas é aceita por pessoas físicas e jurídicas como forma de 
+pagamento e pode ser transferida, armazenada e trocada eletronicamente" 
+
+ 
+ 
+ 
+ 
+ 
+ 
+37 
+www.g7juridico.com.br 
+ 
+ 
+Moeda virtual difere da moeda eletrônica. 
+ 
+CVM e demais agentes que atuam no mercado de capitais 
+ 
+A Comissão de Valores Mobiliários (CVM) foi criada pela Lei nº 6.385/1976, como ente 
+responsável por disciplinar, normatizar e fiscalizar a atuação das companhias abertas, dos 
+intermediários financeiros e dos investidores. Trata-se, nos termos do art. 5º da referida lei, de 
+uma entidade autárquica em regime especial, vinculada ao Ministério da Fazenda (atual Ministério 
+da Economia), com personalidade jurídica e patrimônio próprios, dotada de autoridade 
+administrativa independente, ausência de subordinação hierárquica, mandato fixo e estabilidade 
+de seus dirigentes, e autonomia financeira e orçamentária. Sua sede é no Rio de Janeiro, mas possui 
+também superintendências em São Paulo e em Brasília. Além da Lei 6.385/1976, a própria Lei das 
+SAs., Lei nº 6.404/1976, é importante para compreender a atuação da CVM. 
+ 
+A CVM é administrada por um Presidente e quatro diretores, todos nomeados pelo Presidente da 
+República, depois de aprovação do Senado, dentre pessoas de reputação ilibada e reconhecida 
+competência na matéria de mercado de capitais, para mandatos de 05 (cinco) anos, sendo vedada 
+a recondução, apenas podendo perder o mandato por renúncia, condenação judicial transitada em 
+julgado ou processo administrativo disciplinar (art. 6º da Lei 6.385/1976). 
+ 
+O art. 8º da Lei 6.385/1976 estabelece as competências da CVM: I - regulamentar, com observância 
+da política definida pelo Conselho Monetário Nacional, as matérias expressamente previstas nesta 
+Lei e na lei de sociedades por ações; II - administrar os registros instituídos por esta Lei; III - fiscalizar 
+permanentemente as atividades e os serviços do mercado de valores mobiliários, de que trata o Art. 
+1º, bem como a veiculação de informações relativas ao mercado, às pessoas que dele participem, e 
+aos valores nele negociados; IV - propor ao Conselho Monetário Nacional a eventual fixação de 
+limites máximos de preço, comissões, emolumentos e quaisquer outras vantagens cobradas pelos 
+intermediários do mercado; V - fiscalizar e inspecionar as companhias abertas dada prioridade às 
+que não apresentem lucro em balanço ou às que deixem de pagar o dividendo mínimo obrigatório. 
+Fazem parte ainda do mercado de capitais: 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+38 
+www.g7juridico.com.br 
+ 
+As (i) sociedades anônimas abertas (cujos valores mobiliários são admitidos à negociação na bolsa 
+ou no mercado de balcão, art. 22 da Lei 6.385/1976). As (ii) Bolsas de valores e de mercadorias e 
+futuros e (iii) Entidades de balcão, ambientes de negociação de títulos e valores mobiliários. São 
+constituídas na forma de associação civil ou sociedades anônimas e dotadas de autorregulação. Os 
+(iv) agentes de custódia são especializados para receber títulos em depósito e administrá-los, em 
+nome próprio, mas no interesse do depositário. As (v) distribuidoras e as (vi) corretoras atuam nas 
+operações. Enquanto as primeiras tem por objeto distribuir emissão de valores mobiliários, como 
+agentes da companhia emissora ou por conta própria, as corretoras operam nas bolsas, adquirindo 
+ou vendendo títulos. Os (vii) investidores institucionais são aqueles que pelo seu porte e por sua 
+atividade, operam com grandes volumes de recursos, tais como fundos de pensão, fundos de 
+investimentos, sociedades seguradoras e sociedades de capitalização. Por fim, vale mencionar os 
+(viii) auditores independentes, que são registrados pela CVM e auditam as companhias abertas e as 
+instituições que integram o sistema de distribuição e intermediação de valores.  
+ 
+Resolução de questões, revisão e comentários (Sistema Financeiro Nacional) 
+ 
+MPF 29 Concurso 
+ 
+62. A Comissão De Valores Mobiliários – CVM é um órgão regulador do estado, dotado de 
+personalidade jurídica própria, vinculada ao ministério da fazenda. Sobre a CVM, assinale a 
+alternativa correta:  
+ 
+a) ( ) A Comissão de Valores Mobiliários possui sede em Brasília, Distrito Federal, tem jurisdição em 
+todo o território nacional e pode abrir, manter e fechar representações em outras partes do país.  
+ 
+b) ( ) Não compete à CVM a fiscalização e inspeção de companhias de capital aberto, sendo tal 
+competência do Conselho Monetário Nacional.  
+ 
+c) ( ) A CVM poderá examinar e extrair cópias de registros contábeis, livros ou documentos, inclusive 
+programas eletrônicos e arquivos magnéticos, ópticos ou de qualquer outra natureza, bem como 
+papéis de trabalho de auditores independentes, devendo tais documentos ser mantidos em perfeita 
+ordem e estado de conservação pelo prazo mínimo de cinco anos.  
+
+ 
+ 
+ 
+ 
+ 
+ 
+39 
+www.g7juridico.com.br 
+ 
+ 
+d) ( ) Por ter atuação exclusiva, é vedado à CVM a criação de comissões especiais, em que possam 
+participar outras pessoas, que não aquelas incluídas nos quadros de funcionários do órgão. 
+ 
+Gabarito: C 
+ 

@@ -1,0 +1,537 @@
+DIREITO CONSTITUCIONAL – MARCELO NOVELINO
+Aula 09
+
+DIREITO CONSTITUCIONAL – MARCELO NOVELINO
+Aula 06
+
+www.g7juridico.com.br
+CONTROLE CONCENTRADO-ABSTRATO
+1) Aspectos introdutórios; 
+2) Legitimidade ativa;
+3) Parâmetro;
+4) Objeto;
+5) Participação de órgãos e entidades;
+6) Liminar;
+7) Decisão de mérito.
+
+www.g7juridico.com.br
+3) Parâmetro 
+(TJ/BA 2019)
+- “Causa de pedir aberta” (“cognição aberta”) 
+(TJ/DFT 2015).
+
+www.g7juridico.com.br
+- STF - ADI 2.396/MC: “[...] 4. ADIN. Cognição 
+aberta. O Tribunal não está adstrito aos fundamentos 
+invocados 
+pelo 
+autor, 
+podendo 
+declarar 
+a 
+inconstitucionalidade por fundamentos diversos dos 
+expendidos na inicial”;
+- STF - ADI 3.576/RS: “[...] ALEGAÇÃO DE OFENSA 
+AO ART. 155, § 2º, XII, G, DA CONSTITUIÇÃO 
+FEDERAL. INOCORRÊNCIA. CAUSA DE PEDIR 
+ABERTA. ART. 167, IV, DA CARTA MAGNA.” 
+
+www.g7juridico.com.br
+I) ADI e ADC
+- Norma formalmente constitucional; 
+II) ADPF
+ 
+- “Preceito fundamental”.
+
+www.g7juridico.com.br
+4) Objeto
+(FGV - TJ/PR 2021, TJ/ES 2023 e TJ/MS 2023)
+- Pedido: regra da adstrição; 
+- STF - ADI 2.182/DF: “1. Questão de ordem: pedido 
+único de declaração de inconstitucionalidade formal 
+de 
+lei. 
+Impossibilidade 
+de 
+examinar 
+a 
+constitucionalidade material.”
+
+www.g7juridico.com.br
+- Exceções: 
+ 
+I) interdependência; 
+ 
+II)  inconstitucionalidade consequente;
+- STF – ADI 4.451 MC-REF/DF: “[...] 8. Suspensão 
+de eficácia do inciso II do art. 45 da Lei 9.504/1997 e, 
+por arrastamento, dos § 4º e § 5º do mesmo artigo, 
+incluídos pela Lei 12.034/2009.” 
+
+www.g7juridico.com.br
+III) Revogação por ato de semelhante conteúdo;
+- STF – ADI 3.147-ED/PI: “A derrogação do ato 
+normativo 
+originalmente 
+atacado 
+(Decreto 
+11.435/2004 do Estado do Piauí) não impede a 
+formulação de juízo de inconstitucionalidade do ato 
+superveniente com semelhante conteúdo (Decreto 
+11.248/2006) e, como o anterior, afrontoso à Súmula 
+Vinculante/STF 2.” 
+
+www.g7juridico.com.br
+Perspectivas:
+- Material;
+- Temporal;
+- Espacial.
+
+www.g7juridico.com.br
+ADI e ADC
+– CRFB/88, Art. 102. Compete ao Supremo Tribunal 
+Federal, precipuamente, a guarda da Constituição, 
+cabendo-lhe: I - processar e julgar, originariamente: 
+a)
+a ação direta de inconstitucionalidade de lei 
+ou ato normativo federal ou estadual e a ação 
+declaratória de constitucionalidade de lei ou ato 
+normativo federal;
+
+www.g7juridico.com.br
+ADPF
+(FGV - TJ/SC 2022)
+– Lei 9.882/99, Art. 1º. A argüição prevista no § 
+1º do art. 102 da Constituição Federal será proposta 
+perante o Supremo Tribunal Federal, e terá por 
+objeto 
+evitar 
+ou 
+reparar 
+lesão 
+a 
+preceito 
+fundamental, resultante de ato do Poder Público.
+
+www.g7juridico.com.br
+Parágrafo único. Caberá também argüição de 
+descumprimento de preceito fundamental:
+I 
+- 
+quando 
+for 
+relevante 
+o 
+fundamento 
+da 
+controvérsia 
+constitucional 
+sobre 
+lei 
+ou 
+ato 
+normativo 
+federal, 
+estadual 
+ou 
+municipal, 
+incluídos os anteriores à Constituição.
+
+www.g7juridico.com.br
+Perspectiva material
+ADI e ADC
+- Definição; 
+- STF - ADI 4.049 MC/DF: “[...] a lei não precisa de 
+densidade normativa para se expor ao controle 
+abstrato de constitucionalidade, devido a que se trata 
+de ato de aplicação primária da Constituição. Para 
+esse tipo de controle, exige-se densidade normativa 
+apenas para o ato de natureza infralegal”.
+
+www.g7juridico.com.br
+- Não são admitidos como objeto de ADC e ADI:
+I) Atos tipicamente regulamentares; 
+II) Normas constitucionais originárias;
+III) Lei/norma de efeitos concretos já exauridos;
+IV) Lei com eficácia suspensa pelo Senado;
+V) Leis temporárias;
+VI) Normas revogadas (FGV - TJ/SC 2022);
+VII) Norma declarada inconstitucional pelo Pleno.
+
+www.g7juridico.com.br
+ADPF
+- Definição;
+- Não são admitidos como objeto de ADPF:
+ 
+I) Atos tipicamente regulamentares; 
+ 
+II) Normas constitucionais originárias;
+ 
+III) Súmulas comuns e vinculantes;
+ 
+IV) Propostas de emendas à Constituição;
+ 
+V) Decisões judiciais transitadas em julgado.
+
+www.g7juridico.com.br
+ADPF pode ter o veto como objeto?
+- STF – ADPF 1 QO/RJ (3.2.2000): “8. No processo 
+legislativo, o ato de vetar, por motivo de 
+inconstitucionalidade ou de contrariedade ao 
+interesse público, e a deliberação legislativa de 
+manter ou recusar o veto, qualquer seja o motivo 
+desse juízo, compõem procedimentos que se hão 
+de reservar à esfera de independência dos 
+Poderes Políticos em apreço...
+
+www.g7juridico.com.br
+[...] 9. Não é, assim, enquadrável, em princípio, o 
+veto, devidamente fundamentado, pendente de 
+deliberação política do Poder Legislativo – que pode, 
+sempre, mantê-lo ou recusá-lo, – no conceito de ‘ato 
+do Poder Público’, para os fins do art. 1º, da Lei nº 
+9882/1999. Impossibilidade de intervenção antecipada 
+do Judiciário,– eis que o projeto de lei, na parte 
+vetada, não é lei, nem ato normativo, – poder que a 
+ordem jurídica, na espécie, não confere ao Supremo 
+Tribunal Federal, em via de controle concentrado.”
+
+www.g7juridico.com.br
+- STF – ADPF 714/DF, 715/DF e 718/DF (13.2.2021): 
+[...] “3. Novo veto, após sanção parcial, contra 
+dispositivo 
+anteriormente 
+sancionado, 
+que 
+determinava a utilização de máscaras em presídios. 
+4. Admissibilidade de ADPF contra veto por 
+inconstitucionalidade. 
+5. 
+Impossibilidade 
+de 
+arrependimento ao veto.”
+
+www.g7juridico.com.br
+- STF – ADPF 893/DF (21.6.2022): [...] “4. 
+Ultrapassado o prazo de 15 (quinze) dias do art. 
+66, § 1º, da Constituição, o texto do projeto de lei 
+é, necessariamente, sancionado (art. 66, § 3º), e 
+o poder de veto não pode mais ser exercido. O 
+fato de o veto extemporâneo ter sido mantido na 
+forma do art. 66, § 4º, da Constituição não altera 
+a conclusão pela sua inconstitucionalidade. O ato 
+apreciado pelo Congresso Nacional nem sequer 
+poderia ter sido praticado.”
+
+www.g7juridico.com.br
+ADPF pode ter como objeto leis já revogadas?
+- STF – ADI 2.028/DF: “[...] por coerência com os 
+precedentes do Tribunal, as ações diretas ora em 
+exame devem ser conhecidas como Ações de 
+Arguição 
+de 
+Descumprimento 
+de 
+Preceito 
+Fundamental, já que estas admitem a impugnação 
+de atos normativos já revogados...”.
+
+www.g7juridico.com.br
+Perspectiva temporal
+ADC e ADI
+- Normas posteriores ao parâmetro;
+Admite-se como objeto norma anterior à EC 
+3/93?
+
+www.g7juridico.com.br
+- STF – ADC 1/DF: “O TRIBUNAL CONHECEU EM 
+PARTE DA AÇÃO E, NESSA PARTE, JULGOU-A 
+PROCEDENTE, 
+PARA 
+DECLARAR, 
+COM 
+OS 
+EFEITOS VINCULANTES PREVISTOS NO § 2º DO 
+ART. 102 DA CONSTITUIÇÃO FEDERAL, NA 
+REDAÇÃO DA EMENDA CONSTITUCIONAL Nº 
+03/93, A CONSTITUCIONALIDADE DOS ARTS. [...] 
+TODOS DA LEI COMPLEMENTAR Nº 70, DE 
+30.12.1991.
+
+www.g7juridico.com.br
+ADPF 
+(FGV - TJ/MG 2022)
+- 
+Normas 
+anteriores 
+ou 
+posteriores 
+ao 
+parâmetro (Lei 9.882/99, art. 1º, p.ú., I).
+
+www.g7juridico.com.br
+Perspectiva espacial
+ADC 
+- Lei ou ato normativo federal;
+ADI 
+- Lei ou ato normativo federal e estadual;
+ADPF 
+- Ato do poder público federal, estadual ou municipal 
+(FGV - TJ/SC 2022 e TJ/MG 2022).
+
+www.g7juridico.com.br
+ADI pode ter como objeto lei ou ato normativo 
+do Distrito Federal?
+ 
+- Súmula 642/STF: Não cabe ação direta de 
+inconstitucionalidade de lei do Distrito Federal 
+derivada 
+da 
+sua 
+competência 
+legislativa 
+municipal. 
+
+www.g7juridico.com.br
+5) Participação de órgãos e entidades
+5.1) “Amicus curiae”;
+5.2) Procurador-Geral da República;
+5.3) Advogado-Geral da União.
+
+www.g7juridico.com.br
+5.1) “Amicus curiae”
+- Base normativa; (TJ/MS 2020)
+- Papel;
+- Natureza; (TJ/DFT 2015)
+- Admissibilidade;
+- Formas de manifestação.
+
+www.g7juridico.com.br
+Requisitos
+- P. C. Subjetivo: 
+ 
+I.1) relevância da matéria; ou
+ 
+I.2) especificidade do tema objeto da demanda; ou
+ 
+I.3) repercussão social da controvérsia; 
+ 
+ 
+II) representatividade adequada do postulante;
+- P. C. Objetivo: 
+ 
+I) relevância matéria;
+ 
+II) representatividade do postulante.
+
+www.g7juridico.com.br
+III) Pertinência temática
+- STF – ADI 3.931/DF: “[...] 3. Ademais, as razões da 
+Requerente não infirmam o fundamento da decisão ora 
+impugnada, no sentido de que ‘a decisão a ser proferida 
+nesta ação direta de inconstitucionalidade em nada 
+afetará a atuação profissional, a situação financeira 
+ou as prerrogativas inerentes aos juízes da Justiça 
+do Trabalho’. Tanto se mostra bastante para afastar 
+não apenas a utilidade processual de sua intervenção 
+no caso, como também eventual fundamento jurídico a 
+amparar a pretensão.”
+
+www.g7juridico.com.br
+Prazo para ingresso
+- STF - RE 597.064/RJ: “[...] hodiernamente, o prazo 
+para admissão dessa intervenção anômala passou a 
+ser a liberação do feito pelo relator para julgamento 
+em plenário ou a apresentação em mesa em caso de 
+julgamento de medida cautelar. 
+Todavia, excepcionalmente, mesmo após a liberação 
+pelo relator, admite-se, em casos pontuais, que se 
+permita essa intervenção tendo em vista a relevância 
+da questão discutida e a representatividade da 
+entidade postulante.”
+
+www.g7juridico.com.br
+Principais diferenças
+I) Postulantes 
+- Lei 9.868/99, Art. 7º. Não se admitirá intervenção 
+de terceiros no processo de ação direta de 
+inconstitucionalidade. 
+[...]
+§ 2º. O relator, considerando a relevância da matéria 
+e a representatividade dos postulantes, poderá, por 
+despacho irrecorrível, admitir, observado o prazo 
+fixado no parágrafo anterior, a manifestação de 
+outros órgãos ou entidades.
+
+www.g7juridico.com.br
+- STF - RE 597.064/RJ: “[...] 4.  Não assiste razão ao 
+pleito de XXX, que requerem admissão na condição de 
+amici curiae. É que os requerentes são pessoas 
+físicas, terceiros concretamente interessados no feito, 
+carecendo do requisito de representatividade inerente à 
+intervenção prevista pelo art. 7º, § 2º, da Lei nº 9.868, 
+de 10.11.1999, o qual, aliás, é explícito ao admitir 
+somente a manifestação de outros “órgãos ou 
+entidades” como medida excepcional aos processos 
+objetivos de controle de constitucionalidade.”
+
+www.g7juridico.com.br
+- CPC/2015, Art. 138. O juiz ou o relator, 
+considerando 
+a 
+relevância 
+da 
+matéria, 
+a 
+especificidade do tema objeto da demanda ou a 
+repercussão social da controvérsia, poderá, por 
+decisão irrecorrível, de ofício ou a requerimento das 
+partes ou de quem pretenda manifestar-se, solicitar 
+ou admitir a participação de pessoa natural ou 
+jurídica, órgão ou entidade especializada, com 
+representatividade adequada, no prazo de 15 
+(quinze) dias de sua intimação.
+
+www.g7juridico.com.br
+II) Interposição de recurso 
+(TJ/BA 2019)
+- CPC/2015, Art. 138, § 1º. A intervenção de que trata o 
+caput não implica alteração de competência nem 
+autoriza a interposição de recursos, ressalvadas a 
+oposição de embargos de declaração e a hipótese 
+do § 3º;
+§ 3º. O amicus curiae pode recorrer da decisão que 
+julgar o incidente de resolução de demandas 
+repetitivas.
+
+www.g7juridico.com.br
+- STF – RE 602.584 AgR/DF (17.10.2018): “É 
+irrecorrível a decisão denegatória de ingresso, no 
+feito, como amicus curiae.” (Info 920)
+- Fundamentos:
+ 
+(i) Ratio essendi da participação (não é parte, mas 
+agente colaborador);
+ 
+(ii) Vontade democrática exposta na legislação 
+processual que disciplina a matéria;
+ 
+(iii) Possíveis prejuízos ao andamento dos 
+trabalhos. 
+
+www.g7juridico.com.br
+- STF – ADI 3.615 ED/PB: “1. A jurisprudência 
+deste Supremo Tribunal é assente quanto ao não-
+cabimento de recursos interpostos por terceiros 
+estranhos à relação processual nos processos 
+objetivos de controle de constitucionalidade. [...] 3. 
+Precedentes. 4. Embargos de declaração não 
+conhecidos.”
+
+www.g7juridico.com.br
+- STF – ADI 70 AgR/PA (4.7.2022): “Ementa: Agravo 
+regimental em ação direta de inconstitucionalidade por 
+omissão. Direito Constitucional e Processual Civil. 
+Pedido de ingresso na qualidade de amicus curiae 
+indeferido por decisão do relator. Irrecorribilidade. Não 
+conhecimento do agravo. 1. É irrecorrível a decisão 
+na qual o relator indefere pedido de ingresso de 
+amicus curiae na ação. Precedentes. 2. Agravo 
+regimental do qual não se conhece.”
+
+www.g7juridico.com.br
+5.2) Procurador-Geral da República
+- CRFB/88, Art. 103, § 1º. O Procurador-Geral da 
+República deverá ser previamente ouvido nas ações de 
+inconstitucionalidade e em todos os processos de 
+competência do Supremo Tribunal Federal.
+- “Custos constitutionis”;
+O PGR pode apresentar parecer em sentido 
+contrário ao da inicial? (MP/BA 2015)
+
+www.g7juridico.com.br
+5.3) Advogado-Geral da União
+- CRFB/88, Art. 103, § 3º. Quando o Supremo 
+Tribunal Federal apreciar a inconstitucionalidade, 
+em tese, de norma legal ou ato normativo, citará, 
+previamente, o Advogado-Geral da União, que 
+defenderá o ato ou texto impugnado.
+
+www.g7juridico.com.br
+- “Defensor legis”;
+- Lei ou ato normativo federal ou estadual;
+- Não é obrigado a defender: 
+ 
+I) tese jurídica inconstitucional; 
+ 
+II) ato contrário ao interesse da União; 
+ 
+III) ato cuja defesa seja inviável.
+
+www.g7juridico.com.br
+6) Liminar
+6.1) Quórum;
+6.2) Eficácia objetiva e subjetiva;
+6.3) Eficácia temporal.
+
+www.g7juridico.com.br
+6.1) Quórum
+- Regra: 
+ 
+- Maioria absoluta (8 presentes);
+- Exceções:
+ 
+ 
+
+www.g7juridico.com.br
+ADC
+- Lei 9.868/99, Art. 21. O Supremo Tribunal Federal, 
+por decisão da maioria absoluta de seus membros, 
+poderá deferir pedido de medida cautelar na ação 
+declaratória de constitucionalidade, consistente na 
+determinação de que os juízes e os Tribunais 
+suspendam o julgamento dos processos que 
+envolvam a aplicação da lei ou do ato normativo 
+objeto da ação até seu julgamento definitivo.
+
+www.g7juridico.com.br
+- Lei 9.868/99, Art. 22. A decisão sobre a 
+constitucionalidade ou a inconstitucionalidade da lei 
+ou do ato normativo somente será tomada se 
+presentes na sessão pelo menos oito Ministros.
+
+www.g7juridico.com.br
+- STF - ADC 48 MC/DF, Rel.
+Min. Roberto 
+Barroso: “[...] Diante do exposto, defiro a cautelar 
+para determinar a imediata suspensão de todos os 
+feitos que envolvam a aplicação dos artigos 1º, 
+caput, 2º, §§ 1º e 2º, 4º, §§ 1º e 2º, e 5º, caput, da 
+Lei 11.442/2007. Determino, por fim, a inclusão do 
+processo em pauta, para referendo da cautelar e 
+concomitante julgamento do mérito pelo Plenário do 
+Supremo Tribunal Federal.”
+
+www.g7juridico.com.br
+- STF - ADC 54 MC/DF, Rel. Min. Marco Aurélio: “[...] 3. 
+Convencido da urgência da apreciação do tema, aciono os 
+artigos 10 da Lei nº 9.868/1999, 5º, § 1º, da Lei nº 
+9.882/1999 e 21, inciso V, do Regimento Interno e defiro a 
+liminar para, reconhecendo a harmonia, com a Constituição 
+Federal, do artigo 283 do CPP, determinar a suspensão de 
+execução de pena cuja decisão a encerrá-la ainda não 
+haja transitado em julgado, bem assim a libertação 
+daqueles que tenham sido presos, ante exame de 
+apelação, 
+reservando-se 
+o 
+recolhimento 
+aos 
+casos 
+verdadeiramente 
+enquadráveis 
+no 
+artigo 
+312 
+do 
+mencionado diploma processual.”

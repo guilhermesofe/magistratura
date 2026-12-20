@@ -1,0 +1,1241 @@
+ 
+ 
+ 
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+DISCIPLINAS COMPLEMENTARES 
+DIREITO ECONÔMICO 
+FERNANDO OLIVEIRA  
+AULA 4 
+________________________________________________________________________________ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Tema: Direito de Concorrência  
+ 
+Sumário 
+Resolução de questões, revisão e comentários (Direito da Concorrência) 
+Leitura legislativa imprescindível 
+Introdução 
+ 
+GATT. OMC 
+ 
+Práticas desleais de comércio: dumping e subsídios desleais 
+Instrumentos de Defesa Comercial - Sistema de Solução de Controvérsias (SSC) da OMC 
+Instrumentos de Defesa Comercial - Instrumentos internos 
+Disciplina de medidas de salvaguarda 
+Mercosul - Introdução 
+Aspectos Gerais e estrutura institucional do MERCOSUL (Tratado de Assunção, 1991, e Protocolo de Ouro Preto, 1994). 
+Solução de Controvérsias do MERCOSUL (Protocolo de Olivos, 2002). 
+Resolução de questões, revisão e comentários - Ordem Econômica Internacional 
+ 
+ 
+ 
+BLOCO 01 
+ 
+Índice do bloco  
+ 
+• 
+Resolução de questões, revisão e comentários (Direito da Concorrência) 
+ 
+Resolução de questões, revisão e comentários (Módulo 02 – Direito da Concorrência) 
+
+ 
+ 
+ 
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+ 
+MPF 29 Concurso 
+65. EM RELAÇÃO AO CONSELHO ADMINISTRATIVO DE DEFESA ECONÔMICA – CADE E AO SISTEMA 
+BRASILEIRO DE DEFESA DA CONCORRÊNCIA – SBDC, ASSINALE A ALTERNATIVA CORRETA:  
+a) ( ) O CADE é formado exclusivamente pelo Tribunal Administrativo de Defesa Econômica e pelo 
+Departamento de Estudos Econômicos.  
+b) ( ) O CADE é uma autarquia federal, com sede no Distrito Federal, vinculada ao Ministério do 
+Planejamento, Orçamento e Gestão.  
+c) ( ) A Superintendência-Geral, um dos órgãos do CADE, será gerido por um Superintendente Geral, 
+que terá como uma de suas atribuições, a solicitação ao Departamento de Estudos Econômicos de 
+estudos e pareceres técnicos. 
+d) ( ) O Ministério Público Federal não dispõe qualquer meio de manifestação em processos 
+administrativos que corram junto ao CADE, por este ser um órgão autônomo. 
+  
+Gabarito: C 
+ 
+Comentários:  
+a) Incorreta – o CADE tem também a Superintendência-Geral 
+b) Incorreta – o CADE é vinculado ao Ministério da Justiça  
+c) Correta 
+d) Incorreta – o MPF tem meios de manifestação em processos administrativos que corram junto 
+ao CADE.  
+ 
+MPF 30 Concurso 
+61. SEGUNDO A LEI Nº 12.529/2011, QUE ESTRUTURA O SISTEMA BRASILEIRO DE DEFESA DA 
+CONCORRÊNCIA, RELATIVAMENTE AO CONSELHO ADMINISTRATIVO DE DEFESA ECONÔMICA – 
+CADE, ASSINALE A ALTERNATIVA INCORRETA: 
+a) ( ) O Tribunal Administrativo, órgão judicante, tem como membros um Presidente e seis 
+Conselheiros escolhidos dentre cidadãos com mais de 30 (trinta) anos de idade, de notório saber 
+jurídico ou econômico e reputação ilibada, nomeados pelo Presidente da República, depois de 
+aprovados pelo Senado Federal. 
+
+ 
+ 
+ 
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+b) ( ) O CADE tem em sua estrutura uma Superintendência-Geral, cujo Superintendente-Geral será 
+escolhido dentre cidadãos com mais de 30 (trinta) anos de idade, de notório saber jurídico ou 
+econômico e reputação ilibada, nomeado pelo Presidente da República, depois de aprovado pelo 
+Senado Federal. 
+c) ( ) O CADE terá um Departamento de Estudos Econômicos, dirigido por um Economista-Chefe, a 
+quem incumbirá elaborar estudos e pareceres econômicos, de ofício ou por solicitação do Plenário, 
+do Presidente, do Conselheiro-Relator ou do Superintendente-Geral, zelando pelo rigor e 
+atualização técnica e científica das decisões do órgão, cujo Economista-Chefe será nomeado pelo 
+Presidente da República, depois de aprovado pelo Senado Federal, dentre cidadãos brasileiros com 
+mais de 30 (trinta) anos de idade, de notório conhecimento econômico e reputação ilibada. 
+d) ( ) Funcionará junto ao CADE Procuradoria Federal Especializada, à qual compete, dentre outras 
+atribuições, dar execução judicial às decisões da Superintendência-Geral e do Tribunal, além de 
+manter o Presidente do Tribunal, os Conselheiros e o Superintendente-Geral informados sobre o 
+andamento das ações e medidas judiciais, cujo Procurador-Chefe será nomeado pelo Presidente da 
+República, depois de aprovado pelo Senado Federal, dentre cidadãos brasileiros com mais de 30 
+(trinta) anos de idade, de notório conhecimento jurídico e reputação ilibada. 
+ 
+Gabarito: C – a última parte da alternativa (dentre cidadãos brasileiros com mais de 30 (trinta) anos 
+de idade, de notório conhecimento econômico e reputação ilibada) está incorreta, porque não se 
+aplica ao Chefe de DE. 
+ 
+MPF - 30 Concurso 
+62. NO ÂMBITO DO CONTROLE DE CONCENTRAÇÕES EXERCIDO PELO CONSELHO ADMINISTRATIVO 
+DE DEFESA ECONÔMICA – CADE, EM RELAÇÃO AS ASSERTIVAS A SEGUIR, VERIFIQUE A(S) 
+CORRETA(S): 
+ 
+I - Para os efeitos de submissão ao Cade pelas partes envolvidas na operação dos atos de 
+concentração econômica, é considerado realizado um ato de concentração quando: I - 2 (duas) ou 
+mais empresas anteriormente independentes se fundem; II - 1 (uma) ou mais empresas adquirem, 
+direta ou indiretamente, por compra ou permuta de ações, quotas, títulos ou valores mobiliários 
+conversíveis em ações, ou ativos, tangíveis ou intangíveis, por via contratual ou por qualquer outro 
+meio ou forma, o controle ou partes de uma ou outras empresas; III - 1 
+
+ 
+ 
+ 
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+(uma) ou mais empresas incorporam outra ou outras empresas; ou IV - 2 (duas) ou mais empresas 
+celebram contrato associativo, consórcio ou joint venture. 
+II - É considerado ato de concentração a celebração de consórcio quando destinado à licitação 
+promovida pela Administração Pública direta e indireta e aos contratos delas decorrentes. 
+III - O controle dos atos de concentração será posterior, devendo ser comunicado ao CADE no prazo 
+máximo de 240 (duzentos e quarenta) dias após a realização da operação. 
+IV - Considera-se grupo econômico, para fins de cálculo dos faturamentos constantes no artigo 88 
+da Lei nº 12.529/2011, as empresas que estejam sob controle comum, interno ou externo. 
+ 
+Das afirmativas acima, estão corretas: 
+a) ( ) apenas I, II e III. 
+b) ( ) apenas I, II e IV. 
+c) ( ) apenas I e IV. 
+d) ( ) apenas II e IV. 
+ 
+ Gabarito: C 
+ 
+Comentários:  
+I – Correta – Art. 90 da Lei nº 12.529/2011 
+II – Incorreta – Art. 90, Parágrafo único, Lei nº 12.529/2011. Não serão considerados atos de 
+concentração, para os efeitos do disposto no art. 88 desta Lei, os descritos no inciso IV do caput, 
+quando destinados às licitações promovidas pela administração pública direta e indireta e aos 
+contratos delas decorrentes. 
+III – Incorreta - Art. 88. § 2º O controle dos atos de concentração de que trata o caput deste artigo 
+será prévio e realizado em, no máximo, 240 (duzentos e quarenta) dias, a contar do protocolo de 
+petição ou de sua emenda. 
+IV – Correta  
+ 
+MPF 30 Concurso 
+64. SOBRE A AÇÃO DE REPARAÇÃO DE DANOS CONCORRENCIAIS, ASSINALE A ALTERNATIVA 
+INCORRETA: 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+a) ( ) O artigo 47 da Lei nº 12.529/2011 prevê a possibilidade de ser buscada a reparação de danos 
+concorrenciais pelas práticas que constituam infração à Ordem Econômica. 
+b) ( ) A penalidade por infração à Ordem Econômica imposta pelo CADE possui natureza 
+sancionatória, enquanto a ação de reparação por danos concorrenciais possui natureza reparatória. 
+c) ( ) A ação de reparação por danos concorrenciais pode ser proposta pelos prejudicados, por si ou 
+pelos legitimados referidos no artigo 82 da Lei nº 8.078/1990 (p. ex., Ministério Público, União, 
+Estados, Municípios, Distrito Federal etc.). 
+d) ( ) A ação de reparação por danos concorrenciais somente pode ser proposta após a decisão final 
+condenatória do CADE que reconheça a infração à Ordem Econômica. 
+ 
+Gabarito: D  
+ 
+MPF 30 Concurso 
+65. QUANTO AO ILÍCITO DE CARTEL, EM RELAÇÃO AS ASSERTIVAS A SEGUIR, VERIFIQUE A(S) 
+CORRETA(S): 
+ I - Segundo o entendimento do Tribunal do CADE, devido às características extrinsecamente 
+danosas, a prática de cartel necessita da análise do mercado relevante especificamente atingido 
+pelo exercício abusivo de poder de mercado das empresas envolvidas, por não se tratar de ilícito de 
+efeitos “per se”. 
+II - Prevendo o artigo 46, § 4º, da Lei nº 12.529/2011, que na hipótese de o fato objeto da ação 
+punitiva da Administração também constituir crime, a prescrição será regida pelo prazo previsto na 
+lei penal, subsumindo-se a formação de cartel ao tipo penal do artigo 4º, incisos I e II, da Lei nº 
+8.137/1990, crime para o qual é prevista a pena de reclusão de no mínimo 2 (dois) e no máximo 5 
+(cinco) anos, a pretensão punitiva administrativa, a teor do artigo 109 do Código Penal, prescreverá 
+no prazo de 12 (doze) anos. 
+III - Podem responder pelo ilícito de cartel as pessoas físicas ou jurídicas de direito público ou  
+privado, bem como quaisquer associações de entidades ou pessoas, constituídas de fato ou de 
+direito, ainda que temporariamente, com ou sem personalidade jurídica, mesmo que exerçam 
+atividade sob regime de monopólio legal. 
+IV - As diversas formas de infração da Ordem Econômica implicam a responsabilidade da empresa, 
+e nesta hipótese não haverá responsabilidade solidária de seus dirigentes ou administradores. 
+ Das afirmativas acima, estão corretas: 
+
+ 
+ 
+ 
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+a) ( ) apenas I, II e III. 
+b) ( ) apenas I, II e IV. 
+c) ( ) apenas II, III e IV. 
+d) ( ) apenas II e III. 
+ 
+Gabarito: D 
+ 
+Comentários: 
+I – Incorreta – O cartel tipificado na Lei n.º 8.137/90 é crime de mera conduta, sendo suficiente para 
+sua caracterização a conjugação da intenção do agente (dolo) com a formação do acordo – 
+independentemente do resultado ou, antes, independentemente da possibilidade de que se alcance 
+o resultado (factibilidade). 
+II – Correta  
+III – Correta 
+IV – Incorreta  
+ 
+TRF 2 – 2017 
+Quanto ao acordo de leniência no âmbito Conselho Administrativo de Defesa Econômica – CADE, 
+marque a opção correta: 
+ A) O acordo de leniência pode resultar em redução da pena, mas não em extinção da punibilidade 
+da sanção administrativa a ser imposta à pessoa jurídica colaboradora.  
+B) É inviável o acordo de leniência se a autoridade administrativa já dispõe de prova sobre a 
+ocorrência da infração investigada.  
+C) A pessoa jurídica que pretenda qualificar-se para o acordo não pode ser a líder da conduta 
+infracional a ser revelada.  
+D) A pessoa jurídica que pretenda qualificar-se deve ser a primeira a fazê-lo com relação à infração 
+noticiada ou sob investigação. 
+E) O acordo pode resultar em extinção da pena administrativa, mas não em extinção da punibilidade 
+relativa a crime contra a ordem econômica.  
+ 
+Gabarito: D 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+BLOCO 02 
+ 
+Índice do bloco 
+ 
+• 
+Leitura legislativa imprescindível 
+• 
+Introdução 
+ 
+• 
+GATT. OMC 
+ 
+• 
+Práticas desleais de comércio: dumping e subsídios desleais 
+ 
+Leitura legislativa imprescindível  
+ 
+o Acordo de Marrakesh (Decreto 1.355/1994), criação da OMC. 
+ 
+o GATT 1947 (pelo menos). 
+ 
+o Lei 9.019/1995 que dispõe sobre “a aplicação dos direitos previstos no Acordo Antidumping 
+e no Acordo de Subsídios e Direitos Compensatórios, e dá outras providências”. O Decreto 
+nº 1.488/1995 trata das medidas de salvaguarda. O Decreto nº 8.058/2013 regulamenta 
+“os procedimentos administrativos relativos à investigação e à aplicação de medidas 
+antidumping”. E o Decreto nº 10.839/2021, que “regulamenta os procedimentos 
+administrativos relativos à investigação de existência de subsídios e à aplicação de medidas 
+compensatórias”. 
+ 
+o Tratado de Assunção (1991), que criou o MERCOSUL, incorporado ao Direito brasileiro pelo 
+Decreto 350/1991, e o Protocolo de Ouro Preto (1994), incorporado ao Direito brasileiro 
+pelo Decreto 1.901/1996. 
+ 
+o Protocolo de Olivos, Decreto 4.982/2004. 
+ 
+São tantos textos normativos e tão pouca incidência histórica de questões sobre esses temas que 
+não se aconselha a leitura dos dispositivos, sobretudo em uma reta final, quando o tema ainda não 
+
+ 
+ 
+ 
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+tinha sido estudado. De toda forma, as leis sublinhadas são aquelas que se acredita mais propensas 
+a serem cobradas. 
+ 
+Introdução  
+ 
+ 
+Preliminarmente, é importante compreender que, neste momento, algumas das premissas que 
+fundamentam a Ordem Econômica Mundial estão sendo colocadas em xeque pelos Estados Unidos, 
+um dos países mais ricos do mundo, sobretudo o livre comércio mundial preconizado pela OMC. 
+Fala-se até na tentativa da reconfiguração da Ordem Econômica Mundial, a partir do chamado 
+“Acordo de Mar-a-Lago” (tentativa de reestruturação do comércio global e as relações 
+monetárias), referência à residência do presidente Donald Trump na Flórida. 
+ 
+Semelhantemente à noção de Ordem Econômica nacional, cujos pilares foram construídos já no 
+século XX, em decorrência de problemas verificados no Estado Liberal, os quais acarretaram uma 
+maior intervenção no Estado na atividade econômica dos agentes privados, de modo a limitá-la e 
+direcioná-la, a Ordem Econômica Internacional foi moldada em meados do século XX, sobretudo 
+por decorrência das duas Grandes Guerras mundiais, nas quais questões econômicas foram 
+determinantes para levar as nações aos conflitos. Com a finalidade de evitar que os mesmos 
+problemas voltassem a ocorrer (tais como imperialismo e totalitarismo), foram criados diversos 
+organismos internacionais que moldaram o que chamamos hoje de “Ordem Econômica 
+Internacional”: conjunto de regras, princípios e instituições que buscam prestigiar a liberdade 
+comercial e econômica no plano internacional, bem como criar instrumentos de ajuda às 
+economias necessitadas, a fim de evitar que novas crises acarretem novos conflitos.  Hoje é difícil 
+imaginar um período em que não fosse regulado o comércio entre fronteiras, os blocos econômicos, 
+a moeda e o crédito, bem como as nações necessitadas não tivessem onde buscar empréstimos 
+para superar períodos de crise e instabilidade. 
+ 
+Alguns dos pilares dessa Ordem Internacional, como o Fundo Monetário Internacional (FMI) e o 
+Banco Internacional de Reconstrução e Desenvolvimento (Bird), conhecido como Banco Mundial, 
+foram criados em 1944, no Acordo de Bretton Woods (conferência realizada nesta cidade, no 
+Estado de New Hampshire, Estados Unidos, que reuniu 730 delegados de 44 países, o Brasil entre 
+
+ 
+ 
+ 
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+eles, para discutir formas de reconstrução do capitalismo mundial), antes mesmo do fim da Segunda 
+Guerra. Uma terceira instituição que, segundo o acordo de Bretton Woods, deveria ser criada em 
+1947, seria a Organização Internacional do Comércio (OIC). A Organização das Nações Unidas 
+(ONU), criada em 1945, foi a base política da ordem internacional do pós-Segunda Guerra. 
+ 
+O FMI foi concebido em Bretton Woods e formalmente criado no final de 1945, estando sediado 
+em Washington. Tem por objetivo a administração do Sistema Monetário Internacional (SMI) 
+surgido após a Segunda Guerra mundial. Estão dentre as atribuições do FMI: promover a 
+cooperação monetária internacional; facilitar a expansão e o equilíbrio do comércio internacional; 
+promover a estabilidade cambial; acompanhar o estabelecimento de um sistema de pagamentos 
+multilateral, eliminando restrições o comércio exterior; promover temporariamente os recursos do 
+fundo a países membros, mediante garantias adequadas, a fim de que possam equilibrar os 
+respectivos balanços de pagamento; e reduzir desequilíbrios fiscais e monetários dos países 
+membros.  
+ 
+Apenas para lembrar que são identificadas as seguintes fases no SMI: (i) Fase do padrão-ouro, que 
+durou até a Primeira Guerra mundial, na qual o ouro era elemento nuclear do SMI; (ii) Fase do 
+padrão ouro-câmbio, na qual os termos de referência seriam o ouro e outra moeda, como o dólar 
+e a libra-esterlina, com prevalência do ouro-dólar após a Segunda Guerra; e, por fim, (iii) o padrão 
+dólar norte-americano, que tem esse dólar como referência para conversão de moedas. 
+ 
+Já o Banco Mundial, também sediado em Washington, foi formado a partir do Bird, mas expandiu-
+se para um grupo associado de cinco instituições de desenvolvimento (BIRD, CFI – Corporação 
+Financeira Internacional de 1956, AID – Associação Internacional de Desenvolvimento de 1960, 
+CIADI – Centro Internacional para Arbitragem e Disputas sobre Investimentos e MIGA – Agência 
+Multilateral de Garantia de Investimentos). Originalmente, seus empréstimos ajudaram a 
+reconstruir países devastados pela Segunda Guerra Mundial. Com o tempo, o foco mudou da 
+reconstrução para o desenvolvimento, com grande ênfase na infraestrutura, como represas, redes 
+elétricas, sistemas de irrigação e estradas.  
+ 
+GATT e OMC 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+Ainda em Bretton Woods, estabeleceu-se que seria criada a OIC (Organização Internacional do 
+Comércio) em 1947, com o objetivo precípuo de regular o comércio mundial. Contudo, divergências 
+entre os Estados Unidos e os países europeus impediram que este ente fosse criado. No lugar da 
+OIC, foi assinado em 1947 o GATT (General Agreement on Tariffs and Trade ou, em português, 
+Acordo Geral sobre Tarifas e Comércio), em vigor desde 1948. O seu objetivo é expandir o comércio 
+mundial por meio da redução de barreiras alfandegárias. A Organização Mundial do Comércio 
+(OMC) foi criada somente por meio de acordo assinado em Marrakesh, em 15 de abril de 1994 
+(incorporado no Brasil pelo Decreto 1.355/1994), como resultado final da chamada “Rodada 
+Uruguai” (1986-1993), com a finalidade de auxiliar no cumprimento do GATT. 
+ 
+Observe-se que houve um histórico de quase 50 anos em que o GATT subsistiu sem a OMC. Neste 
+período, existiram diversas rodadas de negociações do GATT, a citar: (i) 1947, Genebra, sobre 
+tarifas; (ii) 1949, Annecy, sobre tarifas; (iii) 1951, Torquay, sobre tarifas; (iv) Genebra, 1956, sobre 
+tarifas; (v) 1960 – 1961, Dillon, sobre tarifas; (vi) 1964 – 1967, rodada Kennedy, sobre tarifas e 
+medidas antidumping; (vii)  1973 – 1979, rodada Tóquio, sobre Barreiras Tarifárias e não tarifárias, 
+primeiras negociações sobre barreiras não-tarifárias, celebração de acordos plurilaterais e criação 
+da “Cláusula de Habilitação”; e (viii) 1986 – 1993, rodada Uruguai (quando foi criada a OMC), sobre 
+barreiras tarifárias e não tarifárias, serviços, direitos de propriedade intelectual, solução de 
+controvérsias e agricultura. 
+ 
+Fala-se que a OMC, que tem sede em Genebra, na Suiça, sucedeu ao GATT. Mas, na verdade, a 
+denominação GATT expressava duas coisas distintas: um órgão e um tratado. O órgão, GATT, foi 
+sendo aparelhado ao longo do tempo, a fim de dar uma estrutura mínima para fins de cumprimento 
+do acordo, também denominado de GATT. A OMC substituiu essa estrutura orgânica, mas o GATT, 
+tratado, continua em vigor, sendo o principal repositório de normas que regem o comércio 
+mundial. O GATT, órgão, não tinha personalidade jurídica, ao contrário do que ocorre com a OMC. 
+ 
+É importante conhecer algumas regras do GATT e, como ponto de partida, deve-se ter em mente 
+que, por este ser um acordo que visa privilegiar o livre comércio, suas regras, em tese, terão o 
+condão de promover a isonomia entre os países. Serão abordadas aqui as 05 (cinco) consideradas 
+mais importantes: (i) Nação Mais Favorecida (com destaque para uma de suas exceções, a 
+
+ 
+ 
+ 
+ 
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+“cláusula de habilitação”), (ii) Tratamento Nacional, (iii) Lista de Concessões, (iv) Transparência e 
+(v) Eliminação das Restrições Quantitativas. 
+ 
+O GATT adota o princípio da Nação Mais Favorecida, ou seja, um favorecimento alfandegário 
+oferecido a uma nação deve ser extensível aos demais países signatários do acordo. Isso consta já 
+no art. I do GATT 1947. Há aqui uma lógica de “não discriminação”: o país contratante deve tratar 
+igualmente todos os outros, ou seja, ao fazer um acordo de concessão a um determinado parceiro 
+comercial, esse deve se estender a todos os parceiros membros do GATT. Esse princípio da Nação 
+Mais Favorecida não é absoluto e admite exceções, como os as uniões aduaneiras e as zonas de livre 
+comércio, bem como a Cláusula de Habilitação (“Enabling Clauses”). A Cláusula de Habilitação 
+consiste na decisão das partes contratantes do GATT, adotada por ocasião da Rodada Tóquio 
+(1979), através da qual é permitido celebrar acordos regionais ou gerais entre países em 
+desenvolvimento com a finalidade de reduzir ou eliminar mutuamente as travas a seu comércio 
+recíproco, excetuando-se da aplicação do princípio consagrado no Artigo I do GATT. Esta Cláusula 
+denominou-se "de Habilitação" porque seus dispositivos não impunham uma obrigação de acordar 
+um tratamento diferenciado e mais favorável, mas permitiam às partes contratantes adotar tais 
+medidas.  
+ 
+Outra cláusula famosa do GATT é o art. III, relacionado ao Tratamento Nacional. Aqui também existe 
+uma lógica de “não discriminação”: os países signatários do GATT não podem discriminar produtos 
+importados após esses produtos terem ingressado no mercado doméstico. Em síntese, a regra é, no 
+mercado doméstico, não diferenciar produtos nacionais e estrangeiros. 
+ 
+A Lista de Concessões, prevista no art. II, constitui a relação de produtos e tarifas que devem ser 
+aplicadas entre partes contratantes e funciona como parâmetro para que os benefícios ali 
+constantes sejam estendidos aos demais países. Há, ainda, regra específica de transparência no art. 
+X, que obriga, por parte de cada país, a publicação de todos os regulamentos e demais medidas 
+relacionadas ao comércio. 
+ 
+Por fim, vale à pena comentar aqui o art. XI, que trata da Eliminação das Restrições Quantitativas. 
+O GATT admite a cobrança de tarifas aduaneiras para a importação de produtos (o dispositivo ora 
+comentado, por exemplo, admite a instituição de direitos alfandegários, como impostos e outras 
+
+ 
+ 
+ 
+ 
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+taxas), embora busque torná-las mais reduzidas entre os países. O que não são admitidas, em regra, 
+são as cotas e as barreiras não-tarifárias. Por exemplo, não é admissível que determinado país limite 
+a importação de uma quantidade “x” de determinado produto em seu território. O que é admitido, 
+e não configura uma restrição quantitativa, é a adoção de “cotas tarifárias”: a depender da 
+quantidade importada, poderá haver uma variação nos valores de tarifas pagas na alfândega. 
+Observe-se que as cotas tarifárias não proíbem ou restringem a importação, mas tão somente 
+submetem essas importações a tarifas variáveis conforme a quantidade introduzida no país. 
+ 
+BLOCO 03 
+ 
+Índice do bloco  
+ 
+• 
+Continuação bloco 02 – Práticas desleais de comércio: dumping e subsídios desleais  
+• 
+Instrumentos de Defesa Comercial - Sistema de Solução de Controvérsias (SSC) da OMC  
+• 
+Instrumentos de Defesa Comercial - Instrumentos internos 
+ 
+Práticas desleais de comércio: dumping e subsídios desleais. 
+ 
+O dumping não é a única prática desleal de comércio internacional, mas talvez seja a mais 
+conhecida. Certamente é a mais confundida. É comum associarem a prática de dumping ao preço 
+predatório, infração de defesa da concorrência. Há até editais de concursos públicos que inserem, 
+no contexto da Defesa da Concorrência e do CADE, o dumping. 
+ 
+Contrariamente do que se possa imaginar, o dumping não está diretamente relacionado à venda de 
+um produto abaixo do preço de custo. O artigo VI do GATT assim define este ilícito: “produtos de 
+um país são introduzidos no comércio de outro país por menos do que o valor normal dos produtos, 
+deve ser condenado se causar ou ameaçar dano material a uma indústria estabelecida no território 
+de um contratante ou atrasa materialmente o estabelecimento de uma indústria nacional”. O 
+critério, portanto, é o do “valor normal do produto”. 
+ 
+E considera-se valor normal o preço efetivamente praticado para o produto similar nas operações 
+mercantis normais, que o destinem a consumo interno do país exportador (art. 8º do Decreto 
+
+ 
+ 
+ 
+ 
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+8.058/2013). O dumping até pode ser praticado com o produto sendo vendido abaixo do seu preço 
+de custo, mas não é esse exatamente o critério analisado (e sim o de preço normal, praticado no 
+mercado interno do exportador) para configuração desse ilícito. 
+ 
+ 
+Atente-se, ainda, que será considerado dumping a introdução de um produto no mercado 
+doméstico brasileiro, a um preço de exportação inferior ao seu valor normal, mesmo que essa 
+importação ocorra sob a modalidade de drawback (art. 7º do Decreto 8.058/2013). Mas o que é 
+drawback? É um regime aduaneiro de isenção ou suspensão de impostos, concedido 
+especialmente para insumos importados que serão utilizados na fabricação de produtos 
+destinados à exportação. Caso essa importação ocorra por preço abaixo do chamado “preço 
+normal”, pode-se cogitar a prática de dumping. 
+ 
+Além do dumping, outra prática comercial que pode ser considerada desleal e gerar medidas 
+compensatórias são os chamados subsídios, previstos no art. XVI da GATT.  Em síntese, subsídio é 
+qualquer forma de proteção concedida pelo Estado, das rendas ou sustentação dos preços, que 
+tenha, direta ou indiretamente, por efeito elevar as exportações de um produto (subsídio às 
+exportações) ou reduzir importações desse mesmo produto (subsídio na forma de ajuda interna a 
+produtos concorrentes). O GATT estabelece que as partes contratantes que concedem um subsídio 
+têm a obrigação de notificá-lo à OMC, o que na prática não costuma ocorrer. Os subsídios 
+acionáveis, ou seja, aqueles passíveis de aplicação de medidas compensatórias, são os chamados 
+subsídios específicos, que são os destinados a uma empresa ou indústria, ou a um grupo de 
+empresas ou indústrias, localizada em região geográfica delimitada situada na jurisdição da 
+autoridade outorgante (Vide arts. 11 e 14 do Decreto nº 10.839/2021). 
+ 
+Instrumentos de Defesa Comercial – Sistema de Solução de Controvérsias (SSC) da OMC 
+ 
+O Sistema de Solução de Controvérsias (SSC) da OMC tem permitido, ao longo dos anos, definir o 
+alcance dos acordos que compõem o acervo normativo da OMC, contribuindo, dessa forma, para 
+conferir maior segurança e transparência ao funcionamento da Organização. O órgão da OMC 
+competente para administrar o SSC é o Órgão de Solução de Controvérsias (OSC).  
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+Somente os Membros da OMC – isto é, Estados, territórios aduaneiros autônomos e determinadas 
+organizações internacionais (caso da União Europeia) – podem participar desse mecanismo, sendo 
+o recurso vedado a outros atores, como empresas, pessoas físicas e organizações não-
+governamentais. 
+ 
+ O objetivo maior do sistema é reforçar a observância das normas comerciais multilaterais e a 
+adoção de práticas compatíveis com os acordos negociados. Esse objetivo prevalece sobre o 
+propósito de punir Membros pela adoção de práticas consideradas incompatíveis com as regras da 
+OMC. Assim, o sistema permite, a qualquer momento, a solução do conflito por meio de acordo 
+entre as partes em contenda. 
+ 
+O SSC é um mecanismo obrigatório para os membros da OMC, sem necessidade de acordos 
+adicionais para firmar a jurisdição daquela organização internacional em matéria de conflitos 
+relativos a seus acordos. 
+ 
+O SSC apresenta as seguintes características: 
+ 
+(i) abrangência: os procedimentos previstos no mecanismo aplicam-se a todas as controvérsias 
+apresentadas com base nos chamados “acordos abrangidos” da OMC, isto é: a) Acordo de 
+Marraqueche; b) acordos multilaterais que cobrem o comércio de bens, o comércio de serviços e os 
+aspectos dos direitos de propriedade intelectual relacionados ao comércio (Anexo 1 do Acordo de 
+Marraqueche); c) o próprio Entendimento sobre Solução de Controvérsias (Anexo 2 do Acordo de 
+Marraqueche); e d) acordos plurilaterais (Anexo 4 do Acordo de Marraqueche), em controvérsias 
+nas quais tanto o Membro demandante quanto o demandado sejam signatários do respectivo 
+acordo plurilateral; 
+ 
+(ii) automaticidade: foi estabelecida uma jurisdição “quase obrigatória”, com base na regra do 
+consenso negativo, a qual estabelece que somente não será estabelecido painel se todos os 
+Membros votarem contra o estabelecimento, inclusive o demandante. Do mesmo modo, só não 
+será adotado um relatório se todos votarem contra sua adoção, inclusive o Membro vencedor na 
+disputa. 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+(iii) duplo grau de jurisdição: criação de um órgão revisor permanente dos relatórios dos painéis, 
+denominado Órgão de Apelação (“OA”), que representa a existência de um duplo grau de jurisdição 
+no âmbito do SSC da OMC; 
+ 
+(iv) exequibilidade: existência de meios específicos para estimular o cumprimento das 
+recomendações dos relatórios adotados pelo OSC. Destaca-se, nesse contexto, a “retaliação”, por 
+meio da qual o Membro vencedor é autorizado a “suspender concessões ou outras obrigações” em 
+relação ao Membro vencido, bem como a possibilidade de oferecimento de compensações pelo 
+Membro perdedor até a implementação total do que foi estipulado no relatório adotado. 
+ 
+Os contenciosos da OMC desenrolam-se em quatro fases principais: (i) consultas, (ii) painel, (iii) 
+apelação e (iv) implementação. 
+ 
+As (i) consultas constituem a fase inicial do contencioso, momento em que a parte demandante 
+solicita à parte demandada informações sobre sua legislação e suas práticas comerciais, e requer 
+modificações das medidas questionadas, conforme os acordos da OMC. A parte demandada tem o 
+prazo de 10 dias para responder à parte demandante, e as consultas devem ser realizadas em 30 
+dias. Se as consultas não solucionarem a disputa em 60 dias do recebimento do pedido, a parte 
+demandante pode requerer o estabelecimento de painel. 
+ 
+O (ii) painel é constituído por três membros, que deverão ser escolhidos de comum acordo pelas 
+partes. As partes apresentam ao painel petições escritas e participam de audiências, oportunidade 
+em que podem apresentar e defender oralmente seus argumentos. Ao final de seus trabalhos, o 
+painel emite um relatório sobre a compatibilidade das medidas questionadas em relação aos 
+acordos da OMC. Em teoria, o prazo para a apresentação deste relatório é de até 6 meses, 
+prorrogáveis por mais três. Na prática, a fase de painel tem durado cerca de 12 meses ou mais, para 
+casos de maior complexidade. 
+ 
+Eventual (iii) apelação dos relatórios dos painéis deverá ser apresentada ao Órgão de Apelação (AO), 
+órgão permanente que tem a função de revisão de aspectos jurídicos dos relatórios emitidos pelos 
+painéis. O OA é composto por 7 membros permanentes, com mandato de 4 anos, renovável uma 
+vez. Apenas 3 desses 7 membros participam de cada controvérsia. O relatório do Órgão de Apelação 
+
+ 
+ 
+ 
+ 
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+deverá ser adotado pelo OSC e incondicionalmente obedecido pelas partes, a não ser que o OSC 
+decida, por consenso, pela não adoção desse relatório. 
+ 
+Finalmente, na (iv) implementação, se o relatório do painel ou do Órgão de Apelação adotado pelo 
+OSC concluir pela incompatibilidade das medidas de um Membro com as regras da OMC, a parte 
+demandada deve modificar aquela medida, a fim de recompor o equilíbrio entre direitos e 
+obrigações no âmbito do sistema multilateral de comércio. O Membro vencido deverá informar a 
+maneira como implementará as recomendações e indicará, se necessário, um período razoável de 
+tempo para fazê-lo. 
+ 
+Instrumentos de Defesa Comercial – Instrumentos internos 
+  
+A OMC admite a adoção de mecanismos de proteção à indústria nacional dos danos causados por 
+práticas desleais de comércio internacional, como dumping e subsídios, ou por práticas que, embora 
+em conformidade com o GATT, gerem crescimento imprevisto de importações de determinado 
+produto, prejudicando gravemente a indústria nacional. Contra a prática de dumping, aplicam-se as 
+medidas antidumping. Em face de subsídios ilegítimos, são cabíveis medidas compensatórias. E, 
+por fim, quando o aumento de importações, ainda que não desleais, causa ou simplesmente ameaça 
+causar prejuízo grave à indústria, caberão medidas de salvaguarda. Vale à pena entender cada uma 
+delas. 
+ 
+Por medidas antidumping entende-se a tarifação pecuniária imposta às mercadorias, produtos ou 
+bens importados, comercializados com preço considerado sob margem de dumping, objetivando, 
+assim, neutralizar seu potencial efeito danoso à indústria nacional. 
+  
+Já as medidas compensatórias têm por escopo contrabalancear o subsídio concedido, direta ou 
+indiretamente, no país exportador, para a fabricação, produção, exportação ou ao transporte de 
+qualquer produto, cuja entrada no Brasil cause dano à indústria doméstica, recompondo o equilíbrio 
+econômico-financeiro entre o preço do produto estrangeiro e o similar nacional.  
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+Por fim, as medidas de salvaguarda, visam aumentar, temporariamente, a proteção a determinado 
+setor da indústria doméstica que esteja sofrendo ou sob a iminência de sofrer prejuízo grave, 
+oriundos do incremento quantitativo e vultoso de importações. 
+ 
+Atualmente, no Brasil, a Lei 9.019/1995 é que dispõe sobre “a aplicação dos direitos previstos no 
+Acordo Antidumping e no Acordo de Subsídios e Direitos Compensatórios, e dá outras 
+providências”. O Decreto nº 1.488/1995 trata das medidas de salvaguarda. O Decreto nº 
+8.058/2013 regulamenta “os procedimentos administrativos relativos à investigação e à aplicação 
+de medidas antidumping”. E o Decreto nº 10.839/2021, que “regulamenta os procedimentos 
+administrativos relativos à investigação de existência de subsídios e à aplicação de medidas 
+compensatórias”, substituindo o antigo Decreto nº 1.751/1995. 
+ 
+Prática 
+Medida  
+Decreto 
+Dumping 
+Medidas Antidumping 
+ 8.058/2013 
+Subsídio desleal 
+Medidas Compensatórias 
+10.839/2021 
+Prejuízo 
+causado 
+pelo 
+incremento de importações 
+Medidas de Salvaguarda 
+1.488/1995 
+ 
+Hoje os órgãos principais são: (i) a Câmara de Comércio Exterior (CAMEX), cuja composição está 
+disciplinada no Decreto nº 11.428/2023 (que revogou o Decreto nº 10.044/2019), tendo como 
+órgãos principais o “Conselho Estratégico” (define as grandes linhas de atuação da CAMEX), 
+composto pelo vice-presidente da República, que o presidirá, e pelos ministros da Casa Civil; do 
+Desenvolvimento, Indústria, Comércio e Serviços; das Relações Exteriores; da Fazenda; da 
+Agricultura e Pecuária; do Planejamento e Orçamento; da Gestão e da Inovação em Serviços 
+Públicos; da Defesa; e de Minas e Energia, bem como o Comitê Executivo de Gestão – GECEX 
+(orienta a política aduaneira, fixa direitos antidumping e compensatórios, provisórios ou 
+definitivos, e salvaguardas), composta pelo Ministro do MDIC e secretários-executivos de diversos 
+Ministérios; (ii) a Secretaria de Comércio Exterior – SECEX (responsável pela formulação da política 
+de comércio exterior); e o (iii) Departamento de Defesa Comercial - DECOM (responsável pela 
+
+ 
+ 
+ 
+ 
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+execução da política de comércio exterior). O DECOM está dentro da SECEX, que por sua vez integra 
+o MDIC – Ministério de Desenvolvimento, Indústria, Comércio e Serviços. 
+ 
+Em síntese, nos termos dos arts. 5º e 6º da Lei n 9.019/1995, compete à SECEX/DECOM, mediante 
+processo administrativo, apurar a margem de dumping ou o montante de subsídio, a existência de 
+dano e a relação causal entre esses, enquanto compete à CAMEX fixar os direitos provisórios ou 
+definitivos, bem como decidir sobre a suspensão da exigibilidade dos direitos provisórios.  
+ 
+É que poderão ser aplicados direitos provisórios durante a investigação, quando da análise 
+preliminar verificar-se a existência de indícios da prática de dumping ou de concessão de subsídios, 
+e que tais práticas causam dano, ou ameaça de dano, à indústria doméstica, e se julgue necessário 
+impedi-las no curso da investigação (art. 2º). 
+ 
+Um dispositivo que é muito debatido na jurisprudência, sobretudo do STJ, é o art. 3º da Lei 
+9019/1995, o qual dispõe:  
+ 
+“Art. 3º. A exigibilidade dos direitos provisórios poderá ficar suspensa, até decisão final do 
+processo, a critério da CAMEX, desde que o importador ofereça garantia equivalente ao valor 
+integral da obrigação e dos demais encargos legais, que consistirá em: I - depósito em dinheiro; ou 
+II - fiança bancária. § 1º A garantia deverá assegurar, em todos os casos, a aplicação das mesmas 
+normas que disciplinam a hipótese de atraso no pagamento de tributos federais, inclusive juros, 
+desde a data de vigência dos direitos provisórios. § 2º A Secretaria da Receita Federal (SRF), do 
+Ministério da Fazenda, disporá sobre a forma de prestação e liberação da garantia referida neste 
+artigo. § 3º O desembaraço aduaneiro dos bens objeto da aplicação dos direitos provisórios 
+dependerá da prestação da garantia a que se refere este artigo”. 
+ 
+As empresas tentam suspender direitos provisórios aplicados alegando, em síntese, que a 
+suspensão se trataria de ato vinculado da CAMEX (portanto, uma vez oferecida a garantia, a medida 
+deveria ser suspensa), bem como que seriam admitidos outros bens em garantia diversos do 
+depósito em dinheiro e da fiança bancária. 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+A jurisprudência do STJ, quanto à primeira questão, é de que se trata de ato discricionário, nos 
+seguintes termos: Segundo precedentes desta C. Corte, nos termos do art. 3º da Lei n. 9.019, de 30 
+de março de 2005, "a exigibilidade dos direitos provisórios poderá ficar suspensa, até decisão final 
+do processo, a critério da CAMEX", ou seja, trata-se, de ato discricionário da autoridade coatora, 
+razão pela qual o administrador, diante do caso concreto, deve escolher a providência que melhor 
+satisfaça a finalidade legal (grifo nosso) - MS 14.670/DF, Rel. Ministro  HUMBERTO MARTINS, 
+PRIMEIRA SEÇÃO, julgado em 09/12/2009, DJe 18/12/2009 (MS 15.400/DF, Rel. Ministro MAURO 
+CAMPBELL MARQUES, PRIMEIRA SEÇÃO, julgado em 11/12/2013, DJe 17/12/2013). 
+ 
+E quanto à suspensão mediante apresentação de outras garantias não listadas na lei, como, por 
+exemplo, bens da empresa, o STJ tem o seguinte precedente: “É taxativo o rol das hipóteses de 
+suspensão da exigibilidade dos direitos antidumping provisórios previsto no art. 3º, incisos I e II, da 
+Lei n. 9.019/1995, razão pela qual não se pode admitir como garantia a caução de maquinário para 
+o fim de liberação de mercadorias importadas por ocasião do desembaraço aduaneiro” (grifos 
+nossos) (REsp 1516614/PR, Rel. Ministro GURGEL DE FARIA, PRIMEIRA TURMA, julgado em 
+10/05/2016, DJe 24/05/2016). 
+ 
+Vale à pena também comentar o art. 7º da Lei 9.019/1995, que trata da efetivação das medidas. 
+Em síntese, o cumprimento das obrigações resultantes da aplicação dos direitos antidumping e 
+dos direitos compensatórios, sejam definitivos ou provisórios, será condição para a introdução no 
+comércio do País de produtos objeto de dumping ou subsídio.  
+ 
+A Secretaria da Receita Federal será competente para a cobrança dos direitos antidumping e 
+compensatórios, provisórios ou definitivos, quando se tratar de valor em dinheiro, bem como, se 
+for o caso, para sua restituição.  
+ 
+Por fim, os direitos antidumping e os direitos compensatórios são devidos na data do registro da 
+declaração de importação. 
+ 
+BLOCO 04  
+ 
+Índice do bloco  
+
+ 
+ 
+ 
+ 
+ 
+ 
+20 
+www.g7juridico.com.br 
+ 
+ 
+• 
+Disciplina de medidas de salvaguarda 
+• 
+Mercosul - Introdução 
+• 
+Aspectos Gerais e estrutura institucional do MERCOSUL (Tratado de Assunção, 1991, e 
+Protocolo de Ouro Preto, 1994). 
+ 
+Disciplina de Medidas de Salvaguarda 
+ 
+O Decreto nº 1.488/1995 regula “as normas que disciplinam os procedimentos administrativos 
+relativos à aplicação de medidas de salvaguarda”. O art. 1º trata das condições de aplicação dessas 
+medidas e, basicamente, afirma que poderão ser aplicadas medidas de salvaguarda a um produto 
+se, de uma investigação promovida pela SECEX (§1º do art 2º), resultar a constatação, de acordo 
+com as disposições previstas, de que as importações desse produto aumentaram, em termos 
+absolutos ou em relação à produção nacional, em tais quantidades e em tais condições que causem 
+ou ameacem causar prejuízo grave à indústria doméstica de bens similares ou diretamente 
+concorrentes. É importante destacar, portanto, que não é necessário que chegue a haver prejuízo 
+à indústria doméstica para que seja aplicada uma medida de salvaguarda, uma vez que a ameaça 
+de grave prejuízo já configura condição suficiente. 
+ 
+O caput art. 2º do Decreto nº 1.488/1995 afirma que “compete ao Ministro da Indústria, do 
+Comércio e do Turismo e ao Ministro da Fazenda, em ato conjunto, a aplicação de medidas de 
+salvaguarda disciplinadas por este regulamento”.  
+ 
+Caso haja uma determinação positiva a respeito da existência de prejuízo grave, DECON da SECEX 
+emite parecer, recomendando ao Comitê-Executivo de Gestão da Câmara de Comércio Exterior 
+(GECEX-CAMEX) a aplicação de salvaguarda às importações do produto investigado, 
+independentemente da sua origem, na forma de elevação da Tarifa Externa Comum (TEC) ou de 
+restrição quantitativa. 
+ 
+Três elementos são importantes, pois, para se verificar o cabimento das medidas: prejuízo grave, 
+ameaça de prejuízo grave e indústria doméstica. Todos estão especificados no art. 6º nos seguintes 
+termos: I - prejuízo grave: a deterioração geral significativa da situação de uma determinada 
+
+ 
+ 
+ 
+ 
+ 
+ 
+21 
+www.g7juridico.com.br 
+ 
+indústria doméstica; II - ameaça de prejuízo grave: o prejuízo grave claramente iminente, 
+determinado com base nos fatos e não apenas em alegações, conjecturas ou possibilidades 
+remotas; e III - indústria doméstica a proveniente do conjunto dos produtores de bens similares ou 
+diretamente concorrentes, estabelecidos no território brasileiro, ou aqueles, cuja produção 
+conjunta de bens similares ou diretamente concorrentes constitua uma proporção substancial da 
+produção nacional de tais bens. 
+ 
+Quem poderá requerer medidas de salvaguarda? A solicitação de aplicação de medida de 
+salvaguarda pode ser apresentada pela própria SECEX (de ofício), pelos demais órgãos e entidades 
+interessadas do Governo Federal ou por empresas ou associações representativas que produzam o 
+produto objeto da solicitação (art. 3º). 
+ 
+É possível aplicar medidas de salvaguarda provisórias em circunstâncias críticas, nos casos em que 
+qualquer demora possa causar prejuízo grave de difícil reparação, após uma determinação 
+preliminar da existência de elementos de prova claros de que o aumento das importações causou 
+ou esteja ameaçando causar prejuízo grave à indústria doméstica, mas estas terão duração máxima 
+de 200 (duzentos) dias, podendo ser suspensa antes do prazo final estabelecido. Além disso, quando 
+forem aplicadas medidas definitivas, o prazo das medidas provisórias serão computados para efeito 
+da vigência total da mesma (art. 4º). 
+ 
+O que são exatamente essas medidas de salvaguarda? Ao tratar das medidas de salvaguarda 
+definitivas, o art. 8º do Decreto nº 1.488/1995 esclarece que podem ser de dois tipos: (i) elevação 
+do imposto de importação, por meio de adicional à Tarifa Externa Comum - TEC, sob a forma de 
+alíquota ad valorem, de alíquota específica ou da combinação de ambas, ou (ii) restrições 
+quantitativas. Serão aplicadas na extensão necessária, para prevenir ou reparar o prejuízo grave e 
+facilitar o ajustamento da indústria doméstica. Ao falarmos de extensão necessária, 
+automaticamente devemos questionar: qual então pode ser a duração máxima dessas medidas? 
+ 
+A duração máxima está disciplinada nos §§ do art. 9º da seguinte forma: primeiro, a regra geral é 
+no sentido de que não serão aplicadas medidas de salvaguarda por período superior a quatro anos; 
+segundo, excepcionalmente, esse período de quatro anos poderá ser estendido se as autoridades 
+referidas no caput do art. 2º (Ministros MDIC e Fazenda), de acordo com os procedimentos 
+
+ 
+ 
+ 
+ 
+ 
+ 
+22 
+www.g7juridico.com.br 
+ 
+estabelecidos no presente regulamento, e com base em parecer da SECEX, que sua aplicação 
+continua necessária para prevenir ou reparar um prejuízo grave, e que haja provas de que a 
+indústria está em processo de ajustamento, nos termos do compromisso firmado com o Governo, 
+observadas as disposições no âmbito da OMC, com respeito a consultas e notificações; terceiro, de 
+toda forma, a duração total da medida de salvaguarda, incluindo o período de aplicação inicial e 
+toda extensão da mesma, não será superior a dez anos. 
+ 
+MERCOSUL – Introdução 
+ 
+Costumava-se apresentar a integração econômica na Ordem Econômica Mundial, exemplificada 
+pelo NAFTA (atual USMCA), MERCOSUL e União Europeia, como uma tendência natural dos Estados 
+soberanos. Após o fenômeno do “Brexit” e do enfraquecimento de um ou outro bloco econômico, 
+em razão de diversos países terem, nos últimos anos, buscado a realização de acordos bilaterais 
+diretos, o mais prudente é afirmar que a integração econômica ainda é uma realidade, embora seu 
+futuro seja incerto. O fenômeno da integração se iniciou na Europa, que procurava se reerguer da 
+Segunda Guerra mundial, mas se espalhou pelo mundo, de maneira que mesmo os Estados Unidos, 
+país mais rico, também busca realizar acordos comerciais regionais. 
+ 
+A integração econômica internacional é estudada em quatro etapas gradativas: (i) Zona de Livre 
+Comércio, (ii) União Aduaneira; (iii) Mercado Comum e (iv) União Econômica.  
+ 
+A (i) Zona de Livre Comércio, basicamente, consiste na eliminação das barreiras tarifárias e não 
+tarifárias ao comércio recíproco entre os Estados. O NAFTA (North American Free Trade 
+Association), formado pelos Estados Unidos, Canadá e México era o exemplo geralmente utilizado, 
+mas vale lembrar que em 2018 esse acordo foi revisto e substituído pelo USMCA (também chamado 
+de NAFTA 2.0, a sigla é composta pelas letras iniciais dos países). 
+ 
+A (ii) União Aduaneira, para além da zona de livre comércio, possui uma tarifa aduaneira comum 
+aplicável a importações de produtos oriundos de países a ela estranhos. O MERCOSUL encontra-se 
+atualmente nesta etapa de integração e nele existe a chamada Tarifa Externa Comum (TEC). A União 
+Europeia encontrava-se nessa fase até 1992, quando o Tratado de Maastrich a transformou em um 
+mercado comum. 
+
+ 
+ 
+ 
+ 
+ 
+ 
+23 
+www.g7juridico.com.br 
+ 
+ 
+O (iii) Mercado Comum acresce à união aduaneira a livre circulação dos fatores de produção, 
+pessoas e capitais. Há, pois, não apenas uma política comercial comum, mas também uma 
+coordenação entre as políticas macroeconômicas dos países. É a fase vivenciada pela União 
+Europeia entre 1992 e 1999, até a entrada em vigor do Euro. 
+ 
+Por fim, a (iv) União Econômica, que possui os elementos do mercado comum (portanto eliminação 
+das barreiras tarifárias e não-tarifárias, tarifa aduaneira comum e livre circulação de pessoas e 
+capitais), também apresenta políticas sociais comuns e unificação monetária. Torna-se 
+imprescindível que países integrantes deleguem parcela da soberania a entidades supranacionais. 
+Novamente, no exemplo da União Europeia, para além da moeda comum, Euro, que em 2002 se 
+tornou a única moeda em circulação nos países que a adotaram, há diversas instituições 
+supranacionais, como o Parlamento Europeu, a Comissão Europeia, o Banco Central Europeu, o 
+Tribunal de Justiça da União Europeia, dentre outros. 
+ 
+Aspectos Gerais e estrutura institucional do MERCOSUL (Tratado de Assunção, 1991, e Protocolo 
+de Ouro Preto, 1994). 
+ 
+O Mercado Comum do Sul (MERCOSUL) é um bloco econômico sul-americano criado em 1991 pelo 
+Tratado de Assunção. São membros fundadores do bloco Brasil, Argentina, Paraguai e Uruguai. 
+Esse bloco conta também com países associados, que são Chile, Colômbia, Equador, Guiana, Peru e 
+Suriname. A Venezuela aderiu ao bloco no ano de 2012, porém, desde 2017, está suspensa por 
+descumprir o Protocolo de Adesão e por violar a Cláusula Democrática do bloco. A Bolívia, que 
+entrou como país associado em 1996, encontrava-se como Estado Associado em processo de adesão 
+e, agora, desde 17 de julho de 2024, figura como membro (tem 04 anos para adotar o acervo 
+normativo do MERCOSUL). 
+ 
+O artigo I do Tratado de Assunção deixa claro que o objetivo do bloco é formar um mercado comum, 
+conforme o próprio nome sugere e embora, como já dito, a fase atual de integração seja a de união 
+aduaneira. Estão previstos, em síntese, a livre circulação de bens, serviços e fatores produtivos entre 
+os países, por meio, entre outros, da eliminação de barreiras alfandegárias e não-alfandegárias; o 
+
+ 
+ 
+ 
+ 
+ 
+ 
+24 
+www.g7juridico.com.br 
+ 
+estabelecimento de uma tarifa externa comum e uma política externa comum a terceiros; e, por 
+fim, a coordenação de políticas macroeconômicas e setoriais entre os Estados Partes. 
+ 
+Embora o Tratado de Assunção (1991) tenha criado o MERCOSUL, foi o Protocolo de Ouro Preto 
+(1994), incorporado ao Direito brasileiro pelo Decreto 1.901/1996, que iniciou o processo de 
+consolidação do bloco, dotando-o de estrutura institucional. Por exemplo, o art. 34 do Protocolo 
+de Ouro Preto prevê que “O Mercosul terá personalidade jurídica de Direito Internacional”, bem 
+como o art. 37 previu a importante regra de que “As decisões dos órgãos do Mercosul serão tomadas 
+por consenso e com a presença de todos os Estados Partes”. 
+ 
+São órgãos da estrutura institucional do MERCOSUL:  
+ 
+(i) Conselho do Mercado Comum (CMC), órgão superior de condução do processo de integração. É 
+formado pelos Ministros da Economia e/ou Fazenda e das Relações Exteriores de cada Estado-
+Membro. É o órgão que formula políticas e promove as ações necessárias à conformação do 
+mercado comum, bem como exerce a titularidade da personalidade jurídica do MERCOSUL (art. 8, 
+Protocolo de Ouro Preto);  
+ 
+(ii) Grupo Mercado Comum (GMC), órgão executivo, coordenado pelos Ministros das Relações 
+Exteriores. Seus membros são designados pelos governos dos Estados-membros, dentro os quais 
+devem constar representantes do Ministério das Relações Exteriores, do Ministério da Economia e 
+do Banco Central. Cabe a ele velar, no limite de suas competências, pelo cumprimento do Tratado 
+de Assunção, bem como tomar as medidas necessárias ao cumprimento das decisões adotadas pelo 
+CMC, bem como propor projetos de decisão ao CMC (art. 14 do Protocolo de Ouro Preto); 
+ 
+(iii) Comissão de Comércio do MERCOSUL (CCM), a quem compete velar pela aplicação dos 
+instrumentos comuns de política comercial infra-MERCOSUL e com terceiros países, organizações 
+internacionais e acordos comerciais, bem como acompanhar a aplicação dos instrumentos de 
+política comercial comum nos Estados Partes, analisar a evolução dos instrumentos de políticas 
+comercial comum para o funcionamento da união aduaneira e formular propostas a respeito ao 
+Grupo Mercado Comum (art. 19 do Protocolo de Ouro Preto);  
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+25 
+www.g7juridico.com.br 
+ 
+(iv) PARLASUL (substituiu a Comissão Parlamentar Conjunta – CPC em 2005), a ideia é que seja um 
+órgão unicameral, de representação cidadã. Havia previsão de eleições diretas proporcionais 
+segundo o critério demográfico dos Estados-membros. Contudo as eleições diretas foram suspensas 
+em 2019. Na origem, no Protocolo de Ourinhos, a CPC tinha membros indicados pelos respectivos 
+Parlamentos internos dos Estados-Membros. Assim está sendo hoje composto o PARLASUL. Dentre 
+as suas funções estão a emissão de pareceres sobre normas enviadas pelo CMC antes de sua 
+aprovação legislativa nos Estados-partes, formular projetos de normas ao CMC e anteprojetos de 
+normas aos Parlamentos Nacionais.  
+ 
+(v) Foro Consultivo Econômico-social (FCES), que reúne representantes de setores econômicos e 
+sociais, com a finalidade de propor recomendações ao GMC; e  
+ 
+(vi) Secretaria Administrativa do Mercosul (SAS), com sede em Montevideo, tem a função de dar 
+apoio operacional aos demais órgãos.  
+ 
+Duas observações importantes.  
+ 
+O próprio Protocolo de Ouro Preto registra que os órgãos com capacidade decisória do MERCOSUL 
+são apenas o CMC – Conselho de Mercado Comum, o GMC – Grupo de Mercado Comum e o CCM 
+– Comissão de Comércio do Mercosul (vide art. 2º). Portanto o PARLASUL, o FCES e a SAS não 
+possuem capacidade decisória.  
+ 
+Ainda, registre-se que, no estágio atual, o MERCOSUL não produz direito comunitário, vez que não 
+há a formulação de um direito supranacional, como existe na União Europeia. Dessa forma, as 
+normas originadas pelos seus órgãos comuns devem ser devidamente internalizadas por cada país-
+membro. Dessa forma, segundo o STF, tanto a celebração de tratados internacionais em geral, 
+quanto os acordos celebrados pelo Brasil no âmbito do MERCOSUL dependem de uma sucessão de 
+atos de caráter político-jurídico, quais sejam: (i) aprovação pelo Congresso Nacional, mediante 
+decreto legislativo; (ii) ratificação desses atos internacionais pelo Chefe de Estado, mediante 
+depósito do respectivo instrumento; e (iii) promulgação de tais acordos ou tratados, pelo Presidente 
+da República, mediante decreto. Somente então o ato passará a ter efeitos no plano do direito 
+positivo interno. 
+
+ 
+ 
+ 
+ 
+ 
+ 
+26 
+www.g7juridico.com.br 
+ 
+ 
+BLOCO 05  
+ 
+Índice do bloco  
+ 
+• 
+Solução de Controvérsias do MERCOSUL (Protocolo de Olivos, 2002). 
+• 
+Resolução de questões, revisão e comentários - Ordem Econômica Internacional 
+ 
+Solução de Controvérsias do MERCOSUL (Protocolo de Olivos, 2002) 
+ 
+O Protocolo de Olivos, assinado em 2002, substituiu o Protocolo de Brasília e disciplina os 
+procedimentos de solução de controvérsias entre os Estados-membros do MERCOSUL. Foi 
+incorporado no Brasil pelo Decreto 4.982/2004. São passíveis de conflitos, por exemplo, a 
+interpretação e aplicação do próprio Tratado de Assunção, dos acordos celebrados no âmbito do 
+mesmo, bem como das decisões do CMC – Conselho do Mercado Comum, das resoluções do GMC  
+- Grupo Mercado Comum e das diretrizes da CCM – Comissão de Comércio do Mercosul. 
+ 
+O Protocolo de Olivos estabelece que, inicialmente, os Estados devem tentar resolver suas 
+controvérsias por meio de negociações diretas, as quais não poderão, salvo acordo, exceder o prazo 
+de 15 (quinze) dias a partir da data em que uma delas comunicou à outra a decisão de iniciar a 
+controvérsia (art. 4º). Os Estados partes em uma controvérsia informarão ao GMC, por intermédio 
+da SAS, sobre as gestões que se realizarem durante as negociações e os resultados das mesmas. 
+ 
+Se as partes não chegarem a um acordo, após a tentativa de negociações diretas, abrem-se duas 
+opções: (i) qualquer dos Estados partes na controvérsia poderá iniciar diretamente o procedimento 
+arbitral ou (ii)  os Estados partes na controvérsia poderão, de comum acordo, submetê-la à 
+consideração do GMC – Grupo Mercado Comum. Na hipótese (i), será formado um Tribunal Ad Hoc 
+composto por 3 (três) árbitros. Já na hipótese (ii) e o próprio GMC quem formulará recomendações 
+acerca do assunto, depois de ouvir as partes, no prazo máximo de 30 dias. 
+ 
+A formação do Tribunal Ad Hoc arbitral, por independer do comum acordo entre as partes, tende a 
+ser o caminho natural do contencioso e o Protocolo de Olivos é detalhado quanto ao seu 
+
+ 
+ 
+ 
+ 
+ 
+ 
+27 
+www.g7juridico.com.br 
+ 
+procedimento. Destaca-se aqui a possibilidade do Tribunal determinar medidas provisórias (“O 
+Tribunal Arbitral Ad Hoc poderá, por solicitação da parte interessada, e na medida em que existam 
+presunções fundamentadas de que a manutenção da situação poderá ocasionar danos graves e 
+irreparáveis a uma das partes na controvérsia, ditar as medidas provisórias que considere 
+apropriadas para prevenir tais danos”, art. 15, item 1), bem como de emitir seu laudo no prazo 60 
+(sessenta) dias, prorrogáveis por mais 30 (trinta), contados a partir da aceitação pelo árbitro 
+presidente de sua designação (art. 16). 
+ 
+O laudo arbitral é a decisão final do Tribunal Arbitral Ad Hoc, mas está sujeita a revisão, por meio 
+de recurso no prazo de 15 (quinze) dias a partir da notificação do laudo (art. 15), pelo Tribunal 
+Permanente de Revisão, cuja composição é de 05 (cinco) árbitros, sendo 04 (quatro) escolhidos por 
+cada um dos países-membros (Brasil, Argentina, Paraguai e Uruguai), titular e suplente, para 
+mandatos de 02 (dois) anos, renovável por no máximo dois períodos consecutivos. O quinto árbitro 
+deve ter a nacionalidade de um dos Estados-partes, escolhido por unanimidade para cumprir 
+mandato de 3 (três) anos não renovável, salvo acordo em contrário dos Estados-partes (art. 18). 
+ 
+Por fim, importante o registro de que os laudos dos Tribunais Arbitrais Ad Hoc são obrigatórios para 
+os Estados partes na controvérsia a partir de sua notificação e terão, em relação a eles, força de 
+coisa julgada se, transcorrido o prazo previsto para interpor recurso de revisão, este não tenha sido 
+interposto. Além disso, os laudos do Tribunal Permanente de Revisão são inapeláveis, obrigatórios 
+para os Estados partes na controvérsia a partir de sua notificação e terão, com relação a eles, força 
+de coisa julgada (art. 26). 
+ 
+Resolução de questões, revisão e comentários - Ordem Econômica Internacional 
+ 
+TRF 2 – 2018 
+Com relação à OMC e ao GATT, assinale a alternativa correta: 
+I – O GATT foi o resultado de negociações que surgiram em 1955 e atualmente integra a estrutura 
+da OMC, cuja finalidade é expandir o comércio internacional, os acordos preferenciais e evitar as 
+barreiras tarifárias. 
+II – O GATT adota o princípio da nação mais favorecida, ou seja, um favorecimento alfandegário 
+oferecido a uma nação deve ser extensível aos demais países. 
+
+ 
+ 
+ 
+ 
+ 
+ 
+28 
+www.g7juridico.com.br 
+ 
+III – A cláusula de habilitação, enquanto princípio do GATT, admite uma exceção ao princípio da 
+nação mais favorecida. 
+IV – A OMC, cuja sede está situada em Zurich, pode adotar medidas compensatórias para regular a 
+ordem econômica internacional. 
+A) Estão corretas apenas as assertivas I e II. 
+B) Estão corretas as assertivas I, II e IV. 
+C) Estão corretas as assertivas II e III. 
+D) Todas as assertivas estão corretas. 
+E) Estão corretas as assertivas I e IV. 
+ 
+Gabarito: C 
+ 
+Procurador da Fazenda - 2015 
+22- Sobre a Ordem Econômica Internacional e Regional, assinale a opção correta.  
+a) A Organização Mundial de Comércio foi constituída na Conferência de Bretton Woods, em 1994, 
+após negociações formuladas na denominada “Rodada Uruguai”.  
+b) O MERCOSUL não possui personalidade jurídica de direito internacional e, por essa razão, suas 
+decisões necessitam do consenso de todos os países membros.  
+c) O Protocolo de Brasília é o que atualmente regula a solução de conflitos dentro do MERCOSUL.  
+d) A República Federativa do Brasil subscreveu o acordo de compras governamentais (GPA) 
+proposto pela OMC, o que estabelece que, na contratação pública de bens e serviços feita por um 
+país signatário, os oriundos dos demais estados celebrantes não receberão tratamento menos 
+favorável do que os nacionais.  
+e) Considera-se prática de dumping a introdução de um produto no mercado doméstico brasileiro, 
+inclusive sob as modalidades de drawback, a um preço de exportação inferior ao seu valor normal, 
+considerando-se como valor normal o preço do produto similar, em operações comerciais normais, 
+destinado ao consumo no mercado interno do país exportador. 
+ 
+Gabarito: E 
+ 
+Advogado da União - 2012 
+Julgue os itens a seguir, relativos ao MERCOSUL.  
+
+ 
+ 
+ 
+ 
+ 
+ 
+29 
+www.g7juridico.com.br 
+ 
+66 O MERCOSUL não é uma organização supranacional, razão pela qual as normas emanadas dos 
+seus órgãos não têm caráter obrigatório nem aplicação direta; para ter eficácia, elas devem ser 
+incorporadas formalmente no ordenamento jurídico dos Estados-membros.  
+Gabarito: C 
+67 Visando à solução de controvérsias no âmbito do MERCOSUL, os particulares podem peticionar 
+diretamente ao Tribunal Arbitral Ad Hoc e ao Tribunal Permanente de Revisão. 
+Gabarito: E 
+68 Cabe ao Conselho do MERCOSUL, órgão superior composto pelos ministros das Relações 
+Exteriores e os da Economia dos Estados-partes, conduzir a política do processo de integração e 
+tomar decisões destinadas a assegurar o cumprimento dos objetivos e prazos estabelecidos para a 
+constituição definitiva do MERCOSUL.  
+ 
+Gabarito: C 
+ 
+Procurador da Fazenda - 2012 
+50- O Brasil é signatário do Tratado de Assunção, cujo objetivo é a formação do Mercado Comum 
+do Sul – MERCOSUL. Sobre as regras de direito econômico regional do MERCOSUL, marque a opção 
+correta.  
+a) O MERCOSUL não tem personalidade jurídica própria, mas somente os seus Estados membros.  
+b) As decisões dos órgãos do MERCOSUL são tomadas por maioria e com a presença de todos os 
+Estados partes.  
+c) O MERCOSUL é formado pelo Brasil, Argentina, Paraguai, Uruguai e Venezuela.  
+d) A constituição do MERCOSUL implica no estabelecimento de uma tarifa externa comum (TEC), 
+que incide sobre os produtos comercializados entre os países integrantes do bloco.  
+e) As normas emanadas do MERCOSUL têm caráter obrigatório. 
+ 
+Gabarito: E 
+ 
+ 
+ 
+ 
+ 

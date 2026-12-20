@@ -1,0 +1,555 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+INTENSIVO II 
+RENATO BRASILEIRO 
+DIREITO PROCESSUAL PENAL 
+AULA 3 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+Sumário 
+EXCEÇÕES 
+1. Conceito. 
+2. Distinção entre exceções e objeções. 
+3. Classificação das exceções. 
+4. Natureza jurídica das exceções. 
+5. Exceção de suspeição (impedimento ou incompatibilidade). 
+5.1. Reconhecimento de ofício da suspeição. 
+5.2. Oposição da exceção de suspeição. 
+5.3. Recursos adequados. 
+5.4. Suspeição do órgão do Ministério Público. 
+  
+5.5. Suspeição da autoridade policial. 
+6. Exceção de incompetência. 
+7. Exceção de ilegitimidade. 
+8. Exceção de litispendência. 
+9. Exceção de coisa julgada. 
+9.1. Conceito de coisa julgada. 
+9.2. Coisa julgada formal e material. 
+9.3. Coisa julgada e coisa soberanamente julgada. 
+9.4. Limites objetivos e subjetivos da coisa julgada. 
+9.5. Duplicidade de sentenças condenatórias com trânsito em julgado. 
+9.6. Recursos adequados. 
+ 
+ 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+Bloco 01:  
+EXCEÇÕES 
+1. Conceito. 
+- Em sentido material, exceção guarda relação com a própria pretensão deduzida em juízo, funcionando como 
+um direito que o demandado tem de se opor à pretensão de modo a neutralizar sua eficácia; 
+ 
+- Exceções processuais: devem ser compreendidas como procedimentos incidentais de competência do juízo 
+penal em que são alegados determinados fatos processuais referentes à ausência de pressupostos processuais 
+ou de condições da ação, objetivando o afastamento do juiz (v.g., suspeição) ou do juízo (incompetência), ou 
+até mesmo a extinção do processo (p. ex., litispendência). 
+ 
+CPP 
+Art. 95.  Poderão ser opostas as exceções de: 
+I - suspeição; (e também impedimento/incompatibilidade) 
+II - incompetência de juízo; (absoluta ou relativa) 
+III - litispendência; 
+IV - ilegitimidade de parte; 
+V - coisa julgada. 
+ 
+2. Distinção entre exceções e objeções. 
+A exceção deve ser arguida pelo interessado. A objeção pode ser conhecida de ofício pelo juiz. 
+ 
+O art. 95 do CPP utiliza o termo “expressão” de forma equivocada porque todas as matérias listadas em seus 
+incisos são objeções - podem ser reconhecidas de ofício ou se houver arguição pelas partes. 
+ 
+3. Classificação das exceções. 
+3.1. Quanto à natureza: 
+a. Exceção processual: conceito já trabalhado. 
+ 
+b. Exceção substancial ou material:  
+b.1. Direta (ou defesa direta de mérito): reação direta à pretensão do autor. 
+Exemplo: negativa de autoria. 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+b.2. Indireta (defesa indireta de mérito ou preliminar de mérito): oposição de fato extintivo, modificativo ou 
+impeditivo do direito do autor. 
+Exemplo: prescrição; decadência. 
+ 
+3.2. Quanto aos efeitos: 
+a. Dilatórias: visam retardar o andamento do feito. 
+Exemplo: exceção de suspeição.  
+ 
+b. Peremptórias: visam a extinção do processo. 
+Exemplo: exceção de coisa julgada. 
+ 
+Obs.: A doutrina diverge em relação a exceção de ilegitimidade, se ela seria dilatória ou peremptória. Diante 
+do silêncio do CPP, que menciona apenas “ilegitimidade de parte” no inciso IV do art. 95, assim como faz em 
+relação a incompetência do juízo no inciso II (que pode ser absoluta ou relativa), a melhor interpretação é a 
+que que pode ser oposta exceção de ilegitimidade ad causam ou ad processum.  
+ 
+A exceção de ilegitimidade ad causam é uma exceção peremptória - acarreta a extinção do processo. 
+Exemplo: MP oferece denúncia em crime de ação penal privada. O ofendido oferece queixa crime em crime 
+de ação penal pública. 
+ 
+A exceção de ilegitimidade ad processum é uma exceção dilatória - resulta no retardamento do feito. 
+Exemplo: menor de dezoito anos que contrata advogado e oferece queixa crime. 
+ 
+3.3. Quanto à forma de processamento: 
+a. Exceção interna: aquela que pode ser oposta nos próprios autos do processo principal. 
+ 
+b. Exceção instrumental: aquela que demanda autuação em apartado - adotada pelo CPP. 
+ 
+CPP 
+Art. 111.  As exceções serão processadas em autos apartados e não suspenderão, em regra, o andamento da 
+ação penal. 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+CPP 
+Art. 396-A.  Na resposta, o acusado poderá argüir preliminares e alegar tudo o que interesse à sua defesa, 
+oferecer documentos e justificações, especificar as provas pretendidas e arrolar testemunhas, qualificando-as 
+e requerendo sua intimação, quando necessário.           (Incluído pela Lei nº 11.719, de 2008). 
+§ 1o  A exceção será processada em apartado, nos termos dos arts. 95 a 112 deste Código.           (Incluído pela 
+Lei nº 11.719, de 2008). 
+ 
+Apesar da sistemática adotada pelo CPP, a oposição de uma exceção no bojo da resposta à acusação não 
+prejudica seu conhecimento pelo juiz. 
+ 
+Bloco 02: 
+4. Natureza jurídica das exceções. 
+Direito público subjetivo que atua como corolário da ampla defesa. 
+  
+5. Exceção de suspeição (impedimento ou incompatibilidade). 
+As causas de suspeição (impedimento ou incompatibilidade) serão estudadas na aula de “Sujeitos do 
+Processo”. 
+  
+A exceção de suspeição (impedimento ou incompatibilidade) tem precedência sobre as demais exceções. Ela 
+pode acarretar a suspensão do feito caso haja concordância da parte contrária.  
+ 
+Além disso, é a única exceção que não é apreciada pelo juízo de primeiro grau - ao ser oposta, ela é enviada 
+ao TJ ou TRF. 
+ 
+A imparcialidade deve ser apreciada nos autos da respectiva exceção. 
+ 
+CPP 
+Art. 96.  A arguição de suspeição precederá a qualquer outra, salvo quando fundada em motivo superveniente. 
+ 
+ 
+ 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+Exceção:  
+STF: “(...) É possível o exame da alegação de parcialidade do magistrado em sede de Habeas Corpus se, a partir 
+dos elementos já produzidos e juntados aos autos do remédio colateral, restar evidente a incongruência ou a 
+inconsistência da motivação judicial das decisões das instâncias inferiores. (...)”. (STF, HC 164.493-PR, Rel. Min. 
+Gilmar Mendes, j. 23.03.2021, DJ 04.06.2021). 
+ 
+MP/BA 2023 (CESPE/CEBRASPE) - Conforme o CPP, a exceção cuja arguição, em regra, precederá às demais é 
+a de  
+A  incompetência de juízo.  
+B  litispendência.  
+C  coisa julgada.  
+D  ilegitimidade de parte.  
+E  suspeição. 
+GABARITO: E 
+ 
+5.1. Reconhecimento de ofício da suspeição. 
+A suspeição deve ser reconhecida de ofício pelo juiz, evitando-se assim questionamentos quanto a possível 
+crime de prevaricação. 
+ 
+CPP 
+Art. 97.  O juiz que espontaneamente afirmar suspeição deverá fazê-lo por escrito, declarando o motivo legal, 
+e remeterá imediatamente o processo ao seu substituto, intimadas as partes. 
+ 
+5.2. Oposição da exceção de suspeição. 
+A oposição da exceção de suspeição deve ser realizada por escrito, acompanhada de procuração com poderes 
+especiais (incluindo o Defensor Público). 
+ 
+A petição dispensa procuração se for assinada pelo acusado. 
+ 
+CPP 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+Art. 98.  Quando qualquer das partes pretender recusar o juiz, deverá fazê-lo em petição assinada por ela 
+própria ou por procurador com poderes especiais, aduzindo as suas razões acompanhadas de prova 
+documental ou do rol de testemunhas. 
+ 
+CPP 
+Art. 99.  Se reconhecer a suspeição, o juiz sustará a marcha do processo, mandará juntar aos autos a petição 
+do recusante com os documentos que a instruam, e por despacho se declarará suspeito, ordenando a remessa 
+dos autos ao substituto. 
+ 
+CPP 
+Art. 100.  Não aceitando a suspeição, o juiz mandará autuar em apartado a petição, dará sua resposta dentro 
+em três dias, podendo instruí-la e oferecer testemunhas, e, em seguida, determinará sejam os autos da 
+exceção remetidos, dentro em 24 vinte e quatro horas, ao juiz ou tribunal a quem competir o julgamento. 
+§ 1o  Reconhecida, preliminarmente, a relevância da argüição, o juiz ou tribunal, com citação das partes, 
+marcará dia e hora para a inquirição das testemunhas, seguindo-se o julgamento, independentemente de mais 
+alegações. 
+§ 2o  Se a suspeição for de manifesta improcedência, o juiz ou relator a rejeitará liminarmente. 
+ 
+CPP 
+Art. 101.  Julgada procedente a suspeição, ficarão nulos os atos do processo principal, pagando o juiz as custas, 
+no caso de erro inescusável; rejeitada, evidenciando-se a malícia do excipiente, a este será imposta a multa 
+de duzentos mil-réis a dois contos de réis. 
+ 
+Obs.: A suspeição é causa de nulidade absoluta. 
+ 
+CPP 
+Art. 102.  Quando a parte contrária reconhecer a procedência da arguição, poderá ser sustado, a seu 
+requerimento, o processo principal, até que se julgue o incidente da suspeição. 
+ 
+MP/PR (2025) – Indique a alternativa em que a suspensão do processo criminal não suspende o prazo 
+prescricional: 
+a) Suspensão condicional do processo prevista no art. 89 da Lei no 9.099/1995. 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+b) Sustação do processo criminal até que se julgue a exceção de suspeição do juiz oposta por uma das partes, 
+quando a parte contrária reconhecer a procedência da arguição e requerer a suspensão do processo principal. 
+c) Suspensão do processo em face do réu citado por edital que não comparece nem constitui advogado no 
+processo. 
+d) Suspensão do processo criminal enquanto não resolvida, em outro processo, questão de que dependa o 
+reconhecimento da existência do crime. 
+e) Sustação da ação penal em face dos membros do Congresso Nacional, determinada pelo voto da maioria 
+dos integrantes da respectiva Casa Legislativa. 
+GABARITO: B 
+ 
+5.3. Recursos adequados. 
+A exceção de suspeição é a única julgada pelos tribunais e por isso não admite RESE. 
+ 
+O RESE é cabível contra decisão de juiz de primeiro grau. 
+ 
+Não é cabível o RESE do art. 581, III, do CPP, sendo admitida a interposição de RE, Resp, HC e MS. 
+ 
+CPP 
+Art. 581.  Caberá recurso, no sentido estrito, da decisão, despacho ou sentença: 
+(...) 
+III – que julgar procedentes as exceções, salvo a de suspeição; 
+ 
+5.4. Suspeição do órgão do Ministério Público. 
+CPP 
+Art. 258.  Os órgãos do Ministério Público não funcionarão nos processos em que o juiz ou qualquer das partes 
+for seu cônjuge, ou parente, consanguíneo ou afim, em linha reta ou colateral, até o terceiro grau, inclusive, 
+e a eles se estendem, no que Ihes for aplicável, as prescrições relativas à suspeição e aos impedimentos dos 
+juízes. 
+ 
+Há controvérsias sobre o art. 104 do CPP: 
+CPP 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+Art. 104.  Se for arguida a suspeição do órgão do Ministério Público, o juiz, depois de ouvi-lo, decidirá, sem 
+recurso, podendo antes admitir a produção de provas no prazo de três dias. 
+ 
+- 1ª corrente: o julgamento da suspeição do MP é competência do juiz de 1 grau; 
+- 2ª corrente: o entendimento acima viola o princípio do Promotor Natural, de forma que a exceção de 
+suspeição deve ser julgada pela instância de revisão ministerial.  
+ 
+MP/GO 2024 (FGV) Matheus, Promotor de Justiça no âmbito do Ministério Público do Estado de Goiás, preside 
+investigação em face de João, suposto autor de crime contra o patrimônio. Durante a tramitação do 
+procedimento, o investigado argui a suspeição do membro do Parquet. Nesse cenário, considerando as 
+disposições da Resolução nº 07/2018 do Colégio de Procuradores de Justiça do Ministério Público do Estado 
+de Goiás, assinale a afirmativa correta. 
+(A) Com a recusa fundamentada da alegação de suspeição por parte do presidente do procedimento 
+investigatório criminal e, encaminhados os autos ao Procurador-Geral de Justiça, este poderá, sendo relevante 
+o fundamento da arguição de suspeição, suspender liminarmente a tramitação do feito, pelo prazo máximo 
+de sessenta dias, dando ciência ao Promotor de Justiça e ao excipiente. 
+(B) O presidente do procedimento investigatório criminal, caso não concorde com a alegação de suspeição, 
+lançará nos autos da exceção, no prazo de cinco dias, manifestação fundamentada na qual recusará a 
+suspeição, remetendo os autos, em três dias, ao Procurador-Geral de Justiça para decisão, a ser tomada no 
+prazo máximo de trinta dias. 
+(C) O presidente do procedimento investigatório criminal, caso concorde com a alegação de suspeição, 
+transferirá a presidência ao substituto legal, dando conhecimento dos fatos, em três dias, ao Procurador-Geral 
+de Justiça. 
+(D) A arguição de suspeição será formalizada em peça própria, cujas razões deverão ser apresentadas no prazo 
+de dois dias, instruídas com a prova do fato constitutivo alegado, sob pena de não conhecimento. 
+(E) Os autos do procedimento investigatório criminal, se transferida a presidência da investigação, tramitarão 
+na Promotoria de Justiça do substituto legal. 
+GABARITO: B 
+ 
+5.5. Suspeição da autoridade policial. 
+Não é possível declarar a suspeição da autoridade policial. 
+ 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+Exemplo: delegado que é a vítima e preside a investigação. 
+ 
+CPP 
+Art. 107.  Não se poderá opor suspeição às autoridades policiais nos atos do inquérito, mas deverão elas 
+declarar-se suspeitas, quando ocorrer motivo legal. 
+ 
+Bloco 03: 
+6. Exceção de incompetência. 
+O CPP não especifica qual a espécie de exceção de incompetência se refere, de forma que a melhor 
+interpretação é no sentido de que pode ser oposta em relação a incompetência absoluta ou relativa. 
+ 
+A exceção pode ser oposta oral ou por escrito, por qualquer das partes (MP - inclusive antes do processo, 
+querelante, assistente de acusação).  
+ 
+CPP 
+Art. 108.  A exceção de incompetência do juízo poderá ser oposta, verbalmente ou por escrito, no prazo de 
+defesa. 
+§1o  Se, ouvido o Ministério Público, for aceita a declinatória, o feito será remetido ao juízo competente, onde, 
+ratificados os atos anteriores, o processo prosseguirá. 
+§2o  Recusada a incompetência, o juiz continuará no feito, fazendo tomar por termo a declinatória, se 
+formulada verbalmente. 
+ 
+CPP 
+Art. 581.  Caberá recurso, no sentido estrito, da decisão, despacho ou sentença: 
+(...) 
+II - que concluir pela incompetência do juízo; (de ofício) 
+III – que julgar procedentes as exceções, salvo a de suspeição; 
+ 
+Caso o juiz entenda pela improcedência da decisão, não será possível a interposição de RESE, mas é possível 
+utilizar o HC e/ou discutir a matéria em preliminar de futura e eventual apelação. 
+ 
+ 
+ 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+7. Exceção de ilegitimidade. 
+Abarca a ilegitimidade ad causam (peremptória) e a ad processum (dilatória). 
+ 
+Deve observar o mesmo prosseguimento da exceção de incompetência 
+ 
+CPP 
+Art. 110.  Nas exceções de litispendência, ilegitimidade de parte e coisa julgada, será observado, no que Ihes 
+for aplicável, o disposto sobre a exceção de incompetência do juízo. 
+§1o  Se a parte houver de opor mais de uma dessas exceções, deverá fazê-lo numa só petição ou articulado. 
+§2o  A exceção de coisa julgada somente poderá ser oposta em relação ao fato principal, que tiver sido objeto 
+da sentença. 
+ 
+CPP 
+Art. 581.  Caberá recurso, no sentido estrito, da decisão, despacho ou sentença: 
+I - que não receber a denúncia ou a queixa; (art. 395, II, CPP) 
+(...) 
+III - que julgar procedentes as exceções, salvo a de suspeição; 
+(...) 
+XIII - que anular o processo da instrução criminal, no todo ou em parte; 
+(...) 
+ 
+8. Exceção de litispendência. 
+A natureza jurídica da litispendência é de pressuposto processual de validade objetivo extrínseco negativo. 
+ 
+A litispendência ocorre quando um mesmo acusado responde a dois ou mais processos versando sobre a 
+mesma imputação. (obs.: a classificação não é relevante, mas sim o fato delituoso atribuído ao acusado).  
+ 
+STF: “(...) Recurso ordinário em habeas corpus. Alegação de litispendência. Não ocorrência. Crimes de natureza 
+comum e castrense.  Constrangimento ilegal não caracterizado. Recurso a que se nega provimento.”. (STF, 2ª 
+Turma, RHC 108.491/MG, Rel. Min. Gilmar Mendes, j. 28/02/2012). 
+ 
+CPP 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+Art. 593. Caberá apelação no prazo de 5 (cinco) dias: 
+(...)  
+II - das decisões definitivas, ou com força de definitivas, proferidas por juiz singular nos casos não previstos no 
+Capítulo anterior; 
+ 
+É possível que a litispendência seja reconhecida de ofício - nesse caso, o processo será extinto e essa será uma 
+decisão com força de definitiva que não se sujeita ao cabimento do RESE, mas sim apelação - art. 593, III, CPP. 
+ 
+CPP 
+Art. 581.  Caberá recurso, no sentido estrito, da decisão, despacho ou sentença: 
+(...) 
+III - que julgar procedentes as exceções, salvo a de suspeição; 
+(...) 
+ 
+9. Exceção de coisa julgada. 
+9.1. Conceito de coisa julgada. 
+A decisão judicial se torna imutável. Os efeitos da coisa julgada, que é a imutabilidade, ocorre quando não 
+couber mais recurso contra a decisão. 
+ 
+9.2. Coisa julgada formal e material. 
+A coisa julgada formal é um fenômeno endoprocessual - imutabilidade da decisão dentro do processo em que 
+foi proferida (exemplo: decisão de impronúncia). 
+ 
+A coisa julgada material pressupõe a coisa julgada formal. Ela é a imutabilidade da decisão fora do processo 
+em que foi proferida (exemplo: decisão de absolvição sumária). 
+ 
+9.3. Coisa julgada e coisa soberanamente julgada. 
+A expressão “coisa julgada” geralmente é utilizada diante de imutabilidade relativa. 
+Exemplo: sentença condenatória ou absolutória imprópria - admite revisão criminal e HC. 
+ 
+A expressão “coisa soberanamente julgada” é utilizada para se referir a imutabilidade absoluta. 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+Exemplo: sentença absolutória própria ou declaratória da extinção da punibilidade, ainda que a decisão tenha 
+sido proferida por juízo absolutamente incompetente . 
+ 
+9.4. Limites objetivos e subjetivos da coisa julgada. 
+Os limites objetivos dizem respeito ao fato da vida que foi imputado ao acusado no primeiro processo e objeto 
+de sentença, pouco importando a classificação formulada. 
+ 
+Os limites subjetivos existem se a imputação recai sobre o mesmo acusado. 
+ 
+Convenção Americana de Direitos Humanos. 
+Artigo 8º - Garantias judiciais 
+(...) 
+4. O acusado absolvido por sentença transitada em julgado não poderá ser submetido a novo processo pelos 
+mesmos fatos. 
+ 
+Bloco 05: 
+a. Limites objetivos. 
+STF: “(...) ALEGAÇÃO DE DUPLICIDADE DE PROCESSOS SOBRE OS MESMOS FATOS. CRIMES DE NATUREZA 
+COMUM E CASTRENSE. CUMPRIMENTO DE TRANSAÇÃO PENAL E EXTINÇÃO DA PUNIBILIDADE NA JUSTIÇA 
+ESTADUAL. COISA JULGADA MATERIAL. PERSECUÇÃO PENAL NA JUSTIÇA MILITAR. PRINCÍPIO DO NE BIS IN 
+IDEM: AUSÊNCIA DE PLAUSIBILIDADE JURÍDICA DOS FUNDAMENTOS APRESENTADOS. HABEAS CORPUS 
+INDEFERIDO. 1. Eventual reconhecimento da coisa julgada ou da extinção da punibilidade do crime de abuso 
+de autoridade na Justiça comum não teria o condão de impedir o processamento do Paciente na Justiça 
+Castrense pelos crimes de lesão corporal leve e violação de domicílio. (...)”. (STF, 1ª Turma, HC 92.912/RS, Rel. 
+Min. Cármen Lúcia, DJE 165 18/12/2007). 
+ 
+CPP 
+Art. 110.  (...)  
+(...) 
+§2º A exceção de coisa julgada somente poderá ser oposta em relação ao fato principal, que tiver sido objeto 
+da sentença. 
+ 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+Obs.: a exceção de coisa julgada não pode ser utilizada para questionar a fundamentação da decisão -  pois 
+apenas seu dispositivo é por ela protegido. 
+ 
+A exceção de coisa julgada só pode ser manejada em relação ao fato principal - questão prejudicial devolutiva 
+relativa (art. 93). 
+ 
+a.1. Crime continuado: art. 71 do CP - “A” é denunciado e condenado por quatro crimes de estelionato em 
+continuidade delitiva e, após a condenação, tem-se a notícia do quinto crime praticado na mesma série.  
+ 
+Nesse caso, se o quinto delito não foi denunciado e objeto de sentença, ele não é abrangido pelos limites 
+objetivos da coisa julgada e pode ser objeto de denúncia. 
+ 
+Em sede de execução penal, o juízo competente poderá realizar a unificação nos termos do art. 71 do CP.  
+ 
+a.2. Concurso formal de delitos: art. 70 do CP - mediante uma ação o agente comete dois ou mais crimes. 
+ 
+Exemplo: “A” dirige na contramão de direção e em alta velocidade, atingindo duas pessoas - uma falece e a 
+outra sofre lesões corporais. Nesse caso, “A” pratica homicídio culposo na direção de veículo automotor e 
+lesão corporal culposa na direção de veículo automotor. 
+ 
+Se “A” é denunciado por apenas um dos crimes (homicídio culposo) e é absolvido, é possível que seja 
+processado novamente pelo crime de lesão corporal? Sim, pois não foi abrangida pela coisa julgada. Contudo, 
+deve ser observada a causa absolutória do primeiro delito - se com base na inexistência do fato ou na negativa 
+de autoria, há repercussão nos demais crimes.  
+ 
+a.3. Crime permanente e habitual: 
+ 
+Exemplo: “A” é condenado com trânsito em julgado pelo crime de associação criminosa e continua associado 
+à organização. Nesse caso, a doutrina entende ser possível uma nova denúncia contra “A” porque embora se 
+trate de crime permanente, a manutenção de sua associação é uma nova imputação que não é abrangida 
+pelos limites objetivos da coisa julgada. 
+ 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+No exemplo acima, é possível o reconhecimento de um crime permanente continuado. 
+ 
+b. Limites subjetivos: diz respeito à mesma pessoa do acusado. 
+ 
+Nesse caso, a coisa julgada só beneficia o mesmo acusado. 
+ 
+STJ: “(...) A absolvição de um dos acusados, no caso de concurso de pessoas, pelo Tribunal do Júri, não implica 
+a dos demais, ainda que a imputação seja a mesma, tudo a depender, por obvio, das provas produzidas contra 
+cada um deles e desde que o veredicto popular condenatório não se revele manifestamente contrário à prova 
+dos autos, como se deu na espécie. Ordem denegada”. (STJ, 5ª Turma, HC 126.064/PB, Rel. Min. Felix Fischer, 
+DJe 06/04/2009). 
+ 
+9.5. Duplicidade de sentenças condenatórias com trânsito em julgado. 
+Nesse caso, deve prevalecer a decisão que transitou em julgado primeiro. 
+ 
+STF: “(...) Os institutos da litispendência e da coisa julgada direcionam à insubsistência do segundo processo e 
+da segunda sentença proferida, sendo imprópria a prevalência do que seja mais favorável ao acusado”. (STF, 
+1ª Turma, HC 101.131/DF, Rel. Min. Marco Aurélio, DJe 029 09/02/2012). 
+ 
+STJ: “Diante do trânsito em julgado de duas sentenças condenatórias por fatos idênticos, deve prevalecer a 
+condenação mais favorável ao réu, ante a observância dos princípios do favor rei e favor libertatis”. (STJ, 6ª 
+Turma, HC 281.101/SP, Rel. Min. Sebastião Reis Júnior, j. 03/10/2017, DJe 24/11/2017). 
+ 
+Informativo n. 642 do STJ: no sentido de que, diante do duplo julgamento do mesmo fato, deve prevalecer a 
+sentença que transitou em julgado em primeiro lugar: STJ, 6ª Turma, RHC 69.586/PA, Rel. Min. Rogério Schietti 
+Cruz, j. 27/11/2018, DJe 04/02/2019. No caso em exame, a prevalência da primeira decisão imutável é 
+reforçada pela quebra do dever de lealdade processual por parte da defesa. Ainda que os documentos 
+anexados aos autos permitam concluir que eles foram assistidos pela Defensoria Pública nas duas ações penais 
+– possivelmente, por profissionais distintos –, é pouco crível que, quando cientificados da segunda persecução 
+criminal existente em seu desfavor, não hajam informado a pessoa responsável pela sua defesa que já estavam 
+sendo processados pelos mesmos fatos. A leitura da segunda sentença – proferida após o trânsito em julgado 
+da condenação – permite concluir que a duplicidade não foi mencionada sequer nas alegações finais. Tudo 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+leva a crer que, sabedora da dupla persecução criminal contra os réus, e que já haviam sido condenados no 
+outro processo a defesa prosseguiu na segunda ação e, ao ser exitosa, buscou a anulação do primeiro decisum 
+na via mandamental. (...) 
+ 
+No ponto, deve-se destacar ser assente nessa Corte Superior o entendimento de que: "Vige no sistema 
+processual penal o princípio da lealdade, da boa-fé objetiva e da cooperação entre os sujeitos processuais, 
+não sendo lícito à parte arguir vício para o qual concorreu em sua produção, sob pena de se violar o princípio 
+de que ninguém pode se beneficiar da própria torpeza - nemo auditur propriam turpitudinem allegans" (RHC 
+n. 77.692/BA, Rel. Ministro Felix Fischer, 5ª Turma, DJe 18/10/2017). Ademais, sobre o tema, o Supremo 
+Tribunal Federal entende que "demonstrado o 'bis in idem', e assim a litispendência, prevalece a condenação 
+imposta na primeira ação" (HC n. 69.615/SP, Rel. Ministro Carlos Velloso, 2ª Turma, DJ 19/2/1993) e que "os 
+institutos da litispendência e da coisa julgada direcionam à insubsistência do segundo processo e da segunda 
+sentença proferida, sendo imprópria a prevalência do que seja mais favorável ao acusado" (HC n. 101.131/DF, 
+Rel. Ministro Luiz Fux, Rel. p/ acórdão Ministro Marco Aurélio, 1ª Turma, DJe 10/2/2012). Com base nessas 
+premissas, reconhece-se a prevalência da primeira sentença transitada em julgado. 
+ 
+9.6. Recursos adequados. 
+- reconhecimento da coisa julgada de ofício pelo magistrado = apelação - art. 593 DO CPP;  
+- julgamento procedente da exceção de coisa julgada = RESE art. 581 do CPP; 
+- julgamento improcedente da exceção de coisa julgada - preliminar de apelação. 
+ 
+CPP 
+Art. 593. Caberá apelação no prazo de 5 (cinco) dias: 
+(...)  
+II - das decisões definitivas, ou com força de definitivas, proferidas por juiz singular nos casos não previstos no 
+Capítulo anterior; 
+ 
+CPP 
+Art. 581.  Caberá recurso, no sentido estrito, da decisão, despacho ou sentença: 
+(...) 
+III - que julgar procedentes as exceções, salvo a de suspeição; 
+(...) 

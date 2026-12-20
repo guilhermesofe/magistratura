@@ -1,0 +1,1378 @@
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+DIREITO PROCESSUAL CIVIL 
+FERNANDO GAJARDONI 
+AULA 12 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+ 
+ 
+Tema: Petição inicial e pedido 
+ 
+ 
+ 
+Sumário 
+1. Petição inicial 
+1.1. Aspectos gerais e conceito (instrumento da demanda) 
+1.2. Momentos da petição inicial e seus efeitos 
+1.3. Requisitos da petição inicial (art. 319/320 CPC) 
+2. Pedido 
+2.1. Espécies (imediato/mediato) 
+2.2. Princípio da congruência ou da adstrição (141 e 492 CPC) (Pontos sensíveis: previdenciário e processo coletivo) 
+2.3. Pedido certo/expresso (322 CPC). Exceções 
+2.4. Pedido determinado/quantificado (324 CPC). Exceções (324, § 1º: 509/512 CPC) 
+2.5. Pedido genérico de dano moral? (s. 326 do STJ x art. 292, V, CPC REsp 1.837.386) 
+2.6. Ampliação/alteração do pedido e limites (329 CPC) 
+CUMULAÇÃO DE PEDIDOS 
+ 
+BLOCO 1 
+ 
+1. Petição inicial 
+ 
+Dentro do processo de conhecimento, cujo objeto é declarar o direito, temos dois grandes procedimentos ou ritos: 
+procedimento comum e os procedimentos especiais. 
+ 
+
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+O procedimento comum começa no art. 318 do CPC e vai até o art. 508 do CPC. Os procedimentos especiais começam no 
+art. 539 e vão até o artigo 770 do CPC.  
+ 
+Começaremos o estudo do processo de conhecimento de rito comum. O art. 318 deixa claro que o processo de 
+conhecimento de rito comum é a base de todos os demais processos. Na falta de regras da execução ou dos 
+procedimentos especiais se aplica o rito comum.  
+ 
+Art. 318. Aplica-se a todas as causas o procedimento comum, salvo disposição em contrário deste Código ou de lei. 
+Parágrafo único. O procedimento comum aplica-se subsidiariamente aos demais procedimentos especiais e ao processo 
+de execução. 
+ 
+ 
+1.1. Aspectos gerais e conceito (instrumento da demanda) 
+ 
+A petição inicial é o instrumento da demanda. Não é a ação, não é o processo, não é a relação jurídica processual. Isso 
+porque essas últimas estão no plano abstrato, são idealizações. A petição inicial é algo concreto. Por meio dela se 
+demanda algo contra ou em face de alguém. Por isso, é muito comum se fazer analogia entre o contrato versus o 
+instrumento do contrato e da demanda versus o instrumento da demanda (petição inicial).  
+ 
+O instrumento do contrato é o papel ou o arquivo digital onde se contém as cláusulas do contrato, onde se assina, onde 
+se porta, arquiva. O instrumento do contrato não é o contrato, que consiste na relação jurídica, está no campo da 
+abstração. A relação jurídica contratual é algo abstrato, no plano do dever ser. Quando se materializa o que se combinou 
+no papel, isso não é o contrato (que é a relação jurídica).  
+ 
+A petição inicial não é a ação, o processo, a demanda, não é a relação jurídica processual. A petição inicial é a 
+materialização da demanda, onde se coloca o que se quer, o que ocorreu, o pedido, valor da causa. Por isso não se 
+confunde a demanda com a petição inicial (instrumento da demanda).  
+ 
+A petição inicial é pressuposto processual de validade para a maioria da doutrina. Não existe processo sem alguém 
+pedindo, sem alguém levando ao judiciário uma postulação. Somente em caráter ultra excepcional o judiciário age sem 
+alguém provocar. Portanto, a maneira de se provocar é por meio da petição inicial.  
+ 
+ 
+1.2. Momentos da petição inicial e seus efeitos 
+ 
+
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+Quando alguém faz uma petição inicial, se não levá-la ao órgão jurisdicional, isso equivale a nada. Não há demanda. 
+ 
+A partir do momento em que a petição é encaminhada para um órgão jurisdicional se pode falar em seus efeitos. É o 
+momento  que vai definir o efeito que a petição tem no campo do direito processual civil.  
+ 
+Dividiremos a análise dos efeitos da petição inicial em três momentos distintos: 
+ 
+a) Na propositura/protocolo: início do processo (312 do CPC) 
+ 
+Art. 312. Considera-se proposta a ação quando a petição inicial for protocolada, todavia, a propositura da ação só produz 
+quanto ao réu os efeitos mencionados no art. 240 depois que for validamente citado. 
+ 
+No protocolo da inicial tem-se o início do processo civil brasileiro. Hoje o protocolo, no processo digital, é um “clique” no 
+enviar. Quando se envia, o próprio sistema eletrônico gera um protocolo digital. O processo civil começa com o protocolo 
+da petição inicial.  
+ 
+b) No registro (juízo único) ou distribuição (vários juízos):  
+ 
+Registro – há unidades judiciárias que são compostas por apenas uma vara. Aqui não há distribuição, pois a pessoa 
+protocola a petição inicial que passará, em um segundo momento, pelo registro. O registro é colocar no sistema, conferir 
+os dados, as marcações necessárias, para fazer a catalogação de tudo que tem de importante para se saber daquela 
+petição inicial. Não há sorteio por haver uma vara só.  
+ 
+Distribuição – há unidades judiciárias compostas por mais de uma vara. Ex: Cidade de Franca. Após o protocolo, será 
+necessário sortear para qual vara irá cair.  
+ 
+Efeitos da petição inicial no momento do registro ou distribuição: 
+ 
+i) 
+perpetuatio jurisdictionis (43 CPC) 
+ 
+De acordo com o art. 43 do CPC, uma vez registrada ou distribuída uma petição inicial, aquele juízo do registro ou da 
+distribuição terá sua competência perpetuada para a causa. Se não houver uma causa modificativa da competência, o 
+processo que começa lá começa se finda. 
+ 
+
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+Art. 43. Determina-se a competência no momento do registro ou da distribuição da petição inicial, sendo irrelevantes as 
+modificações do estado de fato ou de direito ocorridas posteriormente, salvo quando suprimirem órgão judiciário ou 
+alterarem a competência absoluta. 
+ 
+Exceções: existem causas modificativas da competência que permitem que o processo comece um uma unidade e termine 
+em outra.  
+ 
+ii) 
+prevenção (59 e 286 CPC) 
+ 
+É o fenômeno que liga um juízo funcionalmente a um processo conexo, dependente, acessório. Quando se tiver uma vara 
+que já conhece de um caso e outro caso que é conexo, dependente, acessório, chega, esse juízo da primeira ação já estará 
+prevento para a primeira ação. E o que define a prevenção é o momento do registro e da distribuição.  
+ 
+Art. 59. O registro ou a distribuição da petição inicial torna prevento o juízo. 
+ 
+Art. 286. Serão distribuídas por dependência as causas de qualquer natureza: 
+I - quando se relacionarem, por conexão ou continência, com outra já ajuizada; 
+II - quando, tendo sido extinto o processo sem resolução de mérito, for reiterado o pedido, ainda que em litisconsórcio com 
+outros autores ou que sejam parcialmente alterados os réus da demanda; 
+III - quando houver ajuizamento de ações nos termos do art. 55, § 3º , ao juízo prevento. 
+Parágrafo único. Havendo intervenção de terceiro, reconvenção ou outra hipótese de ampliação objetiva do processo, o 
+juiz, de ofício, mandará proceder à respectiva anotação pelo distribuidor. 
+ 
+c) No despacho positivo: interrupção precária prescrição (incompetência), c/ retroação à data da 
+propositura/protocolo (240, § 1º, CPC e 202, I, CC) 
+ 
+O despacho positivo ocorre toda vez que o juiz analisa a petição inicial e, após a análise, coloca o famoso “cite-se”. O 
+despacho positivo é aquele que o juiz reconhece a viabilidade da demanda, determinando a citação do adverso. O autor 
+terá que prover os meios necessários para que a petição ocorra. Eles estão previstos no art. 240, parágrafos. 
+ 
+Se a parte entra com a inicial e o juiz admite, interrompe a prescrição. Mas só haverá o efeito da interrupção se a parte, 
+a partir do momento em que o juiz deferir a citação, prover os meios necessários para que a citação seja feita no modo e 
+prazo previstos no código civil. Se a parte não prover os meios necessários, não interrompe a prescrição e, por isso, essa 
+interrupção é precária.  
+ 
+
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+Para evitar o risco que a demora do serviço judiciário possa comprometer o direito, o código estabelece no art. 240, §1º, 
+a interrupção se dá com o despacho positivo que ordena a citação, mas retroagirá à data da propositura da ação.  
+ 
+O momento de interrupção da prescrição é o do despacho positivo, mas sempre a lei determina que ela retroage a data 
+do requerimento da petição inicial.  
+ 
+Art. 240. A citação válida, ainda quando ordenada por juízo incompetente, induz litispendência, torna litigiosa a coisa e 
+constitui em mora o devedor, ressalvado o disposto nos arts. 397 e 398 da Lei nº 10.406, de 10 de janeiro de 2002 (Código 
+Civil) . 
+§ 1º A interrupção da prescrição, operada pelo despacho que ordena a citação, ainda que proferido por juízo incompetente, 
+retroagirá à data de propositura da ação. 
+§ 2º Incumbe ao autor adotar, no prazo de 10 (dez) dias, as providências necessárias para viabilizar a citação, sob pena 
+de não se aplicar o disposto no § 1º. 
+§ 3º A parte não será prejudicada pela demora imputável exclusivamente ao serviço judiciário. 
+§ 4º O efeito retroativo a que se refere o § 1º aplica-se à decadência e aos demais prazos extintivos previstos em lei. 
+ 
+Art. 202. A interrupção da prescrição, que somente poderá ocorrer uma vez, dar-se-á: 
+I - por despacho do juiz, mesmo incompetente, que ordenar a citação, se o interessado a promover no prazo e na forma 
+da lei processual; 
+ 
+Bloco 2 
+ 
+1.3. Requisitos da petição inicial (art. 319/320 CPC) 
+ 
+A petição inicial, para ser apresentada, pode vir de qualquer forma. Tendo um pedido, há uma petição inicial. Mas ela é 
+um documento técnico. E para ser bem apreciada pelos órgãos jurisdicionais, ela precisa ter requisitos mínimos sem os 
+quais, apesar de ser uma petição inicial, não será apta. Quando se fala em requisitos da petição inicial, se está falando de 
+requisitos que permitam considerar aquela postulação apta a ser apreciada pela jurisdição.  
+ 
+Por isso há distinção entre petição inicial e petição inicial apta. A petição inapta é aquela que não preenche os requisitos 
+adequados para ser seriamente analisada pela jurisdição.  
+ 
+Requisitos da petição inicial:  
+ 
+Art. 319. A petição inicial indicará: 
+
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+I - o juízo a que é dirigida; 
+II - os nomes, os prenomes, o estado civil, a existência de união estável, a profissão, o número de inscrição no Cadastro de 
+Pessoas Físicas ou no Cadastro Nacional da Pessoa Jurídica, o endereço eletrônico, o domicílio e a residência do autor e do 
+réu; 
+III - o fato e os fundamentos jurídicos do pedido; 
+IV - o pedido com as suas especificações; 
+V - o valor da causa; 
+VI - as provas com que o autor pretende demonstrar a verdade dos fatos alegados; 
+VII - a opção do autor pela realização ou não de audiência de conciliação ou de mediação. 
+§ 1º Caso não disponha das informações previstas no inciso II, poderá o autor, na petição inicial, requerer ao juiz diligências 
+necessárias a sua obtenção. 
+§ 2º A petição inicial não será indeferida se, a despeito da falta de informações a que se refere o inciso II, for possível a 
+citação do réu. 
+§ 3º A petição inicial não será indeferida pelo não atendimento ao disposto no inciso II deste artigo se a obtenção de tais 
+informações tornar impossível ou excessivamente oneroso o acesso à justiça. 
+ 
+Art. 320. A petição inicial será instruída com os documentos indispensáveis à propositura da ação. 
+ 
+a) Partes e suas qualificações (§§ - diligências/dispensa) (conflitos possessórios coletivos e réus incertos – art. 554 
+e §§ CPC) 
+ 
+A petição inicial deve contar: 
+ 
+II - os nomes, os prenomes, o estado civil, a existência de união estável, a profissão, o número de inscrição no Cadastro de 
+Pessoas Físicas ou no Cadastro Nacional da Pessoa Jurídica, o endereço eletrônico, o domicílio e a residência do autor e do 
+réu; 
+ 
+E se o autor não saber os dados do réu? 
+ 
+§ 1º Caso não disponha das informações previstas no inciso II, poderá o autor, na petição inicial, requerer ao juiz diligências 
+necessárias a sua obtenção. 
+§ 2º A petição inicial não será indeferida se, a despeito da falta de informações a que se refere o inciso II, for possível a 
+citação do réu. 
+§ 3º A petição inicial não será indeferida pelo não atendimento ao disposto no inciso II deste artigo se a obtenção de tais 
+informações tornar impossível ou excessivamente oneroso o acesso à justiça. 
+
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+Conforme os §s 1º a 3º, se o autor não dispõe dessas informações irá informar ao juiz. E o último irá ajudar o autor a 
+encontrar essas informações por meio dos sistemas informáticos que o juiz tem (Sisbajud, Renajud, Sistemas do cartório 
+de registro de imóveis, possibilidade de oficiar a órgãos não integrantes do estado – ex: casas Bahia, Serasa, SPC, sistema 
+eleitoral, Ecac). O ônus é da parte. 
+ 
+Se não conseguir todos os dados mas, pelo menos, conseguir os dados mínimos, para conseguir citar o réu, o juiz não 
+indefere a petição inicial por falta deles. Depois o juiz complementa os dados na demanda após a citação.  
+ 
+Réus indeterminados: às vezes, ao se entrar como uma ação, quem se vai citar ou demandar é uma coletividade (não no 
+sentido técnico processual – de direitos difusos, coletivos e individuais homogêneos - , mas sim coletividades no ideário 
+de um número indeterminado de pessoas desconhecidas). Nesse caso, com réus indeterminados e desconhecidos, como 
+nos de conflitos possessórios e coletivos (Ex: invasão de movimentos sociais em propriedades), o art. 554 e §s permite 
+que o autor da petição coloque que a ação é ajuizada contra os réus indeterminados “invasores da fazenda X”, sem dizer 
+o nome de ninguém. 
+ 
+E diante de um conflito coletivo pela posse, o juiz vai determinar a citação do réus indeterminados em três frentes: manda 
+o oficial de justiça identificar e citar os réus presentes; manda realizar a citação por edital (para os demais ausentes ou 
+que não quiseram se identificar); e a citação do MP e da Defensoria Pública (do MP pois tem interesse social envolvido e 
+da Defensoria pois se tem caso típico de atuação da Defensoria na defesa dos vulneráveis).   
+ 
+Hoje se fala no custos vulnerabilis, que consiste na atuação da Defensoria Pública na defesa dos interesses dos vulneráveis 
+(quem invade áreas rurais ou urbanas, normalmente, são pessoas vulneráveis econômica e/ou juridicamente).  
+ 
+Quando se propõe uma petição inicial é óbvia que se diz para qual juízo ela é dirigida (inciso I).  
+ 
+Art. 554. A propositura de uma ação possessória em vez de outra não obstará a que o juiz conheça do pedido e outorgue 
+a proteção legal correspondente àquela cujos pressupostos estejam provados. 
+§ 1º No caso de ação possessória em que figure no polo passivo grande número de pessoas, serão feitas a citação pessoal 
+dos ocupantes que forem encontrados no local e a citação por edital dos demais, determinando-se, ainda, a intimação do 
+Ministério Público e, se envolver pessoas em situação de hipossuficiência econômica, da Defensoria Pública. 
+§ 2º Para fim da citação pessoal prevista no § 1º, o oficial de justiça procurará os ocupantes no local por uma vez, citando-
+se por edital os que não forem encontrados. 
+§ 3º O juiz deverá determinar que se dê ampla publicidade da existência da ação prevista no § 1º e dos respectivos prazos 
+processuais, podendo, para tanto, valer-se de anúncios em jornal ou rádio locais, da publicação de cartazes na região do 
+conflito e de outros meios. 
+
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+ 
+ 
+b) Opção pela realização da audiência do art. 334 CPC 
+ 
+Art. 319. A petição inicial indicará: 
+VII - a opção do autor pela realização ou não de audiência de conciliação ou de mediação. 
+ 
+Após a petição inicial ser admitida, no processo de conhecimento de rito comum, o juiz designa uma audiência de 
+conciliação e mediação. O réu não é citado para contestar como regra, mas para participar de uma audiência de 
+conciliação e mediação. O art. 334, §4º, diz que não haverá essa audiência se autor e réu não quiserem, ou seja, disserem 
+que não querem a audiência. O momento adequado para o autor dizer que não quer essa audiência é na petição inicial.  
+ 
+O silêncio significa que se quer a audiência. A lei só dispensa se autor e réu disserem que não quer.  
+ 
+Art. 334. Se a petição inicial preencher os requisitos essenciais e não for o caso de improcedência liminar do pedido, o juiz 
+designará audiência de conciliação ou de mediação com antecedência mínima de 30 (trinta) dias, devendo ser citado o réu 
+com pelo menos 20 (vinte) dias de antecedência. 
+§ 1º O conciliador ou mediador, onde houver, atuará necessariamente na audiência de conciliação ou de mediação, 
+observando o disposto neste Código, bem como as disposições da lei de organização judiciária. 
+§ 2º Poderá haver mais de uma sessão destinada à conciliação e à mediação, não podendo exceder a 2 (dois) meses da 
+data de realização da primeira sessão, desde que necessárias à composição das partes. 
+§ 3º A intimação do autor para a audiência será feita na pessoa de seu advogado. 
+§ 4º A audiência não será realizada: 
+I - se ambas as partes manifestarem, expressamente, desinteresse na composição consensual; 
+II - quando não se admitir a autocomposição. 
+§ 5º O autor deverá indicar, na petição inicial, seu desinteresse na autocomposição, e o réu deverá fazê-lo, por petição, 
+apresentada com 10 (dez) dias de antecedência, contados da data da audiência. 
+§ 6º Havendo litisconsórcio, o desinteresse na realização da audiência deve ser manifestado por todos os litisconsortes. 
+§ 7º A audiência de conciliação ou de mediação pode realizar-se por meio eletrônico, nos termos da lei. 
+§ 8º O não comparecimento injustificado do autor ou do réu à audiência de conciliação é considerado ato atentatório à 
+dignidade da justiça e será sancionado com multa de até dois por cento da vantagem econômica pretendida ou do valor 
+da causa, revertida em favor da União ou do Estado. 
+§ 9º As partes devem estar acompanhadas por seus advogados ou defensores públicos. 
+§ 10. A parte poderá constituir representante, por meio de procuração específica, com poderes para negociar e transigir. 
+§ 11. A autocomposição obtida será reduzida a termo e homologada por sentença. 
+
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+§ 12. A pauta das audiências de conciliação ou de mediação será organizada de modo a respeitar o intervalo mínimo de 
+20 (vinte) minutos entre o início de uma e o início da seguinte. 
+ 
+c) Valor da causa (291/293 CPC) (conceito) (292 § 3º x 293 CPC) (292 V, CPC )(292, III, §§ 1º e 2º, CPC) 
+ 
+Toda disciplina do valor da causa está nos artigos 291 a 293 do CPC.  
+ 
+Art. 291. A toda causa será atribuído valor certo, ainda que não tenha conteúdo econômico imediatamente aferível. 
+ 
+Art. 292. O valor da causa constará da petição inicial ou da reconvenção e será: 
+I - na ação de cobrança de dívida, a soma monetariamente corrigida do principal, dos juros de mora vencidos e de outras 
+penalidades, se houver, até a data de propositura da ação; 
+II - na ação que tiver por objeto a existência, a validade, o cumprimento, a modificação, a resolução, a resilição ou a 
+rescisão de ato jurídico, o valor do ato ou o de sua parte controvertida; 
+III - na ação de alimentos, a soma de 12 (doze) prestações mensais pedidas pelo autor; 
+IV - na ação de divisão, de demarcação e de reivindicação, o valor de avaliação da área ou do bem objeto do pedido; 
+V - na ação indenizatória, inclusive a fundada em dano moral, o valor pretendido; 
+VI - na ação em que há cumulação de pedidos, a quantia correspondente à soma dos valores de todos eles; 
+VII - na ação em que os pedidos são alternativos, o de maior valor; 
+VIII - na ação em que houver pedido subsidiário, o valor do pedido principal. 
+§ 1º Quando se pedirem prestações vencidas e vincendas, considerar-se-á o valor de umas e outras. 
+§ 2º O valor das prestações vincendas será igual a uma prestação anual, se a obrigação for por tempo indeterminado ou 
+por tempo superior a 1 (um) ano, e, se por tempo inferior, será igual à soma das prestações. 
+§ 3º O juiz corrigirá, de ofício e por arbitramento, o valor da causa quando verificar que não corresponde ao conteúdo 
+patrimonial em discussão ou ao proveito econômico perseguido pelo autor, caso em que se procederá ao recolhimento 
+das custas correspondentes. 
+ 
+Art. 293. O réu poderá impugnar, em preliminar da contestação, o valor atribuído à causa pelo autor, sob pena de 
+preclusão, e o juiz decidirá a respeito, impondo, se for o caso, a complementação das custas. 
+ 
+Valor da causa é o representativo monetário do conteúdo econômico da demanda. Ordinariamente é a vantagem 
+econômica que tem o autor caso seu pedido seja acolhido. Toda ação, toda petição inicial, tem que ter valor da causa, 
+ainda que o valor do benefício não seja financeiramente estimado. Nesse último caso admite a fixação do valor da causa 
+por estimativa, para meros efeitos fiscais.  
+ 
+
+ 
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+O valor da causa tem dois fatores que demonstram sua importância. 
+ 
+I Por meio dela que se calcula a taxa judiciária, que consiste no valor que a parte que requer a prestação do serviço 
+jurisdicional paga ao estado em contrapartida ao serviço prestado. O serviço jurisdicional é remunerado por meio de taxa 
+e ordinariamente o cálculo da taxa judiciária é feito com base no valor da causa. Por isso que toda causa tem um valor. 
+ 
+II Quando se analisa o art. 85, §s 2º, 3º e 8º, do CPC, se verifica que o valor da causa pode ser utilizado, se não tiver 
+conteúdo econômico ou não tiver o valor da condenação, como sendo a base de cálculo dos honorários advocatícios.  
+ 
+O art. 85, §2º do CPC, estabelece:  
+ 
+Art. 85. A sentença condenará o vencido a pagar honorários ao advogado do vencedor. 
+ 
+§ 2º Os honorários serão fixados entre o mínimo de dez e o máximo de vinte por cento sobre o valor da condenação, do 
+proveito econômico obtido ou, não sendo possível mensurá-lo, sobre o valor atualizado da causa, atendidos: 
+ 
+I - o grau de zelo do profissional; 
+II - o lugar de prestação do serviço; 
+III - a natureza e a importância da causa; 
+IV - o trabalho realizado pelo advogado e o tempo exigido para o seu serviço. 
+ 
+§ 3º Nas causas em que a Fazenda Pública for parte, a fixação dos honorários observará os critérios estabelecidos nos 
+incisos I a IV do § 2º e os seguintes percentuais: 
+I - mínimo de dez e máximo de vinte por cento sobre o valor da condenação ou do proveito econômico obtido até 200 
+(duzentos) salários-mínimos; 
+II - mínimo de oito e máximo de dez por cento sobre o valor da condenação ou do proveito econômico obtido acima de 200 
+(duzentos) salários-mínimos até 2.000 (dois mil) salários-mínimos; 
+III - mínimo de cinco e máximo de oito por cento sobre o valor da condenação ou do proveito econômico obtido acima de 
+2.000 (dois mil) salários-mínimos até 20.000 (vinte mil) salários-mínimos; 
+IV - mínimo de três e máximo de cinco por cento sobre o valor da condenação ou do proveito econômico obtido acima de 
+20.000 (vinte mil) salários-mínimos até 100.000 (cem mil) salários-mínimos; 
+V - mínimo de um e máximo de três por cento sobre o valor da condenação ou do proveito econômico obtido acima de 
+100.000 (cem mil) salários-mínimos. 
+ 
+
+ 
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+§ 8º Nas causas em que for inestimável ou irrisório o proveito econômico ou, ainda, quando o valor da causa for muito 
+baixo, o juiz fixará o valor dos honorários por apreciação equitativa, observando o disposto nos incisos do § 2º. 
+ 
+O valor da causa, não tendo condenação e não tendo conteúdo econômico, ele é a base de cálculo dos honorários 
+advocatícios.  
+ 
+Exemplos:  
+ 
+- O valor da causa será, nos casos do art. 292, inciso I - na ação de cobrança de dívida, a soma monetariamente corrigida 
+do principal, dos juros de mora vencidos e de outras penalidades, se houver, até a data de propositura da ação;  
+ 
+Se a dívida é de cinco mil, se utiliza o valor dos cinco mil, coloca correção monetária, juros e se chega aos cinco mil e 
+setecentos. Esse valor será o benefício econômico e, no caso, o valor da causa. Recolherá taxa judiciária e os honorários 
+advocatícios do réu, se perder, serão fixados com base no valor da causa.  
+ 
+- ação que se busca a entrega de alguma coisa (por exemplo, um carro) – o valor da causa será o valor do carro, ou seja, 
+do benefício econômico.  
+ 
+- adoção de uma criança – caso sem valor da causa estimado – não há valor para uma criança. Nesse caso se coloca um 
+valor da causa “chutado”, por exemplo, mil reais.   
+ 
+Art. 292, §3º X art. 293 do CPC: 
+ 
+E se a parte não colocar o valor da causa certa? Há algo que possa ser feito para isso ser corrigido? 
+ 
+Sim. E por dois autores processuais diferentes:  
+ 
+1- Pelo juiz, conforme o §3º: 
+ 
+§ 3º O juiz corrigirá, de ofício e por arbitramento, o valor da causa quando verificar que não corresponde ao conteúdo 
+patrimonial em discussão ou ao proveito econômico perseguido pelo autor, caso em que se procederá ao recolhimento 
+das custas correspondentes. 
+ 
+O juiz pode determinar ao autor que emende a inicial para corrigir o valor da causa e recolher as custas faltantes.  
+ 
+
+ 
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+2- O réu poderá impugnar na preliminar de contestação o valor atribuído à causa pelo autor. Isso porque, sendo o pedido 
+julgado improcedente, o juiz acaba usando o valor da causa como base de cálculo dos honorários do advogado do réu, na 
+maioria das vezes.  
+ 
+Art. 293. O réu poderá impugnar, em preliminar da contestação, o valor atribuído à causa pelo autor, sob pena de 
+preclusão, e o juiz decidirá a respeito, impondo, se for o caso, a complementação das custas. 
+ 
+O art. 292, inciso V, estabelece que: 
+ 
+Art. 292. O valor da causa constará da petição inicial ou da reconvenção e será: 
+V - na ação indenizatória, inclusive a fundada em dano moral, o valor pretendido; 
+ 
+O CPC tentou moralizar o pedido de dano moral. Antes do CPC de 2015, havia um hábito de pedir danos morais em valores 
+bens altos e dar valor baixo ao valor da causa. Não havendo critério legal para fixar valor de indenização por dano moral, 
+acaba-se considerando que a causa tem valor inestimável. O CPC moraliza isso. Se pedir valor alto de dano moral, esse 
+será o valor da causa, devendo recolher custas sobre ele. Isso impede o autor de abusar e só pedir o que efetivamente 
+acha que pode ganhar.  
+ 
+Se a parte for beneficiária da gratuidade judiciária ela não paga custas. Não haverá o que fazer. Nesse caso, ela poderá 
+continuar abusando do valor de danos morais.  
+ 
+O artigo 292, inciso III e §s 1º e 2º do CPC, estabelecem:  
+ 
+Art. 292. O valor da causa constará da petição inicial ou da reconvenção e será:; 
+III - na ação de alimentos, a soma de 12 (doze) prestações mensais pedidas pelo autor; 
+ 
+§ 1º Quando se pedirem prestações vencidas e vincendas, considerar-se-á o valor de umas e outras. 
+§ 2º O valor das prestações vincendas será igual a uma prestação anual, se a obrigação for por tempo indeterminado ou 
+por tempo superior a 1 (um) ano, e, se por tempo inferior, será igual à soma das prestações. 
+ 
+Quando se pede alimentos, costuma-se pedir dali para frente. Por isso da previsão do art. 292, inciso III, acima. O valor da 
+causa corresponderá a uma anuidade dos alimentos. 
+ 
+
+ 
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+Os §s 1º e 2º expandem essa regra para estabelecer regra paralela que envolve qualquer tipo de petição inicial envolvendo 
+prestações vivendas. Ou seja, sempre que se pedir prestações vincendas, se pedirá uma anuidade. Equivale a regra das 
+prestações vincendas as prestações alimentícias.  
+ 
+Mas pode ocorrer de se querer prestações vincendas e vencidas. Nesse caso, o CPC diz que se somará uma anuidade das 
+vincendas, se forem mais do que doze, mais as vencidas. Ex: Alimentos – se quer cobrar 32 meses e que, a partir de agora, 
+paga-se no valor de dois mil reais. Se colocará a somatória das vencidas mais 12 meses das vincendas. Se as vincendas 
+durarem somente 5 meses, não será uma anuidade, se utilizando da somatória dos meses vencidos com as vincendas. Só 
+se coloca a somatória de 12 se pedir mais de uma anuidade. Se as vincendas forem menos de 12, será a somatória delas 
+com as vencidas. 
+ 
+Bloco 3 
+ 
+d) Custas (290 CPC) (s/485, § 1º) (s/sucumbência) (ENAM2024)  
+ 
+O pagamento das custas, da taxa judiciária, é a contraprestação que é paga pelo jurisdicionado para remunerar a 
+prestação do serviço judiciário. Ao se entrar com uma ação a parte paga valor, salvo se ela tiver gratuidade judiciária. Isso 
+é uma contraprestação pelo serviço que o estado faz, prestando a atividade jurisdicional. 
+ 
+Se, eventualmente, a parte protocolar a petição inicial e o juiz, ao verificar-la, no terceiro momento, identifica que não 
+foram recolhidas as custas, ele mandará a parte recolher as custas. Se a parte não recolher o art. 290 dá a consequência: 
+ 
+ Art. 290. Será cancelada a distribuição do feito se a parte, intimada na pessoa de seu advogado, não realizar o pagamento 
+das custas e despesas de ingresso em 15 (quinze) dias. 
+ 
+Haverá o fenômeno do cancelamento da distribuição. Ele é algo que antecede ao indeferimento da inicial. A inicial não é 
+nem apreciada. A própria análise da petição inicial já é a prestação jurisdicional. Portanto, a parte tem que pagar para ser 
+analisada sua petição inicial.  
+ 
+Não se aplica o art. 485, §1º, do CPC, na hipótese do art. 290. 
+ 
+Art. 485. O juiz não resolverá o mérito quando: 
+I - indeferir a petição inicial; 
+II - o processo ficar parado durante mais de 1 (um) ano por negligência das partes; 
+III - por não promover os atos e as diligências que lhe incumbir, o autor abandonar a causa por mais de 30 (trinta) dias; 
+
+ 
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+(...) 
+§ 1º Nas hipóteses descritas nos incisos II e III, a parte será intimada pessoalmente para suprir a falta no prazo de 5 (cinco) 
+dias. 
+ 
+Ele trata da situação de abandono de causa, que ocorre quando a parte ou seu advogado não dão andamento ao processo 
+conforme determinado pelo juiz. O art. 485, §1º, manda intimar a parte, e não seu advogado, para praticar o ato, sob 
+pena de extinção. Isso é para o abandono de causa. O STJ entende que essa regra não se aplica para o fim de cancelamento 
+de distribuição. O art. 290 diz que a intimação para recolher as custas é na pessoa do advogado. E se ele não recolher as 
+custas, o juiz cancela a distribuição, ainda que a parte nem esteja sabendo.  
+ 
+O STJ também entende que na hipótese de cancelamento da distribuição não há sucumbência, pois não se pode falar 
+propriamente na existência de um processo, já que a distribuição foi cancelada.  
+ 
+e) Documentos indispensáveis (320, CPC) (procuração? Art. 104 CPC) 
+ 
+Art. 320. A petição inicial será instruída com os documentos indispensáveis à propositura da ação. 
+ 
+O que é documento indispensável? De acordo com a doutrina e, de certa maneira com a jurisprudência, documento 
+indispensável é aquele sem o qual não é possível, sequer, se analisar a viabilidade da postulação, a aptidão da petição 
+inicial. 
+ 
+Exemplo: Ação de divórcio – é documento indispensável a prova do casamento; Retificação de registro civil – é necessária 
+a cópia da certidão; 
+ 
+No entanto, não se pode esquecer que na análise da petição inicial se está ainda em fase muito preliminar do processo. E 
+verificar se o autor tem razão ou não é algo que depende de dilação probatória. Logo, nada pode ser considerado como 
+indispensável se o documento, na verdade, não é para verificar a viabilidade da ação, mas sim para verificar a procedência 
+do pedido. E quanto aos documentos necessários para acolhimento do pedido, eles não podem ser exigidos na petição 
+inicial, considerando que, em princípio, esses documentos podem ser apresentados pela outra parte ou requisitados pelo 
+juiz da causa.  
+ 
+Exemplo: Entro com ação dizendo que o terceiro bateu no meu carro e quero indenização. Não fiz boletim de ocorrência. 
+O juiz não pode indeferir a inicial exigindo o boletim de ocorrência. Ele não é documento indispensável, podendo o autor 
+provar que terceiro bateu no seu carro por meio de prova testemunhal. Já na ação de divórcio é necessário a comprovação 
+do casamento. 
+
+ 
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+ 
+Para alguns a procuração é documento indispensável. Em regra, ela é indispensável, pois o juiz, quando analisa a inicial, 
+verifica se quem fala em nome da parte recebeu poderes para tanto. Todavia, o art. 104 do CPC estabelece que a parte 
+pode postular em juízo com seu advogado, não apresentando procuração, em casos específicos em que a necessidade de 
+apresentação pode levar um tempo, e isso gerar preclusão, decadência, prescrição ou algum ato de urgência.  
+ 
+Art. 104. O advogado não será admitido a postular em juízo sem procuração, salvo para evitar preclusão, decadência ou 
+prescrição, ou para praticar ato considerado urgente. 
+§ 1º Nas hipóteses previstas no caput , o advogado deverá, independentemente de caução, exibir a procuração no prazo 
+de 15 (quinze) dias, prorrogável por igual período por despacho do juiz. 
+§ 2º O ato não ratificado será considerado ineficaz relativamente àquele em cujo nome foi praticado, respondendo o 
+advogado pelas despesas e por perdas e danos. 
+ 
+f) Requisitos específicos (330, § 2º e 3º, CPC) (917, § 3º, CPC) (etc) 
+ 
+Para determinados tipos de postulação, o CPC estabelece outros requisitos além daqueles previstos nos artigos 319 e 320.  
+ 
+Art. 330, §1º e §2º, do CPC: 
+§ 2º Nas ações que tenham por objeto a revisão de obrigação decorrente de empréstimo, de financiamento ou de alienação 
+de bens, o autor terá de, sob pena de inépcia, discriminar na petição inicial, dentre as obrigações contratuais, aquelas que 
+pretende controverter, além de quantificar o valor incontroverso do débito. 
+§ 3º Na hipótese do § 2º, o valor incontroverso deverá continuar a ser pago no tempo e modo contratados. 
+ 
+Para se entrar com uma ação para dizer que no financiamento existem ilegalidades. Precisará discriminar na inicial quais 
+são essas ilegalidades. Também deverá dizer a quantificação do valor que entende devido. Dizer a parte que controverte 
+e continuar pagando o restante.  
+ 
+Outro exemplo – ação de embargos de execução: 
+ 
+Art. 917, §3º: § 3º Quando alegar que o exequente, em excesso de execução, pleiteia quantia superior à do título, o 
+embargante declarará na petição inicial o valor que entende correto, apresentando demonstrativo discriminado e 
+atualizado de seu cálculo. 
+ 
+Se  a petição inicial preencher os seis requisitos vistos e ainda tiver preenchido os demais requisitos do art. 319, 
+poderemos dizer que a petição inicial está apta. Aí o juiz permite o processamento da ação. 
+
+ 
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+ 
+ 
+2. Pedido 
+ 
+Entre os requisitos da petição inicial, o art. 913, inciso IV, trata do pedido. É o requisito mais importante da petição inicial.  
+ 
+ 
+2.1. Espécies (imediato/mediato) 
+ 
+Pedido imediato – (é o que está mais perto) é o provimento jurídico desejado. É a providência jurídica que se quer que o 
+juiz conceda.  
+ 
+Pedido mediato – é o bem da vida. Aquilo que se quer usufruir com o acolhimento do pedido.  
+ 
+Exemplo: Pedido imediato – requerer uma sentença condenatória; mediato – pedir a condenação do réu a pagar 
+quinhentos mil reais; No divórcio – pedido imediato: sentença desconstitutiva para que o juiz desconstitua o casamento, 
+pedido mediato – divórcio, o bem da vida, eventualmente, a separação de corpos, divisão de patrimônio, etc.  
+ 
+ 
+2.2. Princípio da congruência ou da adstrição (141 e 492 CPC) (Pontos sensíveis: previdenciário e processo coletivo) 
+ 
+Vige em nosso sistema o princípio da demanda, ou seja, o princípio no qual o juiz não concede pedidos sem que eles 
+tenham sido formulados. Por consequência dele, temos o princípio da congruência ou da adstrição. O CPC o menciona 
+em dois dispositivos: 
+ 
+Art. 141. O juiz decidirá o mérito nos limites propostos pelas partes, sendo-lhe vedado conhecer de questões não suscitadas 
+a cujo respeito a lei exige iniciativa da parte. 
+ 
+Art. 492. É vedado ao juiz proferir decisão de natureza diversa da pedida, bem como condenar a parte em quantidade 
+superior ou em objeto diverso do que lhe foi demandado. 
+Parágrafo único. A decisão deve ser certa, ainda que resolva relação jurídica condicional. 
+ 
+O pedido tem papel fundamental na petição inicial porque se costuma dizer que o pedido é o rascunho da sentença. Isso 
+em razão do juiz somente pode dar aquilo nos limites do que lhe foi postulado, sob pena de violar o princípio da 
+congruência. 
+
+ 
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+ 
+Pontos sensíveis: 
+ 
+I A rigor o art. 141 e 492 bitolam a atividade do juiz que sempre está vinculado ao pedido na inicial. Porém, no âmbito do 
+direito previdenciário e do processo coletivo há quem defenda uma mitigação/relativização do princípio da congruência 
+ou da adstrição. No âmbito previdenciário é sustentado o princípio da transmutação dos benefícios previdenciários. 
+Devido ao caráter altamente social das demandas previdenciárias, os juízes deveriam, verificando a ausência de requisitos 
+de dados pedidos que que lhe foram formulados, mas verificando a presença de outros benefícios, transmuda-los. A parte, 
+por exemplo, pede auxílio doença e o juiz verifica que a incapacidade da parte é definitiva e não temporária. Só cabe 
+auxílio doença se a incapacidade for definitiva. O juiz, então, conforme esse princípio, acolhe o pedido de auxílio doença 
+como sendo pedido de aposentadoria por invalidez. Outro exemplo – a parte entra com ação pedindo benefício 
+previdenciário pedindo aposentadoria rural, mas o juiz verifica que ela não preenche os requisitos legais para tanto. 
+Porém, o juiz verifica que a parte vive em situação de miséria absoluta, é idoso e não tem ninguém que o sustente. Logo, 
+tem direito, em tese, ao benefício assistencial do art. 203, inciso V, da CF 
+ 
+Art. 203. A assistência social será prestada a quem dela necessitar, independentemente de contribuição à seguridade 
+social, e tem por objetivos: 
+V - a garantia de um salário mínimo de benefício mensal à pessoa portadora de deficiência e ao idoso que comprovem não 
+possuir meios de prover à própria manutenção ou de tê-la provida por sua família, conforme dispuser a lei. 
+ 
+No processo coletivo há quem defenda que por conta da altíssima carga de interesse público que há neles, por conta 
+também do número de atingidos, o juiz teria o poder de transmutar o pedido formulado por outro mais adequado às 
+finalidades do processo.  
+ 
+Exemplo: A parte pede que todas as pessoas que fizeram ligação e que foram cobradas indevidamente por elas no período 
+de X a Y, desde que se habilitem no processo e façam a execução dos valores, recebam a quantia do pulso cobrado a mais, 
+dos valores cobrados a mais. O juiz verifica que o pedido está mal feito pois, praticamente, ninguém vai entrar com 
+execução de dano individual, considerando que o valor que cada um vai receber é de quarenta, trinta, cinquenta reais. O 
+juiz, então, decide condenar o réu a acreditar nas contas de telefonia de todos cobrados a mais o valor de 30 reais a mais 
+no mês seguinte. Não foi o que o autor pediu, mas o juiz deu diferente. A rigor violaria o princípio da congruência, mas 
+do ponto de vista da coletividade muitos entendem que deveria se relativizar o rigor dos arts. 141 e 492 para essa situação 
+específica. 
+  
+Bloco 4 
+ 
+
+ 
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+ 
+2.3. Pedido certo/expresso (322 CPC). Exceções 
+ 
+Art. 322. O pedido deve ser certo. 
+§ 1º Compreendem-se no principal os juros legais, a correção monetária e as verbas de sucumbência, inclusive os 
+honorários advocatícios. 
+§ 2º A interpretação do pedido considerará o conjunto da postulação e observará o princípio da boa-fé. 
+ 
+Pedido certo, para a maioria da doutrina, é pedido expresso, deduzido, formulado. O juiz não pode dar aquilo que não foi 
+pedido. Logo, para o juiz dar, o pedido deve ser feito, certo e expresso. 
+ 
+Existem exceções onde o juiz pode dar sem se ter pedido de modo expresso e certo.  
+ 
+a) pedidos implícitos (322, §2º, CPC) (Exemplos)  
+ 
+§ 2º A interpretação do pedido considerará o conjunto da postulação e observará o princípio da boa-fé. 
+ 
+O ideal é que o pedido seja expressamente formulado. Mas se for possível da postulação, do conjunto dela, a luz da boa-
+fé, extrair que determinada pretensão é querida pela parte e que, por questão meramente formal, não foi pedido, o juiz 
+pode concedê-la sem violação da regra da congruência, da regra do art. 492, do art. 141, já vistas. 
+ 
+Exemplo: Ação de reconhecimento de paternidade. Existe uma determinada pessoa que teve relacionamento com a mãe 
+de uma menino e depois deles terem terminado, a mãe casa com outro, mas registro o filho que teve com o nome do 
+atual companheiro. O primeiro que teve relacionamento com essa mãe sempre teve dúvidas se o filho era realmente da 
+companheira dela. Ele entra, então, com ação de investigação de paternidade contra o filho e pede que, se for pai, seja 
+registrado como pai da criança. Se o juiz acolhe esse pedido, não vai apenas registrar o nome do pai biológico na certidão 
+de nascimento do menino. Ele vai tirar o nome do outro pai que foi dado como biológico do registro, pois houve um erro. 
+A jurisprudência, então, vem e diz que da ação de investigação de paternidade, do seu pedido, pode se extrair pedido 
+formulado de nulidade do registro primitivo.  
+ 
+Exemplo2: Pedidos de indenização de danos morais em razão da inexistência de uma dívida. Para poder reconhecer a 
+indenização por dano moral é necessário reconhecer a inexistência da dívida. Embora a pessoa não diga expressamente, 
+ela requer a declaração e inexistência de dívida cumulada com danos morais. É possível deferir ambos pedidos mesmo 
+se não formulados de maneira expressa.  
+ 
+
+ 
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+ 
+b) cumulação legal de pedidos:  
+ 
+Às vezes, a legislação já deixa explicitado que determinada coisa, ainda que não pedida, será deferida a parte. São três 
+hipóteses:  
+ 
+ 
+ 
+i) Prestações periódicas (323 CPC);  
+ 
+Art. 323. Na ação que tiver por objeto cumprimento de obrigação em prestações sucessivas, essas serão consideradas 
+incluídas no pedido, independentemente de declaração expressa do autor, e serão incluídas na condenação, enquanto 
+durar a obrigação, se o devedor, no curso do processo, deixar de pagá-las ou de consigná-las. 
+ 
+Exemplo: Entro com ação de cobrança de aluguéis, quanto aos meses de janeiro a abril. Mas o juiz somente a sentenciará 
+em dezembro. Não se pediu os meses de maio para frente. Mas o juiz poderá incluir na condenação as demais que se 
+vencerem no andamento do processo, mesmo que o autor não tenha pedido.  
+ 
+ 
+ 
+ii) Consectários legais (322, § 1º, CPC) (404 CC) (ATENÇÃO: REsp 1795982) 
+ 
+Serão também incluídos o valor corrigido monetariamente e os juros legais de mora, embora não postulados. Juros 
+contratuais devem ser pedidos, pois não derivam da lei.  
+ 
+§ 1º Compreendem-se no principal os juros legais, a correção monetária e as verbas de sucumbência, inclusive os 
+honorários advocatícios. 
+ 
+Art. 404.  As perdas e danos, nas obrigações de pagamento em dinheiro, serão pagas com atualização monetária, juros, 
+custas e honorários de advogado, sem prejuízo da pena convencional.     (Redação dada pela Lei nº 14.905, de 
+2024)   Produção de efeitos 
+Parágrafo único. Provado que os juros da mora não cobrem o prejuízo, e não havendo pena convencional, pode o juiz 
+conceder ao credor indenização suplementar. 
+ 
+A partir do julgamento pelo STJ do Resp 1795982 e, também, a pela reforma do código civil dos artigos 389 e 406, hoje, 
+no Brasil, correção monetária e juros legais de mora são fixados com base na taxa Selic. Essa última é um índice que é 
+composto tanto de correção monetária quanto de juros de mora. É um índice que se utiliza para fazer atualização de 
+valores em matéria tributária. Agora a Selic é o índice oficial para correção e todos os débitos do Brasil.    
+ 
+REsp 1795982  
+
+ 
+ 
+ 
+20 
+www.g7juridico.com.br 
+ 
+Ementa 
+CIVIL. RECURSO ESPECIAL. INTERPRETAÇÃO DO ART. 406 DO CÓDIGO CIVIL. RELAÇÕES CIVIS. JUROS MORATÓRIOS. TAXA 
+LEGAL. 
+APLICAÇÃO 
+DA 
+SELIC. 
+RECURSO 
+PROVIDO. 
+1. O art. 406 do Código Civil de 2002 deve ser interpretado no sentido de que é a SELIC a taxa de juros de mora aplicável 
+às dívidas de natureza civil, por ser esta a taxa "em vigor para a atualização monetária e a mora no pagamento de impostos 
+devidos 
+à 
+Fazenda 
+Nacional". 
+2. A SELIC é taxa que vigora para a mora dos impostos federais, sendo também o principal índice oficial macroeconômico, 
+definido e prestigiado pela Constituição Federal, pelas Leis de Direito Econômico e Tributário e pelas autoridades 
+competentes. 
+Esse 
+indexador 
+vigora 
+para 
+todo 
+o 
+sistema 
+financeiro-tributário 
+pátrio. 
+Assim, todos os credores e devedores de obrigações civis comuns devem, também, submeter-se ao referido índice, por 
+força 
+do 
+art. 
+406 
+do 
+CC. 
+3. O art. 13 da Lei 9.065/95, ao alterar o teor do art. 84, I, da Lei 8.981/95, determinou que, a partir de 1º de abril de 1995, 
+os juros moratórios "serão equivalentes à taxa referencial do Sistema Especial de Liquidação e de Custódia - SELIC para 
+títulos 
+federais, 
+acumulada 
+mensalmente". 
+4. Após o advento da Emenda Constitucional 113, de 8 de dezembro de 2021, a SELIC é, agora também 
+constitucionalmente, prevista como única taxa em vigor para a atualização monetária e compensação da mora em todas 
+as demandas que envolvem a Fazenda Pública. Desse modo, está ainda mais ressaltada e obrigatória a incidência da taxa 
+SELIC na correção monetária e na mora, conjuntamente, sobre o pagamento de impostos devidos à Fazenda Nacional, 
+sendo, 
+pois, 
+inconteste 
+sua 
+aplicação 
+ao 
+disposto 
+no 
+art. 
+406 
+do 
+Código 
+Civil 
+de 
+2002. 
+5. O Poder Judiciário brasileiro não pode ficar desatento aos cuidados com uma economia estabilizada a duras penas, 
+após longo período de inflação galopante, prestigiando as concepções do sistema antigo de índices próprios e 
+independentes de correção monetária e de juros moratórios, justificável para uma economia de elevadas espirais 
+inflacionárias, o que já não é mais o caso do Brasil, pois, desde a implantação do padrão monetário do Real, vive-se um 
+cenário 
+de 
+inflação 
+relativamente 
+bem 
+controlada. 
+6. É inaplicável às dívidas civis a taxa de juros moratórios prevista no art. 161, § 1º, do CTN, porquanto este dispositivo 
+trata do inadimplemento do crédito tributário em geral. Diferentemente, a norma do art. 406 do CC determina mais 
+especificamente a fixação dos juros pela taxa aplicável à mora de pagamento dos impostos federais, espécie do gênero 
+tributo. 
+7. Tal entendimento já havia sido afirmado por esta Corte Especial, por ocasião do julgamento do EREsp 727.842/SP, no 
+qual se deu provimento àqueles embargos de divergência justamente para alinhar a jurisprudência dos Órgãos Colegiados 
+internos, no sentido de que "a taxa dos juros moratórios a que se refere o referido dispositivo é a taxa referencial do 
+Sistema Especial de Liquidação e Custódia - SELIC, por ser ela a que incide como juros moratórios dos tributos federais" 
+(Rel. Min. TEORI ALBINO ZAVASCKI, julgado em 8/9/2008 e publicado no DJe de 20/11/2008). Deve-se reafirmar esta 
+jurisprudência, 
+mantendo-a 
+estável 
+e 
+coerente 
+com 
+o 
+sistema 
+normativo 
+em 
+vigor. 
+8. Recurso especial provido. 
+
+ 
+ 
+ 
+21 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+iii) Sucumbência (322, § 1º, e 85, § 18, CPC - súmula 453, STJ - prejudicada) 
+ 
+§ 1º Compreendem-se no principal os juros legais, a correção monetária e as verbas de sucumbência, inclusive os 
+honorários advocatícios. 
+ 
+Ainda que o autor não requeira a condenação do réu às verbas da sucumbência (despesas, custas e honorários 
+advocatícios), o juiz mesmo assim os fixará.  
+ 
+§ 18. Caso a decisão transitada em julgado seja omissa quanto ao direito aos honorários ou ao seu valor, é cabível ação 
+autônoma para sua definição e cobrança. 
+ 
+O autor não pediu condenação em honorários. O juiz pode condenar o réu vencido a pagar honorários. Essa é a ideia do 
+art. 322, §1º, pois se trata de pedido legalmente cumulado. Mas, no caso, o juiz também não condenou. Há uma sentença 
+sem condenação em honorários advocatícios.  
+ 
+Antigamente o STJ entendia que o valor que não constasse da sentença, a título de honorários, não podia ser mais 
+cobrado, já que não houve recurso e transitou em julgado. 
+ 
+Em virtude do §18 do art. 85 do CPC, a súmula 453 do STJ (Os honorários sucumbenciais, quando omitidos em decisão 
+transitada em julgado, não podem ser cobrados em execução ou em ação própria.) está prejudicada.  
+ 
+ 
+2.4. Pedido determinado/quantificado (324 CPC). Exceções (324, § 1º: 509/512 CPC) 
+ 
+O pedido deve ser determinado, ou seja, quantificado. O que se estabelece aqui é que, nas hipóteses em que parte desejar 
+algo, se se tratar de obrigação de quantia; deve dizer o valor, se se tratar de entrega de coisa, deve dizer a coisa; se se 
+tratar de obrigação de fazer ou não fazer, deve indicar a prestação. Não basta apenas a parte pedir a condenação, a 
+declaração, a constituição.  
+ 
+A partir da conjugação de que o pedido deve ser certo e determinado, se tem todos os elementos para que o juiz possa 
+adequadamente acolher ou rejeitar o pedido formulado pela parte.   
+ 
+Art. 324. O pedido deve ser determinado. 
+ 
+
+ 
+ 
+ 
+22 
+www.g7juridico.com.br 
+ 
+O seu §1º estabelece exceções à regra do pedido ser determinado. O CPC estabelece três hipóteses – hipóteses de pedidos 
+genéricos: 
+ 
+§ 1º É lícito, porém, formular pedido genérico: 
+I - nas ações universais, se o autor não puder individuar os bens demandados; 
+ 
+Ex: Uma pessoa entra com ação de petição de herança. Nessa ação a pessoa não irá dizer a porcentagem que tem de cada 
+bem. Nem sabe quais bens o pai falecido tem. Nesse caso admite-se que faça pedido genérico, por exemplo, um terço de 
+todos os bens do falecido.  
+ 
+II - quando não for possível determinar, desde logo, as consequências do ato ou do fato; 
+ 
+Há situações em que o dano que se reclama não se consolidou. Nesses casos, não é possível se fixar o valor devido pelo 
+réu. Logo, se pode entrar com pedido genérico. Ex: caso de atropelamento – a vítima entra com a ação pedindo 
+indenização pelos danos materiais e morais. Os danos materiais envolvem o tratamento médico. Quando se entra com a 
+ação ao tratamento ainda está em andamento, não sabendo o valor total dele. Logo, se faz pedido genérico, para pagar 
+o valor do tratamento médico, que ainda será fixado.  
+ 
+Para essa hipóteses que existe o procedimento de liquidação de sentença (art. 509/512 do CPC*) 
+ 
+III - quando a determinação do objeto ou do valor da condenação depender de ato que deva ser praticado pelo réu. 
+ 
+Exemplo: Entrar com ação contra o réu dizendo que, se não fizer o show que prometeu, se quer sua condenação em pagar 
+uma indenização. Ainda não é possível determinar se o réu irá fazer o show e, se não for, qual o valor da indenização. 
+Ainda depende do comportamento do réu para saber a consequência. O pedido poderá ser genérico e ser apurado em 
+sede de liquidação de sentença.  
+ 
+§ 2º O disposto neste artigo aplica-se à reconvenção. 
+ 
+ 
+ 
+*Art. 509. Quando a sentença condenar ao pagamento de quantia ilíquida, proceder-se-á à sua liquidação, a requerimento 
+do credor ou do devedor: 
+I - por arbitramento, quando determinado pela sentença, convencionado pelas partes ou exigido pela natureza do objeto 
+da liquidação; 
+
+ 
+ 
+ 
+23 
+www.g7juridico.com.br 
+ 
+II - pelo procedimento comum, quando houver necessidade de alegar e provar fato novo. 
+§ 1º Quando na sentença houver uma parte líquida e outra ilíquida, ao credor é lícito promover simultaneamente a 
+execução daquela e, em autos apartados, a liquidação desta. 
+§ 2º Quando a apuração do valor depender apenas de cálculo aritmético, o credor poderá promover, desde logo, o 
+cumprimento da sentença. 
+§ 3º O Conselho Nacional de Justiça desenvolverá e colocará à disposição dos interessados programa de atualização 
+financeira. 
+§ 4º Na liquidação é vedado discutir de novo a lide ou modificar a sentença que a julgou. 
+  
+Art. 510. Na liquidação por arbitramento, o juiz intimará as partes para a apresentação de pareceres ou documentos 
+elucidativos, no prazo que fixar, e, caso não possa decidir de plano, nomeará perito, observando-se, no que couber, o 
+procedimento da prova pericial. 
+ 
+Art. 511. Na liquidação pelo procedimento comum, o juiz determinará a intimação do requerido, na pessoa de seu 
+advogado ou da sociedade de advogados a que estiver vinculado, para, querendo, apresentar contestação no prazo de 15 
+(quinze) dias, observando-se, a seguir, no que couber, o disposto no Livro I da Parte Especial deste Código . 
+  
+Art. 512. A liquidação poderá ser realizada na pendência de recurso, processando-se em autos apartados no juízo de 
+origem, cumprindo ao liquidante instruir o pedido com cópias das peças processuais pertinentes. 
+ 
+ 
+2.5. Pedido genérico de dano moral? (s. 326 do STJ x art. 292, V, CPC REsp 1.837.386) 
+ 
+Quando a pessoa na ação pede indenização por danos morais, o valor da causa terá que ser o conteúdo econômico. Salvo 
+nos casos de gratuidade judiciária, essa regra deu uma moralidade na questão. Haverá o risco do autor pagar custas 
+maiores, em caso de condenação, quanto maior for o pedido de danos morais.  
+ 
+Porém, existe o outro lado. Se a pessoa abuso no pedido de dano moral (pede 500 mil, mas o juiz concede dez mil), ele 
+sucumbe no valor que deixou de ganhar (no caso, sucumbiu em 495 mil). Logo, deveria pagar honorários a outra parte 
+sobre isso. Porém, a jurisprudência do STJ não concorda com isso, mesmo depois da vigência do CPC de 2015. Como não 
+há critério legal para fixação de danos morais, se a pessoa ganha algum valor, ganhou tudo. Logo, o réu não recebe nada 
+de honorários advocatícios.  
+ 
+Súmula 326 do STJ: Na ação de indenização por dano moral, a condenação em montante inferior ao postulado na inicial 
+não implica sucumbência recíproca. 
+
+ 
+ 
+ 
+24 
+www.g7juridico.com.br 
+ 
+ 
+Art. 292. O valor da causa constará da petição inicial ou da reconvenção e será: 
+V - na ação indenizatória, inclusive a fundada em dano moral, o valor pretendido; 
+ 
+REsp 1837386 
+Ementa 
+CIVIL E PROCESSUAL CIVIL. RECURSO ESPECIAL. RESPONSABILIDADE CIVIL. REVISÃO. REEXAME DE FATOS E PROVAS. 
+IMPOSSIBILIDADE. SÚMULA N. 7/STJ. VALOR DA INDENIZAÇÃO. PEDIDO. CONDENAÇÃO. QUANTUM DEBEATUR INFERIOR 
+AO PEDIDO. SUCUMBÊNCIA RECÍPROCA. NÃO OCORRÊNCIA. SÚMULA N. 326/STJ. SUBSISTÊNCIA NO CPC/2015. RECURSO 
+DESPROVIDO. 
+1. Não se conhece do recurso especial quando o exame das teses jurídicas nele deduzidas exige o revolvimento do acervo 
+fático-probatório 
+dos 
+autos. 
+Incidência 
+da 
+Súmula 
+n. 
+7/STJ. 
+1.1. No caso concreto, para alterar a conclusão das instâncias ordinárias sobre o preenchimento dos pressupostos para 
+se atribuir responsabilidade civil à recorrente é necessária incursão sobre elementos de fato e de provas, o que é vedado 
+na 
+instância 
+excepcional. 
+2. Segundo o enunciado n. 326 da Súmula de Jurisprudência do STJ, "[n]a ação de indenização por dano moral, a 
+condenação em montante inferior ao postulado na inicial não implica sucumbência recíproca", orientação que não 
+conflita com o art. 292, V, do CPC/2015, subsistindo na vigência da atual lei processual civil. 
+2.1. Na espécie, os recorridos ajuizaram demanda reparatória contra a recorrente, pleiteando indenização por danos 
+morais e à imagem no importe de R$ 2 milhões, com julgamento de procedência dos pedidos, arbitrando-se indenização 
+no 
+valor 
+total 
+equivalente 
+a 
+R$ 
+50 
+mil. 
+2.2. Em que pese a discrepância entre o valor indicado no pedido e o quantum arbitrado na condenação, não há falar em 
+sucumbência dos autores da demanda, vencedores em seu pedido indenizatório. Incide a orientação que emana da 
+Súmula 
+n. 
+326/STJ. 
+3. O valor sugerido pela parte autora para a indenização por danos morais traduz mero indicativo referencial, apenas 
+servindo para que o julgador pondere a informação como mais um elemento para a árdua tarefa de arbitrar o valor da 
+condenação. 
+4. Na perspectiva da sucumbência, o acolhimento do pedido inicial - este entendido como sendo a pretensão reparatória 
+stricto sensu, e não o valor indicado como referência -, com o reconhecimento do dever de indenizar, é o bastante para 
+que ao réu seja atribuída a responsabilidade pelo pagamento das despesas processuais e honorários advocatícios, decerto 
+que 
+vencido 
+na 
+demanda, 
+portanto 
+sucumbente. 
+5. Recurso especial a que se nega provimento. 
+ 
+ 
+2.6. Ampliação/alteração do pedido e limites (329 CPC) 
+
+ 
+ 
+ 
+25 
+www.g7juridico.com.br 
+ 
+ 
+Pode se alterar o pedido ou na causa de pedir após a propositura da ação? 
+ 
+Art. 329. O autor poderá: 
+I - até a citação, aditar ou alterar o pedido ou a causa de pedir, independentemente de consentimento do réu; 
+II - até o saneamento do processo, aditar ou alterar o pedido e a causa de pedir, com consentimento do réu, assegurado o 
+contraditório mediante a possibilidade de manifestação deste no prazo mínimo de 15 (quinze) dias, facultado o 
+requerimento de prova suplementar. 
+Parágrafo único. Aplica-se o disposto neste artigo à reconvenção e à respectiva causa de pedir. 
+ 
+– Até a citação – livre (não confundir com a desistência: o art. 485, § 4º, CPC, fala em contestação 
+oferecida) 
+ 
+Até o réu ser citado se pode reformular tudo porque o réu não foi citado ainda. Não se deve confundir essa regra com a 
+de desistência da ação sem concordância do réu.  
+ 
+Art. 485, § 4º Oferecida a contestação, o autor não poderá, sem o consentimento do réu, desistir da ação. 
+ 
+É possível alterar o pedido ou causa de pedir até o réu ser citado. Mas para desistir da ação, o réu pode ter sido até citado. 
+Mas se não contestou, pode-se desistir da ação sem concordância dele. São momentos diversos.  
+ 
+– Da citação até ao saneamento – só com a concordância do réu (???) 
+ 
+Isso porque o réu já fez sua preparação, já pode ter contratado advogado.  
+ 
+Essa regra tem sido colocada em xeque pela jurisprudência mais recente. Há julgados que, ainda que se o réu discorde, 
+se verificar que o autor está de boa-fé, que isso não vai comprometer o curso do processo, o juiz pode autorizar. Mas isso 
+é jurisprudência em construção.  
+ 
+– Após o saneamento – vedado (NJP?) 
+Existe debate se as partes, por negócio jurídico processual, quiserem alterar a regra. Se o autor e o réu estão de acordo, 
+para o professor, não há como impedir, conforme a regra do art. 190 do CPC. Precisaria encaixar a hipótese no art. 190 
+do CPC.  
+ 
+
+ 
+ 
+ 
+26 
+www.g7juridico.com.br 
+ 
+Art. 190. Versando o processo sobre direitos que admitam autocomposição, é lícito às partes plenamente capazes estipular 
+mudanças no procedimento para ajustá-lo às especificidades da causa e convencionar sobre os seus ônus, poderes, 
+faculdades e deveres processuais, antes ou durante o processo. 
+Parágrafo único. De ofício ou a requerimento, o juiz controlará a validade das convenções previstas neste artigo, 
+recusando-lhes aplicação somente nos casos de nulidade ou de inserção abusiva em contrato de adesão ou em que alguma 
+parte se encontre em manifesta situação de vulnerabilidade. 
+ 
+Bloco 5 
+ 
+ 
+2.7. Cumulação de pedidos (cumulação objetiva) (02 tabelas: espécies e requisitos ) 
+ 
+Não confundir com a cumulação subjetiva, que já estudamos como litisconsortes. Aqui é cumulação de pedidos.   
+ 
+CUMULAÇÃO DE PEDIDOS – ESPÉCIES 
+ 
+• 
+CUMULAÇÃO DE PEDIDOS PRÓPRIA (327 CPC) (“e”) 
+ 
+Se caracteriza pela condição aditiva “e”. A pessoa que um mais outro pedido, mais outro, e assim sucessivamente.  
+ 
+Art. 327. É lícita a cumulação, em um único processo, contra o mesmo réu, de vários pedidos, ainda que entre eles não 
+haja conexão. 
+§ 1º São requisitos de admissibilidade da cumulação que: 
+I - os pedidos sejam compatíveis entre si; 
+II - seja competente para conhecer deles o mesmo juízo; 
+III - seja adequado para todos os pedidos o tipo de procedimento. 
+§ 2º Quando, para cada pedido, corresponder tipo diverso de procedimento, será admitida a cumulação se o autor 
+empregar o procedimento comum, sem prejuízo do emprego das técnicas processuais diferenciadas previstas nos 
+procedimentos especiais a que se sujeitam um ou mais pedidos cumulados, que não forem incompatíveis com as 
+disposições sobre o procedimento comum. 
+§ 3º O inciso I do § 1º não se aplica às cumulações de pedidos de que trata o art. 326 . 
+ 
+Ela pode ser: 
+
+ 
+ 
+ 
+27 
+www.g7juridico.com.br 
+ 
+a) Simples (sem relação entre pedidos) – os pedidos formulados não possuem relação um com o 
+outro. Exemplo: peço indenização por dano material e moral. Não existe relação de dependência 
+entre os pedidos.  
+ 
+b) Sucessiva (pedidos dependentes)  - há pedidos dependentes um dos outros, de modo que a 
+concessão do segundo pedido está, muitas vezes, subordinada à concessão ao primeiro. Exemplo: 
+investigação de paternidade cumulada com alimentos. Só haverá os alimentos se o pedido de 
+investigação de paternidade for acolhido.  
+ 
+• 
+CUMULAÇÃO DE PEDIDOS IMPRÓPRIA (326 CPC) (“ou”) 
+ 
+Se faz vários pedidos para que, não sendo acolhido um, seja acolhido outro.  
+ 
+Art. 326. É lícito formular mais de um pedido em ordem subsidiária, a fim de que o juiz conheça do posterior, quando não 
+acolher o anterior. 
+Parágrafo único. É lícito formular mais de um pedido, alternativamente, para que o juiz acolha um deles. 
+ 
+Pode ser dividida em: 
+ 
+a) Eventual ou subsidiária (c/ordem de preferência) – se faz os pedidos com ordem de preferência. 
+Se pede o 1; se não for possível, se quer o 2; se não for possível, se quer o 3.  
+Exemplo: O indivíduo entra com ação e pede aposentadoria por invalidez, mas se a invalidade for 
+temporária, se quer auxílio doença. Há ordem.  
+ 
+b) Alternativa (s/ordem de preferência)(≠ de pedido alternativo: 325 CPC: + de uma forma de 
+cumprir a obrigação, que é única) 
+ 
+Não há ordem de preferência. Tanto faz qual for concedida.  
+Exemplo: O indivíduo pede benefício previdenciário, o que o juiz entender mais adequado, à luz 
+do laudo médico a ser elaborado. Não há ordem.  
+ 
+Cuidado para não confundir cumulação de pedido impróprio do art. 326 com pedido alternativo do art. 325. Quando há 
+cumulação de pedidos imprópria, se faz pedidos diferentes. Quando se tem pedidos alternativos, há apenas um pedido, 
+o que muda é a forma de cumprimento desse pedido. Por exemplo, requer que o réu seja condenado a entregar uma 
+
+ 
+ 
+ 
+28 
+www.g7juridico.com.br 
+ 
+coisa, que pelo contrato pode ser um cachorro ou uma vaca. O que muda não é a obrigação, mas sim o modo de 
+cumprimento.  
+ 
+Art. 325. O pedido será alternativo quando, pela natureza da obrigação, o devedor puder cumprir a prestação de mais de 
+um modo. 
+Parágrafo único. Quando, pela lei ou pelo contrato, a escolha couber ao devedor, o juiz lhe assegurará o direito de cumprir 
+a prestação de um ou de outro modo, ainda que o autor não tenha formulado pedido alternativo. 
+ 
+ 
+• 
+CUMULAÇÃO DE PEDIDOS SUPERVENIENTE (329, 343 CPC etc) 
+ 
+É o equivalente ao litisconsórcio ulterior na cumulação subjetiva. O litisconsórcio ulterior é aquele formado após a 
+propositura da ação. A cumulação de pedido superveniente também é isso. Ocorre toda vez que o pedido se cumula após 
+a propositura da ação. A ação começa de um dado jeito e no meio dela surge novo pedido cumulado a ser apreciado pelo 
+juiz.  
+ 
+Exemplos:  
+ 
+- art. 329: possibilidade da parte alterar o pedido após a propositura da ação. Entro com ação fazendo pedido apenas de 
+danos materiais. Antes da citação se pede também danos morais. É cumulação superveniente de pedidos 
+ 
+Art. 329. O autor poderá: 
+I - até a citação, aditar ou alterar o pedido ou a causa de pedir, independentemente de consentimento do réu; 
+II - até o saneamento do processo, aditar ou alterar o pedido e a causa de pedir, com consentimento do réu, assegurado o 
+contraditório mediante a possibilidade de manifestação deste no prazo mínimo de 15 (quinze) dias, facultado o 
+requerimento de prova suplementar. 
+Parágrafo único. Aplica-se o disposto neste artigo à reconvenção e à respectiva causa de pedir. 
+ 
+-  art. 343: reconvenção – entra com ação e faz um pedido, o réu é citado, contesta e apresenta uma reconvenção contra 
+o autor. Houve cumulação superveniente, que a doutrina chama de heterotópica ou heterogênea. Pois vem de uma parte 
+diferente. Um pedido está em uma parte e o outro, na outra.  
+ 
+Art. 343. Na contestação, é lícito ao réu propor reconvenção para manifestar pretensão própria, conexa com a ação 
+principal ou com o fundamento da defesa. 
+
+ 
+ 
+ 
+29 
+www.g7juridico.com.br 
+ 
+§ 1º Proposta a reconvenção, o autor será intimado, na pessoa de seu advogado, para apresentar resposta no prazo de 
+15 (quinze) dias. 
+§ 2º A desistência da ação ou a ocorrência de causa extintiva que impeça o exame de seu mérito não obsta ao 
+prosseguimento do processo quanto à reconvenção. 
+§ 3º A reconvenção pode ser proposta contra o autor e terceiro. 
+§ 4º A reconvenção pode ser proposta pelo réu em litisconsórcio com terceiro. 
+§ 5º Se o autor for substituto processual, o reconvinte deverá afirmar ser titular de direito em face do substituído, e a 
+reconvenção deverá ser proposta em face do autor, também na qualidade de substituto processual. 
+§ 6º O réu pode propor reconvenção independentemente de oferecer contestação. 
+  
+ 
+CUMULAÇÃO DE PEDIDOS  - REQUISITOS 
+(art. 327, § 1º, CPC) 
+ 
+A cumulação de pedidos tem que observar 3 ou 4 requisitos. Variará conforme o tipo de cumulação. Se própria, tem que 
+observar 4 requisitos; a imprópria, precisa observar 3 requisitos. Os pedidos podem ser formulados independente de 
+conexão entre eles.  
+ 
+§ 1º São requisitos de admissibilidade da cumulação que: 
+I - os pedidos sejam compatíveis entre si; 
+II - seja competente para conhecer deles o mesmo juízo; 
+III - seja adequado para todos os pedidos o tipo de procedimento. 
+ 
+(INDEPENDENTEMENTE DE CONEXÃO ENTRE OS PEDIDOS) 
+ 
+a) 
+Identidade de partes -  o autor e o réu tem que serem os mesmos.  
+ 
+b) 
+competência do juízo para todos os pedidos (súmula 170 STJ) 
+ 
+O juízo tem que ser competente para todos os pedidos cumulados. Só se pode fazer a cumulação de pedidos se o juiz 
+pode apreciar todos os pedidos feitos para ele. Do contrário, ele não pode dar o que for pedido.  
+ 
+Exemplo: Antes de ser marido eu emprestei dinheiro para minha esposa. Posteriormente descubro que minha relação 
+com minha esposa não dá mais certo. Descubro que ela me traiu. E, sedento por vingança, ajuízo pedido de divórcio 
+cumulado com ação de cobrança. Essa cumulação, às vezes, não é possível, pois o juízo do divórcio é da vara de família e 
+
+ 
+ 
+ 
+30 
+www.g7juridico.com.br 
+ 
+o juízo da ação de cobrança é civil. São juízes incompetentes para tais pedidos cumulados. Não é possível a cumulação no 
+caso. Devem ser feitas ações diversas.  
+ 
+Súmula 170 STJ: Compete ao juízo onde primeiro for intentada a ação envolvendo acumulação de pedidos, trabalhista e 
+estatutário, decidi-la nos limites da sua jurisdição, sem prejuízo do ajuizamento de nova causa, com o pedido 
+remanescente, no juízo próprio. 
+ 
+c) 
+Identidade procedimental (ATENÇÃO: 327, § 2º, CPC: trânsito de técnicas processuais: v.g. execução alimentos, 
+revisional c.c. consignação em pagto etc.) 
+ 
+Significa que se os pedidos cumulados forem formulados de modo conjunto, devem ter o mesmo rito procedimental. Se 
+correm pelo procedimento comum, podem cumular. Se ambos correm pelo mesmo rito especial, pode cumular.  
+ 
+Art. 327, § 2º Quando, para cada pedido, corresponder tipo diverso de procedimento, será admitida a cumulação se o 
+autor empregar o procedimento comum, sem prejuízo do emprego das técnicas processuais diferenciadas previstas nos 
+procedimentos especiais a que se sujeitam um ou mais pedidos cumulados, que não forem incompatíveis com as 
+disposições sobre o procedimento comum. 
+ 
+Esse artigo estabelece que se os ritos cumulados forem diferentes, podem ser cumulados pelo rito comum. Ex: 
+consignação em pagamento (rito especial – art. 539 e seguintes do CPC) e revisional de contrato (rito comum) – pode 
+cumular se abrir mão do rito especial da revisional e cumular tudo pelo rito comum. Porém, o art. 327, §2º, diz que quando 
+houver essa cumulação, o juiz terá o poder de importar alguma técnica processual do procedimento especial, para dentro 
+do procedimento comum, desde que haja compatibilidade. É  que ocorre nesse exemplo da revisional e da consignação 
+em pagamento. Pode fazer tudo por um processo só, no rito comum. Nada impede ao juiz, ao processar esses dois 
+pedidos, importar da consignação a regra que autoriza o depósito na abertura  do processo, do valor incontroverso.  
+ 
+Essa regra do art. 327, §2º, que permite a flexibilização do procedimento, em realidade, permite ao juiz criar um terceiro 
+rito com as particularidades. 
+ 
+Cuidado: alguns autores falam que esse art. 327, §2º, é a regra do livre trânsito de técnicas processuais. Para o professor 
+não há nada de livre, pois ele permite o trânsito de técnica processual. Não é livre porque a importação das técnicas 
+somente é possível se for compatível com o rito comum. Não se pode, por exemplo, fazer o inventário dos bens do meu 
+pai com a cobrança das dívidas que ele tem comigo. Não pode fazer em um procedimento só.  
+ 
+Esses três requisitos valem para todas cumulações: própria e imprópria.  
+
+ 
+ 
+ 
+31 
+www.g7juridico.com.br 
+ 
+ 
+d) 
+Compatibilidade entre os pedidos (inaplicável à cumulação IMPRÓPRIA – 327, § 3º, CPC).  
+ 
+Só vale para a própria. Na cumulação própria não se pode fazer pedidos incompatíveis entre si, ou seja, auto excludentes.  
+ 
+Exemplo: não se pode em caso de produto comprado com defeito, com base no CDC, pedir rescisão do contrato, 
+abatimento do preço e substituição do produto. O CDC dá ao consumidor a alternativa deles. Os pedidos são 
+incompatíveis. Mas a cumulação imprópria permite isso.  
+ 
+Art. 327. É lícita a cumulação, em um único processo, contra o mesmo réu, de vários pedidos, ainda que entre eles não 
+haja conexão. 
+§ 1º São requisitos de admissibilidade da cumulação que: 
+I - os pedidos sejam compatíveis entre si; 
+(...) 
+§ 3º O inciso I do § 1º não se aplica às cumulações de pedidos de que trata o art. 326 . 
+ 
+Art. 326. É lícito formular mais de um pedido em ordem subsidiária, a fim de que o juiz conheça do posterior, quando não 
+acolher o anterior. 
+Parágrafo único. É lícito formular mais de um pedido, alternativamente, para que o juiz acolha um deles. 
+ 
+ 

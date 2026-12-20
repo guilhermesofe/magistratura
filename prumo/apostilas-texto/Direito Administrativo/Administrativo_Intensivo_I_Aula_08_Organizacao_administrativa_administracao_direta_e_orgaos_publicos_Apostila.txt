@@ -1,0 +1,476 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+BARNEY BICHARA 
+DIREITO ADMINISTRATIVO 
+AULA 8 
+________________________________________________________________________________________
+ROTEIRO DE AULA 
+ 
+ 
+ 
+Tema: Organização Administrativa (continuação) 
+ 
+ 
+Bloco 1 
+ 
+Em relação ao tema “Organização Administrativa”, já foram estudados os seguintes assuntos: 
+1. CONCENTRAÇÃO E DESCONCENTRAÇÃO 
+2. CENTRALIZAÇÃO E DESCENTRALIZAÇÃO 
+3. FORMAS DE DESCENTRALIZAÇÃO 
+4. FORMAS DE DELEGAÇÃO 
+ 
+5. ADMINISTRAÇÃO DIRETA 
+ 
+A Administração Pública é objeto do Direito Administrativo. 
+ 
+Conforme já estudado, a administração pública possui dois sentidos: 
+✔ Objetivo/material/funcional - Nesse sentido, a administração pública se refere à função 
+administrativa, uma das funções essenciais do Estado. 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+✔ Subjetivo/formal/orgânico: nesse sentido, a administração pública se refere aos sujeitos encarregados 
+da função administrativa. 
+ 
+Assim, a expressão “administração pública” pode ser o sujeito ou a função/atividade. 
+Diante disso, estudar a organização da administração é estudar a organização da atividade e é estudar a 
+organização dos sujeitos. 
+ 
+A. Conceito 
+ 
+1º. Sentido Amplo: em sentido amplo, a expressão “administração pública direta” representa todos os órgãos 
+de todos os poderes encarregados da atividade administrativa (artigo 37 da CF/1988). 
+ 
+CF, art. 37, caput: “A administração pública direta e indireta de qualquer dos Poderes da União, dos Estados, 
+do Distrito Federal e dos Municípios obedecerá aos princípios de legalidade, impessoalidade, moralidade, 
+publicidade e eficiência e, também, ao seguinte: (...)” 
+ 
+✔ Existe Administração Direta no âmbito de todos os Poderes. São os órgãos desses poderes que 
+exercem a função administrativa, de forma típica ou atípica. 
+✔ Exemplo: a Mesa Diretora da Câmara Municipal é órgão da Administração Direta. 
+ 
+2º. Sentido Estrito: em sentido estrito, a expressão “administração pública direta” se refere aos órgãos que 
+integram a estrutura hierarquizada do Poder Executivo (artigo 4ª do DL 200/1967). 
+Exemplo: ministérios, secretarias, unidades etc. 
+ 
+DL 200/1967, art. 4º, I: “A Administração Federal compreende: 
+I - A ADMINISTRAÇÃO DIRETA, que se constitui dos serviços integrados na estrutura administrativa da 
+Presidência da República e dos Ministérios. (...)” 
+ 
+✔ Obs.: o que o DL 200/67 chama de “serviços” são os órgãos que integram a estrutura da Presidência 
+da República e dos Ministérios. 
+✔ O professor destaca que quem disciplina a organização administrativa do Poder Judiciário, por 
+exemplo, é a lei, de iniciativa do Poder Judiciário. 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+✔ O professor destaca que quem disciplina a organização administrativa do Poder Legislativo, por 
+exemplo, é a resolução legislativa, de iniciativa do Poder Legislativo. 
+ 
+B. Teoria do Órgão 
+ 
+A administração direta é composta por órgãos, os quais são encarregados da atividade administrativa. Por 
+esse motivo, é importante estudar a Teoria do Órgão. 
+ 
+A Teoria do Órgão foi idealizada por Otto Gierke no Século XIX.  
+Otto Gierke partiu da ideia de que o Estado é uma pessoa jurídica e possui personalidade jurídica (ou seja, é 
+sujeito de direitos e obrigações). Internamente, o Estado é formado por órgãos que compõem a estrutura do 
+Estado e cujas atribuições são descritas pela lei, mas são executadas por agentes públicos. 
+O agente público não faz o que quer, mas cumpre a lei executando as atribuições legais do órgão. O agente 
+público não possui vontade, pois esta advém do Estado. 
+ 
+✔ O Século XIX foi marcado pelas grandes codificações, como o Código Civil, e as pessoas só conseguiam 
+imaginar o direito nos seus moldes, isto é, no direito codificado à época, por isso a dificuldade de 
+entendimento do Direito Administrativo. Inicialmente, concluiu-se que, na condição de pessoa 
+jurídica, o Estado não tem vontade própria, sendo dependente das pessoas naturais, denominadas 
+agentes públicos. 
+ 
+Obs.: A Teoria do Órgão significou uma evolução em relação à Teoria do Mandato e à Teoria da 
+Representação. 
+A Teoria do Órgão representa uma evolução em relação a entendimentos anteriores, que ficaram conhecidos 
+como Teoria do Mandato e Teoria da Representação. 
+ 
+O Estado é pessoa jurídica e, portanto, não tem ânimo. Assim sendo, para praticar seus atos, o Estado depende 
+das pessoas naturais, denominadas agentes públicos, os quais praticam tais atos em nome do Estado.  
+ 
+Como dito, o Século XIX foi marcado pelas grandes codificações, como o Código Civil. Diante dessa realidade 
+contextual, a primeira explicação que surgiu ficou conhecida como Teoria do Mandato, por meio da qual o 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+Estado é identificado como mandante e o agente público como mandatário, sendo os atos praticados pelo 
+agente público na qualidade de mandatário do Estado.  
+Dúvidas: 
+1ª) Se o Estado é pessoa jurídica, como é possível que ele outorgue mandatos para seus agentes públicos? 
+2ª) Pode o Estado mandante responder pelos atos ilegais do mandatário? Não. Essa teoria não conseguia 
+atribuir uma responsabilidade civil do Estado quando o agente praticava ato ilegal lesivo a terceiros, já que o 
+mandante não responde por atos ilegais ou atos que exorbitem os poderes do mandato. 
+Essa teoria, portanto, não era satisfatória, pois ela não explicava a hipótese de dano a terceiros decorrente de 
+ato ilícito do agente público. 
+ 
+Bloco 2 
+ 
+Diante desse impasse, foi criada a Teoria da Representação.  
+Segundo essa teoria, quando o agente público atua, ele o faz na qualidade de representante legal do Estado 
+(representado).  
+Não obstante, o instituto da representação tem por finalidade suprir incapacidades (e o Estado não é incapaz). 
+Além disso, permanecia ainda a ausência da responsabilidade estatal pela prática de atos ilícitos do 
+representante. 
+Essa teoria também não era satisfatória, pois ela não explicava a responsabilidade civil do Estado decorrente 
+de ato ilícito do agente público. 
+ 
+Por fim, Otto Gierke sistematiza a Teoria do Órgão, a qual tem fundamento no Direito Público. Como visto, 
+tal teoria afirma que o Estado, como pessoa jurídica, é sujeito de direitos e obrigações e, internamente, é 
+formado por órgãos, cujas atribuições são fixadas pela lei. Tais atribuições são exercidas por agentes públicos. 
+O agente público, por sua vez, não faz o que quer, mas apenas executa as atribuições legais do órgão. O agente 
+público não tem vontade, mas sim função, a qual consiste em executar as competências do órgão. 
+✔ Assim, o ato praticado pelo agente é mera execução das atribuições legais do próprio órgão, motivo 
+pelo qual o ato do agente não é atribuído ao agente, mas imputado ao órgão integrante da pessoa 
+jurídica, sujeito de direitos e obrigações. Trata-se da chamada “imputação volitiva”. 
+ 
+Obs.: Princípio da Imputação Volitiva 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+Se o agente não faz o que quer (apenas cumpre a lei) e se a vontade é do Estado (e não do agente), o ato 
+praticado pelo agente deve ser imputado ao órgão – Teoria da Imputação Volitiva. 
+ 
+✔ Assim, o ato praticado pelo agente é mera execução das atribuições legais do próprio órgão, motivo 
+pelo qual o ato do agente não é atribuído ao agente, mas imputado ao órgão integrante da pessoa 
+jurídica, sujeito de direitos e obrigações.  
+✔ Como o órgão integra o Estado, o ato do agente, na verdade, é ato do Estado. 
+ 
+O órgão não tem ânimo. Assim sendo, para praticar seus atos, o Estado depende das pessoas naturais, 
+denominadas agentes públicos, os quais praticam tais atos em nome do Estado. 
+ 
+Em suma: a teoria do órgão assevera que o Estado declara sua vontade através de órgãos internos, cujas 
+atribuições são definidas pela lei, mas executadas por agentes públicos, de modo que o ato do agente é 
+imputado ao órgão que integra a pessoa jurídica (imputação volitiva). Trata-se da Teoria do Órgão. 
+ 
+C. Conceito de Órgãos Públicos 
+Órgão corresponde a um centro especializado de competências/atribuições que existe dentro de uma pessoa. 
+Trata-se de um plexo de competências que existe dentro de uma pessoa.  
+ 
+Na Lei n. 9.784/1999, há um conceito de órgão: 
+ 
+LEI 9.784/1999, art. 1º, § 2º, I: 
+“§2º- Para os fins desta Lei, consideram-se: 
+I - órgão - a unidade de atuação integrante da estrutura da Administração direta e da estrutura da 
+Administração indireta;” 
+ 
+✔ Órgão jamais tem personalidade jurídica. 
+✔ Os órgãos existem dentro da Administração Direta e dentro da Administração Indireta. 
+✔ Os órgãos que estão dentro do Estado e que exercem função administrativa são chamados de 
+administração pública direta. 
+✔ Os órgãos que estão dentro da Administração Indireta não recebem o nome de Administração Direta.  
+ 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+D. Criação de Órgãos Públicos 
+ 
+A criação de órgãos públicos, assim como a extinção, se dá por lei.  
+ 
+CF, art. 48: “Cabe ao Congresso Nacional, com a sanção do Presidente da República, não exigida esta para o 
+especificado nos arts. 49, 51 e 52, dispor sobre todas as matérias de competência da União, especialmente 
+sobre: (...) 
+XI – criação e extinção de Ministérios e órgãos da administração pública.” 
+ 
+✔ O ato do Congresso Nacional sujeito à sanção do Presidente se chama lei. Trata-se da lei em sentido 
+estrito. 
+ 
+CF, art. 84: “Compete privativamente ao Presidente da República: (...) 
+VI – dispor, mediante decreto, sobre:  
+a) organização e funcionamento da administração federal, quando não implicar aumento de despesa nem 
+criação ou extinção de órgãos públicos; 
+b) extinção de funções ou cargos públicos, quando vagos;” 
+ 
+Observação: conforme art. 84 da CF/1988, compete privativamente ao Presidente da República dispor, 
+mediante decreto, sobre organização e funcionamento da administração federal, desde que não implique 
+aumento de despesa nem criação ou extinção de órgãos públicos. Trata-se do regulamento autônomo. 
+ 
+✔ Assim sendo, o Presidente da República pode fazer decreto autônomo (independentemente de lei) 
+dispondo sobre a organização e sobre o funcionamento da administração, mas esse decreto não pode 
+criar nem extinguir órgão. 
+ 
+E. Principal Caraterísticas de Órgãos Públicos 
+A principal característica do órgão público é que ele jamais possui personalidade jurídica.  
+✔ O Estado é pessoa jurídica e é dotado de personalidade jurídica de direito pública. O órgão é apenas 
+uma unidade interna dentro do Estado. 
+ 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+Órgão não é pessoa jurídica, mas, para fins de controle e fiscalização, todos os órgãos que fazem gestão 
+orçamentária devem se inscrever nesse cadastro. 
+Exemplo: a prefeitura de São Paulo (que é um órgão do município) possui CNPJ. 
+ 
+Observação: a instrução normativa RFB n. 1863/2018 indica a necessidade de o órgão que faz gestão 
+orçamentária ter CNPJ. 
+ 
+INSTRUÇÃO NORMATIVA RFB Nº 1863/2018 
+ 
+“Art. 4º São também obrigados a se inscrever no CNPJ: 
+I - órgãos públicos de qualquer dos Poderes da União, dos estados, do Distrito Federal e dos municípios, desde 
+que se constituam em unidades gestoras de orçamento.” 
+ 
+✔ Assim, o órgão possui inscrição no CNPJ para fins fiscais. 
+✔ As pessoas jurídicas de direito privado adquirem personalidade jurídica com o registro do ato 
+constitutivo no órgão competente. As pessoas jurídicas de direito público adquirem personalidade 
+jurídica com a vigência da lei que as criou. Ninguém adquire personalidade jurídica com a inscrição no 
+CNPJ. 
+ 
+Bloco 3 
+ 
+F. Capacidade Processual 
+Órgãos públicos não têm personalidade jurídica. Assim, em regra, órgão não possui capacidade processual, 
+pois esta decorre, a priori, da personalidade jurídica. 
+✔ Obs.: Quem é sujeito de direitos e obrigações pode demandar em juízo e pode ser demandada em 
+juízo. A capacidade processual, portanto, está ligada à personalidade jurídica (a priori). 
+ 
+Excepcionalmente, alguns órgãos possuem capacidade processual, ou seja, podem postular em juízo 
+(personalidade judiciária) em nome próprio. Há duas hipóteses em que isso ocorre: 
+1ª) O órgão terá capacidade processual quando houver previsão legal. 
+Exemplos:  
+● PROCON – conforme os artigos 81 e 82, CDC.  
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+● A Lei de ação civil pública afirma que o Ministério Público pode ajuizar ação civil pública em nome 
+próprio. O mesmo ocorre com a Defensoria Pública. 
+ 
+CÓDIGO DE DEFESA DO CONSUMIDOR 
+“Art. 81. A defesa dos interesses e direitos dos consumidores e das vítimas poderá ser exercida em juízo 
+individualmente, ou a título coletivo. 
+Parágrafo único. A defesa coletiva será exercida quando se tratar de: 
+(...) 
+Art. 82. Para os fins do art. 81, parágrafo único, são legitimados concorrentemente:   
+I - o Ministério Público, 
+II - a União, os Estados, os Municípios e o Distrito Federal; 
+III - as entidades e órgãos da Administração Pública, direta ou indireta, ainda que sem personalidade jurídica, 
+especificamente destinados à defesa dos interesses e direitos protegidos por este código; 
+IV - as associações legalmente constituídas há pelo menos um ano e que incluam entre seus fins institucionais 
+a defesa dos interesses e direitos protegidos por este código, dispensada a autorização assemblear.” 
+ 
+LEI 7.347/85 
+Art. 5º Têm legitimidade para propor a ação principal e a ação cautelar 
+I - o Ministério Público; 
+II - a Defensoria Pública; 
+(...)   
+ 
+2ª) Órgãos de nível constitucional (Poder Executivo, Legislativo e Judiciário) podem postular em juízo, em 
+nome próprio, para defender suas prerrogativas institucionais. 
+ 
+INFORMATIVO 851 do STF – “Adotou, para tanto, o entendimento fixado no julgamento da ADI 1557/DF (DJ 
+de 18.6.2004) e da ADI 94/RO, no sentido de reconhecer a possibilidade de existência de procuradorias 
+especiais para representação judicial de assembleia legislativa e de tribunal de contas nos casos em que 
+necessitem praticar em juízo, em nome próprio, uma série de atos processuais na defesa de sua autonomia e 
+independência em face dos demais poderes, as quais também podem ser responsáveis pela consultoria e pelo 
+assessoramento jurídico de seus demais órgãos.” (ADI-4070) 
+ 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+✔ Nestes casos, não há previsão legal. Trata-se de entendimento do STF e do STJ. 
+A União possui três Poderes (Executivo, Legislativo e Judiciário) e, de acordo com a CF/1988, a representação 
+judicial da União cabe à AGU. Entretanto, a AGU é um órgão do Poder Executivo e quem escolhe o Advogado-
+Geral da União é o Presidente da República. Isso significa que, exemplificativamente, se o Poder Legislativo da 
+União precisasse de representação, ele precisaria pedir auxílio à AGU e isso fragilizava a ação dos demais 
+Poderes em relação ao Executivo. 
+Assim, para garantir a separação e a independência dos Poderes, os tribunais superiores entenderam que o 
+Poder Legislativo poderia criar uma procuradoria própria e poderia postular em juízo em nome próprio para 
+defender suas prerrogativas institucionais. 
+ 
+Súmula 525, STJ: “A Câmara de Vereadores não possui personalidade jurídica, apenas personalidade judiciária, 
+somente podendo demandar em juízo para defender os seus direitos institucionais.” 
+ 
+✔ Órgãos constitucionais, na defesa de suas prerrogativas constitucionais, podem postular em juízo para 
+defender tais prerrogativas: Poder Executivo, Poder Legislativo e Poder Judiciário. Esses órgãos podem 
+ter quadro próprio de procuradores, aos quais é permitido postular em juízo para a defesa de suas 
+prerrogativas institucionais.  
+ 
+Obs.: o professor informa que as procuradorias especializadas (ex.: procuradoria do INSS) são 
+inconstitucionais, desde que não tenham vinculação com a AGU. Assim, a lei estadual não pode criar 
+procuradorias especializadas desvinculadas da AGU (unicidade da representação judicial do Estado). 
+ 
+Bloco 4 
+ 
+✔ A advocacia pública defende os interesses do Estado, e não do governo – Princípio da unicidade da 
+representação judicial do Estado. 
+ 
+G. Capacidade Contratual 
+Capacidade contratual é a possibilidade de assumir direitos e obrigações em razão do contrato.  
+✔ Quem possui a capacidade contratual é a pessoa jurídica, pois é esta quem possui personalidade 
+jurídica. Órgão não pode contratar, portanto. 
+ 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+Exemplo: a União, através do Ministério da saúde, contrata a aquisição de 1 milhão de doses de vacina. 
+Perceba que quem contrata é a União, mas faz isso por meio de seus órgãos internos.  
+ 
+A CF/1988, por meio da EC 19/1998, criou uma hipótese de capacidade contratual para os órgãos. 
+Assim, em algumas hipóteses, a título de exceção, o órgão tem capacidade contratual. 
+ 
+CF, art. 37, § 8º: “A autonomia gerencial, orçamentária e financeira dos órgãos e entidades da administração 
+direta e indireta poderá ser ampliada mediante contrato, a ser firmado entre seus administradores e o poder 
+público, que tenha por objeto a fixação de metas de desempenho para o órgão ou entidade, cabendo à lei 
+dispor sobre: 
+I - o prazo de duração do contrato; 
+II - os controles e critérios de avaliação de desempenho, direitos, obrigações e responsabilidade dos dirigentes; 
+III - a remuneração do pessoal." 
+ 
+Lei nº 13.934, de 11 de dezembro de 2019 
+“Art. 1º  Esta Lei regulamenta o contrato referido no § 8º do art. 37 da Constituição Federal, denominado 
+“contrato de desempenho”, no âmbito da administração pública federal direta de qualquer dos Poderes da 
+União e das autarquias e fundações públicas federais. 
+Art. 2º Contrato de desempenho é o acordo celebrado entre o órgão ou entidade supervisora e o órgão ou 
+entidade supervisionada, por meio de seus administradores, para o estabelecimento de metas de 
+desempenho do supervisionado, com os respectivos prazos de execução e indicadores de qualidade, tendo 
+como contrapartida a concessão de flexibilidades ou autonomias especiais.” 
+ 
+✔ Durante muitos anos, a doutrina intitulou este contrato de contrato de gestão. 
+✔ Em 2019, houve a Lei 13.934/2019, a qual disciplinou o contrato mencionado na Constituição e o 
+denominou de “contrato de desempenho”. 
+ 
+Obs.: a Lei 13.934/2019 restringiu o alcance dos contratos de desempenho à administração direta, às 
+autarquias e às fundações. 
+ 
+6. ADMINISTRAÇÃO INDIRETA 
+ 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+A. Conceito 
+A Administração Pública indireta é um conjunto de categorias jurídicas, cada qual com personalidade própria, 
+que o Estado cria para que cada uma delas exerça, de forma descentralizada, a função administrativa ou para 
+que, em situações excepcionais, explorem atividade econômica. 
+ 
+Observações: 
+ 
+✔ Entidade é sinônimo de pessoa jurídica.  
+✔ Assim sendo, a entidade possui personalidade jurídica própria e é sujeito de direitos e obrigações.  
+✔ O Estado é uma entidade, assim como autarquias, fundações públicas, sociedades de economia mista 
+e empresas públicas. 
+✔ O órgão não é entidade, pois ele é desprovido de personalidade jurídica. 
+ 
+LEI 9.784/1999  
+“ Art. 1º   
+§ 2º Para os fins desta Lei, consideram-se: 
+II - ENTIDADE - a unidade de atuação dotada de personalidade jurídica;” 
+ 
+B. Integrantes 
+Quais pessoas/entidades fazem parte da Administração Pública indireta? A resposta é dada pelo DL 200/1967. 
+ 
+DL 200/1967 
+“Art. 4° A Administração Federal compreende: 
+II - A ADMINISTRAÇÃO INDIRETA, que compreende as seguintes categorias de entidades, dotadas de 
+personalidade jurídica própria: 
+a) Autarquias; 
+b) Empresas Públicas; 
+c) Sociedades de Economia Mista. 
+d) fundações públicas” 
+ 
+Observações: 
+1ª) Empresas público-privadas. 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+2ª) Empresas subsidiárias. 
+ 
+CF, art. 37, XX: “depende de autorização legislativa, em cada caso, a criação de subsidiárias das entidades 
+mencionadas no inciso anterior1, assim como a participação de qualquer delas em empresa privada;” 
+ 
+Exemplo: A união cria a Petrobrás, que é Sociedades de Economia Mista.  A Petrobrás integra a Administração 
+Indireta da União. 
+A Petrobrás cria uma empresa subsidiária (Transpetro). Esta empresa não a Administração Indireta. 
+ 
+Empresas público-privadas são aquelas em que o Estado participa como sócio/acionista/cotista, mas não 
+figura como controlador.  
+Exemplo: a Vale do Rio Doce (hoje denominada de Vale), antiga sociedade de economia mista da União, foi 
+privatizada. Neste momento, a União vendeu o controle acionário da empresa. 
+O professor destaca que uma das formas de privatização é essa: o Estado aliena o controle acionário.  
+ 
+O professor ressalta, a título de exemplo (e de modo bastante simplificado) que, se a União possui 60% das 
+ações de uma estatal e aliena 11% (ficará com menos de 50%), ela deixará de ter o controle acionário. Nesse 
+caso, a entidade sai do domínio estatal, embora a União continue com 49% das ações. 
+ 
+Empresas subsidiárias: são empresas criadas por empresas públicas ou sociedades de economia. 
+Exemplo: a União criou a Petrobrás (sociedade de economia mista) e esta integra a Administração Pública 
+indireta. 
+A Petrobrás, por sua vez, criou a empresa BR Distribuidora de Combustível e a Transpetro. Estas são 
+subsidiárias da Petrobrás. 
+✔ As empresas subsidiárias também não integram a Administração Pública indireta. 
+ 
+CF, art. 37, XX: “depende de autorização legislativa, em cada caso, a criação de subsidiárias das entidades 
+mencionadas no inciso anterior, assim como a participação de qualquer delas em empresa privada;” 
+ 
+1 CF, art. 37, XIX: “somente por lei específica poderá ser criada autarquia e autorizada a instituição de empresa 
+pública, de sociedade de economia mista e de fundação, cabendo à lei complementar, neste último caso, 
+definir as áreas de sua atuação;”  
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+Atenção: apenas as autarquias, fundações públicas, empresas públicas e sociedades de economia mista 
+integram a Administração Pública indireta. As empresas subsidiárias e as empresas público-privadas, não. 
+ 
+O art. 37, XX da CF/1988, o qual traz a previsão de criação de empresas subsidiárias de fundações públicas e 
+de sociedades de economia mista, impõe uma regra: necessidade de autorização legislativa em cada caso. 
+O professor explica que o STF, ao interpretar esse dispositivo, chegou a uma conclusão um pouco diferente. A 
+Corte entendeu que não é necessário lei que autorize a criação de subsidiárias se a lei que instituiu a empresa 
+pública ou a sociedade de economia mista já trouxer tal autorização. 
+Exemplo 1: a União criou a Petrobrás (sociedade de economia mista). Para tal, a União precisou instituí-la por 
+meio de autorização legal. Imagine que, no texto da lei que autoriza a instituição, há um dispositivo 
+autorizando a futura sociedade de economia mista a criar subsidiárias. Neste caso, é dispensável, portanto, a 
+autorização legislativa individualizada em relação a cada subsidiária a ser criada. 
+ 
+Exemplo 2: a União criou uma empresa pública e, para tal, foi feita uma lei. Esta lei que previu a criação da 
+empresa pública nada falou sobre a possibilidade de criação de subsidiárias. Neste caso, se tal empresa pública 
+for criar uma subsidiária, será necessária lei específica. 
+ 
+Em suma: o artigo 37, inciso XX, da CF/1988 prevê a possibilidade das empresas públicas e das sociedades de 
+economia mista criarem empresas subsidiárias. Segundo o entendimento do STF, basta, para isso, a previsão 
+na própria lei criadora da empresa estatal matriz; sendo dispensável a autorização legislativa individualizada 
+em relação a cada subsidiária criada. 
+ 
+“EMENTA: AÇÃO DIRETA DE INCONSTITUCIONALIDADE. LEI 9478/97. AUTORIZAÇÃO À PETROBRÁS PARA 
+CONSTITUIR SUBSIDIÁRIAS. OFENSA AOS ARTIGOS 2º E 37, XIX E XX, DA CONSTITUIÇÃO FEDERAL. 
+INEXISTÊNCIA. ALEGAÇÃO IMPROCEDENTE. 1. A Lei 9478/97 não autorizou a instituição de empresa de 
+economia mista, mas sim a criação de subsidiárias distintas da sociedade-matriz, em consonância com o inciso 
+XX, e não com o XIX do artigo 37 da Constituição Federal. 2. É dispensável a autorização legislativa para a 
+criação de empresas subsidiárias, desde que haja previsão para esse fim na própria lei que instituiu a 
+empresa de economia mista matriz, tendo em vista que a lei criadora é a própria medida autorizadora. Ação 
+direta de inconstitucionalidade julgada improcedente.” ADI 1649 
+ 

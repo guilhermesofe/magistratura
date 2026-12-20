@@ -1,0 +1,1011 @@
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+DIREITO CIVIL 
+MONICA QUEIROZ 
+AULA 2 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+ 
+ 
+Tema: Capacidade e emancipação 
+ 
+ 
+Sumário 
+Capacidade 
+TEORIA DAS INCAPACIDADES 
+Graus de incapacidade 
+Absolutamente incapazes 
+Relativamente incapazes 
+Obtenção da capacidade 
+Emancipação 
+ 
+BLOCO 1 
+ 
+Capacidade 
+ 
+Capacidade é a medida da personalidade.  
+ 
+Existem duas espécies dela:  
+ 
+a) Capacidade de Direito/Aquisição/Gozo 
+ 
+É a aptidão para adquirir direitos e contrair deveres. Essa capacidade é tão relevante que se encontra no art. 1º do código 
+civil. 
+ 
+Art. 1 o Toda pessoa é capaz de direitos e deveres na ordem civil. 
+ 
+Todas as pessoas possuem capacidade de direito. Ex: Um bebezinho possui capacidade de direito. Com base nisso é que 
+ele pode ser proprietário de um apartamento. A mãe dele morreu, ele herdou o apartamento, e se torna dono porque 
+possui capacidade de direito ou aquisição. 
+ 
+
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+b) Capacidade de Fato/Exercício/Ação 
+ 
+É a aptidão para praticar pessoalmente, por si só, os atos da vida civil (Ex: celebrar um contrato).  
+ 
+Nem todas as pessoas possuem capacidade de fato. Ex: Um bebezinho pode ser proprietário de um apartamento porque 
+tem capacidade de direito, mas não pode sozinho fazer um contrato de compra e venda. Embora tenha capacidade de 
+direito, não tem capacidade de fato.  
+ 
+É possível suprir a falta de capacidade de fato por meio de dois institutos: a representação e a assistência. 
+ 
+Quando a pessoa possui, ao mesmo tempo, as duas capacidades (de direito e de fato), ela apresenta capacidade civil 
+plena.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Capacidade de fato x Legitimação 
+ 
+Por vezes, uma pessoa não pode praticar aquele ato, não porque lhe falta a capacidade de fato, mas sim pois lhe falta a 
+legitimação.  
+ 
+A legitimação são requisitos especiais que a lei exige de determinadas pessoas em determinadas situações. Logo, é 
+possível que, naquele caso concreto, a pessoa tenha capacidade de fato, mas não possa realizar o ato porque não tem 
+legitimação. Essa última é um requisito especial que a lei exige. 
+ 
+Exemplo1: 
+ 
+Art. 496, CC: “É anulável a venda de ascendente a descendente, salvo se os outros descendentes e o cônjuge do alienante 
+expressamente houverem consentido.” 
+ 
+O pai, em regra, não pode vender um bem para o filho. Se o fizer, a venda será anulável. Isso ocorre por falta de 
+legitimação (possui capacidade de fato – pode vender para quem quiser, em regra). Há essa vedação porque o legislador 
+receia a prática de fraudes, de atos fraudulentos (Ex: Um pai gosta mais de um dos filhos e vende um apartamento, 
+avaliado em um milhão de reais, ao último,  pelo preço de cem reais. Nesse caso, o pai estaria prejudicando os demais 
+herdeiros. Por isso a venda é anulável). 
+ 
+Quando falta legitimação, é possível supri-la? Por vezes, sim; por outras, não. No caso do art. 496 do código civil acima, é 
+possível, obtendo a autorização dos demais descendentes e do cônjuge, dependendo do regime de bens.   
+ 
+Exemplo2: Tutor pode comprar bens de seu tutelado? Não. Isso porque lhe falta legitimação. Capacidade de fato ele tem.  
+ 
+Essa vedação está no art. 497 do código civil: 
+ 
+Art. 497. Sob pena de nulidade, não podem ser comprados, ainda que em hasta pública: 
+I - pelos tutores, curadores, testamenteiros e administradores, os bens confiados à sua guarda ou administração; 
+II - pelos servidores públicos, em geral, os bens ou direitos da pessoa jurídica a que servirem, ou que estejam sob sua 
+administração direta ou indireta; 
+CAPACIDADE DE DIREITO 
++ CAPACIDADE DE FATO 
+= CAPACIDADE PLENA 
+
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+III - pelos juízes, secretários de tribunais, arbitradores, peritos e outros serventuários ou auxiliares da justiça, os bens ou 
+direitos sobre que se litigar em tribunal, juízo ou conselho, no lugar onde servirem, ou a que se estender a sua autoridade; 
+IV - pelos leiloeiros e seus prepostos, os bens de cuja venda estejam encarregados. 
+Parágrafo único. As proibições deste artigo estendem-se à cessão de crédito. 
+ 
+Exemplo3: 
+ 
+• 
+Vênia conjugal – autorização conjugal. 
+ 
+Quando o legislador exige vênia conjugal ele está exigindo legitimação.  
+ 
+As hipóteses de exigência da vênia conjugal estão no art. 1.647 do código civil. 
+ 
+Art. 1.647. Ressalvado o disposto no art. 1.648, nenhum dos cônjuges pode, sem autorização do outro, exceto no regime 
+da separação absoluta: 
+I - alienar ou gravar de ônus real os bens imóveis; 
+II - pleitear, como autor ou réu, acerca desses bens ou direitos; 
+III - prestar fiança ou aval; 
+IV - fazer doação, não sendo remuneratória, de bens comuns, ou dos que possam integrar futura meação. 
+Parágrafo único. São válidas as doações nupciais feitas aos filhos quando casarem ou estabelecerem economia separada. 
+ 
+Um sujeito é casado e vai realizar um contrato de locação. Ele precisa de vênia conjugal?  
+ 
+O art. 1.647 acima nada diz. No entanto, aqui, a hipótese está na lei de locação. Veja: 
+ 
+Art. 3º, Lei nº 8.245/91: “O contrato de locação pode ser ajustado por qualquer prazo, dependendo de vênia conjugal, se 
+igual ou superior a dez anos.” 
+ 
+A exigência de vênia conjugal se dá nos contratos de locação com prazo igual ou superior a 10 anos.  
+ 
+Legitimação x Legitimidade 
+ 
+Legitimação: é um conceito de direito civil. São requisitos especiais que a lei exige de determinadas pessoas em 
+determinadas situações. 
+ 
+Legitimidade: é um conceito de direito processual civil. Se traduz em uma condição da ação.  
+ 
+TEORIA DAS INCAPACIDADES 
+ 
+A única capacidade que pode faltar a uma pessoa é a capacidade de fato. Não existe quem seja incapaz de direito. A 
+capacidade de direito todas as pessoas possuem.  
+ 
+Premissas – informações básicas para o assunto 
+ 
+Bloco 2 
+ 
+1ª Premissa: A capacidade é a regra. Incapacidade é a exceção.  
+ 
+A regra na sociedade é que as pessoas são capazes, ou seja, que tenham capacidade de fato. Excepcionalmente uma ou 
+outra pessoa não terá capacidade de fato. Quando o legislador faz a lei, existe uma técnica legislativa que é a seguinte: 
+coloca na lei o que é a exceção e não a regra. Logo, no código civil, o legislador colocou o rol dos incapazes, a exceção. 
+Por exclusão, o que sobra na sociedade são os capazes.  
+
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+ 
+2ª Premissa: conceito de incapacidade.  
+ 
+Incapacidade é a restrição legal à prática pessoal dos atos da vida civil. Não existe incapacidade contratual, nem negocial. 
+Só pode ser incapaz quem o legislador disser que é.  
+ 
+3ª Premissa: Prevalece na doutrina que a teoria das incapacidades existe para a proteção dos incapazes.  
+ 
+Com relação à falta de capacidade de fato, existem graus de incapacidade. 
+ 
+Graus de incapacidade 
+ 
+1) Total 
+ 
+2) Parcial 
+ 
+1) Total - ABSOLUTAMENTE INCAPAZES  - REPRESENTAÇÃO 
+ 
+O grau total se relaciona a pessoa totalmente inapta para a prática de ato da vida civil. Essa pessoa é chamada de 
+absolutamente incapaz.  
+ 
+Os absolutamente incapaz estão previstos no art. 3º do código civil: 
+ 
+Art. 3 o São absolutamente incapazes de exercer pessoalmente os atos da vida civil os menores de 16 (dezesseis) anos.  
+ 
+É possível suprimir a falta de capacidade de fato. Com relação ao absolutamente incapaz, teremos um representante para 
+tanto.  
+ 
+E se faltar o representante? Ou seja, o absolutamente incapaz pratica sozinho um ato da vida civil. Nesse caso, faltando a 
+representação, o ato será nulo. 
+ 
+2) Parcial - RELATIVAMENTE INCAPAZES – ASSISTÊNCIA 
+ 
+Aqui a inaptidão é relativa. São os relativamente incapazes.  
+ 
+Os relativamente incapazes estão no rol do art. 4º do código civil. Para a pessoa relativamente incapaz caberá a devida 
+assistência.  
+ 
+Para o relativamente incapaz praticar um ato da vida civil ele precisará estar devidamente assistido.  
+ 
+E se não for assistido? Nesse caso o negócio será anulável. 
+ 
+Nulo é uma sanção mais gravosa. Anulável uma sanção mais tênue.  
+ 
+A representação e assistência são institutos diversos. Ambos servem para suprir a falta de capacidade de fato. O 
+representante cabe para o absolutamente incapaz e o assistente para o relativamente incapaz. O campo de atuação do 
+representante e assistente também são diversos. 
+ 
+Um menino de 10 anos de idade é absolutamente incapaz. Ele precisa de um representante. O pai é o representante. O 
+pai, ao representá-lo, pratica o ato no lugar do menino. Já no caso do relativamente incapaz, vamos imaginar um jovem 
+de 17 anos. Por ser relativamente incapaz, não precisa de representação, mas sim de assistência. O assistente também 
+será o pai. Para esse jovem fazer um contrato, ele o fará junto do pai. O contrato terá a assinatura do assistente e do 
+
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+assistido. O assistente, portanto, apenas assiste e auxilia aquela pessoa que está sendo assistida. É diferente do 
+representante, que possui campo mais amplo, já que, praticamente, celebra o contrato no lugar do representado.  
+ 
+Por isso, para o absolutamente incapaz cabe representação; para o relativamente incapaz cabe tão somente a assistência.  
+ 
+Art. 4 o São incapazes, relativamente a certos atos ou à maneira de os exercer: (Redação dada pela Lei nº 13.146, de 
+2015) (Vigência) 
+I - os maiores de dezesseis e menores de dezoito anos; 
+II - os ébrios habituais e os viciados em tóxico; (Redação dada pela Lei nº 13.146, de 2015) (Vigência) 
+III - aqueles que, por causa transitória ou permanente, não puderem exprimir sua vontade; (Redação dada pela Lei nº 
+13.146, de 2015) (Vigência) 
+IV - os pródigos. 
+ 
+Lei nº 13.146/15 (ESTATUTO DA PESSOA COM DEFICIÊNCIA - EPD) – também chamada de lei brasileira de inclusão 
+ 
+Em 2007, o Brasil foi signatário de um tratado assinado em Nova York, que cuidava dos direitos das pessoas com 
+deficiência. Era necessário internalizar esse tratado em nosso país, o que ocorreu por meio dessa lei nº 13.146 de 2015. 
+Essa lei apresentou um período de vacância de 6 meses, de modo que entrou em vigor em janeiro de 2016. Tal lei alterou 
+muita coisa no que diz respeito à teoria das incapacidades.  
+ 
+Essa lei teve como grande objetivo a inclusão. A exposição de motivos dela estabelece que se deve incluir a pessoa com 
+deficiência na nossa sociedade. Daí que não é a pessoa com deficiência que deve se adequar a sociedade, mas sim a 
+sociedade que deve se adequar a pessoa com deficiência.  
+ 
+Uma forma que o legislador encontrou para incluir a pessoa com deficiência foi atribuir a capacidade de fato a última. Até 
+então a pessoa com deficiência, dependendo do grau, residiria na moldura da incapacidade absoluta ou relativa. O 
+legislador, em tal mudança, entende que se deve dar a capacidade de fato para a pessoa com deficiência. Para isso, retira 
+dos artigos 3º e 4º do código civil qualquer menção à pessoa com deficiência.  
+ 
+Hoje a pessoa com deficiência é plenamente capaz em nosso país. Tem capacidade de direito e de fato.  
+ 
+O art. 2º da lei 13.146 estabelece quem é a pessoa com deficiência: 
+ 
+Art. 2º Considera-se pessoa com deficiência aquela que tem impedimento de longo prazo de natureza física, mental, 
+intelectual ou sensorial, o qual, em interação com uma ou mais barreiras, pode obstruir sua participação plena e efetiva 
+na sociedade em igualdade de condições com as demais pessoas. 
+ 
+Art. 6º A deficiência não afeta a plena capacidade civil da pessoa, inclusive para: (...) 
+ 
+A pessoa com deficiência tem capacidade civil plena.  
+ 
+Art. 84 A pessoa com deficiência tem assegurado o direito ao exercício de sua capacidade legal em igualdade de condições 
+com as demais pessoas. 
+ 
+Hoje, com a EPD, a pessoa com deficiência, a priori, é plenamente capaz. Não é mencionada nem no art. 3º, nem no art. 
+4º, do código civil. 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+Veja: 
+Art. 3º, CC 
+ABSOLUTAMENTE INCAPAZES 
+(Antes da Lei nº 13.146/15) 
+Art. 3º, CC 
+ABSOLUTAMENTE INCAPAZES 
+(Depois da Lei nº 13.146/15) 
+I - os menores de dezesseis anos; 
+São absolutamente incapazes de exercer pessoalmente 
+os atos da vida civil os menores de 16 (dezesseis) 
+anos. (negrito nosso) 
+II - os que, por enfermidade ou deficiência mental, não 
+tiverem o necessário discernimento para a prática 
+desses atos; 
+III - os que, mesmo por causa transitória, não puderem 
+exprimir sua vontade.  
+Com a EPD foram retirados os incisos II e III.  
+ 
+ABSOLUTAMENTE INCAPAZES            
+ 
+Esse menor de 16 anos pode ser chamado de menor impúbere. Isso porque ela não alcançou a puberdade ainda. O 
+legislador entendeu que o menor de 16 anos é muito novinho, logo estabeleceu uma presunção absoluta de imaturidade. 
+Não admite prova em sentido contrário.  
+ 
+O menor de 16 anos, para praticar os atos da vida civil, merecerá a devida representação.  
+ 
+Essa representação será feita pelos pais. Na falta dos pais será nomeado um tutor (tutela).   
+Art. 4º, CC 
+RELATIVAMENTE INCAPAZES 
+(Antes da Lei nº 13.146/15) 
+Art. 4º, CC 
+RELATIVAMENTE INCAPAZES 
+(Depois da Lei nº 13.146/15) 
+I - os maiores de dezesseis e menores de dezoito 
+anos; 
+I - os maiores de dezesseis e menores de dezoito anos; 
+II - os ébrios habituais, os viciados em tóxicos, e 
+os que, por deficiência mental, tenham o 
+discernimento reduzido; 
+II - os ébrios habituais e os viciados em tóxico; (negrito 
+nosso) 
+III - os excepcionais, sem desenvolvimento 
+mental completo 
+III - aqueles que, por causa transitória ou permanente, não 
+puderem exprimir sua vontade; (negrito nosso) 
+IV - os pródigos. 
+IV - os pródigos. 
+ 
+
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+O inciso II foi enxugado. Não há mais menção à parte final (“os que, por deficiência mental, tenham o discernimento 
+reduzido”).  
+ 
+No inciso III saiu os “excepcionais, sem desenvolvimento mental completo”, sendo substituído por uma nova redação 
+conforme acima. A nova hipótese do inciso III já existia antes no art. 3º, inciso III (era pessoa absolutamente incapaz). Mas 
+agora ela passa para o art. 4º, inciso III, ou seja, deixa de ser absolutamente incapaz e se torna relativamente incapaz.  
+ 
+ Bloco 3 
+              
+RELATIVAMENTE INCAPAZES 
+ 
+ 
+ 
+O legislador entendeu que os menores de 16 anos são muito imaturos e, portanto, absolutamente incapazes. Já aquela 
+pessoa que completa 16 anos, já no dia de seu aniversário, se torna relativamente incapaz. O legislador entende que essa 
+pessoa melhorou um pouquinho, mas ainda não tem aquela maturidade total necessária para praticar um ato sozinho. 
+Logo, a classifica como relativamente capaz, precisando tão somente de um assistente.  
+ 
+Essa pessoa, maior de 16 anos e menor de 18 anos, é chamada de menor púbere pois alcançou a puberdade.  
+ 
+Sendo relativamente incapaz, é cabível a assistência.  
+ 
+Serão assistentes os pais. Se o jovem não tiver pais, nomeia-se um tutor, que praticará os atos de assistência.  
+ 
+Se a pessoa tivesse menos de 16 anos, o pai, mãe ou tutor estariam praticando atos de representação. Ou seja, o pai, mãe 
+ou tutor podem assistir ou representar, dependendo da idade da pessoa.  
+ 
+Pai e mãe podem ser tutores do filho?  
+ 
+Não. Pai e mãe não podem ser tutores. O tutor chega na falta dos pais. O pai e a mãe tem poder familiar, logo não carece 
+de tutela.  
+ 
+Existem situações excepcionais em que essa pessoa, mesmo com idade entre 16 e 18 anos, não vai precisar de assistência.  
+ 
+Obs1: Exceções em que não terá cabimento a assistência (mesmo sem assistência o ato será válido): 
+ 
+- 
+Fazer testamento (art. 1.860, p.ú., CC) 
+ 
+Art. 1.860. Além dos incapazes, não podem testar os que, no ato de fazê-lo, não tiverem pleno discernimento. 
+Parágrafo único. Podem testar os maiores de dezesseis anos. 
+ 
+O menor com idade entre 16 e 18 anos poderá fazer testamento e não precisará de assistência.  
+ 
+A idade para testar no Brasil é a partir dos 16 anos.  
+ 
+- 
+Ser testemunha (art. 228, I, CC) 
+ 
+Art. 228. Não podem ser admitidos como testemunhas: 
+I - os menores de dezesseis anos; 
+
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+ 
+- 
+Ser mandatário (art. 666, CC) 
+ 
+Art. 666. O maior de dezesseis e menor de dezoito anos não emancipado pode ser mandatário, mas o mandante não tem 
+ação contra ele senão de conformidade com as regras gerais, aplicáveis às obrigações contraídas por menores. 
+ 
+No contrato de mandato há um mandante de um lado e um mandatário do outro. O mandante outorga poderes para o 
+mandatário, que representará o mandante. É possível dar poderes para um menor com 17 anos para ser mandatário, não 
+precisando o último ser assistido por alguém para representar o mandante.  
+ 
+Importante: se essa pessoa fizer qualquer bobagem como mandatário, o mandante não poderá reclamar dela. Isso porque 
+o mandante sabia que ele era relativamente incapaz.  
+ 
+- 
+Votar (art. 14, CF) 
+ 
+Art. 14. A soberania popular será exercida pelo sufrágio universal e pelo voto direto e secreto, com valor igual para todos, 
+e, nos termos da lei, mediante: 
+§ 1º O alistamento eleitoral e o voto são: 
+I - obrigatórios para os maiores de dezoito anos; 
+II - facultativos para: 
+a) os analfabetos; 
+b) os maiores de setenta anos; 
+c) os maiores de dezesseis e menores de dezoito anos. 
+ 
+O jovem com idade entre 16 e 18 anos vota sozinho. Não haverá assistência no exercício do voto.  
+ 
+- 
+Se houver emancipação (art. 5º, p.ú, CC) 
+ 
+Quando a pessoa é emancipada é dada para a mesma capacidade de fato. Logo, não precisa de assistência para praticar 
+ato da vida civil.  
+ 
+Art. 5 o  A menoridade cessa aos dezoito anos completos, quando a pessoa fica habilitada à prática de todos os atos da 
+vida civil. 
+Parágrafo único. Cessará, para os menores, a incapacidade: 
+I - pela concessão dos pais, ou de um deles na falta do outro, mediante instrumento público, independentemente de 
+homologação judicial, ou por sentença do juiz, ouvido o tutor, se o menor tiver dezesseis anos completos; 
+II - pelo casamento; 
+III - pelo exercício de emprego público efetivo; 
+IV - pela colação de grau em curso de ensino superior; 
+V - pelo estabelecimento civil ou comercial, ou pela existência de relação de emprego, desde que, em função deles, o 
+menor com dezesseis anos completos tenha economia própria. 
+ 
+Obs2: A regra no país é que a pessoa com idade entre 16 a 18 anos é relativamente incapaz, necessitando da assistência 
+de alguém, para praticar ato da vida civil, sob pena do ato ser anulável.  
+ 
+Imagine que um jovem com idade entre 16 e 18 anos resolva fazer um contrato e não quer a assistência do pai e da mãe. 
+Esse jovem então mente, dizendo ter 24 anos. Foi feito o negócio sem assistência. Esse jovem, quando vieram as 
+obrigações do contrato, alega que só tem 17 anos, que precisava da assistência dos pais que não teve, e quer a anulação 
+do ato. Haverá a anulação? 
+ 
+No caso, faltou a assistência por culpa do próprio jovem que ocultou sua real idade e enganou a outra parte. Nesse 
+contexto, não haverá a anulação do contrato. O negócio será válido e exigível. É o que diz o art. 180 do CC: 
+
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+ 
+Art. 180, CC: “O menor, entre dezesseis e dezoito anos, não pode, para eximir-se de uma obrigação, invocar a sua idade  
+se dolosamente a ocultou quando inquirido pela outra parte, ou se, no ato de obrigar-se, declarou-se maior.” 
+ 
+ 
+ 
+Esse art. 180 se fundamenta na teoria do “tu quoque”. Essa teoria decorre do princípio da boa-fé objetiva.  
+ 
+Teoria do “tu quoque” – por essa teoria uma pessoa não pode violar a norma jurídica e depois tentar obter proveito desta 
+violação.  
+ 
+Essa expressão “tu quoque” deriva de uma frase formulada pelo imperador romano Júlio César, no ano 44 a.c., quando 
+estava sendo assassinado. Ele detectou entre seus assassinos o Brutus, seu filho adotivo, e gritou “Tu quoque Brutus”, 
+traduzido como “até tu Brutus”. A partir de então a expressão “tu quoque” passou a significar universalmente sinônimo 
+de decepção. Aqui, o legislador está preocupado em proteger o menor com idade entre 16 a 18 anos, coloca uma rede de 
+proteção ao mesmo, mas o mesmo “piso” na lei e depois a quer de volta. Nesse caso, não a terá.  
+ 
+Art. 4º, CC  
+II - os ébrios habituais e os viciados em tóxico 
+ 
+ 
+ 
+Ébrio habitual – alcoólatra  
+ 
+Viciados em tóxico – os toxicômanos.  
+ 
+Essas pessoas não apresentam uma manifestação de vontade livre. Ela é sempre norteada pela necessidade daquela 
+pessoa em ter de obter a substância que lhe satisfaça o vício. Essas pessoas são consideradas relativamente incapazes.  
+ 
+No entanto, para que seja relativamente incapaz nestes casos deverá ser interditado. Ou seja, precisa de uma sentença 
+de interdição. Será nomeado um assistente que será o curador (instituto da curatela). O curador que realizará atos de 
+assistência em relação ao ébrio habitual e ao viciado em tóxico.  
+ 
+Pai e mãe podem ser curadores. O curador praticará atos de assistência.  
+ 
+III - aqueles que, por causa transitória  ou permanente, não puderem exprimir sua vontade (grifamos)    
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+Antes da EDP esse inciso terceiro englobava a hipótese do excepcional sem desenvolvimento mental completo. Inclui uma 
+pessoa com síndrome de Down, com QI baixo. Com o EPD essas pessoas se tornam plenamente capazes. O inciso III acima 
+passa, então, a ter a redação acima.  
+ 
+Antes a hipótese agora prevista no inciso III figurava como absolutamente incapaz. Com o EPD, ela deixa de ser 
+absolutamente incapaz e passa a ser relativamente incapaz. Essa pessoa será assistida pela figura do curador.  
+ 
+Exemplos de pessoas que se encaixam nesse inciso III:  
+ 
+I- Pessoa maior de 18 anos, sem problemas, plenamente capaz.  Um dia colocaram um contrato em sua frente e um 
+hipnótico em sua bebida. A pessoa toma a bebida, fica “doidona” e assina o contrato. O legislador entende que a pessoa 
+é plenamente capaz e que no momento da assinatura do contrato estava relativamente incapaz. Portanto, esse contrato 
+será anulável. 
+ 
+II- Pessoa em estado de coma. Crítica: uma pessoa em coma não consegue se manifestar. Logo, há quem entenda ser uma 
+imprudência do legislador do EDP considerar essa pessoa relativamente incapaz e não deixá-la absolutamente incapaz 
+como era antes. Caberia a ela não uma assistência, mas sim uma representação.  
+ 
+Quem irá assisti-la será o curador.   
+ 
+O tutor cuida dos menores de idade. Pode praticar atos de representação, para os menores de 16 anos, ou atos de 
+assistências em relação a pessoa que tem mais de 16 e menos de 18 anos. Já o curador vai assistir a pessoa que tenha 
+mais de 18 anos, mas que seja incapaz por algum motivo.  
+ 
+IV - os pródigos 
+ 
+ 
+ 
+Pródigo: é aquele que gasta ou destrói desordenadamente o seu patrimônio.  
+ 
+Uma pessoa viciada em jogos não está no inciso II do art. 4º. Ele seria o que? Ela pode ser considerada relativamente 
+incapaz com base no inciso IV, com base na prodigalidade.  
+ 
+Aqui também será necessária a interdição, sendo nomeada na sentença de interdição o assistente, que será o curador.  
+ 
+De acordo com o art. 1.782 do código civil, o pródigo precisará de seu curador apenas para atos que dependam de 
+disposição patrimonial. Para atos de mera administração ela não precisará da assistência de ninguém.  
+ 
+Art. 1.782. A interdição do pródigo só o privará de, sem curador, emprestar, transigir, dar quitação, alienar, hipotecar, 
+demandar ou ser demandado, e praticar, em geral, os atos que não sejam de mera administração. 
+ 
+Análise de atos do pródigo e necessidade de curador: 
+ 
+- Pródigo quer vender o carro. Precisa da assistência do curador? Sim. Adentra a esfera patrimonial. 
+ 
+
+ 
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+- Pródigo tem uma filha, com 16 anos, que quer se casar. Por ter idade núbil, 16 anos, ela pode se casar, mas precisará da 
+autorização dos pais. O pai é pródigo. Para esse pai autorizar o casamento há necessidade de assistência do curador? Não, 
+pois não adentra a esfera patrimonial.  
+ 
+- Imagine que o pródigo quer se casar. Para tanto precisa da assistência do curador? Não para o casamento. 
+ 
+E quanto ao regime de bens? Se não há pacto antenupcial o regime será de comunhão de bens. Esse será o regime de 
+bens do pródigo. Não é o regime de separação obrigatória de bens, que incide apenas nos casos do art. 1.641:  
+ 
+Art. 1.641. É obrigatório o regime da separação de bens no casamento: 
+I - das pessoas que o contraírem com inobservância das causas suspensivas da celebração do casamento; 
+II – da pessoa maior de 70 (setenta) anos; (Redação dada pela Lei nº 12.344, de 2010) 
+III - de todos os que dependerem, para casar, de suprimento judicial. 
+ 
+Esse dispositivo tem interpretação restritiva, por ser norma restritiva de direitos. E nele não há previsão do pródigo.  
+ 
+Logo, para se casar, não precisa de assistência do curador. Se não fez pacto antenupcial, o regime será de comunhão 
+parcial de bens. 
+ 
+Se o pródigo resolve fazer um pacto antenupcial aí precisará de assistência do curador, considerando que o mesmo deverá 
+ser assinado pelo pródigo e seu assistente/curador. Isso porque pacto antenupcial apresenta caráter eminentemente 
+patrimonial.  
+ 
+Bloco 4 
+ 
+Quando andamos pela rua podemos encontrar os absolutamente incapazes, relativamente incapazes ou o resto, pessoas 
+que são plenamente capazes.  
+ 
+O código civil não apresenta o rol de capazes. Alcançamos estes últimos por exclusão.  
+ 
+Incapazes após a Lei nº 13.146/15 
+ 
+ABSOLUTAMENTE INCAPAZES 
+(Art. 3º, CC) 
+RELATIVAMENTE INCAPAZES 
+(Art. 4º, CC) 
+São absolutamente incapazes de exercer 
+pessoalmente os atos da vida civil os menores 
+de 16 (dezesseis) anos.   
+I - os maiores de dezesseis e menores de dezoito anos; 
+ 
+II - os ébrios habituais e os viciados em tóxico; 
+ 
+III - aqueles que, por causa transitória ou permanente, não 
+puderem exprimir sua vontade; 
+ 
+IV - os pródigos. 
+ 
+ 
+ 
+
+ 
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+Observações finais: 
+ 
+Indígena:  
+ 
+Não se deve mais utilizar a expressão “índio”, pois ela traz uma carga pejorativa. Ela foi superada pela palavra “indígena. 
+Antes se falava em “silvícola”, que foi substituída por “índio” e agora por “indígena”. Mencionar na prova “indígena”. 
+ 
+Não se aplica o código civil ao indígena. Para ele teremos uma lei própria, o estatuto do indígena (lei 6.001 de 1973), que 
+vai trazer ali uma regulação em relação à capacidade do indígena. 
+ 
+O código civil estabelece: art. 4º, p.ú.,CC – “A capacidade dos indígenas será regulada por legislação especial.” (grifo nosso) 
+ 
+Essa legislação especial é a lei 6.001 de 1973.  
+ 
+Ausente - plenamente capaz  
+ 
+Como fica a capacidade do ausente? No código civil de 1916 o ausente era considerado incapaz. No código civil de 2002 
+não há mais menção a ele. Logo, ausente é plenamente capaz. Onde quer que ele esteja, o ausente tem capacidade de 
+fato. É plenamente capaz.  
+ 
+No procedimento da ausência há uma primeira fase onde é nomeado um curador. Apesar da nomeação do curado, isso 
+não significa que o ausente não tem capacidade. A curadoria aqui é dos bens do ausente. Não é para o ausente que é 
+plenamente capaz.  
+ 
+Surdo-mudo (Pessoa surda – Lei 10.436/02) em regra, plenamente capaz. Excepcionalmente, pode ser que se enquadre 
+no art. 4º, III, CC. 
+ 
+Essa pessoa tem uma deficiência. E a pessoa com deficiência, a priori, é plenamente capaz. Então, em regra, a pessoa 
+surda é plenamente capaz. Mas pode ocorrer da surdo-mudez ser tão forte que atinja a manifestação de vontade da 
+pessoa. Nesse caso, seria possível inseri-la no inciso III do art. 4º. Ou seja, ela seria capaz de comprometer a própria 
+manifestação da vontade.  
+ 
+Art. 4 o São incapazes, relativamente a certos atos ou à maneira de os exercer: (Redação dada pela Lei nº 13.146, de 
+2015) (Vigência) 
+III - aqueles que, por causa transitória ou permanente, não puderem exprimir sua vontade; (Redação dada pela Lei nº 
+13.146, de 2015) (Vigência) 
+ 
+É possível a nomeação de curador à pessoa com deficiência? 
+ 
+Excepcionalmente é possível. O próprio EPD traz essa possibilidade no art. 84, §1º: 
+ 
+Art. 84, Lei n. 13.146/15. A pessoa com deficiência tem assegurado o direito ao exercício de sua capacidade legal em 
+igualdade de condições com as demais pessoas. 
+§ 1º Quando necessário, a pessoa com deficiência será submetida à curatela, conforme a lei. 
+§ 2º É facultado à pessoa com deficiência a adoção de processo de tomada de decisão apoiada. 
+§ 3º A definição de curatela de pessoa com deficiência constitui medida protetiva extraordinária, proporcional às 
+necessidades e às circunstâncias de cada caso, e durará o menor tempo possível. 
+§ 4º Os curadores são obrigados a prestar, anualmente, contas de sua administração ao juiz, apresentando o balanço do 
+respectivo ano. 
+ 
+Art. 85, Lei n. 13.146/15. A curatela afetará tão somente os atos relacionados aos direitos de natureza patrimonial e 
+negocial. 
+
+ 
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+§ 1º A definição da curatela não alcança o direito ao próprio corpo, à sexualidade, ao matrimônio, à privacidade, à 
+educação, à saúde, ao trabalho e ao voto. 
+§ 2º A curatela constitui medida extraordinária, devendo constar da sentença as razões e motivações de sua definição, 
+preservados os interesses do curatelado. 
+§ 3º No caso de pessoa em situação de institucionalização, ao nomear curador, o juiz deve dar preferência a pessoa que 
+tenha vínculo de natureza familiar, afetiva ou comunitária com o curatelado. 
+ 
+A pessoa com deficiência é plenamente capaz a priori. Excepcionalmente, como medida extraordinária, podemos invocar 
+a nomeação de um curador. Só para atos patrimoniais, devendo durar o menor tempo possível essa curatela.  
+ 
+O legislador no EPD importou para nosso ordenamento jurídico um instituto que somente existia no direito italiano. E 
+trouxe como medida mais tênue, um recurso menos invasivo do que a nomeação de curador para a pessoa com 
+deficiência. Esse recurso é a tomada de decisão apoiada. Está no §2º, do art. 84, da lei 13.146: 
+ 
+Art. 84, Lei n. 13.146/15. A pessoa com deficiência tem assegurado o direito ao exercício de sua capacidade legal em 
+igualdade de condições com as demais pessoas. 
+§ 1º Quando necessário, a pessoa com deficiência será submetida à curatela, conforme a lei. 
+§ 2º É facultado à pessoa com deficiência a adoção de processo de tomada de decisão apoiada. 
+ 
+Não é possível a tomada de decisão apoiada ser feita extrajudicialmente. É só por meio de processo judicial.  
+ 
+Como dito, é medida mais tênue. Serão escolhidas pelo menos duas pessoas que vão auxiliar a pessoa com deficiência a 
+tomar decisões do dia-a-dia.  
+ 
+Também está previsto no art. 1.783-A do código civil: 
+ 
+Art. 1.783-A.  A tomada de decisão apoiada é o processo pelo qual a pessoa com deficiência elege pelo menos 2 (duas) 
+pessoas idôneas, com as quais mantenha vínculos e que gozem de sua confiança, para prestar-lhe apoio na tomada de 
+decisão sobre atos da vida civil, fornecendo-lhes os elementos e informações necessários para que possa exercer sua 
+capacidade. (Incluído pela Lei nº 13.146, de 2015) (Vigência) 
+§ 1 o Para formular pedido de tomada de decisão apoiada, a pessoa com deficiência e os apoiadores devem apresentar 
+termo em que constem os limites do apoio a ser oferecido e os compromissos dos apoiadores, inclusive o prazo de vigência 
+do acordo e o respeito à vontade, aos direitos e aos interesses da pessoa que devem apoiar. (Incluído pela Lei nº 13.146, 
+de 2015) (Vigência) 
+§ 2 o O pedido de tomada de decisão apoiada será requerido pela pessoa a ser apoiada, com indicação expressa das 
+pessoas aptas a prestarem o apoio previsto no caput deste artigo. (Incluído pela Lei nº 13.146, de 2015) (Vigência) 
+§ 3 o Antes de se pronunciar sobre o pedido de tomada de decisão apoiada, o juiz, assistido por equipe multidisciplinar, 
+após oitiva do Ministério Público, ouvirá pessoalmente o requerente e as pessoas que lhe prestarão apoio. (Incluído pela 
+Lei nº 13.146, de 2015) (Vigência) 
+§ 4 o A decisão tomada por pessoa apoiada terá validade e efeitos sobre terceiros, sem restrições, desde que esteja 
+inserida nos limites do apoio acordado. (Incluído pela Lei nº 13.146, de 2015) (Vigência) 
+§ 5 o Terceiro com quem a pessoa apoiada mantenha relação negocial pode solicitar que os apoiadores contra-assinem o 
+contrato ou acordo, especificando, por escrito, sua função em relação ao apoiado. (Incluído pela Lei nº 13.146, de 
+2015) (Vigência) 
+§ 6 o Em caso de negócio jurídico que possa trazer risco ou prejuízo relevante, havendo divergência de opiniões entre a 
+pessoa apoiada e um dos apoiadores, deverá o juiz, ouvido o Ministério Público, decidir sobre a questão. (Incluído pela 
+Lei nº 13.146, de 2015) (Vigência) 
+§ 7 o Se o apoiador agir com negligência, exercer pressão indevida ou não adimplir as obrigações assumidas, poderá a 
+pessoa apoiada ou qualquer pessoa apresentar denúncia ao Ministério Público ou ao juiz. (Incluído pela Lei nº 13.146, de 
+2015) (Vigência) 
+§ 8 o Se procedente a denúncia, o juiz destituirá o apoiador e nomeará, ouvida a pessoa apoiada e se for de seu interesse, 
+outra pessoa para prestação de apoio. (Incluído pela Lei nº 13.146, de 2015) (Vigência) 
+
+ 
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+§ 9 o A pessoa apoiada pode, a qualquer tempo, solicitar o término de acordo firmado em processo de tomada de decisão 
+apoiada. (Incluído pela Lei nº 13.146, de 2015) (Vigência) 
+§ 10.  O apoiador pode solicitar ao juiz a exclusão de sua participação do processo de tomada de decisão apoiada, sendo 
+seu desligamento condicionado à manifestação do juiz sobre a matéria. (Incluído pela Lei nº 13.146, de 2015) (Vigência) 
+§ 11.  Aplicam-se à tomada de decisão apoiada, no que couber, as disposições referentes à prestação de contas na 
+curatela. (Incluído pela Lei nº 13.146, de 2015) (Vigência) 
+ 
+O panorama da doutrina após o EPD 
+ 
+Quanto às alterações trazidas pelo EPD, temos as seguintes opiniões da doutrina: 
+ 
+Opiniões favoráveis 
+Opiniões contrárias 
+Nelson Rosenvald 
+Rodrigo da Cunha Pereira 
+Pablo Stolze 
+Paulo Luiz Netto Lôbo 
+Zeno Veloso 
+José Fernando Simão 
+Vítor Kümpel 
+Bruno Borgarelli 
+ 
+Por exemplo, há autores que dizem que o EPD, ao invés 
+de proteger a pessoa com deficiência, na medida em 
+que retirou a pessoa com deficiência do rol do art. 
+3º/4º, acabou colocando essa pessoa em posição de 
+vulnerabilidade.  
+ 
+OBTENÇÃO DE CAPACIDADE 
+ 
+Como se obtém a capacidade? 
+ 
+Obtêm-se a capacidade quando a causa que gera a incapacidade deixar de existir. Ex: Sujeito era alcoólatra, foi interditado, 
+enquadrando-se na moldura da incapacidade relativa, foi nomeado um assistente, mas frequentou os alcoólicos anônimos 
+por alguns anos, tendo se curado do vício. Era incapaz relativamente por ser ébrio habitual. Com o fim do alcoolismo, 
+claro que haverá um levantamento da interdição.  
+ 
+Formas de obtenção de capacidade quando a causa que gere a incapacidade seja a imaturidade: 
+ 
+Como é que se obtém a capacidade quando a causa que gere a incapacidade seja a imaturidade? 
+ 
+a) Normal: maioridade civil – art. 5º, caput, CC 
+ 
+Art. 5 o A menoridade cessa aos dezoito anos completos, quando a pessoa fica habilitada à prática de todos os atos da 
+vida civil. 
+ 
+Ao se alcançar os 18 anos, com a maioridade civil, se obtém a capacidade. É a forma normal de se obter a capacidade.  
+ 
+b) Especiais:  
+ 
+- 
+Emancipação Voluntária 
+- 
+Emancipação Judicial 
+- 
+Emancipação Legal 
+ 
+Bloco 5 
+
+ 
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+ 
+Emancipação voluntária (ou negocial) 
+ 
+• 
+feita pelos pais; 
+ 
+É feita pelo pai + mãe. Ex: O pai e mãe olham para seu filho, que tenha no mínimo 16 anos, entendem que o último é 
+maduro e decidem pela emancipação. Se a mãe já morreu, o pai pode fazê-lo sozinho.  
+ 
+Se os pais divergem quanto à emancipação, aquele que quer emancipar pode tentar obter um suprimento judicial da 
+manifestação de vontade da mãe. Seria caso de suprimento judicial de manifestação de vontade daquele que se recusa a 
+emancipar o filho. É suprimento judicial. 
+ 
+• 
+escritura pública; 
+ 
+Essa emancipação é feita no cartório por meio de escritura pública.  
+ 
+Escritura pública ou instrumento público é aquele documento feito no cartório, perante o oficial do cartório. O 
+instrumento particular, feito fora do cartório, não serve.  
+ 
+• 
+independe de homologação judicial; 
+ 
+O juiz não precisa homologar. 
+ 
+• 
+16 anos; 
+ 
+O jovem precisa ter, no mínimo, 16 anos de idade. 
+ 
+• 
+Irrevogável. 
+ 
+A emancipação concede capacidade de fato. Se ela ocorrer, caso os pais se arrependam, não será possível sua revogação. 
+ 
+Essa irrevogabilidade da emancipação vale para qualquer espécie de emancipação. Uma vez emancipado, continua 
+emancipado.  
+ 
+(art. 5º, p.ú., I, 1ª met., CC) 
+ 
+Art. 5 o A menoridade cessa aos dezoito anos completos, quando a pessoa fica habilitada à prática de todos os atos da 
+vida civil. 
+Parágrafo único. Cessará, para os menores, a incapacidade: 
+I - pela concessão dos pais, ou de um deles na falta do outro, mediante instrumento público, independentemente de 
+homologação judicial, ou por sentença do juiz, ouvido o tutor, se o menor tiver dezesseis anos completos; 
+ 
+A emancipação voluntária é feita pelos pais, com relação ao filho(a) que tenha, no mínimo, 16 anos, ocorre no cartório 
+por escritura pública, não é cabível por meio judicial e é irrevogável.  
+ 
+Emancipação judicial 
+ 
+É aquela feita pelo juiz.  
+ 
+• 
+feita pelo juiz; 
+ 
+• 
+sentença; 
+
+ 
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+ 
+Se é feita pelo juiz, o será por sentença.  
+ 
+• 
+16 anos; 
+ 
+Há exigência de um mínimo de idade, no caso, 16 anos.  
+ 
+Importante: essa pessoa a ser emancipada aqui não tem pai nem mãe (Ex: morreram, são ausentes). Se tivesse, caberia a 
+emancipação voluntária.  
+ 
+• 
+tutor: será apenas ouvido. 
+ 
+Não tendo pais, será necessário um assistente, que será o tutor.  
+ 
+Não é o tutor que irá pedir a emancipação. O tutor será apenas ouvido.  
+ 
+Quem pedirá a emancipação judicial será o próprio jovem.  
+ 
+A emancipação judicial é feita pelo juiz, via sentença, em relação ao jovem com 16 anos, que será quem requer e o tutor 
+será, apenas, ouvido.  
+ 
+Observação: No caso de emancipação com suprimento judicial, o caso ainda será de emancipação voluntária, para a 
+doutrina majoritária. No entanto, temos dois autores que dizem que, havendo suprimento judicial da manifestação de 
+vontade daquele pai/mãe que se recusava a emancipação, passa-se a considerar uma emancipação judicial. É a posição 
+de César Fiuza e Flávio Tartuce.   
+ 
+(art. 5º, p.ú., I, 2ª met., CC) 
+ 
+Art. 5º  [...] 
+Parágrafo único. Cessará, para os menores, a incapacidade: 
+I - pela concessão dos pais, ou de um deles na falta do outro, mediante instrumento público, independentemente de 
+homologação judicial, ou por sentença do juiz, ouvido o tutor, se o menor tiver dezesseis anos completos; (grifamos) 
+ 
+Enunciado nº 397, CJF: “A emancipação por concessão dos pais ou por sentença do juiz está sujeita à desconstituição por 
+vício de vontade.” 
+ 
+Esse enunciado diz que a emancipação voluntária e judicial estão sujeitas a desconstituição por vício de vontade. Por 
+exemplo: houve emancipação por coação moral ou por dolo.  
+ 
+A emancipação é irrevogável, mas é possível desconstituir se o fundamento for um vício de vontade. 
+ 
+Emancipação Legal 
+ 
+• 
+Decorre de lei  (art. 5º, p.ú., II, III, IV, V, do CC) 
+ 
+Não precisa dos pais se manifestando e nem de sentença judicial. 
+ 
+A emancipação legal ocorre de forma automática, bastando ocorrer a hipótese na vida da pessoa.  
+ 
+Situações de emancipação legal:  
+ 
+
+ 
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+Art. 5 o A menoridade cessa aos dezoito anos completos, quando a pessoa fica habilitada à prática de todos os atos da 
+vida civil. 
+Parágrafo único. Cessará, para os menores, a incapacidade: 
+II - pelo casamento; 
+III - pelo exercício de emprego público efetivo; 
+IV - pela colação de grau em curso de ensino superior; 
+V - pelo estabelecimento civil ou comercial, ou pela existência de relação de emprego, desde que, em função deles, o 
+menor com dezesseis anos completos tenha economia própria. 
+ 
+Para a emancipação legal há necessidade de idade mínima de 16 anos? 
+ 
+Depende da hipótese de emancipação legal. Em duas situações se exige o mínimo de 16 anos. São elas: inciso II e inciso 
+V.  
+ 
+• 
+Casamento (art. 5º, p.ú., II, CC) 
+ 
+ 
+- idade núbil: 16 anos 
+ 
+É requisito implícito a idade de 16 anos porque é a idade núbil no nosso país para a pessoa se casar. 
+ 
+O primeiro grande efeito desse casamento é o jovem obter a capacidade de fato. Não há sentido em haver casamento e 
+a pessoa ainda precisar de assistência.  
+ 
+ 
+- Lei nº 13.811/19 
+ 
+Em 2019 tivemos a lei 13.811 que proibiu o casamento antes dos 16 anos. Não existe mais a exceção da gravidez com 
+quatorze anos.  
+ 
+ 
+- fim do casamento 
+ 
+Se o casamento chegar ao fim, por exemplo, a esposa se tornou viúva como falecimento do marido e tendo ela se 
+emancipado com o casamento. O casamento acabou pela morte do marido. Nesse caso, a viúva volta a ser relativamente 
+incapaz? 
+ 
+Não. Ela continuará plenamente incapaz. Não cabe revogação. 
+ 
+Fim do casamento por morte ou divórcio não coloca fim a emancipação. A pessoa continua emancipada.  
+ 
+E se casamento chegou ao fim por ser nulo ou anulável?   
+ 
+Aqui se aplicam as regras do casamento putativo – art. 1.561 do código civil: 
+ 
+Art. 1.561. Embora anulável ou mesmo nulo, se contraído de boa-fé por ambos os cônjuges, o casamento, em relação a 
+estes como aos filhos, produz todos os efeitos até o dia da sentença anulatória. 
+§ 1 o Se um dos cônjuges estava de boa-fé ao celebrar o casamento, os seus efeitos civis só a ele e aos filhos aproveitarão. 
+§ 2 o Se ambos os cônjuges estavam de má-fé ao celebrar o casamento, os seus efeitos civis só aos filhos aproveitarão. 
+ 
+Casamento putativo é aquele que, embora nulo ou anulável, produz efeitos com relação ao cônjuge de boa-fé.  
+ 
+Exemplo: Dois irmãos se casam. O irmão sabe que se casou com a irmã, mas a última, não. Em relação a irmã, o casamento 
+será nulo (dois irmãos não podem se casar), mas estava de boa-fé. Logo, o casamento produziu efeitos em relação a ela, 
+
+ 
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+inclusive o efeito da emancipação. E uma vez emancipada continua emancipada, mesmo diante da nulidade do 
+casamento. 
+ 
+Em relação ao irmão, ele não agiu com boa-fé. Esse casamento nulo não produz efeitos em relação a ele, nem o efeito da 
+emancipação. Na realidade ele nem chegou a se emancipar.  
+ 
+O casamento emancipa. Se chegar ao fim por morte ou divórcio, a emancipação continua. Se chegou ao fim porque é nulo 
+ou anulável, aí se aplica as regras do casamento putativo, produzindo efeitos em relação ao cônjuge de boa-fé. Se o outro 
+não estava de boa-fé não haverá revogação, pois ele nem chegou a se emancipar.  

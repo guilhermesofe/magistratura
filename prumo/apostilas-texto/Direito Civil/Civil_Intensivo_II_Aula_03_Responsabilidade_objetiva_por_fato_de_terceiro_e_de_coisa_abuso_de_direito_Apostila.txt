@@ -1,0 +1,477 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+  
+ 
+ 
+ 
+INTENSIVO II 
+MONICA QUEIROZ 
+DIREITO CIVIL 
+AULA 3 
+ 
+ 
+ROTEIRO DE AULA  
+ 
+ 
+Sumário 
+Responsabilidade Objetiva 
+Responsabilidade por fato de terceiro/indireta 
+Responsabilidade civil do incapaz 
+Responsabilidade por fato de coisa 
+Abuso de Direito 
+A independência da responsabilidade civil em relação à criminal 
+4) Carona 
+5) Responsabilidade civil do menor em caso de emancipação 
+Responsabilidade civil por demanda de dívida vincenda ou já paga 
+ 
+Bloco 01: 
+Responsabilidade Objetiva 
+A responsabilidade civil objetiva é aquela em que o fundamento para o dever de reparar reside no 
+dano. Ela independe de culpa.  
+ 
+A base da responsabilidade objetiva é a Teoria do Risco, que se submete a diversas concepções. 
+ 
+a) Teoria do Risco Criado: quem criou o risco responde pelo dano independentemente de culpa - é 
+adotada pelo art. 927, p.ú., do CC . 
+Requisitos: 
+- Atividade de risco (é definida pelo juiz do caso concreto); 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+- Nexo causal (as excludentes são aplicadas); 
+- Dano. 
+ 
+CC, 927, Parágrafo único. “Haverá obrigação de reparar o dano, independentemente de culpa, nos 
+casos especificados em lei, ou quando a atividade normalmente desenvolvida pelo autor do dano 
+implicar, por sua natureza, risco para os direitos de outrem.” 
+ 
+b) Teoria do Risco Integral: há exacerbação da teoria do risco criado - não admite alegação de qualquer 
+excludente do nexo causal.  
+ 
+É aplicada de forma excepcional em determinadas situações, como por exemplo: danos nucleares e 
+danos ambientais. 
+ 
+c) Teoria do Risco Proveito: aquele que possui o proveito responde pelo dano - prevalece o 
+entendimento de se tratar de proveito financeiro. 
+ 
+Súmula 492, STF: “A empresa locadora de veículos responde, civil e solidariamente com o locatário, 
+pelos danos por este causados a terceiro, no uso do carro locado.” 
+ 
+A Súmula 492 do STF traz um exemplo da aplicação da teoria do Risco Proveito, mas é muito criticada 
+por prever um caso de responsabilidade solidária sem lei que a preveja. 
+ 
+A Teoria do Risco Proveito está subsumida na Teoria do Risco Criado, pois, para ela, o agente tem que 
+não só criar/praticar a situação de risco, mas também obter algum proveito com referida atividade de 
+risco para ser responsabilizado. 
+ 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+ 
+  
+A regra no nosso país é a de que nós somos responsáveis apenas pelos nossos atos. Porém, 
+excepcionalmente, uma pessoa poderá ser responsabilizada por um fato de um terceiro ou por um 
+fato de uma coisa. Nessas situações, haverá a responsabilidade civil objetiva. 
+ 
+por fato de terceiro.  
+ 
+Responsabilidade por fato de terceiro/indireta 
+CC, Art. 932. São também responsáveis pela reparação civil: 
+I - os pais, pelos filhos menores que estiverem sob sua autoridade e em sua companhia; (menino que 
+quebra a vidraça da vizinha)  
+II - o tutor e o curador, pelos pupilos e curatelados, que se acharem nas mesmas condições; 
+III - o empregador ou comitente, por seus empregados, serviçais e prepostos, no exercício do trabalho 
+que lhes competir, ou em razão dele; (súmula 341, STF - caiu em desuso) 
+IV - os donos de hotéis, hospedarias, casas ou estabelecimentos onde se albergue por dinheiro, mesmo 
+para fins de educação, pelos seus hóspedes, moradores e educandos; 
+V - os que gratuitamente houverem participado nos produtos do crime, até a concorrente quantia. 
+ 
+Existe entendimento no sentido de que o termo “companhia” deve ser interpretado de forma restrita 
+-  exemplo: filhos de pais separados - se a criança pratica o dano estando sob autoridade e companhia 
+de um dos pais, apenas ele responde; contudo, existe entendimento no sentido de que ambos os 
+genitores respondem por não ter ocorrido a perda do poder familiar. 
+ 
+Bloco 02: 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+Se a criança praticar o dano estando na escola, ela responderá pelo ocorrido. O hotel responde pelo 
+dano causado por um hóspede ao outro. 
+ 
+A responsabilidade do empregador é por dano causado por seus empregados também é objetiva. 
+ 
+Em relação ao inciso V, a professora destaca que, por fugir da temática do artigo 932, a doutrina afirma 
+que não deveria ter sido nele inserido (ex.: a esposa deve devolver o valor que ganhou do marido por 
+ter se originado de furto, mas não responde por tudo que ele praticou). 
+ 
+As hipóteses previstas nos incisos do artigo 932 do CC são de responsabilidade objetiva. Contudo, para 
+se alcançar as pessoas nele previstas e lhes atribuir a responsabilidade objetiva, o causador do dano 
+deve ter agido com culpa.  
+ 
+Exemplo: a responsabilidade do empregado é subjetiva e a do empregador objetiva. 
+ 
+Por esse motivo, a responsabilidade por fato de terceiro também é chamada de responsabilidade 
+objetiva indireta. 
+ 
+CC, Art. 933. As pessoas indicadas nos incisos I a V do artigo antecedente, ainda que não haja culpa de 
+sua parte, responderão pelos atos praticados pelos terceiros ali referidos. 
+ 
+Em regra, aquele que paga pelo dano causado por terceiro pode se voltar contra o causador do 
+dano, existindo uma única exceção, conforme prevê o artigo 934 do CC: 
+ 
+CC, Art. 934. Aquele que ressarcir o dano causado por outrem pode reaver o que houver pago daquele 
+por quem pagou, salvo se o causador do dano for descendente seu, absoluta ou relativamente incapaz. 
+ 
+A exceção trazida pela parte final do artigo 934 é chamada de solidariedade familiar, uma vez que os 
+pais não podem se voltar contra o filho em relação aos danos por ele causados.  
+ 
+Responsabilidade civil do incapaz 
+O art. 928 trata da responsabilidade subsidiária do incapaz. 
+ 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+Exemplo: “A” quebra a vidraça de sua vizinha, sua mãe é falecida e o pai não possui mais o poder 
+familiar ou não possui condições financeiras - nesse caso, a vizinha pode cobrar diretamente o incapaz. 
+  
+CC, Art. 928. “O incapaz responde pelos prejuízos que causar, se as pessoas por ele responsáveis não 
+tiverem obrigação de fazê-lo ou não dispuserem de meios suficientes.” 
+ 
+Contudo, o incapaz também não responde se a indenização o privar ou privar a quem depende de 
+sustento do necessário = teoria do patrimônio mínimo. 
+CC, Art. 928, parágrafo único. A indenização prevista neste artigo, que deverá ser eqüitativa, não terá 
+lugar se privar do necessário o incapaz ou as pessoas que dele dependem. 
+ 
+CC, Art. 942. Os bens do responsável pela ofensa ou violação do direito de outrem ficam sujeitos à 
+reparação do dano causado; e, se a ofensa tiver mais de um autor, todos responderão solidariamente 
+pela reparação. 
+Parágrafo único. São solidariamente responsáveis com os autores os co-autores e as pessoas 
+designadas no art. 932. (grifo nosso) 
+ 
+Diante da responsabilidade solidária prevista no p.ú. do art. 942 da existência de incapaz nos incisos I 
+e II do art. 932, a doutrina e a jurisprudência entendem que a melhor interpretação é no sentido de 
+que para o art. 942 devem ser consideradas apenas as hipóteses dos incisos  III, IV e V do art. 928. 
+ 
+Bloco 03: 
+ 
+ 
+Enunciado 451, CJF: A responsabilidade civil por ato de terceiro funda-se na responsabilidade objetiva 
+ou independente de culpa, estando superado o modelo de culpa presumida. 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+ 
+Responsabilidade por fato de coisa 
+Na responsabilidade por fato de coisa a regra continua sendo a de que todos são responsáveis por 
+seus atos. Entretanto, excepcionalmente, alguém poderá ser responsável pelo fato de uma coisa, 
+ocasião em que responderá objetivamente. 
+ 
+A responsabilidade por fato de coisa possui previsão nos artigos 936, 937 e 938 do CC/02. 
+ 
+De acordo com o artigo 936, o dono ou detentor do animal responde objetivamente pelos danos 
+causados por ele. Contudo, é possível se se eximir da responsabilidade caso comprove culpa da vítima 
+ou força maior: 
+ 
+CC, Art. 936. O dono, ou detentor, do animal ressarcirá o dano por este causado, se não provar culpa 
+da vítima ou força maior. 
+ 
+Exemplo 01: “A” possui um rottweiler, que fica preso em sua casa. “B”, em determinado dia, ao tentar 
+roubar a casa é mordido pelo animal - nesse caso “A” não possui responsabilidade civil objetiva diante 
+da culpa exclusiva de “B”. 
+ 
+Exemplo 02: pane elétrica em razão de fortes chuvas, em que os portões elétricos da rua em que “A” 
+reside são abertos e seu cachorro foge, mordendo um morador - nesse caso, “A” não terá 
+responsabilidade civil objetiva. 
+ 
+Embora o artigo 936 não mencione a culpa de terceiro, que também é uma excludente do nexo causal, 
+a doutrina afirma que ela pode ser alegada na responsabilidade objetiva para afastar a 
+responsabilidade do dono ou detentor do animal, conforme Enunciado 452 do CJF: 
+ 
+Enunc. 452, CJF: A responsabilidade civil do dono ou detentor de animal é objetiva, admitindo-se a 
+excludente do fato exclusivo de terceiro. 
+ 
+Observações:  
+- Adestrador de animal: art. 936, CC; 
+- Dono do animal: art. 932, III c;c 942, p. ú., CC. 
+ 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+O adestrador responde objetivamente; o dono do animal pode ser responsabilizado objetivamente 
+com fundamento no art. 932, III c;c 942, p. ú., CC - responsabilidade solidária. 
+ 
+- Circos, hotel fazenda: art, 14, CDC - se o acidente com animais ocorrer nesses locais, a 
+responsabilidade objetiva ocorre com fundamento no CDC. 
+ 
+O artigo 937 do CC traz a responsabilidade objetiva dos donos de edifício ou construção: 
+Ex.: “A” passando na frente de um prédio em ruína é atingido por um pedaço solto do prédio - nesse 
+caso, o dono responde objetivamente. 
+ 
+CC, Art. 937. O dono de edifício ou construção responde pelos danos que resultarem de sua ruína, se 
+esta provier de falta de reparos, cuja necessidade fosse manifesta. 
+ 
+A professora observa que a parte final deste artigo pode causar confusão, levando o aluno a acreditar 
+se tratar de responsabilidade subjetiva. Contudo, assevera se tratar de responsabilidade objetiva, 
+mencionando ser este o entendimento da doutrina - nestes casos, a necessidade de reparação é tão 
+manifesta que o objeto chegou cair.  
+ 
+Enunc. 556, CJF: A responsabilidade civil do dono do prédio ou construção por sua ruína, tratada pelo 
+art. 937 do CC, é objetiva.  
+ 
+O artigo 938 trata da responsabilidade por coisas que caem de prédio, mas que não sejam de edifício 
+em ruína ou construção:  
+Exemplo: “A” passando na frente de um prédio é atingido por um vaso de flor ou um tapete. 
+  
+CC, Art. 938. Aquele que habitar prédio, ou parte dele, responde pelo dano proveniente das coisas 
+que dele caírem ou forem lançadas em lugar indevido. 
+ 
+Neste caso, a responsabilidade não será do dono do prédio, mas sim daquele que habita o prédio ou 
+parte dele - que poderá ser seu dono ou não. Caso trate de condomínio edilício e não seja possível 
+descobrir qual a unidade autônoma causadora do dano, a responsabilidade será do condomínio, 
+conforme Enunciado 557 do CJF: 
+ 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+Enunc. 557, CJF: Nos termos do art. 938 do CC, se a coisa cair ou for lançada de condomínio edilício, 
+não sendo possível identificar de qual unidade, responderá o condomínio, assegurado o direito de 
+regresso.  
+ 
+Bloco 04: 
+Abuso de Direito 
+O abuso de direito ocorre quando uma pessoa ao exercitar um determinado direito extrapola a 
+determinados limites. 
+ 
+Exemplos: todos possuem o direito de ouvir música, mas ouvir música no volume máximo às 04 hrs 
+da madrugada deixa de ser um mero exercício de direito e passa a ser um abuso de direito. 
+ 
+Os limites para o exercício de um direito são:  
+- Função social e econômica do direito; 
+- Os bons costumes; e  
+- Boa-fé objetiva (limitativa/controle - art. 187 do CC).  
+ 
+O abuso do direito está previsto no artigo 187 do CC, que traz responsabilidade objetiva. 
+ 
+Art. 187, CC: “Também comete ato ilícito o titular de um direito que, ao exercê-lo, excede 
+manifestamente os limites impostos pelo seu fim econômico ou social, pela boa-fé ou pelos bons 
+costumes.” 
+ 
+A professor ressalta que embora o legislador mencione equivocadamente “ato ilícito” na redação do 
+artigo 187, a responsabilidade nele prevista é objetiva. Assim, embora o ato ilícito seja um elemento 
+da responsabilidade subjetiva, referido artigo traz uma responsabilidade objetiva - alguns autores 
+chamam de “ato ato ilícito objetivo”. 
+ 
+Enunciado nº 37, CJF: “A responsabilidade civil decorrente do abuso do direito independe de culpa e 
+fundamenta-se somente no critério objetivo-finalístico.” 
+ 
+A reprodução de fato de relevância pública, ainda que sensível, quando feita em contexto acadêmico, 
+de boa-fé, com finalidade científica, sem promover acusação pessoal, não configura abuso de direito 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+nem enseja responsabilização civil. (STJ. REsp 2.208.312, Rel. Ministra Nancy Andrighi, Terceira Turma, 
+por unanimidade, julgado em 12/8/2025, DJEN 19/8/2025.)  
+ 
+Na seara processual: abuso de direito na seara processual. 
+“Sham litigation” – trata-se de um conjunto de ações promovidas junto ao Poder Judiciário, sem 
+embasamento sólido, com a finalidade de prejudicar a outrem. (REsp 1.817.845 – MS) 
+ 
+A independência da responsabilidade civil em relação à criminal 
+A responsabilidade civil e criminal são searas de responsabilização independentes e autônomas, 
+motivo pelo qual uma pessoa, com o mesmo comportamento, pode adentrar as duas esferas de 
+responsabilização. Contudo, por serem autônomas e independentes, a decisão da responsabilidade 
+criminal não afetará, em princípio, o âmbito da responsabilidade civil. 
+ 
+Exemplo: “A” pretende ingressar com ação de reparação civil contra “B” por este ter lhe ofendido em 
+determinado local e hora. Contudo, também pretende ajuizar ação criminal diante do crime de 
+praticado. No âmbito criminal “B” é absolvido, o que não prejudica ação no âmbito cível em razão da 
+independência da responsabilidade civil em relação à criminal (princípio da independência da 
+responsabilidade civil em relação à criminal). 
+ 
+Contudo, existem duas exceções ao princípio da independência da responsabilidade civil em relação 
+à criminal: absolvição por negativa de autoria ou por inexistência de fato 
+ 
+- Regra: a decisão do âmbito criminal não reflete no âmbito cível; 
+- Exceção: a absolvição por negativa de autoria ou por inexistência de fato - nesse caso, o âmbito cível 
+fica vinculado ao criminal. 
+ 
+Bloco 05: 
+CC, Art. 935: A responsabilidade civil é independente da criminal, não se podendo questionar mais 
+sobre a existência do fato, ou sobre quem seja o seu autor, quando estas questões se acharem 
+decididas no juízo criminal. 
+ 
+CC, Art. 200. Quando a ação se originar de fato que deva ser apurado no juízo criminal, não correrá a 
+prescrição antes da respectiva sentença definitiva. 
+ 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+De acordo com o art. 200 do CC, o prazo prescricional é contado da sentença criminal e não da violação 
+do direito. 
+ 
+Questões interessantes 
+1) Furto ou roubo de veículo 
+Caso o veículo seja furtado e, posteriormente, o criminoso venha a se envolver em acidente de 
+trânsito, a responsabilidade sobre o acidente não será do dono do veículo e sim do condutor diante 
+da transferência da guarda do bem (ainda que involuntária). 
+ 
+2) Veículo emprestado 
+No empréstimo de veículo, por se tratar de empréstimo de bem infungível, há contrato de comodato, 
+sendo o proprietário chamado de comodante e comodatário quem se beneficia do empréstimo. 
+ 
+- P/ a doutrina: a responsabilidade é do comodatário, podendo ser estendida ao comodante caso 
+tenha ciência que o comodatário não possuía condições para dirigir o veículo (exemplo: embriaguez 
+ou ausência de CNH) . 
+ 
+- P/ o STJ: responsabilidade solidária comodante e comodatário. 
+ 
+A doutrina critica o entendimento do STJ, afirmando que não são decisões técnicas e que possuem 
+caráter social (aumentam a possibilidade de reparação dos danos da vítima). Desta forma, para a 
+doutrina: 
+ 
+3) Veículo vendido, entregue, mas não transferido no DETRAN 
+- A responsabilidade será do adquirente. 
+ 
+Exemplo: “A” vende seu veículo e o entrega para “B”, mas não há a transferência no DETRAN e “B”, 
+com o veículo, se envolve em acidente de trânsito. 
+ 
+- Por se tratar de coisa alheia móvel a tradição do veículo se dá com a entrega da coisa, 
+independentemente do pagamento ou da transferência no DETRAN, motivo pelo qual a 
+responsabilidade será do adquirente. 
+ 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+- Súmula 132, STJ: “A ausência de registro da transferência não implica a responsabilidade do antigo 
+proprietário por dano resultante de acidente que envolva o veículo alienado.” 
+ 
+4) Carona 
+- Transporte oneroso: há contrato de transporte com responsabilidade objetiva do transportador 
+(exemplo taxista) 
+ 
+Art. 730. Pelo contrato de transporte alguém se obriga, mediante retribuição, a transportar, de um 
+lugar para outro, pessoas ou coisas. 
+ 
+- Transporte puramente gratuito: não há contrato de transporte - carona. 
+ 
+CC, Art. 736. Não se subordina às normas do contrato de transporte o feito gratuitamente, por 
+amizade ou cortesia. 
+ 
+Súmula 145, STJ: “No transporte desinteressado, de simples cortesia, o transportador só será 
+civilmente responsável por danos causados ao transportado quando incorrer em dolo ou culpa grave.”  
+ 
+Exemplo: “A” oferece carona gratuita e se envolve em acidente de trânsito. Nesse caso, “A” só 
+responde pelos danos causados se tiver agido com dolo ou culpa grave (exemplo: apostar corrida, 
+forjar acidente). Se “A” agir com culpa leve não responderá pelos danos causados. 
+ 
+- Transporte aparentemente gratuito: há contrato de transporte e responsabilidade objetiva. 
+ 
+Exemplo: colegas que dividem a gasolina; “A” se compromete a levar “B” a determinado local e “B” a 
+pagar o almoço de “A”. 
+ 
+Art. 736, Parágrafo único. Não se considera gratuito o transporte quando, embora feito sem 
+remuneração, o transportador auferir vantagens indiretas. 
+ 
+5) Responsabilidade civil do menor em caso de emancipação 
+a. Emancipação voluntária (pais); 
+b. Emancipação judicial (juiz); 
+c. Emancipação legal (lei) 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+ 
+Efeitos da emancipação: 
+a) Capacidade civil plena: 
+ 
+O incapaz emancipado pode adquirir um carro sozinho, mas não pode dirigir. 
+ 
+Enunciado nº 530, CJF: “A emancipação, por si só, não elide a incidência do Estatuto da Criança e do 
+Adolescente.” 
+ 
+b) Responsabilidade civil:  
+Se a emancipação decorre de ato dos pais (emancipação voluntária), eles continuam respondendo 
+pelos atos do filho.  
+ 
+Enunciado nº 41, CJF: “A única hipótese em que poderá haver responsabilidade solidária do menor de 
+18 anos com seus pais é ter sido emancipado nos termos do art. 5º, parágrafo único, inc. I, do novo 
+Código Civil.” 
+ 
+ENUNCIADO 660 – Art. 928: Suprime-se o Enunciado 41 da I Jornada de Direito Civil do Conselho da 
+Justiça Federal. ("A única hipótese em que poderá haver responsabilidade solidária do menor de 18 
+anos com seus pais é ter sido emancipado nos termos do art. 5º, parágrafo único, inc. I, do novo Código 
+Civil.") 
+ 
+Justificativa: O Enunciado 41 da I Jornada de Direito Civil considera exclusivamente a emancipação 
+como causa de responsabilidade solidária dos menores de 18 anos, o que é contraditório ao Enunciado 
+40 da mesma Jornada, que reconhece que o menor é devedor principal no caso de atos infracionais 
+com medida protetiva de reparação do dano. Ademais, havendo mais de um causador do dano, e 
+sendo o adolescente também devedor principal, este deve ser considerado devedor solidário, 
+conforme art. 942, parte final, do Código Civil. 
+ 
+Responsabilidade civil por demanda de dívida vincenda ou já paga 
+CC, Art. 939. O credor que demandar o devedor antes de vencida a dívida, fora dos casos em que a lei 
+o permita, ficará obrigado a esperar o tempo que faltava para o vencimento, a descontar os juros 
+correspondentes, embora estipulados, e a pagar as custas em dobro. 
+ 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+CC, Art. 940. Aquele que demandar por dívida já paga, no todo ou em parte, sem ressalvar as quantias 
+recebidas ou pedir mais do que for devido, ficará obrigado a pagar ao devedor, no primeiro caso, o 
+dobro do que houver cobrado e, no segundo, o equivalente do que dele exigir, salvo se houver 
+prescrição. 
+ 
+Súmula 159, STF: Cobrança excessiva, mas de boa-fé, não dá lugar às sanções do art. 1531 do Código 
+Civil. 
+ 
+STJ. Tema 622. Tese fixada: “A aplicação da sanção civil do pagamento em dobro por cobrança judicial 
+de dívida já adimplida [...] pode ser postulada pelo réu na própria defesa, independentemente da 
+propositura de ação autônoma ou do manejo de reconvenção, sendo imprescindível a demonstração 
+de má-fé do credor.” 
+ 
+Obs.: existem muita discussão sobre a súmula 159 do STJ e a tese por ele fixada no Tema 622. 
+ 
+CC, Art. 941. As penas previstas nos arts. 939 e 940 não se aplicarão quando o autor desistir da ação 
+antes de contestada a lide, salvo ao réu o direito de haver indenização por algum prejuízo que prove 
+ter sofrido. 
+ 
+ 

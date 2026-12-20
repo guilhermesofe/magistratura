@@ -1,0 +1,621 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+DIREITO CONSTITUCIONAL 
+MARCELO NOVELINO  
+AULA 13 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário: 
+• 
+IV) Legitimidade ativa 
+• 
+V) Legitimidade passiva 
+• 
+VI - Parâmetro 
+• 
+VII - Objeto (MI e ADO) 
+• 
+VIII – Liminar 
+• 
+IX - Decisão de mérito 
+• 
+Análise da Lei n. 13.300/16 
+• 
+I – Quanto ao tipo de injunção: 
+• 
+II – Quanto à eficácia subjetiva: 
+• 
+III – Quanto ao aspecto temporal: 
+ 
+CONTROLE DAS OMISSÕES INCONSTITUCIONAIS 
+ 
+Bloco 1 
+Na aula passada, o professor iniciou este tema. 
+ 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+Relembrando... 
+I) Finalidade 
+ - ADO:  
+- Controle abstrato de constitucionalidade: possui como finalidade tornar efetiva uma norma constitucional.  
+- MI:  
+- Controle concreto: possui como finalidade assegurar o exercício de direitos, liberdades e prerrogativas.  
+  
+II) Tipo de pretensão deduzida em juízo 
+- ADO:  
+- Processo constitucional objetivo; 
+- MI:  
+- Processo constitucional subjetivo. 
+ 
+III) Competência  
+- ADO:  
+- Controle concentrado (STF e TJ); 
+Por ser instrumento de controle concentrado, a competência em âmbito Federal é do STF e em âmbito 
+estadual do TJ. 
+- MI:  
+- Controle difuso-limitado. 
+ 
+Continuação 
+ 
+IV) Legitimidade ativa 
+ADO: por ser uma ação de controle abstrato e não possuir partes formais, a legitimidade ativa deve ser prevista 
+na CRFB/88 ou na lei.  
+No caso da ADO, a CF não faz nenhuma referência expressa. A Lei n. 9.868/99, por sua vez, passou a tratar da 
+legitimidade ativa, por sua vez, passou a tratar da legitimidade ativa sem mencionar quem são os legitimados, 
+fazendo apenas uma remissão à CF. 
+ 
+O art. 103 da CRFB/88 somente se refere a ADI e a ADC, mas se aplica à ADPF e à ADO por força da Lei n. 
+9.868/99: 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+Lei n. 9.868/99, Art. 12-A. “Podem propor a ação direta de inconstitucionalidade por omissão os legitimados 
+à propositura da ação direta de inconstitucionalidade e da ação declaratória de constitucionalidade.” 
+ 
+Assim, aplica-se à ADO os legitimados do art. 103 da CRFB/88, com uma única ressalva: a autoridade 
+responsável pela omissão não possui legitimidade para sua propositura. 
+ 
+Exemplo: se a omissão decorre da não apresentação de projeto de lei de iniciativa privativa do Presidente da 
+República, ele não pode propor a ADO. Contudo, se o projeto é apresentado e o parlamento não o analisa, o 
+Presidente poderá propor a ADO. 
+ 
+✓ Quando se trata de iniciativa privativa, se a autoridade estiver impedida de iniciar o processo 
+legislativo, ela terá legitimidade. 
+ 
+MI: o mandado de injunção pode ser individual ou coletivo.  
+No caso do mandado de injunção, como se trata de processo constitucional subjetivo, em princípio, não há 
+necessidade de a lei ou a CF indicarem os legitimados ativos. Assim, qualquer um que tenha o exercício de deu 
+direito inviabilizado pela ausência de norma regulamentadora pode, em tese, impetrar um MI. 
+ 
+A Lei n. 13.300/2016 (regulamenta o MI) adotou a teoria da asserção, ou seja, basta a parte se declarar titular 
+do direito para que ela possa fazer jus à legitimidade ativa. O mérito em si é discutido posteriormente. 
+ 
+MI individual 
+Possui legitimidade ativa para o mandado de injunção individual qualquer pessoa, natural ou jurídica, que se 
+afirme titular de um direito (teoria da asserção). 
+ 
+Lei n. 13.300/2016: “Art. 3º. São legitimados para o mandado de injunção, como impetrantes, as pessoas 
+naturais ou jurídicas que se afirmam titulares dos direitos, das liberdades ou das prerrogativas referidos no 
+art. 2º e, como impetrado, o Poder, o órgão ou a autoridade com atribuição para editar a norma 
+regulamentadora.” 
+ 
+MI coletivo 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+A legitimidade ativa do mandado de injunção coletivo depende de previsão legal. Até a Lei nº 13.300/2016, o 
+STF, por analogia, aplicou a legislação do mandado de segurança coletivo. Com a edição da Lei nº 13.300/2016, 
+os legitimados da CRFB/88 são mantidos de forma mais detalhada e são acrescentados dois novos legitimados: 
+o Ministério Público e a Defensoria Pública.  
+ 
+Lei 13.300/2016, Art. 12. “O mandado de injunção coletivo pode ser promovido: 
+I - Pelo Ministério Público, quando a tutela requerida for especialmente relevante para a defesa da ordem 
+jurídica, do regime democrático ou dos interesses sociais ou individuais indisponíveis; 
+II - Por partido político com representação no Congresso Nacional, para assegurar o exercício de direitos, 
+liberdades e prerrogativas de seus integrantes ou relacionados com a finalidade partidária;  
+III - por organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento 
+há pelo menos 1 (um) ano, para assegurar o exercício de direitos, liberdades e prerrogativas em favor da 
+totalidade ou de parte de seus membros ou associados, na forma de seus estatutos e desde que pertinentes 
+a suas finalidades, dispensada, para tanto, autorização especial;” 
+ 
+✓ O professor destaca que a legitimidade ativa do MP está restrita à defesa da ordem jurídica, do regime 
+democrático ou dos interesses sociais ou individuais indisponíveis. 
+✓ No caso dos partidos políticos, a lei exigiu a pertinência temática para o mandado de injunção. 
+ 
+ATENÇÃO: a doutrina diverge sobre a exigência do requisito de “funcionamento há pelo menos 1 (um)” ano 
+ser aplicada apenas às associações ou se deve ser aplicada às organizações sindicais e entidades de classe.  
+Para o professor, o entendimento mais correto sobre o tema é que a organização e a entidade de classe não 
+precisam ter um ano de constituição para ter legitimidade, de forma que o requisito é exclusivo das 
+associações. 
+ 
+Súmula 630/STF: “A entidade de classe tem legitimação para o mandado de segurança ainda quando a 
+pretensão veiculada interesse apenas a uma parte da respectiva categoria;” 
+ 
+Súmula 629/STF: “A impetração de mandado de segurança coletivo por entidade de classe em favor dos 
+associados independe da autorização destes. 
+ 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+Obs.: No mandado de injunção coletivo, a organização sindical, a entidade de classe e a associação atuam 
+como substitutos processuais (legitimação extraordinária/ legitimação anômala), inexistindo a necessidade de 
+autorização específica - basta a autorização prevista no respectivo estatuto.  
+✓ O professor destaca que essa hipótese de legitimação extraordinária com substituição processual é 
+diferente da prevista no art. 5º, XXI, CF, que afirma que as associações podem representar seus filiados 
+judicial ou extrajudicialmente (representação processual – Necessita de autorização específica).  
+ 
+Defensoria Pública  
+ 
+Lei n. 13.300/2016, Art. 12, IV: “Pela Defensoria Pública, quando a tutela requerida for especialmente 
+relevante para a promoção dos direitos humanos e a defesa dos direitos individuais e coletivos dos 
+necessitados, na forma do inciso LXXIV do art. 5º da Constituição Federal. 
+Parágrafo único. Os direitos, as liberdades e as prerrogativas protegidos por mandado de injunção coletivo 
+são os pertencentes, indistintamente, a uma coletividade indeterminada de pessoas ou determinada por 
+grupo, classe ou categoria.” 
+ 
+✓ A Defensoria Pública tem legitimidade para impetrar o MI em benefício de hipossuficientes. 
+✓ De acordo com o art. 12, p.ú., da Lei 13.300/16, podem ser objeto de mandado de injunção coletivo 
+os direitos difusos e coletivos.  
+ 
+Bloco 2 
+ 
+V) Legitimidade passiva 
+A legitimidade passiva da ADO e do MI são iguais e somente pode figurar no polo passivo o responsável pela 
+omissão constitucional. 
+ 
+ ADO:  
+- Autoridade ou órgão responsável pela omissão inconstitucional; 
+ 
+MI:  
+ - Poder, órgão ou autoridade com atribuição para editar a norma regulamentadora (Lei 13.300/2016, Art. 
+3º). 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+VI - Parâmetro 
+➢ ADO 
+ 
+No caso da ADO, para que a omissão surja, em regra, é necessário que a norma constitucional não seja 
+autoaplicável (norma de eficácia limitada). Assim sendo, essa norma depende de uma intermediação pelo 
+Poder Legislativo ou pelo Poder Executivo e, se estes não agem, haverá uma omissão inconstitucional.  
+Questão: Uma norma de eficácia contida poderia servr como parâmtero? A norma de eficácia contida possui 
+aplicabilidade direta, imediata, mas possivelmente não integral (pois pode haver restrição do legislador). 
+  
+Nem toda a norma constitucional serve como parâmetro para o controle de omissões inconstitucionais.  
+Apenas aquelas normas que dependem de uma atuação de outros Poderes (Legislativo ou Executivo) para que 
+o direito possa ser exercido é que podem gerar uma omissão inconstitucional. Se a norma constitucional é 
+autoaplicável, e não depende de uma regulamentação para produzir todos os efeitos que lhe são próprios, ela 
+não gerará uma omissão inconstitucional. 
+✓ Para que haja uma omissão inconstitucional, é necessário que a norma dependa de regulamentação 
+ou que, mesmo que ela não dependa de regulamentação, ela possua uma regulamentação 
+incompleta/inadequada, que não protege o direito constitucional da maneira como deveria. 
+✓ No caso da norma de eficácia contida, o professor afirma que a inexistência da lei restritiva pode violar 
+o direito de outras pessoas (ex.: direito de greve na iniciativa privada), portanto, os legitimados para 
+ajuizar aADO, na visão do professor, poderão propor tal ação. 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+ 
+Princípio de proibição da proteção deficiente.  
+Existem normas na CF/1988 que, embora sejam autoaplicáveis, impõem aos poderes públicos o dever de agir 
+para proteger e promover o direito fundamental consagrado.  
+ 
+➢ Mandado de injunção 
+Em regra, deve haver uma norma não autoaplicável (relacionada ao “exercício dos direitos e liberdades 
+constitucionais e das prerrogativas inerentes à nacionalidade, à soberania e à cidadania”). 
+ 
+Obs.: A CF/1988, afirma que será cabível o mandado de injunção sempre que a ausência de norma 
+regulamentadora inviabilizar o exercício dos direitos e liberdades constitucionais e das prerrogativas inerentes 
+à nacionalidade, à soberania e à cidadania. Perceba que a CF/1988 não afirmou que caberá o mandado de 
+injunção sempre que a ausência de norma regulamentadora inviabilizar o exercício de direitos. 
+Em virtude desse texto mais restritivo em comparação com a ADO, há vários posicionamentos na doutrina 
+brasileira que analisam o parâmetro utilizado no mandado de injunção. Todos esses posicionamentos 
+possuem um ponto em comum: somente cabe MI quando a ausência de norma regulamentadora inviabilizar 
+o exercício de direito constitucionalmente assegurado. A divergência se refere ao fato de qualquer direito 
+previsto na CF/1988 dar margem (ou não) ao cabimento do MI. 
+ 
+Posições doutrinárias a respeito do parâmetro do mandado de injunção: 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+• 
+Manoel Gonçalves Ferreira Filho: segundo esse autor, o mandado de injunção não alcança os direitos 
+sociais, servindo para garantir apenas os direitos, liberdades e prerrogativas diretamente vinculados 
+ao status de nacional (CF, arts. 5º e 12) e de cidadão (direitos políticos - CF, arts. 14 a 17). Trata-se de 
+interpretação mais restrita, a qual não engloba direitos sociais. 
+• 
+Celso Bastos sustenta que a expressão “direitos e liberdades constitucionais” abrange não somente 
+os direitos e garantias individuais, mas também os coletivos e sociais.  
+• 
+José Afonso da Silva: no entendimento do autor, o mandado de injunção visa assegurar o exercício (a) 
+de “qualquer direito constitucional (individual, coletivo, político ou social) não regulamentado; (b) de 
+liberdade constitucional não regulamentada (...); (c) das prerrogativas inerentes à nacionalidade, à 
+soberania e à cidadania, também quando não regulamentadas”. 
+• 
+Carlos Ari Sundfeld: são tuteláveis pela injunção não apenas os direitos, liberdades e prerrogativas do 
+artigo 5º ou do Título II (“Dos Direitos e Garantias Fundamentais”), mas também os “previstos em 
+qualquer dispositivo da Constituição”. Este entendimento foi adotado pelo STF. 
+ 
+ 
+STF - Exemplos: 
+• 
+Fixação dos limites dos juros reais em 12% (CRFB/88, Art. 192, § 3º) (MI 361); 
+• 
+Reparação de natureza econômica aos cidadãos impedidos de exercer atividade profissional específica 
+durante o regime militar (ADCT, Art. 8º, § 3º) (MI 284); 
+• 
+Isenção de contribuição para a seguridade social de determinadas entidades beneficentes (CRFB/88, 
+Art. 195, § 7º) (MI 232). 
+ 
+Bloco 3 
+ 
+VII - Objeto (MI e ADO) 
+Como o mandado de injunção e a ADO são instrumentos de controle de omissões inconstitucionais, o objeto 
+dessas ações somente pode ser a mora inconstitucional (demora dos poderes públicos em elaborar norma 
+regulamentadora). 
+ 
+- Mora inconstitucional 
+Para que a mora inconstitucional se caracterize, é necessário que haja a decorrência de prazo razoável para 
+que a norma seja editada. 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+✓ O STF não diz qual é esse “prazo razoável” e nem poderia dizer, pois a elaboração de algumas leis é 
+mais simples e outras mais complexas. Assim, tudo depende do caso concreto. 
+ 
+- Mora agendi x mora deliberandi 
+A mora agendi ocorre na fase inaugural do processo de elaboração das leis. Ela está relacionada à iniciativa do 
+projeto de lei. 
+Se, entretanto, o projeto de lei é apresentado ao Congresso, mas este não delibera sobre a proposição 
+apresentada, ocorre a mora deliberandi (mora que ocorre no estágio de deliberação sobre as proposições 
+apresentadas). 
+Exemplo: se um projeto de lei foi apresentado ao Congresso Nacional há 18 anos e não foi votado (exemplo: 
+PL que criminalizava a homofobia e a transfobia), há mora deliberandi. 
+ 
+“Fenômeno da erosão da consciência constitucional” (Karl Loewenstein). 
+A omissão inconstitucional pode dar origem ao chamado “Fenômeno da erosão da consciência constitucional”. 
+Este fenômeno é motivado pelo preocupante processo de desvalorização funcional da constituição escrita.  
+Quando os poderes públicos se omitem, isso pode levar à população a ideia de que a Constituição não é 
+respeitada. Consequentemente, isso cria, na sociedade, uma erosão da consciência constitucional 
+(desrespeito à Constituição). 
+ 
+➢ ADO 
+Na ADO, o objeto pode ser a ausência total ou parcial de norma: inexiste norma regulamentadora ou ela até 
+existe, mas é insuficiente para proteger ou assegurar de forma adequada o direito constitucionalmente 
+previsto.  
+Ex.: salário-mínimo. 
+ 
+Lei n. 9.868/99, art. 12-B: “A petição indicará:  
+I - a omissão inconstitucional total ou parcial quanto ao cumprimento de dever constitucional de legislar ou 
+quanto à adoção de providência de índole administrativa. 
+(...)”. 
+ 
+➢ Mandado de injunção 
+A ausência também pode ser total ou parcial de norma: 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+Lei n. 13.300/2016, art. 2º.  “Conceder-se-á mandado de injunção sempre que a falta total ou parcial de norma 
+regulamentadora torne inviável o exercício dos direitos e liberdades constitucionais e das prerrogativas 
+inerentes à nacionalidade, à soberania e à cidadania. 
+Parágrafo único. Considera-se parcial a regulamentação quando forem insuficientes as normas editadas pelo 
+órgão legislador competente”. 
+ 
+VIII – Liminar 
+A jurisprudência do Supremo Tribunal Federal, em regra, não admitia liminar na ADO nem no MI. 
+Em relação à ADO, a jurisprudência do Supremo Tribunal Federal somente admitia a concessão de liminar nos 
+casos de omissão parcial (existência de norma regulamentadora insuficiente para proteger a efetividade da 
+norma constitucional).  
+ 
+Com a regulamentação dessas ações, a lei do mandado de injunção não trouxe nenhuma previsão sobre o 
+cabimento de medida liminar. Entretanto, a lei que alterou a Lei 9.868/99 passou a admitir expressamente o 
+cabimento da liminar na ADO não apenas nas hipóteses de omissão parcial, mas também nos casos de omissão 
+total. 
+ 
+➢ ADO 
+ 
+Lei n. 9.868/99, art. 12-F: “Em caso de excepcional urgência e relevância da matéria, o Tribunal, por decisão 
+da maioria absoluta de seus membros, observado o disposto no art. 22 (quórum de presentes: 2/3 = 8 
+ministros), poderá conceder medida cautelar, após a audiência dos órgãos ou autoridades responsáveis pela 
+omissão inconstitucional, que deverão pronunciar-se no prazo de 5 (cinco) dias. 
+§ 1º.  A medida cautelar poderá consistir na suspensão da aplicação da lei ou do ato normativo questionado, 
+no caso de omissão parcial, bem como na suspensão de processos judiciais ou de procedimentos 
+administrativos, ou ainda em outra providência a ser fixada pelo Tribunal. (...)”. 
+ 
+➢ Mandado de injunção 
+A jurisprudência do Supremo Tribunal Federal não admite a concessão de liminar em mandado de injunção.  
+ 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+Motivo: o STF, inicialmente, conferia ao mandado de injunção os mesmos efeitos da decisão de mérito da ADO 
+(dar ciência ao poder competente). Diante disso, o Tribunal entendia que não havia sentido dar ciência 
+antecipada ao poder competente sobre a omissão e, portanto, seria necessário aguardar a decisão de mérito.  
+ 
+STF - AC 124 AgR/PR: “Os pronunciamentos da Corte são reiterados sobre a impossibilidade de se 
+implementar liminar em mandado de injunção [...] AÇÃO CAUTELAR - LIMINAR. Descabe o ajuizamento de 
+ação cautelar para ter-se, relativamente a mandado de injunção, a concessão de medida acauteladora.” 
+ 
+IX - Decisão de mérito 
+ 
+➢ ADO 
+Ciência ao Poder competente (CRFB/88, Art. 103, § 2º; Lei 9.868/99, Art.12-H e §1º). 
+O art. 103, § 2º da CF afirma que o efeito da decisão na ADO é apenas o de dar ciência ao poder competente 
+de sua omissão e, em se tratando de órgão administrativo, para supri-la em trinta dias. 
+ 
+O art. 103, §2º da CF foi praticamente reproduzido na Lei 9.868/99. O art.12-H e §1º da Lei 9.868/99, 
+entretanto, relativizaram o prazo previsto para o órgão administrativo.  
+De acordo com o texto constitucional (art. 103, §2º), o legislador não teria um prazo fixado, mas o 
+administrador teria (30 dias). Entretanto, algumas vezes, o prazo de 30 dias é insuficiente para que a omissão 
+seja suprida. Diante dessa circunstância, o legislador infraconstitucional relativizou o prazo, estabelecendo 
+que, no que se refere aos órgãos administrativos, a decisão judicial poderia estabelecer prazo diferenciado 
+quando não fosse possível ser suprida a inconstitucionalidade em 30 dias. 
+ 
+Lei n. 9.868/99, art. 12-H: “Declarada a inconstitucionalidade por omissão, com observância do disposto no 
+art. 22, será dada ciência ao Poder competente para a adoção das providências necessárias. 
+§ 1º: Em caso de omissão imputável a órgão administrativo, as providências deverão ser adotadas no prazo 
+de 30 (trinta) dias, ou em prazo razoável a ser estipulado excepcionalmente pelo Tribunal, tendo em vista as 
+circunstâncias específicas do caso e o interesse público envolvido”. 
+ 
+Em regra, não é possível colocar um prazo para o legislador legislar. Entretanto, a seguir, serão vistas algumas 
+decisões em que o STF foi, gradativamente, indo além do que dispõe a CF/1988 e os textos legais. 
+ 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+STF - ADI 3.682/MT: “4. Ação julgada procedente para declarar o estado de mora em que se encontra o 
+Congresso Nacional, a fim de que, em prazo razoável de 18 (dezoito) meses, adote ele todas as providências 
+legislativas necessárias ao cumprimento do dever constitucional imposto pelo art. 18, § 4º, da Constituição, 
+devendo ser contempladas as situações imperfeitas decorrentes do estado de inconstitucionalidade gerado 
+pela omissão (...) Não se trata de impor um prazo para a atuação legislativa do Congresso Nacional, mas apenas 
+da fixação de um parâmetro temporal razoável, tendo em vista o prazo de 24 meses determinado pelo Tribunal 
+nas ADI n°s 2.240, 3.316, 3.489 e 3.689 para que as leis estaduais que criam municípios ou alteram seus limites 
+territoriais continuem vigendo, até que a lei complementar federal seja promulgada contemplando as 
+realidades desses municípios”. 
+ 
+✓ Observe que, na época de julgamento da ADI 3.682, as ADOs eram autuadas como ADIs. 
+✓ Inicialmente, o STF proferiu uma decisão e fixou um prazo para que o legislador suprisse a omissão e 
+isso gerou um embate entre os poderes Legislativo e Judiciário, pois o Poder Judiciário, por meio do 
+STF, não pode impor prazo ao Poder Legislativo. 
+✓ Na decisão citada, o Supremo chegou a fixar um prazo ao Congresso, entretanto, diante da reação do 
+Congresso Nacional, o STF disse que o Tribunal não estaria impondo um prazo, mas apenas sugerindo-
+o. De qualquer forma, o entendimento adotado pelo Supremo foi o de que ele não poderia obrigar o 
+Poder Legislador a legislar. 
+ 
+Todavia, em decisão mais recente, o Supremo Tribunal Federal novamente fixou um prazo e, dessa vez, sem 
+qualquer tipo de ressalva. Na ADO 25/DF, a visão relativa à corrente concretista intermediária, na qual há a 
+fixação de um prazo para que a omissão seja suprida. Se, dentro daquele prazo fixado pelo STF, o legislador 
+não fizesse a lei, o Tribunal de Contas da União atuaria e fixaria as condições nas quais o direito seria exercido. 
+ 
+STF - ADO 25/DF: “O Tribunal, por unanimidade e nos termos do voto do Relator, julgou procedente a ação 
+para declarar a mora do Congresso Nacional quanto à edição da Lei Complementar prevista no art. 91 do 
+ADCT, fixando o prazo de 12 meses para que seja sanada a omissão, vencido, no ponto, o Ministro Marco 
+Aurélio. Na hipótese de transcorrer in albis o mencionado prazo, o Tribunal, por maioria, deliberou que caberá 
+ao Tribunal de Contas da União: a) fixar o valor do montante total a ser transferido aos Estados-membros e 
+ao DF, considerando os critérios dispostos no art. 91 do ADCT para fixação do montante a ser transferido 
+anualmente, [...];  b) calcular o valor das quotas a que cada um deles fará jus, considerando os entendimentos 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+entre os Estados-membros e o Distrito Federal realizados no âmbito do Conselho Nacional de Política 
+Fazendária – CONFAZ;...”  
+ 
+O STF adotou o entendimento na ADO 25 de que, de fato, não é possível obrigar o Congresso Nacional a 
+legislar, mas é possível fazer com que a norma seja concretizada/suprida. Trata-se da adoção da corrente 
+concretista intermediária. 
+ 
+Posteriormente, em um julgamento conjunto de uma ADO e de um MI, o STF foi mais ousado ainda. Veja a 
+decisão abaixo: 
+ 
+STF - ADO 26 e MI 43.733/DF: A maioria entendeu que houve omissão inconstitucional do Congresso Nacional 
+por não editar lei que criminalize atos de homofobia e de transfobia. Reconheceu a mora do Congresso 
+Nacional para incriminar atos atentatórios a direitos fundamentais dos integrantes da comunidade LGBT e 
+votou pelo enquadramento da homofobia e da transfobia como tipo penal definido na Lei do Racismo (Lei 
+7.716/1989) até que o Congresso Nacional edite lei sobre a matéria.  
+Bloco 4 
+ 
+➢ Mandado de injunção 
+Como não havia norma regulamentadora desde a Constituição de 1988 até 2016, sempre houve uma 
+divergência muito grande na doutrina e na jurisprudência com relação aos efeitos da decisão de mérito, já que 
+não há previsão no texto constitucional de tais efeitos.  
+ 
+Diante da ausência de regulamentação, a doutrina defendia vários tipos de correntes para os efeitos advindos 
+do mandado de injunção, sendo elas as seguintes: 
+ 
+▪ 
+Não concretista: de acordo com essa corrente, no mandado de injunção, o efeito da decisão de mérito é 
+o mesmo da ADO, ou seja, não cabe ao Poder Judiciário concretizar a norma constitucional, mas apenas 
+cientificar o poder competente de sua omissão.  
+ 
+▪ 
+Concretista: a decisão judicial pode suprir a omissão do legislado. Ela se subdivide em outras duas teorias: 
+✓ I – Direta (geral ou individual): neste caso, cabe ao Poder Judiciário suprir diretamente a omissão. 
+Assim, o Tribunal elabora a norma regulamentadora diretamente.  
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+O Poder Judiciário supre a omissão com dois efeitos distintos: a) para todos que se encontrem 
+naquela situação (efeitos erga omnes - corrente concretista direta geral); ou b) apenas para os 
+impetrantes do mandado de injunção (corrente concretista direta individual). 
+✓ II - Intermediária (geral ou individual): neste caso, o Poder Judiciário fixa um prazo para que a 
+omissão seja sanada. 
+Em suma:  
+Primeiro: o Poder Judiciário dá ciência ao poder competente de sua omissão (corrente não 
+concretista), fixando um prazo para que ela seja suprida. 
+Segundo: caso dentro deste prazo a omissão não seja suprida pelo legislador, o STF fixa as 
+condições para que o direito seja exercido.  
+ 
+Exemplos: 
+• 
+Corrente não concretista: STF - MI 588/MS: “EMENTA: Mandado de Injunção. Taxa de juros reais. 
+Limite constitucional de 12%. Mandado de injunção parcialmente deferido para que se comunique ao 
+Congresso Nacional a mora em que se encontra na regulamentação do artigo 192, § 3º da 
+Constituição, cabendo-lhe tomar as providências para suprir a omissão”. 
+ 
+• 
+Corrente concretista individual: STF - MI 721: “...Tratando-se de processo subjetivo, a decisão possui 
+eficácia considerada a relação jurídica nele revelada. [...] Inexistente a disciplina específica da 
+aposentadoria especial do servidor, impõe-se a adoção, via pronunciamento judicial, daquela própria 
+aos trabalhadores em geral - artigo 57, § 1º, da Lei nº 8.213/91.” 
+ 
+✓ No MI 721, o STF não deu apenas ciência ao poder competente acerca de sua omissão, mas também 
+concretizou a norma, mandando aplicar, ao servidor público impetrante do MI, o disposto na Lei 
+8.213/91 em relação aos empregados da iniciativa privada. 
+ 
+• 
+Corrente concretista geral:  STF - MI 708/DF: “... Mandado de injunção conhecido e, no mérito, 
+deferido para, nos termos acima especificados, determinar a aplicação das Leis nos 7.701/1988 e 
+7.783/1989 aos conflitos e às ações judiciais que envolvam a interpretação do direito de greve dos 
+servidores públicos civis.” 
+ 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+✓ O professor destaca que o MI 708/DF adotou a corrente concretista geral, porque a omissão foi 
+suprida para todos os servidores públicos e não apenas para os impetrantes. 
+ 
+• 
+Corrente concretista intermediária individual:  STF - MI 232/RJ: “Mandado de injunção conhecido, 
+em parte, e, nessa parte, deferido para declarar-se o estado de mora em que se encontra o Congresso 
+Nacional, a fim de que, no prazo de seis meses, adote ele as providencias legislativas que se impõem 
+para o cumprimento da obrigação de legislar decorrente do artigo 195, par. 7., da Constituição, sob 
+pena de, vencido esse prazo sem que essa obrigação se cumpra, passar o requerente a gozar da 
+imunidade requerida”. 
+ 
+➢ Análise da Lei n. 13.300/16 
+ 
+I – Quanto ao tipo de injunção: 
+Em regra, a Lei n. 13.300/16 adotou, quanto ao tipo de injunção, a corrente concretista intermediária: neste 
+caso, o Poder Judiciário dá ciência ao poder competente acerca da omissão. O Poder Judiciário fixa um prazo 
+para que a omissão seja suprida. Se, dentro do prazo estabelecido, a omissão não for suprida, a própria decisão 
+já trará as balizas de como a norma será concretizada (fixação dos termos para o exercício do direito). 
+ 
+Lei n. 13.300/2016, art. 8º: “Reconhecido o estado de mora legislativa, será deferida a injunção para: 
+I - determinar prazo razoável para que o impetrado promova a edição da norma regulamentadora; 
+II - estabelecer as condições em que se dará o exercício dos direitos, das liberdades ou das prerrogativas 
+reclamados ou, se for o caso, as condições em que poderá o interessado promover ação própria visando a 
+exercê-los, caso não seja suprida a mora legislativa no prazo determinado”. 
+ 
+Como exceção à regra geral, a Lei n. 13.300/16 adotou a corrente concretista direta para os casos em que a 
+ciência ao poder competente for dada e a omissão não for suprida (ver art. 8º, §único da Lei 13.300/2016). 
+ 
+Lei n. 13.300/2016, art. 8º, parágrafo único: “Será dispensada a determinação a que se refere o inciso I 
+do caput quando comprovado que o impetrado deixou de atender, em mandado de injunção anterior, ao 
+prazo estabelecido para a edição da norma”. 
+ 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+✓ Assim, há hipóteses em que não é necessária a fixação de prazo e isso ocorre quando o tribunal já 
+tiver fixado o prazo e este não tiver sido atendido. 
+ 
+II – Quanto à eficácia subjetiva: 
+No tocante à eficácia subjetiva (partes atingidas pela decisão), em regra, a Lei n. 13.300/16 adotou o efeito 
+“inter partes” (corrente concretista individual).  
+Entretanto, a Lei trouxe a previsão de que o relator (monocraticamente), nos casos subsequentes, poderia 
+estender os efeitos daquela decisão para outros impetrantes. 
+ 
+Lei n. 13.300/2016, art. 9º: “A decisão terá eficácia subjetiva limitada às partes e produzirá efeitos até o 
+advento da norma regulamentadora. 
+(...) 
+§ 2º: Transitada em julgado a decisão, seus efeitos poderão ser estendidos aos casos análogos por decisão 
+monocrática do relator”. 
+ 
+Como exceção à regra geral do efeito “inter partes”, a Lei n. 13.300/16 consagrou tanto o efeito “ultra partes” 
+(corrente concretista transindividual) quanto o efeito “erga omnes” (corrente concretista geral), a depender 
+do direito envolvido. 
+Assim, exemplificativamente, se o direito envolvido for coletivo (Exemplo: direito de greve), a decisão pode 
+ser ultra partes, ou seja, atingirá todos os membros daquele grupo que se encontram na mesma situação. 
+ 
+Lei n. 13.300/16, art. 9º, § 1º: “Poderá ser conferida eficácia ultra partes ou erga omnes à decisão, quando 
+isso for inerente ou indispensável ao exercício do direito, da liberdade ou da prerrogativa objeto da 
+impetração”. 
+ 
+III – Quanto ao aspecto temporal: 
+Em relação ao aspecto temporal, em regra, a decisão produz efeitos “pro futuro” (Lei n. 13.300/16, art. 8º, I). 
+Isso porque, primeiro, o Tribunal dá ciência da decisão e fixa o prazo. Apenas após o transcurso do prazo é 
+que a omissão é suprida por meio das condições fixadas pelo Tribunal. 
+Todavia, como exceção, a lei também prevê a possibilidade de efeito “ex nunc” (Lei n. 13.300/16, art. 8º, 
+parágrafo único). Isso ocorre quando já houve a fixação de prazo em mandado de injunção anterior e o prazo 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+não foi respeitado pelo órgão responsável pela omissão. Assim sendo, nos casos seguintes, a decisão do 
+Tribunal terá efeitos ex nunc, ou seja, valerá daquele momento em diante. 
+ 
+Possibilidade de revisão da decisão 
+Existe a possibilidade de revisão da decisão proferida quando houver a modificação das circunstâncias fáticas 
+ou jurídicas: 
+ 
+Lei n. 13.300/2016, art. 10: “Sem prejuízo dos efeitos já produzidos, a decisão poderá ser revista, a pedido de 
+qualquer interessado, quando sobrevierem relevantes modificações das circunstâncias de fato ou de direito. 
+Parágrafo único. A ação de revisão observará, no que couber, o procedimento estabelecido nesta Lei”. 
+ 
+Efeitos da norma superveniente 
+ 
+Questão: Caso o legislador supra a decisão, quais serão os efeitos da norma superveniente? A lei 
+regulamentadora se aplica aos casos em que já há decisão transitada em julgado?  
+A Lei 13.300/2016 cita que, mesmo nos casos em que a decisão judicial já tiver transitado em julgado, a lei 
+regulamentadora se aplica com efeitos ex nunc. Entretanto, quando a norma regulamentadora for mais 
+favorável para o impetrante do que a regulamentação dada pela decisão judicial, os efeitos serão ex tunc. 
+ 
+Lei n. 13.300/2016, art. 11: “A norma regulamentadora superveniente produzirá efeitos ex nunc em relação 
+aos beneficiados por decisão transitada em julgado, salvo se a aplicação da norma editada lhes for mais 
+favorável. 
+Parágrafo único.  Estará prejudicada a impetração se a norma regulamentadora for editada antes da decisão, 
+caso em que o processo será extinto sem resolução de mérito”. 
+ 
+Em suma: Quando o legislador supre a omissão, em regra, haverá a incidência de efeitos ex nunc. Como 
+exceção, haverá efeitos ex tunc se a aplicação da norma editada for mais favorável para o impetrante do que 
+a regulamentação dada pela decisão judicial. 
+ 

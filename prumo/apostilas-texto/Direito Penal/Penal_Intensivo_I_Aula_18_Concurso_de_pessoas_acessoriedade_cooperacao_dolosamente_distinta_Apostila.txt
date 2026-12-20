@@ -1,0 +1,749 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+INTENSIVO I 
+CLEBER MASSON 
+DIREITO PENAL 
+AULA 18 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário: 
+• 
+CONCURSO DE PESSOAS 
+• 
+8.7. Teorias da acessoriedade: a punição do partícipe 
+• 
+9. Cooperação dolosamente distinta 
+• 
+10. Executor de reserva 
+• 
+11. Circunstâncias incomunicáveis 
+• 
+12. Autoria colateral 
+• 
+13. Autoria incerta 
+• 
+14. Autoria desconhecida 
+• 
+MEDIDAS DE SEGURANÇA 
+1. 
+Conceito:  
+2. 
+Diferenças entre a pena e a medida de segurança 
+3. 
+Requisitos para aplicação 
+4. 
+Periculosidade 
+5. 
+Aplicação da medida de segurança 
+6. 
+Espécies de medidas de segurança 
+7. 
+Execução das medidas de segurança 
+8. 
+Medida de segurança provisória ou preventiva 
+9. 
+Desinternação progressiva 
+10. Conversão do tratamento ambulatorial em internação  
+ 
+ 
+Bloco 1 
+Tema: Concurso de pessoas (continuação) 
+ 
+ 
+8.7. Teorias da acessoriedade: a punição do partícipe 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+Essas teorias da acessoriedade buscam explicar a punição do partícipe no Direito Penal. 
+O professor relembra que o autor pratica a conduta principal e o partícipe pratica uma conduta acessória. 
+ 
+Essas teorias respondem à seguinte pergunta: “o que o autor precisa fazer para que o partícipe seja punido?” 
+ 
+Existem quatro teorias sobre o assunto: 
+ 
+a) Acessoridade mínima: fato típico 
+A acessoriedade mínima defende que, para se punir o partícipe, basta que o autor pratique um fato típico.  
+✓ Essa teoria não é aceita porque ela é exagerada. 
+Exemplo: “A” contrata “B” para matar “C” dentro de uma semana. Posteriormente, “B” está caminhando 
+tranquilamente pelas ruas e, de repente e sem motivo aparente, “C” sai correndo com um facão na mão e 
+vem em direção a “B”. Neste instante, “B” pega uma arma e mata “C” em legítima defesa.  
+De acordo com essa teoria, “B” não vai responder pelo homicídio (pois agiu em legítima defesa), mas “A” 
+(partícipe) responderá pelo crime. 
+ 
+b) Acessoriedade limitada: fato típico + ilícito 
+Segundo essa teoria, para se punir o partícipe, é necessário que o autor pratique fato típico e ilícito.  
+ 
+✓ Essa teoria, por muito tempo, foi a dominante no Brasil. 
+✓ Exemplo: imagine que “A” contratou um menor de idade para matar “B”. Para a teoria da 
+acessoriedade limitada, “A” será punido como partícipe, pois “B” praticou um fato típico e ilícito, 
+entretanto, não é culpável.  
+ 
+Observações importantes: 
+✓ No exemplo dado, não há participação, pois “A” está se valendo de pessoa sem culpabilidade para 
+executar o crime. Assim sendo, na verdade, há autoria mediata (e não participação). 
+✓ Essa teoria está equivocada porque confunde a participação com a chamada “autoria mediata”. 
+Na autoria mediata, não há concurso de pessoas, pois o sujeito se vale de uma pessoa sem 
+culpabilidade para executar o crime. 
+ 
+c) Acessoriedade máxima ou extrema: fato típico + ilícito + agente culpável 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+Para se punir o partícipe, o autor deve praticar fato típico, ilícito e deve ser culpável. Essa teoria é a mais 
+utilizada e tem prevalecido no Brasil. 
+ 
+d) Hiperacessoriedade/ultracessoriedade: fato típico + ilícito + agente culpável + punição efetiva 
+Segundo essa teoria, para se punir um partícipe, o autor deve praticar fato típico, ilícito, culpável e o agente 
+deve ter sido efetivamente punido. 
+ 
+✓ A teoria hiperacessoriedade exige muito para permitir a punição do partícipe. 
+ 
+Exemplo: “A” contrata “B” para matar “C”. “C” comete fato típico, ilícito e é culpável. Entretanto, depois de 
+executar o crime, “B” se arrepende e comete suicídio. Para essa teoria, como “B” não foi punido, “A” também 
+não será. 
+ 
+Considerações: 
+1ª) A teoria da acessoriedade mínima e a teoria hiperacessoriedade devem ser descartadas. 
+ 
+2ª) O professor destaca que, ao estudar profundamente o instituto do concurso de pessoas, é possível 
+perceber que a única teoria que permanece é a da acessoriedade máxima. 
+Segundo o professor, a teoria da acessoriedade limitada confunde a participação com a autoria mediata. 
+✓ Desse modo, a teoria da acessoriedade máxima é a mais adequada para ser utilizada no Brasil. 
+ 
+9. Cooperação dolosamente distinta 
+ 
+A cooperação dolosamente distinta é também chamada de “desvios subjetivos entre os agentes” e 
+“participação em crime menos grave”. 
+ 
+CP, art. 29, § 2º: “Se algum dos concorrentes quis participar de crime menos grave, ser-lhe-á aplicada a pena 
+deste; essa pena será aumentada até metade, na hipótese de ter sido previsível o resultado mais grave.” 
+ 
+Primeira parte do art. 29, §2º, CP (destacada em amarelo):  
+Exemplo: “A” e “B” convencionaram a prática do crime de um furto de carro. Quando eles estão executando 
+o crime, o alarme do carro dispara e a vítima chega. “A” foge e “B” fica, mata a vítima e subtrai o bem. 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+✓ No exemplo dado, “A” responde por tentativa de furto. “B” responde por latrocínio. 
+✓ No exemplo, só existe concurso de pessoas em relação ao crime menos grave (furto). Não há concurso 
+de pessoas no tocante ao crime mais grave (latrocínio). 
+✓ Atenção: Não se trata de abrandamento/mitigação da aplicação da teoria unitária ou monista no 
+concurso de pessoas. No tocante ao crime mais grave (latrocínio), não há concurso de pessoas. No 
+exemplo dado, somente existe concurso de pessoas no tocante ao crime menos grave. 
+ 
+Segunda parte do art. 29, §2º (destacada em azul):  
+Exemplo: “A” e “B” convencionaram a prática de um furto de carro. “A” sabe que “B” já matou pessoas e que, 
+caso apareça a vítima, “B” pode matá-la. Quando eles estão executando o crime, o alarme do carro dispara e 
+a vítima chega. “A” foge e “B” fica, subtrai o bem e mata a vítima.  
+✓ Nesse exemplo, a tipificação não é alterada: “A” responde por tentativa de furto e “B” responde por 
+latrocínio consumado.  
+✓ “A” não queria o crime mais grave. Não há concurso de pessoas em relação ao latrocínio, mas tão 
+somente em relação ao furto. 
+✓ Como o latrocínio era previsível para “A”, este responderá por tentativa de furto, porém com a pena 
+aumentada até a metade. 
+ 
+Bloco 2 
+ 
+10. Executor de reserva 
+Executor de reserva é aquela pessoa envolvida na prática de um crime que tanto pode ser classificado como 
+coautor ou como partícipe, a depender da sua atuação no caso concreto. 
+ 
+Executor de reserva é o indivíduo que presencia a execução do crime de terceiro e fica disponível para eventual 
+intervenção: se a intervenção dele se concretiza, ele é coautor. Se a intervenção não for necessária, ele é 
+partícipe. 
+Exemplo: “A” fala para “B” que quer matar “C” de pancadas. “B” se disponibiliza a ajudar “A”. “A” e “B” vão 
+juntos para bater em “C”, mas “B” fica só assistindo e instigando. Neste caso, “B” é apenas partícipe do crime. 
+Entretanto, se, no caso concreto, “B” efetivamente interveio, ele será coautor. 
+ 
+11. Circunstâncias incomunicáveis 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+CP, art. 30: “Não se comunicam as circunstâncias e as condições de caráter pessoal, salvo quando elementares 
+do crime.” 
+ 
+11.1. Elementares, circunstâncias e condições 
+ 
+a) Elementares: são os dados que integram a modalidade básica do crime. São os elementos constitutivos do 
+crime. 
+✓ As elementares formam o chamado tipo fundamental. 
+✓ Elas, em regra, estão previstas no caput do dispositivo legal. 
+✓ Existem elementares fora do caput. Exemplo: excesso de exação – art. 316, §1º, CP. 
+ 
+b) Circunstâncias: são os dados que se agregam ao tipo fundamental para aumentar ou diminuir a pena. 
+✓ As circunstâncias formam o tipo penal derivado.  
+✓ Enquanto as elementares, em regra, estão localizadas no caput do dispositivo, as circunstâncias estão 
+nos parágrafos.  
+ 
+Circunstâncias são as qualificadoras e as causas de aumento de pena; as figuras privilegiadas e as causas de 
+diminuição da pena. 
+ 
+As circunstâncias se dividem em: 
+• 
+Pessoais ou subjetivas – são as que dizem respeito ao agente (e não ao fato). Exemplo: motivos do 
+crime (“A” matou “B” por motivo fútil - qualificadora).  
+• 
+Reais ou objetivas – são as que dizem respeito ao fato.  
+As circunstâncias objetivas dizem respeito aos meios de execução do crime. 
+Exemplo: homicídio praticado com emprego de fogo ou veneno. 
+ 
+c) Condições: são dados que existem independentemente da prática do crime.  
+ 
+As condições se dividem em: 
+• 
+Pessoais ou subjetivas – são as que dizem respeito ao agente.  
+• 
+Reais ou objetivas – são as que dizem respeito ao fato praticado pelo agente.  
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+11.2. As regras do art. 30 
+A análise do art. 30 do CP faz com que sejam extraídas 5 regras. 
+ 
+CP, art. 30: “Não se comunicam as circunstâncias e as condições de caráter pessoal, salvo quando elementares 
+do crime.” 
+ 
+Regras: 
+1ª) As elementares sempre se comunicam, desde que sejam do conhecimento de todos os agentes. 
+ 
+Exemplo: “A” é funcionário público e, valendo-se dessa condição, chama “B” para subtrair um computador 
+novo da repartição. “B” sabe que “A” é servidor público e aceita cometer o crime.  
+✓ Neste exemplo, “A” e “B” cometem o crime de peculato. 
+ 
+Atenção: um particular (sozinho) nunca responderá pelo crime de peculato. Entretanto, ele pode responder 
+por esse crime se o cometer juntamente com um servidor público. 
+ 
+O peculato é crime próprio, mas a posição de funcionário público é elementar do crime e se comunica àquele 
+que não é servidor público, desde que haja conhecimento dessa condição. 
+Observação: no exemplo dado, se “B” não soubesse que “A” é funcionário público, “B” responderia por furto 
+(e não por peculato). No exemplo dado, falta o vínculo subjetivo. 
+ 
+A parte final da regra (em amarelo) serve para evitar a responsabilidade penal objetiva. 
+ 
+2ª) As circunstâncias pessoais ou subjetivas nunca se comunicam. 
+✓ Nesse caso não importa se as circunstâncias pessoais são ou não do conhecimento dos demais 
+agentes. 
+ 
+Exemplo: A filha é estuprada pelo vizinho. O pai, ao saber disso, contrata e paga um assassino para matar o 
+estuprador. Nesse exemplo, o pai responde por homicídio privilegiado pelo motivo de relevante valor moral. 
+O pistoleiro, entretanto, responde por homicídio qualificado mediante paga. Isso ocorre porque cada um deles 
+teve um motivo para a prática do crime. 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+Bloco 3 
+ 
+3ª) As circunstâncias reais ou objetivas se comunicam, desde que sejam do conhecimento de todos os 
+agentes. 
+A parte final desta regra serve para evitar a chamada “responsabilidade penal objetiva”. 
+✓ Se “A” contratasse “B” para matar “C” da forma menos dolorosa possível e “B” torturasse “C” (sem o 
+conhecimento de “A”), a qualificadora do homicídio incidiria apenas para “B”. 
+4ª) As condições pessoais ou subjetivas nunca se comunicam. 
+✓ Condições são dados que existem independentemente da prática do crime. 
+✓ As condições pessoais ou subjetivas são as que dizem respeito ao agente. Exemplo: reincidência. 
+ 
+Exemplo: “A” e “B” praticam um crime. “A” é reincidente e “B” é primário. No ato da condenação, a agravante 
+genérica da reincidência será aplicada apenas a “A”. “B” não terá a aplicação da reincidência, ainda que dela 
+tenha conhecimento. 
+ 
+5ª) As condições reais ou objetivas se comunicam, desde que sejam do conhecimento de todos os agentes. 
+✓ A noite é uma condição real ou objetiva (exemplo). 
+ 
+Exemplo: “A” contrata “B” para entrar na casa de “C” apenas para fazer bagunça. O ajuste foi da prática de 
+crime de violação de domicílio. Entretanto, “B” resolve praticar o crime durante a noite (modalidade mais 
+grave). Se “A” tem conhecimento dessa modalidade mais grave, a condição se comunica a ele, caso contrário, 
+não se comunica. 
+ 
+✓ A ressalva trazida em negrito na quinta regra serve para evitar a responsabilidade penal objetiva. 
+ 
+11.3. Infanticídio, estado puerperal e elementares personalíssimas 
+ 
+CP, art. 123: “Matar, sob a influência do estado puerperal, o próprio filho, durante o parto ou logo após: 
+Pena - detenção, de dois a seis anos.” 
+ 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+Questão: Imagine que a mãe, logo após o parto, pede que o pai mate o filho do casal e o marido assim o faz. 
+A mãe responde por infanticídio e o pai responde por qual crime? 
+ 
+No passado, Nelson Hungria defendia que, no caso do exemplo, o pai deveria responder por homicídio. Nelson 
+Hungria dizia que o estado puerperal é elementar personalíssima e, portanto, não se comunicaria no concurso 
+de pessoas.  
+O próprio Nelson Hungria mudou de entendimento na última edição de seu livro. Isso porque o Código Penal 
+nunca citou as “elementares personalíssimas”.  
+ 
+✓ No exemplo dado, o marido também responde por infanticídio, pois o estado puerperal é elementar 
+do infanticídio.  
+✓ A elementar se comunica quando é do conhecimento dos demais agentes. 
+ 
+12. Autoria colateral 
+Autoria colateral é também chamada de coautoria imprópria ou autoria parelha. 
+ 
+A autoria colateral ocorre quando duas ou mais pessoas praticam atos de execução de um mesmo crime, cada 
+uma desconhecendo a atuação da outra. 
+✓ Na autoria colateral, não há concurso de pessoas, pois falta o vínculo subjetivo. 
+ 
+Exemplo: “A” e “B”, sem se conhecerem, vão para o mesmo hotel e estão em quartos paralelos de frente para 
+o mar. Ambos saem na sacada e veem “C” na beira da praia. Neste momento, “A” e “B”, um desconhecendo 
+a existência do outro, atiram simultaneamente em “C” com a finalidade de matá-lo e ele morre.   
+ 
+✓ Na autoria colateral, é possível identificar quem produziu o resultado. 
+ 
+No exemplo dado, imagine que fica constatado que o tiro fatal é advindo de “A”. Nesse caso, “A” responde 
+por homicídio consumado e “B” responde por tentativa de homicídio. 
+✓ Obs.: se existisse concurso de pessoas, “A” e “B” responderiam por homicídio consumado. 
+ 
+O professor destaca que houve uma prova do MP/SC (2011) que trazia a seguinte situação: “A” atira e produz 
+a morte instantânea da vítima. Segundos depois, “B” atira com a intenção de matar a vítima. Por qual crime 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+cada um deles responde? Trata-se de exemplo de autoria colateral. Nesse caso, “A” responde por homicídio 
+consumado e “B” não responde por crime algum, pois a vítima estava morta. No caso de “B”, há crime 
+impossível. 
+ 
+13. Autoria incerta 
+A autoria incerta pressupõe a autoria colateral, com uma diferença: ela também ocorre quando dois ou mais 
+agentes realizam atos de execução de um mesmo crime, cada um desconhecendo a atuação do outro. Na 
+autoria incerta, entretanto, não é possível identificar quem deu causa ao resultado. 
+ 
+Exemplo: “A” e “B”, um desconhecendo a existência do outro, atiram simultaneamente em “C”. “C” morre, 
+mas, por meio da perícia, não é possível identificar de qual arma partiu o tiro fatal. Nesse caso, “A” e “B” 
+respondem por tentativa de homicídio – Princípio do “in dubio pro reo”. 
+ 
+✓ Na autoria incerta, se ambos praticaram atos executórios do crime, ambos responderão pelo crime 
+tentado (tentativa de homicídio). 
+ 
+Na autoria incerta, se um dos agentes praticou um ato de execução e o outro praticou ato previsto como crime 
+impossível, aplica-se o instituto do crime impossível para ambos. 
+Exemplo: “A” coloca uma substância em pó no café de “B”. No mesmo dia, “C” também coloca uma substância 
+em pó no suco de “B”. “B” morre envenenado e a perícia constata que ele havia ingerido veneno de rato e 
+farinha de trigo. Tanto “A” quanto “C” acreditam que foram os responsáveis pela morte de “B” e assumem a 
+autoria do crime (um desconhecendo a atuação do outro), mas não foi possível identificar quem efetivamente 
+foi responsável pela morte. Nesse caso, uma pessoa praticou um crime consumado e outra praticou crime 
+impossível. Não há concurso de pessoas. No exemplo dado, o promotor deve pedir o arquivamento do 
+inquérito policial com fundamento no art. 17, CP (crime impossível). 
+ 
+✓ Na autoria incerta, também não há concurso de pessoas. 
+ 
+14. Autoria desconhecida 
+ 
+Diferença entre autoria desconhecida e autoria incerta 
+✓ Autoria incerta é instituto do Direito Penal. 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+✓ Autoria desconhecida é instituto do Processo Penal. Nesse caso, um crime foi praticado, mas não há 
+indícios de quem foi o autor. 
+ 
+A autoria desconhecida sempre leva ao arquivamento do inquérito policial por falta de um dos requisitos para 
+oferecimento da denúncia. 
+ 
+Bloco 4 
+ 
+Tema: Medidas de segurança 
+ 
+MEDIDAS DE SEGURANÇA 
+ 
+1. Conceito: Medida de segurança é a espécie de sanção penal cuja finalidade consiste na chamada “prevenção 
+especial”. 
+ 
+Sanção penal é a resposta do Estado a quem viola a lei penal. 
+Sanção penal é o gênero que tem como espécie a pena e a medida de segurança.  
+ 
+2. Diferenças entre a pena e a medida de segurança 
+As diferenças entre pena e medida de segurança se estruturam em quatro critérios: 
+ 
+a) Finalidades 
+O professor destaca que as provas podem versar sobre a dupla finalidade da pena (retribuição e prevenção) 
+ou sobre a tripla finalidade. Neste último caso, a pena tem como objetivos: retribuição, prevenção geral e 
+prevenção especial.  
+ 
+A medida de segurança possui, como única finalidade, a prevenção especial. 
+• 
+A medida de segurança não é castigo. Ela não possui caráter retributivo e não visa punir quem violou 
+a lei penal.  
+• 
+A única finalidade da medida de segurança é a prevenção especial, pois ela se destina a recuperar 
+aquele determinado agente. Além disso, quem recebe medida de segurança é portador de alguma 
+doença mental. Assim sendo, a medida de segurança visa à cura do agente e não à punição. 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+• 
+O caráter terapêutico da medida de segurança decorre do fato de que aquele que recebeu uma 
+medida de segurança possui alguma enfermidade mental e, portanto, ele deve ser tratado/curado e 
+não punido. 
+ 
+b) Pressuposto 
+O pressuposto da pena é a culpabilidade – Sem culpabilidade, não se aplica pena. 
+ 
+A medida de segurança tem como pressuposto a periculosidade do agente – Sem periculosidade, não se aplica 
+a medida de segurança. 
+ 
+c) Duração 
+A pena é sempre aplicada por prazo determinado.  
+ 
+A medida de segurança possui um prazo mínimo e um prazo máximo. 
+• 
+A medida de segurança possui um prazo mínimo determinado, o qual varia de 1 a 3 anos. O prazo 
+mínimo é fixado na sentença ou acórdão que aplicam a medida de segurança. 
+• 
+A medida de segurança também possui prazo máximo. Tal prazo é indeterminado.  
+ 
+Existem três posições sobre o prazo máximo da medida de segurança: 
+• 
+1ª Corrente (adotada pelo CP): o prazo máximo da medida de segurança é absolutamente 
+indeterminado. A medida de segurança irá subsistir enquanto perdurar a periculosidade do agente.  
+Para os defensores dessa corrente, se, durante toda a vida do agente, a periculosidade permanecer, a medida 
+de segurança acompanhará o indivíduo até a sua morte. 
+Essa posição defende que a medida de segurança pode ser eterna. 
+Os defensores dessa corrente defendiam que a CF/1988 veda a pena perpétua e a medida de segurança não 
+é pena. 
+Fundamento dessa posição: a pena é um mal e, portanto, deve ter limites. A medida de segurança, por sua 
+vez, é um bem. A medida de segurança visa à recuperação do doente. Assim sendo, o “bem” não precisa ter 
+limites. Esse fundamento, segundo o professor, é mentiroso. 
+ 
+Obs.: O professor destaca que, em setembro de 1992, no massacre do Carandiru, houve muitos mortos e 4 
+agentes muito perigosos foram retirados do presídio e enviados a uma casa de custódia em Taubaté (local de 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+cumprimento de medida de segurança). Segundo o professor, esses 4 agentes se reuniram e, diante da 
+crueldade do sistema, fundaram um partido: o Primeiro Comando da Capital. 
+ 
+• 
+2ª Corrente (adotada pelo STF): o prazo máximo da medida de segurança era de 30 anos. Atualmente, 
+após o Pacote Anticrime, o STF precisaria atualizar esse prazo para 40 anos. 
+• 
+O STF fez uma analogia com o art. 75 do Código Penal, dispositivo que trata do limite para 
+cumprimento da pena privativa de liberdade. Segundo o STF, se não se admite a pena perpétua, 
+também não se poderia admitir a medida de segurança perpétua. Assim, se a pena não podia 
+ultrapassar 30 anos (atualmente, 40 anos), a medida de segurança também não. 
+ 
+• 
+3ª Corrente (adotada pelo STJ): o prazo máximo da medida de segurança equivale à pena máxima em 
+abstrato prevista para cada crime.  
+ 
+Súmula 527 do STJ: “O tempo de duração da medida de segurança não deve ultrapassar o limite máximo da 
+pena abstratamente cominada ao delito praticado.” 
+ 
+• 
+O STJ fundamenta essa posição nos princípios da isonomia e da proporcionalidade. 
+• 
+Isonomia é tratar igualmente os iguais e desigualmente os desiguais, na medida de suas 
+desigualdades. 
+ 
+d) Destinatários 
+A pena tem como destinatários os imputáveis e os semi-imputáveis. A medida de segurança, por sua vez, é 
+destinada aos inimputáveis e aos semi-imputáveis. 
+ 
+Atenção: O imputável somente cumpre pena. Não existe pena para inimputável. Da mesma forma, não se 
+aplica pena aos inimputáveis. 
+• 
+Os semi-imputáveis ora podem cumprir pena, ora podem cumprir medida de segurança. 
+• 
+O semi-imputável sem periculosidade cumpre pena. O semi-imputável com periculosidade cumpre 
+medida de segurança. 
+ 
+3. Requisitos para aplicação 
+ 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+a) Prática de fato típico e ilícito 
+O inimputável somente vai cumprir medida de segurança se praticou um fato típico e ilícito. 
+• 
+Não se aplica a medida de segurança se o agente praticou fato típico acobertado por uma excludente 
+da ilicitude. 
+• 
+Para se aplicar uma medida de segurança, é necessário que haja provas da autoria e da materialidade 
+do fato. Se não houver provas, não é possível aplicar a medida de segurança. 
+ 
+b) Periculosidade do agente 
+• 
+A periculosidade é o pressuposto da medida de segurança. 
+ 
+c) Não ter ocorrido a extinção da punibilidade 
+Não se aplica a medida de segurança se já ocorreu a extinção da punibilidade pela prescrição ou por qualquer 
+outra causa. 
+ 
+CP, art. 96, parágrafo único: “Extinta a punibilidade, não se impõe medida de segurança nem subsiste a que 
+tenha sido imposta.” 
+ 
+Bloco 5 
+ 
+4. Periculosidade 
+É a efetiva probabilidade de o agente voltar a delinquir.  
+ 
+4.1. Conceito 
+Juízo de prognose “versus” juízo de diagnose 
+ 
+Juízo de prognose é o juízo para se aplicar a medida de segurança (análise da periculosidade). Juízo de diagnose 
+é o juízo que se faz para aplicar a pena (análise de culpabilidade). 
+• 
+Juízo de prognose é o “olhar para o futuro”. Para se aplicar a medida de segurança, é necessário olhar 
+para o futuro para verificar se há possibilidade de o sujeito voltar a delinquir.  
+• 
+Na pena, que tem como pressuposto a culpabilidade, o magistrado faz um juízo de diagnose. Este é 
+um “olhar para o passado”. O agente é punido pelo que fez e não pelo que pode vir a fazer. 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+Exemplo: no julgamento do Tribunal do Júri, o agente é julgado por um crime doloso contra a vida que já foi 
+praticado (passado). 
+ 
+4.2. Espécies 
+ 
+a) Periculosidade presumida ou ficta: trata-se da periculosidade dos inimputáveis do art. 26, caput, CP. 
+Trata-se de periculosidade presumida pela lei de forma absoluta, ou seja, não admite prova em sentido 
+contrário. 
+ 
+ 
+• 
+Quando o inimputável pratica um fato típico e ilícito, a lei presume, de forma absoluta, que ele é 
+dotado de periculosidade. É por esse motivo que o inimputável sempre cumpre medida de segurança. 
+ 
+b) Periculosidade real ou concreta: trata-se da periculosidade dos semi-imputáveis (art. 26, § único, CP). 
+Esta periculosidade não se presume, isto é, deve ser provada no caso concreto.  
+ 
+• 
+Quando o semi-imputável pratica um fato típico e ilícito, a lei não presume que ele é perigoso. A 
+periculosidade deve ser provada no caso concreto, por meio de perícia médica. 
+ 
+Se a perícia concluir que o agente é semi-imputável, há duas possibilidades: 
+• 
+Semi-imputável sem periculosidade: nesse caso, o agente cumprirá a pena diminuída de 1/3 a 2/3. 
+• 
+Semi-imputável com periculosidade: o agente será submetido à medida de segurança. Nessa situação, 
+o juiz aplica a pena e a diminui de 1/3 a 2/3, posteriormente, substitui a pena diminuída por medida 
+de segurança. 
+ 
+5. Aplicação da medida de segurança 
+ 
+a) Inimputáveis: para os inimputáveis, a sentença que aplica a medida de segurança é absolutória (sentença 
+absolutória imprópria). Isso porque os inimputáveis não têm culpabilidade e, sem ela, não é possível haver 
+condenação. 
+ 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+CPP, art. 386, parágrafo único, inc. III: “Na sentença absolutória, o juiz: (…) III - aplicará medida de segurança, 
+se cabível.” 
+ 
+Súmula 422 do STF: “A absolvição criminal não prejudica a medida de segurança, quando couber, ainda que 
+importe privação da liberdade.”  
+ 
+Atenção: 
+• 
+Para os inimputáveis, a sentença que aplica a medida de segurança é absolutória (sentença absolutória 
+imprópria). 
+• 
+Para o semi-imputável, a sentença que aplica a medida de segurança é condenatória. 
+ 
+b) Semi-imputáveis: para o semi-imputável, a sentença que aplica medida de segurança é condenatória.  
+• 
+O semi-imputável possui culpabilidade diminuída.  
+Assim sendo, conforme já dito, o juiz condena o agente (1º passo), depois ele diminui a pena de 1/3 a 2/3 (2º 
+passo). Posteriormente, substitui a pena diminuída por medida de segurança (3º passo). 
+ 
+CP, art. 98: “Na hipótese do parágrafo único do art. 26 deste Código e necessitando o condenado de especial 
+tratamento curativo, a pena privativa de liberdade pode ser substituída pela internação, ou tratamento 
+ambulatorial, pelo prazo mínimo de 1 (um) a 3 (três) anos, nos termos do artigo anterior e respectivos §§ 1º a 
+4º.” 
+ 
+6. Espécies de medidas de segurança 
+ 
+a) Detentiva: CP, art. 96, inc. I 
+É a internação. Trata-se de internação em hospital de custódia e tratamento psiquiátrico ou, à sua falta, em 
+estabelecimento adequado. 
+Na medida de segurança detentiva, ocorre a privação da liberdade do indivíduo. 
+ 
+b) Restritiva: CP, art. 96, inc. II 
+É o chamado tratamento ambulatorial.  
+Na medida de segurança restritiva, o agente permanece em liberdade e, nessa condição, ele se submete ao 
+tratamento médico fixado na sentença ou acórdão. 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+Exemplo: o agente deve, 1 vez por semana, fazer acompanhamento médico. Além disso, deve tomar remédios. 
+ 
+Questão: Quando é que se aplica a internação e quando é que se aplica o tratamento ambulatorial? 
+O Código Penal adotou um critério objetivo e simplista quanto à medida de segurança:  se o fato cometido 
+pelo agente for punido com pena de reclusão, a internação é obrigatória. Para o CP, não existe 
+discricionariedade do juiz. 
+Se o fato praticado pelo agente for punido com detenção, o juiz pode optar entre a internação e o tratamento 
+ambulatorial, a depender das peculiaridades do caso concreto. 
+• 
+Esse critério do Código Penal é alvo de algumas críticas por não se adequar ao princípio da 
+proporcionalidade. Trata-se de critério demasiadamente simplista. 
+ 
+Questão: O juiz pode aplicar o tratamento ambulatorial quando o fato é punido com reclusão? 
+Tanto o STF quanto o STJ firmaram o entendimento de que pode ser aplicado o tratamento ambulatorial 
+mesmo quando o fato praticado pelo agente é punido com reclusão, desde que o caso concreto assim 
+recomende. 
+ 
+• 
+O entendimento jurisprudencial brasileiro sobre o tema foi inspirado nas lições de Carlota Pizarro de 
+Almeida (doutrinadora portuguesa). 
+ 
+7. Execução das medidas de segurança 
+Com o trânsito em julgado da sentença ou do acórdão que aplica a medida de segurança, o juiz expede uma 
+guia de internação ou uma guia de tratamento ambulatorial (a depender do caso). 
+ 
+ 
+ 
+Observações: 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+• 
+O prazo mínimo da medida de segurança serve para que o indivíduo seja submetido a uma perícia 
+(exame de constatação do fim da periculosidade). Ao final do prazo mínimo, a perícia visa a verificar 
+se a periculosidade do agente persiste. 
+• 
+Essa perícia é chamada de “exame de constatação da cessação da periculosidade”. 
+• 
+Essa perícia pode ter dois resultados: 
+• 
+A perícia concluiu pela manutenção da periculosidade. Neste caso, a medida de segurança irá 
+continuar e, anualmente, o agente deverá ser submetido a uma nova perícia, a qual terá a mesma 
+finalidade: apurar se a periculosidade desapareceu ou se ela persiste. 
+Observação: a perícia pode ser realizada antes de um ano se o juiz da execução assim determinar. 
+Se, ano após ano, a periculosidade não cessar, a medida de segurança permanecerá até o seu prazo máximo.  
+ 
+• 
+A perícia concluiu pelo fim da periculosidade. Nesta situação, o juiz determina a suspensão da 
+execução da medida de segurança, com a consequente desinternação do agente ou a liberação do 
+tratamento ambulatorial (a depender do caso concreto).  
+ 
+• 
+Da decisão proferida pelo juiz da execução, cabe agravo (art. 197, LEP). Este agravo, nos termos do 
+dispositivo, não tem efeito suspensivo.  
+ 
+Questão: Há alguma hipótese em que o agravo tem efeito suspensivo?  
+Sim. De acordo com a interpretação do art. 179 da LEP, o agente, em caso de agravo contra decisão que 
+determina a desinternação ou a liberação do tratamento ambulatorial, aguardará o julgamento do recurso 
+cumprindo a medida de segurança. 
+ 
+• 
+A decisão de desinternação ou de liberação do tratamento ambulatorial será sempre condicionada, 
+ou seja, a partir da decisão, o agente deverá cumprir as condições do art. 178, LEP. Tais condições são 
+as mesmas do livramento condicional. 
+• 
+Essa decisão será sempre precária, isso porque a medida de segurança será restabelecida se, no prazo 
+de 1 ano, o agente praticar algum fato indicativo da manutenção de sua periculosidade. 
+ 
+Obs.: esse fato indicativo da manutenção de sua periculosidade pode ser crime, mas não necessariamente 
+precisa ser. 
+ 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+8. Medida de segurança provisória ou preventiva 
+ 
+Questão: Existe medida de segurança provisória ou preventiva no Brasil? 
+O Código Penal não prevê medida de segurança provisória ou preventiva, mas o Código de Processo Penal (a 
+partir da Lei 12.403/2011) passou a prever tal possibilidade como medida cautelar diversa da prisão: 
+ 
+CPP, art. 319, inc. VII: “São medidas cautelares diversas da prisão:   
+(...) 
+VII - internação provisória do acusado nas hipóteses de crimes praticados com violência ou grave ameaça, 
+quando os peritos concluírem ser inimputável ou semi-imputável (art. 26 do Código Penal) e houver risco de 
+reiteração.”         
+ 
+• 
+O Código de Processo Penal somente admite a internação provisória como medida cautelar. Não 
+existe tratamento ambulatorial provisório. 
+ 
+Essa internação provisória depende de três requisitos cumulativos: 
+• 
+O crime deve ter sido praticado com violência à pessoa ou grave ameaça; 
+• 
+É necessária a prova pericial que comprove a inimputabilidade ou a semi-imputabilidade do agente; e 
+• 
+Deve haver risco de reiteração – Periculosidade. 
+ 
+Obs.: A periculosidade é presumida para os inimputáveis. No caso dos semi-imputáveis, a periculosidade deve 
+ser provada. 
+ 
+9. Desinternação progressiva 
+No Brasil, esse instituto não tem previsão legal. Trata-se de construção jurisprudencial. 
+ 
+A desinternação progressiva é como se fosse uma “progressão de regime” na medida de segurança. 
+Exemplo: imagine que o agente está cumprindo uma medida de segurança e já cumpriu o prazo mínimo. Ao 
+final deste prazo, ele passa por uma perícia que afirma que a periculosidade ainda está presente, porém, ela 
+diminuiu sensivelmente. 
+Para fins apenas didáticos, imagine que o indivíduo, no início da medida de segurança, apresentava uma 
+periculosidade em grau máximo. Ele cumpriu o prazo mínimo de internação e passou por uma perícia, a qual 
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+determinou que a periculosidade subsiste, mas diminuiu sensivelmente (grau mínimo). Diante dessa situação, 
+o juiz pode determinar a conversão da internação para tratamento ambulatorial. 
+ 
+Em suma: diante da evolução do quadro clínico (com a permanência de periculosidade em grau reduzido), a 
+internação não é mais necessária e, portanto, é possível substituir a internação pelo tratamento ambulatorial. 
+Trata-se da chamada desinternação progressiva.  
+ 
+10. Conversão do tratamento ambulatorial em internação  
+A conversão do tratamento ambulatorial em internação ocorre quando, no caso concreto, verifica-se que o 
+tratamento ambulatorial não está sendo suficiente para a recuperação do indivíduo e, portanto, o magistrado 
+o converte para internação (medida de segurança mais severa). 
+ 
+A conversão do tratamento ambulatorial em internação possui previsão legal: 
+ 
+CP, art. 97, § 4º: “Em qualquer fase do tratamento ambulatorial, poderá o juiz determinar a internação do 
+agente, se essa providência for necessária para fins curativos.”  
+ 
+Lei de Execução Penal, art. 184: “O tratamento ambulatorial poderá ser convertido em internação se o agente 
+revelar incompatibilidade com a medida.” 
+ 

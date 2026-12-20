@@ -1,0 +1,805 @@
+DEFESA DO PATRIMÔNIO 
+PÚBLICO
+AULA 3
+LANDOLFO ANDRADE
+
+III - Atos de improbidade administrativa que atentam contra os 
+princípios da Administração Pública
+Art. 11. Constitui ato de improbidade administrativa que atenta contra os princípios da 
+administração pública a ação ou omissão dolosa que viole os deveres de honestidade, de 
+imparcialidade e de legalidade, caracterizada por uma das seguintes condutas:
+❖Reforma estruturante: 
+1)
+Tipicidade objetiva: fechamento do rol do artigo 11 (taxativo) + revogação dos incisos I, 
+II, IX e X + inclusão de 2 novos tipos (incisos XI e XII)
+2)
+Tipicidade subjetiva: exigência de um elemento subjetivo especial do tipo (art. 11, §§1º 
+e 2º)  
+▪
+Justificativa: o fator determinante para a reformulação legislativa dos atos ofensivos aos princípios da 
+administração pública foi a falta de precisão na delimitação do alcance normativo do art. 11. A 
+abstração dos princípios, que lhes é inerente, prejudicava a sua capacidade de parametrizar, por 
+si só, a orientação, a prevenção e a consequente repressão dos atos ímprobos.
+
+
+Ex.: um agente do fisco municipal solicita uma vantagem econômica de uma empresa 
+sonegadora, para deixar de aplicar uma multa. Caso ele não receba a vantagem 
+econômica, sua conduta não poderá ser enquadrada no tipo de enriquecimento ilícito 
+previsto no inciso X do art. 9º da LIA, porquanto ausente um dos requisitos para sua 
+configuração, qual seja, a obtenção de vantagem econômica indevida. Sem prejuízo, ele 
+poderá ser punido como incurso no art. 11.
+❖Atenção: o enquadramento das tentativas de enriquecimento ilícito e lesão ao erário 
+na tipologia do artigo 11 da LIA exigirá a comprovação tanto do elemento subjetivo 
+geral do tipo, a saber, o dolo (vontade e consciência de realizar a conduta vedada pela 
+lei), como do elemento subjetivo especial do tipo, qual seja, a intenção de obter uma 
+vantagem indevida, para si ou para outrem, por força das regras previstas no art. 11, 
+§§ 1º e 2 º, da LIA.
+✓Aumento do encargo probatório? Ex.: Art. 10, IX: “ordenar ou permitir a realização de 
+despesas não autorizadas em lei ou regulamento. 
+
+Elementos essenciais à caracterização do ato 
+ofensivo aos princípios da Administração Pública 
+(art. 11)
+• Dolo (elemento subjetivo geral) + fim de obter proveito ou 
+benefício indevido para si ou para outra pessoa ou entidade 
+(elemento subjetivo especial do tipo)
+• Violação aos princípios da administração pública, a partir de 
+uma das condutas descritas nos incisos do artigo 11
+• Nexo causal entre o exercício funcional e a violação dos 
+princípios
+
+▪
+Superação da Jurisprudência do STJ sobre o dolo genérico 
+A caracterização do ato de improbidade por ofensa a princípios da 
+administração pública exige a demonstração do dolo lato sensu ou genérico. 
+Precedente da Primeira Seção. Não se sustenta a tese – já ultrapassada – no 
+sentido de que as contratações sem concurso público não se caracterizam 
+como atos de improbidade, previstos no art. 11 da Lei 8.429/1992, ainda que 
+não causem dano ao erário. O ilícito previsto no art. 11 da Lei 8.429/1992 
+dispensa a prova de dano, segundo a jurisprudência desta Corte. Embargos de 
+divergência providos (EREsp 654721/MT, 1.ª Seção, rel. Min. Eliana Calmon, 
+DJe 1.º.09.2010)
+
+FECHAMENTO 
+DO TIPO DO 
+ARTIGO 11
++ 
+REVOGAÇÃO 
+DO INCISO I
+Art. 11. (…)
+I - praticar ato visando fim proibido em lei ou regulamento
+ou diverso daquele previsto, na regra de competência;
+• Consequência: várias condutas graves tornaram-se atípicas
+para
+os
+fins
+da
+LIA.
+Ex.:
+tortura,
+assédio
+sexual,
+importunação sexual, assédio moral, homicídio, perseguição
+política, abuso de autoridade etc.
+• Análise da validade de tais modificações: a combinação
+do fechamento do tipo do art. 11 com a revogação do inciso I
+do mesmo dispositivo representa, indiscutivelmente, uma
+importante redução do campo de resposta estatal aos
+abusos de poder que maculam o dever de probidade no trato
+da coisa pública.
+• Tal redução é compatível com a CF? E com a Convenção de
+Mérida?
+
+Art. 11, § 1º, da LIA: inspiração    Convenção de Mérida (art. 19), espécie de ato de 
+corrupção análogo ao tipo de improbidade administrativa previsto originariamente no artigo 
+11, I, da LIA.
+Art. 19. Abuso de Funções. “Cada Estado Parte considerará a possibilidade de adotar as 
+medidas legislativas e de outras índoles que sejam necessárias para qualificar como delito, 
+quando cometido intencionalmente, o abuso de funções ou do cargo, ou seja, a realização ou 
+omissão de um ato, em violação à lei, por parte de um funcionário público no exercício de 
+suas funções, com o fim de obter um benefício indevido para si mesmo ou para outra pessoa 
+ou entidade”.
+❑A exigência dessa finalidade especial para a configuração dos atos de improbidade 
+administrativa ofensivos aos princípios da administração pública, ex vi do artigo 19 da CM, que 
+descreve o ato de corrupção análogo ao desvio de finalidade, seguida da revogação do inciso I, 
+do artigo 11, da LIA, que descrevia, justamente, o tipo de improbidade administrativa 
+consistente no desvio de finalidade ou abuso de poder, representa uma ambiguidade congênita 
+da Lei 14.230/2021, que deve ser solucionada à luz da própria Convenção de Mérida.  
+
+• Ora, se o abuso de funções previsto no artigo 19 da Convenção de Mérida é um ato de corrupção 
+tão relevante ao ponto de inspirar a exigência da finalidade especial no agir para a configuração 
+de todo e qualquer ato de improbidade administrativa ofensivo aos princípios da administração 
+pública, previsto na LIA ou fora dela (art. 11, § 2º), a impossibilidade de punição de tal ilícito no 
+domínio da probidade administrativa, decorrente da revogação do inciso I do artigo 11, 
+representa uma violação direta da convenção.
+• Nessa temática, a LIA estaria sendo menos restritiva do que a Convenção, em clara afronta ao 
+disposto em seu artigo 65, parágrafo n .2, que assim dispõe: “Cada Estado Parte poderá adotar 
+medidas mais estritas ou severas que as previstas na presente Convenção a fim de prevenir e 
+combater a corrupção”. 
+• Em face de todo o exposto, é imperioso concluir que a revogação do inciso I do artigo 11 da LIA é 
+inválida, porque incompatível materialmente com os artigos 19 e 65 da Convenção de Mérida. É 
+a única solução capaz de restabeler a racionalidade do texto reformado.
+❖Leitura 
+complementar: 
+https://blog.grupogen.com.br/juridico/areas-de-
+interesse/administrativo/abuso-de-autoridade-como-ato-de-improbidade-administrativa-
+analise-da-invalidade-da-revogacao-do-inciso-i-do-artigo-11-da-lei-8-429-1992/
+
+❑Condutas tipificadas no rol taxativo do artigo 11:
+I e II - revogados
+III - revelar fato ou circunstância de que tem ciência em razão das atribuições e que deva 
+permanecer em segredo;
+III - revelar fato ou circunstância de que tem ciência em razão das atribuições e que deva 
+permanecer em segredo, propiciando beneficiamento por informação privilegiada ou 
+colocando em risco a segurança da sociedade e do Estado;
+•
+Finalidade da norma: proteger o sigilo profissional.
+•
+Configuração: violação de sigilo + finalidade especial: beneficiar terceiro por informação 
+privilegiada ou colocar em risco a segurança da sociedade e do Estado 
+Ex.: estagiário do MP informa ao advogado do investigado sobre um pedido de busca e apreensão.
+•
+A violação do sigilo funcional pode configurar o crime do art. 325 do CP.
+
+BLOCO II
+
+IV - negar publicidade aos atos oficiais;
+IV - negar publicidade aos atos oficiais, exceto em razão de sua 
+imprescindibilidade para a segurança da sociedade e do Estado ou de 
+outras hipóteses instituídas em lei;
+• Administração Pública é regida pelo princípio da publicidade (CF, art. 37, caput), 
+que impõe a divulgação de todos os atos administrativos, ressalvadas as 
+hipóteses de sigilo legalmente previstas. 
+•
+Ressalva desnecessária: a negativa já podia ser justificada nas hipóteses 
+excepcionais de sigilo previstas na CF e na Lei de Acesso à Informação (Lei 
+12.527/2011). 
+•
+Deve estar presente a finalidade especial do artigo 11, § 1º
+
+V - frustrar a licitude de concurso público;
+V - frustrar, em ofensa à imparcialidade, o caráter concorrencial de concurso público, de 
+chamamento ou de procedimento licitatório, com vistas à obtenção de benefício 
+próprio, direto ou indireto, ou de terceiros; 
+▪
+CF, art. 37, incisos II e XXI; 
+▪
+Novidades: 
+i.
+Exige a ofensa à imparcialidade. Ex.: utilização de critério discriminatório na pontuação dos 
+títulos
+ii.
+ Inclui a frustração à licitude de chamamento e procedimento licitatório. 
+iii.
+Prevê elemento subjetivo especial do tipo: finalidade de obter benefício para si ou para 
+outrem, direto ou indireto  (ilícito de intenção).
+✓E se o agente público obtém uma vantagem patrimonial indevida?
+✓E se a fraude à licitação causar dano ao erário?
+✓E se houver uma dispensa  indevida de licitação sem dano efetivo ao erário?
+
+VI - deixar de prestar contas quando esteja obrigado a fazê-lo;
+VI - deixar de prestar contas quando esteja obrigado a fazê-lo, desde que 
+disponha das condições para isso, com vistas a ocultar irregularidades;
+▪Esse dever de prestar contas, consoante o disposto no art. 70, parágrafo único, da 
+Constituição Federal, não se limita às entidades da administração direta e indireta; 
+trata-se de obrigação imposta a qualquer pessoa, física ou jurídica, que utilize, 
+arrecade, guarde, gerencie ou administre dinheiros, bens e valores públicos.
+▪
+Novidades: 
+i.
+Novo elemento objetivo do tipo: “dispor das condições para prestar contas”. 
+ii.
+Prevê elemento subjetivo especial do tipo: “finalidade de ocultar 
+irregularidades”.
+
+VII - revelar ou permitir que chegue ao conhecimento de terceiro, antes da 
+respectiva divulgação oficial, teor de medida política ou econômica capaz 
+de afetar o preço de mercadoria, bem ou serviço.
+• Finalidade da norma: punir a transgressão a um tipo específico de sigilo profissional. 
+Ex.: redução da taxa de juros.
+• A prática da conduta vedada faz presumir a finalidade especial do artigo 11, § 1º
+VIII - descumprir as normas relativas à celebração, fiscalização e aprovação de 
+contas de parcerias firmadas pela administração pública com entidades 
+privadas.
+•
+Deve estar presente a finalidade especial do artigo 11, § 1º   
+IX - deixar de cumprir a exigência de requisitos de acessibilidade previstos na legislação. (revogado)
+X - transferir recurso a entidade privada, em razão da prestação de serviços na área de saúde sem a 
+prévia celebração de contrato, convênio ou instrumento congênere, nos termos do parágrafo 
+único do art. 24 da Lei nº 8.080, de 19 de setembro de 1990 (revogado).
+
+XI - nomear cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até 
+o terceiro grau, inclusive, da autoridade nomeante ou de servidor da mesma pessoa 
+jurídica investido em cargo de direção, chefia ou assessoramento, para o exercício de 
+cargo em comissão ou de confiança ou, ainda, de função gratificada na administração 
+pública direta e indireta em qualquer dos Poderes da União, dos Estados, do Distrito 
+Federal e dos Municípios, compreendido o ajuste mediante designações recíprocas;
+•
+Finalidade da norma: punir o nepotismo como um ato de improbidade administrativa
+•
+Presume-se a finalidade especial do artigo 11, § 1º.
+ STF, Súmula vinculante n. 13: “A nomeação de cônjuge, companheiro ou parente em 
+linha reta, colateral ou por afinidade, até o terceiro grau, inclusive, da autoridade 
+nomeante ou de servidor da mesma pessoa jurídica investido em cargo de direção, chefia 
+ou assessoramento, para o exercício de cargo em comissão ou de confiança ou, ainda, de 
+função gratificada na administração pública direta e indireta em qualquer dos Poderes da 
+União, dos Estados, do Distrito Federal e dos Municípios, compreendido o ajuste mediante 
+designações recíprocas, viola a Constituição Federal”. 
+
+Art. 11, § 5º Não se configurará improbidade a mera 
+nomeação ou indicação política por parte dos detentores 
+de mandatos eletivos, sendo necessária a aferição de dolo 
+com finalidade ilícita por parte do agente.
+✓Como compatibilizar essa regra com o inciso XI do artigo 
+11, que tipifica o nepotismo com o ato de improbidade 
+administrativa?
+•
+O próprio STF tem afastado a incidência da súmula vinculante 
+n. 13 dos cargos políticos (ministros, secretários), que 
+poderiam 
+ser 
+providos 
+por 
+parentes 
+da 
+autoridade 
+administrativa, desde que observados qualificação técnica e 
+idoneidade moral.
+•
+Nesses casos, a partir da própria jurisprudência da Suprema 
+Corte, a mera nomeação não faria presumir a finalidade ilícita 
+do ato, afastando, portanto a incidência do artigo 11, XI, da 
+LIA (RE 579.951, Pleno, j. 20.08.2008).
+
+RE 1.133.118 (Tema 1.000)
+ 
+ Caso Concreto em Julgamento:
+Município de Tupã/SP - Lei 4.627/13:
+•
+Permitia nomeação de parentes para cargo de secretário 
+municipal
+•
+TJSP: declarou inconstitucionalidade por afronta à Súmula 
+13 
+•
+STF: maioria tende a reconhecer constitucionalidade da lei 
+municipal
+
+No RE 1.133.118 (Tema 1.000), o STF formou maioria de 6 votos 
+para:
+Tese de Repercussão Geral proposta pelo Ministro Luiz Fux 
+(Relator): "A vedação constante da Súmula Vinculante 13 não se 
+aplica à nomeação de cônjuge, companheiro ou parente em 
+linha reta ou colateral por afinidade até o terceiro grau da 
+autoridade nomeante para cargos de natureza política, desde 
+que preenchidos os requisitos de qualificação técnica e 
+idoneidade moral para o cargo, na forma da lei, vedado o 
+nepotismo cruzado."
+Placar do Julgamento (até 23/10/2025):
+▪
+ A favor da exceção: Luiz Fux, Cristiano Zanin, André 
+Mendonça, Nunes Marques, Alexandre de Moraes, Dias 
+Toffoli.
+▪
+ Contra a exceção: Flávio Dino (único divergente).
+▪
+ Aguardando voto: Cármen Lúcia (ausência justificada).
+
+Categoria
+Aplicação Súmula 
+13
+Natureza Jurídica
+Requisitos
+Exemplos
+Cargos 
+Comissionados
+APLICAÇÃO 
+INTEGRAL 
+(proibição absoluta)
+Administrativa
+Nenhuma exceção 
+permitida
+Assessor, chefe de 
+gabinete, diretor
+Cargos Políticos
+NÃO SE APLICA 
+(exceção 
+jurisprudencial)
+Política/Eminentemente 
+política
+Qualificação técnica, 
+idoneidade moral, 
+sem nepotismo 
+cruzado
+Secretário 
+municipal/estadual, 
+ministro
+Funções 
+Gratificadas
+APLICAÇÃO 
+INTEGRAL
+Administrativa
+Proibição total
+Funções com 
+adicional
+Nepotismo Cruzado
+PROIBIÇÃO 
+ABSOLUTA (todas 
+as categorias)
+Fraude à lei
+Vedação em 
+qualquer hipótese
+Trocas de 
+nomeações entre 
+parentes
+
+BLOCO III
+
+REGIME
+SANCIONATÓRIO
+
+❑FUNDAMENTO LEGAL 
+Art. 12. Independentemente do ressarcimento integral do dano patrimonial, se efetivo, e das 
+sanções penais comuns e de responsabilidade, civis e administrativas previstas na legislação 
+específica, está o responsável pelo ato de improbidade sujeito às seguintes cominações, que 
+podem ser aplicadas isolada ou cumulativamente, de acordo com a gravidade do fato:
+(a) perda dos bens ou valores acrescidos ilicitamente; 
+(b) perda da função pública;
+(c) suspensão dos direitos políticos; 
+(d) multa civil; e 
+(e) proibição de contratar com o poder público ou receber benefícios ou incentivos fiscais ou 
+creditícios, direta ou indiretamente, ainda que por intermédio de pessoa jurídica da qual 
+seja sócio majoritário. 
+
+MODALIDADES DE IMPROBIDADE
+SANÇÕES
+Enriquecimento ilícito 
+(art. 9º) 
+Art. 12, I:  perda dos bens ou valores acrescidos ilicitamente ao 
+patrimônio, perda da função pública, suspensão dos direitos políticos 
+até 14 (catorze) anos, pagamento de multa civil equivalente ao valor do 
+acréscimo patrimonial e proibição de contratar com o poder público 
+ou de receber benefícios ou incentivos fiscais ou creditícios, direta ou 
+indiretamente, ainda que por intermédio de pessoa jurídica da qual 
+seja sócio majoritário, pelo prazo não superior a 14 (catorze) anos;
+Lesão ao erário  
+(art. 10)
+Art. 12, II: perda dos bens ou valores acrescidos ilicitamente ao 
+patrimônio, se concorrer esta circunstância, perda da função pública, 
+suspensão dos direitos políticos até 12 (doze) anos, pagamento de 
+multa civil equivalente ao valor do dano e proibição de contratar com o 
+poder público ou de receber benefícios ou incentivos fiscais ou 
+creditícios, direta ou indiretamente, ainda que por intermédio de 
+pessoa jurídica da qual seja sócio majoritário, pelo prazo não superior 
+a 12 (doze) anos
+Ofensa aos princípios da 
+administração pública 
+(art. 11) 
+Art. 12, III: pagamento de multa civil de até 24 (vinte e quatro) vezes o 
+valor da remuneração percebida pelo agente e proibição de contratar 
+com o poder público ou de receber benefícios ou incentivos fiscais ou 
+creditícios, direta ou indiretamente, ainda que por intermédio de 
+pessoa jurídica da qual seja sócio majoritário, pelo prazo não superior 
+a 4 (quatro) ano
+
+Art. 12 (...) § 9º As sanções previstas neste artigo somente poderão ser 
+executadas após o trânsito em julgado da sentença condenatória.
+✓ Essa regra alcança a medidas de reparação do dano e perdimento dos 
+bens?
+LACP, Art. 14. O juiz poderá conferir efeito suspensivo aos recursos, para 
+evitar dano irreparável à parte.
+
+❑SANÇÕES EM ESPÉCIE:
+A) PERDA DE BENS E VALORES ACRESCIDOS ILICITAMENTE AO PATRIMÔNIO
+•
+Natureza jurídica: medida restitutiva (sanção em sentido genérico).
+•
+Hipóteses de aplicação: art. 9.º e art. 10 (caput e incisos – quando houver 
+enriquecimento do particular).
+•
+Cumulatividade com a reparação do dano.
+•
+Incidirá sobre os bens acrescidos ilicitamente ao patrimônio do agente, bem como 
+sobre seus frutos e produtos.
+•
+Impossibilidade de restituição: conversão em perdas e danos.
+
+B) RESSARCIMENTO INTEGRAL DO DANO PATRIMONIAL, SE EFETIVO
+•
+Natureza jurídica: “medida reparatória” (CC, arts. 186 e 927).
+•
+Hipóteses de aplicação: arts. 9.º e 11 (quando houver) e art. 10 
+(sempre)
+•
+Dano patrimonial: o ressarcimento alcança a parcela não econômica 
+do patrimônio público. 
+ 
+Ex.: agente público que recebe propina para autorizar a alteração 
+ilegal da fachada de um bem tombado.
+
+CÁLCULO DO VALOR DO DANO
+Art. 18, § 3º. Para fins de apuração do valor do ressarcimento, deverão ser 
+descontados os serviços efetivamente prestados (art. 18, § 3º).
+▪
+Tal regra encampou a jurisprudência do STJ: “Nas ações de improbidade 
+administrativa, é indevido o ressarcimento ao erário de valores gastos com 
+contratações, ainda que ilegais, quando efetivamente houve contraprestação dos 
+serviços, sob pena de enriquecimento ilícito da Administração”. 
+Julgados: AgInt no REsp 1747230/PR, Rel. Ministro HERMAN BENJAMIN, SEGUNDA TURMA, julgado 
+em 02/03/2021, DJe 16/08/2021; AgInt no REsp 1879061/CE, Rel. Ministro GURGEL DE FARIA, 
+PRIMEIRA TURMA, julgado em 28/06/2021, DJe 03/08/2021; AgInt no AREsp 798081/RJ, Rel. Ministro 
+NAPOLEÃO NUNES MAIA FILHO, PRIMEIRA TURMA, julgado em 01/12/2020, DJe 09/12/2020; EDcl 
+no AgInt no AREsp 1585674/SP, Rel. Ministra ASSUSETE MAGALHÃES, SEGUNDA TURMA, julgado 
+em 19/10/2020, Dje 23/10/2020; AgInt no REsp 1451163/PR, Rel. Ministro SÉRGIO KUKINA, PRIMEIRA 
+TURMA, julgado em 05/06/2018, DJe 11/06/2018; AgRg no AgRg no REsp 1288585/RJ, Rel. Ministro 
+OLINDO MENEZES (DESEMBARGADOR CONVOCADO DO TRF 1ª REGIÃO), PRIMEIRA TURMA, 
+julgado em 16/02/2016, Dje 09/03/2016 (vide Informativo de Jurisprudência N. 482).
+
+✓ Para fins de cálculo do valor do dano, incidem correção 
+monetária e juros de mora? Qual é o termo de início?
+• Valores devidos pelo agente ímprobo: natureza jurídica civil.
+CC, Art. 398. Nas obrigações provenientes de ato ilícito, considera-se o
+devedor em mora, desde que o praticou.
+STJ, súmula 54: Os juros moratórios fluem a partir do evento danoso, em
+caso de responsabilidade extracontratual.
+STJ, súmula 43: Incide correção monetária sobre dívida por ato ilícito a
+partir da data do efetivo prejuízo. 
+
+Art. 12, § 6º Se ocorrer lesão ao patrimônio público, a reparação do dano a que se 
+refere esta Lei deverá deduzir o ressarcimento ocorrido nas instâncias criminal, 
+civil e administrativa que tiver por objeto os mesmos fatos.
+▪
+Finalidade da norma: evitar o enriquecimento sem causa por parte do ente 
+lesado
+▪
+Esse controle, a nosso sentir, deve ser feito na fase de cumprimento da sentença
+▪
+Pela autonomia das instâncias, revela-se perfeitamente possível a coexistência de 
+diversos títulos executivos – um referente à ação de improbidade administrativa, 
+outro referente ao processo administrativo de responsabilização (inscrição de 
+dívida ativa) e outro referente ação penal – que determinam o ressarcimento ao 
+erário e se referem ao mesmo fato.
+✓Nesses casos, o que fazer para que não haja enriquecimento sem causa por parte 
+da Fazenda Pública?    
+
+BLOCO IV
+
+
+CC, art. 942. Os bens do responsável pela ofensa ou violação do direito de outrem ficam 
+sujeitos à reparação do dano causado; e, se a ofensa tiver mais de um autor, todos 
+responderão solidariamente pela reparação.
+a) Se o ilícito foi praticado por mais de uma pessoa, cada um dos agentes responsáveis 
+pela prática do ato de improbidade deverá responder nos limites da sua culpabilidade e 
+nos termos da conduta praticada.
+b) Nos casos de concurso de agentes, a solidariedade não se presume, devendo haver 
+comprovação de atuação conjunta e com unidade de desígnios para que os infratores 
+sejam responsabilizados solidariamente ao ressarcimento do dano. 
+c)
+O art. 17-C, § 2º da LIA exige, assim, a individualização das condutas de cada réu, não 
+sendo admitida a responsabilização por ações ou omissões para as quais não tiver 
+concorrido.
+
+SUPERIOR TRIBUNAL DE JUSTIÇA
+O veto à solidariedade contido no art. 17-C, § 2º, da Lei 8.429/1992 deve ser interpretado
+restritivamente às hipóteses em que, após a análise das participações dos réus, seja viável ao julgador
+delimitar a responsabilidade de cada um nos danos a serem ressarcidos. Havendo, no entanto,
+participações de mesma intensidade entre todos os réus, não sendo possível precisar o quanto dos
+danos se imputa a cada um deles, senão que são eles causadores do dano em sua integralidade, incide
+na espécie a norma contida no caput pela reparação e no parágrafo único do art. 942 do Código Civil, a
+qual estabelece que, "se a ofensa tiver mais de um autor, todos responderão solidariamente " (AgInt no
+Ag em REsp n. 1485464 – SP, 1ª Turma, rel. Min. Paulo Sérgio Domingues, j. 8.04.2025).
+
+Caso: “MÁFIA DA CDHU” 
+Engenheiro que falseou a medição 
+de parte das casas construídas.
+ 
+
+A QUESTÃO DO DANO MORAL
+❑Antes da reforma:
+•
+art. 5º, X, da CF; art. 1.° da LACP; arts. 5º e 12 da LIA. 
+•
+Caracterização: 
+(i) desprestígio causado à entidade pública (Ex: caso Jorgina de Freitas - desvio de 
+milhões de reais do INSS – ofensa à honra objetiva da autarquia); 
+ou
+(ii) sentimento de desapreço que afeta negativamente toda a coletividade (dano 
+moral coletivo). Ex.: contratação sem concurso público (AgInt no AREsp 538308/SP, 
+1ª T., j. 31.08.2020)
+
+PROCESSUAL CIVIL E ADMINISTRATIVO. IMPROBIDADE ADMINISTRATIVA. AÇÃO CIVIL 
+PÚBLICA. DIVERGÊNCIA CARACTERIZADA. PREVALÊNCIA DO ENTENDIMENTO DO 
+ACÓRDÃO PARADIGMA. CABÍVEL A EVENTUAL CONDENAÇÃO EM DANOS MORAIS 
+COLETIVOS 
+NAS 
+AÇÕES 
+EM 
+QUE 
+SE 
+DISCUTAM 
+ATOS 
+DE 
+IMPROBIDADE 
+ADMINISTRATIVA, DESDE QUE CONFIGURADOS OS SEUS RESPECTIVOS REQUISITOS 
+(STJ, EDv nos EAREsp 478836, 1ª Seção, 24.02.2021).
+JURISPRUDÊNCIA DO STJ
+✓Reverte em proveito de quem?
+Julgados: REsp 1940837/RJ, Rel. Ministro HERMAN BENJAMIN, SEGUNDA TURMA, julgado em 
+24/08/2021, DJe 13/12/2021; EDv nos EAREsp 478386/DF, Rel. Ministro FRANCISCO FALCÃO, 
+PRIMEIRA SEÇÃO, julgado em 10/02/2021, DJe 24/02/2021; AgInt no AREsp 538308/SP, Rel. Ministro 
+SÉRGIO KUKINA, PRIMEIRA TURMA, julgado em 31/08/2020, DJe 04/09/2020; AREsp 1595424/MG 
+(decisão monocrática), Rel. Ministro MANOEL ERHARDT (DESEMBARGADOR CONVOCADO DO 
+TRF5), PRIMEIRA TURMA, julgado em 29/09/2021, publicado em 30/09/2021.
+
+❑Pós reforma - há 2 entendimentos:
+1)
+Não cabe dano moral coletivo: Luis Manoel Gomes Junior e Rogerio Favreto
+•
+Fundamentos: (i) revogação do artigo 5º; (ii) nova redação do artigo 12 fala em dano patrimonial; (iii) 
+natureza exclusivamente repressiva da AIA (art. 17-D).
+2)
+Cabe dano moral coletivo: Fernando Gajardoni, Hermes Zanetti, Daniel Assumpção e Cassio 
+Scarpinela
+•
+Fundamentos: (i) aplicação do microssistema de tutela coletiva; (ii) tramitando a LIA sob o rito 
+ordinário do CPC, não haveria óbices para a cumulação de pedidos numa mesma demanda; (iii) 
+mesmo no processo penal, admite-se a condenação por dano moral.
+•
+STF - ADI 7042-MC/DF: na decisão, o Ministro também ressaltou a natureza civil da ação de 
+improbidade administrativa, fazendo referência à jurisprudência da Corte no sentido de que referida 
+ação é uma espécie de ação civil pública, porquanto voltada à tutela de interesse difuso (Patrimônio 
+Público). Identifica-se, neste particular, um importante referencial hermenêutico: a ação de 
+improbidade tem natureza cível e integra o microssistema de tutela coletiva, por imperativo 
+constitucional.
+
+▪Natureza predominantemente repressiva da AIA é empecilho?
+i.
+O art. 387, IV, do Código de Processo Penal, é claro ao autorizar ao juiz criminal fixar valor mínimo 
+para reparação dos danos causados pela infração, considerando os prejuízos sofridos pelo ofendido. 
+Nos casos de violência contra a mulher praticados no âmbito doméstico e familiar, por exemplo, a 3ª 
+Seção do STJ consolidou o entendimento é possível a fixação de valor mínimo indenizatório a título 
+de dano moral, desde que haja pedido expresso da acusação ou da parte ofendida, ainda que não 
+especificada a quantia e independentemente de instrução probatória.
+ii.
+No julgamento da ação penal 1.025, referente a crimes de corrupção e lavagem de dinheiro 
+praticados pelo ex-Presidente da República Fernando Collor de Mello, o Supremo Tribunal Federal 
+(STF), por maioria de votos, passou a admitir a indenização por dano moral coletivo no processo 
+criminal.  Na oportunidade, a Suprema Corte assentou que a prática de ato ilícito, com grave ofensa à 
+moralidade pública, ou com desrespeito aos princípios de observância obrigatória no âmbito da 
+administração pública, com a intenção de satisfazer interesses pessoais, em flagrante violação às 
+expectativas de toda a sociedade brasileira, enseja a responsabilidade civil dos envolvidos pelo dano 
+moral coletivo. Em sentido semelhante: STJ, REsp 2.018.442-RJ, 5ª Turma. 
+
+LIA, Art. 8° O sucessor ou o herdeiro daquele que causar dano ao erário ou que se 
+enriquecer ilicitamente estão sujeitos apenas à obrigação de repará-lo até o limite 
+do valor da herança ou do patrimônio transferido.
+CF, art. 5º, XLV . “nenhuma pena passará da pessoa do condenado, podendo a 
+obrigação de reparar o dano e a decretação do perdimento de bens ser, nos termos 
+da lei, estendidas aos sucessores e contra eles executadas, até o limite do valor do 
+patrimônio transferido”;
+Art. 18. A sentença que julgar procedente a ação fundada nos arts. 9º e 10 desta Lei 
+condenará ao ressarcimento dos danos e à perda ou à reversão dos bens e valores 
+ilicitamente adquiridos, conforme o caso, em favor da pessoa jurídica prejudicada 
+pelo ilícito.
+
+• Natureza jurídica: “sanção em sentido estrito, de natureza pecuniária”
+• Hipóteses de aplicação: arts. 9.º, 10 e 11 da LIA
+• Não se transmite aos sucessores. 
+Modalidade de improbidade
+Pós-reforma
+Artigo 9º
+Equivalente ao valor do acréscimo patrimonial
+Artigo 10
+Equivalente ao valor do dano
+Artigo 11
+Até 24 vezes o valor da remuneração percebida pelo 
+agente 
+C)  MULTA CIVIL
+
+▪
+Majoração da multa até o dobro 
+Art. 12, § 2º A multa pode ser aumentada até o dobro, se o juiz considerar que, em virtude 
+da situação econômica do réu, o valor calculado na forma dos incisos I, II e III 
+do caput deste artigo é ineficaz para reprovação e prevenção do ato de improbidade
+▪
+Atos de improbidade administrativa de menor potencial ofensivo  
+Art. 12 (...) § 5º No caso de atos de menor ofensa aos bens jurídicos tutelados por esta Lei, 
+a sanção limitar-se-á à aplicação de multa, sem prejuízo do ressarcimento do dano e da 
+perda dos valores obtidos, quando for o caso, nos termos do caput deste artigo.
+(i)
+conceito jurídico indeterminado: insegurança jurídica e risco de tratamento desigual;
+(ii)
+reforça o caráter repressivo da LIA: o juiz não pode condenar o réu apenas à reparação 
+do dano;
+   
+
+BLOCO V
+
+D) Perda da função pública:
+•
+Natureza jurídica: “sanção em sentido estrito, de natureza político-administrativa”.
+•
+Hipóteses de aplicação: arts. 9.º e 10  (não se aplica mais ao artigo 11).  
+✓Alcança qualquer função exercida pelo agente ao tempo do trânsito em julgado?
+❖ Pré-reforma:
+Entendimento consolidado na 1ª Seção do STJ: “a sanção em tela incide sobre toda e 
+qualquer função pública que esteja sendo exercida pelo agente ao tempo do trânsito 
+em julgado da sentença condenatória, mesmo que diferente da exercida à época em 
+que praticou o ato ímprobo”. (Rel. para o acórdão Min. Francisco Falcão, EREsp 
+1.701.967, j. 09.09.2020)
+
+❖ Pós-reforma:
+Art. 12, § 1º A sanção de perda da função pública, nas hipóteses dos incisos I e II 
+do caput deste artigo, atinge apenas o vínculo de mesma qualidade e natureza que o 
+agente público ou político detinha com o poder público na época do cometimento da 
+infração, podendo o magistrado, na hipótese do inciso I do caput deste artigo, e em 
+caráter 
+excepcional, 
+estendê-la 
+aos 
+demais 
+vínculos, 
+consideradas 
+as 
+circunstâncias do caso e a gravidade da infração.
+▪
+Regra: alcança apenas a função exercida pelo agente público ao tempo da prática do 
+ato de improbidade administrativa.  
+▪
+Exceção: na hipótese do inciso I do caput deste artigo, e em caráter excepcional, 
+poderá o juiz estendê-la aos demais vínculos, consideradas as circunstâncias do 
+caso e a gravidade da infração.
+❖Suspensão dos efeitos da norma (ADI 7236 MC / DF - DISTRITO FEDERAL, 
+MEDIDA CAUTELAR, Rel. Min. ALEXANDRE DE MORAES, j. 27/12/2022). 
+
+✓
+Alcança os aposentados? 
+1)
+Sim. Aposentadoria é mera continuidade da função pública (STF, 1ª Turma, Ag. Reg. 
+no RE com agravo 1.321.655/SP, j. 23.08.2021);
+2)
+Não. Falta de previsão na LIA (STJ, 1ª Seção, EResp 1496347-ES, j. 26.02.2021).
+❖Registre-se, contudo, que a Primeira Seção do Superior Tribunal do Justiça, 
+revisitando esse tema, em consonância com a decisão da Primeira Turma do Supremo 
+Tribunal Federal acima referida, decidiu que é possível a conversão da pena de perda 
+de cargo público em cassação de aposentadoria na fase de cumprimento de sentença 
+de ação por improbidade administrativa (Processo em segredo de justiça, rel. Min. 
+Paulo Sérgio Domingues, 1ª Seção, j. 2.10.2025 (Informativo STJ n. 870).
+❖ É correto afirmar, portanto, que tanto o STF quanto o STJ admitem a conversão da 
+pena de perda da função pública em cassação de aposentadoria na fase de 
+cumprimento de sentença de ação por improbidade administrativa. 
+
+✓
+Pode ser aplicada aos agentes políticos?
+•
+Deputados e Senadores (art. 55 da CF); deputados estaduais (art. 27, § 1º, 
+da CF)  -  se aplicada a suspensão, contudo, vale a regra do 55, § 3º, da CF). 
+•
+Chefes dos Executivos Estaduais e Municipais, vereadores e demais 
+agentes políticos.
+•
+Membros vitalícios: MP, da Magistratura e Tribunal de Contas.
+(MP: STJ: REsp 1.191.613/MG)
+
+E) SUSPENSÃO DOS DIREITOS POLÍTICOS
+• Hipóteses de aplicação: artigos 9º e 10 da
+LIA (não se aplica ao artigo 11)
+• Aplicação: deve constar expressamente da
+sentença
+(não
+é
+efeito
+automático
+da
+condenação definitiva).
+• Execução: justiça Comum comunica o trânsito
+em julgado dessa decisão à Justiça Eleitoral,
+para fins de cancelamento da inscrição
+eleitoral.
+• Ausência de limite mínimo
+Modalidade de 
+Improbidade
+Pós-reforma
+Artigo 9º
+Até 14 anos 
+Artigo 10
+Até 12 anos
+Artigo 11
+Não incide
+
+DETRAÇÃO DA PENA DE SUSPENSÃO DOS DIREITOS POLÍTICOS
+Art. 12, (...) § 10. Para efeitos de contagem do prazo da sanção de suspensão dos direitos 
+políticos, computar-se-á retroativamente o intervalo de tempo entre a decisão colegiada e o 
+trânsito em julgado da sentença condenatória.
+▪Decisão colegiada          Trânsito em julgado.
+LC 64/1990, Art. 1º São inelegíveis:
+I - para qualquer cargo: 
+(...)
+l) os que forem condenados à suspensão dos direitos políticos, em decisão transitada em julgado ou 
+proferida por órgão judicial colegiado, por ato doloso de improbidade administrativa que importe, 
+concomitantemente, na parte dispositiva da decisão, lesão ao patrimônio público e enriquecimento 
+ilícito, desde a condenação por órgão colegiado até o transcurso do prazo de 8 (oito) anos;     
+(Redação dada pela Lei Complementar nº 219, de 2025)
+
+• SUSPENÇÃO DOS EFEITOS DA REGRA (ADI
+7236 MC / DF - DISTRITO FEDERAL, MEDIDA
+CAUTELAR, Rel. Min. ALEXANDRE DE MORAES,
+j. 27/12/2022).
+• FUNDAMENTO:
+trata-se
+de
+regra
+inconstitucional. Ao permitir que o tempo de
+inelegibilidade provisória (art. 1º. I, “L”, da LC
+64/90)
+seja
+contado
+retroativamente
+e
+subtraído do tempo da pena de suspensão dos
+direitos políticos, acaba criando uma espécie
+de detração desta última, confundindo a
+essência
+e
+os
+fundamentos
+de
+institutos
+distintos e que se complementam.
+
+F) proibição de contratar com o poder 
+público ou de receber benefícios ou 
+incentivos fiscais ou creditícios
+▪
+Natureza jurídica: “sanção em sentido 
+estrito, de natureza administrativa”
+▪
+Hipóteses 
+de 
+aplicação: 
+todas 
+as 
+modalidades (artigos 9º, 10 e 11)
+▪
+Alcance subjetivo: atinge não só o agente 
+ímprobo, mas também a pessoa jurídica 
+da qual ele seja sócio majoritário.
+
+▪TAL SANÇÃO TRANSCENDE O ÂMBITO DO ENTE LESADO?
+Art. 12, (...) § 4º Em caráter excepcional e por motivos relevantes devidamente  
+justificados, a sanção de proibição de contratação com o poder público pode extrapolar 
+o ente público lesado pelo ato de improbidade, observados os impactos econômicos e 
+sociais das sanções, de forma a preservar a função social da pessoa jurídica, conforme 
+disposto no § 3º deste artigo.
+Modalidade de improbidade
+Pós-reforma
+Artigo 9º
+Até 14 anos 
+Artigo 10
+Até 12 anos
+Artigo 11
+Até 4 anos
+
+PRINCÍPIO DA PRESERVAÇÃO DA EMPRESA
+Art. 12, (...) § 3º Na responsabilização da pessoa jurídica, deverão ser considerados os efeitos econômicos e 
+sociais das sanções, de modo a viabilizar a manutenção de suas atividades.
+➢Positivação do princípio da preservação da empresa:
+a)
+Desenvolvimento social e econômico.
+b)
+Geração de postos de trabalho.
+c)
+Produção e distribuição de riquezas              receita                políticas públicas para efetivação de DF.    
+▪Pragmatismo jurídico:
+A diretriz fixada no § 3º do art. 12 não autoriza o juiz a deixar de aplicar as sanções da LIA em razão da 
+função social da empresa, mas sim a dosá-las sob o influxo das consequências econômicas e sociais 
+da sua decisão. Em qualquer hipótese, exige-se a punição pelas práticas ilícitas. Sem embargo, a 
+relevância econômica, tecnológica e social das empresas conduziu ao reconhecimento de que o 
+sancionamento necessário não deve conduzir à sua extinção. Isto é, as sanções devem ser aptas a 
+punir os responsáveis, compensar os danos provocados e assegurar a continuidade da empresa.
+
+landolfosouza@mpsp.mp.brr
+CONTATO
+@LandolfoAndrade
+Landolfo Andrade
+MUITO OBRIGADO !

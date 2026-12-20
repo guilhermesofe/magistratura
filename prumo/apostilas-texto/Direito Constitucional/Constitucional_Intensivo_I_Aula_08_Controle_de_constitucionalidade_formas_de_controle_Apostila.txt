@@ -1,0 +1,848 @@
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+MARCELO NOVELINO  
+DIREITO CONSTITUCIONAL  
+AULA 8 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Tema: Teoria geral do controle de constitucionalidade (continuação) 
+ 
+Sumário 
+• 
+Formas de controle de constitucionalidade 
+• 
+Quanto ao momento  
+• 
+Quanto à competência jurisdicional  
+• 
+Quanto à finalidade do controle jurisdicional. 
+• 
+Controle concentrado-abstrato 
+• 
+Aspectos introdutórios 
+• 
+Legitimidade ativa 
+ 
+ 
+Bloco 1 
+4. Formas de controle de constitucionalidade 
+4.1) Quanto ao momento  
+4.2) Quanto à competência jurisdicional  
+4.3) Quanto à finalidade do controle jurisdicional. 
+
+2 
+www.g7juridico.com.br 
+ 
+ 
+4.1. Quanto ao momento 
+ 
+• 
+Preventivo: refere-se ao controle feito para prevenir lesão à CF. Este controle é feito antes, de modo 
+a evitar que haja lesão. 
+• 
+Repressivo: refere-se ao controle feito depois que já houve a lesão à CF (quando o ato já foi publicado).  
+ 
+O STF admite a publicação superveniente, se ela ocorrer antes do início do julgamento. 
+ 
+Esses dois tipos de controle podem ser feitos por todos os Poderes: Executivo, Legislativo e Judiciário. O que 
+muda é apenas a função prioritária que cada Poder tem nesses controles.  
+ 
+I - Poder Legislativo 
+a) Preventivo 
+Na aula passada, vimos que o Poder Legislativo exerce o controle preventivo de 3 formas: CCJ, Plenário ou 
+delegação atípica. 
+ 
+• 
+Delegação atípica: é uma espécie de delegação feita pelo Congresso Nacional ao Presidente da 
+República para que este elabore a lei delegada. Neste caso, o Presidente solicita ao Congresso uma 
+delegação para elaborar lei sobre determinado tema e, posteriormente, o Congresso analisa e aprova 
+(ou não) a lei criada. Trata-se, portanto, de controle feito antes de ocorrer uma lesão à CF/1988. 
+ 
+Continuação: 
+ 
+II - Poder Executivo:  
+• 
+Veto  
+ 
+Existem duas espécies de veto:  
+1º) político: ocorre quando o Chefe do Executivo entende que o projeto de lei é contrário ao interesse público.  
+ 
+2º) jurídico: ocorre quando o Chefe do Executivo entende que o projeto de lei é incompatível com a 
+Constituição Federal. Neste caso, há uma análise jurídica. 
+
+3 
+www.g7juridico.com.br 
+ 
+ 
+ 
+• 
+O exercício do controle preventivo pelo Chefe do Poder Executivo somente ocorre no veto jurídico. 
+ 
+CF, art. 66, § 1º: “Se o Presidente da República considerar o projeto, no todo ou em parte, inconstitucional ou 
+contrário ao interesse público, vetá-lo-á total ou parcialmente, no prazo de quinze dias úteis, contados da data 
+do recebimento, e comunicará, dentro de quarenta e oito horas, ao Presidente do Senado Federal os motivos 
+do veto”. 
+ 
+III - Poder Judiciário: 
+O controle preventivo é exercido pelo Poder Judiciário apenas de modo excepcional. A única hipótese de 
+controle preventivo é o mandado de segurança impetrado por parlamentar quando inobservado o devido 
+processo legislativo constitucional.  
+ 
+Observações: 
+• 
+Apenas o parlamentar que participa efetivamente do processo legislativo possui direito público 
+subjetivo à observância do processo legislativo. Se tal processo não for observado, o parlamentar terá 
+um direito líquido e certo violado. Assim sendo, ele poderá impetrar o mandado de segurança. 
+• 
+O parlamentar deve estar efetivamente participando do processo legislativo. Exemplo: se o projeto 
+de lei está em tramitação na Câmara dos Deputados, um senador não pode impetrar o mandado de 
+segurança. 
+• 
+O exemplo clássico de atuação do Poder Judiciário nessas hipóteses é quando há violação ao art. 60, 
+§4º da CF. 
+ 
+Exemplo: Amaral Neto apresentou uma proposta de emenda à CF/1988 prevendo um plebiscito para discutir 
+a pena de morte no caso de alguns crimes. Quando a PEC foi apresentada,  Sandra Starling, que era deputada 
+do PT, impetrou um MS afirmando que a CF/1988 veda a pena de morte e é cláusula pétrea, portanto, uma 
+emenda constitucional não poderia prever um plebiscito para deliberar sobre este tema. A deputada invocou 
+o direito público subjetivo dela enquanto parlamentar de não participar da PEC em questão, já que o processo 
+legislativo não estava sendo observado pelo Congresso Nacional. 
+ 
+Observação: 
+
+4 
+www.g7juridico.com.br 
+ 
+Imagine que o parlamentar impetra o mandado de segurança e, antes do julgamento da ação, ele perde o 
+mandato. Neste caso, por ser um direito público subjetivo do parlamentar, o mandado de segurança será 
+extinto sem julgamento de mérito por perda do objeto (perda superveniente da legitimidade). 
+• 
+Este procedimento é diferente do adotado na ADI proposta por partido político com representação 
+no Congresso Nacional. Neste caso, mesmo que o partido político perca o seu representante após a 
+propositura da ação, esta prossegue até o julgamento final. Isso porque, nessa situação, o que está 
+em jogo é a supremacia da Constituição e não direito público subjetivo. 
+ 
+STF - MS 31.816-MC/DF: “Devido processo legislativo. Controle judicial. Cabimento. Legitimidade ativa ad 
+causam exclusiva do parlamentar em exercício. Mandado de segurança conhecido. Limites constitucionais ao 
+poder de deliberação legislativa acerca do veto presidencial. Art. 66, §§ 4º e 6º, da CF/88. Sobrestamento das 
+demais proposições até a deliberação do veto pendente. possibilidade.” 
+ 
+STF – MS 27.971/DF: EMENTA: [...] PERDA SUPERVENIENTE, PELO IMPETRANTE, DE SUA CONDIÇÃO POLÍTICO-
+JURÍDICA DE PARLAMENTAR. IMPOSSIBILIDADE DE PROSSEGUIMENTO DA AÇÃO MANDAMENTAL. 
+LEGITIMAÇÃO ATIVA “AD CAUSAM” QUE DEVE ESTAR PRESENTE, JUNTAMENTE COM AS DEMAIS CONDIÇÕES 
+DA AÇÃO, NO MOMENTO DA RESOLUÇÃO DO LITÍGIO (CPC, ART. 462)...”. 
+ 
+b) Repressivo 
+Os três poderes podem exercer o controle repressivo (Executivo, Legislativo e Judiciário), assim como no 
+controle preventivo. O que muda entre ambos os tipos de controle é apenas a primazia: enquanto no controle 
+preventivo prevalece a atuação do Poder Legislativo e do Poder Executivo; no controle preventivo, prevalece 
+a atuação do Poder Judiciário. 
+ 
+O Poder Legislativo exerce o controle repressivo em duas situações: 
+ 
+1ª) CF, art. 49, V– Este dispositivo atribui ao Congresso Nacional a competência exclusiva para sustar atos 
+normativos do Poder Executivo que exorbitem o poder regulamentar ou que exorbitem os limites da 
+delegação legislativa. 
+ 
+CF, art. 49, V: “É da competência exclusiva do Congresso Nacional: 
+(...) 
+
+5 
+www.g7juridico.com.br 
+ 
+V - sustar os atos normativos do Poder Executivo que exorbitem do poder regulamentar ou dos limites de 
+delegação legislativa”. 
+2º) CF, art. 62 (Medida Provisória): 
+ 
+CF, art. 62: “Em caso de relevância e urgência, o Presidente da República poderá adotar medidas provisórias, 
+com força de lei, devendo submetê-las de imediato ao Congresso Nacional”. 
+ 
+A medida provisória produz eficácia desde a sua edição. Por ter eficácia imediata, caso ela seja incompatível 
+com a constituição, assim que produzida, a constituição já está sendo violada. Portanto, caso o Congresso 
+entenda que a medida provisória é incompatível com a constituição, poderá rejeitá-la. 
+ 
+O Congresso Nacional pode analisar três aspectos em relação à medida provisória:  
+• 
+Se a medida provisória observou requisitos constitucionais (relevância e urgência). 
+• 
+Se a matéria pode ser veiculada por medida provisória. 
+• 
+Verificar se a MP trata do assunto de maneira compatível com a CF/1988. 
+ 
+CF, art. 49, V: “É da competência exclusiva do Congresso Nacional: 
+(...) 
+V - sustar os atos normativos do Poder Executivo que exorbitem do poder regulamentar ou dos limites de 
+delegação legislativa”. 
+ 
+Questão: O decreto legislativo, elaborado pelo Congresso Nacional para sustar uma lei delegada ou decreto 
+regulamentar, pode ser objeto de ADI?  
+Sim. Segundo o STF, o decreto legislativo que suspende ato normativo também tem caráter normativo. Desse 
+modo, ele também pode ser objeto de controle abstrato. 
+ 
+Precedente:  
+ADI 748/RS: “O decreto legislativo, editado com fundamento no art. 49, V, da Constituição Federal, não se 
+desveste dos atributos tipificadores da normatividade pelo fato de limitar-se, materialmente, a suspensão de 
+eficácia de ato oriundo do poder executivo. Também realiza função normativa o ato estatal que exclui, 
+extingue ou suspende a validade ou a eficácia de uma outra norma jurídica. A eficácia derrogatória ou inibitória 
+das conseqüências jurídicas dos atos estatais constitui um dos momentos concretizadores do processo 
+
+6 
+www.g7juridico.com.br 
+ 
+normativo.” 
+ 
+4ª) Tribunal de Contas 
+O Tribunal de Contas não é subordinado nem pertence ao Poder Legislativo. Ele é um órgão auxiliar do Poder 
+Legislativo (razão de poder exercer este controle). 
+ 
+Súmula 347, STF: “O Tribunal de Contas, no exercício de suas atribuições, pode apreciar a constitucionalidade 
+das leis e dos atos do Poder Público”. 
+ 
+• 
+O Tribunal de Contas não pode declarar uma lei inconstitucional, ou seja, ele não pode realizar o 
+controle abstrato, mas ele pode, no exercício de suas atribuições, afastar a aplicação de uma lei que 
+seja incompatível com a CF/1988. 
+ 
+Questão: A Súmula 347 do STF está superada? 
+STF – MS 35.410/DF: “Ementa: 1. O Tribunal de Contas da União, órgão sem função jurisdicional, não pode 
+declarar a inconstitucionalidade de lei federal com efeitos erga omnes e vinculantes no âmbito de toda a 
+Administração Pública Federal. 2. Decisão do TCU que acarretou o total afastamento da eficácia dos §§ 2º e 
+3º dos artigos 7º e 17 da Medida Provisória 765/2016, convertida na Lei 13.464/2017, no âmbito da 
+Administração Pública Federal. [...] 3. Impossibilidade de o controle difuso exercido administrativamente pelo 
+Tribunal de Contas trazer consigo a transcendência dos efeitos, de maneira a afastar incidentalmente a 
+aplicação de uma lei federal, não só para o caso concreto, mas para toda a Administração Pública Federal, 
+extrapolando os efeitos concretos e interpartes e tornando-os erga omnes e vinculantes.” 
+ 
+O professor destaca que a Súmula 347 do STF não foi superada. O STF afirmou que o TC não pode exercer o 
+controle de constitucionalidade em abstrato e nem com efeitos erga omnes e vinculante. Entretanto, o STF 
+não disse que o TC não pode exercer controle de constitucionalidade no exercício de suas atribuições para 
+afastar a aplicação de uma lei que seja incompatível com a CF/1988. 
+ 
+Bloco 2 
+ 
+Em 2023, houve uma decisão que afastou completamente qualquer dúvida em relação à possibilidade de 
+controle feito pelo TCU, CNMP ou CNJ. 
+
+7 
+www.g7juridico.com.br 
+ 
+ 
+- STF – MS 25.888/DF (22.8.2023): Jurisprudência desta Corte quanto à apreciação de questões constitucionais 
+pelo Conselho Nacional de Justiça e Conselho Nacional do Ministério Público. O tratamento de questões 
+constitucionais, por parte de um Tribunal de Contas, observa a finalidade de reforçar a normatividade 
+constitucional. Da Corte de Contas espera-se a postura de cobrar da administração pública a observância da 
+Constituição, mormente mediante a aplicação dos entendimentos exarados pelo Supremo Tribunal Federal 
+em matérias relacionadas ao controle externo.... 
+[...] 5. Súmula 347 do Supremo Tribunal Federal: compatibilidade com a ordem constitucional de 1988: o 
+verbete confere aos Tribunais de Contas – caso imprescindível para o exercício do controle externo – a 
+possibilidade de afastar (incidenter tantum) normas cuja aplicação no caso expressaria um resultado 
+inconstitucional (seja por violação patente a dispositivo da Constituição ou por contrariedade à jurisprudência 
+do Supremo Tribunal Federal sobre a matéria). Inteligência do enunciado, à luz de seu precedente 
+representativo (...).  
+ 
+Pressupostos: 
+1) Fiscalização incidental e de efeitos circunscritos ao caso concreto. 
+2) Enfrentamento da constitucionalidade da norma deve ser imprescindível ao exercício do controle externo 
+e como reforço à guarda da constituição. 
+3) Inconstitucionalidade deve ser patente. 
+• 
+Se há dúvida, deve prevalecer a presunção de constitucionalidade da lei. 
+ 
+II - Poder Executivo 
+O Chefe do Executivo pode negar cumprimento a uma lei que considere inconstitucional. 
+ 
+Isso ocorre porque o Chefe do Executivo, antes de estar vinculado a uma lei, está vinculado à CF/1988. 
+ 
+Atenção: Para o Chefe do Executivo poder negar cumprimento a uma lei que considere inconstitucional, ele 
+deverá motivar o seu ato e dar publicidade a ele. 
+Assim, o chefe do Poder Executivo deve expor as razões pelas quais considera a lei inconstitucional e, além 
+disso, deve dar publicidade a este ato (geralmente, por meio de um decreto). 
+ 
+Exemplo: na época do “Apagão”, após a edição da MP por Fernando Henrique Cardoso, o governador de MG 
+
+8 
+www.g7juridico.com.br 
+ 
+(Itamar Franco) negou cumprimento da lei por considerá-la inconstitucional. 
+ 
+O professor destaca que a negativa de cumprimento de uma lei pode ocorrer até haver a manifestação pelo 
+STF. 
+ 
+Observação: 
+Existe uma controvérsia na doutrina sobre a possibilidade (ou não) de, após a CF/1988, ser possível a negativa 
+de cumprimento de uma lei pelo Chefe do Poder Executivo.  
+1ª Posição: A controvérsia citada advém do fato de que, após a CF/1988, várias autoridades passaram a ter 
+legitimidade para propor ações de controle de constitucionalidade, dentre elas: o Presidente da República e 
+os governadores de estado. Diante disso, parte da doutrina sustenta que, se o Presidente da República e os 
+governadores podem propor uma ADI, não se justifica que eles neguem cumprimento a uma lei que 
+considerem inconstitucional. Neste caso, de acordo com esse entendimento, eles deveriam se direcionar ao 
+STF. 
+ 
+2ª Posição: Gilmar Mendes defende que, após a Constituição de 1988, é possível a negativa de cumprimento, 
+mas, por uma questão de coerência, o Chefe do Executivo deve, concomitantemente, ajuizar ADI no STF. 
+ 
+3ª Posição – Mesmo após Constituição de 1988, o Chefe do Executivo pode negar cumprimento a uma lei. 
+Trata-se de posição do STF e do STJ. 
+ 
+III- Poder Judiciário 
+Precipuamente, é o Poder Judiciário que exerce o controle repressivo. Os poderes Executivo e Legislativo 
+somente exercerão o controle repressivo de forma excepcional.  
+ 
+O Poder Judiciário exerce o controle repressivo de dois modos: por meio de um único órgão (controle 
+concentrado) ou por meio de todos os seus órgãos (controle difuso). 
+ 
+4.2. Quanto à competência jurisdicional  
+Os controles de constitucionalidade concentrado e difuso somente podem ser realizados por órgãos 
+jurisdicionais.  
+ 
+
+9 
+www.g7juridico.com.br 
+ 
+a) Difuso (aberto) 
+É aquele que pode ser exercido por qualquer órgão do Poder Judiciário (juiz ou Tribunal). 
+Exemplo: se um contribuinte questiona uma lei federal que criou determinado imposto, ele vai ajuizar a ação 
+na justiça federal e o juiz de 1º grau vai decidir se a lei é compatível ou não com a CF. O que o contribuinte 
+quer é não pagar o imposto, mas, para isso, o juiz precisa dizer que a lei questionada é incompatível com a CF. 
+ 
+Este controle também é conhecido como “sistema norte-americano de controle”: o controle difuso foi criado 
+nos Estados Unidos (Caso Marbury v. Madison, em 1803 – juiz John Marshall).  
+O professor explica que Marbury foi nomeado pelo Presidente da época (John Adams) para ser juiz dos 
+tribunais federais, juntamente com vários outros juízes. Entretanto, tais magistrados não foram efetivados e, 
+quando Thomas Jefferson assumiu a Presidência da República, ele determinou que Madison (Secretário de 
+Estado) não efetivasse Marbury no cargo de juiz. Diante disso, Marbury ajuizou uma ação na Suprema Corte 
+questionando o ato de Madison. Assim, para resolver o imbróglio político, o juiz John Marshall, para não se 
+imiscuir na decisão política, criou as bases do controle de constitucionalidade. 
+ 
+✓ Outros precedentes estadunidenses nos quais o controle difuso foi exercido: 
+• 
+Hayburn’s Case (1792) – Neste caso, a Suprema Corte não chegou a se pronunciar sobre a 
+constitucionalidade da lei impugnada (que versava sobre a pensão para pessoas inválidas). Entretanto, 
+5 de seus membros (entre os 6) declararam a lei inconstitucional enquanto membros das Cortes de 
+Circuito. 
+• 
+Hylton’s Case (1796) – Nesta hipótese, a Suprema Corte foi questionada sobre a constitucionalidade 
+de um tributo. Ela declarou a constitucionalidade do tributo impugnado, mas, mesmo assim, exerceu 
+um controle de constitucionalidade. 
+ 
+✓ Na Inglaterra, há quem mencione o caso do juiz Sir Edward Coke que, em 1610, já exercia o controle 
+difuso – “Common Pleas” (espécie de tribunal).  
+ 
+No Brasil, esse controle foi introduzido pela Constituição de 1891 (1ª Constituição Republicana). 
+ 
+b) Concentrado (reservado) 
+Esse controle é reservado porque somente pode ser exercido por determinados órgãos do Poder Judiciário e 
+neles se concentra. 
+
+10 
+www.g7juridico.com.br 
+ 
+No Brasil, ele é exercido: 
+• 
+STF: exerce o controle concentrado quando o parâmetro é a Constituição Federal. 
+• 
+TJ: exerce o controle concentrado quando o parâmetro é a Constituição Estadual. 
+ 
+Recebe a denominação de “sistema europeu”, por ter sido adotado por vários países europeus, ou de “sistema 
+austríaco”, por ter sido criado por Hans Kelsen, o qual introduziu esse controle na constituição da Áustria de 
+1920. 
+ 
+No Brasil, o controle concentrado foi introduzido pela Constituição de 1934 (art. 12) e isso se deu no tocante 
+à representação interventiva. 
+✓ A representação interventiva é proposta pelo Procurador-Geral da República perante o STF. Como o 
+STF é o único órgão capaz de julgar essa ação, ela era uma ação de controle concentrado. 
+✓ A representação interventiva é uma ação de controle concentrado.  
+ 
+Com a EC n. 16/65, surgiu o controle abstrato, através da representação de inconstitucionalidade. 
+✓ A representação de inconstitucionalidade foi a primeira ação de controle abstrato do direito brasileiro 
+(não foi a primeira ação de controle concentrado).  
+✓ Posteriormente, foi denominada de ADI. 
+✓ Atenção: controle abstrato e controle concentrado não se confundem. O professor ressalta que, em 
+alguns concursos (como o TRF4), a banca trata desses controles como se fossem sinônimos, mas isso 
+não é correto. 
+ 
+Bloco 3 
+ 
+4.3. Quanto à finalidade do controle jurisdicional  
+  
+a) Concreto (incidental, por via defesa ou por via de exceção) (MP/PR 2019) 
+No controle concreto, a pretensão é deduzida em juízo através de processo constitucional subjetivo, exercido 
+com a finalidade principal de solucionar controvérsia envolvendo direitos subjetivos.  
+Exemplo: quando uma determinada empresa ajuíza uma ação para não pagar um tributo, o pedido é o não 
+pagamento do tributo ou a devolução dos valores pagos indevidamente. A causa de pedir é a 
+inconstitucionalidade da lei que criou aquela exação.  
+
+11 
+www.g7juridico.com.br 
+ 
+✓ O objeto principal é a proteção de um determinado direito supostamente violado. Para isso, 
+incidentalmente, é necessário que o juiz afaste a aplicação de determinada lei por ela ser incompatível 
+com a Constituição Federal. 
+✓ O professor explica que, como nesse tipo de controle o objeto principal é a proteção de direitos 
+subjetivos, a parte precisa pedir que seus direitos sejam assegurados. A finalidade acessória é 
+assegurar a supremacia da Constituição. 
+✓ Neste caso, a pretensão é deduzida em juízo através de um processo constitucional subjetivo. 
+✓ O termo “via de defesa” é equivocado, pois, nem sempre, a inconstitucionalidade é alegada como via 
+de defesa.  
+ 
+b) Abstrato (por via de ação, por via direta ou por via principal) (MP/PR 2019)  
+No controle abstrato, a pretensão é deduzida em juízo através de um processo constitucional objetivo, ou 
+seja, um processo constitucional sem partes formais (não há autor e réu  - Há apenas legitimados). Aqui, a 
+finalidade principal é a proteção da supremacia da Constituição Federal, visando, secundariamente, à proteção 
+de direitos subjetivos.  
+✓ Voltado, precipuamente, a assegurar a supremacia da constituição. 
+✓ O controle é feito por via de ação, para se contrapor à classificação anterior. 
+✓ O controle é feito por via direta, para se contrapor à classificação “por via de exceção”. 
+  
+Atenção: o controle concentrado não é o mesmo que controle abstrato. Da mesma forma, o controle difuso 
+não se confunde com o controle incidental.  
+Em regra, no Brasil, o controle concentrado é abstrato (e isso ocorre porque as ações de controle abstrato 
+somente podem ser julgadas pelo STF), assim como o controle difuso, em regra, é incidental, pois é feito a 
+partir de um caso concreto. 
+No entanto, existem exceções a essa regra.  
+Obs.: Em países como a Itália e a Alemanha, a regra é o controle concentrado (inclusive incidental). 
+ 
+Exceções: 
+1ª) Controle concentrado-incidental – Um exemplo disso é a representação interventiva (art. 34, CF), que é 
+um controle concentrado, pois apenas o STF pode julgá-la e, ao mesmo tempo, é um processo constitucional 
+subjetivo que contém partes formais.  
+ 
+
+12 
+www.g7juridico.com.br 
+ 
+2ª) Controle difuso-abstrato – Cláusula de reserva de Plenário do art. 97 da CF/1988.  
+O Plenário do Tribunal (ou o órgão especial), nesta situação, não julga o caso concreto. Ele analisa, em tese, 
+se a lei é compatível ou não com a CF/1988.  
+ 
+CONTROLE CONCENTRADO-ABSTRATO 
+Neste momento, serão estudadas a ADI, a ADC e a ADPF. 
+✓ Obs.: a ADO será estudada futuramente junto com o mandado de injunção. 
+ 
+• Panorama do estudo:  
+1. Aspectos introdutórios;  
+2. Legitimidade ativa;  
+3. Parâmetro;  
+4. Objeto;  
+5. Participação de órgãos e entidades;  
+6. Liminar;  
+7. Decisão de mérito. 
+ 
+1. Aspectos introdutórios  
+  
+I) Leis  
+Há duas leis muito importantes sobre o tema: 
+• 
+Lei n. 9.868/99 (ADI e ADC); e 
+• 
+Lei n. 9.882/99 (ADPF).  
+ 
+Questão (MPBA/2015): No controle abstrato, é possível realizar a apuração de questões fáticas?  
+Se se adotar uma corrente concretista de interpretação, que defende que a interpretação do direito só é 
+possível se tiver a finalidade de aplicar a norma a um problema concreto, a apuração de questões fáticas é 
+totalmente possível, já que é necessário ter o conhecimento das peculiaridades do caso concreto para ver qual 
+será a interpretação a ser dada. 
+Exemplos: 
+I) Pesquisa com células tronco embrionárias (ADI 3510) – Para decidir a questão, o STF convidou especialistas 
+sobre o tema para discutir a relevância dessas pesquisas e a possibilidade de elas ajudarem na cura de 
+
+13 
+www.g7juridico.com.br 
+ 
+determinadas doenças.  
+II) ADPF 54 – Antecipação terapêutica do parto no caso de fetos com anencefalia – o elemento fático foi o 
+questionamento sobre o fato de a medicina possuir (ou não) mecanismos que comprovassem que o feto 
+possui acrania.   
+ 
+Lei n. 9.868/99, art. 9º, § 1º: “Em caso de necessidade de esclarecimento de matéria ou circunstância de fato 
+ou de notória insuficiência das informações existentes nos autos, poderá o relator requisitar informações 
+adicionais, designar perito ou comissão de peritos para que emita parecer sobre a questão, ou fixar data para, 
+em audiência pública, ouvir depoimentos de pessoas com experiência e autoridade na matéria”. 
+ 
+Nos processos constitucionais objetivos é possível suscitar o impedimento ou a suspeição de ministros do 
+STF? 
+Segundo o STF, não. O STF decidiu que o próprio ministro, por razões de foro íntimo, pode até se declarar 
+suspeito ou impedido, mas a suspeição e o impedimento não se aplicam a eles, ou seja, não se trata de algo 
+que possa ser suscitado externamente. 
+  
+STF – ADI 6.362/DF: “Não há impedimento, nem suspeição de ministro, nos julgamentos de ações de controle 
+concentrado, exceto se o próprio ministro firmar, por razões de foro íntimo, a sua não participação.” 
+ 
+1.1) Caráter dúplice (ambivalente)  
+ 
+o ADI e ADC: ações de mesma natureza com sinal trocado – caráter dúplice (ou ambivalente)  
+Se a uma é julgada improcedente, a outra é julgada procedente (e vice-versa). São ações de sinal 
+trocado. 
+• 
+ADI é uma ação direta de inconstitucionalidade: quem propõe a ADI pede ao STF que declare que a lei 
+é incompatível com a Constituição Federal.  
+• 
+ADC é uma ação declaratória de constitucionalidade: quem propõe a ADC pede ao STF que declare a 
+lei como constitucional.  
+ 
+O caráter dúplice ou ambivalente fica evidenciado no art. 24 da Lei 9.868/99: 
+ 
+
+14 
+www.g7juridico.com.br 
+ 
+Lei n. 9.868/99, art. 24: “Proclamada a constitucionalidade, julgar-se-á improcedente a ação direta ou 
+procedente eventual ação declaratória; e, proclamada a inconstitucionalidade, julgar-se-á procedente a ação 
+direta ou improcedente eventual ação declaratória”.  
+ 
+• 
+Se uma mesma lei for objeto de uma ADI e de uma ADC, o STF vai reunir as duas ações e elas serão 
+julgadas conjuntamente, pois o objeto é o mesmo. Neste caso, se a ADC é julgada improcedente, a 
+ADI é julgada procedente. De outro lado, se a ADC é julgada procedente, a ADI é julgada improcedente 
+(ações de sinais trocados). 
+ 
+1.2) Pressuposto (ADC) 
+A ADC é a ação declaratória de constitucionalidade. Quem ajuíza a ADC pede ao STF que declare a lei 
+constitucional. Entretanto, a lei já se presume constitucional.  
+ 
+Embora haja uma presunção de constitucionalidade das leis, essa presunção é relativa, ou seja, pode ser 
+afastada pelos juízes e pelo chefe do Poder Executivo, pois ambos estão subordinados (em primeiro lugar) à 
+Constituição da República. 
+ 
+A ADC surge em razão da presunção relativa. Quando tal ação é julgada, essa presunção se torna quase 
+absoluta, pois a decisão possui efeitos erga omnes e vinculantes. 
+ 
+A ADC possui um pressuposto de admissibilidade, o qual serve exatamente para evitar que o STF se transforme 
+em órgão de consulta. Em outras palavras, só se justifica a provocação do STF para se manifestar sobre a 
+constitucionalidade de uma lei se houver controvérsia judicial relevante sobre essa constitucionalidade:  
+ 
+Exemplo: quando FHC editou a MP do “Apagão”, o AGU ingressou com ADC e juntou 6 ou 7 decisões judiciais 
+em que a MP havia sido considerada inconstitucional para demonstrar a existência de controvérsia relevante. 
+O STF entendeu, a princípio, que o baixo número de decisões não justificava a ação. Posteriormente, houve 
+emenda da inicial e o AGU demonstrou que existiam mais processos e que a controvérsia era relevante. Não 
+há número mínimo, mas a controvérsia relevante deve ser constatada.  
+ 
+Lei n. 9.868/99, art. 14, III: “Art. 14. A petição inicial indicará: (...) III- a existência de controvérsia judicial 
+relevante sobre a aplicação da disposição objeto da ação declaratória”.  
+
+15 
+www.g7juridico.com.br 
+ 
+ 
+Em suma: Este pressuposto evita tornar o STF um órgão de consulta. A controvérsia deve existir no âmbito do 
+judiciário (e não apenas doutrinário) e deve ser relevante, caso contrário, não se justifica a propositura da 
+ADC.  
+ 
+1.3) ADPF: caráter subsidiário  
+A ADPF (arguição de descumprimento de preceito fundamental) só é cabível quando não existir outro meio 
+similarmente eficaz para sanar a lesividade, ou seja, possui um caráter subsidiário. 
+ 
+Segundo o STF, “outro meio eficaz” é aquele que possui a mesma efetividade, imediaticidade e amplitude da 
+ADPF.  
+Exemplo: se é cabível uma ADI (que também tem efeito erga omnes e vinculante), não cabe ADPF. 
+✓ Obs.: o meio que possua a mesma efetividade, imediaticidade e amplitude da ADPF não precisa ser 
+necessariamente outra ação de controle concentrado abstrato. 
+ 
+O STF analisou se súmula vinculante poderia ser objeto de ADPF. 
+A súmula vinculante possui caráter normativo (vincula os demais órgãos do Poder Judiciário e a Administração 
+Pública). Neste caso, o STF não admitiu a ADPF porque a Lei da Súmula Vinculante prevê outro meio com a 
+mesma efetividade, imediaticidade e amplitude que a ADPF – pedido de revisão ou cancelamento da súmula 
+vinculante. 
+ 
+Lei n. 9.882/99, art. 4º, 1º: “Não será admitida argüição de descumprimento de preceito fundamental quando 
+houver qualquer outro meio eficaz de sanar a lesividade”.  
+ 
+Bloco 4 
+1.4) Fungibilidade  
+O princípio da fungibilidade se aplica às ações de controle abstrato. 
+A ADI, ADC e ADPF são fungíveis entre si. Isso significa que, salvo nas hipóteses de erro grosseiro, o STF pode 
+admitir a fungibilidade das ações. 
+Assim, exemplificativamente, se o legitimado propõe uma determinada ação (incabível no caso concreto), mas 
+estão previstos os requisitos da outra ação, o STF, por exemplo, pode admitir uma ADI como sendo uma ADPF. 
+ 
+
+16 
+www.g7juridico.com.br 
+ 
+STF - ADI 875/DF: “EMENTA: Ações Diretas de Inconstitucionalidade (ADI n.° 875/DF, ADI n.° 1.987/DF, ADI n.° 
+2.727/DF e ADI n.° 3.243/DF). Fungibilidade entre as ações diretas de inconstitucionalidade por ação e por 
+omissão.” 
+ 
+Exemplo: união homoafetiva - O governador do estado do Rio de Janeiro ajuizou uma ADPF em relação ao 
+tema, porque a norma estadual que não concedia os mesmos direitos de uniões heteroafetivas aos casais 
+homoafetivos era anterior à CF/1988. Entretanto, durante o processo e julgamento da ADPF, a lei estadual foi 
+revogada por outra lei (posterior à CF/1988). A lei posterior poderia ser objeto de ADI. Neste caso, o STF 
+converteu a ADPF em ADI. 
+ 
+STF - ADPF 132: “1. ARGUIÇÃO DE DESCUMPRIMENTO DE PRECEITO FUNDAMENTAL (ADPF). PERDA PARCIAL 
+DE OBJETO. RECEBIMENTO, NA PARTE REMANESCENTE, COMO AÇÃO DIRETA DE INCONSTITUCIONALIDADE. 
+UNIÃO HOMOAFETIVA E SEU RECONHECIMENTO COMO INSTITUTO JURÍDICO. CONVERGÊNCIA DE OBJETOS 
+ENTRE AÇÕES DE NATUREZA ABSTRATA. JULGAMENTO CONJUNTO.” 
+ 
+STF - ADI 4.163/SP: “[...] 2. AÇÃO DIRETA DE INCONSTITUCIONALIDADE. Impropriedade da ação. Conversão 
+em Argüição de Descumprimento de Preceito Fundamental - ADPF. Admissibilidade. Satisfação de todos os 
+requisitos exigidos à sua propositura. Pedido conhecido, em parte, como tal. Aplicação do princípio da 
+fungibilidade. Precedente.” 
+ 
+1.5) Cumulação de ações  
+O professor explica que é possível haver a cumulação de pedidos em uma mesma ação. Assim, é possível ter, 
+em uma ADPF, pedidos que seriam característicos de uma ADI, ADC ou ADO.  
+✓ Essa possibilidade visa a evitar que várias ações sejam propostas. Exemplo: imagine que um legitimado 
+quer que o STF declare a inconstitucionalidade de um dispositivo da lei X, a constitucionalidade de 
+outro dispositivo da mesma lei, a inconstitucionalidade por omissão parcial de outro e a não recepção 
+de um quarto dispositivo, todos da mesma lei. Se não fosse possível cumular, o legitimado teria que 
+propor 4 ações tendo como objeto uma única lei (ADI, ADC, ADO e uma ADPF). 
+ 
+Ex.: EC 88/15 PEC da bengala. 
+No caso da EC 88/15, a AMB (Associação dos Magistrados Brasileiros) ajuizou ADI com dois pedidos opostos: 
+um deles foi para declarar a inconstitucionalidade da norma que previa a exigência da sabatina aos Ministros 
+
+17 
+www.g7juridico.com.br 
+ 
+do STF. O outro pedido era de constitucionalidade da norma que previa a aposentadoria compulsória de forma 
+automática aos 75 anos apenas para Ministros do STF, STJ e do Tribunal de Contas da União, exigindo-se lei 
+complementar para os demais.  
+Neste caso, segundo o STF, não seria necessário a AMB ingressar com ADI e ADC, sendo possível a cumulação 
+de ações.  
+ 
+STF - ADI 5.316 MC/DF: “Assento de plano a admissibilidade da cumulação de ações de controle concentrado 
+de constitucionalidade. [...] Rejeitar a possibilidade de cumulação de ações [...] apenas ensejaria a propositura 
+de uma nova demanda com pedido e fundamentação idênticos, a ser distribuída por prevenção, como 
+costuma ocorrer em hipóteses de ajuizamento de ADI e ADC em face de um mesmo diploma.” 
+ 
+Outro exemplo foi a ADPF n. 378 – Impeachment Dilma. Cumulação de ADPF, ADI e ADO. Os pedidos foram 
+reunidos na mesma ação à luz da fungibilidade: 
+ 
+STF - ADPF 378/DF: “A ação é cabível, mesmo se considerarmos que requer, indiretamente, a declaração de 
+inconstitucionalidade de norma posterior à Constituição e que pretende superar omissão parcial 
+inconstitucional. Fungibilidade das ações diretas que se prestam a viabilizar o controle de constitucionalidade 
+abstrato e em tese.” 
+ 
+É possível a celebração de acordo em processo de índole objetiva? 
+Essa questão foi discutida na ADPF 165/DF: “Expurgos inflacionários”. As pessoas que tinham dinheiro em 
+poupança nos anos de 1986 a 1991 foram prejudicadas por planos econômicos que surgiram nesse período. 
+Tais planos fizeram uma conversão equivocada dos valores que estavam depositados, os chamados “expurgos 
+inflacionários”. 
+ 
+Assim, foi proposta uma ADPF pela CONSIF e, depois de 9 anos de tramitação, o STF admitiu o acordo entre a 
+CONSIF e as associações de defesa de consumidores.  
+Entretanto, é necessário verificar o preenchimento de alguns requisitos para a celebração da autocomposição. 
+ 
+Requisito: 
+• 
+Existência de conflito intersubjetivo subjacente que comporte uma solução por meio de 
+autocomposição. 
+
+18 
+www.g7juridico.com.br 
+ 
+ 
+Objeto: 
+• 
+O objeto do acordo foi a mera homologação das disposições patrimoniais que foram combinadas 
+entre as partes, ou seja, aquelas disposições que estavam dentro do âmbito de disponibilidade das 
+partes. 
+ 
+Finalidade: 
+• 
+Resolver um incidente processual com vistas a conferir maior efetividade à prestação jurisdicional. 
+ 
+Consequência: 
+• 
+Extinção da ação com resolução do mérito, tendo como base o art. 487, III, “b”, CPC. 
+ 
+2. Legitimidade ativa (CF, art. 103)  
+A legitimidade ativa é exatamente a mesma para a ADI, a ADC e a ADPF. E é basicamente a mesma na ADO 
+(com uma pequena diferença, que será estudada adiante). 
+ 
+A legitimidade ativa foi muito ampliada com a CF/1988, pois, até então, somente o PGR era legitimado para 
+propor tais ações. 
+✓ Antes de 1988, o Procurador-Geral da República não possuía a independência funcional que possui 
+hoje. Antes de 1988, o chefe do Ministério Público Federal da União exercia, simultaneamente, a 
+função de membro do MP e de advogado do governo (função exercida, atualmente, pelo AGU). Assim 
+sendo, o PGR tinha fortes vínculos com o Presidente da República e isso comprometia o ajuizamento 
+de ações. 
+ 
+Com a CF/1988, além da divisão de funções entre o MP e a AGU, houve a ampliação das ações de controle 
+concentrado e dos legitimados. 
+✓ Tal rol contribuiu para o fenômeno da “judicialização das relações políticas”, isto é, as questões que 
+antes eram resolvidas estritamente no âmbito político passaram a ser levadas ao STF. 
+✓ Esses legitimados, segundo o professor, devem ser interpretados restritivamente, pois esta é uma 
+norma excepcional. 
+ 
+Nessas ações, não se admite: 
+
+19 
+www.g7juridico.com.br 
+ 
+✓ Desistência – Observação: a previsão sobre a impossibilidade de desistência está prevista no art. 5º 
+da Lei 9.868/1999.  
+✓ Assistência (RISTF); 
+✓ Intervenção de terceiros. A única exceção é a possibilidade de “amicus curiae” (Lei 9.868/99, art. 7º). 
+O entendimento majoritário é de que o “amicus curiae” é espécie de intervenção de terceiros e, 
+portanto, constitui exceção à regra. Alguns doutrinadores, entretanto, nem consideram o amicus 
+curiae como intervenção de terceiros. 
+ 
+Capacidade postulatória 
+A capacidade postulatória se refere à necessidade de os legitimados terem ou não um advogado para 
+representá-los. 
+ 
+Atenção: com exceção dos partidos políticos com representação no Congresso Nacional, das confederações 
+sindicais e das entidades de classe de âmbito nacional, todos os demais legitimados têm capacidade 
+postulatória. 
+ 
+Assim sendo, partidos políticos, confederações sindicais e entidades de classe de âmbito nacional precisam 
+ser representados por advogados, pois não possuem capacidade postulatória.  
+✓ Os demais legitimados possuem capacidade postulatória e, portanto, não precisam ser representados 
+por advogados, mas nada impede que mesmo assim haja a atuação dos profissionais da advocacia. 
+ 
+Criação jurisprudencial (STF) - Distinção entre os legitimados 
+A jurisprudência do STF faz uma distinção entre duas espécies de legitimados: 
+ 
+✓ Legitimados ativos universais: não precisam demonstrar pertinência temática. Poderão questionar 
+qualquer lei ou ato normativo sem ter que demonstrar para o STF o nexo de causalidade entre o 
+conteúdo do objeto impugnado e o interesse por ele representado.  
+✓ Legitimados ativos especiais: precisam demonstrar pertinência temática, ou seja, precisam 
+demonstrar o nexo de causalidade entre o objeto impugnado e suas finalidades ou interesses 
+(pertinência temática). 
+
+20 
+www.g7juridico.com.br 
+ 
+Exemplo: o governador do estado é um legitimado especial. Para ele, exemplificativamente, ajuizar 
+uma ADI, precisa demonstrar, na petição inicial, que o objeto que ele está impugnando viola o estado 
+que ele representa. 
+Em suma: Quando o legitimado ativo é especial, ele precisa demonstrar que o objeto que está sendo 
+impugnado viola, de alguma forma, o interesse da classe que ele representa. 
+ 
+2.1. Legitimados ativos universais  
+Observação importante: 
+A norma que prevê a legitimidade ativa é excepcional e, como tal, deve ser interpretada restritivamente. Assim 
+sendo, segundo a jurisprudência do STF, o rol de legitimados ativos (universais e especiais) é numerus clausus, 
+ou seja, é um rol exaustivo. 
+Exemplo: o vice-Presidente da República não é legitimado ativo para propor tais ações, exceto se ele estiver 
+no exercício da Presidência da República. 
+ 
+São legitimados universais: 
+I) Presidente da República (o vice não é legitimado). 
+II) Mesa do Senado Federal  
+III) Mesa da Câmara os Deputados  
+IV) Procurador-Geral da República  
+V) Conselho Federal da OAB  
+VI) Partidos políticos com representação no Congresso Nacional 
+ 
+Observações: 
+1ª) a Mesa do Congresso Nacional não tem legitimidade ativa. Como visto, o rol de legitimados é rol exaustivo 
+(numerus clausus). 
+ 
+2ª) O Conselho Federal da OAB é o único Conselho Federal que possui legitimidade.  
+ 
+3ª) Os partidos políticos devem possuir representação no Congresso Nacional.  
+A legitimidade do partido político deve ser aferida no momento da propositura da ação (precedente ADI n. 
+2618-AgR-AgR). Assim, após a propositura da ação, ainda que o partido político perca a representação no 
+Congresso Nacional, a ação não será extinta por perda superveniente da legitimidade ativa. 
+
+21 
+www.g7juridico.com.br 
+ 
+ 
+STF – ADI 2.618 Agr-Agr/PR: “EMENTA: Agravo Regimental em Ação Direta de Inconstitucionalidade.  2.  
+Partido político. 3. Legitimidade ativa. Aferição no momento da sua propositura. 4. Perda superveniente de 
+representação parlamentar. Não desqualificação para permanecer no polo ativo da relação processual. 5. 
+Objetividade e indisponibilidade da ação. 6. Agravo provido.”  
+ 
+Bloco 5 
+ 
+2.2. Legitimados especiais 
+Os legitimados ativos especiais são aqueles que precisam demonstrar pertinência temática para a propositura 
+da ação.  
+ 
+São eles: 
+I - Governador de Estado e do Distrito Federal; 
+II - Mesa da Assembleia Legislativa e da Câmara Legislativa; 
+III - Confederação sindical e entidade de classe de âmbito nacional. 
+ 
+2.2.1. Confederações sindicais e entidades de classe de âmbito nacional  
+ 
+Observações:  
+1ª) Nos casos em que há impossibilidade de cisão da norma, a decisão aplica-se a todos.  
+ 
+STF – ADI 3.710/GO: “O ato normativo atacado prevê a isenção de pagamento por serviço de estacionamento 
+não apenas em estabelecimentos de ensino, mas também em outros estabelecimentos não representados 
+pela entidade autora. Tratando-se de alegação de inconstitucionalidade formal da norma atacada, torna-se 
+inviável a cisão da ação para dela conhecer apenas em relação aos dispositivos que guardem pertinência 
+temática com os estabelecimentos de ensino.” 
+ 
+2ª) A CF/1988 fala em entidade de classe de âmbito nacional.  
+✓ Para se configurar como entidade de âmbito nacional, exige-se a representação em, pelo menos, 1/3 
+dos Estados (9 Estados). Esta é a regra. 
+
+22 
+www.g7juridico.com.br 
+ 
+✓ Exceção: o STF admite, em casos de relevância da atividade desenvolvida, que a regra acima seja 
+afastada. Veja o exemplo abaixo: 
+ 
+STF – ADI 2.866 MC/RN: “[...] 2. Legitimidade ativa. 3. Inaplicabilidade, no caso, do critério adotado para a 
+definição do caráter nacional dos partidos políticos (Lei nº 9.096, de 19.9.1995: art. 7º), haja vista a relevância 
+nacional da atividade dos associados da ABERSAL, não obstante a produção de sal ocorrer em poucas 
+unidades da federação. 4. Plausibilidade da argüição de inconstitucionalidade.” 
+ 
+Questão: CUT e CGT e demais centrais de trabalhadores possuem legitimidade ativa para ajuizar tais ações?  
+Em relação à CUT e a CGT, tem-se que tais centrais não representam apenas uma categoria de trabalhadores, 
+portanto, não possuem legitimidade ativa. 
+ 
+O STF sempre considerou que, para ter legitimidade, a entidade teria que ser representativa de apenas uma 
+categoria e esta deveria ser categoria profissional ou econômica.  
+✓ O entendimento de que a entidade deve ser representativa de apenas uma categoria ainda 
+permanece. 
+✓ Entretanto, atualmente, além das categorias profissionais e econômicas, o STF admite que as 
+entidades representativas de uma categoria social também têm legitimidade. 
+ 
+STF – ADI 1.442/DF: “No plano da organização sindical brasileira, somente as confederações sindicais 
+dispõem de legitimidade ativa "ad causam" para o ajuizamento da ação direta de inconstitucionalidade (CF, 
+art. 103, IX), falecendo às centrais sindicais, em conseqüência, o poder para fazer instaurar, perante o 
+Supremo Tribunal Federal, o concernente processo de fiscalização normativa abstrata. Precedentes.” 
+ 
+STF - ADI 271: “CUT. Falta de legitimação ativa. constituída por pessoas jurídicas de natureza vária, e que 
+representam categorias profissionais diversas [...] não é uma entidade que congregue os integrantes de uma 
+determinada atividade ou categoria profissional ou econômica, e que, portanto, represente, em âmbito 
+nacional, uma classe. Por outro lado, não é a autora uma confederação sindical.” 
+ 
+- STF - ADI 641 MC: “O rol do artigo 103 da Constituição Federal é exaustivo quanto a legitimação para a 
+propositura da ação direta de inconstitucionalidade. Os denominados Conselhos, compreendidos no gênero 
+‘autarquia’ e tidos como a consubstanciar a espécie corporativista não se enquadram na previsão 
+
+23 
+www.g7juridico.com.br 
+ 
+constitucional relativa as entidades de classe de âmbito nacional.[...] Dai a ilegitimidade ‘ad causam’ do 
+Conselho Federal de Farmácia e de todos os demais que tenham idêntica personalidade jurídica - de direito 
+público”  
+ 
+ 
+STF – ADPF 527/DF: “1. De acordo com a jurisprudência do STF, as entidades de classe de âmbito nacional 
+devem reunir os seguintes requisitos para configuração da legitimidade ativa para propor ação direta: (i) 
+comprovação de associados em nove Estados da federação; (ii) composição da classe por membros ligados 
+entre si por integrarem a mesma categoria econômica ou profissional; (iii) pertinência temática entre seu 
+objetivo social e os interesses defendidos em juízo. [...] 2. Superação da jurisprudência. A missão precípua de 
+uma suprema corte em matéria constitucional é a proteção de direitos fundamentais em larga escala. 
+Interpretação teleológica e sistemática da Constituição de 1988. Abertura do controle concentrado à 
+sociedade civil, aos grupos minoritários e vulneráveis. 3. Considera-se classe, para os fins do 103, IX, CF/1988, 
+o conjunto de pessoas ligadas por uma mesma atividade econômica, profissional ou pela defesa de interesses 
+de grupos vulneráveis e/ou minoritários cujos membros as integrem.” 
+ 
+ 
+STF – ADI 4.406 (julgamento:  18.10.2019): ”1. Legitimidade ativa ad causam da Associação Nacional dos 
+Dirigentes das Instituições de Ensino Superior – ANDIFES (art. 103, IX, da Constituição da República). 
+Ampliação da interpretação do conceito de “entidade de classe”, na linha da atual tendência da 
+jurisprudência do Supremo Tribunal Federal. Reconhecimento da pertinência temática com o objeto da 
+demanda. Entidade representativa, em âmbito nacional, dos interesses das universidades e instituições de 
+ensino superior federais. [...] A interpretação de entidade de classe deve, pois, ser ampla, a fim de abarcar 
+outras configurações associativas que ultrapassem o conceito de categoria empresarial, corporativa ou 
+profissional. A classe, aqui, refere-se às universidades e instituições de ensino superior federais, com uma 
+finalidade institucional acadêmica em harmonia com a defesa do direito fundamental à educação.” 
+ 

@@ -1,0 +1,492 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+BARNEY BICHARA 
+DIREITO ADMINISTRATIVO 
+AULA 13 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário: 
+ 
+Atos administrativos (continuação) 
+3. PERFEIÇÃO, VALIDADE, EFICÁCIA E EXEQUIBILIDADE DOS ATOS ADMINISTRATIVOS 
+C. EFICÁCIA  
+4. O SILÊNCIO NO DIREITO ADMINISTRATIVO 
+5. ATRIBUTOS 
+A. Presunção de legitimidade e veracidade  
+B. Imperatividade  
+C. Autoexecutoriedade  
+D. Tipicidade  
+6. ELEMENTOS OU REQUISITOS DO ATO ADMINISTRATIVO 
+A. SUJEITO 
+ 
+ 
+Bloco 1 
+ 
+Tema: Atos administrativos (continuação) 
+ 
+Temas já estudados: 
+ 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+1. FATOS DA ADMINISTRAÇÃO E FATOS ADMINISTRATIVOS  
+2. ATOS DA ADMINISTRAÇÃO E ATOS ADMINISTRATIVOS 
+3. PERFEIÇÃO, VALIDADE, EFICÁCIA E EXEQUIBILIDADE DOS ATOS ADMINISTRATIVOS 
+A. PERFEIÇÃO  
+B. VALIDADE  
+ 
+C. EFICÁCIA – Refere-se à aptidão do ato administrativo para produzir seus efeitos jurídicos típicos.  
+Ato eficaz é o ato pronto para gerar os seus efeitos próprios (efeitos jurídicos típicos). 
+ 
+✓ Cuidado: o ato pode produzir vários efeitos, mas somente é eficaz quando ele produz seus efeitos 
+jurídicos típicos. 
+ 
+Obs.1: A eficácia decorre da presunção de legitimidade. 
+✓ O ato administrativo presume-se legítimo e, portanto, produz todos os efeitos. 
+ 
+Obs. 2: Mesmo inválido, o ato administrativo é eficaz. A validade não se confunde com a eficácia. 
+ 
+Obs. 3: Publicidade oficial é condição de eficácia dos atos administrativos.  
+✓ A publicidade oficial sempre foi condição de eficácia dos atos (e não de existência). Assim sendo, atos 
+administrativos sem publicação oficial são ineficazes. 
+✓ Apenas a publicação oficial é condição de eficácia dos atos. 
+ 
+Obs. 4: Cuidado com o art. 94 da Lei 14.133/2021. 
+ 
+Lei 14.133/2021 
+ 
+Art. 94. A divulgação no Portal Nacional de Contratações Públicas (PNCP) é condição indispensável para a 
+eficácia do contrato e de seus aditamentos e deverá ocorrer nos seguintes prazos, contados da data de sua 
+assinatura: 
+I - 20 (vinte) dias úteis, no caso de licitação; 
+II - 10 (dez) dias úteis, no caso de contratação direta. 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+§ 1º Os contratos celebrados em caso de urgência terão eficácia a partir de sua assinatura e deverão ser 
+publicados nos prazos previstos nos incisos I e II do caput deste artigo, sob pena de nulidade. 
+ 
+Com a nova lei de licitações (Lei 14.133/2021), há regras especiais sobre o tema:  
+i) 
+A publicação ocorre por meio eletrônico no Portal Nacional de Compras (condição de eficácia); 
+ii) 
+A publicação deve ocorrer em prazo específico disposto na lei.  
+Em caso de urgência, entretanto, a Administração poderá assinar o contrato imediatamente 
+e este produzirá seus efeitos a partir da data da assinatura. Enquanto isso, o ato é publicado 
+dentro do prazo legal, sob pena de invalidade (e não de ineficácia). Exemplo: aquisição de 
+vacinas urgentes em pandemia. 
+Essa informação é importante, pois a lei associou a eficácia à invalidade. 
+ 
+Em suma: com a nova lei de licitações (Lei 14.133/2021), há duas inovações neste tema: 
+1º) A lei criou uma plataforma virtual para a publicidade contratos administrativos (Portal Nacional de 
+Compras Públicas). 
+ 
+2º) Os contratos celebrados em caso de urgência terão eficácia a partir de sua assinatura e deverão ser 
+publicados nos prazos estabelecidos em lei. Perceba que, neste caso, a lei estabeleceu que a ausência de 
+publicação, em caso de urgência, gera nulidade/invalidade (lembrando que a publicidade sempre foi condição 
+de eficácia). 
+ 
+Obs. 5: Efeitos do ato administrativo 
+Segundo Celso Antônio Bandeira de Mello, o ato administrativo produz os seguintes efeitos: 
+ 
+1º) Efeito típico ou próprio – é o efeito principal que a lei descreve para o ato.  
+É o efeito que corresponde à tipologia legal do ato. 
+Exemplo: o efeito típico da demissão é desligar o servidor do serviço público (perda do cargo). 
+ 
+2º) Efeitos atípicos ou impróprios – São outros efeitos que o ato produz, não correspondendo ao efeito 
+principal.  
+O ato jurídico produz seu efeito principal (efeito típico), mas, às vezes, ele também produz outros efeitos 
+(efeito impróprio ou atípico). 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+Os efeitos atípicos podem ser: 
+ 
+• 
+Efeito preliminar ou prodrômico – É o efeito que vem antes.  
+É o efeito que o ato administrativo produz antes de produzir o efeito principal. 
+ 
+✓ A palavra prodrômico é sinônimo de preliminar. Exemplo: a febre é efeito prodrômico de uma 
+infecção.  
+Exemplo: atos complexos. 
+O professor cita o exemplo da aposentadoria do servidor público. Neste caso, a concessão inicial da 
+aposentadoria tem o poder de afastar o servidor de forma remunerada. No entanto, a aposentadoria 
+somente produz seus efeitos típicos quando o TC registrar esse ato. 
+ 
+Bloco 2 
+ 
+• 
+Efeito reflexo – É o efeito do ato administrativo que alcança terceiros não destinatários do ato. 
+ 
+Exemplo 1: “A” é proprietário de um imóvel e aluga o imóvel para “B”. Entre “A” e “B”, há um contrato 
+de locação. Entretanto, em determinado dia, a União desapropria o imóvel de “A”.  
+Nesse caso, o efeito típico da desapropriação foi retirar a propriedade do patrimônio de “A”. 
+Reflexamente, a desapropriação extinguiu o contrato de locação entre “A” e B”. 
+ 
+Exemplo 2: o imóvel tombado produz efeitos para o proprietário e para os vizinhos, pois impõe 
+algumas limitações a este (não colocar placas, avisos em neon etc.). 
+ 
+Perfeição 
+Validade 
+Eficácia 
+Perfeito 
+Válido 
+Eficaz 
+Perfeito 
+Inválido 
+Eficaz 
+Perfeito 
+Inválido 
+Ineficaz 
+Perfeito 
+Válido 
+Ineficaz 
+ 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+✓ O professor cita como exemplo de ato perfeito, inválido e eficaz: o objeto do mandado de segurança. 
+Somente o ato eficaz produz efeito e lesa o direito de alguém. (O ato não é eficaz, por exemplo, 
+quando ele é sujeito à decisão administrativa com efeito suspensivo).  
+✓ O professor cita como exemplo de ato perfeito, inválido e ineficaz: art. 95 da lei de licitações1 
+✓ O professor cita como exemplo de ato perfeito, válido e ineficaz: ato administrativo não publicado. 
+ 
+Bloco 3 
+ 
+4. O SILÊNCIO NO DIREITO ADMINISTRATIVO 
+ 
+✓ Silêncio é ausência de manifestação de vontade.  
+✓ No direito Administrativo, quem cala não consente. 
+✓ O ato administrativo é a declaração de vontade do Estado ou de quem lhe faça as vezes, logo, o silêncio 
+não é ato administrativo. 
+✓ Silêncio não é ato administrativo, mas fato administrativo. 
+ 
+Diante desse silêncio/omissão, dois cenários se formam:  
+ 
+1º) A Administração não declara a sua vontade, mas a lei atribui efeito jurídico ao silêncio. Neste caso, o 
+comportamento omissivo da Administração é lícito e a consequência jurídica é descrita na própria lei. 
+ 
+1 Lei 14.133/2021, Art. 95: “O instrumento de contrato é obrigatório, salvo nas seguintes hipóteses, em que a 
+Administração poderá substituí-lo por outro instrumento hábil, como carta-contrato, nota de empenho de 
+despesa, autorização de compra ou ordem de execução de serviço: 
+I - dispensa de licitação em razão de valor; 
+II - compras com entrega imediata e integral dos bens adquiridos e dos quais não resultem obrigações futuras, 
+inclusive quanto a assistência técnica, independentemente de seu valor. 
+§ 1º Às hipóteses de substituição do instrumento de contrato, aplica-se, no que couber, o disposto no art. 92 
+desta Lei. 
+§ 2º É nulo e de nenhum efeito o contrato verbal com a Administração, salvo o de pequenas compras ou o de 
+prestação de serviços de pronto pagamento, assim entendidos aqueles de valor não superior a R$ 10.000,00 
+(dez mil reais). 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+✓ Trata-se de silêncio eloquente. 
+ 
+ Exemplo: LEI Nº 13.874/ 2019 
+“Art. 3º  São direitos de toda pessoa, natural ou jurídica, essenciais para o desenvolvimento e o crescimento 
+econômicos do País, observado o disposto no parágrafo único do art. 170 da Constituição Federal: 
+IX - ter a garantia de que, nas solicitações de atos públicos de liberação da atividade econômica que se sujeitam 
+ao disposto nesta Lei, apresentados todos os elementos necessários à instrução do processo, o particular será 
+cientificado expressa e imediatamente do prazo máximo estipulado para a análise de seu pedido e de que, 
+transcorrido o prazo fixado, o silêncio da autoridade competente importará aprovação tácita para todos os 
+efeitos, ressalvadas as hipóteses expressamente vedadas em lei;” 
+ 
+Exemplo: A Lei de Liberdade Econômica possui um dispositivo que afirma que, nos casos especificados pela 
+lei, a administração possui o prazo de xx dias para responder a solicitação. 
+✓ Neste caso, a lei estabelece que a ausência de resposta ao pedido formulado pelo cidadão, no prazo 
+de xx dias, importa deferimento do pedido. 
+Exemplo: Para que o proprietário exerça seu direito de parcelar a sua gleba de terra, ele deve pedir, 
+junto à Administração (autarquia), uma anuência para realizar isso.  
+✓ Se o interessado protocola o pedido e, em 60 dias, não obtém resposta da Administração, considera-
+se deferido o pedido (no exemplo dado). Ao se omitir, a Administração confere ao ato o efeito dado 
+pela lei.  
+ 
+2º) Diante de uma omissão ilícita, há lesão ao direito. Assim sendo, o interessado/prejudicado pode recorrer 
+ao Poder Judiciário pedindo que ele ordene que a Administração se manifeste sobre o pedido de forma 
+motivada. 
+✓ Se não existe lei que atribua efeito ao silêncio, a omissão é ilícita. 
+✓ A Administração Pública tem o dever de decidir. 
+Exemplo: “A” pediu uma licença xxxxx, mas a Administração não respondeu depois do prazo de xx dias. Neste 
+caso, a lei não atribuiu efeito ao silêncio e, portanto, há omissão ilícita passível de controle judicial. 
+ 
+Assim sendo, portanto, há dois cenários: silêncio lícito (a lei atribui efeitos ao silêncio) e silêncio ilícito. 
+ 
+Bloco 4 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+5. ATRIBUTOS 
+ 
+Atributo significa qualidade, característica.  
+ 
+A teoria do ato administrativo é descritiva. Os atributos e explicações variam de autor para autor. 
+ 
+Atributos dos atos administrativos: 
+A. Presunção de legitimidade e veracidade  
+B. Imperatividade  
+C. Autoexecutoriedade  
+• 
+1º. Exigibilidade 
+• 
+2º. Executoriedade 
+D. Tipicidade 
+ 
+ATRIBUTOS 
+ 
+A. Presunção de legitimidade e veracidade  
+ 
+A presunção de legitimidade se refere ao direito (o ato praticado está de acordo com a lei). A presunção de 
+veracidade se refere à premissa de que os fatos que ensejaram a prática do ato são verdadeiros. 
+✓ Em suma: presume-se que os fatos indicados pela Administração são verdadeiros e que o ato 
+praticado pela Administração é legal. 
+✓ Os atos administrativos gozam de fé pública e presumem-se legais (presunção relativa – admite prova 
+em contrário). 
+ 
+Obs.: Esse atributo está presente em todos os atos da Administração. 
+ 
+B. Imperatividade – Também chamada de coercibilidade ou de poder extroverso. 
+ 
+✓ Extroverso se refere àquilo que emana de dentro da Administração e sai deste âmbito. Trata-se da 
+característica dos atos administrativos que se refere ao fato de eles se imporem a terceiros e 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+constituírem os terceiros em determinada obrigação, independentemente de anuência ou 
+concordância. 
+✓ Exemplo: o ato administrativo de lançamento do crédito tributário cria para o contribuinte o dever de 
+pagar e cria as obrigações acessórias de tempo, modo e local. 
+ 
+Observações:  
+ 
+1ª) Celso Antônio B. de Mello classifica os atos administrativos em: 
+• 
+Restritivos- são aqueles que impõem obrigações, restringindo a esfera de direitos do 
+administrado: Exemplos: multa, tombamento etc. 
+ 
+• 
+Ampliativos – são aqueles que criam direitos para os administrados. Exemplos: nomeação em 
+concurso; licença para dirigir; etc. 
+ 
+Atenção: A imperatividade só existe nos atos administrativos restritivos (e não nos ampliativos). 
+✓ O ato que cria direitos é desprovido de imperatividade.  (Exemplo: nomeação para cargo público. A 
+pessoa não é obrigada a tomar posse). 
+ 
+2ª) Se os atos ampliativos são desprovidos de imperatividade, isso significa que a imperatividade não é uma 
+característica de todos os atos.  
+ 
+C. Autoexecutoriedade  
+A autoexecutoriedade é a característica que consiste na possibilidade de a Administração poder praticar o ato 
+sem ordem judicial. 
+✓ Essa característica é uma consequência da presunção de legitimidade. Assim, se o ato goza de fé 
+pública e se ele se presume verdadeiro/ legítimo, ele será praticado. 
+✓ Em suma: o ato administrativo pode ser posto em execução pela própria Administração Pública, sem 
+necessidade de intervenção do Poder Judiciário. 
+ 
+Observações: 
+1ª) Se a lei diz que o ato pode ser praticado sem ordem judicial, o ato é autoexecutório. 
+ 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+Esse atributo somente existe em 2 situações (nem todo ato é autoexecutório): 
+I) Quando houver expressa previsão legal (princípio da legalidade) 
+ 
+Exemplo: se a lei afirma que a Administração apreenderá mercadoria que não pagou o imposto devido, a 
+fiscalização poderá fazer a coleta desses produtos independentemente de autorização judicial. 
+ 
+II) Quando as circunstâncias exigem. 
+Nesses casos, entende-se que a autorização legal para agir é implícita em razão do interesse público. 
+ 
+Por vezes, a Administração se depara com situações não previstas em lei.  Nesses casos, a Administração terá 
+que tomar uma decisão, porque o interesse público exige isso. 
+✓ Assim, mesmo sem previsão legal para muitas ações, a autoridade pratica o ato sem ordem judicial. 
+Isso é possível porque entende-se que a autorização legal para agir é implícita em razão do interesse 
+público. 
+ 
+Atenção: Existem atos administrativos que, para serem praticados, dependem de ordem judicial (ou seja, não 
+são autoexecutórios). 
+✓ Não é todo ato administrativo que possui autoexecutoriedade. Assim sendo, existem atos 
+administrativos que, para serem praticados, dependem de ordem judicial. 
+ 
+Exemplo 1: a execução de uma multa. A aplicação da multa é ato autoexecutório, entretanto, a execução da 
+multa não é ato autoexecutório. Assim sendo, exemplificativamente, se a pessoa foi multada e não pagou a 
+dívida, o Estado é obrigado a inscrever a multa em dívida ativa, constituir título executivo e ajuizar ação de 
+execução fiscal. 
+ 
+Exemplo 2: a desapropriação (quando não há a aceitação do proprietário) só pode ser feita por ordem judicial 
+(não é ato autoexecutório).  
+No caso de ação de desapropriação, há um procedimento administrativo que se inicia com o ato declaratório 
+e passa por várias fases. Se houver urgência, o Estado faz o depósito do valor do bem e o juiz pode deferir o 
+pedido de imissão provisória na posse.   
+ 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+Exemplo 3: a constituição de servidão administrativa não é autoexecutória. Se o proprietário se recusar, é 
+necessária ação judicial. 
+ 
+A autoexecutoriedade se desdobra em exigibilidade e executoriedade. 
+1ª Exigibilidade: refere-se à possibilidade de a Administração poder praticar atos administrativos de coerção 
+indireta sem necessidade de ordem judicial. 
+ 
+A Administração Pública, para garantir o cumprimento da lei, vai exigir que o indivíduo cumpra a obrigação e, 
+para tal, ela pratica atos de coerção indireta. 
+Exemplo: determinada lei estabelece que não é possível estacionar em local proibido. Para exigir que o 
+administrado cumpra a lei, a Administração estabelece a aplicação de multa em caso de descumprimento da 
+norma. 
+ 
+2º Executoriedade: significa que a Administração pode praticar atos de coerção direta sem necessidade de 
+ordem judicial.  
+✓ Equivale a uma execução forçada (“justiça com as próprias mãos” feita pela Administração). 
+ 
+Exemplo: a pessoa estaciona automóvel em local proibido e o carro é guinchado – Trata-se de exemplo de 
+execução direta. 
+ 
+D. Tipicidade – Apenas Maria Sylvia Zanella Di Pietro traz este atributo em seu livro. 
+ O ato administrativo corresponde a uma descrição legal, cujos efeitos estão tipificados na lei. 
+ 
+✓ Todas as vezes em que a Administração quiser os efeitos descritos pela lei, ela praticará o ato tipificado 
+na lei que possui aqueles determinados efeitos. 
+✓ O princípio da tipicidade é decorrência do princípio da legalidade. 
+ 
+Observação: apenas atos administrativos unilaterais possuem esse atributo.  
+✓ Ato unilateral é aquele que só depende da declaração de vontade da Administração. 
+ 
+O contrato administrativo é exemplo de ato bilateral e, portanto, os efeitos do contrato são definidos entre 
+as partes. 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+Bloco 5 
+ 
+6. ELEMENTOS OU REQUISITOS DO ATO ADMINISTRATIVO 
+ 
+Elemento é aquilo que constitui a declaração de vontade do Estado. 
+O professor destaca que não há uniformidade no tratamento do assunto, pois se trata de construção 
+doutrinária. 
+ 
+Ressalta-se que a classificação a ser trabalhada a partir de agora é a adotada majoritariamente pela doutrina. 
+✓ Assim, a maioria da doutrina entende que são elementos/requisitos essenciais do ato administrativo: 
+sujeito, forma, objeto, motivo e finalidade. 
+ 
+Celso Antônio Bandeira de Mello, por exemplo, traz uma classificação completamente diferente da que será 
+apresentada nesse tópico. 
+ 
+✓ Além dos elementos essenciais, há os elementos acidentais: condição, modo e encargo. 
+ 
+ 
+A. SUJEITO 
+ 
+1º. Conceito: sujeito é o agente público que declara a vontade do Estado, ou seja, pratica o ato administrativo 
+(vide Teoria do órgão). 
+✓ Sendo o Estado uma pessoa jurídica, ele necessita de agentes públicos que declarem sua vontade. 
+✓ O agente público não tem vontade. Ele apenas exerce a função pública. 
+✓ O agente público não faz o que quer, mas cumpre a lei executando as atribuições legais do órgão. 
+✓ O ato do agente público é reputado ao órgão ao qual está vinculado. 
+ 
+2º. Características 
+O sujeito que pratica o ato necessita de duas características: 
+ 
+• 
+Capacidade - Definida pelo Direito Civil: capacidade de compreender o mundo e de ter discernimento. 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+• 
+Competência –Trata-se de atribuição legal  para agir. É o Direito Administrativo que trata da 
+competência. 
+ 
+3º. Competência 
+Conceito: é a atribuição normativa para praticar o ato administrativo 
+✓ É competente aquele que recebe a atribuição da norma para agir. 
+ 
+Características da competência: 
+• 
+Decorre de norma expressa – Nenhum agente público é presumidamente competente. 
+• 
+É inderrogável – Não se modifica a competência por vontade das partes. 
+• 
+É improrrogável – No Direito Administrativo, não existe a prorrogação de competência.  
+A incompetência não se transmuda em competência. 
+• 
+É irrenunciável (poder-dever) – As competências administrativas são irrenunciáveis, pois, mais que um 
+poder de agir, há um dever de atuar. 
+ 
+Embora não seja renunciável, a competência admite delegação e avocação. 
+ 
+Atenção aos dispositivos abaixo: 
+ 
+Lei 9.784/99, art. 11: “A competência é irrenunciável e se exerce pelos órgãos administrativos a que foi 
+atribuída como própria, salvo os casos de delegação e avocação legalmente admitidos.” 
+ 
+Lei 9.784/99, art. 12: “Um órgão administrativo e seu titular poderão, se não houver impedimento legal, 
+delegar parte da sua competência a outros órgãos ou titulares, ainda que estes não lhe sejam 
+hierarquicamente subordinados, quando for conveniente, em razão de circunstâncias de índole técnica, social, 
+econômica, jurídica ou territorial. 
+(...)” 
+ 
+✓ Delegar é transferir o exercício da competência para outro. 
+✓ A delegação é a regra. Só não se delega nos casos em que a lei proíbe. Avocação é exceção. 
+✓ Somente é possível haver a delegação parcial da competência. Delegação total equivale à renúncia e, 
+portanto, ela não é possível. 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+✓ A delegação pode acontecer dentro ou fora da relação hierárquica. Assim sendo, a delegação pode 
+ocorrer em decorrência do poder hierárquico ou da cooperação. 
+✓ Toda delegação é ato discricionário e pode ser revogada a qualquer momento. 
+ 
+Lei 9.784/99, art. 13: “Não podem ser objeto de delegação:  
+I - a edição de atos de caráter normativo; 
+II - a decisão de recursos administrativos; 
+ 
+III - as matérias de competência exclusiva do órgão ou autoridade.” 
+ 
+✓ O art. 13 da Lei 9784/99 traz as vedações legais em relação à delegação.  
+ 
+Lei 9.784/99, art. 14: “O ato de delegação e sua revogação deverão ser publicados no meio oficial. 
+(...) 
+§ 3º As decisões adotadas por delegação devem mencionar explicitamente esta qualidade e considerar-se-ão 
+editadas pelo delegado.” 
+ 
+Lei 9.784/99, art. 15: “Será permitida, em caráter excepcional e por motivos relevantes devidamente 
+justificados, a avocação temporária de competência atribuída a órgão hierarquicamente inferior.” 
+ 
+✓ Se delegar é a regra, avocar é exceção. 

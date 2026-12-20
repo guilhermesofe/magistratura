@@ -1,0 +1,1062 @@
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+INTENSIVO II 
+DIREITO PROCESSUAL CIVIL 
+FERNANDO GAJARDONI 
+AULA 3 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+ 
+Tema: Continuação - Procedimentos Especiais em espécie  
+ 
+ 
+Sumário 
+3. 
+Ações de família 
+3.1. 
+Generalidade de direito material (relação perene entre litigantes) 
+3.2. 
+07 particularidades 
+4. 
+Ações possessórias 
+4.1. 
+Generalidades de direito material (distinções necessárias) 
+4.2. 
+Defesa jurídica das coisas 
+4.3. 
+Ações possessórias de rito especial 
+4.4. 
+Procedimento especial das possessórias individuais 
+4.5. 
+Procedimento especialíssimo das possessórias e petitórias nos casos de conflito coletivo 
+ 
+ 
+BLOCO 1 
+ 
+3. Ações de família 
+ 
+3.1. Generalidade de direito material (relação perene entre litigantes) 
+ 
+As ações de família têm uma particularidade: decorrem de uma relação perene, que tende a permanecer e não se 
+rompe definitivamente. 
+ 
+
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+Por essa razão, as ações de direito de família valorizam o diálogo. O objetivo é ajudar as partes a superarem suas 
+divergências e, ao menos, restabelecerem uma comunicação mínima.  
+ 
+Isso decorre da permanência da relação familiar e explica a grande importância atribuída à mediação. 
+ 
+3.2. 07 particularidades 
+ 
+a. Rol exemplificativo (art. 693 CPC) (separação Tema/STF 1053) 
+ 
+Art. 693. As normas deste Capítulo aplicam-se aos processos contenciosos de divórcio, separação, reconhecimento e 
+extinção de união estável, guarda, visitação e filiação. 
+ 
+O rol previsto no art. 693 do CPC é exemplificativo e deve ser interpretado de forma ampliativa, de modo a abranger 
+outras ações relacionadas ao Direito de Família. 
+ 
+Como exemplo de ação de família não expressamente mencionada no dispositivo, pode-se citar a ação de 
+reconhecimento de paternidade socioafetiva. 
+ 
+Embora o art. 693 faça referência às ações de separação, o STF, ao julgar o Tema 1.053 da repercussão geral, decidiu 
+que, após a promulgação da Emenda Constitucional nº 66/2010, a separação judicial deixou de ser requisito para o 
+divórcio e não mais subsiste como figura autônoma no ordenamento jurídico 
+ 
+b. Não se aplica aos ritos especiais, salvo subsidiariamente (art. 693, pu, CPC) 
+ 
+Art. 693, parágrafo único. A ação de alimentos e a que versar sobre interesse de criança ou de adolescente observarão 
+o procedimento previsto em legislação específica, aplicando-se, no que couber, as disposições deste Capítulo. 
+ 
+O procedimento das ações de família previsto no CPC não se aplica diretamente às demandas submetidas a rito 
+especial. É o caso da ação de alimentos, disciplinada pela Lei nº 5.478/1968, e das ações que envolvam interesses de 
+crianças e adolescentes, regidas pela legislação específica, especialmente pelo ECA. 
+ 
+Também devem ser observadas as disposições da Lei nº 8.560/1992 nas ações de investigação de paternidade. Em 
+regra, quanto mais completa e específica for a disciplina do procedimento especial, menor será o espaço para a 
+incidência das normas gerais do CPC. 
+ 
+As disposições do Capítulo das Ações de Família, entretanto, podem ser aplicadas subsidiariamente e no que forem 
+compatíveis com o procedimento previsto na legislação especial. 
+ 
+c. Audiência inaugural de mediação (694 e 695) que pode ser repetida (696) - diretriz. Dispensa (art. 334, § 4º, 
+CPC?) 
+ 
+O procedimento das ações de família privilegia a solução consensual do conflito. Por essa razão, o art. 694 do CPC 
+determina que sejam empregados todos os esforços para a autocomposição, inclusive com o auxílio de profissionais 
+de outras áreas do conhecimento. 
+ 
+
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+Art. 694. Nas ações de família, todos os esforços serão empreendidos para a solução consensual da controvérsia, 
+devendo o juiz dispor do auxílio de profissionais de outras áreas de conhecimento para a mediação e conciliação. 
+Parágrafo único. A requerimento das partes, o juiz pode determinar a suspensão do processo enquanto os litigantes 
+se submetem a mediação extrajudicial ou a atendimento multidisciplinar. 
+ 
+Recebida a petição inicial e apreciados, se houver, os pedidos de tutela provisória, o juiz determinará a citação do réu 
+para comparecer à audiência de mediação e conciliação, nos termos do art. 695 do CPC. 
+ 
+Art. 695. Recebida a petição inicial e, se for o caso, tomadas as providências referentes à tutela provisória, o juiz 
+ordenará a citação do réu para comparecer à audiência de mediação e conciliação, observado o disposto no art. 694. 
+§ 1º O mandado de citação conterá apenas os dados necessários à audiência e deverá estar desacompanhado de cópia 
+da petição inicial, assegurado ao réu o direito de examinar seu conteúdo a qualquer tempo. 
+§ 2º A citação ocorrerá com antecedência mínima de 15 (quinze) dias da data designada para a audiência. 
+§ 3º A citação será feita na pessoa do réu. 
+§ 4º Na audiência, as partes deverão estar acompanhadas de seus advogados ou de defensores públicos. 
+ 
+A tentativa de autocomposição não precisa se limitar a um único encontro. Conforme o art. 696 do CPC, a audiência 
+poderá ser dividida em tantas sessões quantas forem necessárias para viabilizar a solução consensual, sem prejuízo da 
+adoção de medidas jurisdicionais destinadas a evitar o perecimento de direitos. 
+ 
+Art. 696. A audiência de mediação e conciliação poderá dividir-se em tantas sessões quantas sejam necessárias para 
+viabilizar a solução consensual, sem prejuízo de providências jurisdicionais para evitar o perecimento do direito. 
+Pode ocorrer de haver possibilidade de dispensa dessa audiência? A maior parte da doutrina entende que não.  
+ 
+Discute-se se a audiência pode ser dispensada pela manifestação de desinteresse das partes. A posição majoritária da 
+doutrina entende que as hipóteses de dispensa previstas no art. 334, § 4º, do CPC não se aplicam automaticamente às 
+ações de família, pois foram estabelecidas especificamente para a audiência do procedimento comum. 
+ 
+Assim, ainda que ambas as partes manifestem desinteresse na autocomposição, a audiência prevista no art. 695 do 
+CPC deverá, em princípio, ser designada. A finalidade é possibilitar o restabelecimento do diálogo e a construção de 
+soluções consensuais, especialmente quando as partes precisam manter uma relação continuada em razão da 
+existência de filhos. 
+ 
+O professor concorda que a audiência não pode ser dispensada com fundamento direto no art. 334, § 4º, do CPC.  
+ 
+Art. 334, 4º A audiência não será realizada: 
+I - se ambas as partes manifestarem, expressamente, desinteresse na composição consensual; 
+II - quando não se admitir a autocomposição. 
+ 
+d. Citação do requerido sem contra-fé (695, § 1º) 
+ 
+Nas ações de família, o réu é citado para comparecer à audiência de mediação e conciliação sem receber a contrafé, 
+isto é, sem que o mandado de citação esteja acompanhado de cópia da petição inicial. 
+ 
+
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+Em regra, quando a citação ocorre por mandado ou por carta, o réu recebe uma cópia da petição inicial, o que lhe 
+permite conhecer as alegações formuladas e procurar assistência jurídica. Nas ações de família, contudo, o legislador 
+adotou solução diferente, com a finalidade de favorecer a autocomposição. 
+ 
+Isso porque as petições iniciais dessas ações frequentemente contêm acusações, críticas e a descrição de conflitos 
+familiares. O conhecimento imediato e descontextualizado dessas alegações pode acirrar os ânimos e dificultar o 
+diálogo na audiência. A ausência da contrafé busca, portanto, evitar o agravamento prévio do conflito e preservar um 
+ambiente mais favorável à mediação e à conciliação. 
+ 
+Essa regra não viola o contraditório nem o direito de defesa. Embora o réu não receba automaticamente a cópia da 
+petição inicial com o mandado de citação, permanece assegurado o direito de examinar integralmente seu conteúdo 
+a qualquer momento, pessoalmente ou por intermédio de advogado ou defensor público. A restrição, portanto, recai 
+apenas sobre o envio automático da contrafé, e não sobre o acesso aos autos. 
+ 
+Art. 695, § 1º. O mandado de citação conterá apenas os dados necessários à audiência e deverá estar desacompanhado 
+de cópia da petição inicial, assegurado ao réu o direito de examinar seu conteúdo a qualquer tempo. 
+ 
+e. Intervenção do MP – art. 698, § único. 
+ 
+O art. 178 do CPC estabelece as hipóteses gerais de intervenção do Ministério Público como fiscal da ordem jurídica: 
+ 
+Art. 178. O Ministério Público será intimado para, no prazo de 30 (trinta) dias, intervir como fiscal da ordem jurídica 
+nas hipóteses previstas em lei ou na Constituição Federal e nos processos que envolvam: 
+I – interesse público ou social; 
+II – interesse de incapaz; 
+III – litígios coletivos pela posse de terra rural ou urbana. 
+Parágrafo único. A participação da Fazenda Pública não configura, por si só, hipótese de intervenção do Ministério 
+Público. 
+ 
+Nas ações de família, o Ministério Público intervém, como fiscal da ordem jurídica, quando houver interesse de incapaz. 
+É o que ocorre, por exemplo, nas ações que discutem guarda, convivência ou alimentos de criança ou adolescente, 
+bem como no divórcio de pessoas que tenham filhos incapazes, quando houver questões relacionadas aos interesses 
+destes. 
+ 
+Art. 698. Nas ações de família, o Ministério Público somente intervirá quando houver interesse de incapaz e deverá 
+ser ouvido previamente à homologação de acordo. 
+ 
+Excepcionalmente, ainda que não haja interesse de incapaz, o Ministério Público intervirá nas ações de família em que 
+figure como parte vítima de violência doméstica e familiar, desde que não seja ele próprio parte da demanda. 
+ 
+Art. 698, parágrafo único. O Ministério Público intervirá, quando não for parte, nas ações de família em que figure 
+como parte vítima de violência doméstica e familiar, nos termos da Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria 
+da Penha). 
+ 
+
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+Essa intervenção busca assegurar proteção institucional à vítima diante das particularidades da violência doméstica, 
+entre elas a frequente subnotificação, a vulnerabilidade da vítima e a possibilidade de persistência do ciclo de violência.  
+ 
+f. Escuta especial em casos de abuso e alienação parental (699) (Rec. CNJ33/10 e Res. CNJ 299/2019) 
+ 
+Art. 699. Quando o processo envolver discussão sobre fato relacionado a abuso ou a alienação parental, o juiz, ao 
+tomar o depoimento do incapaz, deverá estar acompanhado por especialista. 
+ 
+Nas ações de família, a manifestação da criança ou do adolescente pode ser relevante para o julgamento, 
+especialmente quando há alegações de abuso ou alienação parental. Entretanto, a realização de perguntas diretas ou 
+inadequadas pode causar constrangimento, bloqueios emocionais, revitimização ou outros danos psicológicos. 
+ 
+Por essa razão, o art. 699 do CPC determina que, nesses casos, o juiz esteja acompanhado por profissional especializado 
+durante a tomada do depoimento. A participação desse profissional permite que a oitiva seja conduzida de maneira 
+adequada à idade, ao desenvolvimento e às condições emocionais da criança ou do adolescente. 
+ 
+Em regra, a criança ou o adolescente permanece em ambiente separado, apropriado e acolhedor, acompanhado por 
+profissional especializado. O depoimento é transmitido em tempo real à sala de audiência, na qual permanecem o juiz 
+e os demais participantes do processo. 
+ 
+A Recomendação CNJ nº 33/2010 orientou os tribunais a criarem serviços especializados para a oitiva de crianças e 
+adolescentes vítimas ou testemunhas de violência. Posteriormente, a Resolução CNJ nº 299/2019 regulamentou a 
+aplicação da Lei nº 13.431/2017 no âmbito do Poder Judiciário e estabeleceu, entre outras providências, a 
+obrigatoriedade de implantação de salas de depoimento especial nas comarcas.  
+ 
+g. Ações de guarda – art. 669-A (lei 14.713 de 2023) – mitigação dos arts. 694/696 
+ 
+A Lei nº 14.713/2023 acrescentou o art. 699-A ao CPC: 
+ 
+Art. 699-A. Nas ações de guarda, antes de iniciada a audiência de mediação e conciliação de que trata o art. 695 deste 
+Código, o juiz indagará às partes e ao Ministério Público se há risco de violência doméstica ou familiar, fixando o prazo 
+de 5 (cinco) dias para a apresentação de prova ou de indícios pertinentes. 
+ 
+A proteção prevista no dispositivo não se limita necessariamente à violência praticada contra a criança ou o 
+adolescente. Também abrange a violência sofrida por outro integrante do núcleo familiar, como o cônjuge ou 
+companheiro, pois essa circunstância interfere diretamente na segurança familiar e na definição da guarda. 
+ 
+A redação do dispositivo não é clara quanto ao momento em que a apuração deve ocorrer. A expressão “antes de 
+iniciada a audiência” pode transmitir a ideia de que a audiência já teria sido designada e de que a verificação do risco 
+ocorreria apenas no momento de sua abertura. Essa leitura, contudo, pode esvaziar a finalidade protetiva da norma. 
+ 
+Trata-se de mitigação da diretriz de estímulo à autocomposição prevista nos arts. 694 a 696 do CPC. A busca pela 
+solução consensual não deve prevalecer quando puder comprometer a segurança, a liberdade de manifestação ou a 
+dignidade da vítima. 
+ 
+
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+É importante observar, entretanto, que o art. 699-A não determina expressamente a dispensa da audiência. Essa 
+conclusão decorre da interpretação teleológica defendida pelo professor, orientada pela necessidade de proteção da 
+vítima e de prevenção da violência. 
+ 
+Atenção: no mais segue o rito comum (art. 697 do CPC) 
+ 
+4. Ações possessórias 
+ 
+4.1. Generalidades de direito material (distinções necessárias) 
+ 
+a) propriedade (art. 1.228 do CC) (título) 
+ 
+O art. 1.228 do Código Civil apresenta o conteúdo legal do direito de propriedade: 
+ 
+Art. 1.228, caput. O proprietário tem a faculdade de usar, gozar e dispor da coisa e o direito de reavê-la do poder de 
+quem quer que injustamente a possua ou detenha. 
+ 
+Esses poderes estão vinculados à titularidade do direito. Portanto, quando se discute a propriedade, é necessário 
+verificar se a pessoa possui título juridicamente apto a demonstrar sua condição de proprietária. 
+ 
+A propriedade, por ser um direito real, está ordinariamente associada a um título, que constitui o fundamento jurídico 
+de sua aquisição. Entretanto, o título, por si só, nem sempre transfere a propriedade. 
+ 
+b) posse (art. 1.196 do CC) (fato: visibilidade do domínio) (direta ou indireta – art. 1.197 do CC) 
+ 
+Diferentemente da propriedade, a posse não depende, necessariamente, da existência de título. Ela é identificada a 
+partir de uma situação concreta: o exercício, pleno ou parcial, de algum dos poderes inerentes à propriedade. 
+ 
+Art. 1.196. Considera-se possuidor todo aquele que tem de fato o exercício, pleno ou não, de algum dos poderes 
+inerentes à propriedade. 
+ 
+Possuidor é, portanto, aquele que exerce poder de fato sobre a coisa, conferindo-lhe destinação econômica e 
+exteriorizando um ou mais dos poderes próprios do domínio. Por essa razão, a posse é tradicionalmente apresentada 
+como a exteriorização ou visibilidade do domínio. 
+ 
+A proteção possessória concentra-se na situação de fato, cuja verificação é mais imediata do que a investigação da 
+titularidade do direito de propriedade. Como, na maioria das situações, o possuidor também é proprietário, a tutela 
+da posse acaba protegendo, ainda que indiretamente, a própria propriedade. Entretanto, a proteção possessória é 
+autônoma: a posse pode ser defendida mesmo quando o possuidor não é proprietário ou não possui título. 
+ 
+Posse direta e posse indireta 
+ 
+Art. 1.197. A posse direta, de pessoa que tem a coisa em seu poder, temporariamente, em virtude de direito pessoal 
+ou real, não anula a indireta, de quem aquela foi havida, podendo o possuidor direto defender a sua posse contra o 
+indireto. 
+
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+ 
+O proprietário pode reunir a propriedade e a posse direta da coisa. Também pode, contudo, transferir 
+temporariamente a outra pessoa o exercício de algum dos poderes inerentes ao domínio, ocasionando o 
+desdobramento da posse em direta e indireta. É o que ocorre, por exemplo, na locação.  
+ 
+A posse direta não elimina a indireta. Ambas coexistem e recebem proteção jurídica. Por isso, tanto o possuidor direto 
+quanto o indireto podem utilizar ações possessórias contra terceiros que ameacem ou violem sua posse. O possuidor 
+direto também pode defender sua posse contra o possuidor indireto, conforme prevê expressamente a parte final do 
+art. 1.197 do Código Civil. 
+ 
+c) detenção (art. 1.198 do CC) (fato) 
+ 
+A detenção, assim como a posse, corresponde a uma situação de fato, pois tanto o possuidor quanto o detentor 
+exercem materialmente poderes sobre a coisa. A principal diferença é que o detentor exerce esses poderes em nome 
+e no interesse de terceiro, com quem mantém relação de dependência ou subordinação. 
+ 
+O detentor era tradicionalmente denominado fâmulo da posse ou servidor da posse. Embora tenha contato direto e 
+poder material sobre o bem, não exerce posse própria, pois atua em cumprimento às ordens ou instruções do 
+verdadeiro possuidor. 
+ 
+Art. 1.198. Considera-se detentor aquele que, achando-se em relação de dependência para com outro, conserva a 
+posse em nome deste e em cumprimento de ordens ou instruções suas. 
+Parágrafo único. Aquele que começou a comportar-se do modo como prescreve este artigo, em relação ao bem e à 
+outra pessoa, presume-se detentor, até que prove o contrário. 
+ 
+Quando alguém exerce poderes sobre a coisa em seu próprio interesse, será, em regra, considerado possuidor. Quando 
+os exerce em nome de terceiro, em razão de uma relação de dependência e seguindo suas orientações, será 
+considerado mero detentor. 
+ 
+Exemplo: o caseiro que cuida do imóvel em nome do proprietário; 
+ 
+Na detenção, estão presentes a relação de dependência e o cumprimento de ordens ou instruções de outra pessoa. 
+ 
+BLOCO 02 
+ 
+4.2. Defesa jurídica das coisas 
+ 
+a) propriedade (ius possidendi) – ações petitórias (ÚNICA VIA)  
+ 
+As ações petitórias são aquelas que têm por objetivo a defesa da propriedade.  
+ 
+i) 
+CAUSA DE PEDIR: propriedade/domínio 
+ii) PEDIDO qualquer, inclusive a posse. 
+ 
+Exemplos (diversos) 
+
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+ 
+● Art. 500 do CC — compra e venda ad mensuram: ocorre quando a aquisição do imóvel é realizada com base 
+em sua extensão, sendo as medidas determinantes para a celebração do negócio. Se o adquirente comprovar 
+que recebeu o imóvel com área inferior àquela contratada, o Código Civil prevê três alternativas: requerer a 
+resolução do contrato; ou pleitear o abatimento proporcional do preço, por meio da ação quanti minoris; exigir 
+o complemento da área, se possível. Entende-se que essa última hipótese — exigência da área faltante — 
+possui natureza de ação petitória, pois o pedido se fundamenta no direito de propriedade do adquirente. 
+ 
+● Ação reivindicatória: é a ação do proprietário, com fundamento na propriedade, para obter a posse.  
+ 
+● 
+Ação de imissão na posse: apesar do nome, é uma ação petitória. Serve para que o proprietário que nunca 
+exerceu a posse do bem possa obtê-la. Exemplo: alguém compra um imóvel em leilão da Caixa Econômica 
+Federal sabendo que ele está ocupado por invasores. Nesse caso, cabe ação de imissão na posse contra os 
+ocupantes, para retirá-los do imóvel e permitir que o adquirente tome posse. Não se trata de ação 
+reivindicatória, porque nesta o proprietário já teve a posse em algum momento anterior. Na imissão na posse, 
+o adquirente nunca a exerceu, pois acabou de se tornar proprietário. 
+ 
+b) posse (ius possessionis) – 02 VIAS: desforço imediato da posse (art. 1.210, § 1º, do CC) e ações possessórias 
+ 
+ 
+● 
+Desforço imediato da posse: o possuidor esbulhado ou turbado pode reagir por conta própria para repelir a 
+agressão injusta à sua posse, desde que o faça imediatamente e de forma proporcional. Trata-se de hipótese 
+de autotutela. O proprietário também pode utilizar esse meio quando tiver poder de fato sobre a coisa. Ação 
+de direito material. 
+ 
+● 
+Ações possessórias: têm como causa de pedir a posse e como pedido também a posse. 
+ 
+i) CAUSA DE PEDIR: posse 
+ii)  PEDIDO: posse 
+ 
+Exemplos (apenas 03 espécies) (despejo não é!) (imissão na posse não é) (e a usucapião?) 
+ 
+● Ação de reintegração de posse  
+ 
+● Ação de manutenção da posse  
+ 
+● Ação de interdito proibitório  
+ 
+Despejo não possui natureza de ação possessória, pois se fundamenta no descumprimento do contrato de locação, e 
+não em uma violação à posse. O locatário é retirado do imóvel porque deixou de pagar os aluguéis ou descumpriu 
+outras obrigações contratuais. Trata-se, portanto, de ação fundada em direito obrigacional, por meio da qual o locador 
+busca a extinção da relação locatícia e a restituição do imóvel. 
+ 
+Imissão na posse também não possui natureza possessória, mas petitória. Por meio dela, aquele que adquiriu a 
+propriedade da coisa, mas nunca exerceu sua posse, busca obtê-la pela primeira vez. Assim, o pedido de imissão na 
+posse fundamenta-se no direito de propriedade, e não em uma posse anterior ou em sua violação.  
+
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+ 
+Obs. Usucapião: é possível atribuir à ação de usucapião natureza jurídica mista, embora prevaleça o entendimento de 
+que se trata de ação petitória. Sua causa de pedir consiste na aquisição da propriedade em razão do exercício da posse 
+mansa, pacífica e contínua por determinado período de tempo. O pedido é de reconhecimento da propriedade 
+adquirida pela usucapião. Assim, embora a aquisição do domínio decorra da posse, a ação tem por objeto o 
+reconhecimento do direito de propriedade. 
+ 
+ATENÇÃO: o proprietário, ainda que só tenha a posse indireta, pode se valer dos interditos possessórios (art. 1.197 do 
+CC). 
+ 
+Art. 1.197. A posse direta, de pessoa que tem a coisa em seu poder, temporariamente, em virtude de direito pessoal, 
+ou real, não anula a indireta, de quem aquela foi havida, podendo o possuidor direto defender a sua posse contra o 
+indireto. 
+ 
+O proprietário, seja ele possuidor direto ou apenas possuidor indireto — por ter cedido a posse direta a terceiro —, 
+pode valer-se tanto das ações petitórias quanto das ações possessórias. Isso porque, mesmo ao transferir a posse 
+direta, conserva a posse indireta do bem e, consequentemente, a legitimidade para defendê-la. 
+ 
+c) Detenção - desforço imediato da posse (art. 1.210, § 1º, do CC) (ocupação de bem público) (ÚNICA VIA)  
+ 
+O detentor não possui legitimidade para ajuizar ações petitórias, pois não é proprietário, nem ações possessórias, uma 
+vez que não exerce posse em nome próprio. Contudo, pode proteger a coisa mediante desforço imediato, atuando em 
+defesa da posse daquele em nome de quem exerce a detenção. 
+ 
+A função do detentor é guardar, conservar e vigiar a coisa. Assim, diante de uma invasão, o caseiro, por exemplo, pode 
+impedir a agressão injusta à posse de seu empregador. Caso não consiga proteger a coisa por meio do desforço 
+imediato, deverá comunicar o fato ao proprietário ou possuidor para que este adote as medidas judiciais cabíveis.  
+ 
+Art. 1.210. O possuidor tem direito a ser mantido na posse em caso de turbação, restituído no de esbulho, e segurado 
+de violência iminente, se tiver justo receio de ser molestado. 
+§ 1º O possuidor turbado, ou esbulhado, poderá manter-se ou restituir-se por sua própria força, contanto que o faça 
+logo; os atos de defesa, ou de desforço, não podem ir além do indispensável à manutenção, ou restituição da posse. 
+ 
+Ocupação de bem público: segundo o entendimento do STJ, a ocupação de bem público não configura posse, mas 
+mera detenção, independentemente do tempo de permanência no local. Por isso, o ocupante não pode valer-se de 
+ações possessórias ou petitórias, tampouco adquirir o bem por usucapião. 
+ 
+Assim, ainda que o particular ocupe um imóvel público por longo período, poderá ser retirado do local, pois a detenção 
+não se converte em posse. Embora possa repelir uma agressão injusta e imediata, não poderá propor ação de 
+usucapião, possessória ou petitória para permanecer no imóvel. 
+ 
+4.3. Ações possessórias de rito especial 
+ 
+a) Espécies (distinções) e fungibilidade/indiferença (554, caput, 560 e 567 CPC) 
+ 
+
+ 
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+São elas:  
+● Reintegração de posse: ocorre na hipótese de esbulho (perda da posse);  
+● Manutenção da posse: ocorre na hipótese de turbação (incômodo da posse); 
+● Interdito proibitório: ocorre na hipótese de ameaça de turbação ou esbulho da posse.  
+ 
+Exemplo de ameaça: há um acampamento em frente à propriedade, com placas indicando a intenção de invadi-la. 
+Como a invasão ainda não ocorreu, a medida adequada é o interdito proibitório. 
+ 
+Exemplo de turbação: uma fazenda possui quatro entradas, mas invasores bloqueiam três delas. Como ainda é possível 
+acessar o imóvel pela entrada restante, não houve perda da posse, mas limitação de seu pleno exercício. Nesse caso, 
+é cabível a ação de manutenção de posse, com pedido de desobstrução das três entradas. 
+ 
+Exemplo de esbulho: invasores ocupam a fazenda e retiram o possuidor do imóvel, provocando a perda da posse. 
+Nessa hipótese, é cabível a ação de reintegração de posse, com o objetivo de recuperar a posse do bem. 
+ 
+Nos termos dos arts. 554, caput, 560 e 567 do CPC, aplica-se, entre as ações possessórias, a regra da fungibilidade, 
+também chamada de regra da indiferença. Isso ocorre porque existe uma zona de incerteza entre a ameaça, a turbação 
+e o esbulho. No exemplo do bloqueio de três das quatro entradas da fazenda, a situação pode ser considerada 
+turbação, por limitar o exercício da posse, ou esbulho parcial, por provocar a perda da posse sobre determinados 
+acessos. 
+ 
+De acordo com o entendimento dominante, a regra da fungibilidade aplica-se apenas entre as ações possessórias. Não 
+incide entre ações possessórias e petitórias, pois elas possuem fundamentos distintos. 
+ 
+BLOCO 03 
+ 
+b) Ação de força nova x ação de força velha (art. 558 e § e 562 CPC) 
+ 
+As expressões “ação de força nova” e “ação de força velha” eram utilizadas pelo Código Civil de 1916, mas não 
+aparecem expressamente no Código Civil de 2002 nem no Código de Processo Civil de 2015. A distinção, contudo, 
+permanece relevante para definir o procedimento aplicável às ações possessórias. 
+ 
+Ação de força nova: é aquela proposta dentro de ano e dia contados da turbação ou do esbulho. Nesse caso, aplica-
+se o procedimento especial das ações possessórias. O possuidor poderá obter a medida liminar prevista no art. 562, 
+independentemente da demonstração de periculum in mora. Trata-se de hipótese especial de tutela da evidência, 
+fora do rol do art. 311 do CPC. 
+ 
+Ação de força velha: é aquela proposta depois de transcorridos ano e dia da turbação ou do esbulho. Nesse caso, a 
+ação seguirá o procedimento comum, sem perder sua natureza possessória, conforme o art. 558, parágrafo único, do 
+CPC. A concessão de tutela provisória dependerá da demonstração dos requisitos gerais previstos no art. 300, para a 
+tutela de urgência, ou no art. 311, para a tutela da evidência. 
+ 
+Art. 558. Regem o procedimento de manutenção e de reintegração de posse as normas da Seção II deste Capítulo 
+quando a ação for proposta dentro de ano e dia da turbação ou do esbulho afirmado na petição inicial. 
+
+ 
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+Parágrafo único. Passado o prazo referido no caput, será comum o procedimento, não perdendo, contudo, o caráter 
+possessório. 
+ 
+Art. 562. Estando a petição inicial devidamente instruída, o juiz deferirá, sem ouvir o réu, a expedição do mandado 
+liminar de manutenção ou de reintegração, caso contrário, determinará que o autor justifique previamente o alegado, 
+citando-se o réu para comparecer à audiência que for designada. 
+Parágrafo único. Contra as pessoas jurídicas de direito público não será deferida a manutenção ou a reintegração 
+liminar sem prévia audiência dos respectivos representantes judiciais. 
+ 
+● Termo inicial do prazo de ano e dia: ato único ou permanente, atos repetidos, comodato e ameaça 
+o Ato único ou permanente: ocorre quando o agente pratica a turbação ou o esbulho e permanece no 
+imóvel. Nesse caso, o prazo de ano e dia é contado da data do primeiro ato, ainda que seus efeitos se 
+prolonguem no tempo.  
+o Atos repetidos: ocorre, por exemplo, quando o vizinho entra reiteradamente na fazenda alheia com 
+seu gado para acessar um lago. Sendo os atos autônomos e sucessivos, o prazo é contado a partir do 
+último ato de turbação.  
+o Comodato: consiste no empréstimo gratuito de coisa não fungível. No comodato por prazo 
+determinado, o prazo de ano e dia começa a correr a partir do término do prazo contratual, caso o 
+comodatário não restitua o bem. No comodato por prazo indeterminado, o comodante deverá 
+notificar o comodatário para desocupar o imóvel, concedendo-lhe prazo razoável. O esbulho se 
+configura após o término do prazo fixado na notificação, momento a partir do qual começa a correr o 
+prazo de ano e dia.  
+o Ameaça: o interdito proibitório, é sempre ação de força nova. Enquanto a ameaça concreta e iminente 
+persistir, permanece cabível a tutela inibitória. Se a ameaça se concretizar, a situação passará a 
+caracterizar turbação ou esbulho, aplicando-se a tutela possessória correspondente em razão da 
+fungibilidade. 
+ 
+c) Objeto das ações possessórias (súmulas 228 STJ e 415 STF) 
+ 
+As ações possessórias destinam-se à proteção da posse e, portanto, recaem sobre bens que podem ser objeto de 
+apossamento ou apropriação. Em regra, a posse incide sobre coisas corpóreas, sejam elas móveis ou imóveis. Assim, 
+é possível utilizar as ações possessórias para proteger, por exemplo, a posse de um terreno, um animal, um automóvel, 
+um computador ou um celular. 
+ 
+Os direitos autorais podem ser protegidos por ações possessórias? Não. 
+ 
+Súmula 228 do STJ: É inadmissível o interdito proibitório para a proteção do direito autoral. 
+ 
+Os direitos autorais possuem natureza incorpórea e, por isso, não são objeto de posse nem podem ser protegidos por 
+ações possessórias. Isso não significa que estejam desprotegidos, sua tutela deverá ocorrer por meio das medidas 
+específicas previstas na legislação autoral. 
+ 
+As servidões podem ser protegidas por ações possessórias? Sim. 
+ 
+
+ 
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+Súmula 415 do STF: Servidão de trânsito não titulada, mas tornada permanente, sobretudo pela natureza das obras 
+realizadas, considera-se aparente, conferindo direito à proteção possessória. 
+ 
+A servidão é um direito real constituído em benefício de um prédio dominante, impondo uma restrição ao prédio 
+serviente. É o que ocorre, por exemplo, nas servidões de passagem ou de aqueduto. 
+ 
+Embora a servidão seja um direito incorpóreo, seu exercício pode se exteriorizar por meio de atos materiais e sinais 
+visíveis e permanentes, permitindo a tutela possessória. Assim, as servidões aparentes podem ser protegidas por ações 
+possessórias quando houver ameaça, turbação ou esbulho ao seu exercício. 
+ 
+d) Competência 
+ 
+● Material (CF) – Súmula 23 STF 
+ 
+Competência da Justiça do Trabalho para ações possessórias 
+ 
+Há hipótese em que a ação possessória será processada e julgada pela Justiça do Trabalho. 
+ 
+Súmula Vinculante 23 do STF: A Justiça do Trabalho é competente para processar e julgar ação possessória ajuizada 
+em decorrência do exercício do direito de greve pelos trabalhadores da iniciativa privada. 
+ 
+Durante uma greve, os trabalhadores podem ocupar indevidamente as dependências da empresa, causando turbação 
+ou esbulho da posse. Nessa hipótese, o empregador poderá ajuizar a ação possessória cabível perante a Justiça do 
+Trabalho. 
+ 
+● Valorativo – JEC – art. 3º, inciso IV, da lei 9.099/95 
+ 
+O Juizado Especial Cível possui competência para processar e julgar ações possessórias relativas a bens imóveis cujo 
+valor não exceda 40 salários mínimos, desde que observados os demais requisitos da Lei nº 9.099/1995. 
+ 
+Art. 3º O Juizado Especial Cível tem competência para conciliação, processo e julgamento das causas cíveis de menor  
+IV - as ações possessórias sobre bens imóveis de valor não excedente ao fixado no inciso I deste artigo. 
+ 
+● Territorial: imóveis (art. 47, § 2º, CPC) (art. 60 CPC) e móveis (art. 46 CPC) 
+ 
+Nas ações possessórias relativas a bens imóveis, é competente o foro da situação da coisa. Trata-se de competência 
+territorial absoluta, conforme dispõe o art. 47, § 2º, do CPC: 
+ 
+Art. 47. Para as ações fundadas em direito real sobre imóveis é competente o foro de situação da coisa. 
+§ 1º O autor pode optar pelo foro de domicílio do réu ou pelo foro de eleição se o litígio não recair sobre direito de 
+propriedade, vizinhança, servidão, divisão e demarcação de terras e de nunciação de obra nova. 
+§ 2º A ação possessória imobiliária será proposta no foro de situação da coisa, cujo juízo tem competência absoluta. 
+ 
+Essa regra aplica-se às verdadeiras ações possessórias, isto é, àquelas fundadas na ocorrência de ameaça, turbação ou 
+esbulho. Se a pretensão de restituição do imóvel decorrer da resolução ou do descumprimento de um contrato, a 
+
+ 
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+natureza da ação será predominantemente obrigacional, ainda que haja pedido de reintegração na posse. Nesse caso, 
+não incide necessariamente a regra de competência absoluta do art. 47, § 2º, do CPC. 
+ 
+É possível que o imóvel esteja situado no território de mais de um Estado, comarca, seção ou subseção judiciária, como 
+ocorre com uma fazenda localizada parcialmente em São Paulo e parcialmente em Minas Gerais. Nessa hipótese, 
+aplica-se o art. 60 do CPC: 
+ 
+Art. 60. Se o imóvel se achar situado em mais de um Estado, comarca, seção ou subseção judiciária, a competência 
+territorial do juízo prevento estender-se-á sobre a totalidade do imóvel. 
+ 
+Assim, o juízo que se tornar prevento terá sua competência territorial estendida à totalidade do imóvel. Nos termos 
+do art. 59 do CPC, a prevenção é determinada pelo registro ou pela distribuição da petição inicial. 
+ 
+Nas ações relativas à posse de bens móveis, aplica-se, em regra, o art. 46 do CPC. A ação deverá ser proposta no foro 
+do domicílio do réu. 
+ 
+Art. 46. A ação fundada em direito pessoal ou em direito real sobre bens móveis será proposta, em regra, no foro de 
+domicílio do réu. 
+§ 1º Tendo mais de um domicílio, o réu será demandado no foro de qualquer deles. 
+§ 2º Sendo incerto ou desconhecido o domicílio do réu, ele poderá ser demandado onde for encontrado ou no foro de 
+domicílio do autor. 
+§ 3º Quando o réu não tiver domicílio ou residência no Brasil, a ação será proposta no foro de domicílio do autor, e, se 
+este também residir fora do Brasil, a ação será proposta em qualquer foro. 
+§ 4º Havendo 2 (dois) ou mais réus com diferentes domicílios, serão demandados no foro de qualquer deles, à escolha 
+do autor. 
+§ 5º A execução fiscal será proposta no foro de domicílio do réu, no de sua residência ou no do lugar onde for 
+encontrado.     
+ 
+BLOCO 04 
+ 
+e) Legitimação 
+ 
+● Ativa (possuidor) (proprietário) (compossuidor) (esbulhador?) 
+ 
+1) Possuidor: é aquele que exerce poderes de fato sobre a coisa. O possuidor que sofre ameaça, turbação ou 
+esbulho pode propor a ação possessória cabível, inclusive contra o próprio proprietário, pois, nessas ações, 
+discute-se a posse, e não o domínio; 
+ 
+2) Proprietário: ele pode exercer a posse direta ou, caso tenha cedido temporariamente a posse direta a terceiro, 
+conservar a posse indireta, nos termos do art. 1.197 do Código Civil. Nessa condição, poderá valer-se das ações 
+possessórias; 
+ 
+3) Compossuidor: é aquele que exerce a posse em conjunto com outras pessoas. Pode propor ação possessória 
+contra terceiros e também contra outro compossuidor que impeça ou restrinja indevidamente o exercício da 
+composse; 
+
+ 
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+ 
+Art. 1.314. Cada condômino pode usar da coisa conforme sua destinação, sobre ela exercer todos os direitos 
+compatíveis com a indivisão, reivindicá-la de terceiro, defender a sua posse e alhear a respectiva parte ideal, ou gravá-
+la. 
+Parágrafo único. Nenhum dos condôminos pode alterar a destinação da coisa comum, nem dar posse, uso ou gozo 
+dela a estranhos, sem o consenso dos outros. 
+ 
+4) Esbulhador: mesmo aquele que exerce posse injusta pode defendê-la contra atos posteriores de terceiros.   
+ 
+● Passiva (esb/turb/ameaçador) (proprietário) (compossuidor) (PP) 
+ 
+1) Turbador, esbulhador, ameaçador: é aquele que pratica o ato de ameaça, turbação ou esbulho que 
+fundamenta a ação possessória. Em regra, qualquer pessoa que pratique a agressão à posse pode figurar no 
+polo passivo; 
+ 
+2) Proprietário: poderá ser réu na ação possessória quando praticar ato de ameaça, turbação ou 
+esbulho contra o possuidor direto; 
+ 
+3) Compossuidor: poderá figurar no polo passivo quando impedir ou restringir indevidamente o 
+exercício da posse comum pelos demais compossuidores, passando a exercer posse exclusiva sobre 
+a coisa ou parte dela;  
+ 
+4) Poder público: poderá ser réu em ação possessória quando praticar ameaça, turbação ou esbulho. 
+ 
+Participação do cônjuge (art. 73, §§2º e 3º CPC) e união estável (art. 73, § 3º CPC) 
+ 
+Nas ações possessórias imobiliárias, a participação do cônjuge não é obrigatória em todas as situações. De 
+acordo com o art. 73, § 2º, do CPC, ela somente será indispensável quando houver: 
+● Composse, hipótese em que ambos os cônjuges exercem a posse sobre o bem; ou 
+● Ato praticado por ambos, quando a ameaça, a turbação ou o esbulho for imputável aos dois cônjuges. 
+ 
+Art. 73. O cônjuge necessitará do consentimento do outro para propor ação que verse sobre direito real 
+imobiliário, salvo quando casados sob o regime de separação absoluta de bens. 
+§ 2º Nas ações possessórias, a participação do cônjuge do autor ou do réu somente é indispensável nas 
+hipóteses de composse ou de ato por ambos praticado. 
+ 
+Fora dessas hipóteses, não há necessidade de participação do cônjuge nem de formação de litisconsórcio 
+necessário. 
+ 
+A mesma regra aplica-se à união estável, desde que sua existência esteja comprovada nos autos, conforme 
+determina o § 3º: 
+ 
+
+ 
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+Art. 73. O cônjuge necessitará do consentimento do outro para propor ação que verse sobre direito real 
+imobiliário, salvo quando casados sob o regime de separação absoluta de bens. 
+§ 3º Aplica-se o disposto neste artigo à união estável comprovada nos autos. 
+ 
+A exigência de comprovação decorre do fato de que a união estável nem sempre possui registro formal ou é conhecida 
+pela parte contrária e pelo juízo. Essa previsão busca preservar a boa-fé processual e impedir a posterior alegação 
+estratégica de nulidade — a chamada “nulidade de algibeira” — por quem deixou de informar oportunamente a 
+existência da união. 
+ 
+4.4. Procedimento especial das possessórias individuais 
+ 
+ 
+a) Petição inicial (319/320 CPC) (notificação prévia desnecessária) 
+ 
+A petição inicial deverá observar os requisitos gerais previstos nos arts. 319 e 320 do CPC.  
+ 
+Em regra, não se exige notificação prévia para o ajuizamento da ação possessória. Não há dispositivo legal que obrigue 
+o possuidor a comunicar previamente o adversário para que cesse a ameaça, a turbação ou o esbulho. A notificação 
+será necessária, contudo, quando indispensável para constituir a posse precária, como ocorre no comodato por prazo 
+indeterminado. Nesse caso, antes da notificação e do término do prazo concedido para a restituição do bem, ainda 
+não estará configurado o esbulho.  
+ 
+● Cumulação de pedidos (art. 555, CPC) (outras cumulações: rito comum) 
+ 
+O art. 555 do CPC permite ao autor cumular com o pedido possessório, sem afastar o procedimento especial: a 
+condenação em perdas e danos; e a indenização pelos frutos indevidamente percebidos. 
+ 
+Art. 555. É lícito ao autor cumular ao pedido possessório o de: 
+I - condenação em perdas e danos; 
+II - indenização dos frutos. 
+Parágrafo único. Pode o autor requerer, ainda, imposição de medida necessária e adequada para: 
+I - evitar nova turbação ou esbulho; 
+II - cumprir-se a tutela provisória ou final. 
+ 
+A cumulação com outros pedidos não previstos no art. 555 é possível, porém, deverá ser adotado o procedimento 
+comum, sem prejuízo da utilização das técnicas específicas do procedimento possessório que sejam compatíveis. 
+ 
+● Função social da propriedade/posse (170 da CF e 1228, § 1º, do CC) 
+ 
+A Constituição Federal estabelece que a propriedade deverá atender à sua função social. A mesma diretriz é 
+reproduzida pelo art. 1.228, § 1º, do Código Civil. 
+ 
+Embora os textos legais se refiram principalmente à função social da propriedade, parte da doutrina, como Luiz Edson 
+Fachin, sustenta a existência de uma função social da posse. Segundo essa concepção, a proteção possessória somente 
+deveria ser concedida quando o exercício da posse estivesse de acordo com sua função social. 
+
+ 
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+ 
+Essa segunda posição não prevalece na jurisprudência brasileira. Em regra, a concessão da tutela possessória depende 
+da demonstração dos requisitos estabelecidos pelo art. 561 do CPC, não sendo o cumprimento da função social 
+considerado requisito autônomo. 
+ 
+b) Admissibilidade 
+ 
+Ao examinar a petição inicial, o juiz poderá: 
+● indeferi-la, quando presente alguma das hipóteses legais; 
+● determinar sua emenda ou complementação, conforme o art. 321 do CPC; ou 
+● admitir seu processamento. 
+ 
+c) Liminar (tutela de evidência) 
+ 
+A liminar prevista no art. 562 do CPC, aplicável às ações de manutenção e reintegração de posse de força nova, é 
+tradicionalmente classificada como tutela da evidência. 
+ 
+Sua concessão não depende da demonstração de perigo de dano ou de risco ao resultado útil do processo. O autor 
+deverá comprovar os requisitos específicos do art. 561 do CPC, inclusive que a turbação ou o esbulho ocorreu dentro 
+de ano e dia. 
+ 
+● Audiência de justificação (art. 562, caput, 563/564 CPC) 
+ 
+O juiz poderá determinar que o autor justifique previamente suas alegações, designando audiência para a produção 
+de prova oral. 
+ 
+Essa audiência tem a finalidade específica de verificar a presença dos requisitos necessários à concessão da liminar 
+possessória. A prova produzida não se destina, em princípio, ao julgamento definitivo do mérito nem substitui a 
+instrução probatória posterior.   
+ 
+Art. 562. Estando a petição inicial devidamente instruída, o juiz deferirá, sem ouvir o réu, a expedição do mandado 
+liminar de manutenção ou de reintegração, caso contrário, determinará que o autor justifique previamente o alegado, 
+citando-se o réu para comparecer à audiência que for designada. 
+Parágrafo único. Contra as pessoas jurídicas de direito público não será deferida a manutenção ou a reintegração 
+liminar sem prévia audiência dos respectivos representantes judiciais. 
+ 
+ Art. 563. Considerada suficiente a justificação, o juiz fará logo expedir mandado de manutenção ou de reintegração. 
+ 
+ Art. 564. Concedido ou não o mandado liminar de manutenção ou de reintegração, o autor promoverá, nos 5 (cinco) 
+dias subsequentes, a citação do réu para, querendo, contestar a ação no prazo de 15 (quinze) dias. 
+ 
+● Contra a Pessoa Jurídica de Direito Público (art. 562, parágrafo, CPC) (ADI 4296 impacta?) 
+ 
+Art. 562, Parágrafo único. Contra as pessoas jurídicas de direito público não será deferida a manutenção ou a 
+reintegração liminar sem prévia audiência dos respectivos representantes judiciais. 
+
+ 
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+ 
+Nos termos do art. 562, parágrafo único, do CPC, não poderá ser concedida liminar de manutenção ou reintegração 
+de posse contra pessoa jurídica de direito público sem a prévia audiência de seu representante judicial. 
+ 
+O professor tem dúvidas sobre a constitucionalidade desse artigo.  
+ 
+Na ADI 4.296, o STF declarou inconstitucional o art. 22, § 2º, da Lei nº 12.016/2009, que também condicionava a 
+concessão de liminar em mandado de segurança coletivo à prévia audiência do representante da pessoa jurídica de 
+direito público. O Tribunal entendeu que essa exigência restringia indevidamente o poder geral de cautela do 
+magistrado. 
+ 
+A decisão não declarou a inconstitucionalidade do art. 562, parágrafo único, do CPC, que permanece em vigor. É 
+possível sustentar, por analogia, que a mesma razão de decidir seria aplicável ao dispositivo das ações possessórias. 
+Trata-se, porém, de construção doutrinária, e não de declaração de inconstitucionalidade já realizada pelo STF. Em 
+questões objetivas, portanto, deve-se observar a literalidade do art. 562, parágrafo único. 
+ 
+● Caução (559 CPC) 
+ 
+Art. 559. Se o réu provar, em qualquer tempo, que o autor provisoriamente mantido ou reintegrado na posse carece 
+de idoneidade financeira para, no caso de sucumbência, responder por perdas e danos, o juiz designar-lhe-á o prazo 
+de 5 (cinco) dias para requerer caução, real ou fidejussória, sob pena de ser depositada a coisa litigiosa, ressalvada a 
+impossibilidade da parte economicamente hipossuficiente. 
+ 
+A caução funciona como contracautela, destinada a assegurar a reparação dos prejuízos suportados pelo réu caso a 
+decisão provisória seja posteriormente revogada. Se a caução não for prestada, poderá ser determinado o depósito 
+da coisa litigiosa. 
+ 
+Essa exigência não se aplica quando o autor for economicamente hipossuficiente, pois não pode constituir obstáculo 
+ao acesso à justiça e à proteção possessória. 
+ 
+BLOCO 05 
+ 
+d) Resposta-Contestação (15 dias) 
+ 
+O réu poderá apresentar, na contestação, todas as defesas processuais e de mérito cabíveis. 
+ 
+● Cumulação de pedidos (556 CPC) (indenização e retenção por benfeitorias - art. 538, § 2º, CPC). 
+ 
+O art. 556 do CPC permite que o réu alegue, na própria contestação, ter sido o verdadeiro ofendido em sua posse e 
+formule contra o autor pedidos de proteção possessória e de indenização pelos prejuízos decorrentes da turbação ou 
+do esbulho: 
+ 
+Art. 556. É lícito ao réu, na contestação, alegando que foi o ofendido em sua posse, demandar a proteção possessória 
+e a indenização pelos prejuízos resultantes da turbação ou do esbulho cometido pelo autor. 
+ 
+
+ 
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+Assim, o réu poderá sustentar que o autor é o verdadeiro turbador ou esbulhador e requerer, na própria contestação, 
+a proteção de sua posse e a reparação dos prejuízos sofridos, independentemente de reconvenção. 
+ 
+O direito de retenção por benfeitorias também deverá ser alegado na contestação, durante a fase de conhecimento: 
+ 
+§ 2º O direito de retenção por benfeitorias deve ser exercido na contestação, na fase de conhecimento. 
+ 
+● Ação dúplice ou pedido contraposto? (cabe reconvenção?) 
+ 
+Pedido contraposto é a pretensão formulada pelo réu contra o autor na própria contestação, com fundamento nos 
+fatos discutidos na ação. 
+ 
+Ação dúplice, por sua vez, é aquela em que a própria natureza da relação jurídica discutida permite que a decisão 
+produza tutela favorável ao réu, independentemente do ajuizamento de uma ação autônoma. 
+ 
+Há divergência doutrinária sobre a natureza do art. 556 do CPC. Para alguns, trata-se de ação dúplice; para outros, de 
+autorização para a formulação de pedido contraposto. Segundo a posição apresentada pelo professor, o dispositivo 
+reúne as duas características. 
+ 
+Quanto à proteção possessória, a ação teria natureza dúplice, pois o réu pode alegar que o verdadeiro turbador ou 
+esbulhador é o próprio autor. Já a pretensão de indenização pelos prejuízos sofridos depende de pedido expresso do 
+réu, formulado na contestação, caracterizando pedido contraposto. 
+ 
+A reconvenção será cabível quando o réu pretender formular outros pedidos contra o autor que não estejam 
+abrangidos pelo art. 556 do CPC, desde que preenchidos os requisitos do art. 343 do CPC. 
+ 
+● Arguição de usucapião (súmula 237 do STF) (art. 13 da Lei 10.257/2001) 
+ 
+É possível que o réu alegue a usucapião como matéria de defesa, conforme reconhece a Súmula 237 do STF: 
+ 
+Súmula 237 do STF. O usucapião pode ser argüido em defesa. 
+ 
+Exemplo: o autor ajuíza ação possessória e o réu afirma que encontrou a área desocupada e passou a exercer sobre 
+ela posse pública, mansa, pacífica, contínua e sem oposição durante o período exigido em lei, preenchendo os demais 
+requisitos da usucapião. Nesse caso, poderá alegar a aquisição da propriedade como matéria de defesa, com a 
+finalidade de impedir a concessão da proteção possessória pretendida pelo autor. 
+ 
+Em regra, o reconhecimento da usucapião como matéria de defesa serve apenas para solucionar a controvérsia 
+possessória. A sentença não constitui título hábil para o registro da propriedade, pois não foram observadas todas as 
+exigências próprias da ação de usucapião, como a participação dos confinantes e dos demais interessados. Para 
+registrar a propriedade, o réu deverá, posteriormente, valer-se da via adequada. 
+ 
+Há exceção para a usucapião especial urbana. O art. 13 do Estatuto da Cidade estabelece: 
+ 
+
+ 
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+Art. 13. A usucapião especial de imóvel urbano poderá ser invocada como matéria de defesa, valendo a sentença que 
+a reconhecer como título para registro no cartório de registro de imóveis. 
+ 
+● Exceção de domínio (art. 1.210, § 2º, CC e 557 CPC) (posse disputada com base no domínio - súmula 487/STF) 
+(terceiros: FP - Súmula 637/STJ) 
+ 
+O ordenamento jurídico separa a tutela possessória da tutela petitória. Na ação possessória, discute-se a posse; na 
+ação petitória, discute-se o direito de propriedade ou outro direito real sobre a coisa. 
+ 
+A finalidade dessa separação é proteger o possuidor até mesmo contra o proprietário. O proprietário não pode praticar 
+esbulho ou turbação e justificar sua conduta apenas com fundamento no domínio. Caso pretenda recuperar o bem, 
+deverá utilizar a medida judicial adequada. 
+ 
+Art. 1210, § 2º  Não obsta à manutenção ou reintegração na posse a alegação de propriedade, ou de outro direito 
+sobre a coisa. 
+ 
+Art. 557. Na pendência de ação possessória é vedado, tanto ao autor quanto ao réu, propor ação de reconhecimento 
+do domínio, exceto se a pretensão for deduzida em face de terceira pessoa. 
+Parágrafo único. Não obsta à manutenção ou à reintegração de posse a alegação de propriedade ou de outro direito 
+sobre a coisa. 
+ 
+Enquanto estiver pendente a ação possessória, o autor e o réu não poderão propor entre si ação destinada ao 
+reconhecimento do domínio sobre o mesmo bem. Primeiro deverá ser resolvida a controvérsia possessória e, 
+posteriormente, poderá ser discutida a propriedade em ação petitória. 
+ 
+A alegação de usucapião é admitida porque seu fundamento está na posse qualificada exercida pelo réu durante o 
+período estabelecido em lei. Não se trata de simples invocação do título de propriedade para justificar a agressão 
+possessória. 
+ 
+Súmula 487 do STF: Será deferida a posse a quem, evidentemente, tiver o domínio, se com base neste for ela 
+disputada. 
+ 
+O enunciado deve ser interpretado restritivamente. Sua aplicação pode ocorrer quando nenhuma das partes 
+comprovar posse autônoma e ambas disputarem a posse exclusivamente com fundamento em seus títulos de domínio. 
+Se uma das partes comprovar a posse, a mera alegação de propriedade da outra não será suficiente para afastar a 
+proteção possessória. 
+ 
+A proibição do art. 557 do CPC não alcança pretensão formulada contra terceira pessoa. Além disso, o STJ reconhece 
+que o ente público pode intervir em ação possessória entre particulares e alegar, inclusive, o domínio: 
+ 
+Súmula 637 do STJ: O ente público detém legitimidade e interesse para intervir, incidentalmente, na ação possessória 
+entre particulares, podendo deduzir qualquer matéria defensiva, inclusive, se for o caso, o domínio. 
+ 
+e) Rito Comum (art. 566 CPC) 
+ 
+
+ 
+ 
+ 
+20 
+www.g7juridico.com.br 
+ 
+Depois das etapas específicas do procedimento possessório, como a apreciação da liminar e a eventual audiência de 
+justificação, aplicam-se as regras do procedimento comum: 
+ 
+Art. 566. Aplica-se, quanto ao mais, o procedimento comum. 
+ 
+4.5. Procedimento especialíssimo das possessórias e petitórias (565, § 5º, CPC: REsp 1992184/SP) nos casos de 
+conflito coletivo  
+ 
+As regras anteriormente examinadas referem-se principalmente às ações possessórias individuais. O CPC estabelece 
+tratamento específico para os conflitos coletivos pela posse de imóvel, especialmente nos arts. 554 e 565. 
+ 
+Esse procedimento também se aplica, no que couber, aos conflitos coletivos sobre a propriedade de imóvel, ou seja, 
+às ações petitórias coletivas: 
+ 
+Art. 565. § 5º Aplica-se o disposto neste artigo ao litígio sobre propriedade de imóvel. 
+ 
+No julgamento do REsp 1.992.184/SP, o STJ reconheceu que as regras processuais destinadas aos litígios possessórios 
+coletivos também se aplicam às ações petitórias coletivas. 
+ 
+O caráter coletivo do conflito não decorre apenas da impossibilidade de identificar todos os ocupantes. Deve-se 
+considerar a existência de um grupo numeroso envolvido na ocupação e a dimensão social do litígio. A indeterminação 
+total ou parcial dos ocupantes é frequente, mas não constitui o único critério para a caracterização do conflito coletivo. 
+ 
+● Legitimidade passiva e citação dos réus (art. 554, §§ CPC) 
+ 
+Nas ações possessórias em que figure no polo passivo grande número de pessoas, deverão ser adotadas as seguintes 
+providências: 
+ 
+1) Citação pessoal dos ocupantes encontrados: o oficial de justiça comparecerá ao local e citará pessoalmente 
+as pessoas ali encontradas, identificando-as sempre que possível.  
+ 
+2) Citação por edital dos demais ocupantes: aqueles que não forem encontrados ou identificados serão citados 
+por edital.  
+ 
+3) Intimação do Ministério Público e Defensoria Pública: o Ministério Público deverá ser intimado para intervir 
+no processo, em razão da existência de litígio coletivo pela posse de imóvel rural ou urbano, nos termos dos 
+arts. 178, III, e 554, § 1º, do CPC. A Defensoria Pública deverá ser intimada quando o conflito envolver pessoas 
+em situação de hipossuficiência econômica. Parte da doutrina qualifica essa intervenção como atuação de 
+custos vulnerabilis, destinada à proteção dos interesses e das garantias processuais das pessoas vulneráveis.  
+ 
+4) Ampla publicidade da ação: o juiz deverá determinar a divulgação da existência do processo e dos respectivos 
+prazos por meio de anúncios em jornal ou rádio local, publicação de cartazes na região do conflito e outros 
+meios adequados para dar ciência aos ocupantes. 
+ 
+● Audiência de conciliação (hipóteses) e participação de terceiros (art. 565 e §§ CPC) 
+
+ 
+ 
+ 
+21 
+www.g7juridico.com.br 
+ 
+ 
+ Nos conflitos coletivos pela posse de imóvel, o art. 565 do CPC prevê a realização de audiência de mediação em duas 
+hipóteses: 
+ 
+1) Ação possessória coletiva de força velha: quando o esbulho ou a turbação tiver ocorrido há mais de ano e dia, 
+o juiz deverá designar audiência de mediação antes de examinar o pedido de concessão da medida liminar.  
+ 
+2) Liminar não executada no prazo de um ano: se a medida liminar tiver sido concedida, mas não for executada 
+no prazo de um ano contado de sua concessão, o juiz deverá designar audiência de mediação antes de 
+determinar seu cumprimento.  
+ 
+Nas ações possessórias coletivas de força nova, propostas dentro de ano e dia da turbação ou do esbulho, a realização 
+prévia da audiência não é obrigatória como condição para a análise da liminar. Isso não impede que o juiz estimule a 
+solução consensual em momento posterior. 

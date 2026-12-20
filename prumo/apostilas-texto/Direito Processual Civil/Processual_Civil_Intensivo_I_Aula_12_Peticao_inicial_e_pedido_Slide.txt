@@ -1,0 +1,106 @@
+DIREITO PROCESSUAL CIVIL – FERNANDO GAJARDONI
+Aula 12
+
+Aula: Petição inicial e pedido
+
+www.g7juridico.com.br
+1. Petição inicial
+1.1. Aspectos gerais e conceito (instrumento da demanda)
+1.2. Momentos da petição inicial e seus efeitos
+a)
+Na propositura/protocolo: início do processo (312 do CPC)
+b)
+No registro (juízo único) ou distribuição (vários juízos): 
+i)
+perpetuatio jurisdictionis (43 CPC)
+ii)
+prevenção (59 e 286 CPC)
+c)
+No despacho positivo: interrupção precária prescrição (incompetência), 
+c/ retroação à data da propositura/protocolo (240, § 1º, CPC e 202, I, CC)
+
+www.g7juridico.com.br
+1. Petição inicial
+1.3. Requisitos da petição inicial (art. 319/320 CPC)
+a)
+Partes e suas qualificações (§§ - diligências/dispensa) (conflitos 
+possessórios coletivos e réus incertos – art. 554 e §§ CPC)
+b)
+Opção pela realização da audiência do art. 334 CPC
+c)
+Valor da causa (291/293 CPC) (conceito) (292 § 3º x 293 CPC) (292 
+V, CPC )(292, III, §§ 1º e 2º, CPC)
+d)
+Custas (290 CPC) (s/485, § 1º) (s/sucumbência) (ENAM2024) 
+e)
+Documentos indispensáveis (320, CPC) (procuração? Art. 104 CPC)
+f)
+Requisitos específicos (330, § 2º e 3º, CPC) (917, § 3º, CPC) (etc) 
+
+www.g7juridico.com.br
+2. Pedido
+2.1. Espécies (imediato/mediato)
+2.2. Princípio da congruência ou da adstrição (141 e 492 CPC) (Pontos 
+sensíveis: previdenciário e processo coletivo)
+2.3. Pedido certo/expresso (322 CPC). Exceções
+ 
+a) pedidos implícitos (322, §2º, CPC) (Exemplos) 
+ 
+b) cumulação legal de pedidos: 
+ 
+ 
+i) Prestações periódicas (323 CPC); 
+ 
+ 
+ii) Consectários legais (322, § 1º, CPC) (404 CC) (ATENÇÃO: REsp 1795982)
+ 
+ 
+iii) Sucumbência (322, § 1º, e 85, § 18, CPC - súmula 453, STJ - prejudicada)
+
+www.g7juridico.com.br
+2. Pedido
+2.4. Pedido determinado/quantificado (324 CPC). Exceções (324, § 1º: 
+509/512 CPC)
+2.5. Pedido genérico de dano moral? (s. 326 do STJ x art. 292, V, CPC 
+REsp 1.837.386)
+2.6. Ampliação/alteração do pedido e limites (329 CPC)
+– Até a citação – livre (não confundir com a desistência: o art. 485, § 4º, CPC, fala 
+em contestação oferecida)
+– Da citação até ao saneamento – só com a concordância do réu (???)
+– Após o saneamento – vedado (NJP?)
+2.7. Cumulação de pedidos (cumulação objetiva) (02 tabelas: espécies 
+e requisitos )
+
+www.g7juridico.com.br
+CUMULAÇÃO DE PEDIDOS - ESPÉCIES
+•
+CUMULAÇÃO DE PEDIDOS PRÓPRIA (327 CPC) (“e”)
+a)
+Simples (sem relação entre pedidos)
+b)
+Sucessiva (pedidos dependentes)
+•
+CUMULAÇÃO DE PEDIDOS IMPRÓPRIA (326 CPC) (“ou”)
+a)
+Eventual ou subsidiária (c/ordem de preferência)
+b)
+Alternativa (s/ordem de preferência)(≠ de pedido alternativo: 325 
+CPC: + de uma forma de cumprir a obrigação, que é única)
+•
+CUMULAÇÃO DE PEDIDOS SUPERVENIENTE (329, 343 CPC etc)
+
+www.g7juridico.com.br
+CUMULAÇÃO DE PEDIDOS  - REQUISITOS
+(art. 327, § 1º, CPC)
+(INDEPENDENTEMENTE DE CONEXÃO ENTRE OS PEDIDOS)
+a)
+Identidade de partes
+b)
+Competência do juízo para todos os pedidos (súmula 170 STJ)
+c)
+Identidade procedimental (ATENÇÃO: 327, § 2º, CPC: trânsito 
+de técnicas processuais: v.g. execução alimentos, revisional 
+c.c. consignação em pagto etc.)
+d)
+Compatibilidade entre os pedidos (inaplicável à cumulação 
+IMPRÓPRIA – 327, § 3º, CPC). 

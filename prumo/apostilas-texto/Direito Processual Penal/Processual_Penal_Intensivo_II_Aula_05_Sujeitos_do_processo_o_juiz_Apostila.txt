@@ -1,0 +1,1545 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO II 
+RENATO BRASILEIRO 
+DIREITO PROCESSUAL PENAL 
+AULA 5 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário 
+SUJEITOS DO PROCESSO 
+1. Noções introdutórias. 
+1.1. Classificação dos sujeitos do processo. 
+2. Juiz. 
+2.1. Capacidade para ser juiz. 
+2.2. Escolha dos juízes. 
+2.3. Garantias e vedações dos juízes. 
+2.4. Vedações aos membros do Judiciário. 
+2.5. Imparcialidade do juiz. 
+3. Partes. 
+3.1. Distinção entre capacidade para ser parte, capacidade para estar em juízo (ou capacidade processual) e capacidade postulatória. 
+4. Ministério Público. 
+4.1. (Im) parcialidade do Ministério Público. 
+4.2. Organização do Ministério Público. 
+4.3. Princípios institucionais do Ministério Público. 
+4.4. Princípio do promotor natural. 
+4.5. Garantias e vedações. 
+4.6. Promotor ad hoc. 
+5. Ofendido. 
+5.1. Classificação das vítimas. 
+5.2. Ofendido como querelante  
+5.3. Ofendido como assistente da acusação. 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+6. Acusado. 
+7. Defensor. 
+7.1. Defensor constituído 
+7.2. Defensor dativo 
+7.3. Defensor ad hoc (ou substituto) 
+7.4. Defensor curador 
+7.5. Defensoria Pública. 
+7.6. Abandono do processo pelo defensor. 
+7.7. Impedimento do defensor. 
+8. Assistente da defesa. 
+ 
+Bloco 01:  
+SUJEITOS DO PROCESSO 
+1. Noções introdutórias. 
+A existência da relação processual penal pressupõe actum trium personarum - juiz, autor e réu. 
+ 
+1.1. Classificação dos sujeitos do processo. 
+a. Sujeitos principais (ou essenciais): são os sujeitos essenciais para existência da relação jurídica processual 
+válida: o juiz, o autor (MP ou querelante) e o acusado. 
+ 
+b. Sujeitos secundários (acessórios ou colaterais): são os sujeitos que eventualmente podem intervir no curso 
+da relação processual - exemplos: assistente da acusação; terceiro interessado. 
+ 
+2. Juiz. 
+2.1. Capacidade para ser juiz. 
+O juiz exerce papel fundamental - incumbe a ele a aplicação do Direito Penal Objetivo. 
+ 
+Preenchidos os requisitos legais, toda pessoa física pode ser juiz. 
+ 
+Constituição Federal 
+Art. 93. Lei complementar, de iniciativa do STF, disporá sobre o Estatuto da Magistratura, observados os 
+seguintes princípios: 
+I – ingresso na carreira, cujo cargo inicial será o de juiz substituto, mediante concurso público de provas e 
+títulos, com a participação da Ordem dos Advogados do Brasil em todas as fases, exigindo-se do bacharel em 
+direito, no mínimo, três anos de atividade jurídica e obedecendo-se, nas nomeações, à ordem de classificação; 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+(...) 
+ 
+Em regra, o ingresso na carreira é realizado por meio de concurso de provas e títulos - nos últimos anos, o CNJ 
+passou a exigir a realização do ENAM. 
+ 
+Obs. 1: momento adequado para comprovação do triênio de atividade jurídica exigida para o ingresso no cargo 
+de juiz substituto; 
+ 
+Atividade jurídica = resoluções do CNJ e CNMP. 
+ 
+A comprovação do triênio da atividade jurídica deve ser comprovada no momento da inscrição definitiva.  
+ 
+STF: “(...) A exigência de comprovação, no momento da inscrição definitiva (e não na posse), do triênio de 
+atividade jurídica privativa de bacharel em Direito como condição de ingresso nas carreiras da magistratura e 
+do ministério público (arts. 93, I e 129, §3º, CRFB - na redação da Emenda Constitucional n. 45/2004) foi 
+declarada constitucional pelo STF na ADI 3.460. Mantidas as premissas fáticas e normativas que nortearam 
+aquele julgamento, reafirmam-se as conclusões (ratio decidendi) da Corte na referida ação declaratória. (...) 
+Tese reafirmada: “é constitucional a regra que exige a comprovação do triênio de atividade jurídica privativa 
+de bacharel em Direito no momento da inscrição definitiva”. Recurso extraordinário desprovido”. (STF, Pleno, 
+RE 655.265-DF, Rel. Min. Edson Fachin, j. 13.04.2016). 
+ 
+Obs. 2: (In) constitucionalidade da fixação de limite etário, máximo e mínimo para o ingresso na carreira da 
+magistratura; 
+ 
+STF: “(...) O art. 52, V, da Lei 11.697/2008, ao estabelecer como requisito para ingresso na carreira da 
+magistratura do Distrito Federal ou dos Territórios a idade mínima de 25 anos e máxima de 50, viola o disposto 
+no art. 93, I, da Constituição Federal. 3. Em assuntos diretamente relacionados à magistratura nacional, como 
+as condições para investidura no cargo, a disciplina da matéria deve ser versada pela Constituição Federal ou 
+pela LOMAN, não podendo lei ordinária federal inovar e prever norma de caráter restritivo ao ingresso na 
+magistratura que não encontra pertinência nos citados diplomas normativos. 4.A Constituição Federal não 
+exige idade mínima para o ingresso na magistratura, mas sim a exigência de “três anos de atividade jurídica” 
+ao bacharel em direito (CF, art. 93, I). 5. O limite de 50 anos de idade para ingresso em cargo de magistrado 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+não guarda correlação com a natureza do cargo e destoa do critério a que a Constituição adotou para a 
+composição dos Tribunais Superiores, Tribunais Regionais Federais e Tribunais Regionais do Trabalho. 6. Ação 
+direta julgada procedente”. (STF, Pleno, ADI 5.329-DF, Rel. Min. Alexandre de Moraes, DJe 23.02.2021). 
+ 
+2.2. Escolha dos juízes. 
+Em regra, a escolha dos juízes é realizada por meio de concurso público. 
+ 
+Exceções: quinto constitucional; tribunais superiores. 
+ 
+Obs. 1: quinto constitucional; 
+ 
+Constituição Federal 
+Art. 94. Um quinto dos lugares dos Tribunais Regionais Federais, dos Tribunais dos Estados, e do Distrito 
+Federal e Territórios será composto de membros, do Ministério Público, com mais de dez anos de carreira, e 
+de advogados de notório saber jurídico e de reputação ilibada, com mais de dez anos de efetiva atividade 
+profissional, indicados em lista sêxtupla pelos órgãos de representação das respectivas classes. 
+Parágrafo único. Recebidas as indicações, o tribunal formará lista tríplice, enviando-a ao Poder Executivo, que, 
+nos vinte dias subsequentes, escolherá um de seus integrantes para nomeação. 
+ 
+Bloco 02: 
+2.3. Garantias e vedações dos juízes. 
+Para resguardar a imparcialidade do magistrado, a CF prevê diversas garantias e vedações.  
+ 
+a. vitaliciedade:  
+A vitaliciedade não se confunde com perpetuidade (exemplo: aposentadoria compulsória). 
+ 
+Constituição Federal 
+Art. 95. Os juízes gozam das seguintes garantias: 
+I – vitaliciedade, que, no primeiro grau, só será adquirida após dois anos de exercício, dependendo a perda do 
+cargo, nesse período, de deliberação do tribunal a que o juiz estiver vinculado, e, nos demais casos, de 
+sentença judicial transitada em julgado; 
+(...) 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+Obs.: aqueles que ingressam pelo quinto constitucional e por indicação de ministros dos tribunais superiores 
+possuem vitaliciedade imediata. 
+ 
+Obs. 1: exclusão da aposentadoria compulsória das sanções disciplinares aplicáveis a magistrados e (im) 
+possibilidade de perda do cargo; 
+ 
+Até pouco tempo a falta grave acarretava a aposentadoria compulsória. Recentemente a Primeira Turma do 
+STF entendeu que ela não foi recepcionada pela CF. 
+ 
+STF: “(...) Não foi recepcionada pela Constituição – após a reforma previdenciária promovida pela Emenda nº 
+103/2019 – a penalidade de aposentadoria compulsória para magistrados, cabendo à Advocacia-Geral da 
+União o ajuizamento da ação de perda do cargo perante o Supremo Tribunal Federal, caso o Conselho Nacional 
+de Justiça repute cabível a sanção administrativa disciplinar mais gravosa. (...) Com o advento da Emenda 
+Constitucional nº 103/2019, houve modificações estruturais do regime previdenciário, entre as quais a 
+supressão da aposentadoria compulsória como sanção administrativa. O art. 40 da Constituição Federal, 
+aplicável aos magistrados, prevê exaustivamente as hipóteses de aposentadoria, de modo que a modalidade 
+punitiva restou desprovida de fundamento constitucional. Ademais, a garantia da vitaliciedade dos membros 
+do Poder Judiciário exige sentença judicial transitada em julgado para a perda do cargo, cabendo à Advocacia-
+Geral da União, na representação judicial da União, propor a respectiva ação a fim de dar efetividade à 
+deliberação do CNJ. Com o intuito de prevenir decisões conflitantes nas instâncias ordinárias, manipulação de 
+foro e impunidade, reconheceu-se a competência originária do Supremo Tribunal Federal para processar e 
+julgar a referida demanda judicial, com fundamento no art. 102, I, r, da Constituição Federal. Com base nesses 
+e em outros entendimentos, a Primeira Turma do Supremo Tribunal Federal, por maioria, negou provimento 
+aos agravos regimentais. (STF, 1a Turma, AO 2.870 AgR/AgR e AgR-segundo/DF, Rel. Min. Flávio Dino, j. 
+26.05.2026) 
+ 
+Em agosto de 2026 o CNJ regulamentou a decisão acima: 
+https://www.migalhas.com.br/quentes/461614/cnj-barra-aposentadoria-compulsoria-e-propoe-perda-do-
+cargo-a-juiz 
+ 
+O professor entende que o tema deveria ser tratado pela CF e pela LOMAN. 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+b. inamovibilidade; 
+O magistrado não pode ser removido por determinação superior. 
+   
+Constituição Federal 
+Art. 95. Os juízes gozam das seguintes garantias: 
+(...) 
+II – inamovibilidade, salvo por motivo de interesse público, na forma do art. 93, VIII; 
+(...) 
+ 
+Constituição Federal 
+Art. 93, VIII - o ato de remoção ou de disponibilidade do magistrado, por interesse público, fundar-se-á em 
+decisão por voto da maioria absoluta do respectivo tribunal ou do Conselho Nacional de Justiça, assegurada 
+ampla defesa;     
+ 
+Os delegados de polícia buscam essa garantia diante de sua importância. 
+ 
+Obs. 1: (Im) possibilidade de remoção por permuta entre magistrados vinculados a Tribunais diversos; 
+ 
+Exemplo: “A” é juiz do TJMG e “B” é juiz do TJSP. 
+ 
+A súmula 685 do STF vedava a permuta. Contudo, a EC 130/23 foi aprovada e incluiu o inciso VII-B no art. 93 
+da CF - esse entendimento também se aplica ao MP. 
+ 
+Súmula n. 685 do STF: “É inconstitucional toda modalidade de provimento que propicie ao servidor investir-
+se, sem prévia aprovação em concurso público destinado ao seu provimento, em cargo que não integra a 
+carreira na qual anteriormente investido”. 
+ 
+Constituição Federal 
+Art. 93. Lei complementar, de iniciativa do Supremo Tribunal Federal, disporá sobre o Estatuto da 
+Magistratura, observados os seguintes princípios: 
+(...) 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+VII-B – a permuta de magistrados de comarca de igual entrância, quando for o caso, e dentro do mesmo 
+segmento de justiça, inclusive entre os juízes de segundo grau, vinculados a diferentes esferas da justiça 
+estadual, federal ou do trabalho, atenderá, no que couber, ao disposto nas alíneas “a”, “b”, “c” e “e” do inciso 
+II do caput deste artigo e no art. 94 desta Constituição; (Incluído pela Emenda Constitucional n. 130, de 2023) 
+ 
+c. Irredutibilidade de subsídio: 
+O subsídio é irredutível, mas os magistrados se sujeitam aos ônus tributários e previdenciários - contribuição 
+previdenciária e pagamento de tributos. 
+ 
+Constituição Federal 
+Art. 95. Os juízes gozam das seguintes garantias: 
+(...) 
+III – irredutibilidade de subsídio, ressalvado o disposto nos arts. 37, X e XI, 39, §4º, 150, II, 153, III, e 153, §2º, 
+I. 
+(...) 
+ 
+2.4. Vedações aos membros do Judiciário. 
+Constituição Federal 
+Art. 95. (...) 
+Parágrafo único. Aos juízes é vedado: 
+I – exercer, ainda que em disponibilidade, outro cargo ou função, salvo uma de magistério; 
+II – receber, a qualquer título ou pretexto, custas ou participação em processo; 
+III – dedicar-se à atividade político-partidária; 
+IV – receber, a qualquer título ou pretexto, auxílios ou contribuições de pessoas físicas, entidades públicas ou 
+privadas, ressalvadas as exceções previstas em lei; 
+V – exercer a advocacia no juízo ou tribunal do qual se afastou, antes de decorridos três anos do afastamento 
+do cargo por aposentadoria ou exoneração. (quarentena) 
+ 
+2.5. Imparcialidade do juiz. 
+A imparcialidade do juiz já foi analisada na aula sobre juiz das garantias. Ela é um princípio supremo do 
+processo penal. 
+ 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+CADH 
+Art. 8.1. Toda pessoa tem direito a ser ouvida, com as devidas garantias e dentro de um prazo razoável, por 
+um juiz ou tribunal competente, independente e imparcial, estabelecido anteriormente por lei, na apuração 
+de qualquer acusação penal formulada contra ela, ou para que se determinem seus direitos ou obrigações de 
+natureza civil, trabalhista, fiscal ou de qualquer outra natureza. 
+ 
+2.5.1. Imparcialidade subjetiva e objetiva. 
+- Imparcialidade subjetiva: é examinada no íntimo da convicção do magistrado, e visa evitar que o processo 
+seja conduzido por alguém que já tenha formado uma convicção pessoal prévia acerca do objeto do 
+julgamento, ou seja, pode ser traduzida na impossibilidade de o magistrado aderir às razões de uma das partes 
+antes do momento processual estabelecido; 
+  
+- Imparcialidade objetiva: é aferida a partir da postura da entidade julgadora, que não deverá deixar qualquer 
+espaço de dúvida de que conduz o processo sem preterir uma parte à outra, ou seja, não basta ser imparcial, 
+sendo indispensável que o juiz aparente tal imparcialidade. É o que se denomina de teoria da aparência, 
+pautada pelo adágio inglês justice must not only be done; it must also be seen to be done; 
+ 
+Bloco 03:  
+2.5.2. Causas de impedimento, suspeição e incompatibilidade. 
+a. Impedimento: são circunstâncias objetivas relacionadas a fatos internos do processo. 
+ 
+- Obs. 1: consequências decorrentes da atuação de um juiz impedido; 
+1ª corrente: nulidade absoluta; 
+2ª corrente: causa de inexistência do ato processual - o art. 564 do CPP prevê como causa de nulidade apenas 
+a suspeição, de forma que o impedimento é vício mais gravoso (doutrina). 
+ 
+CPP 
+Art. 564.  A nulidade ocorrerá nos seguintes casos: 
+I - por incompetência, suspeição ou suborno do juiz; 
+(...) 
+ 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+A participação de magistrado em julgamento de caso em que seu pai já havia atuado é causa de nulidade 
+absoluta, prevista no art. 252, I, do CPP. Com base nesse entendimento, a Segunda Turma, por maioria, 
+concedeu habeas corpus para anular julgamento de recurso em sentido estrito e determinar que outro seja 
+proferido sem a participação do magistrado impedido. O colegiado considerou o fato de que o pai do 
+magistrado julgador do recurso em sentido estrito havia participado anteriormente do julgamento de outro 
+habeas corpus impetrado pela paciente e de apelação interposta por corréu perante o tribunal de justiça a 
+quo. Reconheceu a existência de efetivo prejuízo para a paciente. Afastou a aplicação de precedente do 
+Plenário que, com base no princípio processual penal pas de nullité sans grief, concluiu que a atuação de 
+ministro da Corte, supostamente impedido, não influiria no resultado do julgamento. Na situação analisada, 
+o órgão colegiado do tribunal de origem era formado por apenas três magistrados. A exclusão do 
+desembargador impedido acarretaria substancial alteração no resultado do julgamento, porque, sem ele, não 
+haveria sequer quórum para a própria instalação da sessão de julgamento. (STF, 2ª Turma, HC 136.015/MG, 
+Rel. Min. Ricardo Lewandowski, j. 14/05/2019). 
+ 
+As causas de impedimento se aplicam aos membros do MP. 
+CPP 
+Art. 252.  O juiz não poderá exercer jurisdição no processo em que: 
+I - tiver funcionado seu cônjuge ou parente, consanguíneo ou afim, em linha reta ou colateral até o terceiro 
+grau, inclusive, como defensor ou advogado, órgão do Ministério Público, autoridade policial, auxiliar da 
+justiça ou perito; 
+II - ele próprio houver desempenhado qualquer dessas funções ou servido como testemunha; 
+III - tiver funcionado como juiz de outra instância, pronunciando-se, de fato ou de direito, sobre a questão; 
+(..) 
+ 
+CPP 
+Art. 625.  O requerimento será distribuído a um relator e a um revisor, devendo funcionar como relator um 
+desembargador que não tenha pronunciado decisão em qualquer fase do processo. 
+ 
+CPP 
+Art. 252.  O juiz não poderá exercer jurisdição no processo em que: 
+(...) 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+IV - ele próprio ou seu cônjuge ou parente, consanguíneo ou afim em linha reta ou colateral até o terceiro 
+grau, inclusive, for parte ou diretamente interessado no feito. 
+ 
+CPP 
+Art. 253.  Nos juízos coletivos, não poderão servir no mesmo processo os juízes que forem entre si parentes, 
+consanguíneos ou afins, em linha reta ou colateral até o terceiro grau, inclusive. 
+ 
+- Obs.: Pacote Anticrime e novas causas de impedimento: 
+- Aquele que atuou como juiz das garantias fica impedido de atuar como juiz da causa; 
+- Descontaminação do julgado - art. 157, 5º, do CPP - o juiz que tem contato com prova ilícita não pode decidir 
+em sentença e acórdão. 
+ 
+Cuidado: essas duas causas de impedimento inseridas pelo Pacote Anticrime foram declaradas 
+inconstitucionais pelo STF - ADIs 6298, 6299, 6300, 6305. 
+ 
+CPP 
+Art. 3º-D. O juiz que, na fase de investigação, praticar qualquer ato incluído nas competências dos arts. 4º e 
+5º deste Código ficará impedido de funcionar no processo. (Incluído pela Lei n. 13.964, de 2019)  
+Parágrafo único. Nas comarcas em que funcionar apenas um juiz, os tribunais criarão um sistema de rodízio 
+de magistrados, a fim de atender às disposições deste Capítulo. 
+ 
+CPP 
+Art. 157. (...) 
+(...) 
+§5º O juiz que conhecer do conteúdo da prova declarada inadmissível não poderá proferir a sentença ou 
+acórdão. (Incluído pela Lei n. 13.964, de 2019) 
+ 
+30º Concurso Procurador da República (2022). Assinale a assertiva correta: 
+a. De acordo com a jurisprudência do STJ, uma confissão obtida mediante tortura contamina toda prova 
+colhida a partir dela, exceto nos crimes hediondos com resultado morte, por força do princípio da 
+proporcionalidade; 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+b. De acordo com o art. 157, §1º, do CPP, uma prova obtida a partir de interceptação telefônica sem 
+autorização judicial não é ilícita se houver outras provas obtidas por fonte independente. Preclusa a decisão 
+de desentranhamento da prova declarada inadmissível, esta será inutilizada por decisão judicial, facultado às 
+partes acompanhar o incidente; 
+c. O juiz não poderá exercer jurisdição no processo em que: I – tiver funcionado seu cônjuge ou parente, 
+consanguíneo ou afim, em linha reta ou colateral até o terceiro grau, inclusive, como defensor ou advogado, 
+órgão do Ministério Público, autoridade policial, auxiliar da justiça ou perito; II – ele próprio houver 
+desempenhado qualquer dessas funções ou servido como testemunha; III – tiver funcionado como juiz de 
+outra instância, pronunciando-se, de fato ou de direito, sobre a questão; IV – ele próprio ou seu cônjuge ou 
+parente, consanguíneo ou afim em linha reta ou colateral até o terceiro grau, inclusive, for parte ou 
+diretamente interessada no feito; 
+d. No caso de prisão em flagrante por crime de falso testemunho (CP, art. 342), determinada por juiz do 
+trabalho durante audiência trabalhista, a Justiça do Trabalho é competente para julgar a respectiva denúncia 
+proposta pelo MP do Trabalho. 
+GABARITO: C 
+ 
+b. Suspeição. 
+A suspeição está relacionada a circunstâncias subjetivas ligadas a fatos externos ao processo e prejudicam a 
+imparcialidade do magistrado. 
+ 
+Enquanto o impedimento gera a incapacidade objetiva do juiz, a suspeição acarreta a incapacidade subjetiva. 
+ 
+A suspeição gera a nulidade absoluta. 
+ 
+CPP 
+Art. 564.  A nulidade ocorrerá nos seguintes casos: 
+I - por incompetência, suspeição ou suborno do juiz; 
+(...) 
+ 
+CPP 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+Art. 101. Julgada procedente a suspeição, ficarão nulos os atos do processo principal, pagando o juiz as custas, 
+no caso de erro inescusável; rejeitada, evidenciando-se a malícia do excipiente, a este será imposta a multa 
+de duzentos mil-réis a dois contos de réis. 
+ 
+b.1. Causas de suspeição. 
+CPP 
+Art. 254.  O juiz dar-se-á por suspeito, e, se não o fizer, poderá ser recusado por qualquer das partes: 
+I - se for amigo íntimo ou inimigo capital de qualquer deles; 
+ 
+Exemplo: acusado - o juiz pode ter amizade íntima com o advogado do acusado (nesse caso o art. 145 do CPC 
+é aplicado). 
+ 
+CPP 
+Art. 254. (...) 
+(...) 
+II - se ele, seu cônjuge, ascendente ou descendente, estiver respondendo a processo por fato análogo, sobre 
+cujo caráter criminoso haja controvérsia; 
+III - se ele, seu cônjuge, ou parente, consangüíneo, ou afim, até o terceiro grau, inclusive, sustentar demanda 
+ou responder a processo que tenha de ser julgado por qualquer das partes; 
+IV - se tiver aconselhado qualquer das partes; 
+V - se for credor ou devedor, tutor ou curador, de qualquer das partes; 
+Vl - se for sócio, acionista ou administrador de sociedade interessada no processo. 
+ 
+CPP 
+Art. 255.  O impedimento ou suspeição decorrente de parentesco por afinidade cessará pela dissolução do 
+casamento que Ihe tiver dado causa, salvo sobrevindo descendentes; mas, ainda que dissolvido o casamento 
+sem descendentes, não funcionará como juiz o sogro, o padrasto, o cunhado, o genro ou enteado de quem 
+for parte no processo. 
+ 
+CPP 
+Art. 256.  A suspeição não poderá ser declarada nem reconhecida, quando a parte injuriar o juiz ou de 
+propósito der motivo para criá-la. 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+Obs. 1: Caso “Moro”; 
+STF: “(...) Existência de 7 (sete) fatos que denotam a parcialidade do magistrado. As alegações suscitadas neste 
+HC são restritas a fatos necessariamente delimitados e anteriores à sua impetração. 6.1. O primeiro fato 
+indicador da parcialidade do magistrado consiste em decisão, de 4.3.2016, que ordenou a realização de uma 
+espetaculosa condução coercitiva do então investigado, sem que fosse oportunizada previamente sua 
+intimação pessoal para comparecimento em juízo, como exige o art. 260 do CPP. Foi com o intuito de impedir 
+incidentes desse gênero que o Plenário do STF reconheceu a inconstitucionalidade do uso da condução 
+coercitiva como medida de instrução criminal forçada, ante o comprometimento dos preceitos constitucionais 
+do direito ao silêncio e da garantia de não autoincriminação. (ADPF 444, Rel. Min. Gilmar Mendes, Tribunal 
+Pleno, julgado em 14.6.2018, DJe 22.5.2019). No caso concreto, a decisão que ordenou a condução coercitiva 
+não respeitou as balizas legais e propiciou uma exposição atentatória à dignidade e à presunção de inocência 
+do investigado. (...) 6.2. O segundo fato elucidativo da atuação enviesada do juiz consistiu em flagrante 
+violação do direito constitucional à ampla defesa do paciente. O ex-juiz realizou a quebra de sigilos telefônicos 
+do paciente, de seus familiares e até mesmo de seus advogados, com o intuito de monitorar e antecipar as 
+estratégias defensivas. Tanto a interceptação do ramal-tronco do escritório de advocacia Teixeira, Martins & 
+Advogados quanto a interceptação do telefone celular do advogado Roberto Teixeira perduraram por quase 
+30 (trinta dias), de 19.2.2016 a 16.3.2016. Durante esse período, foram ouvidas e gravadas todas as conversas 
+havidas entre os 25 (vinte e cinco) advogados integrantes da sociedade, bem como entre o advogado Roberto 
+Teixeira e o paciente. 6.3. O terceiro fato indicativo da parcialidade do juiz traduz-se na divulgação de 
+conversas obtidas em interceptações telefônicas do paciente com familiares e terceiros. Os vazamentos se 
+deram em 16.3.2016, momento de enorme tensão na sociedade brasileira, quando o paciente havia sido 
+nomeado Ministro da Casa Civil da Presidência da República. Houve intensa discussão sobre tal ato e ampla 
+efervescência social em crítica ao cenário político brasileiro. Em decisão de 31.3.2016, o Min. Teori Zavascki, 
+nos autos da Reclamação 23.457, reconheceu que a decisão do ex-Juiz que ordenou os vazamentos violou a 
+competência do STF, ante ao envolvimento de autoridades detentoras de foro por prerrogativa de função, e 
+ainda se revelou ilícita por envolver a divulgação de trechos diálogos captados após a determinação judicial 
+de interrupção das interceptações telefônicas. O vazamento das interceptações, além de reconhecidamente 
+ilegal, foi manipuladamente seletivo. 6.4. O quarto fato indicativo da quebra de imparcialidade do magistrado 
+aconteceu em 2018, quando o magistrado atuou para que não fosse dado cumprimento à ordem do Juiz do 
+Tribunal Regional Federal da 4ª Região Rogério Favreto, que concedera ordem de habeas corpus para 
+determinar a liberdade do ex-Presidente Lula (HC 5025614- 40.2018.4.04.0000 – Doc. 30), de modo a 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+possibilitar-lhe a participação no “processo democrático das eleições nacionais, seja nos atos internos 
+partidários, seja na ações de pré-campanha”. Mesmo sem jurisdição sobre o caso e em período de férias, o 
+ex-Juiz Sergio Moro atuou intensamente para evitar o cumprimento da ordem, a ponto de telefonar ao então 
+Diretor-Geral da Polícia Federal Maurício Valeixo e sustentar o descumprimento da liminar, agindo como se 
+membro do Ministério Público fosse, com o objetivo de manter a prisão de réu em caso em que já havia se 
+manifestado como julgador. 6.5. O quinto fato indicativo da quebra de imparcialidade do magistrado coincide 
+com a prolação da sentença na ação penal do chamado Caso Triplex. Ao proferir a sentença condenatória, o 
+ex-Juiz Sergio Moro fez constar claramente diversas expressões de sua percepção no sentido de uma pretensa 
+atuação abusiva da defesa do paciente. O próprio julgador afirmou que, em sua percepção, a defesa teria 
+atuado de modo agressivo, com comportamentos processuais inadequados, visando a ofender-lhe. Diante 
+disso, alega que “em relação a essas medidas processuais questionáveis e ao comportamento processual 
+inadequado, vale a regra prevista no art. 256 do CPP (‘a suspeição não poderá ser declarada nem reconhecida, 
+quando a parte injuriar o juiz ou de propósito der motivo para criá-la’)” (eDOC 7, p. 35). (...) 6.6. O sexto fato 
+indicador da violação do dever de independência da autoridade judiciária consiste na decisão tomada pelo 
+magistrado, em 1º.10.2018, de ordenar o levantamento do sigilo e o translado de parte dos depoimentos 
+prestados por Antônio Palocci Filho em acordo de colaboração premiada para os autos da Ação Penal 
+5063130- 17.2016.4.04.7000 (instituto Lula). Quando referido acordo foi juntado aos autos da referida ação 
+penal, a fase de instrução processual já havia sido encerrada, o que sugere que os termos do referido acordo 
+nem sequer estariam aptos a fundamentar a prolação da sentença. Além disso, os termos do acordo foram 
+juntados cerca de 3 (três) meses após a decisão judicial que o homologou, para coincidir com a véspera das 
+eleições. Por fim, tanto a juntada do acordo aos autos quanto o levantamento do seu sigilo ocorreram por 
+iniciativa do próprio juiz, isto é, sem qualquer provocação do órgão acusatório. A Segunda Turma do STF, no 
+julgamento do Agravo Regimental no HC 163.493, reconheceu a ilegalidade tanto do levantamento do sigilo 
+quanto do translado para os autos de ação penal de trechos de depoimento prestado por delator, em acordo 
+de colaboração premiada (HC 163.943 AgR, Redator do acórdão Min. Ricardo Lewandowski, Segunda Turma, 
+DJe 10.9.2020). (...) 6.7. O último fato indicativo da perda de imparcialidade do magistrado consiste no fato 
+de haver aceitado o cargo de Ministro da Justiça após a eleição do atual Presidente da República, Jair 
+Bolsonaro, que há muito despontava como principal adversário político do paciente. Sergio Moro decidiu fazer 
+parte do Governo que se elegeu em oposição ao partido cujo maior representante é Luiz Inácio Lula da Silva. 
+O ex-juiz foi diretamente beneficiado pela condenação e prisão do paciente. A extrema perplexidade com a 
+aceitação de cargo político no Governo que o ex-magistrado ajudou a eleger não passou despercebida pela 
+comunidade acadêmica nacional e internacional. 7. Ordem de habeas corpus concedida. O reconhecimento 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+da suspeição do magistrado implica a anulação de todos os atos decisórios praticados pelo magistrado, no 
+âmbito da Ação Penal 5046512- 94.2016.4.04.7000/PR (Triplex do Guarujá), incluindo os atos praticados na 
+fase pré-processual, nos termos do art. 101 do Código de Processo Penal”. (STF, 2ª Turma, HC 164.493-PR, Rel. 
+Min. Gilmar Mendes, j. 23.03.2021, DJ 04.06.2021). 
+ 
+30º Concurso Procurador da República (2022). Assinale a alternativa correta: 
+a. Presumem-se verdadeiros os fatos não contestados pelo réu na resposta à acusação. Não dependem de 
+prova os fatos afirmados por uma parte e confessados pela parte contrária, podendo a distribuição dinâmica 
+do ônus da prova ocorrer por convenção das partes; 
+b. Nos casos previstos em lei ou diante de peculiaridades da causa relacionadas à impossibilidade ou à 
+excessiva dificuldade de provar um fato ou à maior facilidade de obtenção da prova do fato contrário, poderá 
+o juiz atribuir o ônus da prova de modo diverso, desde que o faça por decisão fundamentada, caso em que 
+deverá dar à parte a oportunidade de se desincumbir do ônus que lhe foi atribuído; 
+c. De acordo com o art. 156 do CPP, cabe ao Ministério Público fazer prova do cometimento de uma infração 
+penal punível (crime ou contravenção), devendo demonstrar e comprovar, acima de dúvida razoável, que não 
+incidem excludentes de tipicidade, de ilicitude ou de culpabilidade, quando alegadas pela defesa, já que o 
+ônus da prova é todo da acusação (MP ou querelante); 
+d. O juiz dar-se-á por suspeito: I – se for amigo íntimo ou inimigo capital de qualquer deles; II – se ele, seu 
+cônjuge, ascendente ou descendente, estiver respondendo a processo por fato análogo, sobre cujo caráter 
+criminoso haja controvérsia; III – se ele, seu cônjuge, ou parente, consanguíneo ou afim até o terceiro grau, 
+inclusive, sustentar demanda ou responder a processo que tenha de ser julgado por qualquer das partes; IV – 
+se tiver aconselhado qualquer das partes; V – se for credor ou devedor, tutor ou curador, de qualquer das 
+partes; VI – se for sócio, acionista ou administrador de sociedade interessada no processo. 
+Gabarito: D 
+ 
+c. Incompatibilidade. 
+Existem controvérsias em relação ao conceito de incompatibilidade. 
+ 
+- 1ª corrente: a incompatibilidade é o gênero que possui como espécies o impedimento e a suspeição; 
+ 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+- 2ª corrente: as causas de incompatibilidade são capazes de prejudicar a imparcialidade e não estão rotuladas 
+no impedimento e na suspeição (exemplo: juiz vítima de roubo em que o criminoso aponta a arma para seu 
+filho e no dia seguinte recebe um processo de roubo a mão armada). 
+  
+CPP 
+CAPÍTULO III 
+DAS INCOMPATIBILIDADES E IMPEDIMENTOS 
+Art. 112.  O juiz, o órgão do Ministério Público, os serventuários ou funcionários de justiça e os peritos ou 
+intérpretes abster-se-ão de servir no processo, quando houver incompatibilidade ou impedimento legal, que 
+declararão nos autos. Se não se der a abstenção, a incompatibilidade ou impedimento poderá ser arguido 
+pelas partes, seguindo-se o processo estabelecido para a exceção de suspeição. 
+ 
+- Obs. 1: (im) possibilidade de aplicação das causas de impedimento e de suspeição previstas no novo CPC no 
+âmbito processual penal; 
+ 
+- 1ª corrente: não é possível a aplicação das causas de impedimento e suspeição previstas no CPC porque o 
+rol do CPP é taxativo. 
+ 
+- 2ª corrente: é possível a aplicação do CPC (majoritária). 
+ 
+NCPC 
+Art. 144.  Há impedimento do juiz, sendo-lhe vedado exercer suas funções no processo: 
+I - em que interveio como mandatário da parte, oficiou como perito, funcionou como membro do Ministério 
+Público ou prestou depoimento como testemunha; 
+II - de que conheceu em outro grau de jurisdição, tendo proferido decisão; 
+III   - quando nele estiver postulando, como defensor público, advogado ou membro do Ministério Público, 
+seu cônjuge ou companheiro, ou qualquer parente, consanguíneo ou afim, em linha reta ou colateral, até o 
+terceiro grau, inclusive; 
+IV - quando for parte no processo ele próprio, seu cônjuge ou companheiro, ou parente, consanguíneo ou 
+afim, em linha reta ou colateral, até o terceiro grau, inclusive; 
+V - quando for sócio ou membro de direção ou de administração de pessoa jurídica parte no processo; 
+VI - quando for herdeiro presuntivo, donatário ou empregador de qualquer das partes; 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+VII - em que figure como parte instituição de ensino com a qual tenha relação de emprego ou decorrente de 
+contrato de prestação de serviços; 
+VIII - em que figure como parte cliente do escritório de advocacia de seu cônjuge, companheiro ou parente, 
+consanguíneo ou afim, em linha reta ou colateral, até o terceiro grau, inclusive, mesmo que patrocinado por 
+advogado de outro escritório; (vide ADI 5.953) 
+IX - quando promover ação contra a parte ou seu advogado. 
+(...) 
+ 
+Obs.: No julgamento da ADI 5.953/DF o STF declarou a inconstitucionalidade do inc. VIII do art. 144 do CPC. 
+ 
+- No julgamento da ADI 5.953/DF (Rel. do acórdão Min. Gilmar Mendes, j. 21.8.2023), o Plenário do STF 
+declarou a inconstitucionalidade da referida causa de impedimento, porquanto incompatível com os princípios 
+do juiz natural, da razoabilidade e da proporcionalidade. Na visão da Corte, as hipóteses de impedimento 
+devem ser aferidas objetivamente pelo magistrado, de forma a viabilizar uma atuação imparcial e 
+desinteressada. Nesse contexto, uma cláusula aberta e excessivamente abrangente, como a prevista no 
+dispositivo sob comento, é irrazoável e inviabiliza, sobremaneira, a efetividade da jurisdição, pois define causa 
+de impedimento sem dar ao juiz o poder ou os meios para pesquisar a carteira de clientes do escritório de seu 
+familiar, limitando a sua averiguação às informações apresentadas por terceiros. Ademais, a regra prevista 
+pelo art. 144, VIII, do CPC geraria uma presunção absoluta de impedimento, em contrariedade ao princípio do 
+juiz natural (CF/1988, art. 5º, XXXVII e LIII). 
+ 
+NCPC 
+Art. 144.  (...) 
+(...) 
+§ 1o Na hipótese do inciso III, o impedimento só se verifica quando o defensor público, o advogado ou o 
+membro do Ministério Público já integrava o processo antes do início da atividade judicante do juiz. 
+§ 2o É vedada a criação de fato superveniente a fim de caracterizar impedimento do juiz. 
+§ 3o O impedimento previsto no inciso III também se verifica no caso de mandato conferido a membro de 
+escritório de advocacia que tenha em seus quadros advogado que individualmente ostente a condição nele 
+prevista, mesmo que não intervenha diretamente no processo. 
+ 
+NCPC 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+Art. 145.  Há suspeição do juiz: 
+I - amigo íntimo ou inimigo de qualquer das partes ou de seus advogados; 
+II - que receber presentes de pessoas que tiverem interesse na causa antes ou depois de iniciado o processo, 
+que aconselhar alguma das partes acerca do objeto da causa ou que subministrar meios para atender às 
+despesas do litígio; 
+III - quando qualquer das partes for sua credora ou devedora, de seu cônjuge ou companheiro ou de parentes 
+destes, em linha reta até o terceiro grau, inclusive; 
+IV - interessado no julgamento do processo em favor de qualquer das partes. 
+ 
+NCPC 
+Art. 145.  (...) 
+§1º Poderá o juiz declarar-se suspeito por motivo de foro íntimo, sem necessidade de declarar suas razões. 
+§2º Será ilegítima a alegação de suspeição quando: 
+I – houver sido provocada por quem a alega; 
+II – a parte que a alega houver praticado ato que signifique manifesta aceitação do arguido. 
+ 
+Na vigência do antigo Código de Processo Civil, o STJ já havia se pronunciado nesse sentido: “(...) Para atender 
+ao real objetivo do instituto da suspeição, o rol de hipóteses do art. 254 do CPP não deve, absolutamente, ser 
+havido como exaustivo. É necessária certa e razoável mitigação, passível de aplicação, também e em princípio, 
+da cláusula aberta de suspeição inscrita no art. 135, V, do CPC, c/c art. 3º do CPP”. (STJ, 5ª Turma, HC 
+146.796/SP, Rel. Min. Arnaldo Esteves Lima, j. 04/03/2010, DJe 08/03/2010). 
+ 
+(Procurador da República-Março/2017). As hipóteses de impedimento são presunções legais absolutas de 
+parcialidade, pois apontam relações entre o julgador e o objeto do processo, imperativamente repelidas pela 
+lei (arts. 252 e 253, CPP), de forma clara e objetiva, cujo rol é taxativo; já as causas de suspeição vinculam 
+subjetivamente o juiz a uma das partes, sendo que as previsões que tratam do tema utilizam conceitos 
+jurídicos indeterminados, razão pela qual o rol previsto em lei é meramente exemplificativo; e o CPP prevê 
+ainda a possibilidade de o juiz declarar sua incompatibilidade, para além das questões de impedimento e 
+suspeição. 
+GABARITO: CORRETA 
+ 
+3. Partes. 
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+Conceito: aqueles que ocupam o polo ativo e passivo da relação processual. 
+ 
+3.1. Distinção entre capacidade para ser parte, capacidade para estar em juízo (ou capacidade processual) 
+e capacidade postulatória. 
+- Capacidade para ser parte: pressuposto processual de existência que deriva da capacidade - art. 1 do CC/02 
+- Geralmente outorgadas a pessoas físicas, mas pode ser outorgada a pessoa jurídica. 
+ 
+- Capacidade processual: pressuposto processual de validade (exemplo: vítima menor de 18 anos em crime de 
+ação penal privada - embora possua capacidade de ser parte, ela não possui capacidade processual e precisa 
+ser representada). 
+ 
+- Capacidade postulatória: aptidão para postular perante o judiciário (exemplo: membros do MP, advogados, 
+defensoria. 
+ 
+Cuidado: em situações excepcionais o acusado possui capacidade postulatória - exemplo: provocar a 
+incidência da execução; interpor recurso contra decisões de primeiro grau; impetrar habeas corpus e revisão 
+criminal. 
+ 
+4. Ministério Público. 
+Constituição Federal 
+Art. 127. O Ministério Público é instituição permanente, essencial à função jurisdicional do Estado, 
+incumbindo-lhe a defesa da ordem jurídica, do regime democrático e dos interesses sociais e individuais 
+indisponíveis. 
+(...) 
+ 
+4.1. (Im) parcialidade do Ministério Público. 
+- Crimes de ação penal privada: a atuação do MP é realizada como órgão imparcial; 
+ 
+- Crimes de ação penal pública:  
+1ª corrente: a atuação do MP é imparcial; 
+2ª corrente: a atuação do MP é parcial. 
+ 
+
+ 
+ 
+20 
+www.g7juridico.com.br 
+Obs. 1: (Im) possibilidade de o órgão ministerial atuante em 2ª instância pronunciar-se após a defesa no 
+julgamento de recursos interpostos pelo próprio Ministério Público; 
+ 
+Caso o recurso seja interposto pelo MP, ele deve ser o primeiro a se manifestar sob pena de violação ao 
+princípio da imparcialidade e da ampla defesa. 
+ 
+CPP 
+Art. 610. (...) 
+Parágrafo único. Anunciado o julgamento pelo Presidente, e apregoadas as partes, com a presença destas ou 
+à sua revelia, o relator fará a exposição do feito e, em seguida, o presidente concederá, pelo prazo de 10 (dez) 
+minutos, a palavra aos advogados ou às partes que a solicitarem e ao procurador-geral, quando o requerer, 
+por igual prazo. 
+ 
+STF: “(...) Apelação exclusiva do Ministério Público. Sustentações orais. Inversão na ordem. Inadmissibilidade. 
+Sustentação oral da defesa após a do representante do Ministério Público. Provimento ao recurso. 
+Condenação do réu. Ofensa às regras do contraditório e da ampla defesa, elementares do devido processo 
+legal. Nulidade reconhecida. HC concedido. Precedente. Inteligência dos arts. 5º, LIV e LV, da CF, 610, § único, 
+do CPP, e 143, § 2º, do RI do TRF da 3ª Região. No processo criminal, a sustentação oral do representante do 
+Ministério Público, sobretudo quando seja recorrente único, deve sempre preceder à da defesa, sob pena de 
+nulidade do julgamento”. (STF, Pleno, HC 87.926, Rel. Min. Cezar Peluso, DJ 25.04.2008). 
+ 
+Obs. 2: (In) constitucionalidade da prerrogativa atribuída aos membros do Ministério Público de situar-se no 
+mesmo plano e imediatamente à direita dos magistrados nas audiências e sessões de julgamento. 
+ 
+Lei n. 8.625/93 (Lei Orgânica Nacional do MP) 
+Art. 41. Constituem prerrogativas dos membros do Ministério Público, no exercício de sua função, além de 
+outras revistas na Lei Orgânica: 
+(...) 
+XI – tomar assento à direita dos juízes de primeira instância ou do Presidente do Tribunal, Câmara ou Turma. 
+(...) 
+ 
+
+ 
+ 
+21 
+www.g7juridico.com.br 
+STF: “(...) A prerrogativa atribuída aos membros do Ministério Público de situar-se no mesmo plano e 
+imediatamente à direita dos magistrados nas audiências e sessões de julgamento não fere os princípios da 
+isonomia, do devido processo legal, da ampla defesa e do contraditório, nem compromete a necessária 
+paridade de armas que deve existir entre a defesa e a acusação. (STF, Pleno, ADI n. 4.768/DF, Rel. Min. Cármen 
+Lúcia, j. 23.11.2022, Informativo n. 1.077 do STF, 2 de dezembro de 2022). 
+ 
+Lei n. 8.906/94 (Estatuto da OAB) 
+Art. 6º. (...) 
+(...) 
+§2º Durante as audiências de instrução e julgamento realizadas no Poder Judiciário, nos procedimentos de 
+jurisdição contenciosa ou voluntária, os advogados do autor e do requerido devem permanecer no mesmo 
+plano topográfico e em posição equidistante em relação ao magistrado que as presidir. (Incluído pela Lei n. 
+14.508/22) 
+ 
+Bloco 05:  
+4.2. Organização do Ministério Público. 
+Constituição Federal 
+Art. 128. O Ministério Público abrange: 
+I o Ministério Público da União, que compreende: 
+a) o Ministério Público Federal; 
+b) o Ministério Público do Trabalho; 
+c) o Ministério Público Militar; 
+d) o Ministério Público do Distrito Federal e Territórios; 
+II – os Ministérios Públicos dos Estados. 
+ 
+O MPU tem como chefe o Procurador-Geral da República. 
+ 
+Constituição Federal 
+Art. 130. Aos membros do Ministério Público junto aos Tribunais de Contas aplicam-se as disposições desta 
+seção pertinentes a direitos, vedações e forma de investidura. 
+ 
+a. Ministério Público da União. 
+
+ 
+ 
+22 
+www.g7juridico.com.br 
+ 
+Obs. 1: (I) legitimidade dos Ministérios Públicos dos Estados e do DF para atuar em recursos em tramitação 
+no STF e no STJ oriundos de processos de sua atribuição; 
+ 
+Tese de Repercussão Geral fixada no tema n. 946: “Os Ministérios Públicos dos Estados e do Distrito Federal 
+têm legitimidade para propor e atuar em recursos e meios de impugnação de decisões judiciais em trâmite no 
+STF e no STJ, oriundos de processos de sua atribuição, sem prejuízo da atuação do Ministério Público Federal”. 
+ 
+b. Ministérios Públicos dos Estados. 
+ 
+c. Ministério Público Especial junto aos Tribunais de Contas da União, dos Estados, do Distrito Federal e dos 
+Municípios. 
+ 
+Constituição Federal 
+Art. 130. Aos membros do Ministério Público junto aos Tribunais de Contas aplicam-se as disposições desta 
+seção pertinentes a direitos, vedações e forma de investidura. 
+ 
+4.3. Princípios institucionais do Ministério Público. 
+Constituição Federal 
+Art. 127. O Ministério Público é instituição permanente, essencial à função jurisdicional do Estado, 
+incumbindo-lhe a defesa da ordem jurídica, do regime democrático e dos interesses sociais e individuais 
+indisponíveis. 
+§1º São princípios institucionais do Ministério Público a unidade, a indivisibilidade e a independência 
+funcional. 
+(...) 
+ 
+a. Unidade: por esse princípio, Promotores e Procuradores integram um único órgão, sob uma única chefia. 
+ 
+Obs.: a ideia de unidade deve ser trabalhada dentro de cada MP - a unidade do MPM não se confunde com a 
+unidade do MPSP. 
+ 
+
+ 
+ 
+23 
+www.g7juridico.com.br 
+b. Indivisibilidade: os integrantes da carreira podem ser substituídos uns pelos outros respeitando as 
+prescrições legais - exemplo: se um Promotor sai de férias outro realiza suas funções. 
+ 
+c. Independência funcional: o Promotor se sujeita à CF. 
+ 
+4.4. Princípio do promotor natural. 
+Esse princípio representa o direito de ser processado pelo órgão ministerial dotado de atribuições, evitando, 
+assim, designações casuísticas que violam o princípio da independência funcional.  
+ 
+Da mesma forma que não se admite um juiz de exceção, não se admite a figura do Promotor de exceção.  
+ 
+- 1ª corrente: esse princípio está implícito no art. 5º, LIII, da CF.  
+- 2ª corrente: afirma que esse princípio não possui previsão no ordenamento jurídico.  
+ 
+Constituição Federal 
+Art. 5º. (...) 
+(...) 
+LIII – ninguém será processado nem sentenciado senão pela autoridade competente; 
+(...) 
+ 
+STF: “(...) O postulado do Promotor Natural, que se revela imanente ao sistema constitucional brasileiro, 
+repele, a partir da vedação de designações casuísticas efetuadas pela Chefia da Instituição, a figura do 
+acusador de exceção. Esse princípio consagra uma garantia de ordem jurídica, destinada tanto a proteger o 
+membro do Ministério Público, na medida em que lhe assegura o exercício pleno e independente do seu oficio, 
+quanto a tutelar a própria coletividade, a quem se reconhece o direito de ver atuando, em quaisquer causas, 
+apenas o Promotor cuja intervenção se justifique a partir de critérios abstratos e pré-determinados, 
+estabelecidos em lei. A matriz constitucional desse princípio assenta-se nas clausulas da independência 
+funcional e da inamovibilidade dos membros da Instituição. O postulado do Promotor Natural limita, por isso 
+mesmo, o poder do Procurador-Geral que, embora expressão visível da unidade institucional, não deve 
+exercer a Chefia do Ministério Público de modo hegemônico e incontrastável. (...) Posição dos Ministros CELSO 
+DE MELLO (Relator), SEPÚLVEDA PERTENCE, MARCO AURÉLIO e CARLOS VELLOSO. Divergência, apenas, 
+quanto a aplicabilidade imediata do princípio do Promotor Natural: necessidade da "interpositio legislatoris" 
+
+ 
+ 
+24 
+www.g7juridico.com.br 
+para efeito de atuação do princípio (Ministro CELSO DE MELLO); incidência do postulado, independentemente 
+de intermediação legislativa (Ministros SEPÚLVEDA PERTENCE, MARCO AURÉLIO e CARLOS VELLOSO). - 
+Reconhecimento da possibilidade de instituição do princípio do Promotor Natural mediante lei (Ministro 
+SYDNEY SANCHES). - Posição de expressa rejeição a existência desse princípio consignada nos votos dos 
+Ministros PAULO BROSSARD, OCTAVIO GALLOTTI, NÉRI DA SILVEIRA e MOREIRA ALVES”. (STF, Pleno, HC 
+67.759, Rel. Min. Celso de Mello, DJ 01.07.1993). 
+ 
+STF: “(...) O STF, por seu plenário, rejeitou a tese do promotor natural, porque dependente de interposição 
+legislativa (HC 67.759, rel. Min. Celso de Mello, DJ 01.07.93). Admissível o recurso extraordinário interposto 
+pelo servidor ofendido e regularmente admitido como assistente da acusação na ação penal pública 
+condicionada, quando o MP não recorre contra acórdão do STJ que acolhe tese rejeitada pelo STF, em recurso 
+ordinário em habeas corpus, e anula a ação penal. O reconhecimento da legitimidade concorrente, pelo 
+plenário do STF (INQ 726-AgR, Rel. Min. Sepúlveda Pertence, DJ 29.04.94), implica na impossibilidade de ser o 
+servidor ofendido prejudicado em decorrência da opção feita. RE conhecido e provido para restabelecer a 
+ação penal”. (STF, 2ª Turma, RE 387.974, Rel. Min. Ellen Gracie, DJ 26.03.2004). 
+ 
+MP/SP 2023 - A Lei Orgânica do Ministério Público de São Paulo (LC no 734, de 26.11.93) estatui que “a 
+designação da comarca ou da localidade na nomenclatura do cargo fixa o âmbito territorial dentro do qual 
+podem ser exercidas as respectivas funções” (art. 294, § 5o). Esse dispositivo, por sua vez, é complementado 
+pelo art. 296, § 1o, do mesmo diploma, que tem o seguinte teor: “Os cargos com designação de determinada 
+localidade, sejam especializados, criminais, cíveis ou cumulativos ou gerais, terão as atribuições judiciais e 
+extrajudiciais de Ministério Público em correspondência com a competência do órgão jurisdicional nela 
+localizado”. A Lei Orgânica Nacional do Ministério Público, por sua vez, estabelece que toda representação ou 
+petição formulada ao Ministério Público será distribuída entre os membros da instituição que tenham 
+atribuições para apreciá-la, observados os critérios fixados pelo Colégio de Procuradores (art. 26, § 5o, da Lei 
+no 8.625/93). As asserções apresentadas consagram o seguinte princípio Institucional, também relacionado 
+ao processo penal: 
+(A) Do promotor natural. 
+(B)  Da obrigatoriedade. 
+(C)  Da interdependência funcional. 
+(D)  Da indisponibilidade. 
+(E)  Da autonomia do Ministério Público. 
+
+ 
+ 
+25 
+www.g7juridico.com.br 
+GABARITO: A 
+ 
+4.5. Garantias e vedações. 
+Constituição Federal 
+Art. 128. (...) 
+§5º (...) 
+II – as seguintes vedações: 
+a) receber, a qualquer título e sob qualquer pretexto, honorários, percentagens ou custas processuais; 
+b) exercer a advocacia; 
+c) participar de sociedade comercial, na forma da lei; 
+d) exercer, ainda que em disponibilidade, qualquer outra função pública, salvo uma de magistério; 
+e) exercer atividade político-partidária; 
+f) receber, a qualquer título ou pretexto, auxílios ou contribuições de pessoas físicas, entidades públicas ou 
+privadas, ressalvadas as exceções previstas em lei. 
+ 
+Constituição Federal 
+Art. 128. (...) 
+§5º (...) 
+I – as seguintes garantias: 
+a) vitaliciedade, após dois anos de exercício, não podendo perder o cargo senão por sentença judicial 
+transitada em julgado; 
+b) inamovibilidade, salvo por motivo de interesse público, mediante decisão do órgão colegiado competente 
+do Ministério Público, pelo voto da maioria absoluta de seus membros, assegurada ampla defesa; 
+c) Irredutibilidade de subsídio, fixado na forma do art. 39, §4º, e ressalvado o disposto nos arts. 37, X e XI, 150, 
+II, 153, III, ‘53, §2º, I; 
+(...) 
+ 
+4.6. Promotor ad hoc. 
+Trata-se do Promotor que não é integrante da carreira. Essa figura não foi recepcionada pela CF. 
+ 
+Exemplo: advogado designado para o ato. 
+ 
+
+ 
+ 
+26 
+www.g7juridico.com.br 
+Constituição Federal 
+Art. 129. (...) 
+(...) 
+§2º As funções do Ministério Público só podem ser exercidas por integrantes da carreira, que deverão residir 
+na comarca da respectiva lotação, salvo autorização do chefe da instituição. 
+(...) 
+ 
+5. Ofendido. 
+O ofendido pode ser o querelante, nos crimes de ação penal privada, ou o assistente da acusação.  
+ 
+5.1. Classificação das vítimas. 
+Resolução n. 243/21 do CNMP 
+Política Institucional de Proteção Integral e de Promoção de Direitos a Apoio às Vítimas 
+Art. 3º Entende-se por vítima qualquer pessoa natural que tenha sofrido danos físicos, emocionais, em sua 
+própria pessoa, ou em seus bens, causados diretamente pela prática de um crime, ato infracional, calamidade 
+pública, desastres naturais ou graves violações de direitos humanos, sendo destinatários da proteção integral 
+de que trata a presente Resolução: 
+I - vítima direta: aquela que sofreu lesão direta causada pela ação ou omissão do agente; 
+II - vítima indireta: pessoas que possuam relação de afeto ou parentesco com a vítima direta, até o terceiro 
+grau, desde que convivam, estejam sob seus cuidados ou desta dependam, no caso de morte ou 
+desaparecimento causado por crime, ato infracional ou calamidade pública; 
+III - vítima de especial vulnerabilidade: a vítima cuja singular fragilidade resulte, especificamente, de sua idade, 
+do seu gênero, do seu estado de saúde ou de deficiência, bem como do fato de o tipo, o grau e a duração da 
+vitimização terem resultado em lesões com consequências graves no seu equilíbrio psicológico ou nas 
+condições de sua integração social; 
+IV - vítima coletiva: grupo social, comunidades ou organizações sociais atingidas pela prática de crime, ato 
+infracional ou calamidade pública que ofenda bens jurídicos coletivos, tais como a saúde pública, o meio 
+ambiente, o sentimento religioso, o consumidor, a fé pública, a 
+administração pública; 
+V - familiares e pessoas economicamente dependentes da vítima; 
+ 
+5.2. Ofendido como querelante  
+
+ 
+ 
+27 
+www.g7juridico.com.br 
+- Crime de ação penal privada. 
+ 
+5.3. Ofendido como assistente da acusação. 
+Trata-se do ofendido que se habilita em crime de ação penal pública, exclusivamente na fase processual. 
+ 
+Obs.: não existe a figura do assistente da acusação na fase investigativa. 
+ 
+CPP 
+Art. 268. Em todos os termos da ação pública, poderá intervir, como assistente do Ministério Público, o 
+ofendido ou seu representante legal, ou, na falta, qualquer das pessoas mencionadas no art. 31. 
+ 
+CPP 
+Art. 31. No caso de morte do ofendido ou quando declarado ausente por decisão judicial, o direito de oferecer 
+queixa ou prosseguir na ação passará ao cônjuge, ascendente, descendente ou irmão. 
+ 
+MP/RS 2023 - Assinale a alternativa INCORRETA. 
+(A) A prova ilícita e suas derivadas são inadmissíveis, devendo ser desentranhadas do processo, podendo ser 
+consideradas, entretanto, quando imprescindíveis à defesa do acusado. 
+(B) É facultado ao ofendido (ou seu representante legal) formular quesitos ao perito oficial e indicar assistente 
+técnico mesmo na fase pré-processual, desde que habilitado regularmente como assistente do Ministério 
+Público. 
+(C) Em se tratando do crime de tráfico (art. 33, da Lei no 13.343/2006), o laudo de constatação, desde que 
+firmado por perito oficial ou pessoa idônea, é suficiente para a lavratura do auto de prisão em flagrante e 
+oferecimento de denúncia. 
+(D) A testemunha será instada pelo juiz à promessa de dizer a verdade, sendo advertida das consequências do 
+perjúrio, exceto no que respeita aos doentes ou deficientes mentais, aos menores de 14 anos e às pessoas a 
+quem a lei reconhece o direito de se recusarem a depor. 
+(E) A cadeia de custódia consiste no conjunto de procedimentos para manter e documentar a história 
+cronológica de vestígio coletado em locais ou vítimas de ilícitos penais, de modo a permitir que sua posse e 
+manuseio sejam rastreados desde o seu reconhecimento até́ o descarte, iniciando-se com a preservação do 
+local do crime. 
+GABARITO: B 
+
+ 
+ 
+28 
+www.g7juridico.com.br 
+ 
+Obs. 1: (Des) necessidade de vítima determinada, seja ela pessoa física ou jurídica; 
+Em regra, a vítima deve ser determinada para que exista a figura do assistente de acusação. 
+ 
+Exemplo: no tráfico de drogas não existe a figura do assistente de acusação porque se trata de crime sem 
+vítima determinada - crime de perigo. 
+ 
+Exceções: CDC - art. 80 c/c art. 82, IV. 
+Exemplo: o PROCON e as associações podem intervir como assistente da acusação. 
+ 
+Lei n. 8.078/90 
+Art. 80. No processo penal atinente aos crimes previstos neste Código, bem como a outros crimes e 
+contravenções que envolvam relações de consumo, poderão intervir, como assistentes do Ministério Público, 
+os legitimados indicados no art. 82, inciso III e IV, aos quais também é facultado propor ação penal subsidiária, 
+se a denúncia não for oferecida no prazo legal. 
+ 
+Lei n. 8.078/90 
+Art. 82. Para os fins do art. 81, parágrafo único, são legitimados concorrentemente: 
+(...) 
+III – as entidades e órgãos da Administração Pública, direta ou indireta, ainda que sem personalidade jurídica, 
+especificamente destinados à defesa dos interesses e direitos protegidos por este Código; 
+IV – as associações legalmente constituídas há pelo menos um ano e que incluam entre seus fins institucionais 
+a defesa dos interesses e direitos protegidos por este Código, dispensada a autorização assemblear. 
+ 
+Obs. 2: (Im) possibilidade de habilitação do assistente em processos penais referentes a contravenções penais; 
+É possível a habilitação do assistente da acusação nas contravenções penais. 
+ 
+Obs. 3: (Im) possibilidade de habilitação do Poder Público como assistente da acusação; 
+O MP não pode representar judicialmente a União, os Estados e os Municípios. Contudo, os entes podem se 
+habilitar como assistente de acusação quando são a vítima do delito. 
+  
+ 
+Lei n. 7.492/86 
+
+ 
+ 
+29 
+www.g7juridico.com.br 
+Art. 26. A ação penal, nos crimes previstos nesta lei, será promovida pelo Ministério Público Federal, perante 
+a Justiça Federal. 
+Parágrafo único. Sem prejuízo do disposto no art. 268 do CPP, será admitida a assistência da Comissão de 
+Valores Mobiliários (CVM), quando o crime tiver sido praticado no âmbito de atividade sujeita à disciplina e 
+fiscalização dessa Autarquia, e do Banco Central do Brasil quando, fora daquela hipótese, houver sido 
+cometido na órbita de atividade sujeita à sua disciplina e fiscalização. 
+ 
+Decreto-Lei n. 201/67 
+Art. 2º. (...) 
+§1º Os órgãos federais, estaduais ou municipais, interessados na apuração da responsabilidade do Prefeito, 
+podem requerer a abertura do inquérito policial ou a instauração da ação penal pelo Ministério Público, bem 
+como intervir, em qualquer fase do processo, como assistente da acusação. 
+(...) 
+ 
+Obs. 4: (Im) possibilidade de habilitação de corréu no mesmo processo como assistente da acusação; 
+Não é possível, uma vez que o corréu integra o processo na condição de acusado. 
+ 
+CPP 
+Art. 270. O corréu no mesmo processo não poderá intervir como assistente do Ministério Público. 
+ 
+Obs. 5: Natureza do interesse do assistente da acusação; 
+- 1ª corrente: possui interesse exclusivamente patrimonial; 
+- 2ª corrente: possui interesse na justa aplicação da lei. 
+ 
+Obs. 6: Habilitação do ofendido como assistente da acusação no curso do processo judicial; 
+O ofendido só pode ser habilitado como assistente da acusação no processo judicial.  
+ 
+O art. 430 do CPP trata da habilitação do assistente da acusação no Plenário do Júri, que deve ser realizada 
+com 05 dias de antecedência da data da sessão.  
+ 
+CPP 
+
+ 
+ 
+30 
+www.g7juridico.com.br 
+Art. 268. Em todos os termos da ação pública, poderá intervir, como assistente do Ministério Público, o 
+ofendido ou seu representante legal, ou, na falta, qualquer das pessoas mencionadas no art. 31. 
+ 
+CPP 
+Art. 430. O assistente somente será admitido se tiver requerido sua habilitação até 5 (cinco) dias antes da data 
+da sessão na qual pretenda atuar. 
+ 
+CPP 
+Art. 269. O assistente será admitido enquanto não passar em julgado a sentença e receberá a causa no estado 
+em que se achar. 
+ 
+- Atenção para a decisão do Min. Dias Toffoli proferida no Inq. 4.940/DF (j. 23.10.2023), admitindo que seu 
+colega de Tribunal, o Min. Alexandre de Moraes, atuasse como assistente de acusação no curso de inquérito 
+instaurado para fins de apuração de suposta agressão à família do magistrado no aeroporto de Roma, na Itália, 
+em junho de 2023: “(...) Inicio admitindo Alexandre de Moraes, V. B. M, G. B. M, A. B. M e G. B. M., na qualidade 
+de assistentes, nos termos do art. 268 do CPP”. 
+ 
+Obs. 7: Instrumento de impugnação adequado contra a decisão que não admitir a habilitação do ofendido 
+como assistente da acusação; 
+Não é possível a interposição de recurso. Contudo, é possível a impetração de MS. 
+ 
+CPP 
+Art. 272. O Ministério Público será ouvido previamente sobre a admissão do assistente. 
+Art. 273. Do despacho que admitir, ou não, o assistente não caberá recurso, devendo, entretanto, constar dos 
+autos o pedido e a decisão. 
+ 
+Obs. 8: Atribuições do assistente; 
+CPP 
+Art. 271. Ao assistente será permitido propor meios de prova, requerer perguntas às testemunhas, aditar o 
+libelo e os articulados, participar do debate oral e arrazoar os recursos interpostos pelo Ministério Público, ou 
+por ele próprio, nos casos dos arts. 584, §1º, e 598. 
+§1º O juiz, ouvido o Ministério Público, decidirá acerca da realização das provas propostas pelo assistente. 
+
+ 
+ 
+31 
+www.g7juridico.com.br 
+§2º O processo prosseguirá independentemente de nova intimação do assistente, quando este, intimado, 
+deixar de comparecer a qualquer dos atos da instrução ou do julgamento, sem motivo de força maior 
+devidamente comprovado. 
+ 
+STJ: “(...) O assistente de acusação possui legitimidade para interpor recurso em sentido estrito contra decisão 
+que rejeita a denúncia.  (...) a jurisprudência da Quinta Turma do Superior Tribunal de Justiça posiciona-se no 
+sentido de que o artigo 271 do CPP deve ser interpretado de maneira sistemática, de modo a reconhecer a 
+legitimidade do assistente de acusação para, quando já iniciada a persecução penal pelo seu órgão titular, 
+atuar em seu auxílio e supletivamente na busca pela justa sanção. Nessa direção, por se tratar de norma que 
+garante os direitos da vítima, a interpretação sistemática aplicada ao referido dispositivo da lei processual 
+deve considerar o rol de medidas à disposição do assistente de acusação nele constantes como apenas 
+exemplificativo e não taxativo. Nesse diapasão, considerando-se o papel ativo do sujeito passivo no direito 
+processual penal, eventual inércia do Órgão Ministerial pode ensejar que a vítima interponha o recurso cabível 
+frente a determinada situação haja vista a humanização da justiça criminal. Importante salientar que, no caso, 
+o recurso apresentado pelo assistente de acusação está alinhado com o conteúdo da peça inaugural, seguindo 
+a baliza do Superior Tribunal de Justiça que estabelece que o assistente de acusação deve atuar dentro dos 
+limites da denúncia. Logo, no caso, a atuação do assistente de acusação não viola o sistema acusatório, pois 
+se limita a auxiliar o Ministério Público e a buscar a efetivação da tutela jurisdicional em favor da vítima, sem 
+usurpar a titularidade da ação penal pública. (STJ, 5ª Turma, Processo em segredo de justiça, Rel. Min. Maria 
+Marluce Caldas, j. 17.03.2026, DJEN 24.03.2026, Informativo n. 883 – 31 de março de 2026). 
+ 
+TJ/MS 2023 (FGV). Gianluigi, vítima do delito de roubo praticado por Manuel, não se habilitou em juízo como 
+assistente no processo em que o acusado acabou sendo absolvido por falta de provas, em razão de Gianluigi 
+não ter sido ouvido em juízo. Inconformado, porém, com a absolvição de Manuel, Gianluigi ingressou em juízo, 
+por intermédio de advogado, e manifestou a vontade de recorrer em face da absolvição. Nessa hipótese, é 
+correto afirmar que: 
+(A) poderá Gianluigi interpor recurso de apelação, no prazo de vinte dias, que correrá do dia em que terminar 
+o do Ministério Público, se este igualmente recorrer de todo o conteúdo impugnável da sentença; 
+(B) não poderá Gianluigi interpor recurso de apelação em razão de não se ter habilitado como assistente 
+durante a fase instrutória processual; 
+
+ 
+ 
+32 
+www.g7juridico.com.br 
+(C) poderá Gianluigi interpor recurso de apelação, no prazo de trinta dias, que correrá do dia em que terminar 
+o do Ministério Público, sendo o recurso arrazoado por este, em razão de Gianluigi não se ter habilitado como 
+assistente; 
+(D) não poderá Gianluigi interpor recurso de apelação em razão de não ter sido ouvido em juízo como vítima 
+durante a fase instrutória processual; 
+(E) poderá Gianluigi interpor recurso de apelação, no prazo de quinze dias, se o Ministério Público deixar de 
+fazê-lo, correndo o referido prazo do dia em que terminar o do Ministério Público. 
+GABARITO: E 
+ 
+6. Acusado. 
+ 
+Bloco 06: 
+7. Defensor. 
+A ampla defesa se subdivide em defesa técnica (realizada pelo defensor) e ampla defesa (realizada pelo 
+próprio acusado). 
+ 
+CPP 
+Art. 261. Nenhum acusado, ainda que ausente ou foragido, será processado ou julgado sem defensor. 
+Parágrafo único. A defesa técnica, quando realizada por defensor público ou dativo, será sempre exercida 
+através de manifestação fundamentada. 
+ 
+7.1. Defensor constituído: nomeado pelo acusado para o exercício de sua defesa técnica. 
+ 
+ 
+Súmula n. 644 do STJ: “O núcleo de prática jurídica deve apresentar o instrumento de mandato quando 
+constituído pelo réu hipossuficiente, salvo nas hipóteses em que é nomeado pelo juízo”. 
+ 
+Obs.: a nomeação realizada pelo juízo supre a apresentação de procuração. Nos demais casos, ela deve ser 
+apresentada - com exceção da Defensoria Pública. 
+ 
+7.2. Defensor dativo: nomeado pelo juízo. 
+ 
+CPP 
+
+ 
+ 
+33 
+www.g7juridico.com.br 
+Art. 263. Se o acusado não o tiver, ser-lhe-á nomeado pelo juiz, ressalvado o seu direito de, a todo tempo, 
+nomear outro de sua confiança, ou a si mesmo defender-se, caso tenha habilitação. 
+Parágrafo único. O acusado, que não for pobre, será obrigado a pagar os honorários do defensor dativo, 
+arbitrados pelo juiz. 
+ 
+Obs. 1: parâmetros para a fixação dos honorários dos defensores dativos; 
+ 
+STJ (3ª Seção, REsp 1.656.322/SC, Rel. Min. Rogério Schietti Cruz, j. 23/10/2019, DJe 04/11/2019): 
+1ª) As tabelas de honorários elaboradas unilateralmente pelos Conselhos Seccionais da OAB não vinculam o 
+magistrado no momento de arbitrar o valor da remuneração a que faz jus o defensor dativo que atua no 
+processo penal; servem como referência para o estabelecimento de valor que seja justo e que reflita o labor 
+despendido pelo advogado; 
+2ª) Nas hipóteses em que o juiz da causa considerar desproporcional a quantia indicada na tabela da OAB em 
+relação aos esforços despendidos pelo defensor dativo para os atos processuais praticados, poderá, 
+motivadamente, arbitrar outro valor; 
+3ª) São, porém, vinculativas, quanto aos valores estabelecidos para os atos praticados por defensor dativo, as 
+tabelas produzidas mediante acordo entre o Poder Público, a Defensoria Pública e a seccional da OAB. 
+4ª) Dado o disposto no art. 105, parágrafo único, II, da Constituição da República, possui caráter vinculante a 
+Tabela de Honorários da Justiça Federal, assim como tabelas similares instituídas, eventualmente, pelos 
+órgãos competentes das Justiças dos Estados e do Distrito Federal, na forma dos arts 96, I, e 125, §1º, parte 
+final, da Constituição da República. 
+ 
+7.3. Defensor ad hoc (ou substituto): defensor ad hoc é aquele nomeado para o ato na ausência do advogado 
+(exemplo: cartas precatórias). 
+ 
+CPP 
+Art. 265. (...) 
+§1º A audiência poderá ser adiada se, por motivo justificado, o defensor não puder comparecer. 
+§2º Incumbe ao defensor provar o impedimento até a abertura da audiência. Não o fazendo, o juiz não 
+determinará o aditamento de ato algum do processo, devendo nomear defensor substituto, ainda que 
+provisoriamente ou só para o efeito do ato. 
+ 
+
+ 
+ 
+34 
+www.g7juridico.com.br 
+7.4. Defensor curador: aquele que acumula as funções de defensor e curador. 
+ 
+Obs.: atualmente, a figura do curador não é mais necessária para o menor de 21 anos. Entretanto, subsiste a 
+nomeação de curador aos indígenas não adaptados ao convívio e nos casos de incidente de insanidade mental. 
+ 
+CPP 
+Art. 262. Ao acusado menor dar-se-á curador. 
+ 
+Súmula n. 352 do STF: “Não é nulo o processo penal por falta de nomeação de curador ao réu menor que teve 
+a assistência de defensor dativo”. - em outras palavras, a súmula admite a possibilidade do defensor também 
+ser curador. 
+ 
+7.5. Defensoria Pública. 
+CF 
+Art. 134. A Defensoria Pública é instituição permanente, essencial à função jurisdicional do Estado, 
+incumbindo-lhe, como expressão e instrumento do regime democrático, fundamentalmente, a orientação 
+jurídica, a promoção dos direitos humanos e a defesa, em todos os graus, judicial e extrajudicial, dos direitos 
+individuais e coletivos, de forma integral e gratuita, aos necessitados, na forma do inciso LXXIV do art. 5º desta 
+Constituição Federal. 
+ 
+CF 
+Art. 5º (...) 
+(...) 
+LXXIV – o Estado prestará assistência jurídica integral e gratuita aos que comprovarem insuficiência de 
+recursos; 
+ 
+Obs. 1: (Im) possibilidade de a Defensoria Pública prestar assistência jurídica às pessoas jurídicas - é possível 
+desde que comprove a insuficiência de recursos. 
+ 
+Obs. 2: (Im) possibilidade de a Defensoria Pública prestar assistência jurídica a pessoas físicas ou jurídicas 
+dotadas de condições financeiras favoráveis. 
+ 
+
+ 
+ 
+35 
+www.g7juridico.com.br 
+- 1ª corrente: somente para os necessitados - art. 5º, LXXIV, da CF. 
+ 
+- 2ª corrente: a palavra “necessitado” deve ser interpretada extensivamente para incluir aquele que não 
+contrata advogado mesmo possuindo condições financeiras porque o CPP não admite a persecução penal 
+contra aquele que não possui advogado. 
+ 
+STF: “(...) Norma estadual que atribui à Defensoria Pública do estado a defesa judicial de servidores públicos 
+estaduais processados civil ou criminalmente em razão do regular exercício do cargo extrapola o modelo da 
+Constituição Federal (art. 134), o qual restringe as atribuições da Defensoria Pública à assistência jurídica a 
+que se refere o art. 5º, LXXIV. 2. Declaração da inconstitucionalidade da expressão "bem como assistir, 
+judicialmente, aos servidores estaduais processados por ato praticado em razão do exercício de suas 
+atribuições funcionais", contida na alínea a do Anexo II da Lei Complementar estadual 10.194/1994, também 
+do estado do Rio Grande do Sul”. (STF, Pleno, ADI 3.022, Rel. Min. Joaquim Barbosa, DJ 04.03.2005). 
+ 
+CPP 
+Art. 14-A. Nos casos em que servidores vinculados às instituições dispostas no art. 144 da CF figurarem como 
+investigados em inquéritos policiais, inquéritos policiais militares e demais procedimentos extrajudiciais, cujo 
+objeto for a investigação de fatos relacionados ao uso da força letal praticados no exercício profissional, de 
+forma consumada ou tentada, incluindo as situações dispostas no art. 23 do CP, o indiciado poderá constituir 
+defensor. 
+(...) 
+§2º Esgotado o prazo disposto no §1º deste artigo com ausência de nomeação de defensor pelo investigado, 
+a autoridade responsável pela investigação deverá intimar a instituição a que estava vinculado o investigado 
+à época da ocorrência dos fatos, para que essa, no prazo de 48 horas, indique defensor para a representação 
+do investigado. 
+§3º Havendo necessidade de indicação de defensor nos termos do §2º deste artigo, a defesa caberá 
+preferencialmente à Defensoria Pública, e, nos locais em que ela não estiver instalada, a União ou a Unidade 
+da Federação correspondente à respectiva competência territorial do procedimento instaurado deverá 
+disponibilizar profissional para acompanhamento e realização de todos os atos relacionados à defesa 
+administrativa do investigado. - em consonância com o julgado acima, existe posição no sentido de que esse 
+parágrafo é inconstitucional. 
+(...) 
+
+ 
+ 
+36 
+www.g7juridico.com.br 
+ 
+Obs.: a discussão acima não encontra razão em caso de execução porque os tribunais superiores entendem 
+que a Defensoria Pública pode atuar como custos vulnerabilis. 
+ 
+- Em sede de execução penal, todavia, a jurisprudência tem admitido a atuação atípica da Defensoria Pública 
+como custos vulnerabilis, mesmo na presença de advogado constituído, para garantir a defesa dos direitos 
+dos apenados. Essa atuação complementa a defesa técnica, em reforço à proteção dos direitos humanos, 
+especialmente em casos de omissão do advogado constituído. Nesse contexto, como já se pronunciou a 5ª 
+Turma do STJ (REsp 2.211.681/MA, Rel. Min. Joel Ilan Paciornik, j. 05.08.2025), a intervenção da guardiã dos 
+vulneráveis tem caráter análogo à atuação do Ministério Público como custos legis (Fiscal da Lei). A referida 
+analogia decorre da natureza jurídico-constitucional de função essencial à justiça atribuída igualmente a 
+ambos os órgãos, bem como da identidade de prerrogativas processuais a eles conferidas. Destarte, em vista 
+da estigmatização do grupo prisional, que tem a vulnerabilidade como uma de suas principais características, 
+do elevado grau de desproteção que lhe guarda, além da pertinência da atuação com uma estratégia 
+institucional, conclui-se estar autorizada a atuação da Defensoria Pública como custos vulnerabilis na seara da 
+execução penal, independentemente da constituição de defesa técnica, já que são atuações que se 
+complementam na garantia de direitos fundamentais, promovendo uma real paridade de armas no processo 
+penal. 
+ 
+Obs. 3: (In) constitucionalidade da celebração obrigatória de convênios exclusivos com a OAB para fins de 
+prestação de assistência jurídica integral e gratuita aos necessitados - não é possível a celebração obrigatória 
+de convênios.  
+ 
+STF: “(...) Inconstitucionalidade. Ação de descum-primento de preceito fundamental. Art. 109 da Constituição 
+do Estado de São Paulo e art. 234 da Lei Complementar Estadual n. 988/2006. Defensoria Pública. Assistência 
+jurídica integral e gratuita aos necessitados. Previsões de obrigatoriedade de celebração de convênio exclusivo 
+com a seção local da Ordem dos Advogados do Brasil (OAB/SP). Inadmissibilidade. Desnaturação do conceito 
+de convênio. Mutilação da autonomia funcional, administrativa e financeira da Defensoria. Ofensa 
+consequente ao art. 134, §2º, c/c art. 5º, LXXIV, da CF. Inconstitucionalidade reconhecida à norma da lei 
+complementar ulterior à EC n. 45/2004, que introduziu o §2º do art. 134 da CF, e interpretação conforme 
+atribuída ao dispositivo constitucional estadual, anterior à emenda. Ação Direta de Inconstitucionalidade 
+
+ 
+ 
+37 
+www.g7juridico.com.br 
+conhecida como ADPF e julgada, em parte, procedente, para esses fins”. (STF, Pleno, ADI 4.163/SP, Rel. Min. 
+Cezar Peluso, j. 29.02.2012). 
+ 
+Obs. 4: (In) constitucionalidade de normas estaduais outorgando a assistência jurídica de necessitados à OAB 
+em substituição à Defensoria Pública; 
+ 
+STF: “(...) Art. 104 da Constituição do Estado de Santa Catarina. Lei Complementar Estadual 155/1997. 
+Convênio com a Seccional da Ordem dos Advogados do Brasil (OAB/SC) para prestação de serviço de 
+“defensoria pública dativa”. (STF, Pleno, ADI 4.270/SC, ADI 3.892/SC, Rel. Min. Joaquim Barbosa, j. 
+14.03.2012). 
+ 
+Obs. 5: (Im) possibilidade de os Municípios instituírem a prestação de assistência jurídica à população de baixa 
+renda - é possível. 
+ 
+STF: “(...) ARGUIÇÃO DE DESCUMPRIMENTO DE PRECEITO FUNDAMENTAL. LEI N. 735/1983 E LEI 
+COMPLEMENTAR N. 106/1999 DO MUNICÍPIO DE DIADEMA/SP. ASSISTÊNCIA JUDICIÁRIA GRATUITA À 
+POPULAÇÃO CARENTE. COMPETÊNCIA COMUM DOS ENTES FEDERADOS PARA COMBATER AS CAUSAS DA 
+POBREZA E OS FATORES DE MARGINALIZAÇÃO E PARA PROMOVER A INTEGRAÇÃO SOCIAL DOS SETORES 
+DESFAVORECIDOS. INC. X DO ART. 23 DA CONSTITUIÇÃO DA REPÚBLICA. COMPETÊNCIA DO MUNICÍPIO PARA 
+SERVIÇOS PÚBLICOS DE INTERESSE LOCAL. ARGUIÇÃO DE DESCUMPRIMENTO DE PRECEITO FUNDAMENTAL 
+JULGADA IMPROCEDENTE”. (STF, Pleno, ADPF 279, Rel. Min. Cármen Lúcia, DJe 14.02.2022). 
+ 
+Obs. 6: (In) constitucionalidade da exigência de inscrição do Defensor Público nos quadros da OAB - o STF 
+entendeu ser inconstitucional. 
+ 
+Tese de Repercussão Geral fixada no tema n. 1.074: “É inconstitucional a exigência de inscrição do Defensor 
+Público nos quadros da Ordem dos Advogados do Brasil”. Paradigma: STF, Pleno, RE 1.240.999/SP, Rel. Min. 
+Alexandre de Moraes, j. 03.11.2021. 
+ 
+Obs. 7: (In) constitucionalidade do poder de requisição da Defensoria Pública para fins de obtenção de 
+documentos e informações necessárias ao exercício de suas atribuições - o STF entendeu pela 
+constitucionalidade. 
+
+ 
+ 
+38 
+www.g7juridico.com.br 
+ 
+Lei Complementar n. 80/94 
+Art. 43. São garantias dos membros da Defensoria Pública da União: 
+(...) 
+X – requisitar de autoridade pública e de seus agentes exames, certidões, perícias, vistorias, diligências, 
+processos, documentos, informações, esclarecimentos e providências necessárias ao exercício de suas 
+atribuições; 
+(...) 
+ 
+EMENTA: Ação Direta de Inconstitucionalidade. Lei Orgânica da Defensoria Pública do Estado de Mato Grosso. 
+Fortalecimento, pelo constituinte derivado reformador, da moldura normativo-constitucional atinente à 
+Defensoria Pública. Poder de requisitar documentos e informações para o exercício das funções. Razoabilidade 
+e proporcionalidade. Instrumento de viabilização da missão institucional e concretização dos direitos 
+fundamentais. Teoria dos poderes implícitos. (STF, Pleno, ADI n. 6.860/MT, Rel. Min. Nunes Marques, j. 
+14.09.2022). 
+ 
+Obs. 8: (In) constitucionalidade do poder de requisição da Defensoria Pública para instaurar inquérito policial 
+- não é possível; o STF entende que apenas a autoridade judiciária e o membro do MP possuem essa 
+legitimidade. 
+ 
+CPP 
+Art. 5. Nos crimes de ação pública, o inquérito policial será iniciado: 
+I – de ofício; 
+II – mediante requisição da autoridade judiciária ou do Ministério Público, ou a requerimento do ofendido ou 
+de quem tiver qualidade para representá-lo; 
+(...) 
+ 
+STF: “É inconstitucional norma estadual que confere à Defensoria Pública o poder de requisição para instaurar 
+inquérito policial”. Na visão do STF, não pode ser estendido à requisição de instauração de inquérito policial o 
+raciocínio inerente ao reconhecimento da constitucionalidade do poder concedido à Defensoria Pública de 
+requisitar, de qualquer autoridade e de seus agentes, certidões, exames, perícias, vistorias, diligências, 
+processos, documentos, informações, esclarecimentos e demais providências necessárias ao exercício de suas 
+
+ 
+ 
+39 
+www.g7juridico.com.br 
+atribuições. O poder de requisitar a instauração de inquérito policial está intrinsecamente ligado à persecução 
+penal no País, o que exige uma disciplina uniforme em todo o território nacional. Nesse contexto, o Código de 
+Processo Penal — norma editada no exercício da competência privativa da União para legislar sobre direito 
+processual (CF/1988, art. 22, I) — já delimitou essa atribuição, conferindo-a somente à autoridade judiciária 
+ou ao Ministério Público. Com base nesse entendimento, o Plenário, por unanimidade, conheceu em parte da 
+ação e, nessa extensão, por maioria, a julgou parcialmente procedente apenas para declarar a 
+inconstitucionalidade da expressão “a instauração de inquérito policial”, constante do art. 45, XXI, da Lei 
+Complementar 65/2003 do Estado de Minas Gerais. (STF, Pleno, ADI 4.346/MG, Rel. Min. Alexandre de 
+Moraes, j. 10.03.2023). 
+ 
+Obs. 9: Pagamento de honorários à Defensoria Pública em litígio contra ente público ao qual se vincula; 
+ 
+Tese de Repercussão Geral fixada no tema n. 1.002: “1. É devido o pagamento de honorários sucumbenciais 
+à Defensoria Pública, quando representa parte vencedora em demanda ajuizada contra qualquer ente público, 
+inclusive aquele que integra; 2. O valor recebido a título de honorários sucumbenciais deve ser destinado, 
+exclusivamente, ao aparelhamento das Defensorias Públicas, vedado o seu rateio entre os membros da 
+instituição.” Paradigma: STF, Pleno, RE 1.140.005/RJ, Rel. Min. Roberto Barroso, j. 23.06.2023. 
+ 
+Obs. 10: (In) constitucionalidade da imposição, por via judicial, de lotação de defensor público em divergência 
+com os critérios prefixados pela própria instituição, quando estes já considerarem a proporcionalidade da 
+efetiva demanda de seus serviços e a respectiva população na unidade jurisdicional, com prioridade de 
+atendimento às regiões com maiores índices de exclusão social e adensamento populacional; 
+ 
+Tese de Repercussão Geral fixada no tema n. 847: “Ofende a autonomia administrativa das Defensorias 
+Públicas decisão judicial que determine a lotação de defensor público em localidade desamparada, em 
+desacordo com os critérios previamente definidos pela própria instituição, desde que observados os critérios 
+do art. 98, caput, e §2º dos Atos das Disposições Constitucionais Transitórias – ADCT”. Paradigma: STF, Pleno, 
+RE 887.671/CE, Rel. Min. Ricardo Lewandowski, j. 08.03.2023. 
+ 
+CF 
+Ato das Disposições Constitucionais Transitórias 
+
+ 
+ 
+40 
+www.g7juridico.com.br 
+Art. 98. O número de defensores públicos na unidade jurisdicional será proporcional à efetiva demanda pelo 
+serviço da Defensoria Pública e à respectiva população. (Incluído pela EC n. 80/14). 
+§1º No prazo de 8 anos, a União, os Estados e o Distrito Federal deverá contar com defensores públicos em 
+todas as unidades jurisdicionais, observado o disposto no caput deste artigo. 
+§2º Durante o decurso do prazo previsto no §1º deste artigo, a lotação dos defensores públicos ocorrerá, 
+prioritariamente, atendendo às regiões com maiores índices de exclusão social e adensamento populacional. 
+ 
+7.6. Abandono do processo pelo defensor. 
+Antes da Lei 14.752/23 era possível a aplicação de pena de multa ao advogado que abandonava o processo - 
+o tema chegou inclusive a ser julgado constitucional pelo STF. Contudo, a Lei 14.752/23 revogou essa 
+possibilidade. 
+ 
+CPP 
+(Redação anterior à Lei n. 14.752, de 2023) 
+Art. 265. O defensor não poderá abandonar o processo senão por motivo imperioso, comunicado previamente 
+o juiz, sob pena de multa de 10 a 100 salários mínimos, sem prejuízo das demais sanções cabíveis. 
+(...) 
+ 
+STF: “(...) AÇÃO DIRETA DE INCONSTITUCIONALIDADE. CAPUT DO ART. 265 DO CÓDIGO DE PROCESSO PENAL. 
+APLICAÇÃO DE MULTA DE DEZ A CEM SALÁRIOS MÍNIMO AO ADVOGADO QUE ABANDONA 
+INJUSTIFICADAMENTE O PROCESSO, SEM COMUNICAÇÃO PRÉVIA AO JUÍZO. CONSTITUCIONALIDADE. 
+DISPOSIÇÃO LEGAL QUE VISA ASSEGURAR A ADMINISTRAÇÃO DA JUSTIÇA, A RAZOÁVEL DURAÇÃO DO 
+PROCESSO E O DIREITO INDISPONÍVEL DO RÉU À DEFESA TÉCNICA. AÇÃO DIRETA JULGADA IMPROCEDENTE”. 
+(STF, Pleno, ADI 4.398, Rel. Min. Cármen Lúcia, DJe 29.09.2020). 
+ 
+CPP 
+(Redação dada pela Lei n. 14.752, de 2023) 
+Art. 265. O defensor não poderá abandonar o processo sem justo motivo, previamente comunicado ao juiz, 
+sob pena de responder por infração disciplinar perante o órgão correicional competente. 
+(...) 
+
+ 
+ 
+41 
+www.g7juridico.com.br 
+§3º Em caso de abandono do processo pelo defensor, o acusado será intimado para constituir novo defensor, 
+se assim o quiser, e, na hipótese de não ser localizado, deverá ser nomeado defensor público ou advogado 
+dativo para a sua defesa. 
+ 
+Obs. 1: Para o STJ (5ª Turma, AgRg no RMS 72.002/GO, Rel. para acórdão Min. Joel Ilan Paciornik, j. 11.03.2025, 
+DJEN 09.04.2025; 6ª Turma, AgRg no HC 797.438/MG, Rel. Min. Sebastião Reis Júnior, DJe 26/2/2024), a Lei n. 
+14.752/2023, que revogou a multa por abandono de processo do art. 265 do CPP, não retroage para isentar 
+penalidades impostas sob a legislação anterior. Antes de ser revogada, referida multa possuía natureza 
+eminentemente processual. Essencialmente, tal sanção estava diretamente relacionada à condução do 
+processo penal, não interferindo nos direitos materiais do réu ou do advogado. Destarte, a norma que 
+suprimiu essa penalidade não pode retroagir para afastar as multas já impostas sob a vigência da legislação 
+anterior, uma vez que os atos processuais são regidos pelo princípio do tempus regit actum, segundo o qual 
+os atos processuais são regrados pela lei vigente no momento de sua prática. O entendimento do STJ é claro 
+ao confirmar que as normas processuais, tais como a Lei n. 14.752/2023, ainda que revoguem sanções 
+anteriores, não têm o condão de retroagir para excluir atos jurídicos perfeitos. 
+ 
+7.7. Impedimento do defensor. 
+CPP 
+Art. 267. Nos termos do art. 252, não funcionarão como defensores os parentes do Juiz. 
+ 
+8. Assistente da defesa. 
+Alguns doutrinadores afirmam que a figura do assistente da defesa possui previsão legal no art. 72 da Lei 
+9.099/95 e no art. 49 do Estatuto da OAB. 
+ 
+Lei n. 9.099/95 
+Art. 72. Na audiência preliminar, presente o representante do Ministério Público, o autor do fato e a vítima e, 
+se possível, o responsável civil, acompanhados por seus advogados, o Juiz esclarecerá sobre a possibilidade da 
+composição dos danos e da aceitação da proposta de aplicação imediata de pena não privativa de liberdade. 
+- para defensores dessa figura, o responsável civil seria o assistente da defesa. 
+ 
+Lei n. 8.906/94 
+
+ 
+ 
+42 
+www.g7juridico.com.br 
+Art. 49. Os Presidentes dos Conselhos e das Subseções da OAB têm legitimidade para agir, judicial e 
+extrajudicialmente, contra qualquer pessoa que infringir as disposições ou os fins desta lei. 
+Parágrafo único. As autoridades mencionadas no caput deste artigo têm, ainda, legitimidade para intervir, 
+inclusive como assistentes, nos inquéritos e processos em que sejam indiciados, acusados ou ofendidos os 
+inscritos na OAB. para os defensores dessa figura, o Presidente de Conselho da OAB intervém no processo 
+como assistente da defesa - contudo, o STJ entende que o Presidente do Conselho da OAB só pode se habilitar 
+no processo para defender os interesses de toda a coletividade de advogados. 
+ 
+STJ: “(...) A previsão contida no art. 49, parágrafo único, do Estatuto da OAB, deve ser interpretada em 
+congruência com as normas processuais penais que não contemplam a figura do assistente de defesa, não 
+prevalecendo unicamente em razão de sua especialidade. (...) A legitimidade prevista na norma do Estatuto 
+da OAB somente se verifica em situações que afetem interesses ou prerrogativas da categoria dos advogados, 
+não autorizando a intervenção dos Presidentes dos Conselhos e das Subseções da OAB, como assistentes da 
+defesa, pela mera condição de advogado do acusado. (...)”. (STJ, 5ª Turma, RMS 63.393-MG, Rel. Min. 
+Reynaldo Soares da Fonseca, DJe 30.06.2020). 
+ 
+STJ: “(...) referidos precedentes afastaram a aplicabilidade do art. 49 do Estatuto da OAB fortes em dois 
+fundamentos autônomos: i. ausência de demonstração do interesse da categoria, nos casos analisados; ii. 
+ausência de previsão da figura do assistente da defesa no CPP”. (STJ, 5ª Turma, RMS 69.515-RO, Rel. Min. 
+Daniela Teixeira, j. 14.05.2024, DJe 28.05.2024). 
+ 
+STJ: “(...) A Ordem dos Advogados do Brasil não possui legitimidade para impetrar mandado de segurança em 
+defesa individual de advogado investigado, salvo quando demonstrado interesse da categoria de forma geral. 
+(...) No caso, uma seccional da Ordem dos Advogados do Brasil - OAB impetrou mandado de segurança em 
+defesa de advogado investigado, alegando violação de prerrogativas profissionais. Ocorre que a jurisprudência 
+do Superior Tribunal de Justiça é pacífica no sentido de que a OAB não possui legitimidade para atuar em 
+defesa individual de advogado investigado, salvo quando demonstrado interesse da categoria de forma geral. 
+A atuação da OAB deve-se limitar à defesa de prerrogativas da classe, não podendo ser utilizada como 
+instrumento de defesa individual de seus membros, conforme previsto no art. 49, parágrafo único, do Estatuto 
+da OAB, e na Súmula n. 630 do STF. (STJ, 6ª Turma, AgRg no RMS 73.012-SP, Rel. Min. Antônio Saldanha 
+Palheiro, j. 17.03.2026, DJEN 23.03.2026). 
+ 

@@ -1,0 +1,643 @@
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO II 
+BARNEY BICHARA 
+DIREITO ADMINISTRATIVO 
+AULA 3 
+ 
+ 
+ROTEIRO DE AULA  
+ 
+ 
+Sumário: 
+8. TOMBAMENTO 
+C. Atributo da propriedade afetado 
+D. Objeto 
+E. Modalidades 
+F. Efeitos 
+G. Indenização 
+H. Cancelamento 
+DESAPROPRIAÇÃO 
+1. CONCEITO 
+2. MODALIDADES 
+ 
+ 
+Bloco 01: 
+ 
+8. TOMBAMENTO 
+ 
+C. Atributo da propriedade afetado 
+ 
+A propriedade, classicamente concebida, possui três atributos essenciais: é absoluta, exclusiva e 
+perpétua. É absoluta porque o proprietário faz com ela o que quiser; exclusiva porque somente ele 
+
+ 
+2 
+www.g7juridico.com.br 
+ 
+usa, goza e frui da propriedade; e perpétua porque permanece sua e, após sua morte, transmite-se 
+aos herdeiros ou a quem indicar. 
+ 
+O tombamento é o procedimento administrativo pelo qual o poder público impõe restrições parciais 
+ao direito de propriedade para conservar bem vinculado ao patrimônio cultural brasileiro. Podem ser 
+tombados bens móveis ou imóveis, públicos ou privados, desde que tenham essa vinculação. 
+ 
+O tombamento afeta o caráter absoluto da propriedade. O proprietário continua sendo dono e 
+mantém os poderes de usar, gozar e dispor do bem, podendo, por exemplo, dá-lo, vendê-lo ou 
+emprestá-lo. Contudo, não pode fazer tudo o que quiser, pois o bem deve ser preservado em razão 
+de sua vinculação ao patrimônio cultural brasileiro. 
+ 
+Também se pode dizer que o tombamento relativiza o direito de propriedade. Entretanto, a expressão 
+preferível é que afeta seu caráter absoluto, pois “absoluto” é o atributo da propriedade que sofre a 
+restrição. 
+ 
+D. Objeto: 
+OBS: Bens que não podem ser objeto de tombamento - art. 3ª DL 25/1937   
+- 
+O elemento comum é que não integram o patrimônio cultural brasileiro. 
+ 
+ Art. 3º Excluem-se do patrimônio histórico e artístico nacional as obras de origem estrangeira: 
+     
+1) que pertençam às representações diplomáticas ou consulares acreditadas no país; 
+     
+2) que adornem quaisquer veículos pertencentes a empresas estrangeiras, que façam carreira 
+no país; 
+     
+3) que se incluam entre os bens referidos no art. 10 da Introdução do Código Civíl, e que 
+continuam sujeitas à lei pessoal do proprietário; 
+     
+4) que pertençam a casas de comércio de objetos históricos ou artísticos; 
+     
+5) que sejam trazidas para exposições comemorativas, educativas ou comerciais: 
+     
+6) que sejam importadas por empresas estrangeiras expressamente para adôrno dos 
+respectivos estabelecimentos. 
+     
+Parágrafo único. As obras mencionadas nas alíneas 4 e 5 terão guia de licença para livre 
+trânsito, fornecida pelo Serviço ao Patrimônio Histórico e Artístico Nacional. 
+ 
+
+ 
+3 
+www.g7juridico.com.br 
+ 
+Exemplo: a União não pode tombar um quadro de Renoir existente na Embaixada da França, em 
+Brasília, porque o quadro não integra o patrimônio cultural brasileiro. 
+ 
+E. Modalidades 
+ 
+Os termos “modalidades” e “classificações” são usados para tratar da mesma matéria. Há três critérios 
+de classificação: 
+● quanto à constituição do tombamento, isto é, ao procedimento; 
+● quanto à eficácia do tombamento; 
+● quanto aos destinatários do tombamento. 
+ 
+O mesmo tombamento pode receber classificações diferentes conforme o critério adotado. Por 
+exemplo, um imóvel em que viveu Tomás Antônio Gonzaga pode ser analisado quanto à forma de 
+constituição, aos efeitos e aos destinatários. 
+ 
+● 1º. QUANTO À CONSTITUIÇÃO OU PROCEDIMENTO: 
+- 
+De ofício - incide sobre bens públicos, art. 5º DL n. 25/37 
+- 
+Voluntário - incide sobre bens particulares, art. 7º do DL n. 25/37 
+- 
+Compulsório - incide sobre bens particulares, arts. 8º e 9º do DL n. 25/37 
+ 
+- 
+De ofício 
+O tombamento de ofício recai sobre bem público e ocorre por procedimento próprio. O ente 
+responsável envia ofício ao ente proprietário, comunicando o tombamento por sua vinculação ao 
+patrimônio cultural brasileiro e pela competência do ente que promove o ato. O ofício é uma 
+comunicação escrita e um ato administrativo. 
+ 
+Exemplo: o IPHAN envia ofício à Prefeitura de Ouro Preto comunicando o tombamento da casa em 
+que viveu Tomás Antônio Gonzaga, pertencente ao Município e relacionada à Inconfidência Mineira. 
+Após a confirmação da notificação, o IPHAN inscreve o imóvel no Livro do Tombo, consumando o 
+tombamento e encerrando o procedimento. 
+O art. 23, III, da Constituição prevê competência comum dos entes para proteger documentos, obras 
+e outros bens de valor histórico, artístico e cultural, monumentos, paisagens naturais notáveis e sítios 
+arqueológicos. 
+ 
+
+ 
+4 
+www.g7juridico.com.br 
+ 
+Como o tombamento não transfere a propriedade, a proibição de o Município desapropriar bem 
+pertencente ao Estado não impede o tombamento de bens estaduais ou federais, pois a competência 
+para tombar é comum. 
+ 
+- 
+Voluntário 
+O tombamento é voluntário quando o proprietário solicita sua realização ou quando, após ser 
+notificado por iniciativa do poder público, concorda com o tombamento. 
+ 
+Exemplo: o proprietário de uma casa histórica pode solicitar o tombamento para preservar o imóvel, 
+temendo que seja vendido e demolido futuramente. O poder público pode negar o tombamento por 
+não identificar interesse suficiente, mesmo reconhecendo a beleza e a importância do imóvel, ou 
+reconhecer a relevância dos fundamentos e inscrevê-lo no Livro do Tombo. 
+ 
+Assim, o tombamento voluntário ocorre tanto por iniciativa do proprietário quanto por iniciativa do 
+poder público, desde que o proprietário notificado concorde. 
+ 
+- 
+Compulsório 
+O tombamento compulsório ocorre quando a iniciativa parte do poder público, o proprietário é 
+notificado para exercer o contraditório e, mesmo após sua manifestação, a Administração decide 
+realizar o tombamento. 
+ 
+Exemplo: o Município notifica o proprietário, apresenta as razões do tombamento e concede prazo 
+de trinta dias para manifestação. O proprietário pode contestar, alegando, por exemplo, que outras 
+casas semelhantes na mesma rua já foram tombadas. Se a Administração examinar as razões e 
+mantiver a decisão, inscreverá o bem no Livro do Tombo, consumando o tombamento compulsório. 
+ 
+O proprietário pode recorrer ao Poder Judiciário diante de lesão ou ameaça a seu direito. Entretanto, 
+se o bem está vinculado ao patrimônio cultural brasileiro e a Administração fundamenta sua decisão 
+nessa vinculação, o juiz não pode cancelar o tombamento apenas por discordar da decisão 
+administrativa discricionária. 
+ 
+O Poder Judiciário não revoga atos administrativos, inclusive o tombamento, mas pode anulá-lo por 
+ilegalidade, como: 
+- 
+Desrespeito ao devido processo legal; 
+
+ 
+5 
+www.g7juridico.com.br 
+ 
+- 
+Falta de notificação; 
+- 
+Impedimento ao exercício da defesa; 
+- 
+Inexistência dos motivos indicados pela Administração (art. 2º, parágrafo único, alínea “d”, da 
+Lei da Ação Popular); 
+- 
+Desvio de finalidade. 
+ 
+Assim, notícias que mencionam “revogação” judicial do tombamento podem usar a expressão de 
+forma imprecisa, pois o Judiciário pode anular por ilegalidade. Para verificar sua existência, é 
+necessário examinar o processo. 
+ 
+STJ: RMS 18952 / RJ  
+ADMINISTRATIVO – TOMBAMENTO – COMPETÊNCIA MUNICIPAL. 
+1. A Constituição Federal de 88 outorga a todas as pessoas jurídicas de Direito Público a competência 
+para o tombamento de bens de valor histórico e artístico nacional. 
+2. Tombar significa preservar, acautelar, preservar, sem que importe o ato em transferência da 
+propriedade, como ocorre na desapropriação. 
+3. O Município, por competência constitucional comum – art. 23, III 
+–, deve proteger os documentos, as obras e outros bens de valor histórico, artístico e cultural, os 
+monumentos, as paisagens naturais notáveis e os sítios arqueológicos. 
+4. Como o tombamento não implica em transferência da propriedade, inexiste a limitação constante 
+no art. 1º, § 2º, do DL 3.365/1941, que proíbe o Município de desapropriar bem do Estado. 
+5. Recurso improvido. 
+ 
+● 2º. QUANTO À EFICÁCIA: 
+- 
+Provisório:  é aquele cujo procedimento começou, mas ainda não terminou. 
+- 
+Definitivo: quando o bem é inscrito no Livro do Tombo. 
+ 
+Se o proprietário foi notificado, mas ainda não houve inscrição no Livro do Tombo, o tombamento é 
+provisório. Se a inscrição já ocorreu, o procedimento está completo e o tombamento é definitivo. 
+ 
+Existem quatro Livros do Tombo, divididos conforme a natureza dos bens, incluindo arte, ciência, 
+história, paisagem e arqueologia. 
+ 
+
+ 
+6 
+www.g7juridico.com.br 
+ 
+Quando o tombamento recai sobre bem imóvel, a Administração também deve registrar o 
+tombamento no Cartório de Registro de Imóveis, para dar publicidade e permitir que eventuais 
+compradores saibam que o bem é tombado. 
+ 
+Há, portanto, dois registros com funções diferentes: 
+- 
+Inscrição no Livro do Tombo: conclui o procedimento administrativo e torna o tombamento 
+definitivo. 
+- 
+Registro no Cartório de Registro de Imóveis: dá publicidade ao tombamento perante terceiros. 
+É extrínseco ao procedimento, pois ocorre depois que o tombamento já está concluído com a 
+inscrição no Livro do Tombo. 
+ 
+ 
+OBS: O tombamento provisório produz os mesmos efeitos do tombamento definitivo, salvo quanto a 
+inscrição no Registro de imóveis - art. 10, parágrafo único do DL n. 25/37. 
+ 
+A notificação inicia o tombamento provisório e seus efeitos servem para proteger o bem durante o 
+procedimento. Se os efeitos só surgissem após a inscrição no Livro do Tombo, o proprietário poderia 
+demolir ou destruir o bem antes da conclusão, tornando inútil o tombamento. 
+ 
+Assim, o tombamento provisório produz os mesmos efeitos do definitivo para cautelar o bem e 
+garantir a utilidade do procedimento, exceto quanto ao registro no Cartório de Registro de Imóveis, 
+que somente ocorre depois da conclusão. 
+ 
+STJ: RMS 8252 / SP 
+RECURSO ORDINÁRIO EM MANDADO DE SEGURANÇA. SERRA DO GUARARÚ. 
+TOMBAMENTO. DISCUSSÃO QUANTO À PRECEDÊNCIA DO PROCESSO DE TOMBAMENTO PROVISÓRIO 
+AO DEFINITIVO. INCOERÊNCIA. 
+1. O instituto do tombamento provisório não é fase procedimental precedente do tombamento 
+definitivo. Caracteriza-se como medida assecuratória da eficácia que este poderá, ao final, produzir. 
+2. A caducidade do tombamento provisório, por excesso de prazo, não prejudica o definitivo, 
+Inteligência dos arts. 8º, 9º e 10º, do 
+Decreto Lei 25/37. 
+3. Recurso ordinário desprovido. 
+ 
+
+ 
+7 
+www.g7juridico.com.br 
+ 
+Bloco 2  
+ 
+● 3º. QUANTO AOS DESTINATÁRIOS: 
+- 
+Geral 
+- 
+Individual 
+ 
+O tombamento geral recai sobre uma coletividade de bens, abrangendo um conjunto por meio de 
+procedimento administrativo. Exemplo: a Rua Direita, em Ouro Preto, tombada em toda a sua 
+extensão. 
+ 
+Parte da doutrina, como José dos Santos Carvalho Filho, entende que não existe tombamento geral, 
+mas limitação administrativa, ato geral que recai sobre propriedades indeterminadas para proteger 
+um interesse público abstrato. Como os imóveis não são individualizados um a um, não se identificam 
+separadamente cada bem e proprietário. 
+ 
+Segundo essa corrente, só existe tombamento individual, quando a Administração identifica um bem 
+específico, suas características e seu proprietário, reconhecendo sua vinculação ao patrimônio cultural 
+brasileiro. Nos demais casos, haveria limitação administrativa, como manifestação do poder de polícia. 
+ 
+O STJ, por sua vez, reconhece a existência do tombamento geral:  
+ 
+STJ: O ato de tombamento geral não precisa individualizar os bens abarcados pelo tombo, pois as 
+restrições impostas pelo Decreto-Lei n. 25/1937 se estendem à totalidade dos imóveis pertencentes 
+à área tombada.  
+ 
+F. Efeitos – arts. 11 ao 21 do DL 25/37 
+ 
+A notificação do proprietário já gera os efeitos do tombamento definitivo, exceto o registro no 
+Cartório de Registro de Imóveis, no caso de imóvel (tombamento provisório). 
+ 
+Os efeitos atingem: 
+- 
+O proprietário do bem tombado; 
+- 
+O poder público responsável pelo tombamento; 
+- 
+O proprietário do imóvel vizinho. 
+
+ 
+8 
+www.g7juridico.com.br 
+ 
+ 
+Consistem em obrigações de fazer, não fazer ou suportar, para proteger e conservar o bem. 
+ 
+- 
+Efeitos para o proprietário do bem tombado 
+- 
+Conservar o bem com recursos próprios ou comunicar ao poder público a falta de recursos. 
+- 
+Não destruir ou descaracterizar o bem, nem pintá-lo, demoli-lo, mutilá-lo ou reformá-lo sem 
+autorização. 
+- 
+Suportar a fiscalização do poder público. 
+- 
+Não retirar bens móveis tombados do país sem autorização. A retirada temporária pode ser 
+autorizada mediante apresentação da finalidade, documentação e datas de saída e retorno. A 
+retirada sem autorização poderá configurar contrabando. 
+ 
+- 
+Efeitos para o poder público que realizou o tombamento 
+- 
+Registrar o tombamento no Cartório de Registro de Imóveis, quando se tratar de imóvel. 
+- 
+Fiscalizar a conservação e o cumprimento das restrições. 
+- 
+Prestar assistência financeira ao proprietário que comunicar não ter recursos para conservar 
+o bem. 
+- 
+Exemplo: se houver infiltração e o proprietário não puder repará-la, o poder público deverá 
+utilizar recursos próprios. Se não quiser ou não puder prestar assistência, deverá providenciar 
+a desapropriação, indenizando o proprietário e assumindo a conservação. Imóveis históricos 
+podem pertencer a vários herdeiros que discordam sobre sua conservação ou não têm 
+recursos, o que pode levar à desapropriação e à utilização do imóvel como repartição pública. 
+ 
+- 
+Efeitos para o proprietário do imóvel vizinho 
+- 
+O proprietário vizinho deve evitar prejudicar a visão do bem tombado, mesmo que seu imóvel 
+não seja tombado. Exemplo: pode instalar uma boate e um letreiro, desde que não 
+comprometa a visão do bem tombado.  
+- 
+Para Maria Sylvia Zanella Di Pietro, trata-se de servidão administrativa: o bem tombado é o 
+prédio dominante e o imóvel vizinho, o prédio serviente. A servidão seria instituída pela lei do 
+tombamento. 
+- 
+A posição divergente entende que não existe tombamento por lei, mas limitação 
+administrativa, sem indenização nem necessidade de registro cartorial. 
+ 
+
+ 
+9 
+www.g7juridico.com.br 
+ 
+O art. 21 do Decreto-Lei nº 25 previa preferência do poder público na alienação onerosa do bem 
+tombado, nesta ordem: União, Estados e Municípios. 
+ 
+Assegurar, no caso de alienação onerosa do bem tombado, direito de preferência a União, os Estados 
+e os municípios terão, nesta ordem, o direito de preferência, sendo nula alienação realizada com 
+violação do direito de preferência, ficando qualquer dos seus titulares habilitado a seqüestrar a coisa 
+e a impor a multa de vinte por cento do seu valor ao transmitente e ao adquirente, que serão por ela 
+solidariamente responsáveis.  REVOGADO PELO NOVO CPC 
+ 
+Alienar significa transferir a propriedade por doação, venda, permuta ou dação em pagamento. Na 
+regra antiga, antes de vender o bem, o proprietário deveria oferecê-lo à União, depois ao Estado e, 
+por último, ao Município. O descumprimento poderia resultar em anulação do contrato, multa ao 
+vendedor e comprador e aquisição do bem pelo poder público, mediante pagamento ao proprietário. 
+ 
+Assim, há preferência na arrematação em hasta pública, e não obrigação de oferecer o bem ao poder 
+público antes de vendê-lo.  
+ 
+Art. 892.  Salvo pronunciamento judicial em sentido diverso, o pagamento deverá ser realizado de 
+imediato pelo arrematante, por depósito judicial ou por meio eletrônico. 
+§ 3o No caso de leilão de bem tombado, a União, os Estados e os Municípios terão, nessa ordem, o 
+direito de preferência na arrematação, em igualdade de oferta. 
+ 
+Bloco 3  
+ 
+G. Indenização 
+ 
+O tombamento, por si só, não gera direito à indenização, pois o proprietário continua usando, gozando 
+e dispondo do bem, embora sujeito a restrições. Deve conservar o imóvel ou comunicar ao poder 
+público a falta de recursos. O procedimento começa com a notificação e termina com a inscrição no 
+Livro do Tombo; tratando-se de imóvel, também há registro no Cartório de Registro de Imóveis. 
+ 
+Se o tombamento causar dano, poderá haver reparação com fundamento no art. 37, § 6º, da 
+Constituição, que prevê responsabilidade objetiva do Estado. O proprietário deve provar a conduta, o 
+nexo causal e o dano, mediante ação de reparação.  
+
+ 
+10 
+www.g7juridico.com.br 
+ 
+- 
+O dano não se presume.  
+- 
+A indenização decorre do prejuízo, não do tombamento em si.  
+ 
+O pedido deve ser formulado corretamente: decisão citra petita concede menos que o pedido; ultra 
+petita, mais; extra petita, algo diferente do pedido.  
+ 
+O tombamento pode ser legal e ainda assim causar dano reparável, embora seja difícil provar o 
+prejuízo indenizável. 
+ 
+Exemplo: A Casa dos Matarazzo foi demolida antes da notificação do tombamento. Já o casarão da 
+família de Oswald de Andrade foi tombado antes de sua demolição, impedindo alterações que 
+prejudicassem sua preservação. 
+Os proprietários alegaram perda do valor econômico, pois o imóvel tombado rendia menos que 
+prédios vizinhos e um lote vazio. Após decisões divergentes, o STF reconheceu o direito à indenização 
+porque o tombamento esvaziou o conteúdo econômico da propriedade, caracterizando situação 
+semelhante à desapropriação indireta.  
+- 
+A indenização foi concedida pelo dano causado, não pelo simples tombamento. 
+ 
+A G.REG. NO RECURSO EXTRAORDINÁRIO 361.127 – SP 
+EMENTA: AVENIDA PAULISTA. DESAPROPRIAÇÃO INDIRETA. TOMBAMENTO. SÚMULA 279.  
+Na desapropriação indireta, destaca-se a dimensão individual do prejuízo sofrido com o tombamento. 
+Demonstração, no acórdão recorrido, do dano especial sofrido pelo proprietário, o qual resultou no 
+esvaziamento do direito de propriedade. Inviabilidade da pretensão recursal de reexame das 
+premissas fáticas do acórdão (súmula 279 desta Corte). Agravo regimental a que se nega provimento. 
+ 
+H. Cancelamento 
+O cancelamento previsto na lei corresponde tecnicamente à revogação: extinção de ato legal por 
+razões de conveniência, oportunidade e interesse público. 
+ 
+O Decreto-Lei nº 25 não prevê essa possibilidade. Ela está no Decreto-Lei nº 3.866/1941:  
+ 
+Artigo único. O Presidente da República, atendendo a motivos de interesse público, poderá 
+determinar, de ofício ou em grau de recurso, interposto pôr qualquer legítimo interessado, seja 
+cancelado o tombamento de bens pertencentes à União, aos Estados, aos municípios ou a pessoas 
+
+ 
+11 
+www.g7juridico.com.br 
+ 
+naturais ou jurídicas de direito privado, feito no Serviço do Patrimônio Histórico e Artístico Nacional, 
+de acordo com o decreto-lei nº 25, de 30 de novembro de 1937. 
+ 
+Os Estados e Municípios podem disciplinar a revogação dos próprios tombamentos mediante norma 
+específica. 
+ 
+DESAPROPRIAÇÃO 
+ 
+1. CONCEITO 
+ 
+É o procedimento administrativo e quase sempre judicial pelo qual o poder público retira compulsória 
+e originariamente um bem ou direito do patrimônio de alguém, pagando, em regra, indenização. 
+ 
+A expressão “em regra” considera a hipótese do art. 243 da Constituição, que prevê a expropriação 
+sem indenização de imóveis onde houver cultivo de drogas ou trabalho escravo. 
+ 
+Para Celso Antônio Bandeira de Mello, toda desapropriação exige indenização. Portanto, o art. 243 da 
+Constituição trata de confisco, não de desapropriação. Segundo essa posição, a perda sem indenização 
+é perdimento de bens, efeito da sentença penal condenatória previsto no art. 91 do Código Penal. 
+Assim, o imóvel utilizado para plantar maconha seria perdido sem indenização por ter sido 
+instrumento da prática criminosa. 
+ 
+Bloco 4  
+ 
+Começa com uma sequência de atos administrativos e termina com o pagamento da indenização e a 
+transferência da propriedade: registro no Cartório de Registro de Imóveis, para imóveis, e tradição, 
+para móveis. Pode recair sobre bens móveis, imóveis e direitos. 
+ 
+Se o proprietário concordar com a indenização, a desapropriação pode terminar administrativamente. 
+Se discordar, o poder público deverá ajuizar ação de desapropriação para que o juiz fixe a indenização 
+e determine a transferência. A justa indenização é direito fundamental previsto no art. 5º da 
+Constituição. 
+ 
+
+ 
+12 
+www.g7juridico.com.br 
+ 
+Podem desapropriar a União, os Estados, os Municípios, o Distrito Federal, os Territórios e 
+determinadas autarquias, como DNIT e ANEEL, conforme regras próprias. Podem ser desapropriados 
+bens ou direitos públicos ou privados, móveis ou imóveis, corpóreos ou incorpóreos. 
+ 
+A desapropriação independe da concordância do proprietário, que não pode impedir a perda do bem. 
+Pode contestar o valor da indenização, mas não impedir a desapropriação. 
+ 
+É forma originária de aquisição: o poder público adquire o bem livre de vínculos dominiais anteriores. 
+Os direitos de terceiros não são discutidos na ação de desapropriação. 
+ 
+Imóvel hipotecado e alugado: Se o imóvel for desapropriado, a hipoteca se transfere para o valor da 
+indenização, e a locação se extingue. O locatário e outros terceiros devem buscar eventuais direitos 
+em ação própria. 
+ 
+Proprietário desconhecido: O poder público pode depositar a indenização em juízo. Quem comprovar 
+ser o proprietário poderá requerer o dinheiro. A dúvida sobre a titularidade não impede a 
+desapropriação. 
+ 
+2. MODALIDADES 
+A classificação é doutrinária; os nomes podem variar. Deve-se observar o fundamento constitucional 
+ou legal de cada modalidade.  
+ 
+ 
+
+ 
+13 
+www.g7juridico.com.br 
+ 
+ 
+ 
+● DESAPROPRIAÇÃO COMUM OU ORDINÁRIA  
+Fundamentada no art. 5º, XXIV, da Constituição:  
+ 
+XXIV - a lei estabelecerá o procedimento para desapropriação por necessidade ou utilidade pública, 
+ou por interesse social, mediante justa e prévia indenização em dinheiro, ressalvados os casos 
+previstos nesta Constituição; 
+ 
+- 
+Utilidade ou necessidade pública: Decreto-Lei nº 3.365/1941. 
+- 
+Interesse social: Lei nº 4.132, aplicando-se subsidiariamente o Decreto-Lei nº 3.365/1941 
+quando necessário. 
+- 
+Competência: União, Estados, Municípios, Distrito Federal e Territórios. DNIT e ANEEL 
+também possuem competência, conforme regras próprias. Atenção: os Territórios não são 
+entes federados, mas possuem competência para desapropriar. 
+- 
+Indenização: a indenização deve ser prévia, justa e em dinheiro, conforme o art. 5º, XXIV, CF.  
+ 
+Bloco 5  
+ 
+● DESAPROPRIAÇÃO URBANÍSTICA SANCIONATÓRIA 
+Art. 182, §4º, III CF  
+
+ 
+14 
+www.g7juridico.com.br 
+ 
+§ 4º É facultado ao Poder Público municipal, mediante lei específica para área incluída no plano 
+diretor, exigir, nos termos da lei federal, do proprietário do solo urbano não edificado, subutilizado ou 
+não utilizado, que promova seu adequado aproveitamento,      sob pena, sucessivamente, de: 
+I - parcelamento ou edificação compulsórios; 
+II - imposto sobre a propriedade predial e territorial urbana progressivo no tempo; 
+III - desapropriação com pagamento mediante títulos da dívida pública de emissão previamente 
+aprovada pelo Senado Federal, com prazo de resgate de até dez anos, em parcelas anuais, iguais e 
+sucessivas, assegurados o valor real da indenização e os juros legais. 
+ 
+Recai sobre imóvel urbano que não cumpre sua função social. 
+- 
+Competência: Município ou DF. 
+- 
+Indenização: prévia e justa, em títulos da dívida pública, resgatáveis em até 10 anos. 
+- 
+Requisitos: parcelamento ou edificação compulsórios e IPTU progressivo no tempo devem ser 
+aplicados antes da desapropriação. Exige lei específica para área incluída no plano diretor e 
+aprovação prévia do Senado para emissão dos títulos. 
+ 
+● DESAPROPRIAÇÃO POR INTERESSE SOCIAL PARA FINS DE REFORMA AGRARIA 
+Art. 184 CF. Compete à União desapropriar por interesse social, para fins de reforma agrária, o imóvel 
+rural que não esteja cumprindo sua função social, mediante prévia e justa indenização em títulos da 
+dívida agrária, com cláusula de preservação do valor real, resgatáveis no prazo de até vinte anos, a 
+partir do segundo ano de sua emissão, e cuja utilização será definida em lei. 
+§ 1º As benfeitorias úteis e necessárias serão indenizadas em dinheiro. 
+§ 5º São isentas de impostos federais, estaduais e municipais as operações de transferência de imóveis 
+desapropriados para fins de reforma agrária. 
+ 
+Art. 185. São insuscetíveis de desapropriação para fins de reforma agrária: 
+I - a pequena e média propriedade rural, assim definida em lei, desde que seu proprietário não possua 
+outra; 
+II - a propriedade produtiva. 
+Parágrafo único. A lei garantirá tratamento especial à propriedade produtiva e fixará normas para o 
+cumprimento dos requisitos relativos a sua função social. 
+ 
+Estabelece procedimento judicial próprio, com contraditório sumário. 
+ 
+
+ 
+15 
+www.g7juridico.com.br 
+ 
+- 
+Objeto: imóvel rural que não cumpre sua função social. 
+- 
+Competência: exclusiva da União. 
+- 
+Indenização: prévia e justa, em títulos da dívida agrária, resgatáveis em até 20 anos, a partir 
+do segundo ano da emissão. 
+- 
+Benfeitorias úteis e necessárias: indenizadas em dinheiro. 
+- 
+Impostos: isenção de impostos federais, estaduais e municipais na transferência dos imóveis 
+desapropriados para reforma agrária. 
+ 
+● DESAPROPRIAÇÃO CONFISCATÓRIA 
+Art. 243 CF. As propriedades rurais e urbanas de qualquer região do País onde forem localizadas 
+culturas ilegais de plantas psicotrópicas ou a exploração de trabalho escravo na forma da lei serão 
+expropriadas e destinadas à reforma agrária e a programas de habitação popular, sem qualquer 
+indenização ao proprietário e sem prejuízo de outras sanções previstas em lei, observado, no que 
+couber, o disposto no art. 5º. (Redação dada pela Emenda Constitucional nº 81, de 2014) 
+ 
+Recai sobre imóveis urbanos ou rurais onde haja cultivo ilegal de plantas psicotrópicas ou exploração 
+de trabalho escravo. 
+ 
+- 
+Competência: exclusiva da União. 
+- 
+Indenização: não há. 
+- 
+Destinação: reforma agrária e programas de habitação popular. 
+ 
+Para Celso Antônio Bandeira de Mello, trata-se de confisco ou perdimento de bens, e não de 
+desapropriação, pois não há indenização. 
+ 
+O fundamento da desapropriação determina a competência e a forma de indenização, não apenas o 
+fato de o imóvel ser urbano ou rural. 
+ 
+- 
+Dispositivos constitucionais:  
+- 
+Art. 182, § 4º, III - imóvel urbano: a desapropriação sancionatória ocorre após o 
+descumprimento das medidas de parcelamento ou edificação compulsórios e IPTU 
+progressivo no tempo. Indenização em títulos da dívida pública, resgatáveis em até 10 anos. 
+
+ 
+16 
+www.g7juridico.com.br 
+ 
+- 
+Art. 184 - reforma agrária: a União desapropria imóvel rural que não cumpre sua função social. 
+Indenização em títulos da dívida agrária, resgatáveis em até 20 anos, a partir do segundo ano 
+da emissão. Benfeitorias úteis e necessárias são pagas em dinheiro. 
+- 
+Art. 185 - propriedades protegidas: não podem ser desapropriadas para reforma agrária a 
+pequena e média propriedade rural, conforme a lei, desde que o proprietário não possua 
+outra, e a propriedade produtiva. Essa proteção não impede desapropriação por utilidade 
+pública, necessidade pública ou interesse social, com indenização em dinheiro. 
+- 
+Art. 243 - confisco: imóveis com cultivo ilegal de plantas psicotrópicas ou exploração de 
+trabalho escravo são expropriados sem indenização e destinados à reforma agrária e à 
+habitação popular, sem prejuízo de outras sanções. 
+ 
+- 
+Tredestinação na desapropriação confiscatória 
+ 
+Tredestinação é a mudança da destinação do bem desapropriado. Nas desapropriações comuns, pode 
+ser admitida quando permanece a finalidade pública, como substituir a construção de uma escola pela 
+de um hospital. 
+ 
+Na desapropriação confiscatória, não se admite tredestinação.  
+ 

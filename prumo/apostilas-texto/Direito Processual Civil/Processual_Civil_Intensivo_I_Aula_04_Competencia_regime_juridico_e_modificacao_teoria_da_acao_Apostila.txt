@@ -1,0 +1,764 @@
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+DIREITO PROCESSUAL CIVIL  
+FERNANDO GAJARDONI 
+AULA 4 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Tema: Jurisdição e Competência III 
+ 
+Sumário 
+ 
+• 
+5. Regime jurídico da competência interna 
+• 
+6. Causas modificativas de competência 
+• 
+Teoria da Ação 
+• 
+Condições da ação 
+ 
+ 
+Bloco 1 
+O professor destaca que, para este tema, é necessário se atentar para os ensinamentos de dois professores 
+italianos: Giuseppe Chiovenda e Francesco Carnelutti. 
+ 
+5. Regime Jurídico da competência interna - Quadro Sinótico 
+ 
+ 
+ABSOLUTA 
+RELATIVA 
+CRITÉRIOS 
+RG funcional/hierárquico e material 
+RG valorativo e territorial 
+
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+PREVISÃO LEGAL 
+Art. 64 §§ CPC 
+Art. 65 CPC (art. 64, §§ 2º a 4º também valem 
+para  a competência relativa) 
+INTERESSE 
+PROTEGIDO 
+PÚBLICO 
+PRIVADO 
+CONHECIMENTO 
+PELO JUIZ 
+De ofício, em qualquer momento e grau de 
+jurisdição (e o  art. 10 do CPC? - STJ, AgInt no 
+RMS 61.732/SP + en 4 ENFAM) 
+Só mediante alegação da parte ou MP (súmula 
+33, STJ) (art. 65, pu, CPC). 
+DERROGABILIDADE NÃO  (art. 62 do CPC) (inaplicabilidade do art. 
+190 CPC - majoritário) 
+SIM: foro de eleição (art. 63, CPC) e 
+conexão/continência (arts. 54//60 CPC) 
+MOMENTO 
+e 
+MODO 
+PARA 
+ALEGAÇÃO 
+Preliminar de contestação (art. 64, CPC - IDEAL) 
+ou a qualquer momento (art. 64, § 1º, CPC) 
+Preliminar de contestação, sob pena de 
+prorrogação 
+VIOLAÇÃO 
+Nulidade dos atos praticados (64, § 3º, CPC). 
+Cabe ação rescisória (art. 966 II, CPC) 
+Não 
+gera 
+nulidade: 
+prorrogação 
+de 
+competência (art. 65 CPC).  Não cabe rescisória 
+ 
+Observações sobre o quadro 
+ 
+Competência absoluta: 
+ 
+A - Critérios:  
+A competência absoluta é composta pelos critérios funcional/hierárquico e material. 
+✓ Essa regra é para proteger o interesse público. 
+ 
+Previsão legal (art. 64) 
+ 
+Art. 64. A incompetência, absoluta ou relativa, será alegada como questão 
+preliminar de contestação. 
+§ 1o A incompetência absoluta pode ser alegada em qualquer tempo e grau de jurisdição e deve ser declarada de 
+ofício. 
+§ 2o Após manifestação da parte contrária, o juiz decidirá imediatamente a alegação de incompetência. 
+§ 3o Caso a alegação de incompetência seja acolhida, os autos serão remetidos ao juízo competente. 
+
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+§ 4o Salvo decisão judicial em sentido contrário, conservar-se-ão os efeitos de decisão proferida pelo juízo 
+incompetente até que outra seja proferida, se for o caso, pelo juízo competente. 
+ 
+B- Interesse protegido 
+Protege-se o interesse público ou o interesse da administração da justiça, que também é público. Por exemplo, 
+no Mandado de Segurança contra o Presidente da República, trata de uma regra de competência absoluta, pois 
+se visa, com ela, proteger o próprio cargo do Presidente, que é de interesse público.  
+ 
+C - Conhecimento pelo juiz 
+Poderá o juiz, em qualquer momento e grau de jurisdição, proferir decisão acerca de competência absoluta e isso 
+pode-se dar, até mesmo, de ofício. Por se tratar de interesse público, não precisa ser provocado, uma vez que 
+Estado-juiz tem o dever de se pronunciar.  
+Exceção: no âmbito do RE ou do REsp (demandam prequestionamento), o juiz não pode pronunciar de ofício a 
+incompetência absoluta. 
+ 
+D - Derrogabilidade: 
+Não é possível derrogar. Isso significa dizer que não cabe nenhum tipo de negócio jurídico processual, ou seja, as 
+partes não têm o poder de alterar regras de competência absoluta, isso porque, trata-se de regras de interesse 
+público, e não particular.  
+ 
+E - Momento e modo para alegação 
+Apesar de poder ser reconhecida de ofício, nada impede que parte venha a alegar. E, ocorrendo isso, o momento 
+ideal para se alegar a incompetência absoluta é em preliminar de contestação.  
+Porém, passando esse momento, nada impede que seja alegada em outro momento (art. 64, §1º, CPC): 
+ 
+Art. 64, § 1º, CPC -  A incompetência absoluta pode ser alegada em qualquer tempo e grau de jurisdição e deve 
+ser declarada de ofício. 
+ 
+F- Violação 
+O art. 64, §3º, CPC, estabelece a possibilidade de que os atos que foram praticados pelo juízo incompetente 
+venham a ser considerados nulos. 
+ 
+
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+Art. 64, § 3º, CPC - Caso a alegação de incompetência seja acolhida, os autos serão remetidos ao juízo competente. 
+ 
+Ou seja, a decisão prolatada por um juiz absolutamente incompetente será inválida até que o juiz competente 
+faça a confirmação. Até que isso ocorra a decisão gera efeitos, mas é inválida. Portanto, caberá ao juiz competente 
+manter ou cassar a decisão.  
+ 
+Uma vez transitada em julgado, caberá ação rescisória, de acordo com o art. 966, II, CPC.  
+ 
+Art. 966. A decisão de mérito, transitada em julgado, pode ser rescindida quando: 
+II - for proferida por juiz impedido ou por juízo absolutamente incompetente; 
+ 
+ 
+Competência relativa 
+ 
+A - Critérios 
+A competência relativa é composta pelos critérios valorativo e territorial. 
+ 
+B - Previsão legal (art. 65) 
+ 
+Art. 65. Prorrogar-se-á a competência relativa se o réu não alegar a incompetência em preliminar de contestação. 
+Parágrafo único. A incompetência relativa pode ser alegada pelo Ministério Público nas causas em que atuar. 
+ 
+C -  Interesse protegido 
+ 
+Visa proteger ao interesse privado. Por exemplo, há a competência do domicílio do cônjuge, que ficou com a 
+guarda do filho incapaz, no caso de ação de divórcio ou dissolução de união estável; a vítima de violência 
+doméstica que terá como seu domicílio o foro competente para ação de divórcio.  
+D - Conhecimento pelo juiz 
+O juiz não pode conhecer de ofício a incompetência relativa. Esta deve ser, necessariamente, alegada pelas 
+partes.  
+ 
+Apenas, o MP e parte podem alegá-la, sob pena de violação do art. 65 do NCPC e da Súmula 33 do STJ. 
+
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+ 
+Art. 65. Prorrogar-se-á a competência relativa se o réu não alegar a incompetência em preliminar de contestação. 
+Parágrafo único. A incompetência relativa pode ser alegada pelo Ministério Público nas causas em que atuar. 
+ 
+SÚMULA 33 - A INCOMPETENCIA RELATIVA NÃO PODE SER DECLARADA DE OFICIO. 
+ 
+E - Derrogabilidade 
+É possível derrogar a competência relativa, através do foro de eleição ou da prorrogação de competência, bem 
+como nos casos de conexão e continência. 
+O art. 63 do NCPC trata do foro de eleição, que se aplica apenas aos casos de competência relativa. 
+ 
+F - Momento e modo para alegação 
+A violação a uma regra de competência relativa deve ser alegada na preliminar de contestação. Caso não seja 
+alegada, ocorre a prorrogação da competência. Ou seja, o juiz incompetente torna-se competente. A não 
+alegação é interpretada como se o sujeito tivesse renunciado a essa regra de competência, que visa proteger o 
+interesse privado.  
+ 
+G - Violação  
+Caso haja violação a uma gera de competência relativa, a decisão dada por juiz incompetente será preservada. 
+Ou seja, a decisão será válida, não há vício – não é tida como nula.  
+ 
+✓ Não cabe a ação rescisória. 
+ 
+5.1. Critério territorial/absoluto (art. 47 e §2º, CPC) (art. 2º, Lei 7.347/85) 
+Regra geral, o critério valorativo e territorial são da competência relativa, pois tratam do interesse da parte. 
+ 
+Em algumas raras hipóteses, o legislador usa o critério valorativo e territorial para proteger o interesse público. 
+Exemplo 1: melhor julgamento do processo.  
+Exemplo 2: Art. 2º, Lei 7347/85 – a ACP será julgada no local do dano para facilitar o acesso à justiça. 
+Nessa hipótese, deve ser usado todo o regime da competência absoluta. Portanto, o que interessa para definir 
+se o critério é de competência absoluta ou relativa, é o interesse protegido. 
+ 
+
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+5.2. Critério valorativo/absoluto (art. 3, Lei 10259/2001 e art. 2º, Lei 12153/2009):  
+Tanto no Juizado Federal, quanto no Juizado da Fazenda Pública, se estabeleceu que qualquer ação de até 60 
+salários-mínimos deverá, obrigatoriamente, ser processada no juizado. Isso porque tais juizados foram criados 
+com objetivo de reestruturar o sistema de justiça – permitindo um julgamento mais célere.  
+ 
+OBSERVAÇÃO: O professor Gajardoni chama essas hipóteses de critério territorial/absoluto e critério 
+valorativo/absoluto. Entretanto, há quem as denomine de critério territorial/funcional e critério 
+valorativo/funcional, porque, com isso, afirmam que se trata de um critério hierárquico-funcional, ou seja, de 
+competência absoluta. 
+ 
+Bloco 2 
+ 
+5.3. Foro de eleição 
+Hipótese que possibilita às partes elegerem o juízo competente. 
+ 
+a) 03 requisitos (arts. 62 e 63, caput, § 1º e §5º) 
+Para que caiba o for de eleição, os art. 62 e 63, §1º e §5º, CPC, estabelecem 4 requisitos:  
+ 
+➢ A regra a ser combinada deve, necessariamente, ser uma regra de competência relativa. Ou seja, caberá 
+foro de eleição diante de regra e competência territorial.  
+ 
+➢ Só caberá foro de eleição por escrito. Não cabe foro de eleição oral.  
+ 
+➢ O foro de eleição somente vale se aludir, expressamente, a um dado negócio jurídico. Ou seja, o objeto 
+do foro de eleição deve ser específico, não pode ser genérico.  
+ 
+➢ O foro de eleição deve ser pactuado à luz do domicílio ou da residência das partes ou do local da obrigação, 
+ressalvado o foro favorável do consumidor. 
+ 
+Art. 63. As partes podem modificar a competência em razão do valor e do território, elegendo foro onde será 
+proposta ação oriunda de direitos e obrigações. 
+
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+§ 1º A eleição de foro somente produz efeito quando constar de instrumento escrito, aludir expressamente a 
+determinado negócio jurídico e guardar pertinência com o domicílio ou a residência de uma das partes ou com o 
+local da obrigação, ressalvada a pactuação consumerista, quando favorável ao consumidor.   (Redação dada pela 
+Lei nº 14.879, de 4 de junho de 2024) 
+§ 2º O foro contratual obriga os herdeiros e sucessores das partes. 
+§ 3º Antes da citação, a cláusula de eleição de foro, se abusiva, pode ser reputada ineficaz de ofício pelo juiz, que 
+determinará a remessa dos autos ao juízo do foro de domicílio do réu. 
+§ 4º Citado, incumbe ao réu alegar a abusividade da cláusula de eleição de foro na contestação, sob pena de 
+preclusão. 
+§ 5º O ajuizamento de ação em juízo aleatório, entendido como aquele sem vinculação com o domicílio ou a 
+residência das partes ou com o negócio jurídico discutido na demanda, constitui prática abusiva que justifica a 
+declinação de competência de ofício.   (Incluído pela Lei nº 14.879, de 4 de junho de 2024) 
+ 
+b) eficácia: só tem eficácia para as partes subscritoras e sucessores (art. 63, § 2º) (Ex. 1.647 CC) 
+ 
+ATENÇÃO: O cônjuge que não participa dos contratos, que deveria participar, não se obriga ao foro de eleição, 
+porque não foi contratante e não é sucessor. Portanto, não é obrigado a seguir a regra pactuada (art. 1.647, CC).  
+ 
+c) abusividade do foro de eleição (63, §§ 3º e 4º) (momento do reconhecimento) 
+Por vezes, o foro de eleição pode ser usado pela parte mais forte da relação jurídica, com o objetivo de dificultar 
+ou inviabilizar o acesso à justiça do seu adversário. Neste caso, vislumbrando que o foro de eleição é abusivo, o 
+juiz pode remeter os autos de ofício para o domicílio do réu.  
+ 
+Pode ser que o juízo não tenha percebido essa abusividade e mande citar o réu. Citado o réu, incumbe a este 
+alegar a abusividade do foro de eleição, na sua contestação, sob pena de preclusão.  
+ 
+Portanto: 
+(a) O juízo pode reconhecer a abusividade de foro de eleição de oficio, antes de citar o réu.  
+(b) Citado o réu, este deverá alegar a abusividade.  
+ 
+6. Causas modificativas de competência 
+ 
+
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+6.1. Perpetuatio jurisdictionis (art. 43 CPC) (registro/distribuição) (S. 58 do STJ) 
+Para que o processo se desenvolva de modo eficaz, é necessário que haja a estabilização da demanda. Isso ocorre 
+quando não é mais permitido alterar as partes, no pedido/causa de pedir e na competência. 
+ 
+A estabilização da demanda no processo civil brasileiro pode se dar em momentos distintos. A regra de 
+estabilização da demanda da competência é a Perpetuatio jurisdictionis. 
+ 
+CPC, Art. 43. Determina-se a competência no momento do registro ou da distribuição da petição inicial, sendo 
+irrelevantes as modificações do estado de fato ou de direito ocorridas posteriormente, salvo quando suprimirem 
+órgão judiciário ou alterarem a competência absoluta. 
+ 
+✓ Referido artigo, determina que, desde que respeitadas às regras de competência, o juízo para o qual o 
+processo foi distribuído será perpetuado.  
+✓ Ou seja, o juiz irá conduzir o processo do começo ao fim. Pouco importando a mudança de endereço das 
+partes. 
+ 
+SÚMULAN.58- Proposta a execução fiscal, a posterior mudança de domicílio do executado não desloca a 
+competência já fixada. 
+ 
+6.2. Causas modificativas legais - Prorrogação legal (exceções ao art. 43, CPC):  
+São as exceções ao art. 43 do CPC/2015.  
+a) Supressão do órgão do judiciário (art. 43): Ocorre quando há a extinção da vara. 
+ 
+b) Alteração da competência absoluta (art. 43) (SV 22 + 367 STJ): Por exemplo, altera-se a competência de 
+determinada vara que era cível e passa a tratar apenas sobre crime. 
+ 
+Súmula Vinculante 22 - A Justiça do Trabalho é competente para processar e julgar as ações de indenização por 
+danos morais e patrimoniais decorrentes de acidente de trabalho propostas por empregado contra empregador, 
+inclusive aquelas que ainda não possuíam sentença de mérito em primeiro grau quando da promulgação da 
+Emenda Constitucional 45/2004. 
+ 
+Súmula  367, STJ: A competência estabelecida pela EC n. 45/2004 não alcança os processos já sentenciados. 
+
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+ 
+Até 2004, quem julgava ação do empregado contra o empregador em virtude de danos morais, por acidente de 
+trabalho, era a Justiça Estadual. Com a EC 45, essa competência foi para a Justiça do Trabalho. Diante disso, todos 
+os processos ainda não sentenciados, que estivessem na Justiça Estadual, deveriam ser remetidos para a Justiça 
+do Trabalho. Não há que se falar em perpetuação de jurisdição, pois mudou a competência absoluta do órgão.   
+ 
+c) IDC (art. 109, V-A, §5º): Em casos de grave violação de direitos humanos, não havendo movimentação do caso 
+pela Justiça Estadual, desde que o Brasil tenha se comprometido por tratados internacionais, o PRG poderá 
+requerer ao STJ a transferência do processo para a Justiça Federal. Trata-se de causa de modificação de 
+competência.  
+ 
+d) Cumprimento de sentença (Art. 516, CPC): partindo da premissa de um processo sincrético, o juiz que prolatou 
+a decisão no processo de conhecimento, é o juízo competente para o cumprimento de sentença. Ocorre que o 
+art. 516, CPC permite que, a requerimento do credor, o processo seja deslocado para o foro onde estão localizados 
+os bens do devedor, como forma de facilitar a satisfação do crédito. 
+ 
+e) Casos da infância e da juventude (art. 147, ECA): Trata-se de entendimento jurisprudencial. O art. 147, ECA, 
+estabelece que as ações relacionadas a menores em situação de risco (crianças e adolescentes) devem ser 
+propostas no local onde estas ou seus representantes estão. Esse tema é controvertido por falta de previsão legal. 
+ 
+Bloco 3 
+f) Conexão (art. 55) e continência (art. 56 e 57): 58/59 CPC 
+ 
+6.3. Conexão e continência:  
+Essas causas permitem que um processo que corre em determinado lugar seja encaminhado a outro local, a fim 
+de haver julgamento conjunto de processos. 
+ 
+Há dois fundamentos que autorizam a união de processos para julgamento comum:  
+(1) Economia processual;  
+(2) Evitar decisões contraditórias.  
+ 
+ 
+
+ 
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+ 
+A - Conceito (art. 55 e 56/57, CPC):  
+A ação é formada pela identidade de:  
+• 
+Partes; 
+• 
+Pedido e ; 
+• 
+Causa de pedir. 
+ 
+CONEXÃO: ocorrerá quando o pedido OU a causa de pedir for a mesma mais de uma ação (até aqui repetiu o 
+CPC/73). 
+ 
+Exemplo de conexão pela causa de pedir: “A” se envolve com acidente de trânsito com mais 4 pessoas. Todas 
+essas pessoas propõem ações acusando umas as outras.  
+ 
+CONTINÊNCIA: ocorrer quando o pedido de uma ação for maior do que o da outra. 
+ 
+Art. 56. Dá-se a continência entre 2 (duas) ou mais ações quando houver identidade quanto às partes e à causa 
+de pedir, mas o pedido de uma, por ser mais amplo, abrange o das demais. 
+ 
+Exemplo: “A” ingressa com ação contra “B”, requerendo a nulidade de uma cláusula 27 do contrato. Temos, então:  
+● Partes: “A” x  “B”; 
+● Causa de pedir: Nulidade da cláusula 27 (vício de consentimento); 
+● Pedido: Declaração de reconhecimento da nulidade da cláusula.  
+ 
+Ocorre que, “A” ajuíza outra ação pedindo a nulidade do contrato inteiro. O cenário é:  
+ 
+● Partes: “A” x  “B”; 
+● Causa de pedir: vício de consentimento 
+● Pedido: Declaração de reconhecimento da nulidade de todo o contrato.  
+ 
+Perceba que a nulidade de todo o contrato abrange a nulidade da cláusula 27. Portanto, é ideal que essas ações 
+sejam julgadas conjuntamente, até porque há uma relação de prejudicialidade entre elas.  
+ 
+
+ 
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+B - Ambas: Causa de modificação de competência relativa 
+Tanto na conexão, quanto na continência – somente se modifica a competência se esta for relativa (valorativa e 
+territorial). Lembre-se que a competência absoluta é inderrogável. Por isso, não poderá juntar os processos – o 
+julgamento será separado, sob pena de nulidade.  
+ 
+C - Ambas: sem cogência na unificação (art. 55, §1º, CPC e Súmula 235, STJ):  
+Não há cogência na unificação de processos nas hipóteses de conexão e continência, pois somente haverá tal 
+unificação se estiverem presentes os seguintes fundamentos:  
+• 
+Economia processual; e/ou 
+• 
+Risco de decisões contraditórias.  
+ 
+Na ausência de tais fundamentos, não haverá a unificação de processos mesmo, havendo conexão e continência.  
+ 
+A súmula 235 do STJ continua válida. Assim, as ações só serão reunidas nos casos em que os processos ainda não 
+tenham sido julgados.  
+ 
+SÚMULA 235- A conexão não determina a reunião dos processos, se um deles já foi julgado. 
+ 
+Observação: em um caso de 3 processos em 3 estados diferentes (acidente  de trânsito com conexão na causa de 
+pedir) em que não haja nenhum dos dois fundamentos citados para a unificação de processos, é possível o 
+sobrestamento dos autos para esperar a decisão do que estiver mais adiantado, de forma a tentar evitar decisões 
+contraditórias. 
+ 
+D - Conexão: Se dá pela  identidade pela causa de pedir remota (fundamentos de fato) e pedido mediato (bem da 
+vida).  
+Pouco importa, a causa de pedir próxima (fundamento jurídico) e o pedido imediato (provimento jurídico 
+desejado).   
+No exemplo das ações que envolviam o acidente de trânsito, todas têm a mesma causa de pedir remota, ou seja, 
+os fatos: acidente de trânsito. Cada uma delas pode ter diferentes causas de pedir próximas (fundamentos 
+jurídicos).  
+ 
+ 
+
+ 
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+E - Conexão: critério materialista (55, §§ 2º, CPC) (= relação material) 
+A rigor, a conexão ocorreria quando a causa de pedir remota ou o pedido mediato fossem iguais. Entretanto, o 
+§2º do art. 55 adotou o critério materialista da conexão, em que não é necessária a exata correspondência entre 
+pedido e causa de pedir. Basta que exista uma identidade da relação jurídico material. 
+ 
+Art. 55. Reputam-se conexas 2 (duas) ou mais ações quando lhes for comum o pedido ou a causa de pedir. 
+§ 2o Aplica-se o disposto no caput: 
+I - à execução de título extrajudicial e à ação de conhecimento relativa ao mesmo ato jurídico; 
+II - às execuções fundadas no mesmo título executivo. 
+ 
+Exemplo: imagine uma nota promissória possivelmente fraudada. Neste caso, a parte entra com a execução de 
+título extrajudicial (pedido: 5.000,00 – causa de pedir: inadimplemento). O devedor entra com uma ação para 
+anular o pedido, pois entende que a promissória é fraudada (pedido: anulação – causa de pedir: fraude). Veja que 
+temos pedidos mediatos distintos. Mas a relação jurídica é a mesma.  
+ 
+F - conexão: unificação s/conexão (55, § 3, CPC) (para multitudinárias: IRDR) 
+Por fim, o §3º do art. 55 do CPC permite a unificação sem que haja conexão do caput do art. 55 e sem que haja a 
+exceção do §3º. Ele afirma que as ações poderão ser reunidas para julgamento conjunto, visando que não sejam 
+prolatadas decisões conflitantes ou contraditórias. 
+ 
+Art. 55, § 3º, CPC  -  Serão reunidos para julgamento conjunto os processos que possam gerar risco de prolação 
+de decisões conflitantes ou contraditórias caso decididos separadamente, mesmo sem conexão entre eles. 
+ 
+Exemplo:  
+Imaginemos 2 ações: usucapião  (pedido: reconhecimento de domínio  - causa de pedir: usucapião) e reintegração 
+de posse (pedido: reconhecimento a posse - causa de pedir: esbulho).  
+ 
+A usucapião e a reintegração de posse não têm o mesmo pedido e nem a mesma causa de pedir. Assim, a 
+unificação de tais ações não se daria pela conexão, prevista no art. 55, caput. Além disso, não se trata da mesma 
+relação jurídica material, pois a posse e a propriedade não derivaram da mesma relação jurídica. Entretanto,  
+convém julgá-las em conjunto, pois se a reintegração de posse for reconhecida em favor do usucapido,  não há 
+usucapião, e vice-versa. Assim, a unificação visa evitar decisões contraditórias.  
+
+ 
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+OBSERVAÇÃO: A regra do art. 55, §3º, CPC vale para conflitos não multitudinários. Nesta última hipótese, a 
+solução é o IRDR (art. 976, CPC).  
+ 
+G - Continência: caso em que gera litispendência (57 CPC) 
+Na continência, há identidade de partes, de causa de pedir e o pedido de uma ação é maior do que a da outra. 
+ 
+Exemplo:  
+ 
+● Ação 1: “A” pede a nulidade da cláusula 27;  
+● Ação 2: “A” pede  nulidade do contrato inteiro.  
+O pedido da primeira ação é menor que o pedido da segunda ação. Neste caso, há continência. 
+ 
+ATENÇÃO! Para que haja continência, o pedido da primeira ação deve, necessariamente, ser menor do que o 
+pedido das demais ações.  Isso porque a primeira ação deve estar dentro da segunda. E, para evitar decisões 
+contraditórias, unificam-se as ações para julgamento em conjunto. Do contrário, ou seja, se o pedido da primeira 
+ação for maior do que o da segunda, ocorre o seguinte: 
+ 
+● Ação 1: “A” pede  nulidade do contrato inteiro. 
+● Ação 2: “A” pede a nulidade da cláusula X; 
+Nesse caso, não há continência, mas sim litispendência. 
+Isso porque quem pede a anulação do contrato inteiro já pede a anulação da cláusula 27, assim teremos 
+litispendência e a ação deve ser extinta sem análise de mérito. Veja: 
+ 
+Art. 57. Quando houver continência e a ação continente tiver sido proposta anteriormente, no processo relativo 
+à ação contida será proferida sentença sem resolução de mérito, caso contrário, as ações serão necessariamente 
+reunidas. 
+ 
+H- ambas: critério de unificação: prevenção (58 e 59 CPC) (s. 489 STJ) 
+O CPC estabeleceu que a prevenção ocorre com a propositura da ação, ou seja, o local em que for 
+distribuída/registrada a primeira ação será competente para os casos de conexão e continência, nos termos dos 
+arts. 58 e 59. 
+ 
+
+ 
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+Art. 58. A reunião das ações propostas em separado far-se-á no juízo prevento, onde serão decididas 
+simultaneamente. 
+ 
+Art. 59. O registro ou a distribuição da petição inicial torna prevento o juízo. 
+ 
+Súmula 489 - Reconhecida a continência, devem ser reunidas na Justiça Federal as ações civis públicas propostas 
+nesta e na Justiça estadual. 
+ 
+Bloco 4 
+ 
+Teoria da Ação 
+ 
+1. Conceito e matiz constitucional do direito de ação (art. 5º, XXXV, CF e art. 3º, CPC - acesso à Justiça): 
+A ação é o direito público subjetivo de requerer ao Estado/juiz, ou quem lhe faça as vezes, a tutela jurisdicional. 
+ 
+Art. 5º, XXXV, CF - a lei não excluirá da apreciação do Poder Judiciário lesão ou ameaça a direito; 
+ 
+✓ Dessa disposição constitucional, temos que qualquer pessoa poderá acessar o Poder Judiciário e pedir a 
+sua apreciação em relação a determinada pretensão. Isso é caracterizado como “direito de ação”.  
+ 
+ Art. 3º Não se excluirá da apreciação jurisdicional ameaça ou lesão a direito. 
+ 
+2. Ação de direito processual/constitucional x Ação de direito material (art. 1.210, § 1º, CC; 539, § 1º, CPC, 1.467 
+do CC c.c. 703 do CPC, etc). CUIDADO: art. 345 do CP e Lei 13.869/2019) 
+Toda vez que o cidadão precisa pedir proteção para a jurisdição (seja jurisdição estatal ou privada (arbitragem)),  
+temos o chamado direito processual/constitucional de ação.  
+ 
+Excepcionalmente, em algumas hipóteses, a lei permite que se obtenha a proteção, independentemente, da 
+jurisdição. Nesse caso, estamos diante da chamada ação de direito material. Nesse caso, o direito de satisfazer-
+se não depende de um comando do Estado (autotutela). 
+ 
+ 
+
+ 
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+Exemplo:  
+ 
+● Desforço imediato da posse: Autotutela com uso da força.  
+ 
+Art. 1210, § 1 o, CC -  O possuidor turbado, ou esbulhado, poderá manter-se ou restituir-se por sua própria força, 
+contanto que o faça logo; os atos de defesa, ou de desforço, não podem ir além do indispensável à manutenção, 
+ou restituição da posse. 
+ 
+ 
+● Consignação em pagamento extrajudicial: Autotutela sem o uso da força.  
+ 
+Art. 539, § 1º, CC - Tratando-se de obrigação em dinheiro, poderá o valor ser depositado em estabelecimento 
+bancário, oficial onde houver, situado no lugar do pagamento, cientificando-se o credor por carta com aviso de 
+recebimento, assinado o prazo de 10 (dez) dias para a manifestação de recusa. 
+ 
+● Homologação do penhor legal: Temos hipótese em que o penhor deriva da lei e não é necessário 
+contrato. Há um procedimento para homologar o penhor legal, previsto no art. 703 e seguintes do CPC.  
+ 
+Art. 1.467. São credores pignoratícios, independentemente de convenção: 
+I - os hospedeiros, ou fornecedores de pousada ou alimento, sobre as bagagens, móveis, jóias ou dinheiro que os 
+seus consumidores ou fregueses tiverem consigo nas respectivas casas ou estabelecimentos, pelas despesas ou 
+consumo que aí tiverem feito; 
+II - o dono do prédio rústico ou urbano, sobre os bens móveis que o rendeiro ou inquilino estiver guarnecendo o 
+mesmo prédio, pelos aluguéis ou rendas. 
+ 
+Art. 703. Tomado o penhor legal nos casos previstos em lei, requererá o credor, ato contínuo, a homologação. 
+ 
+3. Atipicidade das ações (nome) (Romanismo) (elementos da ação) 
+A ação não tem nome. Ação é o direito público, subjetivo e abstrato de pedir tutela para a Jurisdição.  
+ 
+Um dos primeiros sistemas jurídicos organizados foi o Direito Romano, que era divido em 3 grandes fases:  
+ 
+
+ 
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+● Período das Legis actiones. 
+● Período formulário. 
+● Período da cognitio extraordinária.  
+ 
+Nos dois primeiros períodos, tínhamos uma origem quase que arbitral da jurisdição, pois as partes compareciam 
+perante o Estado, na figura do “Pretor”, que ajudava as partes a fazer um contrato que nortearia a busca pela 
+solução do conflito entre elas e se escolhia um árbitro.  
+ 
+Era o Pretor quem decidia quais eram as ações que caberiam naquele ano. Se a sua ação não estivesse elencada, 
+não se tinha ação. Daí, que surgiu esse hábito de nomear as ações.  
+ 
+O que identifica uma ação são os seus elementos: partes, pedido e causa de pedir – e não eventual nome que 
+atribuímos à ação.  
+ 
+4. Teorias modernas sobre o direito de ação (autonomistas/abstratas) 
+As teorias antigas (não autonomistas e concretistas) estão completamente superadas e não serão trabalhadas.  
+ 
+a) teoria autonomista/abstrata pura (século XX):  
+i) a existência do direito de ação independe da existência do dir. material; 
+ii) direito ao pronunciamento estatal de qualquer teor – Por essa teoria, o direito de ação existe quando se requer 
+ao Estado/juiz alguma proteção e ele te dá um pronunciamento de qualquer teor. 
+iii) incondicionada- sem CA – para os seguidores dessa teoria, não existem as condições da ação. 
+ 
+As teorias modernas são autonomistas, pois reconhecem que o direito de ação como algo autônomo. Trata-se de 
+ciência própria, desvinculada do direito material. São abstratas, pois entendem que o direito de ação é ocorre, 
+independentemente, da sorte do direito material.  
+ 
+b) teoria (autonomista/abstrata) eclética/instrumental (1930 - Liebman)  
+Trata-se da segunda teoria moderna. Suas características são:  
+i) direito a pronunciamento de mérito: Só há direito de ação se a parte obtiver do Estado um pronunciamento 
+de mérito que poderá ser: procedente, improcedente ou parcialmente improcedente. Desse modo, se a extinção 
+do processo se der sem análise de mérito, não se teve o exercício do direito de ação.  
+
+ 
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+ 
+ii) condicionada – existem as chamadas condições da ação (interesse e legitimidade).  
+ 
+iii) a ausência das condições da ação, a qualquer momento (cognição sumária ou plena), gera extinção sem análise 
+do direto material. 
+ 
+Bloco 5 
+ 
+c) teoria (autonomista, abstrata e eclética/instrumental) da asserção (teoria della prospetazione) (mix entre as 
+teorias autonomistas pura e eclética) (análise das CA conforme alegação autoral inicial – em cognição sumária) 
+(Falhas: art. 5º, § 4º, LACP; art. 1º, parágrafo, LACP; art. 142, § 2º, CF; etc) 
+A teoria da asserção é um mix entre a teoria pura e a teoria eclética. 
+ 
+Na teoria eclética, as condições da ação (legitimidade e interesse) são analisadas em qualquer momento e, uma 
+vez constata a ausência das condições da ação, tem-se a extinção do processo sem análise do direito material, 
+portanto, não há ação. 
+ 
+Na teoria da asserção, as condições da ação somente poderiam ser analisadas à luz da alegação autoral inicial 
+(propositura), ou seja, somente em cognição sumária. Nesse momento, estando ausentes as condições da ação, 
+estaríamos diante de extinção do processo sem análise do mérito. Porém, se a ausência das condições da ação 
+fossem verificadas no curso do processo, a decisão teria que ser de improcedência e não de extinção da ação sem 
+análise de mérito. A consequência prática é ter ou não havido o exercício do direito de ação.  
+ 
+Exemplo: art. 814, CC veda a cobrança da dívida de jogo. Suponha que “A” tenha perdido um dinheiro, aqui no 
+Brasil, por dívida de jogo. O credor propõe ação cobrando esse valor. O juiz, ao receber a P.I, já tem condições de 
+identificar que essa ação viola o art. 814, CC. Trata-se de ação inadequada. Falta interesse de agir. Assim, tanto na 
+Teoria Eclética, quanto na Teoria da Asserção, o pronunciamento será o mesmo: extinção do processo sem análise 
+do mérito. Não houve o exercício do direito de ação.  
+Agora, imagine que o credor não indique que se trata de dívida de jogo, mas sim de um empréstimo. O juiz 
+determina a citação do réu, este alega que se trata de dívida de jogo em sua contestação. São produzidas as 
+provas, e, na fase decisória, o juiz, com as provas, julga e reconhece que há dívida de jogo. Pela Teoria Eclética, 
+mesmo havendo a extinção do processo sem mérito, em que foi constatada a falta de condições da ação, havendo 
+
+ 
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+a extinção do processo sem análise de mérito, NÃO houve o exercício do direito processual de ação, mesmo 
+havendo a cognição plena, somente houve o exercício do direito constitucional de ação (direito de petição). Mas, 
+para a teoria da asserção, como a análise foi feita em cognição profunda, exauriente, plena - não é possível 
+conhecer a falta de condições de ação. Teríamos um pedido julgado improcedente, ou seja, teríamos uma extinção 
+do processo com análise de mérito.  
+ 
+ 
+Falhas: A improcedência, em alguns casos, poderá levar a um problema com a coisa julgada.  
+ 
+● Art. 5º, § 4º, LACP: Para a Associação ingressar com uma ação civil pública, é preciso que esteja constituída 
+há pelo menos 1 anos. Suponha que o juiz não identifique que a associação que propôs a ação não tenha 
+preenchido esse requisito. O réu alega isso e faz prova nesse sentido. Veja que a falta de legitimidade só 
+surgiu após a instrução probatória. Pela Teoria da Asserção, essa ação deve ser julgada improcedente, 
+porém, com isso, teremos coisa julgada material – e não será mais possível a repropositura da demanda, 
+mesmo quando essa associação alcançar o requisito de constituição por pelo menos 1 anos. Portanto, a 
+extinção deve se dar, nesse caso, sem análise de mérito.  
+ 
+● Art. 1º, parágrafo, LACP: Esse dispositivo prevê que não pode ACP em matéria tributária, contribuição 
+social e outros fundos. Suponha que, após cognição exauriente, se verifique que o pedido é dessa matéria. 
+Pela teoria da asserção, a ação deve ser julgada improcedente, ou seja, teremos extinção com análise de 
+mérito. Ocorre que, com isso, teremos coisa julgada material e fica impedida a repropositura da demanda. 
+Por isso, é melhor a extinção sem mérito.  
+ 
+Condições da Ação: 
+ 
+5. Direito processual da ação e condições da ação 
+ 
+
+ 
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+5.1. Fundamento: economia processual (Liebman): Não é eficiente manter o trâmite de um processo se não há 
+condições da ação e esta será julgada improcedente ao final.  
+Exemplo: uma mulher pede o reconhecimento de paternidade de uma criança. Isso é geneticamente impossível. 
+Neste caso, o juiz pode determinar que faltam condições da ação (interesse processual). 
+ 
+5.2. Espécies (arts. 17 e 485, VI, CPC) 
+i - interesse de agir (ou interesse processual) 
+ii - legitimidade ad causam 
+(iii - e a possibilidade jurídica dos elementos da ação? –  3 POSIÇÕES) 
+ 
+OBSERVAÇÃO: No CPC/73, tínhamos uma terceira condição da ação, que era a possibilidade jurídica dos 
+elementos da ação (do pedido).  
+ 
+Existem 3 posições sobre a possibilidade jurídica dos elementos da ação ser uma condição da ação: 
+1ª) Não existe mais a possibilidade jurídica dos elementos da ação e, portanto, toda vez que o pedido for 
+juridicamente impossível, o caso não é de falta de condição da ação. 
+ 
+2ª) A possibilidade jurídica foi convertida em julgamento liminar de improcedência do pedido (art. 332, CPC).  
+ 
+3ª) A possibilidade jurídica do pedido virou falta de interesse processual (adequação).  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 

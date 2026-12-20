@@ -1,0 +1,650 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+  
+ 
+ 
+ 
+INTENSIVO II 
+MONICA QUEIROZ 
+DIREITO CIVIL 
+AULA 8 
+ 
+ 
+ROTEIRO DE AULA  
+ 
+Sumário 
+DIREITO DAS COISAS 
+AÇÕES POSSESSÓRIAS 
+- Reintegração de Posse 
+- Manutenção de posse 
+- Interdito proibitório 
+SINGULARIDADES DAS AÇÕES POSSESSÓRIAS 
+1. FUNGIBILIDADE 
+2. NATUREZA DÚPLICE 
+3. CUMULAÇÃO SUCESSIVA DE PEDIDOS 
+4. VEDAÇÃO DA EXCEPTIO PROPRIETATIS 
+CLASSIFICAÇÃO DAS AÇÕES POSSESSÓRIAS 
+INTERDITO PROIBITÓRIO 
+DIREITOS REAIS DE GOZO OU FRUIÇÃO 
+SUPERFÍCIE 
+- Conceito de superfície 
+Questões interessantes 
+DAS SERVIDÕES 
+- Conceito 
+- Objetivo 
+- Características 
+MODALIDADES DE SERVIDÃO: 
+a) Servidão aparente 
+b) Servidão não aparente 
+a) Servidão positiva 
+b) Servidão negativa 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+a) Servidão continuada 
+b) Servidão descontinuada 
+MODOS DE CONSTITUIÇÃO DA SERVIDÃO 
+AÇÕES QUE SE REFEREM À SERVIDÃO 
+DO USUFRUTO 
+CARACTERÍSTICAS 
+CONSTITUIÇÃO DO USUFRUTO 
+USUFRUTO POR CONTRATO 
+Objeto do usufruto 
+DO USO 
+Sinônimos 
+DA HABITAÇÃO 
+Constituição da habitação 
+Decisões importantes do STJ sobre direito real de habitação 
+Direito real de habitação simultâneo 
+ 
+DIREITO DAS COISAS 
+AÇÕES POSSESSÓRIAS 
+- Reintegração de Posse: 
+A reintegração de posse é manejada pelo possuidor em caso de esbulho. 
+ 
+ 
+O esbulho ocorre quando uma pessoa é colocada para fora. Ele pode ser realizado com violência, 
+clandestinidade (às ocultas) ou precariedade. 
+ 
+Exemplo de clandestinidade: “A” entra na casa de praia de “B” fora da temporada. 
+ 
+A precariedade é o abuso de direito daquele que ao término da relação jurídica não devolve a coisa 
+que deveria ser devolvida (exemplo: contrato de locação realizado pelo prazo de 36 meses - após o 
+término do prazo, o locador informa não ter interesse na continuidade e o locatário não sai do imóvel). 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+ 
+- Manutenção de posse: 
+A manutenção de posse é manejada quando há turbação. 
+ 
+ 
+ 
+A turbação é o incômodo - o possuidor não é esbulhado, mas é incomodado. 
+ 
+Exemplo: “A” abre uma janela acima da posse de “B”. 
+ 
+- Interdito proibitório: 
+O interdito proibitório é manejado quando há ameaça de esbulho ou turbação.  
+ 
+ 
+Cuidado para não confundir interdito proibitório com interdito possessório. 
+ 
+O interdito possessório é o gênero, o mesmo que ações possessórias, que possui como espécies a 
+reintegração de posse, a manutenção de posse e o interdito proibitório. 
+ 
+Art. 1.210, CC: “O possuidor tem direito a ser mantido na posse em caso de turbação, restituído no de 
+esbulho, e segurado de violência iminente, se tiver justo receio de ser molestado.” 
+ 
+Art. 560, CPC: “O possuidor tem direito a ser mantido na posse em caso de turbação e reintegrado em 
+caso de esbulho.” 
+ 
+SINGULARIDADES DAS AÇÕES POSSESSÓRIAS 
+1. FUNGIBILIDADE: as ações possessórias são fungíveis entre si. 
+ 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+Exemplo: “A” ingressa com ação de manutenção de posse porque está sendo turbada e três dias após 
+o ajuizamento é esbulhada - nesse caso, a manutenção de posse é transformada em reintegração de 
+posse, não sendo necessário ingressar com outra ação. 
+ 
+Art. 554, CPC. A propositura de uma ação possessória em vez de outra não obstará a que o juiz conheça 
+do pedido e outorgue a proteção legal correspondente àquela cujos pressupostos estejam provados. 
+ 
+2. NATUREZA DÚPLICE:  
+ 
+Art. 556, CPC. É lícito ao réu, na contestação, alegando que foi o ofendido em sua posse, demandar a 
+proteção possessória e a indenização pelos prejuízos resultantes da turbação ou do esbulho cometido 
+pelo autor. 
+ 
+Exemplo: “A” está sendo incomodado na sua posse e ajuíza ação de manutenção de posse contra “B”; 
+“B” alegada ter sido esbulhado de sua posse e requer a reintegração da posse em sede de contestação. 
+ 
+3. CUMULAÇÃO SUCESSIVA DE PEDIDOS: 
+ 
+Art. 555, CPC: É lícito ao autor cumular ao pedido possessório o de: 
+I - condenação em perdas e danos; 
+II - indenização dos frutos. 
+ 
+4. VEDAÇÃO DA EXCEPTIO PROPRIETATIS: 
+O réu da ação possessória não pode alegar que sua posse é melhor que a do outro possuidor baseado 
+apenas na propriedade que possui. 
+ 
+Exemplo: “A” é proprietária do bem e realiza contrato de comodato com “B” pelo prazo de 02 anos. 
+Com um ano e dois meses “A” coloca “B” para fora - nesse caso, “B” pode ajuizar ação possessória 
+contra “A” e “A” não pode utilizar como argumento o fato de ser proprietária. 
+ 
+Art. 557, CPC: Na pendência de ação possessória é vedado, tanto ao autor quanto ao réu, propor ação 
+de reconhecimento do domínio, exceto se a pretensão for deduzida em face de terceira pessoa. 
+ 
+ 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+CLASSIFICAÇÃO DAS AÇÕES POSSESSÓRIAS: 
+ 
+ 
+ 
+- AÇÃO POSSESSÓRIA DE FORÇA NOVA: quando o ajuizamento da ação se der dentro de ano e dia do 
+esbulho ou turbação. 
+ 
+Possui procedimento especial que possibilita a concessão de liminar. 
+ 
+- AÇÃO POSSESSÓRIA DE FORÇA VELHA: quando o ajuizamento se dá para além de ano e dia do esbulho 
+ou turbação. 
+ 
+Segue o procedimento comum e não possibilita a concessão de liminar. 
+ 
+INTERDITO PROIBITÓRIO 
+ 
+Art. 567, CPC: O possuidor direto ou indireto que tenha justo receio de ser molestado na posse poderá 
+requerer ao juiz que o segure da turbação ou esbulho iminente, mediante mandado proibitório em 
+que se comine ao réu determinada pena pecuniária caso transgrida o preceito. (destaque nosso) 
+ 
+O mandado proibitório é uma ordem proferida pelo juiz, com pena de sanção em caso de 
+descumprimento, para que a pessoa cesse a ameaça de esbulho ou turbação . 
+ 
+DIREITOS REAIS DE GOZO OU FRUIÇÃO 
+SUPERFÍCIE 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+A superfície não existia no CC/16 como direito real de gozo ou fruição. Contudo, o Estatuto da Cidade 
+já tratava desse tema. 
+ 
+Disciplina legal: 
+- Estatuto da Cidade (Lei nº 10.257/01): arts. 21 ao 24 
+ 
+- CC: arts. 1369 ao 1377: a superfície prevista no CC/02 substitui o direito real enfiteuse previsto no 
+CC/16. 
+ 
+As enfiteuses já existentes permanecem vigentes e continuam sendo regidas pelo CC/16, sendo 
+vedada a constituição de novas enfiteuses pelo CC/02. 
+ 
+Obs.: o CC/02 não revogou os artigos do Estatuto da Cidade que tratam do tema superfície.  
+ 
+Bloco 02: 
+O CC/02 não revogou os artigos do Estatuto da Cidade que tratam porque são manifestações de 
+superfície com finalidades distintas.  
+ 
+ 
+ 
+Enunciado 93, CJF: As normas previstas no Código Civil sobre direito de superfície não revogam as 
+relativas a direito de superfície constantes do Estatuto da Cidade (Lei n. 10.257/2001) por ser 
+instrumento de política de desenvolvimento urbano. 
+ 
+Art. 2.043, CC: Até que por outra forma se disciplinem, continuam em vigor as disposições de natureza 
+processual, administrativa ou penal, constantes de leis cujos preceitos de natureza civil hajam sido 
+incorporados a este Código. 
+ 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+ 
+ 
+- Conceito de superfície: 
+Art. 1.369, CC: O proprietário pode conceder a outrem o direito de construir ou de plantar em seu 
+terreno, por tempo determinado, mediante escritura pública devidamente registrada no Cartório de 
+Registro de Imóveis. 
+ 
+ 
+ 
+- Proprietário/Fundieiro/Concedente: é aquele que concede a outrem o direito de construir ou plantar 
+em seu terreno. 
+ 
+- Superficiário: é aquele que recebe o direito de construir ou plantar em terreno alheio. 
+ 
+Atenção: a escritura pública deve ser realizada e registrada 
+ 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+- Com a constituição de uma superfície há a partição de um patrimônio em dois patrimônios que se 
+tornam autônomos e distintos, com dois titulares com seus direitos e obrigações. 
+ 
+Enunciado 321, CJF: Os direitos e obrigações vinculados ao terreno e, bem assim, aqueles vinculados 
+à construção ou à plantação formam patrimônios distintos e autônomos, respondendo cada um de 
+seus titulares exclusivamente por suas próprias dívidas e obrigações, ressalvadas as fiscais decorrentes 
+do imóvel. 
+ 
+- Pela lei, é vedada obra no subsolo: 
+ 
+Art. 1.369, parágrafo único. O direito de superfície não autoriza obra no subsolo, salvo se for inerente 
+ao objeto da concessão. 
+ 
+Parágrafo único. O direito de superfície não autoriza obra no subsolo, salvo se for inerente ao objeto 
+da concessão.  
+ 
+O parágrafo único do art. 1.369 é a regra . O Enunciado 568, CJF trata de uma ação: 
+ 
+Enunciado 568, CJF: O direito de superfície abrange o direito de utilizar o solo, o subsolo ou o espaço 
+aéreo relativo ao terreno, na forma estabelecida no contrato, admitindo-se o direito de sobrelevação, 
+atendida a legislação urbanística. 
+ 
+- A concessão da superfície poderá ser onerosa ou gratuita. 
+ 
+Se for onerosa, a retribuição financeira será denominada de solarium. 
+ 
+- É possível que a transmissão da superfície seja causa mortis ou por ato inter vivos, sendo vedado 
+qualquer tipo de pagamento em virtude dessa transferência (a enfiteuse admitia o pagamento de 
+laudêmio). 
+ 
+Art. 1.372, CC: O direito de superfície pode transferir-se a terceiros e, por morte do superficiário, aos 
+seus herdeiros. 
+Parágrafo único. Não poderá ser estipulado pelo concedente, a nenhum título, qualquer pagamento 
+pela transferência. 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+ 
+- Em caso de alienação do imóvel ou alienação do direito de superfície: direito de preferência: 
+i. Se o proprietário pretende vender o imóvel o superficiário possui direito de preferência; 
+ii. Se o superficiário pretende vender a superfície, o proprietário do imóvel possui direito de 
+preferência. 
+ 
+Art. 1.373. Em caso de alienação do imóvel ou do direito de superfície, o superficiário ou o proprietário 
+tem direito de preferência, em igualdade de condições. 
+ 
+O art. 1.373 do CC é criticado por não prever sanção em caso de descumprimento. Alguns autores 
+afirmam que em caso de descumprimento, diante do silêncio do CC, deve ser aplicado o art. 504 do 
+CC. 
+ 
+Art. 504. Não pode um condômino em coisa indivisível vender a sua parte a estranhos, se outro 
+consorte a quiser, tanto por tanto. O condômino, a quem não se der conhecimento da venda, poderá, 
+depositando o preço, haver para si a parte vendida a estranhos, se o requerer no prazo de cento e 
+oitenta dias, sob pena de decadência. 
+Parágrafo único. Sendo muitos os condôminos, preferirá o que tiver benfeitorias de maior valor e, na 
+falta de benfeitorias, o de quinhão maior. Se as partes forem iguais, haverão a parte vendida os 
+comproprietários, que a quiserem, depositando previamente o preço. 
+ 
+- Se houver desvios dos propósitos de construção ou plantação: 
+ 
+Art. 1.374. Antes do termo final, resolver-se-á a concessão se o superficiário der ao terreno destinação 
+diversa daquela para que foi concedida. 
+ 
+Art. 1.375. Extinta a concessão, o proprietário passará a ter a propriedade plena sobre o terreno, 
+construção ou plantação, independentemente de indenização, se as partes não houverem estipulado 
+o contrário. 
+ 
+Questões interessantes: 
+1. A propriedade superficiária pode ser objeto de HIPOTECA. 
+ 
+Art. 1.473. Podem ser objeto de hipoteca: 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+(...) 
+X - a propriedade superficiária;    
+ 
+Art. 1.473, § 2º, CC:  Os direitos de garantia instituídos nas hipóteses dos incisos IX e X do caput deste 
+artigo ficam limitados à duração da concessão ou direito de superfície, caso tenham sido transferidos 
+por período determinado. (Incluído pela Lei nº 11.481, de 2007) 
+ 
+2. O direito à superfície pode ser adquirido por USUCAPIÃO. 
+ 
+3. O direito de superfície pode ser constituído POR CISÃO. 
+ 
+Enunciado 250, CJF: Admite-se a constituição do direito de superfície por cisão. 
+ 
+A constituição da superfície por cisão ocorre quando já existe construção ou plantação - ela é realizada 
+entre o que foi construído ou plantado e o terreno em benefício de outrem (superficiário).  
+  
+4. Em caso de DESAPROPRIAÇÃO: 
+ 
+Art. 1.376. No caso de extinção do direito de superfície em consequência de desapropriação, a 
+indenização cabe ao proprietário e ao superficiário, no valor correspondente ao direito real de cada 
+um. 
+ 
+Bloco 03: 
+DAS SERVIDÕES 
+- Conceito: trata-se do direito real de gozo ou fruição no qual o PRÉDIO DOMINANTE se vale do PRÉDIO 
+SERVIENTE a fim de aumentar a utilidade do primeiro, o que implicará inevitáveis restrições ao 
+segundo. 
+ 
+Prédio Dominante x Prédio Serviente: o prédio dominante se vale do prédio serviente. 
+ 
+- Os prédios deverão pertencer a pessoas distintas; 
+ 
+- Pode apresentar caráter perpétuo, apresentar prazo determinado ou condição. 
+ 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+- Objetivo: atenuar ou corrigir diferenças ou desigualdades naturais entre os prédios vizinhos ou 
+próximos. 
+ 
+- Características: 
+1) Oponibilidade erga omnes; 
+ 
+2) Direito de sequela; 
+ 
+3) Indivisibilidade: 
+ 
+Art. 1.386. “As servidões prediais são indivisíveis, e subsistem, no caso de divisão dos imóveis, em 
+benefício de cada uma das porções do prédio dominante, e continuam a gravar cada uma das do 
+prédio serviente, salvo se, por natureza, ou destino, só se aplicarem a certa parte de um ou de outro.” 
+ 
+4) Inalienabilidade; 
+ 
+5) Atipicidade; 
+ 
+6) Interpretação restritiva: 
+ 
+Art. 1.385. Restringir-se-á o exercício da servidão às necessidades do prédio dominante, evitando-se, 
+quanto possível, agravar o encargo ao prédio serviente. 
+§ 1º Constituída para certo fim, a servidão não se pode ampliar a outro. 
+ 
+MODALIDADES DE SERVIDÃO: 
+a) Servidão aparente: aquela que pode ser visualizada por meio de obras exteriores. 
+ 
+Exemplo: servidão de passagem. 
+ 
+b) Servidão não aparente: aquela que não pode ser visualizada, ela não se externaliza por meio de 
+obras exteriores. 
+ 
+Exemplo: impossibilidade de construir a partir de determinada altura. 
+ 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+Obs.: Servidão aparente => usucapião/proteção possessória (art. 1213). 
+ 
+a) Servidão positiva: se manifesta por meio de permissões da prática de atos conferidos. 
+ 
+Exemplo: servidão de trânsito, servidão de passagem. 
+ 
+b) Servidão negativa: impõe determinada abstenção ao prédio serviente em relação ao dominante. 
+ 
+Exemplo: não construir a partir de determinada altura. 
+ 
+a) Servidão continuada: ocorre de forma ininterrupta e independente da ação humana  
+ 
+Exemplo: servidão de ventilação, de passagem de água, de iluminação) 
+ 
+b) Servidão descontinuada: seu exercício depende da atuação humana. 
+ 
+Exemplo: servidão de retirada de água, servidão de trânsito. 
+ 
+MODOS DE CONSTITUIÇÃO DA SERVIDÃO: 
+1. Por declaração expressa dos proprietários; 
+ 
+2. Por testamento; 
+ 
+3. Por usucapião: 
+ 
+Art. 1.379. O exercício incontestado e contínuo de uma servidão aparente, por dez anos, nos termos 
+do art. 1.242, autoriza o interessado a registrá-la em seu nome no Registro de Imóveis, valendo-lhe 
+como título a sentença que julgar consumado a usucapião. 
+Parágrafo único. Se o possuidor não tiver título, o prazo da usucapião será de vinte anos. 
+ 
+Enunciado nº 251, CJF: “O prazo máximo para o usucapião extraordinário de servidões deve ser de 15 
+anos, em conformidade com o sistema geral de usucapião previsto no Código Civil.” 
+ 
+4. Por sentença em ação de divisão e demarcação de terras; 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+ 
+5. Por declaração unilateral de vontade. 
+ 
+AÇÕES QUE SE REFEREM À SERVIDÃO: 
+1) Ação confessória: o proprietário do prédio dominante objetiva que seja declarada a existência de 
+uma servidão. 
+ 
+2) Ação negatória: o proprietário do prédio serviente objetiva que seja declarada a inexistência de 
+uma servidão. 
+ 
+ 
+ 
+DO USUFRUTO 
+- Direito real de gozo ou fruição; 
+ 
+- O sujeito tem o direito de usar e fruir temporariamente da coisa alheia; 
+ 
+- Partes: usufrutuário e nu-proprietário. 
+ 
+Não é possível que uma pessoa realize a doação de todos os seus bens, ainda que para os filhos - a 
+doação universal é vedada pelo ordenamento, salvo se o doador reservar uma parte para sua 
+subsistência. 
+ 
+Por esse motivo é comum que os pais doem os bens aos filhos com a reserva de usufruto. 
+ 
+ 
+ 
+ 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+Bloco 04: 
+ 
+ 
+Obs.: se trata de exemplo de desdobramento da posse que surge de relação de direito real. 
+A denominação nu-proprietário decorre do fato de sua propriedade ser despida de algumas 
+faculdades = usar e gozar da coisa. 
+ 
+CARACTERÍSTICAS: 
+- Oponibilidade erga omnes; 
+ 
+- Direito de sequela; 
+ 
+- Não admite a possibilidade de  alienação, todavia o seu exercício pode ser cedido a título oneroso 
+ou gratuito (art. 1.393, CC); 
+ 
+- Caráter temporário. 
+ 
+Obs.: Se o usufrutuário for uma P.J.: 30 anos (art. 1.410, III, CC). 
+ 
+CONSTITUIÇÃO DO USUFRUTO: 
+1. Negócio jurídico (contrato de doação ou testamento). 
+ 
+2. Usucapião (aplica-se a regras da usuc. extraordinária e ordinária) 
+ 
+3. Por força de lei (ex: quando os pais, no exercício do poder familiar,  têm o usufruto dos bens dos 
+filhos – art. 1689, I, CC) 
+ 
+USUFRUTO POR CONTRATO: 
+- Por alienação: o usufruto é alienado, restando a nu-propriedade; 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+ 
+- Por retenção: apenas a nu-propriedade é transferida, retendo o usufruto. 
+ 
+Caberá registro? 
+Somente para o usufruto decorrente de negócio jurídico! 
+ 
+Art. 1.391, CC: O usufruto de imóveis, quando não resulte de usucapião, constituir-se-á mediante 
+registro no Cartório de Registro de Imóveis. 
+ 
+Objeto do usufruto 
+- Bens móveis e imóveis. 
+ 
+- E os acessórios?  
+Os acessórios acompanham o principal - se o bem principal é objeto de usufruto, o acessório, salvo se 
+disposto em sentido contrário, também é. 
+ 
+Art. 1.392, CC. Salvo disposição em contrário, o usufruto estende-se aos acessórios da coisa e seus 
+acrescidos. 
+ 
+- Usufruto: pode ser próprio ou impróprio. 
+ 
+i) Próprio: bens infungíveis e inconsumíveis; 
+ 
+ii) Impróprio: bens fungíveis e consumíveis (art. 1.392, §1º, CC) 
+ 
+DO USO 
+Sinônimos: usufruto nanico, usufruto anão, usufruto em miniatura 
+ 
+O usuário pode usar e fruir da coisa, porém, a fruição é restrita aos frutos necessários para a 
+subsistência do usuário. 
+ 
+Exemplo: “A” possui o uso de uma frondosa macieira - o usuário pode colher os fruto para consumo 
+próprio, mas não pode comercializar ou industrializar as maçãs. 
+ 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+Partes: Usuário e Proprietário 
+ 
+Art. 1.412. O usuário usará da coisa e perceberá os seus frutos, quanto o exigirem as necessidades 
+suas e de sua família. 
+§ 1° Avaliar-se-ão as necessidades pessoais do usuário conforme a sua condição social e o lugar onde 
+viver. 
+§ 2° As necessidades da família do usuário compreendem as de seu cônjuge, dos filhos solteiros e das 
+pessoas de seu serviço doméstico. 
+ 
+A doutrina entende que o §2° está superado porque atualmente existem diversas possibilidades de 
+arranjos familiares.  
+ 
+Art. 1.413. São aplicáveis ao uso, no que não for contrário à sua natureza, as disposições relativas ao 
+usufruto. 
+ 
+- Objeto: bens móveis ou imóveis. 
+ 
+- Poderá ser gratuito ou oneroso. 
+ 
+- Caráter personalíssimo - não admite cessão, nem se transmite com a herança. 
+ 
+DA HABITAÇÃO 
+- É o mais limitado dos direitos reais de gozo ou fruição. 
+ 
+Bloco 05: 
+- O habitante faz jus parcialmente ao uso da coisa, pois  que lhe é passado é o direito de habitar o 
+imóvel. 
+ 
+- O habitante não poderá alugar ou emprestar a coisa. 
+ 
+- Direito real gratuito. 
+ 
+- Aplica-se as regras do usufruto, no que couber. 
+ 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+Art. 1.414, CC: Quando o uso consistir no direito de habitar gratuitamente casa alheia, o titular deste 
+direito não a pode alugar, nem emprestar, mas simplesmente ocupá-la com sua família. 
+ 
+Constituição da habitação: 
+- Por contrato ou testamento (registro); 
+ 
+- Por lei (situa-se na esfera sucessória legítima do cônjuge ou do companheiro - art. 1831, CC). 
+ 
+Art. 1.831, CC: Ao cônjuge sobrevivente, qualquer que seja o regime de bens, será assegurado, sem 
+prejuízo da participação que lhe caiba na herança, o direito real de habitação relativamente ao imóvel 
+destinado à residência da família, desde que seja o único daquela natureza a inventariar. 
+ 
+ATENÇÃO: também se aplica ao companheiro (STJ e Enunciado 117, CJF). 
+ 
+Decisões importantes do STJ sobre direito real de habitação 
+- A copropriedade anterior à abertura da sucessão impede o reconhecimento do direito real de 
+habitação, visto que de titularidade comum a terceiros estranhos à relação sucessória que ampararia 
+o pretendido direito. Título aquisitivo estranho à relação hereditária (2020). 
+ 
+Exemplo: João é casado com Maria e possui um galpão juntamente com Antônio. Independentemente 
+do regime de bens do casamento, caso o imóvel possua uma edícula que sirva de moradia para Maria, 
+na hipótese de falecimento de João, ela não poderá permanecer residindo no local, uma vez que o 
+imóvel também pertence a Antônio. 
+ 
+- Não podem os herdeiros exigir remuneração da companheira sobrevivente, nem da filha que com 
+ela reside no imóvel. (2021). 
+ 
+Exemplo: Antônio possui um filho de seu primeiro e conhece Maria, que tem uma filha de outro 
+casamento chamada Joana. João e Maria convivem em união estável e ele vem a falecer - nesse caso, 
+Maria possui direito de habitação e pode residir no imóvel com sua filha, ainda que João queira vender 
+o imóvel.      
+ 
+- Aos herdeiros não é autorizado exigir a extinção do condomínio e a alienação do bem imóvel comum 
+enquanto perdurar o direito real de habitação. (2021). 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+ 
+Exemplo: Manuel é casado com Maria e com ela tem um filho chamado João, mas tinha Antônio de 
+seu primeiro casamento. Caso João faleça, Maria possui direito de habitação no apartamento do casal 
+- nesse caso, Antônio não pode requerer a extinção (proteção a família). 
+ 
+- O direito real de habitação pode ser estendido a herdeiro vulnerável e incapaz (2025). 
+ 
+- Recai, em regra, sobre o último imóvel em que o casal residia antes do óbito. Desse modo, o tempo 
+de moradia ou o alto valor do bem não alteram essa garantia (2025). 
+ 
+Direito real de habitação simultâneo 
+Art. 1.415. Se o direito real de habitação for conferido a mais de uma pessoa, qualquer delas que 
+sozinha habite a casa não terá de pagar aluguel à outra, ou às outras, mas não as pode inibir de 
+exercerem, querendo, o direito, que também lhes compete, de habitá-la. 
+ 

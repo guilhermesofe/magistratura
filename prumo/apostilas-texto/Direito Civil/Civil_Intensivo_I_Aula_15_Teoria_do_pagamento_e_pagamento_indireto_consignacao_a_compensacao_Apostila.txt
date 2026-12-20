@@ -1,0 +1,544 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+MÔNICA QUEIROZ 
+DIREITO CIVIL  
+AULA 15 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário 
+Prova do pagamento 
+Presunções de pagamento 
+Pagamento por medida ou peso  
+Lugar do pagamento 
+Tempo do Pagamento 
+FORMAS ESPECIAIS DE CUMPRIMENTO DA OBRIGAÇÃO (pagamento indireto) 
+1. Consignação em pagamento/Pagamento em consignação/oferta real 
+2. Pagamento com sub-rogação 
+3. Imputação de pagamento 
+4. Dação em pagamento (art. 356) 
+5. Novação 
+6. Compensação 
+TEMA: TEORIA DO PAGAMENTO (continuação) 
+ 
+Bloco 1 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+● Prova do pagamento 
+ 
+ 
+O devedor comprova o pagamento por meio da quitação. A quitação é um recibo assinado pelo credor que 
+demonstra a realização do pagamento.  
+ 
+O artigo 319 assegura o direito do devedor em obter a quitação e de reter o pagamento, caso o credor não a 
+entregue. 
+ 
+CC, art. 319. “O devedor que paga tem direito à quitação regular, e pode reter o pagamento, enquanto não 
+lhe seja dada.” 
+ 
+Requisitos para que a quitação seja considerada válida: 
+ 
+CC, art. 320. “A quitação, que sempre poderá ser dada por instrumento particular, designará o valor e a espécie 
+da dívida quitada, o nome do devedor, ou quem por este pagou, o tempo e o lugar do pagamento, com a 
+assinatura do credor, ou do seu representante. 
+Parágrafo único. Ainda sem os requisitos estabelecidos neste artigo valerá a quitação, se de seus termos ou 
+das circunstâncias resultar haver sido paga a dívida.” 
+ 
+O artigo 320 do CC encerra uma discussão existente à época do CC/16: a quitação de negócio realizado em 
+cartório, por meio de escritura pública, pode ser realizada por meio de instrumento particular.  
+ 
+✔ Atenção: A quitação sempre poderá ser realizada por instrumento particular, ainda que a obrigação 
+tenha sido constituída por meio de escritura pública. 
+ 
+Quando o recibo emitido não contém os requisitos do art. 320, o parágrafo único destaca que a realização do 
+pagamento - e, portanto, as informações associadas à ideia de que foi realizado pagamento - constituem 
+informações suficientes para comprová-lo. 
+ 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+Enunciado nº 18, CJF: 
+A ‘quitação regular’ referida no art. 319 do novo Código Civil engloba a quitação dada por meios eletrônicos 
+ou por quaisquer formas de ‘comunicação a distância’, assim entendida aquela que permite ajustar negócios 
+jurídicos e praticar atos jurídicos sem a presença corpórea simultânea das partes ou de seus representantes. 
+ 
+● Presunções de pagamento: 
+ 
+Existem situações em que a lei presume o pagamento. Neste caso, há uma inversão do ônus da prova e o 
+credor precisará provar que não recebeu. 
+ 
+1ª) Artigo 322: pagamento realizado em quotas periódicas - o pagamento de uma parcela presume o 
+pagamento das anteriores.  
+ 
+CC, art. 322. “Quando o pagamento for em quotas periódicas, a quitação da última estabelece, até prova em 
+contrário, a presunção de estarem solvidas as anteriores.” 
+ 
+Obs.: É válida a informação em boletos, títulos ou no contrato de que o pagamento de uma prestação não 
+implica a presunção do pagamento das prestações anteriores, uma vez que o art. 322 do CC pode ser afastado 
+por acordo realizado entre as partes (trata-se de norma de direito privado). 
+ 
+✔ Contudo, o art. 322 do CC não pode ser aplicado às despesas condominiais, pois elas possuem 
+autonomia, segundo o STJ: 
+ 
+COTA. CONDOMÍNIO. PRESUNÇÃO. QUITAÇÃO. A jurisprudência das Turmas que compõem a Segunda Seção 
+deste Superior Tribunal pacificou-se no sentido de que as cotas condominiais são imprescindíveis à 
+manutenção do condomínio, que sobrevive da contribuição de todos em benefício da propriedade comum de 
+que usufruem. Elas representam os gastos efetuados mês a mês, de sorte que gozam de autonomia umas das 
+outras, não prevalecendo a presunção contida no art. 322 do CC/2002 (correspondente ao art. 943 do 
+CC/1916), de que a mais antiga parcela estaria paga se as subsequentes o estivessem. Diante disso, a Seção 
+deu provimento aos embargos. Precedente citado: REsp 852.417-SP, DJ 18/12/2006. (EREsp 712.106-DF, Rel. 
+Min. João Otávio de Noronha, julgados em 9/12/2009.) 
+ 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+2ª) Art. 323: se o devedor realiza o pagamento do valor e não existe menção sobre o pagamento (ou não) dos 
+juros, presume-se que os juros foram pagos. 
+  
+CC, art. 323. “Sendo a quitação do capital sem reserva dos juros, estes presumem-se pagos.  
+Isto é, sendo a quitação do capital sem reserva, ou seja, sem ressalvar os juros, entende-se que os juros foram 
+pagos. 
+ 
+3ª) Art. 324:   
+ 
+CC, art. 324. “A entrega do título ao devedor firma a presunção do pagamento. 
+Parágrafo único. Ficará sem efeito a quitação assim operada se o credor provar, em sessenta dias, a falta do 
+pagamento.” 
+ 
+Exemplo: “A” assina nota promissória de R$ 1.000,00 ao credor. O pagamento é presumido quando o credor 
+realiza a entrega desse título ao devedor.  
+ 
+Obs.: O parágrafo único do art. 324 traz um prazo de sessenta dias para o credor provar a ausência de 
+pagamento quando o devedor possui o título em seu poder. 
+ 
+● Pagamento por medida ou peso  
+Diante da extensão territorial do país, os sistemas de medida de peso podem variar de região para região. 
+ 
+Exemplo: o alqueire mineiro é diferente do paulista. “A” pretende adquirir uma fazenda em São Paulo, mas a 
+negociação é realizada no Estado de Minas Gerais e o contrato não  estabelece qual alqueire deve ser 
+considerado. Nesse caso, deve ser considerado o alqueire do Estado de São Paulo, conforme dispõe o art. 326 
+do CC. 
+ 
+CC, art. 326. “Se o pagamento se houver de fazer por medida, ou peso, entender-se-á, no silêncio das partes, 
+que aceitaram os do lugar da execução. 
+ 
+Bloco 2 
+ 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+● Lugar do pagamento:  
+Quanto ao lugar do pagamento, a obrigação pode ser quesível/quérable ou portável/potáble: 
+ 
+- Obrigação quesível/queráble: é aquela em que o pagamento deve ocorrer no domicílio do devedor. 
+ 
+- Obrigação portável/portáble: é aquela em que o pagamento deve ocorrer no domicílio do credor (o devedor 
+porta o pagamento até o credor). 
+ 
+ 
+ 
+Se o contrato é silente quanto ao lugar do pagamento, deve ser aplicado o art. 327 do CC: o pagamento deve 
+ser realizado no domicílio do devedor. 
+ 
+CC, art. 327. “Efetuar-se-á o pagamento no domicílio do devedor, salvo se as partes convencionarem 
+diversamente, ou se o contrário resultar da lei, da natureza da obrigação ou das circunstâncias. 
+Parágrafo único. Designados dois ou mais lugares, cabe ao credor escolher entre eles. 
+ 
+- Regra: as obrigações são quesíveis e o pagamento deve ser realizado no domicílio do devedor. 
+- Exceção: o pagamento pode ocorrer em local diverso, caso o contrato assim estabeleça. 
+ 
+✔ Existindo mais de um local para pagamento, cabe ao credor escolher entre eles.  
+ 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+✔ Em prestações relacionadas a um imóvel, o pagamento deve ser realizado no local em que o bem está 
+situado. 
+ 
+CC, art. 328. “Se o pagamento consistir na tradição de um imóvel, ou em prestações relativas a imóvel, far-se-
+á no lugar onde situado o bem. 
+ 
+- Se o contrato possui cláusula que prevê o local do pagamento e multa em caso de descumprimento, caso o 
+credor aceite de forma reiterada o pagamento em local diverso, ele não poderá cobrar essa multa do devedor.  
+Trata-se de aplicação do princípio da boa-fé objetiva. 
+O art. 330 do CC se inspira na Teoria da Supressio (Verwirkung) e da Surrectio. 
+ 
+CC, art. 330. “O pagamento reiteradamente feito em outro local faz presumir renúncia do credor 
+relativamente ao previsto no contrato. 
+ 
+- Teoria da Supressio (Verwirkung) e da Surrectio: por essa teoria, a longa omissão da parte resultará na 
+supressão/extinção do direito que possuía anteriormente e ele será transferido para a outra parte. Assim, há 
+a surreição (nascimento) do direito para a outra parte. Dessa forma, sempre que houver supressio haverá 
+surrectio. 
+ 
+Obs.: As duas teorias decorrem do princípio da boa-fé objetiva; cabe ao juiz do caso concreto aferir o que 
+configura o pagamento reiterado. 
+ 
+● Tempo do Pagamento 
+O tempo do pagamento é importante para se saber quando nasce a exigibilidade do credor. 
+ 
+A partir de quando o credor pode exigir o pagamento?  
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+ 
+1) Obrigação de execução imediata: é aquela em que o cumprimento deverá ocorrer logo após a sua 
+constituição. 
+Exemplo: compra e venda à vista. 
+ 
+2) Obrigação de execução futura: é aquela em que o cumprimento ocorre no futuro. Ela se subdivide em: 
+a) Continuada: o pagamento é realizado em parcelas (no futuro). 
+Exemplo: pagamento de eletrodoméstico em 3 parcelas. 
+ 
+b) Diferida: o cumprimento ocorre no futuro e de uma só vez. 
+Exemplo: pagamento de um eletrodoméstico em parcela única e no futuro, por meio de cheque pós-datado 
+para 40 dias. 
+ 
+Se o contrato for silente quanto ao tempo do pagamento, o art. 331 do CC deve ser aplicado e o credor poderá 
+exigi-lo imediatamente.  
+ 
+CC, art. 331: “Salvo disposição legal em contrário, não tendo sido ajustada época para o pagamento, pode o 
+credor exigi-lo imediatamente. 
+ 
+- Regra: as obrigações são instantâneas ou imediatas. 
+✔ O pagamento pode ser de execução futura, desde que exista previsão em sentido contrário. 
+ 
+3) Obrigações condicionais: são aquelas sujeitas a uma condição.  
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+A condição é a cláusula que subordina os efeitos do contrato a evento futuro e incerto (exemplo: “A” doará 
+um carro a “B” se Maria se casar - nesse caso, o casamento de Maria é uma condição e “B” poderá exigir o 
+cumprimento da obrigação apenas com o implemento dessa condição).  
+ 
+CC, art. 332. “As obrigações condicionais cumprem-se na data do implemento da condição, cabendo ao credor 
+a prova de que deste teve ciência o devedor.” 
+ 
+Bloco 3 
+ 
+O credor não pode realizar a cobrança da dívida antes de seu vencimento. O art. 939 do CC traz as sanções a 
+que o credor se submete se realizar a cobrança antes do vencimento. 
+ 
+CC, art. 939. “O credor que demandar o devedor antes de vencida a dívida, fora dos casos em que a lei o 
+permita, ficará obrigado a esperar o tempo que faltava para o vencimento, a descontar os juros 
+correspondentes, embora estipulados, e a pagar as custas em dobro.” 
+ 
+Obs.: O trecho sublinhado se refere a situações excepcionais em que a lei permite a cobrança antecipada, 
+denominadas de hipóteses de vencimento antecipado e previstas no art. 333 do CC: 
+ 
+CC, art. 333. “Ao credor assistirá o direito de cobrar a dívida antes de vencido o prazo estipulado no contrato 
+ou marcado neste Código: 
+I - no caso de falência do devedor, ou de concurso de credores; 
+II - se os bens, hipotecados ou empenhados, forem penhorados em execução por outro credor; 
+III - se cessarem, ou se se tornarem insuficientes, as garantias do débito, fidejussórias, ou reais, e o devedor, 
+intimado, se negar a reforçá-las. 
+Parágrafo único. Nos casos deste artigo, se houver, no débito, solidariedade passiva, não se reputará vencido 
+quanto aos outros devedores solventes.” 
+ 
+Exemplo relativo ao inciso I (art. 333, CC): o devedor vai à falência financeira e, estando envolvido em diversas 
+relações com outros credores, estabelece-se um concurso de credores. Neste caso, o credor com dívida a ser 
+vencida nos próximos 2 anos pode o solicitar vencimento antecipado. 
+ 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+Exemplo relativo ao inciso II (art. 333, CC): um devedor fornece como garantia uma fazenda ao seu credor 
+como garantia de 500 mil de empréstimo. Neste caso, a fazenda foi hipotecada. O credor, então, toma 
+conhecimento de outros credores e, diante disso, um deles ajuíza ação, que resulta na penhora da fazenda. 
+Neste caso, o inciso II permite ao credor cobrar a dívida antecipadamente, garantido o direito de preferência 
+de todos os credores envolvidos.    
+ 
+➔ Atenção: A professora destaca que é importante distinguir hipoteca e penhor (ambos são direitos 
+reais de garantia). 
+Na hipoteca, dá-se algo a título de garantia, normalmente um bem imóvel (exemplo: hipoteca de uma 
+fazenda).  
+No penhor, é dado um bem móvel como garantia (exemplo: penhor de uma joia).  
+Além disso, destaca que não se diz que algo foi “penhorado”, mas sim “apenhado” ou “empenhado” 
+- dos verbos apenhar e empenhar. O penhor e a hipoteca são direitos reais de garantia, enquanto a 
+penhora é outro instituto, do Processo Civil, definido como ato de constrição judicial, praticado pelo 
+Estado. 
+ 
+Exemplo relativo ao inciso III (art. 333, CC): Suponha que a fazenda dada a título de garantia sofra 
+desvalorização (a fazenda valia 5 milhões e passou a valer 400 mil). Neste caso, a garantia deixa de valer como 
+o estabelecido, mas o credor somente pode cobrar a dívida nos próximos 2 anos.  Neste caso, o credor pode 
+solicitar que o devedor reforce a garantia e, caso não se manifeste, o legislador permite o vencimento 
+antecipado da dívida. 
+ 
+Obs.: Em caso de vencimento antecipado de obrigação em que haja solidariedade passiva, havendo falência 
+de um dos devedores, o vencimento antecipado apenas ocorre em relação ao devedor solidário em questão 
+e não aos demais devedores (solventes), conforme disposto no parágrafo único do art. 333.  
+ 
+FORMAS ESPECIAIS DE CUMPRIMENTO DA OBRIGAÇÃO (pagamento indireto) 
+ 
+1. Consignação em pagamento/Pagamento em consignação/oferta real 
+ 
+Premissa: 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+Subjetivamente, entende-se que o ato do pagamento é o melhor momento para os envolvidos na obrigação 
+de pagar, especialmente para o devedor.  
+ 
+✔ É direito do devedor ver-se livre de sua obrigação. 
+ 
+Contudo, diversas situações podem surgir de modo a dificultar ou mesmo impossibilitar a resolução da 
+obrigação. 
+ 
+Conceito: 
+O Pagamento em Consignação é o depósito judicial ou extrajudicial da quantia ou da coisa devida.  
+ 
+ 
+ 
+Na via judicial, o depósito é realizado diante do ajuizamento de Ação de Consignação em Pagamento, 
+procedimento especial disposto a partir do art. 539 e seguintes no CPC. Entretanto, é possível o depósito 
+extrajudicial, realizado em um estabelecimento bancário oficial. 
+ 
+Bloco 5 
+ 
+Hipóteses de cabimento: 
+ 
+O Código Civil estabelece, no art. 335, as hipóteses/situações exemplificativas para o cabimento da 
+consignação. Deve-se recordar que outras situações são plausíveis de ocorrência, mesmo sem constar no 335. 
+ 
+CC, art. 335: “A consignação tem lugar: 
+I - se o credor não puder, ou, sem justa causa, recusar receber o pagamento, ou dar quitação na devida forma; 
+II - se o credor não for, nem mandar receber a coisa no lugar, tempo e condição devidos; 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+III - se o credor for incapaz de receber, for desconhecido, declarado ausente, ou residir em lugar incerto ou de 
+acesso perigoso ou difícil; 
+IV - se ocorrer dúvida sobre quem deva legitimamente receber o objeto do pagamento; 
+V - se pender litígio sobre o objeto do pagamento.” 
+ 
+Pela leitura de todos os incisos, resta evidente ser do devedor o interesse pela consignação. Embora, em 
+princípio, a consignação se relacione como direito do devedor em primeiro plano, de acordo com o art. 345 
+do CC, o credor também pode ser interessado na consignação. 
+ 
+CC, art. 345: “Se a dívida vencer, pendendo litígio entre credores que se pretendem mutuamente excluir, 
+poderá qualquer deles requerer a consignação.” 
+ 
+Ex.: Antônio e João se dizem credores de Monica. Ambos estão brigando para definir quem tem direito ao 
+crédito. Diante dessa situação, Antônio pode requerer que Mônica promova a consignação em pagamento. 
+ 
+Objeto da consignação em pagamento: dos objetos da obrigação, associa-se a consignação em pagamento à 
+obrigação de dar. Nas demais obrigações (obrigação de fazer ou a de não fazer), não faz sentido associar 
+depósitos a seus objetos. Portanto, apenas a obrigação de dar pode ser objeto de consignação de 
+pagamento. 
+ 
+Efeito: com a consignação em pagamento, ocorrerá a liberação do devedor do vínculo obrigacional, isentando-
+o dos riscos de arcar com os juros e com a multa.  
+ 
+2. Pagamento com sub-rogação 
+A sub-rogação é a substituição de um objeto.  
+Exemplo: o fiador (terceiro interessado) de “D” paga a dívida a “C” e passa a ocupar o lugar do credor primitivo. 
+ 
+➔ A sub-rogação pode ser legal (art. 346, CC) ou convencional (art. 347, CC), conforme segue: 
+ 
+CC, art. 346: A sub-rogação opera-se, de pleno direito, em favor: 
+I - do credor que paga a dívida do devedor comum; 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+II - do adquirente do imóvel hipotecado, que paga a credor hipotecário, bem como do terceiro que efetiva o 
+pagamento para não ser privado de direito sobre imóvel; 
+III - do terceiro interessado, que paga a dívida pela qual era ou podia ser obrigado, no todo ou em parte.” 
+ 
+De todas as hipóteses do artigo 346, a prevista em seu inciso III é mais comum e ocorre quando o terceiro 
+interessado paga a dívida para o devedor (exemplo: fiador). Nestes casos, por força de lei, o terceiro 
+interessado é sub-rogado como novo credor.  
+ 
+As situações de sub-rogação convencional (que decorrem de convenção das partes) são permitidas conforme 
+o art. 347 do CC.  
+ 
+CC, art. 347: “A sub-rogação é convencional: 
+I - quando o credor recebe o pagamento de terceiro e expressamente lhe transfere todos os seus direitos; 
+II - quando terceira pessoa empresta ao devedor a quantia precisa para solver a dívida, sob a condição expressa 
+de ficar o mutuante sub-rogado nos direitos do credor satisfeito.” 
+ 
+Efeito - As sub-rogações têm seu maior efeito na transferência de direitos e garantias do credor primitivo ao 
+credor sub-rogado:   
+ 
+CC, art. 349: “A sub-rogação transfere ao novo credor todos os direitos, ações, privilégios e garantias do 
+primitivo, em relação à dívida, contra o devedor principal e os fiadores. 
+ 
+3. Imputação de pagamento 
+Imputar é apontar/atribuir algo a alguém. 
+ 
+Premissa: 
+A premissa para a imputação de pagamento é que este instituto somente faz sentido se estivermos diante de 
+um devedor que possui vários débitos perante o mesmo credor. Neste sentido, constitui instituto que 
+beneficia o devedor, na medida em que a ele é dado o direito de atribuir o pagamento. 
+ 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+Ex.: Um devedor possui 3 empréstimos com um mesmo credor, nos valores de R$ 200,00, R$ 300,00 e R$ 
+500,00. Assim, desejando pagar apenas o empréstimo de R$ 200,00, solicita o pagamento de referido débito, 
+mas também pode requerer a quitação parcial de uma das parcelas de maior valor. 
+ 
+Conceito: A imputação de pagamento é um direito do devedor de apontar de qual dívida ele pretende receber 
+a quitação. 
+ 
+A professora explica que, se o devedor faz o pagamento e não faz a imputação a nenhuma das dívidas que ele 
+tem, esse direito será atribuído ao credor. Entretanto, se nem o devedor e nem o credor fizerem isso, haverá 
+a imputação legal. 
+ 
+Imputação legal é aquela que deriva de lei e terá cabimento quando nem devedor nem credor imputarem 
+pagamento. 
+ 
+Regras de Imputação Legal (arts. 354/355) 
+⮚ Havendo capital e juros, a imputação ocorrerá em relação aos juros; 
+⮚ A imputação ocorrerá em relação às dívidas líquidas e vencidas em primeiro lugar; isto é, atribuiu-se 
+o pagamento às dívidas mais antigas. 
+⮚ Se as dívidas forem líquidas e vencidas ao tempo do pagamento, a imputação ocorrerá em relação à 
+mais onerosa.  
+ 
+4. Dação em pagamento (art. 356) 
+A dação em pagamento ocorre quando o credor consente em receber prestação diversa da que lhe é devida.  
+ 
+Para que a obrigação seja extinta, não necessariamente o que é oferecido terá valor equivalente ao que é 
+devido. Entretanto, a dação só converge para a extinção da obrigação quando o credor aceita a nova forma 
+de pagamento. 
+ 
+Bloco 5 
+ 
+Exemplo: João deve à Mônica a entrega de um carro “A”. Ocorre que João oferece um carro “B” à Mônica para 
+pagamento da dívida e ela aceita. Posteriormente, Mônica perde o carro “B” em uma blitz (evicção).  
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+✔ Em caso de ação reivindicatória ajuizada por um terceiro em relação a um objeto dado como dação 
+em pagamento, ocorre evicção deste objeto (arts 447 e seguintes do CC). Nestes casos, o artigo 359 
+do CC estabelece que a obrigação primitiva é restabelecida: 
+ 
+CC, art. 359: “Se o credor for evicto da coisa recebida em pagamento, restabelecer-se-á a obrigação primitiva, 
+ficando sem efeito a quitação dada, ressalvados os direitos de terceiros. 
+ 
+✔ Não se aplica o §único do art. 450, CC. 
+ 
+5. Novação 
+ 
+Conceito: A novação é um processo de substituição de uma obrigação primitiva por uma nova obrigação - seja 
+por mudança do objeto ou mudança do sujeito envolvido.  
+ 
+✔ Trata-se de instituto que apresenta caráter instintivo e gerador ao mesmo tempo. Isso porque uma 
+obrigação inicial será extinta e outra nascerá em seu lugar, seja porque houve alteração do sujeito ou 
+do objeto.  
+✔ Desta forma, possui caráter extintivo e gerador, pois extingue a obrigação inicial e faz surgir uma nova 
+obrigação. 
+Espécies de novação 
+  
+ 
+ 
+Novação objetiva (art. 360, l): há alteração no objeto. 
+ 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+Novação subjetiva: há alteração no sujeito, a saber: 
+i. Passiva (360, II): há a alteração do devedor; 
+ii. Ativa (360, III): ocorre alteração do credor. 
+ 
+CC, art. 360: “Dá-se a novação: 
+I - quando o devedor contrai com o credor nova dívida para extinguir e substituir a anterior; 
+II - quando novo devedor sucede ao antigo, ficando este quite com o credor; 
+III - quando, em virtude de obrigação nova, outro credor é substituído ao antigo, ficando o devedor quite com 
+este.” 
+ 
+✔ Para a obrigação primitiva ser extinta, é necessário o animus novandi. 
+ 
+• Fiador (art. 366 ): No caso de obrigações primitivas detentoras de fiança em sua constituição, caso elas sejam 
+submetidas à novação sem a manifestação de concordância do fiador, este será liberado da fiança. 
+ 
+• Obrigações extintas ou nulas (art. 367): não é possível a novação de obrigação extinta (art. 367 do CC) ou 
+nula (art. art. 169 do CC ). 
+ 
+CC, art. 367: “Salvo as obrigações simplesmente anuláveis, não podem ser objeto de novação obrigações nulas 
+ou extintas.” 
+ 
+Obs.: Obrigações anuláveis podem ser novadas, pois, de acordo com o art. 172 do CC , negócios anuláveis 
+podem ser confirmados pelas partes por atingirem somente interesses particulares. Assim, obrigações 
+anuláveis podem ser novadas. 
+ 
+Quanto à novação de obrigações prescritas, há dois posicionamentos: 
+1º posicionamento: Parte da doutrina defende que dívidas prescritas não podem ser novadas, haja vista que 
+já foram extintas.  
+ 
+2º Posicionamento: as dívidas prescritas podem ser novadas, pois o devedor pode renunciar a prescrição nos 
+moldes do art. 191 do CC.  
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+Havendo a possibilidade de renúncia à prescrição por parte do devedor, há também a possibilidade de 
+novação à dívida prescrita (entendimento dominante na doutrina). 
+ 
+6. Compensação  
+ 
+- Conceito: A compensação ocorre quando duas pessoas são, ao mesmo tempo, credoras e devedoras uma da 
+outra. Neste caso, as dívidas serão extintas até onde se compensarem. 
+ 
+Ex.: A deve R$ 1.000,00 para B e B deve R$ 300,00 para A. Com a compensação, A pagará somente R$ 700,00 
+para B. 
+ 
+Requisitos (liquidez, vencimento e fungibilidade) 
+ 
+Para que a compensação ocorra de forma automática, devem ser preenchidos os seguintes requisitos: 
+I. As dívidas deverão ser líquidas, isto é, certas quanto à existência e determinadas quanto ao objeto; 
+ 
+II. As dívidas deverão ser vencidas, de forma que a compensação não poderá ocorrer de forma automática se 
+a dívida de uma das partes ainda não se venceu; e 
+ 
+III. As prestações deverão apresentar prestações fungíveis entre si. Isto é, não se pode compensar objetos de 
+diferentes naturezas (ex.: dívidas monetárias são fungíveis entre si; sacas de café e dinheiro não são fungíveis 
+entre si). 
+ 
+CC, art. 369: “A compensação efetua-se entre dívidas líquidas, vencidas e de coisas fungíveis.” 

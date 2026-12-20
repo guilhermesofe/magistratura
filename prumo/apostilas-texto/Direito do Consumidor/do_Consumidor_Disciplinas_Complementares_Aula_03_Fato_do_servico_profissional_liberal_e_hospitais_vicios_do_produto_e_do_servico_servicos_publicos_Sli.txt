@@ -1,0 +1,509 @@
+DIREITO DO CONSUMIDOR
+Aula 03
+LANDOLFO ANDRADE
+
+WWW.G7JURIDICO.COM.BR
+RESPONSABILIDADE CIVIL PELO FATO DO SERVIÇO
+CDC, Art. 14. O fornecedor de serviços responde, independentemente da existência de 
+culpa, pela reparação dos danos causados aos consumidores por defeitos relativos à 
+prestação dos serviços, bem como por informações insuficientes ou inadequadas sobre 
+sua fruição e riscos.
+Ex1.: intoxicação alimentar por refeição estragada em restaurante. 
+Ex.2.: lesão muscular por falta de manutenção em equipamento de academia de 
+musculação.  
+▪Responsabilidade objetiva (risco da atividade)
+▪Fato gerador
+▪Dano extrínseco ao serviço
+
+WWW.G7JURIDICO.COM.BR
+▪
+PONTOS COMUNS COM A RESPONSABILIDADE PELO FATO DO PRODUTO
+a) Responsabilidade objetiva (risco da atividade)
+b) Fato gerador
+c) Pressupostos (conduta, dano, nexo causal e defeito)
+▪PRINCIPAL DIFERENÇA: fornecedores responsáveis
+
+WWW.G7JURIDICO.COM.BR
+▪
+NOÇÃO DE DEFEITO DO SERVIÇO
+Art. 14, § 1°. O serviço é defeituoso quando não fornece a segurança que o 
+consumidor dele pode esperar, levando-se em consideração as circunstâncias 
+relevantes, entre as quais:
+I - o modo de seu fornecimento;
+II - o resultado e os riscos que razoavelmente dele se esperam;
+III - a época em que foi fornecido.
+
+WWW.G7JURIDICO.COM.BR
+▪
+TIPOS DE DEFEITO
+a)
+Defeito de concepção (ex.: falha na segurança do netbanking).
+b)
+Defeito de prestação (ex.: má administração de medicamento num 
+hospital); e
+c)
+Defeito de comercialização (ex.: informações insuficientes sobre o 
+uso seguro da sauna num hotel).
+
+WWW.G7JURIDICO.COM.BR
+▪Causas de exclusão da responsabilidade
+CDC, Art. 14, § 3.°. O fornecedor de serviços só não será responsabilizado 
+quando provar:
+I  – que, tendo prestado o serviço, o defeito inexiste (hipótese de inversão 
+legal do ônus da prova);
+II – a culpa exclusiva do consumidor ou de terceiro.
+➢Caso fortuito e força maior?
+
+WWW.G7JURIDICO.COM.BR
+FORTUITO INTERNO 
+FORTUITO EXTERNO
+▪Guarda 
+conexidade 
+com 
+a 
+atividade do fornecedor 
+Ex.: roubo no interior de agência bancária.
+▪Estranho 
+à 
+atividade 
+do 
+fornecedor.
+Ex.: roubo no interior de veículo de 
+transporte coletivo de passageiros. 
+▪Não 
+exclui 
+o 
+nexo 
+de 
+causalidade
+▪Exclui o nexo de causalidade 
+➢SOMENTE O FORTUITO EXTERNO EXCLUI A RESPONSABILIDADE
+
+WWW.G7JURIDICO.COM.BR
+Fortuito Interno – NÃO EXCLUI
+Fortuito externo – EXCLUI
+• Furtos, roubos e latrocínios nas dependências de 
+estacionamento da agência bancária
+• Roubo nas dependências de estacionamento 
+particular independente e desvinculado de 
+agencia bancária 
+• Roubo de talonário de cheques durante transporte 
+por empresa contratada pelo banco
+• Roubo no interior de ônibus de transporte coletivo
+• Fraudes e delitos praticados por terceiros no 
+âmbito de operações bancárias (súmula 479)
+• Roubo de veículo conduzido por manobrista de 
+restaurante (serviço de valet parking)
+• Roubo no interior de agência dos Correios na qual é 
+oferecido o serviço de banco postal 
+• Roubo em estação do metrô
+• Roubo 
+no 
+interior 
+de 
+estacionamento 
+de 
+supermercado ou shopping center
+• Arremesso de pedra, de fora de trem, causando 
+lesão em passageiros
+• Danos sofridos por passageiros de transporte 
+coletivo, em razão de acidente de trânsito
+• Bala perdida que atinge passageiro de ônibus
+
+WWW.G7JURIDICO.COM.BR
+BLOCO II
+
+WWW.G7JURIDICO.COM.BR
+▪
+Responsabilidade das concessionárias nos casos de assédio sexual 
+praticados no interior de veículos de transporte coletivo de passageiros
+➢Divergência no STJ:
+4ª Turma: vinha entendendo que não há responsabilidade da empresa de 
+transporte coletivo, pois o evento é considerado um caso fortuito externo – 
+estranho à atividade empresarial (REsp 1.748.295, j. 04.01.2019)
+3ª Turma: a ocorrência do assédio sexual guarda conexidade com os serviços 
+prestados pela empresa de transporte coletivo de passageiros, caracterizando, 
+assim, uma espécie de fortuito interno, que não afasta a responsabilidade da 
+fornecedora (REsp 1662551/SP, j. 15.05.2018). 
+ 
+
+WWW.G7JURIDICO.COM.BR
+Superação da divergência: 
+REsp nº 1833722 / SP, 2ª Seção, rel. Min. Raul Araújo, j. 
+03.12.2020.: uniformizou o entendimento da Corte ao afastar, por 
+maioria de votos (5x4), a responsabilidade da empresa 
+transportadora, sob o fundamento de que o assédio sexual no 
+interior de veículo de transporte coletivo de passageiros é 
+considerado um caso fortuito externo, estranho à atividade 
+empresarial. 
+
+WWW.G7JURIDICO.COM.BR
+▪Responsabilidade do profissional liberal
+CDC, Art. 14, § 4.°. A responsabilidade pessoal dos profissionais 
+liberais será apurada mediante a verificação de culpa.
+▪Noção de profissional liberal
+▪Responsabilidade “pessoal”
+▪Obrigação de resultado x obrigação de meio
+▪Cirurgia mista?
+▪Vício do serviço – responsabilidade é subjetiva?
+
+WWW.G7JURIDICO.COM.BR
+▪
+RESPONSABILIDADE DOS HOSPITAIS EM FACE DO ERRO COMETIDO 
+POR MÉDICO INTEGRANTE DO SEU CORPO CLÍNICO 
+Caso: médico integrante do corpo clínico de um hospital particular falha em  
+procedimento cirúrgico para tratamento de apendicite, causando danos à saúde 
+do paciente. O Hospital responde pelo erro do profissional médico? Qual o 
+regime jurídico aplicável ao médico e ao hospital?  
+➢Dois entendimentos:
+1º) Hospital: resp. objetiva direta (CDC, art. 14, caput)        Solidariedade                  
+       Médico: resp. subjetiva (CDC, art. 14, p. único)               (CDC, art. 34)
+
+WWW.G7JURIDICO.COM.BR
+2ª)  Hospital: resp. objetiva indireta (CC, art. 932, III)        Solidariedade 
+       Médico: resp. subjetiva (CDC, art. 14, p. único)     (CC, art. 942, p. único)          
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+        
+ 
+➢Jurisprudência do STJ? 
+❖Atenção: dano decorrente de falha no serviço hospitalar (ex.: 
+enfermagem, 
+instrumentação 
+cirúrgica, 
+higienização, 
+vigilância, 
+medicação, exames etc.): hospital responde com fundamento no artigo 
+14, caput, do CDC. 
+
+WWW.G7JURIDICO.COM.BR
+A responsabilidade das empresas de planos de saúde pelos 
+serviços prestados por médicos e hospitais credenciados (STJ)
+(i)
+se o contrato for fundado na livre escolha pelo beneficiário/segurado de médicos e 
+hospitais com reembolso das despesas no limite da apólice, conforme ocorre, em 
+regra, nos chamados seguros-saúde, não se poderá falar em responsabilidade da 
+seguradora pela má-prestação do serviço; a responsabilidade será direta do 
+médico e/ou hospital, se for o caso; 
+(ii)
+se o contrato é fundado na prestação de serviços médicos e hospitalares próprios 
+e/ou credenciados, no qual a operadora de plano de saúde mantém hospitais e 
+emprega médicos ou indica um rol de conveniados, não há como afastar sua 
+responsabilidade solidária e objetiva pela má-prestação do serviço (REsp 
+866.371/RS), com fundamento no artigo 14 do CDC.
+
+WWW.G7JURIDICO.COM.BR
+BLOCO III
+
+WWW.G7JURIDICO.COM.BR
+RESPONSABILIDADE POR VÍCIO DO 
+PRODUTO E DO SERVIÇO
+•
+Fato gerador: vício (aparente ou oculto) = descumprimento do dever de 
+qualidade adequação
+•
+Responsabilidade objetiva
+Art. 23. A ignorância do fornecedor sobre os vícios de qualidade por 
+inadequação dos produtos e serviços não o exime de responsabilidade.
+•
+Responsabilidade solidária (solidariedade legal – arts. 18 a 20)
+•
+Ônus da prova do vício (CPC, art. 331, I; CDC, art. 6º, VIII)
+•
+Dano intrínseco ao bem de consumo
+
+WWW.G7JURIDICO.COM.BR
+SOLIDARIEDADE - JURISRUDÊNCIA DO STJ
+▪o incorporador e o construtor - vícios e defeitos de construção 
+surgidos no empreendimento imobiliário
+▪a instituição financeira vinculada à montadora, a montadora e 
+a concessionária de veículos - vícios do veículo 
+▪as franqueadoras e os franqueados – vícios dos produtos e 
+serviços da franquia 
+▪A seguradora e a oficina indicada ou credenciada -  vícios dos 
+serviços executados no automóvel do consumidor
+
+WWW.G7JURIDICO.COM.BR
+▪
+Exceções à regra da solidariedade:
+1) no caso de fornecimento de produto in natura, sem identificação clara de seu 
+produtor (art. 18, § 5.º);  
+2) nos casos de vício de quantidade decorrente de produto pesado ou medido com 
+instrumento não aferido segundo os padrões oficiais (art. 19, § 2.º). 
+*Em ambos os casos, a responsabilidade será apenas do fornecedor imediato
+
+WWW.G7JURIDICO.COM.BR
+VÍCIO DE QUALIDADE DO PRODUTO
+Art. 18. Os fornecedores de produtos de consumo duráveis ou não duráveis 
+respondem solidariamente pelos vícios de qualidade ou quantidade que os 
+tornem impróprios ou inadequados ao consumo a que se destinam ou lhes 
+diminuam o valor, assim como por aqueles decorrentes da disparidade, com as 
+indicações constantes do recipiente, da embalagem, rotulagem ou mensagem 
+publicitária, respeitadas as variações decorrentes de sua natureza, podendo o 
+consumidor exigir a substituição das partes viciadas.
+•
+Fato gerador
+•
+Responsabilidade objetiva
+•
+Responsabilidade solidária
+
+WWW.G7JURIDICO.COM.BR
+Tipos de vícios
+a) Inadequação ou impropriedade* (ex.: smart tv com problema no wifi)
+b) Diminuição do valor (ex.: carro novo com falha nos vidros elétricos)
+c) Disparidade (ex.: bike anunciada com aro 29 e entregue com aro 26)
+• Impropriedade normativa: “Art. 18, §º6º. São impróprios ao consumo: I- os 
+produtos cujos prazos de validade estejam vencidos; II – os produtos 
+deteriorados, alterados, adulterados, avariados, falsificados, corrompidos, 
+fraudados, nocivos à vida ou à saúde, perigosos, ou ainda, aqueles em 
+desacordo com as normas regulamentares de fabricação, distribuição ou 
+apresentação; III – os produtos que, por qualquer motivo, se revelem 
+inadequados ao fim a que se destinam.
+✓Pontas de estoque?Produtos usados?
+
+WWW.G7JURIDICO.COM.BR
+▪
+Prazo para sanar o vício: 30 dias (art. 18, § 1º)
+✓Esse prazo é flexível? (7 a 180 dias) – e se for contrato de adesão? 
+Art. 18, §2º (...) Nos contratos de adesão, a cláusula de prazo deverá ser 
+convencionada em separado, por meio de manifestação expressa do consumidor. 
+✓Exige-se alguma formalidade para a reclamação?
+✓Sucessivas manifestações do mesmo vício, que extrapolem o prazo de 
+30 dias, autorizam o consumidor a exigir as alternativas reparatórias 
+do art. 18, § 1º? (STJ, Resp 1.684.132/CE, j. 02.10.2018). 
+
+WWW.G7JURIDICO.COM.BR
+✓Intermediação entre o consumidor e o serviço de assistência 
+técnica? 
+• Inicialmente: STJ, 3ª Turma, REsp 1.411.136/RS (j. 24.02.2015) 
+• Entendimento atual: STJ, 3ªTurma, REsp 1634851/RJ 
+(12.09.2017)
+❖Atenção: para todos os outros tipos de vício, não há prazo 
+para o fornecedor tentar saná-los
+
+WWW.G7JURIDICO.COM.BR
+BLOCO IV
+
+WWW.G7JURIDICO.COM.BR
+▪
+VÍCIO NÃO SANADO - ALTERNATIVAS REPARATÓRIAS (art. 18, § 1º):
+“Não sendo o vício sanado no prazo máximo de trinta dias, pode o consumidor 
+exigir, alternativamente e à sua escolha:”
+I - a substituição do produto por outro da mesma espécie, em perfeitas 
+condições de uso
+✓
+Mesma “espécie”?
+✓
+Precisa ser novo? (REsp 991.985/PR)
+✓
+E se não for possível a substituição do bem? (art. 18, § 4º)
+§ 4° (...) poderá haver substituição por outro de espécie, marca ou modelo 
+diversos, mediante complementação ou restituição de eventual diferença de 
+preço, sem prejuízo do disposto nos incisos II e III do § 1° deste artigo.
+
+WWW.G7JURIDICO.COM.BR
+II - a restituição imediata da quantia paga, monetariamente atualizada, sem 
+prejuízo de eventuais perdas e danos
+➢
+Perdas e danos: danos materiais ou morais que extrapolam os limites da 
+depreciação econômica do produto viciado 
+✓
+Só cabe para essa alternativa? 
+III - o abatimento proporcional do preço
+
+WWW.G7JURIDICO.COM.BR
+▪
+Utilização imediata das alternativas reparatórias (art. 18, § 3º)
+a)
+ a substituição das partes viciadas puder comprometer a 
+qualidade ou características do produto 
+b)
+ diminuir-lhe o valor
+c)
+ se tratar de produto essencial
+
+WWW.G7JURIDICO.COM.BR
+VÍCIO DE QUANTIDADE DO PRODUTO
+Art. 19. Os fornecedores respondem solidariamente pelos vícios de quantidade 
+do produto sempre que, respeitadas as variações decorrentes de sua natureza, 
+seu conteúdo líquido for inferior às indicações constantes do recipiente, da 
+embalagem, rotulagem ou de mensagem publicitária, podendo o consumidor 
+exigir, alternativamente e à sua escolha:
+✓Diminuição do volume do produto, sem informação clara? (REsp 
+1.364.915)
+✓Existe prazo para sanar o vício?
+
+WWW.G7JURIDICO.COM.BR
+▪
+Alternativas reparatórias (art. 19): 
+I - o abatimento proporcional do preço;
+II - complementação do peso ou medida;
+III - a substituição do produto por outro da mesma espécie, marca ou modelo, 
+sem os aludidos vícios*;
+IV - a restituição imediata da quantia paga, monetariamente atualizada, sem 
+prejuízo de eventuais perdas e danos.
+* Se impossível a substituição, aplica-se a mesma regra prevista para o vício 
+de qualidade (art. 18, § 4º), nos termos do art. 19, § 1º 
+
+WWW.G7JURIDICO.COM.BR
+VÍCIO DE QUALIDADE DO SERVIÇO
+Art. 20. O fornecedor de serviços responde pelos vícios de qualidade que os 
+tornem impróprios ao consumo ou lhes diminuam o valor, assim como por 
+aqueles decorrentes da disparidade com as indicações constantes da oferta ou 
+mensagem publicitária, podendo o consumidor exigir, alternativamente e à sua 
+escolha:
+✓Existe prazo para sanar o vício?
+✓Responsabilidade dos profissionais liberais é subjetiva?
+
+WWW.G7JURIDICO.COM.BR
+TIPOS DE VÍCIO DE QUALIDADE DO SERVIÇO
+a) Impropriedade (ex.: serviço de internet muito instável)
+b) Diminuição do valor (ex.: hotel com hall de entrada em 
+reforma) 
+c) Disparidade (ex.: serviço de bordo em aeronave 
+diferente do anunciado)
+
+WWW.G7JURIDICO.COM.BR
+▪
+Alternativas reparatórias (art. 20) 
+I - a reexecução dos serviços, sem custo adicional e quando cabível;*
+II - a restituição imediata da quantia paga, monetariamente atualizada, sem 
+prejuízo de eventuais perdas e danos;
+III - o abatimento proporcional do preço.
+*§ 1°. A reexecução dos serviços poderá ser confiada a terceiros devidamente 
+capacitados, por conta e risco do fornecedor.
+
+WWW.G7JURIDICO.COM.BR
+BLOCO V
+
+WWW.G7JURIDICO.COM.BR
+VÍCIO DE QUANTIDADE DO SERVIÇO 
+Definição
+Previsão legal
+Alternativas 
+Reparatórias 
+Prazo de 30 dias 
+para sanar o vício
+Disparidade 
+quantitativa entre 
+o serviço ofertado 
+e 
+o 
+serviço 
+executado
+Não há. Aplica-se, 
+analogicamente, o 
+disposto nos artigos 
+19 e 20, ambos do 
+CDC
+1) Abatimento 
+proporcional 
+do 
+preço
+2) Complementação do 
+serviço
+3) Restituição imediata 
+da quantia paga, mais 
+perdas e danos 
+Não há.
+
+WWW.G7JURIDICO.COM.BR
+▪
+SERVIÇOS PÚBLICOS 
+Art. 22. Os órgãos públicos, por si ou suas empresas, concessionárias, permissionárias ou 
+sob qualquer outra forma de empreendimento, são obrigados a fornecer serviços 
+adequados, eficientes, seguros e, quanto aos essenciais, contínuos.
+✓Serviço essencial? art. 10 da Lei 7.783/1989 (Lei da Greve), por analogia
+Art. 10 São considerados serviços ou atividades essenciais:
+I - tratamento e abastecimento de água; produção e distribuição de energia elétrica, gás e
+combustíveis;
+II - assistência médica e hospitalar;
+III - distribuição e comercialização de medicamentos e alimentos;
+IV - funerários;
+V - transporte coletivo;
+VI - captação e tratamento de esgoto e lixo;
+VII - telecomunicações; (...)
+
+WWW.G7JURIDICO.COM.BR
+Art. 11. Nos serviços ou atividades essenciais, os sindicatos, os empregadores e os
+trabalhadores ficam obrigados, de comum acordo, a garantir, durante a greve, a
+prestação dos serviços indispensáveis ao atendimento das necessidades inadiáveis da
+comunidade.
+Parágrafo único. São necessidades inadiáveis, da comunidade aquelas que, não
+atendidas, coloquem em perigo iminente a sobrevivência, a saúde ou a segurança da
+população.
+✓É possível a interrupção do serviço público essencial em caso de 
+inadimplemento do usuário? Dois entendimentos:
+1ª) Não: artigo 22 do CDC
+2ª) Sim: artigo 22 do CDC, c.c. o art. 6º, § 3º, II, da Lei 8.987/1995, e art. 6º, XVI, da 
+Lei 13.460/2017 (Defesa dos direitos do usuário dos serviços públicos).
+
+WWW.G7JURIDICO.COM.BR
+Lei 8.987/1995 (concessão e permissão de serviços  públicos)
+Art. 6º, § 3o Não se caracteriza como descontinuidade do serviço a sua interrupção em 
+situação de emergência ou após prévio aviso, quando: 
+(...) 
+II - por inadimplemento do usuário, considerado o interesse da coletividade.
+§ 4º A interrupção do serviço na hipótese prevista no inciso II do § 3º deste artigo não 
+poderá iniciar-se na sexta-feira, no sábado ou no domingo, nem em feriado ou no dia 
+anterior a feriado.
+(Incluído pela Lei nº 14.015, de 2020)
+
+WWW.G7JURIDICO.COM.BR
+Lei 13.460/2017 
+Defesa dos direitos do usuário dos serviços públicos
+Art. 6º. São direitos básicos do usuário:
+(...)
+XVI – comunicação prévia ao consumidor de que o serviço será desligado em 
+virtude de inadimplemento, bem como do dia a partir do qual será realizado o 
+desligamento, necessariamente durante horário comercial. (Incluído pela Lei nº 
+1.4015, de 2020)
+Parágrafo único. A taxa de religação de serviços não será devida se houver 
+descumprimento da exigência de notificação prévia ao consumidor prevista no 
+inciso XVI do caput deste artigo, o que ensejará a aplicação de multa à 
+concessionária, conforme regulamentação. (Incluído pela Lei nº 1.4015, de 2020)
+
+WWW.G7JURIDICO.COM.BR
+JURISPRUDÊNCIA DO STJ
+Administrativo. Energia elétrica. Corte. Falta de pagamento. 
+É lícito à concessionária interromper o fornecimento de 
+energia elétrica, se, após aviso prévio, o consumidor de 
+energia elétrica permanecer inadimplente no pagamento da 
+respectiva conta (L. 8.987/95, art. 6.º, § 3.º, II) (Resp 
+363.943/MG, 1ª Seção).
+
+WWW.G7JURIDICO.COM.BR
+▪
+Outro temas na jurisprudência do STJ:
+✓É possível o corte para cobrar dívidas antigas?
+✓E se o consumidor inadimplente for pessoa jurídica de direito público?
+✓É o possível o corte de energia de hospital particular inadimplente?
+✓E se houver riscos à integridade física do usuário em estado de 
+miserabilidade?
+
+WWW.G7JURIDICO.COM.BR
+✓Em caso de fraude no relógio medidor, é possível o corte do serviço? Se a dívida de 
+consumo por fraude no aparelho medidor atribuída ao consumidor é apurada em 
+observância aos princípios do contraditório e da ampla defesa – vale dizer, em 
+observância ao procedimento administrativo previsto pela ANEEL –, o STJ considera 
+legal o corte administrativo do fornecimento do serviço de energia elétrica, mediante 
+prévio aviso ao consumidor, pelo inadimplemento do consumo recuperado 
+correspondente ao período de 90 (noventa) dias anterior à constatação da fraude, 
+contanto que executado o corte em até 90 (noventa) dias após o vencimento do 
+débito, sem prejuízo do direito de a concessionária utilizar os meios judiciais 
+ordinários de cobrança da dívida, inclusive antecedente aos mencionados 90 
+(noventa) dias de retroação (REsp 1412433/RS, 1ª Seção, Rel. Min. Herman Benjamin, 
+j. 25.04.2018 (recurso repetitivo – Tema 699).
+
+WWW.G7JURIDICO.COM.BR
+                                                          
+                                             LANDOLFO ANDRADE
+        
+   @landolfoandrade 

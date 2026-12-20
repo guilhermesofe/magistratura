@@ -1,0 +1,1040 @@
+DIREITO FINANCEIRO
+ROBERTO BALDACCI
+Aula 03
+
+DIREITO FINANCEIRO
+RECEITAS PÚBLICAS e CRÉDITOS PÚBLICOS
+ROBERTO BALDACCI
+Para carreiras jurídicas
+
+RECEITA PÚBLICA — CONCEITO E DELIMITAÇÃO
+1.1 Sentido amplo
+Toda entrada de recursos financeiros nos cofres públicos, ainda que provisória ou compensatória.
+Exemplos: tributos, operações de crédito, cauções, depósitos e consignações.
+1.2 Sentido técnico-jurídico
+Receita pública, em sentido estrito, é o ingresso definitivo de recursos que:
+integra o patrimônio público;
+não gera obrigação de devolução equivalente.
+1.3 Distinção estrutural
+Receita ≠ ingresso.
+Receita: entrada definitiva.
+Ingresso: entrada provisória ou compensatória, sujeita a devolução, repasse ou baixa de passivo.
+Ponto de prova
+Nem toda entrada de caixa é receita pública em sentido técnico.
+WWW.G7JURIDICO.COM.BR
+
+LEITURA OBRIGATÓRIA — RECEITA PÚBLICA: CONCEITO E INGRESSO
+BASE CONSTITUCIONAL E LEGAL
+• CF, arts. 165, §5º; 167, I e IV; 70.
+• Lei nº 4.320/1964, arts. 3º, 11, 35, I, e 56.
+• LRF, arts. 1º, §1º; 11; 12; 13; 48 e 48-A.
+• CTN, arts. 3º, 4º e 97: receita tributária como espécie de 
+receita derivada.
+• CF, arts. 145, 149, 149-A e 156-A: espécies tributárias e 
+reforma do consumo.
+• Lei nº 12.527/2011: transparência e controle social da 
+arrecadação.
+JURISPRUDÊNCIA / SÚMULAS
+• Súmula 545/STF — distinção entre taxa e preço público.
+• SV 41/STF — serviço de iluminação pública não pode ser 
+remunerado por taxa.
+• SV 19/STF — taxa de coleta de lixo pode usar elementos 
+da base do IPTU.
+• ADI 2.238/STF — responsabilidade fiscal e dever de 
+gestão planejada e transparente.
+WWW.G7JURIDICO.COM.BR
+
+2. CLASSIFICAÇÕES DA RECEITA PÚBLICA
+2.1 Quanto à natureza da relação jurídica
+A) Receitas originárias
+Obtidas pelo Estado sem exercício de poder de império, em relação de coordenação com o 
+particular.
+Exemplos: aluguel de bem público, dividendos, exploração econômica de bens e serviços.
+B) Receitas derivadas
+Obtidas mediante poder de império, imposição legal ou exercício de autoridade pública.
+Exemplos: impostos, taxas, contribuições, multas administrativas e outras receitas sancionatórias.
+Correção técnica
+Receita derivada não é necessariamente tributária.
+Multas administrativas são receitas derivadas não tributárias.
+WWW.G7JURIDICO.COM.BR
+
+2.2 QUANTO À PREVISÃO ORÇAMENTÁRIA
+I — Receitas orçamentárias
+previstas ou incorporadas ao orçamento
+integram a execução orçamentária
+são classificadas por natureza da receita
+podem ser correntes ou de capital
+II — Ingressos extraorçamentários
+não integram a LOA como receita orçamentária
+não pertencem definitivamente ao Estado
+representam entradas compensatórias ou valores de terceiros
+Exemplos clássicos
+cauções, depósitos, consignações, retenções a recolher, garantias e outros valores restituíveis.
+Ponto de prova
+“Receita extraorçamentária” é expressão usada na prática, mas tecnicamente corresponde a 
+ingresso extraorçamentário.
+WWW.G7JURIDICO.COM.BR
+
+2.3 QUANTO À REGULARIDADE
+A) Receitas ordinárias
+Ingressos regulares, previsíveis e recorrentes.
+Exemplos: impostos, taxas, contribuições, receitas patrimoniais ordinárias e transferências correntes 
+recorrentes.
+B) Receitas extraordinárias
+Ingressos eventuais, excepcionais ou não recorrentes.
+Exemplos: doações extraordinárias, indenizações específicas, alienações ocasionais e receitas vinculadas a 
+situações excepcionais.
+Observação técnica
+A classificação ordinária/extraordinária é doutrinária e didática.
+Para a execução orçamentária, a classificação central é a natureza da receita, especialmente categoria 
+econômica, origem, espécie, desdobramentos e tipo.
+Ponto de prova
+Não confundir regularidade da receita com categoria econômica da Lei nº 4.320/1964.
+WWW.G7JURIDICO.COM.BR
+
+2.4 CATEGORIA ECONÔMICA DA RECEITA
+Base: Lei nº 4.320/1964, art. 11; MCASP/STN
+1) Receitas correntes
+Decorrem da atividade ordinária do Estado e, em regra, aumentam as disponibilidades públicas sem 
+alienação de ativo nem assunção de passivo financeiro equivalente.
+Exemplos
+tributos, contribuições, receita patrimonial, agropecuária, industrial, serviços, transferências correntes e 
+outras receitas correntes.
+2) Receitas de capital
+Decorrem de operações que alteram a estrutura patrimonial ou financeira do Estado: constituição de 
+dívida, alienação de bens, amortização de empréstimos concedidos ou transferências de capital.
+Correção técnica
+Receita de capital não é necessariamente “extraordinária” nem sempre ocorre uma única vez.
+WWW.G7JURIDICO.COM.BR
+
+2.4.1 RECEITAS CORRENTES — LEITURA LEGAL E DOUTRINÁRIA
+Pelo critério legal/contábil, as receitas correntes se organizam por origens, como:
+tributária
+contribuições
+patrimonial
+agropecuária
+industrial
+serviços
+transferências correntes
+outras receitas correntes
+Pelo critério doutrinário, podem ser:
+A) Originárias
+Exploração do patrimônio público ou atividade econômica estatal, sem imposição coercitiva.
+Exemplos: aluguel de imóvel público, royalties patrimoniais, dividendos de estatal.
+B) Derivadas
+Obtidas por imposição legal ou poder de império.
+Exemplos: impostos, taxas, contribuições e multas.
+WWW.G7JURIDICO.COM.BR
+
+RECEITAS CORRENTES DERIVADAS — PONTO FINO
+Conceito técnico
+São receitas obtidas mediante poder de império, autoridade pública ou imposição normativa ao 
+administrado.
+Exemplos tributários
+impostos
+taxas
+contribuições de melhoria
+contribuições especiais
+empréstimos compulsórios, quando instituídos
+Exemplos não tributários
+multas administrativas
+penalidades pecuniárias
+cobranças sancionatórias previstas em lei
+Correção importante
+Não é correto dizer que toda receita derivada independe de contraprestação direta.
+Taxas são derivadas, mas pressupõem serviço público específico e divisível ou exercício do poder de 
+polícia.
+Ponto de prova
+Coercitividade é o elemento decisivo da receita derivada.
+WWW.G7JURIDICO.COM.BR
+
+2.4.2 RECEITAS DE CAPITAL — ESTRUTURA
+Receitas de capital são ingressos orçamentários que, em regra, decorrem de:
+constituição de dívida
+conversão de bens em dinheiro
+recebimento de créditos anteriormente concedidos
+transferências destinadas a despesas de capital
+Principais origens
+1. Operações de crédito
+2. Alienação de bens
+3. Amortização de empréstimos
+4. Transferências de capital
+5. Outras receitas de capital
+Alienação de bens
+Venda de imóvel público, veículos, equipamentos ou participação societária.
+Ponto de prova
+Alienação de bem é receita de capital mesmo sem gerar dívida.
+WWW.G7JURIDICO.COM.BR
+
+AMORTIZAÇÃO DE EMPRÉSTIMOS E TRANSFERÊNCIAS DE CAPITAL
+A) Amortização de empréstimos
+Ingresso decorrente do retorno de valores anteriormente emprestados pelo Estado a terceiros.
+Exemplos
+União recebe parcela de financiamento concedido a Estado
+banco público recebe amortização de financiamento público
+Efeito técnico
+Não representa nova riqueza econômica; recompõe caixa e reduz crédito a receber.
+B) Transferências de capital
+Recursos recebidos de outro ente ou entidade para aplicação em despesa de capital.
+Exemplos
+repasse para obra pública
+transferência para aquisição de equipamento permanente
+convênio destinado a investimento
+Ponto de prova
+A destinação do recurso é decisiva nas transferências de capital.
+WWW.G7JURIDICO.COM.BR
+
+OPERAÇÕES DE CRÉDITO COMO RECEITA DE CAPITAL
+Conceito
+Ingressos decorrentes de empréstimos, financiamentos, emissão de títulos, abertura de crédito e 
+operações assemelhadas.
+Base: LRF, art. 29, III.
+Efeito patrimonial
+aumenta o ativo financeiro no ingresso
+aumenta simultaneamente o passivo público
+não gera enriquecimento líquido definitivo
+Exemplos
+empréstimo internacional, emissão de títulos públicos, financiamento de infraestrutura.
+Ponto de prova
+Operação de crédito é receita orçamentária de capital, mas não é receita primária para fins de 
+resultado fiscal.
+Conexão constitucional
+Regra de ouro: CF, art. 167, III.
+WWW.G7JURIDICO.COM.BR
+
+LEITURA OBRIGATÓRIA — CLASSIFICAÇÕES DA RECEITA PÚBLICA
+BASE CONSTITUCIONAL E LEGAL
+• Lei nº 4.320/1964, art. 11: receitas correntes e de capital.
+• Lei nº 4.320/1964, arts. 35, I; 39; 56; 57.
+• LRF, art. 29, III: operação de crédito.
+• CF, arts. 145, 148, 149 e 149-A: receitas derivadas 
+tributárias.
+• CF, arts. 157 a 162: repartição constitucional de receitas.
+• MCASP/STN: classificação por natureza da receita e 
+padronização nacional.
+JURISPRUDÊNCIA / SÚMULAS
+• Súmula 545/STF — preço público e taxa não se 
+confundem.
+• SV 41/STF — iluminação pública e impossibilidade de 
+taxa.
+• SV 19/STF — constitucionalidade de taxa de coleta de 
+lixo com base de cálculo própria.
+• ADI 2.238/STF — normas nacionais de responsabilidade 
+fiscal vinculam os entes.
+WWW.G7JURIDICO.COM.BR
+
+3. ESTÁGIOS DA RECEITA PÚBLICA
+Ciclo clássico da receita
+1. Previsão
+Estimativa da receita na elaboração da LOA.
+2. Lançamento
+Constituição ou formalização do crédito, quando juridicamente aplicável.
+Nem toda receita passa por lançamento.
+3. Arrecadação
+Entrega dos valores pelo contribuinte, devedor ou responsável ao agente arrecadador.
+4. Recolhimento
+Transferência dos valores arrecadados à conta do Tesouro ou unidade de caixa competente.
+Ponto de prova
+Previsão e arrecadação são etapas distintas: previsão não cria caixa; arrecadação realiza o 
+ingresso.
+WWW.G7JURIDICO.COM.BR
+
+3.1 PREVISÃO DA RECEITA
+Base: LRF, art. 12; CF, arts. 165 a 169
+Conceito
+Estimativa técnica dos ingressos que o ente espera arrecadar no exercício, formalizada na LOA e 
+em seus demonstrativos.
+A estimativa deve considerar
+normas técnicas e legais
+alterações legislativas
+variação de preços
+crescimento econômico
+fatores relevantes da arrecadação
+metodologia de cálculo e premissas utilizadas
+Demonstrativos exigidos
+A previsão deve vir acompanhada da evolução da receita nos 3 anos anteriores e da projeção para 
+os 2 exercícios seguintes.
+Efeitos jurídicos
+Serve de base para fixação da despesa, metas fiscais, programação financeira e eventual limitação 
+de empenho.
+WWW.G7JURIDICO.COM.BR
+
+3.2 LANÇAMENTO
+Conceito técnico
+Ato administrativo ou procedimento que verifica a ocorrência do fato gerador, identifica o sujeito passivo, 
+calcula o montante devido e formaliza o crédito.
+Núcleo tributário
+O lançamento é típico do Direito Tributário e aplica-se especialmente aos tributos.
+Ponto crítico
+Nem toda receita pública passa por lançamento.
+Receitas que ordinariamente não dependem de lançamento
+1. preços públicos e tarifas
+2. receitas patrimoniais contratuais
+3. operações de crédito
+4. transferências intergovernamentais
+5. amortização de empréstimos concedidos
+6. alienação de bens
+Ponto de prova
+Lançamento não é etapa universal da receita pública.
+WWW.G7JURIDICO.COM.BR
+
+3.3 ARRECADAÇÃO E 3.4 RECOLHIMENTO
+Arrecadação
+É o momento em que o devedor efetivamente entrega o valor ao agente arrecadador autorizado.
+Recolhimento
+É a transferência dos valores arrecadados ao Tesouro ou à unidade central de caixa do ente 
+público.
+Princípio da unidade de tesouraria
+Base: Lei nº 4.320/1964, art. 56.
+Veda fragmentação arbitrária de caixas e reforça controle, transparência e gestão centralizada.
+Atenção às vinculações
+Recursos vinculados, fundos especiais, RPPS e contas específicas podem exigir controle contábil 
+próprio, sem eliminar o princípio de unidade de tesouraria.
+Ponto de prova
+Vinculação da receita não significa caixa livre nem afasta prestação de contas.
+WWW.G7JURIDICO.COM.BR
+
+LEITURA OBRIGATÓRIA — ESTÁGIOS DA RECEITA PÚBLICA
+BASE CONSTITUCIONAL E LEGAL
+• Lei nº 4.320/1964, arts. 51 a 57: lançamento, arrecadação, 
+recolhimento e unidade de tesouraria.
+• Lei nº 4.320/1964, art. 35, I: regime orçamentário da 
+receita.
+• LRF, art. 12: previsão da receita e metodologia de 
+cálculo.
+• LRF, art. 13: metas bimestrais de arrecadação.
+• CTN, art. 142: lançamento tributário.
+• CTN, arts. 173 e 174: decadência e prescrição do crédito 
+tributário.
+JURISPRUDÊNCIA / SÚMULAS
+• Súmula 436/STJ — declaração do contribuinte constitui 
+o crédito tributário e dispensa lançamento formal.
+• Súmula 555/STJ — termo inicial da decadência no 
+lançamento de ofício.
+• Tema 163/STJ — declaração do débito e prescrição da 
+cobrança tributária.
+• Sem súmula específica sobre arrecadação e 
+recolhimento não tributários.
+WWW.G7JURIDICO.COM.BR
+
+4. RECEITA TRIBUTÁRIA E VINCULAÇÃO DE RECEITAS
+Enfoque financeiro
+O Direito Financeiro examina o tributo como fluxo de ingresso público e componente da receita 
+orçamentária.
+O Direito Tributário examina a relação jurídico-tributária.
+Vedação de vinculação de impostos
+Base: CF, art. 167, IV.
+Regra: é vedada a vinculação de receita de impostos a órgão, fundo ou despesa.
+Exceções constitucionais clássicas
+repartição constitucional de receitas
+saúde
+educação
+administração tributária
+prestação de garantias e contragarantias
+ARO e débitos com a União, nas hipóteses constitucionais
+Ponto de prova
+A vedação recai sobre impostos, não sobre taxas e contribuições.
+WWW.G7JURIDICO.COM.BR
+
+LEITURA OBRIGATÓRIA — RECEITA TRIBUTÁRIA E VINCULAÇÃO
+BASE CONSTITUCIONAL E LEGAL
+• CF, art. 167, IV: vedação de vinculação da receita de 
+impostos.
+• CF, arts. 157 a 162: repartição constitucional de receitas.
+• CF, arts. 198, §2º; 212; 212-A: vinculações de saúde, 
+educação e Fundeb.
+• CF, art. 37, XXII: recursos prioritários para administração 
+tributária.
+• CF, art. 150, §6º: benefício fiscal mediante lei específica.
+• LRF, arts. 11, 14 e 14-A: arrecadação, renúncia e benefício 
+fiscal.
+JURISPRUDÊNCIA / SÚMULAS
+• ADPF 854/STF — transparência material e 
+rastreabilidade da execução orçamentária.
+• ADI 2.238/STF — constitucionalidade estrutural da LRF e 
+limites nacionais.
+• Súmula 545/STF — distinção entre receita tributária e 
+preço público.
+• SV 41/STF — limite constitucional ao uso de taxa.
+WWW.G7JURIDICO.COM.BR
+
+6. FRUSTRAÇÃO DE RECEITA E CONTINGENCIAMENTO
+Conceito
+Frustração de receita ocorre quando a arrecadação projetada não se confirma e passa a haver 
+risco de descumprimento das metas fiscais.
+Consequência jurídica
+Limitação de empenho e movimentação financeira.
+Base: LRF, art. 9º; LDO do exercício.
+Regime atual
+A aferição é periódica e deve dialogar com:
+programação financeira — LRF, art. 8º
+metas fiscais da LDO
+Relatório de Avaliação de Receitas e Despesas
+Regime Fiscal Sustentável — LC nº 200/2023
+Ponto de prova
+Contingenciamento não é punição nem corte definitivo; é mecanismo de execução fiscal 
+responsável.
+WWW.G7JURIDICO.COM.BR
+
+LEITURA OBRIGATÓRIA — FRUSTRAÇÃO DE RECEITA E CONTINGENCIAMENTO
+BASE CONSTITUCIONAL E LEGAL
+• LRF, art. 8º: programação financeira e cronograma de 
+desembolso.
+• LRF, art. 9º: limitação de empenho e movimentação 
+financeira.
+• LRF, arts. 4º, 12, 13, 48 e 48-A: metas, previsão, 
+arrecadação e transparência.
+• CF, arts. 165 a 169: sistema orçamentário e 
+responsabilidade na execução.
+• LC nº 200/2023: regime fiscal sustentável e metas 
+fiscais.
+• Lei de Diretrizes Orçamentárias do exercício: critérios 
+de limitação e despesas ressalvadas.
+JURISPRUDÊNCIA / SÚMULAS
+• ADI 2.238/STF — regime constitucional da LRF e 
+limitação de empenho.
+• ADI 6.357/STF — flexibilização fiscal excepcional em 
+contexto extraordinário.
+• ADPF 854/STF — transparência e controle material do 
+orçamento.
+• Tema 698/STF — controle judicial responsável de 
+políticas públicas fundamentais.
+WWW.G7JURIDICO.COM.BR
+
+7. RECEITA CORRENTE LÍQUIDA — RCL
+Base: LRF, art. 2º, IV e §3º
+Conceito
+Soma das receitas correntes arrecadadas no mês de referência e nos 11 meses anteriores, 
+excluídas duplicidades e deduções legais.
+Deduções centrais
+transferências constitucionais obrigatórias
+contribuições dos servidores ao RPPS
+compensação financeira previdenciária
+deduções específicas previstas na LRF
+Atualização 2025
+A LC nº 214/2025 ajustou a RCL da União para deduzir valores transferidos aos Estados e ao DF 
+pelo fundo previsto no art. 159-A da CF.
+Usos principais
+Limites de pessoal, dívida consolidada, garantias, operações de crédito, ARO, emendas, metas 
+fiscais e demonstrativos fiscais.
+WWW.G7JURIDICO.COM.BR
+
+LEITURA OBRIGATÓRIA — RECEITA CORRENTE LÍQUIDA
+BASE CONSTITUCIONAL E LEGAL
+• LRF, art. 2º, IV e §3º: conceito e cálculo da RCL.
+• LRF, arts. 19 e 20: limites de despesa com pessoal.
+• LRF, arts. 29 a 31: dívida consolidada e operações de 
+crédito.
+• LRF, arts. 52 a 55: RREO, RGF e transparência fiscal.
+• CF, arts. 163, 165 a 169: normas gerais de finanças e 
+limites fiscais.
+• LC nº 214/2025: reflexos da reforma tributária e ajustes 
+na RCL da União.
+JURISPRUDÊNCIA / SÚMULAS
+• ADI 2.238/STF — parâmetros nacionais de 
+responsabilidade fiscal.
+• ADI 6.357/STF — flexibilizações fiscais exigem 
+fundamento excepcional.
+• ADPF 854/STF — controle, rastreabilidade e 
+transparência dos fluxos públicos.
+• Sem súmula específica do STF/STJ sobre cálculo da 
+RCL.
+WWW.G7JURIDICO.COM.BR
+
+8. RENÚNCIA DE RECEITA — LRF, ART. 14
+Atualização: LC nº 224/2025 e art. 113 do ADCT
+Conceito
+Medida que reduz potencial arrecadatório por benefício tributário, financeiro ou creditício.
+Espécies clássicas
+isenção, anistia, remissão, subsídio, crédito presumido, redução de base de cálculo, redução de alíquota e 
+outros tratamentos favorecidos.
+Atualização central
+O art. 14 passou a alcançar expressamente a concessão, ampliação e prorrogação de benefícios.
+Requisitos essenciais
+estimativa de impacto orçamentário-financeiro
+compatibilidade com a LDO
+consideração na estimativa de receita ou medidas de compensação
+Jurisprudência
+ADI 7.633/STF: o impacto fiscal deve ser demonstrado durante o processo legislativo, inclusive em 
+alterações substanciais.
+WWW.G7JURIDICO.COM.BR
+
+LEITURA OBRIGATÓRIA — RENÚNCIA DE RECEITA
+BASE CONSTITUCIONAL E LEGAL
+• LRF, art. 14: concessão, ampliação e prorrogação de 
+benefício fiscal.
+• LRF, art. 14-A: regime reforçado de benefícios fiscais.
+• ADCT, art. 113: estimativa de impacto em proposição 
+que gere despesa ou renúncia.
+• CF, art. 150, §6º: lei específica para subsídio, isenção, 
+redução de base e crédito presumido.
+• CF, art. 165, §6º: demonstrativo regionalizado do efeito 
+de benefícios fiscais.
+• LC nº 224/2025: redução, critérios e controle de 
+benefícios tributários, financeiros e creditícios.
+JURISPRUDÊNCIA / SÚMULAS
+• ADI 7.633/STF — impacto fiscal deve acompanhar o 
+processo legislativo e alterações substanciais.
+• ADI 2.238/STF — compatibilidade da LRF com a 
+Constituição.
+• ADPF 854/STF — transparência material do orçamento 
+e controle democrático.
+• Sem súmula vinculante específica sobre renúncia de 
+receita.
+WWW.G7JURIDICO.COM.BR
+
+9. EXCESSO DE ARRECADAÇÃO E SUPERÁVIT FINANCEIRO
+Base: Lei nº 4.320/1964, art. 43
+Excesso de arrecadação
+Diferença positiva entre a receita arrecadada e a prevista, considerada a tendência do exercício.
+Pode servir de fonte para créditos suplementares e especiais.
+Superávit financeiro
+Diferença positiva entre ativo financeiro e passivo financeiro, apurada no balanço patrimonial do exercício 
+anterior.
+Também pode servir de fonte para créditos adicionais.
+Expressão imprecisa
+“Excesso de receita” não é a categoria técnica principal. Em prova, prefira excesso de arrecadação.
+Limites
+comprovação técnica
+respeito às vinculações legais e constitucionais
+compatibilidade com metas fiscais e programação financeira
+Ponto de prova
+Recurso vinculado conserva sua destinação, mesmo quando usado como fonte de crédito adicional.
+WWW.G7JURIDICO.COM.BR
+
+LEITURA OBRIGATÓRIA — EXCESSO DE ARRECADAÇÃO E SUPERÁVIT FINANCEIRO
+BASE CONSTITUCIONAL E LEGAL
+• Lei nº 4.320/1964, art. 43: fontes para créditos 
+suplementares e especiais.
+• Lei nº 4.320/1964, arts. 40 a 46: créditos adicionais.
+• CF, art. 167, V: abertura de crédito sem autorização e 
+recursos correspondentes.
+• CF, art. 165, §8º: autorização para créditos 
+suplementares e operações de crédito na LOA.
+• LRF, arts. 8º e 9º: programação financeira e 
+compatibilidade com metas.
+• LRF, arts. 48 e 48-A: transparência dos dados de 
+execução.
+JURISPRUDÊNCIA / SÚMULAS
+• ADI 4.048/STF — controle judicial dos requisitos de 
+crédito extraordinário.
+• ADPF 854/STF — orçamento público exige 
+transparência material e rastreabilidade.
+• ADI 2.238/STF — disciplina fiscal nacional e 
+responsabilidade na execução.
+• Sem súmula específica do STF/STJ sobre excesso de 
+arrecadação ou superávit financeiro.
+WWW.G7JURIDICO.COM.BR
+
+DIREITO FINANCEIRO
+OPERAÇÕES DE CRÉDITO
+ROBERTO BALDACCI
+Para carreiras jurídicas
+
+OPERAÇÕES DE CRÉDITO, ENDIVIDAMENTO PÚBLICO E RESPONSABILIDADE FISCAL
+Tratamento Sistemático, Atualizado e Orientado para Provas
+Eixos da aula
+• conceito amplo de operação de crédito — LRF, art. 29, III
+• distinção entre operação de crédito, dívida, ARO, restos a pagar e precatórios
+• regra de ouro — CF, art. 167, III
+• limites do Senado Federal — CF, art. 52
+• vedações e operações equiparadas — LRF, arts. 35 a 38
+• atualizações de 2025/2026: Propag, precatórios e refinanciamento municipal
+WWW.G7JURIDICO.COM.BR
+
+1. CONCEITO DE OPERAÇÃO DE CRÉDITO
+Operação de crédito é o principal instrumento jurídico-financeiro de endividamento estatal.
+Por meio dela, o Estado obtém disponibilidade financeira atual mediante assunção de obrigação 
+futura de pagamento.
+Definição normativa — LRF, art. 29, III
+Compromisso financeiro assumido em razão de:
+• mútuo
+• abertura de crédito
+• emissão e aceite de título
+• aquisição financiada de bens
+• recebimento antecipado de valores
+• arrendamento mercantil
+• outras operações assemelhadas
+Ponto de prova
+A LRF adota conceito amplo: importa a realidade econômica da operação, não apenas o nome 
+contratual utilizado.
+WWW.G7JURIDICO.COM.BR
+
+1.1 CONCEITO MATERIAL E FUNÇÃO ANTIFRAUDE
+A LRF trabalha com conceito material, funcional e antifraude.
+Isso impede que o ente público disfarce endividamento por meio de contratos com outra 
+nomenclatura.
+Critério decisivo
+Sempre que houver:
+• ingresso ou disponibilidade financeira atual;
+• obrigação futura de restituição, pagamento ou assunção de passivo;
+• efeito econômico equivalente a financiamento;
+haverá operação de crédito ou operação equiparada, ainda que o contrato seja chamado de 
+cessão, antecipação, arrendamento, prestação de serviços ou aquisição financiada.
+Base de controle
+LRF, arts. 29, III, 32, 35, 37 e 38.
+Ponto crítico
+O regime jurídico busca impedir endividamento oculto e pedaladas fiscais.
+WWW.G7JURIDICO.COM.BR
+
+LEITURA OBRIGATÓRIA — CONCEITO DE OPERAÇÃO DE CRÉDITO
+BASE CONSTITUCIONAL E LEGAL
+• LRF, art. 29, III: conceito amplo de operação de crédito.
+• LRF, arts. 32, 35, 37 e 38: controle, vedações, 
+equiparações e ARO.
+• CF, art. 163: normas gerais de finanças públicas, dívida e 
+concessão de garantias.
+• CF, art. 167, III: regra de ouro.
+• Lei nº 4.320/1964, arts. 11 e 12: receita de capital e despesa 
+de capital.
+• Resoluções do Senado Federal sobre limites, condições 
+e endividamento.
+JURISPRUDÊNCIA / SÚMULAS
+• ADI 2.238/STF — LRF como parâmetro nacional de 
+disciplina fiscal.
+• ADI 4.048/STF — controle constitucional de créditos 
+extraordinários e requisitos materiais.
+• ADPF 854/STF — transparência material e 
+rastreabilidade de recursos públicos.
+• Sem súmula específica do STF/STJ sobre conceito de 
+operação de crédito.
+WWW.G7JURIDICO.COM.BR
+
+2. NATUREZA JURÍDICA DAS OPERAÇÕES DE CRÉDITO
+As operações de crédito possuem natureza simultaneamente:
+I — financeira
+Instrumento de captação de recursos e gestão de liquidez.
+II — orçamentária
+Receita orçamentária de capital, quando regularmente prevista ou incorporada ao orçamento.
+III — patrimonial
+Aumenta o ativo financeiro, mas também gera ou aumenta passivo.
+IV — fiscal
+Afeta dívida, resultado nominal, metas fiscais, garantias, limites e sustentabilidade intertemporal.
+Ponto de prova
+Operação de crédito não é “dinheiro livre”: é ingresso condicionado a responsabilidade futura.
+WWW.G7JURIDICO.COM.BR
+
+2.1 NATUREZA FINANCEIRA
+Sob perspectiva financeira, a operação de crédito permite ao Estado antecipar disponibilidade de 
+caixa.
+Funções legítimas
+• financiamento de investimentos
+• expansão de infraestrutura
+• refinanciamento ou reorganização da dívida
+• gestão de crises e insuficiências temporárias, nas hipóteses legais
+• equalização federativa, quando prevista em regime especial
+Limite estrutural
+Endividamento não pode substituir planejamento, arrecadação regular ou disciplina fiscal.
+Conexão com a LRF
+A responsabilidade na gestão fiscal pressupõe ação planejada e transparente, com prevenção de 
+riscos e correção de desvios capazes de afetar o equilíbrio das contas públicas.
+WWW.G7JURIDICO.COM.BR
+
+2.2 NATUREZA ORÇAMENTÁRIA
+Operações de crédito são classificadas como receitas de capital.
+Base: Lei nº 4.320/1964 e LRF, art. 29, III.
+Atenção de prova
+Operação de crédito:
+• pode ser receita orçamentária;
+• é receita de capital;
+• não é receita definitiva em sentido patrimonial;
+• não é receita primária para fins de resultado fiscal.
+Regra de ouro — CF, art. 167, III
+As operações de crédito não podem exceder as despesas de capital, salvo autorização legislativa 
+específica, por maioria absoluta.
+Ponto crítico
+Ingresso por dívida financia o Estado, mas cria obrigação futura.
+WWW.G7JURIDICO.COM.BR
+
+2.3 NATUREZA PATRIMONIAL E FISCAL
+Natureza patrimonial
+• aumenta disponibilidades financeiras;
+• cria ou aumenta passivo;
+• não gera aumento patrimonial líquido definitivo.
+Natureza fiscal
+Impacta diretamente:
+• dívida consolidada e mobiliária;
+• resultado nominal;
+• metas fiscais;
+• garantias e contragarantias;
+• capacidade futura de investimento;
+• limites da LRF e do Senado Federal.
+Atualização 2025
+A LC nº 214/2025 alterou a RCL da União ao incluir dedução relacionada ao fundo do art. 159-A da 
+CF, com reflexos em limites fiscais calculados sobre a RCL.
+WWW.G7JURIDICO.COM.BR
+
+LEITURA OBRIGATÓRIA — NATUREZA FINANCEIRA, ORÇAMENTÁRIA E FISCAL
+BASE CONSTITUCIONAL E LEGAL
+• CF, arts. 165 a 169: sistema orçamentário e execução 
+responsável.
+• CF, art. 167, III, V e X: regra de ouro, créditos adicionais e 
+transferência voluntária.
+• Lei nº 4.320/1964, arts. 11, 35, 40 a 46: receita, exercício 
+financeiro e créditos.
+• LRF, arts. 1º, §1º; 4º; 8º; 9º; 29 a 31; 32.
+• LRF, arts. 52 a 55: RREO, RGF e transparência fiscal.
+• LC nº 200/2023: regime fiscal sustentável e metas fiscais.
+JURISPRUDÊNCIA / SÚMULAS
+• ADI 2.238/STF — constitucionalidade estrutural da LRF e 
+responsabilidade fiscal.
+• ADI 6.357/STF — flexibilização fiscal apenas em contexto 
+excepcional e fundamentado.
+• ADPF 854/STF — juridicidade, transparência e controle 
+do orçamento.
+• Tema 698/STF — intervenção judicial em políticas 
+públicas com deferência institucional.
+WWW.G7JURIDICO.COM.BR
+
+3. OPERAÇÃO DE CRÉDITO × DÍVIDA PÚBLICA
+Distinção essencial
+I — operação de crédito é o negócio jurídico ou mecanismo que gera endividamento;
+II — dívida pública é o conjunto de obrigações financeiras já constituídas pelo Estado.
+Relação lógica
+Operação de crédito = causa possível.
+Dívida pública = consequência patrimonial.
+Nem toda dívida decorre de operação de crédito.
+Exemplos:
+• precatórios
+• passivos judiciais
+• parcelamentos
+• obrigações previdenciárias
+• restos a pagar
+• reconhecimentos formais de passivo
+Ponto de prova
+Toda operação de crédito regular tende a gerar dívida; mas nem toda dívida pública nasce de 
+operação de crédito.
+WWW.G7JURIDICO.COM.BR
+
+3.2 OPERAÇÃO DE CRÉDITO × ARO
+A Antecipação de Receita Orçamentária — ARO — é espécie especial de operação de crédito.
+Finalidade exclusiva
+Atender insuficiência temporária de caixa durante o próprio exercício financeiro.
+Diferença central
+Operação de crédito comum pode financiar investimento, infraestrutura ou refinanciamento.
+ARO não financia investimento: apenas resolve desequilíbrio momentâneo de liquidez.
+Base normativa
+LRF, art. 38.
+Ponto de prova
+ARO é operação de crédito, mas possui regime mais restritivo, prazo curto e vedações próprias.
+WWW.G7JURIDICO.COM.BR
+
+3.3 OPERAÇÃO DE CRÉDITO × RESTOS A PAGAR
+Restos a pagar não constituem operação de crédito.
+Conceito
+São despesas empenhadas e não pagas até 31 de dezembro.
+Classificação
+Integram a dívida flutuante e podem ser:
+• processados — despesa liquidada;
+• não processados — despesa ainda não liquidada.
+Risco fiscal
+Embora não sejam operação de crédito, restos a pagar excessivos podem indicar endividamento 
+oculto ou financiamento indireto do exercício seguinte.
+Ponto de prova
+LRF, art. 42: no final de mandato, não se pode contrair obrigação sem capacidade de pagamento 
+ou disponibilidade de caixa suficiente.
+WWW.G7JURIDICO.COM.BR
+
+3.4 OPERAÇÃO DE CRÉDITO × PRECATÓRIOS
+Precatórios não são operações de crédito.
+Conceito
+Requisições de pagamento decorrentes de condenação judicial definitiva contra a Fazenda 
+Pública.
+Base: CF, art. 100.
+Efeitos financeiros
+• impactam caixa;
+• afetam sustentabilidade fiscal;
+• exigem previsão e programação orçamentária;
+• podem representar passivo estrutural relevante.
+Atualização indispensável
+A EC nº 136/2025 reformulou o regime de precatórios, criou limites para entes subnacionais e 
+alterou critérios de atualização.
+Ponto de prova
+Precatório é dívida judicial: não é operação de crédito.
+WWW.G7JURIDICO.COM.BR
+
+LEITURA OBRIGATÓRIA — DÍVIDA, ARO, RESTOS A PAGAR E PRECATÓRIOS
+BASE CONSTITUCIONAL E LEGAL
+• CF, art. 100: regime constitucional de precatórios e RPVs.
+• CF, art. 167, III: regra de ouro e limite para dívida nova.
+• LRF, arts. 29, I a IV; 30; 31; 38; 42: dívida, ARO e final de 
+mandato.
+• Lei nº 4.320/1964, arts. 36 e 92: restos a pagar e dívida 
+flutuante.
+• Lei nº 4.320/1964, arts. 58 a 64: empenho, liquidação e 
+pagamento.
+• EC nº 136/2025: atualização constitucional do regime de 
+precatórios.
+JURISPRUDÊNCIA / SÚMULAS
+• ADI 2.238/STF — parâmetros nacionais da LRF sobre 
+dívida e responsabilidade.
+• Súmula Vinculante 17/STF — precatório e juros no 
+período constitucional de pagamento.
+• Tema 96/STF — incidência de juros em precatórios 
+complementares/suplementares.
+• ADPF 854/STF — rastreabilidade e controle da execução 
+orçamentária.
+WWW.G7JURIDICO.COM.BR
+
+4. CLASSIFICAÇÕES DAS OPERAÇÕES DE CRÉDITO
+4.1 Quanto à forma jurídica
+A) Operações contratuais
+Decorrem de contratos de empréstimo, financiamento ou instrumentos assemelhados.
+Exemplos: financiamento bancário, empréstimo internacional, contrato com organismo 
+multilateral.
+B) Operações mobiliárias
+Decorrem da emissão de títulos públicos.
+Exemplo: títulos da dívida pública.
+C) Operações equiparadas
+A LRF equipara determinados negócios ao endividamento para impedir fraude fiscal.
+Exemplos: arrendamento mercantil, aquisição financiada de bens, antecipação de valores e 
+operações assemelhadas.
+Ponto crítico
+Forma jurídica não prevalece sobre substância econômica.
+WWW.G7JURIDICO.COM.BR
+
+4.2 QUANTO À ORIGEM
+As operações podem ser internas ou externas.
+Operações internas
+Contratadas no mercado nacional ou perante instituições financeiras nacionais, observados 
+limites, autorizações e condições legais.
+Operações externas
+Contratadas perante:
+• organismos internacionais
+• governos estrangeiros
+• instituições financeiras internacionais
+• mercado externo
+Exemplos
+BID, Banco Mundial, CAF e outros organismos multilaterais.
+Competência do Senado Federal
+Cabe ao Senado autorizar operações externas de natureza financeira de interesse da União, 
+Estados, DF, Municípios, territórios, autarquias e demais entidades controladas pelo Poder 
+Público Federal.
+WWW.G7JURIDICO.COM.BR
+
+4.3 QUANTO AO PRAZO E À FINALIDADE
+Quanto ao prazo
+• curto prazo — obrigações de liquidez imediata ou inferior a 12 meses, conforme o regime 
+aplicável;
+• longo prazo — obrigações superiores a 12 meses, com impacto sobre dívida consolidada.
+Quanto à finalidade
+As operações podem destinar-se:
+1. a investimento;
+2. a refinanciamento da dívida;
+3. à gestão temporária de caixa — ARO;
+4. à reorganização fiscal;
+5. a programas especiais de ajuste ou equalização federativa.
+Ponto de prova
+A finalidade condiciona o regime jurídico: ARO, refinanciamento e investimento não seguem 
+exatamente as mesmas regras.
+WWW.G7JURIDICO.COM.BR
+
+LEITURA OBRIGATÓRIA — CLASSIFICAÇÕES DAS OPERAÇÕES DE CRÉDITO
+BASE CONSTITUCIONAL E LEGAL
+• LRF, art. 29, III: operações contratuais, mobiliárias e 
+assemelhadas.
+• LRF, arts. 32 e 37: verificação prévia e operações 
+equiparadas.
+• CF, art. 52, V a IX: competência do Senado em dívida e 
+operações externas.
+• CF, art. 167, III: regra de ouro.
+• Lei nº 4.320/1964, art. 11: operações de crédito como 
+receitas de capital.
+• Resoluções do Senado Federal nº 40/2001 e nº 43/2001: 
+dívida consolidada e operações de crédito.
+JURISPRUDÊNCIA / SÚMULAS
+• ADI 2.238/STF — LRF e validade de parâmetros nacionais 
+de controle fiscal.
+• ADI 4.048/STF — substância constitucional do regime 
+de créditos e limites orçamentários.
+• ADPF 854/STF — transparência e rastreabilidade como 
+exigências constitucionais.
+• Sem súmula específica do STF/STJ sobre classificação 
+das operações de crédito.
+WWW.G7JURIDICO.COM.BR
+
+5. OPERAÇÕES DE CRÉDITO ORÇAMENTÁRIAS
+Ingressam no orçamento como receitas de capital e financiam despesas públicas autorizadas.
+Exemplos típicos
+• infraestrutura
+• saneamento
+• mobilidade urbana
+• hospitais e equipamentos públicos
+• refinanciamento da dívida, quando autorizado
+Controles obrigatórios
+• regra de ouro — CF, art. 167, III
+• limites e condições do Senado
+• autorização legislativa
+• verificação do Ministério da Fazenda/STN
+• LRF, arts. 32, 35, 37 e 38
+• metas fiscais e transparência
+Ponto de prova
+Autorização orçamentária não dispensa os demais controles fiscais.
+WWW.G7JURIDICO.COM.BR
+
+5.1 CONTRATAÇÃO, GARANTIAS E EXTINÇÃO
+Operações contratuais
+Formalizadas por instrumento jurídico próprio, com prazo, encargos, garantias e condições de 
+pagamento.
+Regime jurídico
+Não são contratos privados comuns. Submetem-se a direito financeiro, LRF, normas do Senado, 
+controle do Tesouro, controle externo e transparência.
+Garantias
+Podem exigir garantia da União e contragarantia do ente beneficiado, quando cabível.
+Extinção ou modificação
+• pagamento ou amortização
+• resgate
+• conversão
+• refinanciamento
+• consolidação ou renegociação
+• novação, quando admitida
+Ponto crítico
+Repúdio unilateral da dívida não é forma ordinária em Estado de Direito.
+WWW.G7JURIDICO.COM.BR
+
+LEITURA OBRIGATÓRIA — CONTRATAÇÃO, GARANTIAS E EXTINÇÃO
+BASE CONSTITUCIONAL E LEGAL
+• LRF, art. 32: condições para contratação e verificação 
+pelo Ministério da Fazenda/STN.
+• LRF, arts. 29 a 31: dívida, dívida consolidada e 
+recondução a limites.
+• LRF, art. 40: concessão de garantias e contragarantias.
+• CF, art. 52, V, VII, VIII e IX: autorização e limites do 
+Senado.
+• CF, art. 167, III: regra de ouro.
+• Lei nº 14.133/2021, quando houver contratação 
+instrumental associada a projetos financiados.
+JURISPRUDÊNCIA / SÚMULAS
+• ADI 2.238/STF — LRF como regime nacional de 
+prudência fiscal.
+• ADI 6.357/STF — exceções fiscais exigem base 
+constitucional e motivação.
+• ADPF 854/STF — publicidade, transparência e 
+rastreabilidade na execução de recursos.
+• Sem súmula específica do STF/STJ sobre garantias em 
+operações de crédito subnacionais.
+WWW.G7JURIDICO.COM.BR
+
+6. ARO — ANTECIPAÇÃO DE RECEITA ORÇAMENTÁRIA
+Base: LRF, art. 38.
+Finalidade
+Atender insuficiência temporária de caixa durante o exercício financeiro.
+Regras centrais
+• só pode ser contratada a partir do 10º dia do início do exercício;
+• deve ser liquidada, com juros e encargos, até 10 de dezembro;
+• não pode ser contratada se houver ARO anterior não integralmente resgatada;
+• é vedada no último ano de mandato do Presidente, Governador ou Prefeito.
+Vedação de desvio de finalidade
+ARO não serve para investimento, expansão permanente de gasto ou financiamento estrutural.
+Ponto de prova
+ARO = operação de crédito excepcional, transitória e de curtíssimo prazo.
+WWW.G7JURIDICO.COM.BR
+
+LEITURA OBRIGATÓRIA — ARO
+BASE CONSTITUCIONAL E LEGAL
+• LRF, art. 38: Antecipação de Receita Orçamentária.
+• CF, art. 167, III e IV: regra de ouro e vinculações.
+• CF, art. 167, X: transferência voluntária para pagamento 
+de pessoal, na forma constitucional.
+• Lei nº 4.320/1964, arts. 3º, 11 e 35: orçamento, receita e 
+exercício financeiro.
+• LRF, arts. 8º e 9º: programação financeira e limitação de 
+empenho.
+• Resolução do Senado Federal nº 43/2001: condições para 
+operações de crédito e ARO.
+JURISPRUDÊNCIA / SÚMULAS
+• ADI 2.238/STF — LRF e controle nacional de 
+endividamento.
+• ADI 4.048/STF — controle de requisitos constitucionais 
+em matéria orçamentária excepcional.
+• ADPF 854/STF — rastreabilidade e transparência na 
+execução fiscal.
+• Sem súmula específica do STF/STJ sobre ARO.
+WWW.G7JURIDICO.COM.BR
+
+7. CRÉDITOS ADICIONAIS NÃO SÃO OPERAÇÕES DE CRÉDITO
+Correção técnica indispensável
+Crédito adicional é autorização orçamentária para despesa não computada ou insuficientemente 
+dotada na LOA.
+Não é captação de recursos.
+Base: Lei nº 4.320/1964, arts. 40 a 46.
+Tipos
+• suplementares — reforçam dotação já existente;
+• especiais — criam dotação para despesa sem crédito específico;
+• extraordinários — atendem despesas imprevisíveis e urgentes, como guerra, comoção interna 
+ou calamidade pública.
+Fontes de abertura
+Podem usar superávit financeiro, excesso de arrecadação, anulação de dotações ou operações de 
+crédito autorizadas.
+Ponto de prova
+Operação de crédito pode ser fonte de crédito adicional, mas não se confunde com o crédito 
+adicional.
+WWW.G7JURIDICO.COM.BR
+
+LEITURA OBRIGATÓRIA — CRÉDITOS ADICIONAIS E OPERAÇÕES DE CRÉDITO
+BASE CONSTITUCIONAL E LEGAL
+• Lei nº 4.320/1964, arts. 40 a 46: créditos suplementares, 
+especiais e extraordinários.
+• Lei nº 4.320/1964, art. 43: fontes para abertura de 
+créditos adicionais.
+• CF, art. 165, §8º: autorização na LOA para créditos 
+suplementares e operações de crédito.
+• CF, art. 167, V: vedação a crédito sem autorização e sem 
+recursos correspondentes.
+• CF, art. 167, §3º: crédito extraordinário para despesas 
+imprevisíveis e urgentes.
+• LRF, arts. 8º, 9º e 32: execução, contingenciamento e 
+operação de crédito como fonte.
+JURISPRUDÊNCIA / SÚMULAS
+• ADI 4.048/STF — MP de crédito extraordinário exige 
+relevância, urgência e imprevisibilidade.
+• ADI 4.049/STF — reforço do controle dos pressupostos 
+de crédito extraordinário.
+• ADPF 854/STF — transparência material da execução 
+orçamentária.
+• ADI 2.238/STF — responsabilidade fiscal como 
+parâmetro de validade da execução.
+WWW.G7JURIDICO.COM.BR
+
+8. LIMITES DO SENADO E ATUALIZAÇÕES 2025/2026
+Competência constitucional — CF, art. 52
+• autorizar operações externas;
+• fixar limites da dívida consolidada;
+• estabelecer limites e condições para operações de crédito;
+• disciplinar garantias;
+• fixar limites da dívida mobiliária de Estados, DF e Municípios.
+Limites gerais atuais
+Estados e DF: até 200% da RCL.
+Municípios: até 120% da RCL.
+Atualizações relevantes
+• LC nº 212/2025: Propag, alteração do art. 35 da LRF e criação do art. 41-A.
+• EC nº 136/2025: novo regime de precatórios e dívidas federativas.
+• Decreto nº 13.080/2026: parcelamento especial de dívidas municipais com a União.
+Ponto de prova
+Endividamento é instrumento legítimo, mas juridicamente condicionado.
+WWW.G7JURIDICO.COM.BR
+
+LEITURA OBRIGATÓRIA — LIMITES DO SENADO E ATUALIZAÇÕES
+BASE CONSTITUCIONAL E LEGAL
+• CF, art. 52, V a IX: autorizações, limites e condições de 
+dívida e crédito.
+• CF, art. 163: normas gerais sobre dívida pública e 
+operações de crédito.
+• LRF, arts. 29 a 35: dívida, operações, limites e vedações 
+intergovernamentais.
+• LRF, arts. 40 a 42: garantias, disponibilidade de caixa e 
+final de mandato.
+• Resolução do Senado Federal nº 40/2001: limites da 
+dívida consolidada líquida.
+• Resolução do Senado Federal nº 43/2001: operações de 
+crédito interno e externo.
+JURISPRUDÊNCIA / SÚMULAS
+• ADI 2.238/STF — LRF e sistema nacional de 
+responsabilidade fiscal.
+• ADI 6.357/STF — medidas fiscais excepcionais não 
+eliminam dever de motivação.
+• ADPF 854/STF — controle democrático e rastreabilidade 
+do orçamento.
+• Tema 698/STF — judicialização com deferência e análise 
+de impactos sistêmicos.
+WWW.G7JURIDICO.COM.BR

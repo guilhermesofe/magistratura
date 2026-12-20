@@ -1,0 +1,647 @@
+DIREITO PROCESSUAL PENAL - RENATO BRASILEIRO DE LIMA
+Aula 11
+
+www.g7juridico.com.br
+COMPETÊNCIA
+CRIMINAL
+
+www.g7juridico.com.br
+1. MECANISMOS DE SOLUÇÃO DE CONFLITOS.
+
+www.g7juridico.com.br
+1.1. Autotutela.
+
+www.g7juridico.com.br
+CP
+Art. 345 - Fazer justiça pelas próprias mãos, para 
+satisfazer pretensão, embora legítima, salvo 
+quando a lei o permite:
+Pena - detenção, de quinze dias a um mês, ou 
+multa, além da pena correspondente à violência.
+Parágrafo único - Se não há emprego de violência, 
+somente se procede mediante queixa.
+
+www.g7juridico.com.br
+CP
+Legítima defesa
+Art. 25 - Entende-se em legítima defesa quem, 
+usando moderadamente dos meios necessários, 
+repele injusta agressão, atual ou iminente, a 
+direito seu ou de outrem.(Redação dada pela Lei 
+nº 7.209, de 11.7.1984)
+
+www.g7juridico.com.br
+CPP
+Art. 301.  Qualquer do povo poderá e as 
+autoridades policiais e seus agentes deverão 
+prender quem quer que seja encontrado em 
+flagrante delito.
+
+www.g7juridico.com.br
+1.2. Autocomposição.
+
+www.g7juridico.com.br
+1.3. Jurisdição.
+
+www.g7juridico.com.br
+Conceito: trata-se de uma das funções do Estado, exercida 
+precipuamente pelo Poder Judiciário, por meio da qual o 
+direito objetivo é aplicado à solução de determinada 
+demanda;
+
+www.g7juridico.com.br
+2. Princípio do juiz natural.
+
+www.g7juridico.com.br
+CF/88
+Art. 5º (...)
+(...)
+XXXVII - não haverá juízo ou tribunal de exceção;
+(...)
+
+www.g7juridico.com.br
+CF/88
+Art. 5º (...)
+(...)
+LIII - ninguém será processado nem sentenciado senão 
+pela autoridade competente;
+(...)
+
+www.g7juridico.com.br
+3. COMPETÊNCIA.
+
+www.g7juridico.com.br
+3.1. Conceito.
+É a medida e o limite da jurisdição, dentro dos 
+quais o órgão jurisdicional poderá aplicar o direito 
+objetivo ao caso concreto.
+
+www.g7juridico.com.br
+3.1. Espécies de Competência.
+
+www.g7juridico.com.br
+a) “Ratione materiae”:
+
+www.g7juridico.com.br
+b) Ratione personae (funcionae); 
+
+www.g7juridico.com.br
+c) “Ratione loci”: 
+
+www.g7juridico.com.br
+d) Competência Funcional: a competência é fixada 
+conforme a função que cada um dos vários órgãos 
+jurisdicionais exerce em um processo;
+
+www.g7juridico.com.br
+d.1. Competência funcional por fase do processo: 
+um 
+órgão 
+jurisdicional 
+diferente 
+exerce 
+a 
+competência de acordo com a fase do processo;
+
+www.g7juridico.com.br
+d.2. Competência Funcional por objeto do juízo: 
+cada órgão jurisdicional exerce a competência 
+sobre determinadas questões a serem decididas 
+no processo;
+
+www.g7juridico.com.br
+d.3. Competência funcional por grau de jurisdição: 
+divide a competência entre órgãos jurisdicionais 
+superiores e inferiores;
+
+www.g7juridico.com.br
+d.4. Competência funcional horizontal: não há 
+hierarquia entre os órgãos jurisdicionais;
+
+www.g7juridico.com.br
+d.5. Competência funcional vertical: há hierarquia 
+entre os órgãos jurisdicionais;
+
+www.g7juridico.com.br
+e. Competência absoluta e relativa; 
+
+www.g7juridico.com.br
+COMPETÊNCIA ABSOLUTA
+COMPETÊNCIA RELATIVA
+1. Regra de competência criada 
+com base no interesse público; 
+1. Regra de competência criada 
+com 
+base 
+no 
+interesse 
+preponderante das partes;
+2. 
+A 
+regra 
+de 
+competência 
+absoluta 
+não 
+pode 
+ser 
+modificada, ou seja, cuida-se de 
+competência improrrogável ou 
+imodificável; 
+2. 
+A 
+regra 
+de 
+competência 
+relativa pode ser modificada, ou 
+seja, cuida-se de competência 
+prorrogável ou derrogável; 
+
+www.g7juridico.com.br
+INCOMPETÊNCIA ABSOLUTA
+INCOMPETÊNCIA RELATIVA
+3. Consequências:
+a) 
+nulidade 
+absoluta 
+(e 
+não 
+inexistência): 
+a.1) pode ser arguida a qualquer 
+momento, 
+inclusive 
+após 
+o 
+trânsito em julgado de sentença 
+condenatória 
+ou 
+absolutória 
+imprópria; 
+a.2) prejuízo presumido; 
+3. Consequências:
+ 
+a) nulidade relativa:
+a.1) deve ser arguida no momento 
+oportuno, sob pena de preclusão;
+a.2) 
+prejuízo 
+deve 
+ser 
+comprovado;
+
+www.g7juridico.com.br
+CPP
+Art. 567.  A incompetência do juízo anula somente 
+os atos decisórios, devendo o processo, quando 
+for declarada a nulidade, ser remetido ao juiz 
+competente.
+
+www.g7juridico.com.br
+STF: “(...) Tanto a denúncia quanto o seu recebimento 
+emanados 
+de 
+autoridades 
+incompetentes 
+rationae 
+materiae são ratificáveis no juízo competente". (STF, 
+Pleno, HC 83.006/SP, Rel. Min. Ellen Gracie, DJ 
+29/08/2003). 
+
+www.g7juridico.com.br
+TJ/PR 2023 (FGV) - Relativamente à teoria e aos princípios que 
+regem as nulidades no processo penal, é correto afirmar que:
+(A) poderá o Ministério Público arguir nulidade para a qual tenha 
+concorrido ou a que haja dado causa;
+(B) poderá o ato ser declarado nulo, se da nulidade não resultar 
+prejuízo para a acusação ou para a defesa técnica;
+(C) serão anulados, no caso de incompetência do juízo, apenas os 
+atos decisórios;
+(D) será insanável e absoluta a nulidade por ilegitimidade do 
+representante da parte;
+(E) a nulidade de um ato, uma vez declarada, não causará a 
+nulidade dos atos que dele sejam consequência.
+
+www.g7juridico.com.br
+GABARITO: C
+
+www.g7juridico.com.br
+COMPETÊNCIA ABSOLUTA
+COMPETÊNCIA RELATIVA
+4. Pode ser reconhecida de 
+ofício.
+4. Pode ser reconhecida de 
+ofício.
+
+www.g7juridico.com.br
+Súmula n. 33 do STJ: “a incompetência relativa 
+não pode ser declarada de ofício”.
+
+www.g7juridico.com.br
+Novo CPC
+Art. 494. Publicada a sentença, o juiz só poderá 
+alterá-la:
+I - para corrigir-lhe, de ofício ou a requerimento da 
+parte, inexatidões materiais ou erros de cálculo;
+II - por meio de embargos de declaração.
+
+www.g7juridico.com.br
+CPP
+Art. 399. (...)
+(...)
+§2º O juiz que presidiu a instrução deverá proferir 
+a sentença. 
+
+www.g7juridico.com.br
+COMPETÊNCIA ABSOLUTA
+COMPETÊNCIA RELATIVA
+5. Não pode ser modificada pela 
+conexão ou pela continência.
+5. Pode ser modificada pela 
+conexão ou pela continência.
+
+www.g7juridico.com.br
+Novo CPC
+Modificação da Competência
+Art. 54. 
+A competência relativa poderá modificar-se pela 
+conexão ou pela continência, observado o disposto nesta 
+Seção.
+Art. 55. Reputam-se conexas 2 (duas) ou mais ações quando 
+lhes for comum o pedido ou a causa de pedir.
+(...)
+Art. 56. Dá-se a continência entre 2 (duas) ou mais ações 
+quando houver identidade quanto às partes e à causa de 
+pedir, mas o pedido de uma, por ser mais amplo, abrange o 
+das demais.
+
+www.g7juridico.com.br
+Novo CPC
+Art. 62. A competência determinada em razão da 
+matéria, da pessoa ou da função é inderrogável 
+por convenção das partes.
+
+www.g7juridico.com.br
+COMPETÊNCIA ABSOLUTA
+COMPETÊNCIA RELATIVA
+Exemplos:
+• “Ratione materiae”;
+• “Ratione funcionae”;
+• Funcional.
+Exemplos:
+•Territorial;
+•Prevenção (súmula 706 do STF);
+•Distribuição;
+•Conexão e continência;
+•Jecrim (STF, ADI 5.264).
+
+www.g7juridico.com.br
+4. GUIA PARA FIXAÇÃO DE COMPETÊNCIA.
+
+www.g7juridico.com.br
+1) 
+Competência 
+de 
+justiça: 
+qual 
+a 
+justiça 
+competente?
+
+www.g7juridico.com.br
+2) Competência originária: o acusado tem foro por 
+prerrogativa de função?
+
+www.g7juridico.com.br
+3) 
+Competência 
+de 
+foro/territorial: 
+qual 
+a 
+comarca/seção judiciária competente?
+
+www.g7juridico.com.br
+4) Competência de juízo: qual é vara (juízo) 
+competente?
+
+www.g7juridico.com.br
+5) Competência interna: qual é o juiz competente?
+
+www.g7juridico.com.br
+6) Competência recursal: a quem compete o 
+processo e julgamento de eventual recurso?
+
+www.g7juridico.com.br
+5. COMPETÊNCIA CRIMINAL DA JUSTIÇA MILITAR 
+DA UNIÃO E DOS ESTADOS.
+
+www.g7juridico.com.br
+CF/88
+Art. 124. À Justiça Militar compete processar e 
+julgar os crimes militares definidos em lei.
+Parágrafo único. A lei disporá sobre a organização, 
+o funcionamento e a competência da Justiça 
+Militar.
+
+www.g7juridico.com.br
+CF/88.
+Art. 125. (...)
+§ 4º Compete à Justiça Militar estadual processar e julgar 
+os militares dos Estados, nos crimes militares definidos em 
+lei e as ações judiciais contra atos disciplinares militares, 
+ressalvada a competência do júri quando a vítima for civil, 
+cabendo ao tribunal competente decidir sobre a perda do 
+posto e da patente dos oficiais e da graduação das praças. 
+(Redação dada pela Emenda Constitucional nº 45, de 2004)
+ 
+
+www.g7juridico.com.br
+CF/88.
+Art. 125. (...)
+§ 5º Compete aos juízes de direito do juízo militar 
+processar e julgar, singularmente, os crimes militares 
+cometidos contra civis e as ações judiciais contra atos 
+disciplinares militares, cabendo ao Consleho de Justiça, 
+sob a presidência de juiz de direito, processar e julgar os 
+demais crimes militares. 
+
+www.g7juridico.com.br
+JUSTIÇA MILITAR DA UNIÃO
+JUSTIÇA MILITAR DOS 
+ESTADOS
+CF/88, art. 124
+CF/88, art. 125, §§ 4 e 5
+Crimes militares
+Crimes militares
+Acusados: militares e civis.
+Acusados: 
+militares 
+dos 
+Estados.
+
+www.g7juridico.com.br
+JUSTIÇA MILITAR DA UNIÃO
+JUSTIÇA MILITAR DOS 
+ESTADOS
+Competência 
+fixada 
+pelo 
+critério “ratione materiae”
+Competência fixada com base 
+em 
+dois 
+critérios: 
+ratione 
+materiae e ratione personae
+Não tem competência cível
+Tem competência cível, nos 
+termos do art. 125, § 4º, da 
+CF/88.
+
+www.g7juridico.com.br
+Súmula 53 do STJ: “compete à Justiça Comum 
+Estadual processar e julgar civil acusado de 
+prática de crime contra instituições militares 
+estaduais”.
+
+www.g7juridico.com.br
+Súmula n. 78 do STJ: Compete à Justiça Militar 
+processar e julgar policial de corporação estadual, 
+ainda que o delito tenha sido praticado em outra 
+unidade federativa. 
+
+www.g7juridico.com.br
+Lei n. 14.751/23 
+Lei Orgânica Nacional das Polícias Militares
+Art. 26. Nas hipóteses previstas nos incisos I e II do caput 
+do art. 24 desta Lei, deverá ser observado o seguinte:
+(...)
+IV – a competência para o processo e o julgamento dos 
+crimes militares imputados ao militar investigado ou 
+denunciado, mesmo os que forem praticados em outra 
+unidade da Federação, será da Justiça Militar do ente 
+federado a que ele pertencer. 
+
+www.g7juridico.com.br
+STJ: “(...) Crime militar cometido por militar no 
+exercício da função. Em homenagem à garantia do juízo 
+natural, a competência deve ser fixada sempre em 
+relação à qualidade que o recorrente apresentava no 
+momento do cometimento do fato, não podendo ser 
+alterada por conta de alteração fática posterior 
+(exoneração). Recurso a que se nega provimento”. (STJ, 
+6ª Turma, RHC 20.348/SC, Rel. Min. Maria Thereza de 
+Assis Moura, Dje 01/09/2008).
+
+www.g7juridico.com.br
+JUSTIÇA MILITAR DA UNIÃO
+JUSTIÇA MILITAR DOS 
+ESTADOS
+Órgãos jurisdicionais:
+- Conselho de Justiça;
+- Juiz Federal da JMU;
+Órgãos jurisdicionais:
+•Juiz de Direito do Juízo Militar;
+•Conselho de Justiça.
+Juízo “ad quem”: STM
+Juízo “ad quem”: TJM (MG, SP e 
+RS) ou TJ, nos demais Estados.
+
+www.g7juridico.com.br
+Lei n. 8.457/92
+Art. 
+30. 
+Compete 
+ao 
+juiz 
+federal 
+da 
+Justiça 
+Militar, 
+monocraticamente: (Redação dada pela Lei n. 13.774/18)
+I-A - presidir os Conselhos de Justiça; (Incluído pela Lei n. 
+13.774/18); 
+I-B - processar e julgar civis nos casos previstos nos incisos I 
+e III do art. 9º do Código Penal Militar, e militares, quando estes 
+forem 
+acusados 
+juntamente 
+com 
+aqueles 
+no 
+mesmo 
+processo;
+I-C - julgar os habeas corpus, habeas data e mandados de 
+segurança contra ato de autoridade militar praticado em razão 
+da ocorrência de crime militar, exceto o praticado por oficial-
+general;
+
+www.g7juridico.com.br
+Código Penal Militar
+(Redação anterior à Lei n. 
+13.491/17)
+Código Penal Militar
+(Redação posterior à Lei n. 
+13.491/17)
+Art.
+9º Consideram-se crimes 
+militares, em tempo de paz:
+(...)
+II - os crimes previstos neste 
+Código, 
+embora 
+também 
+o 
+sejam com igual definição na lei 
+penal 
+comum, 
+quando 
+praticados:
+Art.
+9º Consideram-se crimes 
+militares, em tempo de paz:
+(...)
+II – os crimes previstos neste 
+Código 
+e 
+os 
+previstos 
+na 
+legislação 
+penal, 
+quando 
+praticados:
+
+www.g7juridico.com.br
+Código Penal Militar
+Art. 9º Consideram-se crimes militares, em tempo de paz:
+II – os crimes previstos neste Código e os previstos na legislação penal, quando 
+praticados: (Redação dada pela Lei n. 13.491/17)
+a) por militar da ativa contra militar na mesma situação; (Redação dada pela Lei n. 
+14.688, de 2023)
+b) por militar da ativa, em lugar sujeito à administração militar, contra militar da 
+reserva ou reformado ou contra civil (Redação dada pela Lei n. 14.688, de 2023)
+c) por militar em serviço ou atuando em razão da função, em comissão de natureza 
+militar, ou em formatura, ainda que fora do lugar sujeito à administração militar 
+contra militar da reserva, ou reformado, ou civil;
+d) Por militar, durante o período de manobras ou exercício, contra militar da reserva 
+ou reformado ou contra civil; (Redação dada pela Lei n. 14.688, de 2023)
+e) por militar da ativa contra o patrimônio sob a administração militar ou contra a 
+ordem administrativa militar; (Redação dada pela Lei n. 14.688, de 2023)
+
+www.g7juridico.com.br
+Código Penal Militar
+Art. 9º Consideram-se crimes militares, em tempo de paz:
+III - os crimes praticados por militar da reserva, ou reformado, ou por civil, contra 
+as instituições militares, considerando-se como tais não só os compreendidos no 
+inciso I, como os do inciso II, nos seguintes casos:
+a) contra o patrimônio sob a administração militar, ou contra a ordem 
+administrativa militar;
+b) em lugar sujeito à administração militar, contra militar da ativa ou contra 
+servidor público das instituições militares ou da Justiça Militar, no exercício de 
+função inerente ao seu cargo; (Redação dada pela Lei n. 14.688, de 2023)
+c) contra militar em formatura, ou durante o período de prontidão, vigilância, 
+observação, exploração, exercício, acampamento, acantonamento ou manobras;
+d) ainda que fora do lugar sujeito à administração militar, contra militar em função 
+de natureza militar, ou no desempenho de serviço de vigilância, garantia e 
+preservação da ordem pública, administrativa ou judiciária, quando legalmente 
+requisitado para aquele fim, ou em obediência a determinação legal superior.
+
+www.g7juridico.com.br
+Súmula 172 do STJ: “Compete à Justiça Comum 
+processar e julgar militar por crime de abuso de 
+autoridade, ainda que praticado em serviço”.
+
+www.g7juridico.com.br
+Código Penal Militar
+Art. 9º. Consideram-se crimes militares, em tempo de paz:
+(...)
+§ 1o Os crimes de que trata este artigo, quando dolosos 
+contra a vida e cometidos por militares contra civil, serão 
+da competência do Tribunal do Júri.
+(...)
+
+www.g7juridico.com.br
+§ 2o Os crimes de que trata este artigo, incluídos os previstos na legislação penal, 
+nos termos do inciso II do caput deste artigo, quando dolosos contra a vida e 
+cometidos por militares das Forças Armadas contra civil, serão da competência da 
+Justiça Militar da União, se praticados no contexto: (Redação dada pela Lei n. 
+14.688, de 2023) 
+I – do cumprimento de atribuições que lhes forem estabelecidas pelo Presidente da 
+República ou pelo Ministro de Estado da Defesa; 
+II – de ação que envolva a segurança de instituição militar ou de missão militar, 
+mesmo que não beligerante; ou
+III – de atividade de natureza militar, de operação de paz, de garantia da lei e da 
+ordem ou de atribuição subsidiária, realizadas em conformidade com o disposto 
+no art. 142 da Constituição Federal e na forma dos seguintes diplomas legais: 
+a) Lei n. 7.565, de 19 de dezembro de 1986 - Código Brasileiro de Aeronáutica; 
+b) Lei Complementar n. 97, de 9 de junho de 1999; 
+c) Decreto-Lei n. 1.002, de 21 de outubro de 1969 – Código de Processo Penal 
+Militar; e
+d) Lei n. 4.737, de 15 de julho de 1965 - Código Eleitoral.
+
+www.g7juridico.com.br
+ADPF n. 289 (em tramitação perante o STF): ajuizada 
+pelo PGR com o objetivo de dar interpretação conforme 
+a Constituição ao art. 9º, incisos I e III, do Código Penal 
+Militar, para que seja reconhecida a incompetência da 
+Justiça Militar para julgar civis em tempo de paz e para 
+que tais crimes sejam submetidos a julgamento pela 
+Justiça Comum, Federal ou Estadual.
+
+www.g7juridico.com.br
+ADI 5.032 (em tramitação perante o STF): tem como 
+objetivo precípuo a declaração da inconstitucionalidade 
+do art. 15, §7º, da LC 97/99, que inseriu na competência 
+da Justiça Militar o julgamento de crimes cometidos no 
+exercício das atribuições subsidiárias das Forças 
+Armadas.
+
+www.g7juridico.com.br
+CRIME 
+PROPRIAMENTE MILITAR
+CRIME IMPROPRIAMENTE 
+MILITAR
+É aquela infração que só pode 
+ser praticada por militar, pois 
+consiste 
+na 
+violação 
+de 
+deveres restritos, que lhe são 
+próprios, sendo identificáveis 
+por 
+dois 
+elementos: 
+a 
+qualidade do agente (militar) e 
+a natureza da conduta (prática 
+funcional). 
+É a infração prevista no CPM, 
+cujo sujeito ativo pode ser tanto 
+o 
+militar 
+quanto 
+o 
+civil, 
+passando a ser considerada 
+crime militar quando praticada 
+nas circunstâncias do art. 9º do 
+CPM.
+
+www.g7juridico.com.br
+TJ/DFT 2023 (CESPE/CEBRASPE) - Considerando-se a distinção entre crime 
+comum e crime militar, é correto afirmar que ocorre crime comum no caso de 
+A. um civil cometer roubo de valores pertencentes a empresa privada 
+depositados em posto do Banco do Brasil situado em área sob a administração 
+militar. 
+B. um civil, fora de lugar sujeito à administração militar, praticar crime contra 
+militar que esteja no desempenho de serviço de vigilância por determinação legal 
+superior. 
+C. um militar integrante da reserva remunerada ter cometido descaminho e, no 
+momento de abordagem policial realizada por militares, apresentar-se como 
+policial militar e exibir carteira funcional para evitar revista do seu automóvel. 
+D. um policial militar exigir vantagem indevida de um civil, em função de 
+abordagem de rotina realizada em veículo cuja documentação esteja irregular. 
+E. um civil praticar crime contra as instituições militares e contra o patrimônio 
+sob a administrativa militar, seja em tempo de guerra, seja em tempo de paz. 

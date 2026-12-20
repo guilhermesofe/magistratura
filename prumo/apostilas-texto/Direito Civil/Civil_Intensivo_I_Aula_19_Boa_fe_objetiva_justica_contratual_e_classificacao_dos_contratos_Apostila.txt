@@ -1,0 +1,577 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+MÔNICA QUEIROZ 
+DIREITO CIVIL  
+AULA 19 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário 
+TEORIAS QUE DECORREM DA BOA-FÉ OBJETIVA 
+d) Teoria do Tu quoque 
+e) Teoria do Duty to mitigate the loss 
+6) JUSTIÇA CONTRATUAL 
+Teoria da Imprevisão (art. 478, CC) 
+Teoria da Quebra da Base Objetiva do Negócio Jurídico (art. 6°, V, CDC) 
+Classificação dos Contratos 
+1. Quanto às obrigações para as partes: 
+2. Quanto ao sacrifício patrimonial: 
+3. Quanto ao aperfeiçoamento: 
+4. Quanto à disciplina legal: 
+5. Quanto às formalidades exigidas: 
+6. Quanto ao modo de elaboração: 
+7. Quanto aos riscos: 
+TEMA: FORMAÇÃO DOS CONTRATOS (arts. 427 ao 435, CC) 
+ 
+Bloco 1 
+TEORIAS QUE DECORREM DA BOA-FÉ OBJETIVA: 
+ 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+d) Teoria do Tu quoque: por essa teoria, ninguém poderá violar a norma jurídica e depois tentar obter proveito 
+dessa violação.  
+ 
+CC, art.180: “O menor, entre dezesseis e dezoito anos, não pode, para eximir-se de uma obrigação, invocar a 
+sua idade se dolosamente a ocultou quando inquirido pela outra parte, ou se, no ato de obrigar-se, declarou-
+se maior.” 
+ 
+Ex.: Se um jovem entre 16 e 18 anos oculta dolosamente sua idade para realizar um contrato sem assistência, 
+ele não poderá, posteriormente, pretender a anulação do ato em razão de ter violado a norma. Neste caso, a 
+teoria do tu quoque impede que o jovem obtenha proveito em razão da violação da norma. Este entendimento 
+está previsto no artigo 180 do CC, que, em situações como essa, considera o negócio válido e exigível. 
+ 
+ 
+e) Teoria do Duty to mitigate the loss: Essa teoria decorre do direito norte-americano. 
+Por essa teoria, é dever do credor atenuar o seu prejuízo. 
+ 
+Ex.: determinado locatário que sempre realizou os pagamentos do aluguel devido pontualmente passa a 
+atrasá-los. O locador, ao invés de realizar a cobrança dos atrasos, opta por esperar para que incidam mais 
+juros sobre o montante devido. Evidentemente, o credor não está agindo de acordo com boa-fé objetiva, uma 
+vez que deve buscar a atenuação de seu prejuízo. Neste caso, o valor devido poderá ser reduzido em 
+decorrência da aplicação da teoria do duty to mitigate the loss e do princípio da boa-fé objetiva. 
+ 
+Esta teoria encontra-se firmada no enunciado 169 do CJF: 
+Enunciado 169, CJF: “O princípio da boa-fé objetiva deve levar o credor a evitar o agravamento do próprio 
+prejuízo.” 
+ 
+O STJ reconheceu a aplicação da teoria do duty to mitigate the loss no julgamento do REsp 758.518 - PR (inf. 
+439, STJ). 
+ 
+No contrato de seguro, há um artigo sobre o assunto: 
+CC, art. 771: “Sob pena de perder o direito à indenização, o segurado participará o sinistro ao segurador, 
+logo que o saiba, e tomará as providências imediatas para minorar-lhe as consequências.” 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+6) JUSTIÇA CONTRATUAL 
+O princípio da justiça contratual, também chamado de princípio do equilíbrio das prestações, busca o 
+equilíbrio na contratação, que poderá ser genético ou funcional.   
+ 
+ 
+ 
+- Equilíbrio genético: por equilíbrio genético, entende-se a formação de equilíbrio na gênese contratual. Este 
+equilíbrio deve ocorrer na origem do contrato e no seu decorrer. 
+ 
+O que fazer quando há ofensa ao equilíbrio genético? 
+Atenção: Em caso de ofensa ao equilíbrio genético (quando o contrato nasce desequilibrado), poderá ser 
+aplicado o instituto da lesão (art. 157, CC1) ou o do estado de perigo (art. 156, CC2), conduzindo, ambos, ao 
+mesmo efeito: o negócio será anulável (art. 171, II, CC3). 
+ 
+ 
+1 CC, art. 157. Ocorre a lesão quando uma pessoa, sob premente necessidade, ou por inexperiência, se obriga a prestação 
+manifestamente desproporcional ao valor da prestação oposta. 
+§ 1 o Aprecia-se a desproporção das prestações segundo os valores vigentes ao tempo em que foi celebrado o negócio 
+jurídico. 
+§ 2 o Não se decretará a anulação do negócio, se for oferecido suplemento suficiente, ou se a parte favorecida concordar 
+com a redução do proveito. 
+2 CC, art. 156. Configura-se o estado de perigo quando alguém, premido da necessidade de salvar-se, ou a pessoa de sua 
+família, de grave dano conhecido pela outra parte, assume obrigação excessivamente onerosa. 
+Parágrafo único. Tratando-se de pessoa não pertencente à família do declarante, o juiz decidirá segundo as 
+circunstâncias. 
+3 CC, art. 171, II: “Além dos casos expressamente declarados na lei, é anulável o negócio jurídico: (...) 
+II - por vício resultante de erro, dolo, coação, estado de perigo, lesão ou fraude contra credores.” 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+- Equilíbrio funcional: não basta apenas que o contrato seja equilibrado em sua origem, vez que assim deve 
+ser por toda a vigência. O equilíbrio funcional, portanto, é aquele que deve ocorrer ao longo da execução do 
+contrato.  
+ 
+O que fazer quando há ofensa ao equilíbrio funcional? 
+Atenção: Existindo desequilíbrio superveniente do contrato, ocorre a violação ao equilíbrio funcional, ocasião 
+em que a parte prejudicada poderá solicitar a aplicação da vedação à onerosidade excessiva. 
+ 
+ 
+A vedação à onerosidade excessiva é uma aplicação moderna da Cláusula Rebus Sic Stantibus (cláusula 
+“permanecendo assim as coisas”).  
+ 
+Esta cláusula era aplicada na Idade Média em conjunto ao princípio do pacta sunt servanda, prescrevendo que 
+uma vez celebrado o contrato, este deveria ser cumprido desde que “permanecessem assim as coisas”, 
+confirmando, portanto, o princípio do pacta sunt servanda. Contudo, ela não era aplicada em razão do receio 
+de referido princípio fulminar o pacta sunt servanda. Entretanto, após os efeitos nocivos da Primeira Guerra 
+Mundial, esta cláusula passa a ser aplicada.  
+ 
+No Brasil, a Cláusula Rebus Sic Stantibus foi inserida em 1990 com o Código de Defesa do Consumidor, sendo 
+também fixada no Código Civil de 2002. 
+ 
+Manifestações da vedação à onerosidade excessiva 
+ 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+ 
+- No CDC: apresenta-se pela Teoria da Quebra da Base Objetiva do Negócio Jurídico; 
+- No CC: apresenta-se pela Teoria da Imprevisão. 
+ 
+Bloco 2 
+ 
+Teoria da Imprevisão (art. 478, CC) 
+CC, art. 478: “Nos contratos de execução continuada ou diferida, se a prestação de uma das partes se tornar 
+excessivamente onerosa, com extrema vantagem para a outra, em virtude de acontecimentos extraordinários 
+e imprevisíveis, poderá o devedor pedir a resolução do contrato. Os efeitos da sentença que a decretar 
+retroagirão à data da citação.” 
+ 
+Requisitos (4): 
+a) Contrato de execução futura continuada ou diferida: são contratos que se estendem ao longo do tempo. 
+De forma evidente, a Teoria da Imprevisão não pode ser aplicada em contrato de execução instantânea ou 
+imediata. 
+✔ Obs.: Contrato de execução futura continuada é aquele que se protrai no tempo em decorrência da 
+existência de parcelas a serem quitadas. Contrato de execução futura diferida é aquele que também 
+ocorrerá no futuro, mas de uma só vez. 
+✔ O oposto de contrato de execução futura continuada ou diferida é o contrato de execução 
+instantânea/imediata. Trata-se do contrato em que a execução ocorrerá logo após a sua constituição. 
+Neste caso, não é possível aplicar a teoria da imprevisão. 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+b) Acontecimento de evento extraordinário e superveniente, que induza uma das partes à situação de 
+onerosidade (situação de ruína). 
+ 
+c) Imprevisibilidade do evento:  
+ 
+● Obs.1: A imprevisibilidade deve ser avaliada do ponto de vista da parte e não do ponto de vista do 
+mercado, já que, neste segundo caso, tudo é previsível. 
+ 
+Ex.: “A” trabalha há 20 anos na mesma empresa e não cogita que será demitido. Para o mercado, por 
+outro lado, a demissão de qualquer pessoa é previsível. 
+ 
+Enunciado 175, CJF: “A menção à imprevisibilidade e à extraordinariedade, insertas no art. 478 do 
+Código Civil, deve ser interpretada não somente em relação ao fato que gere o desequilíbrio, mas 
+também em relação às consequências que ele produz.” 
+ 
+● Obs.2:  Art. 7°, Lei n°14.010/20. Esta lei esteve em vigor de 12 de junho de 2020 a 30 de outubro de 
+2020, ficando conhecida como lei do RJET por ter trazido um regime jurídico emergencial e transitório 
+para as relações de direito privado em virtude dos efeitos da pandemia.  
+ 
+Lei n°14.010/20, art. 7°: “Não se consideram fatos imprevisíveis, para os fins exclusivos dos arts. 317, 
+478, 479 e 480 do Código Civil, o aumento da inflação, a variação cambial, a desvalorização ou a 
+substituição do padrão monetário.” 
+ 
+O artigo 7°, conforme entendimento da doutrina, não necessitava ser previsto em lei, já que os Tribunais já 
+entendiam que tais fatores não deveriam ser considerados como fatos imprevisíveis para fins da aplicação da 
+Teoria da Imprevisão. 
+ 
+d) Que gere extrema vantagem para uma das partes – Neste caso, enquanto uma das partes foi conduzida a 
+uma situação de ruína, a outra teve grande vantagem. 
+ 
+Em resumo: Teoria da imprevisão (art. 478, CC): 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+Requisitos imprescindíveis: 
+a. Que gere extrema vantagem para uma das partes; 
+b. Acontecimento de evento extraordinário e superveniente onerosidade excessiva; 
+c. Imprevisibilidade do evento; 
+d. Que gere extrema vantagem para uma das partes. 
+ 
+O efeito da Teoria da Imprevisão, conforme o art. 478 do CC, é a resolução do contrato. 
+ 
+CC, art. 478. Nos contratos de execução continuada ou diferida, se a prestação de uma das partes se tornar 
+excessivamente onerosa, com extrema vantagem para a outra, em virtude de acontecimentos extraordinários 
+e imprevisíveis, poderá o devedor pedir a resolução do contrato. Os efeitos da sentença que a decretar 
+retroagirão à data da citação. 
+ 
+➔ A doutrina afirma que o juiz do caso concreto deve realizar a extinção do contrato apenas se não for 
+possível sua revisão. 
+➔ Legalmente, a revisão é apresentada de forma secundária à resolução, conforme estabelece o art. 479 
+do CC e, de acordo com o previsto neste artigo, é realizada desde que o réu (aquele que obteve 
+extrema vantagem) assim queira, ficando, portanto, a seu arbítrio: 
+ 
+CC, art. 479: “A resolução poderá ser evitada, oferecendo-se o réu a modificar equitativamente as 
+condições do contrato.”  
+ 
+✓ O legislador não deveria ter trazido a resolução como efeito primevo da teoria da imprevisão, mas sim 
+a revisão. Neste contexto, o ideal seria a revisão das prestações e não sua extinção, pois, neste último 
+caso, o contrato não cumpre a função social para o qual foi programado. Por este motivo, a doutrina 
+afirma que o legislador acabou sendo contraditório. 
+ 
+CC, art. 317: “Quando, por motivos imprevisíveis, sobrevier desproporção manifesta entre o valor da prestação 
+devida e o do momento de sua execução, poderá o juiz corrigi-lo, a pedido da parte, de modo que assegure, 
+quanto possível, o valor real da prestação.” 
+ 
+Teoria da Quebra da Base Objetiva do Negócio Jurídico (art. 6°, V, CDC) 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+A Teoria da Quebra da Base Objetiva do Negócio Jurídico é uma outra manifestação de vedação à onerosidade 
+excessiva prevista no CDC. Aplica-se às relações de consumo. 
+ 
+CDC, art. 6º: “São direitos básicos do consumidor: 
+V - a modificação das cláusulas contratuais que estabeleçam prestações desproporcionais ou sua revisão em 
+razão de fatos supervenientes que as tornem excessivamente onerosas;” 
+ 
+Requisitos: 
+a) Contrato de execução futura continuada ou diferida (não se aplica aos contratos de execução instantânea). 
+ 
+b) Acontecimento de um evento extraordinário e superveniente que conduza uma das partes a situação de 
+onerosidade excessiva. 
+✓ Esta teoria não exige como requisito a imprevisibilidade e a obtenção de vantagem excessiva da outra 
+parte. 
+ 
+✓ O efeito da Teoria da Quebra da Base Objetiva do Negócio Jurídico é a revisão do contrato em 
+conformidade com o princípio da função social e da conservação dos contratos (e não sua extinção 
+como visto na teoria da imprevisão). 
+ 
+A professora fez um apanhado de decisões importantes do STJ, que ocorreram, principalmente, por ocasião 
+da pandemia do Covid-19 e das graves enchentes no RS (2024). 
+ 
+Algumas decisões importantes do STJ: 
+✓ A "ferrugem asiática" na lavoura – praga que ataca a plantação de soja – não é fato extraordinário e 
+imprevisível apto a ensejar a aplicação da teoria da imprevisão (REsp 945.166, Quarta Turma, 2012).   
+✓ A pandemia do coronavírus não constituiu fato superveniente apto a viabilizar a revisão judicial do 
+contrato de prestação de serviços educacionais, com a redução proporcional do valor das 
+mensalidades (REsp 1.998.206, Quarta Turma, 2022).  
+✓ É cabível a revisão judicial de contrato de locação não residencial com redução proporcional e 
+temporária do valor dos aluguéis, o que se constitui em medida necessária para assegurar o 
+restabelecimento do equilíbrio entre as partes, em razão de fato superveniente decorrente da 
+pandemia da Covid-19 (REsp 1.984.277, Quarta Turma, 2022).  
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+✓ É possível a revisão de contrato entre banco e empresa de transporte intermunicipal, cujas atividades 
+foram paralisadas devido à crise sanitária da pandemia da Covid-19 (REsp 2.070.354, Terceira Turma, 
+2023).  
+✓ Não se caracterizou o desequilíbrio na relação locatícia decorrente do contrato estabelecido entre o 
+shopping center e o lojista, em virtude de o shopping center ter concedido desconto substancial no 
+valor do aluguel em razão do cenário pandêmico de suspensão das atividades econômicas (REsp 
+2.032.878, Terceira Turma, 2023).  
+ 
+ 
+Bloco 3 
+Classificação dos Contratos 
+ 
+1. Quanto às obrigações para as partes: 
+a) Unilaterais – Contrato unilateral é aquele que gera uma obrigação para apenas uma das partes.  
+Exemplo: doação pura e simples (não está subordinada a nenhum termo, condição ou encargo). 
+b) Bilaterais ou Sinalagmáticos – Contrato bilateral é aquele que gera obrigações para ambas as partes.  
+Exemplo 1: doação com encargo. Neste caso, o beneficiário da doação possui um ônus. 
+Imagine que Mônica diga a João que dará a ele um carro, mas este precisará levar os filhos dela à 
+escola por 6 meses. 
+Exemplo 2: compra e venda. 
+ 
+Atenção: O Negócio jurídico pode ser unilateral ou bilateral 
+Unilateral – Este contrato se forma com a manifestação de vontade de uma das partes. Exemplo: testamento. 
+Bilateral - Este contrato se forma com a manifestação de duas partes. Exemplo: todo contrato é bilateral. 
+Todo contrato pode ser unilateral (obrigação para apenas uma das partes – Ex.: doação pura e simples) ou 
+bilateral (obrigação para ambas as partes – Exemplo: doação com encargo). 
+ 
+Todo contrato, mesmo unilateral, é, antes de tudo, um negócio jurídico bilateral. 
+ 
+Obs.: Art. 476, CC – Exceção do contrato não cumprido (Exceptio non adimpleti contractus) 
+✓ Exceção significa defesa. 
+✓ Esse instituto apenas pode ser aplicado nos contratos bilaterais/sinalagmáticos. 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+✓ Assim sendo, em um contrato bilateral, uma das partes não pode exigir o cumprimento pela outra se 
+não tiver cumprido a sua obrigação antes. 
+ 
+CC, art. 476: “Nos contratos bilaterais, nenhum dos contratantes, antes de cumprida a sua obrigação, pode 
+exigir o implemento da do outro.” 
+ 
+Exemplo: imagine que um determinado aluno não pague as mensalidades da escola e, no ano seguinte, ele 
+peça a renovação da matrícula, ajuizando uma ação judicial em face da escola. Neste caso, a defesa da 
+instituição de ensino estará baseada na exceção do contrato não cumprido. 
+ 
+2. Quanto ao sacrifício patrimonial: 
+a) Gratuitos (Ex.: doação) – Contrato gratuito é aquele em que apenas uma das partes sofre sacrifício 
+patrimonial. 
+Obs.: Mesmo a doação com encargo é contrato gratuito (mas bilateral). 
+b) Onerosos (Ex.: compra e venda) – Contrato oneroso é aquele em que ambas as partes sofrem 
+sacrifícios patrimoniais. 
+ 
+3. Quanto ao aperfeiçoamento: 
+a) Consensuais – Contratos consensuais são aqueles que se aperfeiçoam com o consenso entre as partes.  
+A grande maioria dos contratos no Brasil são consensuais. Exemplos: compra e venda; fiança  etc. 
+b) Reais - Contratos reais são aqueles em que, para que ocorra o seu aperfeiçoamento, não basta o 
+consenso das partes: exige-se a entrega da coisa. 
+São contratos reais: depósito, mútuo, comodato. 
+Observações:  
+● Contrato de depósito é aquele em que uma parte se obriga a guardar algo para alguém. 
+Exemplo: Mônica entrega seu relógio a João para que ele o guarde. 
+● Mútuo é empréstimo de um bem fungível. Exemplo: Mônica pede R$ 1000 a João 
+emprestados. O contrato será aperfeiçoado com a entrega do valor a Mônica. 
+● Comodato é empréstimo de um bem infungível. Exemplo: Mônica empresta um carro a João. 
+ 
+Atenção: o contrato de compra e venda não é considerado contrato real. Neste caso, a entrega da coisa é algo 
+futuro e o contrato se aperfeiçoa tão somente com o consenso entre as partes. 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+4. Quanto à disciplina legal: 
+a) Típicos – São aqueles contratos que apresentam uma disciplina mínima em lei.  
+Exemplos: compra e venda, fiança, comodato etc. 
+b) Atípicos – São aqueles contratos que não apresentam uma disciplina mínima em lei. Esses contratos 
+são permitidos. 
+ 
+CC, art. 425: “É lícito às partes estipular contratos atípicos, observadas as normas gerais fixadas neste Código.” 
+ 
+A professora informa que as partes podem fazer um contrato que não tenha uma disciplina mínima em lei, 
+mas é necessário observar as regras gerais previstas sobre contratação e os princípios contratuais. 
+ 
+Observação: Alguns autores tratam o contrato típico como sinônimo de contrato nominado, mas a professora 
+não gosta dessa analogia, pois a existência de um nome jurídico não implica necessariamente a previsão legal. 
+Não se deve confundir contrato típico com contrato nominado! 
+ 
+Bloco 4 
+ 
+5. Quanto às formalidades exigidas: 
+ 
+a) Formais – Contrato formal é aquele em que é necessário cumprir com alguma finalidade. 
+Ex.: A compra e venda de imóvel com valor superior a 30 salários-mínimos 
+ 
+CC, art. 108: “Não dispondo a lei em contrário, a escritura pública é essencial à validade dos negócios jurídicos 
+que visem à constituição, transferência, modificação ou renúncia de direitos reais sobre imóveis de valor 
+superior a trinta vezes o maior salário mínimo vigente no País.” 
+ 
+Outro exemplo é a doação. 
+Obs.: há apenas uma exceção nesse tocante, que é a doação manual (§único do art. 541). Diz respeito a bem 
+móvel, de pequeno valor e que a entrega ocorra de imediato. 
+ 
+b) Informais 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+Observação: Alguns autores tratam o contrato formal como sinônimo de contrato solene e contrato informal 
+como não solene. A professora também não concorda com essa sinonímia, pois solenidade não se confunde 
+com formalidade. 
+✔ A solenidade ocorre quando a forma imposta é, necessariamente, uma escritura pública. 
+Exemplo: doação de bem móvel deve ser feita por escrito. Assim, trata-se de um exemplo de contrato 
+formal, mas que não é solene. 
+ 
+Assim, não se deve confundir formalidade com solenidade. 
+ 
+6. Quanto ao modo de elaboração: 
+a) Paritário – É o contrato que surge após um amplo debate entre as partes. Exemplo: “A” e “B” 
+conversam sobre as cláusulas contratuais durante a redação do contrato. 
+b) De adesão - É o contrato cujo conteúdo é imposto unilateralmente por uma das partes. 
+A professora destaca que existe autonomia privada no contrato de adesão, mas ela se restringe a 
+aceitar ou em rechaçar o contrato. 
+O contrato de adesão existe nas relações de consumo e nas relações civis comuns (exemplo: “A” e “B” 
+não são fornecedores nem consumidores, mas estipulam um contrato, o qual foi redigido 
+unilateralmente por “A”. “B” assina o contrato. Neste caso, também há contrato de adesão). 
+ 
+Menções: 
+● Art. 54, CDC 
+● Art. 423, CC 
+● Art. 424, CC 
+ 
+CC, art. 423: “Quando houver no contrato de adesão cláusulas ambíguas ou contraditórias, dever-se-á adotar 
+a interpretação mais favorável ao aderente.” (e não ao contratante) 
+ 
+✓ O juiz do caso concreto deve interpretar essa cláusula da maneira mais favorável ao aderente. Trata-
+se de interpretação pro aderente ou interpretação contra o estipulador. 
+ 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+CC, art. 424: “Nos contratos de adesão, são nulas as cláusulas que estipulem a renúncia antecipada do 
+aderente a direito resultante da natureza do negócio.” 
+Exemplo: imagine que um estacionamento coloque a seguinte placa: “Esse estacionamento não se 
+responsabiliza pelos objetos deixados nos veículos”. Trata-se de cláusula nula. 
+ 
+7. Quanto aos riscos: 
+a) Comutativos – Contratos comutativos são aqueles em que as prestações das partes são pré-definidas.  
+Em regra, contratos de compra e venda são comutativos. 
+b) Aleatórios – A palavra “álea” significa “sorte”. 
+Existem duas espécies de contratos aleatórios. Veja a seguir: 
+ 
+ 
+ 
+ 
+ 
+No contrato aleatório emptio spei, o risco é relativo à existência de coisa ou fato futuro. 
+Exemplo: contrato de seguro de veículo. Neste caso, o contratante não sabe se receberá algo da seguradora, 
+pois, se ele não se acidentar, a seguradora não precisará pagar nada. 
+ 
+CC, art. 458: “Se o contrato for aleatório, por dizer respeito a coisas ou fatos futuros, cujo risco de não virem 
+a existir um dos contratantes assuma, terá o outro direito de receber integralmente o que lhe foi prometido, 
+desde que de sua parte não tenha havido dolo ou culpa, ainda que nada do avençado venha a existir.” 
+ 
+ 
+No contrato aleatório emptio rei Speratae, o risco é relativo à quantidade. 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+Exemplo: João é plantador de café e combina que Mônica comprará toda a sua produção do próximo ano pelo 
+valor de XXX mil reais. Neste caso, não importa o quanto João efetivamente produziu de café, pois Mônica 
+continuará devendo o mesmo valor. Trata-se de risco relativo à quantidade. 
+ 
+Se, eventualmente, João não conseguir produzir nenhuma saca de café, Mônica não precisará aceitar o 
+contrato, pois ela assumiu um risco quanto à quantidade e não quanto à existência do produto. 
+ 
+CC, art. 459: “Se for aleatório, por serem objeto dele coisas futuras, tomando o adquirente a si o risco de virem 
+a existir em qualquer quantidade, terá também direito o alienante a todo o preço, desde que de sua parte não 
+tiver concorrido culpa, ainda que a coisa venha a existir em quantidade inferior à esperada.” 
+Parágrafo único. “Mas, se da coisa nada vier a existir, alienação não haverá, e o alienante restituirá o preço 
+recebido.” 
+ 
+✓ Se nada for apresentado, não haverá obrigação a ser cumprida, conforme parágrafo único do artigo 
+supracitado. 
+ 
+Bloco 5 
+ 
+TEMA: FORMAÇÃO DOS CONTRATOS (arts. 427 ao 435, CC) 
+ 
+ 
+FASES: 
+Os contratos possuem fases de formação. São elas: 
+1°) Negociações Preliminares; 
+2°) Proposta ou Policitação; e 
+3°) Aceitação. 
+ 
+Para que um contrato esteja pronto, ele deve passar necessariamente por essas 3 fases. 
+✓ A professora destaca que, muitas vezes, essas fases ocorrem de uma maneira tão rápida, que elas se 
+interpenetram. 
+ 
+1ª Fase) Negociações Preliminares ou Puntuação 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+O nome “pontuação” vem do direito italiano (fase da puntuazione). Nesta fase, são esclarecidos os pontos 
+principais do futuro contrato que será celebrado entre as partes. 
+ 
+Nessa fase, ocorrem as sondagens e as tratativas da negociação. 
+ 
+Ex.: Um cliente avaliando possíveis presentes para alguém em determinada loja. Neste caso, a pessoa não é 
+obrigada a comprar nada, pois só está avaliando os produtos e, eventualmente, recebendo indicações do 
+vendedor. 
+ 
+✓ A fase de negociação preliminar não gera vinculação. 
+✓ Exceção: pode gerar vinculação se houver violação à boa-fé objetiva (de acordo com a jurisprudência 
+do STJ). 
+ 
+As negociações preliminares, em regra, não geram vinculação, mas, excepcionalmente, será possível 
+vislumbrar a vinculação caso ocorra violação à boa-fé objetiva.  
+Ex.: uma empresa realizava a distribuição de sementes de tomate a fazendeiros para, posteriormente, adquirir 
+os alimentos produzidos. Após longo tempo neste mecanismo, a empresa rompeu com a compra de tomates, 
+sendo processada pelos fazendeiros. Em sua defesa, a empresa alegou que os atos não passavam de tratativas 
+de negociação. Contudo, o Tribunal local entendeu que, embora a negociação preliminar não gere vinculação, 
+no caso em questão, houve violação à boa-fé objetiva por ter a empresa gerado nos fazendeiros grande 
+expectativa na compra da produção, condenando-a ao pagamento de indenização. 
+ 
+2ª Fase) Proposta ou Policitação  
+É uma proposta séria, precisa. 
+Ex.: preços de produtos em etiquetas; folhetos de propaganda de drogarias etc. 
+ 
+O autor da proposta é chamado de proponente (ou policitante), que é a ela vinculado. 
+O receptor da proposta é o oblato (ou policitado).  
+ 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+ 
+ 
+A proposta gera uma vinculação ao proponente, por ser séria e precisa. Assim sendo, o proponente não pode 
+voltar atrás em sua proposta. 
+ 
+Formas de proposta:  
+A proposta poderá acontecer de duas formas: entre presentes ou entre ausentes. 
+ 
+ 
+ 
+a) Proposta entre presentes: é aquela em que as partes podem se comunicar imediatamente. 
+Ex.: negociação presencial da compra de um carro entre duas pessoas. 
+ 
+b) Proposta entre ausentes: é aquela em que as partes não podem se comunicar imediatamente. 
+Ex.: folheto da farmácia entregue em casa. 
+ 
+Obs.: Em casos de negociação via telefonema, as partes podem se comunicar imediatamente, classificando-
+se, portanto, como proposta entre presentes (ex.: “A” e “B” negociam a venda de um veículo por meio de 
+ligação). Esta é a previsão do artigo 428, inc. I, do CC: 
+ 
+Obs.: Fato é que os meios de comunicação foram se ampliando e, caso a proposta seja realizada por e-mail, 
+será classificada como proposta entre ausentes por não ser possível a comunicação de forma imediata. 
+O caso concreto deve, portanto, ser avaliado cuidadosamente com base nas definições acima apresentadas. 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+Contraproposta: art. 431, CC 
+A contraproposta ocorre quando o oblato promove modificações na proposta e a devolve ao proponente. 
+Uma vez realizada a contraproposta, os papéis se invertem: o oblato passa a ser o proponente, vinculando-se 
+à contraproposta; ao passo que o proponente passa a ser o oblato da contraproposta. 
+ 
+CC, art. 431: “A aceitação fora do prazo, com adições, restrições, ou modificações, importará nova proposta” 
+ 
+Retratação da proposta:  
+Em regra, não se admite a retratação da proposta, salvo nas duas situações previstas no art. 428, IV, do CC:  (i) 
+se a retratação chegar antes da proposta ou (ii) simultaneamente a ela. 
+ 
+CC, art. 428: “Deixa de ser obrigatória a proposta: (...)  
+IV - se, antes dela, ou simultaneamente, chegar ao conhecimento da outra parte a retratação do proponente.” 
+ 
+3° Fase) Aceitação 
+- Ocorre quando o oblato adere à proposta formulada;  
+- Com a aceitação da proposta, há a vinculação do oblato. 
+ 
+ 
+ 

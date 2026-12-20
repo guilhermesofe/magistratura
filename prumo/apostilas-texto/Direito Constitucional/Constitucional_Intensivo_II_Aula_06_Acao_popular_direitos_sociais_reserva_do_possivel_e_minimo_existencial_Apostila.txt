@@ -1,0 +1,645 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO II 
+MARCELO NOVELINO 
+DIREITO CONSTITUCIONAL 
+AULA 6 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário: 
+4.2. Ação popular 
+DIREITOS SOCIAIS 
+1. Aspectos introdutórios 
+1.1. 
+Previsão constitucional:  
+1.2. Os direitos sociais são cláusulas pétreas?  
+1.3. O problema quanto à efetividade 
+2. Críticas à adjudicação 
+2.1. Separação dos poderes/legislador positivo 
+2.2. Ausência de legitimidade democrática do Poder Judiciário 
+2.3. Capacidades institucionais 
+2.4. Acesso restrito ao Poder Judiciário 
+2.5. Custos dos direitos sociais e a reserva do possível 
+3. “Reserva do possível” 
+4. Mínimo existencial 
+5. O “princípio da vedação de retrocesso” 
+Tema 2: Direitos de Nacionalidade 
+1. Espécies 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+1.1. Nacionalidade primária (ou originária)  
+ 
+Bloco 01:  
+4.2. Ação popular 
+CF, art. 5º, LXXIII: “qualquer cidadão é parte legítima para propor ação popular que vise a anular ato lesivo ao 
+patrimônio público ou de entidade de que o Estado participe, à moralidade administrativa, ao meio ambiente e 
+ao patrimônio histórico e cultural, ficando o autor, salvo comprovada má-fé, isento de custas judiciais e do ônus 
+da sucumbência. ” 
+  
+A denominação “ação popular” advém da legitimação ativa, a qual costuma ser atribuída a qualquer pessoa do 
+povo ou, pelo menos, a uma parte do povo. Esta ação tem a finalidade de proteger a “coisa pública”. 
+  
+A ação popular é forma de exteriorização da democracia direta e da soberania popular. Por meio dela, o cidadão 
+fiscaliza diretamente a atuação dos poderes públicos. Ela é um dos instrumentos de democracia direta.  
+  
+Legitimidade ativa  
+Diferenças: 
+- População brasileira = abrange todos aqueles que residem no Brasil, sejam brasileiros (natos ou naturalizados), 
+estrangeiros ou apátridas. 
+  
+- Povo = brasileiros natos ou naturalizados. 
+  
+- “Cidadão” = apenas aquele indivíduo nacional que está em pleno gozo dos direitos políticos. 
+  
+- Lei 4.717/1965, art. 1º, §3º: “A prova da cidadania, para ingresso em juízo, será feita com o título eleitoral, ou 
+com documento que a ele corresponda.” 
+  
+Capacidade postulatória? 
+Ao ajuizar uma ação popular, o cidadão está atuando como uma espécie de substituto processual da coletividade, 
+pois está defendendo o interesse difuso de toda a coletividade. Neste caso, questiona-se: É necessária a 
+capacidade postulatória para o ajuizamento dessa ação? 
+ 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+O STF entende que o cidadão não possui capacidade postulatória para ajuizar uma ação popular. 
+ 
+A legitimidade ativa não se confunde com capacidade postulatória. Qualquer cidadão tem legitimidade ativa, mas 
+capacidade postulatória não. Assim sendo, é necessário que a ação seja ajuizada por advogado. 
+  
+STF – AO 1.531 AgR: “A Constituição da República estabeleceu que o acesso à justiça e o direito de petição são 
+direitos fundamentais (art. 5º,  XXXIV,  a, e XXXV), porém esses não garantem a quem não tenha capacidade 
+postulatória litigar em juízo, ou seja, é vedado o exercício do direito de ação sem a presença de um advogado, 
+considerado ‘indispensável à administração da Justiça’ (...), com as ressalvas legais. (...) Incluem-se, ainda, no rol 
+das exceções, as ações protocoladas nos juizados especiais cíveis, nas causas de valor até vinte salários mínimos 
+(art. 9º da Lei  9.099/1995) e as ações trabalhistas (art. 791 da CLT), não fazendo parte dessa situação privilegiada 
+a ação popular.”  
+  
+Os portugueses têm legitimidade ativa no Brasil? 
+Caso haja reciprocidade em Portugal, os portugueses terão os mesmos direitos atribuídos aos brasileiros 
+naturalizados. Trata-se da chamada “quase nacionalidade”. 
+ 
+A “quase nacionalidade” é uma equiparação feita entre portugueses e brasileiros se houver reciprocidade por 
+parte de Portugal. 
+ 
+Assim, se o português residir no Brasil e cumprir as exigências da lei, havendo reciprocidade por parte de Portugal, 
+ele poderá exercer aqui os mesmos direitos que os brasileiros podem exercer em Portugal. Desse modo, se o 
+brasileiro que vive em Portugal puder votar e puder receber votos, os portugueses terão os mesmos direitos aqui 
+no Brasil. Diante disso, os portugueses terão título de eleitor no Brasil e poderão ajuizar ação popular. 
+  
+O Ministério Público tem legitimidade para ajuizar a ação popular? 
+Como o Ministério Público não é cidadão, a ele cabe apenas o acompanhamento da ação. 
+  
+Lei 4.717/1965, art. 6º, §4º: “O Ministério Público acompanhará a ação, cabendo-lhe apressar a produção da 
+prova e promover a responsabilidade, civil ou criminal, dos que nela incidirem, sendo-lhe vedado, em qualquer 
+hipótese, assumir a defesa do ato impugnado ou dos seus autores.” 
+ 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+  
+Pessoa jurídica tem legitimidade ativa? 
+Pessoa jurídica não é cidadão, logo, não tem legitimidade. 
+ 
+Súmula 365/STF: “Pessoa jurídica não tem legitimidade para propor ação popular.” 
+  
+Legitimidade Passiva 
+A lei prevê um extenso rol de legitimados passivos, que abrange, de modo geral, entes da administração pública 
+direta e indireta, bem como qualquer pessoa jurídica que, de algum modo, administre verbas públicas. 
+ 
+O art. 1º da Lei 4.717/65 prevê um extenso rol de legitimados passivos, o qual é exemplificativo. 
+  
+Lei 4.717/1965, art. 1º: “Qualquer cidadão será parte legítima para pleitear a anulação ou a declaração de nulidade 
+de atos lesivos ao patrimônio da União, do Distrito Federal, dos Estados, dos Municípios, de entidades 
+autárquicas, de sociedades de economia mista (Constituição, art. 141, § 38), de sociedades mútuas de seguro 
+nas quais a União represente os segurados ausentes, de empresas públicas, de serviços sociais autônomos, de 
+instituições ou fundações para cuja criação ou custeio o tesouro público haja concorrido ou concorra com mais 
+de cinquenta por cento do patrimônio ou da receita ânua, de empresas incorporadas ao patrimônio da União, do 
+Distrito Federal, dos Estados e dos Municípios, e de quaisquer pessoas jurídicas ou entidades subvencionadas 
+pelos cofres públicos.” 
+  
+Lei 4.717/1965, art. 6º: “A ação será proposta contra as pessoas públicas ou privadas e as entidades referidas no 
+art. 1º, contra as autoridades, funcionários ou administradores que houverem autorizado, aprovado, ratificado 
+ou praticado o ato impugnado, ou que, por omissas, tiverem dado oportunidade à lesão, e contra os beneficiários 
+diretos do mesmo. ” 
+  
+Podem ser incluídos no rol de legitimados passivos os entes recém introduzidos no Direito Administrativo 
+brasileiro responsáveis por gerir os patrimônios e recursos públicos como: agências executivas, agências 
+reguladoras, organizações sociais e organizações da sociedade de interesse público. 
+  
+O CNJ e o CNMP podem figurar no polo passivo? 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+Segundo o STF, o CNMP e o CNJ não podem figurar no polo passivo, pois eles são órgãos colegiados da União e 
+não pessoas jurídicas. 
+  
+Objeto 
+Os atos de caráter administrativo ou a ele equiparados constituem objeto da ação popular. Tais atos podem ser: 
+·        Comissivos; 
+·        Omissivos; 
+·        Vinculados; 
+·        Discricionários. 
+  
+Os atos de conteúdo jurisdicional não são abrangidos pela ação popular. 
+  
+STJ – REsp 889.766/SP: “A ação popular é o instrumento jurídico que deve ser utilizado para impugnar atos 
+administrativos omissivos ou comissivos que possam causar danos ao meio ambiente. 5. Pode ser proposta ação 
+popular ante a omissão do Estado em promover condições de melhoria na coleta do esgoto da Penitenciária 
+Presidente Bernardes, de modo a que cesse o despejo de elementos poluentes no Córrego Guarucaia (obrigação 
+de não fazer), a fim de evitar danos ao meio ambiente” 
+  
+STF – AO  772  MC/SP:  “[...] Nem  porque,  quando  praticados  no  desempenho  de  poder discricionário, não se 
+assujeitem os atos administrativos a controle jurisdicional. É velha e aturada a jurisprudência desta Corte, no 
+sentido de que tais atos, quando insultem por via direta o ordenamento jurídico, contrariando, por exemplo, 
+postulados constitucionais, como o da moralidade, ou não atendam ao interesse público específico a que é 
+predisposto o poder jurídico, são passíveis de fiscalização judicial.” 
+  
+Abrange atos de conteúdo jurisdicional? 
+As decisões judiciais (atos de conteúdo jurisdicional) não são abrangidas pela ação popular, já que possuem 
+sistema específico de impugnação por meio dos recursos. As exceções são as decisões que homologam 
+determinado acordo ou os atos administrativos do Poder Judiciário. 
+  
+Bloco 02: 
+Cabe ação popular contra lei em tese? 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+A ação popular também não é o meio adequado para questionar lei em tese, pois não pode ser utilizada como 
+sucedâneo da ação direta de inconstitucionalidade. Só cabe ação popular em relação a ato administrativo de 
+efeitos concretos. 
+  
+STJ – REsp 1.081/SC: “Mérito – da impossibilidade jurídica do pedido da ação popular. Sob pena de usurpação de 
+competência do Supremo Tribunal Federal, a ação popular não se mostra a via adequada para a obtenção de 
+declaração de inconstitucionalidade de lei federal, devendo haver a comprovação da prática de atos 
+administrativos concretos que violem o erário público. Precedentes.” 
+  
+Objetivo 
+A ação popular tem por objetivo a defesa de interesses difusos pertencentes à sociedade. 
+O objetivo é tutelar bens materiais (patrimônio público) e imateriais (moralidade administrativa, meio ambiente 
+e patrimônio histórico e cultural). 
+  
+A ação popular pode ser utilizada como instrumento de defesa de direitos do consumidor? 
+A jurisprudência do STJ não admite o ajuizamento da ação popular para tutelar direitos do consumidor. 
+  
+STJ – REsp 818.725/SP: “[...] Instrumento flagrantemente inadequado mercê de evidente ilegitimatio ad causam 
+(art. 1º, da Lei 4.717/1965 c/c o art. 5º, LXXIII, da Constituição Federal) do autor popular, o qual não pode atuar 
+em prol da coletividade nessas hipóteses” 
+  
+Requisitos específicos 
+Lei 4.717/1965, art. 2º: “São nulos os atos lesivos ao patrimônio das entidades mencionadas no artigo anterior, 
+nos casos de: 
+a) incompetência; 
+b) vício de forma; 
+c) ilegalidade do objeto; 
+d) inexistência dos motivos; 
+e) desvio de finalidade.” 
+ 
+Esse rol é exemplificativo. 
+  
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+Posicionamentos doutrinários: 
+Quando se fala desses requisitos específicos, surge o binômio lesividade x ilegalidade. 
+De acordo com o posicionamento majoritário, há necessidade de conjugação de lesividade e ilegalidade. 
+  
+STJ –  EREsp  260.821/SP:  “Ação  popular.  Cabimento.  Ilegalidade do  ato  administrativo. Lesividade ao 
+patrimônio público. Comprovação do prejuízo. Necessidade. 1. O fato de a Constituição Federal de 1988 ter 
+alargado as hipóteses de cabimento da ação popular não tem o efeito de eximir o autor de comprovar a 
+lesividade do ato, mesmo em se tratando de lesão à moralidade administrativa, ao meio ambiente ou ao 
+patrimônio histórico e cultural.” 
+  
+Competência 
+No tocante à competência para julgar a ação popular, não existe qualquer tipo de foro de prerrogativa de função 
+da autoridade que se encontra no polo passivo. 
+ 
+A competência será sempre do juízo de 1º grau. O que determina a competência é a origem do ato lesivo. 
+ 
+Lei 4.717/1965, art. 5º: “Conforme a origem do ato impugnado, é competente para conhecer da ação, processá-
+la e julgá-la o juiz que, de acordo com a organização judiciária de cada Estado, o for para as causas que interessem 
+à União, ao Distrito Federal, ao Estado ou ao Município.” 
+  
+Quando a União figurar no polo passivo, o autor poderá optar entre a seção judiciária (CF, art. 109, § 2.º): 
+i) de seu domicílio; 
+ii) de onde houver ocorrido o ato ou fato que deu origem à demanda; 
+iii) de onde esteja situada a coisa objeto da demanda; ou, ainda, 
+iv) do Distrito Federal. 
+  
+STF (CF, art. 102, I, “f” e “n”) 
+O STF tem competência originária para processar e julgar a ação popular em determinadas situações em razão da 
+natureza da demanda envolvida (e não da autoridade que figura no pólo passivo): 
+I) Interesse, direto ou indireto, de todos os membros da magistratura tiverem interesse na causa; 
+  
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+II) Quando mais da metade dos membros do tribunal de origem estejam impedidos ou sejam direta ou 
+indiretamente interessados; e 
+  
+III) Quando houver conflito federativo envolvendo União e Estado-membro;. 
+  
+Liminar 
+Lei 4.717/1965, art. 5º, §4º: “Na defesa do patrimônio público caberá a suspensão liminar do ato lesivo 
+impugnado.” 
+  
+À ação popular, são aplicáveis as vedações existentes para a concessão de tutela antecipada contra a Fazenda 
+Pública. 
+  
+Decisão de mérito 
+No caso da decisão de mérito proferida na ação popular, a lei trata de duas situações distintas: 
+ 
+- Pedido procedente: Se o pedido for julgado procedente, o efeito da decisão é a condenação dos 
+responsáveis/beneficiários pelas perdas e danos e a declaração da nulidade/anulação do ato. 
+ 
+Ao declarar a nulidade do ato, a decisão possui natureza declaratória condenatória. 
+ 
+Ao declarar a anulação do ato, a decisão é desconstitutiva condenatória. 
+  
+- Pedido improcedente:  
+Se o pedido for julgado improcedente por ser a ação manifestamente infundada, a decisão faz coisa julgada e 
+produz efeitos erga omnes.  
+ 
+Todavia, se o pedido for julgado improcedente por insuficiência probatória, é cabível nova ação popular. 
+ 
+O autor não será condenado ao pagamento de custas judiciais e não existirá o ônus da sucumbência 
+independentemente da ação ser julgada procedente ou improcedente, salvo se comprovada sua má-fé. 
+  
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+Obs.: Neste caso, o objetivo é evitar que alguém proponha uma ação popular de forma inadequada apenas para 
+que ela transite em julgado e, posteriormente, não possa haver a responsabilização. 
+  
+ DIREITOS SOCIAIS 
+1) Aspectos introdutórios; 
+2) Críticas à adjudicação; 
+3) “Reserva do possível”; 
+4) “Mínimo existencial”; 
+5) O “princípio da vedação de retrocesso”. 
+  
+O professor destaca que não iremos estudar os direitos sociais em espécie. 
+  
+1. Aspectos introdutórios 
+1.1.  Previsão constitucional: 
+Embora o art. 6º elenque de forma sistematizada os direitos sociais, tais direitos estão densificados em vários 
+outros dispositivos da CF/1988. 
+  
+CF, art. 6º: “São direitos sociais a educação, a saúde, a alimentação, o trabalho, a moradia, o transporte, o lazer, 
+a segurança, a previdência social, a proteção à maternidade e à infância, a assistência aos desamparados, na forma 
+desta Constituição”. (rol exemplificativo) 
+ 
+- Capítulo II do Título II (arts. 6 ao 11): direitos relacionados ao trabalho; 
+ 
+- Título VIII (arts. 193 a 214): direito à saúde, à saúde, à previdência social. 
+ 
+O direito à alimentação foi introduzido pela EC 64/2010. O direito à moradia foi incluído pela EC 26/2000. O direito 
+ao transporte foi incluído pela EC 90/2015. 
+  
+1.2. Os direitos sociais são cláusulas pétreas? 
+Para alguns autores, como Ingo Sarlet, todos os direitos fundamentais seriam cláusulas pétreas. 
+ 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+Outros autores, como Paulo Bonavides, sustentam que nem todos os direitos fundamentais são cláusulas pétreas, 
+mas que os direitos sociais podem ser assim classificados. 
+ 
+Na opinião do professor, os direitos sociais não são cláusulas pétreas expressas, porque apenas os direitos e 
+garantias fundamentais podem ser assim classificados, sendo, contudo, inegável que vários dos direitos sociais 
+são cláusulas pétreas, ainda que implícitas. 
+ 
+Isso porque, os direitos e garantias individuais (direitos de liberdade), só podem ser plenamente usufruídos se 
+algumas condições materiais básicas forem asseguradas ao indivíduo - essas condições materiais básicas 
+compreende o direito à saúde, à alimentação, à educação, à moradia etc. que são fornecidas por meio dos direitos 
+sociais. 
+ 
+Dessa forma, muitos direitos sociais são pressupostos para que o indivíduo possa usufruir dos direitos e garantias 
+individuais. 
+ 
+Como os direitos e garantias individuais são cláusulas pétreas expressas, e certos direitos sociais constituem 
+pressupostos para o seu exercício, esses direitos sociais também devem ser considerados cláusulas pétreas, ainda 
+que implícitas.  
+ 
+Sem direitos sociais como a educação, a saúde e a moradia (por exemplo), o indivíduo não pode usufruir de sua 
+liberdade de forma plena. 
+  
+Os dois trechos a seguir ilustram a íntima relação entre determinados direitos sociais que são pressupostos para 
+o usufruto dos direitos individuais e as cláusulas pétreas. 
+  
+- “A liberdade é esvaziada quando não são asseguradas as condições materiais mínimas para que as pessoas 
+possam desfrutá-la de forma consciente.” (Daniel Sarmento) 
+  
+- “Oferecer direitos políticos ou salvaguardas contra o Estado a homens seminus, analfabetos, subnutridos, 
+doentes é zombar de sua condição: eles precisam de ajuda médica ou de educação antes de poderem 
+compreender ou aproveitar um aumento em sua liberdade” (Isaiah Berlin). 
+  
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+CF, art. 60, §4º: “Não será objeto de deliberação a proposta de emenda tendente a abolir: 
+I - a forma federativa de Estado; 
+II - o voto direto, secreto, universal e periódico; 
+III - a separação dos Poderes; 
+IV - os direitos e garantias individuais.” 
+  
+1.3. O problema quanto à efetividade 
+- Fatores:  
+I) Textura aberta => Princípios => concretização => políticas públicas 
+ 
+Os dispositivos que versam sobre direitos sociais possuem textura aberta, ou seja, não possuem termos muito 
+precisos (exemplo: direito à saúde/moradia). 
+ 
+A maioria dos direitos sociais está consagrada em princípios. 
+ 
+A concretização dos princípios ocorre, sobretudo, por meio de políticas públicas - elas viabilizam que os direitos 
+sejam usufruídos no caso concreto.  
+  
+II) Direitos prestacionais => alto custo x limitações orçamentárias 
+A grande maioria dos direitos sociais possui caráter prestacional, ou seja, exigem do Estado prestações materiais 
+(saúde: contratação de médicos, construção de hospitais, fornecimento de medicamento; educação: criação de 
+escolas, contratação de professores, fornecimento de merenda e material escolar etc.) ou jurídicas (segurança 
+pública). 
+ 
+Tais prestações têm um alto custo e o Estado possui limitações orçamentárias. 
+  
+- Menor efetividade que os direitos de defesa:  
+Pelas razões expostas, os direitos sociais possuem menor efetividade quando comparados aos direitos de defesa 
+pois estes possuem custo menor ao Estado e possuem implementação mais fácil. 
+ 
+2. Críticas à adjudicação 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+Nenhuma das críticas a serem trabalhadas são obstáculos intransponíveis à intervenção do Poder Judiciário em 
+matéria de direitos sociais. Entretanto, todas elas fornecem importantes razões contributivas para a definição de 
+parâmetros na atuação jurisdicional. 
+  
+Bloco 04: 
+2.1. Separação dos poderes/legislador positivo 
+Intervenção do PJ = usurpação de competências do PL e PE. 
+Aqueles que alegam que há uma violação à separação de poderes sustentam que a intervenção do Poder Judiciário 
+nos direitos sociais acaba usurpando as competências dos poderes cujos membros foram eleitos 
+democraticamente (Executivo e Legislativo). 
+ 
+Esta é uma crítica baseada em uma premissa antiga do que significava a separação de Poderes, na qual o juiz 
+atuaria como “boca da lei” (apenas revelaria o sentido contido na norma). No entanto, esta visão, tal qual 
+formulada por Montesquieu, foi construída em meados do Século XVIII e por outra sociedade completamente 
+distinta da contemporânea. 
+  
+II- “Legislador negativo” (Hans Kelsen) 
+Em relação ao dogma do “legislador negativo”, é importante lembrar que, quando Kelsen surgiu com essa ideia, 
+ele sustentava que o Tribunal Constitucional poderia declarar a inconstitucionalidade de leis, algo que, na época, 
+era inimaginável. 
+ 
+Para o estudioso, quando o Tribunal Constitucional declarava a inconstitucionalidade de leis, ele agia como uma 
+espécie de legislador negativo, ou seja, era como se ele estivesse revogando a lei. 
+ 
+De acordo com Kelsen, o Tribunal Constitucional poderia atuar como legislador negativo, mas nunca poderia atuar 
+como legislador positivo (criando normas). 
+  
+Essa ideia está superada, pois, na época, vigiam constituições liberais. 
+ 
+Assim, em relação à crítica relativa ao dogma do legislador negativo, é necessário entender que, na época da 
+construção desse entendimento, as constituições eram essencialmente liberais, ao contrário das atuais, nas quais 
+são previstos inúmeros deveres aos Poderes Públicos. 
+  
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+Se a Constituição exige ações positivas do Estado (prestações materiais e jurídicas) e o poder público se omite, o 
+Poder Judiciário precisa intervir de diferentes formas, não somente invalidando o ato. 
+  
+III - Contracrítica: Normatividade e supremacia da Constituição => papel do PJ. 
+A normatividade e a supremacia da Constituição exigem do Poder Judiciário uma atuação no sentido de assegurar 
+o cumprimento das normas. 
+ 
+Quando o Poder Judiciário determina que um determinado direito social seja implementado, ele está impondo o 
+cumprimento de uma norma suprema, que é a Constituição. 
+ 
+Em um Estado Democrático de Direito, o papel do Poder Judiciário é interpretar e aplicar tanto a Constituição 
+quanto as leis, resguardando os direitos e assegurando o respeito ao ordenamento jurídico. 
+  
+A Constituição é um conjunto de normas, as quais são dotadas de supremacia, logo, trata-se de normas que 
+subordinam o Legislativo, o Executivo e o Judiciário. 
+ 
+Quando o Legislativo e o Executivo descumprem a constituição, é papel do Poder Judiciário aplicar a constituição 
+e as leis. 
+  
+2.2. Ausência de legitimidade democrática do Poder Judiciário 
+- Argumento: Os membros do Poder Judiciário não são eleitos pelo povo. Assim sendo, seria impróprio retirar dos 
+poderes legitimados pelo voto popular a prerrogativa de decidir de que modo os recursos públicos devem ser 
+gastos. 
+ 
+- Recursos públicos = tributos pagos pelo povo. 
+Os recursos que custeiam os direitos sociais são públicos, ou seja, são provenientes, em sua maioria, dos tributos 
+pagos pelo povo. Logo, cabe ao povo decidir onde os recursos serão aplicados e não ao Poder Judiciário. 
+  
+- Contracrítica: A contracrítica se baseia na ideia de democracia substancial. 
+Atualmente, a democracia não é vista apenas como uma democracia meramente formal, mas também como 
+substancial. 
+  
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+A democracia substancial preceitua que não basta analisar apenas a vontade da maioria, deve-se indagar o 
+conteúdo da vontade. 
+] 
+A democracia substancial envolve a vontade da maioria, mas também abrange o respeito aos direitos básicos de 
+todos, inclusive das minorias. 
+ 
+Cabe ao Poder Judiciário exercer esse papel contramajoritário, pois seus membros são vitalícios e, por esse 
+motivo, não precisam se preocupar com a opinião popular (em tese). 
+  
+2.3. Capacidades institucionais 
+- Otimização dos gastos públicos: 
+Em relação às capacidades institucionais, a ideia é que a melhor forma de otimizar a eficiência dos gastos públicos 
+é deixando essa função para o Poder Executivo. 
+ 
+O Poder Executivo possui uma visão global, ou seja, uma visão de macro justiça. O Poder Judiciário, por sua vez, 
+possui uma visão de micro justiça, pois limita a sua visão à lide existente (autor e réu). 
+ 
+O Poder Judiciário não possui expertise para definir a alocação de recursos. 
+  
+Para uma otimização dos gastos públicos, é necessária uma visão mais ampla dos problemas. Assim, a intervenção 
+judicial deve ser comedida e parcimoniosa (e não proativa). 
+ 
+- Desorganização administrativa e orçamentária: 
+A intervenção do Poder Judiciário poderia causar uma desorganização administrativa e orçamentária. 
+  
+2.4. Acesso restrito ao Poder Judiciário 
+- Políticas públicas => redução de desigualdades sociais: 
+Embora a CF/1988 tenha dado um grande passo no sentido de garantir o acesso ao Poder Judiciário (assistência 
+judiciária gratuita, defensoria pública, acesso à justiça), apenas um percentual reduzido dos brasileiros consegue 
+ter acesso ao Judiciário. 
+  
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+Assim, se o objetivo dos direitos sociais é reduzir as desigualdades, permitir que um grupo de pessoas 
+“privilegiadas” tenha acesso ao Poder Judiciário para fazer valer os seus direitos acaba por aumentar as 
+desigualdades existentes. 
+ 
+Em outras palavras, ao determinar que os gastos sejam alocados para atender aquelas pessoas, as outras, que 
+sequer possuem acesso ao Judiciário, acabariam sendo prejudicadas. Portanto, as desigualdades seriam 
+aumentadas e não reduzidas. 
+  
+- Atuação sem critérios: prejudicial a quem mais precisa. 
+Se o Poder Judiciário atua sem critérios, ele acaba prejudicando quem mais precisa da ação do Estado. 
+  
+O STF tem tentado estabelecer alguns parâmetros envolvendo, sobretudo, o direito à saúde, como forma a evitar 
+que cada magistrado decida de um modo. 
+ 
+Bloco 05: 
+- STF - RE 684.612/RJ: “1. A intervenção do Poder Judiciário em políticas públicas voltadas à realização de direitos 
+fundamentais, em caso de ausência ou deficiência grave do serviço, não viola o princípio da separação dos 
+poderes. 
+2. A decisão judicial, como regra, em lugar de determinar medidas pontuais, deve apontar as finalidades a serem 
+alcançadas e determinar à Administração Pública que apresente um plano e/ou os meios adequados para 
+alcançar o resultado; 
+3. No caso de serviços de saúde, o déficit de profissionais pode ser suprido por concurso público ou, por exemplo, 
+pelo remanejamento de recursos humanos e pela contratação de organizações sociais (OS) e organizações da 
+sociedade civil de interesse público (OSCIP).” 
+  
+2.5. Custos dos direitos sociais e a reserva do possível 
+Tese falaciosa => Stephen Holmes e Cass Sunstein (“The cost of rights”) 
+ 
+A tese de que apenas determinados direitos sociais possuem um custo é falaciosa. Todo direito possui um custo. 
+  
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+Stephen Holmes e Cass Sunstein, na obra “The cost of rights”, analisaram os gastos do governo estadunidense 
+após 11 de setembro de 2001. Eles concluíram que os EUA gastaram mais com direitos individuais do que 
+propriamente com direitos sociais. 
+  
+Escassez de recursos: decisões alocativas/desalocativa; “Escolhas trágicas” (Guido Calabresi e Philip Bobbit); 
+Toda decisão alocativa é também desalocativa. Ou seja, o orçamento é algo restrito e, diante disso, é necessário 
+realizar algumas escolhas, as quais foram denominadas de “escolhas trágicas” por Guido Calabresi e Philip Bobbit. 
+ 
+Todos os direitos sociais são importantes e, quando se alocam recursos para efetuar um direito, automaticamente, 
+estes recursos estão sendo desalocados de outros direitos. 
+ 
+  
+3. “Reserva do possível” 
+A expressão “reserva do possível” surgiu em uma decisão do Tribunal Constitucional Federal da Alemanha em 
+1972 – Caso numerus clausus. 
+  
+O caso, denominado de “numerus clausus”, consistiu em uma ação, feita por um grupo de pessoas, exigindo que 
+o Estado alemão fornecesse vagas em universidades públicas. A ação foi fundamentada no sentido de que, embora 
+a Constituição alemã não garanta o direito à educação, ela assegura o exercício de qualquer ofício ou profissão. 
+Portanto, se a constituição garante a livre escolha de qualquer profissão e se existem profissões que exigem nível 
+superior, o Estado estaria obrigado a proporcionar o acesso gratuito às universidades públicas. Do contrário, a 
+pessoa não possuiria uma plena liberdade para escolher e exercer a profissão que bem entender. 
+  
+O Tribunal Constitucional Federal da Alemanha, ao analisar o tema, disse que, de fato, para ocorrer o pleno 
+exercício dessa liberdade, seria necessário que o Estado proporcionasse o acesso de todos às universidades. No 
+entanto, embora isso fosse desejável, não seria possível exigir essa conduta do Estado em virtude de 
+possibilidades fáticas, orçamentárias, entre outras. 
+  
+- Dimensões: 
+O princípio da reserva do possível possui três dimensões: 
+I) Possibilidade fática: consiste na disponibilidade de recursos necessários para a satisfação do direito 
+prestacional. 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+Para que algo possa ser exigido do Estado, o primeiro requisito é que existam recursos disponíveis para atender a 
+uma determinada prestação. Se não há recursos suficientes para o Estado custear o direito social, não se pode 
+exigir dele esta prestação. 
+  
+Atenção: A inexistência de recursos orçamentários não se confunde com a alocação indevida de recursos. Por 
+vezes, o Estado possui recursos suficientes, mas eles estão mal distribuídos. 
+  
+II) Possibilidade jurídica: envolve dois aspectos:  
+A existência de autorização orçamentária para cobrir as despesas pleiteadas e o respeito às competências 
+federativas. 
+ 
+O Brasil possui, como entes federativos, a União, os estados, o DF e os municípios. 
+ 
+Para se exigir determinada prestação de um determinado ente federativo, é necessário verificar se a competência 
+para tal é daquele ente federativo.   
+  
+III) Razoabilidade: 
+Se trata da razoabilidade da universalização da prestação exigida considerando os recursos efetivamente 
+existentes. 
+ 
+Não deve o juiz analisar se é razoável exigir do Estado a prestação apenas para o autor da ação, pois, para uma 
+única pessoa, o orçamento será suficiente. Entretanto, pelo princípio da isonomia, todos os que se encontram na 
+mesma situação possuem o mesmo direito. 
+  
+Em suma: A razoabilidade deve ser analisada não individualmente, mas em face da universalização da prestação 
+exigida. 
+  
+- Ações coletivas: 
+Se a demanda deve ser analisada sob o aspecto universal (e não individual) as ações coletivas são, em geral, o 
+melhor instrumento para efetivar direitos sociais. Isso porque, nessas ações, existe uma maior possibilidade de o 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+Poder Judiciário analisar, de forma mais ampla, quem necessita daquele tipo de prestação e se esta precisa ser 
+atendida ou não. 
+ 
+Entretanto, nas ações coletivas, o Poder Judiciário tende a ser menos generoso do que nas ações individuais. 
+  
+- Matéria de defesa do Estado: 
+A reserva do possível é uma matéria de defesa do Estado. Assim, cabe ao Estado o ônus de demonstrar, por meio 
+de um justo motivo objetivamente aferível, que não há como atender aquela demanda. Do contrário, a reserva 
+do possível não será aceita como argumento para que a demanda não seja atendida. 
+ 
+- O direito à saúde: responsabilidade solidária  
+Como o direito à saúde é de responsabilidade solidária dos entes federativos, todos eles podem ser demandados 
+conjunta ou individualmente para atender a demanda. 
+  
+Exemplo de admissão da reserva do possível como fundamento da decisão: 
+TJRS – Apelação Cível nº 70014417869: “(...) ASSISTÊNCIA À SAÚDE. Fornecimento e tratamento ortodôntico.  
+DESCABIMENTO. CLÁUSULA DA RESERVADO POSSÍVEL. Tratamento ortodôntico, in casu, tem finalidade 
+meramente estética, e não oferece risco à vida da criança. Interpretação das normas constitucionais não autoriza 
+o atendimento ao pleito. Observância da cláusula da reserva do possível. Precedentes do STF e desta Corte.” 
+  
+ 

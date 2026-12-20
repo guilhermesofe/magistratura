@@ -1,0 +1,810 @@
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+MARCELO NOVELINO  
+DIREITO CONSTITUCIONAL  
+AULA 9 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário 
+• 
+Parâmetro 
+• 
+Objeto 
+• 
+Perspectivas 
+• 
+Participação de órgãos e entidades 
+• 
+Amicus curiae 
+• 
+PGR 
+• 
+AGU 
+• 
+Liminar 
+ 
+Bloco 1 
+CONTROLE CONCENTRADO-ABSTRATO (continuação) 
+ 
+• Panorama do estudo:  
+1. Aspectos introdutórios; (Já estudado) 
+2. Legitimidade ativa; (Já estudado) 
+3. Parâmetro;  
+4. Objeto;  
+
+2 
+www.g7juridico.com.br 
+ 
+5. Participação de órgãos e entidades;  
+6. Liminar;  
+7. Decisão de mérito. 
+ 
+3. Parâmetro  
+Parâmetro é a norma de referência para o controle de constitucionalidade. Norma da constituição 
+supostamente violado. 
+ 
+Quando se fala do parâmetro, o aluno precisa entender que há uma diferença entre o pedido e a causa de 
+pedir.  
+✓ O pedido se refere à declaração de constitucionalidade ou inconstitucionalidade de uma norma. Neste 
+caso, há a regra da adstrição. 
+✓ A causa de pedir é o dispositivo constitucional supostamente violado. 
+ 
+Causa de pedir aberta (“cognição aberta”) 
+Causa de pedir aberta significa que o STF não fica restrito ao parâmetro que foi invocado na petição inicial. 
+• 
+O pedido de uma ADC é a declaração de constitucionalidade de uma norma. Em uma ADI, o pedido é 
+a declaração de inconstitucionalidade de uma norma. A causa de pedir é a violação de determinado 
+dispositivo da CF. 
+• 
+Na causa de pedir aberta, o STF pode analisar a ação tendo como parâmetro não só o dispositivo 
+indicado na inicial, mas todas as normas da Constituição Federal. Em outras palavras, o STF não é 
+vinculado ao parâmetro invocado pelo legitimado ativo. A Corte pode entender que houve ofensa de 
+qualquer dispositivo da constituição, mesmo que eles não tenham sido ventilados na ação. 
+ 
+STF - ADI 2.396/MC: “[...] 4. ADIN. Cognição aberta. O Tribunal não está adstrito aos fundamentos invocados 
+pelo autor, podendo declarar a inconstitucionalidade por fundamentos diversos dos expendidos na inicial.” 
+ 
+STF - ADI 3.576/RS: “[...] ALEGAÇÃO DE OFENSA AO ART. 155, § 2º, XII, G, DA CONSTITUIÇÃO FEDERAL. 
+INOCORRÊNCIA. CAUSA DE PEDIR ABERTA. ART. 167, IV, DA CARTA MAGNA.” 
+ 
+I) ADI e ADC:  
+Parâmetro: essas ações podem ter como parâmetro qualquer norma formalmente constitucional.  
+
+3 
+www.g7juridico.com.br 
+ 
+✓ O que importa, para fins de controle de constitucionalidade, conforme já visto anteriormente, não é 
+o conteúdo da norma, mas a supremacia formal da CF/1988 . 
+ 
+São normas formalmente constitucionais aquelas elaboradas por um procedimento mais solene do que o 
+processo legislativo ordinário. 
+A CF/1988 possui três partes: 
+• 
+Preâmbulo; 
+• 
+Parte permanente (art. 1º ao art. 250); 
+• 
+ADCT. 
+ 
+Observações:  
+✓ O preâmbulo não tem força normativa, sendo apenas diretriz hermenêutica. Assim sendo, ele não 
+serve como parâmetro. 
+✓ Toda a parte permanente da CF/1988 pode ser invocada como parâmetro. 
+✓ As normas de eficácia exaurível do ADCT podem ser utilizadas como parâmetro. Entretanto, as normas 
+do ADCT de eficácia exaurida não são parâmetros para ADI e ADC. 
+✓ Os tratados e convenções de direitos humanos aprovados pelo rito da CF, art. 5º, § 3º são equivalentes 
+às emendas constitucionais e, portanto, podem ser utilizados como parâmetro, pois são formalmente 
+constitucionais. 
+✓ As emendas constitucionais que estão fora do texto constitucional (exemplo: EC 107/2020 – Adiou as 
+eleições) também servem somente  como parâmetro enquanto não tiverem exaurido seus efeitos. A 
+partir do momento em que forem aplicadas, elas perdem a aptidão para produzir os efeitos que lhe 
+são próprios, logo, não servem mais como parâmetro para o controle de constitucionalidade. 
+ 
+II) ADPF  
+A ADPF é a ação de arguição de descumprimento de preceito fundamental. Logo, o parâmetro deve ser um 
+determinado preceito fundamental (não se trata de qualquer norma prevista na CF). 
+ 
+Questão: O que é um preceito fundamental? 
+Não há um consenso na doutrina sobre isso. O STF, na ADPF n° 1, entendeu que é o próprio Tribunal Supremo, 
+como guardião da constituição, que irá determinar casuisticamente quais são os preceitos fundamentais da 
+lei maior.  
+
+4 
+www.g7juridico.com.br 
+ 
+✓ “Preceito fundamental”, para José Afonso da Silva, é a norma imprescindível à identidade da 
+constituição e ao regime por ela adotado. 
+ 
+Exemplos de preceitos fundamentais:  
+• Princípios fundamentais – art. 1º ao 4º da CF/1988 (Título I da Constituição Federal).  
+ 
+• Direitos e garantias fundamentais (Título II da Constituição Federal)  
+ 
+• Princípios constitucionais sensíveis (CF, art. 34, VII).  
+Obs.: Princípios constitucionais sensíveis são aqueles que, caso sejam violados, podem gerar uma intervenção 
+federal no Estado.  
+ 
+• Cláusulas pétreas – São normas que tratam da forma federativa de Estado, da separação de Poderes, do 
+voto direto/secreto/universal/periódico e dos direitos e garantias individuais. 
+ 
+4. Objeto  
+Quando se fala em objeto, há referência ao ato normativo impugnado/questionado em uma ADI, ADC ou 
+ADPF. 
+ 
+Atenção: Não confundir o parâmetro (norma constitucional violada) com o objeto (ato normativo violador da 
+constituição). 
+ 
+I) Pedido: regra da adstrição ao pedido. 
+Obs.: No caso do parâmetro, a causa de pedir é aberta, ou seja, quando se alega a violação a um dispositivo 
+da Constituição, o STF não fica limitado àquele dispositivo. Em relação ao objeto, aplica-se a regra de adstrição 
+ao pedido. Assim sendo, se, exemplificativamente, foi pedida a declaração de inconstitucionalidade da lei X, o 
+STF somente pode declarar a inconstitucionalidade daquela lei. 
+ 
+O pedido é a declaração de inconstitucionalidade de uma lei. Como há a inércia da jurisdição, o STF precisa ser 
+provocado para declarar a inconstitucionalidade e, ao ser provocado, ele fica adstrito ao objeto impugnado. 
+✓ Assim, em regra, o STF não pode declarar a inconstitucionalidade de normas que não foram 
+questionadas por meio de ADI, ADC e ADPF. 
+
+5 
+www.g7juridico.com.br 
+ 
+ 
+STF- ADI 2.182/DF: “1. Questão de ordem: pedido único de declaração de inconstitucionalidade formal de lei. 
+Impossibilidade de examinar a constitucionalidade material.”  
+ 
+ 
+Exceções: Há casos em que o STF, mesmo sem ter sido provocado em relação a um dispositivo específico, 
+pode declarar a sua inconstitucionalidade. 
+ 
+• Quando houver interdependência entre os dispositivos.  
+Por vezes, determinados dispositivos não fazem sentido sozinhos, sendo interdependentes. Assim, 
+excepcionalmente, o STF pode declarar a inconstitucionalidade de outro dispositivo que não tenha sido 
+questionado (inconstitucionalidade por arrastamento).  
+ 
+• Inconstitucionalidade consequente.  
+Em alguns casos, a inconstitucionalidade de uma norma é consequência da inconstitucionalidade de outra 
+(que é seu fundamento de validade). 
+Exemplo: se uma lei é inconstitucional porque foi feita por uma determinada Assembleia Legislativa que  
+tratou de matéria de competência da União, o decreto do governador que regulamentou a referida lei também 
+é inconstitucional. Assim sendo, o STF pode declarar a inconstitucionalidade do decreto em consequência da 
+inconstitucionalidade da lei.  
+ 
+STF - ADI n. 4451-MC-REF/DF: “[...] 8. Suspensão de eficácia do inciso II do art. 45 da Lei 9.504/1997 e, por 
+arrastamento, dos § 4º e § 5º do mesmo artigo, incluídos pela Lei 12.034/2009.”  
+ 
+• Revogação por ato de semelhante conteúdo.  
+Imagine que a lei “A” tenha sido objeto de uma ADI e, no momento do julgamento da ação, os ministros 
+percebem que a lei “A” foi revogada pela lei “B”. A norma “B”, por sua vez, possui conteúdo praticamente 
+idêntico ao da lei “A”. Neste caso, como os conteúdos são muito semelhantes, é possível prosseguir o 
+julgamento tendo como objeto a lei “B”. 
+ 
+STF – ADI 3.147 – ED/PI: “A derrogação do ato normativo originalmente atacado (Decreto 11.435/2004 do 
+Estado do Piauí) não impede a formulação de juízo de inconstitucionalidade do ato superveniente com 
+
+6 
+www.g7juridico.com.br 
+ 
+semelhante conteúdo (Decreto 11.248/2006) e, como o anterior, afrontoso à Súmula Vinculante/STF 2.”  
+ 
+Bloco 2 
+ 
+II) Perspectivas  
+Para saber se o ato pode ou não ser impugnado em ADI, ADC e ADPF, é necessário analisar o fato sobre três 
+perspectivas diferentes: material (conteúdo), temporal (momento de elaboração) e espacial (local de onde 
+emanou o ato) 
+ 
+ADI e ADC  
+ 
+CF, art. 102, I: “Compete ao Supremo Tribunal Federal, precipuamente, a guarda da Constituição, cabendo-
+lhe: I - processar e julgar, originariamente: a) a ação direta de inconstitucionalidade de lei ou ato normativo 
+federal ou estadual e a ação declaratória de constitucionalidade de lei ou ato normativo federal”.  
+ 
+ADPF  
+ 
+A ADPF é regulamentada na Lei 9.882/1999. 
+ 
+Lei 9.882/99, art. 1º: “A arguição prevista no § 1o do art. 102 da Constituição Federal será proposta perante o 
+Supremo Tribunal Federal, e terá por objeto evitar ou reparar lesão a preceito fundamental, resultante de ato 
+do Poder Público.  
+Parágrafo único. Caberá também arguição de descumprimento de preceito fundamental:  
+I - quando for relevante o fundamento da controvérsia constitucional sobre lei ou ato normativo federal, 
+estadual ou municipal, incluídos os anteriores à Constituição;”  
+ 
+Observações: 
+1ª) O objeto da ADPF é mais amplo: qualquer ato do poder público. 
+Exemplo: uma decisão judicial pode ser objeto de ADPF (mas não de ADI nem de ADC). 
+ 
+2ª) O parágrafo único do art. 1º cita um objeto mais restrito, pois o dispositivo fala em “lei ou ato normativo”. 
+Entretanto, o dispositivo deve ser lido à luz do “caput”. 
+
+7 
+www.g7juridico.com.br 
+ 
+✓ Na perspectiva espacial, há um objeto mais amplo, pois inclui lei ou ato normativo das esferas federal, 
+estaduais ou municipais. 
+✓ O STF entende que o descumprimento é mais amplo do que a inconstitucionalidade. 
+ 
+ 
+Perspectiva material  
+ADI e ADC 
+A ADI e a ADC devem ter como objeto lei ou ato normativo vigente e eficaz, que viole diretamente a 
+constituição.  
+Exemplo: se uma portaria for ato normativo e tiver generalidade e abstração, sendo vigente e eficaz, poderá 
+e violar diretamente a constituição, ela pode ser objeto de ADI. 
+ 
+Observações: 
+1ª) O STF, antigamente, não admitia a lei de efeitos concretos como objeto de ADI e ADC. 
+✓ Lei de efeitos concretos é aquela que é lei apenas em sentido formal, pois, materialmente, ela é ato 
+administrativo.  
+✓ A partir de 1998, o STF passou a admitir a lei de efeitos concretos como objeto de ADI e ADC, pois a 
+CF/1988 não faz diferenciação entre as leis para o fim de controle de constitucionalidade. 
+✓ Entretanto, qualquer tipo de lei, inclusive aquela de efeitos concretos, é admitida como objeto de ADI 
+e ADC. 
+ 
+2ª) O ato normativo, para ser considerado normativo, deve conter as características da generalidade e 
+abstração. 
+ 
+STF - ADI 4.049/DF-MC: “[...] a lei não precisa de densidade normativa para se expor ao controle abstrato de 
+constitucionalidade, devido a que se trata de ato de aplicação primária da Constituição. Para esse tipo de 
+controle, exige-se densidade normativa apenas para o ato de natureza infralegal”. 
+ 
+Não são admitidos como objeto de ADC e ADI:  
+ 
+I) Atos tipicamente regulamentares.  
+ 
+
+8 
+www.g7juridico.com.br 
+ 
+Atenção: O professor chama a atenção para o fato de que ele mencionou “atos tipicamente regulamentares” 
+e não “decretos e regulamentos”. Ele destaca que um decreto pode ser objeto de ADI ou ADC, desde que ele 
+tenha generalidade, abstração e viole diretamente a Constituição. 
+ 
+✓ O ato tipicamente regulamentar é aquele que regulamenta  uma norma infraconstitucional.  
+Exemplos: decretos, portarias, ordens de serviço etc. 
+✓ Em suma: Não se deve verificar o nome do ato para analisar se ele pode ou não ser objeto de ADI ou 
+ADC, mas sim a sua natureza.  
+ 
+II) Normas constitucionais originárias.  
+O STF não admite que uma norma constitucional originária, feita pelo Poder que criou o próprio STF, seja 
+questionada perante ele.  
+Neste caso, aplica-se o princípio da unidade da constituição. Logo, uma norma originária não pode ser 
+questionada em face de outra norma originária da CF/1988. 
+ 
+III) Leis ou normas de efeitos concretos já exauridos.  
+Uma lei de efeitos concretos, conforme já visto, pode ser objeto de ADI ou ADC. Entretanto, se ela já tiver os 
+efeitos exauridos, ela não será mais eficaz e não poderá ser objeto de declaração de inconstitucionalidade. 
+ 
+IV) Leis com eficácia suspensa pelo Senado. 
+Se uma determinada lei é declarada inconstitucional pelo STF e o Senado suspende a execução da lei, esta não 
+se aplica a mais ninguém e, portanto, é como se a eficácia dela estivesse exaurida e não caberia o controle de 
+constitucionalidade abstrato. 
+ 
+V) Leis temporárias.  
+As leis temporárias possuem um prazo determinado para produzirem a eficácia. Esgotado o período, elas 
+deixam de produzir efeitos.  
+Estas leis, em regra, não podem ser objeto de ADC e ADI. No entanto, existem duas exceções à esta regra:  
+a) Impugnação em tempo adequado e inclusão em pauta de julgamento do STF antes do exaurimento da 
+eficácia.  
+b) Apesar do fim lapso temporal fixado, a norma continua produzindo consequências para o futuro. 
+ 
+
+9 
+www.g7juridico.com.br 
+ 
+VI) Normas revogadas.  
+A regra é que uma norma revogada não seja mais admitida como objeto de ADI ou de ADC.  
+ 
+✓ Obs.: Se uma norma foi revogada, não há mais ofensa à supremacia da CF, logo, ela não pode ser 
+objeto de ADI ou ADC.  Se ela, porventura, violou direitos subjetivos, em regra, aqueles que tiveram 
+seus direitos violados deverão recorrer ao Poder Judiciário (controle incidental, feito a partir do caso 
+concreto). 
+ 
+VII) Norma declarada constitucional ou inconstitucional pelo Plenário do STF 
+ 
+Se a norma já foi declarada constitucional ou inconstitucional pelo Pleno, ela não pode ser novamente 
+impugnada nem por ADI nem por ADC. 
+• 
+Se o Plenário tiver declarado a norma inconstitucional, essa lei não pode mais ser aplicada e isso ocorre 
+em virtude do efeito erga omnes e vinculante da decisão. Neste caso, a norma não pode voltar a viger 
+em hipótese alguma. (regra) 
+ 
+Se o STF (plenário) declarou a norma constitucional, esta lei só poderá ser novamente impugnada se houver 
+uma mudança nas circunstâncias fático-jurídicas que justifique uma nova análise a ser realizada pelo Pleno do 
+Tribunal. 
+ 
+Bloco 3 
+ 
+4.1.2. ADPF  
+ 
+Perspectiva material  
+Definição: a ADPF pode ter como objeto ato do poder público que viole diretamente preceito fundamental da 
+constituição.  
+✓ Neste caso, não há a exigência de que o ato seja vigente e eficaz, bastando que viole diretamente a 
+Constituição. 
+ 
+Não são admitidos como objeto de ADPF:  
+I) Atos tipicamente regulamentares não são admitidos como objeto da ADPF, pois eles não violam diretamente 
+
+10 
+www.g7juridico.com.br 
+ 
+um preceito fundamental. 
+ 
+II) Normas constitucionais originárias. 
+O princípio da unidade da constituição afasta a tese da hierarquia entre normas da CF. Logo, uma norma feita 
+pelo Poder Constituinte Originário não pode ser questionada em ADI, ADC ou ADPF. 
+ 
+III) Súmulas comuns e vinculantes.  
+No caso das súmulas comuns, a decisão dada pelo STF foi anterior ao novo CPC. Com o CPC/2015, houve uma 
+valorização dos precedentes. Desse modo, as súmulas, mesmo não sendo vinculantes, passaram a ser  de 
+observância obrigatória pelos tribunais inferiores.  
+ 
+No caso da Súmula Vinculante, há um caráter normativo. Neste caso, entretanto, existe procedimento 
+específico (pedido de cancelamento ou revisão) para revogar ou alterar o enunciado de súmula vinculante. 
+Assim, existindo outro meio igualmente eficaz, não se admite a súmula vinculante como objeto da ADPF 
+(caráter subsidiário da ADPF). 
+ 
+IV) Proposta de emendas à constituição  
+A proposta de emenda não é um ato do poder público pronto e acabado. Trata-se de ato em formação e, 
+portanto, não pode ser objeto de ADPF.  
+ 
+V) Decisões judiciais transitadas em julgado  
+A decisão judicial é ato do poder público. Logo, a decisão judicial pode ser objeto de ADPF. 
+ 
+Atenção: A decisão judicial transitada em julgado não pode ser objeto ADPF, do contrário, seria um sucedâneo 
+da ação rescisória. 
+ 
+ADPF pode ter o veto como objeto? 
+O professor destaca que a jurisprudência do STF não admitia o veto (político ou jurídico) como objeto da ADPF. 
+Entretanto, em 2021, o STF proferiu uma decisão alterando o seu entendimento sobre o tema. Assim sendo, 
+atualmente, o STF admite o veto jurídico como objeto de ADPF. 
+ 
+STF – ADPF 1 QO/RJ (3.2.2000): “8. No processo legislativo, o ato de vetar, por motivo de 
+
+11 
+www.g7juridico.com.br 
+ 
+inconstitucionalidade ou de contrariedade ao interesse público, e a deliberação legislativa de manter ou 
+recusar o veto, qualquer seja o motivo desse juízo, compõem procedimentos que se hão de reservar à esfera 
+de independência dos Poderes Políticos em apreço 9. Não é, assim, enquadrável, em princípio, o veto, 
+devidamente fundamentado, pendente de deliberação política do Poder Legislativo – que pode, sempre, 
+mantê-lo ou recusá-lo, – no conceito de ‘ato do Poder Público’, para os fins do art. 1º, da Lei nº 9882/1999. 
+Impossibilidade de intervenção antecipada do Judiciário,– eis que o projeto de lei, na parte vetada, não é lei, 
+nem ato normativo, – poder que a ordem jurídica, na espécie, não confere ao Supremo Tribunal Federal, em 
+via de controle concentrado.” 
+ 
+- STF – ADPF 714/DF, 715/DF e 718/DF (13.2.2021): [...] “3. Novo veto, após sanção parcial, contra dispositivo 
+anteriormente sancionado, que determinava a utilização de máscaras em presídios. 4. Admissibilidade de 
+ADPF contra veto por inconstitucionalidade. 5. Impossibilidade de arrependimento ao veto.” 
+ 
+✓ O professor ressalta que, na doutrina, havia quem defendesse a possibilidade de o veto ser objeto de 
+ADPF. Gustavo Binenbojm sempre destacou a necessidade de diferenciar o veto político  (o Presidente 
+da República entende que o projeto de lei é contrário ao interesse público) do veto jurídico (o 
+Presidente da República entende que o projeto de lei viola a constituição). Para o autor, o veto político 
+não pode ser objeto de ADPF, pois a análise é eminentemente política. Já o veto jurídico poderia ser 
+objeto de ADPF pelo STF. 
+ 
+STF – ADPF 893/DF (21.6.2022): [...] “4. Ultrapassado o prazo de 15 (quinze) dias do art. 66, § 1º, da 
+Constituição, o texto do projeto de lei é, necessariamente, sancionado (art. 66, § 3º), e o poder de veto não 
+pode mais ser exercido. O fato de o veto extemporâneo ter sido mantido na forma do art. 66, § 4º, da 
+Constituição não altera a conclusão pela sua inconstitucionalidade. O ato apreciado pelo Congresso Nacional 
+nem sequer poderia ter sido praticado.” 
+ 
+✓ Atualmente, o STF entende que veto jurídico pode ser objeto de ADPF e veto político pode ser objeto 
+de ADPF, mas apenas em relação a aspectos formais.   
+ 
+ADPF pode ter como objeto leis já revogadas? 
+No caso da ADPF e do seu caráter subsidiário, o STF admitiu que leis revogadas sejam objeto dessa ação. 
+ 
+
+12 
+www.g7juridico.com.br 
+ 
+STF – ADI 2.028/DF (transformada em ADPF pela fungibilidade): “[...] por coerência com os precedentes do 
+Tribunal, as ações diretas ora em exame devem ser conhecidas como Ações de Arguição de Descumprimento 
+de Preceito Fundamental, já que estas admitem a impugnação de atos normativos já revogados...”  
+ 
+Perspectiva Temporal  
+Neste caso, analisa-se o momento em que o ato foi elaborado (antes ou após o parâmetro invocado).  
+ 
+1. ADC  e ADI 
+ 
+- Normas posteriores ao parâmetro; 
+No caso da ADC e da ADI, elas só podem ter como objeto normas posteriores ao parâmetro invocado 
+(Constituição ou EC). Isso ocorre porque, no Brasil, como regra, não se adota a hipótese de 
+inconstitucionalidade superveniente. 
+ 
+Atenção: A ADC foi introduzida pela EC 03/93. Como a ADC foi criada em 1993, ela poderia ter por objeto uma 
+lei anterior à sua criação?  
+SIM.  
+Exemplo: A ADC n° 1 teve como objeto uma Lei Complementar anterior à 1993 (LC 70/91), entretanto, o STF 
+admitiu essa lei como objeto. 
+ 
+STF – ADC 1/DF: “O TRIBUNAL CONHECEU EM PARTE DA AÇÃO E, NESSA PARTE, JULGOU-A PROCEDENTE, 
+PARA DECLARAR, COM OS EFEITOS VINCULANTES PREVISTOS NO § 2º DO ART. 102 DA CONSTITUIÇÃO 
+FEDERAL, NA REDAÇÃO DA EMENDA CONSTITUCIONAL Nº 03/93, A CONSTITUCIONALIDADE DOS ARTS. [...] 
+TODOS DA LEI COMPLEMENTAR Nº 70, DE 30.12.1991. 
+ 
+2. ADPF  
+Admite-se como objeto de ADPF as normas anteriores ou posteriores ao parâmetro (Lei 9.882/99, art. 1º, 
+p.ú.).  
+A ADPF não é uma arguição de inconstitucionalidade, mas sim arguição de descumprimento de preceito 
+fundamental. Assim sendo, não há incoerência em possibilitar uma norma anterior ao parâmetro. Aqui existe 
+uma amplitude maior na perspectiva temporal. 
+
+13 
+www.g7juridico.com.br 
+ 
+✓ Segundo a doutrina e a jurisprudência do STF, o termo descumprimento abrange as hipóteses de 
+inconstitucionalidade e qualquer hipótese que, em tese, viole a CF/1988. 
+ 
+Perspectiva espacial  
+ 
+1. ADC  
+A ADC só pode ter como objeto ato emanado de 1 esfera da federação: lei ou ato normativo federal (1 objeto).  
+ 
+2. ADI  
+A ADI pode ter como objeto ato emanado de 2 esferas: lei ou ato normativo federal e estadual (2 objetos)  
+ 
+3. ADPF  
+A ADPF pode ter como objeto ato do poder público de 3 esferas:  federal, estadual ou municipal (3 objetos)  
+ 
+OBS: os atos do Distrito Federal tratam de matéria estadual e municipal e, portanto, não podem ser objeto de 
+ADC.  
+É pacífico, entretanto, o entendimento de que os atos do Distrito Federal podem ser objeto de ADPF. Diante 
+disso, questiona-se:  
+ 
+A ADI pode ter como objeto lei ou ato normativo do Distrito Federal? 
+Somente lei do DF, derivada de competência legislativa estadual, pode ser objeto de ADI. 
+Se a lei do DF tiver conteúdo de lei municipal (lei municipal não pode ser objeto de ADI), ela não poderá ser 
+objeto de ADI.  
+ 
+Súmula 642/STF: “Não cabe ação direta de inconstitucionalidade de lei do Distrito Federal derivada da sua 
+competência legislativa municipal.” 
+ 
+Bloco 4 
+5. Participação de órgãos e entidades 
+ 
+Temas a serem estudados: 
+5.1) “Amicus curiae”; 
+
+14 
+www.g7juridico.com.br 
+ 
+5.2) Procurador-Geral da República; 
+5.3) Advogado-Geral da União. 
+ 
+5.1. “Amicus curiae”  
+O “amicus curiae”, em tradução literal, é uma espécie de “amigo da Corte”, ou seja, alguém que contribuirá 
+para a decisão a ser dada pelo órgão judicial. 
+ 
+ 
+I -Base normativa (TJ/MS 2020) 
+A base normativa é distinta a depender da atuação do amicus curiae. 
+• 
+No controle abstrato, a previsão está contida na Lei n. 9.868/99 (art. 7º, §2º). 
+• 
+No âmbito do processo constitucional subjetivo, a regulamentação está no CPC/2015 (art. 138). 
+ 
+Obs.: Quando a Lei n. 9.868/99 trata do amicus curiae, ela apenas se refere à parte relativa à ação direta de 
+inconstitucionalidade. A lei não fala da participação do amicus curiae na ADC e nem na ADPF. Entretanto, a 
+jurisprudência do STF admite, por analogia, a aplicação da participação do amicus curiae na ADC e na ADPF. 
+ 
+II – Papel 
+O “amicus curiae” exerce importante papel em razão da ausência de partes formais no âmbito do controle 
+concentrado-abstrato, pois há dificuldade na elaboração de uma síntese por não possuir argumentos 
+antagônicos (dialeticidade). O “amicus curiae”, neste caso, contribui para dar maior legitimidade social às 
+decisões do STF. 
+ 
+Papéis do “amicus curiae”: 
+• 
+Pluralizar o debate constitucional e  
+• 
+Conferir maior legitimidade social à decisão.  
+ 
+Assim, o “amicus curiae” traz ao Tribunal argumentos, os quais contribuem para pluralizar o debate e conferir 
+maior legitimidade democrática à decisão, por serem órgãos ou entidades representativos na sociedade. 
+ 
+III – Natureza: na doutrina, há uma grande divergência sobre esse tema. 
+Conforme Fredie Didier, o amicus curiae é uma espécie de auxiliar do juízo que contribuirá com a decisão.  
+
+15 
+www.g7juridico.com.br 
+ 
+No entanto, essa concepção não é majoritária, entendendo-se no sentido de que o “amicus curiae” seria uma 
+espécie de intervenção de terceiros e, portanto, uma exceção à regra geral no controle concentrado-abstrato 
+(interpretação adotada pela maioria dos Ministros do STF).  
+✓ A regra é que não cabe intervenção de terceiros (Lei n. 9.868/99, art. 7º, “caput”). 
+✓ O Novo CPC/2015 adotou o entendimento de que o amicus curiae é uma espécie de intervenção de 
+terceiros. 
+IV – Admissibilidade: 
+A participação do “amicus curiae” pode se dar de duas formas: 
+• 
+Requerida pelo interessado.  
+• 
+Solicitada, de ofício, pelo STF. 
+ 
+A segunda hipótese de admissibilidade (convite) ocorreu em um processo constitucional subjetivo (“Caso 
+Ellwanger”), no qual o STF discutiu se o antissemitismo seria um crime de racismo e, portanto, imprescritível, 
+conforme a Constituição Federal. Neste julgamento, o Supremo convidou Celso Lafer – autoridade 
+reconhecida internacionalmente – para que ele pudesse explanar sua posição e contribuir para a decisão do 
+Tribunal.  
+ 
+V - Forma de manifestação: 
+O “amicus curiae” pode se manifestar de duas maneiras no processo: 
+• 
+Oral (sustentação oral). 
+• 
+Escrita (memoriais). 
+ 
+VI – Requisitos: 
+a) No processo constitucional subjetivo, o art. 138 do CPC prevê como requisitos alternativos: 
+• 
+I.1 Relevância da matéria; ou 
+• 
+I.2 Especificidade do tema objeto da demanda; ou 
+Obs.: O amicus curiae, no direito brasileiro, não foi uma criação da Lei 9.868/99. Já havia tal previsão na 
+lei do CADE e da CVM. 
+• 
+I.3 Repercussão social da controvérsia. 
+ 
+II Além desses requisitos, exige-se também uma representatividade adequada do postulante. Trata-se de 
+requisito subjetivo. 
+
+16 
+www.g7juridico.com.br 
+ 
+ 
+b) No processo constitucional objetivo, a Lei 9.868/99 exige apenas dois requisitos: 
+• 
+Relevância da matéria; e 
+• 
+Representatividade do postulante. 
+ 
+Além dos requisitos legais, a jurisprudência do STF tem exigido em determinados casos a pertinência temática. 
+• 
+Pertinência temática: no controle abstrato (processo constitucional objetivo), além dos requisitos 
+anteriormente citados, o STF tem exigido que o órgão ou entidade demonstrem a existência de nexo 
+de causalidade entre a atividade que eles representam e o objeto impugnado. 
+ 
+STF – ADI 3.931/DF: “(...) 3. Ademais, as razões da Requerente não infirmam o fundamento da decisão ora 
+impugnada, no sentido de que ‘a decisão a ser proferida nesta ação direta de inconstitucionalidade em nada 
+afetará a atuação profissional, a situação financeira ou as prerrogativas inerentes aos juízes da Justiça do 
+Trabalho’. Tanto se mostra bastante para afastar não apenas a utilidade processual de sua intervenção no 
+caso, como também eventual fundamento jurídico a amparar a pretensão.” 
+ 
+VII - Prazo para ingresso: 
+ 
+Questão: Qual é o prazo para o ingresso do amicus curiae na ação de controle concentrado abstrato? 
+A lei não traz tal previsão. O STF tem admitido, como regra, o ingresso do amicus curiae até o momento da 
+inclusão do processo na pauta de julgamento. 
+ 
+✓ Excepcionalmente, o STF admite que a participação do amicus curiae ocorra após o momento citado, 
+dependendo da relevância da matéria e da representatividade do postulante. 
+ 
+STF - RE 597.064/RJ: “[...] hodiernamente, o prazo para admissão dessa intervenção anômala passou a ser a 
+liberação do feito pelo relator para julgamento em plenário ou a apresentação em mesa em caso de 
+julgamento de medida cautelar. Todavia, excepcionalmente, mesmo após a liberação pelo relator, admite-se, 
+em casos pontuais, que se permita essa intervenção tendo em vista a relevância da questão discutida e a 
+representatividade da entidade postulante”. 
+ 
+Principais diferenças no tratamento do amicus curiae: 
+
+17 
+www.g7juridico.com.br 
+ 
+Há duas diferenças principais: 
+ 
+a) Postulantes: 
+A Lei 9.868/99 diz o seguinte: 
+ 
+Lei 9.868/99, art. 7º: “Não se admitirá intervenção de terceiros no processo de ação direta de 
+inconstitucionalidade.” 
+(...) 
+§ 2o O relator, considerando a relevância da matéria e a representatividade dos postulantes, poderá, por 
+despacho irrecorrível, admitir, observado o prazo fixado no parágrafo anterior (obs.: o parágrafo anterior foi 
+vetado), a manifestação de outros órgãos ou entidades. 
+ 
+Observações: 
+1ª) A lei 9.868/99 não admite a intervenção de terceiros, mas, como  o § 2º faz parte do art. 7º, a maioria dos 
+Ministros do STF entende que o parágrafo contém uma exceção à regra geral. 
+ 
+2ª) A lei 9.868/99 fala em “órgãos e entidades”, razão pela qual o STF não admite, no processo constitucional 
+objetivo, a participação de pessoas físicas como amicus curiae.  
+ 
+STF – RE 597.064/RJ: “(...) 4.  Não assiste razão ao pleito de XXX, que requerem admissão na condição 
+de amici curiae. É que os requerentes são pessoas físicas, terceiros concretamente interessados no feito, 
+carecendo do requisito de representatividade inerente à intervenção prevista pelo art. 7º, § 2º, da Lei nº 9.868, 
+de 10.11.1999, o qual, aliás, é explícito ao admitir somente a manifestação de outros “órgãos ou entidades” 
+como medida excepcional aos processos objetivos de controle de constitucionalidade.” 
+ 
+Veja a previsão do CPC acerca do amicus curiae no processo constitucional subjetivo, o qual, expressamente, 
+prevê a participação de pessoas naturais. 
+ 
+CPC, art. 138: “O juiz ou o relator, considerando a relevância da matéria, a especificidade do tema objeto da 
+demanda ou a repercussão social da controvérsia, poderá, por decisão irrecorrível, de ofício ou a requerimento 
+das partes ou de quem pretenda manifestar-se, solicitar ou admitir a participação de pessoa natural ou 
+jurídica, órgão ou entidade especializada, com representatividade adequada, no prazo de 15 (quinze) dias de 
+
+18 
+www.g7juridico.com.br 
+ 
+sua intimação.” 
+ 
+b) Possibilidade de interposição de recursos: (TJ/BA 2019) 
+Com o advento do CPC/2015, o Código passou a prever a possibilidade de interposição de recursos pelo amicus 
+curiae. 
+✓ No CPC (processo constitucional subjetivo), a regra é o não cabimento de recursos, salvo em duas 
+hipóteses: embargos de declaração e recurso da decisão que julgar o incidente de resolução de 
+demandas repetitivas (regra do processo constitucional subjetivo). 
+ 
+CPC, art. 138, §1º e §3º: “§1º A intervenção de que trata o caput não implica alteração de competência nem 
+autoriza a interposição de recursos, ressalvadas a oposição de embargos de declaração e a hipótese do § 3o. 
+(...) 
+§ 3o O amicus curiae pode recorrer da decisão que julgar o incidente de resolução de demandas repetitivas.” 
+ 
+Questão: Será que o amicus curiae poderia interpor recurso da decisão que não admite a sua participação no 
+processo? 
+A Lei 9.868/99 cita que, o relator, por decisão irrecorrível, poderá admitir a participação do amicus curiae.  
+ 
+STF – RE 602.584 AgR/DF (17.10.2018): “É irrecorrível a decisão denegatória de ingresso, no feito, como amicus 
+curiae” (Info 920). 
+ 
+✓ No processo constitucional subjetivo, se o relator não admitir a participação do amicus curiae, não 
+caberá recurso. 
+ 
+Fundamentos: 
+(i) Ratio essendi da participação (não é parte, mas agente colaborador); 
+(ii) Vontade democrática exposta na legislação processual que disciplina a matéria; 
+(iii) Possíveis prejuízos ao andamento dos trabalhos. 
+ 
+Bloco 5 
+• 
+Atualmente, no processo constitucional subjetivo, não cabe recurso da decisão do Relator que 
+admitir ou que não admitir o amicus curiae. Neste caso, são usados os fundamentos já mencionados. 
+
+19 
+www.g7juridico.com.br 
+ 
+• 
+No processo constitucional objetivo (ADI, ADC, ADO e ADPF), o STF não admite o cabimento 
+de agravo da decisão do relator que admitir a participação do amicus curiae. Alterando o 
+posicionamento anteriormente adotado, entendeu pelo descabimento do referido recurso 
+também no caso de decisão que não admitir a participação do amicus curiae.   
+  
+STF – ADO  70 AgR/PA (4.7.2022): “EMENTA: Agravo regimental em ação direta de 
+inconstitucionalidade por omissão. Direito Constitucional e Processual Civil. Pedido de ingresso na 
+qualidade de amicus curiae indeferido por decisão do relator. Irrecorribilidade. Não conhecimento do 
+agravo. 1. É irrecorrível a decisão na qual o relator indefere pedido de ingresso de amicus 
+curiae na ação. Precedentes. 2. Agravo regimental do qual não se conhece. 
+ 
+Observação: No julgamento da ADI 3396, com relação aos postulantes, o STF manteve o 
+entendimento de que, no processo constitucional objetivo, pessoa física não pode intervir como 
+amicus curiae.  
+ 
+5.2. Procurador Geral da República 
+ 
+CF, art. 103, § 1º: “O Procurador-Geral da República deverá ser previamente ouvido nas ações de 
+inconstitucionalidade e em todos os processos de competência do Supremo Tribunal Federal”. 
+ 
+Diante da impossibilidade de manifestação do PGR em todos os processos de competência do STF, o Supremo 
+interpreta a regra do art. 103, § 1º da CF com certa flexibilidade. É necessária a ciência do PGR sobre as teses 
+jurídicas que estão sendo discutidas no STF. Assim sendo, o Procurador-Geral da República não precisa ser 
+formalmente intimado de todos os processos que tramitam no STF. 
+ 
+Questão: Qual é o papel que o Procurador-Geral da República exerce no controle de constitucionalidade? 
+O Ministério Público, em regra, atua como custos legis, ou seja, é fiscal da ordem jurídica. No controle de 
+constitucionalidade, entretanto, a atuação do Procurador-Geral da República é de “custos constitutionis”, ou 
+seja, ele é fiscal da Constituição, de modo a haver a proteção da ordem constitucional objetiva. 
+✓ O parecer do PGR é sempre voltado a assegurar a supremacia da Constituição. 
+ 
+Questão: O PGR pode apresentar parecer em sentido contrário ao da inicial?(MP/BA 2015) 
+Resposta: Sim. Isso geralmente ocorre quando o ajuizamento da ação é feito por um Procurador-Geral da 
+República e a manifestação é feita por seu substituto/sucessor. 
+ 
+✓ A mudança de entendimento pode ocorrer, inclusive, se não houver alteração de PGR.  
+ 
+
+20 
+www.g7juridico.com.br 
+ 
+5.3. Advogado-Geral da União 
+ 
+CF, art. 103, § 3º: “Quando o Supremo Tribunal Federal apreciar a inconstitucionalidade, em tese, de norma 
+legal ou ato normativo, citará, previamente, o Advogado-Geral da União, que defenderá o ato ou texto 
+impugnado”. 
+ 
+Como no processo constitucional objetivo não existe a dialeticidade do processo constitucional subjetivo, é 
+necessário haver alguém que possa trazer argumentos favoráveis e contrários à declaração de 
+(in)constitucionalidade em uma ADI, por exemplo. 
+✓ A Constituição Federal atribuiu ao AGU uma função distinta da que ele exerce (CF, art. 131). Portanto, 
+além de Chefe da Advocacia Geral da União, ele exerce a função de “defensor legis” (defender a 
+presunção de constitucionalidade das leis). 
+ 
+O AGU, embora possua a função geral de chefe da Advocacia-Geral da União, ao atuar no âmbito do controle 
+abstrato, atua com uma função especial: “defensor legis”. Por isso, o entendimento é de que cabe a ele 
+defender a lei ou o ato normativo federal ou estadual. Assim sendo, ele é citado para defender o ato 
+impugnado. 
+ 
+Obs.: No caso da ADC, como quem propõe a ação pede que a lei seja considerada constitucional, o AGU não 
+é citado para defender o ato impugnado, mas é intimado para participar da ação e se manifestar, caso assim 
+deseje. 
+ 
+Embora a Constituição seja bastante clara em relação ao papel do AGU, o STF tem admitido algumas exceções 
+à regra geral. Há 3 situações em que o AGU não está obrigado a defender o ato normativo impugnado: 
+I. 
+Quando a tese jurídica já tiver sido considerada inconstitucional pelo STF. 
+II. 
+Quando o ato for contrário ao interesse da União – O STF entende que, como o AGU é subordinado 
+ao Presidente da República, ele não é obrigado a defender um ato que contrarie interesse da União. 
+III. 
+Ato cuja defesa seja inviável - Se a inconstitucionalidade for flagrante, como não existe nenhuma 
+possibilidade de sanção ao AGU, caso ele não defenda o ato impugnado, o STF entende que ele não 
+pode ser obrigado a defender algo inviável. 
+6. Liminar 
+ 
+
+21 
+www.g7juridico.com.br 
+ 
+6.1. Quórum  
+ 
+Em regra, no controle concentrado-abstrato (ADI, ADC, ADPF e ADO), a liminar deve ser concedida pela maioria 
+absoluta dos ministros do STF.  
+ 
+Regra do quórum: maioria absoluta. 
+➢ Como são 11 ministros, ao menos 6 devem votar a favor da concessão da liminar. 
+➢ 8 ministros devem estar presentes na sessão de julgamento. Dentre esses 8 ministros, ao menos 6 
+deles têm que votar a favor para haver a concessão da liminar. Essa regra é aplicável para a ADI, ADC 
+e ADPF. 
+ 
+Exceções (liminar concedida sem o quórum de maioria absoluta): 
+ 
+ ADC 
+Lei n. 9.868/99, art. 21: “O Supremo Tribunal Federal, por decisão da maioria absoluta de seus membros, 
+poderá deferir pedido de medida cautelar na ação declaratória de constitucionalidade, consistente na 
+determinação de que os juízes e os Tribunais suspendam o julgamento dos processos que envolvam a 
+aplicação da lei ou do ato normativo objeto da ação até seu julgamento definitivo”. 
+ 
+✓ Neste caso, como o pedido é de declaração da constitucionalidade, a concessão da liminar tem o 
+objetivo de suspender o julgamento de processos que envolvam a aplicação da lei em questão. 
+ 
+Lei n. 9.868/99, art. 22: “A decisão sobre a constitucionalidade ou a inconstitucionalidade da lei ou do ato 
+normativo somente será tomada se presentes na sessão pelo menos oito Ministros”. 
+ 
+✓ O quórum de presença é de 8 ministros. 
+✓ O quórum para a decisão (suspensiva ou não) é de maioria absoluta: 6 ministros. 
+ 
+Atenção: No caso da ADC, a Lei 9.868/99 não prevê nenhuma exceção à regra de que a liminar deve ser 
+concedida pelo Plenário. A despeito disso, o STF possui decisões monocráticas concedendo liminar em ADC. 
+ 
+Exemplos: 
+
+22 
+www.g7juridico.com.br 
+ 
+STF – ADC 48 MC/DF, Rel. Min. Roberto Barroso: “(…) Diante do exposto, defiro a cautelar para determinar a 
+imediata suspensão de todos os feitos que envolvam a aplicação dos artigos 1º, caput, 2º, §§ 1º e 2º, 4º, §§ 
+1º e 2º, e 5º, caput, da Lei 11.442/2007. Determino, por fim, a inclusão do processo em pauta, para referendo 
+da cautelar e concomitante julgamento do mérito pelo Plenário do Supremo Tribunal Federal.” 
+ 
+STF – ADC 54 MC/DF, Rel. Min. Marc Aurélio: “(…) Convencido da urgência da apreciação do tema, aciono os 
+artigos 10 da Lei nº 9.868/1999, 5º, § 1º, da Lei nº 9.882/1999 e 21, inciso V, do Regimento Interno e defiro a 
+liminar para, reconhecendo a harmonia, com a Constituição Federal, do artigo 283 do Código de Processo 
+Penal, determinar a suspensão de execução de pena cuja decisão a encerrá-la ainda não haja transitado em 
+julgado, bem assim a libertação daqueles que tenham sido presos, ante exame de apelação, reservando-se o 
+recolhimento aos casos verdadeiramente enquadráveis no artigo 312 do mencionado diploma processual.” 
+ 
+No caso da ADC 54, o Min. Marco Aurélio, além de dar a liminar, concedeu a ela um efeito sem previsão legal: 
+“suspensão de execução de pena cuja decisão a encerrá-la ainda não haja transitado em julgado, bem assim 
+a libertação daqueles que tenham sido presos”. 
+ 
+ 

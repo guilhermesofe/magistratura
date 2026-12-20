@@ -1,0 +1,1159 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+ALEXANDRE GIALLUCA 
+DIREITO EMPRESARIAL 
+AULA 8 
+ 
+ 
+ROTEIRO DE AULA  
+ 
+ 
+Tema: Títulos de crédito  
+ 
+Sumário 
+8. Letra de Câmbio 
+8.1. Conceito 
+8.3. Requisitos  
+8.4. Aceite 
+8.5. Espécies de vencimento de uma letra de câmbio 
+8.7 - Aval  
+8.8 – É possível pagamento parcial? 
+8.9 – É possível pagar antes do vencimento?  
+8.10 Prazo prescricional  
+8.11 – Título Prescrito 
+9 – NOTA PROMISSÓRIA  
+9.1. Conceito: 
+9.2 – Requisitos:  
+9.3. Subscrição  
+9.4. Aceite 
+9.5. Devedor principal 
+9.6. Endosso 
+9.7. Aval 
+9.8. Vencimento 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+9.9- Prazo prescricional 
+9.10– Título prescrito  
+10.  Duplicata (Lei 5.474/68) 
+10.1. Conceito 
+10.2. Requisitos  
+10.3. Aceite 
+10.4. Endosso: 
+10.5. Aval 
+10.6. Tipos de vencimento 
+10.7. Pagamento Parcial 
+10.8. Espécies de Protesto: 
+10.9. Execução da Duplicata 
+10.10. Prazo prescricional 
+10.11. Título Prescrito 
+11. CHEQUE (Lei 7.357/85) 
+11.1. Conceito 
+11.2. Aceite 
+11.3. Endosso (art.17 e seguintes) 
+11.4. Aval 
+11.5. Apresentação para pagamento 
+11.6. MODALIDADES DE CHEQUE  
+11.7. Sustação de cheque:  
+11.8. Execução do cheque 
+11.9. Cheque prescrito 
+ 
+Bloco 1 
+Letra de Câmbio 
+ 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+ 
+ 
+8 – LETRA DE CÂMBIO  
+ 
+8.1. Conceito 
+Letra de Câmbio é um título de crédito decorrente de relações de créditos, entre duas ou mais pessoas, pelo 
+qual o designado “sacador” dá a ordem de pagamento pura e simples, a outrem, denominado “sacado”, a seu 
+favor ou de terceira pessoa (tomador ou beneficiário), no valor e nas condições dela constantes. 
+ 
+“A” – sacador: dá a ordem de pagamento. 
+“B” – sacado: recebe a ordem de pagamento. 
+“C” - tomador/beneficiário: credor do título. 
+ 
+Exemplo: “A” pode, considerando que tem um crédito com “B” e, por outro lado, está devendo C, dar uma 
+ordem para que B (sacado) pague para C (tomador/beneficiário) R$ 10.000,00 no dia 15/12/2025. Aqui, 
+estamos diante de uma relação de crédito entre mais de duas pessoas. 
+A = Sacador 
+B = Sacado 
+C = tomador 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+8.3. Requisitos – Decreto 57.663/66 
+A letra contém (art. 1º): 
+ 1 - A palavra "letra" inserta no próprio texto do título é expressa na língua empregada para a redação desse 
+título;  
+2 – Uma ordem incondicional de pagar uma quantia determinada;  
+3 - Nome daquele que deve pagar (sacado);  
+4 – Nome do tomador; 
+5 – Assinatura do sacador 
+6 – Data do saque 
+7 – Lugar do saque  
+8 - Época do pagamento 
+9 - Lugar em que se deve efetuar o pagamento. 
+ 
+ 
+Na ausência de um desses requisitos, aquele título não será considerado como uma letra de câmbio, pois são 
+requisitos essenciais. 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+Atenção: Os requisitos 8 e 9 não são essenciais, sendo supríveis ou acidentais. Na omissão da data de 
+vencimento, a presunção é de que aquela letra de câmbio é à vista. E quando não se tem a indicação do lugar 
+de pagamento, vamos entender que aquele título foi emitido no domicílio do sacador. 
+ 
+Art. 2º - “O escrito em que faltar algum dos requisitos indicados no artigo anterior não produzirá efeito como 
+letra, salvo nos casos determinados nas alíneas seguintes:  
+A letra em que se não indique a época do pagamento entende-se pagável à vista.  
+Na falta de indicação especial, a lugar designado ao lado do nome do sacado considera-se como sendo o lugar 
+do pagamento e, ao mesmo tempo, o lugar do domicílio do sacado.  
+A letra sem indicação do lugar onde foi passada considera-se como tendo-o sido no lugar designado, ao lado 
+do nome do sacador.” 
+ 
+8.4. Aceite 
+  
+8.4.1 – Conceito 
+O aceite é o ato de concordância com uma ordem de pagamento dada, que torna o aceitante o devedor 
+principal do título. 
+ 
+Art. 25 - O aceite é escrito na própria letra. Exprime-se pela palavra "aceite" ou qualquer outra palavra 
+equivalente; o aceite é assinado pelo sacado. Vale como aceite a simples assinatura do sacado aposta na parte 
+anterior da letra. 
+ 
+Após a emissão da letra de câmbio, “A” procura “B” para aferir se ele aceita ou não a ordem de pagamento.  
+Quando o sacado assina no local indicado no modelo, ele está concordando com a ordem de pagamento que 
+lhe foi dada.  
+✔ O aceitante passa a ser o devedor principal do título. 
+ 
+Atenção: o sacado apenas será considerado devedor principal se der o aceite. Neste caso, o sacador será 
+codevedor, ou seja, corresponsável pelo pagamento do título. 
+ 
+8.4.2 - Na letra de câmbio o aceite é facultativo 
+O aceite é facultativo na letra de câmbio.  
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+▪ 
+Quando o sacado dá o aceite, ele passa a ser o devedor principal daquela letra de câmbio.  
+▪ 
+Quando o tomador apresentou o título para o sacado, ele poderia recusar o aceite, porque o aceite é 
+facultativo.  
+ 
+8.4.3 - Se o sacado recusar o aceite ocorre os efeitos: 
+✔ Se o sacado recusar o aceite, ele não será devedor do título de crédito.  
+✔ A recusa do aceite provoca o vencimento antecipado do título. 
+ 
+Exemplo: No exemplo dado anteriormente, o vencimento da letra de câmbio era em 15/12/2025. Se, 
+exemplificativamente, “C” apresentar o título a “B” em 30/11/2025 e este recusar o aceite, haverá o 
+vencimento antecipado e “C” poderá executar a dívida. 
+ 
+8.4.4. Aceite parcial: 
+ 
+a) aceite limitativo: limita o valor. É aquele em que o sacado limita o valor. Exemplo: o título é no valor de R$ 
+10.000,00 e o sacado diz que aceita apenas R$ 3.00,00 (ou seja, está recusando os outros R$ 7.000,00). 
+Esse aceite vincula o aceitante. 
+ 
+b) aceite modificativo: modifica as condições do título.  
+Exemplo: o vencimento é para o dia 15/12/2025 e o sacado concorda em pagar, mas apenas em 28/12/2025. 
+ 
+No aceite parcial, também ocorre o vencimento antecipado do título, pois há uma recusa parcial. 
+ 
+Art. 43 - O portador de uma letra pode exercer os seus direitos de ação contra os endossantes, sacador e 
+outros coobrigados: No vencimento: Se o pagamento não foi efetuado. Mesmo antes do vencimento: 1 - Se 
+houve recusa total ou parcial de aceite 
+ 
+Questão de concurso: 
+TJ/BA – 2019 – CESPE - João era o sacado de uma letra de câmbio no valor de mil reais, com vencimento 
+previsto para 31/12/2018. Em 1.º/11/2018, ao receber o título para aceite, ele discordou do valor e declarou 
+no anverso que aceitaria pagar somente quinhentos reais. Nessa situação hipotética, o aceite foi parcial é: 
+ a) modificativo, tendo desvinculado João dos termos da letra de câmbio. 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+ b) limitativo, tendo desvinculado João dos termos da letra de câmbio. 
+ c) limitativo, com a possibilidade de execução do título após a recusa parcial, com vencimento antecipado do 
+título. 
+ d) modificativo, tendo ficado João vinculado ao pagamento do valor aceito, que não poderia ser executado 
+antes do vencimento do título. 
+ e) limitativo, com a possibilidade de execução do título somente após o seu vencimento original, datado de 
+31/12/2018. 
+Gabarito: C 
+ 
+8.4.5. Cláusula não aceitável no título de crédito (art. 22 do Dec. 57.663/66) 
+A cláusula não aceitável proíbe ou limita a apresentação para aceite. 
+ 
+A cláusula não aceitável evita o vencimento antecipado do título, que é provocado pela recusa do aceite. Como 
+não pode ser apresentado para aceite, não vai haver recusa de aceite e, consequentemente, não vai haver 
+vencimento antecipado. 
+• 
+Neste caso, somente será possível apresentar o título com fins ao pagamento. 
+• 
+A finalidade da cláusula não aceitável é evitar o vencimento antecipado do título. 
+ 
+Art. 22 - O sacador pode em qualquer letra, estipular que ela será apresentada ao aceite, com ou sem fixação 
+de prazo. Pode proibir na própria letra a sua apresentação ao aceite, salvo se se tratar de uma letra pagável 
+em domicílio de terceiro, ou de uma letra pagável em localidade diferente da do domicílio do sacado, ou de 
+uma letra sacada a certo termo de vista. O sacador pode também estipular que a apresentação ao aceite não 
+poderá efetuar se antes de determinada data. Todo endossante pode estipular que a letra deve ser 
+apresentada ao aceite, com ou sem fixação de prazo, salvo se ela tiver sido declarada não aceitável pelo 
+sacador.   
+ 
+Bloco 2 
+ 
+8.5. Espécies de vencimento de uma letra de câmbio 
+  
+a) À vista: título à vista é aquele exigível de imediato. Pode, a qualquer tempo, ser exigido. 
+  
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+b) Data certa/fixada/marcada: ocorre quando se coloca uma data já estabelecida (exemplo: 15/12/2025). 
+  
+c) A certo termo de data – é um nº X de dias contados da data da emissão. Exemplo: 50 dias à vista. 
+  
+d) A certo termo de vista – é um nº X de dias contados da data do aceite. 
+ 
+8.6 - Endosso: 
+Neste caso, aplicam-se as mesmas regras já analisadas na aula 7. 
+ 
+8.7 - Aval  
+Neste caso, aplicam-se as mesmas regras já analisadas na aula 7. 
+ 
+8.8 – É possível pagamento parcial? 
+ 
+Questão: É possível o pagamento parcial de uma letra de câmbio? 
+ 
+Decreto 57.663/66, art. 39: “O sacado que paga uma letra pode exigir que ela lhe seja entregue com a 
+respectiva quitação. O portador não pode recusar qualquer pagamento parcial. No caso de pagamento parcial, 
+o sacado pode exigir que desse pagamento se faça menção na letra e que dele lhe seja dada quitação.” 
+  
+8.9 – É possível pagar antes do vencimento?  
+ 
+Art. 902. Não é o credor obrigado a receber o pagamento antes do vencimento do título, e aquele que o paga, 
+antes do vencimento, fica responsável pela validade do pagamento. 
+§ 1º  No vencimento, não pode o credor recusar pagamento, ainda que parcial. 
+§ 2º No caso de pagamento parcial, em que se não opera a tradição do título, além da quitação em separado, 
+outra deverá ser firmada no próprio título. 
+ 
+TJ/SP – 2023 – Juiz Substituto - VUNESP 
+Lúcia deve certa soma em dinheiro a João, tendo sido a obrigação de pagar reconhecida em um título de 
+crédito. Incomodada com o status de devedora, ela quer pagar o quanto antes. Segundo as regras do Código 
+Civil,  
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+a) João é obrigado a receber o pagamento antes do vencimento do título. 
+b) ao pagar a quantia total, Lucia poderá exigir de João a quitação regular, mas não a entrega do título. 
+c) se ela pagar antes do vencimento, ficará responsável pela validade do pagamento. 
+d) quando do vencimento, João poderá recusar o pagamento parcial. 
+Gabarito: C 
+ 
+8.10 Prazo prescricional (para execução de letra de câmbio):  
+O prazo prescricional varia conforme a pessoa que se pretende executar: 
+● Devedor principal/avalista: 3 anos contados do vencimento. 
+● Codevedor/avalista: 1 ano contado do protesto ou 1 ano contado do vencimento (se a letra de câmbio 
+possui a cláusula “sem despesas” – sem necessidade de protesto). 
+ 
+Se a pessoa quiser executar o avalista, o prazo prescricional dependerá de quem o avalista está avalizando 
+(equivalência), seguindo, então, os prazos anteriormente mencionados. 
+ 
+Obs1  
+Art. 46. O sacador, um endossante ou um avalista pode, pela cláusula "sem despesas", "sem protesto", ou 
+outra cláusula equivalente, dispensar o portador de fazer um protesto por falta de aceite ou falta de 
+pagamento, para poder exercer os seus direitos de ação. 
+ 
+Obs2  
+Art. 47. Os sacadores, aceitantes, endossantes ou avalistas de uma letra são todos solidariamente 
+responsáveis para com o portador. 
+O portador tem o direito de acionar todas estas pessoas individualmente, sem estar adstrito a observar a 
+ordem por que elas se obrigaram. 
+O mesmo direito possui qualquer dos signatários de uma letra quando a tenha pago. 
+A ação intentada contra um dos coobrigados não impede acionar os outros, mesmo os posteriores àquele que 
+foi acionado em primeiro lugar. 
+ 
+Procurador do Estado/MG – 2022 – FGV  
+A empresária individual Cássia Resplendor subscreveu nota promissória com cláusula “sem despesas” em 
+favor de Grão Mogol Papel e Celulose S/A, com vencimento para o dia 14 de novembro de 2022. 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+O título foi endossado para Alfredo Coroaci no dia 7 de novembro de 2022 e, nessa data, foi avalizado em 
+branco por Mendes e Pimentel, cujos avais são superpostos. 
+O endossatário apresentou o título para pagamento ao subscritor no dia 16 de novembro de 2022 e esse 
+alegou não ter condição de pagar, apresentando Silvério para avalizar sua obrigação, o que se concretizou com 
+um aval em preto. 
+Diante da recusa a qualquer moratória, o portador, no mesmo dia, apresentou o título a protesto por falta de 
+pagamento, que foi lavrado no dia 18 de novembro de 2022. 
+Com base nas informações contidas no texto e na legislação cambial, analise as afirmativas a seguir. 
+I -  A cláusula “sem despesas” dispensa o portador do título de levá-lo a protesto para a cobrança de qualquer 
+coobrigado. 
+II -  Diante da apresentação a pagamento tempestiva, o portador poderá promover a ação cambial por falta 
+de pagamento em face do subscritor, do endossante e dos avalistas. 
+III -  Os avais em branco e superpostos são considerados simultâneos e em favor de Grão Mogol Papel e 
+Celulose S/A. 
+Está correto o que se afirma em 
+ a) I e III, apenas. 
+ b) II, apenas. 
+ c) I, apenas.  
+ d) II e III, apenas. 
+ e) I, II e III. 
+ 
+8.11 – Título Prescrito:  
+Quando a letra de câmbio prescreve, ela perde a sua natureza cambial (continua sendo um instrumento 
+particular de dívida). Assim, ela ainda poderá ser cobrado nos termos do art. 206 do CC: 
+ 
+Art. 206. Prescreve: 
+§ 5º Em cinco anos: 
+I – A pretensão de cobrança de dívidas líquidas constantes de instrumento público ou particular; 
+II - A pretensão dos profissionais liberais em geral, procuradores judiciais, curadores e professores pelos seus 
+honorários, contado o prazo da conclusão dos serviços, da cessação dos respectivos contratos ou mandato; 
+III - A pretensão do vencedor para haver do vencido o que despendeu em juízo. 
+ 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+NOTA PROMISSÓRIA 
+ 
+ 
+9 – NOTA PROMISSÓRIA  
+ 
+9.1. Conceito: 
+É o título de crédito pelo qual uma pessoa, denominada emitente, faz a outra pessoa, designada beneficiário, 
+uma promessa pura e simples de pagamento de quantia determinada, em seu favor ou a outrem à sua ordem, 
+nas condições nela constantes. 
+ 
+✔ Neste caso, há uma PROMESSA DE PAGAMENTO. Não se trata de orem de pagamento. 
+ 
+9.2 – Requisitos:  
+Os requisitos estão estabelecidos no Decreto 57.663/66. São eles: 
+1 – a expressão nota promissória 
+2 – uma promessa incondicional de pagar quantia determinada  
+3 – nome do tomador 
+4 – data do saque 
+5 – assinatura do subscritor 
+6 –lugar do saque 
+7 – lugar de pagamento 
+8 – época de pagamento 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+Observações:  
+✔ Os requisitos de 1 a 6 são imprescindíveis, pois, sem eles, não serão produzidos os efeitos da nota 
+promissória. 
+✔ Os dois últimos requisitos (época do pagamento e lugar de emissão) podem ser supridos, caso 
+ausentes. São também chamados de requisitos supríveis ou acidentais. 
+● Se, no caso da nota promissória, não constar o lugar de emissão do título, tal requisito também é 
+suprível. O Decreto considera o lugar de emissão como sendo o domicílio do subscritor. 
+● Se não constar a época de pagamento, entende-se que o pagamento deve ocorrer à vista. 
+ 
+Decreto 57.663/66, art. 76 (anexos): “O título em que faltar algum dos requisitos indicados no artigo anterior 
+não produzirá efeito como nota promissória, salvo nos casos determinados das alíneas seguintes.  
+A nota promissória em que não se indique a época do pagamento será considerada pagável à vista.  
+Na falta de indicação especial, lugar onde o título foi passado considera-se como sendo o lugar do pagamento 
+e, ao mesmo tempo, o lugar do domicílio do subscritor da nota promissória.  
+A nota promissória que não contenha indicação do lugar onde foi passada considera-se como tendo-o sido no 
+lugar designado ao lado do nome do subscritor.” 
+ 
+✔ Tudo o que foi analisado na letra de câmbio é válido para a nota promissória. 
+ 
+Art. 77 - São aplicáveis às notas promissórias, na parte em que não sejam contrárias a natureza deste título, 
+as disposições relativas as letras e concernentes:  
+Endosso (artigos 11 a 20);  
+Vencimento (artigos 33 a 37);  
+Pagamento (artigos 38 a 42);  
+Direito de ação por falta de pagamento (artigo 43 a 50 e 52 a 54);  
+Pagamento por intervenção (artigos 55 e 59 a 63);  
+Cópias (artigos 67 e 68);  
+Alterações (artigo 69);  
+Prescrição (artigos 70 e 71);  
+Dias feriados, contagem de prazos e interdição de dias de perdão (artigos 72 a 74);  
+ 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+Questão de concurso: 
+TJ/SP 2018 – Juiz substituto - A ausência de indicação de data de emissão em nota promissória: 
+ a) torna-a inexigível como título executivo extrajudicial. 
+b) extingue o crédito. 
+c) torna-a inexigível como título executivo judicial. 
+d) não gera qualquer consequência. 
+Gabarito: A 
+ 
+9.3. Subscrição  
+✔ Subscrição é o ato de criação/emissão de uma nota promissória.  Quem subscreve está emitindo, está 
+dando a promessa de pagamento. 
+ 
+9.4. Aceite 
+Atenção: A nota promissória não admite o aceite, pois este é o ato de concordância com uma ordem de 
+pagamento dada e, na nota promissória, não há ordem de pagamento, mas promessa de pagamento. 
+  
+9.5. Devedor principal 
+O devedor principal da nota promissória é o emitente subscritor. 
+ 
+9.6. Endosso 
+Aplicam-se as mesmas regras estudadas na aula anterior. 
+ 
+9.7. Aval 
+Aplicam-se as mesmas regras estudadas na aula anterior. 
+ 
+9.8. Vencimento 
+A nota promissória pode ser: 
+ 
+ a) À vista: trata-se da nota promissória exigível de imediato. 
+ b) Data certa: refere-se à nota promissória que possui data fixada previamente. 
+ c) A certo termo de data: refere-se a um número x de dias, contados a partir da data da emissão do título. 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+ d) A certo termo de vista: refere-se a um número x de dias, contados a partir da data do visto, nos termos do 
+art. 78 do Decreto 57.663/66. 
+ 
+Decreto 57.663/66, art. 78 (anexos): “O subscritor de uma nota promissória é responsável da mesma forma 
+que o aceitante de uma letra. As notas promissórias pagáveis a certo termo de vista devem ser presentes ao 
+visto dos subscritores nos prazos fixados no artigo 23. O termo de vista conta-se da data do visto dado pelo 
+subscritor. A recusa do subscritor a dar o seu visto é comprovada por um protesto (artigo 25), cuja data serve 
+de início ao termo de vista.” 
+ 
+Exemplo: Imagine que “A” emitiu uma nota promissória e, no campo de vencimento, acrescentou a expressão 
+“em 15 dias da vista”. “A” concordou, colocou um “visto” na nota promissória e, a partir daí, começou a correr 
+o prazo de 15 dias. 
+ 
+ 
+ 
+9.8 – Pagamento Parcial  
+É possível o pagamento parcial da nota promissória.  
+✔ O credor não pode recusar o pagamento parcial do título. 
+ 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+Bloco 3 
+ 
+9.9- Prazo prescricional 
+ 
+● Devedor principal (emitente/avalista): o prazo prescricional é de 3 anos contados do vencimento do 
+título. 
+● Codevedor/endossante: o prazo prescricional é de 1 ano, contado do protesto. 
+ 
+9.10– Título prescrito  
+Se a nota promissória está prescrita, ela perdeu a natureza cambial. Entretanto, ela é um instrumento 
+particular de dívida, nos termos do art. 206, § 5º, I do CC. Neste caso, há o prazo prescricional de 5 anos para 
+ajuizar uma ação monitória. 
+ 
+SÚMULA n. 504 do STJ: O prazo para ajuizamento de ação monitória em face do emitente de nota promissória 
+sem força executiva é quinquenal, a contar do dia seguinte ao vencimento do título. 
+ 
+10.  Duplicata (Lei 5.474/68) 
+ 
+ 
+10.1. Conceito 
+ 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+É uma ordem de pagamento causal, decorrente de compra e venda mercantil ou prestação de serviço, 
+EMITIDA PELO SACADOR, PARA QUE O SACADO LHE PAGUE DETERMINADA QUANTIA À VISTA OU EM DIA 
+CERTO. 
+ 
+A ordem de pagamento possui a estrutura abaixo: 
+● Sacador – É aquele que dá a ordem de pagamento. 
+● Sacado – É aquele que recebe a ordem de pagamento. 
+● Tomador/beneficiário – Credor do título. 
+ 
+Como se trata de ordem de pagamento causal, isso significa que a duplicata precisa de uma causa específica 
+para ser emitida. Assim sendo, são causas que originam a emissão da duplicata: 
+● Compra e venda mercantil; 
+● Prestação de serviço. 
+ 
+Toda a vez que a pessoa se deparar com uma compra e venda mercantil ou com uma prestação de serviços, 
+será necessário emitir uma fatura, a qual também é chamada de nota fiscal fatura. 
+✔ A fatura representa um crédito, mas ela não é um título executivo extrajudicial. Assim sendo, criou-se 
+um título para representar esta fatura: a duplicata. 
+✔ Os dados essenciais da fatura serão duplicados no título de crédito. É por esse motivo que o título se 
+chama duplicata. 
+✔ Se, por qualquer motivo, for necessário emitir uma segunda via da duplicata, o documento será 
+chamado de “triplicata”. 
+ 
+Art. 23. A perda ou extravio da duplicata obrigará o vendedor a extrair triplicata, que terá os mesmos efeitos 
+e requisitos e obedecerá às mesmas formalidades daquela. 
+ 
+10.2. Requisitos  
+ 
+Lei 5.474/1968, art. 2º: “No ato da emissão da fatura, dela poderá ser extraída uma duplicata para circulação 
+como efeito comercial, não sendo admitida qualquer outra espécie de título de crédito para documentar o 
+saque do vendedor pela importância faturada ao comprador. 
+§ 1º A duplicata conterá: 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+I - a denominação "duplicata", a data de sua emissão e o número de ordem; 
+II - o número da fatura; 
+III - a data certa do vencimento ou a declaração de ser a duplicata à vista; 
+IV - o nome e domicílio do vendedor e do comprador; 
+V - a importância a pagar, em algarismos e por extenso; 
+VI - a praça de pagamento; 
+VII - a cláusula à ordem; 
+VIII - a declaração do reconhecimento de sua exatidão e da obrigação de pagá-la, a ser assinada pelo 
+comprador, como aceite, cambial; 
+IX - a assinatura do emitente. 
+ 
+§ 2º Uma só duplicata não pode corresponder a mais de uma fatura. 
+§ 3º Nos casos de venda para pagamento em parcelas, poderá ser emitida duplicata única, em que se 
+discriminarão todas as prestações e seus vencimentos, ou série de duplicatas, uma para cada prestação 
+distinguindo-se a numeração a que se refere o item I do § 1º deste artigo, pelo acréscimo de letra do alfabeto, 
+em sequência.” 
+ 
+Observações: 
+✔ Número de ordem é o número do título da duplicata. 
+✔ A duplicata precisa conter o número da fatura. 
+✔ Uma só duplicata não pode corresponder a mais de uma fatura. Uma fatura pode ter uma ou mais 
+duplicatas. 
+✔ A duplicata deve ter o aceite (at. 2º, VIII). 
+ 
+10.3. Aceite 
+Na duplicata, o aceite é obrigatório. 
+Se, porventura, não fosse dessa forma, haveria enriquecimento ilícito do sacado, que receberia os produtos 
+ou serviços sem precisar concordar com a ordem de pagamento dada. 
+ 
+10.3.1. Hipóteses legais que permitem a recusa do aceite - Art. 8º c/c 21 da lei 5.474/68: 
+Há apenas três hipóteses que admitem a recusa do aceite (rol taxativo). São elas: 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+● A) Em caso de avaria/não recebimento da mercadoria/não prestação do serviço – Exemplo: a empresa 
+comprou 300 pratos, mas todos vieram trincados (avaria). Neste caso, o sacado não é obrigado a dar 
+o aceite. 
+● B) Vício/defeito de quantidade ou qualidade do produto ou do serviço – Exemplo: “A” comprou arroz 
+da marca X, mas recebeu o arroz da marca Y. 
+● C) Divergências quanto ao prazo, preço e condições de pagamento. 
+ 
+Questão de concurso: 
+TJ/SP 2024 VUNESP – Juiz Substituto 
+Dispõe o artigo 887 do Código Civil: “O título de crédito, documento necessário ao exercício do direito literal 
+e autônomo nele contido, somente produz efeito quando preencha os requisitos da lei”. É correto afirmar: 
+a) a duplicata é considerada título de crédito causal, pois apenas pode ser sacada com base em contrato de 
+compra e venda mercantil ou de prestação de serviço, e é de aceite obrigatório pelo sacado, desde que o 
+saque seja regular. 
+b) pelo princípio da cartularidade, não é possível a emissão ou a circulação de títulos virtuais. 
+C) o emitente de uma nota promissória pode opor ao endossatário de boa-fé as exceções pessoais que tenha 
+contra o sacado-endossante. 
+D) são espécies de endosso impróprio o endosso-translativo e o endosso mandato, e ambos transferem a 
+titularidade do crédito. 
+Gabarito: A 
+ 
+10.3.2. Espécies de Aceite: 
+ 
+a) Aceite Pleno/Ordinário ou Ostensivo: é aquele aceite em que o sacado assina o título. 
+ 
+b) Aceite Presumido/Tácito 
+ 
+Acerca de tal assunto, são precisas as lições de Fábio Ulhoa Coelho: “O aceite por presunção decorre do 
+recebimento das mercadorias pelo comprador, quando inexiste recusa formal. Trata-se da forma mais 
+corriqueira de se vincular o sacado ao pagamento da duplicata. Caracteriza-se o aceite presumido, mesmo que 
+o comprador tenha retido ou inutilizado a duplicata, ou a tenha restituído sem assinatura. Desde que recebidas 
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+as mercadorias, sem a manifestação formal de recusa, é o comprador devedor cambiário, independentemente 
+da atitude que adota em relação ao documento que lhe foi enviado”  
+ 
+✔ O aceite é tácito quando há o recebimento da mercadoria ou da prestação do serviço e não há nenhum 
+tipo de recusa formal. 
+ 
+C) Aceite comunicado ou por comunicação – É aquele que consiste na retenção autorizada da duplicata pelo 
+sacado, que comunica ao credor ou à instituição cobradora tanto a retenção como o aceite. Serve como 
+sucedâneo da duplicata no protesto e na execução. 
+ 
+10.4. Endosso: 
+ 
+Art. 25 da lei 5.474/68 (circulação) 
+ 
+Lei 5.474/68, art. 25: “Aplicam-se à duplicata e à triplicata, no que couber, os dispositivos da legislação sobre 
+emissão, circulação e pagamento das Letras de Câmbio. (Lei 5474/68)”. 
+ 
+✔ No caso do endosso, aplicam-se as mesmas regras estudadas anteriormente. 
+ 
+10.5. Aval 
+No caso do aval, as mesmas regras estudadas anteriormente são aplicadas à duplicata. 
+  
+10.6. Tipos de vencimento 
+ 
+Somente há dois tipos de vencimento: 
+a) À vista: trata-se da duplicata exigível de imediato. 
+b) Data certa: refere-se à data pré-definida. 
+ 
+10.7. Pagamento Parcial 
+A duplicata aceita pagamento parcial e, portanto, o credor não poderá recusar pagamento parcial. 
+ 
+
+ 
+ 
+20 
+www.g7juridico.com.br 
+Lei 5.474/68, art. 25: “Aplicam-se à duplicata e à triplicata, no que couber, os dispositivos da legislação sôbre 
+emissão, circulação e pagamento das Letras de Câmbio.” 
+ 
+CC, art. 902: “Não é o credor obrigado a receber o pagamento antes do vencimento do título, e aquele que o 
+paga, antes do vencimento, fica responsável pela validade do pagamento. 
+§ 1o No vencimento, não pode o credor recusar pagamento, ainda que parcial. 
+§ 2o No caso de pagamento parcial, em que se não opera a tradição do título, além da quitação em separado, 
+outra deverá ser firmada no próprio título.” 
+ 
+Bloco 4 
+ 
+10.8. Espécies de Protesto: 
+ 
+Lei 5.474/68, art. 13: “A duplicata é protestável por falta de aceite, de devolução ou pagamento. 
+§ 1º Por falta de aceite, de devolução ou de pagamento, o protesto será tirado, conforme o caso, mediante 
+apresentação da duplicata, da triplicata, ou, ainda, por simples indicações do portador, na falta de devolução 
+do título. 
+§ 2º O fato de não ter sido exercida a faculdade de protestar o título, por falta de aceite ou de devolução, não 
+elide a possibilidade de protesto por falta de pagamento. 
+§ 3º O protesto será tirado na praça de pagamento constante do título. 
+§ 4º O portador que não tirar o protesto da duplicata, em forma regular e dentro do prazo da 30 (trinta) dias, 
+contado da data de seu vencimento, perderá o direito de regresso contra os endossantes e respectivos 
+avalistas.” 
+ 
+Há três modalidades de protesto: 
+● Protesto por falta de aceite; 
+● Protesto por falta devolução; ou 
+● Protesto por falta de pagamento. 
+ 
+Esquema exemplificativo: 
+
+ 
+ 
+21 
+www.g7juridico.com.br 
+ 
+Hipóteses: 
+1ª) Se o sacado devolver a duplicata no prazo de 10 dias sem aceite e sem a recusa do aceite, deverá ser feito 
+o protesto por falta de aceite. 
+2ª) Se o sacado receber a duplicata e, dentro de 10 dias, não fizer a devolução (caso de retenção do título), 
+deverá ser feito o protesto por falta de devolução. 
+3ª) Se o sacado devolver a duplicata com aceite no prazo de 10 dias, mas não efetuar o pagamento na data de 
+vencimento, deverá ser feito o protesto por falta de pagamento. 
+ 
+Atenção ao §4º do art. 13! 
+ 
+§ 4º O portador que não tirar o protesto da duplicata, em forma regular e dentro do prazo da 30 (trinta) dias, 
+contado da data de seu vencimento, perderá o direito de regresso contra os endossantes e respectivos 
+avalistas.” 
+ 
+MP/SP 2019 -  Assinale a alternativa correta.  
+(A) Se o alienante não permanecer com bens suficientes para pagamento dos credores, a eficácia do trespasse 
+dependerá do pagamento dos credores ou do consentimento de todos eles de forma expressa.  
+(B) O endosso é um ato cambiário que transfere a titularidade do crédito e vincula o endossatário ao 
+pagamento do valor contido no título, na qualidade de coobrigado.  
+(C) Aquele que pretende renovar seu contrato de locação empresarial deve propor ação renovatória no 
+interregno de um ano, no máximo, até seis meses, no mínimo, anteriores à data de finalização do prazo do 
+contrato em vigor, sob pena de prescrição da ação.  
+
+ 
+ 
+22 
+www.g7juridico.com.br 
+(D) Pelo contrato de distribuição, uma pessoa assume, em caráter não eventual e sem vínculos de 
+dependência, a obrigação de promover, à conta de outra, mediante retribuição, a realização de certos 
+negócios, em zona determinada, tendo à sua disposição a coisa a ser negociada.  
+(E) A duplicata mercantil é título de aceite obrigatório e somente poderá ser recusado em caso de desistência 
+do negócio por parte do comprador, no prazo de 15 dias após a entrega das mercadorias. 
+ 
+10.9. Execução da Duplicata 
+ 
+Lei 5.474/68, art. 15: “A cobrança judicial de duplicata ou triplicata será efetuada de conformidade com o 
+processo aplicável aos títulos executivos extrajudiciais, de que cogita o Livro II do Código de Processo Civil 
+,quando se tratar: 
+l - de duplicata ou triplicata aceita, protestada ou não; 
+II - de duplicata ou triplicata não aceita, contanto que, cumulativamente: 
+a) haja sido protestada;  
+b) esteja acompanhada de documento hábil comprobatório da entrega e recebimento da mercadoria; e 
+c) o sacado não tenha, comprovadamente, recusado o aceite, no prazo, nas condições e pelos motivos 
+previstos nos arts. 7º e 8º desta Lei. 
+§ 1º - Contra o sacador, os endossantes e respectivos avalistas caberá o processo de execução referido neste 
+artigo, quaisquer que sejam a forma e as condições do protesto. 
+§ 2º - Processar-se-á também da mesma maneira a execução de duplicata ou triplicata não aceita e não 
+devolvida, desde que haja sido protestada mediante indicações do credor ou do apresentante do título, nos 
+termos do art. 14, preenchidas as condições do inciso II deste artigo.” 
+ 
+É possível executar a duplicata com aceite como também a duplicata sem aceite. 
+Obs.: Se a duplicata possui “aceite” e se o sacador pretende executar o devedor principal, não há necessidade 
+de protesto prévio. Basta que seja apresentada a duplicata com o aceite. 
+Se a duplicata não possui “aceite, o art. 15 da Lei 5.474/68 destaca a necessidade de três requisitos 
+cumulativos: 
+● A duplicata deve ser protestada – O protesto comprova a inadimplência/mora. 
+● A duplicata deve estar acompanhada de documento hábil comprobatório da entrega e recebimento 
+da mercadoria (comprovante); 
+● Ausência das causas de recusa daquele aceite. 
+
+ 
+ 
+23 
+www.g7juridico.com.br 
+ 
+10.10. Prazo prescricional 
+O prazo prescricional varia de acordo com a parte que se pretende executar: 
+● Devedor principal (sacado que deu o aceite) ou avalista: o prazo prescricional é de 3 anos, contados 
+do vencimento do título. 
+● Codevedor ou avalista: 1 ano contado do protesto ou 1 ano contado do vencimento (cláusula “sem 
+despesas”). 
+ 
+Questão de concurso: 
+Procurador do Estado/MG – 2022 – FGV 
+Distribuidora de Laticínios Mantena Ltda. sacou, em 30/11/2017, duplicata de venda em face de Mercado 
+Conselheiro Pena Ltda., no valor de R$ 8.700,00 (oito mil e setecentos reais), com vencimento em 02/02/2018. 
+A duplicata não foi aceita nem o pagamento foi efetuado no vencimento. 
+Em 07/05/2022, o título foi levado a protesto e o sacado intimado de sua apresentação no dia seguinte. 
+Em 09/05/2022, o sacado apresentou ao tabelião suas razões para impedir o protesto, limitando-se a invocar 
+a prescrição da pretensão à execução da duplicata, tendo em vista as datas de vencimento e apresentação a 
+protesto. O protesto foi lavrado em 10/05/2022. 
+Consideradas as datas e os fatos narrados, assinale a afirmativa correta. 
+a) Está prescrita a pretensão à execução da duplicata em razão do decurso de mais de 3 (três) anos da data do 
+vencimento do título. 
+b) O protesto do título não poderia ser lavrado, pois é dever do tabelião verificar a ocorrência de prescrição 
+ou caducidade, providência determinada pela Lei de Protestos. 
+c) O sacado ficou desonerado de responsabilidade por não ter o título sido apresentado a protesto nos 30 
+(trinta) dias seguintes após o vencimento. 
+d) Não está prescrita a pretensão à execução da duplicata em razão de não ter decorrido mais de 5 (cinco) 
+anos da data do vencimento do título. 
+e) O protesto não poderia ter sido lavrado em razão do decurso de mais de 1 (um) ano da data do vencimento, 
+devendo ser cancelado de ofício pelo tabelião. 
+Letra A 
+ 
+10.11. Título Prescrito 
+
+ 
+ 
+24 
+www.g7juridico.com.br 
+Em caso de título prescrito, aplica-se a regra do art. 206, §5º, I do CC (prazo de 5 anos para ajuizamento de 
+ação monitória de duplicata). 
+ 
+CC, art. 206: “Prescreve: 
+§ 5o Em cinco anos: 
+I - a pretensão de cobrança de dívidas líquidas constantes de instrumento público ou particular” 
+ 
+CHEQUE 
+ 
+ 
+11. CHEQUE (Lei 7.357/85) 
+ 
+11.1. Conceito 
+ 
+É o título de crédito pelo qual uma pessoa denominada emitente ou sacador, com base em prévia e disponível 
+provisão de fundos em poder de banco ou instituição financeira a ele assemelhada, denominado sacado, dá 
+contra o banco uma ordem incondicional de pagamento à vista, em seu próprio benefício ou em favor de 
+terceiro, designado tomador beneficiário.   
+O cheque é uma ordem de pagamento, então possui a seguinte estrutura: 
+● Sacador: é quem dá a ordem de pagamento (correntista); 
+● Sacado: é a instituição financeira (banco); 
+● Tomador/beneficiário: credor. 
+ 
+
+ 
+ 
+25 
+www.g7juridico.com.br 
+Requisitos do cheque: 
+ 
+Lei 7.357/85, art. 1º: “O cheque DEVERÁ CONTER: 
+I - a denominação ‘’cheque’’ inscrita no contexto do título e expressa na língua em que este é redigido; 
+II - a ordem incondicional de pagar quantia determinada; 
+III - o nome do banco ou da instituição financeira que deve pagar (sacado); 
+IV - a indicação do lugar de pagamento; 
+V - a indicação da data e do lugar de emissão; 
+VI - a assinatura do emitente (sacador), ou de seu mandatário com poderes especiais. 
+Parágrafo único - A assinatura do emitente ou a de seu mandatário com poderes especiais pode ser 
+constituída, na forma de legislação específica, por chancela mecânica ou processo equivalente.” 
+ 
+Obs.: Os requisitos constantes no art. 1º, IV e V são supríveis. 
+✔ A indicação do lugar de pagamento é requisito suprível, nos termos do art. 2º da Lei 7.357/85. 
+✔ Outro requisito suprível é o local de emissão do cheque, nos termos do art. 2º da Lei 7.357/85. Se este 
+requisito estiver ausente, presume-se que ele foi emitido no domicílio do emitente. 
+ 
+Exemplo: imagine que “A” emita e assine um cheque com data de 02/01/2026 (“bom para 02/02/26”). Neste 
+caso, há um cheque pré-datado ou pós-datado. Entretanto, em 03/01/2026, “B” deposita o cheque e o banco 
+faz o pagamento. 
+✔ Atenção: Apesar de o cheque ser uma ordem de pagamento à vista, muitas vezes, o sacador emite 
+um cheque pós-datado. Se o cheque for apresentado antes da data constante no título, ele será pago 
+pelo banco, pois a instituição financeira deve observar a lei de cheques que afirma que se trata de 
+ordem de pagamento à vista. Entretanto, essa apresentação antecipada caracteriza dano moral, pois 
+quem faz isso não age com boa-fé, já que descumpre o combinado. 
+ 
+Súmula 370 do STJ: Caracteriza dano moral a apresentação antecipada de cheque pré-datado. 
+ 
+11.2. Aceite 
+De acordo com o art. 6º da lei de cheques, este não admite a figura do aceite. 
+Lei 7.357/85, art. 6º: “O cheque não admite aceite considerando-se não escrita qualquer declaração com esse 
+sentido.” 
+
+ 
+ 
+26 
+www.g7juridico.com.br 
+ 
+✔ O professor destaca que a instituição financeira não possui motivos para deixar de pagar o título e, 
+portanto, não faz sentido existir o aceite. 
+  
+11.3. Endosso (art.17 e seguintes) 
+As regras estudadas anteriormente sobre endosso são aplicáveis ao cheque, mas há dispositivos específicos 
+na lei de cheques sobre o tema. 
+ 
+⮚ EFEITOS 
+Lei 7.357/85, art. 20: “O endosso transmite todos os direitos resultantes do cheque. Se o endosso é em branco, 
+pode o portador: 
+I - completá-lo com o seu nome ou com o de outra pessoa; 
+II - endossar novamente o cheque, em branco ou a outra pessoa; 
+III - transferir o cheque a um terceiro, sem completar o endosso e sem endossar.” 
+ 
+Lei 7.357/85, art. 21: “Salvo estipulação em contrário, o endossante garante o pagamento. 
+Parágrafo único - Pode o endossante proibir novo endosso; neste caso, não garante o pagamento a quem seja 
+o cheque posteriormente endossado.” 
+ 
+QUANTIDADE 
+ENDOSSO SACADO E PARCIAL SÃO NULOS 
+ 
+Art. 18 O endosso deve ser puro e simples, reputando-se não-escrita qualquer condição a que seja 
+subordinado.  
+§ 1º São nulos o endosso parcial e o do sacado.  
+  
+11.4. Aval 
+ 
+Lei 7.357/85, art. 29: “O pagamento do cheque pode ser garantido, no todo ou em parte, por aval prestado 
+por terceiro, exceto o sacado, ou mesmo por signatário do título.” 
+ 
+✔ O cheque admite o aval total e o aval parcial. 
+
+ 
+ 
+27 
+www.g7juridico.com.br 
+11.5. Apresentação para pagamento 
+ 
+a) Prazo: 
+Lei 7.357/85, art. 33: “O cheque deve ser apresentado para pagamento, a contar do dia da emissão, no prazo 
+de 30 (trinta) dias, quando emitido no lugar onde houver de ser pago; e de 60 (sessenta) dias, quando emitido 
+em outro lugar do País.” 
+ 
+O prazo para apresentação do cheque é de 30 dias quando ele é da mesma praça; ou de 60 dias quando é de 
+praça diferente. O prazo é contado a partir da data de emissão do cheque. 
+ 
+Bloco 5 
+ 
+b) Finalidades do prazo 
+● Dar início ao prazo prescricional; e 
+● Art. 47, II da Lei 57.357/85 – Só é possível a execução do endossante do cheque se o título for 
+apresentado dentro do prazo legal. 
+ 
+Lei 7.357/85, art. 47: “Pode o portador promover a execução do cheque: 
+I - contra o emitente e seu avalista; 
+II - contra os endossantes e seus avalistas, se o cheque apresentado em tempo hábil e a recusa de pagamento 
+é comprovada pelo protesto ou por declaração do sacado, escrita e datada sobre o cheque, com indicação do 
+dia de apresentação, ou, ainda, por declaração escrita e datada por câmara de compensação. 
+§ 1º Qualquer das declarações previstas neste artigo dispensa o protesto e produz os efeitos deste. 
+§ 2º Os signatários respondem pelos danos causados por declarações inexatas. 
+§ 3º O portador que não apresentar o cheque em tempo hábil, ou não comprovar a recusa de pagamento pela 
+forma indicada neste artigo, perde o direito de execução contra o emitente, se este tinha fundos disponíveis 
+durante o prazo de apresentação e os deixou de ter, em razão de fato que não lhe seja imputável. 
+§ 4º A execução independe do protesto e das declarações previstas neste artigo, se a apresentação ou o 
+pagamento do cheque são obstados pelo fato de o sacado ter sido submetido a intervenção, liquidação 
+extrajudicial ou falência.” 
+ 
+
+ 
+ 
+28 
+www.g7juridico.com.br 
+Súmula 600 do STF – Cabe ação executiva contra o emitente e seus avalistas, ainda que não apresentado o 
+cheque ao sacado no prazo legal, desde que não prescrita a ação cambiária. 
+ 
+Atenção: o emitente pode ser executado após o prazo legal de apresentação do cheque. O que a lei proíbe é 
+a execução do endossante após o transcurso do prazo. 
+ 
+C) Devolução indevida  
+ 
+Súmula 388 do STJ - A simples devolução indevida de cheque caracteriza dano moral. 
+ 
+d) Regularidade de assinaturas 
+Não compete ao banco verificar a autenticidade das assinaturas, mas ele deve verificar a regularidade da 
+cadeia dos endossos. 
+ 
+Lei 7.357/85, art. 39: “O sacado que paga cheque ‘’à ordem’’ é obrigado a verificar a regularidade da série de 
+endossos, mas não a autenticidade das assinaturas dos endossantes. A mesma obrigação incumbe ao banco 
+apresentante do cheque a câmara de compensação.” 
+ 
+11.6. MODALIDADES DE CHEQUE  
+ 
+A) Cheque visado – É aquele em que o banco sacado, a pedido do emitente ou do portador legitimado, coloca 
+no verso uma declaração confirmando e reconhecendo a existência de fundos suficientes para o pagamento 
+do referido cheque (art. 7).  
+Neste caso, o Banco deve reservar o mencionado valor da conta-corrente do emitente, efetuando o débito da 
+quantia.  
+ 
+Exemplo: “A” deu um cheque no valor de R$ 20 mil. “A” pede para o banco visar o título e, diante disso, a 
+instituição bancária verifica se há saldo na conta-corrente e já separa o valor do cheque para liquidação. Assim, 
+o banco faz uma declaração no verso do cheque, afirmando que o título possui fundos para pagamento. 
+ 
+No entanto, é importante esclarecer que os efeitos do visamento perduram até o fim do prazo de 
+apresentação do cheque. Assim, expirado o prazo de apresentação sem que  o cheque não tenha sido 
+
+ 
+ 
+29 
+www.g7juridico.com.br 
+apresentado, o Banco estorna o valor correspondente da reserva, lançando-o como crédito na conta do 
+emitente. 
+ 
+B) Cheque administrativo - É o emitido pelo banco sacado para liquidação por uma de suas agências. Nele, 
+emitente e sacado são a mesma pessoa. 
+Exemplo: “A” vai até o Santander e compra um cheque administrativo no valor de R$ 12 mil. Neste caso, o 
+banco desconta o valor do título da conta de “A”, cobra uma taxa e disponibiliza o cheque. Assim, o emitente 
+do título não será “A”, mas sim o banco (ou seja, sacado e emitente serão a mesma pessoa). 
+ 
+C) Cheque cruzado - o cruzamento se realiza pela aposição, no anverso do cheque, de dois traços transversais 
+e paralelos (art.44). 
+ O cruzamento geral (ou em branco) - não identifica nenhum banco no interior dos dois traços. Este cheque 
+somente pode ser pago a um banco. 
+✔ Neste caso, o credor do cheque terá que depositá-lo de modo que o valor seja pago ao banco em que 
+o credor é correntista (qualquer banco). 
+ 
+O cruzamento especial (em preto) – Neste caso, certo banco é identificado pelo seu número ou nome no meio 
+dos dois traços. Este somente poderá ser pago ao banco mencionado no interior dos dois traços. O cruzamento 
+dos cheques tem por objetivo aumentar a segurança da liquidez do título.  
+ 
+Se o tomador não possui conta-corrente no banco mencionado no cruzamento, para receber o valor do 
+cheque, deverá abrir uma conta. 
+ 
+11.7. Sustação de cheque:  
+De acordo com a lei, há duas modalidades de sustação do cheque: contraordem ou revogação e oposição ou 
+sustação. 
+ 
+a) Contraordem ou revogação 
+Está prevista no art. 35 da Lei de cheque, vejamos:  
+ 
+Lei 7.357/85, art. 35: “O emitente do cheque pagável no Brasil pode revogá-lo, mercê de contra-ordem dada 
+por aviso epistolar, ou por via judicial ou extrajudicial, com as razões motivadoras do ato. Parágrafo único - A 
+
+ 
+ 
+30 
+www.g7juridico.com.br 
+revogação ou contra-ordem só produz efeito depois de expirado o prazo de apresentação e, não sendo 
+promovida, pode o sacado pagar o cheque até que decorra o prazo de prescrição, nos termos do art. 59 desta 
+Lei.” 
+ 
+Dentro do prazo de apresentação do cheque (30 ou 60 dias), o título será pago se for apresentado. 
+Às vezes, o sacador dá um cheque de valor alto e fica esperando o beneficiário depositá-lo. Com a demora no 
+depósito, o sacador, por vezes, pode acabar se esquecendo de ter emitido o título e gastar os recursos que 
+seriam utilizados para o pagamento do cheque. Neste caso, o sacador pode dar uma contraordem ao banco, 
+ou seja, durante o prazo de apresentação do cheque (30 ou 60 dias), o banco faz o pagamento do título. Após 
+o prazo de apresentação, o banco não realiza o pagamento. 
+ 
+✔ Em suma: a revogação/contraordem que o emitente dá ao banco só produz efeitos depois que expirou 
+o prazo de apresentação do título. 
+✔ Trata-se de uma forma que o sacador tem para controlar o pagamento do título de crédito. 
+ 
+b) Oposição ou Sustação 
+Lei 7.357/85, art. 36: “Mesmo durante o prazo de apresentação, o emitente e o portador legitimado podem 
+fazer sustar o pagamento, manifestando ao sacado, por escrito, oposição fundada em relevante razão de 
+direito. 
+§ 1º A oposição do emitente e a revogação ou contra-ordem se excluem reciprocamente. 
+§ 2º Não cabe ao sacado julgar da relevância da razão invocada pelo oponente.” 
+ 
+✔ No caso de oposição, tanto o emitente quanto o portador legitimado podem dar, a qualquer tempo, 
+uma ordem para sustação do cheque. 
+ 
+11.8. Execução do cheque 
+ 
+11.8.1. Prazo prescricional do cheque 
+● Devedor principal = Emitente/avalista: prazo prescricional de 6 meses para a execução do cheque, 
+contados a partir do fim do prazo de apresentação do título. 
+● Codevedor = Endossante/avalista: prazo prescricional de 6 meses para a execução do cheque, 
+contados do protesto ou da declaração da câmara de compensação. 
+
+ 
+ 
+31 
+www.g7juridico.com.br 
+ 
+Lei 7.357/85, art. 47: “Pode o portador promover a execução do cheque: 
+I - contra o emitente e seu avalista; 
+II - contra os endossantes e seus avalistas, se o cheque apresentado em tempo hábil e a recusa de pagamento 
+é comprovada pelo protesto ou por declaração do sacado, escrita e datada sobre o cheque, com indicação do 
+dia de apresentação, ou, ainda, por declaração escrita e datada por câmara de compensação. 
+§ 1º Qualquer das declarações previstas neste artigo dispensa o protesto e produz os efeitos deste. 
+§ 2º Os signatários respondem pelos danos causados por declarações inexatas. 
+§ 3º O portador que não apresentar o cheque em tempo hábil, ou não comprovar a recusa de pagamento pela 
+forma indicada neste artigo, perde o direito de execução contra o emitente, se este tinha fundos disponíveis 
+durante o prazo de apresentação e os deixou de ter, em razão de fato que não lhe seja imputável. 
+§ 4º A execução independe do protesto e das declarações previstas neste artigo, se a apresentação ou o 
+pagamento do cheque são obstados pelo fato de o sacado ter sido submetido a intervenção, liquidação 
+extrajudicial ou falência.” 
+ 
+Observações: 
+✔ Quando o cheque volta por falta de fundos, ele vem com uma declaração no verso em que consta o 
+motivo da devolução do título. Trata-se de declaração da câmara de compensação. 
+ 
+✔ A declaração da câmara de compensação dispensa o protesto.  
+✔ Assim, conforme art. 47, §1º da Lei 7.357/85, não é preciso protestar o cheque para executar o título. 
+Prazo de apresentação 
+
+ 
+ 
+32 
+www.g7juridico.com.br 
+ 
+MP/RJ – 2024 – Promotor de Justiça Substituto - VUNESP 
+Acerca da controvérsia existente em relação ao cheque pagável à vista e o cheque pós-datado (ou pré-
+datado), é correto afirmar o seguinte entendimento consolidado pelo Superior Tribunal de Justiça:  
+a) O cheque admite aceite, e o emitente (devedor principal) garante o pagamento, considerando-se não 
+escrita qualquer disposição em contrário. 
+b) O cheque é ordem de pagamento à vista a terceiro, em razão da existência de fundos do emitente na 
+instituição financeira sacada, vedado à Instituição Financeira sacada promover o pagamento antes do dia 
+indicado como data de emissão. 
+c) O prazo prescricional de 6 (seis) meses para o exercício da pretensão à execução do cheque pelo respectivo 
+portador é contado do encerramento do prazo de apresentação, respeitando-se, no caso de cheque pós-
+datado, a data pactuada com o emitente, independentemente da sua apresentação à Instituição Financeira 
+sacada. 
+d) Não se desconhece a existência do costume relativo à emissão de cheque pós-datado, assim, é eficaz a 
+pactuação extracartular, operando os efeitos almejados pelo emitente, no tocante à dilação do prazo de 
+apresentação da cártula. 
+E) A pactuação da pós-datação de cheque, para que seja hábil a ampliar o prazo de apresentação à Instituição 
+Financeira sacada, deve espelhar a data de emissão estampada no campo específico da cártula, sendo possível, 
+no prazo para a execução cambial, o protesto cambiário com a indicação do emitente do cheque como 
+devedor. 
+
+ 
+ 
+33 
+www.g7juridico.com.br 
+Gabarito: E 
+ 
+11.8.2 – Conta Conjunta 
+O STJ afirma que, em caso de conta conjunta, existe solidariedade ativa, ou seja, ambos podem movimentar a 
+conta-corrente. Por outro lado, não existe solidariedade passiva em caso de conta conjunta.  
+✔ Só responde pelo cheque aquele que emitiu o título.  
+ 
+Informativo nº 0428 Período: 22 de março a 2 de abril de 2010. 
+TERCEIRA TURMA DANO MORAL. CONTA CONJUNTA. CHEQUE. É ativa a solidariedade decorrente da abertura 
+de conta corrente conjunta, pois cada correntista movimenta livremente a conta. Ademais, o cheque sujeita-
+se aos princípios gerais do direito cambial, especialmente, ao princípio da literalidade, e o art. 1º, VI, da Lei n. 
+7.357/1985 estabelece, como requisito do cheque, a assinatura do emitente sacador. Assim, a 
+responsabilidade pela emissão de cheque sem provisão de fundos é exclusiva daquele que opôs sua assinatura 
+na cártula. Dessa forma, o cotitular da conta-corrente que não emitiu o cheque sem provisão de fundos é 
+estranho ao título, por isso não pode ser penalizado com a negativação, como inadimplente, de seu nome nos 
+cadastros de proteção ao crédito. Consequentemente, para a jurisprudência deste Superior Tribunal, a 
+inscrição indevida nos cadastros de proteção ao crédito ocasiona dano moral. Com esse entendimento, a 
+Turma julgou procedente o pedido de compensação por danos morais, bem como da retirada do nome da 
+recorrente dos cadastros de proteção ao crédito. REsp 981.081-RS, Rel. Min. Nancy Andrighi, julgado em 
+23/3/2010. 
+ 
+11.9. Cheque prescrito 
+ a) Art. 61 da Lei de cheque: “A ação de enriquecimento contra o emitente ou outros obrigados, que se 
+locupletaram injustamente com o não-pagamento do cheque, prescreve em 2 (dois) anos, contados do dia em 
+que se consumar a prescrição prevista no art. 59 e seu parágrafo desta Lei.” 
+ 
+✔ O prazo de 2 anos da ação é contado a partir do encerramento do prazo prescricional. 
+ 
+Ação monitória - Súmula 299 do STJ: “É admissível a ação monitória fundada em cheque prescrito. 
+ 
+b) Ação monitória: 
+ 
+
+ 
+ 
+34 
+www.g7juridico.com.br 
+Prazo: de acordo com o art. 206, §5º do CC, o prazo é de 5 anos, contados do dia seguinte à data de emissão 
+estampada na cártula. 
+ 
+Súmula 503, STJ “O prazo para ajuizamento de ação monitória em face do emitente de cheque sem força 
+executiva é quinquenal, a contar do dia seguinte à data de emissão estampada na cártula.” 
+ 
+Causa debendi: trata-se da causa que deu origem à emissão do título.  
+Na execução do cheque, não é necessário demonstrar a causa debendi (relação causal). 
+✔ Na ação monitória, também é dispensável mencionar a causa debendi. 
+ 
+Súmula 531, STJ: “Em ação monitória fundada em cheque prescrito, ajuizada contra o emitente, é dispensável 
+a menção ao negócio jurídico subjacente à emissão da cártula.” 
+ 
+ 
+ 
+PGE/PA – 2023 – CESPE/CEBRASPE – questão anulada   
+De acordo com precedente fixado pelo STJ em julgamento de recurso especial repetitivo, assinale a opção 
+correta em relação ao termo inicial de incidência da correção monetária e de contagem dos juros de mora no 
+caso de cobrança de crédito estampado em cheque. 
+
+ 
+ 
+35 
+www.g7juridico.com.br 
+a) Qualquer que seja a ação utilizada pelo portador para a cobrança do cheque, o termo inicial dos juros de 
+mora será a data da citação do devedor, e o termo inicial da atualização monetária será a data da primeira 
+apresentação à instituição financeira sacada ou câmara de compensação. 
+b) Se o portador valer-se de ação monitória para cobrança do cheque, tanto a correção monetária quanto os 
+juros de mora incidirão a partir da data de emissão estampada na cártula. 
+c) Se o portador valer-se de ação monitória para cobrança do cheque, tanto a correção monetária quanto os 
+juros de mora incidirão a partir da data da primeira apresentação à instituição financeira sacada ou câmara de 
+compensação. 
+d) Qualquer que seja a ação utilizada pelo portador para a cobrança do cheque, o termo inicial da correção 
+monetária será a data de emissão constante da cártula, e o termo inicial dos juros de mora será a data da 
+primeira apresentação à instituição financeira sacada ou câmara de conciliação. 
+e) Qualquer que seja a ação utilizada pelo portador para a cobrança do cheque, o termo inicial dos juros de 
+mora será a data de emissão constante da cártula, e o termo inicial da correção monetária será a data da 
+primeira apresentação à instituição financeira sacada ou câmara de conciliação. 
+Gabarito: E 
+ 

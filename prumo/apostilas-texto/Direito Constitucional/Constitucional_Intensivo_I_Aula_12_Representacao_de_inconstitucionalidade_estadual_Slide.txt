@@ -1,0 +1,893 @@
+DIREITO CONSTITUCIONAL – MARCELO NOVELINO
+Aula 12
+
+www.g7juridico.com.br
+REPRESENTAÇÃO DE 
+INCONSTITUCIONALIDADE ESTADUAL
+1) Competência;
+2) Legitimidade;
+3) Parâmetro;
+4) Objeto;
+5) Decisão de mérito.
+
+www.g7juridico.com.br
+- CRFB/88, Art. 125, § 2º. Cabe aos Estados a
+instituição
+de
+representação
+de
+inconstitucionalidade
+de
+leis
+ou
+atos
+normativos estaduais ou municipais em face da
+Constituição estadual, vedada a atribuição da
+legitimação para agir a um único órgão.
+
+www.g7juridico.com.br
+1) Competência
+- Tribunal de Justiça;
+- STF - ADI 717 MC/AC: “[...] Incompetência do
+Supremo Tribunal Federal para a apreciação e
+julgamento de ação direta de inconstitucionalidade
+de textos normativos locais, frente a Constituição
+do Estado-Membro. Não conhecimento da ação.”
+
+www.g7juridico.com.br
+2) Legitimidade
+-
+STF
+-
+ADI
+558
+MC/RJ:“[...]
+:
+Argüição
+de
+invalidade, em face do modelo federal do art. 103
+CF, da outorga de legitimação ativa a deputados
+estaduais
+e
+comissões
+da
+Assembléia
+Legislativa, assim como aos procuradores-gerais
+do Estado e da Defensoria Pública: suspensão
+cautelar indeferida, a vista do art. 125, par. 2., da
+Constituição Federal.”
+
+www.g7juridico.com.br
+- CE/MG, Art. 118. São partes legítimas para propor
+ação direta de inconstitucionalidade de lei ou ato
+normativo estadual ou municipal, em face desta
+Constituição: I – o Governador do Estado; II – a Mesa
+da Assembleia; III – o Procurador-Geral de Justiça; IV
+– o Prefeito ou a Mesa da Câmara Municipal; V – o
+Conselho da Ordem dos Advogados do Brasil, Seção
+do Estado de Minas Gerais; VI – partido político com 
+representação na Assembleia Legislativa do Estado;
+VII – entidade sindical ou de classe com base
+territorial no Estado; VIII – a Defensoria Pública.
+
+www.g7juridico.com.br
+- STF - ADI 119/RO: “Não é inconstitucional norma da
+Constituição do Estado que atribui ao procurador da
+Assembleia
+Legislativa
+ou,
+alternativamente,
+ao
+procurador-geral
+do
+Estado,
+a
+incumbência
+de
+defender a constitucionalidade de ato normativo
+estadual
+questionado
+em
+controle
+abstrato
+de
+constitucionalidade
+na
+esfera
+de
+competência
+do
+Tribunal de Justiça. Previsão que não afronta a CF, já
+que ausente o dever de simetria para com o modelo
+federal, que impõe apenas a pluralidade de legitimados
+para a propositura da ação (art. 125, § 2º, CF/1988).”
+
+www.g7juridico.com.br
+3) Parâmetro
+(FGV - TJ/AP 2022 e TJ/PR 2021; MP/PR 2019)
+- Normas da constituição estadual;
+- Tipologia das normas estaduais:
+ 
+- Normas de mera repetição;
+ 
+- Normas de observância obrigatória 
+x 
+normas de reprodução obrigatória;
+ 
+- Normas remissivas. (MP/PR 2019)
+
+www.g7juridico.com.br
+Normas remissivas (exemplo):
+- CE/PI, Art. 5º. O Estado assegura, no seu território e
+nos limites de sua competência, a inviolabilidade dos
+direitos
+e
+garantias
+fundamentais
+que
+a
+Constituição Federal confere aos brasileiros e aos
+estrangeiros residentes no país.
+
+www.g7juridico.com.br
+Admite-se LOM como parâmetro?
+- STF - RE 175.087/RS: “EMENTA: Recurso 
+Extraordinário. 
+2. 
+Controle 
+concentrado 
+de 
+constitucionalidade de lei municipal em face da Lei 
+Orgânica do Município. Inexistência de previsão 
+constitucional. 3. Recurso não conhecido.”
+
+www.g7juridico.com.br
+Admite-se normas da CRFB como parâmetro?
+(MP/PR 2019; TJ/ES 2023)
+- STF - RE 650.898/RS: “Tribunais de Justiça
+podem
+exercer
+controle
+abstrato
+de
+constitucionalidade
+de
+leis
+municipais
+utilizando
+como
+parâmetro
+normas
+da
+Constituição
+Federal,
+desde
+que
+se
+trate
+de
+normas
+de
+reprodução obrigatória pelos Estados.”
+
+www.g7juridico.com.br
+- STF - RE 598.016 AgR/MA: “A omissão da
+Constituição estadual não constitui óbice a que o
+Tribunal de Justiça local julgue a ação direta de
+inconstitucionalidade contra lei municipal que cria
+cargos em comissão em confronto com o art. 37,
+V,
+da
+Constituição
+do
+Brasil,
+norma
+de
+reprodução obrigatória.”
+
+www.g7juridico.com.br
+E se o TJ considerar o próprio parâmetro 
+inconstitucional?
+
+www.g7juridico.com.br
+4) Objeto
+-
+Leis
+ou
+atos
+normativos
+estaduais
+ou
+municipais;
+- “Simultaneus Processus”. (MP/PR 2019; TJ/BA
+2019)
+
+www.g7juridico.com.br
+- STF - ADI 3.482/DF: “EMENTA: Ajuizamento de
+ações diretas de inconstitucionalidade tanto perante
+o Supremo Tribunal Federal (CF, art. 102, i, “a”)
+quanto perante tribunal de justiça local (CF, art. 125,
+§ 2º). Processos de fiscalização concentrada nos
+quais se impugna o mesmo diploma normativo
+emanado de estado-membro ou do distrito federal,
+não obstante contestado, perante o tribunal de
+justiça, em face de princípios inscritos na carta
+política
+local
+impregnados
+de
+predominante
+coeficiente de federalidade...
+
+www.g7juridico.com.br
+-
+...
+Ocorrência
+de
+“simultaneus
+processus”.
+Hipótese de suspensão prejudicial do processo
+de
+controle
+normativo
+abstrato
+instaurado
+perante o tribunal de justiça local. Necessidade de
+se aguardar, em tal caso, a conclusão, pelo Supremo
+Tribunal Federal, do julgamento da ação direta.
+Doutrina. Precedentes (STF).”
+O STF pode julgar improcedente uma ADI e o TJ 
+procedente em se tratando do mesmo objeto? 
+
+www.g7juridico.com.br
+E se a ADI estadual não for suspensa?
+- STF – ADI 3.659/AM: “[…] 1. Coexistindo ações 
+diretas de inconstitucionalidade de um mesmo preceito 
+normativo estadual, a decisão proferida pelo Tribunal de 
+Justiça somente prejudicará a que está em curso 
+perante o STF se for pela procedência e desde que a 
+inconstitucionalidade seja por incompatibilidade 
+com dispositivo constitucional estadual tipicamente 
+estadual (= sem similar na Constituição Federal)... 
+
+www.g7juridico.com.br
+- ... 2. Havendo declaração de inconstitucionalidade 
+de preceito normativo estadual pelo Tribunal de 
+Justiça com base em norma constitucional 
+estadual que constitua reprodução (obrigatória 
+ou não) de dispositivo da Constituição Federal, 
+subsiste a jurisdição do STF para o controle abstrato 
+tendo por parâmetro de confronto o dispositivo da 
+Constituição Federal reproduzido.” 
+
+www.g7juridico.com.br
+5) Decisão de mérito
+- Eficácia “erga omnes”; (TJ/BA 2019)
+- Cabimento de RE:
+I) Parâmetro inconstitucional; (MP/PR 2019)
+II)
+parâmetro
+for
+dispositivo
+interpretado
+contrariamente
+ao
+sentido
+da
+norma
+de
+observância/reprodução obrigatória. (TJ/AM
+2014)
+
+www.g7juridico.com.br
+-
+STF - Rcl 383/SP: “[...] Admissão da propositura
+da ação direta de inconstitucionalidade perante o
+Tribunal de Justiça local, com possibilidade de
+recurso
+extraordinário
+se
+a
+interpretação
+da
+norma constitucional estadual, que reproduz a
+norma constitucional federal de observância
+obrigatória pelos Estados, contrariar o sentido
+e o alcance desta...”.
+
+www.g7juridico.com.br
+-
+STF - AI 694.299 AgR/RJ: “[...] 1. Para que seja
+admissível recurso extraordinário de ação direta de
+inconstitucionalidade
+processada
+no
+âmbito
+do
+Tribunal local, é imprescindível que o parâmetro
+de controle normativo local corresponda à norma
+de repetição obrigatória da Constituição Federal.
+2. Inadmissível, em recurso extraordinário, a análise
+da legislação local. Incidência da Súmula nº 280 do
+Supremo Tribunal Federal. 3. Agravo regimental a
+que se nega provimento.”
+
+www.g7juridico.com.br
+- Decisão do STF: eficácia “erga omnes” nacional.
+(TJ/CE 2014)
+-
+STF – RE 187.142/RJ: “[...] E, em questão de
+ordem levantada pelo Presidente (Ministro Moreira
+Alves), decidiu que a decisão tomada, como a
+presente, em recurso extraordinário interposto em
+ação direta de inconstitucionalidade estadual, tem
+eficácia erga omnes, por se tratar de controle
+concentrado, eficácia essa que se estende a todo
+o território nacional. ”
+
+www.g7juridico.com.br
+Outras ações de controle normativo abstrato
+ADO
+- AC, AL, AM, CE, ES, GO, MA, MG, MS, MT, PB,
+PE, PI, PR, RJ, RN, RO, RS, SC, SE, SP.
+
+www.g7juridico.com.br
+- RE 148.283/MA: “[...] AÇÃO DECLARATÓRIA DE
+INCONSTITUCIONALIDADE
+POR
+OMISSÃO
+DE
+MEDIDA PARA TORNAR
+EFETIVA NORMA DA
+CARTA ESTADUAL. ACÓRDÃO DO TRIBUNAL DE
+JUSTIÇA
+LOCAL,
+DECLINATÓRIO
+DA
+COMPETÊNCIA PARA O STF. [...] Ação que a Carta
+Política do Estado do Maranhão, na conformidade do
+art. 125, § 2º, da CF, incluiu na competência do
+Tribunal
+de
+Justiça
+(art.
+80,
+§
+1º,
+I).
+Recurso
+extraordinário conhecido e provido.”
+
+www.g7juridico.com.br
+ADC
+- DF; MG.
+- Lei 11.697/2008, art. 8º. Compete ao Tribunal de
+Justiça:
+I – processar e julgar originariamente: [...]
+o) a ação declaratória de constitucionalidade de
+lei ou ato normativo do Distrito Federal em face de
+sua Lei Orgânica.
+
+www.g7juridico.com.br
+- CE/MG, Art. 118, § 7º – As decisões definitivas 
+de mérito proferidas pelo Tribunal de Justiça nas 
+ações diretas de inconstitucionalidade e nas ações 
+declaratórias de constitucionalidade produzirão 
+eficácia 
+contra 
+todos 
+e 
+efeito 
+vinculante 
+relativamente aos demais órgãos do Poder 
+Judiciário e à administração pública direta e 
+indireta nas esferas estadual e municipal.
+
+www.g7juridico.com.br
+ADPF
+- AL; RN;
+- CE/AL, Art. 133. Compete ao Tribunal de Justiça,
+precipuamente,
+a
+guarda
+da
+Constituição
+do
+Estado de Alagoas, cabendo-lhe, privativamente:
+[...] IX – processar e julgar, originariamente: [...]
+r) a arguição de descumprimento de preceito
+fundamental decorrente desta Constituição.
+
+www.g7juridico.com.br
+- CE/RN, Art. 71. O Tribunal de Justiça tem sede na
+Capital e Jurisdição em todo o território estadual,
+competindo-lhe,
+precipuamente,
+a
+guarda
+desta
+Constituição,
+com
+observância
+da
+Constituição
+Federal, e:
+I – processar e julgar, originariamente:
+a) a arguição de descumprimento de preceito
+fundamental
+decorrente
+desta
+Constituição,
+na
+forma de lei.
+
+www.g7juridico.com.br
+Suspensão da execução de lei 
+(controle incidental)
+- TJ comunica à AL (Lei E e M):
+- AM, MS, RN, RS, TO, SE;
+- TJ comunica à AL (Lei E) ou à CM (Lei M):
+- Demais Estados.
+
+www.g7juridico.com.br
+REPRESENTAÇÃO  INTERVENTIVA
+1) Aspectos introdutórios;
+2) Espécies:
+2.1) Representação interventiva federal;
+2.2) Representação interventiva estadual.
+
+www.g7juridico.com.br
+1) Aspectos introdutórios
+1.1) Base normativa:
+- CRFB/88, Arts. 35, IV e 36, III; Lei 12.562/2011;
+1.2) Surgimento:
+- CREUB/1934, Art. 12, § 2º;
+1.3) Natureza:
+-
+Controle
+concentrado-incidental
+(processo
+constitucional subjetivo: U x E; E x M).
+
+www.g7juridico.com.br
+2.1) Representação interventiva federal
+CRFB/88, Art. 36. A decretação da intervenção
+dependerá:
+[...]
+III
+-
+de
+provimento,
+pelo
+Supremo
+Tribunal
+Federal, de representação do Procurador-Geral da
+República, na hipótese do art. 34, VII, e no caso de
+recusa à execução de lei federal.
+
+www.g7juridico.com.br
+CRFB/88, Art. 34. A União não intervirá nos Estados
+nem no Distrito Federal, exceto para: [...]
+VII
+-
+assegurar
+a
+observância
+dos
+seguintes
+princípios constitucionais:
+a)
+forma republicana, sistema representativo e
+regime democrático;
+b) direitos da pessoa humana;
+c) autonomia municipal;
+
+www.g7juridico.com.br
+d) prestação de contas da administração pública,
+direta e indireta;
+e) aplicação do mínimo exigido da receita resultante
+de impostos estaduais, compreendida a proveniente
+de
+transferências,
+na
+manutenção
+e
+desenvolvimento do ensino e nas ações e serviços
+públicos de saúde.
+
+www.g7juridico.com.br
+2.1.1) Legitimidade ativa
+- Procurador-Geral da República.
+
+www.g7juridico.com.br
+2.1.2) Parâmetro
+- Princípios constitucionais sensíveis (CRFB/88,
+Art. 34, VII);
+- Recusa à execução de lei federal (CRFB/88, Art.
+34, VI):
+- “Representação interventiva”;
+- “Ação de executoriedade de lei”.
+
+www.g7juridico.com.br
+2.1.3) Liminar
+- Lei 12.562/2011, Art. 5º. O Supremo Tribunal Federal,
+por decisão da maioria absoluta de seus membros,
+poderá
+deferir
+pedido
+de
+medida
+liminar
+na
+representação interventiva; [...]
+§ 2º. A liminar poderá consistir na determinação de que
+se suspenda o andamento de processo ou os efeitos
+de
+decisões
+judiciais
+ou
+administrativas
+ou
+de
+qualquer outra medida que apresente relação com a
+matéria objeto da representação interventiva.
+
+www.g7juridico.com.br
+2.1.4) Decisão de mérito
+- Natureza;
+- Quórum;
+- Efeitos: Lei 12.562/2011, Art. 11;
+A decretação da intervenção pelo PR é um ato 
+vinculado ou discricionário?
+
+www.g7juridico.com.br
+- Lei 12.562/2011, Art. 11. Julgada a ação, far-se-á
+a comunicação às autoridades ou aos órgãos
+responsáveis pela prática dos atos questionados,
+e, se a decisão final for pela procedência do pedido
+formulado
+na
+representação
+interventiva,
+o
+Presidente do Supremo Tribunal Federal, publicado o
+acórdão, levá-lo-á ao conhecimento do Presidente da
+República para, no prazo improrrogável de até 15
+(quinze) dias, dar cumprimento aos §§ 1o e 3o do
+art. 36 da Constituição Federal.
+
+www.g7juridico.com.br
+- Lei 12.562/2011, Art. 12. A decisão que julgar
+procedente
+ou
+improcedente
+o
+pedido
+da
+representação
+interventiva
+é
+irrecorrível,
+sendo
+insuscetível de impugnação por ação rescisória.
+
+www.g7juridico.com.br
+2.2) Representação interventiva estadual
+
+www.g7juridico.com.br
+2.2.1) Competência
+CRFB/88, Art. 35. O Estado não intervirá em seus
+Municípios, nem a União nos Municípios localizados
+em Território Federal, exceto quando:
+[...] IV -
+o Tribunal de Justiça der provimento a
+representação para assegurar a observância de
+princípios indicados na Constituição estadual,
+ou para prover a execução de lei, de ordem ou de
+decisão judicial.
+
+www.g7juridico.com.br
+2.2.2) Legitimidade ativa
+- Súmula 614/STF: Somente o Procurador-Geral
+da Justiça tem legitimidade para propor ação direta
+interventiva
+por
+inconstitucionalidade
+de
+lei
+municipal.
+
+www.g7juridico.com.br
+Cabe recurso extraordinário? 
+(MP/PR 2019)
+-
+Súmula
+637/STF:
+Não
+cabe
+recurso
+extraordinário
+contra
+acórdão
+de
+Tribunal
+de
+Justiça que defere pedido de intervenção estadual
+em município.
+
+www.g7juridico.com.br
+CONTROLE DAS OMISSÕES INCONSTITUCIONAIS
+I) Finalidade;
+II) Tipo de pretensão deduzida em juízo;
+III) Competência;
+IV) Legitimidade ativa;
+V) Legitimidade passiva;
+VI) Parâmetro;
+VII) Objeto;
+VIII) Liminar;
+IX) Decisão de mérito.
+
+www.g7juridico.com.br
+I)
+Ação
+direta
+de
+inconstitucionalidade
+por
+omissão (ADO): CRFB/88, Art. 103, § 2º; Lei
+12.063/2009;
+II) Mandado de injunção (MI): CRFB/88, Art. 5º,
+LXXI; Lei 13.300/2016 => aplicação subsidiária: Lei
+do MS e CPC.
+
+www.g7juridico.com.br
+-
+CRFB/88,
+Art.
+103,
+§
+2º
+Declarada
+a
+inconstitucionalidade por omissão de medida
+para tornar efetiva norma constitucional, será
+dada ciência ao Poder competente para a adoção
+das providências necessárias e, em se tratando de
+órgão administrativo, para fazê-lo em trinta dias.
+
+www.g7juridico.com.br
+- CRFB/88, Art. 5º, LXXI - conceder-se-á mandado
+de
+injunção
+sempre
+que
+a
+falta
+de
+norma
+regulamentadora torne inviável o exercício dos
+direitos
+e
+liberdades
+constitucionais
+e
+das
+prerrogativas inerentes à nacionalidade, à soberania
+e à cidadania.
+
+www.g7juridico.com.br
+I) Finalidade
+- ADO:
+- Controle abstrato;
+- MI:
+- Controle concreto.
+
+www.g7juridico.com.br
+II) Tipo de pretensão deduzida em juízo 
+- ADO:
+- Processo constitucional objetivo;
+- MI:
+- Processo constitucional subjetivo.
+
+www.g7juridico.com.br
+III) Competência 
+(TJ/DFT 2015)
+- ADO:
+- Controle concentrado (STF e TJ);
+- MI:
+- Controle difuso-limitado.
+
+www.g7juridico.com.br
+- CRFB/88, Art. 102. Compete ao Supremo Tribunal
+Federal, precipuamente, a guarda da Constituição,
+cabendo-lhe: I - processar e julgar, originariamente:
+[...] q) o mandado de injunção, quando a elaboração
+da
+norma
+regulamentadora
+for
+atribuição
+do
+Presidente da República, do Congresso Nacional, da
+Câmara dos Deputados, do Senado Federal, da Mesa
+de uma dessas Casas Legislativas, do Tribunal de
+Contas da União, de um dos Tribunais Superiores, ou
+do próprio Supremo Tribunal Federal.
+
+www.g7juridico.com.br
+- CRFB/88, Art. 102, II - julgar, em recurso ordinário:
+a)
+o habeas corpus, o mandado de segurança, o
+habeas data e o mandado de injunção decididos em
+única
+instância
+pelos
+Tribunais
+Superiores,
+se
+denegatória a decisão.
+
+www.g7juridico.com.br
+-
+CRFB/88,
+Art.
+105.
+Compete
+ao
+Superior
+Tribunal
+de
+Justiça:
+I
+-
+processar
+e
+julgar,
+originariamente: [...]
+h) o mandado de injunção, quando a elaboração
+da norma regulamentadora for atribuição de órgão,
+entidade ou autoridade federal, da administração
+direta
+ou
+indireta,
+excetuados
+os
+casos
+de
+competência do Supremo Tribunal Federal e dos
+órgãos da Justiça Militar, da Justiça Eleitoral, da
+Justiça do Trabalho e da Justiça Federal.
+
+www.g7juridico.com.br
+- CRFB/88, Art. 121, § 4º - Das decisões dos
+Tribunais Regionais Eleitorais somente caberá
+recurso quando:
+[...]
+V -
+denegarem habeas corpus, mandado de
+segurança, habeas data ou mandado de injunção.”
+
+www.g7juridico.com.br
+Justiça Federal
+- STF - MI 571 QO/SP: “EMENTA: Mandado de
+injunção: omissão normativa imputada a autarquia
+federal (Banco Central do Brasil): competência
+originária do Juiz Federal e não do Supremo
+Tribunal, nem do Superior Tribunal de Justiça:
+inteligência da ressalva final do art. 105, I, h, da
+Constituição.”
+
+www.g7juridico.com.br
+- STF- MI 193/DF: “Tratando-se de mandado de
+injunção diante de omissão apontada em relação à
+norma emanada do Conselho Nacional de Trânsito -
+CONTRAN, órgão autônomo vinculado ao Ministério
+das
+Cidades
+e
+presidido
+pelo
+titular
+do
+Departamento Nacional de Trânsito, a competência
+para processar e julgar o mandado de injunção é da
+Justiça Federal, nos termos do art. 109, I, da
+Constituição Federal. 2. Mandado de injunção não
+conhecido.”
+
+www.g7juridico.com.br
+- CE/MG, Art. 106. Compete ao Tribunal de Justiça
+[...]: f) mandado de injunção, quando a elaboração
+da norma regulamentadora for atribuição de órgão,
+de
+entidade
+ou
+de
+autoridade
+estadual
+da
+administração direta ou indireta;
+Art. 113, parágrafo único. Compete ao Juiz de
+Direito julgar mandado de injunção quando a norma
+regulamentadora
+for
+atribuição
+do
+Prefeito,
+da
+Câmara Municipal ou de sua Mesa Diretora, ou de
+autarquia ou fundação pública municipais.
+
+www.g7juridico.com.br
+IV) Legitimidade ativa
+ADO
+- Lei 9.868/99, Art. 12-A. Podem propor a ação 
+direta de inconstitucionalidade por omissão os 
+legitimados à propositura da ação direta de 
+inconstitucionalidade e da ação declaratória de 
+constitucionalidade.
+
+www.g7juridico.com.br
+MI
+- Lei 13.300/2016, Art. 3º. São legitimados para o 
+mandado de injunção, como impetrantes, as 
+pessoas naturais ou jurídicas que se afirmam 
+titulares dos direitos, das liberdades ou das 
+prerrogativas 
+referidos 
+no 
+art. 
+2o
+e, 
+como 
+impetrado, o Poder, o órgão ou a autoridade com 
+atribuição para editar a norma regulamentadora.
+
+www.g7juridico.com.br
+- Lei 13.300/2016, Art. 12. O mandado de injunção 
+coletivo pode ser promovido:
+I - pelo Ministério Público, quando a tutela 
+requerida for especialmente relevante para a defesa 
+da ordem jurídica, do regime democrático ou dos 
+interesses sociais ou individuais indisponíveis;
+II - por partido político com representação no 
+Congresso Nacional, para assegurar o exercício de 
+direitos, 
+liberdades 
+e 
+prerrogativas 
+de 
+seus 
+integrantes ou relacionados com a finalidade 
+partidária;
+
+www.g7juridico.com.br
+III - por organização sindical, entidade de classe 
+ou associação legalmente constituída e em 
+funcionamento há pelo menos 1 (um) ano, para 
+assegurar o exercício de direitos, liberdades e 
+prerrogativas em favor da totalidade ou de parte de 
+seus membros ou associados, na forma de seus 
+estatutos e desde que pertinentes a suas 
+finalidades, dispensada, para tanto, autorização 
+especial;
+
+www.g7juridico.com.br
+- STF - RE 198.919: “Legitimidade do sindicato 
+para a impetração de mandado de segurança 
+coletivo independentemente da comprovação de 
+um ano de constituição e funcionamento”;
+- STF - MI 689/PB: “O acesso de entidades de 
+classe à via do mandado de injunção coletivo é 
+processualmente admissível, desde que legalmente 
+constituídas e em funcionamento há pelo menos 
+um ano”.
+
+www.g7juridico.com.br
+- Súmula 630/STF: A entidade de classe tem 
+legitimação para o mandado de segurança ainda 
+quando a pretensão veiculada interesse apenas a 
+uma parte da respectiva categoria;
+- Súmula 629/STF: A impetração de mandado de 
+segurança coletivo por entidade de classe em favor 
+dos associados independe da autorização destes.

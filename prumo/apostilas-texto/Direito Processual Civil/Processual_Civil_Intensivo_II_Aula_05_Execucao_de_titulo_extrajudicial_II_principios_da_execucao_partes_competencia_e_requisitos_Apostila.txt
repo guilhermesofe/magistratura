@@ -1,0 +1,1212 @@
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+INTENSIVO II 
+DIREITO PROCESSUAL CIVIL 
+FERNANDO GAJARDONI 
+AULA 5 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+ 
+ 
+Tema: Execução de título extrajudicial II 
+ 
+ 
+ 
+SUMÁRIO 
+1. 
+Princípios da execução  
+1.5. 
+Atipicidade dos meios executivos  
+1.6. 
+Especificidade da execução  
+1.7. 
+Responsabilidade objetiva  
+1.8. 
+Boa-fé e probidade processual  
+1.9. 
+Disponibilidade da execução  
+2. 
+Partes no processo de execução  
+2.1. 
+Ativa (exequente) 
+2.2. 
+Passiva  
+2.3. 
+Litisconsórcio e cumulação de demandas executivas  
+2.4. 
+Intervenção de 3ºs  
+3. 
+Competência - título extrajudicial 
+3.1. 
+Execução civil (foros concorrentes)  
+3.2. 
+Execução fiscal (foros sucessivos)  
+3.3. 
+Conexão (teoria materialista)  
+4. 
+Requisitos p/realização da execução  
+4.1. 
+Inadimplemento 
+4.2. 
+Título executivo  
+5. 
+Caracteres do título executivo  
+5.1. 
+Certeza  
+5.2. 
+Liquidez  
+5.3. 
+Exigibilidade  
+6. 
+Títulos executivos extrajudiciais 
+6.1. 
+Considerações gerais 
+
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+6.2. 
+Títulos em espécie  
+8. 
+Responsabilidade patrimonial  
+8.1. 
+Premissas - regras gerais  
+8.2. 
+Duas questões 
+8.2.1. 
+Todos os bens do devedor respondem à execução?   
+ 
+BLOCO 1 
+ 
+1. Princípios da execução (aplicável ao cumprimento – 771 CPC) 
+ 
+1.5. Atipicidade dos meios executivos (139, IV e 536, §1º, CPC) (REsp 1.929.230; Resp 1.788.950/MT, etc. – ADI 
+5941) (STJ Tema 1137) 
+ 
+A legislação prevê diversos meios típicos de execução. Além deles, o juiz pode adotar medidas executivas atípicas 
+destinadas a assegurar o cumprimento da ordem judicial, como a proibição de frequentar determinados locais ou a 
+suspensão da CNH. 
+ 
+ 
+Essas medidas, contudo, não podem ser aplicadas automaticamente. Exigem fundamentação adequada, respeito ao 
+contraditório, proporcionalidade, razoabilidade e demonstração de sua utilidade para a satisfação da obrigação. 
+Também não podem assumir caráter meramente punitivo nem restringir direitos fundamentais sem relação concreta 
+com o cumprimento da obrigação. 
+ 
+EMENTA: AÇÃO DIRETA DE INCONSTITUCIONALIDADE. OS ARTIGOS 139, IV; 380, PARÁGRAFO ÚNICO; 400, 
+PARÁGRAFO ÚNICO; 403, PARÁGRAFO ÚNICO; 536, CAPUT E §1º E 773, TODOS DO CÓDIGO DE PROCESSO CIVIL. 
+MEDIDAS COERCITIVAS, INDUTIVAS OU SUB-ROGATÓRIAS. ATIPICIDADE DOS MEIOS EXECUTIVOS. PEDIDO DE 
+DECLARAÇÃO DE INCONSTITUCIONALIDADE, SEM REDUÇÃO DE TEXTO, PARA AFASTAR, EM QUALQUER HIPÓTESE, A 
+POSSIBILIDADE DE IMPOSIÇÃO JUDICIAL DE MEDIDAS COERCITIVAS, INDUTIVAS OU SUB-ROGATÓRIAS CONSISTENTES 
+EM SUSPENSÃO DO DIREITO DE DIRIGIR, APREENSÃO DE PASSAPORTE E PROIBIÇÃO DE PARTICIPAÇÃO EM CONCURSOS 
+PÚBLICOS OU EM LICITAÇÕES. AUSÊNCIA DE VIOLAÇÃO À PROPORCIONALIDADE. MEDIDAS QUE VISAM A TUTELAR AS 
+GARANTIAS DE ACESSO À JUSTIÇA E DE EFETIVIDADE E RAZOÁVEL DURAÇÃO DO PROCESSO. INEXISTÊNCIA DE 
+VIOLAÇÃO ABSTRATA E APRIORÍSTICA DA DIGNIDADE DO DEVEDOR. AÇÃO CONHECIDA E JULGADA IMPROCEDENTE. 
+1. O acesso à justiça reclama tutela judicial tempestiva, específica e efetiva sob o ângulo da sua realização prática. 2. 
+A morosidade e inefetividade das decisões judiciais são lesivas à toda a sociedade, porquanto, para além dos efeitos 
+diretos sobre as partes do processo, são repartidos pela coletividade os custos decorrentes da manutenção da 
+estrutura institucional do Poder Judiciário, da movimentação da sua máquina e da prestação de assistência jurídica 
+integral e gratuita aos que comprovarem insuficiência de recursos. 3. A efetividade e celeridade das decisões judiciais 
+
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+constitui uma das linhas mestras do processo civil contemporâneo, como se infere da inclusão, no texto constitucional, 
+da garantia expressa da razoável duração do processo (artigo 5º, LXXVIII, após a Emenda Constitucional nº 45/2004) e 
+da positivação, pelo Novo Código de Processo Civil, do direito das partes “de obter em prazo razoável a solução integral 
+do mérito, incluída a atividade satisfativa” (grifei). 4. A execução ou satisfação daquilo que devido representa 
+verdadeiro gargalo na prestação jurisdicional brasileira, mercê de os estímulos gerados pela legislação não terem 
+logrado suplantar o cenário prevalente, marcado pela desconformidade geral e pela busca por medidas protelatórias 
+e subterfúgios que permitem ao devedor se evadir de suas obrigações. 5. Os poderes do juiz no processo, por 
+conseguinte, incluem “determinar todas as medidas indutivas, coercitivas, mandamentais ou sub-rogatórias 
+necessárias para assegurar o cumprimento de ordem judicial, inclusive nas ações que tenham por objeto prestação 
+pecuniária” (artigo 139, IV), obedecidos o devido processo legal, a proporcionalidade, a eficiência, e, notadamente, a 
+sistemática positivada no próprio NCPC, cuja leitura deve ser contextualizada e razoável à luz do texto legal. 6. A 
+amplitude semântica das cláusulas gerais permite ao intérprete/aplicador maior liberdade na concretização da 
+fattispecie – o que, evidentemente, não o isenta do dever de motivação e de observar os direitos fundamentais e as 
+demais normas do ordenamento jurídico e, em especial, o princípio da proporcionalidade. 7. A significação de um 
+mandamento normativo é alcançada quando se agrega, à filtragem constitucional, a interpretação sistemática da 
+legislação infraconstitucional – do contrário, de nada aproveitaria a edição de códigos, microssistemas, leis 
+interpretativas, meta-normas e cláusulas gerais. Essa assertiva assume ainda maior relevância diante do Direito 
+codificado: o intérprete não pode permanecer indiferente ao esforço sistematizador inerente à elaboração de um 
+código, mercê de se exigir do Legislador a repetição, ad nauseam, de preceitos normativos já explanados em títulos, 
+capítulos e seções anteriores. 8. A correção da proporcionalidade das medidas executivas impostas pelo Poder 
+Judiciário reside no sistema recursal consagrado pelo NCPC. 9. A flexibilização da tipicidade dos meios executivos visa 
+a dar concreção à dimensão dialética do processo, porquanto o dever de buscar efetividade e razoável duração do 
+processo é imputável não apenas ao Estado-juiz, mas, igualmente, às partes. 10. O Poder Judiciário deve gozar de 
+instrumentos de enforcement e accountability do comportamento esperado das partes, evitando que situações 
+antijurídicas sejam perpetuadas a despeito da existência de ordens judiciais e em razão da violação dos deveres de 
+cooperação e boa-fé das partes – o que não se confunde com a punição a devedores que não detêm meios de adimplir 
+suas obrigações. 11. A variabilidade e dinamicidade dos cenários com os quais as Cortes podem se deparar (e.g. tutelas 
+ao meio ambiente, à probidade administrativa, à dignidade do credor que demanda prestação essencial à sua 
+subsistência, ao erário e patrimônio públicos), torna impossível dizer, a priori, qual o valor jurídico a ter precedência, 
+de modo que se impõe estabelecer o emprego do raciocínio ponderativo para verificar, no caso concreto, o escopo e 
+a proporcionalidade da medida executiva, vis-à-vis a liberdade e autonomia da parte devedora. 12. In casu, o 
+argumento da eventual possibilidade teórica de restrição irrazoável da liberdade do cidadão, por meio da aplicação 
+das medidas de apreensão de carteira nacional de habilitação e/ou suspensão do direito de dirigir, apreensão de 
+passaporte, proibição de participação em concurso público e proibição de participação em licitação pública, é 
+imprestável a sustentar, só por si, a inconstitucionalidade desses meios executivos, máxime porque a sua adequação, 
+
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+necessidade e proporcionalidade em sentido estrito apenas ficará clara à luz das peculiaridades e provas existentes 
+nos autos. 13. A excessiva demora e ineficiência do cumprimento das decisões judiciais, sob a perspectiva da análise 
+econômica do direito, é um dos fatores integrantes do processo decisório de escolha racional realizado pelo agente 
+quando deparado com os incentivos atinentes à propositura de uma ação, à interposição de um recurso, à celebração 
+de um acordo e à resistência a uma execução. Num cenário de inefetividade generalizada das decisões judiciais, é 
+possível que o devedor não tenha incentivos para colaborar na relação processual, mas, ao contrário, seja motivado a 
+adotar medidas protelatórias, contexto em que, longe de apresentar estímulos para a atuação proba, célere e 
+cooperativa das partes no processo, a legislação (e sua respectiva aplicação pelos julgadores) estará promovendo 
+incentivos perversos, com maiores payoffs apontando para o descumprimento das determinações exaradas pelo Poder 
+Judiciário. 14. A efetividade no cumprimento das ordens judiciais, destarte, não serve apenas para beneficiar o credor 
+que logra obter seu pagamento ao fim do processo, mas incentiva, adicionalmente, uma postura cooperativa dos 
+litigantes durante todas as fases processuais, contribuindo, inclusive, para a redução da quantidade e duração dos 
+litígios. 15. In casu, não se pode concluir pela inconstitucionalidade de toda e qualquer hipótese de aplicação dos meios 
+atípicos indicados na inicial, mercê de este entendimento, levado ao extremo, rechaçar quaisquer espaços de 
+discricionariedade judicial e inviabilizar, inclusive, o exercício da jurisdição, enquanto atividade eminentemente 
+criativa que é. Inviável, pois, pretender, apriorística e abstratamente, retirar determinadas medidas do leque de 
+ferramentas disponíveis ao magistrado para fazer valer o provimento jurisdicional. 16. Ação direta de 
+inconstitucionalidade conhecida e, no mérito, julgada improcedente. (ADI 5941, Relator(a): LUIZ FUX, Tribunal Pleno, 
+julgado em 09-02-2023, PROCESSO ELETRÔNICO DJe-s/n  DIVULG 27-04-2023  PUBLIC 28-04-2023) 
+ 
+Tema 1137, STJ. Nas execuções cíveis, submetidas exclusivamente ao Código de Processo Civil, a adoção judicial de 
+meios executivos atípicos é cabível desde que, cumulativamente: i) sejam ponderados os princípios da efetividade e 
+da menor onerosidade do executado; ii) seja realizada de modo prioritariamente subsidiário; iii) a decisão contenha 
+fundamentação adequada às especificidades do caso; iv) sejam observados os princípios do contraditório, da 
+proporcionalidade, da razoabilidade, inclusive quanto à sua vigência temporal. 
+ 
+1.6. Especificidade da execução (perdas e danos como exceção) (499) 
+ 
+A execução deve buscar a tutela específica da obrigação, proporcionando ao credor resultado idêntico ou equivalente 
+àquele que seria obtido com o cumprimento voluntário pelo devedor. 
+ 
+Esse princípio tem especial relevância nas obrigações de fazer, não fazer e entregar coisa, nas quais se priorizam a 
+tutela específica e a obtenção do resultado prático equivalente. 
+ 
+A conversão da obrigação em perdas e danos é excepcional e somente ocorrerá: 
+
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+ 
+Art. 499. A obrigação somente será convertida em perdas e danos se o autor o requerer ou se impossível a tutela 
+específica ou a obtenção de tutela pelo resultado prático equivalente. 
+Parágrafo único. Nas hipóteses de responsabilidade contratual previstas nos arts. 441, 618 e 757 da Lei nº 10.406, de 
+10 de janeiro de 2002 (Código Civil), e de responsabilidade subsidiária e solidária, se requerida a conversão da 
+obrigação em perdas e danos, o juiz concederá, primeiramente, a faculdade para o cumprimento da tutela específica.    
+(Incluído pela Lei nº 14.833, de 2024) 
+ 
+1.7. Responsabilidade objetiva (520, I e 776, CPC) 
+ 
+O exequente responde objetivamente pelos danos causados ao executado, tanto na execução provisória quanto na 
+definitiva, independentemente da demonstração de dolo ou culpa. 
+ 
+1.8. Boa-fé e probidade processual (772, 774 e 777, CPC) 
+ 
+A boa-fé e a probidade processual também orientam o processo de execução. Embora esses deveres já estejam 
+previstos no art. 5º do CPC, o regime executivo contém disposições específicas destinadas a prevenir e reprimir 
+condutas desleais ou fraudulentas. 
+ 
+Um de seus reflexos é a fraude à execução. Reconhecida a fraude, o ato de alienação ou oneração será considerado 
+ineficaz em relação ao exequente, permitindo que o bem seja penhorado para a satisfação do crédito. 
+ 
+1.9. Disponibilidade da execução (775, CPC) 
+ 
+O exequente pode a qualquer momento desistir de toda a execução ou de algum ato executivo específico.  
+ 
+Art. 775. O exequente tem o direito de desistir de toda a execução ou de apenas alguma medida executiva. 
+Parágrafo único. Na desistência da execução, observar-se-á o seguinte: 
+I - serão extintos a impugnação e os embargos que versarem apenas sobre questões processuais, pagando o exequente 
+as custas processuais e os honorários advocatícios; 
+II - nos demais casos, a extinção dependerá da concordância do impugnante ou do embargante. 
+ 
+O parágrafo único do art. 775 disciplina os efeitos da desistência da execução sobre a impugnação ao cumprimento de 
+sentença e os embargos à execução já apresentados pelo executado. 
+ 
+
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+Se a defesa tratar apenas de questões processuais — como nulidade da citação, incompetência ou impenhorabilidade 
+—, ela será extinta em razão da desistência da execução, independentemente da concordância do executado, pois 
+perde sua utilidade. Nesse caso, o exequente deverá pagar as custas processuais e os honorários advocatícios. 
+ 
+Se, porém, a impugnação ou os embargos discutirem questões de mérito — como inexistência da dívida, pagamento 
+ou prescrição —, sua extinção dependerá da concordância do executado. Isso ocorre porque ele pode ter interesse em 
+obter uma decisão definitiva sobre a própria existência ou extensão da obrigação, evitando que o crédito volte a ser 
+cobrado posteriormente. 
+ 
+2. Partes no processo de execução (aplicável ao cumprimento - 771) 
+ 
+Art. 771. Este Livro regula o procedimento da execução fundada em título extrajudicial, e suas disposições aplicam-se, 
+também, no que couber, aos procedimentos especiais de execução, aos atos executivos realizados no procedimento 
+de cumprimento de sentença, bem como aos efeitos de atos ou fatos processuais a que a lei atribuir força executiva. 
+Parágrafo único. Aplicam-se subsidiariamente à execução as disposições do Livro I da Parte Especial 
+ 
+2.1. Ativa (exequente) 
+ 
+a) ordinária (778, caput, CPC) 
+ 
+Art. 778. Pode promover a execução forçada o credor a quem a lei confere título executivo. 
+ 
+Em regra, pode promover a execução quem figura no título como credor. Trata-se de legitimidade ordinária, pois o 
+exequente atua em nome próprio na defesa de direito próprio (NPDP).  
+ 
+b) ordinária derivada ou superveniente (778, § 1º, II III e IV, CPC) 
+ 
+Art. 778, § 1º Podem promover a execução forçada ou nela prosseguir, em sucessão ao exequente originário: 
+II - o espólio, os herdeiros ou os sucessores do credor, sempre que, por morte deste, lhes for transmitido o direito 
+resultante do título executivo; 
+III - o cessionário, quando o direito resultante do título executivo lhe for transferido por ato entre vivos; 
+IV - o sub-rogado, nos casos de sub-rogação legal ou convencional. 
+ 
+Na sucessão causa mortis, se o credor de uma nota promissória falecer, o crédito será transmitido ao espólio ou aos 
+herdeiros, que poderão executá-la contra o devedor. 
+
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+ 
+A sucessão também pode ocorrer por ato inter vivos. É o caso da cessão de crédito ou, nos títulos à ordem, do endosso: 
+o adquirente passa a ser titular do crédito e pode promover a execução se a obrigação não for paga. 
+ 
+A cessão de crédito não depende da concordância do devedor, mas somente produz efeitos em relação a ele após sua 
+notificação. Sem ciência da cessão, o pagamento realizado ao credor originário é válido e libera o devedor. 
+ 
+c) extraordinária (778, § 1º, I, CPC) (art. 15 da Lei 7.347/85) 
+ 
+Art. 778. Pode promover a execução forçada o credor a quem a lei confere título executivo. 
+§ 1º Podem promover a execução forçada ou nela prosseguir, em sucessão ao exequente originário: 
+I - o Ministério Público, nos casos previstos em lei; 
+ 
+Na legitimidade extraordinária, alguém atua em nome próprio na defesa de direito alheio, mediante autorização legal. 
+Trata-se de substituição processual. 
+ 
+É o caso da atuação do Ministério Público nas ações coletivas. Se, após 60 dias do trânsito em julgado da sentença 
+condenatória, a associação autora não promover a execução, o Ministério Público deverá fazê-lo, sendo facultada a 
+mesma iniciativa aos demais legitimados coletivos, conforme o art. 15 da Lei da Ação Civil Pública. 
+ 
+2.2. Passiva (Quem pode ser réu, executado, demandado na execução) 
+ 
+ 
+a) ordinária (779, I, CPC) 
+ 
+Art. 779. A execução pode ser promovida contra: 
+I - o devedor, reconhecido como tal no título executivo; 
+ 
+Ele se dá toda vez que se executa o devedor indicado no título como tal. É quem consta como devedor.  
+ 
+b) ordinária derivada ou superveniente (779, II a V CPC) 
+ 
+A obrigação pode ser transferida por sucessão causa mortis ou por ato inter vivos. Nesses casos, o sucessor passa a 
+responder pela dívida e pode figurar no polo passivo da execução. 
+ 
+
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+Na sucessão causa mortis, o espólio responde pelas dívidas do falecido até a partilha. Após a partilha, cada herdeiro 
+responde dentro dos limites da herança recebida e na proporção de seu quinhão, sem comprometer o patrimônio 
+próprio. 
+ 
+Na sucessão inter vivos, o novo devedor pode ser executado quando assumir a obrigação com o consentimento do 
+credor. 
+ 
+Também possuem legitimidade passiva o fiador da dívida constante de título extrajudicial e o titular do bem vinculado 
+ao pagamento por garantia real. 
+ 
+Art. 779. A execução pode ser promovida contra: 
+II - o espólio, os herdeiros ou os sucessores do devedor; 
+III - o novo devedor que assumiu, com o consentimento do credor, a obrigação resultante do título executivo; 
+IV - o fiador do débito constante em título extrajudicial; 
+V - o responsável titular do bem vinculado por garantia real ao pagamento do débito; 
+ 
+Art. 796. O espólio responde pelas dívidas do falecido, mas, feita a partilha, cada herdeiro responde por elas dentro 
+das forças da herança e na proporção da parte que lhe coube. 
+ 
+Exemplo: uma pessoa falece deixando dívidas de R$ 300 mil e patrimônio de R$ 300 mil, dividido igualmente entre 
+três filhos (R$ 100 mil cada). O credor pode cobrar R$ 100 mil de cada herdeiro. Mas se a dívida fosse de R$ 500 mil e 
+o patrimônio de apenas R$ 300 mil (R$ 100 mil por herdeiro), cada um responderia apenas pelos R$ 100 mil recebidos 
+— os R$ 200 mil restantes não podem ser cobrados de nenhum herdeiro, pois cada um só responde nos limites da 
+herança efetivamente recebida. 
+ 
+c) responsável tributário (779, VI CPC) (134 e 135 CTN) (e o 133 CPC? – Tema 1209/STJ) 
+ 
+Art. 779. A execução pode ser promovida contra: 
+VI - o responsável tributário, assim definido em lei. 
+ 
+Assim, a execução fiscal pode ser promovida ou redirecionada contra o responsável tributário. O sócio-administrador, 
+contudo, não responde apenas por integrar ou administrar a sociedade, mas quando presentes os requisitos legais, 
+como a prática de atos com excesso de poderes ou infração à lei, ao contrato social ou ao estatuto. 
+ 
+
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+Discute-se se esse redirecionamento exige o incidente de desconsideração da personalidade jurídica dos arts. 133 e 
+seguintes do CPC. O entendimento predominante é que, nas hipóteses de responsabilidade tributária previstas em lei, 
+o incidente não é necessário, pois não se trata de desconsideração da personalidade jurídica. A inclusão do 
+responsável, porém, depende da verificação dos requisitos legais e da observância do contraditório. 
+ 
+A questão está submetida ao Tema 1.209 do STJ, que definirá a compatibilidade do incidente com a execução fiscal e 
+as hipóteses em que sua instauração será indispensável. 
+ 
+Art. 134, CTN. Nos casos de impossibilidade de exigência do cumprimento da obrigação principal pelo contribuinte, 
+respondem solidàriamente com êste nos atos em que intervierem ou pelas omissões de que forem responsáveis: 
+I - os pais, pelos tributos devidos por seus filhos menores; 
+II - os tutores e curadores, pelos tributos devidos por seus tutelados ou curatelados; 
+III - os administradores de bens de terceiros, pelos tributos devidos por êstes; 
+IV - o inventariante, pelos tributos devidos pelo espólio; 
+V - o síndico e o comissário, pelos tributos devidos pela massa falida ou pelo concordatário; 
+VI - os tabeliães, escrivães e demais serventuários de ofício, pelos tributos devidos sôbre os atos praticados por êles, 
+ou perante êles, em razão do seu ofício; 
+VII - os sócios, no caso de liquidação de sociedade de pessoas. 
+Parágrafo único. O disposto neste artigo só se aplica, em matéria de penalidades, às de caráter moratório. 
+ 
+Art. 135. São pessoalmente responsáveis pelos créditos correspondentes a obrigações tributárias resultantes de atos 
+praticados com excesso de podêres ou infração de lei, contrato social ou estatutos: 
+I - as pessoas referidas no artigo anterior; 
+II - os mandatários, prepostos e empregados; 
+III - os diretores, gerentes ou representantes de pessoas jurídicas de direito privado. 
+ 
+BLOCO 02 
+ 
+2.3. Litisconsórcio e cumulação de demandas executivas (780 X 528, § 3º, 7º e 8º) 
+ 
+a) Litisconsórcio – cabe litisconsórcio na execução e as regras são as mesmas do processo de conhecimento.  
+ 
+b) Cumulação de demandas executivas  
+ 
+A cumulação permite reunir várias execuções no mesmo processo, ainda que baseadas em títulos diferentes. 
+
+ 
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+ 
+Art. 780. O exequente pode cumular várias execuções, ainda que fundadas em títulos diferentes, quando o executado 
+for o mesmo e desde que para todas elas seja competente o mesmo juízo e idêntico o procedimento. 
+ 
+Requisitos: 
+● identidade do executado; 
+● competência do mesmo juízo; 
+● identidade do procedimento executivo. 
+ 
+Exemplo: dez cheques não pagos pelo mesmo devedor podem ser cobrados em uma única execução por quantia certa, 
+pois estão presentes os três requisitos. 
+ 
+Exemplo: uma sentença condenatória de R$ 1.000 e um cheque de R$ 1.000 contra o mesmo devedor não podem ser 
+cobrados em uma única execução, ainda que o devedor seja o mesmo — porque muda a competência (título judicial: 
+juízo da condenação; título extrajudicial: distribuição livre) e muda o procedimento (cumprimento de sentença dos 
+arts. 523 e seguintes x execução de título extrajudicial dos arts. 824 e seguintes). Da mesma forma, um único contrato 
+que preveja simultaneamente uma obrigação de fazer e uma obrigação de pagar quantia, se descumprido, exige duas 
+execuções distintas (uma para cada obrigação), ainda que título, devedor e juízo competente sejam os mesmos — 
+porque os procedimentos executivos são diferentes. 
+ 
+Na execução de alimentos, entretanto, o STJ admite excepcionalmente a cumulação, no mesmo processo, dos ritos da 
+prisão e da expropriação. O primeiro alcança as três prestações anteriores ao ajuizamento e as vencidas no curso do 
+processo; o segundo, as parcelas mais antigas. 
+ 
+2.4. Intervenção de 3ºs (especialmente 134 CPC) 
+ 
+O CPC prevê cinco formas típicas de intervenção de terceiros: assistência, denunciação da lide, chamamento ao 
+processo, incidente de desconsideração da personalidade jurídica (IDPJ) e amicus curiae. 
+Na execução: 
+● 
+o IDPJ é expressamente admitido; 
+● 
+a assistência e o amicus curiae são, em tese, cabíveis, embora raros; 
+● 
+a denunciação da lide e o chamamento ao processo não são admitidos. 
+ 
+
+ 
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+Nos termos do art. 134 do CPC, o IDPJ pode ser instaurado no processo de conhecimento, no cumprimento de sentença 
+e na execução de título extrajudicial. Sua instauração suspende o processo, salvo quando a desconsideração for 
+requerida na petição inicial. 
+ 
+Art. 134. O incidente de desconsideração é cabível em todas as fases do processo de conhecimento, no cumprimento 
+de sentença e na execução fundada em título executivo extrajudicial. 
+§ 1º A instauração do incidente será imediatamente comunicada ao distribuidor para as anotações devidas. 
+§ 2º Dispensa-se a instauração do incidente se a desconsideração da personalidade jurídica for requerida na petição 
+inicial, hipótese em que será citado o sócio ou a pessoa jurídica. 
+§ 3º A instauração do incidente suspenderá o processo, salvo na hipótese do § 2º. 
+§ 4º O requerimento deve demonstrar o preenchimento dos pressupostos legais específicos para desconsideração da 
+personalidade jurídica. 
+ 
+O IDPJ é frequente na execução porque, nesse momento, costuma ser constatado o uso abusivo da personalidade 
+jurídica para ocultar ou desviar patrimônio. Não basta, porém, a simples inexistência de bens: devem estar presentes 
+os requisitos legais da desconsideração. 
+ 
+A assistência exige interesse jurídico do terceiro no resultado favorável a uma das partes. O mero interesse econômico 
+não é suficiente, razão pela qual sua ocorrência na execução é incomum. 
+ 
+O amicus curiae também pode ser admitido quando a execução envolver questão relevante ou tecnicamente 
+complexa, especialmente em processos coletivos ou estruturais. 
+ 
+Por fim, a denunciação da lide e o chamamento ao processo são incompatíveis com a execução, pois buscam discutir 
+responsabilidades e formar título executivo contra terceiros, atividade própria do processo de conhecimento. 
+ 
+3. Competência - título extrajudicial 
+ 
+Na execução de título judicial, no cumprimento de sentença, se tem regra própria de execução de competência no art. 
+516 do CPC. Logo, não se aplica o regime jurídico que será aqui estudado.  
+ 
+3.1. Execução civil (foros concorrentes) (781 e I e V) (RELATIVA) 
+ 
+Art. 781. A execução fundada em título extrajudicial será processada perante o juízo competente, observando-se o 
+seguinte: 
+
+ 
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+I - a execução poderá ser proposta no foro de domicílio do executado, de eleição constante do título ou, ainda, de 
+situação dos bens a ela sujeitos; 
+II - tendo mais de um domicílio, o executado poderá ser demandado no foro de qualquer deles; 
+III - sendo incerto ou desconhecido o domicílio do executado, a execução poderá ser proposta no lugar onde for 
+encontrado ou no foro de domicílio do exequente; 
+IV - havendo mais de um devedor, com diferentes domicílios, a execução será proposta no foro de qualquer deles, à 
+escolha do exequente; 
+V - a execução poderá ser proposta no foro do lugar em que se praticou o ato ou em que ocorreu o fato que deu origem 
+ao título, mesmo que nele não mais resida o executado. 
+ 
+A competência territorial para a execução de título extrajudicial é relativa. O art. 781 do CPC permite ao exequente 
+escolher entre os seguintes foros: 
+a) foro de eleição (preferencial se houver) 
+b) domicílio do executado 
+c) situação dos bens a ela sujeitos 
+d) ato/ato que deu origem ao título (executado não domiciliado) 
+ 
+Havendo cláusula válida de eleição de foro, ela deve ser observada, nos termos do art. 63 do CPC. 
+ 
+O art. 781 também prevê regras especiais: 
+● 
+se o executado tiver mais de um domicílio, poderá ser demandado em qualquer deles; 
+● 
+se seu domicílio for incerto ou desconhecido, a execução poderá ser proposta onde ele for encontrado ou no 
+domicílio do exequente; 
+● 
+se houver vários executados com domicílios diferentes, o exequente poderá escolher o foro de qualquer deles. 
+ 
+Essas regras correspondem, em grande parte, às previstas no art. 46, §§ 1º, 2º e 4º, do CPC para as ações fundadas em 
+direito pessoal ou em direito real sobre bens móveis. 
+ 
+O art. 781 disciplina a execução civil de título extrajudicial. A execução fiscal, fundada em certidão de dívida ativa, 
+submete-se às regras específicas da Lei de Execução Fiscal. 
+ 
+ 
+3.2. Execução fiscal (foros sucessivos) (46, § 5º ADI 5492 - art 5º da LEF) 
+ 
+Na execução fiscal, a competência territorial segue uma ordem sucessiva: 
+
+ 
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+a) domicílio do executado; 
+b) residência do executado; 
+c) local onde ele for encontrado. 
+ 
+Não há livre escolha entre esses foros. O seguinte somente pode ser utilizado quando inviável o anterior. 
+ 
+Domicílio é o local em que a pessoa estabelece residência com intenção de permanência. Residência é o lugar em que 
+ela efetivamente mora, ainda que sem caráter definitivo. 
+ 
+Na ADI 5.492, o STF conferiu interpretação conforme à Constituição ao art. 46, § 5º, do CPC. Para os Estados e 
+Municípios, a regra fica limitada ao território do ente exequente ou ao local de ocorrência do fato gerador. 
+ 
+3.3. Conexão (teoria materialista) (55, § 2º) (ATENÇÃO: 784, § 1º) 
+ 
+Em regra, há conexão quando duas ou mais ações possuem pedido ou causa de pedir em comum. 
+ 
+O CPC também admite a reunião dos processos com base na relação jurídica material discutida, ainda que não exista 
+identidade entre seus elementos.  
+ 
+Isso ocorre: 
+a) entre a execução de título extrajudicial e a ação de conhecimento relativa ao mesmo ato jurídico; 
+b) entre execuções fundadas no mesmo título; 
+c) quando o julgamento separado puder gerar decisões conflitantes ou contraditórias. 
+ 
+4. Requisitos p/realização da execução (aplicável ao cumprimento - 771) 
+ 
+4.1. Inadimplemento (situação de fato – 786/788) (RG: basta alegação do credor) (exceção de contrato não 
+cumprido: 787 CPC) 
+ 
+ 
+A execução pode ser instaurada quando o devedor não cumprir obrigação certa, líquida e exigível prevista em título 
+executivo. A necessidade de simples cálculos aritméticos não afasta a liquidez da obrigação. 
+ 
+Em regra, basta o credor alegar o inadimplemento, pois não lhe cabe provar o fato negativo de que o pagamento não 
+ocorreu. Compete ao devedor demonstrar o pagamento ou outro fato extintivo da obrigação. 
+
+ 
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+ 
+Nos contratos bilaterais, contudo, o credor somente pode exigir a prestação do devedor após cumprir a sua 
+contraprestação. Ao ajuizar a execução, deverá comprovar esse cumprimento, sob pena de extinção do processo, 
+conforme o art. 787 do CPC e a exceção do contrato não cumprido prevista nos arts. 476 e 477 do Código Civil. 
+ 
+O executado também pode depositar sua prestação em juízo. Nesse caso, o credor somente poderá recebê-la depois 
+de cumprir a contraprestação que lhe cabe. 
+ 
+Exemplo: se uma empresa recebe uma nota promissória condicionada à instalação de um toldo, somente poderá 
+executá-la após comprovar a realização do serviço. Antes disso, o contratante não está inadimplente. 
+ 
+Se o devedor cumprir corretamente a obrigação, o credor não poderá iniciar ou prosseguir na execução. Poderá, 
+porém, recusar prestação diferente da prevista no título e requerer a execução forçada, assegurado ao devedor o 
+direito de defesa. 
+ 
+4.2. Título executivo (situação de direito - conceito) (783/784 CPC) 
+ 
+Prevalece a teoria do ato/fato documentado. O título executivo é o documento que representa um ato ou fato jurídico 
+ao qual a lei atribui eficácia executiva. 
+ 
+O título não constitui simples prova, pois sua força executiva decorre diretamente da lei. Assim, estando documentada 
+obrigação certa, líquida e exigível, o credor pode promover a execução. 
+ 
+BLOCO 03 
+ 
+5. Caracteres do título executivo (783 CPC) (aplicável ao cumprimento - 771) 
+ 
+Art. 783. A execução para cobrança de crédito fundar-se-á sempre em título de obrigação certa, líquida e exigível. 
+ 
+Embora a doutrina fale em caracteres do título executivo, na verdade, eles são da obrigação. O título executivo traz 
+nele uma obrigação. 
+ 
+5.1. Certeza (indicação expressa do objeto/sujeitos da obrigação) 
+ 
+É a indicação expressa no título do seu objeto e dos sujeitos da obrigação.  
+
+ 
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+ 
+Tem que se olhar para o título e dizer: há uma obrigação? Quem paga? O que paga? Como paga? 
+ 
+5.2. Liquidez (extensão da obrigação) – característica exclusiva das obrigações de pagar quantia (ATENÇÃO: 786, 
+pu e 509, § 2º, CPC) 
+ 
+Em se tratando de obrigação de pagar quantia, é necessário que se defina no título a extensão da obrigação.  
+ 
+É necessário se responder “quanto paga?”. Se for possível responder o valor da obrigação, esse título é representativo 
+de uma obrigação líquida.  
+ 
+Nos termos dos arts. 786, parágrafo único, e 509, § 2º, do CPC, a necessidade de simples cálculos aritméticos para 
+determinar o valor devido não afasta a liquidez da obrigação. 
+ 
+A obrigação de pagar é líquida quando seu valor está indicado no título ou pode ser apurado por cálculo. Será ilíquida 
+quando a determinação do valor depender de apuração além de meras operações aritméticas. 
+ 
+5.3. Exigibilidade (atualidade da obrigação) (antecede o inadimplemento) (514 CPC) (798, I, “c”, CPC) 
+ 
+A exigibilidade indica que a obrigação já pode ser cobrada: o prazo venceu, o termo ocorreu ou a condição foi 
+implementada. 
+ 
+Ela antecede o inadimplemento, pois o devedor somente deixa de cumprir uma obrigação depois que ela se torna 
+exigível. 
+ 
+Quando a exigibilidade depender de termo ou condição, o exequente deverá comprovar sua ocorrência ao iniciar o 
+cumprimento de sentença ou a execução. 
+ 
+6. Títulos executivos extrajudiciais 
+ 
+6.1. Considerações gerais 
+ 
+a) Critério para eleição (variável) 
+ 
+
+ 
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+O critério é variável. Não há uma lógica do porquê um determinado documento, ato fato, é título extrajudicial e outro 
+não. O critério é político, variável, sujeito às influências econômicas, sociais e políticas.    
+ 
+b) Abertos e fechados (alimentos? – 911/913 CPC) 
+ 
+Os títulos executivos abertos são aqueles suportam qualquer tipo de obrigação. Ex.: contrato, escritura pública.  
+ 
+Os títulos fechados são aqueles que só existem para determinado tipo de obrigação. Ele não cabe para qualquer 
+obrigação. Ex.: cambiais – cheque, promissória, duplicata, letra de câmbio.  
+ 
+Durante muito tempo se debateu se os alimentos eram títulos abertos ou fechados, porque havia quem sustentasse 
+que só poderia ter execução de alimentos fundada em título judicial. Hoje não resta dúvida de que é também possível 
+a execução de alimentos de título extrajudicial (os arts. 911 a 913 preveem a execução de alimentos de título 
+extrajudicial).  
+ 
+Art. 911. Na execução fundada em título executivo extrajudicial que contenha obrigação alimentar, o juiz mandará 
+citar o executado para, em 3 (três) dias, efetuar o pagamento das parcelas anteriores ao início da execução e das que 
+se vencerem no seu curso, provar que o fez ou justificar a impossibilidade de fazê-lo. 
+Parágrafo único. Aplicam-se, no que couber, os §§ 2º a 7º do art. 528. 
+ 
+ Art. 912. Quando o executado for funcionário público, militar, diretor ou gerente de empresa, bem como empregado 
+sujeito à legislação do trabalho, o exequente poderá requerer o desconto em folha de pagamento de pessoal da 
+importância da prestação alimentícia. 
+§ 1º Ao despachar a inicial, o juiz oficiará à autoridade, à empresa ou ao empregador, determinando, sob pena de 
+crime de desobediência, o desconto a partir da primeira remuneração posterior do executado, a contar do protocolo 
+do ofício. 
+§ 2º O ofício conterá os nomes e o número de inscrição no Cadastro de Pessoas Físicas do exequente e do executado, 
+a importância a ser descontada mensalmente, a conta na qual deve ser feito o depósito e, se for o caso, o tempo de 
+sua duração. 
+ 
+ Art. 913. Não requerida a execução nos termos deste Capítulo, observar-se-á o disposto no art. 824 e seguintes, com 
+a ressalva de que, recaindo a penhora em dinheiro, a concessão de efeito suspensivo aos embargos à execução não 
+obsta a que o exequente levante mensalmente a importância da prestação. 
+ 
+c) Rol exemplificativo (784, XII, CPC) (crítica Dinamarco) (NJP?) 
+
+ 
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+ 
+Art. 784. São títulos executivos extrajudiciais: 
+XII - todos os demais títulos aos quais, por disposição expressa, a lei atribuir força executiva. 
+ 
+Demonstra que o rol de título extrajudicial é exemplificativo.  
+ 
+Exemplos de títulos extrajudiciais fora do CPC: TAC, títulos executivos relacionados a decisões dos Tribunais de Contas, 
+Cédulas de Crédito.  
+ 
+A crítica do professor Dinamarco: por conta dessa proliferação de títulos executivos extrajudiciais — muitas vezes fruto 
+de pressão política e econômica, sobretudo de instituições financeiras, e não de critério técnico-jurídico —, o legislador 
+brasileiro não tem coragem de tornar a execução de título extrajudicial mais agressiva. Como o sistema não confia 
+plenamente nesses títulos (criados sem maior rigor), permite-se ao executado, nos embargos à execução, alegar 
+qualquer matéria de defesa, sem a limitação que existe no cumprimento de sentença (art. 525, § 1º, CPC), o que torna 
+a execução de título extrajudicial, na prática, mais fraca do que poderia ser.  
+ 
+Há alguns autores que sustentam a possibilidade de pactum executivo, ou seja, criar negócio jurídico processual, com 
+base no art. 190 do CPC, de modo a criar títulos executivos.  
+ 
+O professor não concorda devido ao art. 784, inciso XII, que estabelece regra de reserva legal. 
+ 
+Art. 784. São títulos executivos extrajudiciais: 
+XII - todos os demais títulos aos quais, por disposição expressa, a lei atribuir força executiva. 
+ 
+Essa discussão perde sentido porque o inciso III, do art. 784, prevê que um documento particular assinado pelo devedor 
+e por 2 (duas) testemunhas.  
+ 
+d) Ilíquidos? 
+ 
+Existem títulos executivos extrajudiciais líquidos (de obrigação de quantia). 
+ 
+O entendimento dominante é que se o título executivo é extrajudicial e não tem valor, não é título. É da própria 
+substância do título executivo extrajudicial ter valor, ter a extensão do valor. Não é possível fazer a liquidação de algo 
+que não seja decisão judicial. A liquidação é de sentença e não de título extrajudicial. Um cheque sem valor não é 
+cheque. É requisito da própria constituição do título extrajudicial a existência da obrigação.  
+
+ 
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+ 
+Diante de uma promissória sem valor, não pode o credor preencher o valor? 
+ 
+O STF permite que o credor preencha os elementos em branco do título para viabilizar a execução. Mas aí o título tem 
+valor. Se é legal ou não, são outros “quinhentos”.  
+ 
+e) Estrangeiro (784, §§ 2º e 3º, CPC) (03 condições) 
+ 
+Art. 784. São títulos executivos extrajudiciais: 
+§ 2º Os títulos executivos extrajudiciais oriundos de país estrangeiro não dependem de homologação para serem 
+executados. 
+§ 3º O título estrangeiro só terá eficácia executiva quando satisfeitos os requisitos de formação exigidos pela lei do 
+lugar de sua celebração e quando o Brasil for indicado como o lugar de cumprimento da obrigação. 
+ 
+É possível que se execute no Brasil um título executivo emitido em outro país?  
+ 
+Sim, desde que observadas três condições - art. 784, §2º e §3º, do CPC: 
+● 
+Título formado conforme as regras vigentes do local em que foi constituído; 
+● 
+Indicar o Brasil como local de cumprimento da obrigação; 
+● 
+Tradução juramentada 
+ 
+f) Possibilidade de manejo da ação de conhecimento (785 CPC) 
+ 
+ Art. 785. A existência de título executivo extrajudicial não impede a parte de optar pelo processo de conhecimento, a 
+fim de obter título executivo judicial. 
+ 
+O credor pode optar por não executar o título extrajudicial e utilizá-lo como prova em ação de conhecimento, 
+conforme o art. 785 do CPC. 
+ 
+Ao final, poderá obter uma sentença condenatória, que constitui título executivo judicial e é protegida pela coisa 
+julgada, restringindo as matérias discutíveis no cumprimento de sentença. 
+ 
+g) Contra a Fazenda Pública (Súmula 279 STJ) (art. 910 CPC) 
+ 
+
+ 
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+É possível. Nesse sentido, a Súmula 279 do STJ e porque o art. 910 do CPC trata da execução de título extrajudicial 
+contra a fazenda pública.  
+ 
+Art. 910. Na execução fundada em título extrajudicial, a Fazenda Pública será citada para opor embargos em 30 (trinta) 
+dias. 
+§ 1º Não opostos embargos ou transitada em julgado a decisão que os rejeitar, expedir-se-á precatório ou requisição 
+de pequeno valor em favor do exequente, observando-se o disposto no art. 100 da Constituição Federal . 
+§ 2º Nos embargos, a Fazenda Pública poderá alegar qualquer matéria que lhe seria lícito deduzir como defesa no 
+processo de conhecimento. 
+§ 3º Aplica-se a este Capítulo, no que couber, o disposto nos artigos 534 e 535 . 
+ 
+Súmula 279 do STJ: É cabível execução por título extrajudicial contra a Fazenda Pública. 
+ 
+BLOCO 04 
+ 
+6.2. Títulos em espécie (art. 784 CPC) 
+ 
+Art. 784. São títulos executivos extrajudiciais: 
+I - a letra de câmbio, a nota promissória, a duplicata, a debênture e o cheque; 
+II - a escritura pública ou outro documento público assinado pelo devedor; 
+III - o documento particular assinado pelo devedor e por 2 (duas) testemunhas; 
+IV - o instrumento de transação referendado pelo Ministério Público, pela Defensoria Pública, pela Advocacia Pública, 
+pelos advogados dos transatores ou por conciliador ou mediador credenciado por tribunal; 
+V - o contrato garantido por hipoteca, penhor, anticrese ou outro direito real de garantia e aquele garantido por 
+caução; 
+VI - o contrato de seguro de vida em caso de morte; 
+VII - o crédito decorrente de foro e laudêmio; 
+VIII - o crédito, documentalmente comprovado, decorrente de aluguel de imóvel, bem como de encargos acessórios, 
+tais como taxas e despesas de condomínio; 
+IX - a certidão de dívida ativa da Fazenda Pública da União, dos Estados, do Distrito Federal e dos Municípios, 
+correspondente aos créditos inscritos na forma da lei; 
+X - o crédito referente às contribuições ordinárias ou extraordinárias de condomínio edilício, previstas na respectiva 
+convenção ou aprovadas em assembleia geral, desde que documentalmente comprovadas; 
+XI - a certidão expedida por serventia notarial ou de registro relativa a valores de emolumentos e demais despesas 
+devidas pelos atos por ela praticados, fixados nas tabelas estabelecidas em lei; 
+
+ 
+ 
+ 
+20 
+www.g7juridico.com.br 
+ 
+XI-A - o contrato de contragarantia ou qualquer outro instrumento que materialize o direito de ressarcimento da 
+seguradora contra tomadores de seguro-garantia e seus garantidores;   (Incluído pela Lei nº 14.711, de 2023) 
+XII - todos os demais títulos aos quais, por disposição expressa, a lei atribuir força executiva. 
+§ 1º A propositura de qualquer ação relativa a débito constante de título executivo não inibe o credor de promover-
+lhe a execução. 
+§ 2º Os títulos executivos extrajudiciais oriundos de país estrangeiro não dependem de homologação para serem 
+executados. 
+§ 3º O título estrangeiro só terá eficácia executiva quando satisfeitos os requisitos de formação exigidos pela lei do 
+lugar de sua celebração e quando o Brasil for indicado como o lugar de cumprimento da obrigação. 
+§ 4º Nos títulos executivos constituídos ou atestados por meio eletrônico, é admitida qualquer modalidade de 
+assinatura eletrônica prevista em lei, dispensada a assinatura de testemunhas quando sua integridade for conferida 
+por provedor de assinatura.  (Incluído pela Lei nº 14.620, de 2023) 
+ 
+I - a letra de câmbio, a nota promissória, a duplicata, a debênture e o cheque 
+ 
+a) Letra de câmbio 
+b) Debênture 
+c) Nota promissória (Súmulas 387/STF e 258/STJ) 
+ 
+É um documento emitido pelo devedor e dado ao credor.  
+ 
+Súmula 387 do STF: A cambial emitida ou aceita com omissões, ou em branco, pode ser completada pelo credor de 
+boa-fé antes da cobrança ou do protesto. 
+ 
+Súmula 258 do STJ: A nota promissória vinculada a contrato de abertura de crédito não goza de autonomia em razão 
+da iliquidez do título que a originou. 
+ 
+d) Duplicata mercantil (art. 15, § 2º, da Lei 5.474/1968) 
+ 
+A duplicata é um título causal, emitido em razão de compra e venda mercantil ou prestação de serviços. 
+ 
+Em regra, o comprador ou tomador recebe a duplicata e manifesta seu aceite. Se não houver pagamento, o título 
+poderá ser executado. 
+ 
+
+ 
+ 
+ 
+21 
+www.g7juridico.com.br 
+ 
+Entretanto, o devedor que recebe a duplicata para aceite é descrito como podendo reagir de três formas diferentes 
+da simples aceitação: (i) recusa justificada (devolve com justificativa de que o produto ou serviço não foi adequado — 
+nesse caso não há título executivo, e eventual cobrança exige processo de conhecimento); (ii) recusa sem motivo 
+(devolve a duplicata sem assinar e sem justificativa); ou (iii) simplesmente não devolve o documento.  
+ 
+Nessas duas últimas hipóteses, a duplicata pode ainda ser executada, desde que: 
+● seja protestada por indicação; 
+● esteja acompanhada de prova da entrega da mercadoria ou da prestação do serviço; 
+● não tenha ocorrido recusa legítima e comprovada do aceite. 
+ 
+Assim, a ausência de aceite não impede a execução quando os requisitos legais comprovam a existência e o 
+cumprimento do negócio que originou o título. 
+ 
+e) Cheque (súmula 370 STJ – cheque pré/pós-datado)  
+ 
+O cheque é uma ordem de pagamento à vista, emitida contra uma instituição financeira. Por isso, pode ser apresentado 
+e pago imediatamente, ainda que contenha data futura. 
+ 
+A pré ou pós-datação decorre de acordo entre emitente e beneficiário e não altera a natureza do cheque. Entretanto, 
+sua apresentação antes da data ajustada caracteriza descumprimento do acordo e pode gerar dano moral, conforme 
+a Súmula 370 do STJ. 
+ 
+Súmula 370, STJ. Caracteriza dano moral a apresentação antecipada de cheque pré-datado. 
+ 
+Escritura pública ou documento público assinado pelo devedor 
+ 
+II - a escritura pública ou outro documento público assinado pelo devedor; 
+ 
+A escritura pública é aquela feita no tabelionato perante um agente público que tem fé pública.  
+ 
+O art. 784, inciso II, estende o alcance do documento público, pois diz que não apenas a escritura feita pelo tabelião, 
+mas outro documento público desde que assinado pelo devedor.  
+ 
+Documentos públicos são documentos emitidos por autoridades públicas, não necessariamente por um tabelião.  
+ 
+
+ 
+ 
+ 
+22 
+www.g7juridico.com.br 
+ 
+III - o documento particular assinado pelo devedor e por 2 (duas) testemunhas (Súmulas 233, 247 e 300/STJ – Lei 
+10.931/2004); 
+ 
+O documento particular assinado pelo devedor e por duas testemunhas constitui título executivo extrajudicial. 
+ 
+As testemunhas são instrumentárias: não precisam ter participado da negociação nem presenciado a formação da 
+obrigação. Sua função é confirmar a assinatura e a existência do documento. 
+ 
+Quanto aos contratos bancários, o STJ consolidou que: 
+ 
+Súmula 233, STJ. O contrato de abertura de crédito, ainda que acompanhado de extrato da conta-corrente, não é 
+título executivo. 
+ 
+Súmula 247, STJ. O contrato de abertura de crédito em conta-corrente, acompanhado do demonstrativo de débito, 
+constitui documento hábil para o ajuizamento da ação monitória 
+ 
+Súmula 300, STJ. O instrumento de confissão de dívida, ainda que originário de contrato de abertura de crédito, 
+constitui título executivo extrajudicial. 
+ 
+O contrato de abertura de crédito em conta corrente (o "cheque especial") era usado pelos bancos como título 
+executivo, acompanhado do extrato da conta. O STJ, contudo, entendeu que não havia liquidez, pois o valor da dívida 
+dependia de lançamentos unilaterais do banco nos extratos (origem da Súmula 233). Isso gerou forte pressão do setor 
+bancário, e o STJ evoluiu sua posição: primeiro admitiu o uso do contrato mais extrato para fundamentar ação 
+monitória (Súmula 247); depois, para viabilizar execução direta, passou a admitir o título quando o próprio devedor 
+assinasse uma confissão de dívida (Súmula 300) — o que, na prática, raramente acontecia, pois o devedor sabia que 
+isso facilitaria a cobrança contra ele.  
+ 
+Diante disso, as instituições financeiras deixaram de pleitear judicialmente e conseguiram aprovar a Lei 10.931/2004, 
+criando a Cédula de Crédito Bancário como título executivo próprio — que hoje substituiu, na prática, o antigo contrato 
+de abertura de crédito em conta corrente como instrumento de cobrança bancária. 
+ 
+IV - Instrumento de transação referendado (Adv., ou do MP, ou da DP e mediador) 
+ 
+O acordo assinado pelas partes será título executivo extrajudicial se contar com duas testemunhas, conforme o art. 
+784, III, do CPC. 
+
+ 
+ 
+ 
+23 
+www.g7juridico.com.br 
+ 
+ 
+Mesmo sem testemunhas, também terá força executiva quando referendado pelo Ministério Público, pela Defensoria 
+Pública, pelos advogados dos transatores ou por conciliador ou mediador credenciado por tribunal, nos termos do art. 
+784, IV. 
+ 
+As partes também podem requerer a homologação judicial do acordo. Nesse caso, a decisão homologatória constituirá 
+título executivo judicial, conforme o art. 515, III, do CPC. 
+ 
+V - Contratos garantidos por garantia real (ou pessoal) 
+ 
+Contratos com garantia real: hipoteca, penhor, anticrese.  
+ 
+Nesses casos de contratos garantidos com garantia real ou pessoal, é título executivo extrajudicial. Se não houver 
+pagamento, poderá haver excussão inclusive sobre o bem dado em garantia.  
+ 
+VI - Contrato de seguro de vida em caso de morte (e invalidez?) 
+ 
+O contrato de seguro de vida constitui título executivo extrajudicial apenas quando a indenização decorre da morte 
+do segurado. Se a seguradora não pagar, o beneficiário poderá promover a execução. 
+ 
+O seguro por invalidez permanente não possui, por si só, eficácia executiva. A definição da existência e do grau da 
+incapacidade pode exigir perícia e outras provas, incompatíveis com a execução de obrigação que deve ser certa, 
+líquida e exigível. 
+ 
+VII - Crédito decorrente de foro (678 CC/16) e laudêmio (686 CC/16) 
+ 
+O foro e o laudêmio estão ligados à enfiteuse, relação em que o senhorio direto transfere ao enfiteuta o domínio útil 
+do imóvel. 
+ 
+O foro é a prestação periódica devida pelo uso do domínio útil. O laudêmio é devido por ocasião de sua transferência 
+onerosa. 
+ 
+O Código Civil de 2002 proibiu a constituição de novas enfiteuses, mas preservou as já existentes até sua extinção. Os 
+terrenos de marinha submetem-se a legislação especial. 
+ 
+
+ 
+ 
+ 
+24 
+www.g7juridico.com.br 
+ 
+Os créditos de foro e laudêmio constituem títulos executivos extrajudiciais, conforme o art. 784, VII, do CPC. 
+ 
+BLOCO 05 
+ 
+VIII - Crédito decorrente de aluguel de imóvel e encargos (documentalmente comprovado) 
+ 
+O crédito documentalmente comprovado de aluguel e encargos acessórios, como IPTU, taxas e despesas condominiais, 
+constitui título executivo extrajudicial, conforme o art. 784, VIII, do CPC. 
+ 
+A execução deve ser instruída com documentos que demonstrem a relação locatícia, as obrigações assumidas e os 
+valores devidos. 
+ 
+As multas moratórias ou objetivamente calculáveis também podem ser executadas. Contudo, se a multa depender da 
+prévia apuração do descumprimento contratual, de culpa ou de fatos controvertidos, sua cobrança deverá ocorrer em 
+ação de conhecimento. 
+ 
+IX - Certidão de dívida ativa (art. 2º, § 5º, da LEF) 
+ 
+A Certidão de Dívida Ativa (CDA) é título executivo extrajudicial que pode representar créditos tributários ou não 
+tributários da Fazenda Pública, como impostos, multas de trânsito, multas ambientais e outras sanções decorrentes 
+do exercício do poder de polícia. 
+ 
+Após a constituição e o não pagamento do crédito, ele é inscrito em dívida ativa. Dessa inscrição é extraída a CDA, que 
+deve identificar o devedor, a origem, a natureza, o fundamento legal e o valor da dívida. 
+ 
+Com a CDA, a Fazenda Pública pode ajuizar diretamente a execução fiscal, sem prévia ação de conhecimento. 
+ 
+Somente créditos públicos legalmente sujeitos à inscrição em dívida ativa podem ser cobrados por esse procedimento. 
+ 
+Art. 2º, § 5º - O Termo de Inscrição de Dívida Ativa deverá conter: 
+I - o nome do devedor, dos co-responsáveis e, sempre que conhecido, o domicílio ou residência de um e de outros; 
+II - o valor originário da dívida, bem como o termo inicial e a forma de calcular os juros de mora e demais encargos 
+previstos em lei ou contrato; 
+III - a origem, a natureza e o fundamento legal ou contratual da dívida; 
+
+ 
+ 
+ 
+25 
+www.g7juridico.com.br 
+ 
+IV - a indicação, se for o caso, de estar a dívida sujeita à atualização monetária, bem como o respectivo fundamento 
+legal e o termo inicial para o cálculo; 
+V - a data e o número da inscrição, no Registro de Dívida Ativa; e 
+VI - o número do processo administrativo ou do auto de infração, se neles estiver apurado o valor da dívida. 
+ 
+X - Crédito de condomínio edilício aprovado em convenção ou assembleia (1334, I e 1336, I do CC/02) 
+ 
+As contribuições condominiais ordinárias e extraordinárias constituem título executivo extrajudicial quando estiverem 
+previstas na convenção ou aprovadas em assembleia geral e forem documentalmente comprovadas. 
+ 
+Isso abrange tanto as despesas mensais quanto as cobranças extraordinárias, como chamadas de capital para obras 
+ou reparos. 
+ 
+Se o condômino não realizar o pagamento, o condomínio poderá promover diretamente a execução, apresentando a 
+convenção ou a ata da assembleia, além dos documentos que demonstrem o débito. 
+ 
+XI - Certidão de serventia notarial 
+ 
+A certidão emitida por cartório constitui título executivo extrajudicial quanto aos emolumentos e demais despesas 
+devidos pelos atos praticados. 
+ 
+Assim, se uma escritura ou outro ato notarial ou registral for realizado sem o pagamento correspondente, a serventia 
+poderá emitir a certidão e promover a execução. 
+ 
+O professor registra dúvida pessoal quanto à constitucionalidade desse inciso, sob o argumento da isonomia: embora 
+o notário/registrador seja delegatário de função pública, ele atua como particular na prestação do serviço, e não 
+haveria razão evidente para conferir a ele, e não a outros prestadores de serviço em situação similar, a prerrogativa 
+de emitir, unilateralmente, um título executivo próprio (a certidão de emolumentos) para cobrança de seus créditos.  
+ 
+XI-A - Contrato de contragarantia ou qualquer outro instrumento que materialize o direito de ressarcimento da 
+seguradora contra tomadores de seguro-garantia e seus garantidores  (Lei nº 14.711/23) 
+ 
+No seguro-garantia, a seguradora indeniza o segurado quando o tomador descumpre a obrigação garantida. 
+ 
+
+ 
+ 
+ 
+26 
+www.g7juridico.com.br 
+ 
+Após o pagamento, o contrato de contragarantia ou outro instrumento que comprove o direito de ressarcimento 
+constitui título executivo extrajudicial. Assim, a seguradora pode executar o tomador e seus garantidores para 
+recuperar os valores desembolsados. 
+ 
+8. Responsabilidade patrimonial (aplicável ao cumprimento de sentença)  
+ 
+8.1. Premissas - regras gerais  
+ 
+a) Responsabilidade é do devedor: quem tem o débito é responsável por pagar. O responsável pelo 
+adimplemento é o devedor, titular da obrigação constante no título executivo. 
+ 
+b) Responsabilidade é patrimonial: a responsabilidade, no processo civil brasileiro, é patrimonial, não pessoal. 
+Isso significa que o devedor responde com seus bens presentes e futuros. 
+ 
+Há resquícios de responsabilidade pessoal no sistema brasileiro?  
+● Prisão civil por dívida alimentar: é medida coercitiva, não pena. A prisão não substitui o pagamento nem 
+extingue a dívida; 
+● Medidas executivas atípicas: restrições como a suspensão da CNH buscam estimular o cumprimento, mas não 
+substituem a obrigação; 
+● Intervenção judicial em empresa nas execuções do CADE: o art. 102 da Lei nº 12.529/2011 autoriza a medida 
+quando necessária à execução. Sua classificação como responsabilidade pessoal é controvertida, por recair 
+sobre pessoa jurídica. 
+ 
+8.2. Duas questões 
+ 
+8.2.1. Todos os bens do devedor respondem à execução? Não.  
+ 
+Embora a regra seja que o devedor responde com todo o seu patrimônio, há situações em que o patrimônio é 
+preservado. 
+ 
+Limitações:  
+ 
+a) Limitação lógica (art. 836 CPC): hipótese da penhora frustrada, ocorre quando a penhora não faz sentido 
+econômico. 
+ 
+
+ 
+ 
+ 
+27 
+www.g7juridico.com.br 
+ 
+O art. 836 dispõe que, se na tentativa de penhora o oficial verificar que os bens disponíveis não são suficientes nem 
+para pagar as custas do processo, a penhora deve ser dispensada, para evitar atos inúteis e que só criariam mais 
+despesas. 
+ 
+b) Limitação política (impenhorabilidade): hipóteses em que o legislador protege determinados bens, 
+entendendo que eles se sobrepõem ao interesse do credor. 
+ 
+Bens públicos (art. 100 CC): bens públicos são absolutamente impenhoráveis, desde que afetados a uma destinação 
+pública. Isso inclui bens públicos propriamente ditos e bens particulares afetados a uso público, ainda que não 
+integrem formalmente o patrimônio estatal (ex.: bens de concessionárias ou permissionárias afetados ao serviço 
+público). 
+ 
+Bem de família legal (Lei 8.009/90): é o imóvel residencial da entidade familiar e os bens necessários a uma vida 
+modesta. Tem função social de preservar o mínimo existencial.  
+ 
+Características importantes: aplica-se automaticamente; não se confunde com o bem de família convencional do 
+Código Civil (arts. 1.711 a 1.722), que exige averbação na matrícula. 
+ 
+A lei não protege a má-fé (art. 4º da Lei 8.009/90). Exemplo: devedor que possui vários imóveis e muda-se para o de 
+maior valor apenas para impedir a penhora. 
+ 
+Se houver mais de um imóvel utilizado pela família, a impenhorabilidade recai sobre o de menor valor, salvo se houver 
+bem de família convencional (art. 5º da Lei 8.009/90). 
+ 
+Impenhorabilidade absolutas e relativas (arts. 833 e 834 CPC) 
+ 
+● Absolutas: nunca podem ser penhoradas. 
+ 
+Art. 833. São impenhoráveis: 
+I - os bens inalienáveis e os declarados, por ato voluntário, não sujeitos à execução; 
+II - os móveis, os pertences e as utilidades domésticas que guarnecem a residência do executado, salvo os de elevado 
+valor ou os que ultrapassem as necessidades comuns correspondentes a um médio padrão de vida; 
+III - os vestuários, bem como os pertences de uso pessoal do executado, salvo se de elevado valor; 
+IV - os vencimentos, os subsídios, os soldos, os salários, as remunerações, os proventos de aposentadoria, as pensões, 
+os pecúlios e os montepios, bem como as quantias recebidas por liberalidade de terceiro e destinadas ao sustento do 
+
+ 
+ 
+ 
+28 
+www.g7juridico.com.br 
+ 
+devedor e de sua família, os ganhos de trabalhador autônomo e os honorários de profissional liberal, ressalvado o § 
+2º; 
+V - os livros, as máquinas, as ferramentas, os utensílios, os instrumentos ou outros bens móveis necessários ou úteis 
+ao exercício da profissão do executado; 
+VI - o seguro de vida; 
+VII - os materiais necessários para obras em andamento, salvo se essas forem penhoradas; 
+VIII - a pequena propriedade rural, assim definida em lei, desde que trabalhada pela família; 
+IX - os recursos públicos recebidos por instituições privadas para aplicação compulsória em educação, saúde ou 
+assistência social; 
+X - a quantia depositada em caderneta de poupança, até o limite de 40 (quarenta) salários-mínimos; 
+XI - os recursos públicos do fundo partidário recebidos por partido político, nos termos da lei; 
+XII - os créditos oriundos de alienação de unidades imobiliárias, sob regime de incorporação imobiliária, vinculados à 
+execução da obra. 
+§ 1º A impenhorabilidade não é oponível à execução de dívida relativa ao próprio bem, inclusive àquela contraída para 
+sua aquisição. 
+§ 2º O disposto nos incisos IV e X do caput não se aplica à hipótese de penhora para pagamento de prestação 
+alimentícia, independentemente de sua origem, bem como às importâncias excedentes a 50 (cinquenta) salários-
+mínimos mensais, devendo a constrição observar o disposto no art. 528, § 8º, e no art. 529, § 3º. 
+§ 3º Incluem-se na impenhorabilidade prevista no inciso V do caput os equipamentos, os implementos e as máquinas 
+agrícolas pertencentes a pessoa física ou a empresa individual produtora rural, exceto quando tais bens tenham sido 
+objeto de financiamento e estejam vinculados em garantia a negócio jurídico ou quando respondam por dívida de 
+natureza alimentar, trabalhista ou previdenciária. 
+ 
+● Relativas: podem ser penhoradas em situações específicas. 
+ 
+Art. 834. Podem ser penhorados, à falta de outros bens, os frutos e os rendimentos dos bens inalienáveis. 
+ 
+ 

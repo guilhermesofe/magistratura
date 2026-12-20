@@ -1,0 +1,587 @@
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+INTENSIVO I 
+DIREITO CIVIL 
+MÔNICA QUEIROZ 
+AULA 13 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário 
+● 
+Obrigação de dar coisa incerta 
+● 
+Obrigação de Fazer  
+● 
+Obrigação de Não Fazer  
+● 
+Modalidades das Obrigações 
+● 
+Obrigações solidárias 
+● 
+REGRAS DE SOLIDARIEDADE ATIVA  
+ 
+Bloco 1 
+ 
+Relembrando: 
+ 
+b) Obrigação de dar coisa incerta (dívida de gênero) 
+Na obrigação de dar coisa incerteza, conhece-se somente a quantidade e o gênero da coisa devida, isto é, 
+não há caracterização específica do que é devido - motivo pelo qual também pode ser chamada de dívida 
+de gênero.  
+ 
+Exemplo: João deve a Mônica 10 garrafas de vinho. Gênero: vinho/ Quantidade: 10. 
+ 
+Nesse contexto, torna-se pertinente a escolha, também chamada de concentração, sendo que o contrato 
+determinará a quem cabe a decisão de assim fazer. Entretanto, caso o contrato seja silente, observa-se o 
+previsto no artigo 244 do CC: 
+ 
+
+ 
+2 
+www.g7juridico.com.br 
+CC, art. 244: Nas coisas determinadas pelo gênero e pela quantidade, a escolha pertence ao devedor, se o 
+contrário não resultar do título da obrigação; mas não poderá dar a coisa pior, nem será obrigado a prestar 
+a melhor. 
+ 
+Momento em que a obrigação de dar coisa incerta se transforma em obrigação de dar coisa certa (art. 
+245, CC) 
+ 
+ 
+ 
+O artigo 245 do CC estabelece que o momento em que uma obrigação de dar coisa incerta se torna uma 
+obrigação de dar coisa certa independe da escolha, mas sim da cientificação. O fato de o devedor escolher 
+uma coisa por si só não transforma a coisa incerta em obrigação de dar coisa certa. A obrigação apenas se 
+tornará certa quando o devedor cientificar o credor.  
+ 
+➔ Reconhecer o ponto da cientificação é primordial para que se possa aplicar as regras 
+adequadas/corretas para a solução do problema. 
+ 
+Perda da coisa incerta (????) - “genus non perit” 
+A coisa incerta não se perde, mas apenas a coisa certa. Desta forma, nós devemos nos manifestar no 
+sentido de que uma coisa incerta não admite a noção de perda. 
+ 
+Ex.: uma pessoa que deve a outra 10 garrafas de vinho não pode alegar a perda dessa coisa, pois coisa 
+incerta inadmite a perda. 
+Existe um brocardo latino que diz “genus non perit”, isto é, gênero não se perde e, portanto, o devedor 
+não pode alegar perda da coisa.  
+ 
+As definições aqui tratadas estão inseridas no art. 246 do CC: 
+
+ 
+3 
+www.g7juridico.com.br 
+CC, art. 246: “Antes da escolha, não poderá o devedor alegar perda ou deterioração da coisa, ainda que 
+por força maior ou caso fortuito”. 
+ 
+O artigo 246 do CC expressa de forma definitiva que o devedor não pode alegar perda da coisa incerta. 
+Há, entretanto, um problema na redação deste artigo por prever “antes da escolha”. O legislador deveria 
+iniciar sua redação por “antes da cientificação”, já que o artigo anterior define que é a cientificação o passo 
+definitivo da transformação da coisa incerta em coisa certa, e não a escolha. 
+ 
+Obs.: Dívida de gênero limitado é um tipo de obrigação na qual se conhece um gênero que está limitado.  
+Ex.: João deve a Mônica 5 vacas de determinada fazenda. João deve a Mônica 10 garrafas de vinho de 
+determinada safra. 
+ 
+✔ Nessas situações, a perda da coisa admite perda por gênero, pois são limitados por definição. A 
+professora destaca que, nestes casos, o artigo 246 não deve ser aplicado. Como resultado, deve-
+se aplicar as regras de perda na obrigação de dar coisa certa (é necessário verificar se houve culpa 
+ou não do devedor – Conforme já estudado).  
+ 
+2. Obrigação de Fazer (arts. 247/249) 
+ 
+Conceito: Por meio da obrigação de fazer, busca-se do devedor o desempenho de uma atividade.  
+ 
+ 
+Essa atividade pode ser caracterizada como física (ex.: lavagem de carros), intelectual (ex.: contratação de 
+médico ou advogado) ou uma declaração de vontade.  
+Exemplo de declaração de vontade: O vendedor de um imóvel que o aliena e recebe o montante em 
+parcelas pagas pelo devedor, deverá ir ao cartório de notas realizar a escritura pública do bem após a 
+quitação. Essa é uma obrigação de fazer em que se expressa a declaração de vontade.  
+ 
+
+ 
+4 
+www.g7juridico.com.br 
+As obrigações de fazer são classificadas em Fungíveis e Infungíveis: 
+ 
+ 
+a. Obrigação de Fazer Fungível: é aquela em que a pessoa do devedor poderá ser substituída.  
+Ex.: imagine um contrato de pintura para uma casa. Neste exemplo, não importa quem é o pintor, 
+desde que a pintura seja feita.  
+ 
+b. Obrigação de Fazer Infungível (personalíssima ou intuitu personae): é aquela em que a pessoa 
+do devedor não poderá ser substituída.  
+Exemplo: “A” contratou uma música de Chico Buarque, assim sendo, somente este cantor 
+específico pode realizar a canção. 
+ 
+A infungibilidade poderá decorrer da natureza da obrigação ou do contrato. 
+Ex. – infungibilidade da natureza da obrigação: “A” contratou Chico Buarque, assim sendo, 
+somente este cantor específico pode redigir a canção. 
+Ex. - infungibilidade da natureza do contrato: imagine que “A” celebrou um contrato com “B” que 
+estabelece que somente o sr. Manoel, pintor, poderá pintar as paredes da sala. O contrato tornou 
+a obrigação de fazer infungível. 
+ 
+ 
+ 
+Descumprimento da obrigação de fazer 
+
+ 
+5 
+www.g7juridico.com.br 
+O descumprimento de uma obrigação de fazer ocorre quando o devedor não faz, não desempenha a 
+atividade. A solução destes problemas se dá com a verificação da existência ou não de culpa por parte do 
+devedor.  
+Ex. de descumprimento sem culpa: cantor contratado não se apresenta na festa por ter sido sequestrado. 
+Ex. de descumprimento com culpa: cantor contratado não se apresenta na festa por dormir durante o 
+horário do show. 
+ 
+Em casos de descumprimento da obrigação de fazer sem culpa, a obrigação será resolvida e o credor 
+receberá o equivalente ao antecipado em função da não realização da obrigação. Em caso de 
+descumprimento com culpa, a obrigação também se dará por resolvida e o credor poderá exigir 
+indenização por perdas e danos. 
+ 
+Bloco 2 
+ 
+Obs.: Obrigação de fazer fungível  
+Em se tratando de obrigação de fazer fungível, sem prejuízo das perdas e danos cabíveis, e mediante 
+requerimento judicial, o credor poderá exigir que a obrigação seja desempenhada por outrem, às custas 
+do devedor inadimplente.  
+ 
+CC, art. 249: “Se o fato puder ser executado por terceiro, será livre ao credor mandá-lo executar à custa 
+do devedor, havendo recusa ou mora deste, sem prejuízo da indenização cabível. 
+Parágrafo único. Em caso de urgência, pode o credor, independentemente de autorização judicial, 
+executar ou mandar executar o fato, sendo depois ressarcido.” 
+ 
+O parágrafo único garante que o requerimento judicial será dispensado em caso de urgência. Essa 
+possibilidade é denominada de autoexecutoriedade das obrigações de fazer.  
+ 
+3. Obrigação de Não Fazer (ou obrigação negativa) (arts. 250 e 251, CC) 
+ 
+Conceito: Por meio da obrigação de não fazer, busca-se do devedor uma abstenção.  
+
+ 
+6 
+www.g7juridico.com.br 
+ 
+ 
+A obrigação de não fazer pode ser: 
+ 
+I. 
+Instantânea ou transeunte: é aquela em que, quando há o seu descumprimento, não é possível 
+desfazer aquilo que foi feito. Isto é, é irreversível. 
+Ex.: não violar segredo de empresa. 
+ 
+II. 
+Permanente: é aquela em que, quando há seu descumprimento, é possível desfazer o que foi feito. 
+Isto é, é reversível. 
+Ex.: Mônica fez um acordo com o condomínio X e se comprometeu a não parar seu carro na vaga 
+Y. Se Mônica descumprir o acordo,  a ação pode ser desfeita.  
+ 
+ 
+ 
+Descumprimento da obrigação de não fazer (art. 390, CC) 
+O descumprimento de uma obrigação de não fazer ocorre quando o devedor faz aquilo que ele não poderia 
+fazer. 
+ 
+CC, art. 390: Nas obrigações negativas o devedor é havido por inadimplente desde o dia em que executou 
+o ato de que se devia abster. 
+
+ 
+7 
+www.g7juridico.com.br 
+ 
+Este descumprimento pode ser sem culpa ou com culpa: 
+ 
+● Sem culpa: a obrigação será extinta (exemplo: João não podia revelar o segredo industrial, mas foi 
+coagido por uma ameaça de morte e revelou o segredo); 
+ 
+● Com culpa: a obrigação será extinta e poderá ser exigida uma indenização por perdas e danos 
+(exemplo: João não podia revelar o segredo industrial, mas revelou o segredo por dinheiro).  
+ 
+Obs.: obrigação de não fazer permanente 
+Em se tratando de obrigação de não fazer permanente, sem prejuízo das pernas e danos cabíveis, e 
+mediante requerimento judicial, o credor poderá exigir que seja desfeito aquilo que foi feito às custas do 
+devedor inadimplente. 
+ 
+✔ Essa observação apenas tem cabimento para uma obrigação de não fazer permanente (reversível). 
+ 
+CC, art. 251: “Praticado pelo devedor o ato, a cuja abstenção se obrigara, o credor pode exigir dele que o 
+desfaça, sob pena de se desfazer à sua custa, ressarcindo o culpado pelas perdas e danos. 
+Parágrafo único. Em caso de urgência, poderá o credor desfazer ou mandar desfazer, independentemente 
+de autorização judicial, sem prejuízo do ressarcimento devido.” 
+ 
+Atenção: Note que, em caso de urgência, o requerimento judicial é dispensável, conforme disposto no 
+parágrafo único do art. 251 do CC, que traz a autoexecutoriedade na obrigação de não fazer.  
+ 
+Modalidades das Obrigações 
+ 
+1) Simples – É aquele em que há apenas um credor, apenas um devedor e, entre eles, apenas um objeto. 
+ 
+ 
+2) Plurais/compostas  
+ 
+2.1) Subjetivamente plurais - Trata-se da obrigação que possui vários sujeitos (credores e/ou devedores). 
+
+ 
+8 
+www.g7juridico.com.br 
+Essas obrigações se subdividem em fracionárias, solidárias e indivisíveis/divisíveis. 
+ 
+2.2) Objetivamente compostas - Trata-se da obrigação que possui vários objetos. 
+ 
+Obrigações subjetivamente plurais 
+ 
+1. Obrigações fracionárias (art. 257, CC): a obrigação fracionária decorre de uma presunção.  
+ 
+Bloco 3 
+ 
+CC, art. 257: “Havendo mais de um devedor ou mais de um credor em obrigação divisível, esta presume-
+se dividida em tantas obrigações, iguais e distintas, quantos os credores ou devedores.” 
+ 
+ 
+ 
+Ex.: “D” deve R$ 90,00 para C1, C2 e C3.  
+Nestes casos, deve-se observar o objeto da prestação - o valor de R$ 90,00. Devemos avaliar se esta 
+prestação é divisível ou indivisível. Cada credor somente pode cobrar do devedor sua fração (ou cota-
+parte). Isto é, C1, C2 e C3 somente podem cobrar, individualmente, R$ 30,00, já que o valor devido é 
+divisível. A divisibilidade da prestação, neste caso, é a presunção a ser alcançada.  
+
+ 
+9 
+www.g7juridico.com.br 
+ 
+Em se tratando de prestação divisível, deve-se presumir que cada credor poderá cobrar apenas o valor 
+correspondente à sua fração (ou cota-parte). 
+ 
+✔ Em suma: Havendo pluralidade de credores, se a prestação for divisível, deve-se presumir que 
+cada credor poderá cobrar o valor correspondente à sua fração ou cota-parte. 
+ 
+O mesmo raciocínio é válido para um sistema contendo diversos devedores e somente um credor, 
+conforme o esquema abaixo apresentado. 
+ 
+ 
+Havendo pluralidade de devedores, em se tratando de prestação divisível, cada devedor apenas poderá 
+ser cobrado pelo valor correspondente à sua fração ou cota-parte. 
+ 
+2. Obrigações solidárias 
+ 
+Conceito de solidariedade: O melhor conceito de solidariedade está disposto no próprio Código Civil 
+(artigo 264), que prescreve: 
+ 
+CC, art. 264: “Há solidariedade, quando na mesma obrigação concorre mais de um credor, ou mais de um 
+devedor, cada um com direito, ou obrigado, à dívida toda.” 
+ 
+Para melhor entendimento deste conceito, é preciso compreender as espécies de solidariedade, que são: 
+ 
+Espécies de solidariedade: 
+
+ 
+10 
+www.g7juridico.com.br 
+Solidariedade ativa: é aquela que envolve vários sujeitos ativos da obrigação, isto é, credores. Ou seja, são 
+obrigações em que a pluralidade se encontra no polo ativo (o de credores). Observe o esquema abaixo: 
+ 
+ 
+ 
+Na solidariedade ativa, qualquer um dos credores pode requerer sua cota-parte, mas também cobrar a 
+dívida toda (na figura acima, C1 é o credor solidário). A partir do momento em que o credor solidário cobra 
+o valor (no exemplo acima, C1), deve se responsabilizar pela divisibilidade entre seus solidários (enviando 
+R$ 30,00 para C2 e R$ 30,00 para C3).  
+ 
+ 
+ 
+ 
+ 
+➔ Em resumo, na solidariedade ativa: 
+- 
+Haverá uma pluralidade de credores; 
+- 
+Qualquer credor poderá cobrar a dívida toda; 
+- 
+Aquele credor que receber o pagamento dividirá com os demais aquilo que recebeu. 
+ 
+Solidariedade Passiva: envolve pluralidade de pessoas no polo passivo da obrigação, isto é, devedores.  
+ 
+Observe o esquema abaixo: 
+ 
+
+ 
+11 
+www.g7juridico.com.br 
+ 
+No caso de devedores solidários, qualquer um dos devedores solidários pode ser cobrado tanto pela sua 
+cota-parte quanto pela dívida toda. O devedor cobrado (suponha, por exemplo, D1) poderá receber dos 
+demais devedores a fração da dívida paga. 
+ 
+➔ Em resumo, em solidariedade passiva: 
+- 
+Haverá uma pluralidade de devedores; 
+- 
+Qualquer devedor poderá ser cobrado pela dívida toda; 
+- 
+Aquele devedor que pagar poderá se voltar contra os demais exigindo a fração de cada 
+um. 
+ 
+Observações: 
+ 
+a) A solidariedade não se presume, decorre da lei ou da vontade das partes (art. 265, CC). 
+ 
+CC, art. 265: “A solidariedade não se presume; resulta da lei ou da vontade das partes.” 
+ 
+➔  Atenção: a professora destaca que, em questões de prova, mesmo que a assertiva destaque a 
+pluralidade de credores ou devedores, não se deve presumir solidariedade, exceto se existir 
+dispositivo legal que a imponha ou se a questão destacar arranjo de solidariedade por vontade 
+entre as partes.  
+Ex.: o enunciado destaca que José e Maria devem R$ 1.000,00 a João. Qual a quantia que João 
+pode cobrar de Maria? Como não há destaque de solidariedade, presume-se obrigação fracionária 
+e não solidária, de modo que João apenas pode cobrar de Maria o montante de R$ 500,00.  
+
+ 
+12 
+www.g7juridico.com.br 
+Caso o enunciado destacasse “José e Maria são devedores solidários”, João poderia cobrar R$ 
+1.000,00 de José ou de Maria, pois há solidariedade. 
+ 
+b) A solidariedade só se manifesta nas relações externas (C-D); nas relações internas (C-C ou D-D), o que 
+há é fracionariedade. 
+Exemplo: imagine que haja 3 devedores solidários (D1, D2 e D3) em uma dívida de R$ 900,00. Neste caso, 
+o credor pode cobrar um deles pela dívida toda (relação externa). Se, exemplificativamente, D1 pagar a 
+dívida toda, ele não poderá cobrar toda a dívida de um dos devedores, mas apenas a quota-parte (relação 
+interna). 
+ 
+c) Princípio da variabilidade da natureza da obrigação solidária (art. 266). 
+Exemplo: D1, D2 e D3 são devedores solidários do valor de R$ 90,00. Nesse caso, o credor poderá cobrar 
+toda a dívida de qualquer dos devedores. Contudo, essa obrigação pode possuir variações: o local do 
+pagamento é diferente entre os três devedores; cada devedor pode ter uma data de vencimento 
+diferentes etc. Entretanto, essas variações não alteram a solidariedade da obrigação. 
+ 
+CC, art. 266. “A obrigação solidária pode ser pura e simples para um dos cocredores ou codevedores, e 
+condicional, ou a prazo, ou pagável em lugar diferente, para o outro.” 
+ 
+- A obrigação pura e simples é aquela que não se submete a nenhum elemento acidental do negócio 
+jurídico (condição, termo e encargo).  
+ 
+- É possível a existência de outras variações além daquelas previstas no rol do art. 266 do CC: 
+ 
+Enunciado 347, CJF: “A solidariedade admite outras disposições de conteúdo particular além do rol 
+previsto no artigo 266 do Código Civil”. 
+ 
+Bloco 4 
+ 
+● REGRAS DE SOLIDARIEDADE ATIVA  
+ 
+1) Prevenção judicial (art. 268) 
+ 
+
+ 
+13 
+www.g7juridico.com.br 
+ 
+ 
+A professora relembra que a solidariedade não se presume, mas decorre de lei ou da vontade das partes. 
+ 
+Exemplo: C1, C2 e C3, por contrato, são credores solidários do valor de R$ 90,00 e “D” o devedor. Se o 
+devedor não realizar o pagamento no prazo estipulado, a partir do momento em que um dos credores 
+ingressa em juízo, ele não pode escolher para qual credor realizará o pagamento.  
+ 
+✔ Em suma: em princípio, devedor poderá escolher para qual devedor quer pagar. Todavia, se um 
+dos credores demandar o devedor, ele fica obrigado a pagar ao credor que o demandou. Nesse 
+caso, terá se operado o  fenômeno da prevenção judicial.  
+ 
+CC, art. 268. “Enquanto alguns dos credores solidários não demandarem o devedor comum, a qualquer 
+daqueles poderá este pagar” 
+ 
+2) Pagamento parcial (art. 269)  
+ 
+ 
+Exemplo: C1, C2 e C3 são credores solidários do valor de R$ 90,00 e “D” o devedor. “D” realiza o pagamento 
+parcial ao credor C1 (27). Nesse caso, C1 deve dividir o pagamento com os demais credores (9 para cada). 
+ 
+
+ 
+14 
+www.g7juridico.com.br 
+Se ocorrer o pagamento parcial, o credor que tiver recebido deverá dividir o que recebeu com os demais 
+credores. A solidariedade continuará em relação ao valor remanescente. 
+ 
+CC, art. 269. “O pagamento feito a um dos credores solidários extingue a dívida até o montante do que foi 
+pago.” 
+ 
+3) Falecimento de um dos credores solidários 
+ 
+Exemplo: C1, C2 e C3 são credores solidários do valor de R$ 90,00. O credor C3 falece e deixa dois herdeiros 
+(“cx” e “cy”). Nesse caso, a solidariedade não será transferida aos herdeiros e cada um deles poderá cobrar 
+apenas o seu quinhão hereditário. 
+ 
+Assim, se um credor solidário falece, a cada um de seus herdeiros caberá apenas o valor correspondente 
+ao seu quinhão hereditário (a solidariedade não se presume). 
+ 
+Exemplo: C1, C2 e C3 são credores solidários de uma vaca (prestação indivisível). Se C3 falecer, cada um 
+de seus herdeiros, embora não sejam credores solidários, podem cobrar a integralidade da dívida. 
+ 
+ 
+ 
+Atenção: se a prestação for indivisível, qualquer herdeiro poderá cobrar a dívida toda, não porque há 
+solidariedade, mas porque há indivisibilidade. 
+✔ Dessa forma, se a prestação for indivisível, qualquer um dos herdeiros do credor solidário que 
+falece pode cobrar a dívida por inteiro, diante da indivisibilidade. 
+ 
+
+ 
+15 
+www.g7juridico.com.br 
+Se, no exemplo dado, a vaca valer 900 reais e cy tiver recebido o animal, deverá pagar 150 a cx, 300 para 
+C1 e 300 para C2. 
+ 
+CC, art. 270: “Se um dos credores solidários falecer deixando herdeiros, cada um destes só terá direito a 
+exigir e receber a quota do crédito que corresponde ao seu quinhão hereditário, salvo se a obrigação for 
+indivisível.” 
+ 
+4) Conversão da prestação em perdas e danos (art. 271) 
+A terminologia correta seria “conversão da prestação em dinheiro”, uma vez que haverá perdas e danos 
+apenas no caso de culpa do devedor na perda da coisa. 
+ 
+Exemplo: C1, C2 e C3 são credores solidários do valor de uma vaca e “D” o devedor, mas a vaca falece 
+antes de ser entregue aos credores. Nesse caso, por se tratar de perda de coisa certa, a obrigação será 
+resolvida e “D” deve realizar o pagamento do valor equivalente aos credores.  
+ 
+ 
+ 
+No exemplo acima, o valor equivalente da vaca é R$ 1.200,00. “D” deverá devolvê-lo aos credores e, nesse 
+caso, a solidariedade permanece embora a prestação indivisível se torne divisível. Assim, qualquer dos 
+credores pode exigir de “D” o valor integral. 
+ 
+CC, art. 271: “Convertendo-se a prestação em perdas e danos, subsiste, para todos os efeitos, a 
+solidariedade.” 
+ 
+5) Remissão (art. 272) 
+A “remissão” significa “perdão” e se trata de instituto relacionado ao Direito Civil. A remissão não se 
+confunde com  “remição”, que significa “resgate” e se trata de instituto de Direito Processual Civil. 
+ 
+
+ 
+16 
+www.g7juridico.com.br 
+Exemplo: C1, C2 e C3 são credores solidários do valor de R$ 90,00 e “D” o devedor. C1 pode cobrar a dívida 
+por completo ou perdoá-la por completo. Nesse caso, “D” será o devedor remitido e C1 deve pagar fração 
+de cada um dos demais credores. 
+ 
+ 
+ 
+Caso um dos credores perdoe o devedor por toda a dívida,  esse credor que perdoou/remitiu deverá pagar 
+aos demais credores o valor correspondente à fração de cada um. 
+ 
+CC, art. 272. “O credor que tiver remitido a dívida ou recebido o pagamento responderá aos outros pela 
+parte que lhes caiba.” 
+ 
+6) Oposição de exceções pessoais (art. 273): 
+Exceções pessoais = Defesas pessoais. 
+ 
+Exemplo: C1, C2 e C3 são credores solidários do valor de R$ 90,00 e “D” o devedor. Se C1 cobra a dívida 
+por completo, “D” poderá opor defesa/exceções pessoais apenas em relação a C1. Assim, se C1 é devedor 
+de “D” no valor de R$ 20,00, “D” poderá realizar a compensação e, nesse caso, C1 receberá o valor de R$ 
+70,00 e terá que repassar R$ 30,00 aos demais credores.  
+ 
+CC, art. 273. “A um dos credores solidários não pode o devedor opor as exceções pessoais oponíveis aos 
+outros.” 
+ 
+Bloco 5 
+ 
+7) O alcance da coisa julgada quanto aos credores solidários que não fizeram parte do processo 
+
+ 
+17 
+www.g7juridico.com.br 
+ 
+ 
+CC, art. 274. “O julgamento contrário a um dos credores solidários não atinge os demais, mas o julgamento 
+favorável aproveita-lhes, sem prejuízo de exceção pessoal que o devedor tenha direito de invocar em 
+relação a qualquer deles.”  
+ 
+Atenção: Se apenas um dos credores solidários promove demanda em desfavor do devedor e obtém êxito, 
+essa decisão beneficia os demais. A decisão desfavorável, por outro lado, não poderá prejudicar os demais  
+credores. 
+ 
+● REGRAS DE SOLIDARIEDADE APASSIVA  
+ 
+1) Solidariedade passiva não se confunde com litisconsórcio passivo necessário.  
+ 
+Exemplo: D1, D2 e D3 são devedores solidários de R$ 90,00 e “C” o credor. Nesse caso, cada devedor 
+pode ser cobrado pela dívida inteira. Em caso de inadimplemento, “C” poderá ajuizar ação em face de 
+qualquer dos credores, não sendo o caso de litisconsórcio passivo necessário. Se “C” ajuíza ação apenas 
+contra “D1” e ela é frustrada, ele poderá realizar a cobrança dos demais. 
+ 
+Atenção: A solidariedade passiva não implica no litisconsórcio passivo necessário. 
+ 
+CC, art. 275. “O credor tem direito a exigir e receber de um ou de alguns dos devedores, parcial ou 
+totalmente, a dívida comum; se o pagamento tiver sido parcial, todos os demais devedores continuam 
+obrigados solidariamente pelo resto. 
+
+ 
+18 
+www.g7juridico.com.br 
+Parágrafo único. Não importará renúncia da solidariedade a propositura de ação pelo credor contra um ou 
+alguns dos devedores.” 
+ 
+2) Oposição de exceções (art. 281) 
+Exemplo: D1, D2 e D3 são devedores solidários de R$ 90,00 e “C” o credor - cada devedor pode ser 
+demandado pela dívida inteira. Caso “C” ajuíze ação contra D1, esse devedor poderá apresentar suas 
+exceções pessoais ou as exceções comuns a todos os credores, como, por exemplo, a prescrição. Não seria 
+possível D1 alegar uma exceção pessoal de outro devedor. 
+ 
+CC, art. 281. “O devedor demandado pode opor ao credor as exceções que lhe forem pessoais e as comuns 
+a todos; não lhe aproveitando as exceções pessoais a outro co-devedor.”  
+ 
+3) Falecimento de um dos devedores solidários 
+Em caso de falecimento de um dos devedores solidários, as dívidas são transmitidas aos herdeiros dentro 
+das forças da herança - os herdeiros respondem pela dívida nos limites da herança. 
+ 
+Exemplo 01: se o de cujus deixa patrimônio no valor de um milhão de reais e possui dívida no valor de 100 
+mil reais, essa dívida será transmitida aos herdeiros. O mesmo ocorre se o valor do patrimônio deixado for 
+igual ao valor da dívida. Contudo, se o de cujus possui dívida no valor de 100 mil reais e não deixa 
+patrimônio, essa dívida não é herdada.  
+ 
+Exemplo 02: D1, D2 e D3 são devedores solidários de R$ 90,00 e “C” o credor. D3 falece e deixa dois 
+herdeiros (dx e dy). Como a solidariedade não é transmitida aos herdeiros, o credor poderá cobrar de dx 
+e dy apenas o valor correspondente ao quinhão hereditário de cada um, ou seja, quinze reais de cada 
+herdeiro.  
+
+ 
+19 
+www.g7juridico.com.br 
+ 
+ 
+ 
+Neste caso, os herdeiros dx e dy só podem ser cobrados pela dívida no limite do patrimônio herdado e o 
+credor deve realizar a cobrança individualmente, respeitando o quinhão hereditário.  
+ 
+Em suma: caso um dos devedores solidários faleça, cada um de seus herdeiros apenas poderá ser cobrado 
+pelo valor correspondente ao seu quinhão hereditário. 
+ 
+✔ Entretanto se a obrigação for indivisível, qualquer devedor pode ser cobrado pela dívida total, 
+inclusive os herdeiros (não por existir solidariedade, mas sim em razão da indivisibilidade). 
+ 
+CC, art. 276. “Se um dos devedores solidários falecer deixando herdeiros, nenhum destes será obrigado a 
+pagar senão a quota que corresponder ao seu quinhão hereditário, salvo se a obrigação for indivisível; mas 
+todos reunidos serão considerados como um devedor solidário em relação aos demais devedores.” 
+ 
+Exemplo: 
+ 
+No exemplo dado acima, imagine que o credor cobre D1 e este faça o pagamento dos 90. D1, neste caso, 
+torna-se credor de D2 e de dx/dy. Em relação ao D2, ele poderá cobrar 30. Em relação à dx e à dy, D2 
+também poderá cobrar 30 de qualquer um deles.  
+
+ 
+20 
+www.g7juridico.com.br 
+A professora explica que a parte final do art. 276 do CC possibilita que “todos reunidos serão considerados 
+como um devedor solidário em relação aos demais devedores”. Assim sendo, no caso de dx e dy, há 
+solidariedade decorrente de lei. 
+ 

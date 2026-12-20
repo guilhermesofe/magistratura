@@ -1,0 +1,166 @@
+DIREITO PROCESSUAL CIVIL – FERNANDO GAJARDONI
+Aula 03
+
+Jurisdição e Competência II
+
+www.g7juridico.com.br
+4. Competência interna
+4.1.2. Material (ratione  materiae ou ratione personae)
+a)
+Justiça Eleitoral (art. 121 da CF + Código Eleitoral) (ratione  materiae) 
+b)
+Justiça do Trabalho (art. 114 CF) (ratione  materiae) (súmula 363/STJ)
+c)
+Justiça Federal (art. 109 da CF) (ratione personae e ratione materiae) 
+d)
+Justiça Estadual (residual)
+
+www.g7juridico.com.br
+4. Competência interna
+4.1.2. Material 
+c) Justiça Federal (art. 109 da CF) (matéria/causa de pedir e parte)
+•
+i) (causa de pedir): III, V-A e XI
+– (III) tratado ou contrato celebrado com a União e EE/OI (obrigações para o 
+Estado Brasileiro) (Ex. Decreto 3.413/2000 – Convenção de Haia)
+– (V-A) IDC (art. 109, § 5º, CF) (matéria cível) (requisitos – STJ, IDC 1: a) grave 
+violação de direitos humanos; b) necessidade de assegurar o cumprimento, pelo Brasil, de 
+obrigações decorrentes de tratados internacionais; e c) incapacidade das instâncias e autoridades 
+locais em oferecer resposta efetiva)
+– (XI) direito coletivo do povo indígena
+
+www.g7juridico.com.br
+4. Competência interna
+4.1.2. Material 
+c) Justiça Federal (art. 109 da CF)
+•
+ii) (partes): 
+– (I) União e administração indireta federal, salvo S.E.M. 
+– (I) exceções: eleitoral, trabalhista, falência (RJ e insolvência) e acidentária 
+típicas (Súmula 235/501 STF - inclusive PJDP)
+– (I) OAB: Tema 258/STF (aplicação genérica)
+– (I) Medicamentos contra o Poder Público: Temas 1234 e 6/STF 
+(medicamento s/registro na ANVISA – c/registro, mas não padronizado – 
+c/registro e padronizado) – PRINCIPAIS CONCLUSÕES DO ACORDO
+
+www.g7juridico.com.br
+1)
+Medicamento sem registro na ANVISA (como tal, não incorporados às políticas do SUS): 
+competência da Justiça Federal (legitimidade passiva da União) (Tema 500/STF)
+2)
+Medicamentos com registro na ANVISA, mas não incorporados na política pública do 
+SUS: a) Justiça Estadual (RG); b) JF, quando o valor do  tratamento anual for igual ou 
+superior ao valor de 210 salários mínimos;
+i)
+São considerados medicamentos não incorporados: a) que não constam na política 
+pública do SUS; b) medicamentos previstos nos PCDTs para  outras finalidades; c) 
+medicamentos sem registro na ANVISA; e d) medicamentos off label sem PCDT ou que 
+não integrem listas do componente básico.
+ii)
+Modulação: feitos ajuizados até julgamento do TEMA, mantém-se onde estiverem 
+tramitando sem deslocamento de competência (sendo vedado suscitar conflito 
+negativo de competência entre órgãos jurisdicionais de competência federal e 
+estadual, reciprocamente)
+3)
+Medicamentos com registro na ANVISA e incorporados na política do SUS: seguir Anexo I 
+dos acordos (define responsabilidade pelo custeio e dispensação)
+
+www.g7juridico.com.br
+LEMBRANDO AINDA QUE...
+Tema 686/STJ: Nas ações para fornecimento de medicamentos, apesar de a obrigação ser 
+solidária entre Municípios, Estados e União, caso o autor tenha proposto a ação apenas contra 
+o Estado-membro, não cabe o chamamento ao processo da União, medida que apenas iria 
+protelar a solução da causa.
+Tema 793/STF: Os entes da Federação, em decorrência da competência comum, são 
+solidariamente responsáveis nas demandas prestacionais na área da saúde e, diante dos 
+critérios constitucionais de descentralização e hierarquização, compete à autoridade judicial 
+direcionar o cumprimento conforme as regras de repartição de competências e determinar o 
+ressarcimento a quem suportou o ônus financeiro.
+Tema 500/STF: As ações que demandem fornecimento de medicamentos sem registro na 
+ANVISA deverão necessariamente ser propostas em face da União.
+
+www.g7juridico.com.br
+4. Competência interna
+4.1.2. Material 
+c) Justiça Federal (art. 109 da CF)
+•
+ii) (partes): 
+– (I e 108, I, “b”) Tema 775/STF (Ação Rescisória proposta pela União) (X)
+– (II) EE ou OI X Município ou domicílio BR  (ROC/STJ – art. 105, II)
+– (VIII) regras próprias MS – SEM/ensino/concessão – status da
+ delegação/concessão (art. 1º e 2º da Lei 12.016/2009)
+
+www.g7juridico.com.br
+4. Competência interna
+4.1.2. Material 
+d) Justiça Estadual (residual) 
+– súmula 42 do STJ e 508/556 e 517 do STF (S.E.M.)
+– exemplos: súmulas 553 (Eletrobrás - SEM), 505 (REFER) e 368 STJ
+– art. 45, § 1º e 2º CPC (cumulação de pedidos e cisão)
+– concessões serviço público – SV 27 (estadual – salvo MS)
+– súmulas 150 e 224 do STJ (art. 45, § 3º, CPC) – INTERESSSE JURÍDICO. 
+Exceção: art. 5º da Lei 9.469/1997. Problematização: súmulas 270/STJ 
+(não desloca JF) e 365/STJ (desloca JF)
+
+www.g7juridico.com.br
+4. Competência interna
+4.1.2. Material 
+4.1.2.1.Competência material delegada (interiorização da JF/JT !!!) 
+a) Trabalhista para Estadual (art. 112 da CF) (TRT): 1) inexistência de Vara do 
+Trabalho; e 2) nos termos da lei (regra não autoaplicável).
+b) Federal para Estadual  (TRF) (art. 109, § 3º, CF – EC 103/19): 1) somente 
+benefícios previdenciários/assistenciais (s. 183 do STJ – cancelada) (art. 
+381, § 4º, CPC - prejudicado); 2) nos termos da lei (regra não 
+autoaplicável - art. 15 Lei 5.010/66, cf. Lei 13.876/2019); e 3) inexistência 
+de Vara Federal até 70km (cf normativa dos TRFs). 
+ACERVO (art. 43 CPC): STJ, IAC n. 6 no CC 170.051
+
+www.g7juridico.com.br
+4. Competência interna
+4.1.3. Valorativo 
+a)
+Nacionalmente: JEC (Lei 9.099/1995), JEF (Lei 10.259/2001) e 
+JEFP (Lei 12.153/2009)
+b)
+Leis de organização judiciária dos Estados (Lei Estadual 
+3.947/1983 e Resolução TJSP 02/1976- foros regionais SP)
+
+www.g7juridico.com.br
+4. Competência interna
+4.1.4. Territorial (arts. 46 a 53 do CPC) (leis extravagantes)
+ 
+a) direito pessoal e real s/ móveis (art. 46 CPC)
+ 
+b) direitos real sobre imóveis (art. 47 CPC) 
+ 
+ 
+ 
+i) absoluta/funcional (caput) (inclusive no 109, I – STJ, RMS 63.439)
+ 
+ 
+ 
+ii) relativa: §1º (direito pessoal: locação, comodato, arrendamento)
+ 
+ 
+ 
+iii) possessória imobiliária (§ 2º) (rescisão c.c reintegração?)
+ 
+c) ações de direito sucessório (art. 48 CPC) (art. 23, II X 5º, XXXI CF)
+ 
+d) contra ausente (art. 49 CPC)
+
+www.g7juridico.com.br
+4. Competência interna
+4.1.4. Territorial (arts. 46 a 53 do CPC) 
+ 
+e) contra incapaz (absoluto ou relativo) (art. 50 CPC) (s. 383 STJ)
+ 
+f) União autora e ré (arts. 109, §§ 1º e 2o da CF e 51 CPC) (capital?) –
+vale no MS contra autoridade federal!
+ 
+g) Estado e DF autor e réu (art. 52 CPC) (ADI 5.492/5.737 (ñ vale MS)
+ 
+h) Município autor e réu (sem regra específica – art. 46 e 47 CPC)
+ 
+i) regras especiais (art. 53 CPC) (divórcio e afins - Lei 13.894/2019) 
+(cartórios) (delito)

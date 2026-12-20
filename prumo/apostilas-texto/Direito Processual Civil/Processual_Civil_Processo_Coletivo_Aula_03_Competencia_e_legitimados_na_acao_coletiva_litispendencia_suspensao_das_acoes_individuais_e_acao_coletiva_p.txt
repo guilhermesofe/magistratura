@@ -1,0 +1,1436 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+DISCIPLINAS COMPLEMENTARES 
+DIREITO PROCESSUAL COLETIVO 
+EDILSON VITORELLI 
+AULA 3 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário  
+1. Competência  
+2. Legitimados  
+3. Outros aspectos finais sobre a legitimação 
+4. Litispendência em ações coletivas 
+5. Suspensão das ações individuais  
+6. Ação coletiva passiva 
+ 
+ 
+Competência 
+ 
+Competência 
+● Não há ACP em competência originária  
+● MS coletivo pode ser de competência originária  
+● ACP pode subir para tribunais por envolver conflito federativo (ex. Ação da Raposa Serra do Sol em que envolvia 
+o estado Roraima e a União, sendo levada ao STF – é uma ação popular em sua origem  
+● Se um litígio atinge um grupo de pessoas, eventualmente vasto, é um problema definir onde a ação deve ser 
+proposta.  
+● LACP, Art. 2º As ações previstas nesta Lei serão propostas no foro do local onde ocorrer o dano, cujo juízo terá 
+competência funcional para processar e julgar a causa. (na verdade, territorial absoluta) 
+Parágrafo único A propositura da ação prevenirá a jurisdição do juízo para todas as ações posteriormente 
+intentadas que possuam a mesma causa de pedir ou o mesmo objeto. 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+● O problema é saber qual é o local do dano, bem como fixar a competência quando este supera uma 
+comarca/subseção judiciária.  
+● A competência para processar e julgar ação civil pública é absoluta e se dá em função do local onde ocorreu o 
+dano.O art. 2º da Lei n. 7.347/1985, que disciplina a Ação Civil Pública (ACP), estabelece que as ações da referida 
+norma serão propostas no foro do local onde ocorrer o dano, cujo juízo terá competência funcional para 
+processar e julgar a causa. A ratio legis da utilização do local do dano como critério definidor da competência nas 
+ações coletivas é proporcionar maior celeridade no processamento, na instrução e, por conseguinte, no 
+julgamento do feito, dado que é muito mais fácil apurar o dano e suas provas no juízo em que os fatos ocorreram. 
+Precedentes citado: CC 97.351-SP, DJe 10/6/2009. AgRg nos EDcl no CC 113.788-DF, Rel. Min. Arnaldo Esteves 
+Lima, julgado em 14/11/2012. 
+● A Turma entendeu que compete ao foro da capital do estado processar e julgar a ação civil pública que se insurge 
+contra danos que produzem efeitos em âmbito regional, conforme estabelece o art. 93, II, do CDC, tratando-se 
+de competência absoluta. Frisou-se que, não obstante esse dispositivo situar-se no capítulo relativo às ações 
+coletivas para a defesa de interesses individuais homogêneos, ele é aplicável também às ações coletivas para a 
+defesa de direitos difusos e coletivos, não se limitando às demandas que envolvam relações de consumo. 
+Precedente citado: REsp 448.470-RS, DJe 15/12/2009. REsp 1.101.057-MT, Rel. Min. Nancy Andrighi, julgado em 
+7/4/2011. 
+ 
+● CDC,  Art. 93 (incluído no título relativo a direitos individuais homogêneos – UNIVERSALIZADO PELO STF NO TEMA 
+1.075). Ressalvada a competência da Justiça Federal, é competente para a causa a justiça local: 
+I - no foro do lugar onde ocorreu ou deva ocorrer o dano, quando de âmbito local; 
+II - no foro da Capital do Estado ou no do Distrito Federal, para os danos de âmbito nacional ou regional, aplicando-
+se as regras do Código de Processo Civil aos casos de competência concorrente. 
+● Obs: competência no ECA: Art. 209. As ações previstas neste Capítulo serão propostas no foro do local onde 
+ocorreu ou deva ocorrer a ação ou omissão, cujo juízo terá competência absoluta para processar a causa, 
+ressalvadas a competência da Justiça Federal e a competência originária dos tribunais superiores. 
+● Didier e Zaneti: princípio da competência adequada. A competência depende das peculiaridades do caso. 
+● Discute-se a possibilidade de ACP para tutelar a fração local de dano nacional: ex. vazamento nacional de dados; 
+poderia o MP de Divinópolis ajuizar ACP para reparação dos consumidores apenas dessa subseção? 
+ 
+O STJ e a competência 
+● Embora o art. 93 do CDC se refira apenas aos direitos individuais homogêneos, o STJ, no CC 26.842 o aplicou de 
+modo geral.  
+● Não há preferência para o DF, em caso de dano nacional. STJ, CC 17533/DF.  
+● Problema: seria possível ACP para tutelar a fração local de um dano nacional? 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+-O STJ já entendeu que, se houver mais de uma ACP pendente, sobre o mesmo fundamento, elas deverão ser 
+reunidas perante o juízo prevento. CC 22693/DF   
+ 
+● Dano regional: envolve mais de um Estado, mas não o país: 
+-STJ: “ação civil pública ajuizada contra o decreto que criou o Parque Nacional de Ilha Grande - este abrangendo, 
+como dito no acórdão da origem, nove municípios, divididos estes entre os Estados do Mato Grosso do Sul e do 
+Paraná. 
+A competência territorial para processar e julgar em primeira instância a presente ação é de uma das capitais dos 
+referidos Estados ou do Distrito Federal, pois as questões resultantes da criação de parque nacional (criado pela 
+União, na forma do art. 11, § 4º, da Lei n. 9.985/00, a contrário sensu) que abrange áreas de dois Estados-
+membros terá caráter nacional, na esteira do que dispõem os arts. 2º da Lei n. 7.347/85 e 93, inc. II, do CDC. (REsp 
+1018214/PR, Rel. Ministro MAURO CAMPBELL MARQUES, SEGUNDA TURMA, julgado em 02/06/2009, DJe 
+15/06/2009) 
+ 
+● Se o dano for estadual, ao que parece, a competência seria da capital do Estado, pela mesma lógica 
+ 
+ 
+LEIS ESTADUAIS - (RMS 64.525/MT, RMS 65.286/MT, RMS 64.625/MT e RMS 64.531/MT, Rel. Ministro Og Fernandes, 
+Primeira Seção, julgados em 21/10/2021, IAC 10) 
+● Prevalecem sobre quaisquer outras normas locais, primárias ou secundárias, legislativas ou administrativas, as 
+seguintes competências de foro: 
+i) em regra, do local do dano, para ação civil pública (art. 2º da Lei n.º 7.347/1985); 
+ii) ressalvada a competência da Justiça Federal, em ações coletivas, do local onde ocorreu ou deva ocorrer o dano 
+de impacto restrito, ou da capital do Estado, se os danos forem regionais ou nacionais, submetendo-se ainda os 
+casos à regra geral do CPC, em havendo competência concorrente (art. 93, I e II, do CDC). 
+São absolutas as competências: 
+i) da Vara da Infância e da Juventude do local onde ocorreu ou deva ocorrer a ação ou a omissão, para as causas 
+individuais ou coletivas arroladas no ECA, inclusive sobre educação e saúde, ressalvadas a competência da Justiça 
+Federal e a competência originária dos tribunais superiores (arts. 148, IV, e 209 da Lei nº 8.069/1990 e Tese 
+1.058/STJ); 
+ii) do local de domicílio do idoso nas causas individuais ou coletivas versando sobre serviços de saúde, assistência 
+social ou atendimento especializado ao idoso portador de deficiência, limitação incapacitante ou doença 
+infectocontagiosa ressalvadas a competência da Justiça Federal e a competência originária dos tribunais 
+superiores (arts. 79 e 80 da Lei n.º 10.741/2003; e 53, III, e, do CPC/2015); 
+A instalação de vara especializada não altera a competência prevista em lei ou na Constituição Federal, nos termos 
+da Súmula n.º 206/STJ ("A existência de vara privativa, instituída por lei estadual, não altera a competência 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+territorial resultante das leis de processo."). A previsão se estende às competências definidas no presente IAC n.º 
+10/STJ. 
+A Resolução n.º 9/2019/TJMT é ilegal e inaplicável quanto à criação de competência exclusiva em comarca eleita 
+em desconformidade com as regras processuais, especificamente quando determina a redistribuição desses 
+feitos, se ajuizados em comarcas diversas da 1ª Vara Especializada da Fazenda Pública da Comarca de Várzea 
+Grande/MT 
+ 
+Obs. o Professor entende que há casos em que a especialização do juízo é fundamental, como por exemplo nos 
+casos envolvendo o direito a saúde, principalmente em casos de processos digitais. 
+ 
+Crítica: a competência adequada 
+● Toda a discussão de competência na ACP é feita com marcado desprezo às necessidades do direito material.  
+● Melhor seria aplicar o entendimento do STJ, ao afirmar: ” a ratio essendi da competência para a ação civil pública 
+ambiental, calca-se no princípio da efetividade, por isso que, o juízo federal do local do dano habilita-se, 
+funcionalmente, na percepção da degradação ao meio ambiente posto em condições ideais para a obtenção dos 
+elementos de convicção conducentes ao desate da lide" (CC 39.111/RJ, Rel. 
+● Ministro Luiz Fux, Primeira Seção, DJ 28/02/2005), permitindo que a ação fosse ajuizada no local mais habilitado 
+para prestar tutela adequada ao direito material.  
+● Obs: se a ação coletiva envolve conflito federativo, a competência é originária do STF (art. 102, I, f, CF). Ex: caso 
+Raposa Serra do Sol.  
+ 
+Conflito de competência: exemplo do caso de Mariana 
+● Conflito de competência suscitado pela empresa Samarco Mineração S.A. em decorrência da tramitação de ações 
+civis públicas aforadas na Justiça Estadual e na Justiça Federal de Governador Valadares/MG, com o objetivo de 
+determinar a distribuição de água mineral à população valadarense, em virtude da poluição do Rio Doce 
+ocasionada com o rompimento da barragem de Fundão, em Mariana/MG. 
+● AÇÕES CIVIS PÚBLICAS NA JUSTIÇA FEDERAL E ESTADUAL DE GOVERNADOR VALADARES/MG. 
+A competência cível da Justiça Federal é definida ratione personae, sendo pois de caráter absoluto. 
+5. Nos termos da Súmula 150/STJ, "compete à Justiça Federal decidir sobre a existência de interesse jurídico que 
+justifique a presença no processo, da União, suas autarquias ou empresas públicas". 
+6. Interesse da União na causa, na medida em que toda a questão perpassa pela degradação de bem público 
+federal, qual seja, o Rio Doce, e suas consequências sociais e ambientais, além de que o acidente decorreu da 
+exploração de atividade minerária, cuja outorga cabe à União. 
+7. A Justiça Federal é, pois, competente para conhecer e julgar demandas relacionadas aos impactos ambientais 
+ocorridos e aos que ainda venham a ocorrer sobre o ecossistema do Rio Doce, sua foz e sobre a área costeira. 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+8. Reconhecida a competência da Justiça Federal para o processamento das ações civis públicas referidas no 
+presente conflito, cabe definir o foro competente para o seu julgamento. 
+FORO COMPETENTE (BELO HORIZONTE). 
+Nos termos do art. 2º da Lei 7.347/85, o legislador atrelou dois critérios fixadores ou determinativos de 
+competência, sendo o primeiro o local do fato - que conduz à chamada competência "relativa", prorrogável, 
+porque fundada no critério território, estabelecida, geralmente, em função do interesse das partes; o outro - 
+competência funcional - que leva à competência "absoluta", improrrogável e inderrogável, porque firmada em 
+razões de ordem pública, em que se prioriza a higidez do próprio processo. 
+A questão que se coloca como premente na hipótese, decorrente da tutela dos interesses difusos, caracterizados 
+pela indeterminação dos sujeitos e indivisibilidade do objeto, é como se dará a fixação do foro competente 
+quando o dano vai além de uma circunscrição judiciária. Outra resposta não há, senão pela prevenção. 
+12. Muito embora o conflito positivo de competência aqui erigido tenha se instaurado entre o Juízo estadual e o 
+Juízo federal de Governador Valadares, há outras questões mais amplas a serem consideradas para que se possa 
+definir, com a maior precisão possível, o foro federal em que devem ser julgadas as ações em comento. 
+Dessas circunstâncias, observa-se que a 12ª Vara Federal da Secção Judiciária de Minas Gerais possui melhores 
+condições de dirimir as controvérsias aqui postas, decorrentes do acidente ambiental de Mariana, pois além de 
+ser a Capital de um dos Estados mais atingidos pela tragédia, já tem sob sua análise processos outros, visando 
+não só a reparação ambiental stricto sensu, mas também a distribuição de água à população dos Municípios 
+atingidos, entre outras providências, o que lhe propiciará, diante de uma visão macroscópica dos danos 
+ocasionados pelo desastre ambiental do rompimento da barragem de Fundão e do conjunto de imposições 
+judiciais já direcionadas à empresa Samarco, tomar medidas dotadas de mais efetividade, que não corram o risco 
+de ser neutralizadas por outras decisões judiciais provenientes de juízos distintos, além de contemplar o maior 
+número de atingidos. 
+EXCEÇÕES À REGRA GERAL. 
+18. Há que se ressalvar, no entanto, as situações que envolvam aspectos estritamente humanos e econômicos da 
+tragédia (tais como o ressarcimento patrimonial e moral de vítimas e familiares, combate a abuso de preços etc) 
+ou mesmo abastecimento de água potável que exija soluções peculiares ou locais, as quais poderão ser objeto de 
+ações individuais ou coletivas, intentadas cada qual no foro de residência dos autores ou do dano. Nesses casos, 
+devem ser levadas em conta as circunstâncias particulares e individualizadas, decorrentes do acidente ambiental, 
+sempre com base na garantia de acesso facilitado ao Poder Judiciário e da tutela mais ampla e irrestrita possível. 
+Em tais situações, o foro de Belo Horizonte não deverá prevalecer, pois significaria óbice à facilitação do acesso à 
+justiça, marco fundante do microssistema da ação civil pública. 
+ 
+Obs. Nota-se que a tese da competência adequada é muito boa para ser usada quando esse está resolvendo um 
+conflito que já existe. O problema é que ela pode acabar por fomentar conflitos que não existem, já que os critérios são 
+extremamente subjetivos permitindo ao juiz, que não queira ficar com o processo, argumentar nos mais variados âmbitos. 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+Bloco 2  
+ 
+Competência Federal 
+● Veja que é uma competência definida a partir do ente/parte envolvido e não da matéria: órgão federal = 
+competência federal  
+● Caso discorde da competência, deve-se discutir a legitimidade da parte 
+● Em matéria ambiental há diversos julgados no sentido de aceitar a competência federal conforme o bem 
+abrangido e não pelas partes 
+● Já no que tange a improbidade, os julgados seguem a interpretação do art. 109, sendo federal conforme a parte 
+envolvida (não basta a verba ser federal) 
+● Interpretando o art. 109 da Constituição, afirmou o STJ:  
+● Compete à Justiça Federal processar e julgar ação civil pública quando o Ministério Público Federal figurar como 
+autor. A ação civil pública, como as demais, submete-se, quanto à competência, à regra estabelecida no art. 109, 
+I, da CF, segundo a qual cabe aos juízes federais processar e julgar "as causas em que a União, entidade autárquica 
+ou empresa pública federal forem interessadas na condição de autoras, rés, assistentes ou oponentes, exceto as 
+de falência, as de acidente de trabalho e as sujeitas à Justiça Eleitoral e a Justiça do Trabalho". Assim, figurando 
+como autor da ação o Ministério Público Federal, que é órgão da União, a competência para apreciar a causa é 
+da Justiça Federal. Precedentes citados: AgRg no CC 107.638-SP, Primeira Seção, DJe 20/4/2012; e REsp 440.002-
+SE, Primeira Turma, DJ 6/12/2004. REsp 1.283.737-DF, Rel. Min. Luis Felipe Salomão, julgado em 22/10/2013. 
+● O MPF possui legitimidade para propor, na Justiça Federal, ação civil pública que vise à proteção de zona de 
+amortecimento de parque nacional, ainda que a referida área não seja de domínio da União. Com efeito, 
+tratando-se de proteção ao meio ambiente, não há competência exclusiva de um ente da Federação para 
+promover medidas protetivas. Impõe-se amplo aparato de fiscalização a ser exercido pelos quatro entes 
+federados, independentemente do local onde a ameaça ou o dano estejam ocorrendo e da competência para o 
+licenciamento. Deve-se considerar que o domínio da área em que o dano ou o risco de dano se manifesta é apenas 
+um dos critérios definidores da legitimidade para agir do MPF. Ademais, convém ressaltar que o poder-dever de 
+fiscalização dos outros entes deve ser exercido quando determinada atividade esteja, sem o devido 
+acompanhamento do órgão local, causando danos ao meio ambiente. AgRg no REsp 1.373.302-CE, Rel. Min. 
+Humberto Martins, julgado em 11/6/2013. 
+ 
+● ADMINISTRATIVO. CONFLITO POSITIVO DE COMPETÊNCIA. AÇÕES CIVIS. JUÍZOS FEDERAL E ESTADUAL. 
+MINISTÉRIO PÚBLICO FEDERAL. MEDIDAS RELACIONADAS À COVID-19. PROCEDIMENTO ADMINISTRATIVO 
+INSTAURADO PELO MPF. FISCALIZAÇÃO DAS POLÍTICAS ADOTADAS PELO ESTADO. TRANCAMENTO EM SEDE 
+LIMINAR PELO JUÍZO ESTADUAL. CONEXÃO CARACTERIZADA. PRESENÇA DO MPF NO POLO ATIVO. COMPETÊNCIA 
+DA JUSTIÇA FEDERAL. PRECEDENTES. REUNIÃO DOS FEITOS. 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+I - O Ministério Público Federal suscitou o presente conflito de competência entre juízos federal e estadual, 
+aduzindo ter instaurado o Procedimento Administrativo n. 1.17.000.000642/2020 com o objetivo de fiscalizar as 
+políticas públicas adotadas para o enfrentamento da pandemia da COVID-19 no Estado do Espírito Santo, por 
+meio da efetivação de diversas diligências e da expedição de Recomendação, não observada pelo Governo 
+Estadual. 
+II - Em decorrência de tal situação, o Ministério Público Federal ajuizou ação civil pública, no juízo federal 
+respectivo, contra o Estado do Espírito Santo, enquanto este ajuizou ação civil pública contra o MPF no juízo 
+estadual, o qual, de forma liminar, dentre outras medidas, determinou o trancamento do citado Procedimento 
+Administrativo. 
+III - Evidenciado que ambos os processos têm o Procedimento Administrativo como estreita causa de pedir, e 
+ambos os juízos se deram por competentes ao proferirem decisões relacionadas, evidencia-se a existência do 
+conflito positivo. 
+IV - A conexão se estabelece em razão da mesma causa de pedir ou do mesmo objeto, e a interseção entre 
+quaisquer desses elementos constitui fundamento bastante para determinar a distribuição por dependência ao 
+juízo prevento, inclusive como medida de evitar decisões conflitantes sobre o mesmo tema. 
+V - Ademais, a presença do Ministério Público Federal - órgão autônomo integrante da União na acepção de ente 
+político-administrativo - no polo passivo da demanda é suficiente para atrair a competência da Justiça Federal 
+para o processo e julgamento do feito. Precedentes: AgInt no CC 163.268/SC, Rel. Ministro Gurgel de Faria, 
+Primeira Seção, DJe 29/8/2019 e AgInt no CC 157.073/SP, Rel. Ministro Francisco Falcão, Primeira Seção, DJe 
+22/3/2019. 
+ 
+● VI - Juízo Federal a quem caberá pronunciar-se quanto à eventual manutenção, retificação ou definitiva cassação 
+da decisão liminar proferida nos autos de processo nº 0008931-23.2020.8.08.0024 pelo Juízo da 5ª Vara da 
+Fazenda Pública Estadual da Comarca de Vitória e, bem assim, sobre a legitimidade do Ministério Público Federal 
+para a ação nº 5008153-73.2020.4.02.5001. 
+VII - Declaração, de ofício, de competência para o processamento e julgamento conjunto da Ação Civil n. 5008282-
+78.2020.4.02.5001, que tramita perante a 3ª Vara Federal Cível de Vitória/ES. 
+VIII - Conflito de competência conhecido, para ratificar a liminar, determinando a competência do Juízo Federal 
+da 4º Vara Cível de Vitória/ES, para onde devem ser remetidos os autos do Juízo de Direito da 5ª Vara da Fazenda 
+Pública de Vitória/ES e os autos da 3ª Vara Federal Cível de Vitória/ES. Prejudicados os agravos internos 
+interpostos contra a decisão liminar. 
+(CC 172.824/ES, Rel. Ministro FRANCISCO FALCÃO, PRIMEIRA SEÇÃO, julgado em 24/11/2021, DJe 01/02/2022) 
+ 
+ 
+ 
+ 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+Competência federal e improbidade 
+● 1. No caso dos autos, o Município de Água Doce do Maranhão/MA ajuizou ação de improbidade administrativa 
+contra José Eliomar da Costa Dias, em razão de irregularidades na prestação de contas de verbas federais 
+decorrentes de convênio firmado com o PRONAT. 
+2. A competência para processar e julgar ações de ressarcimento ao erário e de improbidade administrativa, 
+relacionadas à eventuais irregularidades na utilização ou prestação de contas de repasses de verbas federais aos 
+demais entes federativos, estava sendo dirimida por esta Corte Superior sob o enfoque das Súmulas 208/STJ 
+("Compete à Justiça Federal processar e julgar prefeito municipal por desvio de verba sujeita à prestação de 
+contas perante órgão federal") e 209/STJ ("Compete à Justiça Estadual processar e julgar prefeito por desvio de 
+verba transferida e incorporada ao patrimônio municipal"). 
+3. O art. 109, I, da Constituição Federal prevê, de maneira geral, a competência cível da Justiça Federal, delimitada 
+objetivamente em razão da efetiva presença da União, entidade autárquica ou empresa pública federal, na 
+condição de autoras, rés, assistentes ou oponentes na relação processual. Estabelece, portanto, competência 
+absoluta em razão da pessoa (ratione personae), configurada pela presença dos entes elencados no dispositivo 
+constitucional na relação processual, independentemente da natureza da relação jurídica litigiosa. 
+4. Por outro lado, o art. 109, VI, da Constituição Federal dispõe sobre a competência penal da Justiça Federal, 
+especificamente para os crimes praticados em detrimento de bens, serviços ou interesse da União, entidades 
+autárquicas ou empresas públicas. Assim, para reconhecer a competência, em regra, bastaria o simples interesse 
+da União, inexistindo a necessidade da efetiva presença em qualquer dos polos da demanda. 
+5. Nesse contexto, a aplicação dos referidos enunciados sumulares, em processos de natureza cível, tem sido 
+mitigada no âmbito deste Tribunal Superior. A Segunda Turma afirmou a necessidade de uma distinção 
+(distinguishing) na aplicação das Súmulas 208 e 209 do STJ, no âmbito cível, pois tais enunciados provêm da 
+Terceira Seção deste Superior Tribunal, e versam hipóteses de fixação da competência em matéria penal, em que 
+basta o interesse da União ou de suas autarquias para deslocar a competência para a Justiça Federal, nos termos 
+do inciso IV do art. 109 da CF. Logo adiante concluiu que a competência da Justiça Federal, em matéria cível, é 
+aquela prevista no art. 109, I, da Constituição Federal, que tem por base critério objetivo, sendo fixada tão só em 
+razão dos figurantes da relação processual, prescindindo da análise da matéria discutida na lide (excertos da 
+ementa do REsp 1.325.491/BA, Rel. Ministro OG FERNANDES, SEGUNDA TURMA, julgado em 05/06/2014, DJe 
+25/06/2014). 
+6. Assim, nas ações de ressarcimento ao erário e improbidade administrativa ajuizadas em face de eventuais 
+irregularidades praticadas na utilização ou prestação de contas de valores decorrentes de convênio federal, o 
+simples fato das verbas estarem sujeitas à prestação de contas perante o Tribunal de Contas da União, por si só, 
+não justifica a competência da Justiça Federal. 
+7. O Supremo Tribunal Federal já afirmou que o fato dos valores envolvidos transferidos pela União para os demais 
+entes federativos estarem eventualmente sujeitos à fiscalização do Tribunal de Contas da União não é capaz de 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+alterar a competência, pois a competência cível da Justiça Federal exige o efetivo cumprimento da regra prevista 
+no art. 109, I, da Constituição Federal. 
+8. Igualmente, a mera transferência e incorporação ao patrimônio municipal de verba desviada, no âmbito civil, 
+não pode impor de maneira absoluta a competência da Justiça Estadual. Se houver manifestação de interesse 
+jurídico por ente federal que justifique a presença no processo, (v.g. União ou Ministério Público Federal) 
+regularmente reconhecido pelo Juízo Federal nos termos da Súmula 150/STJ, a competência para processar e 
+julgar a ação civil de improbidade administrativa será da Justiça Federal. 
+9. Em síntese, é possível afirmar que a competência cível da Justiça Federal, especialmente nos casos similares à 
+hipótese dos autos, é definida em razão da presença das pessoas jurídicas de direito público previstas no art. 109, 
+I, da CF na relação processual, seja como autora, ré, assistente ou oponente e não em razão da natureza da verba 
+federal sujeita à fiscalização da Corte de Contas da União. 
+Precedentes: AgInt no CC 167.313/SE, Rel. Ministro FRANCISCO FALCÃO, PRIMEIRA SEÇÃO, julgado em 
+11/03/2020, DJe 16/03/2020; AgInt no CC 157.365/PI, Rel. Ministro NAPOLEÃO NUNES MAIA FILHO, PRIMEIRA 
+SEÇÃO, julgado em 12/02/2020, DJe 21/02/2020; AgInt nos EDcl no CC 163.382/PA, Rel. Ministro HERMAN 
+BENJAMIN, PRIMEIRA SEÇÃO, julgado em 27/11/2019, DJe 07/05/2020; AgRg no CC 133.619/PA, Rel. Ministro 
+SÉRGIO KUKINA, PRIMEIRA SEÇÃO, julgado em 09/05/2018, DJe 16/05/2018. 
+10. No caso dos autos, não figura em nenhum dos polos da relação processual ente federal indicado no art. 109, 
+I, da Constituição Federal, o que afasta a competência da Justiça Federal para processar e julgar a referida ação. 
+Ademais, não existe nenhuma manifestação de interesse em integrar o processo por parte de ente federal e o 
+Juízo Federal consignou que o interesse que prevalece restringe-se à órbita do Município autor, o que atrai a 
+competência da Justiça Estadual para processar e julgar a demanda. 
+11. Agravo interno não provido. 
+(AgInt no CC 174.764/MA, Rel. Ministro MAURO CAMPBELL MARQUES, PRIMEIRA SEÇÃO, julgado em 09/02/2022, 
+DJe 17/02/2022) 
+ 
+Obs. em termos de povos indígenas o art. 109 da CF usa a competência em razão da matéria -coletividade 
+indígena- (federal). Discute-se sobre a possiblidade de expandir essa ideia para outras comunidades tradicionais  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+Legitimidade 
+Introdução  
+● Lembre-se que o modelo Americano é um no papel e outro na prática. O interesse é maior para os escritórios de 
+advocacia do que para os próprios autores, sendo que esse fato torna mais forte a ação, já que haverá acúmulo 
+de sujeitos interessados e uma melhor defesa por parte do escritório (que deseja o lucro que surgirá ao ganhar 
+a ação) 
+● No Brasil, a primeira abordagem de legitimados, no aspecto civil, vem com a ação popular. Esta visa permitir 
+que o cidadão aja como verdadeiro fiscal. Note que não é tanto no interesse próprio, já que os dados tendem a 
+ser de difícil mensuração no âmbito individual, mas sim no interesse coletivo 
+● No direito do trabalho, foi com os sindicatos, que possuem o papel de representar, coletivamente, as categorias  
+ 
+Natureza jurídica da legitimidade ativa 
+● Há posições doutrinárias variadas acerca da natureza jurídica da legitimidade ativa coletiva:  
+1) Legitimação ordinária: ” Há legitimação ordinária quando houver correspondência entre a situação legitimante 
+e as situações jurídicas submetidas à apreciação do magistrado. “Coincidem as figuras das partes com os polos da 
+relação jurídica, material ou processual, real ou apenas afirmada, retratada no pedido inicial”. Legitimado 
+ordinário é aquele que defende em juízo interesse próprio. “A regra geral da legitimidade somente poderia residir 
+na correspondência dos figurantes do processo com os sujeitos da lide”. (Didier) 
+ 
+2) Legitimação extraordinária: ” Há legitimação extraordinária (legitimação anômala ou substituição processual) 
+quando não houver correspondência total entre a situação legitimante e as situações jurídicas submetidas à 
+apreciação do magistrado. Legitimado extraordinário é aquele que defende em nome próprio interesse de outro 
+sujeito de direito. 
+É possível que, nestes casos, o objeto litigioso também lhe diga respeito, quando então o legitimado reunirá as 
+situações jurídicas de legitimado ordinário (defende direito também seu) e extraordinário (defende direito 
+também de outro). Há legitimação extraordinária autônoma quando o legitimado extraordinário está autorizado 
+a conduzir o processo independentemente da participação do titular do direito litigioso.” (Didier); 
+ 
+3) Legitimação autônoma para a condução do processo: É uma posição defendida originalmente por Nelson Nery 
+Jr., segundo a qual a legitimação do legitimado coletivo decorreria diretamente de lei, independentemente da 
+análise da sua relação com o direito material. Ela independeria do direito material discutido, sendo uma opção 
+puramente da lei processual.  
+ 
+● Para a maioria da doutrina, o processo coletivo contempla legitimação extraordinária, autônoma e disjuntiva.  
+ 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+● LACP, art. Art. 5o  Têm legitimidade para propor a ação principal e a ação cautelar:  
+I - o Ministério Público; 
+§ 1º O Ministério Público, se não intervier no processo como parte, atuará obrigatoriamente como fiscal da lei. 
+§ 3º Em caso de desistência infundada ou abandono da ação por associação legitimada, o Ministério Público ou 
+outro legitimado assumirá a titularidade ativa.  
+§ 5.° Admitir-se-á o litisconsórcio facultativo entre os Ministérios Públicos da União, do Distrito Federal e dos 
+Estados na defesa dos interesses e direitos de que cuida esta lei.  
+ 
+● O Ministério Público se tornou, nos últimos 30 anos, o principal autor das ações coletivas. Embora tenha havido 
+alguma discussão quanto a sua legitimidade, no que tange a direitos individuais homogêneos disponíveis, a 
+tendência atual é expansiva:  
+”Na linha da jurisprudência desta Corte, o Ministério Público tem legitimidade  ativa  para  propor ação civil pública 
+e ação coletiva com o propósito de velar por direitos difusos e, também, individuais homogêneos dos 
+consumidores, ainda que disponíveis.5. Agravo regimental desprovido.(AgRg no REsp 932.994/RS, Rel. Ministro 
+ANTONIO CARLOS FERREIRA, QUARTA TURMA, julgado em 15/09/2016, DJe 22/09/2016) 
+ 
+● Não se exige do Ministério Público pertinência temática, requisito que será demandado de outros legitimados. 
+Ele pode demandar, de igual forma, direitos difusos, coletivos e individuais homogêneos.  
+● ”É  firme  o  entendimento  no  âmbito do STJ no sentido de que o Ministério  Público  tem legitimidade para 
+recorrer nos processos em que  oficiou  como  custos legis, ainda que se trata de controvérsia relativa  a  direitos  
+individuais  disponíveis  e as partes estejam devidamente  representadas  por advogados. (AgRg no REsp 
+1491890/RS, Rel. Ministro MAURO CAMPBELL MARQUES, SEGUNDA TURMA, julgado em 09/08/2016, DJe 
+19/08/2016) 
+● ”O Ministério Público detém legitimidade para promover Ação Civil Pública  ou  Coletiva  para  tutelar  não apenas 
+direitos difusos ou coletivos   de   consumidores,   mas   também  direitos  individuais homogêneos,  inclusive  
+quando  decorrentes da prestação de serviços públicos" (REsp 929.792/SP, Rel. Ministro NAPOLEÃO NUNES MAIA 
+FILHO, PRIMEIRA TURMA, julgado em 18/02/2016, DJe 31/03/2016) 
+● O Ministério Público tem legitimidade ativa para a propositura de ação  civil  pública  destinada  à  defesa  de  
+direitos individuais homogêneos  de  consumidores,  ainda  que  disponíveis, pois se está diante  de  legitimação  
+voltada  à  promoção de valores e objetivos definidos pelo próprio Estado.2.  A  tutela  efetiva  de consumidores 
+possui relevância social que emana da própria Constituição Federal (arts. 5º, XXXII, e 170, V). (REsp 1254428/MG, 
+Rel. Ministro JOÃO OTÁVIO DE NORONHA, TERCEIRA TURMA, julgado em 02/06/2016, DJe 10/06/2016) 
+ 
+Cancelamento da súmula 470, STJ 
+● O Ministério Público não tem legitimidade para pleitear, em ação civil pública, a indenização decorrente do 
+DPVAT em benefício do segurado. 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+● O Ministério Público tem legitimidade para ajuizar ação civil pública em defesa dos direitos individuais 
+homogêneos dos beneficiários do seguro DPVAT. Isso porque o STF, ao julgar o RE 631.111-GO (Tribunal Pleno, 
+DJe 30/10/2014), submetido ao rito do art. 543-B do CPC, firmou o entendimento de que Órgão Ministerial tem 
+legitimidade para ajuizar ação civil pública em defesa dos direitos individuais homogêneos dos beneficiários do 
+seguro DPVAT, dado o interesse social qualificado presente na tutela jurisdicional das vítimas de acidente de 
+trânsito beneficiárias pelo DPVAT, bem como as relevantes funções institucionais do MP. Consequentemente, é 
+imperioso o cancelamento da súmula 470 do STJ, a qual veicula entendimento superado por orientação 
+jurisprudencial do STF firmada em recurso extraordinário submetido ao rito do art. 543-B do CPC. REsp 858.056-
+GO, Rel. Min. Marco Buzzi, julgado em 27/5/2015, DJe 5/6/2015. 
+ 
+Tema 471 - Legitimidade do Ministério Público para propor ação civil pública em defesa de interesses de beneficiários do 
+DPVAT 
+● Tese: 
+Com fundamento no art. 127 da Constituição Federal, o Ministério Público está legitimado a promover a tutela 
+coletiva de direitos individuais homogêneos, mesmo de natureza disponível, quando a lesão a tais direitos, 
+visualizada em seu conjunto, em forma coletiva e impessoal, transcender a esfera de interesses puramente 
+particulares, passando a comprometer relevantes interesses sociais. 
+ 
+● RECURSO ESPECIAL. PROCESSO CIVIL. AÇÃO CIVIL PÚBLICA. ILEGITIMIDADE AD CAUSAM. MINISTÉRIO PÚBLICO. 
+ASSOCIAÇÃO DE MORADORES. COBRANÇA DE TAXA. DIREITO INDIVIDUAL HOMOGÊNEO DISPONÍVEL. 
+RELEVÂNCIA SOCIAL. 
+AUSÊNCIA. RECURSO DESPROVIDO. 
+1. O Ministério Público possui legitimidade para promover a tutela coletiva de direitos individuais homogêneos, 
+mesmo que de natureza disponível, desde que o interesse jurídico tutelado possua relevante natureza social. 
+Precedentes. 
+2. No caso dos autos, não há relevância social na ação civil pública, tendo em vista que a controvérsia a respeito 
+da cobrança de taxa por associação de moradores não transcende a esfera de interesse privado, devendo, 
+portanto, ser mantida a extinção do processo por ilegitimidade ad causam da promotoria pública. 
+3. Recurso especial a que se nega provimento. 
+(REsp 1585794/MG, Rel. Ministro ANTONIO CARLOS FERREIRA, QUARTA TURMA, julgado em 28/09/2021, DJe 
+01/10/2021) 
+“in casu, à luz dos elementos de convicção, o que está em jogo é o direito de determinados moradores - no caso, 
+dois interessados representaram ao Ministério Público - sendo certo que o suposto direito, além de não ser 
+indisponível, não possui alcance social. Portanto, se não há relevância social nos direitos individuais homogêneos 
+reclamados, e que no caso, são disponíveis, forçoso concluir pela ilegitimidade do Ministério Público”. 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+Ao tratar da relevância social, o Ministro Herman Benjamin, no julgamento do REsp n. 347.752/SP, enfatizou sua 
+classificação em objetiva, decorrente dos valores e bens protegidos, e subjetiva, em razão da qualidade especial 
+da parte que terá o direito tutelado:  
+Implicações que brotam do fato de que, ao contrário do que se dá nos interesses e direitos difusos, em que a 
+legitimação ministerial é decorrência natural e necessária do discrímen que assim se faça - poderíamos falar aí 
+em legitimação automática ou ipso facto -, nos interesses e direitos individuais homogêneos o Ministério Público 
+só se legitima na presença da relevância social de sua intervenção, que se origina, entre outras causas, na 
+indisponibilidade do substrato de fundo (a dignidade da pessoa humana, a qualidade ambiental, a saúde, a 
+educação, para citar alguns exemplos) ou na massificação do conflito em si mesmo considerado. Naquele caso, 
+trata-se de relevância social objetiva (= do bem jurídico tutelado); neste, de relevância social subjetiva (= dos 
+sujeitos protegidos); num a indisponibilidade leva à relevância social; noutro, o tom social é decorrência do perfil 
+molecular dos conflitos.  
+O art. 127 da Constituição Federal atribui ao Ministério Público, entre outras, a incumbência de defender 
+“interesses sociais”. Não se pode estabelecer sinonímia entre interesses sociais e interesses de entidades públicas, 
+já que em relação a estes há vedação expressa de patrocínio pelos agentes ministeriais (CF, art. 129, IX). Também 
+não se pode estabelecer sinonímia entre interesse social e interesse coletivo de particulares, ainda que 
+decorrentes de lesão coletiva de direitos homogêneos. Direitos individuais disponíveis, ainda que homogêneos, 
+estão, em princípio, excluídos do âmbito da tutela pelo Ministério Público (CF, art. 127).  
+5. No entanto, há certos interesses individuais que, quando visualizados em seu conjunto, em forma coletiva e 
+impessoal, têm a força de transcender a esfera de interesses puramente particulares, passando a representar, 
+mais que a soma de interesses dos respectivos titulares, verdadeiros interesses da comunidade. Nessa 
+perspectiva, a lesão desses interesses individuais acaba não apenas atingindo a esfera jurídica dos titulares do 
+direito individualmente considerados, mas também comprometendo bens, institutos ou valores jurídicos 
+superiores, cuja preservação é cara a uma comunidade maior de pessoas. Em casos tais, a tutela jurisdicional 
+desses direitos se reveste de interesse social qualificado, o que legitima a propositura da ação pelo Ministério 
+Público com base no art. 127 da Constituição Federal. Mesmo nessa hipótese, todavia, a legitimação ativa do 
+Ministério Público se limita à ação civil coletiva destinada a obter sentença genérica sobre o núcleo de 
+homogeneidade dos direitos individuais homogêneos.  
+7. Considerada a natureza e a finalidade do seguro obrigatório DPVAT – Danos Pessoais Causados por Veículos 
+Automotores de Via Terrestre (Lei 6.194/74, alterada pela Lei 8.441/92, Lei 11.482/07 e Lei 11.945/09) -, há 
+interesse social qualificado na tutela coletiva dos direitos individuais homogêneos dos seus titulares, 
+alegadamente lesados de forma semelhante pela Seguradora no pagamento das correspondentes indenizações. 
+A hipótese guarda semelhança com outros direitos individuais homogêneos em relação aos quais - e não obstante 
+sua natureza de direitos divisíveis, disponíveis e com titular determinado ou determinável -, o Supremo Tribunal 
+Federal considerou que sua tutela se revestia de interesse social qualificado, autorizando, por isso mesmo, a 
+iniciativa do Ministério Público de, com base no art. 127 da Constituição, defendê-los em juízo mediante ação 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+coletiva (RE 163.231/SP, AI 637.853 AgR/SP, AI 606.235 AgR/DF, RE 475.010 AgR/RS, RE 328.910 AgR/SP e RE 
+514.023 AgR/RJ).  
+RE 631.111/GO, de relatoria do Min. Teori Zavascki, j. 7.8.14.  
+ 
+O MP como fiscal da ordem jurídica 
+● LACP, Art. 5º, § 1º O Ministério Público, se não intervier no processo como parte, atuará obrigatoriamente como 
+fiscal da lei. 
+● Essa disposição vale para todo o microssistema processual coletivo. O MP intervém em todas as ações coletivas, 
+devendo assumir o polo ativo em caso de abandono ou má-condução do processo, seguindo o princípio da 
+indisponibilidade (disponibilidade regrada).  
+ 
+Litisconsórcio entre ministérios públicos 
+● LACP, art. 5º, § 5.° Admitir-se-á o litisconsórcio facultativo entre os Ministérios Públicos da União, do Distrito 
+Federal e dos Estados na defesa dos interesses e direitos de que cuida esta lei.  
+● Essa é uma previsão difícil de conciliar tanto com o princípio constitucional da unidade do Ministério Público, 
+quanto com o modo como as atribuições ministeriais são distribuídas pela constituição.  
+● Apesar disso, o STJ o admite:  
+ADMINISTRATIVO E PROCESSUAL CIVIL. RECURSO ESPECIAL. AÇÃO CIVIL PÚBLICA. LITISCONSÓRCIO ATIVO 
+FACULTATIVO ENTRE MINISTÉRIO PÚBLICO FEDERAL, ESTADUAL E DO TRABALHO. ARTIGO 5º, § 5º, DA LEI 
+N.7.347/1985. COMUNHÃO DE DIREITOS FEDERAIS, ESTADUAIS E TRABALHISTAS.1. Nos termos do artigo 5º, § 5º, 
+da Lei n. 7.347/1985: "admitir-se-á o litisconsórcio facultativo entre os Ministérios Públicos da União, do Distrito 
+Federal e dos Estados na defesa dos interesses e direitos de que cuida esta lei.".2. À luz do art. 128 da CF/88, o 
+Ministério Público abrange: o Ministério Público da União, composto pelo Ministério Público Federal, o Ministério 
+Público do Trabalho, o Ministério Público Militar e o Ministério Público do Distrito Federal e Territórios; e os 
+Ministérios Públicos dos Estados.3. Assim, o litisconsórcio ativo facultativo entre os ramos do MPU e os MPs dos 
+Estados, em tese, é possível, sempre que as circunstâncias do caso recomendem, para a propositura de ações 
+civis públicas que visem à responsabilidade por danos morais e patrimoniais causados ao meio-ambiente, ao 
+consumidor, a bens e direitos de valor artístico, estético, histórico e paisagístico, à ordem econômica e 
+urbanística, bem como a qualquer outro interesse difuso ou coletivo, inclusive de natureza trabalhista. 
+4. No caso, além de visar o preenchimento de cargos de anestesiologistas, em caráter definitivo, junto ao 
+Complexo Hospitalar Universitário, mediante a disponibilização de vagas pela Administração Federal, e a possível 
+intervenção do CADE, a presente demanda objetiva, também, o restabelecimento da normalidade na prestação 
+de tais serviços no Estado do Rio Grande do Norte, em virtude da prática de graves infrações à ordem econômica, 
+com prejuízo ao consumidor, à livre concorrência, domínio de mercado relevante, aumento arbitrário de preços, 
+exercício abusivo de posição dominante, cartelização e terceirização ilícita de serviço público essencial.5. A tutela 
+dos direitos transindividuais de índole trabalhista encontra-se consubstanciada, no caso em apreço, pelo combate 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+de irregularidades trabalhistas no âmbito da Administração Pública (terceirização ilícita de serviço público), nos 
+termos da Súmula n.331 do TST, em razão da lesão a direitos difusos, que atingem o interesse de trabalhadores 
+e envolve relação fraudulenta entre cooperativa de mão de obra e o Poder Público, além de interesses 
+metaindividuais relativos ao acesso, por concurso público, aos empregos estatais.6. Dessa forma, diante da 
+pluralidade de direitos que a presente demanda visa proteger, quais sejam: direitos à ordem econômica, ao 
+trabalho, à saúde e ao consumidor, é viável o litisconsórcio ativo entre o MPF, MPE e MPT.7. Recurso especial 
+provido.(REsp 1444484/RN, Rel. Ministro BENEDITO GONÇALVES, PRIMEIRA TURMA, julgado em 18/09/2014, DJe 
+29/09/2014) 
+ 
+Obs. o Professor Vitorelli defende que além de um litisconsórcio, essa junção de esforços forma uma coalizão 
+institucional e que atua, inclusive, extrajudicialmente  
+ 
+Por outro lado... 
+● LEI N.7.347/1985, EM VIGOR. IMPOSSIBILIDADE DO LITISCONSÓRCIO NO CASO.1. O Ministério Público tem 
+legitimidade ativa para a propositura de ação  civil  pública  destinada  à  defesa  de  direitos individuais 
+homogêneos  de  consumidores,  ainda  que  disponíveis, pois se está diante  de  legitimação  voltada  à  promoção 
+de valores e objetivos definidos pelo próprio Estado.2.  A  tutela  efetiva  de consumidores possui relevância social 
+que emana da própria Constituição Federal (arts. 5º, XXXII, e 170, V).  A  possibilidade,  em  tese,  de  atuação  do 
+Ministério Público Estadual  e  do Federal em litisconsórcio facultativo não dispensa a conjugação  de  interesses  
+afetos  a cada um, a serem tutelados por meio da ação civil pública. A defesa dos interesses dos consumidores é  
+atribuição  comum  a  ambos  os  órgãos ministeriais, o que torna injustificável  o  litisconsórcio  ante  a  unicidade  
+do Ministério Público,   cuja  atuação  deve  pautar-se  pela  racionalização  dos serviços prestados à comunidade.5. 
+Recurso especial conhecido e parcialmente provido.(REsp 1254428/MG, Rel. Ministro JOÃO OTÁVIO DE 
+NORONHA, TERCEIRA TURMA, julgado em 02/06/2016, DJe 10/06/2016) 
+O Ministério Público Estadual não possui legitimidade para a propositura de ação civil pública objetivando a tutela 
+de bem da União, porquanto é atribuição inserida no âmbito de competência do Ministério Público Federal, 
+submetida ao crivo da Justiça Federal, coadjuvada pela impossibilidade de atuação do Parquet Estadual quer 
+como parte, litisconsorciando-se com o Parquet Federal, quer como custos legis. Precedentes desta Corte: REsp 
+876.936/RJ, Rel.Ministro  Luiz Fux, Primeira Turma, DJe 13/11/2008; REsp 440.002/SE,  Rel. Ministro Teori Albino 
+Zavascki, Primeira Turma, DJ 6/12/2004.2. É que "Na ação civil pública, a legitimação ativa é em regime de 
+substituição processual. Versando sobre direitos transindividuais, com titulares indeterminados, não é possível, 
+em regra, verificar a identidade dos substituídos. Há casos, todavia, em que a tutela de direitos difusos não pode 
+ser promovida sem que, ao mesmo tempo, se promova a tutela de direitos subjetivos de pessoas determinadas e 
+perfeitamente identificáveis. É o que ocorre nas ações civis públicas em defesa do patrimônio público ou da 
+probidade administrativa, cuja sentença condenatória reverte em favor das pessoas titulares do patrimônio 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+lesado. Tais pessoas certamente compõem o rol dos substituídos processuais. Havendo, entre elas, ente federal, 
+fica definida a legitimidade ativa do Ministério Público Federal.  
+Mas outras hipóteses de atribuição do Ministério Público Federal para o ajuizamento de ações civis públicas são 
+configuradas quando, por força do princípio federativo, ficar evidenciado o envolvimento de interesses 
+nitidamente federais, assim considerados em razão dos bens e valores a que se visa tutelar [...]" REsp 440.002/SE, 
+DJ de 6/12/2004 .3. In casu, a ação civil pública objetiva a tutela da  prestação de serviço público de 
+telecomunicações, que está inserido na esfera federal, segundo a dicção do inciso XI do art. 21 da Constituição 
+Federal, evidenciado-se, dessa forma, o envolvimento de interesses nitidamente federais e, consequentemente, 
+legitimando a atuação do Ministério Público Federal na causa.4. Agravo regimental não provido.(AgRg no REsp 
+976.896/RS, Rel. Ministro BENEDITO GONÇALVES, PRIMEIRA TURMA, julgado em 06/10/2009, DJe 15/10/2009) 
+ 
+Conflito de atribuições 
+● Durante anos, o STF entendeu que o conflito de atribuições entre ramos distintos do Ministério Público constituía 
+conflito federativo e deveria ser resolvido pelo próprio STF.  
+● Em 2016, esse entendimento foi modificado e atribui-se ao Procurador-Geral da República essa competência: 
+ACO 924 e ACO 1567. Não há ameaça ao pacto federativo em virtude desse conflito, motivo pelo qual não cabe 
+ao Supremo resolvê-lo.  
+ 
+Mudança de entendimento 
+● No julgamento das PET 489, Pet 5091, Pet 5756, O Plenário do Supremo Tribunal Federal (STF), na sessão virtual 
+finalizada em 15/6, alterou sua jurisprudência e decidiu que cabe ao Conselho Nacional do Ministério Público 
+(CNMP) solucionar conflitos de atribuições entre os diversos ramos dos Ministérios Públicos. Por maioria de votos, 
+prevaleceu entendimento de que o CNMP é o órgão mais adequado para decidir, em razão da previsão 
+constitucional que lhe atribui o controle da legalidade das ações administrativas dos membros e órgãos dos 
+diversos ramos ministeriais, sem ingressar ou ferir a independência funcional. 
+ 
+Bloco 3 
+ 
+II - a defensoria pública 
+● A legitimidade da defensoria pública foi acrescida na LACP em 2007. O problema é que essa legitimidade foi 
+conquistada ao argumento de contribuir para as finalidades institucionais da defensoria, que é a defesa da 
+população pobre, mas, com o apoio da jurisprudência, vem se desgarrando cada vez mais do objetivo inicial: 
+● STF, Tema 607: A Defensoria Pública tem legitimidade para a propositura de ação civil pública que vise a promover 
+a tutela judicial de direitos difusos ou coletivos de que sejam titulares, em tese, pessoas necessitadas. 
+● O  direito  à  educação  legitima  a  propositura  da Ação Civil Pública,  inclusive  pela  Defensoria  Pública, cuja 
+intervenção, na esfera  dos  interesses  e  direitos  individuais homogêneos, não se limita  às  relações  de  consumo  
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+ou  à salvaguarda da criança e do idoso.  Ao  certo,  cabe  à  Defensoria Pública a tutela de qualquer interesse  
+individual  homogêneo,  coletivo stricto sensu ou difuso, pois  sua  legitimidade  ad  causam, no essencial, não se 
+guia pelas características ou perfil do objeto de tutela (= critério objetivo), mas  pela  natureza  ou  status dos 
+sujeitos protegidos, concreta ou abstratamente defendidos, os necessitados (= critério subjetivo).6. Ao se analisar 
+a legitimação ad causam da Defensoria Pública para a  propositura  de  Ação  Civil  Pública  referente  a  interesses 
+e direitos difusos, coletivos stricto sensu ou individuais homogêneos, não  se  há  de  contar  nos dedos o número 
+de sujeitos necessitados concretamente beneficiados. Basta um juízo abstrato, em tese, acerca da  extensão  
+subjetiva  da  prestação jurisdicional, isto é, da sua capacidade  de  favorecer,  mesmo  que  não  exclusivamente, 
+os mais carentes, os hipossuficientes, os desamparados, os hipervulneráveis. (AgInt no REsp 1573481/PE, Rel. 
+Ministro HERMAN BENJAMIN, SEGUNDA TURMA, julgado em 26/04/2016, DJe 27/05/2016) 
+● A pertinência subjetiva da Defensoria Pública para intentar ação civil pública na defesa de interesses 
+transindividuais está atrelada à interpretação do que consiste a expressão "necessitados" (art. 134 da CF) por 
+"insuficiência de recursos" (art. 5º, LXXXIV, da CF).4.  Deve  ser  conferido  ao  termo "necessitados" uma 
+interpretação ampla no campo da ação civil pública para fins de atuação inicial da Defensoria  Pública,  de  modo  
+a  incluir, para além do necessitado econômico  (em  sentido  estrito),  o necessitado organizacional, ou seja,  o  
+indivíduo ou grupo em situação especial de vulnerabilidade existencial. (REsp 1449416/SC, Rel. Ministro RICARDO 
+VILLAS BÔAS CUEVA, TERCEIRA TURMA, julgado em 15/03/2016, DJe 29/03/2016) 
+ 
+Outros legitimados: 
+● III - a União, os Estados, o Distrito Federal e os Municípios;  
+● IV - a autarquia, empresa pública, fundação ou sociedade de economia mista; 
+● Embora não seja comum, é possível o ajuizamento de ACP por pessoa jurídica de direito público ou por empresas 
+estatais, na defesa de seus próprios interesses.  
+● Embora haja polêmica doutrinária no que se refere às pessoas de direito privado, o entendimento tende a dar-
+lhes legitimidade.  
+ 
+legitimidade na improbidade 
+● Art. 17. A ação para a aplicação das sanções de que trata esta Lei será proposta pelo Ministério Público e seguirá 
+o procedimento comum previsto na Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil), salvo o 
+disposto nesta Lei.     (Redação dada pela Lei nº 14.230, de 2021)        (Vide ADIN 7043)    
+§ 4º-A  A ação a que se refere o caput deste artigo deverá ser proposta perante o foro do local onde ocorrer o 
+dano ou da pessoa jurídica prejudicada.    
+§ 14. Sem prejuízo da citação dos réus, a pessoa jurídica interessada será intimada para, caso queira, intervir no 
+processo. (mas em que condição?)     
+§ 16. A qualquer momento, se o magistrado identificar a existência de ilegalidades ou de irregularidades 
+administrativas a serem sanadas sem que estejam presentes todos os requisitos para a imposição das sanções 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+aos agentes incluídos no polo passivo da demanda, poderá, em decisão motivada, converter a ação de 
+improbidade administrativa em ação civil pública, regulada pela Lei nº 7.347, de 24 de julho de 1985.       (Incluído 
+pela Lei nº 14.230, de 2021) 
+§ 17. Da decisão que converter a ação de improbidade em ação civil pública caberá agravo de instrumento.  
+ 
+● Art. 17-B. O Ministério Público poderá, conforme as circunstâncias do caso concreto, celebrar acordo de não 
+persecução civil, desde que dele advenham, ao menos, os seguintes resultados:   
+§ 1º A celebração do acordo a que se refere o caput deste artigo dependerá, cumulativamente:         (Incluído pela 
+Lei nº 14.230, de 2021) 
+I - da oitiva do ente federativo lesado, em momento anterior ou posterior à propositura da ação;         (Incluído 
+pela Lei nº 14.230, de 2021) 
+II - de aprovação, no prazo de até 60 (sessenta) dias, pelo órgão do Ministério Público competente para apreciar 
+as promoções de arquivamento de inquéritos civis, se anterior ao ajuizamento da ação;        (Incluído pela Lei nº 
+14.230, de 2021) 
+III - de homologação judicial, independentemente de o acordo ocorrer antes ou depois do ajuizamento da ação 
+de improbidade administrativa.        (Incluído pela Lei nº 14.230, de 2021) 
+§ 3º Para fins de apuração do valor do dano a ser ressarcido, deverá ser realizada a oitiva do Tribunal de Contas 
+competente, que se manifestará, com indicação dos parâmetros utilizados, no prazo de 90 (noventa) 
+dias.     (Incluído pela Lei nº 14.230, de 2021) 
+ 
+STF, ADI 7043, julgada em 31.8.2022 
+● O Tribunal, por maioria, julgou parcialmente procedentes os pedidos formulados na ação direta para: (a) declarar 
+a inconstitucionalidade parcial, sem redução de texto, do caput e dos §§ 6º-A e 10-C do art. 17, assim como do 
+caput e dos §§ 5º e 7º do art. 17-B, da Lei 8.429/1992, na redação dada pela Lei 14.230/2021, de modo a 
+restabelecer a existência de legitimidade ativa concorrente e disjuntiva entre o Ministério Público e as pessoas 
+jurídicas interessadas para a propositura da ação por ato de improbidade administrativa e para a celebração 
+de acordos de não persecução civil; (b) declarar a inconstitucionalidade parcial, com redução de texto, do § 20 
+do art. 17 da Lei 8.429/1992, incluído pela Lei 14.230/2021, no sentido de que não existe "obrigatoriedade de 
+defesa judicial"; havendo, porém, a possibilidade dos órgãos da Advocacia Pública autorizarem a realização dessa 
+representação judicial, por parte da assessoria jurídica que emitiu o parecer atestando a legalidade prévia 
+ 
+Pertinência temática 
+● A Terceira Turma do Superior Tribunal de Justiça (STJ) deu provimento a recurso do município de Brusque (SC) 
+para determinar o prosseguimento de uma ação civil pública movida contra um banco em razão da cobrança 
+automática de tarifa de renovação cadastral dos servidores públicos municipais. 
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+O entendimento do colegiado é que o município possui legitimidade ativa para tutelar os direitos individuais 
+homogêneos em questão, já que os entes políticos têm o dever-poder de proteção de valores fundamentais (entre 
+os quais a defesa coletiva de consumidores) e que a pertinência temática e a representatividade adequada desses 
+legitimados são presumidas. 
+Segundo a relatora do recurso no STJ, ministra Nancy Andrighi, o traço que caracteriza o interesse individual 
+homogêneo como coletivo é a eventual presença de interesse social qualificado em sua tutela, correspondente à 
+transcendência da esfera de interesses puramente particulares pelo comprometimento de bens, institutos ou 
+valores jurídicos superiores, cuja preservação importa à comunidade como um todo. Tal entendimento, na visão 
+da magistrada, justifica a atuação do município. 
+6. Em relação ao Ministério Público e aos entes políticos, que tem como finalidades institucionais a proteção de 
+valores fundamentais, como a defesa coletiva dos consumidores, não se exige pertinência temática e 
+representatividade adequada. 
+RECURSO ESPECIAL No 1.509.586 – SC, MINISTRA NANCY ANDRIGHI, DJ 18.5.18.  
+● Ponderação: limites. 
+ 
+Posição diversa mais recente 
+● PROCESSUAL. RECURSO ESPECIAL. AÇÃO CIVIL PÚBLICA. LEGITIMIDADE ATIVA AD CAUSAM. ADMINISTRAÇÃO 
+PÚBLICA INDIRETA. FUNDAÇÃO PÚBLICA. REPRESENTATIVIDADE ADEQUADA. NECESSIDADE. RECURSO PROVIDO. 
+1. Da mesma forma que as associações, as pessoas jurídicas da administração pública indireta, para que sejam 
+consideradas parte legítima no ajuizamento de ação civil pública, devem demonstrar, dentre outros, o requisito 
+da pertinência temática entre suas finalidades institucionais e o interesse tutelado na demanda coletiva. 
+2. Recurso especial provido para extinguir o processo sem julgamento de mérito, ante a ausência de legitimidade 
+ativa ad causam da fundação pública. 
+RECURSO ESPECIAL No 1978138 – SP, rel. Min. Antonio Carlos Ferreira, j. 22.3.22 
+Do inteiro teor: “Dessa forma, foi reconhecida a ilegitimidade da Fundação de Proteção e Defesa do Consumidor 
+de São Paulo (Procon/SP) para propor ação civil pública contra reajuste de mensalidade de plano de assistência 
+médica administrado pela Caixa Beneficente dos Funcionários do Banco do Estado de São Paulo (Cabesp), 
+entidade de autogestão que, segundo a jurisprudência, não se submete às normas do Código de Defesa do 
+Consumidor (CDC).   
+"Não há como considerar titular do interesse, na propositura da ação coletiva, pessoa jurídica da administração 
+pública indireta sem nenhum vínculo com a tese jurídica deduzida, cujo objeto litigioso não se encontra entre 
+aqueles a serem protegidos por sua finalidade institucional", apontou o relator do recurso especial da Cabesp, 
+ministro Antonio Carlos Ferreira. 
+ 
+A OAB 
+● Para fins de competência, é considerada federal  
+
+ 
+ 
+20 
+www.g7juridico.com.br 
+● 1. O eg. Supremo Tribunal Federal, no julgamento da ADI 3.026/DF, firmou o entendimento de ser a Ordem dos 
+Advogados do Brasil - OAB uma entidade sui generis, constituindo "serviço público independente", não sendo 
+autarquia federal e nem integrando a Administração Pública Federal. 
+2. As conclusões da Corte Suprema no julgamento da referida ADI não afetaram a consolidada jurisprudência do 
+Superior Tribunal de Justiça preconizando que a presença na lide da OAB e de seus órgãos ou entidades vinculadas 
+atrai a competência da Justiça Federal, nos moldes do art. 109, I, da Constituição da República, pois o serviço 
+público independente tem natureza federal. 
+3. A jurisprudência desta Corte, levando em conta a jurisdição do STJ sobre as Justiças Comuns federal e estadual, 
+assim como os influxos dos princípios da celeridade e da economia processual, autorizam em sede de conflito de 
+competência a anulação da sentença proferida pelo juízo incompetente, possibilitando a imediata remessa dos 
+autos ao juízo competente. 
+4. Conflito de competência conhecido para declarar a competência da Justiça Federal, com anulação da sentença 
+do Juízo estadual. 
+(CC 169.055/CE, Rel. Ministro RAUL ARAÚJO, SEGUNDA SEÇÃO, julgado em 09/03/2022, DJe 14/03/2022 
+ 
+Legitimação ente privado: 
+● LACP, art. Art. 5o  Têm legitimidade para propor a ação principal e a ação cautelar:  
+V - a associação que, concomitantemente:  
+a) esteja constituída há pelo menos 1 (um) ano nos termos da lei civil;  
+b) inclua, entre suas finalidades institucionais, a proteção ao patrimônio público e social, ao meio ambiente, ao 
+consumidor, à ordem econômica, à livre concorrência, aos direitos de grupos raciais, étnicos ou religiosos ou ao 
+patrimônio artístico, estético, histórico, turístico e paisagístico.   
+§ 2º Fica facultado ao Poder Público e a outras associações legitimadas nos termos deste artigo habilitar-se como 
+litisconsortes de qualquer das partes. 
+§ 4.° O requisito da pré-constituição poderá ser dispensado pelo juiz, quando haja manifesto interesse social 
+evidenciado pela dimensão ou característica do dano, ou pela relevância do bem jurídico a ser protegido. 
+ 
+● É dispensável o requisito temporal (pré-constituição há mais de um ano) para associação ajuizar ação civil 
+pública quando o bem jurídico tutelado for a prestação de informações ao consumidor sobre a existência de 
+glúten em alimentos. Com efeito, atualmente se admite que as ações coletivas, quando propostas por 
+uma associação, longa manus da coletividade, pressupõem uma legitimação prévia, oriunda do fim institucional 
+relativo à tutela de interesses difusos (meio ambiente, saúde pública, consumidor, dentre outros), cujos interesses 
+dos seus associados podem se sobrepor ao requisito da constituição temporal, formalidade superável em virtude 
+da dimensão do dano ou relevância do bem jurídico a ser protegido e cuja defesa coletiva é ínsita à própria razão 
+de ser da requerente. REsp 1.600.172-GO, Rel. Min. Herman Benjamin, julgado em 15/9/2016, DJe 11/10/2016. 
+ 
+
+ 
+ 
+21 
+www.g7juridico.com.br 
+● As associações têm legitimidade ativa para propor Ação Civil Pública visando à proteção de direitos e interesses 
+difusos, coletivos e individuais homogêneos, como substituta processual - legitimação extraordinária, mesmo que 
+não se trate de relação de consumo (REsp. 667.939/SC, Rel. Min.  ELIANA CALMON, DJU 13.8.2007). 
+ 
+Polêmicas 
+● Há 3 importantes polêmicas na atuação das associações no processo coletivo:  
+1) Associação X Sindicato 
+2) Associação enquanto substituta processual e enquanto representante processual 
+3) Associação em ação pelo procedimento comum, em favor de seus associados e em MS coletivo 
+ 
+Associação X Sindicato 
+● Art. 5º, XXI - as entidades associativas, quando expressamente autorizadas, têm legitimidade para representar 
+seus filiados judicial ou extrajudicialmente; 
+● Art. 8º, III - ao sindicato cabe a defesa dos direitos e interesses coletivos ou individuais da categoria, inclusive em 
+questões judiciais ou administrativas; 
+● A tese dos bancos e entidades públicas contra a atuação das associações: art. 5º XXI restringe a atuação no 
+processo coletivo – necessidade de autorização dos filiados + impacto do processo restrito aos filiados 
+● A antítese (favorável a atuação): o art. 5º se refere a representação processual, que não é processo coletivo 
+(diferente de substituição processual, que é processo coletivo) 
+● Representação processual: demandar em nome alheio, direito alheio  
+● Substituição processual: demandar em nome próprio, direito alheio (ex. sindicatos) 
+● O STJ, através de sua Corte Especial, pacificou o entendimento de que  o  sindicato, como substituto processual, 
+tem legitimidade para defender judicialmente interesses coletivos e interesses individuais homogêneos  da 
+categoria que representa, apesar de os interesses não se enquadrarem na proteção do Código de Defesa do 
+Consumidor. Precedente:   EREsp   1.322.166/PR,  Rel.  Ministro  Mauro  Campbell Marques, Corte Especial, DJe 
+23/3/2015. 
+● Tratando do modo de autorização   STF, tema 82: RE 573232 - I - A previsão estatutária genérica não é suficiente 
+para legitimar a atuação, em Juízo, de associações na defesa de direitos dos filiados, sendo indispensável 
+autorização expressa, ainda que deliberada em assembleia, nos termos do artigo 5º, inciso XXI, da Constituição 
+Federal; II - As balizas subjetivas do título judicial, formalizado em ação proposta por associação, são definidas 
+pela representação no processo de conhecimento, limitada a execução aos associados apontados na inicial.   
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+22 
+www.g7juridico.com.br 
+ 
+Bloco 4  
+ 
+● Limite do alcance da coisa julgada   STF - TESE DO PROCESSO COLETIVO: TEMA 499 
+fixou a seguinte tese:  
+"A eficácia subjetiva da coisa julgada formada a partir de ação coletiva, de rito ordinário, ajuizada por associação 
+civil na defesa de interesses dos associados, somente alcança os filiados, residentes no âmbito da jurisdição do 
+órgão julgador, que o fossem em momento anterior ou até a data da propositura da demanda, constantes da 
+relação jurídica juntada à inicial do processo de conhecimento". 
+RE 612043/PR, rel. Min. Marco Aurélio, julgamento em 4.5.2017. (RE-612043) 
+ 
+● A diferença de redação tem levado ao seguinte entendimento: 
+O STJ assentou: ”No julgamento do RE 573.232/SC, cujo acórdão o eminente Ministro MARCO AURÉLIO foi 
+designado redator, julgamento esse adotado em regime de geral repercussão, ficou assentando que a atuação 
+judicial de entidades associativas, contrariamente ao que se dá com relação a Sindicatos, depende da prévia 
+autorização dos seus participantes, a teor do art. 5º., XXI da Carta Magna.8.   Assim, a mudança de entendimento 
+firmada em tal julgado limita-se a necessidade de autorização expressa no momento de propositura da ação, não 
+alterando a compreensão de que as Associação tem legitimidade para defender judicialmente os interesses 
+coletivos de seus associados”. (EDcl no REsp 949.494/RJ, Rel. Ministro NAPOLEÃO NUNES MAIA FILHO, PRIMEIRA 
+TURMA, julgado em 25/10/2016, DJe 14/11/2016) 
+ 
+O STJ aplicando os precedentes do STF 
+● Como se percebe do julgado anterior, o STJ interpretou mal esses dois precedentes vinculantes do STF, aplicando-
+os ao processo coletivo, quando, em verdade, eles só valem quando a associação atua pleiteando direitos 
+individuais de seus associados, em nome e em benefício específico deles.  
+● O STF, julgando os ED no tema 499, afirmou: “Por fim, cumpre prestar esclarecimento quanto ao alcance da tese, 
+a qual se mostra restrita às ações coletivas de rito ordinário. O que articulado no tocante às ações civis públicas 
+foi enfrentado quando do julgamento do extraordinário. Salientei a distinção no voto. Atentem para os debates 
+constantes das páginas 119 a 121 do acórdão formalizado (...) ‘O que não julgamos foi a problemática da ação 
+civil pública. Por isso, não devemos inserir, na tese, algo a respeito. A tese que propus é alusiva à ação coletiva de 
+rito ordinário. A ação civil pública tem rito todo próprio”. 
+ 
+Os múltiplos papéis das associações 
+● Isso significa que as associações atuam, de acordo com o STF, em dois papéis distintos:  
+
+ 
+ 
+23 
+www.g7juridico.com.br 
+1) Como representante processual, demandando em nome alheio (de seus associados) direito alheio: submetem-
+se às restrições de autorização prévia em assembleia e alcance da decisão limitado aos filiados que já tinham essa 
+condição no momento do ajuizamento.  
+ 
+2) Como legitimada coletiva (substituta processual), demandando em nome próprio (mediante autorização da 
+LACP, não dos associados), direito alheio (difuso, coletivo e individual homogêneo): não se aplicam ambos os 
+temas 
+Associação não tem legitimidade ativa para defender os interesses dos associados que vierem a se agregar 
+somente após o ajuizamento da ação de conhecimento. Por ocasião do julgamento do RE 573.232-SC (Tribunal 
+Pleno, DJe 19/9/2014), sob o regime do art. 543-B, do CPC/1973, o STF decidiu que as "balizas subjetivas do título 
+judicial, formalizado em ação proposta por associação, é definida pela representação no processo de 
+conhecimento, presente a autorização expressa dos associados e a lista destes juntada à inicial". Registre-se, por 
+oportuno, que não se desconhece a existência de precedentes do STF, posteriores ao entendimento proferido no 
+RE 573.232-SC, que reconhecem a ausência de repercussão geral do debate acerca da ilegitimidade ativa de 
+servidores e trabalhadores para executar sentença condenatória, quando há previsão expressa no título executivo 
+judicial de extensão dos efeitos da decisão a toda a categoria (ARE 901.963-SC, Tribunal Pleno, DJe 16/9/2015).  
+Todavia, esses julgados não têm aplicabilidade ao caso em apreço. Primeiro, porque o presente processo cuida 
+de ação ordinária (fase de conhecimento) proposta por associação em nome de atuais e futuros associados e não 
+de execução individual de sentença proferida em ação civil pública. REsp 1.468.734-SP, Rel. Min. Humberto 
+Martins, julgado em 1º/3/2016, DJe 15/3/2016. 
+ 
+Terceira polêmica   Associação em ação pelo procedimento comum, em favor de seus associados e em MS coletivo: 
+ 
+3) Se as associações impetrarem mandado de segurança coletivo, também não se aplicam as restrições dos temas 
+82 e 499: “Está bem delimitado e evidenciado no referido acórdão do STF que a tese relativa à limitação territorial 
+dos efeitos da decisão coletiva diz respeito apenas às Ações Coletivas de rito ordinário, ajuizadas por associação 
+civil, que agem em representação processual, não se estendendo tal entendimento aos sindicatos, que agem na 
+condição de substitutos processuais, nem a outras espécies de Ações Coletivas, como, por exemplo, o Mandado 
+de Segurança Coletivo. 
+REsp 1746416/PR, Rel. Ministro HERMAN BENJAMIN, SEGUNDA TURMA, julgado em 16/08/2018, DJe 13/11/2018 
+Isso está baseado na literalidade do art. 5º, LXX - o mandado de segurança coletivo pode ser impetrado por:  
+a) partido político com representação no Congresso Nacional; 
+b) organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo 
+menos um ano, em defesa dos interesses de seus membros ou associados; 
+ 
+
+ 
+ 
+24 
+www.g7juridico.com.br 
+● A Segunda Turma do Superior Tribunal de Justiça (STJ) confirmou a um bombeiro militar o direito de executar a 
+sentença proferida em mandado de segurança coletivo da Associação de Oficiais Militares Estaduais do Rio de 
+Janeiro (AME/RJ), por entender que o fato de não fazer parte da associação impetrante no momento da 
+propositura da ação não lhe retira a legitimidade para pleitear o cumprimento individual do que foi decidido. O 
+ministro Mauro Campbell Marques afirmou que a jurisprudência do STJ considera o mandado de segurança 
+coletivo uma hipótese de substituição processual, por meio da qual o impetrante – no caso, a associação – atua 
+em nome próprio defendendo direito alheio, pertencente aos associados ou a parte deles, sendo desnecessário 
+para a impetração apresentar autorização dos substituídos ou mesmo a lista com seus nomes.      
+"Por tal razão, os efeitos da decisão proferida em mandado de segurança coletivo beneficiam todos os associados, 
+ou parte deles cuja situação jurídica seja idêntica àquela tratada no decisum, sendo irrelevante se a filiação 
+ocorreu após a impetração", resumiu o ministro. 
+O magistrado refutou a pretensão da União de aplicar ao caso o entendimento do STF no Recurso Extraordinário 
+612.043, segundo o qual a data do ajuizamento da ação coletiva é o momento em que deve ser apresentada a 
+autorização do associado e comprovada a sua filiação, sob pena de não poder executar a sentença depois. 
+Segundo o relator, o precedente do STF trata de representação processual, situação diversa da substituição. 
+"No presente caso, o processo originário é um mandado de segurança coletivo impetrado por associação, 
+hipótese de substituição processual (inciso LXX do artigo 5º da Constituição Federal), situação diversa da tratada 
+no RE 612.043 (representação processual), razão pela qual referido entendimento não incide na espécie", 
+explicou Campbell. REsp 1.841.604 
+A ausência do nome do interessado na relação de filiados apresentada pela associação ao ingressar com mandado 
+de segurança coletivo não constitui impedimento para a execução individual do título executivo. A decisão é da 
+Primeira Turma do Superior Tribunal de Justiça (STJ), firmada em análise de recurso que discutia a necessidade 
+da lista nominal dos associados em mandado de segurança coletivo ajuizado pela Federação Nacional das 
+Associações de Aposentados e Pensionistas da Caixa Econômica Federal (Fenacef), na qualidade de substituta 
+processual, bem como o alcance da sentença judicial. O ministro Gurgel de Faria apontou que o artigo 5º, inciso 
+LXX, alínea “b”, da Constituição Federal dispõe que o mandado de segurança coletivo pode ser impetrado por 
+organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos 
+um ano, em defesa dos interesses de seus membros ou associados. 
+Com base na previsão constitucional, afirmou o ministro, o Supremo Tribunal Federal editou a Súmula 629, que 
+estabelece que a impetração de mandado de segurança coletivo por entidade de classe em favor dos associados 
+independe da autorização destes. Nesse sentido, o relator entendeu não se aplicar ao mandado de segurança 
+coletivo a exigência prevista pelo artigo 2º-A da Lei 9.494/97. 
+“O fato de algum exequente não constar da relação de filiados apresentada pela Fenacef no mandamuscoletivo 
+ou não ser aposentado ou pensionista na data da impetração do mandado de segurança ou de sua sentença não 
+é óbice para a execução individual do título executivo”, afirmou o ministro. 
+AREsp 1.126.330 
+
+ 
+ 
+25 
+www.g7juridico.com.br 
+ 
+● 1. Constatada a inaplicabilidade do entendimento adotado pelo STF à hipótese dos autos, tal como 
+posteriormente esclarecido pela própria Excelsa Corte, é de se reconhecer, pois, a insubsistência da premissa 
+levada a efeito pelo acórdão embargado, assim como a fundamentação ali deduzida, a ensejar, uma vez superado 
+o erro de premissa, o rejulgamento do recurso. 
+2. Não se aplica ao caso vertente o entendimento sedimentado pelo STF no RE n. 573.232/SC e no RE n. 
+612.043/PR, pois a tese firmada nos referidos precedentes vinculantes não se aplica às ações coletivas de 
+consumo ou quaisquer outras demandas que versem sobre direitos individuais homogêneos. Ademais, a 
+Suprema Corte acolheu os embargos de declaração no RE n. 612.043/PR para esclarecer que o entendimento 
+nele firmado alcança tão somente as ações coletivas submetidas ao rito ordinário. 
+3. O microssistema de defesa dos interesses coletivos privilegia o aproveitamento do processo coletivo, 
+possibilitando a sucessão da parte autora pelo Ministério Público ou por algum outro colegitimado, mormente 
+em decorrência da importância dos interesses envolvidos em demandas coletivas. 
+4. Embargos de declaração acolhidos, com efeitos infringentes, para julgar improvido o recurso especial 
+interposto pela parte adversa. 
+(EDcl no REsp 1405697/MG, Rel. Ministro MARCO AURÉLIO BELLIZZE, TERCEIRA TURMA, julgado em 10/09/2019, 
+DJe 17/09/2019) 
+ 
+Pertinência temática 
+● 6.   Como   bem  observado  pelo  Ministério  Público  Federal,  "as associações,  assim  como  as  entidades 
+sindicais, têm legitimidade ativa  ad  causam  para defender, em juízo, os direitos coletivos ou individuais  
+homogêneos  da  categoria que representam, hipótese que não  se  verifica  nos  autos,  tendo  em  vista  que  as 
+Instruções Normativas da RFB atacadas pela inicial, IN 1.420/2013 e 1.422/2013, que   dispõem  sobre  a  
+escrituração  contábil  digital  e  fiscal, respectivamente,  afetam as pessoas jurídicas identificadas naquelas INs,   
+e   não   os  direitos  dos  profissionais  de  contabilidade representados  pela  Recorrente,  razão  do  
+reconhecimento  de  sua ilegitimidade ativa".7. Recurso especial não provido.(REsp 1572169/RS, Rel. Ministro 
+MAURO CAMPBELL MARQUES, SEGUNDA TURMA, julgado em 09/08/2016, DJe 19/08/2016) 
+ 
+Necessidade de constituição adequada 
+● Independentemente da discussão acerca do momento em que surge a personalidade jurídica do sindicato, a 
+legitimação ativa da entidade para atuar como substituta processual no mandado de segurança coletivo 
+pressupõe que ela esteja regularmente constituída e em funcionamento, o que não se admite quando não há o 
+registro no Ministério do Trabalho e, mais ainda, quando não se obedece ao princípio da unicidade sindical. 
+Precedentes do STF e do STJ.2. Na espécie, o registro da entidade no Ministério do Trabalho foi indeferido pela 
+autoridade competente, ante a existência de outra organização sindical representativa da categoria na mesma 
+base territorial. A decisão administrativa foi ratificada judicialmente nos autos de mandado de segurança 
+
+ 
+ 
+26 
+www.g7juridico.com.br 
+transitado em julgado.3. Recurso ordinário em mandado de segurança não provido.(RMS 41.881/MS, Rel. 
+Ministro CASTRO MEIRA, SEGUNDA TURMA, julgado em 18/06/2013, DJe 28/06/2013) 
+ 
+STJ, tema 948, REsp 1438263/SP, rel. Min. RAUL ARAÚJO, j. 28/04/2021 
+● Tese firmada: Em ação civil pública proposta por Associação, na condição de substituta processual de 
+consumidores, possuem legitimidade para a liquidação e execução da sentença todos os beneficiados pela 
+procedência do pedido, independentemente de serem filiados à Associação promovente. 
+Além disso, nessa condição, a associação também não precisa de autorização assemblear: “Não se aplica ao caso 
+vertente o entendimento sedimentado pelo STF no RE n. 573.232/SC e no RE n. 612.043/PR, pois a tese firmada 
+nos referidos precedentes vinculantes não se aplica às ações coletivas de consumo ou quaisquer outras demandas 
+que versem sobre direitos individuais homogêneos. Ademais, a Suprema Corte acolheu os embargos de 
+declaração no RE n. 612.043/PR para esclarecer que o entendimento nele firmado alcança tão somente as ações 
+coletivas submetidas ao rito ordinário. 
+2. O microssistema de defesa dos interesses coletivos privilegia o aproveitamento do processo coletivo, 
+possibilitando a sucessão da parte ilegítima pelo Ministério Público ou por algum outro colegitimado, mormente 
+em decorrência da importância dos interesses envolvidos em demandas coletivas. 
+3. Agravo interno desprovido. 
+(AgInt no REsp 1719820/MG, Rel. Ministro MARCO AURÉLIO BELLIZZE, TERCEIRA TURMA, julgado em 15/04/2019, 
+DJe 23/04/2019) 
+ 
+Resumo: papel das associações no processo coletivo 
+ 
+ 
+ 
+ 
+
+ 
+ 
+27 
+www.g7juridico.com.br 
+ 
+Consolidação no STJ 
+● RECURSO ESPECIAL. PROCESSO CIVIL COLETIVO. LEGITIMIDADE ATIVA DAS ASSOCIAÇÕES. ATUAÇÃO COMO 
+REPRESENTANTE E SUBSTITUTA PROCESSUAL. RE n. 573.232/SC. AÇÃO COLETIVA ORDINÁRIA. REPRESENTAÇÃO. 
+NECESSIDADE DE AUTORIZAÇÃO ESPECÍFICA. AÇÃO CIVIL PÚBLICA. DIREITOS INDIVIDUAIS HOMOGÊNEOS. 
+SUBSTITUIÇÃO PROCESSUAL. DESNECESSIDADE DE AUTORIZAÇÃO NOMINAL. TARIFA POR LIQUIDAÇÃO 
+ANTECIPADA. POSSIBILIDADE DA COBRANÇA ATÉ 10/12/2007, COM INFORMAÇÃO EXPRESSA. VERIFICAÇÃO EM 
+LIQUIDAÇÃO. 
+1. No processo civil, em regra, a parte legítima para a propositura da ação é o titular do direito material, objeto 
+da lide. 
+Excepcionalmente, o ordenamento jurídico confere legitimidade a sujeito diferente (legitimação extraordinária), 
+que defenderá em nome próprio interesse de outrem, na forma de substituição ou representação processual. 
+2. Há substituição processual quando alguém é legitimado a pleitear em juízo, em nome próprio, defendendo 
+interesse alheio, de que o seu seja dependente. Não se confunde, pois, a substituição processual com a 
+representação, uma vez que nesta o representante age em nome do representado e na substituição, ainda que 
+defenda interesse alheio, não tem sua conduta vinculada, necessariamente, ao titular do interesse, ele atua no 
+processo com independência. 
+3. A atuação das associações em processos coletivos pode ser de duas maneiras: na ação coletiva ordinária, como 
+representante processual, com base no art. 5º, XXI, da CF/1988; e na ação civil pública, como substituta 
+processual, nos termos do Código de Defesa do Consumidor e da Lei da Ação Civil Pública. Como representante, 
+o ente atua em nome e no interesse dos associados, de modo que há necessidade de apresentar autorização 
+prévia para essa atuação, ficando os efeitos da sentença circunscritos aos representados. Na substituição 
+processual, há defesa dos interesses comuns do grupo de substituídos, não havendo, portanto, necessidade de 
+autorização expressa e pontual dos seus membros para a sua atuação em juízo. 
+4. No caso dos autos, a associação ajuizou ação civil pública para defesa dos consumidores em face da instituição 
+bancária, sendo o objeto de tutela direito individual homogêneo, que decorre de origem comum (art. 81, 
+parágrafo único, III, do CDC), com titular identificável e objeto divisível. 
+5. O STF, no julgamento do RE n. 573.232/SC, fixou a tese segundo a qual é necessária a apresentação de ata de 
+assembleia específica, com autorização dos associados para o ajuizamento da ação, ou autorização individual para 
+esse fim, sempre que a associação, em prol dos interesses de seus associados, atuar na qualidade de 
+representante processual. Aqui, a atuação das associações se deu na qualidade de representantes, em ação 
+coletiva de rito ordinário. 
+6. Inaplicável à hipótese a tese firmada pelo STF, pois, como dito, a Suprema Corte tratou, naquele julgamento, 
+exclusivamente das ações coletivas ajuizadas, sob o rito ordinário, por associação quando atua como 
+representante processual dos associados, segundo a regra prevista no art. art. 5º, XXI, da CF, hipótese em que se 
+
+ 
+ 
+28 
+www.g7juridico.com.br 
+faz necessária, para a propositura da ação coletiva, a apresentação de procuração específica dos associados, ou 
+concedida pela Assembleia Geral convocada para esse fim, bem como lista nominal dos associados representados. 
+7. Na presente demanda, a atuação da entidade autora deu-se, de forma inequívoca, no campo da substituição 
+processual, sendo desnecessária a apresentação nominal do rol de seus filiados para ajuizamento da ação. 
+8. Nesses termos, tem-se que as associações instituídas na forma do art. 82, IV, do CDC estão legitimadas para 
+propositura de ação civil pública em defesa de interesses individuais homogêneos, não necessitando para tanto 
+de autorização dos associados. Por se tratar do regime de substituição processual, a autorização para a defesa do 
+interesse coletivo em sentido amplo é estabelecida na definição dos objetivos institucionais, no próprio ato de 
+criação da associação, não sendo necessária nova autorização ou deliberação assemblear. 
+9. A cobrança da tarifa por quitação (ou liquidação) antecipada de contrato de financiamento é permitida para as 
+antecipações realizadas antes de 10/12/2007, desde que constante informação clara e adequada no instrumento 
+contratual (Res. CMN n. 2.303/96 e n. 3.516/2007), circunstância que deverá ser comprovada na fase de 
+liquidação, particularmente por cada consumidor exequente. Desde 10/12/2007, a cobrança da tarifa é 
+expressamente proibida. 
+10. Recurso especial parcialmente provido. 
+(REsp 1325857/RS, Rel. Ministro LUIS FELIPE SALOMÃO, SEGUNDA SEÇÃO, julgado em 30/11/2021, DJe 
+01/02/2022) 
+ 
+Obs. Questiona-se: por que uma associação escolheria ser representante processual de seus afiliados se ela pode 
+ser substituta processual de todos? R- Ao atuar da primeira forma, busca-se atrair afiliados (não oferece de graça, 
+ou seja, a litigância será para os que pagam contribuições associativas)  
+ 
+Atuação dos sindicatos 
+● Tese de repercussão geral 823 do STF: “Os sindicatos possuem ampla legitimidade extraordinária para defender 
+em juízo os direitos e interesses coletivos ou individuais dos integrantes da categoria que representam, inclusive 
+nas liquidações e execuções de sentença, independentemente de autorização dos substituídos.” 
+● Recurso Extraordinário (RE) 883642: Reconhecida a natureza constitucional da discussão em tela e sua 
+transcendência, observo que a matéria – alcance da legitimidade dos sindicatos para defender em juízo os direitos 
+e interesses coletivos ou individuais dos integrantes da categoria – está assentada nesta Corte no sentido da 
+ampla legitimidade dos sindicatos para atuar como substitutos processuais, abrangendo inclusive a liquidação e 
+a execução de sentença, independentemente de autorização dos substituídos. (...) Essa legitimidade 
+extraordinária é ampla, abrangendo a liquidação e a execução dos créditos reconhecidos aos trabalhadores. Por 
+se tratar de típica hipótese de substituição processual, é desnecessária qualquer autorização dos substituídos. 
+ 
+ 
+ 
+
+ 
+ 
+29 
+www.g7juridico.com.br 
+E os de outro Estado/categoria? 
+STJ, tema 1130, REsp 1966058/AL , julgado em 11/10/2024, rel. Min. Afrânio Vilela 
+Questão - Definir se a eficácia do título judicial de ação coletiva promovida por sindicato de âmbito estadual está 
+restrita aos integrantes da respectiva categoria profissional (filiados ou não) lotados ou em exercício na base 
+territorial da entidade sindical autora. 
+Decisão: “Em razão da norma contida no art. 8º, III, da Constituição Federal, é firme o entendimento de que os 
+sindicatos são substitutos processuais de toda a categoria, estando legitimados a defender em juízo os interesses 
+da classe correspondente. Nessa medida, e nos termos da Súmula 629/STF, não é necessária a autorização 
+expressa do sindicalizado para propositura de qualquer ação, ou para se beneficiar dos efeitos de eventual 
+decisão. 3. É prescindível a filiação do servidor para se beneficiar do título judicial decorrente de ação coletiva 
+promovida pelo sindicato de sua categoria. A legitimidade ativa para promover o cumprimento individual da 
+sentença é questão processual a ser aferida também com relação à substituição realizada pelo sindicato. 4. Em 
+virtude dos princípios da unicidade, da territorialidade e da especificidade, a substituição processual deve 
+abranger os membros da categoria situados em cada base territorial, conforme registro sindical. 5. Os efeitos de 
+uma decisão judicial abrangida pela autoridade da coisa julgada e proferida no bojo de uma ação coletiva teria 
+como beneficiários os integrantes da respectiva categoria profissional (filiados ou não). Apenas haveria a 
+possibilidade de efeitos nacionais da ação coletiva em se tratando de entidade sindical com representação 
+nacional, em que a própria base territorial seja toda a extensão do território nacional. 
+Tese jurídica firmada: "A eficácia do título judicial resultante de ação coletiva promovida por sindicato de âmbito 
+estadual está restrita aos integrantes da categoria profissional, filiados ou não, com domicílio necessário (art. 76, 
+parágrafo único, do Código Civil) na base territorial da entidade sindical autora e àqueles em exercício provisório 
+ou em missão em outra localidade." 
+ 
+MS coletivo 
+● - A coisa julgada formada no Mandado de Segurança Coletivo 2005.51.01.016159-0 (impetrado pela Associação 
+de Oficiais Militares do Estado do Rio de Janeiro - AME/RJ, enquanto substituta processual) beneficia os militares 
+e respectivos pensionistas do antigo Distrito Federal, integrantes da categoria substituída - oficiais, 
+independentemente de terem constado da lista apresentada no momento do ajuizamento do mandamus ou de 
+serem filiados à associação impetrante – REsp 1865563/RJ, julgado em 21/10/2021, Tema 1056 STJ 
+ 
+STF, tema 1119 
+● É desnecessária a autorização expressa dos associados, a relação nominal destes, bem como a comprovação de 
+filiação prévia, para a cobrança de valores pretéritos de título judicial decorrente de mandado de segurança 
+coletivo impetrado por entidade associativa de caráter civil. 
+ 
+
+ 
+ 
+30 
+www.g7juridico.com.br 
+Obs. ainda sobre o MS coletivo: embora não caiba ACP tributária, a jurisprudência admite MS coletivo em matéria 
+tributária 
+Obs.2.: o MSC também interrompe a prescrição (no mesmo sentido da ACP) 
+ 
+ 
+Bloco 5 
+ 
+Tema: Outros aspectos sobre a legitimação 
+  
+O problema da representatividade adequada 
+● Posições doutrinárias:  
+- Legitimação (Representação adequada) ope legis: o legislador selecionou os representantes adequados.  
+- Legitimação (representatividade adequada) ope judicis: o juiz poderia avaliar, casuisticamente, se o 
+representante é adequado ou não.  
+Obs. nessa última: há quem defenda sua aplicação apenas para as associações e há outra corrente que defende 
+que deve ser aplicada para todos os legitimados. Como se nota abaixo, o STJ tem se posicionado no sentido da 
+aplicação apenas para as associações.  
+ 
+DIREITO PROCESSUAL CIVIL. AGRAVO INTERNO. RECURSO ESPECIAL. AÇÃO CIVIL PÚBLICA. ASSOCIAÇÃO. 
+PERTINÊNCIA TEMÁTICA. FINS ESTATUTÁRIOS GENÉRICOS. ILEGITIMIDADE ATIVA. AGRAVO NÃO PROVIDO. 
+1. Agravo interno interposto de decisão monocrática que manteve a extinção de ação civil pública sem resolução 
+de mérito, por ausência de pertinência temática entre os fins estatutários da associação autora e a defesa de 
+consumidores. 
+2. A pertinência temática é requisito essencial para a legitimidade ativa de associações em ações civis públicas, 
+conforme jurisprudência do STJ. 
+3. A amplitude excessiva dos fins estatutários da associação inviabiliza a representatividade adequada, conforme 
+entendimento consolidado na jurisprudência, e, assim, justifica a extinção do processo por ilegitimidade ativa. 
+4. Agravo interno a que se nega provimento. 
+(AgInt nos EDcl no REsp n. 1.810.453/DF, relator Ministro Paulo Sérgio Domingues, Primeira Turma, julgado em 
+12/8/2025, DJEN de 15/8/2025.) 
+ 
+PROCESSUAL CIVIL E DIREITO DO CONSUMIDOR. AGRAVO INTERNO NO RECURSO ESPECIAL. AÇÃO CIVIL PÚBLICA. 
+NEGATIVA DE PRESTAÇÃO JURISDICIONAL. NÃO OCORRÊNCIA. LEGITIMIDADE ATIVA. MUNICÍPIO. PERTINÊNCIA 
+TEMÁTICA. DANO DE ÂMBITO REGIONAL. INEXISTÊNCIA. COMPETÊNCIA ABSOLUTA. LOCAL DO DANO (CDC, ART. 
+93, I). AGRAVO INTERNO PARCIALMENTE PROVIDO. 
+1. Não há violação dos arts. 489 e 1.022 do CPC/2015 quando o Tribunal de origem aprecia a controvérsia em sua 
+inteireza e de forma fundamentada, porém em desconformidade com os interesses da parte. 
+
+ 
+ 
+31 
+www.g7juridico.com.br 
+2. "Em relação ao Ministério Público e aos entes políticos, que tem como finalidades institucionais a proteção de 
+valores fundamentais, como a defesa coletiva dos consumidores, não se exige pertinência temática e 
+representatividade adequada" (REsp 1.509.586/SC, Relatora Ministra NANCY ANDRIGHI, Terceira Turma, julgado 
+em 15/5/2018, DJe de 18/5/2018). 
+3. "Nos termos dos artigos 93, I, do CDC e 2º da Lei nº 7.347/1985, é assente perante este Superior Tribunal de 
+Justiça que a competência para processamento e julgamento da ação civil pública por danos locais é 
+absoluta/funcional, no foro do próprio lugar do dano" (AgInt no REsp 1.625.700/AC, Relatora Ministra MARIA 
+ISABEL GALLOTTI, QUARTA TURMA, julgado em 7/12/2020, DJe de 11/12/2020). 
+4. Agravo interno a que se dá parcial provimento, para reconhecer a competência do foro da comarca de 
+Umuarama/PR para o julgamento do feito. 
+(AgInt no REsp n. 1.684.878/PR, relator Ministro Raul Araújo, Quarta Turma, julgado em 9/9/2024, DJe de 
+13/9/2024.) 
+ 
+● Gidi defende a necessidade de uma fase de certificação da ação coletiva, que, para Didier, ocorreria na fase de 
+saneamento do processo (art. 357, CPC), bem como da verificação, em cada caso, da representatividade 
+adequada. 
+● Obs. o professor Vitorelli critica essa posição da necessidade de uma representatividade adequada por dois 
+motivos: 
+- Não há indícios de uma atuação ruim no processo coletivo no Brasil, até o momento. Portanto, não há motivo 
+para que haja essa necessidade  
+- Risco de implementar debates de cunho meramente processual no âmbito do processo coletivo. Além de citar 
+a questão, já citada, sobre o interesse do réu em levantar tal debate  
+- Por fim, destaca-se que o papel de fiscalizar essa legitimidade do MP (fiscal de ordem jurídica) e não do 
+magistrado  
+ 
+● Essa ideia não entraria em choque com o princípio da primazia do julgamento do mérito? CPC, Art. 317.  Antes de 
+proferir decisão sem resolução de mérito, o juiz deverá conceder à parte oportunidade para, se possível, corrigir 
+o vício. 
+● STJ, Resp 1.405.697/MG: ”... permite ao magistrado bem avaliar, no específico caso das associações, se a 
+demandante efetiva e adequadamente representa os interesses da respectiva coletividade (...) Dado provimento 
+ao recurso para extinguir o feito, sem julgamento de mérito”. (essa decisão foi totalmente modificada em 
+Embargos de Declaração com efeitos infringentes, mas, de todo modo, demonstra o risco da tese).  
+ 
+Representação parcial e conflito de interesses 
+● Na  hipótese de defesa de interesses de parcela da categoria, em prejuízo   de  parte  dos  servidores  filiados,  não  
+há  falar  em legitimidade   da  entidade  de  classe  para  impetrar  mandado  de segurança   coletivo,  ante  a  
+
+ 
+ 
+32 
+www.g7juridico.com.br 
+existência  de  nítido  conflito  de interesses.3.  Em  razão  da  configuração  da  ilegitimidade  dos recorrentes, 
+revelam-se  prejudicados o pedido de reconhecimento da existência do direito  líquido  e  certo  às  vagas não 
+oferecidas previamente aos procuradores antigos.Agravo regimental improvido.(AgRg no AREsp 793.537/SP, Rel. 
+Ministro HUMBERTO MARTINS, SEGUNDA TURMA, julgado em 01/03/2016, DJe 08/03/2016) 
+● Súmula 630, STF: A entidade de classe tem legitimação para o mandado de segurança ainda quando a pretensão 
+veiculada interesse apenas a uma parte da respectiva categoria.  
+ 
+Tema: Litispendência 
+ 
+Obs. lembre-se dos modelos de processo coletivo: 
+- opt in: a ação é proposta e os membros do grupo devem se candidatar a fazer parte (comportamento ativo). A coisa 
+julgada somente abrange esses que participaram do processo  
+- opt out: “quem cala consente”. Para ficar de fora do processo coletivo deve se manifestar nesse sentido 
+- nenhum desses modelos tem problema com a litispendência  
+ 
+Litispendência em ações coletivas 
+● A análise de litispendência entre ações coletivas desconsidera o legitimado ativo, eis que ele age como substituto 
+da coletividade. Mesmo assim, o recomendável é a reunião das ações, não a extinção das subsequentes, no intuito 
+de preservar o acervo probatório e os argumentos.   
+● Busca-se, ainda, evitar uma corrida pelo ajuizamento de ações coletivas, evitando-se ações precárias  
+● Com isso, a primeira ação coletiva torna o juiz prevento e as subsequentes seriam tratadas como conexas  
+● Com isso, o acervo argumentativo seria aproveitado  
+●  Não há motivo para punir a coletividade (como há no âmbito individual: neste há o aspecto do abuso processual) 
+ 
+Ações coletivas X ações individuais 
+●   Art. 104. As ações coletivas, previstas nos incisos I e II e do parágrafo único do art. 81, não induzem litispendência 
+para as ações individuais, mas os efeitos da coisa julgada erga omnes ou ultra partes a que aludem os incisos II e 
+III [correto seria I e II] do artigo anterior não beneficiarão os autores das ações individuais, se não for requerida 
+sua suspensão no prazo de trinta dias, a contar da ciência [intimação] nos autos do ajuizamento da ação coletiva. 
+● Regras: 
+1. Não há litispendência entre ações coletivas e individuais. 
+2. Se o indivíduo for devidamente intimado, deverá escolher entre manter sua ação e não se beneficiar da coisa 
+julgada ou deixá-la seguir.  
+3. Problemas:  
+a) e se a ação coletiva for julgada enquanto a individual pende?  
+
+ 
+ 
+33 
+www.g7juridico.com.br 
+Obs. doutrina defende que as ações devem ser convertidas em liquidações individuais da sentença coletiva (mas 
+não há essa prevenção em lei) 
+ 
+B) É possível que o juiz determine, de ofício, a suspensão das ações individuais? Didier e Zaneti entendem que 
+sim, na linha do sistema de formação de precedentes.  
+ 
+c) sobrecarrega o sistema judicial: a maioria das partes não querem suspender as ações individuais, fazendo com 
+que o judiciário tenha que processar a coletiva e as individuais   
+ 
+Tema: suspensão das ações individuais 
+ 
+Possibilidade de suspensão de ações individuais 
+● Obs. Sistema de demandas repetitivas: escolhe-se uma causa representativa da demanda e a processa, criando 
+uma tese para os outros processos (lembrando que os outros processos estão suspensos -compulsoriamente)  
+● No tema 60, foi proposta a ideia de aplicar a regra do sistema de repetitivos para o processo coletivo, como se 
+nota abaixo: 
+● RECURSO REPETITIVO. PROCESSUAL CIVIL. RECURSO ESPECIAL. AÇÃO COLETIVA. MACRO-LIDE. CORREÇÃO DE 
+SALDOS DE CADERNETAS DE POUPANÇA.SUSTAÇÃO DE ANDAMENTO DE AÇÕES INDIVIDUAIS. POSSIBILIDADE.1.- 
+Ajuizada ação coletiva atinente a macro-lide geradora de processos multitudinários, suspendem-se as ações 
+individuais, no aguardo do julgamento da ação coletiva.2.- Entendimento que não nega vigência aos aos arts. 51, 
+IV e § 1º, 103 e 104 do Código de Defesa do Consumidor; 122 e 166 do Código Civil; e 2º e 6º do Código de 
+Processo Civil, com os quais se harmoniza, atualizando-lhes a interpretação extraída da potencialidade desses 
+dispositivos legais ante a diretriz legal resultante do disposto no art. 543-C do Código de Processo Civil, com a 
+redação dada pela Lei dos Recursos Repetitivos (Lei n. 11.672, de 8.5.2008).3.- Recurso Especial improvido.(REsp 
+1110549/RS, Rel. Ministro SIDNEI BENETI, SEGUNDA SEÇÃO, julgado em 28/10/2009, DJe 14/12/2009) – Tema 60 
+dos repetitivos - STJ 
+ 
+Tema 589, STJ - REsp 1353801/RS 
+● Ajuizada ação coletiva atinente a macro-lide geradora de processos multitudinários, suspendem-se as ações 
+individuais, no aguardo do julgamento da ação coletiva. 
+ 
+Visão do STF – Tema 675 
+● RECURSO REPETITIVO. PROCESSUAL CIVIL. RECURSO ESPECIAL.REPRESENTATIVO DA CONTROVÉRSIA. ART. 543-C 
+DO CÓDIGO DE PROCESSO CIVIL. AÇÃO COLETIVA. SERVIDOR PÚBLICO ESTADUAL. piso salarial profissional 
+nacional para os profissionais do magistério público da educação básica, nos termos da Lei nº 11.738/08. 
+SUSTAÇÃO DE ANDAMENTO DE AÇÕES INDIVIDUAIS. POSSIBILIDADE.1. Segundo precedentes deste Superior 
+
+ 
+ 
+34 
+www.g7juridico.com.br 
+Tribunal, "ajuizada ação coletiva atinente a macrolide geradora de processos multitudinários, suspendem-se as 
+ações individuais, no aguardo do julgamento da ação coletiva". (v.g.: REsp 1110549/RS, Rel. Ministro SIDNEI 
+BENETI, Segunda Seção, julgado em 28/10/2009, DJe 14/12/2009).2. Este STJ também compreende que o 
+posicionamento exarado no referido REsp 1.110.549/RS, "não nega vigência aos aos arts. 103 e 104 do Código de 
+Defesa do Consumidor; com os quais se harmoniza, atualizando-lhes a interpretação extraída da potencialidade 
+desses dispositivos legais ante a diretriz legal resultante do disposto no art. 543-C do Código de Processo Civil, 
+com a redação dada pela Lei dos Recursos Repetitivos (Lei n. 11.672, de 8.5.2008)".3. Recurso Especial conhecido, 
+mas não provido.(REsp 1353801/RS, Rel. Ministro MAURO CAMPBELL MARQUES, PRIMEIRA SEÇÃO, julgado em 
+14/08/2013, DJe 23/08/2013) 
+ 
+● Parcial provimento dos recursos especiais dos consumidores interessados apenas para afastar a determinação de 
+extinção das ações individuais, que deverão permanecer suspensas até o trânsito em julgado do presente 
+acórdão.III - RECURSOS ESPECIAIS PARCIALMENTE PROVIDOS.(REsp 1457199/RS, Rel. Ministro PAULO DE TARSO 
+SANSEVERINO, SEGUNDA SEÇÃO, julgado em 12/11/2014, DJe 17/12/2014) 
+ 
+Decisão mais recente 
+● Tema 923: Até o trânsito em julgado das ações civis públicas n. 5004891-93.2011.4004.7000 e n. 
+2001.70.00.019188-2, em tramitação na Vara Federal Ambiental, Agrária e Residual de Curitiba, atinentes à 
+macrolide geradora de processos multitudinários em razão de suposta exposição à contaminação ambiental, 
+decorrente da exploração de jazida de chumbo no Município de Adrianópolis-PR, deverão ficar suspensas as ações 
+individuais. REsp 1525327/PR,  LUIS FELIPE SALOMÃO, 01/03/2019 
+● Obs: Na lei do mandado de segurança, a regra é diversa:  
+Art. 22.  No mandado de segurança coletivo, a sentença fará coisa julgada limitadamente aos membros do grupo 
+ou categoria substituídos pelo impetrante.  
+§ 1o  O mandado de segurança coletivo não induz litispendência para as ações individuais, mas os efeitos da coisa 
+julgada não beneficiarão o impetrante a título individual se não requerer a desistência de seu mandado de 
+segurança no prazo de 30 (trinta) dias a contar da ciência comprovada da impetração da segurança coletiva.  
+ 
+Portanto, em resumo: 
+● Toda vez que houver ação coletiva sobre qualquer assunto, na visão do STJ (precedentes vinculantes), é possível 
+estender para as ações individuais  
+● Ressalva do professor: uma vez suspensas as ações individuais, deve-se buscar um rápido trâmite da ação coletiva, 
+sob pena de a suspensão virar estratégia de restrição de acesso a justiça  
+ 
+ 
+ 
+
+ 
+ 
+35 
+www.g7juridico.com.br 
+Representação para fins de ajuizamento da ação 
+● LACP, Art. 7º Se, no exercício de suas funções, os juízes e tribunais tiverem conhecimento de fatos que possam 
+ensejar a propositura da ação civil, remeterão peças ao Ministério Público para as providências cabíveis. 
+● CPC, art. 139 (poderes do juiz), X - quando se deparar com diversas demandas individuais repetitivas, oficiar o 
+Ministério Público, a Defensoria Pública e, na medida do possível, outros legitimados a que se referem o art. 5º 
+da Lei no 7.347, de 24 de julho de 1985, e o art. 82 da Lei no 8.078, de 11 de setembro de 1990, para, se for o 
+caso, promover a propositura da ação coletiva respectiva. 
+● Lei de Improbidade,  Art. 7º Se houver indícios de ato de improbidade, a autoridade que conhecer dos fatos 
+representará ao Ministério Público competente, para as providências necessárias.       (Redação dada pela Lei nº 
+14.230, de 2021) 
+ 
+Tema: ação coletiva passiva 
+ 
+A sociedade como ré: ação coletiva passiva 
+● Discute-se a possibilidade de que, nos moldes do que previsto nos Estados Unidos, a coletividade seja não apenas 
+autora, mas ré de uma ação coletiva.  
+● Há doutrina que afirma que o STJ admitiria uma espécie de ação coletiva passiva em conflitos coletivos pela posse 
+de terra. Ex: ” não é necessária a qualificação, individualização e citação de cada um dos invasores, tendo em vista 
+a precariedade da situação exsurgida pela conduta dos próprios ocupantes da área" (STJ, REsp 977.662/DF, 4.ª T., 
+j. 22.05.2012, rel. Min. Luís Filipe Salomão, DJe 01.06.2012).  
+● Obs. no sistema trabalhista, as sentenças normativas da justiça do trabalho poderiam ser encaradas como um 
+processo coletivo ativo e passivo.  
+● Alega-se que a ação coletiva passiva seria benéfica à economia processual e, em alguns casos, tais como greves, 
+invasões etc., a única forma de dar tutela adequada ao direito material.  
+● Em verdade, tudo isso decorre de uma má-compreensão do que seria a legitimação coletiva passiva.  
+● Ela exige que os ausentes sejam subjetivamente incluídos na coisa julgada, sofrendo seus efeitos maléficos. Isso 
+só seria possível com um conceito de representação adequada e de extensão dos efeitos da coisa julgada 
+completamente alheio ao sistema brasileiro:  
+1 - A simples dispensa de citação de todos os réus ou sua substituição por citação por edital, em situações fáticas 
+peculiares, não basta para transformar uma ação em litisconsórcio passivo em uma ação coletiva passiva. Caso 
+dos invasores de terras. 
+2 - A citação de sindicatos ou organizações estudantis pressupõe a imposição de obrigações a essas pessoas 
+jurídicas, que são líderes de um movimento coletivo, mas não se pretende que a sentença possa ser executada 
+diretamente contra os membros da associação. Caso dos estudantes.  
+3 – Permitir que o legitimado coletivo seja réu em ação rescisória, embargos de terceiro ou embargos do 
+executado não configura, evidentemente, ação coletiva passiva.  
+
+ 
+ 
+36 
+www.g7juridico.com.br 
+ 
+● Há quem entenda que as possessórias coletivas do art. 565 do CPC seriam ações coletivas passivas. O professor 
+discorda, já que todos são citados por edital (seria litisconsórcio passivo) 
+● Outro exemplo seria as ações para acabar com a greve: novamente, o professor discorda, já que a consequência 
+negativa será imposta para determinada pessoa (ex sindicato; liderança; etc)  
+● O Professor defende que não há problema em ações coletivas passivas específicas, como no caso do direito do 
+trabalho ou no exemplo do Estatuto do Torcedor (propostas contra torcidas organizadas). O que ele acha 
+problemático mesmo, são as ações coletivas genéricas. Mesmo no caso de ações sobre invasão de propriedade 
+(posse coletiva da terra), em que é permitida a citação do invasor por edital, não é verificada a permissão para a 
+ação coletiva passiva, já que todos os invasores seguem sendo formalmente réus. 
+● Uma ação coletiva passiva exigiria que, condenada a classe, fosse possível invadir o patrimônio dos ausentes para 
+cumprir a decisão, o que nenhum dos autores que defendem o instituto propõe, restringindo-se a pensar em 
+obrigações de fazer. 
+● Além disso, é curioso que os exemplos utilizados pela doutrina sejam de ações de controle social, geralmente, em 
+defesa do capital contra os trabalhadores (greve) ou do direito de propriedade.  
+● Por fim, o professor traz o exemplo de uma ação coletiva passiva do MPT contra associações de produtores rurais 
+com o propósito de proibir o uso de agrotóxicos pelos produtores rurais, associados ou não. Veja que a ação foi 
+proposta em face de uma associação (os produtores não eram réus). Note que apesar de ter um objeto nobre, 
+traz riscos processuais grandes. 
+ 

@@ -1,0 +1,808 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+INTENSIVO I 
+DIREITO EMPRESARIAL 
+ALEXANDRE GIALLUCA 
+AULA 7 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Tema: Títulos de Crédito (continuação) 
+Sumário 
+• 
+Títulos de Crédito 
+• 
+Classificação 
+• 
+Endosso 
+• 
+Aval 
+• 
+Diferença entre aval e fiança 
+ 
+Bloco 1 
+ 
+5. Classificação 
+ 
+5.1. Quanto ao modelo: 
+ 
+a. Vinculado:  
+ 
+É aquele cuja forma/formatação, deve observar uma rígida padronização fixada pela legislação cambiária. 
+Exemplo: Cheque e duplicata. 
+ 
+b. Livre:  
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+É aquele para o qual a lei não estabelece uma padronização obrigatória.  
+Exemplo: Nota promissória.  
+ 
+5.2. Quanto à estrutura 
+Segundo esse critério, os Títulos de Crédito são: 
+ 
+a. Ordem de pagamento: são aqueles que estabelecem três situações jurídicas distintas:  
+ 
+• 
+Sacador: aquele que dá a ordem de pagamento. 
+• 
+Sacado: aquele que paga. 
+• 
+Tomador/beneficiário: aquele que recebe a ordem. 
+ 
+Exemplo: Letra de câmbio, cheque e duplicata. 
+ 
+b. Promessa de pagamento: existem apenas duas situações jurídicas: 
+ 
+• 
+Sacador: paga (promete pagar) 
+• 
+Tomador/beneficiário: recebe 
+ 
+Exemplo: Nota promissória (promissória = promessa de pagamento) 
+ 
+5.3. Quanto às hipóteses de emissão: 
+Segundo esse critério, os títulos de crédito são: 
+ 
+a. Causal: é aquele que somente pode ser emitido nas hipóteses definidas em lei.  
+Ex. Duplicata (que somente pode ser emitida em compra e venda mercantil ou prestação de 
+serviços).  
+ 
+b. Abstrato: é aquele cuja emissão NÃO está vinculada a nenhuma causa definida em lei. Podem ser 
+emitidos em qualquer situação. Não há uma causa pré-estabelecida. 
+ Ex. Cheque. 
+ 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+Questão de concurso: 
+(VUNESP – JUIZ SUBSTITUTO - TJ/SP- 2017) Qual dos títulos de crédito a seguir é necessariamente causal? 
+(A) O cheque. 
+(B) A promissória. 
+(C) A letra de câmbio. 
+(D) A duplicata. 
+Gabarito: D 
+ 
+5.4. Quanto à sua circulação 
+a) Ao portador 
+É aquele que não identifica o beneficiário.  
+Desde a Lei 8.021/90, não se admite mais a emissão de título ao portador, exceto se tiver previsão expressa 
+em lei especial. 
+ 
+✓ O título ao portador circula por meio da tradição (mera entrega do título). 
+ 
+b) Nominal 
+É aquele que identifica o beneficiário.  
+ 
+b.1. Nominal à ordem 
+Se o título é nominal à ordem, ele é transferível por meio de endosso. 
+ 
+ 
+b.2. Nominal não à ordem 
+Se o título é nominal não à ordem, ele é transferível por cessão civil. 
+ 
+Endosso 
+Cessão civil 
+Quem endossa o título, responde pelo pagamento desse 
+título.  
+Quem transfere por cessão civil, não responde pelo 
+pagamento do título. 
+✓ Quem transfere um título por endosso é responsável pela solvência. 
+✓ Quem transfere por cessão civil não responde pela solvência (pelo pagamento do título). 
+ 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+Questão: Como identificar se um título é nominal à ordem ou não à ordem? 
+A presunção é de que o título nominal é à ordem e, portanto, transferível por endosso. Isso ocorre porque traz 
+mais garantias àquele que recebe um título de crédito e facilita a circulação do título. 
+Assim, para que um título seja nominal não à ordem, isso deve constar expressamente no título de crédito. 
+ 
+Questão de concurso: 
+(CESPE – JUIZ SUBSTITUTO –TJ/PR -2017) O ato cambiário pelo qual o credor transmite a outrem seus direitos 
+sobre título nominal à ordem é denominado 
+(A) aceite. 
+(B) aval. 
+(C) endosso. 
+(D) cessão civil de crédito. 
+Gabarito: C 
+ 
+b.2. Nominativo (art. 921 do CC/02) 
+CC, art. 921: “É título nominativo o emitido em favor de pessoa cujo nome conste no registro do emitente.”  
+  
+Para o CC/2022, todas as vezes em que um título de crédito for emitido, é necessário o chamado “livro de 
+registro do emitente”. 
+Esquema exemplificativo: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+José (devedor) 
+Livro de registro 
+Se André resolver transferir o título a 
+João, deverá haver a alteração do nome 
+do credor no livro de registro do 
+emitente. 
+André (credor) 
+Anotação do nome 
+do credor: André 
+ 
+João 
+Anotação do nome 
+do novo credor: 
+João. 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+O nome do beneficiário não está no título, mas deve estar no registro do emitente.  
+A distinção está justamente no termo de cessão ou transferência que se faz em outro documento, enquanto 
+os á ordem se transferem pelo mero endosso, que é a colocação da assinatura no verso, não se impondo que 
+se refira a quem é cedido. 
+  
+Diferentemente do título nominal, o nominativo não requer que se decline o nome da pessoa a quem se 
+destina, sendo suficiente o mero registro no livro do emitente. 
+ 
+✓ O endosso se aperfeiçoa com a tradição/entrega. 
+ 
+6. Endosso 
+É o ato pelo qual o credor de um título de crédito à ordem transmite o direito ao valor constante do título a 
+outra pessoa, sendo acompanhado da tradição da cártula, que transfere a posse desta. 
+ 
+6.1. Efeitos: 
+São dois os efeitos do endosso: 
+• 
+Transferir a titularidade do crédito do endossante para o endossatário (o endossante transfere e o 
+endossatário recebe). 
+• 
+Tornar o endossante codevedor do título. 
+ 
+✓ Obs.: o endossante é codevedor e o endossatário é credor. 
+ 
+Art. 15 do Dec. 57.663/66: “Art. 15 - O endossante, salvo cláusula em contrário, é garante tanto da aceitação 
+como do pagamento da letra.  
+O endossante pode proibir um novo endosso, e, neste caso, não garante o pagamento as pessoas a quem a 
+letra for posteriormente endossada.” 
+ 
+✓ De acordo com a lei especial, quem endossa o título é responsável pelo seu pagamento (codevedor). 
+ 
+Atenção: 
+CC, art. 914: “Ressalvada cláusula expressa em contrário, constante do endosso, não responde o endossante 
+pelo cumprimento da prestação constante do título.” 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+➢ Para a lei especial, o endossante responde pelo pagamento. 
+➢ Para o Código Civil, o endossante não responde pelo pagamento. 
+A disposição do CC diverge da ideia de circulação dos títulos de crédito. 
+ 
+Bloco 2 
+ 
+Questões de concurso: 
+MP/SP 2019 – Promotor de Justiça substituto  
+Assinale a alternativa correta. 
+A) Se o alienante não permanecer com bens suficientes para pagamento dos credores, a eficácia do trespasse 
+dependerá do pagamento dos credores ou do consentimento de todos eles de forma expressa. 
+B) O endosso é um ato cambiário que transfere a titularidade do crédito e vincula o endossatário ao 
+pagamento do valor contido no título, na qualidade de coobrigado. 
+C) Aquele que pretende renovar seu contrato de locação empresarial deve propor ação renovatória no 
+interregno de um ano, no máximo, até seis meses, no mínimo, anteriores à data de finalização do prazo do 
+contrato em vigor, sob pena de prescrição da ação. 
+D)Pelo contrato de distribuição, uma pessoa assume, em caráter não eventual e sem vínculos de dependência, 
+a obrigação de promover, à conta de outra, mediante retribuição, a realização de certos negócios, em zona 
+determinada, tendo à sua disposição a coisa a ser negociada. 
+E) A duplicata mercantil é título de aceite obrigatório e somente poderá ser recusado em caso de desistência 
+do negócio por parte do comprador, no prazo de 15 dias após a entrega das mercadorias. 
+Gabarito: D 
+ 
+TJ/RJ 2019 – Juiz Substituto  
+A empresa XYZ recebeu (endossatária) em boa-fé, por endosso, um título de crédito à ordem, não regido por 
+lei especial, da empresa ABC (endossante), que, por sua vez, havia recebido o título do emitente original, em 
+pagamento de negócio jurídico subjacente, com o benefício de um aval aposto no anverso do título pela 
+empresa RST. O aval, entretanto, foi firmado pelo Sr. José, indivíduo que não tinha poderes suficientes para 
+representar e obrigar a empresa RST. 
+Diante desse contexto, é correto afirmar que 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+A) caso a empresa XYZ tenha recebido o título de crédito por meio de endosso-penhor, será lícito ao emitente 
+opor à referida empresa XYZ as exceções que tenha contra a empresa ABC em decorrência de vícios do negócio 
+jurídico subjacente. 
+B) a empresa XYZ pode exigir o cumprimento da obrigação contida no título de crédito do emitente e/ou da 
+empresa RST. 
+C) a empresa XYZ pode exigir o cumprimento da obrigação contida no título de crédito, à sua escolha e 
+independentemente de qualquer benefício de ordem, do emitente e do Sr. José; poderá exigir também da 
+empresa ABC, mas apenas se esta tiver incluído no endosso cláusula expressa de assunção de 
+responsabilidade. 
+D) a empresa XYZ pode exigir o cumprimento da obrigação contida no título de crédito, à sua escolha e 
+independentemente de qualquer benefício de ordem, da empresa ABC e/ou do emitente, mas não da empresa 
+RST. 
+E) caso a empresa XYZ tenha recebido o título de crédito por meio de endosso-mandato, ficará impedida, a 
+qualquer título, de endossar e transferir novamente o título. 
+Gabarito: C 
+ 
+6.2. Como se dá o endosso 
+ 
+Questão: Como se dá o endosso em um título de crédito? 
+De acordo com a lei especial, o endosso pode ser feito no verso ou no anverso do título. 
+✓ A simples assinatura no verso do título configura o endosso.  
+✓ É possível o endosso no anverso do título, ou seja, na parte frontal desse título. Neste caso, são 
+necessárias uma assinatura e uma expressão identificadora do ato de transferência daquele título de 
+crédito, como “endosso a”, “pague-se a”, etc. 
+ 
+CC, art. 910: “O endosso deve ser lançado pelo endossante no verso ou anverso do próprio título. 
+§ 1º Pode o endossante designar o endossatário, e para validade do endosso, dado no verso do título, é 
+suficiente a simples assinatura do endossante. 
+§ 2º A transferência por endosso completa-se com a tradição do título. 
+§ 3º Considera-se não escrito o endosso cancelado, total ou parcialmente.” 
+ 
+6.3.  Endosso 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+a) em branco: Não identifica o endossatário.  
+É o endosso que não identifica o endossatário. 
+Exemplo: Imagine que “B” resolve transferir um cheque a “C” por meio de endosso. Neste momento, “B” pode 
+(ou não) identificar o endossatário. Se não houver identificação, o endosso será em branco. Se houver 
+identificação, o endosso será em preto. 
+  
+b) em preto: Tem identificação do endossatário. 
+É o endosso que transfere um título nominal à ordem que identifica o endossatário. 
+ 
+6.4. Endosso parcial  
+  
+Questão: É possível o endosso parcial?  
+✓ O endosso parcial é nulo. 
+✓ O endosso precisa estar acompanhado da tradição. Assim sendo, não é possível entregar apenas uma 
+parte do título. 
+ 
+CC, Art. 912. Considera-se não escrita no endosso qualquer condição a que o subordine o endossante. 
+Parágrafo único. É nulo o endosso parcial. 
+ 
+MPE/SP – 2023 – VUNESP – Promotor de Justiça Substituto  
+Pelos princípios que regem a circulação dos títulos de crédito e nos termos da jurisprudência dominante e 
+atual do Superior Tribunal de Justiça, é correto afirmar:  
+a) O endosso, que pode ser parcial, deve ser puro e simples, não se admitindo subordiná-lo a condição. 
+b) Comprovada a má fé do emitente do título, ou de um dos portadores precedentes, pode o devedor 
+opor ao atual portador as exceções fundadas em relação pessoal com qualquer deles. 
+c) O endossatário que recebe título de crédito por endosso-mandato e o leva a protesto só responde por 
+danos materiais e morais se extrapola os poderes de mandatário ou em razão de ato culposo próprio. 
+d) O endossatário que recebe por endosso translativo título de crédito contendo vício formal extrínseco 
+ou intrínseco não responde pelos danos decorrentes de protesto indevido. 
+e) O endosso-mandato perde eficácia com a morte do endossante. 
+ 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+6.5. Endosso sem data 
+  
+A recomendação é que, quando a pessoa for endossar um título, seja colocada a data que está sendo feito o 
+endosso.  
+✓ Quando inexiste data, haverá uma presunção de que o endosso sem data foi dado antes do protesto. 
+ 
+6.6. O endosso póstumo  
+ 
+MP/GO - Promotor de Justiça Substituto – 2014  
+Defina endosso em branco, endosso em preto e endosso póstumo  
+ 
+Questão: É possível transferir um título de crédito depois de seu vencimento? Sim.  
+O endosso pode ser dado antes do vencimento do título e, também, pode ser dado depois do vencimento do 
+título. Nos dois casos, o efeito será o mesmo, ou seja, o efeito será de endosso. 
+Atenção: Entretanto, se, depois do vencimento, houve o protesto desse título ou está expirado o prazo de 
+protesto, ele ainda poderá ser endossado, só que, nesse caso, o efeito não é mais de endosso, mas sim de 
+cessão civil. Neste caso, há o endosso póstumo. 
+ 
+Art. 20: “O endosso posterior ao vencimento tem os mesmos efeitos que o endosso anterior. Todavia, o 
+endosso posterior ao protesto por falta de pagamento, ou feito depois de expirado o prazo fixado para se 
+fazer o protesto, produz apenas os efeitos de uma cessão ordinária de créditos. Salvo prova em contrário, 
+presume-se que um endosso sem data foi feito antes de expirado o prazo fixado para se fazer o protesto.” 
+ 
+6.7. Endosso sem garantia - Art. 15 do Dec. 57.663/66  
+ 
+Dec. 57.663/66, art. 15: “O endossante, salvo cláusula em contrário, é garante tanto da aceitação como do 
+pagamento da letra.  
+O endossante pode proibir um novo endosso, e, neste caso, não garante o pagamento as pessoas a quem a 
+letra for posteriormente endossada.” 
+ 
+Exemplo: se a pessoa colocar no título a seguinte expressão “endosso sem garantia”, isso configurará uma 
+cláusula em contrário, o endossante não responderá pelo pagamento do título. 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+✓ Em suma: Quem endossa o título é responsável, é codevedor, e vai responder pelo pagamento do 
+título. Mas o art. 15 também traz uma ressalva “salvo cláusula em contrário”. Então a regra é que 
+quem endossa responde pela solvência, sendo codevedor, salvo cláusula em contrário.  
+ 
+Bloco 3 
+ 
+6.8. Cláusula proibitiva de endosso  
+ 
+Esquema exemplificativo: Imagine que haja um título de crédito em que “A” seja credor. “A” resolve transferir, 
+por endosso comum, o título para “B”. Posteriormente, “B” transfere o título por endosso a “C” (contendo a 
+cláusula “sem garantia”).  “C” transfere o título para “D”, proibindo novo endosso. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+CC, art. 890: “Consideram-se não escritas no título a cláusula de juros, a proibitiva de endosso, a excludente 
+de responsabilidade pelo pagamento ou por despesas, a que dispense a observância de termos e formalidade 
+prescritas, e a que, além dos limites fixados em lei, exclua ou restrinja direitos e obrigações.” 
+ 
+“B” 
+Endossante 
+(sem garantia) 
+“C” 
+Endossatário 
+Credor 
+“C” endossa o título 
+para “D” – Contendo 
+proibitiva de novo 
+endosso. 
+“D” endossa o título 
+para “E” por endosso 
+comum. 
+“E” poderá cobrar esse 
+título de “B” e “D”, mas 
+não poderá cobrar de 
+“C”, pois este colocou a 
+cláusula proibitiva de 
+endosso no título de 
+crédito. 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+✓ Para o CC/2002, a cláusula proibitiva de endosso é considerada não escrita. 
+ 
+Questão de concurso: 
+TJ/SC – 2019 – Juiz substituto – CESPE  
+A aposição de cláusula proibitiva de endosso no título de crédito é considerada pelo Código Civil como 
+a) nula de pleno direito. 
+b) não escrita. 
+c) anulável. 
+d) válida, se aceita expressamente pelo tomador. 
+e) inexistente, se dada no anverso do título. 
+Gabarito: B 
+ 
+6.9. Modalidades de endosso 
+ 
+a) Endosso (próprio) translativo: neste caso, ocorre a transferência do crédito. O endossante passa a ser 
+codevedor. 
+ 
+b) Endosso impróprio: neste caso, não haverá transferência da titularidade do crédito do endossador para o 
+endossatário (O endossante continua sendo o credor do título). 
+Modalidades: 
+• 
+Endosso-mandato. 
+• 
+Endosso-caução/pignoratício. 
+ 
+Endosso-Mandato é a cláusula cambiária pela qual o endossante constitui o endossatário seu mandatário para 
+a prática de todos os atos necessários ao recebimento da soma cambiária, e para tal lhe transfere o exercício 
+de todos os direitos decorrentes do título. 
+ 
+Considere que um credor de um título não tenha experiência em ficar cobrando, então contrata serviços de 
+uma empresa especializada em cobrança. Para que a empresa de cobrança tenha legitimidade para cobrar o 
+título, ela precisa ter a posse legítima do título e isso se faz por intermédio do endosso. Então esse credor deve 
+realizar o endosso por meio de uma procuração, em que o endossante-mandante (o credor) indica que está 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+fazendo “endosso para cobrança” ou “endosso por procuração” para o endossatário-mandatário (a empresa 
+de cobrança). 
+ 
+CC, art. 917: “A cláusula constitutiva de mandato, lançada no endosso, confere ao endossatário o exercício 
+dos direitos inerentes ao título, salvo restrição expressamente estatuída. 
+§ 1º O endossatário de endosso-mandato só pode endossar novamente o título na qualidade de procurador, 
+com os mesmos poderes que recebeu. 
+§ 2º Com a morte ou a superveniente incapacidade do endossante, não perde eficácia o endosso-mandato. 
+§ 3º Pode o devedor opor ao endossatário de endosso-mandato somente as exceções que tiver contra o 
+endossante.” 
+ 
+✓ A empresa de cobrança, na qualidade de endossatária, pode fazer endosso. Entretanto, ela somente 
+pode transferir o direito que cabe a ela, ou seja, o direito de cobrar. 
+✓ De acordo com o art. 917, §1º do CC, o endossatário de endosso-mandato só pode endossar 
+novamente o título na qualidade de procurador, com os mesmos poderes que recebeu. Essa 
+disposição é importante, pois, se a pessoa não é a credora do título, ela não pode transferir o crédito 
+para terceiro. 
+ 
+➢ Situação: imagine que alguém contratou uma empresa de cobrança para cobrar um título de crédito. 
+Se a empresa de cobrança cobrar e o devedor não pagar, ela poderá protestá-lo, sendo possível o 
+protesto por ser exercício regular de direito.  
+Questão: Se, entretanto, o protesto for um protesto indevido (devedor já pagou a dívida, por 
+exemplo), de quem seria a responsabilidade pelo protesto indevido? É do endossante-mandante ou 
+do endossatário-mandatário? O STJ sumulou a questão: 
+ 
+Súmula 476 do STJ: O endossatário de título de crédito por endosso-mandato só responde por danos 
+decorrentes de protesto indevido se extrapolar os poderes de mandatário.  
+ 
+O endossatário de título de crédito por endosso-mandato só responde por danos decorrentes de protesto 
+indevido se extrapolar os poderes de mandatário. Só responde por danos materiais e morais o endossatário 
+que recebe título de crédito por endosso-mandato e o leva a protesto se extrapola os poderes de mandatário 
+ou em razão de ato culposo próprio, como no caso de apontamento depois da ciência acerca do pagamento 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+anterior ou da falta de higidez da cártula. (STJ. 2ª Seção. REsp 1063474-RS, Rel. Min. Luis Felipe Salomão, 
+julgado em 28/09/2011) 
+ 
+ 
+MPE/SP – 2023 – VUNESP – Promotor de Justiça Substituto  
+Pelos princípios que regem a circulação dos títulos de crédito e nos termos da jurisprudência dominante e 
+atual do Superior Tribunal de Justiça, é correto afirma 
+a) O endosso, que pode ser parcial, deve ser puro e simples, não se admitindo subordiná-lo a condição. 
+b) Comprovada a má fé do emitente do título, ou de um dos portadores precedentes, pode o devedor 
+opor ao atual portador as exceções fundadas em relação pessoal com qualquer deles. 
+c) O endossatário que recebe título de crédito por endosso-mandato e o leva a protesto só responde por 
+danos materiais e morais se extrapola os poderes de mandatário ou em razão de ato culposo próprio. 
+d) O endossatário que recebe por endosso translativo título de crédito contendo vício formal extrínseco 
+ou intrínseco não responde pelos danos decorrentes de protesto indevido. 
+e) O endosso-mandato perde eficácia com a morte do endossante. 
+ 
+Endosso caução ou pignoratício: consubstancia penhor dos direitos dele decorrentes em garantia de 
+obrigação de natureza contratual contraída pelo portador perante terceiro (“Endosso em caução” ou “Endosso 
+em penhor”). 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+CC, art. 918: “A cláusula constitutiva de penhor, lançada no endosso, confere ao endossatário o exercício dos 
+direitos inerentes ao título. 
+§ 1º O endossatário de endosso-penhor só pode endossar novamente o título na qualidade de procurador.” 
+ 
+✓ Os títulos de crédito são bens móveis e, portanto, os títulos de crédito podem ser dados em garantia. 
+ 
+Art.: “Quando o endosso contém a menção "valor a cobrar" (valeur en recouvremente), "para cobrança" (pour 
+encaissement), "Por procuração" (par procuration), ou qualquer outra menção que implique um simples 
+mandato, o portador pode exercer todos os direitos emergentes da letra, mas só pode endossá-la na qualidade 
+de procurador. Os co-obrigados, neste caso, só podem invocar contra o portador as exceções que eram 
+oponíveis ao endossante. O mandato que resulta de um endosso por procuração não se extingue por morte 
+ou sobrevinda incapacidade legal do mandatário.” 
+ 
+6.10 – ENDOSSO CANCELADO?  
+ 
+CC, art. 910: “O endosso deve ser lançado pelo endossante no verso ou anverso do próprio título. 
+§ 1º Pode o endossante designar o endossatário, e para validade do endosso, dado no verso do título, é 
+suficiente a simples assinatura do endossante. 
+§ 2º A transferência por endosso completa-se com a tradição do título. 
+§ 3º Considera-se não escrito o endosso cancelado, total ou parcialmente.” 
+ 
+Bloco 4 
+ 
+7. Aval 
+ 
+7.1. Conceito 
+É o ato cambiário decorrente de uma manifestação unilateral de vontade pela qual uma pessoa física ou 
+jurídica, denominada avalista, se compromete a pagar título de crédito nas mesmas condições que um 
+devedor ou codevedor do título (avalizado). 
+ 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+✓ O avalista é o garantidor, ou seja, aquele que garante a obrigação de um devedor (o devedor principal 
+do título) ou de um codevedor do título, comprometendo-se a pagar esse título de crédito nas mesmas 
+condições que um devedor principal ou que um codevedor.  
+✓ Avalizado é o devedor principal do título ou um codevedor do título. 
+✓ O aval é chamado de “reforço de pagamento”.  
+ 
+7.2. Como se dá aval 
+ 
+Atenção: O endosso pode ser dado no verso com uma assinatura e pode ser dado no anverso com uma 
+assinatura e uma expressão identificadora. Já no aval ocorre justamente o contrário, ou seja, pode ser dado 
+no anverso com uma assinatura e no verso com uma assinatura e uma expressão identificadora, como, por 
+exemplo: “por aval a”, “avalizo a”, etc. 
+ 
+Art. 898. O aval deve ser dado no verso ou no anverso do próprio título. 
+§ 1º Para a validade do aval, dado no anverso do título, é suficiente a simples assinatura do avalista. 
+§ 2º Considera-se não escrito o aval cancelado. 
+ 
+Questão de concurso: 
+TJ/SC 2019 – Juiz substituto CESPE 
+Determinado título de crédito foi emitido com eficácia sujeita às normas previstas no Código Civil, não sendo 
+aplicável, na espécie, nenhuma norma especial. A respeito desse título, é correto afirmar que será possível a 
+realização do: 
+ a) aval, que será válido com a simples assinatura do avalista no anverso do título. 
+ b) endosso, que deverá ser dado exclusivamente no anverso do título. 
+ c) endosso, na forma parcial. 
+ d) aval, na forma parcial. 
+ e) endosso condicional e o aval cancelado. 
+Gabarito: A 
+ 
+7.3. Formas de aval – o raciocínio é o mesmo do endosso. 
+ a) Em branco: Não identifica o avalizado – Neste caso, o avalista apenas assina o título e não menciona quem 
+é o avalizado. 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+ 
+b) Em preto: Tem identificação do avalizado. “Por aval a ...”. 
+ 
+OBS.: No Aval em branco, quem será avalizado? 
+Imaginemos que, no título de crédito xxx, João seja o devedor principal. Maria seja a endossante 1 e Alberto 
+seja o endossante 2. Neymar assina e dá o aval em branco. 
+ 
+Art. 31: “O aval é escrito na própria letra ou numa folha anexa. Exprime-se pelas palavras "bom para aval" ou 
+por qualquer fórmula equivalente; e assinado pelo dador do aval. O aval considera-se como resultante da 
+simples assinatura do dador aposta na face anterior da letra, salvo se se trata das assinaturas do sacado ou do 
+sacador. O aval deve indicar a pessoa por quem se dá. Na falta de indicação entender-se-á ser pelo sacador.” 
+ 
+✓ Sacador é o emitente do título e ele será o avalizado. 
+ 
+Questão de concurso: 
+TJ/AL 2019 – Juiz substituto FCC 
+Em pagamento de serviços que lhe foram prestados, Antônio emitiu cheque nominal em favor de Bianca, que 
+o endossou a Carlos, que, por sua vez, o endossou a Débora. Após, Eduardo lançou aval no cheque, porém 
+sem indicar quem seria o avalizado. Nesse caso, de acordo com a Lei do Cheque (Lei n° 7.357/1985), [aval em 
+branco] 
+A) consideram-se avalizados Antônio, Bianca e Carlos. 
+B) considera-se avalizado Antônio, somente. 
+C) considera-se avalizado Carlos, somente. 
+D) considera-se avalizada Bianca, somente. 
+E) o aval é nulo, pois a indicação do avalizado é requisito essencial de validade. 
+Gabarito: letra B 
+ 
+7.4. É possível o aval parcial? 
+Aval parcial é aquele em que o avalista diz que não garante o valor total do título, apenas uma parte dele.  
+ 
+Atenção. A lei especial entende que é perfeitamente possível o aval parcial. Só que o CC/02 entende que não 
+(art. 897, parágrafo único).  
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+Art. 897. O pagamento de título de crédito, que contenha obrigação de pagar soma determinada, pode ser 
+garantido por aval. 
+Parágrafo único. É vedado o aval parcial. 
+ 
+7.5. Aval posterior ao vencimento 
+Já analisamos que o endosso posterior ao vencimento pode ter um efeito diferente se há protesto do título 
+ou se está expirado o prazo de protesto, que é o chamado endosso póstumo/tardio. O aval posterior ao 
+vencimento sempre vai ter efeito de aval, independentemente do momento em que foi feito. 
+ 
+CC, art. 900: “O aval posterior ao vencimento produz os mesmos efeitos do anteriormente dado.” 
+ 
+Questão de concurso: 
+TJ/SC – Juiz Substituto – 2022 -FGV  
+Panificação Cruzeiro Ltda. emitiu nota promissória em favor de Moinhos Monte Castelo S/A com vencimento 
+no dia 22 de maio de 2022. Dois dias após o vencimento, sem ter como honrar a dívida, a emitente solicitou 
+moratória ao credor por sessenta dias, apresentando duas avalistas simultâneas, ambas sócias, Emma e 
+Concórdia. Cada avalista se responsabilizou pela metade do valor do título. 
+Findo o prazo de moratória, o credor ajuizou ação de execução apenas em face das avalistas. A avalista 
+Concórdia, em embargos à execução, alegou: (i) a nulidade do aval parcial em razão de sua vedação pelo 
+Código Civil, disposição aplicável aos títulos de crédito em geral; (ii) a proibição implícita do aval posterior ao 
+vencimento pela Lei Uniforme de Genebra, haja vista que o credor já poderia exercer seu direito de ação em 
+face do avalizado, prescindindo da garantia pessoal do aval. 
+Autos conclusos, você, juiz, decidiria, em relação aos embargos do avalista, pelo:  
+a) improvimento, diante da previsão do aval parcial na Lei Uniforme de Genebra e da previsão do aval 
+póstumo no Código Civil; 
+b) provimento parcial, apenas quanto à alegação de vedação do aval parcial no Código Civil; 
+c) provimento integral, diante da vedação do aval parcial pelo Código Civil e da proibição implícita do 
+aval póstumo pela Lei Uniforme de Genebra; 
+d) provimento integral, em razão da falta de inclusão na ação de execução da avalizada, já que a 
+responsabilidade das avalistas é acessória;  
+e) provimento parcial, apenas quanto à alegação de vedação implícita do aval póstumo pela Lei Uniforme 
+de Genebra.  
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+Bloco 5 
+ 
+7.6 – Aval Simultâneo e Aval Sucessivo 
+O aval simultâneo ocorre quando todos os avalistas garantem o mesmo avalizado.  
+Exemplo: “A” tem um cheque e procura dois avalistas: Neymar e Ivete, que serão avalistas do mesmo 
+avalizado. Nesse caso, estamos diante do aval simultâneo. 
+ 
+O aval sucessivo ocorre quando temos avais superpostos, ou seja, um avalista garante outro avalista.  
+Exemplo: “A” procura o avalista Neymar, e Messi, por sua vez, avaliza Neymar. Neste caso, temos o aval do 
+aval ou o chamado aval sucessivo. 
+ 
+➢ Imaginemos que “A” emitiu um cheque, Neymar simplesmente faz uma assinatura na frente do 
+cheque. Messi também assina em cima de assinatura de Neymar. O aval de Neymar é em branco, pois 
+não diz quem ele está garantindo. Messi fez a mesma coisa, deu um aval em branco sem identificar 
+quem é o avalizado.  
+Quando temos avais superpostos, mas em branco, eles são simultâneos ou sucessivos? Serão 
+simultâneos porque, pela lei especial, quando se tem um aval em branco, o avalizado é o emitente. O 
+STF sumulou o assunto: 
+ 
+Súmula 189 do STF: “Avais em branco e superpostos consideram-se simultâneos e não sucessivos”. 
+ 
+Questão de concurso: 
+Procurador do Estado/MG – 2022 – FGV  
+A empresária individual Cássia Resplendor subscreveu nota promissória com cláusula “sem despesas” em 
+favor de Grão Mogol Papel e Celulose S/A, com vencimento para o dia 14 de novembro de 2022. 
+O título foi endossado para Alfredo Coroaci no dia 7 de novembro de 2022 e, nessa data, foi avalizado em 
+branco por Mendes e Pimentel, cujos avais são superpostos. 
+O endossatário apresentou o título para pagamento ao subscritor no dia 16 de novembro de 2022 e esse 
+alegou não ter condição de pagar, apresentando Silvério para avalizar sua obrigação, o que se concretizou com 
+um aval em preto. 
+Diante da recusa a qualquer moratória, o portador, no mesmo dia, apresentou o título a protesto por falta de 
+pagamento, que foi lavrado no dia 18 de novembro de 2022. 
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+Com base nas informações contidas no texto e na legislação cambial, analise as afirmativas a seguir. 
+I. A cláusula “sem despesas” dispensa o portador do título de levá-lo a protesto para a cobrança de qualquer 
+coobrigado. 
+II. Diante da apresentação a pagamento tempestiva, o portador poderá promover a ação cambial por falta de 
+pagamento em face do subscritor, do endossante e dos avalistas. 
+III. Os avais em branco e superpostos são considerados simultâneos e em favor de Grão Mogol Papel e Celulose 
+S/A. 
+Está correto o que se afirma em: 
+a) I e III, apenas. 
+b) II, apenas. 
+c) I, apenas. 
+d) II e III, apenas. 
+e) I, II e III. 
+Letra C  
+ 
+7.7. Diferença entre aval e fiança 
+Aval 
+Fiança 
+Só pode ser dado nos títulos de créditos 
+Só pode ser dada em contrato 
+Autônomo 
+Acessório 
+Não tem benefício de ordem 
+Tem benefício de ordem 
+ 
+Observações: 
+1ª) O aval só pode ser dado nos títulos de créditos. Não é possível avalizar contrato, por exemplo.  Já a fiança 
+só pode ser dada em contrato (e não em título de crédito). 
+2ª) Em razão da autonomia do aval, em caso de morte, falência ou incapacidade do avalizado, o avalista 
+continua responsável. 
+3ª) O aval não possui benefício de ordem, ao contrário da fiança. 
+Se alguém é fiador em um contrato de locação e o locatário não paga o aluguel, o locador deve acionar 
+primeiro o afiançado e depois o fiador, porque tem benefício de ordem. O problema é que, na prática, não é 
+bem assim, porque as pessoas colocam nos contratos uma cláusula que diz que “os fiadores renunciam 
+expressamente o benefício de ordem”. Já o aval não tem benefício de ordem, então se alguém lhe deu um 
+título de crédito com um avalista, não precisa primeiro executar o avalizado e depois o avalista. 
+
+ 
+ 
+20 
+www.g7juridico.com.br 
+4ª) O art. 1.647 do CC afirma que se alguém é casado e vai prestar aval, é indispensável a autorização do 
+cônjuge, com a exceção do regime de separação absoluta. 
+ 
+CC, art. 1.647: Ressalvado o disposto no art. 1.648, nenhum dos cônjuges pode, sem autorização do outro, 
+exceto no regime da separação absoluta: 
+I - Alienar ou gravar de ônus real os bens imóveis; 
+II - Pleitear, como autor ou réu, acerca desses bens ou direitos; 
+III - Prestar fiança ou aval; 
+IV - Fazer doação, não sendo remuneratória, de bens comuns, ou dos que possam integrar futura meação. 
+Parágrafo único. São válidas as doações nupciais feitas aos filhos quando casarem ou estabelecerem economia 
+separada. 
+ 
+Questão: Aplica-se a regra do art. 1.647 do CC aos títulos de crédito? 
+Essa questão chegou até o STJ e ele entendeu que as leis especiais sobre títulos de crédito nunca exigiram 
+essa autorização do cônjuge do avalista para prestar aval em uma duplicata, nota promissória etc. Assim 
+sendo, o STJ entendeu que tal exigência dificultaria a circulação e a negociação cambial. 
+ 
+✓ Obs.: No caso de títulos de crédito atípicos, o art. 1.647, III do CC é aplicado. 
+ 
+INFORMATIVO 0604 STJ – 21/06/2017 
+A discussão se situa em torno da interpretação do art. 1.647, inciso III, do CC/2002, a estabelecer o 
+consentimento conjugal como requisito de validade do aval, quando o avalista for casado em outros regimes 
+que não o da separação absoluta.  Não obstante a literalidade dos artigos 1.647, inciso II e 1.649 do Código 
+Civil levar ao entendimento no sentido da nulidade do aval prestado sem a devida outorga conjugal, 
+recentemente a Quarta Turma desta Corte Superior, no julgamento do REsp 1.633.399-SP, sob a relatoria do 
+Min. Luis Felipe Salomão, propôs interpretação diferenciada desses enunciados normativos em relação àquela 
+que vinha se desenvolvendo. Sobrelevaram-se, especialmente, as características imanentes dos institutos do 
+direito cambiário, dentre os quais se insere o aval, fazendo-se, ainda, predominar a norma do art. 903 do 
+CC/2002, com a aplicação subsidiária das normas do Código Civil aos títulos de crédito regulados por leis 
+especiais.  
+Com efeito, no sistema cambiário, voltado à segurança das negociações, o título, em regra, está fadado à 
+circulação, podendo colocar, frente a frente, credor e devedor (portador e emitente/sacador) que, no mais 
+
+ 
+ 
+21 
+www.g7juridico.com.br 
+das vezes, não se ligam por atos negociais, senão eminentemente cambiários, o que impossibilita, 
+sobremaneira, qualquer investigação acerca das particularidades dos negócios anteriores, razão, aliás, da 
+vedação legal da possibilidade de os devedores suscitarem defesa que pertina a terceiros contra portadores 
+de boa-fé, ou seja, defesa alheia àqueles com quem estão diretamente ligados, incluindo-se, aqui, também os 
+garantes, avalistas da cadeia de endossos que se poderá estabelecer, característica que decorre da abstração 
+e autonomia. Bem se vê que o aval mais ainda se distancia das peculiaridades do negócio que subjaz, pois ele 
+próprio é autônomo em relação ao crédito consubstanciado no título que, por sua vez, é autônomo em face 
+da relação jurídica subjacente.  
+Nesse sentido, a submissão da validade do aval à outorga do cônjuge do avalista compromete, sobremaneira, 
+a garantia que decorre do instituto, enfraquecendo os próprios títulos de crédito, tão aptos à circulação em 
+face de sua tranquila aceitação no mercado, tranquilidade essa a decorrer das garantias que dimanam de suas 
+características e dos institutos cambiários que os coadjuvam, como o aval. Assim, a interpretação do art. 1647, 
+inciso III, do CCB que mais se concilia com o instituto cambiário do aval e, pois, às peculiaridades dos títulos 
+de crédito é aquela em que as disposições contidas no referido dispositivo hão de se aplicar aos avais 
+prestados nos títulos de crédito regidos pelo próprio Código Civil (atípicos), não se aplicando aos títulos de 
+crédito nominados (típicos) regrados pelas leis especiais, que, atentas às características do direito cambiário, 
+não preveem semelhante disposição, pelo contrário, estabelecem a sua independência e autonomia em 
+relação aos negócios subjacentes. Por fim, salienta-se que a presente modificação de entendimento resulta 
+na pacificação do tema perante a Terceira e Quarta Turmas do Superior Tribunal de Justiça. 
+REsp 1.526.560-MG, Rel. Min. Paulo de Tarso Sanseverino, por unanimidade, julgado em 16/3/2017, DJe 
+16/5/2017. 
+ 
+✓ Em suma: o art. 1647, III do CC se aplica a títulos atípicos/inominados. Os títulos típicos não precisam 
+de autorização do cônjuge para que haja a avalização. 
+ 

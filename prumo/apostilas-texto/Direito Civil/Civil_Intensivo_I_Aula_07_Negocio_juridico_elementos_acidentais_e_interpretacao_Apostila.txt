@@ -1,0 +1,567 @@
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+INTENSIVO I 
+DIREITO CIVIL 
+MÔNICA QUEIROZ 
+AULA 7 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+Tema: Negócios jurídicos (continuação) 
+Sumário 
+● 
+Planos do Negócio Jurídico 
+● 
+Elementos acidentais do negócio jurídico 
+● 
+Interpretação do negócio jurídico 
+● 
+Defeitos do negócio jurídico 
+ 
+ 
+Bloco 1 
+Planos do Negócio Jurídico 
+Pontes de Miranda afirma que o negócio jurídico é formado por três planos: o plano da existência, o plano 
+da validade e o plano da eficácia, com uma ideia de pressuposição, chamado pela doutrina de “Escada 
+Ponteana” ou “Escada Pontiana”. 
+ 
+ 
+
+ 
+2 
+www.g7juridico.com.br 
+ 
+Plano da Existência 
+(substantivos) 
+Plano da Validade 
+(Elementos essenciais de validade 
+do negócio jurídico – art. 104, CC) 
+(adjetivos) 
+Plano da Eficácia 
+Agente 
+Capaz 
+Registro, multa 
+Vontade 
+Livre  
+Elementos acidentais do 
+negócio jurídico: condição, 
+termo e encargo. 
+ 
+Caso o negócio jurídico não 
+apresente nenhum elemento 
+acidental, o negócio será puro 
+e simples. 
+Objeto 
+Lícito possível, determinado ou 
+determinável  
+ 
+Forma 
+Prescrita ou não defesa em lei 
+ 
+ 
+- Plano da Existência: para existir, o negócio jurídico deve apresentar agente, vontade, objeto e forma.  
+ 
+- Plano da Validade: para que o negócio jurídico seja considerado válido, o agente deverá ser capaz, a 
+vontade deverá ser livre, o objeto deverá ser lícito, possível, determinado ou determinável e a forma deve 
+ser prescrita ou não defesa em lei - conforme artigo 104 do CC. 
+ 
+A professora observa que, embora a vontade livre não esteja prevista expressamente no artigo 104 do CC, 
+a doutrina afirma estar inserida de forma implícita em seu inciso I. 
+ 
+CC, art. 104: “A validade do negócio jurídico requer: 
+I - agente capaz; 
+II - objeto lícito, possível, determinado ou determinável; 
+III - forma prescrita ou não defesa em lei.” 
+ 
+Obs. 01 - Invalidade: nulidade ou anulabilidade: se houver violação ao plano da validade, o negócio será 
+inválido. Quando um negócio é inválido, estará sujeito a uma sanção que poderá ser a nulidade ou a 
+anulabilidade. 
+ 
+
+ 
+3 
+www.g7juridico.com.br 
+Obs. 2 - Agente capaz + Legitimação (ex.: vênia conjugal - art. 1647, CC e Lei 8.245/91, art.3º):  
+O agente é considerado capaz quando não for incapaz, isto é, quando não residir nos artigos 3º e 4º do CC.  
+✔ O incapaz ou o relativamente incapaz não podem celebrar negócio jurídico sozinhos, sendo 
+necessário que estejam devidamente representados ou assistidos. 
+ 
+Ocorre que, por vezes, a lei pode exigir legitimação, como a vênia conjugal do cônjuge para alienação de 
+bem imóvel (artigo 1.647 do CC).  
+ 
+CC, art. 1.647: “Ressalvado o disposto no art. 1.648, nenhum dos cônjuges pode, sem autorização do outro, 
+exceto no regime da separação absoluta: 
+I - alienar ou gravar de ônus real os bens imóveis; 
+II - pleitear, como autor ou réu, acerca desses bens ou direitos; 
+III - prestar fiança ou aval; 
+IV - fazer doação, não sendo remuneratória, de bens comuns, ou dos que possam integrar futura meação. 
+Parágrafo único. São válidas as doações nupciais feitas aos filhos quando casarem ou estabelecerem 
+economia separada.” 
+ Lei 8.245/91, art. 3º: “O contrato de locação pode ser ajustado por qualquer prazo, dependendo de vênia 
+conjugal, se igual ou superior a dez anos. 
+Parágrafo único. Ausente a vênia conjugal, o cônjuge não estará obrigado a observar o prazo excedente.” 
+ 
+A professora ressalta que a vênia conjugal não é necessária para a locação de bem imóvel desde que o 
+prazo não seja superior a dez anos, conforme artigo 3º da Lei 8.245/91. 
+ 
+Obs. 3 Vontade livre: a vontade será livre quando não estiver inquinada/maculada por qualquer vício de 
+consentimento (erro, dolo, coação, lesão e estado de perigo). 
+ 
+Obs. 4 Objeto lícito, possível, determinado ou determinável:  
+O objeto é lícito quando ele está em conformidade com o ordenamento jurídico. 
+Ex.: o contrato de compra e venda de cocaína, à luz da Escada Ponteana, existe, pois possui agente, 
+vontade, objeto e forma; contudo, não é válido, por possuir objeto ilícito. 
+ 
+Além de lícito, o objeto também deve ser possível materialmente. 
+Ex.: contrato de compra e venda de lotes na lua, à luz da Escada Ponteana, existe, pois possui agente, 
+vontade, objeto e forma; contudo, não é válido ante a ausência de possibilidade material. 
+
+ 
+4 
+www.g7juridico.com.br 
+ 
+Da mesma forma, o objeto deve ser determinado (ex.: venda da casa “x” ou do carro “y”) ou determinável 
+(sendo possível que ocorra no futuro).  
+O que não se aceita é um objeto que se quede para todo o sempre em estado de indeterminação (ex.: 
+venda de grãos sem especificação). 
+ 
+✔ Nesta seara, nasce a possibilidade de dar coisa incerta (“determinável”). 
+ 
+Obs. 5 - Forma prescrita ou não defesa em lei:  
+A forma é o modo pelo qual a vontade livre se apresenta na sociedade. Trata-se do modo de veiculação 
+da vontade. A forma é a prescrita ou não defesa (proibida) em lei, de forma que uma vez prescrita pela lei 
+uma determinada forma, ela deve ser seguida sob pena de ser o negócio jurídico inválido.  
+ 
+Em determinados casos, a lei proíbe determinadas formas e, caso seja realizada, o negócio jurídico será 
+inválido em razão do descumprimento da proibição.   
+ 
+Bloco 2 
+ 
+A professora menciona a forma prescrita no artigo 108 do CC, o qual afirma que deve ser observado, na 
+venda de imóvel com valor superior a trinta salários-mínimos, o contrato de compra e venda por escritura 
+pública (cartório de notas).  
+Entretanto, se inferior a trinta vezes o salário-mínimo, também poderá ser realizado por instrumento 
+particular, sendo, contudo, uma opção sua realização por escritura pública (neste caso, as partes podem 
+se valer de um instrumento particular). 
+ 
+CC, art. 108: “Não dispondo a lei em contrário, a escritura pública é essencial à validade dos negócios 
+jurídicos que visem à constituição, transferência, modificação ou renúncia de direitos reais sobre imóveis 
+de valor superior a trinta vezes o maior salário mínimo vigente no País.” 
+ 
+Fato é que, independente de ser realizado por escritura pública ou por instrumento particular, deve ser 
+registrado no Cartório  de Registro de Imóvel (onde o imóvel está matriculado), pois os imóveis se 
+transferem com o registro. 
+ 
+✔ O registro é imprescindível para a transferência do imóvel – arts. 1.245 a 1.247, CC. 
+
+ 
+5 
+www.g7juridico.com.br 
+ 
+O Enunciado nº 289 da CJF considera como parâmetro o valor atribuído pelas partes contratantes, não 
+refletindo, contudo, o entendimento do STJ. 
+ 
+Enunciado nº 289, CJF: “O valor de 30 salários mínimos constante no art. 108 do Código Civil brasileiro, em 
+referência à forma pública ou particular dos negócios jurídicos que envolvam bens imóveis, é o atribuído 
+pelas partes contratantes e não qualquer outro valor arbitrado pela Administração Pública com finalidade 
+tributária.” (negrito nosso) 
+ 
+Para o STJ: 
+REsp nº 1.099.480 – MG, 4ª Turma: o valor a ser considerado é o da avaliação pelo Fisco. 
+ 
+Atenção: se a lei não prescrever ou proibir forma nenhuma, a forma será livre.  
+O artigo 107 do CC traz o princípio da liberdade das formas: 
+ 
+CC, art. 107: “A validade da declaração de vontade não dependerá de forma especial, senão quando a lei 
+expressamente a exigir.” 
+ 
+- Plano da Eficácia: neste plano, verifica-se a produção de efeitos do negócio jurídico, que deve ser 
+existente e válido. 
+ 
+ELEMENTOS ACIDENTAIS DO NEGÓCIO JURÍDICO:  
+Os elementos são chamados de “acidentais” porque eles podem aparecer ou não. 
+ 
+✔ A um negócio jurídico que não apresente nenhum elemento acidental, dá-se o nome de “negócio 
+puro e simples”. Exemplo: doação sem condição, sem termo e sem encargo. 
+ 
+ 
+1) CONDIÇÃO: 
+Conceito: condição é a cláusula que, derivando exclusivamente da vontade das partes, subordina os efeitos 
+ou o fim dos efeitos do negócio a evento futuro e incerto. 
+ 
+Características:  
+
+ 
+6 
+www.g7juridico.com.br 
+a) Voluntariedade: toda condição, necessariamente, deriva da vontade das partes. Desta forma, não existe 
+condição legal. 
+Ex.: venda de imóvel com valor superior a trinta vezes o salário-mínimo. Pergunta-se: a exigência de 
+escritura pública é uma condição?  
+A resposta é negativa, pois se trata de exigência legal em razão do valor (artigo 108 do CC), não se tratando 
+de condição por não decorrer da vontade das partes. 
+ 
+b) Futuridade: a condição é algo que se projeta para o futuro. 
+ 
+c) Incerteza: o que se projeta para o futuro pode ou não acontecer. 
+ 
+Espécies: 
+ 
+1ª Classificação: 
+a) Condição suspensiva (art. 125): a condição suspensiva atua deliberando a inoperância da vontade 
+manifestada inicialmente. 
+Ex.: Vou te dar um carro se Maria se casar. 
+ 
+Neste caso, não há direito adquirido, mas sim expectativa de direito (também chamado de direito 
+eventual). Apenas com o implemento da condição se adquire o direito: com o casamento de Maria, o 
+sujeito adquire o direito e o negócio passa a produzir seus efeitos. 
+ 
+ 
+ 
+Desta forma, a condição suspensiva suspende a aquisição do direito.  
+ 
+Bloco 3 
+ 
+CC, art. 125: “Subordinando-se a eficácia do negócio jurídico à condição suspensiva, enquanto esta se não 
+verificar, não se terá adquirido o direito, a que ele visa. 
+
+ 
+7 
+www.g7juridico.com.br 
+ 
+b) Condição Resolutiva (art. 127): a condição resolutiva põe fim ao negócio jurídico. 
+Ex.: “A” deixa “B” usar o carro até que Maria se case. 
+ 
+Neste caso, o casamento de Maria é uma condição resolutiva, pois o implemento da  condição resolve o 
+negócio. 
+ 
+ 
+ 
+CC, art. 127: “Se for resolutiva a condição, enquanto esta se não realizar, vigorará o negócio jurídico, 
+podendo exercer-se desde a conclusão deste o direito por ele estabelecido.” 
+ 
+2ª Classificação: 
+a) Condições lícitas: são condições não contrárias à lei, à ordem pública ou aos bons costumes (art. 122, 
+1ª met., CC) 
+ 
+b) Condições ilícitas/proibidas/vedadas: art. 122, 2ª met, CC. É aquela contrária à lei, à ordem pública, 
+aos bons costumes. 
+ 
+O artigo 122 do CC traz duas condições ilícitas: a perplexa e a potestativa pura. 
+ 
+CC, art. 122: “São lícitas, em geral, todas as condições não contrárias à lei, à ordem pública ou aos bons 
+costumes; entre as condições defesas se incluem as que privarem de todo efeito o negócio jurídico, ou o 
+sujeitarem ao puro arbítrio de uma das partes.” 
+ 
+Condição perplexa: é aquela que priva o negócio de seus efeitos naturais. 
+Ex.: “A” afirma que dará um carro a “B” se “B” não o utilizar. 
+ 
+
+ 
+8 
+www.g7juridico.com.br 
+Condição potestativa pura: é aquela cujo implemento fica ao alvedrio/arbítrio exclusivo de uma das 
+partes. 
+Ex.: “A” afirma que dará um carro a “B” se “A” sair de camisa branca no dia seguinte. É uma condição 
+potestativa pura, pois seu implemento depende exclusivamente de “A”. 
+ 
+Atenção para não confundir: potestativa pura  x  meramente potestativa 
+A condição potestativa pura é aquela que o implemento fica ao arbítrio de uma das partes, ao passo que 
+a condição meramente potestativa é aquela que o implemento da condição depende de uma das partes, 
+mas também de outros fatores. 
+ 
+Por não depender de apenas uma das partes, a condição meramente potestativa é permitida. 
+ 
+Exemplo (condição meramente potestativa): “A” afirma que dará um carro a “B” se “A” passar no concurso 
+que será realizado na próxima semana. Neste caso, para passar na prova, “A” não dependerá apenas de si 
+mesmo, mas também do insucesso dos demais candidatos. 
+ 
+ELEMENTOS ACIDENTAIS DO NEGÓCIO JURÍDICO: 
+2) TERMO: 
+ 
+Conceito: o termo é a cláusula acessória que subordina os efeitos ou o fim dos efeitos do negócio a um 
+evento futuro e certo. 
+ 
+Características:  
+1) O termo pode decorrer da vontade das partes ou da lei, tanto é assim que existem os termos legais; 
+ 
+2) Futuridade: o termo é algo que se projeta para o futuro; e  
+ 
+3) Certeza: o termo é algo que, no futuro, com certeza irá ocorrer. 
+ 
+Espécies: 
+1ª Classificação 
+ 
+a) Termo inicial/suspensivo/a quo: previsto no artigo 131 do CC. 
+Ex.: “A”  no contrato de doação, afirma que o doará seu carro a “B” no dia 25/12/2027. 
+
+ 
+9 
+www.g7juridico.com.br 
+Neste caso, o dia 25/12/2027 é um termo inicial, pois a partir desta data o contrato de doação começará 
+a produzir seus efeitos. 
+ 
+Não suspende a aquisição do direito, mas sim o seu exercício:             
+ 
+CC, art. 131: “O termo inicial suspende o exercício, mas não a aquisição do direito.” 
+ 
+✔ Condição suspensiva: suspende a aquisição de direito; 
+✔ Termo inicial: suspende o exercício do direito. 
+ 
+b) Termo final/resolutiva/ad quem: coloca fim a produção de efeitos do negócio jurídico. 
+Ex.: “A” autoriza que “B” utilize seu carro até dia 01/09/2026; 
+Neste caso, o termo final é dia 01/09/2026, de forma que o negócio jurídico produzirá seus efeitos apenas 
+até esta data. 
+ 
+ 
+ 
+ 
+2ª Classificação: nesta classificação, a incerteza não se refere à ocorrência no futuro, mas sim quanto ao 
+tempo, ou seja, quando ocorrerá no futuro: 
+ 
+a) Termo certo: sabe-se quando acontecerá no futuro. 
+Ex.: “A” dará o carro a “B” no dia 25/12/2027. 
+ 
+b) Termo incerto: é aquilo que se sabe que ocorrerá no futuro, mas não se sabe quando. 
+Ex.: “A” dará o carro a “B” quando “C” morrer.  
+
+ 
+10 
+www.g7juridico.com.br 
+A morte de “C” é certa, mas não se sabe quando ocorrerá. 
+ 
+Obs.: A professora ressalta que nem sempre a morte será considerada um termo incerto, pois pode 
+aparecer como condição nas questões de prova. 
+Ex.: “A” dará o carro a “B” se “C” morrer antes de “D”.                                      
+Neste caso, a morte aparece como condição e não como termo.                                   
+ 
+Bloco 4 
+ 
+3) ENCARGO/MODO (arts. 136 e 137, CC) 
+ 
+Conceito: Encargo é a restrição que se impõe à vontade obtida pelo beneficiário, em que se estabelece 
+uma obrigação para com terceiro ou para com a coletividade ou para com o próprio instituidor.  
+ 
+Encargo = liberalidade + ônus. 
+ 
+Ex.1: “A” doa seu carro para “B”, a fim de que ele leve seus filhos na escola pelos próximos seis meses. 
+Nos dois casos, há um encargo. 
+Ex.2: “A” doa uma casa para “B”, a fim de que ele cuide do jardim. 
+ 
+Obs. 01: O encargo tem cabimento apenas em negócios jurídicos gratuitos, como um contrato de doação 
+e no testamento. 
+ 
+Obs. 02: A condição suspensiva suspende a aquisição do direito, ao passo que o encargo não suspende a 
+condição ou o exercício do direito. Da mesma forma, a condição suspensiva sempre vem acompanhada da 
+partícula “se” e o encargo de expressões como “para que” e "a fim de”. 
+ 
+Obs. 03: O encargo não suspende a aquisição do direito nem o exercício do direito.  
+Todavia, o encargo não pode ser encarado como mero conselho. Se houver o descumprimento do encargo 
+por parte do beneficiário, o negócio poderá ser revogado. A depender do encargo, o MP pode exigir seu 
+cumprimento. 
+ 
+CC, art. 553: “O donatário é obrigado a cumprir os encargos da doação, caso forem a benefício do doador, 
+de terceiro, ou do interesse geral. 
+
+ 
+11 
+www.g7juridico.com.br 
+Parágrafo único. Se desta última espécie for o encargo, o Ministério Público poderá exigir sua execução, 
+depois da morte do doador, se este não tiver feito.” 
+ 
+INTERPRETAÇÃO DO NEGÓCIO JURÍDICO (Arts. 111/114, CC) 
+Com a interpretação, busca-se a melhor leitura do negócio jurídico.  
+ 
+O artigo 113 do CC preceitua a observância da boa-fé objetiva (que é um princípio), que é um padrão de 
+comportamento honesto, leal, probo. 
+ 
+CC, art. 113: “Os negócios jurídicos devem ser interpretados conforme a boa-fé e os usos do lugar de sua 
+celebração.” 
+ 
+✔ O art. 113 do CC traz a boa-fé objetiva em sua função interpretativa. 
+ 
+Alterações promovidas no art. 113 do CC pela Lei nº 13.874/19 
+A Lei nº 13.874/19 é a chamada Lei da Liberdade Econômica e propõe a menor intervenção possível do 
+Estado no domínio econômico. 
+ 
+O artigo 113, §1º, inciso I, do CC, reconhece o dinamismo de um negócio e a impossibilidade de serem 
+tolerados comportamentos contraditórios, conforme a teoria do Venire contra factum proprium. 
+ 
+✔ Pela teoria do Venire contra factum proprium, uma pessoa não pode agir de forma contraditória, 
+devendo ser coerente.  
+ 
+CC, art. 113, § 1º: “A interpretação do negócio jurídico deve lhe atribuir o sentido que:  
+I - for confirmado pelo comportamento das partes posterior à celebração do negócio; (Incluído pela Lei nº 
+13.874, de 2019) 
+II - corresponder aos usos, costumes e práticas do mercado relativas ao tipo de negócio; (Incluído pela Lei 
+nº 13.874, de 2019) 
+III - corresponder à boa-fé; (Incluído pela Lei nº 13.874, de 2019) 
+IV - for mais benéfico à parte que não redigiu o dispositivo, se identificável; e (Incluído pela Lei nº 13.874, 
+de 2019) 
+
+ 
+12 
+www.g7juridico.com.br 
+V - corresponder a qual seria a razoável negociação das partes sobre a questão discutida, inferida das 
+demais disposições do negócio e da racionalidade econômica das partes, consideradas as informações 
+disponíveis no momento de sua celebração. (Incluído pela Lei nº 13.874, de 2019) 
+ 
+ 
+O inciso II do §1º do artigo 113 preceitua que a interpretação do negócio jurídico deve “corresponder aos 
+usos, costumes e práticas do mercado relativas ao tipo de negócio”. 
+ 
+O inciso III do §1º do artigo 113, por sua vez, dispõe que a interpretação do negócio jurídico deve 
+“corresponder à boa-fé”, referindo-se à boa-fé objetiva e reproduzindo, basicamente, o caput do inciso. 
+ 
+O inciso IV do mesmo parágrafo menciona que a interpretação deve atribuir o sentido que “for mais 
+benéfico à parte que não redigiu o dispositivo, se identificável” – interpretação contra o estipulador. 
+ 
+✔ Contrato de Adesão x Contrato Paritário: 
+Contrato de Adesão é aquele em que o conteúdo é imposto unilateralmente por uma das partes, 
+ao passo que no Contrato Paritário ambas as partes discutem cada uma de suas cláusulas. 
+ 
+Interpretação contra o estipulador/interpretação mais favorável ao aderente: se uma cláusula elaborada 
+por apenas uma das partes for considerada ambígua, será interpretada de forma contrária ao estipulador 
+e 
+favorável 
+àquele 
+que 
+apenas 
+anuiu. 
+Trata-se 
+da 
+chamada 
+interpretação 
+contra 
+o 
+estipulador/interpretação mais favorável ao aderente. 
+
+ 
+13 
+www.g7juridico.com.br 
+ 
+✔ Em relação a este inciso IV, não se trata de uma inovação da Lei nº 13.874/19 por refletir o disposto 
+no artigo 423 do CC. Contudo, afirma que a inovação desta lei, ao inserir o inciso em comento, é, 
+na verdade, ampliar a perspectiva, pois também deve ser aplicado aos contratos paritários e não 
+apenas aos contratos de adesão, como é o caso do artigo 423 (embora seja mais difícil a 
+identificação de qual das partes redigiu uma cláusula no contrato paritário). 
+ 
+CC, art. 423: “Quando houver no contrato de adesão cláusulas ambíguas ou contraditórias, dever-se-á 
+adotar a interpretação mais favorável ao aderente.” 
+ 
+O inciso V do §1º do artigo 113  afirma que a interpretação deve “V - corresponder a qual seria a razoável 
+negociação das partes sobre a questão discutida, inferida das demais disposições do negócio e da 
+racionalidade econômica das partes, consideradas as informações disponíveis no momento de sua 
+celebração.”  
+ 
+A doutrina afirma se tratar de nova cláusula geral. 
+ 
+ 
+ 
+Por fim, o §2º do artigo 113 do CC prevê que “as partes poderão livremente pactuar regras de 
+interpretação, de preenchimento de lacunas e de integração dos negócios jurídicos diversas daquelas 
+previstas em lei”.  
+ 
+Desta forma, possibilita a inserção no próprio contrato de como deverá ser interpretado (princípio da 
+autonomia privada). 
+
+ 
+14 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+Bloco 5 
+ 
+Teorias que versam sobre a interpretação do ato negocial: 
+a) Teoria da Vontade/Subjetiva/Voluntarística: a intenção das partes deve prevalecer sobre a vontade 
+manifestada. 
+ 
+b) Teoria Objetiva/da Declaração: impõe a prevalência das palavras expostas. 
+ 
+Questão: Qual a teoria adotada pelo Código Civil? 
+Dispõe o art. 112 do CC que “nas declarações de vontade se atenderá mais à intenção nelas 
+consubstanciada do que ao sentido literal da linguagem.” 
+ 
+Para parte da doutrina, como Nelson Rosenvald, o dispositivo adota uma posição intermediária entre as 
+duas teorias, em razão do trecho “à intenção nelas consubstanciada”. Contudo, alguns doutrinadores 
+discordam do posicionamento acima, como o professor Flávio Tartuce, que afirma ter sido adotada a 
+teoria subjetiva.  
+ 
+O artigo 111 do CC afirma que “o silêncio importa anuência, quando as circunstâncias ou os usos o 
+autorizarem, e não for necessária a declaração de vontade expressa”.  
+✔ Desta forma, nem sempre o silêncio será interpretado como consentimento. 
+ 
+Exemplo: na doação, o silêncio será interpretado como anuência desde que não se trate de doação com 
+encargo, ocasião em que deverá ser expressa em razão do ônus a ser assumido. 
+ 
+
+ 
+15 
+www.g7juridico.com.br 
+CC, art. 539: “O doador pode fixar prazo ao donatário, para declarar se aceita ou não a liberalidade. Desde 
+que o donatário, ciente do prazo, não faça, dentro dele, a declaração, entender-se-á que aceitou, se a 
+doação não for sujeita a encargo.” 
+ 
+Por fim, de acordo com o art. 114 do CC, “os negócios jurídicos benéficos e a renúncia interpretam-se 
+estritamente”. 
+ 
+Obs.: Negócio jurídico benéfico é aquele que beneficia apenas uma das partes. Desta forma, no negócio 
+jurídico em que se renuncia a algo, deve ser aplicada a interpretação restritiva. 
+ 
+DEFEITOS DO NEGÓCIO JURÍDICO  
+O negócio jurídico pode ser defeituoso de duas formas: por padecer de vício de consentimento ou de vício 
+social. 
+ 
+1) Vícios do Consentimento: também chamado de vícios da vontade. 
+Conceito: Os vícios de consentimento perturbam o processo de elaboração e/ou exteriorização da 
+vontade, de tal modo que a vontade manifestada não corresponda à vontade real do agente. 
+ 
+São eles: erro, dolo, coação, lesão e estado de perigo. 
+ 
+ 
+Efeito: o negócio que possua defeito será anulável, conforme art. 171, II, do CC, sendo cabível uma ação 
+anulatória, no prazo de 04 anos, nos termos do art. 178, II, do CC.   
+ 
+CC, art. 171: “Além dos casos expressamente declarados na lei, é anulável o negócio jurídico: 
+I - por incapacidade relativa do agente;” 
+ 
+CC, art. 178: “É de quatro anos o prazo de decadência para pleitear-se a anulação do negócio jurídico, 
+contado: 
+(...) 
+
+ 
+16 
+www.g7juridico.com.br 
+II - no de erro, dolo, fraude contra credores, estado de perigo ou lesão, do dia em que se realizou o negócio 
+jurídico;” 
+ 
+2) Vícios Sociais 
+Conceito: Nos vícios sociais, a vontade manifestada corresponde à vontade real do agente, porém, o 
+ordenamento não a acolhe. 
+ 
+São eles: fraude contra credores e simulação. 
+ 
+Efeitos:  
+a) Fraude contra credores: o negócio que possua este defeito será anulável, conforme art. 171, II, do CC, 
+sendo cabível ação pauliana ou revocatória, no prazo de 04 anos, nos termos do art. 178, II, do CC. 
+ 
+ 
+b) Simulação: a simulação é um vício mais gravoso que os demais, motivo pelo qual o negócio será nulo, 
+conforme art. 167, do CC, sendo cabível a ação declaratória de nulidade, sem previsão de prazo para 
+interposição, nos termos do artigo art. 169, do CC. 
+ 
+CC, art. 167: “É nulo o negócio jurídico simulado, mas subsistirá o que se dissimulou, se válido for na 
+substância e na forma.” 
+ 
+CC, art. 169: “O negócio jurídico nulo não é suscetível de confirmação, nem convalesce pelo decurso do 
+tempo.” 
+ 
+✔ Convalescer = curar. 
+ 

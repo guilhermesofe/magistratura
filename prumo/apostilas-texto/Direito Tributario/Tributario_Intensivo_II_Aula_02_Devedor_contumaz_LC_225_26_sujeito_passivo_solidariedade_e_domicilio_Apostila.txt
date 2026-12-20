@@ -1,0 +1,925 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+INTENSIVO II  
+RENATO DE PRETTO 
+DIREITO TRIBUTÁRIO 
+AULA 2 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Tema: devedor contumaz; sujeito passivo; responsabilidade tributária 
+ 
+ 
+SUMÁRIO  
+DEVEDOR CONTUMAZ (LC Nº 225/26) 
+SUJEITO PASSIVO DA OBRIGAÇÃO TRIBUTÁRIA 
+SOLIDARIEDADE TRIBUTÁRIA (arts. 124/125, CTN) 
+DOMICÍLIO TRIBUTÁRIO 
+RESPONSABILIDADE TRIBUTÁRIA (ARTS. 128/138, CTN) 
+RESPONSABILIDADE POR SUCESSÃO (arts. 129/133, CTN) 
+RESPONSABILIDADE LEGAL OU DE TERCEIROS (arts. 134/135, CTN) 
+ 
+ 
+BLOCO 01 
+ 
+DEVEDOR CONTUMAZ (LC Nº 225/26) 
+ 
+LC nº 225/2026: institui o Código de Defesa do Contribuinte. 
+ 
+Devedor contumaz: inadimplência usada como estratégia empresarial, com concorrência desleal financiada pela 
+sonegação (art. 146-A, CF). A Portaria Conjunta RFB/PGFN/MF nº 6/2026 disciplina sua qualificação e tratamento. 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+Requisitos do devedor contumaz: 
+● Inadimplência substancial, reiterada e injustificada, apurada em procedimento específico; 
+● Substancialidade federal: créditos irregulares de ao menos R$ 15 milhões e superiores a 100% do patrimônio 
+conhecido (art. 11, § 2º, I, a). 
+o Os limites federais não se aplicam automaticamente a estados e municípios, que dependem de 
+regulamentação própria. 
+● Reiteração: irregularidade por quatro períodos consecutivos ou seis alternados em 12 meses (art. 11, § 2º, II). 
+● Mora injustificável: falta de motivo objetivo que afaste a contumácia (art. 11, § 2º, III). 
+ 
+Principais sanções ao devedor contumaz (art. 13, LC nº 225/2026): Vedação à recuperação judicial (STF, ADI 7943); 
+Impossibilidade de transação tributária; Inaptidão do CNPJ; Exclusão de licitações; Inclusão em lista pública de devedores; 
+Convolação da recuperação em falência a pedido da Fazenda Pública (STF, ADI 7943). 
+ 
+Dispositivos relevantes da LC 225/2026: 
+● Art. 3º – princípios gerais da Administração Tributária; 
+● Art. 4º – catálogo nacional de direitos do contribuinte/responsável; 
+● Art. 6º – resolução cooperativa e consensual das controvérsias; trata das normas de fomento à resolução 
+cooperativa e consensual das controvérsias, também decorrência do art. 145, § 3º, da CF/88, que enumera cinco 
+novos princípios constitucionais tributários trazidos pela reforma tributária – simplicidade, transparência, 
+cooperação, justiça tributária e defesa do meio ambiente; 
+● Art. 7º – transparência e consolidação normativa; trata da transparência e da consolidação normativa nos litígios 
+no âmbito da relação jurídico-tributária — igualmente decorrência do princípio da transparência do art. 145, § 
+3º, da CF; 
+● Arts. 8º a 10 – regime dos contribuintes bons pagadores e cooperativos; tratam do regime de duas outras espécies 
+de contribuintes, além do devedor contumaz — os chamados "bons pagadores" e os "cooperativos". Ou seja, o 
+Código de Defesa do Contribuinte traz um catálogo de três espécies de devedores: o bom pagador, o cooperativo 
+e o devedor contumaz; 
+● Arts. 11 e 12 – definição e procedimento de qualificação do devedor contumaz 
+ 
+(2026/FUNDATEC/PGE-SP/Residente Jurídico) Para os fins da Lei Complementar nº 225/2026, que instituiu o Código de 
+Defesa do Contribuinte, considera-se: 
+ 
+I. Devedor contumaz o sujeito passivo cujo comportamento fiscal se caracteriza pela inadimplência substancial, reiterada 
+e injustificada de tributos. 
+II. Inadimplência reiterada a manutenção de créditos tributários em situação regular em, pelo menos, 4 períodos de 
+apuração consecutivos ou em 6 períodos de apuração alternados, no prazo de 12 meses. 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+III. Inadimplência substancial, em âmbito estadual, a existência de créditos tributários em situação irregular, inscritos em 
+dívida ativa ou constituídos e inadimplidos conforme previsto em legislação própria, a qual não poderá prever valores 
+distintos dos previstos para o âmbito federal. 
+ 
+Quais estão corretas? 
+A) Apenas I. 
+B) Apenas I e III. 
+C) Apenas II e III. 
+D) I, II e III. 
+ 
+GABARITO: A. 
+ 
+O item II da questão está incorreto por trocar "situação irregular" por "situação regular" — a manutenção de créditos 
+tributários deve estar em situação IRREGULAR para caracterizar a inadimplência reiterada. 
+ 
+O item III está incorreto porque, embora a margem federal seja de R$ 15 milhões (art. 11, § 2º, I, a, da LC 225/2026), os 
+entes estaduais, distritais e municipais têm liberdade para fixar seus próprios valores de substancialidade — a legislação 
+estadual/municipal NÃO está obrigada a seguir os valores federais, ao contrário do que constava no item. 
+ 
+● Jurisprudência do STF, ADI 7.513 – devedor contumaz e sanções políticas: 
+ 
+Constitucionalidade do regime paulista aplicável aos devedores reiterados de ICMS, desde que presentes critérios 
+objetivos, processo administrativo, defesa e proporcionalidade. 
+ 
+(análise, na atualidade, no contexto com a LC nº 225/26). 
+ 
+Ementa: Direito tributário. Ação direta de inconstitucionalidade. Regime especial de fiscalização. Devedor contumaz. (...) 
+A questão em discussão consiste em saber se a legislação que sujeita o devedor contumaz a regime especial de tributação 
+do ICMS configura sanção política tributária, vedada pela Constituição Federal à luz dos arts. 1º, IV, 5º, XIII e LIV, e 170, 
+parágrafo único, bem como do princípio da proporcionalidade. (...) 5. O Supremo Tribunal Federal tem firme 
+entendimento no sentido da inconstitucionalidade da adoção de métodos coercitivos indiretos pelo Estado para compelir 
+o contribuinte inadimplente ao pagamento dos tributos devidos (Súmulas 70, 323 e 547, do STF; Temas 31, 856 e 732 de 
+Repercussão Geral). 6. Não obstante, “não há que se falar em sanção política se as restrições à prática de atividade 
+econômica objetivam combater estruturas empresariais que têm na inadimplência tributária sistemática e consciente sua 
+maior vantagem concorrencial. Para ser tida como inconstitucional, a restrição ao exercício de atividade econômica deve 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+ser desproporcional e não-razoável” (ADI 173, Rel. Min. Joaquim Barbosa, DJe 20/3/2009). (...) 7. A atuação estatal para 
+coibir práticas empresariais orientadas à inadimplência contumaz é amparada pelos princípios da livre concorrência (art. 
+170, IV), da capacidade contributiva (art. 145, § 1º) e da isonomia (art. 5º, caput e 150, II), constituindo instrumento 
+legítimo de tutela da ordem econômica e do equilíbrio competitivo no mercado. (STF, ADI 7513, Relator(a): CRISTIANO 
+ZANIN, Tribunal Pleno, julgado em 09-03-2026, PROCESSO ELETRÔNICO DJe-s/n  DIVULG 10-04-2026  PUBLIC 13-04-2026) 
+ 
+Contexto do julgamento: chegou ao STF uma ação direta de inconstitucionalidade questionando se o devedor contumaz 
+de ICMS, segundo a legislação paulista, poderia se submeter a regime especial de fiscalização (regime próprio e mais 
+rigoroso, distinto do regime aplicável aos demais contribuintes de ICMS). 
+ 
+O STF entendeu que sim, é constitucional, por guardar correspondência com o princípio da proporcionalidade: a restrição 
+a atividades econômicas do devedor contumaz não configura sanção política vedada (Súmulas 70, 323 e 547 do STF), pois 
+o objetivo é combater estruturas empresariais que fazem da inadimplência tributária sistemática e consciente sua maior 
+vantagem concorrencial — e isso é especialmente prejudicial à livre concorrência, já que a empresa inadimplente 
+consegue praticar preços menores que as concorrentes que pagam seus tributos regularmente. 
+ 
+Esse julgamento de março de 2026 guarda relação direta com a caracterização do devedor contumaz feita pelo Código de 
+Defesa do Contribuinte (LC 225/2026). 
+ 
+SUJEITO PASSIVO DA OBRIGAÇÃO TRIBUTÁRIA 
+(inoponibilidade, solidariedade e domicílio tributário) 
+ 
+Princípio da inoponibilidade das convenções particulares ao fisco 
+ 
+Art. 123, CTN. Salvo disposições de lei em contrário, as convenções particulares, relativas à responsabilidade pelo 
+pagamento de tributos, não podem ser opostas à Fazenda Pública, para modificar a definição legal do sujeito passivo das 
+obrigações tributárias correspondentes. 
+ 
+A ideia central é que uma convenção particular (contrato entre particulares) não pode alterar o sujeito passivo da 
+obrigação tributária, que deve ser definido pela lei tributária (aplicação do princípio da legalidade — art. 97, III, parte final, 
+do CTN). Guardadas as devidas proporções, é possível traçar um paralelo com o princípio da relatividade dos contratos 
+do Direito Civil: os contratos só produzem efeitos, como regra, entre as partes contratantes, não podendo prejudicar nem 
+beneficiar terceiros — no caso, o Fisco, que não participou do contrato. 
+ 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+● Princípio da inoponibilidade das convenções particulares (art. 123 do CTN) e responsabilidade contratual do 
+locatário por dívidas tributárias sobre o imóvel: 
+ 
+1. Não se pode imputar ao locatário a condição de sujeito passivo direto do IPTU ou das taxas de limpeza e conservação 
+de logradouros públicos, pois "contribuinte do imposto", preceitua o art. 34 do CTN, "é o proprietário do imóvel, o titular 
+do seu domínio útil, ou o seu possuidor a qualquer título", sendo certo que esse último (possuidor a qualquer título) volta-
+se apenas para as situações em que há posse ad usucapionem, e não para o caso de posse indireta exercida pelo locatário. 
+Nem mesmo o contrato de locação, no qual é atribuída ao locatário a responsabilidade pela quitação dos tributos 
+inerentes ao imóvel, tem o condão de alterar o sujeito passivo da obrigação tributária, consoante dispõe o art. 123 do 
+CTN (STJ, REsp 757.897/RJ, Rel. Ministro TEORI ALBINO ZAVASCKI, PRIMEIRA TURMA, julgado em 21/02/2006, DJ 
+06/03/2006, p. 220). 
+ 
+Súmula nº 614, STJ. O locatário não possui legitimidade ativa para discutir a relação jurídico-tributária de IPTU e de taxas 
+referentes ao imóvel alugado nem para repetir indébito desses tributos. 
+ 
+Exemplo: em contrato de locação, é comum que o locatário assuma, além do aluguel, a obrigação de pagar os tributos 
+incidentes sobre o imóvel (ex.: IPTU). Se o locatário não paga o IPTU, o município inscreve o débito em dívida ativa e ajuíza 
+execução fiscal contra o proprietário (locador) — não contra o locatário, ainda que o contrato preveja essa obrigação. Isso 
+porque, pelo art. 34 do CTN, contribuinte do IPTU é o proprietário, o titular do domínio útil, ou o possuidor a qualquer 
+título; e "possuidor a qualquer título", segundo a jurisprudência do STJ, refere-se apenas ao possuidor com ânimo de dono 
+(posse ad usucapionem), não ao locatário, que exerce mera posse direta. Assim, o locatário não pode arguir ilegitimidade 
+de parte em nome próprio nem sequer figurar na execução — quem paga é o proprietário, que depois pode buscar o 
+ressarcimento do locatário por via regressiva, com base no contrato. 
+ 
+Em situação inversa, se o locatário paga o IPTU a maior, também não tem legitimidade ativa para pedir a repetição do 
+indébito, pois não integra a relação jurídico-tributária (Súmula 614 do STJ) — quem tem legitimidade é o próprio sujeito 
+passivo (proprietário, titular do domínio útil ou possuidor com ânimo de dono). 
+ 
+● Impossibilidade de modificação do sujeito passivo do imposto de renda por acordo de pensão alimentícia: 
+ 
+Ação Anulatória. Imposto de Renda. Pensão Alimentícia. Inserção na declaração anual do alimentante. Necessidade. Art. 
+4º, da Lei n. 9.250/1995. Celebração de acordo. Irrelevância. Sujeito passivo da obrigação tributária. Não modificação. 
+ 
+Destaque: Nos termos do art. 4º da Lei n. 9.250/1995, apesar de ser dedutível da base de cálculo do Imposto de Renda, 
+não obstante a existência de eventual acordo celebrado pelo casal, o valor referente à pensão alimentícia, deve constar 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+na declaração anual do responsável pelo pagamento da pensão. (STJ, AgInt no REsp 1.614.328-ES, Rel. Min. Manoel 
+Erhardt (Desembargador Convocado do TRF da 5ª Região), Primeira Turma, por unanimidade, julgado em 06/06/2022, 
+DJe 08/06/2022). 
+ 
+Informações do inteiro teor: Nos termos do art. 4º da Lei n. 9.250/1995, na determinação da base de cálculo sujeita à 
+incidência mensal do imposto de renda poderão ser deduzidas, entre outras, as importâncias pagas a título de pensão 
+alimentícia em face das normas do Direito de Família, quando em cumprimento de decisão ou acordo judicial. 
+Do referido dispositivo legal extrai-se que, apesar de ser dedutível da base de cálculo do Imposto de Renda, o valor 
+referente à pensão alimentícia deve constar na declaração anual do responsável pelo pagamento da pensão. 
+No caso, o autor não informou em sua declaração de imposto de renda os valores pagos a título de pensão alimentícia, 
+sob o argumento de que esses valores foram declarados pela sua ex-esposa, que é beneficiária da pensão alimentícia. 
+O fato de existir acordo celebrado pelo casal não modifica o sujeito passivo da obrigação tributária, tendo em vista que 
+as convenções particulares não são oponíveis ao Fisco, conforme o art. 123 do CTN (salvo disposições de lei em contrário, 
+as convenções particulares, relativas à responsabilidade pelo pagamento de tributos, não podem ser opostas à Fazenda 
+Pública, para modificar a definição legal do sujeito passivo das obrigações tributárias correspondentes). 
+ 
+Exemplo: em um acordo de pensão alimentícia, as partes (ex-cônjuges) combinaram que a mãe, que recebia a pensão em 
+nome do filho, declararia a dedução no seu próprio imposto de renda. O STJ decidiu que isso não é possível: por força do 
+princípio da inoponibilidade das convenções particulares ao Fisco (art. 123 do CTN), a pensão deve constar na declaração 
+de quem efetivamente paga (o alimentante), independentemente do acordo celebrado entre as partes. 
+ 
+Rendimentos recebidos a título de pensão alimentícia. Imposto de renda. Não incidência. Precedente vinculante do STF. 
+ 
+Destaque: Não incide imposto de renda sobre os rendimentos recebidos a título de pensão alimentícia. (STJ, AgInt no 
+REsp 1.992.751-CE, Rel. Ministro Afrânio Vilela, Segunda Turma, por unanimidade, julgado em 10/6/2024, DJe 13/6/2024). 
+ 
+Informações do inteiro teor: O Tribunal de origem entendeu que os valores recebidos pelas dependentes da contribuinte, 
+a título de pensão alimentícia, configurariam acréscimo patrimonial sujeito à incidência do imposto de renda. 
+Contudo, no julgamento da ADI n. 5.422/DF, ao apreciar o tratamento tributário conferido pela legislação federal aos 
+alimentos e pensão alimentícia oriundos do direito de família, o STF deu ao art. 3º, § 1º, da Lei n. 7.713/1988, aos arts. 4º 
+e 46 do Anexo do Decreto n. 9.580/2018 e aos art. 3º, caput, § 1º e art. 4º do Decreto-Lei n. 1.301/1973, interpretação 
+conforme à Constituição Federal para afastar a incidência do imposto de renda sobre valores decorrentes do direito de 
+família percebidos pelos alimentados a título de alimentos ou de pensões alimentícias. 
+No referido julgamento, levando em consideração a Emenda Constitucional n. 64/2010, que alterou o art. 6º da CF/1988, 
+para introduzir a alimentação como direito social, ressaltou-se que os alimentos se destinam a assegurar a manutenção 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+da dignidade da pessoa humana, com base na solidariedade, sendo considerados como direito social, e que é incompatível 
+com a Constituição considerar os alimentos como acréscimo patrimonial. 
+Assim, o imposto de renda não deve incidir sobre verbas indenizatórias ou sobre verbas utilizadas para garantir o acesso 
+ao mínimo existencial, mas sobre valores que se caracterizem como aumento patrimonial. Os alimentos são destinados a 
+satisfazer as necessidades mais básicas de um indivíduo que, sem aquela prestação, não poderá prover seu próprio 
+sustento. Assim, é parcela que assegura a dignidade da pessoa humana, por meio do mínimo existencial, integrando o rol 
+de direitos da personalidade, com todos os consectários próprios. 
+Nesse sentido, assim como qualquer outra atividade estatal, o exercício do poder de tributar outorgado ao Estado deve 
+ocorrer de forma que não comprometa a fruição dos direitos fundamentais dos cidadãos em sua plenitude, incidindo 
+apenas sobre aqueles valores que revelem alguma manifestação de riqueza, ou seja, sobre os ingressos que guardam 
+relação com a ideia de acréscimo ou ganho patrimonial, excluídos aqueles destinados à sobrevivência e garantia das 
+necessidades básicas do sujeito passivo da obrigação tributária. 
+ 
+(2023/MPE-PR//Promotor Substituto) Acerca da obrigação tributária, marque a alternativa incorreta: 
+ 
+A) A obrigação acessória, pelo simples fato da sua inobservância, converte-se em obrigação principal relativamente à 
+penalidade pecuniária. 
+ 
+B) Fato gerador da obrigação acessória é qualquer situação que, na forma da legislação aplicável, impõe a prática ou a 
+abstenção de ato que não configure obrigação principal. 
+ 
+C) O descumprimento da obrigação acessória pode ocasionar a aplicação de multa tributária. 
+ 
+D) De acordo com o entendimento consolidado do STF, a norma legal que altera o prazo de recolhimento de obrigação 
+tributária não se sujeita ao princípio da anterioridade. 
+ 
+E) As convenções particulares, relativas à responsabilidade pelo pagamento de tributos, não podem ser opostas à Fazenda 
+Pública para modificar a definição legal do sujeito passivo, mas pode alterar as obrigações tributárias correspondentes. 
+ 
+GABARITO: E. 
+ 
+BLOCO 02 
+ 
+SOLIDARIEDADE TRIBUTÁRIA (arts. 124/125, CTN) 
+ 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+(i) 
+Solidariedade tributária (só passiva) - espécies: 
+ 
+● natural (“interesse comum” – art. 124, I); ou  
+● legal (art. 124, II, CTN). Exemplos: arts. 30, VI, 42 e 48, Lei nº 8.212/91 
+ 
+Art. 124, CTN. São solidariamente obrigadas: 
+I - as pessoas que tenham interesse comum na situação que constitua o fato gerador da obrigação principal; 
+II - as pessoas expressamente designadas por lei. 
+Parágrafo único. A solidariedade referida neste artigo não comporta benefício de ordem. 
+ 
+Exemplo de solidariedade natural (interesse comum): um imóvel indivisível pertence a dois condôminos, A e B. Havendo 
+dívida de IPTU não paga, o município pode ajuizar a execução fiscal contra A, contra B, ou contra ambos — há 
+solidariedade decorrente do interesse comum na situação que constitui o fato gerador. 
+ 
+Exemplo de solidariedade legal: a Lei nº 8.212/91 (custeio da Seguridade Social) prevê, em diversos dispositivos (arts. 30, 
+VI, 42 e 48), hipóteses de solidariedade entre devedores — como entre o construtor de um imóvel e o proprietário quanto 
+às contribuições previdenciárias da obra. Se o construtor não paga a contribuição devida, o proprietário do imóvel 
+construído pode ser chamado a pagar, sem que caiba alegar benefício de ordem. 
+ 
+● Não responsabilização solidária por si só das empresas do mesmo grupo econômico quanto à CBS e ao IBS: 
+ 
+Art. 24, § 3º, LC nº 214/25. Não enseja responsabilidade solidária a mera existência de grupo econômico quando 
+inexistente qualquer ação ou omissão que se enquadre no disposto no inciso V do caput deste artigo. 
+ 
+A regra, portanto, é que a mera existência de grupo econômico não gera solidariedade automática entre as empresas do 
+grupo, mesmo que uma delas tenha praticado o fato gerador e esteja inadimplente, a outra empresa do mesmo grupo só 
+responderá solidariamente se tiver participado, em conjunto, de ato ou omissão relevante para a configuração da dívida 
+(não apenas por integrar o mesmo grupo). 
+ 
+(ii) 
+Benefício de ordem ou direito de excussão? Incabível. 
+ 
+(iii) 
+Efeitos da solidariedade (art. 125, CTN) 
+ 
+Art. 125 CTN. Salvo disposição de lei em contrário, são os seguintes os efeitos da solidariedade: 
+I - o pagamento efetuado por um dos obrigados aproveita aos demais; 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+II - a isenção ou remissão de crédito exonera todos os obrigados, salvo se outorgada pessoalmente a um deles, subsistindo, 
+nesse caso, a solidariedade quanto aos demais pelo saldo; 
+III - a interrupção da prescrição, em favor ou contra um dos obrigados, favorece ou prejudica aos demais. 
+ 
+(2025/CESPE/CEBRASPE/PC-CE/Delegado de Polícia Civil) No que diz respeito à prescrição e à decadência do crédito 
+tributário e à solidariedade na responsabilidade tributária, assinale a opção correta.  
+ 
+A) O pagamento efetuado por um dos devedores solidários obrigados não aproveita aos demais, caso seja realizado 
+contrariamente ao interesse dos codevedores.  
+ 
+B) Somente as pessoas que tenham interesse comum na situação que constitua o fato gerador serão solidariamente 
+obrigadas ao pagamento do tributo.  
+ 
+C) Em uma ação de execução fiscal contra um dos devedores solidários, a interrupção da prescrição por meio de despacho 
+do juiz que ordenar a citação do referido devedor se estenderá aos demais devedores.  
+ 
+D) Na solidariedade tributária, deve ser observado o benefício de ordem: a cobrança dos devedores solidários deve 
+respeitar a sequência previamente estabelecida na lei.  
+ 
+E) A isenção ou remissão de um crédito tributário outorgada pessoalmente a um dos devedores solidários exonera os 
+demais obrigados ao pagamento do crédito tributário. 
+ 
+GABARITO: C. 
+ 
+O gabarito é a alternativa C, pois reproduz corretamente o inciso III do art. 125 do CTN (a interrupção da prescrição contra 
+um devedor solidário se estende aos demais). As demais alternativas contrariam a literalidade dos arts. 124 e 125 do CTN: 
+a alternativa A inverte a regra do inciso I (o pagamento por um aproveita a todos, mesmo que feito contrariamente ao 
+interesse dos codevedores); a B restringe indevidamente a solidariedade apenas à hipótese de interesse comum, 
+ignorando a solidariedade legal do art. 124, II; a D afirma existir benefício de ordem, que é expressamente vedado pelo 
+parágrafo único do art. 124; e a E afirma que a isenção pessoal exonera os demais, quando na verdade eles continuam 
+solidariamente responsáveis pelo saldo. 
+ 
+DOMICÍLIO TRIBUTÁRIO 
+ 
+● Regra: eleição pelo sujeito passivo; 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+● Exceção (art. 127, § 2º, CTN): eleição com o objetivo de dificultar ou impossibilitar a arrecadação e a fiscalização 
+tributária. 
+ 
+Art. 127, CTN. Na falta de eleição, pelo contribuinte ou responsável, de domicílio tributário, na forma da legislação 
+aplicável, considera-se como tal: 
+I - quanto às pessoas naturais, a sua residência habitual, ou, sendo esta incerta ou desconhecida, o centro habitual de sua 
+atividade; 
+II - quanto às pessoas jurídicas de direito privado ou às firmas individuais, o lugar da sua sede, ou, em relação aos atos ou 
+fatos que derem origem à obrigação, o de cada estabelecimento; 
+III - quanto às pessoas jurídicas de direito público, qualquer de suas repartições no território da entidade tributante. 
+§ 1º Quando não couber a aplicação das regras fixadas em qualquer dos incisos deste artigo, considerar-se-á como 
+domicílio tributário do contribuinte ou responsável o lugar da situação dos bens ou da ocorrência dos atos ou fatos que 
+deram origem à obrigação. 
+§ 2º A autoridade administrativa pode recusar o domicílio eleito, quando impossibilite ou dificulte a arrecadação ou a 
+fiscalização do tributo, aplicando-se então a regra do parágrafo anterior. 
+ 
+Síntese: como regra, o domicílio tributário é escolhido pelo próprio sujeito passivo. Somente na falta dessa escolha é que 
+se aplicam as regras dos incisos I a III (residência habitual da pessoa natural; sede da pessoa jurídica de direito privado, 
+ou cada estabelecimento quanto aos atos que lhe deram origem; qualquer repartição da pessoa jurídica de direito 
+público). Não sendo possível aplicar nenhum desses incisos, aplica-se o § 1º (local dos bens ou dos fatos geradores). 
+Mesmo havendo escolha pelo sujeito passivo, essa eleição pode ser recusada pela autoridade administrativa quando tiver 
+o objetivo de dificultar ou impossibilitar a fiscalização/arrecadação (§ 2º), aplicando-se então a regra do § 1º. 
+ 
+CUIDADO – MUDANÇA DE JURISPRUDÊNCIA NO STJ 
+ 
+Em julgamento realizado em 28/08/2019, o STJ (no AREsp 1.286.122), por meio de sua 1ª Turma, modificando sua 
+orientação jurisprudencial, decidiu que a certidão de regularidade fiscal apenas deve ser expedida se matriz e filiais não 
+possuírem dívidas fiscais. 
+ 
+De fato, anteriormente, o STJ decidia que era “possível a concessão de certidões negativas de débitos tributários às 
+empresas filiais, ainda que conste débito em nome da matriz e vice-versa, em razão de cada empresa possuir CNPJ próprio, 
+a denotar sua autonomia jurídico-administrativa [derivada, aliás, da regra do art. 127, inciso II, do CTN]” (AgRg no REsp 
+1.114.696/AM, Rel. Min. Hamilton Carvalhido, Primeira Turma, DJe 20/10/09). 
+ 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+No entanto, por maioria, em 2019, os Ministros adotaram o novo entendimento citado, utilizando-se como fundamento 
+Recurso Especial Repetitivo julgado em 2013 no sentido de que “a filial é uma espécie de estabelecimento empresarial, 
+fazendo parte do acervo patrimonial de uma única pessoa jurídica, partilhando dos mesmos sócios, contrato social e firma 
+ou denominação da matriz” (REsp 1.355.812) 
+ 
+● Compensação ou restituição de indébitos - Relação jurídico-tributária de filial - Legitimidade ativa da Matriz: 
+ 
+A matriz pode discutir relação jurídico-tributária, pleitear restituição ou compensação relativamente a indébitos de suas 
+filiais. (STJ, PRIMEIRA TURMA, Processo AREsp 1.273.046-RJ, Rel. Min. Gurgel de Faria, Primeira Turma, por unanimidade, 
+julgado em 08/06/2021). 
+ 
+Matriz e filial. Autonomia jurídica. Inexistência. Relação de dependência. Mesma pessoa jurídica. 
+Destaque: O fato de as filiais possuírem CNPJ próprio confere a elas somente autonomia administrativa e operacional 
+para fins fiscalizatórios, não abarcando a autonomia jurídica, já que existe a relação de dependência entre o CNPJ das 
+filiais e o da matriz. (STJ, AgInt no AgInt nos EDcl no AREsp 2.605.869-AM, Rel. Ministro Gurgel de Faria, Primeira Turma, 
+por unanimidade, julgado em 15/9/2025, DJEN 24/9/2025). 
+ 
+● Dissolução irregular da empresa e redirecionamento da execução fiscal ao sócio-gerente: 
+ 
+Súmula 435, STJ. Presume-se dissolvida irregularmente a empresa que deixar de funcionar no seu domicílio fiscal, sem 
+comunicação aos órgãos competentes, legitimando o redirecionamento da execução fiscal para o sócio-gerente. 
+ 
+● Fechamento de filial e subsistência da pessoa jurídica: não cabimento do redirecionamento para os sócios ante a 
+falta de dissolução irregular 
+ 
+O simples fechamento de filial de pessoa jurídica não basta para fundamentar a inclusão de sócio no polo passivo de 
+execução fiscal. (STJ, AgInt no REsp 1.925.113-AC, Rel. Ministro Humberto Martins, Segunda Turma, por unanimidade, 
+julgado em 28/11/2022, DJe 30/11/2022). 
+ 
+Exemplo: uma empresa possuía matriz e uma filial; a filial encerrou suas atividades sem comunicação aos órgãos 
+competentes, mas a matriz continuava existindo normalmente. O STJ entendeu que, como não houve dissolução da 
+pessoa jurídica como um todo (a matriz seguia ativa), não é possível redirecionar a execução fiscal aos sócios apenas pelo 
+fechamento da filial — é a própria pessoa jurídica (ainda existente através da matriz) que responde pela dívida, e não os 
+sócios. 
+ 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+Vale notar que, desde a mudança de entendimento do STJ em 2019, matriz e filiais são tratadas como uma única pessoa 
+jurídica perante o Fisco para fins de certidão de regularidade fiscal (mesmo tendo CNPJs próprios): se qualquer uma delas 
+tiver dívida tributária, nenhuma das demais (incluindo a matriz) conseguirá obter certidão negativa. Pelo mesmo 
+raciocínio, a matriz pode pleitear compensação ou restituição de créditos tributários referentes a indébitos de suas filiais. 
+ 
+● Pagamento do crédito tributário - local: domicílio do sujeito passivo – regra 
+ 
+Art. 159, CTN. Quando a legislação tributária não dispuser a respeito, o pagamento é efetuado na repartição competente 
+do domicílio do sujeito passivo. 
+ 
+● IPVA é devido ao Estado onde o contribuinte possui domicílio tributário: 
+ 
+Tema 708, STF – Acórdão publicado em 16/12/2020.  
+Descrição: Recurso extraordinário em que se discute, à luz dos arts. 24, § 3º, 146, I e III e 155, III, da Constituição federal, 
+a possibilidade de o contribuinte recolher o IPVA em favor do estado onde o veículo encontra-se registrado e licenciado, 
+e não do estado em que o contribuinte mantém sede ou domicílio tributário.  
+Tese firmada: A Constituição autoriza a cobrança do Imposto sobre a Propriedade de Veículos Automotores (IPVA) 
+somente pelo Estado em que o contribuinte mantém sua sede ou domicílio tributário. 
+ 
+Exemplo: um contribuinte tem domicílio tributário reconhecido em São Paulo (onde paga, por exemplo, imposto de 
+renda), mas registra e licencia seu veículo no Paraná, Estado com IPVA mais baixo, para pagar menos imposto. O STF 
+entendeu que essa prática não é válida. A Constituição autoriza a cobrança do IPVA apenas pelo Estado onde o 
+contribuinte efetivamente mantém sua sede ou domicílio tributário, não pelo Estado de simples registro/licenciamento 
+do veículo (Tema 708). A reforma tributária (EC 132/2023) também estendeu a incidência do IPVA a veículos aquáticos e 
+aéreos, além dos terrestres. 
+ 
+Art. 158, CF. Pertencem aos Municípios: 
+(...) III - 50% (cinquenta por cento) do produto da arrecadação do imposto do Estado sobre a propriedade de veículos 
+automotores licenciados em seus territórios e, em relação a veículos aquáticos e aéreos, cujos proprietários sejam 
+domiciliados em seus territórios; 
+ 
+RESPONSABILIDADE TRIBUTÁRIA (ARTS. 128/138, CTN) 
+ 
+Art. 121, CTN. Sujeito passivo da obrigação principal é a pessoa obrigada ao pagamento de tributo ou penalidade 
+pecuniária. 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+Parágrafo único. O sujeito passivo da obrigação principal diz-se: 
+I - contribuinte, quando tenha relação pessoal e direta com a situação que constitua o respectivo fato gerador; 
+II - responsável, quando, sem revestir a condição de contribuinte, sua obrigação decorra de disposição expressa de lei. 
+ 
+(i) 
+Sujeito passivo indireto ou responsável (responsabilidade colateral):  
+ 
+Sujeição à legalidade (arts. 97, III e 128, CTN); 
+ 
+Modos de responsabilidade: responsabilidade pessoal ou exclusiva (exclusão do contribuinte) x responsabilidade 
+subsidiária ou supletiva x responsabilidade solidária 
+ 
+Art. 128, CTN. Sem prejuízo do disposto neste Capítulo, a lei pode atribuir de modo expresso a responsabilidade pelo 
+crédito tributário a terceira pessoa, vinculada ao fato gerador da respectiva obrigação, excluindo a responsabilidade do 
+contribuinte ou atribuindo-a a este em caráter supletivo do cumprimento total ou parcial da referida obrigação. 
+ 
+O art. 128 do CTN deixa claro que não basta a lei indicar qualquer terceira pessoa como responsável tributário, essa 
+terceira pessoa precisa estar vinculada ao fato gerador da respectiva obrigação, de modo que consiga se ressarcir de 
+imediato. Exemplo clássico, previsto no art. 45, parágrafo único, do CTN, é o caso da empresa é responsável tributária 
+pelo recolhimento do imposto de renda devido pelo seu empregado. A empresa não é contribuinte (não é ela quem aufere 
+a renda), mas está vinculada ao fato gerador porque é ela quem paga o salário — por isso consegue reter o valor do 
+imposto devido pelo empregado e repassá-lo diretamente à União, obtendo ressarcimento imediato. 
+ 
+(ii) 
+Exigência de lei complementar à caracterização da responsabilidade tributária: 
+ 
+Art. 146, inciso III, CF (“normas gerais”) 
+ 
+De acordo com a orientação firmada no RE nº 562.276/PR, Tribunal Pleno, Rel. Min. Ellen Gracie, DJe 10/2/11, as leis que 
+instituem cláusula de responsabilidade tributária devem observar as normas gerais de direito tributário previstas em lei 
+complementar, em especial as regras matrizes de responsabilidade estabelecidas pelo CTN, como, v.g., a do art. 135, e as 
+diretrizes fixadas em seu art. 128, sob pena de incidirem em inconstitucionalidade formal. 
+ 
+As normas gerais sobre responsabilidade tributária devem necessariamente vir em lei complementar federal, por força 
+do art. 146, III, da CF, que reserva à lei complementar o tratamento das normas gerais de direito tributário — entre elas, 
+a obrigação tributária (dentro da qual se insere o elemento pessoal do sujeito passivo/responsável), o crédito tributário, 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+a prescrição, a decadência e o lançamento. O CTN, por ter sido recepcionado com status de lei complementar pela CF/88, 
+cumpre esse papel — inclusive quanto às regras-matrizes de responsabilidade tributária (ex.: arts. 128 e 135 do CTN). 
+ 
+(2023/CESPE / CEBRASPE/AGU - Procurador Federal) Acerca da obrigação tributária, no que diz respeito aos sujeitos da 
+relação tributária, assinale a opção correta. 
+ 
+A) Pessoa física pode figurar tanto como sujeito ativo quanto como sujeito passivo de uma relação tributária. 
+ 
+B) O sujeito passivo pode não ser o contribuinte do tributo objeto da relação. 
+ 
+C) o responsável classifica-se em contribuinte e codevedor solidário, sendo certo que a obrigação do segundo decorre de 
+expressa disposição legal. 
+ 
+D) A responsabilidade solidária, em regra, comporta benefício de ordem. 
+ 
+E) A capacidade para ser sujeito passivo de uma relação tributária depende diretamente da capacidade civil. 
+ 
+GABARITO: B. 
+ 
+Nesta questão de prova (AGU/2023), o gabarito é a alternativa B. As demais alternativas estão incorretas: a alternativa A 
+contraria o art. 119 do CTN, segundo o qual apenas pessoa jurídica de direito público pode figurar como sujeito ativo da 
+obrigação tributária (pessoa física não pode); a alternativa C erra ao dizer que o responsável se classifica em contribuinte 
+e codevedor solidário — na verdade, contribuinte e responsável são as duas espécies de sujeito passivo (art. 121, 
+parágrafo único, do CTN), e uma não se confunde com a outra; a alternativa D contraria a vedação expressa ao benefício 
+de ordem na solidariedade tributária (art. 124, parágrafo único, do CTN); e a alternativa E contraria o art. 126, I, do CTN, 
+segundo o qual a capacidade tributária passiva independe da capacidade civil. 
+ 
+(iii) 
+Espécies: 
+ 
+(1) Por transferência (débito alheio – “fato novo”) – responsabilidade derivada ou de 2º grau: 
+● por sucessão (arts. 129/133, CTN); 
+● por responsabilidade legal ou de terceiros (arts. 134/135, CTN); 
+● por infrações (arts. 136/138, CTN); 
+ 
+(2) Por substituição (débito próprio – “lei”) – responsabilidade originária ou de 1º grau: 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+● regressiva/antecedente/para trás (diferimento/postergação no pagamento do tributo); 
+● progressiva/subsequente/para frente (antecipação no pagamento do tributo) – art. 150, § 7º, CF. 
+ 
+Na responsabilidade por transferência, o crédito tributário nasce na figura do contribuinte e, diante de um fato novo, é 
+deslocado para o responsável — por isso também é chamada de responsabilidade derivada ou de 2º grau. Exemplo: João 
+aufere renda e fica devendo imposto de renda como contribuinte; ele morre (fato novo); o crédito não se extingue, mas 
+é transferido ao espólio, que passa a ser o responsável. Já na responsabilidade por substituição, o débito nasce 
+diretamente na figura do substituto tributário, por expressa determinação legal — não há nenhum deslocamento —, por 
+isso é chamada de responsabilidade originária ou de 1º grau, e o substituto paga o crédito tributário a título de débito 
+próprio. 
+ 
+Nova regra constitucional de responsabilidade tributária ao IBS – art. 156-A, § 3º, CF: 
+ 
+● Situação, ilustrativamente, das marketplaces (Mercado Livre, p. ex.): necessidade de fiscalização da emissão de 
+notas fiscais pelos vendedores relacionadas a tais plataformas. 
+ 
+Art. 156-A, § 3º, CF. Lei complementar poderá definir como sujeito passivo do imposto a pessoa que concorrer para a 
+realização, a execução ou o pagamento da operação, ainda que residente ou domiciliada no exterior.     (Incluído pela 
+Emenda Constitucional nº 132/23) 
+ 
+Art. 22, LC nº 214/25. As plataformas digitais, ainda que domiciliadas no exterior, são responsáveis pelo pagamento do 
+IBS e da CBS relativos às operações e importações realizadas por seu intermédio, nas seguintes hipóteses: 
+I - solidariamente com o adquirente ou destinatário e em substituição ao fornecedor, caso este seja residente ou 
+domiciliado no exterior; e 
+II - solidariamente com o fornecedor residente e domiciliado no País, caso: 
+a) a plataforma digital não forneça as informações previstas no § 5º deste artigo; 
+b) o fornecedor: 
+1. seja contribuinte, ainda que não inscrito nos termos do § 1º do art. 21 desta Lei Complementar; e 
+2. não emita documento fiscal eletrônico no valor da operação realizada por meio da plataforma. 
+c) não registre a operação em documento fiscal eletrônico. 
+ 
+O contexto dessa novidade constitucional (EC 132/2023) e legal (LC 214/2025): o marketplace (plataforma digital) apenas 
+intermedeia a venda entre o fornecedor e o adquirente — não é ele quem vende. Ainda assim, a reforma tributária passou 
+a permitir que a plataforma seja chamada a responder pelo débito tributário da operação, justamente para incentivá-la a 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+fiscalizar a emissão de notas fiscais pelos vendedores que utilizam seus serviços. O professor destaca que, por ser uma 
+novidade legislativa relevante, é uma questão literal com grande probabilidade de cair em concursos públicos. 
+ 
+RESPONSABILIDADE POR SUCESSÃO (arts. 129/133, CTN) 
+ 
+(i) 
+Fato gerador anterior à sucessão: 
+ 
+Não importa a data do lançamento 
+ 
+Art. 129, CTN. O disposto nesta Seção aplica-se por igual aos créditos tributários definitivamente constituídos ou em curso 
+de constituição à data dos atos nela referidos, e aos constituídos posteriormente aos mesmos atos, desde que relativos a 
+obrigações tributárias surgidas até a referida data. 
+ 
+ 
+O que importa para a responsabilidade por sucessão é a data de ocorrência do fato gerador (fato imponível) — não a data 
+em que o crédito tributário foi efetivamente constituído (pelo lançamento). Isso porque, no CTN, o crédito tributário é 
+lógica e cronologicamente posterior à obrigação tributária: primeiro nasce a obrigação (com a ocorrência do fato gerador), 
+e só depois, pelo lançamento, nasce o crédito. Por isso, para fins de sucessão, pouco importa se o crédito já estava 
+constituído, em curso de constituição, ou seria constituído posteriormente — o que importa é que a obrigação tributária 
+tenha surgido até a data do ato de sucessão. 
+ 
+(ii) 
+Adquirentes de bens imóveis (art. 130) (*); 
+ 
+Art. 130, CTN. Os créditos tributários relativos a impostos cujo fato gerador seja a propriedade, o domínio útil ou a posse 
+de bens imóveis, e bem assim os relativos a taxas pela prestação de serviços referentes a tais bens, ou a contribuições de 
+melhoria, sub-rogam-se na pessoa dos respectivos adquirentes, salvo quando conste do título a prova de sua quitação. 
+Parágrafo único. No caso de arrematação em hasta pública, a sub-rogação ocorre sobre o respectivo preço. 
+ 
+Exemplo: ao comprar um imóvel, o adquirente passa a ser contribuinte dos tributos incidentes dali em diante, mas, se 
+houver dívida tributária pretérita não quitada pelo antigo proprietário (ex.: IPTU não pago nos últimos cinco anos), essa 
+dívida é transferida ao adquirente por sucessão (art. 130 do CTN), ainda que o crédito já estivesse constituído antes da 
+compra.  
+ 
+Por isso a cautela essencial: antes de comprar um imóvel, exigir do vendedor a certidão negativa de débitos e fazer constar 
+na escritura pública a referência a essa certidão (número, data, órgão emissor). Se posteriormente aparecer dívida 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+pretérita apesar da certidão negativa, o erro será do município emissor, e o adquirente não responderá (primeira exceção 
+do art. 130: prova de quitação constante do título). 
+ 
+A segunda exceção (parágrafo único do art. 130) ocorre na arrematação em hasta pública: o arrematante não responde 
+pela dívida tributária pretérita do imóvel – a sub-rogação se dá sobre o preço depositado no processo judicial, não sobre 
+a pessoa do arrematante.  
+ 
+Exemplo: um imóvel avaliado em R$ 100 é arrematado por R$ 70 em leilão judicial; esses R$ 70 são depositados no 
+processo, e é sobre esse valor depositado (e não sobre o patrimônio do arrematante) que eventual dívida tributária 
+pretérita será compensada. 
+ 
+Responsabilidade tributária. Adquirente de imóvel. Tributos incidentes na data da arrematação. Sub-rogação no preço. 
+Art. 130, parágrafo único, do CTN. Previsão de responsabilidade do arrematante no edital de leilão. Irrelevância. Tema 
+1134/STJ – TESE: Diante do disposto no art. 130, parágrafo único, do Código Tributário Nacional, é inválida a previsão em 
+edital de leilão atribuindo responsabilidade ao arrematante pelos débitos tributários que já incidiam sobre o imóvel na 
+data de sua alienação. 
+ 
+(2026/FGV/ENAC/Exame Nacional dos Cartórios - 3º Exame) Em ação judicial indenizatória, determinado imóvel urbano 
+foi levado à hasta pública. O edital do leilão continha cláusula expressa afirmando que o arrematante assumiria a 
+responsabilidade pelo pagamento de eventuais débitos tributários incidentes sobre o bem.  Maria arrematou o imóvel e, 
+após a expedição da carta de arrematação, apresentou o título ao Registro de Imóveis para fins de registro da propriedade.  
+Durante a qualificação registral, verificou-se a existência de débitos pretéritos de taxa de incêndio incidentes sobre o 
+imóvel, cujos fatos geradores ocorreram antes da arrematação. À luz da jurisprudência consolidada do Superior Tribunal 
+de Justiça e das normas gerais de direito tributário, a solução juridicamente adequada para a qualificação do título 
+apresentado é: 
+ 
+A) admitir o registro somente se Maria comprovar que desconhecia os débitos tributários existentes, pois a ciência prévia 
+do gravame, mencionada no edital, transfere a responsabilidade tributária ao adquirente; 
+ 
+B) admitir o registro apenas após a demonstração de que o município concordou com a sub-rogação do crédito tributário 
+no preço da arrematação, uma vez que a Fazenda Pública pode definir o sujeito passivo da obrigação tributária nesse 
+contexto; 
+ 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+C) exigir a comprovação de pagamento dos débitos pretéritos de taxa de incêndio sempre que houver cláusula expressa 
+no edital atribuindo tal responsabilidade ao arrematante, pois a adesão às regras do leilão produz efeitos jurídicos 
+vinculantes; 
+ 
+D) exigir a comprovação de quitação dos débitos pretéritos da taxa de incêndio antes do registro, pois os tributos 
+incidentes sobre a propriedade imobiliária possuem natureza propter rem e acompanham o bem independentemente da 
+forma de aquisição e da previsão do edital; 
+ 
+E) admitir o registro da carta de arrematação independentemente da quitação dos débitos de taxa de incêndio, pois o 
+crédito tributário se sub-roga no preço da arrematação, sendo inválida a atribuição de responsabilidade a Maria por mera 
+previsão editalícia. 
+ 
+GABARITO: E. 
+ 
+(iii) 
+Sucessores de pessoa física (art. 131) (*) 
+ 
+● Responsabilidade pessoal 
+ 
+Art. 131, CTN. São pessoalmente responsáveis: 
+I - o adquirente ou remitente, pelos tributos relativos aos bens adquiridos ou remidos; 
+II - o sucessor a qualquer título e o cônjuge meeiro, pelos tributos devidos pelo de cujus até a data da partilha ou 
+adjudicação, limitada esta responsabilidade ao montante do quinhão, do legado ou da meação; 
+III - o espólio, pelos tributos devidos pelo de cujus até data da abertura da sucessão. 
+ 
+● IPVA e responsabilidade tributária do adquirente: 
+ 
+Como decidiu o STJ, “por força do art. 131, I, do CTN, o adquirente do veículo se torna responsável pelo pagamento dos 
+débitos de IPVA, sendo desinfluente o exercício em que ocorreu o fato gerador” (REsp 1306407/RS, Rel. Ministro GURGEL 
+DE FARIA, PRIMEIRA TURMA, julgado em 27/10/2016, DJe 30/11/2016). 
+ 
+(iv) 
+Sucessão de pessoa jurídica ou sucessão empresarial (art. 132) (*); 
+ 
+Art. 132, CTN. A pessoa jurídica de direito privado que resultar de fusão, transformação ou incorporação de outra ou em 
+outra é responsável pelos tributos devidos até a data do ato pelas pessoas jurídicas de direito privado fusionadas, 
+transformadas ou incorporadas. 
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+Parágrafo único. O disposto neste artigo aplica-se aos casos de extinção de pessoas jurídicas de direito privado, quando a 
+exploração da respectiva atividade seja continuada por qualquer sócio remanescente, ou seu espólio, sob a mesma ou 
+outra razão social, ou sob firma individual. 
+ 
+Exemplo: uma empresa limitada é transformada em sociedade anônima (S.A.). A dívida tributária pretérita, existente 
+quando a empresa ainda era limitada, persegue a empresa mesmo após a transformação — a nova S.A. responde por ela, 
+por força da responsabilidade tributária por sucessão. 
+ 
+● Sucessão e cisão empresarial? 
+ 
+Como decidiu o STJ, “embora não conste expressamente do rol do art. 132 do CTN, a cisão da sociedade é modalidade de 
+mutação empresarial sujeita, para efeito de responsabilidade tributária, ao mesmo tratamento jurídico conferido às 
+demais espécies de sucessão” (REsp 970.585/RS, 1ª Turma, Min. José Delgado, DJe de 07/04/2008). 
+ 
+Observação: o CTN é de 1966, época em que a figura da cisão de empresas ainda não existia no ordenamento jurídico, ela 
+só foi disciplinada dez anos depois, pela Lei das S.A. (Lei 6.404/76). Por isso a cisão não aparece expressamente no rol do 
+art. 132 do CTN. O STJ, contudo, entende que essa ausência é apenas histórica, e que a responsabilidade tributária por 
+sucessão se aplica normalmente também aos casos de cisão empresarial. 
+ 
+(v) 
+sucessão comercial ou trespasse (art. 133, CTN) (*) 
+ 
+● Responsabilidade integral ou subsidiária (6 meses); 
+● Abrangência das multas moratória e punitiva (*). 
+ 
+Art. 133, CTN. A pessoa natural ou jurídica de direito privado que adquirir de outra, por qualquer título, fundo de comércio 
+ou estabelecimento comercial, industrial ou profissional, e continuar a respectiva exploração, sob a mesma ou outra razão 
+social ou sob firma ou nome individual, responde pelos tributos, relativos ao fundo ou estabelecimento adquirido, devidos 
+até a data do ato: 
+I - integralmente, se o alienante cessar a exploração do comércio, indústria ou atividade; 
+II - subsidiariamente com o alienante, se este prosseguir na exploração ou iniciar dentro de 6 (seis) meses, a contar da 
+data da alienação, nova atividade no mesmo ou em outro ramo de comércio, indústria ou profissão. 
+§ 1º O disposto no caput deste artigo não se aplica na hipótese de alienação judicial: 
+I – em processo de falência;    
+II – de filial ou unidade produtiva isolada, em processo de recuperação judicial. 
+§ 2º Não se aplica o disposto no § 1o deste artigo quando o adquirente for:  
+
+ 
+ 
+20 
+www.g7juridico.com.br 
+I – sócio da sociedade falida ou em recuperação judicial, ou sociedade controlada pelo devedor falido ou em recuperação 
+judicial;   
+II – parente, em linha reta ou colateral até o 4º (quarto) grau, consanguíneo ou afim, do devedor falido ou em recuperação 
+judicial ou de qualquer de seus sócios; ou           
+III – identificado como agente do falido ou do devedor em recuperação judicial com o objetivo de fraudar a sucessão 
+tributária.   
+§ 3º Em processo da falência, o produto da alienação judicial de empresa, filial ou unidade produtiva isolada permanecerá 
+em conta de depósito à disposição do juízo de falência pelo prazo de 1 (um) ano, contado da data de alienação, somente 
+podendo ser utilizado para o pagamento de créditos extraconcursais ou de créditos que preferem ao tributário.   
+ 
+Os três parágrafos do art. 133 do CTN foram acrescidos em 2005, para compatibilizar o dispositivo com a Lei de 
+Recuperação Judicial e Falência (Lei 11.101/2005), promulgada no mesmo ano.  
+ 
+Regra geral: não há sucessão tributária quando a aquisição do fundo de comércio ocorre no âmbito de processo de 
+falência ou de recuperação judicial (§ 1º) — isso preserva a possibilidade de venda da empresa nesses processos.  
+ 
+Essa regra de exclusão da sucessão, porém, não se aplica (§ 2º) quando o adquirente for sócio da empresa falida/em 
+recuperação, parente do falido/sócio até o 4º grau, ou "laranja" (agente interposto) utilizado para fraudar a sucessão 
+tributária — hipóteses em que a sucessão tributária volta a incidir normalmente, para evitar fraudes.  
+ 
+Já o § 3º determina que, em caso de falência, o produto da alienação fique depositado por até um ano, disponível apenas 
+para pagamento de créditos extraconcursais ou que tenham preferência sobre o crédito tributário. 
+ 
+● Abrangência, nos casos de sucessão tributária dos arts. 132 e 133 do CTN, das multas tributárias moratória e 
+punitiva: 
+ 
+Súmula nº 554, STJ. Na hipótese de sucessão empresarial, a responsabilidade da sucessora abrange não apenas os tributos 
+devidos pela sucedida, mas também as multas moratórias ou punitivas referentes a fatos geradores ocorridos até a data 
+da sucessão. 
+ 
+(2023/CESPE / CEBRASPE/MPE-SC/Promotor de Justiça Substituto - fase matutina) Acerca da responsabilidade 
+tributária, julgue o item que se segue.  
+ 
+Em caso de sucessão empresarial, a responsabilidade da empresa sucessora abrangerá os tributos devidos pela sucedida, 
+excluídas as multas moratórias ou punitivas referentes a fatos geradores ocorridos até a data da sucessão.  
+
+ 
+ 
+21 
+www.g7juridico.com.br 
+ 
+(   ) CERTO 
+ 
+ 
+(   ) ERRADO 
+ 
+GABARITO: ERRADO. 
+ 
+ 
+O item está errado porque inverte a regra da Súmula 554 do STJ. A responsabilidade da sucessora abrange tanto os 
+tributos quanto as multas moratórias e punitivas relativas a fatos geradores ocorridos até a data da sucessão — não as 
+exclui. Vale notar que essa mesma súmula também pode ser cobrada em provas de Direito Empresarial, por sua estreita 
+relação com a sucessão empresarial regulada pela legislação societária. 
+ 
+RESPONSABILIDADE LEGAL OU DE TERCEIROS (arts. 134/135, CTN) 
+ 
+(i) 
+Responsabilidade de terceiros – art. 134 
+ 
+● Requisitos: vide caput; 
+● Abrange apenas a multa moratória (p.ú.); 
+● Subsidiária, embora “solidária” na literalidade do CTN. 
+ 
+Art. 134, CTN. Nos casos de impossibilidade de exigência do cumprimento da obrigação principal pelo contribuinte, 
+respondem solidariamente com este nos atos em que intervierem ou pelas omissões de que forem responsáveis: 
+I - os pais, pelos tributos devidos por seus filhos menores; 
+II - os tutores e curadores, pelos tributos devidos por seus tutelados ou curatelados; 
+III - os administradores de bens de terceiros, pelos tributos devidos por estes; 
+IV - o inventariante, pelos tributos devidos pelo espólio; 
+V - o síndico e o comissário, pelos tributos devidos pela massa falida ou pelo concordatário; 
+VI - os tabeliães, escrivães e demais serventuários de ofício, pelos tributos devidos sobre os atos praticados por eles, ou 
+perante eles, em razão do seu ofício; 
+VII - os sócios, no caso de liquidação de sociedade de pessoas. 
+Parágrafo único. O disposto neste artigo só se aplica, em matéria de penalidades, às de caráter moratório. 
+ 
+● Caso de subsidiariedade e não de solidariedade no art. 134, caput, do CTN: 
+ 
+“Flagrante ausência de tecnicidade legislativa se verifica no artigo 134, do CTN, em que se indica hipótese de 
+responsabilidade solidária ‘nos casos de impossibilidade de exigência do cumprimento da obrigação principal pelo 
+
+ 
+ 
+22 
+www.g7juridico.com.br 
+contribuinte’, uma vez cediço que o instituto da solidariedade não se coaduna com o benefício de ordem ou de excussão. 
+Em verdade, o aludido preceito normativo cuida de responsabilidade subsidiária” (STJ, EREsp nº 446.955). 
+ 
+Exemplo sobre a natureza subsidiária (e não solidária) da responsabilidade do inciso VI do art. 134: em uma transação 
+imobiliária, cabe ao tabelião/registrador verificar se o ITBI foi pago pelas partes contratantes (vendedor ou comprador, 
+que são os contribuintes). Se as partes não pagarem, o Fisco municipal só pode se voltar contra o tabelião/registrador 
+(como responsável tributário) depois de tentar cobrar, sem sucesso, dos próprios contribuintes, configurando, na prática, 
+responsabilidade subsidiária, ainda que o caput do art. 134 fale em "solidariamente". Na prova, se o enunciado pedir a 
+literalidade do CTN, deve-se responder "solidária"; se pedir a natureza técnica do instituto, a resposta correta é 
+"subsidiária". 
+ 
+(ii) 
+Responsabilidade dos sócios: pessoal (art. 135, CTN) (*):  
+ 
+● Responsabilidade subjetiva dos dirigentes: poder de decisão + fraude 
+● Não há essa responsabilidade dos sócios com poder de gestão no mero inadimplemento tributário da empresa: 
+S. 430, STJ (*); 
+● Dissolução irregular: presunção de fraude e consequente responsabilização do sócio (qualificado) com poder de 
+gestão - S. 435, STJ (*). 
+ 
+Art. 135, CTN. São pessoalmente responsáveis pelos créditos correspondentes a obrigações tributárias resultantes de atos 
+praticados com excesso de poderes ou infração de lei, contrato social ou estatutos:  
+I - as pessoas referidas no artigo anterior; 
+II - os mandatários, prepostos e empregados; 
+III - os diretores, gerentes ou representantes de pessoas jurídicas de direito privado. 
+ 
+Súmula 430, STJ. O inadimplemento da obrigação tributária pela sociedade não gera, por si só, a responsabilidade 
+solidária do sócio-gerente. 
+ 
+Súmula 435, STJ. Presume-se dissolvida irregularmente a empresa que deixar de funcionar no seu domicílio fiscal, sem 
+comunicação aos órgãos competentes, legitimando o redirecionamento da execução fiscal para o sócio-gerente. 
+ 
+Tema 630, STJ: Em execução fiscal de dívida ativa tributária ou não-tributária, dissolvida irregularmente a empresa, está 
+legitimado o redirecionamento ao sócio-gerente. 
+ 
+
+ 
+ 
+23 
+www.g7juridico.com.br 
+Síntese sobre a responsabilidade pessoal dos sócios (art. 135, III, do CTN): são necessários dois requisitos cumulativos: (i) 
+que o sócio tenha poder de gestão (seja diretor, gerente ou representante da pessoa jurídica — não qualquer sócio) e (ii) 
+que haja fraude, isto é, ato praticado com excesso de poderes ou infração à lei, ao contrato social ou aos estatutos.  
+ 
+O mero inadimplemento tributário da empresa NÃO configura, por si só, essa fraude — por isso a Súmula 430 do STJ 
+afasta a responsabilização automática do sócio-gerente nesse caso.  
+ 
+Já a dissolução irregular da empresa (encerramento das atividades no domicílio fiscal sem comunicação aos órgãos 
+competentes) é considerada, pela Súmula 435 do STJ, indício de fraude suficiente para legitimar o redirecionamento da 
+execução fiscal ao sócio-gerente — presentes, então, os dois requisitos (poder de gestão + fraude presumida pela 
+dissolução irregular).  
+ 
+O Tema 630 do STJ estendeu esse mesmo raciocínio também às dívidas fiscais não tributárias. O professor deixa registrado 
+que a discussão sobre a necessidade (ou não) de instauração do incidente de desconsideração da personalidade jurídica 
+do CPC/2015 para viabilizar esse redirecionamento será tratada no encontro seguinte. 
+ 
+● Redirecionamento da execução fiscal ao sócio-gerente e incidente de desconsideração da personalidade jurídica 
+no NCPC? 
+ 
+- Bibliografia básica às matérias ministradas nesta aula 2: Direito Tributário, Ricardo Alexandre, 20ª ed., Salvador: Ed. 
+JusPodivm, 2026, páginas 418-483 (sujeito passivo da obrigação tributária) e 1111-1140 (devedor contumaz). 
+ 
+ 
+ 
+ 
+ 

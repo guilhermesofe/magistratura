@@ -1,0 +1,238 @@
+DIREITO PROCESSUAL CIVIL – FERNANDO GAJARDONI
+Aula 06
+
+Processo II
+
+www.g7juridico.com.br
+6. Pressupostos processuais (premissas e conceito) (objetivos/subjetivos)
+VISÃO AMPLIATIVA
+EXISTÊNCIA
+VALIDADE POSITIVOS
+VALIDADE NEGATIVOS
+Demanda (autor)
+Demanda apta (319/320 CPC)
+Litispendência (337, § 1º)
+Jurisdição/investidura
+Jurisdição (absolutamente) 
+competente e imparcial (sem 
+impedimento)
+Coisa julgada material 
+(337, § 2º)
+Citação (réu-oportunidade)
+Citação válida (239 CPC)
+Perempção (486, § 3º)
+Capacidade de ser parte (art. 2º 
+CC) (animais? -
+https://x.gd/aozxq)
+Capacidade ad processum (estar 
+em juízo) (70/71 CPC) (≠ CA)
+Convenção de 
+arbitragem
+(3º, Lei 9.307/96)
+Capacidade postulatória (104, 
+§2º, CPC)
+Caução (83 CPC) ou requisito 
+específico (73 CPC)
+
+www.g7juridico.com.br
+6. Pressupostos processuais
+6.1. Críticas à classificação AMPLA dos pressupostos
+ 
+a) de existência: demanda (extra petita), citação (art. 332 CPC), capacidade 
+postulatória (ineficácia/art. 104, § 2º – JEC/JEF/JEFAZ, ADPF 591, HC, etc) e 
+capacidade de ser parte
+ 
+b) de validade negativos: convenção de arbitragem (depende de arguição – 
+art. 337, § 6º, CPC) e perempção (não alcança réu - ?)
+NOVA TABELA APÓS AS CRÍTICAS
+
+www.g7juridico.com.br
+6. Pressupostos processuais (objetivos/subjetivos)
+VISÃO RESTRITIVA (após as críticas)
+EXISTÊNCIA
+VALIDADE POSITIVOS
+VALIDADE NEGATIVOS
+Demanda (autor)
+Demanda apta (319/320 CPC)
+Litispendência (337, § 1º)
+Jurisdição/investidura
+Jurisdição (absolutamente) competente 
+e imparcial (sem impedimento)
+Coisa julgada material 
+(337, § 2º)
+Citação (réu-
+oportunidade)
+Citação válida (239 CPC)
+Perempção (486, § 3º)
+Capacidade de ser 
+parte (art. 2º CC)
+Capacidade ad processum (estar em 
+juízo) (70/71 CPC)
+Convenção de arbitragem
+(3º, Lei 9.307/96)
+Capacidade 
+postulatória (104, §2º, 
+Caução ou requisito específico (73 CPC)
+EXISTÊNCIA
+VALIDADE POSITIVOS
+VALIDADE NEGATIVOS
+Demanda e apta (319 CPC)
+Litispendência (337, § 1º)
+Jurisdição/investidura
+Jurisdição (absolutamente) competente 
+e imparcial (sem impedimento)
+Coisa julgada material 
+(337, § 2º)
+Citação (salvo dispensa legal) e válida 
+(239 CPC)
+(Perempção – 486, § 3º)
+Capacidade de ser parte (art. 2º CC) e 
+capacidade ad processum (estar em 
+juízo - 70/71 CPC)
+Caução (83 CPC) ou requisito específico 
+(73 CPC)
+
+www.g7juridico.com.br
+6. Pressupostos processuais
+6.2. Relevância prática da distinção entre os pressupostos de 
+existência e validade (positivos e negativos): rescindibilidade (ação
+rescisória) ou querela nullitatis insanabilis
+
+www.g7juridico.com.br
+6. Pressupostos processuais
+6.3. Regime jurídico dos pressupostos processuais
+a)
+Não havendo correção do vício na forma do art. 139, IX, CPC (alguns são 
+possíveis, outros não), violação acarreta a extinção sem mérito (art. 485, I, 
+IV, V, CPC, etc.) ou remessa (incompetência/impedimento/suspeição)
+b)
+Questão de ordem pública (arts. 337, § 5º e 486, § 3º, CPC): de ofício e sem 
+preclusão (RG aplicando-se o art. 10 CPC)
+ATENÇÃO. Exatamente em vista da semelhança (não igualdade) com o 
+regime jurídico das condições da ação, vários autores defendem uma 
+categoria englobante sob a insígnia de pressupostos de admissibilidade do 
+julgamento de mérito (ou da tutela jurisdicional) (TRINÔMIO x BINÔMIO)
+
+Partes e Litisconsórcio I
+
+www.g7juridico.com.br
+1. Partes
+1.1. Colocação do tema dentro dos elementos da ação
+1.2. Conceito de parte
+a)
+Restritivo (Chiovenda) (parte na demanda – parte na relação material)
+b)
+Ampliativo (Liebman) (parte no processo – parte na relação processual)
+1.3. Distinções: capacidade de ser parte (1º e 2º do CC – 542 CC) x 
+capacidade estar em juízo (capacidade ad processum – 70 CPC) x 
+capacidade ad causam (17/18 CPC) (ordinária) (extraordinária: cisão em 
+parte processual e parte material)
+
+www.g7juridico.com.br
+Capacidade de ser parte
+pressuposto processual de (existência) validade
+Capacidade estar em juízo (capacidade ad processum)
+pressuposto processual de validade 
+Capacidade (legitimidade) ad causam
+condição da ação (majoritamente)
+
+www.g7juridico.com.br
+1. Partes
+1.4. Representação (presentação) e assistência
+  a) Pessoa física
+i)
+Capaz (art.70 CPC): RG desnecessária representação 
+ii)
+Incapaz: representação x assistência (arts 71 CPC e 3º e 4º do CC) (NADA)
+iii) Deficiente: capacidade (Lei 13.146/2015 – art. 1.783-A do CC) ou 
+incapacidade (art. 1.767 do CC)
+   b) PJ: presentação (75 I, II e § 4º, III e § 5o, IV e VIII) (X e §3º/estrangeira-STJ HDE 
+410/EX–CE: parceria)
+   c) Empresas irregulares: presentação (75, IX, e §2º, CPC)
+1.5. Personalidade judiciária - capacidade formal (75, V, VI, VII, XI e +): 
+universalidades de fato/direito e órgãos/poderes com prerrogativas próprias
+
+www.g7juridico.com.br
+1. Partes
+1.6. O tratamento do cônjuge
+a)
+No polo ativo (73, caput, CPC) (não é litisconsórcio ativo necessário) 
+(suprimento: 74 CPC)
+b)
+No polo passivo (RG: 73, §§ 1º CPC) (litisconsórcio passivo necessário) 
+c)
+Nas possessórias – 73 § 2º CPC
+1.7. O tratamento da união estável (73, § 3º, CPC) (boa-fé)
+1.8. Regularização da representação processual  e consequências 
+da não regularização (76 e 139, IX, CPC).
+ 
+a) Em 1º grau (art. 76, § 1º, CPC)
+ 
+b) Em sede recursal (art. 76, § 2º, CPC)
+
+www.g7juridico.com.br
+2. Litisconsórcio
+2.1. Aspectos conceituais (cumulação objetiva/subjetiva) 
+2.2. Classificação
+2.2.1. Quanto aos sujeitos
+ 
+a) Ativo
+ 
+b) Passivo
+ 
+c) Misto
+
+www.g7juridico.com.br
+2. Litisconsórcio
+2.2.2 Quanto ao momento
+ 
+a) inicial (RG)
+ 
+b) ulterior (exceção – depende de lei) (algumas hipóteses...)
+• conexão (55 e 58 CPC) (julgamento conjunto)
+• intervenção iussu iudicis (art. 115, parágrafo, CPC)
+• intervenção de 3os (127 e 130 CPC)
+• art. 1.698 do CC (alimentos avoengos – súmula 596 do STJ) (pelo autor ou réu 
+– enunciado 523 Jornadas Direito Civil CJF)
+ATENÇÃO: a hipótese do art. 110 do CPC (sucessão) NÃO é hipótese
+
+www.g7juridico.com.br
+2. Litisconsórcio
+2.2.3. Quanto aos efeitos (definição a partir do direito material)
+a)
+Simples: cindibilidade (exemplos - art. 1.698 do CC, etc.)
+b)
+unitário (art. 116 CPC): incindibilidade (exemplos – art. 158 
+do CC, 1.571, II, CC, 103 CF, etc.)
+
+www.g7juridico.com.br
+2. Litisconsórcio
+2.2.4. Quanto à obrigatoriedade
+ 
+a) facultativo (art. 113 CPC) (opção puramente autoral)
+ 
+ 
+i. comunhão (art. 264 do CC)
+ 
+ 
+ii. conexão (art. 55 do CPC)
+ 
+ 
+iii. afinidade (litisconsórcio impróprio) (exemplos...)
+ 
+ 
+b) necessário (114 CPC) (legitimidade ad causam plúrima ou 
+pressuposto processual de validade?)
+ 
+ 
+i. por força da lei (Exs. 73, § 1º; 683, §, CPC, etc.)
+ 
+ 
+ii. por força da unitariedade (incindibilidade) 
+
+www.g7juridico.com.br
+COMBINAÇÃO DE FIGURAS E NOTA GERAL
+O litisconsórcio por força da incindibilidade da relação jurídica será 
+unitário e necessário, salvo quando a lei expressamente admitir a 
+legitimação concorrente (Exs. arts. 103 da CF, 5º da LACP, 1314 do 
+CC, etc.) - , caso em que será facultativo e unitário

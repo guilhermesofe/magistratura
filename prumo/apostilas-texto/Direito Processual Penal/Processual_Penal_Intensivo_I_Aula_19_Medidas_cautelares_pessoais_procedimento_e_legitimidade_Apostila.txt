@@ -1,0 +1,1321 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+INTENSIVO I 
+RENATO BRASILEIRO 
+DIREITO PROCESSUAL PENAL 
+AULA 19 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário 
+ 
+ 
+Tema: Medidas cautelares de natureza pessoal II 
+ 
+Bloco 1 
+ 
+2. PROCEDIMENTO PARA A APLICAÇÃO DAS MEDIDAS CAUTELARES (continuação) 
+ 
+2.3. LEGITIMIDADE PARA O REQUERIMENTO DE DECRETAÇÃO DE MEDIDAS CAUTELARES 
+ 
+Na aula passada, nós vimos que o juiz não pode decretar medidas cautelares de ofício e isso vale para a fase 
+investigatória e para a fase processual. 
+ 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+Partindo da premissa de que o juiz não pode decretar as medidas cautelares de ofício, quem poderia se dirigir 
+ao juiz e requerer a decretação de uma medida cautelar? 
+Para responder a essa pergunta, é necessário separar o momento da persecução penal (fase investigatória e 
+fase processual), porque, a depender dela, haverá legitimados distintos. 
+ 
+Quadro Comparativo: 
+ 
+ 
+Observações sobre a fase investigatória: 
+I - Na fase investigatória, pode haver a representação do delegado de polícia, que é a autoridade policial. 
+Questão: Diante de uma representação do delegado, existe a necessidade de oitiva e concordância do MP? 
+ 
+Obs. 1: (Des) necessidade de oitiva e concordância do MP diante de representação da autoridade policial: 
+1ª corrente: afirma que a oitiva do MP e a consecutiva anuência são obrigatórias, pois o MP é o titular da ação 
+penal pública e, por esse motivo, não seria possível decretar uma cautelar sem ouvi-lo. 
+✓ Essa posição é minoritária. 
+ 
+2ª Corrente: afirma que há necessidade de oitiva do MP, mas não há caráter vinculante entre a opinião do 
+membro do MP e a decretação (ou não) da medida cautelar. 
+✓ Essa posição é majoritária, pois o STF decidiu, de maneira semelhante, em relação à colaboração 
+premiada. 
+ 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+“De se lembrar que, por ocasião do julgamento da ADI n. 5.508 (STF, Pleno, Rel. Min. Marco Aurélio, j. 
+20/06/2018), o Supremo concluiu que o Delegado de Polícia pode formalizar acordos de colaboração 
+premiada, na fase de inquérito policial, respeitadas as prerrogativas do Ministério Público, o qual deverá se 
+manifestar, sem caráter vinculante, previamente à decisão judicial” 
+ 
+✓ Em relação a esse tema, o professor relembra que há uma decisão proferida pelo STF no julgamento 
+da ADI 5508 (que versa sobre acordo de colaboração premiada), em que a Corte entendeu que o 
+delegado de polícia pode formalizar acordos de colaboração premiada, na fase investigatória, que 
+deverá se manifestar, sem caráter vinculante, previamente à decisão judicial. 
+✓ O raciocínio do julgamento da ADI 5508 pode ser utilizado no tema trabalhado neste tópico, ou seja, 
+o delegado pode representar por cautelares na fase do inquérito e o MP deverá se manifestar, sem 
+caráter vinculante, previamente à decisão judicial. 
+ 
+II - Ao ler o art. 311 do CPP, é possível perceber que o legislador utilizou a palavra “querelante” (e não citou o 
+ofendido). A despeito disso, na fase investigatória, de acordo com a doutrina, é possível acrescentar que o 
+ofendido também tem legitimidade para requerer a decretação de medidas cautelares em crimes de ação 
+penal privada. 
+ 
+III - A possibilidade de o acusado e seu defensor requererem medidas cautelares é esquecida por alguns. 
+✓ O professor destaca que o acusado pode requerer medida cautelar. Exemplificativamente, o acusado 
+e seu defensor podem requerem medidas cautelares diversas da prisão, sobretudo, como medidas de 
+contracautela, substituindo uma anterior prisão em flagrante, preventiva ou temporária. 
+Exemplo: se o acusado/investigado foi preso em flagrante, o advogado de defesa começa pedindo o 
+relaxamento da prisão ilegal. Se não for possível o relaxamento da prisão ilegal, o advogado pede 
+liberdade provisória sem fiança. Se isso não for possível, o advogado pede liberdade provisória com 
+fiança. Por fim, se nenhuma das medidas anteriormente citadas forem possíveis de serem obtidas, o 
+advogado de defesa requer a liberdade do acusado/investigado com fiança, ainda que haja a 
+necessidade de aplicar medida cautelar diversa da prisão. 
+ 
+Observações sobre a fase processual: 
+I – O assistente de acusação foi introduzido pela Lei 12.403/11 e tem legitimidade para requerer a decretação 
+de uma medida cautelar. 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+✓ Assistente da acusação é a vítima. O assistente de acusação se habilita no processo (na fase 
+processual) em crimes de ação penal pública. 
+ 
+CPP, art. 268: “. Em todos os termos da ação pública, poderá intervir, como assistente do Ministério Público, 
+o ofendido ou seu representante legal, ou, na falta, qualquer das pessoas mencionadas no art. 31.” 
+ 
+II- O assistente da acusação não tinha legitimidade para requerer cautelares antes da Lei 12.403/2011. Assim 
+sendo, antes da entrada em vigor da referida lei, o STF editou a Súmula 208. 
+✓ A Súmula 208 do STF está superada pela nova redação dada ao CPP pela Lei 12.403/2011. A partir 
+dessa lei, o assistente passa a ter legitimidade para requerer medidas cautelares pessoais na fase 
+processual e, também, para recorrer, extraordinariamente, de decisão concessiva de habeas-corpus”. 
+ 
+✓ Em relação à Súmula 208 do STF, operou-se o overruling. Isso ocorreu diante da nova redação do art. 
+311 do CPP (Lei 12.403/2011). 
+ 
+MP/BA 2023 (CESPE/CEBRASPE) - Acerca das medidas cautelares, da prisão e da liberdade provisória, julgue 
+os itens a seguir, com base no CPP. 
+I. As medidas cautelares serão decretadas pelo juiz a requerimento das partes ou, quando no curso da 
+investigação criminal, por representação da autoridade policial ou mediante requerimento do Ministério 
+Público. 
+II. O juiz poderá, de ofício ou a pedido das partes, revogar a medida cautelar ou substituí-la quando verificar a 
+falta de motivo para que ela subsista, bem como voltar a decretá-la, se sobrevierem razões que a justifiquem. 
+III. Considera-se em flagrante delito quem: esteja cometendo a infração penal; tenha acabado de cometê-la; 
+seja perseguido, logo após a infração, pela autoridade, pelo ofendido ou por qualquer pessoa, em situação 
+que faça presumir ser aquele o autor da infração; ou seja encontrado, logo depois da infração, com 
+instrumentos, armas, objetos ou papéis que façam presumir ser ele oautor da infração. 
+IV. Em qualquer fase da investigação policial ou do processo penal, caberá a prisão preventiva decretada pelo 
+juiz, a requerimento do Ministério Público, do querelante ou do assistente, ou por representação da 
+autoridade policial. 
+Assinale a opção correta: 
+a. Apenas os itens I e II estão certos. 
+b. Apenas os itens I e IV estão certos. 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+c. Apenas os itens II e III estão certos. 
+d. Apenas os itens III e IV estão certos. 
+e. Todos os itens estão certos. 
+Gabarito: E 
+ 
+Bloco 2 
+2.4. Contraditório prévio 
+ 
+Antes da Lei 12.403/11, o contraditório em sede de medidas cautelares era diferido, ou seja, o indivíduo 
+tomava conhecimento da medida cautelar decretada contra si a posteriori. 
+ 
+Após a Lei 12.403/11, em regra, o contraditório é prévio. O próprio dispositivo ressalva os casos de urgência 
+ou risco de ineficácia da medida. 
+ 
+ 
+ 
+CPP, art. 282, §3º: “Ressalvados os casos de urgência ou de perigo de ineficácia da medida, o juiz, ao receber 
+o pedido de medida cautelar, determinará a intimação da parte contrária, para se manifestar no prazo de 5 
+(cinco) dias, acompanhada de cópia do requerimento e das peças necessárias, permanecendo os autos em 
+juízo, e os casos de urgência ou de perigo deverão ser justificados e fundamentados em decisão que contenha 
+elementos do caso concreto que justifiquem essa medida excepcional. (Redação dada pela Lei n. 13.964, de 
+2019).” 
+ 
+2.5 Descumprimento Injustificado das Cautelares Diversas da Prisão. 
+ 
+De nada adiantaria criar medidas cautelares diversas da prisão se não fosse possível, concomitantemente, 
+trazer consequências mais graves para um eventual descumprimento injustificado da medida. 
+ 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+CPP, art. 282, §4º: “No caso de descumprimento de qualquer das obrigações impostas, o juiz, mediante 
+requerimento do Ministério Público, de seu assistente ou do querelante, poderá substituir a medida, impor 
+outra em cumulação, ou, em último caso, decretar a prisão preventiva, nos termos do parágrafo único do art. 
+312 deste Código. (Redação dada pela Lei n. 13.964/19)” 
+ 
+Observações: 
+1ª) Diante do descumprimento injustificado das cautelares diversas da prisão, pode haver 3 possíveis 
+consequências: 
+• 
+Imposição cumulativa de outras medidas;  
+• 
+Substituição da medida por outra mais gravosa; 
+• 
+Decretação de prisão preventiva (ultima ratio). 
+ 
+✓ O juiz não é obrigado a seguir a sequência das medidas elencadas no caso de descumprimento 
+injustificado das cautelares diversas da prisão (art. 282, §4º, CPP). 
+ 
+2ª) Decretação da prisão preventiva diante do descumprimento das medidas cautelares diversas da prisão 
+e (des) necessidade de observância do art. 313 do CPP. 
+ 
+Questão: Será que, ao decretar a prisão preventiva, o juiz precisa observar o art. 313 do CPP? 
+1ª corrente: há doutrinadores que entendem que o art. 313 do CPP deve ser observado nos casos de 
+descumprimento das medidas cautelares diversas da prisão. 
+ 
+2ª corrente: nos casos de descumprimento das cautelares diversas da prisão, a prisão preventiva poderá ser 
+decretada, independentemente da observância do art. 313 do CPP (corrente majoritária). 
+✓ De acordo com essa corrente, se isso não fosse possível, as cautelares diversas da prisão seriam 
+ineficazes. 
+ 
+CPP, art. 313: “Nos termos do art. 312 deste Código, será admitida a decretação da prisão preventiva:  
+I - nos crimes dolosos punidos com pena privativa de liberdade máxima superior a 4 (quatro) anos;  
+II - se tiver sido condenado por outro crime doloso, em sentença transitada em julgado, ressalvado o disposto 
+no inciso I do caput do art. 64 do Decreto-Lei no2.848, de 7 de dezembro de 1940 - Código Penal;  
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+III - se o crime envolver violência doméstica e familiar contra a mulher, criança, adolescente, idoso, enfermo 
+ou pessoa com deficiência, para garantir a execução das medidas protetivas de urgência;  
+IV - (Revogado pela Lei nº 12.403, de 2011). 
+§1º Também será admitida a prisão preventiva quando houver dúvida sobre a identidade civil da pessoa ou 
+quando esta não fornecer elementos suficientes para esclarecê-la, devendo o preso ser colocado 
+imediatamente em liberdade após a identificação, salvo se outra hipótese recomendar a manutenção da 
+medida.  
+§2º Não será admitida a decretação da prisão preventiva com a finalidade de antecipação de cumprimento de 
+pena ou como decorrência imediata de investigação criminal ou da apresentação ou recebimento de denúncia. 
+(Redação dada pela Lei n. 13.964/19)” 
+ 
+STJ: “(...) A prisão preventiva decretada em razão do descumprimento de medida cautelar anteriormente 
+imposta ao paciente não está submetida às circunstâncias e hipóteses previstas no art. 313 do CPP, de acordo 
+com a sistemática das novas cautelares pessoais. (...)”. (STJ, HC 281.472/MG, Rel. Min. Jorge Mussi, j. 
+05/06/2014, Dje 18/06/2014).  
+ 
+3ª -Descumprimento injustificado das cautelares diversas da prisão e tipificação do crime de desobediência: 
+Em regra: não haverá crime de desobediência. 
+✓ O descumprimento das medidas cautelares não tipifica o crime de desobediência. Isso ocorre quando 
+determinado dispositivo já estabelece as consequências para o descumprimento de um ato e não 
+ressalva o crime de desobediência. Neste caso, a própria lei já delimitou as consequências possíveis e 
+não há tipificação do crime do art. 330 do CP. 
+Exceção: Lei Maria da Penha. 
+ 
+A Lei Maria da Penha foi alterada pela Lei n. 13.641/18, a qual acrescentou o art. 24-A à Lei 11.340/2006 e 
+passou a prever o crime de descumprimento de medidas protetivas de urgência. 
+ 
+Lei 11.340/06, art. 24-A: “Descumprir decisão judicial que defere medidas protetivas de urgência previstas 
+nesta Lei: (Incluído pela Lei n. 13.641/18) 
+Pena – detenção, de 3 (três) meses a 2 (dois) anos. 
+§1º A configuração do crime independe da competência civil ou criminal do juiz que deferiu as medidas. 
+§2º Na hipótese de prisão em flagrante, apenas a autoridade judicial poderá conceder fiança. 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+§3º O disposto neste artigo não exclui a aplicação de outras sanções cabíveis.” 
+ 
+Lei 14.344/22, Art. 25. Descumprir decisão judicial que defere medida protetiva de urgência prevista nesta Lei: 
+Pena - detenção, de 3 (três) meses a 2 (dois) anos. 
+§ 1º A configuração do crime independe da competência civil ou criminal do juiz que deferiu a medida. 
+§ 2º Na hipótese de prisão em flagrante, apenas a autoridade judicial poderá conceder fiança. 
+§ 3º O disposto neste artigo não exclui a aplicação de outras sanções cabíveis. 
+ 
+Bloco 3 
+ 
+2.6. Revogabilidade e/ou substitutividade das medidas cautelares 
+ 
+As medidas cautelares são situacionais, ou seja, elas tutelam determinada situação, a qual pode ser alterada 
+com o decurso do tempo. Assim, quando uma medida cautelar é decretada, a decisão é sempre baseada na 
+cláusula rebus sic stantibus – cláusula da imprevisão. 
+Por força dessa cláusula, a decisão judicial em questão não é definitiva, ou seja, o juiz profere a decisão com 
+base nos pressupostos fáticos e jurídicos até então existentes. Se houver alteração de tais pressupostos, a 
+decisão poderá ser reformada. 
+ 
+CPP, art. 282: “§ 5º O juiz poderá, de ofício ou a pedido das partes, revogar a medida cautelar ou substitui-la 
+quando verificar a falta de motivo para que subsista, bem como voltar a decretá-la, se sobrevierem razões que 
+a justifiquem. (Redação dada pela Lei n. 13.964, de 2019) 
+ 
+✓ O juiz que decretou a medida é quem tem poder de revogá-la. 
+ 
+CPP - (Depois da Lei n. 13.964/19) 
+“Art. 316. O juiz poderá, de ofício ou a pedido das partes, revogar a prisão preventiva se, no correr da 
+investigação ou do processo, verificar a falta de motivo para que ela subsista, bem como novamente decretá-
+la, se sobrevierem razões que a justifiquem. 
+Parágrafo único. Decretada a prisão preventiva, deverá o órgão emissor da decisão revisar a necessidade de 
+sua manutenção a cada 90 (noventa) dias, mediante decisão fundamentada, de ofício, sob pena de tornar a 
+prisão ilegal.” 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+Se o MP pedir a revogação da medida, o juiz fica vinculado? Não. 
+ 
+CPP, Art. 385. Nos crimes de ação pública, o juiz poderá proferir sentença condenatória, ainda que o Ministério 
+Público tenha opinado pela absolvição, bem como reconhecer agravantes, embora nenhuma tenha sido 
+alegada. 
+ 
+TJ/PR 2023 (FGV) - No que diz respeito à prisão e às medidas cautelares no processo penal brasileiro, é correto 
+afirmar que: 
+(A) as medidas cautelares poderão ser aplicadas isoladamente, mas não cumulativamente, em razão do 
+princípio da subsidiariedade; 
+(B) a prisão preventiva do acusado poderá ser decretada quando for cabível a sua substituição por outra 
+medida cautelar menos gravosa; 
+(C) a prisão temporária poderá ser decretada pelo juiz de ofício, sem requerimento do Ministério Público ou 
+representação da autoridade policial; 
+(D) a medida cautelar poderá ser revogada ou substituída de ofício pelo juiz, ou a requerimento das partes, 
+quando se verificar a falta de motivo para que subsista; 
+(E) a prisão preventiva poderá ser decretada nos crimes culposos punidos com pena privativa de liberdade 
+máxima superior a 4 anos. 
+Gabarito: D 
+ 
+2.6.1. Obrigatoriedade de revisão periódica da necessidade da manutenção da prisão preventiva a cada 90 
+(noventa) dias. 
+Até o Pacote Anticrime, não havia previsão legal no sentido de obrigatoriedade de revisão periódica da 
+necessidade da manutenção da prisão preventiva a cada 90 dias. 
+Diante da ausência de previsão no CPP, surgiu a Resolução Conjunta 1 do CNJ e do CNMP. Veja a seguir. 
+ 
+CPP - (Antes da Lei n. 13.964/19) 
+“Art. 316. O juiz poderá revogar a prisão preventiva se, no correr do processo, verificar a falta de motivo para 
+que subsista, bem como de novo decretá-la, se sobrevierem razões que a justifiquem.” 
+ 
+Resolução Conjunta n. 1, de 29 de setembro de 2009, do CNJ e do CNMP 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+“Art. 1º As unidades do Poder Judiciário e do Ministério Público, com competência em matéria criminal, 
+infracional e de execução penal, implantarão mecanismos que permitam, com periodicidade mínima anual, a 
+revisão da legalidade da manutenção das prisões provisórias e definitivas, das medidas de segurança e das 
+internações de adolescentes em conflito com a lei.” 
+ 
+✓ A resolução citada preceitua que, pelo menos anualmente, havia a necessidade de revisão da 
+legalidade e necessidade da manutenção das prisões provisórias e definitivas. 
+ 
+Com o Pacote Anticrime, o CPP passou a versar sobre a necessidade de revisão das prisões cautelares. Veja a 
+nova redação do art. 316 do CPP: 
+CPP - (Depois da Lei n. 13.964/19) 
+“Art. 316. O juiz poderá, de ofício ou a pedido das partes, revogar a prisão preventiva se, no correr da 
+investigação ou do processo, verificar a falta de motivo para que ela subsista, bem como novamente decretá-
+la, se sobrevierem razões que a justifiquem. 
+Parágrafo único. Decretada a prisão preventiva, deverá o órgão emissor da decisão revisar a necessidade de 
+sua manutenção a cada 90 (noventa) dias, mediante decisão fundamentada, de ofício, sob pena de tornar a 
+prisão ilegal.” 
+ 
+Observações sobre o art. 316 do CP: 
+✓ O § único do art. 316, na opinião do professor, também vale para as cautelares diversas da prisão. 
+✓ Na opinião do professor, o disposto no §único,  art. 316 deve ser aplicado durante toda a persecução 
+penal. 
+ 
+STF: “(...) O transcurso do prazo previsto no parágrafo único do art. 316 do CPP não acarreta, 
+automaticamente, a revogação da prisão preventiva e, consequentemente, a concessão de liberdade 
+provisória. Isso porque não houve, por parte da lei, a previsão de automaticidade. O parágrafo único do art. 
+316 do CPP não dispõe que a prisão preventiva passa a ter 90 dias de duração. Estabelece, tão somente, a 
+necessidade de uma reanálise, que pressupõe a reavaliação da subsistência, ou não, dos requisitos que 
+fundamentaram o decreto prisional. (...). (STF, Pleno, ADI 6.582/DF, Rel. Min. Alexandre de Moraes, j. 
+08.03.2022).   
+ 
+✓ O que ocorre na não observância do disposto no art. 316, § único? 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+o A doutrina é clara ao dizer que a revisão da necessidade de manutenção da prisão preventiva 
+deve ser feita de ofício. Assim sendo, a ilegalidade seria automática. 
+o O STF entende que a inobservância do prazo, por si só, não acarreta a ilegalidade da medida. 
+ 
+STF: “(...) A exigência da revisão nonagesimal quanto à necessidade e adequação da prisão preventiva aplica-
+se até o final dos processos de conhecimento. O art. 316, parágrafo único, do CPP incide até o final dos 
+processos de conhecimento, onde há o encerramento da cognição plena pelo Tribunal de segundo grau, não 
+se aplicando às prisões cautelares decorrentes de sentença condenatória de segunda instância ainda não 
+transitada em julgado. O dispositivo legal aplica-se, igualmente, aos processos em que houver previsão de 
+prerrogativa de foro. Com base nesse entendimento, o Plenário conheceu de ações diretas e, no mérito, por 
+maioria, julgou-as parcialmente procedentes”. (STF, Pleno, ADI 6.582/DF, Rel. Min. Alexandre de Moraes, j. 
+08.03.2022).   
+ 
+MP-SP 2025 - No que diz respeito à prisão preventiva, é correto afirmar: 
+(A) A exigência de revisão periódica da necessidade de manutenção da prisão preventiva se aplica até o final 
+dos processos de conhecimento, com o encerramento da cognição plena pelo tribunal de segundo grau, não 
+sendo aplicável às prisões cautelares decorrentes de sentença condenatória de segunda instância ainda não 
+transitada em julgado. 
+(B) Decretada a prisão, deverá o órgão emissor da decisão revisar a necessidade de sua manutenção a cada 
+noventa dias, em decisão fundamentada. Considerando o caráter excepcional da prisão, o prazo em questão 
+é peremptório. Caso ultrapassado esse limite temporal, será imediatamente relaxada a prisão preventiva. 
+(C) Apesar do fortalecimento do sistema acusatório promovido pelo Pacote Anticrime, nada impede que o juiz, 
+de ofício, decrete prisão preventiva, sendo prescindível o prévio requerimento do Ministério Público ou a 
+representação da autoridade policial. A posterior manifestação do órgão ministerial ou da autoridade policial 
+pela conversão ou 
+decretação de prisão cautelar não supre o vício de não observância da formalidade do prévio requerimento 
+para a prisão preventiva. 
+(D) A decisão que decretar a prisão preventiva será sempre fundamentada. Porém, o juiz não precisa enfrentar 
+todos os argumentos deduzidos no processo capazes de, em tese, infirmar a conclusão por ele adotada. 
+(E) Considerando que a autodefesa é renunciável, a fuga e a localização incerta do acusado se inserem no 
+exercício da ampla defesa, não podendo constituir fundamentação idônea para o decreto de prisão 
+preventiva. 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+GABARITO: A 
+ 
+STJ: “(...) Quando o acusado encontrar-se foragido, não há o dever de revisão ex officio da prisão preventiva, 
+a cada 90 dias, exigida pelo art. 316, parágrafo único, do CPP”. (STJ, 5ª Turma, RHC 153.528-SP, Rel. Min. 
+Ribeiro Dantas, j. 29.03.2022, DJe 01.04.2022).  
+ 
+Bloco 4 
+2.7. Recursos Adequados 
+Neste tópico, o professor analisará os recursos adequados em relação às medidas cautelares, inclusive, as 
+diversas da prisão. 
+ 
+2.7.1. Em favor da acusação. 
+Quando uma decisão favorável à defesa é proferida (e contrária à acusação), é cabível o RESE (recurso em 
+sentido estrito). 
+ 
+CPP, art. 581: “Caberá recurso, no sentido estrito, da decisão, despacho ou sentença: 
+(...) 
+V - que conceder, negar, arbitrar, cassar ou julgar inidônea a fiança, indeferir requerimento de prisão 
+preventiva ou revogá-la, conceder liberdade provisória ou relaxar a prisão em flagrante;” (Redação dada 
+pela Lei nº 7.780, de 22.6.1989) 
+ 
+Obs.: o art. 581, V do CPP fala apenas em prisão preventiva. Entretanto, se a decisão judicial versar sobre 
+cautelar diversa da prisão, também é possível interpor RESE. Assim sendo, cabe interpretação extensiva em 
+relação ao RESE. 
+ 
+Questão: O juiz acaba de revogar a prisão em flagrante de um criminoso perigoso. O que o MP deve fazer? 
+O recurso do art. 581, V, CPP, não tem efeito suspensivo. Isso significa que a decisão judicial (de relaxamento 
+da prisão) produzirá seus efeitos de modo imediato.  
+Diante disso, surgem duas correntes: 
+1ª Corrente: a doutrina entende que a resposta adequada seria a interposição de um RESE, mas, tendo em 
+vista o fato de que o RESE previsto nesse dispositivo não possui efeito suspensivo, o MP deve, 
+concomitantemente, impetrar um mandado de segurança para atribuir efeito suspensivo ao recurso. 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+Lei n. 12.016/09 
+“Art. 5º Não se concederá mandado de segurança quando se tratar: 
+(…) 
+II – de decisão judicial da qual caiba recurso com efeito suspensivo. 
+(…).” 
+ 
+2ª Corrente: O STJ possui a Súmula 604, a qual preceitua que o mandado de segurança não deve ser utilizado 
+para atribuir efeito suspensivo a recurso criminal interposto pelo Ministério Público. O STJ entende que é 
+possível se valer de cautelar inominada (HC 351.114). 
+ 
+Súmula n. 604 do STJ: “O mandado de segurança não se presta para atribuir efeito suspensivo a recurso 
+criminal interposto pelo Ministério Público”. (Terceira Seção, aprovada em 28/2/2018, DJe 5/3/2018). 
+ 
+Questão de concurso: 
+(TRF – 5ª REGIÃO – JUIZ FEDERAL SUBSTITUTO- 2017)   O recurso cabível da decisão que revoga medida 
+cautelar diversa da prisão é  
+A. o agravo de instrumento.  
+B. a carta testemunhável.  
+C. o agravo interno.  
+D. a apelação.  
+E. o recurso em sentido estrito. 
+Gabarito: E 
+ 
+2.7.2. Em favor do acusado 
+Quando uma prisão preventiva é decretada, é possível impetrar um habeas corpus. 
+ 
+O habeas corpus é cabível seja por ocasião de uma prisão preventiva ou temporária, seja por conta da 
+decretação de uma medida cautelar diversa da prisão. Isso porque, ainda que potencialmente, há risco à 
+liberdade de locomoção, pois o descumprimento pode ensejar a prisão do indivíduo. 
+ 
+STJ: “(...) Conquanto o afastamento do cargo público não afete diretamente a liberdade de locomoção do 
+indivíduo, o certo é que com o advento da Lei 12.403/2011 tal medida pode ser imposta como alternativa à 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+prisão preventiva do acusado, sendo que o seu descumprimento pode ensejar a decretação da custódia 
+cautelar, o que revela a possibilidade de exame da sua legalidade na via do habeas corpus. (...)”. (STJ, 5ª Turma, 
+HC 262.103/AP, Rel. Min. Jorge Mussi, j. 09/09/2014, Dje 15/09/2014).  
+ 
+2.8. Detração e medidas cautelares diversas da prisão. 
+✓ Detração é o desconto do tempo de prisão provisória em relação ao tempo de prisão penal. 
+ 
+Previsão da detração penal: 
+CP - Detração 
+“Art. 42. Computam-se, na pena privativa de liberdade e na medida de segurança, o tempo de prisão 
+provisória, no Brasil ou no estrangeiro, o de prisão administrativa e o de internação em qualquer dos 
+estabelecimentos referidos no artigo anterior.” 
+ 
+Questão: É possível realizar a detração em relação ao cumprimento de medidas cautelares diversas da prisão? 
+1ª corrente: não há direito à detração penal, já que não há homogeneidade entre as penas.  
+ 
+STF: “(...) HABEAS-CORPUS. DETRAÇÃO DA PENA. CÔMPUTO DO PERÍODO EM QUE O PACIENTE ESTEVE EM 
+LIBERDADE PROVISÓRIA. AUSÊNCIA DE PREVISÃO LEGAL. Detração penal considerando-se o lapso em que o 
+paciente esteve em liberdade provisória. Impossibilidade, por ausência de previsão legal. A regra inscrita no 
+artigo 42 do CPB prevê o cômputo de período relativo ao cumprimento de pena ou de medida restritiva de 
+liberdade. Habeas-corpus indeferido”. (STF, 2ª Turma, HC 81.886/RJ, Rel. Min. Maurício Corrêa, j. 
+14/05/2002).  
+✓ Atenção: esse julgado é anterior à Lei 12.403/2011. 
+ 
+ 2ª corrente: defende que é possível a detração penal.  
+ 
+Há duas situações possíveis: 
+a) Quando houver semelhança entre a medida cautelar aplicada durante o curso da persecução penal e a pena 
+definitiva. 
+A doutrina entende que, nesse caso, é perfeitamente possível realizar a detração, pois há uma homogeneidade 
+entre a medida cautelar aplicada durante o processo e a pena aplicada ao final. 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+Exemplo: decretação de recolhimento domiciliar no período noturno (medida cautelar). Na sentença, a pena 
+definitiva aplicada pelo juiz foi uma limitação de fins de semana. Como as penas são semelhantes, é possível 
+fazer a detração. 
+ 
+b) Quando não houver homogeneidade entre a medida cautelar aplicada durante a persecução penal e a pena 
+definitiva. 
+ 
+LEP - Da Remição 
+“Art. 126. O condenado que cumpre a pena em regime fechado ou semiaberto poderá remir, por trabalho ou 
+por estudo, parte do tempo de execução da pena. 
+§1º A contagem de tempo referida no caput será feita à razão de: 
+I – 1 (um) dia de pena a cada 12 (doze) horas de frequência escolar – atividade de ensino fundamental, médio, 
+inclusive profissionalizante, ou superior, ou ainda de requalificação profissional – divididas, no mínimo, em 3 
+(três) dias; 
+II – 1 (um) dia de pena a cada 3 (três) dias de trabalho.” 
+ 
+- Inicialmente, a 3ª Seção do STJ concluiu que seria possível considerar o tempo submetido à medida cautelar 
+de recolhimento noturno, aos finais de semana e dias não úteis, supervisionados por monitoramento 
+eletrônico, como tempo de pena efetivamente cumprido, para detração da pena. A propósito, confira-se: STJ, 
+3ª Seção, HC 455.097, Rel. Min. Laurita Vaz, j. 14.04.2021. 
+ 
+- A 3ª Seção do STJ (REsp 1.977.135/SC, Rel. Min. Joel Ilan Paciornik, j. 23.11.2022, DJe 28.11.2022) passou a 
+entender que o direito à detração não pode estar atrelado à condição de monitoramento eletrônico, pois isso 
+seria impor ao investigado excesso de execução, com injustificável aflição de tratamento não isonômico 
+àqueles que cumprem a mesma medida de recolhimento noturno e nos dias de folga monitorados. Nesse 
+contexto, confira-se o teor das Teses de Recurso Especial Repetitivo fixadas no tema n. 1.155:  1. O período 
+de recolhimento obrigatório noturno e nos dias de folga, por comprometer o status libertatis do acusado deve 
+ser reconhecido como período a ser detraído da pena privativa de liberdade e da medida de segurança, em 
+homenagem aos princípios da proporcionalidade e do non bis in idem; 2. O monitoramento eletrônico 
+associado, atribuição do Estado, não é condição indeclinável para a detração dos períodos de submissão a 
+essas medidas cautelares, não se justificando distinção de tratamento ao investigado ao qual não é 
+determinado e disponibilizado o aparelhamento; 3. A soma das horas de recolhimento domiciliar a que o réu 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+foi submetido devem ser convertidas em dias para contagem da detração da pena. Se no cômputo total 
+remanescer período menor que vinte e quatro horas, essa fração de dia deverá ser desprezada. 
+ 
+TJ/MS 2023 (FGV) - Técio teve sua medida cautelar prisional substituída por recolhimento obrigatório noturno 
+e nos dias de folga, o que foi deferido no curso da ação penal em que foi acusado de tráfico de drogas (Art. 33 
+da Lei nº 11.343/2006). A ação penal foi julgada procedente, e Técio, condenado a uma pena de sete anos de 
+reclusão, em regime inicial fechado. Diante dessa hipótese, com fundamento na jurisprudência do STJ, é 
+correto afirmar que o período de recolhimento obrigatório noturno e nos dias de folga a que foi submetido 
+Técio: 
+(A) não pode ser utilizado na detração da pena em razão do princípio da legalidade e ante a ausência de 
+disposição sobre a detração em caso de cautelares pessoais diversas da prisão; 
+(B) em homenagem aos princípios da proporcionalidade e do non bis in idem, pode ser utilizado na detração 
+da pena, desde que haja monitoramento eletrônico associado ao cumprimento da cautelar pessoal; 
+(C) deve ser reconhecido como período a ser detraído da pena privativa de liberdade e da medida de segurança 
+por comprometer o status libertatis do acusado, bem como pela expressa previsão legal; 
+(D) admite parcial detração da pena, ou seja, somente será possível a contagem dos períodos relativos aos 
+dias de folga, não se computando o repouso noturno para fins de detração, ante a ausência de grau 
+significativo de privação da liberdade; 
+(E) pode ser utilizado na detração da pena, sendo que as horas de recolhimento domiciliar noturno e nos dias 
+de folga devem ser convertidas em dias para contagem da detração. Se no cômputo total remanescer período 
+menor que vinte e quatro horas, essa fração de dia deverá ser desprezada. 
+GABARITO: E 
+ 
+Bloco 5 
+ 
+3. PRISÃO 
+ 
+CF, art. 5º, LXI: “ninguém será preso senão em flagrante delito ou por ordem escrita e fundamentada da 
+autoridade judiciária competente, salvo nos casos de transgressão militar ou crime propriamente militar, 
+definidos em lei; 
+ 
+3.1. Conceito. 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+Trata-se da privação da liberdade de locomoção com recolhimento da pessoa ao cárcere, seja em virtude de 
+flagrante delito, ordem escrita e fundamentada da autoridade judiciária competente, seja em face de 
+transgressão militar ou crime propriamente militar. 
+ 
+3.2. Prisão Civil 
+ 
+A CF/1988 autoriza (em tese) duas hipóteses de prisão civil: 
+• 
+Prisão de devedor de alimentos; 
+• 
+Prisão do depositário infiel. 
+✓ Sobre o assunto, a Convenção Americana de Direitos Humanos autoriza apenas a prisão do devedor 
+de alimentos (CADH, art. 7º, “7”). Como a Convenção Americana de Direitos Humanos tem status 
+supralegal, no Brasil, só é possível a prisão civil do devedor de alimentos (Controle de 
+convencionalidade). 
+ 
+CF, art. 5º, LXVII: “não haverá prisão civil por dívida, salvo a do responsável pelo inadimplemento voluntário e 
+inescusável de obrigação alimentícia e a do depositário infiel;” 
+ 
+CADH, artigo 7º: “(...) 
+7. Ninguém deve ser detido por dívida. Este princípio não limita os mandados de autoridade judiciária 
+competente expedidos em virtude de inadimplemento de obrigação alimentar.” 
+ 
+Súmula vinculante 25: “é ilícita a prisão civil de depositário infiel, qualquer que seja a modalidade do 
+depósito”. 
+ 
+Súmula n. 419 do STJ: “Descabe a prisão civil do depositário infiel”.  
+ 
+3.3. Prisão Militar 
+ 
+Conforme art. 5º, LXI, o militar pode ser preso em duas situações: 
+• 
+Transgressão disciplinar; e 
+• 
+Crime propriamente militar. 
+ 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+✓ Essa prisão é admitida pela CF para manter dois pilares básicos das forças armadas: hierarquia e 
+disciplina. 
+✓ Crime propriamente militar é aquele que só pode ser cometido por um militar da ativa.  
+ 
+Nos casos de transgressão militar ou crime propriamente militar, a prisão do militar poderá ser efetuada 
+independentemente de flagrante delito ou de ordem do juiz competente.  
+✓ Esses preceitos só se aplicam aos militares. 
+ 
+- Cabimento de habeas corpus contra as punições disciplinares 
+CF, art. 142, §2º: “Não caberá habeas corpus em relação a punições disciplinares militares.” 
+ 
+Decreto n. 4.346/2002 
+Regulamento Disciplinar do Exército (R4) 
+Art. 24. Segundo a classificação resultante do julgamento da transgressão, as punições disciplinares a que 
+estão sujeitos os militares são, em ordem de gravidade crescente: 
+I – advertência; 
+II – o impedimento disciplinar; 
+III – a repreensão; 
+IV – a detenção disciplinar; 
+V – a prisão disciplinar; e 
+VI – o licenciamento e a exclusão a bem da disciplina. 
+Parágrafo único. As punições disciplinares de detenção e prisão disciplinar não podem ultrapassar 30 dias e a 
+impedimento disciplinar, 10 dias. 
+ 
+Atenção:  
+✓ Os tribunais superiores e a doutrina interpretam o art. 142, §2º da CF afirmando que não cabe habeas 
+corpus em relação ao mérito das punições disciplinares militares.  
+✓ Entretanto, eventuais aspectos atinentes à legalidade da punição disciplinar podem ser questionados 
+por habeas corpus (Exemplo: prisão disciplinar a mais de 30 dias). 
+ 
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+Obs. 2: Princípio da reserva legal relativa e (in) constitucionalidade das normas do Regulamento Disciplinar 
+do Exército que enumeram as punições disciplinares aplicáveis às transgressões disciplinares no âmbito 
+militar; 
+Os regulamentos são decretos.  
+O STF entendeu que a aplicação de sanções disciplinares não está sujeita ao princípio da reserva legal absoluta, 
+mas sim à relativa. 
+ 
+Tese de Repercussão Geral no tema n. 703: “O art. 47 da Lei nº 6.880/80 foi recepcionado pela Constituição 
+Federal de 1988, sendo válidos, por conseguinte, os incisos IV e V do art. 24 do Decreto nº 4.346/02, os quais 
+não implicam ofensa ao princípio da reserva legal.” Paradigma: STF, Pleno, RE 603.116/RS, Rel. Min. Dias 
+Toffoli, j. 16.08.2024. 
+ 
+Lei n. 6.880/80 
+Estatuto dos Militares 
+Art. 47. Os regulamentos disciplinares das Forças Armadas especificarão e classificarão as contravenções ou 
+transgressões disciplinares e estabelecerão as normas relativas à amplitude e aplicação das penas 
+disciplinares, à classificação do comportamento militar e à interposição de recursos contra as penas 
+disciplinares. 
+§1º As penas disciplinares de impedimento, detenção ou prisão não podem ultrapassar 30 dias. 
+(...) 
+ 
+3.4. Prisão Penal (carcer ad poenam). 
+A prisão penal é aquela decorrente de uma sentença penal condenatória transitada em julgado. 
+ 
+Relembrando: Até o julgamento das ADCs 43, 44 e 54, os tribunais superiores admitiam (desde o julgamento 
+do HC 126.292) a prisão penal quando houvesse o esgotamento da instância nos tribunais de apelação. 
+Entretanto, esse entendimento foi alterado com o julgamento das ADCs 43, 44 e 54 em 2019. A partir de 
+então, o STF passou a exigir o trânsito em julgado para o cumprimento de prisão penal. 
+ 
+3.5. Prisão Cautelar (carcer ad custodiam). 
+ 
+
+ 
+ 
+20 
+www.g7juridico.com.br 
+Conceito: decretada antes do trânsito em julgado de sentença condenatória com o objetivo de assegurar a 
+eficácia do processo. 
+ 
+Nem sempre é possível aguardar o trânsito em julgado para prender o indivíduo, porque, por vezes, ele 
+continua praticando crimes, ameaçando testemunhas ou tentando fugir. 
+ 
+Compatibilidade da prisão cautelar com o princípio da presunção de inocência. 
+Questão: A prisão cautelar é compatível com o princípio da presunção de inocência (regra de tratamento que 
+dele deriva)? 
+Sim, pois a CF/1988 consagra a presunção de inocência e, também, a possibilidade de ordem escrita e 
+fundamentada da autoridade judiciária competente levar alguém à prisão. 
+Assim, não há incompatibilidade entre a prisão cautelar e o princípio da presunção de inocência, desde que a 
+prisão cautelar: 
+• 
+seja utilizada como medida excepcional; e 
+• 
+seja aplicada em estrita necessidade. 
+ 
+3.5.1. Espécies de Prisão Cautelar. 
+a) Prisão em flagrante*– há doutrinadores que entendem que a natureza jurídica dessa prisão é de prisão 
+cautelar. Outros doutrinadores afirmam que se trata de medida pré-cautelar. Esse tema será trabalhado 
+posteriormente. 
+b) Prisão preventiva; 
+c) Prisão temporária. 
+ 
+CPP, art. 283: “Ninguém poderá ser preso senão em flagrante delito ou por ordem escrita e fundamentada da 
+autoridade judiciária competente, em decorrência de prisão cautelar ou em virtude de condenação criminal 
+transitada em julgado. (Redação dada pela Lei n. 13.964/19)” 
+ 
+Cuidado: O professor destaca que, a depender do manual de processo penal estudado, será possível o aluno 
+perceber que há doutrinadores que se referem à “prisão decorrente de pronúncia” e à “prisão decorrente de 
+sentença condenatória recorrível”. Essas terminologias estão ultrapassadas desde 2008 e não constituem 
+espécies autônomas de prisão. 
+
+ 
+ 
+21 
+www.g7juridico.com.br 
+✓ Até 2008, entendia-se que, se o indivíduo não fosse primário ou não tivesse bons antecedentes, a 
+pronúncia, por si só, e a sentença condenatória recorrível, por si só, acarretariam a prisão.  
+✓ Atualmente, se o acusado for preso após a pronúncia ou se ele for preso em decorrência da sentença 
+condenatória recorrível, a prisão cautelar em questão será a preventiva. 
+ 
+3.6. Prisão especial e sala de Estado-Maior 
+Prisão especial é o recolhimento em local distinto que se aplica quando estamos diante de prisões cautelares. 
+ 
+CPP 
+Art. 295.  Serão recolhidos a quartéis ou a prisão especial, à disposição da autoridade competente, quando 
+sujeitos a prisão antes de condenação definitiva: 
+I - os ministros de Estado; 
+II – os governadores ou interventores de Estados, ou Territórios, o prefeito do Distrito Federal, seus 
+respectivos secretários e chefes de Polícia; 
+II - os governadores ou interventores de Estados ou Territórios, o prefeito do Distrito Federal, seus respectivos 
+secretários, os prefeitos municipais, os vereadores e os chefes de Polícia;           
+III - os membros do Parlamento Nacional, do Conselho de Economia Nacional e das Assembléias Legislativas 
+dos Estados; 
+IV - os cidadãos inscritos no "Livro de Mérito"; 
+V - os oficiais das Forças Armadas e do Corpo de Bombeiros; 
+V – os oficiais das Forças Armadas e os militares dos Estados, do Distrito Federal e dos Territórios;   
+VI - os magistrados; 
+VII - os diplomados por qualquer das faculdades superiores da República;   (Vide ADPF nº 334) 
+VIII - os ministros de confissão religiosa; 
+IX - os ministros do Tribunal de Contas; 
+X - os cidadãos que já tiverem exercido efetivamente a função de jurado, salvo quando excluídos da lista por 
+motivo de incapacidade para o exercício daquela função; 
+XI - os guardas-civis dos Estados e Territórios, ativos ou inativos.               
+XI - os delegados de polícia e os guardas-civis dos Estados e Territórios, ativos e inativos.     
+§ 1o A prisão especial, prevista neste Código ou em outras leis, consiste exclusivamente no recolhimento em 
+local distinto da prisão comum.           
+
+ 
+ 
+22 
+www.g7juridico.com.br 
+§ 2o Não havendo estabelecimento específico para o preso especial, este será recolhido em cela distinta do 
+mesmo estabelecimento.           
+§ 3o A cela especial poderá consistir em alojamento coletivo, atendidos os requisitos de salubridade do 
+ambiente, pela concorrência dos fatores de aeração, insolação e condicionamento térmico adequados à 
+existência humana.           
+§ 4o O preso especial não será transportado juntamente com o preso comum.  
+§ 5o Os demais direitos e deveres do preso especial serão os mesmos do preso comum.   
+ 
+STF: É incompatível com a Constituição Federal de 1988 — por ofensa ao princípio da isonomia (CF/1988, arts. 
+3o, IV; e 5o, “caput”) — a previsão contida no inciso VII do art. 295 do Código de Processo Penal que concede 
+o direito à prisão especial, até decisão penal definitiva, a pessoas com diploma de ensino superior. (STF, Pleno, 
+ADPF 334/DF, Rel. Min. Alexandre de Moraes, j. 31.03.2023). A previsão do direito à prisão especial a 
+diplomados em ensino superior não guarda relação com qualquer objetivo constitucional, com a satisfação de 
+interesses públicos ou com a proteção de seu beneficiário frente a algum risco maior a que possa ser 
+submetido em virtude especificamente do seu grau de escolaridade. Assim, a referida norma não protege 
+categoria de pessoas fragilizadas e merecedoras de tutela. Ao contrário, configura medida estatal 
+discriminatória, que promove a categorização de presos e fortalece as desigualdades, pois beneficia, com base 
+em qualificação de ordem estritamente pessoal (grau de instrução acadêmica), aqueles que já são favorecidos 
+por sua posição socioeconômica, visto que obtiveram a regalia de acesso a uma universidade. Nesse contexto, 
+a extensão da prisão especial a essas pessoas caracteriza verdadeiro privilégio que, em última análise, 
+materializa a desigualdade social e o viés seletivo do direito penal, em afronta ao preceito fundamental da 
+Constituição que assegura a igualdade entre todos na lei e perante a lei. Com base nesse entendimento, o 
+Plenário, por unanimidade, julgou procedente a ADPF para declarar a não recepção do art. 295, VII, do CPP, 
+pela Constituição Federal de 1988. 
+ 
+✓ Sala de Estado-Maior é uma sala sem cela, que fica dentro das instituições militares. Membros do MP, 
+magistrados, DP e advogados têm direito a ela. 
+ 
+ENAM 2025 (FGV): À luz da atual jurisprudência dos Tribunais Superiores sobre o tema prisão, avalie as 
+assertivas a seguir: 
+I. Consoante a jurisprudência do STJ, em razão da Lei n. 13.964, de 2019, não é mais possível ao juiz, de ofício, 
+decretar ou converter a prisão em flagrante em prisão preventiva; 
+
+ 
+ 
+23 
+www.g7juridico.com.br 
+II. De acordo com o entendimento do STF, é incompatível com a Constituição Federal, por ofensa ao princípio 
+da isonomia (art. 3º, IV; e art. 5º, caput, da CF), a previsão contida no inciso VII do art. 295 do CPP, que concede 
+o direito à prisão especial, até decisão penal definitiva, a pessoas com diploma de ensino superior; 
+III. O Supremo Tribunal Federal atribuiu interpretação conforme a Constituição Federal ao §1º do art. 3º-B do 
+CPP, incluído pela Lei n. 13.964, de 2019, para estabelecer que o preso em flagrante ou por força de mandado 
+de prisão provisória será sempre encaminhado à presença do Juiz das Garantias, no prazo de 72 horas.  
+Está correto o que se afirma em: 
+a. I, apenas; 
+b. II, apenas; 
+c. I e II, apenas; 
+d. II e III, apenas; 
+e. I e III, apenas. 
+GABARITO: C 
+ 
+Bloco 6 
+ 
+4. Audiência de custódia 
+ 
+4.1.  Conceito e finalidade: 
+- Consiste na realização de uma audiência sem demora após a prisão, permitindo o contato imediato do 
+custodiado com o juiz, com um Defensor (público, dativo ou constituído) e com o Ministério Público. 
+ 
+Há duas finalidades básicas: 
+• 
+Verificar a observância dos direitos e garantias fundamentais; 
+• 
+Permitir a convalidação judicial (art. 310 do CPP). Essa segunda finalidade fica restrita à prisão em 
+flagrante. 
+ 
+4.2. Previsão normativa.  
+Em um primeiro momento, a audiência de custódia foi trazida por portarias e regulamentos dos tribunais.  O 
+CNJ editou resoluções. 
+ 
+ 
+
+ 
+ 
+24 
+www.g7juridico.com.br 
+Existe previsão expressa da audiência de custódia na Convenção Americana de Direitos Humanos e esse foi o 
+argumento utilizado pelo STF quando esse assunto causou controvérsia: 
+ 
+Convenção Americana sobre Direitos Humanos 
+(Dec. 678/92) 
+“Art. 7º (...) 
+§5º Toda pessoa detida ou retida deve ser conduzida, sem demora, à presença de um juiz ou outra autoridade 
+autorizada pela lei a exercer funções judiciais e tem direito a ser julgada dentro de um prazo razoável ou a ser 
+posta em liberdade, sem prejuízo de que prossiga o processo.” 
+ 
+No dia 20 de novembro de 2014, a Corregedoria do Estado do Maranhão estipulou a audiência de custódia na 
+Capital São Luís (Provimento n. 21/2014 da CGMA).  
+ 
+Na sequência, a questão chega a São Paulo por meio de provimento.  
+Provimento conjunto n. 03/2015 
+Presidência do TJ/SP e Corregedoria Geral da Justiça 
+“Art. 1º. Determinar, em cumprimento ao disposto no art. 7º, item 5, da Convenção Americana sobre Direitos 
+Humanos (Pacto de San José da Costa Rica), a apresentação de pessoa detida em flagrante delito, até 24 horas 
+após a sua prisão, para participar de audiência de custódia.” 
+ 
+- Resolução n. 213 do Conselho Nacional de Justiça, de 15 de dezembro de 2015: dispõe sobre a apresentação 
+de toda pessoa presa à autoridade judicial no prazo de 24 horas.   
+ 
+Obs. 1: Legalidade dos Provimentos e Resoluções acerca da audiência de Custódia.  
+O STF foi provocado a analisar a constitucionalidade das resoluções e provimentos que implantavam as 
+audiências de custódia, por se tratar de matéria processual penal. 
+A discussão sobre a legalidade dos provimentos e resoluções chegou ao STF por meio de julgamento de uma 
+ADI e de uma ADPF. 
+✓ O STF entendeu que a audiência de custódia é legal. Tal audiência seria autoaplicável por conta da 
+previsão do art. 7º da CADH, não sendo necessária lei para regulamentar tal disposição. 
+ 
+
+ 
+ 
+25 
+www.g7juridico.com.br 
+STF: ADI 5.240/SP (20/08/2015): “O Supremo julgou improcedente pedido formulado em Ação direta ajuizada 
+pela Associação dos Delegados de Polícia do Brasil (ADEPOL) em face do Provimento Conjunto n. 03/2015 do 
+TJ/SP. Para o Supremo, os princípios da legalidade (CF, art. 5º, II) e da reserva de lei federal em matéria 
+processual penal (CF, art. 22, I) teriam sido observados pelo ato normativo impugnado, que não extrapolou 
+aquilo que já consta do Pacto de São José da Costa Rica, dotado de status normativo supralegal, e do próprio 
+CPP, numa interpretação teleológica dos seus dispositivos (ex.: art. 656).” 
+ 
+STF: ADPF 347 (09/09/2015) 
+“O Supremo concedeu parcialmente cautelar solicitada em ADPF ajuizada pelo PSOL, que pede providências 
+para a crise prisional do país, a fim de determinar aos juízes e tribunais que passassem a realizar audiências 
+de custódia, no prazo máximo de 90 dias, de modo a viabilizar o comparecimento do preso perante a 
+autoridade judiciária em até 24 horas contadas do momento da prisão.”  
+ 
+Obs. 2: Introdução da audiência de custódia no âmbito do CPP pelo Pacote Anticrime.  
+A audiência de custódia foi introduzida no CPP pelo Pacote Anticrime. 
+ 
+CPP - (Depois da Lei n. 13.964/19) 
+“Art. 310. Após receber o auto de prisão em flagrante, no prazo máximo de até 24 (vinte e quatro) horas após 
+a realização da prisão, o juiz deverá promover audiência de custódia com a presença do acusado, seu advogado 
+constituído ou membro da Defensoria Pública e o membro do Ministério Público, e, nessa audiência, o juiz 
+deverá, fundamentadamente: 
+(...)” 
+ 
+CPP - (Depois da Lei n. 13.964/19) 
+“Art. 287. Se a infração for inafiançável, a falta de exibição do mandado não obstará a prisão, e o preso, em 
+tal caso, será imediatamente apresentado ao juiz que tiver expedido o mandado, para a realização de 
+audiência de custódia.” 
+ 
+5.3. Âmbito de aplicação.  
+Questão: Qual é o âmbito de aplicação da audiência de custódia? 
+
+ 
+ 
+26 
+www.g7juridico.com.br 
+A pode se equivocar ao acreditar que a audiência de custódia somente ocorre na prisão em flagrante. 
+Conforme visto anteriormente, o art. 287 do CPP estende a realização de tal audiência nos casos de prisão 
+preventiva e temporária. 
+ 
+Resolução n. 213 do CNJ 
+Art. 1º. Determinar que toda pessoa presa em flagrante delito, independentemente da motivação ou natureza 
+do ato, seja obrigatoriamente apresentada, em até 24 horas da comunicação do flagrante, à autoridade 
+judicial competente, e ouvida sobre as circunstâncias em que se realizou sua prisão ou apreensão. 
+(...) 
+Art. 13. A apresentação à autoridade judicial no prazo de 24 horas também será assegurada às pessoas presas 
+em decorrência de cumprimento de mandados de prisão cautelar ou definitiva, aplicando-se, no que couber, 
+os procedimentos previstos nesta Resolução. 
+ 
+CPP - (Depois da Lei n. 13.964/19) 
+“Art. 310. Após receber o auto de prisão em flagrante, no prazo máximo de até 24 (vinte e quatro) horas após 
+a realização da prisão, o juiz deverá promover audiência de custódia com a presença do acusado, seu advogado 
+constituído ou membro da Defensoria Pública e o membro do Ministério Público, e, nessa audiência, o juiz 
+deverá, fundamentadamente:  
+I – relaxar a prisão ilegal; ou 
+II – converter a prisão em flagrante em preventiva, quando presentes os requisitos constantes do art. 312 
+deste Código, e se revelarem inadequadas ou insuficientes as medidas cautelares diversas da prisão; ou 
+III – conceder liberdade provisória, com ou sem fiança. 
+§1º Se o juiz verificar, pelo auto de prisão em flagrante, que o agente praticou o fato em qualquer das 
+condições constantes dos incisos I, II ou III do caput do art. 23 do Decreto-Lei n. 2.848, de 7 de dezembro de 
+1940 (Código Penal), poderá, fundamentadamente, conceder ao acusado liberdade provisória, mediante 
+termo de comparecimento a todos os atos processuais, sob pena de revogação. 
+§2º Se o juiz verificar que o agente é reincidente ou que integra organização criminosa armada ou milícia, ou 
+que porta arma de fogo de uso restrito, deverá denegar a liberdade provisória, com ou sem medidas 
+cautelares. 
+§3º A autoridade que deu causa, sem motivação idônea, à não realização da audiência de custódia no prazo 
+estabelecido no caput deste artigo responderá administrativa, civil e penalmente pela omissão. 
+
+ 
+ 
+27 
+www.g7juridico.com.br 
+§4º Transcorridas 24 (vinte e quatro) horas após o decurso do prazo estabelecido no caput deste artigo, a não 
+realização de audiência de custódia sem motivação idônea ensejará também a ilegalidade da prisão, a ser 
+relaxada pela autoridade competente, sem prejuízo da possibilidade de imediata decretação de prisão 
+preventiva.” 
+ 
+CPP - (Depois da Lei n. 13.964/19) 
+“Art. 287. Se a infração for inafiançável, a falta de exibição do mandado não obstará a prisão, e o preso, em 
+tal caso, será imediatamente apresentado ao juiz que tiver expedido o mandado, para a realização de 
+audiência de custódia.” 
+ 
+CPP, art. 299: “Se a infração for inafiançável, a captura poderá ser requisitada, à vista de mandado judicial, 
+por via telefônica, tomadas pela autoridade a quem se fizer a requisição, as precauções necessárias para 
+averiguar a autenticidade desta. (Redação anterior à Lei n. 12.403/11)” 
+ 
+CPP, art. 299: “A captura poderá ser requisitada, à vista de mandado judicial, por qualquer meio de 
+comunicação, tomadas pela autoridade, a quem se fizer a requisição, as precauções necessárias para averiguar 
+a autenticidade desta. (Redação dada pela Lei n. 12.403/11) 
+ 
+Atenção: O tema foi parar no STF e o Min. Edson Fachin, inicialmente, proferiu uma decisão estendendo a 
+audiência de custódia e afirmando que ela é válida para qualquer espécie de prisão (inclusive, as definitivas). 
+Posteriormente, essa decisão foi confirmada pela Turma do STF. 
+ 
+Obs. 1: Em data de 10 de dezembro de 2020, o Min. Edson Fachin deferiu medida liminar nos autos de Agravo 
+Regimental na Reclamação n. 29.303/RJ, ajuizada pela Defensoria Pública do Rio de Janeiro, para determinar 
+que o Tribunal de Justiça daquele Estado – na sequência, os efeitos da decisão foram estendidos a outros 
+Estados da Federação (v.g., Ceará, Pernambuco) – realizasse, no prazo de 24 (vinte e quatro) horas, audiência 
+de custódia em todas as modalidades prisionais, inclusive prisões temporárias, preventivas e definitivas. A 
+reclamação em questão insurgia-se contra a Resolução 29/2015, ato normativo editado pelo TJ/RJ, que teria 
+limitado a realização de audiências de custódia tão somente aos casos de prisões em flagrante. Para o Min. 
+Fachin, o Pacote Anticrime também teria estabelecido a obrigatoriedade de realização da audiência de 
+custódia nas prisões preventivas e temporárias (CPP, art. 287). Para além disso, como as normas internacionais 
+
+ 
+ 
+28 
+www.g7juridico.com.br 
+que asseguram a realização da audiência de apresentação não fazem qualquer distinção acerca da 
+modalidade. 
+ 
+- Por unanimidade, o Tribunal julgou procedente a Reclamação n. 29.303 (Sessão virtual de 24.02.2023 a 
+03.03.2023), para determinar a todos os Tribunais do País, bem assim a todos os juízos a eles vinculados, que 
+realizem, no prazo de 24 horas, audiência de custódia em todas as modalidades prisionais, inclusive prisões 
+preventivas, temporárias, preventivas para fins de extradição, decorrentes de descumprimento de cautelares 
+diversas, de violação de monitoramento eletrônico e definitivas para fins de execução da pena, ratificando-se 
+a medida cautelar e os pedidos de extensão deferidos em sede monocrática, nos termos do volto do Relator. 
+  
+4.4. Presidência da audiência de custódia.  
+Questão: Quem preside a audiência de custódia?  
+Na realidade brasileira, quem tem autoridade para presidir a audiência de custódia é apenas o juiz. Essa 
+informação foi acrescentada no art. 310 do CPP pelo Pacote Anticrime. 
+No passado, entretanto, havia pessoas que defendiam que o delegado de polícia poderia presidir a audiência 
+de custódia e esse entendimento decorria da expressão “outra autoridade” retirada do art. 7º, §5º da CADH. 
+ 
+Convenção Americana sobre Direitos Humanos 
+(Dec. 678/92) 
+“Art. 7º (...) 
+§5º Toda pessoa detida ou retida deve ser conduzida, sem demora, à presença de um juiz ou outra autoridade 
+autorizada pela lei a exercer funções judiciais e tem direito a ser julgada dentro de um prazo razoável ou a ser 
+posta em liberdade, sem prejuízo de que prossiga o processo.” 
+ 
+CPP- (Depois da Lei n. 13.964/19) 
+“Art. 310. Após receber o auto de prisão em flagrante, no prazo máximo de até 24 (vinte e quatro) horas após 
+a realização da prisão, o juiz deverá promover audiência de custódia com a presença do acusado, seu advogado 
+constituído ou membro da Defensoria Pública e o membro do Ministério Público, e, nessa audiência, o juiz 
+deverá, fundamentadamente:  
+I – relaxar a prisão ilegal; ou 
+II – converter a prisão em flagrante em preventiva, quando presentes os requisitos constantes do art. 312 
+deste Código, e se revelarem inadequadas ou insuficientes as medidas cautelares diversas da prisão; ou 
+
+ 
+ 
+29 
+www.g7juridico.com.br 
+III – conceder liberdade provisória, com ou sem fiança.” 
+ 
+CPP, art. 3º-B: “O juiz das garantias é responsável pelo controle da legalidade da investigação criminal e pela 
+salvaguarda dos direitos individuais cuja franquia tenha sido reservada à autorização prévia do Poder 
+Judiciário, competindo-lhe especialmente: (Incluído pela Lei n. 13.964, de 2019) 
+I – receber a comunicação imediata da prisão, nos termos do inciso LXII do caput do art. 5º da Constituição 
+Federal; 
+II – receber o auto de prisão em flagrante para o controle da legalidade da prisão, observado o disposto no 
+art. 310 deste Código; 
+III – zelar pela observância dos direitos do preso, podendo determinar que este seja conduzido à sua 
+presença, a qualquer tempo; 
+ 
+4.5. Prazo para a realização da audiência de custódia.  
+O STF entendeu que prazo para a realização da audiência de custódia deve ser de 24h.  
+ 
+STF: ADPF 347 (09/09/2015) 
+“O Supremo concedeu parcialmente cautelar solicitada em ADPF ajuizada pelo PSOL, que pede providências 
+para a crise prisional do país, a fim de determinar aos juízes e tribunais que passem a realizar audiências de 
+custódia, no prazo máximo de 90 dias, de modo a viabilizar o comparecimento do preso perante a autoridade 
+judiciária em até 24 horas contadas do momento da prisão.” 
+ 
+Com o Pacote Anticrime, o prazo de 24h foi positivado no art. 310 do CPP: 
+ 
+CPP - (Depois da Lei n. 13.964/19) 
+“Art. 310. Após receber o auto de prisão em flagrante, no prazo máximo de até 24 (vinte e quatro) horas após 
+a realização da prisão, o juiz deverá promover audiência de custódia com a presença do acusado, seu advogado 
+constituído ou membro da Defensoria Pública e o membro do Ministério Público, e, nessa audiência, o juiz 
+deverá, fundamentadamente:  
+I – relaxar a prisão ilegal; ou 
+II – converter a prisão em flagrante em preventiva, quando presentes os requisitos constantes do art. 312 
+deste Código, e se revelarem inadequadas ou insuficientes as medidas cautelares diversas da prisão; ou 
+III – conceder liberdade provisória, com ou sem fiança.” 
+
+ 
+ 
+30 
+www.g7juridico.com.br 
+ 
+STF (ADI’s 6.298/DF, 6.299/DF, 6.300/DF, 6.305/DF, Rel. Min. Luiz Fux, j. 24.08.2023): VIII. por unanimidade, 
+atribuir interpretação conforme ao §1º do art. 3º-B do CPP, para estabelecer que o preso em flagrante ou por 
+força de mandado de prisão provisória será encaminhado à presença do juiz das garantias, no prazo de 24 
+horas, salvo impossibilidade fática, momento em que se realizará a audiência com a presença do Ministério 
+Público e da Defensoria Pública ou de advogado constituído, cabendo, excepcionalmente, o emprego de 
+videoconferência, mediante decisão da autoridade judiciária competente, desde que este meio seja apto à 
+verificação da integridade do preso e à garantia de todos os seus direitos; 
+ 
+4.6. (Im) possibilidade de realização da audiência de custódia por videoconferência.  
+O STJ tem um julgado de 2019 (anterior ao Pacote Anticrime) dizendo que a audiência de custódia não pode 
+ser feita por videoconferência.  
+ 
+No julgamento do CC 168.522/PR (Rel. Min. Laurita Vaz, j. 11/12/2019, DJe 17/12/2019), a 3ª Seção do STJ 
+concluiu que não se admite, por ausência de previsão legal, a realização da audiência de custódia por meio de 
+videoconferência, ainda que pelo juízo que decretou a custódia cautelar. Concluiu, ademais, que, no caso de 
+mandado de prisão preventiva cumprido fora do âmbito territorial da jurisdição do juízo que a determinou, a 
+referida audiência deve ser efetivada por meio da condução do preso à autoridade judicial competente na 
+localidade em que ocorreu a prisão. Importante ressaltar, todavia, que o precedente em questão refere-se à 
+audiência de custódia realizada sob a égide do regramento normativo anterior ao Pacote Anticrime – no caso 
+concreto, o mandado de prisão preventiva foi cumprido no dia 18 de setembro de 2019 –, do que se conclui 
+que não levou em consideração a nova sistemática introduzida pela Lei n. 13.964/19, nem tampouco o veto 
+presidencial ao art. 3º-B, §1º, do CPP.   
+ 
+O Pacote Anticrime entrou em vigor em 23/01/2020 e, na época, um dispositivo introduzido no CPP tinha sido 
+vetado (art. 3º-B) e se referia à audiência de custódia e dizia que ela não poderia ser realizada por 
+videoconferência. Veja o dispositivo abaixo: 
+CPP, art. 3º-B: “(...) 
+§1º O preso em flagrante ou por força de mandado de prisão provisória será encaminhado à presença do juiz 
+de garantias no prazo de 24 (vinte e quatro) horas, momento em que se realizará audiência com a presença 
+do Ministério Público e da Defensoria Pública ou de advogado constituído, vedado o emprego de 
+videoconferência” (VETADO).” 
+
+ 
+ 
+31 
+www.g7juridico.com.br 
+ 
+Razões do veto do art. 3º-B, §1º, do CPP: “A propositura legislativa, ao suprimir a possibilidade da realização 
+da audiência por videoconferência, gera insegurança jurídica ao ser incongruente com outros dispositivos do 
+mesmo código, a exemplo do art. 185 e 222 do Código de Processo Penal, os quais permitem a adoção do 
+sistema de videoconferência em atos processuais de procedimentos e ações penais, além de dificultar a 
+celeridade dos atos processuais e do regular funcionamento da justiça, em ofensa à garantia da razoável 
+duração do processo, nos termos da jurisprudência do Superior Tribunal de Justiça (RHC 77.580/RN, 5ª Turma, 
+Rel. Min. Reynaldo Soares da Fonseca, DJe 10/02/2017). Ademais, o dispositivo pode acarretar aumento de 
+despesa, notadamente nos casos de juiz em vara única, com apenas um magistrado, seja pela necessidade de 
+pagamento de diárias e passagens a outros magistrados para a realização de uma única audiência, seja pela 
+necessidade premente de realização de concurso para a contratação de novos magistrados, violando a regra 
+do art. 113 do ADCT, bem como dos arts. 16 e 17 LRF e ainda do art. 114 da Lei de Diretrizes Orçamentárias 
+para 2019 (Lei n. 13.707, de 2018)”. 
+ 
+Na época, como o dispositivo estava vetado, entendia-se que seria cabível a audiência de custódia por 
+videoconferência. 
+✓ Além disso, com a pandemia da COVID-19, recomendou-se que as audiências de custódia não fossem 
+realizadas. Assim sendo, sob a ótica do acusado, era muito melhor realizar a audiência virtualmente 
+do que não a realizar. 
+ 
+- Na condição de Relator das ADI’s 6.298, 6.299, 6.300 e 6.305 (j. 22/01/2020), todas ajuizadas em face da Lei 
+n. 13.964/19, o Min. Luiz Fux suspendeu sine die a eficácia, ad referendum do Plenário, da implantação do juiz 
+das garantias e de seus consectários (CPP, arts. 3º-A, 3º-B, 3º-C, 3º-D, 3º-E e 3º-F), afirmando, ademais, que a 
+concessão dessa medida cautelar não teria o condão de interferir nem suspender os inquéritos e processos 
+então em andamento, nos termos do art. 10, §2º, da Lei n. 9.868/95.  
+ 
+STF (ADI’s 6.298/DF, 6.299/DF, 6.300/DF, 6.305/DF, Rel. Min. Luiz Fux, j. 24.08.2023): VIII. por unanimidade, 
+atribuir interpretação conforme ao §1º do art. 3º-B do CPP, para estabelecer que o preso em flagrante ou por 
+força de mandado de prisão provisória será encaminhado à presença do juiz das garantias, no prazo de 24 
+horas, salvo impossibilidade fática, momento em que se realizará a audiência com a presença do Ministério 
+Público e da Defensoria Pública ou de advogado constituído, cabendo, excepcionalmente, o emprego de 
+
+ 
+ 
+32 
+www.g7juridico.com.br 
+videoconferência, mediante decisão da autoridade judiciária competente, desde que este meio seja apto à 
+verificação da integridade do preso e à garantia de todos os seus direitos; 
+ 
+4.7. (Im) possibilidade de conversão da audiência de custódia em audiência una de instrução e julgamento.  
+ 
+Questão: É possível a conversão da audiência de custódia em audiência una de instrução e julgamento? 
+1ª corrente: entende que é possível. Veja o Enunciado 29 do FONAJUC. 
+ 
+Enunciado n. 29 do Fórum Nacional de Juízes Criminais (Fonajuc): “A audiência de custódia poderá concentrar 
+os atos de oferecimento e recebimento da denúncia, citação, resposta à acusação, suspensão condicional do 
+processo e instrução e julgamento”.  
+ 
+2ª corrente: entende que não é possível a conversão da audiência de custódia em audiência una de instrução 
+e julgamento, pois uma das garantias que todo o acusado deve ter se refere ao tempo para se defender. 
+✓ A CADH assegura a todos os acusados o tempo razoável para o preparo da defesa. 
+✓ Essa é a posição do professor Renato Brasileiro. 
+ 
+Convenção Americana sobre Direitos Humanos 
+Art. 8. Garantias Judiciais 
+1. (...) 
+2. Toda pessoa acusada de delito tem direito a que se presuma sua inocência enquanto não se comprove 
+legalmente sua culpa. Durante o processo, toda pessoa tem direito, em plena igualdade, às seguintes garantias 
+mínimas: 
+(...) 
+c. Concessão ao acusado do tempo e dos meios adequados para a preparação de sua defesa. (...) 
+ 
+4.8. Liberdade provisória proibida.  
+Não é admitida pelos tribunais superiores. 
+ 
+CPP -  (Depois da Lei n. 13.964/19) 
+“Art. 310. (...)  
+
+ 
+ 
+33 
+www.g7juridico.com.br 
+§2º Se o juiz verificar que o agente é reincidente ou que integra organização criminosa armada ou milícia, ou 
+que porta arma de fogo de uso restrito, deverá denegar a liberdade provisória, com ou sem medidas 
+cautelares.” 
+ 
+4.9. Consequências decorrentes da não realização da audiência de custódia.  
+CPP - (Depois da Lei n. 13.964/19) 
+“Art. 310. (...)  
+§3º A autoridade que deu causa, sem motivação idônea, à não realização da audiência de custódia no prazo 
+estabelecido no caput deste artigo responderá administrativa, civil e penalmente pela omissão. 
+§4º Transcorridas 24 (vinte e quatro) horas após o decurso do prazo estabelecido no caput deste artigo, a não 
+realização de audiência de custódia sem motivação idônea ensejará também a ilegalidade da prisão, a ser 
+relaxada pela autoridade competente, sem prejuízo da possibilidade de imediata decretação de prisão 
+preventiva.” 
+ 
+Esse tema foi apreciado pelo STF nas ADIs do Juízo das Garantias. O STF entendeu que a não realização da 
+audiência de custódia, por si só, não acarreta a ilegalidade da prisão. 
+ 
+4.9.1. Tipificação de possível crime de abuso de autoridade.  
+ 
+Esse tema é abordado na aula que versa sobre abuso de autoridade. 
+Lei n. 13.869/19 
+“Art. 9º. Decretar medida de privação da liberdade em manifesta desconformidade com as hipóteses legais:     
+Pena - detenção, de 1 (um) a 4 (quatro) anos, e multa. 
+Parágrafo único.  Incorre na mesma pena a autoridade judiciária que, dentro de prazo razoável, deixar de: 
+I - relaxar a prisão manifestamente ilegal; 
+II - substituir a prisão preventiva por medida cautelar diversa ou de conceder liberdade provisória, quando 
+manifestamente cabível; 
+III - deferir liminar ou ordem de habeas corpus, quando manifestamente cabível.” 
+ 
+4.10. Oitiva do preso durante a audiência de custódia.  
+A oitiva do preso durante a audiência de custódia não poderá versar sobre o mérito da questão. 
+
+ 
+ 
+34 
+www.g7juridico.com.br 
+✓ Os questionamentos devem versar apenas sobre as circunstâncias da prisão e, eventualmente, sobre 
+circunstâncias pessoais para a análise de possível liberdade provisória.  
+ 
+MP/GO 2024 (FGV) Maria, após ser agredida e ameaçada por João, companheiro de longa data, conseguiu 
+fugir, logrando êxito em localizar, nas proximidades, uma viatura da Polícia Militar, ocasião em que narrou o 
+ocorrido. Em assim sendo, os policiais militares se dirigiram ao domicílio do casal e prenderam o agente em 
+flagrante, encaminhando-o à Delegacia de Polícia especializada. Na sequência, João foi direcionado ao sistema 
+prisional para a realização da audiência de custódia. Nesse cenário, considerando as disposições da Resolução 
+nº 213/2015 do Conselho Nacional de Justiça sobre a audiência de custódia, assinale a afirmativa correta. 
+(A) Proferida a decisão que resultar no relaxamento da prisão em flagrante, na concessão da liberdade 
+provisória sem ou com a imposição de medida cautelar alternativa à prisão, ou quando determinado o 
+imediato arquivamento do inquérito, a autoridade policial será cientificada e, se a vítima de violência 
+doméstica e familiar contra a mulher não estiver presente na audiência, deverá, em até vinte e quatro horas, 
+contadas da expedição do alvará de soltura, ser notificada da decisão, sem prejuízo da intimação do seu 
+advogado ou do seu defensor público. 
+(B) A ata da audiência conterá, apenas e resumidamente, a deliberação fundamentada do magistrado quanto 
+à legalidade e à manutenção da prisão, cabimento de liberdade provisória sem ou com a imposição de medidas 
+cautelares diversas da prisão, considerando-se o pedido de cada parte, como também, em caso da constatação 
+de indícios de tortura e maus tratos, a expedição de ofício, com cópia dos autos, ao órgão ao qual estão 
+vinculados os agentes públicos executores da prisão. 
+(C) Proferida a decisão que resultar no relaxamento da prisão em flagrante, na concessão da liberdade 
+provisória sem ou com a imposição de medida cautelar alternativa à prisão, ou quando determinado o 
+imediato arquivamento do inquérito, a pessoa presa em flagrante delito será colocada em liberdade em até 
+vinte e quatro horas, mediante a expedição de alvará de soltura, e será informada sobre seus direitos e 
+obrigações, salvo se, por outro motivo, tenha que continuar presa. 
+(D) Concluída a audiência de custódia, cópia da sua ata será entregue à pessoa presa em flagrante delito, ao 
+Defensor e ao Ministério Público, tomando-se a ciência de todos, e apenas o auto de prisão em flagrante, com 
+antecedentes e cópia da ata, seguirá para livre distribuição. 
+(E) A oitiva do preso será registrada, preferencialmente, em mídia, como também haverá a formalização de 
+termo de manifestação de pessoa presa ou do conteúdo das postulações das partes, ficando arquivada na 
+unidade responsável pela audiência de custódia. 
+GABARITO: D 
+
+ 
+ 
+35 
+www.g7juridico.com.br 
+ 
+MP/BA 2023 (CESPE/CEBRASPE) - Quanto à audiência de custódia, assinale a opção correta de acordo com a 
+Resolução n. 213/2015 do Conselho Nacional de Justiça (CNJ).  
+A. Toda pessoa presa em flagrante delito, independentemente da motivação ou natureza do ato, deve ser 
+apresentada, em até 48 horas da comunicação do flagrante, à autoridade judicial competente e ouvida quanto 
+às circunstâncias em que se realizou sua prisão ou apreensão.  
+B. Se a autoridade judicial entender que há indícios da prática de tortura, deverá ser determinado o registro 
+das informações, adotando-se as providências cabíveis para a investigação da denúncia e preservação da 
+segurança física e psicológica da vítima, que será encaminhada para atendimento médico e psicossocial 
+especializado.  
+C. A audiência de custódia será realizada na presença do Ministério Público, da Defensoria Pública, caso a 
+pessoa detida não possua defensor constituído no momento da lavratura do auto de prisão em flagrante, bem 
+como dos agentes policiais responsáveis pela prisão ou pela investigação.  
+D. Proferida decisão que resultar no relaxamento da prisão em flagrante, a pessoa presa em flagrante delito 
+deverá ser colocada em liberdade em até 24 horas, mediante a expedição de alvará de soltura, salvo se por 
+outro motivo tenha que continuar presa.  
+E. Após a oitiva da pessoa presa em flagrante delito, o juiz deverá deferir à defesa técnica e ao Ministério 
+Público, nesta ordem, reperguntas compatíveis com a natureza do ato e indeferir as perguntas relativas ao 
+mérito dos fatos que possam constituir eventual imputação. 
+GABARITO: B 
+ 
+DPF/2021 (CESPE/CEBRASPE) - José, réu primário, foi preso em flagrante acusado de ter praticado crime 
+doloso punível com reclusão de no máximo quatro anos. Na audiência de custódia, o juiz decretou a prisão 
+preventiva de ofício. No entanto, a defesa de José solicitou, em seguida, a reconsideração da decisão, com 
+base no argumento de que a conduta do preso era atípica. O juiz acatou a tese e relaxou a prisão. Considerando 
+essa situação hipotética, julgue os itens subsequentes.  
+86. Em se tratando do crime praticado por José, admite-se a decretação de prisão preventiva.  
+87. Nessa situação, a primeira decisão do juiz foi regular, já que os tribunais superiores têm admitido, de ofício, 
+a conversão da prisão em flagrante em prisão preventiva durante a audiência de custódia.  
+88. A decisão do juiz, que relaxou a prisão por entender que a conduta de José havia sido atípica, não faz coisa 
+julgada.  
+89. Devido à pena prevista para o crime praticado por José,  delegados ficam vedados a arbitrar a fiança.  
+
+ 
+ 
+36 
+www.g7juridico.com.br 
+86: E 
+87: E 
+88: C 
+89: E 
+ 
+TJ/DFT 2023 (CESPE/CEBRASPE) - Em outubro de 2022, Pablo, pessoa em situação de rua, foi detido em 
+flagrante delito pela Polícia Civil do Distrito Federal, em virtude da prática do crime de furto simples.Conforme 
+apurado na esfera policial, ele havia ingressado em um supermercado durante o dia e de lá subtraído alguns 
+itens expostos à venda, avaliados em cerca de R$ 95, tendo sido detido, ainda na posse dos bens subtraídos, 
+pelos seguranças do estabelecimento. A autoridade policial formalizou a prisão em flagrante sem formular 
+representação pela conversão em prisão preventiva. Na sequência, Pablo foi apresentado ao Núcleo de 
+Audiências de Custódia (NAC) do TJDFT. Na audiência de custódia, foram constatadas, pela análise da folha de 
+antecedentes penais de Pablo, duas condenações definitivas anteriores, por furtos datados de 2015 e 2016, 
+mas com as penas já extintas, pelo cumprimento, havia quatroanos. Depois deouvida a pessoa detida, tanto 
+o MP quanto a defesa manifestaram-se pela concessão da liberdade provisória ao autuado, sem formular 
+requerimento de aplicação de quaisquer medidas cautelares diversas da prisão.  
+Em relação a essa situação hipotética, assinale a opção correta a respeito da prisão processual, das medidas 
+cautelares diversas da prisão e da liberdade provisória.  
+A. O juiz em atuação no NAC pode, de ofício, converter a detenção em flagrante em prisão preventiva, pois a 
+circunstância de o autuado ser pessoa em situação de rua gera, por si só, risco à aplicação da lei penal e, assim, 
+autoriza a adoção da medida excepcional da prisão provisória.  
+B. Concedida a liberdade provisória pelo NAC, o juízo da vara criminal para o qual for distribuído o auto de 
+prisão em flagrante não poderá decretar a prisão preventiva de Pablo, mesmo que sobrevenham razões para 
+tanto e haja requerimento do MP.  
+C. Caso o juiz em atuação no NAC considere que o fato narrado no auto de prisão em flagrante é insignificante 
+e decida relaxar a prisão efetuada, a sua decisão, fundamentada na atipicidade material, não produzirá coisa 
+julgada e, portanto, não vinculará o juízo da vara criminal para a qual, posteriormente, for distribuído o auto 
+de prisão em flagrante e o correspondente inquérito policial.  
+D. Essa situação não se enquadra em nenhuma das hipóteses de admissibilidade da prisão preventiva previstas 
+no CPP, sendo certo que o CPP não admite essa modalidade de custódia cautelar para crimes dolosos com 
+pena máxima não superior a quatro anos, seja a pessoa detida reincidente ou não em crime doloso.  
+
+ 
+ 
+37 
+www.g7juridico.com.br 
+E. Para a caracterização de risco à ordem pública por reiteração delitiva, não importa se as condenações 
+anteriores deram-se por fatos que guardam relação de contemporaneidade com a situação que gerou o 
+flagrante em outubro de 2022.  
+GABARITO: C 
+ 
+ 
+4.11. Fixação da competência por prevenção.  
+A audiência de custódia não é causa de fixação de competência por prevenção, pois ela, geralmente, é 
+realizada por juízes de plantão. 
+➢ Estudar páginas 799 a 867 do Manual de Processo Penal do professor Renato Brasileiro. 
+ 

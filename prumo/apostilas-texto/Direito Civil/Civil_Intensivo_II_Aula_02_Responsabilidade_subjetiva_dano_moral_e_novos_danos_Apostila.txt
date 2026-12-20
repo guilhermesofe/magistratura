@@ -1,0 +1,539 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+  
+ 
+ 
+ 
+INTENSIVO II 
+MONICA QUEIROZ 
+DIREITO CIVIL 
+AULA 02 
+ 
+ 
+ROTEIRO DE AULA  
+ 
+ 
+Sumário 
+RESPONSABILIDADE CIVIL SUBJETIVA - continuação  
+Planos do dano moral 
+Cumulação de danos 
+Pessoa jurídica e dano moral 
+Os Novos Danos 
+Perda de uma chance 
+DANO EXISTENCIAL 
+Dano Temporal 
+Dano moral coletivo e dano social 
+LIQUIDAÇÃO DE DANOS 
+Indenização em caso de homicídio 
+Legitimados a postular a indenização 
+Princípio da Reparação Integral dos Danos 
+3) Nexo causal 
+Excludentes do nexo causal 
+a) Caso fortuito e força maior e fortuito externo 
+b) Culpa exclusiva da vítima 
+c) Culpa de terceiro/fato de terceiro/fato exclusivo de terceiro 
+ 
+Bloco 01: 
+Planos do dano moral 
+- Físico → Dano estéƟco. 
+ 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+Quando a ofensa do plano físico é de grande monta tem-se o dano estético, aquele desequilíbrio 
+externo gerado na aparência da vítima.  
+ 
+Exemplo: após acidente a vítima fica com uma perna menor ou uma grande cicatriz no rosto. 
+ 
+- Psíquico;  
+ 
+- Moral.  
+ 
+Cumulação de danos: 
+- Dano material e dano moral: é possível a cumulação. 
+Súmula 37, STJ: “São cumuláveis as indenizações por dano material e dano moral oriundos do mesmo 
+fato.” 
+ 
+- Dano moral e dano estético: é possível a cumulação. 
+Súmula 387, STJ: “É lícita a cumulação das indenizações de dano estético e dano moral.” 
+ 
+Inicialmente o STJ não reconhecia a possibilidade por entender que o dano estético decorre do dano 
+moral. 
+ 
+Pessoa jurídica e dano moral: 
+- Art. 52, CC e Súmula 227, STJ: 
+O artigo 52 do CC estende a proteção aos direitos da personalidade para pessoas jurídicas, de forma 
+que ela pode sofrer dano moral. Contudo, a Súmula 227 do STJ já reconhecia essa possibilidade. 
+ 
+CC, Art. 52. “Aplica-se às pessoas jurídicas, no que couber, a proteção dos direitos da personalidade. 
+ 
+Súmula 227, STJ: “A pessoa jurídica pode sofrer dano moral.” 
+ 
+O STJ entendia que apenas pessoas jurídicas de direito privado poderiam sofrer dano moral, mas 
+passou a estender esse entendimento às pessoas jurídicas de direito público quando a credibilidade 
+institucional for fortemente agredida: 
+ 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+STJ: PJ de Direito Público poderá sofrer dano moral quando a credibilidade institucional for fortemente 
+agredida. (REsp 1.722.423 – RJ, 2ª Turma, j. 24/11/2020). 
+ 
+Para parte da doutrina (Gustavo Tepedino e César Fiuza) a pessoa jurídica não é titular de direitos da 
+personalidade, não podendo, portanto, sofrer dano moral porque eles decorrem da dignidade da 
+pessoa humana. Para esses autores, o dano reside na esfera material - Gustavo Tepedino o nomeia de 
+“dano institucional”. 
+ 
+Enunciado nº 286, CJF: “Os direitos da personalidade são direitos inerentes e essenciais à pessoa 
+humana, decorrentes de sua dignidade, não sendo as pessoas jurídicas titulares de tais direitos.” 
+ 
+Os Novos Danos 
+1) Perda de uma chance (já analisada na aula anterior).; 
+2) Dano existencial; 
+3) Dano temporal; 
+4) Dano moral coletivo; 
+5) Dano social. 
+ 
+DANO EXISTENCIAL 
+Há ofensa à própria existência da pessoa de buscar bem estar e felicidade. 
+ 
+Também é chamado de dano a um projeto de vida, dano à vida de relações. 
+ 
+O dano existencial chega no país com a reforma trabalhista. 
+Exemplo: trabalhador que realiza horas extras em excesso. 
+ 
+RECURSO DE REVISTA - DANO EXISTENCIAL - DANO À PERSONALIDADE QUE IMPLICA PREJUÍZO AO 
+PROJETO DE VIDA OU À VIDA DE RELAÇÕES - NECESSIDADE DE COMPROVAÇÃO DE LESÃO OBJETIVA - 
+NÃO DECORRÊNCIA IMEDIATA DA PRESTAÇÃO DE SOBREJORNADA - NÃO CARACTERIZAÇÃO. O dano 
+existencial é um conceito jurídico oriundo do Direito civil italiano e relativamente recente, que se 
+apresenta como aprimoramento da teoria da responsabilidade civil, vislumbrando uma forma de 
+proteção à pessoa que transcende os limites classicamente colocados para a noção de dano moral. 
+Nesse sentido, o conceito de projeto de vida e a concepção de lesões que atingem o projeto de vida 
+passam a fazer parte da noção de dano existencial, na esteira da jurisprudência da Corte 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+Interamericana de Direitos Humanos. No âmbito da doutrina justrabalhista, o conceito tem sido 
+absorvido e ressignificado para o contexto das relações de trabalho como representativo das violações 
+de direitos e limites inerentes ao contrato de trabalho que implicam, além de danos materiais ou 
+porventura danos morais ao trabalhador, igualmente, danos ao seu projeto de vida ou à chamada 
+"vida de relações". Embora exista no âmbito doutrinário razoável divergência a respeito da 
+classificação do dano existencial como espécie de dano moral ou como dano de natureza 
+extrapatrimonial estranho aos contornos gerais da ofensa à personalidade, o que se tem é que dano 
+moral e dano existencial não se confundem, seja quanto aos seus pressupostos, seja quanto à sua 
+comprovação. Isto é, embora uma mesma situação de fato possa ter por consequência as duas formas 
+de lesão, seus pressupostos e demonstração probatória se fazem de forma peculiar e independente. 
+No caso concreto, a Corte regional entendeu que não restou demonstrado o dano existencial, não 
+podendo haver um corolário lógico de que a jornada prolongada em alguns dias causou efetivo 
+prejuízo às relações sociais ou ao projeto de vida do trabalhador. Logo, conforme decidido pelo 
+Tribunal Regional, o dano existencial não pode ser reconhecido à míngua de prova específica do 
+efetivo prejuízo pessoal, social ou familiar. Nessa situação, vale ressaltar, é inviável a presunção de 
+que, no caso dos autos, o dano existencial efetivamente aconteceu, em face da ausência de provas 
+neste sentido. Embora a possibilidade, abstratamente, exista, é necessário que ela seja constatada no 
+caso concreto para que sobre o indivíduo recaia a reparação almejada. (...) O que não se pode admitir 
+é que, comprovada a prestação de horas extraordinárias, extraia-se daí automaticamente a 
+consequência de que as relações sociais do trabalhador foram rompidas ou que seu projeto de vida 
+foi suprimido do seu horizonte. Recurso de revista não conhecido. (TST - RR: 13924220145120028, 
+Relator: Luiz Philippe Vieira de Mello Filho, Data de Julgamento: 16/03/2016, 7ª Turma, Data de 
+Publicação: DEJT 18/03/2016) 
+ 
+Obs.: O dano existencial não existe apenas na esfera trabalhista. 
+Exemplo: perder um filho no acidente de trânsito causado por terceiro; ficar estéril em razão de 
+acidente. 
+ 
+Bloco 02: 
+Dano Temporal: 
+No dano temporal há lesão ao tempo - ele é um bem jurídico escasso e  finito. 
+ 
+Exemplo: apenas dois dos oito guichês de uma agência bancária em funcionamento; ligação morosa 
+realizada pelo consumidor para solucionar um problema. 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+ 
+- Natureza jurídica. Três posicionamentos: 
+a) Dano moral (AREsp 1.132.385 – SP; AREsp 1.260.458- SP; REsp nº 1.634.851 – RJ; AREsp 1.241.259 
+– SP): o dano temporal está subsumido ao dano moral - STJ.  
+ 
+Obs.: Marcos Dessaune (1. ed. - Teoria do Desvio Produtivo) - na primeira edição de seu livro, o autor 
+entendia o dano temporal como subsumido ao dano moral. 
+ 
+b) Dano existencial: esse posicionamento entende o dano temporal como manifestação do dano 
+existencial.  
+ 
+Obs.: Marcos Dessaune (2. ed. - Teoria Aprofundada do Desvio Produtivo) 
+ 
+c) Dano autônomo: esse posicionamento entende o dano temporal como autônomo, sendo possível 
+a cumulação do dano moral com o temporal. 
+ 
+Exemplo: “A” tem seu nome negativado indevidamente - ele sofre dano moral e temporal. 
+ 
+Obs.: De acordo com o STJ, o dano temporal se trata de dano moral. 
+ 
+Cuidado: O STJ entende que o dano temporal não pode ser aplicado ao Direito Civil. 
+ 
+A Teoria do Desvio Produtivo do Consumidor é aplicável às relações jurídicas não consumeristas? 
+ 
+Problema: 
+João, José e Maria herdaram uma casa de seu falecido pai. Foi feita a cessão dos direitos hereditários 
+para Paulo. Dez anos depois, Paulo não consegue a transferência da propriedade da casa, pois o 
+inventário não foi concluído, em virtude de os herdeiros não terem promovido o pagamento dos 
+impostos. Paulo poderá pleitear reparação civil com base na teoria do desvio produtivo? 
+ 
+A controvérsia consiste em determinar se a denominada Teoria do Desvio Produtivo do Consumidor 
+é aplicável a relações jurídicas não consumeristas reguladas exclusivamente pelo Direito Civil. [...] 
+importa consignar que, por envolver a adoção de um conceito jurídico indeterminado sobre o qual 
+ainda não há nenhum acordo semântico - a denominada "perda do tempo útil" -, eventual aplicação 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+da Teoria do Desvio Produtivo do Consumidor exige cautela e parcimônia, sob pena de causar 
+indesejada insegurança jurídica. De fato, deve-se observar que "a tutela jurídica do tempo, 
+principalmente na via indenizatória, jamais poderá ser subvertida por sua conversão em fonte fácil de 
+renda e enriquecimento sem causa".  (STJ. REsp 2.017.194-SP, Rel. Ministra Nancy Andrighi, Terceira 
+Turma, por unanimidade, julgado em 25/10/2022, DJe 27/10/2022.) 
+ 
+Dano moral coletivo e dano social 
+ 
+ 
+É incorreto afirmar que o dano coletivo ocorre de forma subsidiária nos casos em que não é possível 
+identificar as pessoas que possuem o direito. 
+ 
+Exemplos de dano social: jogar lixo na rua; fumar no posto de gasolina; mexer no celular em momento 
+inadequado dentro do avião.   
+ 
+Obs.: é comum que o valor da indenização em decisões favoráveis a existência de dano moral coletivo 
+seja destinado a fundo de proteção relacionados aos direitos atingidos.  
+ 
+Decisões do STJ que envolvem dano moral coletivo:   
+- REsp 1.057.274: caso de indevida submissão de idosos a procedimento de cadastramento para o 
+gozo do benefício do passe livre. 
+- REsp 1.517. 973: caso de humilhação à criança em programa de rádio sobre investigação de 
+paternidade. 
+- REsp 1.487.046: caso de infidelidade de bandeira praticada por posto de combustível. 
+- REsp 1.574.350:  tráfego de veículos com excesso de peso. 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+- REsp 1.840.463: é possível, em tese, a condenação da emissora de televisão ao pagamento de 
+indenização por danos morais coletivos, ao exibir determinada programação fora do horário 
+recomendado. 
+- REsp 1.221.756: a falta de tratamento adequado às pessoas que têm direito de atendimento bancário 
+com prioridade pode levar a condenação por dano moral. 
+- REsp 1.989.778: o caso da derrubada da floresta nativa na região amazônica que resultou em danos 
+morais coletivos. 
+- REsp 1.567.123: a exploração comercial de atividade ilícita configura, em si mesma, dano moral 
+coletivo, cabendo impor o pagamento de indenização a estabelecimento que explorava jogos de 
+bingo. 
+ 
+Recentemente uma rede de farmácias foi condenada ao pagamento de dano moral coletivo fixado em 
+dez milhões de reais por solicitar dados pessoais do consumidor para conceder descontos.  
+ 
+Bloco 03: 
+Atenção não é caso de dano moral coletivo: estacionar em vaga destinada a pessoa com deficiência. 
+“O dano moral coletivo é categoria autônoma de dano, independente de atributos da pessoa humana 
+(dor, sofrimento etc.), e que se configura nos casos em que há lesão à esfera extrapatrimonial de 
+determinada comunidade e fique demonstrado que a conduta agride, de modo ilegal ou intolerável, 
+os valores fundamentais da sociedade, causando repulsa e indignação na consciência coletiva. 
+Preenchidos esses requisitos, o dano configura-se in re ipsa, dispensando, portanto, a demonstração 
+de prejuízos concretos ou de efetivo abalo moral.  
+No caso, o pedido é de condenação do réu condutor de veículo automotor ao pagamento de 
+compensação por dano moral coletivo, em razão de ter estacionado em vaga reservada à pessoa com 
+deficiência; ausentes peculiaridades do caso, como reincidência ou maior desvalor na conduta da 
+pessoa natural. Em casos tais, a Segunda Turma do STJ não tem acolhido a pretensão condenatória, 
+considerando a ausência de elementos que, não obstante a relevância da tutela coletiva dos direitos 
+da pessoa com deficiência ou idosa, evidenciem que a conduta agrida, de modo intolerável, os valores 
+fundamentais da sociedade. Assim, não há como afirmar que a conduta tenha infringido valores 
+essenciais da sociedade ou que possua atributos da gravidade e intolerabilidade. O caso trata, pois, 
+de mera infringência à lei de trânsito, o que é insuficiente para a caracterização do dano moral 
+coletivo.” (STJ. AREsp 1.927.324-SP, Rel. Min. Francisco Falcão, Segunda Turma, por unanimidade, 
+julgado em 05/04/2022, DJe 07/04/2022. ) 
+ 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+‘’TROTE UNIVERSITÁRIO”: dano moral coletivo? 
+As declarações proferidas durante trote universitário, dirigidas a grupo específico e posteriormente 
+divulgadas em redes sociais, não configuram dano moral coletivo. (STJ. REsp 2.060.852-SP, Rel. 
+Ministro Antonio Carlos Ferreira, Quarta Turma, por unanimidade, julgado em 14/10/2025) 
+ 
+REALIZAÇÃO DE PROTESTOS EM VIA PÚBLICA: dano moral coletivo? 
+A realização de protestos sem comunicação prévia às autoridades e com obstrução de diversas vias 
+públicas de acesso à capital do Estado por lapso temporal considerável configura dano moral coletivo 
+in re ipsa. (STJ. REsp 2.026.929-ES, Rel. Ministro Marco Aurélio Bellizze, Segunda Turma, por 
+unanimidade, julgado em 9/9/2025) 
+ 
+LIQUIDAÇÃO DE DANOS 
+A liquidação de danos é o processo pelo qual se apura o quantum devido. 
+ 
+- Lei – CC: arts. 948 ao 954; 
+- Jurisprudência. 
+ 
+Art. 948. No caso de homicídio, a indenização consiste, sem excluir outras reparações: 
+I - no pagamento das despesas com o tratamento da vítima, seu funeral e o luto da família; 
+II - na prestação de alimentos às pessoas a quem o morto os devia, levando-se em conta a duração 
+provável da vida da vítima. 
+ 
+Art. 949. No caso de lesão ou outra ofensa à saúde, o ofensor indenizará o ofendido das despesas do 
+tratamento e dos lucros cessantes até ao fim da convalescença, além de algum outro prejuízo que o 
+ofendido prove haver sofrido. 
+ 
+Art. 950. Se da ofensa resultar defeito pelo qual o ofendido não possa exercer o seu ofício ou profissão, 
+ou se lhe diminua a capacidade de trabalho, a indenização, além das despesas do tratamento e lucros 
+cessantes até ao fim da convalescença, incluirá pensão correspondente à importância do trabalho 
+para que se inabilitou, ou da depreciação que ele sofreu. 
+Parágrafo único. O prejudicado, se preferir, poderá exigir que a indenização seja arbitrada e paga de 
+uma só vez. 
+ 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+Art. 951. O disposto nos arts. 948, 949 e 950 aplica-se ainda no caso de indenização devida por aquele 
+que, no exercício de atividade profissional, por negligência, imprudência ou imperícia, causar a morte 
+do paciente, agravar-lhe o mal, causar-lhe lesão, ou inabilitá-lo para o trabalho. 
+ 
+Art. 952. Havendo usurpação ou esbulho do alheio, além da restituição da coisa, a indenização 
+consistirá em pagar o valor das suas deteriorações e o devido a título de lucros cessantes; faltando a 
+coisa, dever-se-á reembolsar o seu equivalente ao prejudicado. 
+Parágrafo único. Para se restituir o equivalente, quando não exista a própria coisa, estimar-se-á ela 
+pelo seu preço ordinário e pelo de afeição, contanto que este não se avantaje àquele. 
+ 
+Art. 953. A indenização por injúria, difamação ou calúnia consistirá na reparação do dano que delas 
+resulte ao ofendido. 
+ 
+Art. 954. A indenização por ofensa à liberdade pessoal consistirá no pagamento das perdas e danos 
+que sobrevierem ao ofendido, e se este não puder provar prejuízo, tem aplicação o disposto no 
+parágrafo único do artigo antecedente. 
+Parágrafo único. Consideram-se ofensivos da liberdade pessoal: 
+I - o cárcere privado; 
+II - a prisão por queixa ou denúncia falsa e de má-fé; 
+III - a prisão ilegal. 
+ 
+Indenização em caso de homicídio 
+Art. 948. No caso de homicídio, a indenização consiste, sem excluir outras reparações: 
+I - no pagamento das despesas com o tratamento da vítima, seu funeral e o luto da família (exemplo: 
+santinho distribuído no funeral, coroa de flores); 
+II - na prestação de alimentos às pessoas a quem o morto os devia, levando-se em conta a duração 
+provável da vida da vítima. 
+ 
+Obs.: em junho de 2026 aconteceu a X Jornada de Direito Civil, sendo aprovado o Enunciado 705 do 
+CJF, entendendo que o rol do art. 948 do CC é meramente exemplificativo, de forma que a pretensão 
+reparatória se transmite por direito de sucessão aos herdeiros.  
+ 
+O Enunciado 707 do CJF, aprovado na X Jornada de Direito Civil fixa a tabela do IBGE para apuração 
+da duração provável da vida da vítima.  
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+ 
+O cálculo para se estabelecer a pensão, de acordo com a jurisprudência, deve ser feito com base em 
+⅔ do valor auferido pelo sujeito mensalmente.  
+ 
+Obs.: O art. 948, II, nem sempre é aplicado em sua integralidade. 
+  
+Exemplo: 
+Vítima de 50 anos morre e deixa filho de 15 anos de idade - entende-se que os pais devem sustentar 
+os filhos até os 24 anos. Nesse caso, aplicar o inciso II do art. 948, que remete à aplicação da tabela 
+do IBGE, resultaria no dever de pagar a pensão por tempo superior ao realmente devido, motivo pelo 
+qual se considera o limite de 24 anos. 
+ 
+Cabe prisão civil em caso de descumprimento? 
+Para o STJ: “Não se aplica o rito excepcional da prisão civil como meio coercitivo para o adimplemento 
+dos alimentos devidos em razão da prática de ato ilícito.” (STJ. 4ª Turma. HC 523.357 – MG. J. 
+1º/09/2020). 
+ 
+Obs.: quando o falecido for pessoa cuja idade extrapole a expectativa de vida é realizado um cálculo 
+de sobrevida de 02 a 05 anos. 
+ 
+Bloco 04: 
+Legitimados a postular a indenização 
+- A própria vítima; 
+- Aqueles que dependiam economicamente da vítima (art. 948, II, CC). 
+ 
+E no que diz respeito ao dano moral, caso a vítima ajuíze a ação e venha a falecer no curso do 
+processo? 
+ 
+Os herdeiros podem dar sequência ao processo e até mesmo ingressar com a ação caso a vítima assim 
+não tenha feito antes do óbito. 
+ 
+Art. 943. O direito de exigir reparação e a obrigação de prestá-la transmitem-se com a herança. 
+ 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+Enunciado 454, CJF: O direito de exigir reparação a que se refere o art. 943 do Código Civil abrange 
+inclusive os danos morais, ainda que a ação não tenha sido iniciada pela vítima. 
+ 
+Súmula 642, STJ: O direito à indenização por danos morais transmite-se com o falecimento do titular, 
+possuindo os herdeiros da vítima legitimidade ativa para ajuizar ou prosseguir a ação indenizatória. 
+ 
+Princípio da Reparação Integral dos Danos 
+Por esse princípio, o vetor que orienta a fixação da indenização é a extensão do dano. 
+ 
+Art. 944, caput: “A indenização mede-se pela extensão do dano.” (grifamos) 
+ 
+Exemplo: idoso que acaba colocando fogo no prédio por cochilar enquanto fumava - o causador do 
+dano deve pagá-lo integralmente, mas, em casos como esses, é possível aplicar o parágrafo único do 
+art. 944. 
+ 
+Dano “grande” + culpa “pequena” = redução de indenização.  
+ 
+Art. 944, p.ú.: “Se houver excessiva desproporção entre a gravidade da culpa e o dano, poderá o juiz 
+reduzir, equitativamente, a indenização.” 
+ 
+Obs: só é possível a redução da indenização porque o parágrafo único do art. 944 não autoriza sua 
+majoração. 
+ 
+3) Nexo causal 
+- Conceito: é a relação de causa e efeito entre a conduta e o resultado.  
+ 
+- Teorias explicativas do nexo causal: 
+1) Teoria Equivalência das Condições: por essa teoria qualquer circunstância envolvida no desenrolar 
+dos fatos será considerada como causa - ela não é adotada pelo Código Civil porque levaria ao absurdo, 
+como por exemplo responsabilizar o fabricante da arma em caso de homicídio. 
+ 
+2) Teoria da causalidade adequada: por essa teoria responderá pelo dano aquela pessoa em que de 
+sua conduta decorra adequadamente o resultado (Sergio Cavalieri Filho). 
+ 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+Ex.: “A” não possui CNH e mesmo assim dirige um veículo, respeitando as leis de trânsito. Contudo, 
+“B”, que possui CNH, dirige embriagado e bate em “A” - nesse caso, aplicando a teoria da causalidade 
+adequada, “B” responde pelo dano pois sua conduta causou o resultado. 
+ 
+3) Teoria dos danos diretos e imediatos: responderá pelo dano a pessoa em que de sua conduta 
+decorra diretamente o resultado. 
+ 
+Soluções:  
+Exemplo: “A” desfere um soco leve em “B” que vem a falecer por possuir fraqueza óssea preexistente. 
+  
+- p/ a teoria da equivalência das condições: “A” responde 
+- p/ a teoria da causalidade adequada: “A” não responde. 
+- p/ a teoria dos danos diretos e imediatos: “A” responde. 
+ 
+Excludentes do nexo causal:  
+Quando há uma excludente do nexo causal haverá um afastamento da responsabilidade civil. 
+ 
+Bloco 05: 
+a) Caso fortuito e força maior e fortuito externo: são sinônimos - p.ú. do art. 393 do CC ao prever que 
+“caso fortuito ou de força maior verifica-se no fato necessário, cujos efeitos não era possível evitar ou 
+impedir”. 
+  
+Exemplo 01: em razão de uma chuva forte, o carro de “B” começa a boiar e bate no carro de “A”, que 
+ajuíza uma ação pleiteando indenização. “B” poderá alegar ausência de responsabilidade em razão da 
+excludente de nexo de causalidade caso fortuito e força maior.  
+ 
+Exemplo 02: “B” perde o controle do veículo, sobe na calçada e atropela uma pessoa, que ingressa 
+com ação pleiteando reparação civil. Neste caso, “B” consegue provar a ausência de responsabilidade 
+demonstrando que perdeu o controle do veículo pois uma abelha entrou em seu ouvido, fazendo um 
+enorme barulho - caso fortuito e força maior. 
+ 
+Obs.: Fortuito interno x Fortuito externo 
+No fortuito interno o fato é conexo a atuação e organização da empresa. 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+Exemplo: acidente de ônibus em razão do infarto do motorista que o conduzia - a empresa podia 
+antever o infarto do motorista por meio de exames clínicos. 
+ 
+O fortuito interno não é excludente do nexo causal, motivo pelo qual há responsabilidade civil. 
+ 
+No fortuito externo o fato não é conexo a atuação e organização da empresa. 
+Exemplo: acidente de ônibus em razão de tremor de terras. 
+ 
+Apenas o fortuito externo é excludente do nexo causal, de forma que a empresa não possui 
+responsabilidade civil. 
+ 
+Súmula 130, STJ: “A empresa responde, perante o cliente, pela reparação de dano ou furto de veículo 
+ocorridos em seu estacionamento.” 
+ 
+Súmula 479, STJ: “As instituições financeiras respondem objetivamente pelos danos gerados por 
+fortuito interno relativo a fraudes e delitos praticados por terceiros no âmbito de operações 
+bancárias”. 
+ 
+ 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+ 
+ 
+b) Culpa exclusiva da vítima: também chamada de fato exclusivo da vítima, é o evento danoso decorre 
+de comportamento exclusivo da vítima. 
+ 
+Exemplo: acidente de trânsito em que o motorista, dirigindo dentro da velocidade permitida, atropela 
+e mata uma pessoa que pula na sua frente para cometer sucidío. 
+ 
+Obs.: não confundir a culpa exclusiva da vítima com a culpa concorrente/recíproca - nessa última, a 
+vítima e o agente possuem culpa. 
+ 
+Exemplo: vítima de atropelamento que atravessa em local indevido para pedestres e motorista que 
+dirigia embriagado e em alta velocidade. 
+ 
+A culpa concorrente não é excludente do nexo causal, mas reduz a indenização - art. 945 do CC.  
+ 
+A culpa exclusiva da vítima é excludente do nexo causal - nela, o sujeito não realiza qualquer 
+pagamento. 
+ 
+c) Culpa de terceiro/fato de terceiro/fato exclusivo de terceiro: aqui o pretenso é um mero 
+instrumento para a causação do dano. 
+ 
+Exemplo: “A”, esperando o semáforo abrir, é empurrado por um caminhão sem freio e atropela “B”. 
+Neste caso, a culpa será do motorista do caminhão e tanto “A” quanto a vítima poderm pleitear 
+indenização. 
+ 
+Obs.: Teoria do corpo neutro - é a aplicação da culpa de terceiro aos acidentes de trânsito. 
+No exemplo acima, o veículo é um corpo neutro e por esse motivo “A” não é responsabilizado. 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+ 
+Cuidado para não confundir as excludentes  de ilicitude (art. 188 do CC) com as excludentes do nexo 
+causal. 
+ 
+ 

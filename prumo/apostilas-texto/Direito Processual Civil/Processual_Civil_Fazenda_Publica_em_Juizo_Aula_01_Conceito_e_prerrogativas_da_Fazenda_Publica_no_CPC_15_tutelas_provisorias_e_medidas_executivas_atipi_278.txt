@@ -1,0 +1,867 @@
+FAZENDA PÚBLICA 
+EM JUÍZO 
+Aula 01
+JOÃO DE OLIVEIRA RODRIGUES FILHO
+
+www.g7juridico.com.br
+WWW.G7JURIDICO.COM.BR
+1ª Parte 
+Diálogo Constitucional entre as Prerrogativas da Fazenda Pública 
+e as técnicas processuais executivas
+
+www.g7juridico.com.br
+WWW.G7JURIDICO.COM.BR
+G7 Jurídico
+Fazenda Pública
+Disciplinas Complementares
+Professor: JOÃO DE OLIVEIRA RODRIGUES FILHO
+Juiz de Direito do Tribunal de Justiça do Estado de São Paulo
+
+WWW.G7JURIDICO.COM.BR
+I – Prerrogativas da fazenda pública e o CPC/15
+-
+A fazenda pública em juízo.
+-
+Quem é fazenda pública? PRERROGATIVAS TOTAIS E PARCIAIS
+-
+Prerrogativas processuais e o CPC/15 (prazo, honorários, cumprimento de sentença e execução).
+-
+Prerrogativas parciais: ex. ADPF 524 (Metrô) e 530 (EMATER)-precatórios.
+-
+https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=451656&tip=UN
+-
+Presunções em favor da fazenda e reflexos em institutos como: a) revelia; b) impenhorabilidade de bens;
+c) remessa necessária; d) pagamento de multa; e) medidas atípicas.
+-
+(FAZENDA
+PÚBLICA
+-
+DIREITO
+TUTELADO
+-
+INDISPONIBILIDADE
+-
+EFEITOS
+DA
+REVELIA - IMPOSSIBILIDADE) STJ - AgRg no REsp 1187684-SP, REsp 1666289- SP AgInt no REsp 1358556-SP
+-
+Revelia na rescisória e no mandado de segurança
+-
+http://www.emporiododireito.com.br/leitura/revelia-na-acao-rescisoria-e-a-primazia-da-resolucao-de-
+merito
+-
+https://revista.jfpe.jus.br/index.php/RJSJPE/article/view/226 Outros circuitos envolvendo a FP: a) 
+multiportas; b) desjudicialização da execução (inclusive a fiscal)
+-
+PL – DESJUDICIALIZAÇÃO - https://www.conjur.com.br/2021-abr-09/araujo-franco-reflexoes-projeto-
+lei-42572019
+
+www.g7juridico.com.br
+WWW.G7JURIDICO.COM.BR
+
+WWW.G7JURIDICO.COM.BR
+O crédito tributário reveste-se do caráter de direito indisponível da Fazenda Pública, de sorte que
+inaplicável ao caso o efeito material da revelia, não sendo possível admitir a presunção de veracidade
+decorrente de ausência de manifestação do Ente Fazendário em relação aos fatos alegados pela
+Contribuinte em sua inicial” AgInt no AREsp 2115149 / 1ª T/STJ – Rel. Min. Gurgel de Faria – J. 24/04/2023 -
+DJe 26/04/2023.
+Não incidem os efeitos da revelia em face da Fazenda Pública, visto que seus bens e direitos são
+considerados indisponíveis. Assim, cabe à parte autora comprovar o fato constitutivo do direito alegado.
+AgInt no AREsp 2001964 / 1ª T/STJ – Rel. Min. Sérgo Kukina – J. 27/03/2023 - DJe 03/04/2023.
+Os efeitos materiais da revelia não são afastados quando, regularmente citado, deixa o Município de
+contestar o pedido do autor, sempre que não estiver em litígio contrato genuinamente administrativo, mas
+sim uma obrigação de direito privado firmada pela Administração Pública. REsp 1084745 / 4ª T/STJ – Rel.
+Min. Luis Felipe Salomão – J. 06/11/2012 - DJe 30/11/2012
+- SENTIDO CONTRÁRIO – CONTRATO PRIVADO.
+https://www.migalhas.com.br/depeso/365773/revelia-na-acao-rescisoria-e-
+consequencias-processuais
+
+www.g7juridico.com.br
+WWW.G7JURIDICO.COM.BR
+
+WWW.G7JURIDICO.COM.BR
+Incidência das Prerrogativas da FP para as Indiretas – Precatório Requisitórios para as 
+indiretas?
+ADPF 530/STF:
+A jurisprudência do STF é no sentido de que empresa pública que atua na ordem
+econômica prestando serviços públicos próprios do Estado, sem intuito de lucratividade
+ou caráter concorrencial, equipara-se ao conceito de Fazenda Pública e demais
+entidades de direito público com assento no art. 100 da Constituição da República.
+Extrai-se
+da
+lei
+estadual
+instituidora
+da
+EMATER
+PARÁ
+ser
+esta
+compreensão
+jurisprudencial aplicável ao caso em questão, tendo em conta a função de assistência e
+extensão à consecução de política agrícola estadual. Precedentes: ADPF 387, de
+relatoria do Ministro Gilmar Mendes, Tribunal Pleno, DJe 25.10.2018, e ADPF-MC 437, de
+relatoria da Ministra Rosa Weber, DJe 24.03.2017”. Transito em julgado em 07.01.2021
+Questão para debate: qual o limite para aplicação das prerrogativas da Fazenda para
+as Indiretas? Isso gera influência no sistema executivo das decisões judiciais?
+
+www.g7juridico.com.br
+WWW.G7JURIDICO.COM.BR
+
+WWW.G7JURIDICO.COM.BR
+II- O diálogo constitucional, o desmembramento do processo e reflexos 
+nas demandas que envolvem a fazenda pública
+Julgamento antecipado parcial – fracionamento do mérito – coisa julgada parcial # tutela provisória.
+https://www.conjur.com.br/2019-out-02/opiniao-meios-resolucao-decisoes-parciais-fazenda
+Pergunta: necessidade de tutela provisória no julgamento parcial contra a fazenda pública ?
+Cumprimento provisório de sentença que reconhece a exigibilidade de obrigação de pagar é incabível (art. 100, da
+CF/88 e art. 534, do CPC). Outras obrigações (fazer, não fazer e coisa), o cumprimento é cabível.
+- Multiplicidade de títulos contra a fazenda e vários momentos de cumprimento da ordem (fazer, não fazer, coisa e
+dinheiro em ocasiões diversas).
+Único processo com etapas diferentes e simultâneas (conhecimento + cumprimento + recurso + rescisória – art. 966,
+§3º, do CPC: § 3º A ação rescisória pode ter por objeto apenas 1 (um) capítulo da decisão).
+A decisão parcial está sujeita à remessa necessária (ampliando a redação do art. 496, do CPC)? A remessa afasta a
+eficácia imediata da decisão parcial?
+Enunciado do FNPP - 17. (arts. 356 e art. 496, Lei 13.105/15). A decisão parcial de mérito proferida contra a
+Fazenda Pública está sujeita ao regime da remessa necessária.
+Enunciado nº 18 do IBDFAM - “Nas ações de divórcio e de dissolução da união estável, a regra deve ser o julgamento
+parcial do mérito (art. 356 do Novo CPC), para que seja decretado o fim da conjugalidade, seguindo a demanda com
+a discussão de outros temas”.
+
+www.g7juridico.com.br
+WWW.G7JURIDICO.COM.BR
+
+WWW.G7JURIDICO.COM.BR
+III- Sincretismo processual e possibilidade de processo modulado –
+vários circuitos executivos contra a fazenda
+o cumprimento (provisório ou definitivo)
+é variável: a) sentença; b) decisões parciais de mérito
+(ex. julgamento parcial – art. 356, acordos parciais, etc); c) tutelas provisórias contra a fazenda
+(quando cabíveis).
+https://www.conjur.com.br/2024-jul-05/a-fazenda-publica-em-juizo-e-os-multiplos-circuitos-
+executivos/ -
+TEXTO SOBRE MÚLTIPLOS CIRCUITOS EXECUTIVOS (CIRCUITOS DE CUMPRIMENTO)
+https://www.migalhas.com.br/depeso/348823/cumprimento-desmembrado-de-decisoes-judiciais-
+contra-a-fazenda-publica
+https://www.conjur.com.br/2019-out-02/opiniao-meios-resolucao-decisoes-parciais-fazenda
+Desmembramento processual e variação do conceito de parte, interveniente: processo multipolar
+
+www.g7juridico.com.br
+WWW.G7JURIDICO.COM.BR
+
+WWW.G7JURIDICO.COM.BR
+O fracionamento decisional e as reflexões necessárias
+Tutela provisória no fracionamento decisional (ex. 356, do CPC)?
+Capítulos amadurecidos de forma precoce e outros não.
+A decisão parcial está sujeita à remessa necessária (ampliando a redação do art. 496, do
+CPC)? A remessa afasta a eficácia imediata da decisão parcial?
+Enunciado do FNPP - 17. (arts. 356 e art. 496, Lei 13.105/15). A decisão parcial de
+mérito proferida contra a Fazenda Pública está sujeita ao regime da remessa necessária.
+
+APELAÇÕES CÍVEIS. JULGAMENTO PARCIAL DE MÉRITO. RECURSO CABÍVEL AGRAVO DE INSTRUMENTO.
+FUNGIBILIDADE. NÃO APLICÁVEL. ERRO GROSSEIRO. RECURSOS NÃO CONHECIDOS. 1. Na presente demanda
+foram interpostas duas Apelações Cíveis contra decisão parcial de mérito, proferida com base no art. 356, II, do
+CPC/2015.2. O Código de Processo Civil estabelece que contra decisão parcial de mérito o recurso cabível é o
+Agravo de Instrumento, ex vi os arts. 356, § 5º e 1.015, inc. II, do CPC. 3. Destarte, não se revela aplicável o
+princípio da fungibilidade, sendo pacífico o entendimento quanto ao cabimento do recurso de Agravo de
+Instrumento contra o pronunciamento que aprecia parcialmente o mérito, restando caracterizado o não
+cabimento dos recursos apresentados. 4. Recursos não conhecidos. (TJES; AC 0025017-41.2017.8.08.0035;
+Quarta Câmara Cível; Rel. Desig. Des. Jorge do Nascimento Viana; Julg. 24/01/2022; DJES 06/04/2022)
+
+www.g7juridico.com.br
+WWW.G7JURIDICO.COM.BR
+
+WWW.G7JURIDICO.COM.BR
+Conclusões importantes quanto ao ponto
+(especialmente nas demandas envolvendo o Poder Público)
+-
+Noção de processo como coletivo e dinâmico
+-
+Possibilidade do processo estar em múltiplas fases simultâneas
+-
+Cumprimento (de decisões) em etapas sucessivas e diversas
+-Rescisória em múltiplos momentos e etapas procedimentais – a rescisória total ou 
+parcial (art. 966, § 3º A ação rescisória pode ter por objeto apenas 1 (um) capítulo da 
+decisão).
+-
+Influência no conceito de partes e nos processos estruturais
+-
+Múltiplas estabilizações processuais
+-
+Muitos conflitos envolvendo a Fazenda Pública são estruturais
+-
+https://www.conjur.com.br/2022-abr-27/opiniao-processos-estruturantes-ativismo-
+judicial
+-
+
+www.g7juridico.com.br
+WWW.G7JURIDICO.COM.BR
+
+WWW.G7JURIDICO.COM.BR
+Reflexão
+Quais são as técnicas de aceleração decisional mais utilizadas? São cabíveis em demandas em face da
+FP?
+Como ponderar o tempo do processo e as prerrogativas da fazenda?
+O processo pode estar em mais de uma fase ao mesmo tempo? Como desmembrar o procedimento?
+- Noção de processo como coletividade e multipolaridade
+A tutela provisória é “sempre” provisória? Pode ser capítulo de definitiva (art. 1012, V). Em ações,
+recursos, incidentes (ex. IPES – art. 1012, §§3º e 4º, PSL) e classes diversas.
+É possível cumprimento e conhecimento (e recursos) simultaneamente?
+Remessa necessária é cabível em julgamento parcial de mérito?
+Rescisória é cabível em julgamento parcial de mérito?
+
+www.g7juridico.com.br
+WWW.G7JURIDICO.COM.BR
+
+WWW.G7JURIDICO.COM.BR
+2ª Parte
+Tutelas provisórias contra a fazenda Pública: limites, pedido de suspensão 
+e procedimento
+
+www.g7juridico.com.br
+WWW.G7JURIDICO.COM.BR
+
+WWW.G7JURIDICO.COM.BR
+I- Tutelas provisórias e circuitos de cumprimento 
+contra a Fazenda Pública
+OBS. Premissa: FP tem mais de um player: ente e agente (secretário, ministro,
+governador, presidente).
+CPC/15: tutela provisória (urgência e evidência / antecipada e cautelar / liminar
+ou posterior) – arts. 294-311.
+Conceito de liminar (momento e grau de cognição) e de cumprimento de decisão
+judicial
+OBS: Não confundir execução provisória com a efetivação (de conduta)
+provisória: a importância do verbo principal e seus reflexos em ações
+envolvendo políticas públicas. Análise dos arts. 497-501; 534-535; 536 e
+seguintes, do CPC/15.
+
+www.g7juridico.com.br
+WWW.G7JURIDICO.COM.BR
+
+WWW.G7JURIDICO.COM.BR
+Tutelas provisórias – divisão tradicional (arts. 294-311,
+do CPC
+TUTELA PROVISÓRIA
+TUTELA DE 
+URGÊNCIA
+TUTELA 
+SATISFATIVA
+(ANTECIPADA)
+ANTECEDENTE
+INCIDENTAL
+TUTELA 
+CAUTELAR
+ANTECEDENTE
+INCIDENTAL
+TUTELA DE 
+EVIDÊNCIA
+ABUSO DE 
+DEFESA
+VINCULAÇÃO DE 
+PRECEDENTES
+PEDIDO 
+REIPERSECUTÓRIO
+PEDIDOS 
+INCONTROVERSOS
+
+www.g7juridico.com.br
+WWW.G7JURIDICO.COM.BR
+
+WWW.G7JURIDICO.COM.BR
+II- Tutelas provisórias (e inauguração do módulo cumprimento) contra a
+fazenda pública – prerrogativas. O pedido de suspensão.
+Em várias classes – Ex. Suspensão sobre Suspensão – Tutela provisória X tutela provisória
+Suspensão X Suspensão (o caso da SL 1431/STF):
+https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=462245&ori=1https://www.conjur.com.br/2021-mai-14/araujo-pedido-
+suspensao-competencia-stf-stj
+- Requisitos gerais das tutelas de urgência e formas de cumprimento – livre trânsito entre fases de conhecimento, recursal e cumprimento
+de “sentença”
+SSDispositivos importantes para o livre trânsito entre as fases (inclusive nas causas envolvendo a FP)
+Art. 516. O cumprimento da sentença efetuar-se-á perante:
+I - os tribunais, nas causas de sua competência originária;
+II - o juízo que decidiu a causa no primeiro grau de jurisdição;
+Art. 519. Aplicam-se as disposições relativas ao cumprimento da sentença, provisório ou definitivo, e à liquidação, no que couber, às decisões 
+que concederem tutela provisória.
+RArt. 932. Incumbe ao relator:
+II - apreciar o pedido de tutela provisória nos recursos e nos processos de competência originária do tribunal;
+-
+
+www.g7juridico.com.br
+WWW.G7JURIDICO.COM.BR
+
+WWW.G7JURIDICO.COM.BR
+-
+Sincretismo
+processual
+no
+cumprimento
+da
+tutela
+(decisão
+interlocutória)
+-
+Fazer e não fazer / coisa (arts. 536-538) procedimento comum- Pagar quantia 
+(arts. 534-535 CPC) – procedimento especial executivo de dinheiro
+Obs. Técnicas de efetivação da medida: medicamento
+i)
+multa – não aplicável ao procurador/advogado público (art. 77, §6º, do CPC);
+ii)
+bloqueio de verbas para garantir a efetividade da decisão ? Precedentes STJ.
+iii)
+destinatário da ordem judicial de multa no CPC: PDPJ ou agente? Precedentes
+STJ
+iv) Exequibilidade
+imediata?
+(art.
+537
+e
+seus
+parágrafos:
+modificação;
+cumprimento provisório e levantamento após o trânsito em julgado)
+v) Medidas atípicas para o agente público? Exoneração? Carteira de Motorista?
+
+www.g7juridico.com.br
+WWW.G7JURIDICO.COM.BR
+
+WWW.G7JURIDICO.COM.BR
+- INTERPRETAÇÃO DO STF E STJ
+STF- ADI 5941- Constitucionalidade das medidas atípicas (ART. 139, IV, DO 
+CPC).
+STJ – Tema 1137: “definir se, com esteio no artigo 139, inciso IV, do Código de Processo Civil 
+(CPC), é possível, ou não, o magistrado, observando-se a devida fundamentação, o contraditório e a 
+proporcionalidade da medida, adotar, de modo subsidiário, meios executivos atípicos".
+https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2023/0305
+2023-Segunda-Secao-afeta-a-Corte-Especial-repetitivo-sobre-medidas-
+executivas-atipicas.aspx
+STF – ADI 4296 (inconstitucionais restrições de liminares em MS) – Qual a 
+consequência processual?
+PERGUNTA: QUAL O LIMITE DAS MEDIDAS ATÍPICAS NAS CAUSAS ENVOLVENDO A
+FAZENDA PÚBLICA?
+
+www.g7juridico.com.br
+WWW.G7JURIDICO.COM.BR
+
+WWW.G7JURIDICO.COM.BR
+-
+Importante:
+-
+- Nas obrigações de vontade a discussão é de natureza constitucional (separação de poderes) e
+não há tratamento diferenciado como regra. A análise é constitucional
+-
+Exemplos. 
+-
+fornecimento de medicamento de alto custo (Ex. AME)
+-
+Custeio de cirurgia
+-
+https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/06102020-Relator-
+determina-que-Ministerio-da-Saude-complete-valor-de-remedio-milionario-para-tratamento-de-
+bebe-com.aspx
+https://www.conjur.com.br/2016-out-08/juiz-manda-cortar-energia-forcar-estado-nomear-
+aprovada
+https://www.conjur.com.br/2016-out-08/juiz-manda-cortar-energia-forcar-estado-nomear-
+aprovada
+
+www.g7juridico.com.br
+WWW.G7JURIDICO.COM.BR
+
+WWW.G7JURIDICO.COM.BR
+- Bloqueio de verbas
+RESp repetitivo REsp 1069810 / RS – Tema 84 -Ministro NAPOLEÃO NUNES MAIA FILHO
+- 1ª Seção -
+23/10/2013 “PROCESSUAL CIVIL. ADMINISTRATIVO. RECURSO ESPECIAL. ADOÇÃO DE MEDIDA NECESSÁRIA À
+EFETIVAÇÃO DA TUTELA ESPECÍFICA OU À OBTENÇÃO DO RESULTADO PRÁTICO EQUIVALENTE. ART. 461, § 5o.
+DO CPC. BLOQUEIO DE VERBAS PÚBLICAS. POSSIBILIDADE CONFERIDA AO JULGADOR, DE OFÍCIO OU A
+REQUERIMENTO DA PARTE. RECURSO ESPECIAL PROVIDO. ACÓRDÃO SUBMETIDO AO RITO DO ART. 543-C DO
+CPC E DA RESOLUÇÃO 08/2008 DO STJ. 1. Tratando-se de fornecimento de medicamentos, cabe ao Juiz
+adotar medidas eficazes à efetivação de suas decisões, podendo, se necessário, determinar até mesmo,
+o sequestro de valores do devedor (bloqueio), segundo o seu prudente arbítrio, e sempre com adequada
+fundamentação. 2. Recurso Especial provido. Acórdão submetido ao regime do art. 543-C do CPC e da
+Resolução 08/2008 do STJ”.
+Idem: “3. É possível a concessão de tutela antecipada contra a Fazenda Pública para obrigá-la a custear
+cirurgia cardíaca a cidadão que não consegue ter acesso, com dignidade, a tratamento que lhe assegure o
+direito à vida, podendo ser fixada multa cominatória para tal fim, ou até mesmo determinar o bloqueio de
+verbas públicas. O direito fundamental, nestes casos, prevalece sobre as restrições financeiras e
+patrimoniais contra a Fazenda Pública. Precedentes” (AgRg no AREsp 420158 / PI – Rel. Min. Humberto
+Martins – 2ª T – J. em 26.11.13)
+
+www.g7juridico.com.br
+WWW.G7JURIDICO.COM.BR
+
+WWW.G7JURIDICO.COM.BR
+
+STF tema 289/ RE RG 607582/RS – Rel. Min. Rosa Weber 
+
+Bloqueio de verba – medicamento 
+
+Idem - 553.712-AgR, rel. Min. Ricardo Lewandowski, 1ª Turma, DJe 4.6.2009; AI 597.182-AgR, rel. Min. Cezar 
+Peluso, 2ª Turma, DJ 6.11.2006; RE 580.167, rel. Min. Eros Grau, DJe 26.3.2008; AI 669.479, rel. Min. Dias Toffoli, 
+DJe 17.12.2009; RE 562.528, de minha relatoria, DJ 6.10.2005; AI 640.652, rel. Min. Joaquim Barbosa, DJ 
+27.11.2007; e AI 724.824, rel. Min. Cármen Lúcia, DJe 23.9.2008
+
+Tema 793/STF - RE 855.704: “Os entes da federação, em decorrência da competência comum, são solidariamente
+responsáveis
+nas
+demandas
+prestacionais
+na
+área
+da
+saúde
+e,
+diante
+dos
+critérios
+constitucionais
+de
+descentralização e hierarquização, compete à autoridade judicial direcionar o cumprimento conforme as regras
+de repartição de competências e determinar o ressarcimento a quem suportou o ônus financeiro”.
+
+Tema 98/STJ – tese firmada
+
+"Possibilidade de imposição de multa diária (astreintes) a ente público, para compeli-lo a fornecer medicamento à 
+pessoa desprovida de recursos financeiros." Resp 1474665/RS
+
+IMPORTANTE PARA A RESPONSABILIDADE CIVIL ENTRE OS ENTES PÚBLICO E CUMPRIMENTO DE SENTENÇA –
+ATUAÇÃO ESTRATÉGICA – REVISITAÇÃO DO CONCEITO DE LITISCONSORTE NAS CAUSAS ENVOLVENDO OS ENTES
+PÚBLICOS
+
+www.g7juridico.com.br
+WWW.G7JURIDICO.COM.BR
+
+WWW.G7JURIDICO.COM.BR
+STJ – Multa por descumprimento. Ente ou agente? Divergência de entendimento
+MS- “II - O acórdão recorrido adotou entendimento consolidado nesta Corte, segundo o qual é possível
+a aplicação da multa diretamente ao agente público recalcitrante que tenha figurado como parte na
+relação processual, como ocorre no mandado de segurança” (AgInt no REsp 1796598 / PB – Rel. Min.
+Regina Helena Costa – 1ª T – J. em 17/06/2019 - DJe 26/06/2019). Idem. TJ - REsp 1399842-ES, AgInt no
+REsp 1703807-SP, AgInt no REsp 1563797-PE.
+“Diante disso, a jurisprudência do STJ permite a imposição de multa diária à Fazenda Pública na execução
+imediata, porém sua extensão ao agente público, ainda que escorada na necessidade de dar efetivo
+cumprimento à ordem mandamental, é despida de juridicidade, pois inexiste norma que determine esse
+alcance da pessoa física representante da pessoa jurídica de direito público. No caso, além de sequer
+haver contraditório e ampla defesa, os agentes não foram partes na execução e atuaram no MS apenas
+como substitutos processuais” REsp 770.753-RS, DJ 15/3/2007; REsp 893.041-RS, DJ 14/12/2006, e
+AgRg no Ag 1.028.620-DF, DJe 3/11/2008. REsp 747.371-DF, Rel. Min. Jorge Mussi, julgado em
+6/4/2010.
+
+www.g7juridico.com.br
+WWW.G7JURIDICO.COM.BR
+
+WWW.G7JURIDICO.COM.BR
+- NAS AÇÕES CONTRA A FAZENDA, É CABÍVEL BLOQUEIO DE VERBAS EM DECORRÊNCIA DAS
+CONDUTAS DE FAZER, NÃO FAZER?
+PROCESSUAL CIVIL. ADMINISTRATIVO. RECURSO ESPECIAL. ADOÇÃO DE MEDIDA NECESSÁRIA À
+EFETIVAÇÃO DA TUTELA ESPECÍFICA OU À OBTENÇÃO DO RESULTADO PRÁTICO EQUIVALENTE. ART.
+461, § 5o. DO CPC. BLOQUEIO DE VERBAS PÚBLICAS. POSSIBILIDADE CONFERIDA AO JULGADOR, DE
+OFÍCIO OU A REQUERIMENTO DA PARTE. RECURSO ESPECIAL PROVIDO. ACÓRDÃO SUBMETIDO AO RITO
+DO ART. 543-C DO CPC E DA RESOLUÇÃO 08⁄2008 DO STJ. 1.Tratando-se de fornecimento de
+medicamentos, cabe ao Juiz adotar medidas eficazes à efetivação de suas decisões, podendo, se
+necessário, determinar até mesmo, o sequestro de valores do devedor (bloqueio), segundo o seu
+prudente arbítrio, e sempre com adequada fundamentação. 2.Recurso Especial provido. Acórdão
+submetido ao regime do art. 543-C do CPC e da Resolução 08⁄2008 do STJ. RECURSO ESPECIAL Nº
+1.069.810 - RS (2008⁄0138928-4).
+Prerrogativas da fazenda pública X cumprimento de ordem
+judicial de fazer/não fazer ou coisa
+
+www.g7juridico.com.br
+WWW.G7JURIDICO.COM.BR
+
+WWW.G7JURIDICO.COM.BR
+III- Medidas atípicas nas demandas envolvendo o Poder 
+Público
+-
+Qual o limite da intervenção judicial nos atos típicos do Poder Executivo? 
+Isso inclui a utilização de medidas atípicas?
+STF -
+- MS 34070/ MS 34071 
+- MS para controlar ato de nomeação?
+- MS 34069 – para anular ato de nomeação ? Mérito ou não do ato de autoridade? 
+Qual espécie de controle?
+- MS 37097 – STF – Rel. Min. Alexandre de Moraes – qualquer interesse coletivo ou 
+difuso ligado à sociedade.
+
+www.g7juridico.com.br
+WWW.G7JURIDICO.COM.BR
+
+WWW.G7JURIDICO.COM.BR
+MEDIDAS EXECUTIVAS ATÍPICAS NAS DEMANDAS ENVOLVENDO A FAZENDA PÚBLICA?
+-
+Constitucionalidade e tempo das medidas
+-
+A quem devem ser dirigidas? Podem ser dirigidas a quem não é parte?
+-
+https://www.conjur.com.br/2022-jul-06/mouta-araujo-medidas-executivas-
+atipicas-limites
+-
+https://www.migalhas.com.br/quentes/308063/juiz-determina-corte-de-
+energia-de-secretaria-de-saude-por-nao-fornecer-remedio-a-cidada
+-
+https://www.bahianoticias.com.br/noticia/268409-justica-determina-
+suspensao-de-internet-e-energia-de-predios-da-saeb-e-pge.html
+
+www.g7juridico.com.br
+WWW.G7JURIDICO.COM.BR
+
+WWW.G7JURIDICO.COM.BR
+- - Requisitos para intervenção em Política Pública:
+- Tema 698/RERG
+“A intervenção do Poder Judiciário em políticas públicas voltadas à realização de
+direitos fundamentais, em caso de ausência ou deficiência grave do serviço, não
+viola o princípio da separação dos poderes.
+A decisão judicial, como regra, em lugar de determinar medidas pontuais, deve
+apontar as finalidades a serem alcançadas e determinar à administração pública
+que apresente um plano e/ou os meios adequados para alcançar o resultado.
+No caso de serviços de saúde, o déficit de profissionais pode ser suprido por
+concurso público ou, por exemplo, pelo remanejamento de recursos humanos e
+pela contratação de organizações sociais (OS) e organizações da sociedade civil de
+interesse público (OSCIP).”
+- Recente decisão do STF no ARE 1262501 – mérito administrativo
+
+www.g7juridico.com.br
+WWW.G7JURIDICO.COM.BR
+
+WWW.G7JURIDICO.COM.BR
+Conclusão – variações conceituais
+Tutela provisória:
+Afastar o peso do tempo no processo / Entregar os efeitos para aquele que tem maior probabilidade
+Antes ou após o contraditório substancial (liminar ou não)
+Pode se configurar decisão provisória ou capítulo de definitiva (art. 1012, V)
+Em ações, recursos, incidentes (ex. IPES – art. 1012, §§3º e 4º, PSL) e classes diversas
+Pode incidir sobre outra(s) tutela (s) provisória (s). Ex. STJ SLS 2922
+https://www.conjur.com.br/2023-fev-05/mouta-araujo-analise-tp4302stj
+De ofício ou não? Responsabilidade objetiva – art. 302
+Efeitos dos recursos ou de incidentes recursais? Efeito suspensivo, ativo e competência
+Ligadas aos efeitos das decisões em cumprimento e execução (efeitos na impugnação ao cumprimento de sentença – ex 526, §6º, do
+CPC – com mais um requisito).
+Ressarcimento em caso de não confirmação:
+STJ Tema 692/ causas previdenciárias e devolução
+https://www.migalhas.com.br/depeso/351247/a-revogacao-da-tutela-de-urgencia-e-a-responsabilidade-do-beneficiario
+
+www.g7juridico.com.br
+WWW.G7JURIDICO.COM.BR
+
+WWW.G7JURIDICO.COM.BR
+IV- Pedido de suspensão
+-
+Conceito e cabimento
+art. 4º da Lei nº 8.437/92 (também há previsão na Lei da Ação Civil Pública e do MS):
+Art. 4° -“Compete ao presidente do tribunal, ao qual couber o conhecimento do respectivo recurso, suspender, em despacho
+fundamentado, a execução da liminar nas ações movidas contra o Poder Público ou seus agentes, a requerimento do Ministério
+Público ou da pessoa jurídica de direito público interessada, em caso de manifesto interesse público ou de flagrante ilegitimidade, e
+para evitar grave lesão à ordem, à saúde, à segurança e à economia públicas.”
+§ 5o É cabível também o pedido de suspensão a que se refere o § 4o, quando negado provimento a agravo de instrumento interposto
+contra a liminar a que se refere este artigo.
+(Incluído pela Medida Provisória nº 2,180-35, de 2001)
+§ 6o A interposição do agravo de instrumento contra liminar concedida nas ações movidas contra o Poder Público e seus agentes não
+prejudica nem condiciona o julgamento do pedido de suspensão a que se refere este artigo.
+(Incluído pela Medida Provisória nº
+2,180-35, de 2001)
+§ 7o O Presidente do Tribunal poderá conferir ao pedido efeito suspensivo liminar, se constatar, em juízo prévio, a plausibilidade do
+direito invocado e a urgência na concessão da medida.
+(Incluído pela Medida Provisória nº 2,180-35, de 2001)
+§ 8o As liminares cujo objeto seja idêntico poderão ser suspensas em uma única decisão, podendo o Presidente do Tribunal estender
+os efeitos da suspensão a liminares supervenientes, mediante simples aditamento do pedido original.
+(Incluído pela Medida
+Provisória nº 2,180-35, de 2001)
+§ 9o
+A suspensão deferida pelo Presidente do Tribunal vigorará até o trânsito em julgado da decisão de mérito na
+ação principal.
+
+www.g7juridico.com.br
+WWW.G7JURIDICO.COM.BR
+
+WWW.G7JURIDICO.COM.BR
+É cabível a suspensão nos casos em que o cumprimento imediato do julgado ou da liminar pode ferir ou
+ameaçar os interesses superiores legalmente protegidos”. (RTJ 118/861, maioria) in CPC – Theotônio Negrão,
+Ed. Saraiva, p. 1.541.
+Agravo em Pedido de Suspensão.
+AGRAVO
+REGIMENTAL.
+SUSPENSÃO
+DE
+LIMINAR
+E
+DE
+SENTENÇA.
+EXCLUSIVIDADE
+DE
+COMERCIALIZAÇÃO DE MEDICAMENTO. SUSPENSÃO DEFERIDA. - A manutenção da decisão que
+antecipou os efeitos da tutela em ação proposta contra a ANVISA, para determinar que esta se
+abstenha de conceder novos registros e/ou cancelar os registros já concedidos para a produção e
+comercialização de medicamento destinado ao tratamento de câncer de mama encerra grave
+potencial lesivo à ordem e à saúde públicas.
+Agravo regimental improvido (AgRg na SLS 818 /
+DF Ministro CESAR ASFOR ROCHA – CE – J. em 20/05/2009).
+CUIDADO: VERIFICAR ÓRGÃO COMPETENTE PARA A SUSPENSÃO
+OBS 1- NOVO PEDIDO DE SUSPENSÃO
+2- PEDIDO DE SUSPENSÃO COM EFEITOS ERGA OMNES
+3- ULTRATITIVIDADE DOS EFEITOS DA DECISÃO – Art. 4º, §9º - Lei 8347 –
+Súmula 626 – STF: A suspensão da liminar em mandado de segurança, salvo determinação em contrário da
+decisão que a deferir, vigorará até o trânsito em julgado da decisão definitiva de concessão da segurança ou,
+havendo recurso, até a sua manutenção pelo Supremo Tribunal Federal, desde que o objeto da liminar deferida
+coincida, total ou parcialmente, com o da impetração.
+
+www.g7juridico.com.br
+WWW.G7JURIDICO.COM.BR
+
+WWW.G7JURIDICO.COM.BR
+Necessidade de observar corretamente a competência para o
+Pedido de Suspensão
+TJE TRF STJ STF
+https://www.conjur.com.br/2021-mai-14/araujo-pedido-suspensao-competencia-
+stf-stj/
+"1.
+Havendo
+concorrência
+de
+matéria
+constitucional
+e
+infraconstitucional,
+prevalece a competência da Presidência do Supremo Tribunal Federal para a
+apreciação do pedido de suspensão" (AgInt na SS n. 3.085/PI, relator ministro
+João Otávio de Noronha, Corte Especial, DJe de 27/9/2019).
+RECLAMAÇÃO Nº 47656 – AM
+
+www.g7juridico.com.br
+WWW.G7JURIDICO.COM.BR
+
+WWW.G7JURIDICO.COM.BR
+3ª Parte
+Poder Público e a Judicialização da Política. Núcleos de atuação 
+do STF – NUSOL e NUPEC
+
+www.g7juridico.com.br
+WWW.G7JURIDICO.COM.BR
+
+WWW.G7JURIDICO.COM.BR
+1-Processos estruturais e intervenção em políticas 
+públicas
+1- Litígio estrutural
+Estrutural: instituição, política, programa público, escolha, mérito administrativo?
+Litígios policêntricos com múltiplas zonas de interesse e conflitos entre os grupos.
+Processo estrutural (structural litigation – conjunto de medidas para reajustar a realidade –
+reformular a estrutura) é apenas o coletivo? Individual? Apenas complexo? Apenas envolvendo os
+poderes do Estado? Estrutural envolvendo particulares – falimentar ou recuperação judicial?
+HC coletivo no STF – HC 143641 (mães de filhos menores).
+-
+Desjudicializados ou judicializados (ACP, populares, ações do CDC) e no STF (ADI, ADPF).
+-
+Crítica às ações de constitucionalidade como construção de política pública?
+-
+Projeto de Lei nº 3/2025 – Comissão de juristas.
+
+www.g7juridico.com.br
+WWW.G7JURIDICO.COM.BR
+
+WWW.G7JURIDICO.COM.BR
+2- Poderes do Estado e Políticas Públicas
+Perguntas: nos litígios estruturais há a necessidade de reestruturação dos Poderes do Estado? Revisitação dos
+Poderes do Estado?
+Instâncias fora do Poder Judiciário seriam melhor?
+Advocacia Pública e convenções processuais – Câmaras de Conciliação – negócio processual.
+Desjudicialização como instrumento de solução de conflitos. Novos diálogos necessários
+3- Litígios estruturais e jurisdição constitucional
+Litígios estruturais podem envolver interesse público ou privado. Alguns subgrupos querem resultados
+diferentes. Temas interligados (litígios de interesse público e estruturais)
+Será que o litígio estrutural é tratado como processo estrutural? O Poder Público não deveria repensar sua
+atuação para um julgamento de maior qualidade/ amplitude/efetividade? Solução da causa e não de seu
+efeito. STF em causas federativas e em litígios estruturais.
+
+www.g7juridico.com.br
+WWW.G7JURIDICO.COM.BR
+
+WWW.G7JURIDICO.COM.BR
+4- Modelos de criação de política pública em controle concentrado pelo 
+STF
+
+ADPF 709 (comunidades indígenas - covid) – Sala de situação
+
+ADPF 742 (pandemia – quilombola – vacinação). 
+
+ADO 60- litígio climático . ADPF 760 (desmatamento na Amazônia)
+
+ADPF 635 (força policial no RJ- letalidade policial)
+
+ADPF 347 (estado de coisas inconstitucional dos presídios). ADPF 786 (estado de coisas inconstitucional do sistema 
+tributário). ADPFs 822 (estado de coisas inconstitucional da saúde pública). ADPF 866 (instabilidade do custeio do SUS)
+
+ADO 60 – fundo Amazônia
+
+ADPF 976 – população de rua
+
+ADPF 973 (violação dos direitos fundamentais da população negra)
+
+ADPF 991 (proteção constitucional dos povos indígenas isolados e de recente contato).
+
+https://www.conjur.com.br/2023-ago-31/interesse-publico-populacao-rua-adpf-976-stf-desenha-solucao-conhecer-
+problema2/
+
+https://www.defensoriapublica.pr.def.br/Noticia/Para-Defensoria-Publica-do-Parana-decisao-liminar-do-STF-na-
+ADPF-976-representa
+* Importância das audiências públicas e da atuação dos amici curie
+
+www.g7juridico.com.br
+WWW.G7JURIDICO.COM.BR
+
+WWW.G7JURIDICO.COM.BR
+5- O Nusol / Nupec e o diálogo entre a política pública e a mediação com a 
+Fazenda – inclusive em controle abstrato
+- Novo debate dos Poderes do Estado – Federalismo – Cooperação e direito administrativo /
+processual/ constitucional.
+- MEDIAÇÃO EM CONFLITOS POLÍTICOS NO JUDICIÁRIO / ASSUNTOS SENSÍVEIS
+NUSOL – STF
+Audiência de contextualização
+https://portal.stf.jus.br/textos/verTexto.asp?servico=cmc&pagina=apresentacao
+ADI 4920, 5938, 5621, 6553, 7164, ADO 25, ADPF 635, 568, etc .
+NUPEC – STF
+Atuação em ações estruturais e complexas (pareceres, notas técnicas, reuniões de mediação com
+o NUSOL, salas de monitoramento, etc).
+https://portal.stf.jus.br/textos/verTexto.asp?servico=cmc&pagina=nupec_apresentacao#:~:text=
+Para%20colaborar%20com%20a%20tutela,avalia%C3%A7%C3%A3o%20e%20efetividade%20das%20medi
+das.
+
+www.g7juridico.com.br
+WWW.G7JURIDICO.COM.BR
+
+WWW.G7JURIDICO.COM.BR
+4ª Parte
+Multiportas e a Fazenda Pública
+
+www.g7juridico.com.br
+WWW.G7JURIDICO.COM.BR
+
+WWW.G7JURIDICO.COM.BR
+•1-
+Função
+e
+cabimento:
+a
+nova
+forma
+de
+pensar
+a
+litigiosidade
+(cooperação, primazia de mérito, multiportas e NJP).
+- Cláusula geral e reflexos:
+Art. 190. Versando o processo sobre direitos que admitam autocomposição, é lícito às partes plenamente
+capazes estipular mudanças no procedimento para ajustá-lo às especificidades da causa e convencionar sobre os
+seus ônus, poderes, faculdades e deveres processuais, antes ou durante o processo.
+Parágrafo único. De ofício ou a requerimento, o juiz controlará a validade das convenções previstas neste
+artigo, recusando-lhes aplicação somente nos casos de nulidade ou de inserção abusiva em contrato de adesão
+ou em que alguma parte se encontre em manifesta situação de vulnerabilidade.
+Reflexos e limites de atuação do juiz e das partes
+Procedimento especial negocial?
+
+www.g7juridico.com.br
+WWW.G7JURIDICO.COM.BR
+
+WWW.G7JURIDICO.COM.BR
+- 2- Limites para no NPJ e a fazenda?
+Cláusula geral do art. 190 do CPC e a FP
+Indisponibilidade é limite para o NJP?
+leis n° 10.259/2001 e n° 12.152/2009 - autorizam os representantes judiciais da Fazenda Pública a
+conciliar, transigir ou desistir nos processos da competência dos Juizados Especiais.
+CPC - art. 174, prevê que a União, os Estados, o Distrito Federal e os Municípios criarão câmaras de
+mediação e conciliação, com atribuições relacionadas à solução consensual de conflitos no âmbito
+administrativo.
+E. 135 FPPC: A indisponibilidade do direito material não impede, por si só, a celebração de negócio
+jurídico processual.
+E. 256 FPPC: A Fazenda Pública pode celebrar negócio jurídico processual.
+E. 17 CJF: A Fazenda Pública pode celebrar convenção processual, nos termos do art. 190 do CPC.
+
+www.g7juridico.com.br
+WWW.G7JURIDICO.COM.BR
+
+WWW.G7JURIDICO.COM.BR
+Alguns exemplos:
+-
+Redução de prazos para defesa, impugnação etc.
+-
+Suspensão condicional para viabilizar acordo
+-
+Desistência e renúncia de recursos
+-
+Forma e prazo para cumprimento das obrigações de fazer
+-
+Distribuição do ônus da prova
+-
+Mudança procedimental
+-
+Definição das provas
+-
+Acordo em execuções penais . Obs. Extinção das execuções fiscais. CNJ Resolução 547/2024 e
+Tema 1184 RERG/STF.
+
+www.g7juridico.com.br
+WWW.G7JURIDICO.COM.BR
+
+WWW.G7JURIDICO.COM.BR
+3- Negócio processual sobre o modelo probatório (art. 357, do CPC)
+As partes podem, de comum acordo, escolher o perito, mediante requerimento dirigido ao
+magistrado, desde que sejam plenamente capazes e a causa admitir autocomposição. REsp 1924452
+– 3ª T – Rel. Min. Ricardo Villas Bôas Cueva – J. em 04/10/2022 - DJe 10/10/2022.
+4- Requisitos
+4. São requisitos do negócio jurídico processual: a) versar a causa sobre direitos que admitam
+autocomposição; b) serem partes plenamente capazes; c) limitar-se aos ônus, poderes, faculdades
+e deveres processuais das partes; d) tratar de situação jurídica individualizada e concreta.
+5. O negócio jurídico processual não se sujeita a um juízo de conveniência pelo juiz, que fará
+apenas a verificação de sua legalidade, pronunciando-se nos casos de nulidade ou de inserção
+abusiva em contrato de adesão ou ainda quando alguma parte se encontrar em manifesta situação
+de vulnerabilidade. EDcl no REsp 1810444 / SP – Rel. Min. Luis Felipe Salomão – 4ª T – J. em
+13/12/2021 -DJe 15/12/2021.
+
+www.g7juridico.com.br
+WWW.G7JURIDICO.COM.BR
+
+WWW.G7JURIDICO.COM.BR
+5- Negócio processual antes de ajuizamento da Ação?
+•
+(Pacto de Não judicialização)
+•
+Discussão quanto ao pacto de non petendo
+“Homologa-se o acordo entabulado entre KIRTON BANK S/A (nova denominação de HSBC BANK
+BRASIL S/A - BANCO MÚLTIPLO - sucessor parcial do BANCO BAMERINDUS S/A) e BANCO SISTEMA
+S/A (nova denominação da massa liquidanda do BANCO BAMERINDUS S/A), como "Pacto de Não
+Judicialização dos Conflitos", com: a) desistência de todos os recursos acerca da legitimidade
+passiva para responderem pelos encargos advindos de expurgos inflacionários relativos a
+cadernetas de poupança mantidas perante o extinto Banco Bamerindus S/A, em decorrência de
+sucessão
+empresarial
+parcial
+havida
+entre
+as
+instituições
+financeiras
+referidas;
+b)
+os
+compromissos
+assumidos
+pelos
+pactuantes
+de:
+b.1)
+não
+mais
+litigarem,
+recorrerem
+ou
+questionarem em juízo, perante terceiros, especialmente consumidores, suas legitimidades
+passivas, passando tal discussão a ser restrita às próprias instituições financeiras pactuárias, sem
+afetar os consumidores; b.2) encerrarem a controvérsia jurídica da presente macrolide, com
+parcial desistência dos recursos; b.3) conferir-se ao Pacto ora homologado, nos moldes do regime
+dos recursos repetitivos, eficácia erga omnes e efeito vinculante vertical”. Tema Repetitivo 1015
+– REsp 1361869 – 2ª Seção – Rel. Min. Raul Araújo – J. em 24.10.2022.
+
+www.g7juridico.com.br
+WWW.G7JURIDICO.COM.BR
+
+WWW.G7JURIDICO.COM.BR
+Obrigado
+Professor JOÃO DE OLIVEIRA RODRIGUES FILHO
+Juiz de Direito do Tribunal de Justiça do Estado de São Paulo

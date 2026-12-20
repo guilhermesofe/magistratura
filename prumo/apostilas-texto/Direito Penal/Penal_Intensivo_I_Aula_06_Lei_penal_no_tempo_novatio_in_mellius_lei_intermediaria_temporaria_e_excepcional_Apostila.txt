@@ -1,0 +1,500 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+INTENSIVO I 
+CLEBER MASSON 
+DIREITO PENAL 
+AULA 6 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+Sumário: 
+Novatio legis in mellius 
+Lei penal intermediária 
+Combinação de leis penais 
+Lei temporária e lei excepcional  
+Lei penal em branco e o conflito de leis no tempo 
+Conflito aparente de normas penais  
+Solução do conflito aparente: princípios 
+Princípio da especialidade  
+Princípio da subsidiariedade  
+ 
+Bloco 1 
+ 
+ b) Novatio legis in mellius  
+ 
+É a nova lei que, de qualquer modo, favorece o agente. 
+• 
+O crime continua existindo, mas a situação do agente é, de qualquer modo, melhorada. 
+ 
+Obs.: na abolitio criminis, o crime desaparece; na novatio legis in mellius, a nova lei favorece o agente. 
+ 
+CP, art. 2º, parágrafo único: “A lei posterior, que de qualquer modo favorecer o agente, aplica-se aos fatos 
+anteriores, ainda que decididos por sentença condenatória transitada em julgado.”  
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+  
+• 
+A expressão “de qualquer modo” do dispositivo supracitado deve ser interpretada da maneira mais ampla 
+possível (exemplos: diminuir a pena, excluir uma qualificadora, criar uma atenuante, melhorar o regime 
+prisional etc.).  
+ 
+Atenção: Em caso de dúvida do magistrado acerca de qual é a lei mais favorável, há duas posições sobre como 
+proceder: 
+1ª) a dúvida deve ser sanada pelo próprio juiz.  
+2ª) o juiz deve ouvir o réu.  
+ 
+1.3.2. Lei penal benéfica e vacatio legis 
+ 
+É possível aplicar uma lei penal benéfica durante a vacatio legis? 
+1ª) Sim. É possível aplicar uma lei penal benéfica durante a vacatio legis.  
+ 
+2ª) Não. Não é possível aplicar uma lei penal benéfica durante a vacatio legis. É a posição do professor. 
+Durante o período de vacatio, a lei não está em vigor e, portanto, não está apta a produzir os seus efeitos. Além 
+disso, não é possível aplicá-la por questão de segurança jurídica. 
+ 
+Obs.: o professor explica que o CP de 1969 ficou 8 anos em vacatio legis. 
+ 
+1.4. Pontos comuns à abolitio criminis e à novatio legis in mellius 
+ 
+a) A retroatividade benéfica é automática, isto é, ela independe de cláusula expressa.  
+Isso significa que a lei nova não precisa se declarar mais benéfica do que a anterior. Quando o juiz constatar que 
+tal lei é mais benéfica ao réu, ele irá aplicá-la retroativamente. 
+A retroatividade benéfica deve ser aplicada de ofício pelo juiz. 
+ 
+b) O trânsito em julgado da condenação não impede a retroatividade benéfica.  
+A retroatividade alcança, inclusive, os fatos definitivamente julgados. 
+ 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+A coisa julgada é direito fundamental e existe para proteger a pessoa contra o arbítrio do Estado. Assim, ela não 
+pode ser óbice para favorecer alguém acerca do poder punitivo do Estado. 
+ 
+c) Questão: Quem aplica a lei penal benéfica?  
+Depende do momento em que se encontra a persecução penal. 
+ 
+1º) Inquérito policial ou tramitação da ação penal em 1ª instância: nesse caso, a lei é aplicada pelo juiz respectivo. 
+Exemplo: a ação penal tramita na 1ª vara criminal do RJ. Neste caso, quem aplica a lei penal benéfica é o juízo da 
+1ª vara criminal do RJ. 
+ 
+2º) A ação penal tramita em tribunal (seja por se tratar de recurso, seja por se tratar de crime de competência 
+originária daquele tribunal): nesse caso, a lei é aplicada pelo tribunal respectivo. 
+ 
+3º) A condenação já transitou em julgado: neste caso, o juízo da execução (Súmula 611/STF e art. 66, I, da LEP) é 
+o responsável pela aplicação da lei benéfica, pouco importando a origem da condenação. 
+ 
+Súmula 611 - Transitada em julgado a sentença condenatória, compete ao juízo das execuções a aplicação de lei 
+mais benigna. 
+ 
+Atenção: sempre que uma condenação penal transita em julgado, acaba a competência do juízo de conhecimento 
+e começa a competência do juízo da execução.  
+• 
+Se a condenação penal transitou em julgado, a competência é do juízo da execução, qualquer que seja a 
+origem da condenação.  
+ 
+1.5. Novatio legis incriminadora (neocriminalização) e novatio legis in pejus  
+ 
+A novatio legis incriminadora é também chamada de neocriminalização. Trata-se de nova lei que cria um crime 
+até então inexistente. 
+ 
+A novatio legis in pejus (ou lex gravior) é a nova lei que, de qualquer modo, prejudica  situação do réu. 
+ 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+Observação: tanto a novatio legis incriminadora como a novatio legis in pejus só se aplicam a fatos futuros, ou 
+seja, são aplicadas para fatos praticados após a sua entrada em vigor. Trata-se de desdobramento do princípio da 
+anterioridade penal. 
+ 
+• 
+A novatio legis incriminadora e a novatio legis in pejus nunca retroagem.  
+ 
+Bloco 2 
+ 
+1.6. Lei penal intermediária  
+ Para se falar em lei penal intermediária, há necessidade de, pelo menos, 3 leis penais se sucedendo no tempo.  
+ 
+ 
+ 
+ 
+ 
+ 
+➢ Imagine que a Lei “A” foi revogada pela Lei “B” que, por sua vez, foi revogada pela Lei “C”. 
+ 
+➢ O crime ocorreu na vigência da Lei “A”. Na Lei “B”, há somente o trâmite da ação penal. Na Lei “C”, há a 
+sentença. 
+ 
+➢ Assim, a Lei “B” não estava em vigor na data do crime nem na data da sentença. Entretanto, a Lei B” é a 
+mais favorável ao agente. Diante disso, questiona-se: A lei “B” pode ser aplicada? 
+ 
+No RE nº 418.876 (disponível neste Informativo), o STF entendeu ser possível a aplicação da lei intermediária, 
+desde que ela seja a mais favorável ao réu.  
+ 
+1.7. Combinação de leis penais (Lex Tertia)  
+ 
+Imagine que haja uma lei “A” (lei velha) e uma lei “B” (lei nova). Diante disso, questiona-se: Para favorecer o réu, 
+o juiz pode utilizar parte da lei nova e parte da lei antiga? Ou seja, o juiz pode formar uma lex tertia ou lei híbrida? 
+ 
+Lei “A”  
+ 
+ 
+Lei “B” (mais favorável) 
+   Lei “C” 
+Fato 
+ 
+ 
+    Trâmite da ação penal   
+                  Sentença 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+ 
+ 
+Na história do Direito Penal brasileiro, formaram-se duas posições sobre este assunto: 
+ 
+• 
+A primeira posição, defendida por Nelson Hungria, não admitia a combinação de leis penais, por entender 
+que a combinação violaria o princípio constitucional da separação dos Poderes. Nelson Hungria dizia que, 
+se o juiz pegasse parte de uma lei e parte de outra, estaria exercendo a função de legislador.  
+Obs.: Em Portugal, a teoria que proíbe a combinação de leis penais se chama “Teoria da ponderação 
+unitária ou Teoria da ponderação da global”.  
+ 
+• 
+A segunda posição, defendida por José Frederico Marques, admite a possibilidade da combinação de leis 
+penais: o juiz, ao combinar leis penais, está apenas transitando dentro de limites previamente definidos 
+pelo legislador. Segundo o autor, não há violação ao princípio constitucional da separação dos poderes. 
+✓ José Frederico Marques afirma que, agindo dessa forma, o juiz está aplicando a lei mais favorável 
+ao réu. 
+✓ Essa posição recebe o nome de “Teoria da ponderação diferenciada”. 
+ 
+Essa questão ganhou muito destaque com o crime de tráfico de drogas.  
+ 
+ 
+A antiga Lei de Tóxicos (Lei 6.368/76) trazia, no art. 12, o crime de tráfico de drogas. A pena era de 3 a 15 anos de 
+reclusão e multa. A Lei 6.368/76 foi revogada pela Lei 11.343/2006. Agora, o tráfico de drogas se encontra no art. 
+33, caput. A pena, atualmente, é de reclusão de 5 a 15 anos (e multa). 
+Lei “A” (lei velha) 
+                 
+     Lei “B” (lei nova) 
+    
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+Imagine que o crime de tráfico de drogas foi praticado quando estava em vigor a Lei 6.368/76. Entretanto, a 
+sentença veio a ocorrer quando estava em vigor a Lei 11.343/2006. 
+Questão: Neste caso, seria possível combinar as leis?  
+O professor destaca que, apesar de a Lei 6.368/76 ser aparentemente a mais benéfica, a Lei 11.343/2006 traz um 
+benefício em seu art. 33, §4º (tráfico privilegiado). Além disso, na lei nova, a pena pode ser reduzida de 1/6 a 2/3, 
+desde que presentes quatro requisitos cumulativos: (1) agente primário, (2) de bons antecedentes, (3) não se 
+dedique a atividades criminosas, (4) não integrante de organizações criminosas. 
+ 
+Diante disso, a Defensoria Pública de São Paulo defendeu a tese de que deveria ser aplicada a pena da lei antiga 
+(reclusão de 3 a 15 anos) com a causa de diminuição da lei nova. Essa tese causou divergências nas Turmas do STF 
+e do STJ. 
+ 
+Assim sendo, o Plenário do STF decidiu a questão no RE nº 600.817 (Informativo nº 727). De acordo com o STF, 
+não se admite a combinação de leis penais.  
+ 
+O STJ, por sua vez, sumulou a matéria (Súmula nº 501):  
+ 
+Súmula 501 do STJ: “É cabível a aplicação retroativa da Lei n. 11.343/2006, desde que o resultado da incidência 
+das suas disposições, na íntegra, seja mais favorável ao réu do que o advindo da aplicação da Lei n. 6.368/1976, 
+sendo vedada a combinação de leis.” 
+ 
+✓ Obs.: O professor ressalta que a redação da Súmula 501 do STJ dá a impressão de que somente é vedada 
+a combinação de leis em relação ao crime de tráfico de drogas. A despeito disso, a combinação de leis é 
+vedada em todo o Direito Penal. 
+ 
+O Código Penal não admite nem proíbe a combinação de leis penais (é silente), ao contrário do art. 2º, § 2º, do 
+CPM, que trata expressamente do tema:  
+  
+Art. 2º, § 2º, do CPM: “Para se reconhecer qual a mais favorável, a lei posterior e a anterior devem ser 
+consideradas separadamente, cada qual no conjunto de suas normas aplicáveis ao fato”. 
+ 
+Bloco 3 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+1.8. Lei temporária e lei excepcional  
+  
+Lei temporária é aquela que tem seu período de vigência previamente definido no tempo. Essa lei tem um “prazo 
+de validade”.  
+Um exemplo recente é a Lei Geral da Copa (Lei nº 12.663/2012, art. 36): 
+  
+Lei 12.663/2012, art. 36: “Os tipos penais previstos neste Capítulo terão vigência até o dia 31 de dezembro de 
+2014.”  
+  
+Lei excepcional é aquela cuja vigência se restringe a uma situação de anormalidade.  
+Exemplo: períodos de racionamento de energia elétrica. 
+ 
+Exemplo: Imagine que, durante o período de racionamento de energia, houvesse o seguinte crime: “Tomar banho 
+quente por mais de 3 minutos durante o período de racionamento.” Neste caso, quando a situação de 
+anormalidade acabar, o crime não subsistirá. 
+ 
+Essa matéria é tratada pelo art. 3º do CP: 
+ 
+CP, art. 3º: “A lei excepcional ou temporária, embora decorrido o período de sua duração ou cessadas as 
+circunstâncias que a determinaram, aplica-se ao fato praticado durante sua vigência”. 
+ 
+ A lei temporária e a lei excepcional têm algumas características fundamentais:  
+a) São intermitentes: ou seja, não são duradouras. 
+ 
+b) São autorrevogáveis: elas não precisam de lei posterior revogadora. Findo o prazo de validade ou o período de 
+anormalidade (na lei excepcional), elas estarão automaticamente revogadas.  
+ 
+c) São dotadas de ultratividade: a lei temporária e a lei excepcional continuam aplicáveis mesmo depois de 
+revogadas, desde que o fato tenha sido praticado quando elas estavam em vigor.  
+ 
+Exemplo: 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+Imagine que, durante a Copa do Mundo de 2014, o agente praticou o crime de usar indevidamente símbolo da 
+FIFA. O crime foi praticado em 30/06/2014. Lembrando que os tipos penais criados só tinham validade até 31 de 
+dezembro de 2014.  
+Assim sendo, até 31/12/2014, o inquérito penal não haveria sido finalizado (nem a ação penal relativa ao crime). 
+Dessa forma, a lei que criou tipos penais específicos para a Copa do Mundo continuou sendo aplicada mesmo 
+depois de revogada, pois o fato foi praticado enquanto a lei estava em vigor. Trata-se de ultratividade das leis 
+temporárias e excepcionais. 
+ 
+✓ O objetivo da ultratividade é evitar que manobras protelatórias de defesa ou a lentidão do Judiciário 
+levem à impunidade do fato.  
+ 
+1.9. Lei penal em branco e o conflito de leis no tempo  
+ 
+O que caracteriza a lei penal em branco é a necessidade de um complemento. O preceito secundário é completo, 
+mas o preceito primário é incompleto. 
+O complemento da norma penal em branco pode ocorrer por meio de um ato administrativo (norma penal em 
+branco heterogênea) ou por meio de uma outra lei (norma penal em branco homogênea).  
+ 
+Questão: A alteração ou a revogação do complemento da norma penal em branco exclui o crime? Depende da 
+natureza do complemento. Veja os exemplos a seguir. 
+ 
+1ª Situação: Tráfico de drogas – O réu é preso em flagrante por ter vendido a droga X. Durante o trâmite da ação 
+penal, a droga X é retirada da lista inclusa na Portaria n. 344/1998, de responsabilidade da ANVISA. Assim sendo, 
+neste caso, a substância deixa de ser classificada como droga. 
+Nesse caso, a sentença será absolutória. 
+✓ No caso do crime de tráfico de drogas, estamos diante de uma situação de normalidade. 
+ 
+2ª Situação: Crime contra a economia popular – Para contextualizar o exemplo, o professor destaca que, na 
+primeira metade da década de 1980, período de alta inflação, houve o tabelamento de preços de mercadorias 
+pela SUNAB. Quem não respeitava esse tabelamento praticava crime contra a economia popular.  
+Diante dessa situação, imagine que o comerciante vendeu a mercadoria acima do preço de tabela. Após isso, no 
+momento da sentença, a economia se estabiliza e a tabela de preços acaba. 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+Nesse caso, a sentença será condenatória. 
+✓ No caso do crime contra a economia popular, estamos diante de uma situação de 
+anormalidade/excepcionalidade. 
+ 
+Como é possível perceber pelos exemplos citados, a resposta para a questão depende da situação. É necessário 
+analisar 
+se 
+aquele 
+complemento 
+foi 
+criado 
+em 
+uma 
+situação 
+de 
+normalidade 
+ou 
+de 
+anormalidade/excepcionalidade. 
+Quando a revogação ou a alteração do complemento for feita em uma situação de normalidade, ele não tem 
+ultratividade. Assim sendo, no exemplo dado, a retirada da maconha da Portaria da ANVISA exclui o crime. 
+ 
+Nos casos de anormalidade/excepcionalidade, como no exemplo dado, o complemento se revestirá de 
+ultratividade, continuando aplicável mesmo depois de revogado. Assim sendo, no exemplo dado (crime contra a 
+economia popular), não há a exclusão do crime. 
+ 
+Bloco 4 
+ 
+2. CONFLITO APARENTE DE NORMAS PENAIS 
+ 
+2.1 Conceito 
+ 
+Conflito aparente de normas é o instituto que se verifica quando, a um único fato praticado pelo agente, duas ou 
+mais normas penais se revelam como aparentemente aplicáveis. 
+ 
+2.2. Alocação 
+ 
+Esse tema deve ser estudado no bloco que diz respeito à interpretação da lei penal. Isto porque, para decidir qual 
+das normas será aplicável ao fato típico praticado pelo agente, é necessário interpretar a lei penal.  
+ 
+2.3. Requisitos. Distinção com o concurso de crimes e com o conflito de leis no tempo 
+ 
+O conflito aparente de normas depende de três requisitos cumulativos: 
+ 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+a) Unidade de fato: neste caso, o agente praticou um único fato/crime.  
+Esse primeiro requisito diferencia o conflito aparente de normas do concurso de crimes.  
+• 
+No conflito aparente de normas, o agente praticou um único fato (um único crime), portanto, o agente 
+responde por apenas um crime.  
+ 
+• 
+No concurso de crimes, o agente praticou dois ou mais (crimes) e ele responde por todos os crimes que 
+praticou. 
+ 
+b) Pluralidade de normas penais aparentemente aplicáveis. 
+ 
+c) Vigência simultânea de todas as normas.  
+Esse requisito diferencia o conflito aparente de normas do conflito de leis no tempo.  
+• 
+No conflito aparente de normas, todas as leis estão em vigor e o problema é de interpretação das normas 
+em conflito. 
+ 
+• 
+No conflito de leis no tempo, apenas uma das normas está em vigor. Neste caso, em regra, aplica-se o 
+tempus regit actum, ou seja, aplica-se a lei que estava em vigor na data em que o fato foi praticado (regra). 
+Há exceções a essa regra (exemplo: retroatividade benéfica). 
+ 
+2.4. Finalidades 
+ 
+O conflito aparente de normas possui duas finalidades: 
+ 
+A) Finalidade científica - Manter a unidade e a coerência lógica do sistema penal: o conflito aparente de normas 
+serve para superar as antinomias do Direito Penal (Norberto Bobbio). Em outras palavras, se há antinomias entre 
+normas, o sistema jurídico deve superá-las, eliminando-as. 
+ 
+✓ o sistema jurídico não tolera as antinomias. 
+ 
+B) Finalidade prática - Evitar o bis in idem: evitar a dupla punição pelo mesmo fato. Se há um único fato praticado 
+pelo agente, ele só poderá responder por um crime. Neste caso, aplica-se apenas uma norma. As demais são 
+excluídas. 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+✓ O Direito Penal não admite o bis in idem. 
+ 
+2.5. Solução do conflito aparente: princípios 
+A doutrina apresenta alguns princípios para a solução do conflito aparente de normas: 
+a) Especialidade 
+b) subsidiariedade 
+c) consunção  
+d) alternatividade* 
+ 
+*No Brasil, os três primeiros princípios são pacíficos na doutrina e na jurisprudência. Há grande polêmica, contudo, 
+quanto ao princípio da alternatividade: boa parte da doutrina e da jurisprudência brasileiras não admite este 
+princípio. 
+ 
+2.5.1. Princípio da especialidade 
+ 
+É princípio pacífico no mundo todo. O princípio parte de uma lógica inquestionável: a norma especial exclui a 
+aplicação da norma geral.  
+ 
+Questão: Como diferenciar a norma especial da norma geral?  
+Fórmula: Norma especial = norma geral + elementos especializantes. 
+✓ Norma especial é aquela que contém todos os elementos da norma geral e mais alguns, que são chamados 
+de elementos especializantes. 
+ 
+ 
+A relação de especialidade é estabelecida no plano abstrato, isto é, comparam-se as normas (e não os fatos 
+concretos), independentemente da gravidade delas. A relação, portanto, não é de gravidade, mas de 
+especialidade. 
+ 
+✓ A norma especial pode prever um crime mais grave ou menos grave do que a norma geral.  
+✓ A norma geral e a norma especial podem estar previstas no mesmo diploma legislativo ou em diplomas 
+legislativos diversos. 
+ 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+Bloco 5 
+ 
+Exemplo 1: Art. 121 do CP: homicídio; e art. 123 do CP: infanticídio. 
+Homicídio é o ato de matar alguém. Trata-se de norma geral. 
+Infanticídio também é o ato de matar alguém, mas possui elementos especializantes: trata-se da mãe que mata o 
+próprio filho durante o parto ou logo após, sob a influência do estado puerperal. 
+✓ Neste caso, o homicídio é a norma geral e o infanticídio é a norma especial. Ambas estão previstas no 
+mesmo diploma legislativo.  
+No exemplo dado, a norma especial contempla um crime menos grave do que a norma geral, ou seja, o problema 
+não é de gravidade, mas de especialidade. 
+ 
+Exemplo 2: contrabando – art. 334 do CP (norma geral) e tráfico internacional de drogas – art. 33 da Lei 
+11.343/2006 (norma especial). 
+ 
+2.5.2. Subsidiariedade 
+Segundo este princípio, a norma primária exclui a aplicação da norma subsidiária. 
+ 
+• 
+Norma primária é aquela que prevê o crime mais grave.  
+• 
+Norma subsidiária, por sua vez, é aquela que prevê o crime menos grave.  
+ 
+Primeiro, o intérprete tenta aplicar a norma que prevê o crime mais grave (norma primária). Apenas caso não 
+consiga aplicar a norma primária, aplicará a norma subsidiária (norma que prevê o crime menos grave).  
+ 
+A norma subsidiária funciona, no conflito aparente de normas, como um “soldado de reserva”. 
+✓ O princípio da subsidiariedade se manifesta no plano concreto.  
+ 
+2.5.2.1. Espécies de subsidiariedade 
+A subsidiariedade pode ser expressa ou tácita. 
+ 
+a) Subsidiariedade expressa (explícita): 
+ 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+É aquela em que a própria norma penal se declara como subsidiária. Em outras palavras, a própria norma diz que 
+somente será aplicável se o fato não constituir crime mais grave. 
+ 
+Exemplo: Imagine que “A” quer matar “B” explodindo o iate/barco da vítima. No momento da explosão, “B” não 
+morre, pois estava muito longe do barco. Neste caso, “A” não poderá ser processado por homicídio (consumado 
+ou tentado), pois, quando o iate explodiu, não havia ninguém ali. “A” será processado por dano qualificado com 
+o emprego de explosivo - art. 163, parágrafo único, II, Código Penal (dano qualificado). 
+ 
+Art. 163, p. único, inc. II, do CP:  
+“Art. 163 - Destruir, inutilizar ou deteriorar coisa alheia:  
+Parágrafo único - Se o crime é cometido:   
+II - com emprego de substância inflamável ou explosiva, se o fato não constitui crime mais grave.” 
+ 
+b) Subsidiariedade tácita (implícita) 
+ 
+A norma penal não se declara subsidiária, mas esta característica é extraída do caso concreto.  
+✓ O princípio da subsidiariedade se manifesta no plano concreto, na comparação com outra norma. 
+ 
+Exemplo: imagine que o MP faça uma denúncia por roubo simples e, posteriormente, no momento da audiência 
+de instrução e julgamento, é possível descobrir que o caso concreto, na verdade, amolda-se ao crime de furto. 
+ 
+✓ Neste caso, portanto, o MP tentou enquadrar o fato na norma primária (roubo), mas, não sendo possível, 
+restou a norma subsidiária (furto). 
+ 
+ 

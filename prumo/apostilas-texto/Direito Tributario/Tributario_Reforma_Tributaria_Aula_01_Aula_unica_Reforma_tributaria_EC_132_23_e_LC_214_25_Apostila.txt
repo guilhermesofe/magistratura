@@ -1,0 +1,984 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+REFORMA TRIBUTÁRIA  
+RENATO DE PRETTO 
+DIREITO TRIBUTÁRIO 
+AULA única 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+ 
+Tema: Reforma Tributária e a LC nº 214/25 
+ 
+ 
+Bloco 1 
+ 
+1. REFORMA TRIBUTÁRIA CONSTITUCIONAL - EC Nº 132/23 
+ 
+Em 2023, foi dado o primeiro passo para a reforma tributária, com a promulgação da Emenda Constitucional nº 132/2023, 
+que alterou o sistema tributário nacional no âmbito da Constituição Federal. Em um segundo momento, a reforma 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+avançou no plano infraconstitucional. No dia 16 de janeiro de 2025, foi editada a Lei Complementar nº 214/2025, que 
+concretiza, nesse nível, as mudanças previstas na emenda constitucional. 
+ 
+Um dos principais pontos da reforma tributária constitucional foi a reorganização das competências tributárias entre os 
+entes federativos. A Emenda Constitucional nº 132/2023 previu a possibilidade de instituição de três novos tributos: a 
+Contribuição sobre Bens e Serviços (CBS), o Imposto sobre Bens e Serviços (IBS) e o Imposto Seletivo. 
+ 
+A CBS e o Imposto Seletivo são de competência da União. Já o IBS, por sua vez, passou a ser classificado como um imposto 
+de competência compartilhada entre os Estados, o Distrito Federal e os Municípios — uma inovação trazida pela reforma, 
+já que, até então, não existia tributo com essa característica. 
+ 
+Embora o IBS seja instituído por lei complementar federal, tanto a Constituição quanto a legislação infraconstitucional 
+determinam que sua arrecadação e gestão sejam compartilhadas pelos três entes federativos. 
+ 
+Um dos objetivos centrais da reforma, ao possibilitar a criação desses novos tributos, foi enfrentar o problema da guerra 
+fiscal, especialmente em relação ao ICMS e ao ISS, buscando maior uniformidade e equilíbrio no sistema tributário 
+nacional. 
+ 
+• 
+Reorganização das competências tributárias entre os entes federados; 
+• 
+Possibilidade de criação da CBS, do IBS e do IS; 
+• 
+Evitar a guerra fiscal. 
+ 
+Combate à tributação fragmentada sobre consumo: 
+ 
+Antes da reforma, havia cinco tributos principais incidentes sobre o consumo: três federais (IPI, PIS e Cofins), um estadual 
+(ICMS) e um municipal (ISS). A reforma tributária buscou simplificar esse modelo fragmentado, substituindo esses tributos 
+por apenas dois: o Imposto sobre Bens e Serviços (IBS) e a Contribuição sobre Bens e Serviços (CBS). 
+ 
+• 
+IPI (operações industriais), PIS e COFINS → CBS; 
+• 
+ICMS (transações com mercadorias) e ISS (atividades de serviço) → IBS. 
+ 
+Problemas originais de tributação sobre o consumo: 
+ 
+1) Setores econômicos com tributação diferente; 
+ 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+2) Aumento do contencioso administrativo ante dúvidas na classificação de operações - Exemplo: Sonho de Valsa que deixou 
+de ser classificado como bombom para wafer; 
+ 
+3) Bens e serviços submetidos a regimes tributários diversos: 
+• 
+Construções de concreto armado: PIS/COFINS cumulativos de 3,6% + ISS de 2 a 5%; 
+• 
+Construções com material pré-fabricado: ICMS de até 18% + PIS/COFINS não cumulativos. 
+ 
+Contexto histórico: 
+ 
+• 
+Primeiro passo com a EC 132, de 20/12/2023; 
+• 
+PLP 68/2024 que se converteu na LC 214, de 16/01/25; 
+• 
+Intento de maior simplificação, modernização e justiça fiscal. 
+ 
+A Lei Complementar nº 214/2025 nasce com a promessa de promover maior simplificação do sistema tributário nacional, 
+modernizá-lo e ampliar a efetivação da justiça fiscal.  
+ 
+No contexto da reforma, a Constituição passou a consagrar novos princípios que devem nortear a tributação no país: 
+simplicidade, transparência, justiça tributária, cooperação entre os entes federativos e defesa do meio ambiente. Esses 
+princípios reforçam o compromisso com um sistema mais eficiente, equitativo e alinhado às demandas contemporâneas 
+da sociedade. 
+ 
+Aspectos essenciais: 
+ 
+• 
+Instituição do IBS e da CBS, assim como do IS; 
+• 
+Criação do Comitê Gestor do IBS. 
+ 
+O IBS (Imposto sobre Bens e Serviços) é um tributo de competência compartilhada entre Estados, Distrito Federal e 
+Municípios, criado para substituir o ICMS (estadual) e o ISS (municipal). Essa é uma inovação da reforma tributária, já que, 
+até então, não existia tributo com competência compartilhada entre diferentes entes federativos. 
+ 
+Para garantir a gestão adequada do IBS e preservar a autonomia dos entes federados, será instituído um Comitê Gestor 
+do IBS, órgão essencial para o funcionamento do novo modelo. Caberá a esse comitê regulamentar o imposto, definir 
+formas de aplicação e interpretação das normas, além de gerenciar a arrecadação e a distribuição da receita entre os 
+entes. 
+ 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+Estrutura da LC nº 214/25: 
+ 
+• 
+Livro I: Do IBS e da CBS (arts. 1º/408); 
+• 
+Livro II: Do Imposto Seletivo (arts. 409/438); 
+• 
+Livro III: Das demais disposições (arts. 439/544);  
+o Capítulo III – Do Comitê Gestor do IBS (arts. 480/484). 
+ 
+É nesse cenário que se insere a regulamentação infraconstitucional da reforma tributária iniciada em 2023, por meio da 
+edição da Lei Complementar nº 214/2025, que busca concretizar os novos princípios constitucionais e operacionalizar as 
+mudanças estruturais no sistema tributário nacional. 
+ 
+Art. 156-B, CF. Os Estados, o Distrito Federal e os Municípios exercerão de forma integrada, exclusivamente por meio do 
+Comitê Gestor do Imposto sobre Bens e Serviços, nos termos e limites estabelecidos nesta Constituição e em lei 
+complementar, as seguintes competências administrativas relativas ao imposto de que trata o art. 156-A: 
+I - editar regulamento único e uniformizar a interpretação e a aplicação da legislação do imposto; 
+II - arrecadar o imposto, efetuar as compensações e distribuir o produto da arrecadação entre Estados, Distrito Federal e 
+Municípios;    
+III - decidir o contencioso administrativo. 
+ 
+Art. 156-B, § 7º, CF. O Comitê Gestor do Imposto sobre Bens e Serviços e a administração tributária da União poderão 
+implementar soluções integradas para a administração e cobrança dos tributos previstos nos arts. 156-A e 195, V. 
+ 
+Bloco 02 
+ 
+A fiscalização tributária, prevista nos artigos 194 a 200 do Código Tributário Nacional (CTN), terá papel central na atuação 
+integrada do Comitê Gestor do IBS e da Receita Federal do Brasil, responsável pela administração da CBS. 
+ 
+A reforma tributária estabeleceu disposições comuns para o IBS e a CBS, refletindo a semelhança na estrutura e 
+funcionamento desses tributos. A principal diferença entre eles está na competência: A CBS é de competência federal 
+(União); O IBS é de competência compartilhada entre Estados, Distrito Federal e Municípios. 
+ 
+2. NORMAS GERAIS DA CBS E DO IBS 
+ 
+• 
+Instituição pela Reforma Tributária do Imposto sobre Valor Agregado Dual (IVA Dual – nacional e subnacional); 
+ 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+Com a definitividade da reforma tributária, os cinco tributos atualmente incidentes sobre o consumo (IPI, PIS, Cofins, ICMS 
+e ISS) serão substituídos por apenas dois: a CBS, de competência da União, e o IBS, de competência compartilhada entre 
+Estados, Distrito Federal e Municípios. 
+ 
+Essa estrutura é conhecida como imposto de valor agregado duplo, pois ambos os tributos incidirão sobre uma mesma 
+base — o consumo — seguindo a lógica de um imposto sobre valor agregado (IVA), porém administrados por entes 
+distintos. A unificação visa simplificar o sistema, aumentar a transparência e reduzir a cumulatividade e a guerra fiscal. 
+ 
+• 
+CBS (lugar do PIS, COFINS e IPI*); 
+ 
+Ao contrário dos demais tributos sobre o consumo, o IPI (Imposto sobre Produtos Industrializados) não será extinto com 
+a reforma tributária. No entanto, ele sofrerá uma drástica redução de relevância, pois sua alíquota será zerada na maioria 
+das hipóteses de incidência. 
+ 
+A única exceção prevista é para a proteção da Zona Franca de Manaus: o IPI continuará sendo aplicado com alíquota 
+específica para garantir a competitividade dos produtos ali fabricados. Fora essa situação, o imposto continuará existindo 
+formalmente, mas com alíquota zero, o que na prática esvazia sua incidência. 
+ 
+• 
+IBS (lugar do ICMS e do ISS – imposto de competência compartilhada entre E, DF e M – Comitê Gestor); 
+ 
+• 
+Regulamentação na mesma LC nacional (art. 149-B da CF/88 e art. 124, parágrafo único, do ADCT). 
+ 
+Art. 149-B, CF. Os tributos previstos nos arts. 156-A e 195, V, observarão as mesmas regras em relação a: 
+I - fatos geradores, bases de cálculo, hipóteses de não incidência e sujeitos passivos; 
+II - imunidades; 
+III - regimes específicos, diferenciados ou favorecidos de tributação; 
+IV - regras de não cumulatividade e de creditamento. 
+Parágrafo único. Os tributos de que trata o caput observarão as imunidades previstas no art. 150, VI, não se aplicando a 
+ambos os tributos o disposto no art. 195, § 7º.  
+ 
+Com relação ao parágrafo único do art. 149-B, as entidades beneficentes continuam gozando de imunidade tributária na 
+área da seguridade social, conforme prevê a Constituição. No entanto, com a reforma tributária, essa imunidade não se 
+estende à CBS e ao IBS, que são tributos incidentes sobre o consumo. 
+ 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+As limitações constitucionais ao poder de tributar constituem um gênero que se subdivide em duas espécies principais: 
+os princípios constitucionais tributários e as imunidades tributárias. 
+ 
+No estudo das imunidades, o principal dispositivo é o art. 150, inciso VI, da Constituição Federal, que contempla: a 
+imunidade recíproca (entre entes federativos), a imunidade religiosa, a imunidade subjetiva (instituições de partidos 
+políticos, sindicatos, templos religiosos, entidades de educação e assistência social sem fins lucrativos), a imunidade 
+objetiva (livros, jornais e periódicos), e a chamada imunidade musical. 
+ 
+Tradicionalmente, essas imunidades se aplicavam somente aos impostos. Contudo, com a reforma tributária, tais 
+imunidades passaram a alcançar o IBS e, também, a CBS, ainda que a CBS continue formalmente classificada como uma 
+contribuição. Essa ampliação reforça o compromisso com os valores protegidos pela Constituição, mesmo diante da 
+reestruturação do sistema tributário. 
+ 
+Projeção da alíquota média do somatório IBS e CBS: 28% (www.câmara.leg.br) 
+ 
+Quadro Resumo – Principais Novidades da LC nº 214/2025 
+(Regulamentação da reforma tributária é sancionada; conheça a nova lei - Notícias - Portal da Câmara dos Deputados) 
+ 
+Medida 
+Descrição 
+Cashback para baixa renda (arts. 112/124) 
+Devolução de 100% da CBS (em 2027) e 20% do IBS (em 
+2029) nas faturas de energia elétrica, água, gás e 
+telecomunicações para famílias inscritas no CadÚnico com 
+renda per capita de até meio salário mínimo. O cashback 
+será aplicado diretamente nas contas mensais desses 
+serviços.  
+Alíquota reduzida para minerais (art. 422, § 2º) 
+Estabelecimento de alíquota máxima de 0,25% para o 
+Imposto Seletivo sobre a extração de minerais como 
+minérios de ferro, petróleo bruto e gás natural, inferior ao 
+teto constitucional de 1%.  
+Redução de tributos para planos de saúde de animais 
+domésticos (art. 243) 
+Aplicação de uma redução de 30% nos tributos incidentes 
+sobre serviços de planos de saúde destinados a animais de 
+estimação, tornando-os mais acessíveis para os tutores.  
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+Redução de alíquota para medicamentos não isentos 
+(art. 128, V) 
+Medicamentos não contemplados com alíquota zero terão 
+uma redução de 60% da alíquota geral, visando tornar 
+esses produtos mais acessíveis à população.  
+Devolução de IBS/CBS para turista estrangeiro (art. 471) 
+Turistas estrangeiros terão direito à devolução dos tributos 
+pagos na compra de produtos no Brasil que forem 
+embarcados na bagagem, incentivando o consumo por 
+visitantes internacionais.  
+Manutenção da alíquota para Sociedades Anônimas de 
+Futebol (SAF) – art. 293 
+As receitas das SAFs continuarão sujeitas à alíquota de 
+8,5%, mantendo o regime tributário específico para essas 
+entidades esportivas.  
+ 
+Cesta básica de alimento (CBA): 
+ 
+Redução a zero das alíquotas do IBS e da CBS para os produtos aludidos no art. 125. 
+ 
+Art. 125, LC nº 214/25. Ficam reduzidas a zero as alíquotas do IBS e da CBS incidentes sobre as vendas de produtos 
+destinados à alimentação humana relacionados no Anexo I desta Lei Complementar, com a especificação das respectivas 
+classificações da NCM/SH, que compõem a Cesta Básica Nacional de Alimentos, criada nos termos do art. 8º da Emenda 
+Constitucional nº 132, de 20 de dezembro de 2023. 
+Parágrafo único. Aplica-se o disposto nos §§ 1º e 2º do art. 126 desta Lei Complementar às reduções de alíquotas de que 
+trata o caput deste artigo. 
+ 
+Bloco 03 
+ 
+Nanoempreendedor:  
+ 
+Art. 26, LC nº 214/25. Não são contribuintes do IBS e da CBS, ressalvado o disposto no inciso II do § 1º do art. 156-A da 
+Constituição Federal: 
+(...) IV - nanoempreendedor, assim entendido a pessoa física que tenha auferido receita bruta inferior a 50% (cinquenta 
+por cento) do limite estabelecido para adesão ao regime do MEI previsto no § 1º do art. 18-A, observado ainda o disposto 
+nos §§ 4º e 4º-B do referido artigo da Lei Complementar nº 123, de 14 de dezembro de 2006, e não tenha aderido a esse 
+regime; 
+ 
+Nova categoria criada pela Reforma Tributária – requisitos: 
+ 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+• 
+Pessoa física; 
+• 
+Receita bruta anual até R$ 40.500,00 (receita bruta inferior a 50% do limite para adesão ao regime MEI); 
+• 
+Não pode ser MEI (Microempreendedor Individual); 
+• 
+Não aderir ao Simples Nacional. 
+ 
+Benefício fiscal: 
+ 
+• 
+Não se submeterá ao pagamento de IBS (Imposto sobre Bens e Serviços) 
+• 
+Não se submeterá ao pagamento de CBS (Contribuição sobre Bens e Serviços) 
+ 
+Split Payment ou recolhimento na liquidação financeira (“pagamento dividido”) – arts. 31 a 35:  
+ 
+O Split Payment - ou pagamento fracionado - é um novo sistema de recolhimento de tributos no momento da liquidação 
+financeira da operação. A proposta surge como medida de combate à sonegação e à inadimplência tributária, 
+especialmente na tributação sobre o consumo. 
+ 
+Para entender, basta lembrar do modelo tradicional: o ICMS, por exemplo, é embutido no preço do produto e repassado 
+integralmente ao comerciante, que fica responsável por recolher o tributo aos cofres públicos posteriormente. Ocorre 
+que, muitas vezes, esse repasse não é feito, gerando inadimplência e perda de arrecadação para o Estado. 
+ 
+Com o Split Payment, isso muda. No momento do pagamento pelo consumidor: 
+ 
+➢ a parcela correspondente ao tributo (como o IBS ou a CBS) é automaticamente direcionada ao fisco, 
+ 
+➢ as taxas operacionais (como as de bancos ou intermediadores) são separadas, 
+ 
+➢ e apenas o valor líquido restante é transferido ao comerciante. 
+ 
+Dessa forma, o tributo não passa mais integralmente pelas mãos do contribuinte, reduzindo riscos de fraude, 
+inadimplência e sonegação. 
+ 
+• 
+Novo sistema de recolhimento de tributos quando da liquidação financeira da operação;  
+ 
+• 
+Ao invés de o vendedor receber o valor cheio da venda para depois recolher o tributo, o próprio sistema de pagamento 
+já separa e direciona a parte correspondente ao tributo diretamente aos cofres públicos. 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+Split Payment – Funcionamento e Exemplo Prático: 
+ 
+ 
+ 
+ 
+No split payment, o tributo (IBS + CBS) é automaticamente retido no momento da venda e transferido ao Fisco. O 
+vendedor recebe o valor líquido, já descontados o tributo e as taxas financeiras. No exemplo acima: de uma venda de R$ 
+1.000,00, R$ 280,00 vão ao Fisco, R$ 20,00 ao operador financeiro e R$ 700,00 ao vendedor. 
+ 
+Pagamentos indevidos ou a maior – art. 38: 
+ 
+ Art. 38, LC nº 214/25. Em caso de pagamento indevido ou a maior, a restituição do IBS e da CBS somente será devida ao 
+contribuinte na hipótese em que: 
+I - a operação não tenha gerado crédito para o adquirente dos bens ou serviços; e 
+II - tenha sido observado o disposto no art. 166 da Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional). 
+ 
+O art. 166 do Código Tributário Nacional (CTN) trata da repetição do indébito nos casos de tributos indiretos, ou seja, 
+aqueles cuja carga tributária é repassada ao consumidor final. O dispositivo estabelece que, quando houver repasse do 
+encargo tributário ao terceiro, o contribuinte de direito (como o comerciante) não poderá pleitear a restituição do tributo 
+pago indevidamente, salvo se demonstrar que houve autorização expressa do consumidor final para pleitear a restituição.  
+ 
+Essa regra tem como finalidade evitar o enriquecimento sem causa do contribuinte de direito, que já se compensou ao 
+transferir o ônus financeiro a terceiros – contribuinte de fato. Portanto, o artigo flexibiliza a vedação, desde que haja 
+prova inequívoca de que o encargo não foi repassado ou que o consumidor autoriza expressamente o pedido de 
+devolução. 
+ 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+3. IBS/CBS 
+ 
+IBS 
+ 
+• 
+Tributo “transfederativo” – envolve mais de um ente federado.  
+ 
+• 
+Regulamentação básica no art. 156-A da CF; 
+ 
+• 
+Substituirá e unificará o ICMS e o ISS; 
+ 
+• 
+Instituição experimental em 2026, com alíquota estadual de 0,1%, e de modo gradual, com alíquotas estadual e 
+municipal, de 2027 a 2033 (arts. 125 a 129, ADCT); CBS (experimental em 2026 e, a contar de 2027, de modo definitivo – 
+art. 126, ADCT). 
+ 
+Espécie de lançamento: 
+ 
+O lançamento por homologação ou autolançamento, previsto no art. 150 do CTN, é a forma de lançamento em que a 
+maior parte das obrigações recai sobre o contribuinte. 
+ 
+Funciona, basicamente, como ocorre com o ICMS: 
+ 
+• 
+O contribuinte presta as informações fáticas (como receita ou valor da operação), 
+• 
+Realiza o enquadramento jurídico (definição da alíquota, base de cálculo etc.), 
+• 
+Efetua o pagamento antecipado do tributo, 
+• 
+E, após isso, aguarda a homologação por parte do Fisco. 
+ 
+Ou seja, trata-se de um modelo em que a apuração e o recolhimento são feitos pelo próprio contribuinte, com posterior 
+controle e validação pela Administração Tributária. 
+ 
+Previsão constitucional:  
+ 
+Art. 156-A, § 1º, CF. O imposto previsto no caput será informado pelo princípio da neutralidade e atenderá ao seguinte: 
+I - incidirá sobre operações com bens materiais ou imateriais, inclusive direitos, ou com serviços; 
+II - incidirá também sobre a importação de bens materiais ou imateriais, inclusive direitos, ou de serviços realizada por 
+pessoa física ou jurídica, ainda que não seja sujeito passivo habitual do imposto, qualquer que seja a sua finalidade; 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+III - não incidirá sobre as exportações, assegurados ao exportador a manutenção e o aproveitamento dos créditos relativos 
+às operações nas quais seja adquirente de bem material ou imaterial, inclusive direitos, ou serviço, observado o disposto 
+no § 5º, III; 
+IV - terá legislação única e uniforme em todo o território nacional, ressalvado o disposto no inciso V; 
+V - cada ente federativo fixará sua alíquota própria por lei específica; 
+VI - a alíquota fixada pelo ente federativo na forma do inciso V será a mesma para todas as operações com bens materiais 
+ou imateriais, inclusive direitos, ou com serviços, ressalvadas as hipóteses previstas nesta Constituição; 
+VII - será cobrado pelo somatório das alíquotas do Estado e do Município de destino da operação; 
+VIII - será não cumulativo, compensando-se o imposto devido pelo contribuinte com o montante cobrado sobre todas as 
+operações nas quais seja adquirente de bem material ou imaterial, inclusive direito, ou de serviço, excetuadas 
+exclusivamente as consideradas 
+de uso ou consumo pessoal especificadas em lei complementar e as hipóteses previstas nesta Constituição; 
+IX - não integrará sua própria base de cálculo nem a dos tributos previstos nos arts. 153, VIII, e 195, I, "b", IV e V, e da 
+contribuição para o Programa de Integração Social de que trata o art. 239; 
+X - não será objeto de concessão de incentivos e benefícios financeiros ou fiscais relativos ao imposto ou de regimes 
+específicos, diferenciados ou favorecidos de tributação, excetuadas as hipóteses previstas nesta Constituição; 
+XI - não incidirá nas prestações de serviço de comunicação nas modalidades de radiodifusão sonora e de sons e imagens 
+de recepção livre e gratuita; 
+XII - resolução do Senado Federal fixará alíquota de referência do imposto para cada esfera federativa, nos termos de lei 
+complementar, que será aplicada se outra não houver sido estabelecida pelo próprio ente federativo;  
+XIII - sempre que possível, terá seu valor informado, de forma específica, no respectivo documento fiscal. 
+ 
+Bloco 04 
+ 
+Instituição do IBS e da CBS: 
+ 
+Art. 1º, LC nº 214/25. Ficam instituídos: 
+I - o Imposto sobre Bens e Serviços (IBS), de competência compartilhada entre Estados, Municípios e Distrito Federal, de 
+que trata o art. 156-A da Constituição Federal; e 
+II - a Contribuição Social sobre Bens e Serviços (CBS), de competência da União, de que trata o inciso V do caput do art. 
+195 da Constituição Federal. 
+ 
+Destaque para o fato de que a instituição dos dois tributos se deu por lei complementar. A emenda constitucional não 
+criou os tributos. 
+ 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+Princípio da neutralidade: 
+ 
+Art. 2º, LC nº 214/25. O IBS e a CBS são informados pelo princípio da neutralidade, segundo o qual esses tributos devem 
+evitar distorcer as decisões de consumo e de organização da atividade econômica, observadas as exceções previstas na 
+Constituição Federal e nesta Lei Complementar. 
+ 
+Princípio da neutralidade (art. 156-A, § 1º, CF e art. 2º, LC nº 214/25):  
+ 
+• 
+Minimizar distorções econômicas ou interferências indevidas nas decisões de consumo, investimento ou produção, 
+evitando ainda que tributos favoreçam artificialmente certos setores em detrimento de outros; 
+ 
+• 
+Permitir ao mercado – e não ao sistema tributário – a decisão do produto, por exemplo, mais competitivo (problema 
+anterior do concreto); 
+ 
+Princípio da não cumulatividade:  
+ 
+O princípio da não cumulatividade não é uma novidade no sistema tributário brasileiro. Ele já se aplicava a tributos como 
+o IPI e o ICMS, cuja incidência é plurifásica, ou seja, ocorre em várias etapas da cadeia de produção e circulação de bens 
+e serviços. 
+ 
+Esse princípio existe para evitar o efeito cascata (ou tributação sobre tributação), o que aumentaria artificialmente o valor 
+final dos produtos. 
+ 
+Em termos práticos, significa que o imposto pago em uma etapa da cadeia gera crédito que pode ser compensado na 
+etapa seguinte. 
+ 
+• 
+Permite que os contribuintes deduzam do montante devido os valores pagos em etapas anteriores da cadeia produtiva; 
+ 
+• 
+Evita a “tributação em cascata” (tributação sobre tributação); 
+ 
+• 
+Imunidade e isenção anularão os créditos relativos às operações anteriores. 
+ 
+Exemplo: 
+ 
+Fornecedor de Madeira   
+→  
+Fábrica de Móveis  
+→  
+Cliente Final 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+Venda da madeira – IBS/CBS – R$ 100,00         Venda das cadeiras – IBS/CBS – R$ 300,00 
+ 
+ 
+ 
+ 
+Crédito de R$ 100,00 pela compra da madeira 
+ 
+Tributo a recolher: R$ 300,00 – R$ 100,00 = R$ 200,00 
+ 
+Definições legais: 
+ 
+Art. 3º, LC nº 214/25. Para fins desta Lei Complementar, consideram-se: 
+I - operações com: 
+a) bens todas e quaisquer que envolvam bens móveis ou imóveis, materiais ou imateriais, inclusive direitos; 
+b) serviços todas as demais que não sejam enquadradas como operações com bens nos termos da alínea “a” deste inciso; 
+II - fornecimento: 
+a) entrega ou disponibilização de bem material; 
+b) instituição, transferência, cessão, concessão, licenciamento ou disponibilização de bem imaterial, inclusive direito; 
+c) prestação ou disponibilização de serviço; 
+III - fornecedor: pessoa física ou jurídica que, residente ou domiciliado no País ou no exterior, realiza o fornecimento; 
+IV - adquirente: 
+a) aquele obrigado ao pagamento ou a qualquer outra forma de contraprestação pelo fornecimento de bem ou serviço; 
+b) nos casos de pagamento ou de qualquer outra forma de contraprestação por conta e ordem ou em nome de terceiros, 
+aquele por conta de quem ou em nome de quem decorre a obrigação de pagamento ou de qualquer outra forma de 
+contraprestação pelo fornecimento de bem ou serviço; e 
+V - destinatário: aquele a quem for fornecido o bem ou serviço, podendo ser o próprio adquirente ou não. 
+§ 1º Para fins desta Lei Complementar, equiparam-se a bens materiais as energias que tenham valor econômico. 
+§ 2º Incluem-se no conceito de fornecedor de que trata o inciso III do caput deste artigo as entidades sem personalidade 
+jurídica, incluindo sociedade em comum, sociedade em conta de participação, consórcio, condomínio e fundo de 
+investimento. 
+ 
+IBS e CBS: 
+ 
+Incidência sobre “bens” (todas as coisas dotadas de valor econômico) e “serviços” (utilidades variadas fornecidas a uma 
+pessoa no exercício de atividade econômica) – art. 3º, LC 214/25; 
+ 
+Incidência sobre operações onerosas, como regra, assim sobre operações não onerosas: 
+ 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+Art. 4º, LC nº 214/25. O IBS e a CBS incidem sobre operações onerosas com bens ou com serviços. 
+§ 1º As operações não onerosas com bens ou com serviços serão tributadas nas hipóteses expressamente previstas nesta 
+Lei Complementar. 
+§ 2º Para fins do disposto neste artigo, considera-se operação onerosa com bens ou com serviços qualquer fornecimento 
+com contraprestação, incluindo o decorrente de: 
+I - compra e venda, troca ou permuta, dação em pagamento e demais espécies de alienação; 
+II - locação; 
+III - licenciamento, concessão, cessão; 
+IV - mútuo oneroso; 
+V - doação com contraprestação em benefício do doador; 
+VI - instituição onerosa de direitos reais; 
+VII - arrendamento, inclusive mercantil; e 
+VIII - prestação de serviços. 
+ 
+Não incidência: 
+ 
+Art. 6º, LC nº 214/25. O IBS e a CBS não incidem sobre: 
+I - fornecimento de serviços por pessoas físicas em decorrência de: 
+a) relação de emprego com o contribuinte; ou 
+b) sua atuação como administradores ou membros de conselhos de administração e fiscal e comitês de assessoramento 
+do conselho de administração do contribuinte previstos em lei; 
+II - transferência de bens entre estabelecimentos pertencentes ao mesmo contribuinte, observada a obrigatoriedade de 
+emissão de documento fiscal eletrônico, nos termos do inciso II do § 2º do art. 60 desta Lei Complementar; 
+ 
+Não incidência sobre transferência entre estabelecimentos. 
+ 
+O ICMS tem como hipótese de incidência a circulação de mercadorias, o que, em tese, poderia incluir a transferência de 
+bens entre estabelecimentos do mesmo contribuinte. No entanto, consolidou-se o entendimento de que, para fins de 
+ICMS, é necessária a chamada circulação jurídica, ou seja, deve haver transferência da propriedade. Assim, não incide 
+ICMS sobre transferências internas entre estabelecimentos do mesmo titular. 
+ 
+Seguindo essa lógica, tanto o IBS quanto a CBS, no contexto da reforma tributária, mantiveram a regra de não incidência 
+sobre a transferência de bens entre estabelecimentos pertencentes ao mesmo contribuinte, desde que acompanhados 
+de documento fiscal eletrônico. 
+ 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+Importações e Exportações: 
+ 
+O sistema tributário brasileiro incentiva as exportações como forma de fomentar a competitividade internacional. Um 
+dos principais mecanismos utilizados é a imunidade tributária, que desonera operações de exportação. Já nas 
+importações, o movimento é o oposto: a tributação é utilizada como instrumento de proteção da indústria nacional, 
+aplicando-se normalmente os tributos devidos. 
+ 
+• 
+Regra geral: incide na importação, mas não sobre a exportação. 
+ 
+Art. 149-B, CF - Imunidades do art. 150 da CF estendidas ao IBS e à CBS; não, porém, a imunidade do art. 195, § 7º, da 
+CF: 
+ 
+• 
+Aplicação do art. 14 do CTN e não da LC  187/21 
+ 
+• 
+Vide art. 9º da LC nº 214/25; 
+ 
+Art. 149-B, CF. Os tributos previstos nos arts. 156-A e 195, V, observarão as mesmas regras em relação a: 
+(...) Parágrafo único. Os tributos de que trata o caput observarão as imunidades previstas no art. 150, VI, não se 
+aplicando a ambos os tributos o disposto no art. 195, § 7º. 
+ 
+Lei Complementar nº 214/25, art. 496. A Lei nº 5.172, de 25 de outubro de 1966 - Código Tributário Nacional, passa a 
+vigorar com as seguintes alterações:  
+ 
+“Art. 9º ..................................................................................... 
+(...) IV - cobrar impostos e a contribuição de que trata o inciso V do art. 195 da Constituição Federal sobre: 
+(...) b) entidades religiosas e templos de qualquer culto, inclusive suas organizações assistenciais e beneficentes; 
+ 
+Art. 8º, LC nº 214/25. São imunes ao IBS e à CBS as exportações de bens e de serviços, nos termos do Capítulo V deste 
+Título. 
+ 
+Art. 9º, LC nº 214/25. São imunes também ao IBS e à CBS os fornecimentos: 
+ 
+I - realizados pela União, pelos Estados, pelo Distrito Federal e pelos Municípios; 
+ 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+II - realizados por entidades religiosas e templos de qualquer culto, inclusive suas organizações assistenciais e 
+beneficentes; 
+ 
+III - realizados por partidos políticos, inclusive seus institutos e fundações, entidades sindicais dos trabalhadores e 
+instituições de educação e de assistência social, sem fins lucrativos; 
+ 
+IV - de livros, jornais, periódicos e do papel destinado a sua impressão; 
+ 
+V - de fonogramas e videofonogramas musicais produzidos no Brasil contendo obras musicais ou literomusicais de autores 
+brasileiros e/ou obras em geral interpretadas por artistas brasileiros, bem como os suportes materiais ou arquivos digitais 
+que os contenham, salvo na etapa de replicação industrial de mídias ópticas de leitura a laser; 
+ 
+VI - de serviço de comunicação nas modalidades de radiodifusão sonora e de sons e imagens de recepção livre e gratuita; 
+e 
+ 
+VII - de ouro, quando definido em lei como ativo financeiro ou instrumento cambial. 
+ 
+§ 1º A imunidade prevista no inciso I do caput deste artigo é extensiva às autarquias e às fundações instituídas e mantidas 
+pelo poder público e à empresa pública prestadora de serviço postal, bem como: 
+ 
+I - compreende somente as operações relacionadas com as suas finalidades essenciais ou as delas decorrentes; 
+ 
+II - não se aplica às operações relacionadas com exploração de atividades econômicas regidas pelas normas aplicáveis a 
+empreendimentos privados ou em que haja contraprestação ou pagamento de preços ou tarifas pelo usuário; e 
+ 
+III - não exonera o promitente comprador da obrigação de pagar tributo relativamente a bem imóvel. 
+ 
+§ 2º Para efeitos do disposto no inciso II do caput deste artigo, considera-se: 
+ 
+I - entidade religiosa e templo de qualquer culto a pessoa jurídica de direito privado sem fins lucrativos que tem como 
+objetivos professar a fé religiosa e praticar a religião; e 
+ 
+II - organização assistencial e beneficente a pessoa jurídica de direito privado sem fins lucrativos vinculada e mantida por 
+entidade religiosa e templo de qualquer culto, que fornece bens e serviços na área de assistência social, sem discriminação 
+ou exigência de qualquer natureza aos assistidos. 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+§ 3º A imunidade prevista no inciso III do caput deste artigo aplica-se, exclusivamente, às pessoas jurídicas sem fins 
+lucrativos que cumpram, de forma cumulativa, os requisitos previstos no art. 14 da Lei nº 5.172, de 25 de outubro de 
+1966 (Código Tributário Nacional). 
+ 
+§ 4º As imunidades das entidades previstas nos incisos I a III do caput deste artigo não se aplicam às suas aquisições de 
+bens materiais e imateriais, inclusive direitos, e serviços. 
+ 
+Bloco 05 
+ 
+Fato gerador: 
+ 
+ Art. 10, LC nº 214/25. Considera-se ocorrido o fato gerador do IBS e da CBS no momento do fornecimento nas operações 
+com bens ou com serviços, ainda que de execução continuada ou fracionada. 
+ 
+Local da operação: 
+ 
+Art. 11, LC nº 214/25. Considera-se local da operação com: 
+I - bem móvel material, o local da entrega ou disponibilização do bem ao destinatário; 
+II - bem imóvel, bem móvel imaterial, inclusive direito, relacionado a bem imóvel, serviço prestado fisicamente sobre bem 
+imóvel e serviço de administração e intermediação de bem imóvel, o local onde o imóvel estiver situado; 
+III - serviço prestado fisicamente sobre a pessoa física ou fruído presencialmente por pessoa física, o local da prestação 
+do serviço; 
+IV - serviço de planejamento, organização e administração de feiras, exposições, congressos, espetáculos, exibições e 
+congêneres, o local do evento a que se refere o serviço; 
+V - serviço prestado fisicamente sobre bem móvel material e serviços portuários, o local da prestação do serviço; 
+VI - serviço de transporte de passageiros, o local de início do transporte; 
+VII - serviço de transporte de carga, o local da entrega ou disponibilização do bem ao destinatário constante no documento 
+fiscal; 
+VIII - serviço de exploração de via, mediante cobrança de valor a qualquer título, incluindo tarifas, pedágios e quaisquer 
+outras formas de cobrança, o território de cada Município e Estado, ou do Distrito Federal, proporcionalmente à 
+correspondente extensão da via explorada; 
+IX - serviço de telefonia fixa e demais serviços de comunicação prestados por meio de cabos, fios, fibras e meios similares, 
+o local de instalação do terminal; e 
+X - demais serviços e demais bens móveis imateriais, inclusive direitos, o local do domicílio principal do: 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+a) adquirente, nas operações onerosas; 
+b) destinatário, nas operações não onerosas. 
+ 
+Regra: destino da operação com bens ou serviços 
+ 
+Base de cálculo: 
+ 
+ Art. 12, LC nº 214/25. A base de cálculo do IBS e da CBS é o valor da operação, salvo disposição em contrário prevista 
+nesta Lei Complementar. 
+ 
+Regra: o valor da operação 
+ 
+Alíquotas: 
+ 
+ Art. 14, LC nº 214/25. As alíquotas da CBS e do IBS serão fixadas por lei específica do respectivo ente federativo, nos 
+seguintes termos: 
+I - a União fixará a alíquota da CBS; 
+II - cada Estado fixará sua alíquota do IBS; 
+III - cada Município fixará sua alíquota do IBS; e 
+IV - o Distrito Federal exercerá as competências estadual e municipal na fixação de suas alíquotas. 
+§ 1º Para fins do disposto no inciso III do caput deste artigo, o Estado de Pernambuco exercerá a competência municipal 
+relativamente às operações realizadas no Distrito Estadual de Fernando de Noronha, conforme o art. 15 do Ato das 
+Disposições Constitucionais Transitórias (ADCT). 
+ 
+Sujeito Passivo: 
+ 
+Art. 21, LC nº 214/25. É contribuinte do IBS e da CBS: 
+I - o fornecedor que realizar operações: 
+a) no desenvolvimento de atividade econômica; 
+b) de modo habitual ou em volume que caracterize atividade econômica; ou 
+c) de forma profissional, ainda que a profissão não seja regulamentada; 
+II - o adquirente, ainda que não enquadrado no inciso I deste caput, na aquisição de bem: 
+a) apreendido ou abandonado, em licitação promovida pelo poder público; ou 
+b) em leilão judicial; 
+III - o importador; 
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+IV - aquele previsto expressamente em outras hipóteses nesta Lei Complementar. 
+ 
+Responsabilidade Tributária: 
+ 
+Art. 22, LC nº 214/25. As plataformas digitais, ainda que domiciliadas no exterior, são responsáveis pelo pagamento do 
+IBS e da CBS relativos às operações e importações realizadas por seu intermédio, nas seguintes hipóteses: 
+I - solidariamente com o adquirente ou destinatário e em substituição ao fornecedor, caso este seja residente ou 
+domiciliado no exterior; e 
+II - solidariamente com o fornecedor, caso este: 
+a) seja residente ou domiciliado no País; 
+b) seja contribuinte, ainda que não inscrito nos termos do § 1º do art. 21 desta Lei Complementar; e 
+c) não registre a operação em documento fiscal eletrônico. 
+ 
+Documento Fiscal Eletrônico: 
+ 
+ Art. 60, LC nº 214/25. O sujeito passivo do IBS e da CBS, ao realizar operações com bens ou com serviços, inclusive 
+exportações, e importações, deverá emitir documento fiscal eletrônico. 
+§ 1º As informações prestadas pelo sujeito passivo nos termos deste artigo possuem caráter declaratório e constituem 
+confissão do valor devido de IBS e de CBS consignados no documento fiscal. 
+ 
+Trata-se de uma obrigação tributária acessória, pois não há exigência imediata de pagamento do tributo, mas sim o 
+cumprimento de obrigação de fazer, com a emissão do documento fiscal eletrônico. Essa obrigação está diretamente 
+relacionada com os interesses da administração tributária. Não à toa, o documento fiscal eletrônico pode servir como 
+instrumento de confissão de dívida, com relevantes efeitos jurídicos. 
+ 
+A Súmula 436 do STJ reforça esse entendimento ao estabelecer que, havendo declaração do contribuinte quanto ao 
+crédito tributário, dispensa-se qualquer outra providência administrativa para sua constituição. Ou seja, o próprio 
+documento fiscal é suficiente para fundamentar a Certidão da Dívida Ativa (CDA) e viabilizar a futura execução fiscal. 
+ 
+Já a Súmula 466 do STJ estabelece que, uma vez emitido o documento fiscal com o registro de débito, que configura 
+confissão de dívida, não é possível a emissão de certidão de regularidade fiscal. Isso ocorre porque há reconhecimento 
+explícito do débito, ainda que não tenha havido o pagamento. 
+ 
+CBS 
+ 
+
+ 
+ 
+20 
+www.g7juridico.com.br 
+Art. 195, CF. A seguridade social será financiada por toda a sociedade, de forma direta e indireta, nos termos da lei, 
+mediante recursos provenientes dos orçamentos da União, dos Estados, do Distrito Federal e dos Municípios, e das 
+seguintes contribuições sociais: 
+(...) V - sobre bens e serviços, nos termos de lei complementar. 
+(...) § 15. A contribuição prevista no inciso V do caput poderá ter sua alíquota fixada em lei ordinária. 
+ 
+A CBS é uma contribuição de seguridade social.  
+ 
+Sua alíquota pode ser fixada por lei ordinária, consequentemente, poderá ser fixada também por medida provisória. 
+ 
+• 
+Sua instituição está prevista no art. 195, V, da Constituição Federal, sendo tributo federal que irá substituir o PIS e a Cofins 
+(contribuições sobre a receita) e a contribuição do importador (PIS/COFINS-Importação). 
+ 
+• 
+Cobrança também por fora (§ 17 do art. 195, CF): 
+ 
+Art. 195, § 17, CF. A contribuição prevista no inciso V do caput não integrará sua própria base de cálculo nem a dos 
+tributos previstos nos arts. 153, VIII, 156-A e 195, I, "b", e IV, e da contribuição para o Programa de Integração Social de 
+que trata o art. 239.     
+ 
+Art. 153, VIII – imposto seletivo 
+Art. 156/A – IBS 
+Art. 195, I, “b” - contribuições sobre a receita 
+Art. 195, IV – contribuição sobre importação e PIS 
+ 
+4. IMPOSTO SELETIVO 
+ 
+• 
+IPI (até a EC nº 132/23) → dupla função - fiscal e extrafiscal; 
+ 
+• 
+IPI (pós EC nº 132/23) → CBS (função fiscal) e IS (função extrafiscal) 
+ 
+Imposto Seletivo ou “Imposto do Pecado” ou “Imposto sobre o vício”: tributo federal, extrafiscal e indutivo/regulatório; 
+ 
+Reforço do art. 145, § 3º, parte final, CF (“defesa do meio ambiente”); 
+ 
+Exigência a partir de 2027, com redução, como regra, das alíquotas do IPI a zero (art. 126 do ADCT). 
+
+ 
+ 
+21 
+www.g7juridico.com.br 
+ 
+Direito Comparado: 
+ 
+• 
+EUA (década de 1970): combate ao tabagismo; 
+ 
+• 
+Sin taxes ou excise taxes (“imposto do pecado”): tributação sobre produtos viciantes e substâncias poluentes – carbon 
+tax, sugar tax etc. 
+ 
+Art. 153, CF. Compete à União instituir impostos sobre: 
+(...) VIII - produção, extração, comercialização ou importação de bens e serviços prejudiciais à saúde ou ao meio ambiente, 
+nos termos de lei complementar.   
+ 
+Fato gerador: 4 fatos econômicos acima. 
+ 
+Lei Complementar nº 214/25 – incidência do IS também sobre:  
+ 
+• 
+Arrematações em leilão; 
+• 
+Transferências não onerosas; 
+• 
+Incorporação ao ativo; 
+• 
+Exportação de bens minerais. 
+ 
+Art. 412, LC nº 214/25. Considera-se ocorrido o fato gerador do Imposto Seletivo no momento: 
+I - do primeiro fornecimento a qualquer título do bem, inclusive decorrente dos negócios jurídicos mencionados nos 
+incisos I a VIII do § 2º do art. 4º desta Lei Complementar; 
+II - da arrematação em leilão público; 
+III - da transferência não onerosa de bem produzido; 
+IV - da incorporação do bem ao ativo imobilizado pelo fabricante; 
+V - da extração de bem mineral; 
+VI - do consumo do bem pelo fabricante; 
+VII - do fornecimento ou do pagamento do serviço, o que ocorrer primeiro; ou 
+VIII - da importação de bens e serviços. 
+ 
+Art. 153, § 6º, CF. O imposto previsto no inciso VIII do caput deste artigo: 
+I - não incidirá sobre as exportações nem sobre as operações com energia elétrica e com telecomunicações;       
+II - incidirá uma única vez sobre o bem ou serviço; 
+
+ 
+ 
+22 
+www.g7juridico.com.br 
+III - não integrará sua própria base de cálculo;  
+IV - integrará a base de cálculo dos tributos previstos nos arts. 155, II, 156, III, 156-A e 195, V;  
+V - poderá ter o mesmo fato gerador e base de cálculo de outros tributos;  
+VI - terá suas alíquotas fixadas em lei ordinária, podendo ser específicas, por unidade de medida adotada, ou ad valorem;       
+VII - na extração, o imposto será cobrado independentemente da destinação, caso em que a alíquota máxima 
+corresponderá a 1% (um por cento) do valor de mercado do produto. 
+ 
+Art. 153, VIII e § 6º, CF: 
+ 
+• 
+Imunidade (exportações*, energia elétrica e telecomunicações) (I); 
+• 
+Tributação monofásica ou concentrada (II); 
+• 
+Incidência por fora (III); 
+• 
+Integra a BC do ICMS, ISS, IBS e CBS (IV); 
+• 
+Bitributação e bis in idem possíveis (v); 
+• 
+Alíquotas em LO (VI) – Medida Provisória viável; 
+• 
+Extração de recursos minerais (VII), seja para mercado interno, seja para mercado externo. 
+ 
+Estrutura do imposto seletivo – LC 214/25 
+
+ 
+ 
+23 
+www.g7juridico.com.br 
+ 
+ 
+Art. 409, LC nº 214/25. 
+ 
+• 
+Produtos prejudiciais à saúde: produtos fumígenos, bebidas alcoólicas, bebidas açucaradas; concursos de prognósticos e 
+fantasy sport (jogos on line); 
+ 
+• 
+Produtos poluentes: veículos, embarcações, aeronaves; 
+ 
+• 
+Outros bens com alto impacto ambiental: bens minerais. 
+ 
+Art. 409, LC nº 214/25. Fica instituído o Imposto Seletivo, de que trata o inciso VIII do art. 153 da Constituição Federal, 
+incidente sobre a produção, extração, comercialização ou importação de bens e serviços prejudiciais à saúde ou ao meio 
+ambiente. 
+§ 1º Para fins de incidência do Imposto Seletivo, consideram-se prejudiciais à saúde ou ao meio ambiente os bens 
+classificados nos códigos da NCM/SH e o carvão mineral, e os serviços listados no Anexo XVII, referentes a: 
+I - veículos; 
+II - embarcações e aeronaves; 
+
+ 
+ 
+24 
+www.g7juridico.com.br 
+III - produtos fumígenos; 
+IV - bebidas alcoólicas; 
+V - bebidas açucaradas; 
+VI - bens minerais; 
+VII - concursos de prognósticos e fantasy sport. 
+ 
+Impossibilidade de aproveitamento de crédito do imposto com operações anteriores ou geração de créditos para 
+operações posteriores: 
+ 
+Art. 410, LC nº 214/25. O Imposto Seletivo incidirá uma única vez sobre o bem ou serviço, sendo vedado qualquer tipo de 
+aproveitamento de crédito do imposto com operações anteriores ou geração de créditos para operações posteriores. 
+ 
+RFB com competência para administração e fiscalização do novo imposto: 
+ 
+Art. 411, LC nº 214/25. Compete à RFB a administração e a fiscalização do Imposto Seletivo. 
+Parágrafo único. O contencioso administrativo no âmbito do Imposto Seletivo atenderá ao disposto no Decreto nº 70.235, 
+de 6 de março de 1972. 
+ 
+Sujeito passivo: 
+ 
+Art. 424, LC nº 214/25. O contribuinte do Imposto Seletivo é: 
+I - o fabricante, na primeira comercialização, na incorporação do bem ao ativo imobilizado, na tradição do bem em 
+transação não onerosa ou no consumo do bem; 
+II - o importador na entrada do bem de procedência estrangeira no território nacional; 
+III - o arrematante na arrematação; 
+IV - o produtor-extrativista que realiza a extração; ou 
+V - o fornecedor do serviço, ainda que residente ou domiciliado no exterior, na hipótese de que trata o inciso VII do § 1º 
+do art. 409 desta Lei Complementar. 
+ 
+Tributo com apuração mensal (arts. 430/431, LC nº 214/25). 
+ 
+ 

@@ -1,0 +1,457 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+  
+ 
+ 
+ 
+INTENSIVO II 
+MONICA QUEIROZ 
+DIREITO CIVIL 
+AULA 5 
+ 
+ 
+ROTEIRO DE AULA  
+ 
+ 
+Sumário 
+USUCAPIÃO 
+- Conceito 
+- Modo originário de aquisição de propriedade 
+Coisa hábil a ser usucapida (res habilis) 
+Modalidades de usucapião de bens imóveis 
+1. Usucapião Extraordinária 
+2. Usucapião Ordinária 
+3. Constitucional/Especial 
+4. Usucapião Familiar/Conjugal/Por abandono de lar 
+Observações interessantes sobre a usucapião: 
+1. Somatório das posses:  
+2. Usucapião por pessoa jurídica 
+3. Usucapião de bem que se encontra em condomínio 
+4. Decisões do STJ sobre usucapião de imóvel por descendente 
+5. Aquisição por usucapião em área de loteamento irregular 
+ACESSÃO 
+1) Natural 
+2) Artificial 
+Formas de acessão natural 
+Formação de ilhas (1249, CC) 
+Aluvião - Própria (1250, 1ª met) 
+Aluvião - Imprópria (1250, 2ª met) 
+Avulsão (1251, CC) 
+Álveo abandonado (1252, CC) 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+Acessão Artificial 
+Acessão Inversa (art. 1.255, p.ú.,CC)  
+Má-fé das duas partes 
+ 
+Bloco 01: 
+USUCAPIÃO 
+- Conceito: é o modo aquisitivo da propriedade e de outros direitos reais pelo decurso do tempo, 
+observados os requisitos legais. 
+ 
+ 
+- Modo originário de aquisição de propriedade: não há relação jurídica entre o novo proprietário e o 
+proprietário anterior. Por esse motivo, não há o pagamento de ITBI e o imóvel fica isento de eventual 
+servidão e hipoteca por exemplo. 
+ 
+- Usucapião = prescrição aquisitiva: 
+A usucapião é sinônimo de prescrição aquisitiva - em razão do decurso do prazo a propriedade é 
+adquirida. 
+ 
+A prescrição pode ser extintiva (Parte Geral do CC/02) ou aquisitiva (analisada nesta aula). 
+ 
+As causas que seguram o decurso do prazo prescricional, previstas na Parte Geral do CC, se aplicam à 
+usucapião. 
+ 
+CC, Art. 1.244: “Estende-se ao possuidor o disposto quanto ao devedor acerca das causas que obstam, 
+suspendem ou interrompem a prescrição, as quais também se aplicam à usucapião.” 
+ 
+Exemplo: “A” possui 14 anos é proprietário de uma fazenda - se algumas pessoas invadem o imóvel, 
+o  curso do prazo da prescrição aquisitiva não corre antes de “A” completar 16 anos. 
+ 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+Obs.: De 12/06/2020 a 30/10/2020 os prazos de aquisição por usucapião foi suspenso no Brasil em 
+razão do art. 10 da Lei 14.010/20: 
+ 
+Lei 14.010/20, Art. 10: “Suspendem-se os prazos de aquisição para a propriedade imobiliária ou 
+mobiliária, nas diversas espécies de usucapião, a partir da entrada em vigor desta Lei até 30 de 
+outubro de 2020.”  
+ 
+Coisa hábil a ser usucapida (res habilis): 
+- Bens imóveis/Bens móveis (art. 1.260/1.261); 
+- Bens públicos (art. 183, 3º, CF e 191, p.ú, CF): os bens públicos não estão sujeito a usucapião; 
+- Bens com cláusula restritiva de direito (cláusula de inalienabilidade, impenhorabilidade e 
+incomunicabilidade): esses bens podem ser usucapidos e tais cláusulas deixam de existir; 
+- Bens submetidos a Registro Torrens - art. 277 da Lei 6.015/73 (REsp 1.542.820 – RS): esses bens 
+podem ser usucapidos conforme entendimento do STJ. 
+ 
+Modalidades de usucapião de bens imóveis 
+1. Usucapião Extraordinária: 
+- Posse mansa e pacífica;  
+ 
+- Animus domini: é a intenção de dono; 
+ 
+- Prazo:  
+- 
+Posse simples: 15 anos (art. 1.238, caput, CC) - é aquela em que a pessoa não reside no imóvel 
+habitualmente nem desenvolve a sua atividade produtiva; 
+- 
+Posse qualificada pela função social: 10 anos (art. 1.238, p.ú., CC) - é aquela em que a pessoa 
+reside no imóvel ou nele desenvolve sua atividade produtiva.  
+ 
+CC, art. 1238: “Aquele que, por quinze anos, sem interrupção, nem oposição, possuir como seu um 
+imóvel, adquire-lhe a propriedade, independentemente de título e boa-fé; podendo requerer ao juiz 
+que assim o declare por sentença, a qual servirá de título para o registro no Cartório de Registro de 
+Imóveis. 
+Parágrafo único. O prazo estabelecido neste artigo reduzir-se-á a dez anos se o possuidor houver 
+estabelecido no imóvel a sua moradia habitual, ou nele realizado obras ou serviços de caráter 
+produtivo.” 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+ 
+Bloco 02: 
+Observações: 
+- A sentença da ação de usucapião não é considerada um requisito para que a usucapião  se concretize 
+porque ela possui natureza declaratória. 
+ 
+CC, Art. 1.241. “Poderá o possuidor requerer ao juiz seja declarada adquirida, mediante usucapião, a 
+propriedade imóvel. 
+Parágrafo único. A declaração obtida na forma deste artigo constituirá título hábil para o registro no 
+Cartório de Registro de Imóveis.” 
+ 
+- A usucapião pode ser alegada via defesa. Por esse motivo, o pedido reivindicatório realizado pelo 
+proprietário pode ser julgado improcedente quando os ocupantes alegam a usucapião sede de defesa. 
+ 
+- Embora seja possível arguir a usucapião em sede de defesa, ainda assim será necessário ingressar 
+com a ação de usucapião para que a sentença declaratória seja registrada. 
+ 
+Súmula 237, STF: “O usucapião pode ser arguido em defesa.” 
+ 
+2. Usucapião Ordinária: 
+- Posse mansa e pacífica; 
+ 
+- Animus domini; 
+ 
+- Justo Título: é o instrumento formalmente capaz de iludir um homem médio da sociedade - é o 
+instrumento que, se não apresentasse vício, seria hábil para transferir a propriedade (exemplo: 
+escritura pública de compra e venda de um terreno assinada por estelionatário; promessa de compra 
+e venda devidamente quitada). 
+ 
+- Boa-fé subjetiva: estado psicológico da pessoa que não sabe do vício que macula sua posse (exemplo: 
+“A” adquire um terreno de um estelionatário, mas está convicto de que a posse é adequada). 
+ 
+CC, art. 1201, Parágrafo único. “O possuidor com justo título tem por si a presunção de boa-fé, salvo 
+prova em contrário, ou quando a lei expressamente não admite esta presunção.” 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+ 
+- Prazo:  
+- 
+Posse simples: 10 anos; 
+- 
+Posse qualificada pela função social: 05 anos + aquisição onerosa + registro do justo título. 
+ 
+Exemplo: imagine que “A” compra um terreno, o vendedor apresenta documentos falsos inclusive ao 
+cartório de notas para conseguir formalizar a escritura. 
+ 
+STJ: pacificou o entendimento de que documentos informais de transação imobiliária — como o recibo 
+de compra e venda ou o compromisso de compra e venda não registrado — podem ser considerados 
+justo título para fins de usucapião ordinária (art. 1.242 do Código Civil), independentemente de 
+registro em cartório. (REsp 2.215.421-SE, Terceira Turma, j. 10/03/2026). 
+ 
+ 
+3) Constitucional/Especial:  
+ 
+ 
+Bloco 03: 
+A usucapião constitucional urbana é regida pela Lei 10.257/01. A usucapião constitucional rural é 
+regida pela Lei 6.969/81 - essa lei só não foi recepcionada pela CF em relação à previsão de 25 ha, 
+prevalecendo a previsão de 50ha.  
+ 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+Para a usucapião constitucional urbana ou rural, a sentença que julga o pedido reivindicatório 
+improcedente pode ser levada a registro. Dessa forma, não há necessidade de ingressar com ação de 
+usucapião posteriormente. 
+ 
+Peculiaridades sobre a usucapião constitucional urbana: 
+- Área de até 250 m2: prevalece que não importa a extensão da área construída, mas apenas o 
+tamanho do terreno (exemplo: área construída de 400m2 e terreno de 250m2 ).  
+ 
+- Usucapião de apartamentos em área urbana: considera-se apenas a área exclusiva. 
+ 
+Enunciado 85, CJF: Para efeitos do art. 1.240, caput, do novo Código Civil, entende-se por "área 
+urbana" o imóvel edificado ou não, inclusive unidades autônomas vinculadas a condomínios edilícios. 
+ 
+- Exige-se a moradia: traz o caráter de pessoalidade. A pessoa não poderá possuir a área em nome de 
+terceiros (ex: possuidores diretos ou detentores). 
+ 
+- Ocupação com finalidade simultânea residencial e não residencial:  é possível a usucapião. 
+ 
+STJ: “A destinação de parte do imóvel para fins comerciais não impede o reconhecimento da 
+usucapião especial urbana sobre a totalidade da área.” (REsp 1.777.404 – TO, Terceira Turma, j. 
+05/2020). 
+ 
+4) Usucapião Familiar/Conjugal/Por abandono de lar 
+A usucapião familiar só se aplica a imóveis localizados na área urbana. 
+ 
+Art. 1.240-A. Aquele que exercer, por 2 (dois) anos ininterruptamente e sem oposição, posse direta, 
+com exclusividade, sobre imóvel urbano de até 250m² (duzentos e cinquenta metros quadrados) cuja 
+propriedade divida com ex-cônjuge ou ex-companheiro que abandonou o lar, utilizando-o para sua 
+moradia ou de sua família, adquirir-lhe-á o domínio integral, desde que não seja proprietário de outro 
+imóvel urbano ou rural. (Incluído pela Lei nº 12.424, de 2011) 
+§ 1º O direito previsto no caput não será reconhecido ao mesmo possuidor mais de uma vez. 
+ 
+- Posse mansa e pacífica; 
+- Animus domini; 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+- Prazo: 02 anos; 
+- Que não seja proprietário de outro imóvel urbano ou rural; 
+- Urbana: até 250 m2; 
+- Moradia. 
+ 
+STJ: definiu que a usucapião familiar não se aplica se a área total do terreno ultrapassar 250 m², 
+mesmo que o pedido busque apenas uma fração específica dentro desse limite. (REsp 1.949.761, 
+Quarta Turma, j. 19/05/2026) 
+ 
+Obs.: a lei não se refere a metade que o cônjuge abandonado pretende usucapir, mas sim a totalidade 
+do imóvel. 
+ 
+Exemplo: imóvel de 250m2 em que cada cônjuge possui 125m2 - de acordo com a decisão acima, esse 
+imóvel pode ser usucapido, mas um imóvel com área total de 500m2 não. 
+ 
+(MPE/TO/2022) Joaquina, casada em regime de comunhão parcial de bens com Reinaldo, deixou o 
+seu lar e foi morar em uma casa abrigo para vítimas de violência doméstica e familiar, em razão de ter 
+sido vítima de violência doméstica praticada por seu marido. O imóvel, de 120 m², estava registrado 
+apenas no nome dela, mas fora adquirido onerosamente na constância do casamento. Reinaldo não 
+tinha imóvel registrado em seu nome e utilizava o bem para a sua moradia. Depois de quatro anos, 
+antes do divórcio, Joaquina acionou o Poder Judiciário para retirar Reinaldo do imóvel. A partir dessa 
+situação hipotética, assinale a opção correta.  
+A) Joaquina abandonou seu lar, então Reinaldo usucapiu o imóvel.  
+B) Para configurar a usucapião por abandono do lar, faz-se necessário o transcurso do prazo de cinco 
+anos de posse mansa e pacífica.  
+C) Não é possível a caracterização da usucapião por abandono do lar, pois a violência doméstica 
+sofrida por Joaquina descaracteriza a voluntariedade do abandono.  
+D) A contagem do prazo para a usucapião por abandono do lar inicia-se apenas após a sentença de 
+divórcio, e não com a separação de fato.  
+E) Reinaldo não tinha direitos sobre o bem, pois o imóvel estava registrado apenas em nome de 
+Joaquina. 
+ 
+Bloco 04: 
+Observações interessantes sobre a usucapião: 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+1. Somatório das posses:  
+ 
+Art. 1.243, CC. O possuidor pode, para o fim de contar o tempo exigido pelos artigos antecedentes, 
+acrescentar à sua posse a dos seus antecessores (art. 1.207), contanto que todas sejam contínuas, 
+pacíficas e, nos casos do art. 1.242, com justo título e de boa-fé. 
+ 
+- Accessio possessionis: a transmissão da posse ocorre a título singular, p. ex., por meio de um negócio 
+jurídico. A união das posses é facultativa. 
+ 
+- Sucessio possessionis: a transmissão da posse ocorre a título universal e o herdeiro continua com a 
+posse. A união das posses é obrigatória. 
+ 
+Art. 1.207. O sucessor universal continua de direito a posse do seu antecessor; e ao sucessor singular 
+é facultado unir sua posse à do antecessor, para os efeitos legais. 
+ 
+- Em se tratando de accessio possessionis: não pode ser aplicada em se tratando de usucapião 
+constitucional, por causa da pessoalidade que é exigida. 
+ 
+- Em se tratando de sucessio possessionis: pode ser aplicada a usucapião constitucional, isso porque o 
+objetivo maior é a proteção familiar. 
+ 
+Enunciado 317, CJF: “A accessio possessionis de que trata o art. 1.243, primeira parte, do Código Civil 
+não encontra aplicabilidade relativamente aos arts. 1.239 e 1.240 do mesmo diploma legal, em face 
+da normatividade do usucapião constitucional urbano e rural, arts. 183 e 191, respectivamente.” 
+ 
+2. Usucapião por pessoa jurídica: 
+- Usucapião extraordinária: ok - desde que preenchidos os requisitos; 
+- Usucapião ordinária: ok - desde que preenchidos os requisitos; 
+- Usucapião constitucional: não é possível - a pessoa jurídica possui sede e não moradia. 
+ 
+3. Usucapião de bem que se encontra em condomínio 
+Problema: Casal divorciado que não fez a partilha dos bens. A mulher continua com a posse dos 
+imóveis. Ela conseguirá a usucapião? 
+ 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+Sim. STJ. REsp 1.840.561 – SP (j. 05/2022) 
+ 
+Segundo o processo, uma mulher pediu o reconhecimento de sua propriedade sobre a fração ideal de 
+15,47% de vários imóveis. As partes, casadas desde 1970, se divorciaram em 1983, mas não 
+partilharam os bens. Por estar na posse exclusiva dos imóveis há mais de 23 anos (desde o divórcio 
+até o ajuizamento da ação, em 2007), sem oposição do ex-marido, a mulher ajuizou ação objetivando 
+a usucapião extraordinária. 
+ 
+Após o fim do matrimônio, o ex-marido abandonou completamente a fração ideal dos imóveis 
+pertencente ao casal, sendo que a ex-esposa não lhe repassou nenhum valor proveniente de aluguel 
+– nem ele o exigiu – e tampouco prestou contas por todo o período antecedente ao ajuizamento da 
+ação. 
+ 
+Diante disso, entendeu-se ser descabida a alegação de que a mulher apenas administrava os bens. "O 
+que houve – e isso é cristalino – foi o exercício da posse pela ex-esposa do recorrente com efetivo 
+ânimo de dona, a amparar a procedência do pedido de usucapião, segundo já foi acertadamente 
+reconhecido na origem", afirmou o relator. 
+ 
+4. Decisões do STJ sobre usucapião de imóvel por descendente 
+ 
+ 
+ 
+Em 2026, o STJ entendeu não ser possível a usucapião entre descendentes por se tratar de 
+solidariedade familiar, ausência de posse qualificada para fins de usucapião, mas apenas mera 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+detenção (detenção não se confunde com posse) porque o herdeiro que se encontra no imóvel ali está 
+por mera tolerância dos demais.   
+ 
+5. Aquisição por usucapião em área de loteamento irregular 
+STJ: é possível. 
+ 
+USUCAPIÃO EXTRAORDINÁRIA. BEM IMÓVEL URBANO. ÁREA INTEGRANTE DE LOTEAMENTO 
+IRREGULAR. SETOR TRADICIONAL DE PLANALTINA. PRESCRIÇÃO AQUISITIVA. FORMA ORIGINÁRIA DE 
+AQUISIÇÃO DE PROPRIEDADE. POSSIBILIDADE DE REGISTRO. O RECONHECIMENTO DO DOMÍNIO DO 
+IMÓVEL NÃO INTERFERE NA DIMENSÃO URBANÍSTICA DO USO DA PROPRIEDADE. INTERESSE DE AGIR 
+CONFIGURADO. RECURSO DESPROVIDO. 1. (...)2. A possibilidade de registro da sentença declaratória 
+da usucapião não é pressuposto ao reconhecimento do direito material em testilha, o qual se funda, 
+essencialmente, na posse ad usucapionem e no decurso do tempo. 3. A prescrição aquisitiva é forma 
+originária de aquisição da propriedade e a sentença judicial que a reconhece tem natureza 
+eminentemente declaratória, mas também com carga constitutiva.  
+ 
+Não se deve confundir o direito de propriedade declarado pela sentença proferida na ação de 
+usucapião (dimensão jurídica) com a certificação e publicidade que emerge do registro (dimensão 
+registrária) ou com a regularidade urbanística da ocupação levada a efeito (dimensão urbanística). 5. 
+O reconhecimento da usucapião não impede a implementação de políticas públicas de 
+desenvolvimento urbano. Muito ao revés, constitui, em várias hipóteses, o primeiro passo para 
+restabelecer a regularidade da urbanização. 6. Impossível extinguir prematuramente as ações de 
+usucapião relativas aos imóveis situados no Setor Tradicional de Planaltina com fundamento no art. 
+485, VI, do NCPC em razão de uma suposta ausência de interesse de agir ou falta de condição de 
+procedibilidade da ação. 7. Recurso especial não provido, mantida a tese jurídica fixada no acórdão 
+recorrido: É cabível a aquisição de imóveis particulares situados no Setor Tradicional de Planaltina/DF, 
+por usucapião, ainda que pendente o processo de regularização urbanística. (STJ. Resp 1.818.564-DF. 
+Segunda Seção. J. 09/06/2021) 
+ 
+Bloco 05: 
+ACESSÃO 
+É o modo de aquisição da propriedade em que ela sofre um acréscimo. 
+1) Natural: formação de ilhas, aluvião, avulsão e álveo abandonado (arts. 1249/1252). 
+2) Artificial: construções e plantações (ats. 1253/1259). 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+ 
+Formas de acessão natural: 
+Formação de ilhas (1249, CC): se a ilha constituída se forma próxima a margem de “A”, ela lhe 
+pertencerá; mas será de “B” se ela se forma próximo a sua margem. Se ela se forma na metade do rio, 
+cada metade pertencerá a “A” e a “B” a depender da proximidade da margem. 
+ 
+ 
+ 
+Aluvião - Própria (1250, 1ª met) 
+Ao longo dos anos se formam aterros naturais ligados à margem dos rios - esse acréscimo é realizado 
+de forma imperceptível ao longo dos anos - razão pela qual não há pagamento de indenização. 
+ 
+       
+ 
+Aluvião - Imprópria (1250, 2ª met) 
+O rio entre duas propriedades afina, descobrindo parcialmente o leito, resultando no aumento da 
+área de uma delas. Não há que se falar em pagamento de indenização. 
+ 
+ 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+ 
+Avulsão (1251, CC):    
+O rio corta duas propriedades e uma pequena parte de um terreno (barriga), de um dia para o outro 
+e de forma violenta, se agrega ao outro. Nesse caso, é devido o pagamento de indenização ou 
+consentimento de retirada do excesso. 
+ 
+ 
+Álveo abandonado (1252, CC) 
+Álveo = leito - com o passar do tempo o rio que corta duas propriedades vai se afinando até que o 
+leito desaparece. Nesse caso não é devido o pagamento de indenização. 
+ 
+Acessão Artificial 
+Art. 1.253, CC: “Toda construção ou plantação existente em um terreno presume-se feita pelo 
+proprietário e à sua custa, até que se prove o contrário.”  
+ 
+Exemplo: casa construída pelo genro na casa da sogra - nesse caso o acessório (casa) acompanha o 
+principal (terreno), de forma que o dono do terreno também é dono da casa. Só é devido o pagamento 
+de indenização aquele que construiu se ele possuía boa-fé. 
+ 
+Art. 1.255. Aquele que semeia, planta ou edifica em terreno alheio perde, em proveito do proprietário, 
+as sementes, plantas e construções; se procedeu de boa-fé, terá direito a indenização. 
+ 
+Acessão Inversa (art. 1.255, p.ú.,CC)  
+Exemplo: “A” adquire um terreno de um estelionatário por duzentos mil, acredita que ele é seu (boa-
+fé) e constrói uma casa de dois milhões de reais - nesse caso, a construção passa a ser o principal e o 
+terreno o acessório = acessão inversa ou invertida - nesse caso, “A” se torna dono do terreno. 
+ 
+A acessão inversa só é admitida se o adquirente possui boa-fé. 
+ 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+Art. 1.255, parágrafo único. Se a construção ou a plantação exceder consideravelmente o valor do 
+terreno, aquele que, de boa-fé, plantou ou edificou, adquirirá a propriedade do solo, mediante 
+pagamento da indenização fixada judicialmente, se não houver acordo. 
+ 
+Má-fé das duas partes:  
+Art. 1.256. Se de ambas as partes houve má-fé, adquirirá o proprietário (do terreno) as sementes, 
+plantas e construções, devendo ressarcir o valor das acessões (indenização). 
+Parágrafo único. Presume-se má-fé no proprietário, quando o trabalho de construção, ou lavoura, se 
+fez em sua presença e sem impugnação sua. 
+ 
+ 

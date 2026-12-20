@@ -1,0 +1,416 @@
+DIREITO PENAL – MÁRCIO FRIGGI
+Aula 21
+
+Ilicitude - 1ª PARTE
+
+www.g7juridico.com.br
+Introdução
+⮚Conceito tradicional: relação de contrariedade entre o fato típico e a ordem jurídica 
+(Jescheck);
+●A ilicitude é elemento do crime para qualquer conceito analítico que se adote (conceito 
+tripartido ou bipartido do finalismo);
+✔O juízo de ilicitude é posterior ao juízo de tipicidade: só se analisa a ilicitude se o fato típico 
+estiver caracterizado;
+
+www.g7juridico.com.br
+Introdução
+⮚Terminologia: Antijuridicidade ou ilicitude?
+●CP de 1940: Antijuridicidade;
+●Reforma de 1984: Ilicitude – entendeu-se ser a expressão “ilicitude” mais adequada, pois o 
+delito (tipo proibitivo) é uma criação do Direito, ou seja, não seria antijurídico;
+⮚Ilicitude penal e ilicitude extrapenal
+●Caráter fragmentário do Direito Penal;
+●Nem tudo o que é ilícito é ilícito penal, mas tudo que é ilícito penal é também ilícito perante os 
+demais ramos do direito.
+
+www.g7juridico.com.br
+Ilicitude penal e ilicitude extrapenal
+Fato jurídico 
+Naturais ou 
+involuntários
+Voluntários
+Atos lícitos
+Atos ilícitos
+Penais: crimes e 
+contravenções 
+penais
+Extrapenais
+
+www.g7juridico.com.br
+Introdução
+➢Ilicitude genérica e ilicitude específica
+●Ilicitude genérica: se situa externamente ao tipo penal. Redação do tipo penal não contém 
+nenhum elemento relacionado à ilicitude do fato;
+●Ilicitude específica: tipo penal contém elementos ligados à ilicitude do comportamento do 
+agente (ex. art. 151 do CP).
+
+www.g7juridico.com.br
+Introdução
+⮚Concepções da teoria do delito no que tange à ilicitude:
+●Teorias bipartidas (crime = injusto penal [fato típico + ilicitude] + culpabilidade). Todos os 
+fatos típicos são antijurídicos, salvo se justificados. Ideia conectada à teoria dos elementos 
+negativos do tipo e da tipicidade como “ratio essendi” da ilicitude. É o conteúdo 
+variável do injusto que vai afirmar, com base nas ideias de ofensividade ao bem jurídico 
+(adequação social e intervenção mínima, por exemplo – avaliação do dano social), a 
+dimensão material da ilicitude.
+
+www.g7juridico.com.br
+Introdução
+●Teorias tripartidas (crime = fato típico + antijuridicidade + culpabilidade). Ilícito é o 
+comportamento que se contrapõe ao ordenamento jurídico. Tipicidade: “indício” de 
+ilicitude. Ideia conectada à teoria do delito-tipo. Dimensão formal da ilicitude.
+●Com está estruturado o CP atual? teoria tripartida – antijuridicidade é elemento do 
+crime. Fundamento: não se confunde o crime (ontologicamente) como fato contrário ao 
+direito (antijurídico), com a ilicitude que determina relação de contrariedade entre a conduta 
+e as normas de direito penal.
+
+www.g7juridico.com.br
+Introdução
+●Conceito formal de ilicitude: todas as excludentes da ilicitude devem estar previstas em 
+lei;
+●Conceito material de ilicitude: abre espaço para causas supralegais de exclusão da 
+ilicitude.
+❖ Nesse sentido, foi cobrado na prova preambular do MP/RO: “No que tange a ilicitude, 
+causas de exclusão e excesso punível, assinale a opção correta. Alternativa correta: De 
+acordo com a visão finalista do tipo, a concepção material de ilicitude permite a construção 
+de causas supralegais de justificação”.
+
+www.g7juridico.com.br
+Introdução
+●Qual posição predomina?
+Concepção unitária da ilicitude: a ilicitude é uma só, formal e material ao mesmo 
+tempo. É antijurídico apenas aquele fato que pode ser julgado lesivo a um bem jurídico. 
+Como consequência prática, temos a despenalização de fatos que com a evolução ético-
+social perderam seu caráter lesivo e, consequentemente, sua reprovabilidade.
+
+www.g7juridico.com.br
+Causas excludentes da ilicitude
+✔Conceito: Causas que tornam a conduta compatível com a norma; 
+✔Terminologias: Justificantes, justificativas, descriminantes, causas de justificação, tipos 
+penais permissivos, eximentes (não se confundem com dirimentes);
+✔Nas causas de justificação, há componentes objetivos (pressupostos legais) e subjetivos: 
+consciência de agir acobertado por uma causa excludente;
+✔Elemento subjetivo: vontade de evitar a lesão ao bem jurídico. Não há desvalor na ação, 
+embora haja desvalor no resultado. 
+
+www.g7juridico.com.br
+Causas excludentes da ilicitude
+⮚Teoria Indiciária/ Teoria da Ratio Cognoscendi
+●Todo o fato típico se presume ilícito;
+●Presunção relativa: cede diante de prova em contrário (prova da causa de justificação);
+●Quem invoca uma causa de exclusão da ilicitude tem o ônus de prová-la: inverte o ônus da 
+prova;
+●Teoria conectada a concepções tripartidas do delito. Por que?
+
+www.g7juridico.com.br
+Causas excludentes da ilicitude
+⮚Previsão legal:
+a)
+genéricas – previstas na parte geral do Código Penal (art. 23 do CP) e aplicáveis aos 
+crimes em geral;
+✔São elas: estado de necessidade, legítima defesa, exercício regular do direito e estrito 
+cumprimento de dever legal;
+b)
+específicas – previstas na parte especial do Código Penal e na legislação extravagante;
+✔Elas somente se aplicam aos crimes para os quais foram legalmente previstas.
+
+www.g7juridico.com.br
+ESTADO DE NECESSIDADE
+
+www.g7juridico.com.br
+Conceito
+Art. 24 - Considera-se em estado de necessidade quem pratica o fato para salvar de 
+perigo atual, que não provocou por sua vontade, nem podia de outro modo evitar, 
+direito próprio ou alheio, cujo sacrifício, nas circunstâncias, não era razoável exigir-
+se. 
+§ 1º - Não pode alegar estado de necessidade quem tinha o dever legal de enfrentar o 
+perigo. 
+§ 2º - Embora seja razoável exigir-se o sacrifício do direito ameaçado, a pena poderá ser 
+reduzida de um a dois terços. 
+
+www.g7juridico.com.br
+Conceito
+●Dois ou mais bens jurídicos em perigo. A preservação de um exige o sacrifício de outro;
+●Agente não cria a ameaça: ele pode escolher, adotando critérios de proporcionalidade/ 
+razoabilidade, qual dos bens jurídicos será sacrificado;
+●“Quod non est licitum necessitas facit licitum” – fundamento ético-social: não se pode exigir 
+do sujeito renúncias heroicas. Sentido humanitário do Direito. 
+
+www.g7juridico.com.br
+Natureza jurídica
+❖ É direito ou faculdade? Posições:
+➔1ª posição: estado de necessidade é uma faculdade, cabendo ao indivíduo optar ou não 
+pelo sacrifício do direito ameaçado;
+➔2ª posição: estado de necessidade é um direito exercido contra o Estado. → De acordo 
+com essa posição, o Estado, por não estar presente na situação de perigo, deve 
+reconhecer a existência do estado de necessidade;
+❖ Modernamente, o estado de necessidade é tido como faculdade e direito. As duas posições 
+se completam.
+
+www.g7juridico.com.br
+Teorias
+➢A teoria diferenciadora – CP Alemão (StGB): Ponderação entre os valores dos bens e 
+deveres em conflito:
+➔Exclusão da ilicitude: o bem sacrificado é de menor valor (Estado de necessidade 
+justificante - art. 34 da StGB);
+➔Exclusão da culpabilidade: o bem sacrificado é de valor igual ou maior que o 
+preservado (Estado de necessidade exculpante = modalidade de inexigibilidade de conduta 
+diversa - art. 35 da StGB);
+❖ A teoria diferenciadora foi adotada pelo Código Penal Militar (artigos 39 e 43).
+
+www.g7juridico.com.br
+Teorias
+➢A teoria unitária – CP Brasileiro:
+➔Sacrifício razoável (bem sacrificado é de igual ou menor valor): exclusão da ilicitude;
+➔Sacrifício não razoável (bem sacrificado é de maior valor): causa de diminuição de pena – 
+art. 24, § 2º do CP.
+
+www.g7juridico.com.br
+
+www.g7juridico.com.br
+Requisitos legais (cumulativos)
+➢Situação de necessidade + fato necessitado (art. 24, caput e § 1º do CP):
+●
+Situação de necessidade é aquela situação que caracteriza o estado de necessidade. Fato 
+necessitado é o fato típico praticado em estado de necessidade;
+➢Situação de perigo atual:
+●
+Perigo: análise “ex ante” (do dano) e objetiva (critério do homem médio);
+●
+Fonte do perigo pode ser a natureza, animal ou conduta humana involuntária. Estado de 
+necessidade defensivo (produtor da fonte do perigo é o titular do bem sacrificado) x estado 
+de necessidade agressivo (produtor da fonte de perigo não é titular do bem sacrificado);
+
+www.g7juridico.com.br
+Requisitos legais (cumulativos)
+❖ATENÇÃO: no estado de necessidade agressivo, o autor do fato necessitado, embora não 
+seja responsável pelo perigo, deve indenizar o dano suportado pelo terceiro (CC, art. 929), 
+reservando-lhe, porém, ação regressiva contra o causador do perigo. 
+●Atual: Lei não fala “iminente”:
+❏1ª posição: só cabe se o perigo for concreto e imediato;
+❏2ª posição: ressalta que o perigo iminente é algo distante, improvável.
+
+www.g7juridico.com.br
+Requisitos legais (cumulativos)
+➢Ameaça a direito próprio ou alheio (3º)
+•
+No estado de necessidade de terceiro, exige-se relação de parentesco ou de afinidade 
+entre o agente e o titular do bem? 
+✓Não. O estado de necessidade de terceiro se baseia no princípio da solidariedade humana.
+
+www.g7juridico.com.br
+Requisitos legais (cumulativos)
+⮚Situação de perigo não causada voluntariamente: quem cria o perigo voluntariamente 
+não pode invocar estado de necessidade (haveria contradição com o art. 13, par. 2º, “c”, do 
+CP – posição de garantidor);
+•
+E a conduta culposa que causa o perigo? É causação voluntária? (ex. falha de 
+engenheiro na obra):
+✓
+1ª posição: só a dolosa (art. 24 do CP – “que não provocou por sua vontade” – vontade 
+como sinônimo de dolo);
+✓
+2ª posição: dolosa ou culposa (vontade de realizar a ação que deu causa ao perigo, 
+independentemente da vontade estar dirigida a um resultado danoso).
+
+www.g7juridico.com.br
+Requisitos legais (cumulativos)
+➢Inexistência do dever legal de enfrentar o perigo (ex.: policial, bombeiro). Mesmo quanto 
+a estes, não é exigível sacrifício que implique em grave dano a si próprio;
+•
+Necessário interpretar o art. 24 do CP, em sintonia com o art. 13, § 2º, CP . O dever legal 
+abrange qualquer dos deveres do art. 13, § 2º, CP, notadamente, o dever contratual;
+➢Inevitabilidade do comportamento lesivo: verifica-se se o perigo pode ser afastado de 
+forma menos lesiva, ou seja, se há outra alternativa (commudus discessus). Critério do 
+homem médio. Ex: ferir e não matar;
+
+www.g7juridico.com.br
+Requisitos legais (cumulativos)
+➢Razoabilidade do sacrifício (ponderação de bens jurídicos). 
+Legitimidade do bem jurídico: bem jurídico legítimo é aquele bem reconhecido pelo 
+ordenamento jurídico. Ex.: o preso não pode matar o carcereiro alegando direito à liberdade;
+➢Conhecimento da situação de fato justificante (elemento subjetivo) = intenção de salvar 
+um bem jurídico e não a de produzir um dano (art. 24 do CP – “para salvar de perigo atual”). 
+Funcionalismo: aponta que basta o conhecimento da situação justificante, 
+independentemente de pretensão subjetiva de salvamento;
+
+www.g7juridico.com.br
+Requisitos legais (cumulativos)
+•
+Estado de necessidade putativo: erro sobre elementos da base de fato da causa de 
+justificação ou sobre a existência ou limites dela → descriminante putativa por erro de 
+tipo ou por erro de proibição.
+
+www.g7juridico.com.br
+Estado de necessidade recíproco e comunicabilidade
+•
+Estado de necessidade recíproco:
+✓
+Exemplo típico - tábua de salvação: Dois náufragos estão agarrados a uma única tábua 
+que impede o afogamento e a morte deles;
+✓
+Neste caso, o Estado não se intromete;
+•
+Comunicabilidade do estado de necessidade: 
+✓
+O estado de necessidade tem natureza objetiva, logo, na hipótese de concurso de 
+pessoas, ele se comunica a todos os envolvidos.
+
+www.g7juridico.com.br
+Causa de diminuição de pena
+●
+Não é razoável exigir-se o sacrifício do direito ameaçado (porque ele é de maior ou 
+igual valor que o sacrificado): estado de necessidade = causa de exclusão da ilicitude;
+●
+É razoável exigir-se o sacrifício do direito ameaçado (porque ele é de menor valor que 
+o sacrificado): não se exclui a ilicitude;
+●
+Neste segundo caso, há causa de diminuição de pena (art. 24, § 2º do CP).
+
+www.g7juridico.com.br
+LEGÍTIMA DEFESA
+
+www.g7juridico.com.br
+Conceito e natureza jurídica
+Art. 25. Entende-se em legítima defesa quem, usando moderadamente dos meios 
+necessários, repele injusta agressão, atual ou iminente, a direito seu ou de outrem.
+Parágrafo único. Observados os requisitos previstos no caput deste artigo, considera-
+se também em  legítima defesa o agente de segurança pública que repele agressão ou 
+risco de agressão a vítima mantida refém durante a prática de crimes. 
+•
+Legítima defesa comum x legítima defesa específica;
+•
+É  um direito de defesa do sujeito baseado na conservação da existência (fundamento).
+
+www.g7juridico.com.br
+Requisitos legais (cumulativos)
+➢ Agressão injusta atual ou iminente: conduta humana dolosa, culposa e até omissiva, 
+mas sempre injusta (por isso não existe LD real contra LD real);
+❖E atos reflexos ou de animais?
+Pode haver estado de necessidade, mas não LD 🡪 não convive com outras justificativas 
+reais (ex. não há LD contra furto famélico);
+•
+Nesse sentido, veja a seguinte assertiva da prova preambular do MP/PR/2012: A proteção 
+contra lesões corporais produzidas em situação de ataque epiléptico não pode ser 
+justificada pela legítima defesa, mas pode ser justificada pelo estado de necessidade.
+
+www.g7juridico.com.br
+Requisitos legais (cumulativos)
+✔Pode haver agressão injusta praticada por sujeito não culpável? Sim, mas...
+De acordo com a lição de Cleber Masson, “há posições em sentido contrário. É o caso de 
+Nelson Hungria, que equiparava os inimputáveis aos seres irracionais. A defesa contra o 
+ataque deles originado, consequentemente, não caracterizava legitima defesa, mas estado 
+de necessidade”.
+
+www.g7juridico.com.br
+Requisitos legais (cumulativos)
+●
+Atual ou iminente: acontecendo ou em vias de;
+✔Conteúdo do termo iminente: 1) Atos preparatórios; 2) atos de execução; 3) fase final dos 
+atos de preparação;
+➢Direito do agredido ou de terceiro atacado ou ameaçado de dano pela agressão: e se 
+o bem jurídico for disponível, cabe LD de terceiro para salvá-lo? E se o bem jurídico for 
+coletivo, cabe LD de terceiro? E se o bem for público (patrimônio do Estado), cabe LD de 
+terceiro?
+
+www.g7juridico.com.br
+Requisitos legais (cumulativos)
+➢Repulsa com os meios necessários (obs.: não se exige o commodus discessus, pois se 
+repele uma agressão). Ex: não é necessário abater a tiros o autor de agressões verbais. 
+Meio necessário é o meio disponível e eficaz para repelir a agressão;
+❖ Nesse sentido, veja a assertiva cobrada na prova preambular do MPMG de 2021: “Como 
+regra geral, considera-se que na legítima defesa não é exigível a fuga do agredido, pois o 
+direito não deve ceder ao ilícito”.
+➢Moderação na repulsa – meios proporcionais usados de forma desarrozoada afastam a 
+LD. Critério: até fazer cessar a agressão. Não se pode migrar da posição de defesa para a 
+de ataque;
+
+www.g7juridico.com.br
+Requisitos legais (cumulativos)
+⮚Conhecimento da situação de fato justificante (“Animus defendendi”?) – finalismo.
+✓Legítima defesa imprudente? Ex. e possíveis conclusões: 
+1. Agressor com arma e defendente atira sem querer; 
+2. Está limpando arma e atira sem querer atingindo ladrão que não sabia que estava lá; 
+3. Quer matar o marido que trai e o confunde com o ladrão, que morre. 
+
+www.g7juridico.com.br
+Conhecimento da situação de fato justificante
+●Legítima Defesa Real x Legítima Defesa Real – impossibilidade da “LD Real Recíproca”, 
+salvo na hipótese da chamada “legítima defesa sucessiva” (excesso do agressor);
+●Legítima Defesa Putativa recíproca – possível;
+●Legítima Defesa Real x Legítima Defesa Putativa – possível. Ex.: “A” defende-se de 
+agressão de “B”, o qual imaginara estar em LD (mas não estava);
+●Teoria limitada da culpabilidade: descriminante putativa por erro de tipo (art. 20, par. 1º, 
+CP). Descriminante putativa por erro de proibição tem mesmo efeito do erro de proibição (art. 
+21 do CP). LD Subjetiva (erro escusável ou invencível).
+
+www.g7juridico.com.br
+Espécies
+•
+Quanto à forma de reação: 
+a) Agressiva ou ativa: é aquela em que a reação contra a agressão injusta constitui um 
+fato previsto em lei como infração penal. 
+b) Defensiva ou passiva: é aquela em que o indivíduo se limita a conter a agressão 
+injusta, sem praticar um fato definido como crime ou contravenção penal. Ex. se limitar a 
+imobilizar o agressor.
+
+www.g7juridico.com.br
+Espécies
+• Quanto à titularidade do bem jurídico protegido 
+a) Própria: o indivíduo defende um bem jurídico da sua titularidade.;
+b) De terceiro: o indivíduo defende um bem jurídico pertencente a terceira pessoa. A 
+legítima defesa de terceiro se fundamenta no princípio da solidariedade humana. 
+
+www.g7juridico.com.br
+ Legítima defesa e vingança: em um primeiro momento, parece que legítima defesa e 
+vingança são incompatíveis entre si, pois o agente não tem vontade de se defender, mas de 
+se vingar (ausência do elemento subjetivo). No entanto, nada impede que o agente aproveite 
+um contexto de legítima defesa para se vingar de alguém. Nesse caso, se todos os requisitos 
+objetivos e subjetivos da legítima defesa estiverem presentes, a vingança não excluirá essa 
+excludente da ilicitude. 
+ Legítima defesa e desafio: não existe legítima defesa. Os contendores respondem cada 
+um pelo crime que praticou. 
+
+www.g7juridico.com.br
+Legítima Defesa
+Estado de Necessidade
+Repulsa contra um ataque (agressão atual) 
+ou ameaça de lesão (agressão iminente) a 
+um bem jurídico
+Perigo atual
+Conflito entre bens jurídicos
+Bem jurídico sofre agressão
+Bem jurídico exposto a perigo
+Perigo advindo de agressão humana
+Perigo advindo da conduta humana 
+involuntária, força da natureza ou ataque de 
+irracional
+Repulsa é necessariamente contra o 
+agressor
+Conduta pode atingir bem jurídico afeto a 3º 
+inocente (EN agressivo)
+
+www.g7juridico.com.br
+Ofendículos
+●São aparatos para defender bem jurídico de ataque ou ameaça;
+1ª posição: Legítima Defesa;
+2ª posição: Exercício regular do direito;
+3ª posição: A instalação de ofendículos é exercício regular do direito de autoproteção, mas 
+quando reagem a ataques esperados constitui uma legítima defesa preordenada (“defesa 
+predisposta”);
+
+www.g7juridico.com.br
+Ofendículos
+●
+Posição da LD é mais utilizada pela Jurisprudência: só será reconhecida quando houver os 
+requisitos legais (em especial a moderação);
+●
+Na prática: exige-se que os ofendículos sejam visíveis, percebidos com facilidade (vidros 
+no muro, cerca, lanças) para se reconhecer a LD;
+●
+Se forem ocultas (ex.: armadilhas predispostas) e atingirem inocentes, não se configura 
+excludente. 
+
+www.g7juridico.com.br
+                                                   marcio.friggi
+ 

@@ -1,0 +1,2236 @@
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+DISCIPLINAS COMPLEMENTARES 
+ROBERTO BALDACCI  
+DIREITO FINANCEIRO 
+AULA 1 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+ 
+Sumário 
+1. CONCEITO E DELIMITAÇÃO 
+2. ATIVIDADE FINANCEIRA DO ESTADO 
+3. DIREITO FINANCEIRO × DIREITO TRIBUTÁRIO 
+4. COMPETÊNCIA LEGISLATIVA 
+5. FONTES DO DIREITO FINANCEIRO 
+6. MEDIDA PROVISÓRIA EM MATÉRIA FINANCEIRA 
+7. REGIME JURÍDICO DO DIREITO FINANCEIRO 
+7.1 USO DE MASC NO DIREITO FINANCEIRO 
+8. PRINCÍPIOS GERAIS APLICÁVEIS 
+9.1 FEDERALISMO FINANCEIRO: AUTONOMIA × VINCULAÇÃO 
+(2) LIMITES FISCAIS E RESPONSABILIDADE 
+(3) SISTEMA ORÇAMENTÁRIO NACIONAL 
+(4) CONTROLE EXTERNO E PADRÕES NACIONAIS 
+
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+(5) TRANSFERÊNCIAS INTERGOVERNAMENTAIS 
+(6) CONDICIONANTES PARA OPERAÇÕES DE CRÉDITO 
+(7) INTERVENÇÃO COMO MECANISMO EXTREMO 
+9.2 POLÍTICAS NACIONAIS E VINCULAÇÃO ORÇAMENTÁRIA 
+(2) EDUCAÇÃO 
+(3) SEGURIDADE SOCIAL 
+(4) ASSISTÊNCIA SOCIAL 
+(5) PISO NACIONAL DO MAGISTÉRIO 
+(6) SEGURANÇA PÚBLICA (COORDENAÇÃO NACIONAL) 
+(7) POLÍTICAS AMBIENTAIS 
+(8) REGIME FISCAL E RESPONSABILIDADE 
+10. JURISPRUDÊNCIA ESTRUTURANTE — ORÇAMENTO SECRETO (RP9) 
+10.2 CONTROLE CONSTITUCIONAL — ADPF 854 E CONEXAS 
+(3) PRINCÍPIO DA TRANSPARÊNCIA 
+(4) PRINCÍPIO REPUBLICANO 
+(5) SEPARAÇÃO DE PODERES 
+(6) DEVIDO PROCESSO ORÇAMENTÁRIO 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+ 
+1. CONCEITO E DELIMITAÇÃO 
+ 
+• Conceito técnico -  Ramo do Direito Público que disciplina a atividade financeira do Estado, 
+compreendida como o conjunto de atos voltados à: 
+obtenção de recursos (receita) 
+gestão e planejamento (orçamento) 
+aplicação de recursos (despesa) 
+captação via endividamento (crédito público) 
+ 
+Cada tipo de ato, são atos administrativos propriamente ditos. Portanto, inseridos nos 
+elementos constitutivos, que são os pressupostos de validade, competência, finalidade, forma, 
+motivo, objeto, e também alguns dos atributos próprios desses atos, principalmente no aspecto 
+da autoexecutoriedade e também no aspecto mais importante das presunções que são 
+franqueadas aos atos administrativos: presunção de veracidade e presunção de legitimidade 
+para o direito financeiro, os elementos regulamentadores da formulação, gestão e extinção de 
+atos administrativos, tanto por manifestação da própria administração como também por 
+manifestação do Poder Judiciário. 
+ 
+• Objeto 
+Regulação jurídica da: 
+captação 
+gestão 
+alocação 
+de recursos públicos 
+ 
+Todas essas atividades estarão submetidas a um procedimento. Então, o direito 
+financeiro possui dois lados ou aspectos. O lado substantivo, que vai definir, vai dar conceitos e 
+promover classificações dos elementos próprios do direito financeiro, mas também tem um lado 
+adjetivo ou procedimental, criando processos e procedimentos para a realização das receitas e 
+das despesas. 
+ 
+Ponto de prova: Direito Financeiro ≠ apenas arrecadação 
+
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+→ abrange todo o ciclo ﬁnanceiro estatal 
+2. ATIVIDADE FINANCEIRA DO ESTADO 
+ 
+• Estrutura nuclear 
+A atividade financeira se organiza em quatro eixos: 
+Receita pública 
+Despesa pública 
+Orçamento público 
+Crédito público 
+ 
+Interpretação sistêmica 
+O direito financeiro é um sistema. Portanto, é uma matéria que possui os quatro 
+elementos, todos eles envolvidos entre si em um sistema jurídico normativo. 
+ 
+Esses elementos são interdependentes: 
+receita condiciona despesa 
+orçamento organiza ambos 
+crédito atua como mecanismo complementar 
+ 
+3. DIREITO FINANCEIRO × DIREITO TRIBUTÁRIO 
+ 
+• Critério material 
+Síntese técnica 
+ 
+Tributo ⊂ Receita ⊂ Direito Financeiro 
+ 
+Ponto crítico de prova 
+Direito Financeiro → perspecƟva macro (gestão) 
+Direito Tributário → perspecƟva micro (relação jurídica) 
+ 
+Quadro comparativo 
+Objeto: DF = atividade financeira global | DT = tributos 
+Abrangência: DF = receita, despesa, orçamento e crédito | DT = espécie de receita 
+
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+Foco: DF = gestão de recursos | DT = relação jurídico-tributária 
+ 
+LEITURA OBRIGATÓRIA — PARTE GERAL 
+ 
+BASE CONSTITUCIONAL E LEGAL 
+JURISPRUDÊNCIA / SÚMULAS 
+• CF, arts. 24, I e II; 163; 165; 167, III. 
+Art. 24. Compete à União, aos Estados e ao Distrito Federal legislar concorrentemente sobre: 
+I - direito tributário, financeiro, penitenciário, econômico e urbanístico; (Vide Lei nº 13.874, de 
+2019) 
+II - orçamento; 
+ 
+Art. 163. Lei complementar disporá sobre: 
+  
+I - finanças públicas; 
+  
+II - dívida pública externa e interna, incluída a das autarquias, fundações e demais entidades 
+controladas pelo Poder Público; 
+  
+III - concessão de garantias pelas entidades públicas; 
+  
+IV - emissão e resgate de títulos da dívida pública; 
+  
+V - fiscalização financeira da administração pública direta e indireta; (Redação dada pela Emenda 
+Constitucional nº 40, de 2003) 
+  
+VI - operações de câmbio realizadas por órgãos e entidades da União, dos Estados, do Distrito 
+Federal e dos Municípios; 
+  
+VII - compatibilização das funções das instituições oficiais de crédito da União, resguardadas as 
+características e condições operacionais plenas das voltadas ao desenvolvimento regional. 
+  
+
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+VIII - sustentabilidade da dívida, especificando: (Incluído pela Emenda Constitucional nº 109, de 
+2021) 
+  
+a) indicadores de sua apuração; (Incluído pela Emenda Constitucional nº 109, de 2021) 
+  
+b) níveis de compatibilidade dos resultados fiscais com a trajetória da dívida; (Incluído pela 
+Emenda Constitucional nº 109, de 2021) 
+  
+c) trajetória de convergência do montante da dívida com os limites definidos em legislação; 
+(Incluído pela Emenda Constitucional nº 109, de 2021) 
+  
+d) medidas de ajuste, suspensões e vedações; (Incluído pela Emenda Constitucional nº 109, de 
+2021) 
+  
+e) planejamento de alienação de ativos com vistas à redução do montante da dívida. (Incluído 
+pela Emenda Constitucional nº 109, de 2021) 
+  
+IX - condições e limites para concessão, ampliação ou prorrogação de incentivo ou benefício de 
+natureza tributária. (Incluído pela Emenda Constitucional nº 135, de 2024) 
+  
+Parágrafo único. A lei complementar de que trata o inciso VIII do caput deste artigo pode 
+autorizar a aplicação das vedações previstas no art. 167-A desta Constituição. (Incluído pela 
+Emenda Constitucional nº 109, de 2021) 
+ 
+Art. 167. São vedados: 
+(...)  
+III - a realização de operações de créditos que excedam o montante das despesas de capital, 
+ressalvadas as autorizadas mediante créditos suplementares ou especiais com finalidade 
+precisa, aprovados pelo Poder Legislativo por maioria absoluta; (Vide Emenda constitucional nº 
+106, de 2020)  
+(...) 
+ 
+• Lei nº 4.320/1964, arts. 1º, 2º, 35 e 58 a 65. 
+
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+ 
+Art. 1º Esta lei estatui normas gerais de direito financeiro para elaboração e contrôle dos 
+orçamentos e balanços da União, dos Estados, dos Municípios e do Distrito Federal, de acôrdo 
+com o disposto no art. 5º, inciso XV, letra b, da Constituição Federal. 
+ 
+Art. 2° A Lei do Orçamento conterá a discriminação da receita e despesa de forma a 
+evidenciar a política econômica financeira e o programa de trabalho do Govêrno, obedecidos os 
+princípios de unidade universalidade e anualidade. 
+§ 1° Integrarão a Lei de Orçamento: 
+I - Sumário geral da receita por fontes e da despesa por funções do Govêrno; 
+II - Quadro demonstrativo da Receita e Despesa segundo as Categorias Econômicas, na 
+forma do Anexo nº 1; 
+III - Quadro discriminativo da receita por fontes e respectiva legislação; 
+IV - Quadro das dotações por órgãos do Govêrno e da Administração. 
+§ 2º Acompanharão a Lei de Orçamento: 
+I - Quadros demonstrativos da receita e planos de aplicação dos fundos especiais; 
+II - Quadros demonstrativos da despesa, na forma dos Anexos nºs 6 a 9; 
+III - Quadro demonstrativo do programa anual de trabalho do Govêrno, em têrmos de 
+realização de obras e de prestação de serviços. 
+ 
+Art. 35. Pertencem ao exercício financeiro: 
+I - as receitas nêle arrecadadas; 
+II - as despesas nêle legalmente empenhadas. 
+ 
+Art. 58. O empenho de despesa é o ato emanado de autoridade competente que cria para o 
+Estado obrigação de pagamento pendente ou não de implemento de condição.       
+ 
+Art. 65. O pagamento da despesa será efetuado por tesouraria ou pagadoria regularmente 
+instituídas por estabelecimentos bancários credenciados e, em casos excepcionais, por meio de 
+adiantamento. 
+ 
+• LRF, art. 1º, §1º. 
+
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+Art. 1o Esta Lei Complementar estabelece normas de finanças públicas voltadas para a 
+responsabilidade na gestão fiscal, com amparo no Capítulo II do Título VI da Constituição. 
+§ 1o A responsabilidade na gestão fiscal pressupõe a ação planejada e transparente, em 
+que se previnem riscos e corrigem desvios capazes de afetar o equilíbrio das contas públicas, 
+mediante o cumprimento de metas de resultados entre receitas e despesas e a obediência a 
+limites e condições no que tange a renúncia de receita, geração de despesas com pessoal, da 
+seguridade social e outras, dívidas consolidada e mobiliária, operações de crédito, inclusive por 
+antecipação de receita, concessão de garantia e inscrição em Restos a Pagar. 
+(...) 
+• CF, arts. 145 a 156: sistema tributário como parcela da receita pública. 
+ 
+Art. 145. A União, os Estados, o Distrito Federal e os Municípios poderão instituir os seguintes 
+tributos: 
+I - impostos; 
+II - taxas, em razão do exercício do poder de polícia ou pela utilização, efetiva ou potencial, de 
+serviços públicos específicos e divisíveis, prestados ao contribuinte ou postos a sua disposição; 
+III - contribuição de melhoria, decorrente de obras públicas. 
+§ 1º Sempre que possível, os impostos terão caráter pessoal e serão graduados segundo a 
+capacidade econômica do contribuinte, facultado à administração tributária, especialmente 
+para conferir efetividade a esses objetivos, identificar, respeitados os direitos individuais e nos 
+termos da lei, o patrimônio, os rendimentos e as atividades econômicas do contribuinte. 
+§ 2º As taxas não poderão ter base de cálculo própria de impostos. 
+§ 3º O Sistema Tributário Nacional deve observar os princípios da simplicidade, da transparência, 
+da justiça tributária, da cooperação e da defesa do meio ambiente. (Incluído pela Emenda 
+Constitucional nº 132, de 2023) 
+§ 4º As alterações na legislação tributária buscarão atenuar efeitos regressivos. (Incluído pela 
+Emenda Constitucional nº 132, de 2023) 
+ 
+Art. 156. Compete aos Municípios instituir impostos sobre: 
+I - propriedade predial e territorial urbana; 
+II - transmissão "inter vivos", a qualquer título, por ato oneroso, de bens imóveis, por natureza 
+ou acessão física, e de direitos reais sobre imóveis, exceto os de garantia, bem como cessão de 
+direitos a sua aquisição; 
+
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+III - serviços de qualquer natureza, não compreendidos no art. 155, II, definidos em lei 
+complementar. (Redação dada pela Emenda Constitucional nº 3, de 1993) (Vide Emenda 
+Constitucional nº 132, de 2023) Vigência 
+§ 1º Sem prejuízo da progressividade no tempo a que se refere o art. 182, § 4º, inciso II, o 
+imposto previsto no inciso I poderá: (Redação dada pela Emenda Constitucional nº 29, de 2000) 
+I - ser progressivo em razão do valor do imóvel; e (Incluído pela Emenda Constitucional nº 29, 
+de 2000) 
+II - ter alíquotas diferentes de acordo com a localização e o uso do imóvel. (Incluído pela Emenda 
+Constitucional nº 29, de 2000) 
+III - ter sua base de cálculo atualizada pelo Poder Executivo, conforme critérios estabelecidos 
+em lei municipal. (Incluído pela Emenda Constitucional nº 132, de 2023) 
+§ 1º-A O imposto previsto no inciso I do caput deste artigo não incide sobre templos de qualquer 
+culto, ainda que as entidades abrangidas pela imunidade de que trata a alínea b do inciso VI do 
+caput do art. 150 desta Constituição sejam apenas locatárias do bem imóvel. (Incluído pela 
+Emenda Constitucional nº 116, de 2022) 
+§ 2º O imposto previsto no inciso II: 
+I - não incide sobre a transmissão de bens ou direitos incorporados ao patrimônio de pessoa 
+jurídica em realização de capital, nem sobre a transmissão de bens ou direitos decorrente de 
+fusão, incorporação, cisão ou extinção de pessoa jurídica, salvo se, nesses casos, a atividade 
+preponderante do adquirente for a compra e venda desses bens ou direitos, locação de bens 
+imóveis ou arrendamento mercantil; 
+II - compete ao Município da situação do bem. 
+§ 3º Em relação ao imposto previsto no inciso III do caput deste artigo, cabe à lei complementar: 
+(Redação dada pela Emenda Constitucional nº 37, de 2002) (Vide Emenda Constitucional nº 132, 
+de 2023) Vigência 
+I - fixar as suas alíquotas máximas e mínimas; (Redação dada pela Emenda Constitucional nº 37, 
+de 2002) 
+II - excluir da sua incidência exportações de serviços para o exterior. (Incluído pela Emenda 
+Constitucional nº 3, de 1993) 
+III - regular a forma e as condições como isenções, incentivos e benefícios fiscais serão 
+concedidos e revogados. (Incluído pela Emenda Constitucional nº 3, de 1993) 
+ 
+• ADI 4.048/STF — controle dos requisitos do crédito extraordinário. 
+
+ 
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+ADI 4048 MC 
+Órgão julgador: Tribunal Pleno 
+Relator(a): Mín. Gilmar Mendes 
+Julgamento: 14/05/2008 
+Publicação: 22/08/2008 
+Ementa 
+EMENTA: MEDIDA CAUTELAR EM AÇÃO DIRETA DE INCONSTITUCIONALIDADE. MEDIDA 
+PROVISÓRIA N° 405, DE 18.12.2007. ABERTURA DE CRÉDITO EXTRAORDINÁRIO. LIMITES 
+CONSTITUCIONAIS À ATIVIDADE LEGISLATIVA EXCEPCIONAL DO PODER EXECUTIVO NA EDIÇÃO 
+DE MEDIDAS PROVISÓRIAS. I. MEDIDA PROVISÓRIA E SUA CONVERSÃO EM LEI. Conversão da 
+medida provisória na Lei nº 11.658/2008, sem alteração substancial. Aditamento ao pedido 
+inicial. Inexistência de obstáculos processuais ao prosseguimento do julgamento. A lei de 
+conversão não convalida os vínculos existentes na medida provisória. Precedentes. II. CONTROLE 
+ABSTRATO DE CONSTITUCIONALIDADE DE NORMAS ORÇAMENTÁRIAS. REVISÃO DE 
+JURISPRUDÊNCIA. O Supremo Tribunal Federal deve exercer sua função precípua de fiscalização 
+da constitucionalidade das leis e dos atos normativos quando houver um tema ou uma 
+controvérsia constitucional suscitada em abstrato, independentemente do caráter geral ou 
+específico, concreto ou abstrato de seu objeto. Possibilidade de submissão das normas 
+orçamentárias ao controle abstrato de constitucionalidade. III. LIMITES CONSTITUCIONAIS À 
+ATIVIDADE LEGISLATIVA EXCEPCIONAL DO PODER EXECUTIVO NA EDIÇÃO DE MEDIDAS 
+PROVISÓRIAS PARA ABERTURA DE CRÉDITO EXTRAORDINÁRIO. Interpretação do art. 167, § 3º 
+c/co art. 62, § 1º, inciso I, alínea “d”, da Constituição. Além dos requisitos de relevância e 
+urgência (art. 62), a Constituição exige que a abertura do crédito extraordinário seja feita apenas 
+para atender a despesas imprevisíveis e urgentes. Ao contrário do que ocorre em relação aos 
+requisitos de relevância e urgência (art. 62), que se submetem a uma ampla margem de 
+discricionariedade por parte do Presidente da República, os requisitos de imprevisibilidade e 
+urgência (art. 167, § 3º) recebem densificação normativa da Constituição. Os conteúdos 
+semânticos das expressões "guerra", "comoção interna" e "calamidade pública" são vetores 
+específicos para a interpretação/aplicação do art. 167, § 3º c/co art. 62, § 1º, inciso I, alínea “d”, 
+da Constituição. "Guerra", "comoção interna" e "calamidade pública" são conceitos que 
+representam realidades ou situações fáticas de extrema gravidade e consequências 
+imprevisíveis para a ordem pública e a paz social, e que dessa forma requerem, com a devida 
+urgência, a adoção de medidas singulares e extraordinárias. A leitura atenta e a análise 
+
+ 
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+interpretativa do texto e a exposição dos motivos da MP n° 405/2007 demonstram que os 
+créditos abertos são destinados a provar despesas correntes, que não estão comprometidos 
+pela imprevisibilidade ou pela urgência. A edição da MP nº 405/2007 configurou uma patente 
+desvirtuamento das cláusulas constitucionais que permite a edição de medidas provisórias para 
+a abertura de créditos extraordinários. 4. MEDIDA CAUTELAR DEFERIDA.Suspensão da vigência 
+da Lei n° 11.658/2008, desde sua publicação, ocorrida em 22 de abril de 2008. 
+Observação 
+- Acórdãos citados: ADPF 63, ADI 162, ADI 283, ADI 647, ADI 767, ADI 842, ADI 1247 , ADI 1496, 
+ADI 1687, ADI 1753, ADI 2100, ADI 2213 MC, ADI 2535, ADI 2925, ADI 3090 MC, ADI 3100 MC, 
+ADI 3487, ADI 3709, ADI 3712, ADI 3964 MC, ADI 4041, ADI 4050, RE 217162, RE 239286; RTJ 
+19/127, RTJ 37/165, RTJ 55/744, RTJ 87/758, RTJ 89/367, RTJ 102/671, RTJ 145/101, RTJ 
+146/461, RTJ 146/707, RTJ 164/506, RTJ 165/173, RTJ 165/174, RTJ 190/140; RDA 219/323. - 
+Legislação estrangeira referida: artigo 282.4, na redação dada pela Revisão N° 4/1997 da 
+Constituição Portuguesa; artigo 164 da Constituição Espanhola; artigo 136 da constituição 
+italiana. Número de páginas: 138 Análise: 11/07/2008, CEL. Revisão: 11/11/2008, CEL. 
+Indexação 
+FUNDAÇÃO COMPLEMENTAR, MIN. CELSO DE MELLO: ADMISSIBILIDADE, CONTROLE 
+ABSTRATO, CONSTITUCIONALIDADE, MATÉRIA, CARÁTER ORÇAMENTÁRIO. AUSÊNCIA, 
+PRESCRIÇÃO, ADI , DECORRÊNCIA, PERMANÊNCIA, VÍCIO, MEDIDA PROVISÓRIA, CONVERSÃO, 
+LEI, IMPOSSIBILIDADE, PODER LEGISLATIVO, CONVALIDAÇÃO, ATO INCONSTITUCIONAL. 
+POSSIBILIDADE 
+ 
+• Sem súmula específica do STF/STJ para o conceito geral do ramo. 
+ 
+4. COMPETÊNCIA LEGISLATIVA 
+ 
+• Previsão constitucional 
+CF, art. 24, I e II: competência concorrente em direito financeiro e orçamento. 
+ 
+• Regime 
+União → normas gerais nacionais 
+Estados/DF → suplementação 
+
+ 
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+Municípios → não integram o art. 24, mas suplementam no interesse local (art. 30, I e II) e 
+elaboram orçamento próprio. 
+ 
+quem pode legislar sobre direito financeiro? Todos. Porém, qual é a natureza constitucional? 
+Concorrente. 
+ 
+• Atualização relevante 
+O art. 163 da CF ganhou densidade recente: responsabilidade fiscal, sustentabilidade da dívida, 
+regime fiscal e limites/condições para benefícios fiscais. 
+ 
+Ponto de prova 
+✔ Município não edita normas gerais nacionais 
+✔ Pode suplementar e exercer autonomia financeira local 
+ 
+LEITURA OBRIGATÓRIA — COMPETÊNCIA LEGISLATIVA 
+ 
+BASE CONSTITUCIONAL E LEGAL 
+JURISPRUDÊNCIA / SÚMULAS 
+• CF, art. 24, I e II e §§1º a 4º. 
+Art. 24. Compete à União, aos Estados e ao Distrito Federal legislar concorrentemente sobre: 
+I - direito tributário, financeiro, penitenciário, econômico e urbanístico; (Vide Lei nº 13.874, de 
+2019) 
+II - orçamento; 
+(...) 
+§ 1º No âmbito da legislação concorrente, a competência da União limitar-se-á a estabelecer 
+normas gerais. (Vide Lei nº 13.874, de 2019) 
+(...) 
+§ 4º A superveniência de lei federal sobre normas gerais suspende a eficácia da lei estadual, no 
+que lhe for contrário. (Vide Lei nº 13.874, de 2019) 
+ 
+• CF, art. 30, I e II: interesse local e suplementação municipal. 
+Art. 30. Compete aos Municípios: 
+I - legislar sobre assuntos de interesse local; 
+
+ 
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+II - suplementar a legislação federal e a estadual no que couber;  
+(...) 
+ 
+• CF, art. 163: normas gerais de finanças públicas. 
+ 
+• CF, art. 165, §9º: normas gerais orçamentárias. 
+Art. 165. Leis de iniciativa do Poder Executivo estabelecerão: 
+(...) 
+§ 9º Cabe à lei complementar: 
+I - dispor sobre o exercício financeiro, a vigência, os prazos, a elaboração e a organização do 
+plano plurianual, da lei de diretrizes orçamentárias e da lei orçamentária anual; 
+II - estabelecer normas de gestão financeira e patrimonial da administração direta e indireta 
+bem como condições para a instituição e funcionamento de fundos. 
+III - dispor sobre critérios para a execução equitativa, além de procedimentos que serão 
+adotados quando houver impedimentos legais e técnicos, cumprimento de restos a pagar e 
+limitação das programações de caráter obrigatório, para a realização do disposto nos §§ 11 e 12 
+do art. 166. (Redação dada pela Emenda Constitucional nº 100, de 2019) (Produção de efeito) 
+(Vide ADI 7697) 
+(...) 
+ 
+• ADI 2.238/STF — LRF como norma nacional vinculante. 
+Ementa: AÇÃO DIRETA DE INCONSTITUCIONALIDADE. LEI COMPLEMENTAR 101/2000. LEI DE 
+RESPONSABILIDADE FISCAL (LRF). IMPUGNAÇÃO PRINCIPAL COM BASE NO PRINCÍPIO 
+FEDERATIVO (artigos 4º, § 2º, II, parte final, e § 4º; 11, parágrafo único; 14, inciso II; 17, §§ 1º a 
+7º; 24; 35, 51 e 60 da LRF). IMPUGNACÃO PRINCIPAL COM BASE NOS PRINCÍPIOS FEDERATIVO 
+E DA SEPARAÇÃO DE PODERES (artigos 9, § 3º; 20; 56, caput e § 2º; 57; 59, caput e § 1º, IV, da 
+LRF). IMPUGNAÇÃO PRINCIPAL COM BASE EM PRINCÍPIOS E REGRAS DE RESPONSABILIDADE 
+FISCAL (artigos 7º, § 1º; 12, § 2º; 18, caput e § 1º; 21, II; 23, §§ 1º e 2º; 26, § 1º; 28, § 2º; 29, 
+inciso I e § 2º ; 39; 68, caput, da LRF). 1. ARTIGOS 7º, §§ 2º E 3º, E 15 DA LRF, ARTIGO 3º, II, E 4º 
+DA MP 1980-18/2000. REEDIÇÃO DA NORMA IMPUGNADA. AUSÊNCIA DE ADITAMENTO DA 
+INICIAL. AUSÊNCIA DE IMPUGNAÇÃO DE TODO ÂMBITO NORMATIVO. NORMAS 
+CONSTTITUCIONAIS PARADIGMAS EXCLUSIVOS PARA CONTROLE DE CONSTITUCIONALIDADE. 
+NÃO CONHECIMENTO. 1.1. No sistema constitucional brasileiro, somente as normas 
+
+ 
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+constitucionais positivadas podem ser utilizadas como paradigma para a análise da 
+constitucionalidade de leis ou atos normativos estatais. 1.2. Fica prejudicada a análise da norma 
+impugnada, quando esta é reeditada, sem que as novas edições houvessem sido acompanhadas 
+de pedido de aditamento da petição inicial. 1.3. É inepto o pedido, por insuficiência do seu 
+âmbito de impugnação, que não abrange todo o complexo normativo necessário. 2. ARTIGOS 
+30, I, E 72 DA LRF. EXAURIMENTO DA NORMA. PREJUDICIALIDADE. 2.1. Fica prejudicada a análise 
+da norma impugnada quando já exaurida sua eficácia. 3. PRINCÍPIOS FEDERATIVO E DA 
+SEPARAÇÃO DOS PODERES. COMPATIBILIDADE. ESTRITA E ADEQUADA OBSERVÂNCIA DE 
+PADRÕES DE PRUDÊNCIA FISCAL. MECANISMOS DE IMPOSIÇÃO DE SOLIDARIEDADE FEDERATIVA 
+FISCAL. ARTIGOS 4º, § 2º, II, E § 4º; 7º, CAPUT, E § 1º; 11, PARÁGRAFO ÚNICO; 14, II; 17, §§ 1º A 
+7º; 18, § 1º; 20; 24; 26, § 1º; 28, § 2º; 29, I, E § 2º; 39; 59, § 1º, IV; 60 E 68, CAPUT, DA LRF. AÇÃO 
+JULGADA IMPROCEDENTE COM DECLARAÇÃO DE CONSTITUCIONALIDADE DOS DISPOSITIVOS. 
+3.1. A exigibilidade (art. 4º, § 2º, II), em relação aos Entes subnacionais, de demonstração de 
+sincronia entre diretrizes orçamentárias e metas e previsões fiscais macroeconômicas definidas 
+pela União não esvazia a autonomia daqueles, exigindo que sejam estabelecidas de acordo com 
+a realidade de indicadores econômicos. 3.2. O art. 4º, § 4º, da LRF estipula exigência adicional 
+do processo legislativo orçamentário, não significando qualquer risco de descumprimento do 
+art. 165, § 2º, da CF. 3.3. A consignação do resultado negativo do Banco Central do Brasil (BCB) 
+como obrigação do Tesouro Nacional, na forma do art. 7º, § 1º, da LRF, não constitui crédito 
+orçamentário, ainda menos ilimitado, veiculando regra de programação orçamentária, que é 
+indispensável à garantia das competências privativas da Autarquia especial (art. 164 da CF). 3.4. 
+A mensagem normativa do parágrafo único do art. 11 da LRF, de instigação ao exercício pleno 
+das competências impositivas fiscais tributárias dos Entes locais, não conflita com a Constituição 
+Federal, traduzindo-se como fundamento de subsidiariedade, congruente com o Princípio 
+Federativo, e desincentivando dependência de transferências voluntárias. 3.5. O art. 14 da LRF 
+se destina a organizar estratégia, dentro do processo legislativo, de tal modo que os impactos 
+fiscais de projetos de concessão de benefícios tributários sejam melhor quantificados, avaliados 
+e assimilados em termos orçamentários. A democratização do processo de criação de gastos 
+tributários pelo incremento da transparência constitui forma de reforço do papel de Estados e 
+Municípios e da cidadania fiscal. 3.6. Os arts. 17 e 24 representam atenção ao Equilíbrio Fiscal. 
+A rigidez e a permanência das despesas obrigatórias de caráter continuado as tornam fenômeno 
+financeiro público diferenciado, devendo ser consideradas de modo destacado pelos 
+instrumentos de planejamento estatal. 3.7. A internalização de medidas compensatórias, 
+
+ 
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+conforme enunciadas pelo art. 17 e 24 da LRF, no processo legislativo é parte de projeto de 
+amadurecimento fiscal do Estado, de superação da cultura do desaviso e da inconsequência 
+fiscal, administrativa e gerencial. A prudência fiscal é um objetivo expressamente consagrado 
+pelo art. 165, § 2º, da Constituição Federal. 3.8. Ao se a referir a contratos de terceirização de 
+mão de obra, o art. 18, § 1º, da LRF não sugere qualquer burla aos postulados da Licitação e do 
+Concurso Público. Impede apenas expedientes de substituição de servidores via contratação 
+terceirizada em contorno ao teto de gastos com pessoal. 3.9. A definição de um teto de gastos 
+particularizado, segundo os respectivos poderes ou órgãos afetados (art. 20 da LRF), não 
+representa intromissão na autonomia financeira dos Entes subnacionais. Reforça, antes, a 
+autoridade jurídica da norma do art. 169 da CF, no propósito, federativamente legítimo, de 
+afastar dinâmicas de relacionamento predatório entre os Entes componentes da Federação. 
+3.10. Só a fixação de consequências individualizadas para os desvios perpetrados por cada 
+instância pode tornar o compromisso fiscal efetivo. A LRF estabeleceu modelo de 
+corresponsabilidade entre os Poderes. Ao positivar esse modelo, a LRF violou qualquer 
+disposição constitucional, mas sim prestigiou a prudência fiscal, valor chancelado 
+constitucionalmente. 3.11. Eventual dissonância entre o conteúdo dos conceitos de dívida 
+pública presentes na legislação, se existente, haveria de ser resolvida pelos critérios ordinários 
+de hermenêutica jurídica, nada comprometida a legitimidade constitucional da LRF. 3.12. 
+Eventual dissonância existente entre o conceito de dívida consolidada previsto no art. 29, I, da 
+LRF e definições hospedadas em outras leis, se existente, haverá de ser resolvida pelos critérios 
+ordinários de hermenêutica jurídica. 3.13. A possibilidade de fixação por Estados e Municípios 
+de limites de endividamento abaixo daqueles nacionalmente exigíveis não compromete 
+competências do Senado Federal, materializando, ao contrário, prerrogativa que decorre 
+naturalmente da autonomia política e financeira de cada Ente federado. 3.14. O art. 250 da 
+Constituição Federal não exige que a criação do fundo por ele mencionado seja necessariamente 
+veiculada em lei ordinária, nem impede que os recursos constitutivos sejam provenientes de 
+imposição tributária. 4. ARTIGOS 9, § 3º, 23, § 2º, 56, CAPUT, 57, CAPUT. AÇÃO JULGADA 
+PROCEDENTE COM DECLARAÇÃO DE INCONSTITUCIONALIDADE DOS DISPOSITIVOS. 4.1. A 
+norma estabelecida no § 3º do referido art. 9º da LRF, entretanto, não guardou pertinência com 
+o modelo de freios e contrapesos estabelecido constitucionalmente para assegurar o exercício 
+responsável da autonomia financeira por parte dos Poderes Legislativo, Judiciário e da 
+Instituição do Ministério Público, ao estabelecer inconstitucional hierarquização subserviente 
+em relação ao Executivo, permitindo que, unilateralmente, limitasse os valores financeiros 
+
+ 
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+segundo os critérios fixados pela lei de diretrizes orçamentárias no caso daqueles poderes e 
+instituição não promoverem a limitação no prazo estabelecido no caput. A defesa de um Estado 
+Democrático de Direito exige o afastamento de normas legais que repudiam o sistema de 
+organização liberal, em especial na presente hipótese, o desrespeito à separação das funções 
+do poder e suas autonomias constitucionais, em especial quando há expressa previsão 
+constitucional de autonomia financeira. Doutrina. 4.2. Em relação ao parágrafo 2º do artigo 23 
+da LRF, é entendimento iterativo do STF considerar a irredutibilidade do estipêndio funcional 
+como garantia constitucional voltada a qualificar prerrogativa de caráter jurídico-social 
+instituída em favor dos agentes públicos. 4.3. Em relação ao artigo 56, caput, da LRF, a emissão 
+de diferentes pareceres prévios respectivamente às contas dos Poderes Legislativo, Judiciário e 
+Ministério Público transmite ambiguidade a respeito de qual deveria ser o teor da análise a ser 
+efetuada pelos Tribunais de Contas, se juízo opinativo, tal como o do art. 71, I, da CF, ou se 
+conclusivo, com valor de julgamento. Confirmação da liminar, declarando-se a 
+inconstitucionalidade do dispositivo. 4.4. O mesmo se aplica ao art. 57, caput, da LRF, cuja leitura 
+sugere que a emissão de parecer prévio por Tribunais de Contas poderia ter por objeto contas 
+de outras autoridades que não a do Chefe do Poder Executivo. Confirmação da liminar, 
+declarando-se a inconstitucionalidade do dispositivo. 5. ARTIGOS 12, §2º E 21, II. AÇÃO JULGADA 
+PARCIAMENTE PROCEDENTE PARA DAR INTERPRETAÇÃO CONFORME. 5.1. Ao prever limite 
+textualmente diverso da regra do art. 167, III, da CF, o art. 12, § 2º, da LRF enseja interpretações 
+distorcidas do teto a ser aplicado às receitas decorrentes de operações de crédito, pelo que a 
+ação deve ser parcialmente provida, nesse ponto, para dar interpretação conforme ao 
+dispositivo para o fim de explicitar que a proibição não abrange operações de crédito 
+autorizadas mediante créditos suplementares ou especiais com finalidade precisa, aprovados 
+pelo Poder Legislativo por maioria absoluta. 5.2. Ao prever sanção para o descumprimento de 
+um limite específico de despesas considerados os servidores inativos, o art. 21, II, da LRF propicia 
+ofensa ao art. 169, caput, da CF, uma vez que este remete à legislação complementar a definição 
+de limites de despesa com pessoal ativo e inativo, pelo que a ação deve ser parcialmente 
+provida, nesse ponto, para dar interpretação conforme ao dispositivo no sentido de que se 
+entenda como limite legal o previsto em lei complementar. 6. ARTIGO 23, § 1º, PROCEDENTE 
+PARA DECLARAR A INCONSTITUCIONALIDADE PARCIAL, SEM REDUÇÃO DE TEXTO. 6.1. 
+Irredutibilidade do estipêndio funcional como garantia constitucional voltada a qualificar 
+prerrogativa de caráter jurídico-social instituída em favor dos agentes públicos. Procedência ao 
+pedido tão somente para declarar parcialmente a inconstitucionalidade sem redução de texto 
+
+ 
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+do art. 23, §1º, da LRF, de modo a obstar interpretação segundo a qual é possível reduzir valores 
+de função ou cargo que estiver provido. 6.2. A irredutibilidade de vencimentos dos servidores 
+também alcança àqueles que não possuem vínculo efetivo com a Administração Pública. 7. Ação 
+Direta de Inconstitucionalidade NÃO CONHECIDA quanto aos arts. 7º, §§ 2º e 3º, e 15 da LRF, e 
+aos arts. 3º, II, e 4º da MP 1980-18/2000; JULGADA PREJUDICADA quanto aos arts. 30, I, e 72 da 
+LRF; JULGADA IMPROCEDENTE quanto ao art. 4º, § 2º, II, e § 4º; art. 7º, caput e § 1º; art. 11, 
+parágrafo único; 14, II; art. 17, §§ 1º a 7º; art. 18, § 1º; art. 20; art. 24; art. 26, § 1º; art. 28, § 2º; 
+art. 29, I, e § 2º; art. 39; art. 59, § 1º, IV; art. 60 e art. 68, caput, da LRF; JULGADA PROCEDENTE 
+com relação ao art. 9º, § 3º; art. 23, §2º, art. 56, caput; art. 57, caput; JULGADA PARCIALMENTE 
+PROCEDENTE, para dar interpretação conforme, com relação art. 12, § 2º, e art. 21, II; e 
+JULGADA PROCEDENTE PARA DECLARAR A INCONSTITUCIONALIDADE PARCIAL, sem redução de 
+texto, do artigo 23, § 1º, da LRF. 
+(ADI 2238, Relator(a): ALEXANDRE DE MORAES, Tribunal Pleno, julgado em 24-06-2020, 
+PROCESSO ELETRÔNICO DJe-218  DIVULG 31-08-2020  PUBLIC 01-09-2020 REPUBLICAÇÃO: DJe-
+228  DIVULG 14-09-2020  PUBLIC 15-09-2020) 
+ 
+• Tema 917/STF — iniciativa legislativa municipal e separação de poderes, quando houver 
+impacto orçamentário indireto. 
+ 
+Tema 917 - Competência para iniciativa de lei municipal que preveja a obrigatoriedade de 
+instalação de câmeras de segurança em escolas públicas municipais e cercanias. Tese: 
+Não usurpa competência privativa do Chefe do Poder Executivo lei que, embora crie despesa 
+para a Administração, não trata da sua estrutura ou da atribuição de seus órgãos nem do regime 
+jurídico de servidores públicos (art. 61, § 1º, II,"a", "c" e "e", da Constituição Federal). 
+ 
+Bloco 2  
+ 
+5. FONTES DO DIREITO FINANCEIRO 
+ 
+• Fontes primárias: a lei.  
+Para criar, alterar ou extinguir conceitos de receitas públicas, despesas públicas, créditos 
+públicos e orçamentação estão sujeitos à chamada reserva de lei. 
+ 
+
+ 
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+Constituição Federal → arts. 163 a 169; 70 a 75; 100; ADCT 
+ 
+Art. 169. A despesa com pessoal ativo e inativo e pensionistas da União, dos Estados, do Distrito 
+Federal e dos Municípios não pode exceder os limites estabelecidos em lei complementar. 
+(Redação dada pela Emenda Constitucional nº 109, de 2021) 
+§ 1º A concessão de qualquer vantagem ou aumento de remuneração, a criação de cargos, 
+empregos e funções ou alteração de estrutura de carreiras, bem como a admissão ou 
+contratação de pessoal, a qualquer título, pelos órgãos e entidades da administração direta ou 
+indireta, inclusive fundações instituídas e mantidas pelo poder público, só poderão ser feitas: 
+(Renumerado do parágrafo único, pela Emenda Constitucional nº 19, de 1998) (Vide Emenda 
+constitucional nº 106, de 2020) 
+I - se houver prévia dotação orçamentária suficiente para atender às projeções de despesa de 
+pessoal e aos acréscimos dela decorrentes; (Incluído pela Emenda Constitucional nº 19, de 1998) 
+II - se houver autorização específica na lei de diretrizes orçamentárias, ressalvadas as empresas 
+públicas e as sociedades de economia mista. (Incluído pela Emenda Constitucional nº 19, de 
+1998) 
+§ 2º Decorrido o prazo estabelecido na lei complementar referida neste artigo para a adaptação 
+aos parâmetros ali previstos, serão imediatamente suspensos todos os repasses de verbas 
+federais ou estaduais aos Estados, ao Distrito Federal e aos Municípios que não observarem os 
+referidos limites. (Incluído pela Emenda Constitucional nº 19, de 1998) 
+§ 3º Para o cumprimento dos limites estabelecidos com base neste artigo, durante o prazo fixado 
+na lei complementar referida no caput, a União, os Estados, o Distrito Federal e os Municípios 
+adotarão as seguintes providências: (Incluído pela Emenda Constitucional nº 19, de 1998) 
+I - redução em pelo menos vinte por cento das despesas com cargos em comissão e funções de 
+confiança; (Incluído pela Emenda Constitucional nº 19, de 1998) 
+II - exoneração dos servidores não estáveis. (Incluído pela Emenda Constitucional nº 19, de 1998) 
+(Vide Emenda Constitucional nº 19, de 1998) 
+§ 4º Se as medidas adotadas com base no parágrafo anterior não forem suficientes para 
+assegurar o cumprimento da determinação da lei complementar referida neste artigo, o servidor 
+estável poderá perder o cargo, desde que ato normativo motivado de cada um dos Poderes 
+especifique a atividade funcional, o órgão ou unidade administrativa objeto da redução de 
+pessoal. (Incluído pela Emenda Constitucional nº 19, de 1998) 
+
+ 
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+§ 5º O servidor que perder o cargo na forma do parágrafo anterior fará jus a indenização 
+correspondente a um mês de remuneração por ano de serviço. (Incluído pela Emenda 
+Constitucional nº 19, de 1998) 
+§ 6º O cargo objeto da redução prevista nos parágrafos anteriores será considerado extinto, 
+vedada a criação de cargo, emprego ou função com atribuições iguais ou assemelhadas pelo 
+prazo de quatro anos. (Incluído pela Emenda Constitucional nº 19, de 1998) 
+§ 7º Lei federal disporá sobre as normas gerais a serem obedecidas na efetivação do disposto 
+no § 4º. (Incluído pela Emenda Constitucional nº 19, de 1998) 
+Art. 70. A fiscalização contábil, financeira, orçamentária, operacional e patrimonial da União e 
+das entidades da administração direta e indireta, quanto à legalidade, legitimidade, 
+economicidade, aplicação das subvenções e renúncia de receitas, será exercida pelo Congresso 
+Nacional, mediante controle externo, e pelo sistema de controle interno de cada Poder. 
+Parágrafo único. Prestará contas qualquer pessoa física ou jurídica, pública ou privada, que 
+utilize, arrecade, guarde, gerencie ou administre dinheiros, bens e valores públicos ou pelos 
+quais a União responda, ou que, em nome desta, assuma obrigações de natureza pecuniária. 
+(Redação dada pela Emenda Constitucional nº 19, de 1998) 
+ 
+Art. 75. Os Tribunais de Contas são instituições permanentes, essenciais ao exercício do controle 
+externo, e as normas estabelecidas nesta Seção aplicam-se, no que couber, à organização, 
+composição e fiscalização dos Tribunais de Contas dos Estados e do Distrito Federal, bem como 
+dos Tribunais e Conselhos de Contas dos Municípios, vedada sua extinção, criação ou instalação. 
+(Redação dada pela Emenda Constitucional nº 139, de 2026) 
+Parágrafo único. As Constituições estaduais disporão sobre os Tribunais de Contas respectivos, 
+que serão integrados por sete Conselheiros. 
+ 
+Art. 100. Os pagamentos devidos pelas Fazendas Públicas Federal, Estaduais, Distrital e 
+Municipais, em virtude de sentença judiciária, far-se-ão exclusivamente na ordem cronológica 
+de apresentação dos precatórios e à conta dos créditos respectivos, proibida a designação de 
+casos ou de pessoas nas dotações orçamentárias e nos créditos adicionais abertos para este fim. 
+(Redação dada pela Emenda Constitucional nº 62, de 2009). (Vide Emenda Constitucional nº 62, 
+de 2009) (Vide ADI 4425) 
+§ 1º Os débitos de natureza alimentícia compreendem aqueles decorrentes da relação laboral 
+ou previdenciária, independentemente da sua natureza tributária, inclusive os oriundos de 
+
+ 
+ 
+ 
+20 
+www.g7juridico.com.br 
+ 
+repetição de indébito incidente sobre remuneração ou proventos de aposentadoria, bem como 
+indenizações por morte ou por invalidez, fundadas em responsabilidade civil, em virtude de 
+sentença judicial transitada em julgado, e serão pagos com preferência sobre todos os demais 
+débitos, exceto sobre aqueles referidos no § 2º deste artigo. (Redação dada pela Emenda 
+Constitucional nº 136, de 2025) 
+§ 2º Os débitos de natureza alimentícia cujos titulares, originários ou por sucessão hereditária, 
+tenham 60 (sessenta) anos de idade, ou sejam portadores de doença grave, ou pessoas com 
+deficiência, assim definidos na forma da lei, serão pagos com preferência sobre todos os demais 
+débitos, até o valor equivalente ao triplo fixado em lei para os fins do disposto no § 3º deste 
+artigo, admitido o fracionamento para essa finalidade, sendo que o restante será pago na ordem 
+cronológica de apresentação do precatório. (Redação dada pela Emenda Constitucional nº 94, 
+de 2016) 
+§ 3º O disposto no caput deste artigo relativamente à expedição de precatórios não se aplica 
+aos pagamentos de obrigações definidas em leis como de pequeno valor que as Fazendas 
+referidas devam fazer em virtude de sentença judicial transitada em julgado. (Redação dada pela 
+Emenda Constitucional nº 62, de 2009). 
+§ 4º Para os fins do disposto no § 3º, poderão ser fixados, por leis próprias, valores distintos às 
+entidades de direito público, segundo as diferentes capacidades econômicas, sendo o mínimo 
+igual ao valor do maior benefício do regime geral de previdência social. (Redação dada pela 
+Emenda Constitucional nº 62, de 2009). 
+§ 5º É obrigatória a inclusão no orçamento das entidades de direito público de verba necessária 
+ao pagamento de seus débitos oriundos de sentenças transitadas em julgado constantes de 
+precatórios judiciários apresentados até 1º de fevereiro, fazendo-se o pagamento até o final do 
+exercício seguinte, quando terão seus valores atualizados monetariamente. (Redação dada pela 
+Emenda Constitucional nº 136, de 2025) 
+§ 6º As dotações orçamentárias e os créditos abertos serão consignados diretamente ao Poder 
+Judiciário, cabendo ao Presidente do Tribunal que proferir a decisão exequenda determinar o 
+pagamento integral e autorizar, a requerimento do credor e exclusivamente para os casos de 
+preterimento de seu direito de precedência ou de não alocação orçamentária do valor 
+necessário à satisfação do seu débito, o sequestro da quantia respectiva. (Redação dada pela 
+Emenda Constitucional nº 62, de 2009). 
+§ 7º O Presidente do Tribunal competente que, por ato comissivo ou omissivo, retardar ou tentar 
+frustrar a liquidação regular de precatórios incorrerá em crime de responsabilidade e 
+
+ 
+ 
+ 
+21 
+www.g7juridico.com.br 
+ 
+responderá, também, perante o Conselho Nacional de Justiça. (Incluído pela Emenda 
+Constitucional nº 62, de 2009). 
+§ 8º É vedada a expedição de precatórios complementares ou suplementares de valor pago, 
+bem como o fracionamento, repartição ou quebra do valor da execução para fins de 
+enquadramento de parcela do total ao que dispõe o § 3º deste artigo. (Incluído pela Emenda 
+Constitucional nº 62, de 2009). 
+§ 9º Sem que haja interrupção no pagamento do precatório e mediante comunicação da 
+Fazenda Pública ao Tribunal, o valor correspondente aos eventuais débitos inscritos em dívida 
+ativa contra o credor do requisitório e seus substituídos deverá ser depositado à conta do juízo 
+responsável pela ação de cobrança, que decidirá pelo seu destino definitivo. (Redação dada pela 
+Emenda Constitucional nº 113, de 2021) (Vide ADI 7047) (Vide ADI 7064) 
+§ 10. Antes da expedição dos precatórios, o Tribunal solicitará à Fazenda Pública devedora, para 
+resposta em até 30 (trinta) dias, sob pena de perda do direito de abatimento, informação sobre 
+os débitos que preencham as condições estabelecidas no § 9º, para os fins nele previstos. 
+(Incluído pela Emenda Constitucional nº 62, de 2009). (Vide ADI 4425) 
+§ 11. É facultada ao credor, conforme estabelecido em lei do ente federativo devedor, com auto 
+aplicabilidade para a União, a oferta de créditos líquidos e certos que originalmente lhe são 
+próprios ou adquiridos de terceiros reconhecidos pelo ente federativo ou por decisão judicial 
+transitada em julgado para: (Redação dada pela Emenda Constitucional nº 113, de 2021) (Vide 
+ADI 7047) (Vide ADI 7064) 
+I - quitação de débitos parcelados ou débitos inscritos em dívida ativa do ente federativo 
+devedor, inclusive em transação resolutiva de litígio, e, subsidiariamente, débitos com a 
+administração autárquica e fundacional do mesmo ente; (Incluído pela Emenda Constitucional 
+nº 113, de 2021) 
+II - compra de imóveis públicos de propriedade do mesmo ente disponibilizados para venda; 
+(Incluído pela Emenda Constitucional nº 113, de 2021) 
+III - pagamento de outorga de delegações de serviços públicos e demais espécies de concessão 
+negocial promovidas pelo mesmo ente; (Incluído pela Emenda Constitucional nº 113, de 2021) 
+IV - aquisição, inclusive minoritária, de participação societária, disponibilizada para venda, do 
+respectivo ente federativo; ou (Incluído pela Emenda Constitucional nº 113, de 2021) 
+V - compra de direitos, disponibilizados para cessão, do respectivo ente federativo, inclusive, no 
+caso da União, da antecipação de valores a serem recebidos a título do excedente em óleo em 
+contratos de partilha de petróleo. (Incluído pela Emenda Constitucional nº 113, de 2021) 
+
+ 
+ 
+ 
+22 
+www.g7juridico.com.br 
+ 
+§ 12. A partir da promulgação desta Emenda Constitucional, a atualização de valores de 
+requisitórios, após sua expedição, até o efetivo pagamento, independentemente de sua 
+natureza, será feita pelo índice oficial de remuneração básica da caderneta de poupança, e, para 
+fins de compensação da mora, incidirão juros simples no mesmo percentual de juros incidentes 
+sobre a caderneta de poupança, ficando excluída a incidência de juros compensatórios. (Incluído 
+pela Emenda Constitucional nº 62, de 2009). (Vide ADI 4425) 
+§ 13. O credor poderá ceder, total ou parcialmente, seus créditos em precatórios a terceiros, 
+independentemente da concordância do devedor, não se aplicando ao cessionário o disposto 
+nos §§ 2º e 3º. (Incluído pela Emenda Constitucional nº 62, de 2009). 
+§ 14. A cessão de precatórios, observado o disposto no § 9º deste artigo, somente produzirá 
+efeitos após comunicação, por meio de petição protocolizada, ao Tribunal de origem e ao ente 
+federativo devedor. (Redação dada pela Emenda Constitucional nº 113, de 2021) 
+§ 15. Sem prejuízo do disposto neste artigo, lei complementar a esta Constituição Federal 
+poderá estabelecer regime especial para pagamento de crédito de precatórios de Estados, 
+Distrito Federal e Municípios, dispondo sobre vinculações à receita corrente líquida e forma e 
+prazo de liquidação. (Incluído pela Emenda Constitucional nº 62, de 2009). 
+§ 16. A seu critério exclusivo e na forma de lei, a União poderá assumir débitos, oriundos de 
+precatórios, de Estados, Distrito Federal e Municípios, refinanciando-os diretamente. (Incluído 
+pela Emenda Constitucional nº 62, de 2009). 
+§ 17. A União, os Estados, o Distrito Federal e os Municípios aferirão mensalmente, em base 
+anual, o comprometimento de suas respectivas receitas correntes líquidas com o pagamento de 
+precatórios e obrigações de pequeno valor. (Incluído pela Emenda Constitucional nº 94, de 2016) 
+§ 18. Entende-se como receita corrente líquida, para os fins de que trata o § 17, o somatório das 
+receitas tributárias, patrimoniais, industriais, agropecuárias, de contribuições e de serviços, de 
+transferências correntes e outras receitas correntes, incluindo as oriundas do § 1º do art. 20 da 
+Constituição Federal, verificado no período compreendido pelo segundo mês imediatamente 
+anterior ao de referência e os 11 (onze) meses precedentes, excluídas as duplicidades, e 
+deduzidas: (Incluído pela Emenda Constitucional nº 94, de 2016) 
+I - na União, as parcelas entregues aos Estados, ao Distrito Federal e aos Municípios por 
+determinação constitucional; (Incluído pela Emenda Constitucional nº 94, de 2016) 
+II - nos Estados, as parcelas entregues aos Municípios por determinação constitucional; (Incluído 
+pela Emenda Constitucional nº 94, de 2016) 
+
+ 
+ 
+ 
+23 
+www.g7juridico.com.br 
+ 
+III - na União, nos Estados, no Distrito Federal e nos Municípios, a contribuição dos servidores 
+para custeio de seu sistema de previdência e assistência social e as receitas provenientes da 
+compensação financeira referida no § 9º do art. 201 da Constituição Federal. (Incluído pela 
+Emenda Constitucional nº 94, de 2016) 
+§ 19. Caso o montante total de débitos decorrentes de condenações judiciais em precatórios e 
+obrigações de pequeno valor, em período de 12 (doze) meses, ultrapasse a média do 
+comprometimento percentual da receita corrente líquida nos 5 (cinco) anos imediatamente 
+anteriores, a parcela que exceder esse percentual poderá ser financiada, excetuada dos limites 
+de endividamento de que tratam os incisos VI e VII do art. 52 da Constituição Federal e de 
+quaisquer outros limites de endividamento previstos, não se aplicando a esse financiamento a 
+vedação de vinculação de receita prevista no inciso IV do art. 167 da Constituição Federal. 
+(Incluído pela Emenda Constitucional nº 94, de 2016) 
+§ 19-A. A União fica autorizada a instituir linha de crédito especial, por intermédio de instituições 
+financeiras estatais federais, destinada exclusivamente à quitação dos precatórios referidos no 
+§ 19 deste artigo, nos termos de lei complementar. (Incluído pela Emenda Constitucional nº 136, 
+de 2025) 
+§ 20. Caso haja precatório com valor superior a 15% (quinze por cento) do montante dos 
+precatórios apresentados nos termos do § 5º deste artigo, 15% (quinze por cento) do valor deste 
+precatório serão pagos até o final do exercício seguinte e o restante em parcelas iguais nos cinco 
+exercícios subsequentes, acrescidas de juros de mora e correção monetária, ou mediante 
+acordos diretos, perante Juízos Auxiliares de Conciliação de Precatórios, com redução máxima 
+de 40% (quarenta por cento) do valor do crédito atualizado, desde que em relação ao crédito 
+não penda recurso ou defesa judicial e que sejam observados os requisitos definidos na 
+regulamentação editada pelo ente federado. (Incluído pela Emenda Constitucional nº 94, de 
+2016) 
+§ 21. Ficam a União e os demais entes federativos, nos montantes que lhes são próprios, desde 
+que aceito por ambas as partes, autorizados a utilizar valores objeto de sentenças transitadas 
+em julgado devidos a pessoa jurídica de direito público para amortizar dívidas, vencidas ou 
+vincendas: (Incluído pela Emenda Constitucional nº 113, de 2021) 
+I - nos contratos de refinanciamento cujos créditos sejam detidos pelo ente federativo que figure 
+como devedor na sentença de que trata o caput deste artigo; (Incluído pela Emenda 
+Constitucional nº 113, de 2021) 
+
+ 
+ 
+ 
+24 
+www.g7juridico.com.br 
+ 
+II - nos contratos em que houve prestação de garantia a outro ente federativo; (Incluído pela 
+Emenda Constitucional nº 113, de 2021) 
+III - nos parcelamentos de tributos ou de contribuições sociais; e (Incluído pela Emenda 
+Constitucional nº 113, de 2021) 
+IV - nas obrigações decorrentes do descumprimento de prestação de contas ou de desvio de 
+recursos. (Incluído pela Emenda Constitucional nº 113, de 2021) 
+§ 22. A amortização de que trata o § 21 deste artigo: (Incluído pela Emenda Constitucional nº 
+113, de 2021) 
+I - nas obrigações vencidas, será imputada primeiramente às parcelas mais antigas; (Incluído 
+pela Emenda Constitucional nº 113, de 2021) 
+II - nas obrigações vincendas, reduzirá uniformemente o valor de cada parcela devida, mantida 
+a duração original do respectivo contrato ou parcelamento. (Incluído pela Emenda 
+Constitucional nº 113, de 2021) 
+§ 23. Os pagamentos de precatórios pelos Estados, pelo Distrito Federal e pelos Municípios, 
+relativos às suas administrações diretas e indiretas, estão limitados, observado o disposto nos 
+§§ 24, 25, 26 e 28 deste artigo, a: (Incluído pela Emenda Constitucional nº 136, de 2025) 
+I - 1% (um por cento) da receita corrente líquida apurada no exercício financeiro anterior, para 
+os entes federativos que não possuam estoque e para os entes federativos cujo estoque de 
+precatórios em mora, atualizados monetariamente e acrescidos de juros moratórios, em 1º de 
+janeiro, não superar 15% (quinze por cento) desse valor; (Incluído pela Emenda Constitucional 
+nº 136, de 2025) 
+II - 1,5% (um inteiro e cinco décimos por cento) da receita corrente líquida apurada no exercício 
+financeiro anterior, se o estoque de precatórios em mora, atualizados monetariamente e 
+acrescidos de juros moratórios, em 1º de janeiro, for superior a 15% (quinze por cento) e inferior 
+ou igual a 25% (vinte e cinco por cento) desse valor; (Incluído pela Emenda Constitucional nº 
+136, de 2025) 
+III - 2% (dois por cento) da receita corrente líquida apurada no exercício financeiro anterior, se 
+o estoque de precatórios em mora, atualizados monetariamente e acrescidos de juros 
+moratórios, em 1º de janeiro, for superior a 25% (vinte e cinco por cento) e inferior ou igual a 
+35% (trinta e cinco por cento) desse valor; (Incluído pela Emenda Constitucional nº 136, de 2025) 
+IV - 2,5% (dois inteiros e cinco décimos por cento) da receita corrente líquida apurada no 
+exercício financeiro anterior, se o estoque de precatórios em mora, atualizados monetariamente 
+e acrescidos de juros moratórios, em 1º de janeiro, for superior a 35% (trinta e cinco por cento) 
+
+ 
+ 
+ 
+25 
+www.g7juridico.com.br 
+ 
+e inferior ou igual a 45% (quarenta e cinco por cento) desse valor; (Incluído pela Emenda 
+Constitucional nº 136, de 2025) 
+V - 3% (três por cento) da receita corrente líquida apurada no exercício financeiro anterior, se o 
+estoque de precatórios em mora, atualizados monetariamente e acrescidos de juros moratórios, 
+em 1º de janeiro, for superior a 45% (quarenta e cinco por cento) e inferior ou igual a 55% 
+(cinquenta e cinco por cento) desse valor; (Incluído pela Emenda Constitucional nº 136, de 2025) 
+VI - 3,5% (três inteiros e cinco décimos por cento) da receita corrente líquida apurada no 
+exercício financeiro anterior, se o estoque de precatórios em mora, atualizados monetariamente 
+e acrescidos de juros moratórios, em 1º de janeiro, for superior a 55% (cinquenta e cinco por 
+cento) e inferior ou igual a 65% (sessenta e cinco por cento) desse valor; (Incluído pela Emenda 
+Constitucional nº 136, de 2025) 
+VII - 4% (quatro por cento) da receita corrente líquida apurada no exercício financeiro anterior, 
+se o estoque de precatórios em mora, atualizados monetariamente e acrescidos de juros 
+moratórios, em 1º de janeiro, for superior a 65% (sessenta e cinco por cento) e inferior ou igual 
+a 75% (setenta e cinco por cento) desse valor; (Incluído pela Emenda Constitucional nº 136, de 
+2025) 
+VIII - 4,5% (quatro inteiros e cinco décimos por cento) da receita corrente líquida apurada no 
+exercício financeiro anterior, se o estoque de precatórios em mora, atualizados monetariamente 
+e acrescidos de juros moratórios, em 1º de janeiro, for superior a 75% (setenta e cinco por cento) 
+e inferior ou igual a 85% (oitenta e cinco por cento) desse valor; (Incluído pela Emenda 
+Constitucional nº 136, de 2025) 
+IX - 5% (cinco por cento) da receita corrente líquida apurada no exercício financeiro anterior, se 
+o estoque de precatórios em mora, atualizados monetariamente e acrescidos de juros 
+moratórios, em 1º de janeiro, for superior a 85% (oitenta e cinco por cento) desse valor. (Incluído 
+pela Emenda Constitucional nº 136, de 2025) 
+§ 24. Os limites percentuais fixados nos incisos I a IX do § 23 deste artigo deverão ser majorados, 
+de forma fixa para o decênio seguinte, em 0,5 (cinco décimos) ponto percentual sobre a receita 
+corrente líquida apurada no exercício financeiro imediatamente anterior, a partir de 1º de 
+janeiro de 2036, e a cada período subsequente de 10 (dez) anos, caso seja verificada a existência 
+de estoque de precatórios em mora. (Incluído pela Emenda Constitucional nº 136, de 2025) 
+§ 25. Toda medida efetiva de redução de estoque de precatórios promovida pelos Estados, pelo 
+Distrito Federal e pelos Municípios deverá ser contabilizada para fins de apuração do 
+
+ 
+ 
+ 
+26 
+www.g7juridico.com.br 
+ 
+cumprimento do respectivo plano anual de pagamento de precatórios. (Incluído pela Emenda 
+Constitucional nº 136, de 2025) 
+§ 26. Os pagamentos de precatórios realizados nos termos dos §§ 11 e 21 deste artigo não são 
+considerados para aplicação dos limites de que trata o § 23 deste artigo. (Incluído pela Emenda 
+Constitucional nº 136, de 2025) 
+§ 27. Se os recursos destinados aos pagamentos de precatórios dos Estados, do Distrito Federal 
+e dos Municípios, observados os limites do § 23 deste artigo, não forem tempestivamente 
+liberados, no todo ou em parte: (Incluído pela Emenda Constitucional nº 136, de 2025) 
+I - os limites de que trata o § 23 deste artigo serão suspensos; (Incluído pela Emenda 
+Constitucional nº 136, de 2025) 
+II - o Presidente do Tribunal de Justiça local determinará o sequestro, até o limite do valor 
+devido, das contas municipais, estaduais ou distrital do ente federativo inadimplente para fins 
+de pagamento de precatórios; (Incluído pela Emenda Constitucional nº 136, de 2025) 
+III - o Governador do Estado ou do Distrito Federal ou o Prefeito do Município inadimplente 
+responderá na forma da legislação de responsabilidade fiscal e de improbidade administrativa; 
+(Incluído pela Emenda Constitucional nº 136, de 2025) 
+IV - o Estado, o Distrito Federal ou o Município ficará impedido de receber transferências 
+voluntárias, enquanto perdurar a omissão. (Incluído pela Emenda Constitucional nº 136, de 
+2025) 
+§ 28. Os Estados, o Distrito Federal e os Municípios, mediante dotação orçamentária específica, 
+poderão efetuar pagamentos de precatórios que superem os limites previstos no § 23 deste 
+artigo. (Incluído pela Emenda Constitucional nº 136, de 2025) 
+§ 29. É facultado ao credor de precatório dos Estados, do Distrito Federal e dos Municípios que 
+não tenha sido pago em razão do disposto nos §§ 20 ou 23 deste artigo, sem prejuízo dos 
+procedimentos previstos nos §§ 9º e 21 deste artigo, optar pelo recebimento, mediante acordos 
+diretos perante Juízos Auxiliares de Conciliação de Pagamento de Condenações Judiciais contra 
+a Fazenda Pública estadual, municipal ou do Distrito Federal, em parcela única, até o final do 
+exercício seguinte, com renúncia de parcela do valor desse crédito. (Incluído pela Emenda 
+Constitucional nº 136, de 2025) 
+§ 30. Os valores efetivamente aportados pelos entes federativos nas contas especiais do Poder 
+Judiciário destinadas ao pagamento de precatórios deverão ser imediatamente excluídos do 
+estoque da dívida para fins de apuração do saldo devedor, vedada a incidência de juros, de 
+
+ 
+ 
+ 
+27 
+www.g7juridico.com.br 
+ 
+correção monetária ou de quaisquer acréscimos legais sobre esses valores após sua 
+transferência. (Incluído pela Emenda Constitucional nº 136, de 2025) 
+ 
+Leis Complementares → LRF, LC 200/2023, LC 212/2025, LC 214/2025, LC 224/2025 
+Lei nº 4.320/1964 → normas gerais de orçamento, receita, despesa, exercício ﬁnanceiro e 
+balanços.  
+ 
+Leis orçamentárias → PPA, LDO, LOA e créditos adicionais 
+Resoluções do Senado → dívida, operações de crédito e garantias 
+ 
+• Atualizações indispensáveis 
+EC 135/2024 → beneİcios ﬁscais e vinculações 
+EC 136/2025 → precatórios e dívidas previdenciárias 
+EC 139/2026 → Tribunais de Contas como órgãos permanentes e essenciais 
+ 
+LEI Nº 4.320/1964 — STATUS JURÍDICO 
+ 
+• Natureza constitucional 
+A Lei nº 4.320/1964 foi recepcionada pela CF/88 como lei materialmente complementar nas 
+normas gerais de Direito Financeiro. 
+ 
+No aspecto de normas gerais, ela é formalmente ordinária e materialmente complementar. 
+Porém, depois, nas normas meramente operacionais, ela é formalmente ordinária e 
+materialmente ordinária. Portanto, nem tudo previsto na Lei 4.320/64 foi elevado a status de lei 
+complementar. 
+ 
+• Ponto sensível 
+Ela não é integralmente lei complementar. 
+O status materialmente complementar recai sobre os dispositivos que veiculam normas gerais 
+nacionais. 
+ 
+• Fundamentos constitucionais 
+Art. 24, I e II, CF → competência concorrente 
+
+ 
+ 
+ 
+28 
+www.g7juridico.com.br 
+ 
+Art. 163, CF → normas gerais de ﬁnanças públicas 
+Art. 165, §9º, CF → normas gerais sobre orçamento 
+ 
+Ponto de prova 
+✔ recepção material parcial 
+ não se deve afirmar que toda a Lei 4.320 tem hierarquia de LC 
+ 
+CONTEÚDOS COM FORÇA MATERIAL DE LC 
+ 
+• Normas estruturantes 
+✔ conceito e classificação de receitas e despesas 
+✔ princípios gerais orçamentários 
+✔ elaboração e execução orçamentária 
+✔ exercício financeiro e restos a pagar 
+✔ empenho, liquidação e pagamento 
+✔ estrutura dos balanços públicos 
+ 
+• Exemplos relevantes 
+Art. 2º → conteúdo e universalidade da LOA 
+Arts. 35 a 38 → exercício ﬁnanceiro e restos a pagar 
+Arts. 58 a 65 → execução da despesa 
+ 
+Justificativa 
+Uniformização nacional das finanças públicas e necessidade de normas gerais obrigatórias para 
+todos os entes. 
+ 
+Quadro de status 
+Normas gerais de Direito Financeiro → força material de lei complementar 
+Normas específicas ou operacionais → lei ordinária, quando não veicularem norma geral 
+ 
+ 
+ 
+
+ 
+ 
+ 
+29 
+www.g7juridico.com.br 
+ 
+LEI Nº 4.320/1964 — ATUALIZAÇÃO 2025/2026 
+ 
+• Não houve alteração textual direta em 2025 nem em 2026 até 25.07.2026. 
+ 
+• Última alteração direta relevante 
+LC nº 208/2024 → acrescentou o art. 39-A. 
+ 
+• Art. 39-A — cessão onerosa de créditos 
+Permite cessão de direitos creditórios tributários e não tributários, desde que preservados: 
+✔ natureza do crédito 
+✔ garantias e privilégios 
+✔ cobrança pela Fazenda Pública 
+✔ autorização legal 
+✔ registro e tratamento orçamentário adequados 
+ 
+Ponto de prova 
+A novidade é de 2024, mas produz efeitos práticos centrais em 2025/2026, sobretudo no 
+refinanciamento de dívidas e gestão de ativos. 
+ 
+FONTES COMPLEMENTARES E SECUNDÁRIAS 
+ 
+• Resoluções do Senado Federal 
+Art. 52, VI, VII, VIII e IX, CF 
+✔ limites da dívida consolidada 
+✔ operações de crédito 
+✔ garantias 
+✔ endividamento externo 
+ 
+• Fontes secundárias 
+Decretos de programação orçamentária e financeira 
+Portarias STN / MDF / MCASP / PCASP 
+Regulamentos de execução orçamentária 
+
+ 
+ 
+ 
+30 
+www.g7juridico.com.br 
+ 
+ 
+Limite 
+Regulamento não pode criar despesa, renunciar receita ou inovar contra lei. 
+ 
+Atualização 2025/2026 
+Atenção ao MDF 15ª edição, MCASP 11ª edição e decretos anuais de programação financeira. 
+ 
+LEITURA OBRIGATÓRIA — FONTES E LEI Nº 4.320/1964 
+ 
+BASE CONSTITUCIONAL E LEGAL 
+JURISPRUDÊNCIA / SÚMULAS 
+• CF, arts. 163 e 165, §9º. 
+• Lei nº 4.320/1964, arts. 2º, 3º a 6º, 35 a 38 e 58 a 65. 
+• Lei nº 4.320/1964, art. 39-A: cessão onerosa de créditos. 
+• CF, art. 52, VI a IX: dívida, operações de crédito e garantias. 
+• Resoluções do Senado sobre endividamento e operações de crédito. 
+• ADI 2.238/STF — validade estrutural da LRF. 
+• STF: recepção da Lei nº 4.320/1964 com força material complementar nas normas gerais. 
+ 
+6. MEDIDA PROVISÓRIA EM MATÉRIA FINANCEIRA 
+ 
+• Regra 
+Art. 62, §1º, I, “d”, CF 
+ vedada MP sobre matéria orçamentária. 
+ 
+• Exceção constitucional 
+Art. 167, §3º, CF 
+✔ abertura de crédito extraordinário.  
+E em virtude desse aspecto urgente, a abertura de créditos extraordinários pode ser 
+feita por medida provisória. Esta medida não pode criar, alterar ou extinguir fundamentos e 
+elementos do direito financeiro. 
+ 
+• Requisitos do crédito extraordinário 
+
+ 
+ 
+ 
+31 
+www.g7juridico.com.br 
+ 
+✔ urgência 
+✔ imprevisibilidade 
+✔ relevância 
+ 
+• Jurisprudência relevante 
+ADI 4048/STF: o STF admite controle jurisdicional dos requisitos constitucionais. 
+ 
+STF passou a também aceitar ação direta de inconstitucionalidade, no aspecto material, 
+desde que seja em relação a pontos, a previsões da lei orçamentária anual dotados de densidade 
+normativa. 
+ 
+Ponto de prova 
+MP pode afetar finanças públicas, mas não substitui o processo constitucional da LOA nem serve 
+para crédito suplementar ordinário. 
+ 
+LEITURA OBRIGATÓRIA — MP E CRÉDITO EXTRAORDINÁRIO 
+ 
+BASE CONSTITUCIONAL E LEGAL 
+JURISPRUDÊNCIA / SÚMULAS 
+• CF, art. 62, §1º, I, d: vedação de MP sobre matéria orçamentária. 
+• CF, art. 167, §3º: crédito extraordinário por imprevisibilidade e urgência. 
+• CF, art. 166: processo legislativo orçamentário. 
+• Lei nº 4.320/1964, arts. 40 a 46: créditos adicionais. 
+• ADI 4.048/STF — controle judicial dos requisitos constitucionais. 
+• ADI 4.049/STF — racionalidade constitucional dos créditos extraordinários. 
+ 
+7. REGIME JURÍDICO DO DIREITO FINANCEIRO 
+ 
+• Natureza 
+Ramo de Direito Público, submetido à legalidade orçamentária qualificada. 
+ 
+• Fundamentos constitucionais 
+Legalidade → art. 37, caput, CF 
+
+ 
+ 
+ 
+32 
+www.g7juridico.com.br 
+ 
+Controle → arts. 70 a 75, CF 
+Orçamento → arts. 165 a 169, CF 
+Responsabilidade fiscal → art. 163, CF e LRF 
+Para falar que o agente cometeu crime de responsabilidade fiscal, que é civil 
+administrativa, a regra geral é que seja objetiva. Agora, para aplicar a punição,  não podemos 
+mais falar que seja objetiva. 
+ 
+• Consequências 
+✔ legalidade estrita 
+✔ indisponibilidade do interesse público 
+✔ motivação e transparência 
+A transparência ativa significa que todos esses dados e informações deverão ser 
+tornados públicos e transparentes, ainda que ninguém esteja solicitando. 
+✔ controle interno, externo, judicial e social 
+✔ gestão fiscal responsável 
+ 
+ 
+Correção técnica 
+Evitar a expressão “responsabilidade fiscal objetiva” como regra geral. A responsabilização do 
+agente depende do regime jurídico aplicável, da conduta, do elemento subjetivo exigido e do 
+nexo com o dano ou infração. 
+ 
+Bloco 3  
+ 
+7. REGIME JURÍDICO — INDISPONIBILIDADE E MASC 
+ 
+• Princípio da indisponibilidade 
+Aquilo que seja relevante ao interesse público primário, está sempre indisponível. 
+→ Recursos públicos: 
+não pertencem ao gestor 
+não podem ser livremente renunciados 
+ 
+Base: 
+
+ 
+ 
+ 
+33 
+www.g7juridico.com.br 
+ 
+art. 37, caput, CF 
+art. 1º, §1º, LRF 
+ 
+7.1 USO DE MASC NO DIREITO FINANCEIRO 
+ 
+• Base normativa atual 
+LINDB, arts. 20, 21, 26 e 30 
+Lei nº 14.133/2021, arts. 151 a 154 
+LRF, art. 1º, §1º 
+Normas de controle e consensualidade dos Tribunais de Contas 
+ 
+• Regra atual 
+✔ consensualidade é admitida no Direito Público 
+✔ pode alcançar matéria com reflexo financeiro 
+ não autoriza renúncia fiscal irregular, burla orçamentária ou afastamento de limites 
+constitucionais 
+ 
+• Condições mínimas 
+legalidade, motivação, interesse público, transparência, controle, estimativa de impacto quando 
+exigida e compatibilidade orçamentária. 
+ 
+APLICAÇÃO EM DIREITO FINANCEIRO 
+ 
+✔ ADMISSÍVEL 
+Ajustes de execução contratual com impacto financeiro 
+Regularização de passivos administrativos 
+Cronogramas de pagamento 
+Soluções consensuais em controle externo 
+Termos de ajustamento, quando houver base normativa 
+ 
+ NÃO ADMISSÍVEL 
+Renúncia irregular de receita → LRF, arts. 14 e 14-A 
+Afastamento de limites fiscais → pessoal, dívida e metas 
+
+ 
+ 
+ 
+34 
+www.g7juridico.com.br 
+ 
+Flexibilização da regra de ouro → art. 167, III, CF 
+Dispensa de controle, prestação de contas ou transparência 
+ 
+Ponto de prova 
+Acordo administrativo não substitui lei, dotação orçamentária nem estimativa fiscal obrigatória. 
+ 
+LIMITES ESTRUTURAIS DA CONSENSUALIDADE 
+ 
+• Legalidade estrita 
+Acordo não cria despesa sem autorização legal e orçamentária. 
+ 
+• Responsabilidade fiscal 
+Benefício, renúncia ou despesa obrigatória exigem impacto orçamentário-financeiro e 
+compensação quando cabível. 
+ 
+• Atualização 2025/2026 
+LC nº 224/2025 reforçou o regime de benefícios fiscais e criou o art. 14-A da LRF. 
+ADI 7633/STF reforçou a exigência de impacto fiscal durante todo o processo legislativo. 
+ 
+• LINDB 
+Art. 20 → consequências práticas 
+Para que haja medidas de controle, de exceção, de renúncia, é sempre obrigatório 
+prever e regular as consequências práticas do que vai acontecer. 
+ 
+Art. 21 → moƟvação qualificada 
+Art. 26 → compromisso administraƟvo 
+ 
+Tese de prova 
+Consensualidade sim; irresponsabilidade fiscal, não. 
+ 
+LEITURA OBRIGATÓRIA — REGIME JURÍDICO E CONSENSUALIDADE 
+ 
+BASE CONSTITUCIONAL E LEGAL 
+
+ 
+ 
+ 
+35 
+www.g7juridico.com.br 
+ 
+JURISPRUDÊNCIA / SÚMULAS 
+• CF, arts. 37, 70 a 75 e 165 a 169. 
+• LRF, arts. 1º, §1º, 14, 14-A, 15 a 17 e 48. 
+• LINDB, arts. 20, 21, 26 e 30. 
+• Lei nº 14.133/2021, arts. 151 a 154. 
+• LC nº 224/2025: benefícios fiscais e alteração da LRF. 
+• ADI 7.633/STF — impacto fiscal e devido processo legislativo. 
+• ADI 2.238/STF — responsabilidade fiscal como padrão nacional. 
+ 
+8. PRINCÍPIOS GERAIS APLICÁVEIS 
+ 
+• Legalidade orçamentária 
+Arts. 37, 165, 167 e 169, CF 
+ 
+• Planejamento 
+PPA, LDO e LOA como sistema integrado. 
+Tudo que lei regular na forma de planejamento ou etapas de planejamento, são sempre 
+obrigatórias. 
+O planejamento no setor público é determinante e para o setor privado é indicativo. 
+ 
+• Responsabilidade fiscal 
+Art. 1º, §1º, LRF: ação planejada e transparente, prevenção de riscos e correção de desvios. 
+A responsabilidade fiscal não está mais presa a dados e números abstratos. Ela agora 
+também olha para o resultado no sentido de eficiência, eficácia e qualidade do gasto público. 
+ 
+• Transparência e controle 
+Art. 70, CF; LRF; Lei de Acesso à Informação; dados abertos fiscais. 
+ 
+• Sustentabilidade fiscal 
+Art. 163, CF; LC 200/2023; equilíbrio intertemporal. 
+Significa fazer o máximo permitido por lei, sem comprometer as gerações futuras, sem 
+prejudicar os próximos exercícios financeiros, ou em outras palavras, se eu vou implementar 
+novas medidas, devem ser devidamente planejadas com responsabilidade. 
+
+ 
+ 
+ 
+36 
+www.g7juridico.com.br 
+ 
+ 
+ 
+Ponto de prova 
+Controle financeiro envolve legalidade, legitimidade, economicidade, eficiência, transparência 
+e resultado. 
+ 
+LEITURA OBRIGATÓRIA — PRINCÍPIOS GERAIS 
+ 
+BASE CONSTITUCIONAL E LEGAL 
+JURISPRUDÊNCIA / SÚMULAS 
+• CF, arts. 37, caput; 70; 165; 167; 169. 
+• LRF, arts. 1º, §1º, 4º, 9º, 48 e 48-A. 
+• LC nº 200/2023, arts. 1º a 5º. 
+• Lei nº 12.527/2011: transparência e acesso à informação. 
+• ADPF 854/STF — transparência, rastreabilidade e republicanismo orçamentário. 
+• Súmula 347/STF — controle de constitucionalidade pelos Tribunais de Contas no exercício de 
+suas atribuições. 
+ 
+9.1 FEDERALISMO FINANCEIRO: AUTONOMIA × VINCULAÇÃO 
+ 
+• Regra estrutural: autonomia dos entes 
+O Brasil adota federalismo por cooperação. 
+Base: Base constitucional: 
+Art. 1º, CF (forma federativa) 
+Art. 18, CF (organização político-administrativa) 
+Art. 30, III, CF (competência financeira municipal) 
+ 
+• Conteúdo da autonomia financeira 
+Cada ente possui competência para: 
+instituir receitas próprias (arts. 145–156, CF) 
+elaborar seu orçamento (art. 165, CF) 
+gerir despesas 
+contrair crédito (com limites) 
+
+ 
+ 
+ 
+37 
+www.g7juridico.com.br 
+ 
+ 
+ 
+Ponto de prova 
+✔ autonomia financeira = elemento essencial da Federação 
+ 
+REGRA: INDEPENDÊNCIA ENTRE OS ENTES 
+ 
+✔ Não há hierarquia entre União, Estados, DF e Municípios. 
+Fundamento: princípio federativo — arts. 1º e 18, CF. 
+ 
+Consequência 
+A União não pode interferir livremente na gestão financeira dos demais entes. 
+ 
+EXCEÇÕES: VINCULAÇÃO / COORDENAÇÃO 
+A autonomia é limitada por normas nacionais obrigatórias. 
+Nos casos em que a Constituição estabelece que a União, eventualmente, poderá 
+interferir. 
+ 
+• Normas gerais de Direito Financeiro 
+Art. 24, I e II, CF; art. 163, CF 
+Exemplos: Lei 4.320/1964, LRF, LC 200/2023, LC 224/2025. 
+ 
+• Jurisprudência relevante 
+ADI 2238/STF: LRF é norma nacional obrigatória que vincula todos os entes federativos. 
+ 
+(2) LIMITES FISCAIS E RESPONSABILIDADE 
+ 
+Base: Base constitucional 
+Arts. 163, 167 e 169, CF 
+ 
+Base: Base infraconstitucional 
+LRF: arts. 1º, 9º, 14, 14-A, 19, 20, 22, 23, 29 a 42. 
+ 
+
+ 
+ 
+ 
+38 
+www.g7juridico.com.br 
+ 
+✔ Limites obrigatórios 
+Despesa com pessoal 
+Endividamento 
+Operações de crédito 
+Metas fiscais 
+Restos a pagar e disponibilidade de caixa 
+Benefícios fiscais 
+ 
+• Atualização 
+LC nº 212/2025 criou o art. 41-A da LRF, com restrições a partir de 2027 em caso de insuficiência 
+de caixa persistente. 
+ 
+Jurisprudência: ADI 6357/STF — flexibilização fiscal é excepcional e exige fundamento 
+constitucional. 
+ 
+(3) SISTEMA ORÇAMENTÁRIO NACIONAL 
+Base: 
+Art. 165, CF 
+ 
+✔ Estrutura obrigatória para TODOS: 
+1. PPA 
+2. LDO 
+3. LOA 
+ 
+Efeito 
+✔ há padronização mínima nacional 
+ 
+Bloco 4 
+ 
+(4) CONTROLE EXTERNO E PADRÕES NACIONAIS 
+Base constitucional 
+Arts. 70 a 75, CF 
+
+ 
+ 
+ 
+39 
+www.g7juridico.com.br 
+ 
+Controle interno é feito pelo órgão de controle interno que cada ente está obrigado a 
+constituir, o controle externo, que é o controle finalístico repressivo, vai vir através do Poder 
+Legislativo, com o auxílio do Tribunal de Contas. 
+ 
+• Controle externo 
+Titular político: Poder Legislativo 
+Órgão técnico: Tribunal de Contas 
+ 
+• Atualização constitucional 
+EC nº 139/2026 alterou os arts. 31 e 75 da CF para estabelecer que os Tribunais de Contas são 
+órgãos permanentes e essenciais ao controle externo da Administração Pública. 
+ 
+• Efeitos 
+✔ vedação de extinção dos órgãos existentes 
+✔ vedação de criação ou instalação de novos Tribunais/Conselhos de Contas municipais 
+✔ reforço da simetria nacional do controle financeiro 
+ 
+Ponto de prova 
+Controle externo não elimina autonomia federativa, mas impõe conformidade financeira. 
+ 
+(5) TRANSFERÊNCIAS INTERGOVERNAMENTAIS 
+Base: 
+Arts. 157 a 162, CF 
+Aqui estamos falando do que se chama pacto federativo financeiro. Como o nosso 
+federalismo é um federalismo por cooperação, a Constituição Federal conferiu para a União as 
+principais competências de arrecadação tributária. 
+ 
+✔ Repartição de receitas: 
+1. obrigatória 
+2. vinculante 
+ 
+Efeito 
+✔ limita autonomia financeira plena 
+
+ 
+ 
+ 
+40 
+www.g7juridico.com.br 
+ 
+(6) CONDICIONANTES PARA OPERAÇÕES DE CRÉDITO 
+ 
+Base: 
+Art. 52, CF (Senado) 
+ 
+LRF 
+✔ União (via Senado) fixa: 
+I - limites de endividamento 
+II - condições para crédito 
+ 
+Consequência 
+✔ entes subnacionais submetem-se a controle federal 
+ 
+(7) INTERVENÇÃO COMO MECANISMO EXTREMO 
+ 
+Base: 
+Arts. 34 e 35, CF 
+ 
+✔ Hipóteses: 
+I - não pagamento da dívida fundada 
+II - descumprimento de ordem judicial 
+ 
+Estão sujeitos a intervenção, mecanismo de intervenção federal ou estadual. 
+Natureza 
+✔ quebra excepcional da autonomia 
+ 
+QUADRO-SÍNTESE 
+ 
+Regra → autonomia ﬁnanceira dos entes. 
+Não há hierarquia federativa. 
+ 
+Há vinculação obrigatória em: 
+✔ normas gerais de Direito Financeiro 
+
+ 
+ 
+ 
+41 
+www.g7juridico.com.br 
+ 
+✔ responsabilidade fiscal 
+✔ estrutura PPA/LDO/LOA 
+✔ controle externo 
+✔ transferências constitucionais 
+✔ endividamento e operações de crédito 
+✔ mínimos de saúde e educação 
+✔ benefícios fiscais e renúncias de receita 
+ 
+Atualizações obrigatórias 
+EC 135/2024 → beneİcios ﬁscais e vinculações 
+EC 136/2025 → precatórios e dívidas previdenciárias 
+EC 139/2026 → Tribunais de Contas 
+LC 224/2025 → art. 14-A da LRF 
+ 
+Ponto crítico 
+Autonomia federativa ≠ soberania financeira. 
+ 
+LEITURA OBRIGATÓRIA — FEDERALISMO FINANCEIRO 
+ 
+BASE CONSTITUCIONAL E LEGAL 
+JURISPRUDÊNCIA / SÚMULAS 
+• CF, arts. 1º, 18, 30, III, 34, 35, 52, VI a IX. 
+• CF, arts. 157 a 162: repartição de receitas. 
+• CF, arts. 163, 167 e 169: responsabilidade e limites fiscais. 
+• LRF, arts. 19 a 23 e 29 a 42. 
+• EC nº 139/2026: Tribunais de Contas permanentes e essenciais. 
+• ADI 2.238/STF — LRF vincula todos os entes. 
+• ADI 6.357/STF — flexibilização fiscal apenas em cenário excepcional e constitucionalmente 
+justificado. 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+42 
+www.g7juridico.com.br 
+ 
+9.2 POLÍTICAS NACIONAIS E VINCULAÇÃO ORÇAMENTÁRIA 
+ 
+Ideia central 
+A autonomia federativa existe, mas a Constituição impõe políticas públicas nacionais 
+obrigatórias que vinculam escolhas orçamentárias. 
+ 
+Efeitos 
+✔ restringem a discricionariedade orçamentária 
+✔ impõem deveres de gasto mínimo ou implementação 
+✔ condicionam transferências e cooperação federativa 
+ 
+(1) SAÚDE — modelo central 
+Base: arts. 196 a 200, CF 
+SUS: descentralizado, regionalizado, hierarquizado e com direção única em cada esfera. 
+ 
+Vinculação orçamentária 
+Art. 198, §2º, CF: mínimos constitucionais para ações e serviços públicos de saúde. 
+ 
+Mínimos de saúde 
+União → regra vinculada à receita corrente líquida 
+Estados → mínimo de 12% da receita 
+Municípios → mínimo de 15% da receita 
+ 
+(2) EDUCAÇÃO 
+ 
+Base constitucional 
+Art. 212, CF 
+ 
+Art. 212. A União aplicará, anualmente, nunca menos de dezoito, e os Estados, o Distrito Federal 
+e os Municípios vinte e cinco por cento, no mínimo, da receita resultante de impostos, 
+compreendida a proveniente de transferências, na manutenção e desenvolvimento do ensino. 
+
+ 
+ 
+ 
+43 
+www.g7juridico.com.br 
+ 
+§ 1º A parcela da arrecadação de impostos transferida pela União aos Estados, ao Distrito 
+Federal e aos Municípios, ou pelos Estados aos respectivos Municípios, não é considerada, para 
+efeito do cálculo previsto neste artigo, receita do governo que a transferir. 
+§ 2º Para efeito do cumprimento do disposto no "caput" deste artigo, serão considerados os 
+sistemas de ensino federal, estadual e municipal e os recursos aplicados na forma do art. 213. 
+§ 3º A distribuição dos recursos públicos assegurará prioridade ao atendimento das 
+necessidades do ensino obrigatório, no que se refere a universalização, garantia de padrão de 
+qualidade e equidade, nos termos do plano nacional de educacao. (Redação dada pela Emenda 
+Constitucional nº 59, de 2009) 
+§ 4º Os programas suplementares de alimentação e assistência à saúde previstos no art. 208, 
+VII, serão financiados com recursos provenientes de contribuições sociais e outros recursos 
+orçamentários. 
+§ 5º A educação básica pública terá como fonte adicional de financiamento a contribuição social 
+do salário-educação, recolhida pelas empresas na forma da lei. (Redação dada pela Emenda 
+Constitucional nº 53, de 2006) (Vide Decreto nº 6.003, de 2006) 
+§ 6º As cotas estaduais e municipais da arrecadação da contribuição social do salário-educação 
+serão distribuídas proporcionalmente ao número de alunos matriculados na educação básica 
+nas respectivas redes públicas de ensino. (Incluído pela Emenda Constitucional nº 53, de 2006) 
+§ 7º É vedado o uso dos recursos referidos no caput e nos §§ 5º e 6º deste artigo para pagamento 
+de aposentadorias e de pensões. (Incluído pela Emenda Constitucional nº 108, de 2020) 
+§ 8º Na hipótese de extinção ou de substituição de impostos, serão redefinidos os percentuais 
+referidos no caput deste artigo e no inciso II do caput do art. 212-A, de modo que resultem 
+recursos vinculados à manutenção e ao desenvolvimento do ensino, bem como os recursos 
+subvinculados aos fundos de que trata o art. 212-A desta Constituição, em aplicações 
+equivalentes às anteriormente praticadas. (Incluído pela Emenda Constitucional nº 108, de 
+2020) 
+§ 9º A lei disporá sobre normas de fiscalização, de avaliação e de controle das despesas com 
+educação nas esferas estadual, distrital e municipal. (Incluído pela Emenda Constitucional nº 
+108, de 2020) 
+ 
+• Vinculação mínima 
+• FUNDEB 
+Art. 212-A, CF 
+
+ 
+ 
+ 
+44 
+www.g7juridico.com.br 
+ 
+✔ mecanismo nacional de redistribuição 
+✔ complementação da União 
+✔ coordenação federativa 
+• Atualização relevante 
+EC nº 135/2024 alterou pontos do Fundeb e reforçou a conexão entre vinculações, educação em 
+tempo integral e sustentabilidade fiscal. 
+Impacto na autonomia 
+Parte relevante do orçamento fica constitucionalmente vinculada, reduzindo a margem de 
+escolha discricionária do gestor. 
+ 
+Mínimos da educação 
+União → 18% da receita resultante de impostos 
+Estados, DF e Municípios → 25% da receita resultante de impostos 
+ 
+(3) SEGURIDADE SOCIAL 
+ 
+Base: Arts. 194 a 204, CF 
+ 
+• Estrutura 
+Sistema integrado: 
+saúde 
+previdência 
+assistência social 
+ 
+• Característica 
+✔ orçamento próprio (art. 165, §5º, III, CF) 
+✔ fontes vinculadas 
+ 
+Impacto: 
+✔ receitas e despesas vinculadas constitucionalmente 
+✔ limitação relevante da autonomia 
+ 
+ 
+
+ 
+ 
+ 
+45 
+www.g7juridico.com.br 
+ 
+(4) ASSISTÊNCIA SOCIAL 
+ 
+Base constitucional 
+Art. 203, CF 
+ 
+• Características 
+✔ política nacional descentralizada 
+✔ execução compartilhada 
+✔ proteção a vulnerabilidades sociais 
+ 
+Exemplo central 
+Benefício de Prestação Continuada — BPC. 
+ 
+• Jurisprudência relevante 
+RE 567985/STF: relativização do critério estrito de renda para acesso ao BPC, conforme análise 
+concreta da vulnerabilidade. 
+ 
+Impacto financeiro 
+Benefícios assistenciais são despesas obrigatórias relevantes, exigem previsão orçamentária e 
+condicionam a margem fiscal da União. 
+ 
+(5) PISO NACIONAL DO MAGISTÉRIO 
+ 
+Base: Art. 206, VIII, CF 
+Lei: Lei 11.738/2008 
+ 
+• Jurisprudência 
+ADI 4167 STF 
+ 
+• Tese 
+✔ União pode fixar piso nacional 
+✔ vincula Estados e Municípios 
+ 
+
+ 
+ 
+ 
+46 
+www.g7juridico.com.br 
+ 
+Impacto 
+✔ interfere diretamente na despesa com pessoal 
+✔ limita autonomia financeira 
+ 
+(6) SEGURANÇA PÚBLICA (COORDENAÇÃO NACIONAL) 
+ 
+Base: Art. 144, CF 
+ 
+• Característica 
+✔ competência compartilhada 
+✔ coordenação nacional crescente 
+ 
+Impacto 
+✔ menor grau de vinculação orçamentária direta 
+✔ maior coordenação institucional 
+ 
+(7) POLÍTICAS AMBIENTAIS 
+ 
+Base: 
+Art. 225, CF 
+ 
+• Estrutura 
+✔ competência comum (art. 23, CF) 
+✔ normas gerais federais 
+ 
+Impacto 
+✔ vinculação indireta (obrigações de atuação) 
+✔ possível impacto orçamentário 
+ 
+(8) REGIME FISCAL E RESPONSABILIDADE 
+ 
+Base constitucional 
+
+ 
+ 
+ 
+47 
+www.g7juridico.com.br 
+ 
+Art. 163, CF 
+Arts. 165 a 169, CF 
+ 
+Normas centrais 
+LRF — LC 101/2000 
+Regime Fiscal Sustentável — LC 200/2023 
+LC 212/2025 — Propag e art. 41-A da LRF 
+LC 214/2025 — reforma tributária e reflexos na RCL 
+LC 224/2025 — benefícios fiscais e art. 14-A da LRF 
+ 
+Conteúdo 
+✔ metas fiscais 
+✔ limites obrigatórios 
+✔ despesa com pessoal 
+✔ endividamento 
+✔ renúncia de receita 
+✔ transparência e controle 
+ 
+Impacto 
+Vinculação transversal sobre todas as políticas públicas. 
+ 
+MODELO CONSTITUCIONAL (SÍNTESE) → FEDERALISMO COOPERATIVO 
+ 
+Características: 
+autonomia relativa 
+coordenação nacional 
+vinculações constitucionais 
+execução descentralizada 
+ 
+• Regra; ✔ autonomia orçamentária 
+• Exceção relevante: ✔ políticas nacionais obrigatórias 
+ 
+
+ 
+ 
+ 
+48 
+www.g7juridico.com.br 
+ 
+• Principais hipóteses 
+saúde (art. 198) 
+educação (art. 212) 
+FUNDEB (art. 212-A) 
+seguridade social (arts. 194–204) 
+assistência social (art. 203) 
+piso do magistério (art. 206, VIII) 
+responsabilidade fiscal (LRF) 
+ 
+LEITURA OBRIGATÓRIA — POLÍTICAS NACIONAIS E ORÇAMENTO 
+ 
+BASE CONSTITUCIONAL E LEGAL 
+JURISPRUDÊNCIA / SÚMULAS 
+• CF, arts. 196 a 200 e art. 198, §2º: saúde. 
+Art. 196. A saúde é direito de todos e dever do Estado, garantido mediante políticas sociais e 
+econômicas que visem à redução do risco de doença e de outros agravos e ao acesso universal 
+e igualitário às ações e serviços para sua promoção, proteção e recuperação. 
+ 
+Art. 200. Ao sistema único de saúde compete, além de outras atribuições, nos termos da lei: 
+I - controlar e fiscalizar procedimentos, produtos e substâncias de interesse para a saúde e 
+participar da produção de medicamentos, equipamentos, imunobiológicos, hemoderivados e 
+outros insumos; 
+II - executar as ações de vigilância sanitária e epidemiológica, bem como as de saúde do 
+trabalhador; 
+III - ordenar a formação de recursos humanos na área de saúde; 
+IV - participar da formulação da política e da execução das ações de saneamento básico; 
+V - incrementar, em sua área de atuação, o desenvolvimento científico e tecnológico e a 
+inovação; (Redação dada pela Emenda Constitucional nº 85, de 2015) 
+VI - fiscalizar e inspecionar alimentos, compreendido o controle de seu teor nutricional, bem 
+como bebidas e águas para consumo humano; 
+VII - participar do controle e fiscalização da produção, transporte, guarda e utilização de 
+substâncias e produtos psicoativos, tóxicos e radioativos; 
+VIII - colaborar na proteção do meio ambiente, nele compreendido o do trabalho. 
+
+ 
+ 
+ 
+49 
+www.g7juridico.com.br 
+ 
+ 
+Art. 198. As ações e serviços públicos de saúde integram uma rede regionalizada e hierarquizada 
+e constituem um sistema único, organizado de acordo com as seguintes diretrizes: (Vide ADPF 
+672) 
+(...) 
+§ 2º A União, os Estados, o Distrito Federal e os Municípios aplicarão, anualmente, em ações e 
+serviços públicos de saúde recursos mínimos derivados da aplicação de percentuais calculados 
+sobre: (Incluído pela Emenda Constitucional nº 29, de 2000) 
+(...) 
+ 
+• CF, arts. 205 a 214, especialmente 206, VIII; 212; 212-A: educação e FUNDEB. 
+Art. 205. A educação, direito de todos e dever do Estado e da família, será promovida e 
+incentivada com a colaboração da sociedade, visando ao pleno desenvolvimento da pessoa, seu 
+preparo para o exercício da cidadania e sua qualificação para o trabalho. 
+ 
+Art. 214. A lei estabelecerá o plano nacional de educação, de duração decenal, com o objetivo 
+de articular o sistema nacional de educação em regime de colaboração e definir diretrizes, 
+objetivos, metas e estratégias de implementação para assegurar a manutenção e 
+desenvolvimento do ensino em seus diversos níveis, etapas e modalidades por meio de ações 
+integradas dos poderes públicos das diferentes esferas federativas que conduzam a:         
+(Redação dada pela Emenda Constitucional nº 59, de 2009) 
+I - erradicação do analfabetismo; 
+II - universalização do atendimento escolar; 
+III - melhoria da qualidade do ensino; 
+IV - formação para o trabalho; 
+V - promoção humanística, científica e tecnológica do País. 
+VI - estabelecimento de meta de aplicação de recursos públicos em educação como proporção 
+do produto interno bruto.      
+ 
+• CF, arts. 194 a 204: seguridade e assistência social. 
+ 
+
+ 
+ 
+ 
+50 
+www.g7juridico.com.br 
+ 
+Art. 194. A seguridade social compreende um conjunto integrado de ações de iniciativa dos 
+Poderes Públicos e da sociedade, destinadas a assegurar os direitos relativos à saúde, à 
+previdência e à assistência social. 
+Parágrafo único. Compete ao Poder Público, nos termos da lei, organizar a seguridade social, 
+com base nos seguintes objetivos: 
+I - universalidade da cobertura e do atendimento; 
+II - uniformidade e equivalência dos benefícios e serviços às populações urbanas e rurais; 
+III - seletividade e distributividade na prestação dos benefícios e serviços; 
+IV - irredutibilidade do valor dos benefícios; 
+V - eqüidade na forma de participação no custeio; 
+VI - diversidade da base de financiamento, identificando-se, em rubricas contábeis específicas 
+para cada área, as receitas e as despesas vinculadas a ações de saúde, previdência e assistência 
+social, preservado o caráter contributivo da previdência social; (Redação dada pela Emenda 
+Constitucional nº 103, de 2019) 
+VII - caráter democrático e descentralizado da administração, mediante gestão quadripartite, 
+com participação dos trabalhadores, dos empregadores, dos aposentados e do Governo nos 
+órgãos colegiados. (Redação dada pela Emenda Constitucional nº 20, de 1998) 
+ 
+ 
+• CF, arts. 144 e 225: segurança pública e meio ambiente. 
+Art. 144. A segurança pública, dever do Estado, direito e responsabilidade de todos, é exercida 
+para a preservação da ordem pública e da incolumidade das pessoas e do patrimônio, através 
+dos seguintes órgãos: 
+I - polícia federal; 
+II - polícia rodoviária federal; 
+III - polícia ferroviária federal; 
+IV - polícias civis; 
+V - polícias militares e corpos de bombeiros militares. 
+VI - polícias penais federal, estaduais e distrital.      
+ 
+Art. 204. As ações governamentais na área da assistência social serão realizadas com recursos 
+do orçamento da seguridade social, previstos no art. 195, além de outras fontes, e organizadas 
+com base nas seguintes diretrizes: 
+
+ 
+ 
+ 
+51 
+www.g7juridico.com.br 
+ 
+I - descentralização político-administrativa, cabendo a coordenação e as normas gerais à esfera 
+federal e a coordenação e a execução dos respectivos programas às esferas estadual e 
+municipal, bem como a entidades beneficentes e de assistência social; 
+II - participação da população, por meio de organizações representativas, na formulação das 
+políticas e no controle das ações em todos os níveis. 
+Parágrafo único. É facultado aos Estados e ao Distrito Federal vincular a programa de apoio à 
+inclusão e promoção social até cinco décimos por cento de sua receita tributária líquida, vedada 
+a aplicação desses recursos no pagamento de: (Incluído pela Emenda Constitucional nº 42, de 
+19.12.2003) 
+I - despesas com pessoal e encargos sociais; (Incluído pela Emenda Constitucional nº 42, de 
+19.12.2003) 
+II - serviço da dívida; (Incluído pela Emenda Constitucional nº 42, de 19.12.2003) 
+III - qualquer outra despesa corrente não vinculada diretamente aos investimentos ou ações 
+apoiados. (Incluído pela Emenda Constitucional nº 42, de 19.12.2003) 
+ 
+• LC nº 141/2012; Lei nº 11.738/2008. 
+• RE 567.985/STF — BPC e relativização do critério econômico estrito. 
+• ADI 4.167/STF — constitucionalidade do piso nacional do magistério. 
+ 
+10. JURISPRUDÊNCIA ESTRUTURANTE — ORÇAMENTO SECRETO (RP9) 
+ 
+• Contexto institucional 
+As chamadas emendas de relator — RP9 — foram utilizadas para alocação de recursos sem 
+identificação suficiente dos responsáveis políticos pela indicação. 
+ 
+RP9 era a chamada de orçamento secreto, porque eram emendas parlamentares à lei 
+orçamentária anual, privativas do relator. Era um tipo de ferramenta de interferência do 
+Legislativo sobre o planejamento e execução do orçamento federal. 
+ 
+ 
+Problemas centrais 
+✔ baixa transparência 
+✔ dificuldade de rastreabilidade 
+
+ 
+ 
+ 
+52 
+www.g7juridico.com.br 
+ 
+✔ critérios opacos de distribuição 
+✔ fragilização do controle social e externo 
+ 
+Base formal 
+Inserção na LOA e operacionalização pela relatoria-geral do orçamento. 
+ 
+Questão constitucional 
+A legalidade formal da dotação não basta: orçamento público exige transparência material, 
+controle democrático e identificação dos responsáveis. 
+ 
+10.2 CONTROLE CONSTITUCIONAL — ADPF 854 E CONEXAS 
+ 
+Questão jurídica central 
+Saber se a execução orçamentária por meio de RP9 respeitava publicidade, impessoalidade, 
+moralidade, transparência e republicanismo. 
+ 
+Fundamentos do STF 
+ 
+(1) Publicidade 
+Art. 37, caput, CF 
+Não basta publicação formal: exige-se transparência efetiva. 
+ 
+(2) Rastreabilidade 
+A execução deve permitir identificar origem da indicação, beneficiário, objeto, execução, 
+pagamento e prestação de contas. 
+ 
+Tese de prova 
+Recursos públicos não podem circular em circuito opaco de decisão política. 
+ 
+(3) PRINCÍPIO DA TRANSPARÊNCIA 
+ 
+Base constitucional 
+Art. 37, caput, CF 
+
+ 
+ 
+ 
+53 
+www.g7juridico.com.br 
+ 
+Art. 70, CF 
+LRF — transparência da gestão fiscal 
+ 
+Conteúdo 
+A transparência é requisito material da despesa pública. 
+ 
+(4) PRINCÍPIO REPUBLICANO 
+ 
+Base 
+Art. 1º, CF 
+Interpretação 
+Recursos públicos não podem ser apropriados politicamente de modo opaco ou personalista. 
+ 
+(5) SEPARAÇÃO DE PODERES 
+ 
+Base 
+Art. 2º, CF 
+ 
+Problema identificado 
+Distorção do processo orçamentário e deslocamento informal de poder decisório para atores 
+não identificados. 
+ 
+(6) DEVIDO PROCESSO ORÇAMENTÁRIO 
+ 
+Base constitucional 
+Arts. 165 e 166, CF 
+ 
+Tese 
+O orçamento exige previsibilidade, compatibilidade, motivação, controle, publicidade e 
+racionalidade. 
+ 
+Conclusão do STF 
+Inconstitucionalidade do modelo de orçamento secreto baseado em RP9. 
+
+ 
+ 
+ 
+54 
+www.g7juridico.com.br 
+ 
+ 
+Determinações estruturais 
+✔ transparência integral 
+✔ identificação dos autores das indicações 
+✔ publicidade dos critérios de distribuição 
+✔ rastreabilidade da execução 
+✔ controle sobre beneficiários e objeto 
+ 
+Atualização 2025/2026 
+A ADPF 854 continuou a produzir efeitos estruturais sobre emendas parlamentares, 
+especialmente quanto a plano de trabalho, conta específica, controle e prestação de contas. 
+ 
+ 
+IMPACTO SISTÊMICO NO DIREITO FINANCEIRO 
+ 
+(1) Reforço da juridicidade do orçamento 
+O orçamento deixa de ser visto como mera peça política e se consolida como ato jurídico-
+financeiro controlável. 
+ 
+(2) Transparência como requisito de validade material 
+Legalidade formal é insuficiente sem rastreabilidade e controle democrático. 
+ 
+(3) Integração com a LRF 
+A decisão reforça transparência fiscal, responsabilidade na gestão e controle da execução da 
+despesa. 
+ 
+Leitura para magistratura 
+Tese-chave: o STF declarou inconstitucional o orçamento secreto por violação à publicidade, 
+transparência, impessoalidade e republicanismo. 
+ 
+Tese avançada: o julgamento constitucionaliza materialmente o orçamento e amplia o controle 
+judicial sobre práticas orçamentárias opacas. 
+ 
+
+ 
+ 
+ 
+55 
+www.g7juridico.com.br 
+ 
+ 
+LEITURA OBRIGATÓRIA — ORÇAMENTO SECRETO E RP9 
+ 
+BASE CONSTITUCIONAL E LEGAL 
+JURISPRUDÊNCIA / SÚMULAS 
+• CF, arts. 1º, 2º, 37, caput, 70, 165 e 166. 
+ 
+Art. 1º A República Federativa do Brasil, formada pela união indissolúvel dos Estados e 
+Municípios e do Distrito Federal, constitui-se em Estado Democrático de Direito e tem como 
+fundamentos: 
+I - a soberania; 
+II - a cidadania; 
+III - a dignidade da pessoa humana; 
+IV - os valores sociais do trabalho e da livre iniciativa;         (Vide Lei nº 13.874, de 2019) 
+V - o pluralismo político. 
+Parágrafo único. Todo o poder emana do povo, que o exerce por meio de representantes eleitos 
+ou diretamente, nos termos desta Constituição. 
+ 
+Art. 2º São Poderes da União, independentes e harmônicos entre si, o Legislativo, o Executivo e 
+o Judiciário. 
+ 
+Art. 37. A administração pública direta e indireta de qualquer dos Poderes da União, dos Estados, 
+do Distrito Federal e dos Municípios obedecerá aos princípios de legalidade, impessoalidade, 
+moralidade, publicidade e eficiência e, também, ao seguinte:  (...) 
+ 
+• LRF, arts. 48 e 48-A: transparência fiscal. 
+Art. 48. São instrumentos de transparência da gestão fiscal, aos quais será dada ampla 
+divulgação, inclusive em meios eletrônicos de acesso público: os planos, orçamentos e leis de 
+diretrizes orçamentárias; as prestações de contas e o respectivo parecer prévio; o Relatório 
+Resumido da Execução Orçamentária e o Relatório de Gestão Fiscal; e as versões simplificadas 
+desses documentos. (...) 
+ 
+
+ 
+ 
+ 
+56 
+www.g7juridico.com.br 
+ 
+Art. 48-A.  Para os fins a que se refere o inciso II do parágrafo único do art. 48, os entes da 
+Federação disponibilizarão a qualquer pessoa física ou jurídica o acesso a informações 
+referentes a:                 (Incluído pela Lei Complementar nº 131, de 2009). 
+I – quanto à despesa: todos os atos praticados pelas unidades gestoras no decorrer da execução 
+da despesa, no momento de sua realização, com a disponibilização mínima dos dados referentes 
+ao número do correspondente processo, ao bem fornecido ou ao serviço prestado, à pessoa 
+física ou jurídica beneficiária do pagamento e, quando for o caso, ao procedimento licitatório 
+realizado;                  (Incluído pela Lei Complementar nº 131, de 2009). 
+II – quanto à receita: o lançamento e o recebimento de toda a receita das unidades gestoras, 
+inclusive referente a recursos extraordinários.                  (Incluído pela Lei Complementar nº 131, 
+de 2009). 
+ 
+Art. 49. As contas apresentadas pelo Chefe do Poder Executivo ficarão disponíveis, durante todo 
+o exercício, no respectivo Poder Legislativo e no órgão técnico responsável pela sua elaboração, 
+para consulta e apreciação pelos cidadãos e instituições da sociedade. 
+Parágrafo único. A prestação de contas da União conterá demonstrativos do Tesouro Nacional 
+e das agências financeiras oficiais de fomento, incluído o Banco Nacional de Desenvolvimento 
+Econômico e Social, especificando os empréstimos e financiamentos concedidos com recursos 
+oriundos dos orçamentos fiscal e da seguridade social e, no caso das agências financeiras, 
+avaliação circunstanciada do impacto fiscal de suas atividades no exercício. 
+ 
+• Lei nº 12.527/2011: publicidade e acesso à informação. 
+• Regras constitucionais de emendas parlamentares e execução orçamentária. 
+• ADPF 854/STF e conexas — inconstitucionalidade do modelo RP9 sem transparência material. 
+ 
+Ementa: DIREITO CONSTITUCIONAL. ARGUIÇÃO DE DESCUMPRIMENTO DE PRECEITO 
+FUNDAMENTAL E AÇÕES DIRETAS DE INCONSTITUCIONALIDADE. TRANSPARÊNCIA E 
+RASTREABILIDADE NO PROCESSO ORÇAMENTÁRIO. ARTS. 163 E SEGUINTES DA CF. 
+SUPERVENIÊNCIA DA LC Nº. 210/2024. INEXISTÊNCIA DE BLOQUEIO GENERALIZADO À 
+EXECUÇÃO DE EMENDAS PARLAMENTARES. MEDIDA CAUTELAR REFERENDADA. 1. A execução 
+de recursos oriundos de emendas parlamentares exige o cumprimento dos pressupostos 
+constitucionais da transparência e da rastreabilidade (163-A da CF). 2. A LC nº. 210/2024 
+constitui avanço no cumprimento das determinações do Plenário desta Corte, ao estabelecer 
+
+ 
+ 
+ 
+57 
+www.g7juridico.com.br 
+ 
+regras acerca da proposição e execução de emendas parlamentares. A referida lei 
+complementar deve ser aplicada em consonância com a Constituição, interpretada pelas 
+decisões do Plenário do STF. 3. Inexiste bloqueio generalizado à execução de emendas 
+parlamentares, cabendo ao ordenador de despesas competente a análise e deliberação 
+motivada, caso a caso, acerca do cumprimento das determinações desta Corte e da LC nº. 
+210/2024 para a continuidade da execução das emendas. 4. Medida cautelar referendada. 
+(ADPF 854 Ref, Relator(a): FLÁVIO DINO, Tribunal Pleno, julgado em 04-12-2024, PROCESSO 
+ELETRÔNICO DJe-s/n  DIVULG 13-03-2025  PUBLIC 14-03-2025) 
+ 
+• Decisões de acompanhamento em 2024/2026: plano de trabalho, conta específica, autoria e 
+rastreabilidade. 
+ 
+ 

@@ -1,0 +1,207 @@
+DIREITO PROCESSUAL CIVIL – FERNANDO GAJARDONI
+Aula 11
+
+Aula: Tutelas provisórias II
+
+www.g7juridico.com.br
+3. Principais questões
+3.1. Fim das tutelas cautelares em espécie (poder geral de 
+cautela do juiz   - 300 a 301) (exceções?)
+3.2. Sumariedade da cognição (probabilidade) (cognição vertical) 
+(graus de probabilidade entre TE/TA/TC - 300 x 311)
+3.3. Urgência ou preventividade (periculum in mora) (300) 
+(diversidade de periculum na TA/TC?) (ñ vale TE)
+3.4.Reversibilidade: precariedade, revogabilidade e mutabilidade 
+(300, § 3º e 296)  (Enunciado 25 ENFAM – irreversibilidade) (fato 
+consumado: STF/Tema 476) (devolução INSS – Tema 692/STJ)
+
+www.g7juridico.com.br
+TEMAS
+• 476/STF: Não é compatível com o regime constitucional de acesso aos cargos 
+públicos a manutenção no cargo, sob fundamento de fato consumado, de 
+candidato não aprovado que nele tomou posse em decorrência de execução 
+provisória de medida liminar ou outro provimento judicial de natureza precária, 
+supervenientemente revogado ou modificado.
+• 692/STJ: A reforma da decisão que antecipa os efeitos da tutela final obriga o 
+autor da ação a devolver os valores dos benefícios previdenciários ou 
+assistenciais recebidos, o que pode ser feito por meio de desconto em valor que 
+não exceda 30% (trinta por cento) da importância de eventual benefício que 
+ainda lhe estiver sendo pago, restituindo-se as partes ao estado anterior e 
+liquidando-se eventuais prejuízos nos mesmos autos, na forma do art. 520, II, do 
+CPC/2015 (art. 475-O, II, do CPC/73).
+4
+
+www.g7juridico.com.br
+3. Principais questões
+3.5. Inexistência de coisa julgada material (310). Exceções
+3.6. Fungibilidade (305, parágrafo (mão dupla) (vale TE?)
+3.7. Responsabilidade objetiva por dano processual (302) (???)
+3.8. Retirada do efeito suspensivo da apelação (1.012 § 1º V)
+3.9. Recurso cabível da decisão sobre tutela provisória (1015, I) 
+(1.012, § 1º, V) e concessão no Tribunal (932, II e 1.021)
+3.10. Aplicação nos Juizados (art. 4º Lei JEF) (enun. 163/FONAJE)
+3.11. Tutela provisória e FP (1.059) (Art. 7º, § 2º, da Lei 
+12.016/09 - STF, ADI 4296)
+
+www.g7juridico.com.br
+ENUNCIADO FONAJE
+ENUNCIADO 163 - Os procedimentos de tutela de urgência requeridos  
+em caráter  antecedente, na forma prevista nos arts. 303 a 310 do 
+CPC/2015, são incompatíveis com o Sistema dos Juizados Especiais 
+(XXXVIII Encontro – Belo Horizonte-MG). 
+
+www.g7juridico.com.br
+3. Principais questões
+3.12. Tutela antecipada antecedente (SATISFATIVA) (art. 303 e §§)
+a) 2 hipóteses de uso: urgência extrema ou estratégia processual (exemplos)
+b) Inicial sumarizada (06 requisitos)
+c) Decisão e aditamento/emenda nos mesmos autos (sem novas custas - §§ 
+3º e 4o) (deferimento da TA - § 1º) (indeferimento da TA - § 6º) 
+PRAZO: STJ, Resp. 1.766.376-TO (3ª T., j. 25.08.20): intimação específica 
+(prazos para aditar/recorrer não concomitantes, são subsequentes)
+d) Não aditamento/emenda – extinção (485 CPC)
+
+www.g7juridico.com.br
+Tutela antecipada antecedente
+Art. 303.  Nos casos em que a urgência for contemporânea à propositura da ação, a petição inicial pode limitar-se ao 
+requerimento da tutela antecipada e à indicação do pedido de tutela final (2), com a exposição da lide (3), do direito 
+que se busca realizar (4) e do perigo de dano ou do risco ao resultado útil do processo (5).
+§ 1o Concedida a tutela antecipada a que se refere o caput deste artigo: I - o autor deverá aditar a petição inicial, com 
+a complementação de sua argumentação, a juntada de novos documentos e a confirmação do pedido de tutela final, 
+em 15 (quinze) dias ou em outro prazo maior que o juiz fixar; II - o réu será citado e intimado para a audiência de 
+conciliação ou de mediação na forma do art. 334; III - não havendo autocomposição, o prazo para contestação será 
+contado na forma do art. 335.
+§ 2o Não realizado o aditamento a que se refere o inciso I do § 1o deste artigo, o processo será extinto sem resolução 
+do mérito.
+§ 3o O aditamento a que se refere o inciso I do § 1o deste artigo dar-se-á nos mesmos autos, sem incidência de novas 
+custas processuais.
+§ 4o Na petição inicial a que se refere o caput deste artigo, o autor terá de indicar o valor da causa, que deve levar em 
+consideração o pedido de tutela final (6).
+§ 5o O autor indicará na petição inicial, ainda, que pretende valer-se do benefício previsto no caput deste artigo (1).
+§ 6o Caso entenda que não há elementos para a concessão de tutela antecipada, o órgão jurisdicional determinará a 
+emenda da petição inicial em até 5 (cinco) dias, sob pena de ser indeferida e de o processo ser extinto sem resolução de 
+mérito.
+
+www.g7juridico.com.br
+3. Principais questões
+3.13. Estabilização da tutela antecipada antecedente (art. 304)
+a) Funcionamento da técnica da estabilização no Brasil (304 §§ 1º e 3º)
+b) Não cabimento da estabilização: TAI, TCA, TCI, TE e TAA Parcial (?)
+c) Condição para ñ ocorrência da estabilização: recurso? (304, caput) 
+(Resp. 1.760.966/SP X  REsp 1.797.365-RS) (conhecimento – 28 ENFAM)
+d) Sentença e extinção da TAA (304, § 1º) (honorários – enunc. 18 ENFAM)
+e) Revisão/reforma/invalidação da TA estabilizada (304, §§ 2º e 4º) 
+(s/limite tema) (TA - 26 ENFAM)
+f) Prazo p/ “ação revisional” (2 POSIÇÕES) e termo inicial (304, § 1º e § 5º)
+g) Coisa julgada e cabimento de ação rescisória após 02 anos (27 ENFAM)
+
+www.g7juridico.com.br
+ENUNCIADOS ENFAM
+18. Na estabilização da tutela antecipada, o réu ficará isento do 
+pagamento das custas e os honorários deverão ser fixados no 
+percentual de 5% sobre o valor da causa (art. 304, caput, c/c o art. 701, 
+caput, do CPC/2015). 
+25. A vedação da concessão de tutela de urgência cujos efeitos possam 
+ser irreversíveis (art. 300, § 3º, do CPC/2015) pode ser afastada no caso 
+concreto com base na garantia do acesso à Justiça (art. 5º, XXXV, da 
+CRFB).
+
+www.g7juridico.com.br
+ENUNCIADOS ENFAM
+26. Caso a demanda destinada a rever, reformar ou invalidar a tutela 
+antecipada estabilizada seja ajuizada tempestivamente, poderá ser 
+deferida em caráter liminar a antecipação dos efeitos da revisão, reforma 
+ou invalidação pretendida, na forma do art. 296, parágrafo único, do 
+CPC/2015, desde que demonstrada a existência de outros elementos 
+que ilidam os fundamentos da decisão anterior.
+
+www.g7juridico.com.br
+ENUNCIADOS ENFAM
+27. Não é cabível ação rescisória contra decisão estabilizada na forma do 
+art. 304 do CPC/2015.
+28. Admitido o recurso interposto na forma do art. 304 do CPC/2015, 
+converte-se o rito antecedente em principal para apreciação definitiva do 
+mérito da causa, independentemente do provimento ou não do referido 
+recurso.
+
+www.g7juridico.com.br
+3. Principais questões
+3.14. Tutela cautelar antecedente (CONSERVATIVA) (arts. 305/310 CPC)
+a)
+inicial sumarizada (extrema urgência) (04 requisitos – 305 e 308) (valor da 
+causa – enunciado 44 CJF)
+b)
+formulação do pedido principal em 30 dias úteis (STJ, EREsp 2066868) 
+(sem 
+novas 
+custas 
+–
+ENAM/2024) 
+e 
+consequências 
+da 
+não 
+formulação/efetivação da tutela concedida (308 e 309) (Exceções: Tema
+1249/STJ)
+
+www.g7juridico.com.br
+TEMA 1249/STJ
+I - As medidas protetivas de urgência (MPUs) têm natureza jurídica de tutela inibitória e sua 
+vigência não se subordina à existência (atual ou vindoura) de boletim de ocorrência, 
+inquérito policial, processo cível ou criminal.
+II - A duração das MPUs vincula-se à persistência da situação de risco à mulher, razão pela 
+qual devem ser fixadas por prazo temporalmente indeterminado;
+III - Eventual reconhecimento de causa de extinção de punibilidade, arquivamento do 
+inquérito policial ou absolvição do acusado não origina, necessariamente, a extinção da 
+medida protetiva de urgência, máxime pela possibilidade de persistência da situação de risco 
+ensejadora da concessão da medida.
+IV - Não se submetem a prazo obrigatório de revisão periódica, mas devem ser reavaliadas 
+pelo magistrado, de ofício ou a pedido do interessado, quando constatado concretamente o 
+esvaziamento da situação de risco. A revogação deve sempre ser precedida de contraditório, 
+com as oitivas da vítima e do suposto agressor. Em caso de extinção da medida, a ofendida 
+deve ser comunicada, nos termos do art. 21 da Lei n. 11.340/2006.
+14
+
+www.g7juridico.com.br
+Tutela cautelar antecedente
+Art. 305. A petição inicial da ação que visa à prestação de tutela cautelar em caráter antecedente indicará a lide  e seu 
+fundamento (2), a exposição sumária do direito que se objetiva assegurar (3) e o perigo de dano ou o risco ao resultado 
+útil do processo (4).
+Art. 308. Efetivada a tutela cautelar, o pedido principal terá de ser formulado pelo autor no prazo de 30 (trinta) dias, 
+caso em que será apresentado nos mesmos autos em que deduzido o pedido de tutela cautelar, não dependendo do 
+adiantamento de novas custas processuais (1 - valor da causa – pedido principal).
+
+www.g7juridico.com.br
+3. Principais questões
+3.15. Tutela da evidência (SATISFATIVA) (art. 311 CPC)
+a) Inicial completa (formulação do pedido principal) (SÓ INCIDENTAL)
+b) Hipóteses de cabimento (04 parte geral + parte especial + Lei 
+12.529/2011, conforme Lei 14.470/2022) (ampliação e intepretação 
+extensiva  - 30 e 31 ENFAM)
+c) Possibilidade de concessão liminar (311, parágrafo único, e 9º, CPC)
+
+www.g7juridico.com.br
+Art. 47.  Os prejudicados, por si ou pelos legitimados referidos no art. 82 da Lei no 
+8.078, de 11 de setembro de 1990, poderão ingressar em juízo para, em defesa de 
+seus interesses individuais ou individuais homogêneos, obter a cessação de práticas 
+que constituam infração da ordem econômica, bem como o recebimento de 
+indenização por perdas e danos sofridos, independentemente do inquérito ou 
+processo administrativo, que não será suspenso em virtude do ajuizamento de ação. 
+(...)
+Art. 47-A. A decisão do Plenário do Tribunal referida no art. 93 desta Lei é apta a 
+fundamentar a concessão de tutela da evidência, permitindo ao juiz decidir 
+liminarmente nas ações previstas no art. 47 desta Lei.   (Incluído pela Lei nº 
+14.470,de 2022)
+
+www.g7juridico.com.br
+ENUNCIADOS ENFAM
+29. Para a concessão da tutela de evidência prevista no art. 311, III, do 
+CPC/2015, o pedido reipersecutório deve ser fundado em prova 
+documental do contrato de depósito e também da mora.
+30. É possível a concessão da tutela de evidência prevista no art. 311, II, 
+do CPC/2015 quando a pretensão autoral estiver de acordo com 
+orientação firmada pelo Supremo Tribunal Federal em sede de controle 
+abstrato de constitucionalidade ou com tese prevista em súmula dos 
+tribunais, independentemente de caráter vinculante.
+ 31. A concessão da tutela de evidência prevista no art. 311, II, do 
+CPC/2015 independe do trânsito em julgado da decisão paradigma.

@@ -1,0 +1,649 @@
+______________________________________________________________________________ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+INTENSIVO II 
+DIREITO PENAL 
+CLEBER MASSON 
+AULA 6 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário: 
+1. PARTE ESPECIAL DO CÓDIGO PENAL 
+2. INTRODUÇÃO À PARTE ESPECIAL DO CÓDIGO PENAL 
+2.1. A divisão do Código Penal em partes 
+2.2. Precedência histórica da Parte Especial 
+2.3. Importância prática da Parte Especial 
+2.4. Título do crime 
+2.5. Apresentação da Parte Especial 
+3. CRIMES CONTRA A VIDA 
+3.1. Fundamento constitucional 
+3.2. Espécies, ação penal e competência 
+4. HOMICÍDIO 
+4.1. Conceito de homicídio 
+4.2. Objetividade jurídica 
+
+______________________________________________________________________________ 
+1 
+www.g7juridico.com.br 
+ 
+4.3. Estrutura do tipo penal 
+4.4. Homicídio simples: art. 121, caput 
+5. HOMICÍDIO PRIVILEGIADO: ART. 121, § 1º 
+5.1. Natureza jurídica 
+5.2. Causa de diminuição da pena 
+5.3. Diminuição da pena 
+5.4. Incomunicabilidade do privilégio 
+5.5. Homicídio privilegiado e Lei dos Crimes Hediondos 
+5.6. Hipóteses do privilégio 
+5.6.1. Motivo de relevante valor social 
+5.6.2. Motivo de relevante valor moral 
+5.6.3. Tratamento jurídico da eutanásia 
+5.6.4. Domínio de violenta emoção 
+5.6.5. Privilégio e atenuante genérica: distinções 
+ 
+ 
+PARTE ESPECIAL DO CÓDIGO PENAL  
+INTRODUÇÃO À PARTE ESPECIAL DO CÓDIGO PENAL 
+1. A divisão do Código Penal em partes 
+O Código Penal foi dividido em duas partes. 
+Em primeiro lugar, há uma Parte Geral, dos artigos 1º até o 120. A Parte Geral é aplicável ao 
+Direito Penal como um todo, não apenas ao Código Penal. As regras da Parte Geral do Código 
+Penal aplicam-se, inclusive, aos crimes disciplinados por leis especiais, quando a lei especial não 
+traz uma disposição específica. 
+Quando a legislação especial não traz uma disposição específica, as normas da Parte Geral do 
+Código Penal são aplicáveis à Lei de Drogas, por exemplo, à Lei de Lavagem de Capitais, ao Código 
+de Trânsito Brasileiro e à Lei de Crimes Ambientais, salvo quando a lei específica traz alguma 
+disposição especial. 
+A Parte Especial prevê os crimes em espécie. 
+Mesmo diante dessa constatação, também existem regras gerais na Parte Especial. 
+O artigo 327 do Código Penal traz o conceito de funcionário público para fins penais. Esse conceito 
+vale para o Código Penal e para a legislação extravagante. Para o Direito Penal, o conceito de 
+
+______________________________________________________________________________ 
+1 
+www.g7juridico.com.br 
+ 
+funcionário público está no artigo 327, localizado próximo ao final da Parte Especial do Código 
+Penal. 
+Outro exemplo é o conceito de casa, previsto no artigo 150, parágrafo quarto. O conceito de casa 
+para o Direito Penal não se aplica apenas ao crime de violação de domicílio, mas ao Direito Penal 
+como um todo. Está previsto na Parte Especial. 
+ 
+2. Precedência histórica da Parte Especial 
+O Direito Penal teve início com os crimes em espécie. Não há dúvida quanto a isso. Primeiro, 
+surgiram os crimes em espécie. Então, ao analisar a história, o primeiro crime foi o de lesa-
+majestade e, depois, o segundo crime, o homicídio, o ato de matar alguém. 
+O homicídio, quando se estuda a Parte Geral, é exemplo de tudo. Ao tratar de nexo causal, utiliza-
+se o exemplo do homicídio. Ao tratar de conduta, utiliza-se o exemplo do homicídio. O mesmo 
+ocorre com resultado, adequação típica, legítima defesa e concurso de pessoas. O homicídio é 
+utilizado como exemplo em todos esses casos. 
+Isso ocorre porque o homicídio foi um dos primeiros crimes da história da humanidade. Surgiram 
+os crimes em espécie e, em determinado momento, os estudiosos do Direito Penal tiveram que 
+criar regras gerais para aplicar a esses crimes em espécie. Entretanto, as regras gerais foram 
+criadas quando os crimes já existiam. 
+Crimes surgem a cada dia, no Brasil e no mundo, mas os crimes já existiam. Então, os legisladores 
+e os estudiosos daquela época, de séculos e mais séculos atrás, tiveram que criar institutos que 
+hoje estão na Parte Geral. Por exemplo, primeiro surgiu o homicídio. 
+Embora o Código adote o critério de tratar primeiro da Parte Geral, é importante saber que, na 
+história da humanidade, surgiram inicialmente os crimes em espécie, que hoje compõem a Parte 
+Especial. Depois, diante da existência dos crimes em espécie, houve a necessidade de prever 
+regras gerais para a disciplina dessa matéria. 
+ 
+3. Importância prática da Parte Especial 
+A Parte Especial concretiza e instrumentaliza o princípio da reserva legal, ela cria esses crimes e 
+comina essas penas. Portanto, concretiza o princípio da reserva legal, trazendo esse princípio para 
+a prática. 
+ 
+
+______________________________________________________________________________ 
+1 
+www.g7juridico.com.br 
+ 
+4. Título do crime 
+O título do crime, chamado nomen iuris, é o nome atribuído pelo legislador a determinado crime, 
+sendo veiculado na Parte Especial do Código Penal por meio da chamada rubrica marginal. 
+Existem crimes que não possuem título ou nomenclatura atribuída pelo legislador. 
+Por exemplo, na Lei de Drogas, o crime previsto no artigo 33, caput, não possui rubrica marginal. 
+A lei não denomina expressamente esse crime como tráfico de drogas. Essa nomenclatura é 
+doutrinária e jurisprudencial. A Constituição menciona o tráfico de drogas, assim como a lei faz 
+referência ao tráfico, mas não atribui esse nome especificamente ao crime previsto no artigo 33, 
+caput. 
+Assim, na Parte Especial, os crimes, em geral, possuem um título. Na legislação extravagante, ao 
+contrário, isso normalmente não acontece. 
+ 
+5. Apresentação da Parte Especial  
+A Parte Especial do Código Penal está dividida em títulos. Alguns títulos se dividem em capítulos 
+e alguns capítulos, embora isso seja mais raro, como ocorre nos crimes contra a pessoa, dividem-
+se em seções. 
+Esses títulos são divididos levando em conta o bem jurídico tutelado pela norma, ou seja, o valor 
+ou o interesse protegido pela norma. Os capítulos especificam o bem jurídico. 
+O Brasil seguiu o critério do chamado Código Rocco, o Código Penal italiano de 1930, criado pelo 
+penalista italiano Arturo Rocco. Ele adotou uma visão individualista, também seguida pelo Brasil. 
+O Brasil começa elencando os crimes que atingem bens jurídicos individuais, tendo a pessoa como 
+primeiro ponto. 
+ 
+CRIMES CONTRA A VIDA 
+1. Fundamento constitucional 
+A chamada Teoria Constitucional do Direito Penal, bastante abordada na Itália por autores como 
+Ferrajoli, estabelece que a criação de um crime e a cominação de uma pena só são legítimas 
+quando destinadas à tutela de um valor consagrado na Constituição Federal. 
+O artigo 5º, caput, da Constituição Federal consagra o direito à vida. É nesse dispositivo que se 
+fundamenta a proteção constitucional à vida, inclusive nas discussões sobre a proibição do 
+aborto, considerando o direito à vida como um direito fundamental. 
+
+______________________________________________________________________________ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+2. Espécies, ação penal e competência 
+Espécies: 
+● 
+Homicídio; 
+● 
+Induzir ou instigar alguém a suicidar-se ou a praticar automutilação; 
+● 
+Infanticídio;  
+● 
+Aborto; 
+● 
+Feminicídio;  
+● 
+Vicaricídio.  
+ 
+O erro do legislador ao elencar os crimes contra a vida está na inclusão da participação em 
+automutilação, prevista no artigo 122 do Código Penal, pois essa conduta não constitui crime 
+contra a vida, mas contra a pessoa e sua integridade corporal. 
+A automutilação pode envolver, por exemplo, induzir alguém a fazer um corte no dedo ou no 
+rosto, sem que a vida esteja necessariamente em risco. Já a participação em suicídio, sim, envolve 
+a questão da vida. 
+A ação penal será pública incondicionada, tendo em vista que a vida é um bem jurídico 
+indisponível. 
+Os crimes dolosos contra a vida são de competência do Tribunal do Júri. Há duas exceções: a 
+participação em automutilação, por não se tratar de crime contra a vida, e o homicídio culposo, 
+que, embora seja crime contra a vida, não é doloso. O Tribunal do Júri é competente para o 
+processo e julgamento dos crimes dolosos contra a vida. 
+ 
+BLOCO 02: 
+O homicídio ultraviolento, praticado no contexto de um crime de domínio social estruturado, previsto 
+no artigo 2º da Lei Antifacção, é objeto de intensa discussão. A Lei Antifacção estabelece que esse 
+crime seria da competência do juízo colegiado.  
+A competência do juízo especializado é limitada à primeira fase do rito do Tribunal do Júri, até a 
+decisão de pronúncia. 
+A atuação dos GAECOs (Grupos de Atuação Especial de Combate ao Crime Organizado) também 
+merece destaque. O primeiro GAECO foi criado em São Paulo, e atualmente existem grupos dessa 
+natureza em todo o Brasil. 
+
+______________________________________________________________________________ 
+1 
+www.g7juridico.com.br 
+ 
+A ideia central é a despersonalização da atuação. Não há apenas um promotor trabalhando sozinho, 
+assinando a denúncia, conduzindo a audiência ou requerendo a pronúncia, mas um grupo de membros 
+do Ministério Público atuando em conjunto. 
+Assim, diante de organizações criminosas como o PCC e o Comando Vermelho, a atuação ocorre de 
+forma coletiva, sendo um grupo do Ministério Público, envolvendo alguns promotores. A mesma ideia 
+de despersonalização está presente no juízo colegiado, que conduz o processo até a decisão de 
+pronúncia. 
+ 
+HOMICÍDIO 
+1. Conceito de homicídio 
+O homicídio, em sua modalidade fundamental, consiste em matar alguém, sendo esse o tipo penal 
+descritivo. 
+O homicídio é a eliminação da vida humana extrauterina. Se a vida humana for intrauterina, o 
+crime será de aborto. 
+ 
+2. Objetividade jurídica  
+O bem jurídico tutelado é a vida humana, independentemente de sua viabilidade. 
+A lei tutela a vida humana, qualquer que seja ela, independentemente das condições de saúde ou 
+da expectativa de vida. Por exemplo, se uma pessoa nasce com problemas de saúde graves, sem 
+previsão de quanto tempo viverá, e alguém provoca sua morte, configura-se o crime de homicídio. 
+O mesmo ocorre quando a vítima é um doente ou uma pessoa com enfermidade grave. 
+A partir do nascimento com vida, é possível a caracterização do crime de homicídio, pois a vida 
+humana é tutelada independentemente de sua viabilidade. 
+A comprovação do nascimento com vida pode ser realizada por meio da docimasia, conforme a 
+Medicina Legal. Entre os métodos existentes, estão as docimasias respiratórias, que buscam 
+verificar se houve respiração após o nascimento. 
+ 
+3. Estrutura do tipo penal  
+Homicídio simples 
+Art. 121. Matar alguem: 
+Pena - reclusão, de seis a vinte anos. 
+
+______________________________________________________________________________ 
+1 
+www.g7juridico.com.br 
+ 
+Caso de diminuição de pena 
+§ 1º Se o agente comete o crime impelido por motivo de relevante valor social ou moral, ou sob 
+o domínio de violenta emoção, logo em seguida a injusta provocação da vítima, o juiz pode reduzir 
+a pena de um sexto a um terço. 
+Homicídio qualificado 
+§ 2° Se o homicídio é cometido: 
+I - mediante paga ou promessa de recompensa, ou por outro motivo torpe; 
+II - por motivo futil; 
+III - com emprego de veneno, fogo, explosivo, asfixia, tortura ou outro meio insidioso ou cruel, ou 
+de que possa resultar perigo comum; 
+IV - à traição, de emboscada, ou mediante dissimulação ou outro recurso que dificulte ou torne 
+impossivel a defesa do ofendido; 
+V - para assegurar a execução, a ocultação, a impunidade ou vantagem de outro crime: 
+Pena - reclusão, de doze a trinta anos. 
+Feminicídio       (Incluído pela Lei nº 13.104, de 2015) 
+VI - (Revogado pela Lei nº 14.994, de 2024) 
+VII – contra:    (Redação dada pela Lei nº 15.134, de 2025) 
+a) autoridade ou agente descrito nos arts. 142 e 144 da Constituição Federal, integrantes do 
+sistema prisional e da Força Nacional de Segurança Pública, no exercício da função ou em 
+decorrência dela, ou contra seu cônjuge, companheiro ou parente consanguíneo até o terceiro 
+grau, em razão dessa condição;     (Incluída pela Lei nº 15.134, de 2025) 
+b) membro do Poder Judiciário, do Ministério Público, da Defensoria Pública ou da Advocacia 
+Pública, de que tratam os arts. 131 e 132 da Constituição Federal, ou oficial de justiça, no exercício 
+da função ou em decorrência dela, ou contra seu cônjuge, companheiro ou parente, inclusive por 
+afinidade, até o terceiro grau, em razão dessa condição;     (Incluída pela Lei nº 15.134, de 2025) 
+VIII - com emprego de arma de fogo de uso restrito ou proibido:         (Incluído pela Lei nº 13.964, 
+de 2019)       (Vigência) 
+Homicídio contra menor de 14 (quatorze) anos        (Incluído pela Lei nº 14.344, de 2022)     Vigência 
+IX - contra menor de 14 (quatorze) anos:       (Incluído pela Lei nº 14.344, de 2022)     Vigência 
+X - nas dependências de instituição de ensino:     (Incluído pela Lei nº 15.159, de 2025) 
+Pena - reclusão, de doze a trinta anos. 
+
+______________________________________________________________________________ 
+1 
+www.g7juridico.com.br 
+ 
+§ 2o-A  (Revogado pela Lei nº 14.994, de 2024) 
+§ 2º-B. A pena do homicídio contra menor de 14 (quatorze) anos é aumentada de:      (Incluído 
+pela Lei nº 14.344, de 2022)     Vigência 
+I - 1/3 (um terço) até a metade se a vítima é pessoa com deficiência ou com doença que implique 
+o aumento de sua vulnerabilidade;       (Incluído pela Lei nº 14.344, de 2022)     Vigência 
+II - 2/3 (dois terços) se o autor é ascendente, padrasto ou madrasta, tio, irmão, cônjuge, 
+companheiro, tutor, curador, preceptor ou empregador da vítima ou por qualquer outro título 
+tiver autoridade sobre ela.     (Incluído pela Lei nº 14.344, de 2022)     Vigência 
+III - 2/3 (dois terços) se o crime for praticado em instituição de educação básica pública ou privada.   
+(Incluído pela Lei nº 14.811, de 2024) 
+§ 2º-C. A pena do homicídio cometido nas dependências de instituição de ensino é aumentada 
+de:      (Incluído pela Lei nº 15.159, de 2025) 
+I - 1/3 (um terço) até a metade se a vítima é pessoa com deficiência ou com doença que acarrete 
+condição limitante ou de vulnerabilidade física ou mental;     (Incluído pela Lei nº 15.159, de 2025) 
+II - 2/3 (dois terços) se o autor é ascendente, padrasto ou madrasta, tio, irmão, cônjuge, 
+companheiro, tutor, curador, preceptor ou empregador da vítima ou por qualquer outro título 
+tem autoridade sobre ela ou, ainda, se é professor ou funcionário da instituição de ensino.    
+(Incluído pela Lei nº 15.159, de 2025) 
+§ 2º-D. Se o homicídio doloso é cometido por integrante de organização criminosa ultraviolenta, 
+grupo paramilitar ou milícia privada, no contexto da atuação ou para a consecução das condutas 
+previstas no art. 2º da lei que institui o marco legal do combate ao crime organizado no Brasil.   
+(Incluído pela Lei nº 15.358, de 2026) 
+Pena - reclusão, de 20 (vinte) a 40 (quarenta anos).     (Incluído pela Lei nº 15.358, de 2026) 
+Homicídio culposo 
+§ 3º Se o homicídio é culposo: (Vide Lei nº 4.611, de 1965) 
+Pena - detenção, de um a três anos. 
+Aumento de pena 
+§ 4o No homicídio culposo, a pena é aumentada de 1/3 (um terço), se o crime resulta de 
+inobservância de regra técnica de profissão, arte ou ofício, ou se o agente deixa de prestar 
+imediato socorro à vítima, não procura diminuir as conseqüências do seu ato, ou foge para evitar 
+prisão em flagrante. Sendo doloso o homicídio, a pena é aumentada de 1/3 (um terço) se o crime 
+
+______________________________________________________________________________ 
+1 
+www.g7juridico.com.br 
+ 
+é praticado contra pessoa menor de 14 (quatorze) ou maior de 60 (sessenta) anos. (Redação dada 
+pela Lei nº 10.741, de 2003) 
+§ 5º - Na hipótese de homicídio culposo, o juiz poderá deixar de aplicar a pena, se as 
+conseqüências da infração atingirem o próprio agente de forma tão grave que a sanção penal se 
+torne desnecessária. (Incluído pela Lei nº 6.416, de 24.5.1977) 
+§ 6o  A pena é aumentada de 1/3 (um terço) até a metade se o crime for praticado por milícia 
+privada, sob o pretexto de prestação de serviço de segurança, ou por grupo de extermínio.       
+(Incluído pela Lei nº 12.720, de 2012) 
+§ 7o   (Revogado pela Lei nº 14.994, de 2024) 
+4. Homicídio simples: art. 121, caput 
+ 
+“Art. 121. Matar alguém: 
+Pena - reclusão, de seis a vinte anos.” 
+ 
+O núcleo do tipo penal é “matar alguém”, sendo “alguém” um elemento objetivo ou descritivo do 
+tipo. 
+O elemento objetivo ou descritivo é aquele que pode ser aferido por qualquer pessoa, sem 
+depender de valoração por parte do intérprete. Seu conteúdo é compreensível por qualquer 
+pessoa, como o termo “alguém”, que significa uma pessoa. 
+O homicídio, mesmo na modalidade simples, ou seja, na modalidade básica, é um crime de 
+elevado potencial ofensivo, incompatível com qualquer benefício da Lei nº 9.099/1995 e também 
+com o acordo de não persecução penal. 
+ 
+4.1. Homicídio simples e Lei dos Crimes Hediondos 
+O homicídio simples, em regra, não é considerado crime hediondo. Somente será considerado 
+hediondo quando praticado em atividade típica de grupo de extermínio, ainda que por um só 
+agente. 
+ 
+Art. 1º, inc. I, da Lei 8.072/1990: 
+“Art. 1º São considerados hediondos os seguintes crimes, todos tipificados no Decreto-Lei no 
+2.848, de 7 de dezembro de 1940 - Código Penal, consumados ou tentados:  
+
+______________________________________________________________________________ 
+1 
+www.g7juridico.com.br 
+ 
+I – homicídio (art. 121), quando praticado em atividade típica de grupo de extermínio, ainda que 
+cometido por um só agente, e homicídio qualificado (art. 121, § 2º, incisos I, II, III, IV, V, VI e VII).” 
+ 
+O homicídio qualificado é crime hediondo, independentemente da qualificadora. 
+O homicídio passou a ser considerado crime hediondo em 1994. 
+ 
+BLOCO 03: 
+4.2. Núcleo do tipo 
+O núcleo do tipo é “matar”, podendo o crime ser praticado por ação ou omissão. 
+A omissão está prevista no art. 13, § 2º, do Código Penal. 
+Exemplo: o pai deixa o filho de pouca idade morrer de fome, deixando, dolosamente, de alimentá-
+lo, vindo ele a falecer. Logo, o pai cometeu homicídio por omissão. 
+ 
+- Crime de forma livre 
+O crime de forma livre é aquele que admite qualquer meio de execução. 
+A doutrina admite o homicídio praticado por meios psicológicos. Isso ocorre quando uma pessoa, 
+sabendo dolosamente que a vítima enfrenta problemas psicológicos graves ou problemas 
+psiquiátricos, coloca-a em um estado depressivo tão intenso que ela acaba se matando. Nesse 
+caso, não se trata de participação em suicídio, mas de dolo de homicídio, ou seja, dolo de matar. 
+O meio de execução do homicídio, no caso concreto, pode caracterizar uma qualificadora, como 
+o emprego de meio cruel, tortura, fogo, explosivo ou asfixia. 
+Portanto, o meio de execução do homicídio pode ser qualquer um, mas também pode 
+transformar o homicídio em uma figura qualificada, ou seja, em um crime qualificado. 
+ 
+- A transmissão dolosa do vírus HIV 
+A transmissão dolosa do vírus HIV pode ser meio de execução do crime de homicídio? 
+O STF firmou jurisprudência no sentido de que a transmissão dolosa do vírus HIV não caracteriza 
+o crime de homicídio, nem consumado nem tentado. 
+Em relação à tentativa, o Supremo afirma que a conduta não configura homicídio. Para o STF, 
+poderá caracterizar o crime de perigo de contágio venéreo, previsto no art. 130 do Código Penal, 
+ou o crime de lesão corporal gravíssima, em razão de enfermidade incurável. 
+
+______________________________________________________________________________ 
+1 
+www.g7juridico.com.br 
+ 
+Assim, se o agente pretende transmitir a doença, mas não consegue, poderá configurar o crime 
+de perigo de contágio venéreo. Se houver transmissão, poderá configurar lesão corporal 
+gravíssima, em razão de enfermidade incurável. 
+ 
+- E o Covid-19? 
+A transmissão dolosa do vírus poderia caracterizar homicídio. 
+Exemplo: uma pessoa idosa com problemas respiratórios ou com alguma enfermidade grave. O 
+agente, estando contaminado, vai até ela e, propositalmente, tosse em seu rosto para transmitir 
+o vírus, causando sua morte. 
+ 
+4.3. Sujeito ativo 
+O homicídio é um crime comum ou geral, podendo ser cometido por qualquer pessoa. Admite 
+tanto a coautoria quanto a participação. 
+ 
+- Crime praticado por xifópagos? 
+Xifópagos são os chamados irmãos siameses, ou indivíduos que a Medicina chama de duplos. 
+Caso os dois pratiquem atos de execução, por exemplo, cada um segurando uma arma de fogo e 
+efetuando disparos contra a vítima, ambos serão coautores do homicídio. 
+Caso um deles não queira praticar o delito e o outro venha a praticá-lo mesmo assim, ambos serão 
+absolvidos. 
+ 
+4.4. Sujeito passivo 
+O sujeito passivo poderá ser qualquer pessoa, desde que esteja viva.  
+O homicídio é um crime doutrinariamente classificado como crime bicomum, ou seja, poderá ser 
+praticado por qualquer pessoa contra qualquer pessoa, desde que esta esteja viva.  
+Se a vítima já estiver morta, será considerado um crime impossível pela improbidade absoluta do 
+objeto.  
+ 
+- Crime contra a Segurança Nacional: Art. 29 da Lei 7.170/1983 
+Existia um crime especial que consistia em matar o Presidente da República, o Presidente da 
+Câmara dos Deputados, o Presidente do Senado ou o Presidente do STF, mas ele não existe mais. 
+
+______________________________________________________________________________ 
+1 
+www.g7juridico.com.br 
+ 
+Era um crime contra a segurança nacional. Por essa razão, saía da competência do Tribunal do 
+Júri, sendo a competência do juiz singular. 
+Se um homicídio for praticado contra o Presidente da República, o Presidente da Câmara dos 
+Deputados, o Presidente do Senado ou o Presidente do STF, será considerado homicídio, e a 
+competência será do Tribunal do Júri. 
+ 
+- Genocídio e art. 1º, “a”, da Lei 2.889/1956 
+O genocídio não é crime contra a vida, mas contra a humanidade e a diversidade humana. 
+Portanto, não é crime de competência do Tribunal do Júri. 
+Não basta matar membros de um grupo para que o crime seja considerado genocídio. É 
+necessário haver a intenção de destruir, no todo ou em parte, um grupo nacional, étnico, racial 
+ou religioso. 
+Imagine, por exemplo, determinado grupo indígena. Uma pessoa deseja tomar posse das terras 
+de uma reserva indígena, na qual a população vem diminuindo, pois os indígenas foram para a 
+cidade e abandonaram o local. 
+Restam três indígenas homens e dez indígenas mulheres. A pessoa vai até o local e mata os três 
+homens, sabendo que, com isso, o grupo poderá acabar mais cedo ou mais tarde, pois não haverá 
+reprodução e, em algum momento, ele desaparecerá. 
+Nesse caso, o agente mata dolosamente membros do grupo. 
+ 
+“Art. 1º Quem, com a intenção de destruir, no todo ou em parte, grupo nacional, étnico, racial ou 
+religioso, como tal: 
+a) matar membros do grupo.” 
+ 
+BLOCO 04:  
+4.5. Elemento subjetivo 
+O elemento subjetivo é o dolo, não sendo exigida nenhuma finalidade específica para a 
+caracterização do crime de homicídio. O dolo pode ser direto ou eventual e também é chamado 
+de animus necandi ou animus occidendi. 
+No caso concreto, pode existir uma finalidade específica. 
+Exemplo: a filha que mata o pai para receber a herança. 
+
+______________________________________________________________________________ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+- Finalidade específica e qualificadora ou causa de diminuição da pena 
+Se a finalidade específica existir poderá estar diante de uma qualificadora ou de uma causa de 
+diminuição de pena. 
+ 
+4.6. Consumação 
+O homicídio é um crime material ou causal, a consumação depende do resultado naturalistico, se 
+dando com a morte. No entanto, a morte, para fins de consumação do homicídio, é a morte 
+encefálica. 
+ 
+Art. 3º, “caput”, da Lei 9.434/1997: 
+“Art. 3º A retirada post mortem de tecidos, órgãos ou partes do corpo humano destinados a 
+transplante ou tratamento deverá ser precedida de diagnóstico de morte encefálica, constatada 
+e registrada por dois médicos não participantes das equipes de remoção e transplante, mediante 
+a utilização de critérios clínicos e tecnológicos definidos por resolução do Conselho Federal de 
+Medicina.” 
+ 
+- Prova da morte: exame necroscópico 
+O homicídio é um crime que deixa vestígios materiais. Logo, a prova da morte é feita por exame 
+necroscópico.  
+O exame necroscópico é a perícia que prova a morte e a sua respectiva causa. 
+ 
+- Crime instantâneo ou instantâneo de efeitos permanentes? 
+O crime instantâneo é aquele que se consuma em um momento determinado, sem continuidade 
+no tempo. Assim, com a morte, o crime está consumado. 
+O crime instantâneo de efeitos permanentes é aquele que se consuma em um momento 
+determinado, mas cujos efeitos se prolongam no tempo, independentemente da vontade do 
+agente. 
+ 
+4.7. Tentativa 
+
+______________________________________________________________________________ 
+1 
+www.g7juridico.com.br 
+ 
+O homicídio doloso é compatível com a tentativa, visto se tratar de um crime plurisubsistente. A 
+conduta é composta de vários atos que se unem para juntos produzirem uma consumação da 
+faccionária entre crimes.  
+ 
+5. Homicídio privilegiado: art. 121, § 1º 
+“§ 1º Se o agente comete o crime impelido por motivo de relevante valor social ou moral, ou sob 
+o domínio de violenta emoção, logo em seguida a injusta provocação da vítima, o juiz pode reduzir 
+a pena de um sexto a um terço.” 
+ 
+5.1. Natureza jurídica 
+O privilégio diminui a pena em abstrato. Assim, uma pena de 6 a 20 anos, por exemplo, passa para 
+3 a 10 anos. Logo, o privilégio é, na verdade, uma causa de diminuição da pena. 
+O infanticídio é um homicídio privilegiado, com elementos especializantes que tornam a pena em 
+abstrato menor.  
+ 
+- Causa de diminuição da pena 
+O juiz pode reduzir a pena de 1/6 a 1/3. 
+ 
+5.2. Diminuição da pena 
+“Art. 483.  Os quesitos serão formulados na seguinte ordem, indagando sobre:   
+(…)  
+§ 3º Decidindo os jurados pela condenação, o julgamento prossegue, devendo ser formulados 
+quesitos sobre:  
+I – causa de diminuição de pena alegada pela defesa.”  
+ 
+Se os jurados decidirem pela condenação, o julgamento prossegue, devendo ser formulados 
+quesitos sobre a causa de diminuição de pena alegada pela defesa. Portanto, os jurados votam 
+para decidir se o privilégio está caracterizado ou não. 
+A hipótese mais comum é o domínio de violenta emoção, logo após injusta provocação da vítima. 
+Se os jurados reconhecerem o privilégio, o juiz não poderá negá-lo. 
+ 
+
+______________________________________________________________________________ 
+1 
+www.g7juridico.com.br 
+ 
+5.3. Incomunicabilidade do privilégio 
+O privilégio não se comunica no concurso de pessoas.  
+ 
+- Circunstância de natureza pessoal ou subjetiva e art. 30 do Código Penal 
+O privilégio é uma circunstância de natureza pessoal ou subjetiva. 
+Exemplo: o pai quer matar o vizinho, mas não consegue fazê-lo. Então, contrata um pistoleiro, um 
+sicário, que vai até o local e mata o vizinho. 
+Nesse caso, o pistoleiro age por dinheiro, sendo o motivo torpe, relacionado à paga. Já o pai age 
+por motivo de relevante valor moral. 
+Portanto, cada um tem seu próprio motivo para a prática do crime. 
+ 
+5.4. Homicídio privilegiado e Lei dos Crimes Hediondos 
+O homicídio privilegiado não é hediondo por falta de previsão legal.  
+ 
+BLOCO 05: 
+5.5. Hipóteses do privilégio 
+5.5.1. Motivo de relevante valor social 
+O motivo de relevante valor social é aquele que diz respeito ao interesse da coletividade. Um 
+exemplo apresentado pela própria Exposição de Motivos do Código Penal é matar o traidor da 
+pátria. 
+ 
+5.5.2. Motivo de relevante valor moral 
+O motivo de relevante valor moral é aquele que diz respeito ao interesse particular de quem 
+pratica o homicídio, e não ao interesse da coletividade. 
+Um exemplo é matar o estuprador que praticou um crime sexual contra a filha, a esposa ou uma 
+pessoa próxima do agente. 
+ 
+O tratamento jurídico da eutanásia: 
+A eutanásia é considerada homicídio privilegiado no Brasil, pois envolve sofrimento decorrente 
+de doença grave, terminal e incurável da vítima. 
+
+______________________________________________________________________________ 
+1 
+www.g7juridico.com.br 
+ 
+É crime no Brasil, tendo em vista que a vida é um bem jurídico indisponível, razão pela qual o 
+consentimento da vítima é irrelevante. 
+ 
+a) Eutanásia em sentido estrito, homicídio piedoso, compassivo, médico, caritativo ou 
+consensual 
+O encurtamento da vida ocorre por meio de uma conduta comissiva. Assim, o médico ou outra 
+pessoa realiza uma ação para antecipar a morte do doente. 
+ 
+b) Ortotanásia, eutanásia por omissão, moral ou terapêutica 
+- Art. 41 do Código de Ética Médica (Resolução CFM 1.931/2009): “É vedado ao médico: Abreviar 
+a vida do paciente, ainda que a pedido deste ou de seu representante legal. Parágrafo único. Nos 
+casos de doença incurável e terminal, deve o médico oferecer todos os cuidados paliativos 
+disponíveis sem empreender ações diagnósticas ou terapêuticas inúteis ou obstinadas, levando 
+sempre em consideração a vontade expressa do paciente ou, na sua impossibilidade, a de seu 
+representante legal.” 
+ 
+O meio omissivo ocorre quando a pessoa deixa de fazer aquilo que deveria ser feito. 
+O médico não pode, em hipótese alguma, abreviar ou encurtar a vida do paciente, ainda que 
+exista pedido do próprio paciente ou de seu representante legal. Ao mesmo tempo, o Código de 
+Ética Médica determina que o médico não deve utilizar medidas inúteis ou obstinadas no 
+tratamento do paciente. 
+O que o Código de Ética Médica determina é que sejam mantidos os protocolos médicos. O 
+médico deve fazer tudo aquilo que está disponível, dentro dos limites da ciência. Isso não significa 
+que ele deva antecipar a morte do paciente. Dentro do que a Medicina prevê, reconhece e 
+autoriza, o médico deve fazer o possível. O que ele não pode é realizar experiências, utilizando o 
+paciente como uma cobaia. 
+ 
+c) Distanásia ou obstinação terapêutica 
+A distanásia é a morte lenta e sofrida, adiada pela intervenção médica. 
+A obstinação terapêutica ocorre quando o médico luta com todas as forças, dentro daquilo que a 
+ciência prevê. O médico estuda, pesquisa, tenta um tratamento, tenta outro e faz de tudo. Mesmo 
+
+______________________________________________________________________________ 
+1 
+www.g7juridico.com.br 
+ 
+assim, o doente morre, porque a Medicina não está preparada para enfrentar aquela situação e 
+curar toda e qualquer doença. 
+Na distanásia ou obstinação terapêutica, não há crime algum, pois o médico está se esforçando, 
+lutando e batalhando para tentar salvar o paciente. 
+ 
+d) Mistanásia 
+A mistanásia é a morte precoce, miserável e repugnante de alguém, provocada pelo descaso ou 
+pela maldade de alguma pessoa. É a morte precoce e miserável causada pelo descaso ou pela 
+maldade de alguém. 
+  
+Pode ocorrer em três casos: 
+● 
+Falta de atendimento médico adequado; 
+● 
+Erro médico (se tratando de um homicídio culposo) 
+● 
+Expectativa real de cura do paciente. 
+ 
+Se trata de homicídio doloso.  
+ 
+- Eutanásia social? 
+Mistanásia é também chamada pela doutrina, e principalmente pela doutrina civilista, de 
+eutanásia social. 
+ 
+5.5.3. Domínio de violenta emoção 
+Não basta uma emoção qualquer. Primeiro, ela deve ser violenta, aguda e intensa. 
+Além disso, não basta uma mera influência ou sugestão dessa emoção. É necessário que o agente 
+seja dominado, controlado e tomado por essa violenta emoção. 
+ 
+Requisitos: 
+a) domínio de violenta emoção; 
+A emoção é passageira. É aquilo que surge, altera o estado psicológico do agente, mas logo 
+desaparece. 
+ 
+
+______________________________________________________________________________ 
+1 
+www.g7juridico.com.br 
+ 
+b) injusta provocação da vítima; e 
+O agente não está obrigado a suportar. 
+No caso concreto, se, em vez de uma injusta provocação, houver uma agressão injusta da vítima, 
+será caso de legítima defesa, e não de homicídio privilegiado. 
+ 
+c) reação imediata. 
+Exige-se que o agente tenha conhecimento da injusta provocação da vítima, bem como a 
+existência de uma relação de imediatidade entre a provocação e a reação. 
+ 
+- Privilégio e atenuante genérica: distinções 
+Privilégio: art. 121, § 1º 
+Atenuante genérica: art. 65, III, “c”: é aplicável para crimes em geral. 
+Homicídio doloso 
+Qualquer crime 
+Domínio de violenta emoção 
+Influência de violenta emoção 
+Injusta provocação da vítima 
+Ato injusto da vítima 
+Reação de imediatidade: logo em seguida 
+Em qualquer momento 
+ 
+A atenuante pode ocorrer a qualquer momento. 
+Essa atenuante genérica é aplicável a qualquer crime, inclusive ao homicídio doloso, desde que 
+não esteja configurado o privilégio. 
+Não é possível aplicar, simultaneamente, o privilégio e essa atenuante. No caso concreto, se o 
+privilégio não for reconhecido, aplica-se a atenuante. 
+ 
+ 

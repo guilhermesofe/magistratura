@@ -1,0 +1,655 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+RENATO BRASILEIRO 
+PROCESSO PENAL 
+AULA 14 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Tema: Provas 
+ 
+Sumário 
+• 
+Princípio da Inadmissibilidade das Provas Obtidas por Meios Ilícitos. 
+• 
+Previsão constitucional. 
+• 
+Distinção entre Prova Ilícita e Prova Ilegítima. 
+• 
+Teoria da Prova Ilícita por Derivação (Teoria dos Frutos da Árvore Envenenada – Ilicitude da prova por reverberação). 
+• 
+Limitações à teoria da prova ilícita por derivação 
+• 
+Ônus da prova 
+ 
+ 
+Bloco 1 
+ 
+1. Princípio da Inadmissibilidade das Provas Obtidas por Meios Ilícitos. 
+O direito à prova não tem valor absoluto e não dá a uma pessoa o direito de violar direitos e garantias 
+fundamentais de alguém. 
+ 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+O princípio da inadmissibilidade das provas obtidas por meios ilícitos visa dissuadir a adoção de práticas 
+probatórias ilegais. 
+✓ No Estado Democrático de Direito, existem regras a serem observadas e entre elas se encontra a 
+vedação das provas ilícitas. 
+✓ Esse princípio tem 2 fundamentos importantes: 
+- Visa à proteção de direitos e garantias fundamentais; 
+- Visa dissuadir a adoção de práticas probatórias ilegais. 
+ 
+1.1. Previsão constitucional. 
+O princípio da inadmissibilidade de provas ilícitas tem amparo constitucional. Veja abaixo: 
+ 
+CF/88, art. 5º, LVI - “são inadmissíveis, no processo, as provas obtidas por meios ilícitos;” 
+ 
+- Como todo e qualquer direito fundamental, o direito à prova não tem natureza absoluta. Está sujeito a 
+limitações porque coexiste com outros direitos igualmente protegidos pelo ordenamento jurídico. 
+ 
+Obs. 1: (In) admissibilidade, em processos administrativos, de provas consideradas ilícitas em sede 
+processual penal. 
+ 
+Questão: Reconhecida a ilicitude no âmbito processual penal, isso contamina o processo administrativo? Sim. 
+A ilicitude contamina o processo administrativo, sob pena de haver decisões contraditórias. 
+ 
+Tese de Repercussão Geral fixada no tema n. 1.238: “São inadmissíveis, em processos administrativos de 
+qualquer espécie, provas consideradas ilícitas pelo Poder Judiciário”. Paradigma: STF, Pleno, ARE 
+1.316.369/DF, Rel. para Acórdão Min. Gilmar Mendes, j. 09.12.2022   
+ 
+Obs. 2: Princípio da proporcionalidade e prova ilícita pro reo e pro societate. 
+• 
+É possível utilizar prova ilícita pro reo (não há controvérsias sobre isso). 
+• 
+Em relação à possibilidade de utilizar prova ilícita pro societate, há duas correntes: 
+1ª - É possível utilizar prova ilícita (minoritária). Exemplo: crime de terrorismo. 
+2ª – Não é possível utilizar prova ilícita pro societate (jurisprudência e doutrina – corrente dominante). 
+ 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+1.2. Distinção entre Prova Ilícita e Prova Ilegítima. 
+A distinção entre provas ilícitas e provas ilegítimas foi trabalhada inicialmente pelo italiano Pietro Nuvolone. 
+No Brasil, a distinção foi trazida por Ada Pellegrini Grinover. 
+ 
+A prova ilícita envolve violação à regra de direito material. A prova ilegítima envolve violação à regra de direito 
+processual. 
+Exemplos de prova ilícita: tortura visando a obtenção de confissão; ingresso em residência sem prévia 
+autorização judicial. 
+ 
+STJ: “(...) As câmeras corporais dos policiais registraram agressões físicas ao paciente, que se rendeu sem 
+resistência, indicando que a abordagem foi realizada com violência, assemelhada à tortura. A Convenção 
+Americana de Direitos Humanos e o Código de Processo Penal vedam o uso de provas obtidas mediante 
+tortura ou tratamento cruel, desumano ou degradante, devendo tais provas ser consideradas nulas. O laudo 
+de corpo de delito corroborou as alegações de agressão, constatando lesões compatíveis com as descritas 
+pelo 
+paciente, 
+reforçando 
+a 
+nulidade 
+das 
+provas 
+obtidas. 
+(...) Ordem concedida de ofício para declarar a nulidade das provas obtidas por meio de violência e delas 
+derivadas, absolvendo o paciente quanto ao crime do art. 33, caput, da Lei n. 11.343/2006. Tese de 
+julgamento: "1. Provas obtidas mediante violência física, tortura ou tratamento cruel, desumano ou 
+degradante são nulas e devem ser desentranhadas do processo. 2. A abordagem policial sem fundada suspeita 
+e com emprego de violência configura violação aos direitos humanos e invalida as provas obtidas.” (STJ, 5ª 
+Turma, HC 933.395-SP, Rel. Min. Ribeiro Dantas, j. 26.11.2024).  
+ 
+Exemplos de prova ilegítima: apresentação da arma do crime em plenário, apenas na data designada para 
+julgamento, sem qualquer menção nos autos do inquérito ou do processo (art. 479 do CPP); art. 203 do CPP. 
+CPP, art. 479. “Durante o julgamento não será permitida a leitura de documento ou a exibição de objeto que 
+não tiver sido juntado aos autos com a antecedência mínima de 3 (três) dias úteis, dando-se ciência à outra 
+parte.” (Redação dada pela Lei nº 11.689, de 2008) 
+ 
+CPP, Art. 203.  A testemunha fará, sob palavra de honra, a promessa de dizer a verdade do que souber e Ihe 
+for perguntado, devendo declarar seu nome, sua idade, seu estado e sua residência, sua profissão, lugar onde 
+exerce sua atividade, se é parente, e em que grau, de alguma das partes, ou quais suas relações com qualquer 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+delas, e relatar o que souber, explicando sempre as razões de sua ciência ou as circunstâncias pelas quais 
+possa avaliar-se de sua credibilidade. 
+ 
+ 
+ 
+(TRF – 5ª REGIÃO – JUIZ FEDERAL SUBSTITUTO- 2017)    É considerada prova lícita  
+(a)os dados obtidos pela Receita Federal mediante requisição direta às instituições bancárias em processo 
+administrativo fiscal sem prévia autorização judicial. 
+(b) a gravação de conversa informal entre policial e indiciado durante a lavratura do auto de prisão em 
+flagrante, sem a prévia comunicação de que o indiciado tem o direito de permanecer em silêncio. 
+(c) a gravação ambiental clandestina realizada pela própria vítima do estelionato com o seu advogado.  
+(d)o diálogo obtido pela polícia por meio da extração de mensagens de WhatsApp registradas em telefone 
+celular apreendido na prisão em flagrante, sem a prévia autorização judicial.  
+(e) a interceptação telefônica realizada sem prévia autorização judicial, desde que haja posterior 
+consentimento de um dos interlocutores. 
+Gabarito: C 
+ 
+Bloco 2 
+ 
+Art. 157.  São inadmissíveis, devendo ser desentranhadas do processo, as provas ilícitas, assim entendidas as 
+obtidas em violação a normas constitucionais ou legais. (Redação dada pela Lei nº 11.690, de 2008) 
+(...) 
+§ 3º  Preclusa a decisão de desentranhamento da prova declarada inadmissível, esta será inutilizada por 
+decisão judicial, facultado às partes acompanhar o incidente.  (Incluído pela Lei nº 11.690, de 2008) 
+ 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+O legislador resolveu conceituar “prova ilícita” e fez isso para dizer que se trata daquela feita com violação às 
+normas constitucionais ou legais. O dispositivo não fala, entretanto, se se trata de norma legal de direito 
+material ou norma de direito processual. Assim, desde 2008, a leitura desse dispositivo tem suscitado 
+controvérsias. 
+• 
+1ª Corrente – O dispositivo deve ser objeto de interpretação extensiva, de modo que o conceito de 
+prova ilícita passa a abranger o conceito de prova ilegítima. Assim sendo, a norma legal pode ser de 
+direito material ou de direito processual. 
+• 
+2ª Corrente – Defende uma interpretação restritiva do dispositivo legal. Assim, a norma legal citada é 
+apenas a de direito material. Exemplo: interceptação telefônica sem autorização judicial prévia é 
+prova ilícita. 
+ 
+O §3º do art. 157 materializa o direito de exclusão. 
+Fazendo uma leitura conjunta do caput e do §3º, é possível perceber que deve haver uma decisão 
+reconhecendo a ilicitude da prova. 
+1ª possibilidade – a ilicitude é reconhecida por meio de decisão interlocutória. Se isso ocorrer, o recurso 
+adequado é o RESE (art. 581, XIII). 
+✓ A prova ilícita deve ser reconhecida o mais rápido possível. 
+ 
+2ª possibilidade – a ilicitude é reconhecida por meio de sentença. Se isso ocorrer, o recurso adequado é a 
+apelação. 
+ 
+✓ Em suma: Se se tratar de decisão interlocutória, o recurso cabível será o RESE (art. 581, XIII, CPP). Se 
+a exclusão é realizada em sede de sentença, o recurso cabível será a apelação (art. 593, I, CPP). 
+✓ Da decisão que não reconhece a ilicitude da prova, é cabível habeas corpus (se houver risco à liberdade 
+de locomoção). Também é possível suscitar a matéria em preliminar de apelação. 
+ 
+- Preclusão da decisão - Em regra, quando não couber mais recurso da decisão que reconhece a ilicitude da 
+prova, ela deve ser inutilizada (destruição física).  
+ 
+Exceções: a prova ilícita não será destruída quando constituir:  
+(i) quando a prova ilícita for objeto lícito pertencente a alguém; ou 
+(ii) quando a prova ilícita funcionar como o corpo de delito de uma outra infração penal. 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+A nova lei de abuso de autoridade veda expressamente a produção de prova ilícita: 
+Lei n. 13.869/19, Art. 25. “Proceder à obtenção de prova, em procedimento de investigação ou fiscalização, 
+por meio manifestamente ilícito: 
+Pena – detenção, de 1 (um) a 4 (quatro) anos, e multa. 
+Parágrafo único. Incorre na mesma pena quem faz uso de prova, em desfavor do investigado ou fiscalizado, 
+com prévio conhecimento de sua ilicitude.” 
+ 
+- Descontaminação do julgado (ou desentranhamento do juiz): o art. 157, §4º do CPP foi vetado, pois possuía 
+uma causa de impedimento para o juiz que teve contato com a prova ilícita. 
+ 
+CPP, art. 157. (...) 
+(...)  
+§ 4º O juiz que conhecer do conteúdo da prova declarada inadmissível não poderá proferir a sentença ou 
+acórdão. 
+ 
+A Lei 13.964/19 inseriu o §5º no artigo 157 do CPP, que possui a mesma previsão do parágrafo vetado, 
+anteriormente mencionado.  
+ 
+CPP, art. 157. (...) 
+(...) 
+§4º (VETADO) 
+§5º “O juiz que conhecer do conteúdo da prova declarada inadmissível não poderá proferir a sentença ou 
+acórdão”. (Incluído pela Lei n. 13.964, de 2019) – Trata-se de causa de impedimento. 
+ 
+✓ Esse dispositivo foi declarado inconstitucional no julgamento das ADIs 6298; 6299; 6300; e 6305. 
+✓ O professor destaca que a questão da violação ao princípio do juiz natural pode dar ensejo ao ato de 
+“plantar uma prova ilícita” para afastar um determinado juiz do caso. 
+ 
+Bloco 3 
+ 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+1.3. Teoria da Prova Ilícita por Derivação (Teoria dos Frutos da Árvore Envenenada – Ilicitude da prova por 
+reverberação). 
+Exemplo: um grampo ilegal detectou um crime de descaminho com muitos detalhes. Posteriormente, ao 
+serem questionados, os policiais alegaram se tratar de denúncia anônima. 
+✓ Neste caso, o grampo ilegal foi a prova ilícita originária. Diante disso, foi possível apreender o material 
+do descaminho (prova ilícita derivada). 
+ 
+Esta teoria tem origem no Direito Norte-Americano, no precedente de 1920, conhecido como Silverthorne 
+Lumber CO vs. US.  
+ 
+- Conceito: são os meios probatórios que, não obstante produzidos validamente em momento posterior, 
+encontram-se afetados pelo vício da ilicitude originária, que a eles se transmite em virtude do nexo causal.  
+ 
+No Brasil, uma das primeiras decisões do STF adotando essa teoria é de 1996, no julgamento do HC 73.351. 
+Posteriormente, a teoria foi positivada com a Lei 11.690/08, que incluiu o §1º no art. 157 do CPP: 
+ 
+CPP, art. 157, § 1º. “São também inadmissíveis as provas derivadas das ilícitas, salvo quando não evidenciado 
+o nexo de causalidade entre umas e outras, ou quando as derivadas puderem ser obtidas por uma fonte 
+independente das primeiras.” (Incluído pela Lei nº 11.690, de 2008) 
+ 
+STF: “AÇÃO PENAL. Prova. Ilicitude. Caracterização. Quebra de sigilo bancário sem autorização judicial. 
+Confissão obtida com base na prova ilegal. Contaminação. HC concedido para absolver a ré. Ofensa ao art. 5º, 
+inc. LVI, da CF. Considera-se ilícita a prova criminal consistente em obtenção, sem mandado, de dados 
+bancários da ré, e, como tal, contamina as demais provas produzidas com base nessa diligência ilegal”. (STF, 
+2ª Turma, HC 90.298/RS, Rel. Min. Cezar Peluso, Dje 195 15/10/2009). 
+ 
+1.4. Limitações à teoria da prova ilícita por derivação:  
+ 
+a) Teoria da fonte independente:  
+Essa teoria também surge no Direito Norte-Americano, no precedente conhecido como Bynum vs US (1960). 
+ 
+Questão: É possível condenar alguém mesmo havendo prova ilícita no processo? 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+Em relação à prova ilícita, deverá haver uma decisão determinando o desentranhamento da prova e ela deverá 
+ser inutilizada. Também é necessário verificar se há prova ilícita por derivação. Entretanto, pode ser que haja 
+provas robustas independentes no processo (provas que não sofreram contaminação). Nessa situação, é 
+possível haver a condenação. 
+ 
+- Conceito: se o órgão da persecução penal demonstrar que obteve, legitimamente, novos elementos de 
+informação a partir de uma fonte autônoma de prova, que não guarde qualquer relação de dependência, nem 
+decorra da prova originariamente ilícita, com esta não mantendo vínculo causal, tais dados probatórios são 
+admissíveis, porque não contaminados pela mácula da ilicitude originária. 
+ 
+Essa teoria já era adotada pelo STF desde 2004, quando do julgamento do HC 83.921. Com a alteração 
+realizada pela Lei 11.690/08, a teoria foi positivada no artigo 157, §1º, do CPP: 
+ 
+CPP, art. 157, § 1º. “São também inadmissíveis as provas derivadas das ilícitas, salvo quando não evidenciado 
+o nexo de causalidade entre umas e outras, ou quando as derivadas puderem ser obtidas por uma fonte 
+independente das primeiras. (Incluído pela Lei nº 11.690, de 2008) 
+§ 2º Considera-se fonte independente aquela que, por si só, seguindo os trâmites típicos e de praxe, próprios 
+da investigação ou instrução criminal, seria capaz de conduzir ao fato objeto da prova”. 
+ 
+Atenção: A doutrina afirma que, embora o art. 157, §2º, mencione “fonte independente”, o dispositivo trata 
+da teoria da limitação da descoberta inevitável e não da teoria da fonte independente.  
+ 
+STF: “(...) No caso concreto, a interceptação telefônica foi autorizada pela autoridade judiciária, com 
+observância das exigências de fundamentação previstas no artigo 5º da Lei nº 9.296/1996. Ocorre, porém, que 
+o prazo determinado pela autoridade judicial foi superior ao estabelecido nesse dispositivo, a saber: 15 
+(quinze) dias. A jurisprudência do Supremo Tribunal Federal consolidou o entendimento segundo o qual as 
+interceptações telefônicas podem ser prorrogadas desde que devidamente fundamentadas pelo juízo 
+competente quanto à necessidade para o prosseguimento das investigações. Ainda que fosse reconhecida a 
+ilicitude das provas, os elementos colhidos nas primeiras interceptações telefônicas realizadas foram válidos 
+e, em conjunto com os demais dados colhidos dos autos, foram suficientes para lastrear a persecução penal. 
+Na origem, apontaram-se outros elementos que não somente a interceptação telefônica havida no período 
+indicado que respaldaram a denúncia, a saber: a materialidade delitiva foi associada ao fato da apreensão da 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+substância entorpecente; e a apreensão das substâncias e a prisão em flagrante dos acusados foram 
+devidamente acompanhadas por testemunhas. Recurso desprovido”. (STF, 2ª Turma, RHC 88.371/SP, Rel. Min. 
+Gilmar Mendes, DJ 02/02/2007). 
+ 
+Questões de concurso: 
+(MPE- PROMOTOR DE JUSTIÇA –MP/SC – 2016) ANALISE OS ENUNCIADOS DAS QUESTÕES ABAIXO E ASSINALE 
+“VERDADEIRO” – (V) OU “FALSO” – (F) 
+( ) A teoria dos “frutos da árvore envenenada”, de origem norte-americana, encontra-se no art. 157, §1º, do 
+Código de Processo Penal, quando este dispõe serem inadmissíveis, sem ressalvas, as provas derivadas das 
+ilícitas. 
+Gabarito: FALSO 
+ 
+(Procurador da República-Março/2017). Em se tratando do tema de provas ilícitas, é integralmente correto 
+dizer que a legislação processual penal brasileira não admite as provas derivadas das ilícitas, salvo quando não 
+evidenciado nexo de causalidade entre umas e outras ou ainda quando as derivadas puderem ser obtidas por 
+uma fonte independente das primeiras, sendo que, nessa última hipótese, considera-se fonte independente 
+aquela que, por si só, seguindo os trâmites típicos e de praxe, próprios da investigação ou instrução criminal, 
+seria capaz de conduzir ao fato objeto da prova. 
+GABARITO: CORRETA 
+ 
+Bloco 4 
+b) Teoria da descoberta inevitável: 
+Essa teoria também surge no Direito Norte-Americano, no precedente de Nix vs. Wlilliams-Williams II (1984).  
+O agente investigado por crime de homicídio é levado para a polícia de maneira ilegal e confessa o local em 
+que o cadáver estava. Embora a confissão obtida por meios ilícitos seja ilícita e a revelação do local do cadáver 
+seja uma prova ilícita por derivação, a Corte entendeu que a descoberta seria inevitável, porque dados 
+concretos assim demonstravam (moradores da região estavam fazendo buscas no local e acabariam 
+encontrando o corpo). 
+ 
+Conceito: se restar demonstrado que a prova derivada da ilícita seria produzida de qualquer modo, 
+independentemente da prova ilícita originária, tal prova deve ser considerada válida. 
+ 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+✓ Essa teoria deve ser trabalhada à luz do caso concreto, jamais por meio de mera especulação. 
+✓ Para os tribunais superiores, a  teoria da descoberta inevitável só pode ser utilizada diante de 
+elementos concretos que demonstrarem que a descoberta seria inevitável. 
+ 
+STJ: “(...) A inviolabilidade dos sigilos é a regra, e a quebra, a exceção. Sendo exceção, deve-se observar que a 
+motivação para a quebra dos sigilos seja de tal ordem necessária que encontre apoio no princípio da 
+proporcionalidade, sob pena de se considerarem ilícitas as provas decorrentes dessa violação. Assim, a par da 
+regra da liberdade dos meios de prova, excetua-se a utilização daquelas obtidas por meios ilegais, conforme 
+dispõe o inciso LVI do art. 5º da Constituição Federal, inserindo-se, nesse contexto, as oriundas da quebra de 
+sigilo sem autorização judicial devidamente motivada. Entretanto, no caso, há que se fazer duas considerações 
+essenciais que afastam, por completo, a proteção que ora é requerida por meio de reconhecimento de 
+nulidade absoluta do feito. A primeira diz respeito a própria essência dessa nulidade que, em tese, ter-se-ia 
+originado com a publicidade dada pelo banco ao sobrinho da vítima, que também era seu herdeiro. (...) Tratou-
+se toda a operação bancária de um golpe efetivado por meio de um engodo.Titularidade solidária que detinha 
+uma das pacientes e que agora é reclamada para efeitos de autorização legal, decorreu de ilícito efetivado 
+contra vítima. Pretende-se, na verdade, obter benefício com a própria prática criminosa. Impossibilidade de 
+se beneficiar da própria torpeza. A segunda consideração, não menos importante, é que o extrato ou 
+documento de transferência foi obtido por herdeiro da vítima, circunstância que ocorreria de qualquer 
+maneira após a sua habilitação em inventário, a ensejar, da mesma maneira, o desenrolar do processo tal qual 
+como ocorreu na espécie. Acolhimento da teoria da descoberta inevitável; a prova seria necessariamente 
+descoberta por outros meios legais. No caso, repita-se, o sobrinho da vítima, na condição de herdeiro, teria, 
+inarredavelmente, após a habilitação no inventário, o conhecimento das movimentações financeiras e, 
+certamente, saberia do desfalque que a vítima havia sofrido; ou seja, a descoberta era inevitável. Ordem 
+denegada. (STJ, 6ª Turma, HC 52.995/AL, Rel. Min. Og Fernandes, Dje 04/10/2010) 
+ 
+-(in) constitucionalidade da limitação da descoberta inevitável 
+1ª Corrente – A limitação é inconstitucional (minoritária). 
+2ª Corrente - A limitação é constitucional – Ver HC 9867. 
+ 
+c) Limitação da mancha purgada: 
+A limitação da mancha purgada também é chamada de vícios sanados ou de limitação da tinta diluída.  
+ 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+Esta teoria também surge no Direito Norte-Americano, no precedente conhecido como Wong Sum vs US 
+(1963).  
+“A” foi preso ilegalmente. Dessa prisão ilegal, resultou a prisão de “B”, que também estava envolvido no delito, 
+e alegou o envolvimento de “C”. Após alguns dias, “C” confessou a prática do delito voluntariamente e 
+assistido por advogado. Analisando o caso, a Suprema Corte entendeu que a conduta posterior praticada por 
+“C” gera a licitude da prova produzida contra ele. 
+ 
+- Conceito: não se aplica a teoria da prova ilícita por derivação se o nexo causal entre a prova primária e a 
+secundária for atenuado em virtude do decurso do tempo, de circunstâncias supervenientes na cadeia 
+probatória, da menor relevância da ilegalidade ou da vontade de um dos envolvidos em colaborar com a 
+persecução criminal. Nesse caso, apesar de já ter havido a contaminação de um determinado meio de prova 
+em face da ilicitude ou ilegalidade da situação que o gerou, um acontecimento futuro expurga, afasta, elide 
+esse vício, permitindo-se, assim, o aproveitamento da prova inicialmente contaminada.  
+ 
+Parte da doutrina afirma que a limitação da mancha purgada foi positivada pela Lei 11.690/08, na segunda 
+parte do §1º do art. 157 do CPP: 
+ 
+CPP, art. 157, § 1º. “São também inadmissíveis as provas derivadas das ilícitas, salvo quando não evidenciado 
+o nexo de causalidade entre umas e outras, ou quando as derivadas puderem ser obtidas por uma fonte 
+independente das primeiras.” (Incluído pela Lei nº 11.690, de 2008). 
+ 
+A limitação da mancha purgada já encontra ressonância em julgados do STJ (APN 856) 
+ 
+d) Exceção da boa-fé: 
+A vedação à utilização de prova ilícita visa a dissuadir a adoção de práticas probatórias ilegais. 
+✓ Se aquele que produz uma prova ilícita age de boa-fé, deve ser reconhecida sua licitude. 
+ 
+A limitação da boa-fé (em inglês, good faith exception) foi reconhecida pela Suprema Corte norte-americana 
+no caso US v. Leon, em 1984. Nesse julgado, entendeu-se que, na medida em que a vedação às provas ilícitas 
+visa inibir, dissuadir, e desestimular violações aos direitos fundamentais, não seria possível dizer que a prova 
+seria ilícita quando, com base em um mandado de busca e apreensão ilegal expedido por um juiz neutro e 
+imparcial, mas posteriormente considerado como não fundado em indícios necessários para sua expedição, o 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+agente, desconhecendo tal ilicitude e havendo motivos razoáveis para acreditar na sua validade, obtém provas 
+decorrentes do cumprimento do mandado, tendo convicção de que agia dentro da legalidade. 
+ 
+Obs. 1: busca e apreensão em casa geminada e boa-fé dos policiais 
+Em fevereiro de 2022, o STJ proferiu seu primeiro julgado utilizando expressamente a limitação da exceção da 
+boa-fé. 
+ 
+STJ: “(...)Ao cumprirem o mandado judicial de busca e apreensão, os Policiais dirigiram-se ao endereço com 
+as características gerais indicadas no documento. Todavia, no local, descobriu-se tratar de casa geminada 
+compartilhada entre o Paciente, sua mãe e seu irmão. 
+E, não obstante a prova acostada a este feito demonstrar que no prédio havia três portas frontais distintas, o 
+Impetrante deixou de refutar na inicial a informação dos Agentes que cumpriram a diligência de que portas 
+traseiras das unidades de habitação comunicavam-se. Em outras palavras, se por um lado fotos externas do 
+imóvel foram inseridas na petição inicial, por outro a Defesa deixou de anexar na peça imagens internas ou 
+croquis da construção que permitissem concluir que se tratam de endereços de fato distintos - ônus que lhe 
+competia. Assim, no caso pressupõe-se que no imóvel - independentemente de haver compartimentação que 
+distinga os locais de residência do Paciente, sua mãe e seu irmão - há cômodos internos que se comunicam 
+contiguamente. (...) (...) A Defesa, ao não juntar aos autos imagens internas da construção que confirmassem 
+inequivocamente ser óbvia a constatação de que no local havia três habitações de fato independentes, não 
+logrou êxito em comprovar sua alegação de que os Policiais realizaram diligência em endereço diverso do 
+declinado no mandado judicial de busca e apreensão. É razoável admitir que os Agentes, durante o 
+cumprimento do mandado de busca e apreensão, e buscando dar a devida efetividade à diligência, não 
+poderiam presumir que se tratavam efetivamente de moradias autônomas. Precedente da Suprema Corte dos 
+Estados Unidos, no ponto, citado no voto-vista do Ministro ROGERIO SCHIETTI CRUZ: United States v. Leon, 
+468 U.S. 897 (1984), em que foi admitida a exceção da boa-fé em razão de a atuação policial ter-se dado em 
+conformidade com o senso comum de razoabilidade, e sob a confiança na legalidade dessa atuação. Deliberou-
+se, na oportunidade, que a exclusionary rule teria lugar somente na hipótese de má conduta policial, com a 
+finalidade manifesta de violar a Constituição”. (STJ, 6ª Turma, HC 633.441-PE, Rel. Min. Laurita Vaz, j. 
+23.11.2021, DJe 07.02.2022).  
+ 
+e) Teoria do encontro fortuito de provas 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+Questão: No cumprimento de uma diligência, se forem encontrados elementos relativos a outros delitos, eles 
+podem ser utilizados validamente pela polícia? 
+Depende de como esses novos elementos foram encontrados. Se o encontro ocorreu de modo fortuito, a 
+prova deve ser considerada lícita. Se, entretanto, no caso concreto, houve um desvio de finalidade, deverá ser 
+reconhecida a ilicitude da prova. 
+ 
+Exemplo: busca domiciliar em razão da criação de tigre-de-bengala, em que os policiais buscam por outras 
+provas, vasculhando gavetas etc., encontrando armas e documentos que comprovam crime de lavagem de 
+dinheiro.  
+ 
+Conceito: é utilizada nos casos em que, no cumprimento de uma diligência relativa a um delito, a autoridade 
+policial casualmente encontra provas pertinentes à outra infração (outros investigados), que não estavam na 
+linha de desdobramento normal da investigação. Nesses casos, a validade da prova está condicionada à forma 
+como foi realizada a diligência: se houve desvio de finalidade, abuso de autoridade, a prova não deve ser 
+considerada válida; se o encontro da prova foi casual, fortuito, a prova é válida. 
+ 
+Bloco 5 
+ 
+A teoria do encontro fortuito de provas é muito utilizada nos casos de interceptação telefônica.  
+ 
+Lei 9.296/96, art. 2°. “Não será admitida a interceptação de comunicações telefônicas quando ocorrer 
+qualquer das seguintes hipóteses: 
+(...) 
+ III - o fato investigado constituir infração penal punida, no máximo, com pena de detenção.” 
+ 
+Para a interceptação telefônica ser decretada, o crime deve ser punido com pena de reclusão. A prova é 
+considerada lícita caso, no curso da interceptação, concedida por ordem judicial para crime com pena de 
+reclusão, sejam descobertas provas de crimes punidos com pena de detenção (teoria da serendipidade). 
+ 
+STF: “(...) Uma vez realizada a interceptação telefônica de forma fundamentada, legal e legítima, as 
+informações e provas coletas dessa diligência podem subsidiar denúncia com base em crimes puníveis com 
+pena de detenção, desde que conexos aos primeiros tipos penais que justificaram a interceptação. Do 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+contrário, a interpretação do art. 2º, III, da L. 9.296/96 levaria ao absurdo de concluir pela impossibilidade de 
+interceptação para investigar crimes apenados com reclusão quando forem estes conexos com crimes punidos 
+com detenção. Habeas corpus indeferido”. (STF, Pleno, HC 83.515/RS, DJ 04/03/2005).  
+ 
+- Teoria da serendipidade: essa estranha palavra significa algo como sair em busca de uma coisa e descobrir 
+outra (ou outras), às vezes até mais interessante e valiosa. Vem do inglês serendipity, onde tem o sentido de 
+descobrir coisas por acaso. 
+ 
+Teoria do encontro fortuito e a busca e apreensão em escritório de advocacia: 
+É possível a realização de busca e apreensão em escritório de advocacia. Neste caso, é necessário questionar 
+se os documentos apreendidos não seriam referentes a outros crimes, que não aquele que está sendo 
+investigado. 
+ 
+Neste caso, é necessária a presença de um representante da OAB - caso a OAB seja comunicada para realizar 
+a indicação e não o faça, o cumprimento do mandado pode acontecer.  
+✓ O advogado da OAB que acompanhará o ato não precisa saber antecipadamente de que escritório se 
+trata. 
+ 
+Lei n. 8.906/94, Art. 7º. “São direitos do advogado: 
+(…) 
+II – a inviolabilidade de seu escritório ou local de trabalho, bem como de seus instrumentos de trabalho, de 
+sua correspondência escrita, eletrônica, telefônica e telemática, desde que relativas ao exercício da advocacia; 
+(Redação dada pela Lei nº 11.767, de 2008) 
+(…) 
+§6º Presentes indícios de autoria e materialidade da prática de crime por parte de advogado, a autoridade 
+judiciária competente poderá decretar a quebra da inviolabilidade de que trata o inciso II do caput deste 
+artigo, em decisão motivada, expedindo mandado de busca e apreensão, específico e pormenorizado, a ser 
+cumprido na presença de representante da OAB, sendo, em qualquer hipótese, vedada a utilização dos 
+documentos, das mídias e dos objetos pertencentes a clientes do advogado averiguado, bem como dos demais 
+instrumentos de trabalho que contenham informações sobre clientes. Exceção à teoria do encontro fortuito. 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+§ 6º-A. A medida judicial cautelar que importe na violação do escritório ou do local de trabalho do advogado 
+será determinada em hipótese excepcional, desde que exista fundamento em indício, pelo órgão acusatório. 
+(Incluído pela Lei nº 14.365, de 2022) 
+§ 6º-B. É vedada a determinação da medida cautelar prevista no § 6º-A deste artigo se fundada exclusivamente 
+em elementos produzidos em declarações do colaborador sem confirmação por outros meios de 
+prova. (Incluído pela Lei nº 14.365, de 2022) 
+§ 6º-C. O representante da OAB referido no § 6º deste artigo tem o direito a ser respeitado pelos agentes 
+responsáveis pelo cumprimento do mandado de busca e apreensão, sob pena de abuso de autoridade, e o 
+dever de zelar pelo fiel cumprimento do objeto da investigação, bem como de impedir que documentos, 
+mídias e objetos não relacionados à investigação, especialmente de outros processos do mesmo cliente ou de 
+outros clientes que não sejam pertinentes à persecução penal, sejam analisados, fotografados, filmados, 
+retirados ou apreendidos do escritório de advocacia. (Incluído pela Lei nº 14.365, de 2022) 
+§ 6º-D. No caso de inviabilidade técnica quanto à segregação da documentação, da mídia ou dos objetos não 
+relacionados à investigação, em razão da sua natureza ou volume, no momento da execução da decisão 
+judicial de apreensão ou de retirada do material, a cadeia de custódia preservará o sigilo do seu conteúdo, 
+assegurada a presença do representante da OAB, nos termos dos §§ 6º-F e 6º-G deste artigo.     (Incluído pela 
+Lei nº 14.365, de 2022) 
+§ 6º-E. Na hipótese de inobservância do § 6º-D deste artigo pelo agente público responsável pelo cumprimento 
+do mandado de busca e apreensão, o representante da OAB fará o relatório do fato ocorrido, com a inclusão 
+dos nomes dos servidores, dará conhecimento à autoridade judiciária e o encaminhará à OAB para a 
+elaboração de notícia-crime.     (Incluído pela Lei nº 14.365, de 2022) 
+§ 6º-F. É garantido o direito de acompanhamento por representante da OAB e pelo profissional investigado 
+durante a análise dos documentos e dos dispositivos de armazenamento de informação pertencentes a 
+advogado, apreendidos ou interceptados, em todos os atos, para assegurar o cumprimento do disposto no 
+inciso II do caput deste artigo. (Incluído pela Lei nº 14.365, de 2022) 
+§ 6º-G. A autoridade responsável informará, com antecedência mínima de 24 (vinte e quatro) horas, à 
+seccional da OAB a data, o horário e o local em que serão analisados os documentos e os equipamentos 
+apreendidos, garantido o direito de acompanhamento, em todos os atos, pelo representante da OAB e pelo 
+profissional investigado para assegurar o disposto no § 6º-C deste artigo. (Incluído pela Lei nº 14.365, de 2022) 
+§ 6º-H. Em casos de urgência devidamente fundamentada pelo juiz, a análise dos documentos e dos 
+equipamentos apreendidos poderá acontecer em prazo inferior a 24 (vinte e quatro) horas, garantido o direito 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+de acompanhamento, em todos os atos, pelo representante da OAB e pelo profissional investigado para 
+assegurar o disposto no § 6º-C deste artigo. (Incluído pela Lei nº 14.365, de 2022) 
+§ 6º-I. É vedado ao advogado efetuar colaboração premiada contra quem seja ou tenha sido seu cliente, e a 
+inobservância disso importará em processo disciplinar, que poderá culminar com a aplicação do disposto no 
+inciso III do caput do art. 35 desta Lei, sem prejuízo das penas previstas no art. 154 do Decreto-Lei nº 2.848, 
+de 7 de dezembro de 1940 (Código Penal).      (Incluído pela Lei nº 14.365, de 2022) 
+§7º  A ressalva constante do § 6º deste artigo não se estende a clientes do advogado averiguado que estejam 
+sendo formalmente investigados como seus partícipes ou coautores pela prática do mesmo crime que deu 
+causa à quebra da inviolabilidade. 
+ 
+- Crime achado: terminologia utilizada pelo STF em caso envolvendo interceptação telefônica. 
+Na dicção da 1ª Turma do STF (HC 129.678/SP, Rel. Min. Alexandre de Moraes, j. 13/06/2017), crime achado 
+é a infração penal desconhecida e não investigada até o momento em que se descobre o delito. Em caso 
+concreto apreciado pelo referido órgão, apesar de ter sido autorizada para investigar um crime de tráfico de 
+drogas, a interceptação telefônica acabou por revelar a prática de um delito de homicídio. Nesse caso, 
+presentes os requisitos constitucionais e legais, a prova deve ser considerada lícita. 
+ 
+Prova encontrada no lixo descartado por investigados 
+O lixo, enquanto no interior da casa, goza da proteção do domicílio. Entretanto, a partir do momento do 
+descarte, ele pode ser apreendido (houve renúncia à proteção da intimidade). 
+ 
+STJ: “(...) Legítima a prova encontrada no lixo descartado na rua por pessoa apontada como integrante de 
+grupo criminoso sob investigação e recolhido pela polícia sem autorização judicial, sem que isso configure 
+pesca probatória (fishing expedition) ou violação da intimidade. Todo material, seja ele genético ou 
+documental, uma vez descartado pelo investigado, sai de sua posse ou domínio e, portanto, deixa de existir 
+qualquer expectativa de privacidade do investigado ou possibilidade de se invocar o direito a não colaborar 
+com as investigações. A prova cuja legalidade é discutida foi colhida em via pública, mais especificamente na 
+calçada do lado de fora de um dos escritórios utilizados pela organização criminosa que estava sendo 
+investigada, em trabalho de campo que já havia se iniciado, com o mapeamento de estabelecimentos de 
+fachada, identificação de integrantes e conhecimento do modo de agir do grupo. O descarte dos sacos de lixo 
+foi realizado por um investigado, não havendo se cogitar em expectativa de privacidade a respeito do material 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+colhido, dispensando-se autorização judicial para apreensão e análise do seu conteúdo. (...)”. (STJ, 6ª Turma, 
+RHC 190.158-MG, Rel. Min. Sebastião Reis Júnior, j. 13.08.2024, DJE 15.08.2024). 
+ 
+Questões de concurso: 
+(Procurador da República – Março/2017). No âmbito de uma investigação criminal, foram expedidos 
+mandados de busca e apreensão pelo Juiz Federal de primeiro grau, cumpridos nos estritos limites do que 
+determinado na decisão judicial. Juntamente com os documentos apreendidos na casa de “X” (um dos 
+investigados) foram encontrados de forma fortuita e misturados com outros também inúmeros documentos 
+que indicam a participação de “Y”, parlamentar federal, em crimes diversos e sem conexão com os fatos que 
+estão sendo apurados em primeiro grau. Nesse caso, é correto dizer que o membro do MPF atuante no caso 
+poderá requerer ao juiz que proceda à separação dessas provas com remessa ao STF para os fins legais, com 
+determinação ainda do regular andamento da investigação quanto aos demais fatos que sejam da atribuição 
+de primeiro grau. 
+Gabarito: correta 
+ 
+(PGR –PROCURADOR DA REPÚBLICA – 2015) EM RELAÇÃO AS PROVAS NO PROCESSO PENAL: 
+I - É licita a realização de busca e apreensão em escritório de advocacia quando os fatos que justificam a 
+medida estão lastreados em indícios de autoria e materialidade da prática de crime também de parte do 
+advogado. 
+II - Deferida a busca e apreensão por Juiz Federal em relação a fatos de competência da Justiça Federal, a 
+apreensão fortuíta de outras provas quanto a delito de competência estadual enseja o reconhecimento da 
+conexão probatória, com consequente competência federal para apuração de ambos os delitos, incidindo ao 
+caso a Súmula 122, STJ. 
+III - É lícita a gravação ambiental realizada por um dos interlocutores sem o conhecimento do outro, podendo 
+ela ser utilizada como prova em processo judicial.  
+IV - O Supremo Tribunal Federal modificou sua jurisprudência e, atualmente, como condição de validade da 
+prova, exige a transcrição integral dos diálogos gravados em interceptação telefônica. 
+Diante do exposto acima, é devido afirmar que: 
+  (a) Apenas a assertiva IV está incorreta, sendo as demais corretas; 
+  (b) Apenas a assertiva III está correta, sendo as demais incorretas; 
+  (c) As assertivas II e IV estão incorretas e as assertivas I e III estão corretas; 
+  (d) Nenhuma das respostas. 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+Gabarito: C 
+ 
+2. ÔNUS DA PROVA. 
+O ônus é um imperativo do próprio interesse. Ainda que haja o seu descumprimento, não há ilicitude (o que 
+o diferencia de um dever/obrigação). Entretanto, o descumprimento faz com que não seja experimentada 
+uma situação de vantagem perante o ordenamento. 
+Exemplo: o recurso contra decisão desfavorável é um ônus. 
+ 
+2.1. Conceito. 
+É o encargo que recai sobre as partes de provar a veracidade das afirmações por elas formuladas ao longo do 
+processo, resultando de sua inatividade uma situação de desvantagem perante o Direito. 
+ 
+2.2. Espécies. 
+Ônus da prova subjetivo: recai sobre as partes. 
+ 
+Ônus da prova objetivo: é uma regra de julgamento, que possui o juiz como destinatário, sendo que deve ser 
+aplicada em caso de dúvida razoável. 
+ 
+✓ O juiz não pode proferir o non liquet (deixar de julgar por não saber como decidir - art. 140 do CPC). 
+Por esse motivo, em caso de dúvida, o princípio do in dubio pro reo deve ser aplicado. 
+ 

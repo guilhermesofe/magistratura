@@ -1,0 +1,812 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+INTENSIVO II  
+RENATO DE PRETTO 
+DIREITO TRIBUTÁRIO 
+AULA 1 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Tema: Legislação Tributária e Obrigação Tributária 
+ 
+ 
+SUMÁRIO  
+LEGISLAÇÃO TRIBUTÁRIA 
+Normas complementares e entrada em vigor 
+Integração da legislação tributária (ordem sucessiva ali inscrita) 
+Impossibilidade de alteração pela lei tributária de conceitos de direito privado 
+Interpretação literal 
+Interpretação benigna ao acusado para penalidades 
+OBRIGAÇÃO TRIBUTÁRIA 
+Cronologia da obrigação tributária 
+(i) 
+Nascimento da obrigação tributária 
+(ii) 
+Espécies ou Objeto da Obrigação Tributária (art. 113, CTN) 
+HIPÓTESE DE INCIDÊNCIA ou FATO GERADOR EM ABSTRATO (arts. 114/118, CTN) 
+(i) 
+Conceito 
+(ii) 
+Relevância do fato gerador à distinção de tributos  
+(iii) 
+Aspecto temporal do Fato Gerador 
+(iv) 
+Negócio jurídico condicional (art. 117, CTN) 
+(v) 
+Art. 116, p.ú., CTN (norma antielisão fiscal)  
+SUJEITO ATIVO DA OBRIGAÇÃO TRIBUTÁRIA ou CAPACIDADE TRIBUTÁRIA ATIVA (arts. 119/120, CTN) 
+SUJEITO PASSIVO DA OBRIGAÇÃO TRIBUTÁRIA ou CAPACIDADE TRIBUTÁRIA PASSIVA (arts. 121/138, CTN) 
+(i) 
+Conceito 
+(ii) 
+Classificação do sujeito passivo da obrigação tributária principal (art. 121, p.ú., CTN) 
+DEVEDOR CONTUMAZ (LC Nº 225/26) 
+ 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+BLOCO 01 
+ 
+LEGISLAÇÃO TRIBUTÁRIA 
+ 
+Disposições gerais (art. 96/100, CTN) 
+Vigência (arts. 101/104, CTN) 
+Aplicação (arts. 105/106, CTN) 
+Interpretação e Integração (arts. 107/112, CTN) 
+ 
+LEGISLAÇÃO TRIBUTÁRIA (arts. 96/112, CTN)  
+● Art. 96, CTN: ideia de “legislação tributária”; 
+● Arts. 100 e 103, CTN: normas complementares e entrada em vigor; 
+● Art. 108, CTN: integração da legislação tributária (ordem sucessiva ali inscrita); 
+● Arts. 109 e 110, CTN: impossibilidade de alteração pela lei tributária de conceitos de direito privado; 
+● Art. 111, CTN: interpretação literal; 
+● art. 112, CTN: interpretação benigna ao acusado. 
+ 
+Art. 96, CTN. A expressão "legislação tributária" compreende as leis, os tratados e as convenções internacionais, os 
+decretos e as normas complementares que versem, no todo ou em parte, sobre tributos e relações jurídicas a eles 
+pertinentes. 
+ 
+Legislação tributária:  
+● Leis  
+● Tratados e convenções internacionais (art. 98, CTN – interpretação preferencial pelo princípio da especialidade) 
+● Decretos (art. 99, CTN) 
+● Normas complementares 
+ 
+Obs.: Tratado internacional tributário colidente com norma interna: suspende (não revoga) a eficácia da norma interna; 
+denunciado o tratado, retoma-se a vigência da lei interna anteriormente afastada. 
+ 
+Normas complementares e entrada em vigor: 
+ 
+Art. 100, CTN. São normas complementares das leis, dos tratados e das convenções internacionais e dos decretos: 
+I - os atos normativos expedidos pelas autoridades administrativas; 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+II - as decisões dos órgãos singulares ou coletivos de jurisdição administrativa, a que a lei atribua eficácia normativa; 
+III - as práticas, reiteradamente observadas pelas autoridades administrativas; (costumes administrativos) 
+IV - os convênios que entre si celebrem a União, os Estados, o Distrito Federal e os Municípios. 
+Parágrafo único. A observância das normas referidas neste artigo exclui a imposição de penalidades, a cobrança de juros 
+de mora e a atualização do valor monetário da base de cálculo do tributo. 
+ 
+Art. 103, CTN. Salvo disposição em contrário, entram em vigor: 
+I - os atos administrativos a que se refere o inciso I do artigo 100, na data da sua publicação; 
+II - as decisões a que se refere o inciso II do artigo 100 quanto a seus efeitos normativos, 30 (trinta) dias após a data da 
+sua publicação; 
+III - os convênios a que se refere o inciso IV do artigo 100 na data neles prevista. 
+ 
+Normas complementares. Art. 100 do CTN. Práticas reiteradamente observadas pelas autoridades administrativas. 
+Decisão do CARF. Não configuração. As decisões proferidas pelo CARF não podem ser enquadradas como práticas 
+reiteradamente observadas e aceitas pelas autoridades administrativas, previstas no art. 100, III, do CTN. (STJ, AREsp 
+2.554.882-SP, Rel. Ministro Francisco Falcão, Segunda Turma, por unanimidade, julgado em 21/5/2024, DJe 23/5/2024). 
+ 
+Informações do inteiro teor:  As normas complementares em matéria tributária, de acordo com a doutrina, "são preceitos 
+de menor hierarquia que versam, no todo ou em parte, sobre tributos e relações jurídicas a eles pertinentes, tais como 
+atos normativos expedidos pelas autoridades administrativas e outros elencados no art. 100 do CTN". O art. 100, III, do 
+CTN, especificamente, trata de "práticas reiteradamente observadas pelas autoridades administrativas, significando, de 
+um lado, práticas dos contribuintes aceitas - comprovada e estavelmente - pela Administração Tributária e, de outro lado, 
+práticas da própria Administração, em geral, contra legem". Nesse sentido, as decisões proferidas pelo CARF não podem 
+ser enquadradas como práticas reiteradamente observadas e aceitas pelas autoridades administrativas, previstas no art. 
+100, III, do CTN. Isso porque a existência de inúmeras decisões administrativas sobre um determinado tema evidencia, na 
+verdade, instabilidade do entendimento da Administração Tributária, visto que a Fiscalização adota posicionamento 
+contrário ao contribuinte e divergente daquele observado pelo CARF. Destarte, não por outro motivo que o art. 100, II, 
+do CTN possui previsão específica para enquadrar as decisões dos órgãos singulares ou coletivos de jurisdição 
+administrativa como normas complementares, exigindo, para tanto, que a lei lhes atribua eficácia normativa, atingindo 
+tanto os agentes da Fiscalização quanto os contribuintes.  
+ 
+(2025/VUNESP/TJ-RJ/Juiz Substituto) Acerca da vigência da legislação tributária, conforme prevê o Código Tributário 
+Nacional, salvo disposição em contrário, entram em vigor: 
+ 
+A) os convênios que entre si celebrem a União, os Estados, o Distrito Federal e os Municípios, na data neles prevista. 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+B) as decisões dos órgãos coletivos de jurisdição administrativa, a que a lei atribua eficácia normativa; 20 (vinte) dias após 
+a data da sua publicação. 
+ 
+C) os convênios que entre si celebrem a União, os Estados, o Distrito Federal e os Municípios, na data de sua assinatura. 
+ 
+D) os atos normativos expedidos pelas autoridades administrativas, 30 (trinta) dias após a data da sua publicação. 
+ 
+E) as decisões dos órgãos singulares de jurisdição administrativa, a que a lei atribua eficácia normativa; 15 (quinze) dias 
+após a data da sua publicação. 
+ 
+GABARITO: A. 
+ 
+Integração da legislação tributária (ordem sucessiva ali inscrita): 
+ 
+Art. 108, CTN. Na ausência de disposição expressa, a autoridade competente para aplicar a legislação tributária utilizará 
+sucessivamente, na ordem indicada: 
+I - a analogia; 
+II - os princípios gerais de direito tributário; 
+III - os princípios gerais de direito público; 
+IV - a equidade. 
+§ 1º O emprego da analogia não poderá resultar na exigência de tributo não previsto em lei. 
+§ 2º O emprego da equidade não poderá resultar na dispensa do pagamento de tributo devido. 
+ 
+(2024/CESPE-CEBRASPE/PC-PE/Delegado de Polícia) Segundo o CTN, na ausência de disposição expressa, a autoridade 
+competente para aplicar a legislação tributária utilizará, prioritariamente, 
+ 
+A) a analogia. 
+ 
+B) os costumes. 
+ 
+C) a equidade. 
+ 
+D) os princípios gerais de direito tributário. 
+ 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+E) os princípios gerais de direito público. 
+ 
+GABARITO: A. 
+ 
+Impossibilidade de alteração pela lei tributária de conceitos de direito privado: 
+ 
+Art. 109, CTN. Os princípios gerais de direito privado utilizam-se para pesquisa da definição, do conteúdo e do alcance de 
+seus institutos, conceitos e formas, mas não para definição dos respectivos efeitos tributários. 
+ 
+Art. 110, CTN. A lei tributária não pode alterar a definição, o conteúdo e o alcance de institutos, conceitos e formas de 
+direito privado, utilizados, expressa ou implicitamente, pela Constituição Federal, pelas Constituições dos Estados, ou 
+pelas Leis Orgânicas do Distrito Federal ou dos Municípios, para definir ou limitar competências tributárias. 
+ 
+O direito tributário pode atribuir efeitos tributários próprios aos institutos do direito privado. 
+● O direito tributário não pode modificar a definição dos institutos provenientes do direito privado, mas pode 
+estabelecer efeitos tributários próprios para eles. 
+ 
+Exemplo: incapacidade civil – definida no direito civil; os efeitos tributários são próprios, como na situação do art. 126 do 
+CTN (admissibilidade do menor como sujeito passivo da obrigação tributária). 
+ 
+BLOCO 02 
+ 
+Interpretação literal: 
+ 
+Art. 111, CTN. Interpreta-se literalmente a legislação tributária que disponha sobre: 
+I - suspensão ou exclusão do crédito tributário; 
+II - outorga de isenção; 
+III - dispensa do cumprimento de obrigações tributárias acessórias. 
+ 
+Atenção: a regra de interpretação literal do art. 111 alcança apenas suspensão e exclusão do crédito tributário (arts. 151 
+e 175, CTN); não se aplica às causas de extinção do crédito tributário (art. 156, CTN). 
+ 
+A doutrina aponta certa redundância entre os incisos I e II: a outorga de isenção (inciso II) já estaria compreendida na 
+referência à exclusão do crédito tributário (inciso I), já que a isenção é, ela própria, causa de exclusão (art. 175, CTN). 
+ 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+Isenção tributária. IPI. Motorista profissional autônomo (taxista). Primeira aquisição de veículo automotor. Exercício 
+prévio da atividade. Desnecessidade. 
+ 
+Destaque: O direito à isenção do Imposto sobre Produtos Industrializados (IPI) na aquisição de veículo automotor para o 
+exercício da atividade de taxista não exige o exercício anterior da referida atividade, bastando a existência prévia de 
+autorização ou de permissão do Poder Público. (STJ, REsp 2.018.676-MG, Rel. Ministro Paulo Sérgio Domingues, Primeira 
+Turma, por unanimidade, julgado em 14/10/2025, DJEN 21/10/2025, informativo 869). 
+ 
+A controvérsia consiste em saber se a isenção do Imposto sobre Produtos Industrializados na aquisição de veículo 
+automotor, com fundamento na Lei n. 8.989/1995, depende da comprovação de que o beneficiário já esteja exercendo a 
+atividade de taxista por ocasião da aquisição do veículo que se pretende isentar do IPI. A isenção de IPI tem finalidade 
+extrafiscal, política pública tributária destinada ao incentivo do exercício da atividade profissional por motoristas 
+autônomos taxistas, estimulando a aquisição de veículo - nas condições especificadas em lei -, que serve como 
+instrumento de trabalho. Consoante prevê o art. 111, inciso II, do Código Tributário Nacional - CTN, a legislação tributária 
+que confere outorga de isenção deve ser interpretada literalmente. Essa exigência, contudo, não impede o intérprete de 
+considerar a finalidade e a coerência com o sistema jurídico, mas apenas veda a ampliação do benefício fiscal para além 
+daquelas hipóteses que o legislador previu. Segundo a jurisprudência do Superior Tribunal de Justiça, "o art. 111 do CTN, 
+que prescreve a interpretação literal da norma, não pode levar o aplicador do direito à absurda conclusão de que esteja 
+ele impedido, no seu mister de apreciar e aplicar as normas de direito, de valer-se de uma equilibrada ponderação dos 
+elementos lógico-sistemático, histórico e finalístico ou teleológico, os quais integram a moderna metodologia de 
+interpretação das normas jurídicas" (REsp 192.531/RS, rel. Ministro João Otávio de Noronha, Segunda Turma, julgado em 
+17/2/2005, DJ de 16/5/2005). Nessa linha, conclui-se que não há, no art. 1º, I, da Lei n. 8.989/1995, exigência alguma de 
+exercício prévio da atividade de taxista. A tese da Fazenda Nacional, ao condicionar a isenção a esse requisito, cria 
+limitação não escrita pelo legislador. De fato, a finalidade extrafiscal da norma e sua coerência do sistema normativo 
+conduz ao entendimento de que a expressão presente no texto legal de "motoristas profissionais que exerçam" está 
+relacionada com a destinação do veículo adquirido exclusivamente para atividade de taxista, bastando a existência prévia 
+de autorização ou de permissão do Poder Público. Restringir o benefício apenas aos taxistas já estabelecidos 
+anteriormente na profissão equivaleria a reduzir o alcance social da lei, criando uma barreira injustificada ao ingresso de 
+novos profissionais e incompatível com o objetivo da política pública. Por essa razão, a previsão do art. 1º, I, da Lei n. 
+8.989/1995 favorece tanto os taxistas que já exercem a profissão quanto os que desejam ingressar nela. 
+ 
+PIS e COFINS. Suspensão do pagamento. Vendas efetuadas a pessoas físicas. Impossibilidade. Interpretação literal do art. 
+54, III, da Lei n. 12.350/2010. 
+ 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+A determinação de suspensão do pagamento da contribuição PIS e da COFINS restringe-se às operações de vendas 
+efetuadas a pessoas jurídicas que produzam as mercadorias ali descritas, diante da interpretação literal do art. 54, III, da 
+Lei n. 12.350/2010, imposta aos casos de concessão de benefícios fiscais (art. 111, I, do CTN). (STJ, AgInt no REsp 
+1.805.112-CE, Rel. Ministro Afrânio Vilela, Segunda Turma, por unanimidade, julgado em 3/9/2024) 
+ 
+(2025/VUNESP/TJ-RJ/Juiz Substituto) Assinale a alternativa correta sobre a interpretação e integração da Legislação 
+Tributária. 
+ 
+A) O emprego da equidade poderá resultar na dispensa do pagamento de tributo devido.  
+ 
+B) O emprego da analogia poderá resultar na exigência de tributo não previsto em lei. 
+ 
+C) A lei tributária não pode alterar a definição, o conteúdo e o alcance de institutos, conceitos e formas de direito privado, 
+utilizados, expressa ou implicitamente, pela Constituição Federal para definir ou limitar competências tributárias. 
+ 
+D) Interpreta-se por analogia a legislação tributária que disponha sobre dispensa do cumprimento de obrigações 
+tributárias acessórias.  
+ 
+E) Os princípios gerais de direito público e privado utilizam-se para pesquisa da definição, do conteúdo e do alcance de 
+seus institutos, conceitos e formas, bem como para definição dos respectivos efeitos tributários. 
+ 
+GABARITO: C. 
+ 
+Não é possível estender, pela via judicial, a isenção prevista no art. 6º, XIV, da Lei 7.713/88 aos trabalhadores em atividade: 
+ 
+O art. 6º, XIV, da Lei nº 7.713/88 prevê que as pessoas portadoras de neoplasia maligna ou outras doenças graves e que 
+estejam na inatividade não pagarão imposto de renda sobre os rendimentos recebidos a título de aposentadoria, pensão 
+ou reforma.  Essa isenção é devida apenas às pessoas que recebem aposentadoria, pensão ou reforma e não é possível 
+que o Poder Judiciário estenda o benefício aos trabalhadores que estão em atividade.  Não é possível que o Poder 
+Judiciário, atuando como legislador positivo, amplie a incidência da concessão de benefício tributário, de modo a incluir 
+contribuintes não expressamente abrangidos pela legislação pertinente.  A legislação optou por critérios cumulativos 
+absolutamente razoáveis à concessão do benefício tributário, quais sejam, inatividade e enfermidade grave, ainda que 
+contraída após a aposentadoria ou reforma.  (STF, Plenário, ADI 6025, Rel. Alexandre de Moraes, julgado em 20/04/2020, 
+Informativo 983). 
+ 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+Interpretação benigna ao acusado para penalidades: 
+ 
+Art. 112, CTN. A lei tributária que define infrações, ou lhe comina penalidades, interpreta-se da maneira mais favorável 
+ao acusado, em caso de dúvida quanto: 
+I - à capitulação legal do fato; 
+II - à natureza ou às circunstâncias materiais do fato, ou à natureza ou extensão dos seus efeitos; 
+III - à autoria, imputabilidade, ou punibilidade; 
+IV - à natureza da penalidade aplicável, ou à sua graduação. 
+ 
+Isso indica que havendo dúvida quanto a penalidade tributária (multas), a interpretação deverá ser a mais favorável ao 
+acusado.  
+ 
+OBRIGAÇÃO TRIBUTÁRIA 
+ 
+OBRIGAÇÃO TRIBUTÁRIA (arts. 113/138, CTN) 
+ 
+Cronologia da obrigação tributária: 
+⮚ Hipótese de incidência  
+⮚ Fato gerador (fato imponível) 
+⮚ Obrigação tributária 
+⮚ Crédito tributário 
+ 
+(i) 
+Nascimento da obrigação tributária: quando se espelha no mundo dos fenômenos naturais a hipótese de 
+incidência tributária (subsunção); 
+ 
+(ii) 
+Espécies ou Objeto da Obrigação Tributária (art. 113, CTN) 
+ 
+Art. 113, CTN. A obrigação tributária é principal ou acessória. 
+§ 1º A obrigação principal surge com a ocorrência do fato gerador, tem por objeto o pagamento de tributo ou penalidade 
+pecuniária e extingue-se juntamente com o crédito dela decorrente. 
+ 
+● Obrigação Principal (patrimonialidade – “obrigação de dar” ou obrigação pecuniária) – § 1º; 
+o Sujeita-se à lei (art. 97, inciso III, primeira parte, do CTN). 
+ 
+Art. 113, CTN. A obrigação tributária é principal ou acessória. (...)  
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+§ 2º A obrigação acessória decorre da legislação tributária e tem por objeto as prestações, positivas ou negativas, nela 
+previstas no interesse da arrecadação ou da fiscalização dos tributos. 
+§ 3º A obrigação acessória, pelo simples fato da sua inobservância, converte-se em obrigação principal relativamente a 
+penalidade pecuniária. 
+ 
+● Obrigação Acessória (instrumentalidade – deveres formais ou instrumentais ou burocráticos em prol da 
+arrecadação e da fiscalização tributária; obrigações não pecuniárias): 
+a) Art. 111, III, CTN (interpretação literal para sua dispensa); 
+b) Conversão em principal (art. 113, § 3º, CTN); 
+c) Cisão (autonomia da obrigação tributária acessória frente à principal). 
+ 
+Exemplos de obrigação acessória (fazer): emissão de nota fiscal pelo comerciante na venda de mercadoria sujeita ao ICMS. 
+ 
+Exemplo (não fazer): vedação a que o comerciante retire os livros fiscais do seu estabelecimento. 
+ 
+Exemplo (tolerar/suportar): dever do contribuinte de suportar a fiscalização tributária, mesmo estando em dia com suas 
+obrigações. 
+ 
+Exemplo de cisão: comerciante amparado por isenção não fica dispensado de emitir a nota fiscal; a falta de emissão 
+converte-se em obrigação principal quanto à multa tributária (art. 113, § 3º, CTN). 
+ 
+BLOCO 03 
+ 
+LEI COMPLEMENTAR Nº 199, DE 1º DE AGOSTO DE 2023: Institui o Estatuto Nacional de Simplificação de Obrigações 
+Tributárias Acessórias; e dá outras providências. 
+ 
+(FUNDEP (Gestão de Concursos) - 2018 / MPE-MG / Promotor de Justiça) Assinale a alternativa INCORRETA: 
+ 
+A) Imposto é o tributo cuja obrigação tem por fato gerador uma situação independente de qualquer atividade estatal 
+específica, relativa ao contribuinte. 
+ 
+B) A contribuição de melhoria cobrada pela União, pelos Estados, pelo Distrito Federal ou pelos Municípios, no âmbito de 
+suas respectivas atribuições, é instituída para fazer face ao custo de obras públicas de que decorra valorização imobiliária, 
+tendo como limite total a despesa realizada e como limite individual o acréscimo de valor que da obra resultar para cada 
+imóvel beneficiado. 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+C) A autoridade administrativa poderá desconsiderar atos ou negócios jurídicos praticados com a finalidade de dissimular 
+a ocorrência do fato gerador do tributo ou a natureza dos elementos constitutivos da obrigação tributária, observados os 
+procedimentos a serem estabelecidos em lei ordinária. 
+ 
+D) A obrigação tributária acessória, pelo simples fato da sua inobservância, não se converte em obrigação principal 
+relativamente à penalidade pecuniária. 
+ 
+GABARITO: D. 
+ 
+Tema 487/STF (RE) 640452, Tese: 1. A multa isolada, aplicada por descumprimento de obrigação tributária acessória, 
+estabelecida em percentual, não pode ultrapassar 60% do valor do tributo ou do crédito vinculado, podendo chegar a 
+100% no caso de existência de circunstâncias agravantes. 
+2. Não havendo tributo ou crédito tributário vinculado, mas havendo valor de operação ou prestação vinculado à 
+penalidade, a multa em questão não pode superar 20% do referido valor, podendo chegar a 30% no caso da existência de 
+circunstâncias agravantes. 
+3. Na aplicação da multa por descumprimento por deveres instrumentais, deve ser observado o princípio da consunção. 
+E, na análise individualizada das circunstâncias agravantes e atenuantes, o aplicador das normas sancionatórias por 
+descumprimento de deveres instrumentais pode considerar outros parâmetros qualitativos, tais como, adequação, 
+necessidade, justa medida, princípio da insignificância, e ne bis in idem. 
+4. Não se aplicam os limites ora estabelecidos à multa isolada que, embora aplicada pelo órgão fiscal, se refira a infrações 
+de natureza predominantemente administrativa, a exemplo das multas aduaneiras. (RE 640.452/RO, relator Ministro Luís 
+Roberto Barroso, redator do acórdão Ministro Dias Toffoli, julgamento finalizado em 17.12.2025) 
+ 
+Estados-membros, mesmo gozando de imunidade tributária recíproca, devem cumprir as obrigações tributárias 
+acessórias: A imunidade tributária recíproca (art. 150, VI, “a”, da Constituição) impede que os entes públicos criem uns 
+para os outros obrigações relacionadas à cobrança de impostos, mas não veda a imposição de obrigações acessórias. 
+(STF, Plenário, ACO 1098, Rel. Roberto Barroso, julgado em 11/05/2020, Informativo 980). 
+ 
+(...) 4. O art. 9º, § 1º, do Código Tributário Nacional institui reserva legal para a definição das hipóteses de responsabilidade 
+tributária e dos atos que os entes públicos deverão praticar na qualidade de responsáveis tributários. O dispositivo não 
+afasta a possibilidade de obrigações acessórias serem impostas por atos normativos infralegais. 5. Não ofende o princípio 
+da isonomia ou abala o pacto federativo norma que impõe a obrigação de apresentação de declaração de débitos e 
+créditos de tributos federais aos Estados, aos Municípios e ao Distrito Federal, mas não a estende aos órgãos da própria 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+União. (STF, ACO 1098, Órgão julgador: Tribunal Pleno, Relator(a): Min. ROBERTO BARROSO, Julgamento: 11/05/2020, 
+Publicação: 01/06/2020). 
+ 
+HIPÓTESE DE INCIDÊNCIA ou FATO GERADOR EM ABSTRATO (arts. 114/118, CTN) 
+ 
+(i) 
+Conceito: descrição legal do fato que, acontecido no mundo fenomênico, dará nascimento à obrigação 
+tributária; 
+ 
+Hipótese de incidência ≠ fato imponível (fato gerador em concreto ou fato jurígeno ou “fato típico tributário”);  
+● Fato imponível acontece no plano concreto ou fático; 
+● O fato imponível “espelha”, no mundo concreto, aquilo que está em abstrato na lei. 
+ 
+Exemplo: art. 43, CTN – obtenção de renda ou proventos de qualquer natureza como hipótese de incidência do imposto 
+de renda; a efetiva obtenção de renda por determinado contribuinte configura o fato imponível, dando nascimento à 
+obrigação tributária. 
+ 
+Fato Gerador e Causa da Obrigação Tributária 
+ 
+Art. 114, CTN. Fato gerador da obrigação principal é a situação definida em lei como necessária e suficiente à sua 
+ocorrência. 
+ 
+Art. 115, CTN. Fato gerador da obrigação acessória é qualquer situação que, na forma da legislação aplicável, impõe a 
+prática ou a abstenção de ato que não configure obrigação principal. 
+ 
+(ii) 
+Relevância do fato gerador à distinção de tributos (art. 4º, CTN – parcialmente revogado quanto aos 
+empréstimos compulsórios e às contribuições especiais, os quais são classificados como tributos finalísticos 
+ou tributos qualificados pela destinação/finalidade) (*); 
+ 
+Art. 4º, CTN. A natureza jurídica específica do tributo é determinada pelo fato gerador da respectiva obrigação, sendo 
+irrelevantes para qualificá-la: 
+I - a denominação e demais características formais adotadas pela lei; 
+II - a destinação legal do produto da sua arrecadação. 
+ 
+Relação com o art. 5º, CTN: o critério do fato gerador (art. 4º) distingue apenas impostos, taxas e contribuição de melhoria. 
+Imposto é tributo não vinculado a atuação estatal; taxa e contribuição de melhoria são tributos vinculados — a taxa ao 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+exercício do poder de polícia ou à prestação de serviço público específico e divisível, a contribuição de melhoria à execução 
+de obra pública da qual decorra valorização imobiliária. 
+ 
+ESPÉCIES TRIBUTÁRIAS – CF 88 
+● Adoção da teoria pentapartida ou pentapartite ou quinquipartite ou quinquipartida (STF, RE 146.733): 
+ 
+1) Impostos (art. 145, I) – U, E, DF e M; 
+Tributo não vinculado 
+ 
+2) Taxas (art. 145, II) - U, E, DF e M; 
+Tributo vinculado 
+ 
+3) Contribuição de Melhoria (art. 145, III) - U, E, DF e M; 
+Tributo vinculado 
+ 
+4) Empréstimos Compulsórios (art. 148) – só U; 
+Tributo qualificado pela finalidade ou destinação 
+ 
+5) Contribuições Especiais (art. 149 e art. 149-A): 
+Tributo qualificado pela finalidade ou destinação 
+ 
+(2023/CESPE / CEBRASPE/PGE-ES - Procurador do Estado) De acordo com o Código Tributário Nacional, a natureza 
+jurídica específica dos tributos deve ser determinada 
+ 
+A) pelo fato gerador da obrigação.  
+ 
+B) pela denominação do tributo.  
+ 
+C) pela ocorrência de contraprestação. 
+ 
+D) pelas características formais do tributo. 
+ 
+E) pela destinação legal do produto da arrecadação. 
+ 
+GABARITO: A. 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+BLOCO 04 
+ 
+Aspectos ou elementos da norma tributária impositiva: 
+ 
+● Antecedente: 
+o Material (descrição da essência do fato gerador) – “quê” (comportamento ou situação do contribuinte); 
+o Espacial (local de ocorrência do fato gerador) – “onde”; 
+o Temporal (momento de ocorrência do fato gerador) – “quando”; 
+ 
+● Consequente 
+o Pessoal (sujeitos ativo e passivo) – “quem”; 
+o Quantitativo (base de cálculo e alíquota) – “quanto”. 
+ 
+IPTU (Imposto Predial e Territorial Urbano) – elementos: 
+● Material: ser proprietário de bem imóvel urbano; 
+● Espacial: imóvel situado em área urbana do município; 
+● Temporal: 1º de janeiro de cada ano; 
+● Pessoal: Município/DF (sujeito ativo); proprietário, titular do domínio útil ou possuidor a qualquer título do imóvel 
+(sujeito passivo); 
+● Quantitativo: base de cálculo = valor venal do imóvel; alíquota prevista em lei (que pode variar conforme 
+localização/destinação). 
+ 
+(2023/VUNESP/TJ-SP/Juiz Substituto) Está presente na doutrina o estudo da regra matriz de incidência tributária, que 
+aborda critérios para verificação da ocorrência de fato concreto que, em sendo correspondente à hipótese definida em 
+lei, tenha por consequência o surgimento de obrigação tributária. Com relação à regra matriz, é correto afirmar que 
+ 
+A) a consequência tributária é composta dos critérios material, espacial e temporal. 
+ 
+B) a hipótese tributária é composta por dois critérios: o material e o pessoal. 
+ 
+C) a hipótese tributária contempla o critério quantitativo, formado pela base de cálculo e pela alíquota. 
+ 
+D) na consequência tributária se apresentam os critérios pessoal e quantitativo. 
+ 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+GABARITO: D. 
+ 
+(iii) 
+Aspecto temporal do Fato Gerador:  
+ 
+● Art. 116, CTN: norma supletiva (“disposição de lei em contrário”); 
+● Art. 116, I (situação de fato) e II (situação jurídica) (*); 
+ 
+Art. 116, CTN. Salvo disposição de lei em contrário, considera-se ocorrido o fato gerador e existentes os seus efeitos: 
+I - tratando-se de situação de fato, desde o momento em que se verifiquem as circunstâncias materiais necessárias a que 
+produza os efeitos que normalmente lhe são próprios; 
+II - tratando-se da situação jurídica, desde o momento em que esteja definitivamente constituída, nos termos de direito 
+aplicável. 
+ 
+Exemplo (situação de fato – inciso I): ISS – a circunstância material relevante é a efetiva prestação do serviço; realizada a 
+prestação, nasce a obrigação tributária. 
+ 
+Exemplo (situação jurídica – inciso II): ITBI – a obrigação tributária somente nasce quando aperfeiçoada a transmissão da 
+propriedade imobiliária nos termos do direito aplicável (art. 1.245, Código Civil – registro no cartório de registro de 
+imóveis); a celebração de contrato ou mesmo a lavratura de escritura pública, isoladamente, não fazem nascer o ITBI. 
+ 
+(iv) 
+Negócio jurídico condicional (art. 117, CTN); 
+ 
+● Condição (art. 121, Código Civil) – evento futuro e incerto 
+ 
+Art. 117, CTN. Para os efeitos do inciso II do artigo anterior e salvo disposição de lei em contrário, os atos ou negócios 
+jurídicos condicionais reputam-se perfeitos e acabados: 
+I - sendo suspensiva a condição, desde o momento de seu implemento; 
+II - sendo resolutória a condição, desde o momento da prática do ato ou da celebração do negócio. 
+ 
+Exemplo (condição suspensiva): pai promete à filha determinado imóvel caso ela seja aprovada em concurso público 
+(promessa de doação); o ITCMD somente incide a partir do implemento da condição (aprovação no concurso), e não da 
+promessa. 
+ 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+Exemplo (condição resolutória): pai doa imóvel à filha por ocasião do casamento, sob condição de reversão em caso de 
+divórcio; o ITCMD incide desde a celebração do negócio (casamento/doação), ainda que a propriedade venha a ser 
+restabelecida ao doador em caso de implemento da condição resolutória. 
+ 
+(CESPE / CEBRASPE - 2019 / TJ-PR / Juiz de Direito) Duas pessoas celebraram entre si um contrato de prestação de serviço 
+sujeito a uma condição suspensiva. A natureza dessa prestação sujeita uma das partes ao pagamento de uma taxa, para 
+a qual não há regramento específico na hipótese de negócio jurídico condicional.  Nessa situação, o fato gerador da 
+obrigação tributária principal ocorre no momento 
+ 
+A) da efetiva prestação do serviço. 
+ 
+B) da celebração do negócio jurídico. 
+ 
+C) da prática do ato jurídico condicional. 
+ 
+D) do implemento da condição suspensiva. 
+ 
+GABARITO: D. 
+ 
+(v) 
+Art. 116, p.ú., CTN (norma antielisão fiscal) – norma não autoaplicável (lei necessária para sua regulação) 
+ 
+● Elisão fiscal ou planejamento tributário (evita ou diminui licitamente a carga tributária, exigindo porém propósito 
+negocial); 
+● Evasão fiscal ou sonegação fiscal (evita ou diminui ilicitamente a carga tributária); 
+● Elusão fiscal ou elisão ineficaz (planejamento tributário abusivo – enseja concorrência desleal, afrontando os 
+princípios da isonomia e da capacidade contributiva); 
+ 
+Art. 116, parágrafo único, do CTN. A autoridade administrativa poderá desconsiderar atos ou negócios jurídicos 
+praticados com a finalidade de dissimular a ocorrência do fato gerador do tributo ou a natureza dos elementos 
+constitutivos da obrigação tributária, observados os procedimentos a serem estabelecidos em lei ordinária. 
+ 
+STF, ADI 2446: O Tribunal, por maioria, julgou improcedente o pedido formulado na ação direta de inconstitucionalidade, 
+nos termos do voto da Relatora, vencidos os Ministros Ricardo Lewandowski e Alexandre de Moraes. Não votou o Ministro 
+André Mendonça, sucessor do Ministro Marco Aurélio, que votara em assentada anterior. Plenário, Sessão Virtual de 
+1.4.2022 a 8.4.2022. 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+Constitucionalidade da chamada “norma geral antielisão” - ADI 2446/DF. Não viola o texto constitucional a previsão 
+contida no parágrafo único do art. 116 do Código Tributário Nacional. Essa previsão legal não constitui ofensa aos 
+princípios constitucionais da legalidade, da estrita legalidade e da tipicidade tributária, e da separação dos Poderes. Em 
+verdade, ela confere máxima efetividade a esses preceitos, objetivando, primordialmente, combater a evasão fiscal, sem 
+que isso represente permissão para a autoridade fiscal de cobrar tributo por analogia ou fora das hipóteses descritas em 
+lei, mediante interpretação econômica. Nesse contexto, apenas viabiliza que a autoridade tributária aplique base de 
+cálculo e alíquota a uma hipótese de incidência estabelecida em lei e que tenha efetivamente se realizado. Com base 
+nesse entendimento, o Plenário, por maioria, julgou improcedente a ação direta. (STF, ADI 2446/DF, relatora Min. Cármen 
+Lúcia, julgamento virtual finalizado em 8.4.2022). 
+ 
+Desconsideração de atos ou negócios jurídicos. Art. 116, parágrafo único, do Código Tributário Nacional. Necessidade de 
+lei ordinária regulamentadora. ADI n. 2446/DF. Inexistência de regulamentação. Ilegalidade do lançamento e da certidão 
+de dívida ativa fundados em desconsideração sem procedimento legal.  
+ 
+Destaque: A eficácia plena da norma geral antielisiva prevista no parágrafo único do art. 116 do CTN está condicionada à 
+existência de procedimentos legais pré-estabelecidos, sendo ilegal a desconsideração de atos ou negócios jurídicos 
+fundamentada exclusivamente no referido dispositivo legal, sem a devida lei ordinária regulamentadora (STJ, Processo 
+em segredo de justiça, Rel. Ministro Teodoro Silva Santos, Segunda Turma, por unanimidade, julgado em 5/5/2026, 
+informative 888). 
+ 
+(2023/VUNESP/TJ-SP/Juiz Substituto) O parágrafo único do artigo 116 do Código Tributário Nacional, incluído pela Lei 
+Complementar nº 104/2001, ao dispor que “A autoridade administrativa poderá desconsiderar atos ou negócios jurídicos 
+praticados com a finalidade de dissimular a ocorrência do fato gerador do tributo ou a natureza dos elementos 
+constitutivos da obrigação tributária, observados os procedimentos a serem estabelecidos em lei ordinária”, foi objeto de 
+apreciação pelo Supremo Tribunal Federal, que julgou improcedente a ADI 2446/DF, com a seguinte ementa: “AÇÃO 
+DIRETA DE INCONSTITUCIONALIDADE. LEI COMPLEMENTAR Nº 104/2001. INCLUSÃO DO PARÁGRAFO ÚNICO AO ART. 116 
+DO CÓDIGO TRIBUTÁRIO NACIONAL. NORMA GERAL ANTIELISIVA. ALEGAÇÕES DE OFENSA AOS PRINCÍPIOS DA 
+LEGALIDADE, DA LEGALIDADE ESTRITA EM DIREITO TRIBUTÁRIO E DA SEPARAÇÃO DOS PODERES NÃO CONFIGURADAS. 
+AÇÃO DIRETA JULGADA IMPROCEDENTE”. 
+ 
+O reconhecimento da constitucionalidade da regra legal em análise tem por consequência: 
+ 
+A) a viabilidade de regular planejamento tributário, porque enquanto na elisão fiscal há diminuição lícita dos valores 
+devidos, pois o contribuinte evita a relação jurídica que faria nascer obrigação tributária, na evasão fiscal o contribuinte 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+atua de forma a ocultar fato gerador materializado para omitir-se ao pagamento da obrigação tributária devida, e é essa 
+a fraude à lei que a regra busca evitar. 
+ 
+B) a viabilidade de todo planejamento tributário que busque diminuir o valor do tributo a ser pago pelo contribuinte, seja 
+ao evitar a relação jurídica que faria nascer a obrigação tributária, seja ao ocultar fato gerador materializado para omitir-
+se ao pagamento da obrigação tributária devida, pois nenhuma destas condutas está abrangida pela dissimulação prevista 
+na regra. 
+ 
+C) a vedação de toda e qualquer tentativa de planejamento tributário, conduta voltada para a exoneração de pagamento 
+da obrigação tributária devida, seja por elisão ou evasão fiscal, posto que o caráter plenamente vinculado da atividade 
+administrativa de cobrança do tributo impõe ao fisco a busca constante da tributação mais elevada. 
+ 
+D) a conclusão de que o chamado planejamento tributário não é possível no ordenamento jurídico brasileiro, já que se 
+trata de providência reconhecida como fraude à lei por diminuir o valor do tributo a ser pago pelo contribuinte, seja ao 
+evitar a relação jurídica que faria nascer a obrigação tributária, seja ao ocultar fato gerador materializado para omitir-se 
+ao pagamento da obrigação tributária devida. 
+ 
+Gabarito: A. 
+ 
+BLOCO 05 
+ 
+SUJEITO ATIVO DA OBRIGAÇÃO TRIBUTÁRIA ou CAPACIDADE TRIBUTÁRIA ATIVA (arts. 119/120, CTN) 
+ 
+● Conceito: pessoa que detém o direito subjetivo de cobrar o tributo ou a multa tributária.   
+o Trata-se do credor do tributo e/ou da multa tributária. 
+ 
+Distinção: competência tributária é a aptidão constitucional para instituir o tributo (indelegável); capacidade tributária 
+ativa é a aptidão para cobrar e arrecadar o tributo já instituído (delegável a terceiros). Como regra, quem cria o tributo 
+também o cobra, mas nada impede que o ente competente delegue a capacidade tributária ativa a outra pessoa jurídica 
+de direito público. 
+ 
+Exemplo: o Imposto sobre Grandes Fortunas (art. 153, VII, CF) é de competência da União; instituído por lei complementar 
+federal, a União poderia delegar a capacidade tributária ativa (cobrança) a Estados ou ao Distrito Federal, sem que isso 
+importe delegação da competência tributária, que permanece indelegável. 
+ 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+Art. 119, CTN. Sujeito ativo da obrigação é a pessoa jurídica de direito público, titular da competência para exigir o seu 
+cumprimento. 
+ 
+Alteração superveniente do sujeito ativo: 
+ 
+Art. 120, CTN. Salvo disposição de lei em contrário, a pessoa jurídica de direito público, que se constituir pelo 
+desmembramento territorial de outra, sub-roga-se nos direitos desta, cuja legislação tributária aplicará até que entre em 
+vigor a sua própria. 
+ 
+Exemplo: o Estado do Tocantins, desmembrado do Estado de Goiás, aplicou a legislação tributária goiana em seu território 
+até a edição de suas próprias leis estaduais tributárias. 
+ 
+SUJEITO PASSIVO DA OBRIGAÇÃO TRIBUTÁRIA ou CAPACIDADE TRIBUTÁRIA PASSIVA (arts. 121/138, CTN) 
+ 
+(i) 
+Conceito: pessoa física ou jurídica, de direito privado ou de direito público, que ostenta o dever jurídico de 
+efetuar o pagamento do tributo ou da multa tributária.  Trata-se do devedor do tributo e/ou da multa 
+tributária. 
+ 
+Capacidade Tributária Passiva: 
+ 
+Art. 126, CTN. A capacidade tributária passiva independe: 
+I - da capacidade civil das pessoas naturais; 
+II - de achar-se a pessoa natural sujeita a medidas que importem privação ou limitação do exercício de atividades civis, 
+comerciais ou profissionais, ou da administração direta de seus bens ou negócios; 
+III - de estar a pessoa jurídica regularmente constituída, bastando que configure uma unidade econômica ou profissional. 
+ 
+Exemplo (inciso I): menor de idade que herda imóvel urbano figura normalmente como sujeito passivo do IPTU, 
+independentemente de sua incapacidade civil. 
+ 
+Exemplo (inciso II): profissional suspenso pelo respectivo conselho de fiscalização que, mesmo assim, continua 
+clandestinamente a exercer a atividade e a auferir renda permanece sujeito à incidência do imposto de renda sobre os 
+valores recebidos. 
+ 
+Exemplo (inciso III): sociedade de fato ou irregularmente constituída que pratica atos de mercancia sujeita-se 
+normalmente à tributação (ex.: ICMS), independentemente da regularidade societária. 
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+Pessoa jurídica de direito público também pode figurar como sujeito passivo: a imunidade tributária recíproca (art. 150, 
+VI, "a", CF) alcança apenas impostos (e a CBS), não as taxas — nada impede, por exemplo, que um Município cobre taxa 
+de coleta de lixo da União ou dos Estados. 
+ 
+(ii) 
+Classificação do sujeito passivo da obrigação tributária principal (art. 121, p.ú., CTN): 
+o Direto ou contribuinte; 
+o Indireto ou responsável. 
+ 
+Art. 121, CTN. Sujeito passivo da obrigação principal é a pessoa obrigada ao pagamento de tributo ou penalidade 
+pecuniária. 
+Parágrafo único. O sujeito passivo da obrigação principal diz-se: 
+I - contribuinte, quando tenha relação pessoal e direta com a situação que constitua o respectivo fato gerador; 
+II - responsável, quando, sem revestir a condição de contribuinte, sua obrigação decorra de disposição expressa de lei. 
+ 
+Exemplo de responsável: no imposto de renda retido na fonte sobre salários (art. 45, parágrafo único, CTN), o empregado 
+que aufere a renda é o contribuinte (relação pessoal e direta com o fato gerador); a fonte pagadora (empregador), por 
+expressa determinação legal, figura como responsável (sujeito passivo indireto), retendo e repassando o valor devido. 
+ 
+Art. 122, CTN. Sujeito passivo da obrigação acessória é a pessoa obrigada às prestações que constituam o seu objeto. 
+ 
+DEVEDOR CONTUMAZ (LC Nº 225/26) 
+ 
+Lei Complementar nº 225, de 8 de janeiro de 2026 (58 artigos) – institui o Código de Defesa do Contribuinte 
+● Natureza de norma geral nacional (aplicação consequentemente a todos os entes federados); 
+● Substituição da lógica repressiva/sancionatória pelo modelo cooperativo; 
+● Exposição de direitos, garantias, deveres e procedimentos incidentes na relação contribuinte e Administração 
+Tributária; 
+● Caracterização do devedor contumaz. 
+ 
+O modelo cooperativo instituído pela LC nº 225/2026 dialoga com o princípio da cooperação, um dos cinco novos 
+princípios constitucionais tributários introduzidos pela Emenda Constitucional nº 132/2023 no § 3º do art. 145, CF. 
+ 
+Devedor Contumaz (inadimplência como estratégia empresarial - concorrência desleal financiada pela sonegação – art. 
+146-A, CF): Portaria Conjunta RFB/PGFN/MF nº 6, de 26 de março de 2026: “dispõe sobre a qualificação e o tratamento, 
+
+ 
+ 
+20 
+www.g7juridico.com.br 
+no âmbito da Procuradoria-Geral da Fazenda Nacional e da Secretaria Especial da Receita Federal do Brasil, do devedor 
+contumaz”. 
+ 
+Devedor Contumaz - requisitos: 
+● Inadimplência substancial, reiterada, injustificada e com procedimento administrativo específico; 
+● Substancialidade: créditos tributários em situação irregular iguais ou superiores a R$ 15 milhões e superiores a 
+100% do patrimônio conhecido do devedor, em âmbito federal (art. 11, § 2º, I, a). 
+o Esse patamar de R$ 15 milhões e o limite de 100% do patrimônio conhecido referem-se ao âmbito federal; 
+nos âmbitos estadual e municipal, a regulamentação específica caberá a cada ente federado. 
+● Reiteração: manutenção da irregularidade por quatro períodos consecutivos ou seis alternados em doze meses 
+(art. 11, § 2º, II). 
+● Mora injustificável: ausência de motivos objetivos aptos a afastar a contumácia (art. 11, § 2º, III). 
+ 
+Devedor Contumaz e principais sanções (art. 13, LC nº 225/26): 
+● Vedação à recuperação judicial (STF, ADI 7943); 
+● Impossibilidade de transação tributária; 
+● Inaptidão do CNPJ; 
+● Exclusão de licitações; 
+● Inclusão em lista pública de devedores; 
+● Possibilidade de convolação da recuperação em falência a pedido da Fazenda Pública (STF, ADI 7943). 
+ 
+A ADI 7943, mencionada quanto à vedação à recuperação judicial e à convolação em falência, encontra-se em trâmite no 
+STF, discutindo-se a alegação de que tais sanções configurariam sanção política ao devedor inadimplente. 
+ 
+- Bibliografia básica às matérias ministradas nesta aula 1: Direito Tributário, Ricardo Alexandre, 20ª ed., Salvador: Ed. 
+JusPodivm, 2026, páginas 329-418. 

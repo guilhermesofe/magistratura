@@ -1,0 +1,1589 @@
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+DIREITO PROCESSUAL CIVIL 
+FERNANDO GAJARDONI 
+AULA 18 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+ 
+Tema: Cumprimento de sentença 
+ 
+ 
+ 
+Sumário 
+Cumprimento de sentença: teoria geral 
+Tipos de sentença e exequibilidade 
+Regime jurídico – cumprimento de sentença 
+Títulos executivos judiciais (515 CPC) 
+Competência (516 CPC) 
+Cumprimento/execução provisória de sentença 
+Cumprimento de sentença de pagar quantia 
+Procedimento 
+Multa e honorários (523, § 1) 
+ 
+BLOCO 1 
+ 
+Cumprimento de sentença: teoria geral 
+ 
+1. Tipos de sentença e exequibilidade 
+ 
+Quanto aos efeitos, as sentenças são classificadas em três grandes grupos: 
+ 
+a) declaratória (19 do CPC) (crise de certeza) 
+
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+ 
+Uma sentença será declaratória toda vez que ela declarar a existência, a inexistência ou o modo de ser de uma relação 
+jurídica.  
+ 
+Exemplo: investigação de paternidade – quando se tem uma ação de investigação de paternidade e o juiz julga 
+procedente o pedido, nota-se que o juiz não cria uma situação de filiação. Na verdade, a pessoa é filho desde que 
+nasceu. O juiz apenas declara a existência de uma relação jurídica de filiação biológica. Trata-se de uma sentença 
+declaratória. 
+ 
+Exmplo2: sentença que reconhece a usucapião – a usucapião é um instituto pelo qual alguém, tendo posse mansa, 
+pacífica, por determinado tempo, essa pessoa adquire a propriedade. O que faz a pessoa adquirir a propriedade é o 
+preenchimento dos requisitos legais, não é a sentença.  
+ 
+A sentença declaratória declara a existência de uma relação jurídica, pondo fim ao estado de dúvida e de incerteza 
+jurídica.  
+ 
+Exemplo3: Ação declaratória negativa – é uma ação cujo objetivo é declarar a inexistência de uma relação jurídica. Não 
+se sabe se o indivíduo tem renda para pagar imposto de renda. Então ele ajuíza ação contra o Fisco para que se declare 
+que ele não tem renda. Isso porque se um dia vierem cobrar imposto de renda ele já terá a decisão do juiz dizendo 
+que ele não tem renda e que, portanto, não tem que pagar o imposto.  
+ 
+Essa sentença que reconhece a inexistência de relação jurídica tributária é uma sentença declaratória porque ela 
+declara a inexistência pondo fim ao estado de dúvida ou de incerteza jurídica.  
+ 
+ Art. 19. O interesse do autor pode limitar-se à declaração: 
+I - da existência, da inexistência ou do modo de ser de uma relação jurídica; 
+II - da autenticidade ou da falsidade de documento. 
+ 
+Conclusão parcial: como regra geral, as sentenças meramente declaratórias não são executáveis. Isso porque possuem 
+carga eficacial completa. A pessoa beneficiada por uma sentença declaratória não precisa de absolutamente mais 
+nada, a não ser a própria declaração para estar satisfeita. A própria declaração já tem a eficácia de satisfazer o direito 
+daquele beneficiado pela decisão. Ex: Se o juiz declara que uma pessoa é filho, independente de qualquer outra 
+medida, essa pessoa passa a ter direito a herdar, a pedir alimentos e todos os demais direitos decorrentes da filiação. 
+A averbação no registro civil é meramente regularização administrativa. A filiação, uma vez reconhecida, já permite o 
+exercício de tudo que o status de filho dá. O mesmo vale para usucapião. A partir do momento que o juiz declarou que 
+
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+a pessoa é proprietária, passa a gozar de todos os direitos da titularidade do domínio. A transcrição do regime de 
+imóvel é mera regularização administrativa. Por fim, quando o juiz reconhece que não existe relação jurídica tributária, 
+aquilo basta para se guardar a sentença para que, se um dia vierem cobrar tributos, a decisão é coisa julgada e certifica 
+que não tem renda, não podendo ser cobrado em tributo algum. 
+ 
+Como não se exige de ninguém nenhuma prestação, as sentenças declaratórias, como regra geral, não são executáveis, 
+não são títulos executivos judiciais. Portanto, não falaremos, em princípio, de execução de sentença declaratória.  
+ 
+b) constitutiva (crise de situação jurídica) 
+ 
+A constitutiva debela uma crise de situação jurídica. A sentença constitutiva, desconstitutiva ou constitutiva negativa 
+tem por objetivo criar, modificar ou extinguir relação jurídica que já se sabe existente e inexistente.  
+ 
+Aqui não há dúvida nenhuma quando se postula uma sentença constitutiva ou desconstitutiva, da existência ou 
+inexistência da relação jurídica. Se tivesse dúvida da existência ou inexistência, teria que se debelar a crise de certeza, 
+da sentença declaratória, e não crise de situação jurídica, que ocorre quando há pedido voltado a criar, modificar, ou 
+uma relação jurídica existente ou uma relação jurídica inexistente.  
+ 
+Exemplo: Ação de divórcio. Há uma relação jurídica que se quer extinguir que é o casamento. Não há dúvidas de que 
+se é casado. Se quer extinguir, sendo ação e sentença de natureza desconstitutiva. 
+ 
+Exemplo2: Se quer adotar uma criança. Não é nada dele, mas se quer ser. Se quer criar uma relação jurídica nova, de 
+pai e filho adotivo. É sentença constitutiva, que cria relação jurídica.   
+ 
+Exemplo3: Pedidos revisionais em geral. Revisão de contrato, revisão de guarda, revisão de alimentos, de visitas. Há 
+relação jurídica mas se quer modificá-la. 
+ 
+Segunda conclusão parcial: regra geral, não existe execução de sentença constitutiva ou desconstitutiva. Isso porque 
+esses tipos de sentença possuem carga eficacial completa. Não precisa de nenhuma prestação para que o direito seja 
+satisfeito. O simples proferir dessa sentença já cria, modifica ou extingue relação jurídica. Não precisará de mais nada, 
+não precisando de execução.  
+ 
+c) condenatória: obrigação (prestação de dar, fazer e pagar) + sanção/execução 
+ 
+
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+A sentença condenatória é aquela cujo principal objetivo é reconhecer a existência de uma obrigação, de uma 
+prestação.  
+ 
+A prestação pode ser de dar, de fazer, não fazer ou de pagar quantia, pagar valor. Toda vez que o comando emergente 
+da sentença for pagar em dinheiro, entregar coisa, fazer ou não algo, está se reconhecendo para alguém uma 
+prestação, uma obrigação. 
+ 
+E exatamente por se exigir de alguém uma prestação (de dar, fazer ou não fazer, ou pagar quantia), pode acontecer 
+de essa pessoa não cumprir a obrigação reconhecida no comando da sentença. Nesse caso, será necessário despertar 
+a ira do estado juiz que, diante do inadimplemento da obrigação, faz com que incida uma sanção, vista pelo direito 
+processual como sendo a execução forçada daquilo que foi reconhecido.  
+ 
+Terceira conclusão: enquanto as sentenças declaratórias e constitutivas, regra geral, tem carga eficacial completa, 
+porque elas não dependem de absolutamente ninguém para que o credor seja satisfeito, quando se está diante de 
+uma sentença condenatória, que se reconhece e se impõe a prestação de fazer, não fazer, dar ou pagar quantia, caso 
+haja inadimplemento precisaremos de execução. Vai precisar sancionar o devedor inadimplente, o que chamamos de 
+execução (medidas que o estado toma contra aquele que não cumpre a condenação, o que lhe foi imposto).  
+ 
+Só há execução, cumprimento de sentença, só vai ter título executivo judicial as sentenças que reconhecem a 
+existência de obrigação de fazer, não fazer, dar e pagar quantia.     
+ 
+Porém, temos duas observações. Quanto à execução, podemos falar em nosso sistema em dois grandes modelos de 
+execução: 
+ 
+a) Quanto aos mecanismos empregados: execução por sub-rogação ou por coerção 
+ 
+Execução por sub-rogação – é aquela feita por meio de mecanismos de substituição de vontade do devedor do 
+recalcitrante (pessoa que não paga quantia, não entrega a coisa, não faz ou deixa de fazer algo que lhe foi imposto). 
+Para fazer o devedor recalcitrante cumprir a obrigação, se adota técnicas ou mecanismos de sub-rogação, de 
+substituição de vontade do devedor. Se o devedor não entrega a coisa, se tomar a força a coisa dele e entrega ao 
+credor. Se o devedor não paga a dívida, se adota a execução por sub-rogação, penhorando bens. Na execução por sub-
+rogação se atropela a vontade do devedor que não cumpriu voluntariamente a obrigação. Ele será obrigado a pagar 
+contra a vontade.  
+ 
+
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+Execução por coerção – é aquele que atua sobre a vontade do devedor para que ele se sinta forçado a cumprir a 
+obrigação.  Aqui não se atropela sua vontade. Mas se atua sobre ela, para que ele veja o quanto é desvantajoso é 
+descumprir a obrigação. Ex: A pessoa não faz algo que a sentença manda fazer. A execução contra ela pode ser por 
+coerção determinando, se não fazer, além de fazer terá que pagar uma multa.  
+ 
+Se a pessoa não paga a dívida, é possível, nas obrigações de natureza alimentar, determinar a pessoa que pague em 
+três dias sob pena de prisão.  
+ 
+E quando se usa uma ou outra? É o caso concreto que definirá. Há casos em que se usa a sub-rogação, outros a coerção. 
+O caso concreto, a necessidade das partes, é o juiz que define.  
+ 
+b) Quanto à autonomia da relação jurídica processual: por ação (nova RJP - EXCEÇÃO) ou por fase 
+(módulo processual, processo sincrético ou execução sin intervalo - REGRA GERAL) 
+ 
+Execução por ação – é medida excepcional. Ela funciona com a pessoa ganhando na processo de conhecimento e 
+acabando aqui. Se a pessoa precisar obrigar o devedor a fazer ou não fazer, dar ou pagar alguma coisa, será necessário 
+ajuizar nova ação. Teremos aqui duas ações: ação de conhecimento que reconhece a obrigação e a ação de execução 
+que vai, em outro processo, fazer com que o devedor seja obrigado a pagar, fazer ou não fazer, ou dar. 
+ 
+Exemplo: Sentença penal  condenatória transitada em julgado é um título executivo que somente pode ser executado 
+de modo autônomo. A cópia dela terá que ser executada no cível. Não dá para continuar nos mesmos autos do “crime”, 
+pois o juiz do “crime” não tem competência cível.  
+ 
+Execução por fase, módulo processual, processo sincrético ou execução sin intervalo – no mesmo processo que 
+condena se executa, adotando medidas sub-rogativas ou coercitivas. Essa é a regra do direito brasileiro. 
+ 
+O CPC, no art. 513, primeiro artigo que fala da execução de título judicial, estabelece que o nome do título que está 
+neste artigo é “Cumprimento de sentença”. 
+ 
+O cumprimento de sentença é a execução de título judicial. O CPC deu o nome de “cumprimento de sentença” por 
+opção política, para dar a ideia de que se trata de um processo sincrético. Se tem o processo de conhecimento e, 
+depois de sentenciado, se passa para uma nova fase dentro desse mesmo processo, que é a fase de cumprimento de 
+sentença. Esse nome visa dar a ideia de continuidade nos mesmos autos. Pode também chamar de execução de título 
+judicial. A execução se usa apenas para título extrajudicial. O CPC, no Livro II da parte especial, chama de processo de 
+execução o processo para execução de título extrajudicial. Tem esse nome porque como a execução é de título 
+
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+extrajudicial, não tem a fase anterior, a fase de conhecimento. Já se começa executando. O processo é apenas para 
+satisfação forçada da obrigação. Portanto, se falar “processo de execução” entende-se que se está tratando de 
+“execução de título extrajudicial”, porque é o nome que o CPC dá para isso. A execução de título judicial equivale ao 
+cumprimento de sentença.   
+ 
+ESPÉCIE 
+DE 
+SENTENÇA 
+EFEITO 
+EXECUÇÃO 
+Meramente 
+declaratória 
+(art. 19 do CPC 
+Declarar a existência, inexistência ou modo de ser de um 
+relação jurídica 
+RG Não: carga eficacial 
+completa 
+(Des) Constitutiva 
+Criar, modificar ou extinguir relação jurídica 
+RG Não: carga eficacial 
+completa 
+Condenatória 
+Reconhecer e impor o cumprimento de obrigação 
+(prestação) 
+SIM 
+ 
+Bloco 2 
+ 
+A sentença condenatória é aquela que reconhece uma obrigação, uma prestação, que pode ser de pagar quantia, fazer 
+ou não fazer, ou entregar coisa, cujo descumprimento gera processo de execução, gera sanção (a execução, tomada 
+de medidas forçadas a bem da satisfação da obrigação). É a sentença que reconhece uma prestação de: fazer ou não 
+fazer, entregar coisa, pagar quantia.   
+ 
+2. Regime jurídico – cumprimento de sentença 
+ 
+Conforme o tipo de cumprimento de sentença que se quer, conforme o título executivo que se tem, conforme o tipo 
+de obrigação de prestação reconhecida no título executivo, se usará um dos três modelos abaixo:    
+ 
+a) obrigação de fazer e não fazer (execução por transformação) (536/537 CPC) (atipicidade dos meios executivos) 
+ 
+Ex: não fazer barulho, construir uma ponte, fazer uma determinada operação.  
+ 
+Aqui se usará na fase de cumprimento de sentença o modelo dos artigos 536/537 do CPC.  
+
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+ 
+O cumprimento de sentença de obrigação de fazer e não fazer segue o modelo dos artigos 536/537 do CPC.  
+ 
+Se costuma chamar o cumprimento de sentença de fazer ou não fazer em execução por transformação, pois se quer 
+obrigar o devedor a transformar o estado de coisa em outro.  
+ 
+Art. 536. No cumprimento de sentença que reconheça a exigibilidade de obrigação de fazer ou de não fazer, o juiz 
+poderá, de ofício ou a requerimento, para a efetivação da tutela específica ou a obtenção de tutela pelo resultado 
+prático equivalente, determinar as medidas necessárias à satisfação do exequente. 
+§ 1º Para atender ao disposto no caput , o juiz poderá determinar, entre outras medidas, a imposição de multa, a busca 
+e apreensão, a remoção de pessoas e coisas, o desfazimento de obras e o impedimento de atividade nociva, podendo, 
+caso necessário, requisitar o auxílio de força policial. 
+§ 2º O mandado de busca e apreensão de pessoas e coisas será cumprido por 2 (dois) oficiais de justiça, observando-se 
+o disposto no art. 846, §§ 1º a 4º , se houver necessidade de arrombamento. 
+§ 3º O executado incidirá nas penas de litigância de má-fé quando injustificadamente descumprir a ordem judicial, sem 
+prejuízo de sua responsabilização por crime de desobediência. 
+§ 4º No cumprimento de sentença que reconheça a exigibilidade de obrigação de fazer ou de não fazer, aplica-se o art. 
+525 , no que couber. 
+§ 5º O disposto neste artigo aplica-se, no que couber, ao cumprimento de sentença que reconheça deveres de fazer e 
+de não fazer de natureza não obrigacional. 
+ 
+Art. 537. A multa independe de requerimento da parte e poderá ser aplicada na fase de conhecimento, em tutela 
+provisória ou na sentença, ou na fase de execução, desde que seja suficiente e compatível com a obrigação e que se 
+determine prazo razoável para cumprimento do preceito. 
+§ 1º O juiz poderá, de ofício ou a requerimento, modificar o valor ou a periodicidade da multa vincenda ou excluí-la, 
+caso verifique que: 
+I - se tornou insuficiente ou excessiva; 
+II - o obrigado demonstrou cumprimento parcial superveniente da obrigação ou justa causa para o descumprimento. 
+§ 2º O valor da multa será devido ao exequente. 
+§ 3º A decisão que fixa a multa é passível de cumprimento provisório, devendo ser depositada em juízo, permitido o 
+levantamento do valor após o trânsito em julgado da sentença favorável à parte ou na pendência do agravo fundado 
+nos incisos II ou III do art. 1.042. 
+§ 3º A decisão que fixa a multa é passível de cumprimento provisório, devendo ser depositada em juízo, permitido o 
+levantamento do valor após o trânsito em julgado da sentença favorável à parte.             (Redação dada pela Lei nº 
+13.256, de 2016) (Vigência) 
+
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+§ 4º A multa será devida desde o dia em que se configurar o descumprimento da decisão e incidirá enquanto não for 
+cumprida a decisão que a tiver cominado. 
+§ 5º O disposto neste artigo aplica-se, no que couber, ao cumprimento de sentença que reconheça deveres de fazer e 
+de não fazer de natureza não obrigacional. 
+ 
+b) obrigação de dar/entrega (execução por desapossamento) (538 CPC) (atipicidade dos meios executivos) 
+ 
+Ex: sentença que obriga o devedor a entregar casa, carro, móvel, penteadeira, cem vacas. Há um cumprimento de 
+sentença mas que seguirá o regime jurídico do art. 538 do CPC. 
+ 
+Se quer que o devedor entregue ou dê alguma coisa, chamaremos de execução por desapossamento, pois se não 
+cumprir a obrigação se toma a coisa dele.  
+ 
+Art. 538. Não cumprida a obrigação de entregar coisa no prazo estabelecido na sentença, será expedido mandado de 
+busca e apreensão ou de imissão na posse em favor do credor, conforme se tratar de coisa móvel ou imóvel. 
+§ 1º A existência de benfeitorias deve ser alegada na fase de conhecimento, em contestação, de forma discriminada e 
+com atribuição, sempre que possível e justificadamente, do respectivo valor. 
+§ 2º O direito de retenção por benfeitorias deve ser exercido na contestação, na fase de conhecimento. 
+§ 3º Aplicam-se ao procedimento previsto neste artigo, no que couber, as disposições sobre o cumprimento de 
+obrigação de fazer ou de não fazer. 
+ 
+c) obrigação de pagar (execução por expropriação) (523/527 CPC) (atipicidade dos meios executivos – art. 139, 
+IV, CPC/2015) 
+ 
+Se há um título executivo que condena o devedor a pagar dada quantia, o que se fará é um cumprimento de sentença 
+de pagar quantia. O regime jurídico será dos artigos 523/527 do CPC. 
+ 
+Se há obrigação de pagar quantia e o devedor não pagar, haverá uma execução por expropriação. Isso porque se pega 
+os bens do devedor, vender, transformar em dinheiro, para essa quantia ser entregue ao credor.  
+ 
+O modelo brasileiro é da atipicidade dos meios executivos, ou seja, o juiz para obrigar alguém a fazer ou não fazer 
+alguma coisa, obrigar a entregar alguma coisa ou obrigar a pagar quantia, pode adotar as medidas executivas previstas 
+no CPC. Pode mandar penhorar, negativar o nome, adotar multa, astreintes, etc.  
+ 
+
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+Mas existe um princípio da atipicidade das medidas executivas no art. 139, inciso IV, do CPC, que diz que, sem prejuízo 
+das medidas previstas em lei,  a bem do cumprimento das obrigações, o juiz pode adotar outras medidas executivas. 
+Aí surgem aquelas mesmas não previstas no CPC: suspensão de CNH, apreensão de passaporte, bloqueio de cartão de 
+crédito, entre outros.  
+ 
+Art. 139. O juiz dirigirá o processo conforme as disposições deste Código, incumbindo-lhe: 
+IV - determinar todas as medidas indutivas, coercitivas, mandamentais ou sub-rogatórias necessárias para assegurar 
+o cumprimento de ordem judicial, inclusive nas ações que tenham por objeto prestação pecuniária; 
+ 
+Nas três modalidades estudadas aqui se pode ter as medidas executivas previstas na lei e outras medidas executivas 
+que o juiz elege conforme o caso concreto.  
+ 
+ATENÇÃO: Semelhante nos títulos extrajudiciais (806/813, 814/823 e 824) 
+ 
+Quando estudarmos a execução de título extrajudicial, veremos que é parecido com o visto aqui. Haverá a execução 
+de título extrajudicial de entrega, de fazer ou não fazer e de quantia.  
+ 
+Logo podemos falar em três modelos executivos de execução de título judicial e três modelos executivos semelhantes 
+de execução de título extrajudicial.  
+ 
+3. Títulos executivos judiciais (515 CPC) 
+ 
+3.1. Generalidades 
+ 
+O art. 515 fala em títulos judiciais, mas a rigor a nomenclatura que deveria ser usada é de título executivo jurisdicional. 
+Isso porque o judicial é adjetivo que se usa para os títulos emitidos pelo poder judiciário. Porém, no art. 515, inciso VII, 
+ele traz a sentença arbitral. E a arbitragem não é judicial, mas sim jurisdicional.  
+ 
+O rol do art. 515 é taxativo. Só se encontram os títulos judiciais no art. 515. Não há título judicial fora do art. 515. Os 
+títulos extrajudiciais, previsto no art. 784, apresenta rol exemplificativo.  
+ 
+Exceção: título judicial que, por falha legislativa, está fora do art. 515 – está no art. 701, §2º . Se refere à monitória. Na 
+ação monitória a pessoa tem prova escrita representativa de obrigação. Se o juiz se convencer da verossimilhança 
+daquela documento escrito, ou seja, se ele entender que é altíssima a probabilidade do credor ser credor, ele 
+determinará o cumprimento de um mandado monitória, uma tutela de evidência que ordena o pagamento. Se o 
+
+ 
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+devedor, citado, não cumprir a obrigação e não se defender no prazo de 15 dias, de modo automático, aquele mandado 
+de pagamento se torna título executivo judicial, prosseguindo como cumprimento de sentença.  
+ 
+Art. 515. São títulos executivos judiciais, cujo cumprimento dar-se-á de acordo com os artigos previstos neste Título: 
+I - as decisões proferidas no processo civil que reconheçam a exigibilidade de obrigação de pagar quantia, de fazer, de 
+não fazer ou de entregar coisa; 
+II - a decisão homologatória de autocomposição judicial; 
+III - a decisão homologatória de autocomposição extrajudicial de qualquer natureza; 
+IV - o formal e a certidão de partilha, exclusivamente em relação ao inventariante, aos herdeiros e aos sucessores a 
+título singular ou universal; 
+V - o crédito de auxiliar da justiça, quando as custas, emolumentos ou honorários tiverem sido aprovados por decisão 
+judicial; 
+VI - a sentença penal condenatória transitada em julgado; 
+VII - a sentença arbitral; 
+VIII - a sentença estrangeira homologada pelo Superior Tribunal de Justiça; 
+IX - a decisão interlocutória estrangeira, após a concessão do exequatur à carta rogatória pelo Superior Tribunal de 
+Justiça; 
+X - (VETADO). 
+§ 1º Nos casos dos incisos VI a IX, o devedor será citado no juízo cível para o cumprimento da sentença ou para a 
+liquidação no prazo de 15 (quinze) dias. 
+§ 2º A autocomposição judicial pode envolver sujeito estranho ao processo e versar sobre relação jurídica que não 
+tenha sido deduzida em juízo. 
+ 
+§ 2º Constituir-se-á de pleno direito o título executivo judicial, independentemente de qualquer formalidade, se não 
+realizado o pagamento e não apresentados os embargos previstos no art. 702 , observando-se, no que couber, o Título 
+II do Livro I da Parte Especial  
+ 
+3.2. Decisão que reconhece obrigação (prestação)  (I) (declaratórias? – Tema 509/STJ) 
+ 
+Art. 515. São títulos executivos judiciais, cujo cumprimento dar-se-á de acordo com os artigos previstos neste Título: 
+I - as decisões proferidas no processo civil que reconheçam a exigibilidade de obrigação de pagar quantia, de fazer, de 
+não fazer ou de entregar coisa; 
+ 
+Ele trata da sentença condenatória. Porém, em rara hipótese, pode ocorrer da sentença meramente declaratória vir a 
+reconhecer a existência de uma obrigação de fazer, não fazer, pagar quantia. Nessa rara hipótese, a declaratória vai 
+
+ 
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+ser considerada título executivo judicial. Por isso poderá ser executada. Exemplo: hipóteses de ação declaratória 
+negativa. Entro com uma ação contra uma concessionária de energia elétrica que não aquele consumo, portanto não 
+posso ser cobrada. A ação visa declarar a inexistência de relação jurídica. A empresa contesta e diz que houve consumo 
+sim, só não está cobrando. O processo corre e o juiz julga a ação improcedente. Ou seja, ele reconhece que no processo 
+está demonstrado que houve consumo, ou seja, o fato gerador da obrigação de pagar quantia. O juiz julga 
+improcedente porque há a obrigação, há o consumo, havendo a obrigação de pagar quantia.  
+ 
+O STJ entendeu no tema repetitivo 509  que a se a sentença de improcedência declaratória reconhecer a existência da 
+obrigação de pagar quantia, de fazer ou não fazer, de entrega de coisa, aquela sentença declaratória é título executivo 
+judicial, podendo ser executada. O autor entra com ação para dizer que não deve, meramente declaratória. O juiz julga 
+improcedente o pedido, mas para tanto reconhece a existência da obrigação de pagar quantia. Aquilo é um título 
+executivo judicial e a concessionária pode, nos mesmos autos, executar o autor.  
+ 
+Tema 509 STJ: Com a atual redação do art. 475-N, inc. I, do CPC, atribuiu-se 'eficácia executiva' às sentenças 'que 
+reconhecem a existência de obrigação de pagar quantia'. 
+ 
+Essa teoria veio a partir do saudoso Ministro do STF, Teori Zavascki, passando pela mão dele um caso que deu origem 
+a essa ideia de que a declaratória pode ser excepcionalmente título judicial. Caso: Uma empresa pagou um tributo a 
+mais em dado exercício. Ela entrou com ação para declarar o direito dela à compensação no exercício seguinte. Ela 
+ganhou a ação em sentença declaratória. No ano seguinte, quando a empresa iria usar o direito à compensação, o 
+tributo foi extinto. Nesse momento, ela tinha uma sentença que declarava a existência do crédito, mas não para ela 
+executar. Somente para compensar. Ela então fez a execução dessa sentença e o caso chegou ao STJ. O último decidiu 
+que, regra geral, o que se executa é a sentença condenatória. Mas nesse caso específico, essa declaratória fez o 
+acertamento da norma jurídica por completo. Logo, nesse caso em que a declaração da existência da obrigação 
+individualiza a norma jurídica a ser aplicada com todos os seus elementos, não dá para negar que se trata de título 
+judicial. E permitiram essa sentença ser executada.  
+ 
+Naturalmente o art. 515, inciso I, trata da condenatória. Excepcionalmente, nos termos do tema 509 do STJ, se a 
+sentença declaratória individualizar todos os elementos da norma jurídica em concreto, isto é, individualizar todos os 
+elementos da obrigação, a sentença condenatória que reconhece a obrigação de pagar, fazer, não fazer ou entrega de 
+coisa, também pode ser executada. É excepcional, mas às vezes ocorre.  
+ 
+O art. 515, inciso I, não usa a palavra ”sentença”, mas sim “decisão”. Isso deixa claro que é título executivo judicial a 
+tutela antecipada, a tutela de evidência, a tutela cautelar, o julgamento parcial do mérito. Tudo isso é pronunciamento 
+que reconhece a existência de uma obrigação. E portanto não precisa ser sentença para ser título executivo judicial, 
+
+ 
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+pode ser qualquer pronunciamento, desde que se trate de um provimento que reconheça a existência de uma 
+obrigação.  
+ 
+Bloco 3 
+ 
+3.3. Sentença homologatória de autocomposição (II, III e § 2º) 
+ 
+ Art. 515. São títulos executivos judiciais, cujo cumprimento dar-se-á de acordo com os artigos previstos neste Título: 
+II - a decisão homologatória de autocomposição judicial; 
+III - a decisão homologatória de autocomposição extrajudicial de qualquer natureza; 
+§ 2º A autocomposição judicial pode envolver sujeito estranho ao processo e versar sobre relação jurídica que não 
+tenha sido deduzida em juízo. 
+ 
+A sentença homologatória de autocomposição é aquela em que o juiz homologa o acordo em que as partes fizeram.  
+ 
+Autocomposição, pelo sistema, é termo gênero que engloba renúncia ao direito, transação (concessões mútuas) e 
+reconhecimento jurídico do pedido (art. 487, inciso III, do CPC). A autocomposição significa as partes se entenderem.  
+ 
+Autocomposição não é somente transação. Pode ser renúncia e reconhecimento jurídico do pedido.  
+ 
+Essa sentença do juiz que homologa a autocomposição é título executivo judicial. É a sentença de mérito (art. 487, 
+inciso III). Significa dizer que se o réu combinou de pagar cinco parcelas de mil, há transação e o juiz homologou, ali 
+nos próprios autos se faz o cumprimento da sentença.  
+ 
+Os incisos II e III estão falando de acordo, de autocomposição, mas celebrada extrajudicialmente e judicialmente. O 
+CPC diz que é título judicial tanto a sentença homologatória do acordo feito em juízo, em processos ajuizados, quanto 
+a sentença homologatória do acordo que é trazido ao judiciário, feito extrajudicialmente simplesmente para ele 
+homologar. 
+ 
+ O §2º do art. 515 diz que a autocomposição pode versar sobre parte ou questão não submetida a juízo. No processo 
+há autor, réu e um pedido. A rigor, se pensa na autocomposição envolvendo esse autor, réu e pedido. Mas em acordo 
+se pode expandir os limites objetivos (pedido) e subjetivos (partes do processo). É possível um acordo judicial do A 
+cobrando B, em que se homologa o acordo dizendo que o B e o C (pai do B), irão pagar a dívida para A.    
+ 
+3.4. Formal ou certidão de partilha (IV) 
+
+ 
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+ 
+ Art. 515. São títulos executivos judiciais, cujo cumprimento dar-se-á de acordo com os artigos previstos neste Título: 
+IV - o formal e a certidão de partilha, exclusivamente em relação ao inventariante, aos herdeiros e aos sucessores a 
+título singular ou universal; 
+ 
+ 
+Formal ou certidão de partilha é o documento emitido no processo de inventário, no processo de arrolamento, para 
+indicar a cota parte cabível a cada herdeiro. 
+ 
+Diferença entre formal de partilha e certidão de partilha – art. 655, parágrafo único: 
+ 
+Parágrafo único. O formal de partilha poderá ser substituído por certidão de pagamento do quinhão hereditário quando 
+esse não exceder a 5 (cinco) vezes o salário-mínimo, caso em que se transcreverá nela a sentença de partilha transitada 
+em julgado. 
+ 
+Quando a coisa a ser partilhada tiver valor inferior a cinco salários mínimos, não é necessário fazer um documento 
+formal, mas apenas emitir no cartório um documento para tanto. Se o bem tiver valor superior a cinco salários 
+mínimos, será necessário expedir esse documento mais formalizado chamado formal.  
+ 
+O formal ou certidão de partilha só é título executivo judicial contra quem foi parte do inventário, contra quem 
+participou do processo onde o formal foi emitido. Participam do processo onde o formal foi emitido: herdeiros, 
+sucessores e inventariantes.  
+ 
+Isso porque ninguém pode ser obrigado a cumprir uma decisão judicial se não for partícipe no processo onde houve a 
+condenação.  
+ 
+Se o inventário dizer que o carro é do herdeiro Ricardo, mas o carro está em poder de um terceiro. O herdeiro Ricardo 
+não pode executar o formal de partilha com o terceiro, pois ele não foi parte no inventário. Será necessário ajuizar 
+uma ação de conhecimento contra esse terceiro.  
+ 
+3.5. Crédito do auxiliar da justiça homologado judicialmente (V) 
+ 
+ Art. 515. São títulos executivos judiciais, cujo cumprimento dar-se-á de acordo com os artigos previstos neste Título: 
+V - o crédito de auxiliar da justiça, quando as custas, emolumentos ou honorários tiverem sido aprovados por decisão 
+judicial; 
+
+ 
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+ 
+Esse é o título executivo mais raro que tem. Ordinariamente os auxiliares da justiça (peritos, intérpretes, depositários, 
+administradores) somente trabalham mediante prévio recebimento.  
+ 
+Mas se ele trabalhou sem receber antes, o valor que o juiz fixar em decisão judicial para alguém pagar a esse auxiliar 
+da justiça, será título judicial. E, portanto, pode ser feito cumprimento de sentença nos mesmos autos.  
+ 
+É hipótese em que o título executivo é emitido em favor de alguém que não é parte no processo ordinariamente.  
+ 
+3.6. Sentença penal condenatória transitada em julgado (VI) (AUTÔNOMA) 
+ 
+Art. 515. São títulos executivos judiciais, cujo cumprimento dar-se-á de acordo com os artigos previstos neste Título: 
+VI - a sentença penal condenatória transitada em julgado; 
+ 
+Embora haja um sistema de independência mitigada entre a jurisdição penal e civil, em algumas hipóteses, o que fica 
+decidido no crime impacta no âmbito cível.  
+ 
+A sentença penal condenatória transitada em julgado implica o dever do réu de indenizar a vítima pelos prejuízos 
+sofridos. Se eventualmente uma pessoa foi vítima de roubo, a pessoa condenada com trânsito em julgado pelo roubo 
+tem que indenizar pela coisa roubada.  
+ 
+Antes do trânsito em julgado a pessoa pode procurar no cível a reparação, mas isso por ação autônoma. Se 
+eventualmente ela quiser usar a sentença penal condenatória, terá que esperar todo processo penal transitar. Depois 
+que acaba não há mais dúvida sobre o fato criminoso de sua autoria. 
+ 
+De acordo com o art. 200 do CC: 
+ 
+Art. 200. Quando a ação se originar de fato que deva ser apurado no juízo criminal, não correrá a prescrição antes da 
+respectiva sentença definitiva. 
+ 
+Significa que se há um fato criminoso, sabendo a pessoa que o processo penal demorará muito tempo, se no futuro o 
+agente for absolvido e ela for procurar o cível, o processo já estará prescrito. Logo, já deveria ajuizar de imediato a 
+ação. Mas o art. 200 do CC diz que não precisa. Pode entrar com a ação cível se quiser. Mas nada impede que aguarde 
+o julgamento criminal.  
+ 
+
+ 
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+A sentença penal condenatória transitada em julgado somente é título executivo judicial contra o réu, o condenado. 
+Para responsabilizar outra pessoa, será necessário ação cível.  
+ 
+Ordinariamente, a sentença penal condenatória não fixa valor. Nesse caso, ela é sentença ilíquida, sendo necessário 
+realizar a liquidação da sentença antes.  
+ 
+Há, entretanto, um dispositivo do CPP, o art. 387, inciso IV, que prevê que no processo penal o juiz criminal tem o 
+poder de fixar valor mínimo para reparação dos danos causados pela infração. Se fixado, esse valor já está líquido, 
+podendo ser feito o cumprimento de sentença direta. O valor mencionado é mínimo. A parte pode utilizar a sentença 
+penal condenatória e fazer a liquidação para demais prejuízos. 
+ 
+3.7. Sentença arbitral que reconheça obrigação (VII) (AUTÔNOMA) 
+ 
+Art. 515. São títulos executivos judiciais, cujo cumprimento dar-se-á de acordo com os artigos previstos neste Título: 
+VII - a sentença arbitral; 
+ 
+A arbitragem tem previsão na  lei 9.307 de 1996. A sentença arbitral que reconhece uma obrigação de pagar quantia, 
+fazer ou não fazer, dar ou entregar. Caso não seja cumprida voluntariamente pelo devedor, será executada. A sentença 
+arbitral não pode ser executada perante o próprio árbitro. Isso porque o uso da força é atributo exclusivo do estado. 
+A execução pelo credor deve ser feita pelo poder judiciário.  
+ 
+A sentença arbitral é título jurisdicional que acaba complicando o art. 515, que fala em título judicial. Apesar de não 
+ser judicial, por uma opção política, deu-se a sentença arbitral as mesmas características da sentença judicial. Quando 
+o árbitro julga, isso não fica dependente do juiz gostar ou não.  
+  
+3.8. Sentença/decisão estrangeira homologada/exequatur pelo STJ (VIII e IX) (AUTÔNOMA) 
+ 
+Art. 515. São títulos executivos judiciais, cujo cumprimento dar-se-á de acordo com os artigos previstos neste Título: 
+VIII - a sentença estrangeira homologada pelo Superior Tribunal de Justiça; 
+IX - a decisão interlocutória estrangeira, após a concessão do exequatur à carta rogatória pelo Superior Tribunal de 
+Justiça; 
+ 
+Uma decisão proferida em outro país pode ter validade no Brasil. Isso porque temos nos artigos 22 e 21 do CPC 
+hipóteses de competência jurisdicional ou de jurisdição internacional concorrente. Tem hipóteses em que o Brasil julga 
+mas reconhece que outros países podem julgar.  
+
+ 
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+ 
+Pode ser que outro país tenha decidido uma causa e essa sentença tenha que ser executada no Brasil. Quando essa 
+ordem estrangeira vier a ser executada no Brasil, ela será título judicial se ela passar previamente por um controle do 
+STJ, feito por procedimento de homologação de sentença estrangeira (arts. 960 até 965). 
+ 
+É importante saber que esse procedimento vale para tanto para decisão judicial ou arbitral estrangeira.  
+ 
+Esse procedimento do STJ não é meramente formal. Ele controla a compatibilidade do que consta no título com a 
+ordem pública brasileira. 
+ 
+Se eventualmente ela for executada, será na justiça federal, pois o art. 109 da CF diz que a execução da sentença ou 
+decisão estrangeira homologada pelo STJ será feita na justiça federal.  
+ 
+Art. 21. Compete à autoridade judiciária brasileira processar e julgar as ações em que: 
+I - o réu, qualquer que seja a sua nacionalidade, estiver domiciliado no Brasil; 
+II - no Brasil tiver de ser cumprida a obrigação; 
+III - o fundamento seja fato ocorrido ou ato praticado no Brasil. 
+Parágrafo único. Para o fim do disposto no inciso I, considera-se domiciliada no Brasil a pessoa jurídica estrangeira que 
+nele tiver agência, filial ou sucursal. 
+ 
+  Art. 22. Compete, ainda, à autoridade judiciária brasileira processar e julgar as ações: 
+I - de alimentos, quando: 
+a) o credor tiver domicílio ou residência no Brasil; 
+b) o réu mantiver vínculos no Brasil, tais como posse ou propriedade de bens, recebimento de renda ou obtenção de 
+benefícios econômicos; 
+II - decorrentes de relações de consumo, quando o consumidor tiver domicílio ou residência no Brasil; 
+III - em que as partes, expressa ou tacitamente, se submeterem à jurisdição nacional. 
+ 
+A execução pode ser feita por coerção ou sub-rogação, de modo autônomo ou nos mesmos autos do processo de 
+conhecimento (regra). Nos termos do art. 515 do CPC, parágrafo primeiro do CPC, a sentença penal condenatória 
+transitada em julgada, a sentença arbitral, a sentença estrangeira ou decisão estrangeira homologada ou com 
+exequatur do Superior Tribunal de Justiça, são os títulos executivos judiciais executados de modo autônomo. Tem a 
+condenação em um processo e a execução em outro. Isso ocorre porque não dá para executar no mesmo processo. 
+Esses títulos são chamados de parajudiciais e paraestatais. Consistem naquelas títulos formados fora da jurisdição 
+nacional, cível, judiciária.  
+
+ 
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+ 
+Bloco 4 
+ 
+4. Competência (516 CPC) 
+ 
+Art. 516. O cumprimento da sentença efetuar-se-á perante: 
+I - os tribunais, nas causas de sua competência originária; 
+II - o juízo que decidiu a causa no primeiro grau de jurisdição; 
+III - o juízo cível competente, quando se tratar de sentença penal condenatória, de sentença arbitral, de sentença 
+estrangeira ou de acórdão proferido pelo Tribunal Marítimo. 
+Parágrafo único. Nas hipóteses dos incisos II e III, o exequente poderá optar pelo juízo do atual domicílio do executado, 
+pelo juízo do local onde se encontrem os bens sujeitos à execução ou pelo juízo do local onde deva ser executada a 
+obrigação de fazer ou de não fazer, casos em que a remessa dos autos do processo será solicitada ao juízo de origem. 
+ 
+A regra de competência de título judicial é uma. A regra de competência da execução de título extrajudicial é outra 
+(art. 781 do CPC).  
+ 
+4.1. Competência originária (funcional/absoluta) (I) (Rcl24.417- STF ???) 
+ 
+Regra nos casos de ações originárias de tribunais. A ação originária é aquela que não começa em primeira instância. 
+Por questão de opção constitucional, estabeleceu a iniciativa da demanda nos tribunais. Ex: Ação rescisória – começa 
+necessariamente em segunda instância, STJ e STF. O art. 516, inciso I, assim estabelece. O local da condenação é o 
+local do cumprimento – art. 516, inciso I. É hipótese de competência absoluta.  
+ 
+O STF entende que a reclamação, ação originária, na verdade, apesar de ser ação de competência originária, a execução 
+será feita em primeiro grau, no local onde está sendo desobedecida a decisão.  
+ 
+Rcl24.417- STF. EMENTA: AGRAVO INTERNO EM RECLAMAÇÃO. DIREITO ADMINISTRATIVO E DO TRABALHO. 
+REMUNERAÇÃO. SÚMULAS VINCULANTES 37 E 42. HONORÁRIOS ADVOCATÍCIOS EM RECLAMAÇÃO. NOVO REGIME 
+PROCESSUAL. CABIMENTO. 1. Não viola as Súmulas Vinculantes 37 e 42 decisão que, com base no Decreto nº 41.554/97 
+e Lei nº 8.898/94, ambos do Estado de São Paulo, garante a empregada pública cedida da Fundação Municipal de 
+Ensino Superior de Marília para a Faculdade de Medicina de Marília – FAMENA o percebimento de remuneração 
+conforme índices estabelecidos pelo Conselho de Reitores das Universidades Estaduais de São Paulo – CRUESP. 
+Precedentes. 2. O CPC/2015 promoveu modificação essencial no procedimento da reclamação, ao instituir o 
+contraditório prévio à decisão final (art. 989, III). Neste novo cenário, a observância do princípio da causalidade viabiliza 
+
+ 
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+a condenação da sucumbente na reclamação ao pagamento dos respectivos honorários, devendo o respectivo 
+cumprimento da condenação ser realizado nos autos do processo de origem, quando se tratar de impugnação de 
+decisão judicial. 3. Agravo interno a que se nega provimento. 
+ 
+4.2. Competência do juiz de 1º grau (funcional/absoluta) (II) 
+ 
+ 
+A competência será do próprio juiz que condenou. É igual a regra do inciso I, funcional e absoluta. Quem condena 
+executa. É nos mesmos autos.  
+ 
+Aqui há 03 causas modificativas (causas em que a condenação será em um lugar mas a execução/cumprimento de 
+sentença será em outro). São causas modificativas de competência porque muda a regra geral. Um condena e outro 
+executa.  
+ 
+a) legais (43 CPC) 
+ 
+Art. 43. Determina-se a competência no momento do registro ou da distribuição da petição inicial, sendo irrelevantes 
+as modificações do estado de fato ou de direito ocorridas posteriormente, salvo quando suprimirem órgão judiciário 
+ou alterarem a competência absoluta. 
+ 
+Exemplo: Pode-se ter um caso em que a primeira vara condenou a pagar. O processo vai para o tribunal por apelação 
+e, nesse meio tempo, a primeira vara se tornou criminal, perdendo a competência cível. Quando volta, não pode ser 
+para aquela vara criminal, pois não tem mais competência absoluta para aquela matéria. Terá que ser distribuída para 
+outra vara cível. Ocorre o mesmo se a primeira vara fosse extinta.  
+ 
+b) voluntárias (516, parágrafo, e 528, § 9º CPC) 
+ 
+Elas são 4. Temos 3 hipóteses no art. 516, parágrafo único e uma no art. 528, § 9º (só para a execução de alimentos). 
+ 
+Aqui é voluntária porque a lei diz que a parte pode pedir para a execução, que seria no mesmo lugar da condenação, 
+que os autos sejam encaminhados para outro lugar.  
+ 
+Art. 516. O cumprimento da sentença efetuar-se-á perante: 
+I - os tribunais, nas causas de sua competência originária; 
+II - o juízo que decidiu a causa no primeiro grau de jurisdição; 
+
+ 
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+III - o juízo cível competente, quando se tratar de sentença penal condenatória, de sentença arbitral, de sentença 
+estrangeira ou de acórdão proferido pelo Tribunal Marítimo. 
+Parágrafo único. Nas hipóteses dos incisos II e III, o exequente poderá optar pelo juízo do atual domicílio do executado, 
+pelo juízo do local onde se encontrem os bens sujeitos à execução ou pelo juízo do local onde deva ser executada a 
+obrigação de fazer ou de não fazer, casos em que a remessa dos autos do processo será solicitada ao juízo de origem. 
+ 
+Ex: Hoje estou residente em Brasília. E aqui em Brasília acabo sendo condenado a pagar indenização por danos morais 
+em favor de Deise. Quem condenou foi o juiz da segunda vara cível de Brasília. Acaba minha designação em Brasília e 
+retorno para Franca (SP). Só que a Deise tem uma condenação contra mim, aqui em Brasília, mas agora estou 
+domiciliado em Franca. A rigor o cumprimento de sentença deveria ocorrer na segunda vara cível de Brasília. Mas a 
+Deise pode requerer que esses autos sejam remetidos para o TJSP, para a comarca de Franca, onde mora o devedor. 
+Não é precatório. Manda o processo para Franca. Houve modificação de competência.  
+ 
+Art. 528. No cumprimento de sentença que condene ao pagamento de prestação alimentícia ou de decisão 
+interlocutória que fixe alimentos, o juiz, a requerimento do exequente, mandará intimar o executado pessoalmente 
+para, em 3 (três) dias, pagar o débito, provar que o fez ou justificar a impossibilidade de efetuá-lo. 
+§ 9º Além das opções previstas no art. 516 , parágrafo único, o exequente pode promover o cumprimento da sentença 
+ou decisão que condena ao pagamento de prestação alimentícia no juízo de seu domicílio. 
+ 
+Exemplo: Credor alimentar mora em Brasília. O réu foi condenado a pagar alimentos em Brasília. Na hora de executar 
+essa sentença teria que ser em Brasília. Mas o credor não mora mais em Brasília, mudando para Belém do Pará. Ele 
+pode fazer o cumprimento de sentença em Belém do Pará. Isso para facilitar a vida dele.  
+ 
+ 
+ 
+c) jurisprudenciais (execução em prol de idosos, menores, etc) 
+ 
+É polêmico. Não é pacífico. No mesmo raciocínio do art. 528, §9, na mesma toada de facilitação da defesa em juízo do 
+hipossuficiente, tem julgados dizendo que o idoso, os menores, podem pedir a transferência do processo de 
+conhecimento  para o atual domicílio deles, na mesma perspectiva do credor alimentar. 
+ 
+4.3. Competência por distribuição (territorial) (títulos paraestatais) (III) (art. 109, X, da CF – execução de sentenças 
+estrangeira na JF) 
+ 
+Art. 516. O cumprimento da sentença efetuar-se-á perante: 
+III - o juízo cível competente, quando se tratar de sentença penal condenatória, de sentença arbitral, de sentença 
+estrangeira ou de acórdão proferido pelo Tribunal Marítimo. 
+
+ 
+ 
+ 
+20 
+www.g7juridico.com.br 
+ 
+ 
+Esse disposto trata da sentença penal condenatória, de sentença arbitral, de sentença estrangeira. Nesses três casos 
+não há como se fazer a execução nos mesmos autos. Nesse caso o credor vai pegar cópia e distribuir uma ação de 
+liquidação ou cumprimento de sentença, execução autônoma, para aquele que seria competente para julgar a ação 
+caso não tivesse o título judicial.  
+ 
+Quando se tratar de sentença estrangeira homologada pelo STJ, sempre a competência será da justiça federal. Mesmo 
+sem interesse da União.  
+ 
+Art. 109. Aos juízes federais compete processar e julgar: 
+X - os crimes de ingresso ou permanência irregular de estrangeiro, a execução de carta rogatória, após o "exequatur", 
+e de sentença estrangeira, após a homologação, as causas referentes à nacionalidade, inclusive a respectiva opção, e 
+à naturalização; 
+ 
+5. Cumprimento/execução provisória de sentença 
+ 
+5.1. Conceito (erro do designativo: título provisório – pronunciamento) 
+ 
+É a ideia de se fazer a execução de um título que ainda não transitou em julgado. Se tem uma decisão que não é 
+definitiva, mas se faz um cumprimento dela, uma execução provisória. Esse termo “execução provisória da sentença” 
+é errado cientificamente. Isso porque não é sentença. Se cumpre provisoriamente um título ou um pronunciamento. 
+Provisória não é a execução ou o cumprimento, mas a sentença, a decisão. Logo, tecnicamente, se fosse dar uma nome 
+correto, seria “Cumprimento de título provisório” ou “Cumprimento de pronunciamento provisório”. A provisoriedade 
+está no título e não no cumprimento. É possível cumprir provisoriamente sentença ou decisão. Uma tutela provisória, 
+por exemplo, é um título provisório, pois no final o juiz pode julgar. Não é apenas cumprimento de sentença.  
+ 
+5.2. Cabimento (520, caput, CPC):  
+ 
+Art. 520. O cumprimento provisório da sentença impugnada por recurso desprovido de efeito suspensivo será realizado 
+da mesma forma que o cumprimento definitivo, sujeitando-se ao seguinte regime: 
+ 
+Temos duas hipóteses: 
+ 
+– Títulos judiciais sujeitos a recursos sem efeito suspensivo (520 – 995 e 1.012 CPC) (de qualquer 
+obrigação – 520, § 5º, CPC) 
+
+ 
+ 
+ 
+21 
+www.g7juridico.com.br 
+ 
+ 
+É sem efeito suspensivo porque, se tiver efeito suspensivo, não se pode executar o título. Ex: Tenho sentença 
+condenatória em primeiro grau. Fui condenado a pagar trinta mil reais. Quando eu apelo, o art. 1.012 do CPC diz que 
+a apelação, regra geral, tem efeito suspensivo. A apelação suspende a eficácia da sentença. Não será possível executar. 
+Não se pode fazer o cumprimento. Se o tribunal manter a sentença condenatória, possa recorrer ao STJ, por meio de 
+recurso especial. O art. 995 diz que o recurso especial não tem efeito suspensivo como regra. Agora é possível o 
+cumprimento deste acórdão provisório. Se o STJ não conhece o recurso e há trânsito em julgado, agora o título é 
+definitivo. O cumprimento de sentença será agora definitivo.  
+ 
+Art. 995. Os recursos não impedem a eficácia da decisão, salvo disposição legal ou decisão judicial em sentido diverso. 
+Parágrafo único. A eficácia da decisão recorrida poderá ser suspensa por decisão do relator, se da imediata produção 
+de seus efeitos houver risco de dano grave, de difícil ou impossível reparação, e ficar demonstrada a probabilidade de 
+provimento do recurso. 
+ 
+Art. 1.012. A apelação terá efeito suspensivo. 
+§ 1º Além de outras hipóteses previstas em lei, começa a produzir efeitos imediatamente após a sua publicação a 
+sentença que: 
+I - homologa divisão ou demarcação de terras; 
+II - condena a pagar alimentos; 
+III - extingue sem resolução do mérito ou julga improcedentes os embargos do executado; 
+IV - julga procedente o pedido de instituição de arbitragem; 
+V - confirma, concede ou revoga tutela provisória; 
+VI - decreta a interdição. 
+§ 2º Nos casos do § 1º, o apelado poderá promover o pedido de cumprimento provisório depois de publicada a sentença. 
+ 
+Art. 520, § 5º Ao cumprimento provisório de sentença que reconheça obrigação de fazer, de não fazer ou de dar coisa 
+aplica-se, no que couber, o disposto neste Capítulo. 
+ 
+– Decisões (tutelas) provisórias (297,§ único, e 519, CPC) 
+ 
+Se o juiz der uma tutela antecipada, de evidência, cautelar, o processo prossegue. Se não tiver estabilização, o processo 
+prossegue e, no final, o juiz vai confirmar ou mudar a tutela provisória deferida.  
+ 
+Art. 297. O juiz poderá determinar as medidas que considerar adequadas para efetivação da tutela provisória. 
+
+ 
+ 
+ 
+22 
+www.g7juridico.com.br 
+ 
+Parágrafo único. A efetivação da tutela provisória observará as normas referentes ao cumprimento provisório da 
+sentença, no que couber. 
+ 
+Art. 519. Aplicam-se as disposições relativas ao cumprimento da sentença, provisório ou definitivo, e à liquidação, no 
+que couber, às decisões que concederem tutela provisória. 
+ 
+ATENÇÃO: Títulos extrajudiciais -  SEMPRE  a execução é definitiva (fim dos artigos 587 e 739-A CPC/1973) 
+(restabelecimento da 317 STJ) 
+ 
+Não existe execução provisória de título extrajudicial. Ele sempre será definitivo. Isso consta da súmula 317 do STJ.  
+ 
+Súmula 317 do STJ: É definitiva a execução de título extrajudicial, ainda que pendente apelação contra sentença que 
+julgue improcedentes os embargos.  
+ 
+Só se fala em título provisório aquilo que pode ser mudado em recurso ou decisão. O título extrajudicial é documento 
+que não cabe recurso contra ele, pois foi constituído extrajudicialmente. Ele já nasce definitivo. Não se aplica o art. 
+520 do CPC.  
+ 
+Se há execução de título extrajudicial e o devedor apresenta embargos à execução, a execução não se torna provisória, 
+continua definitiva. Os embargos são ação autônoma.   
+ 
+5.3. Regime jurídico: segue como a definitiva, observado (520): 
+ 
+Toda vez que o cumprimento for provisória, se irá seguir como se fosse uma execução definitiva, como se executasse 
+qualquer tipo de obrigação definitiva, mas com algumas pequenas nuances.  
+ 
+a) Responsabilidade objetiva (aplicável, inclusive, no cumprimento definitivo de título rescindido) (I e II) 
+(liquidação prejuízo do executado nos próprios autos) 
+ 
+O exequente responde pelos danos ao executado independentemente de ter agido culposamente. Ex: Tenho uma 
+tutela antecipada contra você que te obriga a entregar um carro. Eu fiz a execução da tutela antecipada e tomo o carro. 
+Execução de sub-rogação. No final o juiz julga o pedido improcedente e manda devolver o carro. O último está 
+arregaçado. Terá que devolver o carro avariado e pagar perdas e danos. A responsabilidade aqui é objetiva. Terá que 
+indenizar mesmo tendo o título a ser favor.  
+ 
+
+ 
+ 
+ 
+23 
+www.g7juridico.com.br 
+ 
+Execução provisória é um risco. Por isso que muitos credores não fazem.  
+ 
+Essas perdas e danos serão liquidadas nos próprios autos.  
+ 
+Art. 520. O cumprimento provisório da sentença impugnada por recurso desprovido de efeito suspensivo será realizado 
+da mesma forma que o cumprimento definitivo, sujeitando-se ao seguinte regime: 
+I - corre por iniciativa e responsabilidade do exequente, que se obriga, se a sentença for reformada, a reparar os danos 
+que o executado haja sofrido; 
+II - fica sem efeito, sobrevindo decisão que modifique ou anule a sentença objeto da execução, restituindo-se as partes 
+ao estado anterior e liquidando-se eventuais prejuízos nos mesmos autos; 
+ 
+b) Restabelecimento das partes no estado anterior (II e III) (se possível - § 4º) 
+ 
+As partes serão restabelecidas no estado anterior, se possível. Só se faz a reversão entre as mesmas partes: credor e 
+devedor. Se tiver terceiro envolvido, não será atingido. Se o terceiro fosse atingido, ninguém compraria nada em leilão 
+de execução provisória, por exemplo.  
+ 
+Se não for possível o restabelecimento, resolve-se com perdas e danos.  
+ 
+Art. 520. O cumprimento provisório da sentença impugnada por recurso desprovido de efeito suspensivo será realizado 
+da mesma forma que o cumprimento definitivo, sujeitando-se ao seguinte regime: 
+II - fica sem efeito, sobrevindo decisão que modifique ou anule a sentença objeto da execução, restituindo-se as partes 
+ao estado anterior e liquidando-se eventuais prejuízos nos mesmos autos; 
+III - se a sentença objeto de cumprimento provisório for modificada ou anulada apenas em parte, somente nesta ficará 
+sem efeito a execução; 
+ 
+§ 4º A restituição ao estado anterior a que se refere o inciso II não implica o desfazimento da transferência de posse ou 
+da alienação de propriedade ou de outro direito real eventualmente já realizada, ressalvado, sempre, o direito à 
+reparação dos prejuízos causados ao executado. 
+ 
+c) Caução para levantamento de dinheiro/expropriação (IV) (04 hipóteses de dispensa do art. 521) 
+ 
+Se a execução provisória chegar no momento em que o credor tem que levantar dinheiro ou vender bens do devedor, 
+o art. 520 do CPC exige que o credor terá que dar caução. É dar um bem ou garantia com o objetivo de que, caso no 
+final o título não se confirme, haverá garantia para pagamento de perdas e danos para o executado provisório. 
+
+ 
+ 
+ 
+24 
+www.g7juridico.com.br 
+ 
+ 
+Ex: Fui condenado a pagar danos morais para você. Em primeiro e segundo graus fui condenado. É iniciado o 
+cumprimento provisório, sendo penhorado o celular. Se quiser chegar ao ponto de levantamento de dinheiro ou 
+expropriação de bem, terá que dar bem seu ou fiador para que, caso seja revertida a decisão, vai haver dinheiro para 
+pagar o prejuízo fruto da venda do celular.  
+ 
+Art. 520. O cumprimento provisório da sentença impugnada por recurso desprovido de efeito suspensivo será realizado 
+da mesma forma que o cumprimento definitivo, sujeitando-se ao seguinte regime: 
+IV - o levantamento de depósito em dinheiro e a prática de atos que importem transferência de posse ou alienação de 
+propriedade ou de outro direito real, ou dos quais possa resultar grave dano ao executado, dependem de caução 
+suficiente e idônea, arbitrada de plano pelo juiz e prestada nos próprios autos. 
+ 
+4 hipóteses de dispensa de caução: 
+ 
+Art. 521. A caução prevista no inciso IV do art. 520 poderá ser dispensada nos casos em que: 
+I - o crédito for de natureza alimentar, independentemente de sua origem; 
+ 
+Se é dinheiro para comer, levanta e vende, independente de caução.  
+ 
+II - o credor demonstrar situação de necessidade; 
+ 
+Às vezes não é alimentar, mas se está passando necessidade.  
+ 
+III – pender o agravo do art. 1.042;             (Redação dada pela Lei nº 13.256, de 2016) (Vigência) 
+ 
+O agravo do art. 1.042 é o agravo em recurso especial ou extraordinário. O índice de provimento é de meio por cento.  
+ 
+IV - a sentença a ser provisoriamente cumprida estiver em consonância com súmula da jurisprudência do Supremo 
+Tribunal Federal ou do Superior Tribunal de Justiça ou em conformidade com acórdão proferido no julgamento de casos 
+repetitivos. 
+ 
+É muito improvável que irá mudar. 
+ 
+Parágrafo único. A exigência de caução será mantida quando da dispensa possa resultar manifesto risco de grave dano 
+de difícil ou incerta reparação. 
+
+ 
+ 
+ 
+25 
+www.g7juridico.com.br 
+ 
+ 
+d) Incidência de multa/astreinte e honorários (§ 2º) 
+ 
+§ 2º A multa e os honorários a que se refere o § 1º do art. 523 são devidos no cumprimento provisório de sentença 
+condenatória ao pagamento de quantia certa. 
+ 
+Quando se tem o cumprimento provisório de sentença, o juiz determina o pagamento, a entrega da coisa, o fazer e 
+não fazer, tudo de acordo com os mesmos mecanismos que usa no cumprimento definitivo. Os mecanismos executivos 
+são os mesmos do cumprimento definitivo, inclusive havendo condenação em honorários se houver resistência. 
+ 
+e) Possibilidade de impugnação (§ 1º e 3º) 
+ 
+O devedor pode se defender no cumprimento provisório com a impugnação ao cumprimento de sentença do art. 525, 
+§1º.  
+ 
+§ 1º No cumprimento provisório da sentença, o executado poderá apresentar impugnação, se quiser, nos termos do art. 
+525 . 
+§ 3º Se o executado comparecer tempestivamente e depositar o valor, com a finalidade de isentar-se da multa, o ato 
+não será havido como incompatível com o recurso por ele interposto. 
+ 
+APLICAÇÃO INTEGRATIVA DAS REGRAS DA EXECUÇÃO DE TÍTULO EXTRAJUDICIAL 
+(ARTS. 513 e 771 do CPC) 
+ 
+O cumprimento de sentença, que é execução de título judicial, para exatamente aqui. Mas o legislador aqui sabe que 
+se o devedor não pagar, tem que vender suas coisa, fazer leilão; se fizer a penhora de bens, terá que fazer a luz da 
+impenhorabilidade; se tiver que fazer concursos de preleções com vários credores querendo o mesmo pagamento, 
+terá que fazer esse concurso. Tem tudo isso no título extrajudicial. O legislador trata do cumprimento de sentença da 
+execução do título extrajudicial, mas quando chega nos atos executivos de expropriação, manda aplicar as regras do 
+livro II da parte especial, da execução de título extrajudicial. E por isso, se ver o art. 513 e 771 do CPC, se verá que fala 
+da aplicação integrativa das regras da execução de título extrajudicial aqui no cumprimento de sentença.    
+ 
+Art. 513. O cumprimento da sentença será feito segundo as regras deste Título, observando-se, no que couber e 
+conforme a natureza da obrigação, o disposto no Livro II da Parte Especial deste Código. 
+§ 1º O cumprimento da sentença que reconhece o dever de pagar quantia, provisório ou definitivo, far-se-á a 
+requerimento do exequente. 
+
+ 
+ 
+ 
+26 
+www.g7juridico.com.br 
+ 
+§ 2º O devedor será intimado para cumprir a sentença: 
+I - pelo Diário da Justiça, na pessoa de seu advogado constituído nos autos; 
+II - por carta com aviso de recebimento, quando representado pela Defensoria Pública ou quando não tiver procurador 
+constituído nos autos, ressalvada a hipótese do inciso IV; 
+III - por meio eletrônico, quando, no caso do § 1º do art. 246 , não tiver procurador constituído nos autos 
+IV - por edital, quando, citado na forma do art. 256 , tiver sido revel na fase de conhecimento. 
+§ 3º Na hipótese do § 2º, incisos II e III, considera-se realizada a intimação quando o devedor houver mudado de 
+endereço sem prévia comunicação ao juízo, observado o disposto no parágrafo único do art. 274. 
+§ 4º Se o requerimento a que alude o § 1º for formulado após 1 (um) ano do trânsito em julgado da sentença, a 
+intimação será feita na pessoa do devedor, por meio de carta com aviso de recebimento encaminhada ao endereço 
+constante dos autos, observado o disposto no parágrafo único do art. 274 e no § 3º deste artigo. 
+§ 5º O cumprimento da sentença não poderá ser promovido em face do fiador, do coobrigado ou do corresponsável 
+que não tiver participado da fase de conhecimento. 
+ 
+Art. 771. Este Livro regula o procedimento da execução fundada em título extrajudicial, e suas disposições aplicam-se, 
+também, no que couber, aos procedimentos especiais de execução, aos atos executivos realizados no procedimento de 
+cumprimento de sentença, bem como aos efeitos de atos ou fatos processuais a que a lei atribuir força executiva. 
+Parágrafo único. Aplicam-se subsidiariamente à execução as disposições do Livro I da Parte Especial. 
+ 
+Bloco 5 
+ 
+Cumprimento de sentença de pagar quantia 
+ 
+1. Procedimento 
+ 
+O objetivo aqui é dinheiro. Estamos diante de uma execução por expropriação. Se o devedor não pagar, toma as coisas 
+dele para vender e transformar em dinheiro.  
+ 
+1.1. Requerimento do exequente (513, § 1º e 523, caput) (só quantia)  
+ 
+Art. 513. O cumprimento da sentença será feito segundo as regras deste Título, observando-se, no que couber e 
+conforme a natureza da obrigação, o disposto no Livro II da Parte Especial deste Código. 
+§ 1º O cumprimento da sentença que reconhece o dever de pagar quantia, provisório ou definitivo, far-se-á a 
+requerimento do exequente. 
+ 
+
+ 
+ 
+ 
+27 
+www.g7juridico.com.br 
+ 
+Art. 523. No caso de condenação em quantia certa, ou já fixada em liquidação, e no caso de decisão sobre parcela 
+incontroversa, o cumprimento definitivo da sentença far-se-á a requerimento do exequente, sendo o executado 
+intimado para pagar o débito, no prazo de 15 (quinze) dias, acrescido de custas, se houver. 
+ 
+Os artigos 513, § 1º e 523, caput, ambos do CPC, vão dar a entender que, quando se tratar de obrigação e pagar 
+quantia, o cumprimento de sentença só se faz a requerimento do credor. Se a parte não pedir, a ideia do sistema é 
+presumir de que houve o pagamento. Por isso, esse cumprimento só se dá a requerimento do credor. 
+ 
+Se for obrigação de fazer, não fazer e entregar, são outras duas que veremos mais para frente.  
+ 
+O legislador só exige a iniciativa no pagamento de quantia. Na obrigação de fazer, não fazer e entrega, o juiz costuma 
+condenar e já intimar o devedor para cumprir a obrigação sem requerimento do credor.  
+ 
+1.2. Cálculo executivo (524, caput) 
+ 
+Art. 524. O requerimento previsto no art. 523 será instruído com demonstrativo discriminado e atualizado do crédito, 
+devendo a petição conter: 
+ 
+Quando o credor entra com pedido de cumprimento de sentença, já tem que no próprio pedido trazer a conta do 
+quanto ele tem de crédito. Ou seja, trazer o valor devido com correção monetária, juros legais, descontos obrigatórios 
+e anatocismo. Isso para que o juiz saiba que não houve abuso na conta e para que o devedor possa alegar que o valor 
+não é todo aquele.  
+ 
+Toda vez que haja obrigação de pagar quantia, seja de título judicial ou extrajudicial, vai ser necessário a apresentação 
+de cálculo executivo. 
+ 
+1.3. Requisição de dados para elaboração da conta (524, §§ 3º a 5º) 
+ 
+Às vezes, o credor tem na sua frente a conta para fazer, mas há um problema. Ele não tem os dados. Nessas hipóteses 
+o credor pode apresentar para o juiz o requerimento de requisição desses dados. O art. 524, §3º a §5º, fala como será 
+esse procedimento.  
+ 
+§ 3º Quando a elaboração do demonstrativo depender de dados em poder de terceiros ou do executado, o juiz poderá 
+requisitá-los, sob cominação do crime de desobediência. 
+ 
+
+ 
+ 
+ 
+28 
+www.g7juridico.com.br 
+ 
+§ 4º Quando a complementação do demonstrativo depender de dados adicionais em poder do executado, o juiz poderá, 
+a requerimento do exequente, requisitá-los, fixando prazo de até 30 (trinta) dias para o cumprimento da diligência. 
+ 
+§ 5º Se os dados adicionais a que se refere o § 4º não forem apresentados pelo executado, sem justificativa, no prazo 
+designado, reputar-se-ão corretos os cálculos apresentados pelo exequente apenas com base nos dados de que dispõe. 
+ 
+Se se tratar de dados que estão em poder do devedor, o juiz pode até eventualmente considerar correto o cálculo 
+apresentado pelo autor sem esses dados. Isso está no §5º. Isso é um belíssimo mecanismo de coerção para que o 
+devedor não corra o risco de não apresentar os dados.  
+ 
+1.4. Forma de intimação do devedor para o cumprimento: regime único e comum do art. 513, § 2º (QUESTÃO: 
+superação da súmula 410 do STJ? -  STJ, EREsp 1.360.577 e EREsp 1.371.209 x Tema 1296) 
+ 
+O credor apresenta o requerimento executivo, o cálculo do valor devido e o juiz, então, vai determinar a intimação do 
+devedor para cumprir a obrigação no prazo de 15 dias sob pena de multa de 10% e honorários de 10%. Essa intimação, 
+nos termos do art.513, §2º, pode ser feita de três maneiras distintas. 
+ 
+A primeira maneira é a regra geral. Aqui o devedor será intimado na pessoa de seu advogado por meio do diário 
+judicial eletrônico.  
+ 
+A segunda regra é: se o devedor for representado por defensoria pública, se não tiver advogado, ou se entre a data do 
+requerimento executivo e o trânsito em julgado tiver decorrido mais de um ano, a intimação será pessoal. Pessoal 
+pode ser por carta, por oficial de justiça, por e-mail eletrônico, mas é ele que tem que receber intimação e não o 
+advogado. Se for patrocinado pela defensoria pública, é porque a última não dá conta de avisar todos assistidos dela 
+de que tem que pagar. Se não há o advogado do devedor, não dá para intimar por diário oficial. E quando der um ano 
+entre o trânsito em julgado e o requerimento executivo, é porque a lei presumiu que o advogado pode ter perdido 
+contato com o cliente.  
+ 
+O art. 513, §3º, diz que se enviar uma carta para o endereço do devedor e ele tiver mudado sem avisar no processo, 
+vale a intimação no endereço antigo.  
+ 
+§ 3º Na hipótese do § 2º, incisos II e III, considera-se realizada a intimação quando o devedor houver mudado de 
+endereço sem prévia comunicação ao juízo, observado o disposto no parágrafo único do art. 274. 
+ 
+
+ 
+ 
+ 
+29 
+www.g7juridico.com.br 
+ 
+A terceira opção é EDITAL. O devedor pode ser intimado por edital para pagar em 15 dias, sob pena de multa de 10% 
+mais honorários de 10%, quando ele não tiver endereço conhecido. No processo de conhecimento há estava sumido, 
+na execução continua sumido. É uma forma de se respeitar o contraditório ficto.  
+ 
+Art. 513. O cumprimento da sentença será feito segundo as regras deste Título, observando-se, no que couber e 
+conforme a natureza da obrigação, o disposto no Livro II da Parte Especial deste Código. 
+§ 1º O cumprimento da sentença que reconhece o dever de pagar quantia, provisório ou definitivo, far-se-á a 
+requerimento do exequente. 
+§ 2º O devedor será intimado para cumprir a sentença: 
+I - pelo Diário da Justiça, na pessoa de seu advogado constituído nos autos; 
+II - por carta com aviso de recebimento, quando representado pela Defensoria Pública ou quando não tiver procurador 
+constituído nos autos, ressalvada a hipótese do inciso IV; 
+III - por meio eletrônico, quando, no caso do § 1º do art. 246 , não tiver procurador constituído nos autos 
+IV - por edital, quando, citado na forma do art. 256 , tiver sido revel na fase de conhecimento. 
+ 
+Existe a súmula 410 do STJ que diz que, nas obrigações de fazer e não fazer, para que o devedor possa ser cobrado da 
+multa, precisa ser intimado pessoalmente a fazer e não fazer. Essa súmula é incompatível com o art. 513, §2º (Que 
+está na parte geral do cumprimento de sentença. Ele aplica para quantia, mas deveria aplicar também para obrigações 
+de fazer, não fazer e dar). Seria um regime só para os três. Todos achavam que essa súmula seria declarada prejudicada 
+pelo STJ. Mas o STJ, em dois julgados depois da vigência do CPC de 2015, disse que essa súmula continua valendo.  
+ 
+Súmula 410 do STJ: A prévia intimação pessoal do devedor constitui condição necessária para a cobrança de multa 
+pelo descumprimento de obrigação de fazer ou não fazer. 
+ 
+EREsp 1360577 
+Ementa 
+PROCESSO CIVIL. EMBARGOS DE DIVERGÊNCIA. OBRIGAÇÃO DE FAZER. DESCUMPRIMENTO. MULTA DIÁRIA. 
+NECESSIDADE 
+DA 
+INTIMAÇÃO 
+PESSOAL 
+DO 
+EXECUTADO. 
+SÚMULA 
+410 
+DO 
+STJ. 
+1. É necessária a prévia intimação pessoal do devedor para a cobrança de multa pelo descumprimento de obrigação 
+de fazer ou não fazer antes e após a edição das Leis n. 11.232/2005 e 11.382/2006, nos termos da Súmula 410 do STJ, 
+cujo teor permanece hígido também após a entrada em vigor do novo Código de Processo Civil. 
+2. Embargos de divergência não providos. 
+ 
+EREsp 1.371.209: 
+
+ 
+ 
+ 
+30 
+www.g7juridico.com.br 
+ 
+PROCESSUAL CIVIL. EMBARGOS DE DIVERGÊNCIA. EXECUÇÃO DE OBRIGAÇÃO DE FAZER, NÃO FAZER OU ENTREGA DE 
+COISA. 
+ASTREINTES. 
+INTIMAÇÃO 
+PESSOAL 
+DO 
+DEVEDOR. 
+1. O legislador processual brasileiro deu tratamento distinto à execução para entrega de coisa e para obrigação de 
+fazer/não fazer em relação à execução para pagamento de quantia certa, de forma que a sanção para o 
+descumprimento da obrigação de fazer/não fazer e de entregar coisa é a astreinte, enquanto que a sanção para o 
+descumprimento 
+da 
+obrigação 
+de 
+pagar 
+quantia 
+certa 
+é 
+a 
+multa 
+fixa 
+de 
+10%. 
+2. Para as obrigações de fazer/não fazer ou entregar coisa, o legislador reservou ao juiz um elevado poder executivo, 
+cabendo-lhe optar pelo meio de execução que reputar mais adequado ao caso concreto, inclusive podendo alterar a 
+modalidade de execução após o trânsito em julgado da decisão exequenda. Para as obrigações de pagar quantia certa, 
+preservou a tipicidade dos meios de execução. A multa prevista no art. 475-J do CPC/1973 é efeito legal da sentença 
+condenatória na obrigação de pagar quantia certa, e as astreintes são fruto de fixação particular do juiz, aspecto que 
+obsta 
+a 
+pretensão 
+de 
+dar 
+tratamento 
+uniforme 
+a 
+ambas. 
+3. A necessidade de intimação pessoal do devedor para cumprimento de obrigação de fazer/não fazer ou entregar 
+coisa deriva da gravidade das consequências do descumprimento da ordem judicial, que pode levar até mesmo à 
+responsabilidade 
+pelo 
+crime 
+de 
+desobediência 
+(art. 
+330 do Código Penal), em comparação àquelas decorrentes do descumprimento de determinação de pagar quantia 
+certa. 
+Portanto, o devedor de obrigação de fazer/não fazer ou de entregar coisa, quando tem contra si ordem para 
+cumprimento da decisão judicial, deve ser intimado pessoalmente, em razão das múltiplas e graves consequências de 
+seu 
+eventual 
+desatendimento 
+ao 
+mandamento 
+jurisdicional. 
+4. Embargos de divergência conhecidos e desprovidos. 
+ 
+Recentemente o STJ afetou para julgamento o tema 1296 de repetitivo, onde se rediscutirá a validade da súmula 410 
+do STJ.  
+ 
+(https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_t
+ema_inicial=1296&cod_tema_final=1296) 
+ 
+Tema 1296: Definir se a prévia intimação pessoal do devedor constitui condição necessária para a cobrança de multa 
+pelo descumprimento de obrigação de fazer ou não fazer. 
+ 
+1.5. Prazo para pagamento, sob pena de multa (10%) e honorários (10%) – 15 dias (aplicáveis os arts. 219 e 229 CPC - 
+STJ, 4a Turma, Resp. 1.693.784).  ] 
+ 
+
+ 
+ 
+ 
+31 
+www.g7juridico.com.br 
+ 
+O art. 523 diz no parágrafo primeiro que o devedor terá 15 dias, uma vez intimado, para cumprir obrigação de pagar a 
+dívida, para pagar a dívida. Se não pagar terá uma multa de 10% e mais honorários advocatícios de 10%.   
+ 
+Se aplicam os artigos 219 e 229 do CPC nesse prazo de 15 dias? O prazo é processual, pois é para pagamento dentro 
+do processo, dentro do cumprimento de sentença. Dessa maneira, deve ser contado em dia útil.  
+ 
+Art. 219. Na contagem de prazo em dias, estabelecido por lei ou pelo juiz, computar-se-ão somente os dias úteis. 
+Parágrafo único. O disposto neste artigo aplica-se somente aos prazos processuais. 
+ 
+Aplica-se o prazo em dobro. Se se tratar de processo físico, tiver mais de um devedor e, eventualmente, eles tiverem 
+advogados distintos, aplica-se a regra do art. 229. Mas ele só se aplica para processo físico. Não se aplica para o 
+eletrônico.  
+ 
+Art. 229. Os litisconsortes que tiverem diferentes procuradores, de escritórios de advocacia distintos, terão prazos 
+contados em dobro para todas as suas manifestações, em qualquer juízo ou tribunal, independentemente de 
+requerimento. 
+§ 1º Cessa a contagem do prazo em dobro se, havendo apenas 2 (dois) réus, é oferecida defesa por apenas um deles. 
+§ 2º Não se aplica o disposto no caput aos processos em autos eletrônicos. 
+ 
+REsp 1693784 / DF 
+Ementa 
+RECURSO ESPECIAL. CUMPRIMENTO DE SENTENÇA. PRAZO PARA PAGAMENTO VOLUNTÁRIO. CÔMPUTO EM DOBRO 
+EM 
+CASO 
+DE 
+LITISCONSORTES 
+COM 
+PROCURADORES 
+DISTINTOS. 
+1. O artigo 229 do CPC de 2015, aprimorando a norma disposta no artigo 191 do código revogado, determina que, 
+apenas nos processos físicos, os litisconsortes que tiverem diferentes procuradores, de escritórios de advocacia 
+distintos, terão prazos contados em dobro para todas as suas manifestações, em qualquer juízo ou tribunal, 
+independentemente 
+de 
+requerimento. 
+2. A impossibilidade de acesso simultâneo aos autos físicos constitui a ratio essendi do prazo diferenciado para 
+litisconsortes com procuradores distintos, tratando-se de norma processual que consagra o direito fundamental do 
+acesso 
+à 
+justiça. 
+3. Tal regra de cômputo em dobro deve incidir, inclusive, no prazo de quinze dias úteis para o cumprimento voluntário 
+da 
+sentença, 
+previsto 
+no 
+artigo 
+523 
+do 
+CPC 
+de 
+2015, 
+cuja 
+natureza 
+é 
+dúplice: 
+cuida-se de ato a ser praticado pela própria parte, mas a fluência do lapso para pagamento inicia-se com a intimação 
+do advogado pela imprensa oficial (inciso I do § 2º do artigo 513 do atual Codex), o que impõe ônus ao patrono, qual 
+seja o dever de comunicar o devedor do desfecho desfavorável da demanda, alertando-o das consequências jurídicas 
+
+ 
+ 
+ 
+32 
+www.g7juridico.com.br 
+ 
+da 
+ausência 
+do 
+cumprimento 
+voluntário. 
+4. Assim, uma vez constatada a hipótese de incidência da norma disposta no artigo 229 do Novo CPC (litisconsortes 
+com procuradores diferentes), o prazo comum para pagamento espontâneo deverá ser computado em dobro, ou seja, 
+trinta 
+dias 
+úteis. 
+5. No caso dos autos, o cumprimento de sentença tramita em autos físicos, revelando-se incontroverso que as 
+sociedades empresárias executadas são representadas por patronos de escritórios de advocacia diversos, razão pela 
+qual deveria ter sido computado em dobro o prazo para o cumprimento voluntário da obrigação pecuniária certificada 
+na 
+sentença 
+transitada 
+em 
+julgado. 
+6. Ocorrido o pagamento tempestivo, porém parcial, da dívida executada, incide, à espécie, o § 2º do artigo 523 do 
+CPC de 2015, devendo incidir a multa de dez por cento e os honorários advocatícios (no mesmo percentual) tão 
+somente 
+sobre 
+o 
+valor 
+remanescente 
+a 
+ser 
+pago 
+por 
+qualquer 
+dos 
+litisconsortes. 
+7. Recurso especial provido para, considerando tempestivo o depósito judicial realizado a menor por um dos 
+litisconsortes passivos, determinar que a multa de dez por cento e os honorários advocatícios incidam apenas sobre o 
+valor remanescente a ser pago. 
+ 
+2. Multa e honorários (523, § 1) 
+ 
+O art. 523, §1º, prevê que no cumprimento de sentença de pagar quantia o devedor é intimado para pagar em 15 dias, 
+sob pena de multa de 10%, mais honorários de 10%.   
+ 
+2.1. Natureza da multa (ex lege) (03 posições) 
+ 
+Existem três posições no sistema. 
+ 
+I Essa multa tem natureza sancionatória (posição minoritária). Não pagar dívidas não merece sanção, mas medidas 
+executivas para cumprir a obrigação.  
+ 
+II Posição dominante – Diz que a multa tem caráter coercitivo. Tem por objetivo atuar sob a vontade do devedor, para 
+que o último, verificando a desvantagem do inadimplemento, voluntariamente efetue o pagamento.  
+ 
+III A multa do art. 523, §1º, tem natureza dúplice ou mista. Tem natureza coercitiva enquanto pressuposta, cominada, 
+ameaçada. Porém, após o decurso do prazo de 15 dias sem pagamento, deixa de ser coercitiva, pressuposta, e passa 
+a ser indenizatória do dano marginal (dano paralelo pelo não cumprimento tempestivo da obrigação). A pessoa paga 
+a multa para reparar o dano do não pagamento no prazo fixado em lei. A multa posta não teria mais caráter coercitivo, 
+mas sim indenizatório.  
+
+ 
+ 
+ 
+33 
+www.g7juridico.com.br 
+ 
+ 
+2.2. Base e percentual fixos da multa (523, § 1º) (diferente astreinte do 537) 
+ 
+A multa do art. 523, §1º, tem base e percentuais fixos. A base sempre é o valor da obrigação e o percentual também 
+é fixo (10%).  
+ 
+A multa do art. 523, §1º, é diferente da astreinte, que é a multa que o juiz coloca nas obrigações de fazer, não fazer e 
+dar. Ela é integralmente dependente do juiz. Ele que fixa o parâmetro.  
+ 
+Art. 523, § 1º Não ocorrendo pagamento voluntário no prazo do caput , o débito será acrescido de multa de dez por 
+cento e, também, de honorários de advogado de dez por cento. 
+ 
+2.3. Base e percentual fixos dos honorários (523, § 1º) (aplicação do art. 85, § 8º, CPC?) 
+ 
+A mesma coisa vista no item 2.2 vale aqui. O CPC estabelece que o devedor será intimado para pagar em 15 dias sob 
+pena de multa de 10% mais honorários de 10%.  
+ 
+A base é o valor da obrigação e o percentual é 10%. O STF e STJ decidiram que em causa de natureza privada, vai incidir 
+o percentual de 10% a 20% do art. 85, §2º. Não é autorizado ao juiz a aplicar honorários por equidade do art. 85, §8º. 
+Os honorários de equidade, para o STJ, servem para elevar os honorários e não para diminuir.  
+ 
+Art. 523. No caso de condenação em quantia certa, ou já fixada em liquidação, e no caso de decisão sobre parcela 
+incontroversa, o cumprimento definitivo da sentença far-se-á a requerimento do exequente, sendo o executado 
+intimado para pagar o débito, no prazo de 15 (quinze) dias, acrescido de custas, se houver. 
+§ 1º Não ocorrendo pagamento voluntário no prazo do caput , o débito será acrescido de multa de dez por cento e, 
+também, de honorários de advogado de dez por cento. 
+ 
+Art. 85 § 8º Nas causas em que for inestimável ou irrisório o proveito econômico ou, ainda, quando o valor da causa 
+for muito baixo, o juiz fixará o valor dos honorários por apreciação equitativa, observando o disposto nos incisos do § 
+2º. 
+ 
+2.4. Ñ incidência da multa: FP (534, § 2º) e Alimentos/prisão (528, §§ 3º e 7º) 
+ 
+Não incide a multa de 10% quando o cumprimento de sentença de pagar quantia é contra a fazenda pública e quando 
+o devedor é intimado para pagar alimentos. 
+
+ 
+ 
+ 
+34 
+www.g7juridico.com.br 
+ 
+ 
+Isso porque, no cumprimento de sentença de pagar quantia contra a fazenda pública, ela não pode pagar naquele 
+prazo fixado. A fazenda paga em ordem. É o precatório judicial do art. 100 da CF. Isso visa evitar a desigualdade. Nesse 
+caso se aplica o regime dos artigos 534 e 535 do CPC. 
+ 
+Art. 534. No cumprimento de sentença que impuser à Fazenda Pública o dever de pagar quantia certa, o exequente 
+apresentará demonstrativo discriminado e atualizado do crédito contendo: 
+§ 2º A multa prevista no § 1º do art. 523 não se aplica à Fazenda Pública. 
+ 
+Com relação aos alimentos, também tem regime próprio (art. 528). Mas ele tem uma medida executiva melhor que a 
+multa, já que no rito do art. 528, §3º e §7º, o devedor é intimado para pagar no prazo de três dias sob pena de prisão.   
+ 
+Art. 528. No cumprimento de sentença que condene ao pagamento de prestação alimentícia ou de decisão 
+interlocutória que fixe alimentos, o juiz, a requerimento do exequente, mandará intimar o executado pessoalmente 
+para, em 3 (três) dias, pagar o débito, provar que o fez ou justificar a impossibilidade de efetuá-lo. 
+§ 3º Se o executado não pagar ou se a justificativa apresentada não for aceita, o juiz, além de mandar protestar o 
+pronunciamento judicial na forma do § 1º, decretar-lhe-á a prisão pelo prazo de 1 (um) a 3 (três) meses. 
+§ 7º O débito alimentar que autoriza a prisão civil do alimentante é o que compreende até as 3 (três) prestações 
+anteriores ao ajuizamento da execução e as que se vencerem no curso do processo. 
+ 
+Nos alimentos, a execução pelo rito da prisão somente é feita no tocante às três últimas prestações alimentares.  
+ 
+Súmula 309 do STJ: O débito alimentar que autoriza a prisão civil do alimentante é o que compreende as três prestações 
+anteriores ao ajuizamento da execução e as que se vencerem no curso do processo. 
+ 
+Se for prestações vencidas a mais de três meses ou o devedor não quiser prender o devedor, pode ser feito esse 
+cumprimento por meio do rito do §8º do art. 528. Nesse caso seguirá o rito da execução por quantia para o 
+cumprimento de quantia de qualquer dívida. Aí vai incidir a multa de 10% e honorários de 10%.    
+ 
+2.5. Pagamento parcial – multa parcial (523, § 2º, CPC) 
+ 
+Havendo pagamento parcial, a multa e honorários somente incidem sobre a parte não paga e não sobre a totalidade. 
+ 
+
+ 
+ 
+ 
+35 
+www.g7juridico.com.br 
+ 
+Art. 523. No caso de condenação em quantia certa, ou já fixada em liquidação, e no caso de decisão sobre parcela 
+incontroversa, o cumprimento definitivo da sentença far-se-á a requerimento do exequente, sendo o executado 
+intimado para pagar o débito, no prazo de 15 (quinze) dias, acrescido de custas, se houver. 
+§ 2º Efetuado o pagamento parcial no prazo previsto no caput , a multa e os honorários previstos no § 1º incidirão 
+sobre o restante. 
+ 
+2.6. Parcelamento do débito do art. 916 CPC – impossibilidade (§ 7º), salvo monitória (art. 701, § 5º, CPC) 
+ 
+Quando se tem execução de título extrajudicial, o legislador diz que o devedor, quando é citado para pagar, ele pode 
+no prazo dos embargos a execução pedir, pagando 30% à vista, incluindo custas e honorários, parcelar o restante em 
+seis prestações com correção e juros legais. Existe aqui uma moratória legal. A ideia é facilitar a vida do devedor e fazer 
+o credor receber. A lógica recomendava que esse art. 916 pudesse ser aplicado a todo tipo de  execução e não somente 
+à execução de título extrajudicial.  
+ 
+Mas o §7º é claro no sentido de que essa regra não se aplica ao cumprimento de sentença, salvo se for ação monitória.    
+ 
+Art. 916. No prazo para embargos, reconhecendo o crédito do exequente e comprovando o depósito de trinta por cento 
+do valor em execução, acrescido de custas e de honorários de advogado, o executado poderá requerer que lhe seja 
+permitido pagar o restante em até 6 (seis) parcelas mensais, acrescidas de correção monetária e de juros de um por 
+cento ao mês. 
+§ 7º O disposto neste artigo não se aplica ao cumprimento da sentença. 
+ 
+Art. 701. Sendo evidente o direito do autor, o juiz deferirá a expedição de mandado de pagamento, de entrega de coisa 
+ou para execução de obrigação de fazer ou de não fazer, concedendo ao réu prazo de 15 (quinze) dias para o 
+cumprimento e o pagamento de honorários advocatícios de cinco por cento do valor atribuído à causa. 
+§ 5º Aplica-se à ação monitória, no que couber, o art. 916 . 
+ 
+2.7. Depósito para impugnar com efeito suspensivo (525, § 6º, CPC) não afasta a incidência da multa/honorários no 
+caso de rejeição da impugnação (cuidado com 520, § 3º - cumprimento provisório). 
+ 
+Quanto se tem o cumprimento de sentença de pagar quantia, o devedor é intimado a pagar em 15 dias, sob pena de 
+multa de 10% e honorários de 10%. O devedor, nesse prazo de 15 dias, pode optar o valor devido. E isso com dois 
+objetivos distintos. O primeiro é de pagar, com o credor levantando o valor, extinguindo o processo, não devendo 10% 
+de multa e 10% de honorários. Ou pode depositar para impugnar, para apresentar defesa. Quando for depositar para 
+impugnar, o faz porque o art. 525, §6º, diz que, para ele pedir efeito suspensivo na impugnação, isto é para parar o 
+
+ 
+ 
+ 
+36 
+www.g7juridico.com.br 
+ 
+cumprimento de sentença até julgar a defesa dele, ele precisa garantir o juízo. O depósito é apenas para obter efeito 
+suspensivo.  
+ 
+Se no final essa impugnação for julgada improcedente, o credor levanta o valor devido e ainda o devedor deve multa 
+de 10% e honorários de 10%.  
+ 
+Art. 525, § 6º A apresentação de impugnação não impede a prática dos atos executivos, inclusive os de expropriação, 
+podendo o juiz, a requerimento do executado e desde que garantido o juízo com penhora, caução ou depósito 
+suficientes, atribuir-lhe efeito suspensivo, se seus fundamentos forem relevantes e se o prosseguimento da execução 
+for manifestamente suscetível de causar ao executado grave dano de difícil ou incerta reparação. 
+ 
+No cumprimento provisório de sentença, o art. 520, §3º, estabelece uma exceção. Diz que no cumprimento provisório, 
+como o título não é definitivo, o devedor pode depositar só para evitar a multa. O devedor deposita o valor nos 15 
+dias, mas quer esperar o julgamento do recurso. Se o último confirmar a decisão e transitar em julgado, já está pago 
+dentro dos 15 dias. Se o credor quiser levantar esse dinheiro, basta prestar caução. Aqui o depósito afasta a multa e 
+honorários. É regra específica para o cumprimento provisório.  
+ 
+Art.520, § 3º Se o executado comparecer tempestivamente e depositar o valor, com a finalidade de isentar-se da multa, 
+o ato não será havido como incompatível com o recurso por ele interposto. 

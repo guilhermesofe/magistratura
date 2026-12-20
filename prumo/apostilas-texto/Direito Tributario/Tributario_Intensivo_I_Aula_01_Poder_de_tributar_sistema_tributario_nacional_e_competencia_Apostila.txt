@@ -1,0 +1,578 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+INTENSIVO I 
+RENATO DE PRETTO 
+DIREITO TRIBUTÁRIO 
+AULA 1 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário: 
+● 
+O ESTADO E O PODER DE TRIBUTAR 
+● 
+ORIGENS DO DIREITO TRIBUTÁRIO 
+● 
+SISTEMA TRIBUTÁRIO NACIONAL 
+● 
+Competência tributária 
+ 
+ 
+Bloco 1 
+ 
+- Apresentação:  
+Inicialmente, o professor destaca que, no Intensivo I, trabalhará com o direito Constitucional Tributário. 
+ 
+Bloco 1 
+ 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+- Apresentação:  Inicialmente, o professor informa que o aluno precisa ter disciplina e não pode desistir de 
+estudar, se quiser passar no concurso almejado. 
+ 
+Instagram: @renatodepretto 
+ 
+No Intensivo I, o professor trabalhará com o direito Constitucional Tributário. 
+ 
+Conteúdo Programático: 
+- Estado e o poder de tributar.   
+- Sistema Tributário Nacional e Competência Tributária. 
+- Espécies Tributárias.  
+- Princípios Constitucionais Tributários. 
+- Imunidades Tributárias. 
+- Repartição de Receitas Tributárias. 
+- Tributo. 
+Bibliografia básica: Ricardo Alexandre, 18ª ed., Salvador: Ed. JusPodivm, 2024. 
+ 
+O professor destaca que o que for trabalhado no primeiro módulo do curso é o conteúdo previsto no edital do 
+ENAM. 
+ 
+- Item 14 de Direito Constitucional no Edital 1/24 do ENAM: 
+14. Princípios do direito tributário e da ordem econômica. Sistema tributário nacional. Tributos em espécie: 
+noções gerais. Competência tributária: classificação, exercício da competência tributária. Capacidade tributária. 
+Limitações constitucionais ao Poder de Tributar. Imunidade tributária, isenção e não incidência. Orçamento e 
+finanças públicas. Repartição de receitas públicas.  
+ 
+ESTADO E O PODER DE TRIBUTAR (relação jurídico-econômica-tributária)  
+● O tributo é um dos institutos jurídicos mais antigos que existem. 
+● O tributo é fonte de receita do Estado. 
+ 
+Quando se fala no Estado e em seu poder de tributar, estamos diante de uma relação jurídico-econômico-
+tributária, pois há uma transferência de patrimônio do contribuinte para o Fisco. 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+● Na relação jurídico-econômico-tributária, não há uma relação de poder, pois o Estado não pode criar e 
+cobrar o tributo de maneira autoritária, sem limites. 
+ 
+* ORIGENS DO DIREITO TRIBUTÁRIO 
+(i) Magna Carta de 1215 (“não há tributação sem prévia representação” – no taxation without representation):  
+ 
+A Magna Carta do Rei João-Sem Terra traz a consagração da impossibilidade de tributação sem prévia 
+representação, ou seja, com ela deixa de ser possível a criação de tributos pelo Rei sem a análise do Parlamento. 
+Assim, a Magna Carta de 1215 instituiu o princípio da legalidade tributária. 
+ 
+✔ Essa norma existe até hoje. Trata-se do princípio da legalidade tributária (art. 150, I, CF). 
+ 
+(ii) Lei Tributária Alemã (1919) – possibilitou a sistematização do direito tributário. 
+ 
+(iii) Brasil: EC 18/65 (aparecimento por meio do “direito financeiro”): Na CF de 1946, o direito tributário aparece 
+com a EC 18/65. 
+ 
+- Antes da EC 18/65, não havia “sistema tributário” (conjunto harmônico de normas tributárias), mas mero 
+“regime tributário” (exemplo: problemas relacionados à bitributação, a falta de base econômica e ao 
+planejamento tributário). 
+ 
+- O CTN foi editado como lei ordinária (Lei 5.172/66), pois a Constituição de 1946 não estabelecia distinção entre 
+LC e LO, o que só veio a acontecer na CF 1967. 
+ 
+A Lei 5.172/66 cria uma codificação de normas gerais tributárias e é recepcionada como lei complementar em 
+razão do disposto no 146, III, “b” da CRFB/88. 
+ 
+(iv) dever fundamental do contribuinte: Estado Democrático de Direito, Social e Tributário – Estado Fiscal ou 
+Estado Tributário. 
+O pagamento do tributo é dever do cidadão, pois, é a partir dessa receita, os entes federados executam as 
+inúmeras políticas públicas previstas na CF. 
+ 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+✔ A CF/1988 adotou o modelo de Estado democrático, social e tributário. 
+✔ A prestação estatal depende de receita e, portanto, tributação. 
+ 
+- Dever de colaboração (princípio da capacidade de colaboração, inclusive de terceiros): validação de obrigações 
+tributárias acessórias e de terceiros (exemplo: arts. 128, 134, 135 e 197 do CTN). 
+ 
+Obs.: O professor destaca que uma terceira pessoa pode ser chamada para colaborar com o Fisco em razão do 
+dever fundamental de pagar tributos. 
+ 
+CTN, art. 128. “Sem prejuízo do disposto neste Capítulo, a lei pode atribuir de modo expresso a responsabilidade 
+pelo crédito tributário a terceira pessoa, vinculada ao fato gerador da respectiva obrigação, excluindo a 
+responsabilidade do contribuinte ou atribuindo-a a este em caráter supletivo do cumprimento total ou parcial da 
+referida obrigação.” 
+ 
+Bloco 2 
+ 
+* Finalidades do direito tributário: 
+(i) Ensejar arrecadação ao Estado (teoria da interpretação econômica) – Possibilitando a formação de receita 
+pelos entes federados. 
+Sem receita, não há condição de os entes federados cobrirem as inúmeras políticas públicas previstas na CF/1988. 
+ 
+(ii) Proteção ao contribuinte – Limitações constitucionais ao poder de tributar. 
+Exemplo: o princípio da legalidade tributária. 
+ 
+- Sacha Calmon: O Direito Tributário centra-se na relação jurídica e não na atividade estatal de obtenção de 
+receitas.  Logo, não é Direito do Estado, mas relação jurídica entre sujeitos de direito, permeada pelo princípio da 
+legalidade tributária. 
+ 
+- Benjamim Franklin: “neste mundo nada está garantido, senão a morte e os impostos”; 
+ 
+- John Marshall: “o poder de tributar envolve o pode de destruir”. 
+ 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+SISTEMA CONSTITUCIONAL TRIBUTÁRIO (arts. 145/162, CF) 
+✔ Trata-se do Sistema Tributário Nacional  
+ 
+(i) Conceito: conjunto de normas (princípios e regras) que regula a tributação (ação estatal de exigir tributos).  
+ 
+✔ Os princípios têm baixa densidade normativa (ex.: moralidade administrativa). 
+✔ A regra tem alta densidade (ex.: maioridade penal). 
+✔ A CF/88 não cria tributos, ela apenas estabelece normas jurídicas relacionadas à criação dos tributos, que 
+são instituídos por meio de lei.  
+ 
+(ii) CF na área tributária (“a Constituição não criou tributo”): 
+1- Discriminou competências tributárias; 
+2- Classificou os tributos em espécies e subespécies; 
+3- Traçou a regra-matriz das várias espécies e subespécies tributárias; 
+4- Apontou as limitações ao “poder de tributar” (“Estatuto do Contribuinte”); 
+5- Delimitou a repartição de receitas tributárias (arts. 157/162, CF).  
+ 
+Como a CF/88 não cria tributos, ela apenas discrimina as competências tributárias e relaciona quais são os tributos 
+de cada um dos entes federados, que devem ser criados por meio de lei (do ente competente) em razão princípio 
+da legalidade tributária. 
+ 
+ 
+SISTEMA TRIBUTÁRIO NACIONAL 
+e 
+EMENDA CONSTITUCIONAL Nº 132, de 20 de dezembro de 2023 
+(Altera o Sistema Tributário Nacional) 
+ 
+EMENDA CONSTITUCIONAL Nº 132, de 20 de dezembro de 2023 
+No final de 2023, o Sistema Tributário Nacional passou por uma grande reforma. 
+ 
+1. Objetivos principais: 
+(i) Unificar impostos sobre o consumo: 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+ – ICMS, ISS, IPI (redução ante o art. 126, III, do ADCT), PIS e COFINS – por meio da CBS (federal – cobrança 
+definitivamente em 2027 – art. 195, V, CF c/c art. 126, I, “a”, do ADCT) e do IBS (competência compartilhada 
+estadual/distrital/municipal – cobrança definitivamente em 2033 – art. 156-A, CF c/c art. 129 do ADCT. 
+ 
+✔ A CBS tem natureza federal e tem previsão no art. 195, V, CF. Sua cobrança definitiva tem previsão para 
+2027.  
+✔ Essa cobrança é regulada pelo art. 126, I, “a”, do ADCT. 
+ 
+✔ O IBS será de competência compartilhada entre estados, DF e municípios. A previsão é que sua cobrança 
+definitiva ocorrerá em 2033.  
+✔ Previsão: art. 156-A, CF c/c art. 129 do ADCT. 
+ 
+ 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+● Atenção: Aprovação da LC nº 214/25, publicada em 17/01/2025: Institui o Imposto sobre Bens e Serviços 
+(IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS); cria o Comitê Gestor do 
+IBS e altera a legislação tributária. 
+● A lei possui 544 artigos. 
+ 
+Bloco 3 
+(ii) Eliminar a guerra fiscal - instituição do IBS no destino (Estado/Município consumidor da mercadoria); 
+A guerra fiscal ocorre por meio de normas tributárias que ensejam um abalo ao pacto federativo. 
+Exemplo: se um estado concede unilateralmente uma isenção de ICMS para indústrias, isso pode gerar um 
+desequilíbrio, pois estas tendem a se mudar para o local menos oneroso. 
+ 
+(iii) Atribuir maior transparência à tributação. 
+Com a reforma de 2023, o Sistema Tributário Nacional é aplicado de modo mais fácil, mais inteligível. 
+Exemplo: de 1988 a 2023, o Brasil tinha mais de 460 mil normas tributárias. 
+ 
+Questão de concurso: 
+(2024/FGV/Câmara dos Deputados/Analista Legislativo/Consultoria - Consultor Legislativo - Área III - Reaplicação)  
+O projeto de reforma tributária sobre o consumo sofreu diversas alterações durante o trâmite no Congresso 
+Nacional.  Em relação às premissas originais do projeto de reforma tributária, avalie se as afirmativas a seguir são 
+verdadeiras (V) ou falsas (F). 
+( ) O projeto original de reforma tributária previa a criação de um Imposto sobre Bens e Serviços (IBS), não 
+cumulativo, de caráter nacional, e com base ampla de incidência. 
+( ) Com o objetivo de alinhar a tributação sobre o consumo no Brasil ao padrão internacional, o projeto original 
+da reforma estabelecia a tributação das operações no destino. 
+( ) A proposta original de reforma tributária sobre o consumo tinha como objetivo substituir os atuais tributos por 
+um único imposto, razão pela qual não havia previsão para a criação de impostos seletivos. 
+As afirmativas são, respectivamente 
+A) V – V – F. 
+B) V – F – F. 
+C) F – V – F. 
+D) F – F – V.  
+E) V – V – V. 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+GABARITO: A. 
+ 
+2. Novos princípios tributários explícitos: 
+ 
+Art. 145, § 3º, CF. O Sistema Tributário Nacional deve observar os princípios da simplicidade, da transparência, da 
+justiça tributária, da cooperação e da defesa do meio ambiente. 
+ 
+✔ Estes princípios agora estão expressos na CF. 
+ 
+- Simplicidade: o sistema tributário deve ser mais claro e de acessível aplicação(inteligível); 
+- Transparência: busca-se uma maior previsibilidade do sistema tributário, credibilidade ao planejamento 
+tributário dos contribuintes – art. 150, § 5º, art. 156-A, § 1º, XIII, CF; 
+- Justiça tributária: maior equidade na tributação (justiça tributária) – os impostos devem ser exigidos na medida 
+da capacidade do contribuinte. 
+- Cooperação: relação de colaboração fisco-contribuinte.  
+- Defesa do meio ambiente: proteção à vida sustentável e à defesa desse direito fundamental de terceira 
+dimensão/geração - ex.: arts. 153, VIII (IS), 225, § 1º, VIII (medida de indução tributária pelo Estado – 
+biocombustíveis e hidrogênio), art. 43, § 4º, CF (concessão de incentivos regionais sob critérios de sustentabilidade 
+ambiental e redução das emissões de carbono). 
+✔ O direito de terceira dimensão/geração se refere à solidariedade. 
+ 
+CF, 225, § 1º, VIII: “Todos têm direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo 
+e essencial à sadia qualidade de vida, impondo-se ao Poder Público e à coletividade o dever de defendê-lo e 
+preservá- lo para as presentes e futuras gerações. 
+§ 1º Para assegurar a efetividade desse direito, incumbe ao Poder Público: 
+(...) 
+VIII - manter regime fiscal favorecido para os biocombustíveis e para o hidrogênio de baixa emissão de carbono, 
+na forma de lei complementar, a fim de assegurar-lhes tributação inferior à incidente sobre os combustíveis 
+fósseis, capaz de garantir diferencial competitivo em relação a estes, especialmente em relação às contribuições 
+de que tratam o art. 195, I, "b", IV e V, e o art. 239 e aos impostos a que se referem os arts. 155, II, e 156-
+A.        (Redação dada pela Emenda Constitucional nº 132, de 2023)” 
+ 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+ CF, art. 43, § 4º: “Para efeitos administrativos, a União poderá articular sua ação em um mesmo complexo 
+geoeconômico e social, visando a seu desenvolvimento e à redução das desigualdades regionais. 
+(...) 
+§ 4º Sempre que possível, a concessão dos incentivos regionais a que se refere o § 2º, III, considerará critérios de 
+sustentabilidade ambiental e redução das emissões de carbono.    (Incluído pela Emenda Constitucional nº 132, 
+de 2023)” 
+ 
+Questão de concurso: 
+(2024/FGV/Prefeitura de Cuiabá – MT/Auditor Fiscal Tributário da Receita Municipal - Gestão Tributária) A 
+reforma tributária introduziu novos princípios no Sistema Tributário Nacional, refletindo uma evolução na relação 
+entre o Estado e os contribuintes e marcando a transição de um sistema centralizado para um modelo mais 
+democrático. Com base nesse contexto, assinale a opção que apresenta alguns dos princípios adicionados à 
+Constituição Federal de 1988 pela reforma tributária. 
+A) Princípios da simplicidade, da transparência, da justiça tributária, da cooperação e da defesa do meio ambiente. 
+B) Princípios da unidade, da boa-fé, da clareza, da regionalização e do desenvolvimento sustentável. 
+C) Princípios da transparência, do desenvolvimento sustentável, da participação pública e da publicidade. 
+D) Princípios da boa-fé, da justiça tributária, e da publicidade e do equilíbrio tributário. 
+E) Princípios da justiça tributária, da cooperação, do desenvolvimento sustentável e da regionalização. 
+GABARITO: A. 
+ 
+3. Atenuação da regressividade fiscal: 
+ 
+Art. 145, § 4º, CF. As alterações na legislação tributária buscarão atenuar efeitos regressivos. 
+ 
+ 
+Bloco 4 
+O 145, § 4º, CF busca atenuara regressividade fiscal. 
+ 
+- Na regressividade, quanto menor a renda da pessoa, proporcionalmente, maior será o tributo pago em relação 
+a pessoa com maior renda; 
+ 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+Exemplo: se um celular tem 18% de tributação, tanto faz um pobre ou um rico comprarem o mesmo aparelho, 
+pois ambos pagarão a mesma quantidade de imposto. 
+ 
+- Vide, por exemplo, a possibilidade do cashback (parte do imposto pago é devolvida para pessoas físicas 
+integrantes de famílias de baixa renda; mecanismo também de combate à evasão fiscal ante a solicitação de nota 
+fiscal) no IBS -  art. 156-A, § 5º, inciso VIII e § 13, da CF. Vide, ainda, arts. 112 a 124 da Lei Complementar nº 
+214/2025. 
+ 
+✔ O cashback exige a regulamentação em lei complementar federal. 
+✔ Em janeiro/2025, houve a concretização da reforma tributária por meio da LC 214/2025. 
+✔ O professor afirma que não há devolução automática e não há prazo para o cashback ocorrer. 
+ 
+COMPETÊNCIA TRIBUTÁRIA 
+ 
+(i) Conceito: é a aptidão para criar, em abstrato, tributos. Essa aptidão pertence apenas aos entes federados (U, 
+E, DF e M).  
+Lembrando que a CF não cria tributos. 
+ 
+(ii) Criação dos tributos (sempre por lei – art. 150, I, CF):  
+- No Brasil, a criação de tributos é em regra realizada por meio de lei ordinária, existindo quatro exceções 
+relacionadas a tributos federais. 
+Obs.: essas exceções são trazidas por LC federal. 
+ 
+▪ Lei Ordinária (regra);  
+ 
+▪ Lei Complementar (exceção) - 7 hipóteses: 
+ 
+ 
+ 
+- Art. 148, CF (Empréstimos Compulsórios); 
+ 
+ 
+ 
+- Art.153, VII, CF (Imposto sobre Grandes Fortunas) – Nunca existiu. 
+ 
+ 
+ 
+- Art. 153, VIII, CF (Imposto Seletivo); EC 132/2023 
+ 
+ 
+ 
+- Art.154, I, CF (Impostos Residuais da União) – A união tem impostos 
+relacionados no art. 153 da CF (8 incisos) e mais duas competências no art. 154 da Cf. 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+ 
+ 
+- Art. 156-A, CF (IBS); EC 132/2023 – Embora seja imposto de competência 
+compartilhada, ele tem feição nacional. 
+ 
+ 
+ 
+- Art. 195, V, CF (CBS); EC 132/2023 
+ 
+ 
+ 
+- Art. 195, § 4º, CF (Contribuições de seguridade social residuais).  
+ 
+Art. 124, parágrafo único, do ADCT. A contribuição prevista no art. 195, V, será instituída pela mesma lei 
+complementar de que trata o art. 156-A, ambos da Constituição Federal. 
+ 
+IBS: possibilidade de alíquotas próprias por lei específica estadual, distrital ou municipal - art. 156-A, § 1º, V, CF). 
+ 
+ATENÇÃO: apenas a União possui competência para tributos (impostos e contribuições) residuais. 
+A competência tributária residual é apenas da União (lei complementar federal), seja pelos impostos residuais 
+(art. 154, I, CF), seja pelo art. 195, §4º da CF. 
+ 
+✔ Para a criação de Contribuições de seguridade social, com base no art. 195 (incisos) da CF, basta lei 
+ordinária. Entretanto, para a criação de residuais, é necessária lei complementar. 
+ 
+Em suma: No Brasil, em regra, os tributos são criados por lei ordinária. Excepcionalmente, são criados por lei 
+complementar (Empréstimos Compulsórios; IGF; Imposto Seletivo; Impostos Residuais da União; IBS; CBS; 
+Contribuições de seguridade social residuais). 
+ 
+- Há hierarquia entre Lei Complementar e Lei Ordinária? Não. 
+A lei complementar possui quórum de aprovação de maioria absoluta, enquanto a lei ordinária possui quórum de 
+aprovação de maioria de votos, nos termos do art. 47 da CRFB/88.  
+ 
+CF/88, art. 47. “Salvo disposição constitucional em contrário, as deliberações de cada Casa e de suas Comissões 
+serão tomadas por maioria dos votos, presente a maioria absoluta de seus membros.” 
+ 
+A questão foi analisada pelo STF quando uma lei ordinária (Lei 9.430/96) revogou a isenção prevista no art. 6º, II 
+da LC 70/91 (lei que cria a COFINS).  
+ 
+ 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+Bloco 5 
+ 
+STF, RE-377457: inexistência de hierarquia constitucional entre lei complementar e lei ordinária, espécies 
+normativas formalmente distintas exclusivamente tendo em vista a matéria eventualmente reservada à primeira 
+pela própria CF.  (...) Com base nisso, afirmou-se que o conflito aparente entre o art. 56 da Lei 9.430/96 e o art. 
+6º, II, da LC 70/91 não se resolve por critérios hierárquicos, mas, sim, constitucionais quanto à materialidade 
+própria a cada uma dessas espécies normativas. No ponto, ressaltou-se que o art. 56 da Lei 9.430/96 é dispositivo 
+legitimamente veiculado por legislação ordinária (CF, art. 146, III, b, a contrario sensu, e art. 150, § 6º) que 
+importou na revogação de dispositivo inserto em norma materialmente ordinária (LC 70/91, art. 6º, II). 
+ 
+✔ De acordo com o STF, a regularização da isenção pelo art. 56 da Lei 9.430/96 em relação ao art. 6º, II, da 
+LC 70/91 é compatível com o texto constitucional. 
+✔ A criação da COFINS por meio de LC foi uma opção do legislador, uma vez que o art. 195, caput, da CRFB/88 
+não menciona expressamente a necessidade de LC.  
+ 
+- O Executivo não possui competência privativa para o início do processo legislativo tributário: 
+O STF entende que a CRFB/88 não prevê competência privativa do Chefe do Poder Executivo para a apresentação 
+de projeto de lei tributária, uma vez que a Constituição Federal estabelece a competência privativa do Presidente 
+da República apenas em relação aos territórios. Assim, a apresentação de projeto de lei tributária possui 
+competência concorrente do Chefe do Poder Executivo e dos membros do Parlamento (Deputados e Senadores). 
+ 
+STF: A norma não reserva à iniciativa privativa do Presidente da República toda e qualquer lei que cuide de 
+tributos, senão apenas a matéria tributária dos Territórios. 
+[ARE 743.480 RG, voto do rel. min. Gilmar Mendes, j. 10-10-2013, P, DJE de 20-11-2013, Tema 682.]. 
+ 
+STF: A Constituição de 1988 admite a iniciativa parlamentar na instauração do processo legislativo em tema de 
+direito tributário. A iniciativa reservada, por constituir matéria de direito estrito, não se presume e nem comporta 
+interpretação ampliativa, na medida em que, por implicar limitação ao poder de instauração do processo 
+legislativo, deve necessariamente derivar de norma constitucional explícita e inequívoca. O ato de legislar sobre 
+direito tributário, ainda que para conceder benefícios jurídicos de ordem fiscal, não se equipara, especialmente 
+para os fins de instauração do respectivo processo legislativo, ao ato de legislar sobre o orçamento do Estado. 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+[ADI 724 MC, rel. min. Celso de Mello, j. 7-5-1992, P, DJ de 27-4-2001.] = RE 590.697 ED, rel. min. Ricardo 
+Lewandowski, j. 23-8-2011, 2ª T, DJE de 6-9-2011. 
+ 
+(iii) Competência para legislar sobre direito tributário (“legislar sobre tributo já instituído”): 
+O Direito Tributário é matéria de competência legislativa concorrente entre a União, os estados e DF. 
+ 
+● A competência suplementar dos Municípios está prevista no art. 30 da CRFB/88. Assim, os Municípios não 
+possuem competência legislativa concorrente em matéria tributária como os demais entes. 
+ 
+CF, art. 24, I. “Compete à União, aos Estados e ao Distrito Federal legislar concorrentemente sobre: 
+I - direito tributário, financeiro, penitenciário, econômico e urbanístico;” 
+ 
+(iv) Competência tributária para impostos – CF 88:  
+ 
+1) Federais (arts. 153 e 154, CF): II, IE, IR, IPI (alteração em 2027 – art. 126, III, ADCT), IOF (exclusão do seguro em 
+2027 – art. 3º, EC 132/23), ITR, IGF, IS, Impostos Residuais e Impostos Extraordinários; 
+ 
+2) Estaduais e distritais (art. 155, CF): ITCMD, ICMS e IPVA; 
+ 
+3) Municipais e distritais (art. 156 c/c o art. 147, parte final, CF): IPTU, ITBI e ISS. 
+ 
+4) Imposto de competência compartilhada entre Estados, Distrito Federal e Municípios: IBS (art. 156-A, CF). 
+Neste caso, a União não faz parte dessa competência compartilhada. 
+ 
+O professor destaca que, para memorizar os impostos de competência de cada ente, o aluno pode focar nos 
+municipais (3 – IPTU, ITBI, ISS) e estaduais (3 – ICMS, IPVA e ITCMD). O restante será de impostos federais. 
+ 
+- Distrito Federal: possui competência cumulativa ou múltipla para os impostos municipais e estaduais (art. 147, 
+parte final e art. 155, ambos da CF). 
+ 
+CRFB/88, art. 155. “Compete aos Estados e ao Distrito Federal instituir impostos sobre:  
+I - transmissão causa mortis e doação, de quaisquer bens ou direitos;        
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+II - operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e 
+intermunicipal e de comunicação, ainda que as operações e as prestações se iniciem no exterior;    
+III - propriedade de veículos automotores” 
+ 
+CRFB/88, art. 147. “Competem à União, em Território Federal, os impostos estaduais e, se o Território não for 
+dividido em Municípios, cumulativamente, os impostos municipais; ao Distrito Federal cabem os impostos 
+municipais.” 
+ 
+O professor afirma que o IPI não acabará a partir da reforma tributária nem com a LC de 2025. 
+ 
+*Art. 126, ADCT. A partir de 2027: 
+I - serão cobrados: 
+a) a contribuição prevista no art. 195, V, da Constituição Federal; 
+b) o imposto previsto no art. 153, VIII, da Constituição Federal; 
+II - serão extintas as contribuições previstas no art. 195, I, "b", e IV, e a contribuição para o Programa de Integração 
+Social de que trata o art. 239, todos da Constituição Federal, desde que instituída a contribuição referida na alínea 
+"a" do inciso I; 
+III - o imposto previsto no art. 153, IV, da Constituição Federal: 
+a) terá suas alíquotas reduzidas a zero, exceto em relação aos produtos que tenham industrialização incentivada 
+na Zona Franca de Manaus, conforme critérios estabelecidos em lei complementar; e 
+b) não incidirá de forma cumulativa com o imposto previsto no art. 153, VIII, da Constituição Federal." 
+ 
+Art. 3º, EC nº 132/23. A Constituição Federal passa a vigorar com as seguintes alterações:       
+(...) "Art. 153. (...) 
+(...) V - operações de crédito e câmbio ou relativas a títulos ou valores mobiliários; 
+ 
+Art. 23, EC nº 132/23. Esta Emenda Constitucional entra em vigor: 
+I - em 2027, em relação aos arts. 3º e 11; 
+ 
+A partir de 2027, haverá uma redução do IOF, pois o seguro (que atualmente aparece como base econômica para 
+o IOF) migrará para o IBS. 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+✔ - operações de seguro sujeitar-se-ão, a partir de 2027, à tributação por IBS sob regime específico (art. 
+156-A, § 6º, II, da CF c/c art. 10, I, “a”, EC 132/2023). 
+ 
+A partir de 2027, a União poderá instituir, por meio de lei complementar federal, o imposto seletivo ou “imposto 
+do pecado”. 
+ 
+Art. 153, CF. Compete à União instituir impostos sobre: 
+(...) VIII - produção, extração, comercialização ou importação de bens e serviços prejudiciais à saúde ou ao meio 
+ambiente, nos termos de lei complementar.  
+ 
+ 
+- “imposto seletivo” ou “imposto do pecado”: 
+- Cobrança possível a partir de 2027 – art. 126, I, “b”, ADCT. 
+- O IS terá caráter regulatório e extrafiscal, incidência monofásica e instituição por lei complementar. 
+ 
+No art. 154 da CF, há mais dois impostos de competência da União. 
+ 
+CF, art. 154: “A União poderá instituir: 
+I - mediante lei complementar, impostos não previstos no artigo anterior, desde que sejam não-cumulativos e não 
+tenham fato gerador ou base de cálculo próprios dos discriminados nesta Constituição; (impostos residuais ou 
+inominados) 
+II - na iminência ou no caso de guerra externa, impostos extraordinários, compreendidos ou não em sua 
+competência tributária, os quais serão suprimidos, gradativamente, cessadas as causas de sua criação” (impostos 
+extraordinários) 
+ 
+Questões de concurso: 
+(2024/CESPE / CEBRASPE/Prefeitura de Cachoeiro de Itapemirim - ES – Procurador) A respeito do Sistema 
+Tributário Nacional e da reforma tributária, implementada por meio da Emenda Constitucional nº 132/2023, 
+julgue o item seguinte. 
+Com a reforma tributária, foi prevista para os municípios uma nova competência tributária, que corresponde à 
+instituição da contribuição sobre bens e serviços. 
+(   ) Certo 
+ 
+(   ) Errado 
+GABARITO: ERRADO 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+(2025/IGEDUC/Prefeitura de Calumbi - PE - Fiscal de Tributos) A Constituição Federal delineou as espécies de 
+impostos existentes bem como o ente competente para instituir o referido tributo, se a União, o Estado, o Distrito 
+Federal e os Municípios. Sobre esse tema, é correto afirmar que o imposto sobre a propriedade territorial rural é 
+de competência: 
+A) Dos Municípios. 
+B) Da União. 
+C) Dos Municípios e do Distrito Federal. 
+D) Dos Estados. 
+GABARITO: B 
+ 
+ 
+ 
+ 

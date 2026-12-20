@@ -1,0 +1,569 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+BARNEY BICHARA 
+DIREITO ADMINISTRATIVO 
+AULA 3 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário: 
+• 
+REGIME JURÍDICO ADMINISTRATIVO  
+• 
+PRINCÍPIOS DO DIREITO ADMINISTRATIVO NA DOUTRINA  
+• 
+PRINCÍPIOS EM ESPÉCIE  
+Legalidade 
+Supremacia do interesse público 
+Impessoalidade  
+Presunção de legitimidade ou veracidade 
+Especialidade 
+Controle ou tutela  
+Autotutela  
+Hierarquia  
+ 
+Tema: REGIME JURÍDICO ADMINISTRATIVO  
+ 
+Bloco 1 
+Dentro deste tema, estudaremos os princípios da Administração. Entretanto, o professor destaca que essa 
+matéria é perigosa, pois, neste curso, estudamos princípios de modo objetivo e condensado, mas os concursos 
+cobram interpretações e não conceitos. 
+ 
+✓ Assim sendo, o aluno não deve subestimar esse tema e deve ter uma doutrina de apoio. 
+✓ O professor sugere que o aluno leia os capítulos 1 e 2 da obra de Celso Antônio. 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+ 
+1. REGIMES JURÍDICOS DA ADMINISTRAÇÃO 
+A expressão “regimes jurídicos da administração” é ampla e é utilizada para se referir tanto ao regime jurídico 
+de direito público, quanto ao regime jurídico de direito privado a que a Administração pode se submeter (no 
+exercício de suas atividades). 
+ 
+➢ Regime jurídico são normas aplicáveis à espécie. 
+ 
+ 
+ 
+✓ Ora a Administração Pública atua segundo regras de direito público.  
+✓ Ora a Administração Pública atua segundo o regime jurídico de direito privado.  
+ 
+O professor destaca que isso é importante, principalmente para entender a matéria “descentralização”, pois 
+o Estado pode descentralizar o exercício da atividade administrativa segundo normas de direito privado ou de 
+direito público. 
+ 
+Observação 1 
+Quem define o regime jurídico da Administração? 
+É a norma quem faz essa definição.  
+Há casos em que a definição do regime jurídico é constitucional. Exemplo: exploração da atividade 
+econômica pelo Estado (art. 173 da CF). 
+Em outros casos, é a lei que determina o regime jurídico de atuação da Administração Pública.  
+Exemplo: Se o Estado institui uma fundação pública por lei e define que a personalidade jurídica desta 
+fundação é de direito público, ela se sujeitará aos princípios e regras do direito público. Por outro lado, se 
+ele define que o regime jurídico é de direito privado, ela seguirá as normas de direito privado. 
+ 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+A natureza da atividade também define o regime jurídico da Administração. 
+Se a natureza da atividade for econômica ou se ela pode ser executada sem prerrogativas públicas, a 
+Administração pode atuar seguindo o regime de direito privado. 
+Exemplo: o serviço público pode ser oferecido sem prerrogativas públicas. 
+ 
+Se a atividade, para ser executada, precisa de poderes e prerrogativas públicas, o regime deve ser de direito 
+público. 
+Exemplo: poder de polícia. 
+ 
+Observação 2 
+Quando o Estado for explorar atividade econômica, ele fará por meio de empresas públicas, sociedades de 
+economia mista e de suas subsidiárias. 
+ 
+✓ Obs.: mesmo nos casos em que o Estado atua sob normas de direito privado, haverá a incidência de 
+normas de direito público que modificam parcialmente o regime jurídico de direito privado (regime 
+jurídico predominantemente de direito privado). 
+Em suma: Quando a Administração atua sob normas de direito privado, o regime jurídico é híbrido, 
+pois o sujeito é a Administração (que se submete ao art. 37 da CF/1988).  
+ 
+Bloco 2 
+2. REGIME JURÍDICO ADMINISTRATIVO 
+ 
+A expressão “regime jurídico administrativo” foi criada para se referir a um conjunto de princípios e regras 
+que dá identidade ao direito administrativo, diferenciando-o de outros ramos do direito. 
+ 
+Essa matéria é importante por conta da competência legislativa. Apenas a União tem competência para legislar 
+sobre o Direito civil, mas a competência para legislar sobre o D. Administrativo é da União, dos estados, do DF 
+e dos municípios. 
+Obs.: a desapropriação, segundo a CF, é matéria que apenas a União pode legislar. Assim sendo, não importa 
+se se trata de matéria do Direito civil ou do D. Administrativo. 
+ 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+Tal conjunto de princípios e regras possui dois pilares (“pedras de toque” do regime jurídico administrativo – 
+Celso Antônio Bandeira de Mello): 
+(i) Princípio da Supremacia do Interesse Público; 
+(ii) Princípio da Indisponibilidade do Interesse Público.  
+ 
+ 
+ 
+Segundo o autor, todo o ordenamento jurídico administrativo é calcado nesses dois princípios. 
+ 
+✓ O princípio da supremacia do interesse público se traduz em poderes e prerrogativas conferidas à 
+Administração Pública. Trata-se de princípio geral do D. Público. 
+Celso Antônio Bandeira de Mello informa que quem quer os fins oferece os meios. A ordem jurídica 
+impôs à Administração a função de proteger o bem comum e de garantir a supremacia do interesse 
+público.  
+ 
+✓ Já o princípio da indisponibilidade do interesse público se traduz em limitações impostas à 
+Administração. 
+Administrar é a atividade de quem não é dono e não possui a livre disposição sobre a coisa.  
+A relação de administrar não dá àquele que administra o poder de dispor, mas apenas o poder de 
+gerir. 
+Por esse motivo, a Administração é sujeita ao controle (prestar contas, dar publicidade etc.). 
+ 
+ 
+3. PRINCÍPIOS DO DIREITO ADMINISTRATIVO NA DOUTRINA 
+Princípios são ideias jurídicas abstratas. Alguns princípios estão positivados na CF; outros, na lei; outros não 
+estão positivados em lugar algum. 
+ 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+✓ Alguns princípios constitucionais se encontram no capítulo da Administração Pública. Outros estão no 
+art. 5º (Direitos e Garantias Fundamentais). Todos eles compõem o regime jurídico administrativo. 
+ 
+Este tema não é uniforme na doutrina (indicação, abordagem e denominação). É possível encontrar diferentes 
+nomes para os mesmos princípios, diferentes abordagens e diferentes indicações, pois cada doutrinador faz 
+uma classificação. 
+ 
+Principais autores: 
+A. Hely Lopes Meirelles 
+B. Celso Antônio Bandeira de Mello 
+C. José dos Santos Carvalho Filho 
+D. Maria Sylvia Zanella Di Pietro 
+ 
+4. HELY LOPES MEIRELLES: princípios básicos da Administração Pública 
+A. Legalidade 
+B. Moralidade 
+C. Impessoalidade ou finalidade 
+D. Razoabilidade 
+E. Publicidade 
+F. Eficiência 
+G. Segurança Jurídica 
+H. Motivação 
+I. Ampla defesa e contraditório 
+J. Interesse público ou supremacia do interesse público 
+ 
+Atenção: 
+ 
+✓ Para Hely Lopes Meirelles, o princípio da impessoalidade é sinônimo de finalidade.  
+✓ A Lei 9.784/99  cita a finalidade nos mesmos moldes de Hely Lopes Meirelles (art. 2º, § único). 
+ 
+5. CELSO ANTÔNIO BANDEIRA DE MELLO: princípios constitucionais no Direito Administrativo Brasileiro 
+A. Princípio da supremacia do interesse público sobre o interesse privado 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+B. Princípio da legalidade 
+C. Princípio da finalidade 
+D. Princípio da razoabilidade 
+E. Princípio da proporcionalidade 
+F. Princípio da motivação 
+G. Princípio da impessoalidade 
+H. Princípio da Publicidade 
+I. Princípio do devido processo legal e ampla defesa 
+J. Princípio da moralidade administrativa 
+L. Princípio do controle judicial dos atos administrativos 
+M. Princípio da responsabilidade do Estado por atos administrativos 
+N. Princípio da boa administração (eficiência) 
+O. Princípio da segurança jurídica 
+ 
+✓ Para Celso Antônio Bandeira de Mello, finalidade não é sinônimo de impessoalidade. 
+✓ O princípio da boa administração é o princípio da eficiência. 
+ 
+6. JOSÉ DOS SANTOS CARVALHO FILHO: princípios administrativos  
+A. Princípios da legalidade 
+B. Princípios da Impessoalidade 
+C. Princípios da Moralidade 
+D. Princípios da Publicidade 
+E. Princípios da Eficiência 
+F. Princípio da supremacia do interesse público 
+G. Princípio da autotutela 
+H. Princípio da indisponibilidade 
+I. Princípio da continuidade dos serviços públicos 
+J. Princípio da segurança jurídica (proteção à confiança) 
+L. Princípio da precaução 
+M. Princípios da Razoabilidade 
+N. Princípios da Proporcionalidade 
+ 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+7. MARIA SYLVIA ZANELLA DI PIETRO: princípios da Administração Pública  
+A. Legalidade 
+B. Supremacia do interesse público 
+C. Impessoalidade 
+D. Presunção de legitimidade ou veracidade 
+E. Especialidade 
+F. Controle ou tutela 
+G. Autotutela 
+H. Hierarquia 
+I. Continuidade do serviço público 
+J. Publicidade 
+K. Moralidade administrativa 
+L. Razoabilidade e proporcionalidade 
+M. Motivação 
+N. Eficiência 
+O. Segurança Jurídica, proteção à confiança e boa-fé. 
+ 
+✓ Nenhum desses autores trazem os princípios modernos do D. Administrativo: consensualidade, 
+participação e controle. 
+ 
+Bloco 3 
+8. PRINCÍPIOS EM ESPÉCIE  
+ 
+A. Legalidade 
+Este princípio é fundamental para a Administração Pública.  
+✓ O Estado de direito consiste no império da lei. O Estado é soberano para legislar, mas, uma vez posta 
+a lei, ela é obrigatória para todos, inclusive para o Estado. 
+ 
+⮚ A legalidade pode ser decomposta em dois aspectos: 
+ 
+a.1. Supremacia da lei – vinculação negativa – Este princípio traduz a ideia de que a lei é um ato jurídico 
+superior aos demais atos jurídicos.  
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+✓ A lei é um ato estatal superior, porque todos se sujeitam a ela. 
+✓ O ato administrativo não pode contrariar a lei. 
+ 
+a.2. Reserva da lei – vinculação positiva – A atuação administrativa depende de previsão legal, ou seja, a 
+Administração Pública só faz o que a lei determina. 
+✓ A reserva de lei somente existe para a Administração. O particular somente não pode fazer o que a lei 
+proíbe. 
+ 
+ 
+⮚ Legalidade administrativa X Legalidade constitucional. 
+A Administração Pública, quando atua, submete-se tanto à supremacia da lei quanto à reserva de lei, pois há 
+uma legalidade administrativa (art. 37, caput, CF) e há uma legalidade constitucional (art. 5º, II, CF). 
+● A legalidade administrativa sob o aspecto da supremacia da lei alcança particulares e Administração 
+Pública.  No caso da Administração, esta não pode agir de forma contrária à lei. 
+● No direito privado, está presente a autonomia da vontade. No direito administrativo, a vontade é 
+substituída pela função pública (o agente público não tem vontade, mas tem função). 
+ 
+Em suma: A Administração Pública deve agir diante de previsão legal e submetendo-se a ela. Para entender 
+isso, basta lembrar do conceito de ato administrativo: declaração de vontade do Estado (ou de quem lhe faça 
+as vezes), inferior à lei, e para cumprir a lei, regida pelo direito público e sujeita à apreciação judicial. 
+ 
+Princípio da juridicidade (legalidade em sentido amplo).  
+O princípio da juridicidade (ou legalidade em sentido amplo) se baseia no fato de que não basta atuar 
+conforme a lei, mas é necessário atuar conforme  o direito - todos os princípios que compõem o ordenamento 
+jurídico administrativo (ideia de bloco de constitucionalidade). 
+Exemplo: art. 54 da Lei 9784/99 – “O direito da Administração de anular os atos administrativos de que 
+decorram efeitos favoráveis para os destinatários decai em cinco anos, contados da data em que foram 
+praticados, salvo comprovada má-fé.” 
+ 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+Por vezes, o ato ilegal viola a CF. Exemplo disso é o caso das serventias/cartórios que são ocupados por pessoas 
+que não foram aprovadas em concurso público, mas que estão nessa situação por ocasião de uma lei de 1989 
+(além de estarem de boa-fé). Entretanto, o professor destaca que esse ato pode ser anulado, mesmo depois 
+de mais de 30 anos. 
+✓ Ato que viola diretamente a CF não prescreve e nem decai. A prescrição e a decadência são oriundas 
+de lei ordinária e esta não pode consolidar um ato que viole diretamente a CF. 
+✓ A legalidade não pode se restringir à observância da lei.  
+✓ O princípio da juridicidade é também chamado de legalidade em sentido amplo. 
+ 
+Art. 2º da LEI 9.784/1.999 
+✔ Obs.: Embora essa lei seja federal, ela se aplica subsidiariamente aos demais entes federativos. 
+ 
+Lei 9.784/1.999, art. 2º, I: “A Administração Pública obedecerá, dentre outros, aos princípios da legalidade, 
+finalidade, motivação, razoabilidade, proporcionalidade, moralidade, ampla defesa, contraditório, segurança 
+jurídica, interesse público e eficiência. 
+Parágrafo único. Nos processos administrativos serão observados, entre outros, os critérios de: 
+I - atuação conforme a lei e o Direito; (...)” 
+ 
+⮚ Restrições constitucionais ao princípio da legalidade 
+Embora exista o princípio da legalidade, este sofre “deformações” em determinados contextos. Assim, há 
+situações excepcionais, previstas na Constituição Federal, que modificam a aplicação e a interpretação da 
+legalidade. São elas: 
+1. Medida Provisória; 
+2. Estado de Defesa; 
+3. Estado de Sítio. 
+ 
+B. Supremacia do interesse público 
+ 
+O princípio da supremacia do interesse público traduz uma ideia bastante simples: o interesse público é mais 
+importante do que o individual/particular. Portanto, esse princípio se traduz em poderes e prerrogativas. 
+ 
+Celso Antônio Bandeira de Mello fala que “quem quer os fins deve oferecer os meios”. 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+Esse princípio é geral e, portanto, não precisa estar disciplinado em local algum. Não depende de previsão 
+legal. 
+✓ Os poderes derivados desse princípio devem estar previstos em lei. 
+ 
+⮚ Interesse Público Primário X Interesse Público Secundário. 
+A doutrina classifica o interesse público em primário (bem-comum que satisfaz a coletividade de modo geral) 
+e secundário (interesse do Estado enquanto pessoa jurídica – interesse estatal). 
+ 
+✓ O interesse público secundário deve ser meio para a obtenção do interesse primário (bem comum). 
+ 
+Obs.: O interesse público secundário só é legítimo se coincidir com o interesse público primário. 
+✓ É ilegítimo transformar o interesse secundário em finalidade do Estado. 
+ 
+Reflexões sobre o princípio da supremacia do interesse público: 
+1. Harmonização do interesse público com os direitos fundamentais - A finalidade do estado é o bem comum 
+das pessoas e, desse modo, é preciso harmonizar a supremacia do interesse público com os direitos 
+fundamentais da pessoa. 
+ 
+2. A satisfação do interesse público passa pela satisfação dos interesses privados – O Estado existe para realizar 
+o interesse da coletividade como um todo, mas isso implica a satisfação do interesse de cada cidadão. 
+ 
+3. Não existe supremacia de um interesse sobre outro, trata-se de uma ponderação entre direitos 
+fundamentais. 
+ 
+Bloco 4 
+ 
+C. Impessoalidade  
+O princípio da impessoalidade está expresso na CF/1988 (art. 37, caput). 
+ 
+A impessoalidade pode ser decomposta em dois sentidos: 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+1. Igualdade ou Isonomia: Neste caso, o princípio da impessoalidade está intimamente ligado à isonomia. 
+Assim sendo, a Administração Pública deve tratar todas as pessoas de modo isonômico. 
+ 
+✓ A objetividade no tratamento dado pela Administração visa a assegurar o tratamento igualitário. Se 
+todos são iguais, não se deve preferir ou preterir ninguém. 
+✓ A impessoalidade viabiliza a isonomia. 
+ 
+O princípio da impessoalidade é o que Hely Lopes sempre denominou como princípio da finalidade. 
+ 
+2. Proibição de promoção pessoal do agente ou autoridade:  
+A proibição de promoção pessoal do agente está ligada à Teoria do órgão. 
+ 
+✓ A Teoria do Órgão, idealizada por Otto Gierke (Século XIX), traduz a ideia de que o Estado é pessoa 
+jurídica, dotada de personalidade jurídica. Internamente, o Estado é formado por órgãos (centros 
+especializados com atribuições), cujas atribuições são fixadas pela lei, mas executadas por agentes 
+públicos. 
+Assim, o ato do agente público é mera execução da lei e, dessa forma, o ato não é do agente e sim do 
+órgão. O agente público não pode fazer o que quiser, devendo se ater a exercer as funções do órgão.  
+Os atos são executados pelos agentes públicos, mas devem ser imputados ao órgão (Princípio da 
+imputação volitiva). 
+Desse modo, o agente público não pode se promover às custas da Administração Pública, ou seja, o 
+ato do agente deve ser impessoal, já que o ato é imputado ao órgão (que integra o Estado). 
+✓ O ato do agente público é impessoal. 
+ 
+CF, art. 37, §1º: “A publicidade dos atos, programas, obras, serviços e campanhas dos órgãos públicos deverá 
+ter caráter educativo, informativo ou de orientação social, dela não podendo constar nomes, símbolos ou 
+imagens que caracterizem promoção pessoal de autoridades ou servidores públicos”.  
+ 
+A proibição de promoção pessoal do agente ou autoridade se encontra no art. 37, §1º da CF/1988, o qual 
+afirma que “a publicidade dos atos, programas, obras, serviços e campanhas dos órgãos públicos deverá ter 
+caráter educativo, informativo ou de orientação social, dela não podendo constar nomes, símbolos ou imagens 
+que caracterizem promoção pessoal de autoridades ou servidores públicos”. 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+✓ Do mesmo modo que o agente não pode se promover às custas da Administração Pública, ele também 
+não pode ser responsabilizado civilmente pelos danos causados (art. 37, §6º, CF – responsabilidade 
+objetiva). 
+ 
+ 
+CF, art. 37, § 1º A publicidade dos atos, programas, obras, serviços e campanhas dos órgãos públicos deverá 
+ter caráter educativo, informativo ou de orientação social, dela não podendo constar nomes, símbolos ou 
+imagens que caracterizem promoção pessoal de autoridades ou servidores públicos. 
+ 
+CF, art. 37, § 6º: “As pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos 
+responderão pelos danos que seus agentes, nessa qualidade, causarem a terceiros, assegurado o direito de 
+regresso contra o responsável nos casos de dolo ou culpa.” 
+ 
+A Administração Pública obedecerá, dentre outros, aos princípios da legalidade, finalidade, motivação, 
+razoabilidade, proporcionalidade, moralidade, ampla defesa, contraditório, segurança jurídica, interesse 
+público e eficiência. 
+ 
+Lei 9.784/1.999, art. 2º, § único, III: 
+“Parágrafo único. Nos processos administrativos serão observados, entre outros, os critérios de: 
+(...) 
+III - objetividade no atendimento do interesse público, vedada a promoção pessoal de agentes ou 
+autoridades;” 
+ 
+✓ A Lei 9.784/1.999 conceitua impessoalidade no art. 2º, §único, III. 
+ 
+D. Presunção de legitimidade ou veracidade  
+A presunção de legitimidade e veracidade é apontada por Maria Sylvia Zanella Di Pietro como princípio. 
+A doutrina tradicional estabelece a presunção de legitimidade e veracidade como um pressuposto para 
+interpretar o direito administrativo. 
+✓ Este princípio traduz a ideia de que os atos da Administração gozam de fé pública. 
+✓ Trata-se de presunção relativa, ou seja, cabe prova em contrário. 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+E. Especialidade 
+Trata-se de princípio apresentado por Maria Sylvia Zanella Di Pietro. 
+O princípio da especialidade se aplica às pessoas jurídicas da administração pública indireta. Cada uma dessas 
+entidades somente pode agir dentro de seu âmbito de atuação. 
+✓ Cada pessoa jurídica da Administração Pública indireta criada pelo Estado é independente e só pode 
+atuar dentro da área definida em sua lei de criação. Trata-se da capacidade administrativa específica. 
+ 
+Lei 6.404/1976, art. 237: “A companhia de economia mista somente poderá explorar os empreendimentos ou 
+exercer as atividades previstas na lei que autorizou a sua constituição.” 
+ 
+F. Controle ou tutela 
+Este princípio também é específico da administração pública indireta. 
+ 
+Tal princípio traduz a ideia de controle que o Estado, por meio da administração pública direta, exerce sobre 
+administração indireta. 
+✓ O Estado, através dos órgãos de adm. direta, controla a adm. indireta. 
+✓ Não há hierarquia entre o Estado e as pessoas jurídicas da administração indireta, mas apenas 
+controle. 
+✓ As pessoas jurídicas da administração indireta não estão subordinadas ao Estado, mas sim vinculadas. 
+✓ Não existe autotutela entre o Estado e as pessoas jurídicas da administração indireta, mas existe 
+tutela. 
+ 
+Art. 4º, II, parágrafo único do DL 200/196: “Parágrafo único. As entidades compreendidas na Administração 
+Indireta vinculam-se ao Ministério em cuja área de competência estiver enquadrada sua principal atividade.” 
+ 
+Exemplo 1: a União criou o Ibama (autarquia), cuja atribuição precípua é exercer poder de polícia sobre o meio 
+ambiente. O Ministério do Meio Ambiente exerce controle sobre o Ibama. 
+ 
+Exemplo 2: o ministério da Educação exerce tutela sobre as universidades federais (que são autarquias e 
+fundações públicas). 
+ 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+Bloco 5 
+ 
+F. Autotutela  
+O princípio da autotutela consiste no poder de revisão de decisões administrativas. 
+A Administração Pública pode rever seus próprios atos, de ofício ou a requerimento. 
+ 
+Lei 9.784/1.999, art. 53: “A Administração deve anular seus próprios atos, quando eivados de vício de 
+legalidade, e pode revogá-los por motivo de conveniência ou oportunidade, respeitados os direitos 
+adquiridos.” 
+  
+“A Administração pode anular seus próprios atos, quando eivados de vícios que os tornem ilegais, porque 
+deles não se originam direitos, ou revogá-los, por motivo de conveniência ou oportunidade, respeitados os 
+direitos adquiridos e ressalvada, em todos os casos, a apreciação judicial.” [Súmula 473, STF]   
+ 
+✓ A Administração pode rever atos ilegais (anulação) ou inconvenientes (revogação). 
+✓ A Lei 9.784/1.999 traz o prazo de 5 anos (art. 54) para anular atos ilegais (salvo comprovada má-fé). 
+✓ Não existe prazo para a revogação, pois esta ocorre quando o ato é inconveniente ou inoportuno. 
+✓ O prazo limite para a Administração anular atos ilegais é de 5 anos quando o ato criar direitos para o 
+administrado (ato ampliativo – exemplo: nomeação para cargo público). Isso ocorre desde que não 
+haja má-fé. Em contraposição, há atos restritivos (exemplo: multa), e esses podem ser anulados a 
+qualquer tempo. 
+ 
+ 
+RE 817338  
+No exercício do seu poder de autotutela, poderá a Administração Pública rever os atos de concessão de anistia 
+a cabos da Aeronáutica com fundamento na Portaria nº 1.104/1964, quando se comprovar a ausência de ato 
+com motivação exclusivamente política, assegurando-se ao anistiado, em procedimento administrativo, o 
+devido processo legal e a não devolução das verbas já recebidas. 
+ 
+✓ Por trás dessa repercussão geral, discutia-se se a Administração Pública podia, com base na 
+autotutela, anular ato administrativo depois de 5 anos, se esse ato violasse diretamente a 
+Constituição. 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+✓ OBS: Tese discutida: Possibilidade de um ato administrativo, caso evidenciada a violação direta ao 
+texto constitucional, ser anulado pela Administração Pública quando decorrido o prazo decadencial 
+previsto na Lei 9.784/1999. 
+ 
+RE 594296 
+Ao Estado é facultada a “revogação” de atos que repute ilegalmente praticados; porém, se de tais atos já 
+tiverem decorrido efeitos concretos, seu desfazimento deve ser precedido de regular processo administrativo. 
+ 
+✓ O STF chamou de “revogação”, mas era anulação. 
+✓ A anulação de ato ilegal exige processo administrativo se este atingir a esfera jurídica de alguém 
+(produzir efeitos concretos). Exemplo: a anulação de licença para fazer o parcelamento de solo exige 
+processo administrativo. 
+ 
+Súmula 633 - STJ  
+A Lei n. 9.784/1999, especialmente no que diz respeito ao prazo decadencial para a revisão de atos 
+administrativos no âmbito da Administração Pública federal, pode ser aplicada, de forma subsidiária, aos 
+estados e municípios, se inexistente norma local e específica que regule a matéria. 
+ 
+• 
+O prazo decadencial para que a administração promova a autotutela, previsto no art. 54 da Lei n. 
+9.784/1999, aplica-se tanto aos atos nulos, quanto aos anuláveis. STJ 
+• 
+As situações flagrantemente inconstitucionais não se submetem ao prazo decadencial de 5 anos 
+previsto no art. 54 da Lei n. 9.784/1999, não havendo que se falar em convalidação pelo mero decurso 
+do tempo. STJ 
+• 
+Por se tratar de hipótese de ato administrativo complexo, a decadência prevista no art. 54 da Lei n. 
+9.784/1999 não se consuma no período compreendido entre o ato administrativo concessivo de 
+aposentadoria ou de pensão e o julgamento de sua legalidade pelo Tribunal de Contas, vez que tais 
+atos se aperfeiçoam apenas com o registro na Corte de Contas. STJ 
+ 
+G. Hierarquia 
+Maria Sylvia Zanella Di Pietro entende que a hierarquia é um princípio do Direito Administrativo (e não um 
+poder). 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+✓ Esse princípio é inerente à função administrativa, porque administrar é gerir e a gestão depende de 
+comando e este ocorre em diferentes níveis hierárquicos. 
+✓ A hierarquia possibilita a execução da vontade do Estado. 
+✓ O princípio da hierarquia se traduz em um verbo: ordenar. Quem ordena dá ordens, comanda. 
+✓ A hierarquização é característica da função administrativa. Neste caso, o superior mando e o 
+subordinado obedece, salvo se a ordem for manifestamente ilegal. 
+✓ O professor relembra que o Governo dirige e a Administração executa. O Governo aponta o fim e a 
+Administração aplica a lei ao caso concreto para realizar desse fim. 
+ 
+Trata-se de princípio próprio da função administrativa e dele decorrem as seguintes prerrogativas: 
+1. Editar atos normativos de efeitos apenas internos. 
+2. Dar ordens e fiscalizar.  
+3. Controlar e exercer poder de autotutela. 
+4. Aplicar sanções em caso de infrações disciplinares. 
+5. Delegar (transferir) e avocar (chamar para si) competências. 

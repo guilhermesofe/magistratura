@@ -1,0 +1,1153 @@
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+DIREITO TRIBUTÁRIO 
+RENATO DE PRETTO 
+AULA 4 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+ 
+ 
+Tema: CONTRIBUIÇÕES ESPECIAIS E PRINCÍPIOS CONSTITUCIONAIS TRIBUTÁRIOS 
+ 
+ 
+ 
+Sumário 
+CONTRIBUIÇÕES ESPECIAIS 
+5) Contribuições Especiais  
+5.1) Sociais 
+5.2) de intervenção no domínio econômico  
+5.3) de interesse de categorias profissionais/econômicas 
+ 
+5.4) Contribuições do art. 149-A, CF  
+5.5) – CEPPS  
+PRINCÍPIOS CONSTITUCIONAIS TRIBUTÁRIOS 
+PRINCÍPIO DA LEGALIDADE TRIBUTÁRIA 
+ 
+Bloco 1 
+ 
+CONTRIBUIÇÕES ESPECIAIS 
+(...) 
+ 
+5) Contribuições Especiais (arts. 149 e 149-A, CF): 
+ 
+Temos 5 espécies de contribuições especiais.  
+ 
+5.1) Sociais:  
+ 
+- gerais – só U;  
+ 
+ 
+ 
+    
+ 
+ 
+ 
+ 
+ 
+- de seguridade social (*) – regra: U; 
+5.2) de intervenção no domínio econômico – só U; 
+ 
+5.3) de interesse de categorias profissionais/econômicas – só U;  
+5.4) Contribuições do art. 149-A, CF – só M e DF. 
+
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+(5.5 – CEPPS – art. 136, ADCT) 
+ 
+- Competência dos Estados, Municípios e DF, no que tange às contribuições apenas sobre previdência de seus 
+servidores (ativos e inativos) e pensionistas: 
+ 
+Art. 149, § 1º, da CF (EC 103/19). A União, os Estados, o Distrito Federal e os Municípios instituirão, por meio de lei, 
+contribuições para custeio de regime próprio de previdência social, cobradas dos servidores ativos, dos aposentados 
+e dos pensionistas, que poderão ter alíquotas progressivas de acordo com o valor da base de contribuição ou do 
+benefício recebido. 
+ 
+De forma excepcional, essa contribuição não é exclusiva da União, diferentemente de todas as outras relacionadas no 
+caput do art. 149.  
+ 
+Tivemos discussões no STF a respeito da recepção ou não de algumas leis estaduais que exigiam, de forma compulsória, 
+contribuição sobre serviços hospitalares, sobre serviços farmacêuticos, sobre serviços odontológicos. Será que uma 
+contribuição estadual pode ser exigida a título desses serviços?  
+ 
+Não. O estado não tem competência para exigir esse tipo de contribuição.  
+ 
+* Tese – Tema 55 (Relator(a): MIN. GILMAR MENDES, Leading Case: RE 573540: 
+ 
+I - Os Estados membros possuem competência apenas para a instituição de contribuição voltada ao custeio do regime 
+de previdência de seus servidores. Falece-lhes, portanto, competência para a criação de contribuição ou qualquer 
+outra espécie tributária destinada ao custeio de serviços médicos, hospitalares, farmacêuticos e odontológicos 
+prestados aos seus servidores;  
+ 
+II - Não há óbice constitucional à prestação, pelos Estados, de serviços de saúde a seus servidores, desde que a adesão 
+a esses "planos“ seja facultativa. 
+ 
+Se houver a cobrança dessa contribuição facultativa não estaremos no campo do direito tributário. Isso porque não se 
+tratará de tributo que, de acordo com o artigo 3º do CTN, é uma prestação pecuniária compulsória.  
+ 
+Imagine uma contribuição previdenciária para servidores públicos estaduais. A alíquota dessa contribuição pode ser 
+alterada por uma medida provisória?  
+ 
+Sim. Pois as leis referentes à contribuição à seguridade social são, por regra, ordinárias. Conforme art. 149, §1º, leis da 
+União, os Estados, o Distrito Federal e os Municípios que instituirão contribuição previdenciária. Se fosse lei 
+complementar haveria previsão expressa nesse sentido.  
+ 
+§ 1º A União, os Estados, o Distrito Federal e os Municípios instituirão, por meio de lei, contribuições para custeio de 
+regime próprio de previdência social, cobradas dos servidores ativos, dos aposentados e dos pensionistas, que poderão 
+ter alíquotas progressivas de acordo com o valor da base de contribuição ou dos proventos de aposentadoria e de 
+pensões.    
+ 
+CONTRIBUIÇÃO PREVIDENCIÁRIA - A majoração da alíquota da contribuição dos servidores estaduais ao Regime 
+Próprio de Previdência Social (RPPS) não pressupõe lei complementar, concretizando-se por lei ordinária ou medida 
+provisória 
+ 
+Caso concreto: foi proposta ADI contra MP editada pelo Governador, pela qual foi majorada a alíquota da contribuição 
+de custeio do regime previdenciário próprio dos servidores públicos estaduais (de 11% para 14%). O STF julgou o 
+pedido improcedente. A majoração da alíquota da contribuição dos servidores estaduais ao Regime Próprio de 
+Previdência Social (RPPS) não exige a edição de lei complementar, sendo constitucional que ocorra mediante lei 
+
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+ordinária (art. 149, § 1º, CF/88).  Também é cabível, para esse fim, a edição de medida provisória, desde que presentes 
+os pressupostos constitucionais autorizadores — relevância e urgência (art. 62, caput, CF/88) — e observado o 
+princípio da anterioridade nonagesimal (art. 149, caput c/c o art. 195, § 6º, CF/88).  
+ 
+Tese de julgamento: É constitucional a majoração da alíquota de contribuição dos servidores públicos estaduais 
+mediante lei ordinária (CF, art. 149, § 1º), inexistindo reserva de lei complementar na matéria, cabendo, inclusive, para 
+esse efeito, a edição de medida provisória, sempre que presentes os pressupostos constitucionais autorizadores (CF, 
+art. 62, caput).  
+(STF, Plenário, ADI 6.534/TO, Rel. Min. Flávio Dino, julgado em 05/06/2024 (Info 1139).  
+ 
+CUIDADO COM O FGTS (que não é tributo): ela tem natureza jurídica trabalhista. Não é tributo. Logo, não se aplica 
+nada do que estudamos sobre direito tributário.  
+ 
+Súmula nº 353, STJ. As disposições do Código Tributário Nacional não se aplicam às contribuições para o FGTS.  
+ 
+1. CONTRIBUIÇÕES SOCIAIS 
+ 
+Elas se dividem em contribuições sociais gerais e contribuições sociais de seguridade social.  
+ 
+1.1. Contribuições de seguridade social (art. 195, CF) 
+ 
+(i) Compreensão de seguridade social – art. 194, CF: 
+ 
+Art. 194, CF. A seguridade social compreende um conjunto integrado de ações de iniciativa dos Poderes Públicos e da 
+sociedade, destinadas a assegurar os direitos relativos à saúde, à previdência e à assistência social. 
+ 
+A seguridade social abrange três campos:  
+ 
+- Assistência é gratuita, mas não é universal (não é para todos, pois é indispensável a necessidade), voltando-se a quem 
+é muito carente. Se a contribuição for destinada à assistência social, a competência será da União.  
+ 
+A assistência social está ligada à preservação do mínimo vital, existencial, ou seja, a dignidade humana. Logo, as 
+pessoas que estão com o mínimo vital em risco, o estado terá uma obrigação de fazer, de cumprir uma prestação, de 
+fornecer aquela pessoa que não está com seu mínimo protegido, um determinado direito e benefício assistencial. 
+ 
+- Previdência é universal, mas não é gratuita, representando um serviço de caráter comutativo. Se a contribuição for 
+para a previdência, a regra é que é da União. A exceção está prevista no art. 149, §1º, da CF. Sobre servidores públicos 
+ativos, inativos e pensionistas, se abre a ideia de que também a competência tributária para os estados, do DF e 
+municípios, sobre seus servidores. 
+ 
+Ela não é gratuita, possuindo natureza jurídica contributiva. Só quem contribui pode utilizar desse benefício. É um 
+serviço retributivo, comutativo.  
+ 
+- Saúde é universal e não é comutativa/contraprestacional. A competência para instituição dessa contribuição é da 
+União.  
+ 
+A saúde é, a priori, universal. No entanto, não é comutativa, não é contraprestacional. Para o art. 196 da CF, não se 
+exige pagamento para uso da saúde prestada pelo estado.  
+ 
+Nesse contexto, diante desses três campos da seguridade social, poderemos ter uma contribuição social, 
+particularmente, a contribuição da seguridade social.  
+ 
+
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+Essa contribuição é prevista nos incisos do art. 195: 
+ 
+Art. 195, CF. A seguridade social será financiada por toda a sociedade, de forma direta e indireta, nos termos da lei 
+(necessidade de lei ordinária), mediante recursos provenientes dos orçamentos da União, dos Estados, do Distrito 
+Federal e dos Municípios, e das seguintes contribuições sociais: 
+ 
+I - do empregador, da empresa e da entidade a ela equiparada na forma da lei, incidentes sobre: 
+a) a folha de salários e demais rendimentos do trabalho pagos ou creditados, a qualquer título, à pessoa física que lhe 
+preste serviço, mesmo sem vínculo empregatício; 
+ 
+Art. 195, I, “a”, CF: contribuição previdenciária patronal (CPP) ou “cota patronal” 
+ 
+O empregador tem que reter, descontar, essa contribuição previdenciária. O art. 167 da CF traz no inciso XI, que essa 
+contribuição tem destinação certa. A vinculação será necessariamente com a previdência. 
+ 
+- 
+Arrecadação afetada ao RGPS (art. 167, XI, da CF); ao lado do art. 195, II, CF, são as únicas contribuições 
+previdenciárias; 
+ 
+Essa contribuição incide sobre o terço constitucional de férias gozadas? 
+ 
+O STJ dizia que não. Mas o STF entendeu que sim.  
+ 
+- contribuição previdenciária patronal incide sobre o terço constitucional de férias gozadas (art. 22, I, Lei nº 8.212/91):  
+ 
+- STF, RE 1.072.485 (STF, Tribunal Pleno, Sessão Virtual, Rel. Min. Marco Aurélio, julgamento em 31/08/2020) - 
+constitucionalidade da incidência da contribuição previdenciária patronal sobre o terço constitucional de férias (art. 
+22, I, Lei nº 8.212/91)  
+ 
+ 
+-  Tese do Tema 985: “É legítima a incidência de contribuição social sobre o valor satisfeito a título de terço 
+constitucional de férias.” 
+ 
+Porque desse entendimento:  
+ 
+- “verba auferida, periodicamente, como complemento à remuneração” (art. 7º, inciso XVII, da Constituição Federal); 
+ 
+- enfim, haveria habitualidade e caráter remuneratório nesse benefício. 
+ 
+Essa contribuição incide sobre o salário-maternidade? 
+ 
+- Não incidência de contribuição previdenciária sobre o salário maternidade: 
+ 
+- STF, RE 576.967 – inconstitucionalidade (formal e material) da incidência de contribuição previdenciária em salário 
+maternidade (art. 28, § 2º, e parte final da alínea “a” do § 9º da Lei nº 8.212/91) 
+ 
+Tese no Tema 72:  
+ 
+ 
+
+“É inconstitucional a incidência de contribuição previdenciária a cargo do empregador sobre o salário- 
+maternidade”. 
+ 
+E sobre o auxilia-alimentação pago em pecúnia? 
+ 
+Incide a contribuição previdenciária a cargo do empregador sobre o auxílio-alimentação pago em pecúnia 
+
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+Para que determinada verba componha a base de cálculo da contribuição previdenciária patronal: 1) habitualidade; 2) 
+caráter salarial.  
+O auxílio-alimentação é parcela que constitui benefício concedido aos empregados para custear despesas com 
+alimentação (necessidade essa que deve ser suprimida diariamente) sendo, portanto, inerente à sua natureza a 
+habitualidade. O auxílio-alimentação pago em dinheiro ao empregado possui natureza salarial (art. 458, § 2º, da CLT). 
+Logo, incide a contribuição previdenciária a cargo do empregador sobre o auxílio-alimentação pago em pecúnia. 
+(STJ, 1ª Seção, REsp 1.995.437-CE, Rel. Min. Gurgel de Faria, julgado em 26/4/2023 (Recurso Repetitivo – Tema 1164, 
+Informativo 772). 
+ 
+A contribuição previdenciária patronal incide sobre os valores pagos ao trabalhador a título de décimo terceiro salário 
+proporcional relacionado ao período do aviso prévio indenizado. (Tema 1170) 
+REsp 1.974.197-AM, Rel. Ministro Paulo Sérgio Domingues, Primeira Seção, por unanimidade, julgado em 13/3/2024. 
+(Tema 1170). 
+REsp 2.000.020-MG, Rel. Ministro Paulo Sérgio Domingues, Primeira Seção, por unanimidade, julgado em 13/3/2024 
+(Tema 1170) 
+REsp 2.006.644-MG, Rel. Ministro Paulo Sérgio Domingues, Primeira Seção, por unanimidade, julgado em 13/3/2024 
+(Tema 1170) 
+ 
+Art. 195, CF. A seguridade social será financiada por toda a sociedade, de forma direta e indireta, nos termos da lei, 
+mediante recursos provenientes dos orçamentos da União, dos Estados, do Distrito Federal e dos Municípios, e das 
+seguintes contribuições sociais: 
+I - do empregador, da empresa e da entidade a ela equiparada na forma da lei, incidentes sobre: 
+(...) b) a receita ou o faturamento;  
+ 
+Ex: COFINS – a contribuição para financiamento para seguridade social, a COFINS. 
+A lei complementar da COFINS, na realidade, só tem nome de lei complementar. Isso porque a Constituição só exige 
+lei ordinária. O nome é lei complementar (LC 70/91). Mas essa lei é, na verdade, uma lei ordinária diante do suporte 
+do art. 95, b, da CF. Isso já foi afirmado pelo STF.  
+  
+c) o lucro;  
+ 
+A contribuição sobre o lucro líquido (CSLL) também deve advir de lei ordinária. 
+ 
+II - do trabalhador e dos demais segurados da previdência social, podendo ser adotadas alíquotas progressivas de 
+acordo com o valor do salário de contribuição, não incidindo contribuição sobre aposentadoria e pensão concedidas 
+pelo Regime Geral de Previdência Social;        (Redação dada pela Emenda Constitucional nº 103, de 2019) 
+ 
+Toda vez que há “não incidência” na Constituição é uma imunidade tributária. Quem recebe aposentadoria ou pensão 
+do RGPS tem imunidade em relação a essa contribuição. Os demais trabalhadores que tiverem incidência dessa 
+contribuição, poderão ter incidência com alíquotas progressivas (quanto maior o valor do salário, maior poderá ser a 
+alíquota previdenciária).  
+ 
+Essa contribuição, necessariamente, por força do art. 67, inciso XI, da CF, vai ser destinada para a previdência social.  
+ 
+Art. 195, II, CF: contribuição previdenciária dos trabalhadores (arts. 20, 21 e 25 da Lei nº 8.212/91). 
+ 
+- Arrecadação afetada ao RGPS (art. 167, XI, da CF – incisos I, “a” e II do art. 195 da CF – contribuições exclusivamente 
+previdenciárias); 
+ 
+Bloco 2 
+ 
+Art. 195, III, CF - sobre a receita de concursos de prognósticos; 
+
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+ 
+Art. 195, III, CF: repasses de recursos financeiros arrecadados de apostas oficiais (arts. 26 da Lei nº 8.212/91); 
+ 
+A lei de instituição dessas contribuições de seguridade social (lei 8212/81), nós encontramos de modo específico, em 
+seu art. 26, que essa contribuição incidirá sobre os recursos financeiros derivados das apostas oficiais. Assim, as 
+apostas oficiais, apostas autorizadas pelo governo sobre o recurso financeiro delas derivado, nós temos incidência 
+também da contribuição de seguridade social aqui.  
+ 
+Art. 26. Constitui receita da Seguridade Social a contribuição social sobre a receita de concursos de prognósticos a que 
+se refere o inciso III do caput do art. 195 da Constituição Federal.              (Redação dada pela Lei nº 13.756, de 2018) 
+§ 1o (Revogado).        (Redação dada pela Lei nº 13.756, de 2018) 
+§ 2o (Revogado).        (Redação dada pela Lei nº 13.756, de 2018) 
+§ 3o (Revogado).        (Redação dada pela Lei nº 13.756, de 2018) 
+§ 4o O produto da arrecadação da contribuição será destinado ao financiamento da Seguridade Social.        (Incluído 
+pela Lei nº 13.756, de 2018) 
+§ 5o A base de cálculo da contribuição equivale à receita auferida nos concursos de prognósticos, sorteios e 
+loterias.        (Incluído dada pela Lei nº 13.756, de 2018) 
+§ 6o A alíquota da contribuição corresponde ao percentual vinculado à Seguridade Social em cada modalidade lotérica, 
+conforme previsto em lei.        (Incluído pela Lei nº 13.756, de 2018) 
+ 
+Art. 195, IV, CF - do importador de bens ou serviços do exterior, ou de quem a lei a ele equiparar (EC nº 42/03). 
+ 
+É uma contribuição devida pelo importador.  
+ 
+Art. 195, V, CF - sobre bens e serviços, nos termos de lei complementar.  (EC nº 132/23 - NOVIDADE). 
+ 
+Aqui temos a CBS – contribuição sobre bens e serviços, nos termos da lei complementar.  
+ 
+- CBS: Lei Complementar nº 214/25. 
+ 
+Em 16 de janeiro de 2025 tivemos a criação da CBS por meio da lei complementar nº. 214. Aqui a contribuição 
+pressupõe lei complementar federal.  
+ 
+Aspectos próprios da CBS serão tratados durante as nossas aulas.  
+ 
+A ideia da tentativa de unificação de 5 tributos (IPI, PIS, COFINS, ICMS e ISS) visa deixar apenas dois: CBS e IBS.  
+ 
+O regime aplicado para o IBS é praticamente idêntico ao da CBS. São tributos sobre o consumo. O que muda é a questão 
+da competência. A CBS é uma contribuição de competência da União, federal para a seguridade social. O IBS é um 
+imposto de competência compartilhada entre estados, municípios e DF.  
+ 
+(ii) Novas fontes de contribuição à seguridade social ou “contribuições de seguridade social residuais” ou “outras 
+contribuições sociais”: art. 195, § 4º, CF – indispensabilidade de lei complementar (*); 
+ 
+Existe na CF autorização para criação de novas fontes de receitas tributárias para a seguridade social. Existe a 
+possibilidade de criação da contribuição da seguridade social residual. Ou, ainda, uma contribuição de seguridade 
+social que pode ser instituída além daquelas dos 5 incisos do art. 195. 
+ 
+Esse criação pressupõe, além de outros requisitos, lei complementar federal.  
+ 
+Art. 195, § 4º, CF. A lei poderá instituir outras fontes destinadas a garantir a manutenção ou expansão da seguridade 
+social, obedecido o disposto no art. 154, I. 
+
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+“Outras fontes” – se refere a outras contribuições sociais denominadas de residuais.  
+ 
+Apesar do §4º acima prever o termo “lei”, há necessidade de lei complementar em razão da parte final do artigo 
+“obedecido o disposto no art. 154, I”. O art. 154, I, trata dos impostos residuais da União, os quais a lei exige lei 
+complementar.  
+ 
+Art. 154, I, CF. A União poderá instituir: 
+I - mediante lei complementar, impostos não previstos no artigo anterior, desde que sejam não-cumulativos e não 
+tenham fato gerador ou base de cálculo próprios dos discriminados nesta Constituição; 
+ 
+*Coincidência de base de cálculo de imposto e contribuição de seguridade social – possibilidade (*) 
+ 
+Existe essa possibilidade?  
+ 
+“não se aplica às contribuições sociais novas a segunda parte do inciso I do artigo 154 da Carta Magna, ou seja, que 
+elas não devam ter fato gerador ou base de cálculos próprios dos impostos discriminados na Constituição” (STF; RE 
+231096; MG; Primeira Turma; Rel. Min. Moreira Alves; Julg. 02/03/1999; DJU 21/05/1999; p. 00032); 
+- Outro precedente:  STF, RE 228.321-RS, rel. Min. Carlos Velloso, 01.10.98.] 
+ 
+Não há problema pois não há impedimento no texto constitucional. O impedimento existente, do §2º do art. 145 da 
+CF, fala que a taxa não pode ter base de cálculo de impostos. Todavia, não há proibição similar estendida para as 
+contribuições. Assim, se houver coincidência, não haverá inconstitucionalidade.  
+ 
+(iii) Sujeição das contribuições de seguridade social (art. 195, CF) apenas ao princípio da anterioridade especial (art. 
+195, § 6º, CF) (*); 
+ 
+Art. 195, § 6º, CF. As contribuições sociais de que trata este artigo (contribuições de seguridade social) só poderão ser 
+exigidas após decorridos noventa dias da data da publicação da lei que as houver instituído ou modificado, não se lhes 
+aplicando o disposto no art. 150, III, b. 
+ 
+Para as contribuições de seguridade social, a única anterioridade incidente será essa anterioridade especial do art. 
+195, §6º. 
+ 
+Imagine que uma contribuição da seguridade social tenha uma alteração de alíquota com base em medida provisória 
+já publicada. Essa alíquota pode ser exigida de imediato? 
+ 
+Não. Deverá aguardar a anterioridade no período mínimo de 90 dias.  
+ 
+(...) 5) Contribuições Especiais: 
+ 
+ 
+5.1) Sociais:  
+ 
+ 
+- gerais – só U – aqui será necessário aplicar as anterioridades do art. 150, inciso III, B e C, da CF;  
+ 
+ 
+ 
+    
+ 
+ 
+ 
+ 
+ 
+- de seguridade social (incidência do art. 195, § 6º, da CF apenas para estas!!!) – regra: U; 
+ 
+ 
+5.2) de intervenção no domínio econômico – só U; 
+ 
+ 
+5.3) de interesse de categorias profissionais/econômicas – só U;  
+ 
+ 
+5.4) CIP/COSIP (art. 149-A, CF) – M e DF. 
+
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+ 
+Vejamos julgamento do STF: 
+ 
+(...) as duas contribuições em causa (contribuições criadas pela LC 110/2001, as quais tinham por objetivo custear os 
+dispêndios da União decorrentes de decisão do Supremo Tribunal Federal que considerou devido o reajuste dos saldos 
+do FGTS - RE 226.855, rel. min. Moreira Alves, Pleno, DJ de 13.10.2000) não são contribuições para a seguridade social, 
+mas, sim, contribuições sociais gerais, a elas não se aplica o disposto no art. 195, § 6º, da Constituição, o que implica 
+dizer que devem respeito ao princípio da anterioridade a que alude o art. 150, III, b, da Carta Magna, a vedar a 
+cobrança dessas contribuições no mesmo exercício financeiro em que haja sido publicada a lei que as instituiu. (STF, 
+ADI 2.556-MC). 
+ 
+Se a contribuição não for para a seguridade, mas sim uma contribuição social geral, indispensável será a incidência da 
+anterioridade tributária de exercício financeiro do art. 150, inciso III, “B”, do texto constitucional.  
+ 
+- Inaplicabilidade da anterioridade especial do art. 195, § 6º, da CF para prorrogação de contribuição de seguridade 
+social: 
+ 
+Essa anterioridade especial de 90 dias não se aplica quando nós estivermos diante de situação de prorrogação de 
+tributo (de qualquer de seus aspectos).  
+ 
+EC 42/2003, que prorrogou a CPMF e manteve alíquota de 0,38% para o exercício de 2004. Alegada violação ao art. 
+195, § 6º, da CF. A revogação do artigo que estipulava diminuição de alíquota da CPMF, mantendo-se o mesmo índice 
+que vinha sendo pago pelo contribuinte, não pode ser equiparada à majoração de tributo. Não incidência do princípio 
+da anterioridade nonagesimal. Vencida a tese de que a revogação do inciso II do § 3º do art. 84 do ADCT implicou 
+aumento do tributo para fins do que dispõe o art. 195, § 6º, da CF.  
+[STF, RE 566.032, rel. min. Gilmar Mendes, j. 25-6-2009, P, DJE de 23-10-2009, Tema 51.] - RE 633.441 AgR, voto do 
+rel. min. Joaquim Barbosa, j. 18-10-2011, 2ª T, DJE de 14-11-2011; - ADI 4.016 MC, rel. min. Gilmar Mendes, j. 1º-8-
+2008, P, DJE de 24-4-2009. 
+ 
+O STF tem emprestado para as anterioridades tributárias uma interpretação literal ao conteúdo dessas anterioridades. 
+Elas incidem apenas para criação ou aumento do tributo. Se estiver diante apenas de prorrogação, não incidem.   
+ 
+1.2. Contribuições sociais gerais 
+ 
+- Tributo voltado para área social/direito sociais sem vínculo com a seguridade social (não abrange saúde, assistência 
+e previdência social); 
+ 
+- Exemplos:  
+ 
+1.2.1- Contribuição do salário-educação: art. 212, § 5º, CF 
+ 
+Art. 212, § 5º, CF. A educação básica pública terá como fonte adicional de financiamento a contribuição social do 
+salário-educação, recolhida pelas empresas na forma da lei.        
+ 
+Essa contribuição protege o direito social da educação. Quando é criada, pressupõe o cumprimento das anterioridades 
+tributárias do art. 150, inciso III, alíneas B e C,  seja do exercício financeiro, seja a mínima de 90 dias.  
+ 
+Súmula nº 732, STF. É constitucional a cobrança da contribuição do salário-educação, seja sob a Carta de 1969, seja 
+sob a Constituição Federal de 1988, e no regime da Lei nº 9.424/96. 
+ 
+1.2.2- Contribuição Social Adicional para Reposição das Perdas Inflacionárias do FGTS: Lei Complementar nº 110/01 
+ 
+
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+Tivemos uma discussão no STF quanto ao índice de inflação nos saldos dos empregados pertinentes ao FGTS. Em 
+determinada situação o índice aplicado não foi o adequado. Isso gerou milhares de ações. A questão chegou ao STF, 
+que reconheceu a irregularidade do índice aplicado naquele período.  
+ 
+A União, para cobrir esses custos, cria uma contribuição para reposição dessas perdas inflacionárias derivadas do saldo 
+de FGTS. Essa contribuição é instituída por meio de lei complementar e há previsão dele ser cobrada no mesmo ano, 
+diante da aplicação do art. 150, §6º, da CF. Para tanto, será necessário verificar se é contribuição da seguridade social 
+ou não. E o caso não se relacionava com contribuição da seguridade social. Logo, era contribuição social geral.  
+ 
+JURISPRUDÊNCIA – STF 
+ 
+Em apreciação ao Tema 846 - Constitucionalidade da manutenção de contribuição social após atingida a finalidade que 
+motivou a sua instituição -, o STF fixou a seguinte tese:  
+ 
+"É constitucional a contribuição social prevista no artigo 1º da Lei Complementar nº 110, de 29 de junho de 2001, 
+tendo em vista a persistência do objeto para a qual foi instituída.”  
+(STF, Plenário, RE 878.313, Sessão Virtual de 7.8.2020 a 17.8.2020). 
+ 
+Quando a perda for recuperada, não há mais motivo para manter essa cobrança. A questão chegou ao STF que 
+entendeu sua manutenção como constitucional. Ela protege o direito social do empregado estabelecido no art. 7º da 
+CF.  
+ 
+Assim, é constitucional o acréscimo de 10% ao FGTS nas demissões sem justa causa. 
+Nos termos do voto condutor do Min. Alexandre de Moraes, “a contribuição estabelecida pelo art. 1º da Lei 
+Complementar 110/2001 foi criada para preservação do direito social dos trabalhadores previsto no art. 7º, III, da 
+Constituição Federal, sendo esta sua genuína finalidade”. 
+ 
+Bloco 3 
+ 
+2. CONTRIBUIÇÕES DE INTERVENÇÃO NO DOMÍNIO ECONÔMICO (CIDE) 
+ 
+Usamos para essas contribuições a sigla “CIDE”. Essas contribuições são apontadas pela doutrina como possuidoras de 
+função extrafiscal. Visa estimular ou desestimular comportamentos. A função fiscal é a função de arrecadação, de 
+formação de receita. Já a função extrafiscal ou regulatória é a utilização do tributo para estímulo ou desestímulo de 
+comportamento. E aqui o estímulo ou desestímulo é para fins de concretização dos princípios da ordem econômica 
+instituídos no art. 170 da CF.  
+ 
+Uma contribuição de intervenção no domínio econômico está relacionada aos princípios da ordem econômica no art. 
+170 da CF. Essa CIDE busca seu fundamento nesse art. 170 da CF. Exemplo: contribuição para o INCRA (Instituto 
+nacional de colonização e reforma agrária). Reforma agrária se relaciona com o princípio da função social da 
+propriedade (art. 170, inciso III). Implementar reforma agrária significa aplicar o princípio da função social da 
+propriedade. Da mesma maneira a contribuição para o SEBRAE (Serviço brasileiro de apoio às pequenas e 
+microempresas). Essa contribuição é uma CIDE, com fundamento no art. 170, inciso IX (IX - tratamento favorecido para 
+as empresas de pequeno porte constituídas sob as leis brasileiras e que tenham sua sede e administração no País.).  
+ 
+As contribuições se contentam com lei ordinária.  
+ 
+(i) Função extrafiscal: implemento dos princípios da ordem econômica no art. 170, CF;  
+ 
+ ex.: INCRA (art. 170, III, CF); SEBRAE – Serviço Brasileiro de Apoio às Micro e Pequenas Empresas (art. 170, IX, CF); 
+ 
+Contribuição para o Sebrae e desnecessidade de lei complementar: 
+
+ 
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+A contribuição destinada ao Sebrae possui natureza de contribuição de intervenção no domínio econômico e não 
+necessita de edição de lei complementar para ser instituída. Com base nessa jurisprudência, o Plenário, por maioria, 
+negou provimento a recurso extraordinário em que se alegava: a) indevida exigência do pagamento da referida exação, 
+pois criada por meio de lei ordinária, em afronta ao art. 146, III, a, da CF; b) identidade de fato gerador e base de 
+cálculo com outras contribuições, em violação ao art. 195, § 4º, c/c o art. 154, I, ambos da CF.  (STF, RE 635682/RJ, rel. 
+Min. Gilmar Mendes, 25.4.2013 - Informativo 703, Plenário, Repercussão Geral). 
+ 
+Uma CIDE é criada e aumentada por meio de lei federal. Além disso, ela se contenta com lei ordinária federal.  
+ 
+(ii) Bases econômicas: art. 149, § 2º, III, CF (*) 
+ 
+Art. 149, § 2º, CF. As contribuições sociais e de intervenção no domínio econômico de que trata o caput deste artigo: 
+I - não incidirão (imunidade) sobre as receitas decorrentes de exportação; 
+II - incidirão também sobre a importação de produtos estrangeiros ou serviços;  
+ 
+III - poderão ter alíquotas:  
+a) ad valorem (alíquota em percentagem), tendo por base o faturamento, a receita bruta ou o valor da operação e, no 
+caso de importação, o valor aduaneiro;  
+b) específica, tendo por base a unidade de medida adotada. Ex: ser pago mediante 100 reais por metro cúbico de 
+combustível.  
+ 
+(Instituto Access - 2022 / Prefeitura de Ribeirão Preto - SP / Procurador Autárquico) As contribuições sociais e de 
+intervenção no domínio econômico de que trata o caput do Art. 149 da Constituição da República 
+ 
+A) incidirão sobre as receitas decorrentes de exportação. 
+B) incidirão sobre a importação de produtos estrangeiros ou serviços. 
+C) poderão incidir sobre a importação de petróleo e seus derivados, gás natural e seus derivados e álcool combustível. 
+D) incidirão sobre a exportação exclusiva de serviços. 
+ 
+Gabarito: B. 
+ 
+- Há taxatividade das bases econômicas do art. 149, § 2º, III, da CF? Não. 
+ 
+CIDE (CONTRIBUIÇÃO DE INTERVENÇÃO NO DOMÍNIO ECONÔMICO) 
+ 
+Plenário decide pela subsistência das contribuições a Sebrae, Apex e ABDI após a Emenda 33/2001 
+(...) Prevaleceu, no entanto, o voto do ministro Alexandre de Moraes, que entendeu que a alteração realizada pela 
+emenda [EC 33/01, em particular à luz do art. 149, § 2º, III, CF] não estabeleceu uma delimitação exaustiva das bases 
+econômicas passíveis de tributação por toda e qualquer contribuição social e de intervenção no domínio econômico 
+(Cides).  
+ 
+Tese do Tema 325 (RE 603624): 
+ 
+“As contribuições devidas ao Sebrae, à Apex e à ABDI, com fundamento na Lei 8.029/1990, foram recepcionadas pela 
+EC 33/2001”. 
+ 
+(iii) Contribuições Sociais e CIDE: Não incidência sobre as receitas decorrentes de exportação (imunidade outorgada 
+no art. 149, § 2º, I, CF): 
+ 
+Art. 149, § 2º, CF. As contribuições sociais e de intervenção no domínio econômico de que trata o caput deste artigo: 
+I - não incidirão sobre as receitas decorrentes de exportação;  
+ 
+
+ 
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+A receita de exportação ocorre por meio de uma sociedade intermediária. Mesmo nessas situações haverá imunidade 
+tributária.  
+ 
+JURISPRUDÊNCIA 
+STF decidiu, em 12/02/2020, que  citada imunidade tributária alcança exportação de produtos por meio de trading 
+companies: 
+ 
+- tese fixada no RE 759.244 (Tema 674) - Na mesma data, em igual sentido, foi proferida a decisão na ADIn 4.735. 
+“A norma imunizante contida no inciso I do § 2º do art. 149 da Constituição da República alcança as receitas 
+decorrentes de operações indiretas de exportação caracterizadas por haver participação negocial de sociedade 
+exportadora intermediária.” 
+ 
+JURISPRUDÊNCIA 
+ 
+Essa imunidade se aplica às empresas optantes pelo simples nacional?  
+ 
+- Tema 207, julgado em 22/05/2020: 
+ 
+"As imunidades previstas nos artigos 149, § 2º, I, e 153, § 3º, III, da Constituição Federal são aplicáveis às empresas 
+optantes pelo Simples Nacional".  
+ 
+3. CONTRIBUIÇÕES DE INTERESSE DE CATEGORIAS PROFISSIONAIS OU ECONÔMICAS ou CONTRIBUIÇÕES 
+CORPORATIVAS ou CONTRIBUIÇÕES PROFISSIONAIS 
+ 
+(i) Contribuições ou “Anuidades” aos Conselhos de fiscalização profissional: 
+ 
+ 
+- Referidos Conselhos de Fiscalização Profissional são entidades de natureza autárquica federal (ex.: CRM, CREA); 
+ 
+Essas anuidades ostentam natureza jurídica tributária. Elas correspondem a tributo – contribuição corporativa.  
+ 
+Art. 149. Compete exclusivamente à União instituir contribuições sociais, de intervenção no domínio econômico e de 
+interesse das categorias profissionais ou econômicas, como instrumento de sua atuação nas respectivas áreas, 
+observado o disposto nos arts. 146, III, e 150, I e III, e sem prejuízo do previsto no art. 195, § 6º, relativamente às 
+contribuições a que alude o dispositivo. 
+ 
+São de competência da União e não há exigência de lei complementar federal. Pode ser instituída por lei ordinária 
+federal.  
+ 
+A luz do direito administrativo, esses conselhos são autarquias federais. E se essas anuidades ostentam natureza 
+jurídica tributária, estamos tratando de verba pública, receita pública.  
+ 
+Consequência: essas autarquias precisam prestar contas para o TCU quanto ao montante recebido por essas 
+anuidades.  
+ 
+Nesse sentido, o STF: 
+ 
+Constitucional. Administrativo. Entidades fiscalizadoras do exercício profissional. Conselho Federal de Odontologia: 
+natureza autárquica. Lei 4.234, de 1964, art. 2º. Fiscalização por parte do TCU. Natureza autárquica do Conselho 
+Federal e dos Conselhos Regionais de Odontologia. Obrigatoriedade de prestar contas ao TCU. (...) As contribuições 
+cobradas pelas autarquias responsáveis pela fiscalização do exercício profissional são contribuições parafiscais, 
+contribuições corporativas, com caráter tributário. CF, art. 149 (...).  
+
+ 
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+[STF, MS 21.797, rel. min. Carlos Velloso, j. 9-3-2001, P, DJ de 18-5-2001.] = ADI 4.697 e ADI 4.762, rel. min. Edson 
+Fachin, j. 6-10-2016, P, DJE de 30-3-2017 
+ 
+Recente súmula do STJ sobre o assunto:  
+ 
+Súmula nº 673, STJ. A comprovação da regular notificação do executado para o pagamento da dívida de anuidade de 
+conselhos de classe ou, em caso de recurso, o esgotamento das instâncias administrativas são requisitos indispensáveis 
+à constituição e execução do crédito. 
+(Primeira Seção, aprovada em 11/9/2024, DJe de 16/9/2024). 
+ 
+O recurso administrativo tem natureza de suspensão do crédito tributário. É uma causa de suspensão do crédito 
+tributário.  
+ 
+Pela falta de pagamento de anuidade, poderá o profissional sofrer a pena de suspensão das suas atividades 
+profissionais? Essa medida era prevista, inclusive, no estatuto da OAB. 
+ 
+- Inadimplência de anuidade em conselho profissional e suspensão das atividades: 
+ 
+No RE 647.885 (Órgão julgador: Tribunal Pleno, Relator(a): Min. EDSON FACHIN, Julgamento: 27/04/2020, Publicação: 
+19/05/2020), foi declarada a inconstitucionalidade dos artigos 34, inciso XXIII, e 37, parágrafo 2º, Estatuto da 
+Advocacia (Lei 8.906/1994), que previam a sanção, e fixada a seguinte tese para fins de repercussão geral (Tema 732): 
+ 
+"É inconstitucional a suspensão realizada por conselho de fiscalização profissional do exercício laboral de seus inscritos 
+por inadimplência de anuidades, pois a medida consiste em sanção política em matéria tributária".  
+ 
+Essa suspensão ofende o direito fundamental estabelecido no art. 5º, inciso XIII, da CF. O que ocorre é estar utilizando 
+a falta de pagamento de tributo como sanção política, medida de coerção indireta. Se não pagar, não exercerá sua 
+atividade profissional. E a regra é o STF não admitir sanção política ao inadimplente tributário.  
+ 
+- Anuidade e OAB: 
+ 
+OAB. Anuidade. Natureza jurídica. Não tributária. 
+A anuidade cobrada pela Ordem dos Advogados do Brasil não tem natureza jurídica tributária (STJ, AREsp 2.451.645-
+SP, Rel. Ministro Mauro Campbell Marques, Segunda Turma, por unanimidade, julgado em 9/4/2024). 
+ 
+A OAB não tem natureza jurídica autárquica como os demais conselhos. Ela, conforme já decidiu o STF, é um serviço 
+público ímpar, indispensável no âmbito da justiça, por força do art. 133 da CF. Todos os demais conselhos de 
+fiscalização são autarquias federais.  
+ 
+Todos conselhos, ao exigir anuidade, estão exigindo tributo. A OAB, ao exigir a anuidade, essa última não tem natureza 
+jurídica tributária. Se não for paga, também não pode ensejar a suspensão dos advogados.  
+ 
+Se não é tributo, a OAB não presta contas para o TCU. Isso deriva da jurisprudência do STF.  
+ 
+INFORMAÇÕES DO INTEIRO TEOR 
+ 
+No Tribunal de origem, decidiu-se que a contribuição profissional feita à Ordem dos Advogados do Brasil têm natureza 
+tributária e, por isso, a cobrança de valores não pagos pelos profissionais sujeita-se ao regime da Lei 6.830/1980, o 
+que implica "ipso facto" a competência de varas especializadas em execuções fiscais, e não varas cíveis comuns. 
+Com efeito, havia realmente na Primeira Turma deste Tribunal um entendimento que sujeitava a cobrança das 
+anuidades da OAB à Lei de Execuções Fiscais (LEF), mas a Segunda Turma adotava compreensão distinta, isto é, 
+afastava a LEF nessas hipóteses. A divergência entre ambas as Turmas foi composta na Primeira Seção por ocasião do 
+
+ 
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+julgamento dos EREsp 463.258/SC, cuja relatoria coube à Em. Ministra Eliana Calmon, que na ocasião convenceu a 
+maioria a adotar o entendimento que a Segunda Turma já adotava. 
+A jurisprudência pacificou-se, mas essa "paz" vem a ser perturbada por força de um precedente qualificado do 
+Supremo Tribunal Federal, o RE 647.885/RS, rel. Ministro Edson Fachin, no qual se debatia a possibilidade de a OAB 
+suspender do exercício profissional aqueles advogados que não pagassem a anuidade, no que a Corte Suprema decidiu 
+negativamente e fixou a seguinte tese: "É inconstitucional a suspensão realizada por conselho de fiscalização 
+profissional do exercício laboral de seus inscritos por inadimplência de anuidades, pois a medida consiste em sanção 
+política em matéria tributária". A questão surge porque nada obstante a controvérsia versasse sobre outra temática 
+bastante mais restrita, uma das premissas utilizadas por Sua Excelência foi justamente a natureza tributária das 
+anuidades cobradas pelos conselhos profissionais "lato sensu", o que se utilizou sem a corriqueira adjetivação que se 
+dá especificamente à OAB como entidade "sui generis". 
+No entanto, o voto proferido nesse precedente não distingue os conselhos profissionais genericamente considerados 
+e a OAB para efeito de pontuar a inviabilidade da suspensão do exercício profissional, em que pese a demanda em si 
+se tratasse especialmente de advogado e da OAB, e dessa forma a expressão do caráter tributário tem sido 
+inadvertidamente estendido às anuidades cobradas pela OAB. Essa compreensão é corroborada por um outro julgado 
+qualificado do Supremo Tribunal Federal, no qual o Ministro Edson Fachin foi designado redator do acórdão (RE 
+1.182.189, Relator(a): Marco Aurélio, Relator(a) p/ Acórdão: Edson Fachin, Tribunal Pleno, julgado em 25-04-2023), 
+em que se diz, aqui expressamente, que a anuidade cobrada pela OAB não tem natureza tributária. 
+Dessa forma, o decidido no RE 647.885/RS não abala a jurisprudência do Superior Tribunal de Justiça nem mesmo a 
+do Supremo Tribunal Federal no concerne à natureza jurídica das anuidades cobradas pela OAB e dessa forma o 
+acórdão impugnado realmente destoa da correta interpretação dada à matéria. 
+PRECEDENTES QUALIFICADOS: Tema 732/STF e STF, RE 1.182.189/BA 
+ 
+OAB não é obrigada a prestar contas ao TCU, decide STF 
+ 
+O entendimento adotado é de que as anuidades cobradas dos advogados não detêm natureza tributária e que a 
+entidade não pode estar submetida ao Estado. 
+ 
+Tema 1.054 (RE 1182189)- Tese:  
+ 
+"O Conselho Federal e os Conselhos Seccionais da Ordem dos Advogados do Brasil não estão obrigados a prestar contas 
+ao Tribunal de Contas da União nem a qualquer outra entidade externa ”. 
+ 
+(ii) Contribuições do Sistema “S” (art. 240, CF) – são contribuições para o SESI, SESC, SENAI, SENAC. 
+ 
+Art. 240, CF. Ficam ressalvadas do disposto no art. 195 as atuais contribuições compulsórias dos empregadores sobre 
+a folha de salários, destinadas às entidades privadas de serviço social e de formação profissional vinculadas ao sistema 
+sindical. 
+ 
+Bloco 4 
+ 
+EXPANSÃO DA CIP/COSIP (art. 149-A, CF) 
+ 
+Ela foi objeto de modificação recente por meio da reforma tributária (emenda constitucional 132 de 2023). 
+ 
+Art. 149-A, CF. Os Municípios e o Distrito Federal poderão instituir contribuição, na forma das respectivas leis 
+(ordinária), para o custeio, a expansão e a melhoria do serviço de iluminação pública e de sistemas de monitoramento 
+para segurança e preservação de logradouros públicos, observado o disposto no art. 150, I e III. 
+ 
+Parágrafo único. É facultada a cobrança da contribuição a que se refere o caput, na fatura de consumo de energia 
+elétrica.   
+ 
+
+ 
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+A contribuição aludida no § único é a de iluminação pública, a CIP. Pode ser objeto de cobrança na própria tarifa de 
+consumo de energia elétrica. 
+ 
+Hoje nós temos 3 contribuições. Cuidado com elas. São contribuições de competência dos municípios e do DF. A 
+competência tributária para elas é única dos municípios e do DF.  
+ 
+(i) Tributo finalístico: tributo qualificado pela finalidade ou pela destinação; 
+ 
+Estamos diante de uma contribuição especial. E as contribuições especiais, assim como os empréstimos compulsórios 
+são tributos finalísticos, aquele tributo qualificado pela finalidade ou destinação.  
+ 
+(ii) Competência: única dos Municípios e Distrito Federal; 
+ 
+- Criação diante da inconstitucionalidade da taxa de iluminação pública: 
+ 
+Art. 149-A. Os Municípios e o Distrito Federal poderão instituir contribuição, na forma das respectivas leis, para o 
+custeio, a expansão e a melhoria do serviço de iluminação pública e de sistemas de monitoramento para segurança e 
+preservação de logradouros públicos, observado o disposto no art. 150, I e III. (Redação dada pela Emenda 
+Constitucional nº 132, de 2023) 
+Parágrafo único. É facultada a cobrança da contribuição a que se refere o caput, na fatura de consumo de energia 
+elétrica.         (Incluído pela Emenda Constitucional nº 39, de 2002) 
+ 
+Esse dispositivo foi introduzido pela emenda constitucional nº. 132 de 2023. Antes só havia contribuição de iluminação 
+pública instituída por essa emenda de 2002. É contribuição de iluminação pública porque, antes dela, os municípios 
+tentaram cobrar taxa de iluminação pública. Quando estudamos a taxa, compartilhamos a súmula vinculante 41 do 
+STF.  
+ 
+É inconstitucional a taxa de iluminação pública, pois ela não representa, conforme exige o art. 145, II, a prestação de 
+um serviço público específico e divisível. A iluminação pública é serviço público, mas prestado genericamente, uti 
+universi. Logo, taxa de iluminação pública não deu certo. Diante disso, os municípios conseguiram a aprovação de uma 
+emenda constitucional com a criação de um tributo, para custeio de um serviço de iluminação pública.  
+ 
+Súmula nº 670, STF. O serviço de iluminação pública não pode ser remunerado mediante taxa. 
+ 
+CONVOLAÇÃO NA 
+ 
+Súmula Vinculante nº 41, STF. O serviço de iluminação pública não pode ser remunerado mediante taxa. 
+ 
+No mesmo caminho vieram as inovações decorrentes da reforma tributária, com as outras duas contribuições desse 
+dispositivo: contribuição sobre sistema de monitoramento de segurança (taxa de segurança pública foi declarada 
+inconstitucional) e a contribuição sobre preservação de logradouros públicos (taxa de limpeza pública é 
+inconstitucional). 
+ 
+Portanto, o art. 149-A incorpora sobre nova modalidade tributária, não mais como taxa, mas como contribuição, a 
+possibilidade desses serviços públicos serem remunerados por meio dessa nova espécie tributária.  
+ 
+* Cobrança para investimento em melhorias e ampliação da rede de iluminação pública – constitucionalidade antes já 
+declarada pelo STF:  
+ 
+ 
+Em 15/09/2020, foi publicado o trânsito em julgado do acórdão de mérito proferido no RE nº 666.404, relativo ao 
+Tema 696 do STF, para ciência e providências cabíveis. 
+ 
+
+ 
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+Firmou- se a seguinte tese: 
+"É constitucional a aplicação dos recursos arrecadados por meio de contribuição para o custeio da iluminação pública 
+na expansão e aprimoramento da rede."  
+ 
+Houve também discussão quanto à constitucionalidade da CIP, mas o STF declarou sua constitucionalidade ao fim. 
+Taxa de iluminação pública não pode, mas contribuição de iluminação pública é constitucional. 
+ 
+- Constitucionalidade da CIP e de suas alíquotas progressivas: 
+ 
+A progressividade da alíquota, que resulta do rateio do custo da iluminação pública entre os consumidores de energia 
+elétrica, não afronta o princípio da capacidade contributiva. Tributo de caráter sui generis, que não se confunde com 
+um imposto, porque sua receita se destina a finalidade específica, nem com uma taxa, por não exigir a contraprestação 
+individualizada de um serviço ao contribuinte.   
+[STF, RE 573.675, rel. min. Ricardo Lewandowski, j. 25-3-2009, P, DJE de 22-5-2009, Tema 44.] 
+ 
+Na oportunidade, o STF também declarou constitucional a possibilidade de alíquotas progressivas. Quanto maior o 
+gasto de energia elétrica na tarifa de energia, maior a alíquota incidente a título de CIP.  
+ 
+(iii) contribuintes: consumidores de energia elétrica (STF, RE 573.675):  
+ 
+(iv) Base de cálculo: possibilidade sobre o próprio valor da conta de energia elétrica. 
+ 
+ 
+- progressividade viável (reforço dos princípios da igualdade e capacidade contributiva) – quanto maior a capacidade 
+econômica do contribuinte, maior poderá ser essa progressividade.  
+ 
+- Ausência de vedação à sua exigência no art. 155, § 3º, CF. 
+ 
+ 
+Art. 155, § 3º, CF. À exceção dos impostos de que tratam o inciso II do caput deste artigo e os arts. 153, I e II, e 156-A, 
+nenhum outro imposto poderá incidir sobre operações relativas a energia elétrica e serviços de telecomunicações e, à 
+exceção destes e do previsto no art. 153, VIII, nenhum outro imposto poderá incidir sobre operações relativas a 
+derivados de petróleo, combustíveis e minerais do País. (Redação dada pela Emenda Constitucional nº 132, de 2023). 
+ 
+O dispositivo é apenas para impostos. Não é para contribuição.  
+ 
+(FCC - 2022 / MPE-PE / Promotor de Justiça) À luz da disciplina constitucional dos princípios gerais do poder de 
+tributar: 
+ 
+A) Estados, Municípios e Distrito Federal poderão instituir contribuição, na forma das respectivas leis, para o custeio 
+do serviço de iluminação pública, facultada sua cobrança na fatura de consumo de energia elétrica. 
+B) Somente a União poderá instituir contribuições para custeio de regime próprio de previdência social, cobradas dos 
+servidores ativos, dos aposentados e dos pensionistas, que poderão ter alíquotas progressivas de acordo com o valor 
+da base de contribuição ou dos proventos de aposentadoria e de pensões. 
+C) A União, mediante medida provisória, poderá instituir empréstimos compulsórios para atender a despesas 
+extraordinárias, decorrentes de calamidade pública, de guerra externa ou sua iminência. 
+D) Compete exclusivamente aos Estados Federados instituir contribuições sociais, de intervenção no domínio 
+econômico e de interesse das categorias profissionais ou econômicas, como instrumento de sua atuação nas 
+respectivas áreas.  
+E) Quando houver déficit atuarial, a contribuição ordinária dos aposentados e pensionistas 
+ 
+GABARITO: E. 
+ 
+
+ 
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+Art. 149, § 1º-A, CF. Quando houver déficit atuarial, a contribuição ordinária dos aposentados e pensionistas poderá 
+incidir sobre o valor dos proventos de aposentadoria e de pensões que superem o salário-mínimo.    
+ 
+PRINCÍPIOS CONSTITUCIONAIS TRIBUTÁRIOS 
+(Considerações Gerais) 
+ 
+SISTEMA CONSTITUCIONAL TRIBUTÁRIO (arts. 145/162, CF) 
+* CF na área tributária (“a Constituição não criou tributo”): 
+ 
+1- discriminou competências tributárias; 
+2- classificou os tributos em espécies e subespécies; 
+3- traçou a regra-matriz das várias espécies e subespécies tributárias; 
+4- apontou as limitações ao “poder de tributar”; (“Estatuto do Contribuinte”) 
+5- delimitou a repartição de receitas tributárias (arts. 157/162, CF).  
+ 
+LIMITAÇÕES CONSTITUCIONAIS AO PODER DE TRIBUTAR 
+ 
+Essas limitações têm sido denominadas de estatuto do contribuinte (abrange essas limitações previstas na CF sobre o 
+poder de tributar do estado). O poder de tributar do estado não é absoluto, devendo decorrer de uma relação jurídica 
+fisco-contribuinte. Essa relação jurídica tem seus contornos princípios instituídos na CF. Inclusive quanto às limitações.  
+ 
+Limitações constitucionais do poder de tributar é um termo genérico, que se exterioriza de duas maneiras:  
+ 
+- princípios constitucionais tributários 
+ 
+- imunidades tributárias 
+ 
+(i) formas de exteriorização das limitações constitucionais ao poder de tributar: princípios e imunidades; 
+ 
+(ii) art. 146, II, CF: necessidade de lei complementar para regulá-las (*); 
+ 
+A limitação constitucional ao poder de tributar, quando exigir regulamentação fora da Constituição, terá que ocorrer 
+por meio de lei complementar. É o que prescreve o art. 146, inciso II, da CF.  
+ 
+Art. 146, CF. Cabe à lei complementar: 
+I - dispor sobre conflitos de competência, em matéria tributária, entre a União, os Estados, o Distrito Federal e os 
+Municípios; 
+II - regular as limitações constitucionais ao poder de tributar; 
+III - estabelecer normas gerais em matéria de legislação tributária, especialmente sobre (...).  
+ 
+- Imunidades e lindes em lei complementar: 
+ 
+STF: (...) a reserva de lei complementar aplicada à regulamentação da imunidade tributária, prevista no art. 195, § 7º, 
+da Constituição Federal (CF), limita-se à definição de contrapartidas a serem observadas para garantir a finalidade 
+beneficente dos serviços prestados pelas entidades de assistência social, o que não impede seja o procedimento de 
+habilitação dessas entidades positivado em lei ordinária.  (...) Portanto, não se pode conceber que o regime jurídico 
+das entidades beneficentes fique sujeito a flutuações legislativas erráticas, não raramente influenciadas por pressões 
+arrecadatórias de ocasião. É inadmissível que tema tão sensível venha a ser regulado por medida provisória. (...)  
+ 
+Aspectos meramente procedimentais 
+ 
+
+ 
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+referentes à certificação, à fiscalização e ao controle administrativo continuam passíveis de definição em lei ordinária. 
+A lei complementar é forma somente exigível para a definição do modo beneficente de atuação das entidades de 
+assistência social contempladas pelo art. 195, § 7º, da CF, especialmente quanto às contrapartidas a serem 
+observadas por elas.  
+ADI 2028/DF, rel. orig. Min. Joaquim Barbosa, red. p/ o ac. Min. Rosa Weber, julgamento em 23.2 e 2.3.2017.  
+ADI 2036/DF, rel. orig. Min. Joaquim Barbosa, red. p/ o ac. Min. Rosa Weber, julgamento em 23.2 e 2.3.2017.   
+ 
+Bloco 5 
+ 
+Art. 146, CF. Cabe à lei complementar: 
+I - dispor sobre conflitos de competência, em matéria tributária, entre a União, os Estados, o Distrito Federal e os 
+Municípios; 
+II - regular as limitações constitucionais ao poder de tributar; 
+III - estabelecer normas gerais em matéria de legislação tributária, especialmente sobre (...).  
+ 
+Art. 146-A, CF. Lei complementar poderá estabelecer critérios especiais de tributação, com o objetivo de prevenir 
+desequilíbrios da concorrência, sem prejuízo da competência de a União, por lei, estabelecer normas de igual objetivo. 
+ 
+Esses dois artigos tratam de normas tributárias de conteúdo de direito tributário que pressupõem regulamentação em 
+lei complementar federal.  
+ 
+Para todas essas matérias não há possibilidade de edição por medida provisória. 
+ 
+- Regulamentação, por exemplo, da imunidade do art. 195, § 7º, da CF na Lei Complementar nº 187, de 16 de dezembro 
+de 2021, haja vista a exigência do art. 146, inciso II, da CF. 
+ 
+(iii) rol não exaustivo do art. 150, CF quanto às limitações constitucionais do poder de tributar (expressão “sem 
+prejuízo de outras garantias” no art. 150, caput, da CF). 
+ 
+Além do art. 150 da CF, há outros dispositivos da CF que tratam das limitações constitucionais ao poder de tributar.  
+ 
+Art. 150. Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao Distrito 
+Federal e aos Municípios: 
+ 
+(iv) O conteúdo básico da matéria se concentra, basicamente, nos arts. 145, §§ 1º, 3º e 4º e 150/152, CF. 
+ 
+O conteúdo básico da matéria se concentra, basicamente,  
+ 
+(v)  Limitações Gerais – limitações incidentes a todos entes federados (art. 150, CF – compreendem todos os entes 
+federados) e Limitações Específicas – não abrangem todos os entes federados (União – art. 151, CF – e 
+Estados/DF/Municípios – art. 152, CF); 
+ 
+Art. 150. Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao Distrito 
+Federal e aos Municípios: 
+ 
+Art. 151. É vedado à União: 
+I - instituir tributo que não seja uniforme em todo o território nacional ou que implique distinção ou preferência em 
+relação a Estado, ao Distrito Federal ou a Município, em detrimento de outro, admitida a concessão de incentivos 
+fiscais destinados a promover o equilíbrio do desenvolvimento sócio-econômico entre as diferentes regiões do País; 
+II - tributar a renda das obrigações da dívida pública dos Estados, do Distrito Federal e dos Municípios, bem como a 
+remuneração e os proventos dos respectivos agentes públicos, em níveis superiores aos que fixar para suas obrigações 
+e para seus agentes; 
+
+ 
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+III - instituir isenções de tributos da competência dos Estados, do Distrito Federal ou dos Municípios. 
+  Art. 152. É vedado aos Estados, ao Distrito Federal e aos Municípios estabelecer diferença tributária entre bens e 
+serviços, de qualquer natureza, em razão de sua procedência ou destino. 
+ 
+(vi) Correlação possível com as cláusulas pétreas (art. 60, § 4º, I e IV, CF) – STF, ADI 939; 
+ 
+O STF já declarou algumas dessas limitações constitucionais ao poder de tributar como núcleo imodificável da 
+Constituição, como cláusula pétrea. Seja por relação com a forma federativa do estado (inciso I, §4º, art. 60) ou por 
+sua relação com os direitos e garantias individuais do contribuinte (art. 60, §4º, inciso IV) 
+ 
+§ 4º Não será objeto de deliberação a proposta de emenda tendente a abolir: 
+I - a forma federativa de Estado; 
+II - o voto direto, secreto, universal e periódico; 
+III - a separação dos Poderes; 
+IV - os direitos e garantias individuais. 
+ 
+(vii) resguardo da segurança (art. 150, I e III, CF), da justiça tributária (arts. 145, § 1º e 150, II e IV, CF), da liberdade 
+(art. 150, VI, “b” e “d”, CF) e da federação (arts. 150, V, VI, “a”, 151 e 152, CF). 
+ 
+Essas limitações constitucionais ao poder de tributar abrangem, basicamente, 4 direitos: segurança jurídica 
+(previsibilidade, estabilidade) – art. 150, inciso I e III; justiça tributária – art. 145, §3º; princípio da liberdade (art. 150, 
+inciso VI, “d”, que trata da imunidade religiosa e na alínea “d” a imunidade cultural, ambos da CF ); princípio federativo 
+(art. 150, inciso V – imunidade de tráfego; art. 150, inciso VI, alínea “a”, relacionada a imunidade recíproca – um ente 
+federado não pode cobrar do outro imposto; arts. 151 e 152).  
+ 
+Legalidade Tributária 
+ 
+PRINCÍPIO DA LEGALIDADE TRIBUTÁRIA 
+ 
+(i) Previsão: 
+ 
+Art. 150, CF.  Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao Distrito 
+Federal e aos Municípios: 
+I - exigir ou aumentar tributo sem lei que o estabeleça; 
+ 
+É proibido a todos os entes federados exigir ou aumentar tributo sem lei que estabeleça. Só lei que pode criar ou 
+aumentar tributo. 
+ 
+O STF já indicou que as hipóteses de necessidade de lei no âmbito tributário se encontram nessas hipóteses presentes 
+do rol taxativo, exaustivo do art. 97 do CTN.  
+ 
+(ii) Conteúdo do princípio da legalidade – art. 97, CTN (*) 
+ 
+ 
+- rol taxativo 
+ 
+Há necessidade de lei em direito tributário apenas naquelas matérias relacionadas exaustivamente relacionadas no 
+art. 97 do CTN. 
+ 
+Art. 97, CTN: Somente a lei pode estabelecer: 
+ 
+I - a instituição de tributos, ou a sua extinção; 
+ 
+
+ 
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+II - a majoração de tributos, ou sua redução, ressalvado o disposto nos artigos 21, 26, 39, 57 e 65; 
+ 
+III - a definição do fato gerador da obrigação tributária principal, ressalvado o disposto no inciso I do § 3º do artigo 52, 
+e do seu sujeito passivo; 
+ 
+IV - a fixação da alíquota do tributo e da sua base de cálculo (denominados de elementos quantitativos de tributo), 
+ressalvado o disposto nos artigos 21, 26, 39, 57 e 65; 
+ 
+V - a cominação de penalidades para as ações ou omissões contrárias a seus dispositivos, ou para outras infrações nela 
+definidas; 
+ 
+VI - as hipóteses de exclusão, suspensão e extinção de créditos tributários, ou de dispensa ou redução de penalidades. 
+ 
+- Exemplo - necessidade de lei para instituição ou majoração de taxa: 
+ 
+Um ato normativo do TJ pode estabelecer uma taxa? Não. A taxa tem natureza jurídica tributária, se submetendo às 
+limitações constitucionais ao poder de tributar, aos princípios constitucionais tributários e, entre eles, ao princípio da 
+legalidade tributária. Só lei que pode instituir uma taxa tributária como essa.  
+ 
+LEGALIDADE TRIBUTÁRIA e TAXAS JUDICIÁRIAS. 
+ 
+De acordo com a orientação jurisprudencial do STF, a instituição dos emolumentos cartorários pelo Tribunal de Justiça 
+afronta o princípio da reserva legal. Somente a lei pode criar, majorar ou reduzir os valores das taxas judiciárias (STF, 
+ADI 1.709, rel. min. Maurício Corrêa, j. 10-2-2000, P, DJ de 31-3-2000). 
+ 
+* Reforço do rol taxativo do art. 97 do CTN: 
+ 
+- Prazo para pagamento ou vencimento do tributo? Desnecessidade de lei para regulamentá-lo, pois não se encontra 
+no art. 97 do CTN (STF, RE 195.218 e RE 182.971); 
+ 
+Ex: decreto do governador pode instituir data de pagamento de IPVA. O prazo de recolhimento não é exigência por 
+meio de lei.  
+ 
+- Obrigações tributárias acessórias? Desnecessidade de lei para instituí-las, pois não está no rol do art. 97 do CTN (basta 
+“legislação tributária” – art. 96 c/c art. 113, § 2º, ambos do CTN). 
+ 
+Art. 113, § 2º A obrigação acessória decorre da legislação tributária e tem por objeto as prestações, positivas ou 
+negativas, nela previstas no interêsse da arrecadação ou da fiscalização dos tributos. 
+ 
+Obrigação acessória é tudo menos pagar. Ele não está previsto no art. 97 do CTN. Logo, não precisa estar em lei. Por 
+isso que o art. 113 acima utiliza a expressão “legislação tributária”, termo mais genérico, que abrange não apenas a 
+lei.  
+ 
+(iii) Correção monetária e dispensa de lei: 
+ 
+* Art. 97, § 2º, CTN. Não constitui majoração de tributo, para os fins do disposto no inciso II deste artigo, a atualização 
+do valor monetário da respectiva base de cálculo. 
+ 
+A correção monetária não é aumento de tributo. Logo, ela dispensa tratamento em lei. Nesse sentido, temos o §2º 
+acima. A correção monetária é mera atualização da moeda diante do fenômeno inflacionário. 
+ 
+
+ 
+ 
+ 
+20 
+www.g7juridico.com.br 
+ 
+- Bibliografia básica às matérias ministradas na aula 4: Direito Tributário, Ricardo Alexandre, 18ª ed., Salvador: Ed. 
+JusPodivm, 2024, páginas 103-147. 
+ 

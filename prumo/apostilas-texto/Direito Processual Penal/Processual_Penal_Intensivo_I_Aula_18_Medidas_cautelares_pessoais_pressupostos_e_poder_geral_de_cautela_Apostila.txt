@@ -1,0 +1,1098 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+INTENSIVO I 
+RENATO BRASILEIRO 
+DIREITO PROCESSUAL PENAL 
+AULA 18 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário 
+Medidas cautelares de natureza pessoal 
+1. A Tutela Cautelar no Processo Penal 
+1.2. Poder Geral de Cautela no Processo Penal 
+1.3. Pressupostos para a Aplicação das Medidas Cautelares de Natureza Pessoal. 
+1.4. Concessão antecipada de benefícios da execução penal aos presos cautelares (execução provisória da pena) 
+2. PROCEDIMENTO PARA A APLICAÇÃO DAS MEDIDAS CAUTELARES.  
+2.1. Aplicação Isolada ou Cumulativa 
+2.2. Jurisdicionalidade.  
+ 
+Bloco 1 
+Tema: Medidas cautelares de natureza pessoal 
+ 
+O professor destaca que, há muitos anos, esse tema era chamado nos manuais de “prisão cautelar”. 
+Entretanto, desde a Lei 12.403/2011, a qual alterou o CPP, há a previsão de várias medidas cautelares diversas 
+da prisão. 
+Atualmente, portanto, o tema é chamado de “medidas cautelares de natureza pessoal”. 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+1. A Tutela Cautelar no Processo Penal 
+ 
+Questão: O que é uma medida cautelar?  
+As tutelas cautelares são medidas de natureza urgente.  
+✓ O professor ressalta que os processos são extremamente morosos. Assim, em algumas situações, se 
+nada for feito durante a tramitação do processo, há um risco de que, ao final, a decisão proferida não 
+surta os efeitos desejados. 
+ 
+Essas medidas visam assegurar a eficácia do processo.  
+✓ O professor destaca que há situações em que, com o processo em andamento, o acusado continua 
+praticando delitos.  
+ 
+Questão: Como a tutela cautelar é prestada no processo penal? 
+No processo penal, não há um processo cautelar autônomo.   
+No processo penal, as medidas cautelares são concedidas incidentalmente no curso da persecução penal, ou 
+seja, desde a investigação criminal até o trânsito em julgado do processo (qualquer fase da persecução penal). 
+ 
+1.1. Espécies de Medidas Cautelares 
+A doutrina costuma apontar, pelo menos, 3 espécies de medidas cautelares: 
+ 
+a) Medidas cautelares de natureza patrimonial: são aquelas relacionadas à reparação do dano e ao 
+perdimento de bens como efeito da condenação. 
+ 
+O professor destaca que não somente a prisão é uma medida importante. Principalmente em grandes 
+organizações criminosas, é essencial atacar a parte financeira, para sufocar a operação. 
+ 
+CP, art. 91: São efeitos da condenação: (Redação dada pela Lei nº 7.209, de 11.7.1984) 
+I - tornar certa a obrigação de indenizar o dano causado pelo crime; (Redação dada pela Lei nº 7.209, de 
+11.7.1984) 
+II - a perda em favor da União, ressalvado o direito do lesado ou de terceiro de boa-fé: (Redação dada pela Lei 
+nº 7.209, de 11.7.1984) 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+a) dos instrumentos do crime, desde que consistam em coisas cujo fabrico, alienação, uso, porte ou detenção 
+constitua fato ilícito; 
+b) do produto do crime ou de qualquer bem ou valor que constitua proveito auferido pelo agente com a prática 
+do fato criminoso.(...)” 
+ 
+Os efeitos da condenação do art. 91 do CP estão condicionados ao trânsito em julgado. Assim sendo, o 
+professor destaca que, como o processo penal é extremamente moroso, o patrimônio do acusado, muito 
+provavelmente, não ficará intacto esperando a condenação ao final do procedimento. 
+Exemplo: imagine que um traficante de drogas tenha alguns carros importados e casas de praia etc. Diante 
+disso, ao ter um processo penal iniciado contra si, o traficante irá tentar esconder seu patrimônio. 
+✓ Para que, durante o processo, esse patrimônio não seja dilapidado, são utilizadas as medidas 
+cautelares patrimoniais.  
+ 
+Essas medidas são também chamadas pela doutrina de medidas cautelares reais. 
+✓ O professor não concorda com o termo. Ele destaca que, por influência do Direito Civil, o termo “reais” 
+dá a impressão de que tais medidas somente poderiam recair sobre bens imóveis. Entretanto, as 
+medidas cautelares de natureza patrimonial podem recair sobre bens imóveis e sobre bens móveis. 
+ 
+CPP, art 125: “Caberá o sequestro dos bens imóveis, adquiridos pelo indiciado com os proventos da infração, 
+ainda que já tenham sido transferidos a terceiro.” 
+ 
+b) Medidas cautelares de natureza probatória: são aquelas que visam evitar o perecimento de uma fonte de 
+prova, assim como resguardar a produção dos meios de prova. 
+ 
+Quando alguém pratica um delito, é, de certa forma, comum que essa pessoa tente destruir as fontes de prova. 
+Nesse âmbito, surgem as medidas cautelares de natureza probatória. 
+Exemplo 1: interceptação telefônica. 
+ 
+Exemplo 2: art. 225, CPP. 
+CPP, art. 225: “Se  qualquer  testemunha  houver  de  ausentar-se,  ou,  por  enfermidade  ou  por velhice, 
+inspirar receio de que ao tempo da instrução criminal já não exista, o juiz poderá, de ofício ou a requerimento 
+de qualquer  das  partes,  tomar-lhe  antecipadamente  o depoimento.” 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+c) Medidas cautelares de natureza pessoal: são aquelas medidas restritivas ou privativas da liberdade de 
+locomoção adotadas contra a pessoa do investigado (ou acusado).   
+As medidas cautelares de natureza pessoal são as que atingem a liberdade de locomoção do indivíduo.  
+ 
+As medidas cautelares pessoais repercutem na liberdade de locomoção, ora privando tal liberdade, ora 
+restringindo-a. 
+Exemplo de medida cautelar que priva a liberdade (100% de privação da liberdade): prisão preventiva. 
+Exemplo de medidas cautelares pessoais restritivas - Cautelares diversas da prisão (arts. 319 e 320 do CPP) – 
+Exemplo: proibição de frequentar alguns locais. 
+ 
+➢ Lei n. 12.403/11 e o fim da bipolaridade das medidas cautelares de natureza pessoal previstas no 
+Código de Processo Penal: 
+Antes da Lei 12.403/2011, havia o sistema bipolar. Isso porque, antes dessa lei, se o juiz quisesse decretar 
+alguma medida cautelar de natureza pessoal, ele tinha como opções a prisão cautelar ou liberdade provisória 
+com ou sem fiança.  
+Na época, a liberdade provisória só podia ser dada àquele que fora preso em flagrante.  
+ 
+A Lei 12.403/2011 introduziu, no CPP, as chamadas cautelares diversas da prisão, acabando com a 
+bipolaridade e dando ao juiz um maior leque de possibilidades. 
+ 
+ 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+Bloco 2 
+CPP, art. 319: “São medidas cautelares diversas da prisão: (Redação dada pela Lei nº 12.403, de 2011). 
+I - comparecimento periódico em juízo, no prazo e nas condições fixadas pelo juiz, para informar e justificar 
+atividades;  
+II - proibição de acesso ou frequência a determinados lugares quando, por circunstâncias relacionadas ao fato, 
+deva o indiciado ou acusado permanecer distante desses locais para evitar o risco de novas infrações;  
+III - proibição de manter contato com pessoa determinada quando, por circunstâncias relacionadas ao fato, 
+deva o indiciado ou acusado dela permanecer distante;  
+IV - proibição de ausentar-se da Comarca quando a permanência seja conveniente ou necessária para a 
+investigação ou instrução;  
+V - recolhimento domiciliar no período noturno e nos dias de folga quando o investigado ou acusado tenha 
+residência e trabalho fixos;  
+VI - suspensão do exercício de função pública ou de atividade de natureza econômica ou financeira quando 
+houver justo receio de sua utilização para a prática de infrações penais;  
+VII - internação provisória do acusado nas hipóteses de crimes praticados com violência ou grave ameaça, 
+quando os peritos concluírem ser inimputável ou semi-imputável (art. 26 do Código Penal) e houver risco de 
+reiteração;  
+VIII - fiança, nas infrações que a admitem, para assegurar o comparecimento a atos do processo, evitar a 
+obstrução do seu andamento ou em caso de resistência injustificada à ordem judicial;  
+IX - monitoração eletrônica.  
+(...) 
+§ 4º  A fiança será aplicada de acordo com as disposições do Capítulo VI deste Título, podendo ser cumulada 
+com outras medidas cautelares. (Incluído pela Lei nº 12.403, de 2011).” 
+ 
+CPP, art. 320: “A proibição de ausentar-se do País será comunicada pelo juiz às autoridades encarregadas de 
+fiscalizar as saídas do território nacional, intimando-se o indiciado ou acusado para entregar o passaporte, no 
+prazo de 24 (vinte e quatro) horas.” (Redação dada pela Lei nº 12.403, de 2011). 
+ 
+Questão de concurso: 
+(CESPE – JUIZ SUBSTITUTO - TJ/PR- 2017)  . No que se refere a prisão, medidas cautelares e liberdade 
+provisória, assinale a opção correta. 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+(A) A fiança poderá ser definitiva ou provisória. 
+(B) Ninguém poderá ser preso senão em flagrante ou por ordem escrita e fundamentada da autoridade 
+judiciária competente, razão pela qual, havendo ordem legal emanada, a não apresentação do mandado obsta 
+a prisão, que deverá ser relaxada, se executada. 
+(C) Para seu devido cumprimento, o mandado original expedido pela autoridade judiciária deve ser 
+apresentado durante a diligência, sendo vedada a sua reprodução. 
+(D) São medidas cautelares diversas da prisão, entre outras, o comparecimento periódico em juízo, a 
+monitoração eletrônica e a fiança 
+Gabarito:   D 
+ 
+Possibilidades de utilização das medidas cautelares diversas da prisão: 
+a) como instrumento de contracautela, substituindo anterior prisão em flagrante, preventiva ou 
+temporária. 
+Exemplo: imagine que o indivíduo é auditor da Receita Federal há anos, trabalha em Foz do Iguaçu e facilita o 
+contrabando ou o descaminho (crime do art. 318, CP). Ele foi preso em flagrante ao facilitar o 
+contrabando/descaminho. Neste caso, ele não precisa permanecer preso. O juiz, na audiência de custódia, 
+dará a ele a liberdade com fiança, cumulada com a suspensão das funções públicas.  
+ 
+b) como instrumento cautelar para o acusado que estava em liberdade plena; 
+Neste caso, as medidas cautelares diversas da prisão têm natureza cautelar. 
+Exemplo: imagine que o indivíduo é auditor da Receita Federal há anos, trabalha no aeroporto internacional 
+de Guarulhos e facilita o contrabando. Neste exemplo, ele não foi preso em flagrante. Neste caso, ele não 
+precisa permanecer preso. Entretanto, foi instalado um inquérito policial, o qual demonstrou que, de fato, ele 
+estava facilitando o contrabando/descaminho. Diante da necessidade do caso concreto, aplicam-se as 
+cautelares diversas (no exemplo dado, a suspensão das funções públicas). 
+ 
+CP - Facilitação de contrabando ou descaminho 
+“Art. 318 - Facilitar, com infração de dever funcional, a prática de contrabando ou descaminho (art. 334): 
+Pena - reclusão, de 3 (três) a 8 (oito) anos, e multa”. (Redação dada pela Lei nº 8.137, de 27.12.1990) 
+ 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+CPP, art. 319 (...): “VI - suspensão do exercício de função pública ou de atividade de natureza econômica ou 
+financeira quando houver justo receio de sua utilização para a prática de infrações penais;” (Incluído pela Lei 
+nº 12.403, de 2011). 
+ 
+1.2. Poder Geral de Cautela no Processo Penal 
+ 
+Questão: O que significa poder geral de cautela? Trata-se de matéria estudada no âmbito do Processo Civil.  
+O poder geral de cautela consiste na adoção de cautelares atípicas pelo juiz quando visualizar a ineficácia das 
+cautelares previstas em lei. Trata-se de medida subsidiária.  
+ 
+Veja os dispositivos abaixo: 
+Antigo CPC 
+“Art. 798.  Além dos procedimentos cautelares específicos, que este Código regula no Capítulo II deste Livro, 
+poderá o juiz determinar as medidas provisórias que julgar adequadas, quando houver fundado receio de que 
+uma parte, antes do julgamento da lide, cause ao direito da outra lesão grave e de difícil reparação.” 
+ 
+Novo CPC 
+“Art. 297. O juiz poderá determinar as medidas que considerar adequadas para efetivação da tutela provisória.  
+Parágrafo único. A efetivação da tutela provisória observará as normas referentes ao cumprimento provisório 
+da sentença, no que couber.” 
+ 
+Questão: O poder geral de cautela pode ser utilizado no processo penal? (Duas correntes). 
+1ª corrente: não é possível, pois esse poder, no âmbito do processo penal, viola o princípio do devido processo 
+legal. 
+ 
+2ª corrente: é cabível o poder geral de cautela, desde que para fins de adoção de cautelares menos gravosas 
+do que aquelas já previstas em lei (posição adotada por Denilson Feitoza).  
+✓ Essa corrente vem ao encontro do princípio da proporcionalidade. 
+ 
+➢ Ver Ag. Rg. no HC 527.078 (STJ). 
+ 
+1.3. Pressupostos para a Aplicação das Medidas Cautelares de Natureza Pessoal. 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+Independentemente da gravidade do delito ou da periculosidade do cidadão, a aplicação de uma medida 
+cautelar será sempre uma exceção. 
+ 
+As medidas cautelares de natureza pessoal jamais poderão ser decretadas como uma consequência 
+automática da prática do delito. 
+Assim, por mais grave que seja o delito, a decretação das medidas cautelares de natureza pessoal está sujeita 
+aos pressupostos previstos.  
+✓ Tais pressupostos devem estar presentes em relação à prisão cautelar e em relação às cautelares 
+diversas da prisão. 
+ 
+Pressupostos: 
+ 
+ 
+1º) “Fumus comissi delicti” – No Direito Processual Civil, utiliza-se a terminologia fumus boni iuris (fumaça do 
+bom direito).  
+Em relação ao Direito Processual Penal, utiliza-se a expressão fumus comissi delicti, que é a “fumaça do 
+cometimento do delito”. Segundo alguns doutrinadores, não se aplica uma medida cautelar com base no 
+fumus boni iuris, mas sim com base no fumus comissi delicti. 
+✓ O fumus comissi delicti é a plausibilidade do direito de punir, evidenciado pela prova da existência do 
+crime e pelos indícios de autoria ou de participação. 
+✓ O primeiro pressuposto para aplicar medida cautelar (qualquer uma delas) é a existência de fumus 
+comissi delicti. 
+ 
+CPP, art. 312: “A prisão preventiva poderá ser decretada como garantia da ordem pública, da ordem 
+econômica, por conveniência da instrução criminal, ou para assegurar a aplicação da lei penal, quando houver 
+prova da existência do crime e indício suficiente de autoria (fumus comissi delicti) e de perigo gerado pelo 
+estado de liberdade do imputado. (Redação dada pela Lei n. 13.964/19)” 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+Bloco 3 
+2º) “Periculum libertatis” – No âmbito do Processo Penal, utiliza-se a expressão periculum libertatis, que se 
+trata do perigo que a liberdade do acusado representa para as investigações, para a aplicação da lei penal e 
+para a segurança da coletividade. 
+ 
+✓ Esse perigo fica evidenciado, por exemplo, nos casos de prisão preventiva (garantia da ordem pública, 
+da ordem econômica, por conveniência da instrução criminal, ou para assegurar a aplicação da lei 
+penal). 
+✓ Os pressupostos aqui citados não são cumulativos, mas alternativos. 
+ 
+CPP, art. 312: “A prisão preventiva poderá ser decretada como garantia da ordem pública, da ordem 
+econômica, por conveniência da instrução criminal, ou para assegurar a aplicação da lei penal, quando houver 
+prova da existência do crime e indício suficiente de autoria (fumus comissi delicti) e de perigo gerado pelo 
+estado de liberdade do imputado. (Redação dada pela Lei n. 13.964/19)” 
+ 
+Art. 282.  As medidas cautelares previstas neste Título deverão ser aplicadas observando-se a: 
+I - necessidade para aplicação da lei penal, para a investigação ou a instrução criminal (conveniência 
+dainstrução) e, nos casos expressamente previstos, para evitar a prática de infrações penais; (garantia da 
+ordem pública e da ordem econômica) 
+(...) 
+ 
+Outros pressupostos: 
+ 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+✓ As medidas cautelares diversas da prisão devem ser utilizadas como medidas de prima ratio e a prisão 
+deve ser decretada somente em último caso (ultima ratio). Sobre o assunto, veja o art. 282, §6º do 
+CPP: 
+ 
+CPP, art. 282, § 6º: “A prisão preventiva somente será determinada quando não for cabível a sua substituição 
+por outra medida cautelar, observado o art. 319 deste Código, e o não cabimento da substituição por outra 
+medida cautelar deverá ser justificado de forma fundamentada nos elementos presentes do caso concreto, 
+de forma individualizada. (Redação dada pela Lei n. 13.964/19)” 
+ 
+Questão: Para decretar a preventiva, é necessário ter decretado uma cautelar diversa da prisão 
+anteriormente? 
+Não, mas é necessário haver uma fundamentação acerca da medida utilizada. 
+Exemplo: “A” estuprou xx mulheres. Neste caso, não é possível aplicar cautelares diversas da prisão e, 
+portanto, é possível, desde já, aplicar a medida extrema: prisão cautelar. Entretanto, a aplicação da medida 
+privativa de liberdade (prisão preventiva) deverá ser fundamentada e o juiz deverá indicar por que razão não 
+foi possível utilizar outras medidas cautelares diversas da prisão. 
+ 
+STJ: “(...) Não se justifica a prisão preventiva se, considerando o modus operandi dos delitos, a imposição da 
+cautelar de proibição do exercício da medicina e de suspensão da inscrição médica, e outras que o Juízo de 
+origem entender necessárias, forem suficientes para prevenção da reiteração criminosa e preservação da 
+ordem pública. (...) Em razão de seu caráter excepcional, somente deve ser imposta quando incabível a 
+substituição por outra medida cautelar menos gravosa, conforme disposto no art. 282, § 6º, do CPP. 
+Entretanto, se o modo de atuação do agente estiver diretamente relacionado ao exercício da profissão médica 
+para perpetração dos crimes de violação sexual mediante fraude, a imposição da cautelar de proibição do 
+exercício da medicina e de suspensão da inscrição médica, somada a outras medidas cautelares pertinentes, 
+são suficientes para prevenção da reiteração criminosa e preservação da ordem pública. (...) Por óbvio, não se 
+está a minimizar a gravidade das condutas imputadas, porém há que se reconhecer que, uma vez ausentes os 
+requisitos necessários para a prisão preventiva, sua manutenção caracteriza verdadeira antecipação de pena. 
+(STJ, 5ª Turma, HC 699.362/PA, Rel. Min. João Otávio de Noronha, j. 08.03.2022).  
+ 
+✓ Quando necessária a tutela cautelar, primeiro deverão ser buscadas as cautelares diversas da prisão.  
+ 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+Quanto à infração penal: Ao se deparar com uma medida cautelar, segundo o professor, primeiramente deve-
+se questionar se o delito admite prisão preventiva e se ele admite a aplicação de cautelares diversas da prisão 
+(hipóteses de admissibilidade). 
+ 
+CPC, art. 313: “Nos termos do art. 312 deste Código, será admitida a decretação da prisão preventiva: 
+I - nos crimes dolosos punidos com pena privativa de liberdade máxima superior a 4 (quatro) anos;  
+II - se tiver sido condenado por outro crime doloso, em sentença transitada em julgado, ressalvado o disposto 
+no inciso I do caput do art. 64 do Decreto-Lei no2.848, de 7 de dezembro de 1940 - Código Penal; III - se o 
+crime envolver violência doméstica e familiar contra a mulher, criança, adolescente, idoso, enfermo ou pessoa 
+com deficiência, para garantir a execução das medidas protetivas de urgência; (Redação dada pela Lei nº 
+12.403, de 2011). 
+IV - (Revogado pela Lei nº 12.403, de 2011). 
+Parágrafo único.  Também será admitida a prisão preventiva quando houver dúvida sobre a identidade civil da 
+pessoa ou quando esta não fornecer elementos suficientes para esclarecê-la, devendo o preso ser colocado 
+imediatamente em liberdade após a identificação, salvo se outra hipótese recomendar a manutenção da 
+medida. 
+§1º Também será admitida a prisão preventiva quando houver dúvida sobre a identidade civil da pessoa ou 
+quando esta não fornecer elementos suficientes para esclarecê-la, devendo o preso ser colocado 
+imediatamente em liberdade após a identificação, salvo se outra hipótese recomendar a manutenção da 
+medida.  
+§2º Não será admitida a decretação da prisão preventiva com a finalidade de antecipação de cumprimento de 
+pena ou como decorrência imediata de investigação criminal ou da apresentação ou recebimento de denúncia. 
+(Redação dada pela Lei n. 13.964/19)” 
+ 
+• 
+No caso de decretação de medidas cautelares diversas da prisão, os requisitos são menos severos. O 
+Código de Processo Penal exige que, para a decretação de medida cautelar diversa da prisão, haja a 
+cominação de pena privativa de liberdade para o delito praticado. 
+ 
+Exemplo: art. 146-A, caput, CP. O caput não admite medidas cautelares. 
+ 
+CPP, art. 283,“§1º: “As medidas cautelares previstas neste Título não se aplicam à infração a que não for 
+isolada, cumulativa ou alternativamente cominada pena privativa de liberdade.” 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+ Atenção para os requisitos adicionais exigidos para a internação provisória (art. 319, VII): 
+ 
+Atenção: A regra quanto às cautelares diversas da prisão é que, para a sua decretação, seja necessária a 
+cominação de pena privativa de liberdade. 
+Exceção: internação provisória. 
+ 
+A internação provisória exige requisitos adicionais: 
+• 
+O crime cometido deve ter sido praticado com violência ou grave ameaça; 
+• 
+Os peritos devem ter concluído que o indivíduo é inimputável ou semi-imputável 
+• 
+Deve haver risco de reiteração. 
+ 
+CPP, art. 319, VII: “internação provisória do acusado nas hipóteses de crimes praticados com violência ou grave 
+ameaça, quando os peritos concluírem ser inimputável ou semi-imputável (art. 26 do Código Penal) e houver 
+risco de reiteração;“ 
+ 
+Bloco 4 
+MP/SC 2023 (CESPE/CEBRASPE) - Em relação a prisões, medidas cautelares e habeas corpus, julgue os itens a 
+seguir: 
+118. A liberdade provisória com fiança não é admitida nos crimes dolosos punidos com pena máxima privativa 
+de liberdade superior a quatro anos.  
+119. A medida cautelar de proibição de manter contato com pessoa determinada pode ser aplicada a infração 
+penal cominada com pena restritiva de direitos e multa.  
+120. Admite-se a prisão em flagrante quando, logo após o fato delituoso, o ofendido, avistando o autor da 
+infração, persegue-o sem interrupção, embora, depois, o perca de vista.  
+GABARITO: 
+118. E 
+119. E 
+120. C 
+ 
+(VUNESP – JUIZ SUBSTITUTO –TJM/SP -2016). Afirma-se corretamente em matéria de prisão cautelar, que  
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+(A) em caso de excepcional gravidade, ainda que analisada abstratamente, o princípio da presunção de 
+inocência poderá ser desprezado, a fim de se autorizar o largo emprego de prisões cautelares.  
+(B) em caso de descumprimento de alguma medida cautelar, a regra será a decretação imediata e automá- 
+tica da prisão processual.  
+(C) na análise do cabimento da prisão preventiva, deve o juiz ponderar, na decisão, se não são aplicáveis 
+medidas diversas menos gravosas.  
+(D) o prazo da prisão temporária, ainda que prorrogada, jamais excederá a 10 (dez) dias.  
+(E) em sendo vedada a fiança, não é possível a concessão de liberdade provisória, com ou sem condições. 
+Gabarito: C 
+ 
+1.4. Concessão antecipada de benefícios da execução penal aos presos cautelares (execução provisória da 
+pena) 
+ 
+Questão: Se o indivíduo está preso cautelarmente, ele pode receber antecipadamente os benefícios da 
+execução penal? 
+Não é possível confundir a concessão antecipada de benefícios da execução penal aos presos cautelares com 
+a execução provisória da pena. 
+✓ No tocante à concessão antecipada de benefícios da execução penal aos presos cautelares, estão 
+presentes os pressupostos da prisão cautelar (fumus comissi delicti e periculum libertatis) e as 
+hipóteses de admissibilidade do art. 313 do CPC. 
+Exemplo: imagine que o criminoso foi preso preventivamente e se encontra assim há 8 anos. A 
+sentença condenatória de 1º grau o condenou a uma pena de 12 anos e somente houve recurso 
+exclusivo da defesa. Neste exemplo, dá para cogitar a possibilidade de conceder ao acusado, 
+antecipadamente, os benefícios da execução penal. 
+➢ Trata-se de concessão antecipada porque ela ocorrerá antes do trânsito em julgado da ação penal. 
+ 
+Súmula n. 716 do STF: “Admite-se a progressão de cumprimento da pena ou a aplicação imediata de regime 
+menos severo nela determinada, antes do trânsito em julgado da sentença penal condenatória”.  
+ 
+Súmula n. 717 do STF: “Não impede a progressão de regime de execução da pena, fixada em sentença não 
+transitada em julgado, o fato de o réu se encontrar em prisão especial”.  
+ 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+TJ/PR 2023 (FGV) - Amílcar, Aníbal e Asdrúbal, funcionários públicos, foram denunciados pelo Ministério 
+Público pela prática dos delitos de tráfico ilícito de entorpecentes com uso de arma de fogo e de associação 
+para o tráfico ilícito de entorpecentes, em concurso material de crimes. Relativamente à atividade do juiz, ao 
+procedimento a ser observado e às medidas cautelares que nele se podem levar a efeito, é correto afirmar 
+que poderá o juiz: 
+(A) decretar o sequestro alargado dos bens correspondentes à diferença entre o valor do patrimônio dos 
+denunciados e aquele que seja compatível com seus rendimentos lícitos; 
+(B) decretar o perdimento de bens alargado dos acusados, independentemente de o Ministério Público tê-lo 
+requerido por ocasião do oferecimento da denúncia ou em suas 
+alegações finais; 
+(C) ao receber a denúncia, decretar o afastamento cautelar dos denunciados de suas atividades como 
+funcionários públicos, comunicando ao órgão respectivo; 
+(D) se um dos denunciados quiser colaborar, participar das negociações realizadas para a formalização do 
+acordo de colaboração, se o prêmio envolver a concessão do perdão judicial; 
+(E) oferecer aos acusados, se não o fizer o Ministério Público, acordo de não persecução penal, em razão de 
+os crimes terem sido cometidos sem violência ou grave ameaça. 
+GABARITO: C  
+ 
+2. PROCEDIMENTO PARA A APLICAÇÃO DAS MEDIDAS CAUTELARES.  
+ 
+2.1. Aplicação Isolada ou Cumulativa 
+Em regra, as medidas cautelares podem sem aplicadas de modo isolado ou cumulativo, a depender do caso 
+concreto. 
+ 
+CPP, art. 282, §1º: “As medidas cautelares poderão ser aplicadas isolada ou cumulativamente. (Incluído pela 
+Lei nº 12.403, de 2011).” 
+Exemplo: recolhimento domiciliar noturno cumulado com o monitoramento eletrônico. 
+ 
+Exceção: a internação provisória. 
+✓ Se o indivíduo está sendo privado de sua liberdade de locomoção, não há lógica em aplicar outras 
+medidas cautelares diversas da prisão. 
+ 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+2.2. Jurisdicionalidade.  
+Em se tratando de cautelares pessoais, em regra, elas estão sujeitas à cláusula de reserva de jurisdição, ou 
+seja, somente a autoridade judiciária competente pode decretar tais medidas. 
+ 
+Constituição Federal 
+Art. 5º (...)  
+LXI – ninguém será preso senão em flagrante delito ou por ordem escrita e fundamentada de autoridade 
+judiciária competente, salvo nos casos de transgressão militar ou crime propriamente militar, definidos em 
+lei; 
+ 
+Observação: conforme se depreende da leitura do art. 5º, LXI da CF, em regra, ninguém será preso sem uma 
+decisão fundamentada de autoridade judiciária competente. As exceções são o flagrante delito e os casos de 
+transgressão militar ou crime propriamente militar. 
+O professor destaca que a leitura do art. 5º, LXI da CF deve ser extensiva, abrangendo não somente a prisão, 
+mas também as cautelares diversas da prisão, pois estas também acarretam restrição à liberdade de 
+locomoção. 
+ 
+CPP, art. 282, §2: “As medidas cautelares serão decretadas pelo juiz a requerimento das partes ou, quando 
+no curso da investigação criminal, por representação da autoridade policial ou mediante requerimento do 
+Ministério Público. (Redação dada pela Lei n. 13.964/19)” 
+ 
+Em regra, portanto, a única autoridade capaz de aplicar uma medida cautelar é o juiz. 
+ 
+Obs. 1: possibilidade de concessão de fiança pela autoridade policial: 
+Quando houver anterior prisão em flagrante, o delegado de polícia poderá conceder liberdade provisória com 
+fiança.  
+ 
+CPP, art. 322: “A autoridade policial somente poderá conceder fiança nos casos de infração cuja pena privativa 
+de liberdade máxima não seja superior a 4 (quatro) anos”. (Redação dada pela Lei nº 12.403, de 2011). 
+ 
+Exemplo: prisão em flagrante por cometimento de furto simples (pena de 1 a 4 anos). Neste caso, o delegado 
+de polícia pode conceder fiança. 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+Cuidado: Sabendo que a fiança é uma medida cautelar, o delegado de polícia somente pode exigir fiança se 
+houver anterior prisão em flagrante. O delegado de polícia não pode exigir fiança de pessoa que esteja em 
+liberdade plena. 
+ 
+Obs. 2: possibilidade de a Polícia determinar o imediato afastamento do agressor do lar, do domicílio ou do 
+local de convivência com a vítima de violência doméstica e familiar contra a mulher;  
+No caso da observação n. 2, há novidade trazida pela Lei 13.827/2019, a qual alterou a Lei Maria da Penha.  
+ 
+Lei n. 11.340/06 
+“Art. 12-C. Verificada a existência de risco atual ou iminente à vida ou à integridade física da mulher em 
+situação de violência doméstica e familiar, ou de seus dependentes, o agressor será imediatamente afastado 
+do lar, domicílio ou local de convivência com a ofendida: (Incluído pela Lei n. 13.827/19, com vigência em data 
+de 14/05/2019).  
+I - pela autoridade judicial; (regra) 
+II - pelo delegado de polícia, quando o Município não for sede de comarca; ou  
+III - pelo policial, quando o Município não for sede de comarca e não houver delegado disponível no 
+momento da denúncia.  
+§ 1º Nas hipóteses dos incisos II e III do caput deste artigo, o juiz será comunicado no prazo máximo de 24 
+(vinte e quatro) horas e decidirá, em igual prazo, sobre a manutenção ou a revogação da medida aplicada, 
+devendo dar ciência ao Ministério Público concomitantemente.  
+§ 2º Nos casos de risco à integridade física da ofendida ou à efetividade da medida protetiva de urgência, não 
+será concedida liberdade provisória ao preso.” 
+ 
+O professor destaca que os incisos II e III do art. 12-C da Lei Maria da Penha eram muito polêmicos, pois havia 
+quem entendesse que as medidas citadas somente poderiam ser aplicadas pelo juiz e não pelo delegado de 
+polícia ou por policial. Essa parte da doutrina defendia que esses dispositivos eram inconstitucionais. 
+Entretanto, em 2022, o STF entendeu que é válida a atuação supletiva e excepcional de delegados de polícia 
+e de policiais a fim de afastar o agressor do lar, domicílio ou local de convivência com a ofendida, quando 
+constatado risco atual ou iminente à vida ou à integridade da mulher em situação de violência doméstica e 
+familiar, ou de seus dependentes. 
+ 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+STF: “(...) É válida a atuação supletiva e excepcional de delegados de polícia e de policiais a fim de afastar o 
+agressor do lar, domicílio ou local de convivência com a ofendida, quando constatado risco atual ou iminente 
+à vida ou à integridade da mulher em situação de violência doméstica e familiar, ou de seus dependentes, 
+conforme o art. 12-C inserido na Lei 11.340/2006. (...) A inclusão dos dispositivos questionados na Lei Maria 
+da Penha — art. 12-C, II, III e § 1o — é razoável, proporcional e adequada. (...) O afastamento ocorre de forma 
+excepcional, supletiva e ad referendum do magistrado. Esse importante mecanismo visa garantir a efetividade 
+da retirada do agressor e inibir a violência no âmbito das relações domésticas e familiares.  Ademais, a opção 
+do legislador não contraria a cláusula da inviolabilidade de domicílio, tampouco ofende o devido processo 
+legal (CF, art. 5o, XI e LIV). As mudanças estão em consonância com o texto constitucional, que não exige 
+ordem judicial prévia para o afastamento, bem como determina a criação de mecanismos para coibir a 
+violência no âmbito das relações familiares (CF, art. 226, § 8o). Além disso, a legislação está de acordo com o 
+sistema internacional de proteção aos direitos humanos das mulheres e de combate à violência contra a 
+mulher, que evoluiu no sentido de recomendar a criação de mecanismos preventivos e repressivos eficazes e, 
+dentre outras considerações, a outorga de prioridade à segurança sobre os direitos de propriedade. Com esses 
+entendimentos, o Plenário julgou improcedente pedido formulado em ação direta e declarou a 
+constitucionalidade das normas impugnadas. (STF, Pleno, ADI 6138/DF, relator Min. Alexandre de Moraes, j. 
+23.3.2022).  
+ 
+Lei n. 14.344/22 (Lei Henry Borel) 
+Art. 14. Verificada a ocorrência de ação ou omissão que implique a ameaça ou a prática de violência doméstica 
+e familiar, com a existência de risco atual ou iminente à vida ou à integridade física da criança e do adolescente, 
+ou de seus familiares, o agressor será imediatamente afastado do lar, do domicílio ou do local de convivência 
+com a vítima: 
+I - pela autoridade judicial; 
+II - pelo delegado de polícia, quando o Município não for sede de comarca; 
+III - pelo policial, quando o Município não for sede de comarca e não houver delegado disponível no momento 
+da denúncia. 
+§ 1º O Conselho Tutelar poderá representar às autoridades referidas nos incisos I, II e III do caput deste artigo 
+para requerer o afastamento do agressor do lar, do domicílio ou do local de convivência com a vítima. 
+§ 2º Nas hipóteses previstas nos incisos II e III do caput deste artigo, o juiz será comunicado no prazo máximo 
+de 24 (vinte e quatro) horas e decidirá, em igual prazo, sobre a manutenção ou a revogação da medida 
+aplicada, bem como dará ciência ao Ministério Público concomitantemente. 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+§ 3º Nos casos de risco à integridade física da vítima ou à efetividade da medida protetiva de urgência, não 
+será concedida liberdade provisória ao preso.  
+ 
+Obs. 3: (Im) possibilidade de o Delegado de Polícia determinar a condução coercitiva independentemente 
+de autorização judicial prévia 
+ 
+1ª Corrente: Boa parte da doutrina entende que apenas o juiz pode determinar a condução coercitiva. 
+ 
+2ª Corrente: A condução coercitiva pode ser determinada pelo delegado e pelo juiz. 
+STF: “(...) CONDUÇÃO DO INVESTIGADO À AUTORIDADE POLICIAL PARA ESCLARECIMENTOS. POSSIBILIDADE. 
+INTELIGÊNCIA DO ART. 144, § 4º, DA CONSTITUIÇÃO FEDERAL E DO ART. 6º DO CPP. DESNECESSIDADE DE 
+MANDADO DE PRISÃO OU DE ESTADO DE FLAGRÂNCIA. (...) A própria Constituição Federal assegura, em seu 
+art. 144, § 4º, às polícias civis, dirigidas por delegados de polícia de carreira, as funções de polícia judiciária e 
+a apuração de infrações penais. O art. 6º do Código de Processo Penal, por sua vez, estabelece as providências 
+que devem ser tomadas pela autoridade policial quando tiver conhecimento da ocorrência de um delito, todas 
+dispostas nos incisos II a VI. Legitimidade dos agentes policiais, sob o comando da autoridade policial 
+competente (art. 4º do CPP), para tomar todas as providências necessárias à elucidação de um delito, 
+incluindo-se aí a condução de pessoas para prestar esclarecimentos, resguardadas as garantias legais e 
+constitucionais dos conduzidos. (...)”. (STF, 1ª Turma, HC 107.644, Rel. Min. Ricardo Lewandowski, j. 
+06.09.2011, DJ 18.10.2011).  
+ 
+Obs. 4: (Im) possibilidade de aplicação da teoria do juízo aparente para ratificar medidas cautelares 
+decretadas no curso da fase investigatória por juízo aparentemente competente 
+Imagine um caso de tráfico internacional de drogas em que um juiz federal, durante a investigação, decretou 
+uma prisão temporária ou uma interceptação telefônica. Posteriormente, descobre-se que não se trata de 
+tráfico internacional de drogas e, portanto, a competência é da justiça estadual. Neste caso, o inquérito será 
+remetido à justiça estadual. 
+Questão: As medidas cautelares decretadas pelo juiz federal em questão são legais? O professor explica que, 
+nesse caso, trabalha-se com a teoria do juízo aparente. Assim, a competência do magistrado deve ser 
+analisada à luz dos dados existentes no momento. No exemplo dado, como tudo levava a crer que se tratava 
+de tráfico internacional, o juízo aparentemente competente para decretar as cautelares era o juízo federal, 
+portanto, não há ilegalidade da medida. 
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+Posteriormente, o juízo estadual deverá se pronunciar sobre as cautelares decretadas, (ratificando-as ou não). 
+ 
+STJ: “(...) É aplicável a teoria do juízo aparente para ratificar medidas cautelares no curso do inquérito policial 
+quando autorizadas por juízo aparentemente competente. (...) Com efeito, "[a]s provas colhidas ou 
+autorizadas por juízo aparentemente competente à época da autorização ou produção podem ser ratificadas 
+a posteriori, mesmo que venha aquele a ser considerado incompetente, ante a aplicação no processo 
+investigativo da teoria do juízo aparente. Precedentes: HC 120.027, Primeira Turma, Rel. p/ Acórdão, Min. 
+Edson Fachin, DJe de 18/2/2016 e HC 121.719, Segunda Turma, Rel. Min. Gilmar Mendes, DJe de 27/6/2016." 
+(AgR no HC 137.438/SP, Rel. Ministro Luiz Fux, Primeira Turma, DJe 20/6/2017). (STJ, 5ª Turma, AgRg no RHC 
+156.413-GO, Rel. Min. Ribeiro Dantas, j. 05.04.2022, DJe 08.04.2022 – Informativo n. 733 do STJ, de 25 de abril 
+de 2022). 
+ 
+MP-MG 2023. Assinale a alternativa CORRETA:  
+A)  Acha-se pacificado nos tribunais superiores o entendimento de que as formalidades previstas para o 
+reconhecimento de pessoas e coisas tem natureza compulsória, delas dependendo a sua validade.  
+B)  Não se considera nula a prova produzida no curso da apuração preliminar, se seu vício consiste em ter sido 
+a sua produção determinada por juiz aparentemente competente.  
+C)  Por estabelecer o Código de Processo Penal o prazo de três dias antes do julgamento para a juntada de 
+documento ou objeto que se pretenda ler ou exibir ao conselho de sentença, é irrelevante, no entendimento 
+uniforme da doutrina e jurisprudência, que a parte contrária tenha sido disso intimada em prazo inferior.  
+D)  Por não tê-la o Código de Processo Penal previsto, em nenhuma hipótese admite o direito brasileiro a 
+inquirição por videoconferência de pessoa que se ache no estrangeiro. 
+GABARITO: B  
+ 
+Obs. 5: (Im) possibilidade de aplicação do princípio do juízo imediato às ações em que se pleiteiam medidas 
+protetivas de urgência de caráter penal no contexto de violência doméstica e familiar contra a mulher, 
+independentemente do local em que tiver ocorrido a conduta delituosa;  
+O ECA fala de aplicação do princípio do juízo imediato. 
+ 
+CPP 
+Art. 70. A competência será, de regra, determinada pelo lugar em que se consumar a infração, ou, no caso de 
+tentiva, pelo lugar em que for praticado o último ato de execução. 
+
+ 
+ 
+20 
+www.g7juridico.com.br 
+(...) 
+ 
+Lei 11.340/06 
+Art. 13. Ao processo, ao julgamento e à execução das causas cíveis e criminais decorrentes da prática de 
+violência doméstica e familiar contra a mulher aplicar-se-ão as normas dos Códigos de Processo Penal e 
+Processo Civil e da legislação específica relativa à criança, ao adolescente e ao idoso que não conflitarem com 
+o estabelecido nesta Lei. 
+ 
+Lei 8.069/90 
+ Art. 147. A competência será determinada:  
+I - pelo domicílio dos pais ou responsável; 
+II - pelo lugar onde se encontre a criança ou adolescente, à falta dos pais ou responsável. 
+(...) 
+ 
+STJ: O juízo do domicílio da vítima em situação de violência doméstica é competente para processar e julgar o 
+pedido de medidas protetivas de urgência, independentemente de as supostas condutas criminosas que 
+motivaram o pedido terem ocorrido enquanto o autor e a vítima encontravam-se em viagem fora do domicílio 
+desta. Para o STJ, a aplicação do princípio do juízo imediato na apreciação dos pedidos de medidas protetivas 
+de urgência não entra em conflito com as demais disposições da Lei n. 11.340/2006. Ao contrário, essa medida 
+facilita o acesso da mulher vítima de violência doméstica a uma rápida prestação jurisdicional, que é o principal 
+objetivo perseguido pelas normas processuais especiais que integram o microssistema de proteção de pessoas 
+vulneráveis que já se delineia no ordenamento jurídico brasileiro. O acesso rápido e efetivo à tutela 
+jurisdicional assume especial relevo na situação de risco em que a mulher se encontra quando solicita medidas 
+protetivas de urgência. É justamente o seu caráter de urgência que reclama a aplicação do princípio do juízo 
+imediato, tendo em vista que o juízo do domicilio normalmente é o primeiro ao qual a mulher tem acesso e o 
+que tem interação mais próxima com a vítima. Assim, diante da aplicação do princípio do juízo imediato e não 
+havendo dúvidas de que o juízo do domicílio da vítima é o que possui melhores condições de acompanhar a 
+situação de violência doméstica e familiar na situação concreta, afirma-se a sua competência para processar 
+e julgar o pedido de medidas protetivas de urgência, independentemente do local onde tenham inicialmente 
+ocorrido as supostas condutas criminosas que motivaram o pedido de medidas protetivas. Ressalte-se, por 
+fim, que a competência do juízo do domicílio da vítima para conhecer e julgar o pedido de medidas protetivas 
+de caráter urgente não altera ou modifica a competência do juízo natural para o processamento e julgamento 
+
+ 
+ 
+21 
+www.g7juridico.com.br 
+de eventual ação penal, que deve ser definida conforme as regras gerais do Código de Processo Penal. (STJ, 3ª 
+Seção, CC 190.666/MG, Rel. Min. Laurita Vaz, j. 08.02.2023, DJe 14.02.2023). 
+ 
+✓ Exemplo: imagine que um casal de SP viaja até Porto Seguro e lá a mulher é agredida. Neste caso, a 
+competência criminal é do juízo de Porto Seguro, mas asmedidas protetivas podem ser aplicadas pelo 
+juízo de SP. 
+ 
+Bloco 5 
+ 
+2.2.1. Vedação à prisão cautelar ex lege.  
+Prisão cautelar ex lege é a prisão cautelar determinada pelo próprio legislador, é a prisão obrigatória, 
+independentemente da análise de sua necessidade pela autoridade judiciária competente. 
+✓ Neste caso, a própria lei informa que a prisão cautelar é obrigatória, não importando a opinião do juiz 
+a respeito do caso. 
+ 
+Exemplo: antiga redação do art. 312, CPP. Neste caso, havia prisão preventiva obrigatória. 
+CPP - Antiga redação do art. 312. “A prisão preventiva será decretada nos crimes a que for cominada pena de 
+reclusão por tempo, no máximo, igual ou superior a dez anos.” (Prisão cautelar ex lege). 
+ 
+✓ Atualmente, não existe mais a hipótese de prisão cautelar ex lege. Toda a prisão cautelar deve passar 
+pela análise do juiz. 
+✓ A prisão preventiva ex lege viola a regra de tratamento que deriva do princípio da presunção de 
+inocência. 
+ 
+Exemplos atuais de prisão cautelar ex lege: hipóteses em que há liberdade provisória proibida. 
+✓ Ocorre nos casos em que se veda a liberdade provisória com/sem fiança. 
+ 
+CPP 
+Art. 310. (...)  
+§2º Se o juiz verificar que o agente é reincidente ou que integra organização criminosa armada ou milícia, ou 
+que porta arma de fogo de uso restrito, deverá denegar a liberdade provisória, com ou sem medidas 
+cautelares. (Redação dada pela Lei n. 13.964/19) 
+
+ 
+ 
+22 
+www.g7juridico.com.br 
+ 
+Lei n. 11.340/06 
+Art. 12-C. Verificada a existência de risco atual ou iminente à vida ou à integridade física da mulher em situação 
+de violência doméstica e familiar, ou de seus dependentes, o agressor será imediatamente afastado do lar, 
+domicílio ou local de convivência com a ofendida: (Incluído pela Lei n. 13.827/19) 
+(...) 
+§2º Nos casos de risco à integridade física da ofendida ou à efetividade da medida protetiva de urgência, não 
+será concedida liberdade provisória ao preso. (Incluído pela Lei n. 13.827/19) 
+ 
+Lei n. 14.344/22 (Lei Henry Borel) 
+Art. 14. Verificada a ocorrência de ação ou omissão que implique a ameaça ou a prática de violência doméstica 
+e familiar, com a existência de risco atual ou iminente à vida ou à integridade física da criança e do adolescente, 
+ou de seus familiares, o agressor será imediatamente afastado do lar, do domicílio ou do local de convivência 
+com a vítima: 
+(...) § 3º Nos casos de risco à integridade física da vítima ou à efetividade da medida protetiva de urgência, 
+não será concedida liberdade provisória ao preso.  
+ 
+✓ Para os Tribunais Superiores, a vedação à liberdade provisória é inconstitucional, pois viola o princípio 
+da presunção de inocência. 
+ 
+Exemplo: art. 44 da Lei 11.343/2006. 
+Lei n. 11.343/06, art. 44: “Os crimes previstos nos arts. 33, caput, e §1º, e 34 a 37 desta Lei são inafiançáveis 
+e insuscetíveis de sursis, graça, indulto, anistia e liberdade provisória, vedada a conversão de suas penas em 
+restritivas de direitos.” 
+ 
+O art. 44 da Lei 11.343/2006 afirma que os crimes de tráfico de drogas não admitem liberdade provisória com 
+fiança (inafiançáveis). Além disso, o dispositivo afirma que tais crimes não admitem liberdade provisória sem 
+fiança. Assim sendo, uma pessoa que era presa em flagrante por tráfico de drogas permanecia presa por 
+vedação à liberdade com ou sem fiança. Nesse caso, o art. 44, Lei 11.343/06 trazia um exemplo de prisão 
+cautelar ex lege.  
+✓ Atenção: o STF reconheceu a inconstitucionalidade do trecho “(...) vedada a conversão de suas penas 
+em restritivas de direitos” do art. 44, Lei 11.343/2006. 
+
+ 
+ 
+23 
+www.g7juridico.com.br 
+ 
+STF: “(...) Habeas corpus. 2. Paciente preso em flagrante por infração ao art. 33, caput, c/c 40, III, da Lei 
+11.343/2006. 3. Liberdade provisória. Vedação expressa (Lei n. 11.343/2006, art. 44). 4. Constrição cautelar 
+mantida somente com base na proibição legal. 5. Necessidade de análise dos requisitos do art. 312 do CPP. 
+Fundamentação inidônea. 6. Ordem concedida, parcialmente, nos termos da liminar anteriormente deferida”. 
+(STF, Pleno, HC 104.339/SP, Rel. Min. Gilmar Mendes, j. 10/05/2012). 
+ 
+Súmula n. 697 do STF: “A proibição de liberdade provisória nos processos por crimes hediondos não veda o 
+relaxamento da prisão processual por excesso de prazo”.  
+✓ Atenção: Cuidado com a leitura da Súmula 697 do STF. Atualmente, o próprio STF entende que é 
+cabível a liberdade provisória em crimes hediondos e equiparados. 
+ 
+Tese de Repercussão Geral fixada no tema n. 959: “É inconstitucional a expressão ‘e liberdade provisória’, 
+constante do caput do art. 44 da Lei n. 11.343-06”. Paradigma: STF, Pleno, RE 1.038.925 RG/SP, Rel. Min. 
+Gilmar Mendes, j. 18.08.2017, DJ 19.09.2017. 
+ 
+2.2.2. Vedação à decretação de medidas cautelares de ofício pelo juiz na fase investigatória e na fase 
+processual. 
+ 
+Questão: O juiz pode decretar medida cautelar de ofício, ou seja, sem ter sido provocado? Não. 
+✓ A decretação de medidas cautelares pelo juiz, de ofício, na fase investigatória já era proibida desde a 
+Lei 12.403/2011. 
+✓ Na fase processual, decretação de medidas cautelares pelo juiz, de ofício, passou a ser proibida com 
+a Lei 13.964/2019. 
+ 
+CPP - (Antes da Lei n. 13.964/19) 
+“Art. 282. (...) §2º As medidas cautelares serão decretadas pelo juiz, de ofício ou a requerimento das partes 
+ou, quando no curso da investigação criminal, por representação da autoridade policial ou mediante 
+requerimento do Ministério Público.” (Redação dada pela Lei 12.403/2011). 
+✓ A antiga redação do art. 282, §2º, CPP não cita a decretação cautelar de ofício no curso de investigação 
+criminal. 
+ 
+
+ 
+ 
+24 
+www.g7juridico.com.br 
+Após o Pacote Anticrime (Lei 13.964/2019): não é mais possível a decretação de medidas cautelares de ofício 
+pelo juiz na fase investigatória ou na fase processual. 
+ 
+CPP - (Depois da Lei n. 13.964/19) 
+“Art. 282. (...) 
+§2º As medidas cautelares serão decretadas pelo juiz a requerimento das partes ou, quando no curso da 
+investigação criminal, por representação da autoridade policial ou mediante requerimento do Ministério 
+Público.” 
+ 
+Veja outros dispositivos que sofreram alteração: 
+CPP - (Antes da Lei n. 13.964/19) 
+“Art. 282. (...) 
+§4º No caso de descumprimento de qualquer das obrigações impostas, o juiz, de ofício ou mediante 
+requerimento do Ministério Público, de seu assistente ou do querelante, poderá substituir a medida, impor 
+outra em cumulação, ou, em último caso, decretar a prisão preventiva (art. 312, parágrafo único).” 
+ 
+CPP - (Depois da Lei n. 13.964/19) 
+“Art. 282. (...) 
+§4º No caso de descumprimento de qualquer das obrigações impostas, o juiz, mediante requerimento do 
+Ministério Público, de seu assistente ou do querelante, poderá substituir a medida, impor outra em 
+cumulação, ou, em último caso, decretar a prisão preventiva, nos termos do parágrafo único do art. 312 deste 
+Código.” 
+ 
+CPP - (Antes da Lei n. 13.964/19) 
+“Art. 311. Em qualquer fase da investigação policial ou do processo penal, caberá a prisão preventiva 
+decretada pelo juiz, de ofício, se no curso da ação penal, ou a requerimento do Ministério Público, do 
+querelante ou do assistente, ou por representação da autoridade policial.” 
+ 
+CPP - (Depois da Lei n. 13.964/19) 
+“Art. 311. Em qualquer fase da investigação policial ou do processo penal, caberá a prisão preventiva 
+decretada pelo juiz, a requerimento do Ministério Público, do querelante ou do assistente, ou por 
+representação da autoridade policial.” 
+
+ 
+ 
+25 
+www.g7juridico.com.br 
+Obs. 1: (Im) possibilidade de conversão da prisão em flagrante em preventiva (ou temporária) de ofício pelo 
+juiz por ocasião da realização da audiência de custódia 
+ 
+Em um primeiro momento, os tribunais afirmavam que a conversão poderia ser feita de ofício.  
+STJ: “(...) Não é nula a decisão do Juízo singular que, de ofício, converte a prisão em flagrante em preventiva, 
+quando presentes os requisitos e fundamentos para a medida extrema, mesmo sem prévia 
+provocação/manifestação do Ministério Público ou da autoridade policial. Exegese do art. 310, II, do CPP. 
+Precedentes deste STJ. Habeas corpus não conhecido”. (STJ, 5ª Turma, HC 281.756/PA, Rel. Min. Jorge Mussi, 
+j. 15/05/2014, Dje 22/05/2014). (Entendimento antigo). 
+ 
+Atualmente, a conversão não pode ser feita de ofício. Essa corrente entende que, como não há diferença 
+ontológica entre a alguém que foi preso em flagrante e alguém que não foi preso, a conversão não pode ser 
+feita de ofício, pois ambas são prisões preventivas. 
+ 
+STJ: “(...) a conversão da prisão em flagrante em prisão preventiva, no contexto da audiência de custódia, 
+somente se legitima se e quando houver, por parte do Ministério Público ou da autoridade policial (ou do 
+querelante, quando for o caso), pedido expresso e inequívoco dirigido ao Juízo competente, pois não se 
+presume – independentemente da gravidade em abstrato do crime – a configuração dos pressupostos e dos 
+fundamentos a que se refere o art. 312 do CPP, que hão de ser adequada e motivadamente comprovados em 
+cada situação ocorrente. (...)”. (STJ, 3ª Seção, RHC 131.263, Rel. Min. Sebastião Reis Júnior, j. 24.02.2021, DJe 
+15.04.2021).  
+ 
+Súmula n. 676 do STJ: “Em razão da Lei n. 13.964/2019, não é mais possível ao juiz, de ofício, decertar ou 
+converter prisão em flagrante em prisão preventiva”. (STJ, 3ª Seção, aprovada 
+em 11.12.2024, DJe 17.12.2024). 
+ 
+Obs. 2: sem embargo do teor da súmula n. 676 do STJ, ressalte-se que ambas as Turmas que compõem a 3ª 
+Seção do STJ e a 1ª Turma do STF têm precedentes no sentido de que ulterior requerimento da autoridade 
+policial (ou ministerial) pela segregação cautelar suprem o vício da inobservância da formalidade de prévio 
+requerimento. A propósito, confira-se: STJ, 5ª Turma, AgRg no RHC 152.473/BA, Rel. Min. João Otávio de 
+Noronha, j. 19.10.2021, DJe 25.10.2021; STJ, 6ª Turma, HC 687.351/MG, Rel. Min. Antônio Saldanha Palheiro, 
+j. 14.10.2021, DJe 19.10.2021; STJ, 5ª Turma, AgRg no HC 650.907/RS, Rel. Min. Joel Ilan Paciornik, j. 
+
+ 
+ 
+26 
+www.g7juridico.com.br 
+15.06.2021, DJe 22.06.2021; STJ, 5ª Turma, AgRg no RHC 136.708/MS, Rel. Min. Felix Fischer, j. 11.03.2021; 
+STF, 1ª Turma, HC 208.545 AgR/SP, Rel. Min. Cármen Lúcia, j. 08.02.2022, DJ 10.02.2022. 
+ 
+Obs. 3: a 1ª Turma do STF também tem precedente no sentido de que, se houve manifestação prévia do 
+Ministério Público favorável à conversão da prisão em flagrante por outras cautelares alternativas, não há 
+falar em atuação de ofício do juiz que convertê-la em preventiva. Veja-se: STF, 1ª Turma, RHC 234.974 AgR/AL, 
+Rel. Min. Cristiano Zanin, j. 19.12.2023, DJe 02.02.2024 
+ 
+STJ: “(...) A determinação do magistrado pela cautelar máxima, em sentido diverso do requerido pelo 
+Ministério Público, pela autoridade policial ou pelo ofendido, não pode ser considerada como atuação ex 
+officio. (...) a decisão que decreta a prisão preventiva, desde que precedida da necessária e prévia provocação 
+do Ministério Público, formalmente dirigida ao Poder Judiciário, mesmo que o magistrado decida pela cautelar 
+pessoal máxima, por entender que apenas medidas alternativas seriam insuficientes para garantia da ordem 
+pública, não deve ser considerada como de ofício. Isso porque uma vez provocado pelo órgão ministerial a 
+determinar uma medida que restrinja a liberdade do acusado em alguma medida, deve o juiz poder agir de 
+acordo com o seu convencimento motivado e analisar qual medida cautelar pessoal melhor se adequa ao caso. 
+Impor ou não cautelas pessoais, de fato, depende de prévia e indispensável provocação. Entretanto, a escolha 
+de qual delas melhor se ajusta ao caso concreto há de ser feita pelo juiz da causa. Entender de forma diversa 
+seria vincular a decisão do Poder Judiciário ao pedido formulado pelo Ministério Público, de modo a 
+transformar o julgador em mero chancelador de suas manifestações, ou de lhe transferir a escolha do teor de 
+uma decisão judicial. (...) Saliente-se que esse é igualmente o posicionamento adotado quando o Ministério 
+Público pugna pela absolvição do acusado em alegações finais ou memoriais e, mesmo assim, o magistrado 
+não é obrigado a absolvê-lo, podendo agir de acordo com sua discricionariedade. (STJ, 6ª Turma, RHC 145.225-
+RO, Rel. Min. Rogerio Schietti Cruz, j. 15.02.2022). 
+ 
+Bloco 6 
+ 
+Obs. 4: (Im) possibilidade de decretação da prisão preventiva de ofício pelo juiz no âmbito da violência 
+doméstica e familiar contra a mulher 
+ 
+
+ 
+ 
+27 
+www.g7juridico.com.br 
+Lei n. 11.340/06, art. 20: “Em qualquer fase do inquérito policial ou da instrução criminal, caberá a prisão 
+preventiva do agressor, decretada pelo juiz, de ofício, a requerimento do Ministério Público ou mediante 
+representação da autoridade policial.” 
+ 
+✓ O art. 20 da Lei 11340/2016 corresponde à antiga redação do art. 311 do CPP e, nesse ponto, o aluno 
+deve entender que houve evolução legislativa quanto à proteção da imparcialidade do juiz. 
+✓ De acordo com a doutrina, o trecho previsto no art. 20 da Lei 11340/2016 (“de ofício”) não é válido. 
+Assim sendo, não é possível que o juiz decrete a prisão preventiva de ofício.  
+ 
+STJ: “(...) Diversamente do alegado pelo Tribunal de origem, não se justificaria uma atuação ex officio do 
+magistrado por se tratar de crime de violência doméstica e familiar contra a mulher, com fundamento no 
+princípio da especialidade. Não obstante o art. 20 da Lei 11.340/2006 ainda autorize a decretação da prisão 
+preventiva de ofício pelo Juiz de direito, tal disposição destoa do atual regime jurídico. A atuação do juiz de 
+ofício é vedada independentemente do delito praticado ou de sua gravidade, ainda que seja de natureza 
+hedionda, e deve repercutir no âmbito da violência doméstica e familiar (...)”. (STJ, RHC 145.225/RO, Rel. Min. 
+Rogerio Schietti Cruz, j. 15.02.2022, DJe 22.03.2022).   
+ 
+Obs. 5: (Im) possibilidade de decretação de outras medidas cautelares de ofício pelo juiz, ainda que de 
+natureza diversa 
+Segundo o professor, a impossibilidade se estende à aplicação de qualquer medida cautelar de ofício. 
+ 
+CPP, art. 127: “O juiz, de ofício, a requerimento do Ministério Público ou do ofendido, ou mediante 
+representação da autoridade policial, poderá ordenar o sequestro, em qualquer fase do processo ou ainda 
+antes de oferecida a denúncia ou queixa.” 
+ 
+Lei 9.296/96, art. 3º: “A interceptação das comunicações telefônicas poderá ser determinada pelo juiz, de 
+ofício ou a requerimento: 
+I – da autoridade policial, na investigação criminal; 
+II – do representante do Ministério Público, na investigação criminal e na instrução processual penal.” 
+ 
+
+ 
+ 
+28 
+www.g7juridico.com.br 
+Lei 9.296/96, art. 8º-A: “Para investigação ou instrução criminal, poderá ser autorizada pelo juiz, a 
+requerimento da autoridade policial ou do Ministério Público, a captação ambiental de sinais 
+eletromagnéticos, ópticos ou acústicos, quando: (Incluído pela Lei n. 13.964/19)” 
+I – a prova não puder ser feita por outros meios disponíveis e igualmente eficazes; e 
+II – houver elementos probatórios razoáveis de autoria e participação em infrações criminais cujas penas 
+máximas sejam superiores a 4 (quatro) anos ou em infrações penais conexas.  
+ 
+2.2.3. Princípio tácito da individualização da prisão cautelar.  
+ 
+No Direito Penal, o aluno estuda o princípio da individualização da pena. A partir desse princípio, alguns 
+julgados do STF trazem o uso da terminologia “princípio tácito da individualização da prisão cautelar”.  
+A prisão cautelar, bem como outras medidas cautelares, é sempre medida excepcional. O uso de tais medidas 
+sempre deve ser feito de modo individualizado (tal como as penas). A individualização, neste caso, refere-se 
+à devida fundamentação para a aplicação da medida. 
+ 
+✓ A gravidade em abstrato do delito não justifica a prisão cautelar. É necessária a gravidade em abstrato. 
+ 
+Constituição Federal 
+“Art. 5º (...)  
+LXI – ninguém será preso senão em flagrante delito ou por ordem escrita e fundamentada de autoridade 
+judiciária competente, salvo nos casos de transgressão militar ou crime propriamente militar, definidos em 
+lei;” 
+ 
+Constituição Federal 
+“Art. 93 (...)  
+IX – todos os julgamentos dos órgãos do Poder Judiciário serão públicos, e fundamentadas todas as decisões, 
+sob pena de nulidade, podendo a lei limitar a presença, em determinados atos, às próprias partes e a seus 
+advogados, ou somente a estes, em casos nos quais a preservação do direito à intimidade do interessado no 
+sigilo não prejudique o interesse público à informação;” 
+ 
+Rol exemplificativo de decisões não fundamentadas (CPP, art. 315, §2º, incluído pela Lei n. 13.964/19).  
+
+ 
+ 
+29 
+www.g7juridico.com.br 
+O Pacote Anticrime alterou a redação do art. 315 do CPP e inseriu o §2º. Neste dispositivo, agora, há um rol 
+exemplificativo de decisões não fundamentadas.  
+ 
+Veja o art. 315 do CPP (antiga e nova redação): 
+ 
+CPP - (Antes da Lei n. 13.964/19) 
+“Art. 315. A decisão que decretar, substituir ou denegar a prisão preventiva será sempre motivada.” 
+ 
+CPP - (Depois da Lei n. 13.964/19) 
+“Art. 315. A decisão que decretar, substituir ou denegar a prisão preventiva será sempre motivada e 
+fundamentada. 
+§1º Na motivação da decretação da prisão preventiva ou de qualquer outra cautelar, o juiz deverá indicar 
+concretamente a existência de fatos novos ou contemporâneos que justifiquem a aplicação da medida 
+adotada. (princípio da contemporaneidade) 
+§2º Não se considerada fundamentada qualquer decisão judicial, seja ela interlocutória, sentença ou acórdão, 
+que: 
+I – limitar-se à indicação, à reprodução ou à paráfrase de ato normativo, sem explicar sua relação com a causa 
+ou com a questão decidida; 
+II – empregar conceitos jurídicos indeterminados, sem explicar o motivo concreto de sua incidência no caso; 
+III – invocar motivos que se prestariam a justificar qualquer outra decisão; 
+IV – não enfrentar todos os argumentos deduzidos no processo capazes de, em tese, infirmar a conclusão 
+adotada pelo julgador; 
+V – limitar-se a invocar precedente ou enunciado de súmula, sem identificar seus fundamentos determinantes 
+nem demonstrar que o caso sob julgamento se ajusta àqueles fundamentos; 
+VI – deixar de seguir enunciado de súmula, jurisprudência ou precedente invocado pela parte, sem demonstrar 
+a existência de distinção no caso em julgamento ou a superação do entendimento.” 
+ 
+Exemplo: “A” brigou com “B” em 2018 e o ameaçou de morte. Diante disso, vislumbra-se que não é possível, 
+em 2025, decretar a prisão preventiva de “A” por ocasião da ameaça feita há 7 anos. 
+✓ A situação de perigo que justifica eventual medida cautelar deve ser contemporânea à decisão que a 
+decretou. 
+ 
+
+ 
+ 
+30 
+www.g7juridico.com.br 
+Obs.: O §2º do art. 315 do CPP é, de certa forma, uma cópia do art. 489, §1º do CPC.  
+✓ No CPC, o dispositivo foi inserido no capítulo que trata da sentença. 
+✓ No CPP, o parágrafo foi inserido no capítulo que trata da prisão preventiva. A despeito disso, pela 
+leitura do artigo de lei, é possível perceber que ela é válida para qualquer decisão judicial no âmbito 
+processual penal. Trata-se, portanto, de regra geral. 
+ 
+Se o juiz não fundamentar a decisão judicial, haverá uma nulidade em virtude da carência da fundamentação. 
+Essa nulidade foi acrescentada pelo Pacote Anticrime ao inciso V do art. 564 do CPP: 
+ 
+CPP, art. 564: “A nulidade ocorrerá nos seguintes casos: 
+(...) 
+V – em decorrência de decisão carente de fundamentação;” 
+ 
+Obs. 5: Fundamentação per relationem (ou aliunde) 
+Fundamentação per relationem ou aliunde é aquela em que o juiz aproveita uma fundamentação constante 
+em peça alheia. 
+Em suma: a fundamentação per relationem ocorre quando o magistrado adota como sendo sua a manifestação 
+do MP, do delegado de polícia, etc. 
+ 
+Questão: A fundamentação per relationem é válida? 
+1ª Corrente: a fundamentação per relationem não é possível. Segundo Antônio Magalhães Gomes Filho, quem 
+tem a obrigação de fundamentar é o juiz. Assim sendo, ele não pode fazer referência à fundamentação das 
+partes, pois estas são parciais.  
+2ª Corrente: essa fundamentação per relationem é possível.  
+ 
+STJ: “(...) É válida a utilização da técnica da fundamentação per relationem, em que o magistrado se utiliza de 
+trechos de decisão anterior ou de parecer ministerial como razão de decidir, desde que a matéria haja sido 
+abordada pelo órgão julgador, com a menção a argumentos próprios, como na espécie, uma vez que a 
+instância antecedente, além de fazer remissão a razões elencadas pelo Juízo natural da causa, indicou os 
+motivos pelos quais considerava necessária a manutenção da prisão preventiva do réu e a insuficiência de sua 
+substituição por medidas cautelares diversas. (...)”. (STJ, 6ª Turma, RHC 94.448/PA, Rel. Min. Rogerio Schietti 
+
+ 
+ 
+31 
+www.g7juridico.com.br 
+Cruz, j. 19/04/2018, DJe 02/05/2018). No mesmo sentido: STJ, 6ª Turma, HC 550.688/SP, Rel. Min. Antônio 
+Saldanha Palheiro, j. 10/03/2020, DJe 17/03/2020. 
+ 
+Obs. 6: Pseudoprincípio da confiança no juiz da causa (ou do processo); 
+Este princípio está sendo usado pelo STJ, mas é duramente criticado pela doutrina. Ele não possui previsão 
+legal ou constitucional. 
+ 
+STJ: “(...) Em matéria de prisão cautelar, deve ser observado o princípio da confiança no juiz do processo, uma 
+vez que está presente no local onde o crime é cometido e conhece as peculiaridades do caso concreto, sendo 
+quem melhor pode avaliar a necessidade da decretação e manutenção da segregação cautelar”. (6ª Turma, 
+HC 289.373/MG, Rel. Min. Marilza Maynard – Desembargadora convocada do TJ/SE –, j. 22.05.2014, DJe 
+05.06.2014). Na mesma linha, em recurso em habeas corpus que discutia a ausência de justa causa para fins 
+de trancamento do processo penal: STJ, 6ª Turma, RHC 171.132/RJ, Rel. Min. Sebastião Reis Júnior, j. 
+07.02.2023, DJe 13.02.2023. 
+ 

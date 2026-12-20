@@ -1,0 +1,1315 @@
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+DIREITO PROCESSUAL CIVIL 
+FERNANDO GAJARDONI 
+AULA 17 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+ 
+Tema: Coisa julgada II e liquidação de sentença 
+ 
+ 
+Sumário 
+1. Conceito 
+2. Espécies 
+3. Dois modelos de coisa julgada 
+4. Elementos da decisão (não) acobertados pela coisa julgada (504) 
+5. Limites objetivos (o quê) 
+6. Limites subjetivos (506) (quem?) 
+7. Concomitância entre duas coisas julgadas: qual prevalece? EAResp 600811/SP – a segunda coisa julgada, salvo se a primeira estiver sendo executada 
+Liquidação de sentença 
+1. Conceito de iliquidez 
+2. Objetivo e cabimento 
+3. Natureza: incidente processual 
+4. Momento: antecedente (salvo 499 e 500, CPC) 
+5. Sentenças determináveis/quantificáveis (491, e 509, § 2º, CPC) 
+6. Hipóteses de não cabimento (impossibilidade de iliquidez) 
+7. Limites (509, § 4º) (exceções: 322, § 2º, 323 e súmula 254/STF)  
+8. Espécies de liquidação de sentença (variável conforme grau de indeterminação – s. 344 STJ 
+9. Natureza da decisão, sucumbência (?) e recurso (1.015 parágrafo) 
+10. Liquidação (procedimento comum) zerada (STJ Resp 1.280.949-SP) 
+11. Liquidação provisória (512) 
+ 
+BLOCO 1 
+ 
+3. Dois modelos de coisa julgada (os efeitos do art. 502 são iguais) 
+ 
+
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+Os efeitos do art. 502 são iguais para esses dos modelos. O que ficar discutido nos dois modelos não muda, sendo 
+imutável e indiscutível. Tem o efeito negativo que impede a reabertura da discussão, a repropositura da ação com 
+mesmo objeto e tem o efeito positivo, que obriga todos os juízes a seguirem aquilo que já decidido na coisa julgada 
+anterior.  
+ 
+Art. 502. Denomina-se coisa julgada material a autoridade que torna imutável e indiscutível a decisão de mérito não 
+mais sujeita a recurso. 
+ 
+a) Sobre o pedido (questão) principal (503) (Comum) 
+ 
+A parte entra com uma ação e faz pedido à luz de dada causa de pedir. Aquilo que vai ficar decidido ali, vai fazer coisa 
+julgada material (efeito positivo e negativo). 
+ 
+Ex: ação de reintegração de posse – se decidiu que alguém é esbulhador e tem que desocupar a área, há  coisa julgada, 
+o esbulhador deverá desocupar a área. 
+ 
+Ex2: Em uma ação para anular a cláusula 13 do contrato, que trata da multa contratual, que o juiz julgou procedente, 
+há coisa julgada sobre a questão principal. Houve um pedido e sobre ele que recai a coisa julgada.  
+ 
+Ex3: Se houve eventualmente uma ação por indenização por danos materiais e o réu foi condenado a pagar R$ 30.000 
+reais, há coisa julgada. Decidido que ocorreu aquele evento e que isso gera direito à indenização, ninguém mais discute 
+isso. E todos os juízes dos demais processos são obrigados a seguir essa coisa julgada.  
+ 
+Ex4: Se eventualmente for julgada improcedente uma ação de cobrança de determinado valor, aquilo faz coisa julgada, 
+pois o próprio pedido era cobrança. Se o juiz disse não, imutabilidade e indiscutibilidade, com ninguém mais podendo 
+rever o que ficou decidido.  
+ 
+A coisa julgada sobre o pedido é a coisa julgada tradicional. 
+ 
+ Art. 503. A decisão que julgar total ou parcialmente o mérito tem força de lei nos limites da questão principal 
+expressamente decidida. 
+ 
+b) sobre a questão prejudicial de mérito (503, §§) (Excepcional) 
+ 
+
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+Não é regra. Terá que ser verificado se estão presentes os requisitos que vão permitir que, eventualmente, a coisa 
+julgada recaia sobre a questão prejudicial de mérito. 
+ 
+Requisitos (o V doutrina dominante indica que não é) 
+ 
+Na prova objetiva recomenda-se adotar 4 requisitos. Aqui veremos 5. Na prova aberta deve ser ressaltado que há 
+controvérsia e que tem autores que sustentam que são 5 requisitos. 
+ 
+i) prejudicial de mérito (diferença com preliminar: impeditiva x subordinante) 
+ 
+Questão preliminar é aquela que impede o julgamento do mérito. Para o juiz julgar o mérito ele precisa superar as 
+preliminares.  
+ 
+Exemplos: alegação de inépcia da inicial, de ilegitimidade, de falta de interesse de agir, de falta de interesse, de coisa 
+julgada, de litispendência.  
+ 
+A prejudicial de mérito é aquela questão que subordina o julgamento de mérito. Ela precisa ser discutida antes de se 
+chegar ao mérito. 
+ 
+Ex: Em ação de petição de herança somente se dará a última para quem for filho. Então, a definição da filiação é uma 
+prejudicial ao mérito da petição de herança.  
+ 
+Ex2: Caso que se tem a cobrança do valor de uma multa. A empresa entra para cobrar uma multa contratual em relação 
+a outra. A empresa ré alega que aquela cláusula que fala da multa é nula. Para o juiz dizer se é precedente ou não o 
+pedido de cobrança do valor da multa, primeiro terá que enfrentar se a cláusula que fala da multa é válida. Se entender 
+que a cláusula é válida, será procedente o pedido de cobrança da multa. Se o juiz entender que a cobrança é inválida, 
+é uma improcedência do pedido de cobrança da multa. Isso porque a definição se a multa é legal ou ilegal é uma 
+questão prejudicial ao mérito, pois subordina o julgamento do mérito. 
+ 
+Ex3: Caso em que se discute ação de despejo. O réu diz que não é locação, mas sim comodato. Não está pagando nada 
+porque o bem foi emprestado, logo não pode ser despejado. A definição se o contrato é despejo ou comodato é 
+subordinante do julgamento do mérito. É uma questão prejudicial de mérito. Se o juiz diz que é locação, será 
+procedente o pedido, subordinando o julgamento de mérito. Se o juiz diz que é comodato, será improcedente o 
+pedido, pois a definição da questão subordina o julgamento do mérito.  
+ 
+
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+Para que a coisa julgada recaia sobre a questão que foi decidida no processo, e não apenas sobre o pedido, é necessário 
+que isso seja subordinante ao processo, que seja questão prejudicial de mérito.  
+ 
+ii) contraditório prévio e efetivo sobre a questão prejudicial (incabível na revelia) 
+ 
+A questão prejudicial de mérito vai fazer coisa julgada se, eventualmente, houver efetivamente debate sobre ela. Ou 
+seja, se houve contraditório.  
+ 
+Ex1: Se entro com ação pedindo a cobrança de multa contratual e o réu contesta, dizendo que a cláusula 15 é nula. Vai 
+haver um debate sobre a questão prejudicial de mérito, que é a validade da cláusula 15. Se houve debate, quando o 
+juiz diz que o pedido é procedente ou improcedente de cobrança, a questão prejudicial sobre a cláusula 15 vai fazer 
+coisa julgada.  
+ 
+Ex2: Entro com ação de petição de herança. Se os herdeiros contestarem e dizerem que esse autor da ação não é filho, 
+começando um debate sobre a existência ou não de filiação, isso é uma questão prejudicial de mérito que está sendo 
+debatida. A coisa julgada recairá sobre ela.  
+ 
+Ex3: Se entro com ação de despejo, o réu não contesta, não diz que é comodato, a definição que é locação para fins 
+de despejo não vai fazer coisa julgada material. Não houve efetivo contraditório.  
+ 
+iii) competência absoluta do juízo (só para a prejudicial fazer coisa julgada) 
+ 
+O juízo que vai decidir o pedido principal, se tiver uma questão prejudicial de mérito, tem que ser competente também 
+para discutir aquele tema que é discutido na questão prejudicial de mérito.  
+ 
+Ex1: Ação de despejo. Se entro com ação de despejo dizendo que o réu não pagou aluguel e quero seu despejo. O 
+pedido principal é o despejo. Se o réu contesta e diz que não pode ser despejado porque não é locatário, não tendo 
+contrato de locação, o que há é comodato e nele não se discute despejo porque não há necessidade de se pagar 
+aluguel. Aqui há uma questão prejudicial de mérito que subordina o julgamento. O juiz que julga o despejo é um juiz 
+da vara cível. E o juiz que julga uma controvérsia contratual sobre a natureza de um contrato, se é locação ou 
+comodato, também é um juiz da vara cível. Logo, o juiz que define o despejo tem competência absoluta para decidir 
+se é comodato ou locação.  
+ 
+Ex2: Pensão por morte na justiça federal – a pessoa perdeu o marido/esposa e entra com ação na justiça federal 
+requerendo a pensão por morte. Mas há um pequeno problema: não havia casamento, mas sim uma união estável. O 
+
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+INSS contesta que não há provas de união estável. O pedido é pensão por morte, mas há uma controvérsia quanto a 
+ser ou não companheiro em união estável. E isso é questão subordinante de mérito. Se é companheiro, será 
+procedente; se não é companheiro, será improcedente a ação de pensão por morte. Mas nesse caso, se reconhecer 
+que houve união estável, não haverá coisa julgada. Isso porque a justiça federal não tem competência para julgar 
+questões de família, em regra. Ela compete às varas de família ou cíveis estaduais.  
+ 
+iv) inexistência de restrições probatórias ou cognitivas (v.g. MS, JEC, etc) 
+ 
+Não pode haver nesse processo restrições probatórias e cognitivas. Para a coisa julgada recair sobre a questão 
+prejudicial, não pode haver limitações cognitivas ou probatórias para o juiz julgar o processo. Existem processos que 
+o juiz não pode aprofundar muito na investigação porque a lei veda determinado tipo de provas ou a lei veda 
+determinado aprofundamento. Ex: Mandado de segurança que somente pode ser julgado com prova documental, 
+prova pré-constituída.  
+ 
+Nos juizados especiais cíveis somente cabe perícia oralizada. Não cabe laudo, a perícia tradicional do CPC. 
+ 
+Nesses dois procedimentos, ainda que o juiz decida uma questão prejudicial de mérito, ela não faz coisa julgada 
+material, podendo ser rediscutida em outro processo. Isso porque aqui há limitações probatórias e cognitivas. 
+ 
+Para a maioria da doutrina são esses 4 requisitos.  
+ 
+v) parte dispositiva da sentença (decidida expressa e incidentalmente) (???) 
+ 
+Há autores que entendem que são 5 requisitos.  
+ 
+Entendem que a questão prejudicial de mérito deve estar expressa e incidentalmente na parte dispositiva da sentença. 
+Isso porque o art. 503 diz isso. Diz que fará coisa julgada a questão prejudicial de mérito decidido incidentalmente de 
+modo expresso.  Quando fala “de modo expresso”, para o professor significa que como a parte dispositiva da sentença 
+é a parte da sentença sobre a qual recai a coisa julgada, para que fizesse coisa julgada era necessário que o juiz lançasse 
+lá o reconhecimento da questão prejudicial de mérito.   
+ 
+Porém, vários autores dizem que isso não é requisito do art. 503.  
+ 
+§ 1º O disposto no caput aplica-se à resolução de questão prejudicial, decidida expressa e incidentemente no processo, 
+se: 
+
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+I - dessa resolução depender o julgamento do mérito; 
+II - a seu respeito tiver havido contraditório prévio e efetivo, não se aplicando no caso de revelia; 
+III - o juízo tiver competência em razão da matéria e da pessoa para resolvê-la como questão principal. 
+§ 2º A hipótese do § 1º não se aplica se no processo houver restrições probatórias ou limitações à cognição que 
+impeçam o aprofundamento da análise da questão prejudicial. 
+ 
+ATENÇÃO: fim da ação declaratória incidental (salvo 433 CPC) 
+ 
+No CPC de 1973, para que houvesse coisa julgada sobre a questão prejudicial de mérito, a parte tinha que pedir. Ou 
+seja, tinha que apresentar no meio do próprio processo a ação declaratória incidental. No CPC vigente não precisa 
+pedir. A questão prejudicial de mérito faz coisa julgada independente de uma ação declaratória incidental, com pedido 
+formal. 
+ 
+Em regra, não existe mais no sistema brasileiro a ação declaratória incidental para fins de coisa julgada sobre questão 
+prejudicial de mérito.  
+ 
+Exceção: Art. 433 do CPC- mantém viva a ação declaratória incidental para fins de reconhecimento sobre falsidade de 
+documento apresentado no processo.  
+ 
+ Art. 433. A declaração sobre a falsidade do documento, quando suscitada como questão principal, constará da parte 
+dispositiva da sentença e sobre ela incidirá também a autoridade da coisa julgada. 
+ 
+Ele exige que se a parte quiser, no curso do processo, se reconheça que determinado documento apresentado é falso, 
+a parte tem que pedir.  
+ 
+4. Elementos da decisão (não) acobertados pela coisa julgada (504) 
+ 
+Art. 504. Não fazem coisa julgada: 
+I - os motivos, ainda que importantes para determinar o alcance da parte dispositiva da sentença; 
+II - a verdade dos fatos, estabelecida como fundamento da sentença. 
+ 
+a) fundamentação (salvo questões prejudiciais de mérito na forma do 503 §§) 
+ 
+b) verdade dos fatos (fatos relatados no processo) 
+ 
+
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+Para o juiz decidir, ele vai ter que falar dos fatos, estabelecer uma verdade e fazer uma fundamentação do porquê ele 
+acolhe ou desacolhe aqueles fatos e, eventualmente, aplicar o direito a eles.  
+ 
+Logo, nada disso que está na fundamentação, como regra, faz coisa julgada.  
+ 
+Exceção: a fundamentação e a verdade dos fatos estabelecida no processo não fazem coisa julgada, salvo se essas 
+questões foram decididas como prejudicial de mérito na forma do art. 503.  
+ 
+O art. 504, hoje, é excepcionado pela regra do art. 503, §§s.  
+ 
+Bloco 2 
+ 
+5. Limites objetivos (o quê) 
+ 
+Limites objetivos significa perguntar sobre o quê recai a coisa julgada? 
+ 
+Como regra, ela recai sobre o pedido principal e as questões prejudiciais de mérito julgadas com base no art. 503, §s. 
+ 
+Todo o resto que o juiz falou na sentença, fundamentação e verdade dos fatos, isso não é imutável e indiscutível. 
+ 
+O que não foi decidido, não faz coisa julgada. E o que foi decidido sem ser dentro do art. 503, caput e §s, questões 
+sobre o pedido e questão sobre questão prejudicial de mérito, não teremos coisa julgada material.  
+ 
+Se entro com ação de indenização por danos materiais e perder, poderia depois entrar com ação de indenização por 
+danos morais. Isso porque isso não foi pedido na primeira, logo não houve decisão.  
+ 
+a) princípio do deduzível/dedutivo (508 – eficácia preclusiva da coisa julgada) (CUIDADO com a mudança da causa de 
+pedir) 
+ 
+ 
+Dentro de uma mesma causa de pedir ou dentro de um mesmo fundamento de defesa, cabem “n” alegações. Ex: Posso 
+entrar com ação contra você, em razão de um acidente de trânsito, e dizer que você, agindo com culpa (causa de pedir 
+– agir com culpa), bateu no meu carro. E, dentro dessa causa de pedir culpa, os fundamentos invocados é que você 
+estava bêbado, dando marcha ré na contramão. Eu poderia alegar vários outros fundamentos, mas só alego esse. 
+Poderia dizer também que você estava bêbado, de marcha ré, na contramão, sem carteira, em excesso de velocidade, 
+mexendo no rádio e falando no celular.  
+
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+ 
+O art. 508 diz que, uma vez julgado o processo com a  causa de pedir culpa, em que o autor alegou três fundamentos, 
+julgado improcedente o pedido, consideram-se deduzidas, como se o autor tivesse falado os demais fundamentos e 
+repelidos, todos os demais os fundamentos que o autor poderia ter feito para sustentar sua tese (culpa). Isso para 
+evitar que a pessoa entre com a ação com fundamento na culpa (alegando estar bêbado, de marcha ré, na contramão) 
+e depois, após um mês, se ajuíze outra ação, dizendo que é por culpa, mas agora em razão de excesso de velocidade, 
+mexendo no celular, trocando a pilha do rádio e, também, porque ele estava sem carteira.  O juiz, ao receber essa 
+ação, vai aplicar a eficácia preclusiva da coisa julgada do art. 508 do CPC. Ele vai dizer que dentro da causa de pedir 
+culpa, se alegou três fundamentos e os demais não alegados consideram-se deduzidos e repelidos, como se tivesse 
+feito e sido rejeitados. Em razão disso, se indefere a inicial.  
+ 
+Art. 508. Transitada em julgado a decisão de mérito, considerar-se-ão deduzidas e repelidas todas as alegações e as 
+defesas que a parte poderia opor tanto ao acolhimento quanto à rejeição do pedido. 
+ 
+E isso vale tanto para quando se pede, dentro da mesma causa de pedir os fundamentos, como vale também para as 
+causas de defesa, para a tese de defesa. Uma vez alegado pela defesa que houve, dentro da causa de pedir, da causa 
+de defesa, uma alegação, consideram-se deduzidas e repelidas todas as alegações. Tanto aquelas em favor do autor, 
+como em favor do réu. Tem que ser assim, senão o processo não termina nunca.  
+ 
+O princípio do deduzível/dedutível repele e considera apresentadas e repelidas todas as alegações dentro da mesma 
+causa de pedir. Se houver nova ação com nova causa de pedir, não se aplica o art. 508, devendo o juiz julgar a nova 
+ação. 
+ 
+Ex: Se entro com ação de rescisão de contrato por conta de violação à cláusula 13 e o juiz julga improcedente, isso não 
+impede entrar com nova ação de rescisão por onerosidade excessiva. É outro fundamento, logo o juiz deve julgar a 
+segunda ação.  
+ 
+b) mitigação dos limites objetivos  
+ 
+A coisa julgada material é ensinada visando a segurança jurídica. A coisa julgada é uma qualidade dos efeitos da 
+sentença, é uma autoridade, garantindo a imutabilidade e a indiscutibilidade, os efeitos positivos e negativos. Depois 
+que transitou em julgado, para mexer na coisa julgada, só por rescisória. Se estiverem explicitamente presentes as 
+hipóteses do art. 966 do CPC. 
+ 
+
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+O problema é o seguinte: o grande problema é a insegurança da interpretação do STF quanto à coisa julgada. A pretexto 
+de mitigar a coisa julgada, o STF, anualmente, vem afastando os efeitos da coisa julgada, muitas vezes, 
+independentemente de ação rescisória, por meio da afirmação de que, quando ele decidir que algo é inconstitucional, 
+todas as decisões, ainda que transitadas em julgado, que estiverem em contrariedade com aquilo que ele decidir, 
+perdem os efeitos. Se está no campo da eficácia e não da validade. Ou seja, o STF diz que quando decide que algo é 
+inconstitucional, essa decisão gera ineficácia de todas as demais decisões que foram proferidas no âmbito do sistema 
+de justiça, ainda que já transitadas em julgado. 
+ 
+Isso fomenta a insegurança jurídica.  
+ 
+i) relações continuativas) (505) (cj rebus sic stantibus). ATENÇÃO: coisa julgada em matéria tributária - súmula 239 do 
+STF (lançamento) e temas 885 e 881 STF 
+ 
+Art. 505. Nenhum juiz decidirá novamente as questões já decididas relativas à mesma lide, salvo: 
+I - se, tratando-se de relação jurídica de trato continuado, sobreveio modificação no estado de fato ou de direito, caso 
+em que poderá a parte pedir a revisão do que foi estatuído na sentença; 
+II - nos demais casos prescritos em lei. 
+ 
+O art. 505 diz que não relações continuativas a decisão é rebus sic stantibus. Significa que a decisão pode mudar se os 
+fatos subjacentes à demanda forem alterados. Por exemplo: ocorre nas ações de família – há a guarda estabelecida 
+em favor do pai; alimentos fixados em um terço do salário mínimo; visitas de final de semana. Essa é uma situação 
+fática decidida em coisa julgada material. Mas se as circunstâncias fáticas se alterarem, com a criança sendo vítima de 
+agressão; o pai melhorou ou perdeu o emprego; ou as visitas de final de semana não funcionam mais porque o pai 
+voltou a morar na cidade em que vivem os filhos, nesses casos, admite-se a revisão da coisa julgada. Na verdade, não 
+seria revisão da coisa julgada, mas sim readmite-se  a rediscussão do caso, pois a situação de fato mudou.  
+ 
+Não é que não exista coisa julgada nas ações de família. Ela existe na mesma situação de fato. Se mudou as 
+circunstâncias de fato, podemos reabrir a discussão sem violar a coisa julgada, pois a coisa julgada aqui é rebus sic 
+stantibus, só durando enquanto os fatos forem os mesmos.  
+ 
+O STF deu um passo além ao julgar matéria tributárias nos temas 885 e 881 
+ 
+Tema 885 STF:  
+ 
+
+ 
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+1. As decisões do STF em controle incidental de constitucionalidade, anteriores à instituição do regime de repercussão 
+geral, não impactam automaticamente a coisa julgada que se tenha formado, mesmo nas relações jurídicas tributárias 
+de trato sucessivo.  
+ 
+2. Já as decisões proferidas em ação direta ou em sede de repercussão geral interrompem automaticamente os efeitos 
+temporais das decisões transitadas em julgado nas referidas relações, respeitadas a irretroatividade, a anterioridade 
+anual e a noventena ou a anterioridade nonagesimal, conforme a natureza do tributo. 
+ 
+Ele decidiu que, em matéria tributária, a coisa julgada, em se tratando de relação jurídica continuativa, na verdade, 
+perde os efeitos a partir do momento em que o STF decidir determinada questão em sentido contrário.  
+ 
+O STF decidiu o seguinte: existiam determinadas pessoas que tinham títulos executivos judiciais que garantiam que 
+elas pagassem tributos na alíquota 2 e não na alíquota 3. Existem determinadas pessoas que obtinham uma isenção 
+legal do tributo durante toda a produção da operação “A” ou “B”. As pessoas vinham cumprindo isso. Isso gerava um 
+desequilíbrio mercadológico, já que essa empresa tinha um benefício fiscal, produzindo de modo mais barato seus 
+produtos e as outras não produziam, não tendo o mesmo benefício. Alguns anos depois da coisa julgada, o STF analisa 
+a legalidade e constitucionalidade das leis que instituíram aquela isenção, ou aquele alíquota menor, e entende que 
+são inconstitucionais.  
+ 
+O que ocorre com os títulos executivos judiciais, ainda que transitados em julgado, ainda que vencido o prazo de 2 
+anos para a rescisória, formados anteriormente a essa decisão? 
+ 
+Conforme o STF, eles param de gerar efeitos.  
+ 
+O STF relativizou por completo a coisa julgada por entender que as relações jurídicas tributárias, de certo modo, são 
+continuativas, logo, a declaração de inconstitucionalidade gera a ineficácia desses títulos executivos.     
+ 
+Tema 881 STF:  
+1. As decisões do STF em controle incidental de constitucionalidade, anteriores à instituição do regime de repercussão 
+geral, não impactam automaticamente a coisa julgada que se tenha formado, mesmo nas relações jurídicas tributárias 
+de trato sucessivo.  
+2. Já as decisões proferidas em ação direta ou em sede de repercussão geral interrompem automaticamente os efeitos 
+temporais das decisões transitadas em julgado nas referidas relações, respeitadas a irretroatividade, a anterioridade 
+anual e a noventena ou a anterioridade nonagesimal, conforme a natureza do tributo. 
+ 
+
+ 
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+ii) coisa julgada inconstitucional (525, §§ 12, 14, 15 e 535, §§ 5, 7º e 8º): Tema 100 STf (JEC) e QO na AR 2876/STF 
+(geral) 
+ 
+Quando se tem um juiz para julgar um processo, presume-se que esse juiz não vai desobedecer o STF. Mas, às vezes, 
+mesmo havendo decisão do STF, em controle abstrato ou concentrado de constitucionalidade, o juiz julga contra. Se 
+o juiz decidiu contra o pedido do STF, a rigor a parte deveria recorrer. Se ela não recorre, transita em julgado. Nesse 
+caso, esse monte de dispositivo do CPC trata da coisa julgada inconstitucional, que se relaciona àquilo que ficou 
+decidido e que viola a CF.  
+ 
+O CPC diz que, quando se tratar de coisa julgada inconstitucional, formada após decisão do STF que não permite essa 
+decisão, não precisa de rescisória. Pode a parte ré, por mera alegação no processo, por impugnação ao cumprimento 
+de sentença, alegar a inexigibilidade do título.  
+ 
+Art. 525. Transcorrido o prazo previsto no art. 523 sem o pagamento voluntário, inicia-se o prazo de 15 (quinze) dias 
+para que o executado, independentemente de penhora ou nova intimação, apresente, nos próprios autos, sua 
+impugnação. 
+ 
+§ 12. Para efeito do disposto no inciso III do § 1º deste artigo, considera-se também inexigível a obrigação reconhecida 
+em título executivo judicial fundado em lei ou ato normativo considerado inconstitucional pelo Supremo Tribunal 
+Federal, ou fundado em aplicação ou interpretação da lei ou do ato normativo tido pelo Supremo Tribunal Federal 
+como incompatível com a Constituição Federal , em controle de constitucionalidade concentrado ou difuso. 
+§ 13. No caso do § 12, os efeitos da decisão do Supremo Tribunal Federal poderão ser modulados no tempo, em atenção 
+à segurança jurídica. 
+§ 14. A decisão do Supremo Tribunal Federal referida no § 12 deve ser anterior ao trânsito em julgado da decisão 
+exequenda. 
+ 
+Art. 535 
+ 
+§ 5º Para efeito do disposto no inciso III do caput deste artigo, considera-se também inexigível a obrigação reconhecida 
+em título executivo judicial fundado em lei ou ato normativo considerado inconstitucional pelo Supremo Tribunal 
+Federal, ou fundado em aplicação ou interpretação da lei ou do ato normativo tido pelo Supremo Tribunal Federal 
+como incompatível com a Constituição Federal , em controle de constitucionalidade concentrado ou difuso. 
+§ 7º A decisão do Supremo Tribunal Federal referida no § 5º deve ter sido proferida antes do trânsito em julgado da 
+decisão exequenda. 
+§ 8º Se a decisão referida no § 5º for proferida após o trânsito em julgado da decisão exequenda, caberá ação rescisória, 
+cujo prazo será contado do trânsito em julgado da decisão proferida pelo Supremo Tribunal Federal. 
+ 
+E se o julgar enquanto não havia decisão do STF dizendo que aquilo era inconstitucional? 
+ 
+Nesse caso não há coisa julgada inconstitucional. Não havia decisão do STF. Nesse caso, esse título não é inexigível, 
+mas a parte prejudicada pode, no prazo de 2 anos, a partir da decisão do STF, entrar com ação rescisória para poder 
+anular aquela decisão que se tornou supervenientemente inconstitucional.  
+ 
+
+ 
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+O STF, primeiro no tema 100 e depois na Questão de Ordem 2876 STF, mudou tudo que estava na lei. 
+ 
+Acabou por declarar uma inconstitucionalidade parcial do §15, do art. 525 e §7º do art. 525, dando uma interpretação 
+conforme a constituição, para dizer o seguinte: 
+ 
+Tema 100 STF 
+ 
+Tese de julgamento:  
+“1) é possível aplicar o artigo 741, parágrafo único, do CPC/1973, atual art. 535, § 5º, do CPC/2015 aos feitos 
+submetidos ao procedimento sumaríssimo, desde que o trânsito em julgado da fase de conhecimento seja posterior a 
+27.8.2001; e  
+ 
+2) é admissível a invocação como fundamento da inexigibilidade de ser o título judicial fundado em ‘aplicação ou 
+interpretação tida como incompatível com a Constituição’ quando houver pronunciamento jurisdicional, contrário ao 
+decidido pelo Plenário do Supremo Tribunal Federal, seja no controle difuso, seja no controle concentrado de 
+constitucionalidade;  
+ 
+3) O art. 59 da Lei 9.099/1995 não impede a desconstituição da coisa julgada quando o título executivo judicial se 
+amparar em contrariedade à interpretação ou sentido da norma conferida pela Suprema Corte, anterior ou posterior 
+ao trânsito em julgado, admitindo, respectivamente, o manejo (i) de impugnação ao cumprimento de sentença ou (ii) 
+de simples petição, a ser apresentada em prazo equivalente ao da ação rescisória.” 
+ 
+No juizado, apesar de não se admitir rescisória, é possível se admitir a desconstituição da coisa julgada quando o título 
+executivo se amparar em contrariedade à interpretação ou sentido da norma conferida pela Suprema Corte, anterior 
+ou posterior ao trânsito em julgado, admitindo, respectivamente, o manejo (i) de impugnação ao cumprimento de 
+sentença ou (ii) de simples petição, a ser apresentada em prazo equivalente ao da ação rescisória. 
+ 
+Ou seja, se o STF decidir que determinada interpretação é incompatível com a CF, não interessa se na época que o juiz 
+decidiu o STF já tinha decidido ou se o último decidiu 20 anos depois. Se o STF entender que é inconstitucional, será 
+inconstitucional, podendo a parte alegar por mera petição no âmbito dos juizados especiais. O título, por 
+consequência, será considerado inexigível.  
+ 
+Primeiro o STF fez para o juizado e depois acabou fazendo para todos. No julgamento da QO na AR 2876 acabou 
+entendendo que há aí uma inconstitucionalidade incidental do §14 e §7º, ambos do art. 525, porque o interessado 
+poderá apresentar arguição de  e inexigibilidade do título executivo judicial amparado em norma jurídica ou 
+
+ 
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+interpretação jurisdicional considerada inconstitucional pelo STF, seja a decisão do STF anterior ou posterior ao 
+trânsito em julgado da decisão exequenda, salvo preclusão. 
+ 
+A partir dessa interpretação do STF, se tem um título executivo, a qualquer momento, se o STF diz que a interpretação 
+é inconstitucional, esse título é inexigível e portanto, a parte pode, por mera petição, por impugnação ao cumprimento 
+de sentença, pela ação rescisória, arguir a inexigibilidade. 
+ 
+QO na AR 2876 STF 
+ 
+Teses de julgamento: “O § 15 do art. 525 e o § 8º do art. 535 do Código de Processo Civil devem ser interpretados 
+conforme a Constituição, com efeitos ex nunc, no seguinte sentido, com a declaração incidental de 
+inconstitucionalidade do § 14 do art. 525 e do § 7º do art. 535:  
+ 
+1. Em cada caso, o Supremo Tribunal Federal poderá definir os efeitos temporais de seus precedentes vinculantes e 
+sua repercussão sobre a coisa julgada, estabelecendo inclusive a extensão da retroação para fins da ação rescisória ou 
+mesmo o seu não cabimento diante do grave risco de lesão à segurança jurídica ou ao interesse social.  
+ 
+2. Na ausência de manifestação expressa, os efeitos retroativos de eventual rescisão não excederão cinco anos da data 
+do ajuizamento da ação rescisória, a qual deverá ser proposta no prazo decadencial de dois anos contados do trânsito 
+em julgado da decisão do STF.  
+ 
+3. O interessado poderá apresentar a arguição de inexigibilidade do título executivo judicial amparado em norma 
+jurídica ou interpretação jurisdicional considerada inconstitucional pelo STF, seja a decisão do STF anterior ou posterior 
+ao trânsito em julgado da decisão exequenda, salvo preclusão (Código de Processo Civil, arts. 525, caput, e 535, 
+caput)”. 
+ 
+iii) relativização da coisa julgada (DNA e desapropriação) (Dinamarco) 
+ 
+Quando a coisa julgada é formada em ambiente de provas cujo avanço tecnológico científico se provaram incapazes 
+de revelar a verdade ou com base em fraude processual manifesta, seria possível relativizar a coisa julgada, 
+independente do prazo da rescisória, para afastar a ilegalidade ou injustiça da decisão.  
+ 
+Exemplos clássicos: investigação de paternidade e desapropriações com base em laudos falsos. 
+ 
+
+ 
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+Antigamente se julgava investigação de paternidade com base no tipo sanguíneo. O problema é que, tecnicamente, 
+era meio inseguro. O problema é que, tempo depois, passado o tempo da rescisória, surge um exame novo, o DNA, 
+que garante 99,89% de certeza. Havendo conflito entre os exames anteriores e o de DNA, seria possível pedir a revisão 
+do reconhecimento de paternidade? 
+ 
+A jurisprudência relativizou o rigor e passou a admitir a revisional de paternidade quando a tecnologia permitir a 
+descoberta da verdade por meio de novas provas. 
+O segundo caso é o de desapropriações com base em laudos falsos. Houve várias desapropriações acontecidas no 
+Brasil em que tinha quadrilhas que avaliavam terras por valores altíssimos, com o juiz homologando esses valores. 
+Anos depois se descobre que tais valores foram ultra valorizados por conta da prática de crimes. Não dá mais para se 
+fazer rescisória. Aqui se permitiu a revisão dessas avaliações independente de rescisórias, por meio de ação revisional 
+com base na teoria da desconsideração da personalidade jurídica. 
+ 
+O professor critica essa nomenclatura da “relativização da coisa julgada” pois, na verdade, não se relativiza, mas sim 
+desconsidera a coisa julgada. O nome “desconsideração da coisa julgada” seria mais adequado.  
+ 
+Bloco 3 
+ 
+6. Limites subjetivos (506) (quem?) 
+ 
+Quando estudamos a coisa julgada, estudamos limites objetivos e subjetivos. Os limites objetivos dizem respeito ao 
+que é alcançado pela coisa julgada, o que é alcançado por essa autoridade, vista como imutabilidade e indiscutibilidade 
+dos efeitos da decisão.  
+ 
+No limite subjetivo da coisa julgada nós investigamos quem é alcançado pela coisa julgada, quem é atingido pela 
+imutabilidade, pela indiscutibilidade dos efeitos da decisão. Estabelece o art. 506 do CPC: 
+ 
+Art. 506. A sentença faz coisa julgada às partes entre as quais é dada, não prejudicando terceiros. 
+ 
+Quem está no processo é o alcançado pela qualidade dos efeitos da decisão chamada de coisa julgada. Quem não é 
+parte do processo não tem problema de querer rediscutir uma decisão transitada em julgado.  
+ 
+Ex: Se no processo ficou decidido que o réu cometeu fraude à execução e que o último, por exemplo, passou para 
+terceiro essa moto, para fugir da responsabilidade patrimonial para pagamento das dívidas, e o juiz decidiu isso para 
+as partes, a decisão para tais partes. Havendo trânsito em julgado, tais partes não podem mais discutir se houve fraude 
+
+ 
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+à execução. No entanto, o terceiro que está com a moto, pode entrar com embargos de terceiro para falar que agiu 
+de boa-fé, que não teve fraude à execução.  
+ 
+O problema é que o art. 506 diz que não é permitido que a coisa julgada prejudique terceiros. Como no exemplo acima. 
+A coisa julgada não alcança o terceiro que adquiriu a moto. Porém, a lei silencia quanto a possibilidade da coisa julgada 
+beneficiar terceiros. A decisão do processo não pode prejudicar terceiros, mas pode beneficiar? 
+ 
+A doutrina se divide em três posições: 
+ 
+a) Ampliou para qualquer situação (Marinoni). 
+ 
+Ela é benéfica para terceiros. Isso está linha do que existe no sistema norte-americano, defendido no Brasil por 
+Marinoni, que defende a aplicação do modelo da “colateral stoppel” 
+ 
+A decisão em determinado processo é óbvio que se aplica para as partes dele. Mas aquela questão que ficou decidida 
+pode beneficiar outra pessoa. Ex: Tenho uma ação contra você e, nessa ação, ficou decidido que você cometeu fraude 
+contra credores, pois você está escondendo patrimônio para poder não responder ao pagamento de suas obrigações. 
+Se comete um vício social, fraude contra credores. Essa decisão só prejudica você e beneficia a mim. Mas essa decisão 
+também poderia beneficiar outro credor que também não recebe a dívida. Se utiliza com efeito de coisa julgada a 
+questão decidida e aplicar no meu processo.  
+ 
+Posição minoritária no Brasil.  
+ 
+b) cuida da hipótese do litisconsórcio unitário (117 e 1.005) 
+ 
+O CPC não fala que a decisão não pode beneficiar terceiro, pois estava considerando as hipóteses do litisconsórcio 
+unitário.   
+ 
+A decisão do litisconsórcio unitário precisa ser idêntica para todos os litisconsortes no mesmo polo. E nessa hipótese 
+específica, se eventualmente tenho decisão favorável a um deles, os outros devem ser beneficiados. Aí entra a ideia 
+do efeito extensivo da apelação do art.1.005, efeito extensivo dos recursos.  
+ 
+Imagine uma situação de litisconsórcio unitário em ação pauliana para anular um negócio jurídico (fraude contra 
+credores), entrando com ação contra comprador e vendedor, aqueles que cometeram a fraude. Quando o juiz julga 
+procedente, o vendedor recorre, mas o comprador não. Para o último transitou em julgado. Mas o recurso do vendedor 
+
+ 
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+é provido pelo tribunal e tal coisa julgada também beneficia o outro, o comprador. Parte da doutrina diz que o código 
+não diz que pode beneficiar terceiro porque, em algumas hipóteses, a coisa julgada irá beneficiar terceiros.  
+ 
+Art. 117. Os litisconsortes serão considerados, em suas relações com a parte adversa, como litigantes distintos, exceto 
+no litisconsórcio unitário, caso em que os atos e as omissões de um não prejudicarão os outros, mas os poderão 
+beneficiar. 
+ 
+Art. 1.005. O recurso interposto por um dos litisconsortes a todos aproveita, salvo se distintos ou opostos os seus 
+interesses. 
+Parágrafo único. Havendo solidariedade passiva, o recurso interposto por um devedor aproveitará aos outros quando 
+as defesas opostas ao credor lhes forem comuns. 
+ 
+c) cuida da hipótese de litisconsórcio unitário (117 e 1.005, parágrafo) e outras (274 CC, processo coletivo, etc). 
+ 
+Na verdade, a coisa julgada só atinge as partes, não pode prejudicar terceiros, podendo vir a beneficiar terceiros na 
+hipótese anterior de litisconsórcio unitário, mas também em outras hipóteses em que a lei prevê que os efeitos da 
+decisão proferida em um processo pode beneficiar a outras pessoas, como ocorre no caso de solidariedade do art. 274 
+do CC, ou no caso de processo coletivo. 
+ 
+No processo coletivo o MP entra com uma ação para pedir a determinada tutela de direitos individuais homogêneos. 
+O juiz julga procedente o pedido. Quem é parte é o autor, por exemplo, uma associação, mas a decisão valerá para 
+todos que estiverem nessa associação e mais quem não tiver. Isso porque, a interpretação que se faz hoje, é que na 
+ação civil pública não precisa estar filiado para ser beneficiado pela atuação da entidade, desde que esteja dentro do 
+feito decidido no processo. Nesse caso, há uma coisa julgada que beneficia terceiros, que sequer fazem parte da 
+associação, mas que em virtude da última ter entrado com ação civil pública (e não ação coletiva por representação, 
+que somente beneficia seus representados), isso beneficia todo mundo.  
+ 
+Efeitos subjetivos da coisa julgada: regra geral é para atingir quem está no processo. Porém, nunca vi prejudicar 
+terceiros, mas pode em algumas hipóteses beneficiar terceiros, como no caso do litisconsórcio unitário, da 
+solidariedade e do processo coletivo.  
+ 
+7. Concomitância entre duas coisas julgadas: qual prevalece? EAResp 600811/SP – a segunda coisa julgada, salvo se 
+a primeira estiver sendo executada 
+ 
+
+ 
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+Imagine que se tenha uma coisa julgada dizendo que se deve determinado valor, transitada em julgado. E há outro 
+processo que discutiu exatamente a mesma coisa e disse que não se deve nada. Há dois processos transitados em 
+julgado: um primeiro julgado procedente e um segundo julgado improcedente.  
+ 
+Qual prevalece?  
+ 
+Se tiver no prazo da rescisória, a segunda coisa julgada deve ser rescindida para que prevaleça a primeira. Isso porque 
+a segunda, na verdade, foi julgada em violação à coisa julgada do primeiro.   
+Porém, pode ocorrer de já ter acabado o prazo da rescisória. O STJ, no julgamento do EAResp 600811/SP diz que, 
+quando não for possível rescindir a segunda coisa julgada, ela prevalece sobre a primeira. É a última decisão do 
+judiciário.   
+ 
+Art. 975. O direito à rescisão se extingue em 2 (dois) anos contados do trânsito em julgado da última decisão proferida 
+no processo. 
+ 
+EAResp 600811/SP: 
+PROCESSUAL CIVIL. EMBARGOS DE DIVERGÊNCIA EM AGRAVO EM RECURSO ESPECIAL. DISSENSO ESTABELECIDO 
+ENTRE O ARESTO EMBARGADO E PARADIGMAS INVOCADOS. CONFLITO ENTRE COISAS JULGADAS. CRITÉRIO 
+TEMPORAL PARA SE DETERMINAR A PREVALÊNCIA DA PRIMEIRA OU DA SEGUNDA DECISÃO. DIVERGÊNCIA QUE SE 
+RESOLVE, NO SENTIDO DE PREVALECER A DECISÃO QUE POR ÚLTIMO TRANSITOU EM JULGADO, DESDE QUE NÃO 
+DESCONSTITUÍDA POR AÇÃO RESCISÓRIA. DISCUSSÃO ACERCA DE PONTO SUSCITADO PELA PARTE EMBARGADA DE 
+QUE, NO CASO, NÃO EXISTIRIAM DUAS COISAS JULGADAS. QUESTÃO A SER DIRIMIDA PELO ÓRGÃO FRACIONÁRIO. 
+EMBARGOS DE DIVERGÊNCIA PROVIDOS PARCIALMENTE. 
+ 
+Se a primeira coisa julgada está sendo executada como, por exemplo, o credor tomando medidas para satisfação de 
+seu crédito, nesse caso, o STJ acaba relativizando o que disse no EAResp 600811/SP. Ou seja, quando não é possível 
+rescindir a segunda, vale a segunda, salvo se a primeira coisa julgada já estiver sendo executada. Como já há comandos 
+do judiciário para satisfação do que já está determinado, a consequência prática é que não faz o mínimo sentido que 
+se tende que a cobrança não pode mais ser feita porque outra coisa julgada já disse que nada é devido. Nesse caso se 
+prestigia o comando efetivado em detrimento do outro comando, que é o que valeria, tendo-se em vista que não é 
+mais possível rescindi-lo.   
+ 
+Liquidação de sentença 
+ 
+
+ 
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+É um instrumento cognitivo, se está no processo de conhecimento, mas é um procedimento que quer preparar o título 
+executivo que tem obrigação ilíquida para a fase seguinte, da execução, do cumprimento de sentença.  
+ 
+Não se está aqui na execução de título judicial ,no cumprimento de sentença, mas a liquidação é o tópico da aula de 
+transição entre o processo de conhecimento e a fase de cumprimento de sentença. 
+ 
+1. Conceito de iliquidez (necessidade de cognição judicial) 
+ 
+A liquidação da sentença é para combater um pronunciamento ilíquida. Ela visa dar valor, quantificar a obrigação de 
+um título judicial ilíquido que não indica o valor. Dessa maneira, é preciso entender o que é iliquidez para poder 
+entender quando se utilizará a liquidação de sentença. 
+ 
+A iliquidez é um estado de indeterminação do valor da obrigação que somente pode ser superado a partir da atividade 
+cognitiva do juiz. Tem uma decisão judicial que não diz o valor. Eu consigo dizer o valor sem o juiz me ajudar? Sim, pois 
+é necessário apenas fazer conta. Então essa decisão não é ilíquida, ela é líquida. 
+ 
+Se para definir o valor da obrigação for preciso de atividade cognitiva do juiz, será necessário se utilizar da liquidação 
+de sentença. Ex: Caso em que o juiz determinou que a empresa, o restaurante, pague ao ECAD determinado valor 
+relativo à exibição ou execução de músicas no estabelecimento no período de tanto a tanto. Qual o valor da obrigação? 
+Como se faz essa conta? Será necessário ao juiz nomear um perito. Logo, será necessário do juiz. 
+ 
+2. Objetivo e cabimento: (324, § 1º + 491, § 1º CPC: 3 situações) 
+ 
+O objetivo da liquidação de sentença é fixar o valor da obrigação de quantia que não foi estabelecido no título 
+executivo, desde que dependente da atividade cognitiva do juiz.  
+ 
+Se utilizará a liquidação de sentença em três situações em que o juiz está autorizado a proferir decisões ilíquidas.  
+ 
+Bloco 4 
+ 
+Cabimento da liquidação de sentença 
+ 
+São as hipóteses em que o juiz proferiu decisão ilíquida. E quais são essas hipóteses? 
+ 
+Temos 3 grande hipóteses: 
+
+ 
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+ 
+1ª hipótese: Art. 324, §1º - estabelece situações em que a parte pode formular pedido genérico:  
+ 
+Art. 324. O pedido deve ser determinado. 
+§ 1º É lícito, porém, formular pedido genérico: 
+I - nas ações universais, se o autor não puder individuar os bens demandados; 
+II - quando não for possível determinar, desde logo, as consequências do ato ou do fato; 
+III - quando a determinação do objeto ou do valor da condenação depender de ato que deva ser praticado pelo réu. 
+§ 2º O disposto neste artigo aplica-se à reconvenção. 
+ 
+Como a parte apresenta pedido genérico, o juiz não tendo condições de falar qual é o valor, ele fixa a obrigação e 
+remete para a liquidação de sentença a apuração do quanto devido.  
+ 
+I - nas ações universais, se o autor não puder individuar os bens demandados; não aplica aqui porque ação universal 
+tem relação com entrega de coisa. Nesse caso, é muito improvável que se tenha hipótese de liquidação de sentença 
+para entrega de coisa  
+ 
+II - quando não for possível determinar, desde logo, as consequências do ato ou do fato; 
+III - quando a determinação do objeto ou do valor da condenação depender de ato que deva ser praticado pelo réu. 
+ 
+As hipóteses dos incisos II e III são aquelas em que o juiz pode proferir sentença genérica.  
+ 
+O caso do inciso II se relaciona quando não for possível, desde já, identificar a extensão da obrigação praticada em 
+virtude de ato ilícito. Ex: Caso do atropelamento. O atropelado entra com ação contra o atropelador pedindo 
+tratamento médico, fisioterapêutico, medicação, e o juiz, quando julga o processo, tem o tratamento em andamento, 
+não conseguindo fixar o valor devido. O juiz, então, diz que o atropelador deve pagar indenização ao atropelado a ser 
+fixada em liquidação de sentença. Não é possível, desde já, fixar as consequências do ato ilícito. 
+ 
+O caso do inciso III se relaciona à hipótese em que o valor da obrigação depender de ato a ser praticado pelo réu. Ex: 
+Quero que o réu tenha determinado comportamento com base em um contrato. Se ele não tiver esse comportamento, 
+terá que pagar perdas e danos. Não adianta já discutir as perdas e danos, pois dependerá do comportamento a ser 
+fixado e adotado pelo réu. Nesse caso o pedido é genérico.  
+ 
+Como o juiz pode proferir sentença genérica, a consequência é que podemos precisar da liquidação da sentença. 
+ 
+
+ 
+ 
+ 
+20 
+www.g7juridico.com.br 
+ 
+2ª e 3ª hipóteses: - As outras duas hipóteses estão no art. 491, §1º:  
+ 
+Art. 491. Na ação relativa à obrigação de pagar quantia, ainda que formulado pedido genérico, a decisão definirá desde 
+logo a extensão da obrigação, o índice de correção monetária, a taxa de juros, o termo inicial de ambos e a 
+periodicidade da capitalização dos juros, se for o caso, salvo quando: 
+I - não for possível determinar, de modo definitivo, o montante devido; 
+II - a apuração do valor devido depender da produção de prova de realização demorada ou excessivamente dispendiosa, 
+assim reconhecida na sentença. 
+§ 1º Nos casos previstos neste artigo, seguir-se-á a apuração do valor devido por liquidação. 
+ 
+São hipóteses que autorizam o juiz a proferir sentença genérica quando a apuração do valor devido no processo de 
+conhecimento for muito custosa, muito cara. Então o juiz diz que a pessoa deve e que o valor será definido na fase de 
+liquidação de sentença. Essa é a segunda hipótese. 
+ 
+Terceira hipótese art. 491, §1º – quando a fixação do valor da obrigação fizer atrasar o trâmite do processo.  
+ 
+O professor discorda das hipóteses do art. 491, §1º. Sentença ilíquida é um “câncer” do sistema processual. Ela dá ao 
+agente um título que lhe concede um direito, mas que não pode ser executado, pois não se sabe o valor da obrigação.  
+ 
+A sentença ilíquida submete o credor a ganhar mas não levar. Porque ele ainda tem que passar pela fase cognitiva da 
+obrigação para apurar o valor devido e, somente depois, partir para o cumprimento de sentença para obrigar o 
+devedor a pagar. A sentença ilíquida tem que ser evitada ao máximo, pois contrapõe ao valor constitucional da razoável 
+duração do processo. O CPC, a pretexto de tornar o processo mais barato e mais rápido, diz que quando for caro ou 
+lento fixar o valor devido no próprio processo de conhecimento, o juiz pode falar só que a pessoa deve e o valor da 
+obrigação se vê depois. Se vai ser caro agora no conhecimento, será caro também depois. Se for lento e custoso no 
+processo de conhecimento, também o será na liquidação. Esse art. 491, §1º, leva a possibilidade do desvio funcional 
+do juiz que não quer trabalhar, pois dá trabalho fixar o valor devido.  
+ 
+3. Natureza: incidente processual (salvo 515, § 1º, CPC) 
+ 
+A natureza da liquidação de sentença é de processo de conhecimento. Ela é uma fase, um incidente processual do 
+processo de conhecimento. Isso porque ela é feita nos mesmos autos, em continuidade ao processo de conhecimento, 
+com o juiz prestando atividade precipuamente cognitiva. O juiz vai nela declarar o valor da obrigação. Isso não é 
+execução.  
+ 
+
+ 
+ 
+ 
+21 
+www.g7juridico.com.br 
+ 
+A sua carga é predominantemente cognitivo declaratória. Não é fase de execução nem de cumprimento de sentença.  
+ 
+É como se houvesse um encadeamento. No processo civil brasileiro temos o processo sincrético, que consiste em um 
+processo em que se tem uma unidade processual apenas, em único curso, com várias fases e objetivos diferentes. 
+Regra geral, não há autonomia da fase de liquidação de sentença.  
+ 
+Não se fala em ação de liquidação de sentença, nem em processo de liquidação de sentença, mas em fase de liquidação 
+de sentença.  
+ 
+Exceção 
+ 
+Temos uma exceção prevista no art. 515, §1º: 
+ 
+Art. 515. São títulos executivos judiciais, cujo cumprimento dar-se-á de acordo com os artigos previstos neste Título: 
+§ 1º Nos casos dos incisos VI a IX, o devedor será citado no juízo cível para o cumprimento da sentença ou para a 
+liquidação no prazo de 15 (quinze) dias. 
+ 
+Se refere aos títulos parajudiciais ou paraestatais. São aqueles formados no âmbito de um processo não cível, não 
+estatal e não judicial. 
+ 
+É o caso da sentença penal condenatória. Uma pessoa é condenada por homicídio. O juiz criminal está preocupado em 
+aplicar a pena criminal, mas o código penal estabelece como efeito da condenação o dever de reparar a vítima no cível. 
+A pessoa pode pegar a sentença penal condenatória transitada em julgado e vir executar no cível o valor da indenização 
+a que tem direito. O problema é que a sentença penal condenatória não traz o valor. A pessoa precisa pegar essa 
+sentença e fazer sua liquidação. Todo problema é que a parte não consegue dizer o valor porque a sentença penal, 
+regra geral, não diz nada. Excepcionalmente pode até dizer.  
+ 
+A liquidação é uma fase do processo. Mas não pode ser feita no criminal porque o juiz lá não tem essa competência 
+para apurar o valor devido.  
+ 
+A pessoa, quando vai fazer a liquidação do título paraestatal, da arbitral, estrangeira ou penal condenatória, irá ajuizar 
+uma ação de liquidação.  
+ 
+4. Momento: antecedente (salvo 499 e 500, CPC) 
+ 
+
+ 
+ 
+ 
+22 
+www.g7juridico.com.br 
+ 
+A liquidação, como regra, é antecedente, vem antes do cumprimento de sentença. Vem antes da fase de execução.  
+ 
+Isso porque não se tem como fazer a execução sem a obrigação ser líquida, estando isso no art. 803 do CPC. 
+ 
+Art. 803. É nula a execução se: 
+I - o título executivo extrajudicial não corresponder a obrigação certa, líquida e exigível; 
+II - o executado não for regularmente citado; 
+III - for instaurada antes de se verificar a condição ou de ocorrer o termo. 
+Parágrafo único. A nulidade de que cuida este artigo será pronunciada pelo juiz, de ofício ou a requerimento da parte, 
+independentemente de embargos à execução. 
+ 
+Exceção: hipótese de liquidação incidental (que ocorre no curso da execução). São as hipóteses dos arts. 499 e 500 do 
+CPC, que tratam da conversão da obrigação de fazer, não fazer e dar, inadimplidas em perdas e danos. Nelas se faz 
+uma liquidação incidental no curso da própria execução.  
+ 
+Ex: Tenho título executivo judicial contra você que te proíbe de explorar atividade econômica. Não cumprida a 
+obrigação será dado início ao cumprimento de sentença. O juiz tenta todas medidas executivas típicas e atípicas, para 
+que se cumpra a obrigação, mas a parte não cumpre. Já estando na fase de cumprimento de sentença, nos termos do 
+499, se requer, então, a conversão em perdas e danos. O juiz no bojo desse próprio cumprimento de sentença, na 
+própria execução, determina a apuração do valor devido por meio de liquidação de sentença.  
+ 
+5. Sentenças determináveis/quantificáveis (491, e 509, § 2º, CPC) 
+ 
+Existem determinadas decisões que não dizem expressamente o valor da obrigação. Ex: Juiz condena o devedor a pagar 
+a quantia representada nas notas fiscais de folhas X, Y e Z, com a correção monetária e juros. É sentença líquida, pois 
+se consegue mediante meros cálculos aritméticos falar o valor devido. Esse grupo de sentença se chamam sentenças 
+determináveis ou quantificáveis. Nesses casos não cabe liquidação de sentença. 
+ 
+Art. 509, § 2º Quando a apuração do valor depender apenas de cálculo aritmético, o credor poderá promover, desde 
+logo, o cumprimento da sentença. 
+ 
+§ 3º O Conselho Nacional de Justiça desenvolverá e colocará à disposição dos interessados programa de atualização 
+financeira. 
+ 
+
+ 
+ 
+ 
+23 
+www.g7juridico.com.br 
+ 
+Visa facilitar para a parte fazer a conta. Mas o professor não tem conhecimento da existência dessa ferramenta. O 
+Banco Central dispõe de uma ferramenta relevante chamada de calculadora do cidadão.  
+ 
+Art. 491. Na ação relativa à obrigação de pagar quantia, ainda que formulado pedido genérico, a decisão definirá desde 
+logo a extensão da obrigação, o índice de correção monetária, a taxa de juros, o termo inicial de ambos e a 
+periodicidade da capitalização dos juros, se for o caso, salvo quando: 
+I - não for possível determinar, de modo definitivo, o montante devido; 
+II - a apuração do valor devido depender da produção de prova de realização demorada ou excessivamente dispendiosa, 
+assim reconhecida na sentença. 
+§ 1º Nos casos previstos neste artigo, seguir-se-á a apuração do valor devido por liquidação. 
+§ 2º O disposto no caput também se aplica quando o acórdão alterar a sentença. 
+ 
+6. Hipóteses de não cabimento (impossibilidade de iliquidez) 
+ 
+Se usa a liquidação quando a sentença for genérica e há necessidade de ajuda do juiz para fixar o valor devido.  
+ 
+O legislador, entretanto, acaba impossibilitando a liquidação de sentença por opção política. Em determinado 
+momento ele diz que não cabe liquidação em determinadas situações. Nesse caso, dá o recado para o juiz fixar o valor 
+da condenação no processo de conhecimento.  
+ 
+a) JEC (art. 14, § 2º, 9.099/95) (art. 51 da Lei 9.099/95 – extinção) 
+ 
+No juizado cível, apesar da parte poder fazer pedido genérico, o juiz precisa fixar valor. Não existe fase de liquidação 
+de sentença nos juizados porque isso é incompatível com os princípios do art. 2º da lei 9.099.  
+ 
+Se não for possível ao juiz estabelecer o valor da obrigação, será caso de extinção do procedimento. A parte deverá 
+procurar a justiça comum, já que não há coisa julgada.  
+ 
+Art. 14. O processo instaurar-se-á com a apresentação do pedido, escrito ou oral, à Secretaria do Juizado. 
+§ 2º É lícito formular pedido genérico quando não for possível determinar, desde logo, a extensão da obrigação. 
+ 
+Art. 51. Extingue-se o processo, além dos casos previstos em lei: 
+I - quando o autor deixar de comparecer a qualquer das audiências do processo; 
+II - quando inadmissível o procedimento instituído por esta Lei ou seu prosseguimento, após a conciliação; 
+III - quando for reconhecida a incompetência territorial; 
+
+ 
+ 
+ 
+24 
+www.g7juridico.com.br 
+ 
+IV - quando sobrevier qualquer dos impedimentos previstos no art. 8º desta Lei; 
+V - quando, falecido o autor, a habilitação depender de sentença ou não se der no prazo de trinta dias; 
+VI - quando, falecido o réu, o autor não promover a citação dos sucessores no prazo de trinta dias da ciência do fato. 
+§ 1º A extinção do processo independerá, em qualquer hipótese, de prévia intimação pessoal das partes. 
+§ 2º No caso do inciso I deste artigo, quando comprovar que a ausência decorre de força maior, a parte poderá ser 
+isentada, pelo Juiz, do pagamento das custas. 
+ 
+b) rito sumário (art. 475-A, § 3º, CPC/73 e 1.046, § 1º, CPC)   
+ 
+No CPC de 1973 nós tínhamos o rito comum dividido em comum ordinário (para causas mais complexas) e comum 
+sumário (causas de até 60 salários mínimos). Nesse rito comum sumário, havia disposição do art. 475-A, §3º, que não 
+permitia sentença ilíquida em caso se acidente de trânsito e seguro.  
+ 
+Art. 475-A. Quando a sentença não determinar o valor devido, procede-se à sua liquidação. (Incluído pela Lei nº 11.232, 
+de 2005) 
+§ 3º Nos processos sob procedimento comum sumário, referidos no art. 275, inciso II, alíneas ‘d’ e ‘e’ desta Lei, é defesa 
+a sentença ilíquida, cumprindo ao juiz, se for o caso, fixar de plano, a seu prudente critério, o valor devido. (Incluído 
+pela Lei nº 11.232, de 2005) 
+ 
+Não existe mais o procedimento sumário no CPC atual. Só tem procedimento comum. Porém, o art. 1.046, §1º, manter 
+em vigor as regras do procedimento sumário para as causas iniciadas na vigência do CPC de 1973. 
+ 
+Art. 1.046. Ao entrar em vigor este Código, suas disposições se aplicarão desde logo aos processos pendentes, ficando 
+revogada a Lei nº 5.869, de 11 de janeiro de 1973. 
+§ 1º As disposições da Lei nº 5.869, de 11 de janeiro de 1973 , relativas ao procedimento sumário e aos procedimentos 
+especiais que forem revogadas aplicar-se-ão às ações propostas e não sentenciadas até o início da vigência deste 
+Código. 
+ 
+c) RG títulos extrajudiciais (salvo conversão em perdas e danos) 
+ 
+A liquidação, na realidade, não é de sentença, mas de decisão. Pode ter decisão ilíquida e sentença ilíquida. O título 
+extrajudicial não é decisão e não é sentença. Não é pronunciamento judicial. Caso se entre com a execução de um 
+cheque sem valor, por exemplo, o juiz irá reconhecer que isso não é título executivo, não podendo ser executado. 
+Logo, não se pode falar em liquidação de título extrajudicial. Só haverá liquidação de pronunciamentos judiciais.  
+ 
+
+ 
+ 
+ 
+25 
+www.g7juridico.com.br 
+ 
+7. Limites (509, § 4º) (exceções: 322, § 2º, 323 e súmula 254/STF)  
+ 
+Art.509, §4º: § 4º Na liquidação é vedado discutir de novo a lide ou modificar a sentença que a julgou. 
+ 
+Ele visa evitar que credor e devedor queiram, na liquidação, reabrir discussões que deveriam ou foram feitas, na fase 
+de conhecimento. Se o título executivo diz que cabe ao credor pagar a quantia a ser fixada em liquidação de sentença, 
+referente a um acidente de trânsito. Se ficou dito isso, não pode o devedor chegar na liquidação de sentença e dizer 
+que houve culpa concorrente.  
+ 
+A doutrina chama o art. 509 de “regra da fidelidade da liquidação ao título executivo”.  
+ 
+Existem exceções (abrandamentos).  
+ 
+Há entendimento que se o título executivo for omisso, o juiz pode na fase de liquidação fixar a correção monetária, 
+juros legais moratórios, honorários advocatícios e as prestações vencidas no curso do processo. Isso ocorre porque 
+isso é hipótese de cumulação legal de pedidos. Ou seja, ninguém precisa pedir para o juiz poder dar. E esses dispositivos 
+artigos 322, § 2º e 323 vão dizer isso. 
+ 
+Cuidado: o juiz da liquidação pode colocar esses itens se o título for omisso. Se ele tiver fixado o índice errado, a 
+sucumbência errada, os juros legais de mora errados, o juiz da liquidação não corrige, pois prevalece a coisa julgada. 
+Se está errado, se deve recorrer. Se fixar errado e a parte não recorre, vai valer a imutabilidade e indiscutibilidade da 
+coisa julgada.  
+ 
+Art. 322. O pedido deve ser certo. 
+§ 1º Compreendem-se no principal os juros legais, a correção monetária e as verbas de sucumbência, inclusive os 
+honorários advocatícios. 
+§ 2º A interpretação do pedido considerará o conjunto da postulação e observará o princípio da boa-fé.7 
+ 
+Art. 323. Na ação que tiver por objeto cumprimento de obrigação em prestações sucessivas, essas serão consideradas 
+incluídas no pedido, independentemente de declaração expressa do autor, e serão incluídas na condenação, enquanto 
+durar a obrigação, se o devedor, no curso do processo, deixar de pagá-las ou de consigná-las. 
+ 
+Prevalece o entendimento hoje que alterações legislativas posteriores sobre correção monetária e juros, podem ser 
+aplicadas a partir do momento da vigência da nova normativa. Ou seja, podem ser aplicadas aos eventos posteriores 
+à vigência da nova lei, ainda que o título executivo diga outra coisa.  
+
+ 
+ 
+ 
+26 
+www.g7juridico.com.br 
+ 
+ 
+A mudança legislativa posterior tem sido interpretada como cláusula autorizativa da mudança dos critérios de correção 
+monetária e juros. Quebrou-se um pouco o rigor do art. 509, §4º, no caso de superveniência legislativa.  
+ 
+Liquidação por prejuízo posterior: o mesmo título executivo pode ser liquidado mais de uma vez por prejuízos 
+posteriores? 
+ 
+Ex: Pessoa é atropelado e entrou com ação e condenou o atropelador a pagar os valores do tratamento a serem 
+apurados em liquidação de sentença (valor da cirurgia no joelho, da fisioterapia por três meses e medicação). O 
+problema é que a cirurgia no joelho não deu certo. O quadro dele involuiu, precisando de nova cirurgia. O título 
+mandou pagar todo tratamento. O título mandou pagar todos os prejuízos, todo tratamento que envolve as 
+consequências posteriores ao primeiro valor. Nesse caso, então, poderia haver uma liquidação por prejuízo posterior. 
+A jurisprudência é amplamente positiva. Podem ser feitas tantas liquidações quantos forem os prejuízos derivados do 
+título executivo que determinou a indenização.  
+ 
+Cuidado: na liquidação por prejuízo posterior tem que ficar muito bem demonstrado o nexo de causalidade entre o 
+prejuízo novo reclamado e o evento primitivo que gerou a indenização.  
+ 
+8. Espécies de liquidação de sentença (variável conforme grau de indeterminação – s. 344 STJ)  
+ 
+Nós temos positivados no CPC dois procedimentos de liquidação de sentença. E no CDC temos um terceiro 
+procedimento (no processo coletivo).  
+ 
+O que define o procedimento utilizado é o grau de indeterminação do valor da obrigação por quantia.  
+ 
+Súmula 344: A liquidação por forma diversa da estabelecida na sentença não ofende a coisa julgada. 
+ 
+O tipo de liquidação, o rito definido na sentença, não bitola. A súmula 344 do STJ diz isso expressamente. E, portanto, 
+pode haver uma fungibilidade dos ritos liquidatários.  
+ 
+PREMISSA: cálculo do contador NÃO É LIQUIDAÇÃO (procedimento: 524, §§ 1º e 2º) 
+ 
+Não existe no sistema brasileiro a liquidação por cálculo do contador. Ou seja, não existe o negócio do título não dizer 
+o valor devido e a parte peticionar requerendo a liquidação do valor devido por cálculo do contador. Quem tem que 
+fazer essa conta é o credor.  
+
+ 
+ 
+ 
+27 
+www.g7juridico.com.br 
+ 
+ 
+Art. 524: 
+ 
+§ 1º Quando o valor apontado no demonstrativo aparentemente exceder os limites da condenação, a execução será 
+iniciada pelo valor pretendido, mas a penhora terá por base a importância que o juiz entender adequada. 
+§ 2º Para a verificação dos cálculos, o juiz poderá valer-se de contabilista do juízo, que terá o prazo máximo de 30 
+(trinta) dias para efetuá-la, exceto se outro lhe for determinado. 
+ 
+O art. 524, §1º, diz que quando o valor apontado na conta do credor aparentar ser absurdamente excessivo, o juiz, 
+para evitar prejuízo ao devedor, antes de intimar o último a pagar, manda para o contador do fórum. O juiz permitirá 
+a continuidade da execução pelo valor apresentado pelo credor, mas reduz os atos de penhora para o valor apontado 
+pelo contador do fórum. No final o juiz deverá decidir qual é o valor correto.  
+ 
+Mas isso não é execução por cálculo do contador, sendo o uso do contador para ajudar o juiz a exercitar esse poder 
+de cautela dela.  
+ 
+1) arbitramento (510) 
+ 
+É usada toda vez que, para fixação do valor devido, a atividade do juiz recairá sobre elementos fáticos já constantes 
+dos autos. Não precisa produzir prova nova. Geralmente é feito por um perito. 
+ 
+Ex: Caso em que foi condenada a companhia de energia elétrica, pela morte de 25 animais nelore indicados no boletim 
+de ocorrência, em vista da queda de fiação do sistema elétrico e o eletrocutamento de todos os bovinos, suínos, etc, 
+que que estavam lá. Tudo isso já está na sentença, mas ela não diz o valor de cada animal que morreu. Vai ser 
+necessário um perito para poder indenizar. É liquidação por arbitramento.  
+ 
+Art. 510. Na liquidação por arbitramento, o juiz intimará as partes para a apresentação de pareceres ou documentos 
+elucidativos, no prazo que fixar, e, caso não possa decidir de plano, nomeará perito, observando-se, no que couber, o 
+procedimento da prova pericial. 
+ 
+2) procedimento comum (511) 
+ 
+É a liquidação que, para fixação do valor devido, vai ser necessário a prova e cognição judicial sobre fatos novos. Aqui 
+o grau de determinação aumenta.  
+ 
+
+ 
+ 
+ 
+28 
+www.g7juridico.com.br 
+ 
+Exemplo: Liquidação da sentença penal condenatória transitada em julgado. O pai das crianças é vítima de um 
+homicídio, havendo condenação no júri. As crianças pegam essa sentença penal condenatória e vêm fazer a liquidação 
+no cível. Será necessário provar quanto a vítima ganhava, seu salário, para apurar a pensão por morte;   tem que ver 
+o custo de vida da família; arbitrar o dano moral; despesas com funeral. Tudo isso não foi discutido no processo penal. 
+Será necessário apresentar essa prova aqui, sobre todos esses fatos, para que o juiz valore e fixe o valor devido.  
+ 
+Outro exemplo: Mulher aluga imóvel que apresenta falha na fiação elétrica e pegou fogo. Queimou todas as coisas 
+dela. Então, ela entrou com uma ação para poder pedir indenização pelos danos causados: bens móveis todos 
+queimados. O juiz da ação diz: julgo procedente o pedido e condeno a locadora, dona do prédio, a pagar os danos 
+sofridos em virtude do fogareiro que teve lá, a serem apurados em liquidação de sentença. Para essa liquidação será 
+necessário provar fato novo, ou seja, provar que lá havia geladeira, videogame, computador, etc, e considerar o valor 
+deles com uma taxa de desgaste.  
+ 
+Art. 511. Na liquidação pelo procedimento comum, o juiz determinará a intimação do requerido, na pessoa de seu 
+advogado ou da sociedade de advogados a que estiver vinculado, para, querendo, apresentar contestação no prazo de 
+15 (quinze) dias, observando-se, a seguir, no que couber, o disposto no Livro I da Parte Especial deste Código . 
+ 
+3) liquidação da pretensão individual (COLETIVO) (103, § e 95/97 CDC) 
+ 
+No processo coletivo temos um modelo mais complexo de liquidação, a ponto de vários autores nem gostarem de 
+darem esse nome para essa liquidação. Eles preferem chamar isso de habilitação ou, no máximo, de liquidação 
+imprópria. Isso porque, no processo coletivo, sempre tenho uma sentença genérica, que diz que todo mundo que está 
+naquela situação tem que ser beneficiado. Mas para a pessoa se beneficiar, ela tem que se habilitar ou liquidar 
+impropriamente primeiro, demonstrando nexo de causalidade entre o evento narrado na sentença coletiva e a 
+situação dela (Ex: sentença diz que se deve indenizar todos os pescadores do rio X, preciso primeiro provar que sou 
+pescador do rio X). É um pouco diferente da liquidação do processo individual, porque não se discute se a pessoa é a 
+vítima do evento. Na liquidação por arbitramento e por procedimento comum, como se trata de processo individual, 
+a fase de liquidação já parte da ideia de quem é credor é a pessoa que tem o nexo de causalidade com o dano. No 
+processo coletivo a sentença beneficia pessoas que não fazem parte do processo. Já é diferente porque a liquidação 
+no processo coletivo inicia com a prova do nexo de causalidade. Não se discute apenas o valor da obrigação, mas 
+também se a parte está dentro da categoria beneficiada. É mais complexa.  
+ 
+ 
+Art. 103. Nas ações coletivas de que trata este código, a sentença fará coisa julgada: 
+
+ 
+ 
+ 
+29 
+www.g7juridico.com.br 
+ 
+I - erga omnes, exceto se o pedido for julgado improcedente por insuficiência de provas, hipótese em que qualquer 
+legitimado poderá intentar outra ação, com idêntico fundamento valendo-se de nova prova, na hipótese do inciso I do 
+parágrafo único do art. 81; 
+II - ultra partes, mas limitadamente ao grupo, categoria ou classe, salvo improcedência por insuficiência de provas, nos 
+termos do inciso anterior, quando se tratar da hipótese prevista no inciso II do parágrafo único do art. 81; 
+III - erga omnes, apenas no caso de procedência do pedido, para beneficiar todas as vítimas e seus sucessores, na 
+hipótese do inciso III do parágrafo único do art. 81. 
+§ 1° Os efeitos da coisa julgada previstos nos incisos I e II não prejudicarão interesses e direitos individuais dos 
+integrantes da coletividade, do grupo, categoria ou classe. 
+§ 2° Na hipótese prevista no inciso III, em caso de improcedência do pedido, os interessados que não tiverem intervindo 
+no processo como litisconsortes poderão propor ação de indenização a título individual. 
+§ 3° Os efeitos da coisa julgada de que cuida o art. 16, combinado com o art. 13 da Lei n° 7.347, de 24 de julho de 1985, 
+não prejudicarão as ações de indenização por danos pessoalmente sofridos, propostas individualmente ou na forma 
+prevista neste código, mas, se procedente o pedido, beneficiarão as vítimas e seus sucessores, que poderão proceder à 
+liquidação e à execução, nos termos dos arts. 96 a 99. 
+§ 4º Aplica-se o disposto no parágrafo anterior à sentença penal condenatória. 
+ 
+  Art. 95. Em caso de procedência do pedido, a condenação será genérica, fixando a responsabilidade do réu pelos danos 
+causados. 
+ 
+   Art. 97. A liquidação e a execução de sentença poderão ser promovidas pela vítima e seus sucessores, assim como 
+pelos legitimados de que trata o art. 82. 
+ 
+9. Natureza da decisão, sucumbência (?) e recurso (1.015 parágrafo) 
+ 
+Regra geral, a decisão que fixa o valor devido é uma decisão interlocutória, pois o processo vai prosseguir para a fase 
+de cumprimento de sentença, e sua natureza é declaratória, já que não constitui a obrigação (já constituída no título) 
+e não condena (a condenação está no título). Ela apenas complementa o título executivo declarando o valor devido. 
+Por isso, para a maioria da doutrina, sua natureza jurídica é declaratória, ou seja, declara o modo de ser (valor da 
+obrigação) de uma relação jurídica.  
+ 
+Como regra geral, é uma decisão interlocutória, sendo o recurso cabível o de agravo de instrumento, nos termos do 
+art. 1.015 do CPC. O § único prevê como típica o cabimento de agravo de instrumento aqui: 
+ 
+
+ 
+ 
+ 
+30 
+www.g7juridico.com.br 
+ 
+Art. 1.015: Parágrafo único. Também caberá agravo de instrumento contra decisões interlocutórias proferidas na fase 
+de liquidação de sentença ou de cumprimento de sentença, no processo de execução e no processo de inventário. 
+ 
+Sucumbência: é uma grande incógnita se cabem honorários de sucumbência no âmbito da liquidação. Tem prevalecido 
+o entendimento que, regra geral, não tem sucumbência a liquidação, salvo no procedimento comum. Isso porque, 
+neste última, há toda uma atividade cognitiva e probatória visando apurar o valor devido. É controvertido porque, se 
+no procedimento comum o liquidado não resistir à apuração, ele não deu causa à liquidação, já eu quem deu causa foi 
+o juiz que deu uma sentença ilíquida. Então, é muito complexo esse tema.  
+ 
+Para o professor: não existe sucumbência no procedimento da liquidação por arbitramento. No procedimento comum 
+pode ter sucumbência, mas única e exclusivamente se o liquidado resistir à fixação do valor devido. Se não resistir, 
+nem sucumbência vai ter. Não houve causalidade, não foi o liquidado que está dando causa a se apurar o valor devido. 
+Foi o juiz que disse que a sentença é ilíquida que obriga a todos a enfrentar a fase de liquidação.  
+ 
+10. Liquidação (procedimento comum) zerada (STJ Resp 1.280.949-SP) 
+ 
+Imagine o exemplo de um apartamento que pegou fogo, o morador entra com ação judicial e o juiz condena o dono 
+do prédio, a locadora, a indenizar, ou seja, pagar todos os danos em virtude do Incêndio. Na sequência, há liquidação 
+pelo procedimento comum, por artigos, devendo a locatária provar as coisas que tinham na casa para o juiz dizer o 
+que tinha na casa e o valor. Aí se fixava o valor que a locadora tinha que pagar para a locatária. O advogado da locatária 
+aponta as coisas que tinham no apartamento e o réu diz que não tem prova dessa lista. A locatária poderia não ter 
+mais notas fiscais das coisas porque pegou fogo em tudo, mas ela poderia trazer testemunhas, fotos, depoimentos, 
+vídeos, imagens, etc. O juiz requer a prova das coisas e a locatária insiste que não as tem.  
+ 
+O juiz pode julgar a liquidação zerada – o dano apurado ser zero, considerando que não tem prova da existência de 
+dano.   
+ 
+A jurisprudência do STJ diz que sim. Na liquidação por procedimento comum, que é aquela que precisa colher prova 
+de fato novo, o juiz pode chegar no fim do procedimento e concluir que não há dano indenizável ou que não há prova 
+do dano indenizável. 
+ 
+Porém, o STJ acabou entendendo que se isso ocorrer o juiz deve pronunciar a extinção sem resolução de mérito da 
+liquidação. Assim não faz coisa julgada material. Seria então possível pedir a liquidação novamente em novo 
+procedimento, juntado provas.  
+ 
+
+ 
+ 
+ 
+31 
+www.g7juridico.com.br 
+ 
+STJ: Resp 1.280.949-SP 
+ 
+PROCESSO CIVIL. LIQUIDAÇÃO DE SENTENÇA. PROVA DE PARTE DO DANO. INEXISTÊNCIA. PERDA SEM CULPA DAS 
+PARTES. LIQUIDAÇÃO IGUAL A ZERO. EXTINÇÃO DO PROCESSO, QUANTO A ESTA PARCELA, SEM RESOLUÇÃO DE 
+MÉRITO. 
+POSSIBILIDADE 
+DE 
+REPROPOSITURA. 
+1. Na hipótese em que a sentença fixa a obrigatoriedade de indenização de determinado dano, mas nenhuma das 
+partes está em condições de demonstrar a existência e extensão desse dano, não é possível ao juízo promover a 
+liquidação 
+da 
+sentença 
+valendo-se, 
+de 
+maneira 
+arbitrária, 
+de 
+meras 
+estimativas. 
+2. Impossibilitada a demonstração do dano sem culpa de parte a parte, deve-se, por analogia, aplicar a norma do art. 
+915 do CPC/39, extinguindo-se a liquidação sem resolução de mérito quanto ao dano cuja extensão não foi 
+comprovada, facultando-se à parte interessada o reinício dessa fase processual, caso reúna, no futuro, as provas cuja 
+inexistência 
+se 
+constatou. 
+3. Recurso especial conhecido e provido. 
+ 
+11. Liquidação provisória (512) 
+ 
+ Art. 512. A liquidação poderá ser realizada na pendência de recurso, processando-se em autos apartados no juízo de 
+origem, cumprindo ao liquidante instruir o pedido com cópias das peças processuais pertinentes. 
+ 
+O art. 512 estabelece que é possível que na pendência de recurso de apelação contra a sentença ilíquida, a parte já 
+inicie a liquidação em primeiro grau.  
+ 
+Ex: Sentença que condenou o atropelador a pagar os danos provocados na vítima. A sentença estabelece que os valores 
+serão apurados em liquidação de sentença. A parte condenada apela ao tribunal, sendo, inclusive, apelação com efeito 
+suspensivo. Nesse meio tempo o credor já pode dar início a liquidação em primeiro grau para apurar o valor devido. 
+Se o tribunal confirmar a sentença, quando o processo volta, a liquidação já está pronta. 

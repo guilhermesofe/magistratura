@@ -1,0 +1,433 @@
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+DISCIPLINAS COMPLEMENTARES 
+SOCIOLOGIA JURÍDICA 
+JOÃO LORDELO 
+AULA 1 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+ 
+Sumário 
+1.  Introdução à sociologia da administração judiciária 
+1.1 Aspectos gerenciais da atividade judiciária  
+1.2 Gestão 
+2. Relações sociais e relações jurídicas 
+2.1 Controle social e o Direito 
+2.2 Transformações sociais e Direito 
+3. Direito, comunicação social e opinião pública 
+3.1 Introdução 
+3.2 A opinião pública e o Direito 
+3.3 O Direito na mídia 
+ 
+BLOCO 01 
+ 
+João Paulo Lordelo 
+ 
+Procurador da República (1ª colocação). Mestre (UFBA e Universidade de Sevilha). Doutor (UFBA). Pós-doutor 
+(Coimbra/UERJ/USP). Academic Visitor (Oxford). Ex-Defensor Público Federal 
+
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+ 
+http://www.joaolordelo.com 
+ 
+1. Introdução à sociologia da administração judiciária 
+ 
+1.1. Conceito de administração judiciária 
+ 
+É um campo do conhecimento que envolve: administração, direito procesual, sociologia e economia.  
+ 
+“A administração judiciária representa um campo específico da gestão pública que se concentra na organização e 
+funcionamento eficiente do Poder Judiciário. Este conceito evoluiu significativamente nas últimas décadas, incorporando 
+princípios modernos de gestão e adaptando-os às peculiaridades do sistema judicial”. 
+ 
+Componentes: 
+ 
+a) Gestão Estratégica: planejamento de longo prazo, definição de metas e indicadores de desempenho, alinhados 
+com as diretrizes do Conselho Nacional de Justiça (CNJ). 
+b) Gestão de Pessoas: políticas de desenvolvimento profissional, avaliação de desempenho e programas de 
+qualidade de vida no trabalho. 
+c) Gestão Processual: otimização dos fluxos de trabalho, redução do tempo de tramitação e melhoria da qualidade 
+das decisões. 
+d) Gestão da Tecnologia: implementação de sistemas informatizados, processo eletrônico e ferramentas de 
+automação. 
+e) Gestão Orçamentária: Administração eficiente dos recursos financeiros, com foco em resultados e accountability. 
+ 
+1.2. Aspectos gerenciais da atividade judiciária  
+ 
+Marcos tradicionais do Poder Judiciário: inércia, imparcialidade, burocratização e distanciamento da sociedade. 
+ 
+Década de 1990: crescimento do mercado de consumo, litígios de massa, crise do Poder Judiciário. Novo modelo de 
+administração e formação de membros. 
+ 
+Papel do CNJ: “O modelo brasileiro de administração judiciária, embora tenha características próprias, foi influenciado 
+pela experiência europeia, especialmente o Conselho Superior da Magistratura francês e o Conselho Geral do Poder 
+
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+Judiciário espanhol. A proliferação de conselhos judiciais na Europa e posteriormente na América Latina reflete uma 
+preocupação comum com o equilíbrio entre independência judicial e accountability”.  
+ 
+Modelos de administração dos tribunais 
+ 
+Modelo tradicional 
+• 
+Até o final do séc. XX 
+• 
+Hierarquizado e burocratizado 
+• 
+Distanciamento da iniciativa privada 
+• 
+Juiz = jurista 
+ 
+Modelo gestionário (adm. gerencial) 
+(Modelo da Defesa da Gestão pela Qualidade Total) 
+a) fragmentação das unidades administrativas;  
+b) incentivo à competição;  
+c) utilização de ferramentas de tecnologia da informação;  
+d) introdução de mecanismos de gestão oriundos da iniciativa privada (“grande empresa”);  
+e) continuidade;  
+f) juiz = gestor 
+ 
+Modelo gestionário (adm. gerencial) 
+Gestão estratégica e planejamento 
+Gestão ambiental 
+Gestão processual 
+Gestão de pessoas 
+Segurança 
+TI e comunicação etc. 
+ 
+BLOCO 02 
+ 
+1.3. Gestão 
+
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+  
+Conceito multifacetado: Processo sistemático de planejar, organizar, dirigir e controlar recursos (humanos, materiais, 
+financeiros, informacionais) de forma eficiente e eficaz para o alcance de objetivos organizacionais.   
+ 
+Dois pilares de atuação do CNJ como órgão de controle do Poder Judiciário:   
+a) função correcional – tornar a atividade eficiente e uniforme; evitar e punir faltas 
+b) função de planejamento central e gestão do Poder Judiciário 
+ 
+ Art. 103-B, § 4º Compete ao Conselho o controle da atuação administrativa e financeira do Poder Judiciário e do 
+cumprimento dos deveres funcionais dos juízes, cabendo-lhe [...] 
+VI - elaborar semestralmente relatório estatístico sobre processos e sentenças prolatadas, por unidade da Federação, nos 
+diferentes órgãos do Poder Judiciário; 
+VII - elaborar relatório anual, propondo as providências que julgar necessárias, sobre a situação do Poder Judiciário no 
+País e as atividades do Conselho, o qual deve integrar mensagem do Presidente do Supremo Tribunal Federal a ser 
+remetida ao Congresso Nacional, por ocasião da abertura da sessão legislativa.    
+ 
+Planejamento e a Gestão Estratégica no âmbito do Poder Judiciário 
+ 
+ A Estratégia Nacional do Poder Judiciário 2021–2026 foi instituída pela Resolução CNJ n. 325, de 30 de junho de 2020, 
+após construção democrática e participativa no âmbito da Rede de Governança Colaborativa, e tem a finalidade de definir 
+as diretrizes nacionais da atuação institucional dos órgãos do Poder Judiciário para o próximo sexênio.  
+ 
+Componentes da Estratégia Nacional do PJ: 
+• 
+Missão do Poder Judiciário: Realizar Justiça. 
+• 
+Visão do Poder Judiciário: Poder Judiciário efetivo e ágil na garantia dos direitos e que contribua para a pacificação 
+social e o desenvolvimento do país. 
+• 
+Atributos de valor:  
+o Acessibilidade;  
+o Inovação;  
+o Agilidade;  
+o Integridade;  
+o Credibilidade;  
+o Segurança Jurídica;  
+o Eficiência;  
+o Sustentabilidade;  
+
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+o Ética;  
+o Transparência; 
+o Imparcialidade;  
+o Responsabilização 
+ 
+ 
+Além da missão, visão, atributos de valor e Macrodesafios, também compõem a Estratégia Nacional do Poder Judiciário 
+2021-2026 os indicadores de desempenho associados a cada macrodesafio, conforme índice Monitoramento e Avaliação, 
+Indicadores de Desempenho, no índice principal. 
+ 
+Destaques: 
+• 
+Resolução CNJ nº 221 de 10/05/2016, que institui princípios de gestão participativa e democrática na elaboração 
+das metas nacionais do Poder Judiciário e das políticas judiciárias do Conselho Nacional de Justiça. 
+• 
+Resolução CNJ nº 335 de 29/09/2020, que institui a política pública para a governança e a gestão de processo 
+judicial eletrônico 
+• 
+Resolução CNJ nº 395, de 07/06/2021, que instituiu a Política de Gestão da Inovação no âmbito do Poder 
+Judiciário, “visando ao aprimoramento das atividades dos órgãos judiciários, por meio da difusão da cultura da 
+inovação, com a modernização de métodos e técnicas de desenvolvimento do serviço judiciário, de forma coletiva 
+e em parceria, com ênfase na proteção dos Direitos e Garantias Fundamentais previstos na Constituição Federal” 
+(art. 1º). Cultura de inovação. 
+ 
+Para fins desta Resolução, considera-se inovação a implementação de ideias que criam uma forma de atuação e geram 
+valor para o Poder Judiciário, seja por meio de novos produtos, serviços, processos de trabalho, ou uma maneira diferente 
+e eficaz de solucionar problemas complexos encontrados no desenvolvimento das atividades que lhe são afetas (art. 2º). 
+ 
+Entre os princípios estabelecidos em seu art. 3º está o da cultura da inovação, compreendida como a promoção da cultura 
+da inovação a partir da adoção de valores voltados ao estímulo da inovação incremental ou disruptiva, com prospecção 
+e desenvolvimento de procedimentos que qualifiquem o acesso à justiça e promovam a excelência do serviço judicial, 
+processual ou administrativo, com vistas a propiciar melhor atendimento ao usuário do Poder Judiciário. 
+ 
+O papel das boas práticas: ações, comportamentos ou arranjos institucionais direcionados ao aperfeiçoamento da 
+prestação jurisdicional. Ela deve demonstrar concretamente sua adequação ao caso ou perfil de casos, sua conformidade 
+com o ordenamento e sua capacidade de promover bens jurídicos de forma mais eficiente que os modelos tradicionais. 
+Requisitos: adequação, conformidade com o ordenamento, caráter inovador e maior eficiência na promoção de bens 
+jurídicos. 
+
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+ 
+2. Relações sociais e jurídicas 
+ 
+ Qual é o objeto da sociologia? 
+ 
+  
+Aspecto amplo: estudo das relações humanas = comportamento do ser humano em relação aos seus pares. 
+  
+Émile Durkheim (1858-1917): objeto = fatos sociais estruturais = elementos e instituições estruturantes externas aos 
+indivíduos, capazes de determinar as suas ações (direito, arte, religião). 
+ 
+Obra: A divisão do trabalho social (Durkheim) - Gera: a) produção de bens; b) coesão social. 
+• 
+Solidariedade social = base da divisão do trabalho = reconhecimento da dependência/complementaridade. 
+• 
+Solidariedade mecânica (núcleo = semelhança) – sociedades antigas. Direito = repressor. 
+• 
+Solidariedade orgânica (núcleo = interdependência) – sociedades contemporâneas. Alta divisão do trabalho. 
+Direito = restitutivo e cooperativo. 
+ 
+BLOCO 03 
+ 
+Crítica de Durkheim a Herbert Spencer: não há “leis gerais da evolução social”, mas diversos fatos sociais com leis 
+próprias. 
+ 
+Max Weber (1864-1920): objeto da sociologia = "ação social”.  
+ 
+• 
+“A ação social toma o significado de uma ação que, quanto ao sentido visado pelo indivíduo, tem como referência 
+o comportamento de outros, orientando-se por estes em seu curso” 
+ 
+Durkheim concentra sua análise nas estruturas sociais e nos fenômenos coletivos que moldam a vida em sociedade, 
+enquanto Weber direciona sua atenção para as ações individuais (atomista), interpretando-as a partir dos sentidos 
+subjetivos atribuídos pelos atores sociais. 
+ 
+Ação social referente a fins – estabelece determinados objetivos. Ex.: consumidor adquire um produto eletrônico levando 
+em consideração sua utilidade. 
+ 
+
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+Ação social referente a valores – componente axiológico. Ex.: um consumidor adquire um produto eletrônico em razão 
+da sua marca.  
+ 
+Ação social de modo afetivo – Elementos de ordem emocional. Ex.: consumidor adquire um produto eletrônico que mais 
+lhe agrada. 
+ 
+  
+Ação social tradicional – Determinada pelos hábitos/costumes. Ex.: consumidor adquire um determinado produto 
+eletrônico por ser uma marca mais usada em sua família. Um indivíduo pratica determinado delito por se tratar de uma 
+conduta desviante comum em seu meio social. 
+ 
+2.1. Controle social e o direito 
+  
+Manutenção da ordem social - padrão mínimo de comportamento – previsibilidade/estabiliadade.  
+ 
+Formas: preventiva/repressiva 
+  
+Componentes da Civil Law (John Merriman):  
+• 
+Direito Romano 
+• 
+Direito Canônico 
+• 
+Lex Mercatoria  
+• 
+Direito Público das Revoluções  
+ 
+ Somos todos fariseus? Todo revolucionário tende a ser, depois, um conservador. 
+ 
+Desvio social: comportamento de não-observância que o grupo desaprova. Gradação: mero desrespeito às regras de 
+etiqueta até ações criminosas. 
+ 
+No direito, existe um desvio social ontológico? Não, para o Direito não existe um delito inato. 
+ 
+Concepções do controle social: 
+1ª Concepção (ampla): processo de socialização/convivência 
+2ª Concepção (restrita): controle que o Estado exerce sobre a sociedade. Características do direito como tal:  
+a) certeza (clareza);  
+b) exigibilidade;  
+
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+c) generalidade (imperativo categórico);  
+d) expansividade (capacidade de ampliação);  
+e) uniformidade (aplicação isonômica). 
+3ª Concepção (restrita): controle da gestão pública. 
+ 
+TEORIAS RELEVANTES (AMPLAS)  
+ 
+Teorias funcionalistas-liberais  
+Teorias do conflito  
+Controle social = regras e padrões mínimos de 
+comportamento para preservar a coesão social perante 
+comportamentos desviantes. Bem-estar. 
+Controle social = perpetuação de relações de poder do 
+grupo dominante (status quo). 
+ 
+Desvio social e evolução/mudança  
+O desvio social pode atuar como motor de evolução e mudança, uma vez que determinadas alterações de comportamento 
+geram a reestruturação dos padrões sociais vigentes. O direito, nesse contexto, exerce dupla função: preservar a ordem 
+estabelecida e, ao mesmo tempo, induzir novos comportamentos, a depender da finalidade para a qual tenha sido 
+concebido. Como ocorre, por exemplo, nas constituições de caráter programático. 
+ 
+Michel Foucault (1926-1984).  
+Pós-estruturalista. Pós-modernista. Estudo da história crítica da modernidade.  
+O poder nas variadas esferas (microfísica): família, sexo, psiquiatria, direito etc. 
+O conhecimento como invenção – Influência de Nietzsche. O conhecimento como produto da história e da relações de 
+dominação. Poder-saber. 
+ 
+BLOCO 04 
+ 
+O inquérito nas práticas judiciárias da Grécia Antiga.  
+• 
+Inquérito é procedimento voltado para a descoberta da verdade – busca confirmar uma hipótese fática  
+Para Foucault, na Antiguidade, a busca pela verdade estava vinculada a uma ótica cósmica e teísta, marcada por 
+elementos mágicos e religiosos. No entanto, ao analisar a tragédia Édipo Rei, de Sófocles, ele percebeu uma mudança 
+significativa: a verdade passa a ser buscada por meio da inquirição de pessoas, isto é, pela coleta de depoimentos, 
+alterando a forma de acesso ao conhecimento verdadeiro.  
+• 
+Antes de Sófocles (Edipo Rei): ótica cósmica e teísta.  
+• 
+Após Sófocles: o inquérito e a testemunha. 
+O antigo Direito Germânico e o sistema de prova. Feudalismo. Lógica adversarial (duelo) e ordálias. 
+
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+• 
+Volta ao modelo místico 
+O segundo nascimento do inquérito na Idade Média (séc. XII). Inquérito. 
+• 
+Segundo nascimento do inquérito: Europa Continental e Inglaterra (Inquisição) 
+ 
+Direito e sociedade disciplinar. Sociedade contemporânea = sociedade da disciplina e controle.  
+Disciplina, prisão e panoptismo (Bentham). Crime = ruptura à lei, causando danos à sociedade. Invisibilidade do controle 
+e vigilância. Garantismo liberal (Beccaria) defende a ideia de que a punição deve ser proporcional ao dano causado (não 
+necessariamente por meio da prisão) 
+O pensamento de Karl Marx. 
+ 
+2.2. Transformações sociais e direito 
+ 
+Nem só de coerção vive o Direito – possui uma dimensão conservadora, voltada à preservação das relações sociais 
+existentes e à garantia de estabilidade, mas também desempenha uma função transformadora, capaz de induzir 
+mudanças e projetar novos padrões de convivência. 
+ 
+Allan Johnson: mudança social é “qualquer alteração nas características culturais, estruturais, demográficas ou ecológicas 
+de um sistema social, como uma sociedade”.  
+ 
+Direito e transformações sociais:  
+a) transformações jurídicas decorrentes de mudanças sociais; e  
+b) mudanças sociais decorrentes de transformações jurídicas. 
+ 
+Transformações sociais, texto e norma. Mutação interpretativa. Friedrich Müller.  
+➢ A norma é o produto da interpretação – cláusulas gerais (técnica redacional em que o legislador emprega um 
+texto mais flúido) 
+ 
+3. Direito, comunicação social e opinião pública 
+ 
+3.1. Introdução 
+ 
+O Direito e o Poder Judiciário, em sua concepção tradicional, apresentam-se como instâncias herméticas e pouco 
+acessíveis. Contudo, observa-se uma crescente preocupação dos órgãos jurídicos com a comunicação social, no sentido 
+de dialogar com a sociedade e prestar contas sobre suas decisões e atividades. Como efeito, tornam-se gradualmente 
+mais permeáveis às opiniões públicas e às demandas sociais. 
+
+ 
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+ 
+3.2. Opinião pública e o direito 
+ 
+O papel da opinião pública sobre o Direito. 
+ 
+Audiências públicas 
+ 
+Sociedade aberta de intérpretes (Häberle) – se a legislação se aplica a todos, portanto, somos todos legítimos intérpretes 
+da legislação e, portanto, devemos participar do processo interpretativo. Abertura do controle de constitucionalidade 
+(audiências públicas e amicus curiae) 
+ 
+3.3. O direito na mídia 
+  
+• 
+Propostas legislativas.  
+• 
+Combate à corrupção. 
+• 
+Direito ao esquecimento.  
+o Direito à desindexação - Costeja González x Google Espanha. Tribunal de Justiça da União Europeia (TJUE). 
+• 
+Proteção a dados (REsp 1.660.168 e resultados de busca).  
+• 
+Censura prévia. 
+• 
+S. 221/STJ: “São civilmente responsáveis pelo ressarcimento de dano, decorrente de publicação pela imprensa, 
+tanto o autor do escrito quanto o proprietário do veículo de divulgação”. 
+• 
+Art. 19 Marco Civil da Internet - RE 1.037.396 (Tema 987) e 1.057.258 (Tema 533) 
+• 
+Fake news e eleições. 
+ 

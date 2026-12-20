@@ -1,0 +1,556 @@
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+INTENSIVO I 
+DIREITO CIVIL 
+MÔNICA QUEIROZ 
+AULA 12 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário 
+● 
+Conflito de leis no espaço 
+● 
+DIREITO DAS OBRIGAÇÕES 
+● 
+Relação Jurídica Obrigacional: 
+● 
+TEORIAS EXPLICATIVAS DA OBRIGAÇÃO: 
+● 
+FONTES DAS OBRIGAÇÕES 
+ 
+Bloco 1 
+ 
+Relembrando… 
+ 
+CONFLITO DE LEIS NO ESPAÇO 
+ 
+ 
+Tema de Direito Internacional Privado  
+ 
+Arts. 7º ao 19, LINDB 
+ 
+Elementos de Conexão 
+São regras que definem qual deve ser a lei a ser aplicada ao caso concreto em situações jurídicas 
+transnacionais. 
+ 
+
+ 
+2 
+www.g7juridico.com.br 
+1. LEX DOMICILII: é um elemento de conexão utilizado para resolver problemas relacionados a 
+situações de: 
+✔ Começo e fim da personalidade da pessoa; 
+✔ Capacidade;  
+✔ Nome; 
+✔ Direito de família.  
+       
+Art. 7º, LINDB. A lei do país em que domiciliada a pessoa determina as regras sobre o começo e o fim da 
+personalidade, o nome, a capacidade e os direitos de família. 
+ 
+Além disso:  
+✔ Questões sucessórias                                           
+✔ Questões relativas à ausência   
+ 
+Art.  10, LINDB.  A sucessão por morte ou por ausência obedece à lei do país em que domiciliado o defunto 
+ou o desaparecido, qualquer que seja a natureza e a situação dos bens.  
+ 
+2. LEX REI SITAE (art. 8º): significa a aplicação da lei do lugar da coisa 
+ 
+ 
+Sobre as coisas “in transitu”: são bens móveis em que o titular transporta de forma temporária. 
+
+ 
+3 
+www.g7juridico.com.br 
+ 
+ 
+Sobre a coisa empenhada: 
+Obs.: penhor é um direito real de garantia em que a parte entrega algo ao credor para garantir o 
+implemento da obrigação. 
+✔ Em regra, a posse do bem é entregue ao credor. 
+ 
+ 
+3. LEX LOCI CELEBRATIONIS/LEX LOCI ACTUS/ LOCUS REGIT ACTUM 
+ 
+ 
+Obs. 1: contratos a distância 
+
+ 
+4 
+www.g7juridico.com.br 
+ 
+ 
+Obs. 2: Quando se trata de obrigação a ser cumprida ou executada no Brasil:  
+Uma pessoa é proprietária deum apartamento em Copacabana e vai para a Índia e vende esse 
+apartamento lá. Esse contrato será cumprido no Brasil, pois haverá o registro na matrícula do imóvel que 
+fica no Brasil, logo, será aplicada a lei brasileira apenas para a forma do ato jurídico. 
+ 
+ 
+ 
+DIREITO DAS OBRIGAÇÕES 
+ 
+ 
+ 
+Relação Jurídica Obrigacional: constituída pela existência de um credor (sujeito ativo), um devedor 
+(sujeito passivo) e um objeto, ligados por um vínculo jurídico.  
+ 
+A relação jurídica obrigacional também é chamada de obrigação.  
+ 
+
+ 
+5 
+www.g7juridico.com.br 
+Bloco 2 
+ 
+TEORIAS EXPLICATIVAS DA OBRIGAÇÃO: 
+ 
+1) Teoria Monista:  
+- A obrigação se fundava em um único elemento: a prestação; 
+ 
+- Prevaleceu até o fim do séc. XIX. 
+ 
+2) Teoria Dualista ou Binária: teoria de linhagem alemã, adotada pelo ordenamento jurídico brasileiro. 
+Por essa teoria, a obrigação se desenvolve por meio da relação e existência de dois elementos: o débito 
+(Schuld) e a responsabilidade (Haftung).  
+ 
+ 
+ 
+- Débito: é a dívida e o dever de pagá-la.  
+- Responsabilidade: é a possibilidade que tem o credor de invadir o patrimônio do devedor para se 
+satisfazer.  
+ 
+O devedor tem o dever de pagar a dívida e, se não o faz espontaneamente, surge o elemento 
+“responsabilidade”. Por decorrência, pode o credor invadir o patrimônio do devedor para se satisfazer 
+(exemplo: ação contra o devedor).   
+ 
+As obrigações são classificadas em: 
+a) Obrigação Civil ou Perfeita (D + R): é aquela que apresenta os dois elementos (débito e 
+responsabilidade).  
+ 
+b) Obrigação Natural ou Imperfeita (D): é aquela que possui apenas o débito como elemento, isto é, não 
+existe o elemento responsabilidade. Nesse caso, não pode o credor invadir o patrimônio do devedor.  
+ 
+Exemplos de obrigação natural ou imperfeita: 
+
+ 
+6 
+www.g7juridico.com.br 
+- Dívida prescrita: o devedor pode realizar o pagamento ao credor, ainda que extinta a pretensão do 
+credor. Contudo, o credor não pode invadir o patrimônio do devedor para se satisfazer por inexistir 
+responsabilidade. 
+ 
+- Dívida de jogo: em um jogo de mesa, “A” passa a dever R$ 5.000,00 a outros dois jogadores (“B” e “C”), 
+mas não realiza pagamento. Novamente, o devedor poderá fazer o pagamento espontaneamente, mas 
+“B” e “C” não podem invadir o patrimônio de “A”.  
+ 
+Atenção: Caso o devedor promova pagamento da dívida após a prescrição, mesmo que dela não tenha 
+ciência, não poderá solicitar o valor de volta (art. 882, CC). O direito de ressarcimento do pagamento 
+realizado é vedado. 
+ 
+CC, art. 882: “Não se pode repetir o que se pagou para solver dívida prescrita, ou cumprir obrigação 
+judicialmente inexigível”. 
+ 
+Classificação dos jogos:  
+a) Jogos proibidos:  é vedado por lei (exemplo: jogo do bicho).  
+ 
+b) Jogos tolerados: é aquele que, embora não seja proibido, não é bem-visto pela sociedade (exemplo: 
+poker). 
+ 
+c) Jogos permitidos: são autorizados por lei (exemplo: Mega-Sena) – constituem obrigações civis ou 
+perfeitas. 
+ 
+ 
+É possível o débito sem responsabilidade?  
+R: Sim, é o que ocorre nas obrigações naturais ou imperfeitas . 
+ 
+
+ 
+7 
+www.g7juridico.com.br 
+É possível a responsabilidade sem o débito? 
+R: Sim. No contrato de fiança, existe responsabilidade do fiador, mas não o débito. Enquanto o débito diz 
+respeito ao devedor, a responsabilidade existe em relação ao fiador.  
+ 
+Responsabilidade Patrimonial do Devedor 
+- Princípio da Responsabilidade Patrimonial do Devedor: responderá pela dívida o patrimônio do devedor. 
+ 
+Observação: 
+- Em regra, não existe prisão por dívida civil. 
+- Exceção: devedor de alimentos que não paga e não justifica a ausência de pagamento. 
+ 
+Um princípio, para ser aplicado, não necessita de previsão expressa em lei. Contudo, alguns princípios 
+possuem previsão legal, ocorre como o princípio da responsabilidade patrimonial do devedor: 
+ 
+CC, art. 391: “Pelo inadimplemento das obrigações respondem todos os bens do devedor”.  
+ 
+● 
+Alguns bens, entretanto, não podem ser penhorados. Exemplo: bens impenhoráveis (bens de 
+família, por exemplo). 
+ 
+Obrigação “Propter Rem”  
+A obrigação Propter Rem é uma expressão latina que significa obrigação “pela coisa” ou “em virtude da 
+coisa”. 
+ 
+- Sinônimos: obrigação real, reipersecutória ou ambulatória. 
+ 
+- Exemplos: obrigação de pagar IPTU, obrigação de pagar cota condominial.  
+ 
+STJ: “Os honorários de sucumbência decorrentes de ação de cobrança de cotas condominiais não possuem 
+natureza propter rem.” (REsp. 1.730.651 - SP, j. 09.04.2019).  
+ 
+Bloco 3 
+ 
+FONTES DAS OBRIGAÇÕES 
+ 
+
+ 
+8 
+www.g7juridico.com.br 
+1) Fonte imediata (ou direta): é a Lei. 
+ 
+2) Fontes Mediatas (ou indiretas): são diversas e subclassificadas em: 
+ 
+a) Negócio Jurídico:  
+O negócio jurídico decorre da autonomia privada e demonstra a liberdade das partes em alcançar os 
+efeitos jurídicos por elas pretendidos.  
+ 
+O negócio jurídico se subdivide em bilateral e unilateral.  
+- Negócio jurídico bilateral: decorre da manifestação de vontade de duas pessoas (exemplo: contrato de 
+compra e venda de um carro); 
+ 
+- Negócio jurídico unilateral: decorre da manifestação de vontade de uma pessoa (exemplo: promessa de 
+recompensa). 
+ 
+b) Ato Jurídico em sentido estrito:  
+O ato jurídico em sentido estrito representa uma mera submissão do agente ao ordenamento jurídico.  
+ 
+Exemplo: no reconhecimento de paternidade, os efeitos são impostos pelo ordenamento jurídico e surge 
+para o genitor o dever de prestar alimentos. 
+ 
+c) Ato Ilícito:  
+O ato ilícito é contrário ao ordenamento jurídico.  
+Exemplo: o responsável por acidente de carro se torna devedor. 
+ 
+A obrigação como processo (Clóvis do Couto e Silva) 
+ 
+ 
+ 
+
+ 
+9 
+www.g7juridico.com.br 
+Para Clóvis do Couto e Silva, as obrigações devem ser vistas como um processo (um conjunto de atos: 
+antes, durante e depois) e todas as fases devem ser permeadas pelo princípio da boa-fé objetiva.  
+● 
+Atualmente, toda obrigação é vista como processo. 
+ 
+A aplicação da boa-fé objetiva em todas as etapas garante a maior satisfação para o credor e a menor 
+onerosidade para o devedor.  
+ 
+Dentro dessa perspectiva, entende-se que todas as obrigações são complexas.  
+ 
+Obrigação Complexa: é aquela em que, para ser cumprida, não basta o cumprimento da obrigação 
+principal, também deverão ser cumpridos os deveres laterais ou anexos, que também estarão presentes 
+em todas as fases (antes, durante e depois). 
+ 
+Os deveres laterais ou anexos são chamados de deveres invisíveis e devem ser cumpridos 
+independentemente de previsão contratual. 
+ 
+ 
+ 
+Os deveres laterais ou anexos podem ser mnemonicamente memorizados pela sigla PICLES: proteção, 
+informação, cooperação, lealdade e solidariedade. 
+ 
+Os deveres laterais ou anexos estão conectados à obrigação principal em razão do princípio da boa-fé 
+objetiva. São também chamados de deveres invisíveis ou satelitários. 
+ 
+Exemplo: cliente que compra um sanduíche e um refrigerante, escorrega no estabelecimento e cai junto 
+com os alimentos, pois o chão estava molhado e não havia aviso sobre isso. Com a queda, o cliente é 
+socorrido e lhe é fornecido novamente os alimentos. O cliente pode requerer indenização: por se tratar 
+de obrigação complexa, não basta o cumprimento da obrigação principal pelo estabelecimento (entrega 
+
+ 
+10 
+www.g7juridico.com.br 
+dos alimentos), sendo necessário o cumprimento dos deveres laterais ou anexos (informação de chão 
+molhado). 
+ 
+Exemplo: médicos, advogados e psicólogos possuem o dever de sigilo inclusive após a finalização do 
+atendimento; o fabricante de um veículo deve fornecer peças após a compra. 
+ 
+Objetos das obrigações: 
+ 
+ 
+ 
+Existem três objetos das obrigações: dar, fazer e o não fazer.  
+ 
+A obrigação de dar e a obrigação de fazer podem ser denominadas positivas, ao passo que a obrigação de 
+não fazer é tida como obrigação negativa.  
+ 
+1) Obrigação de dar: a obrigação de dar é aquela em que se busca a entrega ou a restituição de algo.  
+A obrigação de restituir é, por definição, uma obrigação de dar, porque, por meio dela, um devedor 
+entrega ou devolve (restitui) a um credor algo. Portanto, é intrínseca a obrigação de dar. 
+ 
+ 
+A depender do que será entregue, a obrigação de dar se subdivide em duas classificações: dar coisa certa 
+ou dar coisa incerta:  
+ 
+
+ 
+11 
+www.g7juridico.com.br 
+ 
+ 
+a. Obrigação de dar coisa certa: neste caso, busca-se a entrega de algo que esteja perfeitamente 
+individualizado, determinado, especializado.  
+Ex.: João deve um carro específico (em ano, cor, placa, motor etc.) a Mônica.  
+ 
+ 
+● 
+Há casos, entretanto, que um devedor deseja fornecer ao credor objeto de valor maior do que a 
+coisa certa da obrigação. Contudo, diante do previsto no artigo 313 do CC, o credor não é obrigado 
+a aceitar a coisa dada. 
+ 
+CC, art. 313: “O Credor não é obrigado a receber prestação diversa da que lhe é devida, ainda que mais 
+valiosa”.  
+ 
+A professora destaca que é comum que haja a alteração da redação do art. 313 do CC em provas de 
+múltipla escolha para a seguinte forma: “O credor não é obrigado a receber prestação diversa da que lhe 
+é devida, exceto se mais valiosa”, o que está incorreto. Ainda que a coisa valha mais, o credor não é 
+obrigado a aceitá-la. Evidentemente, o credor pode aceitar a prestação mais valiosa e, se isso ocorrer, 
+haverá a dação em pagamento. 
+ 
+● 
+Dação de pagamento: a dação de pagamento ocorre quando o credor aceita prestação diversa da 
+que lhe é devida. 
+ 
+CC, art. 356: “O credor pode consentir em receber prestação diversa da que lhe é devida .  
+ 
+Bloco 4 
+● 
+Acessórios: pelo princípio da gravitação jurídica (o acessório acompanha o principal), os acessórios 
+devem acompanhar a coisa certa. Esta informação está evidenciada no artigo 233 do CC:  
+ 
+ 
+CC, art. 233: “A obrigação de dar coisa certa abrange os acessórios dela embora não mencionados, salvo 
+se o contrário resultar do título das circunstâncias do caso”. 
+
+ 
+12 
+www.g7juridico.com.br 
+ 
+O artigo 233 traz duas exceções: 
+ . 
+Se houver disposição em sentido contrário no título: o título da obrigação (contrato) pode trazer 
+evidenciada uma informação em sentido contrário.  
+ 
+ . 
+A depender das circunstâncias do caso:  
+Ex.: João é inquilino de um apartamento alugado e adquire um fogão. Finda a locação do imóvel, João não 
+entrega o item adquirido. Evidentemente, embora o imóvel pertença ao locador, este bem acessório não 
+acompanha o apartamento.  
+ 
+Perda da coisa certa 
+Para a resolução dos problemas envolvendo perda de coisa certa, há duas premissas a serem seguidas, a 
+saber: 
+ 
+i. A coisa móvel se transfere com a tradição. 
+Ex.1: o comprador se torna dono de um relógio quando o vendedor entrega o relógio. 
+ 
+Ex.2: na compra de um carro, o comprador se torna dono com a entrega do carro e não com o pagamento 
+ou o registro da transferência no DETRAN, pois tal registro possui natureza declaratória.  
+Imagine que “A” venda o carro para “B”, realizando a entrega. Não houve ainda a transferência do veículo 
+no DETRAN. “B” se envolve em um acidente. Questão: De quem é a responsabilidade?  
+A professora destaca que muitos responderiam que a responsabilidade é de “A”, já que não havia sido 
+feita a transferência do veículo junto ao DETRAN. Contudo, a responsabilidade é de “B”, uma vez que já 
+havia ocorrido a tradição da coisa móvel. 
+ 
+● 
+Em termos práticos, entretanto, em âmbito probatório, é sempre útil realizar a transferência do 
+veículo no DETRAN o mais rápido possível. 
+ 
+ii. A coisa se perde para o seu dono (res perit domino): O brocardo latino é comumente apresentado em 
+prova, e significa que o prejuízo da perda da coisa é do dono.  
+ 
+- Veja agora a negociação abaixo, supondo uma situação em que João vende seu carro a Mônica. 
+ 
+
+ 
+13 
+www.g7juridico.com.br 
+ 
+ 
+ 
+Até a tradição, o alienante (João) é o dono do carro. O CC/02 denominará João de devedor (alienante), 
+pois ele, na obrigação de dar o carro, assim deve fazer em relação à adquirente Mônica (credora). João é 
+o devedor da entrega do carro. 
+Quanto à obrigação de dar o dinheiro, Mônica é a devedora, ao passo que João é o credor do montante.  
+ 
+Há, evidentemente, duas obrigações nesta negociação. Note, entretanto, que na relação de tradição aqui 
+avaliada, a coisa certa é o carro. A partir do momento da entrega do carro (tradição), Mônica se torna a 
+dona do veículo. Caso o carro se perca antes da tradição, o prejuízo será de João. Por outro lado, passada 
+a tradição, a res perit domino se aplica a Mônica.  
+ 
+Atenção: não basta saber se houve perda da coisa, sendo necessário saber se ela ocorreu por culpa ou 
+sem culpa do devedor. 
+ 
+ 
+ 
+Situação 1 - sem culpa: ainda referente ao exemplo anterior, suponha que, antes da entrega da coisa, 
+houve rompimento de uma barragem de minérios na cidade e João perdeu o carro. Neste caso, a obrigação 
+será simplesmente resolvida, ou seja, extinta. Se tiver ocorrido pagamento, João deve devolvê-lo de forma 
+equivalente. Como visto, a coisa se perde para seu dono e, neste caso, o prejuízo é de João. 
+● 
+Obs.: Se, por acaso, Mônica tivesse adiantado 20 mil a João, ele dever devolver o dinheiro a ela. 
+
+ 
+14 
+www.g7juridico.com.br 
+ 
+Situação 2 - com culpa: imagine que houve a perda do bem antes da tradição, mas o fato ocorreu porque 
+João se envolveu em um acidente, já que estava embriagado. Por existir culpa do devedor, a obrigação 
+será resolvida, mas com o retorno dos pagamentos equivalentes e com a indenização por perdas e danos.  
+ 
+Estas disposições estão previstas no artigo 234 do CC: 
+ 
+CC, art. 234: “Se, no caso do artigo antecedente, a coisa se perder, sem culpa do devedor, antes da 
+tradição, ou pendente a condição suspensiva, fica resolvida a obrigação para ambas as partes; se a perda 
+resultar de culpa do devedor, responderá este pelo equivalente e mais perdas e danos.” 
+ 
+Deterioração da coisa certa 
+Deterioração é a perda parcial da coisa. 
+Neste caso, a hipótese é diferente, pois há um remanescente da coisa certa que não se perdeu. 
+ 
+Em caso de perda parcial da coisa pelo devedor antes da entrega, a perda poderá ser sem culpa ou com 
+culpa do devedor: 
+ 
+● 
+Sem culpa: resolução da obrigação ou manutenção da obrigação, com a subtração decorrente da 
+depreciação da coisa. 
+ 
+CC, art. 235: “Deteriorada a coisa, não sendo o devedor culpado, poderá o credor resolver a obrigação, ou 
+aceitar a coisa, abatido de seu preço o valor que perdeu.” 
+ 
+● 
+Se o credor tiver interesse em ficar com o remanescente da coisa, ele pode fazer isso e haverá um 
+abatimento no preço. 
+ 
+● 
+Com culpa: resolução da obrigação com a devolução do equivalente + perdas e danos/ ou 
+manutenção da obrigação com um abatimento no preço + perdas e danos. 
+ 
+CC, art. 236: “Sendo culpado o devedor, poderá o credor exigir o equivalente, ou aceitar a coisa no estado 
+em que se acha, com direito a reclamar, em um ou em outro caso, indenização das perdas e danos.” 
+ 
+● 
+A obrigação será resolvida e haverá a indenização por perdas e danos. 
+
+ 
+15 
+www.g7juridico.com.br 
+● 
+Se o credor tiver interesse em ficar com o remanescente da coisa, ele pode fazer isso e haverá um 
+abatimento no preço e haverá a indenização por perdas e danos. 
+ 
+Bloco 5 
+ 
+Melhoramentos da coisa ou cômodos obrigacionais 
+Do mesmo modo que a coisa se perde para seu dono, caso a coisa se submeta a um melhoramento, por 
+razão de justiça, este também se dará para seu dono.  
+ 
+Ex.: imagine que haja a compra de uma cadela no valor de R$ 5.000, havendo pagamento já no início da 
+negociação do montante. O Petshop (vendedor) se dispõe a dar banho e tosá-la, necessitando de mais 
+alguns dias para a entrega. Neste exemplo, o comprador ainda não é dono da coisa, mesmo após 
+pagamento, porque ainda não houve a entrega (tradição). Durante este período, a cadela entrou em 
+situação de prenhez, ou seja, antes da entrega/tradição, houve um melhoramento da coisa.  
+ 
+ 
+ 
+Neste caso, o Código Civil permite que o Petshop exija o aumento no preço da coisa do credor (por 
+exemplo, alterando o valor para R$ 7.000). Caso o credor rejeite o pagamento em função do 
+melhoramento, a coisa se dá por resolvida, com retorno dos pagamentos realizados anteriormente à 
+melhora e sem direito a perdas e danos. 
+ 
+CC, art. 237: “Até a tradição, pertence ao devedor a coisa, com os seus melhoramentos e acrescidos, pelos 
+quais poderá exigir aumento no preço; se o credor não anuir, poderá o devedor resolver a obrigação. 
+Parágrafo único. Os frutos percebidos são do devedor, cabendo ao credor os pendentes.”  
+ 
+No exemplo acima, se a cadela já estivesse em prenhez no início da negociação, tendo o credor e o devedor 
+conhecimento do fato, não seria aplicado o caput do art. 237, pois seria fruto pendente de direito do 
+credor. Este esclarecimento está disposto no parágrafo único do art. 237.  
+ 
+
+ 
+16 
+www.g7juridico.com.br 
+● 
+Neste caso, não há elemento surpresa. 
+ 
+Obs.: Perda na obrigação de restituir 
+A obrigação de restituir pode decorrer de um contrato de comodato (empréstimo), de um contrato de 
+locação etc. Nesses casos, outra pessoa possui a posse da coisa, mas o dono continua sendo dono da coisa 
+durante toda a relação/negociação.  
+ 
+ 
+ 
+Ex.: Mônica (credor) empresta seu carro a João (devedor) e o bem vem a se perder antes da devolução 
+(restituição). 
+ 
+Em caso de perda da coisa pelo devedor antes da restituição, a perda poderá ser sem culpa ou com culpa 
+do devedor: 
+● 
+Se a perda for sem culpa, a perda se dá por resolvida e a dona continua sendo Mônica (res perit 
+domino).  
+ 
+Se a perda for por culpa do devedor antes da restituição, a obrigação também será resolvida, mas o 
+devedor terá que indenizar o credor em perdas e danos e ao equivalente da perda.  
+ 
+Ex.: Mônica (credor) empresta seu carro a João (devedor) e ele vai com o veículo ao lugar mais perigoso 
+da cidade. João sai do carro, deixa o veículo aberto e com as chaves na ignição. Neste caso, houve a perda 
+por culpa do devedor e ele terá que indenizar o credor em perdas e danos e ao equivalente da perda.  
+ 
+Essas duas situações estão expressas os artigos 238 e 239 do Código Civil: 
+ 
+
+ 
+17 
+www.g7juridico.com.br 
+CC, art. 238: “Se a obrigação for de restituir coisa certa, e esta, sem culpa do devedor, se perder antes da 
+tradição, sofrerá o credor a perda, e a obrigação se resolverá, ressalvados os seus direitos até o dia da 
+perda.” 
+ 
+Ex. - parte final do artigo 238 do CC: João aluga o carro para Mônica por dez dias. Entretanto, ela o perde 
+sem culpa porque foi assaltada. Neste caso, ainda que a obrigação se resolva, ela terá que pagar as diárias. 
+ 
+CC, art. 239: “Se a coisa se perder por culpa do devedor, responderá este pelo equivalente, mais perdas e 
+danos.” 
+ 
+Obs.: as regras do art. 238 e do art. 239 do CC não se aplicam se estivermos falando de restituição 
+decorrente do contrato de mútuo.  
+ 
+b) Obrigação de dar coisa incerta (dívida de gênero) 
+Na obrigação de dar coisa incerteza, conhece-se somente a quantidade e o gênero da coisa devida, isto é, 
+não há caracterização específica do que é devido - motivo pelo qual também pode ser chamada de dívida 
+de gênero.  
+ 
+Exemplo: João deve a Mônica 10 garrafas de vinho. Gênero: vinho/ Quantidade: 10. 
+ 
+Nesse contexto, torna-se pertinente a escolha, também chamada de concentração, sendo que o contrato 
+determinará a quem cabe a decisão de assim fazer. Entretanto, caso o contrato seja silente, observa-se o 
+previsto no artigo 244 do CC: 
+ 
+CC, art. 244: Nas coisas determinadas pelo gênero e pela quantidade, a escolha pertence ao devedor, se 
+o contrário não resultar do título da obrigação; mas não poderá dar a coisa pior, nem será obrigado a 
+prestar a melhor. 
+ 
+Ex.: no dever de restituir a quantidade de 5 vacas ao credor, o devedor é obrigado a não devolver as piores 
+vacas dentre as possuídas, sendo garantido que ele também não precise escolher as 5 melhores para a 
+devolução. 
+ 

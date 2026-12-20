@@ -1,0 +1,751 @@
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+DIREITO PROCESSUAL CIVIL 
+FERNANDO GAJARDONI 
+AULA 5 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Tema: Teoria da ação (parte 2) 
+ 
+Sumário 
+5.3. Interesse processual 
+ 
+5.4.Legitimidade ad causam  
+ 
+5.5. Crítica à teoria das condições da ação  
+5.6. Regime jurídico das condições da ação 
+6. Elementos (identificadores) da ação  
+6.1. Finalidade e aplicação prática  
+6.2. Teorias 
+6.3. Tríplice identidade  
+ 
+Processo 
+1. Considerações preliminares  
+2. Teorias  
+3. Processo x Procedimento  
+4. Formação gradual da relação jurídica processual angularidade/triangularidade  
+5. Classificação dos processos  
+ 
+ 
+ 
+BLOCO 1 
+ 
+Na aula passada, o professor explicou que a ação é condicionada e, portanto, só a exerce quem  preenche suas 
+condições (legitimidade  ad causam e interesse processual). 
+ 
+5.3. Interesse processual 
+ 
+ 
+
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+O interesse processual é o duplo juízo que todo juiz faz ao receber uma ação, conforme abaixo: 
+i) necessidade (imposição 1.548/9 CC etc) (resistência: tema 350/STF e 648/STJ) (s. 358/STJ) 
+Só faz sentido permitir que alguém exercite o direito de ação se o provimento judicial for necessário. 
+Exemplo: “A” tem certeza de que “B” é seu pai, já que ele, inclusive, foi reconhecido como filho na certidão 
+de nascimento, mas “A” ama tanto o pai que entra com ação declaratória de paternidade. Neste caso, falta o 
+interesse processual “necessidade”. 
+ 
+A necessidade  pode ser dar:  
+ 
+A - Imposição legal ou jurisprudencial: Nessa situação, a lei exige a ação. Trata-se da “ação necessária”, que 
+é aquela cuja tutela do direito - não há como ser feita, senão pela via judicial. Exemplo: art. 1.548/1.549 (ação 
+de nulidade de casamento);adoção; homologação de decisão estrangeira (art. 960, CPC).  
+Às vezes, a jurisprudência entende que determinada providência necessária. Exemplo: ação de exoneração de 
+alimentos. Esse é o entendimento do STJ.  
+ 
+SÚMULA N. 358-STJ. O cancelamento de pensão alimentícia de filho que atingiu a maioridade está sujeito à 
+decisão judicial, mediante contraditório, ainda que nos próprios autos. 
+ 
+B - Resistência à pretensão – lide: Refere-se ao conflito de interesse qualificado por uma pretensão resistida. 
+ 
+IMPORTANTE: Hoje, tanto STF quanto o STJ têm entendimento no sentido de que, em determinados tipos de 
+processo, inexiste interesse processual se a parte não tentou resolver o conflito extrajudicialmente. Nesse 
+caso, não teríamos a resistência. Exemplo:  
+ 
+• 
+Tema 350/STF: Trata da necessidade de requerimento administrativo prévio (interesse processual) 
+para o ajuizamento de ação em que se pleiteia benefício previdenciário.  
+Há exceções e, por esse motivo, o professor destaca a necessidade de o aluno ler este tema. 
+ 
+• 
+Tema 648/STJ: A parte somente tem interesse processual em ingressar com uma ação em face da 
+Instituição Financeira, requerendo que esta venha a exibir documentos, se fez esse pedido 
+diretamente ao banco antes, e teve resistência nesse sentido.  
+ 
+
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+ii) adequação/utilidade (possibilidade jurídica dos elementos da ação? – arts  1º, pu, LACP; 142, § 2º CF; 814 
+CC; 426 CC etc.) 
+Neste caso, o Judiciário apenas irá se pronunciar sobre o que foi requerido se a via/procedimento for 
+adequado/útil. Em outras palavras, é indispensável que a via eleita seja adequada e útil.  
+ 
+O interesse adequação existe quando a via eleita seja capaz de trazer alguma utilidade.  
+ 
+Exemplo 1: para se divorciar, não se deve ingressar com ação de reintegração de posse.  
+ 
+Exemplo 2: quem não tem título executivo extrajudicial não poderá propor ação de execução.  
+ 
+Possibilidade jurídica dos elementos da ação? – arts  1º, pu, LACP; 142, § 2º CF; 814 CC; 426 CC etc) – Na aula 
+passada, o professor comentou que ele entende que a possibilidade jurídica dos elementos da ação foi inserida 
+no interesse processual adequação/utilidade. Entretanto, existem 3 posições sobre o tema. 
+ 
+Exemplo:   
+ 
+Art. 1, §único, LACP – esse artigo determina que não é possível uma pretensão que envolva tributos, 
+contribuição social, FGTS e outros fundos institucionais, pela via a ação civil pública. Sendo assim, se extinguirá 
+a ação sem mérito, pois a via eleita é inadequada. Teremos a falta de interesse processual – 
+adequação/utilidade.  
+ 
+Art. 142, §2º, CF – Não cabe HC para discutir sanção disciplinar militar.  
+ 
+Art. 814, CC – Prevê que não é possível cobrar em juízo pretensões relacionadas a dívida de jogo.  
+ 
+Bloco 2 
+ 
+5.4.Legitimidade ad causam (processo individual – art. 18 CPC) 
+O professor destaca que trabalhará este tema estritamente à luz do processo individual, pois, no processo 
+coletivo, há modelo de legitimação própria. 
+ 
+
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+Legitimidade é a existência de relação entre “quem pede”, “o que pede” e “contra quem pede”. Ou seja, ao 
+analisar a P.I, o juiz é capaz de verificar se o fato afirmando condiz com uma relação jurídica entre quem pede 
+e contra quem se pede, a luz do objeto que está sendo pedido. 
+ 
+i) ordinária (parte processual = parte material) 
+É a relação que ocorre todas as vezes em que alguém age em nome próprio na defesa de direito próprio. Neste 
+caso, há identidade entre a parte processual e a parte da relação jurídico-material. 
+Trata-se de regra geral do sistema. 
+ 
+Art. 18. Ninguém poderá pleitear direito alheio em nome próprio, salvo quando autorizado pelo ordenamento 
+jurídico. 
+ 
+ii) extraordinária ou substituição processual (parte processual ≠ parte material) (arts. 3º da LMS, 109, CPC, 
+1.314 
+CC etc.) 
+É a relação que ocorre todas as vezes em que alguém age em nome próprio para defesa de direito alheio. 
+ 
+ 
+Pelo disposto no art. 18, CPC, temos que a regra é que o titular do direito vá a juízo pleiteá-lo. E, somente 
+quando autorizado pelo ordenamento jurídico, é que aquele que não é titular do direito, poderá ir a juízo 
+pleiteá-lo.  
+ 
+Exemplo 1: 
+Art. 3º, LMS: O titular de direito líquido e certo decorrente de direito, em condições idênticas, de terceiro 
+poderá impetrar mandado de segurança a favor do direito originário, se o seu titular não o fizer, no prazo de 
+30 (trinta) dias, quando notificado judicialmente.  
+Parágrafo único.  O exercício do direito previsto no caput deste artigo submete-se ao prazo fixado no art. 23 
+desta Lei, contado da notificação.  
+ 
+Suponha que “A” tenha prestado um concurso e foi aprovado em 2º lugar. Ocorre que nomeiam o 3º lugar, 
+deixando de chamar o 1º e o 2º colocados. “A”, 2º colocado, quer que o 1º colocado seja nomeado, pois em 
+seguida ele seria chamado a  tomar posse. O 1º colocado se mantém inerte. O art. 3º, LMS, possibilita que “A”, 
+
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+2º colocado, possa notificar o 1º colocado para que este impetre Mandado de Segurança. Se o 1º colocado 
+não impetrar, referido dispositivo autoriza que “A” em nome próprio impetre MS para defesa do direito alheio 
+(1º colocado).  
+ 
+Exemplo 2: Art. 109, CPC: Alienação de coisa litigiosa 
+Art. 109. A alienação da coisa ou do direito litigioso por ato entre vivos, a título particular, não altera a 
+legitimidade das partes. 
+ 
+Exemplo 2:  
+Art. 1.314. Cada condômino pode usar da coisa conforme sua destinação, sobre ela exercer todos os direitos 
+compatíveis com a indivisão, reivindicá-la de terceiro, defender a sua posse e alhear a respectiva parte ideal, 
+ou gravá-la. 
+Parágrafo único. Nenhum dos condôminos pode alterar a destinação da coisa comum, nem dar posse, uso ou 
+gozo dela a estranhos, sem o consenso dos outros. 
+ 
+O art. 1.314, CC possibilita que um dos condôminos ajuíze ação em nome próprio, na defesa de direito alheio, 
+ou seja, dos demais condomínios, na defesa da posse.  
+ 
+ATENÇÃO: 
+ 
+ 
+a) leg. extraordinária: exclusiva ou concorrente: 
+• 
+Legitimidade extraordinária exclusiva: Se dá quando a possibilidade de ir em juízo na defesa de direito 
+alheio é dada apenas a uma pessoa. Exemplo: 109, CPC.   
+• 
+Legitimidade extraordinária concorrente: Ocorre quando a possibilidade de, em nome próprio, ir a 
+juízo, na defesa de direito alheio, for atribuída a mais de uma pessoa. Exemplo: Art. 1.314, CC. 
+ 
+b) leg. extraordinária ≠ representação processual (71CPC e 5º XXI CF) 
+A legitimação extraordinária estabelece que uma pessoa poderá ficar no processo em nome próprio 
+defendendo direito alheio. No exemplo da alienação de coisa litigiosa, temos o vendedor no processo, na 
+defesa do direito do comprador. Quem propõe a ação é o próprio legitimado.  
+ 
+
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+Na representação processual, a pessoa age em nome alheio, na defesa de direito alheio. Tanto a parte, quanto 
+o direito são do representado.  
+Exemplo 1: Menor de idade ingressa com ação de alimentos contra o pai. A genitora ingressa com ação em 
+nome do menor, na defesa de seu direito. A mãe é somente a sua representante.  
+ 
+Exemplo 2: o art. 5º, XXI, CF, que dispõe que as associações poderão representar os seus filiados.  
+ 
+c) Leg. extraordinária x substituição processual 
+Para o professor Gajardoni, não há diferença entre “legitimação extraordinária” e “substituição processual”. 
+Porém, há autores que afirmam tratar-se de institutos diferentes. 
+ 
+Para esses autores, a legitimação extraordinária seria aquela em não há impedimento para que o próprio 
+titular do direito material possa ser parte. 
+Exemplo: art. 1314, CC – apenas um dos condôminos ingressou com ação. Mas perceba que os outros 
+poderiam ser partes nesse processo.  
+ 
+Para os que entendem que há diferença, a substituição processual somente existe quando o substituído 
+(titular do direito material) NÃO puder ser parte no processo.  
+Exemplo: art. 109, CPC – na hipótese de alienação da coisa litigiosa, o comprador não poderá ser parte no 
+processo em que se discute a propriedade da coisa, salvo se o autor deste processo autorizar a sucessão 
+processual.  
+ 
+d) substituição processual  ≠  sucessão processual (110 e 338 CPC) 
+ 
+Na substituição processual, o sujeito age em nome próprio, na defesa de direito alheio.  
+ 
+A  sucessão processual se dá quando uma parte sai do processo e outra ingressa em seu lugar.  
+Exemplo: art. 109, CPC – o vendedor da coisa litigiosa sai do processo, e o comprador ingressa em seu lugar, 
+desde que o autor da demanda concorde.  
+ 
+Art. 109, § 1º, CPC -  O adquirente ou cessionário não poderá ingressar em juízo, sucedendo o alienante ou 
+cedente, sem que o consinta a parte contrária → sucessão inter vivos.  
+
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+ 
+Art. 110. Ocorrendo a morte de qualquer das partes, dar-se-á a sucessão pelo seu espólio ou pelos seus 
+sucessores, observado o disposto no art. 313, §§ 1º e 2º . 
+Art. 338. Alegando o réu, na contestação, ser parte ilegítima ou não ser o responsável pelo prejuízo invocado, 
+o juiz facultará ao autor, em 15 (quinze) dias, a alteração da petição inicial para substituição do réu. 
+Parágrafo único. Realizada a substituição, o autor reembolsará as despesas e pagará os honorários ao 
+procurador do réu excluído, que serão fixados entre três e cinco por cento do valor da causa ou, sendo este 
+irrisório, nos termos do art. 85, § 8º . 
+ 
+Caso o réu, na contestação, alegue ilegitimidade de parte e aponte quem realmente é legitimo para figurar 
+como parte, o autor poderá acatar a indicação do réu e proceder com a sucessão (troca) destes. 
+ 
+e) legitimidade extraordinária por convenção processual (190 CPC) 
+Há autores que defendem que seria possível, por meio de negócio jurídico processual, a criação de regras 
+sobre legitimação extraordinária.  
+ 
+Bloco 3 
+5.5. Crítica à teoria das condições da ação (existem? - o CPC/15 eliminou a expressão carência da ação – 485, 
+VI – seriam o que, então?) (o fenômeno das falsas carências) 
+ 
+Parte minoritária da doutrina brasileira (Didier), sustenta que as condições da ação não existem no CPC de 
+2015, pois diversamente do CPC/73, o atual CPC não usa mais o termo “carência da ação”.  
+ 
+A maioria da doutrina, entretanto, entende que as condições da ação continuam existindo. O fundamento 
+dessa corrente está no art. 17, CPC, que deixa claro que – para postular em juízo – é preciso interesse e 
+legitimidade. 
+ 
+Art. 17. Para postular em juízo é necessário ter interesse e legitimidade. 
+ 
+O art. 485, CPC, traz as hipóteses de extinção do processo sem análise de mérito. Dentre elas, ele elencou os 
+pressupostos processuais e as condições da ação. Se fossem sinônimos, seriam tratados no mesmo inciso. 
+
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+Porém, não foi isso que fez o legislador, pois trouxe os pressupostos processuais nos incisos IV e V, ao passo 
+que trouxe as condições da ação no inciso VI. 
+ 
+Falsas carências:  
+ 
+São as sentenças que, a pretexto de extinguir o processo sem análise do mérito, acabam julgando o mérito. 
+Exemplo: em uma ação versando sobre acidente de trânsito, o juiz entendeu que o culpado pelo acidente não 
+foi o réu (mas terceira pessoa). Sendo assim, julgou extinto o processo, sem análise do mérito. Entretanto, 
+para chegar à ilegitimidade, o juiz precisou colher provas. Perceba que, apesar de julgar extinto sem mérito 
+com fundamento no art. 485, VI, CPC – trata-se de uma situação em que o juiz analisou o mérito. Neste caso, 
+há uma falsa carência. E, nessa situação, a sentença fará coisa julgada material - o que impedirá a 
+repropositura da demanda. Somente se resolverá com rescisória.  
+ 
+5.6. Regime jurídico das condições da ação 
+ 
+a) A ausência (ao menos na análise inicial) acarreta a extinção sem mérito (art. 485, VI, CPC) 
+Teoria eclética da asserção – a ausência, ao menos na análise in status assertionis (conforme alegação do 
+autor), acarreta a extinção do processo sem análise do mérito. 
+ 
+Art. 485. O juiz não resolverá o mérito quando: 
+VI - verificar ausência de legitimidade ou de interesse processual. 
+ 
+b) Questão de ordem pública (arts. 337, §5º e 485, § 3º, CPC): de ofício e sem preclusão (aplicando o art. 
+10 CPC) (salvo STF/STJ) 
+A ausência das condições da ação podem ser reconhecidas de ofício pelo juiz, por se tratar de questões de 
+ordem pública, bem como poderão ser alegadas em qualquer tempo e grau de jurisdição, ou seja, não estão 
+sujeitas à preclusão.  
+ 
+Art. 485, § 3º, CPC -  O juiz conhecerá de ofício da matéria constante dos incisos IV, V, VI e IX, em qualquer 
+tempo e grau de jurisdição, enquanto não ocorrer o trânsito em julgado. 
+ 
+
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+Art. 337, § 5º, CPC -  Excetuadas a convenção de arbitragem e a incompetência relativa, o juiz conhecerá de 
+ofício das matérias enumeradas neste artigo. 
+ 
+OBSERVAÇÕES:  
+ 
+Art. 10, CPC – referido artigo veda a decisão surpresa, desse modo, o juiz poderá reconhecer a falta de 
+condições de ofício, porém não pode fazer isso em debater, dialogar com as partes. 
+ 
+A regra de que as condições da ação podem alegadas em qualquer momento e grau de jurisdição NÃO se 
+aplica para o recurso extraordinário (STF) e para o recurso especial (STJ), bem como respectivos agravos. Isso 
+porque, à luz do art. 103, III, CF e art. 105, III, CF, para que tais recursos sejam analisados, é preciso que haja 
+pré-questionamento, ou seja, as instâncias ordinárias devem ter debatido o tema: “condições da ação”.  
+ 
+6. Elementos (identificadores) da ação (contornos objetivos/subjetivos) 
+São os elementos que dão os contornos objetivos e subjetivos da demanda. Vimos que, tecnicamente, a ação 
+não tem nome, pois isso é uma prática que deriva do Direito Romano. 
+ 
+Desse modo, o que identifica uma ação são os seus elementos.  
+ 
+6.1. Finalidade e aplicação prática (identidade total e parcial das demandas – arts. 55 a 58, e 337, §§ 1º a 4º, 
+CPC) (congruência – arts. 141 e 492 CPC) (competência) (etc.) 
+ 
+A finalidade de se estudar os elementos da ação é poder identificar se duas ou mais ações são iguais, hipótese 
+em que teremos o fenômeno da coisa julgada ou litispendência. Aqui, a consequência será a extinção de uma 
+das ações em análise de mérito.  
+ 
+Já se as ações forem somente parcialmente idênticas, teremos o fenômeno da conexão ou continência. 
+ 
+Além disso, temos a questão relativa ao princípio da congruência, que preconiza que o juiz não poderá julgar 
+além do pedido, a mais do que foi pedido, nem menos do que o que foi pedido.  
+ 
+
+ 
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+Por fim, os elementos da ação são essenciais para o estudo da competência. Exemplificativamente, a Justiça 
+federal tem sua competência definida pela causa de pedir e pela parte (art. 109, caput e inciso I, CF).  
+ 
+6.2. Teorias 
+ 
+a) Tríplice identidade (tria eadem: partes, pedido e causa de pedir) (art. 337, § 2º, CPC) 
+ 
+O CPC acolheu a Teoria da Tríplice Identidade e, para que uma ação seja idêntica à outr,a é preciso que sejam 
+iguais os três elementos da ação:  
+• 
+Partes;  
+• 
+Pedido; 
+• 
+Causa de pedir.  
+ 
+b) Relação jurídica material - art. 55, § 2º, CPC (teoria de reserva) (Resp. 1962611/DF, Rel. Min. LFS) 
+A Teoria da relação jurídica material é uma teoria de reserva e será utilizada toda vez que a Teoria da tríplice 
+identidade se revelar insuficiente. Por essa teoria, mesmo as ações não tendo identidade em relação aos três 
+elementos (partes, pedido e causa de pedir), serão tidas como ações idênticas.  
+ 
+Exemplos:  
+1) Resp. 1962611 
+EMENTA 
+RECURSO ESPECIAL. AÇÃO MONITÓRIA. EXTINÇÃO. LITISPENDÊNCIA. DÉBITO REFERENTE A CÁRTULAS DE 
+CHEQUE DADAS EM GARANTIA EM TERMO DE CONFISSÃO DE DÍVIDA. EXECUÇÃO DE TÍTULO EXTRAJUDICIAL. 
+TÍTULO EXEQUENDO. TERMO DE CONFISSÃO DE DÍVIDA. CRÉDITO CUJA SATISFAÇÃO É PERSEGUIDA. MESMA 
+ORIGEM 
+JURÍDICA. DEMANDAS. IDENTIDADE. JURÍDICA. 
+RECONHECIMENTO EXCEPCIONAL LITISPENDÊNCIA. POSSIBILIDADE. INCIDÊNCIA SÚMULA N. 83/STJ. 
+HONORÁRIOS ADVOCATÍCIOS RECURSAIS. MAJORAÇÃO. NÃO CABIMENTO. AUSÊNCIA DE CONDENAÇÃO NA 
+ORIGEM. 
+ 
+2) Art. 1314, CC – Vimos que esse dispositivo possibilita que um condômino ingresse com ação em nome dos 
+demais, na defesa da posse. Suponha que a posse foi invadida e que tenhamos como condôminos vários 
+
+ 
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+irmãos. Não é possível que um proponha a ação e, uma vez perdendo, os demais proponham novamente. 
+Temos identidade de ações, mesmo que os três elementos não sejam idênticos. Sim, pois, nesse caso, as partes 
+são distintas, já que não foram todos que propuseram a ação. Mas a propositura de nova ação com outro 
+irmão ensejaria a identidade de partes por conta da relação jurídica material que está sendo discutida no 
+processo. 
+ 
+6.3. Tríplice identidade (tríplice eadem) (art. 337, § 2º, CPC) 
+ 
+i) Partes (ativa e passiva) (legitimidade é outro assunto...) (processo sem partes?) 
+As partes são dividas em:  
+• 
+Parte ativa: É aquela que faz pedido (autor);  
+• 
+Parte passiva: É aquela que tem o pedido feito contra si (réu).  
+ 
+OBSERVAÇÕES:  
+• 
+Uma coisa é ser parte, outra coisa é ser parte legítima. Em um primeiro momento, identificamos a 
+parte. Em seguida, verificamos a sua legitimidade.  
+ 
+• 
+Ordinariamente, não há processo sem parte (em regra). Excepcionalmente, admite-se processos que 
+se iniciam de ofício, ou seja, teríamos um processo sem autor. 
+Exemplo: Processo de restauração de autos (art. 712, CPC). Há, ainda, processo sem réu, nos casos de 
+jurisdição voluntária (sem lide). Exemplo: ações de controle de constitucionalidade são propostas por 
+alguém, mas não contra alguém. Apesar de a AGU ser intimada para participar do processo, não 
+significa que esta seja a ré do processo.  
+ 
+ii) Pedido (OBJETO DO PROCESSO) (arts. 322 a 329 CPC) 
+O pedido pode ser divido em:  
+ 
+• 
+Pedido imediato (vem primeiro): provimento jurídico desejado. Exemplo: divórcio (sentença 
+desconstitutiva. 
+ 
+• 
+Pedido mediato (vem depois): Pretensão material, ou seja, o bem da vida. Exemplo: divórcio (fim do 
+casamento, divisão de bens).  
+
+ 
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+ 
+A conexão se dá quando houver identidade de pedidos mediatos, ou seja, quando se pede o mesmo bem da 
+vida.  
+ 
+i) Causa de pedir (causa petendi) (teoria da substanciação) 
+A causa de pedir é o “porquê” do processo (não escreva isso em prova). Existe um “porquê” jurídico” e um 
+“porquê de fato”. 
+ 
+a) fundamentos jurídicos → causa de pedir próxima 
+b) fundamentos de fato → causa de pedir remota 
+ 
+No Brasil, adotamos a Teoria da Substanciação, em que deve ser descrita na ação tanto os fatos, quanto os 
+fundamentos jurídicos. Já a Teoria da Individuação somente é relevante se identificar os fundamentos 
+jurídicos.  
+ 
+Imagine a seguinte situação: esposa (autoria) ingressa com ação de divorcio contra marido (réu).  
+ 
+• 
+Pedido imediato: Sentença desconstitutiva.  
+• 
+Pedido mediato: divórcio.  
+• 
+Causa de pedir – fundamento jurídico: infidelidade (descumprimento dos deveres matrimoniais).  
+• 
+Causa de pedir – fatos: Marido trata mal, agride e traiu a mulher.  
+ 
+ 
+OBSERVAÇÕES:  
+ 
+• 
+Fundamento jurídico é a tese jurídica.  
+Exemplo: culpa, inadimplemento, teoria da imprevisão etc.  
+Ao passo que o fundamento legal é o dispositivo de lei que dá embasamento à tese jurídica. Lembre-
+se do brocardo: “iura novit curia” – é a ideia de que o juiz conhece o direito, ou seja, o autor pode 
+indicar determinado artigo de lei, exemplo, art. 186, CC, porém o juiz poderá aplicar outro artigo. 
+O fundamento legal nem precisaria ser indicado, pois o juiz conhece o direito, mas, se indicado, nada 
+impede que o juiz o modifique.  
+
+ 
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+ 
+• 
+Para fins de conexão, o que determina a identificação de ações são os fatos.  
+ 
+• 
+Alguns autores invertem o designativo da causa de pedir. 
+ 
+Bloco 4 
+PROCESSO 
+ 
+1. Considerações preliminares (≠ ação) (≠ autos) (direito público) 
+Os 4 institutos do processo civil são: jurisdição, ação, processo e defesa. 
+Ação = é o conteúdo/direito. Trata-se do direito de pedir proteção ao Estado-Juiz. Em outras palavras, é o 
+direito público subjetivo de pedir proteção (tutela) ao Estado.  
+Processo = instrumento. O exercício do direito de ação se dá pelo processo. O processo é um fenômeno 
+abstrato. 
+Autos =  Representação física, materializada ou não (digital) dos atos do processo. 
+ 
+2. Teorias s/ a natureza jurídica do processo (modernas) (direito público) 
+O professor destaca que apenas falará sobre as teorias modernas.  
+ 
+Processo civil é direito público, pois rege a relação com o Estado, que é quem exerce a jurisdição. Mesmo 
+aplicando regras de direito privado, como, por exemplo, o direito civil, ele não deixa de ser um direito público.  
+ 
+Teorias: 
+ 
+a) relação jurídica processual (Bulow) (partes X Estado) (posições jurídicas ativas e passivas distintas das 
+derivadas do direito material - RJP) (pressupostos próprios) 
+Essa teoria trabalha o processo como “relação jurídica processual”. Bulow escreveu sobre as a exceções 
+processuais. O autor, identificou que temos 2 relações jurídicas distintas e paralelas: 
+ 
+• 
+Relação jurídica material: Essa relação jurídica se dá entre as pessoas entre si. Exemplo: casamento, 
+compra e venda etc.   
+ 
+
+ 
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+• 
+Relação jurídica processual: É aquela que se dá sob a égide de regras de direito público, que constituiu 
+a relação jurídica processual. Nessa relação, temos as partes, mas também temos o Estado-juiz, 
+responsável pela apreciação da pretensão do autor e com a função de dizer o direito e dirimir o 
+conflito.  
+ 
+A relação jurídica processual é o conjunto de direitos, deveres, ônus, obrigações e faculdades que 
+ligam os atores processuais em si. 
+ 
+Foi por conta dessa teoria que se firmou o entendimento de que o processo é uma ciência autônoma, e existe 
+independente do direito material.  
+ 
+ 
+b) situação jurídica (Goldschmidt) (dinamização do direito objetivo estático) (sistema de possibilidades e 
+ônus – comportamento que leva ao resultado) 
+Essa teoria pressupõe que o direito objetivo é estático. Quando surge o conflito, as pessoas começam a se 
+movimentar, e a situação estática passa a ser dinâmica.  
+ 
+Para essa teoria, enquanto não há conflito, o direito material é estático.  
+Desse modo, o que determinará se uma parte sairá vencedora do processo é como ela aproveita as 
+possibilidades e ônus dentro do processo. 
+ 
+“Ônus” é um imperativo do próprio interesse.  
+ 
+c) módulo processual ou procedimento em contraditório (Fazzalari) (ligação entre vários atos processuais, 
+dos módulos, em contraditório) 
+Fazzalari diferenciou:  
+ 
+• 
+Procedimento: Combinação de atos processuais = rito.  
+• 
+Processo: Necessariamente, deve ter a participação das partes – que é o que liga os atos processuais 
+e constitui o contraditório.  
+ 
+Essa teoria destaca e dá importância ao contraditório.  
+
+ 
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+ 
+d) entidade complexa (processo = relação jurídico processual + procedimento em contraditório) 
+(DOMINANTE – conceito/escopos - SLIDE) 
+Por essa Teoria, temos que o processo é uma entidade complexa, formada pelos seguintes elementos:  
+ 
+• 
+Relação jurídica processual: conjunto de direitos, deveres, ônus, obrigações e faculdades que ligam os 
+atores processuais em si. 
+• 
+Procedimento em contraditório. 
+ 
+Portanto, de certa maneira, essa teoria mistura as duas últimas.  
+ 
+“Processo” é o instrumento de direito público pelo qual, através de uma relação jurídica processual em um 
+procedimento em contraditório, o Estado exerce a jurisdição, o autor exerce o direito de ação e o réu exerce 
+o direito de defesa. 
+ 
+ESCOPOS DO PROCESSO (Dinamarco) 
+ 
+1) Sociais 
+ 
+a) Pacificação: Para o professor Dinamarco, o processo tem o escopo social de pacificar o conflito 
+entre as partes.  
+b) Educação: ao ser condenado em um processo, o sujeito tende a não cometer esse erro 
+novamente, e passa a respeitar o direito do outro.  
+ 
+2) Políticos 
+ 
+a) Fortalecimento das instituições públicas (generalização do respeito à lei) – Por meio do 
+processo, se entende que há poderes constituídos que devem ser respeitados.  
+b) Preservação das liberdades públicas (faceta garantista). 
+ 
+3) Jurídicos 
+ 
+
+ 
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+a) Atuação da vontade do Direito (da lei): O processo serve para afirmar a soberania do direito, 
+ou seja, a vontade da lei.  
+ 
+Bloco 5 
+ 
+3. Processo x Procedimento (art. 22, I e 24, XI, da CF) (aspectos diversos do mesmo objeto) 
+Conforme visto anteriormente, processo é uma entidade complexa, sendo composto pela relação jurídico 
+processual e pelo procedimento. 
+O conceito de relação jurídico processual já foi estudado nos blocos anteriores (faceta intrínseca).  
+O professor destaca que a face extrínseca do processo é o procedimento, que é a forma como os atos do 
+processo se combinam no tempo e no espaço. 
+Obs.: as variações do procedimento são suportadas por uma relação jurídico processual, que existem 
+independentemente do rito utilizado. 
+ 
+✓ O processo é mais do que o procedimento, pois ele não é apenas o rito, mas também a relação jurídico 
+processual. 
+ 
+IMPORTÂNCIA DA DISTINÇÃO: No Brasil, a fonte normativa do processo e do procedimento é diferente.  
+O art. 22, I, CF estabelece que a União legisla sobre processo. Ocorre que o art. 24, XI, CF, estabelece que, no 
+tocante ao procedimento, legisla concorrentemente União, Estado e DF. Isso foi permitido, pois há diferenças 
+regionais, econômicas e culturais em todo o país. Assim, estados e DF poderão adaptar o procedimento às 
+suas particularidades locais. Isso é denominado de federalismo processual.  
+ 
+4. Formação gradual da relação jurídica processual (312 e 240, CPC) e angularidade/triangularidade (art. 6º, 
+CPC) 
+O processo civil brasileiro se forma gradualmente, conforme a etapa do procedimento.  
+ 
+O art. 312, CPC dispõe que o processo começa com o protocolo da P.I, todavia, a propositura da ação somente 
+opera efeitos contra o réu a partir da sua citação.  
+Portanto, com o protocolo da P.I temos a existência do processo somente para o autor. Para o réu, tem que 
+haver a citação.  
+ 
+
+ 
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+Angularidade/triangularidade (art. 6º, CPC): 
+A relação jurídica processual é angular ou triangular? 
+ 
+Na relação angular, temos as partes com relação apenas com o Estado-juiz.  
+Ao passo que, na relação triangular, temos as partes com relação jurídica com o Estado (cada uma delas), bem 
+como entre si.  
+ 
+O professor Gajardoni defende que se trata de uma relação jurídica triangular, por conta do art. 6º, CPC, que 
+escabele que “todos os sujeitos”, inclusive as partes devem cooperar entre si.  
+✓ Essa questão ainda não é pacífica. 
+ 
+5. Classificação dos processos (cada qual c/ seus procedimentos – TABELA) 
+a) processo conhecimento/sincrético (livro I, parte especial) (crise de acertamento e de 
+adimplemento) 
+b) processo de execução (livro II, parte especial) (título extrajudicial) (crise de adimplemento) 
+c) processo de urgência? (tutelas provisórias antecedentes - arts. 294, parágrafo, 303, §§ 2º e 6º e 
+304, § 1º, CPC) (crise de urgência) 
+ 
+Processo de conhecimento: Objetiva resolver a crise de acertamento (declarar quem está certo), bem como 
+a crise de adimplemento. Está previsto no Livro I.  
+Processo de execução: Exclusivo para os títulos extrajudiciais. Só serve para crise adimplemento.   
+Processo de urgência: São processos que resolvem crises de urgência, em que não dá para esperar nem o 
+acertamento, nem o adimplemento.  
+Exemplo: cautelar antecedente de separação de corpos – nesse caso, não há crise de acertamento, nem de 
+adimplemento. 
+ 
+Parte da doutrina afirma que existem somente:  
+ 
+1. Processo de conhecimento; 
+2. Processo de execução.  
+ 
+O professor Gajardoni afirma que há uma terceira espécie, que é o processo de urgência. Os que defendem 
+que este não seria uma terceira modalidade, afirmam que o processo de urgência não tem autonomia, porque 
+
+ 
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+se transformará em processo de conhecimento sincrético ou processo de execução. Ocorre que o professor 
+usa um contra-argumento, dizendo que isso é uma suposição de que haverá o aditamento, mas pode ser que 
+isso não ocorra. E se não ocorrer, o juiz extingue o processo sem mérito – ou seja, trata-se de processo.  
+ 
+Por isso, para o professor Gajardoni, a classificação correta é a que apresenta as três espécies:  
+1. Processo de conhecimento; 
+2. Processo de execução.  
+3. Processo de urgência. 
+ 
+O professor citou que a relação entre processo e procedimento é muito próxima, pois a ação é exercida através 
+do processo. Entretanto, em havendo o processo, tem-se uma relação complexa (relação jurídico processual 
++ procedimento). 
+Dentro de um processo pode haver muitos procedimentos. 
+ 
+1. Processo de conhecimento/sincrético (Livro I, parte especial) 
+– Procedimento comum (art. 318 e ss. CPC) 
+– Procedimentos especiais (art. 539 e ss CPC e legislação extravagante) 
+O objetivo em ambos é declarar o direito. 
+2. Processo de execução (Livro II, parte especial) 
+– Procedimentos comuns 
+• 
+Pagar quantia (art. 824 e ss. CPC) 
+• 
+Entrega de coisa (art. 806/813 CPC) 
+• 
+Fazer e não fazer (art. 815/823 CPC) 
+– Procedimentos especiais 
+• 
+Execução por quantia contra FP (art. 910/911 CPC) 
+• 
+Execução de alimentos (911/913 CPC) 
+• 
+Execução contra devedor insolvente (art. 1.052 CPC – CPC/1973) 
+• 
+Legislação extravagante (Lei 6.830/80, DL 70/66, Lei 9.514/97, etc.) 
+Em todos eles, busca-se a satisfação/adimplemento. 
+3. Processos de urgência (TA e TC) com procedimento antecedente (autonomia?) 
+ 
+ 
+
+ 
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+ 

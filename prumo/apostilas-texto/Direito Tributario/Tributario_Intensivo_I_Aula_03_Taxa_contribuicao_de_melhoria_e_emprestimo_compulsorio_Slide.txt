@@ -1,0 +1,716 @@
+DIREITO TRIBUTÁRIO – RENATO DE PRETTO
+Aula 03
+
+www.g7juridico.com.br
+A) Taxa de Polícia (ou Taxa “de fiscalização” – art. 78, CTN):
+(...) 
+*Taxa e exercício efetivo do poder de polícia?
+
+www.g7juridico.com.br
+DIREITO TRIBUTÁRIO. AGRAVO REGIMENTAL EM RECURSO EXTRAORDINÁRIO. 
+TAXA 
+DE 
+LICENÇA 
+PARA 
+LOCALIZAÇÃO 
+DE 
+ESTABELECIMENTO. 
+CONSTITUCIONALIDADE. BASE DE CÁLCULO. PROPORCIONALIDADE COM O 
+CUSTO DA ATIVIDADE ESTATAL DE FISCALIZAÇÃO. PRECEDENTES. 1. Nos termos 
+da jurisprudência da Corte, a taxa de renovação de licença de funcionamento é 
+constitucional, desde que haja o efetivo exercício do poder de polícia, o qual é 
+demonstrado pela mera existência de órgão administrativo que possua estrutura e 
+competência para a realização da atividade de fiscalização(...) 
+(STF; RE 856185; Primeira Turma; Rel. Min. Roberto Barroso; Julg. 04/08/2015; DJE 
+24/09/2015; Pág. 25).
+
+www.g7juridico.com.br
+(VUNESP - 2021 / TJ-SP / Juiz de Direito) No que diz respeito a taxas, é correto afirmar:
+A) a simples disponibilização dos serviços, ainda que não de natureza compulsória, admite exigir 
+a taxa de serviço.
+B) o simples exercício do poder de polícia não enseja a cobrança da taxa de polícia, mas sim o 
+desempenho efetivo da atividade dirigida ao administrado. Assim, por exemplo, não é jurídico 
+cobrar taxa de fiscalização se a pessoa política não mantém órgão fiscalizatório ou não 
+desenvolve tal atividade.
+C) o caráter retributivo das taxas também está presente quando fixada e cobrada 
+antecipadamente à disponibilização do serviço, como forma para sua viabilização.
+D) o princípio da capacidade contributiva também é de aplicação obrigatória na instituição das 
+taxas.
+
+www.g7juridico.com.br
+Gabarito: B.
+
+www.g7juridico.com.br
+B) Taxa de Serviço Público:
+- Taxa abrange apenas serviço público singular ou “uti singuli”;
+- Referido serviço público, então, tem que ser:
+• Específico (unidades autônomas) e divisível (utilização separada) – art. 79, 
+CTN;
+- Serviço público, enfim, individual e mensurável;
+- Jurisprudências:
+
+www.g7juridico.com.br
+- Inconstitucionalidade da taxa de iluminação pública:
+
+www.g7juridico.com.br
+Súmula nº 670, STF. O serviço de iluminação pública não pode ser remunerado 
+mediante taxa.
+Súmula Vinculante nº 41, STF. O serviço de iluminação pública não pode ser 
+remunerado mediante taxa.
+
+www.g7juridico.com.br
+(CESPE / CEBRASPE - 2021 / MPE-SC / Promotor de Justiça) Acerca de 
+conceitos e definições referentes às espécies tributárias e de temas afins do 
+direito tributário, julgue o item a seguir.
+É permitido obter remuneração de serviços de iluminação pública mediante 
+o estabelecimento de taxa.
+(   ) Certo  
+ 
+(   ) Errado
+
+www.g7juridico.com.br
+Gabarito: Errado.
+
+www.g7juridico.com.br
+- 
+limpeza 
+pública 
+e 
+conservação 
+de 
+vias/logradouros 
+públicos: 
+inconstitucionalidade;
+- taxa de segurança pública ou “taxa de segurança para eventos” (STF, ADI 
+2.692/DF): inconstitucionalidade;
+- taxa de incêndio ou de combate a sinistros: inconstitucionalidade (STF) (*): 
+
+www.g7juridico.com.br
+Município e taxa de combate a sinistros:
+A segurança pública, presentes a prevenção e o combate a incêndios, faz-se, no 
+campo da atividade precípua, pela unidade da Federação, e, porque serviço 
+essencial, tem como a viabilizá-la a arrecadação de impostos, não cabendo ao 
+Município a criação de taxa para tal fim. (STF, RE 643247/SP, rel. Min. Marco 
+Aurélio, julgamento em 1º.8.2017).
+Essa é a tese do Tema 16 da repercussão geral fixada pelo Plenário  — 
+Informativo 866. 
+
+www.g7juridico.com.br
+Estado e taxa de combate a sinistros - inconstitucionalidade:
+A atividade desenvolvida pelo Estado no âmbito da segurança pública é mantida 
+ante impostos, sendo imprópria a substituição, para tal fim, de taxa.
+(STF. Plenário. ADI 4411, Rel. Marco Aurélio, julgado em 18/08/2020, Informativo 
+992).
+
+www.g7juridico.com.br
+São inconstitucionais — por ofensa ao art. 145, II e § 2º, da CF/1988 — normas 
+municipais que disciplinam a cobrança de taxas relativas à prevenção e extinção 
+de incêndio (“serviço de bombeiros”) e à emissão de guias para a cobrança de 
+IPTU (“prestação de serviços”)
+(STF, Plenário, ADPF 1.030/RS, Rel. Min. Flávio Dino, julgado em 18/03/2024 - 
+Informativo nº 1128)
+
+www.g7juridico.com.br
+(CESPE / CEBRASPE - 2021 / MPE-SC / Promotor de Justiça) Acerca de 
+conceitos e definições referentes às espécies tributárias e de temas afins do 
+direito tributário, julgue o item a seguir.
+Os municípios têm competência para criar taxas destinadas ao custeio de 
+atividades de prevenção e combate a incêndios.
+(   ) Certo  
+ 
+(   ) Errado
+
+www.g7juridico.com.br
+Gabarito: Errado.
+
+www.g7juridico.com.br
+(2023/CESPE / CEBRASPE/TJ-DFT/Juiz de Direito Substituto) Determinado município instituiu 
+taxa de combate a sinistros destinada a custear assistência, combate e extinção de incêndios, 
+sendo a base de cálculo dessa taxa o metro quadrado do imóvel. Considerando a situação 
+hipotética anterior, assinale a opção correta. 
+A) O estado, mas não o município, poderia, no âmbito da segurança pública, instituir a taxa de forma 
+válida. 
+B) Os serviços de extinção e prevenção de incêndios não são específicos ou divisíveis, razão pela qual 
+podem ser remunerados por taxa.
+C) A base de cálculo da taxa deve mensurar a atividade estatal, podendo ter como parâmetro fatos 
+geradores tributados por impostos. 
+D) O fato gerador, nesse caso, caracteriza-se pela utilização, efetiva ou potencial, de serviço de 
+segurança pública, podendo, portanto, ser custeado por taxa. 
+E) Sendo a segurança pública dever do Estado e direito de todos, essa atividade só pode ser 
+sustentada pelos impostos. 
+
+www.g7juridico.com.br
+GABARITO: E.
+
+www.g7juridico.com.br
+≠ coleta domiciliar de lixo - constitucionalidade: SV 19, STF (*);
+
+www.g7juridico.com.br
+Súmula Vinculante nº 19, STF. A taxa cobrada exclusivamente em razão dos 
+serviços públicos de coleta, remoção e tratamento ou destinação de lixo ou 
+resíduos provenientes de imóveis, não viola o artigo 145, II, da Constituição 
+Federal.
+
+www.g7juridico.com.br
+(CESPE 
+/ 
+CEBRASPE 
+– 
+2021/Direito 
+Tributário/PGE-AL/Procurador 
+do 
+Estado) 
+Considerando-se as espécies tributárias e a jurisprudência do Supremo Tribunal Federal, é 
+correto afirmar que taxas podem ser cobradas em decorrência de
+A) serviços específicos e divisíveis prestados ou colocados à disposição do contribuinte, como as 
+atividades de limpeza de logradouros públicos, por exemplo. 
+B) serviços específicos e divisíveis prestados ou colocados à disposição dos contribuintes, como 
+as atividades de coleta de lixo domiciliar, por exemplo.
+C) serviços específicos e divisíveis prestados ou colocados à disposição dos contribuintes, como a 
+iluminação pública, por exemplo.
+D) serviços específicos, desde que efetivamente utilizados pelos contribuintes, como ocorre com a 
+taxa judiciária, por exemplo. 
+E) serviços específicos prestados ou colocados à disposição dos contribuintes, como prevenção e 
+combate a incêndios, por exemplo. 
+
+www.g7juridico.com.br
+GABARITO: B.
+
+www.g7juridico.com.br
+* Natureza jurídica das custas e emolumentos:
+
+www.g7juridico.com.br
+(...) II. Custas e emolumentos. Serventias judiciais e extrajudiciais. Natureza 
+jurídica. É da jurisprudência do Tribunal que as custas e os emolumentos 
+judiciais ou extrajudiciais tem caráter tributário de taxa. III. Lei Tributária. 
+Prazo nonagesimal. Uma vez que o caso trata de taxas, devem observar-se as 
+limitações constitucionais ao poder de tributar, dentre essas, a prevista no art. 
+150, III, c, com a redação dada pela EC 42/03. Prazo nonagesimal para que a Lei 
+Tributária se torne eficaz. 
+(STF; ADI 3.694-7; AP; Tribunal Pleno; Rel. Min. Sepúlveda Pertence; Julg. 
+20/09/2006; DJU 22/11/2006; Pág. 30).
+
+www.g7juridico.com.br
+CONSTITUCIONAL. LEI ESTADUAL QUE DESTINA 3% DOS EMOLUMENTOS 
+PERCEBIDOS PELOS SERVIÇOS NOTARIAIS E REGISTRAIS AO FUNDO PARA 
+INSTALAÇÃO, DESENVOLVIMENTO E APERFEIÇOAMENTO DAS ATIVIDADES DOS 
+JUIZADOS CÍVEIS E CRIMINAIS. Os emolumentos têm natureza tributária e
+caracterizam-se como taxas remuneratórias de serviços públicos (não incidência 
+do art. 167, inc. IV, da CF). A cobrança de parcela do valor total desses emolumentos 
+para a formação de fundo de desenvolvimento da Justiça local é cabível, uma vez que o 
+Poder Judiciário tem competência constitucional de fiscalizar os atos praticados pelos 
+notários, oficiais de registro e prepostos. Pedido de liminar indeferido. 
+(STF; ADI-MC 2129; MS; Tribunal Pleno; Rel. Min. Eros Grau; Julg. 10/05/2000; DJU 
+11/03/2005).
+
+www.g7juridico.com.br
+(iii) Base de cálculo das taxas – art. 145, § 2º, CF 
+- custo da atividade estatal
+
+www.g7juridico.com.br
+Art. 145, § 2º, CF. As taxas não poderão ter base de cálculo própria de impostos. 
+
+www.g7juridico.com.br
+Art. 77, p.ú., CTN. A taxa não pode ter base de cálculo ou fato gerador idênticos 
+aos que correspondam a imposto, nem ser calculada em função do capital das 
+empresas.
+
+www.g7juridico.com.br
+STF, ADI 7400 - tese de julgamento:
+“1) O estado-membro é competente para a instituição de taxa pelo exercício 
+regular do poder de polícia sobre as atividades de pesquisa, lavra, exploração ou 
+aproveitamento, de recursos minerários, realizada no Estado.
+2) É inconstitucional a instituição de taxa de polícia que exceda flagrante e 
+desproporcionalmente os custos da atividade estatal de fiscalização”.
+
+www.g7juridico.com.br
+- É admissível o cálculo das custas judiciais com base no valor da causa, 
+considerando que se respeita a correlação com o custo da atividade prestada, e 
+desde que haja a definição de valores  mínimo e máximo:
+
+www.g7juridico.com.br
+É legítima a cobrança das custas judiciais e das taxas judiciárias tendo por 
+parâmetro o valor da causa, desde que fixados valores mínimos e máximos.
+A fixação desses valores mínimos e máximos deve ser feita para se atender ao 
+entendimento sumulado do STF:
+Súmula 667-STF: Viola a garantia constitucional de acesso à jurisdição a taxa 
+judiciária calculada sem limite sobre o valor da causa.
+(STF, Plenário, ADI 5688/PB, Rel. Min. Edson Fachin, redator do acórdão Min. 
+Dias Toffoli, julgado em 22/10/2021) (Info 1035).
+
+www.g7juridico.com.br
+
+www.g7juridico.com.br
+É inconstitucional norma estadual que institui sanções processuais diversas da legislação federal para litigantes que 
+abusem do seu direito à prestação jurisdicional e um procedimento mais restritivo para requerer o benefício da gratuidade 
+de justiça.  Isso porque compete à União legislar sobre direito processual (CF/1988, art. 22, I) e já existe, no Código de 
+Processo Civil, expressão legislativa exaustiva sobre a matéria. Além disso, as custas e os emolumentos classificam-se 
+como tributo da espécie taxa, cuja aplicação é direcionada ao sistema de justiça e, por essa razão, não podem ter como 
+fato gerador principal um ato ilícito.
+É constitucional norma estadual que fixa custas processuais mais elevadas para causas consideradas de alto 
+valor ou alta complexidade.  Com efeito, há pertinência entre o valor das custas e o custo do serviço judicial 
+prestado, o que se revela como efetiva progressividade tributária. No entanto, a determinação de “dobra de custas” 
+sem a necessária correlação entre  o valor da taxa e o custo dos serviços prestados constitui afronta ao texto constitucional 
+(CF/1988, art. 145, II). Portanto, se o critério adotado é a qualidade do usuário do serviço, resta evidente a falta dessa 
+referibilidade.  Com base nesses e em outros entendimentos, o Plenário, por unanimidade, julgou parcialmente procedente 
+a ação para declarar a inconstitucionalidade dos arts. 15-A; 15-B, caput;  e 15-F a 15-I da Lei 3.350/1999, e arts. 135-D a 
+135-H do Decreto-Lei 5/1975, acrescidos respectivamente pelos arts. 1º e 2º da Lei 9.507/2021, todos do Estado do Rio de 
+Janeiro. (STF, ADI 7063/RJ, Rel. Min. Edson Fachin, julgamento virtual finalizado em 3.6.2022).
+
+www.g7juridico.com.br
+Súmula Vinculante nº 29, STF. É constitucional a adoção, no cálculo do valor de 
+taxa, de um ou mais elementos da base de cálculo própria de determinado 
+imposto, desde que não haja integral identidade entre uma base e outra.
+
+www.g7juridico.com.br
+STF: O fato de um dos elementos utilizados na fixação da base de cálculo do IPTU – a 
+metragem da área construída do imóvel – que é o valor do imóvel (CTN, art. 33), ser 
+tomado em linha de conta na determinação da alíquota da taxa de coleta de lixo, não 
+quer dizer que teria essa taxa base de cálculo igual à do IPTU: o custo do serviço 
+constitui a base imponível da taxa. Todavia, para o fim de aferir, em cada caso concreto, 
+a alíquota, utiliza-se a metragem da área construída do imóvel, certo que a alíquota não 
+se confunde com a base imponível do tributo. Tem-se, com isto, também, forma de 
+realização da isonomia tributária e do princípio da capacidade contributiva: CF, arts. 150, 
+II, 145, § 1º.
+(RE 596.945 AgR, rel. min. Dias Toffoli, j. 14-2-2012).
+
+www.g7juridico.com.br
+(CESPE / CEBRASPE - 2022 / TJ-MA / Juiz de Direito) É inconstitucional a 
+adoção, no cálculo do valor de taxa, de um ou mais elementos da base de 
+cálculo própria de determinado imposto, desde que não haja integral 
+identidade entre uma base e outra.
+(   ) CERTO  
+ 
+(   ) ERRADO
+
+www.g7juridico.com.br
+GABARITO: ERRADO.
+
+www.g7juridico.com.br
+TAXA
+É constitucional a instituição de taxa pela qual observada equivalência razoável 
+entre o valor exigido do contribuinte e os custos referentes ao exercício do poder 
+de polícia, nos termos do art. 145, II, da CF/88
+É constitucional a Taxa de Registro de Contratos devida pelo exercício regular 
+do poder de polícia ao Detran/PR, prevista no § 1º do art. 3º da Lei nº 
+20.437/2020, do Paraná, observada a equivalência razoável entre o valor exigido 
+do contribuinte e os custos referentes ao exercício do poder de polícia.
+(STF, Plenário. ADI 6737/PR, Rel. Min. Carmem Lúcia, julgado em 7/6/2021, 
+Informativo 1020)
+
+www.g7juridico.com.br
+- Taxa e base de cálculo pelo número de empregados - impossibilidade: (*)
+
+www.g7juridico.com.br
+As taxas municipais de fiscalização e funcionamento não podem ter como base de 
+cálculo o número de empregados ou ramo de atividade exercida pelo contribuinte. 
+(STF, ARE 990914/SP, rel. Min. Dias Toffoli, julgamento em 20.6.2017 - 
+Informativo 870, 2ª Turma).
+
+www.g7juridico.com.br
+(iv) Competência para instituição
+- art. 80, CTN
+
+www.g7juridico.com.br
+Art. 80, CTN. Para efeito de instituição e cobrança de taxas, consideram-se 
+compreendidas no âmbito das atribuições da União, dos Estados, do Distrito 
+Federal ou dos Municípios, aquelas que, segundo a Constituição Federal, as 
+Constituições dos Estados, as Leis Orgânicas do Distrito Federal e dos Municípios 
+e a legislação com elas compatível, competem a cada uma dessas pessoas de 
+direito público.
+
+www.g7juridico.com.br
+- Instituição de taxa municipal de fiscalização em atividades inerentes ao setor de 
+telecomunicações – inconstitucionalidade:
+
+www.g7juridico.com.br
+STF, RE 776594/SP (Tema 919 RG) - TESE FIXADA: “A instituição de taxa de
+fiscalização do funcionamento de torres e antenas de transmissão e recepção de
+dados e voz é de competência privativa da União, nos termos do art. 22, IV, da
+Constituição Federal, não competindo aos Municípios instituir referida taxa.”
+
+www.g7juridico.com.br
+É inconstitucional lei municipal que, sob o fundamento do exercício do poder de 
+polícia, institui taxa em razão da fiscalização da ocupação e da permanência 
+de postes instalados em suas vias públicas.
+Essa norma viola a competência privativa da União para legislar sobre energia 
+(art. 22, IV, CF/88) e a competência exclusiva da União para fiscalizar os serviços 
+de energia e editar suas normas gerais sobre sua transmissão (arts. 21, XII, “b”; e 
+175, CF/88).
+(STF, Plenário, ADPF 512/DF, Rel. Min. Edson Fachin, julgado em 22/05/2023, 
+(Informativo 1095)
+
+www.g7juridico.com.br
+(v) A taxa não pode incidir em serviços públicos que, pela CF, devem ser 
+gratuitos:
+
+www.g7juridico.com.br
+Art. 206, CF. O ensino será ministrado com base nos seguintes princípios: 
+(...) IV - gratuidade do ensino público em estabelecimentos oficiais.
+Súmula Vinculante nº 12, STF. A cobrança de taxa de matrícula nas universidades 
+públicas viola o disposto no art. 206, IV, da Constituição Federal.
+
+www.g7juridico.com.br
+Cuidado porém: O Supremo Tribunal Federal, em abril de 2017, no julgamento do 
+Recurso Extraordinário nº 597.854, Rel. Ministro Edson Fachin, em regime de 
+repercussão geral (Tema nº 535), decidiu, por maioria, que as universidades 
+públicas podem cobrar pelos cursos de pós-graduação lato sensu que oferecem, 
+haja vista que:
+“A garantia constitucional da gratuidade de ensino não obsta a cobrança por
+universidades públicas de mensalidade em cursos de especialização”.
+
+www.g7juridico.com.br
+(vi) Taxa ≠ Preço público ou tarifa
+- Elementos que distinguem referidos institutos?
+
+www.g7juridico.com.br
+-
+Compulsoriedade (posição tradicional):
+Súmula nº 545, STF. Preços de serviços públicos e taxas não se confundem, 
+porque estas, diferentemente daqueles, são compulsórias e têm sua cobrança 
+condicionada à prévia autorização orçamentária, em relação à lei que as instituiu.
+
+www.g7juridico.com.br
+-
+Posição atual:
+- Regime tributário ou de direito público (=taxa) x regime contratual ou de direito 
+privado (=tarifa).
+- vide, por exemplo, serviços de água, luz, esgoto, cujas cobranças são 
+consideradas pelo STF e pelo STJ como tarifas:
+
+www.g7juridico.com.br
+O Superior Tribunal de Justiça adota a orientação firmada no RESP n. 1.117.903/RS (DJe 
+1º/2/2010), sob o rito dos recursos representativos da controvérsia, de que os serviços 
+de fornecimento de água e esgoto são remunerados por preço público (tarifa), e 
+não por taxa, razão por que não se lhes aplicam os prazos prescricionais do 
+Código Tributário Nacional e do Decreto n. 20.910/1932. É vintenário o prazo 
+prescricional da pretensão executiva atinente à tarifa por prestação de serviços de água e 
+esgoto, cujo vencimento, na data da entrada em vigor do Código Civil de 2002, era 
+superior a dez anos. Ao revés, cuidar-se-á de prazo prescricional decenal (...) (STJ; 
+AgInt-REsp 1.589.490; Proc. 2016/0059435-9; RJ; Segunda Turma; Rel. Min. Og 
+Fernandes; Julg. 15/03/2018; DJE 21/03/2018; Pág. 2370). 
+
+www.g7juridico.com.br
+JURISPRUDÊNCIA - STJ
+O Recurso Especial nº 1.532.514, referente ao Tema 932 do STJ, transitou em 
+julgado em 24/09/2019, nele se firmando a seguinte tese:  
+"O prazo prescricional para as ações de repetição de indébito relativo às tarifas de
+serviços de água e esgoto cobradas indevidamente é de: (a) 20 (vinte) anos, na 
+forma do art. 177 do Código Civil de 1916; ou (b) 10 (dez) anos, tal como previsto
+no art. 205 do Código Civil de 2002, observando-se a regra de direito
+intertemporal, estabelecida no art. 2.028 do Código Civil de 2002."
+
+www.g7juridico.com.br
+Taxa ou tarifa? 
+- critérios:
+a) compulsoriedade;
+b) essencialidade (serviço próprio do Estado ou não);
+c) solicitação, ou não, do serviço;
+d) cobrança da taxa pela utilização potencial.
+
+www.g7juridico.com.br
+- relevância da distinção:
+a) incidência ou não dos princípios constitucionais tributários;
+b) taxa - prestação ininterrupta; tarifa – possibilidade de corte do serviço (art. 6º, § 
+3º, II, Lei nº 8.987/95);
+c) submissão ou não ao CDC;
+d) relação tributária não é direito difuso e, como regra, não cabe Ação Civil 
+Pública (art. 1º, p.ú., Lei nº 7.347/85) *; 
+e) taxa e repetição do indébito: taxa com prescrição em 5 anos (art. 168, CTN); se 
+tarifa – prescrição decenal (art. 205, Código Civil) – Súmula nº 412, STJ * *.
+
+www.g7juridico.com.br
+*Atenção: 
+Ação 
+civil 
+pública 
+visando 
+à 
+anulação 
+de 
+atos 
+administrativos concessivos de benefícios fiscais, alegadamente 
+ilegítimos e prejudiciais ao patrimônio público - possibilidade (STJ e 
+STF) (*); 
+
+www.g7juridico.com.br
+TRIBUTÁRIO. ICMS. TARE. MINISTÉRIO PÚBLICO. LEGITIMIDADE 
+ATIVA. ADEQUAÇÃO DA VIA ELEITA. (...) Conforme orientação 
+firmada pelo Supremo Tribunal Federal, o Ministério Público possui 
+legitimidade ativa para propor ação civil pública que busque discutir 
+cláusulas do Termo de Acordo de Regime Especial - TARE. Precedente: 
+RE nº 576.155/DF, Rel. Min. Ricardo Lewandowski, julgado em 12.8.10. 
+
+www.g7juridico.com.br
+* * Súmula 412, STJ. A ação de repetição de indébito de tarifas de água e esgoto 
+sujeita-se ao prazo prescricional estabelecido no Código Civil.
+
+www.g7juridico.com.br
+- Pedágio: recorde-se que se trata de preço público ou tarifa e não de taxa (STF, 
+ADI 800).
+
+www.g7juridico.com.br
+TRIBUTÁRIO E CONSTITUCIONAL. PEDÁGIO. NATUREZA JURÍDICA DE 
+PREÇO PÚBLICO. DECRETO 34.417/92, DO ESTADO DO RIO GRANDE DO 
+SUL. CONSTITUCIONALIDADE. 1. O pedágio cobrado pela efetiva utilização de 
+rodovias conservadas pelo Poder Público, cuja cobrança está autorizada pelo 
+inciso V, parte final, do art. 150 da Constituição de 1988, não tem natureza 
+jurídica de taxa, mas sim de preço público, não estando a sua instituição, 
+consequentemente, sujeita ao princípio da legalidade estrita. 2. Ação direta 
+de inconstitucionalidade julgada improcedente. (STF, ADI 800, Relator(a): Min. 
+TEORI ZAVASCKI, Tribunal Pleno, julgado em 11/06/2014, ACÓRDÃO 
+ELETRÔNICO DJe-125 DIVULG 27-06-2014 PUBLIC 01-07-2014).
+
+www.g7juridico.com.br
+CONTRIBUIÇÃO DE MELHORIA (arts. 81/82, CTN e Decreto-lei nº 195/67)
+(i) Fato gerador misto e vinculado: execução de obra pública da qual decorra 
+valorização imobiliária;
+- trata-se, portanto, de tributo vinculado à prestação estatal;
+(ii) Base de cálculo: valorização imobiliária (que é, portanto, indispensável):
+
+www.g7juridico.com.br
+BASE. CÁLCULO. CONTRIBUIÇÃO. MELHORIA. 
+In casu, a cobrança da contribuição de melhoria estabelecida em virtude da 
+pavimentação asfáltica de via pública considerou apenas o valor total da obra sem 
+atentar para a valorização imobiliária. É uníssono o entendimento jurisprudencial neste 
+Superior Tribunal de que a base de cálculo da contribuição de melhoria é a efetiva 
+valorização imobiliária, a qual é aferida mediante a diferença entre o valor do imóvel 
+antes do início da obra e após a sua conclusão, sendo inadmissível a sua cobrança com 
+base somente no custo da obra pública realizada (STJ, REsp 1.076.948-RS, Rel. Min. 
+Luiz Fux, julgado em 4/11/2010).
+
+www.g7juridico.com.br
+Esta Corte consolidou o entendimento no sentido de que a contribuição de 
+melhoria incide sobre o quantum da valorização imobiliária. 
+[STF, AI 694.836 AgR, rel. min. Ellen Gracie, j. 24-11-2009, 2ª T, DJE de 18-12-
+2009.]
+
+www.g7juridico.com.br
+Sem valorização imobiliária, decorrente de obra pública, não há contribuição de 
+melhoria, porque a hipótese de incidência desta é a valorização e a sua base é a 
+diferença entre dois momentos: o anterior e o posterior à obra pública, vale dizer, 
+o quantum da valorização imobiliária.
+[STF, RE 114.069, rel. min. Carlos Velloso, j. 15-4-1994, 2ª T, DJ de 30-9-1994.]
+
+www.g7juridico.com.br
+(FGV - 2022 / Senado Federal / Consultor Legislativo) O tributo, previsto na 
+Constituição Federal, que tem como fato gerador o acréscimo do valor do imóvel 
+localizado em áreas beneficiadas direta ou indiretamente por obras públicas, é 
+denominado
+A) solo criado.
+B) contribuição de melhoria.
+C) outorga de direito de superfície.
+D) certificado de potencial de construção.
+E) concessão onerosa do direito de construir.
+
+www.g7juridico.com.br
+Gabarito: B.
+
+www.g7juridico.com.br
+(iii) Limites individual (valorização imobiliária – teto da exigência frente ao 
+contribuinte) e global (custo da obra – limite máximo para a tributação) - art. 81, 
+CTN:
+
+www.g7juridico.com.br
+Art. 81, CTN. A contribuição de melhoria cobrada pela União, pelos Estados, pelo 
+Distrito Federal ou pelos Municípios, no âmbito de suas respectivas atribuições, é 
+instituída para fazer face ao custo de obras públicas de que decorra valorização 
+imobiliária, tendo como limite total a despesa realizada e como limite individual o 
+acréscimo de valor que da obra resultar para cada imóvel beneficiado.
+
+www.g7juridico.com.br
+(iv) Competência para instituição: ente federado que executa a obra pública;
+(v) Princípio informador: retributividade, pois veda o enriquecimento sem causa 
+do contribuinte.
+
+www.g7juridico.com.br
+(CESPE / CEBRASPE - 2022  / Prefeitura de Maringá - PR / Procurador Municipal) 
+Quando instituir uma contribuição de melhoria, o município deve determinar, pelo 
+rateio, a parcela do custo da obra que deve ser custeada pelos contribuintes, e, 
+daí, promover o lançamento e notificá-lo. Nessa notificação, é dispensável 
+informar a cada contribuinte 
+A) a espécie de lançamento.
+B) o montante da contribuição.
+C) os elementos que integram o cálculo da contribuição.
+D) a forma de pagamento. 
+E) o prazo de pagamento.
+
+www.g7juridico.com.br
+Gabarito: A.
+
+www.g7juridico.com.br
+Art. 82, § 2º, CTN. Por ocasião do respectivo lançamento, cada contribuinte 
+deverá ser notificado do montante da contribuição, da forma e dos prazos de seu 
+pagamento e dos elementos que integram o respectivo cálculo. 
+
+www.g7juridico.com.br
+EMPRÉSTIMOS COMPULSÓRIOS (art. 148, CF e art. 15, CTN)
+(i) Espécies:
+ 
+- inciso I: sem observância do princípio das anterioridades anual e 
+nonagesimal;
+ 
+- inciso II: com observância do princípio das anterioridades anual e 
+nonagesimal;
+
+www.g7juridico.com.br
+Art. 148, CF. A União, mediante lei complementar, poderá instituir empréstimos 
+compulsórios:
+I - para atender a despesas extraordinárias, decorrentes de calamidade pública, 
+de guerra externa ou sua iminência;
+II - no caso de investimento público de caráter urgente e de relevante interesse 
+nacional, observado o disposto no art. 150, III, b.
+Parágrafo único. A aplicação dos recursos provenientes de empréstimo 
+compulsório será vinculada à despesa que fundamentou sua instituição.
+
+www.g7juridico.com.br
+(2022/FUNDEP (Gestão de Concursos) –MPE-MG/Promotor de Justiça) Considerando a teoria pentapartida 
+(pentapartite ou quinquipartida), segundo a qual, no atual sistema tributário constitucional brasileiro, há 
+cinco espécies de tributos, assinale a opção INCORRETA: 
+A) O empréstimo compulsório, modalidade autônoma de tributo, dispensa a aplicação do princípio anterioridade 
+quando instituído para viabilizar investimento público de caráter urgente e relevante interesse nacional.
+B) Segundo o art. 4º do Código Tributário Nacional, a natureza jurídica específica do tributo é determinada pelo 
+fato gerador da respectiva obrigação, sendo irrelevantes para qualificá-la: a denominação e demais características 
+formais adotadas pela lei; e a destinação legal do produto de sua arrecadação. Este dispositivo não se aplica às 
+contribuições especiais e aos empréstimos compulsórios, definidos pela Constituição Federal de 1988 em função 
+da sua finalidade e da promessa de restituição. 
+C) Os impostos não admitem destinação específica e não são restituíveis.
+D) As espécies tributárias são: impostos, taxas, contribuições de melhoria, empréstimos compulsórios e 
+contribuições especiais.
+
+www.g7juridico.com.br
+Gabarito: A (vide art. 148, inciso II, da CF).
+
+www.g7juridico.com.br
+(ii) Súmula nº 418, STF (“O empréstimo compulsório não é tributo, e sua 
+arrecadação não está sujeita à exigência constitucional da prévia autorização 
+orçamentária”): revogação pela CF88;
+ 
+- não recepção também do art. 15, III, CTN (“absorção temporária de 
+poder aquisitivo”);
+
+www.g7juridico.com.br
+Art. 15, CTN. Somente a União, nos seguintes casos excepcionais, pode instituir 
+empréstimos compulsórios:
+I - guerra externa, ou sua iminência;
+II - calamidade pública que exija auxílio federal impossível de atender com os 
+recursos orçamentários disponíveis;
+III - conjuntura que exija a absorção temporária de poder aquisitivo.
+Parágrafo único. A lei fixará obrigatoriamente o prazo do empréstimo e as 
+condições de seu resgate, observando, no que for aplicável, o disposto nesta Lei.
+
+www.g7juridico.com.br
+(iii) Aplicação vinculada da receita (art. 148, p.ú., CF);
+ 
+- Empréstimo compulsório: tributo de arrecadação vinculada;
+ 
+- evita-se o desvio de finalidade ou tredestinação;
+(iv) Competência exclusiva da União e só por lei complementar;
+(v) Caráter restituível (art. 15, p.ú., CTN).
+ 
+- devolução de igual forma à do pagamento (*)
+
+www.g7juridico.com.br
+Empréstimo compulsório (DL 2.288/1986, art. 10): incidência na aquisição de automóveis de 
+passeio, com resgate em quotas do Fundo Nacional de Desenvolvimento: inconstitucionalidade. 
+"Empréstimo compulsório, ainda que compulsório, continua empréstimo" (Victor Nunes Leal): 
+utilizando-se, para definir o instituto de direito público, do termo empréstimo, posto que 
+compulsório – obrigação ex lege e não contratual –, a Constituição vinculou o legislador à 
+essencialidade da restituição na mesma espécie, seja por força do princípio explícito do art. 110 
+do CTN, seja porque a identidade do objeto das prestações recíprocas e indissociável da 
+significação jurídica e vulgar do vocábulo empregado. 
+[STF, RE 121.336, rel. min. Sepúlveda Pertence, j. 11-10-1990, P, DJ de 26-6-1992.]
+
+www.g7juridico.com.br
+(CESPE / CEBRASPE – 2022/DPE-PA/Defensor Público) Julgue os itens a seguir, a respeito 
+das espécies tributárias.
+I. É nulo o consentimento prévio do particular beneficiário que aceita pagar contribuição de 
+melhoria com base de cálculo superior ao quantum da valorização imobiliária, apenas 
+quanto ao excesso.
+II. Taxa e preço público se distinguem quanto à obrigatoriedade de pagamento: a taxa é 
+cobrada com suporte em base legal e o preço público é de pagamento facultativo para 
+quem deseja beneficiar-se por serviços prestados.
+III. O depósito judicial destinado a garantir o juízo caracteriza empréstimo compulsório, 
+haja vista sua índole confiscatória, sem a qual não pode o contribuinte exercer o seu 
+direito de defesa em execução fiscal.
+
+www.g7juridico.com.br
+Assinale a opção correta. 
+A) Apenas o item I está certo.  
+B) Apenas o item III está certo.
+C) Apenas os itens I e II estão certos.  
+D) Apenas os itens II e III estão certos.
+E) Todos os itens estão certos
+
+www.g7juridico.com.br
+Gabarito: C.
+
+www.g7juridico.com.br
+Súmula Vinculante nº 28, STF. É inconstitucional a exigência de depósito prévio 
+como requisito de admissibilidade de ação judicial na qual se pretenda discutir a 
+exigibilidade de crédito tributário. 
+
+www.g7juridico.com.br
+CONTRIBUIÇÕES ESPECIAIS
+
+www.g7juridico.com.br
+ESPÉCIES TRIBUTÁRIAS – CF 88
+- Adoção da teoria pentapartida ou pentapartite ou quinquipartite ou 
+quinquipartida (STF, RE 146.733):
+1) Impostos (art. 145, I) – U, E, DF e M;
+2) Taxas (art. 145, II) - U, E, DF e M;
+3) Contribuição de Melhoria (art. 145, III) - U, E, DF e M;
+4) Empréstimos Compulsórios (art. 148) – só U;
+5) Contribuições Especiais (art. 149 e art. 149-A):
+
+www.g7juridico.com.br
+5) Contribuições Especiais (arts. 149 e 149-A, CF):
+  5.1) Sociais: 
+- gerais – só U;  
+ 
+ 
+ 
+   
+  
+ 
+- de seguridade social (*) – regra: U;
+  5.2) de intervenção no domínio econômico – só U;
+ 5.3) de interesse de categorias profissionais/econômicas – só U; 
+ 
+5.4) Contribuições do art. 149-A, CF – só M e DF.
+ (5.5 – CEPPS – art. 136, ADCT)
+
+www.g7juridico.com.br
+Contribuições Especiais:
+(i) Tributo finalístico: tributo qualificado pela finalidade ou destinação;
+ii) Regra: competência da União (art. 149, caput, CF); 
+-
+Exceções: Art. 149, § 1º, CF (só para contribuições previdenciárias – 
+também E, DF e M);
+-
+Art. 149-A, CF (M e DF);
+-
+art. 136, ADCT (CEPPS – alguns Estados).
+
+www.g7juridico.com.br
+Art. 149, CF. Compete exclusivamente à União instituir contribuições sociais, de 
+intervenção no domínio econômico e de interesse das categorias profissionais ou 
+econômicas, como instrumento de sua atuação nas respectivas áreas, observado 
+o disposto nos arts. 146, III, e 150, I e III, e sem prejuízo do previsto no art. 195, § 
+6º, relativamente às contribuições a que alude o dispositivo.
+
+www.g7juridico.com.br
+- Competência dos Estados, Municípios e DF, no que tange às contribuições 
+apenas sobre previdência de seus servidores (ativos e inativos) e 
+pensionistas:
+
+www.g7juridico.com.br
+Art. 149, § 1º, da CF (EC 103/19). A União, os Estados, o Distrito Federal e os 
+Municípios instituirão, por meio de lei, contribuições para custeio de regime 
+próprio de previdência social, cobradas dos servidores ativos, dos aposentados 
+e dos pensionistas, que poderão ter alíquotas progressivas de acordo com o 
+valor da base de contribuição ou do benefício recebido.
+
+www.g7juridico.com.br
+- Bibliografia básica às matérias ministradas na aula 3: Direito Tributário, 
+Ricardo Alexandre, 18ª ed., Salvador: Ed. JusPodivm, 2024, páginas 71-103.

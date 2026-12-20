@@ -1,0 +1,439 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+  
+ 
+ 
+ 
+INTENSIVO II 
+MONICA QUEIROZ 
+DIREITO CIVIL 
+AULA 4 
+ 
+ 
+ROTEIRO DE AULA  
+ 
+Sumário 
+DIREITO DAS COISAS 
+Direito das Coisas X Direitos Reais 
+CLASSIFICAÇÃO DOS DIREITOS REAIS 
+PROPRIEDADE 
+1) Elementos constitutivos da propriedade 
+2) Função social 
+3) Vedação aos atos emulativos 
+4) Abrangência da propriedade 
+5) Desapropriação judicial indireta (Desapropriação privada) 
+6) Descoberta (Arts. 1233/1237, CC) 
+MODOS AQUISITIVOS DA PROPRIEDADE IMÓVEL 
+REGISTRO (Arts. 1245/1247. CC) 
+CARACTERÍSTICAS 
+Princípios que regem o ato registral 
+1)  Princípio da Instância (art. 13, LRP) 
+2) Princípio da Constitutividade 
+3) Princípio da Territorialidade 
+4) Princípio da Especialidade (Especialização) – art. 225, LRP 
+5) Princípio da Publicidade 
+6) Princípio da Prioridade  
+7. Princípio da Legalidade 
+8. Princípio da Força Probante 
+USUCAPIÃO 
+- Conceito 
+- Modo originário de aquisição de propriedade 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+ 
+Bloco 01: 
+DIREITO DAS COISAS 
+Direito das Coisas x Direitos Reais 
+O direito das coisas é o gênero que abrange os direitos reais, os direitos de vizinhança e a posse. 
+ 
+ 
+ 
+- Os direitos reais são absolutos porque oponíveis erga omnes (exemplo: o titular de uma propriedade 
+pode exigir que toda a sociedade respeite sua propriedade); 
+ 
+- Os direitos obrigacionais são relativos porque se restringem às partes envolvidas (exemplo: o credor 
+só  pode cobrar o devedor); 
+ 
+- Os direitos reais são ius in re (direitos sobre uma coisa), ao passo que os direitos obrigacionais são 
+ius ad rem (direito a uma prestação); 
+ 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+- Os direitos reais possuem objeto determinado, ao passo que nos direitos obrigacionais o objeto pode 
+ser determinado ou determinável - exemplo: obrigação de dar coisa incerta; 
+ 
+- Apenas nos direitos reais existe o “direito de sequela”: a possibilidade que o titular de um direito 
+real possui de perseguir a coisa; 
+ 
+- O direito obrigacional não possui o direito à sequela; 
+ 
+- Os direitos reais possuem preferência: possibilidade que o credor titular de uma garantia real possui 
+de receber com prioridade - exemplo: credor hipotecário ou pignoratício); 
+ 
+- O direito obrigacional não possui o direito de preferência; 
+ 
+- Os direitos reais são numerus clausus (taxativos), mas os direitos obrigacionais não (art. 425, CC). 
+ 
+CC, art. 425: “É lícito às partes estipular contratos atípicos, observadas as normas gerais fixadas neste 
+Código.” 
+ 
+- Rol dos direitos reais: 
+CC, art. 1.225. “São direitos reais: 
+I - a propriedade; 
+II - a superfície; 
+III - as servidões; 
+IV - o usufruto; 
+V - o uso; 
+VI - a habitação; 
+VII - o direito do promitente comprador do imóvel; 
+VIII - o penhor; 
+IX - a hipoteca; 
+X - a anticrese. 
+XI - a concessão de uso especial para fins de moradia;  
+XII - a concessão de direito real de uso;   
+XIII - a laje; 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+XIV - os direitos oriundos da imissão provisória na posse, quando concedida à União, aos Estados, ao 
+Distrito Federal, aos Municípios ou às suas entidades delegadas e a respectiva cessão e promessa de 
+cessão.   (Incluído pela Lei nº 14.620, de 2023) ” (Direito Administrativo) 
+ 
+CLASSIFICAÇÃO DOS DIREITOS REAIS 
+ 
+ 
+ 
+Obs.: o direito de laje será analisado em momento oportuno porque existe discussão em relação a sua 
+natureza jurídica - embora não existam dúvidas de que se trata de direito real, a discussão reside no 
+fato de se tratar de direito real sobre coisa própria (assim como o direito de propriedade) ou alheia. 
+ 
+ 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+ 
+Obs: Enfiteuse: art. 2038, CC - Fica proibida a constituição de enfiteuses e subenfiteuses, 
+subordinando-se as existentes, até sua extinção, às disposições do Código Civil anterior, Lei nº 3.071, 
+de 1º de janeiro de 1916 , e leis posteriores. 
+§ 1º (...) 
+§ 2º A enfiteuse dos terrenos de marinha e acrescidos regula-se por lei especial. 
+ 
+Bloco 02: 
+PROPRIEDADE 
+1) Elementos constitutivos da propriedade: art. 1.228, caput, CC. “O proprietário tem a faculdade de 
+usar, gozar e dispor da coisa, e o direito de reavê-la do poder de quem quer que injustamente a possua 
+ou detenha.” 
+ 
+- Usar: o proprietário pode se servir da coisa; 
+- Gozar: é sinônimo de fruição (exemplo: o proprietário pode alugar seu apartamento); 
+- Dispor: a disposição diz respeito a alienação da coisa - ela pode ser gratuita (doação) ou onerosa e o 
+proprietário também pode gravar de ônus real a coisa; 
+- Reaver: o proprietário pode reivindicar a coisa por meio da ação reivindicatória. 
+ 
+Obs.: Propriedade x Domínio: para alguns autores existe diferença entre propriedade e domínio. 
+Contudo, de forma geral, o CC/02 emprega a palavra domínio no sentido de propriedade. 
+ 
+ 
+ 
+2) Função social: o proprietário deve dar função social a sua propriedade. 
+ 
+CF/88: art. 5º, XXII e XXIII: o direito à propriedade é um direito fundamental, mas o proprietário deve 
+dar função social a ela. 
+ 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+CC, Art. 1.228, §1º, CC: “O direito de propriedade deve ser exercido em consonância com as suas 
+finalidades econômicas e sociais e de modo que sejam preservados, de conformidade com o 
+estabelecido em lei especial, a flora, a fauna, as belezas naturais, o equilíbrio ecológico e o patrimônio 
+histórico e artístico, bem como evitada a poluição do ar e das águas.” 
+ 
+3) Vedação aos atos emulativos: o proprietário não pode praticar ato emulativo. 
+ 
+CC, Art. 1.228, §2º:  “São defesos os atos que não trazem ao proprietário qualquer comodidade, ou 
+utilidade, e sejam animados pela intenção de prejudicar outrem.” 
+ 
+Exemplo: vizinho que coloca chaminés viradas para a propriedade de seu desafeto. 
+ 
+O art. 187 do CC/02 pune o abuso de direito - por esse motivo,  o § 2º do art. 1.228 é alvo de críticas. 
+Contudo, há quem o defenda por prescrever necessidade de avaliação da intenção do proprietário.  
+ 
+Enunciado 49, CJF: Interpreta-se restritivamente a regra do art. 1.228, § 2º, do novo Código Civil, em 
+harmonia com o princípio da função social da propriedade e com o disposto no art. 187. 
+ 
+4) Abrangência da propriedade: 
+CC, Art. 1.229: “A propriedade do solo abrange a do espaço aéreo e subsolo correspondentes, em 
+altura e profundidade úteis ao seu exercício, não podendo o proprietário opor-se a atividades que 
+sejam realizadas, por terceiros, a uma altura ou profundidade tais, que não tenha ele interesse 
+legítimo em impedi-las.” 
+ 
+CC, Art. 1.230: “A propriedade do solo não abrange as jazidas, minas e demais recursos minerais, os 
+potenciais de energia hidráulica, os monumentos arqueológicos e outros bens referidos por leis 
+especiais.” 
+ 
+5) Desapropriação judicial indireta (Desapropriação privada): 
+Exemplo: “A” é proprietária de um terreno e depois de dez anos sem visitá-lo e cumprir sua função 
+social percebe que ele foi ocupado por várias pessoas - nesse caso, “A” ajuíza ação reivindicatória para 
+reaver o terreno e tirar as pessoas de seu bem, mas as pessoas solicitam em juízo a desapropriação 
+judicial indireta porque estavam cumprindo a função social do imóvel. 
+ 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+Cuidado: A desapropriação judicial indireta não se confunde com a usucapião porque nela o 
+proprietário possui direito a indenização. 
+ 
+Bloco 03:  
+CC, Art. 1.228, § 4º “O proprietário também pode ser privado da coisa se o imóvel reivindicado 
+consistir em extensa área, na posse ininterrupta e de boa-fé, por mais de cinco anos, de considerável 
+número de pessoas, e estas nela houverem realizado, em conjunto ou separadamente, obras e 
+serviços considerados pelo juiz de interesse social e econômico relevante.” 
+ 
+CC, Art. 1.228, § 5º “No caso do parágrafo antecedente, o juiz fixará a justa indenização devida ao 
+proprietário; pago o preço, valerá a sentença como título para o registro do imóvel em nome dos 
+possuidores.” 
+ 
+Requisitos: 
+- O imóvel reivindicado deve consistir em extensa área - o juiz do caso concreto deve aferir o que é a 
+extensa área. 
+- Posse ininterrupta e de boa-fé de considerável número de pessoas; 
+- Por mais de 05 anos; 
+- Realização, em conjunto ou separadamente, de obras e serviços considerados pelo juiz de interesse 
+social e econômico relevante; 
+- Pagamento de indenização. 
+ 
+Quem pagará a indenização? R: Depende: 
+a) Se os possuidores forem de baixa renda: Administração Pública. 
+b) Se os possuidores não forem de baixa renda: os próprios possuidores – aquisição compulsória 
+onerosa. 
+ 
+A aquisição compulsória onerosa ocorre na desapropriação judicial indireta quando o pagamento da 
+indenização é realizado pelos possuidores. 
+ 
+Enunc. 84, CJF: “A defesa fundada no direito de aquisição com base no interesse social (art. 1.228, §§ 
+4º e 5º, do novo Código Civil) deve ser arguida pelos réus da ação reivindicatória, eles próprios 
+responsáveis pelo pagamento da indenização.” 
+ 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+Enunc. 308, CJF: “A justa indenização devida ao proprietário em caso de desapropriação judicial (art. 
+1.228, § 5º) somente deverá ser suportada pela Administração Pública no contexto das políticas 
+públicas de reforma urbana ou agrária, em se tratando de possuidores de baixa renda e desde que 
+tenha havido intervenção daquela nos termos da lei processual. Não sendo os possuidores de baixa 
+renda, aplica-se a orientação do Enunciado 84 da I Jornada de Direito Civil.” 
+ 
+STJ: Confirmou-se a condenação do estado do Acre e do município de Rio Branco a indenizar o espólio 
+de uma particular pela desapropriação judicial de duas áreas invadidas em 1990, atualmente 
+correspondentes a quatro bairros na capital acreana. A indenização foi determinada judicialmente em 
+virtude da impossibilidade de reintegração do imóvel ao patrimônio da autora da ação. (REsp 
+1.442.440 – AC, Primeira Turma, j. 7/12/2017) 
+ 
+Como se requer a desapropriação judicial indireta? 
+- Em sede de defesa, por meio de pedido contraposto formulado na contestação; 
+ 
+- Em ação autônoma. 
+ 
+- Enunc. 496, CJF: “O conteúdo do art. 1.228, §§ 4º e 5º, pode ser objeto de ação autônoma, não se 
+restringindo à defesa em pretensões reivindicatórias.” 
+ 
+Desapropriação judicial indireta é o mesmo que usucapião coletiva?  
+R: Não. 
+ 
+Usucapião coletiva - Art. 10, Lei 10.257/01. “Os núcleos urbanos informais existentes sem oposição há 
+mais de cinco anos e cuja área total dividida pelo número de possuidores seja inferior a duzentos e 
+cinquenta metros quadrados por possuidor são suscetíveis de serem usucapidos coletivamente, desde 
+que os possuidores não sejam proprietários de outro imóvel urbano ou rural.”(Redação dada pela lei 
+nº 13.465, de 2017) 
+ 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+ 
+ 
+- A desapropriação judicial indireta diz respeito a imóveis urbanos e rurais, residenciais ou não - é mais 
+ampla que a usucapião coletiva - admite apenas imóveis urbanos e residenciais; 
+ 
+- A desapropriação judicial indireta não exige o animus domini (intenção de dono), mas a usucapião 
+coletiva sim; 
+ 
+- A desapropriação judicial indireta exige a boa-fé do possuidor, a usucapião coletiva não; 
+ 
+- A desapropriação judicial indireta exige a ocupação de uma extensa área, ao passo que a usucapião 
+coletiva exige apenas que cada um dos possuidores não pode possuir área igual ou superior a 250m²; 
+ 
+- A desapropriação judicial indireta prevê o pagamento de indenização, mas a usucapião coletiva não. 
+ 
+6) Descoberta (Arts. 1233/1237, CC): 
+- Achado de coisa alheia perdida; 
+- Obriga a devolução do bem ao seu dono ou legítimo possuidor; 
+- Achádego (recompensa): não será inferior a 5% do valor da coisa. 
+ 
+MODOS AQUISITIVOS DA PROPRIEDADE IMÓVEL 
+ 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+ 
+Obs.: é possível que uma pessoa adquira a propriedade de bem imóvel por outras vias - exemplo: 
+casamento pelo regime da comunhão de bens, desapropriação. 
+ 
+Bloco 04:  
+REGISTRO (Arts. 1245/1247. CC) 
+Apenas quem registra o imóvel no Cartório de Registro de Imóveis da circunscrição do imóvel se torna 
+dono. 
+ 
+ 
+ 
+CC, Art. 1.245. “Transfere-se entre vivos a propriedade mediante o registro do título translativo no 
+Registro de Imóveis. 
+§ 1º Enquanto não se registrar o título translativo, o alienante continua a ser havido como dono do 
+imóvel. 
+§2º. “ 
+ 
+CC, Art. 1.246. “O registro é eficaz desde o momento em que se apresentar o título ao oficial do 
+registro, e este o prenotar no protocolo.” 
+ 
+CC, Art. 1.247. “Se o teor do registro não exprimir a verdade, poderá o interessado reclamar que se 
+retifique ou anule. 
+Parágrafo único. Cancelado o registro, poderá o proprietário reivindicar o imóvel, independentemente 
+da boa-fé ou do título do terceiro adquirente.” 
+ 
+Sistemas afetos à aquisição imobiliária: 
+a) Sistema alemão: contrato (direito obrigacional) + contrato (registro); 
+ 
+b) Sistema francês: contrato por si só transfere a propriedade; 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+ 
+c) Sistema romano: contrato + registro no Cart. Registro de Imóveis - sistema adotado pelo 
+ordenamento jurídico brasileiro. 
+ 
+CARACTERÍSTICAS: 
+a) O registro é um modo aquisitivo vinculado ao título: a anulação do título gera o cancelamento do  
+registro. 
+ 
+ 
+ 
+b) Gera presunção relativa de propriedade - admite prova em sentido contrário. 
+ 
+CC, Art. 1245, §2º: “Enquanto não se promover, por meio de ação própria, a decretação de invalidade 
+do registro, e o respectivo cancelamento, o adquirente continua a ser havido como dono do imóvel.” 
+ 
+Obs.: dois registros que geram presunção absoluta de propriedade: 
+i) Registro Torrens: decorre de procedimento de jurisdição voluntária com parecer do MP e publicação 
+de editais - incide apenas sobre imóveis rurais. 
+ 
+Art. 277, Lei 6.015/73. Requerida a inscrição de imóvel rural no Registro Torrens, o oficial protocolará 
+e autuará o requerimento e documentos que o instruírem e verificará se o pedido se acha em termos 
+de ser despachado.      
+ 
+ii) Registro da sentença da ação de usucapião: decorre de ação judicial. 
+ 
+Princípios que regem o ato registral: 
+1)  Princípio da Instância (art. 13, LRP): por esse princípio, o oficial do cartório apenas poderá agir 
+mediante provocação. 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+ 
+2) Princípio da Constitutividade (art. 1245, §1º, CC: “Enquanto não se registrar o título translativo, o 
+alienante continua a ser havido como dono do imóvel.”) – efeito ex nunc: o registro constitui a pessoa 
+como proprietário. 
+ 
+Obs.: Registro da sentença da ação de usucapião e do formal de partilha – efeito ex tunc. 
+ 
+Bloco 05: 
+3) Princípio da Territorialidade: o título deve ser registrado na circunscrição do imóvel, onde ele possui 
+matrícula (não é possível realizar o registro em qualquer cartório). 
+ 
+4) Princípio da Especialidade (Especialização) – art. 225, LRP: o bem imóvel que será submetido a 
+registro deve ser individualizado/especificado - exemplo: qual é o bem, quais são suas confrontações 
+etc. 
+ 
+Obs.: não se admite o registro em caso de universalidades de bens coletivos. 
+ 
+5) Princípio da Publicidade – art. 17, LRP: “Qualquer pessoa pode requerer certidão do registro sem 
+informar ao oficial ou ao funcionário o motivo ou interesse do pedido.” 
+ 
+6. Princípio da Prioridade ou Preferência - Art. 1.246, CC: O registro é eficaz desde o momento em que 
+se apresentar o título ao oficial do registro, e este o prenotar no protocolo. - a prioridade de registro 
+de um título decorrerá de sua ordem de apresentação ao Tabelionato de Registro de Imóveis. 
+ 
+Com a apresentação do título ao cartório ocorre a prenotação. Com ela, o oficial do cartório realiza o 
+exame de legalidade e, estando regular, promove o registro. 
+ 
+Exemplo: “A” adquire o imóvel de “B” por escritura pública no ano de 2023, mas não realiza o registro 
+de forma imediata, realizando a prenotação apenas em abril de 2026. Contudo, “B” aliena novamente 
+o imóvel para “C” no ano de 2026 e o segundo adquirente realiza a prenotação da escritura pública 
+em março de 2026 - nesse caso, “C” terá prioridade no registro.  
+ 
+7. Princípio da Legalidade: é o comparativo que o oficial do cartório realiza entre o título apresentado 
+e as informações que possui acerca do imóvel. 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+ 
+Exemplo: “A” adquire o imóvel de “B” por escritura pública, realiza o registro e o aliena para “C”, 
+também por escritura pública, que também realiza o registro no cartório competente. “C” vende o 
+imóvel para “D” por escritura pública, mas “D” não realiza  o registro. Ao vender o imóvel para “E”, o 
+novo dono não consegue realizar o registro do bem porque “C” ainda é seu proprietário. Para 
+regularizar a situação, “D” precisa realizar o registro de sua escritura pública ou então deve ser 
+realizada nova escritura pública entre “C” e “E”. 
+ 
+8. Princípio da Força Probante: o registro gera a presunção de propriedade - a presunção é relativa. 
+ 
+USUCAPIÃO 
+- Conceito: é um modo aquisitivo da propriedade e de outros direitos reais pelo decurso do tempo, 
+observados os requisitos legais. 
+ 
+A usucapião é a via que conduz a posse à propriedade. 
+ 
+ 
+ 
+- Modo originário de aquisição de propriedade: não há relação jurídica entre o novo proprietário e o 
+proprietário anterior (STF). Por esse motivo, não há o pagamento de ITBI e o imóvel fica isento de 
+eventual servidão e hipoteca por exemplo. 
+ 

@@ -1,0 +1,1432 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+RENATO BRASILEIRO 
+DIREITO PROCESSUAL PENAL 
+AULA 7 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Tema: Investigação Preliminar III 
+ 
+Sumário 
+● 
+Arquivamento do Inquérito Policial. 
+● 
+Trancamento (ou encerramento anômalo) do Inquérito Policial 
+● 
+Investigação Criminal pelo Ministério Público. 
+● 
+ANPP 
+ 
+ 
+Já foram estudados os seguintes tópicos relativos à investigação preliminar: 
+1. Conceito de inquérito policial. 
+2. Natureza jurídica do inquérito policial.  
+3. Finalidade do inquérito policial. 
+4. Atribuição para a presidência do Inquérito Policial. 
+5. Características do inquérito policial. 
+6. Formas de instauração do inquérito policial. 
+7. Notitia criminis 
+8. Incomunicabilidade do indiciado preso. 
+9. Identificação criminal. 
+10. Indiciamento. 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+11. Conclusão do inquérito policial 
+ 
+Continuação 
+12. Arquivamento do Inquérito Policial. 
+Esse tema sofreu muitas alterações com o advento do Pacote Anticrime (Lei 13.964/19)  e, depois, com a 
+alteração dada pelo STF. 
+ 
+À luz do entendimento do STF, o arquivamento do IP funciona da seguinte forma: 
+1 – Deve haver uma manifestação do MP; 
+2 – A manifestação será levada à apreciação do Judiciário. 
+Trata-se de ato complexo. 
+ 
+Conclusões: 
+1 – O arquivamento não pode ser determinado pelo delegado. 
+CPP, Art. 17. A autoridade policial não poderá mandar arquivar autos de inquérito. 
+ 
+2 - O arquivamento do IP não pode ser determinado de ofício pelo juiz, nem mesmo nos casos de foro por 
+prerrogativa de função. Isso porque o MP é o titular da ação penal pública. 
+ 
+STF: “(...) O inquérito policial é procedimento de investigação que se destina a apetrechar o Ministério Público 
+(que é o titular da ação penal) de elementos que lhe permitam exercer de modo eficiente o poder de formalizar 
+denúncia. Sendo que ele, MP, pode até mesmo prescindir da prévia abertura de inquérito policial para a 
+propositura da ação penal, se já dispuser de informações suficientes para esse mister de deflagrar o processo-
+crime. É por esse motivo que incumbe exclusivamente ao Parquet avaliar se os elementos de informação de 
+que dispõe são ou não suficientes para a apresentação da denúncia, entendida esta como ato-condição de 
+uma bem caracterizada ação penal. Pelo que nenhum inquérito é de ser arquivado sem o expresso 
+requerimento ministerial público”. (STF, 1ª Turma, HC 88.589/GO, Rel. Min. Carlos Britto, j. 28/11/2006, DJ 
+23/03/2008). 
+ 
+STF: “(...) Deveras, mesmo nos inquéritos relativos a autoridades com foro por prerrogativa de função, é do 
+Ministério Público o mister de conduzir o procedimento preliminar, de modo a formar adequadamente o seu 
+convencimento a respeito da autoria e materialidade do delito, atuando o Judiciário apenas quando 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+provocado e limitando-se a coibir ilegalidades manifestas. In casu: (i) inquérito destinado a apurar a conduta 
+de parlamentar, supostamente delituosa, foi arquivado de ofício pelo i. Relator, sem prévia audiência do 
+Ministério Público; (ii) não se afigura atípica, em tese, a conduta de Deputado Federal que nomeia funcionário 
+para cargo em comissão de natureza absolutamente distinta das funções efetivamente exercidas, havendo 
+juízo de possibilidade da configuração do crime de peculato-desvio (art. 312, caput, do Código Penal)”. (STF, 
+Pleno, Inq. 2.913 AgR/MT, Rel. Min. Luiz Fux, j. 1º/03/2012, DJe 121 20/06/2012). 
+ 
+12.1. Impossibilidade de arquivamento de ofício pelo Judiciário.  
+As observações feitas anteriormente não impedem que haja o trancamento de investigação determinada de 
+ofício pelo judiciário. 
+Exemplo: art. 3º B, IX, CPP. 
+IX - determinar o trancamento do inquérito policial quando não houver fundamento razoável para sua 
+instauração ou prosseguimento;     (Incluído pela Lei nº 13.964, de 2019)       (Vigência) 
+ 
+Quando a simples tramitação do IP caracterizar constrangimento ilegal, admite-se que o Poder Judiciário 
+determine o trancamento do IP.  
+ 
+12.2. Fundamentos para o arquivamento. 
+Não há previsão expressa em lei relativa aos fundamentos para o arquivamento, ou seja, o CPP não diz 
+(expressamente) quando o inquérito deve ser arquivado. Trata-se de erro grosseiro, de acordo com o 
+professor. 
+ 
+A despeito disso, a doutrina afirma que os fundamentos podem ser extraídos dos artigos 395 e 397, CPP. O 
+art. 395 indica quais são as causas de rejeição da peça acusatória, enquanto o art. 397 indica as causas de 
+absolvição sumária.  
+ 
+CPP, art. 395: “A denúncia ou queixa será rejeitada quando:  (Redação dada pela Lei nº 11.719, de 2008). 
+I - for manifestamente inepta; (Incluído pela Lei nº 11.719, de 2008). (Não se aplica ao arquivamento). 
+II - faltar pressuposto processual ou condição para o exercício da ação penal; ou  (Incluído pela Lei nº 11.719, 
+de 2008). (Exemplo: em um crime de ação penal pública condicionada, a pessoa oferece a representação e, 
+depois, se retrata antes da denúncia) 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+III - faltar justa causa para o exercício da ação penal. (Incluído pela Lei nº 11.719, de 2008).” (Trata-se de lastro 
+probatório mínimo necessário para iniciar o processo). 
+ 
+CPP, art. 397: “Após o cumprimento do disposto no art. 396-A, e parágrafos, deste Código, o juiz deverá 
+absolver sumariamente o acusado quando verificar: (Redação dada pela Lei nº 11.719, de 2008) 
+I - a existência manifesta de causa excludente da ilicitude do fato; (Incluído pela Lei nº 11.719, de 2008) 
+II - a existência manifesta de causa excludente da culpabilidade do agente, salvo inimputabilidade; 
+(Incluído pela Lei nº 11.719, de 2008) 
+III - que o fato narrado evidentemente não constitui crime; ou (Incluído pela Lei nº 11.719, de 2008) 
+(atipicidade formal – exemplo: adultério não é mais crime  / atipicidade material – exemplo: insignificância) 
+IV - extinta a punibilidade do agente. (Incluído pela Lei nº 11.719, de 2008)” 
+ 
+✔ Quanto ao último inciso, há controvérsias. Há doutrinadores que afirmam que, se presente causa 
+extintiva de punibilidade, o IP deve ser objeto de arquivamento exemplo: morte do agente). Há uma 
+segunda corrente que afirma que, se presente causa extintiva de punibilidade, isso deve ser declado 
+ 
+Obs. 1: atenção para o entendimento segundo o qual a presença de uma causa extintiva da punibilidade deve 
+dar ensejo não ao arquivamento do inquérito, mas sim ao encerramento da persecução penal por meio de 
+uma decisão terminativa judicial com fundamento no art. 61 do CPP, com aptidão para formação de coisa 
+julgada material, não se aplicando as disposições do art. 18 do CPP 
+ 
+CPP, Art. 61.  Em qualquer fase do processo, o juiz, se reconhecer extinta a punibilidade, deverá declará-lo de 
+ofício. 
+Parágrafo único.  No caso de requerimento do Ministério Público, do querelante ou do réu, o juiz mandará 
+autuá-lo em apartado, ouvirá a parte contrária e, se o julgar conveniente, concederá o prazo de cinco dias 
+para a prova, proferindo a decisão dentro de cinco dias ou reservando-se para apreciar a matéria na sentença 
+final. 
+ 
+12.3. Da nova sistemática do arquivamento adotada pelo Pacote Anticrime diante da decisão proferida pelo 
+STF nas ADI’s 6.298, 6.299, 6.300 e 6.305. 
+O art. 28 do CPP precisa ser estudado em sua redação anterior ao Pacote anticrime, depois do Pacote e depois 
+da decisão do STF. 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+Bloco 2 
+ 
+12.3.1. Sistemática adotada pelo CPP antes da Lei n. 13.964/19. 
+ 
+CPP  (Antes da Lei n. 13.964/19) 
+Art. 28. Se o órgão do Ministério Público, ao invés de apresentar a denúncia, requerer o arquivamento do 
+inquérito policial ou de quaisquer peças de informação, o juiz, no caso de considerar improcedentes as razões 
+invocadas, fará remessa do inquérito ou peças de informação ao procurador-geral, e este oferecerá a 
+denúncia, designará outro órgão do Ministério Público para oferece-la, ou insistirá no pedido de 
+arquivamento, ao qual só então estará o juiz obrigado a atender.  
+ 
+Observações: 
+1) Esse procedimento é ato complexo. 
+2) Essa sistemática é válida para outras peças de informação (exemplo: sindicâncias). 
+3) Na redação antiga do art. 28, CPP, quem apreciava/fiscalizava a promoção do arquivamento era o juiz.  Este 
+artigo conferia ao juiz  o exercício da função anômala de fiscal do princípio da obrigatoriedade.   
+Neste caso, se o juiz não concorda com o arquivamento, ele faz a remessa do IP para o procurador-geral 
+(princípio da devolução  - “Promotor do 28”). 
+4) O procurador-geral não pode obrigar o membro do MP a oferecer denúncia.  
+✔ Designar outro órgão do MP para oferecer denúncia (o mesmo promotor não pode ser designado, 
+pois isso violaria a independência funcional). O outro órgão do MP também não seria obrigado a 
+oferecer a denúncia (independência funcional). Entretanto, o professor destaca que há doutrinadores 
+que entendem que esse outro órgão do MP é obrigado a oferecer denúncia, pois seria longa manus 
+do PGJ. 
+ 
+12.3.2. Sistemática adotada pelo CPP depois da Lei n. 13.964/19 
+ 
+CPP  (Depois da Lei n. 13.964/19) 
+Art. 28. Ordenado o arquivamento do inquérito policial ou de quaisquer elementos informativos da mesma 
+natureza, o órgão do Ministério Público comunicará à vítima, ao investigado e à autoridade policial e 
+encaminhará os autos para a instância de revisão ministerial para fins de homologação, na forma da lei. 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+§1º Se a vítima, ou seu representante legal, não concordar com o arquivamento do inquérito policial, poderá, 
+no prazo de 30 (trinta) dias do recebimento da comunicação, submeter a matéria à revisão da instância 
+competente do órgão ministerial, conforme dispuser a respectiva lei orgânica. 
+§2º Nas ações penais relativas a crimes praticados em detrimento da União, Estados e Municípios, a revisão 
+do arquivamento do inquérito policial poderá ser provocada pela chefia do órgão a quem couber a sua 
+representação judicial. 
+ 
+Observações: 
+1) Neste caso, houve o fim do controle judicial sobre o arquivamento, o que não significa dizer que deixou de 
+existir qualquer tipo de controle sobre o arquivamento. O arquivamento passa a ser decisão do promotor 
+natural. 
+✔ Nesta redação, não há mais controle judicial sobre o arquivamento do inquérito policial. Quem decide 
+sobre o arquivamento é o órgão ministerial. O controle será feito pelo próprio MP -Instância de revisão 
+ministerial 
+✔ O objetivo disso foi dar ao magistrado uma maior imparcialidade para o julgamento da demanda. 
+ 
+2)  A lei passa a prever a possibilidade de interposição de recurso pela vítima contra a decisão de 
+arquivamento. Não é necessário que haja advogado. 
+ 
+Bloco 3 
+Obs. 1: da natureza composta da decisão de arquivamento. 
+Na nova redação do art. 28 do CPP, há um ato composto (e não complexo, como era antes). 
+ 
+Enunciado n. 8 do Conselho Nacional de Procuradores-Gerais dos Ministérios Públicos dos Estados e da União 
+(CNPG) e do Grupo Nacional de Coordenadores de Centro de Apoio Criminal (GNCCRIM): “A nova redação do 
+art. 28 do CPP, em harmonia com o princípio acusatório, dispõe que o arquivamento do inquérito policial não 
+se reveste mais de um mero pedido, requerimento ou promoção, mas de verdadeira decisão de não acusar, 
+isto é, o promotor natural decide não proceder à ação penal pública, de acordo com critérios de legalidade e 
+oportunidade, tendo em vista o interesse público e as diretrizes de política criminal definidas pelo próprio 
+Ministério Público”. 
+ 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+Enunciado n. 7 do Conselho Nacional de Procuradores-Gerais dos Ministérios Públicos dos Estados e da União 
+(CNPG) e do Grupo Nacional de Coordenadores de Centro de Apoio Criminal (GNCCRIM): “Compete 
+exclusivamente ao Ministério Público o arquivamento do inquérito policial ou de quaisquer elementos 
+informativos da mesma natureza. Trata-se de ato composto, constituído de decisão do promotor natural e 
+posterior homologação pela instância de revisão ministerial (Procurador-Geral de Justiça ou órgão delegado). 
+ 
+Obs. 2: da necessidade de comunicação da decisão de arquivamento à vítima, ao investigado e à autoridade 
+policial.  
+A lei prevê que, quando o promotor ordenar o arquivamento, o fato deve ser comunicado à vítima, ao 
+investigado e à autoridade policial (e ao juiz das garantias). 
+ 
+Enunciado n. 14 do Conselho Nacional de Procuradores-Gerais dos Ministérios Públicos dos Estados e da União 
+(CNPG) e do Grupo Nacional de Coordenadores de Centro de Apoio Criminal (GNCCRIM): “Ordenado o 
+arquivamento do inquérito policial ou de qualquer elemento de informação, o órgão de execução do 
+Ministério Público comunicará a vítima, o investigado e a autoridade policial, da forma mais célere possível, 
+preferencialmente por meio eletrônico, inclusive por aplicativos de troca de mensagens ou recurso 
+tecnológico similar, na forma de regulamentação própria. Não sendo localizadas, a comunicação da vítima 
+e/ou investigado poderá ser por edital no Diário Oficial do Ministério Público, na forma de regulamentação 
+própria”. 
+ 
+Obs. 3: da necessidade de comunicação da decisão de arquivamento ao juiz das garantias.  
+Se o juiz das garantias é comunicado sobre a instauração de qualquer investigação, ele também deve ser 
+comunicado sobre eventual arquivamento. 
+ 
+CPP  (Antes da Lei n. 13.964/19) 
+Art. 3º-B. O juiz das garantias é responsável pelo controle da legalidade da investigação criminal e pela 
+salvaguarda dos direitos individuais cuja franquia tenha sido reservada à autorização prévia do Poder 
+Judiciário, competindo-lhe especialmente:  
+(...) 
+IV – ser informado sobre a instauração de qualquer investigação criminal; 
+(...) 
+ 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+Enunciado n. 17 do CNPG e do GNCCRIM: “Os bens apreendidos vinculados a inquéritos policiais arquivados 
+devem ter a destinação prevista em lei, isto é, sua restituição ao investigado, à vítima ou a terceiros de boa-
+fé; ou a destinação a órgãos de persecução criminal e de segurança pública; ou a alienação antecipada em 
+leilão; ou a entrega em museu público”. 
+ 
+Enunciado n. 16 do CNPG e do GNCCRIM: “Homologado o arquivamento pelo órgão revisor do Ministério 
+Público, os autos serão remetidos ao juízo competente a fim de (i) comunicar o juízo, bem como (ii) permitir 
+que as partes tenham amplo acesso aos autos acautelados na respectiva secretaria, a teor da norma inserta 
+no art. 3º-C, §4º, do CPP” (nosso grifo). 
+ 
+Observação: tudo o que foi visto no item 12.3.2. “Sistemática adotada pelo CPP depois da Lei n. 13.964/19” 
+nunca entrou em vigor, pois o art. 28 do CPP teve sua eficácia suspensa em 22/01/2020.  
+ 
+- Na condição de Relator das ADI’s 6.298, 6.299, 6.300 e 6.305, todas ajuizadas em face da Lei n. 13.964/19, o 
+Min. Luiz Fux (j. 22/01/2020) suspendeu sine die a eficácia, ad referendum do Plenário, da implantação do juiz 
+das garantias e de seus consectários (CPP, arts. 3º-A, 3º-B, 3º-C, 3º-D, 3º-E e 3º-F), da alteração do juiz 
+sentenciante que conheceu de prova declarada inadmissível (CPP, art. 157, §5º), da alteração do 
+procedimento de arquivamento do inquérito policial (CPP, art. 28, caput) e da liberalização da prisão pela não 
+realização da audiência de custódia no prazo de 24 horas (CPP, art. 310, §4º).  
+ 
+✔ À época, não se discutiu a constitucionalidade do novo art. 28. A suspensão da eficácia se deu pelo 
+pedido da CONAMP. 
+ 
+12.3.3. Sistemática fixada pelo STF no julgamento das ADI’s 6.298, 6.299, 6.300 e 6.305 por meio de suposta 
+“interpretação conforme” do art. 28 do CPP 
+ 
+CPP  (Depois da Lei n. 13.964/19) 
+Art. 28. Ordenado o arquivamento do inquérito policial ou de quaisquer elementos informativos da mesma 
+natureza, o órgão do Ministério Público comunicará à vítima, ao investigado e à autoridade policial e 
+encaminhará os autos para a instância de revisão ministerial para fins de homologação, na forma da lei. 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+§1º Se a vítima, ou seu representante legal, não concordar com o arquivamento do inquérito policial, poderá, 
+no prazo de 30 (trinta) dias do recebimento da comunicação, submeter a matéria à revisão da instância 
+competente do órgão ministerial, conforme dispuser a respectiva lei orgânica. 
+§2º Nas ações penais relativas a crimes praticados em detrimento da União, Estados e Municípios, a revisão 
+do arquivamento do inquérito policial poderá ser provocada pela chefia do órgão a quem couber a sua 
+representação judicial. 
+ 
+STF (ADI’s 6.298, 6.299, 6.300 e 6.305, Rel. Min. Luiz Fux, j. 24.08.2023): 
+XX. por maioria, atribuir interpretação conforme ao caput do art. 28 do CPP, para assentar que, ao se 
+manifestar pelo arquivamento do inquérito policial ou de quaisquer elementos informativos da mesma 
+natureza, o órgão do Ministério Público submeterá sua manifestação ao juiz competente e comunicará à 
+vítima, ao investigado e à autoridade policial, podendo encaminhar os autos para o Procurador-Geral ou para 
+a instância de revisão ministerial, quando houver, para fins de homologação, na forma da lei;  
+XXI. por unanimidade, atribuir interpretação conforme ao §1o do art. 28 do CPP, para assentar que, além da 
+vítima ou de seu representante legal, a autoridade judicial competente também poderá submeter a matéria à 
+revisão da instância competente do órgão ministerial, caso verifique patente ilegalidade ou teratologia no ato 
+do arquivamento;  
+ 
+✔ Nesta decisão, o STF trabalhou com o princípio da inafastabilidade da jurisdição. Uma decisão desse 
+porte, segundo o STF, precisaria ter a intervenção do Judiciário. 
+✔ Diante dessa decisão, há 3 correntes: 
+1ª) Ao interpretar a decisão colacionada acima, essa corrente defende que o arquivamento continua 
+sendo decisão ministerial. Veja a resolução 181/17 
+ 
+Resolução n. 181/17 do CNMP,  
+com redação dada pela Resolução n. 289/24 
+Art. 19. Se o membro do Ministério Público responsável pelo inquérito policial, procedimento investigatório 
+criminal ou quaisquer elementos informativos de natureza criminal, se convencer da inexistência de 
+fundamento para a propositura de ação penal pública, nos termos do art. 17, decidirá fundamentadamente 
+pelo arquivamento dos autos.  
+§1º Decidido pelo arquivamento do inquérito policial, do procedimento investigatório criminal ou de 
+quaisquer elementos informativos de natureza criminal, o membro do Ministério Público adotará as 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+providências necessárias para comunicar ao juízo competente, à vítima, ao investigado e à autoridade policial 
+(...)”;  
+ 
+2ª) Ao interpretar a decisão colacionada acima, essa corrente minoritária entende que pode ser 
+decisão ministerial ou judicial. 
+3ª) Trata-se de decisão judicial. Segundo o professor, esta é a corrente mais correta com base na 
+decisão proferida. 
+ 
+Obs. 1. Juízo competente ao qual deve ser submetida a manifestação ministerial de arquivamento; 
+O STF não disse quem seria o juiz competente (juiz das garantias ou juiz da instrução e julgamento). Na opinião 
+do professor, seria o juiz das garantias. 
+ 
+Obs. 2. Fundamentos passíveis de análise pelo juiz das garantias para fins de indeferimento do 
+arquivamento apresentado pelo Promotor;  
+O juiz pode discordar se houver patente ilegalidade ou teratologia no ato do arquivamento. 
+ 
+Obs. 3. (Des) necessidade de remessa obrigatória dos autos à instância de revisão ministerial quando o juiz 
+competente homologar a promoção de arquivamento apresentada pelo órgão ministerial;  
+A partir do momento em que o STF “ressuscitou” o controle judicial, não há mais necessidade de remessa 
+obrigatória dos autos à instância de revisão ministerial. 
+ 
+Obs. 4. Irresignação da vítima, independentemente da decisão judicial homologatória do arquivamento;  
+ 
+Bloco 4 
+12.4. Procedimento do arquivamento nas hipóteses de atribuição originária do Procurador-Geral de Justiça 
+ou do Procurador-Geral da República; 
+Imagine um Procurador-Geral de Justiça atuando em uma causa de atribuição originária perante o TJ/MG. Se 
+ele entender que, naquela investigação, não há elementos mínimos ou justa causa, ele não precisa passar pelo 
+controle do 28 (em regra). 
+✔ Em regra, não há necessidade de submeter a decisão de arquivamento ao tribunal competente. Não 
+é possível a aplicação do art. 28. 
+✔ A exceção ocorre nos casos em que o arquivamento possa fazer coisa julgada formal ou material. 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+DENÚNCIA CONTRA SENADOR DA REPÚBLICA E OUTROS AGENTES. PEDIDO DE ARQUIVAMENTO PELO ENTÃO 
+PROCURADOR-GERAL DA REPÚBLICA. POSTERIOR OFERECIMENTO DA DENÚNCIA POR SEU SUCESSOR. 
+RETRATAÇÃO TÁCITA. AUSÊNCIA DE NOVAS PROVAS. IMPOSSIBILIDADE. À luz de copiosa jurisprudência do 
+Supremo Tribunal Federal, no caso de inquérito para apuração de conduta típica em que a competência 
+originária seja da Corte, o pedido de arquivamento pelo procurador-geral da República não pode ser recusado. 
+Na hipótese dos autos, o procurador-geral da República requerera, inicialmente, o arquivamento dos autos, 
+tendo seu sucessor oferecido a respectiva denúncia sem que houvessem surgido novas provas. Na organização 
+do Ministério Público, vicissitudes e desavenças internas, manifestadas por divergências entre os sucessivos 
+ocupantes de sua chefia, não podem afetar a unicidade da instituição. A promoção primeira de arquivamento 
+pelo Parquet deve ser acolhida, por força do entendimento jurisprudencial pacificado pelo Supremo Tribunal 
+Federal, e não há possibilidade de retratação, seja tácita ou expressa, com o oferecimento da denúncia, em 
+especial por ausência de provas novas. Inquérito arquivado, em relação ao senador da República, e 
+determinada a remessa dos autos ao Juízo de origem, quanto aos demais denunciados”. (STF, Pleno, Inq. 
+2.028/BA, Rel. Min. Joaquim Barbosa, j. 28/04/2004, DJ 16/12/2005). 
+ 
+STF: “(...) Diversamente do que sucede nos casos em que o pedido de arquivamento pelo Ministério Público 
+das peças informativas se lastreia na atipicidade dos fatos - que reputa apurados - ou na extinção de sua 
+punibilidade - que, dados os seus efeitos de coisa julgada material - hão de ser objeto de decisão jurisdicional 
+do órgão judiciário competente, o que - com a anuência do Procurador- Geral da República - se funda na 
+inexistência de base empírica para a denúncia é de atendimento compulsório pelo Tribunal”. (STF, Pleno, Inq. 
+1.443/SP, Rel. Min. Sepúlveda Pertence, j. 30/08/2001, DJ 05/10/2001). 
+ 
+Informativo n. 558 do STJ (Inq. 967-DF): Se membro do MPF, atuando no STJ, requerer o arquivamento do 
+inquérito policial ou de quaisquer peças de informação que tramitem originariamente perante esse Tribunal 
+Superior, este, mesmo considerando improcedentes as razões invocadas, deverá determinar 
+oarquivamento solicitado, sem a possibilidade de remessa para o Procurador-Geral da República, não se 
+aplicando o art. 28 do CPP. Isso porque a jurisprudência do STJ é no sentido de que os membros do MPF atuam 
+por delegação do Procurador-Geral da República na instância especial. Assim, em decorrência do sistema 
+acusatório, nos casos em que o titular da ação penal se manifesta pelo arquivamento de inquérito policial ou 
+de peças de informação, não há alternativa, senão acolher o pedido e determinar o arquivamento. Nesse 
+passo, não há falar em aplicação do art. 28 do CPP nos procedimentos de competência originária do STJ”. 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+12.5. Coisa julgada na decisão de arquivamento.  
+Segundo o STF, se você retira o arquivamento do controle judicial, você deixa de dar a ele os efeitos da coisa 
+julgada. 
+ 
+O professor destaca que, se a pessoa entende que o arquivamento voltou a ser decisão judicial (opinião do 
+professor), há coisa julgada. 
+✔ A depender do fundamento usada para arquivamento, haverá coisa julgada material ou formal. 
+  
+Coisa julgada: ocorre em relação à decisão judicial contra a qual não caiba mais recurso, tornando-se imutável. 
+Coisa julgada formal: imutabilidade da decisão dentro do processo. 
+Coisa julgada material: imutabilidade da decisão que se estende para fora do processo.  
+ 
+ 
+ 
+STJ: “(...) A representação do ofendido ou de seu representante legal – condição de procedibilidade da ação 
+penal pública condicionada – prescinde de rigor formal, sendo suficiente a demonstração inequívoca da parte 
+interessada de que seja apurada e processada a infração penal. A comprovação da miserabilidade da família 
+da vítima pode se dar pela simples declaração verbal ou até pela notoriedade do fato, não sendo 
+imprescindível a apresentação do atestado de pobreza. Improcede a alegação de decadência quando a 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+representação dos responsáveis pelo menor ofendido for apresentada tempestivamente, tão logo tomem 
+conhecimento da autoria do crime. O Promotor de Justiça não exaure suas atribuições no feito quando 
+promove o arquivamento do inquérito se manifestando apenas sobre condição de procedibilidade da ação 
+penal pública condicionada à representação, sem se pronunciar sobre a justa causa para a ação penal”. (STJ, 
+5ª Turma, HC 54.148/DF, Rel. Min. Laurita Vaz, j. 27/03/2008, DJe 22/04/2008). 
+ 
+STF: “(...) Não se revela cabível a reabertura das investigações penais, quando o arquivamento do respectivo 
+inquérito policial tenha sido determinado por magistrado competente, a pedido do Ministério Público, em 
+virtude da atipicidade penal do fato sob apuração, hipótese em que a decisão judicial - porque definitiva - 
+revestir-se-á de eficácia preclusiva e obstativa de ulterior instauração da "persecutio criminis", mesmo que a 
+peça acusatória busque apoiar-se em novos elementos probatórios. Inaplicabilidade, em tal situação, do art. 
+18 do CPP e da Súmula 524/STF”. (STF, 2ª Turma, HC 84.156/MT, Rel. Min. Celso de Mello, DJ 11/02/2005). 
+ 
+STF: “(...) A decisão que, com base em certidão de óbito falsa, julga extinta a punibilidade do réu pode ser 
+revogada, dado que não gera coisa julgada em sentido estrito”. (STF, 2ª Turma, HC 84.525/MG, Rel. Min. Carlos 
+Velloso, j. 16/11/2004, DJ 03/12/2004). 
+ 
+Ver asterisco no quadro acima. 
+* STF: “(...) O arquivamento de inquérito, a pedido do Ministério Público, em virtude da prática de conduta 
+acobertada pela excludente de ilicitude do estrito cumprimento do dever legal (CPM, art. 42, inciso III), não 
+obsta seu desarquivamento no surgimento de novas provas (Súmula nº 5241/STF). Precedente. Inexistência 
+de impedimento legal para a reabertura do inquérito na seara comum contra o paciente e o corréu, uma vez 
+que subsidiada pelo surgimento de novos elementos de prova, não havendo que se falar, portanto, em 
+invalidade da condenação perpetrada pelo Tribunal do Júri. 3. Ordem denegada. STF, 2ª Turma, HC 
+125.101/SP, Rel. Min. Dias Toffoli, j. 25/08/2015, DJe 180 10/09/2015. 
+ 
+12.7. Da (in) subsistência de coisa julgada na decisão de arquivamento.  
+✔ Coisa julgada: ocorre em relação à decisão judicial contra a qual não caiba mais recurso, tornando-se 
+imutável. 
+o Coisa julgada formal: imutabilidade da decisão dentro do processo em que foi proferida. Trata-se de 
+fenômeno endoprocessual. 
+o Coisa julgada (formal) material: imutabilidade da decisão que se projeta para fora do processo.  
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+Questão: A decisão de arquivamento produz ou não produz coisa julgada? 
+ 
+Na antiga redação do art. 28 do CPP, a decisão de arquivamento era judicial e, portanto, havia coisa julgada. 
+Antes do Pacote Anticrime, a decisão de arquivamento poderia fazer coisa julgada formal ou formal e 
+material, a depender do fundamento do arquivamento. Veja o quadro abaixo: 
+ 
+ 
+Observação*: o STF tem precedente antigo dizendo que, no caso de excludente de ilicitude, só haveria coisa 
+julgada formal. 
+ 
+STJ: “(...) A representação do ofendido ou de seu representante legal – condição de procedibilidade da ação 
+penal pública condicionada – prescinde de rigor formal, sendo suficiente a demonstração inequívoca da parte 
+interessada de que seja apurada e processada a infração penal. A comprovação da miserabilidade da família 
+da vítima pode se dar pela simples declaração verbal ou até pela notoriedade do fato, não sendo 
+imprescindível a apresentação do atestado de pobreza. Improcede a alegação de decadência quando a 
+representação dos responsáveis pelo menor ofendido for apresentada tempestivamente, tão logo tomem 
+conhecimento da autoria do crime. O Promotor de Justiça não exaure suas atribuições no feito quando 
+promove o arquivamento do inquérito se manifestando apenas sobre condição de procedibilidade da ação 
+penal pública condicionada à representação, sem se pronunciar sobre a justa causa para a ação penal”. (STJ, 
+5ª Turma, HC 54.148/DF, Rel. Min. Laurita Vaz, j. 27/03/2008, DJe 22/04/2008). 
+ 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+STF: “(...) Não se revela cabível a reabertura das investigações penais, quando o arquivamento do respectivo 
+inquérito policial tenha sido determinado por magistrado competente, a pedido do Ministério Público, em 
+virtude da atipicidade penal do fato sob apuração, hipótese em que a decisão judicial - porque definitiva - 
+revestir-se-á de eficácia preclusiva e obstativa de ulterior instauração da "persecutio criminis", mesmo que a 
+peça acusatória busque apoiar-se em novos elementos probatórios. Inaplicabilidade, em tal situação, do art. 
+18 do CPP e da Súmula 524/STF”. (STF, 2ª Turma, HC 84.156/MT, Rel. Min. Celso de Mello, DJ 11/02/2005). 
+ 
+STF: “(...) O arquivamento de inquérito, a pedido do Ministério Público, em virtude da prática de conduta 
+acobertada pela excludente de ilicitude do estrito cumprimento do dever legal (CPM, art. 42, inciso III), não 
+obsta seu desarquivamento no surgimento de novas provas (Súmula nº 5241/STF). Precedente. Inexistência 
+de impedimento legal para a reabertura do inquérito na seara comum contra o paciente e o corréu, uma vez 
+que subsidiada pelo surgimento de novos elementos de prova, não havendo que se falar, portanto, em 
+invalidade da condenação perpetrada pelo Tribunal do Júri. 3. Ordem denegada. STF, 2ª Turma, HC 
+125.101/SP, Rel. Min. Dias Toffoli, j. 25/08/2015, DJe 180 10/09/2015. 
+ 
+Obs.: Certidão de óbito falsa – Se o juiz declarou extinta a punibilidade pelo uso de uma Certidão de óbito 
+falsa, essa decisão é inexistente e o IP pode ser desarquivado.  
+ 
+STF: “(...) A decisão que, com base em certidão de óbito falsa, julga extinta a punibilidade do réu pode ser 
+revogada, dado que não gera coisa julgada em sentido estrito”. (STF, 2ª Turma, HC 84.525/MG, Rel. Min. Carlos 
+Velloso, j. 16/11/2004, DJ 03/12/2004) 
+ 
+Se a decisão faz apenas coisa julgada formal, ela se baseia na cláusula da imprevisão (rebus sic stantibus). 
+Assim sendo, se mantidos os pressupostos, a decisão é mantida. Alterados os pressupostos, a decisão pode 
+ser alterada. 
+ 
+12.6. Desarquivamento, a partir da notícia de provas novas, e oferecimento de denúncia, na hipótese do 
+surgimento de provas novas.  
+ 
+Desarquivamento é a reabertura das investigações. 
+✔ O pressuposto para o desarquivamento é a notícia de prova nova. A prova nova é o pressuposto para 
+oferecer a denúncia. 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+CPP, Art. 18. Depois de ordenado o arquivamento do inquérito  pela autoridade judiciária, por falta de base 
+para a denúncia, a autoridade policial poderá proceder a novas pesquisas, se de outras provas tiver notícia. 
+ 
+Exemplo: em inquérito arquivado por ausência de notícias de quem seria agente, uma terceira pessoa afirma 
+que sabe quem é a pessoa que teria cometido o crime. Isso é notícia de uma prova nova e é o que basta para 
+haver o desarquivamento do inquérito. 
+ 
+Já para o oferecimento da denúncia, serão necessárias provas novas, ou seja, provas capazes de alterar o 
+contexto probatório dentro do qual foi proferida a decisão de arquivamento.   
+ 
+Súmula n. 524 do STF: “Arquivado o inquérito policial, por despacho do Juiz, a requerimento do Promotor de 
+Justiça, não pode a ação penal ser iniciada sem novas provas”. 
+ 
+✔ Obs.: Prova nova é uma prova capaz de alterar o contexto probatório dentro do qual foi proferida a 
+decisão de arquivamento.  
+✔ De acordo com a doutrina, a prova nova pode ser formal ou substancialmente nova. 
+● Prova substancialmente nova é aquela inédita. Exemplo: a arma do crime foi encontrada. 
+● Prova formalmente nova é aquela que já era conhecida, mas que ganhou uma nova versão. 
+Exemplo: uma testemunha mentiu em seu depoimento, mas, posteriormente, ela se retratou 
+e contou a verdade. 
+ 
+Súmula n. 524 do STF: “Arquivado o inquérito policial, por despacho do juiz, a requerimento do Promotor de 
+Justiça, não pode a ação penal ser iniciada sem novas provas”.´ 
+ 
+STJ: “(...) Entendem doutrina e jurisprudência que três são os requisitos necessários à caracterização da prova 
+autorizadora do desarquivamento de inquérito policial (artigo 18 do CPP): a) que seja formalmente nova, isto 
+é, sejam apresentados novos fatos, anteriormente desconhecidos; b) que seja substancialmente nova, isto é, 
+tenha idoneidade para alterar o juízo anteriormente proferido sobre a desnecessidade da persecução penal; 
+c) seja apta a produzir alteração no panorama probatório dentro do qual foi concebido e acolhido o pedido de 
+arquivamento; Preenchidos os requisitos - isto é, tida a nova prova por pertinente aos motivos declarados 
+para o arquivamento do inquérito policial, colhidos novos depoimentos, ainda que de testemunha 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+anteriormente ouvida, e diante da retificação do testemunho anteriormente prestado -, é de se concluir pela 
+ocorrência de novas provas, suficientes para o desarquivamento do inquérito policial e o conseqüente 
+oferecimento da denúncia”. (STJ, 6ª Turma, RHC 18.561/ES, Rel. Min. Hélio Quaglia Barbosa, j. 11/04/2006). 
+ 
+12.7. Recorribilidade contra a decisão de arquivamento.  
+À luz do CPP (art. 28, §1º), foi dada à vítima a possibilidade de recorrer. 
+ 
+Lei n. 8.625/93 
+Art. 12. O Colégio de Procuradores de Justiça é composto por todos os Procuradores de Justiça, competindo-
+lhe: 
+(...) 
+XI – rever, mediante requerimento do legítimo interessado, nos termos da Lei Orgânica, decisão de 
+arquivamento de inquérito policial ou peças de informações determinada pelo Procurador-Geral de Justiça, 
+nos casos de sua atribuição originária; 
+(...) 
+ 
+Lei n. 1.521/51 
+Art. 7º Os juízes recorrerão de ofício sempre que absolverem os acusados em processo por crime contra a 
+economia popular ou contra a saúde pública, ou quando determinarem o arquivamento dos autos do 
+respectivo inquérito policial. 
+ 
+Lei n. 1.508/51 (lei que cuida da corrida de cavalo e jogo do bicho). 
+Art. 6º Quando qualquer do povo provocar a iniciativa do Ministério Público, nos termos do art. 27 do CPP, 
+para o processo tratado nesta Lei, a representação, depois do registro pelo distribuidor do juízo, será por este 
+enviada, incontinente, ao Promotor Público, para os fins legais. 
+Parágrafo único. Se a representação for arquivada, poderá o seu autor interpor recurso no sentido estrito. 
+ 
+12.8. Arquivamento determinado por juízo absolutamente incompetente.  
+O arquivamento determinado por juízo absolutamente incompetente tem o condão de produzir os efeitos da 
+coisa julgada? A corrente dominante afirma que sim. 
+ 
+12.9. Arquivamento implícito 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+Arquivamento implícito ocorre quando o Ministério Público deixa de se manifestar expressamente quanto a 
+determinado fato delituoso e/ou quanto a algum investigado. 
+ 
+Atenção: O arquivamento implícito não é admitido pela jurisprudência, pois todas as manifestações 
+ministeriais devem ser fundamentadas.  
+ 
+STF: “(...) Inexiste dispositivo legal que preveja o arquivamento implícito do inquérito policial, devendo ser o 
+pedido formulado expressamente, a teor do disposto no art. 28 do Código Processual Penal. Inaplicabilidade 
+do princípio da indivisibilidade à ação penal pública”. (STF, 1ª Turma, RHC 95.141/RJ, Rel. Min. Ricardo 
+Lewandowski, j. 06/10/2009, DJe 200 22/10/2009). 
+ 
+12.10. Arquivamento indireto. 
+O arquivamento indireto ocorre quando o órgão ministerial pede a declinação da competência, mas o juiz não 
+concorda. Em outras palavras, o MP deixa de oferecer denúncia em virtude da incompetência do juízo, mas 
+este se considera competente para o feito. 
+Exemplo:  o promotor recebe o inquérito policial e declina da competência. Entretanto, o juiz do caso não 
+concorda e acredita ser competente para a demanda.  
+ 
+✔ No caso de divergência entre MP e juiz, a doutrina aponta para a necessidade de aplicação do art. 28 
+do CPP, enviando os autos para o órgão revisor do MP. 
+ 
+STJ: “(...) Quando o órgão ministerial, por meio do Procurador-Geral de Justiça, deixa de oferecer denúncia em 
+razão da incompetência do Juízo, entendendo este ser o competente, opera-se o denominado arquivamento 
+indireto”. (STJ, 3ª Seção, CAT 225/MG, Rel. Min. Arnaldo Esteves Lima, j. 09/09/2009). 
+ 
+MP/RS 2023 - Assinale a alternativa correta.  
+(A) Segundo entendimento dos Tribunais Superiores, o Ministério Público tem legitimidade para presidir 
+procedimento investigatório criminal, tornando-se impedido para a propositura da ação penal o membro do 
+Parquet 
+que 
+houver 
+atuado 
+nessa 
+fase. 
+(B) O Juiz de Garantias (especializado), introduzido pela Lei no 13.964/2019, funcionará na fase pré-processual, 
+esgotando sua atuação após decidir sobre o recebimento da denúncia.  
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+(C) As autoridades policiais não podem recusar cumprimento a requisições do Ministério Público mesmo nos 
+casos de ilegalidade manifesta, pena de serem responsabilizadas tanto na esfera administrativa quanto 
+criminal. 
+(D) O Procurador-Geral de Justiça, nas hipóteses de suas atribuições legais, poderá determinar o arquivamento 
+de inquérito policial, devendo tal decisão ser revista pelo Colégio de Procuradores de Justiça caso haja 
+requerimento nesse sentido por parte de legítimo interessado.  
+(E) Faz coisa julgada formal a determinação judicial de arquivamento do inquérito policial a requerimento do 
+Ministério Público, podendo o Promotor de Justiça determinar seu posterior desarquivamento caso surjam 
+provas novas substanciais. 
+GABARITO: D 
+ 
+MP/SP 2023 - Assinale a alternativa correta. 
+(A) Na solução do conflito de atribuições entre órgãos do Ministério Público, tendo por objeto o foro 
+competente para a propositura de virtual ação penal, o Procurador-geral de Justiça deverá designar outro 
+Promotor de Justiça para atuar no feito e, dessa forma, preservar a independência funcional do vencido. 
+(B) Pela sistemática em vigor, discordando das razões invocadas pelo Ministério Público, o Juiz de Direito 
+poderá recusar a promoção de arquivamento do inquérito policial, remetendo os autos ao Procurador-geral 
+de Justiça. 
+(C) A natureza jurídica do curador especial a que alude o art. 33 do Código de Processo Penal é de substituto 
+processual, ao qual se impõe, uma vez nomeado pelo magistrado, o dever de promover a queixa ou 
+representação.  
+(D) O recurso da vítima que, nos termos do artigo 28, § 1o, do Código de Processo Penal (incluído pela Lei no 
+13.964, de 2019), discorde do arquivamento promovido pelo órgão do Ministério Público independe de 
+regulamentação por meio de Lei Orgânica. 
+(E) O atestado de pobreza previsto no art. 32 do Código de Processo Penal é condição sine qua non à nomeação 
+de advogado para o exercício do direito de queixa. 
+GABARITO: B 
+ 
+TRF 3ª Região (2022). Sobre o inquérito policial, é correto afirmar que: 
+a. O indiciamento, quando não realizado pela autoridade policial, deve ser determinado pelo magistrado, de 
+ofício ou atendendo a requerimento do MP, na decisão de recebimento da denúncia; 
+
+ 
+ 
+20 
+www.g7juridico.com.br 
+b. Embora a existência de inquéritos policiais e ações penais em curso não possa ser considerada maus 
+antecedentes, pode ser utilizada para agravar a pena-base como indicativo da personalidade voltada para a 
+prática de crimes; 
+c. O pedido de arquivamento de inquérito policial fundamentado na ausência de elementos que permitam ao 
+PGR formar a opinio delicti não pode ser recusado pelo STF. Apenas nas hipóteses em que o fundamento for 
+a atipicidade da conduta ou a extinção da punibilidade, pode o STF analisar o mérito do pedido; 
+d. Notícia anônima detalhada, contendo narração de fatos específicos, constitui elemento idôneo para a 
+instauração de inquérito policial, cujo objetivo será buscar indícios que corroborem a narrativa. 
+Gabarito: C. 
+ 
+Bloco 5 
+13. Trancamento (ou encerramento anômalo) do Inquérito Policial. 
+ 
+O trancamento do inquérito policial é uma decisão judicial e ocorre quando a tramitação do inquérito policial 
+caracterizar um constrangimento ilegal. 
+ 
+Conceito: trata-se de medida de força, que acarreta a extinção prematura das investigações quando a mera 
+tramitação do inquérito configurar constrangimento ilegal. 
+ 
+✔ Ao contrário do arquivamento, o trancamento pode ser determinado de ofício pelo juiz (ver art. 3º-B, 
+IX). 
+✔ O trancamento é medida excepcional. 
+ 
+Hipóteses autorizadoras: 
+i) manifesta atipicidade formal ou material; 
+ii) causa extintiva da punibilidade; 
+iii) ausência de manifestação da vítima em crimes de ação privada ou pública condicionada à representação. 
+ 
+Instrumento Adequado 
+O instrumento adequado para buscar o trancamento do inquérito policial será o habeas corpus caso haja risco 
+à liberdade de locomoção.  
+
+ 
+ 
+21 
+www.g7juridico.com.br 
+Se não for cominada pena privativa de liberdade à infração penal que ensejou o inquérito, não se pode inferir 
+risco à liberdade de locomoção, sendo descabido o habeas corpus. Assim, a parte deve se valer do mandado 
+de segurança (exemplo: IP instaurado contra pessoa jurídica). 
+ 
+CF/88 
+Art. 5º (...) 
+“LXVIII - conceder-se-á "habeas-corpus" sempre que alguém sofrer ou se achar ameaçado de sofrer violência 
+ou coação em sua liberdade de locomoção, por ilegalidade ou abuso de poder;” 
+ 
+Risco à liberdade de locomoção. 
+Súmula 693 do STF: “Não cabe habeas corpus contra decisão condenatória a pena de multa, ou relativo a 
+processo em curso por infração penal a que a pena pecuniária seja a única cominada. 
+ 
+Exemplo: bullying (intimidação sistemática). Neste caso, não cabe HC. 
+ 
+- Competência para o Julgamento de eventual Habeas Corpus. 
+Depende da autoridade coatora. 
+Exemplo: delegado de polícia é a autoridade coatora. Neste caso, quem julga o HC é o juiz das garantias. 
+ 
+14. Investigação Criminal pelo Ministério Público. 
+Hoje, de modo pacífico, é possível haver investigação criminal pelo MP. 
+ 
+Argumentos: 
+a)  Não há falar em violação ao sistema acusatório - Tudo o que for produzido pelo MP a título de 
+investigação também ganhará o status de elemento informativo e será posteriormente confirmado 
+em juízo sob o crivo do contraditório. 
+b) Teoria dos Poderes Implícitos: Se há a outorga de determinada finalidade a uma instituição, 
+implicitamente, também se outorgam os meios necessários para a consecução desse fim. 
+A investigação feita pelo MP sempre será feita de modo subsidiário. A regra é que a atividade 
+investigativa seja feita pela polícia. 
+c) Procedimento investigatório criminal (PIC): Resolução n. 181 do CNMP. 
+ 
+
+ 
+ 
+22 
+www.g7juridico.com.br 
+CF/88 
+“Art. 129. São funções institucionais do Ministério Público: 
+I - promover, privativamente, a ação penal pública, na forma da lei; 
+(...) 
+III - promover o inquérito civil e a ação civil pública, para a proteção do patrimônio público e social, do meio 
+ambiente e de outros interesses difusos e coletivos; 
+VI - expedir notificações nos procedimentos administrativos de sua competência, requisitando informações e 
+documentos para instruí-los, na forma da lei complementar respectiva; 
+(...) 
+VIII - requisitar diligências investigatórias e a instauração de inquérito policial, indicados os fundamentos 
+jurídicos de suas manifestações processuais;” 
+ 
+Súmula 234 do STJ: a participação de membro do Ministério Público na fase investigatória criminal não 
+acarreta o seu impedimento ou suspeição para o oferecimento da denúncia. 
+ 
+PEC 37/2011 (incluía o § 10 ao art. 144 da CF/88): 
+Texto do § 10: a apuração das infrações penais de que tratam os §§ 1º e 4º deste artigo, incumbem 
+privativamente às polícias federal e civis dos Estados e do Distrito Federal, respectivamente. 
+ 
+Lei 12.830/2013 (dispõe sobre a investigação criminal conduzida pelo delegado de polícia). 
+Art. 2º (...) 
+§ 3º O delegado de polícia conduzirá a investigação criminal de acordo com seu livre convencimento técnico-
+jurídico, com isenção e imparcialidade (VETADO).  
+ 
+Razões do veto: 
+“Da forma como o dispositivo foi redigido, a referência ao convencimento técnico-jurídico poderia sugerir um 
+conflito com as atribuições investigativas de outras instituições, previstas na Constituição Federal e no Código 
+de Processo Penal. Desta forma, é preciso buscar uma solução redacional que assegure as prerrogativas 
+funcionais dos delegados de polícias e a convivência harmoniosa entre as instituições responsáveis pela 
+persecução penal” 
+ 
+Resolução n. 181 do CNMP, de 7 de agosto de 2017. 
+
+ 
+ 
+23 
+www.g7juridico.com.br 
+Dispõe sobre a instauração e tramitação do procedimento investigatório criminal a cargo do Ministério 
+Público.  
+ 
+Informativo n. 785 do STF (14/05/2015): RE 593.727 (Rel. Min. Gilmar Mendes) 
+O Ministério Público dispõe de competência para promover, por autoridade própria, e por prazo razoável, 
+investigações de natureza penal, desde que respeitados os direitos e garantias que assistem a qualquer 
+indiciado ou a qualquer pessoa sob investigação do Estado, observadas, sempre, por seus agentes, as 
+hipóteses de reserva constitucional de jurisdição e, também, as prerrogativas profissionais de que se acham 
+investidos, em nosso País, os advogados, sem prejuízo da possibilidade – sempre presente no Estado 
+democrático de Direito – do permanente controle jurisdicional dos atos, necessariamente documentados 
+(Enunciado 14 da Súmula Vinculante), praticados pelos membros dessa Instituição. (...) 
+A legitimidade do poder investigatório do órgão seria extraída da Constituição, a partir de cláusula que 
+outorgaria o monopólio da ação penal pública e o controle externo sobre a atividade policial. O “parquet”, 
+porém, não poderia presidir o inquérito policial, por ser função precípua da autoridade policial. Ademais, a 
+função investigatória do Ministério Público não se converteria em atividade ordinária, mas excepcional, a 
+legitimar a sua atuação em casos de abuso de autoridade, prática de delito por policiais, crimes contra a 
+Administração Pública, inércia dos organismos policiais, ou procrastinação indevida no desempenho de 
+investigação penal, situações que, exemplificativamente, justificariam a intervenção subsidiária do órgão 
+ministerial. Haveria, no entanto, a necessidade de fiscalização da legalidade dos atos investigatórios, de 
+estabelecimento de exigências de caráter procedimental e de se respeitar direitos e garantias que assistiriam 
+a qualquer pessoa sob investigação — inclusive em matéria de preservação da integridade de prerrogativas 
+profissionais dos advogados, tudo sob o controle e a fiscalização do Poder Judiciário”. 
+ 
+Tese de Repercussão Geral fixada no tema n. 184: O Ministério Público dispõe de competência para promover, 
+por autoridade própria, e por prazo razoável, investigações de natureza penal, desde que respeitados os 
+direitos e garantias que assistem a qualquer indiciado ou a qualquer pessoa sob investigação do Estado, 
+observadas, sempre, por seus agentes, as hipóteses de reserva constitucional de jurisdição e, também, as 
+prerrogativas profissionais de que se acham investidos, em nosso País, os advogados (Lei n. 8.906-94, art. 7º, 
+notadamente os incisos I, II, III, XI, XIII, XIV e XIX), sem prejuízo da possibilidade – sempre presente no Estado 
+Democrático de Direito – do permanente controle jurisdicional dos atos, necessariamente documentados 
+(Súmula Vinculante n. 14), praticados pelos membros dessa Instituição”.  
+ 
+
+ 
+ 
+24 
+www.g7juridico.com.br 
+Teses fixadas no julgamento das ADI’s 2.943, 3.309 e 3.318 (Rel. Min. Edson Fachin, j. 02.05.2024):  
+“1. O Ministério Público dispõe de atribuição concorrente para promover, por autoridade própria, e por prazo 
+razoável, investigações de natureza penal, desde que respeitados os direitos e garantias que assistem a 
+qualquer indiciado ou a qualquer pessoa sob investigação do Estado. Devem ser observadas sempre, por seus 
+agentes, as hipóteses de reserva constitucional de jurisdição e, também, as prerrogativas profissionais da 
+advocacia, sem prejuízo da possibilidade do permanente controle jurisdicional dos atos, necessariamente 
+documentados (Súmula Vinculante 14), praticados pelos membros dessa Instituição (Tema 184 RG); 
+2. A realização de investigações criminais pelo Ministério Público tem por exigência: i. comunicação imediata 
+ao juiz competente sobre a instauração e o encerramento de procedimento investigatório, com o devido 
+registro e distribuição; ii. observância dos mesmos prazos e regramentos previstos para conclusão de 
+inquéritos policiais; iii. necessidade de autorização judicial para eventuais prorrogações de prazo, sendo 
+vedadas renovações desproporcionais ou imotivadas; iv. distribuição por dependência ao Juízo que primeiro 
+conhecer de PIC ou inquérito policial a fim de buscar evitar, tanto quanto possível, a duplicidade de 
+investigações; v. aplicação do artigo 18 do Código de Processo Penal ao PIC (Procedimento Investigatório 
+Criminal) instaurado pelo Ministério Público; 
+3. Deve ser assegurado o cumprimento da determinação contida nos itens 18 e 189 da Sentença no Caso 
+Honorato e Outros versus Brasil, de 27 de novembro de 2023, da Corte Interamericana de Direitos Humanos 
+- CIDH, no sentido de reconhecer que o Estado deve garantir ao Ministério Público, para o fim de exercer a 
+função de controle externo da polícia, recursos econômicos e humanos necessários para investigar as mortes 
+de civis cometidas por policiais civis ou militares;  
+4. A instauração de procedimento investigatório pelo Ministério Público deverá ser motivada sempre que 
+houver suspeita de envolvimento de agentes dos órgãos de segurança pública na prática de infrações penais 
+ou sempre que mortes ou ferimentos graves ocorram em virtude da utilização de armas de fogo por esses 
+mesmos agentes. Havendo representação ao Ministério Público, a não instauração do procedimento 
+investigatório deverá ser sempre motivada;  
+5. Nas investigações de natureza penal, o Ministério Público pode requisitar a realização de perícias técnicas, 
+cujos peritos deverão gozar de plena autonomia funcional, técnica e científica na realização dos laudos”. 
+ 
+Bloco 6 
+MP/GO 2024 (FGV) - Lucas, membro do Ministério Público, ao deflagrar um procedimento investigatório 
+criminal, esclarece às vítimas sobre seus direitos materiais e processuais, afirmando, ainda, que adotará todas 
+as medidas necessárias para a reparação dos danos por elas sofridos e para preservar seus direitos 
+
+ 
+ 
+25 
+www.g7juridico.com.br 
+fundamentais, em especial a intimidade, a vida privada, a honra e a imagem. Nesse cenário, considerando as 
+disposições da Resolução nº 181/2017 do Conselho Nacional do Ministério Público, é correto afirmar que 
+(A) o membro do Parquet que preside o procedimento investigatório criminal, até o ajuizamento da ação 
+penal, deverá providenciar o encaminhamento da vítima ou de testemunhas, caso presentes os pressupostos 
+legais, para inclusão em Programa de Proteção de Assistência a Vítimas e a Testemunhas ameaçadas ou em 
+Programa de Proteção a Crianças e Adolescentes Ameaçados, conforme o caso. 
+(B) o membro do Parquet que preside o procedimento investigatório criminal providenciará o 
+encaminhamento da vítima e outras pessoas atingidas pela prática do fato criminoso apurado à rede de 
+assistência, para atendimento multidisciplinar, especialmente nas áreas psicossocial, de assistência jurídica e 
+de saúde, a expensas do Ministério Público. 
+(C) em caso de medidas de proteção ao investigado, as vítimas e testemunhas, o membro do Ministério Público 
+observará a tramitação prioritária do feito, bem como providenciará, se o caso, a oitiva antecipada dessas 
+pessoas ou pedirá a antecipação dessa oitiva em juízo. 
+(D) o membro do Parquet velará pela segurança de vítimas e testemunhas que sofrerem ameaça ou que, de 
+modo concreto, estejam suscetíveis a sofrer intimidação por parte de acusados, de parentes deste ou pessoas 
+a seu mando, podendo, inclusive, solicitar ao juiz competente proteção policial em seu favor. 
+(E) nos procedimentos de acolhimento, oitiva e atenção à vítima, o membro do Ministério Público diligenciará 
+para que a ela seja assegurada a possibilidade de prestar declarações e informações em geral, eventualmente 
+sugerir diligências, indicar meios de prova e deduzir alegações, que deverão ser avaliadas e respondidas, 
+fundamentadamente, no prazo de dez dias. 
+GABARITO: C 
+ 
+MP/SC 2023 (CESPE/CEBRASPE) - No que diz respeito à norma processual penal, aos sistemas processuais 
+penais e à investigação criminal, julgue os itens subsequentes.  
+96  No ordenamento jurídico brasileiro, em regra, a lei processual penal será́ aplicada com fulcro no princípio 
+do tempus delicti.  
+97  Consoante a jurisprudência do STF, a CF optou pelo sistema penal acusatório, razão pela qual, 
+ordinariamente, as tarefas de investigar e acusar são separadas da função propriamente jurisdicional.  
+98  Segundo o Ato n.o 397/2018/PGJ/MPSC, o procedimento investigatório criminal é condição de 
+procedibilidade ou pressuposto processual para o ajuizamento da ação penal e exclui a possibilidade de 
+formalização de investigação por outros órgãos legitimados da administração pública. 
+GABARITO: 
+
+ 
+ 
+26 
+www.g7juridico.com.br 
+ 
+96. E 
+97. C 
+98. E 
+ 
+MP/BA 2023 (CESPE/CEBRASPE) - Acerca dos sistemas de investigação criminal e do inquérito policial, julgue 
+os próximos itens.  
+I. Após a conclusão de seus trabalhos, as comissões parlamentares de inquérito (CPI) têm competência para, 
+se for o caso, promover a responsabilidade civil ou criminal dos infratores.  
+II. É defeso ao Ministério Público realizar diretamente a investigação de crimes, porquanto inexiste no texto 
+constitucional expressa atribuição dessa função ao parquet.  
+III. O direito do defensor, no interesse do representado, de ter acesso amplo aos elementos de prova que 
+digam respeito ao exercício do direito de defesa abrange diligências ainda em andamento e elementos ainda 
+não documentados em procedimento investigatório realizado por órgão com competência de polícia 
+judiciária.  
+IV. Segundo a jurisprudência do Supremo Tribunal Federal (STF), é cabível a anulação de processo penal em 
+razão de eventuais irregularidades verificadas em inquérito policial, uma vez que as nulidades processuais não 
+têm relação somente com os defeitos de ordem jurídica pelos quais tenham sido afetados os atos praticados 
+ao longo da ação penal condenatória. 
+Assinale a opção correta.  
+ 
+A. Nenhum item está certo. 
+B. Apenas os itens I e II estão certos.  
+C. Apenas os itens I e IV estão certos.  
+D. Apenas os itens II e III estão certos.  
+E. Apenas os itens III e IV estão certos. 
+GABARITO: A 
+ 
+15. Acordo de não persecução penal 
+ 
+15.1. Conceito 
+
+ 
+ 
+27 
+www.g7juridico.com.br 
+É um negócio jurídico de natureza extrajudicial e sujeito à homologação judicial, celebrado entre o MP e o 
+investigado (assistido por seu defensor). Por meio desse acordo, o investigado confessa e aceita o 
+cumprimento de condições não privativas de liberdade, recebendo, em contrapartida, o compromisso do MP 
+de não oferecer denúncia contra ele. 
+Trata-se de exceção ao princípio da obrigatoriedade. 
+ 
+O ANPP surgiu na Resolução 181 do CNMP. Posteriormente, foi introduzida pela Lei 13.964/19 – art. 28-A do 
+CPP. 
+ 
+Em suma: 
+✔ No acordo de não persecução penal, além de confessar, o autor do fato delituoso se sujeita ao 
+cumprimento de condições não privativas de liberdade. 
+✔ Em contraprestação, o Ministério Público se compromete a não dar início à persecução penal.  
+✔ Após o cumprimento das condições impostas, operar-se-á a extinção da punibilidade. 
+✔ Se as condições não forem cumpridas pelo indivíduo, há o retorno ao status quo. 
+ 
+15.2. Direito subjetivo do acusado ou discricionariedade do Ministério Público.  
+ 
+Esse tema é bastante semelhante à transação penal e à suspensão condicional do processo. 
+✔ O ANPP não é direito subjetivo do acusado. Assim, o juiz não pode, ao arrepio do MP, concedê-lo. 
+✔ O juiz não pode fazer o acordo de não persecução penal, pois ele não é o titular da ação penal.  
+✔ O acordo de não persecução penal deve, obrigatoriamente, ser feito entre o MP e o acusado. 
+ 
+Como se pronunciou a 2ª Turma do STF (HC 194.677/SP, Rel. Min. Gilmar Mendes, j. 11.5.2021), o Poder 
+Judiciário não pode impor ao Ministério Público a obrigação de ofertar acordo de não persecução penal. Não 
+cabe ao Poder Judiciário, que não detém atribuição para participar de negociações na seara investigatória, 
+impor ao MP a celebração de acordos. Não se tratando de hipótese de manifesta inadmissibilidade do ANPP, 
+a defesa pode requerer o reexame de sua negativa, nos termos do art. 28-A, §14, do CPP, não sendo legítimo, 
+em regra, que o Judiciário controle o ato de recusa, quanto ao mérito, a fim de impedir a remessa ao órgão 
+superior no MP. Isso porque a redação do art. 28-A, § 14, do CPP determina a iniciativa da defesa para requerer 
+a sua aplicação. Com base nesse entendimento, a Segunda Turma concedeu parcialmente a ordem, para 
+determinar a remessa dos autos à Câmara de Revisão do Ministério Público Federal, a fim de que seja 
+
+ 
+ 
+28 
+www.g7juridico.com.br 
+apreciado o ato que negou a oferta de ANPP. No mesmo sentido, porém em relação ao acordo de colaboração 
+premiada: STF, 2ª Turma, MS 35.693 AgR/DF, Rel. Min. Edson Fachin, j. 28.05.2019, DJe 24.07.2020. 
+No sentido de que o ANPP não constitui direito subjetivo do investigado, assim pode ser proposto pelo MP 
+conforme as peculiaridades do caso concreto, quando considerado necessário e suficiente para reprovar e 
+prevenir infrações penais: STJ, 5ª Turma, AgRg no REsp 1.948.350/RS, Rel. Min. Jesuíno Rissato – 
+Desembargador convocado do TJDFT –, j. 09.11.2021, DJe 17.11.2021; STJ, 5ª Turma, AgRg no RHC 152.756/SP, 
+Rel. Min. Reynado Soares da Fonseca, j. 14.09.2021, DJe 20.09.2021; STJ, Corte Especial, AgRg no RE nos EDcl 
+nos EDcl no AgRg no REsp 1.816.322/MG, Rel. Min. Humberto Martins, j. 13.04.2021, DJe 22.04.2021; STJ, 5ª 
+Turma, AgRg no RHC 130.587/SP, Rel. Min. Felix Fischer, j. 17.11.2020, DJe 23.11.2020. 
+ 
+Por ausência de previsão legal, o Ministério Público não é obrigado a notificar o investigado acerca da ausência 
+de proposta do ANPP, devendo a acusação, todavia, no ato do oferecimento da denúncia, e sob pena de 
+nulidade absoluta, expor, fundamentadamente, os motivos pelos quais optou pela não propositura do acordo. 
+Consequentemente, o acusado será cientificado da recusa quanto à propositura do ANPP tão somente depois 
+de ulterior recebimento da denúncia e citação, oportunidade em que poderá requerer a remessa dos autos à 
+instância de revisão ministerial, nos termos do art. 28-A, §14, do CPP. No sentido de que, por constituir um 
+poder-dever do Ministério Público, o não oferecimento tempestivo do acordo de não persecução penal 
+desacompanhado de motivação idônea constitui nulidade absoluta: STJ, 6a Turma, AgRg no HC 762.049/PR, 
+Rel. Min. Laurita Vaz, j. 07.03.2023, DJe 17.03.2023. 
+ 
+Natureza jurídica: negócio jurídico extrajudicial 
+ 
+15.3. Previsão normativa.  
+ 
+CPP (Pacote Anticrime) 
+Art. 28-A. Não sendo caso de arquivamento e tendo o investigado confessado formal e circunstancialmente a 
+prática de infração penal sem violência ou grave ameaça e com pena mínima inferior a 4 (quatro) anos, o 
+Ministério Público poderá propor acordo de não persecução penal, desde que necessário e suficiente para 
+reprovação e prevenção do crime, mediante as seguintes condições ajustadas cumulativa e alternativamente: 
+I - reparar o dano ou restituir a coisa à vítima, exceto na impossibilidade de fazê-lo; 
+II - renunciar voluntariamente a bens e direitos indicados pelo Ministério Público como instrumentos, produto 
+ou proveito do crime; 
+
+ 
+ 
+29 
+www.g7juridico.com.br 
+III - prestar serviço à comunidade ou a entidades públicas por período correspondente à pena mínima 
+cominada ao delito diminuída de um a dois terços, em local a ser indicado pelo juízo da execução, na forma 
+do art. 46 do Decreto-Lei n. 2.848, de 7 de dezembro de 1940 (Código Penal);  
+IV - pagar prestação pecuniária, a ser estipulada nos termos do art. 45 do Decreto-Lei n. 2.848, de 7 de 
+dezembro de 1940 (Código Penal), a entidade pública ou de interesse social, a ser indicada pelo juízo da 
+execução, que tenha, preferencialmente, como função proteger bens jurídicos iguais ou semelhantes aos 
+aparentemente lesados pelo delito; ou 
+V - cumprir, por prazo determinado, outra condição indicada pelo Ministério Público, desde que proporcional 
+e compatível com a infração penal imputada. 
+ 
+15.4. Direito intertemporal.  
+ 
+STF, Pleno, HC 185.913/DF, Rel. Min. Gilmar Mendes, j. 18.09.2024)   
+1. Compete ao membro do Ministério Público oficiante, motivadamente e no exercício do seu poder-dever, 
+avaliar o preenchimento dos requisitos para negociação e celebração do ANPP, sem prejuízo do regular 
+exercício dos controles jurisdicional e interno;  
+2. É cabível a celebração de Acordo de Não Persecução Penal em casos de processos em andamento quando 
+da entrada em vigência da Lei nº 13.964, de 2019, mesmo se ausente confissão do réu até aquele momento, 
+desde que o pedido tenha sido feito antes do trânsito em julgado;  
+3. Nos processos penais em andamento na data da proclamação do resultado deste julgamento, nos quais, 
+em tese, seja cabível a negociação de ANPP, se este ainda não foi oferecido ou não houve motivação para o 
+seu não oferecimento, o Ministério Público, agindo de ofício, a pedido da defesa ou mediante provocação do 
+magistrado da causa, deverá, na primeira oportunidade em que falar nos autos, após a publicação da ata deste 
+julgamento, manifestar-se motivadamente acerca do cabimento ou não do acordo; 
+4. Nas investigações ou ações penais iniciadas a partir da proclamação do resultado deste julgamento, a 
+proposição de ANPP pelo Ministério Público, ou a motivação para o seu não oferecimento, devem ser 
+apresentadas antes do recebimento da denúncia, ressalvada a possibilida de de propositura, pelo órgão 
+ministerial, no curso da ação penal, se for o caso. 
+ 
+Tese de Recurso Especial Repetitivo fixada no Tema n. 1.098:  
+1. O Acordo de não persecução penal constitui um negócio jurídico processual penal instituído por norma que 
+possui natureza processual, no que diz respeito à possibilidade de composição entre as partes com o fim de 
+
+ 
+ 
+30 
+www.g7juridico.com.br 
+evitar a instauração da ação penal, e, de outro lado, natureza material em razão da previsão de extinção da 
+punibilidade de quem cumpre os deveres estabelecidos no acordo (art. 28-A, §13, do CPP);  
+2. Diante da natureza híbrida da norma, a ela deve se aplicar o princípio da retroatividade da norma penal 
+benéfica (art. 5º, XL, da CF), pelo que é cabível a celebração de acordo de não persecução penal em casos de 
+processos em andamento quando da entrada em vigor da Lei n. 13.964/2019, mesmo se ausente confissão do 
+réu até aquele momento, desde que o pedido tenha sido feito antes do trânsito em julgado da condenação;  
+3. Nos processos penais em andamento em 18/09/2024 (data do julgamento do HC 185.913/ DF pelo Plenário 
+do Supremo Tribunal Federal), nos quais seria cabível em tese o ANPP, mas ele não chegou a ser oferecido 
+pelo Ministério Público ou não houve justificativa idônea par o seu não oferecimento, o Ministério Público, 
+agindo de ofício, a pedido da defesa ou mediante provocação do magistrado da causa, deverá, na primeira 
+oportunidade em que falar nos autos, manifestar-se motivadamente acerca do cabimento ou não do acordo 
+no caso concreto;  
+4. Nas investigações ou ações penais iniciadas a partir de 18/09/2024, será admissível a celebração de ANPP 
+antes do recebimento da denúncia, ressalvada a possibilidade de propositura do acordo, no curso da ação 
+penal, se for o caso. Paradigma: STJ, 3ª Seção, Resp 1.890.344/RS, Resp 1.890.343/SC, Rel. Min. Reinaldo 
+Soares da Fonseca, j. 23.10.2024, DJe 28.10.2024. 
+ 
+15.5. Requisitos para a celebração do acordo 
+O art. 28-A traz os requisitos para a celebração do acordo e traz as respectivas vedações. 
+ 
+Requisitos: 
+1º) Infração penal sem violência ou grave ameaça e com pena mínima inferior a 4 anos. 
+2º) Não ser caso de arquivamento (art. 28-A, caput, CPP) – Só é possível fazer o acordo quando for viável o 
+oferecimento da denúncia. 
+3º) O acordo deve ser necessário e suficiente para a reprovação e prevenção do crime (requisito subjetivo). 
+ 
+O art. 28-A, §2º do CPP veda a celebração do ANPP em alguns casos: 
+ 
+Art. 28-A. (...) 
+§2º O disposto no caput deste artigo não se aplica nas seguintes hipóteses: 
+I - se for cabível transação penal de competência dos Juizados Especiais Criminais, nos termos da lei; 
+
+ 
+ 
+31 
+www.g7juridico.com.br 
+II - se o investigado for reincidente ou se houver elementos probatórios que indiquem conduta criminal 
+habitual, reiterada ou profissional, exceto se insignificantes as infrações penais pretéritas; 
+III - ter sido o agente beneficiado nos 5 (cinco) anos anteriores ao cometimento da infração, em acordo de não 
+persecução penal, transação penal ou suspensão condicional do processo; e 
+IV - nos crimes praticados no âmbito de violência doméstica ou familiar, ou praticados contra a mulher por 
+razões da condição de sexo feminino, em favor do agressor. 
+ 
+15.6. Condições a serem impostas ao investigado 
+A lei exige que haja a confissão do indivíduo, para ser possível a celebração do ANPP. 
+ 
+Teses de Recurso Especial Repetitivo fixadas no tema n. 1.303:  
+A confissão pelo investigado na fase de inquérito policial não constitui exigência do art. 28-A do Código de 
+Processo Penal para o cabimento de Acordo de Não Persecução Penal (ANPP), sendo inválida a negativa de 
+formulação da respectiva proposta baseada em sua ausência;  
+A formalização da confissão para fins do ANPP pode se dar no momento da assinatura do acordo, perante o 
+próprio órgão ministerial, após a ciência, avaliação e aceitação da proposta pelo beneficiado, devidamente 
+assistido por defesa técnica, dado o caráter negocial do instituto”. Paradigma: STJ, 3ª Seção, REsp 
+2.161.548/BA, Rel. Min. Otávio de Almeida Toledo – Desembargador convocado do TJSP –, j. 12.03.2025, Tema 
+n. 1.303. 
+ 
+15.7. Controle jurisdicional 
+Necessariamente, deve haver homologação judicial do acordo. 
+ 
+Art. 28-A. (...) 
+§3º O acordo de não persecução penal será formalizado por escrito e será firmado pelo membro do Ministério 
+Público, pelo investigado e por seu defensor. 
+§4º Para a homologação do acordo de não persecução penal, será realizada audiência na qual o juiz deverá 
+verificar a sua voluntariedade, por meio da oitiva do investigado na presença do seu defensor, e sua legalidade. 
+§5º Se o juiz considerar inadequadas, insuficientes ou abusivas as condições dispostas no acordo de não 
+persecução penal, devolverá os autos ao Ministério Público para que seja reformulada a proposta de acordo, 
+com concordância do investigado e seu defensor. 
+
+ 
+ 
+32 
+www.g7juridico.com.br 
+§6º Homologado judicialmente o acordo de não persecução penal, o juiz devolverá os autos ao Ministério 
+Público para que inicie sua execução perante o juízo de execução penal. 
+§7º O juiz poderá recusar homologação à proposta que não atender aos requisitos legais ou quando não for 
+realizada a adequação a que se refere o § 5º deste artigo. 
+§8º Recusada a homologação, o juiz devolverá os autos ao Ministério Público para a análise da necessidade 
+de complementação das investigações ou o oferecimento da denúncia. 
+ 
+- Quanto à competência para a execução do acordo de não persecução penal, especial atenção deve ser 
+dispensada ao art. 28-A, §6º, do CPP, incluído pela Lei n. 13.964/19: “Homologado judicialmente o acordo de 
+não persecução penal, o juiz devolverá os autos ao Ministério Público para que inicie sua execução perante o 
+juízo de execução penal”. Ao determinar que o acordo de não persecução penal será executado no juízo da 
+execução penal, o dispositivo em questão estabeleceu, implicitamente, que o cumprimento das condições 
+impostas no referido acordo deverá observar, no que forem compatíveis, as regras pertinentes à execução das 
+penas. Segundo pacífica orientação do STJ, a competência para a execução das penas é do Juízo da 
+condenação. No caso específico de execução de penas restritivas de direitos, em se tratando de condenado 
+residente em jurisdição diversa do Juízo que o condenou, também é sedimentada a orientação de que a 
+competência para a execução permanece com o Juízo da condenação, que deprecará ao Juízo da localidade 
+em que reside o apenado tão-somente o acompanhamento e a fiscalização do cumprimento da reprimenda. 
+Sendo assim, em se tratando de cumprimento das condições impostas em acordo de não persecução penal, 
+é firme a orientação jurisprudencial no sentido de que a competência para a sua execução é do Juízo que o 
+homologou, o qual poderá deprecar a fiscalização do cumprimento do ajuste e a prática de atos processuais 
+para o domicílio do apenado. Nesse sentido: STJ, 3ª Seção, CC 192.158/MT, Rel. Min. Laurita Vaz, j. 09.11.2022, 
+DJe 18.11.2022. 
+ 
+15.7.1. (In) constitucionalidade do controle jurisdicional exercido sobre o acordo de não persecução penal.  
+CPP (Pacote Anticrime) 
+Art. 28-A. Não sendo caso de arquivamento e tendo o investigado confessado formal e circunstancialmente a 
+prática de infração penal sem violência ou grave ameaça e com pena mínima inferior a 4 (quatro) anos, o 
+Ministério Público poderá propor acordo de não persecução penal, desde que necessário e suficiente para 
+reprovação e prevenção do crime, mediante as seguintes condições ajustadas cumulativa e alternativamente: 
+(...) 
+
+ 
+ 
+33 
+www.g7juridico.com.br 
+III - prestar serviço à comunidade ou a entidades públicas por período correspondente à pena mínima 
+cominada ao delito diminuída de um a dois terços, em local a ser indicado pelo juízo da execução, na forma 
+do art. 46 do Decreto-Lei n. 2.848, de 7 de dezembro de 1940 (Código Penal);  
+IV - pagar prestação pecuniária, a ser estipulada nos termos do art. 45 do Decreto-Lei n. 2.848, de 7 de 
+dezembro de 1940 (Código Penal), a entidade pública ou de interesse social, a ser indicada pelo juízo da 
+execução, que tenha, preferencialmente, como função proteger bens jurídicos iguais ou semelhantes aos 
+aparentemente lesados pelo delito; ou 
+(...) 
+§5º Se o juiz considerar inadequadas, insuficientes ou abusivas as condições dispostas no acordo de não 
+persecução penal, devolverá os autos ao Ministério Público para que seja reformulada a proposta de acordo, 
+com concordância do investigado e seu defensor. 
+(...) 
+§7º O juiz poderá recusar homologação à proposta que não atender aos requisitos legais ou quando não for 
+realizada a adequação a que se refere o § 5º deste artigo. 
+§8º Recusada a homologação, o juiz devolverá os autos ao Ministério Público para a análise da necessidade 
+de complementação das investigações ou o oferecimento da denúncia. 
+ 
+✔ Segundo o STF, não há inconstitucionalidade sobre o controle jurisdicional que é feito no ANPP. 
+ 
+15.8. Descumprimento injustificado das obrigações assumidas pelo investigado.  
+Se houver o descumprimento injustificado do acordo, haverá o retorno ao status quo, ou seja, os autos 
+voltarão ao MP que, provavelmente, oferecerá denúncia. 
+ 
+15.9. Cumprimento integral do acordo de não persecução penal.  
+No caso de cumprimento integral do acordo, haverá a declaração da extinção da punibilidade. 
+ 
+Art. 28-A. (...) 
+§9º A vítima será intimada da homologação do acordo de não persecução penal e de seu descumprimento. 
+§10. Descumpridas quaisquer das condições estipuladas no acordo de não persecução penal, o Ministério 
+Público deverá comunicar ao juízo, para fins de sua rescisão e posterior oferecimento de denúncia. 
+
+ 
+ 
+34 
+www.g7juridico.com.br 
+§11. O descumprimento do acordo de não persecução penal pelo investigado também poderá ser utilizado 
+pelo Ministério Público como justificativa para o eventual não oferecimento de suspensão condicional do 
+processo. 
+§12. A celebração e o cumprimento do acordo de não persecução penal não constarão de certidão de 
+antecedentes criminais, exceto para os fins previstos no inciso III do § 2º deste artigo. 
+§13. Cumprido integralmente o acordo de não persecução penal, o juízo competente decretará a extinção 
+de punibilidade. 
+§14. No caso de recusa, por parte do Ministério Público, em propor o acordo de não persecução penal, o 
+investigado poderá requerer a remessa dos autos a órgão superior, na forma do art. 28 deste Código.” 
+ 
+15.10. Cabimento do ANPP na ação penal privada e legitimidade para a sua propositura. 
+ 
+CPP (Pacote Anticrime) 
+Art. 28-A. Não sendo caso de arquivamento e tendo o investigado confessado formal e circunstancialmente a 
+prática de infração penal sem violência ou grave ameaça e com pena mínima inferior a 4 (quatro) anos, o 
+Ministério Público poderá propor acordo de não persecução penal, desde que necessário e suficiente para 
+reprovação e prevenção do crime, mediante as seguintes condições ajustadas cumulativa e alternativamente: 
+I - reparar o dano ou restituir a coisa à vítima, exceto na impossibilidade de fazê-lo; 
+II - renunciar voluntariamente a bens e direitos indicados pelo Ministério Público como instrumentos, produto 
+ou proveito do crime; 
+III - prestar serviço à comunidade ou a entidades públicas por período correspondente à pena mínima 
+cominada ao delito diminuída de um a dois terços, em local a ser indicado pelo juízo da execução, na forma 
+do art. 46 do Decreto-Lei n. 2.848, de 7 de dezembro de 1940 (Código Penal);  
+IV - pagar prestação pecuniária, a ser estipulada nos termos do art. 45 do Decreto-Lei n. 2.848, de 7 de 
+dezembro de 1940 (Código Penal), a entidade pública ou de interesse social, a ser indicada pelo juízo da 
+execução, que tenha, preferencialmente, como função proteger bens jurídicos iguais ou semelhantes aos 
+aparentemente lesados pelo delito; ou 
+V - cumprir, por prazo determinado, outra condição indicada pelo Ministério Público, desde que proporcional 
+e compatível com a infração penal imputada. 
+ 
+
+ 
+ 
+35 
+www.g7juridico.com.br 
+Sempre se trabalhou com a ideia de que o ANPP somente seria cabível em crimes de ação pública. Entretanto, 
+deve ser feita uma analogia com a transação penal e a suspensão condicional do processo. Nestes casos, de 
+quem seria a legitimidade? Para o professor, essa legitimidade seria do querelante. 
+ 
+Súmula n. 189 do Ministério Público do Estado de São Paulo: “Nos casos de infração de ação penal de iniciativa 
+privada, a legitimidade para formular a proposta de acordo de não persecução penal, de suspensão 
+condicional e de transação penal é exclusiva da parte ofendida titular da pretensão acusatória e, tendo havido 
+recusa expressa ou silêncio do titular privado da ação penal quanto ao benefício, não cabe iniciativa supletiva 
+de propositura pelo Ministério Público”. 
+ 
+STJ: “É cabível acordo de não persecução penal em ação penal privada, mesmo após o recebimento da 
+denúncia, tendo o Ministério Público legitimidade supletiva para propor a medida quando houver inércia ou 
+recusa infundada do querelante”. (STJ, 5ª Turma, REsp 2.083.823/DF, Rel. Min. Joel Ilan Paciornik, j. 
+11.03.2025) 
+ 
+- Como custos legis, o Ministério Público pode e deve atuar subsidiariamente nos seguintes casos: 
+a) Recusa injustificada do querelante: quando o querelante, sem fundamentação razoável, se recusar a ofertar 
+o ANPP, ainda que estejam preenchidos os requisitos legais, o Ministério Público deve intervir para impedir 
+que a persecução penal se torne um instrumento de abuso; 
+b) Silêncio ou inércia do querelante: na hipótese de omissão do querelante diante da proposta de ANPP, o 
+Ministério Público pode supletivamente ofertá-la, garantindo que o processo penal atenda a uma finalidade 
+justa e racional; 
+c) Propostas abusivas e desproporcionais: caso o querelante imponha exigências irrazoáveis ou 
+desproporcionais para a celebração do acordo, inviabilizando sua efetivação, caberá ao Ministério Público 
+intervir para garantir que os parâmetros legais sejam respeitados. 
+ 
+Questões de concurso: 
+ 
+MP/GO 2024 (FGV) - Daniel, primário e portador de bons antecedentes, está sendo investigado por ter 
+praticado, em tese, o crime de estelionato. Preocupado com o andamento do inquérito policial, o agente 
+contrata um advogado, que lhe informa sobre as vantagens e desvantagens dos institutos despenalizadores 
+que existem na ordem jurídica pátria, em especial o acordo de não persecução penal. Sobre a hipótese 
+
+ 
+ 
+36 
+www.g7juridico.com.br 
+narrada, considerando as disposições do Código de Processo Penal e o entendimento do Superior Tribunal de 
+Justiça, assinale a afirmativa correta. 
+(A) No caso de recusa de oferecimento do acordo de não persecução penal pelo membro do Parquet, o recurso 
+dirigido às instâncias administrativas contra o parecer da instância 
+superior do Ministério Público detém efeito suspensivo capaz de sustar o andamento de ação penal. 
+(B) Após a assinatura do acordo de não persecução penal pelas partes, os autos serão encaminhados ao juiz, 
+o qual, verificada a legalidade e voluntariedade do negócio jurídico 
+processual, o homologará. 
+(C) Homologado judicialmente o acordo de não persecução penal, o juiz encaminhará os autos ao juízo da 
+execução penal, para dar início ao cumprimento das condições postas. 
+(D) A revogação do acordo de não persecução penal não exige que o investigado seja intimado para justificar 
+o descumprimento das condições impostas na avença. 
+(E) O Ministério Público deve notificar o investigado acerca da proposta do Acordo de Não Persecução Penal. 
+GABARITO: D 
+ 
+MP/SP 2023 - Assinale a alternativa correta. 
+(A) O acordo de não persecução penal, por se tratar de direito público subjetivo do investigado, pode ser 
+concedido de ofício pelo Juiz de Direito. 
+(B) A confissão qualificada, que tenha por objeto a excludente da ilicitude, não impede o acordo de não 
+persecução penal. 
+(C) A exigência de confissão para a proposta de acordo de não persecução penal é inconstitucional, por violar 
+o privilégio contra a autoincriminação. 
+(D) É defeso ao Ministério Público a proposta de acordo de não persecução penal em crime de ação penal 
+privada. 
+(E) Tratando-se de norma mista, benéfica ao investigado, o acordo de não persecução penal pode ser realizado 
+a qualquer tempo, inclusive depois de transitada em julgado a sentença penal condenatória, em sede de 
+execução penal.  
+GABARITO: D 
+ 
+TJ/DFT 2023 (CESPE/CEBRASPE) - Com base no Código de Processo Penal (CPP) e na jurisprudência dos 
+tribunais superiores, assinale a opção correta relativa ao acordo de não persecução penal (ANPP).  
+
+ 
+ 
+37 
+www.g7juridico.com.br 
+A. É incabível ANPP quando a infração é cometida com violência contra coisa, ainda que a pena mínima seja 
+inferior a quatro anos.  
+B. Caso o agente tenha realizado transação penal nos cinco anos anteriores ao cometimento da infração, ele 
+não poderá ser beneficiado por ANPP.  
+C. No caso de recusa do oferecimento do ANPP pelo MP, a vítima, por meio de seu advogado, pode propor o 
+referido acordo ao investigado.  
+D. Os tribunais superiores têm reconhecido o ANPP como um direito subjetivo do investigado.  
+E. Em se tratando de cumprimento das condições impostas em ANPP, a competência para a sua execução é 
+do juízo do atual domicílio do investigado, em qualquer hipótese.  
+GABARITO: B 
+ 
+TJ/MS 2023 (FGV) - Quanto aos institutos da transação penal, da suspensão condicional do processo e do 
+acordo de não persecução penal, é correto afirmar que: 
+(A) poderá o juiz homologar acordo de não persecução penal se for cabível a transação penal e o agente já 
+tiver sido beneficiado, nos cinco anos anteriores ao cometimento da infração, com a suspensão condicional 
+do processo; 
+(B) poderá o Ministério Público oferecer acordo de não persecução penal, em favor do agressor, nos crimes 
+praticados com violência contra a mulher por razões da condição do sexo feminino; 
+(C) poderá o Ministério Público oferecer transação penal para as infrações penais praticadas sem violência ou 
+grave ameaça, cuja pena mínima seja igual a quatro anos; 
+(D) poderá o juiz oferecer de ofício a suspensão condicional do processo ao acusado, se não o fizer o promotor 
+de justiça; 
+(E) poderá o Ministério Público utilizar como justificativa para o não oferecimento de suspensão condicional 
+do processo o descumprimento do acordo de não persecução penal. 
+GABARITO: E 
+ 
+MP/RS 2023 - Considere as seguintes afirmações: 
+I – É prerrogativa do Promotor de Justiça propor acordo de não persecução penal, mas sua recusa legitima o 
+investigado a requerer remessa dos autos ao órgão superior do Ministério Público na forma do art. 28 do 
+diploma processual penal. 
+
+ 
+ 
+38 
+www.g7juridico.com.br 
+II - No entendimento dos Tribunais Superiores, é incabível habeas corpus nas hipóteses em que houver 
+previsão de recurso ordinário ou revisão criminal, o que não impede sua concessão de ofício em caso de 
+ilegalidade manifesta. 
+III - A detração em processo distinto daquele em que decretada a prisão está condicionada tão somente a que 
+já tenha havido absolvição definitiva em relação ao crime de que tratou este último. 
+IV - Segundo o Código de Organização Judiciária do Rio Grande do Sul, o prazo para interposição de Correição 
+Parcial é de 5 (cinco) dias, contados da intimação formal do interessado. 
+V - De acordo com precedentes do Superior Tribunal de Justiça, é cabível revisão criminal nos processos de 
+competência do Tribunal do Júri, desde que limitada ao juízo rescindente.  
+Quais afirmações estão corretas?  
+(A)  Apenas III.                              (B)  Apenas I e II.                       (C)  Apenas III e IV.  
+(D)  Apenas IV e V.                        (E)  I, II, III ,IV e V.  
+  
+GABARITO: B 
+ 
+TJ/PR 2023 (FGV) No que diz respeito às atividades e prerrogativas do juiz e do Ministério Público quanto aos 
+institutos despenalizadores da transação penal, da suspensão condicional do processo e do acordo de não 
+persecução penal, é correto afirmar que poderá: 
+(A) o Ministério Público utilizar como justificativa para o não oferecimento de suspensão condicional do 
+processo o descumprimento do acordo de não persecução penal; 
+(B) o juiz oferecer de ofício proposta de transação penal ao autor do fato para infração penal praticada sem 
+violência ou grave ameaça, cuja pena máxima seja igual a 2 anos; 
+(C) o Ministério Público oferecer acordo de não persecução penal, em favor do agressor, nos crimes praticados 
+com violência contra a mulher por razões da condição do sexo 
+feminino; 
+(D) o Ministério Público oferecer transação penal ao autor do fato para infração penal praticada sem violência 
+ou grave ameaça, cuja pena mínima seja igual a 4 anos; 
+(E) o juiz oferecer de ofício a suspensão condicional do processo ao acusado, se não o fizer de maneira 
+fundamentada o Ministério Público. 
+GABARITO: A 
+ 
+DPE-SP 2023 (FCC) - De acordo com a jurisprudência do STJ, o acordo de não persecução penal: 
+
+ 
+ 
+39 
+www.g7juridico.com.br 
+(A) exige confissão formal e circunstanciada do fato criminoso pelo acusado, sendo que a pretensão do 
+afastamento desse requisito é compatível com a via do habeas corpus.  
+(B)  deve ser executado perante o juízo que o homologou, o qual poderá deprecar a fiscalização do 
+cumprimento do ajuste e a prática de atos processuais para o atual domicílio do acusado.  
+(C)  se aplica a fatos ocorridos antes da vigência da Lei federal no 13.964/2019, desde que seja proposto pelo 
+Ministério Públi- co antes de eventual sentença condenatória.  
+(D)  pode ser oferecido ou recusado pelo Ministério Público, porém, em caso de recusa, o Parquet tem o dever 
+de intimar o acusado para que possa recorrer da decisão.  
+(E)  é cabível ao réu tecnicamente primário, sendo que sua recusa pelo Ministério Público em razão da 
+existência de registros policiais e infracionais configura fundamentação inidônea.  
+GABARITO: B 
+ 
+TRF 4ª Região 2022 – Dadas as assertivas abaixo, assinale a alternativa correta. 
+I – A autoridade policial tem legitimidade para celebrar autonomamente acordo de colaboração premiada. No 
+entanto, considerada a estrutura acusatória dada ao processo penal, a anuência do Ministério Público deve 
+ser posta como condição de eficácia do acordo de colaboração premiada celebrado pela autoridade policial, 
+conforme entendimento do STF. 
+II – Embora o acordo de não persecução penal, constituindo um negócio jurídico bilateral, não seja direito 
+subjetivo para o investigado, este tem o direito subjetivo a uma manifestação fundamentada, positiva ou 
+negativa, do Ministério Público. 
+III – As práticas e os enfoques restaurativos somente podem ocorrer nos momentos em que sejam legalmente 
+previstas alternativas penais consensuais, como no acordo de não persecução penal, na transação penal e na 
+suspensão condicional do processo. 
+a. Estão corretas apenas as assertivas I e II. 
+b. Estão corretas apenas as assertivas I e III. 
+c. Estão corretas apenas as assertivas II e III. 
+d. Estão corretas todas as assertivas. 
+e. Nenhuma das assertivas está correta. 
+GABARITO: A 
+ 
+30º Concurso Procurador da República (2022). Assinale a alternativa correta: 
+
+ 
+ 
+40 
+www.g7juridico.com.br 
+a. O juiz não pode recusar a homologação do acordo se a confissão formal e circunstanciada lhe parecer 
+inconsistente ou inverossímil, se entender que o fato não constitui crime ou incide o princípio da 
+insignificância. Ou, no caso de concurso material de crimes, o juiz considerar que a soma das penas excede o 
+previsto em lei para o acordo; 
+b. É cabível o acordo somente nos crimes praticados sem violência ou grave ameaça à pessoa cuja pena mínima 
+seja igual ou inferior a 4 anos, desde que haja confissão formal e circunstanciada, além da voluntariedade do 
+acordo e não incidam excludentes de ilicitude ou causas de extinção de punibilidade; 
+c. É incabível o acordo nos crimes praticados sem violência ou grave ameaça à pessoa se o investigado for 
+reincidente ou se houver elementos probatórios que indiquem conduta criminal habitual, reiterada ou 
+profissional, exceto se insignificantes as infrações penais pretéritas; 
+d. É incabível o acordo nos crimes praticados sem violência ou grave ameaça à pessoa que admita transação 
+penal, suspensão condicional do processo ou outro tipo de de acordo penal. Ou ter sido o agente beneficiado 
+nos 5 anos anteriores ao cometimento da infração, em acordo de não persecução penal, transação penal ou 
+suspensão condicional do processo. 
+Gabarito: C 
+ 

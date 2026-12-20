@@ -1,0 +1,963 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+INTENSIVO I 
+FERNANDO GAJARDONI 
+DIREITO PROCESSUAL CIVIL 
+AULA 13 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Tema 1: Procedimento comum: petição inicial II 
+ 
+Bloco 1 
+3. Admissibilidade da inicial 
+ 
+3. 1. Admissão (240, § 1º, CPC e 202, I, CC: interrupção prescrição) 
+A petição inicial, após ser protocolizada, é encaminhada ao juízo e este analisará se ela tem condições de 
+seguir adiante. Se tudo estiver dentro do esperado, o juiz determinará a admissão da peça inicial e haverá a 
+citação do requerido. Entretanto, nem sempre a petição inicial preenche os requisitos necessários.  
+ 
+Obs.: a determinação do cite-se interrompe a prescrição. 
+ 
+CPC, art. 240. A citação válida, ainda quando ordenada por juízo incompetente, induz litispendência, torna 
+litigiosa a coisa e constitui em mora o devedor, ressalvado o disposto nos arts. 397 e 398 da Lei nº 10.406, de 
+10 de janeiro de 2002 (Código Civil) . 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+§ 1º A interrupção da prescrição, operada pelo despacho que ordena a citação, ainda que proferido por juízo 
+incompetente, retroagirá à data de propositura da ação. 
+ 
+3. 2. Emenda (321, 139, IX e 6º, CPC) 
+Se o juiz verificar que a petição inicial tem vícios sanáveis, o juiz indicará o vício existente (princípio da 
+cooperação) e concederá o prazo de 15 dias para que a parte o corrija. 
+Exemplo: se o juiz verifica que o valor da causa está errado, ele concede o prazo de 15 dias para a parte corrigi-
+lo.  
+ 
+Observações: 
+1ª) O art. 321, CPC, diz que o juiz deve indicar claramente o que deve ser corrigido, à luz do art. 6º do CPC. 
+CPC, art. 6º: “Todos os sujeitos do processo devem cooperar entre si para que se obtenha, em tempo razoável, 
+decisão de mérito justa e efetiva.” 
+ 
+2ª) A emenda é um direito da parte e um dever do juiz. Assim, se o vício da inicial for sanável, é direito da 
+parte ter a oportunidade para corrigi-la. 
+ 
+CPC, art. 321: “O juiz, ao verificar que a petição inicial não preenche os requisitos dos arts. 319 e 320 ou que 
+apresenta defeitos e irregularidades capazes de dificultar o julgamento de mérito, determinará que o autor, 
+no prazo de 15 (quinze) dias, a emende ou a complete, indicando com precisão o que deve ser corrigido ou 
+completado. 
+Parágrafo único.  Se o autor não cumprir a diligência, o juiz indeferirá a petição inicial.” 
+ 
+3.3. Indeferimento (sem honorários) 
+Se o juiz verificar que a petição inicial não é corrigível, ou se, sendo corrigível, não houver a correção pela 
+parte, o juiz indeferirá a inicial e isso será feito por meio de sentença (sendo cabível o recurso de apelação). 
+✓ Como, em caso de indeferimento, não há constituição de advogado da parte contrária, não haverá a 
+fixação de honorários advocatícios. 
+ 
+O indeferimento da inicial pode ser feito de dois modos: sem análise do mérito e com análise do mérito. 
+ 
+As quatro hipóteses de indeferimento da inicial estão listadas nos incisos do art. 330, CPC. 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+CPC, art. 330. A petição inicial será indeferida quando: 
+I - for inepta; 
+II - a parte for manifestamente ilegítima; 
+III - o autor carecer de interesse processual; 
+IV - não atendidas as prescrições dos arts. 106 e 321 . 
+§ 1º Considera-se inepta a petição inicial quando: 
+I - lhe faltar pedido ou causa de pedir; 
+II - o pedido for indeterminado, ressalvadas as hipóteses legais em que se permite o pedido genérico; 
+III - da narração dos fatos não decorrer logicamente a conclusão; 
+IV - contiver pedidos incompatíveis entre si. 
+§ 2º Nas ações que tenham por objeto a revisão de obrigação decorrente de empréstimo, de financiamento 
+ou de alienação de bens, o autor terá de, sob pena de inépcia, discriminar na petição inicial, dentre as 
+obrigações contratuais, aquelas que pretende controverter, além de quantificar o valor incontroverso do 
+débito. 
+§ 3º Na hipótese do § 2º, o valor incontroverso deverá continuar a ser pago no tempo e modo contratados. 
+ 
+a) Sem análise do mérito (330 e 485, I, CPC) (SEM COISA JULGADA MATERIAL) 
+Neste caso, o juiz obsta o prosseguimento da ação sem sequer investigar a existência (ou não) do direito. 
+Neste caso, o indeferimento não faz coisa julgada material e, portanto, nos termos do art. 486 do CPC, é 
+possível a repropositura da ação, desde que sanado o vício. 
+ 
+CPC, art. 485, I:  “O juiz não resolverá o mérito quando: 
+I - indeferir a petição inicial;(...)” 
+ 
+b) Com análise do mérito (julgamento liminar de improcedência do pedido): (332, CPC e 17, § 8º, da Lei 
+8.429/92) (COM COISA JULGADA MATERIAL) (ROL TAXATIVO DO 332?) 
+Trata-se do julgamento liminar de improcedência do pedido.  
+✓ Existem determinadas situações em que o sistema autoriza o juiz a, logo na inicial, indeferir o pedido. 
+Neste caso, o réu não é nem citado. 
+ 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+O julgamento liminar de improcedência do pedido está previsto no art. 332, CPC, e no art. 17, §6º-B da Lei 
+8.429/92. Há seis hipóteses em que esse procedimento é permitido (5 constam no CPC e 1 na lei de 
+improbidade administrativa). 
+ 
+O art. 332 do CPC tem cinco hipóteses de julgamento liminar de improcedência do pedido: 
+ 
+CPC, art. 332: “Nas causas que dispensem a fase instrutória, o juiz, independentemente da citação do réu, 
+julgará liminarmente improcedente o pedido que contrariar: 
+I - enunciado de súmula do Supremo Tribunal Federal ou do Superior Tribunal de Justiça; 
+II - acórdão proferido pelo Supremo Tribunal Federal ou pelo Superior Tribunal de Justiça em julgamento de 
+recursos repetitivos; 
+III - entendimento firmado em incidente de resolução de demandas repetitivas ou de assunção de 
+competência; 
+IV - enunciado de súmula de tribunal de justiça sobre direito local. 
+§ 1o O juiz também poderá julgar liminarmente improcedente o pedido se verificar, desde logo, a ocorrência 
+de decadência ou de prescrição. 
+§ 2o Não interposta a apelação, o réu será intimado do trânsito em julgado da sentença, nos termos do art. 
+241. 
+§ 3o Interposta a apelação, o juiz poderá retratar-se em 5 (cinco) dias. 
+§ 4o Se houver retratação, o juiz determinará o prosseguimento do processo, com a citação do réu, e, se não 
+houver retratação, determinará a citação do réu para apresentar contrarrazões, no prazo de 15 (quinze) dias.” 
+ 
+Observações: 
+1ª) Art. 332, I, CPC: se o pedido contrariar enunciado de súmula do Supremo Tribunal Federal ou do Superior 
+Tribunal de Justiça, haverá julgamento liminar de indeferimento do pedido. 
+2ª) Art. 332, II, CPC: se o pedido do autor já tiver sido apreciado no rito dos recursos repetitivos, haverá 
+julgamento liminar de indeferimento do pedido.  
+3ª) Art. 332, III, CPC: se o pedido contrariar entendimento firmado em incidente de resolução de demandas 
+repetitivas (IRDR) ou em incidência de assunção de competência (IAC), também haverá julgamento liminar de 
+indeferimento do pedido. 
+4ª) Art. 332, IV, CPC: se o pedido contrariar enunciado de súmula de tribunal de justiça sobre direito local, 
+haverá o julgamento liminar de indeferimento do pedido. 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+✓ Obs.: A última palavra em questão de direito local é do TJ, pois este é o órgão de cúpula do Poder 
+Judiciário estadual. 
+5ª) Art. 332, §1º, CPC: Além dessas quatro hipóteses, também é possível haver o julgamento liminar de 
+indeferimento do pedido quando o juiz verificar, desde logo, a ocorrência da decadência ou da prescrição.  
+ 
+Há uma sexta hipótese, contida na Lei 8.429/92, a qual afirma que o juiz, ao receber a petição inicial, 
+verificando que o fato narrado, manifestamente, não se refere a uma improbidade administrativa, pode 
+indeferi-la. 
+ 
+Lei 8.429/92, art. 17, §6º-B: “A petição inicial será rejeitada nos casos do art. 330 da Lei nº 13.105, de 16 de 
+março de 2015 (Código de Processo Civil), bem como quando não preenchidos os requisitos a que se referem 
+os incisos I e II do § 6º deste artigo, ou ainda quando manifestamente inexistente o ato de improbidade 
+imputado.         (Incluído pela Lei nº 14.230, de 2021)” 
+ 
+Outras observações: 
+1ª) Como há coisa julgada material, a decisão gera a indiscutibilidade e a imutabilidade da coisa julgada. 
+ 
+2ª) Existe uma divergência sobre o fato de o rol do art. 332 ser ou não ser taxativo. O professor entende que 
+o rol do art. 332 deve ser alvo de interpretação extensiva. 
+ 
+Exemplo: as ações de controle de constitucionalidade não constam no rol do art. 332 do CPC, mas constam no 
+art. 927 (que é mais amplo). 
+ 
+3.4. Aplicação do art. 10 CPC às hipóteses de indeferimento da inicial com análise do mérito (487, parágrafo, 
+e 927, § 1º, CPC), salvo art. 332, § 1º, CPC (prescrição/decadência) 
+O art. 10 do CPC é aquele que visa a evitar a chamada “decisão surpresa”. 
+ 
+CPC, art. 10: “O juiz não pode decidir, em grau algum de jurisdição, com base em fundamento a respeito do 
+qual não se tenha dado às partes oportunidade de se manifestar, ainda que se trate de matéria sobre a qual 
+deva decidir de ofício.” 
+ 
+Em todas as hipóteses de indeferimento da inicial, o juiz deve, antes, dialogar com a parte. 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+✓ Assim sendo, regra geral, é necessário aplicar o art. 10 do CPC nos casos de indeferimento liminar do 
+pedido. 
+ 
+Exceção: Na hipótese do art. 487, §único, CPC (prescrição e decadência), não é necessário aplicar o art. 10, 
+CPC. 
+ 
+CPC, art. 487, § único: “Ressalvada a hipótese do § 1o do art. 332, a prescrição e a decadência não serão 
+reconhecidas sem que antes seja dada às partes oportunidade de manifestar-se.” 
+ 
+✓ Assim sendo, se o juiz detectar a prescrição ou a decadência na petição inicial, não é necessário aplicar 
+o art. 10, CPC. 
+ 
+3.5. Recurso do indeferimento (331 e 332, § 2º a 4º, CPC) (retratação – efeito regressivo do recurso) 
+(honorários se mantida a decisão) 
+Das decisões que indeferem a petição inicial (com ou sem mérito), há sentença. Neste caso, o recurso cabível 
+é a apelação. 
+ 
+Considerações: 
+1ª) Tanto no caso de apelação relativa ao indeferimento com mérito da petição inicial quanto na apelação 
+referente ao indeferimento sem mérito, o réu será citado para oferecer contrarrazões de apelação. 
+ 
+2ª) A apelação, nas hipóteses do art. 330 e art. 332 do CPC, são dotadas de juízo de retratação.  
+✓ A parte que não concordar com o indeferimento liminar pode apresentar o recurso de apelação. Nesse 
+caso, há a possibilidade do juízo de retratação. 
+✓ Atenção: se houver retratação, o juiz determinará o prosseguimento do processo. 
+✓ Caso o juiz não reconsidere, o réu será citado para apresentar contrarrazões (e não para contestar). 
+ 
+3ª) Se o Tribunal julgar o recurso e mantiver a sentença de indeferimento, haverá a fixação de honorários 
+advocatícios ao advogado do réu. 
+ 
+Tema 2: Audiência de conciliação ou de mediação  
+ 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+1. Ato inaugural dos processos de rito comum (art. 334 CPC) (ritos especiais?) 
+O professor explica que, diferentemente do regime revogado, hoje, o réu não é mais citado para contestar a 
+ação, mas sim para o ato inaugural dos processos de rito comum (art. 318 e seguintes do CPC), em que um 
+conciliador ou mediador tentará fazer com que as partes se conciliem.  
+ 
+✓ Atenção: o art. 334 do CPC é dispositivo do procedimento comum e, portanto, essa audiência só é 
+realizada no rito comum. No rito especial, só haverá essa audiência se houver previsão legal específica 
+(exemplo: audiência de mediação do art. 695, CPC – Direito de Família).  
+Exemplo: o processo de consignação em pagamento (art. 539 do CPC) e a ação de exigir contas não 
+possuem audiência de conciliação 
+ 
+CPC, art. 334: “Se a petição inicial preencher os requisitos essenciais e não for o caso de improcedência liminar 
+do pedido, o juiz designará audiência de conciliação ou de mediação com antecedência mínima de 30 (trinta) 
+dias, devendo ser citado o réu com pelo menos 20 (vinte) dias de antecedência. 
+§ 1o O conciliador ou mediador, onde houver, atuará necessariamente na audiência de conciliação ou de 
+mediação, observando o disposto neste Código, bem como as disposições da lei de organização judiciária. 
+§ 2o Poderá haver mais de uma sessão destinada à conciliação e à mediação, não podendo exceder a 2 (dois) 
+meses da data de realização da primeira sessão, desde que necessárias à composição das partes. 
+§ 3o A intimação do autor para a audiência será feita na pessoa de seu advogado. 
+§ 4o A audiência não será realizada: 
+I - se ambas as partes manifestarem, expressamente, desinteresse na composição consensual; 
+II - quando não se admitir a autocomposição. 
+§ 5o O autor deverá indicar, na petição inicial, seu desinteresse na autocomposição, e o réu deverá fazê-lo, por 
+petição, apresentada com 10 (dez) dias de antecedência, contados da data da audiência. 
+§ 6o Havendo litisconsórcio, o desinteresse na realização da audiência deve ser manifestado por todos os 
+litisconsortes. 
+§ 7o A audiência de conciliação ou de mediação pode realizar-se por meio eletrônico, nos termos da lei. 
+§ 8o O não comparecimento injustificado do autor ou do réu à audiência de conciliação é considerado ato 
+atentatório à dignidade da justiça e será sancionado com multa de até dois por cento da vantagem econômica 
+pretendida ou do valor da causa, revertida em favor da União ou do Estado. 
+§ 9o As partes devem estar acompanhadas por seus advogados ou defensores públicos. 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+§ 10.  A parte poderá constituir representante, por meio de procuração específica, com poderes para negociar 
+e transigir. 
+§ 11.  A autocomposição obtida será reduzida a termo e homologada por sentença. 
+§ 12.  A pauta das audiências de conciliação ou de mediação será organizada de modo a respeitar o intervalo 
+mínimo de 20 (vinte) minutos entre o início de uma e o início da seguinte.” 
+ 
+ 
+2. Mediação e conciliação: diferenças (art. 166, §§ 2º e 3º, CPC) 
+O CPC traz um capítulo inteiro sobre os conciliadores e mediadores (CPC, arts. 165 a 175). É necessário que o 
+aluno leia esses dispositivos. 
+ 
+✓ O professor destaca que a conciliação e a mediação trabalham tendo como base um terceiro 
+facilitador do diálogo. 
+• 
+Na mediação, a atividade desempenhada pelo profissional é muito mais passiva, pois o 
+mediador não participa da solução que será encontrada pela parte. Em vista da natureza do 
+litígio, é importante que as próprias partes, por si próprias, cheguem à solução do problema. 
+• 
+Na conciliação, o conciliador também é um facilitador do diálogo, mas ele participa do 
+processo, fazendo sugestões. 
+✓ A mediação é utilizada para conflitos em que as partes, posteriormente, continuarão a se relacionar, 
+após a solução do processo (exemplo: direito de família e direito de vizinhança). São as relações 
+perenes. 
+✓ A conciliação, por outro lado, é para conflitos efêmeros (exemplo: ação de cobrança entre 
+desconhecidos). 
+ 
+Cada Tribunal recruta o mediador e o conciliador de maneiras distintas, mas devem ser seguidas as diretrizes 
+do CNJ. 
+✓ É possível haver concurso público para os cargos de conciliador e mediador (servidor público), pode 
+haver seleção/credenciamento junto ao Tribunal (a remuneração é feita conforme os atos praticados) 
+ou eles podem ser voluntários (mais frequente). 
+ 
+3. Conciliadores e mediadores (165/175 e 334, §§ 1º e 2º) 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+O CPC, no art. 334, §§1º e 2º, cita que essa audiência, sendo possível, será realizada preferencialmente por 
+mediadores e conciliadores. 
+ 
+Bloco 2 
+4. Casos de não realização (334, § 4º) 
+Pelo que consta no CPC, há dois casos em que não será realizada a designação da audiência de conciliação e 
+mediação: 
+ 
+a) direitos que não admitem autocomposição (Fazenda Pública?) 
+Se a parte não pode fazer acordo, não há finalidade para a realização dessa audiência. 
+ 
+Atenção: A Fazenda Pública só pode fazer acordo se houver lei (do respectivo ente federativo) autorizando 
+que ela assim o faça. 
+ 
+b) quando ambas as partes manifestarem expresso desinteresse (manifestação de desinteresse - 334, § 5º) 
+(litisconsórcio - 334, § 6º e 335, § 1º, CPC) 
+É necessário que autor e réu, expressamente, manifestem o desinteresse pela audiência. Trata-se de negócio 
+jurídico processual (art. 190 do CPC). 
+Se o autor manifesta o desinteresse na petição inicial, o juiz marca a audiência e, até 10 dias antes de sua 
+realização, o réu pode peticionar manifestando o desinteresse. Nesse caso, o juiz desmarca a audiência e o 
+prazo para a contestação começa a correr do peticionamento do réu. 
+ 
+CPC, art. 334, §§4º a 6º: 
+“§ 4o A audiência não será realizada: 
+I - se ambas as partes manifestarem, expressamente, desinteresse na composição consensual; 
+II - quando não se admitir a autocomposição. 
+§ 5o O autor deverá indicar, na petição inicial, seu desinteresse na autocomposição, e o réu deverá fazê-lo, por 
+petição, apresentada com 10 (dez) dias de antecedência, contados da data da audiência. 
+§ 6o Havendo litisconsórcio, o desinteresse na realização da audiência deve ser manifestado por todos os 
+litisconsortes.” 
+ 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+CPC, art. 335, §1º: “No caso de litisconsórcio passivo, ocorrendo a hipótese do art. 334, § 6º , o termo inicial 
+previsto no inciso II será, para cada um dos réus, a data de apresentação de seu respectivo pedido de 
+cancelamento da audiência.” 
+ 
+Observação: a omissão sobre a realização ou não da audiência leva à realização do ato. 
+✓ No caso de litisconsórcio, o desinteresse na realização da audiência deve ser manifestado por todos 
+os litisconsortes. Somente se todos os litisconsortes passivos se recusarem e o autor também se 
+recusar é que não haverá a audiência. 
+ 
+c) Outras hipóteses de dispensa? (um só das partes? (enunciado 61 da ENFAM)) (juiz? - enunciado 35 
+ENFAM)  
+Questão: É possível haver a dispensa judicial da audiência de conciliação/mediação? As partes, fora das 
+hipóteses previstas em lei, podem realizar uma dispensa unilateral do ato? 
+➢ Há autores que afirmam que a audiência de conciliação não se realiza tão somente se uma das partes 
+não concordar com ela. Obs.: Esse entendimento desconsidera o disposto no art. 334, §4º, I do CPC 
+que cita a necessidade de “ambas as partes manifestarem, expressamente, desinteresse na 
+composição consensual”. 
+➢ Ver Tema 1271 – STJ. 
+ 
+Enunciado 61, Enfam: “Somente a recusa expressa de ambas as partes impedirá a realização da audiência de 
+conciliação ou mediação prevista no art. 334 do CPC/2015, não sendo a manifestação de desinteresse 
+externada por uma das partes justificativa para afastar a multa de que trata o art. 334, § 8º” 
+ 
+Enunciado 35, ENFAM: “Além das situações em que a flexibilização do procedimento é autorizada pelo art. 
+139, VI, do CPC/2015, pode o juiz, de ofício, preservada a previsibilidade do rito, adaptá-lo às especificidades 
+da causa, observadas as garantias fundamentais do processo.” 
+ 
+5. Consequências do não comparecimento pessoal/representante (334, § 8º) (RESP n. 1769949/SP e REsp 
+1824214/DF). Presença de advogado (art. 334, § 9º, CPC e ADI 6324) 
+De acordo com o art. 334, §8º, CPC, se as partes não comparecerem, haverá a aplicação de multa por ato 
+atentatório à dignidade de justiça. 
+ 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+CPC, art. 334, §8º e §9º: 
+“§ 8o O não comparecimento injustificado do autor ou do réu à audiência de conciliação é considerado ato 
+atentatório à dignidade da justiça e será sancionado com multa de até dois por cento da vantagem econômica 
+pretendida ou do valor da causa, revertida em favor da União ou do Estado. 
+§ 9º As partes devem estar acompanhadas por seus advogados ou defensores públicos.” 
+ 
+O STF decidiu, na ADI 6324, que o advogado não é obrigatório nos procedimentos extrajudiciais e 
+preparatórios das ações judiciais. 
+ 
+6. Audiência e prazo de contestação (334, § 6º e 335, § 1º, I e II, CPC) 
+ 
+ 
+5. Intervalo entre as audiências (334, § 12) 
+É proibido marcar todas as audiências de conciliação e mediação para o mesmo horário. 
+ 
+CPC, art. 334, §12: “A pauta das audiências de conciliação ou de mediação será organizada de modo a respeitar 
+o intervalo mínimo de 20 (vinte) minutos entre o início de uma e o início da seguinte.” 
+ 
+✓ Esse dispositivo somente é válido para as audiências de conciliação ou de mediação. 
+ 
+6. Litisconsórcio, audiência e prazo de contestação (334, § 6º e 335, § 1º) 
+Quando há audiência de conciliação, pode haver acordo (o juiz homologa e acaba o processo) ou não há acordo 
+e, não havendo nova tentativa de conciliação, o prazo de contestação é contado da audiência. 
+ 
+7. Audiência e alegação de incompetência (340, §§ 3º e 4º CPC): problemas 
+A incompetência, de acordo com o art. 337 do CPC, deve ser alegada em preliminares de contestação.  
+Entretanto, algumas vezes, a parte entra com a ação no local errado. Nesta situação, o juiz não pode 
+pronunciar de ofício essa incompetência. Assim sendo, de modo que o réu, em caso de incompetência relativa, 
+não precise se deslocar desnecessariamente, a contestação poderá ser protocolizada no foro de seu domicílio. 
+ 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+CPC, art. 340, §§3º e 4º: “Havendo alegação de incompetência relativa ou absoluta, a contestação poderá ser 
+protocolada no foro de domicílio do réu, fato que será imediatamente comunicado ao juiz da causa, 
+preferencialmente por meio eletrônico. 
+(...) 
+§ 3º Alegada a incompetência nos termos do caput, será suspensa a realização da audiência de conciliação ou 
+de mediação, se tiver sido designada. 
+§ 4º Definida a competência, o juízo competente designará nova data para a audiência de conciliação ou de 
+mediação.” 
+ 
+Em suma: no caso de alegação de incompetência, o réu não precisa se deslocar até o juízo onde foi marcada 
+a audiência de conciliação ou mediação. Ele protocoliza a contestação dele no juízo de seu domicílio e o juízo 
+para o qual é distribuída a contestação vai encaminhar a peça para o local onde foi ajuizada a ação. O juízo do 
+local de propositura da ação analisará e decidirá se é ou não competente. Se decidir que é competente, ele 
+remarcará a audiência. Se ele decidir que não é competente, ele remeterá o processo ao juiz competente. 
+ 
+✓ Obs.: A redação do dispositivo é ruim, pois obriga o réu a contestar a ação e revelar todos os seus 
+argumentos antes da audiência de conciliação e mediação, pois, pela lei, o momento adequado para 
+fazer a alegação de incompetência relativa é a contestação. 
+ 
+8. Réu que não declina desinteresse (ganhar tempo) e não propõe acordo em audiência (má-fé e tutela de 
+evidência)? 
+Imagine que o autor manifeste seu desinteresse pela audiência de conciliação e mediação, mas o réu 
+manifeste seu interesse por tal audiência. No momento da realização do ato, o réu não faz proposta de acordo 
+e apenas opinou por ela para poder ganhar tempo.  
+A conduta do réu que manifesta interesse pela realização do ato apenas para ganhar tempo pode gerar a 
+litigância de má-fé ou até a concessão da tutela de evidência (a depender do caso). 
+ 
+Bloco 3 
+Tema 3: Respostas do réu 
+ 
+1. Generalidades sobre as respostas do réu 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+1.1. 1.1. A resposta do réu como ônus (diferença com obrigação/dever) (≠ do processo penal) (curadoria 72 
+CPC) (paridade c/ direito de ação) (forma) 
+ 
+Dever, obrigação e ônus são sujeições, pois determinam a alguém o cumprimento de algo. 
+ 
+Dever: é uma sujeição  cujo cumprimento é obrigatório. O descumprimento pode gerar sanção. 
+O dever não se esgota com a prática do ato.  
+Exemplo: dever de votar, dever de agir com boa-fé (art. 5º do CPC). 
+ 
+O dever pode ser imposto coativamente, inclusive por meio de sanções. 
+Exemplo: aplicação de multa por violação da boa-fé processual (art. 80 e 81 do CPC) ou pena de atentado 77, 
+§2º do CPC. 
+ 
+Obrigação: é uma sujeição cujo cumprimento é obrigatório. O descumprimento pode gerar sanção. 
+Ela se esgota com a prática do ato.  
+Exemplo: pagamento de custas processuais. 
+ 
+Ônus: é o imperativo do próprio interesse (também se trata de sujeição passiva, mas a prática do ato não pode 
+ser imposta e o descumprimento não gera sanção - a prática da sujeição gera vantagem e a ausência gera 
+consequências  variadas). 
+ 
+Exemplo:  apresentação de defesa - a não apresentação gera a revelia; interposição de recurso etc. 
+Atenção: A defesa só é ônus no processo civil; no processo penal ela é um imperativo constitucional (ninguém 
+pode ser julgado sem defesa, motivo pelo qual existe a nomeação de defensor). 
+ 
+A nomeação de curador nos termos do art. 72 do CPC não se trata de defesa impositiva e, por consequência, 
+não se confunde com a figura do defensor que é nomeado no curso do processo penal.   
+ 
+CPC, Art. 72. “O juiz nomeará curador especial ao: 
+I - incapaz, se não tiver representante legal ou se os interesses deste colidirem com os daquele, enquanto 
+durar a incapacidade; 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+II - réu preso revel, bem como ao réu revel citado por edital ou com hora certa, enquanto não for constituído 
+advogado. 
+Parágrafo único. A curatela especial será exercida pela Defensoria Pública, nos termos da lei.” 
+ 
+O direito de ação e o direito de defesa se equiparam (são paritárias) - tudo que o autor pode realizar o réu 
+também pode desde que observadas as devidas proporções. 
+ 
+A forma de resposta do réu no Processo Civil brasileiro não é solene, mas é formal. 
+ 
+1.2. Espécies de respostas 
+a) Típicas (contestação e reconvenção) (inexistência de exceções rituais?): são as previstas na lei - 
+contestação e reconvenção. 
+ 
+O professor destaca que as “exceções rituais” do CPC/73, utilizadas para alegação de exceção de 
+incompetência relativa e exceção de impedimento e suspeição, não possuem previsão no CPC/15, uma vez 
+que a incompetência relativa é arguida em  preliminar de contestação (art. 337 do CPC). 
+ 
+b) Atípicas: reconhecimento jurídico do pedido (487, III, CPC), intervenção de 3os (ex. denunciação à lide, 
+chamamento ao processo etc) 
+As respostas atípicas são as manifestações do réu que se traduzem em resposta do réu. 
+ 
+Exemplo: reconhecimento jurídico do pedido; denunciação à lide. 
+ 
+1.3. Classificação das defesas (02 modalidades) (tabelas) 
+ 
+CLASSIFICAÇÃO DAS DEFESAS 
+Teoria de Gaio:  
+A Teoria de Gaio subdivide as defesas em defesa processual (contra a admissibilidade) e defesa de mérito (ou 
+substancial). 
+ 
+a) Defesa processual (contra a admissibilidade) (337 CPC):  
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+i) própria/peremptória (extinção sem mérito): visa a extinção do processo sem análise de mérito, ou seja, 
+sem apreciação do pedido. 
+Exemplos: ilegitimidade de partes; litispendência. 
+ 
+ii) imprópria/dilatória (retardamento): visa ao retardamento do processo ou a correção de vício de 
+tramitação. 
+Exemplo: alegação de incompetência. 
+ 
+CPC. Art. 337. “Incumbe ao réu, antes de discutir o mérito, alegar: 
+I - inexistência ou nulidade da citação; (defesa processual imprópria/dilatória) 
+II - incompetência absoluta e relativa; (defesa processual imprópria/dilatória, salvo no juizado especial) 
+III - incorreção do valor da causa; 
+IV - inépcia da petição inicial; (defesa processual peremptória) 
+V - perempção; 
+VI - litispendência; 
+VII - coisa julgada; 
+VIII - conexão; 
+IX - incapacidade da parte, defeito de representação ou falta de autorização; 
+X - convenção de arbitragem; 
+XI - ausência de legitimidade ou de interesse processual;” (defesa processual peremptória) 
+ 
+b) Defesa de mérito (ou substancial) (336 CPC):  
+i) direta (nega fatos e/ou consequências jurídicas): o indivíduo nega os fatos e/ou consequências jurídicas. 
+ 
+ii) Indireta (admite os fatos, mas opõe a eles fatos extintivos, modificativos e/ou impeditivos) (relevante 
+p/fins do art. 373 CPC): o indivíduo admite os fatos e contra eles opõe fatos extintivos, modificativos ou  
+impeditivos do direito do autor. 
+ 
+Obs.: As regras do ônus da prova variam de acordo com a natureza da defesa (direta ou indireta), que serão 
+estudadas em momento oportuno. 
+ 
+Teoria das exceções:  
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+Exceção é sinônimo de defesa, motivo pelo qual a apresentação de exceção significa a “apresentação de 
+defesa”. 
+ 
+a) Exceções (em sentido estrito): são aquelas que só podem ser reconhecidas pelo juiz mediante prévia 
+alegação da parte no prazo fixado em lei, salvo se a legislação permitir a alegação a qualquer tempo. 
+ 
+Obs.: A alegação fora do prazo gera preclusão (salvo nos casos em que a lei permite a alegação a qualquer 
+tempo). 
+ 
+ 
+i) processuais (art. 337, §5º, CPC - 1ª parte): objetivam a extinção ou o retardamento do processo. 
+Exemplo: incompetência relativa e convenção de arbitragem. 
+ 
+ii) de mérito (art. 211 do CC, a contrario sensu): são aquelas que não podem ser reconhecidas de ofício, ou 
+seja, dependem de arguição das partes sob pena de preclusão. 
+ 
+Exemplo: pagamento, imputação do pagamento, etc. 
+ 
+Obs.: A decadência convencional é o prazo para exercício do direito fixado em contrato (art. 211 do CC) - ela 
+não se sujeita à preclusão e pode ser alegada a qualquer tempo. 
+ 
+b) Objeções: 
+As objeções são defesas que podem ser conhecidas de ofício pelo juiz e em relação a elas inexiste preclusão, 
+motivo pelo qual podem ser alegadas pelas partes nas instâncias originárias a qualquer tempo. 
+ 
+i) processuais (art. 337, §5, CPC - 2ª parte): são aquelas que se relacionam a questões do processo e podem 
+gerar a extinção sem mérito ou o seu retardamento. 
+ 
+ii) de mérito (art. 332, § 1º, CPC) (art. 210 do CC: decadência legal): são as matérias de mérito que podem ser 
+apreciadas pelo juiz, sem necessidade de alegação da parte e que não se sujeitam à preclusão. 
+Exemplo: prescrição e decadência legal. 
+ 
+Bloco 4 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+2. Contestação 
+Prazo (regra geral): 15 dias. 
+ 
+2.1. Princípios regentes do tema 
+a) princípio da eventualidade (concentração - 336 CPC). 03 Exceções: 342 CPC 
+O princípio da eventualidade possui previsão no artigo 336 do CPC: 
+ 
+CPC,  Art. 336. "Incumbe ao réu alegar, na contestação, toda a matéria de defesa, expondo as razões de fato 
+e de direito com que impugna o pedido do autor e especificando as provas que pretende produzir.” 
+ 
+Pelo princípio da eventualidade, o réu deve concentrar na contestação todas as defesas processuais e de 
+mérito para que, eventualmente, o não acolhimento de uma possibilite a análise das demais. 
+ 
+Exceções: o artigo 342 do CPC prevê três hipóteses que permitem a alegação de novas defesas pelo réu após 
+a contestação (são exceções ao princípio da eventualidade): 
+ 
+CPC, Art. 342. “Depois da contestação, só é lícito ao réu deduzir novas alegações quando: 
+I - relativas a direito ou a fato superveniente; (exemplo: mudança de lei) 
+II - competir ao juiz conhecer delas de ofício; (exemplo: ilegitimidade) 
+III - por expressa autorização legal, puderem ser formuladas em qualquer tempo e grau de jurisdição.” 
+(exemplo: decadência convencional - artigo 211 do CC) 
+ 
+b) princípio da impugnação especificada dos fatos (341 CPC). 04 Exceções 
+Pelo princípio da impugnação especificada dos fatos, o réu deve impugnar especificamente os fatos alegados 
+pelo autor porque a impugnação específica faz com que o fato se torne uma questão. 
+ 
+Se o fato alegado pelo autor não é impugnado, ele se torna um ponto - o Poder Judiciário apenas se manifesta 
+sobre as questões, porque os pontos são fatos tidos como incontroversos (presume-se que realmente 
+aconteceu). 
+ 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+Exceções: o artigo 341 do CPC prevê quatro hipóteses em que o réu não precisa impugnar especificadamente 
+os fatos alegados na inicial e ainda assim não incide a presunção de veracidade: 
+ 
+CPC, Art. 341. “Incumbe também ao réu manifestar-se precisamente sobre as alegações de fato constantes da 
+petição inicial, presumindo-se verdadeiras as não impugnadas, salvo se: 
+I - não for admissível, a seu respeito, a confissão; (exemplo:  direito indisponível)  
+II - a petição inicial não estiver acompanhada de instrumento que a lei considerar da substância do ato; (prova 
+legal: a legislação exige um único tipo de prova para comprovar o fato e ele não é considerado como 
+verdadeiro, ainda que não seja contestado pelo réu - exemplo: artigo 108 do CC1)  
+III - estiverem em contradição com a defesa, considerada em seu conjunto;  
+Parágrafo único. O ônus da impugnação especificada dos fatos não se aplica ao defensor público, ao advogado 
+dativo e ao curador especial. 
+ 
+2.2. Conteúdo da defesa processual (preliminares) (337 CPC) 
+a) incompetência (afasta o juízo) (arguição no domicílio do réu e 334 – 340, § 1º e 2º) 
+Obs.: O acolhimento da alegação de incompetência ou suspeição do juiz não altera o juízo, mas sim o juiz. Por 
+outro lado, a incompetência acolhida afasta o juízo.  
+ 
+De acordo com os artigos 334 e 340, §1º e 2º do CPC, o réu pode alegar a incompetência relativa, como 
+preliminar de contestação, em seu domicílio (antes da audiência de conciliação). 
+ 
+b) impugnação ao valor da causa (fim do incidente - art. 293 CPC) 
+A impugnação do valor da causa é boa por 2 motivos: dificulta o trabalho da outra parte e, em caso de 
+sucumbência, ganhar mais dinheiro. 
+CPC, Art. 293. “O réu poderá impugnar, em preliminar da contestação, o valor atribuído à causa pelo autor, 
+sob pena de preclusão, e o juiz decidirá a respeito, impondo, se for o caso, a complementação das custas.” 
+ 
+CPC, Art. 337. Incumbe ao réu, antes de discutir o mérito, alegar: 
+ 
+1 CC, Art. 108. “Não dispondo a lei em contrário, a escritura pública é essencial à validade dos negócios jurídicos que 
+visem à constituição, transferência, modificação ou renúncia de direitos reais sobre imóveis de valor superior a trinta 
+vezes o maior salário mínimo vigente no País.” 
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+(...) 
+III - incorreção do valor da causa;” 
+ 
+c) impugnação à gratuidade judiciária (fim do incidente da Lei 1.060/50) 
+A impugnação à concessão da gratuidade judiciária (artigos 98 do CPC) deve ser realizada pelo réu em 
+preliminar contestação (deixa de existir a exceção ritual do CPC/73). 
+ 
+A impugnação do valor da causa deve ser realizada pelo réu em sede de preliminar de contestação. 
+ 
+CPC, Art. 337. “Incumbe ao réu, antes de discutir o mérito, alegar: 
+(...) 
+XIII - indevida concessão do benefício de gratuidade de justiça.” 
+ 
+d) arguição de ilegitimidade (338 e 339 CPC) (nomeação à autoria ) 
+Os artigos 338 e 339 do CPC substituem a intervenção de terceiros “nomeação à autoria”, prevista no CPC/73. 
+Esses artigos possibilitam a correção de vícios de ilegitimidade passiva. 
+ 
+CPC, Art. 338. “Alegando o réu, na contestação, ser parte ilegítima ou não ser o responsável pelo prejuízo 
+invocado, o juiz facultará ao autor, em 15 (quinze) dias, a alteração da petição inicial para substituição do réu. 
+Parágrafo único. Realizada a substituição, o autor reembolsará as despesas e pagará os honorários ao 
+procurador do réu excluído, que serão fixados entre três e cinco por cento do valor da causa ou, sendo este 
+irrisório, nos termos do art. 85, § 8º .” 
+ 
+CPC, Art. 339. “Quando alegar sua ilegitimidade, incumbe ao réu indicar o sujeito passivo da relação jurídica 
+discutida sempre que tiver conhecimento, sob pena de arcar com as despesas processuais e de indenizar o 
+autor pelos prejuízos decorrentes da falta de indicação.” 
+§ 1º O autor, ao aceitar a indicação, procederá, no prazo de 15 (quinze) dias, à alteração da petição inicial para 
+a substituição do réu, observando-se, ainda, o parágrafo único do art. 338 . 
+§ 2º No prazo de 15 (quinze) dias, o autor pode optar por alterar a petição inicial para incluir, como 
+litisconsorte passivo, o sujeito indicado pelo réu.” 
+ 
+- Após a alegação de ilegitimidade do réu, o autor pode:  
+
+ 
+ 
+20 
+www.g7juridico.com.br 
+1) Não concordar com a alegação de ilegitimidade. 
+ 
+2) Concordar com a alegação de ilegitimidade, ocasião em que haverá a sucessão processual (extromissão) - 
+nesse caso, o autor será condenado ao pagamento de honorários advocatícios reduzidos de 5%. 
+ 
+3) Rejeitar e aceitar: o autor pode aceitar a entrada do réu nomeado e recusar a saída do processo do réu 
+nomeante. 
+ 
+3. Reconvenção - art. 343 do CPC  
+ 
+3.1.Conceito (ampliação objetiva processo – cumulação pedidos superveniente/heterogênea) 
+A reconvenção é uma ampliação objetiva do processo, pois nela são realizados pedidos fora dos formulados 
+na inicial e  o réu realiza pedidos contra o autor (cumulação de pedidos superveniente e heterogênea). 
+ 
+Exemplo: o autor (“A”) ingressa em juízo contra o réu (“B”) e o réu (“B”), aproveitando do mesmo processo 
+(economia processual),  propõe ação contra o autor (“A”).  
+ 
+- Autor da reconvenção = réu reconvinte (exemplo: “B”); 
+- Réu da reconvenção = autor reconvindo  (exemplo: “A”). 
+ 
+3.2. FACULDADE (RG não dispensa a contestação, porém... 343, § 6º) 
+A reconvenção é uma faculdade, ou seja, o réu não está obrigado a se utilizar do mesmo processo para 
+demandar o autor. Contudo, a apresentação de reconvenção não dispensa a apresentação de contestação. 
+ 
+Se o réu reconvinte apresenta reconvenção e não apresenta contestação, ele pode ser considerado revel na 
+ação. 
+ 
+CPC, Art. 343, §6º. “O réu pode propor reconvenção independentemente de oferecer contestação.” 
+ 
+3.3. Requisito formais (319/320) e prazo (na contestação) (343)  
+
+ 
+ 
+21 
+www.g7juridico.com.br 
+A reconvenção é realizada na mesma peça da contestação. Ela possui o mesmo prazo da contestação e deve 
+observar os requisitos do art. 319 e 320 do CPC (a reconvenção deve ter os mesmos requisitos da petição 
+inicial - pedido, causa de pedir, valor da causa, pagamento de custas etc.). 
+ 
+CPC, Art. 343. “Na contestação, é lícito ao réu propor reconvenção para manifestar pretensão própria, conexa 
+com a ação principal ou com o fundamento da defesa. 
+§ 1º Proposta a reconvenção, o autor será intimado, na pessoa de seu advogado, para apresentar resposta no 
+prazo de 15 (quinze) dias. 
+§ 2º A desistência da ação ou a ocorrência de causa extintiva que impeça o exame de seu mérito não obsta ao 
+prosseguimento do processo quanto à reconvenção. 
+§ 3º A reconvenção pode ser proposta contra o autor e terceiro. 
+§ 4º A reconvenção pode ser proposta pelo réu em litisconsórcio com terceiro. 
+§ 5º Se o autor for substituto processual, o reconvinte deverá afirmar ser titular de direito em face do 
+substituído, e a reconvenção deverá ser proposta em face do autor, também na qualidade de substituto 
+processual. 
+§ 6º O réu pode propor reconvenção independentemente de oferecer contestação.” 
+ 
+Bloco 5 
+ 
+3.4. Pressupostos (5) (análise conjunta com art. 327 do CPC) 
+A reconvenção é uma forma de cumulação de pedidos supervenientes/heterogêneos e, por esse motivo, deve 
+observar o artigo 327 do CPC. 
+ 
+Existem cinco pressupostos/requisitos para a apresentação de reconvenção, dois presentes no artigo 343 do 
+CPC e três presentes no artigo 327 do CPC. 
+ 
+1) Pretensão própria - art. 343, §5. 
+Aquele que apresenta reconvenção deve agir em nome próprio e na defesa de direito próprio. 
+ 
+Assim, se o autor atua como substituto processual, o réu só poderá exercer o direito de reconvenção em face 
+do substituído, que é o titular do direito material. 
+ 
+
+ 
+ 
+22 
+www.g7juridico.com.br 
+2) Conexão c/ação (acidente trânsito) ou fundam. defesa (compensação) (343 caput):  
+A reconvenção deve ter conexão com a ação ou com a contestação: 
+ 
+Exemplo de reconvenção que possui conexão com a ação: 
+“A” ingressa com ação contra “B” em razão de um acidente de trânsito. “B” contesta a ação afirmando não 
+ser o responsável pelo acidente e apresenta reconvenção, alegando que “A” bateu em seu carro, motivo pelo 
+qual entende ter direito à indenização - nesse caso, a reconvenção possui conexão com a ação, porque ambas 
+possuem a mesma causa de pedir: acidente de trânsito.  
+ 
+Exemplo de reconvenção que possui conexão com o fundamento da defesa apresentado na contestação do 
+réu-reconvinte: 
+“A” ingressa com ação contra “B” para cobrar dez mil reais. Citado, “B” contesta a ação afirmando não ter 
+realizado o pagamento por possuir crédito de vinte mil reais com “A” (compensação). Em sede de 
+reconvenção, “B” realiza a cobrança dos dez mil reais remanescentes - nesse caso, a reconvenção possui 
+conexão com o fundamento de defesa “compensação”. 
+ 
+3) Identidade parcial de partes (ampliação/redução subjetiva – 343, §§ 3º e 4º):  
+É necessário que as partes do processo estejam na ação e na reconvenção. Contudo, é possível a ampliação 
+ou redução subjetiva nos polos da reconvenção. 
+ 
+Deve haver identidade, ainda que parcial, das partes do processo. Não obstante, o artigo 343, §§ 3º a 5º, do 
+CPC possibilita a ampliação ou a redução subjetiva dos polos na reconvenção. 
+ 
+Exemplo: “A” ingressa com ação contra “B” alegando dano causado por seu funcionário com fundamento no 
+artigo 932 do CPC. “B” apresenta contestação e reconvenção, sendo que, nesta última, “B” e o empregado 
+(“C”) pugnam pela condenação de “A” ao pagamento de  indenização por ter ofendido o empregado e a 
+empresa nas redes sociais (difamação). Neste caso há a ampliação subjetiva (ação: “A” x “B”; reconvenção “B” 
+e “C” x “A”). 
+ 
+CPC, Art. 343. “Na contestação, é lícito ao réu propor reconvenção para manifestar pretensão própria, conexa 
+com a ação principal ou com o fundamento da defesa. 
+
+ 
+ 
+23 
+www.g7juridico.com.br 
+§ 1º Proposta a reconvenção, o autor será intimado, na pessoa de seu advogado, para apresentar resposta no 
+prazo de 15 (quinze) dias. 
+§ 2º A desistência da ação ou a ocorrência de causa extintiva que impeça o exame de seu mérito não obsta ao 
+prosseguimento do processo quanto à reconvenção. 
+§ 3º A reconvenção pode ser proposta contra o autor e terceiro. 
+§ 4º A reconvenção pode ser proposta pelo réu em litisconsórcio com terceiro. 
+§ 5º Se o autor for substituto processual, o reconvinte deverá afirmar ser titular de direito em face do 
+substituído, e a reconvenção deverá ser proposta em face do autor, também na qualidade de substituto 
+processual. 
+§ 6º O réu pode propor reconvenção independentemente de oferecer contestação.” 
+ 
+4) Art. 327, § 1º, II (competência): o juiz competente para o julgamento da ação deve ser o competente para 
+o julgamento da reconvenção. 
+ 
+5)  Art. 327, § 1º, III (identidade procedimental) (flexibilização - 327, §2º, CPC): deve existir identidade de 
+procedimentos entre a ação e a reconvenção para que ambas sejam processadas em conjunto. 
+Contudo, o magistrado pode flexibilizar o procedimento caso entenda a possibilidade de adaptação entre os 
+procedimentos. 
+ 
+CPC, Art. 327. “É lícita a cumulação, em um único processo, contra o mesmo réu, de vários pedidos, ainda que 
+entre eles não haja conexão. 
+§ 1º São requisitos de admissibilidade da cumulação que: 
+I - os pedidos sejam compatíveis entre si; 
+II - seja competente para conhecer deles o mesmo juízo; 
+III - seja adequado para todos os pedidos o tipo de procedimento. 
+§ 2º Quando, para cada pedido, corresponder tipo diverso de procedimento, será admitida a cumulação se o 
+autor empregar o procedimento comum, sem prejuízo do emprego das técnicas processuais diferenciadas 
+previstas nos procedimentos especiais a que se sujeitam um ou mais pedidos cumulados, que não forem 
+incompatíveis com as disposições sobre o procedimento comum. 
+§ 3º O inciso I do § 1º não se aplica às cumulações de pedidos de que trata o art. 326 .” 
+ 
+3.5. Desistência/extinção da ação (343, § 2º, CPC) (autonomia) 
+
+ 
+ 
+24 
+www.g7juridico.com.br 
+A extinção da ação, por qualquer causa, não gera a extinção da reconvenção de forma automática, porque 
+existe autonomia entre a ação e a reconvenção. 
+ 
+O art. 343, §2º evita a desistência da ação pelo autor para colocar fim à reconvenção. 
+ 
+CPC, Art. 343, §2º. “A desistência da ação ou a ocorrência de causa extintiva que impeça o exame de seu 
+mérito não obsta ao prosseguimento do processo quanto à reconvenção.” 
+ 
+3.6. Reconvenção da reconvenção - sim (STJ, REsp 1690216, pese art. 702, §6º CPC ) 
+O STJ, no julgamento do REsp 1690216, reconheceu o cabimento de reconvenção da reconvenção.  
+ 
+Exemplo: “A” ingressa com ação de cobrança contra “B” cobrando dez mil reais. “B” apresenta contestação 
+alegando compensação e reconvenção cobrando dez mil reais de “A” por ser credor de vinte mil reais. “A”, 
+citado para se defender da reconvenção, apresenta reconvenção à reconvenção de “B”, afirmando possuir 
+outra dívida de 50 mil reais não discutida na ação principal, realizando a cobrança de vinte mil reais. 
+ 
+3.7. Julgamento conjunto (dois dispositivos e sucumbências) (possibilidade de improcedência das duas) 
+O julgamento da ação e da reconvenção é realizado em conjunto. Contudo, formalmente se trata de uma 
+sentença, mas materialmente ela julga duas ações. Por este motivo, a sentença possui dois dispositivos e duas 
+sucumbências - uma da ação e outra da reconvenção. 
+ 
+O autor pode ser vencedor da ação e da reconvenção. O réu pode ser vencedor da ação e da reconvenção. O 
+magistrado pode julgar a ação procedente (autor vencedor) e a reconvenção procedente (réu vencedor), 
+inclusive a ação e a reconvenção improcedente. 
+  
+3.8. Art. 940 do CC e 42 do CDC (pagamento da dobra): dispensa da reconvenção (STJ Tema 622 e EAREsp 
+676.608) 
+O art. 940 do CC e o art. 42 do CDC estabelecem o pagamento em dobro de cobrança realizada indevidamente. 
+ 
+No julgamento do EAREsp 676.608, o STJ entendeu que a condenação do pagamento em dobro não depende 
+da comprovação da má-fé daquele que realiza a cobrança indevida, bastando a violação da boa-fé objetiva. 
+ 
+
+ 
+ 
+25 
+www.g7juridico.com.br 
+Tema 4: Julgamento Conforme o Estado do Processo 
+ 
+Julgamento cf. o estado (pós 347/353 CPC) (desnecessidade instrução) 
+Se o julgamento do processo não depender de produção de outras provas além das constantes dos autos, o 
+julgamento conforme o estado do processo pode ser realizado. 
+  
+1. Sentença com fundamento no art. 485 ou 487, II e III, CPC (354) 
+De acordo com o artigo 354 do CPC, o juiz poderá julgar o processo conforme o estado que se encontra em 
+caso de: 
+- Extinção do processo sem resolução do mérito; 
+- Reconhecimento de prescrição e decadência; e 
+- Autocomposição realizada entre as partes. 
+ 
+CPC, Art. 354. “Ocorrendo qualquer das hipóteses previstas nos arts. 485 e 487, incisos II e III , o juiz proferirá 
+sentença. 
+Parágrafo único. A decisão a que se refere o caput pode dizer respeito a apenas parcela do processo, caso em 
+que será impugnável por agravo de instrumento.” 
+ 
+2. Sentença de julgamento antecipado do mérito - art. 487,I, CPC (355) 
+O julgamento conforme o estado do processo também é admitido em caso de julgamento antecipado do 
+mérito.  
+ 
+O juiz apreciará o mérito antecipadamente quando houver: 
+a) desnecessidade de outras provas (não pode julgar improcedente por falta de provas) 
+ 
+Obs.: O julgamento antecipado do mérito só gera a improcedência do pedido por falta de direito (a falta de 
+provas gera a necessidade de produção de provas. 
+ 
+CPC, Art. 355. “O juiz julgará antecipadamente o pedido, proferindo sentença com resolução de mérito, 
+quando: 
+I - não houver necessidade de produção de outras provas; 
+
+ 
+ 
+26 
+www.g7juridico.com.br 
+II - o réu for revel, ocorrer o efeito previsto no art. 344 e não houver requerimento de prova, na forma do art. 
+349 .” 
+ 
+CPC, Art. 487. “Haverá resolução de mérito quando o juiz: 
+I - acolher ou rejeitar o pedido formulado na ação ou na reconvenção;” 
+ 
+b) contumácia com efeitos do 344 CPC ou revelia sem requerimento de produção de prova pelo réu (349) 
+(tem diferença de contumácia e revelia?) 
+A contumácia é a completa omissão (o réu não aparece). Por outro lado, a revelia é o efeito da não 
+apresentação de defesa ou da defesa apresentada fora dos ditames legais. 
+ 
+Assim, é possível que exista a contumácia com revelia (regra - art. 344) ou a revelia sem a contumácia 
+(exemplo: contestação fora do prazo). 
+O recurso cabível contra a decisão que julga antecipadamente todo o mérito é a apelação. 
+ 
+3. Decisão de julgamento antecipado parcial mérito – 487 I, II, III CPC (356 e 354, pu) 
+a) incontrovérsia (ampliação para as hipóteses do 374); 
+b) 355, CPC. 
+ 
+É possível o julgamento antecipado parcial do mérito. Por se tratar de decisão (pois não encerra o processo), 
+é cabível o recurso de agravo de instrumento. 
+ 
+CPC, Art. 487. Haverá resolução de mérito quando o juiz: (...) 
+III - homologar: 
+a) o reconhecimento da procedência do pedido formulado na ação ou na reconvenção; 
+b) a transação; 
+c) a renúncia à pretensão formulada na ação ou na reconvenção. 
+ 
+CPC, Art. 354. Ocorrendo qualquer das hipóteses previstas nos arts. 485 e 487, incisos II e III , o juiz proferirá 
+sentença. 
+Parágrafo único. A decisão a que se refere o caput pode dizer respeito a apenas parcela do processo, caso em 
+que será impugnável por agravo de instrumento. 
+
+ 
+ 
+27 
+www.g7juridico.com.br 
+ 
+CPC, Art. 356. O juiz decidirá parcialmente o mérito quando um ou mais dos pedidos formulados ou parcela 
+deles: 
+I - mostrar-se incontroverso; 
+II - estiver em condições de imediato julgamento, nos termos do art. 355 . 
+§ 1º A decisão que julgar parcialmente o mérito poderá reconhecer a existência de obrigação líquida ou 
+ilíquida. 
+§ 2º A parte poderá liquidar ou executar, desde logo, a obrigação reconhecida na decisão que julgar 
+parcialmente o mérito, independentemente de caução, ainda que haja recurso contra essa interposto. 
+§ 3º Na hipótese do § 2º, se houver trânsito em julgado da decisão, a execução será definitiva. 
+§ 4º A liquidação e o cumprimento da decisão que julgar parcialmente o mérito poderão ser processados em 
+autos suplementares, a requerimento da parte ou a critério do juiz. 
+§ 5º A decisão proferida com base neste artigo é impugnável por agravo de instrumento.” 

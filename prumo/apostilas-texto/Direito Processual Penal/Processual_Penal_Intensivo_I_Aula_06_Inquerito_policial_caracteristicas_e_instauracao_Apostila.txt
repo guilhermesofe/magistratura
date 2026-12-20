@@ -1,0 +1,1051 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+RENATO BRASILEIRO 
+DIREITO PROCESSUAL PENAL 
+AULA 6 
+ 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+TEMA:  INVESTIGAÇÃO PRELIMINAR II 
+ 
+Sumário 
+● 
+Procedimento inquisitivo. 
+● 
+Procedimento discricionário 
+● 
+Formas de instauração do inquérito policial 
+● 
+Notitia criminis 
+● 
+Incomunicabilidade do indiciado preso 
+● 
+Identificação criminal 
+● 
+Conclusão do inquérito policial 
+ 
+Bloco 1 
+Temas já estudados: 
+1. Conceito de inquérito policial 
+2. Natureza jurídica do inquérito policial. 
+3. Finalidade do inquérito policial 
+4. Atribuição para a presidência do inquérito policial 
+5. Características do inquérito policial. 
+5.1. Procedimento escrito:  
+5.2. Procedimento dispensável 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+5.3. Procedimento sigiloso 
+ 
+5.4. Procedimento inquisitivo. 
+Obre esse tema, há controvérsias. 
+ 
+1ª corrente – Investigação preliminar como procedimento sujeito ao contraditório diferido e à ampla defesa. 
+Nega essa característica sob o argumento de que a investigação preliminar está sujeita ao contraditório diferido 
+e à ampla defesa, ainda que de forma diferida. 
+✔ Essa posição deve ser adotada na Defensoria Pública. 
+ 
+Art. 5º (...) 
+(...) 
+LV – aos litigantes, em processo judicial ou administrativo, e aos acusados em geral são assegurados o 
+contraditório e ampla defesa, com os meios e recursos a ela inerentes; 
+ 
+Art. 5º (...) 
+(...) 
+LXIII – o preso será informado de seus direitos, entre os quais o de permanecer calado, sendo-lhe assegurada a 
+assistência da família e de advogado; 
+ 
+a.1. Exercício do direito de defesa na investigação preliminar: 
+- Exercício exógeno: é o exercício do direito de defesa fora dos autos da investigação preliminar. Exemplo: HC ou 
+MS. 
+Outro exemplo seria as petições ao juiz ou ao MP informando a falta de acesso aos autos. 
+ 
+- Exercício endógeno: é o exercício do direito de defesa nos autos da investigação preliminar. Exemplo: 
+interrogatório policial. 
+ 
+CPP, art. 14.  O ofendido, ou seu representante legal, e o indiciado poderão requerer qualquer diligência, que será 
+realizada, ou não, a juízo da autoridade. 
+ 
+Lei n. 8.906/94 (redação dada pela Lei n. 13.245/16) 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+Art. 7º. São direitos do advogado: 
+(...) 
+XXI - assistir a seus clientes investigados durante a apuração de infrações, sob pena de nulidade absoluta do 
+respectivo interrogatório ou depoimento e, subsequentemente, de todos os elementos investigatórios e 
+probatórios dele decorrentes ou derivados, direta ou indiretamente, podendo, inclusive, no curso da respectiva 
+apuração: 
+a) apresentar razões e quesitos; 
+b) (VETADO). 
+ 
+Instauração de inquéritos policiais em face de servidores vinculados aos órgãos de segurança pública (CF, art. 144) 
+para fins de investigação de fatos relacionados ao uso da força letal praticados no exercício funcional e assistência 
+jurídica. 
+ 
+✔ Essa discussão foi introduzida no CPP em virtude da Lei 13.964/19 (Pacote Anticrime). 
+ 
+CPP, Art. 14-A. Nos casos em que servidores vinculados às instituições dispostas no art. 144 da Constituição 
+Federal figurarem como investigados em inquéritos policiais, inquéritos policiais militares e demais 
+procedimentos extrajudiciais, cujo objeto for a investigação de fatos relacionados ao uso da força letal praticados 
+no exercício profissional, de forma consumada ou tentada, incluindo as situações dispostas no art. 23 do Decreto-
+Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), o indiciado poderá constituir defensor. 
+§ 1º Para os casos previstos no caput deste artigo, o investigado deverá ser citado da instauração do procedimento 
+investigatório, podendo constituir defensor no prazo de até 48 (quarenta e oito) horas a contar do recebimento 
+da citação. 
+✔ O uso da palavra “citação” é equivocado, pois não há processo penal instaurado. O correto seria 
+“notificação”. 
+§ 2º Esgotado o prazo disposto no § 1º deste artigo com ausência de nomeação de defensor pelo investigado, a 
+autoridade responsável pela investigação deverá intimar a instituição a que estava vinculado o investigado à época 
+da ocorrência dos fatos, para que essa, no prazo de 48 (quarenta e oito) horas, indique defensor para a 
+representação do investigado. 
+✔ O inquérito não ficará paralisado pela não indicação de defensor. 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+§3º Havendo necessidade de indicação de defensor nos termos do § 2º deste artigo, a defesa caberá 
+preferencialmente à Defensoria Pública, e, nos locais em que ela não estiver instalada, a União ou a Unidade da 
+Federação correspondente à respectiva competência territorial do procedimento instaurado deverá disponibilizar 
+profissional para acompanhamento e realização de todos os atos relacionados à defesa administrativa do 
+investigado.   
+✔ Há uma 1ª corrente que afirma que o disposto no § 3º não possui qualquer problema. Entretanto, uma 2ª 
+corrente afirma que trata-se de dispositivo inconstitucional, pois a defensoria deve cuidar dos 
+necessitados. 
+§ 4º A indicação do profissional a que se refere o § 3º deste artigo deverá ser precedida de manifestação de que 
+não existe defensor público lotado na área territorial onde tramita o inquérito e com atribuição para nele atuar, 
+hipótese em que poderá ser indicado profissional que não integre os quadros próprios da Administração.          
+§ 5º Na hipótese de não atuação da Defensoria Pública, os custos com o patrocínio dos interesses dos investigados 
+nos procedimentos de que trata este artigo correrão por conta do orçamento próprio da instituição a que este 
+esteja vinculado à época da ocorrência dos fatos investigados. 
+§ 6º As disposições constantes deste artigo se aplicam aos servidores militares vinculados às instituições dispostas 
+no art. 142 da Constituição Federal, desde que os fatos investigados digam respeito a missões para a Garantia da 
+Lei e da Ordem.” 
+ 
+Lei n. 14.751/23 
+(Lei Orgânica Nacional das Polícias Militares e dos Corpos de Bombeiros Militares) 
+Art. 18. São garantias das polícias militares e dos corpos de bombeiros militares dos Estados, do Distrito Federal e 
+dos Territórios, bem como de seus membros ativos e veteranos da reserva remunerada e reformados, entre 
+outras: 
+(...) 
+XI – assistência jurídica perante qualquer juízo ou tribunal ou perante a administração, quando acusado de prática 
+de infração penal, civil ou administrativa decorrente do exercício da função ou em razão dela, na forma da lei e 
+do ente federado; 
+(...) 
+ 
+2ª corrente: Investigação preliminar como procedimento inquisitivo 
+Neste ponto, prevalece o entendimento de que não há contraditório e ampla defesa (posição majoritária). 
+ 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+CPP, art. 155. O juiz formará sua convicção pela livre apreciação da prova produzida em contraditório judicial, não 
+podendo fundamentar sua decisão exclusivamente nos elementos informativos colhidos na investigação, 
+ressalvadas as provas cautelares, não repetíveis e antecipadas. 
+ 
+(VUNESP – JUIZ SUBSTITUTO - TJ/SP- 2017). Durante o inquérito, o advogado 
+(A) pode assistir a seus clientes investigados durante a apuração de infrações, sob pena de nulidade absoluta do 
+respectivo interrogatório ou depoimento,  e subsequentemente, de todos os elementos investigatórios e 
+probatórios dele decorrentes ou derivados, direta ou indiretamente, mas não pode apresentar razões e quesitos. 
+(B) não precisa apresentar procuração para examinar autos sujeitos a sigilo, desde que ainda não conclusos à 
+autoridade. 
+(C) pode ter delimitado, pela autoridade competente, o acesso aos elementos de prova relacionados a diligências 
+em andamento e ainda não documentadas nos autos, quando houver risco de comprometimento da eficiência, 
+da eficácia ou da finalidade das diligências. 
+(D) pode examinar, em qualquer instituição responsável por conduzir a investigação, mesmo sem procuração, 
+autos de flagrante e de investigações de qualquer natureza, findos ou em andamento, ainda que conclusos à 
+autoridade, mas não pode copiar peças e tomar apontamentos por meio digital. 
+Gabarito: C 
+ 
+Bloco 2 
+ 
+5.5. Procedimento discricionário 
+ 
+Discricionariedade significa liberdade de atuação dentro dos limites legais.  
+Dentre as diligências possíveis, não há o estabelecimento de uma sequência (ordem predefinida). Assim, o 
+delegado de polícia tem discricionariedade para verificar quais diligências são pertinentes e qual a ordem de 
+realização. 
+ 
+CPP, art. 14: “O ofendido, ou seu representante legal, e o indiciado poderão requerer qualquer diligência, que 
+será realizada, ou não, a juízo da autoridade.” 
+ 
+✔ Discricionariedade não se confunde com arbitrariedade. 
+ 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+Lei n. 12.830/13 
+Art. 2, § 2o  Durante a investigação criminal, cabe ao delegado de polícia a requisição de perícia, informações, 
+documentos e dados que interessem à apuração dos fatos. 
+ 
+Atenção: A discricionariedade do delegado é mitigada pelo poder de requisição do Ministério Público (art. 129, 
+VIII, CF). 
+ 
+Constituição Federal 
+“Art. 129. São funções institucionais do Ministério Público: 
+(...) 
+VIII – requisitar diligências investigatórias e a instauração de inquérito policial, indicados os fundamentos jurídicos 
+de suas manifestações processuais” 
+ 
+Há subordinação entre o delegado de polícia e o MP? 
+Ainda que o inquérito policial seja discricionário, o delegado deve realizar as diligências requisitadas pelo MP. 
+✔ Não há subordinação do delegado ao MP. Trata-se de instituições diversas. 
+✔ O delegado cumpre a requisição do MP porque ambos estão sujeitos ao princípio da obrigatoriedade. 
+✔ Se a diligência for ilegal, o delegado não será obrigado a cumpri-la, mas precisa comunicar o juiz das 
+garantias. 
+ 
+Atenção: o art. 2º, § 3º, da Lei nº 12.830/2013 dispunha: 
+ 
+Lei n. 12.830/13 Art. 2, “§ 3º O delegado de polícia conduzirá a investigação criminal de acordo com seu livre 
+convencimento técnico-jurídico, com isenção e imparcialidade.” (VETADO) 
+ 
+Razões do veto 
+“Da forma como o dispositivo foi redigido, a referência ao convencimento técnico-jurídico poderia sugerir um 
+conflito com as atribuições investigativas de outras instituições, previstas na Constituição Federal e no Código de 
+Processo Penal. Desta forma, é preciso buscar uma solução redacional que assegure as prerrogativas funcionais 
+dos delegados de polícias e a convivência harmoniosa entre as instituições responsáveis pela persecução penal.” 
+ 
+5.6. Procedimento indisponível 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+O inquérito policial não pode ser arquivado pelo delegado de polícia (art. 17, CPP). O delegado não é titular da 
+ação penal. 
+ 
+CPP, art. 17: “A autoridade policial não poderá mandar arquivar autos de inquérito.” 
+ 
+5.7. Procedimento temporário. 
+O prazo para a conclusão do inquérito depende do fato de o réu estar preso ou solto. 
+Investigado Preso 
+Investigado solto 
+O prazo para a conclusão do inquérito policial é de 
+10 dias, podendo ser prorrogado por 15 dias. 
+ 
+O prazo para a conclusão do inquérito é de 30 dias, 
+mas pode ser prorrogado (30 + 30 +30 ...). 
+ 
+Questão: Por quanto tempo o inquérito de réu solto pode ser prorrogado? 
+O Código de Processo Penal não estabelece um limite para a prorrogação do inquérito de réu solto. A doutrina, 
+contudo, trouxe a ideia da garantia de razoável duração do processo.  
+✔ A doutrina afirma que, quando a CF/1988 se refere à garantia de razoável duração do processo, tal 
+garantia deve ser interpretada extensivamente de forma a abranger a fase investigatória.  
+ 
+O STJ tem encampado essa posição doutrinária: 
+STJ: “(...) No caso, passados mais de 7 anos desde a instauração do Inquérito pela Polícia Federal do Maranhão, 
+não houve o oferecimento de denúncia contra os pacientes. É certo que existe jurisprudência, inclusive desta 
+Corte, que afirma inexistir constrangimento ilegal pela simples instauração de Inquérito Policial, mormente 
+quando o investigado está solto, diante da ausência de constrição em sua liberdade de locomoção (HC 44.649/SP, 
+Rel. Min. LAURITA VAZ, DJU 08.10.07); entretanto, não se pode admitir que alguém seja objeto de investigação 
+eterna, porque essa situação, por si só, enseja evidente constrangimento, abalo moral e, muitas vezes, econômico 
+e financeiro, principalmente quando se trata de grandes empresas e empresários e os fatos já foram objeto de 
+Inquérito Policial arquivado a pedido do Parquet Federal. Ordem concedida, para determinar o trancamento do 
+Inquérito Policial 2001.37.00.005023-0 (IPL 521/2001), em que pese o parecer ministerial em sentido contrário. 
+(STJ, 5ª Turma, HC 96.666/MA, Rel. Min. Napoleão Nunes Maia Filho, j. 04/09/2008, DJe 22/09/2008).  
+ 
+Em outro precedente, atinente à investigação da prática de crime de peculato que se arrastava por quase 6 (seis) 
+anos, sem que tivesse sido formada a opinio delicti e sem que houvesse quaisquer notícias concretas de que os 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+procedimentos estivessem próximos do fim, a 6ª Turma do STJ (RHC 106.041-TO, Rel. Min. Sebastião Reis Júnior, 
+j. 16.06.2020, DJe 10.08.2020) concedeu a ordem para fins de determinar o trancamento dos inquéritos policiais, 
+porquanto configurada patente ineficiência estatal.  
+ 
+O entendimento da doutrina e do STJ ganhou o reforço da nova Lei de Abuso de Autoridade: 
+Lei 13.869/19, art. 31: “Estender injustificadamente a investigação, procrastinando-a em prejuízo do investigado 
+ou fiscalizado: 
+Pena – detenção, de 6 (seis) meses a 2 (dois) anos, e multa.” 
+ 
+6. Formas de instauração do inquérito policial. 
+Questão: Qual é o pressuposto para a instauração de um inquérito policial? 
+Para um inquérito ser instaurado, é necessária a existência de indícios de materialidade da infração penal. 
+✔ Muitas vezes, não há nenhum indício de autoria. 
+ 
+Nova Lei de Abuso de Autoridade 
+Art. 27. Requisitar instauração ou instaurar procedimento investigatório de infração penal ou administrativa, em 
+desfavor de alguém, à falta de qualquer indício da prática de crime, de ilícito funcional ou de infração 
+administrativa: 
+Pena – detenção, de 6 (seis) meses a 2 (dois) anos, e multa. 
+Parágrafo único. Não há crime quando se tratar de sindicância ou investigação preliminar sumária, devidamente 
+justificada.  
+ 
+A partir do momento em que a lei exige a existência de indícios mínimos, são vedadas as fishing expeditions. 
+✔ Obs.: O professor explica que esse termo se refere ao ato de investigar sem antes haver qualquer indício 
+da prática de um delito. 
+ 
+Obs.2: vedação às fishing expeditions: trata-se de uma investigação especulativa indiscriminada, sem objetivo 
+certo ou declarado, que lança suas redes com a esperança de pescar qualquer prova, para subsidiar uma futura 
+acusação. 
+ 
+STF: “(...) Ausência de competência por conexão. Ilegalidade de busca e apreensão. Decisão genérica que 
+autorizou a diligência contra setenta escritórios/advogados após o oferecimento de denúncia. Violação às normas 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+do art. 240, §1º e 243, §2º, do CPP, bem como do art. 7º, II, §6º, do Estatuto da OAB. Evidente situação de fishing 
+probatório (...)”. (STF, 2ª Turma, Rcl 43.479-RJ, Rel. Min. Gilmar Mendes, j. 10.08.2021, DJ 03.11.2021).  
+ 
+Obs. 3: verificação de procedência de informações (VPI’s). 
+O VPI é um procedimento preliminar à instauração do inquérito. 
+ 
+Exemplo: o delegado recebe uma denúncia anônima dizendo que “A” espancou a esposa. Neste caso, se o 
+delegado instaura um IP, de plano, pode responder por abuso de autoridade. Se o delegado não faz nada, pode 
+ser acusado de omissão. Assim sendo, ele pode abrir um VPI para verificar a veracidade da acusação. No exemplo 
+dado, a esposa pode ser chamada à delegacia e ser questionada sobre os fatos. 
+ 
+Atenção: A depender da espécie de ação penal, o delegado pode ou não instaurar o inquérito policial. Além disso, 
+dependendo da espécie de ação penal, o delegado precisará (ou não) de requerimento da vítima. 
+ 
+Bloco 3 
+ 
+6.1. Crimes de ação penal pública condicionada ou de ação penal de iniciativa privada. 
+Exemplo 1: crimes contra a honra são crimes de ação penal privada (em regra).  
+Exemplo 2: lesão corporal leve é de ação penal pública condicionada à representação. 
+ 
+Observações:  
+O inquérito policial, nos casos de ação penal pública condicionada ou de ação penal de iniciativa privada, não pode 
+ser instaurado de ofício, pois depende de manifestação da vítima (ou de seu representante legal). 
+✔ Nestes casos, a instauração do IP depende de manifestação de vontade do ofendido ou de seu 
+representante legal (a depender do caso concreto). 
+✔ Não há necessidade de formalismo quanto a essa manifestação da vítima. 
+ 
+6.2. Crimes de ação penal pública incondicionada (exemplo: feminicídio) 
+Quando o crime for de ação penal pública incondicionada, o inquérito policial pode ser instaurado:  
+ 
+a) De ofício: se o delegado de polícia toma conhecimento de crime de ação penal pública incondicionada, ele 
+determina a instauração do inquérito policial por meio da lavratura de portaria, que é a peça inicial do inquérito.  
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+b) Requisição da autoridade judiciária ou do Ministério Público. 
+ 
+CPP, art. 5º, II: “Nos crimes de ação pública o inquérito policial será iniciado: 
+(...) 
+II - mediante requisição da autoridade judiciária ou do Ministério Público, ou a requerimento do ofendido ou de 
+quem tiver qualidade para representá-lo.” 
+ 
+É possível que o MP requisite a instauração do inquérito policial, conforme art. 129, VIII da CF: 
+ 
+CF, art.129: “São funções institucionais do Ministério Público: 
+(...) 
+VIII – requisitar diligências investigatórias e a instauração de inquérito policial, indicados os fundamentos jurídicos 
+de suas manifestações processuais;” 
+ 
+Questão: O juiz pode requisitar a instauração de um IP? 
+É necessário tomar cuidado com o art. 5º, II, CPP, pois ele cita que o juiz pode “requisitar” a instauração de 
+inquérito policial.  
+● A doutrina entende que juiz não pode requisitar inquérito policial, ou seja, a requisição da autoridade 
+judiciária não foi recepcionada pela Constituição Federal. Essa vedação visa a preservar o sistema 
+acusatório e a imparcialidade judicial. 
+● O STF, entretanto, tem admitido isso. 
+● O STF, no Inquérito 4.781 (Fake News), entendeu que o inquérito pode ser instaurado de ofício pela Corte. 
+✔ O Inquérito 4.781 foi aberto, em março de 2019, para apurar fake News contra ministros do STF. 
+✔ Neste caso, o Min. Dias Toffoli determinou a instauração do inquérito em questão e designou como relator 
+o Min. Alexandre de Moraes, ou seja, não houve distribuição do inquérito.  
+✔ Vídeo complementar disponível neste link. 
+ 
+“O STF julgou improcedente o pedido formulado na ADPF 572 (Rel. Min. Edson Fachin, j. 18/06/2020), em que se 
+discutia a (in) constitucionalidade da instauração do Inq. 4.781. Quanto ao mérito, assentou condicionantes no 
+sentido de que o procedimento investigatório: (a) seja acompanhado pelo Ministério Público; (b) seja 
+integralmente observado o Enunciado 14 da Súmula Vinculante; (c) limite o objeto do inquérito a manifestações 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+que, denotando risco efetivo à independência do Poder Judiciário (CF, art. 2º) pela via da ameaça aos membros 
+do STF e a seus familiares, atentam contra os Poderes instituídos, contra o Estado de Direito e contra a 
+democracia; e (d) observe a proteção da liberdade de expressão e de imprensa nos termos da Constituição, 
+excluindo do escopo do inquérito matérias jornalísticas e postagens, compartilhamentos ou outras manifestações 
+(inclusive pessoais) na internet, feitas anonimamente ou não, desde que não integrem esquemas de 
+financiamento e divulgação em massa nas redes sociais. Na visão da Corte, ausente a atuação dos órgãos de 
+controle com o fim de apurar o intuito de lesar ou expor a perigo de lesão a independência do Judiciário e o 
+Estado de Direito, incide o art. 43 do RISTF. Esse dispositivo é regra excepcional que confere ao Judiciário função 
+atípica na seara da investigação, de modo que seu emprego depende de rígido escrutínio. Muito embora o 
+dispositivo regimental exija que os fatos apurados ocorram na sede ou dependência do próprio STF, o caráter 
+difuso dos crimes cometidos por meio da internet permite estender o conceito de “sede”, uma vez que o STF 
+exerce jurisdição em todo o território nacional. Logo, os crimes objeto do inquérito, contra a honra e, portanto, 
+formais, cometidos em ambiente virtual, podem ser considerados como cometidos na sede ou dependência do 
+STF. Considerou-se, ademais, ser imprescindível a obediência ao juiz natural. De acordo com a regra regimental, 
+o ministro competente para presidir o inquérito é o presidente da Corte, ou seu delegatário. Nesse caso, a 
+delegação pode afastar a distribuição por sorteio, embora esta também seja uma via legítima. Ao Ministério 
+Público caberá, derradeiramente, diante dos elementos colhidos, propor eventual ação penal ou promover o 
+respectivo arquivamento.” 
+ 
+✔ O Inquérito 4.781, a despeito de tudo o que foi dito, teve sua legalidade confirmada pelo Plenário do STF. 
+ 
+Obs. 1: impossibilidade de a Defensoria Pública requisitar a instauração de inquéritos policiais – Não é possível 
+(ver ADI 4.346). 
+ 
+ c) Requerimento do ofendido (ou de seu representante legal): o delegado de polícia não é obrigado a instaurar 
+o inquérito policial nos casos de requerimento do ofendido.  
+✔ Cabe ao delegado verificar se há indícios de infração penal. 
+ 
+Obs.: Em caso de indeferimento do requerimento formulado pelo ofendido ou seu representante legal, é possível 
+ingressar com recurso inominado para o chefe de polícia (art. 5º, §2º, CPP), que é o Delegado-Geral da Polícia Civil 
+ou o Secretário de Segurança Pública (a depender do estado) ou, no caso de Polícia Federal, o Superintendente 
+Regional da Polícia Federal. 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+d) Notícia oferecida por qualquer do povo.  
+ 
+e) Auto de prisão em flagrante delito:  
+✔ A depender do caso concreto, poderá ser dispensada a instauração do inquérito. 
+ 
+7. Notitia criminis 
+ 
+7.1. Conceito 
+É o conhecimento, espontâneo ou provocado, por parte da autoridade policial, acerca de um fato delituoso. 
+ 
+7.2. Espécies 
+a) De cognição imediata (espontânea): a autoridade policial toma conhecimento do crime através de suas 
+atividades rotineiras. 
+ 
+b) De cognição mediata (provocada): a autoridade policial toma conhecimento do crime através de um expediente 
+escrito. 
+ 
+c) De cognição coercitiva: nesse caso a autoridade policial toma conhecimento do fato delituoso através da 
+apresentação de indivíduo preso em flagrante.  
+ 
+7.3. Notitia criminis inqualificada. 
+É conhecida como “denúncia anônima”. 
+ 
+Questão: O inquérito pode ser instaurado com base em uma denúncia anônima, isoladamente considerada?  
+O professor destaca que, atualmente, as denúncias anônimas são muito comuns e são fontes de informação. Por 
+outro lado, há um grande problema de ocorrência de falsas denúncias. 
+ 
+Diante de uma notitia criminis inqualificada, antes de ser instaurado o inquérito, o delegado deve verificar a 
+procedência das informações (VPI). 
+ 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+STF: “(...) Firmou-se a orientação de que a autoridade policial, ao receber uma denúncia anônima, deve antes 
+realizar diligências preliminares para averiguar se os fatos narrados nessa "denúncia" são materialmente 
+verdadeiros, para, só então, iniciar as investigações”. (STF, 1ª Turma, HC 95.244/PE, Rel. Min. Dias Toffoli, j. 
+23/03/2010, DJe 76 29/04/2010). 
+ 
+Obs.: Denúncia anônima circunstanciada – Trata-se de denúncia que já vem acompanhada de elementos acerca 
+da infração penal. Neste caso, é possível instaurar IP. 
+ 
+Bloco 4 
+30º Concurso Procurador da República (2022). Assinale a alternativa correta: 
+a. De acordo com o STJ, não é possível condenação por homicídio sem cadáver, por tráfico ilícito de drogas sem 
+apreensão de entorpecente, nem por roubo majorado sem retenção da arma de fogo, pois em todos os casos 
+citados é necessário o exame de corpo de delito direto; 
+b. De acordo com o STJ, é possível dar início à investigação a partir de denúncia anônima, não havendo ilicitude 
+da prova, desde que haja justa causa para tanto; 
+c. De acordo com o STJ, guardas municipais não podem prender em flagrante delito, salvo quando se tratar de 
+crime praticado contra bens, serviços e instalações dos municípios, na forma do art. 144, §8º, da Constituição 
+Federal; 
+d. De acordo com o STJ, a fixação de valor mínimo a título indenizatório na sentença é possível com ou sem pedido 
+expresso na denúncia. 
+Gabarito B 
+ 
+(TRF – 2ª REGIÃO – JUIZ FEDERAL SUBSTITUTO- 2017)  Delegado da Polícia Federal recebe carta apócrifa, na qual 
+é reportado esquema de fraude, consistente em produzir atestados falsos para obtenção, junto ao INSS, de 
+benefícios de auxíiiodoença. Após diligências preliminares destinadas a verificar a verossimilhança das 
+informações da carta, o Delegado instaura inquérito policial para completa apuração dos fatos. Consideradas tal 
+narrativa e a jurisprudência do STF, assinale a opção correta:  
+(a)O inquérito deve ser trancado, pois é ilegal a sua instauração a partir de denúncia anônima. 
+(b)É legal a instauração de inquérito policial em virtude de denúncia anônima, desde que realizadas diligências 
+preliminares para verificar a verossimilhança das informações.  
+(c)O inquérito deve ser trancado. No caso de denúncia anônima, a jurisprudência do STF assinala que o inquérito 
+policial só pode ser instaurado com autorização judicial prévia.  
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+(d)Em virtude da regra constitucional que veda o anonimato, a jurisprudência dos Tribunais Superiores aponta 
+que o inquérito policial só pode ser formalmente instaurado após diligências prévias e após a autorização do juiz, 
+que, cm alguns casos, pode ser posterior. 
+(e)Independentemente da questão do anonimato, que depende de solução diversa das acima apontadas, o 
+Delegado agiu de forma ilícita, pois é vedada a realização de diligências investigatórias antes da instauração formal 
+de inquérito policial, já que subtrai da apreciação legal o eventual arquivamento das informações.  
+Gabarito: B 
+ 
+8. Incomunicabilidade do indiciado preso. 
+ 
+CPP, art. 21: “A incomunicabilidade do indiciado dependerá sempre de despacho nos autos e somente será 
+permitida quando o interesse da sociedade ou a conveniência da investigação o exigir. 
+ 
+Atenção: Tomem cuidado com o art. 21, CPP! De acordo com a doutrina, este artigo não foi recepcionado pela 
+Constituição Federal de 1988.  
+✔ Até mesmo durante o estado de sítio é vedada a incomunicabilidade do preso. Assim se, em uma situação 
+excepcional, a incomunicabilidade é vedada, o mesmo raciocínio deve ser aplicado em situações menos 
+gravosas. 
+ 
+9. Identificação criminal. 
+A identificação criminal está diretamente relacionada ao princípio da pessoalidade da pena (CF, art. 5º, XLV) 
+✔ A Constituição afirma que a pena não poderá passar da pessoa do condenado. Assim, é extremamente 
+importante identificar o criminoso, de forma a não punir a pessoa errada. 
+✔ A identificação criminal é o gênero, que possui os seguintes gêneros: 
+● identificação fotográfica 
+● identificação datiloscópica 
+● identificação do perfil genético 
+ 
+⮚ Espécies de identificação criminal: 
+a) identificação datiloscópica: é aquela feita por meio da coleta das impressões digitais. Essa forma de 
+identificação é mais segura. 
+ 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+✔ É praticamente impossível que duas pessoas possuam impressões digitais idênticas em relação aos dez 
+dedos das mãos. 
+ 
+b) identificação fotográfica: é útil, mas não é infalível, pois pode sofrer manipulação (exemplo: fotoshop). 
+ 
+c) identificação do perfil genético: Trata-se do conhecido exame de DNA. 
+Essa hipótese foi trazida pela Lei 12.654/2012 e foi introduzida na LEP. 
+Essa é a identificação criminal mais eficiente. 
+ 
+Após a CF/1988, se a pessoa se identificar civilmente, ela, em regra, não será submetida à identificação criminal. 
+ 
+Constituição Federal 
+“Art. 5º (...) 
+(...) 
+LVIII – o civilmente identificado não será submetido à identificação criminal, salvo nas hipóteses previstas em lei.” 
+ 
+Conclusões acerca da leitura do art. 5º, LVIII, CF: 
+1ª) Se a pessoa se identificar civilmente, ela não será submetida à identificação criminal. 
+✔ A identificação civil é feita por meio de um dos elementos elencados no art. 2º da Lei 12.037/09 (Lei da 
+identificação criminal). 
+ 
+2ª) Se o indivíduo não for identificado civilmente, será submetido à identificação criminal.  
+ 
+9.2 – Hipóteses autorizadoras da identificação criminal 
+Ainda que o indivíduo tenha sido identificado civilmente, poderá ser submetido à identificação criminal nas 
+hipóteses previstas em lei. 
+ 
+Lei 12.037/09, art. 3º:  
+“Art. 3º Embora apresentado documento de identificação, poderá ocorrer identificação criminal quando: 
+I – o documento apresentar rasura ou tiver indício de falsificação; 
+II – o documento apresentado for insuficiente para identificar cabalmente o indiciado; (Exemplo: certidão de 
+nascimento) 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+III – o indiciado portar documentos de identidade distintos, com informações conflitantes entre si; 
+IV – a identificação criminal for essencial às investigações policiais, segundo despacho da autoridade judiciária 
+competente, que decidirá de ofício ou mediante representação da autoridade policial, do Ministério Público ou 
+da defesa; (essa hipótese depende de autorização judicial prévia) 
+V – constar de registros policiais o uso de outros nomes ou diferentes qualificações; 
+VI – o estado de conservação ou a distância temporal ou da localidade da expedição do documento apresentado 
+impossibilite a completa identificação dos caracteres essenciais. 
+Parágrafo único.  As cópias dos documentos apresentados deverão ser juntadas aos autos do inquérito, ou outra 
+forma de investigação, ainda que consideradas insuficientes para identificar o indiciado.” 
+ 
+Atenção: Antes de 1988, a identificação criminal era a regra. 
+ 
+Súmula n. 568 do STF: “A identificação criminal não constitui constrangimento ilegal, ainda que o indiciado já 
+tenha sido identificado civilmente”. (Súmula anterior à Constituição de 1988 – Súmula ultrapassada - 
+Overruling). 
+ 
+✔ Obs.: Antes da CF/1988, a pessoa podia ser submetida à identificação criminal ainda que tivesse se 
+identificado civilmente.  
+ 
+Obs.: Em regra, a identificação criminal pode ser determinada pelo delegado, salvo na hipótese do inciso IV do 
+art. 3º da Lei 12.037/09 (que exige autorização judicial prévia). 
+No caso do inciso IV, é possível a coleta de material biológico para a identificação do perfil genético. 
+ 
+9.3. Identificação do perfil genético (Lei n. 12.654/12). 
+ 
+Lei 12.037/09, art. 5º, §único: “Parágrafo único. Na hipótese do inciso IV do art. 3o, a identificação criminal poderá 
+incluir a coleta de material biológico para a obtenção do perfil genético. (Incluído pela Lei nº 12.654, de 2012)” 
+ 
+✔ A Lei 12.654/2012 alterou a Lei 12.037/09 e a LEP. 
+✔ A identificação do art. 5º, §único precisa de autorização judicial ( a da LEP, não). 
+ 
+Lei n. 12.037/09 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+Art. 7º-A. A exclusão dos perfis genéticos dos bancos de dados ocorrerá: (Redação dada pela Lei n. 13.964/19) 
+I – no caso de absolvição do acusado; 
+II – no caso de condenação do acusado, mediante requerimento, após decorridos 20 (vinte) anos do cumprimento 
+da pena.  
+ 
+LEP (Lei n. 7.210/84) 
+“Art. 9º-A. O condenado por crime doloso praticado com violência grave contra a pessoa, bem como por crime 
+contra a vida, contra a liberdade sexual ou por crime sexual contra vulnerável, será submetido, 
+obrigatoriamente, à identificação do perfil genético, mediante extração de DNA (ácido desoxirribonucleico), 
+por técnica adequada e indolor, por ocasião do ingresso no estabelecimento prisional. (Redação dada pela Lei 
+n. 13.964, de 2019)” 
+✔ O art. 9º-A traz um rol taxativo de delitos. 
+✔ Neste caso, não há necessidade de autorização judicial prévia. 
+ 
+Obs. 1. Constitucionalidade da identificação do perfil genético à luz do princípio do nemo tenetur se detegere; 
+A constitucionalidade da coleta de material biológico para a obtenção do perfil genético é objeto de um RE com 
+repercussão geral reconhecida. A discussão gira em torno do princípio do nemo tenetur se detegere. 
+ 
+ 
+● 
+Vídeo complementar disponível neste link (sustentação oral do professor Renato Brasileiro). 
+ 
+-     A controvérsia deverá ser dirimida em breve pelo Supremo Tribunal Federal, onde o tema será objeto de 
+análise no Recurso Extraordinário n. 973.837/MG, com repercussão geral reconhecida.  
+ 
+O STJ tem se posicionado favoravelmente à constitucionalidade da identificação do perfil genético da LEP (HC 
+879.757).  
+ 
+   - Muito embora o tema ainda esteja pendente de análise pelo Supremo Tribunal Federal, há precedente da 6ª 
+Turma do STJ - HC 879.757/GO, Rel. Min. Sebastião Reis Júnior, j. 20.08.2024 - no sentido de que o fornecimento 
+de perfil genético, nos termos do art. 9º-A da LEP, não constitui violação do princípio da vedação à 
+autoincriminação (nemo tenetur se detegere), configurando falta grave a recusa. 
+ 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+   - Ressalte-se, todavia, que, em se tratando de coleta compulsória de material orgânico não descartado de 
+pessoas não definitivamente condenadas, a mesma 6ª Turma do STJ já concluiu pela sua ilegalidade. Vide: STJ, 6ª 
+Turma, RHC 162.703/RS, Rel. Min. Rogerio Schietti Cruz, j. 13.09.2022. 
+ 
+LEP (Lei n. 7.210/84) 
+Art. 9º-A (...) 
+(...) 
+§8º Constitui falta grave a recusa do condenado em submeter-se ao procedimento de identificação do perfil 
+genético (Incluído pela Lei n. 13.964/19). 
+ 
+Bloco 5 
+(TRF – 5ª REGIÃO – JUIZ FEDERAL SUBSTITUTO- 2017)   Acerca da coleta de material genético para fins processuais 
+penais, assinale a opção correta.  
+(a) O réu preso em flagrante pela prática de crime de roubo deve se sujeitar à coleta de material genético para 
+inclusão em banco de dados, mesmo que confesse a conduta e forneça sua identidade civil.  
+(b) Caso seja essencial para as investigações policiais, o preso em flagrante poderá ser obrigado a se sujeitar à 
+coleta de material genético, mediante despacho da autoridade judiciária competente, mesmo que forneça a sua 
+identidade civil.  
+(c) As informações genéticas contidas nos bancos de dados de perfis genéticos poderão revelar traços somáticos 
+ou comportamentais das pessoas.  
+(d) Quando a pena do crime a ser apurado for de detenção, a autoridade policial não poderá colher material 
+genético do preso, mesmo com o consentimento dele.  
+(e) A coleta obrigatória de material genético, à qual são submetidos os condenados por crimes hediondos, é 
+inconstitucional por ofender o princípio de que ninguém é obrigado a produzir provas contra si mesmo.  
+Gabarito: B 
+ 
+(MPE - PROMOTOR DE JUSTIÇA SUBSTITUTO-GO/2016). Marque a alternativa correta acerca dos procedimentos 
+de identificação criminal: 
+(A) Na condução do inquérito policial, o delegado pode determinar, nas hipóteses previstas em lei, três formas de 
+identificação criminal, a saber: datiloscópica; fotográfica e por coleta do material biológico para a obtenção do 
+perfil genético. 
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+(B) Uma vez extraído o DNA e realizada a identificação do perfil genético do condenado por crime hediondo, na 
+forma do art. 9º-A da Lei de Execução Penal, o futuro acesso ao banco de dados pode se dar independentemente 
+de autorização judicial. 
+(C) A retirada dos autos da identificação datiloscópica pode ocorrer, a requerimento do interessado, em caso de 
+arquivamento do inquérito; rejeição da denúncia; absolvição. 
+d) A exclusão dos perfis genéticos dos bancos de dados ocorrerá no término do prazo estabelecido em lei para a 
+prescrição do delito. 
+Gabarito: D 
+ 
+10. Indiciamento. 
+ 
+10.1. Conceito. 
+Consiste em atribuir a alguém a autoria ou a participação em determinada infração penal. 
+ 
+O indiciamento é ato privativo do delegado de polícia. Não pode ser objeto de requisição judicial. 
+ 
+Lei n. 12.830/13 
+ Art. 2, § 6o  O indiciamento, privativo do delegado de polícia, dar-se-á por ato fundamentado, mediante análise 
+técnico-jurídica do fato, que deverá indicar a autoria, materialidade e suas circunstâncias. 
+ 
+10.2. Momento 
+O indiciamento é exclusivo da fase investigatória. 
+ 
+Atenção: Não é cabível o indiciamento na fase processual. 
+ 
+STJ: “(...) Esta Corte Superior de Justiça, reiteradamente, vem decidindo que o indiciamento formal dos acusados, 
+após o recebimento da denúncia, submete os pacientes a constrangimento ilegal e desnecessário, uma vez que 
+tal procedimento, que é próprio da fase inquisitorial, não mais se justifica  quando a ação penal já se encontra em 
+curso. Habeas corpus concedido para cassar a decisão que determinou o indiciamento formal dos pacientes, 
+excluindo-se todos os registros e anotações, relativos ao processo de que aqui se cuida, sem prejuízo do regular 
+andamento da ação penal. (STJ, 6ª Turma, HC 182.455/SP, Rel. Min. Haroldo Rodrigues, j. 05/05/2011). 
+ 
+
+ 
+ 
+20 
+www.g7juridico.com.br 
+10.3. Pressupostos 
+Há necessidade de fundamentação, pois se trata de ato motivado.  
+✔ Materialidade, autoria e circunstâncias são os pressupostos. 
+✔ A fundamentação deve apresentar a prova de existência do delito e indícios de autoria ou participação. 
+Sobre o assunto: 
+ 
+STF: “(...) Indiciamento. Ato penalmente relevante. Lesividade teórica. Indeferimento. Inexistência de fatos 
+capazes de justificar o registro. Constrangimento ilegal caracterizado. Liminar confirmada. Concessão parcial de 
+habeas corpus para esse fim. Precedentes. Não havendo elementos que o justifiquem, constitui constrangimento 
+ilegal o ato de indiciamento em inquérito policial”. (STF, 2ª Turma, HC 85.541, Rel. Min. Cezar Peluso, DJe 157 
+21/08/2008). 
+ 
+10.4. Atribuição 
+A atribuição para o indiciamento é exclusiva do delegado. Assim, o indiciamento não pode ser objeto de 
+requisição judicial ou ministerial. 
+ 
+STF: “(...) Sendo o ato de indiciamento de atribuição exclusiva da autoridade policial, não existe fundamento 
+jurídico que autorize o magistrado, após receber a denúncia, requisitar ao Delegado de Polícia o indiciamento de 
+determinada pessoa. A rigor, requisição dessa natureza é incompatível com o sistema acusatório, que impõe a 
+separação orgânica das funções concernentes à persecução penal, de modo a impedir que o juiz adote qualquer 
+postura inerente à função investigatória. Doutrina. Lei 12.830/2013. Ordem concedida. (STF, 2ª Turma, HC 
+115.015/SP, Rel. Min. Teori Zavascki, j. 27/08/2013). 
+ 
+Lei n. 12.830/13 
+ Art. 2º (...) 
+§ 6o  O indiciamento, privativo do delegado de polícia, dar-se-á por ato fundamentado, mediante análise técnico-
+jurídica do fato, que deverá indicar a autoria, materialidade e suas circunstâncias. 
+ 
+10.5. Sujeito passivo 
+Em regra, qualquer pessoa pode ser indiciada. 
+ 
+
+ 
+ 
+21 
+www.g7juridico.com.br 
+Exceções: por expressa disposição legal, promotores e magistrados não podem ser indiciados. Nas respectivas leis 
+orgânicas (Lei 8.625/93 e LC 35/79), é possível verificar que nem juiz nem promotor podem ser indiciados. 
+ 
+✔ Sempre se afirmou que, em relação às pessoas que possuem foro por prerrogativa de função (exemplos: 
+senadores e deputados), como não há previsão legal, elas podem ser indiciadas. 
+✔ Entretanto, o STF ampliou esse entendimento e passou a entender que autoridades dotadas de foro de 
+prerrogativa de função não podem ser indiciadas. Foi suscitada questão de ordem no Inq. 2.411 e os 
+ministros definiram esse entendimento. Assim sendo, nestes casos, a instauração de investigação e o 
+indiciamento dependem de autorização do ministro relator – Indiciamento complexo 
+ 
+10.6 Afastamento do servidor público do exercício de suas funções como efeito automático do indiciamento 
+em crimes de lavagem de capitais. 
+ 
+A lei de lavagem de capitais é a Lei 9.613/98, a qual foi alterada em 2012 pela Lei 12.683.  
+ 
+Lei n. 9.613/98 
+Art. 17-D, com redação dada pela Lei n. 12.683/12: “Em caso de indiciamento de servidor público, este será 
+afastado, sem prejuízo da remuneração e demais direitos previstos em lei, até que o juiz competente autorize, 
+em decisão fundamentada, o seu retorno”. 
+ 
+✔ O art. 17-D da Lei 9.613/98 prevê que, do ato de indiciamento, vai resultar o afastamento do servidor de 
+suas funções. Como é o delegado o responsável por indiciar, ele teria o poder de afastar o servidor.  
+✔ A doutrina entende que o art. 17-D é inconstitucional, pois ele viola, inclusive, a garantia do devido 
+processo legal. Assim sendo, o afastamento citado no art. 17-D depende de autorização judicial. 
+✔ Recentemente, o entendimento doutrinário foi validado pelo STF. 
+ 
+No julgamento da ADI 4.911 (j. 20.11.2020), o Plenário do STF declarou a inconstitucionalidade do art. 17-D da Lei 
+n. 9.613/98. Prevaleceu o voto do Min. Alexandre de Moraes, para quem a determinação de afastamento 
+automático do servidor investigado, por consequência única e direta do indiciamento, viola os princípios da 
+presunção de inocência e da igualdade entre os acusados. A medida, ademais, não atende ao princípio da 
+proporcionalidade, pois o afastamento do servidor pode ocorrer a partir de representação da autoridade policial 
+
+ 
+ 
+22 
+www.g7juridico.com.br 
+ou do Ministério Público à autoridade judiciária competente, na forma de medida cautelar diversa da prisão, 
+conforme já preveem os arts. 282, §2º, e 319, inciso VI, do CPP. 
+ 
+11. Conclusão do inquérito policial 
+ 
+11.1. Prazo para a conclusão do IP.  
+O prazo para a conclusão do inquérito policial (regra geral) está previsto no CPP. 
+ 
+CPP, art. 10: “O inquérito deverá terminar no prazo de 10 dias, se o indiciado tiver sido preso em flagrante, ou 
+estiver preso preventivamente, contado o prazo, nesta hipótese, a partir do dia em que se executar a ordem de 
+prisão, ou no prazo de 30 dias, quando estiver solto, mediante fiança ou sem ela.” 
+ 
+- Por ocasião do julgamento das ADI’s do juiz das garantias (6.298, 6.299, 6.300 e 6.305, Rel. Min. Luiz Fux, j. 
+24.08.2023), o STF atribuiu interpretação conforme ao art. 3º, §2º, do CPP para assentar que: i. o juiz pode decidir 
+de forma fundamentada, reconhecendo a necessidade de novas prorrogações do inquérito, diante de elementos 
+concretos e da complexidade da investigação; ii. a inobservância do prazo previsto em lei não implica a revogação 
+automática da prisão preventiva, devendo o juízo compente ser instado a avaliar os motivos que a ensejaram, nos 
+termos da ADI n. 6.581. 
+ 
+Atenção para alguns prazos previstos na legislação especial: 
+● Lei 5.010/66 (Justiça Federal) 
+“Art. 66. O prazo para conclusão do inquérito policial será de quinze dias, quando o indiciado estiver 
+preso, podendo ser prorrogado por mais quinze dias, a pedido, devidamente fundamentado, da 
+autoridade policial e deferido pelo Juiz a que competir o conhecimento do processo. 
+Parágrafo único. Ao requerer a prorrogação do prazo para conclusão do inquérito, a autoridade policial 
+deverá apresentar o preso ao Juiz.” 
+ 
+● Lei 11.343/06 (Drogas) 
+“Art. 51.  O inquérito policial será concluído no prazo de 30 (trinta) dias, se o indiciado estiver preso, e 
+de 90 (noventa) dias, quando solto. 
+Parágrafo único.  Os prazos a que se refere este artigo podem ser duplicados pelo juiz, ouvido o Ministério 
+Público, mediante pedido justificado da autoridade de polícia judiciária.” 
+
+ 
+ 
+23 
+www.g7juridico.com.br 
+ 
+● CPPM 
+“Art. 20. O inquérito deverá terminar dentro em vinte dias, se o indiciado estiver preso, contado esse 
+prazo a partir do dia em que se executar a ordem de prisão; ou no prazo de quarenta dias, quando o 
+indiciado estiver solto, contados a partir da data em que se instaurar o inquérito. 
+1º Este último prazo poderá ser prorrogado por mais vinte dias pela autoridade militar superior, desde 
+que não estejam concluídos exames ou perícias já iniciados, ou haja necessidade de diligência, 
+indispensáveis à elucidação do fato.” 
+ 
+● Lei n. 1.521/51 (crimes contra a economia popular) 
+“Art. 10. (...) 
+§1º Os atos policiais (inquérito ou processo iniciado por portaria) deverão terminar no prazo de 10 (dez) 
+dias.” 
+ 
+● Lei 8.072/90 (Crimes Hediondos) 
+“Art. 2º Os crimes hediondos, a prática da tortura, o tráfico ilícito de entorpecentes e drogas afins e o 
+terrorismo são insuscetíveis de: (…) 
+§ 4º  A prisão temporária, sobre a qual dispõe a Lei no 7.960, de 21 de dezembro de 1989, nos crimes 
+previstos neste artigo, terá o prazo de 30 (trinta) dias, prorrogável por igual período em caso de extrema 
+e comprovada necessidade. (Incluído pela Lei nº 11.464, de 2007)” 
+ 
+✔ A prisão temporária é exclusiva da fase investigatória. Assim, se existe uma prisão cautelar exclusiva da 
+investigação, conclui-se que o prazo da prisão passa a ser o prazo do próprio procedimento investigatório. 
+✔ A lei autoriza que a prisão temporária, em relação a crimes hediondos e equiparados, possa durar até 60 
+dias. 
+ 
+
+ 
+ 
+24 
+www.g7juridico.com.br 
+ 
+ 
+11.2. Relatório da autoridade policial: peça de caráter descritivo, em que o Delegado de Polícia descreve as 
+principais diligências realizadas na fase investigatória. 
+ 
+✔ Trata-se de dever funcional do delegado, mas sua ausência não impede o oferecimento da denúncia. 
+✔ O relatório é a conclusão do inquérito policial. Nessa peça, o delegado de polícia descreve as diligências 
+realizadas e poderá (ou não) indiciar alguém como suposto autor de fato delituoso. 
+✔ O relatório não é indispensável para o oferecimento de uma denúncia.  
+✔ Obs.: Se o delegado de polícia, reiteradamente, não faz os relatórios, ele pode estar cometendo uma 
+infração administrativa. 
+ 
+CPP, art. 10: “(...) 
+§ 1º  A autoridade fará minucioso relatório do que tiver sido apurado e enviará autos ao juiz competente. 
+§ 2º  No relatório poderá a autoridade indicar testemunhas que não tiverem sido inquiridas, mencionando o lugar 
+onde possam ser encontradas. 
+§ 3º  Quando o fato for de difícil elucidação, e o indiciado estiver solto, a autoridade poderá requerer ao juiz a 
+devolução dos autos, para ulteriores diligências, que serão realizadas no prazo marcado pelo juiz.” 
+ 
+11.3. Destinatário dos autos do inquérito policial. 
+
+ 
+ 
+25 
+www.g7juridico.com.br 
+CPP, art. 10: “(...)§ 1º A autoridade fará minucioso relatório do que tiver sido apurado e enviará autos ao juiz 
+competente.” 
+ 
+Atenção: o delegado de polícia remete os autos do inquérito policial, após a finalização, ao Poder Judiciário. Esse 
+procedimento ocasiona uma grande perda de tempo. 
+Obs.: em alguns estados, trabalha-se com a ideia de que os autos do inquérito policial só deveriam passar pelo 
+Poder Judiciário nos casos em que a sua intervenção fosse essencial. 
+ 
+Bloco 6 
+11.4. Providências a serem adotadas pelo MP ao ter vista dos autos do inquérito policial: 
+Quando os autos do inquérito policial chegam às mãos do promotor de justiça, este deve, primeiramente, separar 
+os crimes de ação penal pública dos crimes de ação penal privada.  
+ 
+a) crimes de ação penal privada 
+Neste caso, o MP é parte ilegítima. Assim, o promotor pode pedir ao juiz que os autos permaneçam em cartório, 
+de forma a aguardar a iniciativa do ofendido dentro do prazo decadencial. 
+ 
+CPP, art. 19: “Nos crimes em que não couber ação pública, os autos do inquérito serão remetidos ao juízo 
+competente, onde aguardarão a iniciativa do ofendido ou de seu representante legal, ou serão entregues ao 
+requerente, se o pedir, mediante traslado.” 
+ 
+b) crimes de ação penal pública 
+Neste caso, há algumas possibilidades. A depender do caso concreto, será possível adotar mais de uma 
+possibilidade. 
+ 
+b.1. Oferecimento de denúncia – Este tema será objeto de estudo em aulas posteriores (“aulas de Ação Penal”). 
+b.2. Decisão de arquivamento – Este tema será analisado na próxima aula. 
+b.3. requisição de diligências 
+ 
+✔ As diligências requisitadas pelo MP devem ser feitas diretamente à autoridade policial. Em regra, não há 
+necessidade de que a requisição seja feita ao Poder Judiciário, para, posteriormente, ser enviada à 
+autoridade policial. Exceção: cláusula de reserva de jurisdição. Há determinadas diligências que não 
+
+ 
+ 
+26 
+www.g7juridico.com.br 
+podem ser requisitadas diretamente à polícia, pois dependem de autorização judicial (exemplos: busca 
+domiciliar, interceptação telefônica etc.). 
+✔ De acordo com o art. 16 do CPP, as diligências a serem requisitadas pelo MP à polícia devem ser 
+imprescindíveis ao oferecimento da denúncia.  
+ 
+CPP, art. 16: “O Ministério Público não poderá requerer a devolução do inquérito à autoridade policial, senão para 
+novas diligências, imprescindíveis ao oferecimento da denúncia.” 
+ 
+CF/88 
+Art. 129. São funções institucionais do Ministério Público: 
+(…) 
+VIII - requisitar diligências investigatórias e a instauração de inquérito policial, indicados os fundamentos jurídicos 
+de suas manifestações processuais; 
+ 
+TJ/PR 2023 (FGV) Relativamente ao inquérito policial, às autoridades que nele atuam e às diligências nele levadas 
+a efeito, é correto afirmar que poderá: 
+(A) a autoridade policial mandar arquivar autos de inquérito de ofício ou a requerimento da defesa técnica do 
+ofendido; 
+(B) o juiz decretar a prisão temporária do indiciado de ofício, sem representação da autoridade policial ou 
+requerimento do Ministério Público; 
+(C) o juiz decretar a incomunicabilidade do indiciado, a requerimento da autoridade policial ou do órgão do 
+Ministério Público, por até 5 dias; 
+(D) o inquérito ser instaurado de ofício pela autoridade policial nos crimes cuja ação penal depender de iniciativa 
+do ofendido; 
+(E) o órgão do Ministério Público requerer ao juiz a devolução do inquérito à autoridade policial para a realização 
+de diligências imprescindíveis ao oferecimento da denúncia.  
+GABARITO: E 
+ 
+b.4. acordo de não persecução penal 
+Ver aula seguinte 
+ 
+b.5. declinação da competência 
+
+ 
+ 
+27 
+www.g7juridico.com.br 
+Ocorrerá quando o MP concluir que o juízo perante o qual atua não tem competência para o feito. 
+Exemplo: um promotor recebe inquérito e constata uma falsificação de moeda, o qual é de competência da justiça 
+federal. Neste caso, ele fará a declinação de competência. 
+ 
+b.5. suscitar conflito de competência 
+Essa hipótese não pode ser confundida com a anterior. No caso de declinação de competência, o promotor é o 
+primeiro a se manifestar sobre a sua incompetência. 
+ 
+Atenção: O conflito deve ser suscitado quando já houver prévia manifestação de outro juízo acerca da sua 
+(in)competência. 
+Exemplo: no exemplo dado no tópico anterior (declinação de competência), imagine que, após a declinação da 
+competência, o juiz estadual remeteu os autos ao juiz federal. Se, exemplificativamente, o juiz entender que não 
+se trata de sua competência, ele poderá suscitar conflito de competência, pois, neste caso, já teria havido a 
+manifestação de outro juízo anteriormente. 
+ 
+Conflito de competência. 
+Trata-se de instrumento que visa dirimir eventual controvérsia entre duas ou mais autoridades judiciárias acerca 
+da (in)competência para o processo e julgamento de determinada demanda. 
+Previsão legal: CPP, arts. 113 a 117. 
+ 
+Atenção para o limite temporal previsto na súmula 59 do STJ: “não há conflito de competência se já existe 
+sentença com trânsito em julgado, proferida por um dos juízos conflitantes.” 
+ 
+Súmula 73 do STJ: a utilização de papel moeda grosseiramente falsificado configura, em tese, o crime de 
+estelionato, da competência da Justiça Estadual. 
+  
+Tribunal competente para decidir o conflito de competência: 
+Há duas regras básicas para se determinar o tribunal competente:  
+I) Não há conflito de competência quando houver hierarquia jurisdicional. 
+II) É necessário buscar um órgão jurisdicional superior e comum aos conflitantes.  
+ 
+Exemplos: 
+
+ 
+ 
+28 
+www.g7juridico.com.br 
+1º) Juiz da comarca de Cabo Frio/RJ X TJ/RJ: não há conflito, porque o juiz da comarca de Cabo Frio é subordinado 
+ao TJ/RJ. 
+ 
+2º) Juiz Federal do MS X Juiz Federal SP: como são dois estados subordinados ao mesmo TRF, o julgamento é 
+feito pelo TRF da 3ª Região. 
+ 
+3º) Juiz de Direito do JECRIM/BH x Juiz de Direito da Vara Criminal/BH: TJ de MG. 
+Hoje, o entendimento é de que o conflito deve ser julgado pelo respectivo Tribunal de Justiça ou Tribunal Regional 
+Federal (a depender do caso).  
+ 
+4º) Juiz de Direito da Vara Criminal/RS X Juiz de Direito do Juízo Militar/RS: o juiz de direito da vara criminal 
+gaúcha está subordinado ao TJ/RS. O juiz de direito do juízo militar gaúcho está subordinado ao Tribunal de Justiça 
+Militar do Rio Grande do Sul. 
+Observação 1: há três estados da federação em que há TJM: RS, SP e MG. Nestes três estados, como existe TJM, 
+é necessário subir mais um degrau na hierarquia, para afirmar que quem julgará o conflito de competência é o 
+STJ. 
+ 
+- Distinção entre conflito de competência e conflito de atribuições. 
+ 
+Conflito de atribuições é o procedimento incidental que visa dirimir a controvérsia entre dois ou mais órgãos do 
+Ministério Público acerca da responsabilidade ativa para a persecução penal. 
+ 
+1) MP/RR X MP/RR: PGJ de Roraima 
+2) MPF/BA X MPF/PE: CCR do MPF 
+3) MPM x MPF: PGR 
+4) MPF/RS x MP/SC: Atualmente, a competência é do CNMP 
+5) MP/ MG X MP/BA: Atualmente, a competência é do CNMP 
+ 
+CF/88 
+Art. 102. Compete ao Supremo Tribunal Federal, precipuamente, a guarda da Constituição, cabendo-lhe: 
+I - processar e julgar, originariamente: 
+(...) 
+
+ 
+ 
+29 
+www.g7juridico.com.br 
+f) as causas e os conflitos entre a União e os Estados, a União e o Distrito Federal, ou entre uns e outros, inclusive 
+as respectivas entidades da administração indireta; 
+ 
+STF: “Não cabe ao STF julgar conflitos de atribuição entre o Ministério Público Federal e os Ministérios Públicos 
+dos Estados. A questão não é jurisdicional, e sim administrativa. Logo, deve ser remetida ao Procurador-Geral da 
+República”. (STF, ACO 924/ ACO 1.394/ PET 4.706/ PET 4.863). 
+ 
+STF (ACO 843, Rel. Min. Alexandre de Moraes): o Plenário concluiu que não cabe ao STF julgar conflito de 
+atribuição entre o MPF e o MP Estadual, pois inexiste competência originária da corte constitucional neste caso. 
+Determinou, ademais, o encaminhamento dos autos ao Conselho Nacional do Ministério Público para, nos termos 
+do art. 130-A, §2º, incisos I e II, da CF, dirimir o conflito de atribuições. 
+ 
+Na visão do Min. Alexandre de Moraes, “(...) a interpretação sistemática da CF, após a edição a EC 45/2004, aponta 
+como mais razoável e compatível com a própria estrutura orgânica da Instituição reconhecer no Conselho Nacional 
+do Ministério Público a necessária atribuição para solucionar os conflitos de atribuição entre seus diversos ramos, 
+pois, constitucionalmente, tem a missão precípua de realizar o controle de atuação administrativa e financeira do 
+MP”.  
+ 
+ 
+ 
+ 
+ 

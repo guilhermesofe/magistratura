@@ -1,0 +1,925 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+INTENSIVO I 
+MARCELO NOVELINO 
+DIREITO CONSTITUCIONAL 
+AULA 12 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário 
+• 
+Representação de inconstitucionalidade estadual 
+• 
+Competência; 
+• 
+Legitimidade; 
+• 
+Parâmetro; 
+• 
+Objeto; e 
+• 
+Decisão de mérito. 
+• 
+REPRESENTAÇÃO  INTERVENTIVA 
+• 
+Aspectos introdutórios; 
+• 
+Espécies: 
+• 
+2.1) Representação interventiva federal; 
+• 
+2.2) Representação interventiva estadual. 
+• 
+CONTROLE DAS OMISSÕES INCONSTITUCIONAIS 
+o 
+Finalidade; 
+o 
+Tipo de pretensão deduzida em juízo; 
+o 
+Competência; 
+ 
+Bloco 1 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+Tema 1: Representação de inconstitucionalidade estadual 
+ 
+A representação de inconstitucionalidade estadual, segundo o professor, corresponde a uma “ADI estadual”. 
+ 
+Temas a serem trabalhados: 
+1) Competência; 
+2) Legitimidade; 
+3) Parâmetro; 
+4) Objeto; e 
+5) Decisão de mérito. 
+ 
+Previsão constitucional: 
+ 
+CF, art. 125, § 2º: “Cabe aos Estados a instituição de representação de inconstitucionalidade de leis ou atos 
+normativos estaduais ou municipais em face da Constituição Estadual, vedada a atribuição da legitimação para 
+agir a um único órgão”. 
+ 
+A Constituição de 1967/69 utilizava a denominação “representação de inconstitucionalidade”, substituída, na 
+Constituição de 1988, pelo termo “ação direta de inconstitucionalidade”.  
+ 
+Obs.: Na constituição anterior (1967/69), apenas um legitimado poderia propor a representação de 
+inconstitucionalidade (Procurador-Geral da República). Com a Constituição de 1988, o rol de legitimados foi 
+ampliado e o legislador constituinte originário, receoso de que as constituições estaduais adotassem o modelo 
+antigo e atribuíssem apenas ao Procurador-Geral de Justiça a legitimidade, vedou a legitimação ativa a um 
+único órgão. 
+ 
+1. Competência 
+ 
+A representação de inconstitucionalidade é um instrumento de controle concentrado-abstrato e, portanto, a 
+competência para processar e julgar somente poderá ser exercida por um único órgão do Poder Judiciário.  
+• 
+Assim, a competência para processar e julgar a representação de inconstitucionalidade é única e 
+exclusiva do Tribunal de Justiça, tendo como parâmetro a constituição do estado. 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+Questão: O STF tem competência para processar e julgar esse tipo de ação? 
+Não. Essa competência é única e exclusiva do Tribunal de Justiça e não pode ser atribuída a nenhum outro 
+órgão, nem mesmo ao STF. 
+ 
+ADI 717 MC/AC: “[...] Incompetência do Supremo Tribunal Federal para a apreciação e julgamento de ação 
+direta de inconstitucionalidade de textos normativos locais, frente a Constituição do Estado-Membro. Não 
+conhecimento da ação.” 
+ 
+• 
+O STF somente pode julgar ADI quando o parâmetro é a Constituição da República. 
+ 
+2. Legitimidade 
+ 
+O professor já explicou que o art. 103 da CF traz, no caso da ADI, ADC e ADPF, os legitimados ativos universais 
+e os legitimados ativos especiais (estes precisam demonstrar pertinência temática). 
+Já a legitimidade passiva é do Advogado-Geral da União que, na ADI, é a autoridade responsável pela defesa 
+do ato. 
+ 
+Questões:  
+Tais normas são de observância obrigatória pelos Estados? A legitimidade ativa para propor a representação 
+de inconstitucionalidade estadual deve seguir o modelo da ADI no âmbito federal? Além disso, a 
+constituição estadual precisa reproduzir o modelo do art. 103 da CF e precisa consagrar uma autoridade 
+simétrica ao AGU para defender  a constitucionalidade do ato impugnado? 
+Segundo o Supremo Tribunal Federal, a legitimidade ativa ou legitimidade passiva não estão consagradas em 
+normas de observância obrigatória pelos estados. Assim sendo, os estados-membros possuem liberdade para 
+colocar nas suas respectivas constituições os legitimados ativos e passivos que quiserem. Eles podem, 
+portanto, adotar o modelo de introversão (atribui a autoridades e órgãos públicos a legitimidade) e podem 
+adotar o modelo de extroversão (atribui a legitimidade a entidades privadas, como partidos políticos, 
+associações e entidades de classe). 
+ 
+• 
+Não pode haver legitimidade ativa atribuída a qualquer cidadão, pois, se isso ocorresse, seria um tipo 
+de ação popular e inviabilizaria o trabalho do TJ. 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+ADI 558 MC/RJ:“[...] : Argüição de invalidade, em face do modelo federal do art. 103 CF, da outorga de 
+legitimação ativa a deputados estaduais e comissões da Assembléia Legislativa, assim como aos procuradores-
+gerais do Estado e da Defensoria Pública: suspensão cautelar indeferida, a vista do art. 125, par. 2., da 
+Constituição Federal.” 
+ 
+Exemplo: 
+Constituição Estadual de Minas Gerais, art. 118: “São partes legítimas para propor ação direta de 
+inconstitucionalidade de lei ou ato normativo estadual ou municipal, em face desta Constituição: I – o 
+Governador do Estado; II – a Mesa da Assembleia; III – o Procurador-Geral de Justiça; IV – o Prefeito ou a Mesa 
+da Câmara Municipal; V – o Conselho da Ordem dos Advogados do Brasil, Seção do Estado de Minas Gerais; 
+VI – partido político legalmente instituído; VII – entidade sindical ou de classe com base territorial no Estado 
+– VIII – a Defensoria Pública”. 
+ 
+• 
+Observação: em 2011, a Constituição Estadual de Minas Gerais acrescentou a Defensoria Pública 
+como legitimada ativa. Até então, todos os incisos do art. 118 traziam legitimados correspondentes 
+aos do art. 103 da CF. 
+ 
+Do mesmo modo que ocorre com a legitimidade ativa, no caso da legitimidade passiva, como observado no 
+precedente abaixo, também não há exigência de simetria. Assim sendo, exemplificativamente, não precisa ser 
+o Procurador-geral do Estado quem defenderá o ato impugnado. 
+ 
+ADI 119/RO: “Não é inconstitucional norma da Constituição do Estado que atribui ao procurador da 
+Assembleia Legislativa ou, alternativamente, ao procurador-geral do Estado, a incumbência de defender a 
+constitucionalidade de ato normativo estadual questionado em controle abstrato de constitucionalidade na 
+esfera de competência do Tribunal de Justiça. Previsão que não afronta a CF, já que ausente o dever de 
+simetria para com o modelo federal, que impõe apenas a pluralidade de legitimados para a propositura da 
+ação (art. 125, § 2. º, CF/1988).” 
+ 
+3. Parâmetro (MP/PR 2019) 
+ 
+I - Normas da constituição estadual 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+Normas formalmente constitucionais no âmbito estadual servem como parâmetro para o controle de 
+constitucionalidade.  
+ 
+II- Tipologia das normas estaduais: 
+Existem vários tipos diferentes de normas de constituições estaduais. Algumas dessas normas serão vistas a 
+partir de agora: 
+ 
+a) Normas de mera repetição: são aquelas reproduzidas nas constituições dos estados por vontade pura e 
+simples do legislador constituinte estadual. 
+• 
+O legislador constituinte estadual reproduz a norma da CF/1988 porque ele quer e não porque está 
+obrigado. 
+• 
+A reprodução da norma é voluntária. 
+ 
+b) Normas de observância obrigatória  x normas de reprodução obrigatória 
+Observação: o professor faz uma distinção entre normas de reprodução obrigatória e normas de observância 
+obrigatória: 
+• 
+Normas de observância obrigatória: são aquelas que não se impõem compulsoriamente como 
+modelos a serem seguidos pelas constituições estaduais. A constituição estadual não é obrigada a 
+reproduzir aquela norma, no entanto, o modelo federal deve ser seguido se a constituição estadual 
+consagrar o tema em seu interior.  
+Exemplo: o art. 62 da Constituição Federal (medidas provisórias) é uma norma de observância 
+obrigatória pelos Estados. As constituições estaduais não são obrigadas a prever medidas provisórias 
+em seus textos, mas se trouxerem tal previsão, obrigatoriamente, deverão observar o modelo 
+estabelecido no âmbito federal. 
+ 
+• 
+Reprodução obrigatória (repetição obrigatória): são aquelas normas da Constituição Federal que, 
+obrigatoriamente, devem ser reproduzidas nas constituições estaduais.  
+• 
+Exemplo 1: o art. 61, § 1º da Constituição Federal elenca as matérias de iniciativa privativa do 
+Presidente da República. No âmbito estadual, obrigatoriamente, essas matérias têm que ser atribuídas 
+ao governador, mesmo que não haja previsão no texto da constituição estadual. 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+• 
+Exemplo 2: normas de organização e funcionamento dos Tribunais de Contas dos Estados – A CF/1988, 
+no seu art. 75, manda os estados-membros reproduzirem o modelo do TCU. Assim sendo, mesmo que 
+não haja nenhuma previsão na constituição estadual, trata-se de norma de repetição obrigatória. 
+ 
+• 
+O professor destaca que, neste caso, ainda que a constituição estadual não reproduza a norma da 
+CF/1988, a norma se considera implícita. 
+ 
+c) Normas remissivas: são aquelas cuja regulamentação é devolvida a outra norma, ou seja, a norma remissiva 
+não possui um conteúdo próprio, remetendo para outra o tratamento do tema.  
+ 
+Exemplos: 
+Constituição Estadual do Piauí, art. 5º: “O Estado assegura, no seu território e nos limites de sua competência, 
+a inviolabilidade dos direitos e garantias fundamentais que a Constituição Federal confere aos brasileiros e 
+aos estrangeiros residentes no país”. 
+ 
+• 
+Perceba que a constituição do estado do Piauí faz remissão aos direitos e garantias fundamentais 
+estabelecidos na Constituição Federal. 
+ 
+Questão 1: As normas de reprodução obrigatória, de observância obrigatória, de mera repetição e normas 
+remissivas servem de parâmetro para o controle no âmbito estadual?  
+Sim, toda norma da constituição do estado serve de parâmetro para o controle de constitucionalidade no 
+âmbito estadual. 
+ 
+Questão 2: As leis orgânicas municipais podem ser consideradas parâmetro para o controle no âmbito 
+estadual? 
+O STF adotou o entendimento de que leis orgânicas municipais não podem servir como parâmetro, ou seja, 
+não podem ser normas de referência. 
+ 
+STF – RE 175.087/RS: “EMENTA: Recurso Extraordinário. 2. Controle concentrado de constitucionalidade de 
+lei municipal em face da  Lei Orgânica do Município. Inexistência de previsão constitucional. 3. Recurso não 
+conhecido.” 
+ 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+Bloco 2 
+ 
+Questão 3: Normas da Constituição da República podem servir como parâmetro de controle no âmbito 
+estadual?  
+Em regra, não se admite norma da Constituição da República. No entanto, existe uma exceção: trata-se da 
+hipótese de normas de reprodução obrigatória pelos estados.   
+ 
+STF - RE 650.898/RS: “Tribunais de Justiça podem exercer controle abstrato de constitucionalidade de leis 
+municipais utilizando como parâmetro normas da Constituição Federal, desde que se trate de normas de 
+reprodução obrigatória pelos Estados”. 
+ 
+RE 598.016 AgR/MA: “A omissão da Constituição estadual não constitui óbice a que o Tribunal de Justiça local 
+julgue a ação direta de inconstitucionalidade contra lei municipal que cria cargos em comissão em confronto 
+com o art. 37, V, da Constituição do Brasil, norma de reprodução obrigatória.” 
+ 
+• 
+O professor destaca novamente que, ainda que a constituição estadual não reproduza a norma da 
+CF/1988, ela se considera implícita na constituição estadual.  
+ 
+Questão 4: E se o TJ considerar o próprio parâmetro inconstitucional?  Neste caso, o TJ poderia, de ofício, 
+analisar a constitucionalidade da norma da constituição estadual em face da CF/1988? 
+Exemplificativamente: imagine que foi proposta uma ADI estadual no TJ questionando uma lei municipal em 
+face da constituição estadual. O TJ, ao analisar a ADI, observa que, na verdade, o dispositivo suscitado como 
+parâmetro, constante na constituição estadual, é inconstitucional, pois ele viola um dispositivo da CF/1988. 
+• 
+Neste exemplo, o dispositivo da constituição estadual é o parâmetro de controle e não o objeto do 
+controle.  
+Conforme já visto, no controle concentrado-abstrato, como o objeto do pedido é a declaração de 
+inconstitucionalidade, não pode o tribunal, de ofício, reconhecer a inconstitucionalidade (em regra). 
+ 
+No caso do exemplo, a análise da constitucionalidade da constituição estadual é questão prejudicial de mérito 
+e deve ser analisada antes de o TJ verificar se a lei municipal é incompatível (ou não) com a constituição do 
+estado.  
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+Assim sendo, o TJ, ao analisar a ação, como questão prejudicial de mérito, verificará se a constituição estadual 
+é compatível com a CF/1988.  
+ 
+• 
+Se o TJ entender que ela não é compatível com a CF/1988, o julgamento do mérito fica prejudicado. 
+Nesta situação, o TJ, de ofício, reconhece a inconstitucionalidade do parâmetro da constituição 
+estadual em face de uma norma da CF/1988. 
+ 
+Observação: neste caso, como o TJ vai julgar norma da constituição estadual tendo como parâmetro uma 
+norma da CF/1988, e como é o STF que é o guardião da Constituição da República, da decisão do TJ caberá um 
+Recurso Extraordinário para o STF, de modo que a Corte possa dar a última palavra acerca da 
+inconstitucionalidade. 
+ 
+4. Objeto 
+A lei federal deve observar a constituição dos estados? Não, pois isso seria totalmente inviável, haja vista a 
+existência de 26 estados, mais o DF. 
+ 
+I - O objeto da representação de inconstitucionalidade no âmbito estadual podem ser leis ou atos normativos 
+estaduais ou municipais (do respectivo estado). 
+ 
+II - “Simultaneus processus” (Trata-se de hipótese de simultaneidade de processos): a lei estadual pode ser 
+objeto de uma representação de inconstitucionalidade no TJ, tendo como parâmetro a constituição estadual 
+e, também, ser objeto de uma ADI no Supremo Tribunal Federal, tendo como parâmetro a Constituição 
+Federal. 
+ 
+Questão:  O que acontece no caso de existência de simultaneidade de processos com o mesmo objeto?  
+Havendo processos simultâneos, a ação no TJ deve ser suspensa para aguardar o resultado do julgamento da 
+ADI no Supremo Tribunal Federal.  
+Se o STF afirmar que a lei estadual é incompatível com a CF, não há motivos para o TJ julgar a ADI (perda de 
+objeto). Se o STF declara que a lei estadual é constitucional, a ADI perante o TJ prossegue, pois o parâmetro é 
+diferente (a norma pode ser constitucional em face da CF, mas pode ser inconstitucional em face da 
+constituição do estado – desde que seja norma que não seja de observância obrigatória). 
+ 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+STF - ADI 3.482/DF: “EMENTA: Ajuizamento de ações diretas de inconstitucionalidade tanto perante o 
+Supremo Tribunal Federal (CF, art. 102, i, “a”) quanto perante tribunal de justiça local (CF, art. 125, § 2º). 
+Processos de fiscalização concentrada nos quais se impugna o mesmo diploma normativo emanado de 
+estado-membro ou do distrito federal, não obstante contestado, perante o tribunal de justiça, em face de 
+princípios inscritos na carta política local impregnados de predominante coeficiente de federalidade (...). 
+Ocorrência de “simultaneus processus”. Hipótese de suspensão prejudicial do processo de controle 
+normativo abstrato instaurado perante o tribunal de justiça local. Necessidade de se aguardar, em tal caso, 
+a conclusão, pelo Supremo Tribunal Federal, do julgamento da ação direta. Doutrina. Precedentes (STF)”. 
+ 
+O STF pode julgar improcedente uma ADI e o TJ procedente em se tratando do mesmo objeto?  
+Conforme já estudado, as decisões proferidas pelo STF em controle abstrato possui efeitos erga omnes e 
+vinculante. Assim sendo, se o STF declara que a lei estadual é inconstitucional em face da CF/1988, ela não 
+poderá mais ser aplicada. 
+Se o STF declara que a lei questionada não viola a Constituição Federal, a decisão do TJ pode ser diversa. 
+✓ Tal decisão também possui efeito vinculante, mas o parâmetro utilizado pelo STF, ao julgar a ADI, foi 
+norma da Constituição Federal. Por outro lado, o Tribunal de Justiça, ao julgar a ADI estadual, levará 
+em conta outro parâmetro: a constituição estadual, salvo se for norma de reprodução ou de 
+observância obrigatória.  
+✓ Em suma: é possível que o Tribunal de Justiça julgue a ação procedente, pois os parâmetros podem 
+ser distintos. Neste caso, o STF poderá dizer que a norma é constitucional, pois não viola a CF/1988; 
+mas o TJ poderá declarar a norma inconstitucional, porque ela viola dispositivo típico da constituição 
+do estado. 
+ 
+Questão: O que ocorre se, por algum motivo, não houver a suspensão do julgamento da ADI estadual no TJ? 
+Se, por qualquer razão, o TJ realizar o julgamento da ação, a ADI (no STF) ficará prejudicada? 
+Depende. Se o TJ disser que a lei é inconstitucional em face da constituição do estado e se a norma não for de 
+reprodução obrigatória ou de mera repetição, o julgamento da ADI no âmbito estadual torna prejudicada a 
+ação no STF. Isso porque, se a ADI estadual é inconstitucional em face da constituição do estado e este tem 
+autonomia para tratar da matéria, não há motivos para a análise do STF. 
+Por outro lado, se a norma da constituição estadual for norma de reprodução obrigatória ou de mera 
+repetição, a última palavra será do STF. 
+ 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+STF – ADI 3.659/AM: “[…] 1. Coexistindo ações diretas de inconstitucionalidade de um mesmo preceito 
+normativo estadual, a decisão proferida pelo Tribunal de Justiça somente prejudicará a que está em curso 
+perante o STF se for pela procedência e desde que a inconstitucionalidade seja por incompatibilidade com 
+dispositivo constitucional estadual tipicamente estadual (= sem similar na Constituição Federal). 2. Havendo 
+declaração de inconstitucionalidade de preceito normativo estadual pelo Tribunal de Justiça com base em 
+norma constitucional estadual que constitua reprodução (obrigatória ou não) de dispositivo da Constituição 
+Federal, subsiste a jurisdição do STF para o controle abstrato tendo por parâmetro de confronto o dispositivo 
+da Constituição Federal reproduzido.”  
+ 
+Bloco 3 
+5. Decisão de mérito 
+Como visto nas aulas passadas, no controle abstrato, a pretensão é deduzida em juízo em um processo 
+constitucional objetivo, ou seja, sem partes formais. Assim, o controle abstrato, por sua própria natureza, 
+produz sempre uma eficácia “erga omnes”, isto é, a decisão dada pelo TJ é válida para todos 
+indistintamente. 
+ 
+✓ O controle abstrato se caracteriza pela ausência de partes formais (autor e réu) e pela existência de 
+legitimados. Não havendo partes formais, não há que se falar em efeitos “inter partes”.  
+ 
+Questão: Da decisão proferida pelo TJ nessas ações cabe RE para o STF? 
+Sim. Há duas hipóteses em que caberá Recurso Extraordinário para o STF da decisão proferida pelo Tribunal 
+de Justiça: 
+• 
+Parâmetro inconstitucional: como visto, o Tribunal de Justiça poderá, de ofício, declarar que o 
+parâmetro da constituição estadual invocado é incompatível com a Constituição da República. Desta 
+decisão, caberá RE para o STF, porque o parâmetro deixou de ser a constituição do estado e passou a 
+ser a Constituição Federal. 
+• 
+Parâmetro for dispositivo interpretado contrariamente ao sentido da norma de observância 
+obrigatória: se o parâmetro da constituição estadual é norma de observância obrigatória e se o 
+Tribunal de Justiça conferiu uma interpretação diferente/contrária da interpretação conferida pelo 
+Supremo a um dispositivo da Constituição Federal, a decisão do TJ está violando a Constituição 
+Federal. Logo, cabe um RE para que o guardião da Constituição (STF) possa se manifestar a respeito 
+do tema. 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+STF - Rcl 383/SP: “[...] Admissão da propositura da ação direta de inconstitucionalidade perante o Tribunal de 
+Justiça local, com possibilidade de recurso extraordinário se a interpretação da norma constitucional 
+estadual, que reproduz a norma constitucional federal de observância obrigatória pelos Estados, contrariar 
+o sentido e o alcance desta...”. 
+ 
+STF - AI 694.299 AgR/RJ: “[...] 1. Para que seja admissível recurso extraordinário de ação direta de 
+inconstitucionalidade processada no âmbito do Tribunal local, é imprescindível que o parâmetro de controle 
+normativo local corresponda à norma de repetição obrigatória da Constituição Federal. 2. Inadmissível, em 
+recurso extraordinário, a análise da legislação local. Incidência da Súmula nº 280 do Supremo Tribunal Federal. 
+3. Agravo regimental a que se nega provimento.” 
+ 
+A decisão do STF neste Recurso Extraordinário terá eficácia erga omnes nacional (ao contrário da decisão do 
+TJ, a qual tem eficácia erga omnes apenas dentro do respectivo estado). 
+ 
+STF – RE 187.142/RJ: “(...) E, em questão de ordem levantada pelo Presidente (Ministro Moreira Alves), decidiu 
+que a decisão tomada, como a presente, em recurso extraordinário interposto em Ação Direta de 
+Inconstitucionalidade estadual, tem eficácia erga omnes, por se tratar de controle concentrado, eficácia essa 
+que se estende a todo o território nacional.” 
+ 
+Outras ações de controle normativo abstrato 
+ 
+➢ ADO 
+Questão: É possível que uma constituição estadual consagre esse tipo de ação? 
+Estados que preveem expressamente a ADO: - AC, AL, AM, CE, ES, GO, MA, MG, MS, MT, PB, PE, PI, PR, RJ, 
+RN, RO, RS, SC, SE, SP. 
+ 
+✓ No direito brasileiro, não há nenhum empecilho para que estados-membros tragam a previsão de ADO 
+em âmbito estadual. 
+✓ Não há inconstitucionalidade nisso, pois, se os estados podem consagrar a inconstitucionalidade por 
+ação, não há problemas em consagrá-la por omissão. 
+✓ A ADO é, na verdade, uma ação direta de inconstitucionalidade que ocorre em virtude de uma omissão 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+do Poder Público. Assim sendo, mesmo antes de ela ser prevista na CF/1988, o STF já admitia o 
+controle de omissões inconstitucionais por meio da ADI. 
+ 
+O STF concluiu pela constitucionalidade da previsão: 
+RE 148.283/MA: “[...] AÇÃO DECLARATÓRIA DE INCONSTITUCIONALIDADE POR OMISSÃO DE MEDIDA PARA 
+TORNAR EFETIVA NORMA DA CARTA ESTADUAL. ACÓRDÃO DO TRIBUNAL DE JUSTIÇA LOCAL, DECLINATÓRIO 
+DA COMPETÊNCIA 
+PARA O STF. [...] Ação que a Carta Política do Estado do Maranhão, na conformidade do art. 125, § 2º, da CF, 
+incluiu na 
+competência do Tribunal de Justiça (art. 80, § 1º, I). Recurso extraordinário conhecido e provido.” 
+ 
+➢ ADC 
+Questão: É possível que uma constituição estadual consagre esse tipo de ação? 
+A ADC é uma ação declaratória de constitucionalidade e nem existia originariamente na CF/1988 (sendo criada 
+por emenda). Quando ela foi criada, uma comissão de juristas arguiu vários pontos de incompatibilidade 
+(principiológica) com a CF e o STF rechaçou esses pontos afirmando ser ação de processo constitucional 
+objetivo, dizendo ainda que a presunção de constitucionalidade é relativa, podendo ser afastada no caso 
+concreto. 
+ 
+Obs.: a lei orgânica do DF  e a constituição do estado de Minas Gerais consagram essa ação. 
+✓ O STF não considerou essa previsão como sendo inconstitucional. 
+ 
+Exemplos:  
+Lei n. 11.697/2008, art. 8º: “Compete ao Tribunal de Justiça: 
+I – processar e julgar originariamente: (...) 
+o) a ação declaratória de constitucionalidade de lei ou ato normativo do Distrito Federal em face de sua Lei 
+Orgânica”. 
+ 
+CE/MG, art. 118, §7º: “As decisões definitivas de mérito proferidas pelo Tribunal de Justiça nas ações diretas 
+de inconstitucionalidade e nas ações declaratórias de constitucionalidade produzirão eficácia contra todos e 
+efeito vinculante relativamente aos demais órgãos do Poder Judiciário e à administração pública direta e 
+indireta nas esferas estadual e municipal.” 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+➢ ADPF 
+Questão: É possível que uma constituição estadual consagre esse tipo de ação? 
+Há divergências na doutrina sobre o seu cabimento, já que se trata de ação com caráter subsidiário, ou seja, 
+em âmbito federal, ela pode ser utilizada sempre que não houver outro meio igualmente eficaz para sanar a 
+lesividade. 
+ 
+Não há na jurisprudência do STF nenhuma declaração de inconstitucionalidade de normas de constituições 
+estaduais que tragam a previsão da ADPF.  
+ 
+Obs.: Dentre os estados que consagram tal ação, é possível citar como exemplos as constituições de Alagoas 
+e Rio Grande do Norte. 
+ 
+CE/AL, art. 133: “Compete ao Tribunal de Justiça, precipuamente, a guarda da Constituição do Estado de 
+Alagoas, cabendo-lhe, privativamente: 
+(...) 
+IX – processar e julgar, originalmente: 
+r) a arguição de descumprimento de preceito fundamental decorrente desta Constituição”. 
+ 
+CE/RN, art. 71. O Tribunal de Justiça tem sede na Capital e Jurisdição em todo o território estadual, 
+competindo-lhe, precipuamente, a guarda desta Constituição, com observância da Constituição Federal, e: 
+I – processar e julgar, originariamente: 
+a) a arguição de descumprimento de preceito fundamental decorrente desta Constituição, na forma de lei” 
+ 
+Suspensão da execução de lei (controle difuso) 
+ 
+Uma decisão do TJ no controle difuso-incidental (efeitos apenas inter partes) pode ser comunicada ao 
+legislativa para a suspensão da lei? 
+O STF tem o entendimento de que esta regulamentação está dentro da autonomia federativa dos estados 
+membros. Assim sendo, cada estado-membro pode dispor da matéria como bem entender. Se ele quiser 
+atribuir a competência sempre à Assembleia Legislativa, independente de ser lei estadual ou municiapl, ele 
+pode. 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+- TJ comunica à AL (Lei E e M):  
+ 
+- AM, MS, RN, RS, TO, SE;   
+ 
+- TJ comunica à AL (Lei E) ou à CM (Lei M): 
+  
+- Demais Estados. 
+ 
+Resumindo: No Brasil, há a adoção de dois modelos: 
+1º Modelo:  Algumas constituições estaduais preveem que o TJ deve sempre comunicar a Assembleia 
+Legislativa, seja no caso de lei estadual ou municipal.  
+Exemplos: RS, RN, MS, TO, SE e AM. 
+ 
+2º Modelo: Nos demais Estados da Federação, a constituição prevê que o TJ comunica a Assembleia 
+Legislativa, no caso de lei estadual; ou a Câmara Municipal, na hipótese de lei municipal. 
+ 
+✓ De acordo com o STF, ambos os modelos são compatíveis com a Constituição Federal. Segundo o 
+Tribunal Superior, os Estados têm autonomia para escolher qualquer um dos dois modelos. 
+ 
+Tema 2: Representação interventiva 
+A representação interventiva é uma ação de controle concentrado, porque se concentra no STF, em âmbito 
+federal; e, nos âmbitos locais, no TJ. Entretanto, não se trata de ação de controle concentrado abstrato, mas 
+sim ação de controle concentrado-concreto. 
+ 
+Temas a serem abordados: 
+1) Aspectos introdutórios 
+2) Espécies: 
+• 
+2.1) Representação interventiva federal; 
+• 
+2.2) Representação interventiva estadual. 
+ 
+Bloco 4 
+ 
+1. Aspectos introdutórios 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+1.1. Base normativa 
+A CF/1988 prevê a representação interventiva nos artigos 35 e 36: 
+ 
+• 
+CF, art. 35, IV: representação interventiva estadual. 
+• 
+CF, art. 36, III: representação interventiva federal. 
+ 
+A regulamentação no âmbito federal foi feita pela Lei n. 12.562/11. 
+ 
+1.2. Surgimento 
+O surgimento da representação interventiva ocorreu com a Constituição da República dos Estados Unidos do 
+Brasil de 1934 (art. 12, § 2º). 
+A representação interventiva foi a primeira ação de controle concentrado do direito brasileiro. Trata-se de 
+ação de controle concentrado-incidental.  
+ 
+1.3. Natureza 
+A representação interventiva é um instrumento de controle concentrado incidental, porque a competência é 
+reservada ao STF (representação interventiva federal) ou Tribunal de Justiça (representação interventiva 
+estadual).  
+ 
+É instrumento de controle concentrado-concreto, pois a pretensão é deduzida em juízo através de processo 
+constitucional subjetivo, ou seja, por meio de processo com partes formais. 
+• 
+Processo constitucional subjetivo: União x Estado – representação interventiva federal. 
+• 
+Processo constitucional subjetivo:  Estado x município – representação interventiva estadual. 
+ 
+2.1. Representação interventiva federal 
+ 
+CF, art. 36: “A decretação da intervenção dependerá: 
+(...) 
+III- de provimento, pelo Supremo Tribunal Federal, de representação do Procurador-Geral da República, na 
+hipótese do art. 34, VII, e no caso de recusa à execução de lei federal. (...)”. 
+ 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+✓ O único legitimado para propor essa ação no âmbito federal é o Procurador-Geral da República. 
+✓ Essa representação pode ocorrer em duas hipóteses: quando houver violação do art. 34, VII (princípios 
+constitucionais sensíveis) e no caso de recusa à execução de lei federal. 
+ 
+• 
+Princípios constitucionais sensíveis: são aqueles que, se violados, podem gerar uma intervenção 
+federal no Estado. 
+ 
+ 
+CF, art. 34: “A União não intervirá nos Estados nem no Distrito Federal, exceto para: (...) 
+VII - assegurar a observância dos seguintes princípios constitucionais: 
+a) forma republicana, sistema representativo e regime democrático; 
+b) direitos da pessoa humana; 
+c) autonomia municipal; 
+d) prestação de contas da administração pública, direta e indireta; 
+e) aplicação do mínimo exigido da receita resultante de impostos estaduais, compreendida a proveniente de 
+transferências, na manutenção e desenvolvimento do ensino e nas ações e serviços públicos de saúde”. 
+ 
+✓ O Presidente da República não pode, simplesmente, decretar a intervenção nesses casos, pois há um 
+pressuposto: provimento pelo STF da representação interventiva.  
+ 
+2.1.1. Legitimidade ativa 
+O Procurador-Geral da República é o único legitimado para ajuizar a representação interventiva. 
+ 
+O Procurador-Geral da República age como substituto processual, atuando na defesa do interesse da 
+coletividade. 
+ 
+2.1.2. Parâmetro 
+Conforme visto anteriormente, há duas espécies de parâmetro na representação interventiva federal: 
+• 
+Princípios constitucionais sensíveis (CF, art. 34, VII). 
+• 
+Recusa à execução de lei federal (CF, art. 34, VI). 
+ 
+A recusa à execução de lei federal é objeto de divergência doutrinária: 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+• 
+Gilmar Mendes defende que se trata de hipótese de representação interventiva. 
+• 
+José Afonso da Silva chama de “representação interventiva” apenas quando o parâmetro se refere 
+aos “princípios constitucionais sensíveis”. Se a ação for ajuizada em virtude de recusa à execução da 
+lei federal por parte do estado, ele denomina a ação de “ação de executoriedade de lei”. 
+ 
+2.1.3. Liminar 
+ 
+Questão: Cabe liminar nessas ações? 
+Até 2011, a jurisprudência do STF não admitia o cabimento de liminar em representação interventiva. Com o 
+advento da Lei n. 12.562/11, esta concessão de liminar passou a ser admitia. 
+ 
+Lei 12.562/2011, art. 5º: “O Supremo Tribunal Federal, por decisão da maioria absoluta de seus membros, 
+poderá deferir pedido de medida liminar na representação interventiva”. (dispositivo semelhante ao da 
+ADPF) 
+ 
+Lei n. 12.562/11, art. 5º, § 2º: “A liminar poderá consistir na determinação de que se suspenda o andamento 
+de processo ou os efeitos de decisões judiciais ou administrativas ou de qualquer outra medida que apresente 
+relação com a matéria objeto da representação interventiva”. 
+ 
+2.1.4. Decisão de mérito 
+ 
+I– Natureza: a decisão não é iminentemente jurídica, mas sim político-administrativa. 
+ 
+Prevalece o entendimento de que a natureza dessa decisão é político-administrativa. 
+Em suma: o STF não fará uma análise puramente jurídica, mas levará em consideração aspectos políticos e 
+administrativos para julgar procedente ou não a representação.  
+ 
+II – Quórum 
+É necessária a presença de, pelo menos, 8 ministros. Desses 8 ministros, para haver o julgamento (procedente 
+ou improcedente), são necessários, ao menos, 6 votos. 
+ 
+III- Efeitos: 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+Os efeitos da decisão de mérito estão previstos no art. 11 da Lei 12.562/11: 
+ 
+Lei n. 12.562/11, art. 11: “Julgada a ação, far-se-á a comunicação às autoridades ou aos órgãos responsáveis 
+pela prática dos atos questionados, e, se a decisão final for pela procedência do pedido formulado na 
+representação interventiva, o Presidente do Supremo Tribunal Federal, publicado o acórdão, levá-lo-á ao 
+conhecimento do Presidente da República para, no prazo improrrogável de até 15 (quinze) dias, dar 
+cumprimento aos §§ 1º e 3º do art. 36 da Constituição Federal”. 
+ 
+O STF comunica as autoridades responsáveis pela prática dos atos questionados e, se a decisão da Corte for 
+pela procedência, será levada ao conhecimento do Presidente da República para que ele  possa decretar a 
+intervenção. 
+ 
+Questão: O ato do Presidente da República de dar cumprimento à intervenção é um ato vinculado ou 
+discricionário?  
+Prevalece o entendimento de que se trata de ato vinculado. 
+ 
+Atenção: Da decisão proferida pelo STF, não cabe recurso (exceto embargos de declaração). Também não 
+cabe ação rescisória. 
+ 
+Lei n. 12.562/11, art. 12: “A decisão que julgar procedente ou improcedente o pedido da representação 
+interventiva é irrecorrível, sendo insuscetível de impugnação por ação rescisória”. 
+ 
+2.2. Representação interventiva estadual 
+ 
+2.2.1. Competência 
+A competência para a representação interventiva estadual é exclusiva do Tribunal de Justiça, conforme art. 
+35, CF: 
+ 
+CF, art. 35: “O Estado não intervirá em seus Municípios, nem a União nos Municípios localizados em Território 
+Federal, exceto quando: (...) 
+IV - o Tribunal de Justiça der provimento a representação para assegurar a observância de princípios indicados 
+na Constituição Estadual, ou para prover a execução de lei, de ordem ou de decisão judicial”. 
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+✓ Observação: a União não pode intervir em municípios localizados nos estados, mas ela pode intervir 
+em municípios localizados em território federal (caso algum território seja criado).  
+✓ Parâmetro: Para assegurar o provimento de ordem ou decisão judicial, cabe a representação 
+interventiva estadual no município. 
+ 
+2.2.2. Legitimidade ativa 
+A legitimidade ativa é somente do Procurador-Geral de Justiça. 
+ 
+Súmula 614, STF: “Somente o Procurador-Geral da Justiça tem legitimidade para propor ação direta 
+interventiva por 
+inconstitucionalidade de lei municipal”. 
+ 
+Da decisão proferida pelo TJ na representação interventiva, cabe recurso extraordinário para o STF?  
+ 
+Súmula 637, STF: “Não cabe recurso extraordinário contra acórdão de Tribunal de Justiça que defere pedido 
+de intervenção estadual em município”. 
+ 
+A natureza da decisão é político-administrativa. O Tribunal de Justiça, assim como o Supremo, vai analisar 
+politicamente a viabilidade ou não da decretação da intervenção. Por isso, o STF sumulou o entendimento de 
+que não cabe RE da decisão do TJ. 
+ 
+Bloco 5 
+ 
+Tema 3: Controle das omissões inconstitucionais 
+ 
+Temas a serem abordados (ADO e mandado de injunção): 
+1) Finalidade; 
+2) Tipo de pretensão deduzida em juízo; 
+3) Competência; 
+4) Legitimidade ativa; 
+5) Legitimidade passiva; 
+
+ 
+ 
+20 
+www.g7juridico.com.br 
+6) Parâmetro; 
+7) Objeto; 
+8) Liminar; 
+9) Decisão de mérito. 
+ 
+I) Ação direta de inconstitucionalidade por omissão (ADO): CRFB/88, Art. 103, § 2º; Lei 12.063/2009. 
+ 
+A ação direta de inconstitucionalidade por omissão (ADO) está prevista na Constituição Federal em seu art. 
+103, § 2º. Tal ação é regulamentada pela Lei n. 12.063/09 (esta lei incluiu dispositivos na Lei n. 9.868/99). 
+ 
+II) Mandado de injunção (MI): CRFB/88, Art. 5º, LXXI; Lei 13.300/2016 => aplicação subsidiária: Lei do MS e 
+CPC. 
+O mandado de injunção (MI) está previsto no art. 5º, LXXI da Constituição Federal e foi regulamentado pela 
+Lei n. 13.300/16. 
+✓ O professor destaca que o mandado de injunção somente foi regulamentado quase 30 anos depois da 
+promulgação da CF/1988. 
+ 
+Mesmo havendo regulamentação específica para o mandado de injunção, a própria Lei n. 13.300/16 prevê a 
+aplicação subsidiária das normas da Lei do Mandado de Segurança e do Código de Processo Civil (art. 14, Lei 
+13.300/16). 
+ 
+✓ A Lei do Mandado de Segurança era a legislação aplicada antes do surgimento da Lei n. 13.300/16.  
+ 
+CF, art. 103, § 2º: “Declarada a inconstitucionalidade por omissão de medida para tornar efetiva norma 
+constitucional, será dada ciência ao Poder competente para a adoção das providências necessárias e, em se 
+tratando de órgão administrativo, para fazê-lo em trinta dias”. 
+ 
+CF, art. 5º, LXXI: “conceder-se-á mandado de injunção sempre que a falta de norma regulamentadora torne 
+inviável o exercício dos direitos e liberdades constitucionais e das prerrogativas inerentes à nacionalidade, à 
+soberania e à cidadania”. 
+ 
+Análise comparativa: ADO x MI 
+
+ 
+ 
+21 
+www.g7juridico.com.br 
+ 
+I – Finalidade 
+A partir da análise dos dois dispositivos constitucionais mencionados, é possível identificar as diferentes 
+finalidades dessas ações. 
+• 
+ADO: tem por finalidade tornar efetiva norma constitucional. Em outras palavras, o objetivo principal 
+da ADO é evitar que a Constituição Federal seja violada por omissão dos Poderes Públicos, isto é, visa 
+a proteger a ordem constitucional objetiva. Portanto, a ADO é uma ação de controle abstrato. 
+ 
+• 
+Mandado de injunção: A finalidade direta do mandado de injunção é assegurar o exercício dos 
+direitos, liberdades e prerrogativas. A viabilização do exercício de direitos é feita por meio do controle 
+concreto, que é aquele que tem por finalidade precípua a proteção de direitos subjetivos. 
+ 
+Observações: 
+✓ No controle abstrato, a finalidade principal é proteger a ordem constitucional objetiva.  
+✓ No controle concreto, a finalidade principal é a proteção de direitos subjetivos.  
+ 
+II - Tipo de pretensão deduzida em juízo 
+A pretensão, nestas duas ações, é deduzida em juízo por meio de diferentes tipos de processos. 
+ 
+• 
+ADO: a pretensão é deduzida em juízo através de um processo constitucional objetivo (inexistência 
+de partes formais). Há apenas legitimados. 
+• 
+Mandado de injunção: a pretensão é deduzida em juízo através de um processo constitucional 
+subjetivo (há partes formais).  
+ 
+III – Competência 
+ 
+• 
+ADO (instrumento de controle concentrado):  
+o Na esfera federal, a competência é reservada do STF quando o parâmetro é a Constituição Federal. 
+o No âmbito estadual, a competência é reservada ao TJ quando o parâmetro é a constituição do estado. 
+ 
+• 
+Mandado de injunção (instrumento de controle difuso-limitado).  
+Esse controle é difuso e limitado: 
+
+ 
+ 
+22 
+www.g7juridico.com.br 
+o Difuso: não se restringe somente a um determinado órgão do Poder Judiciário. Portanto, a 
+competência para processar e julgar o mandado de injunção é aberta. 
+o Limitado: porque é necessária a previsão no texto constitucional ou no texto legal para que um 
+tribunal ou um juiz exerça esse controle.  
+ 
+A Lei 13.300/2016 não define quais são os órgãos competentes para processar e julgar o mandado de injunção. 
+A previsão de competência somente se encontra na Constituição Federal de 1988 e nas constituições 
+estaduais. 
+ 
+A Constituição Federal prevê diretamente a competência de alguns tribunais para o mandado de injunção. São 
+eles: STF, STJ, TSE e TRE. 
+ 
+Obs.: O professor destaca, contudo que, indiretamente, há previsão dessa competência para outros tribunais. 
+Veja o disposto no art. 102 da CF: 
+ 
+CF, art. 102: “Compete ao Supremo Tribunal Federal, precipuamente, a guarda da Constituição, cabendo-lhe:  
+I - processar e julgar, originariamente: 
+(...) 
+q) o mandado de injunção, quando a elaboração da norma regulamentadora for atribuição do Presidente da 
+República, do Congresso Nacional, da Câmara dos Deputados, do Senado Federal, das Mesas de uma dessas 
+Casas Legislativas, do 
+Tribunal de Contas da União, de um dos Tribunais Superiores, ou do próprio Supremo Tribunal Federal; 
+(...)”. 
+ 
+Além da competência originária, o STF também possui uma competência recursal ordinária para processar e 
+julgar o MI sempre que a decisão for denegatória. 
+ 
+CF, art. 102: “II- julgar, em recurso ordinário: 
+a) o habeas corpus, o mandado de segurança, o habeas data e o mandado de injunção decididos em única 
+instância pelos Tribunais Superiores, se denegatória a decisão. 
+(...)”. 
+ 
+
+ 
+ 
+23 
+www.g7juridico.com.br 
+✓ Desse dispositivo, parte da doutrina retira a competência dos tribunais superiores. 
+✓ Observe que a CF/1988 (em seu art. 102, II, “a”), indiretamente, conferiu uma competência originária 
+aos tribunais superiores (STJ, STM, TSE, TST) para que eles possam processar e julgar o MI. 
+ 
+STJ: possui competência originária para processar e julgar o MI. 
+ 
+CF, art. 105: “Compete ao Superior Tribunal de Justiça: 
+I - processar e julgar, originariamente: (...) 
+h) o mandado de injunção, quando a elaboração da norma regulamentadora for atribuição de órgão, entidade 
+ou autoridade federal, da administração direta ou indireta, excetuados os casos de competência do Supremo 
+Tribunal Federal e dos órgãos da Justiça Militar, da Justiça Eleitoral, da Justiça do Trabalho e da Justiça Federal; 
+(...)”. 
+ 
+✓ Observação: no caso da Justiça Militar, da Justiça Eleitoral, da Justiça do Trabalho e da Justiça Federal, 
+a CF não prevê expressamente (diretamente) a competência para processar e julgar o mandado de 
+injunção. Entretanto, pela leitura do art. 105, I, “h”, CF, é possível verificar que, indiretamente, a 
+competência é atribuída a estes órgãos. 
+ 
+TSE e TRE: no caso da justiça eleitoral, há um dispositivo que prevê uma competência recursal para o TSE das 
+decisões proferidas pelo TRE. Essa previsão significa que a CF/1988 admite a competência desses dois 
+tribunais. 
+ 
+CF, art. 121: “(...). 
+§ 4º: “Das decisões dos Tribunais Regionais Eleitorais somente caberá recurso quando: (...) 
+V - denegarem habeas corpus, mandado de segurança, habeas data ou mandado de injunção”. 
+ 
+Justiça Federal: a justiça federal teve a sua competência reconhecida pelo STF em mais de uma oportunidade. 
+ 
+STF - MI 571 QO/SP: “EMENTA: Mandado de injunção: omissão normativa imputada a autarquia federal (Banco 
+Central do Brasil): competência originária do Juiz Federal e não do Supremo Tribunal, nem do Superior Tribunal 
+de Justiça: inteligência da ressalva final do art. 105, I, h, da Constituição.” 
+ 
+
+ 
+ 
+24 
+www.g7juridico.com.br 
+STF- MI 193/DF: “Tratando-se de mandado de injunção diante de omissão apontada em relação à norma 
+emanada do Conselho Nacional de Trânsito - CONTRAN, órgão autônomo vinculado ao Ministério das Cidades 
+e presidido pelo titular do Departamento Nacional de Trânsito, a competência para processar e julgar o 
+mandado de injunção é da Justiça Federal, nos termos do art. 109, I, da Constituição Federal. 2. Mandado de 
+injunção não conhecido.” 
+ 
+No âmbito estadual, cada constituição tem autonomia para atribuir esta competência a órgãos do respectivo 
+TJ. A competência pode ser atribuída apenas ao Tribunal de Justiça ou ao Tribunal de Justiça e aos juízes de 
+direito de 1º grau.  
+ 
+Exemplo: a Constituição de Minas Gerais prevê que, quando a omissão for imputada à autoridade estadual, a 
+competência originária será do TJ/MG. Se a autoridade for municipal, a competência será do juiz de direito. 
+ 
+Constituição do Estado de Minas Gerais: 
+Art. 106: “Compete ao Tribunal de Justiça:  
+(...) 
+f) mandado de injunção, quando a elaboração da norma regulamentadora for atribuição de órgão, de entidade 
+ou de autoridade estadual da administração direta ou indireta;” 
+ 
+Art. 113, parágrafo único: “Compete ao Juiz de Direito julgar mandado de injunção quando a norma 
+regulamentadora for atribuição do Prefeito, da Câmara Municipal ou de sua Mesa Diretora, ou de autarquia 
+ou fundação pública municipais”. 
+ 
+ 

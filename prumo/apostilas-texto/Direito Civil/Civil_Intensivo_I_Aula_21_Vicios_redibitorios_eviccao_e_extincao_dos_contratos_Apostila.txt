@@ -1,0 +1,560 @@
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+INTENSIVO I 
+DIREITO CIVIL 
+MÔNICA QUEIROZ 
+AULA 21 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+VÍCIOS REDIBITÓRIOS 
+Sumário: 
+ 
+Bloco 1 
+ 
+Vício redibitório x Erro 
+O vício redibitório não deve ser confundido com o erro e a professora afirma que, muitas vezes, o 
+examinador quer confundir o aluno. 
+ 
+Erro é vício no consentimento e ocorre quando a pessoa adquire uma determinada coisa, mas, na 
+verdade, não era aquilo que ela queria. Exemplo: “A” compra um relógio acreditando ser de ouro, 
+mas não era. Neste caso, é possível pleitear a anulação do negócio. 
+ 
+No vício redibitório, por outro lado, a pessoa adquire o que, de fato, queria. Exemplo: “A” compra 
+um relógio de ouro, mas este objeto não funciona. 
+ 
+ 
+ 
+
+ 
+2 
+www.g7juridico.com.br 
+Exemplo de vício redibitório: a pessoa adquire um quadro de um pintor famoso, mas havia a 
+presença de fungos invisíveis, que deterioram o objeto. Prazo: trinta dias se a coisa for móvel, e de 
+um ano se for imóvel. 
+Exemplo de erro: “A” compra um relógio acreditando ser de ouro, mas não era. Prazo: 4 anos. 
+ 
+CC, art. 445: “O adquirente decai do direito de obter a redibição ou abatimento no preço no prazo de 
+trinta dias se a coisa for móvel, e de um ano se for imóvel, contado da entrega efetiva; se já estava na 
+posse, o prazo conta-se da alienação, reduzido à metade.  
+ § 1 o Quando o vício, por sua natureza, só puder ser conhecido mais tarde, o prazo contar-se-á do 
+momento em que dele tiver ciência, até o prazo máximo de cento e oitenta dias, em se tratando de 
+bens móveis; e de um ano, para os imóveis.  
+ § 2 o Tratando-se de venda de animais, os prazos de garantia por vícios ocultos serão os 
+estabelecidos em lei especial, ou, na falta desta, pelos usos locais, aplicando-se o disposto no 
+parágrafo antecedente se não houver regras disciplinando a matéria.”  
+ 
+CC, art. 178: “É de quatro anos o prazo de decadência para pleitear-se a anulação do negócio 
+jurídico, contado: 
+ I - no caso de coação, do dia em que ela cessar; 
+ II - no de erro, dolo, fraude contra credores, estado de perigo ou lesão, do dia em que se realizou o 
+negócio jurídico; 
+ III - no de atos de incapazes, do dia em que cessar a incapacidade. 
+ 
+ 
+Tema: Evicção 
+ 
+EVICÇÃO (arts. 447/457) 
+ 
+Exemplo: “A” compra um carro de “B”. Passados alguns dias, “A” toma ciência de uma ação em que 
+“C” reivindica o automóvel. Embora “A” tenha apresentado contestação demonstrando sua boa-fé, o 
+pedido de “C” foi julgado procedente, ocasião em que “A” teve que entregar o veículo. 
+ 
+A evicção é a perda da coisa por sentença judicial ou decisão administrativa. 
+ 
+
+ 
+3 
+www.g7juridico.com.br 
+- Conceito: evicção é a perda da coisa, em virtude de sentença judicial ou decisão administrativa, por 
+quem a possuía como sua, em favor de um terceiro com direito anterior sobre ela. 
+ 
+ 
+ 
+A 3ª Turma do STJ reconheceu como caracterização de evicção a inclusão de gravame capaz de 
+impedir a transferência livre e desembaraçada de veículo objeto de negócio jurídico de compra e 
+venda. 
+(REsp 1.713.096 – SP) 
+ 
+✔ O STJ já reconheceu como evicção a inclusão de gravame capaz de impedir a transferência 
+livre e desembaraçada de veículo objeto de negócio jurídico de compra e venda. (REsp 
+1.713.096-SP).  
+ 
+“A evicção, portanto, não se estabelece com a ‘perda da coisa’ em si, como se lê ordinariamente, mas 
+com a privação de um direito que incide sobre a coisa.” 
+ 
+- Constituintes da evicção: 
+ 
+ 
+ 
+
+ 
+4 
+www.g7juridico.com.br 
+O alienante é aquele que vende a coisa para o adquirente. Neste caso, um terceiro ajuíza uma ação 
+reivindicatória em desfavor do adquirente e esse pedido é julgado procedente. A esse processo de 
+perda da coisa é dado o nome de evicção.  
+ 
+A evicção é constituída por 3 personagens:  
+●  O alienante: quem dispõe da coisa; 
+● O adquirente: quem perde a coisa ao terceiro; chamado de evicto. 
+● O terceiro: é aquele que logra êxito na obtenção final da coisa (vencedor); chamado de 
+evictor. 
+ 
+A lei permite que o evicto se volte contra o alienante, sendo que o negócio precisa ter sido oneroso, 
+sendo que a via cabível é a denunciação à lide. 
+ 
+CC, art. 447: “Nos contratos onerosos, o alienante responde pela evicção. Subsiste esta garantia 
+ainda que a aquisição se tenha realizado em hasta pública.” 
+ 
+Se o negócio for gratuito, não poderá haver reclamação.  
+ 
+Entretanto, há uma exceção no vício redibitório, no art. 441, §1º do CC.  
+ 
+CC, art. 441, Parágrafo único. “É aplicável a disposição deste artigo às doações onerosas.” 
+ 
+Essa exceção do art. 441 se aplica à evicção? Há 2 posicionamentos doutrinários (não há menção no 
+CC): 
+1º) Não se aplica a exceção à evicção, pois não há menção a isso no CC/2002. 
+2º) Havia o cabimento da exceção à evicção, por analogia. 
+ 
+Sendo o negócio oneroso, o evicto pode se voltar contra o alienante por meio da denunciação à lide. 
+ 
+A Denunciação da Lide é obrigatória? 
+ 
+- STJ: não é obrigatória a denunciação da lide - REsp 1.332.112-GO.  
+ 
+- Há, também, o Enunciado 434 do CJF: 
+
+ 
+5 
+www.g7juridico.com.br 
+ 
+Enunciado 434, CJF: “A ausência de denunciação da lide ao alienante, na evicção, não impede o 
+exercício de pretensão reparatória por meio de via autônoma.” 
+ 
+O CPC/15 incorpora tal realidade em seu texto normativo: 
+ 
+CC, art. 125, § 1º: “O direito regressivo será exercido por ação autônoma quando a denunciação da 
+lide for indeferida, deixar de ser promovida ou não for permitida.” 
+ 
+●  Art. 456, CC - Denunciação por saltos ou per saltum - revogado pelo CPC/15: 
+Antes de ser revogado pelo CPC/15, o art. 456 do CC possibilitava a chamada “Denunciação 
+por Saltos”. 
+ 
+Ex.: “A”vendeu o automóvel para “B”; em seguida, “B” o vende para “C” que vende o veículo 
+para “D”. E “D” vende para “E”. “E” sofreu uma evicção. Este poderia se voltar contra o “D”, 
+contra “C”, contra “B” ou contra “A”. Isso não é mais possível. 
+ 
+Bloco 2 
+ 
+Aquisição em hasta pública 
+ 
+CC, art. 447: “Nos contratos onerosos, o alienante responde pela evicção. Subsiste esta garantia 
+ainda que a aquisição se tenha realizado em hasta pública.” 
+ 
+De quem será a responsabilidade?  
+O CC não traz essa previsão, apenas a doutrina. Segundo a professora, a solução dada por Alexandre 
+Freitas Câmara é a que mais lhe agrada, estando demonstrada abaixo (responsabilidade subsidiária): 
+1º) Executado 
+2º) Exequente 
+3º) Estado 
+
+ 
+6 
+www.g7juridico.com.br 
+✔ Outros autores defendem a responsabilidade solidária dessas pessoas. A professora não 
+concorda com a responsabilidade solidária, pois esta não se presume, decorrendo de lei ou 
+da vontade das partes. 
+ 
+O que o evicto poderá exigir? 
+ 
+a) Evicto de boa-fé: é aquele que, ao adquirir a coisa, não sabe que, sobre a coisa, pende uma ação 
+judicial. 
+Ele pode requisitar o valor pago de volta e indenização. 
+ 
+Art. 450. Salvo estipulação em contrário, tem direito o evicto, além da restituição integral do preço 
+ou das quantias que pagou:  
+I - à indenização dos frutos que tiver sido obrigado a restituir;  
+II - à indenização pelas despesas dos contratos e pelos prejuízos que diretamente resultarem da 
+evicção;  
+III - às custas judiciais e aos honorários do advogado por ele constituído.  
+Parágrafo único. O preço, seja a evicção total ou parcial, será o do valor da coisa, na época em que se 
+evenceu, e proporcional ao desfalque sofrido, no caso de evicção parcial. 
+ 
+A professora destaca que, no Exame Nacional da Magistratura, houve uma questão que afastou o 
+parágrafo único do art. 450 do CC. Neste caso, a pessoa adquiriu algo e perdeu por evicção, mas a 
+aquisição se deu por dação em pagamento. Assim sendo, aplicava-se a regra específica do art. 359 do 
+CC. 
+ 
+CC, Art. 359. Se o credor for evicto da coisa recebida em pagamento, restabelecer-se-á a obrigação 
+primitiva, ficando sem efeito a quitação dada, ressalvados os direitos de terceiros. 
+ 
+Exemplo: “A” deve a “B” o carro X. Entretanto, “A” oferece o carro “Y” e “B” aceita. Neste caso, 
+houve dação em pagamento. Ocorre que o carro “Y” era produto de roubo e houve evicção. Assim 
+sendo, “B” poderá cobrar de “A” (alienante) o carro X (obrigação primitiva). 
+ 
+
+ 
+7 
+www.g7juridico.com.br 
+Obs.: STJ - Para que o evicto possa exercer os direitos resultantes da evicção, na hipótese em que a 
+perda da coisa tenha sido determinada pela Justiça, não é necessário o trânsito em julgado da 
+decisão. (4ª Turma, REsp 1.332.112) 
+ 
+b) Evicto de má-fé: é aquele que, ao adquirir a coisa, sabe que a coisa é alheia ou sobre a coisa pende 
+uma ação judicial. 
+ 
+Deve-se aplicar o art. 457: 
+ 
+CC, art. 457: “Não pode o adquirente demandar pela evicção, se sabia que a coisa era alheia ou 
+litigiosa.” 
+ 
+Para o STJ: boa-fé é requisito essencial -  AREsp 1.597.745 
+ 
+Cláusula de reforço, diminuição ou exclusão da responsabilidade do alienante caso ocorra evicção:  
+ 
+a) Cláusula de reforço: é uma cláusula que reforça (aumenta) a responsabilidade do alienante caso 
+venha a ocorrer evicção, sendo favorável ao evicto.  
+ 
+b) Cláusula de diminuição: é uma cláusula que reduz a responsabilidade do alienante caso venha a 
+ocorrer evicção, sendo favorável ao alienante. 
+ 
+c) Cláusula de exclusão: é uma cláusula que exclui a responsabilidade do alienante caso venha a 
+ocorrer evicção.  
+➔ Atenção:  
+Mesmo que no contrato exista uma cláusula de exclusão da responsabilidade do alienante, o evicto 
+pode exigir o valor pago em caso de evicção. A cláusula de exclusão certifica apenas que a 
+indenização não poderá ser exigida. 
+ 
+
+ 
+8 
+www.g7juridico.com.br 
+ 
+ 
+ 
+Bloco 3 
+ 
+Para que ocorra o total afastamento da responsabilidade do alienante, no contrato oneroso, além da 
+cláusula de exclusão, deve ser inserida a "cláusula de ciência ou assunção do risco por parte do 
+adquirente”, pois, por ela, o adquirente assume o risco da evicção, conforme previsto nos artigos 448 
+e 449 do CC: 
+ 
+ 
+CC, art. 448: “Podem as partes, por cláusula expressa, reforçar, diminuir ou excluir a 
+responsabilidade pela evicção.” 
+ 
+CC, art. 449: “Não obstante a cláusula que exclui a garantia contra a evicção, se esta se der, tem 
+direito o evicto a receber o preço que pagou pela coisa evicta, se não soube do risco da evicção, ou, 
+dele informado, não o assumiu.” 
+ 
+A evicção envolve a perda e ela pode ser total ou parcial. 
+ 
+Perda total = ocorre quando há o total despojamento da coisa.  
+Exemplo: “A” compra o carro de “B” e perde ele para “C” (evicção total). 
+ 
+
+ 
+9 
+www.g7juridico.com.br 
+Perda parcial = ocorre quando há um despojamento de parte da coisa adquirida.  
+Exemplo: “A” compra o carro de “B” e perde apenas o rádio para “C”, pois este objeto era oriundo de 
+um furto (evicção parcial). 
+ 
+ 
+A evicção parcial se subdivide em: 
+ 
+• 
+Considerável: parte importante da coisa foi perdida. Neste caso, o evicto possui duas opções: 
+pedir a rescisão do contrato ou pedir a indenização pelo desfalque sofrido. 
+• 
+Não considerável: ocorre quando a coisa perdida não for tão importante. Nesta situação, 
+somente é cabível a indenização pelo desfalque sofrido. 
+ 
+CC, art. 455: “Se parcial, mas considerável, for a evicção, poderá o evicto optar entre a rescisão do 
+contrato e a restituição da parte do preço correspondente ao desfalque sofrido. Se não for 
+considerável, caberá somente direito a indenização.” 
+ 
+EXTINÇÃO DOS CONTRATOS 
+ 
+O contrato pode terminar por 4 formas: 
+1. Pela forma normal 
+2. Por fatos anteriores à sua celebração 
+3. Por fatos posteriores à sua celebração 
+4. Por morte 
+ 
+
+ 
+10 
+www.g7juridico.com.br 
+ 
+ 
+1. Extinção dos contratos pela forma normal: 
+Quando um contrato é celebrado, as partes esperam que ele se extinga pela forma normal, ou seja, a 
+partir do adimplemento do contrato (cumprimento do contrato pelas partes). 
+ 
+2. Por fatos anteriores à sua celebração 
+ 
+ 
+ 
+Invalidade contratual 
+ 
+ 
+
+ 
+11 
+www.g7juridico.com.br 
+A expressão “contrato inválido” é um gênero, e é utilizada para contratos nulos ou para contratos 
+anuláveis. Esses temas já foram estudados na Parte Geral do CC/2002 (Nulidade - arts. 166 e 167, CC 
+e anulabilidade – art. 171, CC). 
+ 
+Art. 166. É nulo o negócio jurídico quando: 
+I - celebrado por pessoa absolutamente incapaz; 
+II - for ilícito, impossível ou indeterminável o seu objeto; 
+III - o motivo determinante, comum a ambas as partes, for ilícito; 
+IV - não revestir a forma prescrita em lei; 
+V - for preterida alguma solenidade que a lei considere essencial para a sua validade; 
+VI - tiver por objetivo fraudar lei imperativa; 
+VII - a lei taxativamente o declarar nulo, ou proibir-lhe a prática, sem cominar sanção. 
+Art. 167. É nulo o negócio jurídico simulado, mas subsistirá o que se dissimulou, se válido for na 
+substância e na forma. 
+§ 1 o Haverá simulação nos negócios jurídicos quando: 
+I - aparentarem conferir ou transmitir direitos a pessoas diversas daquelas às quais realmente se 
+conferem, ou transmitem; 
+II - contiverem declaração, confissão, condição ou cláusula não verdadeira; 
+III - os instrumentos particulares forem antedatados, ou pós-datados. 
+§ 2 o Ressalvam-se os direitos de terceiros de boa-fé em face dos contraentes do negócio jurídico 
+simulado. 
+ 
+Art. 171. Além dos casos expressamente declarados na lei, é anulável o negócio jurídico: 
+I - por incapacidade relativa do agente; 
+II - por vício resultante de erro, dolo, coação, estado de perigo, lesão ou fraude contra credores. 
+ 
+Cláusula resolutiva expressa ou tácita 
+Cláusula resolutiva é aquela que resolve o contrato (põe fim a ele). 
+ 
+CC, art. 474: “A cláusula resolutiva expressa opera de pleno direito (automaticamente); a tácita 
+depende de interpelação judicial. ” 
+ 
+Cláusula resolutiva expressa: 
+
+ 
+12 
+www.g7juridico.com.br 
+✔ Não faz prescindir de intervenção judicial – É necessária a intervenção judicial (sentença 
+declaratória). 
+✔ A sentença terá efeito declaratório e ex tunc. 
+ 
+Exemplo de cláusula resolutiva expressa: “O descumprimento de qualquer cláusula desse contrato 
+autoriza a sua extinção”. 
+ 
+Cláusula resolutiva tácita: 
+✔  Implícita em todo contrato bilateral; 
+✔ É necessária a intervenção judicial; 
+✔ A sentença não será meramente declaratória, mas sim desconstitutiva.  
+ 
+Art. 475. A parte lesada pelo inadimplemento pode pedir a resolução do contrato, se não preferir 
+exigir-lhe o cumprimento, cabendo, em qualquer dos casos, indenização por perdas e danos. 
+ 
+Bloco 4 
+ 
+Cláusula de arrependimento 
+É possível que um contrato preveja que as partes possam desistir da contratação.  
+ 
+CC, art. 420: “Se no contrato for estipulado o direito de arrependimento para qualquer das partes, as 
+arras ou sinal terão função unicamente indenizatória. Neste caso, quem as deu perdê-las-á em 
+benefício da outra parte; e quem as recebeu devolvê-las-á, mais o equivalente. Em ambos os casos 
+não haverá direito a indenização suplementar.” 
+ 
+• 
+Se, no contrato em que há cláusula de arrependimento, foram dadas arras, o art. 420 do CC 
+preceitua que elas terão apenas a função indenizatória. Exemplo: se quem deu as arras 
+desistiu do contrato, perderá o valor. Se quem desistiu foi a pessoa que recebeu as arras, ela 
+as devolverá em dobro. 
+ 
+Atenção: O aluno não deve confundir a cláusula de arrependimento (que pode estar presente no 
+contrato) com o direito de arrependimento, previsto no art. 49 do CDC. 
+ 
+ 
+
+ 
+13 
+www.g7juridico.com.br 
+ 
+ 
+Art. 49, CDC: “O consumidor pode desistir do contrato, no prazo de 7 dias a contar de sua assinatura 
+ou do ato de recebimento do produto ou serviço, sempre que a contratação de fornecimento de 
+produtos e serviços ocorrer fora do estabelecimento comercial, especialmente por telefone ou a 
+domicílio.” 
+ 
+• 
+O art. 49 do CDC traz a possibilidade de que aquela pessoa que adquiriu algo fora do 
+estabelecimento comercial (exemplo: venda online) possa se arrepender em até 7 dias. 
+ 
+Extinção do contrato por fatos anteriores à sua celebração: 
+• 
+Invalidade contratual 
+• 
+Cláusula resolutiva 
+• 
+Cláusula de arrependimento 
+ 
+3. Extinção do contrato por fatos posteriores à sua celebração 
+ 
+Resolução: É utilizada para: 
+ 
+✔ Teoria da Imprevisão (art. 478, CC) – A Teoria da Imprevisão é aplicada quando há um 
+contrato de execução futura, continuada ou diferida e ocorre uma situação superveniente e 
+extraordinária que leve uma das partes a uma situação de ruína e a outra fica em uma 
+situação vantajosa. 
+✔  Inadimplemento – Sinônimo de descumprimento. 
+ 
+Art. 478. Nos contratos de execução continuada ou diferida, se a prestação de uma das partes se 
+tornar excessivamente onerosa, com extrema vantagem para a outra, em virtude de acontecimentos 
+extraordinários e imprevisíveis, poderá o devedor pedir a resolução do contrato. Os efeitos da 
+sentença que a decretar retroagirão à data da citação. 
+ 
+Resilição:  
+O contrato é extinto por meio de resilição quando há manifestação de vontade. Isso pode ocorrer de 
+forma bilateral ou unilateral 9ambas as partes ou uma das partes). 
+ 
+
+ 
+14 
+www.g7juridico.com.br 
+a) Bilateral: distrato – O contrato acaba pela vontade de ambas as partes. 
+ 
+• 
+Distrato é o contrato que desfaz um contrato anterior. 
+ 
+Art. 472, CC. “O distrato faz-se pela mesma forma exigida para o contrato.” 
+ 
+Exemplo: se o contrato foi feito por escritura pública, o distrato terá a mesma forma. 
+ 
+b) Unilateral: O contrato acaba pela vontade de apenas uma das partes. 
+A resilição unilateral se aplica excepcionalmente para alguns contratos que a lei autoriza expressa ou 
+implicitamente. 
+Exemplo 1: “A” faz um contrato de comodato com “B” por prazo indeterminado. Posteriormente, “A” 
+notifica “B” para que ele devolva o bem dado em comodato. 
+Também é possível em contrato de mandato, contrato de locação. 
+ 
+Obs.: A revogação, a renúncia e a denúncia são termos empregados para se referir à resilição 
+unilateral. 
+ 
+CC, art. 473: “A resilição unilateral, nos casos em que a lei expressa ou implicitamente o permita, 
+opera mediante denúncia notificada à outra parte. 
+Parágrafo único. Se, porém, dada a natureza do contrato, uma das partes houver feito investimentos 
+consideráveis para a sua execução, a denúncia unilateral só produzirá efeito depois de transcorrido 
+prazo compatível com a natureza e o vulto dos investimentos.” 
+ 
+• 
+O parágrafo único do art. 473 do CC observa o princípio da função social dos contratos. 
+ 
+Para o STJ: 
+“A 4ª Turma do STJ entendeu que a existência de cláusula autorizativa da resilição não justifica o 
+rompimento unilateral e imotivado de um contrato que esteja sendo cumprido a contento, 
+principalmente se a parte que não deseja a resilição fez altos investimentos para executar suas 
+obrigações.” (REsp 1.555.202. j. 13.12.2016) 
+ 
+“A 3ª Turma do STJ reconheceu, com base no artigo 473 do Código Civil, ter havido abuso no direito 
+de denúncia por parte de uma operadora de planos de saúde que rompeu unilateralmente o 
+
+ 
+15 
+www.g7juridico.com.br 
+contrato com duas empresas de telemarketing, sem que fosse respeitado prazo razoável para a 
+recuperação dos investimentos que elas fizeram para cumprir as obrigações assumidas.” (REsp 
+1.874.358, j. 17/08/2021) 
+ 
+ 
+ 
+ 
+Bloco 5 
+ 
+4. Extinção do contrato por morte 
+ 
+Questão: Sempre que há a morte de uma das partes do contrato, ele deverá ser extinto? 
+Não. O contrato somente será extinto se ele for pessoal ou personalíssimo. 
+Exemplo: se o fiador morre, o contrato de fiança é extinto.  
+ 
+CC, art. 836: “A obrigação do fiador passa aos herdeiros; mas a responsabilidade da fiança se limita 
+ao tempo decorrido até a morte do fiador, e não pode ultrapassar as forças da herança. ” 
+ 
+Rescisão 
+ 
+Sobre o emprego da palavra rescisão, há dois posicionamentos na doutrina. 
+1º) Para essa corrente, a palavra “rescisão” seria gênero, que abrange a resolução e a resilição. É o 
+posicionamento majoritário. 
+
+ 
+16 
+www.g7juridico.com.br 
+ 
+ 
+2º) Para essa corrente (Nelson Rosenvald e Cristiano Chaves), a palavra “rescisão” deverá ser 
+empregada apenas quando o vício se der na origem (vício redibitório e evicção). 
+ 
+EXCEÇÃO DO CONTRATO NÃO CUMPRIDO (EXCPETIO NON ADIMPLETI CONTRACTUS) 
+ 
+Art. 476, CC: “Nos contratos bilaterais, nenhum dos contratantes, antes de cumprida a sua obrigação, 
+pode exigir o implemento da do outro.” 
+ 
+✔ Exceção = a palavra “exceção”, juridicamente falando, significa defesa. 
+✔ Trata-se de instrumento de defesa (em contrato bilateral) quando uma das partes que não 
+cumpriu com a sua obrigação exige o cumprimento da obrigação do outro. 
+✔ Somente ocorre em contratos bilaterais/sinalagmáticos (ambas as partes possuem 
+obrigações). 
+✔ Exemplo: a professora cita que essa situação ocorre muitas vezes quando o aluno não paga 
+as mensalidades e, posteriormente, requer a rematrícula. 
+✔ Pode ser alegado em petição inicial, pois se trata de uma cláusula resolutiva tácita (art. 474, 
+CC). 
+ 
+CC, Art. 474. A cláusula resolutiva expressa opera de pleno direito; a tácita depende de interpelação 
+judicial. 
+ 
+EXCEPTIO NON RITE ADIMPLETI CONTRACTUS 
+(EXCEÇÃO DE INSEGURIDADE) 
+ 
+
+ 
+17 
+www.g7juridico.com.br 
+Ocorre quando, após a celebração do contrato, um dos contratantes descobre que o outro entrou 
+em uma situação de desgraça financeira. Veja o artigo a seguir: 
+ 
+CC. art. 477: “Se, depois de concluído o contrato, sobrevier a uma das partes contratantes diminuição 
+em seu patrimônio capaz de comprometer ou tornar duvidosa a prestação pela qual se obrigou, pode 
+a outra recusar-se à prestação que lhe incumbe, até que aquela satisfaça a que lhe compete ou dê 
+garantia bastante de satisfazê-la.” 
+ 
+CLÁUSULA SOLVE ET REPETE 
+✔ Significa pague e depois reclame. 
+✔ Quando há previsão dessa cláusula no contrato, isso implica renúncia à exceptio (arts. 476 e 
+477, CC). 
+ 
+A cláusula SOLVE ET REPETE será considerada nula: 
+✔ Em contrato de consumo (art. 51, I, CDC); 
+✔ Em  contrato de adesão (art. 424, CC).  
+ 
+CDC, art. 51, I: “São nulas de pleno direito, entre outras, as cláusulas contratuais relativas ao 
+fornecimento de produtos e serviços que: 
+I - impossibilitem, exonerem ou atenuem a responsabilidade do fornecedor por vícios de qualquer 
+natureza dos produtos e serviços ou impliquem renúncia ou disposição de direitos. Nas relações de 
+consumo entre o fornecedor e o consumidor pessoa jurídica, a indenização poderá ser limitada, em 
+situações justificáveis” 
+ 
+CC, art. 424: “Nos contratos de adesão, são nulas as cláusulas que estipulem a renúncia antecipada 
+do aderente a direito resultante da natureza do negócio.” 
+ 
+• 
+São cláusulas abusivas nesses contratos. 
+ 
+ 
+ 

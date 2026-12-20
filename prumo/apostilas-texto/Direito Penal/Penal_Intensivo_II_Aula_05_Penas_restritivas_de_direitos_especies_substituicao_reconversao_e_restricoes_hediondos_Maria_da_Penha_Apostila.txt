@@ -1,0 +1,641 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO II 
+CLEBER MASSON 
+DIREITO PENAL 
+AULA 5 
+ 
+ 
+ROTEIRO DE AULA  
+ 
+ 
+Sumário 
+PENAS RESTRITIVAS DE DIREITOS 
+1. Introdução 
+2. Espécies 
+3. Natureza jurídica 
+4. Duração das penas restritivas de direitos 
+4.1. Requisitos subjetivos 
+5.  Penas restritivas de direitos  e crimes hediondos e equiparados 
+6. Penas restritivas de direitos e Lei Maria da Penha 
+7. Penas restritivas de direitos e crimes militares   
+8. Regras da substituição  
+ 
+9. Reconversão obrigatória da pena restritiva de direitos em privativa de liberdade 
+10. Reconversão facultativa da pena restritiva de direitos em privativa de liberdade 
+11. Início da execução das penas restritivas de direitos 
+12. Prestação pecuniária: art. 45, §§ 1º e 2º 
+13. Perda de bens e valores: art. 45, § 3º  
+14. Prestação de serviços à comunidade ou entidades públicas 
+15. Prestação de serviços à comunidade e trabalhos forçados 
+16. Interdição temporária de direitos: art. 47 do Código Penal 
+17. Limitação de final de semana: art. 48 do Código Penal 
+ 
+Bloco 01: 
+PENAS RESTRITIVAS DE DIREITOS 
+1. Introdução 
+As penas restritivas de direito também são chamadas de penas alternativas. 
+ 
+- “Penas alternativas”: toda e qualquer alternativa à pena privativa de liberdade - não se esgota a 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+pena restritiva de direitos porque inclui a pena de multa. 
+ 
+ - Finalidade: “fuga da pena de prisão” - fator criminógeno da privação da liberdade: muitas vezes o 
+encarceramento em determinadas situações prejudica o aspecto moral e social do condenado, de 
+forma   
+ 
+2. Espécies 
+O CP sofreu grande alteração com a Lei  9.714/98 - ela amplia as penas restritivas de direito e facilita 
+a substituição. 
+ 
+“Art. 43. As penas restritivas de direitos são: 
+I.  prestação pecuniária; 
+II. perda de bens e valores; 
+III. (vetado);  
+IV.  prestação de serviço à  comunidade  ou a entidades públicas; 
+V.  interdição temporária de direitos; 
+VI.  limitação de fim de semana.” 
+ 
+O inciso III previa o recolhimento domiciliar e foi vetado pelo Presidente da época sob o argumento 
+de ser difícil/impossível fiscalização.  
+ 
+Obs.: o art. 8º, V, da Lei 9.605/98 prevê a pena de recolhimento domiciliar e não foi vetado. 
+  
+3. Natureza jurídica 
+As penas privativas de direitos possuem natureza jurídica de pena/sanção penal, conforme art. 5º, 
+XLVI, da CF. 
+ 
+- Características fundamentais: substitutividade e autonomia: 
+ 
+CP, art. 44, inc. I: “As penas restritivas de direitos são autônomas e substituem as privativas de 
+liberdade (...)”. 
+ 
+a) Substitutividade: no CP, as penas restritivas de direito não são cominadas diretamente nos tipos 
+penais (preceito secundário).  
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+ 
+O juiz aplica a pena privativa de liberdade e, presentes os requisitos legais, a substitui por uma ou mais 
+penas restritivas de direito. 
+ 
+Obs.: na legislação extravagante alguns crimes cominam penas restritivas de direitos como preceito 
+secundário. 
+ 
+- Art. 28 da Lei 11.343/2006 - Drogas: 
+Art. 28. Quem adquirir, guardar, tiver em depósito, transportar ou trouxer consigo, para consumo 
+pessoal, drogas sem autorização ou em desacordo com determinação legal ou regulamentar será 
+submetido às seguintes penas: 
+I - advertência sobre os efeitos das drogas; 
+II - prestação de serviços à comunidade; 
+III - medida educativa de comparecimento a programa ou curso educativo. 
+ 
+b) Autonomia: depois de realizada a substituição, a pena restritiva de direitos não pode ser cumulada 
+com pena privativa de liberdade. 
+ 
+Obs.: na legislação extravagante alguns crimes prescrevem penas restritivas de direitos cumuladas 
+com a pena privativa de liberdade.  
+ 
+- Art. 302 da Lei 9.503/1997 - Código de Trânsito Brasileiro: 
+“Art. 
+302. 
+Praticar 
+homicídio 
+culposo 
+na 
+direção 
+de 
+veículo 
+automotor: 
+ Penas  -  detenção,  de  dois  a  quatro  anos,  e suspensão ou proibição de se obter a permissão ou a 
+habilitação para dirigir veículo automotor.”  
+ 
+4. Duração das penas restritivas de direitos 
+Em regra, as penas restritivas de direito possuem o mesmo prazo da pena privativa de liberdade que 
+foi aplicada. 
+ 
+CP, art. 55: “As penas restritivas de direitos referidas nos  incisos  III,  IV,  V  e  VI  do  art.  43  terão  a  
+mesma duração  da  pena  privativa  de  liberdade  substituída, ressalvado o disposto no § 4o do art. 
+46.” 
+ 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+Exceção: a pena de prestação de serviços à comunidade pode ser cumprida em tempo menor, 
+conforme a parte final do art. 55. 
+ 
+ - Prestação pecuniária e perda de bens e valores: possuem natureza patrimonial e por esse motivo 
+não possuem a mesma duração da pena privativa de liberdade que foi substituída. 
+ 
+Exemplo: pena privativa de liberdade de 01 ano convertida para prestação pecuniária no valor de 05 
+(cinco) salários mínimos em favor da vítima - com o pagamento a punibilidade é extinta porque a pena 
+foi cumprida. 
+ 
+- Requisitos: objetivos e subjetivos 
+1) Requisitos objetivos: natureza do crime e quantidade da pena aplicada. 
+a) Natureza do crime: apenas os crimes cometidos sem violência à pessoa ou grave ameaça admitem 
+a substituição da pena privativa de liberdade pela restritiva de direitos. 
+ 
+No Tema 1.171 dos Recursos Repetitivos o STJ entendeu que o crime de roubo praticado com 
+simulação de porte de arma não admite a substituição da pena privativa de liberdade pela restritiva 
+de direitos.  
+ 
+ CP, art. 44, inc. I: Crime cometido sem violência à pessoa ou grave ameaça 
+ 
+- Violência imprópria: existe sobretudo no crime de roubo e também é chamada de meio sub-reptício 
+(“ou depois de havê-la, por qualquer meio, reduzido à impossibilidade de resistência”).  
+ 
+Exemplo: colocar sonífero na bebida da vítima. 
+ 
+Prevalece o entendimento de não ser possível a substituição da PPL pela PRD se a subtração é 
+praticada com o emprego de violência imprópria. 
+ 
+Obs.: a Defensoria Pública entende pela possibilidade de substituição. 
+ 
+- Crimes culposos: prevalece na doutrina o entendimento de que é possível a substituição da PPL pela 
+PRD se o crime é culposo e foi praticado com violência à pessoa. 
+ 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+- Infrações penais de menor potencial ofensivo: é possível a substituição da PPL por PRD se o crime 
+de menor potencial ofensivo é praticado com violência a pessoa ou grave ameaça. Esses crimes 
+admitem a transação penal - aplicação imediata de PRD ou multa. 
+ 
+Exemplo: lesão corporal leve; crime de ameaça. 
+ 
+Bloco 02: 
+b) Quantidade da pena aplicada: pouco importa a pena cominada. 
+ 
+CP,  art.  44,  inc.  I:  “aplicada  pena  privativa  de liberdade não superior a quatro anos e o crime não 
+for cometido com violência ou grave ameaça à pessoa ou, qualquer  que  seja  a  pena  aplicada,  se  o  
+crime  for culposo.” 
+ 
+- 04 anos é limite quantitativo para o crime doloso desde que não cometido com violência ou grave 
+ameaça à pessoa; 
+ 
+Para o crime doloso não existe limite quantitativo.  
+ 
+- E no concurso de crimes? 
+No concurso formal ou crime continuado deve ser analisada a pena final; 
+No concurso material cada crime é analisado separadamente. 
+ 
+4.1. Requisitos subjetivos 
+a) Não ser reincidente em crime doloso 
+CP, art. 44, inc. II: “o réu não for reincidente em crime doloso.” 
+ 
+-   E o reincidente em crime culposo? 
+R: a substituição é admitida, com exceção da previsão do art. 44, §3º. 
+ 
+- Reincidente em crime doloso e exceção – CP, art. 44 
+§  3º:“Se o condenado for reincidente, o juiz poderá aplicar a substituição, desde que, em face de 
+condenação anterior, a medida seja socialmente recomendável e a reincidência não se tenha operado 
+em virtude da prática do mesmo crime.” 
+ 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+- Requisitos cumulativos: a medida deve ser socialmente recomendável e a reincidência genérica (ela 
+não pode ser em razão da prática do mesmo crime). 
+ 
+Assim, não se admite a substituição em caso de reincidência específica. 
+ 
+b) Princípio da suficiência: a PPL aplicada é demais para o caso concreto, de forma que a PRD é 
+suficiente para atingir as finalidades da pena - prevenção e retribuição. 
+  
+CP, art. 44, inc. III: “a culpabilidade, os antecedentes, a conduta social e a personalidade do 
+condenado, bem como os motivos e as circunstâncias indicarem que essa substituição seja suficiente.” 
+ 
+5.  Penas restritivas de direitos  e crimes hediondos e equiparados 
+ 
+Lei 11.343/2006, art. 33, § 4º: “Nos delitos definidos no caput e no § 1º deste artigo, as penas poderão 
+ser reduzidas de um sexto a dois terços, vedada a conversão em penas restritivas de direitos, desde 
+que o agente seja primário, de bons antecedentes, não se dedique às atividades criminosas nem 
+integre organização criminosa.” 
+ 
+Resolução 05/2012 do Senado Federal: “É suspensa a execução da expressão "vedada a conversão em 
+penas restritivas de direitos" do § 4º do art. 33 da Lei nº 11.343, de 23 de agosto de 2006, declarada 
+inconstitucional por decisão definitiva do Supremo Tribunal Federal nos autos do Habeas Corpus nº 
+97.256/RS.” 
+ 
+6. Penas restritivas de direitos e Lei Maria da Penha 
+ 
+ Lei  11.340/2006, art. 17:  “É vedada a aplicação, nos casos de violência doméstica e familiar contra a 
+mulher, de penas de cesta básica ou outras de prestação pecuniária, bem como a substituição de pena 
+que implique o pagamento isolado de multa.” 
+ 
+O professor explica que antes da Lei Maria da Penha, a lesão corporal leve era crime de ação pública 
+condicionada à representação. Dessa forma, na audiência preliminar, com a vítima presente para 
+representar o crime, se o réu era primário e possuía bons antecedentes, admitia-se a transação penal 
+- muitas vezes, dependendo da condição financeira, a pessoa pagava apenas uma cesta básica. 
+ 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+Atualmente, a violência doméstica ou familiar contra a mulher é crime de violência à pessoa e não 
+admite nenhuma substituição por PRD. 
+ 
+7. Penas restritivas de direitos e crimes militares 
+Não é possível a substituição da PPL de crimes militares por PRD porque o CPM não prevê essa 
+possibilidade e não pode ser aplicado por analogias as disposições do CP - entendimento do STF. 
+ 
+Bloco 03: 
+8. Regras da substituição 
+a) Condenação igual ou inferior a 1 ano: CP, art. 44, § 2º, 1ª parte 
+ 
+“Na  condenação igual ou inferior a um  ano,  a substituição pode ser feita por multa ou por uma pena 
+restritiva de direitos.” 
+ 
+b) Condenação superior a 1 ano: CP, art. 44, § 2º, parte final 
+ 
+“(...)  se  superior  a  um  ano,  a  pena  privativa  de liberdade pode ser substituída por uma pena 
+restritiva de direitos e multa ou por duas restritivas de direitos.” 
+ 
+9. Reconversão obrigatória da pena restritiva de direitos em privativa de liberdade 
+O CP denomina esse tema como “conversão”, mas o professor explica que se trata de reconversão. 
+ 
+Se a PPL é substituída pela PRD e o acusado não cumpre os termos da PRD, a PRD volta a ser PPL. 
+ 
+PPL => é convertida em PRD = PRD => é reconvertida para PPL porque o acusado descumpriu os termos 
+fixados. 
+ 
+CP,  art.  44,  §  4º:  “A  pena  restritiva  de  direitos converte-se em privativa de liberdade quando 
+ocorrer o descumprimento injustificado da restrição imposta. No cálculo da pena privativa de 
+liberdade a executar será deduzido  o  tempo  cumprido  da  pena  restritiva  de direitos,  respeitado  
+o  saldo  mínimo  de  trinta  dias  de detenção ou reclusão.” 
+ 
+- Incidente da execução penal: é a natureza jurídica da reconversão - deve respeitar o contraditório e 
+a ampla defesa. 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+ 
+- Prisão simples e saldo mínimo:  
+Explicação sobre saldo mínimo: PPL de um ano substituída por um ano de PRD em que o acusado 
+cumpre apenas 08 meses - nesse caso, a pena é reconvertida em PPL e o acusado deve cumprir os 04 
+meses remanescentes. 
+ 
+Se a PPL era de 1 ano e 11 meses, mas o acusado cumpre apenas 11 meses e 27 dias, com a 
+reconversão ele deve cumprir 30 dias de PPL porque deve ser respeitado o saldo mínimo de reclusão 
+ou detenção. 
+ 
+Cuidado: o saldo mínimo não é aplicado se a pena é de prisão simples. 
+Exemplo: se a pena for de prisão simples de 1 ano e 11 meses e o acusado cumpre apenas 11 meses 
+e 27 dias, com o descumprimento dos termos da PRD o acusado cumpre apenas os 03 dias 
+remanescentes. 
+ 
+- Prestação pecuniária e perda de bens e valores: como possuem natureza patrimonial,  
+ 
+Exemplo: PPL de um ano substituída por prestação pecuniária no valor de dez salários mínimos pagos 
+em duas prestações. Se o acusado realiza apenas o pagamento da primeira parcela, a prestação 
+pecuniária deve ser reconvertida para reclusão ou detenção - nesse caso, a solução adequada é a 
+aplicação do critério da proporcionalidade: por ter pago metade do valor, com a reconversão da pena 
+em PPL, o acusado deve cumpri a metade remanescente = 6 meses. 
+ 
+10. Reconversão facultativa da pena restritiva de direitos em privativa de liberdade 
+Nesse caso, o juiz não é obrigado a realizar a reconversão - ele pode manter a PRD. 
+ 
+CP,  art.  44,  §  5º:  “Sobrevindo  condenação  a  pena privativa  de  liberdade,  por  outro  crime,  o  
+juiz  da execução  penal  decidirá  sobre  a  conversão,  podendo deixar de aplicá-la se for possível ao 
+condenado cumprir a pena substitutiva anterior.” 
+ 
+Exemplo: o acusado que cumpre PRD de prestação pecuniária é condenado a PPL em regime aberto - 
+por ser possível que o acusado continue cumprindo a PRD, o juiz não é obrigado a realizar a 
+reconversão; se o condenado é condenado a PPL de regime fechado e a PRD é de prestação de serviços 
+à comunidade, por não ser possível o cumprimento das duas juntas, a reconversão é obrigatória. 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+ 
+ -  Condenação  à  pena  de  multa  ou  pela  prática  de contravenção penal 
+Se a condenação posterior é a pena de multa não é causa de reconversão obrigatória ou facultativa 
+da PRD. 
+ 
+Se a condenação posterior é pela prática de contravenção penal também não é causa de reconversão 
+da PRD. 
+ 
+11. Início da execução das penas restritivas de direitos 
+LEP, art. 147: “Transitada em julgado a sentença que aplicou a pena restritiva de direitos, o Juiz da 
+execução, de  ofício  ou  a  requerimento  do  Ministério  Público, promoverá a execução, podendo, 
+para tanto, requisitar, quando necessário, a colaboração de entidades públicas ou solicitá-la a 
+particulares.” 
+ 
+ - Execução provisória: quando o STF admitia a execução provisória da pena o artigo 17 da LEP era 
+criticado diante da contrariedade da legislação que admitida a execução provisória para a pena 
+privativa de liberdade, que é mais grave, mas não para a PRD. 
+ 
+12. Prestação pecuniária: art. 45, §§ 1º e 2º 
+ a) Conceito: a prestação pecuniária é a espécie de PRD, de natureza patrimonial, prevista no art. 45, 
+§§ 1º e 2º, do CP, que “ consiste  no pagamento em dinheiro à vítima, a seus dependentes ou a 
+entidade pública ou privada com destinação social”. 
+ 
+Art.  45,  §  1º:  “A  prestação  pecuniária  consiste  no pagamento em dinheiro à vítima, a seus 
+dependentes ou a entidade pública ou privada com destinação social, de importância fixada pelo juiz, 
+não inferior a 1 (um) salário mínimo  nem  superior  a  360  (trezentos  e  sessenta) salários  mínimos.  
+O  valor  pago  será  deduzido  do montante de eventual condenação em ação de reparação civil, se 
+coincidentes os beneficiários.” 
+ 
+- Entidade privada e destinação social: qualquer entidade pública pode ser beneficiada com a 
+prestação pecuniária, mas em caso de entidade privada deve existir a destinação social. 
+ 
+- Relação preferencial: o pagamento da prestação pecuniária deve seguir ordem de preferência 
+prevista no §1º do art. 45: (i) vítima, (ii) seus dependentes ou (iii) entidade pública e (iv) privada com 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+destinação social. 
+ 
+- Caráter unilateral, impositivo e cogente: o recebimento da prestação pecuniária independe da 
+anuência da vítima - se trata de pena imposta pelo juiz.  
+ 
+Bloco 04: 
+- Indenização civil antecipada e despenalização: a pena de prestação pecuniária assume um aspecto 
+de indenização civil antecipada. 
+ 
+Exemplo: “A” é condenado pelo crime de roubo e a PPL é substituída por uma PRD de prestação 
+pecuniária no valor de R$ 10.000,00 - se a vítima ingressar com ação civil para reparação do dano 
+sofrido, o valor pago pela prestação pecuniária é descontado na liquidação. 
+ 
+Diante desse cenário, é possível que em determinados casos existam hipóteses de despenalização. 
+ 
+Exemplo: pena de prestação pecuniária no valor de R$ 15.000,00 e na liquidação de ação civil de 
+reparação do dano é fixado o valor de R$ 13.000,00. 
+ 
+- Forma de pagamento – art. 45, § 2º: “No caso do parágrafo anterior, se houver aceitação do 
+beneficiário, a prestação  pecuniária  pode  consistir  em  prestação  de outra natureza.”. 
+ 
+Em regra, a prestação pecuniária deve ser paga em dinheiro - a exceção está no caso de aceitação do 
+beneficiário ao pagamento de forma diversa. 
+ 
+O professor cita como exemplo o pagamento em dinheiro de prestação pecuniária que foi substituído 
+por mão de obra do acusado, que era pedreiro, por existir aceitação da vítima. 
+ 
+- Fiscalização: MP. 
+ 
+- Prestação pecuniária e reparação do dano (efeito da condenação – CP, art. 91, inc. I) 
+A reparação do dano é efeito automático da condenação conforme previsto no art. 91, inc. I, do CP.  
+ 
+A principal diferença está na natureza jurídica dos dois institutos: a prestação pecuniária é uma PRD, 
+ao passo que a reparação do dano é um efeito da condenação. 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+ 
+A pena de prestação pecuniária é mais vantajosa para a vítima, que tem a reparação do dano mais 
+rápido. 
+ 
+- Prestação pecuniária e pena de multa: distinções: 
+A prestação pecuniária é uma PRD, ao passo que a multa é uma pena pecuniária. 
+ 
+A prestação pecuniária é calculada com base no salário mínimo, ao passo que a multa é calculada em 
+dias multa. 
+ 
+A prestação pecuniária é aplicada em favor da vítima, seus dependentes ou a entidade pública ou 
+privada com destinação social. A pena de multa é revertida ao Fundo Penitenciário. 
+ 
+13. Perda de bens e valores: art. 45, § 3º  
+A pena de perda de bens e valores foi criada pela Lei n° 9.714/98. É uma espécie de pena restritiva de 
+direitos, disciplinada no art. 45, §3°, do CP, que consiste na retirada de bens e valores que integram o 
+patrimônio lícito do condenado, encaminhando-os ao Fundo Penitenciário. 
+ 
+CP, art.  45, §3°. “A perda de bens e valores pertencentes aos condenados dar-se-á, ressalvada a 
+legislação especial, em favor do Fundo Penitenciário Nacional, e seu valor terá como teto – o que for 
+maior – o montante do prejuízo causado ou do proveito obtido pelo agente ou por terceiro, em 
+conseqüência da prática do crime.” 
+ 
+- Patrimônio lícito do condenado: a pena não recai sobre eventual patrimônio ilícito. 
+ 
+- Inaplicabilidade às contravenções penais: a lei autoriza a aplicação apenas em caso de crime. 
+ 
+- Princípio da personalidade da pena: por se tratar de pena, em caso de falecimento do acusado ela 
+não pode ser cobrada de seus herdeiros - a pena não pode passar da pessoa do condenado. 
+ 
+Obs.: a reparação do dano pode ser cobrada dos herdeiros nos limites da herança. 
+ 
+- Conteúdo confiscatório e art. 5º, inc. XLVI, “b”,  da Constituição Federal 
+O confisco é a retirada de bens de uma pessoa sem a indenização correspondente. Entretanto, a perda 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+de bens e valores é constitucional por ser prevista expressamente no art. 5º, inc. XLVI, “b”,  da CF - 
+essa norma foi criada pelo Poder Constituinte originário. 
+ 
+- Perda de bens e valores e confisco (efeito da condenação): distinção 
+A natureza jurídica da perda de bens e valores é de PRD, ao passo que o confisco é efeito automático 
+da condenação. 
+ 
+A pena de perda de valores recai sobre o patrimônio lícito do condenado. O confisco recai sobre o 
+patrimônio ilícito do condenado.  
+ 
+Nada impede a aplicação cumulativa da perda de valores com o confisco. 
+ 
+Bloco 05: 
+14. Prestação de serviços à comunidade ou entidades públicas 
+a) Conceito: art. 46, §§ 1º e 2º 
+A pena de prestação de serviços a comunidade é a espécie de PRD prevista no art. 46, §§ 1º e 2º, do 
+CP, que consiste na aplicação de atribuição de tarefas gratuitas ao condenado, que devem ser 
+cumpridas em entidades assistenciais, hospitais, escolas, orfanatos e outros estabelecimentos 
+congêneres, em programas comunitários ou estatais, 
+ 
+O cumprimento da pena de prestação de serviços a comunidade  não gera vínculo ou o 
+enriquecimento ilícito do Estado. 
+ 
+Art. 46. (...) 
+§1°. A prestação de serviços à comunidade ou a entidades públicas consiste na atribuição de tarefas 
+gratuitas ao condenado.  (Incluído pela Lei nº 9.714, de 1998) 
+§ 2° A prestação de serviço à comunidade dar-se-á em entidades assistenciais, hospitais, escolas, 
+orfanatos e outros estabelecimentos congêneres, em programas comunitários ou estatais. (Incluído 
+pela Lei nº 9.714, de 1998) 
+  
+b) Aplicabilidade: art. 46, “caput” 
+“A  prestação  de  serviços  à  comunidade  ou  a entidades   públicas   é   aplicável   às   condenações 
+superiores a seis meses de privação da liberdade.” 
+ 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+- Forma de atribuição: art. 46, § 3º, 1ª parte 
+“As tarefas a que se refere o § 1° serão atribuídas conforme as aptidões do condenado” 
+ 
+Exemplo: se o condenado é professor, ele pode dar aulas em escolas públicas; se médico, ele pode 
+prestar serviços em Posto de Saúde.  
+ 
+- Proibição de atividade cruel, ociosa ou humilhante: 
+Exemplo: advogado que desacatou um delegado e foi condenado a prestação  de  serviços  à  
+comunidade consistente em limpar o banheiro do delegado porque a juíza mantinha relacionamento 
+amoroso com o funcionário público.  
+ 
+- Estado laico: não é possível que a prestação  de  serviços  à  comunidade seja cumprida em igrejas, 
+templos religiosos ou estabelecimentos similares.  
+  
+d) Modo de cumprimento: art. 46, §§ 3º e 4º 
+ 
+§ 3º:  “As  tarefas  a  que  se  refere  o  §  1°  serão atribuídas conforme as aptidões do condenado, 
+devendo ser cumpridas à razão de uma hora de tarefa por dia de condenação, fixadas de modo a não 
+prejudicar a jornada normal de trabalho.” 
+ 
+O CP adota o sistema da hora-tarefa: cada hora de serviço prestado equivale a um dia de pena. 
+ 
+Exemplo: condenação a prestação  de  serviços  à  comunidade em que o condenado cumpre sete 
+horas a cada sábado - cada sete horas trabalhadas equivale a uma semana de pena cumprida. 
+ 
+§4°: “Se a pena substituída for superior a um ano, é facultado ao condenado cumprir a pena 
+substitutiva em menor tempo (art. 55), nunca inferior à metade da pena privativa de liberdade fixada.” 
+ 
+Exemplo: uma pena de 18 meses em que o acusado trabalha todos os sábados e domingos por sete 
+horas é cumprida em 09 meses - não seria possível trabalhar três vezes por semana por sete horas 
+porque a pena seria cumprida em tempo inferior a 09 meses, período inferior à metade da pena 
+privativa de liberdade fixada. 
+ 
+A previsão do art. 46, §4°, do CP, pode gerar situações injustas porque uma pessoa condenada à pena 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+de 01 ano não pode ser cumprida em período menor que 12 meses. 
+ 
+e) Execução da prestação de serviços à comunidade:  
+- Tarefas não são   remuneradas (LEP, art. 30), e não geram vínculo empregatício (LEP, art. 28, § 2º) 
+- Início: LEP, art. 149, § 2º: “A execução terá início a partir da data do primeiro comparecimento” 
+ 
+Obs.: na sentença ou o acórdão condenatório, o juiz ou tribunal se limita a aplicar a pena de prestação 
+de serviços à comunidade - não é fixado o local em que ela será executada porque essa atribuição do 
+juiz da execução. 
+ 
+LEP, art. 149: “Caberá ao Juiz da execução: 
+I -  designar  a  entidade  ou  programa  comunitário  ou estatal, devidamente credenciado ou 
+convencionado, junto ao qual o condenado deverá trabalhar gratuitamente, de acordo com as suas 
+aptidões; 
+II - determinar a intimação do condenado, cientificando-o da entidade, dias e horário em que deverá 
+cumprir a pena; 
+III -  alterar  a  forma  de  execução,  a  fim  de  ajustá-la  às modificações ocorridas na jornada de 
+trabalho. 
+§ 1º o trabalho terá a duração de 8 (oito) horas semanais e será realizado aos sábados, domingos e 
+feriados, ou em dias úteis, de modo a não prejudicar a jornada normal de trabalho, nos horários 
+estabelecidos pelo Juiz.” 
+  
+LEP, art. 150: “A entidade beneficiada com a prestação de  serviços  encaminhará  mensalmente,  ao  
+Juiz  da execução,  relatório  circunstanciado  das  atividades  do condenado, bem como, a qualquer 
+tempo, comunicação sobre ausência ou falta disciplinar.” 
+ 
+Se o condenado não comparecer ou realizar falta disciplinar no cumprimento da prestação de serviços 
+à comunidade, ela pode ser reconvertida. 
+  
+15. Prestação de serviços à comunidade e trabalhos forçados: 
+A prestação de serviços à comunidade é um benefício concedido ao condenado e não configura 
+trabalho forçado - a PPL é substituída e a prestação de serviços à comunidade é admitida pela CF em 
+seu art. 5°, LXVI, “d” (não há inconstitucionalidade). 
+ 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+Bloco 06: 
+16. Interdição temporária de direitos: art. 47 do Código Penal 
+Art. 47 - As penas de interdição temporária de direitos são: 
+I. proibição  do  exercício  de  cargo,  função  ou  atividade pública, bem como de mandato eletivo; 
+II. proibição do exercício de profissão, atividade ou ofício que dependam de habilitação especial, de 
+licença ou autorização do poder público; (exemplo: medicina, advocacia) 
+III. suspensão de autorização ou de habilitação para dirigir veículo. 
+IV. proibição de freqüentar determinados lugares. (exemplo: estádio de futebol) 
+V. proibição  de  inscrever-se  em  concurso,  avaliação ou  exame públicos. 
+ 
+O professor explica que a pena de suspensão de autorização ou de habilitação para dirigir veículo 
+prevista no inc. III do art. 47 perdeu força em razão das disposições do CTB - ela só é aplicada quando 
+a situação não é regulamentada pelo CTB (exemplo: crime praticado na direção de ciclomotor que não 
+possui potência mínima exigida no CTB). 
+ 
+17. Limitação de final de semana: art. 48 do Código Penal 
+A pena de limitação de final de semana foi criada na Alemanha e lá sua aplicação funciona muito, mas 
+caiu em desuso no Brasil. 
+ 
+“Art. 48 - A limitação de fim de semana consiste na obrigação de permanecer, aos sábados e domingos, 
+por 5 (cinco) horas diárias, em casa de albergado ou outro estabelecimento adequado. 
+Parágrafo único - Durante a permanência poderão ser  ministrados  ao  condenado  cursos  e  palestras  
+ou atribuídas atividades educativas.” 
+ 
+A Casa de Albergado é o local de cumprimento da PPL em regime aberto e da PRD de limitação de final 
+de semana. 
+ 
+Atualmente, não existe nenhuma Casa de Albergado no país. 
+ 
+O professor explica que o regime aberto virou a prisão domiciliar.  
+ 
+- LEP, arts. 93 a 95:  
+CAPÍTULO IV 
+Da Casa do Albergado 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+Art. 93. A Casa do Albergado destina-se ao cumprimento de pena privativa de liberdade, em regime 
+aberto, e da pena de limitação de fim de semana. 
+Art. 94. O prédio deverá situar-se em centro urbano, separado dos demais estabelecimentos, e 
+caracterizar-se pela ausência de obstáculos físicos contra a fuga. 
+Art. 95. Em cada região haverá, pelo menos, uma Casa do Albergado, a qual deverá conter, além dos 
+aposentos para acomodar os presos, local adequado para cursos e palestras. 
+Parágrafo único. O estabelecimento terá instalações para os serviços de fiscalização e orientação dos 
+condenados. 
+  
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+ 

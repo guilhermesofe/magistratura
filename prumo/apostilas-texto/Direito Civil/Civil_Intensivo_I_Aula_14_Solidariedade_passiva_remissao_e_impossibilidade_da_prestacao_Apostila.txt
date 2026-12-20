@@ -1,0 +1,629 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+MÔNICA QUEIROZ 
+DIREITO CIVIL  
+AULA 14 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário 
+• 
+REGRAS DE SOLIDARIEDADE PASSIVA 
+• 
+Remissão 
+• 
+Renúncia à solidariedade 
+• 
+Impossibilidade da prestação  
+• 
+Responsabilidade pelos juros de mora  
+• 
+A quota parte do insolvente  
+• 
+A dívida no interesse exclusivo de um dos devedores  
+• 
+OBRIGAÇÕES INDIVISÍVEIS 
+• 
+OBRIGAÇÕES DIVISÍVEIS 
+• 
+OBRIGAÇÕES OBJETIVAMENTE PLURAIS 
+• 
+ADIMPLEMENTO DAS OBRIGAÇÕES 
+• 
+PAGAMENTO 
+ 
+Bloco 1 
+● REGRAS DE SOLIDARIEDADE PASSIVA (continuação) 
+ 
+4) Remissão  
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+Exemplo: D1, D2 e D3 são devedores solidários de R$ 90,00 e “C” o credor. Se o credor perdoa a dívida de D1, 
+a quota remitida deve ser subtraída do valor devido pelos demais devedores, que continuam sendo devedores 
+solidários pelo valor de sessenta reais. 
+ 
+CC, art. 277. “O pagamento parcial feito por um dos devedores e a remissão por ele obtida não aproveitam 
+aos outros devedores, senão até à concorrência da quantia paga ou relevada.” 
+ 
+5) Renúncia à solidariedade 
+Na renúncia à solidariedade, o credor não perdoa a dívida. Nela, o devedor passa a ser devedor fracionário: 
+deixa de responder pelo total da dívida e responde apenas por sua quota-parte. 
+ 
+✓ Quando ocorre a renúncia à solidariedade em relação a um devedor, este se torna devedor 
+fracionário, podendo ser cobrado apenas em relação à sua quota-parte. 
+ 
+Exemplo: D1, D2 e D3 são devedores solidários de R$ 90,00 e “C” o credor. Se o credor renunciar a 
+solidariedade de D1, D2 e D3 continuam sendo devedores solidários do valor de R$ 60,00. 
+ 
+ 
+CC, art. 282. “O credor pode renunciar à solidariedade em favor de um, de alguns ou de todos os devedores. 
+Parágrafo único. Se o credor exonerar da solidariedade um ou mais devedores, subsistirá a dos demais.” 
+ 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+Enunciado 349, CJF: “Com a renúncia à solidariedade quanto a apenas um dos devedores solidários, o credor 
+só poderá cobrar do beneficiado a sua quota na dívida, permanecendo a solidariedade quanto aos demais 
+devedores, abatida do débito a parte correspondente aos beneficiados pela renúncia.” 
+ 
+Enunciado 348, CJF: “O pagamento parcial não implica, por si só, renúncia à solidariedade, a qual deve derivar 
+dos termos expressos da quitação ou, inequivocamente, das circunstâncias do recebimento da prestação pelo 
+credor.” 
+ 
+6) Impossibilidade da prestação (art. 279) 
+Exemplo: D1, D2 e D3 são devedores solidários de uma vaca avaliada em R$ 900,00. Nesse caso, qualquer dos 
+devedores podem ser cobrados pela dívida inteira: há solidariedade e a prestação é indivisível. Em caso de 
+perda do objeto, a obrigação passa a ser divisível e a solidariedade continua existindo entre os devedores, que 
+devem devolver o valor equivalente. 
+ 
+ 
+ 
+Se a coisa se perde sem culpa do devedor, a obrigação será resolvida e o credor cobrará o equivalente (900). 
+ 
+Se a coisa se perde por culpa do devedor, o credor pode exigir indenização por perdas e danos. Contudo, 
+responderá por ela apenas o devedor que agiu com culpa. 
+Exemplo: D3, responsável pelo cuidado do animal, deixa de alimentá-lo. Nesse caso, todos os credores 
+respondem pelos R$ 900,00, mas apenas D3 responde pelas perdas e danos. 
+ 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+CC, art. 279. “ Impossibilitando-se a prestação por culpa de um dos devedores solidários, subsiste para todos 
+o encargo de pagar o equivalente; mas pelas perdas e danos só responde o culpado. 
+ 
+7. Responsabilidade pelos juros de mora (art. 280) 
+Os juros de mora ocorrem em situação de atraso. 
+ 
+Existindo atraso na entrega da coisa, o credor pode cobrar juros de mora de qualquer dos devedores solidários. 
+Nesse caso, o devedor que realiza o pagamento pode se voltar contra os demais. 
+ 
+CC, art. 280. “Todos os devedores respondem pelos juros da mora, ainda que a ação tenha sido proposta 
+somente contra um; mas o culpado responde aos outros pela obrigação acrescida.” 
+ 
+8. A quota parte do insolvente (art. 283) 
+Exemplo: D1, D2, D3, D4 e D5 são devedores solidários do valor de R$ 100.000,00. Caso D1 realize o 
+pagamento, ele pode cobrar a fração devida pelos demais, ou seja, 20 mil de cada. 
+ 
+ 
+ 
+Exemplo: D1, D2, D3, D4 e D5 são devedores solidários do valor de R$ 100.000,00. Caso D1 realize o 
+pagamento, ele pode cobrar a fração devida pelos demais. Se D5 for insolvente, sua quota parte será dividida 
+entre os demais, de forma que D1 poderá cobrar R$ 25.000,00 de D2, D3 e D4. 
+ 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+         
+ 
+ 
+CC, art. 283. “O devedor que satisfez a dívida por inteiro tem direito a exigir de cada um dos co-devedores a 
+sua quota, dividindo-se igualmente por todos a do insolvente, se o houver, presumindo-se iguais, no débito, 
+as partes de todos os co-devedores.” 
+ 
+Obs.: Se o credor realiza renúncia à solidariedade, o devedor por ela beneficiado continua respondendo em 
+relação ao devedor insolvente.  
+ 
+CC, art. 284. “No caso de rateio entre os co-devedores, contribuirão também os exonerados da solidariedade 
+pelo credor, pela parte que na obrigação incumbia ao insolvente.” 
+ 
+A parte grifada do art. 284 se refere aqueles que se tornaram devedores fracionários com o benefício da 
+renúncia à solidariedade. 
+ 
+Enunciado 350, CJF: “A renúncia à solidariedade diferencia-se da remissão, em que o devedor fica 
+inteiramente liberado do vínculo obrigacional, inclusive no que tange ao rateio da quota do eventual co-
+devedor insolvente, nos termos do art. 284.” 
+ 
+Em suma: Em caso de renúncia à solidariedade, o devedor por ela beneficiado responde por eventual 
+insolvência dos demais devedores. Contudo, em caso de remissão, o devedor beneficiado não responde por 
+eventual insolvência dos demais. 
+ 
+Bloco 2 
+ 
+9. A dívida no interesse exclusivo de um dos devedores (art. 285) 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+ 
+Exemplo: D1 (locatário) e D2 (fiador) são devedores solidários do valor de R$ 10.000,00 a “C”. Se D2 realiza o 
+pagamento, como a dívida é de interesse exclusivo de D1, D1 deve realizar o pagamento do valor total a D2. 
+ 
+Nos casos em que a dívida solidária interessa somente a um dos devedores, o devedor responsável pela 
+realização do pagamento pode cobrar o valor total da prestação, conforme prevê o artigo 285 do CC: 
+ 
+CC, art. 285. “Se a dívida solidária interessar exclusivamente a um dos devedores, responderá este por toda 
+ela para com aquele que pagar.” 
+ 
+O art. 285 representa uma exceção à ideia de que, nas relações internas, o que existe é fracionariedade. 
+ 
+- Obs.: O fiador é sempre devedor solidário? 
+Em regra, não. O art. 827 do CC traz o chamado benefício de ordem, que permite a cobrança do fiador somente 
+após a cobrança frustrada do devedor.  
+ 
+CC, art. 827. “O fiador demandado pelo pagamento da dívida tem direito a exigir, até a contestação da lide, 
+que sejam primeiro executados os bens do devedor.” 
+ 
+Por existir essa “ordem” na cobrança, o fiador não é considerado devedor solidário. Contudo, a grande maioria 
+dos contratos possuem cláusula na qual o fiador renuncia a esse benefício de ordem, tornando-se, portanto, 
+devedor solidário. 
+Em suma: O fiador será devedor solidário se renunciar ao benefício de ordem ou se assim constar 
+expressamente no contrato. 
+ 
+OBRIGAÇÕES INDIVISÍVEIS 
+Embora seja denominada de obrigação indivisível, a professora observa que indivisível é a prestação.  
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+A prestação pode ser indivisível por diversos fatores (art. 258): 
+- Por sua natureza: se um veículo ou um animal for partido ao meio, ele perde sua substância; 
+ 
+- Por motivo de ordem econômica: o credor pode cobrar de qualquer dos três devedores a obrigação de 
+entregar uma enorme pedra de diamante, pois a divisão do diamante faz com que perca seu valor. 
+ 
+- Pela razão determinante do negócio jurídico: “A” credor adquire terreno de 5 mil metros quadrados de 3 
+proprietários/devedores e deve receber a metragem exata, pois a razão determinante do negócio foi a 
+metragem do bem, de forma a construir um determinado projeto. 
+ 
+ 
+OBRIGAÇÕES DIVISÍVEIS 
+A obrigação é divisível quando inexiste qualquer óbice à divisão da prestação. 
+Exemplo: dinheiro. 
+ 
+Regras sobre obrigações indivisíveis 
+ 
+● A indivisibilidade da obrigação e a pluralidade de devedores 
+Exemplo: D1, D2 e D3 são devedores de uma casa e o credor pode cobrá-la integralmente de qualquer dos 
+devedores por se tratar de uma obrigação indivisível - nesse caso, não há solidariedade. Se o credor cobra a 
+casa de D1 e ele a entrega, cumprindo com a obrigação, D1 pode exigir a fração correspondente de D2 e D3. 
+ 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+ 
+CC, art. 259. “Se, havendo dois ou mais devedores, a prestação não for divisível, cada um será obrigado pela 
+dívida toda.” 
+Parágrafo único. O devedor, que paga a dívida, sub-roga-se no direito do credor em relação aos outros 
+coobrigados.” 
+ 
+● A indivisibilidade da obrigação e a pluralidade de credores 
+Exemplo: C1, C2 e C3 são credores de uma vaca. Por ser uma prestação indivisível por natureza, qualquer 
+credor pode cobrar a dívida inteira (não há solidariedade).  
+ 
+- Como deverá ocorrer o pagamento? 
+Nesse caso, o pagamento deve ser realizado a todos os credores conjuntamente ou a apenas um dos credores, 
+desde que mediante a apresentação de caução de ratificação (documento em que os demais credores 
+autorizam o pagamento a apenas um deles). 
+ 
+CC, art. 260. “Se a pluralidade for dos credores, poderá cada um destes exigir a dívida inteira; mas o devedor 
+ou devedores se desobrigarão, pagando: 
+I - a todos conjuntamente; 
+II - a um, dando este caução de ratificação dos outros credores.” 
+ 
+Bloco 3 
+- O credor que recebe a prestação indivisível deve realizar o pagamento da fração dos demais credores  em 
+dinheiro. 
+ 
+CC, art. 261. “Se um só dos credores receber a prestação por inteiro, a cada um dos outros assistirá o direito 
+de exigir dele em dinheiro a parte que lhe caiba no total.” 
+ 
+● Remissão na obrigação indivisível 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+Exemplo: C1, C2 e C3 são credores de uma casa. Se C3 perdoa o devedor, ele continua obrigado perante aos 
+demais credores. Nesse caso, não existe solidariedade ativa, mas apenas a indivisibilidade da obrigação.  
+ 
+ 
+Diante do perdão concedido a C3, os credores C1 e C2 devem devolver ao devedor o valor equivalente à fração 
+que corresponde à quota de C3 (fazer a torna). 
+ 
+ 
+CC, art. 262. “Se um dos credores remitir a dívida, a obrigação não ficará extinta para com os outros; mas estes 
+só a poderão exigir, descontada a quota do credor remitente.” 
+ 
+● Conversão da prestação em perdas e danos 
+A professora observa que o termo correto é conversão da prestação em dinheiro. 
+ 
+Exemplo: C1, C2 e C3 são credores de uma vaca no valor de R$ 900,00 e nesse caso não existe solidariedade, 
+mas apenas indivisibilidade da prestação. Se a vaca falece, a prestação é convertida em dinheiro e, como a 
+obrigação se torna divisível, cada credor poderá cobrar apenas a sua quota parte (R$300,00). 
+ 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+ 
+CC, art. 263. “Perde a qualidade de indivisível a obrigação que se resolver em perdas e danos.” 
+ 
+Em suma: Se a obrigação é indivisível e existe solidariedade ativa, a solidariedade subsiste ainda que a coisa 
+se perca, de forma que cada credor poderá cobrar o valor total. Contudo, inexistindo solidariedade, a perda 
+da coisa gera sua conversão em dinheiro, a indivisibilidade se finda e cada credor pode cobrar apenas a sua 
+quota parte. 
+ 
+OBRIGAÇÕES OBJETIVAMENTE PLURAIS 
+Nas obrigações objetivamente plurais, existe um credor, um devedor e vários objetos. São elas: 
+- Cumulativas; e 
+- Alternativas. 
+ 
+- Obrigações Cumulativas ou Conjuntivas 
+● Pluralidade de prestações. 
+● Partícula aditiva “E”. 
+ 
+As obrigações cumulativas ou conjuntivas são aquelas em que existem diversas prestações e o cumprimento 
+da obrigação ocorre apenas com o cumprimento de todas as prestações. 
+ 
+Exemplo: “A” deve um carro e uma moto. A obrigação só será cumprida quando “A” entregar ambos os 
+veículos. 
+ 
+- Obrigações Alternativas ou Disjuntivas 
+● Pluralidade de prestações.  
+● Partícula alternativa “OU”.                 
+ 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+Nas obrigações alternativas ou disjuntivas existem pluralidade de prestações, mas o devedor cumpre sua 
+obrigação com o cumprimento de apenas uma. 
+ 
+Exemplo:  “A” deve um carro ou uma moto - nesse caso, “A” cumpre a obrigação ao entregar apenas uma das 
+prestações. 
+ 
+● Escolha: 
+Exemplo: contrato que estabelece a entrega de um carro ou uma moto pelo devedor. Caso o contrato não 
+mencione a quem compete a escolha da obrigação, deve ser observado o caput do art. 252 do CC, de forma 
+que a escolha será realizada pelo devedor. 
+ 
+CC, art. 252. “Nas obrigações alternativas, a escolha cabe ao devedor, se outra coisa não se estipulou. 
+§ 1º Não pode o devedor obrigar o credor a receber parte em uma prestação e parte em outra.  
+§ 2º Quando a obrigação for de prestações periódicas, a faculdade de opção poderá ser exercida em cada 
+período. 
+§ 3º No caso de pluralidade de optantes, não havendo acordo unânime entre eles, decidirá o juiz, findo o prazo 
+por este assinado para a deliberação. 
+§ 4º Se o título deferir a opção a terceiro, e este não quiser, ou não puder exercê-la, caberá ao juiz a escolha 
+se não houver acordo entre as partes.” 
+ 
+Exemplo: se “A” deve dois carros ou duas motos, de acordo com o art. 252, §1º, ele não pode obrigar que o 
+credor aceite um carro e uma moto (obs.: o credor até pode aceitar, mas o devedor não pode obrigar que ele 
+aceite). 
+ 
+Obs.: Existindo pluralidade de optantes, a escolha é realizada pelo juiz quando não há acordo unânime (art. 
+252, §3º). 
+  
+Atenção: Com a escolha, a obrigação objetivamente plural passa a ser simples. 
+ 
+ 
+ 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+- Obrigação alternativa x Obrigação com faculdade alternativa de cumprimento: 
+ 
+ 
+A obrigação alternativa é uma obrigação objetivamente plural: deve ser realizada a escolha e, se o contrato 
+for silente, a escolha é realizada pelo devedor. 
+ 
+A obrigação com faculdade alternativa de cumprimento é uma obrigação simples, em que o contrato prevê a 
+possibilidade de o devedor substituir a prestação. 
+✓ Neste caso, é concedido ao devedor o direito potestativo de cumprir de forma diversa a sua prestação. 
+Exemplo: “A” deve uma moto a José. Neste caso, o devedor tem a faculdade de entregar um carro 
+para quitar a dívida. 
+ 
+TEMA: ADIMPLEMENTO DAS OBRIGAÇÕES 
+ 
+O adimplemento das obrigações significa “cumprimento das obrigações” e pode ocorrer de duas formas: 
+ 
+1) Forma normal: Pagamento (arts. 304/333 do CC). 
+ 
+2) Formas especiais: consignação em pagamento; pagamento com sub-rogação; imputação de pagamento; 
+dação em pagamento; novação; compensação; confusão; remissão (arts. 334/388 do CC). São também 
+chamadas de pagamento indireto. 
+ 
+Bloco 4 
+ 
+PAGAMENTO 
+ 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+COMO OCORRE O PAGAMENTO? 
+ 
+Deve ser observado o objeto da obrigação: 
+a) Obrigação de dar → ocorre com a entrega da coisa; 
+b) Obrigação de fazer → ocorre com o desempenho da atividade; 
+c) Obrigação de não fazer → ocorre  com a abstenção do devedor. 
+ 
+TEORIA DO PAGAMENTO 
+1) Aspectos subjetivos; 
+2) Aspectos objetivos; 
+3) Lugar do pagamento; 
+4) Tempo do pagamento. 
+ 
+1. Aspectos subjetivos 
+ 
+a) Quem paga (arts. 304/307 - solvens): devedor, terceiro interessado e terceiro não interessado. 
+ 
+Além do devedor, é possível haver o pagamento pelo terceiro interessado e pelo terceiro não interessado. 
+ 
+Terceiro interessado: é aquele que tem interesse jurídico na extinção da obrigação, já que o não cumprimento 
+pode oferecer riscos ao seu patrimônio (exemplo: fiador e avalista). 
+ 
+Se o terceiro interessado realizar o pagamento ocorrerá a sub-rogação e o terceiro interessado se sub-roga 
+(substitui) na posição de credor (art. 346, inciso III c/c art. 349 do CC). Assim, o terceiro interessado passa a 
+ocupar o lugar do credor primitivo com todos os seus direitos, ações, garantias e privilégios. 
+ 
+CC, art. 346: “A sub-rogação opera-se, de pleno direito, em favor: 
+I - do credor que paga a dívida do devedor comum; 
+II - do adquirente do imóvel hipotecado, que paga a credor hipotecário, bem como do terceiro que efetiva o 
+pagamento para não ser privado de direito sobre imóvel; 
+III - do terceiro interessado, que paga a dívida pela qual era ou podia ser obrigado, no todo ou em parte.” 
+ 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+CC, art. 349: “A sub-rogação transfere ao novo credor todos os direitos, ações, privilégios e garantias do 
+primitivo, em relação à dívida, contra o devedor principal e os fiadores.” 
+ 
+- Terceiro não interessado: é aquele que não tem interesse jurídico na extinção da obrigação - O não 
+cumprimento da obrigação não gera efeitos em seu patrimônio. Embora não tenha interesse jurídico, o 
+terceiro interessado pode ter outro tipo de interesse, como o interesse afetivo, religioso, moral etc. 
+ 
+Exemplo: pai envergonhado que realiza o pagamento da dívida de seu filho.  
+ 
+O terceiro interessado pode realizar o pagamento em nome do devedor ou em nome próprio. 
+ 
+(i) Em nome do devedor:  trata-se de mera liberalidade e o terceiro interessado não pode cobrar o devedor 
+primitivo. 
+Exemplo: pai envergonhado que realiza o pagamento da dívida de seu filho e os recibos possuem o nome do 
+devedor.  
+ 
+ 
+(ii) Em nome próprio: nesse caso, o terceiro interessado passa a ter direito a reembolso, ou seja, pode cobrar 
+do devedor aquilo que pagou (reembolso). 
+Exemplo: pai envergonhado que realiza o pagamento da dívida de seu filho em nome próprio e os recibos são 
+emitidos em seu nome. 
+ 
+Atenção: A sub-rogação não pode ser confundida com o reembolso: apenas o terceiro interessado se sub-roga 
+na posição de credor e adquire todos os direitos, garantias, privilégios e ações que o credor primitivo possuía, 
+ao passo que, no direito ao reembolso, o terceiro não interessado pode apenas reaver do devedor o que 
+efetivamente pagou. 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+b) A quem pagar (arts. 308/312): credor ou o representante expresso/tácito. 
+ 
+- Representante expresso: é aquele que possui instrumento de mandato (procuração). 
+ 
+- Representante tácito: é aquele que, embora não tenha em mãos uma procuração, possui a quitação/recibo 
+ou o próprio título (exemplo: nota promissória). 
+ 
+→ O pagamento deve ser realizado ao credor e ele deve ser capaz para conceder a quitação. 
+ 
+→ O pagamento deve ser realizado ao credor que possua capacidade para conceder a quitação, sob pena de 
+ser inválido. Exemplo: genitor que realiza o pagamento de pensão alimentícia ao filho de 12 anos. Neste caso, 
+o dinheiro não pode ser entregue ao filho diretamente. 
+ 
+Se o pagamento for feito a credor que não tem capacidade para dar quitação, ele não será considerado como 
+válido (quem paga mal paga duas vezes). 
+ 
+Exemplo: genitor que realiza o pagamento de pensão alimentícia diretamente ao filho menor (12 anos) e 
+comprova que a criança realizou o pagamento de sua mensalidade escolar e de seu curso de inglês. 
+✓ Somente não haverá novo pagamento se o devedor conseguir provar que ele foi revertido em 
+benefício do incapaz. 
+ 
+CC, art. 310. “Não vale o pagamento cientemente feito ao credor incapaz de quitar, se o devedor não provar 
+que em benefício dele efetivamente reverteu.” 
+ 
+→  Credor putativo: é o credor imaginário, ou seja, aquele que não é o credor verdadeiro ainda que se porte 
+como tal. 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+Se o devedor de boa-fé realizar um pagamento ao credor putativo, de acordo com o artigo 309 do CC, esse 
+pagamento deve ser considerado como válido.  
+ 
+CC, art. 309: “O pagamento feito de boa-fé ao credor putativo é válido, ainda provado depois que não era 
+credor.” 
+ 
+✓ O art. 309 do CC se trata de exceção à regra de que “quem paga mal, paga duas vezes”. 
+ 
+Exemplo: uma loja é assaltada, o assaltante esconde todos os clientes/funcionários nos fundos da loja e 
+assume o papel de caixa. Se um cliente entra na loja, faz compras e realiza o pagamento ao assaltante, o valor 
+não poderá ser cobrado novamente, porque o assaltante era, na verdade, um credor putativo. 
+ 
+Assim, se o pagamento for realizado ao credor putativo, cabe ao credor verdadeiro cobrar o credor putativo. 
+ 
+O art. 309 do CC traz a chamada “Teoria da Aparência”, que equilibra as relações sociais e faz com que elas 
+sejam mais fáceis. 
+ 
+Bloco 5 
+ 
+Exemplo: ao dar um sinal ao táxi, o consumidor não solicita ao motorista uma comprovação de que é taxista, 
+que possui CNH, etc. 
+ 
+Contudo, para o STJ, o engano no pagamento, que configura pagamento realizado a credor putativo, deve ser 
+escusável/desculpável, de forma que nem todas as situações de engano/equívoco o configuram. 
+ 
+PARA O STJ: Para que seja considerado credor putativo, é necessário que o erro seja escusável.  
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+RECURSO ESPECIAL. CIVIL. SEGURO DPVAT. INDENIZAÇÃO. CREDOR PUTATIVO. TEORIA DA APARÊNCIA. 1. 
+Pela aplicação da teoria da aparência, é válido o pagamento realizado de boa-fé a credor putativo. 2. Para 
+que o erro no pagamento seja escusável, é necessária a existência de elementos suficientes para induzir e 
+convencer o devedor diligente de que o recebente é o verdadeiro credor. 3. É válido o pagamento de 
+indenização do DPVAT aos pais do de cujus quando se apresentam como únicos herdeiros mediante a entrega 
+dos documentos exigidos pela lei que dispõe sobre seguro obrigatório de danos pessoais, hipótese em que o 
+pagamento aos credores putativos ocorreu de boa-fé.4. Recurso especial conhecido e provido.( RECURSO 
+ESPECIAL Nº 1.601.533 - MG, Rel. Min. JOÃO OTÁVIO DE NORONHA, TERCEIRA TURMA, julgado em 
+14/06/2016, DJe 16/06/2016) 
+ 
+Exemplo: um senhor de idade alugava seu imóvel e recebia o aluguel das mãos do inquilino. Passado algum 
+tempo, o locador solicita ao locatário que os pagamentos passem a ser realizados à sua namorada. Após o 
+falecimento do locador, o locatário continua realizando o pagamento à namorada por não saber do ocorrido. 
+Tempos depois, os herdeiros do locador ajuízam ação de cobrança alegando que o pagamento foi realizado à 
+pessoa incorreta, requerendo novamente o pagamento. Nesse caso, o pagamento realizado pelo locatário ao 
+credor putativo (namorada do proprietário falecido) foi válido.  
+ 
+“É válido o pagamento realizado por meio de boleto bancário mesmo que o código de barras tenha sido 
+alterado por terceiros fraudadores. Na origem, os locatários requereram a declaração de inexistência da 
+dívida de aluguel com base no comprovante de quitação juntado aos autos, entretanto, o locador alegou que 
+o pagamento realizado não lhe foi revertido porque terceiros fraudadores manipularam o código de barras do 
+boleto. Diante desse cenário, a Turma se filiou ao entendimento do STJ de que ‘é válido o pagamento realizado 
+de boa-fé a pessoa que se apresenta com aparência de ser credor ou seu legítimo representante. Para que o 
+erro no pagamento seja escusável, é necessária a existência de elementos suficientes para induzir e convencer 
+o devedor diligente de que quem recebe é o verdadeiro credor ou seu legítimo representante.’  
+Para os julgadores, se a impressão do boleto bancário foi feita por meio da página da internet do próprio 
+locador com o código de barras já alterado, como consta dos autos, o reconhecimento da fraude pelos 
+locatários demandaria diligência extraordinária que não se exige do homem médio. Desta feita, a Turma negou 
+provimento ao recurso do locador por entender que, realizado o pagamento válido a credor putativo, resta ao 
+verdadeiro credor perseguir o crédito daquele que indevidamente o recebeu.” (Acórdão n. 851718, 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+20140310233290ACJ, Relatora: EDI MARIA COUTINHO BIZZI, 3ª Turma Recursal dos Juizados Especiais do 
+Distrito Federal, Data de Julgamento: 24/02/2015, Publicado no DJE: 02/03/2015. Pág.: 334). 
+ 
+● Aspectos Objetivos do pagamento 
+ 
+CC, art.313. “O credor não é obrigado a receber prestação diversa da que lhe é devida, ainda que mais valiosa.” 
+ 
+- Princípio da prestação integral ou da identidade física da prestação (art. 314 do CC): ainda que a prestação 
+seja divisível, o credor não é obrigado a receber e o devedor não é obrigado a realizar o pagamento por partes, 
+se assim não for convencionado. 
+ 
+CC, art. 314. “Ainda que a obrigação tenha por objeto prestação divisível, não pode o credor ser obrigado a 
+receber, nem o devedor a pagar, por partes, se assim não se ajustou. 
+ 
+A professora destaca que a prestação pode ser qualquer coisa: carro, geladeira, dinheiro etc. 
+Se a prestação consistir em dinheiro, deve ser observado o disposto no art. 315 do CC. 
+ 
+ 
+- Princípio da pontualidade (art. 315 do CC): o devedor deve ser pontual e realizar o pagamento da dívida até 
+seu vencimento. 
+ 
+CC, art. 315. “As dívidas em dinheiro deverão ser pagas no vencimento, em moeda corrente e pelo valor 
+nominal, salvo o disposto nos artigos subsequentes.” 
+ 
+- Moeda corrente (Lei 9.069/95): o real é a moeda corrente no país. 
+ 
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+- Princípio do nominalismo: o valor nominal é o valor estampado na cédula, salvo o disposto nos art. 316 e 
+317 do CC. 
+ 
+- Cláusula de escala móvel ou cláusula de escalonamento: prevista no art. 316 do CC, é a cláusula que prevê 
+o reajustamento prévio e automático das prestações (exemplo: correção monetária realizada por índices 
+oficiais como o IPCA e o IGPM). 
+ 
+CC, art. 316. “É lícito convencionar o aumento progressivo de prestações sucessivas. 
+ 
+- Teoria da Imprevisão: prevista nos arts. 317 e 478 do CC, ela será mais bem analisada no tema Teoria Geral 
+dos Contratos.  
+Essa teoria é aplicada aos contratos de execução futura, em caso de situações extraordinárias e 
+supervenientes (que não poderiam ser previstas quando da elaboração), que conduzem uma das partes à 
+situação de ruína. Nesse caso, a parte prejudicada pode solicitar que o magistrado corrija as prestações para 
+reequilibrar o contrato.  
+ 
+CC, art. 317. “Quando, por motivos imprevisíveis, sobrevier desproporção manifesta entre o valor da prestação 
+devida e o do momento de sua execução, poderá o juiz corrigi-lo, a pedido da parte, de modo que assegure, 
+quanto possível, o valor real da prestação.”  
+ 
+● Curso forçado da moeda nacional 
+A moeda nacional deve ser obrigatoriamente utilizada no país, como forma de preservação de sua soberania. 
+Por esse motivo, não é possível que moeda estrangeira seja utilizada em negociações dentro do país e que a 
+chamada cláusula ouro seja utilizada.  
+ 
+Assim, são nulas: a cláusula moeda estrangeira e a cláusula ouro. 
+ 
+CC, art. 318. “São nulas as convenções de pagamento em ouro ou em moeda estrangeira, bem como para 
+compensar a diferença entre o valor desta e o da moeda nacional, excetuados os casos previstos na legislação 
+especial.” 
+ 
+
+ 
+ 
+20 
+www.g7juridico.com.br 
+Obs.: Existem exceções previstas em leis especiais que admitem a celebração de contrato com base em moeda 
+estrangeira, como, por exemplo, o contrato de importação. 
+ 
+ 
+ 
+ 
+ 
+ 

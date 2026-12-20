@@ -1,0 +1,123 @@
+DIREITO 
+PROCESSUAL CIVIL
+Aula 06
+FERNANDO GAJARDONI
+
+Execução de título extrajudicial III
+
+WWW.G7JURIDICO.COM.BR
+7. Responsabilidade patrimonial (aplicável ao cumprimento - 771)
+7.1. Duas regras gerais (art. 789 CPC)
+a) Responsabilidade é do devedor (distinção entre débito e 
+responsabilidade)
+b) Responsabilidade é patrimonial – bens presentes e futuros 
+(há resquícios de responsabilidade pessoal - EXCEÇÕES)
+
+WWW.G7JURIDICO.COM.BR
+7. Responsabilidade patrimonial (aplicável ao cumprimento - 771)
+7.2. Duas questões
+7.2.1. Todos os bens do devedor respondem à execução? (NÃO)
+i)
+Limitações lógicas (836 CPC)
+ii)
+Limitações políticas (impenhorabilidades) – 03 grupos 
+a)
+art. 100 da CC – bens públicos
+b)
+Bem de família legal: Lei 8.009/90 (≠ art. 1711/1722 CC). 
+Atenção: arts. 4º (má-fé) e 5º (+ um imóvel) da Lei 8.009/90
+c)
+ Impenhorabilidade absolutas e relativas (arts. 833 e 834 CPC)
+
+WWW.G7JURIDICO.COM.BR
+Questões sobre impenhorabilidades
+a)
+Conceito de família (súmula 364 STJ) (em expansão...)
+b)
+Bem impenhorável locado a terceiro (súmula 486 do STJ)
+c)
+Vaga de garagem de bem imóvel impenhorável (súmula 449 do STJ)
+d)
+Extensão do art. 833, X, do CPC outras aplicações financeiras (Resp. 
+1.677.144): “Se a medida de bloqueio/penhora judicial, por meio físico ou eletrônico 
+(Bacenjud), atingir dinheiro mantido em conta ou quaisquer outras aplicações financeiras, 
+poderá eventualmente a garantia da impenhorabilidade ser estendida a tal investimento, 
+respeitado o teto de quarenta salários mínimos, desde que comprovado, pela parte 
+processual atingida pelo ato constritivo, que o referido montante constitui reserva de 
+patrimônio destinado a assegurar o mínimo existencial” - Tema 1285/STJ e 1235/STJ
+e)
+Possibilidade de renúncia voluntária à impenhorabilidade? (190 do CPC 
+(Exemplo: art. 16, III, da Lei 15.252/25)
+
+WWW.G7JURIDICO.COM.BR
+Exceções às impenhorabilidades
+a)
+Dívida relativa ao próprio bem impenhorável (833 § 1º, CPC e 3º II, 8.009)
+b)
+Vencimentos e poupança (aplicações) para débito de
+prestação
+alimentícia (833, § 2º, CPC e art. 3º, III, da Lei 8.009) (sem restrições)
+(Tema 1153/STJ: honorários sucumbenciais?)
+c)
+Vencimentos para débito de qualquer natureza (com restrições - STJ, Resp 
+1.582.475 e EREsp 1.874.222, CE – Tema 1230/STJ: ônus prova)
+d)
+Seguro de vida no que exceder 40 sm (STJ, 3ª Turma, Resp. 1.361.354).
+e)
+Bem de família dado em garantia pelo fiador (terceiro) em locações 
+residenciais e comerciais (art. 3º, VII, da Lei 8.009/90) (STF, Pleno, RE 
+407.688, j. 02.2006 e Tema 1.127/STF)
+f)
+Outras exceções do do art. 3º, da Lei 8.009/90 (IV e V)
+
+WWW.G7JURIDICO.COM.BR
+7. Responsabilidade patrimonial (aplicável ao cumprimento - 771)
+7.2. Duas questões
+7.2.2 Bens de 3os podem responder à execução? (SIM) (790 CPC)
+•
+(i) Bens do sucessor causa mortis (art. 796) ou inter vivos (ações reipersecutórias)
+•
+(ii e vii) Bens do sócios nos casos previstos em lei (art. 135 do CTN) (art. 50 do CC e 
+art. 28 do CDC) (BENEFÍCIO DE ORDEM – 795 CPC, extensível ao fiador – 794 CPC)
+•
+(iii) Bens do devedor em poder de terceiro (Ñ DEVERIA CONSTAR)
+•
+(iv) Bens do cônjuge (a questão do ônus da prova – súmula 251 do STJ)
+•
+(v) alienados ou gravados com fraude à execução – INEFICÁCIA (792 § 1º CPC): 03 
+regimes jurídicos: a) bens c/registro (792 CPC e súmula 375/STJ – PRIMAZIA DA 
+AVERBAÇÃO) – relativização: STJ, AREsp 2.847.102-GO (parentes próximos) ; b) bens 
+s/registro (792, § 2º CPC) e c) regime especial em matéria tributária (185 do CTN)
+•
+(vi) alienação/oneração anulada em fraude  contra credores (Ñ DEVERIA CONSTAR)
+
+WWW.G7JURIDICO.COM.BR
+8. Regime jurídico (diversas espécies de execução de título extrajudicial)
+a)
+obrigação de fazer- não fazer (execução por transformação) (814/823)
+b)
+obrigação de dar/entregar coisa certa ou incerta (execução por 
+desapossamento) (806/813 CPC)
+c)
+obrigação de pagar quantia (execução por expropriação) (824/903)
+ATENÇÃO: Execuções especiais: Fazenda Pública (910), alimentos (911/913 
+CPC) e insolvente (art. 1.052 CPC – desuso: arts. 104-A e 104-B CDC)
+ATENÇÃO: Semelhante nos títulos judiciais (536/537, 538 e 523/527 CPC)
+
+WWW.G7JURIDICO.COM.BR
+9. Procedimento executivo por quantia 
+9.1. Petição inicial
+ 
+a) requisitos (798, I e II, CPC)
+ 
+b) causa de pedir
+ 
+c) valor da causa (art. 292, I, CPC)
+9.2. Admissibilidade
+ 
+a) indeferimento
+ 
+b) emenda (801 CPC)
+ 
+c) admissão (honorários – 827 CPC) – 02 efeitos: i) interrupção da prescrição (802 
+CPC); ii) certidão de averbação (828 - fundamental para os fins do § 4º e 792, II, CPC).

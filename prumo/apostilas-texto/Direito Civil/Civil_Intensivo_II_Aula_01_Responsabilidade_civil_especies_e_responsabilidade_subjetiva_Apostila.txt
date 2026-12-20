@@ -1,0 +1,424 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+  
+ 
+ 
+ 
+INTENSIVO II 
+MONICA QUEIROZ 
+DIREITO CIVIL 
+AULA 01 
+ 
+ 
+ROTEIRO DE AULA  
+ 
+ 
+Sumário 
+Tema: RESPONSABILIDADE CIVIL 
+ESPÉCIES DE RESPONSABILIDADE  
+RESPONSABILIDADE CIVIL SUBJETIVA (culpa lato sensu) 
+Pressupostos 
+1) Conduta humana antijurídica (ilícita) 
+2) Dano 
+ 
+Bloco 01: 
+Tema: RESPONSABILIDADE CIVIL 
+ESPÉCIES DE RESPONSABILIDADE  
+A responsabilidade pode ser penal ou civil. 
+ 
+ 
+ 
+Na responsabilidade penal há violação às normas de Direito Penal. 
+Na responsabilidade civil há violação às normas de Direito Civil. 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+ 
+ 
+A responsabilidade civil pode ser contratual ou extracontratual: 
+a) Contratual: a violação ocorre em relação a uma cláusula contratual - Direito das Obrigações (arts. 
+389 e ss. do CC). 
+ 
+b) Extracontratual ou aquiliana: ocorre uma violação há um preceito geral de Direito (arts. 927 e ss. 
+do CC). 
+ 
+E o prazo prescricional para a pretensão de reparação civil? 
+ 
+ 
+ 
+- EREsp 1.281.594, Corte Especial, j. 15/05/2019 – REsp 1.758.298 – MT, Terceira Turma, j. 03/05/2022.  
+ 
+- REsp 1.677.773 - RJ – Não existe prescrição gradual (2019) – O momento em que a vítima escolhe 
+processar o ofensor não é critério para diminuir o quantum indenizatório. 
+ 
+- A demora para ajuizar ação por dano moral não configura perdão tácito (TST. RR-532/2006-006-18-
+00.0) (2009) 
+ 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+ 
+ 
+- Responsabilidade civil subjetiva: é aquela em que o fundamento para o dever de reparar reside na 
+culpa lato sensu (culpa em sentido amplo - a vítima somente ganha a ação se comprovar a culpa do 
+agente).  
+ 
+- Responsabilidade civil objetiva: é aquela  em que o  fundamento para o dever de reparar reside no 
+dano - ela independe de culpa. 
+ 
+A responsabilidade subjetiva é a regra; a responsabilidade objetiva é utilizada de forma excepcional.  
+ 
+RESPONSABILIDADE CIVIL SUBJETIVA (culpa lato sensu) 
+Pressupostos:  
+1) Conduta humana antijurídica; 
+2) Dano; 
+3) Nexo causal. 
+ 
+1) Conduta humana antijurídica (ilícita) 
+Princípio geral do direito: “neminem laedere” - por esse princípio, a ninguém é dado o direito de lesar 
+a outrem.  
+ 
+Bloco 02: 
+Formas psicológicas pelas quais se viola o princípio “neminem laedere”:  
+a) dolo; 
+b) culpa em sentido estrito - o agente não busca o resultado. 
+ 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+Modalidades de culpa: negligência, imperícia e imprudência. 
+ 
+A negligência é a falta de um cuidado necessário (exemplo: dirigir um carro sem farol e sem freio). 
+ 
+A imprudência é a assunção de um risco desnecessário (exemplo: avançar todos os sinais; dirigir 
+embriagado, acima da velocidade, sem CNH). 
+ 
+Obs: na negligência há omissão; na imprudência há ação. 
+ 
+A imperícia é a falha técnica daquele que, em tese, possui a habilitação necessária (exemplo: médico 
+habilitado para realizar procedimento cirúrgico que se equivoca e o paciente falece). 
+ 
+Os civilistas denominam de culpa lato sensu (culpa em sentido amplo) o dolo e a culpa em sentido 
+estrito. 
+ 
+entendem que a culpa lato sensu (culpa em sentido amplo) engloba o dolo e a culpa em sentido estrito, 
+ao passo que a culpa em sentido estrito engloba a negligência, a imperícia e a imprudência. 
+ 
+Culpa concorrente ou recíproca:  
+Ocorre quando o agente atua com culpa mas a vítima também colabora com uma parcela de culpa 
+para a eclosão do evento danoso.  
+ 
+Exemplo: motorista dirige em alta velocidade e atropela um pedestre que atravessava em local 
+proibido ao trânsito de pedestres.  
+ 
+Efeito: redução de indenização. 
+ 
+CC, Art. 945. “Se a vítima tiver concorrido culposamente para o evento danoso, a sua indenização será 
+fixada tendo-se em conta a gravidade de sua culpa em confronto com a do autor do dano.” 
+ 
+Excludentes de ilicitude ou antijuridicidade: 
+CC, Art. 188. “Não constituem atos ilícitos: 
+I - os praticados em legítima defesa ou no exercício regular de um direito reconhecido; (legítima defesa 
+e estrito cumprimento de dever legal) 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+II - a deterioração ou destruição da coisa alheia, ou a lesão a pessoa, a fim de remover perigo iminente. 
+(estado de necessidade) 
+Parágrafo único. No caso do inciso II, o ato será legítimo somente quando as circunstâncias o tornarem 
+absolutamente necessário, não excedendo os limites do indispensável para a remoção do perigo.” 
+ 
+As excludentes de ilicitude estudadas no Direito Penal (legítima defesa, estado de necessidade, estrito 
+cumprimento de dever legal e exercício regular de um direito) são as mesmas estudadas na 
+responsabilidade civil. 
+ 
+Quando há excludente de ilicitude, o ato praticado pelo agente se torna lícito e, em regra, há o 
+afastamento da responsabilidade civil.  
+ 
+ 
+ 
+ 
+Exceção: é possível que a responsabilidade civil decorra de ato lícito.  
+ 
+ 
+CC, Art. 929. “Se a pessoa lesada, ou o dono da coisa, no caso do inciso II do art. 188, não forem 
+culpados do perigo, assistir-lhes-á direito à indenização do prejuízo que sofreram.” 
+ 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+Exemplo: “A” invade uma propriedade ao desviar de uma árvore, destrói a cerca, a horta e mata 
+galinhas de uma fazenda - nesse caso, mesmo agindo licitamente (estado de necessidade), “A” possui 
+responsabilidade civil e deve indenizar o fazendeiro. 
+ 
+No exemplo acima, se o proprietário da fazenda deu causa à queda da árvore, o motorista não deverá 
+indenizá-lo, posto que o fazendeiro será o culpado. Se um terceiro der causa a queda da árvore, o 
+motorista deve indenizar o fazendeiro pode se voltar contra essa pessoa.  
+ 
+Bloco 03: 
+2) Dano 
+- A importância do dano para a responsabilidade civil: sem ele não há responsabilidade civil. 
+ 
+Obs.: será possível a responsabilidade civil independente da superveniência de um dano no âmbito do 
+Direito Ambiental em virtude dos princípios da prevenção e da precaução. 
+ 
+ 
+ 
+- Conceito: o dano ocorre quando há lesão a um bem jurídico patrimonial ou moral. 
+ 
+- Dano material: dano emergente e lucro cessante. 
+a) Dano emergente ou positivo: é aquilo que a vítima efetivamente perdeu. 
+Exemplo: o conserto de um veículo, despesas hospitalares, gastos com medicamentos. 
+ 
+b) Lucro cessante ou dano negativo: é aquilo que a vítima razoavelmente deixa de ganhar. 
+Exemplo: taxista que é vítima de acidente e fica dois meses sem trabalhar. 
+ 
+CC, Art. 402. “Salvo as exceções expressamente previstas em lei, as perdas e danos devidas ao credor 
+abrangem, além do que ele efetivamente perdeu, o que razoavelmente deixou de lucrar.” 
+ 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+Obs.: há interpretação em conformidade com o Direito Civil Constitucional que propõe interpretar os 
+institutos do Direito Civil à luz da Constituição Federal que informa que a noção de perdas e danos do 
+art. 402 do CC deve ser ampliada abrangendo não apenas os danos materiais mas também os danos 
+morais. Nesse sentido, vide Flávio Tartuce. 
+ 
+Perda de uma chance 
+Para alguns autores, a perda de uma chance é uma terceira espécie de dano material. Para outros, ela 
+é um dano autônomo. 
+ 
+Para Silvio Venosa, a perda de uma chance esta entre o dano emergente e o lucro cessante. 
+ 
+ 
+ 
+Conceito: a perda de uma chance se traduz na perda de uma oportunidade séria e real de se obter 
+uma vantagem ou de se evitar um prejuízo. 
+ 
+Exemplos: 
+Exemplo 01: na terceira fase de um concurso público “A” utiliza transporte público para ir até o local 
+da prova e em razão de um acidente não consegue chegar a tempo - ainda que inexista certeza de que 
+seria aprovado, é possível concluir que “A” perdeu a chance de realizar a terceira fase da prova. 
+ 
+Exemplo 02: o proprietário de um cavalo de corrida leva o animal para o veterinário e solicita sua 
+liberação, mas o veterinário não entrega o animal a tempo e ele não consegue disputar. 
+ 
+Exemplo 03: advogado que esquece de interpor recurso - embora inexista certeza de que com a 
+interposição do recurso a decisão de primeira instância seria revista, não há dúvida de que a ausência 
+de interposição faz com que a parte perca a chance de ver a decisão modificada. 
+ 
+Obs.: meras expectativas não configuram perda de uma chance. 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+Exemplo: “A” pretende apostar na mega-sena no último dia ao sair do serviço mas não consegue 
+chegar a tempo na Casa Lotérica porque “B” colide em seu carro. 
+ 
+Bloco 04: 
+O STJ admite a aplicação da perda de uma chance na seara médica. 
+ 
+- Leading case: “show do milhão” STJ. REsp 788459 - BA 
+Trata-se do caso em que uma participante do programa de TV “Show do Milhão”, da emissora SBT, 
+que chegou na pergunta do milhão, desistiu de respondê-la e depois descobriu que nenhuma das 
+quatro alternativas oferecidas como resposta estavam corretas, ingressando em juízo contra a 
+emissora. Neste caso, a emissora foi condenada ao pagamento dos quinhentos mil reais que faltavam 
+para ela ganhar o prêmio total. Contudo, para determinar a quantia da indenização, o STJ reduziu o 
+valor para cento e vinte e cinco mil reais com fundamento no juízo da probabilidade de alcançar o 
+resultado (valor de cada uma das quatro alternativas). 
+ 
+- Indenização: juízo de probabilidade. 
+ 
+STJ: entendeu pela aplicabilidade da teoria da perda de uma chance no caso de descumprimento de 
+contrato de coleta de células-tronco embrionárias.  (REsp 1.291.247 – RJ) 
+ 
+STJ: foi aplicada a teoria da perda de uma chance em um caso concreto no qual a paciente sofria de 
+câncer de mama, e por erro do profissional aplicou-se um tratamento inadequado. (REsp 
+1.254.141/PR) 
+ 
+STJ: foi aplicada a teoria da perda de uma chance para estabelecer a responsabilidade de um banco 
+pelo prejuízo que um investidor teve ao ser privado de negociar suas ações por valor maior, após elas 
+serem vendidas sem sua autorização. (REsp 1.540.153) 
+ 
+STJ: reconheceu cabimento de indenização por perda de uma chance em caso em que um escritório 
+de advocacia que, contratado para atuar em ação de prestação de contas, deixou o processo tramitar 
+durante quase três anos sem qualquer intervenção, o que culminou na condenação dos clientes ao 
+pagamento de quase R$ 1 milhão. (REsp 1.877.375 – RS) 
+ 
+ 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+Dano Moral: 
+- Conceito: há dano moral com a ofensa aos direitos da personalidade de uma pessoa. 
+ 
+Os direitos da personalidade estão relacionados aos atributos fundamentais como honra, imagem, 
+intimidade, privacidade, integridade física etc. 
+ 
+Art. 5º, V e X, CF/88 - os direitos da personalidade são tidos como direitos fundamentais. 
+Art. 6º, VI e VII, CDC - na relação de consumo o CDC garante proteção ao dano moral. 
+Art. 186, CC - reconhece o dano moral de forma isolada. 
+ 
+Funções da reparação do dano moral: 
+1ª) Função compensatória: o agente era condenado para compensar a vítima.  
+ 
+2ª) Função punitiva: “Teoria do Desestímulo” -o agente deve realizar o pagamento como uma punição. 
+ 
+Nos EUA: teoria dos “punitives damages”. 
+ 
+3ª) Funções compensatória + punitiva: adotada pelo STJ. “Teoria do Desestímulo Mitigada”. 
+ 
+Enunciado nº 379, CJF: “O art. 944, caput, do Código Civil não afasta a possibilidade de se reconhecer 
+a função punitiva ou pedagógica da responsabilidade civil.” 
+ 
+- Classificação do dano moral 
+1) Dano moral provado: é aquele que exige produção probatória. 
+2) Dano moral presumido (“in re ipsa”): é aquele que dispensa a produção probatória. 
+ 
+Súmula 370, STJ: “Caracteriza dano moral a apresentação antecipada de cheque pré-datado.” 
+Exemplo: “A” emite cheque pré-datado (“bom para”)e o credor o apresenta ao banco antes da data.  
+ 
+Súmula 388, STJ: “A simples devolução indevida de cheque caracteriza dano moral.” 
+Exemplo: “A” emite cheque e o banco não realiza a compensação sob a alegação de inexistência de 
+fundos quando, em verdade, “A” possui saldo suficiente em sua conta.  
+ 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+Súmula 403, STJ: “Independe de prova do prejuízo a indenização pela publicação não autorizada de 
+imagem de pessoa com fins econômicos ou comerciais.” 
+Exemplo: médico credenciado ao plano de saúde “X” tem sua imagem divulgada em um outdoor 
+confeccionado pelo próprio plano, no qual consta a informação de que se trata de um excelente 
+profissional que atende por essa operadora - nesse caso, o médico pode reclamar dano moral porque, 
+como não autorizou a divulgação de sua imagem. 
+ 
+Bloco 05: 
+ENUNCIADO 587, CJF: O dano à imagem restará configurado quando presente a utilização indevida 
+desse bem jurídico, independentemente da concomitante lesão a outro direito da personalidade, 
+sendo dispensável a prova do prejuízo do lesado ou do lucro do ofensor para a caracterização do 
+referido dano, por se tratar de modalidade de dano in re ipsa.  
+ 
+Tese do mero coadjuvante: a aparição rápida, acidental, periférica não gera dano moral de forma 
+automática (exemplo: coadjuvantes) - esse entendimento prestigia a liberdade de expressão, de 
+informação e protege a memória histórica - Resp 1.631.329-RJ. 
+ 
+Decisões do STJ sobre dano moral presumido: 
+- Agressão à criança (REsp 1.642.318) 
+- Recusa do plano de saúde a autorizar tratamento médico emergencial (REsp 1.839.506) 
+- Contaminação de alimento com corpo estranho (REsp 1.899.304) 
+- Violência contra a mulher no âmbito doméstico (REsp 1.675.874) 
+ 
+Atenção: a presunção é relativa! 
+Exemplo: mãe que busca indenização por estar sofrendo pela morte de seu filho e vem a ser 
+comprovado o abandono da criança pela genitora antes do falecimento. 
+ 
+Súmula 385, STJ: Da anotação irregular em cadastro de proteção ao crédito, não cabe indenização por 
+dano moral, quando preexistente legítima inscrição, ressalvado o direito ao cancelamento. 
+ 
+Exemplo: “A” tem seu nome negativado indevidamente mas já possui  outras 50 inscrições corretas. 
+ 
+Não configura dano moral presumido para o STJ: 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+- Vazamento de dados pessoais comuns (não sensíveis). (STJ. AREsp 2.130.619-SP. Segunda Turma, j. 
+7/3/2023) 
+ 
+Dano moral presumido. Vazamento de dados. 
+O vazamento de dados pessoais, a despeito de se tratar de falha indesejável no tratamento de dados 
+de pessoa natural por pessoa jurídica, não tem o condão, por si só, de gerar dano moral indenizável. 
+Ou seja, o dano moral não é presumido, sendo necessário que o titular dos dados comprove eventual 
+dano decorrente da exposição dessas informações. Diferente seria se, de fato, estivéssemos diante de 
+vazamento de dados sensíveis, que dizem respeito à intimidade da pessoa natural. (STJ. AREsp 
+2.130.619-SP, Rel. Ministro Francisco Falcão, Segunda Turma, por unanimidade, julgado em 7/3/2023, 
+DJe 10/3/2023.) 
+  
+DISPONIBILIZAÇÃO DE DADOS PESSOAIS: dano moral presumido? 
+A disponibilização de dados pessoais, por si só, não configura dano moral presumido, sendo 
+imprescindível a comprovação de que a conduta do gestor de banco de dados resultou em abalo 
+significativo aos direitos de personalidade do titular. (STJ. REsp 2.221.650-SP, Rel. Ministra Maria 
+Isabel Gallotti, Quarta Turma, por unanimidade, julgado em 4/11/2025.) 
+ 
+- Demora em fila de banco. O simples descumprimento do prazo fixado em legislação específica para 
+a prestação de serviço bancário não gera dano moral presumido. Houve fixação de tese. (STJ. Segunda 
+Seção. REsp 1.962.275-GO, j. 24/4/2024) 
+ 
+- O atraso ou o cancelamento de voo não gera dano moral presumido. (STJ. AgInt no AREsp 2.150.150, 
+Quarta Turma, j. 21/5/2024) 
+ 
+2) Quanto à incidência: 
+a) Dano moral direto: a própria vítima reclama pelo dano moral sofrido. 
+ 
+b) Dano moral reflexo/por ricochete/indireto: quem reclama o dano moral não é a vítima direta. 
+Exemplo: “A” falece ao chegar em casa à noite e abrir o portão - sua mãe, sua esposa e as demais 
+pessoas lesadas indiretamente poderão reclamar a reparação pelo dano moral que sofreram. 
+ 
+REsp nº 1.734.536-RS: Dano moral reflexo prescinde de morte da vítima direta do evento danoso (STJ, 
+4ª T, j. 06/08/2019) 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+ 
+Trecho do voto do Min. Luis Felipe Salomão: 
+“Assim, penso que o dano reflexo pode se caracterizar ainda que a vítima direta do evento danoso 
+sobreviva e, consequentemente, haverá o direito à reparação dos danos, se for o caso, quando 
+comprovada sua ocorrência. É que o dano moral em ricochete não significa o pagamento da 
+indenização pelo dano moral aos indiretamente lesados, por não ser mais possível, devido ao 
+falecimento, indenizar a vítima direta. São indenizações autônomas, por isso devidas 
+independentemente do falecimento da vítima do evento causador do dano.” 
+ 
+Planos do dano moral 
+- Físico: ofensa à integridade física de uma pessoa. 
+ 
+- Psíquico: a ofensa é psicológica 
+ 
+- Moral: é a mágoa, a tristeza, a angústia, o sofrimento experimentado pela vítima. 
+ 
+Obs.: como o dano moral pode se manifestar em diversos planos, a terminologia mais adequada seria 
+dano extrapatrimonial ou imaterial. 
+ 
+Enunciado nº 159, CJF: “O dano moral, assim compreendido todo dano extrapatrimonial, não se 
+caracteriza quando há mero aborrecimento inerente a prejuízo material.” 
+ 
+Enunciado nº 445, CJF: “O dano moral indenizável não pressupõe necessariamente a verificação de 
+sentimentos humanos desagradáveis como dor ou sofrimento.” 
+  
+- Dano estético: a ofensa no plano físico é de grande monta - é o desequilíbrio externo gerado na 
+aparência da vítima.  
+Exemplo: após acidente a vítima fica com uma perna menor ou uma grande cicatriz no rosto. 
+ 

@@ -1,0 +1,1256 @@
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+INTENSIVO II 
+DIREITO PROCESSUAL CIVIL 
+FERNANDO GAJARDONI 
+AULA 6 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+ 
+Tema: Execução de título extrajudicial III 
+ 
+ 
+ 
+SUMÁRIO 
+7. 
+Responsabilidade patrimonial  
+7.1. 
+Duas regras gerais  
+7.2. 
+Duas questões 
+Questões sobre impenhorabilidades 
+Exceções às impenhorabilidades 
+8. 
+Regime jurídico  
+9. 
+Procedimento executivo por quantia 
+9.1. 
+Petição inicial 
+9.2. 
+Admissibilidade 
+ 
+ 
+ 
+BLOCO 1 
+ 
+7. Responsabilidade patrimonial (aplicável ao cumprimento - 771) 
+ 
+Art. 771. Este Livro regula o procedimento da execução fundada em título extrajudicial, e suas disposições aplicam-se, 
+também, no que couber, aos procedimentos especiais de execução, aos atos executivos realizados no procedimento 
+de cumprimento de sentença, bem como aos efeitos de atos ou fatos processuais a que a lei atribuir força executiva. 
+ 
+
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+7.1. Duas regras gerais (art. 789 CPC) 
+ 
+Art. 789. O devedor responde com todos os seus bens presentes e futuros para o cumprimento de suas obrigações, 
+salvo as restrições estabelecidas em lei. 
+ 
+Quem assume uma obrigação deve cumpri-la. Assim, o devedor é responsável pelo pagamento e seu patrimônio 
+garante a satisfação da própria dívida.  
+ 
+Como regra geral, no sistema brasileiro de responsabilidade patrimonial, o devedor e o responsável pelo pagamento 
+são a mesma pessoa.  
+ 
+a) Responsabilidade é do devedor (distinção entre débito e responsabilidade) 
+ 
+b) Responsabilidade é patrimonial – bens presentes e futuros (há resquícios de responsabilidade pessoal? – 
+arts. 139, IV, alimentos e Lei 12.529/2011) 
+ 
+7.2. Duas questões 
+ 
+7.2.1. Todos os bens do devedor respondem à execução? (NÃO) 
+ 
+O patrimônio é a garantia de pagamento dos débitos do devedor, porque a responsabilidade no Brasil é patrimonial. 
+Mas nem todo patrimônio do devedor é reservado para o pagamento dessas obrigações.  
+ 
+(i) 
+Limitações lógicas (836 CPC) 
+ 
+Nosso sistema estabelece que determinados bens são impenhoráveis, pois não faz sentido penhorar esses bens para 
+pagar a dívida.  
+ 
+Art. 836. Não se levará a efeito a penhora quando ficar evidente que o produto da execução dos bens encontrados 
+será totalmente absorvido pelo pagamento das custas da execução. 
+§ 1º Quando não encontrar bens penhoráveis, independentemente de determinação judicial expressa, o oficial de 
+justiça descreverá na certidão os bens que guarnecem a residência ou o estabelecimento do executado, quando este 
+for pessoa jurídica. 
+§ 2º Elaborada a lista, o executado ou seu representante legal será nomeado depositário provisório de tais bens até 
+ulterior determinação do juiz. 
+
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+ 
+(ii) 
+Limitações políticas (impenhorabilidades) – 03 grupos  
+ 
+Se a escolha é política, ocorre porque o legislador quis.  
+ 
+a) art. 100 da CC – bens públicos 
+ 
+Art. 100. Os bens públicos de uso comum do povo e os de uso especial são inalienáveis, enquanto conservarem a sua 
+qualificação, na forma que a lei determinar. 
+ 
+Os bens públicos são impenhoráveis porque se destinam ao interesse coletivo. Por isso, não seria razoável sacrificar 
+toda a sociedade para quitar a dívida de um único devedor. Nesse caso, o interesse público prevalece sobre o interesse 
+privado do credor.  
+ 
+Ao contrário dos demais devedores, o poder público é considerado sempre solvente. Quando o pagamento segue o 
+regime de precatórios previsto no art. 100 da Constituição Federal, pode haver demora, mas a dívida será quitada. 
+Assim, a garantia do credor não está no patrimônio do devedor, mas na solvabilidade inerente ao poder público.  
+ 
+b) Bem de família legal: Lei 8.009/90 (≠ art. 1711/1722 CC). Atenção: arts. 4º (má-fé) e 5º (+ um imóvel) 
+da Lei 8.009/90 
+ 
+A Lei nº 8.009/1990 foi editada para resguardar a dignidade da pessoa humana, inclusive de quem se encontra na 
+condição de devedor. Em um contexto de elevado endividamento da população, após a promulgação da Constituição 
+de 1988, a lei estabeleceu que: 
+ 
+Art. 1º O imóvel residencial próprio do casal, ou da entidade familiar, é impenhorável e não responderá por qualquer 
+tipo de dívida civil, comercial, fiscal, previdenciária ou de outra natureza, contraída pelos cônjuges ou pelos pais ou 
+filhos que sejam seus proprietários e nele residam, salvo nas hipóteses previstas nesta lei. 
+Parágrafo único. A impenhorabilidade compreende o imóvel sobre o qual se assentam a construção, as plantações, as 
+benfeitorias de qualquer natureza e todos os equipamentos, inclusive os de uso profissional, ou móveis que guarnecem 
+a casa, desde que quitados. 
+ 
+A ideia é que, mesmo diante de uma dívida, a pessoa deve ter preservados sua moradia e os bens básicos que 
+guarnecem o lar. Esse patrimônio mínimo deve ser resguardado ao devedor em respeito à dignidade da pessoa 
+humana. 
+
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+ 
+Obs.: não se deve confundir o bem de família legal com o bem de família convencional, disciplinado pelos arts. 1.711 
+a 1.722 do Código Civil. 
+ 
+Art. 1.711. Podem os cônjuges, ou a entidade familiar, mediante escritura pública ou testamento, destinar parte de 
+seu patrimônio para instituir bem de família, desde que não ultrapasse um terço do patrimônio líquido existente ao 
+tempo da instituição, mantidas as regras sobre a impenhorabilidade do imóvel residencial estabelecida em lei especial. 
+Parágrafo único. O terceiro poderá igualmente instituir bem de família por testamento ou doação, dependendo a 
+eficácia do ato da aceitação expressa de ambos os cônjuges beneficiados ou da entidade familiar beneficiada. 
+ 
+Art. 1.712. O bem de família consistirá em prédio residencial urbano ou rural, com suas pertenças e acessórios, 
+destinando-se em ambos os casos a domicílio familiar, e poderá abranger valores mobiliários, cuja renda será aplicada 
+na conservação do imóvel e no sustento da família. 
+ 
+O imóvel em que a família reside e os bens que guarnecem o lar são protegidos pela impenhorabilidade legal, 
+independentemente de registro ou de ato específico de instituição. 
+ 
+O bem de família convencional, por sua vez, depende de um ato voluntário de instituição, que pode ser praticado pelo 
+proprietário ou por terceiro, mediante doação ou testamento. Nesse caso, a proteção recai sobre o bem 
+expressamente destinado a essa finalidade, observadas as exigências legais e o registro correspondente. 
+ 
+Assim, enquanto a proteção do bem de família legal decorre diretamente da lei, a do bem de família convencional 
+exige sua instituição e registro. 
+ 
+O art. 4º da Lei nº 8.009/1990 estabelece, ainda, uma regra de proteção à boa-fé: 
+ 
+Art. 4º Não se beneficiará do disposto nesta lei aquele que, sabendo-se insolvente, adquire de má-fé imóvel mais 
+valioso para transferir a residência familiar, desfazendo-se ou não da moradia antiga. 
+§ 1º Neste caso, poderá o juiz, na respectiva ação do credor, transferir a impenhorabilidade para a moradia familiar 
+anterior, ou anular-lhe a venda, liberando a mais valiosa para execução ou concurso, conforme a hipótese. 
+§ 2º Quando a residência familiar constituir-se em imóvel rural, a impenhorabilidade restringir-se-á à sede de moradia, 
+com os respectivos bens móveis, e, nos casos do art. 5º, inciso XXVI, da Constituição, à área limitada como pequena 
+propriedade rural. 
+ 
+
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+Obs.: é o caso do devedor que, sabendo que não conseguirá pagar suas dívidas e estando na iminência de ser 
+executado, concentra seu patrimônio na aquisição de um imóvel de maior valor e transfere sua residência para ele, 
+com o objetivo de proteger esse patrimônio da execução. 
+ 
+Nessa situação, o § 1º prevê a possibilidade de transferir a impenhorabilidade para a moradia familiar anterior ou de 
+anular a venda, liberando o imóvel de maior valor para a execução. 
+ 
+c) Impenhorabilidade absolutas e relativas (arts. 833 e 834 CPC) 
+ 
+As regras de impenhorabilidade absoluta estão previstas no art. 833 do CPC, enquanto o art. 834 admite a penhora 
+dos frutos e rendimentos dos bens inalienáveis na falta de outros bens (impenhorabilidade relativa). 
+ 
+Isso significa que, embora o próprio bem inalienável seja impenhorável, seus frutos e rendimentos podem ser 
+penhorados se não houver outros bens disponíveis para satisfazer a dívida. Por essa razão, a proteção desses frutos e 
+rendimentos é considerada relativa. 
+ 
+O art. 833 apresenta o rol de bens impenhoráveis, cuja proteção deve ser examinada em conjunto com as exceções 
+legais, não sendo adequado tratar todas as suas hipóteses como absolutas. São elas: 
+ 
+Art. 833. São impenhoráveis: 
+ 
+I - os bens inalienáveis e os declarados, por ato voluntário, não sujeitos à execução; 
+ 
+O bem validamente gravado com cláusula de inalienabilidade também fica protegido contra a penhora, observadas as 
+exigências legais para a instituição dessa restrição. 
+ 
+II - os móveis, os pertences e as utilidades domésticas que guarnecem a residência do executado, salvo os de elevado 
+valor ou os que ultrapassem as necessidades comuns correspondentes a um médio padrão de vida; 
+ 
+A proteção abrange os bens destinados às necessidades comuns do lar. Não alcança aqueles de elevado valor ou que 
+excedam um médio padrão de vida, como uma coleção de vinhos de valor extraordinário. 
+ 
+III - os vestuários, bem como os pertences de uso pessoal do executado, salvo se de elevado valor; 
+ 
+São protegidos os vestuários e os objetos de uso pessoal do executado, excetuados os de elevado valor. 
+
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+ 
+IV - os vencimentos, os subsídios, os soldos, os salários, as remunerações, os proventos de aposentadoria, as pensões, 
+os pecúlios e os montepios, bem como as quantias recebidas por liberalidade de terceiro e destinadas ao sustento do 
+devedor e de sua família, os ganhos de trabalhador autônomo e os honorários de profissional liberal, ressalvado o § 
+2º; 
+ 
+Em princípio, os rendimentos destinados à subsistência do devedor e de sua família são impenhoráveis. A finalidade é 
+evitar que a execução comprometa os recursos necessários ao sustento, observadas as exceções legais. 
+ 
+V - os livros, as máquinas, as ferramentas, os utensílios, os instrumentos ou outros bens móveis necessários ou úteis 
+ao exercício da profissão do executado; 
+ 
+A proteção busca preservar os meios pelos quais o executado exerce sua profissão e obtém renda. São exemplos o 
+carro utilizado pelo taxista e o caminhão utilizado pelo caminhoneiro, desde que demonstrada sua utilização 
+profissional e observadas as exceções aplicáveis. 
+ 
+VI - o seguro de vida; 
+ 
+A proteção do seguro de vida busca preservar o amparo econômico destinado ao beneficiário, especialmente após a 
+morte do segurado. As hipóteses de relativização dessa proteção serão examinadas adiante. 
+ 
+VII - os materiais necessários para obras em andamento, salvo se essas forem penhoradas; 
+ 
+Os materiais necessários à continuidade da obra, como tijolos e cimento, são impenhoráveis. A proteção não se aplica 
+quando a própria obra é penhorada. 
+ 
+VIII - a pequena propriedade rural, assim definida em lei, desde que trabalhada pela família; 
+ 
+É preciso distinguir a proteção da moradia familiar rural daquela conferida à pequena propriedade rural trabalhada 
+pela família. Nesta última hipótese, a proteção alcança a própria terra utilizada como meio de trabalho e de sustento 
+familiar. 
+ 
+A dimensão da pequena propriedade rural é aferida em módulos fiscais, cujo tamanho, em hectares, varia conforme 
+o município e os parâmetros fixados pelo INCRA. Portanto, não há uma extensão territorial única para todo o país, nem 
+a classificação depende apenas da população do estado.  
+
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+ 
+IX - os recursos públicos recebidos por instituições privadas para aplicação compulsória em educação, saúde ou 
+assistência social; 
+ 
+A proteção preserva a destinação obrigatória desses recursos. Sua penhora poderia comprometer a prestação dos 
+serviços e prejudicar as pessoas atendidas pelas instituições.  
+ 
+X - a quantia depositada em caderneta de poupança, até o limite de 40 (quarenta) salários-mínimos; 
+ 
+A finalidade dessa proteção é preservar uma reserva financeira mínima para o devedor, que possa ser utilizada diante 
+de situações como desemprego, doença ou outras necessidades. 
+ 
+O professor critica essa opção legislativa por entender que ela pode prejudicar um credor que também enfrenta 
+dificuldades financeiras e não dispõe de reserva semelhante. Nessa perspectiva, a proteção concedida ao devedor 
+entraria em tensão com o princípio da máxima efetividade da execução e com a satisfação do crédito. 
+ 
+A aplicação dessa regra pelo STJ e suas limitações serão examinadas adiante. 
+ 
+XI - os recursos públicos do fundo partidário recebidos por partido político, nos termos da lei; 
+ 
+O Fundo Partidário financia a manutenção e as atividades dos partidos políticos, podendo também custear campanhas 
+eleitorais. A proteção busca preservar os recursos destinados ao funcionamento dos partidos e à sua participação no 
+processo democrático. 
+ 
+XII - os créditos oriundos de alienação de unidades imobiliárias, sob regime de incorporação imobiliária, vinculados à 
+execução da obra. 
+ 
+Essa regra é especialmente relevante na aquisição de imóveis na planta. Os créditos decorrentes da venda das 
+unidades, quando vinculados à execução da obra, são protegidos para que os recursos necessários à construção não 
+sejam desviados para a satisfação de dívidas da incorporadora. 
+ 
+A proteção prevista nesse inciso recai sobre os créditos vinculados à execução da obra, e não, automaticamente, sobre 
+os próprios imóveis. Sua finalidade é preservar os recursos destinados à construção e proteger os adquirentes das 
+unidades 
+ 
+
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+§ 1º A impenhorabilidade não é oponível à execução de dívida relativa ao próprio bem, inclusive àquela contraída para 
+sua aquisição. 
+ 
+§ 2º O disposto nos incisos IV e X do caput não se aplica à hipótese de penhora para pagamento de prestação 
+alimentícia, independentemente de sua origem, bem como às importâncias excedentes a 50 (cinquenta) salários-
+mínimos mensais, devendo a constrição observar o disposto no art. 528, § 8º, e no art. 529, § 3º. 
+ 
+§ 3º Incluem-se na impenhorabilidade prevista no inciso V do caput os equipamentos, os implementos e as máquinas 
+agrícolas pertencentes a pessoa física ou a empresa individual produtora rural, exceto quando tais bens tenham sido 
+objeto de financiamento e estejam vinculados em garantia a negócio jurídico ou quando respondam por dívida de 
+natureza alimentar, trabalhista ou previdenciária. 
+ 
+ Art. 834. Podem ser penhorados, à falta de outros bens, os frutos e os rendimentos dos bens inalienáveis. 
+ 
+Questões sobre impenhorabilidades 
+ 
+a) Conceito de família (súmula 364 STJ) 
+ 
+A Lei nº 8.009/1990 disciplina o bem de família legal. Para compreender o alcance dessa proteção, é necessário 
+considerar a evolução do conceito de família, que não se limita à concepção tradicional de união entre homem e 
+mulher destinada à formação de uma prole. 
+ 
+A proteção também alcança quem vive sozinho, conforme estabelece a Súmula 364 do STJ: 
+ 
+Súmula 364 do STJ: O conceito de impenhorabilidade de bem de família abrange também o imóvel pertencente a 
+pessoas solteiras, separadas e viúvas. 
+ 
+Assim, o fato de a pessoa ser solteira e residir sozinha não afasta a proteção de seu imóvel. Por isso, pode-se defender 
+que a expressão “bem de moradia” traduz melhor a finalidade da lei: preservar a moradia da pessoa, 
+independentemente de sua configuração familiar. 
+ 
+b) Bem impenhorável locado a terceiro (súmula 486 do STJ) 
+ 
+Por necessidade financeira, o devedor pode alugar seu único imóvel residencial e utilizar a renda para custear a 
+subsistência familiar ou pagar o aluguel de uma moradia mais barata. 
+
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+ 
+Nessa situação, o fato de a família deixar de residir no imóvel não afasta, por si só, a impenhorabilidade. A proteção 
+permanece quando a renda da locação é destinada à subsistência ou à moradia familiar, conforme a Súmula 486 do 
+STJ: 
+ 
+Súmula 486 do STJ: É impenhorável o único imóvel residencial do devedor que esteja locado a terceiros, desde que a 
+renda obtida com a locação seja revertida para a subsistência ou a moradia da sua família. 
+ 
+c) Vaga de garagem de bem imóvel impenhorável (súmula 449 do STJ) 
+ 
+A proteção da moradia suscita uma questão: a vaga de garagem vinculada ao imóvel também é impenhorável? 
+ 
+O ponto decisivo é a existência de matrícula própria para a vaga, e não a idade do imóvel. A Súmula 449 do STJ 
+estabelece: 
+ 
+Súmula 449 do STJ: A vaga de garagem que possui matrícula própria no registro de imóveis não constitui bem de 
+família para efeito de penhora. 
+ 
+Portanto, se a unidade residencial e a vaga possuem matrículas distintas, a proteção da moradia não se estende 
+automaticamente à garagem, que pode ser penhorada. 
+ 
+d) Extensão do art. 833, X, do CPC outras aplicações financeiras (Resp. 1.677.144):  
+ 
+O art. 833, X, do CPC estabelece: 
+ 
+Art. 833. São impenhoráveis: 
+X – a quantia depositada em caderneta de poupança, até o limite de 40 (quarenta) salários-mínimos. 
+ 
+A redação menciona expressamente a caderneta de poupança. Entretanto, o devedor pode manter sua reserva 
+financeira em conta corrente ou em outras aplicações. 
+ 
+A questão é saber se a proteção se restringe à poupança ou se pode alcançar valores mantidos em outras modalidades. 
+ 
+REsp 1.677.144/RS: Se a medida de bloqueio/penhora judicial, por meio físico ou eletrônico (Bacenjud), atingir dinheiro 
+mantido em conta corrente ou quaisquer outras aplicações financeiras, poderá eventualmente a garantia da 
+
+ 
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+impenhorabilidade ser estendida a tal investimento, respeitado o teto de quarenta salários mínimos, desde que 
+comprovado, pela parte processual atingida pelo ato constritivo, que o referido montante constitui reserva de 
+patrimônio destinado a assegurar o mínimo existencial. 
+ 
+Assim, para a proteção examinada nesse precedente, há uma diferença quanto à prova: na caderneta de poupança, 
+presume-se a impenhorabilidade do valor dentro do limite legal; nas demais modalidades, cabe ao devedor 
+demonstrar concretamente que os recursos constituem uma reserva destinada à preservação do mínimo existencial. 
+O simples fato de o saldo ser inferior a 40 salários-mínimos não basta, por si só, para assegurar essa extensão. 
+ 
+Tema 1285 do STJ: Definir se é ou não impenhorável a quantia de até quarenta salários-mínimos poupada, seja ela 
+mantida em papel-moeda; em conta corrente; aplicada em caderneta de poupança propriamente dita ou em fundo de 
+investimentos. 
+ 
+Tema 1235 do STJ: Definir se a impenhorabilidade de quantia inferior a 40 salários-mínimos é matéria de ordem 
+pública, podendo ser reconhecida de ofício pelo juiz. 
+Tese Firmada: A impenhorabilidade de quantia inferior a 40 salários-mínimos (art. 833, X, do CPC) não é matéria de 
+ordem pública e não pode ser reconhecida de ofício pelo juiz, devendo ser arguida pelo executado no primeiro 
+momento em que lhe couber falar nos autos ou em sede de embargos à execução ou impugnação ao cumprimento de 
+sentença, sob pena de preclusão. 
+ 
+e) Possibilidade de renúncia voluntária à impenhorabilidade por negócio jurídico processual — art. 190 do CPC 
+ 
+O art. 190 do CPC permite que partes plenamente capazes celebrem convenções sobre o procedimento e sobre seus 
+ônus, poderes, faculdades e deveres processuais, desde que o processo verse sobre direitos que admitam 
+autocomposição. 
+ 
+Surge, então, a questão: o devedor poderia renunciar voluntariamente à impenhorabilidade por meio de um negócio 
+jurídico processual? 
+ 
+De um lado, a autonomia das partes pode favorecer a negociação de garantias e, eventualmente, permitir condições 
+contratuais mais vantajosas ao devedor. De outro, admitir amplamente essa renúncia poderia transformar a retirada 
+da proteção em uma exigência habitual dos credores, comprometendo a finalidade das regras de impenhorabilidade. 
+ 
+
+ 
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+Art. 190. Versando o processo sobre direitos que admitam autocomposição, é lícito às partes plenamente capazes 
+estipular mudanças no procedimento para ajustá-lo às especificidades da causa e convencionar sobre os seus ônus, 
+poderes, faculdades e deveres processuais, antes ou durante o processo. 
+Parágrafo único. De ofício ou a requerimento, o juiz controlará a validade das convenções previstas neste artigo, 
+recusando-lhes aplicação somente nos casos de nulidade ou de inserção abusiva em contrato de adesão ou em que 
+alguma parte se encontre em manifesta situação de vulnerabilidade. 
+ 
+BLOCO 02 
+ 
+Exceções às impenhorabilidades 
+ 
+a) Dívida relativa ao próprio bem impenhorável (arts. 833 §1º, CPC e 3º II, 8.009/90) 
+ 
+A proteção dos bens domésticos, da moradia e dos instrumentos de trabalho busca assegurar condições dignas de vida 
+e preservar os meios de subsistência do devedor. Entretanto, essa proteção não pode ser oposta à cobrança de uma 
+dívida relativa ao próprio bem, inclusive quando contraída para adquiri-lo. 
+ 
+Art. 833, § 1º A impenhorabilidade não é oponível à execução de dívida relativa ao próprio bem, inclusive àquela 
+contraída para sua aquisição. 
+ 
+É o caso, por exemplo, do taxista que obtém financiamento para comprar seu veículo. Se deixar de pagar esse 
+financiamento, não poderá impedir a penhora do carro apenas com o argumento de que ele constitui seu instrumento 
+de trabalho. 
+ 
+Quanto ao bem de família, o art. 3º, II, da Lei nº 8.009/1990 admite a execução pelo titular do crédito decorrente do 
+financiamento destinado à construção ou à aquisição do imóvel, no limite dos créditos e acréscimos constituídos em 
+função do respectivo contrato. 
+ 
+Art. 3º A impenhorabilidade é oponível em qualquer processo de execução civil, fiscal, previdenciária, trabalhista ou 
+de outra natureza, salvo se movido: 
+II - pelo titular do crédito decorrente do financiamento destinado à construção ou à aquisição do imóvel, no limite dos 
+créditos e acréscimos constituídos em função do respectivo contrato; 
+ 
+Cabe ao credor demonstrar que a dívida se enquadra na hipótese que autoriza o afastamento da impenhorabilidade. 
+ 
+
+ 
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+b) Vencimentos e poupança (aplicações) para débito de natureza alimentar (arts. 833, § 2º, CPC e art. 3º, III, da 
+Lei 8.009/90) (sem restrições) 
+ 
+Em regra, os rendimentos destinados à subsistência do devedor e de sua família são impenhoráveis. Também há 
+proteção para os valores depositados em caderneta de poupança até o limite de 40 salários-mínimos, com 
+possibilidade de extensão a outras reservas financeiras nas condições examinadas anteriormente. 
+ 
+O art. 833, § 2º, contudo, afasta as proteções dos incisos IV e X quando a penhora se destina ao pagamento de 
+prestação alimentícia, independentemente de sua origem. 
+ 
+Art. 833, § 2º O disposto nos incisos IV e X do caput não se aplica à hipótese de penhora para pagamento de prestação 
+alimentícia, independentemente de sua origem, bem como às importâncias excedentes a 50 (cinquenta) salários-
+mínimos mensais, devendo a constrição observar o disposto no art. 528, § 8º, e no art. 529, § 3º. 
+ 
+O bem de família também pode responder pela dívida de pensão alimentícia, conforme o art. 3º, III, da Lei nº 
+8.009/1990. Nessa hipótese, devem ser resguardados os direitos do coproprietário que mantenha união estável ou 
+conjugal com o devedor, observadas as situações em que ambos respondam pela dívida. 
+ 
+Art. 3º A impenhorabilidade é oponível em qualquer processo de execução civil, fiscal, previdenciária, trabalhista ou 
+de outra natureza, salvo se movido: 
+II - pelo titular do crédito decorrente do financiamento destinado à construção ou à aquisição do imóvel, no limite dos 
+créditos e acréscimos constituídos em função do respectivo contrato; 
+ 
+É necessário distinguir verba de natureza alimentar de prestação alimentícia. No Tema 1.153, o STJ estabeleceu que 
+os honorários advocatícios sucumbenciais, embora tenham natureza alimentar, não se enquadram na exceção do art. 
+833, § 2º, relativa ao pagamento de prestação alimentícia. 
+ 
+Tema 1.153 do STJ: Definir se os honorários advocatícios de sucumbência, em virtude da sua natureza alimentar, 
+inserem-se ou não na exceção prevista no § 2º do art. 833 do Código de Processo Civil de 2015 - pagamento de 
+prestação alimentícia. 
+Tese Firmada: A verba honorária sucumbencial, a despeito da sua natureza alimentar, não se enquadra na exceção 
+prevista no § 2º do art. 833 do CPC/2015 (penhora para pagamento de prestação alimentícia). 
+ 
+c) Vencimentos para débito de qualquer natureza (com restrições - STJ, Resp 1.582.475 e EREsp 1.874.222, 
+Corte Especial) (TEMA 1230/STJ: ônus da prova) 
+
+ 
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+ 
+Além da prestação alimentícia, o art. 833, § 2º, prevê a possibilidade de penhora das importâncias que excedam 50 
+salários-mínimos mensais. 
+ 
+Art. 833, § 2º O disposto nos incisos IV e X do caput não se aplica à hipótese de penhora para pagamento de prestação 
+alimentícia, independentemente de sua origem, bem como às importâncias excedentes a 50 (cinquenta) salários-
+mínimos mensais, devendo a constrição observar o disposto no art. 528, § 8º, e no art. 529, § 3º. 
+ 
+A jurisprudência do STJ, entretanto, passou a admitir, excepcionalmente, a penhora de parte dos rendimentos para 
+pagamento de dívidas não alimentares, mesmo quando a remuneração seja inferior a esse limite. 
+ 
+Nos REsp 1.582.475 e 1.874.222, a Corte Especial buscou conciliar a proteção da subsistência do devedor com a 
+efetividade da execução. A orientação permite a constrição de parte da remuneração, desde que preservados os 
+recursos necessários à vida digna do devedor e de sua família. 
+ 
+REsp 1.582.475: PROCESSUAL CIVIL. EMBARGOS DE DIVERGÊNCIA EM RECURSO ESPECIAL. EXECUÇÃO DE TÍTULO 
+EXTRAJUDICIAL. IMPENHORABILIDADE DE VENCIMENTOS. CPC/73, ART. 649, IV. DÍVIDA NÃO ALIMENTAR. CPC/73, 
+ART. 649, PARÁGRAFO 2º. EXCEÇÃO IMPLÍCITA À REGRA DE IMPENHORABILIDADE. PENHORABILIDADE DE 
+PERCENTUAL DOS VENCIMENTOS. BOA-FÉ. MÍNIMO EXISTENCIAL. DIGNIDADE DO DEVEDOR E DE SUA FAMÍLIA. 1. 
+Hipótese em que se questiona se a regra geral de impenhorabilidade dos vencimentos do devedor está sujeita apenas 
+à exceção explícita prevista no parágrafo 2º do art. 649, IV, do CPC/73 ou se, para além desta exceção explícita, é 
+possível a formulação de exceção não prevista expressamente em lei. 2. Caso em que o executado aufere renda mensal 
+no valor de R$ 33.153,04, havendo sido deferida a penhora de 30% da quantia. 3. A interpretação dos preceitos legais 
+deve ser feita a partir da Constituição da República, que veda a supressão injustificada de qualquer direito 
+fundamental. A impenhorabilidade de salários, vencimentos, proventos etc. tem por fundamento a proteção à 
+dignidade do devedor, com a manutenção do mínimo existencial e de um padrão de vida digno em favor de si e de 
+seus dependentes. Por outro lado, o credor tem direito ao recebimento de tutela jurisdicional capaz de dar efetividade, 
+na medida do possível e do proporcional, a seus direitos materiais. 4. O processo civil em geral, nele incluída a execução 
+civil, é orientado pela boa-fé que deve reger o comportamento dos sujeitos processuais. Embora o executado tenha o 
+direito de não sofrer atos executivos que importem violação à sua dignidade e à de sua família, não lhe é dado abusar 
+dessa diretriz com o fim de impedir injustificadamente a efetivação do direito material do exequente. 5. Só se revela 
+necessária, adequada, proporcional e justificada a impenhorabilidade daquela parte do patrimônio do devedor que 
+seja efetivamente necessária à manutenção de sua dignidade e da de seus dependentes. 6. A regra geral da 
+impenhorabilidade de salários, vencimentos, proventos etc. (art. 649, IV, do CPC/73; art. 833, IV, do CPC/2015), pode 
+
+ 
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+ser excepcionada quando for preservado percentual de tais verbas capaz de dar guarida à dignidade do devedor e de 
+sua família. 7. Recurso não provido. 
+ 
+No REsp 1.874.222, destacou-se que a medida tem caráter excepcional: exige a inviabilidade de outros meios 
+executórios e a avaliação concreta do impacto da penhora sobre a subsistência familiar. 
+ 
+PROCESSUAL CIVIL. EMBARGOS DE DIVERGÊNCIA EM RECURSO ESPECIAL. EXECUÇÃO DE TÍTULO EXTRAJUDICIAL. 
+PENHORA. PERCENTUAL DE VERBA SALARIAL. IMPENHORABILIDADE (ART. 833, IV e § 2º, CPC/2015). RELATIVIZAÇÃO. 
+POSSIBILIDADE. CARÁTER EXCEPCIONAL. 1. O CPC de 2015 trata a impenhorabilidade como relativa, podendo ser 
+mitigada à luz de um julgamento principio lógico, mediante a ponderação dos princípios da menor onerosidade para 
+o devedor e da efetividade da execução para o credor, ambos informados pela dignidade da pessoa humana. 2. Admite-
+se a relativização da regra da impenhorabilidade das verbas de natureza salarial, independentemente da natureza da 
+dívida a ser paga e do valor recebido pelo devedor, condicionada, apenas, a que a medida constritiva não comprometa 
+a subsistência digna do devedor e de sua família. 3. Essa relativização reveste-se de caráter excepcional e só deve ser 
+feita quando restarem inviabilizados outros meios executórios que possam garantir a efetividade da execução e desde 
+que avaliado concretamente o impacto da constrição na subsistência digna do devedor e de seus familiares. 4. Ao 
+permitir, como regra geral, a mitigação da impenhorabilidade quando o devedor receber valores que excedam a 50 
+salários mínimos, o § 2º do art. 833 do CPC não proíbe que haja ponderação da regra nas hipóteses de não excederem 
+(EDcl nos EREsp n. 1.518.169/DF, relatora Ministra Nancy Andrighi, Corte Especial, DJe de 24.5.2019). 5. Embargos de 
+divergência conhecidos e providos. 
+ 
+Assim, não basta afirmar que o devedor recebe um salário elevado. É necessário examinar suas condições concretas, 
+seus dependentes e as despesas relevantes para definir se há margem para a penhora. 
+ 
+Por exemplo, se o devedor recebe 40 salários-mínimos mensais, isso não permite concluir automaticamente que 
+metade de sua remuneração pode ser penhorada. O percentual depende da análise do caso, com preservação da 
+subsistência digna. 
+ 
+Tema 1230 do STJ: Alcance da exceção prevista no § 2º do art. 833 do CPC, em relação à regra da impenhorabilidade 
+da verba de natureza salarial tratada no inciso IV do mesmo dispositivo, para efeito de pagamento de dívidas não 
+alimentares, inclusive quando a renda do devedor for inferior a cinquenta (50) salários-mínimos. 
+Tese Firmada:  A regra geral da impenhorabilidade de verbas de natureza remuneratória (CPC de 2015, art. 833, IV) 
+pode ser mitigada, em caráter excepcional, para pagamento de dívida de natureza não alimentar, desde que: (a) 
+inviabilizados outros meios executórios que possam garantir a efetividade da execução; e (b) comprovado que a 
+
+ 
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+constrição não comprometa a subsistência digna do devedor e de sua família, cabendo a este o respectivo ônus 
+probatório. 
+ 
+Na avaliação crítica do professor, essa construção representa uma interpretação ativista, por admitir uma exceção 
+além dos limites expressamente estabelecidos no texto legal. 
+ 
+d) Seguro de vida no que exceder 40 salários-mínimos (STJ, 3ª Turma, Resp. 1.361.354). 
+ 
+O art. 833, VI, do CPC estabelece a impenhorabilidade do seguro de vida. 
+ 
+No REsp 1.361.354, porém, a Terceira Turma do STJ examinou a possibilidade de penhora da indenização já recebida 
+pelo beneficiário, em execução de uma dívida do próprio beneficiário. 
+ 
+Nesse julgamento, realizado sob a vigência do CPC de 1973, o tribunal aplicou analogicamente a proteção da poupança 
+e limitou a impenhorabilidade da indenização a 40 salários-mínimos, admitindo a penhora do excedente 
+ 
+Resp. 1.361.354: RECURSO ESPECIAL. SEGURO DE VIDA. ART. 649, IX, DO CPC/1973. EXECUÇÃO. INDENIZAÇÃO 
+SECURITÁRIA. NATUREZA ALIMENTAR. IMPENHORABILIDADE. 40 (QUARENTA) SALÁRIOS-MÍNIMOS. ART. 649, X, DO 
+CPC/1973. LIMITAÇÃO. 1. Recurso especial interposto contra acórdão publicado na vigência do Código de Processo 
+Civil de 1973 (Enunciados Administrativos nºs 2 e 3/STJ). 2. Cinge-se a controvérsia a determinar se é possível a 
+penhora da indenização recebida pelo beneficiário do seguro de vida em execução voltada contra si. 3. A 
+impenhorabilidade do seguro de vida objetiva proteger o respectivo beneficiário, haja vista a natureza alimentar da 
+indenização securitária. 4. A impossibilidade de penhora dos valores recebidos pelo beneficiário do seguro de vida 
+limita-se ao montante de 40 (quarenta) salários-mínimos, por aplicação analógica do art. 649, X, do CPC/1973, cabendo 
+a constrição judicial da quantia que a exceder. 5. Recurso especial parcialmente provido. 
+ 
+Trata-se de precedente de Turma, não de tese firmada em recurso repetitivo. 
+ 
+e) Bem de família dado em garantia pelo fiador (terceiro) em locações residenciais e comerciais (art. 3º, VII, da 
+Lei 8.009/90) (STF, Pleno, RE 407.688, j. 02.2006 e Tema 1.127/STF) 
+ 
+A Lei nº 8.009/1990 permite que o bem de família do fiador responda por uma obrigação decorrente de contrato de 
+locação. 
+ 
+
+ 
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+Art. 3º A impenhorabilidade é oponível em qualquer processo de execução civil, fiscal, previdenciária, trabalhista ou 
+de outra natureza, salvo se movido: (...) 
+VII - por obrigação decorrente de fiança concedida em contrato de locação.          
+ 
+Ao prestar fiança, o fiador assume a responsabilidade pelo cumprimento da obrigação garantida. Em caso de 
+inadimplemento, seu bem de família pode ser penhorado, observadas as condições da garantia e da execução. Essa 
+hipótese decorre da fiança e não exige a constituição de hipoteca sobre um imóvel específico. 
+ 
+Houve controvérsia sobre a aplicação dessa exceção às locações comerciais. No Tema 1.127, o STF reconheceu a 
+constitucionalidade da penhora do bem de família do fiador tanto em contratos de locação residencial quanto 
+comercial  
+ 
+Tema 1.127 do STF: Recurso extraordinário em que se discute, à luz dos artigos 1º, III, 6º e 226, da Constituição Federal, 
+a possibilidade de penhora de bem de família de fiador dado em garantia de contrato de locação de imóvel comercial, 
+em distinção com a locação residencial, afastando-se o Tema 295 (RE 612360). 
+Tese Firmada: É constitucional a penhora de bem de família pertencente a fiador de contrato de locação, seja 
+residencial, seja comercial. 
+ 
+BLOCO 03 
+ 
+7.2.2. Bens de terceiros podem responder à execução? (SIM) (790 CPC) 
+ 
+Sim. O art. 790 do CPC prevê hipóteses em que a execução pode alcançar bens de terceiros. Essas situações evidenciam 
+a distinção entre débito e responsabilidade patrimonial: uma pessoa pode ser devedora da obrigação, enquanto o 
+patrimônio de outra responde por seu cumprimento. 
+ 
+O dispositivo, contudo, não trata exclusivamente de bens de terceiros. Por isso, na avaliação crítica do professor, alguns 
+de seus incisos não deveriam integrar um rol destinado a explicar a responsabilidade por dívida alheia. 
+ 
+Art. 790. São sujeitos à execução os bens: 
+I – do sucessor a título singular, tratando-se de execução fundada em direito real ou obrigação reipersecutória; 
+II – do sócio, nos termos da lei; 
+III – do devedor, ainda que em poder de terceiros; 
+IV – do cônjuge ou companheiro, nos casos em que seus bens próprios ou de sua meação respondem pela dívida; 
+V – alienados ou gravados com ônus real em fraude à execução; 
+
+ 
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+VI – cuja alienação ou gravação com ônus real tenha sido anulada em razão do reconhecimento, em ação autônoma, 
+de fraude contra credores; 
+VII – do responsável, nos casos de desconsideração da personalidade jurídica. 
+ 
+a) Bens do sucessor causa mortis (art. 796) ou inter vivos (ações reipersecutórias) 
+ 
+Sucessão causa mortis — art. 796 do CPC 
+ 
+Art. 796. O espólio responde pelas dívidas do falecido, mas, feita a partilha, cada herdeiro responde por elas dentro 
+das forças da herança e na proporção da parte que lhe coube. 
+ 
+Antes da partilha, o espólio responde pelas dívidas do falecido. Após a partilha, os herdeiros passam a responder, 
+mas essa responsabilidade fica limitada ao valor da herança recebida e à proporção do quinhão de cada um. 
+ 
+Assim, o herdeiro não assume responsabilidade ilimitada pela dívida do autor da herança. 
+ 
+Sucessão inter vivos — art. 790, I, do CPC  
+ 
+A responsabilidade também pode alcançar o sucessor a título singular quando a execução se funda em direito real ou 
+em obrigação reipersecutória, isto é, voltada à recuperação de determinada coisa. 
+ 
+Por exemplo, A ajuíza contra B uma ação para obter a restituição de uma motocicleta. Durante o processo, B vende o 
+veículo a C. 
+ 
+Nos termos do art. 109 do CPC, a alienação da coisa litigiosa não altera, por si só, a legitimidade das partes, e os efeitos 
+da sentença estendem-se ao adquirente. Portanto, se a decisão determinar a restituição da motocicleta, ela poderá 
+alcançar C, embora ele não fosse o réu originário. 
+ 
+Nesse caso, a execução pode atingir a coisa que passou ao patrimônio do sucessor. 
+ 
+b) Bens dos sócios nos casos previstos em lei (art. 135 do CTN) (art. 50 do CC e art. 28 do CDC) 
+(BENEFÍCIO DE ORDEM – 795 CPC, extensível ao fiador – 794 CPC) 
+ 
+Em regra, o patrimônio da sociedade não se confunde com o de seus sócios. Entretanto, nas hipóteses previstas em 
+lei, a execução de uma dívida da pessoa jurídica pode alcançar bens particulares dos responsáveis. 
+
+ 
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+ 
+Responsabilidade tributária — art. 135 do CTN 
+ 
+O art. 135 do CTN prevê responsabilidade pessoal por créditos tributários correspondentes a obrigações resultantes 
+de atos praticados com excesso de poderes ou infração de lei, contrato social ou estatutos. 
+ 
+Art. 135, CTN. São pessoalmente responsáveis pelos créditos correspondentes a obrigações tributárias resultantes de 
+atos praticados com excesso de podêres ou infração de lei, contrato social ou estatutos: 
+I - as pessoas referidas no artigo anterior; 
+II - os mandatários, prepostos e empregados; 
+III - os diretores, gerentes ou representantes de pessoas jurídicas de direito privado. 
+ 
+Essa responsabilidade pode alcançar diretores, gerentes e representantes de pessoas jurídicas de direito privado, 
+desde que presentes os requisitos legais. A mera condição de sócio não basta para justificar a responsabilização. 
+ 
+Desconsideração da personalidade jurídica — art. 50 do CC e art. 28 do CDC 
+ 
+No regime do Código Civil, a desconsideração exige abuso da personalidade jurídica, caracterizado por desvio de 
+finalidade ou confusão patrimonial. 
+ 
+Pode ocorrer, por exemplo, quando a pessoa jurídica é utilizada para ocultar patrimônio pessoal do sócio ou quando 
+há transferências patrimoniais abusivas que prejudicam os credores. 
+ 
+Os requisitos devem ser examinados conforme o regime jurídico aplicável. O art. 28 do CDC contém disciplina própria, 
+que não se confunde integralmente com a do art. 50 do Código Civil. 
+ 
+No plano processual, devem ser observados os arts. 133 a 137 do CPC. Se o pedido de desconsideração for formulado 
+na petição inicial, dispensa-se a instauração de um incidente separado, com a citação do sócio ou da pessoa jurídica 
+atingida. 
+ 
+É necessário distinguir essa imputação legal de responsabilidade tributária da desconsideração da personalidade 
+jurídica. A jurisprudência admite o redirecionamento fundado no art. 135 do CTN sem a instauração do incidente de 
+desconsideração. 
+ 
+Benefício de ordem — arts. 794 e 795 do CPC 
+
+ 
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+ 
+O benefício de ordem permite ao responsável exigir, nas condições legais, que sejam executados primeiro os bens do 
+devedor principal. 
+ 
+O art. 795 prevê que o sócio responsável pela dívida da sociedade pode exigir a prévia excussão dos bens sociais. Para 
+isso, deve indicar bens da sociedade situados na mesma comarca, livres e desembargados, suficientes para pagar a 
+dívida. 
+ 
+O art. 794 assegura benefício semelhante ao fiador, que deve indicar pormenorizadamente bens do devedor situados 
+na mesma comarca, livres e desembargados. 
+ 
+Se esses bens forem insuficientes, a execução poderá alcançar o patrimônio do fiador. O benefício também não se 
+aplica quando houver renúncia, situação frequente nos contratos de locação. 
+ 
+Os dois dispositivos permitem, ainda, que o sócio ou o fiador que pagar a dívida execute o devedor principal nos autos 
+do mesmo processo. 
+ 
+c) Bens do devedor em poder de terceiro (não deveria constar) 
+ 
+Nesse inciso, o bem pertence ao próprio devedor, embora esteja na posse de outra pessoa. 
+ 
+É o caso de um bem emprestado, alugado ou entregue a terceiro para guarda. A posse de terceiro não impede que o 
+patrimônio do devedor responda pela execução. 
+ 
+Na crítica do professor, essa hipótese não representa uma separação entre débito e responsabilidade: o devedor deve, 
+e seu próprio patrimônio responde. O terceiro apenas detém o bem.  
+ 
+d) Bens do cônjuge (a questão do ônus da prova – súmula 251 do STJ) 
+ 
+Os bens próprios ou a meação do cônjuge ou companheiro podem responder pela dívida nas hipóteses previstas no 
+direito material. A análise depende, entre outros fatores, do regime de bens, da origem da obrigação e de sua 
+destinação. 
+ 
+
+ 
+ 
+ 
+20 
+www.g7juridico.com.br 
+ 
+Por exemplo, um financiamento contratado para uma atividade econômica que sustenta a família pode suscitar a 
+discussão sobre a responsabilidade do patrimônio comum. Entretanto, não se pode concluir automaticamente que 
+todos os bens particulares do outro cônjuge responderão pela dívida. 
+ 
+E quem prova que a dívida foi contraída a bem da família? Regra geral, é o credor.  
+ 
+Súmula 251 do STJ: A meação só responde pelo ato ilícito quando o credor, na execução fiscal, provar que o 
+enriquecimento dele resultante aproveitou ao casal. 
+ 
+Nessa hipótese, cabe ao credor demonstrar que o enriquecimento decorrente do ato ilícito beneficiou o casal. 
+ 
+Essa distribuição do ônus da prova não deve ser generalizada para toda dívida de um dos cônjuges. Em outras 
+situações, a jurisprudência admite presunções de benefício familiar, cabendo ao consorte demonstrar que a obrigação 
+não favoreceu a família. Portanto, o encargo probatório varia conforme a natureza e as circunstâncias da dívida. 
+ 
+BLOCO 04 
+ 
+e) Alienados ou gravados com fraude à execução – INEFICÁCIA (792 § 1º CPC): 03 regimes jurídicos: a) 
+bens com registro (art. 792 CPC e Súmula 375/STJ – PRIMAZIA DA AVERBAÇÃO – relativização: STJ, 
+AREsp 2.847.102-GO [parentes próximos]); b) bens sem registro (art. 792, § 2º CPC) e c) regime 
+especial em matéria tributária (art. 185 do CTN) 
+ 
+A fraude à execução permite que o bem alienado ou onerado continue sujeito à satisfação do crédito, apesar de ter 
+sido transferido a terceiro. 
+ 
+Seu efeito é a ineficácia da alienação perante o exequente, conforme o art. 792, § 1º, do CPC. Não é necessário anular 
+o negócio ou fazer o bem retornar formalmente ao patrimônio do devedor para que ele seja atingido pela execução. 
+ 
+Assim, a transferência pode permanecer válida entre os contratantes, mas não impede que o credor alcance o bem. 
+ 
+A fraude à execução também constitui ato atentatório à dignidade da justiça, nos termos do art. 774, I, do CPC. 
+ 
+Bens sujeitos a registro — art. 792 do CPC e Súmula 375 do STJ 
+ 
+
+ 
+ 
+ 
+21 
+www.g7juridico.com.br 
+ 
+As averbações no registro do bem conferem publicidade à existência do processo ou da constrição. São exemplos a 
+averbação da execução, a penhora e a hipoteca judiciária. 
+ 
+Essa publicidade impede que o adquirente alegue desconhecimento da situação registrada. 
+ 
+Entretanto, a ausência de averbação não afasta necessariamente a fraude à execução. Ainda pode haver seu 
+reconhecimento se for demonstrada a má-fé do adquirente, observados os demais requisitos aplicáveis. 
+ 
+Súmula 375 do STJ: O reconhecimento da fraude à execução depende do registro da penhora do bem alienado ou da 
+prova de má-fé do terceiro adquirente. 
+ 
+Portanto, sem o registro da penhora, a prova da má-fé do terceiro assume papel decisivo. Não basta afirmar que todo 
+adquirente de um bem sem averbações está automaticamente protegido. 
+ 
+Processo: AREsp 2.847.102-GO, Rel. Ministro Raul Araújo, Quarta Turma, por unanimidade, julgado em 16/3/2026, 
+DJEN 23/3/2026. 
+Tema: Fraude à execução. Citação válida do devedor. Doação de ascendente a descendente no curso da demanda. 
+Relativização da Súmula n. 375/STJ. Má-fé presumida. Ineficácia do negócio jurídico. 
+Destaque: Configura fraude à execução a transferência patrimonial a descendente realizada pelo devedor após a 
+citação válida, presumindo-se a má-fé em virtude do vínculo familiar independentemente da existência de registro da 
+penhora. 
+ 
+“(...) Portanto, embora para o reconhecimento da fraude à execução com relação à primeira transação, realizada com 
+terceiro, exijam o registro da penhora do bem alienado ou prova de má-fé do terceiro adquirente, com relação à 
+segunda transação - doação do imóvel à neta - a má-fé decorre diretamente do vínculo familiar entre o devedor e a 
+donatária, ainda que sem averbação premonitória ou registro prévio da penhora, bastando que o ato de disposição 
+seja posterior à citação válida do devedor na demanda, ainda que esta esteja em fase de conhecimento.” 
+ 
+Bens não sujeitos a registro — art. 792, § 2º, do CPC 
+ 
+Art. 792, § 2º. No caso de aquisição de bem não sujeito a registro, o terceiro adquirente tem o ônus de provar que 
+adotou as cautelas necessárias para a aquisição, mediante a exibição das certidões pertinentes, obtidas no domicílio 
+do vendedor e no local onde se encontra o bem. 
+ 
+Quando não há registro a consultar, o adquirente deve demonstrar que adotou as cautelas necessárias para a compra. 
+
+ 
+ 
+ 
+22 
+www.g7juridico.com.br 
+ 
+ 
+Essa regra pode incidir, por exemplo, na aquisição de determinados bens móveis não sujeitos a registro, como obras 
+de arte. A simples classificação como bem móvel não basta, pois alguns bens móveis possuem registro próprio. 
+ 
+Créditos tributários — art. 185 do CTN 
+ 
+O regime tributário é específico. Após a alteração promovida pela Lei Complementar nº 118/2005, presume-se 
+fraudulenta a alienação ou oneração realizada pelo sujeito passivo após a regular inscrição do crédito tributário em 
+dívida ativa. 
+ 
+A presunção não se aplica se o devedor tiver reservado bens ou rendas suficientes para o pagamento integral da dívida 
+inscrita. 
+ 
+No Tema 290, o STJ estabeleceu que esse regime não depende do registro da penhora nem é afastado pela simples 
+boa-fé do adquirente. A Súmula 375 não rege essa hipótese tributária. Precedentes Qualificados 
+ 
+Tema 290 do STJ: Questiona-se a configuração ou não de fraude à execução fiscal diante da boa-fé do terceiro 
+adquirente, em face da inexistência de registro de penhora do bem alienado, tendo em vista a Súmula 375 do STJ. 
+Tese Firmada: Se o ato translativo foi praticado a partir de 09/06/2005, data de início da vigência da Lei Complementar 
+n.º 118/2005, basta a efetivação da inscrição em dívida ativa para a configuração da figura da fraude. 
+ 
+Atenção: inscrição em dívida ativa e inclusão no CADIN são institutos diferentes. Para a aplicação do art. 185 do CTN, 
+o marco relevante é a regular inscrição do crédito tributário em dívida ativa, e não a inclusão do devedor no CADIN. 
+ 
+Por isso, a análise dos débitos tributários do vendedor é relevante na aquisição de bens, além da consulta ao registro 
+correspondente. 
+ 
+f) Alienação/oneração anulada em fraude contra credores (não deveria constar) 
+ 
+Art. 790. São sujeitos à execução os bens: 
+VI - cuja alienação ou gravação com ônus real tenha sido anulada em razão do reconhecimento, em ação autônoma, 
+de fraude contra credores; 
+ 
+A fraude contra credores é um instituto de direito material e, em regra, exige ação autônoma para seu 
+reconhecimento: a ação pauliana. 
+
+ 
+ 
+ 
+23 
+www.g7juridico.com.br 
+ 
+ 
+Na leitura tradicional, adotada pela redação do dispositivo, o negócio fraudulento é anulável, e não nulo. Por isso, deve 
+ser corrigida a afirmação de que “a venda será nula”. 
+ 
+Se a anulação resultar na recomposição do patrimônio do devedor, o bem volta a responder como patrimônio próprio. 
+É com base nessa compreensão que o professor critica a inclusão do inciso entre as hipóteses de responsabilidade de 
+terceiros. 
+ 
+Contudo, essa crítica deve ser apresentada como uma posição doutrinária. Há precedentes do STJ que tratam o efeito 
+da ação pauliana como ineficácia relativa do negócio, limitada à proteção do crédito prejudicado, preservando seus 
+efeitos naquilo que não interfere na satisfação do credor. Portanto, não é adequado afirmar que o reconhecimento da 
+fraude contra credores sempre desfaz integralmente a transferência. 
+ 
+BLOCO 05 
+ 
+8. Regime jurídico (diversas espécies de execução de título extrajudicial)  
+ 
+Assim como no cumprimento de sentença, o procedimento da execução de título extrajudicial é definido pela natureza 
+da obrigação prevista no título. Há três modalidades principais: 
+ 
+a) Obrigação de fazer ou de não fazer — execução por transformação (arts. 814 a 823 do CPC) 
+ 
+b) Obrigação de entregar coisa certa ou incerta — execução por desapossamento (arts. 806 a 813 do CPC) 
+ 
+c) Obrigação de pagar quantia — execução por expropriação (arts. 824 a 903 do CPC) 
+ 
+Correspondência com o cumprimento de sentença 
+ 
+As modalidades de execução de título extrajudicial encontram correspondência nos procedimentos de cumprimento 
+de sentença: 
+ 
+Natureza da obrigação
+Execução de título extrajudicial
+Cumprimento de sentença
+Fazer ou não fazer
+Arts. 814 a 823
+Arts. 536 e 537
+Entregar coisa
+Arts. 806 a 813
+Art. 538
+
+ 
+ 
+ 
+24 
+www.g7juridico.com.br 
+ 
+Pagar quantia
+Arts. 824 a 903
+Arts. 523 a 527
+ 
+Essa correspondência permite a aplicação compartilhada de diversas regras, respeitadas as particularidades de cada 
+procedimento. O art. 771 do CPC estabelece: 
+ 
+Art. 771. Este Livro regula o procedimento da execução fundada em título extrajudicial, e suas disposições aplicam-se, 
+também, no que couber, aos procedimentos especiais de execução, aos atos executivos realizados no procedimento 
+de cumprimento de sentença, bem como aos efeitos de atos ou fatos processuais a que a lei atribuir força executiva. 
+Parágrafo único. Aplicam-se subsidiariamente à execução as disposições do Livro I da Parte Especial. 
+ 
+Portanto, as disposições relativas à execução de título extrajudicial também podem ser aplicadas aos atos executivos 
+do cumprimento de sentença, no que couber. Além disso, as regras do processo de conhecimento aplicam-se 
+subsidiariamente à execução. 
+ 
+Execuções especiais 
+ 
+Além dos procedimentos gerais, há regimes específicos para a Fazenda Pública, os alimentos e a insolvência civil. 
+ 
+a) Execução contra a Fazenda Pública 
+ 
+A obrigação de pagar quantia pela Fazenda Pública pode decorrer de título judicial ou extrajudicial: 
+ 
+● Título judicial: cumprimento de sentença regido pelos arts. 534 e 535 do CPC. 
+● Título extrajudicial: execução regida pelo art. 910 do CPC. 
+ 
+Em ambos os casos, devem ser observadas as particularidades do regime de pagamento pela Fazenda Pública. 
+ 
+b) Execução de alimentos 
+ 
+A obrigação alimentar também pode estar prevista em título judicial ou extrajudicial: 
+ 
+● Título judicial: arts. 528 a 531 do CPC. 
+● Título extrajudicial: arts. 911 a 913 do CPC. 
+ 
+O procedimento deve considerar a natureza do título e a técnica executiva aplicável à cobrança. 
+
+ 
+ 
+ 
+25 
+www.g7juridico.com.br 
+ 
+ 
+c) Execução contra devedor insolvente 
+ 
+A insolvência civil pode envolver obrigações reconhecidas em títulos judiciais ou extrajudiciais. 
+ 
+O art. 1.052 do CPC estabelece que, até a edição de lei específica, as execuções contra devedor insolvente, em curso 
+ou propostas posteriormente, permanecem reguladas pelo Livro II, Título IV, do CPC de 1973. 
+ 
+9. Procedimento executivo por quantia 
+ 
+9.1. Petição inicial 
+ 
+a) Requisitos — art. 798, I e II, do CPC 
+ 
+O art. 798 distingue os documentos que devem instruir a petição inicial das informações que o exequente deve indicar. 
+ 
+O inciso I trata dos documentos necessários à demonstração do título, do valor da dívida e, quando cabível, de sua 
+exigibilidade. O inciso II reúne informações relativas à identificação das partes, à modalidade executiva e à localização 
+de bens penhoráveis. Ambos devem ser observados, respeitadas as ressalvas previstas no próprio dispositivo. 
+ 
+Art. 798. Ao propor a execução, incumbe ao exequente: 
+I – instruir a petição inicial com: 
+ 
+a) o título executivo extrajudicial; 
+ 
+Se o título for eletrônico, sua apresentação deverá observar as regras aplicáveis ao processo eletrônico. 
+Se o título for físico, o exequente deverá juntar sua cópia digitalizada e preservar o original. Quando necessário, o juiz 
+poderá determinar a apresentação ou o depósito do documento, especialmente para evitar sua circulação e o risco de 
+cobranças simultâneas. 
+ 
+b) demonstrativo do débito atualizado até a data de propositura da ação, quando se tratar de execução por quantia 
+certa; 
+ 
+O exequente deve apresentar a memória de cálculo, indicando a composição do valor exigido e os critérios utilizados 
+para sua atualização. 
+
+ 
+ 
+ 
+26 
+www.g7juridico.com.br 
+ 
+ 
+c) prova de que se verificou a condição ou ocorreu o termo, se for o caso; 
+ 
+A execução pressupõe obrigação certa, líquida e exigível. Se sua exigibilidade depender de uma condição ou de um 
+termo, o exequente deverá demonstrar a ocorrência do evento correspondente. Enquanto não implementada a 
+condição ou alcançado o termo, a obrigação não será exigível. 
+ 
+d) prova, se for o caso, de que adimpliu a contraprestação que lhe corresponde ou que lhe assegura o cumprimento, 
+se o executado não for obrigado a satisfazer a sua prestação senão mediante a contraprestação do exequente; 
+ 
+Quando o cumprimento da obrigação do executado depender de uma contraprestação do exequente, este deverá 
+comprovar que a cumpriu ou que assegura seu cumprimento, conforme o caso. 
+ 
+II – indicar: 
+a) a espécie de execução de sua preferência, quando por mais de um modo puder ser realizada; 
+b) os nomes completos do exequente e do executado e seus números de inscrição no Cadastro de Pessoas Físicas ou 
+no Cadastro Nacional da Pessoa Jurídica; 
+c) os bens suscetíveis de penhora, sempre que possível. 
+ 
+A indicação de bens penhoráveis deve ser feita quando o exequente dispuser dessas informações. O desconhecimento 
+de bens do executado não impede, por si só, o ajuizamento da execução. 
+ 
+O demonstrativo do débito deve observar os requisitos do parágrafo único: 
+ 
+Parágrafo único. O demonstrativo do débito deverá conter: 
+I – o índice de correção monetária adotado; 
+II – a taxa de juros aplicada; 
+III – os termos inicial e final de incidência do índice de correção monetária e da taxa de juros utilizados; 
+IV – a periodicidade da capitalização dos juros, se for o caso; 
+V – a especificação de desconto obrigatório realizado. 
+ 
+b) Causa de pedir 
+ 
+A causa de pedir da execução está centrada na existência de um título executivo que represente uma obrigação certa, 
+líquida e exigível e no inadimplemento dessa obrigação. 
+
+ 
+ 
+ 
+27 
+www.g7juridico.com.br 
+ 
+ 
+Em regra, não é necessário reconstruir toda a relação jurídica que deu origem à dívida. O exequente deve identificar o 
+título, demonstrar a obrigação nele representada e apontar seu descumprimento, sem prejuízo das informações 
+necessárias à compreensão da cobrança. 
+ 
+Para fins didáticos, essa estrutura pode ser sintetizada como: título executivo + inadimplemento. 
+ 
+O executado, por sua vez, poderá discutir, nos embargos à execução, tanto os requisitos do título quanto os vícios 
+relacionados à obrigação e à relação jurídica que lhe deu origem, observados os limites aplicáveis ao caso. 
+ 
+c) Valor da causa — art. 292, I, do CPC 
+ 
+Na execução por quantia, aplicam-se as regras gerais relativas ao valor da causa. O art. 292, I, estabelece: 
+ 
+Art. 292. O valor da causa constará da petição inicial ou da reconvenção e será: 
+I – na ação de cobrança de dívida, a soma monetariamente corrigida do principal, dos juros de mora vencidos e de 
+outras penalidades, se houver, até a data de propositura da ação. 
+ 
+Assim, o valor da causa corresponde ao montante exigido na data do ajuizamento, abrangendo o principal atualizado, 
+os juros de mora vencidos e as penalidades cabíveis. 
+ 
+Esse valor serve de referência para o recolhimento das custas, conforme a legislação aplicável, e para a fixação inicial 
+dos honorários advocatícios. 
+ 
+Nos termos do art. 827 do CPC, ao despachar a petição inicial, o juiz fixa honorários de 10% sobre o valor da execução, 
+a serem pagos pelo executado. 
+ 
+Art. 827. Ao despachar a inicial, o juiz fixará, de plano, os honorários advocatícios de dez por cento, a serem pagos pelo 
+executado. 
+§ 1º. No caso de integral pagamento no prazo de 3 (três) dias, o valor dos honorários advocatícios será reduzido pela 
+metade. 
+§ 2º. O valor dos honorários poderá ser elevado até vinte por cento, quando rejeitados os embargos à execução, 
+podendo a majoração, caso não opostos os embargos, ocorrer ao final do procedimento executivo, levando-se em 
+conta o trabalho realizado pelo advogado do exequente. 
+ 
+
+ 
+ 
+ 
+28 
+www.g7juridico.com.br 
+ 
+Portanto, o pagamento integral no prazo de três dias reduz os honorários iniciais para 5%. Já a rejeição dos embargos 
+ou o trabalho desenvolvido ao longo da execução pode justificar sua majoração até 20%, nas condições previstas no § 
+2º. 
+ 
+9.2. Admissibilidade 
+ 
+Ao examinar a petição inicial, o juiz verifica se estão presentes os requisitos necessários ao processamento da 
+execução. Desse exame podem resultar o indeferimento, a determinação de emenda ou a admissão da execução. 
+ 
+a) Indeferimento 
+ 
+A petição inicial pode ser indeferida diante de vícios que impeçam o processamento da execução, como ilegitimidade, 
+falta de interesse processual, ausência de título executivo ou de obrigação certa, líquida e exigível. 
+ 
+Se o defeito for sanável, porém, o juiz deve oportunizar sua correção antes de indeferir a inicial. 
+ 
+b) Emenda — art. 801 do CPC 
+ 
+Art. 801. Verificando que a petição inicial está incompleta ou que não está acompanhada dos documentos 
+indispensáveis à propositura da execução, o juiz determinará que o exequente a corrija, no prazo de 15 (quinze) dias, 
+sob pena de indeferimento. 
+ 
+Diante de vícios sanáveis, o juiz deve determinar a emenda da petição inicial, indicando o que precisa ser corrigido ou 
+complementado. 
+ 
+A oportunidade de emenda não constitui mera faculdade judicial, mas um direito da parte quando o defeito comportar 
+correção. Se o exequente não cumprir a determinação no prazo, a inicial poderá ser indeferida. 
+ 
+c) Admissão da execução — honorários e efeitos processuais 
+ 
+Presentes os requisitos, o juiz admite a execução, determina a citação do executado e fixa os honorários advocatícios 
+previstos no art. 827 do CPC. 
+ 
+Art. 827. Ao despachar a inicial, o juiz fixará, de plano, os honorários advocatícios de dez por cento, a serem pagos pelo 
+executado. 
+
+ 
+ 
+ 
+29 
+www.g7juridico.com.br 
+ 
+§ 1º. No caso de integral pagamento no prazo de 3 (três) dias, o valor dos honorários advocatícios será reduzido pela 
+metade. 
+§ 2º. O valor dos honorários poderá ser elevado até vinte por cento, quando rejeitados os embargos à execução, 
+podendo a majoração, caso não opostos os embargos, ocorrer ao final do procedimento executivo, levando-se em 
+conta o trabalho realizado pelo advogado do exequente. 
+ 
+Os honorários iniciais correspondem a 10% do valor da execução. Sua imposição ao executado se relaciona à 
+necessidade de recorrer ao Judiciário para obter o cumprimento da obrigação inadimplida. 
+ 
+O pagamento integral no prazo de três dias reduz os honorários iniciais pela metade. Já sua majoração até 20% 
+depende das circunstâncias previstas no § 2º. 
+ 
+Primeiro efeito: interrupção da prescrição — art. 802 do CPC 
+ 
+Art. 802. Na execução, o despacho que ordena a citação, desde que realizada em observância ao disposto no § 2º do 
+art. 240, interrompe a prescrição, ainda que proferido por juízo incompetente. 
+Parágrafo único. A interrupção da prescrição retroagirá à data de propositura da ação. 
+ 
+O despacho que ordena a citação interrompe a prescrição, com efeitos retroativos à data do ajuizamento, desde que 
+observadas as exigências legais relativas à promoção da citação. 
+ 
+Portanto, não basta considerar isoladamente o “cite-se”: o exequente deve adotar as providências necessárias para 
+viabilizar a citação, conforme o art. 240, § 2º. A finalidade é proteger quem ajuizou a execução tempestivamente e 
+cumpriu os encargos que lhe cabiam.  
+ 
+A regra específica corresponde à disciplina da interrupção prevista no art. 240, § 1º, e deve ser distinguida dos demais 
+efeitos da citação válida previstos no caput, como a litispendência e a constituição em mora. 
+ 
+Segundo efeito: possibilidade de averbação premonitória — art. 828 do CPC 
+ 
+Admitida a execução, o exequente pode obter uma certidão com a identificação das partes e o valor da causa para 
+averbar a existência do processo nos registros de bens sujeitos à execução. 
+ 
+
+ 
+ 
+ 
+30 
+www.g7juridico.com.br 
+ 
+Art. 828. O exequente poderá obter certidão de que a execução foi admitida pelo juiz, com identificação das partes e 
+do valor da causa, para fins de averbação no registro de imóveis, de veículos ou de outros bens sujeitos a penhora, 
+arresto ou indisponibilidade. 
+§ 1º. No prazo de 10 (dez) dias de sua concretização, o exequente deverá comunicar ao juízo as averbações efetivadas. 
+§ 2º. Formalizada penhora sobre bens suficientes para cobrir o valor da dívida, o exequente providenciará, no prazo 
+de 10 (dez) dias, o cancelamento das averbações relativas àqueles não penhorados. 
+§ 3º. O juiz determinará o cancelamento das averbações, de ofício ou a requerimento, caso o exequente não o faça no 
+prazo. 
+§ 4º. Presume-se em fraude à execução a alienação ou a oneração de bens efetuada após a averbação. 
+§ 5º. O exequente que promover averbação manifestamente indevida ou não cancelar as averbações nos termos do § 
+2º indenizará a parte contrária, processando-se o incidente em autos apartados. 
+ 
+A averbação premonitória não se confunde com a penhora. Sua função é dar publicidade à existência da execução e 
+prevenir alienações ou onerações que prejudiquem a satisfação do crédito. 
+ 
+A expedição da certidão também não produz, por si só, essa publicidade: cabe ao exequente providenciar a averbação 
+no registro correspondente. 
+ 
+Após sua realização, o exequente deve comunicá-la ao juízo em dez dias. Formalizada penhora suficiente para garantir 
+a dívida, deverá cancelar, também em dez dias, as averbações relativas aos bens não penhorados. 

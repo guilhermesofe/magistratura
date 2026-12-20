@@ -1,0 +1,1742 @@
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+DIREITO PROCESSUAL CIVIL 
+FERNANDO GAJARDONI 
+AULA 9 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+ 
+ 
+Tema: O juiz no processo civil II 
+ 
+ 
+ 
+Sumário 
+O juiz no processo civil II 
+1. Do juiz  
+2. Indeclinabilidade  
+3. Legalidade estrita (140 CPC): julgamento com equidade (art. 5º da LINDB) X julgamento por equidade (art. 723, pu, CPC) (art. 6º da Lei 9.099/95) 
+4. Identidade física do juiz (art. 132 CPC/73) (NÃO HÁ) (399, § 2º, CPP) 
+5. Outros deveres/poderes (arts. 300/301, 489, § 1º, 927, etc., CPC) 
+6. Regime jurídico do impedimento/suspeição (CPC x Princípios de Bangalore de Conduta Judicial) (ATENÇÃO: ADI/STF 5953- inconstitucionalidade do art. 144, VIII, 
+CPC) (formação de teses) 
+Ministério Público no DPC 
+1. Parte (177 CPC) 
+MP - PRERROGATIVAS PROCESSUAIS COMO PARTE 
+Defensoria Pública no DPC 
+Atos processuais, prazo e preclusão I 
+1. ATOS OU NEGÓCIOS (JURÍDICOS) PROCESSUAIS 
+ 
+BLOCO 1 
+ 
+Do juiz 
+ 
+2. Indeclinabilidade  
+ 
+Significa dizer que o juiz não pode deixar julgar por falta de lei ou por falta de provas. O sistema tem regras para torná-lo 
+autossuficiente, de modo que se chegar no final do processo e o juiz não tiver nem lei e nem prova para julgar, há no 
+sistema modo de o juiz decidir. Em nenhuma hipótese do atual estágio do processo civil, o juiz vai julgar o processo 
+empatado ou chegará ao final e dirá que é melhor não decidir. Há propostas acadêmicas de que, no exercício da jurisdição 
+constitucional, o STF tenha a virtude de não decidir (conforme Marinoni). 
+ 
+
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+Hoje o juiz não pode deixar de julgar, mesmo que não haja lei, mesmo que não haja provas.  
+ 
+a) Falta de lei (140 CPC) (art. 4º da LINDB) (ordem?) 
+ 
+Se o que faltar for lei, o art. 140 do CPC estabelece que o juiz se utilizará dos mecanismos regulares de integração do 
+direito. Esses últimos são aqueles previstos no art. 4º e 5º da LINDB. 
+ 
+Art. 140. O juiz não se exime de decidir sob a alegação de lacuna ou obscuridade do ordenamento jurídico. 
+Parágrafo único. O juiz só decidirá por equidade nos casos previstos em lei. 
+ 
+Art. 4o  Quando a lei for omissa, o juiz decidirá o caso de acordo com a analogia, os costumes e os princípios gerais de 
+direito. 
+ 
+Analogia – é a aplicação de normas relativas a casos por comparação. Toda vez que for possível, apesar da norma não 
+tratar daquilo que está sendo discutido no processo, diante de semelhante e analogia, a aplicação de norma de 
+determinada situação para outra situação similar. Ex: Leis que garantiam as pessoas portadoras de AIDS a receber 
+coquetel de medicamentos do SUS. Mas não havia lei que determinava às pessoas que tinham hepatite-C, cujo tratamento 
+é semelhante, por conta da questão da ausência de imunidade, recebesse esse mesmo coquetel de medicamentos. Logo, 
+os juízes, diante da ausência de leis, usavam a norma jurídica da legislação para AIDS para as pessoas com hepatite-C. 
+ 
+Costumes – Costume não revoga lei. Mas se ele for ilegal, se deve abandoná-lo e aplicar a lei. Na falta de norma jurídica, 
+seria possível o juiz aplicar a norma costumeira que usualmente é tida como correta.  
+ 
+Princípios gerais de direito – também é possível ao juiz decidir, na falta de normas jurídicas, com base nos princípios gerais 
+de direito. Esses princípios gerais de direito são difíceis de serem definidos, pois são normas não escritas, não positivadas, 
+mas acabaram de servir de base para a construção dos ordenamentos jurídicos de um modo geral. São regras e normas 
+não positivadas que são  consideradas justas e, na falta de norma jurídica específica, poderíamos aplicá-las . Muitos desses 
+princípios são inspirados em regras de religiões, já que, para muitos, tais regras seguraram o ímpeto bestial dos homens 
+(não fazer justiça). E o ímpeto celestial do homem seria fazer a justiça. Ex: Dar a cada um o que é seu, evitar o 
+enriquecimento sem causa, etc. E na falta de normas jurídicas o juiz poderia julgar com base nelas.  
+ 
+Há um debate intenso se, quando falta lei, o juiz deveria seguir a ordem - analogia, costumes e princípios gerais do direito 
+(haveria uma gradação no art. 4º), ou se isso seria aleatório, podendo o juiz solver o problema de acordo com aquilo que 
+achar mais adequado. Para o professor se deve seguir a ordem por questão de segurança jurídica.     
+ 
+b) Falta de provas (arts. 370 e 373 CPC) 
+ 
+Pode ocorrer uma situação de que não há provas do alegado, de que aconteceu isso ou aquilo. Nesse caso, qual a solução? 
+ 
+A solução será a aplicação das regras do ônus da prova, com previsão no art. 373 do CPC. Se chegar ao final do processo 
+e não haver provas, o juiz, com base nos poderes instrutórios que tem, e não mandar produzir prova de ofício porque não 
+vislumbra a possibilidade de encontrar a prova, o art. 373 dá a regra do desempate padrão no direito processual brasileiro: 
+se o fato não provado for constitutivo, perde o autor; se o fato não provado for impeditivo, modificativo ou extintivo, 
+perde o réu.  
+ 
+Na ausência de lei ou na ausência de prova, o sistema dá meios para o juiz decidir. Por isso a atividade do juiz no processo 
+civil é plasmado no padrão da indeclinabilidade da função jurisdicional. 
+ 
+ Art. 370. Caberá ao juiz, de ofício ou a requerimento da parte, determinar as provas necessárias ao julgamento do mérito. 
+Parágrafo único. O juiz indeferirá, em decisão fundamentada, as diligências inúteis ou meramente protelatórias. 
+ 
+Art. 373. O ônus da prova incumbe: 
+
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+I - ao autor, quanto ao fato constitutivo de seu direito; 
+II - ao réu, quanto à existência de fato impeditivo, modificativo ou extintivo do direito do autor. 
+§ 1º Nos casos previstos em lei ou diante de peculiaridades da causa relacionadas à impossibilidade ou à excessiva 
+dificuldade de cumprir o encargo nos termos do caput ou à maior facilidade de obtenção da prova do fato contrário, 
+poderá o juiz atribuir o ônus da prova de modo diverso, desde que o faça por decisão fundamentada, caso em que deverá 
+dar à parte a oportunidade de se desincumbir do ônus que lhe foi atribuído. 
+§ 2º A decisão prevista no § 1º deste artigo não pode gerar situação em que a desincumbência do encargo pela parte seja 
+impossível ou excessivamente difícil. 
+§ 3º A distribuição diversa do ônus da prova também pode ocorrer por convenção das partes, salvo quando: 
+I - recair sobre direito indisponível da parte; 
+II - tornar excessivamente difícil a uma parte o exercício do direito. 
+§ 4º A convenção de que trata o § 3º pode ser celebrada antes ou durante o processo. 
+ 
+3. Legalidade estrita (140 CPC): julgamento com equidade (art. 5º da LINDB) X julgamento por equidade (art. 723, pu, CPC) 
+(art. 6º da Lei 9.099/95) 
+ 
+O juiz é servo da legislação. O juiz foi concebido para aplicar a legislação. Se o indivíduo acha que a lei está errada deve se 
+tornar legislador para alterá-la.  
+ 
+Em caráter excepcional, o nosso sistema admite o julgamento por equidade (art. 140, § único, do CPC). 
+ 
+Art. 140. O juiz não se exime de decidir sob a alegação de lacuna ou obscuridade do ordenamento jurídico. 
+Parágrafo único. O juiz só decidirá por equidade nos casos previstos em lei. 
+ 
+Julgar por equidade significa dizer abandonar a legalidade estrita e julgar com base no padrão do que é justo do juiz, do 
+homem médio. O juiz busca a resposta do conflito no senso comum da justiça. 
+ 
+O art. 723, § único, do CPC, ao tratar dos processos de jurisdição voluntária (aqueles sem conflito, sem lide) estabelece 
+hipótese de julgamento por equidade, pois diz que o juiz não é obrigado a seguir os padrões de legalidade estrita, podendo 
+adotar no caso concreto a solução que lhe parecer mais justa.   
+ 
+Tem determinados processos, a partir dos artigos 720/721/719 do CPC, que precisam do judiciário unicamente porque a 
+lei, para emprestar validade a atos jurídicos de cunho privado, acha que o judiciário tem que intervir. 
+ 
+Ex: divórcio consensual -  as partes não tem dúvida do que querem, mas como tem incapaz, precisam validar perante o 
+poder judiciário.   
+ 
+Art. 723. O juiz decidirá o pedido no prazo de 10 (dez) dias. 
+Parágrafo único. O juiz não é obrigado a observar critério de legalidade estrita, podendo adotar em cada caso a solução 
+que considerar mais conveniente ou oportuna. 
+ 
+Há uma polêmica quanto ao art. 6º da lei 9.099 de 1995: 
+ 
+Art. 6º O Juiz adotará em cada caso a decisão que reputar mais justa e equânime, atendendo aos fins sociais da lei e às 
+exigências do bem comum. 
+ 
+Para o professor, nos juizados especiais da lei 9.099 o juiz também pode julgar por equidade. Isso porque o valor da causa 
+é pequeno. No entanto, há bons autores que entendem que isso não é hipóteses de julgamento por equidade.  
+ 
+Julgamento por equidade X julgamento com equidade 
+ 
+
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+O julgamento com equidade há, na verdade, o juiz aplicando a lei conforme a interpretação social, conforme os valores 
+da sociedade. E julgar com equidade é imposto pelo sistema nos termos do art. 5º da LINDB: 
+ 
+Art. 5o  Na aplicação da lei, o juiz atenderá aos fins sociais a que ela se dirige e às exigências do bem comum. 
+ 
+Toda vez que o juiz for julgar, mesmo na legalidade estrita, ele tem que julgar com equidade.  
+ 
+Já o julgamento por equidade (do art. 723, §2º) significa não aplicar a lei, mas apenas o senso de justiça. Por isso não se 
+confunde com o anterior.  
+ 
+4. Identidade física do juiz (art. 132 CPC/73) (NÃO HÁ) (399, § 2º, CPP) 
+ 
+Não existe no CPC vigente a identidade física do juiz. Ainda existe no CPP, no art. 399, §2º, que diz que o juiz que encerra 
+a instrução, que colhe a prova final, tem que julgar o processo. No regime revogado do CPC de 1973 existia esse princípio, 
+mas no atual CPC não há mais.  
+ 
+Art. 339, § 2º No prazo de 15 (quinze) dias, o autor pode optar por alterar a petição inicial para incluir, como litisconsorte 
+passivo, o sujeito indicado pelo réu. 
+ 
+5. Outros deveres/poderes (arts. 300/301, 489, § 1º, 927, etc., CPC) 
+ 
+O art. 139 do CPC é o principal dispositivo do CPC sobre deveres e poderes do juiz. Porém, não se nega que há diversos 
+outros espalhados pelo CPC inteiro e, em momento próprio, vamos tratar de cada um deles.  
+ 
+A título de exemplo, para provar que o art. 139 é meramente exemplificativo, os artigos 300 e 301 do CPC, vão falar dos 
+poderes deveres do juiz relacionados às tutelas provisórias.  
+ 
+Art. 300. A tutela de urgência será concedida quando houver elementos que evidenciem a probabilidade do direito e o 
+perigo de dano ou o risco ao resultado útil do processo. 
+§ 1 o Para a concessão da tutela de urgência, o juiz pode, conforme o caso, exigir caução real ou fidejussória idônea para 
+ressarcir os danos que a outra parte possa vir a sofrer, podendo a caução ser dispensada se a parte economicamente 
+hipossuficiente não puder oferecê-la. 
+§ 2º A tutela de urgência pode ser concedida liminarmente ou após justificação prévia. 
+§ 3º A tutela de urgência de natureza antecipada não será concedida quando houver perigo de irreversibilidade dos efeitos 
+da decisão. 
+ Art. 301. A tutela de urgência de natureza cautelar pode ser efetivada mediante arresto, sequestro, arrolamento de bens, 
+registro de protesto contra alienação de bem e qualquer outra medida idônea para asseguração do direito. 
+ 
+Art. 489, § 1º Não se considera fundamentada qualquer decisão judicial, seja ela interlocutória, sentença ou acórdão, que: 
+I - se limitar à indicação, à reprodução ou à paráfrase de ato normativo, sem explicar sua relação com a causa ou a questão 
+decidida; 
+II - empregar conceitos jurídicos indeterminados, sem explicar o motivo concreto de sua incidência no caso; 
+III - invocar motivos que se prestariam a justificar qualquer outra decisão; 
+IV - não enfrentar todos os argumentos deduzidos no processo capazes de, em tese, infirmar a conclusão adotada pelo 
+julgador; 
+V - se limitar a invocar precedente ou enunciado de súmula, sem identificar seus fundamentos determinantes nem 
+demonstrar que o caso sob julgamento se ajusta àqueles fundamentos; 
+VI - deixar de seguir enunciado de súmula, jurisprudência ou precedente invocado pela parte, sem demonstrar a existência 
+de distinção no caso em julgamento ou a superação do entendimento. 
+ 
+Art. 927. Os juízes e os tribunais observarão: 
+I - as decisões do Supremo Tribunal Federal em controle concentrado de constitucionalidade; 
+
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+II - os enunciados de súmula vinculante; 
+III - os acórdãos em incidente de assunção de competência ou de resolução de demandas repetitivas e em julgamento de 
+recursos extraordinário e especial repetitivos; 
+IV - os enunciados das súmulas do Supremo Tribunal Federal em matéria constitucional e do Superior Tribunal de Justiça 
+em matéria infraconstitucional; 
+V - a orientação do plenário ou do órgão especial aos quais estiverem vinculados. 
+§ 1º Os juízes e os tribunais observarão o disposto no art. 10 e no art. 489, § 1º , quando decidirem com fundamento 
+neste artigo. 
+§ 2º A alteração de tese jurídica adotada em enunciado de súmula ou em julgamento de casos repetitivos poderá ser 
+precedida de audiências públicas e da participação de pessoas, órgãos ou entidades que possam contribuir para a 
+rediscussão da tese. 
+§ 3º Na hipótese de alteração de jurisprudência dominante do Supremo Tribunal Federal e dos tribunais superiores ou 
+daquela oriunda de julgamento de casos repetitivos, pode haver modulação dos efeitos da alteração no interesse social 
+e no da segurança jurídica. 
+§ 4º A modificação de enunciado de súmula, de jurisprudência pacificada ou de tese adotada em julgamento de casos 
+repetitivos observará a necessidade de fundamentação adequada e específica, considerando os princípios da segurança 
+jurídica, da proteção da confiança e da isonomia. 
+§ 5º Os tribunais darão publicidade a seus precedentes, organizando-os por questão jurídica decidida e divulgando-os, 
+preferencialmente, na rede mundial de computadores. 
+ 
+Bloco 2 
+ 
+6. Regime jurídico do impedimento/suspeição (CPC x Princípios de Bangalore de Conduta Judicial) (ATENÇÃO: ADI/STF 
+5953- inconstitucionalidade do art. 144, VIII, CPC) (formação de teses) 
+ 
+CPC x Princípios de Bangalore de Conduta Judicial 
+ 
+Por um predicado constitucional, a imparcialidade é pressuposto do próprio exercício da atividade jurisdicional. Quando 
+se pensa em jurisdição, que é esse poder de dizer o direito de modo definitivo, é intuitivo imaginar que quem fará isso 
+não tem nenhum interesse, comprometimento de favorecer uma das partes.  
+ 
+Por isso, o CPC vai, nos arts. 144/145 do CPC, estabelecer hipóteses em que o juiz pode ou deve ser afastado do processo. 
+Isso porque a percepção é que ele não é suficientemente imparcial. O juiz que não é imparcial será afastado do processo 
+nas hipóteses dos arts. 144 e 145.  
+ 
+Os artigos 144 e 145 do CPC analisam as hipóteses de impedimento e suspeição olhando apenas a figura do juiz. É 
+importante estabelecer que no âmbito das Nações Unidos, em encontro que ocorreu na Índia, foi editado o que se chama 
+de princípios de Bangalore de condutas judiciais. São regras não vinculantes, não positivadas, mas que acabam servindo 
+de referência mundial de como analisar se o juiz é ou não imparcial. Ao se analisar tais princípios, diferentemente do 
+modelo brasileiro, nos princípios de Bangalore se olha o juiz e também a sociedade (ou seja, a percepção que a sociedade 
+vai ter quanto a aquele juiz julgar aquele caso, ainda que não tenha nenhum tipo de circunstância objetiva ou subjetiva 
+que recomende que ele não julgue o processo).  
+ 
+Exemplo: Caso julgado por Herman Benjamin – Um juiz, antigamente, mandou uma carta criticando determinado partido 
+político para um jornal. Esse cidadão, depois, se tornou juiz. E 15/20 anos depois caiu para ele julgar uma ação popular 
+contra uma pessoa que era um dos principais expoentes políticos daquele partido político que ele criticou na carta. 
+Descobriram aquele fato da carta. Em razão disso, arguiram sua suspeição/impedimento. Pela lei brasileira, pelos artigos 
+144/145, ele não podia se afastar do caso. Porém, se olhar para o que a sociedade vai pensar, não será visto como 
+imparcial. Então, ele foi afastado do caso mesmo não se encaixando nos artigos 144/145 do CPC. 
+ 
+
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+Pela lei brasileira, o impedimento e suspeição é somente nos artigos 144/145 do CPC, pois somente verificamos a figura 
+do juiz. ?Mas hoje já se encontra abertura na academia e na jurisprudência, para se aplicar os princípios de Bangalore e 
+permitir uma visão mais ampla do fenômeno a partir da ótica que a sociedade tem do julgador.  
+ 
+Julgamento pelo STF da ADI 5953 – em que o STF pronunciou a inconstitucionalidade sem redução de texto do art. 144, 
+inciso VIII, do CPC.  
+ 
+Art. 144. Há impedimento do juiz, sendo-lhe vedado exercer suas funções no processo: 
+VIII - em que figure como parte cliente do escritório de advocacia de seu cônjuge, companheiro ou parente, consanguíneo 
+ou afim, em linha reta ou colateral, até o terceiro grau, inclusive, mesmo que patrocinado por advogado de outro 
+escritório;  
+ 
+Prevê como uma predisposição do juiz ajudar o cliente do ser consorte, do seu parente, ainda que esse cliente não esteja 
+assistido pelos últimos, ou pelo escritório deles.  
+ 
+Esse dispositivo é moralizador. Mas o STF entendeu que ele é inconstitucional porque viola a ideia de razoabilidade e 
+proporcionalidade. Isso porque não se pode obrigar que o juiz saiba quais são todos os clientes do consorte para verificar 
+se, eventualmente, mesmo ele não estando no processo, haveria o impedimento. Uma coisa é o processo em que o 
+parente é advogado. Essa regra de impedimento continua existindo (art. 144, inciso III). Mas entender que o impedimento 
+existe quando o cliente é patrocinado por outro escritório de advocacia, seria exigir do juiz um conhecimento que ele não 
+tem (quais clientes do escritório em que seu parente trabalha).  
+ 
+ADI 5953 STF: 
+ 
+Ementa 
+AÇÃO DIRETA DE INCONSTITUCIONALIDADE. ART. 144, INCISO VIII, DO CÓDIGO DE PROCESSO CIVIL. CAUSA DE 
+IMPEDIMENTO DE MAGISTRADO. VIOLAÇÃO AOS PRINCÍPIOS DA RAZOABILIDADE, DA PROPORCIONALIDADE E DO JUIZ 
+NATURAL. PROCEDÊNCIA. 1. Ação direta de inconstitucionalidade ajuizada em face do inciso VIII do art. 144 da Lei 13.105, 
+de 16 de março de 2015, Código de Processo Civil (CPC), que veda o juiz de exercer funções no processo “em que figure 
+como parte cliente do escritório de advocacia de seu cônjuge, companheiro ou parente, consanguíneo ou afim, em linha 
+reta ou colateral, até o terceiro grau, inclusive, mesmo que patrocinado por advogado de outro escritório”. 2. A presente 
+ação direta de inconstitucionalidade não versa sobre a hipótese de impedimento de magistrado no processo em que 
+“estiver postulando, como defensor público, advogado ou membro do Ministério Público, seu cônjuge ou companheiro, 
+ou qualquer parente, consanguíneo ou afim, em linha reta ou colateral, até o terceiro grau, inclusive” (CPC, art. 144, III), 
+tampouco sobre o caso “de mandato conferido a membro de escritório de advocacia que tenha em seus quadros 
+advogado que individualmente ostente a condição” de cônjuge, companheiro ou qualquer parente, consanguíneo ou 
+afim, em linha reta ou colateral, até o terceiro grau, “mesmo que não intervenha diretamente no processo” (CPC, art. 
+144, § 3º). 3. O inciso VIII do art. 144 do CPC delineia situação diversa: trata do impedimento do juiz no processo em que 
+for parte “cliente do escritório de advocacia” de seu cônjuge, companheiro ou parente, “mesmo que patrocinado por 
+advogado de outro escritório” (CPC, art. 144, VIII – grifo nosso). Portanto, esta ação direta tem por objeto a regra de 
+impedimento do caso em que o “cliente do escritório de advocacia” do indivíduo que ostente a condição de parentesco 
+ou vínculo conjugal prevista no inciso III do art. 144 estiver representado por advogado de outro escritório. 4. A regra 
+descrita no inciso impugnado depende de informações trazidas por terceiros para a sua averiguação, o que nem sempre 
+pode se coadunar com a realidade dos fatos, implicando consequências indesejadas para a efetividade da jurisdição. Dessa 
+forma, o dispositivo impôs ao magistrado o dever de recusar-se a julgar, sem sequer fornecer os meios para que o julgador 
+avalie a incidência da norma. Por isso, a causa de impedimento torna-se de inviável observância. 5. A norma não cumpre 
+o requisito da adequação, eis que prevê uma situação que não alcança a finalidade da regra de impedimento, mas cria 
+uma presunção absoluta, que pode gerar, inclusive, reflexos negativos e conflitantes com os princípios do juiz natural, da 
+razoabilidade e da proporcionalidade, como possíveis hipóteses de forja de impedimento e de manipulação de quórum 
+ou distribuição. 6. Para se alcançar a finalidade pretendida pelo comando legal atacado, a imparcialidade do julgador já é 
+resguardada pela regra do art. 144, inciso III e § 3º. Essa, sim, é orientada pela ideia objetiva de impedir que o magistrado 
+exerça suas funções em processos que atue, como defensor público, advogado ou membro do Ministério Público, seu 
+
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+cônjuge ou companheiro, ou qualquer parente, consanguíneo ou afim, em linha reta ou colateral, até o terceiro grau, ou, 
+ainda, qualquer outro membro de escritório de advocacia que tenha em seus quadros algum familiar do magistrado, 
+mesmo que esse não intervenha diretamente no processo. 7. Ação direta de inconstitucionalidade julgada procedente 
+para declarar a inconstitucionalidade do inciso VIII do art. 144 da Lei 13.105, de 16 de março de 2015. 
+ 
+Formação de teses 
+ 
+O STF e também o STJ compreendem que quando se tem impedimento ou suspeição de ministros, ela valeria apenas o 
+julgamento do caso concreto, e não para definição de teses em matéria de repetitivo ou repercussão geral. Isso porque 
+a definição da tese dos últimos é abstrata, é para todos os casos do Brasil. E não para o caso que eventualmente o juiz 
+não é imparcial. O professor não concorda. Se o juiz é parcial para o caso concreto, ele irá moldar o entendimento da tese, 
+ainda que involuntariamente, para privilegiar o caso concreto.  
+ 
+Tabela de distinção do impedimento e suspeição – com base no CPC: 
+ 
+IMPEDIMENTO 
+SUSPEIÇÃO 
+Presunção ABSOLUTA de parcialidade 
+Presunção RELATIVA de imparcialidade 
+Circunstâncias objetivas (144 CPC) 
+(não se investiga animus) 
+Circunstâncias subjetivas (145 CPC) 
+(inclusive reconhecidas pelo julgador - § 1º) 
+Violação gera nulidade mesmo se não arguida 
+oportunamente (pressuposto processual de validade) 
+ Violação não gera nulidade se não arguida oportunamente 
+Ação rescisória pela violação (art. 963, II, CPC) 
+Não cabe rescisória pela violação 
+Arguição por incidente (petição) (art. 146  CPC) 
+ 
+A qualquer tempo 
+Arguição por incidente (petição) (art. 146 CPC) 
+ 
+Prazo de 15 dias a contar do conhecimento do fato (art. 146 
+CPC), sob pena de preclusão (salvo para o juiz) 
+ 
+ 
+ Art. 144. Há impedimento do juiz, sendo-lhe vedado exercer suas funções no processo: 
+I - em que interveio como mandatário da parte, oficiou como perito, funcionou como membro do Ministério Público ou 
+prestou depoimento como testemunha; 
+II - de que conheceu em outro grau de jurisdição, tendo proferido decisão; 
+III - quando nele estiver postulando, como defensor público, advogado ou membro do Ministério Público, seu cônjuge ou 
+companheiro, ou qualquer parente, consanguíneo ou afim, em linha reta ou colateral, até o terceiro grau, inclusive; 
+IV - quando for parte no processo ele próprio, seu cônjuge ou companheiro, ou parente, consanguíneo ou afim, em linha 
+reta ou colateral, até o terceiro grau, inclusive; 
+V - quando for sócio ou membro de direção ou de administração de pessoa jurídica parte no processo; 
+VI - quando for herdeiro presuntivo, donatário ou empregador de qualquer das partes; 
+VII - em que figure como parte instituição de ensino com a qual tenha relação de emprego ou decorrente de contrato de 
+prestação de serviços; 
+VIII - em que figure como parte cliente do escritório de advocacia de seu cônjuge, companheiro ou parente, consanguíneo 
+ou afim, em linha reta ou colateral, até o terceiro grau, inclusive, mesmo que patrocinado por advogado de outro 
+escritório;  (Vide ADI 5953) 
+IX - quando promover ação contra a parte ou seu advogado. 
+
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+§ 1º Na hipótese do inciso III, o impedimento só se verifica quando o defensor público, o advogado ou o membro do 
+Ministério Público já integrava o processo antes do início da atividade judicante do juiz. 
+§ 2º É vedada a criação de fato superveniente a fim de caracterizar impedimento do juiz. 
+§ 3º O impedimento previsto no inciso III também se verifica no caso de mandato conferido a membro de escritório de 
+advocacia que tenha em seus quadros advogado que individualmente ostente a condição nele prevista, mesmo que não 
+intervenha diretamente no processo. 
+ 
+Art. 145. Há suspeição do juiz: 
+I - amigo íntimo ou inimigo de qualquer das partes ou de seus advogados; 
+II - que receber presentes de pessoas que tiverem interesse na causa antes ou depois de iniciado o processo, que 
+aconselhar alguma das partes acerca do objeto da causa ou que subministrar meios para atender às despesas do litígio; 
+III - quando qualquer das partes for sua credora ou devedora, de seu cônjuge ou companheiro ou de parentes destes, em 
+linha reta até o terceiro grau, inclusive; 
+IV - interessado no julgamento do processo em favor de qualquer das partes. 
+§ 1º Poderá o juiz declarar-se suspeito por motivo de foro íntimo, sem necessidade de declarar suas razões. 
+§ 2º Será ilegítima a alegação de suspeição quando: 
+I - houver sido provocada por quem a alega; 
+II - a parte que a alega houver praticado ato que signifique manifesta aceitação do arguido. 
+ 
+Art. 963. Constituem requisitos indispensáveis à homologação da decisão: 
+I - ser proferida por autoridade competente; 
+II - ser precedida de citação regular, ainda que verificada a revelia; 
+ 
+Art. 146. No prazo de 15 (quinze) dias, a contar do conhecimento do fato, a parte alegará o impedimento ou a suspeição, 
+em petição específica dirigida ao juiz do processo, na qual indicará o fundamento da recusa, podendo instruí-la com 
+documentos em que se fundar a alegação e com rol de testemunhas. 
+§ 1º Se reconhecer o impedimento ou a suspeição ao receber a petição, o juiz ordenará imediatamente a remessa dos 
+autos a seu substituto legal, caso contrário, determinará a autuação em apartado da petição e, no prazo de 15 (quinze) 
+dias, apresentará suas razões, acompanhadas de documentos e de rol de testemunhas, se houver, ordenando a remessa 
+do incidente ao tribunal. 
+§ 2º Distribuído o incidente, o relator deverá declarar os seus efeitos, sendo que, se o incidente for recebido: 
+I - sem efeito suspensivo, o processo voltará a correr; 
+II - com efeito suspensivo, o processo permanecerá suspenso até o julgamento do incidente. 
+§ 3º Enquanto não for declarado o efeito em que é recebido o incidente ou quando este for recebido com efeito 
+suspensivo, a tutela de urgência será requerida ao substituto legal. 
+§ 4º Verificando que a alegação de impedimento ou de suspeição é improcedente, o tribunal rejeitá-la-á. 
+§ 5º Acolhida a alegação, tratando-se de impedimento ou de manifesta suspeição, o tribunal condenará o juiz nas custas 
+e remeterá os autos ao seu substituto legal, podendo o juiz recorrer da decisão. 
+§ 6º Reconhecido o impedimento ou a suspeição, o tribunal fixará o momento a partir do qual o juiz não poderia ter 
+atuado. 
+§ 7º O tribunal decretará a nulidade dos atos do juiz, se praticados quando já presente o motivo de impedimento ou de 
+suspeição. 
+ 
+Ministério Público no DPC 
+ 
+Ministério Público (176/181 CPC)  (dupla atuação) 
+ 
+No processo civil brasileiro o MP atua como parte ou fiscal da ordem jurídica (antigo custos legis). 
+ 
+Veremos o MP parte e depois como fiscal da ordem jurídica. 
+ 
+1. Parte (177 CPC) 
+
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+ 
+Art. 177. O Ministério Público exercerá o direito de ação em conformidade com suas atribuições constitucionais. 
+ 
+a) Finalidades institucionais (art. 127 da CF e 176 CPC) (04) 
+ 
+O art. 177 diz que o MP atuará como parte no processo civil toda vez que estiver presente uma das hipóteses que 
+justificam a sua finalidade institucional. Conforme a CF no art. 127 e conforme o CPC no art. 176, o MP atua para 4 fins. 
+Só pode atuar diante dessas 4 finalidades institucionais.  
+ 
+Art. 176 CPC. O Ministério Público atuará na defesa da ordem jurídica, do regime democrático e dos interesses e direitos 
+sociais e individuais indisponíveis. 
+ 
+ Art. 127 CF. O Ministério Público é instituição permanente, essencial à função jurisdicional do Estado, incumbindo-lhe a 
+defesa da ordem jurídica, do regime democrático e dos interesses sociais e individuais indisponíveis. 
+§ 1º - São princípios institucionais do Ministério Público a unidade, a indivisibilidade e a independência funcional. 
+§ 2º Ao Ministério Público é assegurada autonomia funcional e administrativa, podendo, observado o disposto no art. 
+169, propor ao Poder Legislativo a criação e extinção de seus cargos e serviços auxiliares, provendo-os por concurso 
+público de provas ou de provas e títulos, a política remuneratória e os planos de carreira; a lei disporá sobre sua 
+organização e funcionamento.         (Redação dada pela Emenda Constitucional nº 19, de 1998) 
+§ 3º O Ministério Público elaborará sua proposta orçamentária dentro dos limites estabelecidos na lei de diretrizes 
+orçamentárias. 
+§ 4º Se o Ministério Público não encaminhar a respectiva proposta orçamentária dentro do prazo estabelecido na lei de 
+diretrizes orçamentárias, o Poder Executivo considerará, para fins de consolidação da proposta orçamentária anual, os 
+valores aprovados na lei orçamentária vigente, ajustados de acordo com os limites estipulados na forma do § 
+3º.         (Incluído pela Emenda Constitucional nº 45, de 2004) 
+§ 5º Se a proposta orçamentária de que trata este artigo for encaminhada em desacordo com os limites estipulados na 
+forma do § 3º, o Poder Executivo procederá aos ajustes necessários para fins de consolidação da proposta orçamentária 
+anual.         (Incluído pela Emenda Constitucional nº 45, de 2004) 
+§ 6º Durante a execução orçamentária do exercício, não poderá haver a realização de despesas ou a assunção de 
+obrigações que extrapolem os limites estabelecidos na lei de diretrizes orçamentárias, exceto se previamente autorizadas, 
+mediante a abertura de créditos suplementares ou especiais.         (Incluído pela Emenda Constitucional nº 45, de 2004) 
+ 
+O MP como parte defende: 
+ 
+I regime democrático  
+ 
+II a ordem jurídica 
+ 
+III interesses sociais 
+ 
+IV direitos individuais indisponíveis 
+ 
+b) Hipóteses de atuação (previsão legal) 
+ 
+i. 
+ações individuais por atribuição própria (arts. 616, VII, e 747, IV CPC) (arts. 22, 28, 1.037, 1549 
+CC) a luz de suas finalidades institucionais. 
+ 
+Ex: requerer abertura de inventário em favor de incapaz; ajuizar ação de interdição em favor de deficientes, etc. 
+ 
+Art. 616. Têm, contudo, legitimidade concorrente: 
+VII - o Ministério Público, havendo herdeiros incapazes; 
+ 
+
+ 
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+Art. 747. A interdição pode ser promovida: 
+IV - pelo Ministério Público. 
+ 
+ Art. 22. Desaparecendo uma pessoa do seu domicílio sem dela haver notícia, se não houver deixado representante ou 
+procurador a quem caiba administrar-lhe os bens, o juiz, a requerimento de qualquer interessado ou do Ministério 
+Público, declarará a ausência, e nomear-lhe-á curador. 
+ 
+Art. 28. A sentença que determinar a abertura da sucessão provisória só produzirá efeito cento e oitenta dias depois de 
+publicada pela imprensa; mas, logo que passe em julgado, proceder-se-á à abertura do testamento, se houver, e ao 
+inventário e partilha dos bens, como se o ausente fosse falecido. 
+§ 1º Findo o prazo a que se refere o art. 26 , e não havendo interessados na sucessão provisória, cumpre ao Ministério 
+Público requerê-la ao juízo competente. 
+§ 2º Não comparecendo herdeiro ou interessado para requerer o inventário até trinta dias depois de passar em julgado a 
+sentença que mandar abrir a sucessão provisória, proceder-se-á à arrecadação dos bens do ausente pela forma 
+estabelecida nos arts. 1.819 a 1.823 . 
+ 
+ Art. 1.037. Ocorrendo a hipótese prevista no inciso V do art. 1.033 , o Ministério Público, tão logo lhe comunique a 
+autoridade competente, promoverá a liquidação judicial da sociedade, se os administradores não o tiverem feito nos 
+trinta dias seguintes à perda da autorização, ou se o sócio não houver exercido a faculdade assegurada no parágrafo único 
+do artigo antecedente. 
+Parágrafo único. Caso o Ministério Público não promova a liquidação judicial da sociedade nos quinze dias subseqüentes 
+ao recebimento da comunicação, a autoridade competente para conceder a autorização nomeará interventor com 
+poderes para requerer a medida e administrar a sociedade até que seja nomeado o liquidante. 
+ 
+ Art. 1.549. A decretação de nulidade de casamento, pelos motivos previstos no artigo antecedente, pode ser promovida 
+mediante ação direta, por qualquer interessado, ou pelo Ministério Público. 
+ 
+ii. 
+ações individuais por substituição processual (súmula 594 do STJ) (art. 68 CPP) 
+ 
+Substituição processual – legitimidade extraordinária – quando alguém atua em nome próprio na defesa de direito alheio.  
+ 
+Exemplo: quando MP propõe ação de alimentos – súmula 594 do STJ 
+ 
+Súmula 594 do STJ: Enunciado: O Ministério Público tem legitimidade ativa para ajuizar ação de alimentos em proveito 
+de criança ou adolescente independentemente do exercício do poder familiar dos pais, ou do fato de o menor se encontrar 
+nas situações de risco descritas no art. 98 do Estatuto da Criança e do Adolescente, ou de quaisquer outros 
+questionamentos acerca da existência ou eficiência da Defensoria Pública na comarca. 
+ 
+Exemplo2: ações civis ex delicto – o MP pode propor em substituição processual as vítimas do delito na ação indenizatória.  
+ 
+Art. 68.  Quando o titular do direito à reparação do dano for pobre (art. 32, §§ 1o e 2o), a execução da sentença 
+condenatória (art. 63) ou a ação civil (art. 64) será promovida, a seu requerimento, pelo Ministério Público. 
+ 
+iii. 
+ações coletivas (129, III, CF) (5º da Lei 7.347/85) (17 Lei 8.429/92) (977, III, CPC?) 
+ 
+No processo civil brasileiro, para o professor, é a principal hipótese de atuação do MP.  
+ 
+Art. 129 CF. São funções institucionais do Ministério Público: 
+III - promover o inquérito civil e a ação civil pública, para a proteção do patrimônio público e social, do meio ambiente e 
+de outros interesses difusos e coletivos; 
+ 
+
+ 
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+Art. 17 Lei de IA. A ação para a aplicação das sanções de que trata esta Lei será proposta pelo Ministério Público e seguirá 
+o procedimento comum previsto na Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil), salvo o disposto 
+nesta Lei.         (Redação dada pela Lei nº 14.230, de 2021)   (Vide ADI 7042)  
+ 
+Art. 977 CPC . O pedido de instauração do incidente será dirigido ao presidente de tribunal: 
+III - pelo Ministério Público ou pela Defensoria Pública, por petição. 
+ 
+Quando se pensa na atuação do MP como parte no processo civil, se está considerando a atuação dele como autor. Mas 
+é possível o MP ser réu. Exemplo: Réu nos embargos à execução do TAC; ação rescisória de sentença proferida em favor 
+de direito tutelado pelo MP;  
+ 
+Bloco 3 
+ 
+c) Unidade institucional (127, §1º CF) (AgInt no REsp 1820565 X ADPF 482) 
+ 
+Art. 127. O Ministério Público é instituição permanente, essencial à função jurisdicional do Estado, incumbindo-lhe a 
+defesa da ordem jurídica, do regime democrático e dos interesses sociais e individuais indisponíveis. 
+ 
+§ 1º - São princípios institucionais do Ministério Público a unidade, a indivisibilidade e a independência funcional. 
+ 
+O STF, ao julgar a ADPF 482, reconheceu a inconstitucionalidade da permuta de membros do MP entre ramos distintos 
+do MP. Alguns deles queriam trocar de MPs sob o fundamento do princípio da unidade institucional.  
+ 
+O STF entendeu, nesta ADPF, que sob o ponto de vista administrativo, só existe dentro do mesmo ramo do administrativo, 
+pois a chefia é comum.  
+ 
+Vale a leitura do seguinte julgado: 
+ 
+AgInt no REsp 1820565 Ementa 
+ADMINISTRATIVO E PROCESSUAL CIVIL. AGRAVO INTERNO NO RECURSO ESPECIAL. IMPROBIDADE ADMINISTRATIVA. 
+ILEGITIMIDADE ATIVA DO MINISTÉRIO PÚBLICO FEDERAL. EXTINÇÃO DA AÇÃO SEM JULGAMENTO DO MÉRITO. 
+IMPOSSIBILIDADE. PRINCÍPIO DA UNIDADE DO PARQUET. REMESSA DOS AUTOS À JUSTIÇA ESTADUAL. INTIMAÇÃO DO 
+MINISTÉRIO 
+PÚBLICO 
+ESTADUAL. 
+PRECEDENTES. 
+1. O Tribunal de origem entendeu que, havendo ilegitimidade do Ministério Público Federal, não necessariamente haverá 
+a extinção do processo sem julgamento do mérito, em razão do princípio constitucional da unidade do Parquet. 
+2. O art. 127 da Constituição Federal dispõe que o "Ministério Público é instituição permanente, essencial à função 
+jurisdicional do Estado, incumbindo-lhe a defesa da ordem jurídica, do regime democrático e dos interesses sociais e 
+individuais indisponíveis", descrevendo como "princípios institucionais do Ministério Público a unidade, a indivisibilidade 
+e 
+a 
+independência 
+funcional". 
+3. O princípio da unidade do Parquet exige a compreensão da instituição "Ministério Público" como um corpo uniforme. 
+Há apenas divisão em órgãos independentes (Ministério Público da União, que compreende o Ministério Público Federal, 
+o Ministério Público do Trabalho, o Ministério Público Militar, o Ministério Público do Distrito Federal e Territórios e os 
+Ministérios Públicos dos Estados) para a execução das competências institucionais previstas na legislação. 
+4. Desse modo, eventual decretação da ilegitimidade ativa de um dos órgãos do Ministério Público em relação à ação 
+proposta, atraindo o deslocamento da competência para outro Juízo, não resulta na imediata extinção da lide sem 
+julgamento do mérito. Deve o Juízo competente intimar o órgão ministerial com atribuições para a causa com o intuito 
+de ratificar ou não a petição e, dessa feita, dar continuidade ou não à ação proposta. Nesse sentido: REsp 1.513.925/BA, 
+Rel. Min. Herman Benjamin, Segunda Turma, DJe 13/9/2017; REsp 914.407/RJ, Rel. Min. Nancy Andrighi, Terceira Turma, 
+julgado em 10/11/2009, DJe 1/12/2009; Pet 2.639/RJ, Rel. Min. Luiz Fux, Corte Especial, DJ 25/9/2006, p. 198. 
+5. Agravo interno a que se nega provimento. 
+ 
+
+ 
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+Estabelece que, do ponto de vista administrativo, é o que diz o STF na ADPF 482. Se tem a unidade institucional por ramos. 
+Há órgãos distintos do MP e somente se pode falar em unidade institucional dentro do próprio ramo do MP.  
+ 
+Já no campo processual, a unidade institucional é de todo MP. De modo a ser possível  aproveitar a ação ajuizada por um 
+MP, quando reconhecida a ilegitimidade de órgão, para encaminhamento do processo para outro órgão que tenha 
+correspondente atuação ali nele.  
+ 
+ADPF 482: 
+ 
+Ementa 
+Ementa: CONSTITUCIONAL. FEDERALISMO E MINISTÉRIO PÚBLICO. INEXISTÊNCIA DE UMA ÚNICA CARREIRA COMUM A 
+TODOS OS MINISTÉRIOS PÚBLICOS ESTADUAIS E AO MINISTÉRIO PÚBLICO DA UNIÃO. INCONSTITUCIONALIDADE DA 
+REMOÇÃO, POR PERMUTA NACIONAL, ENTRE MEMBROS DE MINISTÉRIOS PÚBLICOS DIVERSOS. VIOLAÇÃO AO PRINCÍPIO 
+DO CONCURSO PÚBLICO. SÚMULA VINCULANTE 43 DO STF. ARGUIÇÃO DE DESCUMPRIMENTO DE PRECEITO 
+FUNDAMENTAL CONHECIDA E JULGADA PROCEDENTE. 1. O Ministério Público da União e os Ministérios Públicos dos 
+Estados são disciplinados por leis complementares próprias, cuja iniciativa é facultada aos respectivos Procuradores-
+Gerais, as quais estabelecem a organização, as atribuições e o estatuto de cada Ministério Público (art. 128, § 5º, da CF). 
+2. Por força do princípio da unidade do Ministério Público (art. 127, § 1º, da CF), os membros do Ministério Público 
+integram um só órgão sob a direção única de um só Procurador-Geral. Só existe unidade dentro de cada Ministério 
+Público, não havendo unidade entre o Ministério Público de um Estado e o de outro, nem entre esses e os diversos ramos 
+do Ministério Público da União. 3. A remoção, por permuta nacional, entre membros do Ministério Público dos Estados e 
+entre esses e membros do Ministério Público do Distrito Federal e Territórios, admitida na decisão impugnada, equivale 
+à transferência, ou seja, forma de ingresso em carreira diversa daquela para a qual o servidor público ingressou por 
+concurso, vedada pelo art. 37, II, da Constituição Federal e pela Súmula Vinculante 43, segundo a qual “é inconstitucional 
+toda modalidade de provimento que propicie ao servidor investir-se, sem prévia aprovação em concurso público 
+destinado ao seu provimento, em cargo que não integra a carreira na qual anteriormente investido”. 4. Arguição de 
+Descumprimento de Preceito Fundamental conhecida e julgada procedente. 
+ 
+d)  Prerrogativas processuais 
+ 
+MP - PRERROGATIVAS PROCESSUAIS COMO PARTE 
+ 
+O MP merece um tratamento processual diferenciado. Esses benefícios processuais que ele tem e que as outras partes 
+não tem, são todos constitucionais, diante dos relevantes papéis e funções que o MP tem no Brasil (diante da defesa da 
+sociedade).  
+ 
+Prerrogativas:  
+ 
+1ª) intimação e vista pessoal por carga/remessa (autos físicos) ou meio eletrônico (arts. 180 e 183, § 1º, do CPC) (art. 41, 
+IV, da Lei 8.625/93) (STJ. REsp 1.278.239-RJ – termo inicial do prazo no processo físico) (REsp 1.349.935-SE – ineficácia 
+intimação em audiência) 
+ 
+Se o processo for físico, ele tem o direito de ser intimado, ou com o judiciário mandando para ele o processo (vista pessoal) 
+ou por carga.  
+ 
+O MP não é intimado pelo diário oficial eletrônico. Só é intimado pelo processo físico ou, se for processo digital, por meio 
+eletrônico (por meio de portal próprio – hoje tem o portal do CNJ – é o domicílio judicial eletrônico – está em fase de 
+implantação). 
+ 
+O STJ entende que, se o processo for físico, o termo inicial do prazo é a entrada física dos autos na promotoria ou na 
+procuradoria.  
+ 
+
+ 
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+O prazo começa a correr, quanto aos autos físicos, não do dia que o MP pegou o processo a abriu. Mas sim do dia que 
+remeteram os autos físicos para o MP e foi recebido com carga, atestando que os autos entraram na promotoria.  
+ 
+O STJ tem precedente de que o MP também não pode ser intimado em audiência. O juiz pode proferir decisão em 
+audiência. Pelo CPC, quando isso ocorre, as partes são intimadas ali. Mas não vale para o MP. Isso porque ele tem a 
+prerrogativa. Se for autos físicos, de ser intimado nos próprios autos e, se for processo eletrônico, pelo portal. 
+ 
+REsp 1.349.935-SE Tese Jurídica  
+"O termo inicial da contagem do prazo para impugnar decisão judicial é, para o Ministério Público, a data da entrega dos 
+autos na repartição administrativa do órgão, sendo irrelevante que a intimação pessoal tenha se dado em audiência, em 
+cartório ou por mandado". 
+ 
+ Art. 180. O Ministério Público gozará de prazo em dobro para manifestar-se nos autos, que terá início a partir de sua 
+intimação pessoal, nos termos do art. 183, § 1º . 
+§ 1º Findo o prazo para manifestação do Ministério Público sem o oferecimento de parecer, o juiz requisitará os autos e 
+dará andamento ao processo. 
+§ 2º Não se aplica o benefício da contagem em dobro quando a lei estabelecer, de forma expressa, prazo próprio para o 
+Ministério Público. 
+ 
+Art. 183. A União, os Estados, o Distrito Federal, os Municípios e suas respectivas autarquias e fundações de direito público 
+gozarão de prazo em dobro para todas as suas manifestações processuais, cuja contagem terá início a partir da intimação 
+pessoal. 
+§ 1º A intimação pessoal far-se-á por carga, remessa ou meio eletrônico. 
+§ 2º Não se aplica o benefício da contagem em dobro quando a lei estabelecer, de forma expressa, prazo próprio para o 
+ente público. 
+ 
+Art. 41. Constituem prerrogativas dos membros do Ministério Público, no exercício de sua função, além de outras 
+previstas na Lei Orgânica: 
+IV - receber intimação pessoal em qualquer processo e grau de jurisdição, através da entrega dos autos com vista; 
+ 
+2ª) prazo em dobro, inclusive nos recursos (art. 180 CPC) 
+ 
+Art. 180. O Ministério Público gozará de prazo em dobro para manifestar-se nos autos, que terá início a partir de sua 
+intimação pessoal, nos termos do art. 183, § 1º  
+ 
+Se a parte particular agravo em 15 dias, o prazo do MP será de 30 dias. Mesma prerrogativa que a Fazenda Pública tem.  
+ 
+3ª) isenção do pagamento de despesas processuais, inclusive preparo e porte de remessa (arts. 91 e 1.007, § 1º, do CPC). 
+Perícia regime especial (91, §§ CPC) 
+ 
+Art. 91. As despesas dos atos processuais praticados a requerimento da Fazenda Pública, do Ministério Público ou da 
+Defensoria Pública serão pagas ao final pelo vencido. 
+§ 1º As perícias requeridas pela Fazenda Pública, pelo Ministério Público ou pela Defensoria Pública poderão ser realizadas 
+por entidade pública ou, havendo previsão orçamentária, ter os valores adiantados por aquele que requerer a prova. 
+§ 2º Não havendo previsão orçamentária no exercício financeiro para adiantamento dos honorários periciais, eles serão 
+pagos no exercício seguinte ou ao final, pelo vencido, caso o processo se encerre antes do adiantamento a ser feito pelo 
+ente público. 
+ 
+Art. 1.007. No ato de interposição do recurso, o recorrente comprovará, quando exigido pela legislação pertinente, o 
+respectivo preparo, inclusive porte de remessa e de retorno, sob pena de deserção. 
+
+ 
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+§ 1º São dispensados de preparo, inclusive porte de remessa e de retorno, os recursos interpostos pelo Ministério Público, 
+pela União, pelo Distrito Federal, pelos Estados, pelos Municípios, e respectivas autarquias, e pelos que gozam de isenção 
+legal. 
+ 
+Quando o MP entra com ação ou recorre não paga nada. Isso porque ele é órgão do estado e não há o porquê pagar para 
+o próprio estado. E esse regramento é muito detalhado. 
+ 
+Art. 91. As despesas dos atos processuais praticados a requerimento da Fazenda Pública, do Ministério Público ou da 
+Defensoria Pública serão pagas ao final pelo vencido. 
+§ 1º As perícias requeridas pela Fazenda Pública, pelo Ministério Público ou pela Defensoria Pública poderão ser realizadas 
+por entidade pública ou, havendo previsão orçamentária, ter os valores adiantados por aquele que requerer a prova. 
+§ 2º Não havendo previsão orçamentária no exercício financeiro para adiantamento dos honorários periciais, eles serão 
+pagos no exercício seguinte ou ao final, pelo vencido, caso o processo se encerre antes do adiantamento a ser feito pelo 
+ente público. 
+ 
+Nas três hipóteses de atuação com previsão legal, vistas acima, o MP tem isenção de custas, de preparo, de qualquer 
+coisa. 
+ 
+ 
+Mas na perícia há necessidade uma distinção entre regime especial do art. 91 e as ações coletivas.  
+ 
+O STJ, em vários precedentes, diz que quando se tratar de ação coletiva, o MP, por conta das disposições dos artigos 17 e 
+18 da Lei de ACP, não paga nada, nem perícia. Se precisar de perícia quem vai pagar é o estado. Isso porque o MP faz 
+parte do estado, que antecipa o valor da perícia. Logo, nas ações coletivas, não se aplica o art. 91 do CPC.  
+ 
+Se não for ação coletiva, se aplica para as outras ações, o art. 91 e seu regime especial.  
+ 
+Art. 91. As despesas dos atos processuais praticados a requerimento da Fazenda Pública, do Ministério Público ou da 
+Defensoria Pública serão pagas ao final pelo vencido. 
+§ 1º As perícias requeridas pela Fazenda Pública, pelo Ministério Público ou pela Defensoria Pública poderão ser realizadas 
+por entidade pública ou, havendo previsão orçamentária, ter os valores adiantados por aquele que requerer a prova. 
+§ 2º Não havendo previsão orçamentária no exercício financeiro para adiantamento dos honorários periciais, eles serão 
+pagos no exercício seguinte ou ao final, pelo vencido, caso o processo se encerre antes do adiantamento a ser feito pelo 
+ente público. 
+ 
+No regime especial aqui, a perícia tem tratamento próprio: primeiro tenta a entidade pública; não sendo possível, se tenta 
+fazer com orçamento próprio do MP; não sendo possível requisita para o exercício seguinte;. não sendo possível, se paga 
+no final o vencido, ou se o vencido for o MP, paga o estado ou a União, a depender de se tratar do MP estadual ou federal. 
+ 
+4ª)  isenção no pagamento de honorários advocatícios, salvo comprovada má-fé (17 e 18 da Lei 7.347/85, analogicamente) 
+ 
+Art. 17. Em caso de litigância de má-fé, a associação autora e os diretores responsáveis pela propositura da ação serão 
+solidariamente condenados em honorários advocatícios e ao décuplo das custas, sem prejuízo da responsabilidade por 
+perdas e danos.     (Renumerado do Parágrafo Único com nova redação pela Lei nº 8.078, de 1990) 
+ 
+
+ 
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+Art. 18. Nas ações de que trata esta lei, não haverá adiantamento de custas, emolumentos, honorários periciais e 
+quaisquer outras despesas, nem condenação da associação autora, salvo comprovada má-fé, em honorários de advogado, 
+custas e despesas processuais.     (Redação dada pela Lei nº 8.078, de 1990) 
+ 
+5ª) intimação pessoal das testemunhas por si arroladas (455, § 4º, III, CPC) 
+ 
+Art. 455. Cabe ao advogado da parte informar ou intimar a testemunha por ele arrolada do dia, da hora e do local da 
+audiência designada, dispensando-se a intimação do juízo. 
+§ 4º A intimação será feita pela via judicial quando: 
+III - figurar no rol de testemunhas servidor público ou militar, hipótese em que o juiz o requisitará ao chefe da repartição 
+ou ao comando do corpo em que servir; 
+ 
+No processo civil brasileiro hoje, se uma pessoa quiser ouvir testemunhas, ela que deverá intimá-las (art. 455, §4º). O 
+ônus é da parte. 
+ 
+Art. 455. Cabe ao advogado da parte informar ou intimar a testemunha por ele arrolada do dia, da hora e do local da 
+audiência designada, dispensando-se a intimação do juízo. 
+§ 1º A intimação deverá ser realizada por carta com aviso de recebimento, cumprindo ao advogado juntar aos autos, com 
+antecedência de pelo menos 3 (três) dias da data da audiência, cópia da correspondência de intimação e do comprovante 
+de recebimento. 
+§ 2º A parte pode comprometer-se a levar a testemunha à audiência, independentemente da intimação de que trata o § 
+1º, presumindo-se, caso a testemunha não compareça, que a parte desistiu de sua inquirição. 
+§ 3º A inércia na realização da intimação a que se refere o § 1º importa desistência da inquirição da testemunha. 
+§ 4º A intimação será feita pela via judicial quando: 
+I - for frustrada a intimação prevista no § 1º deste artigo; 
+II - sua necessidade for devidamente demonstrada pela parte ao juiz; 
+III - figurar no rol de testemunhas servidor público ou militar, hipótese em que o juiz o requisitará ao chefe da repartição 
+ou ao comando do corpo em que servir; 
+IV - a testemunha houver sido arrolada pelo Ministério Público ou pela Defensoria Pública; 
+V - a testemunha for uma daquelas previstas no art. 454 . 
+§ 5º A testemunha que, intimada na forma do § 1º ou do § 4º, deixar de comparecer sem motivo justificado será conduzida 
+e responderá pelas despesas do adiamento. 
+ 
+Já o MP e a Defensoria não têm estrutura para fazer a intimação das testemunhas do seus processos. Logo, possuem a 
+prerrogativa de quando requerer a intimação de testemunha, que o judiciário faça esse serviço para eles.  
+ 
+2. Fiscal da ordem jurídica (custos legis) (Recomendação CNMP 34/16 e 57/17) 
+ 
+Aqui ele atua como órgão de fiscalização e de opinião. 
+ 
+Existem normativas do CNMP, que tratam da atuação do MP como fiscal da ordem jurídica, em primeiro (CNMP 34/16) e 
+segundo (CNMP 57/17) graus de jurisdição.  
+ 
+a) Hipóteses de atuação como fiscal (178 CPC) 
+ 
+ Art. 178. O Ministério Público será intimado para, no prazo de 30 (trinta) dias, intervir como fiscal da ordem jurídica nas 
+hipóteses previstas em lei ou na Constituição Federal e nos processos que envolvam: 
+I - interesse público ou social; 
+II - interesse de incapaz; 
+III - litígios coletivos pela posse de terra rural ou urbana. 
+Parágrafo único. A participação da Fazenda Pública não configura, por si só, hipótese de intervenção do Ministério Público. 
+ 
+
+ 
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+1ª) incapazes (inclusive de fato) (questão de estado e capacidade) 
+ 
+Não interessa se o incapaz é absolutamente ou relativamente. Basta ser incapaz. O MP atua para verificar se 
+eventualmente os interesses do incapaz estão sendo atendidos. É óbvio que ele tem autonomia. Não há problema em 
+opinar contra o incapaz quando o último não tem razão.  
+ 
+Para sua atuação aqui, o incapaz pode ser de fato. Não precisa se incapaz jurídico. Às vezes a pessoa não é interditada ou 
+curatelada. Não tem interdição. Mas no processo há detalhes que a pessoa sofre de deficiência, é incapaz porque é 
+drogado ou viciado em álcool. Nesses casos o juiz vai intimar o MP para começar a atuar.  
+ 
+Não existe nenhum dispositivo que estabeleça que o MP atue quando o processo tenha discussão de estado ou 
+capacidade. Antigamente, o MP atuava no divórcio, em modificação de nome, pois era relacionado ao estado e a 
+capacidade de pessoa. Se não tiver incapaz, o MP não atua em causa de família.  
+ 
+2ª) interesse público (ou social) (da coletividade) (ATENÇÃO: parágrafo único do art. 178 X súmula 329/STJ) 
+ 
+ 
+Quando a causa tiver interesse público ou social ou da coletividade. Ex: ação que disputa contrato administrativo com 
+reflexos para prestação de serviço público. 
+ 
+ATENÇÃO: parágrafo único do art. 178 X súmula 329/STJ 
+ 
+Pelo § único do 178, o MP não atua em causas envolvendo a fazenda pública se não tiver interesse social. Nada impede o 
+MP de propor uma ação civil pública para defender o patrimônio público (tem interesse social).  
+ 
+Parágrafo único. A participação da Fazenda Pública não configura, por si só, hipótese de intervenção do Ministério Público. 
+ 
+Súmula 329/STJ - O Ministério Público tem legitimidade para propor ação civil pública em defesa do patrimônio público. 
+ 
+3ª) conflitos coletivos pela posse da terra (arts. 554, § 1º, e 565, § 2º, CPC) 
+ 
+ 
+Havendo conflito coletivo pela posse da terra, o MP vai atuar. Esse conflito coletivo tem interesse social.  
+ 
+É terra urbana ou rural. Tanto faz se em uma ou outra, bastando que haja conflito coletivo.  
+ 
+O conceito de conflito coletivo não é o conceito de processo coletivo. O que se tem aqui é uma pluralidade de partes em 
+conflito, ou seja, uma coletividade invasora. Ainda que não se tenha um direito difuso, coletivo ou individual homogêneo, 
+se há um grupo de pessoas que invadem uma fazenda já é um conflito coletivo. O termo coletivo aqui não é sinônimo de 
+direitos difusos e coletivos em sentido lato.  
+ 
+Art. 554. A propositura de uma ação possessória em vez de outra não obstará a que o juiz conheça do pedido e outorgue 
+a proteção legal correspondente àquela cujos pressupostos estejam provados. 
+§ 1º No caso de ação possessória em que figure no polo passivo grande número de pessoas, serão feitas a citação pessoal 
+dos ocupantes que forem encontrados no local e a citação por edital dos demais, determinando-se, ainda, a intimação do 
+Ministério Público e, se envolver pessoas em situação de hipossuficiência econômica, da Defensoria Pública. 
+ 
+Art. 565. No litígio coletivo pela posse de imóvel, quando o esbulho ou a turbação afirmado na petição inicial houver 
+ocorrido há mais de ano e dia, o juiz, antes de apreciar o pedido de concessão da medida liminar, deverá designar 
+audiência de mediação, a realizar-se em até 30 (trinta) dias, que observará o disposto nos §§ 2º e 4º. 
+§ 1º Concedida a liminar, se essa não for executada no prazo de 1 (um) ano, a contar da data de distribuição, caberá ao 
+juiz designar audiência de mediação, nos termos dos §§ 2º a 4º deste artigo. 
+§ 2º O Ministério Público será intimado para comparecer à audiência, e a Defensoria Pública será intimada sempre que 
+houver parte beneficiária de gratuidade da justiça. 
+
+ 
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+ 
+ 
+4ª) demais hipóteses previstas em lei (vide art. 698, parágrafo, CPC; art. 10 da Lei 12.016/2009, art. 6º § 4º, LAP, art. 5º, 
+§ 1º, LACP, ... ) 
+ 
+Aqui o legislador já faz um juízo de valor quanto à atuação.  
+ 
+Art. 698. Nas ações de família, o Ministério Público somente intervirá quando houver interesse de incapaz e deverá ser 
+ouvido previamente à homologação de acordo. 
+Parágrafo único. O Ministério Público intervirá, quando não for parte, nas ações de família em que figure como parte 
+vítima de violência doméstica e familiar, nos termos da Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da 
+Penha).             (Incluído pela Lei nº 13.894, de 2019) 
+ 
+Art. 5º, § 1º, da lei de ACP: O Ministério Público, se não intervier no processo como parte, atuará obrigatoriamente como 
+fiscal da lei. 
+ 
+Art. 6º § 4º, LAP  § 4º:  O Ministério Público acompanhará a ação, cabendo-lhe apressar a produção da prova e promover 
+a responsabilidade, civil ou criminal, dos que nela incidirem, sendo-lhe vedado, em qualquer hipótese, assumir a defesa 
+do ato impugnado ou dos seus autores. 
+ 
+Art. 10 da Lei 12.016/2009 - A inicial será desde logo indeferida, por decisão motivada, quando não for o caso de mandado 
+de segurança ou lhe faltar algum dos requisitos legais ou quando decorrido o prazo legal para a impetração.  
+§ 1o  Do indeferimento da inicial pelo juiz de primeiro grau caberá apelação e, quando a competência para o julgamento 
+do mandado de segurança couber originariamente a um dos tribunais, do ato do relator caberá agravo para o órgão 
+competente do tribunal que integre.  
+§ 2o  O ingresso de litisconsorte ativo não será admitido após o despacho da petição inicial.  
+ 
+Ele diz que no MS o MP deve atuar como fiscal da ordem jurídica. Mas os órgãos do MP estadual e federal dizem que o 
+MP tem autonomia para verificar os MS que entendem que devem atuar ou não. Precisam verificar se tem interesse 
+social.  
+ 
+ 
+Bloco 4 
+ 
+ 
+b) Quem define quando o MP atua? 
+ 
+O juiz que diz? Ou o próprio MP que atravessa uma petição? 
+ 
+Existem três posições na doutrina. 
+ 
+i) MP (art. 2º da Recomendação CNMP 34/2016) (28 do CPP?) 
+ 
+Para concurso do MP – segue a resolução do CNMP 34 de 2006, no art. 2º, que diz, basicamente ,que quem define se o 
+MP atua ou não é o próprio MP. É o que eles chamam de autonomia funcional do MP. Se eventualmente há um caso em 
+que o juiz entenda que há interesse social e envie para o MP, cabe ao MP definir se atua ou não. Se o juiz não concordar, 
+ele aplica por analogia o art. 28 do CPP.  
+ 
+CNMP 34 de 2026 
+Art. 2º A identificação do interesse público no processo é juízo exclusivo do membro do Ministério Público, sendo 
+necessária a remessa e indevida a renúncia de vista dos autos. 
+ 
+
+ 
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+ 
+Art. 28 CPP. Ordenado o arquivamento do inquérito policial ou de quaisquer elementos informativos da mesma natureza, 
+o órgão do Ministério Público comunicará à vítima, ao investigado e à autoridade policial e encaminhará os autos para a 
+instância de revisão ministerial para fins de homologação, na forma da lei.      (Redação dada pela Lei nº 13.964, de 
+2019)       (Vigência)   (Vide ADI 6.298)    (Vide ADI 6.300)       (Vide ADI 6.305) 
+§ 1º Se a vítima, ou seu representante legal, não concordar com o arquivamento do inquérito policial, poderá, no prazo 
+de 30 (trinta) dias do recebimento da comunicação, submeter a matéria à revisão da instância competente do órgão 
+ministerial, conforme dispuser a respectiva lei orgânica.      (Incluído pela Lei nº 13.964, de 2019)      (Vigência)   (Vide ADI 
+6.298) 
+§ 2º Nas ações penais relativas a crimes praticados em detrimento da União, Estados e Municípios, a revisão do 
+arquivamento do inquérito policial poderá ser provocada pela chefia do órgão a quem couber a sua representação 
+judicial.        (Incluído pela Lei nº 13.964, de 2019)      (Vigência) 
+ 
+ii) Juiz  -a segunda posição entende que quem manda é o juiz. É a posição menos adotada. Se o MP não concordar com a 
+ordem do juiz, ele teria que recorrer contra essa decisão. 
+ 
+ 
+iii) MP e Juiz (Nery) – o MP deve atuar tanto nas hipóteses em que ele, quanto ao juiz, entendem que ele deve atuar. É 
+como se houvesse um duplo juízo. Ou seja, o MP só atua quando esse duplo juízo for positivo.  
+ 
+Imagine que o juiz tem um caso que tem interesse social. Envia o processo ao MP que concorda com a atuação. Temos os 
+dois juízos positivos. No entanto, se o juiz entende pela atuação do MP, mas o último decide por não atuar, não haverá 
+duplo juízo positivo. O processo voltará para o juiz que o julgará. O que dá nulidade não é o MP não atuar, mas sim ele 
+não ter a oportunidade de atuar.  
+ 
+Mas pode ocorrer do MP querer atuar alegando haver interesse social, mas o juiz entender que não há e não permitir a 
+atuação. O MP terá que recorrer e um outro juiz terá que dizer se vai ou não atuar.  
+ 
+c) Impedimento e suspeição de membros do MP (148, § 1º, CPC) 
+ 
+Segue as mesmas regras do impedimento e suspeição do juiz.  
+ 
+Art. 148. Aplicam-se os motivos de impedimento e de suspeição: 
+I - ao membro do Ministério Público; 
+II - aos auxiliares da justiça; 
+III - aos demais sujeitos imparciais do processo. 
+§ 1º A parte interessada deverá arguir o impedimento ou a suspeição, em petição fundamentada e devidamente instruída, 
+na primeira oportunidade em que lhe couber falar nos autos. 
+ 
+A grande polêmica é quem julga. Quando é o juiz, o processo é encaminhado para ser julgado pelo tribunal. Quando se 
+trata de órgão do MP e alguém arguiu o impedimento ou suspeição do promotor, nesse caso a grande dúvida é quem 
+decide isso. Pela literalidade do art. 148, §1º, quem decide é o próprio juiz (primeiro grau). Mas há julgados dizendo que, 
+por equiparação da figura do juiz com o MP, cabe o julgamento ao tribunal (segundo grau).   
+ 
+d) Prerrogativas processuais como fiscal  (179 CPC) 
+ 
+Art. 179. Nos casos de intervenção como fiscal da ordem jurídica, o Ministério Público: 
+I - terá vista dos autos depois das partes, sendo intimado de todos os atos do processo; 
+II - poderá produzir provas, requerer as medidas processuais pertinentes e recorrer. 
+ 
+MP - PRERROGATIVAS PROCESSUAIS COMO FISCAL 
+ 
+1ª a 5ª ) Todas do MP como parte (05) 
+
+ 
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+ 
+Já estudamos. 
+ 
+6ª) Vista depois das partes (179, I, CPC) 
+ 
+Art. 179. Nos casos de intervenção como fiscal da ordem jurídica, o Ministério Público: 
+I - terá vista dos autos depois das partes, sendo intimado de todos os atos do processo; 
+ 
+7ª) Possibilidade de produção de provas e requisição de medidas processuais pertinentes (179, II, CPC). 
+ 
+Art. 179. Nos casos de intervenção como fiscal da ordem jurídica, o Ministério Público: 
+II - poderá produzir provas, requerer as medidas processuais pertinentes e recorrer. 
+ 
+8ª) Arguição de incompetência (65, parágrafo, CPC) 
+ 
+ Art. 65. Prorrogar-se-á a competência relativa se o réu não alegar a incompetência em preliminar de contestação. 
+Parágrafo único. A incompetência relativa pode ser alegada pelo Ministério Público nas causas em que atuar. 
+ 
+9ª) Legitimidade (sempre) e interesse (nem sempre) em recorrer (179, II e 997 CPC) (súmula 99 STJ) 
+ 
+O MP sempre tem legitimidade para recorrer. Mas interesse, nem sempre.  
+ 
+A legitimidade é vista do ponto de vista abstrato. O MP como fiscal da ordem jurídica, em tese, pode sempre recorrer. 
+Agora, quando se analisa o interesse, precisa ser verificada no caso concreto. E o que determina o interesse recursal é a 
+existência de sucumbência. O interesse tutelado pelo MP como fiscal da ordem jurídica tem que ser violado, sucumbido, 
+para ele recorrer. Se, eventualmente, o interesse que o MP deveria tutelar foi tutelado ainda que contra o que ele opinou, 
+ele teria legitimidade, mas não interesse.  
+ 
+Exemplo: Caso que envolve incapaz, com interesse social. O MP analisou e opinou que para o incapaz perder; opinou, 
+naquele caso, para que o interesse social não seja tutelado, porque o adversário tem razão. Ele acha que a sociedade tem 
+que arcar com o prejuízo. Ele mesmo opinou contra o incapaz, contra o interesse social. Mas o juiz não concordou e, 
+julgando procedente o pedido em favor do incapaz e do interesse social. Nesse caso, o parecer do MP não foi conforme 
+decidido. Ele tem abstratamente legitimidade para recorrer. Mas não tem interesse pois o que justificava a atuação dele 
+no processo, interesse do incapaz e social, foi protegido. A sua finalidade de atuação não foi prejudicada.  
+ 
+Art. 179. Nos casos de intervenção como fiscal da ordem jurídica, o Ministério Público: 
+I - terá vista dos autos depois das partes, sendo intimado de todos os atos do processo; 
+II - poderá produzir provas, requerer as medidas processuais pertinentes e recorrer. 
+ 
+Art. 997. Cada parte interporá o recurso independentemente, no prazo e com observância das exigências legais. 
+§ 1º Sendo vencidos autor e réu, ao recurso interposto por qualquer deles poderá aderir o outro. 
+§ 2º O recurso adesivo fica subordinado ao recurso independente, sendo-lhe aplicáveis as mesmas regras deste quanto 
+aos requisitos de admissibilidade e julgamento no tribunal, salvo disposição legal diversa, observado, ainda, o seguinte: 
+I - será dirigido ao órgão perante o qual o recurso independente fora interposto, no prazo de que a parte dispõe para 
+responder; 
+II - será admissível na apelação, no recurso extraordinário e no recurso especial; 
+III - não será conhecido, se houver desistência do recurso principal ou se for ele considerado inadmissível. 
+ 
+Súmula 99: Enunciado: O Ministério Público tem legitimidade para recorrer no processo em que oficiou como fiscal da lei, 
+ainda que não haja recurso da parte. 
+ 
+10ª) Nulidade pela não intimação (art. 277/279 CPC) (depende de prejuízo) 
+
+ 
+ 
+ 
+20 
+www.g7juridico.com.br 
+ 
+ 
+Nos processos em que o MP não autuou como deveria ter atuado, porque ele não foi intimado, serão nulos. Há, portanto, 
+conforme 277 e 279 do CPC, nulidade.  
+ 
+Cuidado com o art. 279 do CPC. Ele deixa claro que apesar de ser nulo o processo em que o MP deveria ser intimado para 
+atuar e não foi, essa nulidade, apesar de absoluta, segue a regra padrão das nulidades do direito brasileiro, só havendo 
+nulidade se houver prejuízo.  
+ 
+Art. 277. Quando a lei prescrever determinada forma, o juiz considerará válido o ato se, realizado de outro modo, lhe 
+alcançar a finalidade. 
+ 
+ Art. 279. É nulo o processo quando o membro do Ministério Público não for intimado a acompanhar o feito em que deva 
+intervir. 
+§ 1º Se o processo tiver tramitado sem conhecimento do membro do Ministério Público, o juiz invalidará os atos 
+praticados a partir do momento em que ele deveria ter sido intimado. 
+§ 2º A nulidade só pode ser decretada após a intimação do Ministério Público, que se manifestará sobre a existência ou a 
+inexistência de prejuízo. 
+ 
+O art. 279 determina expressamente que, quando se constatar a ausência de manifestação do MP, antes de se decretar 
+a nulidade, o juiz deve ouvir o MP, porque ele virá ao processo e analisará se há prejuízo.  
+ 
+Defensoria Pública no DPC 
+ 
+Defensoria Pública (art. 185/187 do CPC) 
+ 
+A regra é encontrada nos artigos 185 a 187 do CPC.  
+ 
+Art. 185. A Defensoria Pública exercerá a orientação jurídica, a promoção dos direitos humanos e a defesa dos direitos 
+individuais e coletivos dos necessitados, em todos os graus, de forma integral e gratuita. 
+  Art. 186. A Defensoria Pública gozará de prazo em dobro para todas as suas manifestações processuais. 
+§ 1º O prazo tem início com a intimação pessoal do defensor público, nos termos do art. 183, § 1º . 
+§ 2º A requerimento da Defensoria Pública, o juiz determinará a intimação pessoal da parte patrocinada quando o ato 
+processual depender de providência ou informação que somente por ela possa ser realizada ou prestada. 
+§ 3º O disposto no caput aplica-se aos escritórios de prática jurídica das faculdades de Direito reconhecidas na forma da 
+lei e às entidades que prestam assistência jurídica gratuita em razão de convênios firmados com a Defensoria Pública. 
+§ 4º Não se aplica o benefício da contagem em dobro quando a lei estabelecer, de forma expressa, prazo próprio para a 
+Defensoria Pública. 
+  Art. 187. O membro da Defensoria Pública será civil e regressivamente responsável quando agir com dolo ou fraude no 
+exercício de suas funções. 
+ 
+ 
+1. Tripla atuação (art. 134 da CF e art. 4º da LC 80/94) 
+ 
+A defensoria pública atua no processo civil brasileiro em três frentes (estão no art. 134 da CF e no art. 4º da LC 80/94).  
+ 
+Art. 134. A Defensoria Pública é instituição permanente, essencial à função jurisdicional do Estado, incumbindo-lhe, como 
+expressão e instrumento do regime democrático, fundamentalmente, a orientação jurídica, a promoção dos direitos 
+humanos e a defesa, em todos os graus, judicial e extrajudicial, dos direitos individuais e coletivos, de forma integral e 
+gratuita, aos necessitados, na forma do inciso LXXIV do art. 5º desta Constituição Federal .         (Redação dada pela 
+Emenda Constitucional nº 80, de 2014) 
+§ 1º Lei complementar organizará a Defensoria Pública da União e do Distrito Federal e dos Territórios e prescreverá 
+normas gerais para sua organização nos Estados, em cargos de carreira, providos, na classe inicial, mediante concurso 
+
+ 
+ 
+ 
+21 
+www.g7juridico.com.br 
+ 
+público de provas e títulos, assegurada a seus integrantes a garantia da inamovibilidade e vedado o exercício da advocacia 
+fora das atribuições institucionais.         (Renumerado do parágrafo único pela Emenda Constitucional nº 45, de 2004) 
+§ 2º Às Defensorias Públicas Estaduais são asseguradas autonomia funcional e administrativa e a iniciativa de sua proposta 
+orçamentária dentro dos limites estabelecidos na lei de diretrizes orçamentárias e subordinação ao disposto no art. 99, § 
+2º .         (Incluído pela Emenda Constitucional nº 45, de 2004) 
+§ 3º Aplica-se o disposto no § 2º às Defensorias Públicas da União e do Distrito Federal.         (Incluído pela Emenda 
+Constitucional nº 74, de 2013) 
+§ 4º São princípios institucionais da Defensoria Pública a unidade, a indivisibilidade e a independência funcional, 
+aplicando-se também, no que couber, o disposto no art. 93 e no inciso II do art. 96 desta Constituição 
+Federal.         (Incluído pela Emenda Constitucional nº 80, de 2014) 
+ 
+Art. 4º São funções institucionais da Defensoria Pública, dentre outras: 
+I – prestar orientação jurídica e exercer a defesa dos necessitados, em todos os graus; (Redação dada pela Lei 
+Complementar nº 132, de 2009). 
+II – promover, prioritariamente, a solução extrajudicial dos litígios, visando à composição entre as pessoas em conflito de 
+interesses, por meio de mediação, conciliação, arbitragem e demais técnicas de composição e administração de 
+conflitos;      (Redação dada pela Lei Complementar nº 132, de 2009). 
+III – promover a difusão e a conscientização dos direitos humanos, da cidadania e do ordenamento jurídico;     (Redação 
+dada pela Lei Complementar nº 132, de 2009). 
+IV – prestar atendimento interdisciplinar, por meio de órgãos ou de servidores de suas Carreiras de apoio para o exercício 
+de suas atribuições;     (Redação dada pela Lei Complementar nº 132, de 2009). 
+V – exercer, mediante o recebimento dos autos com vista, a ampla defesa e o contraditório em favor de pessoas naturais 
+e jurídicas, em processos administrativos e judiciais, perante todos os órgãos e em todas as instâncias, ordinárias ou 
+extraordinárias, utilizando todas as medidas capazes de propiciar a adequada e efetiva defesa de seus 
+interesses;     (Redação dada pela Lei Complementar nº 132, de 2009). 
+VI – representar aos sistemas internacionais de proteção dos direitos humanos, postulando perante seus 
+órgãos;      (Redação dada pela Lei Complementar nº 132, de 2009). 
+VII – promover ação civil pública e todas as espécies de ações capazes de propiciar a adequada tutela dos direitos difusos, 
+coletivos ou individuais homogêneos quando o resultado da demanda puder beneficiar grupo de pessoas 
+hipossuficientes;      (Redação dada pela Lei Complementar nº 132, de 2009). 
+VIII – exercer a defesa dos direitos e interesses individuais, difusos, coletivos e individuais homogêneos e dos direitos do 
+consumidor, na forma do inciso LXXIV do art. 5º da Constituição Federal;      (Redação dada pela Lei Complementar nº 132, 
+de 2009). 
+IX – impetrar habeas corpus, mandado de injunção, habeas data e mandado de segurança ou qualquer outra ação em 
+defesa das funções institucionais e prerrogativas de seus órgãos de execução;     (Redação dada pela Lei Complementar 
+nº 132, de 2009). 
+X – promover a mais ampla defesa dos direitos fundamentais dos necessitados, abrangendo seus direitos individuais, 
+coletivos, sociais, econômicos, culturais e ambientais, sendo admissíveis todas as espécies de ações capazes de propiciar 
+sua adequada e efetiva tutela; (Redação dada pela Lei Complementar nº 132, de 2009). 
+XI – exercer a defesa dos interesses individuais e coletivos da criança e do adolescente, do idoso, da pessoa portadora de 
+necessidades especiais, da mulher vítima de violência doméstica e familiar e de outros grupos sociais vulneráveis que 
+mereçam proteção especial do Estado;     (Redação dada pela Lei Complementar nº 132, de 2009). 
+XII - (VETADO); 
+XIII - (VETADO); 
+XIV – acompanhar inquérito policial, inclusive com a comunicação imediata da prisão em flagrante pela autoridade 
+policial, quando o preso não constituir advogado;     (Incluído pela Lei Complementar nº 132, de 2009). 
+XV – patrocinar ação penal privada e a subsidiária da pública;    (Incluído pela Lei Complementar nº 132, de 2009). 
+XVI – exercer a curadoria especial nos casos previstos em lei;    (Incluído pela Lei Complementar nº 132, de 2009). 
+XVII – atuar nos estabelecimentos policiais, penitenciários e de internação de adolescentes, visando a assegurar às 
+pessoas, sob quaisquer circunstâncias, o exercício pleno de seus direitos e garantias fundamentais;    (Incluído pela Lei 
+Complementar nº 132, de 2009). 
+
+ 
+ 
+ 
+22 
+www.g7juridico.com.br 
+ 
+XVIII – atuar na preservação e reparação dos direitos de pessoas vítimas de tortura, abusos sexuais, discriminação ou 
+qualquer outra forma de opressão ou violência, propiciando o acompanhamento e o atendimento interdisciplinar das 
+vítimas;     (Incluído pela Lei Complementar nº 132, de 2009). 
+XIX – atuar nos Juizados Especiais;    (Incluído pela Lei Complementar nº 132, de 2009). 
+XX – participar, quando tiver assento, dos conselhos federais, estaduais e municipais afetos às funções institucionais da 
+Defensoria Pública, respeitadas as atribuições de seus ramos; (Incluído pela Lei Complementar nº 132, de 2009). 
+XXI – executar e receber as verbas sucumbenciais decorrentes de sua atuação, inclusive quando devidas por quaisquer 
+entes públicos, destinando-as a fundos geridos pela Defensoria Pública e destinados, exclusivamente, ao aparelhamento 
+da Defensoria Pública e à capacitação profissional de seus membros e servidores;     (Incluído pela Lei Complementar nº 
+132, de 2009).    (Vide Lei nº 14.941, de 2024) 
+XXII – convocar audiências públicas para discutir matérias relacionadas às suas funções institucionais.     (Incluído pela Lei 
+Complementar nº 132, de 2009). 
+§ 1º (VETADO). 
+§ 2º As funções institucionais da Defensoria Pública serão exercidas inclusive contra as Pessoas Jurídicas de Direito 
+Público. 
+§ 3º (VETADO). 
+§ 4º  O instrumento de transação, mediação ou conciliação referendado pelo Defensor Público valerá como título 
+executivo extrajudicial, inclusive quando celebrado com a pessoa jurídica de direito público.     (Incluído pela Lei 
+Complementar nº 132, de 2009). 
+§ 5º  A assistência jurídica integral e gratuita custeada ou fornecida pelo Estado será exercida pela Defensoria 
+Pública.     (Incluído pela Lei Complementar nº 132, de 2009). 
+§ 6º  A capacidade postulatória do Defensor Público decorre exclusivamente de sua nomeação e posse no cargo 
+público.     (Incluído pela Lei Complementar nº 132, de 2009). 
+§ 7º  Aos membros da Defensoria Pública é garantido sentar-se no mesmo plano do Ministério Público.     (Incluído pela 
+Lei Complementar nº 132, de 2009). 
+§ 8º  Se o Defensor Público entender inexistir hipótese de atuação institucional, dará imediata ciência ao Defensor Público-
+Geral, que decidirá a controvérsia, indicando, se for o caso, outro Defensor Público para atuar.     (Incluído pela Lei 
+Complementar nº 132, de 2009). 
+§ 9º  O exercício do cargo de Defensor Público é comprovado mediante apresentação de carteira funcional expedida pela 
+respectiva Defensoria Pública, conforme modelo previsto nesta Lei Complementar, a qual valerá como documento de 
+identidade e terá fé pública em todo o território nacional.     (Incluído pela Lei Complementar nº 132, de 2009). 
+§ 10.  O exercício do cargo de Defensor Público é indelegável e privativo de membro da Carreira.   (Incluído pela Lei 
+Complementar nº 132, de 2009). 
+§ 11.  Os estabelecimentos a que se refere o inciso XVII do caput reservarão instalações adequadas ao atendimento 
+jurídico dos presos e internos por parte dos Defensores Públicos, bem como a esses fornecerão apoio administrativo, 
+prestarão as informações solicitadas e assegurarão acesso à documentação dos presos e internos, aos quais é assegurado 
+o direito de entrevista com os Defensores Públicos.    (Incluído pela Lei Complementar nº 132, de 2009). 
+ 
+a) defesa dos hipossuficientes econômicos (pobre) 
+ 
+b) defesa dos hipossuficientes organizacionais/culturais/sociais -  aqui são as pessoas sem capacidade a auto-
+organização ou autodefesa como, por exemplo, na curadoria especial – art. 72 do CPC – pessoas citadas por 
+edital e que não comparece para se defender -  a defensoria pública fará o papel de curador especial..  
+ 
+Art. 72. O juiz nomeará curador especial ao: 
+I - incapaz, se não tiver representante legal ou se os interesses deste colidirem com os daquele, enquanto durar a 
+incapacidade; 
+II - réu preso revel, bem como ao réu revel citado por edital ou com hora certa, enquanto não for constituído advogado. 
+Parágrafo único. A curatela especial será exercida pela Defensoria Pública, nos termos da lei. 
+ 
+c) promoção dos direitos humanos (independentemente da hipossuficiência?) 
+ 
+
+ 
+ 
+ 
+23 
+www.g7juridico.com.br 
+ 
+Há um debate se ela defende a promoção dos direitos humanos para aqueles que não são hipossuficientes. Para o 
+professor, a melhor posição é que independe de hipossuficiência para atuação aqui.  
+ 
+2. Natureza jurídica da atuação no processo civil (185) 
+  
+Art. 185. A Defensoria Pública exercerá a orientação jurídica, a promoção dos direitos humanos e a defesa dos direitos 
+individuais e coletivos dos necessitados, em todos os graus, de forma integral e gratuita. 
+ 
+ 
+a) âmbito individual: representação (função típica) e curadoria (72/341 CPC – função atípica) 
+ 
+No âmbito do processo individual ela atua por representação, agindo em nome alheio na defesa de direito alheio. 
+ 
+Obs:  não confundir a representação com substituição processual. Nesta última a Defensoria atua em nome dela. Na 
+representação o autor da ação é o titular do direito.  
+ 
+Pode também atuar como curadora, na defesa dos hipossuficientes organizacionais/culturais/sociais. Ex: pessoa citada 
+por edital e que não se defende, cabendo a defensoria atuar como curador. 
+ 
+Art. 72. O juiz nomeará curador especial ao: 
+I - incapaz, se não tiver representante legal ou se os interesses deste colidirem com os daquele, enquanto durar a 
+incapacidade; 
+II - réu preso revel, bem como ao réu revel citado por edital ou com hora certa, enquanto não for constituído advogado. 
+Parágrafo único. A curatela especial será exercida pela Defensoria Pública, nos termos da lei. 
+ 
+Art. 341. Incumbe também ao réu manifestar-se precisamente sobre as alegações de fato constantes da petição inicial, 
+presumindo-se verdadeiras as não impugnadas, salvo se: 
+I - não for admissível, a seu respeito, a confissão; 
+II - a petição inicial não estiver acompanhada de instrumento que a lei considerar da substância do ato; 
+III - estiverem em contradição com a defesa, considerada em seu conjunto. 
+Parágrafo único. O ônus da impugnação especificada dos fatos não se aplica ao defensor público, ao advogado dativo e 
+ao curador especial. 
+ 
+b) âmbito coletivo  (art. 5º, II, da Lei 7.347/85 - STF, ADI 3943) (IRDR – 977, III) (hipossuficientes potenciais): legitimação 
+autônoma ou substituição processual (IH) 
+ 
+Ela pode propor ações coletivas. O STF reconheceu a constitucionalidade do art. 5º, inciso II, da lei de ACP, na ADI 3943. 
+Além disso, nessa mesma ADI, o STF reconheceu que a Defensoria Pública pode, inclusive, defender hipossuficientes 
+potenciais Ex: é presumível que preso é hipossuficiente.  
+ 
+Art. 5o  Têm legitimidade para propor a ação principal e a ação cautelar: (Redação dada pela Lei nº 11.448, de 
+2007)       (Vide Lei nº 13.105, de 2015)    (Vigência) 
+II - a Defensoria Pública;      (Redação dada pela Lei nº 11.448, de 2007). 
+ 
+STF, ADI 3943 Ementa 
+EMENTA: AÇÃO DIRETA DE INCONSTITUCIONALIDADE. LEGITIMIDADE ATIVA DA DEFENSORIA PÚBLICA PARA AJUIZAR 
+AÇÃO CIVIL PÚBLICA (ART. 5º, INC. II, DA LEI N. 7.347/1985, ALTERADO PELO ART. 2º DA LEI N. 11.448/2007). TUTELA DE 
+INTERESSES TRANSINDIVIDUAIS (COLETIVOS STRITO SENSU E DIFUSOS) E INDIVIDUAIS HOMOGÊNEOS. DEFENSORIA 
+PÚBLICA: INSTITUIÇÃO ESSENCIAL À FUNÇÃO JURISDICIONAL. ACESSO À JUSTIÇA. NECESSITADO: DEFINIÇÃO SEGUNDO 
+PRINCÍPIOS HERMENÊUTICOS GARANTIDORES DA FORÇA NORMATIVA DA CONSTITUIÇÃO E DA MÁXIMA EFETIVIDADE 
+DAS NORMAS CONSTITUCIONAIS: ART. 5º, INCS. XXXV, LXXIV, LXXVIII, DA CONSTITUIÇÃO DA REPÚBLICA. INEXISTÊNCIA 
+DE NORMA DE EXCLUSIVIDAD DO MINISTÉRIO PÚBLICO PARA AJUIZAMENTO DE AÇÃO CIVIL PÚBLICA. AUSÊNCIA DE 
+
+ 
+ 
+ 
+24 
+www.g7juridico.com.br 
+ 
+PREJUÍZO INSTITUCIONAL DO MINISTÉRIO PÚBLICO PELO RECONHECIMENTO DA LEGITIMIDADE DA DEFENSORIA 
+PÚBLICA. AÇÃO JULGADA IMPROCEDENTE. 
+ 
+ 
+c) custos vulnerabilis (individual/coletivo) (TEMA 990/STJ) (diferente amicus) 
+ 
+É um papel muito parecido com o de “custos legis”. Ela seria um órgão fiscalizador do atendimento do interesse do 
+vulnerável. Há possibilidade da Defensoria Pública atuar como órgão interveniente para verificar se os interesses dos 
+necessitados estão sendo devidamente tutelados. Atuaria como fiscal.  
+ 
+No tema 990, o STJ admitiu a atuação da Defensoria como “custos vulnerabilis”. Era um caso em que se discutia a 
+incorporação de medicamentos na ANVISA. O principal grupo de pessoas que poderiam ser prejudicadas pela decisão 
+desse recurso repetitivo seriam pessoas necessitadas, pobres. O STJ permitiu que a Defensoria atuasse como órgão 
+opinativo. E ainda disse que isso é expressamente diferente de “amicus curiae” (que atua trazendo elementos ao 
+processo, mas com atuação limitada). Já a Defensoria como “custos vulnerabilis, atua com as mesmas prerrogativas que 
+o MP possui: pode recorrer, requerer diligências, fazer tudo que o MP poderia fazer como fiscal da ordem jurídica.  
+ 
+DEFENSORIA PÚBLICA - PRERROGATIVAS PROCESSUAIS 
+ 
+1ª) intimação e vista pessoal por carga/remessa (processo físico) ou meio eletrônico (186, § 1º e 183, § 1º, do CPC) (STJ, 
+REsp 1.278.239-RJ – termo inicial do prazo) (STJ, REsp 1.349.935-SE – intimação em audiência);  
+ 
+Art. 186. A Defensoria Pública gozará de prazo em dobro para todas as suas manifestações processuais. 
+§ 1º O prazo tem início com a intimação pessoal do defensor público, nos termos do art. 183, § 1º . 
+ 
+Art. 183. A União, os Estados, o Distrito Federal, os Municípios e suas respectivas autarquias e fundações de direito público 
+gozarão de prazo em dobro para todas as suas manifestações processuais, cuja contagem terá início a partir da intimação 
+pessoal. 
+§ 1º A intimação pessoal far-se-á por carga, remessa ou meio eletrônico. 
+ 
+Ementa - REsp 1.278.239-RJ 
+PROCESSUAL CIVIL. RECURSO ESPECIAL. AÇÃO DE BUSCA E APREENSÃO. AGRAVO DE INSTRUMENTO. INTEMPESTIVIDADE. 
+1. O Ministério Público e a Defensoria Pública possuem a prerrogativa de intimação pessoal das decisões em qualquer 
+processo ou grau de jurisdição, sendo que o prazo de recurso deve ser contado a partir do recebimento dos autos com 
+vista. 
+2. A partir do julgamento do HC 83.255-5/SP, pelo Plenário do Supremo Tribunal Federal, ficou consolidado o 
+entendimento de que a contagem dos prazos para a interposição de recursos pelo Ministério Público ou pela Defensoria 
+Pública começa a fluir da data do recebimento dos autos com vista no respectivo órgão, e não da ciência de seu membro 
+no 
+processo. 
+3. Recurso especial não provido. 
+ 
+REsp 1349935 
+Tese Jurídica  
+"O termo inicial da contagem do prazo para impugnar decisão judicial é, para o Ministério Público, a data da entrega dos 
+autos na repartição administrativa do órgão, sendo irrelevante que a intimação pessoal tenha se dado em audiência, em 
+cartório ou por mandado". 
+ 
+2ª) prazo em dobro, inclusive nos recursos (186 CPC); (convênios – 186, § 3º) 
+ 
+Art. 186. A Defensoria Pública gozará de prazo em dobro para todas as suas manifestações processuais. 
+§ 1º O prazo tem início com a intimação pessoal do defensor público, nos termos do art. 183, § 1º . 
+§ 2º A requerimento da Defensoria Pública, o juiz determinará a intimação pessoal da parte patrocinada quando o ato 
+processual depender de providência ou informação que somente por ela possa ser realizada ou prestada. 
+
+ 
+ 
+ 
+25 
+www.g7juridico.com.br 
+ 
+§ 3º O disposto no caput aplica-se aos escritórios de prática jurídica das faculdades de Direito reconhecidas na forma da 
+lei e às entidades que prestam assistência jurídica gratuita em razão de convênios firmados com a Defensoria Pública. 
+§ 4º Não se aplica o benefício da contagem em dobro quando a lei estabelecer, de forma expressa, prazo próprio para a 
+Defensoria Pública. 
+ 
+O STJ entendeu que essa regra se aplica para os escritórios conveniados com a Defensoria pelas faculdades de direito.  
+ 
+3ª) pagto de despesas processuais pelo assistido só ao final (91 e 98, § 3º) 
+ 
+Art. 91. As despesas dos atos processuais praticados a requerimento da Fazenda Pública, do Ministério Público ou da 
+Defensoria Pública serão pagas ao final pelo vencido. 
+§ 1º As perícias requeridas pela Fazenda Pública, pelo Ministério Público ou pela Defensoria Pública poderão ser realizadas 
+por entidade pública ou, havendo previsão orçamentária, ter os valores adiantados por aquele que requerer a prova. 
+§ 2º Não havendo previsão orçamentária no exercício financeiro para adiantamento dos honorários periciais, eles serão 
+pagos no exercício seguinte ou ao final, pelo vencido, caso o processo se encerre antes do adiantamento a ser feito pelo 
+ente público. 
+ 
+Se o pobre, representado pela defensoria pública, não antecipa custas, não paga nada, mas se perder, no final, terá que 
+pagar as despesas processuais, considerando o art. 98, §3º: 
+ 
+§ 3º Vencido o beneficiário, as obrigações decorrentes de sua sucumbência ficarão sob condição suspensiva de 
+exigibilidade e somente poderão ser executadas se, nos 5 (cinco) anos subsequentes ao trânsito em julgado da decisão 
+que as certificou, o credor demonstrar que deixou de existir a situação de insuficiência de recursos que justificou a 
+concessão de gratuidade, extinguindo-se, passado esse prazo, tais obrigações do beneficiário. 
+ 
+4ª) honorários advocatícios (processo coletivo: 17 e 18 da Lei 7.347/85) (processo individual: vencido: 85 e 98, §3º; 
+vencedor: s. 421/STJ x STF/RG tema 1002/STF)  
+ 
+Se for processo coletivo, não há honorários advocatícios, salvo má-fé.  
+ 
+Se for processo individual, sendo o pobre vencido, segue a mesma regra do art. 98, §3º, do CPC. O pobre será condenado 
+a  pagar.  
+ 
+A emenda constitucional que alterou o art. 134 da CF, reconheceu autonomia funcional e financeira à Defensoria. Então 
+o STF, no julgamento do tema 1.002, entendeu que se o estado perde caso patrocinado pela Defensoria, ele paga 
+honorários para esse último, que irá para a instituição, para sua estruturação. Logo, a Defensoria recebe honorários do 
+estado que a instituiu. Por isso o STJ cancelou a súmula 421.  
+ 
+Art. 17. Em caso de litigância de má-fé, a associação autora e os diretores responsáveis pela propositura da ação serão 
+solidariamente condenados em honorários advocatícios e ao décuplo das custas, sem prejuízo da responsabilidade por 
+perdas e danos.     (Renumerado do Parágrafo Único com nova redação pela Lei nº 8.078, de 1990) 
+Art. 18. Nas ações de que trata esta lei, não haverá adiantamento de custas, emolumentos, honorários periciais e 
+quaisquer outras despesas, nem condenação da associação autora, salvo comprovada má-fé, em honorários de advogado, 
+custas e despesas processuais.     (Redação dada pela Lei nº 8.078, de 1990) 
+ 
+  Art. 85. A sentença condenará o vencido a pagar honorários ao advogado do vencedor. 
+ 
+Art. 98, §3º -§ 3º Vencido o beneficiário, as obrigações decorrentes de sua sucumbência ficarão sob condição suspensiva 
+de exigibilidade e somente poderão ser executadas se, nos 5 (cinco) anos subsequentes ao trânsito em julgado da decisão 
+que as certificou, o credor demonstrar que deixou de existir a situação de insuficiência de recursos que justificou a 
+concessão de gratuidade, extinguindo-se, passado esse prazo, tais obrigações do beneficiário. 
+ 
+
+ 
+ 
+ 
+26 
+www.g7juridico.com.br 
+ 
+Súmula 421 STJ  
+Enunciado: Os honorários advocatícios não são devidos à Defensoria Pública quando ela atua contra a pessoa jurídica de 
+direito público à qual pertença. A Corte Especial, na sessão de 17/04/2024, ao julgar a Questão de Ordem no REsp 
+1.108.013/RJ (Projeto de Súmula n. 851), determinou o CANCELAMENTO da Súmula 421 do STJ (DJe 22/04/2024). 
+ 
+Tema 1.002 STF: Tese  
+A tese de repercussão geral fixada foi a seguinte: 
+“1. É devido o pagamento de honorários sucumbenciais à Defensoria Pública, quando representa parte vencedora em 
+demanda ajuizada contra qualquer ente público, inclusive aquele que integra; 
+2. O valor recebido a título de honorários sucumbenciais deve ser destinado, exclusivamente, ao aparelhamento das 
+Defensorias Públicas, vedado o seu rateio entre os membros da instituição”. 
+ 
+5º) isenção preparo e porte de remessa (1.007, § 1º, CPC) 
+ 
+§ 1º São dispensados de preparo, inclusive porte de remessa e de retorno, os recursos interpostos pelo Ministério Público, 
+pela União, pelo Distrito Federal, pelos Estados, pelos Municípios, e respectivas autarquias, e pelos que gozam de isenção 
+legal. 
+ 
+A Defensoria Pública não paga preparo e porte de remessa e retorno, nos processos que atua em favor dos necessitados, 
+nem nas ações coletivas, e ela tem também a mesma prerrogativa que o MP tem das testemunhas que ela quiser ouvir, 
+serem intimadas pelo próprio judiciário. Veja: 
+ 
+6ª) intimação pessoal das testemunhas por si arroladas (455, § 4º, III, CPC) 
+ 
+§ 4º A intimação será feita pela via judicial quando: 
+III - figurar no rol de testemunhas servidor público ou militar, hipótese em que o juiz o requisitará ao chefe da repartição 
+ou ao comando do corpo em que servir; 
+ 
+7ª) intimação da parte assistida para providências (186, § 2º, CPC) 
+ 
+§ 2º A requerimento da Defensoria Pública, o juiz determinará a intimação pessoal da parte patrocinada quando o ato 
+processual depender de providência ou informação que somente por ela possa ser realizada ou prestada. 
+ 
+Se a providência que o juiz quer que seja tomada não seja uma providência jurídica, mas sim fática, relacionada à parte, 
+o art. 186, §2º, garante que a parte seria intimada e não o defensor. 
+ 
+Atos processuais, prazo e preclusão I 
+ 
+1. ATOS OU NEGÓCIOS (JURÍDICOS) PROCESSUAIS 
+ 
+1.1. Conceito (espécie de NJ), exemplos e momento (pré ou processual) 
+ 
+A expressão ato jurídico é uma expressão que, para muitos civilistas, já está superada. Quando se tem manifestação de 
+vontade, já se tem negócio jurídico. Por isso, para o professor, se dá para usar de maneira indistinta as expressões 
+“negócios jurídicos processuais” ou “atos jurídicos processuais”.  
+ 
+O ato ou negócio jurídico processual é aquele que tem objetivo gerar efeitos no processo. É diverso do ato ou negócio 
+jurídico material, que visa produzir efeitos no plano de direito material. 
+ 
+Conceito de ato/negócio jurídico processual: é qualquer manifestação de vontade tendente a adquirir, resguardar, 
+proteger, dispor, vindicar, tutelar, modificar, direitos processuais.  
+ 
+
+ 
+ 
+ 
+27 
+www.g7juridico.com.br 
+ 
+Exemplos de negócios jurídicos processuais: convenção de arbitragem – há um acordo para gerar efeitos no processo; 
+desistência da ação – é um negócio jurídico processual, pois se quer que o processo seja extinto; uma renúncia – é um ato 
+ou negócio jurídico processual – é uma manifestação de vontade que visa extinguir o meu próprio direito de recorrer; 
+foro de eleição – é um negócio jurídico processual, pois tem efeito que eventual processo seja julgada na comarca “X” e 
+não na “Y”.  
+ 
+Momento do negócio jurídico processual: atos/negócios jurídicos processuais podem ser celebrados antes ou no curso do 
+processo.  
+ 
+Exemplos de atos jurídicos pré-processuais – convenção de arbitragem, foro de eleição. 
+ 
+Exemplos de atos/negócios jurídicos processuais – desistência da ação, renúncia ao recurso, convenção de suspensão da 
+audiência.  
+ 
+1.2. Distinção com os fatos (jurídicos) processuais 
+ 
+Nos atos/negócios jurídicos processuais se tem manifestação de vontade. É feito algo pelas partes ou pela parte que vai 
+gerar efeito no processo.  
+ 
+Já os fatos jurídicos processuais, são eventos não dependentes da vontade humana, mas que acabam gerando efeitos no 
+processo. Exemplo: calamidade pública – art. 222, §2º, do CPC: § 2º Havendo calamidade pública, o limite previsto 
+no caput para prorrogação de prazos poderá ser excedido; outro exemplo seria a morte – art. 313, inciso I: 
+ 
+Art. 313. Suspende-se o processo: 
+I - pela morte ou pela perda da capacidade processual de qualquer das partes, de seu representante legal ou de seu 
+procurador; 
+ 
+1.3. Omissões processualmente relevantes 
+ 
+Às vezes a legislação dá a omissão os mesmos efeitos de uma manifestação de vontade. A isso se dá o nome de omissões 
+processualmente relevantes. A ela a lei pode permitir a geração de efeitos equivalentes ao dos atos/negócios jurídicos 
+processuais.  
+ 
+Há efeitos processuais diante de uma omissão? 
+ 
+Sim, se a omissão for processualmente relevante, assim considerada na lei, poderemos ter efeitos processuais gerados 
+pelo silêncio da parte.  
+ 
+Exemplo: revelia no art. 344 do CPC -  há omissão com efeito processualmente relevante: 
+ 
+Art. 344. Se o réu não contestar a ação, será considerado revel e presumir-se-ão verdadeiras as alegações de fato 
+formuladas pelo autor. 
+ 
+Exemplo2: não interposição de recurso no prazo legal – ocorrerá o fenômeno da coisa julgada (art. 502 do CPC) ou 
+preclusão máxima.  
+ 
+Art. 502. Denomina-se coisa julgada material a autoridade que torna imutável e indiscutível a decisão de mérito não mais 
+sujeita a recurso. 
+ 
+1.4. Classificação – 02 principais 
+ 
+1.4.1. Quanto à vontade para que se aperfeiçoe: 
+
+ 
+ 
+ 
+28 
+www.g7juridico.com.br 
+ 
+ 
+a) atos/negócios unilaterais: basta a manifestação de vontade de apenas uma das partes para que ele gere seus 
+efeitos. Exemplos: desistência do recurso (art. 998), reconhecimento jurídico do pedido (art. 487, III, “a”), 
+renúncia ao recurso (art. 999), etc. 
+ 
+b) atos/negócios bilaterais: há necessidade de manifestação de vontade de não apenas uma das partes, mas de 
+ambas. Exemplos: foro de eleição (art. 63), suspensão do processo por vontade das partes (art. 313, II), convenção 
+sobre ônus da prova, (373, § 3º), convenção de arbitragem (art. 485, VII), NJP atípico (art. 190). 
+ 
+c) atos/negócios plurilaterais (mais raros): são aqueles que acontecem, quando além da manifestação de vontade 
+de uma das partes, haja manifestação de vontade de um terceiro. Exemplos: sucessão do alienante ou cedente 
+pelo adquirente ou cessionário da coisa litigiosa (art. 109), etc. 
+ 
+Art. 109. A alienação da coisa ou do direito litigioso por ato entre vivos, a título particular, não altera a legitimidade das 
+partes. 
+§ 1º O adquirente ou cessionário não poderá ingressar em juízo, sucedendo o alienante ou cedente, sem que o consinta 
+a parte contrária. 
+§ 2º O adquirente ou cessionário poderá intervir no processo como assistente litisconsorcial do alienante ou cedente. 
+§ 3º Estendem-se os efeitos da sentença proferida entre as partes originárias ao adquirente ou cessionário. 
+ 
+1.4.2. Quanto aos sujeitos 
+ 
+a) atos das partes (190 e 200/202) (destaques:190 e 200) 
+ 
+O art. 190 do CPC trata dos negócios jurídicos processuais atípicos, que é a possibilidade das partes, mesmo sem previsão 
+legal, combinarem negócios bilaterais para gerar efeitos nos processos.  
+ 
+ Art. 190. Versando o processo sobre direitos que admitam autocomposição, é lícito às partes plenamente capazes 
+estipular mudanças no procedimento para ajustá-lo às especificidades da causa e convencionar sobre os seus ônus, 
+poderes, faculdades e deveres processuais, antes ou durante o processo. 
+Parágrafo único. De ofício ou a requerimento, o juiz controlará a validade das convenções previstas neste artigo, 
+recusando-lhes aplicação somente nos casos de nulidade ou de inserção abusiva em contrato de adesão ou em que 
+alguma parte se encontre em manifesta situação de vulnerabilidade. 
+ 
+O art. 200 cai muito em provas.  
+ 
+Art. 200. Os atos das partes consistentes em declarações unilaterais ou bilaterais de vontade produzem imediatamente a 
+constituição, modificação ou extinção de direitos processuais. 
+Parágrafo único. A desistência da ação só produzirá efeitos após homologação judicial. 
+ 
+Quando as partes manifestam a vontade delas, ou seja, quando praticam atos ou negócios processuais, o efeito que o ato 
+vai gerar no processo não depende do juiz homologar. Salvo se a lei prever. Se as partes fizerem um negócio jurídico 
+processual dizendo que o prazo de contestar é de 80 dias, e apresentam ao juiz, ele já estará valendo sem a necessidade 
+do juiz homologar. Essa é a previsão do art. 200. Outro exemplo é quando a parte já desiste do recurso. Se ela desiste, já 
+desistiu. O recurso não transita em julgado só depois que o juiz homologa. Não precisa homologar.  
+ 
+Art. 201. As partes poderão exigir recibo de petições, arrazoados, papéis e documentos que entregarem em cartório. 
+ 
+Art. 202. É vedado lançar nos autos cotas marginais ou interlineares, as quais o juiz mandará riscar, impondo a quem as 
+escrever multa correspondente à metade do salário-mínimo. 
+ 
+b) atos do escrivão ou chefe da secretaria (arts. 206/211) (destaques: 203, §4º e 153) 
+
+ 
+ 
+ 
+29 
+www.g7juridico.com.br 
+ 
+ 
+Art. 206. Ao receber a petição inicial de processo, o escrivão ou o chefe de secretaria a autuará, mencionando o juízo, a 
+natureza do processo, o número de seu registro, os nomes das partes e a data de seu início, e procederá do mesmo modo 
+em relação aos volumes em formação. 
+ 
+Art. 207. O escrivão ou o chefe de secretaria numerará e rubricará todas as folhas dos autos. 
+Parágrafo único. À parte, ao procurador, ao membro do Ministério Público, ao defensor público e aos auxiliares da justiça 
+é facultado rubricar as folhas correspondentes aos atos em que intervierem. 
+ 
+Art. 208. Os termos de juntada, vista, conclusão e outros semelhantes constarão de notas datadas e rubricadas pelo 
+escrivão ou pelo chefe de secretaria. 
+ 
+Art. 209. Os atos e os termos do processo serão assinados pelas pessoas que neles intervierem, todavia, quando essas 
+não puderem ou não quiserem firmá-los, o escrivão ou o chefe de secretaria certificará a ocorrência. 
+§ 1º Quando se tratar de processo total ou parcialmente documentado em autos eletrônicos, os atos processuais 
+praticados na presença do juiz poderão ser produzidos e armazenados de modo integralmente digital em arquivo 
+eletrônico inviolável, na forma da lei, mediante registro em termo, que será assinado digitalmente pelo juiz e pelo escrivão 
+ou chefe de secretaria, bem como pelos advogados das partes. 
+§ 2º Na hipótese do § 1º, eventuais contradições na transcrição deverão ser suscitadas oralmente no momento de 
+realização do ato, sob pena de preclusão, devendo o juiz decidir de plano e ordenar o registro, no termo, da alegação e 
+da decisão. 
+  
+Art. 210. É lícito o uso da taquigrafia, da estenotipia ou de outro método idôneo em qualquer juízo ou tribunal. 
+ 
+Art. 211. Não se admitem nos atos e termos processuais espaços em branco, salvo os que forem inutilizados, assim como 
+entrelinhas, emendas ou rasuras, exceto quando expressamente ressalvadas. 
+ 
+Art. 203. Os pronunciamentos do juiz consistirão em sentenças, decisões interlocutórias e despachos. 
+§ 1º Ressalvadas as disposições expressas dos procedimentos especiais, sentença é o pronunciamento por meio do qual 
+o juiz, com fundamento nos arts. 485 e 487 , põe fim à fase cognitiva do procedimento comum, bem como extingue a 
+execução. 
+§ 2º Decisão interlocutória é todo pronunciamento judicial de natureza decisória que não se enquadre no § 1º. 
+§ 3º São despachos todos os demais pronunciamentos do juiz praticados no processo, de ofício ou a requerimento da 
+parte. 
+§ 4º Os atos meramente ordinatórios, como a juntada e a vista obrigatória, independem de despacho, devendo ser 
+praticados de ofício pelo servidor e revistos pelo juiz quando necessário. 
+ 
+Existem determinados atos que chamamos de atos ordinatórios, que são atos de impulso oficial do processo. Eles podem 
+ser praticados pelo chefe da secretaria ou pelo escrivão e não precisam de despacho judicial. Ex: quando alguém apela, 
+há necessidade de se abrir vista de contrarrazões. Esses atos, para se evitar que vá toda hora para o juiz, podem ser 
+praticados pelo chefe da secretaria, abrindo ele o que chamamos de minuta. Isso é um ato jurídico que gera efeitos e é 
+praticado pelo escrivão.  
+ 
+Art. 153. O escrivão ou o chefe de secretaria atenderá, preferencialmente, à ordem cronológica de recebimento para 
+publicação e efetivação dos pronunciamentos judiciais.             (Redação dada pela Lei nº 13.256, de 2016) (Vigência) 
+§ 1º A lista de processos recebidos deverá ser disponibilizada, de forma permanente, para consulta pública. 
+§ 2º Estão excluídos da regra do caput : 
+I - os atos urgentes, assim reconhecidos pelo juiz no pronunciamento judicial a ser efetivado; 
+II - as preferências legais. 
+§ 3º Após elaboração de lista própria, respeitar-se-ão a ordem cronológica de recebimento entre os atos urgentes e as 
+preferências legais. 
+
+ 
+ 
+ 
+30 
+www.g7juridico.com.br 
+ 
+§ 4º A parte que se considerar preterida na ordem cronológica poderá reclamar, nos próprios autos, ao juiz do processo, 
+que requisitará informações ao servidor, a serem prestadas no prazo de 2 (dois) dias. 
+§ 5º Constatada a preterição, o juiz determinará o imediato cumprimento do ato e a instauração de processo 
+administrativo disciplinar contra o servidor. 
+ 
+O art. 153 estabelece que o escrivão e o chefe da secretaria devem, de modo preferencial, cumprir os processos em ordem 
+cronológica. Esse dispositivo quer evitar os favorecimentos. É óbvio que essa regra tem exceções no próprio art. 153.  
+ 
+c) atos (pronunciamentos) do juiz (203/205 CPC) (destaque: 203 e §§) 
+ 
+Fica para a próxima aula a análise desse tema.  
+ 
+Art. 203. Os pronunciamentos do juiz consistirão em sentenças, decisões interlocutórias e despachos. 
+§ 1º Ressalvadas as disposições expressas dos procedimentos especiais, sentença é o pronunciamento por meio do qual 
+o juiz, com fundamento nos arts. 485 e 487 , põe fim à fase cognitiva do procedimento comum, bem como extingue a 
+execução. 
+§ 2º Decisão interlocutória é todo pronunciamento judicial de natureza decisória que não se enquadre no § 1º. 
+§ 3º São despachos todos os demais pronunciamentos do juiz praticados no processo, de ofício ou a requerimento da 
+parte. 
+§ 4º Os atos meramente ordinatórios, como a juntada e a vista obrigatória, independem de despacho, devendo ser 
+praticados de ofício pelo servidor e revistos pelo juiz quando necessário. 
+ Art. 204. Acórdão é o julgamento colegiado proferido pelos tribunais. 
+ Art. 205. Os despachos, as decisões, as sentenças e os acórdãos serão redigidos, datados e assinados pelos juízes. 
+§ 1º Quando os pronunciamentos previstos no caput forem proferidos oralmente, o servidor os documentará, 
+submetendo-os aos juízes para revisão e assinatura. 
+§ 2º A assinatura dos juízes, em todos os graus de jurisdição, pode ser feita eletronicamente, na forma da lei. 
+§ 3º Os despachos, as decisões interlocutórias, o dispositivo das sentenças e a ementa dos acórdãos serão publicados no 
+Diário de Justiça Eletrônico. 
+ 

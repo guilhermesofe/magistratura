@@ -1,0 +1,929 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+INTENSIVO I 
+RENATO DE PRETTO 
+DIREITO TRIBUTÁRIO 
+AULA 6 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário 
+• 
+Anterioridade tributária de exercício financeiro 
+• 
+Anterioridade mínima ou noventena ou nonagesimal ou privilegiada ou qualificada 
+• 
+Contribuição previdenciária 
+• 
+Princípio da liberdade do tráfego de pessoas ou bens  
+• 
+Princípio da uniformidade geográfica da tributação 
+• 
+Princípio da isonomia dos títulos da dívida pública dos entes federados e da tributação dos rendimentos de seus servidores  
+• 
+Princípio da vedação de isenções heterônomas ou heterotópicas 
+• 
+Princípio da não-discriminação tributária 
+• 
+Imunidades tributárias  
+ 
+Bloco 1 
+ 
+ANTERIORIDADE TRIBUTÁRIA DE EXERCÍCIO FINANCEIRO 
+(...) 
+(v) Anterioridade Tributária e revogação de isenção ou redução de benefício fiscal: 
+ 
+Publicação, em 29 de abril de 2025, do acórdão de mérito no Recurso Extraordinário n. 1.473.645/PA, 
+processo-paradigma do Tema n. 1383 - ICMS - Revogação - Benefício - Anterioridade.    
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+O Supremo Tribunal Federal reconheceu a existência de repercussão geral e, no mérito, reafirmou a 
+jurisprudência, veiculada a seguinte tese:  
+“O princípio da anterioridade tributária, geral e nonagesimal, se aplica às hipóteses de redução ou de 
+supressão de benefícios ou de incentivos fiscais que resultem em majoração indireta de tributos, observadas 
+as determinações e as exceções constitucionais para cada tributo”.  
+ 
+✓ De forma recente, o STF reafirmou que, no caso de redução ou de supressão de benefício fiscal, é 
+indispensável o cumprimento das anterioridades tributárias. 
+ 
+(vi) Revogação da Súmula nº 584 do STF (retroatividade imprópria): 
+A súmula 584 do STF foi revogada por violar os princípios da irretroatividade da lei tributária e da anterioridade 
+da lei tributária. 
+ 
+Súmula nº 584, STF. “Ao imposto de renda calculado sobre os rendimentos do ano-base, aplica-se a lei vigente 
+no exercício financeiro em que deve ser apresentada a declaração.” (retroatividade imprópria) 
+ 
+(...) LEI – APLICAÇÃO NO TEMPO – IMPOSTO DE RENDA – ADICIONAL – DECRETO-LEI Nº 2.462/1988 – 
+APLICAÇÃO NO ANO-BASE DE 1988 – IRRETROATIVIDADE E ANTERIORIDADE – INOBSERVÂNCIA – 
+INCONSTITUCIONALIDADE. É inconstitucional a aplicação, a fatos ocorridos no ano-base de 1988, do 
+adicional do imposto de renda sobre o lucro real instituído pelo Decreto-Lei nº 2.462, de 30 de agosto de 
+1988, considerada a violação dos princípios da irretroatividade e da anterioridade. VERBETE Nº 584 DA 
+SÚMULA DO SUPREMO – SUPERAÇÃO – CANCELAMENTO. Superado o entendimento enunciado (STF, RE 
+159180, Relator(a): MARCO AURÉLIO, Tribunal Pleno, julgado em 22/06/2020, PROCESSO ELETRÔNICO DJe-
+204  DIVULG 14-08-2020  PUBLIC 17-08-2020). 
+ 
+Anterioridade Tributária Mínima 
+2. ANTERIORIDADE MÍNIMA OU NOVENTENA OU NONAGESIMAL OU PRIVILEGIADA OU QUALIFICADA 
+(i) Previsão: art. 150, III, c, CF* 
+- Validade também para as contribuições de seguridade social (art. 195, § 6º, CF); 
+- Acréscimo pela EC nº 42/03 
+ 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+CF, art. 150. “Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, 
+ao Distrito Federal e aos Municípios: 
+(...)  
+III - cobrar tributos: 
+(...)  
+c) antes de decorridos noventa dias da data em que haja sido publicada a lei que os instituiu ou aumentou, 
+observado o disposto na alínea b;” 
+ 
+Observações: 
+- A anterioridade tributária observa a publicação da lei.  
+ 
+- O professor destaca que o art. 150, III, “c” deve ser analisado em conjunto com sua alínea “b”. 
+ 
+- A alínea “c” do art. 150, III foi introduzida pela EC 42/03 para evitar a prática comum de majoração de tributos 
+no último trimestre de cada ano (exemplo: lei que majora tributo publicada em dia 31/12). 
+ 
+- A análise do art. 150, III, “c”, se aplica ao art. 195, §6º da CF (anterioridade nonagesimal especial, aplicada 
+apenas às contribuições de seguridade social). 
+ 
+- Por esse princípio, a majoração ou criação de tributos no último trimestre de cada ano não pode incidir no 
+dia 1º de janeiro do exercício financeiro seguinte, devendo ser observado o prazo de noventa dias, contados 
+da publicação da lei. 
+ 
+(ii) Não se aplica para mera prorrogação de alíquota (*); 
+O STF entende que a prorrogação de alíquota majorada não precisa observar o princípio da anterioridade 
+nonagesimal. Assim, apenas a criação ou aumento de tributo deve observar o prazo de noventa dias previsto 
+no art. 150, III, “c”, da CF. 
+ 
+TRIBUTÁRIO. ICMS. MAJORAÇÃO DE ALÍQUOTA. PRORROGAÇÃO. INAPLICABILIDADE DO PRAZO 
+NONAGESIMAL (ARTIGO 150, III, C, DA CONSTITUIÇÃO FEDERAL). RECURSO EXTRAORDINÁRIO CONHECIDO E 
+PROVIDO. 1. A Lei paulista 11.813/04 apenas prorrogou a cobrança do ICMS com a alíquota majorada de 17 
+para 18%, criada pela Lei paulista 11.601/2003. 2. O prazo nonagesimal previsto no art. 150, III, c, da 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+Constituição Federal somente deve ser utilizado nos casos de criação ou majoração de tributos, não na 
+hipótese de simples prorrogação de alíquota já aplicada anteriormente. 3. Recurso extraordinário conhecido 
+e provido para possibilitar a prorrogação da cobrança do ICMS com a alíquota majorada. (STF, RE N. 584.100-
+SP, Tema 91). 
+ 
+(iii) Exceções - art. 150, § 1º, 2ª parte, CF*: 
+1- EC só do art. 148, I, CF; - empréstimos compulsórios apenas do inciso I do art. 148 da CF (para atender a 
+despesas extraordinárias, decorrentes de calamidade pública, de guerra externa ou sua iminência). 
+2- II, IE, IR, IOF (art. 153, I, II, III e V, CF); 
+3- Impostos extraordinários da União (art. 154, II, CF); 
+4- Fixação da base de cálculo do IPVA e do IPTU. 
+ 
+* CF, Art. 150, § 1º, 2ª parte. “A vedação do inciso III, b, não se aplica aos tributos previstos nos arts. 148, I, 
+153, I, II, IV e V, e 154, II; e a vedação do inciso III, c, não se aplica aos tributos previstos nos arts. 148, I, 153, 
+I, II, III e V, e 154, II, nem à fixação da base de cálculo dos impostos previstos nos arts. 155, III, e 156, I.  
+ 
+Observações: 
+- O IPI é uma exceção à anterioridade anual, mas não à anterioridade nonagesimal. Por outro lado, o imposto 
+de renda é exceção à  anterioridade nonagesimal, mas não  à anterioridade anual. 
+ 
+- É exceção  à anterioridade nonagesimal apenas a base de cálculo do IPVA e IPTU e ela deve observar a 
+anterioridade anual.  
+ 
+Exemplo: se a alíquota do imposto de renda é majorada por lei publicada em 31/12, em 01/01 o aumento 
+poderá ser exigido pois ele é exceção à anterioridade nonagesimal; a majoração do IPI pode ser exigida no 
+mesmo ano, pois ele não se submete à anterioridade anual, mas deve ser observado o período de noventa 
+dias. 
+ 
+STF: 
+Mostra-se relevante pedido de concessão de medida acauteladora objetivando afastar a exigibilidade da 
+majoração do Imposto sobre Produtos Industrializados, promovida mediante decreto, antes de decorridos os 
+noventa dias previstos no art. 150, III, c, da Carta da República. [ADI 4.661 MC, rel. min. Marco Aurélio, j. 20-
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+10-2011, P, DJE de 23-3-2012.] = RE 671.927, rel. min. Ayres Britto, decisão monocrática, j. 15-3-2012, DJE de 
+3-4-2012. 
+ 
+(2024/VUNESP/MPE-RJ/Promotor de Justiça Substituto) Determinado estado brasileiro publica lei que tem 
+por objetivo majorar a base de cálculo e a alíquota do Imposto sobre Propriedade de Veículos Automotores 
+– IPVA, com aplicação imediata, gerando grande repercussão entre os contribuintes.  A esse respeito, 
+considerando os princípios constitucionais ao poder de tributar, é correto afirmar que 
+A) a majoração da base de cálculo não necessita observar o princípio da anterioridade nonagesimal e da 
+anterioridade de exercício. Já a majoração da alíquota deve respeitar o princípio da anterioridade nonagesimal 
+e da anterioridade de exercício. 
+B) tanto a majoração da base de cálculo, quanto da alíquota devem respeitar o princípio da anterioridade 
+nonagesimal e da anterioridade de exercício. 
+C) tanto a majoração da base de cálculo, quanto da alíquota não necessitam observar o princípio da 
+anterioridade nonagesimal e da anterioridade de exercício. 
+D) tanto a majoração da base de cálculo, quanto da alíquota devem respeitar o princípio da anterioridade de 
+exercício, e o aumento da alíquota deve respeitar o princípio da anterioridade nonagesimal. 
+E) a majoração da alíquota não necessita observar o princípio da anterioridade nonagesimal e da anterioridade 
+de exercício. Já a majoração da base de cálculo deve respeitar o princípio da anterioridade nonagesimal e da 
+anterioridade de exercício. 
+GABARITO: D 
+ 
+Bloco 2 
+ 
+(2024/VUNESP/PGE-SP/Procurador do Estado) Sobre o princípio da anterioridade tributária, considerando 
+que a anterioridade geral está prevista na alínea “b” do inciso III do artigo 150 da Constituição Federal e a 
+anterioridade nonagesimal, na alínea “c” do mesmo dispositivo constitucional, assinale a alternativa 
+correta.  
+A) A majoração do imposto de importação submete-se apenas à anterioridade nonagesimal e não à geral. 
+B) O empréstimo compulsório instituído para subsidiar investimento público de caráter urgente e de relevante 
+interesse nacional não se submete aos princípios da anterioridade nonagesimal e geral. 
+C) Os princípios da anterioridade geral e nonagesimal aplicam-se aos impostos sobre a propriedade territorial 
+urbana e sobre a propriedade de veículos automotores em toda e qualquer situação, sem exceção. 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+D) A lei que majora o Imposto sobre Produtos Industrializados submete-se aos princípios da anterioridade 
+geral e nonagesimal. 
+E) Uma lei que majora o Imposto de Renda, publicada em dezembro do ano de 2023, aplica-se aos fatos 
+geradores ocorridos a partir de 01 de janeiro de 2024, uma vez que a ele se aplica apenas a anterioridade geral 
+e não a nonagesimal. 
+GABARITO: E. 
+ 
+II - Nova exceção à anterioridade tributária mínima (IBS/CBS) 
+Art. 130, § 1º, ADCT.  As alíquotas de referência serão fixadas no ano anterior ao de sua vigência, não se 
+aplicando o disposto no art. 150, III, "c", da Constituição Federal, com base em cálculo realizado pelo Tribunal 
+de Contas da União. 
+ 
+✓ Essa segunda exceção contempla dois novos tributos exigidos a partir da reforma tributária, com 
+regulamentação específica por meio da LC 214/2025. 
+✓ Essa alíquota de referência não precisará cumprir a anterioridade mínima de 90 dias. 
+ 
+* Contagem das anterioridades, tratando-se da edição de Medida Provisória, apenas a partir de sua 
+conversão em lei: 
+Tratando-se de MP sobre imposto, apenas haverá a exigência se todos os princípios constitucionais tributários  
+(inclusive a anterioridade) estiverem cumpridos. Essa verificação ocorre a partir conversão em lei da MP. 
+ 
+RESUMO: 
+Em decorrência do princípio constitucional tributário da anterioridade anual (CF/1988, art. 62, § 2º c/c o art. 
+150, III, “b”), a cobrança de aumento da alíquota geral de ICMS de operações internas estadual, quando 
+decorrer da edição de uma medida provisória, somente produzirá efeitos no exercício financeiro seguinte 
+ao que ocorrer a conversão em lei. Os estados-membros podem editar medidas provisórias desde que essa 
+espécie legislativa esteja prevista na Constituição estadual e seja observado o conjunto básico das regras do 
+processo legislativo da Constituição Federal de 1988.  Conforme jurisprudência desta Corte, a estabilização 
+do ato normativo somente ocorre com a conversão da medida provisória em lei, de modo que cumulativas 
+as garantias da anterioridade de exercício e nonagesimal. Nesse contexto, no caso de um tributo sujeito 
+duplamente à noventena e à anterioridade de exercício, a lei que institui ou majora a imposição somente será 
+eficaz após decorridos noventa dias da data de sua divulgação em meio oficial e no exercício financeiro 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+seguinte à sua publicação.  Na espécie, a lei de conversão da medida provisória foi promulgada apenas em 
+2023, de modo que a majoração da alíquota de ICMS só poderia produzir efeitos a partir do exercício financeiro 
+seguinte. Com base nesse entendimento, o Plenário, por unanimidade, converteu a apreciação cautelar em 
+julgamento definitivo de mérito e julgou procedente a ação para conferir interpretação conforme a 
+Constituição ao art. 2º da Lei 4.141/2023 do Estado do Tocantins (4) e impedir a incidência da alíquota geral 
+do ICMS sobre operações internas no patamar majorado de 20% antes de 1º/1/2024. 
+(STF, ADI 7.375/TO, relator Ministro André Mendonça, julgamento virtual finalizado em 29.9.2023). 
+ 
+(iv) Postergação do direito do contribuinte do ICMS de usufruir de novas hipóteses de creditamento: 
+Desnecessidade de incidência da anterioridade (*)  
+ 
+O STF entende que, por não gerar aumento de tributo, o creditamento de ICMS não precisa observar o 
+princípio da anterioridade tributária nonagesimal. 
+ 
+JURISPRUDÊNCIA - STF 
+Tema 382 – Em 18/11/2019, foi publicado o acórdão no RE nº 603.917, tendo nossa Suprema Corte firmado a 
+seguinte tese: 
+"A postergação do direito do contribuinte do ICMS de usufruir de novas hipóteses de creditamento, por não 
+representar aumento do tributo, não se sujeita à anterioridade nonagesimal prevista no art. 150, III, 'c', da 
+Constituição". 
+ 
+ 
+ No caso, infere-se da ementa do julgado do STF: “1. A Lei Complementar 122, publicada em 13.12.2006 
+postergou de 1º.1.2007 para 1º.1.2011 o início do direito do contribuinte do ICMS de se creditar do imposto 
+incidente sobre aquisição de mercadorias destinadas ao uso e consumo do estabelecimento e, de forma mais 
+ampla, energia elétrica e serviços de comunicação. 2. A postergação de hipótese de redução de imposto não 
+se equipara a aumento do tributo, pelo que não atrai a incidência da anterioridade nonagesimal prevista no 
+art. 150, III, “c”, da Carta Política. Precedentes do STF: RE 584.100 Repercussão Geral, Rel. Ministra Ellen 
+Gracie, Tribunal Pleno, julgado em 25.11.2009; ADI 2.673, Rel. Ministra Ellen Gracie, Tribunal Pleno, julgado 
+em 03.10.2002; AI 783.509 AgR, Rel. Ministro Ricardo Lewandowski, Primeira Turma, julgado em 19.10.2010; 
+AI 780.210 AgR, Rel. Ministra Cármen Lúcia, Primeira Turma, julgado em 14.6.2011, DJe de 29.7.2011. 3. 
+Recurso extraordinário não provido”.✍ 
+ 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+Vedação ao Tributo Confiscatório 
+ 
+PRINCÍPIO DA VEDAÇÃO AO TRIBUTO CONFISCATÓRIO (OU RAZOABILIDADE DA CARGA TRIBUTÁRIA) 
+(i) Previsão: art. 150, IV, CF; 
+- Proteção aos direitos de propriedade, livre iniciativa e livre exercício profissional. 
+ 
+CF, art. 150. “Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, 
+ao Distrito Federal e aos Municípios: 
+(...) 
+IV - utilizar tributo com efeito de confisco.” 
+ 
+(ii) Abrangência de tributo e multa fiscal (STF, ADI 551; AI 482.281) (*); 
+Embora o art. 150, IV, da CF não mencione expressamente a multa tributária, o STF entende que ela não pode 
+ser utilizada com efeito confiscatório. 
+ 
+ADCT da Constituição do Estado/RJ: 
+ “multa de duas (2) vezes o valor de um tributo, por mero retardamento de sua satisfação, ou de cinco (5) 
+vezes, em caso de sonegação, certamente sei que é confiscatório e desproporcional”. 
+ 
+“Fixação de valores mínimos para multas pelo não recolhimento e sonegação de tributos estaduais. Violação 
+ao inciso IV do art. 150 da Carta da República. A desproporção entre o desrespeito à norma tributária e sua 
+consequência jurídica, a multa, evidencia o caráter confiscatório desta, atentando contra o patrimônio do 
+contribuinte, em contrariedade ao mencionado dispositivo do texto Constitucional Federal” (STF, Tribunal 
+Pleno, ADI 551/RJ, Rel. Min. Ilmar Galvão, j. 24.10.2002, DJ 14.02.2003, p. 58). 
+ 
+- Limites numerais para as multas (punitiva e moratória): 
+ 
+* Tema 863 (RE 736090) - Tese: "Até que seja editada lei complementar federal sobre a matéria, a multa 
+tributária qualificada em razão de sonegação, fraude ou conluio limita-se a 100% (cem por cento) do débito 
+tributário, podendo ser de até 150% (cento e cinquenta por cento) do débito tributário caso se verifique a 
+reincidência definida no art. 44, § 1º-A, da Lei nº 9.430/96, incluído pela Lei nº 14.689/23, observando-se, 
+ainda, o disposto no § 1º-C do citado artigo".  
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+ISS: operações de industrialização por encomenda e limite para a fixação da multa fiscal moratória - RE 
+882.461/MG (Tema 816 RG)  
+ 
+TESES FIXADAS: 
+“1. É inconstitucional a incidência do ISS a que se refere o subitem 14.05 da Lista anexa à LC nº 116/03 se o 
+objeto é destinado à industrialização ou à comercialização;  
+2. As multas moratórias instituídas pela União, Estados, Distrito Federal e municípios devem observar o teto 
+de 20% do débito tributário.” 
+(STF, RE 882.461/MG, relator Ministro Dias Toffoli, julgamento finalizado em 26.02.2025) 
+ 
+(iii) Aferição pela carga tributária total (STF, ADI 2.010 – múltiplas incidências tributárias) 
+✓ A multa moratória de até 20% é constitucional. 
+✓ Para o tributo, não há estabelecimento prévio de valores. 
+ 
+Por não existir a fixação de uma porcentagem que determine o tributo como confiscatório ou não, o STF 
+entende que deve ser analisada a carga tributária total (as múltiplas incidências tributárias). 
+ 
+O confisco é a perda da propriedade sem a correspondente indenização e, como regra, é proibido pela 
+Constituição. 
+ 
+- Confiscos constitucionais possíveis (exceções): art. 5º, XLVI, b1 (perdimento de bens); art. 243, p.ú., CF2 
+(exploração no bem de plantas psicotrópicas e de trabalho escravo).  
+Atenção: A Constituição Federal autoriza o confisco apenas nessas duas situações. 
+ 
+- Análise, enfim, do efeito confiscatório do tributo, ou não, em cada caso concreto à míngua de um numeral 
+que o configure como tal(*); 
+ 
+1 CF, Art. 5º, XLVI. “a lei regulará a individualização da pena e adotará, entre outras, as seguintes: (...) b) perda de bens;” 
+2 CF, Art. 243. Parágrafo único. “Todo e qualquer bem de valor econômico apreendido em decorrência do tráfico ilícito 
+de entorpecentes e drogas afins e da exploração de trabalho escravo será confiscado e reverterá a fundo especial com 
+destinação específica, na forma da lei.” 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+Imposto de Importação (II). Aumento de alíquota de 4% para 14%. Deficiência do quadro probatório. (...) A 
+caracterização do efeito confiscatório pressupõe a análise de dados concretos e de peculiaridades de cada 
+operação ou situação, tomando-se em conta custos, carga tributária global, margens de lucro e condições 
+pontuais do mercado e de conjuntura social e econômica (...). O isolado aumento da alíquota do tributo é 
+insuficiente para comprovar a absorção total ou demasiada do produto econômico da atividade privada, de 
+modo a torná-la inviável ou excessivamente onerosa. [RE 448.432 AgR, rel. min. Joaquim Barbosa, j. 20-4-
+2010, 2ª T, DJE de 28-5-2010.] 
+ 
+✓ Exemplo: não é possível afirmar que existe efeito confiscatório no aumento da alíquota de 
+determinado tributo de 4% para 14%, por ser necessária a análise da carga tributária total. 
+ 
+Bloco 3 
+ 
+✓ O professor menciona um caso em que o STF reconheceu a natureza confiscatória de aumento 
+realizado por lei na alíquota de contribuição previdenciária de servidores públicos, de 11% para 25%, 
+analisando a carga tributária total:  majoração de mais que o dobro, somada à análise de que os 
+funcionários já pagavam 27,5% a título de imposto de renda, de forma que mais da metade da 
+remuneração era devolvida ao Fisco. 
+ 
+CONTRIBUIÇÃO PREVIDENCIÁRIA 
+A majoração da alíquota para o custeio do Regime Próprio de Previdência Social de servidores públicos 
+estaduais de 10% para 13,50% e, posteriormente, para 14%, revela-se razoável e proporcional, de modo que 
+não produz efeito confiscatório nem atenta contra o princípio da irredutibilidade remuneratória. 
+STF. Plenário. ADI 2.521/PE, Rel. Min. Nunes Marques, julgado em 22/09/2023 (Informativo 1109). 
+ 
+A majoração escalonada de 11% para 14% da alíquota de contribuição previdenciária de servidores públicos 
+estaduais ativos, inativos e pensionistas, e de militares, destinada a custear o Regime Próprio de Previdência 
+Social, revela-se razoável e proporcional, de modo que não ofende o princípio tributário da vedação ao 
+confisco. 
+STF. Plenário. ADI 5.944/CE, Rel. Min. André Mendonça, julgado em 22/09/2023 (Informativo 1109) 
+ 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+(iv) vedação a sanções políticas no caso de inadimplemento tributário: Súmulas 70, 323, 547, STF – (proibição 
+de medidas de coerção indireta ao contribuinte para satisfazer débitos com a Fazenda Pública).  
+ 
+O professor destaca a proibição às sanções políticas no tocante ao inadimplente tributário. Isso significa que 
+um contribuinte em débito com a Fazenda Pública não pode sofrer coerções indiretas para haver o pagamento 
+de tributos. 
+ 
+Exemplos: três súmulas antigas, que trazem condutas proibidas (sanções políticas inadmitidas).  
+Súmula 70, STF: “É inadmissível a interdição de estabelecimento como meio coercitivo para cobrança de 
+tributo” 
+ 
+Súmula 323, STF: “É inadmissível a apreensão de mercadorias como meio coercitivo para pagamento de 
+tributos” 
+ 
+Súmula 547, STF: “Não é lícito à autoridade proibir que o contribuinte em débito adquira estampilhas, 
+despache mercadorias nas alfândegas e exerça suas atividades profissionais.” 
+ 
+Exigência de garantia para impressão de nota fiscal: inconstitucionalidade 
+A exigência, pela Fazenda Pública, de prestação de fiança, garantia real ou fidejussória para a impressão de 
+notas fiscais de contribuintes em débito com o Fisco viola as garantias do livre exercício do trabalho, ofício ou 
+profissão (CF, art. 5º, XIII), da atividade econômica (CF, art. 170, parágrafo único) e do devido processo legal 
+(CF, art. 5º, LIV). (...) Discutia-se eventual configuração de sanção política em decorrência do condicionamento 
+de expedição de notas fiscais mediante a oferta de garantias pelo contribuinte inadimplente com o fisco. (...) 
+Sublinhou que esse tipo de medida, denominada pelo Direito Tributário, sanção política, desafiaria as 
+liberdades fundamentais consagradas na Constituição, ao afastar a ação de execução fiscal, meio legítimo 
+estabelecido pela ordem jurídica de cobrança de tributos pelo Estado. (...) O Tribunal, ademais, ressaltou o 
+teor dos Enunciados 70, 323 e 547 (STF, RE 565048/RS, rel. Min. Marco Aurélio. 29.5.2014 – Informativo nº 
+748). 
+ 
+✓ O credor (Fisco) deve seguir o devido processo legal, ou seja, deve ajuizar ação de execução fiscal. 
+ 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+O professor ressalta que outra questão que chegou ao STF, derivada desse tema, refere-se ao protesto de CDA 
+(certidão de dívida ativa). 
+No final de 2012, a Lei de Protestos (Lei 9492/97) ganhou um parágrafo único no seu art. 1º, o qual possibilita 
+o protesto de qualquer tipo de CDA. Essa lei foi objeto de uma ADI que arguiu a inconstitucionalidade do 
+protesto de CDA, pois ele equivaleria a uma sanção política e, portanto, seria vedado pelo ordenamento 
+jurídico. Ao julgar essa ADI, o STF descartou a tese de inconstitucionalidade, pois não se trata de medida 
+desproporcional. 
+ 
+“Art. 1º Protesto é o ato formal e solene pelo qual se prova a inadimplência e o descumprimento de obrigação 
+originada em títulos e outros documentos de dívida. 
+Parágrafo único.  Incluem-se entre os títulos sujeitos a protesto as certidões de dívida ativa da União, dos 
+Estados, do Distrito Federal, dos Municípios e das respectivas autarquias e fundações públicas. (Incluído pela 
+Lei nº 12.767, de 2012)” 
+ 
+STF, ADI 5135: “O protesto das certidões de dívida ativa constitui mecanismo constitucional e legítimo por 
+não restringir de forma desproporcional quaisquer direitos fundamentais garantidos aos contribuintes e, 
+assim, não constituir sanção política” 
+ 
+Questão: Para o protesto de CDA estadual, distrital e municipal, torna-se obrigatória a existência de lei do 
+respectivo ente federativo autorizando tais protestos? 
+Não. O STJ decidiu que a simples previsão constante no art. 1º, § único, da Lei de Protestos, já é, por si só, 
+suficiente para o protesto de CDA. 
+ 
+“CIVIL E TRIBUTÁRIO. PROTESTO DE CDA. LEI N. 9.492/1997. NORMA NACIONAL. PLENA EFICÁCIA. ADOÇÃO 
+PELA FAZENDA MUNICIPAL. POSSIBILIDADE. LEI LOCAL AUTORIZATIVA. DESNECESSIDADE. 
+1. "A Fazenda Pública possui interesse e pode efetivar o protesto da CDA, documento de dívida, na forma do 
+art. 1º, parágrafo único, da Lei 9.492/1997, com a redação dada pela Lei 12.767/2012" (Tese firmada no Tema 
+n. 777 do STJ). 
+2. A Lei n. 9.492/1997, por tratar de matéria afeta ao direito civil e comercial, é de competência legislativa 
+privativa da União (art. 
+22, I, da CF/1988), sendo, portanto, de caráter nacional, dispensando autorização legislativa local para a sua 
+imediata aplicação pela Fazenda Pública estadual ou municipal. 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+3. Hipótese em que basta à Fazenda Pública credora atender ao procedimento previsto na própria Lei n. 
+9.492/1997 para obter o protesto de seu título de crédito (CDA), não havendo necessidade de lei específica 
+do ente tributante que preveja a adoção dessa medida, visto que a citada lei federal (nacional) já é dotada de 
+plena eficácia. 
+4. O Poder Legislativo de cada ente federativo pode deliberar por restringir a atuação da sua Administração, 
+estabelecendo, por exemplo, condições mínimas de valor e de tempo, para que a CDA seja levada a protesto, 
+sendo certo que, na ausência dessas restrições legais ao protesto, não há óbice para que a Fazenda Pública 
+cobre seu crédito por essa via extrajudicial, que, a toda evidência, é menos grave e onerosa em comparação 
+com o ajuizamento de execução fiscal. 
+5. Recurso especial provido.” (REsp n. 1.895.557/SP, relator Ministro Gurgel de Faria, Primeira Turma, julgado 
+em 22/6/2021, DJe de 10/8/2021.) 
+ 
+- Desde a Lei nº 9.492/97 já era possível o protesto de CDA 
+A Lei nº 12.767/2012 veio apenas reforçar a possibilidade de protesto de CDA, sendo que isso já era permitido 
+desde a entrada em vigor da Lei nº 9.492/97 que mencionou expressamente  a possibilidade de protesto de 
+“outros documentos de dívida”. Assim, a Lei nº 12.767/2012 foi uma norma meramente interpretativa. 
+(STJ, 1ª Seção. EREsp 1.109.579-PR, Rel. Min. Mauro Campbell Marques, julgado em 27/10/2021; Informativo 
+716). 
+ 
+Também houve um julgamento recente no STJ que versou sobre a possibilidade (ou não) de haver protesto 
+de CDA mesmo antes da alteração legislativa de 2012 (art. 1º, §par. Único – Lei de Protestos). 
+✓ O STJ considerou que, mesmo antes da alteração legislativa, era possível haver o protesto de CDA. 
+ 
+- Protesto de CDA para que a execução fiscal de pequeno valor não seja extinta 
+ 
+Tema nº 1184 – Execução - Pequeno - Valor - Extinção – RE 1.355.208 
+Tese firmada:  
+1. É legítima a extinção de execução fiscal de baixo valor pela ausência de interesse de agir tendo em vista o 
+princípio constitucional da eficiência administrativa, respeitada a competência constitucional de cada ente 
+federado.  
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+2. O ajuizamento da execução fiscal dependerá da prévia adoção das seguintes providências: a) tentativa de 
+conciliação ou adoção de solução administrativa; e b) protesto do título, salvo por motivo de eficiência 
+administrativa, comprovando-se a inadequação da medida.  
+3. O trâmite de ações de execução fiscal não impede os entes federados de pedirem a suspensão do processo 
+para a adoção das medidas previstas no item 2, devendo nesse caso, o juiz ser comunicado do prazo para as 
+providências cabíveis. 
+ 
+- Protesto de CDA como causa de interrupção da prescrição do crédito tributário (LC 208/2024): 
+ 
+Art. 174, parágrafo único, CTN. A prescrição se interrompe: 
+I - pelo despacho do juiz que ordenar a citação em execução fiscal;  
+II - pelo protesto judicial ou extrajudicial (LC nº 208/2024); 
+III - por qualquer ato judicial que constitua em mora o devedor; 
+IV - por qualquer ato inequívoco ainda que extrajudicial, que importe em reconhecimento do débito pelo 
+devedor. 
+ 
+✓ Desde julho/2024, o protesto extrajudicial de CDA passou a ser mais causa de interrupção da 
+prescrição do crédito tributário. 
+ 
+- Inadimplência em conselho profissional e impossibilidade de suspensão de afiliados de conselhos de classe 
+por falta de pagamento de anuidade: 
+Os arts. 34, XXIII e 37, §2º do EAOAB foram questionados junto ao STF porque representariam uma sanção 
+política e, diante disso, foram declarados inconstitucionais pela Corte. Assim sendo, a OAB não pode 
+suspender o exercício profissional do advogado inadimplente, mas terá que ajuizar a respectiva ação de 
+execução para receber o crédito existente. 
+ 
+No RE 647.885 (Órgão julgador: Tribunal Pleno, Relator(a): Min. EDSON FACHIN, Julgamento: 27/04/2020, 
+Publicação: 19/05/2020), foi declarada a inconstitucionalidade dos artigos 34, inciso XXIII, e 37, parágrafo 2º, 
+Estatuto da Advocacia (Lei 8.906/1994), que previam a sanção, e fixada a seguinte tese para fins de 
+repercussão geral (Tema 732):  
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+"É inconstitucional a suspensão realizada por conselho de fiscalização profissional do exercício laboral de 
+seus inscritos por inadimplência de anuidades, pois a medida consiste em sanção política em matéria 
+tributária".  
+ 
+Bloco 4 
+ 
+Conselhos de fiscalização profissional: interdito do exercício profissional ante a inadimplência de pagamento 
+de anuidade - ADI 7.423/DF 
+São inconstitucionais — por instituírem sanção política como meio coercitivo indireto para pagamento de 
+tributo — normas de conselho profissional que exigem a quitação de anuidades para a obtenção, a suspensão 
+e a reativação de inscrição, inscrição secundária, bem como a renovação e a segunda via da carteira 
+profissional. 
+Conforme jurisprudência desta Corte, a anuidade devida aos conselhos profissionais são tributos da espécie 
+contribuições de interesse das categorias profissionais (CF/1988, art. 149). 
+Nesse contexto, o Tribunal tem afastado a adoção de sanções políticas como meios indiretos de coerção para 
+a cobrança de tributos, inclusive com edição de súmulas  
+Ao exigir que os profissionais da categoria comprovem a quitação das anuidades para requererem a 
+inscrição e a carteira profissional, a norma impugnada impede o exercício regular da enfermagem e de suas 
+atividades auxiliares, em ofensa direta a diversos dispositivos constitucionais. 
+Com base nesses entendimentos, o Plenário, por unanimidade, converteu a apreciação da medida cautelar 
+em julgamento definitivo de mérito e julgou procedente a ação para declarar a inconstitucionalidade dos arts. 
+16, II; 32, § 2º; 46, II e IV; e 48, § 6º, todos do Anexo da Resolução nº 560/2017 do Conselho Federal de 
+Enfermagem. 
+(STF, ADI 7.423/DF, relatora Ministra Cármen Lúcia, julgamento virtual finalizado em 18.12.2023). 
+ 
+✓ Todos os conselhos de fiscalização profissional, com exceção da OAB, ficam obrigados a prestar contas 
+para o TCU. 
+✓ A anuidade tem a natureza de verba pública. 
+ 
+(2023/FUNDEP (Gestão de Concursos)/MPE-MG/Promotor de Justiça Substituto) Tem-se reconhecido de 
+forma consolidada e perene – desde o leading case firmado no julgamento da ADI 939 (j. 15/12/93), no STF – 
+que os princípios constitucionais-tributários, sendo normas jurídicas de alta densidade axiológica, que visam 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+tutelar valores relevantes para o Estado de Direito, são qualificados como direitos fundamentais ou garantias 
+individuais. Em razão de tal dimensão, alçados, inclusive, ao status de cláusulas pétreas, os princípios 
+tributários servem como essencial salvaguarda para o contribuinte, ao mesmo tempo em que se revelam ao 
+Poder Público como limitações ao poder de tributar. Neste sentido, assinale a alternativa INCORRETA: 
+A) Norma legal que altera o prazo de recolhimento de obrigação tributária não se sujeita ao princípio da 
+anterioridade. 
+B) É inconstitucional a majoração da base de cálculo do IPTU sem edição de lei em sentido formal, vedada a 
+atualização, por ato do Executivo, em percentual superior aos índices oficiais de correção monetária, mediante 
+a publicação das chamadas ‘Plantas de Valores’. 
+C) As custas e os emolumentos judiciais ou extrajudiciais têm caráter tributário de taxa. Logo, para sua 
+instituição e cobrança, devem observar-se as limitações constitucionais ao poder de tributar, entre elas, o 
+princípio da legalidade bem como o princípio da anterioridade anual e nonagesimal. 
+D) O princípio da proibição do confisco em matéria tributária não se coaduna com o controle de 
+constitucionalidade exercido pelo Supremo Tribunal Federal no que concerne às multas fiscais. 
+GABARITO: D 
+ 
+PRINCÍPIO DA LIBERDADE DO TRÁFEGO DE PESSOAS OU BENS  
+Também chamado de princípio da imunidade de tráfego. 
+ 
+(i) Previsão: art. 150, V, CF*. 
+ 
+Há dois objetivos principais: 
+- Garantia do direito fundamental inscrito no art. 5º, XV, CF – Proteção da liberdade de locomoção. 
+- Proteção também no que tange à autonomia federativa. 
+ 
+Art. 150, CF: “Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, 
+ao Distrito Federal e aos Municípios: 
+(...) V - estabelecer limitações ao tráfego de pessoas ou bens, por meio de tributos interestaduais ou 
+intermunicipais, ressalvada a cobrança de pedágio pela utilização de vias conservadas pelo Poder Público;” 
+ 
+✓ A parte final do dispositivo traz uma exceção à liberdade de tráfego de pessoas e bens: pedágios. 
+✓ Uma segunda exceção se refere ao disposto no art. 155, II da CF. 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+Em suma: Exceções à referida liberdade de tráfego sem tributação:  
+(i) ICMS interestadual; 
+(ii) pedágio. 
+ 
+Atenção: de acordo com o STF, o pedágio não tem natureza tributária; trata-se de tarifa ou preço público. 
+Assim sendo, são inaplicáveis os princípios constitucionais tributários ao pedágio, pois ele não é tributo. Desse 
+modo, exemplificativamente, um decreto pode estabelecer o valor do pedágio. 
+ 
+- 
+STF, ADI 800, j. em 11/06/2014: tarifa, não se submetendo ao regime jurídico tributário – posição 
+contemporânea; 
+- 
+Concessionárias: incidência do regime tarifário e não tributário (art. 175, p.ú., III, CF: tarifa); art. 26, § 
+2º, Lei nº 10.233/01 (ANTT). 
+ 
+TRIBUTÁRIO E CONSTITUCIONAL. PEDÁGIO. NATUREZA JURÍDICA DE PREÇO PÚBLICO. DECRETO 34.417/92, 
+DO ESTADO DO RIO GRANDE DO SUL. CONSTITUCIONALIDADE. 1. O pedágio cobrado pela efetiva utilização 
+de rodovias conservadas pelo Poder Público, cuja cobrança está autorizada pelo inciso V, parte final, do art. 
+150 da Constituição de 1988, não tem natureza jurídica de taxa, mas sim de preço público, não estando a 
+sua instituição, consequentemente, sujeita ao princípio da legalidade estrita. 2. Ação direta de 
+inconstitucionalidade julgada improcedente. (STF, ADI 800, Relator(a):  Min. TEORI ZAVASCKI, Tribunal Pleno, 
+julgado em 11/06/2014, ACÓRDÃO ELETRÔNICO DJe-125 DIVULG 27-06-2014 PUBLIC 01-07-2014). 
+ 
+PRINCÍPIO DA UNIFORMIDADE GEOGRÁFICA DA TRIBUTAÇÃO 
+ 
+(i) Previsão: art. 151, I, CF 
+O art. 151 da CF traz limitações específicas ao poder de tributar, pois elas somente se voltam à União. 
+ 
+Art. 151, CF. É vedado à União: 
+I - instituir tributo que não seja uniforme em todo o território nacional ou que implique distinção ou 
+preferência em relação a Estado, ao Distrito Federal ou a Município, em detrimento de outro, admitida a 
+concessão de incentivos fiscais destinados a promover o equilíbrio do desenvolvimento socioeconômico entre 
+as diferentes regiões do País; 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+✓ Este princípio garante a cláusula pétrea da forma federativa de Estado (art. 60, §4º, I). 
+ 
+(ii) Parte final do dispositivo: finalidade extrafiscal na diferenciação e cumprimento do princípio inscrito no 
+art. 3º, CF (redução das desigualdades sociais e regionais) 
+✓ O art. 150, I da CF tem íntima relação com o disposto no art. 3º da CF3 (objetivos fundamentais da 
+República). 
+ 
+(iii) Exemplo da concretização da parte final do dispositivo em questão - arts. 40, 92 e 92-A, todos do ADCT 
+(Zona Franca de Manaus). 
+  
+Art. 40, ADCT. É mantida a Zona Franca de Manaus, com suas características de área livre de comércio, de 
+exportação e importação, e de incentivos fiscais, pelo prazo de vinte e cinco anos, a partir da promulgação da 
+Constituição. 
+Art. 92, ADCT. São acrescidos dez anos ao prazo fixado no art. 40 deste Ato das Disposições Constitucionais 
+Transitórias (EC 42/03). 
+Art. 92-A, ADCT. São acrescidos 50 (cinquenta) anos ao prazo fixado pelo art. 92 deste Ato das Disposições 
+Constitucionais Transitórias (EC 83/14).   
+ 
+✓ Esses incentivos fiscais têm por finalidade o cumprimento do desenvolvimento socioeconômico da 
+Zona Franca de Manaus. 
+ 
+- Tributação regional com alíquotas diferenciadas (benefícios fiscais só a certos contribuintes): 
+✓ O professor traz um exemplo jurisprudencial envolvendo incentivos fiscais para produtores que se 
+encontravam em determinadas regiões do país (Norte e Nordeste). Neste caso, o STF também 
+ 
+3 CF, art. 3º: “Constituem objetivos fundamentais da República Federativa do Brasil: 
+I - construir uma sociedade livre, justa e solidária; 
+II - garantir o desenvolvimento nacional; 
+III - erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais; 
+IV - promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de 
+discriminação.” 
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+considerou que não houve violação ao princípio da uniformidade geográfica, pois tal incentivo  busca 
+fomentar o desenvolvimento socioeconômico dessas regiões. 
+ 
+STF: O Decreto 420/1992 estabeleceu alíquotas diferenciadas – incentivo fiscal – visando dar concreção ao 
+preceito veiculado pelo art. 3º da Constituição, ao objetivo da redução das desigualdades regionais e de 
+desenvolvimento nacional. Autoriza-o o art. 151, I da Constituição. (...) A concessão do benefício da isenção 
+fiscal é ato discricionário, fundado em juízo de conveniência e oportunidade do Poder Público, cujo controle 
+é vedado ao Judiciário [AI 630.997 AgR, rel. min. Eros Grau, j. 24-4-2007, 2ª T, DJ de 18-5-2007.] 
+ 
+PRINCÍPIO DA ISONOMIA DOS TÍTULOS DA DÍVIDA PÚBLICA DOS ENTES FEDERADOS E DA TRIBUTAÇÃO DOS 
+RENDIMENTOS DE SEUS SERVIDORES  
+ 
+(i) Previsão: art. 151, II, CF*; 
+Art. 151, CF. É vedado à União: 
+(...) II - tributar a renda das obrigações da dívida pública dos Estados, do Distrito Federal e dos Municípios, 
+bem como a remuneração e os proventos dos respectivos agentes públicos, em níveis superiores aos que fixar 
+para suas obrigações e para seus agentes; 
+ 
+✓ Trata-se de derivação do princípio da isonomia e do princípio federativo. 
+✓ A União deve tributar de maneira igual os títulos da dívida pública, de forma a não haver embaraço 
+ao pacto federativo. 
+ 
+(ii) Sinônimo de princípio da “carga tributária idêntica” ou da “limitabilidade da tributação” 
+Exemplificativamente, o imposto de renda não pode ser menor para um servidor público federal (em 
+detrimento aos servidores estaduais e distritais). 
+ 
+(iii) Incidente, como regra, ao imposto de renda, que seria empregue para concorrência desleal. 
+A tributação deve ser isonômica, seja em relação aos títulos da dívida pública (federais, estaduais e 
+municipais), seja em relação à remuneração e aos proventos dos agentes públicos de todos os entes 
+federativos. 
+ 
+Bloco 5 
+
+ 
+ 
+20 
+www.g7juridico.com.br 
+PRINCÍPIO DA VEDAÇÃO DE ISENÇÕES HETERÔNOMAS OU HETEROTÓPICAS 
+ 
+(i) previsão: art. 151, III, CF* 
+ 
+Art. 151, CF. É vedado à União: 
+(...) III - instituir isenções de tributos da competência dos Estados, do Distrito Federal ou dos Municípios. 
+ 
+✓ As isenções tributárias devem ser autonômicas, ou seja, quem tem competência para criar o tributo 
+tem competência para isentá-lo. 
+✓ Por esse princípio, a União está proibida de conceder isenção de tributos que não sejam de sua 
+competência. 
+✓ Esse princípio tem íntima relação com a forma federativa de Estado, a qual é cláusula pétrea expressa. 
+ 
+(ii) Tratados internacionais (STF, ADI 1600) - cabível a isenção de tributo de qualquer ente federado, 
+tratando-se a União de pessoa jurídica na ordem internacional. 
+- Não se trata de exceção ao princípio da vedação das isenções heterônomas (STF); 
+- A norma do art. 151, III, da CF só incide na relação interna entre os entes federados. 
+✓ Quando a União celebra um tratado internacional, ela representa a República Federativa do Brasil e 
+representa todos os entes federados. 
+ 
+“OPERAÇÕES DE TRÁFEGO AÉREO INTERNACIONAL. TRANSPORTE AÉREO INTERNACIONAL DE CARGAS. 
+TRIBUTAÇÃO DAS EMPRESAS NACIONAIS. QUANTO ÀS EMPRESAS ESTRANGEIRAS, VALEM OS ACORDOS 
+INTERNACIONAIS - RECIPROCIDADE. VIAGENS NACIONAL OU INTERNACIONAL - DIFERENÇA DE TRATAMENTO. 
+(...) ÂMBITO DE APLICAÇÃO DO ART. 151, CF É O DAS RELAÇÕES DAS ENTIDADES FEDERADAS ENTRE SI. NÃO 
+TEM POR OBJETO A UNIÃO QUANDO ESTA SE APRESENTA NA ORDEM EXTERNA. NÃO INCIDÊNCIA SOBRE A 
+PRESTAÇÃO DE SERVIÇOS DE TRANSPORTE AÉREO, DE PASSAGEIROS - INTERMUNICIPAL, INTERESTADUAL E 
+INTERNACIONAL. INCONSTITUCIONALIDADE DA EXIGÊNCIA DO ICMS NA PRESTAÇÃO DE SERVIÇOS DE 
+TRANSPORTE AÉREO INTERNACIONAL DE CARGAS PELAS EMPRESAS AÉREAS NACIONAIS, ENQUANTO 
+PERSISTIREM OS CONVÊNIOS DE ISENÇÃO DE EMPRESAS ESTRANGEIRAS. (STF, ADI 1600).” 
+ 
+“DIREITO TRIBUTÁRIO. RECEPÇÃO PELA CONSTITUIÇÃO DA REPÚBLICA DE 1988 DO ACORDO GERAL DE 
+TARIFAS E COMÉRCIO. ISENÇÃO DE TRIBUTO ESTADUAL PREVISTA EM TRATADO INTERNACIONAL FIRMADO 
+
+ 
+ 
+21 
+www.g7juridico.com.br 
+PELA REPÚBLICA FEDERATIVA DO BRASIL. ARTIGO 151, INCISO III, DA CONSTITUIÇÃO DA REPÚBLICA. ARTIGO 
+98 DO CÓDIGO TRIBUTÁRIO NACIONAL. NÃO CARACTERIZAÇÃO DE ISENÇÃO HETERÔNOMA. RECURSO 
+EXTRAORDINÁRIO CONHECIDO E PROVIDO. 1. A isenção de tributos estaduais prevista no Acordo Geral de 
+Tarifas e Comércio para as mercadorias importadas dos países signatários quando o similar nacional tiver o 
+mesmo benefício foi recepcionada pela Constituição da República de 1988. 2. O artigo 98 do Código Tributário 
+Nacional "possui caráter nacional, com eficácia para a União, os Estados e os Municípios" (voto do eminente 
+Ministro Ilmar Galvão). 3. No direito internacional apenas a República Federativa do Brasil tem competência 
+para firmar tratados (art. 52, § 2º, da Constituição da República), dela não dispondo a União, os Estados-
+membros ou os Municípios. O Presidente da República não subscreve tratados como Chefe de Governo, mas 
+como Chefe de Estado, o que descaracteriza a existência de uma isenção heterônoma, vedada pelo art. 151, 
+inc. III, da Constituição. 4. Recurso extraordinário conhecido e provido. (STF, RE 229.096).” 
+ 
+Em suma: Tratados internacionais podem conceder qualquer tipo de isenção tributária (tributos federais, 
+estaduais ou municipais). 
+ 
+PRINCÍPIO DA NÃO-DISCRIMINAÇÃO TRIBUTÁRIA 
+ 
+- Ou “Princípio da não-diferença tributária” 
+ 
+Esse princípio não abarca a União, mas apenas estados, municípios e DF. Trata-se de limitação específica. 
+ 
+(i) previsão: art. 152, CF*; 
+Art. 152, CF. É vedado aos Estados, ao Distrito Federal e aos Municípios estabelecer diferença tributária entre 
+bens e serviços, de qualquer natureza, em razão de sua procedência ou destino.  
+ 
+✓ Não pode haver diferenciação tributária por parte dos estados, DF e municípios, decorrente a 
+procedência, origem ou destino de qualquer tipo de bem ou serviço. 
+ 
+(ii) alíquotas diferenciadas do IPVA para carros importados? Inconstitucionalidade.  
+A respeito, “a Constituição Federal, artigos 150 e 152, proíbe os Estados de estabelecer alíquotas diferenciadas 
+do IPVA para carros importados” (STJ, ROMS nº 10.906/RJ, Rel. Min. GARCIA VIEIRA, DJ de 05/06/2000). 
+ 
+
+ 
+ 
+22 
+www.g7juridico.com.br 
+É inconstitucional norma estadual que concede benefício fiscal baseado na procedência do produto 
+É inconstitucional norma estadual que concede benefícios fiscais de ICMS em operações que envolvam produtos 
+originados em seu próprio território. Essa norma viola o art. 152 da CF/88, que proíbe a discriminação tributária entre 
+bens e serviços em razão de sua procedência ou destino.  
+(STF, Plenário, ADI 5.363/MG, Rel. Min. Luiz Fux, julgado em 12/9/2023 - Informativo nº 1107). 
+ 
+DIREITO CONSTITUCIONAL – LIMITAÇÕES AO PODER DE TRIBUTAR; ISONOMIA TRIBUTÁRIA; NEUTRALIDADE FISCAL; NÃO-
+DISCRIMINAÇÃO TRIBUTÁRIA EM RAZÃO DA PROCEDÊNCIA OU DESTINO ICMS: dispensa do regime de substituição 
+tributária e operações internas que envolvem água, laticínios e bebidas alcoólicas - ADI 7.476/RJ  
+RESUMO: 
+É inconstitucional — por violar os princípios da não-discriminação tributária entre bens e serviços em razão de sua 
+procedência ou destino (CF/1988, art. 152), da neutralidade fiscal (CF/1988, art. 146-A) e da isonomia tributária 
+(CF/1988, arts. 5º, caput e 150, II) — norma estadual que estabelece regime jurídico mais favorável de ICMS em 
+operações que envolvam mercadorias originadas em seu próprio território. 
+(ADI 7.476/RJ, relator Ministro Alexandre de Moraes, julgamento virtual finalizado em 14.02.2025) 
+ 
+✓ O princípio da neutralidade fiscal aparece no âmbito da LC 214/2025 (art. 2º). 
+✓ Este artigo proíbe a tributação com fins de distorção do mercado de consumo e da exploração de atividades 
+econômicas. 
+ 
+LC 214/25, Art. 2º: O IBS e a CBS são informados pelo princípio da neutralidade, segundo o qual esses tributos devem 
+evitar distorcer as decisões de consumo e de organização da atividade econômica, observadas as exceções previstas na 
+Constituição Federal e nesta Lei Complementar 
+ 
+O texto constitucional regula as limitações ao poder de tributar do Estado para evitar a desarmonia no equilíbrio 
+federativo, bem como para amparar as atividades econômicas e produtivas contra eventuais medidas protecionistas que 
+consistam na tentativa de preservação de mercados internos para os produtos locais. Nesse contexto, ele proíbe os entes 
+da Federação de instituir tratamento desigual entre contribuintes que se encontrem em situação equivalente e de 
+estabelecer diferenciação tributária entre bens e serviços de qualquer natureza em razão de procedência ou destino (1). 
+Conforme jurisprudência desta Corte (2), são inválidas as distinções tributárias baseadas no local em que se situa o 
+estabelecimento do contribuinte ou na origem geográfica das mercadorias produzidas — seja por meio de isenções, 
+incentivos ou benefícios fiscais, seja por meio de regimes diferenciados de tributação —, especialmente quando há 
+fixação de tratamento diferenciado sem valoração dos postulados da razoabilidade e da extrafiscalidade. 
+
+ 
+ 
+23 
+www.g7juridico.com.br 
+Na espécie, ao suspender a aplicação do regime de substituição tributária em operações de saída interna de 
+determinados produtos, quando estes forem produzidos por estabelecimentos locais, a norma estadual impugnada 
+privilegiou aqueles fabricados no Rio de Janeiro em relação aos produzidos em outros estados-membros. 
+Com base nesses entendimentos, o Plenário, por unanimidade, julgou procedente a ação para declarar a 
+inconstitucionalidade da expressão “localizados no Estado do Rio de Janeiro”, contida no art. 22, parágrafo único, I, da 
+Lei nº 2.657/1996 (3), considerando-se as alterações promovidas pela Lei nº 9.428/2021, ambas do Estado do Rio de 
+Janeiro. 
+(3) Lei nº 2.657/1996 do Estado do Rio de Janeiro: “Art. 22. Ficam sujeitas ao regime de substituição tributária as 
+operações com as mercadorias listadas no Anexo Único. Parágrafo único. No que se refere às mercadorias listadas nos 
+números 03, 39, 40 e 72 do anexo único desta lei: I – fica suspensa a aplicação do regime de substituição tributária nas 
+operações de saída interna de água mineral ou potável envasada, leite, laticínios e correlatos, vinhos, vinhos espumosos 
+nacionais, espumantes, filtrados doces, sangria, sidras, cavas, champagnes, proseccos, cachaça, aguardente e outras 
+bebidas destiladas ou fermentadas, quando produzidos por cachaçarias, alambiques ou por estabelecimentos industriais 
+localizados no Estado do Rio de Janeiro. [Nova redação dada pela Lei 9.428/2021]” 
+(ADI 7.476/RJ, relator Ministro Alexandre de Moraes, julgamento virtual finalizado em 14.02.2025) 
+ 
+(CESPE / CEBRASPE - 2022 / TJ-MA / Juiz de Direito) Em relação ao exercício do poder de tributar, a 
+Constituição Federal de 1988 veda 
+A) à União instituir isenções de taxas que sejam de competência dos municípios.  
+B) à União tributar a renda das obrigações da dívida pública dos estados e do Distrito Federal. 
+C) aos municípios estabelecer diferença tributária entre serviços de qualquer natureza em razão da capacidade 
+econômica dos contribuintes.   
+D) à União tributar a remuneração e os proventos dos agentes públicos municipais. 
+E) aos estados estabelecer diferença tributária entre bens de qualquer natureza em razão de seu valor. 
+GABARITO: A 
+ 
+IMUNIDADES TRIBUTÁRIAS  
+ 
+Ao lado dos princípios constitucionais tributários, as imunidades tributárias se revelam como forma de 
+exteriorização das limitações constitucionais ao poder de tributar. 
+ 
+LIMITAÇÕES CONSTITUCIONAIS AO PODER DE TRIBUTAR 
+ 
+
+ 
+ 
+24 
+www.g7juridico.com.br 
+(i) Formas de exteriorização das limitações constitucionais ao poder de tributar: princípios e imunidades; 
+ 
+(ii) Art. 146, II, CF: necessidade de lei complementar para regulá-las (*); 
+Quando a limitação constitucional ao poder de tributar exige regulamentação infraconstitucional, ela deve ser 
+realizada por meio de lei complementar federal. 
+ 
+CF, art. 146. “Cabe à lei complementar: 
+I - dispor sobre conflitos de competência, em matéria tributária, entre a União, os Estados, o Distrito Federal 
+e os Municípios; 
+II - regular as limitações constitucionais ao poder de tributar; 
+III - estabelecer normas gerais em matéria de legislação tributária, especialmente sobre (...). 
+ 
+Obs.: Ao olhar para o art. 150, VI, “C” da CF ou art. 195, §7º da CF, há imunidades tributárias que pressupõem 
+regulamentação fora da CF (que deve ocorrer por LC). 
+ 
+ 
+- Imunidades e lindes em lei complementar: os contornos relacionados à imunidade tributária devem ser 
+realizados por meio de lei complementar: 
+ 
+STF: (...) a reserva de lei complementar aplicada à regulamentação da imunidade tributária, prevista no art. 
+195, § 7º, da Constituição Federal (CF), limita-se à definição de contrapartidas a serem observadas para 
+garantir a finalidade beneficente dos serviços prestados pelas entidades de assistência social, o que não 
+impede seja o procedimento de habilitação dessas entidades positivado em lei ordinária.  (...) Portanto, não 
+se pode conceber que o regime jurídico das entidades beneficentes fique sujeito a flutuações legislativas 
+erráticas, não raramente influenciadas por pressões arrecadatórias de ocasião. É inadmissível que tema tão 
+sensível venha a ser regulado por medida provisória. (...) Aspectos meramente procedimentais referentes à 
+certificação, à fiscalização e ao controle administrativo continuam passíveis de definição em lei ordinária. A lei 
+complementar é forma somente exigível para a definição do modo beneficente de atuação das entidades de 
+assistência social contempladas pelo art. 195, § 7º, da CF, especialmente quanto às contrapartidas a serem 
+observadas por elas. 
+(STF, ADI 2028/DF, rel. orig. Min. Joaquim Barbosa, red. p/ o ac. Min. Rosa Weber, julgamento em 23.2 e 
+2.3.2017; ADI 2036/DF, rel. orig. Min. Joaquim Barbosa, red. p/ o ac. Min. Rosa Weber, julgamento em 23.2 e 
+
+ 
+ 
+25 
+www.g7juridico.com.br 
+2.3.2017; ADI 2621/DF, rel. orig. Min. Joaquim Barbosa, red. p/ o ac. Min. Rosa Weber, julgamento em 23.2 e 
+2.3.2017; ADI 2228/DF, rel. orig. Min. Joaquim Barbosa, red. p/ o ac. Min. Rosa Weber, julgamento em 23.2 e 
+2.3.2017). 
+ 
+- Regulamentação, por exemplo, da imunidade do art. 195, § 7º, da CF na Lei Complementar nº 187, de 16 
+de dezembro de 2021, haja vista a exigência do art. 146, inciso II, da CF. 
+ 
+IMUNIDADES TRIBUTÁRIAS  
+(i) Definição de Imunidade Tributária 
+- Hipótese de não incidência tributária constitucionalmente qualificada; 
+- Sempre na Constituição;  
+- Regra negativa de competência (“incompetência tributária”) – A não incidência tributária é hipótese de regra 
+negativa de competência. 
+- Motivação em valores fundamentais da CF (as imunidades tributárias levam em consideração: forma 
+federativa, liberdades religiosas, política, sindical, de expressão etc.). 
+ 
+(ii) Imunidades tributárias e institutos diversos – distinções: 
+≠ isenção (sempre na lei; dispensa legal do pagamento do tributo) – A isenção é causa de exclusão do crédito 
+tributário (art. 175, I do CTN). Trata-se de dispensa legal do pagamento do tributo. A imunidade, por sua vez, 
+sempre está na CF. 
+- Imunidade (localiza-se no plano da definição da competência, pois está na CF) e isenção (no exercício da 
+competência) 
+ 
+≠ não incidência (gênero; imunidade seria uma de suas espécies) 
+✓ A não incidência é gênero, que compreende a imunidade tributária. 
+ 
+≠ alíquota zero (benefício fiscal em que o tributo nasce, mas não é pago unicamente porque a alíquota é zero; 
+note-se que há incidência, mas o resultado do cálculo será zero). 
+✓ Na alíquota zero, há incidência. 

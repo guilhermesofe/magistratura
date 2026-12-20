@@ -1,0 +1,561 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO II 
+MARCELO NOVELINO 
+DIREITO CONSTITUCIONAL 
+AULA 4 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário: 
+5. Direito à propriedade 
+5.1. Âmbito de proteção  
+5.2. Restrições 
+Tema: Garantias individuais  
+Direitos x garantias 
+1. Garantias relacionadas à segurança jurídica 
+1.1. Princípio da legalidade 
+1.1.1. Princípio da reserva legal  
+1.2. Princípio da não retroatividade das leis 
+ 
+Bloco 01:  
+5. Direito à propriedade 
+5.1. Âmbito de proteção (bem constitucionalmente protegido) 
+Previsão constitucional: 
+CF, art. 5º, XXII – “é garantido o direito de propriedade”. 
+  
+A garantia do direito de propriedade não é absoluta, mas “prima facie” (provisória), pois, em determinadas 
+circunstâncias, ela poderá ser restringida. 
+  
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+STF – MS 25.284: “O direito de propriedade não se revela absoluto. Está relativizado pela Carta da República – 
+arts. 5º, XXII, XXIII e XXIV, e 184”. 
+  
+Questão: O direito de propriedade possui um regime jurídico de direito público ou de direito privado? 
+Os civilistas costumam dizer que o direito de propriedade possui um regime de direito privado. Entretanto, a visão 
+civilista não é a que prevalece no âmbito do Direito Constitucional. 
+ 
+Segundo José Afonso da Silva, o regime jurídico do direito de propriedade é de direito público e não privado, pois 
+a estrutura desse direito está consagrada na Constituição Federal. Já o Código Civil, de acordo com José Afonso 
+da Silva, disciplina as relações civis decorrentes do direito de propriedade. 
+  
+Impenhorabilidade de pequena propriedade rural 
+CF, art. 5º, XXVI – “a pequena propriedade rural, assim definida em lei, desde que trabalhada pela família, não 
+será objeto de penhora para pagamento de débitos decorrentes de sua atividade produtiva, dispondo a lei sobre 
+os meios de financiar o seu desenvolvimento”. 
+  
+5.2. Restrições (intervenções constitucionalmente legítimas) 
+a) Função social 
+ CF, art. 5º, XXII: “é garantido o direito de propriedade” 
+CF, art. 5º, XXIII: “a propriedade atenderá a sua função social;”. 
+  
+- Elemento ou restrição? 
+Questão: A função social é um elemento inerente ao direito de propriedade ou é uma restrição ao direito de 
+propriedade? Há 2 posicionamentos. 
+● José Afonso da Silva sustenta que a função social é um elemento do direito de propriedade e não apenas 
+uma restrição. Na visão do autor, o direito de propriedade somente é garantido pela Constituição Federal 
+caso ela atenda a sua função social. 
+Em suma, é garantido o direito de propriedade, desde que ela atenda a sua função social. 
+ 
+● Outros autores, como Daniel Sarmento (inclusive o STF) defendem que, mesmo quando a propriedade 
+não cumpre sua função social, ainda assim ela não pode ser subtraída arbitrariamente, devendo haver o 
+devido processo legal, o direito ao contraditório e à ampla defesa. Portanto, a função social consistiria em 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+uma restrição, importando em maior ou menor proteção ao direito de propriedade (posição defendida 
+pelo professor Marcelo Novelino). 
+ 
+Atenção: O STF, ao analisar o tema, afirmou que, se a função social da propriedade não for atendida, isso 
+não autoriza a retirada arbitrária da propriedade. 
+Segundo o professor, quando a propriedade não cumpre a sua função social, ela possui uma proteção 
+menor em relação àquela que cumpre a função social. 
+  
+STF – ADI 2.213 MC/DF: “O processo de reforma agrária, em uma sociedade estruturada em bases democráticas, 
+não pode ser implementado pelo uso arbitrário da força e pela prática de atos ilícitos de violação possessória, 
+ainda que se cuide de imóveis alegadamente improdutivos, notadamente porque a CR – ao amparar o proprietário 
+com a cláusula de garantia do direito de propriedade (CF, art. 5º, XXII) – proclama que ‘ninguém será privado (...) 
+de seus bens, sem o devido processo legal’ (art. 5º, LIV)”.  
+  
+STF – MS 23.949/DF: “[...] O postulado constitucional do due process of law, em sua destinação jurídica, também 
+está vocacionado à proteção da propriedade. Ninguém será privado de seus bens sem o devido processo legal 
+(CF, art. 5.º, LIV). A União Federal – mesmo tratando-se de execução e implementação do programa de reforma 
+agrária – não está dispensada da obrigação de respeitar, no desempenho de sua atividade de expropriação, por 
+interesse social, os princípios constitucionais que, em tema de propriedade, protegem as pessoas contra a 
+eventual expansão arbitrária do poder estatal. A cláusula de garantia dominial que emerge do sistema 
+consagrado pela Constituição da República tem por objetivo impedir o injusto sacrifício do direito de 
+propriedade.” 
+  
+Questão: Quando é que uma propriedade cumpre a sua função social? 
+A CF/1988 trata da função social da propriedade urbana e da propriedade rural, mas ela não diz (em relação à 
+propriedade urbana) quando há o atendimento da função social. 
+  
+Propriedade urbana: 
+CF, art. 182, § 2º: “A propriedade urbana cumpre sua função social quando atende às exigências fundamentais de 
+ordenação da cidade expressas no plano diretor”. 
+  
+Cabe ao Plano Diretor, nas cidades que o possuem, estabelecer as exigências para que a propriedade urbana 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+atenda à finalidade social. 
+  
+Propriedade rural: 
+O art. 186 da CF prevê os requisitos para o cumprimento da função social da propriedade rural, os quais devem 
+ser regulamentados por lei. 
+  
+CF, art. 186: “A função social é cumprida quando a propriedade rural atende, simultaneamente, segundo critérios 
+e graus de exigência estabelecidos em lei, aos seguintes requisitos: 
+I -  aproveitamento racional e adequado; 
+II -  utilização adequada dos recursos naturais disponíveis e preservação do meio ambiente; 
+III -  observância das disposições que regulam as relações de trabalho; 
+IV -  exploração que favoreça o bem-estar dos proprietários e dos trabalhadores”. 
+  
+Bloco 02: 
+Sanções 
+As sanções são diferentes para a propriedade urbana e a propriedade rural. 
+ 
+- Imóvel urbano: 
+Em caso de imóveis urbanos, primeiro, há a determinação para o parcelamento ou edificação compulsórios; 
+depois, haverá a incidência de imposto sobre a propriedade predial e territorial urbana progressivo no tempo; por 
+fim, haverá a desapropriação do imóvel. A desapropriação com pagamento mediante títulos da dívida pública é a 
+última medida a ser adotada. 
+ 
+CF, art. 182, § 4º: “É facultado ao poder público municipal, mediante lei específica para área incluída no plano 
+diretor, exigir, nos termos da lei federal, do proprietário do solo urbano não edificado, subutilizado ou não 
+utilizado que promova seu adequado aproveitamento, sob pena, sucessivamente, de: 
+I -  parcelamento ou edificação compulsórios; 
+II -  imposto sobre a propriedade predial e territorial urbana progressivo no tempo; 
+III -  desapropriação com pagamento mediante títulos da dívida pública de emissão previamente aprovada pelo 
+Senado Federal, com prazo de resgate de até dez anos, em parcelas anuais, iguais e sucessivas, assegurados o 
+valor real da indenização e os juros legais”. 
+  
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+As sanções do art. 182, §4º da CF são estabelecidas de modo sucessivo e devem ser seguidas na ordem 
+estabelecida no dispositivo. 
+ 
+Mesmo quando a propriedade não cumpre a sua função social, a CF/1988 assegura o pagamento de indenização 
+prévia e justa. Entretanto, nesses casos, o pagamento não será em dinheiro, mas sim em títulos da dívida pública  
+(imóveis urbanos) ou em títulos da dívida agrária (imóveis rurais). 
+ 
+CF, art. 184: “Compete à União desapropriar por interesse social, para fins de reforma agrária, o imóvel rural que 
+não esteja cumprindo sua função social, mediante prévia e justa indenização em títulos da dívida agrária, com 
+cláusula de preservação do valor real, resgatáveis no prazo de até vinte anos, a partir do segundo ano de sua 
+emissão, e cuja utilização será definida em lei. 
+§ 1º As benfeitorias úteis e necessárias serão indenizadas em dinheiro. (...)”. 
+  
+No caso de imóveis rurais que não cumprem a função social, a sanção também é a desapropriação, com a 
+indenização paga em títulos da dívida agrária. 
+ 
+Segundo o art. 184, §1º da CF, as benfeitorias úteis e necessárias serão indenizadas em dinheiro. Assim sendo, 
+apenas as benfeitorias voluptuárias (feitas para aformoseamento e deleite) não são indenizadas em dinheiro. 
+  
+b) Desapropriação e requisição 
+I – Desapropriação: 
+CF, art. 5º, XXIV – “a lei estabelecerá o procedimento para desapropriação por necessidade ou utilidade pública, 
+ou por interesse social, mediante justa e prévia indenização em dinheiro, ressalvados os casos previstos nesta 
+Constituição;”. 
+  
+Na desapropriação, sempre há o pagamento de uma indenização prévia e justa. 
+  
+II - - Requisição:  
+CF, art. 5º, XXV – “no caso de iminente perigo público, a autoridade competente poderá usar de propriedade 
+particular, assegurada ao proprietário indenização ulterior, se houver dano”. 
+  
+Principais diferenças entre desapropriação e requisição: 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+ 
+Observações sobre o quadro: 
+1ª) A desapropriação somente pode recair sobre bens. A requisição, por sua vez, pode recair sobre bens ou 
+serviços. 
+Exemplo (requisição de serviços): no caso de catástrofes de saúde pública, profissionais de saúde podem ser 
+requisitados para atuar em determinadas regiões do país. 
+  
+2ª) A desapropriação é voltada à aquisição da propriedade, ou seja, a propriedade é transferida a outra pessoa. 
+Na requisição, ocorre apenas o uso ou ocupação temporária da propriedade (o proprietário continua sendo o 
+mesmo). 
+ 
+Na desapropriação, o imóvel é compulsoriamente transferido ao Estado ou a outro particular. Já no caso da 
+requisição, o Poder Público não transfere o domínio do imóvel, mas tão somente utiliza temporariamente o bem. 
+  
+3ª) A desapropriação somente pode ocorrer para atender necessidades permanentes da sociedade. Já a requisição 
+visa a atender necessidades transitórias e urgentes. 
+  
+4ª) Para a desapropriação se efetivar ela depende de um acordo entre o proprietário e o Estado ou de um processo 
+judicial. Já a requisição é autoexecutável (independe de autorização do Poder Judiciário, caso não haja acordo), 
+pois ela ocorre em situações urgentes. 
+  
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+5ª) Na desapropriação, sempre há indenização justa, prévia e, em regra, paga em dinheiro. Os únicos casos em 
+que o pagamento não será em dinheiro estão previstos no art. 182, §4º, III da CF e art. 184 da CF. 
+Na requisição, somente haverá indenização se houver dano. Essa indenização sempre será em dinheiro e sempre 
+será posterior ao ato administrativo (pois é necessário apurar se houve o dano ou não). 
+  
+Questão 1: Imagine que haja uma desapropriação, mas não haja acordo em relação ao valor da indenização. Neste 
+caso, o Estado paga a parte incontroversa e discute em juízo o restante.  
+ 
+Nesta situação, o pagamento do restante da indenização será feito por meio de precatório ou diretamente? O STF 
+entende que, em regra, aplica-se a sistemática dos precatórios. A exceção é se o poder público não estiver em dia 
+com o pagamento dos precatórios. 
+ 
+STF – RE 922.144/MG: “No caso de necessidade de complementação da indenização, ao final do processo 
+expropriatório, deverá o pagamento ser feito mediante depósito judicial direto se o Poder Público não estiver 
+em dia com os precatórios.” (Tema 865). 
+  
+Bloco 03: 
+Questão 2: As operações de transferência de imóveis desapropriados para fins de reforma agrária são imunes de 
+tributos?  
+ 
+Não. A imunidade é apenas em relação a impostos federais, estaduais e municipais. Lembrando que “tributo” é 
+gênero, do qual o imposto é uma das espécies. 
+ 
+Nesse sentido, a CF, no art. 184, § 5º, estabelece que “São isentas de impostos federais, estaduais e municipais as 
+operações de transferência de imóveis desapropriados para fins de reforma agrária”. 
+  
+Questão 3: Admite-se desapropriação de propriedade produtiva e de pequena e média propriedade rural? 
+Sim. A desapropriação dessas propriedades é permitida pela Constituição Federal. No entanto, o texto 
+constitucional veda que elas sejam desapropriadas para fins de reforma agrária. Portanto, permite-se a 
+desapropriação em caso de necessidade ou utilidade pública, mesmo que a propriedade seja produtiva, pequena 
+ou média. 
+ 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+CF, art. 185: “São insuscetíveis de desapropriação para fins de reforma agrária: 
+I -  a pequena e média propriedade rural, assim definida em lei, desde que seu proprietário não possua outra; 
+II -  a propriedade produtiva”. 
+  
+STF – MS 26.192/PB: “Reputou-se que, muito embora se tratasse de média propriedade rural produtiva, o ato 
+impugnado não teria a finalidade de desapropriar para reforma agrária, mas para atender a interesse social, 
+conceito este mais amplo do que aquele.” (Min. Luiz Fux); “Enfatizou que a hipótese dos autos, por sua vez, 
+trataria de assentamento de colonos em observância a interesse social, sem caráter sancionatório, e não vinculada 
+à produtividade ou às dimensões da área desapropriada.” (Min. Celso de Mello). 
+  
+c) Expropriação-sanção e confisco 
+- Expropriação sanção: 
+A expropriação sanção se refere à propriedade e o confisco a bens. 
+  
+CF, art. 243: “As propriedades rurais e urbanas de qualquer região do País onde forem localizadas culturas ilegais 
+de plantas psicotrópicas ou a exploração de trabalho escravo na forma da lei serão expropriadas e destinadas à 
+reforma agrária e a programas de habitação popular, sem qualquer indenização ao proprietário e sem prejuízo 
+de outras sanções previstas em lei, observado, no que couber, o disposto no art. 5º”. 
+  
+Considerações: 
+A hipótese de “exploração de trabalho escravo” foi introduzida pela EC n. 81/14. Neste caso, há uma norma 
+constitucional de eficácia limitada e, portanto, depende de lei regulamentadora para ser aplicada ao caso concreto 
+- essa lei ainda não foi editava. 
+  
+No caso de expropriação, embora não haja indenização, ainda deve ser observado o art. 5º da CF. 
+  
+Responsabilidade do proprietário 
+- Subjetiva (e não objetiva); 
+Com relação à expropriação-sanção, o STF adotou o entendimento de que a responsabilidade do proprietário é 
+subjetiva (e não objetiva), ou seja, para que a propriedade seja expropriada, é necessário que o proprietário aja 
+com dolo ou culpa (in eligendo ou in vigilando). 
+ 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+No entanto, segundo o Supremo, há uma inversão do ônus da prova, ou seja, cabe ao proprietário demonstrar 
+que não incorreu em culpa. 
+  
+STF – RE 635.336/PE: “A expropriação prevista no artigo 243, da Constituição Federal, pode ser afastada desde 
+que o proprietário comprove que não incorreu em culpa, ainda que in vigilando ou in elegendo”. 
+  
+- Confisco: 
+CF, art. 243, parágrafo único: “Todo e qualquer bem de valor econômico apreendido em decorrência do tráfico 
+ilícito de entorpecentes e drogas afins e da exploração de trabalho escravo será confiscado e reverterá a fundo 
+especial com destinação específica, na forma da lei”. 
+  
+O confisco se refere a bens e não a propriedades. 
+  
+O Supremo Tribunal Federal adotou o entendimento de que, para haver o confisco dos bens, não é necessário 
+nenhum outro requisito além daqueles previstos no parágrafo único do artigo 243. 
+  
+STF – RE 638.491/PR: “É possível o confisco de todo e qualquer bem de valor econômico apreendido em 
+decorrência do tráfico de drogas, sem a necessidade de se perquirir a habitualidade, reiteração do uso do bem 
+para tal finalidade, a sua modificação para dificultar a descoberta do local do acondicionamento da droga ou 
+qualquer outro requisito além daqueles previstos expressamente no art. 243, parágrafo único, da Constituição 
+Federal (CF)”. 
+  
+d) Usucapião 
+- Requisitos comuns (imóveis urbanos e rurais) 
+I – Tradicionais (posse ininterrupta, sem oposição e com animus domini); 
+II – Prazo de 5 anos (para aquisição de imóveis urbanos e rurais); 
+III) Sem imóvel: o indivíduo não pode possuir outro imóvel, seja ele urbano ou rural; 
+IV) Moradia: a utilização do imóvel deve ser para moradia própria ou familiar. 
+  
+- Requisitos específicos: 
+I) Urbano: máximo de 250 m2. 
+II) Rural: máximo de 50 hectares; propriedade produtiva. 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+No caso do imóvel urbano, além da metragem exigida pela CF/1988, a pessoa deve tornar a propriedade produtiva 
+com seu trabalho ou com o trabalho de sua família. 
+  
+CF/88, art. 183: “Aquele que possuir como sua área urbana de até duzentos e cinquenta metros quadrados, por 
+cinco anos, ininterruptamente e sem oposição, utilizando-a para sua moradia ou de sua família, adquirir-lhe-á o 
+domínio, desde que não seja proprietário de outro imóvel urbano ou rural. 
+§ 1º O título de domínio e a concessão de uso serão conferidos ao homem ou à mulher, ou a ambos, 
+independentemente do estado civil. 
+§ 2º Esse direito não será reconhecido ao mesmo possuidor mais de uma vez. 
+§ 3º Os imóveis públicos não serão adquiridos por usucapião. 
+  
+Pode a legislação municipal estabelecer módulos urbanos com dimensões mínimas superiores a 250m²? (MP/SP 
+2017 – Prova discursiva) 
+O STF, quando analisou o tema, entendeu que, embora a legislação municipal possa estabelecer metragem maior 
+que 250 m² para determinadas regiões, isto não pode servir de obstáculo para aquisição de imóvel por usucapião. 
+Desta forma, caso seja previsto no Plano Diretor a metragem mínima de 300 m², por exemplo, o indivíduo poderá 
+adquirir por usucapião uma área de até 250 m²: 
+  
+STF – RE 422.349/RS: “Preenchidos os requisitos do art. 183 da CF, o reconhecimento do direito à usucapião 
+especial urbana não pode ser obstado por legislação infraconstitucional que estabeleça módulos urbanos na 
+respectiva área em que situado o imóvel (dimensão do lote).” 
+  
+CF/88, art. 191: “Aquele que, não sendo proprietário de imóvel rural ou urbano, possua como seu, por cinco anos 
+ininterruptos, sem oposição, área de terra, em zona rural, não superior a cinquenta hectares, tornando-a 
+produtiva por seu trabalho ou de sua família, tendo nela sua moradia, adquirir-lhe-á a propriedade. 
+Parágrafo único. Os imóveis públicos não serão adquiridos por usucapião.” 
+ 
+Bloco 04: 
+Tema: Garantias individuais  
+Direitos x garantias 
+Os direitos são valores ou fins que a sociedade considera importantes e, por essa razão, são consagrados no 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+ordenamento jurídico, seja de maneira expressa, seja de maneira implícita. 
+ 
+Quando um valor é importante para a sociedade e precisa receber proteção jurídica, ele é consagrado no plano 
+normativo e passa a ser um valor jurídico. 
+Exemplos: direito à vida, à igualdade, à privacidade etc. 
+  
+Já as garantias têm um caráter instrumental, ou seja, elas são mecanismos de limitação do poder na defesa dos 
+direitos. 
+ 
+As garantias não são um fim em si mesmo, mas um meio para a proteção e promoção de um fim, que são os 
+direitos. 
+ 
+Exemplo: o HC é uma garantia voltada à liberdade de locomoção - o direito protegido é a liberdade de locomoção 
+e o instrumento utilizado para sua proteção é o HC. 
+  
+Finalidade: a finalidade das garantias é salvaguardar os direitos para a sua proteção e efetividade. 
+  
+Nem sempre a linha divisória entre o direito e a garantia é muito nítida. Às vezes, o direito e a garantia são 
+consagrados no mesmo dispositivo, como, por exemplo, a garantia de “habeas corpus” (art. 5º, LXVIII, CF), a qual 
+protege o direito à liberdade de locomoção. 
+  
+CF, art. 5º, LXVIII – “conceder-se-á habeas corpus sempre que alguém sofrer ou se achar ameaçado de sofrer 
+violência ou coação em sua liberdade de locomoção, por ilegalidade ou abuso de poder.” 
+  
+1. Garantias relacionadas à segurança jurídica 
+A segurança, mencionada no art. 5º, caput da CF é a segurança jurídica. A segurança pública é direito social e está 
+prevista no art. 6º da CF. 
+  
+CF, art. 5º, caput: “Todos são iguais perante a lei, sem distinção de qualquer natureza, garantindo-se aos 
+brasileiros e aos estrangeiros residentes no País a inviolabilidade do direito à vida, à liberdade, à igualdade, à 
+segurança e à propriedade, nos termos seguintes: (...)” 
+  
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+A segurança jurídica é protegida por meio de determinados mecanismos/instrumentos, ou seja, por meio de 
+determinadas garantias. 
+  
+1.1. Princípio da legalidade 
+O professor destaca que, na concepção de Robert Alexy, não se trata de princípio. O dispositivo em questão 
+consagra uma regra, pois ele não pode ser objeto de ponderação. 
+  
+CF, art. 5º, II: “ninguém será obrigado a fazer ou deixar de fazer alguma coisa senão em virtude de lei;” 
+  
+O princípio da legalidade é voltado a proteger a liberdade, a propriedade e a segurança jurídica. 
+  
+O principal objetivo do princípio da legalidade é limitar o poder do Estado, de modo a impedir ações e medidas 
+arbitrárias por parte dos Poderes Públicos. 
+  
+A Constituição Federal confere ao Poder Legislativo a função precípua de criar leis restritivas aos direitos.  
+ 
+Para que o princípio da legalidade cumpra plenamente sua função é ideal que a lei seja feita pelo Poder Legislativo 
+- lei em sentido estrito. Contudo, esse princípio não exige a lei em sentido estrito - ele admite lei em sentido 
+amplo. 
+ 
+O princípio da legalidade tem duplo significado: 
+- Proteger os particulares contra possíveis desmandos do Poder Executivo e do Poder Judiciário. 
+Conformar os comportamentos tanto dos particulares quanto da Administração Pública às normas jurídicas. 
+ 
+- O princípio da legalidade consagra um direito geral de liberdade. Assim sendo, no âmbito privado, é possível fazer 
+tudo o que não é proibido por lei. No caso dos poderes públicos, entretanto, só é possível fazer o que a lei 
+determina. 
+  
+Lei: sentido amplo e sentido estrito 
+A lei em sentido amplo abrange qualquer tipo de ato normativo.   
+São leis em sentido amplo: normas constitucionais (originárias e emendas), medidas provisórias, leis delegadas 
+etc.. 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+  
+Lei em sentido estrito é aquela emanada do Poder Legislativo (leis ordinárias e leis complementares). 
+  
+Restrições expressas: 
+No texto constitucional, há duas restrições expressas ao princípio da legalidade: 
+ 
+● Estado de defesa (CF, art. 136). 
+● Estado de sítio (CF, art. 137). 
+ 
+Durante a decretação de estado de defesa e estado de sítio, a CF/1988 permite que o Poder Executivo adote 
+determinadas medidas restritivas de direitos, mesmo que não sejam baseadas na lei. 
+  
+Bloco 05:  
+1.1.1. Princípio da reserva legal  
+- Definição: O princípio da reserva legal incide apenas em campos materiais específicos, submetidos 
+exclusivamente ao tratamento do Poder Legislativo. Portanto, na reserva legal, não poderá uma lei em sentido 
+amplo restringir o direito (exige-se lei emanada do Parlamento). Exige-se lei em sentido estrito. 
+  
+- Espécies 
+I - Reserva legal absoluta x reserva legal relativa: 
+- Reserva legal absoluta: é aquela em que a CF exige a regulamentação integral de sua norma por uma lei em 
+sentido formal. 
+ 
+- Reserva legal relativa: exige-se o tratamento por lei em sentido formal, a qual apenas fixa os parâmetros para 
+uma atuação a ser complementada por um ato infralegal. Exemplo: um decreto complementa aquilo que está 
+previsto em lei. 
+  
+STF - HC 74.109/SP: “ALEGADO VÍCIO NA COMPOSIÇÃO DO ÓRGÃO JULGADOR DE SEGUNDA INSTÂNCIA – 
+INOCORRÊNCIA [...] O sistema de substituição externa nos Tribunais judiciários constitui, no plano de nosso direito 
+positivo, matéria sujeita ao domínio temático da lei. Subordina-se, em conseqüência, ao princípio da reserva legal 
+absoluta, cuja incidência afasta, por completo, a possibilidade de tratamento meramente regimental da 
+questão”. 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+  
+II - Reserva legal simples x reserva legal qualificada 
+- Reserva legal simples: ocorre quando a Constituição Federal se limita a prever a intervenção legislativa, sem 
+fazer qualquer exigência, seja quanto ao conteúdo da lei ou quanto a sua finalidade. 
+ 
+Neste caso, a CF/1988 somente prevê a necessidade da lei, mas não diz qual deve ser o conteúdo da lei nem qual 
+finalidade a lei deve atingir. 
+ 
+- Reserva legal qualificada: a Constituição Federal, além de exigir a lei para regulamentar a matéria, também 
+estabelece os meios a serem utilizados ou os fins a serem perseguidos. 
+ 
+Exemplo (reserva legal qualificada): CF, art. 5º, XII – “é inviolável o sigilo da correspondência e das comunicações 
+telegráficas, de dados e das comunicações telefônicas, salvo, no último caso, por ordem judicial, nas hipóteses e 
+na forma que a lei estabelecer para fins de investigação criminal ou instrução processual penal;”. 
+  
+STF - AC 2.695 MC/RS: “[...] Mais expressiva, ainda, é a norma contida no § 1º desse artigo [220] ao subordinar, 
+expressamente, o exercício da liberdade jornalística à ‘observância do disposto no art. 5º, IV, V, X, XIII e XIV’. 
+Temos aqui verdadeira ‘reserva legal qualificada’, que autoriza o estabelecimento de restrição à liberdade de 
+imprensa com vistas a preservar outros direitos individuais, não menos significativos, como os direitos de 
+personalidade em geral”. 
+  
+- Reserva legal proporcional 
+A reserva legal proporcional significa que não basta que o legislador crie essa lei e que se observe o órgão 
+competente para criá-la, pois é necessário que haja compatibilidade da restrição imposta pela lei com o princípio 
+da proporcionalidade. 
+ 
+Qualquer medida restritiva de um direito fundamental deve: 
+● Adequação (meios aptos a atingir o fim ao qual se destina). 
+● Exigibilidade (meio menos gravoso possível). 
+● Proporcionalidade em sentido estrito (os benefícios promovidos pela norma restritiva devem superar os 
+ônus por ela causados). 
+  
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+STF - RE 511.961/SP: “No âmbito do modelo de reserva legal qualificada presente na formulação do art. 5º, XIII, 
+da Constituição de 1988, paira uma imanente questão constitucional quanto à razoabilidade e proporcionalidade 
+das leis restritivas, especificamente, das leis que disciplinam as qualificações profissionais como condicionantes 
+do livre exercício das profissões. [...] A reserva legal estabelecida pelo art. 5º, XIII, não confere ao legislador o 
+poder de restringir o exercício da liberdade profissional a ponto de atingir o seu próprio núcleo essencial”. 
+  
+1.2. Princípio da não retroatividade das leis 
+O princípio da não retroatividade das leis, também chamado de princípio da irretroatividade das leis, tem como 
+finalidade resguardar a manutenção daquelas situações definitivamente consolidadas, de modo a preservar a 
+segurança jurídica. 
+  
+Todas as constituições brasileiras consagraram o princípio da não retroatividade das leis, com exceção da 
+Constituição de 1937 (Polaca). 
+ 
+Embora a Constituição de 1937 não tenha consagrado o princípio da não retroatividade das leis, ele foi previsto 
+na Lei de Introdução às Normas do Direito Brasileiro. 
+  
+Diferença: CF, art. 5º, XXXVI x LINDB, art. 6º  
+Quando o princípio está contido apenas em lei infraconstitucional, ele se dirige apenas ao Poder Executivo quando 
+da aplicação da lei e ao Poder Judiciário ao aplicar a lei no caso concreto, mas não a legislador. 
+ 
+Quando consagrado na Constituição Federal, o princípio se dirige não só ao Poder Executivo e ao Poder Judiciário, 
+mas também ao legislador. Portanto, o legislador não pode criar leis com efeitos retroativos. 
+ 
+A eficácia retroativa: 
+a) Jamais se presume. 
+b) Deve ser sempre excepcional e emanar de disposição expressa. 
+c) Não pode gerar lesão ao ato jurídico perfeito, ao direito adquirido e à coisa julgada. 
+  
+Exemplos: 
+I) Leis penais (CF, art. 5º, XL) 
+II) Leis interpretativas. 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+As leis interpretativas possuem efeito retroativo, pois são feitas para esclarecer o sentido de uma lei anterior. 
+ 
+A lei interpretativa é uma interpretação autêntica feita pelo legislador de uma lei anteriormente feita por ele. 
+ 
+STF – ADI 605 MC/DF: “(...) As leis, em face do caráter prospectivo de que se revestem, devem, ‘ordinariamente’, 
+dispor para o futuro. O sistema jurídico-constitucional brasileiro, contudo, ‘não’ assentou, como postulado 
+absoluto, incondicional e inderrogável, o princípio da irretroatividade. A questão da retroatividade das leis 
+interpretativas”. 
+  
+ 

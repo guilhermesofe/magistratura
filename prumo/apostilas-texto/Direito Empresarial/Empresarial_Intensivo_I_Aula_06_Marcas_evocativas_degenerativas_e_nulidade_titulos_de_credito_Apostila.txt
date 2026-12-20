@@ -1,0 +1,1104 @@
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+ALEXANDRE GIALLUCA 
+DIREITO EMPRESARIAL 
+AULA 6 
+ 
+ 
+ROTEIRO DE AULA  
+ 
+ 
+Tema 1: Propriedade Industrial (Lei 9.279/96) - Continuação 
+Tema 2: Títulos de crédito 
+ 
+Sumário: 
+• 
+Marcas evocativas e o STJ 
+• 
+Marcas degenerativas 
+• 
+Nulidade de registro de marca 
+• 
+Conflito entre marca x nome empresarial 
+• 
+Trade dress 
+• 
+Competência 
+• 
+Pressupostos 
+• 
+Indenização não necessita de comprovação de dano 
+• 
+Títulos de crédito 
+• 
+Legislação aplicável 
+• 
+Princípios cambiários 
+• 
+Conceito de título de crédito 
+ 
+ 
+ 
+
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+Bloco 1 
+5.4 - MARCAS EVOCATIVAS E O STJ: 
+Ao registrar uma marca, um dos requisitos exigido é a capacidade distintiva em relação ao próprio produto 
+serviço, de modo que a marca tenha um caráter identificador dos produtos oriundos do seu titular.  
+ 
+ 
+Marca evocativa é o mesmo que “marca fraca”. A marca evocativa é aquela que perdeu a capacidade 
+distintiva. 
+ 
+ 
+ 
+O STJ entende que, ainda que o INPI registre essa marca (marca evocativa), não é possível alegar exclusividade. 
+Exemplo: 
+AGRAVO INTERNO NO AGRAVO EM RECURSO ESPECIAL 
+2013/0338188-0  
+Relator(a) 
+Ministra MARIA ISABEL GALLOTTI  
+Órgão Julgador  
+T4 - QUARTA TURMA 
+Data do Julgamento 
+27/08/2019 
+"Marcas fracas ou evocativas, que constituem expressão de uso comum, de 
+pouca originalidade e sem suficiente forma distintiva, atraem a mitigação da 
+regra de exclusividade do registro e podem conviver com outras semelhantes" 
+(AgInt no AREsp n. 410.559/SP, Rel. Ministra MARIA ISABEL GALLOTTI, 
+QUARTA TURMA, julgado em 27/8/2019, DJe 3/9/2019). 
+
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+Data da Publicação/Fonte 
+DJe 03/09/2019 
+AGRAVO  INTERNO.  AGRAVO EM RECURSO ESPECIAL. DIREITO MARCÁRIO. AÇÃO DE  ABSTENÇÃO  DE  USO  
+DE MARCA E DE INDENIZAÇÃO. EXPRESSÕES DE USO COMUM  E  ESTREITA  RELAÇÃO  COM  O PRODUTO. 
+"BEBE DODÓI". "DODÓI DA MAMÃE". MARCA EVOCATIVA. AUSÊNCIA DE EXCLUSIVIDADE. 1.  Marcas  fracas  
+ou  evocativas,  que constituem expressão de uso comum,  de  pouca  originalidade  e sem suficiente forma 
+distintiva, atraem  a  mitigação  da  regra de exclusividade do registro e podem conviver com outras 
+semelhantes. Precedentes.  2. Agravo interno a que se nega provimento. 
+ 
+ 
+18/05/2021 
+O registro do medicamento "Nebacetin" não impede que outras farmacêuticas usem os radicais "Neba" ou 
+"Nebac", como o "Nebacimed". Assim decidiu a 4ª turma do STJ, ao considerar que a semelhança entre o 
+nome das marcas decorre do fato de que o início de suas denominações advém dos prefixos das substâncias 
+que as compõem. 
+NEBACETIN é uma marca fraca, sem originalidade, por utilizar expressão evocativa/sugestiva do produto que 
+identifica.  
+O Prefixo NEBA remete, ainda que indiretamente, à substância que compõem o medicamento (sulfato de 
+neomicina e bacitrina zínica). REsp 1.848.654 
+
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+ 
+A princípio, portanto, a marca evocativa não vai conferir exclusividade ao titular (as marcas devem coexistir). 
+ 
+EXCEÇÃO – FENÔMENO denominado “secondary meaning” ("teoria do significado  secundário  da  marca"), 
+mediante o qual um sinal fraco (como  os  de caráter genérico, descritivo ou até evocativo) adquire eficácia 
+distintiva   (originariamente   inexistente)   pelo   uso continuado  e  massivo do produto ou do serviço. A 
+distinguibilidade nasce da perspectiva psicológica do consumidor em relação ao produto e sua marca, cujo 
+conteúdo semântico passa a predominar sobre o sentido genérico originário.  
+➢ Com o passar do tempo, algumas marcas fracas ficam muito famosas e acabam sendo extremamente 
+conhecidas do público.  
+Exemplos:  
+ 
+✓ O excesso de uso dessas marcas e o grande investimento em marketing fez com que elas adquirissem, 
+ao longo do tempo, o caráter distintivo.  
+ 
+5.5 - MARCAS DEGENERATIVAS: 
+➢ Ao registrar uma marca, um dos requisitos exigidos é a capacidade distintiva em relação ao próprio 
+produto/serviço, de modo que a marca tenha um caráter identificado dos produtos oriundos do seu titular.  
+ 
+➢ Ocorre que, com o passar do tempo, algumas marcas ficam muito famosas e acabam sendo extremamente 
+conhecidas do público, a ponto de perderem a capacidade distintiva que possuíam na época do registro, no 
+fenômeno conhecido por degeneração.  
+ 
+➢ A degeneração representa a perda da capacidade distintiva das marcas; ela passa a se confundir com o próprio 
+produto. A população em geral substitui a identificação do produto por aquela marca mais famosa, de tal 
+
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+modo que não importa mais o fabricante titular da marca, uma vez que todos os produtos passam a ter a 
+mesma designação.  
+ 
+➢ Registrem-se os exemplos do isopor (polímero estendido), do zíper (fecho corrediço), da gilete (lâmina de 
+barbear), da maisena (amido de milho), pincel atômico (marcador para quadro branco), durex (fita adesiva), 
+dentre outros. 
+ 
+5.6 – NULIDADE DE REGISTRO DE MARCA 
+A nulidade pode ser buscada no âmbito administrativo ou judicial. 
+No âmbito administrativo, qualquer pessoa com interesse legítimo pode ingressar com o pedido. 
+ 
+5.6.1 – PROCESSO ADMINISTRATIVO: 
+ 
+Lei 9.279/96, art. 169: “O processo de nulidade poderá ser instaurado de ofício ou mediante requerimento de 
+qualquer pessoa com legítimo interesse, no prazo de 180 (cento e oitenta) dias contados da data da expedição 
+do certificado de registro.” 
+ 
+✓ Expedido o certificado de registro, há o prazo de 180 dias para o interessado buscar, mediante 
+processo administrativo, a nulidade do registro da marca. 
+ 
+Lei 9.279/96, art. 170: “O titular será intimado para se manifestar no prazo de 60 (sessenta) dias.” 
+Lei 9.279/96, art. 171: “Decorrido o prazo fixado no artigo anterior, mesmo que não apresentada a 
+manifestação, o processo será decidido pelo Presidente do INPI, encerrando-se a instância administrativa.” 
+ 
+5.6.2 – AÇÃO DE NULIDADE: 
+ 
+Lei 9.279/96, art. 173: “A ação de nulidade poderá ser proposta pelo INPI ou por qualquer pessoa com legítimo 
+interesse. 
+Parágrafo único. O juiz poderá, nos autos da ação de nulidade, determinar liminarmente a suspensão dos 
+efeitos do registro e do uso da marca, atendidos os requisitos processuais próprios.” 
+ 
+
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+Lei 9.279/96, art. 174: “Prescreve em 5 (cinco) anos a ação para declarar a nulidade do registro, contados da 
+data da sua concessão.” 
+ 
+Lei 9.279/96, art. 175: “A ação de nulidade do registro será ajuizada no foro da justiça federal e o INPI, quando 
+não for autor, intervirá no feito. 
+§ 1º O prazo para resposta do réu titular do registro será de 60 (sessenta) dias. 
+§ 2º Transitada em julgado a decisão da ação de nulidade, o INPI publicará anotação, para ciência de terceiros.” 
+ 
+✓ Atenção: o prazo para ingressar com ação de nulidade é de 5 anos, contados da concessão do registro.  
+✓ No caso de ação judicial pleiteando a nulidade da marca, é necessário ressaltar que o INPI pode ser 
+parte no processo. Entretanto, se o INPI não for parte, ele, necessariamente, deverá participar do 
+processo. 
+✓ A ação deve ser ajuizada na Justiça Federal. 
+ 
+INFORMATIVO 0686 – MARÇO DE 2021 - Em ação de nulidade de registro de marca, a natureza da participação 
+processual do INPI, quando não figurar como autor ou corréu, é de intervenção sui generis (ou atípica) 
+obrigatória, na condição de assistente especial.     
+ 
+Dano Moral por uso indevido de marca e o STJ: 
+Sua configuração decorre da mera comprovação da prática de conduta ilícita, revelando-se desnecessária a 
+demonstração de prejuízos concretos ou a comprovação probatória do efetivo abalo moral (entendimento do 
+STJ). 
+✓ A conduta ilícita é a utilização da marca sem autorização. 
+✓ O STJ não exige a demonstração de prejuízo ou de abalo moral. 
+ 
+Processo REsp 1327773 / MG 
+RECURSO ESPECIAL 2011/0122337-1 
+Relator(a) Ministro LUIS FELIPE SALOMÃO (1140) 
+Órgão Julgador T4 - QUARTA TURMA 
+Data do Julgamento 28/11/2017 
+Data da Publicação/Fonte DJe 15/02/2018 
+
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+Ementa: “RECURSO ESPECIAL. PROPRIEDADE INDUSTRIAL. USO INDEVIDO DE MARCA DE EMPRESA. 
+SEMELHANÇA DE FORMA. DANO MATERIAL. OCORRÊNCIA. PRESUNÇÃO. DANO MORAL. AFERIÇÃO. IN RE IPSA. 
+DECORRENTE DO PRÓPRIO ATO ILÍCITO. INDENIZAÇÃO DEVIDA. RECURSO PROVIDO. 1. A marca é qualquer 
+sinal distintivo (tais como palavra, letra, numeral, figura), ou combinação de sinais, capaz de identificar bens 
+ou serviços de um fornecedor, distinguindo-os de outros idênticos, semelhantes ou afins de origem diversa. 
+Trata-se de bem imaterial, muitas vezes o ativo mais valioso da empresa, cuja proteção consiste em garantir 
+a seu titular o privilégio de uso ou exploração, sendo regido, entre outros, pelos princípios constitucionais de 
+defesa do consumidor e de repressão à concorrência desleal. 2. Nos dias atuais, a marca não tem apenas a 
+finalidade de assegurar direitos ou interesses meramente individuais do seu titular, mas objetiva, acima de 
+tudo, proteger os adquirentes de produtos ou serviços, conferindo-lhes subsídios para aferir a origem e a 
+qualidade do produto ou serviço, tendo por escopo, ainda, evitar o desvio ilegal de clientela e a prática do 
+proveito econômico parasitário. 3. A lei e a jurisprudência do Superior Tribunal de Justiça reconhecem a 
+existência de dano material no caso de uso indevido da marca, uma vez que a própria violação do direito 
+revela-se capaz de gerar lesão à atividade empresarial do titular, como, por exemplo, no desvio de clientela e 
+na confusão entre as empresas, acarretando inexorável prejuízo que deverá ter o seu quantum debeatur, no 
+presente caso, apurado em liquidação por artigos. 4. Por sua natureza de bem imaterial, é ínsito que haja 
+prejuízo moral à pessoa jurídica quando se constata o uso indevido da marca. A reputação, a credibilidade e a 
+imagem da empresa acabam atingidas perante todo o mercado (clientes, fornecedores, sócios, acionistas e 
+comunidade em geral), além de haver o comprometimento do prestígio e da qualidade dos produtos ou 
+serviços ofertados, caracterizando evidente menoscabo de seus direitos, bens e interesses extrapatrimoniais. 
+5. O dano moral por uso indevido da marca é aferível in re ipsa, ou seja, sua configuração decorre da mera 
+comprovação da prática de conduta ilícita, revelando-se despicienda a demonstração de prejuízos concretos 
+ou a comprovação probatória do efetivo abalo moral. 6. Utilizando-se do critério bifásico adotado pelas 
+Turmas integrantes da Segunda Seção do STJ, considerado o interesse jurídico lesado e a gravidade do fato 
+em si, o valor de R$ 50.000,00 (cinquenta mil reais), a título de indenização por danos morais, mostra-se 
+razoável no presente caso. 7. Recurso especial provido.” 
+ 
+5.7 – Conflito entre Marca x Nome Empresarial 
+Por vezes, a empresa que possui um nome empresarial já registrado tenta impedir o registro de marca com o 
+mesmo sinal distintivo.  
+ 
+Situação 1: ver Informativo 0548/STJ 
+
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+ 
+Situação 1: o nome empresarial deve ser anterior ao registro da marca. 
+1º) É necessário lembrar que a proteção ao nome empresarial é estadual, mas a proteção da marca é nacional. 
+2º) É necessário verificar se o nome empresarial foi registrado (protegido) em todas as unidades da federação. 
+Se isso não tiver acontecido, é possível o registro da marca. Entretanto, imagine que, na situação acima, o 
+nome empresarial foi registrado em todas as unidades da federação.  
+3º) Se o registro do nome empresarial tiver acontecido em todas as unidades da federação, é importante se 
+atentar para o já estudado “princípio da especialidade”, ou seja, deve-se verificar se o ramo de atividade 
+relativo ao nome empresarial e à marca é o mesmo. Caso o ramo de atividade não seja o mesmo, as marcas 
+poderão coexistir.  Do contrário, não será possível o registro da marca com o mesmo sinal distintivo. 
+Exemplo: a marca se relaciona a um perfume (Jardim Secreto) e o nome empresarial (Jardim Secreto) se 
+relaciona ao ramo de paisagismo. Nesses casos, pelo princípio da especialidade, as marcas podem coexistir. 
+ 
+Situação 2: 
+ 
+ 
+ 
+ 
+Situação 2: há uma marca registrada e uma empresa quer registrar o nome empresarial posteriormente.  
+Deve-se verificar se o ramo de atividade relativo ao nome empresarial e à marca é o mesmo (princípio da 
+especialidade). Se o ramo de atividade for distinto, é possível registrar o nome empresarial (ainda que a marca 
+seja notória). Do contrário, não será possível o registro. 
+Exemplo: “Chandon” – Segundo o STJ, podem coexistir a “Chandon” marca de bebidas e a “Chandon” 
+danceteria de Santa Catarina. Veja o REsp abaixo. 
+Nesse caso, é necessário verificar se a referida marca é de alto renome.  
+ 
+ 
+Marca registrada 
+Nome empresarial 
+(registro 
+posterior) 
+
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+REsp 1209919 / SC  
+RECURSO ESPECIAL 2010/0168461-7 
+Relator(a) Ministro LÁZARO GUIMARÃES (DESEMBARGADOR CONVOCADO DO TRF 5ª REGIÃO) (8400) 
+Órgão Julgador T4 - QUARTA TURMA 
+Data do Julgamento 13/03/2018 
+Data da Publicação/Fonte DJe 19/03/2018 
+“Ementa - RECURSO ESPECIAL. DIREITO MARCÁRIO. PRETENSÃO DA AUTORA DE EXCLUSIVIDADE DE USO DO 
+NOME "CHANDON" EM QUALQUER ATIVIDADE. AUSÊNCIA DE REGISTRO COMO MARCA DE ALTO RENOME. 
+MARCA NOTORIAMENTE CONHECIDA. PROTEÇÃO RESTRITA AO RESPECTIVO RAMO DE ATIVIDADE. 
+MANUTENÇÃO DO REGISTRO DE MARCA DA RECORRIDA. EXERCÍCIO DE RAMOS DE ATIVIDADES DIVERSOS. 
+RECURSO IMPROVIDO.  1. As marcas de alto renome, registradas previamente no INPI como tal, gozam, nos 
+termos do art. 125 da Lei 9.279/96, de proteção em todos os ramos de atividade, enquanto as marcas 
+notoriamente conhecidas gozam de proteção internacional, independentemente de formalização de registro 
+no Brasil, apenas em seu ramo de atividade, consoante dispõem os arts. 126 da referida lei e 6º bis, 1, da 
+Convenção da União de Paris, ratificada pelo Decreto 75.572/75. Neste último, é plenamente aplicável o 
+princípio da especialidade, o qual autoriza a coexistência de marcas idênticas, desde que os respectivos 
+produtos ou serviços pertençam a ramos de atividades diversos. 2. O aludido princípio visa a evitar a confusão 
+no mercado de consumo do produto ou serviço prestado por duas ou mais marcas, de modo que, para tanto, 
+deve ser levado em consideração o consumidor sob a perspectiva do homem médio. 3. No caso dos autos, o 
+uso das duas marcas não é capaz de gerar confusão aos consumidores, assim considerando o homem médio, 
+mormente em razão da clara distinção entre as atividades realizadas por cada uma delas. Não há risco, de 
+fato, de que o consumidor possa ser levado a pensar que a danceteria seria de propriedade (ou franqueada) 
+da MOET CHÂNDON francesa, proprietária do famoso champanhe. 4. Não se tratando a recorrente de marca 
+de alto renome, mas de marca notoriamente conhecida e, portanto, protegida apenas no seu mesmo ramo 
+de atividade, não há como alterar as conclusões constantes do acórdão recorrido. 5. Recurso especial 
+improvido.” 
+ 
+Bloco 2 
+ 
+6 – Trade Dress (conjunto de imagem) 
+ 
+
+ 
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+• 
+Trade dress “(...) conjunto de cores, a forma estética, os elementos que compõem a aparência externa, 
+como o formato ou apresentação de um produto, estabelecimento ou serviço, suscetível de criar a 
+imagem-de-marca de um produto em seu aspecto sensível.” DÊNIS BORGES BARBOSA  
+ 
+Exemplos: 
+ 
+ 
+ 
+➢ “Roupagem externa”, o “conjunto-imagem” ou da “apresentação visual” de produtos, 
+estabelecimentos e serviços, criados por profissionais do marketing para diferenciá-los da 
+concorrência, chamando a atenção do consumidor por intermédio do sentido da percepção. 
+ 
+✓ O trade dress (conjunto de imagens) não é registrado. Assim, a proteção vem por meio da chamada 
+“concorrência desleal” (art. 195, III, Lei 9.279/96). 
+ 
+Lei 9.279/96, art. 195, III: “Comete crime de concorrência desleal quem: (…) 
+III – emprega meio fraudulento, para desviar, em proveito próprio ou alheio, clientela de outrem; 
+(…) 
+Pena – detenção, de 3 (três) meses a 1 (um) ano, ou multa. 
+ 
+Lei 9.279/96, art. 209: “Fica ressalvado ao prejudicado o direito de haver perdas e danos em ressarcimento de 
+prejuízos causados por atos de violação de direitos de propriedade industrial e atos de concorrência desleal 
+
+ 
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+não previstos nesta Lei, tendentes a prejudicar a reputação ou os negócios alheios, a criar confusão entre 
+estabelecimentos comerciais, industriais ou prestadores de serviço, ou entre os produtos e serviços postos no 
+comércio”. 
+ 
+✓ FÁBIO ULHÔA COELHO: “A concorrência desleal específica se viabiliza, basicamente, por meio de 
+violação do segredo de empresa ou pela indução do consumidor em erro.” 
+ 
+6.3. Competência 
+A ação que busca a concorrência desleal é intentada na justiça estadual. Veja o julgado abaixo: 
+ 
+ 
+ 
+ 
+6.4 – Pressupostos para configuração (STJ)  
+Segundo o STJ, são 3 pressupostos: FUNCIONALIDADE, DISTINTIVIDADE E CONFUSÃO OU ASSOCIAÇÃO 
+INDEVIDA 
+
+ 
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+ 
+REsp 1677787 / SC 
+RECURSO ESPECIAL 
+2015/0279704-9 
+RELATORA: Ministra NANCY ANDRIGHI (1118) 
+ÓRGÃO JULGADOR: T3 - TERCEIRA TURMA 
+DATA DO JULGAMENTO: 26/09/2017 
+DATA DA PUBLICAÇÃO/FONTE 
+DJe 02/10/2017 
+EMENTA 
+RECURSO ESPECIAL. PROPRIEDADE INDUSTRIAL. CONCORRÊNCIA DESLEAL. VIOLAÇÃO DE TRADE DRESS. AÇÃO 
+COMINATÓRIA E DE REPARAÇÃO POR ATO ILÍCITO. PROTEÇÃO DO CONJUNTO-IMAGEM. LEI DE PROPRIEDADE 
+INDUSTRIAL E CÓDIGO DE DEFESA DO CONSUMIDOR. FUNCIONALIDADE, DISTINTIVIDADE E CONFUSÃO OU 
+ASSOCIAÇÃO INDEVIDA. PRESSUPOSTOS. PREMISSAS FÁTICAS ASSENTADAS PELOS JUÍZOS DE ORIGEM. 
+VALORAÇÃO JURÍDICA DA PROVA. NECESSIDADE DE REPARAÇÃO DO DANO MATERIAL. 
+1 - Ação ajuizada em 10/5/2016. Recurso especial interposto em 16/6/2015 e encaminhado à Relatora em 
+25/8/2016. 
+2 - O propósito recursal é definir se a importação e a comercialização, pela recorrida, dos motores 
+estacionários Motomil 168F configura prática de concorrência desleal, em razão de sua similaridade com 
+aqueles fabricados pelas recorrentes sob a marca Honda GX. 
+3 - A despeito da ausência de expressa previsão no ordenamento jurídico pátrio acerca da proteção ao trade 
+dress, é inegável que o arcabouço legal brasileiro confere amparo ao conjunto-imagem, sobretudo porque sua 
+usurpação encontra óbice na repressão da concorrência desleal. Incidência de normas de direito de 
+propriedade industrial, de direito do consumidor e do Código Civil. 
+4 - A aparência extrínseca identificadora de determinado bem ou serviço não confere direitos absolutos a seu 
+titular sobre o respectivo conjunto-imagem, sendo necessária a definição de determinados requisitos a serem 
+observados para garantia da proteção jurídica, como os que dizem respeito à funcionalidade, à distintividade 
+e à possibilidade de confusão ou associação indevida. 
+5 - Valoração jurídica das premissas fáticas incontroversas assentadas pelos juízos de origem que não esbarra 
+no óbice da Súmula 7/STJ. 
+6 - Os danos suportados pelas recorrentes decorrem de violação cometida ao direito legalmente tutelado de 
+exploração exclusiva do conjunto-imagem por elas desenvolvido. 
+
+ 
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+7 - O prejuízo causado prescinde de comprovação, pois se consubstancia na própria violação do direito, 
+derivando da natureza da conduta perpetrada. A demonstração do dano se confunde com a demonstração da 
+existência do fato, cuja ocorrência é premissa assentada, devendo o montante ser apurado em liquidação de 
+sentença. 
+8 - Recurso especial provido. 
+ 
+Funcionalidade - O professor destaca alguns exemplos de funcionalidade, como a garrafa de Coca-Cola; o azul 
+Tiffany e o design minimalista da Apple. 
+ 
+6.5 – Indenização não necessita de comprovação de dano 
+ 
+ 
+ 
+Questões de concurso: 
+TJ/ES – 2023 – FGV – Juiz Substituto  
+O trade dress, termo criado nos Estados Unidos, representa o Conjunto-imagem de uma marca, um produto 
+ou serviço. Esse conjunto de características particulares pode incluir o formato, a cor, ou a combinação delas, 
+
+ 
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+O tamanho, a textura, gráficos, desenhos, embalagem e disposição de elementos visuais e/ou sensitivos do 
+estabelecimento ou da prestação do serviço. 
+Apesar de inexistir lei específica no Brasil sobre a proteção ao conjunto-imagem,o Superior Tribunal de Justiça 
+tem se posicionado sobre o instituto.Nesse sentido, analise as afirmativas a seguir. 
+I. As questões acerca do conjunto-imagem dos produtos, por envolver competência do Instituto Nacional da 
+Propriedade Industrial (INPI), são inequivocamente de competência da justiça federal, já que afetam interesse 
+institucional da autarquia federal, Inclusive quando se tratar de ação de nulidade de registro de marca. 
+II. O prejuízo causado pela violação ao conjunto-imagem prescinde de comprovação, visto que se 
+consubstancia na própria violação do direito. A demonstração do dano se confunde com a demonstração da 
+existência do fato, cuja ocorrência é premissa assentada. 
+III. Para configuração de concorrência desleal derivada de imitação de trade dress, não basta que o titular 
+comprove que utiliza determinado conjunto-Imagem, sendo necessária a observância, para garantia da 
+proteção jurídica, de ausência de caráter meramente funcional, distintividade, confusão ou associação 
+indevida; e anterioridade de uso. 
+Está correto o que se afirma em: 
+A) somente I; 
+B ) somente II; 
+C ) somente I e III; 
+D) somente II e III; 
+E) I, II e III. 
+Letra D  
+ 
+TRF 3ª Região/2022 – Juiz Substituto  
+Assinale a alternativa CORRETA a propósito da proteção do conjunto-imagem dos produtos:   
+a) Segundo entendimento do Superior Tribunal de Justiça, o conjunto-imagem depende de registro no 
+Instituto Nacional de Propriedade Industrial.  
+b) A proteção do conjunto-imagem decorre da proteção da propriedade intelectual e da vedação à 
+concorrência desleal.  
+c) Considera-se que não há plena identidade conceitual entre as expressões “conjunto-imagem” e 
+“trade-dress”.  
+d) Para a configuração da prática da concorrência desleal no uso do conjunto-imagem basta a 
+demonstração da confusão ou associação indevida.   
+
+ 
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+Gabarito: B 
+ 
+ 
+TÍTULOS DE CRÉDITO 
+ 
+1. Legislação aplicável 
+a) Letra de cambio ou Nota Promissória: 
+No caso de letra de câmbio ou nota promissória, aplica-se o Decreto 57.663/66 (Lei uniforme de Genebra). 
+  
+b) Duplicata:  
+No caso de duplicata, aplica-se a Lei 5.474/68. 
+  
+c) Cheque:  
+Se, entretanto, o tema for cheque, aplica-se a Lei 7.357/85. 
+ 
+Observação: O artigo 903 do CC afirma que só se aplica a legislação do Código Civil se não houver legislação 
+especial regendo os títulos de crédito. 
+ 
+CC, art. 903: “Salvo disposição diversa em lei especial, regem-se os títulos de crédito pelo disposto neste 
+Código.” 
+ 
+✓ Somente se aplica o Código Civil quando a lei especial não tratar do assunto.  
+✓ Se alguém criar título de crédito atípico/inominado, ele seguirá as regras do CC. 
+ 
+Bloco 3 
+2. Princípios cambiários: 
+  
+a) Princípio da Cartularidade 
+ “A expressão cartularidade advém do latim “chartula” (papel pequeno, pedaço de papel, escrito de pouca 
+extensão), que remonta a ideia de papel, no sentido de que a apresentação do documento seria essencial para 
+o exercício do direito.” (Marlon Tomazette). 
+ 
+
+ 
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+O exercício de qualquer direito representado no título pressupõe a sua posse legítima. 
+ 
+A cártula é um pequeno papel que materializa/representa o crédito. 
+Exemplo: “A” dá um cheque de R$ 10 mil reais a “B”. Este pedaço de papel representa um crédito de R$ 10 
+mil. Se “B” quiser receber o valor correspondente ao cheque, ele deverá apresentar a cártula ao banco. Se o 
+cheque, exemplificativamente, voltou por falta de fundos e o interessado quer ajuizar uma ação de execução 
+(com base no art. 784, I, CPC), será necessário apresentar o documento original em juízo. 
+ 
+Tal princípio encontra inúmeras aplicações, dentre elas, a exigência de apresentação do original para instruir 
+ação executiva.  
+A apresentação de cópia autêntica não garante que o apresentante seja o efetivo possuidor do título, ou seja, 
+não garante que este tenha o direito de exigir o crédito consubstanciado no mesmo.  
+Além disso, quem paga o título deve exigir que este lhe seja entregue ou seja inutilizado, a fim de evitar a 
+circulação do crédito para terceiros de boa-fé, que terão o direito de cobrar-lhe a importância consignada no 
+título. 
+ 
+CPC, art. 784:  “São títulos executivos extrajudiciais: 
+I - a letra de câmbio, a nota promissória, a duplicata, a debênture e o cheque; (...)” 
+ 
+✓ Se o crédito está representado nesse documento, há uma presunção de que credor é quem está em 
+posse da cártula. 
+ 
+Se a pessoa quiser cobrar uma nota promissória, por exemplo, precisará apresentá-la ao devedor. Depois que 
+o crédito for pago, o credor dará uma quitação no título e devolverá a nota promissória ao devedor. 
+ 
+Atenção: O princípio da cartularidade sofreu uma mitigação, em especial, com a possibilidade de existência 
+dos títulos de créditos virtuais (exemplo: duplicata virtual). 
+O Código Civil autoriza o título de crédito eletrônico (art. 889, §3º do CC): 
+ 
+CC, art. 889, §3: “O título poderá ser emitido a partir dos caracteres criados em computador ou meio técnico 
+equivalente e que constem da escrituração do emitente, observados os requisitos mínimos previstos neste 
+artigo.” 
+
+ 
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+ 
+Questão: Como é feito o protesto da duplicata? 
+ 
+Lei 5.474/68, art. 13: “A duplicata é protestável por falta de aceite de devolução ou pagamento. (Redação 
+dada pelo Decreto-Lei nº 436, de 27.1.1969).  
+§ 1º Por falta de aceite, de devolução ou de pagamento, o protesto será tirado, conforme o caso, mediante 
+apresentação da duplicata, da triplicata, ou, ainda, por simples indicações do portador, na falta de devolução 
+do título.” 
+ 
+No caso de duplicatas tradicionais (em cártula), o protesto é feito com a apresentação da duplicata ou por 
+indicação (“protesto por indicações”), quando a duplicata não for devolvida. Neste último caso, o credor vai 
+até o Tabelionato de Protesto e apresenta os dados essenciais da duplicata. Isso é feito por meio do 
+preenchimento de um formulário. 
+ 
+Lei 9.492/97, art. 8º: “Os títulos e documentos de dívida serão recepcionados, distribuídos e entregues na 
+mesma data aos Tabelionatos de Protesto, obedecidos os critérios de quantidade e qualidade. 
+§ 1º Poderão ser recepcionadas as indicações a protestos das Duplicatas Mercantis e de Prestação de Serviços, 
+por meio magnético ou de gravação eletrônica de dados, sendo de inteira responsabilidade do apresentante 
+os dados fornecidos, ficando a cargo dos Tabelionatos a mera instrumentalização das mesmas.    (Renumerado 
+do parágrafo único pela Lei nº 13.775, de 2018) (...)” 
+ 
+O Enunciado 461 da V Jornada de Direito Civil afirma que as duplicatas eletrônicas podem ser protestadas por 
+indicação. 
+ 
+Enunciado nº 461 DA V JORNADA DE DIREITO CIVIL: “As duplicatas eletrônicas podem ser protestadas por 
+indicação e constituirão título executivo extrajudicial mediante a exibição pelo credor do instrumento de 
+protesto, acompanhado do comprovante de entrega das mercadorias ou de prestação de serviços”. 
+ 
+Enunciado n° 462 DA V JORNADA DE DIREITO CIVIL: “Art. 889, § 3º: Os títulos de crédito podem ser emitidos, 
+aceitos, endossados ou avalizados eletronicamente, mediante assinatura com certificação digital, respeitadas 
+as exceções previstas em lei.” 
+ 
+
+ 
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+ 
+Questão: É possível a execução de duplicata virtual? Essa questão chegou ao STJ e ele afirmou que sim. 
+Também é possível pedir falência com base em duplicata virtual, desde que haja protesto com comprovante 
+de entrega das mercadorias ou de prestação de serviços. 
+ 
+TJ/RS – 2022 – Juiz Substituto  
+Em relação a títulos de crédito, é correto afirmar que:  
+a) o cheque somente pode ser executado contra seu emitente, seus endossantes ou avalistas, se for 
+comprovado o protesto ou se houver declaração do sacado em tempo hábil. 
+b) a nota promissória, a duplicata e o cheque são exemplos de títulos de crédito de modelo não 
+vinculado. Podem, portanto, possuir forma livre, desde que constem nos respectivos títulos as 
+expressões mencionadas nas respectivas leis de regência.  
+c) a nota promissória e o cheque não admitem a figura do aceite, mas admitem as figuras do endosso, 
+do aval e do protesto. 
+d) a jurisprudência do Superior Tribunal de Justiça indica que não se admite o protesto por indicação no 
+caso das duplicatas virtuais. 
+e) letra de câmbio, nota promissória e duplicata admitem endosso parcial, bem como aval parcial. 
+ 
+b) Princípio da literalidade 
+O que não está no título não está no mundo cambiário. 
+Exemplo: “A” coloca no título de crédito que deve R$ 7 mil para “B”. Diante disso, “A” não pode, em eventual 
+ação de execução do título, alegar que o combinado era que o débito seria de R$ 10 mil.  
+ 
+• 
+Só tem eficácia para o direito cambiário o que está literalmente escrito no título de crédito.  
+• 
+O que não se encontra expressamente consignado no título de crédito não produz consequências na 
+disciplina das relações jurídico-cambiais. 
+• 
+Assegura certeza quanto à natureza, ao conteúdo e à modalidade de prestação prometida ou 
+ordenada. 
+✓ Meros acordos verbais não repercutem no título de crédito. 
+• 
+Impede que meros ajustes verbais possam influir no exercício do direito ali mencionado. 
+ 
+
+ 
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+Questão: Se há um título de crédito em branco ou com omissão, é possível que o credor de boa-fé preencha 
+essa omissão? Sim. A resposta consta na Súmula 387 do STF. 
+ 
+Súmula 387 do STF: A cambial emitida ou aceita com omissões, ou em branco, pode ser completada pelo 
+credor de boa-fé antes da cobrança ou do protesto. 
+ 
+c) Princípio da autonomia 
+As relações jurídico-cambiais são autônomas e independentes entre si.   
+Assim, o vício em uma das relações não atinge as demais obrigações assumidas no título. 
+Ex.:  o endosso ou o aval dado por pessoa incapaz não atinge as demais obrigações assumidas no título de 
+crédito. 
+ 
+Esquema exemplificativo: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Causa subjacente – É aquela que deu origem à emissão do título de crédito. 
+Renato (adquire um 
+celular de Cleber) – 
+Devedor da nota 
+promissória 
+Cleber(credor da nota 
+promissória) 
+Pagamento com nota 
+promissória de 2 mil 
+reais para o dia 
+20/10/2025 
+Causa subjacente/ debendi 
+= compra e venda de 
+celular. 
+Exceção pessoal 
+ 
+Terceiro 
+Repasse da nota 
+promissória para 
+terceiro. 
+
+ 
+ 
+ 
+20 
+www.g7juridico.com.br 
+ 
+✓ No exemplo dado, Renato comprou o celular de Cleber. José emitiu uma nota promissória no valor de 
+R$ 2.000,00 com vencimento em 20/10/2025. 
+✓ Após a compra do celular, o aparelho apresentou vários defeitos e Renato quis devolver o telefone, 
+mas Cleber não aceitou a devolução e executou a nota promissória. Entretanto, em sede de embargos, 
+Renato apresentou uma exceção pessoal para não efetuar o pagamento do título cobrado. 
+Obs.: O professor destaca que, para o credor primitivo (Cleber), o devedor pode apresentar exceção 
+pessoal. 
+✓ Imagine que, no exemplo dado, Cleber resolva transferir, por endosso, a nota promissória a um 
+terceiro de boa-fé. Na data acordada, o terceiro cobrará Renato. Como as relações são autônomas e 
+independentes entre si, Renato não poderá alegar a exceção pessoal para não pagar o título ao 
+terceiro. 
+✓ Neste caso, não importa o que aconteceu entre Renato e Cleber. O terceiro de boa-fé tem direito de 
+receber por ocasião da autonomia da relação. 
+ 
+Bloco 4 
+Obs.: no exemplo dado, a exceção pessoal entre credor e devedor não pode ser apresentada ao terceiro de 
+boa-fé. A isso se dá o nome de inoponibilidade de exceções pessoais a terceiros de boa-fé.  
+ 
+Inoponibilidade de exceções pessoais a terceiros de boa-fé: É o aspecto processual do princípio da 
+autonomia, pois descreve as matérias que poderão ser arguidas como defesa pelo devedor. Dessa forma, uma 
+pessoa que seja executada judicialmente em face de um título de crédito não poderá alegar matéria diversa 
+daquela que não tenha relação direta com o exequente. 
+ 
+Questão de concurso: 
+MPE/SP – 2023 – VUNESP – Promotor de Justiça Substituto  
+Pelos princípios que regem a circulação dos títulos de crédito e nos termos da jurisprudência dominante e 
+atual do Superior Tribunal de Justiça, é correto afirmar:   
+a) O endosso, que pode ser parcial, deve ser puro e simples, não se admitindo subordiná-lo a condição. 
+b) Comprovada a má fé do emitente do título, ou de um dos portadores precedentes, pode o devedor 
+opor ao atual portador as exceções fundadas em relação pessoal com qualquer deles. 
+c) O endossatário que recebe título de crédito por endosso-mandato e o leva a protesto só responde por 
+danos materiais e morais se extrapola os poderes de mandatário ou em razão de ato culposo próprio. 
+
+ 
+ 
+ 
+21 
+www.g7juridico.com.br 
+ 
+d) O endossatário que recebe por endosso translativo título de crédito contendo vício formal extrínseco 
+ou intrínseco não responde pelos danos decorrentes de protesto indevido. 
+e) O endosso-mandato perde eficácia com a morte do endossante. 
+ 
+Abstração 
+ 
+O título de crédito se desvincula do negócio jurídico que lhe deu origem, isto é, questões relativas a esse 
+negócio jurídico subjacente não têm o condão de afetar o cumprimento da obrigação do título de crédito. Não 
+importa a origem do título, ele existe abstratamente, completamente desvinculado da relação originária.   
+✓ O que autoriza a execução é exclusivamente o título e não a obrigação que o gerou. 
+ 
+No exemplo dado acima, quando Cleber transferiu o título ao terceiro de boa-fé, a nota promissória se 
+desvinculou/desprendeu de sua relação causal. A tal fenômeno, dá-se o nome de abstração. 
+✓ Essa situação somente ocorre quando o título de crédito circula. 
+ 
+O possuidor de boa-fé exercita um direito próprio que não pode ser restringido ou destruído pelas relações 
+ocorridas entre os possuidores anteriores e o devedor. 
+Qualquer pessoa de boa-fé, que adquira a condição de credora do título de crédito, adquire um direito novo 
+como se fosse um credor originário, não ocupando a posição do antigo credor.  
+Tal princípio é uma garantia de negociabilidade do título na medida em que a pessoa que o adquire não precisa 
+saber se o credor anterior teria ou não direito de receber o valor do título. 
+ 
+“(...) Não obstante sejam a autonomia e a abstração características dos títulos de crédito em geral, decorrendo 
+disso a inoponibilidade de exceções pessoais, são garantias que somente se justificam em caso de título posto 
+em circulação, e em relação ao terceiro de boa-fé (endossatário). Não havendo circulação, no entanto, 
+estando, pois, ainda atrelado à relação jurídica originária estabelecida entre seu emitente (sacador) e o 
+beneficiário (sacado), podem estes discutir o negócio jurídico subjacente (causa debendi). (...).” (STJ, REsp 
+1410997/SP, Rel. Ministro LAZARO GUIMARÃES (DESEMBARGADOR CONVOCADO DO TRF 5ª REGIÃO), 
+QUARTA TURMA, julgado em 24/10/2017, DJe 30/10/2017) 
+ 
+TJ/MA – 2022 – CESPE/CEBRASPE  
+  
+
+ 
+ 
+ 
+22 
+www.g7juridico.com.br 
+ 
+O título de crédito, quando posto em circulação, desvincula-se da relação fundamental originária, da obrigação 
+principal que lhe deu origem. Essa característica denomina-se 
+a) literalidade.  
+b) abstração.  
+c) autonomia. 
+d) cartularidade. 
+e) executividade. 
+Gabarito: B 
+ 
+CC, Art. 895. Enquanto o título de crédito estiver em circulação, só ele poderá ser dado em garantia, ou ser 
+objeto de medidas judiciais, e não, separadamente, os direitos ou mercadorias que representa. 
+  
+"A duplicata é título de crédito causal. Isso significa que, para sua regular constituição, deve haver uma 
+prestação de serviço. Essa causalidade, todavia, não lhe retira o caráter de abstração. Uma vez circulando o 
+título, ao endossatário não podem ser opostas as exceções. STJ. 4ª Turma. REsp 1518203-PR, Rel. Min. Luis 
+Felipe Salomão, julgado em 27/04/2021 (Info 694)." 
+ 
+✓ A duplicata é título causal e só pode ser emitida em caso de compra e venda ou prestação de serviços. 
+ 
+ 
+ 
+FGV – TJ/PE – 2024 – Juiz Substituto 
+
+ 
+ 
+ 
+23 
+www.g7juridico.com.br 
+ 
+Acerca das disposições sobre os Títulos de Crédito no Código Civil, é correto afirmar que: 
+a) consideram-se lugar de emissão e de pagamento, quando não indicados no título, respectivamente, o 
+domicílio do emitente e o do beneficiário; 
+b) consideram-se não escritas no título a cláusula de juros, a de indicação a pagamento por intervenção, a 
+proibitiva de endosso e a que dispense a observância de termos e formalidades prescritas; 
+c) o portador de título representativo de mercadoria tem o direito de transferi-lo somente por endosso, ou de 
+receber aquela independentemente de quaisquer formalidades, além da entrega do título devidamente 
+quitado;  
+d) enquanto o título de crédito estiver em circulação, só ele poderá ser dado em garantia, ou ser objeto de 
+medidas judiciais, e não, separadamente, os direitos ou mercadorias que representa; 
+e) o título de crédito, incompleto ao tempo da emissão, deve ser preenchido em conformidade com os ajustes 
+realizados, e o descumprimento dos ajustes pelos que deles participaram constitui motivo de oposição ao 
+terceiro portador. 
+Gabarito: D 
+ 
+Situação: 
+Imagine que determinada pessoa possui um cheque especial de R$ 20 mil reais. Para consegui-lo, a pessoa 
+teve que assinar um contrato de abertura de crédito. Posteriormente, a pessoa utilizou os limites do cheque 
+especial e não pagou a dívida. Nesse momento, não é possível ingressar com uma ação para executar o 
+contrato, pois o contrato de abertura de crédito não é título executivo (Súmula 233 do STJ).  
+ 
+Bloco 5 
+ 
+Súmula 233 do STJ: O contrato de abertura de crédito, ainda que acompanhado de extrato da conta-corrente, 
+não é título executivo.  
+ 
+Diante dessa situação, o professor destaca que é possível ingressar com ação monitória (Súmula 247 do STJ). 
+ 
+Súmula 247 do STJ: “O contrato de abertura de crédito em conta-corrente, acompanhado do demonstrativo 
+de débito, constitui documento hábil para o ajuizamento da ação monitória.” 
+ 
+
+ 
+ 
+ 
+24 
+www.g7juridico.com.br 
+ 
+A partir dessa situação, surgiu a Súmula 298 do STJ, afirmando que, se a nota promissória está vinculada ao 
+contrato de abertura de crédito, ela não goza de autonomia, em razão da iliquidez do título. Assim sendo, 
+como não há autonomia, é possível, por exemplo, que uma mesma exceção pessoal seja apresentada a mais 
+de um credor. 
+ 
+Súmula 298 do STJ: “A nota promissória vinculada a contrato de abertura de crédito não goza de autonomia 
+em razão da iliquidez do título que a originou” 
+ 
+Obs.: É comum o banco pedir que o devedor assine um instrumento de confissão de dívida, pois a Súmula 300 
+do STJ preceitua que tal instrumento, ainda que originário de contrato de abertura de crédito, constitui título 
+executivo extrajudicial e poderá ser objeto de execução. 
+ 
+Súmula 300 do STJ: “O instrumento de confissão de dívida, ainda que originário de contrato de abertura de 
+crédito, constitui título executivo extrajudicial.” 
+ 
+Questões de concurso: 
+(MPE-SP - 2015 - MPE-SP - Promotor de Justiça) - No tocante aos títulos de crédito, assinale a alternativa 
+correta. 
+a) A nota promissória vinculada a contrato de abertura de crédito goza de autonomia em razão da liquidez do 
+título que originou. 
+b) Como instituto típico do direito cambiário, o aval é dotado de autonomia substancial, de sorte que a sua 
+existência, validade e eficácia não estão jungidas à da obrigação avalizada. 
+c) A duplicata mercantil é exemplo típico de título não causal. 
+d) A omissão de qualquer requisito legal que tire ao escrito a sua validade como título de crédito, implicará, 
+por consequência, a invalidade do negócio jurídico que lhe deu origem. 
+e) O título de crédito poderá ser reivindicado do portador que o adquiriu de boa-fé, desde que a transmissão 
+tenha origem ilícita. 
+Gabarito: B 
+ 
+3. Conceito de título de crédito 
+Cesare Vivante – “Título de crédito é o documento necessário para o exercício do direito, literal e autônomo, 
+nele mencionado”. 
+
+ 
+ 
+ 
+25 
+www.g7juridico.com.br 
+ 
+ 
+✓ “Documento necessário” é a cartularidade. 
+✓ A característica da literalidade se refere ao princípio da literalidade (estudado anteriormente). 
+ 
+CC, art. 887: “O título de crédito, documento necessário ao exercício do direito, literal e autônomo nele 
+contido, somente produz efeito quando preencha os requisitos da lei.” 
+ 
+Questão de concurso: 
+TJRS 2018 - Assinale a alternativa que corresponde ao conceito de título de crédito disposto no artigo 887 do 
+Código Civil. 
+a) O título de crédito é o documento necessário ao exercício do direito autônomo nele contido, que somente 
+produz efeito se preenchidos os requisitos legais. 
+b) O título de crédito, documento dispensável ao exercício do direito literal e autônomo nele contido, somente 
+produz efeito quando preencha os requisitos da lei. 
+c) O título de crédito, documento necessário ao exercício do direito nele contido, produz efeito 
+independentemente de preenchidos os requisitos legais. 
+d) O título de crédito, documento necessário ao exercício do direito literal e autônomo nele contido, somente 
+produz efeito quando preencha os requisitos da lei. 
+e) O título de crédito é o documento necessário ao exercício do direito literal e autônomo nele contido, que 
+produz seus efeitos independentemente de preenchidos os requisitos legais. 
+Gabarito: D 
+ 
+CESPE - 2019 - MPE-PI - Promotor de Justiça Substituto 
+O Código Civil estabelece como título de crédito o documento necessário ao exercício literal e autônomo nele 
+contido, somente produzindo efeito quando preenchidos os requisitos previstos em lei. Com referência a esse 
+conceito e aos princípios que tratam dos títulos de crédito, é correto afirmar que 
+a) documento necessário se refere ao princípio da literalidade, pelo qual o cumprimento do direito expresso 
+no documento só se faz com a sua apresentação. 
+b) o princípio da cartularidade pode ser relativizado quando o credor receber o título de crédito em fotocópia, 
+desde que devidamente autenticada em cartório. 
+
+ 
+ 
+ 
+26 
+www.g7juridico.com.br 
+ 
+c)  princípio da autonomia preconiza que, para que o crédito possa circular, a obrigação representada pelo 
+título não dependa de mais nada do que esteja escrito no documento, desvinculando-se o negócio jurídico 
+inicialmente firmado da cártula originada. 
+d) os títulos de crédito não estão sujeitos a outros princípios ou requisitos jurídicos inespecíficos, bastando 
+que atendam aos requisitos de validade previstos em lei. 
+e) a legislação, além da literalidade de uma cártula, permite, em regra, que outros elementos constem no 
+título de crédito, desde que expressamente escritos, como ocorre com a estipulação de juros, com a proibição 
+de endosso e com a exclusão da responsabilidade por despesas. 
+Gabarito: C 
+ 
+4. Características: 
+ 
+4.1 – Negociabilidade - É uma das principais características do título de crédito. 
+O título de crédito foi criado para ser negociado. A ideia é que ele substitua a moeda e, portanto, ele deve ter 
+fácil negociação. 
+ 
+4.2 – Bens móveis (arts. 82 a 84 do CC)  
+O título de crédito é classificado como bem móvel e, por isso, pode ser objeto de penhor. 
+ 
+4.3 - Executividade – art. 784 do NCPC  
+Nos termos do art. 784, CPC, os títulos de crédito são títulos executivos extrajudiciais. 
+ 
+CPC, art.784, I: São títulos executivos extrajudiciais: 
+I - a letra de câmbio, a nota promissória, a duplicata, a debênture e o cheque; 
+(...) 
+ 
+4.4 - Obrigação quesível (querable)  
+ 
+✓ Obrigação quesível significa que é obrigação do credor procurar o devedor para poder receber o 
+pagamento do título. 
+ 
+Cabe ao credor dirigir-se ao devedor para exigir o pagamento do título no lugar nele designado.   
+
+ 
+ 
+ 
+27 
+www.g7juridico.com.br 
+ 
+Exemplo: o credor B, que recebeu o título do devedor A, transferiu o título para o credor C. Nesse caso, o 
+devedor pode  
+não saber que o título está com C, já que a circulação do título independe da vontade ou anuência do devedor. 
+ 
+O objetivo é facilitar a circulação:  o devedor pode não saber quem é o credor, ainda mais porque a circulação 
+independe de sua anuência ou autorização. 
+ 
+4.5 - OBRIGAÇÃO PRO SOLVENDO OU PRO SOLUTO 
+Direito Comercial:  O que diferencia a nota-promissória emitida em caráter "pro-soluto" da nota-promissória 
+emitida em caráter "pro-solvendo"? Aponte os efeitos de cada uma delas, em decorrência da falta de 
+pagamento, quando emitidas em razão da compra e venda de um imóvel. 
+ 
+• 
+Pro solvendo – não implica em novação no que toca à relação causal, que subsiste junto com a relação 
+cambiária, porque as duas relações coexistem. 
+Pro solvendo significa “para pagamento” e, assim, a relação causal só se extingue com o pagamento 
+do título. 
+ 
+Exemplo: 
+“A” compra um imóvel junto à construtora e dá uma nota promissória como forma de pagamento. Neste caso, 
+a nota promissória dada é pro solvendo. Neste caso, a relação causal ainda não foi quitada e somente poderá 
+haver a quitação quando ocorrer o pagamento da nota promissória. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Nota promissória 
+Relação causal: compra e venda de imóvel. 
+Como o título é “para o pagamento”, ao entregar a nota promissória 
+para a construtora, “A” não está quitando o contrato de compra e 
+venda de imóvel. 
+ 
+A relação causal somente será extinta quando ocorrer o pagamento 
+do título de crédito. 
+
+ 
+ 
+ 
+28 
+www.g7juridico.com.br 
+ 
+No exemplo dado (pro solvendo), em caso de inadimplência, é possível: 
+• 
+Ajuizar ação de execução; ou 
+• 
+Realizar a rescisão do contrato. 
+ 
+Tem natureza pro soluto quando emitido e entregue ao beneficiário visando a extinguir a obrigação que gerou 
+a sua criação, ou seja, quando dado em pagamento da relação causal. 
+Pro soluto significa “em pagamento”. 
+Neste caso, o título de crédito opera novação, pois extingue a obrigação decorrente da causa debendi. 
+ 
+Esquema exemplificativo: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Se o título é pro soluto, a entrega do título significa a quitação do contrato de compra e venda. Desse modo, 
+não pode ocorrer a rescisão do contrato. O que resta ao credor, nesta hipótese, é ajuizar a ação de execução 
+de título extrajudicial. Neste caso, a construtora não pode optar pela rescisão do contrato, pois a nota 
+promissória quitou a operação de compra e venda. 
+ 
+Atenção: Há presunção de que o título de crédito é pro solvendo, pois ele dá mais garantia ao credor e, 
+consequentemente, facilita a circulação. Para um título ser pro soluto, essa informação deve constar 
+expressamente do título. Assim, em caso de omissão, considera-se que ele tem natureza pro solvendo. 
+ 
+Processo 
+REsp 1745652 / RS 
+Nota promissória 
+(pro soluto 
+Quando há a entrega da 
+nota promissória pro 
+soluto para a construtora, 
+há uma quitação do 
+contrato de compra e 
+venda. 
+Essa NP é o pagamento da 
+relação causal. 
+ 
+Entrega da NP = quitação do contrato de compra e venda. 
+ 
+Extinção da relação causal e criação de 
+nova dívida = novação. 
+
+ 
+ 
+ 
+29 
+www.g7juridico.com.br 
+ 
+RECURSO ESPECIAL 
+2018/0025373-0 
+Relator(a) 
+Ministra NANCY ANDRIGHI (1118) 
+Órgão Julgador 
+T3 - TERCEIRA TURMA 
+Data do Julgamento 
+10/12/2019 
+Data da Publicação/Fonte 
+DJe 13/12/2019 
+“RECURSO  ESPECIAL.  PREQUESTIONAMENTO.  SÚM.  211/STJ.  NEGATIVA  DE PRESTAÇÃO  JURISDICIONAL.  
+AUSÊNCIA. AÇÃO DE RESCISÃO CONTRATUAL C/C INDENIZAÇÃO  POR  DANOS  MATERIAIS  E  COMPENSAÇÃO  
+DE  DANO  MORAL. PAGAMENTO  MEDIANTE  CHEQUES. RECIBO DE QUITAÇÃO. TÍTULOS DE CRÉDITO 
+EMITIDOS  PRO  SOLUTO.  ÔNUS  DA PROVA DO NÃO PAGAMENTO. JULGAMENTO: CPC/15.  
+1. Ação de rescisão contratual c/c indenização por danos materiais e compensação  de  dano  moral  ajuizada  
+em  06/05/2015,  da qual foi extraído  o  presente  recurso  especial, interposto em 22/08/2017 e atribuído ao 
+gabinete em 13/03/2018.  
+2. O propósito recursal é decidir sobre a negativa de prestação jurisdicional e sobre o ônus  da  prova  do  
+pagamento realizado mediante a emissão de cheques.  
+3- A  ausência de decisão acerca do dispositivo legal indicado como violado impede o conhecimento do recurso 
+especial (súm. 211/STJ).  
+4 - Devidamente  analisadas  e  discutidas  as questões de mérito, e suficientemente  fundamentado o acórdão 
+recorrido, de modo a esgotar a prestação jurisdicional, não há falar em violação do art. 1.022 do CPC/15.  
+5- Em regra, a emissão do título de crédito é pro solvendo, isto é, a simples entrega do título ao credor não 
+significa a efetivação do pagamento.   
+6- No entanto,  terá  natureza pro soluto quando emitido e entregue  ao  beneficiário visando extinguir a 
+obrigação que gerou a sua criação, ou seja, quando dado em pagamento da relação causal.  
+7- O  recibo  que certifica a quitação gera, em favor do devedor, a presunção relativa (juris tantum) do 
+pagamento, de tal modo que, se, em  momento posterior, o credor percebe que parte do pagamento ainda 
+se  encontra  em  aberto, poderá buscar a diferença, mas terá o ônus probatório de impugnar a quitação que 
+emitira anteriormente.  
+Recurso   especial   conhecido  em  parte  e,  nessa  extensão, desprovido.” 

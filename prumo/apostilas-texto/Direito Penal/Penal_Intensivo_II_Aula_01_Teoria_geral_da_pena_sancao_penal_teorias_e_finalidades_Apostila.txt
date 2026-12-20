@@ -1,0 +1,416 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO II 
+CLEBER MASSON 
+DIREITO PENAL 
+AULA 1 
+ 
+ 
+ROTEIRO DE AULA  
+ 
+ 
+Sumário 
+TEORIA GERAL DA PENA 
+1. Sanção Penal: Conceito e espécies 
+1.1. As vias do Direito Penal 
+2. Pena: teorias e finalidades 
+2.1. Teoria absoluta e finalidade retributiva 
+2.2. Teoria relativa e finalidades preventivas 
+2.3. Teoria mista e dupla (ou tríplice) finalidade 
+2.4. Teoria agnóstica 
+3. Cominação das Penas 
+3.1. Espécies de cominação  
+4. Classificação das penas 
+4.1. Quanto ao critério adotado pelo Código Penal 
+4.2. Quanto ao critério constitucional 
+5. Teoria das janelas quebradas: “Broken Windows theory” 
+6. Teoria dos testículos despedaçados: “breaking balls theory” 
+7. Abolicionismo penal 
+8. Justiça restaurativa 
+ 
+Bloco 01: 
+TEORIA GERAL DA PENA 
+1. Sanção Penal: Conceito e espécies 
+- Conceito: sanção penal é a resposta do Estado no exercício do “ius puniendi” (direito de punir) e com 
+respeito ao devido processo legal ao responsável pela prática de um crime ou de uma contravenção 
+penal. 
+ 
+- Espécies: a sanção penal é o gênero que possui como espécies a pena e a medida de segurança.  
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+ 
+1.1. As vias do Direito Penal 
+Cuidado para não confundir vias com velocidade do Direito Penal. 
+ 
+Claus Roxin afirma que o Direito Penal possui duas vias. 
+Via é o caminho, a direção. As vias do Direito Penal são as formas pelas quais o Estado responde a 
+quem violou a lei penal. 
+ 
+- 1ª via: Pena - aplicável aos imputáveis e aos semi-imputáveis sem periculosidade; 
+ 
+- 2ª via: Medida de segurança - aplicável aos inimputáveis (art. 26, caput) e aos semi-imputáveis 
+dotados de periculosidade.   
+ 
+- 3ª via: é a reparação do dano causado à vítima do crime; situações em que o Estado abre mão da 
+imposição de pena ou medida de segurança em troca da reparação do dano causado à vítima 
+(exemplo: acordo de não persecução penal - art. 28-A do CPP). 
+ 
+A composição dos danos civis prevista no artigo 74 da Lei 9.099/95 também é um exemplo de terceira 
+via do Direito Penal pois se o autor do fato realiza a reparação do dano causado à vítima no crime de 
+ação penal privada ou pública condicionada, sendo realizada a homologação em juízo deste acordo, 
+esta composição acarreta a renúncia ao direito de queixa ou representação. Desta forma, o Estado 
+deixa de punir o agente:  
+ 
+Art. 74. A composição dos danos civis será reduzida a escrito e, homologada pelo Juiz mediante 
+sentença irrecorrível, terá eficácia de título a ser executado no juízo civil competente. 
+Parágrafo único. Tratando-se de ação penal de iniciativa privada ou de ação penal pública 
+condicionada à representação, o acordo homologado acarreta a renúncia ao direito de queixa ou 
+representação. 
+ 
+2. Pena: teorias e finalidades 
+A finalidade da pena é o que o Estado busca ao punir alguém. 
+ 
+ 
+ 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+2.1. Teoria absoluta e finalidade retributiva 
+Para a teoria absoluta, a finalidade da pena é retributiva - para ela, a pena se esgota em si própria e 
+sua finalidade é punir aquele que viola a lei penal. 
+ 
+A pena é o mal justo imposto pelo Estado em resposta ao mal injusto (o crime).  
+ 
+A finalidade é retributiva porque a pena não possui nenhuma finalidade prática além de castigo, 
+vingança - caráter expiatório da pena. 
+ 
+A pena nada mais é que instrumento de vingança do Estado contra quem viola a lei penal. 
+ 
+Nessa teoria, a pena não possui qualquer finalidade prática, pois não visa prevenir a prática de novos 
+crimes. 
+ 
+Exemplo: pena, penitência e penitenciárias - confusão entre direito e religião 
+ 
+Os grandes nomes desta teoria são Kant e Hegel.  
+ 
+Kant cita como o exemplo uma ilha em que “A” era tido como líder. Contudo, “B”, um dos integrantes, 
+nada fazia para auxiliar a sobrevivência do grupo: não cassava, não pescava, não auxiliava no cultivo 
+dos alimentos etc., sendo descoberto que “B” estava furtando os alimentos das outras pessoas. 
+ 
+Com isso, “A” determinou o cumprimento de pena de um ano a “B”, sendo construída uma cela, em 
+local afastado da ilha. Ocorre que após seis meses as pessoas começam a deixar a ilha em razão da 
+maré alta, que ameaça cobrir todo seu território. O líder então explica que “B” deve ser morto ou 
+então deixado na ilha por não ter cumprido a pena total - a pena,enquanto imperativo categórico de 
+justiça deve ser integralmente cumprida sob pena de falência do Estado. 
+ 
+O professor cita que o maior exemplo dessa teoria é a pena de morte. 
+ 
+Bloco 02: 
+2.2. Teoria relativa e finalidades preventivas 
+A teoria relativa busca uma utilidade prática da pena, que é a prevenção de novos crimes. 
+ 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+Para esta teoria, a finalidade da pena é a prevenção, que pode ser geral ou especial. 
+ 
+A prevenção geral é aquela que se dirige aos demais membros da sociedade; pune-se alguém para 
+que os demais não façam o mesmo. 
+ 
+A prevenção especial é aquela que se dirige ao condenado; pune-se para que aquele condenado não 
+volte a delinquir. 
+ 
+A prevenção geral e a especial se dividem em negativa e positiva: 
+- Prevenção geral negativa: adotada por Feuerbach, com base na teoria da coação psicológica, ou 
+seja, a intimidação coletiva - Direito Penal do medo/terror, com a chamada hipertrofia do Direito Penal 
+- que cada vez mais possui crimes com penas maiores. 
+ 
+- Prevenção geral positiva: é a chamada reafirmação do Direito Penal - demonstrar à sociedade que a 
+lei geral do Estado(exemplo: não matar) prevalece sobre a lei particular do criminoso (o bem vence o 
+mal). 
+ 
+Anabela Miranda Rodrigues afirma que com a prevenção geral o Direito Penal promove a 
+instrumentalização do condenado porque ele é utilizado como exemplo para a coletividade. 
+ 
+- Prevenção especial negativa: também chamada de prevenção especial mínima, busca evitar a 
+reincidência, sendo o mínimo que o Estado busca em relação ao condenado ao aplicar a pena. 
+ 
+- Prevenção especial positiva: também chamada de prevenção especial máxima, é a ressocialização 
+do condenado.  
+ 
+A pena antes de ser ressocializadora deve ser não dessocializadora - o Estado deve se preocupar, 
+inicialmente, em não prejudicar ainda mais o caráter do condenado. 
+ 
+A crítica à prevenção especial reside no fato de que a pena acaba assumindo um caráter pedagógico, 
+por ser utilizada pelo Estado para educar o condenado, papel que não lhe pertence. 
+ 
+ 
+ 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+Finalidades da pena: 
+A pena, inicialmente, possuía finalidade retributiva (exemplo: com a pena de morte). Com a evolução 
+do Direito Penal e da sociedade, a pena passou a ter não só a finalidade retributiva, mas também a 
+finalidade preventiva (exemplo: pena de morte cumprida em praça pública) e, com essa evolução, 
+cada vez mais a pena possui finalidade preventiva embora continue sendo retributiva.  
+ 
+Desta forma, com o passar dos anos a pena terá mais ou menos finalidade preventiva ou retributiva. 
+Contudo, ela nunca vai perder a ideia de castigo, que é inerente ao conceito de pena. 
+ 
+Exemplo: caso Isabella Nardoni, em que a genitora em entrevista afirmou que sua única intenção após 
+o ocorrido era justiça.  
+ 
+2.3. Teoria mista e dupla (ou tríplice) finalidade 
+Para a teoria mista da pena, a pena tem como finalidade a retribuição e a prevenção. 
+ 
+A pena poderá ter dupla ou tripla finalidade: 
+- Finalidade dupla: retribuição e prevenção; 
+- Finalidade tripla: retribuição, prevenção geral e prevenção especial. 
+ 
+Essa é a teoria adotada pela legislação brasileira. 
+ 
+Art. 59, “caput”, do Código Penal: “O juiz, atendendo à culpabilidade, aos antecedentes, à conduta 
+social, à personalidade do agente, aos motivos, às circunstâncias e conseqüências do crime, bem como 
+ao comportamento da vítima, estabelecerá, conforme seja necessário e suficiente para reprovação e 
+prevenção do crime:” 
+ 
+O artigo 59, caput, do CP, a reprovação é a finalidade retributiva e a prevenção a finalidade preventiva. 
+Além disso, ele prevê os princípios da necessidade da pena e o princípio da suficiência da pena. 
+ 
+O STF entende que as finalidades da pena devem ser buscadas com igual intensidade pelo Estado e 
+pelo condenado. 
+ 
+ 
+ 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+Bloco 03: 
+2.4. Teoria agnóstica 
+Para a teoria agnóstica, também chamada de teoria negativa da pena, foi proposta por Zaffaroni. 
+ 
+Essa teoria revela a descrença nas finalidades da pena e afirma que sua única finalidade é a 
+neutralização do condenado - o Estado o retira do convívio social.  
+ 
+3. Cominação das Penas 
+A cominação ocorre em abstrato, sendo um trabalho do legislador. 
+ 
+A cominação da pena é a previsão em abstrato de uma pena e supõe a aplicação da pena. 
+ 
+Art. 53 do Código Penal: “As penas privativas de liberdade têm seus limites estabelecidos na sanção 
+correspondente a cada tipo legal de crime”. 
+ 
+3.1. Espécies de cominação  
+a) Isolada: o tipo penal se limita a prever uma pena. 
+ 
+Homicídio simples 
+Art. 121. Matar alguém: Pena - reclusão, de seis a vinte anos. 
+ 
+b) Cumulativa: o tipo prevê em conjunto duas espécies de penas. 
+ 
+Furto 
+Art. 155 - Subtrair, para si ou para outrem, coisa alheia móvel: 
+Pena - reclusão, de um a seis anos, e multa. 
+ 
+c) Alternativa: a lei coloca à disposição do juiz duas espécies diferentes de pena. 
+ 
+Divulgação de segredo 
+Art. 153 - Divulgar alguém, sem justa causa, conteúdo de documento particular ou de correspondência 
+confidencial, de que é destinatário ou detentor, e cuja divulgação possa produzir dano a outrem: 
+Pena - detenção, de um a seis meses, ou multa. 
+ 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+d) Paralela: cominam-se alternativamente duas modalidades da mesma pena. 
+ 
+Bigamia 
+Art. 235 - Contrair alguém, sendo casado, novo casamento: 
+Pena - reclusão, de dois a seis anos. 
+§ 1º - Aquele que, não sendo casado, contrai casamento com pessoa casada, conhecendo essa 
+circunstância, é punido com reclusão ou detenção, de um a três anos. 
+ 
+Cominação paralela x cominação alternativa: 
+Na cominação alternativa existem espécies diversas de pena (exemplo: pena privativa de liberdade e 
+multa). Na cominação paralela existem modalidades diversas da mesma pena (exemplo: no crime de 
+bigamia = pena privativa de liberdade). 
+ 
+4. Classificação das penas 
+4.1. Quanto ao critério adotado pelo Código Penal 
+Art. 32 - As penas são:  
+I - privativas de liberdade; 
+II - restritivas de direitos; 
+III - de multa. 
+ 
+4.2. Quanto ao critério constitucional 
+a) Permitidas:  
+Art. 5º, inc. XLVI - a lei regulará a individualização da pena e adotará, entre outras, as seguintes: 
+a) privação ou restrição da liberdade; 
+b) perda de bens; 
+c) multa; 
+d) prestação social alternativa; 
+e) suspensão ou interdição de direitos. 
+ 
+O art. 5º, inc. XLVI, da CF, prevê expressamente o princípio da individualização da pena e seu rol é 
+exemplificativo, de forma que o legislador pode criar outras penas nele não previstas desde 
+compatíveis com o comando constitucional. 
+ 
+ 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+b) Proibidas 
+Art. 5º, inc. XLVII - não haverá penas: 
+a) de morte, salvo em caso de guerra declarada, nos termos do art. 84, XIX; 
+b) de caráter perpétuo; (art. 65 do CP - prevê o limite máximo de quarenta anos) 
+c) de trabalhos forçados; (não se confunde com o trabalho obrigatório do preso) 
+d) de banimento; (também chamada de degredo - é a expulsão do brasileiro do território nacional) 
+e) cruéis. (penas vexatórias, ociosas) 
+ 
+Bloco 04: 
+5. Teoria das janelas quebradas: “Broken Windows theory” 
+Esta teoria tem origem nos EUA no campo da criminologia. A criminologia é a ciência que estuda as 
+causas do crime, ao passo que o Direito Penal é a ciência que estuda as consequências do crime. 
+ 
+Ela surge em 1969, na Universidade de Stanford, quando o professor Philip Zimbardo e sua equipe 
+analisam a relação entre pobreza e Direito Penal. 
+ 
+O professor e sua equipe deixaram dois carros em locais distintos, um em Palo Alto - Califórnia (local 
+rico, seguro e desenvolvido) e o outro no Bronx - Nova York (local menos desenvolvido e perigo). 
+ 
+Uma semana depois, o carro deixado no Bronx estava destruído, com vidros quebrados e todo 
+saqueado. Já o carro deixado em Palo Alto estava intacto. Diante disso, quebraram uma das janelas 
+do carro deixado em Palo Alto e quando retornaram na semana seguinte ele estava todo saqueado e 
+destruído, assim como havia ocorrido em NY.  
+ 
+Desta forma, concluíram que a pobreza não é fator determinante da prática de crimes, mas sim a 
+sensação de impunidade, de abandono e de ausência do Estado. 
+ 
+Essa teoria propõe que todo crime, por menor que seja sua pena e gravidade que apresenta, deve ser 
+punido de forma eficaz para não estimular a prática de crimes mais graves.  
+ 
+No Brasil, a Lei Maria da Penha pode ser citada como exemplo, assim como a prescrição (ela evita a 
+impunidade). 
+ 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+No ano de 1982, os pesquisadores James Wilson e George Kelling retomam o estudo e desenvolvem 
+a teoria das janelas quebradas. Para eles, o índice de criminalidade é maior em locais abandonados 
+pelo Estado (exemplo: locais muros pichados, lâmpadas quebradas, lixo na rua). 
+ 
+Em 1980, na cidade de Nova Iorque, Rudolph Giuliani assume o cargo de prefeito e implanta o 
+movimento denominado “movimento de lei e de ordem” que possui como característica uma política 
+criminal de tolerância zero. Após a implementação os índices de criminalidade despencaram. 
+ 
+6. Teoria dos testículos despedaçados: “breaking balls theory” 
+Essa teoria é desenvolvida em Chicago e se ampara, basicamente, na atividade policial concreta. 
+ 
+A polícia, ao acompanhar de perto um suspeito, inibe sua atuação criminosa. 
+ 
+Exemplo: pessoa que passa a ser monitorada pela polícia por vários dias; comandos realizado - o 
+potencial criminoso deixa a cidade.  
+ 
+Bloco 05: 
+7. Abolicionismo penal 
+O movimento do abolicionismo penal tem origem na Holanda, por meio dos estudos de Louk Hulsman, 
+e na Noruega pelos estudos de Nils Christie e Thomas Mathiesen. 
+ 
+A população de toda Holanda ou da Noruega é menor que a população da Capital de São Paulo, de 
+forma que não é possível trazer a realidade desses países e aplicá-las no Brasil. 
+ 
+Esse movimento parte das "cifras negras” do Direito Penal: crimes efetivamente cometidos que não 
+chegaram ao conhecimento do Estado ou que chegaram e não foram punidos e, dos criminosos que 
+são punidos quase nenhum cumpre a pena integralmente. 
+ 
+Diante disso, o abolicionismo propõe a descriminalização - se esses crimes são praticados mas não são 
+punidos e as sociedades continuam existindo, devem ser descriminalizadas. Para os crimes mantidos, 
+entretanto, o abolicionismo propõe a despenalização. 
+ 
+A despenalização é a retirada da pena privativa de liberdade. 
+ 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+Exemplo: atirador da Noruega. 
+ 
+Zaffaroni em sua obra “Em busca das penas perdidas” defende o abolicionismo penal. 
+ 
+Luigi Ferrajoli é o grande sistematizador do garantismo penal - obra “Direito e razão”. Para o autor, o 
+abolicionismo penal é uma utopia. 
+ 
+A partir do conceito de cifras negras do Direito Penal, algumas cores foram desenvolvidas: 
+- Cifras Douradas do Direito Penal: diz respeito aos crimes econômicos praticados que não foram 
+punidos (crimes financeiros, de lavagem de capitais e tributários). 
+ 
+- Cifras Vermelhas do Direito Penal: diz respeito aos crimes de sangue (crimes de homicídio, 
+feminicídio) que foram praticados e não chegaram ao conhecimento do Estado. 
+ 
+- Cifras Verdes do Direito Penal: utilizada em relação aos crimes ambientais que foram praticados e 
+não chegaram ao conhecimento do Estado. 
+  
+- Cifras Rosas do Direito Penal: crimes que envolvem homofobia e transfobia que, praticados, não 
+chegaram ao conhecimento do Estado. 
+ 
+8. Justiça restaurativa 
+A justiça restaurativa é um movimento que propõe uma nova forma de aplicação do Direito Penal. Ela 
+se contrapõe à chamada justiça retributiva. 
+ 
+A justiça retributiva, que é o modelo tradicional do Direito Penal, que se caracteriza pela formalidade 
+em sua aplicação - regras rígidas, procedimentos formais que abrem caminho para a teoria das 
+nulidades - sendo marcado pelo interesse público (o crime sempre ofende o interesse do Estado). Para 
+ela, a finalidade máxima do Direito Penal sempre será a aplicação da pena. 
+ 
+A justiça restaurativa, por sua vez, possui como finalidade o restabelecimento das relações entre 
+agressor e ofendido porque na maioria das vezes os crimes envolvem pessoas conhecidas ou seja, o 
+interesse privado. Ela busca a conciliação e a assistência à vítima mediante a reparação do dano que 
+lhe foi causado. 
+ 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+Exemplo: “A” e “B” são vizinhos -  em determinado dia, “A” furta uísques de “B” - para a justiça 
+restaurativa, como no exemplo não viola qualquer interesse do Estado,  a questão deve ser resolvida, 
+inicialmente, sem a atuação do Estado. 
+ 
+No sistema penal brasileiro pode ser citado como exemplo a renúncia ao direito de queixa. 
+ 
+ 

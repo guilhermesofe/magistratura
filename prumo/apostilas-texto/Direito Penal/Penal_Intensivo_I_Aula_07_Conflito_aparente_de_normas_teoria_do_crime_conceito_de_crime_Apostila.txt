@@ -1,0 +1,493 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+CLEBER MASSON 
+DIREITO PENAL 
+AULA 7 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+ 
+Sumário: 
+● 
+Princípio da consunção ou da absorção  
+● 
+Princípio da alternatividade  
+● 
+TEORIA DO CRIME – Introdução, sistemas penais e fato típico  
+● 
+Conceito de crime  
+● 
+Crime e contravenção penal  
+● 
+O art. 28 da Lei de Drogas  
+● 
+Sistemas penais  
+● 
+Sistema clássico 
+● 
+Sistema neoclássico  
+ 
+Bloco 1 
+ 
+2.5.3. Princípio da consunção ou da absorção 
+A palavra “consunção” vem do verbo consumir.  
+ 
+Neste caso, a norma consuntiva exclui a aplicação da norma consumida.  
+ 
+Questão: Qual é a norma consuntiva e qual é a norma consumida? 
+● 
+A norma consuntiva é a que prevê o fato mais amplo (o todo).  
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+● 
+A norma consumida é a que prevê o fato menos amplo (a parte). 
+ 
+Quando se pune o todo, também se pune a parte. A norma que prevê o fato mais amplo (o todo) 
+consome/absorve a norma que prevê o fato menos amplo (a parte).  
+ 
+2.5.3.1. Hipóteses 
+ 
+a) Crime progressivo:  
+Crime progressivo é aquele que, para ser praticado, o agente deve antes (e necessariamente) praticar um 
+crime menos grave. 
+ 
+Questão: O que é delito de ação de passagem? 
+O delito de ação de passagem é o crime menos grave no contexto do crime progressivo. 
+✔ Trata-se, portanto, de crime menos grave, o qual é cometido para propiciar o cometimento do crime 
+mais grave.  
+Exemplo: homicídio (crime mais grave) e lesão corporal (crime menos grave - delito de ação de 
+passagem). Não é possível matar a vítima sem feri-la. 
+ 
+Situação: imagine que o agente tenha desferido disparos na vítima antes dela morrer. Neste caso, o MP deve 
+denunciá-lo por lesão corporal e homicídio ou apenas por homicídio? 
+Apenas por homicídio, pois a lesão corporal foi um meio de execução do homicídio. Punindo o todo 
+(homicídio), o agente também está sendo punido pela parte (lesão corporal). 
+ 
+b) Progressão criminosa (mudança do dolo): 
+A progressão criminosa é caracterizada pela mudança do dolo.  
+ 
+Na progressão criminosa, o agente desejava, inicialmente, praticar um crime menos grave. Entretanto, depois 
+ele altera seu dolo e decide praticar um crime mais grave.  
+Exemplo: “A” tinha o dolo de lesionar “B” e, para tanto, bate na vítima até ela cair. Posteriormente, mas no 
+mesmo contexto fático, “A” decide matar “B”. Neste caso, “A” será processado apenas por homicídio. 
+● 
+O Direito Penal não admite o bis in idem. 
+ 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+Questão: Qual é a diferença entre crime progressivo e progressão criminosa? 
+A diferença é o dolo. 
+A diferença entre tais institutos é nítida:  
+● 
+No crime progressivo, o agente, desde o início, tinha o dolo de praticar o crime mais grave (unidade 
+do dolo). Exemplo: o agente, desde o início, queria matar a vítima e, para tanto, ele precisou feri-la. 
+● 
+Na progressão criminosa, por sua vez, opera-se uma mutação no dolo do agente. Neste caso, 
+inicialmente, o agente desejava praticar um crime menos grave, como, por exemplo, uma lesão 
+corporal. Após a prática desse crime menos grave, o agente decide praticar um crime mais grave 
+(exemplo: homicídio). 
+ 
+c) Fatos impuníveis. Diferença entre “ante factum” impunível e crime progressivo 
+Fatos impuníveis são aqueles crimes que deixam de ser punidos em razão da punição de um fato principal.  
+ 
+● 
+Esses fatos impuníveis funcionam como meio de preparação, de execução ou como mero 
+desdobramento lógico do fato principal. 
+ 
+O fato impunível pode ser de três naturezas: anterior (ou prévio), simultâneo ou posterior ao fato principal. 
+ 
+ 
+● 
+Anterior (ante factum impunível): é aquele que funciona como meio preparatório do fato/crime 
+principal. 
+ 
+Exemplo: relação entre violação de domicílio da vítima e furto.  
+Para subtrair bens que se encontram no interior de uma residência, o indivíduo também pratica violação de 
+domicílio. Nesse caso, o indivíduo responde apenas pelo furto, pois a violação de domicílio é um meio para a 
+prática do furto. 
+● 
+Obs.: O furto (crime-fim) absorve a prática da violação de domicílio (crime-meio). 
+ 
+● 
+Simultâneo (concomitante): é aquele fato praticado concomitantemente ao fato principal. 
+ 
+Exemplo: ao cometer o estupro de uma vítima em via pública, o indivíduo também pratica um ato obsceno. 
+Nesse caso, o ato obsceno funciona como meio de execução do estupro e por este fica absorvido. 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+● 
+Posterior (“post factum” impunível): é aquele ato praticado pelo agente após o fato principal e que 
+não é punido, pois funciona como mero desdobramento deste.  
+ 
+Exemplo: indivíduo furta um celular, mas o destrói, pois não consegue acessá-lo. Nesse caso, o indivíduo 
+responde somente pelo furto, pois o dano é um “post factum” impunível, absorvido pelo furto.  
+Fundamentos:  
+a) quem furta um bem quer se comportar como dono da coisa e, portanto, pode dele dispor. 
+b) tanto o furto como o dano são crimes contra o patrimônio, portanto não houve uma nova lesão patrimonial 
+com o dano. 
+ 
+Bloco 2 
+ 
+Diferença entre “ante factum” impunível e crime progressivo: 
+● 
+Em relação à diferença, no crime progressivo, o crime menos grave é obrigatório para a realização do 
+crime mais grave.  Exemplo: não há como matar sem ferir a vítima. 
+● 
+No “ante factum” impunível, o crime menos grave pode ocorrer, mas não é obrigatório, ou seja, é 
+possível praticar o crime-fim sem praticar o crime meio. A subtração de um bem que se encontra no 
+interior de uma residência, por exemplo, pode ocorrer sem a violação de domicílio. Exemplo: uso de 
+drone para furtar algo dentro de uma casa. 
+ 
+Súmula 17, STJ: “Quando o falso se exaure no estelionato, sem mais potencialidade lesiva, é por este 
+absorvido”. 
+ 
+A súmula traz o crime de falsidade documental (falsidade ideológica) e estelionato. 
+● 
+A súmula foi criada, precipuamente, para a hipótese em que o indivíduo falsificava um cheque para 
+praticar estelionato. 
+ 
+Observações sobre a súmula: 
+1ª) A súmula 17 do STJ ressalta que a falsidade documental é absorvida pelo crime contra o patrimônio 
+(estelionato).  
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+● 
+O STJ utilizou, para fazer essa súmula, o princípio da consunção. Seria uma hipótese de ante factum” 
+impunível. 
+● 
+O STJ editou essa súmula por razões de política criminal. 
+ 
+1ª) Os bens jurídicos ofendidos são diversos: a falsificação é crime contra a fé pública O estelionato é crime 
+contra o patrimônio. Assim se os bens jurídicos são diversos, as vítimas também são diversas. 
+● 
+O crime de falsidade tem como vítima a coletividade. 
+● 
+O crime de estelionato tem como vítima a pessoa lesada em seu patrimônio. 
+ 
+3 ª) O cheque é documento público por equiparação (art. 297, §2º do CP). Assim sendo, a pena por falsificação 
+de documento público é maior (2 a 6 anos de reclusão) do que a pena do estelionato (1 a 5 anos de reclusão). 
+ 
+4º) Por fim, o professor destaca que o falso não se esgota no estelionato, podendo ter mais potencialidade 
+lesiva. Exemplo: “A” falsifica um cheque e o entrega como pagamento na loja de “B”. “B”, contudo, pode 
+passar esse cheque para frente (potencialidade lesiva). 
+ 
+5ª) O STF sempre entendeu que o estelionato não absorve a falsidade de documento. Neste caso, o agente 
+deveria responder pelos dois crimes em concurso. 
+ 
+2.5.4. Princípio da alternatividade: espécies e críticas 
+Como visto antes, o princípio da alternatividade não é aceito por boa parte da doutrina. 
+O princípio da alternatividade subdivide-se em dois: 
+ 
+a) Alternatividade própria 
+É aquela que ocorre nos tipos mistos alternativos (crimes de ação múltipla ou de conteúdo variado).  
+ 
+● 
+Tipos mistos alternativos são aqueles que contêm dois ou mais núcleos (verbos) e, caso o agente 
+realize dois ou mais núcleos contra o mesmo objeto material e no mesmo contexto fático, estará 
+caracterizado um único crime. 
+ 
+Exemplo 1: “A” importa, ocultou e vendeu cocaína. Neste caso, há 1 crime de tráfico de drogas. 
+ 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+● 
+Crítica: no princípio da alternatividade própria, não há conflito aparente de normas, mas tão somente 
+um conflito dentro da própria norma penal.  
+ 
+b) Alternatividade imprópria: 
+Ela ocorre quando o mesmo fato é disciplinado por dois ou mais tipos penais.  
+ 
+● 
+Crítica: o princípio da alternatividade imprópria é uma situação de falta de técnica legislativa. É o 
+legislador tratando a mesma conduta criminosa em dois ou mais tipos penais. Portanto, não há 
+conflito aparente de normas.  
+ 
+Bloco 3 
+ 
+TEORIA DO CRIME – INTRODUÇÃO, SISTEMAS PENAIS E FATO TÍPICO 
+ 
+Inicialmente, o professor explica que, em uma prova oral, o aluno deve ser sempre respeitoso com a banca e 
+humilde. Além disso, o aluno deve entender que é a banca que deve “brilhar” e não o candidato, tanto é que 
+a disposição dos assentos em uma prova oral mostra a “superioridade” dos examinadores. 
+ 
+✔ A humildade pode conquistar os examinadores e facilitar a aprovação do candidato. 
+✔ O candidato deve ficar atento à sua postura no momento da prova. 
+ 
+1. Conceito de crime 
+ 
+O conceito de crime varia em conformidade com o critério que se adota para defini-lo, não existindo um único 
+conceito. 
+ 
+Ele pode ser definido de três formas, portanto: 
+1º) Critério material; 
+2º) Critério legal; 
+3º) Critério formal. 
+ 
+1.1. Critério material ou substancial 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+Segundo esse critério, crime é a ação ou a omissão humana* que lesa ou expõe a perigo de lesão bens jurídicos 
+penalmente tutelados. 
+ 
+*Também se refere à pessoa jurídica, nos crimes ambientais. 
+ 
+Este critério leva em consideração a relevância do mal produzido. Assim sendo, o legislador não está liberado 
+para incriminar qualquer tipo de comportamento. Ele deve tipificar como infrações penais exclusivamente as 
+condutas que causem danos ou, ao menos, coloquem em perigo bens jurídicos penalmente relevantes, assim 
+reconhecidos pelo ordenamento jurídico. 
+ 
+✔ O critério material ou substancial serve como fator de legitimação do Direito Penal.  
+ 
+1.2. Critério legal 
+ 
+De acordo com o critério legal, crime é o que a lei define como tal. 
+ 
+Previsão legal: 
+Art. 1º, Lei de Introdução ao Código Penal: “Considera-se crime a infração penal que a lei comina pena de 
+reclusão ou de detenção, quer isoladamente, quer alternativa ou cumulativamente com a pena de multa; 
+contravenção, a infração penal a que a lei comina, isoladamente, pena de prisão simples ou de multa, ou 
+ambas, alternativa ou cumulativamente”. 
+ 
+● Crime:  
+✔ Pena de reclusão ou de detenção, quer isoladamente, quer alternativa ou cumulativamente com a 
+pena de multa (diferença qualitativa). 
+✔ Os crimes possuem penas cominadas maiores do que das contravenções penais (diferença 
+quantitativa). 
+ 
+O professor destaca que pouco importa o nome dado à conduta ou a localização em que foi inserida. Se, por 
+exemplo, ele inserir na lei de contravenções penais uma figura típica punida com reclusão, ela será um crime, 
+a despeito do local em que foi inserido o dispositivo. 
+ 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+● Contravenção penal:  
+✔ Contravenção penal é a espécie de infração penal a que a lei comina pena de prisão simples ou de 
+multa: pena de prisão simples ou de multa, alternativa ou cumulativamente (diferença qualitativa). 
+✔ As contravenções penais possuem penas cominadas menores do que a dos crimes (diferença 
+quantitativa). 
+ 
+Atenção: Entre crime e contravenção penal não há diferença ontológica, pois não há uma diferença de 
+estrutura ou de natureza jurídica entre eles. 
+ 
+A diferença entre crime e contravenção penal é meramente qualitativa (qualidade das penas cominadas) e 
+quantitativa (quantidade das penas cominada). 
+ 
+O professor destaca que, há alguns anos, houve uma segunda fase de juiz federal do TRF3 que pediu para o 
+aluno discorrer sobre a competência da justiça federal nos crimes liliputianos. Diante disso, é necessário fazer 
+algumas considerações: 
+ 
+✔ Crime liliputiano é sinônimo de contravenção penal. Esta terminologia tem origem no livro “Viagens 
+de Gulliver”, no qual o personagem principal é um jornalista que viaja por um mundo imaginário e vai 
+a Liliputh, terra em que os habitantes medem apenas 15 centímetros de altura. 
+✔ A Justiça Federal não tem competência para processar e julgar contravenções penais, ainda que 
+ofendam interesses da União (art. 109, IV, CF).  
+ 
+ 
+Bloco 4 
+ 
+1.2.1. Crime e contravenção penal: sistema dicotômico (ou dualista) e sistema tricotômico 
+ 
+O Brasil adota o sistema dicotômico ou dualista. Isso porque a infração penal é gênero, do qual decorrem duas 
+espécies: o crime e a contravenção penal. 
+ 
+Em alguns países (exemplo: França), adota-se um critério tricotômico. Nesses países, a infração penal se divide 
+em 3 espécies: 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+● Crime; 
+● Delito; 
+● Contravenção penal. 
+ 
+Questão: E o delito?  
+No Brasil, delito é sinônimo de crime (em regra).  
+ 
+Cuidado: existem algumas poucas passagens em que o ordenamento jurídico utiliza a palavra “delito” como 
+sinônima de infração penal (gênero).  
+Exemplos: 
+● CF, art. 5º, XI: “a casa é asilo inviolável do indivíduo, ninguém nela podendo penetrar sem 
+consentimento do morador, salvo em caso de flagrante delito ou desastre, ou para prestar socorro, 
+ou, durante o dia, por determinação judicial”.  
+ 
+● CPP, art. 301: “Qualquer do povo poderá e as autoridades policiais e seus agentes deverão prender 
+quem quer que seja encontrado em flagrante delito”.  
+ 
+● CPP, art. 302: “Considera-se em flagrante delito quem: (...)”. 
+ 
+A razão do emprego da expressão como sinônimo de infração penal é para preservar uma tradição 
+terminológica no Brasil. 
+ 
+1.2.2. O art. 28 da Lei de Drogas 
+ 
+Lei n. 11.343/06, art. 28: “Quem adquirir, guardar, tiver em depósito, transportar ou trouxer consigo, para 
+consumo pessoal, drogas sem autorização ou em desacordo com determinação legal ou regulamentar será 
+submetido às seguintes penas: 
+I - advertência sobre os efeitos das drogas; 
+II - prestação de serviços à comunidade; 
+III - medida educativa de comparecimento a programa ou curso educativo. 
+(...)”. 
+ 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+Observe que o art. 28 da Lei 11.343/06 não traz pena de reclusão, detenção, prisão simples nem multa. 
+ 
+Quando a Lei de Drogas entrou em vigor em 2006, houve uma intensa discussão sobre o fato de o art. 28 ser 
+ou não um crime ou uma contravenção penal.  
+1ª Posição: O professor Luiz Flávio Gomes entendia que não haveria crime em razão da ausência de previsão 
+de pena de reclusão ou de detenção. Por outro lado, também não seria uma contravenção, pois não há 
+previsão de prisão simples nem multa. Segundo o autor, o art. 28 seria uma infração penal “sui generis”. 
+ 
+2ª Posição: O STF entende que o art. 28 da Lei de Drogas prevê o crime de posse de drogas para consumo 
+pessoal.  
+✔ O art. 1º da Lei de Introdução ao Código Penal traz um conceito geral de crime (genérico), aplicável 
+aos crimes em geral.  
+✔ Nesse diapasão, a Lei 11.343/2006 trouxe um conceito especial de crime, aplicável tão somente para 
+a conduta descrita no art. 28.  
+✔ O STF não acabou com o art. 28 da Lei 11.343/2006. Este artigo apenas deixou de ser aplicado nas 
+hipóteses em que a droga é a maconha. 
+ 
+1.3. Conceito formal, analítico ou dogmático 
+ 
+O conceito formal é aquele que leva em conta a estrutura do crime (elementos estruturais do crime). 
+ 
+⮚ Posição quadripartida: para essa teoria, o crime é composto de 4 elementos: 
+● Fato típico. 
+● Ilicitude. 
+● Culpabilidade. 
+● Punibilidade. 
+ 
+A posição quadripartida teve como grandes defensores Basileu Garcia (Brasil) e Giulio Battaglini (Itália).  
+✔ Essa posição não vingou porque a punibilidade não é elemento do crime, mas sim consequência do 
+crime. 
+✔ Com a prática do crime, nasce para o Estado o direito de punir. 
+ 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+Crítica: 
+A grande falha da teoria está na punibilidade. A punibilidade não é um elemento do crime, mas consequência 
+deste. Com a prática do crime, surge para o Estado o direito de punir (punibilidade), que é uma consequência 
+da prática do delito. 
+Exemplo: em um caso de prescrição da pena do crime de furto, o crime não é apagado. 
+ 
+⮚ Posição tripartida: 
+● Fato típico. 
+● Ilicitude. 
+● Culpabilidade. 
+ 
+Aquele que adota a posição tripartida pode ser: 
+● Clássico: quem é clássico, obrigatoriamente, é tripartido. 
+● Finalista: quem é finalista pode ser: 
+✔ Tripartido. 
+✔ Bipartido. 
+  
+Observação importante: o finalismo penal foi criado na Alemanha em 1930, pelos estudos de Hans Welzel. 
+Surgiu em uma estrutura tripartida (fato típico, ilicitude e culpabilidade). 
+ 
+No mundo todo, o finalismo é tripartido. No Brasil, a grande maioria dos doutrinadores adota a posição 
+tripartida. 
+ 
+Bloco 5 
+ 
+⮚ Posição bipartida  
+● Fato típico. 
+● Ilicitude. 
+ 
+Para a teoria bipartida, a culpabilidade não é elemento do crime, mas sim um pressuposto de aplicação da 
+pena. 
+ 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+Observações: 
+✔ René Ariel Dotti foi o primeiro a citar o finalismo bipartido em um artigo chamado “O incesto”. 
+✔ Posteriormente, Damásio de Jesus e Júlio Fabbrini Mirabete difundiram o finalismo bipartido no Brasil. 
+✔ O finalismo bipartido é uma criação brasileira (a partir da Reforma da Parte Geral do CP). 
+ 
+O professor destaca que, antes do art. 13 do CP, está escrito: “Título II – Do crime”. Quando o CP trata de 
+institutos ligados ao fato típico e à ilicitude, ele fala “Do Crime”.   
+Antes do art. 26, há o “Título III – Da imputabilidade penal”. 
+ 
+✔ Quando o Código Penal trata de elementos ligados ao fato típico e à ilicitude, ele fala “do crime”. 
+Quando o Código Penal trata da culpabilidade, ele fala “da imputabilidade penal” (e não “do crime”). 
+✔ Assim sendo, o Código Penal, com a reforma da Parte Geral em 1984, teria adotado o viés finalista. 
+ 
+Questão:  Qual é a posição adotada pelo CP? Posição bipartida ou tripartida?  
+Segundo o professor, o Código Penal não adota nenhuma delas.  
+ 
+Obs.: Segundo o professor, para concurso público, o aluno deve tomar cuidado porque as provas, geralmente, 
+não são opinativas, mas sim informativas. Assim sendo, caso seja questionado sobre o tema, o aluno deve 
+expor ambas as posições, mas não deve adotar nenhuma. 
+Se o examinador pedir a posição do aluno, este deve adotar uma posição institucional (caso não saiba a posição 
+do examinador). 
+ 
+2. Sistemas penais 
+Os sistemas penais dizem respeito à evolução do Direito Penal, em especial, à evolução da Teoria do Crime. 
+ 
+A evolução do Direito Penal e a análise dos sistemas penais passam pelo estudo da conduta e da culpabilidade. 
+ 
+2.1. Sistema clássico 
+Principais representantes: Liszt, Beling e Radbruch. 
+Esses autores não se autointitularam como clássicos. 
+ 
+A expressão “sistema clássico” foi cunhada pelos finalistas e não pelos adeptos do sistema clássico. 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+✔ O professor destaca que o nome “clássico” foi dado pelos finalistas como algo pejorativo, de modo a 
+chamar o sistema “clássico” de ultrapassado/velho. 
+ 
+2.2. Sistema neoclássico (ou Neokantista) 
+O sistema neoclássico surgiu na Alemanha, no ano de 1907, pelos estudos de Reinhart Frank. 
+ 
+O sistema neoclássico é um “aperfeiçoamento” do sistema clássico.  
+ 
+Obs.: O professor destacou que o nome “Neokantista” é muito utilizado para denotar esse sistema. 
+Entretanto, Kant não foi um penalista, mas sim um filósofo que versou sobre a teoria da pena. 
+ 
+Os dois grandes pilares de todos os sistemas penais são: conduta e culpabilidade. 
+ 
+ 

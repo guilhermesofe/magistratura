@@ -1,0 +1,401 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+  
+ 
+ 
+ 
+INTENSIVO II 
+MONICA QUEIROZ 
+DIREITO CIVIL 
+AULA 7 
+ 
+ 
+ROTEIRO DE AULA  
+ 
+Sumário 
+POSSE 
+Teorias explicativas da posse: 
+1) Teoria Subjetiva da Posse (Savigny) 
+2) Teoria Objetiva da Posse (Ihering) 
+3) Teorias Sociológicas da Posse (Hernandez Gil e Sílvio Perozzi) 
+Desdobramento da posse 
+Vícios da posse 
+1) Vícios objetivos da posse 
+2) Vícios subjetivos da posse 
+EFEITOS DA POSSE: 
+1) Direito à autotutela/autodefesa 
+2) Responsabilidade pela perda/deterioração da coisa 
+3) Direito aos frutos  
+4) Direito à usucapião 
+5) Direito às benfeitorias  
+6) Direito às ações possessórias  
+ 
+POSSE 
+Teorias explicativas da posse: 
+1) Teoria Subjetiva da Posse (Savigny):  
+ 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+- Corpus: é o poder físico sobre a coisa; 
+- Animus: é a intenção de dono. 
+ 
+Para essa teoria, possuidor é aquele que apresenta poder físico sobre a coisa e a intenção de dono 
+(exemplo: o locatário não é possuidor porque não possui animus). 
+ 
+A crítica a essa teoria está no fato de que um locatário não pode ser considerado como possuidor, mas 
+um ladrão sim. 
+ 
+2) Teoria Objetiva da Posse (Ihering) 
+ 
+ 
+ 
+Para essa teoria, para a pessoa ser considerada possuidora ela deve ter apenas o poder físico sobre a 
+coisa. 
+ 
+- Posse = visibilidade de domínio. 
+A palavra domínio deve ser interpretada como sinônimo de propriedade. Assim, posse é aquilo que 
+parece propriedade. 
+ 
+Exemplo: se uma pessoa está usando um relógio ela é a possuidora (embora ele possa ser de sua irmã 
+ou mãe). 
+ 
+Possuidor é a pessoa que parece proprietário. 
+ 
+Essa é a teoria adotada pelo CC/02: 
+Art. 1.196, CC: “Considera-se possuidor todo aquele que tem de fato o exercício, pleno ou não, de 
+algum dos poderes inerentes à propriedade.” 
+ 
+Obs.: o CC/02 adota Savigny (Teoria Subjetiva da Posse) quando trata da usucapião por exigir como 
+requisito o animus. 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+ 
+3) Teorias Sociológicas da Posse (Hernandez Gil e Sílvio Perozzi): 
+- Aquele que der a destinação social ao bem da vida será o possuidor.  
+- Preconizam que a posse tem autonomia em face da propriedade. 
+ 
+Para as outras teorias, a propriedade é vista como algo maior que a posse. As teorias sociológicas não 
+concordam com essa análise. Para ela, o possuidor deve ser considerado aquele que atribui finalidade 
+em relação ao bem da vida (função social). 
+ 
+O CC/02 adota as teorias sociológicas no art. 1.228, §§ 4° e 5° (desapropriação judicial), art. 1.238, p.ú 
+(usucapião extraordinária), art. 1.242, p.ú (usucapião ordinária). 
+ 
+Aquisição da posse: 
+Art. 1.204. Adquire-se a posse desde o momento em que se torna possível o exercício, em nome próprio, 
+de qualquer dos poderes inerentes à propriedade. (teoria objetiva da posse) 
+ 
+Bloco 02: 
+Art. 1.205. A posse pode ser adquirida: 
+I - pela própria pessoa que a pretende ou por seu representante; 
+II - por terceiro sem mandato, dependendo de ratificação. 
+(III - Constituto possessório) 
+ 
+Constituto possessório 
+O constituto possessório é a inversão no título da posse. Antes possuía a um título e depois passa-se 
+a possuir sobre outro título. 
+ 
+Exemplo: “A” vende seu apartamento para “B” com a cláusula constituti de que “B” deve alugar o 
+imóvel para ele - nesse caso, “A” possuía o título de proprietária e passa a possuir sob o título de 
+locatária.  
+ 
+Desdobramento da posse 
+- Propriedade Plena ou Alodial: 
+A propriedade plena ou alodial ocorre quando o proprietário concentra em suas mãos as faculdades 
+de usar, gozar, dispor e reaver as coisas. 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+ 
+Ao alugar um apartamento, o locador realiza um desdobramento da posse. 
+ 
+Ao transferir as faculdades usar e gozar, o terceiro passa a atuar como possuidor direto. Por ficar com 
+as faculdades de dispor e reaver, o proprietário passa a ser o possuidor indireto, de forma que a 
+propriedade plena ou alodial deixa de existir. 
+ 
+Exemplo: no contrato de locação, o locatário passa a ser o possuidor direto e o locador o possuidor 
+indireto; no contrato de comodato, o comodatário passa a ser o possuidor direto e o comodante o 
+possuidor indireto. 
+ 
+  
+ 
+ 
+Também é possível que exista o desdobramento de posse em relações de direito real. 
+Exemplo: no usufruto existem duas figuras: o nu proprietário, que possui as faculdades de usar e gozar 
+da coisa (posse indireta), e o usufrutuário que possui as faculdade de reaver e dispor da coisa (posse 
+direta). 
+ 
+O desdobramento da posse também pode ser chamado de posse paralela. 
+ 
+Características da posse direta: 
+- Temporariedade; 
+ 
+- Posse direta não anula a indireta (por esse motivo, o locatário, o comodatário e o usufrutuário não 
+podem usucapir o bem); 
+ 
+- Subordinação. 
+ 
+Obs.: embora doutrina apresente a subordinação como característica da posse direta, é possível que 
+em determinadas situações o possuidor direto ingresse com ação possessória em desfavor do 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+possuidor indireto porque para isso basta que a pessoa seja possuidora. Da mesma forma, é possível 
+que o possuidor indireto ingresse em juízo contra o possuidor direto.  
+ 
+Exemplo: “A” empresta sua casa de praia para “B” e no contrato de comodato fica estabelecido o 
+prazo de seis meses - se depois de três meses “A” (possuidor indireto) retira tudo “B” da casa de praia, 
+“B” (possuidor direto) pode ingressar como ação possessória para ser reintegrado na posse. 
+ 
+Art. 1.197. A posse direta, de pessoa que tem a coisa em seu poder, temporariamente, em virtude de 
+direito pessoal, ou real, não anula a indireta, de quem aquela foi havida, podendo o possuidor direto 
+defender a sua posse contra o indireto. (e vice versa) 
+ 
+O desdobramento da posse também pode ser chamado de bipartição da posse. 
+ 
+ 
+ 
+- Composse - art. 1.199 do CC: é a posse simultânea que se dá no mesmo nível. 
+Exemplo: as cinquenta famílias que ocupam um terreno possuem a posse direta - nesse caso não há 
+desdobramento da posse. 
+ 
+- Condomínio - art. 1.314 e ss. do CC: é a propriedade em comum. 
+ 
+Sempre que há um condomínio também haverá uma composse e vice versa?  
+R: Não necessariamente. 
+ 
+Exemplo 01: o pai falece e deixa um apartamento para seus três filhos, que moram no bem - nesse 
+caso há condomínio e composse. 
+ 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+Exemplo 02: o pai falece, deixa um apartamento para seus três filhos e apena o mais novo nele reside 
+- nesse caso há condomínio e, mas não a composse. 
+ 
+Exemplo 03: cinquenta famílias que ocupam um terreno - nesse caso há composse, mas não o 
+condomínio. 
+ 
+Bloco 03: 
+Não confundir posse com detenção: 
+ 
+ 
+Usucapião 
+Ações possessórias 
+POSSE 
+Sim 
+Sim 
+DETENÇÃO 
+Não 
+Não 
+  
+Situação 01: “A” possui duas vagas de garagem e permite a seu vizinho estacionar em uma delas - 
+nesse caso o vizinho não conseguirá usucapir a vaga ou ação de reintegração de posse. 
+ 
+Hipóteses de detenção: 
+a) Servidor ou fâmulo da posse (art. 1.198, CC): aquele que pratica atos de posse em nome alheio. 
+Exemplo: caseiro de um sítio, motorista particular. 
+ 
+b) Atos de permissão ou tolerância (art. 1.208, 1ª met, CC): não induzem a posse, mas sim a mera 
+detenção. 
+ 
+- Permissão: autorização prévia e expressa; 
+- Tolerância: é uma autorização tácita. 
+ 
+Esse foi um dos argumentos utilizados pelo STJ ao decidir que os descendentes que ocupam o imóvel 
+deixado pelo de cujus não podem pretender a usucapião - solidariedade e situação de tolerância. 
+ 
+c) Atos de violência ou clandestinidade, enquanto não cessados (art. 1.208, 2ª. met., CC). 
+ 
+Enquanto houver violência ou clandestinidade há detenção. Cessada a violência ou clandestinidade 
+passa a existir uma posse injusta. 
+ 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+d) Bens públicos (art. 100, CC): há mera detenção em caso de bem público comum e especial. 
+ 
+Obs.: a posse é admitida em caso de ocupação de bem público dominical - mas não a usucapião 
+ 
+Vícios da posse 
+1) Vícios objetivos da posse: a posse pode ser justa ou injusta. 
+ 
+- Posse justa: aquela adquirida em conformidade com o direito. 
+Exemplo: posse que decorre de contrato de locação. 
+ 
+- Posse injusta: aquela que não é adquirida em conformidade com o direito - aqui existem os vícios 
+objetivo da posse. 
+ 
+A posse é injusta quando adquirida mediante violência, clandestinidade ou precariedade. 
+Exemplo de clandestinidade: pessoa que toma posse de uma casa de praia fora da temporada. 
+ 
+A precariedade ocorre quando ao término de uma relação jurídica a pessoa não devolve algo que 
+deveria ser devolvido - há abuso de direito. 
+Exemplo: não sair do imóvel após o término do contrato de locação 
+ 
+Bloco 04: 
+2) Vícios subjetivos da posse: a posse pode ser de boa-fé ou de má-fé. 
+ 
+- Posse de boa-fé: ocorre quando o possuidor não sabe do vício que macula sua posse. 
+Exemplo: “A” pretende adquirir determinado terreno, procura o dono e depois descobre se tratar de 
+estelionatário. 
+ 
+- Posse de má-fé: ocorre quando a pessoa sabe que está no lugar errado - aqui existem os vícios 
+subjetivos da posse. 
+Exemplo: invadir terreno que não é seu. 
+ 
+Uma pessoa de boa-fé que possui a posse pode vir a ser possuidora de má-fé: isso ocorre com a 
+citação. 
+ 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+Art. 1.202. “A  posse de boa-fé só perde este caráter no caso e desde o momento em que as 
+circunstâncias façam presumir que o possuidor não ignora que possui indevidamente.” 
+ 
+ 
+ 
+Com a CITAÇÃO, a posse de boa-fé passa a ser posse de má-fé. 
+ 
+EFEITOS DA POSSE: 
+1) Direito à autotutela/autodefesa: 
+Art. 1.210, §1º, CC: O possuidor turbado, ou esbulhado, poderá manter-se ou restituir-se por sua 
+própria força, contanto que o faça logo; os atos de defesa, ou de desforço, não podem ir além do 
+indispensável à manutenção, ou restituição da posse. 
+ 
+É a legítima defesa do Direito Penal; possui como requisitos a imediaticidade e a proporcionalidade. 
+ 
+Obs.: o detentor também possui o direito à autotutela/autodefesa. 
+ 
+2) Responsabilidade pela perda/deterioração da coisa:   
+Art. 1.217. O possuidor de boa-fé não responde pela perda ou deterioração da coisa, a que não der 
+causa. 
+ 
+Art. 1.218. O possuidor de má-fé responde pela perda, ou deterioração da coisa, ainda que acidentais, 
+salvo se provar que de igual modo se teriam dado, estando ela na posse do reivindicante. (exemplo: 
+um raio que caiu na fazenda e causou estragos) 
+ 
+3) Direito aos frutos:  
+Art. 1.214. O possuidor de boa-fé tem direito, enquanto ela durar, aos frutos percebidos. 
+Parágrafo único. Os frutos pendentes ao tempo em que cessar a boa-fé devem ser restituídos, depois 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+de deduzidas as despesas da produção e custeio; devem ser também restituídos os frutos colhidos 
+com antecipação. (evita o enriquecimento indevido). 
+ 
+Art. 1.215. Os frutos naturais e industriais reputam-se colhidos e percebidos, logo que são separados; 
+os civis reputam-se percebidos dia por dia. 
+ 
+Exemplo de frutos civis: juros e aluguéis. 
+ 
+Art. 1.216. O possuidor de má-fé responde por todos os frutos colhidos e percebidos, bem como pelos 
+que, por culpa sua, deixou de perceber, desde o momento em que se constituiu de má-fé; tem direito 
+às despesas da produção e custeio. 
+ 
+4) Direito à usucapião: vide aulas anteriores. 
+ 
+Bloco 05: 
+5) Direito às benfeitorias: 
+As benfeitorias são as obras ou despesas realizadas na coisa com a finalidade de: 
+- Conservação - benfeitoria necessária - §§ do art. 96;  
+- Melhoramento - benfeitoria útil; ou  
+- Embelezamento -benfeitoria suntuária/voluptuária. 
+ 
+O direito ao ressarcimento depende da benfeitoria realizada e da boa ou má-fé do possuidor. 
+das benfeitorias. 
+ 
+ 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+O possuidor de boa-fé que realiza benfeitorias necessárias ou úteis possui direito a indenização e de 
+reter a coisa até que seja realizado o pagamento. Em relação às benfeitorias voluptuárias, embora não 
+exista direito a indenização, mas apenas o de levantamento desde que não deteriore a coisa, pode o 
+reivindicante realizar o pagamento para com ela ficar. 
+ 
+Obs.: o possuidor de má-fé possui direito à indenização, mas não pode reter a coisa. 
+ 
+Art. 1.219. O possuidor de boa-fé tem direito à indenização das benfeitorias necessárias e úteis, bem 
+como, quanto às voluptuárias, se não lhe forem pagas, a levantá-las, quando o puder sem detrimento 
+da coisa, e poderá exercer o direito de retenção pelo valor das benfeitorias necessárias e úteis. 
+ 
+Art. 1.220. Ao possuidor de má-fé serão ressarcidas somente as benfeitorias necessárias; não lhe 
+assiste o direito de retenção pela importância destas, nem o de levantar as voluptuárias. 
+ 
+Art. 1.221. As benfeitorias compensam-se com os danos, e só obrigam ao ressarcimento se ao tempo 
+da evicção ainda existirem. 
+ 
+A palavra evicção no art. 1.221 é utilizada de forma incorreta - deveria ter sido utilizada a palavra 
+reivindicação. 
+ 
+Art. 1.222. O reivindicante, obrigado a indenizar as benfeitorias ao possuidor de má-fé, tem o direito 
+de optar entre o seu valor atual e o seu custo; ao possuidor de boa-fé indenizará pelo valor atual. 
+ 
+6) Direito às ações possessórias  
+O possuidor possui legitimidade para ajuizar as ações possessórias. 
+ 
+AÇÕES PETITÓRIAS 
+AÇÕES POSSESSÓRIAS 
+Busca-se a tutela da posse com base no direito de 
+propriedade. 
+Busca-se a tutela da posse com base no simples fato 
+da posse. 
+Legitimidade: proprietário. 
+Legitimidade: possuidor. 
+São 
+elas:
+a) Imissão na posse: o proprietário busca uma posse 
+que 
+nunca 
+teve 
+anteriormente;
+b) Reivindicatória: o proprietário busca uma posse 
+que já teve um dia e veio a perdê-la. 
+São elas: 
+a) Reintegração de posse; 
+b) Manutenção de posse; 
+c)  Interdito proibitório. 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+  
+Obs.: as ações possessórias também são chamadas de interditos possessórios. O interdito proibitório 
+é uma espécie de interdito possessório (ação possessória). 
+ 
+ 

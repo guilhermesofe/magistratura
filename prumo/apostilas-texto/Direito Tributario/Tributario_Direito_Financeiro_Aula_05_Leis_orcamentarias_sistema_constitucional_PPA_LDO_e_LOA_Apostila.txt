@@ -1,0 +1,3654 @@
+ 
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+DISCIPLINAS COMPLEMENTARES 
+DIREITO FINANCEIRO 
+ROBERTO BALDACCI 
+AULA 5 
+ 
+ 
+ROTEIRO DE AULA 
+LEIS ORÇAMENTÁRIAS — PPA, LDO E LOA 
+1. SISTEMA CONSTITUCIONAL ORÇAMENTÁRIO 
+ORÇAMENTAÇÃO NA LEGISLAÇÃO BRASILEIRA 
+Obs. antes da CF, havia a previsão anual e, em algumas, falava-se em programação plurianual. Não 
+havia uma lei sobre o PPA para 4 anos, fator que trazia muita insegurança. Lógica baseada na prática 
+do dia a dia, dependendo da boa vontade política. 
+Obs. As políticas públicas exigem planejamento de curto, médio e longo prazo, pois algumas 
+demandam muito tempo para sua execução, como uma restauração da infraestrutura de 
+mobilidade por exemplo. 
+Obs. O PPA é inovação da CF (a LOA já existia), trazendo um efetivo planejamento vinculativo para 
+médio/longo prazo. Isso trouxe maior controle, transparência e democracia para a gestão dos 
+recursos públicos  
+ 
+A orçamentação pública consiste no conjunto de normas constitucionais e legais que disciplinam a 
+elaboração, aprovação, execução, controle e avaliação do orçamento público, entendido como o 
+instrumento jurídico-político por meio do qual o Estado planeja e autoriza a arrecadação de receitas 
+e a realização de despesas em determinado período. 
+ 
+
+ 
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+* Pontos centrais cobrados em prova: 
+iniciativa privativa do Executivo; 
+sistema integrado (PPA → LDO → LOA); 
+natureza formalmente legal e materialmente política dessas leis. 
+ 
+O ciclo orçamentário corresponde ao conjunto de fases sucessivas e interdependentes pelas quais 
+passa o orçamento público, desde sua formulação inicial até o controle e avaliação final, 
+abrangendo atos do Poder Executivo, do Poder Legislativo e dos órgãos de controle. 
+ 
+Trata-se de um processo contínuo, que não se confunde com o exercício financeiro, pois um 
+orçamento pode estar sendo elaborado, executado e controlado simultaneamente, em exercícios 
+distintos. 
+ 
+Base constitucional 
+• Constituição Federal, arts. 165 a 169. 
+• Lei nº 4.320/1964. 
+• LRF — LC nº 101/2000. 
+• LC nº 200/2023 — Regime Fiscal Sustentável. 
+ 
+Estrutura do sistema 
+A Constituição organiza um sistema integrado de planejamento, orçamento, execução, 
+transparência e controle. 
+ 
+Instrumentos centrais 
+• PPA — planejamento de médio prazo. 
+• LDO — conexão entre planejamento e orçamento anual. 
+• LOA — autorização anual da receita e da despesa. 
+ 
+PPA - Normalmente contém: 
+✔ diretrizes, 
+✔ objetivos, 
+
+ 
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+✔ metas, 
+programas 
+ 
+É a lei com maior densidade normativa no sistema orçamentário. 
+Contém: 
+✔ metas fiscais, 
+✔ critérios de limitação de empenho, 
+✔ regras para alteração da LOA, 
+✔ condições para transferências. 
+ 
+Regra geral: possui forte conteúdo concreto. 
+Excepcionalmente, admite controle abstrato quando: 
+✔ cria normas gerais, 
+✔ altera regime jurídico, 
+✔ viola regras constitucionais explícitas (ex.: vinculações, mínimos constitucionais, 
+competência de elaboração/tramitação, etc...). 
+ 
+O ciclo constitucional de planejamento corresponde ao percurso que se inicia com a elaboração do 
+Plano Plurianual (PPA) e se encerra com a concretização dos resultados previstos e planejados. Esse 
+plano é implementado por meio da execução de quatro Leis Orçamentárias Anuais (LOAs), cada uma 
+delas elaborada de forma vinculada ao PPA e orientada pelas respectivas Leis de Diretrizes 
+Orçamentárias (LDOs). 
+ 
+Atualização 2025/2026 
+LDO 2026: Lei nº 15.321/2025. 
+LOA 2026: Lei nº 15.346/2026. 
+ 
+1.2 ESTRUTURA LÓGICA DO SISTEMA 
+
+ 
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+ 
+ 
+1.3 MODELOS DE ORÇAMENTO 
+A evolução dos modelos orçamentários acompanha a transformação das funções do Estado. 
+Modelo clássico 
+• função predominantemente política, contábil e autorizativa; 
+• foco no controle do Executivo; 
+• centralidade na legalidade formal do gasto. 
+ 
+Modelos contemporâneos 
+O orçamento passou a incorporar: 
+• planejamento; 
+• gestão por programas; 
+• avaliação de resultados; 
+• indicadores; 
+• transparência; 
+• sustentabilidade fiscal 
+. 
+Ponto de prova 
+O orçamento moderno não é mera autorização contábil. É instrumento jurídico, fiscal, econômico e 
+democrático de direção das políticas públicas. 
+ 
+1.3.2 ORÇAMENTO TRADICIONAL OU CLÁSSICO 
+Características centrais 
+Modelo liberal clássico, voltado ao controle político do Poder Executivo. 
+ 
+
+ 
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+Ênfase 
+• objeto do gasto; 
+• legalidade formal; 
+• autorização legislativa; 
+• contenção de abusos do Executivo. 
+ 
+Características técnicas 
+• preocupação contábil; 
+• ausência de planejamento integrado; 
+• ausência de metas e indicadores; 
+• baixa conexão entre gasto e resultado. 
+ 
+Deficiência principal 
+Não permite avaliar eficiência, efetividade ou impacto das políticas públicas. 
+ 
+ORÇAMENTO TRADICIONAL — ESTRUTURA E LIMITES 
+Estrutura típica 
+O orçamento era organizado principalmente por: 
+• órgãos; 
+• unidades administrativas; 
+• natureza do gasto. 
+ 
+Finalidade histórica 
+Impedir abusos do Executivo em contexto de liberalismo clássico e separação rígida de poderes. 
+ 
+Limitações 
+• não mede eficiência; 
+• não mede resultados; 
+• não identifica impacto social; 
+• não vincula orçamento a metas programáticas. 
+ 
+Conclusão 
+
+ 
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+É modelo insuficiente para o Estado Social, que exige planejamento, políticas públicas e controle 
+por resultados. 
+ 
+1.3.4 ORÇAMENTO-PROGRAMA 
+Modelo vigente no Brasil 
+Adotado pela Constituição de 1988, pela Lei nº 4.320/1964 e pela lógica contemporânea do 
+planejamento público. 
+ 
+Características centrais 
+Integra: 
+• planejamento; 
+• orçamento; 
+• execução; 
+• avaliação; 
+• controle. 
+ 
+Estrutura lógica 
+O orçamento passa a ser organizado por: 
+• programas; 
+• ações; 
+• objetivos; 
+• metas; 
+• indicadores. 
+ 
+Ponto de prova 
+O orçamento-programa permite avaliar não apenas quanto se gastou, mas para quê, com qual 
+objetivo e com quais resultados. 
+ 
+ELEMENTOS ESSENCIAIS 
+ 
+
+ 
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+ 
+ 
+Obs. orçamento programa: o sistema de planejamento e programação orçamentária vai estabelecer 
+a programação do cumprimento dos deveres estatais, do atingimento e atendimento das 
+necessidades públicas, bem como o preenchimento dos elementos maiores dos direitos 
+fundamentais para a coletividade  
+ 
+1.3.5 ORÇAMENTO BASE ZERO — OBZ 
+Conceito 
+Modelo segundo o qual cada despesa deve ser justificada a cada ciclo orçamentário, sem presunção 
+automática de continuidade. 
+ 
+Característica central 
+Não parte da ideia de que o gasto anterior deve ser preservado. 
+ 
+Finalidades 
+• revisão estrutural de gastos; 
+• eliminação de despesas ineficientes; 
+• racionalização fiscal; 
+• priorização de políticas com maior valor público. 
+ 
+Diferença essencial 
+• orçamento incremental: usa a base anterior e aplica ajustes marginais; 
+• orçamento base zero: reavalia a necessidade da despesa desde o início. 
+
+ 
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+Bloco 2 
+ 
+1.3.6 ORÇAMENTO INCREMENTAL 
+Conceito 
+Modelo em que o orçamento do exercício anterior serve como base para o orçamento seguinte, 
+com acréscimos ou reduções marginais. 
+ 
+Vantagens 
+• simplicidade operacional; 
+• previsibilidade administrativa; 
+• menor custo técnico de elaboração. 
+ 
+Problema central 
+Pode perpetuar ineficiências históricas e despesas sem avaliação real de necessidade. 
+ 
+Ponto de prova 
+É o modelo mais comum na prática administrativa, mas não é o modelo ideal sob a lógica de 
+avaliação de desempenho. 
+ 
+1.3.7 ORÇAMENTO PARTICIPATIVO 
+Conceito 
+Modelo político-administrativo baseado na participação popular na definição de prioridades 
+orçamentárias. 
+ 
+Finalidades 
+
+ 
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+• democratização da gestão; 
+• ampliação do controle social; 
+• legitimação das escolhas públicas; 
+• aproximação entre orçamento e demandas locais. 
+ 
+Obs. lembrar de accountability: 
+- para a ONU é um indicativo de gestão democrática do orçamento 
+- focada na responsabilidade de planejar e executar receitas e despesas  
+- obrigatória prestação de contas  
+- responsabilização de quem cometeu desvios ou abusos 
+- Vertical: cidadão fiscalizando e controlando a máquina pública e o administrador  
+-  Societal (transversal): exercida por entidades de iniciativa privadas especiosamente constituídas 
+para fiscalização e controle financeiro  
+- Horizontal: não interessa a estrutura administrativa para fins de accountability; ente estatal 
+fiscalizando ente estatal, independente de existir hierarquia 
+ 
+A Accountability é concebida em 3 formas: 
+● Accountability Vertical; 
+● Accountability Horizontal; 
+● Accountability Diagonal 
+ 
+A. Accountability Vertical 
+ 
+Conceito: mecanismos de responsabilização do governante perante os cidadãos por meio de 
+eleições periódicas e livres. 
+ 
+Características: 
+● Relaciona-se ao processo eleitoral. 
+● Os cidadãos premiam ou punem os agentes políticos. 
+● Exemplo: não reeleger um político por mau uso de verbas públicas. 
+  
+B. Accountability Societal 
+ 
+Conceito: mecanismos de pressão e fiscalização direta da sociedade civil organizada sobre os 
+governantes, fora do processo eleitoral. 
+ 
+
+ 
+ 
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+Instrumentos: 
+● Atuação de ONGs, associações, mídia, movimentos sociais, conselhos de políticas públicas. 
+● Denúncias, ações judiciais, controle social sobre o orçamento participativo, audiências 
+públicas etc. 
+ 
+Base legal: 
+● CF/88, art. 1º (todo poder emana do povo) 
+● Lei de Responsabilidade Fiscal (LC 101/2000), art. 48 (incentivo à participação popular) 
+ 
+C. Ação Popular 
+ 
+Conceito: instrumento judicial de controle social que permite a qualquer cidadão anular atos lesivos 
+ao patrimônio público, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e 
+cultural. 
+ 
+Base legal: 
+● Art. 5º, LXXIII, da CF/88 
+● Lei nº 4.717/1965 
+ 
+Exemplo: cidadão ajuíza ação contra contrato superfaturado de obras públicas. 
+ 
+D. Transparência Ativa (Art. 8º da LAI) 
+ 
+Conceito: obrigação da Administração Pública de divulgar de forma proativa informações de 
+interesse coletivo ou geral, independentemente de solicitação. 
+ 
+Base legal: 
+● Lei de Acesso à Informação (Lei nº 12.527/2011), art. 8º. 
+ 
+Exemplos de informações obrigatórias: 
+● Estrutura organizacional e competências 
+● Endereços e telefones das unidades 
+● Programas, projetos, ações e metas 
+● Execução orçamentária e financeira 
+● Licitações e contratos 
+ 
+Natureza jurídica 
+Não substitui o processo constitucional orçamentário. 
+ 
+Conclusão 
+
+ 
+ 
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+A participação popular pode influenciar prioridades, mas PPA, LDO e LOA continuam submetidos ao 
+procedimento constitucional próprio. 
+ 
+1.3.8 ORÇAMENTO IMPOSITIVO 
+Conceito 
+Modelo em que determinadas programações possuem execução obrigatória, observados limites 
+constitucionais, impedimentos técnicos e disponibilidade fiscal. 
+ 
+Evolução constitucional 
+• EC nº 86/2015 — emendas individuais impositivas. 
+• EC nº 100/2019 — emendas de bancada estadual. 
+• EC nº 105/2019 — transferências especiais, chamadas emendas PIX. 
+ 
+Situação atual 
+O Brasil possui modelo parcialmente impositivo. 
+ 
+Atualização indispensável 
+A execução das emendas deve observar LC nº 210/2024, Resoluções CN nº 1 e 2/2025 e decisões do 
+STF na ADPF 854, com transparência, rastreabilidade e prestação de contas. 
+ 
+EMENDAS IMPOSITIVAS (TRATAMENTO EXAUSTIVO) 
+15.1 Conceito 
+Emendas impositivas são aquelas cuja execução orçamentária é obrigatória, dentro dos limites 
+constitucionais e fiscais. 
+Giacomoni: “as emendas impositivas relativizam o caráter autorizativo do orçamento”. 
+15.2 Fundamentos constitucionais 
+딇
+딈
+딉
+딊 CF, art. 166, §§ 11 e 12 – emendas individuais 
+ 
+딇
+딈
+딉
+딊 CF, art. 166, §§ 14 a 18 – emendas de bancada 
+ 
+Percentuais: 
+individuais: 1,2% da RCL, sendo: 
+
+ 
+ 
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+50% para saúde; 
+bancada: até 1% da RCL. 
+ 
+15.3 Limites e condicionantes 
+compatibilidade com PPA e LDO; 
+observância da LRF; 
+possibilidade de contingenciamento proporcional. 
+딇
+딈
+딉
+딊 CF, art. 166, §17. 
+ 
+ 
+ 
+EMENDAS IMPOSITIVAS 
+ 
+Art. 166, § 11. É obrigatória a execução orçamentária e financeira das programações oriundas de 
+emendas individuais, em montante correspondente ao limite a que se refere o § 9º deste artigo, 
+conforme os critérios para a execução equitativa da programação definidos na lei complementar 
+prevista no § 9º do art. 165 desta Constituição, observado o disposto no § 9º-A deste artigo.       
+ 
+§ 12. A garantia de execução de que trata o § 11 deste artigo aplica-se também às programações 
+incluídas por todas as emendas de iniciativa de bancada de parlamentares de Estado ou do Distrito 
+Federal, no montante de até 1% (um por cento) da receita corrente líquida realizada no exercício 
+anterior. 
+ 
+§ 13. As programações orçamentárias previstas nos §§ 11 e 12 deste artigo não serão de execução 
+obrigatória nos casos dos impedimentos de ordem técnica. 
+ 
+QUADRO COMPARATIVO DOS MODELOS 
+
+ 
+ 
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+ 
+ 
+LEITURA OBRIGATÓRIA — SISTEMA ORÇAMENTÁRIO E MODELOS DE ORÇAMENTO 
+BASE CONSTITUCIONAL E LEGAL 
+• CF, art. 165, caput e §§ 1º, 2º, 5º, 8º e 10: PPA, LDO, LOA e dever de execução das programações. 
+• CF, arts. 166 e 167: processo legislativo, emendas e vedações orçamentárias. 
+• Lei nº 4.320/1964, arts. 2º, 4º, 22 e 23: conteúdo da LOA e planejamento de capital. 
+• LRF, arts. 1º, §1º, 4º, 5º e 48: planejamento, metas, orçamento e transparência fiscal. 
+• LC nº 210/2024: transparência, rastreabilidade e execução das emendas parlamentares. 
+• Lei nº 14.802/2024, arts. 1º, 2º, 7º e 13 a 16: PPA 2024–2027, integração e governança. 
+ 
+CF, art. 165 — caput e §§ 1º, 2º, 5º, 8º e 10º 
+Art. 165. Leis de iniciativa do Poder Executivo estabelecerão: 
+I - o plano plurianual; 
+II - as diretrizes orçamentárias; 
+III - os orçamentos anuais. 
+§ 1º A lei que instituir o plano plurianual estabelecerá, de forma regionalizada, as diretrizes, 
+objetivos e metas da administração pública federal para as despesas de capital e outras delas 
+decorrentes e para as relativas aos programas de duração continuada. 
+§ 2º A lei de diretrizes orçamentárias compreenderá as metas e prioridades da administração 
+pública federal, estabelecerá as diretrizes de política fiscal e respectivas metas, em consonância com 
+trajetória sustentável da dívida pública, orientará a elaboração da lei orçamentária anual, disporá 
+
+ 
+ 
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+sobre as alterações na legislação tributária e estabelecerá a política de aplicação das agências 
+financeiras oficiais de fomento. 
+§ 5º A lei orçamentária anual compreenderá: 
+I - o orçamento fiscal referente aos Poderes da União, seus fundos, órgãos e entidades da 
+administração direta e indireta, inclusive fundações instituídas e mantidas pelo poder público; 
+II - o orçamento de investimento das empresas em que a União, direta ou indiretamente, detenha 
+a maioria do capital social com direito a voto; 
+III - o orçamento da seguridade social, abrangendo todas as entidades e órgãos a ela vinculados, da 
+administração direta ou indireta, bem como os fundos e fundações instituídos e mantidos pelo 
+poder público. 
+§ 8º A lei orçamentária anual não conterá dispositivo estranho à previsão da receita e à fixação da 
+despesa, não se incluindo na proibição a autorização para abertura de créditos suplementares e 
+contratação de operações de crédito, ainda que por antecipação de receita, nos termos da lei. 
+§ 10. A administração tem o dever de executar as programações orçamentárias, adotando os meios 
+e as medidas necessários, com o propósito de garantir a efetiva entrega de bens e serviços à 
+sociedade. (Planalto) 
+ 
+CF, art. 166 
+Art. 166. Os projetos de lei relativos ao plano plurianual, às diretrizes orçamentárias, ao orçamento 
+anual e aos créditos adicionais serão apreciados pelas duas Casas do Congresso Nacional, na forma 
+do regimento comum. 
+§ 1º Caberá a uma Comissão mista permanente de Senadores e Deputados: 
+I - examinar e emitir parecer sobre os projetos referidos neste artigo e sobre as contas apresentadas 
+anualmente pelo Presidente da República; 
+II - examinar e emitir parecer sobre os planos e programas nacionais, regionais e setoriais previstos 
+nesta Constituição e exercer o acompanhamento e a fiscalização orçamentária, sem prejuízo da 
+atuação das demais comissões do Congresso Nacional e de suas Casas, criadas de acordo com o art. 
+58. 
+§ 2º As emendas serão apresentadas na Comissão mista, que sobre elas emitirá parecer, e 
+apreciadas, na forma regimental, pelo Plenário das duas Casas do Congresso Nacional. 
+§ 3º As emendas ao projeto de lei do orçamento anual ou aos projetos que o modifiquem somente 
+podem ser aprovadas caso: 
+
+ 
+ 
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+I - sejam compatíveis com o plano plurianual e com a lei de diretrizes orçamentárias; 
+II - indiquem os recursos necessários, admitidos apenas os provenientes de anulação de despesa, 
+excluídas as que incidam sobre: 
+a) dotações para pessoal e seus encargos; 
+b) serviço da dívida; 
+c) transferências tributárias constitucionais para Estados, Municípios e o Distrito Federal; ou 
+III - sejam relacionadas: 
+a) com a correção de erros ou omissões; ou 
+b) com os dispositivos do texto do projeto de lei. 
+§ 4º As emendas ao projeto de lei de diretrizes orçamentárias não poderão ser aprovadas quando 
+incompatíveis com o plano plurianual. 
+§ 5º O Presidente da República poderá enviar mensagem ao Congresso Nacional para propor 
+modificação nos projetos a que se refere este artigo enquanto não iniciada a votação, na Comissão 
+mista, da parte cuja alteração é proposta. 
+§ 6º Os projetos de lei do plano plurianual, das diretrizes orçamentárias e do orçamento anual serão 
+enviados pelo Presidente da República ao Congresso Nacional, nos termos da lei complementar a 
+que se refere o art. 165, § 9º. 
+§ 7º Aplicam-se aos projetos mencionados neste artigo, no que não contrariar o disposto nesta 
+Seção, as demais normas relativas ao processo legislativo. 
+§ 8º Os recursos que, em decorrência de veto, emenda ou rejeição do projeto de lei orçamentária 
+anual, ficarem sem despesas correspondentes poderão ser utilizados, conforme o caso, mediante 
+créditos especiais ou suplementares, com prévia e específica autorização legislativa. 
+§ 9º As emendas individuais ao projeto de lei orçamentária serão aprovadas no limite de 2% (dois 
+por cento) da receita corrente líquida do exercício anterior ao do encaminhamento do projeto, 
+observado que a metade desse percentual será destinada a ações e serviços públicos de saúde. 
+§ 9º-A. Do limite a que se refere o § 9º deste artigo, 1,55% (um inteiro e cinquenta e cinco 
+centésimos por cento) caberá às emendas de Deputados e 0,45% (quarenta e cinco centésimos por 
+cento) às de Senadores. 
+§ 10. A execução do montante destinado a ações e serviços públicos de saúde previsto no § 9º, 
+inclusive custeio, será computada para fins do cumprimento do inciso I do § 2º do art. 198, vedada 
+a destinação para pagamento de pessoal ou encargos sociais. 
+
+ 
+ 
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+§ 11. É obrigatória a execução orçamentária e financeira das programações oriundas de emendas 
+individuais, em montante correspondente a 2% (dois por cento) da receita corrente líquida do 
+exercício anterior ao do encaminhamento do projeto, observado o disposto no § 9º-A deste artigo. 
+§ 12. A garantia de execução de que trata o § 11 deste artigo aplica-se também às programações 
+incluídas por todas as emendas de iniciativa de bancada de parlamentares de Estado ou do Distrito 
+Federal, no montante de até 1% (um por cento) da receita corrente líquida realizada no exercício 
+anterior ao do encaminhamento do projeto de lei orçamentária. 
+§ 13. As programações orçamentárias previstas nos §§ 11 e 12 deste artigo não serão de execução 
+obrigatória nos casos dos impedimentos de ordem técnica. 
+§ 14. Para fins de cumprimento do disposto nos §§ 11 e 12 deste artigo, os órgãos de execução 
+deverão observar, nos termos da lei de diretrizes orçamentárias, cronograma para análise e 
+verificação de impedimentos das programações e demais procedimentos necessários à viabilização 
+da execução. 
+§ 15. As programações de que trata o § 12 deste artigo, quando versarem sobre o início de 
+investimentos com duração de mais de 1 (um) exercício financeiro ou cuja execução já tenha sido 
+iniciada, deverão ser objeto de emenda pela mesma bancada estadual, a cada exercício, até a 
+conclusão da obra ou do empreendimento. 
+§ 16. Quando a transferência obrigatória da União para a execução da programação prevista nos §§ 
+11 e 12 deste artigo for destinada a Estados, ao Distrito Federal e a Municípios, independerá da 
+adimplência do ente federativo destinatário e não integrará a base de cálculo da receita corrente 
+líquida para fins de aplicação dos limites de despesa de pessoal de que trata o caput do art. 169. 
+§ 17. Os restos a pagar provenientes das programações orçamentárias previstas nos §§ 11 e 12 
+poderão ser considerados para fins de cumprimento da execução financeira até o limite de 1% da 
+receita corrente líquida do exercício anterior ao do encaminhamento do projeto de lei 
+orçamentária, para as programações das emendas individuais, e até o limite de 0,5%, para as 
+programações das emendas de iniciativa de bancada de parlamentares de Estado ou do Distrito 
+Federal. 
+§ 18. Se for verificado que a reestimativa da receita e da despesa poderá resultar no não 
+cumprimento da meta de resultado fiscal estabelecida na lei de diretrizes orçamentárias, os 
+montantes previstos nos §§ 11 e 12 deste artigo poderão ser reduzidos em até a mesma proporção 
+da limitação incidente sobre o conjunto das demais despesas discricionárias. 
+
+ 
+ 
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+§ 19. Considera-se equitativa a execução das programações de caráter obrigatório que observe 
+critérios objetivos e imparciais e que atenda de forma igualitária e impessoal às emendas 
+apresentadas, independentemente da autoria, observado o disposto no § 9º-A deste artigo. 
+§ 20. As programações de que trata o § 12 deste artigo, quando versarem sobre o início de 
+investimentos com duração de mais de 1 (um) exercício financeiro ou cuja execução já tenha sido 
+iniciada, deverão ser objeto de emenda pela mesma bancada estadual, a cada exercício, até a 
+conclusão da obra ou do empreendimento. (Justiça Eleitoral) 
+ 
+CF, art. 167 
+Art. 167. São vedados: 
+I - o início de programas ou projetos não incluídos na lei orçamentária anual; 
+II - a realização de despesas ou a assunção de obrigações diretas que excedam os créditos 
+orçamentários ou adicionais; 
+III - a realização de operações de créditos que excedam o montante das despesas de capital, 
+ressalvadas as autorizadas mediante créditos suplementares ou especiais com finalidade precisa, 
+aprovados pelo Poder Legislativo por maioria absoluta; 
+IV - a vinculação de receita de impostos a órgão, fundo ou despesa, ressalvadas a repartição do 
+produto da arrecadação dos impostos a que se referem os arts. 158 e 159, a destinação de recursos 
+para as ações e serviços públicos de saúde, para manutenção e desenvolvimento do ensino e para 
+realização de atividades da administração tributária, como determinado, respectivamente, pelos 
+arts. 198, § 2º, 212 e 37, XXII, e a prestação de garantias às operações de crédito por antecipação 
+de receita, previstas no art. 165, § 8º, bem como o disposto no § 4º deste artigo; 
+V - a abertura de crédito suplementar ou especial sem prévia autorização legislativa e sem indicação 
+dos recursos correspondentes; 
+VI - a transposição, o remanejamento ou a transferência de recursos de uma categoria de 
+programação para outra ou de um órgão para outro, sem prévia autorização legislativa; 
+VII - a concessão ou utilização de créditos ilimitados; 
+VIII - a utilização, sem autorização legislativa específica, de recursos dos orçamentos fiscal e da 
+seguridade social para suprir necessidade ou cobrir déficit de empresas, fundações e fundos, 
+inclusive dos mencionados no art. 165, § 5º; 
+IX - a instituição de fundos de qualquer natureza, sem prévia autorização legislativa; 
+
+ 
+ 
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+X - a transferência voluntária de recursos e a concessão de empréstimos, inclusive por antecipação 
+de receita, pelos Governos Federal e Estaduais e suas instituições financeiras, para pagamento de 
+despesas com pessoal ativo, inativo e pensionista, dos Estados, do Distrito Federal e dos Municípios; 
+XI - a utilização dos recursos provenientes das contribuições sociais de que trata o art. 195, I, a, e II, 
+para a realização de despesas distintas do pagamento de benefícios do regime geral de previdência 
+social de que trata o art. 201; 
+XII - na forma estabelecida na lei complementar de que trata o § 22 do art. 40, a utilização de 
+recursos de regime próprio de previdência social, incluídos os valores integrantes dos fundos 
+previstos no art. 249, para a realização de despesas distintas do pagamento dos benefícios 
+previdenciários do respectivo fundo vinculado àquele regime e das despesas necessárias à sua 
+organização e ao seu funcionamento; 
+XIII - a transferência voluntária de recursos, a concessão de avais, as garantias e as subvenções pela 
+União e a concessão de empréstimos e de financiamentos por instituições financeiras federais aos 
+Estados, ao Distrito Federal e aos Municípios na hipótese de descumprimento das regras gerais de 
+organização e de funcionamento de regime próprio de previdência social; 
+XIV - a criação de fundo público, quando seus objetivos puderem ser alcançados mediante a 
+vinculação de receitas orçamentárias específicas ou mediante a execução direta por programação 
+orçamentária e financeira de órgão ou entidade da administração pública. 
+§ 1º Nenhum investimento cuja execução ultrapasse um exercício financeiro poderá ser iniciado 
+sem prévia inclusão no plano plurianual, ou sem lei que autorize a inclusão, sob pena de crime de 
+responsabilidade. 
+§ 2º Os créditos especiais e extraordinários terão vigência no exercício financeiro em que forem 
+autorizados, salvo se o ato de autorização for promulgado nos últimos quatro meses daquele 
+exercício, caso em que, reabertos nos limites de seus saldos, serão incorporados ao orçamento do 
+exercício financeiro subsequente. 
+§ 3º A abertura de crédito extraordinário somente será admitida para atender a despesas 
+imprevisíveis e urgentes, como as decorrentes de guerra, comoção interna ou calamidade pública, 
+observado o disposto no art. 62. 
+§ 4º É permitida a vinculação das receitas a que se referem os arts. 155, 156, 157, 158 e as alíneas 
+“a”, “b”, “d” e “e” do inciso I e o inciso II do caput do art. 159 desta Constituição para pagamento 
+de débitos com a União e para prestar-lhe garantia ou contragarantia. 
+
+ 
+ 
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+§ 5º A transposição, o remanejamento ou a transferência de recursos de uma categoria de 
+programação para outra poderão ser admitidos, no âmbito das atividades de ciência, tecnologia e 
+inovação, com o objetivo de viabilizar os resultados de projetos restritos a essas funções, mediante 
+ato do Poder Executivo, sem necessidade da prévia autorização legislativa prevista no inciso VI deste 
+artigo. (Justiça Eleitoral) 
+ 
+Lei nº 4.320/1964 
+Art. 2º A Lei do Orçamento conterá a discriminação da receita e despesa de forma a evidenciar a 
+política econômica financeira e o programa de trabalho do Govêrno, obedecidos os princípios de 
+unidade universalidade e anualidade. 
+§ 1º Integrarão a Lei de Orçamento: 
+I - Sumário geral da receita por fontes e da despesa por funções do Govêrno; 
+II - Quadro demonstrativo da Receita e Despesa segundo as Categorias Econômicas, na forma do 
+Anexo nº 1; 
+III - Quadro discriminativo da receita por fontes e respectiva legislação; 
+IV - Quadro das dotações por órgãos do Govêrno e da Administração. 
+§ 2º Acompanharão a Lei de Orçamento: 
+I - Quadros demonstrativos da receita e planos de aplicação dos fundos especiais; 
+II - Quadros demonstrativos da despesa, na forma dos Anexos nºs 6 a 9; 
+III - Quadro demonstrativo do programa anual de trabalho do Govêrno, em têrmos de realização de 
+obras e de prestação de serviços. 
+Art. 4º A Lei de Orçamento compreenderá tôdas as despesas próprias dos órgãos do Govêrno e da 
+administração centralizada, ou que, por intermédio dêles se devam realizar, observado o disposto 
+no artigo 2º. 
+Art. 22. A proposta orçamentária que o Poder Executivo encaminhará ao Poder Legislativo nos 
+prazos estabelecidos nas Constituições e nas Leis Orgânicas dos Municípios, compor-se-á de: 
+I - Mensagem, que conterá: exposição circunstanciada da situação econômico-financeira, 
+documentada com demonstração da dívida fundada e flutuante, saldos de créditos especiais, restos 
+a pagar e outros compromissos financeiros exigíveis; exposição e justificação da política econômico-
+financeira do Govêrno; justificação da receita e despesa, particularmente no tocante ao orçamento 
+de capital; 
+II - Projeto de Lei de Orçamento; 
+
+ 
+ 
+ 
+ 
+20 
+www.g7juridico.com.br 
+ 
+III - Tabelas explicativas, das quais, além das estimativas de receita e despesa, constarão, em colunas 
+distintas e para fins de comparação: 
+a) A receita arrecadada nos três últimos exercícios anteriores àquele em que se elaborou a proposta; 
+b) A receita prevista para o exercício em que se elabora a proposta; 
+c) A receita prevista para o exercício a que se refere a proposta; 
+d) A despesa realizada no exercício imediatamente anterior; 
+e) A despesa fixada para o exercício em que se elabora a proposta; e 
+f) A despesa prevista para o exercício a que se refere a proposta. 
+IV - Especificação dos programas especiais de trabalho custeados por dotações globais, em têrmos 
+de metas visadas, decompostas em estimativa do custo das obras a realizar e dos serviços a prestar, 
+acompanhadas de justificação econômica, financeira, social e administrativa. 
+Parágrafo único. Constará da proposta orçamentária, para cada unidade administrativa, descrição 
+sucinta de suas principais finalidades, com indicação da respectiva legislação. 
+Art. 23. As receitas e despesas de capital serão objeto de um Quadro de Recursos e de Aplicação de 
+Capital, aprovado por decreto do Poder Executivo, abrangendo, no mínimo um triênio. 
+Parágrafo único. O Quadro de Recursos e de Aplicação de Capital será anualmente reajustado 
+acrescentando-se-lhe as previsões de mais um ano, de modo a assegurar a projeção contínua dos 
+períodos. (Presidência da República) 
+ 
+LRF — Lei Complementar nº 101/2000 
+Art. 1º 
+§ 1º A responsabilidade na gestão fiscal pressupõe a ação planejada e transparente, em que se 
+previnem riscos e corrigem desvios capazes de afetar o equilíbrio das contas públicas, mediante o 
+cumprimento de metas de resultados entre receitas e despesas e a obediência a limites e condições 
+no que tange a renúncia de receita, geração de despesas com pessoal, da seguridade social e outras, 
+dívidas consolidada e mobiliária, operações de crédito, inclusive por antecipação de receita, 
+concessão de garantia e inscrição em Restos a Pagar. 
+Art. 4º A lei de diretrizes orçamentárias atenderá o disposto no § 2º do art. 165 da Constituição e: 
+I - disporá também sobre: 
+a) equilíbrio entre receitas e despesas; 
+b) critérios e forma de limitação de empenho, a ser efetivada nas hipóteses previstas na alínea b do 
+inciso II deste artigo, no art. 9º e no inciso II do § 1º do art. 31; 
+
+ 
+ 
+ 
+ 
+21 
+www.g7juridico.com.br 
+ 
+c) (VETADO) 
+d) (VETADO) 
+e) normas relativas ao controle de custos e à avaliação dos resultados dos programas financiados 
+com recursos dos orçamentos; 
+f) demais condições e exigências para transferências de recursos a entidades públicas e privadas; 
+II - (VETADO) 
+III - (VETADO) 
+§ 1º Integrará o projeto de lei de diretrizes orçamentárias Anexo de Metas Fiscais, em que serão 
+estabelecidas metas anuais, em valores correntes e constantes, relativas a receitas, despesas, 
+resultados nominal e primário e montante da dívida pública, para o exercício a que se referirem e 
+para os dois seguintes. 
+§ 2º O Anexo conterá, ainda: 
+I - avaliação do cumprimento das metas relativas ao ano anterior; 
+II - demonstrativo das metas anuais, instruído com memória e metodologia de cálculo que 
+justifiquem os resultados pretendidos, comparando-as com as fixadas nos três exercícios anteriores, 
+e evidenciando a consistência delas com as premissas e os objetivos da política econômica nacional; 
+III - evolução do patrimônio líquido, também nos últimos três exercícios, destacando a origem e a 
+aplicação dos recursos obtidos com a alienação de ativos; 
+IV - avaliação da situação financeira e atuarial: 
+a) dos regimes geral de previdência social e próprio dos servidores públicos e do Fundo de Amparo 
+ao Trabalhador; 
+b) dos demais fundos públicos e programas estatais de natureza atuarial; 
+V - demonstrativo da estimativa e compensação da renúncia de receita e da margem de expansão 
+das despesas obrigatórias de caráter continuado. 
+VI - quadro demonstrativo do cálculo da meta do resultado primário de que trata o § 1º deste artigo, 
+que evidencie os principais agregados de receitas e despesas, os resultados, comparando-os com os 
+valores programados para o exercício em curso e os realizados nos 2 (dois) exercícios anteriores, e 
+as estimativas para o exercício a que se refere a lei de diretrizes orçamentárias e para os 
+subsequentes. 
+§ 3º A lei de diretrizes orçamentárias conterá Anexo de Riscos Fiscais, onde serão avaliados os 
+passivos contingentes e outros riscos capazes de afetar as contas públicas, informando as 
+providências a serem tomadas, caso se concretizem. 
+
+ 
+ 
+ 
+ 
+22 
+www.g7juridico.com.br 
+ 
+Art. 5º O projeto de lei orçamentária anual, elaborado de forma compatível com o plano plurianual, 
+com a lei de diretrizes orçamentárias e com as normas desta Lei Complementar: 
+I - conterá, em anexo, demonstrativo da compatibilidade da programação dos orçamentos com os 
+objetivos e metas constantes do documento de que trata o § 1º do art. 4º; 
+II - será acompanhado do documento a que se refere o § 6º do art. 165 da Constituição, bem como 
+das medidas de compensação a renúncias de receita e ao aumento de despesas obrigatórias de 
+caráter continuado; 
+III - conterá reserva de contingência, cuja forma de utilização e montante, definido com base na 
+receita corrente líquida, serão estabelecidos na lei de diretrizes orçamentárias, destinada ao: 
+a) (VETADO) 
+b) atendimento de passivos contingentes e outros riscos e eventos fiscais imprevistos. 
+IV - conterá a estimativa global de incentivos e benefícios de natureza tributária, financeira e 
+creditícia e para pessoas físicas e jurídicas; e 
+V - conterá, em anexo, a estimativa das despesas financeiras e das despesas primárias obrigatórias 
+e discricionárias, no exercício de sua elaboração e para os 2 (dois) exercícios subsequentes. 
+§ 1º Todas as despesas relativas à dívida pública, mobiliária ou contratual, e as receitas que as 
+atenderão, constarão da lei orçamentária anual. 
+§ 2º O refinanciamento da dívida pública constará separadamente na lei orçamentária e nas de 
+crédito adicional. 
+§ 3º A atualização monetária do principal da dívida mobiliária refinanciada não poderá superar a 
+variação do índice de preços previsto na lei de diretrizes orçamentárias, ou em legislação específica. 
+§ 4º É vedado consignar na lei orçamentária crédito com finalidade imprecisa ou com dotação 
+ilimitada. 
+§ 5º A lei orçamentária não consignará dotação para investimento com duração superior a um 
+exercício financeiro que não esteja previsto no plano plurianual ou em lei que autorize a sua 
+inclusão, conforme disposto no § 1º do art. 167 da Constituição. 
+Art. 48. São instrumentos de transparência da gestão fiscal, aos quais será dada ampla divulgação, 
+inclusive em meios eletrônicos de acesso público: os planos, orçamentos e leis de diretrizes 
+orçamentárias; as prestações de contas e o respectivo parecer prévio; o Relatório Resumido da 
+Execução Orçamentária e o Relatório de Gestão Fiscal; e as versões simplificadas desses 
+documentos. 
+§ 1º A transparência será assegurada também mediante: 
+
+ 
+ 
+ 
+ 
+23 
+www.g7juridico.com.br 
+ 
+I - incentivo à participação popular e realização de audiências públicas, durante os processos de 
+elaboração e discussão dos planos, lei de diretrizes orçamentárias e orçamentos; 
+II - liberação ao pleno conhecimento e acompanhamento da sociedade, em tempo real, de 
+informações pormenorizadas sobre a execução orçamentária e financeira, em meios eletrônicos de 
+acesso público; e 
+III - adoção de sistema integrado de administração financeira e controle, que atenda a padrão 
+mínimo de qualidade estabelecido pelo Poder Executivo da União e ao disposto no art. 48-A. 
+IV - divulgação no Portal de Transparência, em formato aberto e padronizado, de dados atualizados 
+sobre benefícios de natureza tributária, financeira e creditícia. 
+§ 2º A União, os Estados, o Distrito Federal e os Municípios disponibilizarão suas informações e 
+dados contábeis, orçamentários e fiscais conforme periodicidade, formato e sistema estabelecidos 
+pelo órgão central de contabilidade da União, os quais deverão ser divulgados em meio eletrônico 
+de amplo acesso público. 
+§ 3º Os Estados, o Distrito Federal e os Municípios encaminharão ao Ministério da Fazenda, nos 
+termos e na periodicidade a serem definidos em instrução específica deste órgão, as informações 
+necessárias para a constituição do registro eletrônico centralizado e atualizado das dívidas públicas 
+interna e externa, de que trata o § 4º do art. 32. 
+§ 4º A inobservância do disposto nos §§ 2º e 3º ensejará as penalidades previstas no § 2º do art. 51. 
+§ 5º Nos casos de envio conforme disposto no § 2º, para todos os efeitos, a União, os Estados, o 
+Distrito Federal e os Municípios cumprem o dever de ampla divulgação a que se refere o caput. 
+§ 6º Todos os Poderes e órgãos referidos no art. 20, incluídos autarquias, fundações públicas, 
+empresas estatais dependentes e fundos, do ente da Federação devem utilizar sistemas únicos de 
+execução orçamentária e financeira, mantidos e gerenciados pelo Poder Executivo, resguardada a 
+autonomia. (Presidência da República) 
+ 
+LC nº 210/2024 
+Art. 1º A proposição e a execução das emendas parlamentares à despesa, no âmbito da lei 
+orçamentária anual da União, observarão o disposto nesta Lei Complementar, nos termos dos 
+incisos I e III do § 9º do art. 165 da Constituição Federal. 
+Parágrafo único. O regramento disposto nesta Lei Complementar é imperativo para as leis 
+orçamentárias previstas na Constituição Federal, bem como para a interpretação e a aplicação dos 
+demais instrumentos normativos sobre a temática. 
+
+ 
+ 
+ 
+ 
+24 
+www.g7juridico.com.br 
+ 
+Art. 2º As emendas de bancada estadual de que trata o § 12 do art. 166 da Constituição Federal 
+somente poderão destinar recursos a projetos e ações estruturantes para a unidade da Federação 
+representada pela bancada, vedada a individualização de ações e de projetos para atender a 
+demandas ou a indicações de cada membro da bancada. 
+§ 1º Os projetos e as ações estruturantes deverão observar o seguinte: 
+I - é vedada a designação genérica de programação que possa resultar na execução de projetos de 
+investimentos de obras por múltiplos entes ou entidades, ressalvados os projetos para região 
+metropolitana ou região integrada de desenvolvimento, cujas emendas deverão identificar de 
+forma precisa o seu objeto; 
+II - são considerados projetos de investimentos estruturantes aqueles definidos na lei de diretrizes 
+orçamentárias ou registrados nos termos do § 15 do art. 165 da Constituição Federal; 
+III - é admitida a destinação de recursos para outra unidade da Federação, desde que se trate de 
+projetos de amplitude nacional. 
+§ 2º As demais ações e equipamentos públicos prioritários para a unidade da Federação 
+representada pela bancada deverão observar o seguinte: 
+I - é vedada a apresentação de emendas cuja programação possa resultar, na execução, em 
+transferências voluntárias, convênios ou similares para mais de 1 (um) ente federativo ou entidade 
+privada, ressalvadas as transferências para os fundos municipais de saúde; 
+II - é admitida a destinação de recursos para outra unidade da Federação, desde que se trate da 
+matriz da entidade e que ela tenha sede em Estado diverso do Estado da bancada onde será 
+realizada a aquisição de equipamentos ou a realização dos serviços. 
+Art. 6º As emendas individuais ao projeto de lei orçamentária, em todas as suas modalidades, 
+estarão sujeitas ao disposto no Capítulo V desta Lei Complementar. 
+Art. 7º No caso das emendas individuais impositivas previstas no inciso I do caput do art. 166-A da 
+Constituição Federal, o autor da emenda deverá informar o objeto e o valor da transferência no 
+momento da indicação do ente beneficiado, com destinação preferencial para obras inacabadas de 
+sua autoria. 
+Parágrafo único. Os recursos da União repassados aos demais entes por meio de transferências 
+especiais ficam também sujeitos à apreciação do Tribunal de Contas da União, nos termos de seu 
+regimento interno. 
+Art. 8º O beneficiário das emendas individuais impositivas previstas no inciso I do caput do art. 166-
+A da Constituição Federal deverá indicar no sistema Transferegov.br, ou em outro que vier a 
+
+ 
+ 
+ 
+ 
+25 
+www.g7juridico.com.br 
+ 
+substituí-lo, a agência bancária e a conta-corrente específica em que serão depositados os recursos, 
+para que seja realizado o depósito e possibilitada a movimentação do conjunto dos recursos. 
+Parágrafo único. O Poder Executivo do ente beneficiário das transferências especiais, a que se refere 
+o inciso I do caput do art. 166-A da Constituição Federal, deverá comunicar ao respectivo Poder 
+Legislativo, ao Tribunal de Contas da União e aos tribunais de contas estaduais ou municipais, no 
+prazo de 30 (trinta) dias, o valor do recurso recebido, o respectivo plano de trabalho e o cronograma 
+de execução, do que dará ampla publicidade. 
+Art. 10. São consideradas hipóteses de impedimentos de ordem técnica para execução de emendas 
+parlamentares, exclusivamente: 
+I - incompatibilidade do objeto da despesa com finalidade ou atributos da ação orçamentária e 
+respectivo subtítulo, bem como dos demais classificadores da despesa; 
+II - óbices cujo prazo para superação inviabilize o empenho no exercício financeiro ou no prazo 
+previsto na legislação aplicável; 
+III - ausência de projeto de engenharia aprovado pelo órgão setorial responsável pela programação, 
+nos casos em que for necessário; 
+IV - ausência de licença ambiental prévia, nos casos em que for necessária; 
+V - não comprovação, por parte dos Estados, do Distrito Federal ou dos Municípios que fiquem a 
+cargo do empreendimento após sua conclusão, da capacidade de aportar recursos para seu custeio, 
+operação e manutenção; 
+VI - não comprovação da suficiência dos recursos orçamentários e financeiros para conclusão do 
+empreendimento ou de etapa útil com funcionalidade que permita o imediato usufruto dos 
+benefícios pela sociedade; 
+VII - incompatibilidade com a política pública aprovada no âmbito do órgão setorial responsável pela 
+programação; 
+VIII - incompatibilidade do objeto proposto com o programa do órgão ou ente executor; 
+IX - ausência de pertinência temática entre o objeto proposto e a finalidade institucional da entidade 
+beneficiária; 
+X - não apresentação de proposta ou plano de trabalho ou apresentação fora dos prazos previstos; 
+XI - não realização de complementação ou de ajustes solicitados em proposta ou plano de trabalho, 
+bem como realização de complementação ou de ajustes fora dos prazos previstos; 
+XII - desistência da proposta pelo proponente; 
+XIII - reprovação da proposta ou plano de trabalho; 
+
+ 
+ 
+ 
+ 
+26 
+www.g7juridico.com.br 
+ 
+XIV - insuficiência do valor priorizado para a execução orçamentária da proposta ou plano de 
+trabalho; 
+XV - não indicação de instituição financeira e da conta específica para recebimento e movimentação 
+de recursos de transferências especiais pelo ente federado beneficiário no sistema Transferegov.br 
+ou em outro que vier a substituí-lo; 
+XVI - omissão ou erro na indicação de beneficiário pelo autor da emenda impositiva individual ou 
+de bancada estadual; 
+XVII - inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) não correspondente à do 
+beneficiário; 
+XVIII - incompatibilidade do beneficiário com o subtítulo da programação orçamentária da emenda; 
+XIX - inobservância da aplicação mínima obrigatória de 70% (setenta por cento) em despesas de 
+capital nas transferências especiais, por autor; 
+XX - atendimento do objeto da programação orçamentária com recursos inferiores ao valor da 
+dotação aprovada para o exercício financeiro, observado que o impedimento incidirá sobre os 
+saldos remanescentes; 
+XXI - impossibilidade de atendimento do objeto da programação orçamentária aprovada, ou de uma 
+etapa útil do projeto, em decorrência de insuficiência de dotação orçamentária disponível; 
+XXII - não observância da legislação aplicável ou incompatibilidade das despesas com a política 
+pública setorial e com os critérios técnicos que a consubstanciam; 
+XXIII - incompatibilidade, devidamente justificada, com o disposto no art. 37 da Constituição 
+Federal; 
+XXIV - alocação de recursos em programação de natureza não discricionária; 
+XXV - ausência de indicação, pelo autor da emenda, do objeto a ser executado, no caso das 
+transferências especiais; 
+XXVI - indicação, no caso de transferências especiais, de objeto com valor inferior ao montante 
+mínimo para celebração de convênios e de contrato de repasses previsto no regulamento específico 
+do tema; e 
+XXVII - outras hipóteses previstas na lei de diretrizes orçamentárias. 
+§ 1º Caberá à área técnica de cada órgão ou ente executor identificar e formalizar existência de 
+qualquer impedimento de ordem técnica, sob pena de responsabilidade. 
+
+ 
+ 
+ 
+ 
+27 
+www.g7juridico.com.br 
+ 
+§ 2º Formalizada a identificação de impedimento de ordem técnica, caberá ao órgão ou ente 
+executor da emenda analisá-lo e determinar diligências com vistas a assegurar a execução da 
+emenda parlamentar mediante a regularização do impedimento, sempre que possível. 
+§ 3º Nos casos previstos nos incisos III e IV do caput deste artigo, será realizado o empenho das 
+programações, e a licença ambiental e o projeto de engenharia deverão ser providenciados no prazo 
+para resolução da cláusula suspensiva. 
+Art. 14. É vedada a imposição de regra, restrição ou impedimento às emendas parlamentares que 
+não sejam aplicáveis às programações orçamentárias discricionárias do Poder Executivo. 
+Art. 16. Esta Lei Complementar entra em vigor na data de sua publicação. (Presidência da República) 
+ 
+Lei nº 14.802/2024 — PPA 2024–2027 
+Art. 1º Esta Lei institui o Plano Plurianual da União para o período de 2024 a 2027 - PPA 2024-2027, 
+em cumprimento ao disposto no § 1º do art. 165 da Constituição. 
+Art. 2º Para fins do disposto nesta Lei, considera-se: 
+I - visão de futuro - situação futura desejada para o País; 
+II - valores - conjunto de crenças e princípios que orientam e informam a construção e a 
+implementação do PPA 2024-2027; 
+III - diretrizes - orientações transversais que direcionam os objetivos estratégicos e os programas 
+que compõem o PPA 2024-2027, validados por processo de participação social; 
+IV - eixos - temáticas que agrupam e organizam um conjunto de objetivos estratégicos; 
+V - objetivos estratégicos - declarações objetivas e concisas que indicam as mudanças estratégicas 
+a serem realizadas na sociedade no período compreendido pelo PPA 2024-2027; 
+VI - indicadores-chave nacionais - conjunto de indicadores que mensuram o progresso social, 
+econômico, ambiental e institucional do País, consideradas as múltiplas dimensões do bem-estar 
+individual e coletivo, para que sejam alcançados os objetivos nacionais nas respectivas áreas; 
+VII - programa finalístico - conjunto coordenado de ações governamentais financiadas por recursos 
+orçamentários e não orçamentários com vistas à concretização do objetivo; 
+VIII - objetivo - mudança na realidade social que o programa visa promover ao enfrentar o problema 
+público; 
+IX - público-alvo - população que deverá ser atendida e priorizada; 
+X - órgão responsável - órgão ou entidade federal responsável pelo alcance do objetivo do programa, 
+do objetivo específico ou da entrega; 
+
+ 
+ 
+ 
+ 
+28 
+www.g7juridico.com.br 
+ 
+XI - objetivos específicos - detalhamento do objetivo do programa que declara cada resultado 
+esperado decorrente da entrega de bens e serviços ou de medidas institucionais e normativas, 
+consideradas as limitações temporal e fiscal do PPA 2024-2027; 
+XII - indicador - instrumento que permite mensurar objetivamente o alcance da meta declarada; 
+XIII - meta - valor esperado para o indicador no período a que se refere; 
+XIV - regionalização da meta - distribuição das metas estipuladas para o programa no território; 
+XV - desagregação da meta por público - definição de metas por públicos específicos; 
+XVI - valor global do programa - estimativa dos recursos orçamentários e não-orçamentários, sendo 
+os orçamentários segregados nas esferas fiscal, da seguridade social e de investimento, e os não-
+orçamentários divididos em subsídios tributários e creditícios, créditos de instituições financeiras 
+públicas e outras fontes de financiamento; 
+XVII - programa de gestão - conjunto de ações governamentais relacionadas à gestão da atuação 
+governamental ou à manutenção da capacidade produtiva das empresas estatais, financiadas por 
+ações orçamentárias e não orçamentárias que não são passíveis de associação aos programas 
+finalísticos; 
+XVIII - investimentos plurianuais - investimentos que possuem data de início e de término e 
+impactam o programa em mais de um exercício financeiro; 
+XIX - investimento plurianual de empresa estatal não dependente - investimento de empresa em 
+que a União, direta ou indiretamente, detenha a maioria do capital social com direito a voto, cujas 
+programações ultrapassem um exercício financeiro e não constem do Orçamento Fiscal ou da 
+Seguridade Social da União; 
+XX - agenda transversal - conjunto de atributos que encaminha problemas complexos de políticas 
+públicas, podendo contemplar aquelas focalizadas em públicos-alvo ou temas específicos, que 
+necessitam de uma abordagem multidimensional e integrada por parte do Estado para serem 
+encaminhados de maneira eficaz e efetiva; 
+XXI - camada gerencial - conjunto de atributos e informações infralegais que detalham os 
+programas, disponibilizados para a sociedade em sítio eletrônico oficial; 
+XXII - entrega - atributo infralegal do PPA 2024-2027 que declara produtos (bens ou serviços) 
+relevantes que contribuem para o alcance de objetivo específico do programa; 
+XXIII - medida institucional e normativa - atributo infralegal do PPA 2024-2027 que declara 
+atividades institucionais e normativas de caráter regulatório, de melhoria do ambiente de negócios 
+ou de gestão relevantes para o alcance de objetivos específicos ou do programa; 
+
+ 
+ 
+ 
+ 
+29 
+www.g7juridico.com.br 
+ 
+XXIV - subsídios de natureza financeira, tributária e creditícia - benefícios de que trata o § 6º do art. 
+165 da Constituição; 
+XXV - gastos diretos - recursos utilizados na consecução de políticas públicas, executadas de forma 
+direta ou descentralizada, que não se caracterizam como subsídios, nos termos do disposto no inciso 
+XXIV; e 
+XXVI - governança - conjunto de mecanismos de estratégia, liderança e procedimentos utilizados 
+para monitorar, avaliar e direcionar a gestão pública, com vistas à consecução de objetivos de 
+políticas públicas e à prestação de serviços de interesse da sociedade. 
+Art. 7º As leis de diretrizes orçamentárias e os orçamentos anuais devem estar compatíveis com o 
+PPA 2024-2027, observado o disposto no Anexo I. 
+Art. 13. A governança do PPA 2024-2027 visa alcançar os objetivos e as metas estabelecidas, 
+sobretudo para a garantia de acesso equitativo e inclusivo às políticas públicas e de sua fruição pela 
+sociedade, e busca o aperfeiçoamento dos: 
+I - mecanismos de implementação e integração de políticas públicas; 
+II - critérios de regionalização de políticas públicas, com vistas à redução das desigualdades 
+regionais; 
+III - mecanismos de monitoramento, avaliação e revisão do PPA 2024-2027; e 
+IV - processos de participação social no PPA 2024-2027. 
+Art. 14. A gestão do PPA 2024-2027 observará os princípios da publicidade, da eficiência, da 
+impessoalidade, da economicidade e da efetividade e compreenderá a implementação, o 
+monitoramento, a avaliação e a revisão do PPA 2024-2027. 
+Art. 15. O monitoramento do PPA 2024-2027 abrangerá seus programas e os respectivos atributos 
+legais e gerenciais, conforme regulamento a ser editado pelo Poder Executivo federal. 
+§ 1º O Poder Executivo federal publicará, em sítio eletrônico oficial, dados estruturados e 
+informações sobre a implementação e o acompanhamento do PPA 2024-2027. 
+§ 2º As prioridades previstas no art. 3º estarão sob sistemática de monitoramento intensivo, a ser 
+regulamentada em ato do Poder Executivo federal. 
+Art. 16. O Poder Executivo federal apresentará anualmente à Comissão Mista de Planos, 
+Orçamentos Públicos e Fiscalização do Congresso Nacional, até 30 de setembro de cada exercício, 
+relatório anual de monitoramento do PPA 2024-2027, com o resultado do processo de 
+monitoramento, que conterá: 
+
+ 
+ 
+ 
+ 
+30 
+www.g7juridico.com.br 
+ 
+I - comportamento das variáveis macroeconômicas e do cenário fiscal que embasaram a elaboração 
+do PPA 2024-2027, explicitando as eventuais discrepâncias verificadas entre os valores previstos e 
+os realizados; 
+II - acompanhamento da evolução das metas e dos indicadores-chave nacionais, previstos na 
+dimensão estratégica; 
+III - desempenho, por programa finalístico, dos indicadores dos objetivos específicos e das entregas, 
+indicando os pontos de atenção para o cumprimento do objetivo do programa e apresentando 
+justificativa em caso de descumprimento; 
+IV - demonstrativo da execução orçamentária e financeira dos investimentos plurianuais; 
+V - medidas institucionais e normativas implementadas no período; e 
+VI - análise dos programas de gestão. 
+Parágrafo único. O relatório anual previsto no caput e o painel com os indicadores-chave nacionais 
+devem ficar disponíveis para a população em página específica do sítio eletrônico oficial. 
+(Presidência da República) 
+ 
+JURISPRUDÊNCIA / SÚMULAS 
+• ADI 2.925/STF — admite controle concentrado de norma orçamentária com densidade normativa. 
+• ADI 4.048/STF — controle judicial dos requisitos constitucionais de crédito extraordinário. 
+• ADI 2.238/STF — validade de núcleos estruturantes da LRF e responsabilidade fiscal nacional. 
+• ADPF 854/STF — transparência, rastreabilidade e controle das emendas parlamentares. 
+• Não há súmula específica do STF ou STJ sobre os modelos doutrinários de orçamento. 
+ 
+Bloco 3 
+ 
+2. PPA — PLANO PLURIANUAL 
+O Plano Plurianual (PPA) é a lei de planejamento governamental de médio prazo, por meio da qual 
+o Estado estabelece, de forma regionalizada, as diretrizes, objetivos e metas da administração 
+pública para as despesas de capital e para os programas de duração continuada, em período 
+superior a um exercício financeiro. 
+ 
+Trata-se do eixo estruturante do sistema orçamentário constitucional, condicionando a LDO e a 
+LOA. 
+
+ 
+ 
+ 
+ 
+31 
+www.g7juridico.com.br 
+ 
+ 
+Obs. o PPA é o planejamento de orçamentação hierarquicamente superior. Dele que a LDO e LOA 
+retiram sua condição de validade, efetividade e eficácia 
+ 
+Obs. A LOA é subordinada à LDO 
+ 
+Cabe ao Chefe do Poder Executivo elaborar o Plano Plurianual (PPA) já em formato de projeto de 
+lei. 
+ 
+Deve conter todos os requisitos de um projeto de lei comum? 
+Não. O PPA, assim como a Lei de Diretrizes Orçamentárias (LDO) e a Lei Orçamentária Anual (LOA), 
+são leis apenas no sentido formal, e não no sentido material. 
+ 
+Isso significa que não tratam de deveres, direitos ou obrigações impostas à coletividade. Seu 
+conteúdo é exclusivamente orçamentário, limitando-se a receitas, despesas e endividamento 
+público. 
+ 
+O plano já é apresentado com forma de lei, mas sua função é planejar a ação governamental e 
+orientar as leis orçamentárias anuais, e não criar normas de conduta. 
+ 
+Falar que o Plano Plurianual (PPA) deve ser elaborado de forma regionalizada significa que, embora 
+exista um único PPA para todo o território nacional, seu conteúdo deve considerar as 
+especificidades de cada região (Norte, Nordeste, Centro-Oeste, Sudeste e Sul), de modo a garantir 
+que o planejamento contemple as diferenças econômicas, sociais e geográficas do país. 
+ 
+Assim, o PPA é único para cada ente federativo (União, Estado, Distrito Federal e Município), mas 
+deve ser regionalizado internamente, ou seja, elaborado de forma a distribuir metas e programas 
+de acordo com as características e necessidades de cada região ou localidade, inclusive em nível 
+municipal, quando for o caso 
+ 
+O Brasil adota o modelo de federalismo cooperativo, no qual a Constituição Federal parte do 
+reconhecimento das realidades interdependentes entre os entes da Federação. 
+
+ 
+ 
+ 
+ 
+32 
+www.g7juridico.com.br 
+ 
+ 
+Entre as três esferas federativas (União, Estados, Distrito Federal e Municípios), é a União que 
+concentra as principais competências tributárias. Consequentemente, também há uma 
+concentração financeira e orçamentária no âmbito federal. 
+ 
+Essa concentração é uma das molas propulsoras do federalismo por cooperação, pois, em diversos 
+setores das políticas públicas, a atuação se dá de forma vertical (como ocorre, por exemplo, no 
+Sistema Único de Saúde - SUS), envolvendo a União, os Estados e os Municípios. Nesses casos, é 
+indispensável a existência de uma sinergia orçamentária entre as esferas federativas. 
+ 
+Assim, não há hierarquia entre as leis orçamentárias dos diferentes entes federativos. No entanto, 
+em razão do modelo de federalismo cooperativo, nas políticas públicas de caráter obrigatório e 
+nacional, definidas pela Constituição, ocorre o compartilhamento do planejamento e da execução 
+entre os entes. 
+ 
+Portanto, embora os PPA estadual e municipal mantenham autonomia, eles não podem ser 
+totalmente desvinculados do PPA federal, devendo guardar coerência e alinhamento nas áreas de 
+atuação conjunta. 
+ 
+O Plano Plurianual (PPA) estabelece as diretrizes, os objetivos e as metas que o ente federativo 
+pretende alcançar ao longo de um período de quatro anos, indicando as mudanças e 
+transformações que o plano de governo busca promover naquela esfera federativa. 
+ 
+Competência: exclusiva do Chefe do Executivo 
+ 
+Estrutura constitucional 
+O art. 165, §1º, da CF estabelece que o PPA deve fixar, de forma regionalizada: 
+• diretrizes; 
+• objetivos; 
+• metas. 
+ 
+CF, art. 165, §1º: 
+
+ 
+ 
+ 
+ 
+33 
+www.g7juridico.com.br 
+ 
+“A lei que instituir o plano plurianual estabelecerá, de forma regionalizada, as diretrizes, objetivos 
+e metas da administração pública federal para as despesas de capital [principalmente de 
+investimentos] e outras delas decorrentes e para as relativas aos programas de duração 
+continuada.” 
+ 
+Abrangência 
+Relaciona-se especialmente: 
+• às despesas de capital; 
+• às despesas delas decorrentes; 
+• aos programas de duração continuada. 
+ 
+Diretrizes 
+Orientações gerais de atuação governamental, com natureza estratégica e plurianual. 
+ 
+Exemplos 
+• expansão de infraestrutura; 
+• redução de desigualdade regional; 
+• universalização de política pública estruturante. 
+ 
+Ponto de prova 
+O PPA não autoriza diretamente a despesa. Ele organiza o planejamento que vincula LDO e LOA 
+ 
+Antes de 1988: 
+✔ inexistência de planejamento plurianual constitucionalizado; 
+✔ prevalência do orçamento anual tradicional; 
+✔ planos governamentais sem força jurídica vinculante. 
+ 
+Inovação da Constituição de 1988 
+✔ A CF/88: rompe com o modelo estritamente anual; 
+✔ cria um sistema integrado de planejamento (PPA–LDO–LOA); 
+✔ atribui status legal e vinculante ao planejamento plurianual. 
+
+ 
+ 
+ 
+ 
+34 
+www.g7juridico.com.br 
+ 
+ 
+O PPA é: 
+✔ lei formal; 
+✔ de conteúdo material programático; 
+✔ com eficácia jurídica vinculante, ainda que não gere, por si só, direito subjetivo à execução 
+de cada ação. 
+ 
+Natureza: o Plano Plurianual (PPA) tem natureza de planejamento estratégico de médio prazo, 
+abrangendo um período de quatro anos. Possui caráter político, abstrato e genérico, embora deva 
+ser regionalizado, de modo a contemplar as particularidades de cada região do ente federativo. 
+ 
+Seu objetivo é executar tanto as diretrizes políticas do governo (expressas em seu plano de 
+governo) quanto as determinações constitucionais decorrentes do federalismo de cooperação, 
+especialmente no que se refere às políticas públicas de caráter vertical, que envolvem a União, os 
+Estados e os Municípios. 
+ 
+ 
+PPA × LDO — DIFERENÇA ENTRE DIRETRIZES 
+Diretrizes do PPA 
+• estratégicas; 
+• plurianuais; 
+• estruturais; 
+• voltadas ao médio prazo; 
+• orientam programas de duração continuada. 
+Diretrizes da LDO 
+• anuais; 
+• operacionais; 
+• voltadas à elaboração da LOA; 
+• conectadas às metas fiscais e prioridades do exercício seguinte. 
+ 
+Ponto de prova 
+
+ 
+ 
+ 
+ 
+35 
+www.g7juridico.com.br 
+ 
+O PPA define o rumo plurianual. A LDO seleciona, para o exercício seguinte, as prioridades e regras 
+de elaboração e execução da LOA. 
+ 
+2.3 OBJETIVOS NO PPA 
+Conceito 
+Objetivos representam os resultados institucionais pretendidos pelo Estado. 
+ 
+Função 
+Transformam diretrizes amplas em finalidades concretas de governo. 
+ 
+Características 
+• conteúdo mais específico que as diretrizes; 
+• natureza finalística; 
+• conexão com políticas públicas; 
+• possibilidade de avaliação por metas e indicadores. 
+ 
+Exemplos 
+• reduzir evasão escolar; 
+• ampliar cobertura vacinal; 
+• aumentar saneamento básico. 
+ 
+Diferença para prioridades da LDO 
+Objetivos do PPA são estruturais e de médio prazo; prioridades da LDO são escolhas anuais para 
+orientar a LOA. 
+ 
+Função estratégica 
+Define prioridades governamentais de médio prazo. 
+ 
+Função integradora 
+✔ Articula: 
+✔ planejamento, 
+
+ 
+ 
+ 
+ 
+36 
+www.g7juridico.com.br 
+ 
+✔ orçamento, 
+✔ execução, 
+✔ controle. 
+ 
+Função limitadora 
+Impede: 
+investimentos fora do planejamento; 
+improvisação orçamentária. 
+ 
+2.4 METAS NO PPA 
+Conceito 
+Metas são a quantificação dos objetivos governamentais. 
+ 
+Características 
+• mensuráveis; 
+• verificáveis; 
+• objetivamente aferíveis; 
+• relacionadas a resultados programáticos. 
+ 
+Exemplos 
+• construir 500 escolas; 
+• ampliar em 20% a cobertura vacinal; 
+• reduzir déficit habitacional em 15%. 
+ 
+Diferença essencial 
+Metas do PPA: programáticas, ligadas a políticas públicas. 
+Metas fiscais da LDO: resultado primário, resultado nominal, dívida e equilíbrio fiscal. 
+Ponto de prova 
+Não confundir meta programática com meta fiscal. 
+ 
+Embora a CF não detalhe a estrutura, a prática consolidou: 
+
+ 
+ 
+ 
+ 
+37 
+www.g7juridico.com.br 
+ 
+⮚ programas 
+⮚ objetivos 
+⮚ metas físicas e financeiras 
+⮚ indicadores 
+ 
+● Diretrizes: são os princípios e orientações gerais que nortearão a elaboração e a execução 
+das políticas públicas ao longo do período do PPA. 
+ 
+● Objetivos: são os resultados que se espera alcançar com a implementação das ações e 
+programas definidos no PPA. 
+ 
+● Metas: são os indicadores quantitativos e qualitativos que permitem medir o cumprimento 
+dos objetivos estabelecidos. 
+ 
+● Programas: conjuntos de ações, atividades e projetos que são agrupados de acordo com os 
+objetivos comuns que visam atingir. 
+ 
+● Ações: são os projetos, atividades e operações especiais que compõem os programas. Elas 
+são detalhadas em termos de objetivos, metas, prazos e responsáveis pela execução. 
+ 
+Temas e matérias obrigatórias 
+Obrigatórios: 
+a) despesas de capital; 
+b) programas continuados; 
+c) regionalização. 
+ 
+Vedado: 
+detalhamento excessivo típico da LOA. 
+ 
+
+
+ Pegadinha: 
+O PPA não contém dotações orçamentárias ( verdadeiro). 
+
+ 
+ 
+ 
+ 
+38 
+www.g7juridico.com.br 
+ 
+ 
+Competência para elaboração 
+딇
+딈
+딉
+딊 Iniciativa privativa do Poder Executivo 
+(CF, art. 165, caput) 
+ 
+Alexandrino & Paulo: 
+“o Legislativo não pode iniciar projeto de PPA, sob pena de vício formal insanável”. 
+ 
+Tramitação legislativa 
+딇
+딈
+딉
+딊 CF, art. 166 – regras gerais 
+딇
+딈
+딉
+딊 ADCT, art. 35, §2º 
+Fluxo: 
+1. envio pelo Executivo; 
+2. análise pela comissão mista; 
+3. emendas (limitadas); 
+4. votação; 
+5. sanção. 
+ 
+Ciclo do PPA 
+ 
+a) Elaboração: o processo de elaboração do PPA envolve a participação de diversos atores, 
+incluindo órgãos governamentais, sociedade civil e o Poder Legislativo. Na esfera federal, o 
+Presidente da República terá até 31 de agosto do 1º ano de seu mandato para protocolar 
+perante o Poder Legislativo o seu PPA (Comissão Mista de Orçamento Permanente)  
+ 
+b) Aprovação: o Poder Legislativo analisa a proposta do PPA, podendo realizar audiências 
+públicas e debates para coletar contribuições. 
+ 
+c) Execução: os programas e ações previstos no PPA são executados pelos órgãos e entidades 
+governamentais, conforme os recursos orçamentários disponibilizados. 
+ 
+
+ 
+ 
+ 
+ 
+39 
+www.g7juridico.com.br 
+ 
+d) Monitoramento: a execução é monitorada continuamente para garantir que as metas 
+sejam  cumpridas e os objetivos alcançados. 
+ 
+e) Avaliação: são elaborados relatórios periódicos de avaliação do PPA, que são submetidos 
+ao Poder Legislativo e disponibilizados para a sociedade. 
+ 
+f) Ajustes: com base nas avaliações, podem ser feitos ajustes nos programas e ações para 
+melhorar a eficiência e a eficácia da gestão pública. 
+ 
+Vigência do PPA 
+⮚ 4 anos 
+⮚ do 2º ano do mandato até o 1º ano do mandato seguinte 
+ 
+LEITURA OBRIGATÓRIA — PLANO PLURIANUAL (PPA) 
+BASE CONSTITUCIONAL E LEGAL 
+• CF, art. 165, §1º: diretrizes, objetivos e metas regionalizadas do PPA. 
+• CF, art. 166, §§ 3º, I, e 4º: compatibilidade das emendas com PPA e LDO. 
+• CF, art. 167, §1º: investimento plurianual depende de previsão no PPA ou lei autorizativa. 
+• Lei nº 14.802/2024, arts. 1º a 3º: estrutura e prioridades do PPA 2024–2027. 
+• Lei nº 14.802/2024, arts. 7º, 11 e 12: integração com LDO, LOA e investimentos plurianuais. 
+• Lei nº 14.802/2024, arts. 13 a 16: governança, monitoramento e avaliação do PPA. 
+ 
+Constituição Federal 
+Art. 165, § 1º 
+§ 1º A lei que instituir o plano plurianual estabelecerá, de forma regionalizada, as diretrizes, 
+objetivos e metas da administração pública federal para as despesas de capital e outras delas 
+decorrentes e para as relativas aos programas de duração continuada. (Planalto) 
+Art. 166, § 3º, I 
+§ 3º As emendas ao projeto de lei do orçamento anual ou aos projetos que o modifiquem somente 
+podem ser aprovadas caso: 
+I - sejam compatíveis com o plano plurianual e com a lei de diretrizes orçamentárias; (Planalto) 
+Art. 166, § 4º 
+
+ 
+ 
+ 
+ 
+40 
+www.g7juridico.com.br 
+ 
+§ 4º As emendas ao projeto de lei de diretrizes orçamentárias não poderão ser aprovadas quando 
+incompatíveis com o plano plurianual. (Planalto) 
+Art. 167, § 1º 
+§ 1º Nenhum investimento cuja execução ultrapasse um exercício financeiro poderá ser iniciado 
+sem prévia inclusão no plano plurianual, ou sem lei que autorize a inclusão, sob pena de crime de 
+responsabilidade. (Planalto) 
+ 
+Lei nº 14.802/2024 
+Art. 1º 
+Art. 1º Esta Lei institui o Plano Plurianual da União para o período de 2024 a 2027 - PPA 2024-2027, 
+em cumprimento ao disposto no § 1º do art. 165 da Constituição. (Presidência da República) 
+Art. 2º 
+Art. 2º Para fins do disposto nesta Lei, considera-se: 
+I - visão de futuro - situação futura desejada para o País; 
+II - valores - conjunto de crenças e princípios que orientam e informam a construção e a 
+implementação do PPA 2024-2027; 
+III - diretrizes - orientações transversais que direcionam os objetivos estratégicos e os programas 
+que compõem o PPA 2024-2027, validados por processo de participação social; 
+IV - eixos - temáticas que agrupam e organizam um conjunto de objetivos estratégicos; 
+V - objetivos estratégicos - declarações objetivas e concisas que indicam as mudanças estratégicas 
+a serem realizadas na sociedade no período compreendido pelo PPA 2024-2027; 
+VI - indicadores-chave nacionais - conjunto de indicadores que mensuram o progresso social, 
+econômico, ambiental e institucional do País, consideradas as múltiplas dimensões do bem-estar 
+individual e coletivo, para que sejam alcançados os objetivos nacionais nas respectivas áreas; 
+VII - programa finalístico - conjunto coordenado de ações governamentais financiadas por recursos 
+orçamentários e não orçamentários com vistas à concretização do objetivo; 
+VIII - objetivo - mudança na realidade social que o programa visa promover ao enfrentar o problema 
+público; 
+IX - público-alvo - população que deverá ser atendida e priorizada; 
+X - órgão responsável - órgão ou entidade federal responsável pelo alcance do objetivo do 
+programa, do objetivo específico ou da entrega; 
+
+ 
+ 
+ 
+ 
+41 
+www.g7juridico.com.br 
+ 
+XI - objetivos específicos - detalhamento do objetivo do programa que declara cada resultado 
+esperado decorrente da entrega de bens e serviços ou de medidas institucionais e normativas, 
+consideradas as limitações temporal e fiscal do PPA 2024-2027; 
+XII - indicador - instrumento que permite mensurar objetivamente o alcance da meta declarada; 
+XIII - meta - valor esperado para o indicador no período a que se refere; 
+XIV - regionalização da meta - distribuição das metas estipuladas para o programa no território; 
+XV - desagregação da meta por público - definição de metas por públicos específicos; 
+XVI - valor global do programa - estimativa dos recursos orçamentários e não-orçamentários, sendo 
+os orçamentários segregados nas esferas fiscal, da seguridade social e de investimento, e os não-
+orçamentários divididos em subsídios tributários e creditícios, créditos de instituições financeiras 
+públicas e outras fontes de financiamento; 
+XVII - programa de gestão - conjunto de ações governamentais relacionadas à gestão da atuação 
+governamental ou à manutenção da capacidade produtiva das empresas estatais, financiadas por 
+ações orçamentárias e não orçamentárias que não são passíveis de associação aos programas 
+finalísticos; 
+XVIII - investimentos plurianuais - investimentos que possuem data de início e de término e 
+impactam o programa em mais de um exercício financeiro; 
+XIX - investimento plurianual de empresa estatal não dependente - investimento de empresa em 
+que a União, direta ou indiretamente, detenha a maioria do capital social com direito a voto, cujas 
+programações ultrapassem um exercício financeiro e não constem do Orçamento Fiscal ou da 
+Seguridade Social da União; 
+XX - agenda transversal - conjunto de atributos que encaminha problemas complexos de políticas 
+públicas, podendo contemplar aquelas focalizadas em públicos-alvo ou temas específicos, que 
+necessitam de uma abordagem multidimensional e integrada por parte do Estado para serem 
+encaminhados de maneira eficaz e efetiva; 
+XXI - camada gerencial - conjunto de atributos e informações infralegais que detalham os 
+programas, disponibilizados para a sociedade em sítio eletrônico oficial; 
+XXII - entrega - atributo infralegal do PPA 2024-2027 que declara produtos (bens ou serviços) 
+relevantes que contribuem para o alcance de objetivo específico do programa; 
+XXIII - medida institucional e normativa - atributo infralegal do PPA 2024-2027 que declara 
+atividades institucionais e normativas de caráter regulatório, de melhoria do ambiente de negócios 
+ou de gestão relevantes para o alcance de objetivos específicos ou do programa; 
+
+ 
+ 
+ 
+ 
+42 
+www.g7juridico.com.br 
+ 
+XXIV - subsídios de natureza financeira, tributária e creditícia - benefícios de que trata o § 6º do art. 
+165 da Constituição; 
+XXV - gastos diretos - recursos utilizados na consecução de políticas públicas, executadas de forma 
+direta ou descentralizada, que não se caracterizam como subsídios, nos termos do disposto no inciso 
+XXIV; e 
+XXVI - governança - conjunto de mecanismos de estratégia, liderança e procedimentos utilizados 
+para monitorar, avaliar e direcionar a gestão pública, com vistas à consecução de objetivos de 
+políticas públicas e à prestação de serviços de interesse da sociedade. (Presidência da República) 
+Art. 3º 
+Art. 3º São prioridades da administração pública federal, incluídas aquelas advindas do processo de 
+participação social na elaboração do PPA 2024-2027: 
+I - combate à fome e redução das desigualdades; 
+II - educação básica; 
+III - saúde: atenção primária e atenção especializada; 
+IV - Programa de Aceleração do Crescimento - Novo PAC; 
+V - neoindustrialização, trabalho, emprego e renda; e 
+VI - combate ao desmatamento e enfrentamento da emergência climática. 
+Parágrafo único. Além das prioridades estabelecidas neste artigo, as leis de diretrizes orçamentárias 
+poderão contemplar novas prioridades para os exercícios de 2025, 2026 e 2027, nos termos do 
+disposto no § 2º do art. 165 da Constituição. (Presidência da República) 
+ 
+Art. 7º 
+Art. 7º As leis de diretrizes orçamentárias e os orçamentos anuais devem estar compatíveis com o 
+PPA 2024-2027, observado o disposto no Anexo I. (Presidência da República) 
+Art. 11 
+Art. 11. Compõem os Anexos VII-A e VII-B os investimentos plurianuais definidos entre as ações 
+orçamentárias do tipo projeto que possuem data de início e de término, custo total estimado, 
+previsão de execução no período do PPA 2024-2027 e que impactam o programa em mais de um 
+exercício financeiro, exceto os investimentos relacionados exclusivamente às transferências da 
+União aos Estados, ao Distrito Federal e aos Municípios. 
+
+ 
+ 
+ 
+ 
+43 
+www.g7juridico.com.br 
+ 
+Parágrafo único. Os investimentos de que tratam os Anexos VII-A e VII-B deverão estar cadastrados 
+em módulo específico no Sistema Integrado de Planejamento e Orçamento do Governo Federal - 
+SIOP. (Presidência da República) 
+Art. 12 
+Art. 12. Para fins do disposto no § 1º do art. 167 da Constituição, o investimento que ultrapassar 
+um exercício financeiro, durante o período de 2024 a 2027, será incluído no valor global dos 
+programas. 
+Parágrafo único. As leis orçamentárias e as leis de créditos adicionais detalharão, em seus anexos, 
+os investimentos de que trata o caput, para o ano de sua vigência. (Presidência da República) 
+ 
+Art. 13 
+Art. 13. A governança do PPA 2024-2027 visa alcançar os objetivos e as metas estabelecidas, 
+sobretudo para a garantia de acesso equitativo e inclusivo às políticas públicas e de sua fruição pela 
+sociedade, e busca o aperfeiçoamento dos: 
+I - mecanismos de implementação e integração de políticas públicas; 
+II - critérios de regionalização de políticas públicas, com vistas à redução das desigualdades 
+regionais; 
+III - mecanismos de monitoramento, avaliação e revisão do PPA 2024-2027; e 
+IV - processos de participação social no PPA 2024-2027. (Presidência da República) 
+Art. 14 
+Art. 14. A gestão do PPA 2024-2027 observará os princípios da publicidade, da eficiência, da 
+impessoalidade, da economicidade e da efetividade e compreenderá a implementação, o 
+monitoramento, a avaliação e a revisão do PPA 2024-2027. (Presidência da República) 
+Art. 15 
+Art. 15. O monitoramento do PPA 2024-2027 abrangerá seus programas e os respectivos atributos 
+legais e gerenciais, conforme regulamento a ser editado pelo Poder Executivo federal. 
+§ 1º O Poder Executivo federal publicará, em sítio eletrônico oficial, dados estruturados e 
+informações sobre a implementação e o acompanhamento do PPA 2024-2027. 
+§ 2º As prioridades previstas no art. 3º estarão sob sistemática de monitoramento intensivo, a ser 
+regulamentada em ato do Poder Executivo federal. (Presidência da República) 
+Art. 16 
+
+ 
+ 
+ 
+ 
+44 
+www.g7juridico.com.br 
+ 
+Art. 16. O Poder Executivo federal apresentará anualmente à Comissão Mista de Planos, 
+Orçamentos Públicos e Fiscalização do Congresso Nacional, até 30 de setembro de cada exercício, 
+relatório anual de monitoramento do PPA 2024-2027, com o resultado do processo de 
+monitoramento, que conterá: 
+I - comportamento das variáveis macroeconômicas e do cenário fiscal que embasaram a elaboração 
+do PPA 2024-2027, explicitando as eventuais discrepâncias verificadas entre os valores previstos e 
+os realizados; 
+II - acompanhamento da evolução das metas e dos indicadores-chave nacionais, previstos na 
+dimensão estratégica; 
+III - desempenho, por programa finalístico, dos indicadores dos objetivos específicos e das entregas, 
+indicando os pontos de atenção para o cumprimento do objetivo do programa e apresentando 
+justificativa em caso de descumprimento; 
+IV - demonstrativo da execução orçamentária e financeira dos investimentos plurianuais; 
+V - medidas institucionais e normativas implementadas no período; e 
+VI - análise dos programas de gestão. 
+Parágrafo único. O relatório anual previsto no caput e o painel com os indicadores-chave nacionais 
+devem ficar disponíveis para a população em página específica do sítio eletrônico oficial. 
+(Presidência da República) 
+ 
+JURISPRUDÊNCIA / SÚMULAS 
+• ADI 2.925/STF — controle de constitucionalidade de norma orçamentária quando presente 
+abstração normativa. 
+• ADI 4.048/STF — respeito ao sistema constitucional de planejamento e orçamento. 
+• ADPF 854/STF — execução orçamentária deve ser transparente, rastreável e compatível com 
+planejamento. 
+• Não há súmula vinculante ou repetitiva específica sobre diretrizes, objetivos e metas do PPA. 
+ 
+3. LDO — CONTEÚDO CONSTITUCIONAL E FISCAL 
+A Lei de Diretrizes Orçamentárias (LDO) é a lei anual de conexão entre o planejamento de médio 
+prazo (PPA) e o orçamento anual (LOA), responsável por orientar a elaboração da lei orçamentária, 
+fixar metas e prioridades da administração pública, estabelecer parâmetros fiscais, disciplinar 
+alterações na legislação tributária e definir critérios de controle da execução orçamentária. 
+
+ 
+ 
+ 
+ 
+45 
+www.g7juridico.com.br 
+ 
+ 
+A LDO ocupa posição intermediária e estratégica no sistema constitucional de planejamento. 
+ 
+A Lei de Diretrizes Orçamentárias (LDO) foi uma das grandes inovações trazidas pela Constituição 
+Federal de 1988. 
+ 
+Enquanto o Plano Plurianual (PPA) define o planejamento estratégico de médio prazo, indicando 
+tudo o que deve ser feito ao longo de quatro anos, a LDO funciona como um elo entre o PPA e as 
+Leis Orçamentárias Anuais (LOAs). 
+Assim, para cada ano de vigência do PPA, haverá uma LDO correspondente, totalizando quatro 
+LDOs por ciclo plurianual. 
+ 
+Ciclo de elaboração e aprovação 
+ 
+Cada Lei Orçamentária Anual (LOA) deve ser planejada e aprovada no ano anterior à sua execução. 
+Por exemplo, a LOA de 2026 é debatida e aprovada em 2025. 
+ 
+O Poder Executivo dispõe do primeiro semestre e do primeiro mês do segundo semestre para 
+elaborar o projeto de lei orçamentária anual, que deve ser encaminhado até o último dia de agosto 
+de cada ano (na esfera federal). 
+ 
+O Poder Legislativo, por sua vez, tem o período de 31 de agosto a 31 de dezembro para receber, 
+debater, corrigir, emendar e aprovar o projeto. 
+ 
+Como a LDO orienta a elaboração da LOA, é indispensável que ela já esteja aprovada antes de 
+agosto, servindo de referência ao Executivo e ao Legislativo. 
+ 
+Por isso, a LDO deve ser proposta, debatida e aprovada no primeiro semestre de cada ano. 
+O Executivo deve encaminhar o projeto até 15 de abril à Comissão Mista Permanente de 
+Orçamento, e o Legislativo tem até o último dia de julho para finalizar a análise, emendar e aprovar 
+a LDO, devolvendo-a ao Executivo para sanção. 
+ 
+
+ 
+ 
+ 
+ 
+46 
+www.g7juridico.com.br 
+ 
+ Fundamentos constitucionais da LDO 
+딇
+딈
+딉
+딊 CF, art. 165, §2º: 
+“A lei de diretrizes orçamentárias compreenderá as metas e prioridades da administração pública 
+federal, incluindo as despesas de capital para o exercício financeiro subsequente, orientará a 
+elaboração da lei orçamentária anual, disporá sobre as alterações na legislação tributária e 
+estabelecerá a política de aplicação das agências financeiras oficiais de fomento.” 
+ 
+딇
+딈
+딉
+딊 CF, art. 169, §1º – despesas com pessoal vinculadas à LDO. 
+ 
+Situação anterior à CF/88 
+Antes de 1988: 
+inexistência de instrumento intermediário; 
+transição direta do orçamento anual; 
+fragilidade do controle político e fiscal. 
+ 
+Inovação da Constituição de 1988 
+A CF/88: 
+cria a LDO como peça obrigatória anual; 
+reforça o planejamento fiscal; 
+prepara o terreno para a LRF (2000). 
+ 
+Natureza 
+A LDO é a lei de conexão entre planejamento plurianual e execução anual. 
+ 
+A LDO é: 
+lei formal; 
+de conteúdo materialmente normativo e programático; [STF reconhece intensa densidade 
+normativa] 
+dotada de eficácia vinculante sobre a LOA e a execução orçamentária. 
+ 
+
+
+ Prova objetiva: 
+
+ 
+ 
+ 
+ 
+47 
+www.g7juridico.com.br 
+ 
+A LDO vincula a LOA, mas não autoriza despesa ( verdadeiro). 
+ 
+Funções centrais 
+• orientar a elaboração da LOA; 
+• selecionar prioridades e metas da Administração; 
+• dispor sobre alterações na legislação tributária; 
+• estabelecer política de aplicação das agências financeiras oficiais de fomento; 
+• disciplinar equilíbrio entre receitas e despesas; 
+• definir critérios de limitação de empenho. 
+ 
+1 Função orientadora 
+Direciona a elaboração da LOA. 
+ 
+2 Função fiscal 
+Estabelece metas fiscais e parâmetros de equilíbrio. 
+ 
+3 Função normativa 
+Define critérios de limitação de empenho, contingenciamento e controle. 
+ 
+4 Função política 
+Permite ao Legislativo influenciar a política fiscal antes da LOA. 
+ 
+Atualização relevante 
+A LC nº 200/2023 incluiu na LRF regra segundo a qual a LDO não pode excluir despesas primárias da 
+apuração da meta de resultado primário dos orçamentos fiscal e da seguridade social. 
+ 
+
+ 
+ 
+ 
+ 
+48 
+www.g7juridico.com.br 
+ 
+ 
+ 
+3.1 ORIENTAÇÃO DA ELABORAÇÃO DA LOA 
+A LDO estabelece parâmetros para a elaboração do orçamento anual. 
+ 
+Conteúdos típicos 
+• critérios técnicos; 
+• limites; 
+• prioridades; 
+• regras de execução; 
+• política de pessoal; 
+• critérios de contingenciamento; 
+• parâmetros de transferências; 
+• compatibilidade com metas fiscais. 
+ 
+Ponto de prova 
+A LDO não substitui a LOA nem executa diretamente a despesa. Sua função é orientar e disciplinar 
+a elaboração e a execução do orçamento anual. 
+ 
+Conteúdo constitucional mínimo (CF, art. 165, §2º): 
+✔ metas e prioridades; 
+✔ orientação da LOA; 
+
+ 
+ 
+ 
+ 
+49 
+www.g7juridico.com.br 
+ 
+✔ alterações tributárias; 
+✔ política de fomento. 
+ 
+Conteúdo ampliado pela LRF 101/2000, arts. 4º e 9º - Inclui obrigatoriamente: 
+i. 
+Anexo de Metas Fiscais 
+ii. 
+Anexo de Riscos Fiscais 
+iii. 
+critérios de limitação de empenho; 
+iv. 
+normas sobre controle de custos e avaliação de resultados. 
+ 
+3.2 LDO, TRIBUTAÇÃO, FOMENTO E CONTINGENCIAMENTO 
+Alterações na legislação tributária 
+A LDO deve considerar o impacto de reformas, incentivos, benefícios e alterações arrecadatórias. 
+ 
+Atualização 2025/2026 
+Benefícios tributários, financeiros e creditícios devem ser lidos com: 
+• art. 113 do ADCT; 
+• arts. 14 e 14-A da LRF; 
+• LC nº 224/2025; 
+• ADI 7.633/STF. 
+ 
+Agências financeiras oficiais 
+A LDO disciplina a política de aplicação de instituições como BNDES, Banco do Brasil, Caixa e bancos 
+regionais públicos. 
+ 
+Limitação de empenho 
+A LDO deve fixar critérios, metodologia e prioridades preservadas para contingenciamento. 
+ 
+3.3 EQUILÍBRIO ENTRE RECEITAS E DESPESAS 
+A LDO é o núcleo operacional da responsabilidade fiscal anual. 
+ 
+Instrumentos 
+• metas fiscais; 
+
+ 
+ 
+ 
+ 
+50 
+www.g7juridico.com.br 
+ 
+• limitação de empenho; 
+• controle da expansão do gasto; 
+• avaliação de riscos fiscais; 
+• compatibilidade com o Regime Fiscal Sustentável. 
+ 
+Leitura atual 
+Equilíbrio não significa apenas igualdade aritmética entre receita e despesa. 
+Significa: 
+• sustentabilidade fiscal; 
+• trajetória responsável da dívida; 
+• aderência às metas; 
+• transparência; 
+• controle intertemporal da despesa pública. 
+ 
+3.4 ANEXO DE METAS FISCAIS — AMF 
+Previsão 
+LRF, art. 4º, §1º. 
+ 
+Finalidade 
+Garantir planejamento fiscal responsável. 
+ 
+Conteúdo 
+Metas anuais relativas a: 
+• receitas; 
+• despesas; 
+• resultado primário; 
+• resultado nominal; 
+• dívida pública; 
+• dívida consolidada. 
+ 
+Horizonte temporal 
+Exercício a que se referirem e os dois seguintes. 
+
+ 
+ 
+ 
+ 
+51 
+www.g7juridico.com.br 
+ 
+ 
+Correção técnica 
+Resultado primário: diferença entre receitas primárias e despesas primárias. 
+Resultado nominal: mede a variação da dívida fiscal líquida, captando efeitos primários e 
+financeiros. 
+ 
+Ponto de prova 
+Resultado nominal não é apenas “resultado primário com dívida incluída”. 
+ 
+Anexo de Metas Fiscais 
+i. 
+resultados primário e nominal; 
+ii. 
+dívida pública; 
+iii. 
+avaliação do cumprimento de metas anteriores. 
+ 
+3.5 ANEXO DE RISCOS FISCAIS — ARF 
+Previsão 
+LRF, art. 4º, §3º. 
+ 
+Finalidade 
+Identificar riscos capazes de comprometer o equilíbrio fiscal. 
+Deve avaliar, entre outros: 
+• passivos contingentes; 
+• demandas judiciais relevantes; 
+• garantias prestadas; 
+• riscos macroeconômicos; 
+• frustração de receitas; 
+• eventos fiscais imprevistos. 
+ 
+Passivo contingente 
+Obrigação possível, incerta e dependente de evento futuro. 
+ 
+Atualização 
+
+ 
+ 
+ 
+ 
+52 
+www.g7juridico.com.br 
+ 
+Após a EC nº 136/2025, precatórios, passivos judiciais e regimes especiais de pagamento merecem 
+tratamento destacado na avaliação de riscos fiscais. 
+ 
+Anexo de Riscos Fiscais 
+passivos contingentes; 
+providências preventivas. 
+ 
+Art. 165, § 2º, CF88. A lei de diretrizes orçamentárias compreenderá: 
+ 
+I - as metas e prioridades da administração pública federal,  
+ 
+II - estabelecerá as diretrizes de política fiscal e respectivas metas, em consonância com trajetória 
+sustentável da dívida pública,  
+ 
+III - orientará a elaboração da lei orçamentária anual,  
+ 
+IV - disporá sobre as alterações na legislação tributária, 
+ 
+V - estabelecerá a política de aplicação das agências financeiras oficiais de fomento. 
+ 
+A Lei de Diretrizes Orçamentárias (LDO) deve estabelecer as metas e prioridades específicas para 
+o exercício financeiro seguinte (art. 165, §2º, inciso I, da CF). Essas metas orientarão a elaboração 
+da Lei Orçamentária Anual (LOA) e a execução das políticas públicas durante o período. 
+ 
+É importante ter cuidado com o termo “sustentabilidade” (inciso II do mesmo artigo). 
+ 
+No contexto da dívida pública, “sustentabilidade” não se refere à questão ambiental, mas sim à 
+capacidade do ente federativo de programar e cumprir suas obrigações financeiras — tanto no 
+exercício corrente quanto nos exercícios futuros. 
+ 
+
+ 
+ 
+ 
+ 
+53 
+www.g7juridico.com.br 
+ 
+Assim, a sustentabilidade da dívida pública traduz a necessidade de um planejamento 
+responsável, garantindo que o serviço da dívida seja compatível com a capacidade financeira do 
+ente, evitando o desequilíbrio fiscal. 
+ 
+Quanto ao inciso IV do §2º do art. 165 da Constituição Federal, é importante destacar que, quando 
+houver legislação tributária de cunho extrafiscal, não será necessária previsão específica na LDO. 
+ 
+Isso significa que flutuações de tributos com finalidade extrafiscal (como o IPI, II, IE e IOF) não 
+dependem de previsão expressa na LDO para sua cobrança ou alteração. 
+ 
+Por outro lado, todos os demais tributos devem ter sua previsão incluída na LDO, garantindo 
+transparência e segurança jurídica no planejamento orçamentário e fiscal. 
+ 
+Art. 4º A lei de diretrizes orçamentárias atenderá o disposto no § 2o do art. 165 da Constituição e: 
+ 
+I - disporá também sobre: 
+ 
+a) equilíbrio entre receitas e despesas; (o que se busca é a sustentabilidade da execução 
+orçamentária) 
+ 
+b) critérios e forma de limitação de empenho [...]; (descumprimento de metas, dos índices 
+obrigatórios etc.) 
+ 
+§ 1º Integrará o projeto de lei de diretrizes orçamentárias Anexo de Metas Fiscais, em que serão 
+estabelecidas metas anuais, em valores correntes e constantes, relativas a receitas, despesas, 
+resultados nominal e primário e montante da dívida pública, para o exercício a que se referirem e 
+para os dois seguintes.  
+ 
+§ 3º A lei de diretrizes orçamentárias conterá Anexo de Riscos Fiscais, onde serão avaliados os 
+passivos contingentes e outros riscos capazes de afetar as contas públicas, informando as 
+providências a serem tomadas, caso se concretizem. 
+ 
+
+ 
+ 
+ 
+ 
+54 
+www.g7juridico.com.br 
+ 
+Conforme o disposto no § 1º e § 3º do art. 165 da Constituição Federal, o projeto de Lei de 
+Diretrizes Orçamentárias (LDO) deve obrigatoriamente conter dois anexos fundamentais: 
+ 
+1. Anexo de Metas Fiscais (§ 1º) - Estabelece as metas anuais, em valores correntes e 
+constantes 
+o 
+Meta superávit primário – total da poupança corrente, excluindo as duplicidades 
+numéricas e gastos com a dívida pública. Serve para comprovar a viabilidade do 
+cumprimento dos serviços da dívida pública. Sustentabilidade da dívida pública; 
+o 
+Meta superávit nominal – decorre de um cálculo (total da poupança corrente, 
+excluindo-se apenas as duplicidades). Serve para comprovar a viabilidade do 
+cumprimento do planejamento orçamentário. Sustentabilidade da execução 
+orçamentária. 
+ 
+2. Anexo de Riscos Fiscais (§ 3º) - Avalia os passivos contingentes e outros riscos capazes de 
+afetar as contas públicas, indicando as providências que deverão ser adotadas caso tais 
+riscos se concretizem. 
+o 
+Previsão de risco ao equilíbrio ou à execução do orçamento anual. Por exemplo: o 
+ente é réu em ação judicial proposta por todos os seus servidores públicos e será, 
+no ano seguinte, condenado a pagar um valor expressivo de indenização (isso pode 
+comprometer a execução do orçamento, logo, é um risco fiscal)  
+o 
+Previsão das providências e medidas planejadas para serem implementadas caso 
+os riscos previstos se tornem realidade.  
+ 
+A inclusão desses anexos é obrigatória. A apresentação de um projeto de LDO sem esses anexos 
+configura crime de responsabilidade, nos termos da legislação aplicável. 
+ 
+Prazos constitucionais (União) - ADCT, art. 35, §2º, II 
+envio: até 15 de abril; 
+devolução: até 17 de julho. 
+ 
+딇
+딈
+딉
+딊 CF, art. 57, §2º, II 
+
+ 
+ 
+ 
+ 
+55 
+www.g7juridico.com.br 
+ 
+蠷
+ o Congresso não entra em recesso sem aprovação da LDO. 
+ 
+Vigência da LDO 
+✔ anual; 
+✔ orienta o exercício financeiro seguinte; 
+✔ efeitos podem se projetar durante a execução da LOA. 
+ 
+O PPA é elaborado uma única vez a cada quatro anos. 
+ 
+Já a LDO deve ser formulada anualmente, sempre até o final do primeiro semestre, para servir de 
+diretriz à elaboração do orçamento do ano seguinte. 
+ 
+A vigência total da LDO é de aproximadamente um ano e meio, pois no segundo semestre do ano 
+em que é aprovada, ela já produz efeitos, orientando a elaboração da LOA do próximo exercício; 
+durante o ano seguinte, ela atua como diretriz para a execução orçamentária. 
+ 
+Portanto, enquanto diretriz de execução do orçamento anual, a LDO possui validade e eficácia de 
+um ano, mas sua influência efetiva se estende por um ano e meio, considerando a fase de 
+planejamento e a fase de execução. 
+ 
+ 
+ 
+ 
+LEITURA OBRIGATÓRIA — LEI DE DIRETRIZES ORÇAMENTÁRIAS (LDO) 
+BASE CONSTITUCIONAL E LEGAL 
+• CF, art. 165, §2º: conteúdo constitucional da LDO. 
+• LRF, art. 4º, caput e §§ 1º a 3º: equilíbrio, metas fiscais e riscos fiscais. 
+• LRF, arts. 8º e 9º: programação financeira e limitação de empenho. 
+• LRF, arts. 14 e 14-A: renúncia de receita e benefícios tributários, financeiros ou creditícios. 
+• ADCT, art. 113: estimativa do impacto de despesa obrigatória ou renúncia de receita. 
+• Lei nº 15.321/2025: LDO da União para 2026. 
+
+ 
+ 
+ 
+ 
+56 
+www.g7juridico.com.br 
+ 
+ 
+CF — art. 165, § 2º 
+§ 2º A lei de diretrizes orçamentárias compreenderá as metas e prioridades da administração 
+pública federal, estabelecerá as diretrizes de política fiscal e respectivas metas, em consonância com 
+trajetória sustentável da dívida pública, orientará a elaboração da lei orçamentária anual, disporá 
+sobre as alterações na legislação tributária e estabelecerá a política de aplicação das agências 
+financeiras oficiais de fomento. (Planalto) 
+ 
+LRF — Lei Complementar nº 101/2000 
+Art. 4º 
+Art. 4º A lei de diretrizes orçamentárias atenderá o disposto no § 2º do art. 165 da Constituição e: 
+I - disporá também sobre: 
+a) equilíbrio entre receitas e despesas; 
+b) critérios e forma de limitação de empenho, a ser efetivada nas hipóteses previstas na alínea b do 
+inciso II deste artigo, no art. 9º e no inciso II do § 1º do art. 31; 
+c) (VETADO) 
+d) (VETADO) 
+e) normas relativas ao controle de custos e à avaliação dos resultados dos programas financiados 
+com recursos dos orçamentos; 
+f) demais condições e exigências para transferências de recursos a entidades públicas e privadas; 
+II - (VETADO) 
+III - (VETADO) 
+§ 1º Integrará o projeto de lei de diretrizes orçamentárias Anexo de Metas Fiscais, em que serão 
+estabelecidas metas anuais, em valores correntes e constantes, relativas a receitas, despesas, 
+resultados nominal e primário e montante da dívida pública, para o exercício a que se referirem e 
+para os dois seguintes. 
+§ 2º O Anexo conterá, ainda: 
+I - avaliação do cumprimento das metas relativas ao ano anterior; 
+II - demonstrativo das metas anuais, instruído com memória e metodologia de cálculo que 
+justifiquem os resultados pretendidos, comparando-as com as fixadas nos três exercícios anteriores, 
+e evidenciando a consistência delas com as premissas e os objetivos da política econômica nacional; 
+
+ 
+ 
+ 
+ 
+57 
+www.g7juridico.com.br 
+ 
+III - evolução do patrimônio líquido, também nos últimos três exercícios, destacando a origem e a 
+aplicação dos recursos obtidos com a alienação de ativos; 
+IV - avaliação da situação financeira e atuarial: 
+a) dos regimes geral de previdência social e próprio dos servidores públicos e do Fundo de Amparo 
+ao Trabalhador; 
+b) dos demais fundos públicos e programas estatais de natureza atuarial; 
+V - demonstrativo da estimativa e compensação da renúncia de receita e da margem de expansão 
+das despesas obrigatórias de caráter continuado. 
+VI – quadro demonstrativo do cálculo da meta do resultado primário de que trata o § 1º deste artigo, 
+que evidencie os principais agregados de receitas e despesas, os resultados, comparando-os com os 
+valores programados para o exercício em curso e os realizados nos 2 (dois) exercícios anteriores, e 
+as estimativas para o exercício a que se refere a lei de diretrizes orçamentárias e para os 
+subsequentes. 
+§ 3º A lei de diretrizes orçamentárias conterá Anexo de Riscos Fiscais, onde serão avaliados os 
+passivos contingentes e outros riscos capazes de afetar as contas públicas, informando as 
+providências a serem tomadas, caso se concretizem. 
+§ 4º A mensagem que encaminhar o projeto da União apresentará, em anexo específico, os 
+objetivos das políticas monetária, creditícia e cambial, bem como os parâmetros e as projeções para 
+seus principais agregados e variáveis, e ainda as metas de inflação, para o exercício subseqüente. 
+§ 5º No caso da União, o Anexo de Metas Fiscais do projeto de lei de diretrizes orçamentárias 
+conterá também: 
+I - as metas anuais para o exercício a que se referir e para os 3 (três) seguintes, com o objetivo de 
+garantir sustentabilidade à trajetória da dívida pública; 
+II – o marco fiscal de médio prazo, com projeções para os principais agregados fiscais que compõem 
+os cenários de referência, distinguindo-se as despesas primárias das financeiras e as obrigatórias 
+daquelas discricionárias; 
+III - o efeito esperado e a compatibilidade, no período de 10 (dez) anos, do cumprimento das metas 
+de resultado primário sobre a trajetória de convergência da dívida pública, evidenciando o nível de 
+resultados fiscais consistentes com a estabilização da Dívida Bruta do Governo Geral (DBGG) em 
+relação ao Produto Interno Bruto (PIB); 
+IV - os intervalos de tolerância para verificação do cumprimento das metas anuais de resultado 
+primário, convertido em valores correntes, de menos 0,25 p.p. (vinte e cinco centésimos ponto 
+
+ 
+ 
+ 
+ 
+58 
+www.g7juridico.com.br 
+ 
+percentual) e de mais 0,25 p.p. (vinte e cinco centésimos ponto percentual) do PIB previsto no 
+respectivo projeto de lei de diretrizes orçamentárias; 
+V - os limites e os parâmetros orçamentários dos Poderes e órgãos autônomos compatíveis com as 
+disposições estabelecidas na lei complementar prevista no inciso VIII do caput do art. 163 da 
+Constituição Federal e no art. 6º da Emenda Constitucional nº 126, de 21 de dezembro de 2022; 
+VI – a estimativa do impacto fiscal, quando couber, das recomendações resultantes da avaliação das 
+políticas públicas previstas no § 16 do art. 37 da Constituição Federal. 
+§ 6º Os Estados, o Distrito Federal e os Municípios poderão adotar, total ou parcialmente, no que 
+couber, o disposto no § 5º deste artigo. 
+§ 7º A lei de diretrizes orçamentárias não poderá dispor sobre a exclusão de quaisquer despesas 
+primárias da apuração da meta de resultado primário dos orçamentos fiscal e da seguridade social. 
+(Presidência da República) 
+ 
+Art. 8º 
+Art. 8º Até trinta dias após a publicação dos orçamentos, nos termos em que dispuser a lei de 
+diretrizes orçamentárias e observado o disposto na alínea c do inciso I do art. 4º, o Poder Executivo 
+estabelecerá a programação financeira e o cronograma de execução mensal de desembolso. 
+Parágrafo único. Os recursos legalmente vinculados a finalidade específica serão utilizados 
+exclusivamente para atender ao objeto de sua vinculação, ainda que em exercício diverso daquele 
+em que ocorrer o ingresso. (Presidência da República) 
+ 
+Art. 9º 
+Art. 9º Se verificado, ao final de um bimestre, que a realização da receita poderá não comportar o 
+cumprimento das metas de resultado primário ou nominal estabelecidas no Anexo de Metas Fiscais, 
+os Poderes e o Ministério Público promoverão, por ato próprio e nos montantes necessários, nos 
+trinta dias subseqüentes, limitação de empenho e movimentação financeira, segundo os critérios 
+fixados pela lei de diretrizes orçamentárias. 
+§ 1º No caso de restabelecimento da receita prevista, ainda que parcial, a recomposição das 
+dotações cujos empenhos foram limitados dar-se-á de forma proporcional às reduções efetivadas. 
+§ 2º Não serão objeto de limitação as despesas que constituam obrigações constitucionais e legais 
+do ente, inclusive aquelas destinadas ao pagamento do serviço da dívida, as relativas à inovação e 
+
+ 
+ 
+ 
+ 
+59 
+www.g7juridico.com.br 
+ 
+ao desenvolvimento científico e tecnológico custeadas por fundo criado para tal finalidade e as 
+ressalvadas pela lei de diretrizes orçamentárias. 
+§ 3º No caso de os Poderes Legislativo e Judiciário e o Ministério Público não promoverem a 
+limitação no prazo estabelecido no caput, é o Poder Executivo autorizado a limitar os valores 
+financeiros segundo os critérios fixados pela lei de diretrizes orçamentárias. 
+§ 4º Até o final dos meses de maio, setembro e fevereiro, o Ministro ou Secretário de Estado da 
+Fazenda demonstrará e avaliará o cumprimento das metas fiscais de cada quadrimestre e a 
+trajetória da dívida, em audiência pública na comissão referida no § 1º do art. 166 da Constituição 
+Federal ou conjunta com as comissões temáticas do Congresso Nacional ou equivalente nas Casas 
+Legislativas estaduais e municipais. 
+§ 5º No prazo de noventa dias após o encerramento de cada semestre, o Banco Central do Brasil 
+apresentará, em reunião conjunta das comissões temáticas pertinentes do Congresso Nacional, 
+avaliação do cumprimento dos objetivos e metas das políticas monetária, creditícia e cambial, 
+evidenciando o impacto e o custo fiscal de suas operações e os resultados demonstrados nos 
+balanços. (Presidência da República) 
+ 
+LRF — Art. 14 
+Art. 14. A concessão, ampliação ou prorrogação de incentivo ou benefício de natureza tributária da 
+qual decorra renúncia de receita deverá estar acompanhada de estimativa do impacto 
+orçamentário-financeiro no exercício em que deva iniciar sua vigência e nos 2 (dois) exercícios 
+subseqüentes e atender ao disposto na lei de diretrizes orçamentárias e a pelo menos 1 (uma) das 
+seguintes condições: 
+I - demonstração pelo proponente de que a renúncia foi considerada na estimativa de receita da lei 
+orçamentária, na forma do art. 12, e de que não afetará as metas de resultados fiscais previstas no 
+anexo próprio da lei de diretrizes orçamentárias; 
+II - estar acompanhada de medidas de compensação, no período mencionado no caput, por meio 
+do aumento de receita, proveniente da elevação de alíquotas, ampliação da base de cálculo, 
+majoração ou criação de tributo ou contribuição. 
+§ 1º A renúncia compreende anistia, remissão, subsídio, crédito presumido, concessão de isenção 
+em caráter não geral, alteração de alíquota ou modificação de base de cálculo que implique redução 
+discriminada de tributos ou contribuições, e outros benefícios que correspondam a tratamento 
+diferenciado. 
+
+ 
+ 
+ 
+ 
+60 
+www.g7juridico.com.br 
+ 
+§ 2º Se o ato de concessão ou ampliação do incentivo ou benefício de que trata o caput deste artigo 
+decorrer da condição contida no inciso II, o benefício só entrará em vigor quando implementadas 
+as medidas referidas no mencionado inciso. 
+§ 3º O disposto neste artigo não se aplica: 
+I - às alterações das alíquotas dos impostos previstos nos incisos I, II, IV e V do art. 153 da 
+Constituição, na forma do seu § 1º; 
+II - ao cancelamento de débito cujo montante seja inferior ao dos respectivos custos de cobrança. 
+(Presidência da República) 
+ 
+LRF — Art. 14-A 
+Art. 14-A. A proposição legislativa que trate de concessão, ampliação ou prorrogação de qualquer 
+incentivo ou benefício de natureza tributária que implique renúncia de receita e cujo beneficiário 
+seja pessoa jurídica deverá estar acompanhada de: 
+I - estimativa de quantitativo de beneficiários; 
+II - prazo de vigência, que não poderá ser superior a 5 (cinco) anos; 
+III - metas de desempenho, que deverão ser objetivas e quantificáveis, em dimensões econômicas, 
+sociais e ambientais; 
+IV - impacto previsto na redução das desigualdades regionais, se for o caso; e 
+V - mecanismos de transparência e de monitoramento e avaliação de resultados em relação às 
+metas de que trata o inciso III deste caput. 
+§ 1º O prazo de que trata o inciso II do caput poderá ser superior a 5 (cinco) anos na hipótese de 
+benefícios tributários associados a investimentos de longo prazo, nos termos estabelecidos em 
+regulamento e desde que a proposição legislativa esteja acompanhada de estimativa dos 
+investimentos durante o período em que vigorar o benefício, sem prejuízo de outras metas previstas 
+na forma do inciso III do caput deste artigo. 
+§ 2º É vedada a prorrogação de benefícios tributários cujas metas de resultados definidas na forma 
+do inciso III do caput deste artigo não tenham sido atingidas ou cuja avaliação de resultados não 
+tenha sido realizada. 
+§ 3º Na hipótese de que trata o § 1º deste artigo, a vigência do benefício tributário fica condicionada 
+à realização periódica de avaliação e ao atingimento de metas de resultados definidas na forma do 
+inciso III do caput deste artigo, a cada 5 (cinco) anos. (Presidência da República) 
+ 
+
+ 
+ 
+ 
+ 
+61 
+www.g7juridico.com.br 
+ 
+ADCT — Art. 113 
+Art. 113. A proposição legislativa que crie ou altere despesa obrigatória ou renúncia de receita 
+deverá ser acompanhada da estimativa do seu impacto orçamentário e financeiro. (Presidência da 
+República) 
+ 
+Lei nº 15.321/2025 — LDO 2026 
+Art. 1º São estabelecidas, em cumprimento ao disposto no art. 165, § 2º, da Constituição e na Lei 
+Complementar nº 101, de 4 de maio de 2000, as diretrizes orçamentárias da União para 2026, 
+compreendendo: 
+I - as metas e as prioridades da administração pública federal; 
+II - a estrutura e a organização dos orçamentos; 
+III - as diretrizes para a elaboração e a execução dos orçamentos da União; 
+IV - as disposições relativas às transferências; 
+V - as disposições relativas à dívida pública federal; 
+VI - as disposições relativas às despesas com pessoal e encargos sociais e aos benefícios devidos aos 
+servidores, aos empregados e aos seus dependentes; 
+VII - a política de aplicação dos recursos das agências financeiras oficiais de fomento; 
+VIII - as disposições relativas à adequação orçamentária decorrente das alterações na legislação; 
+IX - as disposições relativas à fiscalização pelo Poder Legislativo e às obras e aos serviços com indícios 
+de irregularidades graves; 
+X - as disposições relativas à transparência; e 
+XI - as disposições finais. (Presidência da República) 
+Art. 2º A elaboração e a aprovação do Projeto de Lei Orçamentária de 2026 e a execução da 
+respectiva Lei, no que se refere aos Orçamentos Fiscal e da Seguridade Social, deverão ser 
+compatíveis com a meta de superávit primário de R$ 34.264.603.518,00 (trinta e quatro bilhões, 
+duzentos e sessenta e quatro milhões, seiscentos e três mil e quinhentos e dezoito reais) para o 
+Governo Central, conforme demonstrado no Anexo de Metas Fiscais constante do Anexo IV a esta 
+Lei. (Presidência da República) 
+§ 1º Para fins da demonstração da compatibilidade referida no caput, em conformidade com o 
+disposto no art. 2º, § 3º, e no art. 5º, § 3º, da Lei Complementar nº 200, de 30 de agosto de 2023, e 
+no art. 4º, § 5º, inciso IV, da Lei Complementar nº 101, de 4 de maio de 2000, admite-se, no âmbito 
+da execução, intervalo de tolerância com: 
+
+ 
+ 
+ 
+ 
+62 
+www.g7juridico.com.br 
+ 
+I - limite superior equivalente a superávit primário de R$ 68.529.207.037,00 (sessenta e oito bilhões, 
+quinhentos e vinte e nove milhões, duzentos e sete mil e trinta e sete reais); 
+II - limite inferior equivalente ao resultado primário de R$ 0,00 (zero real). 
+§ 2º A obtenção de resultado que exceda ao limite superior de que trata o inciso I do § 1º não implica 
+descumprimento da meta estabelecida no caput. 
+§ 3º A projeção de resultado primário dos Estados, do Distrito Federal e dos Municípios para 2026, 
+constante do Anexo IV.1 - Metas Fiscais Anuais, será referência para fins de fixação dos limites para 
+contratação de operações de crédito pelos entes federativos e concessão de garantias da União a 
+essas operações. (Presidência da República) 
+ 
+JURISPRUDÊNCIA / SÚMULAS 
+• ADI 7.633/STF — impacto fiscal e medidas compensatórias devem acompanhar o processo 
+legislativo. 
+• ADI 6.357/STF — flexibilização fiscal é excepcional e sujeita a fundamento e controle. 
+• ADI 2.238/STF — parâmetros constitucionais da LRF, metas e responsabilidade fiscal. 
+• ADPF 854/STF — transparência e rastreabilidade também vinculam a execução orientada pela 
+LDO. 
+• Não há súmula específica do STF ou STJ sobre o Anexo de Metas ou o Anexo de Riscos Fiscais. 
+ 
+Bloco 4 
+ 
+Obs. CONTROLE CONCENTRADO DE CONSTITUCIONALIDADE SOBRE LEIS DE ORÇAMENTAÇÃO 
+1. Posição clássica (superada): “lei de efeitos concretos” 
+Durante muito tempo, prevaleceu no STF a tese de que as leis orçamentárias seriam leis formais de 
+efeitos concretos, razão pela qual não se submetiam ao controle abstrato. 
+ 
+Fundamentação antiga 
+O orçamento era visto como: 
+simples autorização legislativa para gastos; 
+ato de gestão político-administrativa, e não norma jurídica em sentido material; 
+ 
+Assim, eventual inconstitucionalidade deveria ser discutida: 
+
+ 
+ 
+ 
+ 
+63 
+www.g7juridico.com.br 
+ 
+por controle difuso, ou 
+por meios político-administrativos (TCU, Legislativo). 
+ 
+딇
+딈
+딉
+딊 Essa visão está associada à doutrina clássica mais antiga, influenciada pelo modelo liberal de 
+orçamento-autorização. 
+ 
+2. Virada jurisprudencial do STF: densidade normativa 
+A partir dos anos 2000, e de forma mais clara na década de 2010, o STF revisou essa posição. 
+Nova compreensão: O STF passou a afirmar que: 
+leis orçamentárias podem conter normas jurídicas autônomas, gerais e abstratas, aptas a produzir 
+efeitos  normativos próprios. 
+Quando isso ocorre, há densidade normativa suficiente para justificar o controle abstrato de 
+constitucionalidade. 
+ 
+3. Critério atual adotado pelo STF 
+O critério não é o rótulo da lei, mas o conteúdo normativo. 
+Distinção central 
+ 
+ 
+4. Leis orçamentárias e controle concentrado 
+4.1 PPA - Normalmente contém: 
+✔ diretrizes, 
+✔ objetivos, 
+✔ metas, 
+✔ programas. 
+ 
+Admite controle abstrato, sobretudo quando: 
+a) viola cláusulas constitucionais de planejamento, 
+b) afronta repartição de competências, 
+c) desrespeita direitos fundamentais. 
+
+ 
+ 
+ 
+ 
+64 
+www.g7juridico.com.br 
+ 
+ 
+4.2 LDO 
+É a lei com maior densidade normativa no sistema orçamentário. 
+Contém: 
+✔ metas fiscais, 
+✔ critérios de limitação de empenho, 
+✔ regras para alteração da LOA, 
+✔ condições para transferências. 
+ 
+Plenamente sujeita ao controle concentrado. 
+ 
+4.3 LOA 
+Regra geral: possui forte conteúdo concreto. 
+Excepcionalmente, admite controle abstrato quando: 
+✔ cria normas gerais, 
+✔ altera regime jurídico, 
+✔ viola regras constitucionais explícitas (ex.: vinculações, mínimos constitucionais, 
+competência de elaboração/tramitação, etc...). 
+. 
+5. Jurisprudência paradigmática do STF 
+뛕 ADI 4048/DF 
+딇
+딈
+딉
+딊 Marco fundamental 
+O STF afirmou que: 
+“A lei de orçamentação pode ser objeto de controle abstrato quando contiver normas dotadas de 
+generalidade e abstração.” 
+ 
+뛕 ADI 2925/DF 
+Reconhecimento de que normas da LDO têm caráter normativo suficiente para ADI. 
+ 
+뛕 ADI 4663/DF 
+
+ 
+ 
+ 
+ 
+65 
+www.g7juridico.com.br 
+ 
+Controle concentrado sobre dispositivos orçamentários que afetavam direitos fundamentais e a 
+separação de poderes. 
+ 
+뛕 ADPF 347/DF (indiretamente relevante) 
+Reconhecimento de omissão estatal estrutural ligada a políticas públicas e orçamento (estado de 
+coisas inconstitucional). 
+ 
+ Disposições do ADCT sobre orçamento 
+O Ato das Disposições Constitucionais Transitórias (ADCT) teve papel crucial na implantação 
+gradual do novo modelo orçamentário. 
+ 
+Destaques relevantes: 
+Art. 35, §2º, ADCT – fixou os prazos de envio e devolução do PPA, LDO e LOA enquanto não editada 
+lei complementar 
+Art. 165, §9º, CF (em conexão com o ADCT) – previu lei complementar para normas gerais de 
+finanças públicas (não editada até hoje em sua totalidade) 
+ 
+
+
+ Atenção de prova: 
+Os prazos do ADCT continuam sendo aplicados, pois a lei complementar geral prevista no art. 165, 
+§9º, não foi integralmente editada. 
+ 
+Obs. o professor retorna para os tópicos da LDO para fazer o paralelo com a LOA no que tange às 
+ingerências da LDO nesta.  
+ 
+Bloco 5 – finalizando as ingerências da LDO na LOA, o professor retorna para detalhar esta.  
+ 
+4. LOA — LEI ORÇAMENTÁRIA ANUAL 
+Conceito técnico 
+A LOA operacionaliza concretamente o orçamento público. 
+ 
+
+ 
+ 
+ 
+ 
+66 
+www.g7juridico.com.br 
+ 
+A Lei Orçamentária Anual (LOA) é a lei formal anual que estima as receitas e fixa as despesas 
+públicas para um exercício financeiro, autorizando juridicamente a execução do orçamento e 
+viabilizando a concretização das políticas públicas planejadas no PPA e orientadas pela LDO. 
+ 
+É a peça central da execução financeira do Estado, mas não se confunde com planejamento. 
+ 
+A LOA compreenderá: 
+1) Orçamento Fiscal 
+2) Orçamento da Seguridade Social 
+3) Orçamento de Investimento das Empresas Estatais Dependentes 
+ 
+딇
+딈
+딉
+딊 CF, art. 167 – vedações orçamentárias (núcleo duro da legalidade). 
+ 
+Histórico da LOA na legislação brasileira 
+✔ modelo clássico anual desde o século XIX; 
+✔ fortalecido pela Lei 4.320/64; 
+✔ integrado ao planejamento com a CF/88; 
+✔ disciplinado fiscalmente pela LRF (2000). 
+ 
+Função central 
+• estimar receitas; 
+• fixar despesas; 
+• autorizar a execução orçamentária para o exercício financeiro. 
+ 
+. Funções da Lei Orçamentária Anual 
+i. 
+função autorizativa; 
+ii. 
+função executiva; [lei analítica, técnica e objetiva] 
+iii. 
+função política; [cumprimento às políticas públicas] 
+iv. 
+função de controle; [estabelece limites] 
+v. 
+função de transparência; [transparência ativa nos moldes do art. 8º da lei de acesso a 
+informação] 
+
+ 
+ 
+ 
+ 
+67 
+www.g7juridico.com.br 
+ 
+vi. 
+função distributiva; 
+vii. 
+Função aloctiva. 
+ 
+ 
+A Lei Orçamentária Anual (LOA) possui, no mínimo, três funções principais: 
+1. Função Alocativa: destina recursos financeiros para atender políticas públicas distributivas. 
+Ou seja, a LOA aloca recursos para conjuntos de despesas públicas necessárias ao 
+fornecimento de serviços, fruições públicas e bens públicos. 
+2. Função Redistributiva: por meio da orçamentação, o governante define de quem serão 
+retirados recursos e como eles serão redistribuídos na forma de serviços assistenciais, 
+cotas, programas sociais e transferência de renda. 
+3. Função Autorizativa: a LOA autoriza as ações do ente federativo, permitindo visualizar 
+todas as receitas e despesas previstas para o exercício financeiro. 
+ 
+Natureza jurídica 
+• formalmente: lei; 
+• materialmente: lei de efeitos concretos, autorizativa e programática, com crescente densidade 
+normativa. 
+ 
+A LOA é: 
+I. 
+lei formal; 
+II. 
+de efeitos concretos; 
+III. 
+predominantemente autorizativa, mas com núcleos impositivos constitucionalizados. 
+ 
+Atualização jurisprudencial 
+O STF admite controle concentrado de constitucionalidade de normas orçamentárias quando 
+houver densidade normativa suficiente. 
+ 
+Ponto de prova 
+A LOA não é mero ato administrativo. É lei submetida à Constituição, à LRF, à LDO e ao controle 
+jurisdicional e externo. 
+ 
+
+ 
+ 
+ 
+ 
+68 
+www.g7juridico.com.br 
+ 
+ 
+4.3 ESTRUTURA CONSTITUCIONAL DA LOA 
+A LOA é composta por três orçamentos: 
+ 
+Conteúdo obrigatório 
+i. 
+estimativa da receita; 
+ii. 
+fixação da despesa; 
+iii. 
+autorização para créditos suplementares (limitada). 
+ 
+Vedações constitucionais -  CF, art. 167 
+Exemplos: 
+início de programa não incluído na LOA; 
+transposição sem autorização; 
+créditos ilimitados. 
+ 
+Receitas 
+● Estimativa de Receitas e das Fontes de Financiamento. 
+ 
+● Despesas – FIXAÇÃO organizada em: 
+ 
+o Despesas Correntes; 
+o Despesas de Capital 
+o Reserva de Contingência – fundo emergencial (teoria da imprevisão) 
+ 
+
+ 
+ 
+ 
+ 
+69 
+www.g7juridico.com.br 
+ 
+A flexibilização orçamentária é o conjunto de mecanismos previstos na legislação orçamentária para 
+adaptar o orçamento anual às necessidades imprevistas, garantindo que o ente público possa 
+cumprir suas funções mesmo diante de mudanças ou situações excepcionais - princípio alinhado à 
+teoria da imprevisão, segundo a qual fatos extraordinários justificam alterações na programação 
+orçamentária inicialmente aprovada. 
+ 
+Elementos importantes das chamadas flexibilizações orçamentárias para o atendimento da teoria 
+da imprevisão:  
+a) fundo de contingência;  
+b) créditos adicionais;  
+c) antecipação de receitas orçamentárias;  
+d) realocação de receitas;  
+e) contingenciamento de despesas. 
+ 
+Quadro de Detalhamento de Despesas (QDD), com os programas de Governo detalhados; 
+  
+Metas e Prioridades - Metas Fiscais: (metas de resultado primário e nominal). Prioridades de 
+Governo: (áreas e setores prioritários para aplicação dos recursos). 
+ 
+Autorização para Créditos Adicionais 
+ 
+4.4 ORÇAMENTO FISCAL 
+Abrangência — CF, art. 165, §5º, I 
+Compreende os Poderes da União, seus fundos, órgãos e entidades da administração direta e 
+indireta, inclusive fundações instituídas e mantidas pelo Poder Público. 
+ 
+Inclui, conforme o ente: 
+• Executivo; 
+• Legislativo; 
+• Judiciário; 
+• Ministério Público; 
+• Defensoria Pública; 
+
+ 
+ 
+ 
+ 
+70 
+www.g7juridico.com.br 
+ 
+• fundos; 
+• autarquias; 
+• fundações; 
+• demais entidades dependentes. 
+ 
+Finalidade 
+Retratar a atuação fiscal geral do Estado. 
+ 
+Correção técnica 
+Empresas estatais não dependentes não integram o orçamento fiscal; seus investimentos federais 
+entram no orçamento de investimento. 
+ 
+Orçamento Fiscal - Abrange: 
+Poderes da União; 
+fundos; 
+autarquias; 
+fundações públicas. 
+ 
+Obs. em regra, empresas públicas e SEM possuem sua programação financeira organizadas por PDG. 
+Exceção: empresa pública economicamente dependente do estado (não consegue se manter 
+economicamente) – nesse caso, será contemplada no orçamento fiscal e equiparada a autarquia  
+ 
+4.5 ORÇAMENTO DE INVESTIMENTO 
+Abrangência — CF, art. 165, §5º, II 
+Compreende o orçamento de investimento das empresas em que a União, direta ou indiretamente, 
+detenha a maioria do capital social com direito a voto. 
+ 
+Objeto 
+Investimentos das empresas estatais federais não dependentes. 
+ 
+Correção importante 
+Não entram aqui todos os investimentos públicos em infraestrutura. 
+
+ 
+ 
+ 
+ 
+71 
+www.g7juridico.com.br 
+ 
+Obras públicas executadas por órgãos, autarquias ou fundações integram o orçamento fiscal ou da 
+seguridade, conforme a função. 
+ 
+Ponto de prova 
+Orçamento de investimento = investimento das estatais controladas, não “todo investimento 
+público”. 
+ 
+Volume de receitas que o administrador estará autorizado a investir em suas estatais – sem que os 
+valores investidos representem despesas do dia a dia (ex. Petrobrás precisa aumentar seu capital 
+social para se tornar mais competitiva). 
+ 
+4.6 ORÇAMENTO DA SEGURIDADE SOCIAL 
+Abrangência — CF, art. 165, §5º, III 
+Compreende todas as entidades e órgãos vinculados à seguridade social, da administração direta 
+ou indireta, bem como fundos e fundações instituídos e mantidos pelo Poder Público. 
+ 
+Áreas constitucionais 
+• saúde; 
+• previdência social; 
+• assistência social. 
+ 
+Finalidade 
+Financiar a proteção social constitucional. 
+ 
+Compatibilidade sistêmica 
+A LOA deve ser compatível com: 
+• PPA; 
+• LDO; 
+• LRF; 
+• Constituição. 
+ 
+Ponto de prova 
+
+ 
+ 
+ 
+ 
+72 
+www.g7juridico.com.br 
+ 
+A seguridade social não se confunde apenas com previdência. 
+ 
+ 
+ 
+. Competência e iniciativa 
+딇
+딈
+딉
+딊 Iniciativa privativa do Executivo (CF, art. 165, caput) 
+ 
+딇
+딈
+딉
+딊 Legislativo: 
+1) discute, 
+2) emenda, 
+3) aprova, 
+4) fiscaliza. 
+ 
+9. Tramitação legislativa da LOA 
+CF, art. 166 + ADCT, art. 35, §2º, III 
+Prazos (União): 
+envio: até 31 de agosto; 
+devolução: até 22 de dezembro. 
+Tramitação da LOA no âmbito federal 
+ 
+Compete ao Chefe do Poder Executivo receber, de suas unidades financeiras, os pedidos de 
+despesas e receitas para o exercício seguinte. Esses dados devem ser consolidados no SIAFI (Sistema 
+de Administração Financeira) para que seja elaborado o projeto de LOA, a ser encaminhado ao 
+Poder Legislativo até o dia 31 de agosto de cada ano. 
+ 
+
+ 
+ 
+ 
+ 
+73 
+www.g7juridico.com.br 
+ 
+Se o Executivo perder o prazo, o Legislativo poderá utilizar o projeto de LOA do ano corrente como 
+base para o ano seguinte. Nesse caso, o Chefe do Executivo poderá encaminhar mensagens ao 
+Legislativo, que serão analisadas desde que ainda não tenha iniciado a sessão deliberativa do 
+orçamento. 
+ 
+Art. 165, § 5º A lei orçamentária anual compreenderá: 
+ 
+I - o orçamento fiscal referente aos Poderes da União, seus fundos, órgãos e entidades da 
+administração direta e indireta, inclusive fundações instituídas e mantidas pelo Poder Público; 
+ 
+II - o orçamento de investimento das empresas em que a União, direta ou indiretamente, detenha 
+a maioria do capital social com direito a voto;  
+ 
+III - o orçamento da seguridade social, abrangendo todas as entidades e órgãos a ela vinculados, da 
+administração direta ou indireta, bem como os fundos e fundações instituídos e mantidos pelo 
+Poder Público. (despesas com aposentados, pensionistas, saúde e assistência social) 
+ 
+§ 8º A lei orçamentária anual não conterá dispositivo estranho à previsão da receita e à fixação da 
+despesa, não se incluindo na proibição a autorização para abertura de créditos suplementares e 
+contratação de operações de crédito, ainda que por antecipação de receita, nos termos da lei. 
+ 
+Obs.: investimentos públicos são todos os valores que o ente governamental pretende aplicar para 
+gerar futuramente um aumento de sua atividade financeira.  
+ 
+10. Vigência da LOA 
+✔ anual; 
+✔ coincide com o exercício financeiro; 
+✔ execução condicionada à LRF. 
+ 
+A LOA tem vigência anual e deve ser planejada de acordo com o PPA e a LDO, respeitando as 
+diretrizes e metas estabelecidas. 
+
+ 
+ 
+ 
+ 
+74 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+LEITURA OBRIGATÓRIA — LEI ORÇAMENTÁRIA ANUAL (LOA) 
+BASE CONSTITUCIONAL E LEGAL 
+• CF, art. 165, §§ 5º a 8º: composição, funções e princípio da exclusividade da LOA. 
+• CF, art. 166: tramitação, emendas e apreciação legislativa do orçamento. 
+• CF, art. 167, I, II, V e VI: vedações à execução, créditos e transposição de recursos. 
+• Lei nº 4.320/1964, arts. 2º a 7º e 22 a 33: conteúdo, estrutura e elaboração da proposta 
+orçamentária. 
+• LRF, arts. 5º a 7º: compatibilidade, reserva de contingência e tratamento da dívida na LOA. 
+• Lei nº 15.346/2026: LOA da União para o exercício financeiro de 2026. 
+ 
+CONSTITUIÇÃO FEDERAL 
+Art. 165, §§ 5º a 8º 
+§ 5º A lei orçamentária anual compreenderá: 
+I - o orçamento fiscal referente aos Poderes da União, seus fundos, órgãos e entidades da 
+administração direta e indireta, inclusive fundações instituídas e mantidas pelo poder público; 
+II - o orçamento de investimento das empresas em que a União, direta ou indiretamente, detenha 
+a maioria do capital social com direito a voto; 
+III - o orçamento da seguridade social, abrangendo todas as entidades e órgãos a ela vinculados, da 
+administração direta ou indireta, bem como os fundos e fundações instituídos e mantidos pelo 
+poder público. 
+§ 6º O projeto de lei orçamentária será acompanhado de demonstrativo regionalizado do efeito, 
+sobre as receitas e despesas, decorrente de isenções, anistias, remissões, subsídios e benefícios de 
+natureza financeira, tributária e creditícia. 
+§ 7º Os orçamentos previstos no § 5º, I e II, deste artigo, compatibilizados com o plano plurianual, 
+terão entre suas funções a de reduzir desigualdades inter-regionais, segundo critério populacional. 
+§ 8º A lei orçamentária anual não conterá dispositivo estranho à previsão da receita e à fixação da 
+despesa, não se incluindo na proibição a autorização para abertura de créditos suplementares e 
+
+ 
+ 
+ 
+ 
+75 
+www.g7juridico.com.br 
+ 
+contratação de operações de crédito, ainda que por antecipação de receita, nos termos da lei. 
+(LegJur) 
+ 
+Art. 166 
+Art. 166. Os projetos de lei relativos ao plano plurianual, às diretrizes orçamentárias, ao orçamento 
+anual e aos créditos adicionais serão apreciados pelas duas Casas do Congresso Nacional, na forma 
+do regimento comum. 
+§ 1º Caberá a uma Comissão mista permanente de Senadores e Deputados: 
+I - examinar e emitir parecer sobre os projetos referidos neste artigo e sobre as contas apresentadas 
+anualmente pelo Presidente da República; 
+II - examinar e emitir parecer sobre os planos e programas nacionais, regionais e setoriais previstos 
+nesta Constituição e exercer o acompanhamento e a fiscalização orçamentária, sem prejuízo da 
+atuação das demais comissões do Congresso Nacional e de suas Casas, criadas de acordo com o art. 
+58. 
+§ 2º As emendas serão apresentadas na Comissão mista, que sobre elas emitirá parecer, e 
+apreciadas, na forma regimental, pelo Plenário das duas Casas do Congresso Nacional. 
+§ 3º As emendas ao projeto de lei do orçamento anual ou aos projetos que o modifiquem somente 
+podem ser aprovadas caso: 
+I - sejam compatíveis com o plano plurianual e com a lei de diretrizes orçamentárias; 
+II - indiquem os recursos necessários, admitidos apenas os provenientes de anulação de despesa, 
+excluídas as que incidam sobre: 
+a) dotações para pessoal e seus encargos; 
+b) serviço da dívida; 
+c) transferências tributárias constitucionais para Estados, Municípios e o Distrito Federal; ou 
+III - sejam relacionadas: 
+a) com a correção de erros ou omissões; ou 
+b) com os dispositivos do texto do projeto. 
+§ 4º As emendas ao projeto de lei de diretrizes orçamentárias não poderão ser aprovadas quando 
+incompatíveis com o plano plurianual. 
+§ 5º O Presidente da República poderá enviar mensagem ao Congresso Nacional para propor 
+modificação nos projetos a que se refere este artigo enquanto não iniciada a votação, na Comissão 
+mista, da parte cuja alteração é proposta. 
+
+ 
+ 
+ 
+ 
+76 
+www.g7juridico.com.br 
+ 
+§ 6º Os projetos de lei do plano plurianual, das diretrizes orçamentárias e do orçamento anual serão 
+enviados pelo Presidente da República ao Congresso Nacional, nos termos da lei complementar a 
+que se refere o art. 165, § 9º. 
+§ 7º Aplicam-se aos projetos mencionados neste artigo, no que não contrariar o disposto nesta 
+Seção, as demais normas relativas ao processo legislativo. 
+§ 8º Os recursos que, em decorrência de veto, emenda ou rejeição do projeto de lei orçamentária 
+anual, ficarem sem despesas correspondentes poderão ser utilizados, conforme o caso, mediante 
+créditos especiais ou suplementares, com prévia e específica autorização legislativa. 
+§ 9º As emendas individuais ao projeto de lei orçamentária serão aprovadas no limite de 2% (dois 
+por cento) da receita corrente líquida do exercício anterior ao do encaminhamento do projeto, 
+observado que a metade desse percentual será destinada a ações e serviços públicos de saúde. 
+§ 9º-A. Do limite a que se refere o § 9º deste artigo, 1,55% (um inteiro e cinquenta e cinco 
+centésimos por cento) caberá às emendas de Deputados e 0,45% (quarenta e cinco centésimos por 
+cento) às de Senadores. 
+§ 10. A execução do montante destinado a ações e serviços públicos de saúde previsto no § 9º, 
+inclusive custeio, será computada para fins do cumprimento do inciso I do § 2º do art. 198, vedada 
+a destinação para pagamento de pessoal ou encargos sociais. 
+§ 11. É obrigatória a execução orçamentária e financeira das programações oriundas de emendas 
+individuais, em montante correspondente a 2% (dois por cento) da receita corrente líquida do 
+exercício anterior ao do encaminhamento do projeto, observado o disposto no § 9º-A deste artigo. 
+§ 12. A garantia de execução de que trata o § 11 deste artigo aplica-se também às programações 
+incluídas por todas as emendas de iniciativa de bancada de parlamentares de Estado ou do Distrito 
+Federal, no montante de até 1% (um por cento) da receita corrente líquida realizada no exercício 
+anterior ao do encaminhamento do projeto de lei orçamentária. 
+§ 13. As programações orçamentárias previstas nos §§ 11 e 12 deste artigo não serão de execução 
+obrigatória nos casos dos impedimentos de ordem técnica. 
+§ 14. Para fins de cumprimento do disposto nos §§ 11 e 12 deste artigo, os órgãos de execução 
+deverão observar, nos termos da lei de diretrizes orçamentárias, cronograma para análise e 
+verificação de impedimentos das programações e demais procedimentos necessários à viabilização 
+da execução. 
+§ 15. As programações de que trata o § 12 deste artigo, quando versarem sobre o início de 
+investimentos com duração de mais de 1 (um) exercício financeiro ou cuja execução já tenha sido 
+
+ 
+ 
+ 
+ 
+77 
+www.g7juridico.com.br 
+ 
+iniciada, deverão ser objeto de emenda pela mesma bancada estadual, a cada exercício, até a 
+conclusão da obra ou do empreendimento. 
+§ 16. Quando a transferência obrigatória da União para a execução da programação prevista nos §§ 
+11 e 12 deste artigo for destinada a Estados, ao Distrito Federal e a Municípios, independerá da 
+adimplência do ente federativo destinatário e não integrará a base de cálculo da receita corrente 
+líquida para fins de aplicação dos limites de despesa de pessoal de que trata o caput do art. 169. 
+§ 17. Os restos a pagar provenientes das programações orçamentárias previstas nos §§ 11 e 12 
+poderão ser considerados para fins de cumprimento da execução financeira até o limite de 1% (um 
+por cento) da receita corrente líquida do exercício anterior ao do encaminhamento do projeto de 
+lei orçamentária, para as programações das emendas individuais, e até o limite de 0,5% (cinco 
+décimos por cento), para as programações das emendas de iniciativa de bancada de parlamentares 
+de Estado ou do Distrito Federal. 
+§ 18. Se for verificado que a reestimativa da receita e da despesa poderá resultar no não 
+cumprimento da meta de resultado fiscal estabelecida na lei de diretrizes orçamentárias, os 
+montantes previstos nos §§ 11 e 12 deste artigo poderão ser reduzidos em até a mesma proporção 
+da limitação incidente sobre o conjunto das demais despesas discricionárias. 
+§ 19. Considera-se equitativa a execução das programações de caráter obrigatório que observe 
+critérios objetivos e imparciais e que atenda de forma igualitária e impessoal às emendas 
+apresentadas, independentemente da autoria, observado o disposto no § 9º-A deste artigo. 
+§ 20. As programações de que trata o § 12 deste artigo, quando versarem sobre o início de 
+investimentos com duração de mais de 1 (um) exercício financeiro ou cuja execução já tenha sido 
+iniciada, deverão ser objeto de emenda pela mesma bancada estadual, a cada exercício, até a 
+conclusão da obra ou do empreendimento. (Supremo Tribunal Federal) 
+ 
+Art. 167, I, II, V e VI 
+I - o início de programas ou projetos não incluídos na lei orçamentária anual; 
+II - a realização de despesas ou a assunção de obrigações diretas que excedam os créditos 
+orçamentários ou adicionais; 
+V - a abertura de crédito suplementar ou especial sem prévia autorização legislativa e sem indicação 
+dos recursos correspondentes; 
+
+ 
+ 
+ 
+ 
+78 
+www.g7juridico.com.br 
+ 
+VI - a transposição, o remanejamento ou a transferência de recursos de uma categoria de 
+programação para outra ou de um órgão para outro, sem prévia autorização legislativa. (Presidência 
+da República) 
+ 
+Lei nº 4.320/1964 
+Arts. 2º a 7º 
+Art. 2º A Lei do Orçamento conterá a discriminação da receita e despesa de forma a evidenciar a 
+política econômica financeira e o programa de trabalho do Govêrno, obedecidos os princípios de 
+unidade universalidade e anualidade. 
+§ 1º Integrarão a Lei de Orçamento: 
+I - Sumário geral da receita por fontes e da despesa por funções do Govêrno; 
+II - Quadro demonstrativo da Receita e Despesa segundo as Categorias Econômicas, na forma do 
+Anexo nº 1; 
+III - Quadro discriminativo da receita por fontes e respectiva legislação; 
+IV - Quadro das dotações por órgãos do Govêrno e da Administração. 
+§ 2º Acompanharão a Lei de Orçamento: 
+I - Quadros demonstrativos da receita e planos de aplicação dos fundos especiais; 
+II - Quadros demonstrativos da despesa, na forma dos Anexos nºs 6 a 9; 
+III - Quadro demonstrativo do programa anual de trabalho do Govêrno, em têrmos de realização de 
+obras e de prestação de serviços. 
+Art. 3º A Lei de Orçamento compreenderá tôdas as receitas, inclusive as de operações de crédito 
+autorizadas em lei. 
+Parágrafo único. Não se consideram para os fins deste artigo as operações de crédito por 
+antecipação da receita, as emissões de papel-moeda e outras entradas compensatórias, no ativo e 
+passivo financeiros. 
+Art. 4º A Lei de Orçamento compreenderá tôdas as despesas próprias dos órgãos do Govêrno e da 
+administração centralizada, ou que, por intermédio dêles se devam realizar, observado o disposto 
+no artigo 2º. 
+Art. 5º A Lei de Orçamento não consignará dotações globais destinadas a atender indiferentemente 
+a despesas de pessoal, material, serviços de terceiros, transferências ou quaisquer outras, 
+ressalvado o disposto no artigo 20 e seu parágrafo único. 
+
+ 
+ 
+ 
+ 
+79 
+www.g7juridico.com.br 
+ 
+Art. 6º Tôdas as receitas e despesas constarão da Lei de Orçamento pelos seus totais, vedadas 
+quaisquer deduções. 
+§ 1º As cotas de receitas que uma entidade pública deva transferir a outra incluir-se-ão, como 
+despesa, no orçamento da entidade obrigada à transferência e, como receita, no orçamento da que 
+as deva receber. 
+§ 2º Para cumprimento do disposto no parágrafo anterior, o cálculo das cotas terá por base os dados 
+apurados no balanço do exercício anterior àquele em que se elaborar a proposta orçamentária do 
+Govêrno obrigado à transferência. 
+Art. 7º A Lei de Orçamento poderá conter autorização ao Executivo para: 
+I - Abrir créditos suplementares até determinada importância obedecidas as disposições do artigo 
+43; 
+II - Realizar em qualquer mês do exercício financeiro, operações de crédito por antecipação da 
+receita, para atender a insuficiências de caixa. 
+§ 1º Em casos de déficit, a Lei de Orçamento indicará as fontes de recursos que o Poder Executivo 
+fica autorizado a utilizar para atender a sua cobertura. 
+§ 2º O produto estimado de operações de crédito e de alienação de bens imóveis sòmente se incluirá 
+na receita quando umas e outras forem especificamente autorizadas pelo Poder Legislativo em 
+forma que jurídicamente possibilite ao Poder Executivo realizá-las no exercício. 
+§ 3º A autorização legislativa a que se refere o parágrafo anterior, no tocante a operações de crédito, 
+poderá constar da própria Lei de Orçamento. (Presidência da República) 
+ 
+Arts. 22 a 33 
+Art. 22. A proposta orçamentária que o Poder Executivo encaminhará ao Poder Legislativo nos 
+prazos estabelecidos nas Constituições e nas Leis Orgânicas dos Municípios, compor-se-á de: 
+I - Mensagem, que conterá: exposição circunstanciada da situação econômico-financeira, 
+documentada com demonstração da dívida fundada e flutuante, saldos de créditos especiais, restos 
+a pagar e outros compromissos financeiros exigíveis; exposição e justificação da política econômico-
+financeira do Govêrno; justificação da receita e despesa, particularmente no tocante ao orçamento 
+de capital; 
+II - Projeto de Lei de Orçamento; 
+III - Tabelas explicativas, das quais, além das estimativas de receita e despesa, constarão, em colunas 
+distintas e para fins de comparação: 
+
+ 
+ 
+ 
+ 
+80 
+www.g7juridico.com.br 
+ 
+a) A receita arrecadada nos três últimos exercícios anteriores àquele em que se elaborou a proposta; 
+b) A receita prevista para o exercício em que se elabora a proposta; 
+c) A receita prevista para o exercício a que se refere a proposta; 
+d) A despesa realizada no exercício imediatamente anterior; 
+e) A despesa fixada para o exercício em que se elabora a proposta; e 
+f) A despesa prevista para o exercício a que se refere a proposta. 
+IV - Especificação dos programas especiais de trabalho custeados por dotações globais, em têrmos 
+de metas visadas, decompostas em estimativa do custo das obras a realizar e dos serviços a prestar, 
+acompanhadas de justificação econômica, financeira, social e administrativa. 
+Parágrafo único. Constará da proposta orçamentária, para cada unidade administrativa, descrição 
+sucinta de suas principais finalidades, com indicação da respectiva legislação. 
+Art. 23. As receitas e despesas de capital serão objeto de um Quadro de Recursos e de Aplicação de 
+Capital, aprovado por decreto do Poder Executivo, abrangendo, no mínimo um triênio. 
+Parágrafo único. O Quadro de Recursos e de Aplicação de Capital será anualmente reajustado 
+acrescentando-se-lhe as previsões de mais um ano, de modo a assegurar a projeção contínua dos 
+períodos. 
+Art. 24. O Quadro de Recursos e de Aplicação de Capital abrangerá: 
+I - as despesas e, como couber, também as receitas previstas em planos especiais aprovados em lei 
+e destinados a atender a regiões ou a setôres da administração ou da economia; 
+II - as despesas à conta de fundos especiais e, como couber, as receitas que os constituam; 
+III - em anexos, as despesas de capital das entidades referidas no Título X desta lei, com indicação 
+das respectivas receitas, para as quais forem previstas transferências de capital. 
+Art. 25. Os programas constantes do Quadro de Recursos e de Aplicação de Capital sempre que 
+possível serão correlacionados a metas objetivas em têrmos de realização de obras e de prestação 
+de serviços. 
+Parágrafo único. Consideram-se metas os resultados que se pretendem obter com a realização de 
+cada programa. 
+Art. 26. A proposta orçamentária conterá o programa anual atualizado dos investimentos, inversões 
+financeiras e transferências previstos no Quadro de Recursos e de Aplicação de Capital. 
+Art. 27. As propostas parciais de orçamento guardarão estrita conformidade com a política 
+econômico-financeira, o programa anual de trabalho do Govêrno e, quando fixado, o limite global 
+máximo para o orçamento de cada unidade administrativa. 
+
+ 
+ 
+ 
+ 
+81 
+www.g7juridico.com.br 
+ 
+Art. 28. As propostas parciais das unidades administrativas, organizadas em formulário próprio, 
+serão acompanhadas de: 
+I - tabelas explicativas da despesa, sob a forma estabelecida no artigo 22, inciso III, letras d, e e f; 
+II - justificação pormenorizada de cada dotação solicitada, com a indicação dos atos de aprovação 
+de projetos e orçamentos de obras públicas, para cujo início ou prosseguimento ela se destina. 
+Art. 29. Caberá aos órgãos de contabilidade ou de arrecadação organizar demonstrações mensais 
+da receita arrecadada, segundo as rubricas, para servirem de base a estimativa da receita, na 
+proposta orçamentária. 
+Parágrafo único. Quando houver órgão central de orçamento, essas demonstrações ser-lhe-ão 
+remetidas mensalmente. 
+Art. 30. A estimativa da receita terá por base as demonstrações a que se refere o artigo anterior à 
+arrecadação dos três últimos exercícios, pelo menos, bem como as circunstâncias de ordem 
+conjuntural e outras, que possam afetar a produtividade de cada fonte de receita. 
+Art. 31. As propostas orçamentárias parciais serão revistas e coordenadas na proposta geral, 
+considerando-se a receita estimada e as novas circunstâncias. 
+Art. 32. Se não receber a proposta orçamentária no prazo fixado nas Constituições ou nas Leis 
+Orgânicas dos Municípios, o Poder Legislativo considerará como proposta a Lei de Orçamento 
+vigente. 
+Art. 33. Não se admitirão emendas ao projeto de Lei de Orçamento que visem a: 
+a) alterar a dotação solicitada para despesa de custeio, salvo quando provada, nesse ponto, a 
+inexatidão da proposta; 
+b) conceder dotação para o início de obra cujo projeto não esteja aprovado pelos órgãos 
+competentes; 
+c) conceder dotação para instalação ou funcionamento de serviço que não esteja anteriormente 
+criado; 
+d) conceder dotação superior aos quantitativos préviamente fixados em resolução do Poder 
+Legislativo para concessão de auxílios e subvenções. (Presidência da República) 
+ 
+LRF — Lei Complementar nº 101/2000 
+Art. 5º 
+Art. 5º O projeto de lei orçamentária anual, elaborado de forma compatível com o plano plurianual, 
+com a lei de diretrizes orçamentárias e com as normas desta Lei Complementar: 
+
+ 
+ 
+ 
+ 
+82 
+www.g7juridico.com.br 
+ 
+I - conterá, em anexo, demonstrativo da compatibilidade da programação dos orçamentos com os 
+objetivos e metas constantes do documento de que trata o § 1º do art. 4º; 
+II - será acompanhado do documento a que se refere o § 6º do art. 165 da Constituição, bem como 
+das medidas de compensação a renúncias de receita e ao aumento de despesas obrigatórias de 
+caráter continuado; 
+III - conterá reserva de contingência, cuja forma de utilização e montante, definido com base na 
+receita corrente líquida, serão estabelecidos na lei de diretrizes orçamentárias, destinada ao: 
+a) (VETADO) 
+b) atendimento de passivos contingentes e outros riscos e eventos fiscais imprevistos. 
+IV - conterá a estimativa global de incentivos e benefícios de natureza tributária, financeira e 
+creditícia e para pessoas físicas e jurídicas; e 
+V - conterá, em anexo, a estimativa das despesas financeiras e das despesas primárias obrigatórias 
+e discricionárias, no exercício de sua elaboração e para os 2 (dois) exercícios subsequentes. 
+§ 1º Todas as despesas relativas à dívida pública, mobiliária ou contratual, e as receitas que as 
+atenderão, constarão da lei orçamentária anual. 
+§ 2º O refinanciamento da dívida pública constará separadamente na lei orçamentária e nas de 
+crédito adicional. 
+§ 3º A atualização monetária do principal da dívida mobiliária refinanciada não poderá superar a 
+variação do índice de preços previsto na lei de diretrizes orçamentárias, ou em legislação específica. 
+§ 4º É vedado consignar na lei orçamentária crédito com finalidade imprecisa ou com dotação 
+ilimitada. 
+§ 5º A lei orçamentária não consignará dotação para investimento com duração superior a um 
+exercício financeiro que não esteja previsto no plano plurianual ou em lei que autorize a sua 
+inclusão, conforme disposto no § 1º do art. 167 da Constituição. 
+§ 6º Integrarão as despesas da União, e serão incluídas na lei orçamentária, as do Banco Central do 
+Brasil relativas a pessoal e encargos sociais, custeio administrativo, inclusive os destinados a 
+benefícios e assistência aos servidores, e a investimentos. 
+§ 7º (VETADO) 
+§ 8º As estimativas de que trata o inciso IV do caput deste artigo serão organizadas em anexos 
+específicos com estimativa das renúncias no exercício de referência e nos 2 (dois) exercícios 
+subsequentes. (Presidência da República) 
+Art. 6º 
+
+ 
+ 
+ 
+ 
+83 
+www.g7juridico.com.br 
+ 
+Art. 6º (VETADO) 
+Art. 7º 
+Art. 7º O resultado do Banco Central do Brasil, apurado após a constituição ou reversão de reservas, 
+constitui receita do Tesouro Nacional, e será transferido até o décimo dia útil subseqüente à 
+aprovação dos balanços semestrais. 
+§ 1º O resultado negativo constituirá obrigação do Tesouro para com o Banco Central do Brasil e 
+será consignado em dotação específica no orçamento. 
+§ 2º O impacto e o custo fiscal das operações realizadas pelo Banco Central do Brasil serão 
+demonstrados trimestralmente, nos termos em que dispuser a lei de diretrizes orçamentárias da 
+União. 
+§ 3º Os balanços trimestrais do Banco Central do Brasil conterão notas explicativas sobre os custos 
+da remuneração das disponibilidades do Tesouro Nacional e da manutenção das reservas cambiais 
+e a rentabilidade de sua carteira de títulos, destacando os de emissão da União. (Presidência da 
+República) 
+ 
+Lei nº 15.346/2026 — LOA da União para 2026 
+Art. 1º Esta Lei estima a receita da União para o exercício financeiro de 2026 no montante de R$ 
+6.542.612.741.768,00 (seis trilhões, quinhentos e quarenta e dois bilhões, seiscentos e doze 
+milhões, setecentos e quarenta e um mil e setecentos e sessenta e oito reais) e fixa a despesa em 
+igual valor, compreendidos, nos termos do disposto no art. 165, § 5º, da Constituição: 
+I - o Orçamento Fiscal referente aos Poderes da União, aos seus fundos e aos órgãos e às entidades 
+da administração pública federal direta e indireta, incluídas as fundações instituídas e mantidas pelo 
+Poder Público; 
+II - o Orçamento da Seguridade Social, abrangidos todos os órgãos e as entidades a ela vinculados e 
+da administração pública federal direta e indireta e os fundos e as fundações instituídos e mantidos 
+pelo Poder Público; e 
+III - o Orçamento de Investimento das empresas em que a União, direta ou indiretamente, detenha 
+a maioria do capital social com direito a voto. (Presidência da República) 
+ 
+JURISPRUDÊNCIA / SÚMULAS 
+• ADI 2.925/STF — controle concentrado de dispositivos de lei orçamentária com densidade 
+normativa. 
+
+ 
+ 
+ 
+ 
+84 
+www.g7juridico.com.br 
+ 
+• ADI 4.048/STF — controle dos pressupostos para abertura de crédito extraordinário. 
+• ADPF 854/STF — orçamento secreto é incompatível com publicidade, impessoalidade e 
+republicanismo. 
+• ADI 2.238/STF — compatibilidade da LOA com a disciplina nacional de responsabilidade fiscal. 
+• Não há súmula específica do STF ou STJ sobre a estrutura tripartida da LOA. 
+ 
+PRINCÍPIOS ORÇAMENTÁRIOS 
+Os princípios orçamentários estruturam a elaboração, aprovação, execução e controle do 
+orçamento público. 
+ 
+Funções 
+• racionalidade financeira; 
+• transparência; 
+• controle democrático; 
+• previsibilidade fiscal; 
+• limitação do poder financeiro; 
+• preservação da responsabilidade fiscal. 
+ 
+Fontes 
+Parte dos princípios está expressa na Constituição e na Lei nº 4.320/1964. Outros derivam da 
+doutrina, da tradição orçamentária e da interpretação sistemática do Direito Financeiro. 
+ 
+Atualização didática 
+Hoje, os princípios clássicos devem ser lidos em conjunto com transparência, sustentabilidade fiscal, 
+rastreabilidade das emendas e controle de resultados. 
+ 
+PRINCÍPIOS orçamentários: 
+1. Princípio da Unidade – orçamento é sempre documento único; 
+  
+2. Princípio da Universalidade – prever a totalidade do planejamento e programação das 
+despesas e receitas; 
+ 
+
+ 
+ 
+ 
+ 
+85 
+www.g7juridico.com.br 
+ 
+3. Princípio da Anualidade – todas as previsões são para o prazo de um ano; 
+ 
+4. Princípio da Exclusividade – lei orçamentária anual só pode falar de despesas e receitas; 
+ 
+5. Princípio do Equilíbrio – regra das partidas dobradas (total de despesas deve ser igual ao 
+total de receitas); 
+ 
+6. Princípio da Legalidade – lei em sentido formal e fonte originária;  
+ 
+7. Princípio da Publicidade – conferir imediato acesso a dado ou informação (não se confunde 
+com transparência);  
+ 
+8. Princípio da Especificação – todas as despesas deverão conter no mínimo codificação de 
+até seis dígitos;  
+ 
+9. Princípio da Programação – despesas e receitas devem estar programadas; 
+ 
+10. Princípio da Não Afetação de Receitas – receitar correntes derivadas de impostos deverão 
+vir desvinculadas, salvo as exceções constitucionais (ARO, vinculação constitucional, pacto 
+federativo de repartição de receitas e necessárias para manter o regular funcionamento da 
+administração tributária); 
+ 
+11. Princípio do Orçamento Bruto – todas as despesas e receitas devem ser incluídas pelo seu 
+valor total 
+ 
+ 
+1. PRINCÍPIO DA UNIDADE 
+Conceito 
+Cada ente federativo deve possuir orçamento integrado e consolidado, permitindo visão global das 
+finanças públicas. 
+Fundamento 
+
+ 
+ 
+ 
+ 
+86 
+www.g7juridico.com.br 
+ 
+Art. 165, §5º, da Constituição: a LOA compreende orçamento fiscal, de investimento e da seguridade 
+social. 
+Correção técnica 
+A existência de três orçamentos dentro da LOA não viola a unidade, pois eles integram uma só lei 
+orçamentária. 
+Atenção 
+Créditos adicionais, fundos especiais e operações específicas não afastam a necessidade de 
+consolidação e controle global. 
+Ponto de prova 
+Unidade não significa orçamento simples; significa orçamento integrado. 
+ 
+2. UNIVERSALIDADE E 3. ANUALIDADE 
+Universalidade 
+Toda receita e toda despesa orçamentária devem constar da lei orçamentária. 
+Finalidade 
+Impedir receitas ocultas, despesas paralelas e execução sem controle legislativo. 
+Anualidade ou periodicidade 
+A LOA é elaborada para um exercício financeiro, que no Brasil coincide com o ano civil. 
+Distinção importante 
+Programas podem ser plurianuais, mas os créditos orçamentários são anuais. 
+Exceção constitucional 
+Créditos especiais e extraordinários autorizados nos últimos quatro meses do exercício podem ser 
+reabertos no exercício seguinte, nos limites de seus saldos — CF, art. 167, §2º. 
+ 
+4. EXCLUSIVIDADE E 5. ESPECIFICAÇÃO 
+Exclusividade 
+A LOA não pode conter matéria estranha à previsão da receita e à fixação da despesa. 
+Exceções constitucionais expressas 
+• autorização para abertura de créditos suplementares; 
+• autorização para contratação de operações de crédito, inclusive ARO. 
+Especificação ou especialização 
+
+ 
+ 
+ 
+ 
+87 
+www.g7juridico.com.br 
+ 
+Receitas e despesas devem ser discriminadas, permitindo controle legislativo, administrativo, 
+jurisdicional e social. 
+Relativização legítima 
+A reserva de contingência admite dotação global para passivos contingentes e riscos fiscais. 
+Ponto de prova 
+A exceção deve estar na Constituição ou na legislação financeira compatível com ela; conveniência 
+administrativa não autoriza orçamento genérico. 
+ 
+6. EQUILÍBRIO E 7. PUBLICIDADE 
+Equilíbrio 
+As despesas autorizadas devem guardar compatibilidade com receitas, metas fiscais, endividamento 
+e sustentabilidade intertemporal. 
+Leitura contemporânea 
+O equilíbrio não exige déficit zero em qualquer contexto, mas exige responsabilidade fiscal, 
+transparência e trajetória sustentável da dívida. 
+Publicidade 
+O orçamento deve ser público, transparente e acessível. 
+Atualização 
+Em matéria de emendas parlamentares, o STF reforçou transparência, rastreabilidade, identificação 
+do beneficiário, plano de trabalho e prestação de contas na ADPF 854. 
+Ponto de prova 
+Publicidade orçamentária é condição de controle social e externo. 
+ 
+8. NÃO AFETAÇÃO OU NÃO VINCULAÇÃO DAS RECEITAS 
+Conceito 
+Regra geral: é vedada a vinculação da receita de impostos a órgão, fundo ou despesa. 
+Base constitucional 
+CF, art. 167, IV. 
+Principais exceções constitucionais 
+• repartição tributária; 
+• saúde; 
+• educação; 
+
+ 
+ 
+ 
+ 
+88 
+www.g7juridico.com.br 
+ 
+• Fundeb; 
+• administração tributária; 
+• garantias às AROs; 
+• prestação de garantias ou contragarantias à União; 
+• pagamento de débitos com a União. 
+Atualização 
+A EC nº 135/2024 prorrogou mecanismos de desvinculação e criou disciplina fiscal relevante sobre 
+vinculações de receitas, com efeitos centrais a partir de 2025. 
+ 
+9. ORÇAMENTO BRUTO E 10. LEGALIDADE ORÇAMENTÁRIA 
+Orçamento bruto 
+Receitas e despesas devem constar pelos valores totais, vedadas deduções indevidas. 
+Finalidade 
+Garantir transparência e impedir compensações ocultas. 
+Legalidade orçamentária 
+Nenhuma despesa pública pode ser executada sem autorização legislativa e sem observância das 
+regras de execução. 
+Bases 
+• CF, arts. 165 a 167; 
+• Lei nº 4.320/1964; 
+• LRF; 
+• LDO aplicável. 
+Atualização indispensável 
+Criação ou ampliação de despesa obrigatória e concessão, ampliação ou prorrogação de benefício 
+fiscal exigem estimativa de impacto, adequação orçamentária e respeito ao art. 113 do ADCT, à LRF 
+e à ADI 7.633/STF. 
+ 
+LEITURA OBRIGATÓRIA — PRINCÍPIOS ORÇAMENTÁRIOS 
+ 
+BASE CONSTITUCIONAL E LEGAL 
+• CF, art. 37, caput: legalidade, impessoalidade, moralidade, publicidade e eficiência. 
+• CF, art. 165, §5º, e art. 167, §2º: unidade e anualidade orçamentárias. 
+
+ 
+ 
+ 
+ 
+89 
+www.g7juridico.com.br 
+ 
+• CF, art. 165, §8º: exclusividade da LOA e exceções constitucionais. 
+• CF, art. 167, IV: não vinculação da receita de impostos e exceções. 
+• Lei nº 4.320/1964, arts. 2º, 3º, 4º e 6º: unidade, universalidade e orçamento bruto. 
+• LRF, arts. 48 e 49, e ADCT, art. 113: transparência, publicidade e impacto fiscal. 
+ 
+CF, art. 37, caput 
+Art. 37. A administração pública direta e indireta de qualquer dos Poderes da União, dos Estados, 
+do Distrito Federal e dos Municípios obedecerá aos princípios de legalidade, impessoalidade, 
+moralidade, publicidade e eficiência e, também, ao seguinte: (Presidência da República) 
+CF, art. 165, § 5º 
+§ 5º A lei orçamentária anual compreenderá: 
+I - o orçamento fiscal referente aos Poderes da União, seus fundos, órgãos e entidades da 
+administração direta e indireta, inclusive fundações instituídas e mantidas pelo poder público; 
+II - o orçamento de investimento das empresas em que a União, direta ou indiretamente, detenha 
+a maioria do capital social com direito a voto; 
+III - o orçamento da seguridade social, abrangendo todas as entidades e órgãos a ela vinculados, da 
+administração direta ou indireta, bem como os fundos e fundações instituídos e mantidos pelo 
+poder público. (Presidência da República) 
+CF, art. 167, § 2º 
+§ 2º Os créditos especiais e extraordinários terão vigência no exercício financeiro em que forem 
+autorizados, salvo se o ato de autorização for promulgado nos últimos quatro meses daquele 
+exercício, caso em que, reabertos nos limites de seus saldos, serão incorporados ao orçamento do 
+exercício financeiro subsequente. (Presidência da República) 
+CF, art. 165, § 8º 
+§ 8º A lei orçamentária anual não conterá dispositivo estranho à previsão da receita e à fixação da 
+despesa, não se incluindo na proibição a autorização para abertura de créditos suplementares e 
+contratação de operações de crédito, ainda que por antecipação de receita, nos termos da lei. 
+(Presidência da República) 
+CF, art. 167, IV 
+IV - a vinculação de receita de impostos a órgão, fundo ou despesa, ressalvadas a repartição do 
+produto da arrecadação dos impostos a que se referem os arts. 158 e 159, a destinação de recursos 
+para as ações e serviços públicos de saúde, para manutenção e desenvolvimento do ensino e para 
+
+ 
+ 
+ 
+ 
+90 
+www.g7juridico.com.br 
+ 
+realização de atividades da administração tributária, como determinado, respectivamente, pelos 
+arts. 198, § 2º, 212 e 37, XXII, e a prestação de garantias às operações de crédito por antecipação 
+de receita, previstas no art. 165, § 8º, bem como o disposto no § 4º deste artigo; (Presidência da 
+República) 
+Lei nº 4.320/1964 
+Art. 2º 
+Art. 2º A Lei do Orçamento conterá a discriminação da receita e despesa de forma a evidenciar a 
+política econômica financeira e o programa de trabalho do Govêrno, obedecidos os princípios de 
+unidade universalidade e anualidade. 
+§ 1º Integrarão a Lei de Orçamento: 
+I - Sumário geral da receita por fontes e da despesa por funções do Govêrno; 
+II - Quadro demonstrativo da Receita e Despesa segundo as Categorias Econômicas, na forma do 
+Anexo nº 1; 
+III - Quadro discriminativo da receita por fontes e respectiva legislação; 
+IV - Quadro das dotações por órgãos do Govêrno e da Administração. 
+§ 2º Acompanharão a Lei de Orçamento: 
+I - Quadros demonstrativos da receita e planos de aplicação dos fundos especiais; 
+II - Quadros demonstrativos da despesa, na forma dos Anexos nºs 6 a 9; 
+III - Quadro demonstrativo do programa anual de trabalho do Govêrno, em têrmos de realização de 
+obras e de prestação de serviços. 
+Art. 3º 
+Art. 3º A Lei de Orçamento compreenderá tôdas as receitas, inclusive as de operações de crédito 
+autorizadas em lei. 
+Parágrafo único. Não se consideram para os fins deste artigo as operações de crédito por 
+antecipação da receita, as emissões de papel-moeda e outras entradas compensatórias, no ativo e 
+passivo financeiros. 
+Art. 4º 
+Art. 4º A Lei de Orçamento compreenderá tôdas as despesas próprias dos órgãos do Govêrno e da 
+administração centralizada, ou que, por intermédio dêles se devam realizar, observado o disposto 
+no artigo 2º. 
+Art. 6º 
+
+ 
+ 
+ 
+ 
+91 
+www.g7juridico.com.br 
+ 
+Art. 6º Tôdas as receitas e despesas constarão da Lei de Orçamento pelos seus totais, vedadas 
+quaisquer deduções. 
+§ 1º As cotas de receitas que uma entidade pública deva transferir a outra incluir-se-ão, como 
+despesa, no orçamento da entidade obrigada à transferência e, como receita, no orçamento da que 
+as deva receber. 
+§ 2º Para cumprimento do disposto no parágrafo anterior, o cálculo das cotas terá por base os dados 
+apurados no balanço do exercício anterior àquele em que se elaborar a proposta orçamentária do 
+Govêrno obrigado à transferência. (Presidência da República) 
+LRF — Lei Complementar nº 101/2000 
+Art. 48 
+Art. 48. São instrumentos de transparência da gestão fiscal, aos quais será dada ampla divulgação, 
+inclusive em meios eletrônicos de acesso público: os planos, orçamentos e leis de diretrizes 
+orçamentárias; as prestações de contas e o respectivo parecer prévio; o Relatório Resumido da 
+Execução Orçamentária e o Relatório de Gestão Fiscal; e as versões simplificadas desses 
+documentos. 
+§ 1º A transparência será assegurada também mediante: 
+I - incentivo à participação popular e realização de audiências públicas, durante os processos de 
+elaboração e discussão dos planos, lei de diretrizes orçamentárias e orçamentos; 
+II - liberação ao pleno conhecimento e acompanhamento da sociedade, em tempo real, de 
+informações pormenorizadas sobre a execução orçamentária e financeira, em meios eletrônicos de 
+acesso público; e 
+III - adoção de sistema integrado de administração financeira e controle, que atenda a padrão 
+mínimo de qualidade estabelecido pelo Poder Executivo da União e ao disposto no art. 48-A. 
+IV - divulgação no Portal de Transparência, em formato aberto e padronizado, de dados atualizados 
+sobre benefícios de natureza tributária, financeira e creditícia. 
+§ 2º A União, os Estados, o Distrito Federal e os Municípios disponibilizarão suas informações e 
+dados contábeis, orçamentários e fiscais conforme periodicidade, formato e sistema estabelecidos 
+pelo órgão central de contabilidade da União, os quais deverão ser divulgados em meio eletrônico 
+de amplo acesso público. 
+§ 3º Os Estados, o Distrito Federal e os Municípios encaminharão ao Ministério da Fazenda, nos 
+termos e na periodicidade a serem definidos em instrução específica deste órgão, as informações 
+
+ 
+ 
+ 
+ 
+92 
+www.g7juridico.com.br 
+ 
+necessárias para a constituição do registro eletrônico centralizado e atualizado das dívidas públicas 
+interna e externa, de que trata o § 4º do art. 32. 
+§ 4º A inobservância do disposto nos §§ 2º e 3º ensejará as penalidades previstas no § 2º do art. 51. 
+§ 5º Nos casos de envio conforme disposto no § 2º, para todos os efeitos, a União, os Estados, o 
+Distrito Federal e os Municípios cumprem o dever de ampla divulgação a que se refere o caput. 
+§ 6º Todos os Poderes e órgãos referidos no art. 20, incluídos autarquias, fundações públicas, 
+empresas estatais dependentes e fundos, do ente da Federação devem utilizar sistemas únicos de 
+execução orçamentária e financeira, mantidos e gerenciados pelo Poder Executivo, resguardada a 
+autonomia. (Presidência da República) 
+Art. 49 
+Art. 49. As contas apresentadas pelo Chefe do Poder Executivo ficarão disponíveis, durante todo o 
+exercício, no respectivo Poder Legislativo e no órgão técnico responsável pela sua elaboração, para 
+consulta e apreciação pelos cidadãos e instituições da sociedade. 
+Parágrafo único. A prestação de contas da União conterá demonstrativos do Tesouro Nacional e 
+das agências financeiras oficiais de fomento, incluído o Banco Nacional de Desenvolvimento 
+Econômico e Social, especificando os empréstimos e financiamentos concedidos com recursos 
+oriundos dos orçamentos fiscal e da seguridade social e, no caso das agências financeiras, avaliação 
+circunstanciada do impacto fiscal de suas atividades no exercício. (Presidência da República) 
+ADCT, art. 113 
+Art. 113. A proposição legislativa que crie ou altere despesa obrigatória ou renúncia de receita 
+deverá ser acompanhada da estimativa do seu impacto orçamentário e financeiro. 
+ 
+JURISPRUDÊNCIA / SÚMULAS 
+• ADPF 854/STF — transparência e rastreabilidade são requisitos materiais da execução 
+orçamentária. 
+• ADI 7.633/STF — responsabilidade fiscal e impacto orçamentário no processo legislativo. 
+• ADI 2.925/STF — controle de constitucionalidade de normas orçamentárias. 
+• ADI 4.048/STF — legalidade orçamentária e controle de créditos extraordinários. 
+• Não há súmula geral do STF ou STJ que consolide todos os princípios orçamentários. 
+ 

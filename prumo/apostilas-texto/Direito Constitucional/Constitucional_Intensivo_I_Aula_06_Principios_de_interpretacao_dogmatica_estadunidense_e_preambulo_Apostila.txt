@@ -1,0 +1,945 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+MARCELO NOVELINO 
+DIREITO CONSTITUCIONAL 
+AULA 6 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário: 
+Princípio da máxima efetividade; 
+Princípio da conformidade funcional.  
+Contribuições da dogmática estadunidense 
+Preâmbulo 
+Normas constitucionais  
+Derrotabilidade  
+Classificações quanto à eficácia  
+Fenômenos de direito constitucional intertemporal  
+Mutação constitucional  
+ 
+Bloco 1 
+ 
+Na aula passada, o professor trabalhou os seguintes princípios de interpretação da Constituição: 
+1.2.1) Princípio da unidade da constituição; 
+1.2.2) Princípio do efeito integrador; 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+1.2.3) Princípio da concordância prática; 
+1.2.4) Princípio da força normativa; 
+ 
+Continuação: 
+1.2.5. Princípio da máxima efetividade 
+O princípio da máxima efetividade está diretamente relacionado à força normativa da Constituição. A 
+diferença entre ambos os princípios se refere ao âmbito de aplicação: aquele se aplica a todo o texto 
+constitucional e este se aplica tão somente aos direitos fundamentais. 
+ 
+Definição: invocado no âmbito dos direitos fundamentais, o princípio impõe que seja atribuído a esses direitos 
+o sentido que confira a maior efetividade possível, com vistas à realização de sua função social. 
+ 
+✔ A ideia é que os direitos fundamentais sejam interpretados e aplicados no sentido que tenham o maior 
+grau de efetividade possível, de modo que cumpram a função social para a qual foram criados. 
+ 
+Distinção entre validade, eficácia (positiva/negativa) e efetividade: 
+ 
+Validade: relação de conformidade entre uma norma inferior e uma norma superior, que disciplina o 
+procedimento de sua criação e o seu conteúdo. 
+Essa validade é encontrada, por exemplo, entre a lei e a Constituição. Neste caso, se não houver conformidade 
+entre a norma superior (CF) e a norma inferior (lei), a lei será inválida, ou seja, é inconstitucional. 
+ 
+Eficácia: é a aptidão da norma para produzir os efeitos que lhes são próprios, ainda que não os esteja 
+produzindo efetivamente. Uma norma que possui eficácia está apta a produzir seus efeitos.  
+ 
+Obs.: Toda norma constitucional possui eficácia (pelo menos a negativa). 
+Positiva: aptidão da norma para ser aplicada diretamente a um caso concreto nela regulamentado, sem a 
+necessidade de intermediação do legislador.  
+Negativa: é a aptidão da norma para invalidar ou bloquear normas que lhe sejam contrárias.  
+ 
+ 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+Efetividade: ocorre quando a norma cumpre a finalidade para a qual ela foi criada. Assim, quando observado 
+que um dispositivo do texto constitucional não é capaz de conformar a realidade, significa que ele, embora 
+tenha eficácia, não tem ainda efetividade. 
+O professor, a título de exemplificação, cita que a efetividade seria a chamada “lei que pega”, ou seja, lei que 
+é, de fato, respeitada pela sociedade. 
+ 
+1.2.6. Princípio da conformidade funcional (justeza) 
+ 
+Definição: os órgãos encarregados de interpretar a constituição devem agir dentro de seus respectivos limites 
+funcionais, evitando decisões capazes de subverter o esquema organizatório-funcional estabelecido pela 
+constituição. 
+ 
+Principal destinatário: Guardião da Constituição. 
+ 
+Em suma: os órgãos encarregados de interpretar a constituição devem agir conforme as funções que lhe foram 
+atribuídas pela constituição. 
+A justeza se refere à existência de limites para a atuação de tais órgãos. 
+ 
+Exemplo de aplicação deste princípio: art. 52, X, CF. 
+Segundo este dispositivo, o Senado deve suspender, no todo ou em parte, a execução de lei declarada 
+inconstitucional por decisão definitiva do Supremo Tribunal Federal. 
+Em relação a esse dispositivo, o Ministro Gilmar Mendes defende a mutação constitucional em relação ao 
+papel do Senado, apontando que o Senado deveria apenas dar publicidade às decisões do STF, pois tais 
+decisões possuem efeito erga omnes também no controle difuso. 
+Obs.: Vários autores, ao tratar do tema, defendiam que a interpretação dada pelo Min. Gilmar Mendes 
+exorbita os limites do texto e que viola o princípio da conformidade funcional, pois o STF está indo além dos 
+limites funcionais estabelecidos pela própria CF/1988. 
+ 
+Nas ADIs n. 3.406 e n. 3.470, novamente a tese do Ministro Gilmar Mendes foi suscitada e, diante disso muitos 
+autores começaram a dizer que o STF teria adotado o entendimento de que o Senado deveria apenas dar 
+publicidade às decisões do STF (mutação constitucional). O professor Marcelo Novelino, contudo, não 
+compartilha desse entendimento. 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+2. Contribuições da dogmática estadunidense 
+ 
+Temas a serem estudados: 
+2.1) Interpretativismo e não interpretativismo; 
+2.2)  Pragmatismo jurídico; 
+2.3) A leitura moral da constituição. 
+ 
+2.1. Interpretativismo e não interpretativismo 
+Esse tema é de essencial importância nos EUA e, segundo o professor, é usado como orientador dos debates 
+às eleições americanas, já que a escolha dos ministros da Suprema Corte leva em consideração o fato de eles 
+serem interpretativistas ou não interpretativistas. 
+ 
+2.1.1. Interpretativismo 
+ 
+O interpretativismo conjuga uma série de visões que têm como ponto em comum um caráter mais 
+conservador da interpretação constitucional. Neste caso, entende-se que a constituição deve ser interpretada 
+em seu sentido originário ou no sentido que seu texto exterioriza. 
+ 
+Principais correntes: 
+Originalismo (Robert Bork): sustenta que os magistrados devem seguir o entendimento original dos criadores 
+da Constituição. Isso se dá por meio da leitura dos documentos da época e da história da elaboração da 
+Constituição.  
+ 
+É uma visão que adota a teoria subjetiva da interpretação (interpretação por meio da vontade do criador do 
+texto constitucional – teoria subjetiva da interpretação).  
+ 
+Assim, o Originalismo busca a “mens legislatoris”: a vontade do legislador e não a da lei. 
+ 
+Robert Bork é um dos grandes nomes do Originalismo. 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+Textualismo: busca uma interpretação pautada pelos elementos contidos no texto constitucional: “mens legis” 
+(teoria objetiva da interpretação). Há um respeito absoluto ao texto da constituição – o juiz fica limitado à 
+aplicação do texto constitucional sem poder modificá-lo.  
+ 
+Diretrizes do interpretativismo:  
+Todas as concepções teóricas interpretativistas são voltadas à restrição da margem de atuação do 
+juiz/intérprete, ou seja, buscam restringir a ação dos magistrados para que eles não extrapolem as funções 
+constitucionalmente estabelecidas. 
+São voltadas à promoção da democracia - as concepções interpretativistas entendem que, a partir do 
+momento em que a atuação do juiz é limitada, há a promoção da democracia, pois há uma margem maior 
+para a atuação dos Poderes democraticamente eleitos (Legislativo e Executivo). 
+ 
+2.1.2. Não interpretativismo 
+ 
+O não interpretativismo é um conjunto de visões mais progressistas da interpretação constitucional. 
+ 
+Premissa em comum: “cada geração tem o direito de viver a constituição ao seu modo”.  
+Segundo o não interpretativismo, descabe ao legislador constituinte do passado impor seus valores de modo 
+absoluto à sociedade atual. Por isso caberia aos magistrados a obrigação de desenvolver e atualizar o texto 
+constitucional para que sejam atendidas as necessidades do presente.  
+ 
+Papel do juiz: o juiz deve desenvolver e atualizar o texto constitucional para atender as exigências do presente. 
+É necessário que o juiz descubra os valores consensuais no meio social para, posteriormente, projetá-los na 
+interpretação da Constituição. 
+ 
+Essa visão preconiza um certo protagonismo judicial. O juiz tem um papel extremamente importante, já que 
+ele incorpora novos direitos à constituição e a coloca em consonância com as mudanças sociais. 
+ 
+2.2. Pragmatismo jurídico (Richard Posner) 
+O pragmatismo jurídico possui diversas versões. Neste curso, será estudada a versão de Richard Posner, que 
+é o jurista americano mais citado de todos os tempos nos EUA. 
+ 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+O núcleo do pragmatismo jurídico é a “adjudicação pragmática”, segundo a qual a decisão judicial deve visar 
+ao resultado mais razoável, levando em consideração as consequências específicas do caso e as consequências 
+sistêmicas. 
+Exemplo: a segurança jurídica sempre deve ser levada em consideração. 
+ 
+✔ Este é um método de decisão baseado na análise das consequências: as relativas ao caso concreto que 
+está sendo decidido e as consequências no sistema jurídico como um todo. 
+ 
+Para o pragmatismo jurídico, a discricionariedade judicial pode ser limitada, mas não pode ser 
+completamente eliminada. Segundo Richard Posner, o pragmatismo não é uma máquina de produzir decisões 
+que sejam comprovadamente corretas.  
+ 
+✔ Richard Posner afirma que o pragmatismo não irá conduzir a apenas uma resposta correta. Ele pode 
+levar a resultados diferentes, a depender do peso que cada juiz atribua às consequências específicas 
+e às consequências sistêmicas.  
+ 
+Elementos centrais: 
+● Ênfase nas consequências da decisão: o juiz deve ter atenção às melhores consequências imediatas 
+do caso e às futuras consequências sistêmicas, incluindo o respeito às leis e aos precedentes. 
+Uma das preocupações judiciais deve ser o respeito às leis e aos precedentes judiciais para manter a 
+segurança jurídica. 
+● Razoabilidade (critério final do julgamento pragmático): o juiz deve buscar a decisão mais razoável 
+possível, sopesando as vantagens e as desvantagens de um determinado resultado. 
+● Caráter prospectivo: ao contrário das teorias formalistas que se preocupam com o passado, o 
+pragmatismo jurídico é voltado para o futuro (prospectivo), buscando a melhor decisão a ser dada em 
+relação aos efeitos a serem produzidos.  
+ 
+Bloco 2 
+2.3. A leitura moral da constituição (Ronald Dworkin) 
+A leitura moral da constituição, de acordo com Ronald Dworkin, não deve ser utilizada para toda e qualquer 
+interpretação constitucional, mas apenas para os chamados “hard cases”: casos difíceis em que o 
+ordenamento jurídico não fornece uma resposta clara. 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+Exemplo: o aborto é um hard case. 
+ 
+O julgador deve escolher, entre as interpretações aceitáveis, a mais adequada à luz da moral política, da 
+estrutura das instituições e das decisões da comunidade. 
+ 
+De acordo com Dworkin, direito e política não são completamente distintos, mas ele reconhece que ambos 
+não são sinônimos. Segundo ele, é impossível evitar a interferência das preferências políticas e pessoais nas 
+decisões judiciais. 
+ 
+As convicções pessoais de justiça dos juízes, segundo Dworkin, não são necessariamente nocivas. Elas não são 
+nocivas à interpretação se forem abertamente reconhecidas pelo juiz, expostas e defendidas de maneira 
+honesta pelo magistrado.  
+ 
+Dworkin entende que não é possível impor limites puramente semânticos para a resolução de casos difíceis.  
+✔ O juiz não consegue se livrar de suas convicções pessoais. Além disso, não deve ser ingênuo a ponto 
+de achar que suas convicções não irão afetar a sua interpretação.  
+ 
+Segundo Dworkin, a diferença no padrão decisório entre liberais e conservadores poderia ser explicada 
+exatamente por essa diferença nas concepções pessoais, a respeito dos grandes valores morais inseridos no 
+texto constitucional.  
+✔ Assim sendo, juízes com concepções políticas mais conservadoras têm a tendência de emitir decisões 
+mais conservadoras.  De outro lado, juízes com convicções políticas mais liberais possuem uma 
+tendência em emitir decisões mais liberais. 
+ 
+Nos EUA, existem duas grandes ideologias: liberal (democratas) e conservadora (republicanos). Como são 
+apenas dois partidos, eles têm a plena consciência da interferência que a ideologia do juiz tem na sua decisão. 
+Desse modo, quando os presidentes nomeiam juízes, eles nomeiam de acordo com a ideologia que eles 
+próprios representam. 
+ 
+● Aspectos semânticos e históricos - o empreendimento interpretativo deve ser restringido pelo texto 
+da constituição. Além disso, os aspectos históricos devem ser levados em consideração. 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+● “Integridade do direito” (dimensões). 
+✔ A Integridade do direito exige que as normas da comunidade sejam criadas e interpretadas de modo 
+a expressar “um sistema único e coerente de justiça e equidade na correta proporção”, isto é, a 
+integridade do direito exige que a interpretação seja feita dentro de um contexto (coerência lógica).  
+ 
+A integridade do direito possui três dimensões:  
+● Principiológica: as decisões judiciais devem ser pautadas por princípios e não por estratégias ou 
+acomodações políticas.  
+● Vertical: As decisões dos tribunais inferiores devem observar os precedentes dos tribunais superiores. 
+● Horizontal: Quando o juiz decide com base em um determinado princípio, tal princípio deve pautar a 
+decisão de casos futuros que sejam semelhantes ao primeiro. 
+ 
+Discricionariedade: “Única resposta correta” – Dworkin sustenta que não há discricionariedade para decidir, 
+pois o direito fornece o material jurídico completo e, portanto, haveria apenas uma única resposta correta. 
+✔ O juiz tem como decidir qualquer caso, por mais difícil que seja, com base nesse material jurídico 
+completo (já existente). 
+✔ Segundo Dworkin, não há qualquer espaço para a discricionariedade judicial.  
+ 
+Segundo o autor, existe uma “única resposta correta”, que é aquela cuja teoria subjacente pode ser melhor 
+justificada.  
+ 
+3. Preâmbulo (MP/MG 2017) 
+O Preâmbulo foi consagrado em todas as constituições brasileiras. O que variou foi apenas o conteúdo e a 
+extensão. 
+ 
+✔ O preâmbulo faz parte da constituição. A diferença é o papel e a eficácia que ele tem em relação aos 
+demais dispositivos.  
+ 
+Teses: 
+a) Natureza normativa: parte da doutrina sustenta que o Preâmbulo deve ser compreendido como um 
+conjunto de preceitos com eficácia jurídica idêntica aos demais dispositivos da constituição. De acordo com 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+essa perspectiva, o preambulo é dotado de força normativa poderia ser invocado como parâmetro para o 
+controle de constitucionalidade. No entanto, não é esse o entendimento adotado pelo STF. 
+ 
+b) Natureza não normativa: considera que o preâmbulo é destituído valor normativo e de força cogente - não 
+podendo ser invocado como parâmetro para a declaração de inconstitucionalidade. Essa é a posição adotada 
+pelo STF. 
+ 
+A teoria que defende a natureza jurídica não normativa do preâmbulo se subdivide em duas: 
+ 
+b.1) Irrelevância jurídica: o preâmbulo não se situa no domínio do direito, mas no âmbito da política ou da 
+história. Portanto, teria apenas uma função político-ideológico. 
+ 
+b.2) Relevância interpretativa ou jurídica específica ou indireta: o preâmbulo participa das características 
+jurídicas da constituição e, embora não tenha esse caráter normativo, desempenha uma função juridicamente 
+relevante: atua como uma diretriz hermenêutica.  
+✔ Ao estabelecer os fins supremos da sociedade, o preâmbulo está dizendo quais são as finalidades 
+a serem buscadas pelo intérprete ao analisar o sentido dos dispositivos da constituição.  
+✔ No preâmbulo estão consagrados os valores supremos da sociedade – Fins últimos que o 
+ordenamento jurídico deve seguir. 
+ 
+ 
+Normas constitucionais 
+ 
+Temas a serem estudados: 
+1) Espécies normativas; 
+2) Classificações quanto à eficácia; 
+3) Fenômenos de direito constitucional intertemporal. 
+ 
+1. Espécies normativas 
+ 
+Distinção clássica: princípios e normas. 
+Tradicionalmente, havia a distinção feita na doutrina entre princípios e normas. 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+● As normas eram consideradas comandos obrigatórios (vinculantes).  
+● Os princípios eram vistos como meras diretrizes não vinculantes (conselhos). 
+ 
+A distinção contemporânea não é feita mais entre princípios e normas.  
+✔ Na distinção contemporânea, a norma é um gênero que compreende os princípios e as regras, ambos 
+considerados espécies de normas. 
+ 
+Os principais responsáveis pela distinção contemporânea foram Ronald Dworkin e Robert Alexy.  
+ 
+Ronald Dworkin  
+Para ele, as regras são normas que obedecem à lógica do “tudo ou nada”. Isso significa que uma regra, se for 
+válida, deve ser integralmente aplicada ao caso concreto. Já os princípios são normas que trazem em si uma 
+“exigência de justiça, de equidade ou alguma outra dimensão de moralidade”.  
+ 
+Por fim, as diretrizes políticas (policy) são standarts que estabelecem um objetivo a ser alcançado. 
+ 
+Robert Alexy (MP/CE 2020) 
+Esta é a principal classificação adotada no direito brasileiro e, portanto, a mais cobrada nos concursos públicos.  
+ 
+Para Alexy, os princípios “são normas que ordenam que algo seja realizado na maior medida possível, dentro 
+das possibilidades jurídicas e fáticas existentes”. 
+ 
+✔ De acordo com essa concepção, os princípios não fornecem a exata medida de suas prescrições. Eles 
+serão aplicados na maior medida possível. A definição dessa medida é dada pelas possibilidades fáticas 
+(peculiaridades do caso concreto) e pelas circunstâncias jurídicas (outras normas envolvidas, que 
+apontam em sentido oposto). 
+Exemplo: a CF/1988 afirma, no art. 5º, X, que é inviolável a vida privada, a intimidade, a honra e a 
+imagem das pessoas. Entretanto, essa inviolabilidade não é assegurada em um grau absoluto, pois 
+não existem direitos absolutos, já que todos eles encontram limites em direitos de terceiros ou em 
+interesses coletivos, também assegurados na Constituição.  
+Questão: O direito à privacidade e a liberdade de informação são dois princípios consagrados pela CF. 
+Em um caso prático, qual deve prevalecer? 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+A priori, não é possível dizer em que grau tal proteção deve ser conferida, pois é sempre necessário 
+avaliar as outras normas envolvidas e as circunstâncias fáticas. 
+Assim sendo, exemplificativamente, pode-se imaginar uma pessoa pública que pratique um ato de 
+interesse público e atual. Este ato, embora faça parte de sua vida privada, em princípio, pode ser 
+divulgado. Neste caso, há um conflito entre a privacidade e a liberdade de informação.  
+Tudo dependerá do caso concreto e das circunstâncias fáticas e jurídicas. Assim, se, 
+exemplificativamente, for um fato que não tenha interesse público, não atual ou que tenha sido 
+praticado em local privado, o direito à privacidade deve prevalecer. 
+ 
+Para Alexy, princípios são “mandamentos de otimização”. Assim, o mandamento constante em um princípio 
+não é definitivo, apontando que algo deve ser feito na “maior medida possível”. 
+ 
+Considerações: 
+● Lógica do “mais ou menos”: um princípio não tem uma medida exata para ser cumprido, podendo ser 
+aplicado em maior ou menor medida, conforme os demais princípios envolvidos. 
+● “Prima facie” – o comando de um princípio é algo provisório (diferente do que ocorre com as regras) 
+que pode ser superado por um comando de peso maior. 
+Assim sendo, o princípio determina algo que, em um primeiro momento, deve ser observado, mas 
+somente poderá ser definitivo após analisar as demais normas envolvidas. É o que ocorre, por 
+exemplo, com a ponderação entre a liberdade de informação e a inviolabilidade da vida privada. 
+● Peso relativo: o peso dos princípios, na visão de Alexy, é relativo. Portanto, não é possível estabelecer 
+uma hierarquia entre os princípios: o peso é relativo porque ele varia de acordo com as circunstâncias 
+do caso concreto.  
+● Ponderação: em caso de colisão de princípios, é necessário fazer um sopesamento para verificar qual 
+deles irá prevalecer.  
+ 
+Para Alexy, as regras são “normas que são sempre satisfeitas ou não satisfeitas”.  
+ 
+As regras são mandamentos definitivos e isso significa que o comando contido na regra não depende de 
+nenhuma análise prévia para ser aplicada. 
+✔ Enquanto os princípios obedecem à lógica do “mais ou menos”, as regras obedecem à lógica do “tudo 
+ou nada”. 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+Obs.: A regra é uma norma. Toda norma é resultado da interpretação de um texto e se torna um mandamento 
+definitivo. 
+ 
+Os princípios são aplicados através da chamada “ponderação”; já as regras são aplicadas através da 
+subsunção.  
+Subsunção: é o procedimento lógico em que há a premissa maior (norma), a premissa menor (fato) e a 
+subsunção lógica (aplicação da norma ao fato). 
+✔ O professor destaca que esse tipo de aplicação somente ocorre com as regras, pois os princípios 
+dependem de ponderação. 
+ 
+Em suma: No caso de princípios e regras, sempre há uma interpretação prévia. Entretanto, no caso da regra, 
+é necessário fazer a interpretação do dispositivo e extrair a regra a ser aplicada. No caso dos princípios, é 
+necessário fazer a interpretação do dispositivo, extrair dele um princípio, fazer a ponderação com outros 
+princípios e, somente a partir dessa ponderação, a regra é extraída e aplicada. 
+ 
+Bloco 3 
+Derrotabilidade (ou superabilidade das regras) 
+ 
+Definição: A derrotabilidade pode ser definida como a não aplicação de regras válidas em razão de 
+excepcionalidade do caso concreto, cujas circunstâncias específicas não poderiam ser ordinariamente 
+previstas pelo legislador.  
+ 
+Situações em que a derrotabilidade da regra é admitida: (três hipóteses) 
+ 
+1ª) Situações excepcionais e imprevisíveis: nestes casos, não há como o legislador prever as exceções 
+(situações que fogem à normalidade).  
+Exemplo: Durante a pandemia de COVID-19, houve um exemplo de superabilidade de regras. Isso porque a 
+CF/1988 consagra, em seu art. 16, o “princípio” da anterioridade eleitoral, o qual foi criado para evitar 
+alterações casuísticas às vésperas das eleições. 
+✔ A despeito de tudo isso, durante a pandemia, houve uma emenda constitucional que afastou a 
+aplicação desta regra: 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+“1.2) EC nº 107, de 2 de julho de 2020 
+- Adia, em razão da pandemia da Covid-19, as eleições municipais de outubro de 2020 e os prazos eleitorais 
+respectivos; 
+- Art. 2º Não se aplica o art. 16 da Constituição Federal ao disposto nesta Emenda Constitucional.” 
+ 
+✔ Obs.: Em princípio, uma emenda constitucional não poderia afastar o art. 16 da CF por ele conter uma 
+cláusula pétrea. Todavia, neste caso, a regra pôde ser superada por haver uma situação de 
+anormalidade. 
+ 
+2ª) Inconstitucionalidade em concreto. 
+Geralmente, a inconstitucionalidade é analisada em abstrato e, portanto, verifica-se se uma determinada lei 
+ou ato normativo é compatível ou não com a Constituição. Todavia, existe uma hipótese em que a lei pode 
+ser, em tese, constitucional, mas a sua aplicação ao caso concreto pode ser incompatível com o texto 
+constitucional. 
+ 
+Exemplo: decisão proferida pelo Supremo Tribunal Federal ao analisar a constitucionalidade de uma medida 
+provisória que vedava a concessão de liminar em mandado de segurança, ação ordinária ou em medidas 
+cautelares para afastar a aplicação de outras medidas provisórias. 
+Ao analisar a constitucionalidade da norma, o Tribunal entendeu que, abstratamente, a medida provisória é 
+constitucional e poderia impor restrições à concessão de liminar. Todavia, no caso concreto, o juiz poderia 
+concluir que a aplicação daquela medida provisória poderia ser incompatível com a constituição e, portanto, 
+poderia afastar esta proibição de concessão de liminar (controle difuso de constitucionalidade).  
+ 
+STF - ADI 223 MC/DF: “[...] a solução estará no manejo do sistema difuso, porque nele, em cada caso concreto, 
+nenhuma medida provisória pode subtrair ao juiz da causa um exame da constitucionalidade, inclusive sob o 
+prisma da razoabilidade, das restrições impostas ao seu poder cautelar, para se entender abusiva essa 
+restrição, se a entender inconstitucional, conceder a liminar, deixando de dar aplicação, no caso concreto, à 
+medida provisória, na medida em que, em relação àquele caso, a julgue inconstitucional.” 
+ 
+3ª) Manifesta injustiça 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+Por vezes, a aplicação de uma regra pode gerar uma injustiça tão grande, em um determinado caso, que se 
+justifica a sua não aplicação. Essa hipótese está relacionada à fórmula de Radbruch, segundo a qual “o direito 
+extremamente injusto não é direito”. 
+ 
+Exemplo: a CF/1988 afirma que a lei não poderá atingir o direito adquirido, o ato jurídico perfeito e a coisa 
+julgada. Esta regra se aplica a todos e não apenas ao legislador. Entretanto, houve um caso interessante que 
+ocorreu no DF, em que, em uma decisão transitada em julgado relativa à paternidade, esta não foi comprovada 
+porque não existia o teste de DNA gratuito no estado. Posteriormente, o DF criou uma lei instituindo o teste 
+gratuito e, diante disso, o STF afastou a regra da coisa julgada para que outros princípios fossem aplicados. 
+ 
+STF – RE 393.889/DF: “[...] 2. Deve ser relativizada a coisa julgada estabelecida em ações de investigação de 
+paternidade em que não foi possível determinar-se a efetiva existência de vínculo genético a unir as partes, 
+em decorrência da não realização do exame de DNA, meio de prova que pode fornecer segurança quase 
+absoluta quanto à existência de tal vínculo. 3. Não devem ser impostos óbices de natureza processual ao 
+exercício do direito fundamental à busca da identidade genética, como natural emanação do direito de 
+personalidade de um ser, de forma a tornar-se igualmente efetivo o direito à igualdade entre os filhos, 
+inclusive de qualificações, bem assim o princípio da paternidade responsável.” 
+ 
+2. Classificações quanto à eficácia 
+A principal classificação adotada no Brasil é a de José Afonso da Silva. 
+ 
+Divisão: 
+2.1) Normas constitucionais de eficácia plena; 
+2.2) Normas constitucionais de eficácia contida; 
+2.3) Normas constitucionais de eficácia limitada:  
+ 
+I) normas de princípio institutivo;  
+ 
+II) normas de princípio programático; 
+2.4) Outras espécies. 
+ 
+2.1 Normas constitucionais de eficácia plena 
+ 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+Segundo o professor José Afonso da Silva, a norma constitucional de eficácia plena é aquela que possui uma 
+aplicabilidade direta, imediata e integral: 
+ 
+Direta: dispensa qualquer tipo de intermediação para ser aplicada ao caso concreto. Ela não depende de uma 
+lei, por exemplo. 
+ 
+Imediata: não depende de nenhuma condição para ser aplicada.  
+Exemplo de condição: condição temporal. 
+ 
+Integral: ela não admite restrição, ou seja, a norma se aplica integralmente às hipóteses previstas por ela. Em 
+outras palavras, inadmite-se que o legislador infraconstitucional estabeleça algum tipo de restrição aos seus 
+comandos.  
+ 
+Exemplo de norma constitucional de eficácia plena:  
+CF, art. 230, § 2º: “Aos maiores de sessenta e cinco anos é garantida a gratuidade dos transportes coletivos 
+urbanos”. 
+ 
+✔ Por se tratar de uma norma de eficácia plena, a gratuidade não depende de lei para ser aplicada ao 
+caso concreto e não admite restrição pelo legislador infraconstitucional.  
+ 
+2.2. Normas constitucionais de eficácia contida (redutível ou restringível) 
+A principal crítica está relacionada à denominação, pois o termo “eficácia contida” não é adequado para 
+identificar essa norma.  
+ 
+✔ Alguns doutrinadores utilizam os termos “norma de eficácia redutível ou restringível. ” 
+ 
+Segundo José Afonso da Silva, a norma de eficácia contida tem aplicabilidade: 
+Direta: não depende de intermediação para ser aplicada ao caso concreto. 
+Imediata: não depende de nenhuma condição para ser aplicada ao caso concreto. 
+Possivelmente, não integral: passível de restrição. 
+ 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+✔ Observação: a norma de eficácia contida é muito semelhante à norma de eficácia plena. A diferença 
+é que a de eficácia plena não pode ser restringida e a de eficácia contida pode. 
+ 
+Exemplo: 
+CF, art. 5º, XIII: “é livre o exercício de qualquer trabalho, ofício ou profissão, atendidas as qualificações 
+profissionais que a lei estabelecer”. 
+ 
+O dispositivo acima permite a possibilidade de restrição por parte do legislador: “(...) atendidas as 
+qualificações profissionais que a lei estabelecer”.  Se não for criada nenhuma lei, a norma tem aplicabilidade 
+integral. 
+✔ Em princípio, qualquer pessoa pode exercer qualquer profissão. A partir do momento em que a lei 
+estabelece regulamentações específicas, o exercício da profissão é restringido aos habilitados. 
+ 
+Exemplo: antes, existiam os rábulas (advogados práticos). Hoje, para o exercício da advocacia, é exigido que o 
+indivíduo seja bacharel em Direito e que seja aprovado no Exame da Ordem - caso a lei não trouxesse a 
+previsão, qualquer um poderia exercer a advocacia. 
+ 
+2.3. Normas constitucionais de eficácia limitada 
+Enquanto as normas de eficácia plena e contida são semelhantes – diferença relacionada à restrição – a norma 
+de eficácia limitada é totalmente diversa.  
+ 
+A norma de eficácia limitada é: 
+Indireta: é norma que depende de intermediação para ser aplicada ao caso concreto; e/ou 
+Mediata: depende de alguma condição. 
+ 
+Exemplo:  
+CF, art. 37, VII: “o direito de greve será exercido nos termos e nos limites definidos em lei específica”. 
+ 
+✔ Segundo o STF, trata-se de norma de eficácia limitada e, portanto, ela depende de uma intermediação 
+legal.  Assim, o dispositivo não pode ser aplicado direta e imediatamente, pois depende de uma 
+condição: a existência de uma vontade intermediadora. É necessário, portanto, que haja lei fixando 
+os limites nos quais o direito de greve pode ser exercido. Com as decisões do Supremo em relação ao 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+tema, sublinhe-se que a vontade intermediadora não foi realizada pelo Legislativo, mas pelo Poder 
+Judiciário. 
+ 
+Espécies de normas constitucionais de eficácia limitada: 
+ 
+1º) Normas de princípio institutivo 
+ 
+Definição: norma que depende de intermediação legislativa para algo contemplado no texto constitucional.  
+ 
+Exemplo: 
+CF, art. 102, § 1º: “A argüição de descumprimento de preceito fundamental, decorrente desta Constituição, 
+será apreciada pelo Supremo Tribunal Federal, na forma da lei”. 
+ 
+✔ O dispositivo não se refere aos legitimados, ao objeto, aos efeitos da decisão ou ao procedimento. 
+Todas essas definições ficaram a cargo do legislador. 
+ 
+STF - Pet 1.365 QO/DF: “[...] 5. Natureza da argüição de descumprimento de preceito fundamental da 
+Constituição, prevista em seu art. 102, § 1º. 6. Enquanto não se editar lei estabelecendo a forma pela qual 
+será apreciada a ‘argüição de descumprimento de preceito fundamental decorrente da Constituição’, o 
+Supremo Tribunal Federal não poderá processá-la e julgá-la. Regra não auto-aplicável. Precedentes do 
+Plenário do STF [...]”. 
+ 
+2º) Norma de princípio programático 
+ 
+Definição: são as normas que fixam diretrizes indicativas de fins e objetivos a serem perseguidos pelos Poderes 
+Públicos. Em outras palavras, a norma de princípio programático estabelece um programa de ação a ser 
+implementado pelos Poderes Públicos. 
+ 
+Exemplo: 
+CF, art. 3º: “Constituem objetivos fundamentais da República Federativa do Brasil: 
+I - construir uma sociedade livre, justa e solidária; 
+II - garantir o desenvolvimento nacional; 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+III - erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais; 
+IV - promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas 
+de discriminação.”. 
+ 
+O art. 3º da CF fixa diretrizes, mas depende de intermediação dos poderes públicos para serem aplicadas ao 
+caso concreto.  
+✔ Se são objetivos fundamentais, são metas a serem perseguidas. Portanto, cabe aos Poderes Públicos 
+adotarem as medidas necessárias para construir uma sociedade livre, justa e solidária, por exemplo. 
+ 
+Observações: 
+O mesmo ocorreu com o artigo 196 da Constituição Federal, o qual era interpretado pela jurisprudência como 
+uma norma de princípio programático: 
+ 
+CF, art. 196: “A saúde é direito de todos e dever do Estado, garantido mediante políticas sociais e econômicas 
+que visem à redução do risco de doença e de outros agravos e ao acesso universal e igualitário às ações e 
+serviços para sua promoção, proteção e recuperação”. 
+ 
+O STJ entendia que o direito à saúde consagrado na CF/1988 não era autoaplicável e dependia dos poderes 
+públicos que adotariam políticas públicas para implementá-lo. 
+Atualmente, o dispositivo não é mais interpretado como norma de princípio programático, mas como norma 
+de eficácia plena pelo STF. Trata-se de uma opção política no sentido de dar efetividade ao direito à saúde. 
+ 
+2.4. Outras espécies 
+ 
+Normas de eficácia exaurível e de eficácia exaurida (ou esvaída) (Uadi Lammêgo Bulos) 
+ 
+Diferenças: 
+● Norma de eficácia exaurível: a eficácia ainda existe, mas ela irá se exaurir em algum momento, quando 
+aplicada ao caso concreto. 
+ 
+● Norma de eficácia exaurida: é aquela que já se esvaiu após a sua aplicação e, portanto, já exauriu sua 
+eficácia. Exemplo: normas do ADCT. 
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+ 
+ADCT, art. 3º: “A revisão constitucional será realizada após cinco anos, contados da promulgação da 
+Constituição, pelo voto da maioria absoluta dos membros do Congresso Nacional, em sessão 
+unicameral”. 
+✔ A partir do momento em que a revisão ocorreu, a eficácia dessa norma passou a ser exaurida ou 
+esvaída (perda da eficácia). 
+ 
+Bloco 4 
+ 
+3. Fenômenos de direito constitucional intertemporal (normas constitucionais no tempo)  
+ 
+3.1. Desconstitucionalização (teoria da desconstitucionalização)  
+ 
+Definição: Quando do surgimento de uma nova constituição, ocorrem duas situações distintas com as normas 
+constitucionais anteriores:  
+● A constituição propriamente dita fica inteiramente revogada pela nova constituição;  
+● As leis constitucionais, cujo conteúdo for compatível com o da nova ordem constitucional, são 
+recepcionadas como normas infraconstitucionais.  
+ 
+Obs.: A ideia de desconstitucionalização é uma linha teórica de Carl Schmitt, o qual diferenciava “constituição 
+propriamente dita” e “leis constitucionais”:  
+✔ Constituição propriamente dita: é aquilo que decorre de uma decisão política fundamental e decide 
+os direitos fundamentais, estrutura do Estado e organização dos Poderes (matérias constitucionais). 
+As matérias constitucionais decorrem de uma decisão política fundamental e são inteiramente 
+revogadas pela nova constituição. 
+✔ Leis constitucionais: são formalmente constitucionais (estão dentro da constituição), mas o conteúdo 
+é distinto.  
+Neste caso, se o conteúdo das leis constitucionais for compatível com o da nova ordem constitucional, 
+elas são recepcionadas como normas infraconstitucionais. 
+ 
+
+ 
+ 
+20 
+www.g7juridico.com.br 
+✔ Importante: A teoria da desconstitucionalização admite a recepção de normas formalmente 
+constitucionais compatíveis com a nova constituição. Neste caso, as normas formalmente 
+constitucionais são desconstitucionalizadas e recebidas pela nossa constituição como normas 
+infraconstitucionais (leis). 
+ 
+Esmein – Carl Schmitt 
+Exemplo 1: imagine que, no futuro, seja promulgada uma nova constituição brasileira que não faça qualquer 
+tipo de referência ao Colégio Pedro II, o qual está previsto na CF, art. 242, § 2º1. Tal dispositivo é uma norma 
+apenas formalmente constitucional. Assim, caso a nova constituição não faça referência ao tema, o dispositivo 
+seria recepcionado por ela não como uma norma constitucional, mas como uma norma infraconstitucional, 
+ou seja, como se fosse uma lei ordinária (teoria da desconstitucionalização). 
+ 
+Atenção: A teoria da desconstitucionalização não é admitida no Brasil, de acordo com a doutrina majoritária. 
+Ela só seria admitida caso expressamente prevista no texto constitucional.  
+ 
+Exemplo 2: No âmbito estadual, já houve a previsão expressa da desconstitucionalização. 
+Constituição Estadual do Estado de São Paulo de 1967, art. 147: “Consideram-se vigentes, com o caráter de 
+lei ordinária, os artigos da Constituição promulgada em 9 de julho de 1947 que não contrariem esta 
+Constituição”.  
+ 
+Como a Constituição Federal de 1988 não trouxe nenhuma previsão nesse sentido, quando ela entrou em 
+vigor, ocorreu a chamada “revogação por normação geral”: a nova constituição revogou inteiramente os 
+dispositivos da constituição anterior, sendo eles compatíveis ou não com o novo texto constitucional.  
+ 
+3.2. Recepção (PGE/PE 2018; MP/CE 2020) 
+ 
+Definição: Quando do surgimento de uma nova constituição, ocorrem dois fenômenos em relação às normas 
+infraconstitucionais anteriores:  
+ 
+• As materialmente compatíveis (conteúdo) são recepcionadas pela nova constituição. 
+ 
+1 CF, art. 242, §2º: “O Colégio Pedro II, localizado na cidade do Rio de Janeiro, será mantido na órbita federal.” 
+
+ 
+ 
+21 
+www.g7juridico.com.br 
+• As materialmente incompatíveis não são recepcionadas (revogação).  
+ 
+A rigor, com o surgimento de uma nova constituição, todo o ordenamento jurídico deveria ser refeito. 
+Entretanto, isso levaria um grande tempo e, nesse período, haveria vácuo legislativo que causaria um grande 
+caos. Para evitar isso, criou-se o mecanismo de recepção de normas materialmente compatíveis. 
+ 
+Fundamento: a não recepção de normas materialmente incompatíveis é justificada pelo princípio da unidade 
+do ordenamento jurídico.  
+O ordenamento jurídico deve ser um todo unitário, não podendo possuir normas conflitantes entre si. 
+Portanto, somente as normas que forem compatíveis com o conteúdo da constituição são recepcionadas por 
+ela.  
+ 
+Em regra, a incompatibilidade formal superveniente (inconstitucionalidade que surge após a elaboração da 
+norma) não impede a recepção da norma: a norma é recepcionada mesmo que a forma, na qual ela foi 
+elaborada, seja diferente da forma exigida pela nova constituição. No entanto, a norma vai adquirir uma nova 
+roupagem (novo status).  
+Exemplo: lei ordinária recepcionada com o status de lei complementar (O CTN é, originariamente, uma lei 
+ordinária. Entretanto, ele foi recepcionado como lei complementar na CF/69). 
+ 
+Exceção à regra: ocorre nos casos de alteração de competência.  
+Exemplo: imagine que um determinado assunto “X” seja de competência dos estados-membros. A nova 
+constituição confere a competência à União. Neste caso, há uma incompatibilidade formal superveniente.  
+✔ No exemplo dado, a União não pode recepcionar as leis estaduais, pois seria impossível recepcionar 
+26 leis estaduais e uma lei distrital e compatibilizá-las. Entretanto, o oposto seria possível, ou seja, os 
+estados poderiam recepcionar normas que, outrora, eram da União.  
+O mesmo raciocínio se aplica no caso de a competência ser municipal e, posteriormente, passar a ser 
+estadual, já que seria impossível um estado-membro recepcionar a lei de todos os municípios. 
+ 
+Pode haver a recepção de normas constitucionais? (DPF 2013 - CESPE). 
+● Atenção: A nova constituição somente pode recepcionar normas de uma constituição anterior se 
+houver disposição expressa para isso. Do contrário, a constituição anterior fica totalmente revogada 
+(revogação por normação geral). 
+
+ 
+ 
+22 
+www.g7juridico.com.br 
+ 
+Exemplo: Na Constituição de 1988, houve a recepção material de normas da Constituição de 1967/1969. 
+ADCT, art. 34: “O sistema tributário nacional entrará em vigor a partir do primeiro dia do quinto mês seguinte 
+ao da promulgação da Constituição, mantido, até então, o da Constituição de 1967, com a redação dada pela 
+Emenda nº 1, de 1969, e pelas posteriores.” 
+ 
+Nos termos do art. 34, o sistema tributário nacional da constituição anterior foi recepcionado até o primeiro 
+dia do quinto mês seguinte, quando entrou em vigor o novo sistema tributário estabelecido pela Constituição 
+de 1988.  
+ 
+Bloco 5 
+ 
+3.3. Constitucionalidade superveniente  
+ 
+Definição: Ocorre quando uma norma originariamente inconstitucional é constitucionalizada em razão do 
+surgimento de uma nova constituição ou emenda.  
+ 
+✔ Na constitucionalidade superveniente, a norma é originariamente inconstitucional, ou seja, ela foi 
+elaborada de forma incompatível com a constituição da época. Posteriormente, com o advento de 
+uma nova constituição ou emenda, a norma passa a ser constitucional. 
+✔ Na constitucionalidade superveniente, há uma mudança de parâmetro, a qual implica a 
+constitucionalização da norma originariamente inconstitucional.  
+ 
+Questão: Essa teoria é aceita no Brasil?  
+Para responder a essa pergunta, é necessário saber qual é a teoria adotada pelo Brasil em relação à lei 
+inconstitucional: ato anulável ou ato nulo (doutrina americana)? 
+Se a lei inconstitucional é considerada ato nulo ou inexistente, ela não pode ser constitucionalizada, pois 
+possui vício de origem, que é insanável.  Entretanto, se se tratar de ato anulável, não havendo declaração de 
+inconstitucionalidade antes da mudança de parâmetro, pode haver a constitucionalidade superveniente. 
+ 
+Atenção: O Supremo Tribunal Federal adota a teoria de que o ato inconstitucional tem a natureza de um ato 
+nulo (vício de origem, o qual é insanável). Logo, a constitucionalidade superveniente não pode ser admitida.  
+
+ 
+ 
+23 
+www.g7juridico.com.br 
+ 
+STF – ADI 2.158 e ADI 2.189: “Em nosso ordenamento jurídico, não se admite a figura da constitucionalidade 
+superveniente. [...] Lei estadual 12.398/1998, que criou a contribuição dos inativos no Estado do Paraná, por 
+ser inconstitucional ao tempo de sua edição, não poderia ser convalidada pela EC 41/2003”. 
+ 
+✔ Se o STF tivesse adotado a teoria da constitucionalidade superveniente, poderia ter decidido no 
+sentido de que a lei era incompatível com a constituição na época em que ela foi criada, mas, com o 
+advento da EC n. 41/03, ela se tornou compatível. Assim, o STF não permitiria a aplicação da lei até o 
+ano de 2003, mas permitiria sua aplicação após a EC n. 41.  
+✔ Em suma: não se admite no direito brasileiro a constitucionalidade superveniente. 
+ 
+3.4. Efeito repristinatório tácito  
+Atenção: o efeito repristinatório tácito não se confunde com a repristinação tácita, senão vejamos: 
+ 
+Definição (Efeito repristinatório tácito): Consiste na restauração automática da vigência de uma norma 
+aparentemente revogada.  
+ 
+Repristinação tácita: Consiste na restauração automática da vigência de uma norma efetivamente revogada.  
+ 
+Exemplo:  
+• Leis “A”, “B” e “C”.  
+A lei “A” é revogada pela lei “B”.  Posteriormente, a lei “C” revoga a lei “B”. O fato de a lei revogadora (“B”) 
+ter sido revogada não faz com que a lei “A” restaure automaticamente a sua eficácia.  
+Neste caso, salvo se a lei “C” indicar expressamente, a lei “A” não restaura a sua vigência por ter a lei “B” sido 
+revogada.  
+ 
+A LINDB admite apenas a repristinação expressa. O art. 2º, § 3º da LINDB veda repristinação tácita.  
+ 
+LINDB, art. 2º, § 3º: “Salvo disposição em contrário, a lei revogada não se restaura por ter a lei revogadora 
+perdido a vigência”.  
+ 
+
+ 
+ 
+24 
+www.g7juridico.com.br 
+Em suma: a repristinação, no direito infraconstitucional brasileiro, somente é admitida se houver previsão 
+expressa (repristinação expressa). 
+✔ A LINDB não admite a repristinação tácita. 
+ 
+Questão: Admite-se a repristinação tácita no Direito Constitucional?  
+Também não. No Direito Constitucional, também não se admite a repristinação tácita, mas apenas se admite 
+a expressa. No entanto, o fundamento é distinto (não é a LINDB).  
+ 
+Observação:  
+ 
+⮚ Fundamentos constitucionais:  
+• Princípio da segurança jurídica.  
+• Princípio da estabilidade das relações sociais.  
+ 
+Admitir que uma constituição revogada volte a ter vigência de forma automática causaria a insegurança e a 
+instabilidade nas relações sociais. Por isso, assim como no direito infraconstitucional, no Direito Constitucional 
+também não se admite repristinação tácita. O que muda é apenas o fundamento.  
+ 
+Todavia, o professor explica que o efeito repristinatório tácito é admitido em algumas hipóteses e, como visto 
+anteriormente, ele não se confunde com a repristinação tácita. 
+ 
+Exemplos de efeito repristinatório tácito admitidos no direito brasileiro:  
+I) Decisão de mérito proferida no controle abstrato com efeito “ex tunc”.  
+Exemplo: a lei “A” é revogada pela lei “B”. Posteriormente, o STF, no controle abstrato (ADI) profere decisão 
+de mérito declarando a lei “B” inconstitucional. Sendo a lei “B” um ato nulo, ela possui vício de origem e a 
+decisão de mérito terá um efeito “ex tunc” (retroativo).  
+Assim, se a lei “B” é inconstitucional desde a sua origem, significa que ela não poderia ter revogado a lei “A” – 
+a revogação foi apenas aparente. Em suma, com a declaração de inconstitucionalidade da lei “B”, a lei “A” - 
+que, aparentemente, havia sido revogada -, volta a produzir efeitos automaticamente.  
+ 
+II)Concessão de liminar em ADI (Lei n. 9.868/99, art. 11, § 2º)  
+
+ 
+ 
+25 
+www.g7juridico.com.br 
+Exemplo: imagine que a lei “A” é revogada pela lei “B”. Diante disso, em vez de o STF dar uma decisão de 
+mérito, ele simplesmente concede a medida cautelar suspendendo a aplicação da lei “B” até o julgamento 
+definitivo.  
+Neste caso, para evitar vácuo legislativo, a Lei n. 9.868/99 prevê que, havendo decisão do STF que suspende 
+a lei “B” e não verse sobre a lei “A”, esta lei restaura a sua eficácia. Isso somente não ocorrerá se, na medida 
+liminar, o STF, expressamente, disser que a lei “A” também não volta a produzir efeitos.  
+ 
+Lei n. 9.868/99, art. 11, § 2º: “A concessão da medida cautelar torna aplicável a legislação anterior acaso 
+existente, salvo expressa manifestação em sentido contrário”.  
+ 
+3.5. Mutação constitucional (TJ/MG 2012; TJ/DFT 2014 e 2015; TJ/SP 2017) 
+ 
+Definição: São processos informais de alteração do conteúdo da constituição sem modificação em seu texto. 
+ 
+A tese da mutação constitucional foi introduzida por Laband e, posteriormente, tratada de forma mais ampla 
+e técnica por Jellinek.  
+ 
+Há dois tipos de processos para modificação da constituição: processos formais (estudados em Poder 
+Constituinte) e informais (a ser estudada agora). 
+ 
+Mutação x reforma: ambas são procedimento de alteração da Constituição. 
+Reforma – Trata-se de processo formal de alteração da Constituição. A reforma possui limitações 
+circunstanciais, materiais e formais. 
+Mutação constitucional: Processo informal de alteração da Constituição. 
+ 
+Mecanismos: 
+● Interpretação – É um mecanismo mais comum em casos de países com constituição escrita e prolixa, 
+como é o caso do Brasil. 
+● Costumes - Em países que adotam constituições muito concisas ou constituições consuetudinárias, a 
+mutação constitucional tende a ocorrer com maior frequência de acordo com a mudança dos 
+costumes constitucionais. Sendo assim, é possível que haja uma mudança do costume constitucional 
+sem que o texto da constituição seja alterado.  
+
+ 
+ 
+26 
+www.g7juridico.com.br 
+STF – HC 90.450: “A questão dos processos informais de mutação constitucional e o papel do Poder Judiciário: 
+a interpretação judicial como instrumento juridicamente idôneo de mudança informal da Constituição. A 
+legitimidade da adequação, mediante interpretação do Poder Judiciário, da própria Constituição da República, 
+se e quando imperioso compatibilizá-la, mediante exegese atualizadora, com as novas exigências, 
+necessidades e transformações resultantes dos processos sociais, econômicos e políticos que caracterizam, 
+em seus múltiplos e complexos aspectos, a sociedade contemporânea.” (DPE/AC 2017) 
+ 
+Pressupostos de legitimidade 
+Não é qualquer mutação constitucional que é considerada legítima. Por isso, existem dois pressupostos 
+fundamentais para a legitimação de uma mutação constitucional (Canotilho): 
+  
+• Programa normativo: Como a mutação é resultado da interpretação, a interpretação somente será legítima 
+se o texto da constituição a permitir. 
+ 
+• Observância dos princípios estruturais da constituição – Os princípios estruturais devem servir como diretriz 
+para análise da legitimidade da mutação constitucional. 
+Exemplo de princípio estruturante: princípio da separação de Poderes. 
+ 
+Exemplo: STF – HC 82.959: “Nova inteligência do princípio da individualização da pena (CF, art. 5º, XLVI), em 
+evolução jurisprudencial, assentada a inconstitucionalidade do artigo 2º, § 1º, da Lei 8.072/90.” 
+ 
+Até o julgamento do HC acima, o STF adotava o entendimento de que o artigo 2º, § 1º, da Lei 8.072/90 era 
+compatível com a CF/1988. Todavia, ao decidir o HC 82.959, o STF conferiu ao art. 5º, inc. XLVI da CF uma nova 
+interpretação. Ao conferi-la, o Tribunal passou a entender que o art. 2º, § 1º da Lei n. 8.072/90 - que vedava 
+a progressão de regime em abstrato no caso de crimes hediondos – seria incompatível com a CF/1988 e, 
+portanto, declarou a inconstitucionalidade do dispositivo.  

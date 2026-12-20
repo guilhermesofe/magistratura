@@ -1,0 +1,670 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+CLEBER MASSON 
+DIREITO PENAL 
+AULA 16 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário 
+Erro de tipo 
+Distinção entre erro e ignorância. Erro de tipo essencial 
+Erro de tipo escusável e erro de tipo inescusável 
+Erro de tipo espontâneo e erro de tipo provocado 
+Erro de tipo acidental 
+a) 
+Erro sobre a pessoa 
+b) 
+Erro sobre a coisa 
+c) 
+Erro sobre a qualificadora 
+d) 
+Erro sobre o nexo causal – “aberratio causae” 
+e) 
+Erro na execução – “aberratio ictus” 
+Resultado diverso do pretendido – “aberratio delicti” 
+Erro de tipo e crime putativo por erro de tipo 
+Erro de proibição 
+Erro de proibição inevitável e erro de proibição evitável 
+Erro de proibição direto, indireto e mandamental 
+Erro de proibição e crime putativo por erro de proibição 
+Descriminantes putativas 
+ 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+Bloco 1 
+Tema: Erro no Direito Penal 
+ 
+1. Erro de tipo 
+ 
+1.1. Nomenclatura  
+ 
+Antigamente, erro de tipo era chamado de erro de fato. 
+ 
+O nome “erro de tipo” não tem previsão legal. Trata-se de terminologia criada pela doutrina e acolhida pela 
+jurisprudência. 
+ 
+O Código Penal fala em “erro sobre elementos do tipo”: 
+ 
+Art. 20, caput, do Código Penal: “O erro sobre elemento constitutivo do tipo legal de crime exclui o dolo, mas 
+permite a punição por crime culposo, se previsto em lei.”  
+ 
+✓ O erro sobre elemento constitutivo é o erro do tipo essencial. 
+✓ O tipo legal de crime é o tipo incriminador. 
+ 
+1.2. Conceito. Distinção entre erro e ignorância. Erro de tipo essencial  
+ 
+O erro, no Direito Penal, é palavra utilizada em sentido amplo, abrangendo tanto o erro propriamente dito 
+como a ignorância. 
+ 
+• 
+Erro propriamente dito é a falsa percepção do agente sobre algo. Exemplo: o agente confunde um 
+cavalo com uma zebra. 
+• 
+Ignorância é o total desconhecimento do agente sobre algo. Exemplo: o agente não faz ideia do que 
+seja uma zebra. 
+ 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+Erro de tipo, portanto, é a falsa percepção ou o completo desconhecimento do agente sobre um ou mais 
+elementos constitutivos do tipo legal de crime. 
+ 
+Elementos constitutivos do crime são aqueles que compõem a modalidade básica do crime. Exemplo: no furto, 
+o núcleo é “subtrair”. As elementares são “para si ou para outrem, coisa alheia móvel”. 
+ 
+1.3. Erro de tipo escusável e erro de tipo inescusável. Efeitos 
+ 
+✓ Erro de tipo escusável: escusável é sinônimo de desculpável. Escusável é também chamado de 
+“invencível” ou “inevitável”. 
+✓ Erro de tipo inescusável: inescusável é também chamado de “vencível” ou “evitável”. 
+ 
+O critério distintivo de ambos é a figura do homem médio (homo medius) – figura hipotética representativa 
+da normalidade das pessoas. Trata-se de ser humano de inteligência e prudência medianas. 
+ 
+Obs.: O homem médio é utilizado como critério de distinção, porque o erro de tipo é um instituto relacionado 
+ao fato típico (ou seja, é algo objetivo). Assim sendo, deve-se utilizar um parâmetro objetivo de diferenciação. 
+ 
+Procedimento: no caso concreto, para verificar se o erro de tipo era escusável ou inescusável, é necessário 
+retirar o agente da situação e colocar, em seu lugar, um homem médio. 
+✓ No erro de tipo escusável, o agente errou no caso concreto, mas um homem médio (no lugar dele) 
+também erraria.  Neste caso, não há culpa do agente. 
+✓ No erro de tipo inescusável, o agente errou no caso concreto, mas um homem médio (no lugar dele) 
+não erraria. Nesta situação, o agente foi imprudente, negligente ou imperito.  
+ 
+Em suma: 
+No erro de tipo escusável, o agente errou no caso concreto, mas um homem médio (no lugar dele) também 
+erraria. Neste caso, não há culpa do agente. 
+No erro de tipo inescusável, o agente errou no caso concreto, mas um homem médio (no lugar dele) não 
+erraria. Trata-se de erro que emana de culpa do agente (imprudência, negligência ou imperícia). 
+ 
+Efeitos do erro de tipo essencial: o erro de tipo essencial sempre exclui o dolo, ainda que ele seja inescusável. 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+✓ Zaffaroni afirma que o erro de tipo é a “cara negativa do dolo”. 
+✓ Se há erro de tipo, não há dolo. Se há dolo, não há erro de tipo. 
+ 
+Atenção:  
+✓ O erro de tipo escusável exclui o dolo e a culpa.  
+✓ O erro de tipo inescusável exclui o dolo, mas permite a punição por crime culposo, se previsto em lei. 
+ 
+Questão 1: É possível que o erro de tipo seja inescusável e, ainda assim, o agente não responda pelo crime?  
+Sim. Isso ocorre quando o crime não admite a modalidade culposa.  
+Exemplo: furto (não possui modalidade culposa). 
+ 
+Questão 2: É possível que o erro de tipo seja escusável e o agente responda por algum crime?  
+Sim. Isso ocorre quando, mesmo com o erro de tipo escusável, ocorra a desclassificação do fato para outro 
+crime.  
+Exemplo: “A” estaciona o carro na rua. Ao voltar para o automóvel, “A” vê “B” anotando a placa do veículo. 
+“A” fica bravo e começa a xingar “B”, que não está de uniforme. Nesse caso, não houve desacato (erro de tipo 
+escusável), mas há a desclassificação para o crime de injúria. 
+ 
+Bloco 2 
+ 
+1.4. Erro de tipo espontâneo e erro de tipo provocado 
+ 
+• 
+Erro de tipo espontâneo é aquele em que o agente erra sozinho, isto é, sem a interferência de outra 
+pessoa.  
+ 
+• 
+Erro de tipo provocado é aquele determinado por terceiro. Este erro é ocasionado pela intervenção 
+de outra pessoa. 
+Exemplo: imagine que várias pessoas estão em um bar. “A” decide ir embora e, ao sair, “B” o chama 
+e joga para ele um celular dizendo que “A” o estava esquecendo. “A” agradece, pega o celular e vai 
+embora. Entretanto, o celular é de “C”. “B”, nesse momento, fala para “C” que “A” furtou o seu celular. 
+Neste exemplo, “A” não responde pelo crime. 
+ 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+O erro de tipo provocado está previsto no art. 20, CP: 
+ 
+CP, art. 20, § 2º: “Responde pelo crime o terceiro que determina o erro.” 
+ 
+Atenção: No erro de tipo provocado, não há concurso de pessoas entre quem errou e o terceiro que 
+determinou o erro, pois falta o vínculo subjetivo. Apenas a pessoa que provocou o erro responde pelo crime. 
+Se, entretanto, o sujeito percebe o erro e se aproveita da situação, ambos respondem pelo crime em concurso 
+de pessoas. 
+ 
+1.5. Erro de tipo acidental 
+ 
+Erro de tipo acidental se contrapõe ao erro de tipo essencial. 
+✓ Erro de tipo essencial é aquele que recai sobre os elementos constitutivos do tipo, ou seja, sobre os 
+dados que formam a modalidade básica do crime. 
+✓ Erro de tipo acidental é aquele que recai sobre dados irrelevantes do crime ou sobre circunstâncias 
+do crime. 
+O erro de tipo acidental não exclui o dolo e a culpa. Portanto, o agente responderá pelo crime 
+praticado. 
+ 
+O erro de tipo acidental pode ser de 6 espécies: 
+a) Erro sobre a pessoa  
+b) Erro sobre a coisa 
+c) Erro sobre a qualificadora 
+d) Erro sobre o nexo causal – “aberratio causae” 
+e) Erro na execução – “aberratio ictus.”                                         São chamadas pela doutrina de crimes aberrantes. 
+f) Resultado diverso do pretendido – “aberratio delicti” 
+ 
+1.5.1. Erro sobre a pessoa (error in persona) 
+No erro sobre a pessoa, o agente quer praticar o crime contra uma pessoa, mas, por erro, acaba praticando o 
+crime contra uma pessoa diversa (há confusão por parte do agente). 
+ 
+Fórmula: vítima virtual x vítima real e confusão. 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+• 
+Vítima virtual é a pessoa que o agente queria atingir. 
+• 
+Vítima real é a pessoa efetivamente atingida. 
+ 
+Exemplo: o filho brigou com o pai há 20 anos e eles nunca mais se viram. O filho vai até a casa do pai para 
+matá-lo e, a uma certa distância, ele atira. Depois que ele mata a vítima, percebe que, na verdade, matou o 
+tio (irmão gêmeo do pai). 
+✓ Neste caso, o pai é a vítima virtual e o tio é a vítima real. 
+✓ No erro sobre a pessoa, a vítima virtual não corre nenhum perigo.  
+ 
+O erro sobre a pessoa é erro de tipo acidental porque ele é irrelevante no plano da tipicidade. Isso porque, no 
+exemplo dado anteriormente, o filho matou alguém e o dispositivo legal do art. 121 do CP afirma que “matar 
+alguém” configura o crime de homicídio. Assim, não importa se o filho matou o tio em vez do pai, pois o 
+importante é que ele matou uma pessoa. 
+ 
+O erro sobre a pessoa é erro de tipo acidental e, como tal, não isenta de pena e não exclui o crime.  
+ 
+O erro sobre a pessoa é irrelevante no plano da tipicidade. Entretanto, esse erro de tipo produz efeitos 
+relevantes no tocante à aplicação da pena.  
+ 
+CP, art. 20, § 3º: “O erro quanto à pessoa contra a qual o crime é praticado não isenta de pena. Não se 
+consideram, neste caso, as condições ou qualidades da vítima, senão as da pessoa contra quem o agente 
+queria praticar o crime.”  (vítima virtual). 
+ 
+No exemplo dado, o agente queria matar o pai, mas matou o tio. Nesse caso, há a agravante genérica de crime 
+praticado contra ascendente. Quando o juiz for aplicar a pena, ele vai fazer incidir essa agravante genérica 
+(como se ele tivesse matado o pai).  
+ 
+1.5.2. Erro sobre o objeto (ou coisa) 
+O erro sobre o objeto é também chamado de erro sobre a coisa. 
+ 
+Neste caso, o agente confunde o objeto/a coisa. O agente acredita que pratica o crime contra uma 
+determinada coisa, mas, por erro, acaba praticando o crime contra objeto diverso. 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+✓ Objeto é o objeto material, ou seja, é a pessoa ou a coisa contra a qual o crime é praticado.  
+ 
+Exemplo: “A” é funcionário de shopping e vê, na vitrine, um relógio de R$ 120.000,00. Em determinada noite, 
+ele pega o relógio do mostruário. Entretanto, na verdade, ele pegou uma réplica de R$ 1.000,00.  
+✓ Esse erro de tipo também é acidental (é irrelevante no plano da tipicidade) porque não exclui o crime, 
+já que houve a subtração de coisa alheia móvel. 
+✓ Neste exemplo, o CP também adota a teoria da equivalência do bem jurídico. 
+ 
+Relação com o princípio da insignificância: nesse erro sobre a coisa, ao menos em tese, é possível fazer uma 
+relação com o princípio da insignificância. 
+Imagine que a réplica fosse avaliada em R$ 100,00 e que estivessem presentes todos os requisitos do princípio 
+da insignificância. Neste caso, em tese, caberia o princípio da insignificância. 
+ 
+1.5.3. Erro sobre a qualificadora 
+ 
+Circunstâncias do crime são os dados que se agregam ao tipo legal para aumentar ou diminuir a pena.  
+✓ A qualificadora é uma circunstância do crime utilizada para aumentar a pena. Por esse motivo, neste 
+tópico, há erro de tipo acidental. 
+ 
+No erro sobre a qualificadora, o agente desconhece a presença de uma qualificadora no delito que ele pratica.  
+Exemplo: Imagine uma pessoa que é profissional do salto com vara e esta decide, com a vara, pular um muro 
+de 2,0 metros para subtrair objetos de uma casa. No caso concreto, o agente desconhece a qualificadora da 
+escalada no crime de furto, pois, para ele, um muro de 2,0 metros não constitui uma dificuldade. Trata-se de 
+um exemplo de erro sobre a qualificadora. 
+✓ Esse erro de tipo é acidental, pois ele exclui a qualificadora, mas o agente responde pelo crime em sua 
+modalidade básica.  
+ 
+1.5.4. Erro sobre o nexo causal (aberratio causae) 
+ 
+O erro sobre o nexo causal é o erro do agente sobre a relação de causalidade do delito. O agente acredita que 
+produziu o resultado por uma determinada causa, mas ele acaba produzindo o resultado por causa diversa. 
+ 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+Exemplo: “A” quer matar “B” afogado. “A” empurra “B” da ponte e este morre, mas a causa da morte não é 
+afogamento, mas um traumatismo cranioencefálico, pois a vítima bateu a cabeça na pedra durante a queda. 
+✓ O erro sobre o nexo causal é totalmente irrelevante. 
+ 
+1.5.5. Erro na execução (aberratio ictus) 
+ 
+Fórmula: relação pessoa x pessoa. 
+No erro na execução, o crime não se altera. O agente queria atingir uma determinada pessoa, mas, por falha 
+na pontaria, atinge pessoa diversa.  
+ 
+Conceito: Erro na execução (aberratio ictus) é a espécie de erro de tipo acidental, prevista no art. 73 do CP, 
+que se verifica quando, por acidente ou erro no uso dos meios de execução, o agente, ao invés de atingir a 
+pessoa que pretendia ofender, atinge pessoa diversa. 
+ 
+Código Penal, art. 73: “Quando, por acidente ou erro no uso dos meios de execução, o agente, ao invés de 
+atingir a pessoa que pretendia ofender, atinge pessoa diversa, responde como se tivesse praticado o crime 
+contra aquela, atendendo-se ao disposto no § 3º do art. 20 deste Código. No caso de ser também atingida a 
+pessoa que o agente pretendia ofender, aplica-se a regra do art. 70 deste Código.” 
+ 
+✓ Também há vítima real e vítima virtual. 
+✓ O que caracteriza o erro na execução é a má pontaria, é a falha na execução do crime. 
+✓ Exemplo: “A” quer matar “B” e, ao atirar, por má pontaria, ele atinge e mata terceira pessoa (“C”). 
+✓ O erro na execução se diferencia do erro quanto a pessoa porque, nesse caso, não há confusão entre 
+a vítima real e a vítima virtual, há apenas má pontaria. 
+ 
+Bloco 3 
+Espécies de erro na execução: 
+• 
+Erro na execução com resultado único ou com unidade simples - o agente atinge somente uma pessoa 
+diversa da desejada (teoria da equivalência dos bens jurídicos). 
+Exemplo: “A” atirou para matar “B” (seu pai). Entretanto, por má pontaria, ele acerta e mata “C”. 
+Neste caso, aplica-se a mesma regra (efeito) do erro sobre a pessoa. 
+No erro na execução, também há uma vítima virtual e uma vítima real. 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+o Vítima virtual: é a pessoa que o agente queria atingir. 
+o Vítima real: é a pessoa efetivamente atingida. 
+ 
+Diferença entre o erro na execução e o erro sobre a pessoa: os dois institutos são espécies de erro de tipo 
+acidental. Além disso, em ambos há uma vítima virtual e uma vítima real.  
+o Uma diferença recai no fato de que, no erro sobre a pessoa, há uma confusão (exemplo: o agente 
+confunde a pessoa que queria matar com pessoa diversa). No erro sobre a pessoa, a vítima virtual não 
+sofreu nenhum perigo. 
+o No erro na execução, não há confusão, mas há falha na execução do crime. No erro na execução, a 
+vítima virtual corre perigo. 
+ 
+Quando o juiz for aplicar a pena (no caso do exemplo dado), ele considerará que o agente matou o 
+pai, ou seja, para fins de aplicação da pena, é como se o agente tivesse matado o pai. No exemplo 
+dado, vai incidir a agravante genérica de crime praticado contra ascendente. 
+ 
+• 
+Erro na execução com resultado duplo ou unidade complexa – o agente atinge a pessoa desejada e, 
+também, pessoa diversa.  
+Exemplo: “A” atira para matar o pai e o mata (dolosamente). Entretanto, ele também mata 
+culposamente um terceiro que caminhava próximo ao seu pai. 
+Nesse caso, o agente responde pelos dois crimes em concurso formal.  
+Observação: só existe erro na execução com resultado duplo ou unidade complexa quando o segundo 
+crime é culposo. Se houver dolo (direto ou eventual) quanto ao segundo crime, não há erro na 
+execução com resultado duplo. 
+ 
+Código Penal, art. 73: “Quando, por acidente ou erro no uso dos meios de execução, o agente, ao invés de 
+atingir a pessoa que pretendia ofender, atinge pessoa diversa, responde como se tivesse praticado o crime 
+contra aquela, atendendo-se ao disposto no § 3º do art. 20 deste Código. No caso de ser também atingida a 
+pessoa que o agente pretendia ofender, aplica-se a regra do art. 70 deste Código.” 
+ 
+1.5.6. Resultado diverso do pretendido (aberratio delicti ou aberratio criminis) 
+ 
+Fórmula: crime x crime. 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+Neste caso, o agente queria praticar um determinado crime, mas, por erro, acabou praticando crime diverso. 
+ 
+Código Penal, art. 74: “Fora dos casos do artigo anterior, quando, por acidente ou erro na execução do crime, 
+sobrevém resultado diverso do pretendido, o agente responde por culpa, se o fato é previsto como crime 
+culposo; se ocorre também o resultado pretendido, aplica-se a regra do art. 70 deste Código.”  
+ 
+Conceito: resultado diverso do pretendido é a modalidade de erro de tipo acidental, definida no art. 74 do CP, 
+que se verifica quando, por acidente ou por erro na execução do crime, sobrevém um resultado diverso do 
+pretendido, 
+ 
+Espécies: 
+• 
+Resultado diverso do pretendido com unidade simples ou resultado único: o agente pratica somente 
+um crime diverso do desejado.  
+Exemplo: o agente joga a pedra para acertar a vidraça. Neste caso, entretanto, ele erra a vidraça e 
+acerta o pedestre. O agente responde apenas por lesão corporal culposa. 
+Se, contudo, o agente jogasse a pedra para atingir o pedestre e acabasse acertando a vidraça, ele 
+responderia por tentativa de lesão corporal. Isso porque não existe, no Brasil, o crime de dano culposo. 
+ 
+• 
+Resultado diverso do pretendido com unidade complexa ou resultado duplo: o agente pratica o 
+crime desejado e, também, o crime diverso do desejado. Ele responde pelos dois crimes em concurso 
+formal.  
+Exemplo: “A”, para quebrar a vidraça, atira uma pedra e a quebra, mas atinge o pedestre. Nesse caso, 
+o agente responde por dano e lesão corporal culposa em concurso formal.  
+Observação: só existe resultado diverso do pretendido com unidade complexa ou resultado duplo 
+quando o segundo crime é culposo. Se houver dolo (direto ou eventual) quanto ao segundo crime, ele 
+responderá pelos dois crimes de forma autônoma. 
+ 
+1.6. Erro de tipo e crime putativo por erro de tipo 
+Erro de tipo e crime putativo por erro de tipo são institutos totalmente diversos entre si. 
+ 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+✓ No erro de tipo, o agente não sabe que pratica um fato definido como crime, quando, na verdade, ele 
+o faz. Exemplo: “A” pega o celular de “B” achando que era o seu. “A” não sabe que está praticando 
+um furto. 
+ 
+✓ Crime putativo é o crime imaginário ou crime erroneamente suposto. Trata-se de crime que só existe 
+na mente do agente. 
+O agente acredita que pratica um crime, mas não o faz, já que há a ausência de um ou mais elementos 
+do tipo. 
+Exemplo: “A” quer ser traficante e compra um saco de pó branco achando que é cocaína. Entretanto, 
+não é cocaína, mas sim pó de giz. 
+ 
+2. Erro de proibição 
+O erro de proibição é matéria afeta à culpabilidade (potencial consciência da ilicitude). 
+ 
+2.1. Nomenclatura  
+Não existe o nome “erro de proibição” no Código Penal.  
+✓ O CP utiliza o nome “erro sobre a ilicitude do fato”. 
+ 
+O erro sobre a ilicitude do fato é o chamado de erro de direito. 
+ 
+CP, art. 21, caput: “O desconhecimento da lei é inescusável. O erro sobre a ilicitude do fato, se inevitável, 
+isenta de pena; se evitável, poderá diminuí-la de um sexto a um terço.” 
+ 
+2.2. Desconhecimento da lei e erro de proibição (conceito) 
+O desconhecimento da lei é inescusável. A ninguém é dado o direito de descumprir a lei alegando o seu 
+desconhecimento. 
+✓ Isso está previsto no art. 21, caput, primeira parte do CP; e no art. 3º da LINDB. 
+ 
+Considerações: 
+1ª) O desconhecimento da lei é inescusável por uma questão de segurança jurídica. 
+ 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+2ª) O direito brasileiro parte de uma ficção jurídica ao criar uma presunção no sentido de que, uma vez 
+publicada, a lei é do conhecimento de todas as pessoas. 
+✓ Existe uma presunção de que todos conhecem todas as leis que estão em vigor no Brasil.  
+ 
+3ª) O desconhecimento da lei, mesmo sendo inescusável, produz dois efeitos no Direito Penal: 
+a) O desconhecimento da lei é atenuante genérica (art. 65, II, CP). 
+b) No tocante às contravenções penais, o desconhecimento da lei, quando escusável, autoriza o perdão 
+judicial. 
+ 
+Bloco 4 
+ 
+Atenção: No erro de proibição, o agente conhece a lei (até porque o seu desconhecimento é inescusável), mas 
+ele desconhece o caráter ilícito do fato.  
+Exemplo: imagine um homem rústico do campo que sobrevive com o que planta e cria na roça. Ele vai à cidade 
+apenas duas vezes no ano. Esse homem mata um tatu para comer. Ele não pode alegar desconhecimento da 
+lei, mas ele, no caso concreto, não sabia que o fato praticado por ele se enquadrava na lei de crimes 
+ambientais. 
+ 
+Conceito: erro de proibição é aquele que recai sobre a ilicitude do fato, ou seja, o agente não sabe que o fato 
+por ele praticado se enquadra no tipo penal. 
+ 
+2.3. Erro de proibição inevitável e erro de proibição evitável 
+ 
+✓ Inevitável é o erro de proibição invencível ou escusável.  
+✓ Evitável é o erro de proibição vencível ou inescusável. 
+ 
+Observação: no erro de tipo (escusável e inescusável), o parâmetro utilizado é o do homem médio. Isso ocorre 
+porque o erro de tipo é um instituto ligado ao fato típico (algo objetivo). 
+O erro de proibição, por sua vez, é instituto que diz respeito à potencial consciência da ilicitude. Trata-se de 
+instituto ligado à culpabilidade (perfil subjetivo do agente).  
+ 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+No erro de proibição inevitável, o agente errou e, levando em conta as suas peculiaridades (perfil subjetivo do 
+agente), por mais que ele se esforçasse no caso concreto, ainda assim o erro ocorreria.  
+✓ O erro de proibição inevitável isenta de pena, ou seja, exclui a culpabilidade. Trata-se de excludente 
+da culpabilidade, pois exclui a potencial consciência da ilicitude. 
+ 
+No erro de proibição evitável, o agente errou, mas, se ele tivesse se esforçado no caso concreto, o erro não 
+teria ocorrido. 
+✓ O erro de proibição evitável não isenta de pena – não exclui a culpabilidade. Entretanto, a pena será 
+diminuída de um sexto a um terço. 
+ 
+CP, art. 21, parágrafo único: “Considera-se evitável o erro se o agente atua ou se omite sem a consciência da 
+ilicitude do fato, quando lhe era possível, nas circunstâncias, ter ou atingir essa consciência.” 
+ 
+2.4. Erro de proibição direto, indireto e mandamental 
+• 
+Erro de proibição direto é o erro de proibição propriamente dito. É aquele em que o agente 
+desconhece a ilicitude do fato.  
+ 
+• 
+Erro de proibição indireto é sinônimo de descriminante putativa.  
+ 
+• 
+Erro de proibição mandamental é o erro que recai sobre o dever de agir – omissão penalmente 
+relevante (art. 13, §2º, CP1). Nesse caso, o agente tem o dever de agir para evitar o resultado, mas, no 
+caso concreto, equivocadamente, ele acredita estar liberado desse dever de agir. 
+ 
+1 CP, art. 13, § 2º: “A omissão é penalmente relevante quando o omitente devia e podia agir para evitar o 
+resultado. O  
+a) tenha por lei obrigação de cuidado, proteção ou vigilância; (Incluído pela Lei nº 7.209, de 11.7.1984) 
+b) de outra forma, assumiu a responsabilidade de impedir o resultado; (Incluído pela Lei nº 7.209, de 
+11.7.1984) 
+c) com seu comportamento anterior, criou o risco da ocorrência do resultado”. (Incluído pela Lei nº 7.209, de 
+11.7.1984) 
+ 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+Exemplo: em 2009, houve o surgimento da gripe suína no Brasil (H1N1). Nessa época, houve um jogo 
+de futebol e o Santos vendeu o mando de jogo para uma empresa que levou o jogo para Londrina. 
+Muitos torcedores usavam máscara e, de repente, começou uma briga entre as torcidas. Os policiais 
+foram separar a briga, mas um deles ficou parado e não agiu. Ao acabar o jogo, uma repórter foi 
+questionar a atitude do policial e ele alegou que não foi apartar a briga para não pegar a gripe suína, 
+pois era pai de família e não tinha máscara para se proteger. Trata-se de exemplo de erro de proibição 
+mandamental. 
+ 
+Os efeitos do erro de proibição direto, indireto e mandamental são os mesmos e estão previstos no art. 21 do 
+Código Penal: 
+• 
+Se o erro for inevitável, isenta de pena, ou seja, exclui a culpabilidade. Neste caso, falta a potencial 
+consciência da ilicitude. 
+• 
+Se o erro for evitável, não exclui a culpabilidade e não isenta o agente de pena. Entretanto, a pena 
+pode ser diminuída de 1/6 a 1/3. 
+ 
+2.5. Erro de proibição e crime putativo por erro de proibição (INSTITUTOS COMPLETAMENTE DIVERSOS) 
+No erro de proibição, o agente não sabe que está violando uma lei penal, pois ele desconhece o caráter ilícito 
+do fato.  
+ 
+No crime putativo por erro de proibição (“delito de alucinação” ou “delito de loucura”), o agente acredita que 
+pratica um crime, mas não o faz, pois o fato praticado por ele não é tipificado no Brasil como crime. 
+ 
+Exemplo: o pai mantém relações sexuais com a filha, que é maior e plenamente capaz. Há o consentimento 
+da filha. Nesse caso, não há crime. O pai acredita que pratica o crime de incesto, mas, na verdade, não há 
+crime. Trata-se de crime putativo por erro de proibição. 
+ 
+✓ A relação incestuosa não é crime no Brasil. 
+ 
+2.6. Erro de tipo que recai sobre a ilicitude do fato 
+ 
+O erro que recai sobre a ilicitude do fato é erro de proibição (regra).  
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+Observação: Existem algumas raras situações em que a ilicitude do fato integra o tipo penal, ou seja, alguns 
+tipos penais contêm, em sua estrutura, elementos inerentes à ilicitude do fato. Em outras palavras, alguns 
+tipos penais possuem a ilicitude do fato como elemento do tipo. Nessas situações, quando o agente erra sobre 
+a ilicitude do fato, esse erro será erro de tipo e não erro de proibição. 
+Exemplo: Divulgação de segredo 
+ 
+CP, art. 153: “Divulgar alguém, sem justa causa, conteúdo de documento particular ou de correspondência 
+confidencial, de que é destinatário ou detentor, e cuja divulgação possa produzir dano a outrem: 
+Pena - detenção, de um a seis meses, ou multa.” 
+ 
+No exemplo dado, a expressão “sem justa causa” traz elemento ligado à ilicitude do fato. Assim sendo, se a 
+pessoa divulga, sem justa causa, o conteúdo de documento particular ou de correspondência confidencial cuja 
+divulgação possa produzir dano a alguém, há crime. 
+ 
+Imagine que o agente acredite que há justa causa (mas ela não exista). O erro sobre a ilicitude do fato será 
+erro de tipo, pois a expressão “sem justa causa” é elemento do tipo. 
+ 
+✓ No exemplo dado, se a ilicitude do fato funciona como elemento do tipo, o erro sobre a ilicitude do 
+fato (nesses casos específicos) deve ser tratado como erro de tipo.  
+ 
+Bloco 5 
+ 
+2.7. Distinções entre erro de tipo e erro de proibição 
+ 
+Distinções: 
+Erro de tipo 
+Erro de proibição 
+Era chamado de “erro de fato” – O erro do 
+agente recai sobre a realidade fática que cerca.  
+Era chamado de “erro de direito”.  
+O erro de proibição recai sobre a realidade jurídica.  
+No erro de tipo, o agente não sabe o que faz. 
+No erro de proibição, o agente sabe o que faz, mas ele 
+não sabe que a conduta é contrária ao Direito Penal. 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+Exemplo: “A” leva o celular de “B” para casa, 
+achando que era o seu próprio celular. 
+Exemplo: homem rústico que mata o tatu para comer. Ele 
+não sabe que matar o tatu é crime ambiental. 
+Instituto ligado ao fato típico (conduta: 
+presença ou ausência de dolo e culpa). 
+Instituto ligado à culpabilidade (potencial consciência da 
+ilicitude). 
+ 
+3. Descriminantes putativas 
+ 
+3.1. Conceito  
+- Descriminante: é o que descrimina, ou seja, o que exclui o crime. As descriminantes são as excludentes da 
+ilicitude. 
+ 
+- Putativo: é aquilo que parece ser uma coisa, mas, na verdade, é outra.  
+ 
+Conceito: Descriminantes putativas são as causas de exclusão da ilicitude erroneamente imaginadas pelo 
+agente. 
+O agente imagina que, no caso concreto, está em estado de necessidade, legítima defesa, estrito cumprimento 
+do dever legal ou exercício regular de direito. 
+ 
+3.2. Natureza jurídica 
+Em relação à natureza jurídica das descriminantes putativas, há três posições: 
+ 
+1ª) Descriminantes putativas são excludentes da ilicitude. Essa posição faz uma interpretação literal do 
+instituto. Segundo o professor, é uma posição equivocada. 
+ 
+2ª) Descriminante putativa é erro de tipo. Essa posição se baseia apenas na interpretação topográfica do 
+dispositivo, pois o único dispositivo do CP que cita as descriminantes putativas é o art. 20, §1º. Segundo o 
+professor, essa posição também é equivocada. 
+ 
+3ª) A natureza jurídica da descriminante putativa depende da teoria da culpabilidade adotada. 
+ 
+Observação: O CP adota a teoria normativa pura.  Essa teoria se subdivide em: 
+• 
+Extremada, extrema ou estrita. 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+• 
+Limitada. 
+ 
+Nas duas subteorias, a estrutura da culpabilidade é a mesma. A culpabilidade é formada por imputabilidade, 
+potencial consciência da ilicitude e exigibilidade de conduta diversa. O que muda entre essas duas teorias é o 
+tratamento jurídico das descriminantes putativas.  
+ 
+• 
+Para quem adota a teoria normativa pura extremada, descriminante putativa sempre será erro de 
+proibição indireto.  
+• 
+Para quem adota a teoria normativa pura limitada, descriminante putativa ora será erro de proibição 
+indireto, ora será erro de tipo permissivo.  
+ 
+Teoria normativa pura limitada 
+Exemplo: legítima defesa putativa – nesse caso, o erro pode acontecer em três situações: 
+a) Existência: o erro recai sobre a existência da legítima defesa.  
+Exemplo: o marido chega em casa e encontra a esposa com um amante. Ele mata a esposa, pois acredita que, 
+ao ser traído, ele tem o direito de matar a mulher (“matar em legítima defesa da honra”) - nesse caso, o erro 
+sobre a existência da excludente é um erro de direito, sendo tratado como erro de proibição indireto. 
+ 
+b) Limites: o erro recai sobre os limites da legítima defesa.  
+Exemplo: “A” chega em casa, vê um adolescente furtando roupas no varal, o mata e acredita que tem o direito 
+de matá-lo em legítima defesa do patrimônio - nesse caso, há erro de proibição indireto, por se tratar de erro 
+de direito. 
+ 
+c) Pressupostos fáticos: o erro recai sobre os pressupostos fáticos da legítima defesa.  
+Exemplo: “A” e “B” brigaram há anos e “A” diz que, se encontrar “B” novamente, irá matá-lo. Anos depois, “B” 
+encontra “A” na rua e, para não morrer, atravessa a calçada. “A” atravessa a calçada também e “B” acredita 
+que será morto. Para não ser assassinado, “B” mata “A”. Após isso, descobrem que “A” não estava armado e, 
+na verdade, estava indo pedir desculpas para “B”. No exemplo, o agente imaginava uma agressão injusta e 
+iminente que, se existisse, justificaria a ação - nesse caso, o erro que recai sobre os pressupostos fáticos (erro 
+de fato) e se trata de erro de tipo permissivo. 
+ 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+CP, art. 20, § 1º: “É isento de pena quem, por erro plenamente justificado pelas circunstâncias, supõe situação 
+de fato que, se existisse, tornaria a ação legítima. Não há isenção de pena quando o erro deriva de culpa e o 
+fato é punível como crime culposo.” 
+ 
+Questão: O Brasil adota a teoria normativa pura extremada ou teoria normativa pura limitada?  
+Não há consenso sobre esse tema. A doutrina se divide e não há jurisprudência sobre o tema. 
+ 
+O item 19 da Exposição de Motivos da Parte Geral do Código Penal afirma ter adotado a teoria normativa pura 
+limitada. Entretanto, a exposição de motivos não tem força de lei e não é vinculante. 
+ 
+Item 19 da Exposição de Motivos da Parte Geral do Código Penal: “Repete o Projeto as normas do Código de 
+1940, pertinentes às denominadas "descriminantes putativas". Ajusta-se, assim, o Projeto à teoria limitada 
+pela culpabilidade, que distingue o erro incidente sobre os pressupostos fáticos de uma causa de justificação 
+do que incide sobre a norma permissiva. Tal como no Código vigente, admite-se nesta área a figura culposa 
+(artigo 17, § 1º).” 

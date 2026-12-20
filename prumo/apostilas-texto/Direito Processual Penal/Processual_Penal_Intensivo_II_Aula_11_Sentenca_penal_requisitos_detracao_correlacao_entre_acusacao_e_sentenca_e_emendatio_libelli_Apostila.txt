@@ -1,0 +1,1023 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+INTENSIVO II 
+RENATO BRASILEIRO 
+DIREITO PROCESSUAL PENAL 
+AULA 11 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+Sumário 
+SENTENÇA PENAL 
+1. Conceito de sentença. 
+1.1. Classificações diversas 
+1.2. Estrutura e requisitos da sentença.  
+1.2.1. Relatório. 
+1.2.1. Relatório. 
+1.3. Detração na sentença condenatória para fins de determinação do regime inicial de cumprimento da pena privativa de liberdade (Lei n. 12.736/12). 
+2. PRINCÍPIO DA CORRELAÇÃO ENTRE ACUSAÇÃO E SENTENÇA. 
+3. EMENDATIO LIBELLI. 
+MOMENTO DA EMENDATIO LIBELLI. 
+VÍCIOS DA IMPUTAÇÃO QUE EXIGEM CORREÇÃO DE PLANO (doutrina de Antônio Scarance Fernandes). 
+(DES) NECESSIDADE DE OITIVA DAS PARTES. 
+EMENDATIO LIBELLI NA 2ª INSTÂNCIA. 
+EMENDATIO LIBELLI NAS DIFERENTES ESPÉCIES DE AÇÃO PENAL 
+EMENDATIO LIBELLI E CABIMENTO DE TRANSAÇÃO PENAL E/OU SUSPENSÃO CONDICIONAL DO PROCESSO.  
+EMENDATIO LIBELLI E RECONHECIMENTO DA INCOMPETÊNCIA DO JUÍZO.  
+4. MUTATIO LIBELLI.  
+4.1. Distinção entre elementares e circunstâncias.  
+4.2. Fato Novo x Fato Diverso. 
+4.3. Necessidade de Aditamento. 
+4.4. Aditamento Provocado x Espontâneo. 
+4.5. Procedimento da “Mutatio Libelli”. 
+4.6. “Mutatio Libelli” nas Diferentes Espécies de Ação Penal. 
+4.7. “Mutatio Libelli” em 2ª Instância. 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+4. Quadro comparativo entre emendatio e mutatio libelli.  
+ 
+SENTENÇA PENAL 
+1. Conceito de sentença. 
+Conceito: para o Código de Processo Penal, sentença é tão somente a decisão que julga o mérito principal, ou 
+seja, a decisão judicial que condena ou absolve o acusado. A contrario sensu, as decisões que extinguem o 
+processo sem julgamento de mérito, segundo o CPP, são tratadas como decisões interlocutórias mistas. 
+ 
+1.1. Classificações diversas: 
+a) Decisões subjetivamente simples: são aquelas proferidas por apenas uma pessoa (juízo monocrático ou 
+singular); 
+ 
+b) Decisões subjetivamente plúrimas: são aquelas proferidas por órgão colegiado homogêneo, como câmaras, 
+turmas ou seções dos Tribunais; 
+ 
+Exemplo: Câmara Criminal do TJSP, Turma Criminal no STJ, Seção do STJ. 
+ 
+Obs.: é possível que existam decisões subjetivamente plúrimas em primeiro grau de jurisdição (exemplo: Varas 
+Criminais Colegiadas para julgamento de organizações criminosas, formadas por três magistrados - Lei 
+12.694/12). 
+ 
+c) Decisões subjetivamente complexas: são aquelas proferidas por órgão colegiado heterogêneo, a exemplo 
+do Tribunal do Júri; 
+ 
+d) Decisão suicida: é aquela cujo dispositivo contraria sua fundamentação, sendo, portanto, considerada nula; 
+ 
+e) Decisão vazia: é aquela passível de anulação por falta de fundamentação; 
+ 
+f) Decisão autofágica: é aquela em que há o reconhecimento da imputação, mas o juiz acaba por declarar 
+extinta a punibilidade, a exemplo do que ocorre com o perdão judicial - homicídio culposo - art. 121, §5°, do 
+CP. 
+ 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+(MPE - PROMOTOR DE JUSTIÇA SUBSTITUTO-GO/2016) A sentença autofágica ou de efeito autofágico, como 
+podemos observar em uma das Súmulas do STJ é: 
+(A) Aquela em que o juiz reconhece que o fato é típico e antijurídico, porém não culpável, ou seja, o crime 
+existe, mas não pode ser reprovado, não se aplicando pena ao réu. 
+(B) Aquela em que o juiz reconhece a tipicidade formal do delito, mas observa a existência de excludente(s) 
+de antijuridicidade, absolvendo o réu, não existindo o crime. 
+(C) Aquela em que o juiz reconhece o crime e a culpabilidade do réu, mas julga extinta a punibilidade concreta. 
+(D) Aquela em que o juiz reconhece a nulidade do processo sem julgamento do mérito, anulando os atos 
+processuais, determinando que se reinicie a instrução processual. 
+Gabarito: C 
+ 
+1.2. Estrutura e requisitos da sentença. 
+CPP 
+Art. 381.  A sentença conterá: 
+I - os nomes das partes ou, (quando não possível, as indicações necessárias para identificá-las); 
+II - a exposição sucinta da acusação e da defesa; 
+III - a indicação dos motivos de fato e de direito em que se fundar a decisão; 
+IV - a indicação dos artigos de lei aplicados; 
+V - o dispositivo; 
+VI - a data e a assinatura do juiz. 
+ 
+1.2.1. Relatório. 
+O relatório é um resumo da demanda - por ele  juiz demonstra ter conhecimento da integralidade dos autos. 
+ 
+- Eventual erro material quanto ao nome do acusado: existindo certeza da identidade física do acusado, é 
+possível que o erro seja corrigido a qualquer tempo. 
+ 
+CPP 
+Art. 259.  A impossibilidade de identificação do acusado com o seu verdadeiro nome ou outros qualificativos 
+não retardará a ação penal, quando certa a identidade física. A qualquer tempo, no curso do processo, do 
+julgamento ou da execução da sentença, se for descoberta a sua qualificação, far-se-á a retificação, por termo, 
+nos autos, sem prejuízo da validade dos atos precedentes. 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+- Ausência de relatório: 
+1ª corrente: nulidade absoluta; 
+2ª corrente: nulidade relativa porque o prejuízo deve ser demonstrado - a doutrina fundamenta esse 
+posicionamento no art. 81, §3°, da Lei 9.099/95, que dispensa o relatório. 
+ 
+CPP 
+Art. 564.  A nulidade ocorrerá nos seguintes casos:  
+(...) 
+IV - por omissão de formalidade que constitua elemento essencial do ato. 
+ 
+Juizados Especiais Criminais: 
+Lei n. 9.099/95 
+Art. 81. (...) 
+(...) 
+§3º A sentença, dispensado o relatório, mencionará os elementos de convicção do Juiz. 
+ 
+1.2.2. Fundamentação: 
+A fundamentação é uma garantia processual de segundo grau - por meio dela é possível analisar se outras 
+garantias foram observadas. 
+ 
+CF 
+Art. 93. (...) 
+(...) 
+IX - todos os julgamentos dos órgãos do Poder Judiciário serão públicos, e fundamentadas todas as decisões, 
+sob pena de nulidade, podendo a lei limitar a presença, em determinados atos, às próprias partes e a seus 
+advogados, ou somente a estes, em casos nos quais a preservação do direito à intimidade do interessado no 
+sigilo não prejudique o interesse público à informação;  
+ 
+- Rol exemplificativo de decisões não fundamentadas (CPP, art. 315, §2º, incluído pela Lei n. 13.964/19 – 
+Pacote Anticrime) - Tema analisado na aula de cautelares pessoas ao tratar da prisão preventiva. 
+ 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+CPP 
+(Antes da Lei n. 13.964/19) 
+Art. 315. A decisão que decretar, substituir ou denegar a prisão preventiva será sempre motivada.  
+ 
+CPP 
+(Depois da Lei n. 13.964/19) 
+Art. 315. A decisão que decretar, substituir ou denegar a prisão preventiva será sempre motivada e 
+fundamentada. 
+§1º Na motivação da decretação da prisão preventiva ou de qualquer outra cautelar, o juiz deverá indicar 
+concretamente a existência de fatos novos ou contemporâneos que justifiquem a aplicação da medida 
+adotada. 
+§2º Não se considerada fundamentada qualquer decisão judicial, seja ela interlocutória, sentença ou acórdão, 
+que: 
+I – limitar-se à indicação, à reprodução ou à paráfrase de ato normativo, sem explicar sua relação com a causa 
+ou com a questão decidida; 
+II – empregar conceitos jurídicos indeterminados, sem explicar o motivo concreto de sua incidência no caso; 
+III – invocar motivos que se prestariam a justificar qualquer outra decisão; 
+IV – não enfrentar todos os argumentos deduzidos no processo capazes de, em tese, infirmar a conclusão 
+adotada pelo julgador; 
+V – limitar-se a invocar precedente ou enunciado de súmula, sem identificar seus fundamentos determinantes 
+nem demonstrar que o caso sob julgamento se ajusta àqueles fundamentos; 
+VI – deixar de seguir enunciado de súmula, jurisprudência ou precedente invocado pela parte, sem demonstrar 
+a existência de distinção no caso em julgamento ou a superação do entendimento. 
+ 
+Obs. 1: o dispositivo em questão reproduz, grosso modo, os dizeres do art. 489, §1º, do CPC;  
+ 
+Novo CPC 
+Art. 489. (...) 
+§1º Não se considera fundamentada qualquer decisão judicial, seja ela interlocutória, sentença ou acórdão, 
+que: 
+I – se limitar à indicação, à reprodução ou à paráfrase de ato normativo, sem explicar sua relação com a causa 
+ou a questão decidida; 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+II – empregar conceitos jurídicos indeterminados, sem explicar o motivo concreto de sua incidência no caso; 
+III – invocar motivos que se prestariam a justificar qualquer outra decisão; 
+(...) 
+ 
+Obs. 2: tecnicamente, revelar-se-ia mais correta a inserção do dispositivo em comento entre os arts. 381 e 
+392 do CPP, inseridos que estão no Titulo XII do Livro I, que cuida da “sentença”, à semelhança, aliás, do que 
+foi feito no âmbito do Código de Processo Civil, onde este rol exemplificativo de decisões não fundamentadas 
+foi introduzido no Capítulo que cuida “da sentença e da coisa julgada”. Optou o legislador, todavia, por inserir 
+o novel dispositivo no art. 315, §2º, do CPP, é dizer, no capítulo que versa sobre a “Prisão preventiva”, muito 
+provavelmente diante da infinidade de habeas corpus que diariamente são impetrados nos Tribunais 
+Superiores contra decisões que decretam a referida prisão cautelar com termos singelos e genéricos (v.g., 
+“Decreto a prisão preventiva com base na garantia da ordem pública”). Sem embargo da opção feita pelo 
+legislador, ante a própria redação do §2º do art. 315 do CPP, sua aplicação é válida para toda e qualquer 
+decisão judicial proferida em sede processual penal, pouco importando se trata de decisão interlocutória, 
+sentença ou acórdão, ou se a decisão em questão versa sobre prisão preventiva ou medida cautelar diversa 
+da prisão, inclusive no âmbito dos Juizados Especiais Criminais; 
+ 
+Obs. 3: Nulidade em decorrência de decisão carente de fundamentação; 
+ 
+CPP 
+Art. 564. A nulidade ocorrerá nos seguintes casos: 
+(...) 
+V – em decorrência de decisão carente de fundamentação; (Incluído pela Lei n. 13.964/19) 
+ 
+O inc. V do art. 564 do CPP dialoga com o art. 315, §2°. 
+ 
+- Fundamentação per relationem (ou aliunde): ocorre quando o juiz se refere a decisão judicial anterior ou a 
+manifestação das partes. 
+STJ: “(...) É válida a utilização da técnica da fundamentação per relationem, em que o magistrado se utiliza de 
+trechos de decisão anterior ou de parecer ministerial como razão de decidir, desde que a matéria haja sido 
+abordada pelo órgão julgador, com a menção a argumentos próprios, como na espécie, uma vez que a 
+instância antecedente, além de fazer remissão a razões elencadas pelo Juízo natural da causa, indicou os 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+motivos pelos quais considerava necessária a manutenção da prisão preventiva do réu e a insuficiência de sua 
+substituição por medidas cautelares diversas. (...)”. (STJ, 6ª Turma, RHC 94.448/PA, Rel. Min. Rogerio Schietti 
+Cruz, j. 19/04/2018, DJe 02/05/2018). No mesmo sentido: STJ, 6ª Turma, HC 550.688/SP, Rel. Min. Antônio 
+Saldanha Palheiro, j. 10/03/2020, DJe 17/03/2020. 
+ 
+Súmula n. 674 do STJ: “A autoridade administrativa pode se utilizar de fundamentação per relationem nos 
+processos disciplinares”. (1ª Seção, aprovada em 13.11.2024, DJe 25.11.2024). 
+(MP-SP 2025) - Em relação à sentença, é correto afirmar: 
+(A) Nos crimes de ação pública, o juiz poderá proferir sentença condenatória, ainda que o Ministério Público 
+tenha opinado pela absolvição, bem como reconhecer majorantes, embora nenhuma tenha sido alegada. 
+(B) O Superior Tribunal de Justiça assentou que a norma legal que permite ao juiz condenar o réu, mesmo que 
+o Ministério Público peça a absolvição, foi tacitamente revogada pelo Pacote Anticrime, que consagrou a 
+estrutura acusatória do processo penal brasileiro. 
+(C) Embora admitida a fundamentação per relationem, é nula a decisão que se limita à remissão aos 
+fundamentos de terceiros, sendo necessário que o magistrado acrescente argumentos próprios, a fim de 
+demostrar que examinou o pleito e esclarecer as razões de seu convencimento. 
+(D) O juiz poderá deixar de seguir enunciado de súmula (salvo as vinculantes), jurisprudência ou precedente 
+invocado pela parte, independentemente de demonstração da existência de distinção no caso em julgamento 
+ou a superação do entendimento. 
+(E) Constatando, em apelação exclusiva da defesa, que o réu foi condenado por crime mais grave do que o 
+descrito na denúncia, sem aditamento, deve o tribunal anular a sentença e remeter os autos ao primeiro grau, 
+para que seja observado o procedimento da mutatio libelli.   
+Gabarito: C.  
+ 
+1.2.3. Dispositivo.  
+O dispositivo é a conclusão decisória da sentença - ela decorre da fundamentação. 
+ 
+O dispositivo é extraído dos artigos 381, IV e V, do CPP. 
+ 
+A ausência do dispositivo acarreta a inexistência do ato jurídico. 
+ 
+ 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+1.2.4. Autenticação.  
+A autenticação transmite a segurança de que o ato foi praticado pelo juiz. 
+  
+Ela é traduzida pela exigência de data e assinatura do juiz, bem como a rubrica em todas as páginas em caso 
+de sentença datilografada. 
+ 
+CPP, Art. 388.  A sentença poderá ser datilografada e neste caso o juiz a rubricará em todas as folhas. 
+ 
+A data da sentença é importante para fins de prescrição. 
+ 
+A audiência pode ser gravada e a sentença pode ser oral, não sendo necessária sua transcrição posteriormente 
+pelo magistrado - o princípio da oralidade é a regra. 
+ 
+Para a 3ª Seção do STJ, a ausência de degravação completa da sentença penal condenatória não prejudica o 
+contraditório ou a segurança do registro nos autos. A alteração realizada no CPP pela Lei n. 11.719/2008, ao 
+inserir os §§ 1º e 2º ao art. 405, permitiu o registro dos depoimentos do investigado, do indiciado, do ofendido 
+e das testemunhas apenas por meio audiovisual, sem necessidade de transcrição. Essa previsão legal do único 
+registro audiovisual da prova, no art. 405, § 2º, do Código de Processo Penal, deve também ser compreendida 
+como autorização para esse registro de toda a audiência - debates orais e sentença. Trata-se de medida de 
+segurança (no mais completo registro de voz e imagem da prova oral) e de celeridade no assentamento dos 
+atos da audiência. Exigir que se faça a degravação ou separada sentença escrita é negar valor ao registro da 
+voz e imagem do próprio juiz, é sobrelevar sua assinatura em folha impressa sobre o que ele diz e registra. 
+Não há sentido lógico, nem em segurança, e é desserviço à celeridade. (STJ, 3ª Seção, HC 462.253/SC, Rel. Min. 
+Nefi Cordeiro, j. 28/11/2018, DJe 04/02/2019).  
+ 
+- O fato de não constar o nome do magistrado no corpo de decisão proferida em processo eletrônico não a 
+torna nula por falta de autenticidade, tendo em vista que a própria assinatura digital já será suficiente para 
+considerá-la válida, nos exatos termos do art. 8º, parágrafo único, da Lei n. 11.419/2006, que dispõe sobre a 
+informatização do processo judicial. Nesse sentido: STJ, 6ª Turma, AgRg no RHC 177.305/SE, Rel. Min. 
+Sebastião Reis Júnior, j. 05.03.2025, DJEN 11.03.2025. 
+ 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+1.3. Detração na sentença condenatória para fins de determinação do regime inicial de cumprimento da 
+pena privativa de liberdade (Lei n. 12.736/12). 
+- Detração: desconto do tempo de prisão cautelar ou internação provisória do tempo de prisão penal ou 
+medida de segurança. 
+ 
+- Remissão: desconto do tempo de trabalho e/ou estudo da pena definitiva. 
+ 
+- Antes da Lei 12.738/12: detração era de competência exclusiva do juízo da execução; 
+- Depois da Lei 12.738/12: detração pode ser realizada pelo juiz do processo de conhecimento ou da execução. 
+ 
+Código Penal 
+Art. 42. Computam-se, na pena privativa de liberdade e na medida de segurança, o tempo de prisão provisória, 
+no Brasil ou no estrangeiro, (o de prisão administrativa) e o de internação em qualquer dos estabelecimentos 
+referidos no artigo anterior. 
+ 
+Lei de Execução Penal 
+Art. 66. Compete ao Juiz da Execução: 
+(...) 
+III – decidir sobre: 
+(...) 
+c) Detração e remição da pena; 
+ 
+CPP 
+Art. 387. O juiz, ao proferir sentença condenatória: 
+(...) 
+§2º O tempo de prisão provisória, de prisão administrativa ou de internação, no Brasil ou no estrangeiro, será 
+computado para fins de determinação do regime inicial de pena privativa de liberdade.  
+(PGR –PROCURADOR DA REPÚBLICA – 2015)  SOBRE PRISÕES NO PROCESSO PENAL: 
+I - Nos termos do § 2.° do art. 387 do Código de Processo Penal, o tempo de prisão provisória, de prisão 
+administrativa ou de internação, no Brasil e inclusive no estrangeiro, será necessariamente computado para 
+fins de determinação do regime inicial de pena privativa de liberdade. 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+II - Uma vez fixada a fiança pela autoridade competente e devidamente recolhida em beneficio do preso, não 
+e vedado ulteriormente haver imposição de reforço do valor da fiança. 
+III - Segundo preconizado pela legislação processual penal vigente, o eventual descumprimento das medidas 
+cautelares diversas da prisão e que foram impostas como condição para a concessão da liberdade ja deferida 
+constitui motivação idônea para justificar o pedido do Ministério Público para que seja indeferido o direito do 
+réu a recorrer em liberdade acaso proferida sentença condenatória. 
+IV - O Supremo Tribunal Federal tem sua jurisprudência no sentido de não ser nula a decisão do juiz de primeiro 
+grau que, incorporando per relationem as razões declinadas pelo Ministério Público em sua manifestação, 
+defere pedido de prisão preventiva de réu em processo penal. 
+Assinale a alternativa correta: 
+(a) Apenas as assertivas I e II estão corretas; 
+(b) Apenas as assertivas I, II e III estão corretas; 
+(c) Todas as assertivas estão corretas; 
+(d) Nenhuma das alternativas anteriores está correta. 
+Gabarito: C 
+ 
+1.4. Pedido absolutório formulado pela acusação e (im) possibilidade de condenação.  
+- Pedido absolutório realizado em ação penal exclusivamente privada/personalíssima: há perempção se o 
+querelante deixa de formular o pedido de condenação em sede de alegações finais - art. 60, III. 
+ 
+Dessa forma, o art. 385 possui aplicação restrita aos crimes de ação penal pública ou privada subsidiária da 
+pública - o juiz pode condenar o acusado ainda que o MP entenda por sua absolvição. 
+ 
+CPP 
+Art. 385. Nos crimes de ação pública, o Juiz poderá proferir sentença condenatória, ainda que o Ministério 
+Público tenha opinado pela absolvição, bem como reconhecer agravantes, embora nenhuma tenha sido 
+alegada.  
+ 
+1ª corrente: entende que o art. 385 viola o sistema acusatório; 
+2ª corrente: não há violação ao sistema acusatório porque o juiz não fica vinculado ao membro do MP - 
+entendimento dos tribunais (com o oferecimento da denúncia há a ruptura da inércia e o juiz é livre para 
+decidir). 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+TRF 6ª Região (FGV – 2025) – O Ministério Público Federal ofereceu denúncia em face de Ayrton, servidor 
+público, imputando-lhe o crime de desvio de bens móveis públicos, e requereu a condenação pela reparação 
+dos danos morais coletivos causados, sem especificar valor. No curso do processo, a que o réu respondeu 
+preso preventivamente, não houve debate sobre a ocorrência e a extensão do dano moral coletivo. À luz da 
+legislação e da jurisprudência do Superior Tribunal de Justiça, o Juiz, ao prolatar a sentença, deverá observar 
+que 
+(A) a detração penal é de competência do juízo da execução. 
+(B) é possível reconhecer agravantes que não tenham sido alegadas pelo Ministério Público. 
+(C) a titularidade da ação penal pública pelo Ministério Público é obstáculo a que o Juiz condene os réus, caso 
+o órgão acusatório peça a absolvição. 
+(D) é possível a fixação de valor indenizatório a título de dano moral, desde que haja pedido expresso da 
+acusação, ainda que não especificada a quantia, e independentemente de instrução probatória. 
+(E) para a fixação de valor indenizatório a título de dano moral, é imprescindível, no curso da instrução 
+probatória, a manifestação do ofendido, no caso, o órgão afetado pela conduta criminosa. 
+GABARITO: B 
+ 
+30º Concurso Procurador da República (2022). Assinale a alternativa correta: 
+a. De acordo com o CPP, o juiz pode condenar se o Ministério Público, na ação penal pública, propuser a 
+absolvição do réu em alegações finais. E nos casos em que somente se procede mediante queixa, considerar-
+se-á perempta a ação penal quando o querelante deixar de formular o pedido de condenação nas alegações 
+finais; 
+b. De acordo com o art. 29 do CPP, é cabível a ação penal subsidiária quando o MP deixar de propor a denúncia 
+no prazo legal ou determinar, indevidamente, o arquivamento do inquérito policial ou propuser diligências 
+procrastinatórias; 
+c. De acordo com o art. 65 do CPP, faz coisa julgada no cível a sentença penal que reconhecer ter sido o ato 
+praticado em estado de necessidade, em legítima defesa, em estrito cumprimento de dever legal, no exercício 
+regular de direito ou amparado por excludentes de tipicidade ou de culpabilidade; 
+d. Salvo disposição em contrário, o ofendido, ou seu representante legal, decairá no direito de queixa ou de 
+representação, se não o exercer dentro do prazo de 6 meses, contado do dia em que se consumou o crime, 
+ou, no caso do art. 29 do CPP (queixa subsidiária), do dia em que se esgotar o prazo para o oferecimento da 
+denúncia. 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+Gabarito: A 
+ 
+(FAURGS – JUIZ DE DIREITO SUBSTITUTO – TJ-RS -2016).   Sobre a sentença em matéria criminal, considere as 
+afirmações abaixo. 
+I - A sentença penal absolutória implica, obrigatoriamente, a concessão da liberdade do réu que tenha 
+respondido ao processo enquanto se encontrava preso preventivamente, bem como na cessação das medidas 
+cautelares diversas eventualmente aplicadas. 
+II - Ainda que tenham sido identificados no curso do processo os prejuízos sofridos pela vítima da infração 
+penal, a sentença condenatória não poderá fixar valores a título de reparação do dano, pois essa atribuição é 
+de competência exclusiva da jurisdição cível no âmbito da ação ex delicto. 
+III - Em caso de sentença condenatória, o juiz poderá decidir sobre a imposição de prisão preventiva ou 
+medidas cautelares diversas ao réu que tenha respondido ao processo em liberdade, não sendo necessário, 
+todavia, que apresente fundamentos para a manutenção das medidas anteriormente decretadas. 
+Quais estão corretas? 
+(A) Apenas I. 
+(B) Apenas II. 
+(C) Apenas III. 
+(D) Apenas I e II. 
+(E) Apenas II e III.  
+Gabarito: A 
+ 
+Bloco 03: 
+2. PRINCÍPIO DA CORRELAÇÃO ENTRE ACUSAÇÃO E SENTENÇA. 
+- Conceito: a sentença deve guardar plena consonância com o fato delituoso descrito na inicial acusatória, não 
+podendo dele se afastar, sendo vedado ao juiz proferir decisão extra petita ou ultra petita, sob pena de 
+reconhecimento de nulidade absoluta, em razão de afronta aos princípios da ampla defesa, do contraditório, 
+do devido processo legal e do próprio sistema acusatório. 
+ 
+Exemplo de julgamento extra petita (fora do pedido): reconhecimento da prática de crime, cuja descrição 
+fática não conste da peça acusatória; 
+ 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+Exemplo de julgamento ultra petita (além do pedido): reconhecimento de qualificadora não imputada ao 
+acusado. 
+ 
+(VUNESP – JUIZ SUBSTITUTO –TJM/SP -2016) .A respeito dos princípios processuais penais, é correto afirmar:  
+(A) a ausência de previsão de atividade instrutória do juiz em nosso ordenamento processual penal brasileiro 
+decorre do princípio da imparcialidade do julgador.  
+(B) o direito ao silêncio, que está previsto na Constituição da República, em conformidade com a interpretação 
+sedimentada, só se aplica ao acusado preso.  
+(C) o princípio da motivação das decisões e das sentenças penais se aplica a todas as decisões proferidas em 
+sede de direito processual penal, inclusive no procedimento do Tribunal de Júri.  
+(D) o princípio do contraditório restará violado se entre a acusação e a sentença inexistir correlação.  
+(E) o princípio da verdade real constitui princípio supremo no processo penal, tendo valor absoluto, inclusive 
+para conhecimento e para valoração das provas ilícitas.  
+Gabarito: D 
+ 
+3. EMENDATIO LIBELLI. 
+Há emendatio libelli quando a descrição do fato contida na denúncia não é modificada. Nesse caso, a 
+imputação não é alterada. 
+ 
+- Emendatio = correção;  
+- Libelli = acusação 
+ 
+Exemplo: a imputação constante da denúncia é a subtração mediante trombada contra pessoa, sendo 
+classificada como furto pelo MP - art. 155 do CP.  
+ 
+No exemplo acima, a descrição do fato é a subtração mediante trombada e ela caracteriza violência contra a 
+pessoa - uma elementar do crime de roubo. Nesse caso, o juiz pode condenar o acusado com fundamento no 
+art. 157 do CP. 
+ 
+CPP, Art. 383.  O juiz, sem modificar a descrição do fato contida na denúncia ou queixa, poderá atribuir-lhe 
+definição jurídica diversa, ainda que, em consequência, tenha de aplicar pena mais grave. (Redação dada pela 
+Lei nº 11.719, de 2008). 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+(...) 
+§ 1º Se, em consequência de definição jurídica diversa, houver possibilidade de proposta de suspensão 
+condicional do processo, o juiz procederá de acordo com o disposto na lei. (Incluído pela Lei nº 11.719, de 
+2008). - esse parágrafo também é aplicado a transação penal e ANPP. 
+§ 2º Tratando-se de infração da competência de outro juízo, a este serão encaminhados os autos. (Incluído 
+pela Lei nº 11.719, de 2008). 
+ 
+De acordo com o art. 383, caput, do CPP, com redação determinada pela Lei nº 11.719/08, o juiz, sem modificar 
+a descrição do fato contida na inicial acusatória, poderá atribuir-lhe definição jurídica diversa, ainda que, em 
+consequência, tenha de aplicar pena mais grave. O art. 418 do CPP, aplicável à pronúncia, segue a mesma 
+linha. 
+ 
+Obs.1: o juiz se limita a corrigir uma classificação típica mal formulada, ou seja, altera-se apenas a capitulação 
+do crime, permanecendo intocada a imputação fática. Ex.: o MP descreve fato que caracteriza furto mediante 
+fraude, mas classifica como estelionato. Contudo, a partir dos fatos narrados na inicial, o juiz verifica que se 
+trata de furto mediante fraude e corrige a capitulação. 
+ 
+Obs.2: a autoridade judiciária não está vinculada à classificação formulada pela acusação. Vigora, nesse caso, 
+o princípio iuria novit curia (o juiz ou tribunal conhece o direito), ou narra mihi factum dabo tibi ius (narra-me 
+o fato e te darei o direito). 
+ 
+Obs.3: quando a autoridade judiciária procede à correção da capitulação, não há falar em violação ao princípio 
+da correlação entre acusação e sentença, pois, no processo penal, o acusado se defende dos fatos que lhes 
+são imputados (e não desta ou daquela classificação delitiva), não acarretando nenhum prejuízo à ampla 
+defesa ou ao contraditório, ainda que seja aplicada pena mais grave. 
+ 
+Obs. 4: há 3 formas de emendatio libelli passíveis de aplicação pela autoridade judiciária: 
+- Por defeito de capitulação: o juiz corrige a classificação típica dada pelo titular da ação penal. Ex.: Promotor 
+classifica um crime de furto no art. 312 do CP, que versa sobre o peculato. 
+ 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+- Por interpretação diferente: o juiz interpreta os fatos de forma diversa da interpretação dada pelo titular da 
+ação penal. Ex.: subtração de valores pela internet. O Promotor classifica como estelionato, mas o juiz entende 
+que é furto qualificado pela fraude. 
+ 
+- Por supressão de elementar ou circunstância: o juiz atribui nova capitulação ao fato imputado em razão de 
+a instrução probatória revelar a ausência de elementar ou circunstância descrita na peça acusatória. 
+Diversamente do que ocorre na mutatio libelli, a alteração fática não acrescenta algo. Pelo contrário, faz 
+suprimir elementar ou circunstância descrita na inicial. Ex.: imputação de furto qualificado pelo emprego de 
+chave falsa. Contudo, a utilização de chave falsa não é devidamente comprovada. Nesse caso, admite-se que 
+o juiz condene por furto simples, já que o acusado teve plena oportunidade de se defender do furto simples. 
+ 
+MOMENTO DA EMENDATIO LIBELLI. 
+1ª corrente: apenas no momento da sentença em razão da localização topográfica do art. 383. 
+2ª corrente: em situações excepcionais ela pode ser realizada antes da sentença - entendimento do STJ. 
+ 
+Em regra, deve ser feita pelo juiz na sentença, já que o art. 383 está inserido no capítulo da sentença. 
+ 
+É possível, em determinadas situações, a emendatio por ocasião do recebimento da inicial, devendo o 
+magistrado fazer a correção da adequação do fato feita pela acusação de maneira incidental e provisória, 
+sobretudo para efeito da análise de concessão de liberdade provisória e/ou da aplicação das medidas 
+despenalizadoras da Lei nº 9.099/95. Mas isso ocorrerá de forma excepcional e somente quando não 
+demandar dilação probatória.  
+ 
+STJ: “(...) Se a aplicação do direito aos fatos denunciados dá-se em regra pela sentença, mantendo ou não a 
+tipificação indicada pela inicial acusatória - arts. 383 e 384 do Código de Processo Penal -, o reconhecimento 
+de incontroversos direitos processuais ou materiais, caracterizados como temas de ordem pública, pode dar-
+se em qualquer fase do processo, inclusive com fundamentação então necessária de correto enquadramento 
+típico. 3. Nada impede possa o magistrado, mesmo antes da sentença condenatória, evitando a mora e os 
+efeitos de indevida persecução criminal, reconhecer desde logo clara incompetência, prescrição, falta de justa 
+causa, direitos de transação, sursis processual, ou temas outros de ordem pública, relevantes, certos e 
+urgentes. 4. Válido é o reconhecimento do direito à transação penal, por fatos denunciados que compreende 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+o magistrado claramente configurarem crime de pequeno potencial ofensivo. (...)”. (STJ, 6ª Turma, HC 
+241.206/SP, Rel. Min. Néfi Cordeiro, j. 11/11/2014, Dje 11/12/2014).  
+ 
+TJ/DFT 2023 (CESPE/CEBRASPE) - Quanto às regras referentes a sentença, coisa julgada e procedimentos e 
+provas nos processos penais, assinale a opção correta.  
+A. É válida a sentença proferida de forma oral na audiência e registrada em meio audiovisual, desde que haja 
+a sua transcrição integral no processo, em respeito ao princípio do devido processo legal.  
+B. Excepcionalmente, admite-se que a emendatio libelli se dê no recebimento da denúncia na hipótese em 
+que a inadequada subsunção típica macular o adequado procedimento.  
+C. A jurisprudência veda a chamada fundamentação per relationem, ainda que a decisão faça referência 
+concreta às peças que pretende encampar, transcrevendo as partes delas que julgar interessantes para 
+legitimar o raciocínio lógico que embasa a conclusão a que se quer chegar.  
+D. Em crimes de competência do júri, se o conselho de sentença reconhecer a existência de minorante, a 
+definição da fração de diminuição também caberá a esse conselho, no momento da quesitação, por força de 
+comando constitucional.  
+E. Se o MP injustificadamente não comparecer à audiência para a oitiva das testemunhas de acusação, o 
+magistrado poderá formular todas as perguntas diretamente a essas testemunhas em consonância com o 
+princípio da verdade real. 
+GABARITO: B 
+ 
+Bloco 04:  
+VÍCIOS DA IMPUTAÇÃO QUE EXIGEM CORREÇÃO DE PLANO (doutrina de Antônio Scarance Fernandes). 
+1) Classificação atípica: classificação por crime banido do sistema normativo por lei posterior. O juiz deve 
+rejeitar a inicial e, se não o fizer, o tribunal pode trancar o processo por falta de justa causa em sede de HC; 
+ 
+2) Classificação errônea: ocorre quando não há correspondência entre o artigo de lei indicado na denúncia 
+(ou queixa) e o fato narrado; 
+ 
+3) Classificação excessiva: há abuso quando o titular da ação penal classifica fato descrito em um tipo rigoroso 
+em vez de situá-lo em outro menos grave e adequado. Ex.: classificação como crime de tráfico de drogas e o 
+juiz, desde logo, visualiza a desclassificação do delito para porte de drogas para consumo pessoal (Lei nº 
+11.343/06, art. 28). Nesse caso, o juiz deve receber a denúncia, mas pode apreciar o excesso de capitulação a 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+fim de admitir a liberdade provisória, por meio de um juízo provisório e não de prejulgamento do mérito 
+(princípio da correção do excesso).  
+ 
+- Cuida-se do denominado overcharging, estratégia processual por meio da qual se busca agregar fatos, crimes 
+e fundamentos claramente desvinculados do objeto do processo ou das provas dos autos para fins de 
+obtenção de uma vantagem processual indevida. A expressão foi citada no voto do Min. Gilmar Mendes nos 
+autos do HC 161.021/RJ (STF, 2ª Turma, Rel. Min. Gilmar Mendes, j. 14.12.2021). 
+ 
+i. Overcharging horizontal: prática de imputar ao acusado um número excessivo de crimes, desconsiderando, 
+por exemplo, a possibilidade de aplicação do princípio da consunção (v.g., denúncia contra o mesmo agente 
+por falsificação e subsequente uso do documento, a despeito de esgotada sua potencialidade lesiva);  
+ 
+ii. Overcharging vertical: prática de imputar ao acusado um único crime, porém em um nível mais grave do 
+que as circunstâncias do caso permite (v.g., acréscimo à denúncia de qualificadoras não corroboradas pelos 
+elementos informativos do inquérito);  
+ 
+iii. Overcharging às avessas: ocorre quando o excesso de acusação não leva o acusado a aceitar um acordo, 
+mas sim a deixar de ter direito a um possível acordo. 
+ 
+(MPE- PROMOTOR DE JUSTIÇA – MP/PR - 2016). Ao pronunciar o réu denunciado pela prática do crime de 
+homicídio qualificado por meio cruel, o magistrado, com esteio na mesma situação fática descrita na denúncia, 
+confere nova capitulação ao fato, reconhecendo a qualificadora de recurso que impossibilitou a defesa do 
+ofendido. A providência adotada pelo magistrado corresponde a: 
+(A) Hipótese de violação do princípio da congruência; 
+(B) Hipótese de emendatio libelli por defeito de capitulação; 
+(C) Hipótese de emendatio libelli por interpretação diferente; 
+(D) Hipótese de emendatio libelli por supressão de circunstância; 
+(E) Hipótese de mutatio libelli. 
+Gabarito: C 
+ 
+(DES) NECESSIDADE DE OITIVA DAS PARTES. 
+1ª corrente: não há necessidade por ausência de menção no CPP e por inexistir surpresa - majoritária; 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+2ª corrente: há necessidade de oitiva das partes - art. 10 do CPC.  
+ 
+Prevalece o entendimento de que não há necessidade de oitiva das partes para se manifestarem a respeito da 
+nova classificação jurídica do fato delituoso, pois o acusado se defende dos fatos e não da capitulação 
+formulada. 
+ 
+Novo CPC 
+Art. 10. O juiz não pode decidir, em grau algum de jurisdição, com base em fundamento a respeito do qual 
+não se tenha dado às partes oportunidade de se manifestar, ainda que se trate de matéria sobre a qual deva 
+decidir de ofício. 
+ 
+EMENDATIO LIBELLI NA 2ª INSTÂNCIA. 
+CPP 
+Art. 617. O tribunal, câmara ou turma atenderá nas suas decisões ao disposto nos arts. 383, 386 e 387, no que 
+for aplicável, não podendo, porém, ser agravada a pena, quando somente o réu houver apelado da sentença.  
+ 
+É plenamente possível a emendatio libelli na 2ª instância, desde que respeitado o princípio da ne reformatio 
+in pejus. 
+ 
+STJ: “(...) A emendatio libelli (art. 383 do CPP) também pode ser aplicada em segundo grau, desde que nos 
+limites do art. 617 do CPP, que proíbe a reformatio in pejus (...)” (5ª Turma, HC 87.984/SC, Rel. Min. Napoleão 
+Nunes Maia Filho, j. 27/03/2008, DJe 22/04/2008). 
+ 
+EMENDATIO LIBELLI NAS DIFERENTES ESPÉCIES DE AÇÃO PENAL 
+A emendatio libelli pode ser realizada em ação penal pública ou privada - o art. 383 menciona “denúncia ou 
+queixa”. 
+ 
+Obs. 1: a emendatio é cabível tanto na ação penal pública (incondicionada e condicionada) quanto na ação 
+penal privada (exclusiva, personalíssima e subsidiária da pública). 
+ 
+EMENDATIO LIBELLI E CABIMENTO DE TRANSAÇÃO PENAL E/OU SUSPENSÃO CONDICIONAL DO 
+PROCESSO/ANPP.  
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+É admitida pelo art. 383, §1º, do CPP. 
+ 
+Súmula n. 337 do STJ: “É cabível a suspensão condicional do processo (bem como na transação penal e ANPP) 
+na desclassificação do crime e na procedência parcial da pretensão punitiva.  
+ 
+CPP 
+Art. 383.  O juiz, sem modificar a descrição do fato contida na denúncia ou queixa, poderá atribuir-lhe definição 
+jurídica diversa, ainda que, em consequência, tenha de aplicar pena mais grave. (Redação dada pela Lei nº 
+11.719, de 2008). 
+(...) 
+§ 1º Se, em consequência de definição jurídica diversa, houver possibilidade de proposta de suspensão 
+condicional do processo, o juiz procederá de acordo com o disposto na lei. (Incluído pela Lei nº 11.719, de 
+2008). 
+§ 2º Tratando-se de infração da competência de outro juízo, a este serão encaminhados os autos. (Incluído 
+pela Lei nº 11.719, de 2008). 
+ 
+TRF 3ª Região 2022. Tício foi denunciado por estelionato simples, em continuidade delitiva, tendo o MP 
+deixado de oferecer a suspensão condicional do processo. Na sentença, a juíza afastou a continuidade e 
+condenou o réu a uma pena definitiva de 1 ano de reclusão e 10 dias-multa. O MP apelou da sentença apenas 
+para que fosse reconhecida a continuidade delitiva. Não houve recurso da defesa. Assinale a alternativa 
+correta: 
+a. Com o advento da sentença, está definitivamente preclusa a possibilidade de suspensão condicional do 
+processo; 
+b. O Tribunal, negando provimento à apelação da acusação, decisão que transitou em julgado, deverá 
+determinar a remessa dos aut os ao Parquet para eventual proposta de suspensão condicional do processo; 
+c. Somente a desclassificação do delito, operada na sentença, poderia ensejar nova possibilidade de 
+oferecimento da suspensão condicional do processo; 
+d. A magistrada de primeiro grau, sobrestando o juízo de admissibilidade do recurso, deve remeter os autos 
+ao Parquet para eventual proposta de suspensão condicional do processo. 
+GABARITO: B 
+ 
+EMENDATIO LIBELLI E RECONHECIMENTO DA INCOMPETÊNCIA DO JUÍZO.  
+
+ 
+ 
+20 
+www.g7juridico.com.br 
+É possível que em razão da emendatio libelli o juízo se torne incompetente. Nesse caso, os autos são 
+encaminhados ao juízo competente - art. 383, §2º, do CPP. 
+ 
+Bloco 05: 
+4. MUTATIO LIBELLI.  
+Ao contrário da emendatio libelli, na mutatio libelli há mudança da imputação. 
+Mutatio = mudança; 
+Libelli = acusação. 
+ 
+CPP 
+Art. 384.  Encerrada a instrução probatória, se entender cabível nova definição jurídica do fato, em 
+consequência de prova existente nos autos de elemento ou circunstância da infração penal não contida na 
+acusação, o Ministério Público deverá aditar a denúncia ou queixa, no prazo de 5 (cinco) dias, se em virtude 
+desta houver sido instaurado o processo em crime de ação pública, reduzindo-se a termo o aditamento, 
+quando feito oralmente. (Redação dada pela Lei nº 11.719, de 2008). 
+§ 1º Não procedendo o órgão do Ministério Público ao aditamento, aplica-se o art. 28 deste Código. (Incluído 
+pela Lei nº 11.719, de 2008). 
+§ 2º Ouvido o defensor do acusado no prazo de 5 (cinco) dias e admitido o aditamento, o juiz, a requerimento 
+de qualquer das partes, designará dia e hora para continuação da audiência, com inquirição de testemunhas, 
+novo interrogatório do acusado, realização de debates e julgamento. (Incluído pela Lei nº 11.719, de 2008). 
+§ 3º  Aplicam-se as disposições dos §§ 1º e 2º do art. 383 ao caput deste artigo. (Incluído pela Lei nº 11.719, 
+de 2008). 
+§ 4º  Havendo aditamento, cada parte poderá arrolar até 3 (três) testemunhas, no prazo de 5 (cinco) dias, 
+ficando o juiz, na sentença, adstrito aos termos do aditamento. (Incluído pela Lei nº 11.719, de 2008). 
+§ 5º  Não recebido o aditamento, o processo prosseguirá. (Incluído pela Lei nº 11.719, de 2008). 
+ 
+- Conceito: ocorre quando, durante o curso da instrução probatória, surge prova de elementar ou 
+circunstância não contida na peça acusatória. Nesse caso, como há alteração da base fática da imputação, é 
+evidente que há necessidade de aditamento da peça acusatória, com posterior oitiva da defesa e renovação 
+da instrução processual, sob pena de se permitir que o acusado seja condenado por fato diverso daquele 
+constante da peça acusatória, o que violaria os princípios do contraditório, da ampla defesa e da correlação 
+entre acusação e sentença.  
+
+ 
+ 
+21 
+www.g7juridico.com.br 
+ 
+Denúncia: 
+- Imputação:  furto simples; 
+- Classificação: art. 155, caput, CP; 
+ 
+Instrução processual:  
+- A oitiva da vítima e das testemunhas demonstram a existência do emprego de violência contra a pessoa, 
+sendo confirmado pelo acusado. 
+ 
+Nesse caso, para que o réu seja condenado pelo crime de roubo, a imputação deve ser alterada para que ele 
+se defenda. O membro do MP deve aditar a denúncia para constar o crime de roubo. 
+ 
+MP/BA 2023 (CESPE/CEBRASPE) - No que tange aos atos processuais e ao procedimento comum, julgue os 
+itens subsecutivos.  
+I. De acordo com a emendatio libelli, o juiz, sem modificar a descrição do fato contida na denúncia ou na 
+queixa, poderá atribuir-lhe definição jurídica diversa, ainda que, em consequência, tenha de aplicar pena mais 
+grave. 
+II. Verifica-se a mutatio libelli quando, encerrada a instrução probatória, o Ministério Público entender cabível 
+nova definição jurídica do fato, em consequência de prova, existente nos autos, de elemento ou circunstância 
+da infração penal não contida na acusação, devendo o Parquet aditar a denúncia ou queixa no prazo de 5 dias. 
+III. Na audiência de instrução e julgamento, em especial nas que apurem crimes contra a dignidade sexual, 
+compete privativamente ao juiz zelar pela integridade física e psicológica da vítima, sob pena de 
+responsabilização civil, penal e administrativa.  
+IV. Compete ao STF processar e julgar, originariamente, a homologação das sentenças estrangeiras e a 
+concessão de exequatur às cartas rogatórias.  
+Assinale a opção correta.  
+A  Apenas os itens I e II estão certos.  
+B  Apenas os itens I e IV estão certos.  
+C  Apenas os itens II e III estão certos.  
+D  Apenas os itens III e IV estão certos.  
+E  Todos os itens estão certos. 
+GABARITO: A 
+
+ 
+ 
+22 
+www.g7juridico.com.br 
+ 
+4.1. Distinção entre elementares e circunstâncias.  
+- Elementares: são dados essenciais da figura típica, cuja ausência pode produzir uma atipicidade absoluta ou 
+relativa. São, portanto, tudo aquilo que interfere no tipo penal básico. 
+ 
+- Circunstâncias: são dados periféricos que gravitam ao redor da figura típica. Podem aumentar ou diminuir a 
+pena, mas não interferem no tipo penal básico. São, portanto, tudo aquilo que interfere no preceito 
+secundário, ou seja, na pena. 
+ 
+Se surgir uma agravante durante a instrução, em teoria é a mutatio libelli deve ser realizada. Contudo, essa 
+possibilidade iria em sentido contrário do art. 385 do CPP, que permite o reconhecimento de ofício, pelo 
+magistrado, de agravantes. Embora o dispositivo seja criticado pela doutrina, os tribunais superiores 
+entendem por sua validade e aplicação. 
+ 
+4.2. Fato Novo x Fato Diverso. 
+- Fato novo: quando os elementos de seu núcleo essencial constituem acontecimento criminoso inteiramente 
+diferente daquele resultante dos elementos do núcleo essencial da imputação, ou seja, o fato novo não se 
+agrega àquele inicialmente imputado, mas o substitui por completo.  
+ 
+Não é caso de emendatio libelli, mas sim do oferecimento de nova denúncia contra o acusado/novo processo 
+criminal. 
+ 
+- Fato diverso: quando os elementos de seu núcleo essencial correspondem parcialmente aos do fato da 
+imputação, porém com o acréscimo de algum elemento que o modifique. 
+ 
+O fato diverso justifica a emendatio libelli.  
+ 
+ 
+4.3. Necessidade de Aditamento. 
+
+ 
+ 
+23 
+www.g7juridico.com.br 
+ 
+ 
+CPP 
+Art. 384.  Encerrada a instrução probatória, se entender cabível nova definição jurídica do fato, em 
+consequência de prova existente nos autos de elemento ou circunstância da infração penal não contida na 
+acusação, o Ministério Público deverá aditar a denúncia ou queixa, no prazo de 5 (cinco) dias, se em virtude 
+desta houver sido instaurado o processo em crime de ação pública, reduzindo-se a termo o aditamento, 
+quando feito oralmente. (Redação dada pela Lei nº 11.719, de 2008). 
+ 
+Antiga redação do art. 384, “caput”: 
+Art. 384.  Se o juiz reconhecer a possibilidade de nova definição jurídica do fato, em consequência de prova 
+existente nos autos de circunstância elementar, não contida, explícita ou implicitamente, na denúncia ou na 
+queixa, baixará o processo, a fim de que a defesa, no prazo de oito dias, fale e, se quiser, produza prova, 
+podendo ser ouvidas até três testemunhas. 
+ 
+Antiga redação do parágrafo único do art. 384: 
+(...) 
+Parágrafo único.  Se houver possibilidade de nova definição jurídica que importe aplicação de pena mais grave, 
+o juiz baixará o processo, a fim de que o Ministério Público possa aditar a denúncia ou a queixa, se em virtude 
+desta houver sido instaurado o processo em crime de ação pública, abrindo-se, em seguida, o prazo de três 
+dias à defesa, que poderá oferecer prova, arrolando até três testemunhas.  
+ 
+
+ 
+ 
+24 
+www.g7juridico.com.br 
+(Questão aberta – MPDFT – 2009): - Ao final da instrução, o Promotor de Justiça com atribuição se convence 
+de que a receptação praticada pelo agente é dolosa, enquanto a denúncia descreveu e tipificou a conduta 
+como receptação culposa. Qual o procedimento a ser adotado pelo Membro do Ministério Público? 
+Fundamente e justifique sua resposta. 
+ 
+STJ: “(...) O fato imputado aos réus na inicial acusatória, em especial a forma de cometimento do delito, da 
+qual se infere o elemento subjetivo, deve guardar correspondência com aquele reconhecido na sentença, a 
+teor do princípio da correlação entre a acusação e a sentença. 3. Encerrada a instrução criminal, concluindo-
+se que as condutas dos recorrentes subsumem-se à modalidade culposa do tipo penal e ausente a descrição 
+de circunstância elementar, atinente ao elemento subjetivo do injusto na denúncia, imperativa a observância 
+da regra inserta no art. 384, caput, do CPP, ainda que a nova modalidade de delito comine pena inferior, 
+baixando-se os autos ao Ministério Público para aditar a inicial, sob pena violação ao princípio da ampla defesa 
+e contraditório. (...)”. (STJ, 6ª Turma, Resp 1.388.440/ES, Rel. Min. Nefi Cordeiro, j. 05/03/2015, Dje 
+17/03/2015).  
+ 
+(MP/MG – Maio de 2018). Examine as alternativas abaixo, assinalando a correta: 
+a) A intimação da parte adversa, uma vez opostos à sentença embargos de declaração, deve ocorrer em 
+qualquer hipótese, ainda que despidos de efeitos infringentes; 
+b) Ocorrendo a emendatio libelli, deve ocorrer, segundo entendimento pacífico, a intimação das partes; 
+c) A necessidade de aditamento à denúncia, para nela incluir elemento não contido, deve ocorrer ainda que 
+disso resulte nova definição jurídica menos grave; 
+d) Ao juiz se permite proferir sentença condenatória, em toda espécie de ação penal, mesmo que pedida pela 
+parte autora a absolvição. 
+GABARITO: C  
+ 
+4.4. Aditamento Provocado x Espontâneo. 
+
+ 
+ 
+25 
+www.g7juridico.com.br 
+ 
+ 
+- Antes da Lei 11.719/08: o juiz provocava o MP para que o aditamento fosse realizado; 
+ 
+- Depois da Lei 11.719/08:  
+Regra: o aditamento é realizado de forma espontânea pelo MP. 
+Exceção: art. 348, 1º, do CPP. 
+ 
+Obs.: a ausência de aditamento faz com que o réu seja julgado pelo crime inicial.  
+ 
+Bloco 06: 
+- Hipótese de aditamento provocado após a Lei 11.719/08: 
+CPP. 
+Art. 384 (...) 
+§ 1º Não procedendo o órgão do Ministério Público ao aditamento, aplica-se o art. 28 deste Código. (Incluído 
+pela Lei nº 11.719, de 2008). 
+ 
+- Posturas do PGR/PGJ diante do art. 384, § 1º, do CPP. 
+ 
+4.5. Procedimento da “Mutatio Libelli”. 
+1) Denúncia; 
+ 
+2) Instrução processual; 
+ 
+
+ 
+ 
+26 
+www.g7juridico.com.br 
+3) Aditamento: 
+CPP, art. 384 (...) 
+§ 2º Ouvido o defensor do acusado no prazo de 5 (cinco) dias e admitido o aditamento, o juiz, a requerimento 
+de qualquer das partes, designará dia e hora para continuação da audiência, com inquirição de testemunhas, 
+novo interrogatório do acusado, realização de debates e julgamento. (Incluído pela Lei nº 11.719, de 2008). 
+(...) 
+Art. 384 (...) 
+§ 4º Havendo aditamento, cada parte poderá arrolar até 3 (três) testemunhas, no prazo de 5 (cinco) dias, 
+ficando o juiz, na sentença, adstrito aos termos do aditamento. (Incluído pela Lei nº 11.719, de 2008). 
+§ 5º Não recebido o aditamento, o processo prosseguirá. (Incluído pela Lei nº 11.719, de 2008). 
+ 
+4) Oitiva da defesa: antes do juiz apreciar o aditamento, a defesa deve ser intimada para se manifestar. 
+ 
+Trata-se de uma espécie de defesa preliminar para a defesa alegar eventual preliminar prevista no art. 395 
+com o fim de que o aditamento seja rejeitado pelo juiz.  
+ 
+5) Juízo de admissibilidade: ouvida a defesa, o juiz realiza o juízo de admissibilidade para receber ou rejeitar o 
+aditamento. 
+ 
+CPP 
+Art. 395.  A denúncia ou queixa será rejeitada quando:  I - for manifestamente inepta;  
+II - faltar pressuposto processual ou condição para o exercício da ação penal; ou   
+III - faltar justa causa para o exercício da ação penal. Parágrafo único.  (Revogado). (Incluído pela Lei nº 11.719, 
+de 2008). 
+ 
+- Recurso Cabível: não há recurso adequado em caso de recebimento do aditamento. 
+ 
+Contra a rejeição é possível a interposição de RESE (em caso de decisão interlocutória) ou apelação (em caso 
+de sentença). 
+ 
+Se o aditamento é recebido pelo juiz, uma nova instrução deve ser realizada - deve ser conferido ao acusado  
+a possibilidade de ser ouvido novamente. 
+
+ 
+ 
+27 
+www.g7juridico.com.br 
+ 
+CPP. 
+Art. 581.  Caberá recurso, no sentido estrito, da decisão, despacho ou sentença:  
+I - que não receber a denúncia ou a queixa; 
+(...) 
+ 
+- Aditamento em audiência e recurso cabível. 
+CPP 
+Art. 593. Caberá apelação no prazo de 5 (cinco) dias:  (Redação dada pela Lei nº 263, de 23.2.1948) 
+I - das sentenças definitivas de condenação ou absolvição proferidas por juiz singular;   (Redação dada pela Lei 
+nº 263, de 23.2.1948) 
+(...) 
+§ 4º Quando cabível a apelação, não poderá ser usado o recurso em sentido estrito, ainda que somente de 
+parte da decisão se recorra.   
+ 
+6) Nova instrução probatória; 
+ 
+7) Sentença: o juiz deve julgar o acusado pela imputação superveniente constante do aditamento, não 
+podendo analisar a imputação originária. 
+ 
+Art. 384 (...) 
+§ 4º  Havendo aditamento, cada parte poderá arrolar até 3 (três) testemunhas, no prazo de 5 (cinco) dias, 
+ficando o juiz, na sentença, adstrito aos termos do aditamento. (Incluído pela Lei nº 11.719, de 2008). 
+ 
+ 
+
+ 
+ 
+28 
+www.g7juridico.com.br 
+-  
+ 
+Antes da Lei 11.719/08: o juiz era livre para condenar o acusado tanto pela imputação originária (denúncia) 
+quanto pela imputação superveniente (aditamento). 
+ 
+- Depois da Lei 11.719/08: o juiz fica adstrito aos termos do aditamento (CPP, art. 384, § 4º) - regra.  
+ 
+- Exceções ao art. 384, § 4º: possibilidade de ocorrer “imputação alternativa superveniente”: 
+1) crime complexo; 
+2) imputação de crime simples com aditamento de alguma circunstância especializante (exemplo: furto 
+simples que com o aditamento passa a ter uma qualificadora - se o juiz entende pela inexistência da 
+qualificadora, o acusado ainda pode ser condenado pelo crime de furto). 
+ 
+4.6. “Mutatio Libelli” nas Diferentes Espécies de Ação Penal. 
+É possível a mutatio libelli em caso de crime de ação penal pública ou subsidiária da pública. 
+CPP 
+Art. 384.  Encerrada a instrução probatória, se entender cabível nova definição jurídica do fato, em 
+consequência de prova existente nos autos de elemento ou circunstância da infração penal não contida na 
+acusação, o Ministério Público deverá aditar a denúncia ou queixa, no prazo de 5 (cinco) dias, se em virtude 
+desta houver sido instaurado o processo em crime de ação pública, reduzindo-se a termo o aditamento, 
+quando feito oralmente. (Redação dada pela Lei nº 11.719, de 2008). 
+ 
+4.7. “Mutatio Libelli” em 2ª Instância. 
+
+ 
+ 
+29 
+www.g7juridico.com.br 
+A mutatio libelli não é cabível em segunda instância porque: 
+i) o art. 617 não faz menção ao art. 384; 
+ii) caso admitida em julgamento de apelação, o acusado não poderia recorrer da decisão e haveria violação ao 
+princípio do duplo grau de jurisdição. 
+ 
+CPP, Art. 617.  O tribunal, câmara ou turma atenderá nas suas decisões ao disposto nos arts. 383, 386 e 387, 
+no que for aplicável, não podendo, porém, ser agravada a pena, quando somente o réu houver apelado da 
+sentença.  
+ 
+Súmula 453 do STF: não se aplicam à segunda instância o art. 384 e parágrafo único do código de processo 
+penal, que possibilitam dar nova definição jurídica ao fato delituoso, em virtude de circunstância elementar 
+não contida, explícita ou implicitamente, na denúncia ou queixa. 
+ 
+Atenção: a mutatio libelli pode ser feita nas causas de competência originária dos tribunais. 
+ 
+4. Quadro comparativo entre emendatio e mutatio libelli.  
+ 
+ 
+
+ 
+ 
+30 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 

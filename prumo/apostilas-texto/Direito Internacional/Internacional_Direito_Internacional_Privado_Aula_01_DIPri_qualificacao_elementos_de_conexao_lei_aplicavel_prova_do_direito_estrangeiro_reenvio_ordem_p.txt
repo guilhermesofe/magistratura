@@ -1,0 +1,985 @@
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+DISCIPLINAS COMPLEMENTARES 
+DIREITO INTERNACIONAL PRIVADO 
+DIEGO MACHADO 
+AULA 1 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+ 
+Tema: elementos de conexão, qualificação, lei aplicável e limites 
+ 
+ 
+Sumário 
+Conceito 
+Direito intertemporal 
+Objeto de pesquisa/assuntos de estudo do DIPri 
+Principal missão do DIPri 
+Qualificação  
+Elementos de conexão 
+Principais fontes do DIPri 
+Métodos do direito internacional privado 
+Aplicação do direito estrangeiro 
+Meios de prova 
+Limites ao direito estrangeiro 
+Reenvio 
+Ordem Pública 
+Fraude à lei no direito internacional privado 
+ 
+ 
+BLOCO 01 
+ 
+TEORIA GERAL DO DIREITO INTERNACIONAL PRIVADO 
+ 
+Conceito 
+ 
+
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+O Direito Internacional Privado (DIPri) é considerado uma disciplina jurídica. Consiste em um método ou técnica de 
+aplicação do direito.  
+ 
+Tem como principal objetiva solucionar conflitos de leis no espaço, porque se depara com relações ou com fatos que 
+tenham conexão espacial (relação jurídica plúrima/plurilocalizada/transnacional/estrangeira/estraneidade). O que 
+gera um conflito entre ordenamentos jurídicos autônomos e independentes.  
+ 
+O DIPri tem por finalidade indicar a ordem jurídica mais adequada para reger determinada relação jurídica 
+plurilocalizada, permitindo a aplicação da lex fori (lei do foro) ou da lex causae (lei material indicada pela regra de 
+conexão), conforme o caso. 
+ 
+Predomina na doutrina o entendimento de que o Direito Internacional Privado integra o ramo do Direito Público, por 
+envolver o exercício da soberania estatal na definição dos critérios de aplicação das leis e da competência jurisdicional.  
+ 
+Importa destacar que o DIPri não resolve diretamente a controvérsia material submetida ao julgamento. Sua função 
+consiste em indicar qual ordenamento jurídico deverá disciplinar a relação jurídica em análise. Por essa razão, suas 
+normas são tradicionalmente classificadas como normas indiretas, instrumentais, indicativas, formais ou adjetivas, 
+uma vez que não regulam imediatamente o direito material das partes, mas apenas apontam a lei competente para 
+fazê-lo. 
+ 
+O Direito Internacional Privado, também denominado Direito dos Conflitos Interespaciais, distingue-se do Direito 
+Intertemporal, embora ambos tratem de conflitos relativos à aplicação das leis. 
+ 
+A principal diferença reside no fato de que o DIPri se ocupa dos conflitos de leis no espaço, determinando qual 
+ordenamento jurídico deve ser aplicado quando há conexão com mais de um Estado, enquanto o Direito Intertemporal 
+resolve conflitos de leis no tempo, definindo a incidência de normas sucessivas sobre uma mesma situação jurídica. 
+ 
+Apesar dessa distinção, ambos constituem espécies de normas sobre normas, pois disciplinam a aplicação de outras 
+normas jurídicas e possuem a função de solucionar antinomias ou conflitos aparentes de incidência normativa. 
+ 
+Direito intertemporal 
+ 
+CPC 
+ 
+
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+“Art. 14. A norma processual não retroagirá e será aplicável imediatamente aos processos em curso, respeitados os 
+atos processuais praticados e as situações jurídicas consolidadas sob a vigência da norma revogada. (...) 
+ 
+Art. 1.046. Ao entrar em vigor este Código, suas disposições se aplicarão desde logo aos processos pendentes, ficando 
+revogada a Lei nº 5.869, de 11 de janeiro de 1973”. 
+ 
+CC 
+ 
+“Art. 2.028. Serão os da lei anterior os prazos, quando reduzidos por este Código, e se, na data de sua entrada em 
+vigor, já houver transcorrido mais da metade do tempo estabelecido na lei revogada. 
+ 
+Art. 2.041. As disposições deste Código relativas à ordem da vocação hereditária (arts. 1.829 a 1.844) não se aplicam 
+à sucessão aberta antes de sua vigência, prevalecendo o disposto na lei anterior (Lei nº 3.071, de 1º de janeiro de 
+1916). 
+ 
+Art. 2.042. Aplica-se o disposto no caput do art. 1.848, quando aberta a sucessão no prazo de um ano após a entrada 
+em vigor deste Código, ainda que o testamento tenha sido feito na vigência do anterior, Lei nº 3.071, de 1º de janeiro 
+de 1916; se, no prazo, o testador não aditar o testamento para declarar a justa causa de cláusula aposta à legítima, 
+não subsistirá a restrição”. 
+ 
+CF 
+ 
+“Art. 5º (...) XXXVI – a lei não prejudicará o direito adquirido, o ato jurídico perfeito e a coisa julgada”. 
+ 
+STF – SV 35 
+ 
+“A homologação da transação penal prevista no art. 76 da Lei 9.099/1995 não faz coisa julgada material e, 
+descumpridas suas cláusulas, retorna-se à situação anterior, possibilitando-se ao Ministério Público a continuidade da 
+persecução penal mediante oferecimento de denúncia ou requisição de inquérito policial”. 
+ 
+STF – SV 09 
+ 
+“O disposto no art. 127 da Lei 7.210/1984 (LEP) foi recebido pela ordem constitucional vigente, e não se lhe aplica o 
+limite temporal previsto no caput do art. 58”. 
+ 
+
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+STF – SV 01 
+ 
+“Ofende a garantia constitucional do ato jurídico perfeito a decisão que, sem ponderar as circunstâncias do caso 
+concreto, desconsidera a validade e a eficácia de acordo constante de termo de adesão instituído pela LC 110/2001”. 
+ 
+STJ – Súmula 205 
+ 
+“A Lei n. 8.009/1990 aplica-se à penhora realizada antes de sua vigência”. 
+ 
+Objeto de pesquisa/assuntos de estudo do DIPri: 
+ 
+ 
+Solucionar os conflitos de leis no espaço; 
+ 
+Conflitos de leis, PRIVADAS e PÚBLICAS, no espaço; 
+ 
+Desde que presente conexão internacional/estraneidade; 
+o Relação jurídica internacional/transnacional; 
+ 
+Conflito entre duas ou mais normas estrangeiras: penal, tributário, administrativas, civil etc; 
+ 
+Visa encontrar a ordem jurídica mais adequada; 
+ 
+Finalidade: indicar ao julgador a norma substancial, mas sem resolver a questão jurídica; 
+o Finalidade moderna: proteger também os direitos humanos; 
+ 
+Amílcar de Castro: o conflito interespacial é o único objeto do DIPri! 
+ 
+Doutrina (rectius: francesa) amplia objeto! 
+ 
+Principal missão do DIPri: 
+ 
+ 
+Método judicial-auxiliar. Crítica: não se presta a resolver o mérito.  
+ 
+Normas indiretas, sendo assim, encerra sua missão quando indica a lei material;  
+ 
+COMO cumpre sua missão? Qual método/técnica, ou, CAMINHO DA QUALIFICAÇÃO (enquadrar – 
+classificar/conceituar)? 
+1. Aplicador se depara com relação transnacional/estrangeira com elementos estrangeiros;  
+2. Julgador qualifica objeto de conexão/conceito-quadro/instituto jurídico (direito das sucessões, família, 
+personalidade, contrato, casamento, pessoa jurídica, bens etc);  
+3. Enfrenta eventuais questões preliminares;  
+4. Localiza o elemento de conexão (ex.: domicílio, situação da coisa etc);  
+
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+5. Aplica a lei selecionada: lex fori ou lex causae!.  
+o 
+Lex fori: lei do foro, isto é, a lei do país do juiz que está julgando a causa.  
+o 
+Lex causae: lei indicada pela regra de conexão como aplicável ao mérito da controvérsia. 
+ 
+A principal missão do DIPri é atuar como método judicial-auxiliar (crítica: não apenas o juiz o aplica), por meio de 
+normas indiretas que encerram sua missão ao indicar a lei material aplicável. O caminho para cumprir essa missão é a 
+QUALIFICAÇÃO. 
+ 
+BLOCO 02 
+ 
+Qualificação (o caminho): 
+ 
+ 
+Qualificar: classificar/enquadrar/determinar a natureza de um fato ou instituto; 
+ 
+Para enquadrar em uma categoria jurídica; 
+ 
+Qualificar corretamente leva ao OBJETO de conexão (e depois, ao ELEMENTO de conexão); 
+ 
+Encontrando o elemento de conexão, chega-se à lei material aplicável; 
+ 
+Encontrando-se a lei material aplicável, resolve-se a questão de fundo; 
+ 
+Qualificação: processo técnico-jurídico; 
+ 
+Qualificação tem ligação direta com objeto de conexão: casamento, contrato, sucessão, bens etc; 
+ 
+Etapas: 
+1. Qualificar o instituto;  
+2. Objeto de conexão;  
+3. Elemento de conexão;  
+4. Direito aplicável. 
+ 
+Qualificar significa classificar, enquadrar ou determinar a natureza de um fato ou instituto, para enquadrá-lo em 
+determinada categoria jurídica (conceito-quadro). Qualificar corretamente leva ao objeto de conexão e, 
+posteriormente, ao elemento de conexão. Encontrado o elemento de conexão, chega-se à lei material aplicável e, 
+assim, resolve-se a questão de fundo. A qualificação é, portanto, um processo técnico-jurídico com ligação direta ao 
+objeto de conexão (conceito quadro). 
+ 
+Qualificação, na prática, por etapas, de Haroldo Valladão: 
+ 
+1º) Qualificar pelos conceitos/categorias da lex fori, valorizada no Brasil (qualificação provisória);  
+
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+2º) E, depois, se necessário, num segundo momento, pela lex causae (qualificação definitiva);  
+ 
+Conflito de qualificações: 
+ 
+Ocorre quando a segunda qualificação (qualificação definitiva), ou seja, a lex causae, classifica um instituto jurídico 
+diferente da lex fori (primeira qualificação; provisória); 
+ 
+Caminho majoritário da doutrina: como regra, aplicar por último, com prioridade à última qualificação/definitiva, a 
+pela lex causae.  
+ 
+O conflito de qualificações ocorre quando a qualificação definitiva (lex causae) classifica o instituto de forma diversa 
+da qualificação provisória (lex fori). O caminho majoritário da doutrina é aplicar com prioridade a última qualificação, 
+a definitiva pela lex causae. 
+ 
+Na qualificação, o aplicador se depara com relações transnacionais que pressupõem: múltiplas ordens jurídicas 
+autônomas e independentes (Estados soberanos); conexão espacial com leis estrangeiras contrárias (difere dos 
+conflitos interestaduais); e discricionariedade dos Estados conforme seus costumes e tradições.  
+ 
+Elementos de conexão 
+ 
+As normas indiretas do DIPri são diferentes das normas diretas como, por exemplo, do Código Civil. As normas diretas 
+são materiais.  
+ 
+Estrutura das normas de DIPri: 
+ 
+Objeto de conexão (qualificado; teoria das qualificações);  
+ 
+Elemento de conexão;  
+ 
+Principais elementos de conexão no Brasil/LINDB (DECRETO-LEI Nº 4.657, DE 4 DE SETEMBRO DE 1942): 
+ 
+A estrutura das normas de DIPri é composta pelo objeto de conexão (qualificado por meio da teoria das qualificações) 
+e pelo elemento de conexão. Os principais elementos de conexão previstos na LINDB são: 
+ 
+Art. 7.º da LINDB: a lei do país em que domiciliada a pessoa determina as regras sobre o começo e o fim da 
+personalidade, o nome, a capacidade e os direitos de família (domicílio como regra no Brasil, em vez da nacionalidade). 
+ 
+
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+Art. 8.º da LINDB: para qualificar os bens e regular as relações a eles concernentes, aplica-se a lei do país em que 
+estiverem situados (lex rei sitae / lex situs). 
+ 
+Art. 9.º da LINDB: para qualificar e reger as obrigações, aplica-se a lei do país em que se constituírem. 
+ 
+Art. 10 da LINDB: a sucessão por morte ou por ausência obedece à lei do país em que domiciliado o defunto ou o 
+desaparecido, qualquer que seja a natureza e a situação dos bens (UNICIDADE/FRAGMENTAÇÃO: art. 23/CPC: Res; 
+35/2007/CNJ).  
+ 
+O dispositivo adota, como elemento de conexão, o domicílio do de cujus, consagrando, em regra, o princípio da 
+unidade sucessória, segundo o qual uma única lei rege toda a sucessão. 
+ 
+Todavia, esse princípio sofre limitações no plano jurisdicional. No Brasil, o art. 23, II, do CPC estabelece a competência 
+exclusiva da autoridade judiciária brasileira para proceder ao inventário e à partilha de bens situados em território 
+nacional, ainda que o autor da herança seja estrangeiro ou domiciliado no exterior. 
+ 
+Além disso, a Resolução nº 35/2007 do CNJ e a jurisprudência do STJ admitem, na prática, a chamada fragmentação 
+patrimonial da sucessão, de modo que os bens localizados em diferentes países ficam sujeitos à jurisdição do Estado 
+onde se encontram. Assim, embora a lei sucessória possa ser única (unidade legislativa), a realização do inventário e 
+da partilha pode ocorrer de forma fragmentada, em procedimentos distintos, conforme a localização dos bens. 
+ 
+Exceção: a sucessão de bens de estrangeiros situados no País será regulada pela lei brasileira em benefício do cônjuge 
+ou dos filhos brasileiros (art. 5.º, XXXI, CF). 
+ 
+Art. 11 da LINDB: as organizações destinadas a fins de interesse coletivo, como as sociedades e as fundações, 
+obedecem à lei do Estado em que se constituírem. 
+ 
+Art. 13 da LINDB: a prova dos fatos ocorridos em país estrangeiro rege-se pela lei que nele vigorar, quanto ao ônus e 
+aos meios de produzi-la. 
+ 
+Decisão STJ/2025 (HDE 7091). Qualificação. Objeto e elemento de conexão. Art. 7º/LINDB. Nome. CC. Lei 6.015/73 + 
+14.382/22: 
+ 
+CIVIL. PROCESSUAL CIVIL. HOMOLOGAÇÃO DE SENTENÇA ESTRANGEIRA. NATURALIZAÇÃO NORTE-AMERICANA. 
+PROCEDIMENTO ADMINISTRATIVO PRÓPRIO. REQUISITOS NÃO PREENCHIDOS. NÃO POSSIBILIDADE DE 
+
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+HOMOLOGAÇÃO. ALTERAÇÃO DO NOME CIVIL. PEDIDO ADEQUADAMENTE INSTRUÍDO. DEFERIMENTO. 
+POSSIBILIDADE DE HOMOLOGAÇÃO. 1. Não é possível a homologação de sentença estrangeira que pretende os 
+requisitos previstos nos arts. 963 do CPC e 216-C, 216-D e 216-F, todos do RISTJ. 2. Conforme art. 7º da LINDB, “a lei 
+do país em que for domiciliada a pessoa determina as regras sobre o começo e o fim da personalidade, o nome, a 
+capacidade e os direitos de família”. 3. Não se tratando das matérias de competência exclusiva da autoridade 
+judiciária brasileira, não há impedimento quanto à homologação da sentença estrangeira que altera o nome civil da 
+pessoa com base na legislação estrangeira. Precedentes do STF (SE 5.194-US; SE 4.605-US; SE 4.262-PR; SE 3.649-US; 
+SE 586-LX) e do STJ (SE 5.955-EUA). 4. Pedido homologatório parcialmente deferido. 
+ 
+Possível HDE para mudança completa de nome de brasileiros, inclusive do sobrenome; na alteração, o sobrenome da 
+família foi totalmente retirado; possível, pois as regras para alteração do nome devem ser do país de domicílio, art. 
+7º/LINDB; não é matéria de competência exclusiva do juiz brasileiro - art. 23/CPC; não ofende a ordem pública; 
+conclusão: não aplicar CC + LRP (Lei 6.015/73 e Lei 14.382/22), pois o nome não entra no mérito da questão referente 
+ao nome. Código Civil. Lei de Registros Públicos. 
+ 
+Relembrando – Competência exclusiva/juiz brasileiro, CPC: 
+ 
+TÍTULO II - DOS LIMITES DA JURISDIÇÃO NACIONAL E DA COOPERAÇÃO INTERNACIONAL 
+ 
+CAPÍTULO I - DOS LIMITES DA JURISDIÇÃO NACIONAL 
+ 
+(...) Art. 23. Compete à autoridade judiciária brasileira, com exclusão de qualquer outra: 
+ 
+I - conhecer de ações relativas a imóveis situados no Brasil; 
+ 
+II - em matéria de sucessão hereditária, proceder à confirmação de testamento particular e ao inventário e à partilha 
+de bens situados no Brasil, ainda que o autor da herança seja de nacionalidade estrangeira ou tenha domicílio fora do 
+território nacional; 
+ 
+III - em divórcio, separação judicial ou dissolução de união estável, proceder à partilha de bens situados no Brasil, ainda 
+que o titular seja de nacionalidade estrangeira ou tenha domicílio fora do território nacional. 
+ 
+Ler a competência exclusiva de maneira restritiva. O que está em consonância com o art. 31 dos Princípios do Acesso 
+Transnacional à Justiça da ASADIP (Associação Americana de Direito Internacional Privado): “a jurisdição de cada 
+Estado, no que tange ao poder de seus tribunais para conhecer e decidir casos privados internacionais se exerce, a 
+
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+princípio, de modo concorrente com a jurisdição que exercem os demais Estados (arts. 21 e 22 do CPC). O exercício 
+desta jurisdição concorrente deve ser balizado pelo princípio da cooperação judicial visando à consecução efetiva da 
+justiça. A possibilidade dos tribunais de um Estado exercerem jurisdição exclusiva deve ser concebida e interpretada 
+restritivamente.” Visão ampliada das causas de jurisdição exclusiva afronta direito de acesso à justiça transnacional.  
+ 
+BLOCO 03 
+ 
+Decisão STJ/2024/REsp 2.080.842. Inventário e partilha/adjudicação (judicial ou extrajudicial). Bens no Brasil e 
+exterior. Art. 10/LINDB + art. 23 e 964/CPC + art. 12/LINDB (adota fragmentação): 
+ 
+RECURSO ESPECIAL. CIVIL, PROCESSUAL CIVIL E INTERNACIONAL PRIVADO. INVENTÁRIO. NEGATIVA DE PRESTAÇÃO 
+JURISDICIONAL. NÃO OCORRÊNCIA. BENS SITUADOS NO EXTERIOR. COMPETÊNCIA DA JUSTIÇA LOCAL. LIMITES DA 
+JURISDIÇÃO BRASILEIRA. DIREITO MATERIAL. OBSERVÂNCIA DAS REGRAS DO DIREITO ALIENÍGENA. ANTECIPAÇÃO DA 
+MEAÇÃO. ART. 651 DO CPC/2015. AUSÊNCIA DE IMPUGNAÇÃO AOS FUNDAMENTOS DO ACÓRDÃO RECORRIDO. 
+SÚMULA 283/STF. RECURSO ESPECIAL PARCIALMENTE CONHECIDO E, NESSA EXTENSÃO, DESPROVIDO. 1. O propósito 
+recursal consiste em decidir sobre: i) a ocorrência de negativa de prestação jurisdicional; ii) a competência para 
+processar inventário de falecido residente no Brasil, mas que possuía bens no exterior; iii) a possibilidade de 
+compensação de legítimas; e iv) a inviabilidade de antecipação da meação. 2. Verifica-se que o Tribunal de origem 
+analisou todas as questões relevantes para a solução da lide de forma fundamentada, não havendo falar em negativa 
+de prestação jurisdicional. 3. É de competência exclusiva da autoridade brasileira, com exclusão de qualquer outra, em 
+matéria de sucessão hereditária, proceder ao inventário de bens situados no Brasil, ainda que o autor da herança seja 
+de nacionalidade estrangeira ou tenha domicílio fora do território nacional (art. 23, II, do CPC/2015). 4. A lei de 
+Introdução às Normas de Direito Brasileiro (LINDB) elegeu o domicílio como relevante regra de conexão para solver 
+conflitos decorrentes de situações jurídicas relacionadas a mais de um sistema legal (conflitos de leis interespaciais), 
+porquanto consistente na própria sede jurídica do indivíduo. Em que pese a prevalência da lei do domicílio do 
+indivíduo para regular as suas relações jurídicas pessoais, conforme preceitua a LINDB, esta regra de conexão não é 
+absoluta. 5. Especificamente à lei regente da sucessão, pode-se assentar, de igual modo, que o art. 10 da LINDB, ao 
+estabelecer a lei do domicílio do autor da herança para regê-la, não assume caráter absoluto. A conformação do 
+direito internacional privado exige a ponderação de outros elementos de conectividade que deverão, a depender 
+da situação, prevalecer sobre a lei de domicílio do de cujus. 6. O entendimento que tem prevalecido nesta Corte 
+Superior é o de que a lei brasileira não tem aplicação em relação à sucessão dos bens no exterior, inclusive para fins 
+de eventual compensação de legítimas. Precedentes. 7. A justiça brasileira não é competente para apreciar questões 
+relativas aos bens situados no exterior, consistentes, na espécie, em participações societárias do de cujus em duas 
+offshores sediadas nas Ilhas Virgens Britânicas, nem sequer para se computar para efeitos de equalização das legítimas, 
+pois a sucessão de bens localizados no exterior deve observar as leis locais. 8. Antecipação da meação. A manutenção 
+
+ 
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+de argumento que, por si só, sustenta o acórdão recorrido torna inviável o conhecimento do recurso especial, atraindo 
+a aplicação do enunciado n. 283 da Súmula do Supremo Tribunal Federal. 9. Recurso especial parcialmente conhecido 
+e, nessa extensão, desprovido. 
+ 
+O STJ reafirmou que a competência exclusiva brasileira para o inventário e partilha de bens situados no Brasil (art. 23, 
+II, do CPC) não alcança os bens situados no exterior. A lei do domicílio do de cujus (art. 10 da LINDB) não assume 
+caráter absoluto, e a ponderação de outros elementos de conectividade pode afastá-la. A lei brasileira não tem 
+aplicação em relação à sucessão dos bens no exterior, nem para fins de compensação de legítimas. 
+ 
+Decisão STJ/2026/Inf. 876. Conectado ao tema acima. HDE. Ato notarial estrangeiro. Testamento particular e partilha 
+de bens situados no Brasil. Matéria reservada à jurisdição brasileira. Pedido de homologação. Inviabilidade: 
+ 
+A homologação de ato notarial estrangeiro (tabelião francês) que versa sobre bens situados no Brasil contraria o art. 
+964 do CPC (hipótese de competência exclusiva da jurisdição nacional); 
+ 
+A HDE, prevista nos arts. 105, I, i, da CF, 15 e 17 da LINDB, 960 a 965 do CPC e 216-A a 216-N do RI do STJ, exige, além 
+de requisitos formais (documentação, tradução juramentada, chancela consular, competência da autoridade 
+prolatora, citação ou revelia, trânsito em julgado), que não ofenda a soberania nacional, dignidade humana ou ordem 
+pública; 
+ 
+Na hipótese, o pedido envolve a homologação de atos notariais estrangeiros que importam diretamente na 
+confirmação de testamento hológrafo e a partilha de bens situados no Brasil. De competência exclusiva brasileira; 
+A alegação de consenso entre as herdeiras não afasta controle jurisdicional incidente sobre o testamento hológrafo; 
+ 
+Eventual acordo poderá ser validamente submetido ao juízo nacional competente, que avaliará regularidade formal 
+do testamento e, assim, a possibilidade de inventário/partilha (judicial ou extrajudicial). A decisão do STJ não invalida 
+o testamento em si. Apenas fixa que ele não pode produzir efeitos automáticos no Brasil apenas por homologação. Ele 
+deve se submeter ao juízo nacional competente, e este avaliará a regularidade formal do testamento e, a partir da 
+confirmação, será possível inventário/partilha dos bens situados no Brasil (EP ou processo judicial); 
+ 
+A homologação de ato notarial estrangeiro não pode substituir o devido processo perante a jurisdição brasileira. 
+ 
+Conclusão 
+da qualificação 
+— distinções: o conflito 
+de 
+leis no espaço 
+envolve relação jurídica 
+plúrima/plurilocalizada/fato transnacional; por meio da qualificação (dupla: provisória e definitiva), o aplicador 
+
+ 
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+classifica o objeto de conexão (conceito-quadro); identifica o elemento de conexão; antes da questão principal pode 
+haver questão preliminar; chega à lei aplicável (lex fori ou lex causae) para resolver a questão de fundo. 
+ 
+ 
+ 
+PARA MEMORIZAÇÃO. Relação dos principais elementos de conexão, citados pela doutrina 
+ 
+ 
+Lex patriae = lei da nacionalidade da pessoa física, rege estatuto pessoal e capacidade. Europa Ocidental;  
+ 
+Lex domicilii = lei do domicílio, rege estatuto pessoal e capacidade. Maioria dos países americanos;  
+ 
+Lex loci actus = lei do local da realização do ato jurídico, rege seu conteúdo;  
+ 
+Locus regit actum = lei do local da realização do ato jurídico, rege as formalidades;  
+ 
+Lex loci contractus = lei do local onde o contrato foi firmado, rege sua interpretação e seu cumprimento;  
+ 
+Lex loci solutionis = lei do local onde as obrigações serão cumpridas;  
+ 
+Lex voluntatis = lei escolhida pelas partes;  
+ 
+Lex loci delicti = lei do local onde o ato ilícito foi cometido, rege a obrigação de indenizar;  
+ 
+Lex damni = lei do lugar onde se manifestaram as consequências do ato ilícito;  
+ 
+Lex rei sitae ou lex situs = coisa regida pela lei do local onde está situada;  
+ 
+Mobilia sequuntur personam = bens móveis que acompanham a pessoa, lei do local onde o proprietário está 
+domiciliado. 
+ 
+Lex loci celebrationis = casamento é regido, quanto às formalidades, pela lei do local em que se deu a 
+celebração;  
+
+ 
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+ 
+The proper law of the contract = critério britânico, de natureza consuetudinária, segundo o qual se aplica ao 
+contrato a lei com a qual ele possui conexão mais significativa;  
+ 
+ Lex monetae = lei do país cuja moeda é utilizada ou indicada para o cumprimento da obrigação pecuniária;  
+ 
+Lex loci executionis = lei da jurisdição em que se efetua a execução forçada de uma obrigação;  
+ 
+Lex fori = lei do foro no qual se dá a demanda judicial;  
+ 
+Lex causae = lei material indicada pela regra de conexão, desde que não coincida com a lex fori;  
+ 
+Lex mas favorável = critério que permite a aplicação da norma mais benéfica em determinadas situações, tais 
+como:  
+o 
+proteção do menor nas relações familiares (favor infantis);  
+o 
+proteção do empregado;  
+o 
+constituição de sociedade (favor negotii);  
+o 
+reconhecimento do casamento (favor matrimonii);  
+o 
+proteção da vítima de danos (favor laesi). 
+ 
+ 
+ 
+Principais fontes do DIPri: 
+ 
+SISTEMA CONTEMPORÂNEO DE DIPri: MISTO + DIÁLOGO;  
+ 
+Plúrimo/plurifontes.  
+ 
+PLURALISMO de: fontes, de objetivos e de valores;  
+ 
+Fontes materiais: 
+
+ 
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+ 
+Fontes de produção;  
+ 
+Ex.: necessidades sociais, econômicas, políticas etc.;  
+ 
+Fontes formais: 
+ 
+Métodos ou processos de criação de uma norma jurídica;  
+ 
+Para pertencer, formalmente, ao universo jurídico;  
+ 
+Podem ser escritas (leis e tratados) ou não escritas (costumes);  
+ 
+Internas/nacionais/brasileiras: 
+ 
+Do Estado;  
+o 
+DIPri: ramo do direito público interno do Estado.  
+ 
+CF, leis, decretos etc.;  
+o 
+LINDB;  
+ 
+Ficar atento: logo, novo DIPri: anteprojeto da Lei Geral de Direito Internacional Privado! 
+ 
+Internacionais: 
+ 
+Tratados, costumes, PGR;  
+ 
+Exemplos de tratados importantes:  
+o 
+Convenção de Direito Internacional Privado (Código Bustamante), de 20 de fevereiro de 1928. Feita 
+pelo jurista cubano Antonio Sánchez de Bustamante y Sirvén;  
+o 
+Convenção Interamericana sobre Normas Gerais de Direito Internacional Privado, de 1979, em vigor 
+desde 27/09/1995; 
+ 
+Métodos do direito internacional privado 
+ 
+O DIPri contemporâneo conta com pluralidade de métodos.  
+ 
+O método conflitual clássico é o tradicional, que tem como objetivo solucionar o conflito de leis no espaço. 
+ 
+O método de aplicação imediata abandona a preocupação conflitual e determina a aplicação imediata de normas, 
+especial as normas de direitos humanos.  
+ 
+Nova forma de solucionar situações multiconectadas/jusprivatistas; 
+Ex.: CDC (Cláudia Lima Marques); 
+
+ 
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+A proteção internacional do consumidor; 
+Banalização do consumo internacional; 
+Fenômenos: consumidor-passivo internacional e consumidor-ativo; 
+ 
+Aplicação imediata: 
+ 
+Novo método + proteção do consumidor + materialização do DIPri = aplicação imediata da norma nacional 
+material de proteção, afastando o método conflitual clássico! 
+ 
+Normas materiais de aplicação imediata = básicas de segurança = leis de polícia (lois de police); 
+ 
+ELAS solucionam diretamente a relação jurídica; 
+ 
+Comércio eletrônico. CASO PANASONIC, do STJ, Resp. 63981 
+ 
+Aplicação do direito estrangeiro 
+ 
+Quando frente a conflito de leis no espaço, depois de qualificar o objeto de conexão, encontramos o elemento de 
+conexão e, assim, chegamos à lei aplicável: lex fori ou lex causae. 
+ 
+Como aplicar o DIREITO ESTRANGEIRO? 
+ 
+Primeiro ponto: tem convenção? Seguir art. 1º da Convenção Interamericana sobre Normas Gerais de Direito 
+Internacional Privado (1979): 
+ 
+A determinação da norma jurídica aplicável para reger situações vinculadas com o direito estrangeiro ficará sujeita ao 
+disposto nesta Convenção e nas demais convenções internacionais assinadas, ou que venham a ser assinadas no 
+futuro, em caráter bilateral ou multilateral, pêlos Estados Partes. Na falta de norma internacional, os Estados Partes 
+aplicarão as regras de conflito do seu direito interno 
+ 
+ 
+Deve ser aplicado de ofício; 
+ 
+Mas se partilha com as partes, se necessário, a prova do direito estrangeiro, caso o juiz não o conheça; 
+ 
+CÓDIGO BUSTAMENTE: “Art. 408. Os juizes e tribunaes de cada Estado contractante applicarão de officio, quando fôr 
+o caso, as leis dos demais, sem prejuizo dos meios probatorios a que este capitulo se refere”; 
+ 
+LINDB: “Art. 14. Não conhecendo a lei estrangeira, poderá o juiz exigir de quem a invoca prova do texto e da vigência”; 
+ 
+
+ 
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+CPC: “Art. 376. A parte que alegar direito municipal, estadual, estrangeiro ou consuetudinário provar-lhe-á o teor e a 
+vigência, se assim o juiz determinar” 
+ 
+Meios de prova 
+ 
+Código Bustamante. Arts. 409 e 410: 
+ 
+A parte que invoque a aplicação do direito de qualquer Estado contratante em um dos outros, ou dela divirja, poderá 
+justificar o texto legal, sua vigência e sentido mediante certidão, devidamente legalizada, de dois advogados em 
+exercício no país de cuja legislação se trate. 
+ 
+Na falta de prova ou se, por qualquer motivo, o juiz ou o tribunal a julgar insuficiente, um ou outro poderá solicitar de 
+ofício pela via diplomática, antes de decidir, que o Estado, de cuja legislação se trate, forneça um relatório sobre o 
+texto, vigência e sentido do direito aplicável 
+ 
+Ainda conforme a Convenção Interamericana sobre Prova e Informação acerca do Direito Estrangeiro, podem ser 
+considerados meios idôneos: 
+ 
+Prova documental, situação das cópias autenticadas de textos legais, com indicação de sua vigência, ou até 
+mesmo precedentes judiciais; 
+ 
+Prova pericial, representada pelos pareceres de advogados ou de técnicos na matéria;  
+ 
+E demais informações, seguras, do Estado requerido/solicitado/acionado, quanto ao texto, vigência, sentido e 
+alcance legal do seu direito, da maneira mais específica possível 
+ 
+Os meios idôneos para prova do direito estrangeiro incluem: prova documental (cópias autenticadas de textos legais 
+com indicação de vigência ou precedentes judiciais); prova pericial (pareceres de advogados ou técnicos); e 
+informações do Estado requerido sobre o texto, vigência, sentido e alcance legal do direito. 
+ 
+BLOCO 04 
+ 
+Provar o sentido + vigência + alcance do direito estrangeiro.  
+ 
+O sentido do direito estrangeiro é o sentido do país estrangeiro.  
+ 
+Limites ao direito estrangeiro 
+ 
+
+ 
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+A doutrina passou a desenvolver limites a aplicação do direito estrangeiro, especialmente com base uma ideia de 
+justiça material e direitos humanos.  
+ 
+É uma espécie de controle externo sobre o direito estrangeiro para preservação de valores relacionados a soberania, 
+império da lei, direitos humanos e ordem pública.  
+ 
+O modo ou técnica indicativa dos elementos de conexão do DIPri da LINDB não tem caráter absoluto, mas sim relativa, 
+diante das limitações de aplicação ao direito estrangeiro.  
+ 
+Art. 16 da LINDB.  Quando, nos termos dos artigos precedentes, se houver de aplicar a lei estrangeira, ter-se-á em vista 
+a disposição desta, sem considerar-se qualquer remissão por ela feita a outra lei. 
+ 
+Art. 17 da LINDB.  As leis, atos e sentenças de outro país, bem como quaisquer declarações de vontade, não terão 
+eficácia no Brasil, quando ofenderem a soberania nacional, a ordem pública e os bons costumes. 
+ 
+Reenvio 
+ 
+INTERPRETAÇÃO GERAL/LITERAL: não admite o REENVIO/RETORNO/DEVOLUÇÃO, de qualquer espécie, nem de 1° grau 
+(envolve 2 Estados = A <> B, vai e volta) e nem de 2° grau (envolve 3 Estados = A> B > C); 
+ 
+Prova da AGU, CESPE, item correto: “O reenvio é proibido pela Lei de Introdução às  Normas do Direito Brasileiro”. 
+ 
+Polêmica: HÁ DOUTRINA QUE ENTENDE POSSÍVEL. Alguns aceitam somente o de 2° grau e outros somente o de 1° 
+grau. MÔNACO: aceita o de 1° grau, se voltar para o Brasil, aí nós julgamos (doutrina: jogo de espelhos) 
+ 
+O reenvio (também chamado de retorno ou devolução) ocorre quando o ordenamento estrangeiro indicado pela regra 
+de conexão brasileira remete a solução a outro ordenamento — de 1.º grau (dois Estados: A ↔ B, vai e volta) ou de 
+2.º grau (três Estados: A → B → C). 
+ 
+O art. 16 da LINDB veda o reenvio de qualquer espécie. 
+ 
+Há controvérsia doutrinária. Prof. Mônaco aceita o reenvio de 1.º grau quando a remissão retornar para o Brasil (jogo 
+de espelhos). Parcela doutrinária aceita apenas o de 2.º grau. O reenvio é uma tendência mundial, sendo aceito, por 
+exemplo, no Regulamento Sucessório da UE n.º 650/2012 (art. 34), que visa garantir harmonia e coerência 
+internacional nos julgados. 
+
+ 
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+ 
+Resumidamente: 
+ 
+Desse modo: o juiz NÃO CONSIDERA qualquer REMISSÃO feita pela lei estrangeira a outra lei; 
+ 
+Esse princípio da vedação ao reenvio/retorno/devolução é adotado no Brasil; secundária); 
+ 
+Ocorre quando o Brasil remete a solução do caso ao direito estrangeiro (norma primária) e esse mesmo direito 
+estrangeiro, por sua vez, indica solução para outro ordenamento (norma  
+ 
+LINDB: prevê exatamente que isso não pode ocorrer, devendo-se aplicar apenas a norma primária, sem 
+considerações em relação às leis secundárias 
+ 
+Reenvio no Regulamento UE nº 650/2012: 
+ 
+O Regulamento sucessório nº 650/2012, da UE, no art. 34, acata o reenvio; 
+ 
+Com isso, pode ser aplicada a lei à sucessão por morte de um Estado não membro da UE; 
+ 
+O Regulamento 650/2012 é de aplicação universal; 
+ 
+Acatar o REENVIO é um tendência mundial; 
+ 
+Para tanto, ele é aceito no Direito da UE para garantir harmonia de julgados ou, melhor, internacional, 
+coerência internacional 
+ 
+“Artigo 34. O Reenvio 1. Nos termos do presente regulamento, por aplicação da lei de um Estado terceiro, entende-se 
+a aplicação das normas jurídicas em vigor nesse Estado, incluindo as normas de direito internacional privado, na 
+medida em que aquelas regras remetam para: a) A lei de um Estado-Membro; ou b) A lei de outro Estado terceiro que 
+aplicaria a sua própria lei”. 
+ 
+Atenção — distinção: não confundir o reenvio do DIPri com o reenvio prejudicial ao Tribunal de Justiça da União 
+Europeia (art. 267 do TFUE), nem com a vedação ao reenvio (non-refoulement) no âmbito do asilo e do refúgio, 
+proibição de devolução do indivíduo para país onde sua vida ou liberdade estejam em risco (art. 26, § 10, da Lei de 
+Migração). 
+ 
+
+ 
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+ 
+  
+Ordem Pública 
+ 
+A ordem pública é limite clássico à aplicação do direito estrangeiro no Brasil. Nos termos do art. 17 da LINDB: 'As leis, 
+atos e sentenças de outro país, bem como quaisquer declarações de vontade, não terão eficácia no Brasil, quando 
+ofenderem a soberania nacional, a ordem pública e os bons costumes.' O CPC reforça essa limitação nos arts. 39 
+(cooperação internacional) e 963, VI (homologação de decisão estrangeira). 
+ 
+Art. 39. O pedido passivo de cooperação jurídica internacional será recusado se configurar manifesta ofensa à ordem 
+pública; 
+ 
+Art. 963. Constituem requisitos indispensáveis à homologação da decisão: (...)  
+VI - não conter manifesta ofensa à ordem pública 
+ 
+Ordem pública e apostila de Haia. Vide Convenção sobre a Eliminação da Exigência de Legalização de Documentos  
+Públicos Estrangeiros, Haia (1961) da Apostila de Haia. Conforme art. 4° da Resolução n° 228, 2016, CNJ:  
+ 
+“Não será aposta apostila em documento que evidentemente consubstancie ato jurídico contrário à legislação 
+brasileira”. 
+ 
+Dolinger: “... não há como falar de leis de ordem pública interna e leis de ordem pública externa. Existe o princípio da 
+ordem pública, algo abstrato que é aplicado às leis quando o juiz entender que determinada regra jurídica deve contar 
+com a proteção, com o reforço desse princípio”; 
+ 
+
+ 
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+Atualmente, fala-se em ordem pública internacional da internet (cyber rights). Mike Godwin: “conjunto de valores, de 
+base pluralista e supraconstitucionais, aplicáveis aos usuários da Internet, independente do seu Estado de origem”.  
+imediata do DIPri 
+ 
+Outras observações:  
+ 
+Preservar a ordem pública é a principal limitação do DIPri  
+o 
+Sintonia com os arts. 1º, III, e 5º da CF.  
+ 
+Marcada pela relatividade/instabilidade: ordem pública representa mens populi (mentalidade do povo)  
+conceito aberto/relativo/casuístico.  
+ 
+A ordem pública é caracterizada pela contemporaneidade  
+ 
+BLOCO 05 
+ 
+Caracterizado pela contemporaneidade = situação na época em que julga 
+ 
+Tema conectado à decisão recente do STF. 
+ 
+STF/Tema 944 (Alcance da imunidade de jurisdição de Estado estrangeiro em relação a ato de império ofensivo ao 
+direito internacional da pessoa humana. ARE 954858.  
+ 
+Tese: “Os atos ilícitos praticados por Estados estrangeiros em violação a direitos humanos, dentro do território 
+nacional, não gozam de imunidade de jurisdição” 
+ 
+Decisões relevantes sobre ordem pública:  
+ 
+Decisão do STJ, conforme SEC 9.412: “... O procedimento de homologação de sentença estrangeira não autoriza o 
+reexame do mérito da decisão homologanda, excepcionadas as hipóteses em que se configurar afronta à soberania 
+nacional ou à ordem pública. Dado o caráter indeterminado de tais conceitos, para não subverter o papel 
+homologatório do STJ, deve-se interpretá-los de modo a repelir apenas aqueles atos e efeitos jurídicos absolutamente  
+Incompatíveis com o sistema jurídico brasileiro. A prerrogativa da imparcialidade do julgador é uma das garantias que 
+resultam do postulado legal, do devido processo, matéria que não preclui e é aplicável à arbitragem, mercê de sua 
+natureza jurisdicional. A inobservância ordem pública nacional, dessa prerrogativa ofende, diretamente, a  alienígena, 
+razão pela qual a decisão proferida pela Justiça  à luz de sua própria legislação, não obsta o exame ... pelo STJ... “decisão 
+estrangeira constitutiva ... se refere a divórcio em que se fixou alimentos ... Direito de visitas e o dever de pagar 
+alimentos ao seu filho ... Não foram demonstradas nulidades da citação ... Desse modo, não há ofensa à soberania 
+
+ 
+ 
+ 
+20 
+www.g7juridico.com.br 
+ 
+nacional, à dignidade da pessoa humana ou à ordem pública ... Eventual incapacidade de pagar o crédito deverá ser 
+discutido em sede de execução ... homologação da sentença estrangeira não inibe a ação revisional” - AgInt na HDE 
+2745, STJ 
+ 
+Procedente homologação de sentença proferida pelo Poder Judiciário da Inglaterra que decretou a adoção de menor 
+pelo atual esposo da genitora biológica - SEC 15985, STJ 
+ 
+ "ofende a ordem pública a iniciativa do Requerente de, mesmo tendo vivido quase a totalidade do tempo de casado 
+no Brasil, com sua esposa e filhos, e também aqui se encontrar seu patrimônio, levar para a Justiça Libanesa o pedido 
+de divórcio, pretendendo, ao que tudo indica, esquivar-se da Justiça Brasileira, subtraindo a prerrogativa de foro da 
+mulher casada (a teor do art. 100, inciso I, do Código de Processo Civil, c.c. o art. 7.° da Lei de Introdução das Normas 
+do Direito Brasileiro, quando pendia contra si ação de separação de corpos; alimentos; arrolamento de bens; divórcio; 
+interdito proibitório; e execução de alimentos  - SEC 10.154, STJ. 
+ 
+A homologação da sentença estrangeira não pode abranger e nem estender-se a tópicos, acordos ou cláusulas que 
+não se achem formalmente incorporados ao texto da decisão homologanda. Precedentes do STF e do STJ ... A 
+jurisprudência do Superior Tribunal de Justiça ... autoriza a homologação de sentença estrangeira que, decretando o 
+divórcio, convalida acordo celebrado pelos ex-cônjuges quanto à partilha de bens imóveis situados no Brasil ...” - SEC 
+11795, STJ.  
+ 
+E o imóvel situado aqui e a competência absoluta? STJ responde: 
+“... Não é possível a homologação de sentença estrangeira que dispõe sobre partilha de bens na hipótese em que não 
+há acordo na divisão de bem imóvel localizado no Brasil, mas sim determinação da justiça estrangeira da forma como 
+o bem seria partilhado”. 
+ 
+SEC 9531, STJ. “Não ofende a soberania nacional e a ordem pública o título judicial estrangeiro que dispõe acerca de 
+bem localizado no Brasil, o qual apenas tenha ratificado o acordo celebrado entre as partes e que não viole as regras 
+de direito interno brasileiro ...”. SEC 6894, STJ. 
+ 
+Direito muçulmano. Divórcio por repúdio (talak), pelo marido (unilateral); mulher ausente, sem qualquer 
+defesa/contraditório. Sentença estrangeira que ratifica o repúdio unilateral pelo marido. Não aceito. STF, SE 2574. E 
+SE 1914, STF: neste caso, além do repúdio, o divórcio foi feito por procurador; também NÃO homologado. Mas há 
+decisões pela HOMOLOGAÇÃO em caso de talak, quando a mulher requer a homologação: SE 2416, STF; 
+ 
+
+ 
+ 
+ 
+21 
+www.g7juridico.com.br 
+ 
+Casamento poligâmico/bigamia: ofende a ordem pública. Mas no Brasil concede direitos de alimentos aos filhos ou 
+esposas, mesmo que em casamentos muçulmanos (poligâmicos). 
+ 
+ATENÇÃO, caso específico de competência e interpretação da LINDB: “... A bigamia constitui causa de nulidade do ato 
+matrimonial, tanto pela legislação japonesa, como pela brasileira, mas, uma vez realizado o casamento no Brasil, não 
+pode ele ser desfeito por Tribunal de outro país, consoante dispõe o § 1º do art. 7º da Lei de Introdução ao Código 
+Civil. 2. Precedente do STF - SEC 2085. 3. Pedido de homologação negado”. 
+ 
+STF, Ext. 1375: “A possibilidade da conversão da pena de multa em prisão devido ao seu descumprimento, prevista no 
+ordenamento jurídico do Estado solicitante, não obsta a concessão da extradição, ainda que vedada no Brasil”. 
+Fundamentos: “... no caso em tela, a conversão não foi feita no Brasil, mas na Espanha. Nesse ponto, a regra geral é 
+que os atos praticados na origem, de acordo com a legislação da origem, são eficazes no Brasil, salvo se contrariarem 
+a ordem pública brasileira, à luz do art. 17 ... (LINDB)”. 
+ 
+“Não se constitui violação da ordem jurídica nacional a simples comunicação ao interessado de decisão que converteu 
+em pena de prisão a multa não paga” (AgRg na CR 15.242, Corte Especial, de 26/11/2020) 
+ 
+HDE 3518, STJ, 2021:“A homologação de sentença estrangeira está circunscrita à aferição de requisitos meramente 
+formais, além de verificação de inexistência de ofensa à soberania nacional, à dignidade da pessoa humana ou à ordem 
+pública, em consonância com o disposto nos arts. 963 e 964 do CPC e nos arts. 216-C, 216-D e 216-F do RISTJ, o que 
+não enseja o reexame de questões de mérito da decisão homologanda...” 
+ 
+Dívidas de jogo no exterior: EXECUTÁVEIS no Brasil. Vide: REsp/STJ nº 1.628.974. 
+ 
+2026. CPC/CC. Interesse jurídico e ordem pública. Processo sigiloso: Qualquer pessoa com interesse jurídico pode 
+requerer a homologação de decisão estrangeira (HDE), reafirma a Corte Especial. A HDE pode ser solicitada não apenas 
+pelas partes do processo original, mas também por qualquer pessoa que demonstre interesse jurídico direto na 
+decisão. O colegiado reconheceu a legitimidade de uma brasileira para requerer a homologação do divórcio anterior 
+de seu falecido marido, decretado por tribunal alemão, a fim de viabilizar a regularização de seu casamento, também 
+celebrado na Alemanha. Reconhecida a legitimidade de terceiro interessado para requerer a homologação de sentença 
+estrangeira. A medida permitiria, entre outros efeitos jurídicos, a utilização do sobrenome de casada e a renovação de 
+documentos oficiais, atualmente negados pelas autoridades consulares. Não houve acolhimento do pedido por 
+potencial violação de direitos fundamentais, especialmente em razão da aplicação imediata de direitos humanos, da 
+dignidade da pessoa humana e da liberdade de locomoção. 
+  
+
+ 
+ 
+ 
+22 
+www.g7juridico.com.br 
+ 
+Fraude à lei no direito internacional privado 
+ 
+A fraude à lei no DIPri (evasion of law ou fraude à la loi), também denominada criação fraudulenta dos elementos de 
+conexão (fraudulent creation of points of contact), ocorre quando as partes se aproveitam abusivamente de uma 
+norma de conflito e criam dolosamente um elemento de conexão para fugir da aplicação do direito interno, aplicando 
+direito estrangeiro mais vantajoso. O abuso na criação e mudança de elementos de conexão afronta a legalidade 
+internacional e a segurança jurídica. 
+ 
+Exemplos: mudança artificial da nacionalidade, da residência habitual, do domicílio ou do lugar do cumprimento da 
+obrigação, para atrair a aplicação de lei estrangeira mais favorável. 
+ 
+Teorias: a teoria da licitude e a teoria da ilicitude (que prepondera, com fundamento na ordem pública). A Convenção 
+Interamericana sobre Normas Gerais de DIPri, em seu art. 6.º, estabelece que não se aplicará como direito estrangeiro 
+o direito de um Estado-Parte quando artificiosamente se houver burlado os princípios fundamentais da lei de outro 
+Estado-Parte, ficando a juízo das autoridades competentes do Estado receptor determinar a intenção fraudulenta das 
+partes. 
+ 
+STF. ADC 51 (julgada em 2023): 
+ 
+STF: por maioria, conheceu da ADC e, no mérito, por unanimidade, julgou parcialmente procedente o pedido; 
+ 
+Declarou a constitucionalidade de dispositivos e a possibilidade de solicitação direta de dados e comunicações 
+eletrônicas das autoridades nacionais a empresas de tecnologia, art. 11 do Marco Civil da Internet e do art. 18 da 
+Convenção de Budapeste, ou seja, para casos de atividades de coleta e tratamento de dados no Brasil, de posse ou 
+controle dos dados por empresa com representação no Brasil e de crimes cometidos por pessoas no território nacional; 
+ 
+STF: comunicou a decisão ao Poder Legislativo e ao Poder Executivo, para que adotem as providências ao 
+aperfeiçoamento das leis, como LGPD; 
+ 
+Em síntese: permite que autoridades brasileiras solicitem dados e comunicações eletrônicas a provedores de internet 
+estrangeiros com sede ou representação no Brasil, sem a necessidade de seguir os protocolos internacionais de 
+cooperação, como o Acordo de Assistência Judiciária em Matéria Penal (MLAT, em inglês), utilizado em investigações 
+criminais envolvendo pessoas e bens nos EUA; 
+ 
+
+ 
+ 
+ 
+23 
+www.g7juridico.com.br 
+ 
+Consolidou o entendimento quanto ao art. 11 do Marco Civil da Internet (Lei 12.965/2014) e ao art. 18 da Convenção 
+de Budapeste (Decreto Legislativo nº 37/2021). 
+ 
+Art. 11: “Em qualquer operação de coleta, armazenamento, guarda e tratamento de registros, de dados pessoais ou 
+de comunicações por provedores de conexão e de aplicações de internet em que pelo menos um desses atos ocorra 
+em território nacional, deverão ser obrigatoriamente respeitados a legislação brasileira e os direitos à privacidade, à 
+proteção dos dados pessoais e ao sigilo das comunicações privadas e dos registros. § 1º O disposto no caput aplica-se 
+aos dados coletados em território nacional e ao conteúdo das comunicações, desde que pelo menos um dos terminais 
+esteja localizado no Brasil. (...)”; 
+ 
+STF: restringir a jurisdição brasileira na internet comprometeria a efetividade das investigações, com consequências 
+na apuração de crimes cibernéticos e com repercussões para a segurança pública e direitos fundamentais. Conexão 
+com o fenômeno da “territorialização” do ciberespaço, discutido no direito internacional (inclusive no privado).  
+ 

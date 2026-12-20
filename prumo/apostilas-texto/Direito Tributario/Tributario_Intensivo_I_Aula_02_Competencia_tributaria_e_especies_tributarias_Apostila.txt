@@ -1,0 +1,831 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+RENATO DE PRETTO 
+DIREITO TRIBUTÁRIO 
+AULA 2 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+Tema: Espécies tributárias (continuação) 
+Sumário: 
+● 
+Características principais da competência tributária 
+a) privativa ou exclusiva 
+b) indelegável  
+c) incaducável  
+d) irrenunciável 
+e) de exercício facultativo  
+● 
+Classificação e regra-matriz das espécies tributárias 
+● 
+Sistema constitucional tributário 
+● 
+Classificação dos tributos 
+● 
+Espécies tributárias 
+ 
+ 
+ 
+Bloco 1 
+ 
+Relembrando 
+O professor destaca que, na primeira aula, o aluno viu os temas relativos ao Estado e ao poder de tributar; o histórico do 
+direito tributário; e o Sistema Tributário Nacional. 
+ 
+O Sistema Tributário Nacional se encontra disciplinado entre os arts. 145 a 162 da CF. 
+ 
+O objetivo principal do Sistema Tributário Nacional na CF é o estudo do conjunto de normas jurídicas que visa a ação 
+estatal de exigir tributos. 
+ 
+O professor iniciou, na aula 1, os estudos da competência tributária (aptidão para criar tributos). 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+Continuação: 
+ 
+(v) Características principais da competência tributária: 
+a) Privativa ou exclusiva (art. 6º, p.ú., CTN): a competência do ente é prevista na CRFB/88 (exemplo: art. 153, VII, da 
+CRFB/88 - apenas a União pode criar o imposto sobre grandes fortunas). 
+ 
+CTN, art. 6º: “A atribuição constitucional de competência tributária compreende a competência legislativa plena, 
+ressalvadas as limitações contidas na Constituição Federal, nas Constituições dos Estados e nas Leis Orgânicas do Distrito 
+Federal e dos Municípios, e observado o disposto nesta Lei. 
+Parágrafo único. Os tributos cuja receita seja distribuída, no todo ou em parte, a outras pessoas jurídicas de direito público 
+pertencerá à competência legislativa daquela a que tenham sido atribuídos.” 
+ 
+✔ A aptidão para criar tributos é discriminada pela CF. Ela não se altera simplesmente pelo fato de que a receita do 
+tributo seja distribuída, no todo ou em parte, a outras pessoas jurídicas de direito público. 
+✔ Ver arts. 157 a 159 da CF. 
+ 
+Art. 157. Pertencem aos Estados e ao Distrito Federal: 
+I - o produto da arrecadação do imposto da União sobre renda e proventos de qualquer natureza, incidente na fonte, 
+sobre rendimentos pagos, a qualquer título, por eles, suas autarquias e pelas fundações que instituírem e mantiverem; 
+II - vinte por cento do produto da arrecadação do imposto que a União instituir no exercício da competência que lhe é 
+atribuída pelo art. 154, I. 
+ 
+ Art. 158. Pertencem aos Municípios: 
+I - o produto da arrecadação do imposto da União sobre renda e proventos de qualquer natureza, incidente na fonte, 
+sobre rendimentos pagos, a qualquer título, por eles, suas autarquias e pelas fundações que instituírem e mantiverem; 
+II - cinqüenta por cento do produto da arrecadação do imposto da União sobre a propriedade territorial rural, 
+relativamente aos imóveis neles situados, cabendo a totalidade na hipótese da opção a que se refere o art. 153, § 4º, III;         
+(Redação dada pela Emenda Constitucional nº 42, de 19.12.2003) 
+III - 50% (cinquenta por cento) do produto da arrecadação do imposto do Estado sobre a propriedade de veículos 
+automotores licenciados em seus territórios e, em relação a veículos aquáticos e aéreos, cujos proprietários sejam 
+domiciliados em seus territórios;     (Redação dada pela Emenda Constitucional nº 132, de 2023) 
+IV - 25% (vinte e cinco por cento):       (Redação dada pela Emenda Constitucional nº 132, de 2023) 
+a) do produto da arrecadação do imposto do Estado sobre operações relativas à circulação de mercadorias e sobre 
+prestações de serviços de transporte interestadual e intermunicipal e de comunicação;      (Incluído pela Emenda 
+Constitucional nº 132, de 2023)   (Vide Emenda Constitucional nº 132, de 2023)  Vigência 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+b) do produto da arrecadação do imposto previsto no art. 156-A distribuída aos Estados.       (Incluído pela Emenda 
+Constitucional nº 132, de 2023) 
+§ 1º As parcelas de receita pertencentes aos Municípios mencionadas no inciso IV, "a", serão creditadas conforme os 
+seguintes critérios:      (Incluído pela Emenda Constitucional nº 132, de 2023) 
+ 
+I - 65% (sessenta e cinco por cento), no mínimo, na proporção do valor adicionado nas operações relativas à circulação de 
+mercadorias e nas prestações de serviços, realizadas em seus territórios;     (Redação dada pela Emenda Constitucional nº 
+108, de 2020) 
+II - até 35% (trinta e cinco por cento), de acordo com o que dispuser lei estadual, observada, obrigatoriamente, a 
+distribuição de, no mínimo, 10 (dez) pontos percentuais com base em indicadores de melhoria nos resultados de 
+aprendizagem e de aumento da equidade, considerado o nível socioeconômico dos educandos.        (Redação dada pela 
+Emenda Constitucional nº 108, de 2020) 
+§ 2º As parcelas de receita pertencentes aos Municípios mencionadas no inciso IV, "b", serão creditadas conforme os 
+seguintes critérios:     (Incluído pela Emenda Constitucional nº 132, de 2023) 
+I - 80% (oitenta por cento) na proporção da população;      (Incluído pela Emenda Constitucional nº 132, de 2023) 
+II - 10% (dez por cento) com base em indicadores de melhoria nos resultados de aprendizagem e de aumento da equidade, 
+considerado o nível socioeconômico dos educandos, de acordo com o que dispuser lei estadual;    (Incluído pela Emenda 
+Constitucional nº 132, de 2023) 
+III - 5% (cinco por cento) com base em indicadores de preservação ambiental, de acordo com o que dispuser lei estadual;     
+(Incluído pela Emenda Constitucional nº 132, de 2023) 
+IV - 5% (cinco por cento) em montantes iguais para todos os Municípios do Estado.     (Incluído pela Emenda Constitucional 
+nº 132, de 2023) 
+ 
+Art. 159. A União entregará:         (Vide Emenda Constitucional nº 55, de 2007) 
+I - do produto da arrecadação dos impostos sobre renda e proventos de qualquer natureza e sobre produtos 
+industrializados e do imposto previsto no art. 153, VIII, 50% (cinquenta por cento), da seguinte forma:      (Redação dada 
+pela Emenda Constitucional nº 132, de 2023) 
+a) vinte e um inteiros e cinco décimos por cento ao Fundo de Participação dos Estados e do Distrito Federal;      (Vide Lei 
+Complementar nº 62, de 1989)         (Regulamento) 
+b) vinte e dois inteiros e cinco décimos por cento ao Fundo de Participação dos Municípios;      (Vide Lei Complementar nº 
+62, de 1989)         (Regulamento) 
+c) três por cento, para aplicação em programas de financiamento ao setor produtivo das Regiões Norte, Nordeste e 
+Centro-Oeste, através de suas instituições financeiras de caráter regional, de acordo com os planos regionais de 
+desenvolvimento, ficando assegurada ao semi-árido do Nordeste a metade dos recursos destinados à Região, na forma 
+que a lei estabelecer;     (Regulamento) 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+d) um por cento ao Fundo de Participação dos Municípios, que será entregue no primeiro decêndio do mês de dezembro 
+de cada ano;         (Incluído pela Emenda Constitucional nº 55, de 2007) 
+e) 1% (um por cento) ao Fundo de Participação dos Municípios, que será entregue no primeiro decêndio do mês de julho 
+de cada ano;         (Incluída pela Emenda Constitucional nº 84, de 2014) 
+ 
+f) 1% (um por cento) ao Fundo de Participação dos Municípios, que será entregue no primeiro decêndio do mês de 
+setembro de cada ano;        (Incluído pela Emenda Constitucional nº 112, de 2021)      Produção de efeitos 
+II - do produto da arrecadação do imposto sobre produtos industrializados e do imposto previsto no art. 153, VIII, 10% 
+(dez por cento) aos Estados e ao Distrito Federal, proporcionalmente ao valor das respectivas exportações de produtos 
+industrializados;     (Redação dada pela Emenda Constitucional nº 132, de 2023) 
+III - do produto da arrecadação da contribuição de intervenção no domínio econômico prevista no art. 177, § 4º, 29% 
+(vinte e nove por cento) para os Estados e o Distrito Federal, distribuídos na forma da lei, observadas as destinações a 
+que se referem as alíneas "c" e "d" do inciso II do referido parágrafo.  (Redação dada pela Emenda Constitucional nº 132, 
+de 2023) 
+§ 1º Para efeito de cálculo da entrega a ser efetuada de acordo com o previsto no inciso I, excluir-se-á a parcela da 
+arrecadação do imposto de renda e proventos de qualquer natureza pertencente aos Estados, ao Distrito Federal e aos 
+Municípios, nos termos do disposto nos arts. 157, I, e 158, I. 
+§ 2º A nenhuma unidade federada poderá ser destinada parcela superior a vinte por cento do montante a que se refere 
+o inciso II, devendo o eventual excedente ser distribuído entre os demais participantes, mantido, em relação a esses, o 
+critério de partilha nele estabelecido. 
+§ 3º Os Estados entregarão aos respectivos Municípios 25% (vinte e cinco por cento) dos recursos que receberem nos 
+termos do inciso II docaputdeste artigo, observados os critérios estabelecidos no art. 158, § 1º, para a parcela relativa ao 
+imposto sobre produtos industrializados, e no art. 158, § 2º, para a parcela relativa ao imposto previsto no art. 153, VIII.       
+(Redação dada pela Emenda Constitucional nº 132, de 2023) 
+§ 4º Do montante de recursos de que trata o inciso III que cabe a cada Estado, vinte e cinco por cento serão destinados 
+aos seus Municípios, na forma da lei a que se refere o mencionado inciso.         (Incluído pela Emenda Constitucional nº 
+42, de 19.12.2003) 
+ 
+✔ Se, exemplificativamente, um determinado imposto federal é compartilhado com o estado, isso não faz com que 
+a competência tributária seja atribuída ao estado. 
+✔ O professor destaca que, no caso do IGF, o fato de a União não ter feito, até hoje, a sua disciplina não significa 
+que ela perdeu a competência para tal. 
+ 
+- Parte da doutrina atribui aos impostos, às taxas e às contribuições de melhoria a natureza de competência tributária 
+comum, uma vez que, em tese, podem ser criados por todos os entes federados. Entretanto, o professor ressalta que 
+todos os entes federativos somente podem instituir os tributos que estão na CF, da forma como estão lá dispostos. 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+Obs.: o art. 145 da CF indica que os impostos, as taxas e as contribuições de melhoria podem ser de competência da 
+União, dos estados, do DF e dos municípios (competência tributária comum).  
+ 
+* Cuidado: IBS (imposto de competência compartilhada estadual/distrital/municipal – cobrança definitivamente em 2033. 
+✔ A criação foi feita pela União pela LC 14/2025. 
+ 
+Súmula nº 69, STF. “A constituição estadual não pode estabelecer limite para o aumento de tributos municipais.” 
+✔ Trata-se de súmula antiga, mas altamente cobrada em concursos, por ser compatível com a CF. 
+ 
+- Atenção:  
+1) art. 147, CF (competência múltipla ou cumulativa da União em Territórios) 
+Se vier a existir um território, a união, no território, cobrará os impostos federais e estaduais. Se não houver municípios, 
+a União também poderá exigir impostos municipais. 
+ 
+CF, Art. 147. Competem à União, em Território Federal, os impostos estaduais e, se o Território não for dividido em 
+Municípios, cumulativamente, os impostos municipais; ao Distrito Federal cabem os impostos municipais. 
+ 
+ 
+2.1) bis in idem ou bitributação econômica (um ente exigindo dois tributos sobre o mesmo fato gerador):  
+ 
+ 
+ 
+ 
+- PIS e COFINS: art. 195, I, “b”, CF – receita ou faturamento;  
+ 
+ 
+ 
+ 
+- II e IPI-Importação;  
+ 
+ 
+ 
+ 
+- art. 154, II, CF 
+ 
+ 2.2) bitributação ou bitributação jurídica (dois entes federados cobram tributos pelo mesmo fato gerador): 
+ 
+ 
+ 
+ 
+- Regra: não há solidariedade tributária ativa (art. 164, III, CTN); 
+ 
+ 
+ 
+ 
+- Exemplos: art. 154, II, CF e bitributação internacional. 
+ 
+Obs.: o professor destaca que existe a solidariedade tributária passiva (entre devedores). O CTN não disciplina a 
+solidariedade tributária passiva. 
+ 
+Exceção: art. 154, II da CF – impostos extraordinários de guerra. A titularidade do imóvel urbano pode dar ensejo ao IPTU 
+e ao IEG. Trata-se de bitributação autorizada pelo texto constitucional. 
+ 
+Na tributação internacional também pode haver, em tese, a bitributação. 
+Exemplo: o Brasil não possui nenhuma espécie de acordo ou tratado internacional com o país X. Ocorre que a renda obtida 
+pela pessoa Y no Brasil é remetida ao país X. Neste caso, há a incidência de imposto de renda aqui e no estrangeiro. 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+b) indelegável (art. 7º, CTN) (≠ capacidade tributária ativa) 
+Não é possível delegar a criação de tributos. 
+Ex.: A União não pode delegar a criação do IGF para estados ou municípios. 
+ 
+Bloco 2 
+Cuidado: a capacidade tributária ativa (cobrança do tributo) é delegável. 
+A capacidade tributária ativa é lógica e cronologicamente posterior à competência tributária. 
+ 
+Art. 7º, CTN. A competência tributária é indelegável, salvo atribuição das funções de arrecadar ou fiscalizar tributos, ou 
+de executar leis, serviços, atos ou decisões administrativas em matéria tributária, conferida por uma pessoa jurídica de 
+direito público a outra, nos termos do § 3º do artigo 18 da Constituição. (trata-se da CF 1946) 
+§ 1º A atribuição compreende as garantias e os privilégios processuais que competem à pessoa jurídica de direito público 
+que a conferir. (execução fiscal) 
+§ 2º A atribuição pode ser revogada, a qualquer tempo, por ato unilateral da pessoa jurídica de direito público que a tenha 
+conferido. (Antes, a União delegava a cobrança do INSS) 
+§ 3º Não constitui delegação de competência o cometimento, a pessoas de direito privado, do encargo ou da função de 
+arrecadar tributos. (A empresa retém o imposto de renda devido pelo empregado) 
+ 
+Obs.: A ressalva do caput não se refere à competência tributária, mas sim à capacidade tributária ativa (cobrança). 
+ 
+c) incaducável (≠ capacidade tributária ativa) – Não há prazo para a criação do tributo.  
+Exemplo: o IGF não foi criado ainda, mas pode ser criado a qualquer momento. 
+● O que é incaducável é o exercício da competência tributária. A capacidade tributária ativa se submete a prazo. 
+ 
+d) irrenunciável – Quem recebe a delegação da CF, não pode abrir mão da competência. 
+Exemplo: o município não pode renunciar à criação do IPTU. 
+ 
+e) de exercício facultativo (art. 8º, CTN) – O ente federado que recebeu a competência para a criação do tributo não é 
+obrigado a criá-lo. 
+ 
+ 
+- Exceção: ICMS (art. 155, § 2º, XII, g, CF) – Não criar ICMS seria benefício fiscal e poderia ensejar guerra fiscal. 
+Assim sendo, esse benefício só poderia ser estabelecido por LC federal. 
+ 
+ 
+- Constitucionalidade do art. 11, p.ú., LC nº 101/00 (STF, ADI 2238) - A LRF traz penalidade para quem não cria 
+todos os impostos de sua competência. Essa lei foi considerada constitucional. 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+ 
+- IGF e STF, ADO 55 (aguardar julgamento!) – Há uma ADO no STF, apontando a omissão da União pela não criação 
+do IGF. 
+Será necessário aguardar o julgamento da ADO. 
+ 
+CTN, art. 8º: “O não-exercício da competência tributária não a defere a pessoa jurídica de direito público diversa daquela 
+a que a Constituição a tenha atribuído.” 
+ 
+(2024/Instituto Access/Prefeitura de Domingos Martins – ES/Auditor Fiscal de Tributos Municipais) A competência 
+tributária é um poder ou uma atribuição facultativa conferida pela Constituição Federal aos entes federativos, por meio 
+da qual eles estão autorizados a instituir determinados tributos em seu território. De acordo com a ordem jurídica 
+tributária positivada, salvo atribuição das funções de arrecadar ou fiscalizar tributos, ou de executar leis, serviços, atos ou 
+decisões administrativas em matéria tributária, conferida por uma pessoa jurídica de direito público a outra, a 
+competência tributária é 
+A) renunciável.  
+B) indelegável.  
+C) inalienável. 
+D) intransmissível. 
+Gabarito: B 
+ 
+Bloco 3 
+ 
+CLASSIFICAÇÃO E REGRA-MATRIZ DAS ESPÉCIES TRIBUTÁRIAS 
+SISTEMA CONSTITUCIONAL TRIBUTÁRIO (arts. 145/162, CF) 
+ 
+CF na área tributária (“a Constituição não criou tributo”): 
+1- Discriminou competências tributárias; 
+2- Classificou os tributos em espécies e subespécies; 
+3- Traçou a regra-matriz das várias espécies e subespécies tributárias; 
+4- Apontou as limitações ao “poder de tributar” (“Estatuto do Contribuinte”); 
+5- Delimitou a repartição de receitas tributárias (arts. 157/162, CF).  
+ 
+ESPÉCIES TRIBUTÁRIAS – CF 88 
+O STF entende que a CRFB/88 adota a teoria pentapartida, existindo, portanto, cinco espécies tributárias. 
+✔ Obs.: o professor destaca que alguns doutrinadores falam sobre teoria dupla, teoria tripartida (adotada no CTN 
+de 1966), teoria quadripartida e teoria com seis espécies. 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+- Adoção da teoria pentapartida ou pentapartite ou quinquipartite ou quinquipartida (STF, RE 146.733): 
+1) Impostos (art. 145, I) – U, E, DF e M; 
+2) Taxas (art. 145, II) - U, E, DF e M; 
+3) Contribuição de Melhoria (art. 145, III) - U, E, DF e M; 
+4) Empréstimos Compulsórios (art. 148) – somente a União pode instituir empréstimos compulsórios (por LC). 
+5) Contribuições Especiais (art. 149 e art. 149-A):  
+As contribuições especiais se subdividem em quatro espécies: 
+ 
+✔ A competência para a criação de impostos, taxas e contribuições de melhoria é da União, dos estados, do DF e 
+municípios. Trata-se de competência comum. 
+✔ Só a União pode instituir empréstimos compulsórios. 
+ 
+As contribuições especiais se encontram assim divididas: 
+5.1) Sociais: - gerais – só U; 
+ 
+ 
+ 
+ 
+    
+ 
+ - de seguridade social (*) – regra: U; 
+5.2) de intervenção no domínio econômico – só U; 
+5.3) de interesse de categorias profissionais/econômicas – só U;  
+5.4) Contribuição para o custeio, a expansão e a melhoria do serviço de iluminação pública e de sistemas de 
+monitoramento para segurança e preservação de logradouros públicos (art. 149-A – ver EC 132/23) – M e DF. 
+(5.5 – CEPPS – art. 136, ADCT) – Trata-se de contribuição provisória. 
+ 
+✔ As 3 primeiras contribuições se concretizam pelo art. 149, caput da CF. 
+✔ A quarta contribuição sofreu alteração no art. 149-A – ver EC 132/23. Trata-se de contribuição estadual e tem 
+prazo para ser cobrado. 
+ 
+ADCT, art. 136. Os Estados que possuíam, em 30 de abril de 2023, fundos destinados a investimentos em obras de 
+infraestrutura e habitação e financiados por contribuições sobre produtos primários e semielaborados estabelecidas 
+como condição à aplicação de diferimento, regime especial ou outro tratamento diferenciado, relativos ao imposto de 
+que trata o art. 155, II, da Constituição Federal, poderão instituir contribuições semelhantes, não vinculadas ao referido 
+imposto, observado que:     (Incluído pela Emenda Constitucional nº 132, de 2023) 
+I - a alíquota ou o percentual de contribuição não poderão ser superiores e a base de incidência não poderá ser mais 
+ampla que os das respectivas contribuições vigentes em 30 de abril de 2023;     (Incluído pela Emenda Constitucional nº 
+132, de 2023) 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+II - a instituição de contribuição nos termos deste artigo implicará a extinção da contribuição correspondente, vinculada 
+ao imposto de que trata o art. 155, II, da Constituição Federal, vigente em 30 de abril de 2023;     (Incluído pela Emenda 
+Constitucional nº 132, de 2023) 
+III - a destinação de sua receita deverá ser a mesma das contribuições vigentes em 30 de abril de 2023;     (Incluído pela 
+Emenda Constitucional nº 132, de 2023) 
+IV - a contribuição instituída nos termos do caput será extinta em 31 de dezembro de 2043.     (Incluído pela Emenda 
+Constitucional nº 132, de 2023) 
+Parágrafo único. As receitas das contribuições mantidas nos termos deste artigo não serão consideradas como receita do 
+respectivo Estado para fins do disposto nos arts. 130, II, "b", e 131, § 2º, I, "b", deste Ato das Disposições Constitucionais 
+Transitórias.    (Incluído pela Emenda Constitucional nº 132, de 2023) 
+ 
+5.1) Sociais (art. 149, caput, CF):  
+- Gerais – só U;  
+ 
+ 
+ 
+    
+ 
+- De seguridade social (*) – regra: U (art. 194 da CF – Saúde, assistência social e previdência social). - São contribuições 
+destinadas à seguridade social.  
+Obs.: contribuição social geral é toda e qualquer contribuição destinada à área social, diversa da seguridade social. 
+Exemplo: contribuição do salário-educação. 
+ 
+CF, art. 149: “Compete exclusivamente à União instituir contribuições sociais, de intervenção no domínio econômico e de 
+interesse das categorias profissionais ou econômicas, como instrumento de sua atuação nas respectivas áreas, observado 
+o disposto nos arts. 146, III, e 150, I e III, e sem prejuízo do previsto no art. 195, § 6º, relativamente às contribuições a que 
+alude o dispositivo. 
+§ 1º A União, os Estados, o Distrito Federal e os Municípios instituirão, por meio de lei, contribuições para custeio de 
+regime próprio de previdência social, cobradas dos servidores ativos, dos aposentados e dos pensionistas, que poderão 
+ter alíquotas progressivas de acordo com o valor da base de contribuição ou dos proventos de aposentadoria e de 
+pensões.          (Redação dada pela Emenda Constitucional nº 103, de 2019)    (Vigência” 
+ 
+✔ A seguridade social abrange saúde, assistência social e previdência social. 
+✔ A contribuição social geral é voltada para a área social e é distinta das áreas da saúde, assistência social e 
+previdência social. 
+ 
+✔ Exceção: O art. 149, §1º da CRFB/88 permite a instituição de contribuições previdenciárias por E, DF e M em 
+relação a servidores ativos, inativos e pensionistas. 
+ 
+5.2) de intervenção no domínio econômico - CIDE (art. 149, caput, CF) – só U; 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+A CIDE tem que ser conjugada com o art. 170 da CF. A CIDE serve para concretizar os princípios da ordem econômica do 
+art. 170, incisos. 
+Exemplo: a contribuição para o INCRA é CIDE. 
+ 
+CF, art. 170: “A ordem econômica, fundada na valorização do trabalho humano e na livre iniciativa, tem por fim assegurar 
+a todos existência digna, conforme os ditames da justiça social, observados os seguintes princípios: 
+I - soberania nacional; 
+II - propriedade privada; 
+III - função social da propriedade; 
+IV - livre concorrência; 
+V - defesa do consumidor; 
+VI - defesa do meio ambiente, inclusive mediante tratamento diferenciado conforme o impacto ambiental dos produtos 
+e serviços e de seus processos de elaboração e prestação;         (Redação dada pela Emenda Constitucional nº 42, de 
+19.12.2003) 
+VII - redução das desigualdades regionais e sociais; 
+VIII - busca do pleno emprego; 
+IX - tratamento favorecido para as empresas de pequeno porte constituídas sob as leis brasileiras e que tenham sua sede 
+e administração no País.         (Redação dada pela Emenda Constitucional nº 6, de 1995) 
+Parágrafo único. É assegurado a todos o livre exercício de qualquer atividade econômica, independentemente de 
+autorização de órgãos públicos, salvo nos casos previstos em lei.            (Vide Lei nº 13.874, de 2019) 
+ 
+5.3) de interesse de categorias profissionais/econômicas (art. 149, caput, CF) – só U;  
+ 
+5.4) Contribuição para o custeio, a expansão e a melhoria do serviço de iluminação pública e de sistemas de 
+monitoramento para segurança e preservação de logradouros públicos (art. 149-A – ver EC 132/23) – M e DF. 
+✔ Este dispositivo teve uma extensão de sua base econômica, abrangendo os sistemas de monitoramento para 
+segurança e preservação de logradouros públicos (competência municipal ou distrital).  
+ 
+ 
+- Competência dos Estados, Municípios e DF, no que tange às contribuições, apenas sobre previdência de seus 
+servidores: 
+Cuidado: somente a contribuição previdenciária, no caso de servidores ativos, inativos e pensionistas, será de 
+competência da União, estados, DF e municípios. 
+ 
+Art. 149, § 1º, da CF (EC 103/19). A União, os Estados, o Distrito Federal e os Municípios instituirão, por meio de lei, 
+contribuições para custeio de regime próprio de previdência social, cobradas dos servidores ativos, dos aposentados e 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+dos pensionistas, que poderão ter alíquotas progressivas de acordo com o valor da base de contribuição ou do benefício 
+recebido. 
+ 
+- Contribuição pelo Estado sobre prestação de serviços médicos, hospitalares, odontológicos e farmacêuticos? 
+Inconstitucionalidade (*) 
+ 
+STF: O art. 149, caput, da Constituição atribui à União a competência exclusiva para a instituição de contribuições sociais, 
+de intervenção no domínio econômico e de interesse das categorias profissionais e econômicas. Essa regra contempla 
+duas exceções, contidas nos arts. 149, § 1º, e 149-A, da Constituição. À exceção desses dois casos, aos Estados-membros 
+não foi atribuída competência para a instituição de contribuição, seja qual for a sua finalidade. A competência, privativa 
+ou concorrente, para legislar sobre determinada matéria não implica automaticamente a competência para a instituição 
+de tributos. Os entes federativos somente podem instituir os impostos e as contribuições que lhes foram expressamente 
+outorgados pela Constituição. Os Estados-membros podem instituir apenas contribuição que tenha por finalidade o 
+custeio do regime de previdência de seus servidores. A expressão "regime previdenciário" não abrange a prestação de 
+serviços médicos, hospitalares, odontológicos e farmacêuticos. 
+[STF, RE 573.540, rel. min. Gilmar Mendes, j. 14-4-2010, P, DJE de 11-6-2010, Tema 55.]  
+Vide ADI 3.106, rel. min. Eros Grau, j. 14-4-2010, P, DJE de 24-9-2010. 
+ 
+É inconstitucional preceito de lei estadual que institui contribuição compulsória de bombeiros e policiais militares 
+estaduais para compor fundo de assistência, com o objetivo de custear serviços de saúde a eles prestados. Contudo, o 
+legislador estadual pode estabelecer contribuição facultativa com o aludido fim. (STF. Plenário. ADI 5368/TO, Rel. Min. 
+Dias Toffoli, julgado em 28/10/2022 - Informativo 1074). 
+ 
+5.5 *Contribuição estadual sobre produtos primários e semielaborados (Cepps): 
+Trata-se de contribuição estadual sobre produtos primários e semielaborados. Essa contribuição apenas pode ser criada 
+por estados que tinham fundo derivado de benefícios, concedidos a título de ICMS até abril de 2023 
+ 
+Art. 136, ADCT. Os Estados que possuíam, em 30 de abril de 2023, fundos destinados a investimentos em obras de 
+infraestrutura e habitação e financiados por contribuições sobre produtos primários e semielaborados estabelecidas 
+como condição à aplicação de diferimento, regime especial ou outro tratamento diferenciado, relativos ao imposto de 
+que trata o art. 155, II, da Constituição Federal, poderão instituir contribuições semelhantes, não vinculadas ao referido 
+imposto, observado que: 
+I - a alíquota ou o percentual de contribuição não poderão ser superiores e a base de incidência não poderá ser mais 
+ampla que os das respectivas contribuições vigentes em 30 de abril de 2023; 
+II - a instituição de contribuição nos termos deste artigo implicará a extinção da contribuição correspondente, vinculada 
+ao imposto de que trata o art. 155, II, da Constituição Federal, vigente em 30 de abril de 2023; 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+III - a destinação de sua receita deverá ser a mesma das contribuições vigentes em 30 de abril de 2023; 
+IV - a contribuição instituída nos termos do caput será extinta em 31 de dezembro de 2043. 
+Parágrafo único. As receitas das contribuições mantidas nos termos deste artigo não serão consideradas como receita do 
+respectivo Estado para fins do disposto nos arts. 130, II, "b", e 131, § 2º, I, "b", deste Ato das Disposições Constitucionais 
+Transitórias." 
+ 
+Bloco 4 
+ 
+Atenção: O professor inicia o 4º bloco retomando as contribuições especiais. Assim sendo, as observações foram 
+colocadas acima, nos respectivos tópicos. 
+ 
+Classificação dos tributos 
+O professor destaca que existem tributos vinculados e não vinculados (a uma prestação estatal); 
+Exemplo: imposto é tributo não vinculado. Taxas e contribuições de melhoria são tributos vinculados. 
+ 
+- Impostos: tributo não vinculado a uma atividade estatal; 
+Exemplo: o IPVA não se vincula a prestação estatal específica e não está destinado à conservação de rodovias públicas. 
+ 
+- Taxas e contribuição de melhoria: tributos vinculados; 
+Obs.: A vinculação se refere à existência de prestação estatal. 
+ 
+✔ A taxa possui vinculação direta (exercício do poder de polícia ou prestação de serviço público específico e 
+divisível). 
+✔ A contribuição de melhoria é paga mediante a execução de obra pública. 
+ 
+- Empréstimos Compulsórios e Contribuições Especiais: tributos qualificados pela finalidade ou pela destinação. 
+Obs.: Estes dois tipos não eram tributos antes. Com a CF/1988, houve a inserção deles. 
+Os empréstimos compulsórios e as contribuições especiais são tributos qualificados pela finalidade ou pela destinação, 
+de forma que não são classificados como vinculados ou não vinculados. 
+Exemplo: CIP – contribuição de iluminação pública. 
+ 
+- Art. 4º, CTN: derrogação (revogação parcial): 
+▪ Recepção quanto aos impostos, taxas e contribuição de melhoria (art. 5º, CTN); 
+▪ Não recepcionado quanto aos empréstimos compulsórios e às contribuições especiais, haja vista a relevância da 
+destinação legal da arrecadação desses dois tributos. 
+ 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+CTN, art. 4º. “A natureza jurídica específica do tributo é determinada pelo fato gerador da respectiva obrigação, sendo 
+irrelevantes para qualificá-la: 
+I - a denominação e demais características formais adotadas pela lei; 
+II - a destinação legal do produto da sua arrecadação.” 
+ 
+Atenção: O art. 4º do CTN é válido de acordo com o art. 5º do CTN (interpretação sistemática). Para impostos, taxas e 
+contribuições de melhoria, aplica-se a literalidade do CTN. 
+ 
+CTN, art. 5º Os tributos são impostos, taxas e contribuições de melhoria. 
+ 
+Questão de concurso: 
+(CESPE / CEBRASPE - 2021 / PGE-PB / Procurador) Consoante as regras do Código Tributário Nacional (CTN), a natureza 
+jurídica específica dos tributos leva em consideração o fato gerador da obrigação tributária. Esse dispositivo do Código 
+distingue  
+A) os impostos das taxas e das contribuições de melhoria.  
+B) as taxas das contribuições de melhoria e das contribuições sociais. 
+C) as contribuições de melhoria das contribuições sociais e dos empréstimos compulsórios. 
+D) as contribuições sociais dos empréstimos compulsórios e dos impostos. 
+E) os empréstimos compulsórios dos impostos e das taxas. 
+GABARITO: A. 
+ 
+ESPÉCIES TRIBUTÁRIAS – CF 88 
+O STF entende que a CRFB/88 adota a teoria pentapartida, existindo, portanto, cinco espécies tributárias. 
+ 
+- Adoção da teoria pentapartida ou pentapartite ou quinquipartite ou quinquipartida: 
+1) Impostos (art. 145, I) – U, E, DF e M; 
+2) Taxas (art. 145, II) - U, E, DF e M; 
+3) Contribuição de Melhoria (art. 145, III) - U, E, DF e M; 
+4) Empréstimos Compulsórios (art. 148) – só a União pode instituir empréstimos compulsórios. 
+5) Contribuições Especiais (art. 149 e art. 149-A):  
+ 
+✔ As 3 primeiras espécies tributárias se diferenciam pela existência ou não de atuação estatal. 
+✔ Os impostos são tributos não vinculados a uma atribuição estatal; as taxas e contribuições de melhoria são 
+tributos vinculados a uma atuação estatal. 
+✔ Os empréstimos compulsórios e contribuições especiais são tributos finalísticos (finalidade ou destinação). 
+ 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+Art. 4º, CTN. A natureza jurídica específica do tributo é determinada pelo fato gerador da respectiva obrigação, sendo 
+irrelevantes para qualificá-la: 
+I - a denominação e demais características formais adotadas pela lei; 
+II - a destinação legal do produto da sua arrecadação. 
+ 
+✔ O art. 4º foi recepcionado pela CF/1988 para as 3 espécies tributárias presentes no art. 145 da CF. 
+ 
+(CESPE / CEBRASPE - 2021 / PGE-PB / Procurador) Consoante as regras do Código Tributário Nacional (CTN), a natureza 
+jurídica específica dos tributos leva em consideração o fato gerador da obrigação tributária. Esse dispositivo do Código 
+distingue  
+A) os impostos das taxas e das contribuições de melhoria.  
+B) as taxas das contribuições de melhoria e das contribuições sociais. 
+C) as contribuições de melhoria das contribuições sociais e dos empréstimos compulsórios. 
+D) as contribuições sociais dos empréstimos compulsórios e dos impostos. 
+E) os empréstimos compulsórios dos impostos e das taxas. 
+GABARITO: A 
+ 
+ESPÉCIES TRIBUTÁRIAS 
+ 
+IMPOSTOS (arts. 16 e ss., CTN) 
+(i) Conceito – art. 16, CTN: trata-se de tributo não vinculado à atuação estatal. 
+ 
+CTN, art. 16. “Imposto é o tributo cuja obrigação tem por fato gerador uma situação independente de qualquer atividade 
+estatal específica, relativa ao contribuinte.” (tributo não vinculado – Exemplo: IPVA – Não está vinculado às condições 
+das estradas) 
+ 
+- comportamento ou situação vinculada ao contribuinte. 
+Para a incidência de imposto, não importa a atuação estatal. O que interessa é a situação/comportamento na qual o 
+contribuinte se encontra. 
+Exemplo: IPTU incide no dia 1º de janeiro para o proprietário de imóvel urbano. 
+ 
+Art. 16, CTN. Imposto é o tributo cuja obrigação tem por fato gerador uma situação independente de qualquer atividade 
+estatal específica, relativa ao contribuinte. 
+ 
+(ii) O imposto possui caráter contributivo (≠ taxas e contribuição de melhoria, as quais detêm caráter retributivo ou 
+comutativo): o pagamento do imposto é realizado com fundamento no princípio da contribuição. 
+ 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+A taxa, por sua vez, tem caráter retributivo, porque se refere a um serviço prestado. 
+ 
+(iii) Princípio informador: capacidade contributiva (art. 145, § 1º, CF) - possível aplicação, porém, do princípio da 
+capacidade contributiva a todas as espécies tributárias (STF, RE 176.382); 
+ 
+CF/88, Art. 145, § 1º. “Sempre que possível, os impostos terão caráter pessoal e serão graduados segundo a capacidade 
+econômica do contribuinte, facultado à administração tributária, especialmente para conferir efetividade a esses 
+objetivos, identificar, respeitados os direitos individuais e nos termos da lei, o patrimônio, os rendimentos e as atividades 
+econômicas do contribuinte.” 
+ 
+- O princípio da capacidade contributiva observa a capacidade do contribuinte - aquele que possui maior capacidade 
+realiza pagamento maior quando comparado àquele que possui menor condição econômica (exemplo: alíquotas 
+diferenciadas do imposto sobre a renda – pessoa física). 
+ 
+- O STF entende que o princípio da capacidade contributiva, por ser um princípio geral, deve ser aplicado sempre que 
+possível a todas as espécies tributárias e não apenas aos impostos. 
+ 
+✔ O professor explica que é muito mais fácil aferir a capacidade econômica do contribuinte por meio dos impostos. 
+ 
+Questão de concurso: 
+(CESPE / CEBRASPE – 2022/Prefeitura de Maringá – PR/Procurador Municipal) Segundo a Constituição Federal de 1988, 
+a espécie tributária que, sempre que possível, será graduada conforme a capacidade econômica do contribuinte 
+corresponde aos(às) 
+A) impostos. 
+B) taxas. 
+C) contribuições especiais. 
+D) contribuições de melhoria. 
+E) empréstimos compulsórios. 
+Gabarito: A 
+  
+Bloco 5: 
+ 
+(iv) Princípio da não-afetação do produto da arrecadação dos impostos (art. 167, IV, CF)  
+Por esse princípio, o valor arrecadado a título de imposto não pode, como regra, ficar vinculado a órgão, fundo ou despesa. 
+ 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+- A afetação dos impostos é feita pela lei orçamentária anual - a lei não pode, como regra, ao instituir o imposto, vincular 
+o valor arrecadado a órgão, fundo ou despesa. 
+ 
+CRFB/88, Art. 167. “São vedados: 
+(...) IV - a vinculação de receita de impostos a órgão, fundo ou despesa, ressalvadas a repartição do produto da 
+arrecadação dos impostos a que se referem os arts. 158 e 159, a destinação de recursos para as ações e serviços públicos 
+de saúde, para manutenção e desenvolvimento do ensino e para realização de atividades da administração tributária, 
+como determinado, respectivamente, pelos arts. 198, § 2º, 212 e 37, XXII, e a prestação de garantias às operações de 
+crédito por antecipação de receita, previstas no art. 165, § 8º, bem como o disposto no § 4º deste artigo;” 
+ 
+✔ Este princípio é de direito financeiro. 
+ 
+- 
+Ainda: art. 80, II e III, ADCT; 
+ 
+ADCT, Art. 80. Compõem o Fundo de Combate e Erradicação da Pobreza:              (Incluído pela Emenda Constitucional nº 
+31, de 2000)                 (Vide Emenda Constitucional nº 67, de 2010) 
+(...) 
+II – a parcela do produto da arrecadação correspondente a um adicional de cinco pontos percentuais na alíquota do 
+Imposto sobre Produtos Industrializados – IPI, ou do imposto que vier a substituí-lo, incidente sobre produtos supérfluos 
+e aplicável até a extinção do Fundo;              (Incluído pela Emenda Constitucional nº 31, de 2000)        (Vide Emenda 
+Constitucional nº 132, de 2023)  Vigência 
+III – o produto da arrecadação do imposto de que trata o art. 153, inciso VII, da Constituição;               (Incluído pela Emenda 
+Constitucional nº 31, de 2000)” 
+ 
+- 
+afetação dos impostos é feita pela lei orçamentária anual – A LOA distribuirá o montante arrecadado. 
+- 
+≠ Taxas (que podem ter citada afetação): as taxas podem ter afetação, ou seja, a lei que as institui pode 
+estabelecer a vinculação do valor arrecadado a órgão, fundo ou despesa (exemplo: lei estadual, ao criar uma taxa, 
+pode estabelecer a vinculação do valor arrecadado a determinado órgão).  
+ 
+STF (ADI 2.059/PR) – vinculação possível quanto às receitas derivadas de taxas: 
+1. Preceito contido em lei paranaense, que destina 0,2% [zero vírgula dois por cento] sobre o valor do título do imóvel ou 
+da obrigação, nos atos praticados pelos cartórios de protestos e títulos, registros de imóveis, títulos e documentos e 
+tabelionatos, ao Fundo de Reequipamento do Poder Judiciário — FUNREJUS não ofende o art. 167, inciso IV, da 
+Constituição do Brasil. Precedentes. 2. A norma constitucional veda a vinculação da receita dos impostos, inexistindo, na 
+Constituição, preceito análogo pertinente às taxas. Pedido julgado improcedente. 
+ 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+São constitucionais as normas estaduais que destinam parte da arrecadação obtida com os emolumentos cobrados 
+pelos notários e registradores para os fundos de financiamento da estrutura do Poder Judiciário ou de órgãos e funções 
+essenciais à Justiça, como, por exemplo, o Ministério Público, a Defensoria Pública e a Advocacia Pública. 
+STF. Plenário. ADI 3704/RJ, Rel. Min. Marco Aurélio, redator do acórdão Min. Gilmar Mendes, julgado em 26/4/2021 (Info 
+1014). 
+ 
+É inconstitucional lei estadual que destine parcela da arrecadação de emolumentos extrajudiciais a fundos não 
+dedicados ao financiamento da estrutura do Poder Judiciário ou de órgãos e funções essenciais à Justiça 
+ 
+(...) EMOLUMENTOS DOS SERVIÇOS NOTARIAIS E DE REGISTRO. LEI 19.191, DE 2015, DO ESTADO DE GOIÁS. 
+DESTINAÇÃO DE PARCELA DA ARRECADAÇÃO DOS EMOLUMENTOS. NATUREZA JURÍDICA DE TAXA. DESTINAÇÃO A 
+ENTES ESTATAIS. FUNÇÕES ESSENCIAIS À JUSTIÇA. POSSIBILIDADE. CUSTEIO AMPLO E GENÉRICO DE SERVIÇOS 
+PÚBLICOS. INCOMPATIBILIDADE DA ESPÉCIE TRIBUTÁRIA. IMPOSSIBILIDADE. 1. A jurisprudência do Supremo Tribunal 
+Federal reconhece a natureza de taxa decorrente do exercício do poder de polícia dos emolumentos arrecadados pelas 
+serventias extrajudiciais. 2. A destinação de parcela dos recursos ao financiamento de órgãos ou fundos públicos 
+vocacionados ao aperfeiçoamento do Poder Judiciário ou de instituições essenciais à administração da Justiça já 
+experimentou amparo por esta Corte. Precedentes. 3. Ofende a conformação constitucional de universalização e 
+aperfeiçoamento da jurisdição como atividade básica do Estado, e, simultaneamente, contraria os comandos 
+constitucionais previstos no Art. 145, I e II e no Art. 150, IV da CF/88, a destinação de parcela de emolumentos 
+arrecadados pelas serventias extrajudiciais a fundos ou despesas genéricas, não associados às Funções Essenciais à 
+Justiça. 4. Ação Direta de Inconstitucionalidade julgada parcialmente procedente. (STF, ADI 5539, Órgão julgador: Tribunal 
+Pleno, Relator(a): Min. GILMAR MENDES, Julgamento: 21/06/2022, Publicação: 13/07/2022). 
+ 
+(v) Art. 146, III, “a”, CF (uniformidade de incidência tributária): necessidade de lei complementar para Fato Gerador, 
+Base de Cálculo e Contribuintes dos impostos (*); 
+ 
+CRFB/88, Art. 146. “Cabe à lei complementar: 
+(...) III - estabelecer normas gerais em matéria de legislação tributária, especialmente sobre: 
+a) definição de tributos e de suas espécies, bem como, em relação aos impostos discriminados nesta Constituição, a dos 
+respectivos fatos geradores, bases de cálculo e contribuintes;” 
+ 
+Atenção: O art. 146, III da CRFB/88 se aplica apenas aos impostos. 
+  
+2. TAXAS (arts. 77/80, CTN) – O aluno deve ler estes artigos. 
+ 
+(i) Conceito – art. 145, II, CF (*): trata-se de tributo vinculado à prestação estatal. 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+CRFB/88, art. 145, II. “A União, os Estados, o Distrito Federal e os Municípios poderão instituir os seguintes tributos:  
+(...) II - taxas, em razão do exercício do poder de polícia ou pela utilização, efetiva ou potencial, de serviços públicos 
+específicos e divisíveis, prestados ao contribuinte ou postos a sua disposição;” 
+ 
+(ii) Espécies: 
+A- Taxa de Polícia; 
+B- Taxa de Serviço Público: 
+- Trata-se de tributo vinculado à prestação estatal; 
+ 
+O professor destaca que as taxas são variadas (não apenas essas duas). Entretanto, ele ressalta que estas são subespécies. 
+ 
+- Inexistência de taxa de uso de espaços públicos: inconstitucional! 
+Tema n. 261 (RE nº 581.947/RO - Taxa – Ocupação – Poste – Energia), que transitou em julgado em 20/5/2021, com a 
+seguinte tese:   
+“É inconstitucional a cobrança de taxa, espécie tributária, pelo uso de espaços públicos dos municípios por concessionárias 
+prestadoras do serviço público de fornecimento de energia elétrica”.  
+ 
+Taxa de emissão de guias de recolhimento de tributos? 
+Não (segundo o STF).  
+ 
+STF, Tema 721 (Relator(a): MIN. DIAS TOFFOLI, Leading Case: RE 789218) - Constitucionalidade de taxa cobrada em razão 
+da expedição de guias de recolhimento de tributos. 
+Tese: 
+“São inconstitucionais a instituição e a cobrança de taxas por emissão ou remessa de carnês/guias de recolhimento de 
+tributos”. 
+ 
+Questão de concurso: 
+(FGV – 2022/ TJ-AP / Juiz de Direito) José recebeu carnê de pagamento de contribuição de melhoria do Município Alfa 
+referente à obra pública municipal que valorizou seu imóvel rural. Verificou que, no carnê, havia também a discriminação 
+de pequeno valor de cobrança de taxa relativa ao custo de expedição do carnê, nos termos de nova lei municipal criadora 
+dessa taxa. 
+A respeito desse cenário e à luz do entendimento dominante do Supremo Tribunal Federal, é correto afirmar que: 
+A) a expedição de carnê de pagamento de tal tributo não pode ser remunerada por taxa; 
+B) a expedição de carnê de pagamento de tal tributo pode ser remunerada por taxa, em razão de configurar serviço 
+público específico e divisível;  
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+C) a expedição de carnê de pagamento de tal tributo pode ser remunerada por taxa, em razão de configurar exercício do 
+poder de polícia; 
+D) o Município Alfa não detém competência tributária para instituir tal contribuição de melhoria; 
+E) o Município Alfa não pode instituir tal contribuição de melhoria referente a imóvel localizado em área rural. 
+Gabarito: A. 
+ 
+A) Taxa de Polícia (ou Taxa “de fiscalização” – art. 78, CTN): deriva do poder de polícia 
+- Poder de Polícia é o mecanismo de frenagem de direitos fundamentais em prol da coletividade (art. 78, CTN) – Conceito 
+de Hely Lopes Meirelles. 
+✔ A taxa é regulamentada nos arts. 77 a 78 do CTN. 
+ 
+CTN, art. 78: “Considera-se poder de polícia atividade da administração pública que, limitando ou disciplinando direito, 
+interêsse ou liberdade, regula a prática de ato ou abstenção de fato, em razão de intêresse público concernente à 
+segurança, à higiene, à ordem, aos costumes, à disciplina da produção e do mercado, ao exercício de atividades 
+econômicas dependentes de concessão ou autorização do Poder Público, à tranqüilidade pública ou ao respeito à 
+propriedade e aos direitos individuais ou coletivos. (Redação dada pelo Ato Complementar nº 31, de 1966) 
+Parágrafo único. Considera-se regular o exercício do poder de polícia quando desempenhado pelo órgão competente nos 
+limites da lei aplicável, com observância do processo legal e, tratando-se de atividade que a lei tenha como discricionária, 
+sem abuso ou desvio de poder.” 
+ 
+Obs.: Para construir ou reformar, a pessoa precisa de um alvará e pagará por ele. Isso ocorre porque haverá uma 
+fiscalização (poder de polícia). 
+ 
+- Exemplos: taxa de fiscalização de anúncios; taxa de localização e funcionamento de estabelecimento; TCFA (taxa de 
+controle e fiscalização ambiental); taxa de fiscalização da CVM (S. 665, STF); taxa de passaporte. 
+ 
+“Os Estados possuem competência para dispor sobre instituição de taxas de polícia cobradas em função de atividades tais 
+como: fiscalização e vistoria em estabelecimentos comerciais abertos ao público (casas noturnas, restaurantes, cinemas, 
+shows); expedição de alvarás para o funcionamento de estabelecimentos de que fabriquem, transportem ou 
+comercializem armas de fogo, munição, explosivos, inflamáveis ou produtos químicos; expedição de atestados de 
+idoneidade para porte de arma de fogo, tráfego de explosivos, trânsito de armas em hipóteses determinadas; e atividades 
+diversas com impacto na ordem social, no intuito de verificar o atendimento de condições de segurança e emitir as 
+correspondentes autorizações essenciais ao funcionamento de tais estabelecimentos.” 
+[STF, ADI 3.770, rel. min. Alexandre de Moraes, j. 13-9-2019, P, DJE de 26-9-2019.] 
+ 
+*Taxa e exercício efetivo do poder de polícia? Assunto a ser trabalhado na próxima aula. 
+
+ 
+ 
+20 
+www.g7juridico.com.br 
+ 
+- Bibliografia básica às matérias ministradas na aula 2: Direito Tributário, Ricardo Alexandre, 18ª ed., Salvador: Ed. 
+JusPodivm, 2024, páginas 302-313, 60-71. 
+ 
+ 

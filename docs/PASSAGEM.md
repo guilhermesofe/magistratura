@@ -110,7 +110,7 @@
 - `MapaPalacio`: fila inclui aula 1 das Complementares em rodízio após o Intensivo I; rótulos "pronta"/"em construção".
 
 ## Roteiros do palácio: todas as aulas
-- Repo privado `guilhermesofe/apostilas` (446 .txt das apostilas/slides) está na sessão.
+- Os 446 .txt das apostilas/slides (antes no repo `guilhermesofe/apostilas`) agora ficam em `prumo/apostilas-texto/` (20/12).
 - `docs/palacio/rascunhos/<matéria>/*.md`: 223 roteiros automáticos (sumário + títulos/subtítulos por bloco, na ordem do texto). Gerados por script (títulos curtos, numeração 1) / 1.1. / a) / I)). Revisar à mão na ordem da fila antes de cada obra; revisados ficam em `docs/palacio/*.md`.
 - Revisado à mão: Constitucional I aula 1; Constitucional II aula 4.
 
@@ -375,3 +375,8 @@ Uso pessoal de estudo.
 - 19/12: ficam só as galerias 1, 2 e 4; paredes de separação entre as cópias cortadas (CORTE por galeria) para formar uma galeria contínua. Print: docs/exemplo-galerias-juntas.png.
 - 19/12: galeria 4 com corte do teto mais baixo (ALTURA_CORTE 0.45) para tirar as luminárias brancas.
 - 19/12: galeria por disciplina (salaDaMateria); câmera perspectiva no meio, por cima; cópias espelhadas (portas se encontram); meia luz + holofote por obra; botão de galeria retirado (fica só o de muro). Print: docs/exemplo-galeria-meia-luz.png.
+
+## 20/12/2026 — textos das apostilas dentro do magistratura
+- Os 446 .txt do repositório `guilhermesofe/apostilas` (texto tirado dos PDFs, com o OCR de 3 apostilas escaneadas) foram copiados para `prumo/apostilas-texto/`, mesmas pastas e nomes. Conferido por sha256: os 446 iguais.
+- Separados de `prumo/apostilas/` (só PDFs, lida pelo app) para não misturar. O app não usa esses .txt; servem para o Claude achar a aula certa (regra das fotos de doutrina no CLAUDE.md, já apontando para a pasta nova).
+- O usuário vai apagar o repositório `apostilas` no GitHub.

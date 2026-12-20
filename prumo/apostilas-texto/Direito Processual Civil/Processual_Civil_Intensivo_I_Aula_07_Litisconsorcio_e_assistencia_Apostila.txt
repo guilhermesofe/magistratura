@@ -1,0 +1,834 @@
+ 
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+DIREITO PROCESSUAL CIVIL 
+FERNANDO GAJARDONI 
+AULA 7 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Temas:  
+- Classificação do Litisconsórcio 
+- Figuras Problemáticas do Litisconsórcio 
+- Litisconsórcio Ativo Multitudinário 
+- Intervenção de Terceiros (Assistência) 
+Bloco 01 
+ 
+1. Revisão da Classificação do Litisconsórcio 
+2. Quanto aos Sujeitos 
+3. Quanto ao Momento 
+4. Quanto à Incidência dos Efeitos 
+5. Quanto à Obrigatoriedade 
+6. Exceções à Regra: Legitimação Concorrente 
+7. Figuras Problemáticas do Litisconsórcio 
+ 
+Bloco 02 
+ 
+1. Litisconsórcio Ativo Multitudinário 
+2. Revisão do Litisconsórcio Facultativo 
+3. Conceito e Finalidade 
+4. Regime Jurídico do Litisconsórcio 
+5. Litisconsórcio Simples 
+6. Litisconsórcio Unitário 
+ 
+
+ 
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+Bloco 03 
+ 
+1. Efeitos da Não Formação do Litisconsórcio 
+2. Litisconsórcio Facultativo 
+3. Litisconsórcio Necessário 
+4. Casuística sobre Litisconsórcio 
+5. Prazo em Dobro (Artigo 229 do CPC) 
+6. Prazo em Dobro na Execução 
+7. Alimentos Avoengos (Artigo 1.698 do CC) 
+ 
+Bloco 04 
+ 
+1. Efeitos das Decisões e Legitimação para Intervir 
+2. Classificação das Intervenções de Terceiros 
+3. Intervenções Típicas e Atípicas 
+4. Intervenção Espontânea ou Provocada 
+5. Intervenção por Inserção ou por Ação 
+6. Prioridade de Tramitação (Artigo 1.048 do CPC) 
+7. Recorribilidade das Decisões 
+ 
+Bloco 05 
+ 
+1. Hipótese de Cabimento da Assistência 
+2. Interesse Jurídico (Artigo 119 do CPC) 
+3. Assistência Anódina (Artigo 5º da Lei nº 9.469/1997) 
+4. Momento e Procedimento (Artigo 119 do CPC) 
+5. Assistência Simples 
+6. Assistência Litisconsorcial 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Bloco 01 
+Inicia-se a aula 7 do curso intensivo de Processo Civil, dando continuidade ao tema partes e 
+litisconsórcio, abordado na aula 6. Planeja-se completar a parte 2 desse tópico e avançar para 
+intervenções de terceiro. Retoma-se a classificação do litisconsórcio apresentada anteriormente, 
+antes de explorar figuras problemáticas. 
+
+ 
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+REVISÃO DA CLASSIFICAÇÃO DO LITISCONSÓRCIO 
+Recapitula-se a classificação do litisconsórcio em quatro critérios, conforme a aula passada: 
+1. Quanto aos sujeitos: 
+ 
+○ 
+Ativo: Mais de um autor. 
+○ 
+Passivo: Mais de um réu. 
+○ 
+Misto: Mais de um autor e mais de um réu simultaneamente. 
+ 
+2. Quanto ao momento: 
+ 
+○ 
+Inicial: Formado no início do processo. 
+○ 
+Ulterior: Formado após a propositura. 
+ 
+3. Quanto à incidência dos efeitos: 
+ 
+○ 
+Simples: Efeitos da decisão podem variar entre litisconsortes do mesmo polo. 
+○ 
+Unitário: Efeitos idênticos para todos os litisconsortes, devido à indivisibilidade da 
+relação jurídica material. 
+ 
+4. Quanto à obrigatoriedade: 
+ 
+○ 
+Facultativo: Previsto no artigo 113 do CPC, com hipóteses analisadas. 
+○ 
+Necessário: Obrigatório por lei ou indivisibilidade da relação jurídica (artigo 114 do 
+CPC). 
+Ressalta-se que essas categorias são combináveis (ex.: ativo, facultativo, inicial e simples; passivo, 
+necessário, inicial e unitário). Destaca-se a regra geral: litisconsórcio unitário, por indivisibilidade da 
+relação jurídica (ex.: anulação de casamento, ação pauliana), é também necessário. Excepciona-se 
+essa regra em casos de legitimação concorrente, nos quais o litisconsórcio torna-se unitário e 
+facultativo. 
+
+ 
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+EXCEÇÕES À REGRA: LEGITIMAÇÃO CONCORRENTE 
+Exemplificam-se casos de legitimação concorrente, em que o litisconsórcio é unitário e facultativo: 
+● Ação Direta de Inconstitucionalidade (ADI) e Ação Declaratória de Constitucionalidade 
+(ADC): Decisão uniforme para todos, mas a propositura é facultativa a legitimados como o 
+Procurador-Geral da República e o Conselho Federal da OAB. 
+ 
+● Ação Civil Pública (artigo 5º da Lei nº 7.347/1985): Ministério Público, Defensoria Pública 
+e associações podem propor, independentemente, ações ambientais. A relação jurídica 
+indivisível (meio ambiente) exige decisão unitária, mas a legitimação concorrente torna o 
+litisconsórcio facultativo. 
+ 
+● Artigo 1.314 do Código Civil: Condômino pode agir sozinho ou com outros, protegendo a 
+posse de todos (unitário), mas a escolha é facultativa. 
+Conclui-se que a legitimação concorrente excepciona a necessariedade, mantendo a unitariedade. 
+FIGURAS PROBLEMÁTICAS DO LITISCONSÓRCIO 
+Introduzem-se três figuras problemáticas do litisconsórcio, combinações que geram controvérsias 
+doutrinárias e práticas: 
+LITISCONSÓRCIO ATIVO, FACULTATIVO E ULTERIOR 
+Define-se como problemático o litisconsórcio ativo, facultativo e ulterior, em que autores ingressam 
+após o início da ação. Exemplifica-se com três empresas de ração animal: uma ajuíza ação tributária 
+contra a União e obtém liminar; as outras, com afinidade de questões (artigo 113, inciso III, do CPC), 
+buscam aderir posteriormente. 
+Estabelece-se a regra geral: tal combinação é vedada por violar o princípio do juiz natural, pois os 
+ingressantes escolhem o juiz após conhecer sua tendência decisória. Admite-se exceção quando a 
+lei autoriza expressamente o litisconsórcio ulterior, como na Lei da Ação Popular (Lei nº 4.717/1965, 
+artigo 6º, §5º). Permite-se a qualquer cidadão se habilitar como litisconsorte ativo ulterior ao autor 
+original, sendo reconhecido pelo STJ. 
+
+ 
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+LITISCONSÓRCIO ATIVO NECESSÁRIO 
+Considera-se problemático o litisconsórcio ativo necessário, por obrigar alguém a ser autor, 
+contrariando a facultatividade do direito de ação. Apresentam-se duas posições doutrinárias: 
+1. Posição majoritária: Rejeita-se a existência do litisconsórcio ativo necessário, afirmando 
+que o necessário é sempre passivo. Argumenta-se: 
+ 
+○ 
+Viola-se a liberdade de ação, impedindo quem deseja agir sozinho ou forçando 
+quem não quer agir. 
+○ 
+O artigo 115, parágrafo único, do CPC prevê emenda da inicial para incluir réus em 
+litisconsórcio passivo necessário, mas não autores, sugerindo ausência de 
+litisconsórcio ativo necessário. 
+○ 
+O artigo 75, §1º, do CPC intima sucessores em ação do espólio com inventariante 
+dativo, sem obrigá-los a serem autores, reforçando a inexistência. 
+ 
+2. Posição minoritária: Admite-se o litisconsórcio ativo necessário em casos práticos: 
+ 
+○ 
+Dissídio coletivo (artigo 114, §2º, da Constituição Federal): Exige-se propositura 
+por ambos os sindicatos (empregadores e empregados), sendo reconhecido pelo 
+STF. 
+○ 
+Artigo 26 do Estatuto da OAB: Advogado substabelecido deve incluir o 
+substabelecente na ação de cobrança de honorários, configurando litisconsórcio 
+ativo necessário. 
+Resolve-se o impasse da recusa de um litisconsorte ativo necessário: o interessado propõe a ação 
+contra o réu e o coautor relutante, que passa ao polo passivo, evitando nulidade processual. 
+Recomenda-se, em provas objetivas, adotar a posição majoritária; em provas abertas, explorar 
+ambas as teses. 
+LITISCONSÓRCIO PASSIVO EVENTUAL E ALTERNATIVO 
+
+ 
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+Apresentam-se o litisconsórcio passivo eventual e o alternativo, construções doutrinárias sem 
+previsão legal explícita, relevantes em provas orais (ex.: TRF3). Caracterizam-se por ações contra 
+múltiplos réus, com o autor buscando efeitos contra apenas alguns, não todos. 
+● Litisconsórcio passivo eventual: Estabelece-se ordem de preferência entre réus, inspirada 
+no artigo 326 do CPC (pedidos eventuais). Exemplos: 
+ 
+○ 
+Investigação de paternidade: “Condenar A; se impossível, B; se não, C.” 
+○ 
+Desconsideração de personalidade jurídica (artigo 134, §2º, do CPC): Condenar 
+empresa e sócio; se não configurado abuso, apenas a empresa. 
+ 
+● Litisconsórcio passivo alternativo: Não há preferência; o juiz escolhe quem condenar. 
+Exemplos: 
+ 
+○ 
+Investigação de paternidade sem ordem: “Condenar A ou B, sem preferência.” 
+○ 
+Consignação em pagamento por incognoscibilidade (artigo 547 do CPC): Devedor 
+contra dois municípios cobrando IPTU, indiferente quanto ao credor. 
+Diferencia-se o eventual (com preferência) do alternativo (sem preferência), destacando sua 
+aplicação prática. 
+Conclui-se a aula 7 com a análise das figuras problemáticas do litisconsórcio: ativo, facultativo e 
+ulterior; ativo necessário; passivo eventual e alternativo. Anuncia-se um intervalo, com retorno para 
+tratar do litisconsórcio multitudinário. 
+Bloco 
+02 
+ 
+Inicia-se o segundo bloco da aula, abordando o litisconsórcio ativo multitudinário, previsto no artigo 
+113, §§ 1º e 2º, do Código de Processo Civil (CPC), e o regime jurídico do litisconsórcio. Retoma-se 
+o conteúdo da aula anterior para contextualizar os temas. 
+LITISCONSÓRCIO ATIVO MULTITUDINÁRIO 
+REVISÃO DO LITISCONSÓRCIO FACULTATIVO 
+
+ 
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+Recapitula-se o litisconsórcio facultativo (artigo 113 do CPC), classificado em três hipóteses: 
+1. Comunhão de direitos ou obrigações: Exemplo da solidariedade, em que credores ou 
+devedores podem agir em conjunto ou separadamente. 
+ 
+2. Conexão: Exemplo de acidente de trânsito com um veículo atingindo três outros, 
+permitindo ação conjunta por compartilhar a causa de pedir remota. 
+ 
+3. Afinidade de questões de fato ou de direito: Justifica-se pela economia processual, como 
+ações de servidores públicos contra o Estado, discutindo reajustes ou benefícios, apesar 
+de relações jurídicas distintas. 
+Destaca-se que a afinidade, por ter vínculo menos intenso que comunhão ou conexão, pode gerar 
+complicações, especialmente no litisconsórcio multitudinário. 
+CONCEITO E FINALIDADE 
+Define-se o litisconsórcio ativo multitudinário como aquele com grande número de autores (ex.: 50, 
+100, 200), geralmente por afinidade, como em ações de servidores públicos. Visa-se a economia 
+processual, mas a multidão pode comprometer o julgamento. 
+Prevê-se no artigo 113, §§ 1º e 2º, do CPC, que o juiz pode limitar o litisconsórcio na fase de 
+conhecimento ou execução, caso a quantidade de partes: 
+1. Prejudique a celeridade processual. 
+ 
+2. Comprometa o direito de defesa do réu. 
+ 
+3. Dificulte a fase executiva. 
+Exemplifica-se com a execução de título coletivo (ex.: policiais militares em grupos de 100), em que 
+o juiz pode restringir o número de autores para viabilizar o processo. 
+QUESTÕES RELEVANTES 
+
+ 
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+Analisam-se aspectos práticos do litisconsórcio ativo multitudinário: 
+1. Possibilidade de litisconsórcio passivo multitudinário: Admite-se, como nos conflitos 
+coletivos pela posse da terra (artigo 554, §1º, do CPC), com centenas de réus (ex.: 
+invasores de propriedade). Não se aplica o artigo 113, §§ 1º e 2º, mas regras específicas de 
+integração processual, a serem detalhadas futuramente. 
+ 
+2. Quantidade de litisconsortes remanescentes: Não se fixa número exato (ex.: 10, 20, 50). 
+Determina-se pelo caso concreto, considerando a viabilidade processual. 
+ 
+3. Iniciativa da limitação: Pode-se realizar de ofício pelo juiz ou a pedido do réu. No segundo 
+caso, interrompe-se o prazo de contestação (artigo 113, §2º), reiniciando-se integralmente 
+após a decisão, diferentemente da suspensão. 
+ 
+4. Definição dos excluídos: Entende-se que o advogado dos autores escolhe os 
+remanescentes (ex.: idosos, valores semelhantes), por critérios estratégicos, não o juiz. 
+ 
+5. Responsabilidade pelo desmembramento: Atribui-se ao advogado a tarefa de propor 
+novas ações com os excluídos, enquanto o juiz limita a ação original. 
+ 
+6. Competência das ações desmembradas: Questiona-se se o juiz originário julga todas. O 
+artigo 286, inciso II, do CPC, prevê prevenção do juízo inicial, mas isso pode sobrecarregá-
+lo, contrariando a lógica de distribuição. Não há consenso: tecnicamente, aplica-se o 286, 
+mas, na prática, juízes evitam desmembrar para simplificar. 
+ 
+7. Prescrição e ações desmembradas: Conforme precedentes do STJ (Minas Gerais e 
+Pernambuco), a propositura original interrompe a prescrição das desmembradas (artigo 
+240, §1º, do CPC), desde que sem inércia posterior do advogado, evitando prejuízo aos 
+excluídos. 
+ 
+
+ 
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+8. Recorribilidade da decisão: Cabe agravo de instrumento (artigos 1.015, incisos VII e VIII, 
+do CPC) contra decisões que limitam ou rejeitam a limitação, garantindo revisão imediata. 
+ 
+9. Alternativa à limitação: Em caso de dificuldade de defesa do réu, pode-se ampliar o prazo 
+de contestação (artigo 139, VI, do CPC), evitando o desmembramento (ex.: de 15 dias para 
+3 meses). 
+Conclui-se que o juiz tem discricionariedade para gerir o litisconsórcio multitudinário, priorizando 
+celeridade e defesa. 
+REGIME JURÍDICO DO LITISCONSÓRCIO 
+CONCEITO E OBJETIVO 
+Aborda-se o regime jurídico do litisconsórcio, previsto no artigo 117 do CPC, que considera os 
+litisconsortes partes independentes no mesmo polo. Estuda-se o impacto dos atos de um 
+litisconsorte na esfera jurídica do outro, distinguindo atos benéficos (ex.: contestar, provar, 
+recorrer) e prejudiciais (ex.: confessar, renunciar, reconhecer o pedido), conforme terminologia de 
+Barbosa Moreira (condutas alternativas e determinantes). 
+LITISCONSÓRCIO SIMPLES 
+No litisconsórcio simples, a decisão pode variar entre os litisconsortes do mesmo polo. Estabelece-
+se a regra: atos benéficos não beneficiam e atos prejudiciais não prejudicam os demais, pois cada 
+um atua por si. 
+Exemplifica-se: 
+● Prova ou contestação de um não se estende ao outro. 
+● Renúncia ao recurso ou confissão afeta apenas o praticante. 
+Admitem-se exceções quando há teses comuns (artigo 1.005 do CPC): 
+● Recurso: Se um litisconsorte recorre e prova pagamento, beneficia o outro, mesmo sem 
+recorrer. 
+● Contestação ou prova: Defesa ou evidência comum pode favorecer todos. 
+
+ 
+ 
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+LITISCONSÓRCIO UNITÁRIO 
+No litisconsórcio unitário, a decisão deve ser uniforme, devido à indivisibilidade da relação jurídica 
+(ex.: anulação de casamento, ação pauliana, rescisão contratual). Analisa-se: 
+1. Atos benéficos: Beneficiam todos os litisconsortes. Exemplos: 
+ 
+○ 
+Anulação de casamento: Mulher contesta incapacidade do marido, favorecendo 
+ambos. 
+○ 
+Ação pauliana: Comprador prova ausência de fraude, beneficiando o devedor 
+omisso. 
+ 
+2. Atos prejudiciais: Logicamente, deveriam prejudicar todos, mas, por justiça, só valem se 
+todos os litisconsortes os praticarem. Evita-se a “ditadura da minoria”. Exemplo: 
+ 
+○ 
+Ação reivindicatória contra casal (artigo 73, §1º, do CPC): Confissão do marido só 
+prejudica se a esposa também confessar, protegendo os demais. 
+Conclui-se que no litisconsórcio unitário os atos benéficos se comunicam, mas os prejudiciais exigem 
+unanimidade para afetar o polo. 
+Finaliza-se o segundo bloco com a análise do litisconsórcio ativo multitudinário e do regime jurídico 
+do litisconsórcio, abrangendo simples e unitário. Anuncia-se um intervalo antes do próximo tópico. 
+ 
+Bloco 03 
+Inicia-se o terceiro bloco da aula, abordando os efeitos da não formação do litisconsórcio e temas 
+casuísticos relacionados. Analisa-se o impacto processual quando o litisconsórcio, ativo ou passivo, 
+não é formado, distinguindo-se os casos facultativos e necessários. 
+EFEITOS DA NÃO FORMAÇÃO DO LITISCONSÓRCIO 
+LITISCONSÓRCIO FACULTATIVO 
+
+ 
+ 
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+No litisconsórcio facultativo (artigo 113 do CPC), a não formação não gera efeitos, por ser opcional. 
+Exemplifica-se com um acidente de trânsito envolvendo três vítimas: cada uma pode propor ação 
+separada contra o causador, sem prejuízo, devido à natureza facultativa. 
+LITISCONSÓRCIO NECESSÁRIO 
+No litisconsórcio necessário, obrigatório por lei (ex.: oposição) ou pela unitariedade da relação 
+jurídica (ex.: anulação de casamento, ação pauliana), a não formação tem consequências. Divide-se 
+a análise em dois momentos: 
+1. Antes da sentença: Constata-se a ausência antes do julgamento, o juiz determina a 
+regularização via intervenção iussu iudicis (artigo 115, parágrafo único, do CPC). Ordena-se 
+ao autor a citação dos litisconsortes ausentes, geralmente no polo passivo, em prazo 
+fixado, sob pena de extinção do processo. Exemplos: 
+ 
+○ 
+Oposição proposta contra apenas uma parte do processo originário: corrige-se 
+incluindo a outra. 
+○ 
+Anulação de casamento contra um cônjuge: integra-se o outro.  
+Caso o autor recuse emendar a inicial ou citar os ausentes, indefere-se a petição inicial. 
+ 
+2. Após a sentença: Identifica-se a falha após o julgamento, os efeitos variam conforme o 
+tipo de litisconsórcio: 
+ 
+○ 
+Unitário: Exige decisão idêntica para todos (ex.: ação pauliana – artigo 158 do CC; 
+anulação de casamento – artigo 1.571 do CC). A ausência gera nulidade da 
+decisão, inclusive para quem foi parte. Exemplos: 
+ 
+■ Pauliana contra apenas o devedor, sem o adquirente: nula para ambos. 
+■ Anulação de casamento contra um cônjuge: nula para os dois, pois a 
+unitariedade impede efeitos parciais. 
+ 
+
+ 
+ 
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+○ 
+Simples: Permite decisões distintas (ex.: usucapião – artigo 246, §3º, do CPC). A 
+decisão é ineficaz para os ausentes, mas válida para os presentes. Exemplo: 
+ 
+■ Usucapião contra o ex-proprietário, sem citar Estado, Município e 
+confinantes: válida para o ex-proprietário (perde a propriedade), mas 
+ineficaz para os outros, que podem rediscutir. 
+Conclui-se: litisconsórcio facultativo não gera efeitos; no necessário, corrige-se antes da sentença 
+ou avalia-se nulidade (unitário) ou ineficácia (simples) após. 
+CASUÍSTICA SOBRE LITISCONSÓRCIO 
+PRAZO EM DOBRO (ARTIGO 229 DO CPC) 
+Analisa-se o prazo em dobro em processos físicos, aplicável apenas a litisconsortes com advogados 
+distintos, de escritórios diferentes. Objetiva-se facilitar o acesso aos autos, indisponíveis 
+simultaneamente. Exemplos: 
+● Apelação: 30 dias (não 15). 
+● Embargos de declaração: 10 dias (não 5). 
+Ressalva-se, conforme Súmula 641 do STF e artigo 229, parágrafo único, do CPC: se apenas um 
+litisconsorte sucumbe, o prazo retorna ao simples (ex.: 15 dias), pois apenas seu advogado precisa 
+dos autos. Limita-se a dobra a uma vez, independentemente do número de litisconsortes. 
+PRAZO EM DOBRO NA EXECUÇÃO 
+Estende-se o prazo em dobro à execução de título judicial em processos físicos (artigo 523 do CPC), 
+conforme entendimento do STJ. Com múltiplos devedores, advogados distintos e escritórios 
+diferentes: 
+● Pagamento: 30 dias (não 15), sob pena de multa e honorários. 
+ 
+● Impugnação (artigo 525 do CPC): 30 dias após o prazo de pagamento. 
+Garante-se igualdade de acesso aos autos na fase executiva. 
+
+ 
+ 
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+ALIMENTOS AVOENGOS (ARTIGO 1.698 DO CC) 
+Examina-se o litisconsórcio em ações de alimentos avoengos, quando os avós suprem os pais 
+incapazes. O artigo 1.698 do CC prevê que todos os obrigados concorrem proporcionalmente. 
+Questiona-se se o litisconsórcio passivo dos avós é necessário ou facultativo. 
+Reconhece-se como simples, pois a decisão varia conforme a capacidade econômica de cada avô. 
+Diverge-se no STJ: 
+● Necessário (4ª Turma – REsp 958.513/SP, AgInt no AREsp 178.4520/DF): Todos os avós 
+devem ser réus, maximizando recursos para o menor. 
+ 
+● Facultativo (3ª Turma – REsp 1.715.438/RS): O autor escolhe os réus, evitando litigar 
+contra avós que já o auxiliam (ex.: alimentos in natura). 
+Aguarda-se definição no Tema 1.310 (recurso repetitivo), mas sugere-se o facultativo, permitindo 
+ao autor chamar outros avós no curso do processo, se necessário, sem obrigatoriedade inicial. 
+LITISCONSÓRCIO FACULTATIVO ENTRE SEGURADO E SEGURADORA 
+Conforme Súmulas 529 e 537 do STJ, permite-se à vítima processar o segurado e a seguradora em 
+litisconsórcio facultativo. Condena-se ambos solidariamente (vigente até 2025). A Lei nº 
+15.040/2024, aplicável a partir de 2026, altera para responsabilidade não solidária. Veda-se ação 
+direta contra a seguradora, exigindo-se a presença do segurado para sua defesa. 
+ 
+COMPETÊNCIA NOS JUIZADOS ESPECIAIS 
+Nos Juizados Especiais (Cível, Federal e Fazenda Pública), o teto (40 ou 60 salários mínimos) aplica-
+se por autor, não globalmente. Admite-se litisconsórcio ativo com valores totais superiores (ex.: 10 
+autores, até 600 salários mínimos), mantendo a competência do Juizado. 
+Finaliza-se o terceiro bloco com os efeitos da não formação do litisconsórcio e cinco tópicos 
+casuísticos: prazo em dobro, execução, alimentos avoengos, segurado/seguradora e Juizados 
+
+ 
+ 
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+Especiais. Encerra-se o estudo do litisconsórcio, anunciando-se intervalo antes de tratar da 
+intervenção de terceiros. 
+Bloco 04 
+Inicia-se o quarto bloco da aula, concluindo-se o estudo do litisconsórcio e avançando-se para a 
+intervenção de terceiros, dividida em duas partes devido à extensão do tema. Planeja-se abordar a 
+parte 1 nesta aula e finalizar na próxima. 
+EFEITOS DAS DECISÕES E LEGITIMIDADE PARA INTERVIR 
+Analisa-se a relação entre os efeitos das decisões judiciais e a legitimidade para intervir. Estabelece-
+se o princípio: os efeitos de sentenças e decisões alcançam apenas as partes do processo, não 
+afetando terceiros. Exemplifica-se com o divórcio de vizinhos, cujas consequências jurídicas não 
+impactam terceiros alheios. 
+Ressalta-se, porém, a complexidade das relações jurídicas civis, que podem intercalar-se. Admite-
+se que os efeitos de um processo atinjam terceiros em maior ou menor grau, conferindo-lhes 
+legitimidade para intervir. Define-se: 
+● Em princípio, os efeitos das decisões limitam-se às partes, únicas legitimadas a atuar no 
+processo. 
+ 
+● Contudo, se os efeitos alcançarem a esfera jurídica de terceiros, estes adquirem 
+legitimidade para intervir, conforme a modalidade de intervenção aplicável. 
+Exemplifica-se: um terceiro chamado a pagar dívida (denunciação da lide) ou com bem penhorado 
+em execução alheia pode intervir para proteger sua esfera jurídica. 
+CLASSIFICAÇÃO DAS INTERVENÇÕES DE TERCEIROS 
+INTERVENÇÕES TÍPICAS E ATÍPICAS 
+Classificam-se as intervenções em típicas e atípicas: 
+
+ 
+ 
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+1. Típicas: Previstas no capítulo do CPC (artigos 119 a 138) como intervenções de terceiros. 
+Enumeram-se cinco: 
+○ 
+Assistência. 
+○ 
+Denunciação da lide. 
+○ 
+Chamamento ao processo. 
+○ 
+Incidente de desconsideração da personalidade jurídica (IDPJ). 
+○ 
+Amicus curiae. 
+ Planeja-se abordar as quatro primeiras no curso, deixando-se o amicus curiae para o estudo em 
+Direito Constitucional, evitando repetição. 
+2. Atípicas: Não listadas como intervenções no CPC, mas situadas em outros capítulos, como 
+procedimentos especiais, execução ou recursos. Exemplos: 
+ 
+○ 
+Embargos de terceiro (artigo 674): Terceiro protege bem penhorado em processo 
+alheio. 
+○ 
+Oposição (artigo 682): Terceiro reivindica direito sobre objeto disputado por outros. 
+○ 
+Concurso de preferências (artigos 908 e 909): Credores postulam prioridade em 
+execução. 
+Recurso de terceiro prejudicado (artigo 996): Terceiro recorre de decisão que o 
+afeta. 
+Destaca-se que as típicas serão o foco principal, com menções pontuais às atípicas. 
+INTERVENÇÃO ESPONTÂNEA OU PROVOCADA 
+Diferenciam-se as intervenções conforme a iniciativa: 
+1. Espontânea: O terceiro solicita ingresso. Exemplos: 
+ 
+○ 
+Assistência: Terceiro pede para participar. 
+Amicus curiae: Pode candidatar-se, ampliando o contraditório. 
+ 
+
+ 
+ 
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+2. Provocada: O terceiro é convocado por partes ou juiz. Exemplos: 
+ 
+○ 
+Denunciação da lide: Autor ou réu chamam terceiro para garantir regresso. 
+○ 
+Chamamento ao processo: Parte convoca outro para responder pela obrigação. 
+○ 
+Incidente de desconsideração da personalidade jurídica: Sócio ou sociedade é 
+chamado. 
+○ 
+Amicus curiae: Pode ser convocado pelo Judiciário. 
+Observa-se que o amicus curiae admite ambas as formas. 
+INTERVENÇÃO POR INSERÇÃO OU POR AÇÃO 
+Apresenta-se uma classificação clássica, em desuso, mas relevante: 
+1. Por inserção: O terceiro integra o processo existente, sem nova relação jurídica 
+processual. Exemplos: 
+ 
+○ 
+Assistência. 
+Chamamento ao processo. 
+○ 
+Amicus curiae. 
+ 
+2. Por ação: Surge nova relação jurídica processual no mesmo processo. Exemplo: 
+ 
+○ 
+Denunciação da lide: Forma-se ação conexa entre parte originária e denunciado. 
+Questiona-se o incidente de desconsideração da personalidade jurídica (IDPJ), com divergências: 
+alguns o veem como inserção (mesmo processo), outros como ação (processo incidental). Conclui-
+se que depende da doutrina. 
+PRIORIDADE DE TRAMITAÇÃO (ARTIGO 1.048 DO CPC) 
+Determina-se que processos com partes ou terceiros intervenientes maiores de 60 anos, portadores 
+de doença grave, regulados pelo ECA ou vítimas de violência doméstica têm prioridade (artigo 1.048, 
+§1º). Exemplifica-se: um assistente ou denunciado idoso assegura celeridade ao processo. 
+
+ 
+ 
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+RECORRIBILIDADE DAS DECISÕES 
+Estabelece-se a regra: decisões que admitem ou rejeitam intervenções (assistência, denunciação, 
+chamamento, IDPJ) são recorríveis por agravo de instrumento (artigo 1.015, inciso IX, do CPC). 
+Excepciona-se o amicus curiae: 
+● Nos processos gerais, o artigo 138 do CPC, interpretado pelo STF e STJ, veda recurso, seja 
+para admissão ou rejeição. 
+ 
+● Em ações de controle de constitucionalidade (ADI, ADC, repercussão geral), aplica-se 
+regime próprio, admitindo-se recurso contra indeferimento (ex.: DI 3396/STF). 
+INTERVENÇÃO DE TERCEIROS NA EXECUÇÃO 
+Avalia-se a compatibilidade das intervenções típicas com a execução: 
+● Não cabem: Denunciação da lide e chamamento ao processo, pois visam formar título 
+executivo, incompatível com a execução, que pressupõe título prévio. 
+● Cabe: Incidente de desconsideração da personalidade jurídica (artigo 134 do CPC), aplicável 
+em conhecimento, cumprimento de sentença e execução extrajudicial, especialmente ao 
+identificar fraudes. 
+● Duvidosas: Assistência e amicus curiae. Admite-se teoricamente, mas faltam exemplos 
+práticos, pois a execução foca em atos satisfativos, não em decisões de mérito ou 
+contraditório amplo. 
+INTERVENÇÃO NOS JUIZADOS ESPECIAIS 
+Proíbe-se a intervenção de terceiros nos Juizados Especiais (artigo 10 da Lei nº 9.099/1995), para 
+manter simplicidade e celeridade. Excepciona-se o IDPJ (artigo 1.062 do CPC), permitido desde 2015, 
+mitigando a regra geral. 
+VISÃO CLÁSSICA E MODERNA DA INTERVENÇÃO 
+Compara-se: 
+
+ 
+ 
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+● Visão clássica: Só intervém quem tem esfera jurídica diretamente afetada, foco desta aula. 
+ 
+● Visão moderna: Sugere-se incluir terceiros potencialmente atingidos por precedentes (ex.: 
+recursos repetitivos), mas considera-se impraticável, pois milhares poderiam intervir. O 
+amicus curiae já supre essa necessidade. 
+Recomenda-se adotar a visão clássica em provas de concurso. 
+INTRODUÇÃO À ASSISTÊNCIA 
+Define-se a assistência como intervenção em que um terceiro, com interesse jurídico no resultado 
+favorável a uma parte, colabora com esta. Exemplifica-se com ação de despejo: 
+● Locador (A) quer despejar locatário (B) para uso do filho (A1). 
+● Locatário 
+(B) 
+mantém 
+sublocação 
+com 
+terceiro 
+(B1) 
+na 
+edícula. 
+A1 tem interesse que A venha, pois ocupará o imóvel; B1, que B venha, pois manterá a 
+sublocação. 
+Destaca-se a relação jurídica entre assistente e assistido (ex.: A1 é filho de A; B1 é sublocatário de 
+B), sem vínculo entre assistentes e partes opostas. Adia-se a definição de “interesse jurídico” para 
+após o intervalo. 
+Conclui-se a parte geral da intervenção de terceiros, abordando efeitos, classificações, prioridade, 
+recorribilidade, execução, Juizados e visões teóricas. Inicia-se a assistência, a ser aprofundada na 
+próxima aula, após intervalo. 
+Bloco 05 
+Inicia-se o último bloco da aula, retomando-se o estudo da assistência, iniciado anteriormente 
+com representação gráfica. Aborda-se a hipótese de cabimento e os aspectos procedimentais, 
+concluindo-se o tema. 
+HIPÓTESE DE CABIMENTO DA ASSISTÊNCIA 
+INTERESSE JURÍDICO (ARTIGO 119 DO CPC) 
+
+ 
+ 
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+Define-se a assistência como cabível quando um terceiro possui interesse jurídico em que o 
+processo seja julgado favoravelmente a uma das partes (artigo 119 do CPC). Esclarece-se que o 
+interesse jurídico é de difícil conceituação, sendo mais simples identificar o que não o constitui. 
+Entende-se como interesse jurídico a situação em que a esfera jurídica de alguém é atingida, ainda 
+que reflexamente, pela decisão processual. Exemplifica-se com o caso anterior: 
+● Azinho, filho do locador (Azão), tem sua esfera jurídica afetada se o despejo contra o 
+locatário (Bezão) não ocorrer, pois perderá moradia. 
+● Bezinho, sublocatário de Bezão, é impactado se o despejo for concedido, pois a sublocação 
+findará. 
+Conclui-se que o reflexo na esfera jurídica habilita a intervenção como assistente. 
+O QUE NÃO É INTERESSE JURÍDICO 
+Identificam-se três situações que não configuram interesse jurídico, vedando a assistência: 
+1. Interesse moral: Ilustra-se com o divórcio de uma vizinha vítima de violência doméstica. 
+Embora haja indignação moral, a esfera jurídica do terceiro não é afetada pelo desfecho, 
+não cabendo assistência. 
+2. Interesse corporativo: Cita-se uma associação de médicos que busca assistir um réu em 
+ação por erro médico para proteger a reputação da classe. O interesse é corporativo, não 
+jurídico, pois a condenação não altera direitos da associação. 
+3. Interesse econômico: Exemplifica-se com um credor que deseja assistir o devedor em 
+execução alheia para preservar bens a serem executados posteriormente. Trata-se de 
+interesse econômico, insuficiente para assistência, pois a esfera jurídica não é diretamente 
+atingida. 
+ASSISTÊNCIA ANÔDINA (ARTIGO 5º DA LEI Nº 9.469/1997) 
+Admite-se uma exceção, denominada assistência anódina, em que se permite a intervenção com 
+interesse econômico, sem exigir interesse jurídico. Prevê-se no artigo 5º da Lei nº 9.469/1997 que 
+a União pode intervir em processos envolvendo autarquias, fundações públicas, sociedades de 
+economia mista ou empresas públicas federais como autora ou ré, sob justificativa econômica. 
+
+ 
+ 
+ 
+ 
+20 
+www.g7juridico.com.br 
+ 
+Ressalva-se que tal intervenção, embora possível, não desloca a competência para a Justiça Federal, 
+evitando violação do juiz natural. Diferencia-se: 
+● Assistência verdadeira (artigo 119 do CPC): Exige interesse jurídico e, se a União intervém, 
+atrai a competência federal (artigo 109, I, da CF). 
+ 
+● Assistência anódina: Baseia-se em interesse econômico, mantendo-se a competência 
+estadual, mesmo com sociedades como Banco do Brasil ou Petrobras. 
+Confirma-se essa interpretação pelo STF e STJ, evitando manipulações processuais. Compara-se ao 
+artigo 565, §4º, do CPC, em conflitos possessórios coletivos, onde órgãos como o INCRA participam 
+de conciliações sem interesse jurídico, apenas colaborando, sem alterar a competência. 
+MOMENTO E PROCEDIMENTO (ARTIGO 119 DO CPC) 
+Permite-se a assistência em qualquer momento ou grau de jurisdição, até o trânsito em julgado, em 
+primeira ou segunda instância, STJ ou STF. Especifica-se que, uma vez admitido, o assistente atua a 
+partir daí, sem interferir em atos anteriores. 
+Descreve-se o procedimento: 
+● O terceiro peticiona, demonstrando seu interesse jurídico (ex.: Azinho explica que 
+depende do despejo para morar; Bezinho, que perderá a sublocação). 
+ 
+● O juiz ouve as partes (assistente e assistido) e decide. 
+ 
+● Concede-se a assistência se houver interesse jurídico; nega-se se for moral, corporativo ou 
+econômico. 
+ 
+● Cabe agravo de instrumento contra a decisão (artigo 1.015, IX, do CPC). 
+Reforça-se, com as Súmulas 150 e 224 do STJ, que, na assistência verdadeira com a União, o juiz 
+estadual remete à Justiça Federal para avaliar o interesse jurídico, sem suscitar conflito de 
+competência. O juiz federal decide a permanência ou devolução à estadual. 
+
+ 
+ 
+ 
+ 
+21 
+www.g7juridico.com.br 
+ 
+ESPÉCIES DE ASSISTÊNCIA 
+ASSISTÊNCIA SIMPLES 
+Caracteriza-se a assistência simples pela relação jurídica exclusiva entre assistente e assistido, sem 
+vínculo com o adversário deste. Retoma-se o exemplo inicial: 
+● Azinho (filho) e Azão (locador) têm relação familiar; Bezinho (sublocatário) e Bezão 
+(locatário) têm contrato de sublocação. 
+● Não há relação entre Azinho e Bezão, nem entre Bezinho e Azão. 
+Confirma-se como típica da assistência do artigo 119 do CPC. 
+ASSISTÊNCIA LITISCONSORCIAL (ARTIGO 125 DO CPC) 
+Define-se a assistência litisconsorcial como aquela em que o assistente possui relação jurídica com 
+o assistido e com o adversário deste. Exemplifica-se: 
+● A, B, C e D são coproprietários de um imóvel invadido. A propõe ação possessória contra os 
+invasores (artigo 1.314 do CC), que permite legitimação concorrente. 
+● B, C e D optam por não ingressar inicialmente, mas, diante do risco de derrota de A, 
+requerem participação. 
+Esclarece-se que o litisconsórcio ulterior é vedado sem previsão legal, para preservar o juiz natural. 
+Permite-se, então, a entrada como assistentes litisconsorciais, pois: 
+● Poderiam 
+ter 
+sido 
+litisconsortes 
+facultativos. 
+ 
+● Têm relação jurídica com A (copropriedade) e com os invasores (posse violada). 
+Aplica-se o mesmo a casos como ação civil pública (Ministério Público e Defensoria) ou ADI 
+(Procurador-Geral e OAB). 
+DISTINÇÃO ENTRE ASSISTÊNCIA SIMPLES E LITISCONSORCIAL 
+ASSISTÊNCIA SIMPLES 
+
+ 
+ 
+ 
+ 
+22 
+www.g7juridico.com.br 
+ 
+Subordina-se a atuação do assistente simples ao assistido, como acessório ao principal. Exemplifica-
+se: 
+● Se Bezão confessa na ação de despejo, Bezinho não pode contrariá-lo, devendo aceitar o 
+resultado. 
+● Na inércia do assistido (ex.: Bezão não contesta), o assistente atua como substituto 
+processual (artigos 121 e 122 do CPC), podendo contestar ou recorrer. 
+Não se sujeita à coisa julgada, mas à “justiça da decisão” (artigo 123 do CPC), uma estabilidade 
+mitigada. Permite-se rediscussão se houver dolo do assistido ou se o assistente ingressou 
+tardiamente, sem chance de reverter. 
+ASSISTÊNCIA LITISCONSORCIAL 
+Equipara-se o assistente litisconsorcial a um litisconsorte, com autonomia plena, mesmo contra a 
+vontade do assistido. Exemplifica-se: 
+● Se A renúncia ao recurso contra os invasores, B, C e D podem recorrer, pois têm interesse 
+próprio. 
+Sujeita-se à coisa julgada, como parte, sofrendo os efeitos de imutabilidade e indiscutibilidade. 
+Diferencia-se da assistência simples pela independência e vinculação direta ao resultado. 
+Finaliza-se o estudo da assistência, abordando interesse jurídico, assistência anódina, momento, 
+procedimento e espécies (simples e litisconsorcial). Conclui-se o quinto bloco, anunciando-se a 
+continuação das intervenções de terceiros na próxima aula. 
+ 

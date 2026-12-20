@@ -1,0 +1,156 @@
+DIREITO PROCESSUAL CIVIL – FERNANDO GAJARDONI
+Aula 17
+
+Coisa julgada I
+
+www.g7juridico.com.br
+1. Conceito (502) (art. 5º, XXXVI, CF) (qualidade/autoridade dos efeitos) 
+a) Razão que inspira a existência (segurança jurídica)
+b) Coisa julgada sobre decisão/sentença de mérito (rescisória - 966) 
+c) Imutabilidade (efeito negativo) e indiscutibilidade (efeito positivo)
+2. Espécies 
+ 
+a) formal – preclusão máxima (eficácia endoprocessual)
+ 
+b) material (eficácia extraprocessual) (a verdadeira)
+ 
+c) soberana (José Frederico Marques) (após o prazo do art. 975 CPC)
+
+www.g7juridico.com.br
+3. Dois modelos de coisa julgada (os efeitos do art. 502 são iguais)
+ 
+a) sobre pedido (questão) principal (503) (COMUM)
+ 
+b) sobre questão prejudicial de mérito (503, §§) (EXCEPCIONAL)
+ 
+REQUISITOS (o V doutrina dominante indica que não é)
+i)
+prejudicial de mérito (diferença com preliminar: impeditiva x subordinante)
+ii)
+contraditório prévio e efetivo (incabível na revelia)
+iii)
+competência absoluta do juízo (só para a prejudicial fazer coisa julgada)
+iv)
+inexistência de restrições probatórias ou cognitivas (v.g. MS, JEC, etc)
+v)
+parte dispositiva da sentença (decidida expressa e incidentalmente) (???)
+ATENÇÃO: fim da ação declaratória incidental (salvo 433 CPC)
+
+www.g7juridico.com.br
+4. Elementos da decisão (não) acobertados pela coisa julgada (504)
+ 
+a) fundamentação (salvo questões prejudiciais de mérito na forma do 503 §§)
+ 
+b) verdade dos fatos (fatos relatados no processo)
+5. Limites objetivos (o quê)
+ 
+a) princípio do deduzível/dedutivo (508 – eficácia preclusiva da coisa julgada) 
+(CUIDADO com a mudança da causa de pedir)
+ 
+b) mitigação dos limites objetivos 
+ 
+ 
+i) relações continuativas) (505) (cj rebus sic stantibus). ATENÇÃO: coisa julgada em 
+matéria tributária - súmula 239 do STF (lançamento) e temas 885 e 881 STF
+ 
+ 
+ii) cj inconstitucional (525, §§ 12, 14, 15 e 535, §§ 5, 7º e 8º):  tema 100 STF (JEC) 
+e QO na AR 2876/STF (geral)
+ 
+ 
+iii) relativização da cj (DNA e desapropriação) (Dinamarco)
+
+www.g7juridico.com.br
+TEMAS 881 e 885 STF
+1. As decisões do STF em controle incidental de constitucionalidade, anteriores à 
+instituição do regime de repercussão geral, não impactam automaticamente a 
+coisa julgada que se tenha formado, mesmo nas relações jurídicas tributárias de 
+trato sucessivo. 
+2. Já as decisões proferidas em ação direta ou em sede de repercussão geral 
+interrompem automaticamente os efeitos temporais das decisões transitadas em 
+julgado nas referidas relações, respeitadas a irretroatividade, a anterioridade 
+anual e a noventena ou a anterioridade nonagesimal, conforme a natureza do 
+tributo.
+
+www.g7juridico.com.br
+TEMA 100 STF
+1) é possível aplicar o artigo 741, parágrafo único, do CPC/1973, atual art. 535, § 5º, do 
+CPC/2015 aos feitos submetidos ao procedimento sumaríssimo, desde que o trânsito 
+em julgado da fase de conhecimento seja posterior a 27.8.2001; e 
+2) é admissível a invocação como fundamento da inexigibilidade de ser o título judicial 
+fundado em ‘aplicação ou interpretação tida como incompatível com a Constituição’ 
+quando houver pronunciamento jurisdicional, contrário ao decidido pelo Plenário do 
+Supremo Tribunal Federal, seja no controle difuso, seja no controle concentrado de 
+constitucionalidade; 
+3) O art. 59 da Lei 9.099/1995 não impede a desconstituição da coisa julgada quando o 
+título executivo judicial se amparar em contrariedade à interpretação ou sentido da 
+norma conferida pela Suprema Corte, anterior ou posterior ao trânsito em julgado, 
+admitindo, respectivamente, o manejo (i) de impugnação ao cumprimento de sentença 
+ou (ii) de simples petição, a ser apresentada em prazo equivalente ao da ação rescisória.
+
+www.g7juridico.com.br
+QO na AR 2876 STF
+O § 15 do art. 525 e o § 8º do art. 535 do Código de Processo Civil devem ser interpretados 
+conforme a Constituição, com efeitos ex nunc, no seguinte sentido, com a declaração 
+incidental de inconstitucionalidade do § 14 do art. 525 e do § 7º do art. 535:
+1.
+Em cada caso, o Supremo Tribunal Federal poderá definir os efeitos temporais de seus 
+precedentes vinculantes e sua repercussão sobre a coisa julgada, estabelecendo inclusive a 
+extensão da retroação para fins da ação rescisória ou mesmo o seu não cabimento diante 
+do grave risco de lesão à segurança jurídica ou ao interesse social.
+2.
+Na ausência de manifestação expressa, os efeitos retroativos de eventual rescisão não 
+excederão cinco anos da data do ajuizamento da ação rescisória, a qual deverá ser proposta 
+no prazo decadencial de dois anos contados do trânsito em julgado da decisão do STF.
+3.
+O interessado poderá apresentar a arguição de inexigibilidade do título executivo judicial 
+amparado em norma jurídica ou interpretação jurisdicional considerada inconstitucional 
+pelo STF, seja a decisão do STF anterior ou posterior ao trânsito em julgado da decisão 
+exequenda, salvo preclusão (Código de Processo Civil, arts. 525, caput, e 535, caput).
+
+www.g7juridico.com.br
+6. Limites subjetivos (506) (quem?)
+ 
+Beneficia 3os? 03 posições
+ 
+a) ampliou para qualquer situação (collateral stoppel)
+ 
+b) cuida da hipótese do litisconsórcio unitário  (117 e 1.005)
+ 
+c) cuida da hipótese de litisconsórcio unitário  (117 e 1.005, parágrafo) e outras (274 
+CC, processo coletivo, etc.)
+7. Concomitância entre duas coisas julgadas: qual prevalece? EAResp 
+600811/SP – a segunda coisa julgada, salvo se a primeira estiver sendo executada
+
+DIREITO PROCESSUAL CIVIL – Prof. Fernando Gajardoni
+Aula: Liquidação de sentença
+
+www.g7juridico.com.br
+1. Conceito de iliquidez (necessidade de cognição judicial)
+2. Objetivo e cabimento: (324, § 1º + 491, § 1º CPC: 3 situações)
+3. Natureza: incidente processual (salvo 515, § 1º, CPC)
+4. Momento: antecedente (salvo 499 e 500, CPC)
+5. Sentenças determináveis/quantificáveis (491, e 509, § 2º, CPC)
+6. Hipóteses de não cabimento (impossibilidade de iliquidez)
+ 
+a) JEC (art. 14, § 2º, 9.099/95) (art. 51 da Lei 9.099/95 – extinção)
+ 
+b) rito sumário (art. 475-A, § 3º, CPC/73 e 1.046, § 1º, CPC)  
+ 
+c) RG títulos extrajudiciais (salvo conversão em perdas e danos)
+
+www.g7juridico.com.br
+7. Limites (509, § 4º) (exceções: 322, § 2º, 323 e súmula 254/STF) 
+(liquidação por prejuízo posterior?)
+8. Espécies (variável conforme grau de indeterminação – s. 344 STJ) 
+ 
+PREMISSA: cálculo do contador NÃO É LIQUIDAÇÃO (procedimento: 524, §§ 1º e 2º)
+ 
+1) arbitramento (510)
+ 
+2) procedimento comum (511)
+ 
+3) liquidação da pretensão individual (COLETIVO) (103, § e 95/97 CDC)
+9. Natureza da decisão, sucumbência (?) e recurso (1.015 parágrafo)
+10. Liquidação (procedimento comum) zerada (STJ Resp 1.280.949-SP)
+11. Liquidação provisória (512)

@@ -1,0 +1,598 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+INTENSIVO I 
+CLEBER MASSON 
+DIREITO PENAL 
+AULA 17 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Tema: Concurso de pessoas 
+ 
+Sumário: 
+Concurso de pessoas 
+1. 
+Previsão legal 
+2. 
+Denominação  
+3. 
+Conceito 
+4. 
+Requisitos 
+5. 
+Formas de concurso de pessoas: coautoria e participação 
+6. 
+Autoria 
+7. 
+Coautoria 
+8. 
+Participação 
+ 
+Bloco 1 
+1. Previsão legal 
+O professor destaca que o concurso de pessoas está previsto na Parte Geral do Código Penal, no artigo 29. 
+ 
+CP, art. 29, caput: “Quem, de qualquer modo, concorre para o crime incide nas penas a este cominadas, na 
+medida de sua culpabilidade.” 
+ 
+2. Denominação  
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+O Código Penal denomina o instituto de “concurso de pessoas”.  
+ 
+Observações: 
+✓ O concurso de pessoas (utilizado pelo CP) também é denominado de concurso de agentes. 
+✓ O Código Penal, em sua redação original (antes da Reforma da Parte Geral em 1984), previa apenas a 
+coautoria. Nessa época, não se falava em concurso de pessoas. A coautoria era, por si só, o concurso 
+de pessoas. 
+✓ No Brasil, atualmente, concurso de pessoas é o gênero, que tem como espécies a coautoria e a 
+participação.  
+✓ Na doutrina, há quem fale em “concurso de delinquentes” e “concurso de criminosos”. Entretanto, 
+não são denominações adequadas. 
+ 
+3. Conceito 
+Concurso de pessoas é a colaboração entre duas ou mais pessoas para a realização de um crime ou de uma 
+contravenção penal. 
+ 
+4. Requisitos 
+Os requisitos são cumulativos, ou seja, todos devem estar presentes simultaneamente. A ausência de qualquer 
+um deles descaracteriza o concurso de pessoas. 
+ 
+a) Pluralidade de agentes culpáveis 
+A palavra “culpáveis” causa polêmica/complexidade.  
+✓ Em uma prova objetiva, pode aparecer o nome “pluralidade de agentes” apenas. 
+ 
+b) Relevância causal das condutas 
+ 
+c) Vínculo subjetivo 
+ 
+d) Unidade de infração penal para todos os agentes 
+ 
+e) Existência de fato punível  
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+✓ Observação: o professor traz 5 requisitos, mas alguns autores citam apenas 4 requisitos (o 5º estaria 
+incluído nos demais). 
+ 
+4.1. Pluralidade de agentes culpáveis 
+Quando se fala em concurso de pessoas, são necessários, pelo menos, dois agentes. Esses agentes podem ser 
+autores (coautores) ou pode haver autor e partícipe (não pode haver apenas partícipes sem um autor). 
+✓ No caso de coautoria, todos os agentes praticam condutas principais. No caso de participação, o autor 
+pratica conduta principal e o partícipe pratica conduta acessória. 
+ 
+Observação: Quando se fala em conduta principal e acessória, não significa que uma seja mais importante do 
+que a outra. 
+O partícipe não existe de forma isolada no Direito Penal. 
+ 
+Atenção: A nota característica do concurso de pessoas, disciplinado na Parte Geral do Código Penal (arts. 29 
+a 31), é a culpabilidade de todos os agentes. 
+✓ Somente existe o concurso de pessoas na Parte Geral do CP quando todos os agentes são culpáveis. 
+ 
+Quanto ao número de agentes, os crimes se dividem em três grandes grupos: 
+➢ Crimes unissubjetivos, unilaterais ou de concurso eventual:  são aqueles crimes, em regra, cometidos 
+por uma única pessoa, mas admitem o concurso de agentes. 
+Exemplo: homicídio – Normalmente, o homicídio é praticado por uma única pessoa, mas pode ser 
+praticado por várias pessoas. 
+ 
+➢ Crimes plurissubjetivos, plurilaterais ou de concurso necessário: são aqueles em que o tipo penal 
+exige a prática do delito por dois ou mais agentes, isto é, o delito não pode ser praticado por uma 
+única pessoa. 
+Exemplos: associação criminosa (art. 288, CP), rixa (art. 137, CP), organização criminosa (Lei 
+12.850/2013). 
+ 
+➢ Crimes acidentalmente coletivos (eventualmente coletivos ou eventualmente plurissubjetivos): são 
+aqueles que podem ser praticados por uma única pessoa, mas a pluralidade de agentes faz surgir uma 
+modalidade mais grave de delito. 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+Exemplo: furto praticado por uma única pessoa (furto simples) e furto praticado em concurso de 
+pessoas (furto qualificado). 
+ 
+Observação importante: o concurso de pessoas disciplinado na Parte Geral do CP só se aplica aos crimes 
+unissubjetivos, unilaterais ou de concurso eventual.  
+ 
+Atenção:  
+Nos crimes acidentalmente coletivos e nos crimes plurissubjetivos, não se usa os arts. 29 a 31 do CP. Isso 
+porque, nesses casos, o concurso de pessoas é previsto pelo próprio tipo penal. A regra especial exclui a regra 
+geral. 
+ 
+Exemplo 1: a denúncia de dois agentes como incursos no crime de furto qualificado pelo concurso de pessoas 
+faz referência apenas ao art. 155, §4º, IV do CP (sem precisar combiná-lo com o art. 29 do CP). 
+ 
+Exemplo 2: a denúncia de agentes como incursos no crime de associação criminosa terá como base o art. 288 
+do CP (sem precisar combiná-lo com o art. 29 do CP). 
+✓ Nos crimes plurissubjetivos e nos crimes acidentalmente coletivos, basta que um dos agentes seja 
+culpável. 
+ 
+✓ Nos crimes unissubjetivos, todos os agentes devem ser culpáveis, pois, se faltar a culpabilidade de um 
+dos agentes, não há necessariamente o concurso de pessoas, mas a “autoria mediata” (o agente se 
+aproveita de pessoa sem culpabilidade para praticar o delito). 
+Exemplo: “A” contrata um menor para matar sua sogra e ele assim o faz. “A” se vale de um inimputável 
+para executar o crime. 
+ 
+✓ Esses crimes unissubjetivos, portanto, pressupõem a culpabilidade de todos os agentes. Faltando a 
+culpabilidade, desaparece o concurso de pessoas e há autoria mediata. Assim sendo, não há, como 
+visto, concurso de pessoas entre um adulto e um menor de idade. 
+ 
+Bloco 2 
+ 
+4.2. Relevância Causal das condutas 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+No concurso de pessoas, há dois ou mais agentes, cada qual praticando a sua conduta e todas as condutas 
+contribuem para a produção do resultado final. 
+ 
+A conduta de cada um dos agentes pode contribuir mais ou menos para o resultado. 
+ 
+Esse requisito é extraído do próprio caput do art. 29, CP (“de qualquer modo”). 
+CP, art. 29, caput: “Quem, de qualquer modo, concorre para o crime incide nas penas a este cominadas, na 
+medida de sua culpabilidade.” 
+ 
+Atenção: não há concurso de pessoas na chamada “participação inócua”. Isso ocorre porque falta a relevância 
+causal das condutas. 
+✓ Participação inócua é aquela em que o agente, subjetivamente, quer concorrer para o resultado, 
+entretanto, objetivamente, ele não concorre. 
+Exemplo: “A” pede a “B” o revólver emprestado para matar a sogra. “A” já está totalmente decidido 
+a cometer o crime. “B” empresta, mas “A” não utiliza a arma, e sim veneno. Nesse caso, “B”, 
+subjetivamente, quis concorrer para o crime, mas ele não concorreu objetivamente. 
+✓ Para identificar a participação inócua (ineficaz), utiliza-se o método da eliminação hipotética. 
+ 
+4.3. Vínculo subjetivo 
+O vínculo subjetivo é também chamado de “liame psicológico” ou “concurso de vontades”. 
+ 
+✓ Vínculo subjetivo é a vontade de colaborar para o crime de terceiro, ainda que este terceiro 
+desconheça tal colaboração. 
+✓ Vínculo subjetivo não se confunde com o prévio ajuste. Vínculo subjetivo é o “menos”; prévio ajuste 
+é o “mais”. 
+✓ Prévio ajuste é o acordo de vontades. 
+✓ Para configurar o concurso de pessoas, não há necessidade de prévio ajuste. Basta o vínculo subjetivo. 
+ 
+Exemplo : “A” quer matar “C” e “B” desconfia do fato. Diante disso, “C” foge, “B” corre atrás da vítima, o 
+derruba de modo que a vítima bate a cabeça no chão e fica lá caída. Sem saber da ajuda de “B”, “A” vê “C” 
+caído e o mata. Neste caso, “A” é autor do crime e responde pelo homicídio, mas “B” também responde. 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+Neste caso, há um exemplo de vínculo subjetivo, pois “B” concorre para a prática do crime de “A”, mesmo 
+diante do desconhecimento de “A” acerca da colaboração.  
+ 
+✓ Na ausência do vínculo subjetivo, afasta-se o concurso de pessoas e surge a autoria colateral (não há 
+concurso de pessoas). 
+ 
+No vínculo subjetivo, é necessário que todos os agentes apresentem vontades homogêneas (unidade do 
+elemento subjetivo), ou seja, se o crime é doloso, todos os agentes devem concorrer dolosamente para o 
+delito. Se, entretanto, é culposo, todos devem concorrer culposamente para o resultado. 
+ 
+Observação: o Cebraspe adora cobrar a seguinte afirmação: “Não se admite a participação dolosa em crime 
+culposo”.  
+✓ Esta afirmação está correta. 
+✓ O inverso dessa afirmação também é verdadeiro, isto é, não se admite participação culposa em crime 
+doloso. 
+ 
+Se o agente não tem culpabilidade, não há vínculo subjetivo.  
+ 
+4.4. Unidade de infração penal para todos os agentes 
+Esse requisito é retirado do caput do art. 29, CP.  
+ 
+CP, art. 29, caput: “Quem, de qualquer modo, concorre para o crime incide nas penas a este cominadas, na 
+medida de sua culpabilidade.” 
+ 
+✓ O CP, como regra geral, a teoria unitária/monista no concurso de pessoas. 
+✓ A teoria monista preceitua que todos os que concorrem para o crime respondem pelo mesmo crime. 
+ 
+Questão: A unidade de crime acarreta automaticamente a unidade de penas?  
+Não. A unidade de crime para todos os agentes não acarreta, obrigatoriamente, a unidade de pena. Isso 
+porque o Código Penal segue o princípio da culpabilidade no concurso de pessoas: “(...) na medida de sua 
+culpabilidade.” 
+ 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+Aplicar penas iguais poderia ofender o princípio da individualização da pena. 
+ 
+Atenção: Essa teoria unitária é a regra geral do Código Penal, mas tal regra não exclui as exceções pluralistas, 
+ou seja, o CP admite exceções pluralistas. 
+As exceções pluralistas são aquelas situações em que dois ou mais agentes contribuem para a produção do 
+mesmo resultado, mas respondem por crimes diversos. Isso ocorre por expressa opção legislativa. 
+ 
+Exemplo: 
+ Aborto provocado pela gestante ou com seu consentimento 
+“Art. 124 - Provocar aborto em si mesma ou consentir que outrem lho provoque: 
+Pena - detenção, de um a três anos.” 
+ 
+ Aborto provocado por terceiro 
+“Art. 126 - Provocar aborto com o consentimento da gestante:  
+Pena - reclusão, de um a quatro anos.” 
+ 
+ 
+✓ Outro exemplo seria a corrupção ativa e a corrupção passiva. 
+ 
+4.5. Existência de fato punível  
+ 
+Não basta a pluralidade de agentes e o vínculo subjetivo se um crime não for praticado ou tentado. Este 
+requisito revela o chamado princípio da exterioridade. 
+ 
+CP, art. 31: “O ajuste, a determinação ou instigação e o auxílio, salvo disposição expressa em contrário, não 
+são puníveis, se o crime não chega, pelo menos, a ser tentado.” 
+ 
+5. Formas de concurso de pessoas: coautoria e participação 
+Coautoria é a existência de 2 ou mais autores na prática do crime. Ambos praticam condutas principais. 
+Na participação, há ao menos um autor e um partícipe. 
+ 
+Bloco 3 
+Exemplo:  
+Em 
+caso 
+de 
+aborto 
+praticado por médico a 
+pedido da gestante, esta 
+responderá pelo crime do 
+art. 124, CP. O médico, 
+entretanto, 
+responderá 
+pelo crime do art. 126, 
+CP. 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+6. Autoria 
+Existem diversas teorias que tentam explicar o conceito de autor no Direito Penal. Entretanto, serão vistas as 
+duas teorias principais. 
+ 
+6.1. Teorias 
+ 
+a) Teoria objetivo-formal 
+Essa teoria é restritiva, pois restringe o conceito de autor e, consequentemente, admite a figura do partícipe.  
+ 
+Para essa teoria, autor é quem pratica o núcleo do tipo (o verbo do tipo penal – Exemplo: no homicídio, o 
+autor é quem mata). Partícipe é quem concorre de qualquer modo para o crime, mas sem executá-lo (sem 
+praticar o núcleo do tipo). 
+✓ Essa teoria, historicamente, sempre foi a preferida (no Brasil e no mundo). 
+ 
+Atenção: Essa teoria deve ser complementada pela autoria mediata (autor “de trás”).  
+✓ Autoria mediata é o instituto que se verifica quando uma pessoa se vale de pessoa sem culpabilidade 
+para executar o crime. 
+Exemplo: “A” (maior de idade) utiliza “B” (criança) para a prática de crime (homicídio da sogra de “A”). 
+Neste caso, “A” é autor mediato.  
+✓ Na autoria mediata, não há concurso de pessoas, pois falta a pluralidade de agentes culpáveis e falta 
+o vínculo subjetivo (se o menor é inimputável, ele não quer concorrer para o crime). 
+Quem adota a teoria objetivo-formal deve complementá-la com a autoria mediata. 
+ 
+b) Teoria do domínio do fato 
+Essa teoria surge na Alemanha em 1939. Ela foi criada por Hans Welzel (pai do Finalismo Penal).  
+✓ A Teoria do Domínio do Fato é intimamente ligada ao Finalismo Penal. 
+ 
+Essa teoria foi criada para ampliar o conceito de autor. Para essa teoria, autor não á apenas aquele que pratica 
+o núcleo do tipo, mas também aquele que tem o controle final do fato (autor é o “senhor do fato”). 
+Para essa teoria, é autor: 
+• 
+Quem executa o núcleo do tipo (autor propriamente dito); 
+• 
+O autor intelectual (mentor do crime).  
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+Obs.: Autor intelectual é o mentor do crime (“arquiteto do crime”). Trata-se da pessoa que planeja 
+toda a atividade criminosa, mas não a executa. 
+Exemplo: Operação Topeira (Banco Central de Fortaleza). Os agentes que executaram o crime são 
+autores. O autor intelectual deste crime, para essa teoria, também é autor (ao contrário da teoria 
+objetivo-formal). 
+• 
+O autor mediato. 
+• 
+Todo aquele que tem o controle final do fato (“senhor do fato”). 
+Aquele que tem, de qualquer modo, o controle final do fato (é o “senhor do fato”). 
+Houve um episódio trágico em São Paulo: mataram o juiz da execução criminal da cidade de 
+Presidente Prudente. A ordem para o crime veio de dentro de um presídio (líder do PCC) para os 
+soldados do PCC que estavam em liberdade. 
+Perceba que o líder do PCC, apesar de estar preso, possuía o controle final do fato, mesmo sem 
+realizar o núcleo do tipo. 
+ 
+Questões: 
+1ª) A teoria do domínio do fato é aplicável a todo e a qualquer crime?  
+Não. A teoria do domínio do fato é aplicável apenas aos crimes dolosos. Ela não se aplica aos crimes culposos. 
+✓ A teoria do domínio do fato é logicamente incompatível com os crimes culposos. Isso porque, no crime 
+culposo, o resultado é involuntário, assim, não é possível o agente ter o controle final de algo que ele 
+não deseja (que é involuntário). 
+ 
+2ª) A teoria do domínio do fato admite a figura do partícipe? 
+Sim. A teoria do domínio do fato ampliou o conceito de autor. Ao fazer isso, ela diminuiu o conceito de 
+partícipe, mas não acabou com esta figura. 
+✓ Para essa teoria, partícipe é quem concorre de qualquer modo para o crime, sem executar o núcleo 
+do tipo e sem ter o controle final do fato. 
+ 
+3ª) Qual foi a teoria adotada pelo Código Penal? 
+O Código Penal não adota nenhuma teoria. O Código Penal é de 1940, mas ele foi reformado em 1984 
+(Reforma da Parte Geral), época em que a teoria do domínio do fato não era conhecida no Brasil. 
+ 
+Cuidado com a lei do crime organizado:  
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+Art. 2º, § 3º, da Lei 12.850/2013: “A pena é agravada para quem exerce o comando, individual ou coletivo, da 
+organização criminosa, ainda que não pratique pessoalmente atos de execução.” 
+ 
+✓ A lei de crime organizado, na parte destacada em negrito, não diz que se trata de autor do crime, mas 
+há grande aparência de teoria de domínio do fato. 
+ 
+Bloco 4 
+ 
+6.2. Autoria de escritório e teoria do domínio da organização 
+ 
+A autoria de escritório foi criada por Zaffaroni. A teoria do domínio da organização, por sua vez, foi proposta 
+por Claus Roxin. 
+Segundo o professor, somente é possível falar em autoria de escritório e teoria do domínio da organização 
+quando se adota a teoria do domínio do fato. 
+ 
+Essas duas teorias buscam identificar a autoria nos crimes praticados no âmbito de estruturas ilícitas de poder. 
+✓ Estruturas ilícitas de poder são grupos terroristas e organizações criminosas. 
+✓ Para Zaffaroni, autoria de escritório remete a grupos terroristas e organizações criminosas que são 
+verdadeiras “empresas” do crime. Nestes casos, há os operários e há o líder da empresa (líder da 
+organização). 
+✓ Para Roxin, a pessoa que comanda toda a estrutura ilícita de poder está distante, mas possui o domínio 
+de toda a organização. 
+ 
+7. Coautoria 
+Coautoria é a modalidade de concurso de pessoas em que existem dois ou mais autores na realização do crime 
+ou da contravenção penal. 
+ 
+7.1. Espécies: parcial e direta 
+Essa coautoria pode ser de duas espécies: parcial (funcional) e direta (material). 
+ 
+Coautoria parcial também é chamada de funcional. Nessa coautoria, os autores praticam atos diversos que, 
+somados, levam à realização do crime. 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+Exemplo: “A” segura “B” para “C” poder esfaqueá-lo. Nesse caso, há coautoria parcial. 
+ 
+Coautoria direta também é chamada de coautoria material. Nesse caso, os agentes praticam atos iguais que, 
+somados, levam à realização do delito. 
+Exemplo: “A” e “B”, ao mesmo tempo, esfaqueiam “C”. 
+ 
+7.2. Crimes próprios e de mão própria 
+ 
+ Crimes próprios são também chamados de especiais. Crimes próprios são aqueles em que o tipo penal 
+reclama uma situação fática ou jurídica diferenciada no tocante ao sujeito ativo. 
+Exemplo: no crime de peculato, o autor deve ser servidor público.  
+Os crimes próprios admitem a coautoria e a participação. 
+ 
+ Crimes de mão própria são também chamados de atuação pessoal ou de conduta infungível. São 
+aqueles que somente podem ser praticados pela pessoa expressamente indicada no tipo penal. 
+Exemplo: falso testemunho – Somente a testemunha pode praticá-lo. 
+ 
+Tradicionalmente, firmou-se o entendimento de que os crimes de mão própria não admitem a coautoria, mas 
+somente a participação. Isso porque o crime de mão própria somente pode ser praticado pela pessoa indicada 
+no tipo penal. 
+Exemplo: no crime de falso testemunho, um advogado pode instruir a testemunha a mentir, mas não pode 
+mentir juntamente com ela. 
+Observação: 
+✓ Exceção: crime de falsa perícia. 
+Exemplo: dois peritos, de comum acordo, elaboram um laudo falso. Nesse caso, há falsa perícia em 
+coautoria. 
+ 
+8. Participação 
+Para a teoria objetivo-formal, partícipe é quem concorre de qualquer modo para o crime, mas sem executá-lo 
+(sem praticar o núcleo do tipo). 
+Para a teoria do domínio do fato, partícipe é quem concorre de qualquer modo para o crime,  mas sem 
+executá-lo e sem ter o controle final do fato. 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+✓ A participação tem natureza acessória, pois ela depende da existência de um autor.   
+ 
+8.1. Modalidades de participação: moral e material 
+ 
+ Participação moral é aquela que se limita a ideias, conselhos e sugestões (plano subjetivo).  
+Essa participação se subdivide em induzimento e instigação. 
+ 
+ Participação material é aquela que se dá em atos concretos (plano objetivo): emprestar instrumentos 
+do crime, objetos etc. 
+Participação material ocorre por meio do auxílio. 
+ 
+Participação moral (subdivisões): 
+✓ Induzir é fazer surgir na mente de alguém uma vontade criminosa que, até então, não existia. 
+Exemplo: “A” procura “B” e diz que está tendo problemas com a sogra. “A” fala para “B” matá-la 
+(induzimento). 
+ 
+✓ Instigar, por sua vez, é reforçar uma vontade criminosa que já existe na mente do agente.  
+Exemplo: “A” procura “B” e diz que está tendo problemas com a sogra e está pensando em matá-la. 
+Neste momento, “A” incentiva “B” e diz que matar a sogra seria a melhor coisa para a vida de “B” 
+(instigação). 
+ 
+Observação:  
+Tanto o induzimento quanto a instigação devem se dirigir à pessoa determinada (ou pessoas determinadas) e 
+a fato determinado (ou fatos determinados). Isso significa que não há participação no induzimento e na 
+instigação de natureza genérica (pessoas indeterminadas ou fatos indeterminados). 
+ 
+Exemplo 1: o livro “O sofrimento do jovem Werther” de Goethe. Uma das mensagens do livro é de que o amor 
+não correspondido só pode ser superado pela morte de quem ama. 
+Na Alemanha, na época, houve uma onda de suicídios. Chegaram a cogitar que Goethe fosse processado. 
+Entretanto, não há participação no induzimento e na instigação de natureza genérica. O autor não se dirigiu a 
+uma pessoa determinada, portanto, não há crime. 
+ 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+Exemplo 2: na primeira metade de década de 1990, surgiu a banda Planet Hemp. O vocalista da banda 
+(Marcelo D2) cantava músicas que falavam da maconha. Ele estimulava o uso de drogas pela multidão de 
+forma genérica.  
+Na época, a polícia militar e o MP armavam operações para tentar prender os membros da banda, mas nunca 
+conseguiram, pois eles não se direcionavam a pessoas determinadas, apenas à multidão de forma genérica. 
+ 
+Bloco 5 
+ O auxílio (participação material) é também chamado de cumplicidade. Auxiliar é concorrer 
+materialmente para o crime, sem executá-lo. 
+Exemplo: o agente empresta o revólver que será utilizado para matar a vítima. 
+ 
+O auxílio, em regra, ocorre durante os atos preparatórios ou executórios do crime. Não se admite o auxílio 
+posterior à execução, salvo se for ajustado previamente. 
+ 
+Atenção: Não se admite o auxílio posterior à execução, salvo se ajustado previamente. 
+➢ Auxílio posterior à consumação: 
+• 
+Com ajuste prévio 
+Exemplo: “A” fala para “B” que, no outro dia, às 12h, irá matar “C” na praça, em frente à igreja X. “A” combina 
+que “B” deverá buscá-lo às 12h00min com a sua mala e com o passaporte, de modo que possa fugir. “A” mata 
+“C” e, na hora combinada, “B” aparece para buscá-lo. Neste caso, há um auxílio posterior à consumação, mas 
+houve ajuste prévio. 
+No exemplo, tanto “A” quanto “B” respondem por homicídio (“A” responde por homicídio como autor e “B” 
+responde por homicídio como partícipe) – Há concurso de pessoas. 
+✓ O auxílio posterior à consumação com ajuste prévio é participação. 
+ 
+• 
+Sem ajuste prévio 
+Exemplo: “A” mata “C” ao meio-dia. Um minuto depois, por coincidência, “B” para o carro e pergunta o que 
+aconteceu. “A” conta para “B” e este manda o agente entrar no carro para ajudá-lo a fugir. Neste caso, há um 
+auxílio posterior à consumação, mas sem ajuste prévio. 
+No exemplo dado, “A” responde por homicídio e “B” responde pelo crime de favorecimento pessoal (art. 348, 
+CP). 
+ 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+✓ O auxílio posterior à consumação, sem ajuste prévio, é favorecimento pessoal (não é participação). 
+ 
+8.2. Participação de menor importância  
+ 
+CP, art. 29, § 1º: “Se a participação for de menor importância, a pena pode ser diminuída de um sexto a um 
+terço.” 
+ 
+A natureza jurídica da participação de menor importância é causa de diminuição da pena e, portanto, incide 
+na terceira e última fase da dosimetria da pena. 
+ 
+Conceito: A participação de menor importância é a participação de leve ou de reduzida eficácia causal, ou seja, 
+o agente concorre para o resultado, porém em menor grau. 
+ 
+A participação de menor importância é também chamada de participação mínima. 
+Há a diferença entre participação de menor importância e participação inócua.  
+✓ Na participação de menor importância, o agente concorre para o resultado e há concurso de pessoas. 
+✓ Na participação inócua, o sujeito quer concorrer para o resultado, mas, objetivamente, ele não 
+concorre. Não há concurso de pessoas. 
+✓ Obs.: Como o CP fala em participação de menor importância, a redução da pena nunca se aplica à 
+coautoria.  
+ 
+A participação de menor importância diz respeito ao fato praticado pelo agente, pouco importando as 
+condições pessoais do agente, pois a pena será reduzida se houve participação de menor importância. 
+ 
+8.3. Participação impunível 
+ 
+CP, art. 31: “O ajuste, a determinação ou instigação e o auxílio, salvo disposição expressa em contrário, não 
+são puníveis, se o crime não chega, pelo menos, a ser tentado.” 
+ 
+✓ Esse dispositivo deixa claro o caráter acessório da participação.  
+✓ Só se pune o partícipe se e quando o autor pratica um crime, pelo menos, na forma tentada – Princípio 
+da executividade da participação. 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+Em suma: para que a participação seja punível, o autor deve praticar um crime, ao menos, na forma tentada. 
+ 
+8.4. Participação por omissão  
+ 
+Questão: É possível a participação por omissão no Direito Penal?  
+Sim. É possível a participação por omissão quando quem se omitiu tinha o dever de agir para evitar o resultado 
+(art. 13, §2º, CP1). 
+ 
+Exemplo: o policial passa por um terreno e vê uma mulher sendo estuprada. O policial percebe que a mulher 
+é uma pessoa que o rejeitou várias vezes. O policial tem o dever legal de agir para evitar o resultado, mas, 
+dolosamente, ele se omite. O policial é partícipe do estupro.  
+✓ Neste caso, o estuprador é o autor do estupro e o policial é partícipe. 
+ 
+8.5. Conivência  
+A conivência também é chamada de participação negativa, concurso absolutamente negativo ou crime silente.  
+✓ Trata-se da omissão de quem não tem o dever de agir para evitar o resultado. 
+✓ Na conivência, não há participação.  
+ 
+Exemplo: um cidadão passa por um terreno baldio e vê uma mulher sendo estuprada. No caso concreto, ele 
+até pode ajudar, mas se omite. Nesse caso, ele não é partícipe do crime de estupro. 
+ 
+8.6. Participação em cadeia (participação da participação) 
+ 
+ 
+1 CP, art. 13, §2º: “A omissão é penalmente relevante quando o omitente devia e podia agir para evitar o 
+resultado. O dever de agir incumbe a quem:(Incluído pela Lei nº 7.209, de 11.7.1984) 
+a) tenha por lei obrigação de cuidado, proteção ou vigilância; (Incluído pela Lei nº 7.209, de 11.7.1984) 
+b) de outra forma, assumiu a responsabilidade de impedir o resultado; (Incluído pela Lei nº 7.209, de 
+11.7.1984) 
+c) com seu comportamento anterior, criou o risco da ocorrência do resultado. (Incluído pela Lei nº 7.209, de 
+11.7.1984)” 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+Exemplo : imagine que “A” quer matar “D”, mas não tem coragem de praticar o crime. “A”, entretanto, sabe 
+que “B” conhece um determinado rapaz que é matador (“C”). Nessa situação, “A” fala para “B” pedir para o 
+matador matar a vítima. “B” atende ao pedido. Neste caso, há a participação em cadeia. 
+• 
+A participação em cadeia ocorre quando uma pessoa induz/instiga o outro a instigar/induzir terceiro 
+a praticar o crime.  
+ 
+Atenção: Não se pode confundir a participação em cadeia com a participação sucessiva.  
+• 
+Na participação sucessiva, uma mesma pessoa é induzida, instigada ou auxiliada por duas ou mais 
+pessoas para cometer um crime. 
+Exemplo: “A” induz “B” a matar “C”. Posteriormente, “D” induz “B” a matar “C”.  
+ 

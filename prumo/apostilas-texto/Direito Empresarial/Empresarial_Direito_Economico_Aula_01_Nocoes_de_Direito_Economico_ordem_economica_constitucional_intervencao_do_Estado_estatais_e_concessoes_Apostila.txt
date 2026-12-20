@@ -1,0 +1,2671 @@
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+DISCIPLINAS COMPLEMENTARES 
+DIREITO ECONÔMICO 
+FERNANDO OLIVEIRA  
+AULA 1 
+________________________________________________________________________________ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Tema: Metodologia Do Curso.  
+Noções Introdutórias De Direito Econômico. 
+ Ordem Econômica Constitucional 
+ 
+ 
+Sumário 
+AULA I - METODOLOGIA DO CURSO, NOÇÕES INTRODUTÓRIAS DE DIREITO ECONÔMICO E ORDEM ECONÔMICA CONSTITUCIONAL  
+1. METODOLOGIA DO CURSO  
+1.1 Como Direito Econômico é cobrado em concursos?  
+1.2 Estatísticas de Direito Econômico em concursos públicos  
+1.3 Como estudar Direito Econômico?  
+1.4 Metodologia e programa do Curso “Direito Econômico” no G7.  
+2 NOÇÕES INTRODUTÓRIAS DE DIREITO ECONÔMICO E ORDEM ECONÔMICA CONSTITUCIONAL  
+(bloco 2) 
+2.1 Leitura legislativa imprescindível  
+2.2 Direito Econômico (ou Ordem Econômica)  
+2.3 Características das normas e Fontes do Direito Econômico  
+2.4 Ordem econômica e regime político  
+2.5 O liberalismo econômico e o Estado intervencionista  
+2.6 Sujeitos econômicos  
+(bloco 3) 
+2.7 Intervenção do Estado no domínio econômico  
+2.8 Lei 13.303/2016 (Estatuto Jurídico das Estatais) – principais dispositivos Concessão (art. 175 da Constituição, Lei 8.987/1995 – 
+Concessões e Permissões, Lei 11.079/2004 – PPPs).  
+(bloco 4) 
+2. 9 Constituição Econômica brasileira  
+2. 10 Princípios gerais da Ordem Econômica  
+2. 11 Súmulas vinculantes de Direito Econômico  
+2. 12 Lei nº 13.874/2019 (Lei de Liberdade Econômica)  
+2. 13 Política Urbana  
+2. 14 Política Agrícola, fundiária e reforma agrária. 
+ 
+ 
+
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+ 
+Índice (30 min) 
+-Apresentação do professor 
+-Como Direito Econômico é cobrado em concursos? 
+-Como estudar Direito Econômico? 
+-Estatísticas de Direito Econômico em concursos públicos 
+-Metodologia e programa do Curso “Direito Econômico” no G7 
+ 
+Apresentação do professor 
+ 
+Fernando Antônio de Alencar Alves de Oliveira Junior é especialista em Direito da Concorrência 
+pela Fundação Getúlio Vargas-FGV/SP, em Direito Regulatório pela Universidade de Brasília-UnB e 
+em Direito aplicado ao MPU pela Escola Superior do MPU - ESMPU, além de mestre e doutor em 
+Direito Econômico pela UnB. Foi Procurador Federal (AGU), quando atuou no Conselho 
+Administrativo de Defesa Econômica (CADE) entre 2006 a 2012 e ocupou o cargo de Procurador-
+Chefe substituto, bem como o de chefe do Setor de Cumprimento de Decisões do CADE. Desde 2012 
+é Procurador da República (MPF), tendo participado, em 2017, do GT-PGR do MPF na Operação Lava 
+Jato. Atualmente está lotado na PRDF, sendo o titular do 4º Ofício Criminal e de Combate à 
+Corrupção. Membro do GT Concorrência, Mercado de Capitais e Propriedade Intelectual da 3ª CCR, 
+bem como membro adjunto do MPF no CADE.  
+Instagram: @prof.fernandooliveirajunior 
+Email: fernandoaaoj@gmail.com 
+ 
+Como o Direito Econômico é cobrado em concursos? 
+ 
+Direito Econômico, em concursos públicos, é dividido em 05 (cinco) grandes temas:  
+ 
+(i) Noções Introdutórias e Ordem Econômica Constitucional;  
+(ii) Direito da Concorrência; 
+(iii) Direito Administrativo Econômico (Regulação);  
+(iv) Sistema Financeiro Nacional; e  
+(v) Ordem Econômica Internacional. 
+ 
+Como estudar Direito Econômico? 
+
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+ 
+Direito Econômico não é uma matéria “principal”, mas pode ser essencial para a sua aprovação 
+(excelente custo x benefício). 
+ 
+Dar mais ênfase naquilo que historicamente é mais cobrado. 
+ 
+Privilegiar, na ordem: texto de lei, doutrina e jurisprudência (STF e CADE). Sempre com resolução 
+de questões. 
+ 
+Bibliografia: Manual de Direito Econômico do Fábio Bensoussan, Marcus Gouvêa e Reinaldo Luz 
+(JusPodivm) e Direito Antitruste (Juliana Domingues e Eduardo Molan Gaban). 
+ 
+Estatísticas de Direito Econômico em concursos públicos 
+ 
+ESTATÍSTICAS DE ECONÔMICO PARA A MAGISTRATURA FEDERAL (TRF 1ª - 2015, TRF 1ª 2024, TRF 
+2ª – 2014, TRF 2ª - 2017, TRF 2ª – 2018, TRF 3ª - 2016, TRF 3ª – 2018, TRF 3ª – 2022, TRF 3ª – 2025, 
+TRF 4ª – 2016, TRF 4ª – 2022, TRF 5ª – 2015, TRF 5ª – 2017). 
+ 
+ 
+ 
+* Esse tema não é cobrado nas provas da Magistratura Federal, dentro do Direito Econômico. Em 
+regra, é abordado em Direito Penal (crimes contra o Sistema Financeiro Nacional), Direito 
+Administrativo  (Sistema Financeiro de Habitação) e Direito Civil (Contratos do Sistema Financeiro 
+de Habitação) e Empresarial (Sistema Financeiro Nacional). 
+ 
+MPF (Do 25º ao 30º Concurso) 
+
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+Das 60 (sessenta) questões de Econômico e Consumidor nos últimos 06 concursos, 70% eram de 
+Econômico. No último concurso (30º), por exemplo, foram 08 questões de Econômico e 02 de 
+Consumidor. 
+ 
+Advocacia Pública Federal (Procurador Federal – 2010, Advogado da União – 2012, Procurador da 
+Fazenda Nacional – 2012, Procurador Federal – 2013, Procurador da Fazenda – 2015, Advogado 
+da União – 2015, Advogado da União – 2023, Procurador Federal – 2023 e Procurador da Fazenda 
+Nacional - 2023) 
+ 
+ 
+ 
+Metodologia e programa do Curso “Direito Econômico” no G7 
+ 
+CURSO DIREITO ECONÔMICO –  cerca de 12h30Min – G7 (2025) 
+ 
+Divisão em 05 Aulas de 2h30min, com cada aula contendo 05 blocos de cerca de 30 min. 
+ 
+
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+AULA I - METODOLOGIA DO CURSO, NOÇÕES INTRODUTÓRIAS DE DIREITO ECONÔMICO E ORDEM 
+ECONÔMICA CONSTITUCIONAL (2H30 min)  
+1. METODOLOGIA DO CURSO  
+1.1 Como Direito Econômico é cobrado em concursos?  
+1.2 Estatísticas de Direito Econômico em concursos públicos  
+1.3 Como estudar Direito Econômico?  
+1.4 Metodologia e programa do Curso “Direito Econômico” no G7.  
+2 NOÇÕES INTRODUTÓRIAS DE DIREITO ECONÔMICO E ORDEM ECONÔMICA CONSTITUCIONAL  
+2.1 Leitura legislativa imprescindível  
+2.2 Direito Econômico (ou Ordem Econômica)  
+2.3 Características das normas e Fontes do Direito Econômico  
+2.4 Ordem econômica e regime político  
+2.5 O liberalismo econômico e o Estado intervencionista  
+2.6 Sujeitos econômicos  
+2.7 Intervenção do Estado no domínio econômico  
+2.8 Lei 13.303/2016 (Estatuto Jurídico das Estatais) – principais dispositivos Concessão (art. 175 da 
+Constituição, Lei 8.987/1995 – Concessões e Permissões, Lei 11.079/2004 – PPPs).  
+2. 9 Constituição Econômica brasileira  
+2. 10 Princípios gerais da Ordem Econômica  
+2. 11 Súmulas vinculantes de Direito Econômico  
+2. 12 Lei nº 13.874/2019 (Lei de Liberdade Econômica)  
+2. 13 Política Urbana  
+2. 14 Política Agrícola, fundiária e reforma agrária.  
+ Aula II - CONTINUAÇÃO DE NOÇÕES INTRODUTÓRIAS DE DIREITO ECONÔMICO E ORDEM 
+ECONÔMICA CONSTITUCIONAL, BEM COMO DIREITO DA CONCORRÊNCIA (2H30 min)  
+1. CONTINUAÇÃO DE NOÇÕES INTRODUTÓRIAS DE DIREITO ECONÔMICO E ORDEM ECONÔMICA 
+CONSTITUCIONAL  
+1.1 Breve História da Evolução do pensamento econômico  
+1.2 Análise Econômica do Direito  
+1.3 Alguns conceitos de microeconomia e macroeconomia mais recorrentes em concursos públicos  
+1.4 Resolução de questões, revisão e comentários sobre NOÇÕES INTRODUTÓRIAS DE DIREITO 
+ECONÔMICO E ORDEM ECONÔMICA CONSTITUCIONAL.  
+2 DIREITO DA CONCORRÊNCIA  
+2.1 INTRODUÇÃO E ESTRUTURA DO SBDC  
+2.1.1 Leitura legislativa imprescindível  
+
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+2.1.2 O que é concorrência?  
+2.1.3 Origens  
+2.1.4 Escola de Chicago X Escola de Harvard  
+2.1.5 Modelo Inquisitorial X Modelo Administrativo  
+2.1.6 Controle preventivo, repressivo e educativo  
+2.1.7 Julgados importantes do STF sobre Direito da Concorrência  
+2.1.8 Histórico da Legislação no Brasil  
+2.1.9 Territorialidade  
+2.1.10 Órgãos que compõem o SBDC  
+2.1.11 CADE  
+2.1.12 Superintendência 
+2.1.13 TADE  
+2.1.14 DEE  
+2.1.15 AGU no CADE  
+2.1.16 MPF no CADE  
+2.1.17 SEAE  
+2.2 CONTROLE DE ESTRUTURAS  
+2.2.1 Tipos de concentração econômica  
+2.2.2 O que é um ato de concentração?  
+2.2.3 Quando um ato de concentração deve ser notificado ao CADE?  
+2.2.4 Análise prévia ou posterior?  
+2.2.5 O que se leva em conta na análise de um ato de concentração?  
+Aula III - CONTINUAÇÃO DE DIREITO DA CONCORRÊNCIA  
+1. COTINUAÇÃO DE DIREITO DA CONCORRÊNCIA  
+1.1 CONTROLE DE ESTRUTURAS  
+1.1.1 Mercado relevante  
+1.1.2 Quais as possíveis decisões do CADE e como essa decisão é tomada?  
+1.1.3 Gun Jumping  
+1.1.4 Ato de concentração e instituições financeiras (mercados regulados)  
+1.1.5 Síntese do procedimento  
+1.2 CONTROLE DE CONDUTAS  
+1.2.1 Tipos de processos  
+1.2.2 Âmbito de aplicação subjetivo  
+1.2.3 Responsabildade solidária empresa/dirigente  
+1.2.4 Grupo econômico  
+
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+1.2.5 Desconsideração da personalidade jurídica  
+1.2.6 Responsabilidade por outros ilícitos  
+1.2.7 Responsabilidade objetiva  
+1.2.8 Caracterização da infração à ordem econômica  
+1.2.9 Regra da razão x regra per se 
+1.2.10 Por objeto x Por efeitos  
+1.2.11 Condutas colusivas  
+1.2.12 Condutas unilaterais  
+1.2.13 Multas  
+1.2.14 Penas complementares  
+1.2.15 Prescrição  
+1.2.16 ARDC e Lei 14.470/2022.  
+1.2. 17 Medida preventiva  
+1.3 ACORDOS ADMINISTRATIVOS DO CADE  
+Acordos administrativos do antitruste.  
+Leniência  
+Termo de Compromisso de Cessação (TCC) 
+Acordo em Controle de Concentração (ACC)  
+Aula IV - CONTINUAÇÃO DE DIREITO DA CONCORRÊNCIA E ORDEM ECONÔMICA INTERNACIONAL  
+1. CONTINUAÇÃO DE DIREITO DA CONCORRÊNCIA  
+1.1 Resolução de questões, revisão e comentários sobre DIREITO DA CONCORRÊNCIA  
+2. ORDEM ECONÔMICA INTERNACIONAL  
+2.1 Leitura legislativa imprescindível   
+2.2 Introdução  
+2.3 GATT. OMC  
+2.4 Práticas desleais de comércio: dumping  
+2.5 Instrumentos de Defesa Comercial  
+2.6 Sistema de Solução de Controvérsias (SSC) da OMC  
+2.7 Instrumentos internos  
+2.8 Disciplina de medidas de salvaguarda  
+2. 9 Mercosul - Introdução  
+2.10 Aspectos Gerais e estrutura institucional do MERCOSUL (Tratado de Assunção, 1991, e Protocolo 
+de Ouro Preto, 1994).  
+2.11 Solução de Controvérsias do MERCOSUL (Protocolo de Olivos, 2002).  
+2.12 Resolução de questões, revisão e comentários de ORDEM ECONÔMICA INTERNACIONAL  
+
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+Aula V - DIREITO ADMINISTRATIVO ECONÔMICO/REGULAÇÃO e SISTEMA FINANCEIRO NACIONAL  
+1. DIREITO ADMINISTRATIVO ECONÔMICO/REGULAÇÃO  
+1.1 Leitura legislativa imprescindível  
+1.2 Aspectos Gerais  
+1.3 Regulação  
+1.4 Agências reguladoras  
+1.5 Lei das Agências Reguladoras Federais (Lei 13.848/2019)  
+1.6 Agências Reguladoras e o Judiciário. Doutrina Chevron.  
+1.7 Agências Reguladoras e o Judiciário. Poder Normativo.  
+1.8 Regulação e Concorrência – Conflito de Competência.  
+1.9 Sandbox regulatório.  
+1.10 Resolução de questões, revisão e comentários sobre DIREITO ADMINISTRATIVO 
+ECONÔMICO/REGULAÇÃO  
+2. SISTEMA FINANCEIRO NACIONAL  
+2.1 Leitura legislativa imprescindível  
+2.2 Aspectos gerais do sistema financeiro nacional  
+2.3 Conselho Monetário Nacional, BACEN e Instituições Financeiras  
+2.4 Lei Complementar nº 179/2021, objetivos e autonomia do BACEN  
+2.5Política Monetária  
+2.6 CVM e demais agentes que atuam no mercado de capitais  
+2.7 Principais aspectos da Lei n. 13.506/2017 (processo sancionador BACEN e CVM). COAF e CRSFN.  
+2.8 Resolução de questões, revisão e comentários sobre SISTEMA FINANCEIRO NACIONAL 
+ 
+(bloco 2) 
+ 
+Índice (30 min) 
+-Leitura legislativa imprescindível de Noções Introdutórias e Ordem Econômica Constitucional  
+  
+-Direito Econômico (ou Ordem Econômica)  
+-Características das normas e Fontes do Direito Econômico 
+-Ordem econômica e regime político 
+-O liberalismo econômico e o Estado intervencionista 
+-Sujeitos econômicos 
+ 
+Leitura legislativa imprescindível de Noções Introdutórias e Ordem Econômica Constitucional 
+ 
+
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+-Constituição Federal, arts. 170 a 192, com especial destaque para os arts. 170, 173 e 177.1 
+-Lei nº 13.874/2019 (Lei de Liberdade Econômica), com especial destaque para os arts. 1º a 5º. 
+ 
+Direito Econômico (ou Ordem Econômica)2 
+ 
+ 
+A expressão “ordem jurídico-econômica” ou, simplesmente, “ordem econômica” significa parcela 
+do ordenamento jurídico que disciplina a atividade econômica, ou, dito de outra maneira, o 
+próprio Direito Econômico.  
+ 
+Para Modesto Carvalhosa, “o conjunto de normas que, com um conteúdo de economicidade, 
+vincula as entidades econômicas privadas e públicas, aos fins constitucionais cometidos à ordem 
+econômica, conciliando, ademais, os conflitos de interesses entre esses fins e os objetivos próprios 
+e naturais das entidades econômicas privadas na condução das suas disponibilidades de dispêndio, 
+investimentos e empreendimentos; objetivos estes assegurados pelo princípio constitucional da 
+livre iniciativa”. Dirigismo racional e conflito de interesses. 
+ 
+Para Eros Grau, “o sistema normativo voltado à ordenação do processo econômico, mediante a 
+regulação, sob o ponto de vista macrojurídico, da atividade econômica, de sorte a definir uma 
+disciplina destinada à efetivação da política econômica estatal”. 
+ 
+Para Fábio Konder Comparato, “conjunto de técnicas jurídicas de que lança mão o Estado 
+contemporâneo na realização de sua política econômica”. 
+ 
+Método ou ramo do Direito? Vide Constituição Federal, Art. 24. Compete à União, aos Estados e 
+ao Distrito Federal legislar concorrentemente sobre: I - direito tributário, financeiro, penitenciário, 
+econômico3 e urbanístico; 
+  
+ 
+1 Anexo 
+2 Conjunto de normas jurídicas que disciplina a atividade econômica para que ela cumpra determinada finalidade e desse 
+disciplinamento pode advir um conflito de interesse. Vamos tratar direito econômico e ordem econômica como 
+sinônimos. Mas cuidado porque a ordem econômica é um conceito um tanto equívoco, o próprio constituinte, no art.170, 
+ao tratar de ordem econômica, refere-se à atividade econômica como  “mundo do ser”, não do “dever ser”. Nosso conceito 
+será um conceito técnico, ordem econômica como conjunto de normas  
+3 Ramo específico do direito, conforme determina o art. 24 da CF.  
+
+ 
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+Ordem econômica como atividade econômica? Vide caput do Art. 170. “A ordem econômica4, 
+fundada na valorização do trabalho humano e na livre iniciativa, tem por fim assegurar a todos 
+existência digna, conforme os ditames da justiça social, observados os seguintes princípios”: {...] 
+Segundo Eros Grau, a expressão “ordem econômica” é equívoca , por ora identificar o dever ser, ora 
+referir-se ao próprio ser. Há ainda quem insira outras normas não-jurídicas na concepção de ordem 
+econômica (Vital Moreira). 
+  
+Direito Público? Sim5, mas há quem registre, como o professor Geraldo Vidigal: “em razão da 
+complexidade da atividade econômica e dos diversos valores que devem ser preservados, não seria 
+possível categorizar o Direito Econômico em público ou privado”. 
+  
+“Constituição Econômica Material” e “Constituição Econômica Formal” – Eros Grau. A Constituição 
+Econômica Material engloba a Constituição Econômica Formal6. 
+ 
+Características das normas e Fontes do Direito Econômico 
+ 
+Na visão de Leonardo Vizeu Figueiredo, são características do Direito Econômico: (a) Recenticidade, 
+por ser um ramo do direito novo, recente, que teve como sua gênese o intervencionismo estatal; 
+(b) singularidade, por ser um ramo jurídico próprio para as peculiaridades da atividade econômica 
+de cada país; (c) mobilidade ou mutabilidade, referência às constantes mudanças da norma de 
+direito econômico, as quais tem que acompanhar o desenvolvimento da atividade econômica; (d) 
+maleabilidade, referência à necessidade de as normas econômicas serem adaptáveis à realidade 
+dinâmica da atividade econômica e, portanto, devem ser produzidas por mecanismos mais céleres, 
+como atos normativos infralegais (fenômeno da deslegalização); (e) influência aos valores políticos, 
+no sentido de que as normas da ordem econômica disciplinam o conteúdo político pretendido para 
+a economia, vez que as decisões estão limitadas, juridicamente, às normas constitucionalmente 
+postas; (f) ecletismo, pelo Direito Econômico mesclar valores tanto do Direito Público, quanto do 
+ 
+4 A expressão foi utilizada no sentido de atividade econômica  
+5 Há uma preponderância do Estado na relação  
+6 Constituição econômica formal são as normas de direito econômico que estão na CF. Constituição econômica material 
+são todas as normas que tratam de direito econômico, seja ela ou não na CF, portanto a constituição econômica material 
+engloba a constituição econômica formal. 
+
+ 
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+Direito Privado; (g) concretismo, no sentido de que o Direito Econômico deve observar os valores 
+sociais, culturais, econômicos e políticos do tempo presente.   
+ 
+Ainda, algumas características das normas de Direito Econômico, decorrentes do dinamismo e da 
+complexidade da atividade econômica, são (i) a existência de tipos e conceitos indeterminados; (ii) 
+utilização de recompensas e prêmios de maneira a complementar as sanções, com a finalidade de 
+estimular a atividade econômica privada; e (iii) flexibilidade, mobilidade e mutabilidade, por Fábio 
+Bensoussan e Marcos Gouveia. 
+ 
+São fontes do Direito Econômico: (a) Lei, que, em sentido formal, é o produto final do processo 
+legislativo, podendo ser dividida nas normas constitucionais e infraconstitucionais; (b) Atos 
+normativos administrativos, que são os atos emanados do Poder Executivo que têm por finalidade 
+regulamentar a aplicação de uma lei, espécie legislativa da qual retiram seu fundamento de 
+validade, sendo, portanto, atos hierarquicamente inferiores; (c) contratos, que são os ajustes de 
+feições bilateral e multilateral, nos quais são pactuados direitos e obrigações a serem observados 
+pelas partes envolvidos e (d) usos e costumes, que são as práticas comportamentais reiteradas da 
+sociedade, cuja observância é consagrada, independentemente de comando legal expresso. Uma 
+possível distinção entre usos e costumes é que enquanto estes se referem à conduta individual, os 
+usos tratam de comportamento coletivo. 
+ 
+Ordem Econômica e Regime Político 
+ 
+A política econômica está intrinsecamente vinculada ou, dito de outra maneira, é estabelecida a 
+partir do poder político exercido. Ainda que parte do ordenamento jurídico estabeleça algumas 
+balizas, haverá forte conteúdo político que irá determinar as medidas econômicas adotadas pelo 
+Estado para a consecução das finalidades constitucionalmente estabelecidas. 
+ 
+Foi a partir do Liberalismo que a Economia como ciência (que estuda o modo de produção do 
+Estado) se desenvolveu, mais especificamente por meio de Adam Smith, autor de a “Riqueza das 
+Nações”, obra dividida em 05 livros, todos publicados na segunda metade do século XVIII. Para 
+Smith, o mercado era regulado por uma “mão invisível”, sendo, portanto, desnecessária a 
+intervenção estatal, já que as forças econômicas encontrariam por si o equilíbrio necessário. 
+
+ 
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+ 
+Os economistas clássicos (Adam Smith, David Ricardo, Stuart Mill) que fundaram a ciência 
+econômica chamavam-na de “Economia Política”7, pretendendo, dessa forma, bem delinear o seu 
+objeto: o estudo do sistema de produção e distribuição de riqueza que estava ocorrendo no sistema 
+capitalista de fins do século XVIII e início do século XIX. A Economia era chamada de Política porque 
+procurava, simultaneamente, analisar o sistema econômico como um processo social situado no 
+tempo e no espaço, e orientá-lo em direção a determinados objetivos políticos. 
+ 
+Foi Karl Marx quem trouxe mais luz ao assunto e, de certa forma, revelou o caráter ideológico da 
+Economia Política, fazendo com que os economistas ortodoxos da segunda metade do século XIX 
+reformulassem a ciência econômica.  
+ 
+A Escola Neoclássica, marcada pelos nomes de Menger, Walras, Sevons, Pareto e Marshall, em 
+síntese, visa desenvolver uma ciência “pura”, “objetiva” e “positiva”, desvinculada de valores e 
+isenta de influências ideológicas. Para tanto, buscam organizar uma ciência da forma mais abstrata 
+e universal possível. Surgem os modelos econômicos matemáticos. Os gráficos e as equações 
+tomam conta da ciência econômica. Esta se transforma em um cargo de conhecimentos abstratos, 
+rigorosamente ordenados. Aqui ocorre uma diferença mais nítida entre análise econômica e política 
+econômica ou, ainda, entre Economia e Política. 
+ 
+Consolida-se, assim, o estudo científico da Economia, conjunto de atividades desenvolvida pelo 
+homem (e pelo Estado) para a produção e distribuição de bens e serviços, a partir do binômio 
+recursos (escassos) x necessidade (crescente). 
+ 
+O Liberalismo Econômico e o Estado Intervencionista 
+ 
+ 
+Síntese de modelos de Estados trazida por Leonardo Vizeu Figueiredo, a partir de uma visão 
+sobretudo Ocidental: Estado Absolutista, Liberal, Intervencionista (i - Socialista e ii - do Bem-Estar 
+Social) e Regulador (ou Neoliberal).8 
+ 
+ 
+7 A origem da economia está atrelada à política, por isso surgiu com o nome de economia política 
+8 O direito econômico surge no modelo do Estado intervencionista depois de uma crise do Estado liberal  
+ 
+
+ 
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+O Estado Liberal se caracterizava pela plena garantia das liberdades individuais, sintetizado na 
+famosa expressão francesa “laissez-faire” (“deixe fazer”), tendo auge no século XIX. O Estado 
+deixava a condução dos negócios jurídicos ao livre-arbítrio das partes interessadas, que exerciam 
+seus direitos individuais de forma irrestrita, focando seus esforços, tão somente, na garantia da 
+segurança pública interna, bem como da manutenção da ordem externa. 
+ 
+O funcionamento do Estado Liberal pressupunha certa igualdade e um ambiente 
+concorrencialmente perfeito, para que, através da competição equilibrada entre os agentes, se 
+alcançassem os interesses coletivos. Como tais pressupostos nunca foram efetivados, houve uma 
+crise do Liberalismo, caracterizada por sucessivas depressões econômicas, desequilíbrios 
+internacionais, acirramento das desigualdades sociais, bem como conflitos bélicos em escala 
+mundial, a 1º (1914 – 1918) e a 2ª (1939 – 1945) Grandes Guerras Mundiais. 
+ 
+É neste contexto que surge o Direito Econômico: após os conflitos sociais do final do século XIX, bem 
+como dos grandes conflitos mundiais, presenciou-se o aparecimento do Estado Intervencionista e o 
+nascimento das primeiras normas de caráter jurídico-econômico, no qual a autonomia de vontade 
+das partes na atividade econômica é mitigada pelo direcionismo estatal, sobrepondo-se os 
+interesses coletivos e transindividuais aos interesses individuais. Fala-se, pois, no século XX, da 
+derrocada do modelo de Estado Liberal e da ascensão de uma nova forma de posicionamento do 
+Poder Público em face da ordem econômica e dos mercados, sendo abandonado o liberalismo puro, 
+adotando-se, destarte, diferentes formas e aspectos intervencionistas, cada qual influenciado pelo 
+ideário político da corrente partidária que se encontra no poder. 
+ 
+O surgimento do Direito Econômico aparece, pois, em um contexto de crise do Liberalismo, entre 
+o final do século XIX e início do século XX, tendo como marcos históricos o Sherman Act de 1890, 
+bem como as Constituições do México de 1917 e  da Alemã de 1919, marcando uma postura mais 
+interventiva do Estado. 
+ 
+Sujeitos econômicos 
+ 
+Sujeito econômico é tanto quem oferta quanto quem demanda, isto é, tanto fornecedor quanto 
+consumidor. 
+ 
+
+ 
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+O desenvolvimento histórico das técnicas de produção de bens e serviços não interfere na 
+identificação da principal característica da atividade econômica, que é a satisfação das necessidades 
+humanas. Assim, o sujeito que dialeticamente produz e consome bens é intitulado de agente 
+econômico ou sujeito econômico. 
+ 
+Sujeito econômico é, pois, quem pratica atividade econômica, produção ou consumo, e, portanto, 
+é regulado pelo Direito Econômico. São sujeitos de Direito Econômico os agentes econômicos que 
+atuam direta ou indiretamente no mercado, como empresas, grupos econômicos, Estados, 
+organismos nacionais e internacionais, público ou privado, mas também o próprio indivíduo, 
+consumidor. 
+ 
+(bloco 3) 
+ 
+Índice (30 min) 
+ -Intervenção do Estado no domínio econômico 
+ -Lei 13.303/2016 (Estatuto Jurídico das Estatais) – principais dispositivos  
+ -Concessão (art. 175 da Constituição, Lei 8.987/1995 – Concessões e Permissões). 
+ 
+Lembre-se que direito econômico é o conjunto de normas que disciplina a atividade econômica para cumprir 
+uma finalidade. O direito econômico surge no modelo do Estado intervencionista depois de uma crise do 
+Estado liberal. 
+ 
+E agora vamos estudar a intervenção do Estado no domínio econômico, ou seja, a própria forma de aplicação 
+do direito econômico. 
+ 
+Primeiro ponto que precisa ficar claro: ao estudar as formas de intervenção do Estado no domínio econômico, 
+estuda-se também as  formas de aplicação do direito econômico. 
+ 
+Segundo ponto: podemos tratar domínio econômico como atividade econômica, em regra o termo domínio 
+econômico é equivocado, porque muitas vezes se refere a atividade econômica em sentido estrito. 
+ 
+Vamos tratar o domínio econômico como atividade econômica em sentido amplo.  
+ 
+Entenda melhor observando o quadro abaixo. 
+
+ 
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+ 
+Intervenção do Estado no domínio econômico 
+ 
+ 
+ 
+Para entender em que consiste a intervenção do Estado no domínio econômico, bem como as 
+respectivas modalidades de intervenção, é importante, antes, entender um pouco a expressão aqui 
+utilizada, “domínio econômico”. Mais especificamente, verificar como a doutrina classifica a 
+atividade econômica em sentido amplo, distinguindo a atividade econômica em sentido estrito do 
+serviço público. As lições aqui utilizadas são, basicamente, do ex-ministro do STF Eros Grau. 
+ 
+Segundo exemplos dados por Grau, o artigo 173 se refere à atividade econômica em sentido 
+estrito, ao passo que o art. 174 se refere à atividade econômica em sentido amplo (Constituição 
+Federal): 
+ 
+Art. 173. Ressalvados os casos previstos nesta 
+Constituição, a exploração direta de atividade 
+econômica pelo Estado só será permitida quando 
+necessária aos imperativos da segurança nacional 
+ou a relevante interesse coletivo, conforme 
+definidos em lei. 
+Art. 174. Como agente normativo e regulador da 
+atividade econômica, o Estado exercerá, na forma 
+da lei, as funções de fiscalização, incentivo e 
+planejamento, sendo este determinante para o 
+setor público e indicativo para o setor privado). 
+ 
+Identificar qual é o tipo de atividade econômica ajudará a melhor entender o regime jurídico 
+aplicável aos agentes econômicos envolvidos, notadamente se a atividade pode ser exercida a partir 
+do princípio da livre iniciativa, ou se demanda algum tipo de autorização (sentido amplo) específica 
+
+ 
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+do Estado, privilégio. O serviço público é realizado no regime de privilégio, portanto, para acesso 
+da iniciativa privada, precisa de alguma permissão / concessão do Estado (excepcionalmente 
+autorização9, art. 21, incisos XI e XII da CF), enquanto que a atividade econômica em sentido 
+estrito deve ser realizada prioritariamente pela iniciativa privada, excepcionalmente pelo Estado, 
+em regime de competição e, excepcionalmente, em monopólio. 
+  
+Vide art. 175 da CF: “Incumbe ao Poder Público, na forma da lei, diretamente ou sob regime de 
+concessão ou permissão, sempre através de licitação, a prestação de serviços públicos. Parágrafo 
+único. A lei (Lei 8.987/1995) disporá sobre: I - o regime das empresas concessionárias e 
+permissionárias de serviços públicos, o caráter especial de seu contrato e de sua prorrogação, bem 
+como as condições de caducidade, fiscalização e rescisão da concessão ou permissão; II - os direitos 
+dos usuários; III - política tarifária; IV - a obrigação de manter serviço adequado. A parceria pública-
+privada (Lei 11.079/2004) nada mais é do que tipo de contrato de concessão, nas modalidades 
+patrocinada (serviço ou obras quando envolver adicionalmente, à tarifa cobrada dos usuários, 
+contraprestação do parceiro) ou administrativa (obras ou serviços em que a Administração seja 
+usuária direta). Não é parceria público-privada a concessão comum, ou seja, aquela que não envolve 
+contraprestação pecuniária do parceiro (vide art. 2º da Lei 11.079/2004). Ainda, antes da parceria 
+público privada, deverá ser constituída sociedade de propósito específico, incumbida de implantar 
+e gerir o objeto da parceria (art. 9º). 
+ 
+Mas, observem, existem serviços públicos destinados, expressamente pelo constituinte, para o 
+exercício da atividade privada, a partir da livre iniciativa, o que nos leva a distinção entre serviços 
+públicos privativos e serviços públicos não privativos. Serviços públicos privativos, estão aqueles 
+cuja prestação é privativa do Estado (União, Estado-membro ou Município), ainda que admitida a 
+possiblidade do setor privado desenvolvê-los, apenas e tão somente, contudo, em regime de 
+concessão ou permissão (art. 175 da Constituição Federal, “Art. 175. Incumbe ao Poder Público, na 
+ 
+9 Recentemente o transporte interestadual de passageiros passou por uma reformulação, para possibilitar que seja autorizada sua 
+prestação. Art. 21. Compete à União:XI - explorar, diretamente ou mediante autorização, concessão ou permissão, os serviços de 
+telecomunicações, nos termos da lei, que disporá sobre a organização dos serviços, a criação de um órgão regulador e outros aspectos 
+institucionais; XII - explorar, diretamente ou mediante autorização, concessão ou permissão:a) os serviços de radiodifusão sonora, e de 
+sons e imagens; b) os serviços e instalações de energia elétrica e o aproveitamento energético dos cursos de água, em articulação com 
+os Estados onde se situam os potenciais hidroenergéticos;c) a navegação aérea, aeroespacial e a infra-estrutura aeroportuária;d) os 
+serviços de transporte ferroviário e aquaviário entre portos brasileiros e fronteiras nacionais, ou que transponham os limites de Estado 
+ou Território;e) os serviços de transporte rodoviário interestadual e internacional de passageiros;f) os portos marítimos, fluviais e 
+lacustres; 
+ 
+
+ 
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+forma da lei, diretamente ou sob regime de concessão ou permissão, sempre através de licitação, a 
+prestação de serviços públicos”.). Seriam serviços públicos não privativos as hipóteses de prestação 
+dos serviços de saúde e educação. É que foi necessário o constituinte, nos arts. 209 e 199, caput, 
+declarar expressamente tais atividades serem livres à iniciativa privada. (Constituição Federal. Art. 
+199. A assistência à saúde é livre à iniciativa privada. / Art. 209. O ensino é livre à iniciativa privada, 
+atendidas as seguintes condições: I - cumprimento das normas gerais da educação nacional; II - 
+autorização e avaliação de qualidade pelo Poder Público). 
+  
+Você precisar dominar esta tabela, para distinguir qual atividade é,  serviço público ou atividade 
+econômica,  para saber se o Estado pode ou não restringir a atividade: 
+ 
+ 
+ 
+Dois julgados determinam se a atividade é econômica ou serviço público, ou seja, se incide a regra 
+do privilégio ou a regra da concorrência, veja: 
+ 
+ADPFs 46 e 70 - Correios 
+Essa distinção entre atividade econômica em sentido estrito (monopólio) e serviço público, 
+privilégio, foi bem identificada pelo STF no julgamento da ADPF 46, julgada em 05/08/2009, que 
+tratava dos Correios. O STF, ao julgar a ADPF 46 em 2009, por apertada maioria (06 a 04), decidiu 
+que a Lei 6.538/78 que trata do “monopólio” dos Correios teria sido recepcionada pela 
+Constituição Federal, de maneira que competiria exclusivamente à Empresa Brasileira de Correios 
+e Telégrafos (ECT) o transporte de cartas pessoais e comerciais, cartões-postais e 
+correspondências agrupadas (malotes). Entretanto, cuidado! Duas observações. Primeira, é 
+comum ver a expressão “monopólio” em notícias sobre o julgado. O que o STF decidiu, a partir do 
+
+ 
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+voto condutor do Ministro Eros Grau, foi que o serviço postal não configura atividade econômica 
+em sentido estrito, mas serviço público, portanto sujeito ao regime de “privilégio” (e não de 
+monopólio). Assim, os Correios deveriam atuar em regime de exclusividade na prestação dos 
+serviços que lhe incumbem em situação de privilégio, o privilégio social. Embora a distinção técnica, 
+na prática, o resultado é semelhante ao de um monopólio: apenas os Correios podem atuar. 
+Segunda, o tema voltou a julgamento pelo STF na ADPF 70 e, no final de 2020, o ministro Marco 
+Aurélio, relator, votou pela inconstitucionalidade do “monopólio” dos Correios (já tinha votado 
+neste sentido, quando do julgamento da ADPF 46). O julgamento foi interrompido por pedido de 
+destaque (retirado da sessão virtual e levado para a presencial) do Ministro Nunes Marques e 
+pode ser continuado a qualquer momento (atual relator André Mendonça).  
+ 
+Caso UBER (ADPF 449 e RE 1054110/SP) 
+O STF debateu se leis municipais poderiam proibir o serviço de transporte de passageiros mediante 
+aplicativo e a resposta foi NÃO. Segundo o STF, por unanimidade, são inconstitucionais leis 
+municipais que proíbem o serviço de transporte de passageiros mediante aplicativo. A proibição 
+ou a restrição da atividade econômica de transporte individual por motorista cadastrado em 
+aplicativo é inconstitucional, por violação aos princípios da livre iniciativa e da livre concorrência 
+(STF, Plenário, ADPF 449/DF, Relator Luiz Fux; e RE 1054110/SP, Relator: Roberto Barroso, 
+julgados em 08 e 09/05/2019). O ministro Luís Roberto Barroso, relator do RE 1054110, salientou 
+que a livre iniciativa é um dos fundamentos do Estado brasileiro, ao lado do valor social do trabalho, 
+e que o modelo previsto na Constituição é o da economia de mercado. Para o ministro, não é 
+possível que uma lei, arbitrariamente, retire uma determinada atividade econômica do mercado, a 
+não ser que haja algum fundamento constitucional. Em síntese, segundo o STF, leis municipais não 
+podem proibir o serviço de transporte de passageiros mediante aplicativo. 
+ 
+Conclusão: 
+ 
+Correios: serviço público, aplica-se a regra do 
+privilégio 
+Transporte individual de passageiros: atividade 
+econômica , regra da livre concorrência   
+ 
+Intervenção do Estado no domínio econômico 
+ 
+
+ 
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+Compreendida a distinção entre serviço público e atividade econômica em sentido estrito, partir das 
+lições de Gerson Augusto da Silva, Eros Grau reconhece três modalidades de intervenção: (i) por 
+absorção ou por participação, (ii) por direção e (iii) por indução.  
+ 
+A primeira, seria modalidade de intervenção direta, “na economia”. A segunda e a terceira, seriam 
+modalidades de intervenção indireta, “sobre a economia”.  
+ 
+Na intervenção (i) por absorção ou participação, o Estado desenvolve ação como sujeito ou agente 
+econômico.  
+ 
+Por absorção, o Estado assume integralmente o controle dos meios de produção e/ou troca em 
+determinado setor, ou seja, atua em regime de monopólio. Vide art. 177 da Constituição (Art. 177. 
+Constituem monopólio da União: I - a pesquisa e a lavra das jazidas de petróleo e gás natural e 
+outros hidrocarbonetos fluidos; II - a refinação do petróleo nacional ou estrangeiro; III - a 
+importação e exportação dos produtos e derivados básicos resultantes das atividades previstas nos 
+incisos anteriores; IV - o transporte marítimo do petróleo bruto de origem nacional ou de derivados 
+básicos de petróleo produzidos no País, bem assim o transporte, por meio de conduto, de petróleo 
+bruto, seus derivados e gás natural de qualquer origem; V - a pesquisa, a lavra, o enriquecimento, o 
+reprocessamento, a industrialização e o comércio de minérios e minerais nucleares e seus 
+derivados, com exceção dos radioisótopos cuja produção, comercialização e utilização poderão ser 
+autorizadas sob regime de permissão, conforme as alíneas b e c do inciso XXIII do caput do art. 21 
+desta Constituição Federal. §1º. A  União poderá contratar com empresas estatais ou privadas a 
+realização das atividades previstas nos incisos I a IV deste artigo observadas as condições 
+estabelecidas em lei.) 
+ 
+Por participação, o Estado assume o controle de parcela dos meios de produção e/ou troca em 
+determinado setor, mas atua, por meio das empresas estatais10 (empresas públicas e sociedades de 
+economia mista), em regime de competição com empresas privadas que também exercem suas 
+atividades no mesmo mercado. É o caso do art. 173 da Constituição (Ressalvados os casos previstos 
+nesta Constituição, a exploração direta de atividade econômica pelo Estado só será permitida 
+ 
+10 Empresas estatais é gênero com duas espécies: EP (competência federal, pode ser qualquer forma societária, com 
+capital integralmente público) e SEM (competência estadual, é uma SA com capital misto).  
+
+ 
+ 
+ 
+20 
+www.g7juridico.com.br 
+ 
+quando necessária aos imperativos da segurança nacional ou a relevante interesse coletivo, 
+conforme definidos em lei. § 1º A lei estabelecerá (vide Lei 13.303/2006 – Lei das Estatais) o 
+estatuto jurídico da empresa pública, da sociedade de economia mista e de suas subsidiárias que 
+explorem atividade econômica de produção ou comercialização de bens ou de prestação de 
+serviços, dispondo sobre: I - sua função social e formas de fiscalização pelo Estado e pela sociedade; 
+II - a sujeição ao regime jurídico próprio das empresas privadas, inclusive quanto aos direitos e 
+obrigações civis, comerciais, trabalhistas e tributários; III - licitação e contratação de obras, serviços, 
+compras e alienações, observados os princípios da administração pública; IV - a constituição e o 
+funcionamento dos conselhos de administração e fiscal, com a participação de acionistas 
+minoritários; V - os mandatos, a avaliação de desempenho e a responsabilidade dos 
+administradores. § 2º As empresas públicas e as sociedades de economia mista não poderão gozar 
+de privilégios fiscais não extensivos às do setor privado. § 3º A lei regulamentará as relações da 
+empresa pública com o Estado e a sociedade. 4º A lei reprimirá o abuso do poder econômico que 
+vise à dominação dos mercados, à eliminação da concorrência e ao aumento arbitrário dos lucros. 
+§ 5º A lei, sem prejuízo da responsabilidade individual dos dirigentes da pessoa jurídica, 
+estabelecerá a responsabilidade desta, sujeitando-a às punições compatíveis com sua natureza, nos 
+atos praticados contra a ordem econômica e financeira e contra a economia popular).  
+ 
+(bloco 4) 
+ 
+Fala-se aqui (Absorção e Participação) que, nessas situações, o Estado intervém NO domínio 
+econômico. 
+ 
+O Plenário do Supremo Tribunal Federal (STF) decidiu, por maioria, que a Empresa Brasileira de 
+Correios e Telégrafos (ECT) não recolhe o Imposto Predial e Territorial Urbano (IPTU) incidente 
+sobre seus imóveis, uma vez que eles estão abrangidos pelo princípio da imunidade tributária 
+recíproca. A decisão foi tomada no julgamento do Recurso Extraordinário (RE) 773992, com 
+repercussão geral reconhecida  
+ 
+Segundo a alegação do município no RE, o serviço público prestado pela ECT não justifica a 
+imunidade, que deve ser aplicada somente às autarquias e fundações públicas. Sustentou que 
+a Constituição Federal veda a imunidade relativamente às empresas, e que a ECT exerce suas 
+
+ 
+ 
+ 
+21 
+www.g7juridico.com.br 
+ 
+atividades em regime concorrencial. Já a ECT alega que não explora atividade econômica, mas 
+desempenha serviço público de caráter obrigatório e exclusivo do Estado. 
+ 
+O ministro Dias Toffoli, relator, votou pelo desprovimento do recurso, reafirmando entendimento 
+do STF segundo o qual a imunidade deve ser estendida às empresas públicas e sociedades de 
+economia mista prestadoras de serviços públicos. Ambas, segundo o relator, “fazem parte da 
+administração pública indireta e, por diversas vezes, figuram como instrumentalidades 
+administrativas das pessoas políticas, ocupando-se dos serviços públicos incumbidos aos entes 
+federativos”. Assim, conforme o voto, cabe a eles o tratamento tributário próprio das autarquias e 
+das fundações públicas. 
+ 
+Já nas intervenções (ii) por direção e (iii) por indução, o Estado desenvolverá ações como regulador 
+das atividades.  
+ 
+Por direção, o Estado exerce pressão na economia a partir de normas de comportamento 
+compulsório para os sujeitos da atividade econômica, como no exemplo da atuação do CADE – 
+Conselho Administrativo de Defesa Econômica, autarquia federal responsável pela defesa da 
+concorrência, Lei 12.529/2011.  
+ 
+Enquanto, por indução, o Estado manipula os instrumentos de intervenção em consonância e na 
+conformidade das leis, incentivando a conduta dos agentes, como, por exemplo, no caso da CIDE 
+– Contribuição sobre intervenção do domínio econômico, tributo previsto no caput do art. 149 da 
+Constituição (Constituição. Art. 149. Compete exclusivamente à União instituir contribuições 
+sociais, de intervenção no domínio econômico e de interesse das categorias profissionais ou 
+econômicas, como instrumento de sua atuação nas respectivas áreas, observado o disposto nos 
+arts. 146, III, e 150, I e III, e sem prejuízo do previsto no art. 195, § 6º, relativamente às contribuições 
+a que alude o dispositivo). 
+ 
+Vide também o art. 174 da CF: Como agente normativo e regulador da atividade econômica, o 
+Estado exercerá, na forma da lei, as funções de fiscalização, incentivo e planejamento, sendo este 
+determinante para o setor público e indicativo para o setor privado. § 1º A lei estabelecerá as 
+diretrizes e bases do planejamento do desenvolvimento nacional equilibrado, o qual incorporará e 
+
+ 
+ 
+ 
+22 
+www.g7juridico.com.br 
+ 
+compatibilizará os planos nacionais e regionais de desenvolvimento. § 2º A lei apoiará e estimulará 
+o cooperativismo e outras formas de associativismo. § 3º O Estado favorecerá a organização da 
+atividade garimpeira em cooperativas, levando em conta a proteção do meio ambiente e a 
+promoção econômico-social dos garimpeiros. § 4º As cooperativas a que se refere o parágrafo 
+anterior terão prioridade na autorização ou concessão para pesquisa e lavra dos recursos e jazidas 
+de minerais garimpáveis, nas áreas onde estejam atuando, e naquelas fixadas de acordo com o art. 
+21, XXV, na forma da lei.  
+ 
+Fala-se aqui (direção e indução) que, nesses casos, o Estado intervém SOBRE o domínio econômico. 
+ 
+Lei 13.303/2016 (Estatuto Jurídico das Estatais) – principais dispositivos 
+ 
+Art. 2º A exploração de atividade econômica pelo Estado será exercida por meio de empresa pública, 
+de sociedade de economia mista e de suas subsidiárias [...] 
+Art. 3º Empresa pública é a entidade dotada de personalidade jurídica de direito privado, com 
+criação autorizada por lei e com patrimônio próprio, cujo capital social é integralmente detido pela 
+União, pelos Estados, pelo Distrito Federal ou pelos Municípios. Parágrafo único. Desde que a 
+maioria do capital votante permaneça em propriedade da União, do Estado, do Distrito Federal ou 
+do Município, será admitida, no capital da empresa pública, a participação de outras pessoas 
+jurídicas de direito público interno, bem como de entidades da administração indireta da União, 
+dos Estados, do Distrito Federal e dos Municípios. 
+Art. 4º Sociedade de economia mista é a entidade dotada de personalidade jurídica de direito 
+privado, com criação autorizada por lei, sob a forma de sociedade anônima, cujas ações com direito 
+a voto pertençam em sua maioria à União, aos Estados, ao Distrito Federal, aos Municípios ou a 
+entidade da administração indireta. [...] 
+Concessão (art. 175 da Constituição, Lei 8.987/1995 – Concessões e Permissões). 
+ 
+Art. 1o As concessões de serviços públicos e de obras públicas e as permissões de serviços públicos 
+reger-se-ão pelos termos do art. 175 da Constituição Federal, por esta Lei, pelas normas legais 
+pertinentes e pelas cláusulas dos indispensáveis contratos. [...] 
+Art. 2o Para os fins do disposto nesta Lei, considera-se: 
+
+ 
+ 
+ 
+23 
+www.g7juridico.com.br 
+ 
+I - poder concedente: a União, o Estado, o Distrito Federal ou o Município, em cuja competência se 
+encontre o serviço público, precedido ou não da execução de obra pública, objeto de concessão ou 
+permissão; 
+II - concessão de serviço público: a delegação de sua prestação, feita pelo poder concedente, 
+mediante licitação, na modalidade concorrência ou diálogo competitivo, a pessoa jurídica ou 
+consórcio de empresas que demonstre capacidade para seu desempenho, por sua conta e risco e 
+por prazo determinado;     (Redação dada pela Lei nº 14.133, de 2021) 
+III - concessão de serviço público precedida da execução de obra pública: a construção, total ou 
+parcial, conservação, reforma, ampliação ou melhoramento de quaisquer obras de interesse 
+público, delegados pelo poder concedente, mediante licitação, na modalidade concorrência ou 
+diálogo competitivo, a pessoa jurídica ou consórcio de empresas que demonstre capacidade para a 
+sua realização, por sua conta e risco, de forma que o investimento da concessionária seja 
+remunerado e amortizado mediante a exploração do serviço ou da obra por prazo 
+determinado;       (Redação dada pela Lei nº 14.133, de 2021) 
+IV - permissão de serviço público: a delegação, a título precário, mediante licitação, da prestação 
+de serviços públicos, feita pelo poder concedente à pessoa física ou jurídica que demonstre 
+capacidade para seu desempenho, por sua conta e risco. 
+Arts. 23 a 39 tratam do contrato de concessão. / Art. 40. trata da permissão. 
+ 
+Índice  
+-Constituição Econômica brasileira 
+-Princípios gerais da Ordem Econômica 
+-Súmulas vinculantes de Direito Econômico 
+ 
+Constituição Econômica Brasileira 
+ 
+A Constituição de 1988 trata, no Título VII, “Da Ordem Econômica e Financeira”, que vai do art. 170 
+ao art. 192. É um trecho de leitura indispensável para a realização de qualquer prova de Direito 
+Econômico, com destaque para o art. 170, especificamente, que será objeto da aula seguinte, o qual 
+abordará os princípios da Ordem Econômica na Constituição. 
+ 
+
+ 
+ 
+ 
+24 
+www.g7juridico.com.br 
+ 
+Mas as normas de Direito Econômico não se restringem àquelas constantes dentro deste Título 
+VII. Diversas outras normas do texto constitucional têm conteúdo econômico, como, por exemplo, 
+o art. 3º, incisos I, II e III11, que trata de objetivos fundamentais da República, os quais apenas 
+poderão ser alcançados por meio de políticas econômicas, ou alguns incisos do art. 7º, que 
+transcendem o interesse individual dos trabalhadores e afetam diretamente a economia, como o 
+inciso IV, o qual disciplina o salário mínimo12. 
+ 
+Nos termos do art. 24, inciso I, da Constituição Federal, compete à União, aos Estados e ao Distrito 
+Federal legislar concorrentemente sobre direito econômico. Isso significa que, em matérias de 
+Direito Econômico, quando a União legislar, observando sua competência concorrente, limitar-se-á 
+estabelecer normas gerais, as quais poderão ser suplementadas pela legislação dos Estados. 
+ 
+Princípios gerais da Ordem Econômica 
+ 
+Constituição Federal 
+Art. 170. A ordem econômica, fundada na valorização do trabalho humano e na livre iniciativa, tem 
+por fim assegurar a todos existência digna, conforme os ditames da justiça social, observados os 
+seguintes princípios: 
+I - soberania nacional; 
+II - propriedade privada; 
+III - função social da propriedade; 
+IV - livre concorrência; 
+V - defesa do consumidor; 
+VI - defesa do meio ambiente, inclusive mediante tratamento diferenciado conforme o impacto 
+ambiental dos produtos e serviços e de seus processos de elaboração e prestação (alterada EC 
+42/2003). 
+ 
+11 Art. 3º Constituem objetivos fundamentais da República Federativa do Brasil: I - construir uma sociedade livre, justa e solidária; II - 
+garantir o desenvolvimento nacional; III - erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais; IV - 
+promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação.  
+12 Art. 7º São direitos dos trabalhadores urbanos e rurais, além de outros que visem à melhoria de sua condição social:I - relação de 
+emprego protegida contra despedida arbitrária ou sem justa causa, nos termos de lei complementar, que preverá indenização 
+compensatória, dentre outros direitos; II - seguro-desemprego, em caso de desemprego involuntário;III - fundo de garantia do tempo de 
+serviço; IV - salário mínimo, fixado em lei, nacionalmente unificado, capaz de atender a suas necessidades vitais básicas e às de sua família 
+com moradia, alimentação, educação, saúde, lazer, vestuário, higiene, transporte e previdência social, com reajustes periódicos que lhe 
+preservem o poder aquisitivo, sendo vedada sua vinculação para qualquer fim; 
+ 
+
+ 
+ 
+ 
+25 
+www.g7juridico.com.br 
+ 
+VII - redução das desigualdades regionais e sociais; 
+VIII - busca do pleno emprego; 
+IX - tratamento favorecido para as empresas de pequeno porte constituídas sob as leis brasileiras e 
+que tenham sua sede e administração no País (alterada EC 06/1995). 
+Parágrafo único. É assegurado a todos o livre exercício de qualquer atividade econômica, 
+independentemente de autorização de órgãos públicos, salvo nos casos previstos em lei. 
+ 
+A livre iniciativa e o valor social do trabalho são princípios fundamentais não apenas da Ordem 
+Econômica (caput do art. 170), mas da própria República Federativa do Brasil (art. 1º, inciso IV), e 
+é a partir deles que os demais princípios da ordem econômica, listados nos incisos I a IX, devem ser 
+trabalhados. 
+ 
+Há, de fato, princípios de feição mais liberalizante (por exemplo, propriedade privada e livre 
+concorrência) e de feição mais intervencionista (como função social da propriedade e defesa do 
+meio ambiente), mas isso não impede a conclusão de que o constituinte consagrou um sistema de 
+liberdade de iniciativa e de propriedade privada, portanto capitalista, moldado pela intervenção do 
+Estado. 
+ 
+A complexidade do art. 170 está conforme a complexidade da própria realidade da atividade 
+econômica, motivo pelo qual será no caso concreto que os princípios descritos deverão ser 
+compreendidos e aplicados, não de forma isolada, mas em coordenação uns com os outros, bem 
+como com os demais princípios do ordenamento jurídico. 
+ 
+A livre iniciativa, em uma perspectiva mais econômica, como  a liberdade de (i) empreender, (ii) 
+contratar e (iii) trabalhar. 
+Cinco consequências/observações pela adoção da Livre Iniciativa como fundamento da Ordem 
+Econômica: 
+ 
+(i) Faculdade de empreender, não se sujeitando às restrições estatais, salvo com fundamento na lei e na 
+Constituição. Portanto, a livre iniciativa não significa uma situação de ausência de regulação estatal, na qual, 
+aos entes privados, é facultado fazer tudo livremente. 
+
+ 
+ 
+ 
+26 
+www.g7juridico.com.br 
+ 
+(ii) Livre Iniciativa não é mero sinônimo de Livre Concorrência13. 
+(iii) Em uma Ordem Econômica pautada pela Livre Iniciativa e pela Livre Concorrência, o Estado apenas poderá 
+explorar diretamente as atividades econômicas dentro de situações limitadas. 
+(iv) o Estado, quando atua como agente econômico, o deve fazer em situação de igualdade para com os 
+demais agentes estritamente privados,. 
+(v) ainda em razão da Livre Iniciativa e da Livre Concorrência, um eventual tratamento do Estado de 
+favorecimento a determinadas empresas apenas deve ser admitido em casos excepcionais, devidamente 
+adequados aos ditames constitucionais. 
+ 
+A soberania prevista como princípio da Ordem Econômica para que a atividade econômica seja 
+organizada com finalidade de levar o Estado brasileiro a uma situação soberana face aos demais 
+Estados. A soberania das nações passa pela autonomia dos indivíduos, por certo, e o 
+desenvolvimento econômico dos agentes do mercado está diretamente atrelado ao do Estado, mas 
+é importante atentar para a necessidade de equilibrar os diversos princípios elencados. Por 
+exemplo, uma política de “campeões nacionais”, com a finalidade de promover a soberania 
+brasileira, deve observar também a necessária livre concorrência nos mercados internos, sob pena 
+de violação da Constituição. 
+ 
+Quanto à propriedade privada, por um lado, este princípio limita a atuação do Estado no exercício 
+da atividade econômica, que deve ser exercido nos termos da Constituição em situações 
+específicas, e, por outro, restringe a forma com que o Estado interfere na propriedade alheia, 
+conferindo ao cidadão o direito de não ver seu direito de propriedade aniquilado. O direito à 
+propriedade funciona como um limitador da intervenção do Estado na e sobre a atividade 
+econômica. 
+ 
+A função social funciona como um limitador do exercício do próprio direito de propriedade. O 
+direito de propriedade não é absoluto e deve ser exercido em conformidade com a vivência em 
+sociedade. O direito de construir é um exemplo interessante para entender a função social e 
+eventuais limitações à atividade econômica. Por conta da função social da propriedade, o direito 
+de edificar não é absoluto, assim, as edificações devem obedecer às limitações administrativas, 
+contidas, por exemplo, nos planos diretores dos municípios. Ainda, a União pode cobrar ITR 
+ 
+13 A livre concorrência decorre da lei de livre iniciativa  
+
+ 
+ 
+ 
+27 
+www.g7juridico.com.br 
+ 
+progressivo, a fim de desestimular a manutenção de propriedades improdutivas (Art. 153, §4º, 
+Inciso I), enquanto para a propriedade urbana, os municípios podem exigir de proprietário de solo 
+urbano não edificado ou não utilizado, mediante lei específica para área incluída no plano diretor, 
+de forma sucessiva: (i) parcelamento ou edificações compulsórios, (ii) IPTU progressivo no tempo 
+ou até  (iii) desapropriação mediante títulos da dívida pública (art. 182, §4º, incisos I, II e III). Da 
+função social da propriedade decorre a função social da empresa. 
+ 
+O princípio da livre concorrência será aprofundado quando for tratada da defesa da concorrência 
+no Brasil e das atividades exercidas pelo SBDC, composto pelo CADE e pela SEAE (Constituição 
+Federal, art. 173, §4º: “A lei reprimirá o abuso do poder econômico que vise à dominação dos 
+mercados, à eliminação da concorrência e ao aumento arbitrário dos lucros”). Entretanto, é 
+importante aqui já tecer algumas considerações gerais sobre o princípio, com aprofundamento no 
+ponto relativo ao combate à concorrência desleal. Como será estudado no tópico seguinte, Eros 
+Grau chama atenção para o fato de que a livre concorrência decorre da livre iniciativa e assim estaria 
+dividida em duas liberdades privadas: (i) faculdade de conquistar clientela, sendo vedada a 
+concorrência desleal, e (ii) a proibição de adoção de formas de atuação que deteriorem a 
+concorrência. O art. 2º da LPI (Lei 9.279/1996) prevê que a proteção dos direitos relativos à 
+propriedade industrial efetua-se também mediante a repressão à concorrência desleal. 
+ 
+A defesa do consumidor como princípio da ordem econômica não apenas é o fundamento 
+constitucional do CDC, como também impõe uma importante diretriz para os agentes econômicos: 
+o lucro não pode ser obtido por meio de violação aos direitos dos consumidores. É também um 
+relevante parâmetro para definição acerca da constitucionalidade ou inconstitucionalidade de 
+normas infraconstitucionais que violem interesses dos consumidores. Dois exemplos de 
+entendimento do STF, sendo um deles capcioso. Primeiro, há muito o STF decidiu que o CDC, 
+mesmo não sendo lei complementar, aplica-se às instituições financeiras, com espeque no 
+princípio de defesa do consumidor (ADI 2.591/DF, Relator Eros Grau, DJ de 07/06/2006). Segundo, 
+o capcioso: nos termos do art. 178 (““a lei disporá sobre a ordenação dos transportes aéreo, 
+aquático e terrestre, devendo, quanto à ordenação do transporte internacional, observar os acordos 
+firmados pela União, atendido o princípio da reciprocidade”) da Constituição da República, as 
+normas e os tratados internacionais limitadores da responsabilidade das transportadoras aéreas 
+de passageiros, especialmente as Convenções de Varsóvia e Montreal, têm prevalência em relação 
+
+ 
+ 
+ 
+28 
+www.g7juridico.com.br 
+ 
+ao Código de Defesa do Consumidor (STF. Plenário. RE 636331/RJ, Rel. Min. Gilmar Mendes e ARE 
+766618/SP, Rel. Min. Roberto Barroso, julgados em 25/05/2017, Repercussão Geral – Tema 210). 
+ 
+O texto originário da Carta de 1988 simplesmente prévia “defesa do meio ambiente” e, agora, após 
+a Emenda Constitucional nº 42 de 2003, que tratou da Reforma Tributária, prevê “defesa do meio 
+ambiente, inclusive mediante tratamento diferenciado conforme o impacto ambiental dos 
+produtos e serviços e de seus processos de elaboração e prestação”. Trata-se de norma 
+programática e, ao que parece, quis o legislador demonstrar que tratamentos diferenciados podem 
+ser aplicados, de acordo com o nível de agressão ambiental que a atividade econômica cause. Por 
+exemplo, admite-se licença ambiental simplificada para empreendimentos ou atividades de 
+pequeno porte e baixo potencial poluidor. É importante relembrar que esse princípio foi bastante 
+debatido pelo STF quando do julgamento da ADPF 101, quando o Tribunal decidiu pela 
+constitucionalidade dos atos normativos que proíbem a importação de pneus usados. 
+ 
+A redução das desigualdades regionais e sociais consta como princípio da Ordem Econômica e 
+como objetivo fundamental da República Federativa do Brasil (art. 3º, inciso III). Portanto, deve ser 
+por meio da atividade econômica que este objetivo será alcançado. Um exemplo de aplicação deste 
+princípio é o estabelecimento, pelos Estados, de salários-mínimos regionais, que nunca deverão ser 
+inferiores ao valor federal. O STF já teve oportunidade de declarar norma desse tipo como 
+constitucional. 
+ 
+A busca do pleno emprego visa consagrar a valorização do trabalho humano como alicerce da 
+Ordem Econômica. Há alguns exemplos práticos de sua aplicação, como, por exemplo, nos debates 
+relacionados aos princípios da função social da empresa e da preservação da empresa na sistemática 
+da Lei de Recuperação de Empresas e de Falências (vide, por exemplo, ADI 3.934-2/DF). 
+ 
+Ainda, consta no inciso IX o “tratamento favorecido para as empresas de pequeno porte constituídas 
+sob as leis brasileiras e que tenham sua sede e administração no País”. Na redação originária 
+constava “tratamento favorecido para empresas brasileiras de capital nacional de pequeno porte” 
+e foi alterado pela Emenda Constitucional nº 06 de 1995. Essa alteração está relacionada com a 
+revogação do art. 171 da própria Constituição, que distinguia (i) empresa brasileira constituída sob 
+as leis brasileiras da (ii) empresa brasileira de capital nacional. O inciso IX do art. 170 deve ser lido 
+
+ 
+ 
+ 
+29 
+www.g7juridico.com.br 
+ 
+em conjunto com o art. 179, o qual estabelece que os entes federativos “dispensarão às 
+microempresas e às empresas de pequeno porte, assim definidas em lei, tratamento jurídico 
+diferenciado, visando a incentivá-las pela simplificação de suas obrigações administrativas, 
+tributárias, previdenciárias e creditícias, ou pela eliminação ou redução destas por meio de lei”. 
+Como resultado dessa política constitucional de favorecimento a pequenos agentes econômicos, foi 
+criado o Simples Nacional por meio da Lei Complementar nº 123/2006, conhecida como “Estatuto 
+da Microempresa e da Empresa de Pequeno Porte”. 
+ 
+Por fim, o parágrafo único do art. 170 enuncia o cerne do princípio da livre iniciativa, ao afirmar que 
+“É assegurado a todos o livre exercício de qualquer atividade econômica, independentemente de 
+autorização de órgãos públicos, salvo nos casos previstos em lei”. Esse é também o fundamento 
+constitucional da “Lei de Liberdade Econômica” (Lei 13.874/2019). 
+ 
+(bloco 5) 
+ 
+Súmulas vinculantes de Direito Econômico 
+ 
+Os julgados mais relevantes do STF (as 05 súmulas vinculantes do STF mais importantes relacionadas 
+ao Direito Econômico). Para cada uma, um breve comentário: 
+ 
+ 
+ 
+
+ 
+ 
+ 
+30 
+www.g7juridico.com.br 
+ 
+ 
+ 
+Atenção: 
+ 
+- quanto à súmula 38, importante frisar que, em regra, a restrição de horário não ofende a livre concorrência, 
+mas não pode o Município restringir um restaurante de funcionar somente das seis a sete da noite,  porque 
+vai impedir a livre iniciativa e livre concorrência. 
+ 
+- quanto à súmula 49, a proibição é para evitar que o Município crie micromonopólios, que viola a livre 
+concorrência    
+ 
+Índice (30 min) 
+ 
+-Lei nº 13.874/2019 (Lei de Liberdade Econômica) 
+-Política Urbana 
+-Política Agrícola, fundiária e reforma agrária. 
+ 
+Lei nº 13.874/2019 (Lei de Liberdade Econômica) 
+ 
+A Lei nº 13.874/2019, chamada de “Lei de Liberdade Econômica”, teve como objetivo desburocratizar o 
+ambiente de negócios no Brasil, de maneira a favorecer o desenvolvimento da atividade econômica. Para 
+tanto, diversos diplomas legislativos do Direito Civil, Empresarial, Trabalhista, Tributário e Administrativo 
+foram alterados (vide do art. 7º ao art. 15 e 19). As mudanças específicas devem ser estudadas dentro de cada 
+ramo jurídico respectivo. Aqui, para o estudo do Direito Econômico, é importante compreender o fundamento 
+
+ 
+ 
+ 
+31 
+www.g7juridico.com.br 
+ 
+constitucional e os aspectos gerais do referido diploma legislativo. Deve-se observar que os arts. 1º a 4º 
+constituem normas gerais de Direito Econômico, enquanto o art. 5º trata da chamada Análise de Impacto 
+Regulatório (AIR). 
+ 
+ Sob o ponto de vista constitucional, a chamada “liberdade econômica” encontra amparo no princípio da livre 
+iniciativa (art. 1º, inciso IV, da Constituição) e, mais especificamente, no parágrafo único do art. 170 da 
+Constituição, que o enuncia da seguinte forma: “É assegurado a todos o livre exercício de qualquer atividade 
+econômica, independentemente de autorização de órgãos públicos, salvo nos casos previstos em lei”. 
+ 
+O §1º do art. 1º é expresso no sentido de que o disposto na lei deve ser observado na aplicação e 
+interpretação do Direito Econômico e o §2º, de maneira semelhante, afirma que “interpretam-se 
+em favor da liberdade econômica, da boa-fé e do respeito aos contratos, aos investimentos e à 
+propriedade todas as normas de ordenação pública sobre atividades econômicas privadas ”. Esse 
+dispositivo é um contraponto ao art. 5º da LINDB, que fala justamente que “na aplicação da lei, o 
+juiz atenderá aos fins sociais a que ela se dirige e às exigências do bem comum”. E também afeto 
+diretamente ao Direito Econômico, o §4º estabelece que “O disposto nos arts. 1º, 2º, 3º e 4º desta 
+Lei constitui norma geral de Direito Econômico, conforme o disposto no inciso I do caput e nos §§ 1º, 
+2º, 3º e 4º do art. 24 da Constituição Federal, e será observado para todos os atos públicos de 
+liberação da atividade econômica executados pelos Estados, pelo Distrito Federal e pelos Municípios, 
+nos termos do § 2º deste artigo”. 
+  
+O art. 2º elenca os princípios que norteiam a aplicação da Lei de Liberdade, na ordem: (i) a liberdade 
+como uma garantia no exercício de atividades econômicas; (ii) a boa-fé do particular perante o 
+poder público; (iii) a intervenção subsidiária e excepcional do Estado sobre o exercício de atividades 
+econômicas; e (iv) o reconhecimento da vulnerabilidade do particular perante o Estado. Em relação 
+à vulnerabilidade, o legislador ainda previu que esta poderá ser afastada, como será disposto em 
+regulamento, observando-se critérios de má-fé, hipersuficiência e reincidência. 
+ 
+O art. 3º é o mais extenso, ele trata dos chamados “direitos de liberdade econômica”. Estão listados 
+em 11(onze) incisos (um deles foi vetado). A lista dos direitos consta no quadro abaixo por inciso, 
+com breves comentários acerca de cada um deles: 
+ 
+
+ 
+ 
+ 
+32 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+33 
+www.g7juridico.com.br 
+ 
+ 
+ 
+O art. 4º trata de um possível desvio de conduta do Poder Regulador, chamado de “Abuso do Poder 
+Regulatório”. Para compreendê-lo, vale à pena falar rapidamente sobre a teoria da captura. A ideia 
+básica por trás da teoria da regulação econômica é a de que os reguladores estão bem intencionados 
+e buscam, no exercício da regulação, a maximização do bem-estar social. No entanto, na prática, 
+seres humanos que são, podem agir na maximização de interesses pessoais. Assim, é identificada 
+na literatura uma tendência de que os agentes econômicos regulados “capturem” os reguladores, 
+fazendo-os impor barreiras regulatórias que fecham o mercado e dificultam – ou até mesmo 
+impedem – a entrada de novos competidores. Esse dispositivo da Lei de Liberdade Econômica visa 
+coibir o abuso de poder regulatório, que pode ser decorrente da captura da agência pelos players 
+do mercado. 
+ 
+Daí o caput do art. 4º falar que é dever da Administração e das demais entidades a ela vinculadas 
+evitar o abuso do poder regulatório, que pode se apresentar em uma das formas listadas no 
+dispositivo. Atentar que elas estão relacionadas a restrições à livre iniciativa e à livre concorrência. 
+É até possível que, por motivos regulatórios, essas medidas, em algum cenário, sejam adotadas. Daí 
+a importância do vocábulo do caput, INDEVIDAMENTE, que complementa todos os casos. São eles: 
+
+ 
+ 
+ 
+34 
+www.g7juridico.com.br 
+ 
+ 
+I - criar reserva de mercado ao favorecer, na regulação, grupo econômico, ou profissional, em prejuízo dos 
+demais concorrentes; II - redigir enunciados que impeçam a entrada de novos competidores nacionais ou 
+estrangeiros no mercado; III - exigir especificação técnica que não seja necessária para atingir o fim desejado; 
+IV - redigir enunciados que impeçam ou retardem a inovação e a adoção de novas tecnologias, processos ou 
+modelos de negócios, ressalvadas as situações consideradas em regulamento como de alto risco; V - aumentar 
+os custos de transação sem demonstração de benefícios; VI - criar demanda artificial ou compulsória de 
+produto, serviço ou atividade profissional, inclusive de uso de cartórios, registros ou cadastros; VII - introduzir 
+limites à livre formação de sociedades empresariais ou de atividades econômicas; VIII - restringir o uso e o 
+exercício da publicidade e propaganda sobre um setor econômico, ressalvadas as hipóteses expressamente 
+vedadas em lei federal; e IX - exigir, sob o pretexto de inscrição tributária, requerimentos de outra natureza 
+de maneira a mitigar os efeitos do inciso I do caput do art. 3º desta Lei. 
+ 
+Por fim, o art. 5º trata da Análise de Impacto Regulatório – AIR. O legislador determinou que “As 
+propostas de edição e de alteração de atos normativos de interesse geral de agentes econômicos ou 
+de usuários dos serviços prestados, editadas por órgão ou entidade da administração pública 
+federal, incluídas as autarquias e as fundações públicas (grifo nosso), serão precedidas da 
+realização de análise de impacto regulatório, que conterá informações e dados sobre os possíveis 
+efeitos do ato normativo para verificar a razoabilidade do seu impacto econômico”.  
+ 
+As AIRs da Lei de Liberdade Econômica e da Lei das Agências Reguladoras foram regulamentados 
+pelo Decreto 10.411/2020, o qual assim define a AIR: “procedimento, a partir da definição de 
+problema regulatório, de avaliação prévia à edição dos atos normativos de que trata este 
+Decreto, que conterá informações e dados sobre os seus prováveis efeitos, para verificar a 
+razoabilidade do impacto e subsidiar a tomada de decisão”. 
+ 
+Releia os arts. 4º e 5º, são importantes. 
+ 
+Política Urbana 
+ 
+Art. 182. A política de desenvolvimento urbano, executada pelo Poder Público municipal, 
+conforme diretrizes gerais fixadas em lei, tem por objetivo ordenar o pleno desenvolvimento das 
+funções sociais da cidade e garantir o bem estar de seus habitantes.         (Regulamento)         (Vide 
+
+ 
+ 
+ 
+35 
+www.g7juridico.com.br 
+ 
+Lei nº 13.311, de 11 de julho de 2016) § 1º O plano diretor, aprovado pela Câmara Municipal, 
+obrigatório para cidades com mais de vinte mil habitantes, é o instrumento básico da política de 
+desenvolvimento e de expansão urbana. § 2º A propriedade urbana cumpre sua função social 
+quando atende às exigências fundamentais de ordenação da cidade expressas no plano diretor. § 
+3º As desapropriações de imóveis urbanos serão feitas com prévia e justa indenização em dinheiro. 
+4º É facultado ao Poder Público municipal, mediante lei específica para área incluída no plano 
+diretor, exigir, nos termos da lei federal, do proprietário do solo urbano não edificado, 
+subutilizado ou não utilizado, que promova seu adequado aproveitamento, sob pena, 
+sucessivamente, de: I - parcelamento ou edificação compulsórios; II - imposto sobre a propriedade 
+predial e territorial urbana progressivo no tempo; III - desapropriação com pagamento mediante 
+títulos da dívida pública de emissão previamente aprovada pelo Senado Federal, com prazo de 
+resgate de até dez anos, em parcelas anuais, iguais e sucessivas, assegurados o valor real da 
+indenização e os juros legais. 
+ Art. 183. Aquele que possuir como sua área urbana de até duzentos e cinqüenta metros 
+quadrados, por cinco anos, ininterruptamente e sem oposição, utilizando-a para sua moradia ou 
+de sua família, adquirir-lhe-á o domínio, desde que não seja proprietário de outro imóvel urbano 
+ou rural. § 1º O título de domínio e a concessão de uso serão conferidos ao homem ou à mulher, 
+ou a ambos, independentemente do estado civil. § 2º Esse direito não será reconhecido ao mesmo 
+possuidor mais de uma vez. § 3º Os imóveis públicos não serão adquiridos por usucapião 
+(USUCAPIÃO ESPECIAL URBANO). 
+ 
+Política Agrícola, fundiária e reforma agrária. 
+ 
+Art. 184. Compete à União desapropriar por interesse social, para fins de reforma agrária, o imóvel 
+rural que não esteja cumprindo sua função social, mediante prévia e justa indenização em títulos 
+da dívida agrária, com cláusula de preservação do valor real, resgatáveis no prazo de até vinte 
+anos, a partir do segundo ano de sua emissão, e cuja utilização será definida em lei. § 1º As 
+benfeitorias úteis e necessárias serão indenizadas em dinheiro. § 2º O decreto que declarar o imóvel 
+como de interesse social, para fins de reforma agrária, autoriza a União a propor a ação de 
+desapropriação. § 3º Cabe à lei complementar estabelecer procedimento contraditório especial, de 
+rito sumário, para o processo judicial de desapropriação. § 4º O orçamento fixará anualmente o 
+volume total de títulos da dívida agrária, assim como o montante de recursos para atender ao 
+
+ 
+ 
+ 
+36 
+www.g7juridico.com.br 
+ 
+programa de reforma agrária no exercício. § 5º São isentas de impostos federais, estaduais e 
+municipais as operações de transferência de imóveis desapropriados para fins de reforma agrária. 
+Art. 185. São insuscetíveis de desapropriação para fins de reforma agrária: I - a pequena e média 
+propriedade rural, assim definida em lei, desde que seu proprietário não possua outra; II - a 
+propriedade produtiva. Parágrafo único. A lei garantirá tratamento especial à propriedade 
+produtiva e fixará normas para o cumprimento dos requisitos relativos a sua função social. 
+ 
+Art. 186. A função social é cumprida quando a propriedade rural atende, simultaneamente, 
+segundo critérios e graus de exigência estabelecidos em lei, aos seguintes requisitos: I - 
+aproveitamento racional e adequado; II - utilização adequada dos recursos naturais disponíveis e 
+preservação do meio ambiente; III - observância das disposições que regulam as relações de 
+trabalho; IV - exploração que favoreça o bem-estar dos proprietários e dos trabalhadores. 
+ 
+Art. 187. A política agrícola será planejada e executada na forma da lei, com a participação efetiva 
+do setor de produção, envolvendo produtores e trabalhadores rurais, bem como dos setores de 
+comercialização, de armazenamento e de transportes, levando em conta, especialmente: I - os 
+instrumentos creditícios e fiscais; II - os preços compatíveis com os custos de produção e a garantia 
+de comercialização; III - o incentivo à pesquisa e à tecnologia; IV - a assistência técnica e extensão 
+rural; V - o seguro agrícola; VI - o cooperativismo; VII - a eletrificação rural e irrigação; VIII - a 
+habitação para o trabalhador rural. § 1º Incluem-se no planejamento agrícola as atividades agro-
+industriais, agropecuárias, pesqueiras e florestais. § 2º Serão compatibilizadas as ações de política 
+agrícola e de reforma agrária.  
+ 
+Art. 188. A destinação de terras públicas e devolutas será compatibilizada com a política agrícola e 
+com o plano nacional de reforma agrária. § 1º A alienação ou a concessão, a qualquer título, de 
+terras públicas com área superior a dois mil e quinhentos hectares a pessoa física ou jurídica, ainda 
+que por interposta pessoa, dependerá de prévia aprovação do Congresso Nacional. § 2º Excetuam-
+se do disposto no parágrafo anterior as alienações ou as concessões de terras públicas para fins de 
+reforma agrária.    
+ 
+Art. 189. Os beneficiários da distribuição de imóveis rurais pela reforma agrária receberão títulos de 
+domínio ou de concessão de uso, inegociáveis pelo prazo de dez anos. Parágrafo único. O título de 
+
+ 
+ 
+ 
+37 
+www.g7juridico.com.br 
+ 
+domínio e a concessão de uso serão conferidos ao homem ou à mulher, ou a ambos, 
+independentemente do estado civil, nos termos e condições previstos em lei.    
+ 
+Art. 190. A lei regulará e limitará a aquisição ou o arrendamento de propriedade rural por pessoa 
+física ou jurídica estrangeira e estabelecerá os casos que dependerão de autorização do Congresso 
+Nacional. 
+ 
+Art. 191. Aquele que, não sendo proprietário de imóvel rural ou urbano, possua como seu, por 
+cinco anos ininterruptos, sem oposição, área de terra, em zona rural, não superior a cinqüenta 
+hectares, tornando-a produtiva por seu trabalho ou de sua família, tendo nela sua moradia, 
+adquirir-lhe-á a propriedade. Parágrafo único. Os imóveis públicos não serão adquiridos por 
+usucapião. (USUCAPIÃO ESPECIAL RURAL) 
+ 
+Dúvidas, comentários ou sugestões, podem me contactar pelo Instagram  
+@prof.fernandooliveirajunior ou e-mail fernandoaaoj@gmail.com 
+ 
+ 
+ANEXO 
+ 
+TÍTULO VII 
+DA ORDEM ECONÔMICA E FINANCEIRA 
+CAPÍTULO I 
+DOS PRINCÍPIOS GERAIS DA ATIVIDADE ECONÔMICA 
+  Art. 170. A ordem econômica, fundada na valorização do trabalho humano e na livre iniciativa, tem 
+por fim assegurar a todos existência digna, conforme os ditames da justiça social, observados os 
+seguintes princípios: 
+I - soberania nacional; 
+II - propriedade privada; 
+III - função social da propriedade; 
+IV - livre concorrência; 
+V - defesa do consumidor; 
+VI - defesa do meio ambiente; 
+
+ 
+ 
+ 
+38 
+www.g7juridico.com.br 
+ 
+VI - defesa do meio ambiente, inclusive mediante tratamento diferenciado conforme o impacto 
+ambiental dos produtos e serviços e de seus processos de elaboração e prestação;         (Redação 
+dada pela Emenda Constitucional nº 42, de 19.12.2003) 
+VII - redução das desigualdades regionais e sociais; 
+VIII - busca do pleno emprego; 
+IX - tratamento favorecido para as empresas brasileiras de capital nacional de pequeno porte. 
+IX - tratamento favorecido para as empresas de pequeno porte constituídas sob as leis brasileiras e 
+que tenham sua sede e administração no País.         (Redação dada pela Emenda Constitucional nº 
+6, de 1995) 
+Parágrafo único. É assegurado a todos o livre exercício de qualquer atividade econômica, 
+independentemente de autorização de órgãos públicos, salvo nos casos previstos em lei.         (Vide 
+Lei nº 13.874, de 2019) 
+  Art. 171. São consideradas:         (Revogado pela Emenda Constitucional nº 6, de 1995) 
+I - empresa brasileira a constituída sob as leis brasileiras e que tenha sua sede e administração no 
+País;         (Revogado pela Emenda Constitucional nº 6, de 1995) 
+II - empresa brasileira de capital nacional aquela cujo controle efetivo esteja em caráter permanente 
+sob a titularidade direta ou indireta de pessoas físicas domiciliadas e residentes no País ou de 
+entidades de direito público interno, entendendo-se por controle efetivo da empresa a titularidade da 
+maioria de seu capital votante e o exercício, de fato e de direito, do poder decisório para gerir suas 
+atividades.         (Revogado pela Emenda Constitucional nº 6, de 1995) 
+§ 1º - A lei poderá, em relação à empresa brasileira de capital nacional:         (Revogado pela Emenda 
+Constitucional nº 6, de 1995) 
+I - conceder proteção e benefícios especiais temporários para desenvolver atividades consideradas 
+estratégicas para a defesa nacional ou imprescindíveis ao desenvolvimento do País;         (Revogado 
+pela Emenda Constitucional nº 6, de 1995) 
+II - estabelecer, sempre que considerar um setor imprescindível ao desenvolvimento tecnológico 
+nacional, entre outras condições e requisitos:         (Revogado pela Emenda Constitucional nº 6, de 
+1995) 
+a) a exigência de que o controle referido no inciso II do "caput" se estenda às atividades tecnológicas 
+da empresa, assim entendido o exercício, de fato e de direito, do poder decisório para desenvolver 
+ou absorver tecnologia;         (Revogado pela Emenda Constitucional nº 6, de 1995) 
+b) percentuais de participação, no capital, de pessoas físicas domiciliadas e residentes no País ou 
+entidades de direito público interno.         (Revogado pela Emenda Constitucional nº 6, de 1995) 
+§ 2º - Na aquisição de bens e serviços, o Poder Público dará tratamento preferencial, nos termos da 
+lei, à empresa brasileira de capital nacional .         (Revogado pela Emenda Constitucional nº 6, de 
+1995) 
+  Art. 172. A lei disciplinará, com base no interesse nacional, os investimentos de capital estrangeiro, 
+incentivará os reinvestimentos e regulará a remessa de lucros. 
+
+ 
+ 
+ 
+39 
+www.g7juridico.com.br 
+ 
+  Art. 173. Ressalvados os casos previstos nesta Constituição, a exploração direta de atividade 
+econômica pelo Estado só será permitida quando necessária aos imperativos da segurança nacional 
+ou a relevante interesse coletivo, conforme definidos em lei. 
+§ 1º A empresa pública, a sociedade de economia mista e outras entidades que explorem atividade 
+econômica sujeitam-se ao regime jurídico próprio das empresas privadas, inclusive quanto às 
+obrigações trabalhistas e tributárias . 
+§ 1º A lei estabelecerá o estatuto jurídico da empresa pública, da sociedade de economia mista e de 
+suas subsidiárias que explorem atividade econômica de produção ou comercialização de bens ou 
+de prestação de serviços, dispondo sobre:         (Redação dada pela Emenda Constitucional nº 19, 
+de 1998) 
+I - sua função social e formas de fiscalização pelo Estado e pela sociedade;         (Incluído pela 
+Emenda Constitucional nº 19, de 1998) 
+II - a sujeição ao regime jurídico próprio das empresas privadas, inclusive quanto aos direitos e 
+obrigações civis, comerciais, trabalhistas e tributários;         (Incluído pela Emenda Constitucional nº 
+19, de 1998) 
+III - licitação e contratação de obras, serviços, compras e alienações, observados os princípios da 
+administração pública;         (Incluído pela Emenda Constitucional nº 19, de 1998) 
+IV - a constituição e o funcionamento dos conselhos de administração e fiscal, com a participação 
+de acionistas minoritários;         (Incluído pela Emenda Constitucional nº 19, de 1998) 
+V 
+- 
+os 
+mandatos, 
+a 
+avaliação 
+de 
+desempenho 
+e 
+a 
+responsabilidade 
+dos 
+administradores.         (Incluído pela Emenda Constitucional nº 19, de 1998) 
+§ 2º As empresas públicas e as sociedades de economia mista não poderão gozar de privilégios 
+fiscais não extensivos às do setor privado. 
+§ 3º A lei regulamentará as relações da empresa pública com o Estado e a sociedade. 
+§ 4º A lei reprimirá o abuso do poder econômico que vise à dominação dos mercados, à eliminação 
+da concorrência e ao aumento arbitrário dos lucros. 
+§ 5º A lei, sem prejuízo da responsabilidade individual dos dirigentes da pessoa jurídica, estabelecerá 
+a responsabilidade desta, sujeitando-a às punições compatíveis com sua natureza, nos atos 
+praticados contra a ordem econômica e financeira e contra a economia popular. 
+  Art. 174. Como agente normativo e regulador da atividade econômica, o Estado exercerá, na forma 
+da lei, as funções de fiscalização, incentivo e planejamento, sendo este determinante para o setor 
+público e indicativo para o setor privado.         (Vide Lei nº 13.874, de 2019) 
+§ 1º A lei estabelecerá as diretrizes e bases do planejamento do desenvolvimento nacional 
+equilibrado, o qual incorporará e compatibilizará os planos nacionais e regionais de desenvolvimento. 
+§ 2º A lei apoiará e estimulará o cooperativismo e outras formas de associativismo. 
+§ 3º O Estado favorecerá a organização da atividade garimpeira em cooperativas, levando em conta 
+a proteção do meio ambiente e a promoção econômico-social dos garimpeiros. 
+
+ 
+ 
+ 
+40 
+www.g7juridico.com.br 
+ 
+§ 4º As cooperativas a que se refere o parágrafo anterior terão prioridade na autorização ou 
+concessão para pesquisa e lavra dos recursos e jazidas de minerais garimpáveis, nas áreas onde 
+estejam atuando, e naquelas fixadas de acordo com o art. 21, XXV, na forma da lei. 
+  Art. 175. Incumbe ao Poder Público, na forma da lei, diretamente ou sob regime de concessão ou 
+permissão, sempre através de licitação, a prestação de serviços públicos. 
+Parágrafo único. A lei disporá sobre: 
+I - o regime das empresas concessionárias e permissionárias de serviços públicos, o caráter especial 
+de seu contrato e de sua prorrogação, bem como as condições de caducidade, fiscalização e 
+rescisão da concessão ou permissão; 
+II - os direitos dos usuários; 
+III - política tarifária; 
+IV - a obrigação de manter serviço adequado. 
+  Art. 176. As jazidas, em lavra ou não, e demais recursos minerais e os potenciais de energia 
+hidráulica constituem propriedade distinta da do solo, para efeito de exploração ou aproveitamento, 
+e pertencem à União, garantida ao concessionário a propriedade do produto da lavra. 
+§ 1º A pesquisa e a lavra de recursos minerais e o aproveitamento dos potenciais a que se refere o 
+"caput" deste artigo somente poderão ser efetuados mediante autorização ou concessão da União, 
+no interesse nacional, por brasileiros ou empresa brasileira de capital nacional, na forma da lei, que 
+estabelecerá as condições específicas quando essas atividades se desenvolverem em faixa de 
+fronteira ou terras indígenas. 
+§ 1º A pesquisa e a lavra de recursos minerais e o aproveitamento dos potenciais a que se refere o 
+"caput" deste artigo somente poderão ser efetuados mediante autorização ou concessão da União, 
+no interesse nacional, por brasileiros ou empresa constituída sob as leis brasileiras e que tenha sua 
+sede e administração no País, na forma da lei, que estabelecerá as condições específicas quando 
+essas atividades se desenvolverem em faixa de fronteira ou terras indígenas.         (Redação dada 
+pela Emenda Constitucional nº 6, de 1995) 
+§ 2º É assegurada participação ao proprietário do solo nos resultados da lavra, na forma e no valor 
+que dispuser a lei. 
+§ 3º A autorização de pesquisa será sempre por prazo determinado, e as autorizações e concessões 
+previstas neste artigo não poderão ser cedidas ou transferidas, total ou parcialmente, sem prévia 
+anuência do poder concedente. 
+§ 4º Não dependerá de autorização ou concessão o aproveitamento do potencial de energia 
+renovável de capacidade reduzida. 
+  Art. 177. Constituem monopólio da União: 
+I - a pesquisa e a lavra das jazidas de petróleo e gás natural e outros hidrocarbonetos 
+fluidos;         (Vide Emenda Constitucional nº 9, de 1995) 
+II - a refinação do petróleo nacional ou estrangeiro; 
+
+ 
+ 
+ 
+41 
+www.g7juridico.com.br 
+ 
+III - a importação e exportação dos produtos e derivados básicos resultantes das atividades previstas 
+nos incisos anteriores; 
+IV - o transporte marítimo do petróleo bruto de origem nacional ou de derivados básicos de petróleo 
+produzidos no País, bem assim o transporte, por meio de conduto, de petróleo bruto, seus derivados 
+e gás natural de qualquer origem; 
+V - a pesquisa, a lavra, o enriquecimento, o reprocessamento, a industrialização e o comércio de 
+minérios e minerais nucleares e seus derivados. 
+V - a pesquisa, a lavra, o enriquecimento, o reprocessamento, a industrialização e o comércio de 
+minérios e minerais nucleares e seus derivados, com exceção dos radioisótopos cuja produção, 
+comercialização e utilização poderão ser autorizadas sob regime de permissão, conforme as alíneas 
+b e c do inciso XXIII do caput do art. 21 desta Constituição Federal.         (Redação dada pela 
+Emenda Constitucional nº 49, de 2006) 
+§ 1º O monopólio previsto neste artigo inclui os riscos e resultados decorrentes das atividades nele 
+mencionadas, sendo vedado à União ceder ou conceder qualquer tipo de participação, em espécie 
+ou em valor, na exploração de jazidas de petróleo ou gás natural, ressalvado o disposto no art. 20, 
+§ 1º. 
+§ 1º A União poderá contratar com empresas estatais ou privadas a realização das atividades 
+previstas nos incisos I a IV deste artigo observadas as condições estabelecidas em 
+lei.         (Redação dada pela Emenda Constitucional nº 9, de 1995)         (Vide Emenda 
+Constitucional nº 9, de 1995) 
+§ 2º A lei disporá sobre o transporte e a utilização de materiais radioativos no território nacional. 
+§ 2º A lei a que se refere o § 1º disporá sobre:         (Incluído pela Emenda Constitucional nº 9, de 
+1995)         (Vide Emenda Constitucional nº 9, de 1995) 
+I - a garantia do fornecimento dos derivados de petróleo em todo o território nacional;         (Incluído 
+pela Emenda Constitucional nº 9, de 1995) 
+II - as condições de contratação;         (Incluído pela Emenda Constitucional nº 9, de 1995) 
+III - a estrutura e atribuições do órgão regulador do monopólio da União;         (Incluído pela Emenda 
+Constitucional nº 9, de 1995) 
+§ 3º A lei disporá sobre o transporte e a utilização de materiais radioativos no território 
+nacional.         (Renumerado de § 2º para 3º pela Emenda Constitucional nº 9, de 1995) 
+§ 4º A lei que instituir contribuição de intervenção no domínio econômico relativa às atividades de 
+importação ou comercialização de petróleo e seus derivados, gás natural e seus derivados e álcool 
+combustível deverá atender aos seguintes requisitos:         (Incluído pela Emenda Constitucional nº 
+33, de 2001) 
+I - a alíquota da contribuição poderá ser:         (Incluído pela Emenda Constitucional nº 33, de 2001) 
+a) diferenciada por produto ou uso;         (Incluído pela Emenda Constitucional nº 33, de 2001) 
+b)reduzida e restabelecida por ato do Poder Executivo, não se lhe aplicando o disposto no art. 
+150,III, b ;         (Incluído pela Emenda Constitucional nº 33, de 2001) 
+
+ 
+ 
+ 
+42 
+www.g7juridico.com.br 
+ 
+II - os recursos arrecadados serão destinados: (Incluído pela Emenda Constitucional nº 33, de 2001) 
+a) ao pagamento de subsídios a preços ou transporte de álcool combustível, gás natural e seus 
+derivados e derivados de petróleo;         (Incluído pela Emenda Constitucional nº 33, de 2001) 
+b) ao financiamento de projetos ambientais relacionados com a indústria do petróleo e do 
+gás;         (Incluído pela Emenda Constitucional nº 33, de 2001) 
+c) ao financiamento de programas de infra-estrutura de transportes.         (Incluído pela Emenda 
+Constitucional nº 33, de 2001) 
+d) ao pagamento de subsídios a tarifas de transporte público coletivo de passageiros.       (Incluído 
+pela Emenda Constitucional nº 132, de 2023) 
+Art. 178. A lei disporá sobre: 
+I - a ordenação dos transportes aéreo, aquático e terrestre; 
+II - a predominância dos armadores nacionais e navios de bandeira e registros brasileiros e do país 
+exportador ou importador; 
+III - o transporte de granéis ; 
+IV - a utilização de embarcações de pesca e outras . 
+§ 1º A ordenação do transporte internacional cumprirá os acordos firmados pela União, atendido o 
+princípio da reciprocidade 
+§ 2º Serão brasileiros os armadores, os proprietários, os comandantes e dois terços, pelo menos, 
+dos tripulantes de embarcações nacionais 
+§ 3º A navegação de cabotagem e a interior são privativas de embarcações nacionais, salvo caso 
+de necessidade pública, segundo dispuser a lei. 
+  Art. 178. A lei disporá sobre a ordenação dos transportes aéreo, aquático e terrestre, devendo, 
+quanto à ordenação do transporte internacional, observar os acordos firmados pela União, atendido 
+o princípio da reciprocidade.         (Redação dada pela Emenda Constitucional nº 7, de 1995) 
+Parágrafo único. Na ordenação do transporte aquático, a lei estabelecerá as condições em que o 
+transporte de mercadorias na cabotagem e a navegação interior poderão ser feitos por embarcações 
+estrangeiras.         (Incluído pela Emenda Constitucional nº 7, de 1995) 
+  Art. 179. A União, os Estados, o Distrito Federal e os Municípios dispensarão às microempresas e 
+às empresas de pequeno porte, assim definidas em lei, tratamento jurídico diferenciado, visando a 
+incentivá-las pela simplificação de suas obrigações administrativas, tributárias, previdenciárias e 
+creditícias, ou pela eliminação ou redução destas por meio de lei. 
+  Art. 180. A União, os Estados, o Distrito Federal e os Municípios promoverão e incentivarão o 
+turismo como fator de desenvolvimento social e econômico. 
+  Art. 181. O atendimento de requisição de documento ou informação de natureza comercial, feita 
+por autoridade administrativa ou judiciária estrangeira, a pessoa física ou jurídica residente ou 
+domiciliada no País dependerá de autorização do Poder competente. 
+CAPÍTULO II 
+DA POLÍTICA URBANA 
+
+ 
+ 
+ 
+43 
+www.g7juridico.com.br 
+ 
+  Art. 182. A política de desenvolvimento urbano, executada pelo Poder Público municipal, conforme 
+diretrizes gerais fixadas em lei, tem por objetivo ordenar o pleno desenvolvimento das funções 
+sociais da cidade e garantir o bem- estar de seus habitantes.         (Regulamento)         (Vide Lei nº 
+13.311, de 11 de julho de 2016) 
+§ 1º O plano diretor, aprovado pela Câmara Municipal, obrigatório para cidades com mais de vinte 
+mil habitantes, é o instrumento básico da política de desenvolvimento e de expansão urbana. 
+§ 2º A propriedade urbana cumpre sua função social quando atende às exigências fundamentais de 
+ordenação da cidade expressas no plano diretor. 
+§ 3º As desapropriações de imóveis urbanos serão feitas com prévia e justa indenização em dinheiro. 
+§ 4º É facultado ao Poder Público municipal, mediante lei específica para área incluída no plano 
+diretor, exigir, nos termos da lei federal, do proprietário do solo urbano não edificado, subutilizado ou 
+não utilizado, que promova seu adequado aproveitamento, sob pena, sucessivamente, de: 
+I - parcelamento ou edificação compulsórios; 
+II - imposto sobre a propriedade predial e territorial urbana progressivo no tempo; 
+III - desapropriação com pagamento mediante títulos da dívida pública de emissão previamente 
+aprovada pelo Senado Federal, com prazo de resgate de até dez anos, em parcelas anuais, iguais 
+e sucessivas, assegurados o valor real da indenização e os juros legais. 
+  Art. 183. Aquele que possuir como sua área urbana de até duzentos e cinqüenta metros quadrados, 
+por cinco anos, ininterruptamente e sem oposição, utilizando-a para sua moradia ou de sua família, 
+adquirir-lhe-á o domínio, desde que não seja proprietário de outro imóvel urbano ou 
+rural.         (Regulamento) 
+§ 1º O título de domínio e a concessão de uso serão conferidos ao homem ou à mulher, ou a ambos, 
+independentemente do estado civil. 
+§ 2º Esse direito não será reconhecido ao mesmo possuidor mais de uma vez. 
+§ 3º Os imóveis públicos não serão adquiridos por usucapião. 
+CAPÍTULO III 
+DA POLÍTICA AGRÍCOLA E FUNDIÁRIA E DA REFORMA AGRÁRIA  Regulamento 
+  Art. 184. Compete à União desapropriar por interesse social, para fins de reforma agrária, o imóvel 
+rural que não esteja cumprindo sua função social, mediante prévia e justa indenização em títulos da 
+dívida agrária, com cláusula de preservação do valor real, resgatáveis no prazo de até vinte anos, a 
+partir do segundo ano de sua emissão, e cuja utilização será definida em lei. 
+§ 1º As benfeitorias úteis e necessárias serão indenizadas em dinheiro. 
+§ 2º O decreto que declarar o imóvel como de interesse social, para fins de reforma agrária, autoriza 
+a União a propor a ação de desapropriação. 
+§ 3º Cabe à lei complementar estabelecer procedimento contraditório especial, de rito sumário, para 
+o processo judicial de desapropriação. 
+§ 4º O orçamento fixará anualmente o volume total de títulos da dívida agrária, assim como o 
+montante de recursos para atender ao programa de reforma agrária no exercício. 
+
+ 
+ 
+ 
+44 
+www.g7juridico.com.br 
+ 
+§ 5º São isentas de impostos federais, estaduais e municipais as operações de transferência de 
+imóveis desapropriados para fins de reforma agrária. 
+  Art. 185. São insuscetíveis de desapropriação para fins de reforma agrária: 
+I - a pequena e média propriedade rural, assim definida em lei, desde que seu proprietário não 
+possua outra; 
+II - a propriedade produtiva. 
+Parágrafo único. A lei garantirá tratamento especial à propriedade produtiva e fixará normas para o 
+cumprimento dos requisitos relativos a sua função social. 
+  Art. 186. A função social é cumprida quando a propriedade rural atende, simultaneamente, segundo 
+critérios e graus de exigência estabelecidos em lei, aos seguintes requisitos: 
+I - aproveitamento racional e adequado; 
+II - utilização adequada dos recursos naturais disponíveis e preservação do meio ambiente; 
+III - observância das disposições que regulam as relações de trabalho; 
+IV - exploração que favoreça o bem-estar dos proprietários e dos trabalhadores. 
+  Art. 187. A política agrícola será planejada e executada na forma da lei, com a participação efetiva 
+do setor de produção, envolvendo produtores e trabalhadores rurais, bem como dos setores de 
+comercialização, de armazenamento e de transportes, levando em conta, especialmente: 
+I - os instrumentos creditícios e fiscais; 
+II - os preços compatíveis com os custos de produção e a garantia de comercialização; 
+III - o incentivo à pesquisa e à tecnologia; 
+IV - a assistência técnica e extensão rural; 
+V - o seguro agrícola; 
+VI - o cooperativismo; 
+VII - a eletrificação rural e irrigação; 
+VIII - a habitação para o trabalhador rural. 
+§ 1º Incluem-se no planejamento agrícola as atividades agro-industriais, agropecuárias, pesqueiras 
+e florestais. 
+§ 2º Serão compatibilizadas as ações de política agrícola e de reforma agrária. 
+  Art. 188. A destinação de terras públicas e devolutas será compatibilizada com a política agrícola e 
+com o plano nacional de reforma agrária. 
+§ 1º A alienação ou a concessão, a qualquer título, de terras públicas com área superior a dois mil e 
+quinhentos hectares a pessoa física ou jurídica, ainda que por interposta pessoa, dependerá de 
+prévia aprovação do Congresso Nacional. 
+§ 2º Excetuam-se do disposto no parágrafo anterior as alienações ou as concessões de terras 
+públicas para fins de reforma agrária. 
+  Art. 189. Os beneficiários da distribuição de imóveis rurais pela reforma agrária receberão títulos 
+de domínio ou de concessão de uso, inegociáveis pelo prazo de dez anos. 
+
+ 
+ 
+ 
+45 
+www.g7juridico.com.br 
+ 
+Parágrafo único. O título de domínio e a concessão de uso serão conferidos ao homem ou à mulher, 
+ou a ambos, independentemente do estado civil, nos termos e condições previstos em lei. 
+  Art. 190. A lei regulará e limitará a aquisição ou o arrendamento de propriedade rural por pessoa 
+física ou jurídica estrangeira e estabelecerá os casos que dependerão de autorização do Congresso 
+Nacional. 
+  Art. 191. Aquele que, não sendo proprietário de imóvel rural ou urbano, possua como seu, por cinco 
+anos ininterruptos, sem oposição, área de terra, em zona rural, não superior a cinqüenta hectares, 
+tornando-a produtiva por seu trabalho ou de sua família, tendo nela sua moradia, adquirir-lhe-á a 
+propriedade. 
+Parágrafo único. Os imóveis públicos não serão adquiridos por usucapião. 
+CAPÍTULO IV 
+DO SISTEMA FINANCEIRO NACIONAL 
+Art. 192. O sistema financeiro nacional, estruturado de forma a promover o desenvolvimento 
+equilibrado do País e a servir aos interesses da coletividade, será regulado em lei complementar, 
+que disporá, inclusive, sobre: 
+I - a autorização para o funcionamento das instituições financeiras, assegurado às instituições 
+bancárias oficiais e privadas acesso a todos os instrumentos do mercado financeiro bancário, sendo 
+vedada a essas instituições a participação em atividades não previstas na autorização de que trata 
+este inciso; 
+II - autorização e funcionamento dos estabelecimentos de seguro, previdência e capitalização, bem 
+como do órgão oficial fiscalizador e do órgão oficial ressegurador; 
+II - autorização e funcionamento dos estabelecimentos de seguro, resseguro, previdência e 
+capitalização, bem como do órgão oficial fiscalizador.                 (Redação dada pela Emenda 
+Constitucional nº 13, de 1996) 
+III - as condições para a participação do capital estrangeiro nas instituições a que se referem os 
+incisos anteriores, tendo em vista, especialmente: 
+a) os interesses nacionais; 
+b) os acordos internacionais 
+IV - a organização, o funcionamento e as atribuições do banco central e demais instituições 
+financeiras públicas e privadas; 
+V - os requisitos para a designação de membros da diretoria do banco central e demais instituições 
+financeiras, bem como seus impedimentos após o exercício do cargo; 
+VI - a criação de fundo ou seguro, com o objetivo de proteger a economia popular, garantindo 
+créditos, aplicações e depósitos até determinado valor, vedada a participação de recursos da União; 
+VII - os critérios restritivos da transferência de poupança de regiões com renda inferior à média 
+nacional para outras de maior desenvolvimento; 
+VIII - o funcionamento das cooperativas de crédito e os requisitos para que possam ter condições de 
+operacionalidade e estruturação próprias das instituições financeiras. 
+
+ 
+ 
+ 
+46 
+www.g7juridico.com.br 
+ 
+§ 1º A autorização a que se referem os incisos I e II será inegociável e intransferível, permitida a 
+transmissão do controle da pessoa jurídica titular, e concedida sem ônus, na forma da lei do sistema 
+financeiro nacional, a pessoa jurídica cujos diretores tenham capacidade técnica e reputação ilibada, 
+e que comprove capacidade econômica compatível com o empreendimento. 
+§ 2º Os recursos financeiros relativos a programas e projetos de caráter regional, de 
+responsabilidade da União, serão depositados em suas instituições regionais de crédito e por elas 
+aplicados. 
+§ 3º As taxas de juros reais, nelas incluídas comissões e quaisquer outras remunerações direta ou 
+indiretamente referidas à concessão de crédito, não poderão ser superiores a doze por cento ao ano; 
+a cobrança acima deste limite será conceituada como crime de usura, punido, em todas as suas 
+modalidades, nos termos que a lei determinar. 
+  Art. 192. O sistema financeiro nacional, estruturado de forma a promover o desenvolvimento 
+equilibrado do País e a servir aos interesses da coletividade, em todas as partes que o compõem, 
+abrangendo as cooperativas de crédito, será regulado por leis complementares que disporão, 
+inclusive, sobre a participação do capital estrangeiro nas instituições que o integram.         (Redação 
+dada pela Emenda Constitucional nº 40, de 2003)         (Vide Lei nº 8.392, de 1991) 
+I - (Revogado).         (Redação dada pela Emenda Constitucional nº 40, de 2003) 
+II - (Revogado).         (Redação dada pela Emenda Constitucional nº 40, de 2003) 
+III - (Revogado)         (Redação dada pela Emenda Constitucional nº 40, de 2003) 
+a) (Revogado)         (Redação dada pela Emenda Constitucional nº 40, de 2003) 
+b) (Revogado)         (Redação dada pela Emenda Constitucional nº 40, de 2003) 
+IV - (Revogado)         (Redação dada pela Emenda Constitucional nº 40, de 2003) 
+V - (Revogado)         (Redação dada pela Emenda Constitucional nº 40, de 2003) 
+VI - (Revogado)         (Redação dada pela Emenda Constitucional nº 40, de 2003) 
+VII - (Revogado)         (Redação dada pela Emenda Constitucional nº 40, de 2003) 
+VIII - (Revogado)         (Redação dada pela Emenda Constitucional nº 40, de 2003) 
+§ 1° (Revogado)         (Redação dada pela Emenda Constitucional nº 40, de 2003) 
+§ 2° (Revogado)         (Redação dada pela Emenda Constitucional nº 40, de 2003) 
+§ 3° (Revogado)         (Redação dada pela Emenda Constitucional nº 40, de 2003) 
+ 
+ 
+LEI Nº 13.874, DE 20 DE SETEMBRO DE 2019 
+Institui a Declaração de Direitos de Liberdade 
+Econômica; estabelece garantias de livre 
+mercado; altera as Leis nos 10.406, de 10 de
+janeiro de 2002 (Código Civil), 6.404, de 15 de 
+
+ 
+ 
+ 
+47 
+www.g7juridico.com.br 
+ 
+dezembro de 1976, 11.598, de 3 de dezembro 
+de 2007, 12.682, de 9 de julho de 2012, 6.015, 
+de 31 de dezembro de 1973, 10.522, de 19 de 
+julho de 2002, 8.934, de 18 de novembro 1994, 
+o Decreto-Lei nº 9.760, de 5 de setembro de 
+1946 e a Consolidação das Leis do Trabalho,
+aprovada pelo Decreto-Lei nº 5.452, de 1º de
+maio de 1943; revoga a Lei Delegada nº 4, de 26
+de setembro de 1962, a Lei nº 11.887, de 24 de 
+dezembro de 2008, e dispositivos do Decreto-
+Lei nº 73, de 21 de novembro de 1966; e dá 
+outras providências. 
+O PRESIDENTE DA REPÚBLICA Faço saber que o Congresso Nacional decreta e eu sanciono a 
+seguinte Lei: 
+CAPÍTULO I 
+DISPOSIÇÕES GERAIS 
+Art. 1º  Fica instituída a Declaração de Direitos de Liberdade Econômica, que estabelece normas de 
+proteção à livre iniciativa e ao livre exercício de atividade econômica e disposições sobre a atuação 
+do Estado como agente normativo e regulador, nos termos do inciso IV do caput do art. 1º, 
+do parágrafo único do art. 170 e do caput do art. 174 da Constituição Federal. 
+§ 1º  O disposto nesta Lei será observado na aplicação e na interpretação do direito civil, 
+empresarial, econômico, urbanístico e do trabalho nas relações jurídicas que se encontrem no seu 
+âmbito de aplicação e na ordenação pública, inclusive sobre exercício das profissões, comércio, 
+juntas comerciais, registros públicos, trânsito, transporte e proteção ao meio ambiente. 
+§ 2º  Interpretam-se em favor da liberdade econômica, da boa-fé e do respeito aos contratos, aos 
+investimentos e à propriedade todas as normas de ordenação pública sobre atividades econômicas 
+privadas. 
+§ 3º  O disposto nos arts. 1º, 2º, 3º e 4º desta Lei não se aplica ao direito tributário e ao direito 
+financeiro, ressalvado o inciso X do caput do art. 3º. 
+§ 3º O disposto neste Capítulo e nos Capítulos II e III desta Lei não se aplica ao direito tributário e 
+ao direito financeiro, ressalvado o disposto no inciso X do caput do art. 3º desta Lei.    (Redação dada 
+pela Lei nº 14.195, de 2021) 
+
+ 
+ 
+ 
+48 
+www.g7juridico.com.br 
+ 
+§ 4º  O disposto nos arts. 1º, 2º, 3º e 4º desta Lei constitui norma geral de direito econômico, 
+conforme o disposto no inciso I do caput e nos §§ 1º, 2º, 3º e 4º do art. 24 da Constituição Federal, e 
+será observado para todos os atos públicos de liberação da atividade econômica executados pelos 
+Estados, pelo Distrito Federal e pelos Municípios, nos termos do § 2º deste artigo. 
+§ 5º  O disposto no inciso IX do caput do art. 3º desta Lei não se aplica aos Estados, ao Distrito 
+Federal e aos Municípios, exceto se: 
+I - o ato público de liberação da atividade econômica for derivado ou delegado por legislação 
+ordinária federal; ou 
+II - o ente federativo ou o órgão responsável pelo ato decidir vincular-se ao disposto no inciso IX 
+do caput do art. 3º desta Lei por meio de instrumento válido e próprio. 
+§ 6º  Para fins do disposto nesta Lei, consideram-se atos públicos de liberação a licença, a 
+autorização, a concessão, a inscrição, a permissão, o alvará, o cadastro, o credenciamento, o estudo, 
+o plano, o registro e os demais atos exigidos, sob qualquer denominação, por órgão ou entidade da 
+administração pública na aplicação de legislação, como condição para o exercício de atividade 
+econômica, inclusive o início, a continuação e o fim para a instalação, a construção, a operação, a 
+produção, o funcionamento, o uso, o exercício ou a realização, no âmbito público ou privado, de 
+atividade, serviço, estabelecimento, profissão, instalação, operação, produto, equipamento, 
+veículo, edificação e outros. 
+Art. 2º  São princípios que norteiam o disposto nesta Lei: 
+I - a liberdade como uma garantia no exercício de atividades econômicas; 
+II - a boa-fé do particular perante o poder público; 
+III - a intervenção subsidiária e excepcional do Estado sobre o exercício de atividades econômicas; e 
+IV - o reconhecimento da vulnerabilidade do particular perante o Estado. 
+Parágrafo único.  Regulamento disporá sobre os critérios de aferição para afastamento do inciso IV 
+do caput deste artigo, limitados a questões de má-fé, hipersuficiência ou reincidência. 
+CAPÍTULO II 
+DA DECLARAÇÃO DE DIREITOS DE LIBERDADE ECONÔMICA 
+Art. 3º  São direitos de toda pessoa, natural ou jurídica, essenciais para o desenvolvimento e o 
+crescimento econômicos do País, observado o disposto no parágrafo único do art. 170 da 
+Constituição Federal: 
+
+ 
+ 
+ 
+49 
+www.g7juridico.com.br 
+ 
+I - desenvolver atividade econômica de baixo risco, para a qual se valha exclusivamente de 
+propriedade privada própria ou de terceiros consensuais, sem a necessidade de quaisquer atos 
+públicos de liberação da atividade econômica; 
+II - desenvolver atividade econômica em qualquer horário ou dia da semana, inclusive feriados, sem 
+que para isso esteja sujeita a cobranças ou encargos adicionais, observadas: 
+a) as normas de proteção ao meio ambiente, incluídas as de repressão à poluição sonora e à 
+perturbação do sossego público; 
+b) as restrições advindas de contrato, de regulamento condominial ou de outro negócio jurídico, 
+bem como as decorrentes das normas de direito real, incluídas as de direito de vizinhança; e 
+c) a legislação trabalhista; 
+III - definir livremente, em mercados não regulados, o preço de produtos e de serviços como 
+consequência de alterações da oferta e da demanda; 
+IV - receber tratamento isonômico de órgãos e de entidades da administração pública quanto ao 
+exercício de atos de liberação da atividade econômica, hipótese em que o ato de liberação estará 
+vinculado aos mesmos critérios de interpretação adotados em decisões administrativas análogas 
+anteriores, observado o disposto em regulamento; 
+V - gozar de presunção de boa-fé nos atos praticados no exercício da atividade econômica, para os 
+quais as dúvidas de interpretação do direito civil, empresarial, econômico e urbanístico serão 
+resolvidas de forma a preservar a autonomia privada, exceto se houver expressa disposição legal 
+em contrário; 
+VI - desenvolver, executar, operar ou comercializar novas modalidades de produtos e de serviços 
+quando as normas infralegais se tornarem desatualizadas por força de desenvolvimento tecnológico 
+consolidado internacionalmente, nos termos estabelecidos em regulamento, que disciplinará os 
+requisitos para aferição da situação concreta, os procedimentos, o momento e as condições dos 
+efeitos; 
+VII - (VETADO); 
+VIII - ter a garantia de que os negócios jurídicos empresariais paritários serão objeto de livre 
+estipulação das partes pactuantes, de forma a aplicar todas as regras de direito empresarial apenas 
+de maneira subsidiária ao avençado, exceto normas de ordem pública; 
+IX - ter a garantia de que, nas solicitações de atos públicos de liberação da atividade econômica que 
+se sujeitam ao disposto nesta Lei, apresentados todos os elementos necessários à instrução do 
+processo, o particular será cientificado expressa e imediatamente do prazo máximo estipulado para 
+
+ 
+ 
+ 
+50 
+www.g7juridico.com.br 
+ 
+a análise de seu pedido e de que, transcorrido o prazo fixado, o silêncio da autoridade competente 
+importará aprovação tácita para todos os efeitos, ressalvadas as hipóteses expressamente vedadas 
+em lei;    (Vide Decreto nº 10.178, de 2019)   Vigência 
+X - arquivar qualquer documento por meio de microfilme ou por meio digital, conforme técnica e 
+requisitos estabelecidos em regulamento, hipótese em que se equiparará a documento físico para 
+todos os efeitos legais e para a comprovação de qualquer ato de direito público;    (Regulamento) 
+XI - não ser exigida medida ou prestação compensatória ou mitigatória abusiva, em sede de estudos 
+de impacto ou outras liberações de atividade econômica no direito urbanístico, entendida como 
+aquela que: 
+a) (VETADO); 
+b) requeira medida que já era planejada para execução antes da solicitação pelo particular, sem que 
+a atividade econômica altere a demanda para execução da referida medida; 
+c) utilize-se do particular para realizar execuções que compensem impactos que existiriam 
+independentemente do empreendimento ou da atividade econômica solicitada; 
+d) requeira a execução ou prestação de qualquer tipo para áreas ou situação além daquelas 
+diretamente impactadas pela atividade econômica; ou 
+e) mostre-se sem razoabilidade ou desproporcional, inclusive utilizada como meio de coação ou 
+intimidação; e 
+XII - não ser exigida pela administração pública direta ou indireta certidão sem previsão expressa 
+em lei. 
+§ 1º  Para fins do disposto no inciso I do caput deste artigo: 
+I - ato do Poder Executivo federal disporá sobre a classificação de atividades de baixo risco a ser 
+observada na ausência de legislação estadual, distrital ou municipal específica; 
+II - na hipótese de ausência de ato do Poder Executivo federal de que trata o inciso I deste parágrafo, 
+será aplicada resolução do Comitê para Gestão da Rede Nacional para a Simplificação do Registro e 
+da Legalização de Empresas e Negócios (CGSIM), independentemente da aderência do ente 
+federativo à Rede Nacional para a Simplificação do Registro e da Legalização de Empresas e Negócios 
+(Redesim); e 
+III - na hipótese de existência de legislação estadual, distrital ou municipal sobre a classificação de 
+atividades de baixo risco, o ente federativo que editar ou tiver editado norma específica 
+encaminhará notificação ao Ministério da Economia sobre a edição de sua norma. 
+
+ 
+ 
+ 
+51 
+www.g7juridico.com.br 
+ 
+§ 2º  A fiscalização do exercício do direito de que trata o inciso I do caput deste artigo será realizada 
+posteriormente, de ofício ou como consequência de denúncia encaminhada à autoridade 
+competente. 
+§ 3º  O disposto no inciso III do caput deste artigo não se aplica: 
+I - às situações em que o preço de produtos e de serviços seja utilizado com a finalidade de reduzir 
+o valor do tributo, de postergar a sua arrecadação ou de remeter lucros em forma de custos ao 
+exterior; e 
+II - à legislação de defesa da concorrência, aos direitos do consumidor e às demais disposições 
+protegidas por lei federal. 
+§ 4º  Para fins do disposto no inciso VII do caput deste artigo, entende-se como restrito o grupo cuja 
+quantidade de integrantes não seja superior aos limites específicos estabelecidos para a prática da 
+modalidade de implementação, teste ou oferta, conforme estabelecido em portaria do Secretário 
+Especial de Produtividade, Emprego e Competitividade do Ministério da Economia.       (Revogado 
+pela Medida Provisória nº 915, de 2019)          (Revogado pela Lei 14.011, de 2020) 
+§ 5º  O disposto no inciso VIII do caput deste artigo não se aplica à empresa pública e à sociedade 
+de economia mista definidas nos arts. 3º e 4º da Lei nº 13.303, de 30 de junho de 2016. 
+§ 6º  O disposto no inciso IX do caput deste artigo não se aplica quando: 
+I - versar sobre questões tributárias de qualquer espécie ou de concessão de registro de marcas; 
+II - a decisão importar em compromisso financeiro da administração pública; e 
+III - houver objeção expressa em tratado em vigor no País. 
+§ 7º  A aprovação tácita prevista no inciso IX do caput deste artigo não se aplica quando a 
+titularidade da solicitação for de agente público ou de seu cônjuge, companheiro ou parente em 
+linha reta ou colateral, por consanguinidade ou afinidade, até o 3º (terceiro) grau, dirigida a 
+autoridade administrativa ou política do próprio órgão ou entidade da administração pública em 
+que desenvolva suas atividades funcionais. 
+§ 8º  O prazo a que se refere o inciso IX do caput deste artigo será definido pelo órgão ou pela 
+entidade da administração pública solicitada, observados os princípios da impessoalidade e da 
+eficiência e os limites máximos estabelecidos em regulamento. 
+§ 9º  (VETADO). 
+§ 10.  O disposto no inciso XI do caput deste artigo não se aplica às situações de acordo resultantes 
+de ilicitude. 
+
+ 
+ 
+ 
+52 
+www.g7juridico.com.br 
+ 
+§ 11.  Para os fins do inciso XII do caput deste artigo, é ilegal delimitar prazo de validade de certidão 
+emitida sobre fato imutável, inclusive sobre óbito. 
+§ 12.  O disposto no inciso IX do caput não se aplica às atividades com impacto significativo no meio 
+ambiente, conforme estabelecido pelo órgão ambiental competente.     (Incluído pela Medida 
+Provisória nº 915, de 2019) 
+CAPÍTULO III 
+DAS GARANTIAS DE LIVRE INICIATIVA 
+Art. 4º  É dever da administração pública e das demais entidades que se vinculam a esta Lei, no 
+exercício de regulamentação de norma pública pertencente à legislação sobre a qual esta Lei versa, 
+exceto se em estrito cumprimento a previsão explícita em lei, evitar o abuso do poder regulatório 
+de maneira a, indevidamente: 
+I - criar reserva de mercado ao favorecer, na regulação, grupo econômico, ou profissional, em 
+prejuízo dos demais concorrentes; 
+II - redigir enunciados que impeçam a entrada de novos competidores nacionais ou estrangeiros no 
+mercado; 
+III - exigir especificação técnica que não seja necessária para atingir o fim desejado; 
+IV - redigir enunciados que impeçam ou retardem a inovação e a adoção de novas tecnologias, 
+processos ou modelos de negócios, ressalvadas as situações consideradas em regulamento como 
+de alto risco; 
+V - aumentar os custos de transação sem demonstração de benefícios; 
+VI - criar demanda artificial ou compulsória de produto, serviço ou atividade profissional, inclusive 
+de uso de cartórios, registros ou cadastros; 
+VII - introduzir limites à livre formação de sociedades empresariais ou de atividades econômicas; 
+VIII - restringir o uso e o exercício da publicidade e propaganda sobre um setor econômico, 
+ressalvadas as hipóteses expressamente vedadas em lei federal; e 
+IX - exigir, sob o pretexto de inscrição tributária, requerimentos de outra natureza de maneira a 
+mitigar os efeitos do inciso I do caput do art. 3º desta Lei. 
+Art. 4º-A É dever da administração pública e das demais entidades que se sujeitam a esta Lei, na 
+aplicação da ordenação pública sobre atividades econômicas privadas:     (Incluído pela Lei nº 
+14.195, de 2021) 
+I - dispensar tratamento justo, previsível e isonômico entre os agentes econômicos;     (Incluído pela 
+Lei nº 14.195, de 2021) 
+
+ 
+ 
+ 
+53 
+www.g7juridico.com.br 
+ 
+II - proceder à lavratura de autos de infração ou aplicar sanções com base em termos subjetivos ou 
+abstratos somente quando estes forem propriamente regulamentados por meio de critérios claros, 
+objetivos e previsíveis; e     (Incluído pela Lei nº 14.195, de 2021) 
+III - observar o critério de dupla visita para lavratura de autos de infração decorrentes do exercício 
+de atividade considerada de baixo ou médio risco.     (Incluído pela Lei nº 14.195, de 2021) 
+§ 1º Os órgãos e as entidades competentes, na forma do inciso II do caput deste artigo, editarão 
+atos normativos para definir a aplicação e a incidência de conceitos subjetivos ou abstratos por meio 
+de critérios claros, objetivos e previsíveis, observado que:     (Incluído pela Lei nº 14.195, de 2021) 
+I - nos casos de imprescindibilidade de juízo subjetivo para a aplicação da sanção, o ato normativo 
+determinará o procedimento para sua aferição, de forma a garantir a maior previsibilidade e 
+impessoalidade possível;     (Incluído pela Lei nº 14.195, de 2021) 
+II - a competência da edição dos atos normativos infralegais equivalentes a que se refere este 
+parágrafo poderá ser delegada pelo Poder competente conforme sua autonomia, bem como pelo 
+órgão ou pela entidade responsável pela lavratura do auto de infração.     (Incluído pela Lei nº 
+14.195, de 2021) 
+§ 2º Para os fins administrativos, controladores e judiciais, consideram-se plenamente atendidos 
+pela administração pública os requisitos previstos no inciso II do caput deste artigo, quando a 
+advocacia pública, no âmbito da União, dos Estados, do Distrito Federal e dos Municípios, nos limites 
+da respectiva competência, tiver previamente analisado o ato de que trata o § 1º deste 
+artigo.     (Incluído pela Lei nº 14.195, de 2021) 
+§ 3º Os órgãos e as entidades deverão editar os atos normativos previstos no § 1º deste artigo no 
+prazo de 4 (quatro) anos, podendo o Poder Executivo estabelecer prazo inferior em 
+regulamento.     (Incluído pela Lei nº 14.195, de 2021) 
+§ 4º O disposto no inciso II do caput deste artigo aplica-se exclusivamente ao ato de lavratura 
+decorrente de infrações referentes a matérias nas quais a atividade foi considerada de baixo ou 
+médio risco, não se aplicando a órgãos e a entidades da administração pública que não a tenham 
+assim classificado, de forma direta ou indireta, de acordo com os seguintes critérios:     (Incluído 
+pela Lei nº 14.195, de 2021) 
+I - direta, quando realizada pelo próprio órgão ou entidade da administração pública que procede à 
+lavratura; e     (Incluído pela Lei nº 14.195, de 2021) 
+
+ 
+ 
+ 
+54 
+www.g7juridico.com.br 
+ 
+II - indireta, quando o nível de risco aplicável decorre de norma hierarquicamente superior ou 
+subsidiária, por força de lei, desde que a classificação refira-se explicitamente à matéria sobre a qual 
+se procederá a lavratura.    (Incluído pela Lei nº 14.195, de 2021) 
+CAPÍTULO IV 
+DA ANÁLISE DE IMPACTO REGULATÓRIO 
+Art. 5º  As propostas de edição e de alteração de atos normativos de interesse geral de agentes 
+econômicos ou de usuários dos serviços prestados, editadas por órgão ou entidade da 
+administração pública federal, incluídas as autarquias e as fundações públicas, serão precedidas da 
+realização de análise de impacto regulatório, que conterá informações e dados sobre os possíveis 
+efeitos do ato normativo para verificar a razoabilidade do seu impacto econômico.   (Regulamento) 
+Parágrafo único.  Regulamento disporá sobre a data de início da exigência de que trata o caput deste 
+artigo e sobre o conteúdo, a metodologia da análise de impacto regulatório, os quesitos mínimos a 
+serem objeto de exame, as hipóteses em que será obrigatória sua realização e as hipóteses em que 
+poderá ser dispensada. 
+CAPÍTULO V 
+DAS ALTERAÇÕES LEGISLATIVAS E DISPOSIÇÕES FINAIS 
+Art. 6º  Fica extinto o Fundo Soberano do Brasil (FSB), fundo especial de natureza contábil e 
+financeira, vinculado ao Ministério da Economia, criado pela Lei nº 11.887, de 24 de dezembro de 
+2008.  
+Art. 7º  A Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), passa a vigorar com as seguintes 
+alterações:    
+“Art. 49-A.  A pessoa jurídica não se confunde com os seus sócios, associados, instituidores ou 
+administradores. 
+Parágrafo único. A autonomia patrimonial das pessoas jurídicas é um instrumento lícito de alocação 
+e segregação de riscos, estabelecido pela lei com a finalidade de estimular empreendimentos, para 
+a geração de empregos, tributo, renda e inovação em benefício de todos.” 
+“Art. 50.  Em caso de abuso da personalidade jurídica, caracterizado pelo desvio de finalidade ou 
+pela confusão patrimonial, pode o juiz, a requerimento da parte, ou do Ministério Público quando 
+lhe couber intervir no processo, desconsiderá-la para que os efeitos de certas e determinadas 
+relações de obrigações sejam estendidos aos bens particulares de administradores ou de sócios da 
+pessoa jurídica beneficiados direta ou indiretamente pelo abuso. 
+
+ 
+ 
+ 
+55 
+www.g7juridico.com.br 
+ 
+§ 1º  Para os fins do disposto neste artigo, desvio de finalidade é a utilização da pessoa jurídica com 
+o propósito de lesar credores e para a prática de atos ilícitos de qualquer natureza. 
+§ 2º Entende-se por confusão patrimonial a ausência de separação de fato entre os patrimônios, 
+caracterizada por: 
+I - cumprimento repetitivo pela sociedade de obrigações do sócio ou do administrador ou vice-versa; 
+II - transferência de ativos ou de passivos sem efetivas contraprestações, exceto os de valor 
+proporcionalmente insignificante; e 
+III - outros atos de descumprimento da autonomia patrimonial. 
+§ 3º  O disposto no caput e nos §§ 1º e 2º deste artigo também se aplica à extensão das obrigações 
+de sócios ou de administradores à pessoa jurídica. 
+§ 4º  A mera existência de grupo econômico sem a presença dos requisitos de que trata 
+o caput deste artigo não autoriza a desconsideração da personalidade da pessoa jurídica. 
+§ 5º  Não constitui desvio de finalidade a mera expansão ou a alteração da finalidade original da 
+atividade econômica específica da pessoa jurídica.” (NR) 
+“Art. 113. ...................................................................................................................... 
+§ 1º  A interpretação do negócio jurídico deve lhe atribuir o sentido que: 
+I - for confirmado pelo comportamento das partes posterior à celebração do negócio; 
+II - corresponder aos usos, costumes e práticas do mercado relativas ao tipo de negócio; 
+III - corresponder à boa-fé; 
+IV - for mais benéfico à parte que não redigiu o dispositivo, se identificável; e 
+V - corresponder a qual seria a razoável negociação das partes sobre a questão discutida, inferida 
+das demais disposições do negócio e da racionalidade econômica das partes, consideradas as 
+informações disponíveis no momento de sua celebração. 
+§ 2º  As partes poderão livremente pactuar regras de interpretação, de preenchimento de lacunas 
+e de integração dos negócios jurídicos diversas daquelas previstas em lei.” (NR) 
+“Art. 421.  A liberdade contratual será exercida nos limites da função social do contrato. 
+Parágrafo único. Nas relações contratuais privadas, prevalecerão o princípio da intervenção mínima 
+e a excepcionalidade da revisão contratual.” (NR) 
+“Art. 421-A.  Os contratos civis e empresariais presumem-se paritários e simétricos até a presença 
+de elementos concretos que justifiquem o afastamento dessa presunção, ressalvados os regimes 
+jurídicos previstos em leis especiais, garantido também que: 
+
+ 
+ 
+ 
+56 
+www.g7juridico.com.br 
+ 
+I - as partes negociantes poderão estabelecer parâmetros objetivos para a interpretação das 
+cláusulas negociais e de seus pressupostos de revisão ou de resolução; 
+II - a alocação de riscos definida pelas partes deve ser respeitada e observada; e 
+III - a revisão contratual somente ocorrerá de maneira excepcional e limitada.” 
+“Art. 980-A. ............................................................................................................... 
+.................................................................................................................................... 
+§ 7º  Somente o patrimônio social da empresa responderá pelas dívidas da empresa individual de 
+responsabilidade limitada, hipótese em que não se confundirá, em qualquer situação, com o 
+patrimônio do titular que a constitui, ressalvados os casos de fraude.” (NR) 
+“Art. 1.052.  .............................................................................................................. 
+§ 1º  A sociedade limitada pode ser constituída por 1 (uma) ou mais pessoas. 
+§ 2º  Se for unipessoal, aplicar-se-ão ao documento de constituição do sócio único, no que couber, 
+as disposições sobre o contrato social.” (NR) 
+“CAPÍTULO X 
+DO FUNDO DE INVESTIMENTO 
+‘Art. 1.368-C.  O fundo de investimento é uma comunhão de recursos, constituído sob a forma de 
+condomínio de natureza especial, destinado à aplicação em ativos financeiros, bens e direitos de 
+qualquer natureza. 
+§ 1º  Não se aplicam ao fundo de investimento as disposições constantes dos arts. 1.314 ao 1.358-
+A deste Código. 
+§ 2º  Competirá à Comissão de Valores Mobiliários disciplinar o disposto no caput deste artigo. 
+§ 3º  O registro dos regulamentos dos fundos de investimentos na Comissão de Valores Mobiliários 
+é condição suficiente para garantir a sua publicidade e a oponibilidade de efeitos em relação a 
+terceiros.’ 
+‘Art. 1.368-D.  O regulamento do fundo de investimento poderá, observado o disposto na 
+regulamentação a que se refere o § 2º do art. 1.368-C desta Lei, estabelecer: 
+I - a limitação da responsabilidade de cada investidor ao valor de suas cotas; 
+II - a limitação da responsabilidade, bem como parâmetros de sua aferição, dos prestadores de 
+serviços do fundo de investimento, perante o condomínio e entre si, ao cumprimento dos deveres 
+particulares de cada um, sem solidariedade; e 
+III - classes de cotas com direitos e obrigações distintos, com possibilidade de constituir patrimônio 
+segregado para cada classe. 
+
+ 
+ 
+ 
+57 
+www.g7juridico.com.br 
+ 
+§ 1º  A adoção da responsabilidade limitada por fundo de investimento constituído sem a limitação 
+de responsabilidade somente abrangerá fatos ocorridos após a respectiva mudança em seu 
+regulamento. 
+§ 2º  A avaliação de responsabilidade dos prestadores de serviço deverá levar sempre em 
+consideração os riscos inerentes às aplicações nos mercados de atuação do fundo de investimento 
+e a natureza de obrigação de meio de seus serviços. 
+§ 3º  O patrimônio segregado referido no inciso III do caput deste artigo só responderá por 
+obrigações vinculadas à classe respectiva, nos termos do regulamento.’ 
+‘Art. 1.368-E.  Os fundos de investimento respondem diretamente pelas obrigações legais e 
+contratuais por eles assumidas, e os prestadores de serviço não respondem por essas obrigações, 
+mas respondem pelos prejuízos que causarem quando procederem com dolo ou má-fé. 
+§ 1º  Se o fundo de investimento com limitação de responsabilidade não possuir patrimônio 
+suficiente para responder por suas dívidas, aplicam-se as regras de insolvência previstas nos arts. 
+955 a 965 deste Código. 
+§ 2º  A insolvência pode ser requerida judicialmente por credores, por deliberação própria dos 
+cotistas do fundo de investimento, nos termos de seu regulamento, ou pela Comissão de Valores 
+Mobiliários.’ 
+‘Art. 1.368-F.  O fundo de investimento constituído por lei específica e regulamentado pela 
+Comissão de Valores Mobiliários deverá, no que couber, seguir as disposições deste Capítulo.’” 
+Art. 8º O art. 85 da Lei nº 6.404, de 15 de dezembro de 1976, passa a vigorar com as seguintes 
+alterações:  
+“Art. 85.  ..................................................................................................... 
+§ 1º  A subscrição poderá ser feita, nas condições previstas no prospecto, por carta à instituição, 
+acompanhada das declarações a que se refere este artigo e do pagamento da entrada. 
+§ 2º  Será dispensada a assinatura de lista ou de boletim a que se refere o caput deste artigo na 
+hipótese de oferta pública cuja liquidação ocorra por meio de sistema administrado por entidade 
+administradora de mercados organizados de valores mobiliários.” (NR) 
+Art. 9º  O art. 4º da Lei nº 11.598, de 3 de dezembro de 2007, passa a vigorar acrescido do seguinte 
+§ 5º:  
+“Art. 4º  .......................................................................................................... 
+......................................................................................................................... 
+
+ 
+ 
+ 
+58 
+www.g7juridico.com.br 
+ 
+§ 5º  Ato do Poder Executivo federal disporá sobre a classificação mínima de atividades de baixo 
+risco, válida para todos os integrantes da Redesim, observada a Classificação Nacional de Atividades 
+Econômicas, hipótese em que a autodeclaração de enquadramento será requerimento suficiente, 
+até que seja apresentada prova em contrário.” (NR) 
+Art. 10.  A Lei nº 12.682, de 9 de julho de 2012, passa a vigorar acrescida do seguinte art. 2º-A:     
+“Art. 2º-A.  Fica autorizado o armazenamento, em meio eletrônico, óptico ou equivalente, de 
+documentos públicos ou privados, compostos por dados ou por imagens, observado o disposto 
+nesta Lei, nas legislações específicas e no regulamento. 
+§ 1º  Após a digitalização, constatada a integridade do documento digital nos termos estabelecidos 
+no regulamento, o original poderá ser destruído, ressalvados os documentos de valor histórico, cuja 
+preservação observará o disposto na legislação específica. 
+§ 2º  O documento digital e a sua reprodução, em qualquer meio, realizada de acordo com o 
+disposto nesta Lei e na legislação específica, terão o mesmo valor probatório do documento original, 
+para todos os fins de direito, inclusive para atender ao poder fiscalizatório do Estado. 
+§ 3º  Decorridos os respectivos prazos de decadência ou de prescrição, os documentos armazenados 
+em meio eletrônico, óptico ou equivalente poderão ser eliminados. 
+§ 4º  Os documentos digitalizados conforme o disposto neste artigo terão o mesmo efeito jurídico 
+conferido aos documentos microfilmados, nos termos da Lei nº 5.433, de 8 de maio de 1968, e de 
+regulamentação posterior. 
+§ 5º  Ato do Secretário de Governo Digital da Secretaria Especial de Desburocratização, Gestão e 
+Governo Digital do Ministério da Economia estabelecerá os documentos cuja reprodução conterá 
+código de autenticação verificável. 
+§ 6º  Ato do Conselho Monetário Nacional disporá sobre o cumprimento do disposto no § 1º deste 
+artigo, relativamente aos documentos referentes a operações e transações realizadas no sistema 
+financeiro nacional. 
+§ 7º  É lícita a reprodução de documento digital, em papel ou em qualquer outro meio físico, que 
+contiver mecanismo de verificação de integridade e autenticidade, na maneira e com a técnica 
+definidas pelo mercado, e cabe ao particular o ônus de demonstrar integralmente a presença de 
+tais requisitos. 
+§ 8º Para a garantia de preservação da integridade, da autenticidade e da confidencialidade de 
+documentos públicos será usada certificação digital no padrão da Infraestrutura de Chaves Públicas 
+Brasileira (ICP-Brasil).” 
+
+ 
+ 
+ 
+59 
+www.g7juridico.com.br 
+ 
+Art. 11.  O Decreto-Lei nº 9.760, de 5 de setembro de 1946, passa a vigorar com as seguintes 
+alterações:  
+“Art. 14. Da decisão proferida pelo Secretário de Coordenação e Governança do Patrimônio da 
+União da Secretaria Especial de Desestatização, Desinvestimento e Mercados do Ministério da 
+Economia será dado conhecimento aos recorrentes que, no prazo de 20 (vinte) dias, contado da 
+data de sua ciência, poderão interpor recurso, sem efeito suspensivo, dirigido ao superior 
+hierárquico, em última instância.” (NR) 
+“Art. 100. .................................................................................................................... 
+.................................................................................................................................... 
+§ 5º  Considerada improcedente a impugnação, a autoridade submeterá o recurso à autoridade 
+superior, nos termos estabelecidos em regulamento. 
+.............................................................................................................................” (NR) 
+“Art. 216.  O Ministro de Estado da Economia, diretamente ou por ato do Secretário Especial de 
+Desestatização, Desinvestimento e Mercados do Ministério da Economia, ouvido previamente o 
+Secretário de Coordenação e Governança do Patrimônio da União, editará os atos necessários à 
+execução do disposto neste Decreto-Lei.” (NR) 
+Art. 12.  O art. 1º da Lei nº 6.015, de 31 de dezembro de 1973, passa a vigorar acrescido do seguinte 
+§ 3º:     
+“Art. 1º  ........................................................................................................................ 
+...................................................................................................................................... 
+§ 3º  Os registros poderão ser escriturados, publicitados e conservados em meio eletrônico, 
+obedecidos os padrões tecnológicos estabelecidos em regulamento.” (NR) 
+Art. 13.  A Lei nº 10.522, de 19 de julho de 2002, passa a vigorar com as seguintes alterações:      
+“Art. 18-A.  Comitê formado de integrantes do Conselho Administrativo de Recursos Fiscais, da 
+Secretaria Especial da Receita Federal do Brasil do Ministério da Economia e da Procuradoria-Geral 
+da Fazenda Nacional editará enunciados de súmula da administração tributária federal, conforme o 
+disposto em ato do Ministro de Estado da Economia, que deverão ser observados nos atos 
+administrativos, normativos e decisórios praticados pelos referidos órgãos.” 
+“Art. 19. Fica a Procuradoria-Geral da Fazenda Nacional dispensada de contestar, de oferecer 
+contrarrazões e de interpor recursos, e fica autorizada a desistir de recursos já interpostos, desde 
+que inexista outro fundamento relevante, na hipótese em que a ação ou a decisão judicial ou 
+administrativa versar sobre: 
+
+ 
+ 
+ 
+60 
+www.g7juridico.com.br 
+ 
+..................................................................................................................................... 
+II - tema que seja objeto de parecer, vigente e aprovado, pelo Procurador-Geral da Fazenda 
+Nacional, que conclua no mesmo sentido do pleito do particular; 
+...................................................................................................................................... 
+IV - tema sobre o qual exista súmula ou parecer do Advogado-Geral da União que conclua no mesmo 
+sentido do pleito do particular; 
+V - tema fundado em dispositivo legal que tenha sido declarado inconstitucional pelo Supremo 
+Tribunal Federal em sede de controle difuso e tenha tido sua execução suspensa por resolução do 
+Senado Federal, ou tema sobre o qual exista enunciado de súmula vinculante ou que tenha sido 
+definido pelo Supremo Tribunal Federal em sentido desfavorável à Fazenda Nacional em sede de 
+controle concentrado de constitucionalidade; 
+VI - tema decidido pelo Supremo Tribunal Federal, em matéria constitucional, ou pelo Superior 
+Tribunal de Justiça, pelo Tribunal Superior do Trabalho, pelo Tribunal Superior Eleitoral ou pela 
+Turma Nacional de Uniformização de Jurisprudência, no âmbito de suas competências, quando: 
+a) for definido em sede de repercussão geral ou recurso     repetitivo; ou 
+b) não houver viabilidade de reversão da tese firmada em sentido desfavorável à Fazenda Nacional, 
+conforme critérios definidos em ato do Procurador-Geral da Fazenda Nacional; e 
+VII - tema que seja objeto de súmula da administração tributária federal de que trata o art. 18-A 
+desta Lei. 
+...................................................................................................................................... 
+§ 3º (Revogado); 
+§ 4º (Revogado); 
+§ 5º (Revogado); 
+....................................................................................................................................... 
+§ 7º (Revogado). 
+§ 8º  O parecer da Procuradoria-Geral da Fazenda Nacional que examina a juridicidade de 
+proposições normativas não se enquadra no disposto no inciso II do caput deste artigo. 
+§ 9º  A dispensa de que tratam os incisos V e VI do caput deste artigo poderá ser estendida a tema 
+não abrangido pelo julgado, quando a ele forem aplicáveis os fundamentos determinantes extraídos 
+do julgamento paradigma ou da jurisprudência consolidada, desde que inexista outro fundamento 
+relevante que justifique a impugnação em juízo. 
+
+ 
+ 
+ 
+61 
+www.g7juridico.com.br 
+ 
+§ 10.  O disposto neste artigo estende-se, no que couber, aos demais meios de impugnação às 
+decisões judiciais. 
+§ 11.  O disposto neste artigo aplica-se a todas as causas em que as unidades da Procuradoria-Geral 
+da Fazenda Nacional devam atuar na qualidade de representante judicial ou de autoridade coatora. 
+§ 12.  Os órgãos do Poder Judiciário e as unidades da Procuradoria-Geral da Fazenda Nacional 
+poderão, de comum acordo, realizar mutirões para análise do enquadramento de processos ou de 
+recursos nas hipóteses previstas neste artigo e celebrar negócios processuais com fundamento no 
+disposto no art. 190 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil). 
+§ 13.  Sem prejuízo do disposto no § 12 deste artigo, a Procuradoria-Geral da Fazenda Nacional 
+regulamentará a celebração de negócios jurídicos processuais em seu âmbito de atuação, inclusive 
+na cobrança administrativa ou judicial da dívida ativa da União.” (NR) 
+“Art. 19-A.  Os Auditores-Fiscais da Secretaria Especial da Receita Federal do Brasil não constituirão 
+os créditos tributários relativos aos temas de que trata o art. 19 desta Lei, observado: 
+I - o disposto no parecer a que se refere o inciso II do caput do art. 19 desta Lei, que será aprovado 
+na forma do art. 42 da Lei Complementar nº 73, de 10 de fevereiro de 1993, ou que terá 
+concordância com a sua aplicação pela Secretaria Especial da Receita Federal do Brasil do Ministério 
+da Economia; 
+II - o parecer a que se refere o inciso IV do caput do art. 19 desta Lei, que será aprovado na forma 
+do disposto no art. 40 da Lei Complementar nº 73, de 10 de fevereiro de 1993, ou que, quando não 
+aprovado por despacho do Presidente da República, terá concordância com a sua aplicação pelo 
+Ministro de Estado da Economia; ou 
+III - nas hipóteses de que tratam o inciso VI do caput e o § 9º do art. 19 desta Lei, a Procuradoria-
+Geral da Fazenda Nacional deverá manifestar-se sobre as matérias abrangidas por esses 
+dispositivos. 
+§ 1º  Os Auditores-Fiscais da Secretaria Especial da Receita Federal do Brasil do Ministério da 
+Economia adotarão, em suas decisões, o entendimento a que estiverem vinculados, inclusive para 
+fins de revisão de ofício do lançamento e de repetição de indébito administrativa. 
+§ 2º  O disposto neste artigo aplica-se, no que couber, aos responsáveis pela retenção de tributos 
+e, ao emitirem laudos periciais para atestar a existência de condições que gerem isenção de tributos, 
+aos serviços médicos oficiais.” 
+“Art. 19-B.  Os demais órgãos da administração pública que administrem créditos tributários e não 
+tributários passíveis de inscrição e de cobrança pela Procuradoria-Geral da Fazenda Nacional 
+
+ 
+ 
+ 
+62 
+www.g7juridico.com.br 
+ 
+encontram-se dispensados de constituir e de promover a cobrança com fundamento nas hipóteses 
+de dispensa de que trata o art. 19 desta Lei. 
+Parágrafo único.  A aplicação do disposto no caput deste artigo observará, no que couber, as 
+disposições do art. 19-A desta Lei.” 
+“Art. 19-C.  A Procuradoria-Geral da Fazenda Nacional poderá dispensar a prática de atos 
+processuais, inclusive a desistência de recursos interpostos, quando o benefício patrimonial 
+almejado com o ato não atender aos critérios de racionalidade, de economicidade e de eficiência. 
+§ 1º  O disposto no caput deste artigo inclui o estabelecimento de parâmetros de valor para a 
+dispensa da prática de atos processuais. 
+§ 2º  A aplicação do disposto neste artigo não implicará o reconhecimento da procedência do pedido 
+formulado pelo autor. 
+§ 3º  O disposto neste artigo aplica-se, inclusive, à atuação da Procuradoria-Geral da Fazenda 
+Nacional no âmbito do contencioso administrativo fiscal.” 
+ “Art. 19-D.  À Procuradoria-Geral da União, à Procuradoria-Geral Federal e à Procuradoria-Geral do 
+Banco Central do Brasil aplica-se, no que couber, o disposto nos arts. 19, 19-B e 19-C desta Lei, sem 
+prejuízo do disposto na Lei nº 9.469, de 10 de julho de 1997.    (Revogado pela Medida Provisória nº 
+1.090, de 2021)         (Revogado pela Lei nº 14.375, de 2022) 
+§ 1º  Aos órgãos da administração pública federal direta, representados pela Procuradoria-Geral da 
+União, e às autarquias e fundações públicas, representadas pela Procuradoria-Geral Federal ou pela 
+Procuradoria-Geral do Banco Central do Brasil, aplica-se, no que couber, o disposto no art. 19-B 
+desta Lei. 
+§ 2º  Ato do Advogado-Geral da União disciplinará o disposto neste artigo.” 
+“Art. 20.  Serão arquivados, sem baixa na distribuição, por meio de requerimento do Procurador da 
+Fazenda Nacional, os autos das execuções fiscais de débitos inscritos em dívida ativa da União pela 
+Procuradoria-Geral da Fazenda Nacional ou por ela cobrados, de valor consolidado igual ou inferior 
+àquele estabelecido em ato do Procurador-Geral da Fazenda Nacional. 
+..............................................................................................................................” (NR) 
+Art. 14.  A Lei nº 8.934, de 18 de novembro de 1994, passa a vigorar com as seguintes alterações:     
+“Art. 4º  O Departamento Nacional de Registro Empresarial e Integração (Drei) da Secretaria de 
+Governo Digital da Secretaria Especial de Desburocratização, Gestão e Governo Digital do Ministério 
+da Economia tem por finalidade: 
+......................................................................................................................... 
+
+ 
+ 
+ 
+63 
+www.g7juridico.com.br 
+ 
+Parágrafo único. O cadastro nacional a que se refere o inciso IX do caput deste artigo será mantido 
+com as informações originárias do cadastro estadual de empresas, vedados a exigência de 
+preenchimento de formulário pelo empresário ou o fornecimento de novos dados ou informações, 
+bem como a cobrança de preço pela inclusão das informações no cadastro nacional.” (NR) 
+“Art. 31.  Os atos decisórios serão publicados em sítio da rede mundial de computadores da junta 
+comercial do respectivo ente federativo.” (NR) 
+“Art. 32.  ...................................................................................................................... 
+§ 1º  Os atos, os documentos e as declarações que contenham informações meramente cadastrais 
+serão levados automaticamente a registro se puderem ser obtidos de outras bases de dados 
+disponíveis em órgãos públicos. 
+§ 2º  Ato do Departamento Nacional de Registro Empresarial e Integração definirá os atos, os 
+documentos e as declarações que contenham informações meramente cadastrais.” (NR) 
+“Art. 35.  ...................................................................................................................... 
+...................................................................................................................................... 
+VIII - (revogado). 
+Parágrafo único.  O registro dos atos constitutivos e de suas alterações e extinções ocorrerá 
+independentemente de autorização governamental prévia, e os órgãos públicos deverão ser 
+informados pela Rede Nacional para a Simplificação do Registro e da Legalização de Empresas e 
+Negócios (Redesim) a respeito dos registros sobre os quais manifestarem interesse.” (NR) 
+“Art. 41.  ..................................................................................................................... 
+I - .................................................................................................................................. 
+a) dos atos de constituição de sociedades anônimas; 
+........................................................................................................................ 
+Parágrafo único. Os pedidos de arquivamento de que trata o inciso I do caput deste artigo serão 
+decididos no prazo de 5 (cinco) dias úteis, contado da data de seu recebimento, sob pena de os atos 
+serem considerados arquivados, mediante provocação dos interessados, sem prejuízo do exame das 
+formalidades legais pela procuradoria.” (NR) 
+“Art. 42.  ...................................................................................................................... 
+§ 1º  .............................................................................................................................. 
+§ 2º  Os pedidos de arquivamento não previstos no inciso I do caput do art. 41 desta Lei serão 
+decididos no prazo de 2 (dois) dias úteis, contado da data de seu recebimento, sob pena de os atos 
+
+ 
+ 
+ 
+64 
+www.g7juridico.com.br 
+ 
+serem considerados arquivados, mediante provocação dos interessados, sem prejuízo do exame das 
+formalidades legais pela procuradoria. 
+§ 3º  O arquivamento dos atos constitutivos e de alterações não previstos no inciso I do caput do 
+art. 41 desta Lei terá o registro deferido automaticamente caso cumpridos os requisitos de: 
+I - aprovação da consulta prévia da viabilidade do nome empresarial e da viabilidade de localização, 
+quando o ato exigir; e 
+II - utilização pelo requerente do instrumento padrão estabelecido pelo Departamento Nacional de 
+Registro Empresarial e Integração (Drei) da Secretaria de Governo Digital da Secretaria Especial de 
+Desburocratização, Gestão e Governo Digital do Ministério da Economia. 
+§ 4º  O arquivamento dos atos de extinção não previstos no inciso I do caput do art. 41 desta Lei 
+terá o registro deferido automaticamente no caso de utilização pelo requerente do instrumento 
+padrão estabelecido pelo Drei. 
+§ 5º  Nas hipóteses de que tratam os §§ 3º e 4º do caput deste artigo, a análise do cumprimento 
+das formalidades legais será feita posteriormente, no prazo de 2 (dois) dias úteis, contado da data 
+do deferimento automático do registro. 
+§ 6º  Após a análise de que trata o § 5º deste artigo, a identificação da existência de vício acarretará: 
+I - o cancelamento do arquivamento, se o vício for insanável; ou 
+II - a observação do procedimento estabelecido pelo Drei, se o vício for sanável.” (NR) 
+“Art. 44.  ...................................................................................................................... 
+..................................................................................................................................... 
+III - Recurso ao Departamento Nacional de Registro Empresarial e Integração.” (NR) 
+“Art. 47.  Das decisões do plenário cabe recurso ao Departamento Nacional de Registro Empresarial 
+e Integração como última instância administrativa. 
+Parágrafo único. (Revogado).” (NR) 
+“Art. 54.  A prova da publicidade de atos societários, quando exigida em lei, será feita mediante 
+anotação nos registros da junta comercial à vista da apresentação da folha do Diário Oficial, em sua 
+versão eletrônica, dispensada a juntada da mencionada folha.” (NR) 
+“Art. 55.  Compete ao Departamento Nacional de Registro Empresarial e Integração propor a 
+elaboração da tabela de preços dos serviços pertinentes ao Registro Público de Empresas Mercantis, 
+na parte relativa aos atos de natureza federal, bem como especificar os atos a serem observados 
+pelas juntas comerciais na elaboração de suas tabelas locais. 
+§ 1º  ................................................................................................................. 
+
+ 
+ 
+ 
+65 
+www.g7juridico.com.br 
+ 
+§ 2º  É vedada a cobrança de preço pelo serviço de arquivamento dos documentos relativos à 
+extinção do registro do empresário individual, da empresa individual de responsabilidade limitada 
+(Eireli) e da sociedade limitada.” (NR) 
+“Art. 63.  ......................................................................................................... 
+§ 1º  A cópia de documento, autenticada na forma prevista em lei, dispensará nova conferência com 
+o documento original. 
+§ 2º  A autenticação do documento poderá ser realizada por meio de comparação entre o 
+documento original e a sua cópia pelo servidor a quem o documento seja apresentado. 
+§ 3º  Fica dispensada a autenticação a que se refere o § 1º do caput deste artigo quando o advogado 
+ou o contador da parte interessada declarar, sob sua responsabilidade pessoal, a autenticidade da 
+cópia do documento.” (NR) 
+“Art. 65-A.  Os atos de constituição, alteração, transformação, incorporação, fusão, cisão, dissolução 
+e extinção de registro de empresários e de pessoas jurídicas poderão ser realizados também por 
+meio de sistema eletrônico criado e mantido pela administração pública federal.” 
+Art. 15.  A Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 
+1943, passa a vigorar com as seguintes alterações:     
+“Art. 13.  ......................................................................................................... 
+....................................................................................................................... 
+§ 2º  A Carteira de Trabalho e Previdência Social (CTPS) obedecerá aos modelos que o Ministério da 
+Economia adotar. 
+§ 3º (Revogado). 
+§ 4º (Revogado).” (NR) 
+“Art. 14.  A CTPS será emitida pelo Ministério da Economia preferencialmente em meio eletrônico. 
+Parágrafo único. Excepcionalmente, a CTPS poderá ser emitida em meio físico, desde que: 
+I - nas unidades descentralizadas do Ministério da Economia que forem habilitadas para a emissão; 
+II - mediante convênio, por órgãos federais, estaduais e municipais da administração direta ou 
+indireta; 
+III - mediante convênio com serviços notariais e de registro, sem custos para a administração, 
+garantidas as condições de segurança das informações.” (NR) 
+“Art. 15.  Os procedimentos para emissão da CTPS ao interessado serão estabelecidos pelo 
+Ministério da Economia em regulamento próprio, privilegiada a emissão em formato eletrônico.” 
+(NR) 
+
+ 
+ 
+ 
+66 
+www.g7juridico.com.br 
+ 
+“Art. 16.  A CTPS terá como identificação única do empregado o número de inscrição no Cadastro 
+de Pessoas Físicas (CPF). 
+I - (revogado); 
+II - (revogado); 
+III - (revogado); 
+IV - (revogado). 
+Parágrafo único. (Revogado). 
+a) (revogada); 
+b) (revogada).” (NR) 
+“Art. 29.  O empregador terá o prazo de 5 (cinco) dias úteis para anotar na CTPS, em relação aos 
+trabalhadores que admitir, a data de admissão, a remuneração e as condições especiais, se houver, 
+facultada a adoção de sistema manual, mecânico ou eletrônico, conforme instruções a serem 
+expedidas pelo Ministério da Economia. 
+....................................................................................................................................... 
+§ 6º  A comunicação pelo trabalhador do número de inscrição no CPF ao empregador equivale à 
+apresentação da CTPS em meio digital, dispensado o empregador da emissão de recibo. 
+§ 7º  Os registros eletrônicos gerados pelo empregador nos sistemas informatizados da CTPS em 
+meio digital equivalem às anotações a que se refere esta Lei. 
+§ 8º  O trabalhador deverá ter acesso às informações da sua CTPS no prazo de até 48 (quarenta e 
+oito) horas a partir de sua anotação.” (NR) 
+“Art. 40.  A CTPS regularmente emitida e anotada servirá de prova: 
+................................................................................................................................... 
+II - (revogado); 
+.........................................................................................................................” (NR) 
+“Art. 74.  O horário de trabalho será anotado em registro de empregados. 
+§ 1º (Revogado). 
+§ 2º  Para os estabelecimentos com mais de 20 (vinte) trabalhadores será obrigatória a anotação da 
+hora de entrada e de saída, em registro manual, mecânico ou eletrônico, conforme instruções 
+expedidas pela Secretaria Especial de Previdência e Trabalho do Ministério da Economia, permitida 
+a pré-assinalação do período de repouso. 
+
+ 
+ 
+ 
+67 
+www.g7juridico.com.br 
+ 
+§ 3º  Se o trabalho for executado fora do estabelecimento, o horário dos empregados constará do 
+registro manual, mecânico ou eletrônico em seu poder, sem prejuízo do que dispõe o caput deste 
+artigo. 
+§ 4º  Fica permitida a utilização de registro de ponto por exceção à jornada regular de trabalho, 
+mediante acordo individual escrito, convenção coletiva ou acordo coletivo de trabalho.” (NR) 
+“Art. 135.  ................................................................................................................... 
+........................................................................................................................................ 
+§ 3º  Nos casos em que o empregado possua a CTPS em meio digital, a anotação será feita nos 
+sistemas a que se refere o § 7º do art. 29 desta Consolidação, na forma do regulamento, dispensadas 
+as anotações de que tratam os §§ 1º e 2º deste artigo.” (NR) 
+Art. 16.  O Sistema de Escrituração Digital das Obrigações Fiscais, Previdenciárias e Trabalhistas 
+(eSocial) será substituído, em nível federal, por sistema simplificado de escrituração digital de 
+obrigações previdenciárias, trabalhistas e fiscais.   
+Parágrafo único. Aplica-se o disposto no caput deste artigo às obrigações acessórias à versão digital 
+gerenciadas pela Receita Federal do Brasil do Livro de Controle de Produção e Estoque da Secretaria 
+Especial da Receita Federal do Brasil (Bloco K).    
+Art. 17. Ficam resguardados a vigência e a eficácia ou os efeitos dos atos declaratórios do 
+Procurador-Geral da Fazenda Nacional, aprovados pelo Ministro de Estado respectivo e editados 
+até a data de publicação desta Lei, nos termos do inciso II do caput do art. 19 da Lei nº 10.522, de 
+19 de julho de 2002.    
+Art. 18. A eficácia do disposto no inciso X do caput do art. 3º desta Lei fica condicionada à 
+regulamentação em ato do Poder Executivo federal, observado que:   
+I - para documentos particulares, qualquer meio de comprovação da autoria, integridade e, se 
+necessário, confidencialidade de documentos em forma eletrônica é válido, desde que escolhido de 
+comum acordo pelas partes ou aceito pela pessoa a quem for oposto o documento; e 
+II - independentemente de aceitação, o processo de digitalização que empregar o uso da certificação 
+no padrão da Infraestrutura de Chaves Públicas Brasileira (ICP-Brasil) terá garantia de integralidade, 
+autenticidade e confidencialidade para documentos públicos e privados. 
+Art. 19. Ficam revogados:     
+I - a Lei Delegada nº 4, de 26 de setembro de 1962; 
+II - os seguintes dispositivos do Decreto-Lei nº 73, de 21 de novembro de 1966: 
+a) inciso III do caput do art. 5º; e 
+
+ 
+ 
+ 
+68 
+www.g7juridico.com.br 
+ 
+b) inciso X do caput do art. 32; 
+III - a Lei nº 11.887, de 24 de dezembro de 2008; 
+IV - (VETADO); 
+V - os seguintes dispositivos da Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 
+5.452, de 1º de maio de 1943: 
+a) art. 17; 
+b) art. 20; 
+c) art. 21; 
+d) art. 25; 
+e) art. 26; 
+f) art. 30; 
+g) art. 31; 
+h) art. 32; 
+i) art. 33; 
+j) art. 34; 
+k) inciso II do art. 40; 
+l) art. 53; 
+m) art. 54; 
+n) art. 56; 
+o) art. 141; 
+p) parágrafo único do art. 415; 
+q) art. 417; 
+r) art. 419; 
+s) art. 420; 
+t) art. 421; 
+u) art. 422; e 
+v) art. 633; 
+VI - os seguintes dispositivos da Lei nº 8.934, de 18 de novembro de 1994: 
+a) parágrafo único do art. 2º; 
+b) inciso VIII do caput do art. 35; 
+c) art. 43; e 
+d) parágrafo único do art. 47. 
+
+ 
+ 
+ 
+69 
+www.g7juridico.com.br 
+ 
+ 

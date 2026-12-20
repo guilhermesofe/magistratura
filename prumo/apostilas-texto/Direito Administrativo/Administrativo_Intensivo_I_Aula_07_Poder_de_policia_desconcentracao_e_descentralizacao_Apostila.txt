@@ -1,0 +1,531 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+BARNEY BICHARA 
+DIREITO ADMINISTRATIVO 
+AULA 7 
+________________________________________________________________________________________
+ROTEIRO DE AULA 
+ 
+ 
+Sumário: 
+9. PODER DE POLÍCIA 
+A. Significado da Expressão:  
+B. Conceito (em sentido estrito): 
+C) Indelegabilidade 
+D. Prescrição administrativa 
+ORGANIZAÇÃO ADMINISTRATIVA 
+1. Concentração e desconcentração administrativa 
+2. Centralização e descentralização  
+3. Formas de descentralização 
+A. Descentralização geográfica ou territorial 
+B. Descentralização técnica, por serviços ou funcional 
+C. Descentralização por colaboração ou delegação 
+4. Formas de delegação 
+A. CONCESSÃO DE SERVIÇOS PÚBLICOS: 
+● 
+PERMISSÃO DE SERVIÇOS PÚBLICOS – LEI 8.987/1995 
+● 
+Autorização de Serviços Públicos 
+ 
+ 
+Bloco 1 
+ 
+Relembrando: 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+9. PODER DE POLÍCIA 
+ 
+A. Significado da Expressão:  
+A expressão “poder de polícia” aparece em diferentes sentidos e contextos. 
+ 
+1º. Sentido Amplo – poder de polícia se refere aos atos legislativos e aos atos administrativos que limitam 
+direitos relacionados a liberdades em favor do bem-comum.  
+● Isso é importante por conta da legalidade constitucional (art. 5º, II, CF). 
+● Exemplos: CTB (licença para dirigir), Estatuto da OAB. 
+O professor cita que o poder de punir da OAB é poder de polícia (e não poder disciplinar). 
+Embora o Estatuto da OAB fale em processo administrativo disciplinar, em verdade, é poder de polícia. 
+ 
+2º. Sentido Estrito – o poder de polícia se refere apenas aos atos administrativos que limitam direitos 
+individuais em favor do bem-comum.  
+✔ É a chamada polícia administrativa. 
+ 
+B. Conceito (em sentido estrito): 
+ 
+CTN, art. 78: “Considera-se poder de polícia atividade da administração pública que, limitando ou 
+disciplinando direito, interêsse ou liberdade, regula a prática de ato ou abstenção de fato, em razão de 
+intêresse público concernente à segurança, à higiene, à ordem, aos costumes, à disciplina da produção e do 
+mercado, ao exercício de atividades econômicas dependentes de concessão ou autorização do Poder Público, 
+à tranqüilidade pública ou ao respeito à propriedade e aos direitos individuais ou coletivos.” 
+ 
+✔ O CTN considera poder de polícia como sendo a atividade administrativa (sentido estrito) que limita, 
+condiciona, restringe o exercício do direito individual, ligado à liberdade e à propriedade, em favor do 
+bem comum.  
+✔ O Estado, o legislar, define o limite do direito. Se a pessoa age fora desses limites, há abuso do direito. 
+ 
+✔ Poder de polícia é a atividade da Administração Pública, baseada em ato de supremacia geral, 
+consistente em limitar, restringir e condicionar o exercício de direitos relacionados à liberdade e à 
+propriedade, para garantir a supremacia do interesse público sobre o particular. 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+C) Indelegabilidade 
+O poder de polícia possui várias características oriundas daquele que exerce poder (autoridade, supremacia, 
+cria obrigações etc.). 
+ 
+Obs.: O poder de polícia é discricionário. 
+✔ A discricionariedade no exercício do poder de polícia não corresponde à escolha entre agir e não agir, 
+eis que a Administração Pública tem o poder-dever de atuar. A discricionariedade está no modo de 
+exercer o poder de polícia quando a lei não fixa um único modo de atuação. 
+ 
+O poder de polícia é atividade administrativa e, como tal, possui competência comum (União, Estados, DF e 
+municípios, cada qual em seu âmbito de atuação). 
+ 
+• 
+ADI 1717 Não é possível a delegação do poder de polícia a pessoas jurídicas de direito privado 
+✔ O professor destaca que o Estado não pode delegar a pessoas jurídicas de direito privado a 
+competência para exercer poder de polícia. 
+✔ O exercício do poder de polícia requer prerrogativas públicas, somente podendo ser exercido segundo 
+o regime jurídico de direito público.  
+✔ Somente o regime jurídico de direito público comporta a autoridade e o poder para o exercício do 
+poder de polícia. 
+ 
+• 
+STJ: Não é possível a aplicação de sanções pecuniárias por sociedade de economia mista, facultado o 
+exercício do poder de polícia fiscalizatório. 
+ 
+✔ Segundo o STJ, alguns atos de consentimento não dependem de poderes para serem praticados, basta 
+que os requisitos legais sejam preenchidos. 
+✔ Passou-se a admitir à Administração a delegação do poder de polícia quando este fosse fiscalizador. 
+Isso porque o exercício do poder de polícia requer prerrogativas públicas, mas o ato de fiscalização 
+não exige poder e autoridade. 
+✔ Assim, definiu-se que os atos de polícia de fiscalização poderiam ser delegados a pessoas jurídicas de 
+direito privado.  
+Exemplo: fiscalização de velocidade em rodovias pode ser feita por empresas privadas. 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+✔ O professor destaca que os atos administrativos de polícia de consentimento e de fiscalização podem 
+ser delegados. 
+Obs.: Atos de consentimento são aqueles que aferem se o administrado possui os requisitos da lei 
+para exercer o direito. 
+ 
+Bloco 2 
+ 
+Atos materiais que antecedem ou sucedem o poder de polícia também podem ser delegados. 
+Exemplo 1: contrato administrativo com uma empresa privada para colocação de radares (anterior ao poder 
+de polícia). 
+Exemplo 2: a empresa importou bolsas falsas para o Brasil e elas foram apreendidas pela RFB. A destruição 
+desse produto é ato posterior que sucede o poder de polícia. 
+ 
+• 
+STJ: Não é possível a aplicação de sanções pecuniárias por sociedade de economia mista, facultado o 
+exercício do poder de polícia fiscalizatório. 
+ 
+• 
+TEMA 532 - É constitucional a delegação do poder de polícia, por meio de lei, a pessoas jurídicas de 
+direito privado integrantes da Administração Pública indireta de capital social majoritariamente 
+público que prestem exclusivamente serviço público de atuação própria do Estado e em regime não 
+concorrencial . 
+ 
+✔ Essa tese, segundo o professor, é muito delicada: 
+1º) Não é regra, mas sim casuísmo, pois o que foi dito na ADI 1717 é regra/premissa. O STJ, por sua 
+vez, faz uma conclusão (ato de polícia sancionatório não admite delegação). 
+O TEMA 532 é casuísmo e se aplica somente àquele caso. 
+2º) A tese confunde poder de polícia e serviço público. O professor destaca que ela trabalha com o 
+serviço público em sentido amplo (ver aula 1). 
+Obs.: o professor destaca que o município de BH criou uma sociedade de economia mista (BH Trans), 
+cuja função é exercer poder de polícia sobre o tráfego urbano da capital do estado. Diante disso, esse 
+caso chegou ao STJ  (STJ: Não é possível a aplicação de sanções pecuniárias por sociedade de economia 
+mista, facultado o exercício do poder de polícia fiscalizatório). Posteriormente, o STF, para este caso, 
+criou o TEMA 532. 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+D. Prescrição administrativa 
+No Direito Administrativo não existe a precisão técnica entre prescrição e decadência. 
+ 
+A expressão “prescrição administrativa” se refere à perda do poder de punir, ou seja, à perda do Estado de 
+exercer a autoridade de polícia. 
+ 
+✔ O Estado (ente competente) exerce o poder de polícia. Este deve ser exercido dentro do prazo 
+estabelecido, sob pena de prescrição administrativa. 
+ 
+Lei Federal 9.873/1.999, art. 1º, caput: “Prescreve em cinco anos a ação punitiva da Administração Pública 
+Federal, direta e indireta, no exercício do poder de polícia, objetivando apurar infração à legislação em vigor, 
+contados da data da prática do ato ou, no caso de infração permanente ou continuada, do dia em que tiver 
+cessado. 
+✔ A lei em questão é federal e, portanto, somente é válida para a União. 
+ 
+✔ Atenção: a prescrição administrativa não se confunde com a perda do direito de formular uma 
+pretensão perante o Poder Judiciário. 
+ 
+Atenção: o prazo de prescrição administrativa é de 5 anos, contados da data em que o fato ocorreu.  
+Exemplo: “A” possui uma madeireira que corta árvores indevidamente todos os dias. Neste caso, o prazo 
+prescricional se renova todos os dias e somente terá início no dia em que “A” parar de cortar as árvores. 
+ 
+✔ Atenção: Não confundir essa matéria com o poder disciplinar, pois, neste caso, o prazo começa a ser 
+contado da data do conhecimento do fato. 
+ 
+Lei Federal 9.873/1.999, art. 1º, §§: “§ 1º Incide a prescrição no procedimento administrativo paralisado por 
+mais de três anos, pendente de julgamento ou despacho, cujos autos serão arquivados de ofício ou mediante 
+requerimento da parte interessada, sem prejuízo da apuração da responsabilidade funcional decorrente da 
+paralisação, se for o caso. 
+§ 2º Quando o fato objeto da ação punitiva da Administração também constituir crime, a prescrição reger-se-
+á pelo prazo previsto na lei penal.” 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+✔ Após o início do procedimento administrativo de polícia, se o processo ficar parado por mais de 3 
+anos, haverá a prescrição. 
+✔ No caso de o fato cometido também constituir crime, a prescrição reger-se-á pelo prazo previsto na 
+lei penal. 
+ 
+STJ: “O prazo prescricional para as ações administrativas punitivas desenvolvidas por Estados e Municípios, 
+quando não existir legislação local específica, é quinquenal, conforme previsto no art. 1º do Decreto n. 
+20.910/32, sendo inaplicáveis as disposições contidas na Lei n. 9.873/99, cuja incidência limita-se à 
+Administração Pública Federal Direta e Indireta.” 
+ 
+Bloco 3 
+ 
+ORGANIZAÇÃO ADMINISTRATIVA 
+O objeto do Direito Administrativo é a Administração Pública. 
+ 
+Ao estudar a Administração Pública, foi possível verificar que ela comporta dois sentidos: sentido objetivo 
+(material) e sentido subjetivo (formal). 
+● 
+Em sentido subjetivo, essa expressão se refere aos sujeitos encarregados da atividade administrativa.  
+● 
+Em sentido objetivo, essa expressão se refere à atividade administrativa, uma das funções essenciais 
+do Estado. 
+ 
+Estudar a organização da administração é estudar a organização dos sujeitos (Adm. Direta e Adm. indireta) e 
+da atividade (concentração e desconcentração administrativa). 
+ 
+1. Concentração e desconcentração administrativa 
+ 
+O Estado legisla, julga e administra. Diante disso, o Estado decide como ele organiza o exercício da atividade 
+administrativa (quem decide, segundo o professor, é quem governa). 
+ 
+Conforme já estudado, o governo dirige e a Administração executa. 
+✔ A atividade de governo/política não se confundem com a atividade administrativa.  
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+✔ A lei é resultado da atuação desses dois órgãos independentes. 
+✔ O Estado decide, por meio de lei (cuja iniciativa é do Executivo),como será a organização da 
+Administração. 
+✔ A organização da atividade administrativa pode ser feita de forma concentrada ou desconcentrada. 
+Quem decide é o governo.  
+ 
+Concentração e desconcentração administrativas são expressões que se referem, respectivamente, à reunião 
+de competências ou à repartição de competências entre órgãos de uma mesma pessoa.  
+● 
+Órgão se cria ou se extingue por lei. Assim, para que haja concentração ou desconcentração, é 
+necessária uma lei. 
+● 
+Concentrar significa reunir competências entre órgãos internos de uma mesma pessoa.  
+● 
+Desconcentrar é repartir competências entre órgãos internos de uma mesma pessoa. 
+A. Concentração: é a reunião das competências administrativas em alguns órgãos. O resultado da 
+concentração é a extinção de órgãos públicos. 
+ 
+● 
+Toda a concentração gera a extinção de órgãos.  
+Exemplo: No governo Bolsonaro, o Ministério da Fazenda, o Ministério do Comércio e o Ministério do 
+Planejamento se fundiram para formar o Ministério da Economia. A isso se dá o nome de concentração 
+administrativa. 
+● 
+A concentração depende de lei, pois órgão somente é criado ou extinto por meio de lei. 
+ 
+B. Desconcentração: é a repartição das competências entre órgãos de uma mesma pessoa. O resultado da 
+desconcentração é a criação de órgãos. 
+Exemplo: no governo Lula, houve a desconcentração do Ministério da Educação em dois: Ministério da 
+Educação e Ministério da cultura. 
+ 
+Tanto para concentrar quanto para desconcentrar, há necessidade de lei específica. Isso porque órgão se cria 
+e se extingue por lei específica. 
+ 
+2. Centralização e descentralização  
+ 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+A. Centralização: o próprio Estado, por meio de órgãos internos, exerce a função administrativa (forma 
+centralizada). 
+ 
+B. Descentralização: o Estado transfere para outra pessoa o encargo de exercer a função administrativa. 
+● 
+Na descentralização, há uma pluralidade de pessoas: há o Estado (titular da atividade administrativa) 
+e mais uma outra pessoa. 
+● 
+O Estado decide como descentraliza e, nesse caso, ele para de ser responsável pela atividade. 
+ 
+A partir do momento em que o Estado decide descentralizar, ou seja, transferir para outra pessoa o encargo 
+de exercer a função administrativa, ele tem que escolher uma forma de descentralizar. 
+● 
+O Estado descentraliza a atividade administrativa quando ele não tem interesse em prestá-la. Quando 
+isso ocorre, a responsabilidade também é transferida a outra pessoa. 
+ 
+Bloco 4 
+ 
+3. Formas de descentralização 
+A doutrina, no geral, aponta 3 formas de descentralização administrativa:  Descentralização geográfica ou 
+territorial; Descentralização técnica, por serviços ou funcional; e Descentralização por colaboração ou 
+delegação. 
+ 
+O professor explica que o Estado é a União, Estados, DF e municípios, cada um dentro de suas competências. 
+A União exerce a atividade administrativa de competência dela (art. 21 da CF1). Neste caso, a União pode 
+escolher se exerce a atividade por meio dos seus órgãos internos (centralização) ou se descentraliza. Caso 
+ 
+1 CF, art. 21: “Compete à União: 
+I - manter relações com Estados estrangeiros e participar de organizações internacionais; 
+II - declarar a guerra e celebrar a paz; 
+III - assegurar a defesa nacional; 
+IV - permitir, nos casos previstos em lei complementar, que forças estrangeiras transitem pelo território nacional ou nele 
+permaneçam temporariamente; 
+V - decretar o estado de sítio, o estado de defesa e a intervenção federal; 
+VI - autorizar e fiscalizar a produção e o comércio de material bélico; 
+VII - emitir moeda; 
+VIII - administrar as reservas cambiais do País e fiscalizar as operações de natureza financeira, especialmente as de 
+crédito, câmbio e capitalização, bem como as de seguros e de previdência privada; 
+IX - elaborar e executar planos nacionais e regionais de ordenação do território e de desenvolvimento econômico e social; 
+X - manter o serviço postal e o correio aéreo nacional; 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+escolha descentralizar, pode ocorrer: (i) criação de pessoa jurídica para assumir a descentralização (exemplo: 
+criação da Funai) ou (ii) transferir a atividade para pessoa que já existe. 
+ 
+A. Descentralização geográfica ou territorial 
+ 
+XI - explorar, diretamente ou mediante autorização, concessão ou permissão, os serviços de telecomunicações, nos 
+termos da lei, que disporá sobre a organização dos serviços, a criação de um órgão regulador e outros aspectos 
+institucionais;            (Redação dada pela Emenda Constitucional nº 8, de 15/08/95:) 
+XII - explorar, diretamente ou mediante autorização, concessão ou permissão: 
+a) os serviços de radiodifusão sonora, e de sons e imagens;             (Redação dada pela Emenda Constitucional nº 8, de 
+15/08/95:) 
+b) os serviços e instalações de energia elétrica e o aproveitamento energético dos cursos de água, em articulação com os 
+Estados onde se situam os potenciais hidroenergéticos; 
+c) a navegação aérea, aeroespacial e a infra-estrutura aeroportuária; 
+d) os serviços de transporte ferroviário e aquaviário entre portos brasileiros e fronteiras nacionais, ou que transponham 
+os limites de Estado ou Território; 
+e) os serviços de transporte rodoviário interestadual e internacional de passageiros; 
+f) os portos marítimos, fluviais e lacustres; 
+XIII - organizar e manter o Poder Judiciário, o Ministério Público do Distrito Federal e dos Territórios e a Defensoria Pública 
+dos Territórios;              (Redação dada pela Emenda Constitucional nº 69, de 2012)        (Produção de efeito) 
+XIV - organizar e manter a polícia civil, a polícia penal, a polícia militar e o corpo de bombeiros militar do Distrito Federal, 
+bem como prestar assistência financeira ao Distrito Federal para a execução de serviços públicos, por meio de fundo 
+próprio;            (Redação dada pela Emenda Constitucional nº 104, de 2019) 
+XV - organizar e manter os serviços oficiais de estatística, geografia, geologia e cartografia de âmbito nacional; 
+XVI - exercer a classificação, para efeito indicativo, de diversões públicas e de programas de rádio e televisão; 
+XVII - conceder anistia; 
+XVIII - planejar e promover a defesa permanente contra as calamidades públicas, especialmente as secas e as inundações; 
+XIX - instituir sistema nacional de gerenciamento de recursos hídricos e definir critérios de outorga de direitos de seu 
+uso;         (Regulamento) 
+XX - instituir diretrizes para o desenvolvimento urbano, inclusive habitação, saneamento básico e transportes urbanos; 
+XXI - estabelecer princípios e diretrizes para o sistema nacional de viação; 
+XXII - executar os serviços de polícia marítima, aeroportuária e de fronteiras;            (Redação dada pela Emenda 
+Constitucional nº 19, de 1998) 
+XXIII - explorar os serviços e instalações nucleares de qualquer natureza e exercer monopólio estatal sobre a pesquisa, a 
+lavra, o enriquecimento e reprocessamento, a industrialização e o comércio de minérios nucleares e seus derivados, 
+atendidos os seguintes princípios e condições: 
+a) toda atividade nuclear em território nacional somente será admitida para fins pacíficos e mediante aprovação do 
+Congresso Nacional; 
+b) sob regime de permissão, são autorizadas a comercialização e a utilização de radioisótopos para pesquisa e uso 
+agrícolas e industriais;        (Redação dada pela Emenda Constitucional nº 118, de 2022) 
+c) sob regime de permissão, são autorizadas a produção, a comercialização e a utilização de radioisótopos para pesquisa 
+e uso médicos;          (Redação dada pela Emenda Constitucional nº 118, de 2022) 
+d) a responsabilidade civil por danos nucleares independe da existência de culpa;                 (Redação dada pela Emenda 
+Constitucional nº 49, de 2006) 
+XXIV - organizar, manter e executar a inspeção do trabalho; 
+XXV - estabelecer as áreas e as condições para o exercício da atividade de garimpagem, em forma associativa. 
+XXVI - organizar e fiscalizar a proteção e o tratamento de dados pessoais, nos termos da lei.  (Incluído pela Emenda 
+Constitucional nº 115, de 2022)” 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+Na descentralização geográfica ou territorial, o Estado cria uma pessoa jurídica de direito público (diversa 
+dele). O Estado transfere a essa pessoa jurídica a competência administrativa genérica e a limita a um 
+território, o qual é definido em lei. 
+ 
+● 
+Quando o Estado cria uma pessoa jurídica de direito público, tudo o que ele pode fazer, no exercício 
+da função administrativa, a pessoa criada também pode, pois o regime jurídico é o mesmo. 
+● 
+O Estado dá a essa pessoa jurídica de direito público a competência administrativa genérica, ou seja, 
+essa pessoa pode exercer todas as atividades administrativas que o Estado exerce.   
+● 
+A competência administrativa genérica é limitada a um território. Assim sendo, a lei define um 
+território e, dentro dele, quem exerce a função administrativa é a pessoa jurídica de direito público 
+criada. 
+ 
+Obs. 1: Para Maria Sylvia Zanella Di Pietro, os territórios previstos na CF se encaixam nessa forma de 
+descentralização. 
+ 
+Obs. 2: Para José dos Santos Carvalho Filho, essa forma de descentralização não existe no Brasil.   
+Segundo ele, a criação de territórios prevista na CF não se encaixa nesse conceito. Para o autor, 
+descentralização geográfica é uma hipótese doutrinária de descentralização não contemplada no Direito 
+positivo brasileiro. Para ele, esse tipo de descentralização é próprio de Estados unitários. 
+Quando a CF previu a possibilidade de a União criar territórios, estabeleceu que o território com mais de 100 
+mil habitantes poderia legislar (existência de Câmara Legislativa). Logo, se o território pode legislar, nos termos 
+da CF, definitivamente não é hipótese de descentralização administrativa, pois esta não envolve a função 
+legislativa. 
+ 
+Obs.: Os territórios não integram a Adm. Pública indireta. 
+ 
+B. Descentralização técnica, por serviços ou funcional 
+ 
+Na descentralização técnica, por serviços ou funcional, o Estado cria uma outra pessoa jurídica de direito 
+público ou privado (diferente dele). Neste caso, o Estado transfere à pessoa criada a titularidade e a execução 
+da atividade administrativa, mas atribui a essa entidade uma capacidade administrativa específica, 
+denominada de princípio da especialidade. 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+A pessoa jurídica criada pode ser de direito público (quando a atividade requer prerrogativas públicas para ser 
+executada – Exemplo: poder de polícia de meio ambiente) ou de direito privado (quando a atividade a ser 
+exercida não exigir prerrogativas públicas para ser executada – Exemplo: serviço público de educação).  
+O Estado transfere à pessoa jurídica criada a titularidade e a execução da atividade administrativa, com 
+capacidade administrativa específica. 
+● 
+Capacidade administrativa específica corresponde ao princípio da especialidade. Neste caso, o Estado 
+cria a pessoa para desempenhar uma atividade específica. 
+ 
+Obs.1:  A criação das pessoas jurídicas da Administração Pública indireta se encaixa nessa forma de 
+descentralização. Isso porque o Estado está transferindo para as pessoas da administração indireta a atividade 
+administrativa. 
+ 
+ 
+C. Descentralização por colaboração ou delegação 
+Nesse caso, o Estado não cria nenhuma pessoa jurídica. O Estado transfere, para pessoa que já existe, apenas 
+a execução da atividade administrativa.  
+ 
+Bloco 5 
+ 
+4. Formas de delegação 
+Quando se fala em formas de delegação, o Estado está descentralizando a atividade administrativa para outra 
+pessoa que já existe. Neste caso, o Estado transfere apenas a execução da atividade administrativa. 
+ 
+São formas de delegação: 
+A. Concessão de Serviços Públicos 
+B. Permissão de Serviços Públicos 
+C. Autorização de Serviços Públicos 
+ 
+A. CONCESSÃO DE SERVIÇOS PÚBLICOS: 
+● 
+A concessão pode ser comum ou especial (PPP – parceria público privada). 
+● 
+Esses temas serão estudados em outra aula específica. 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+A concessão de serviços públicos é contrato e, portanto, sempre é precedida de licitação (concorrência ou 
+diálogo competitivo) e tem prazo.  
+ 
+1º. Concessão Comum de Serviços Públicos – LEI 8.987/95 
+A concessão comum é regida pela Lei 8.987/95. 
+A concessão comum pode ser de: 
+● 
+Concessão de Serviços Públicos (art. 2º, II da Lei 8.987/95) 
+● 
+Concessão de Obra Pública (art. 2º, III da Lei 8.987/95) 
+ 
+2º. Concessão Especial de Serviços Públicos – LEI 11.079/04 
+A concessão especial de serviços públicos é regida pela Lei 11.079/04. 
+ 
+A concessão especial pode ser: 
+● 
+PPP Patrocinada (art. 2º, §1º, Lei 11.079/04). 
+● 
+PPP Administrativa (art. 2º, §2º, Lei 11.079/04). 
+ 
+Na concessão comum, o concessionário assume a execução do serviço público delegado por sua conta e risco, 
+sendo remunerado por cobrança de tarifa/preço público. Exemplo: telefonia e pedágios. 
+ 
+Na concessão especial, o poder público e a empresa concessionária dividem o risco do contrato. Isso é 
+estabelecido por meio das cláusulas do contrato. 
+ 
+ 
+● 
+PERMISSÃO DE SERVIÇOS PÚBLICOS – LEI 8.987/1995 
+Esse tema também será estudado posteriormente. 
+ 
+Lei 8.987/95, art. 2º, IV: “PERMISSÃO DE SERVIÇO PÚBLICO: a delegação, a título precário, mediante licitação, 
+da prestação de serviços públicos, feita pelo poder concedente à pessoa física ou jurídica que demonstre 
+capacidade para seu desempenho, por sua conta e risco.” 
+ 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+A permissão de serviços públicos também é contrato administrativo, precedida de licitação (a lei não 
+estabeleceu a modalidade). Podem participar dele a pessoa física ou jurídica. 
+Na permissão de serviços públicos, o permissionário assume a execução do contrato por sua conta e risco. 
+A permissão de serviços públicos não tem prazo. 
+ 
+Lei 8.987/95, art. 40 – “A PERMISSÃO DE SERVIÇO PÚBLICO será formalizada mediante contrato de adesão, 
+que observará os termos desta Lei, das demais normas pertinentes e do edital de licitação, inclusive quanto à 
+precariedade e à revogabilidade unilateral do contrato pelo poder concedente. 
+Parágrafo único. Aplica-se às permissões o disposto nesta Lei.” 
+ 
+ 
+● 
+Autorização de Serviços Públicos 
+ 
+Autorização de serviços públicos é ato administrativo unilateral. 
+● 
+Ato administrativo: se é ato administrativo, não requer licitação. A licitação é utilizada para contratos. 
+● 
+Unilateral: somente depende da manifestação de vontade da Administração. 
+● 
+Trata-se de ato discricionário e precário. 
+ 
+Exemplo: é competência da União autorizar ou não a transmissão de onda de rádio. 
+ 
+C. 
+Autorização Públicos 
+OBS: Concessão, permissão e autorização de uso de bem público. 
+ 
+Atenção: o professor destaca que o aluno não deve confundir concessão, permissão e autorização de serviços 
+públicos (formas de delegação) da concessão, permissão e autorização de uso de bem público. 
+ 
+Autorização é ato administrativo unilateral, pois somente depende da Administração; discricionário e precário. 
+Mas o professor pede cuidado, pois existe a autorização de serviços públicos (forma de delegação) e 
+autorização de uso de bem público. Além disso, existe a autorização enquanto ato administrativo de polícia 
+(exemplo: autorização para porte de arma). 

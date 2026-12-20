@@ -1,0 +1,963 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO II 
+RENATO BRASILEIRO 
+DIREITO PROCESSUAL PENAL 
+AULA 9 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+Sumário 
+4. DESCLASSIFICAÇÃO. 
+4.1. Desclassificação X Desqualificação. 
+4.2. Nova Classificação. 
+4.3. Procedimento a ser Observado pelo Juiz Singular Competente. 
+4.4. Infração Conexa. 
+4.5. Situação do Acusado preso Frente à Desclassificação. 
+4.6. Recurso Adequado. 
+4.7. Conflito de competência suscitado pelo Juízo Singular Competente. 
+5. ABSOLVIÇÃO SUMÁRIA. 
+5.1. Causas de Absolvição Sumária. 
+5.2. Infração Conexa. 
+5.3. Coisa Julgada. 
+5.4. Recurso Adequado. 
+6. PRONÚNCIA. 
+6.1. Pressupostos. 
+6.2. Regra Probatória. 
+6.3. Natureza Jurídica. 
+6.4. Fundamentação. 
+6.5. Conteúdo da Pronúncia. 
+6.6. Infrações Conexas. 
+6.7. Constatação do Envolvimento de Outras Pessoas. 
+6.8. Efeitos da Pronúncia. 
+6.9. Decretação da Prisão Preventiva ou Imposição de Medidas Cautelares Diversas da Prisão. 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+6.10. Intimação do acusado acerca da Pronúncia. 
+7. DESAFORAMENTO. 
+Competência para julgamento do pedido de desaforamento 
+LEGITIMADOS PARA O REQUERIMENTO. 
+MOMENTO PARA O DESAFORAMENTO. 
+HIPÓTESES QUE AUTORIZAM O DESAFORAMENTO. 
+CRIMES CONEXOS E COAUTORES. 
+COMARCA (OU SUBSEÇÃO JUDICIÁRIA) PARA A QUAL O PROCESSO SERÁ DESAFORADO. 
+EFEITO SUSPENSIVO.  
+RECURSOS. 
+REAFORAMENTO. 
+ 
+Bloco 01:  
+TRIBUNAL DO JÚRI 
+4. DESCLASSIFICAÇÃO. 
+Ocorre quando o juiz sumariante entender que a imputação não versa sobre crime doloso contra a vida.  
+ 
+CPP 
+Art. 419. Quando o juiz se convencer, em discordância com a acusação, da existência de crime diverso dos 
+referidos no § 1º do art. 74 deste Código e não for competente para o julgamento, remeterá os autos ao juiz 
+que o seja. (Redação dada pela Lei nº 11.689, de 2008) 
+Parágrafo único. Remetidos os autos do processo a outro juiz, à disposição deste ficará o acusado preso. 
+(Incluído pela Lei nº 11.689, de 2008) 
+ 
+Exemplo: promotor que oferece denúncia pelo crime de homicídio quando se trata de infanticídio - nesse caso, 
+o juiz opta pela pronúncia da genitora pelo crime previsto no art. 123 do CP. 
+ 
+No tribunal do júri, a desclassificação ocorre quando fica entendido que o crime não é doloso contra a vida. 
+ 
+O exemplo acima não se trata de desclassificação porque o homicídio e o infanticídio são crimes dolosos contra 
+a vida. 
+ 
+4.1. Desclassificação X Desqualificação. 
+A desqualificação ocorre quando qualificadoras são excluídas da pronúncia pelo juiz sumariante. É uma 
+medida excepcional. 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+4.2. Nova Classificação. 
+Ao proferir a decisão de desclassificação, o juiz sumariante deve se abster de fixar nova classificação (evita o 
+pré julgamento) e se limitar a demonstrar a ausência de animus necandi (é a vontade de matar; o dolo do 
+crime de homicídio). 
+ 
+É possível que seja realizada a desclassificação para crime mais grave.  
+ 
+4.3. Procedimento a ser observado pelo Juiz Singular Competente. 
+Ao proferir a decisão de desclassificação, o juiz sumariante encaminha os autos para outro juiz, com exceção 
+das varas únicas.  
+ 
+Ao receber os autos, o outro juiz deve ouvir as partes? 
+- 1ª corrente: não precisa ouvir as partes; 
+- 2ª corrente: as partes devem ser ouvidas, respeitando o contraditório e a ampla defesa. 
+ 
+4.4. Infração Conexa. 
+A infração conexa segue a sorte do principal. 
+ 
+CPP 
+Art. 81. Verificada a reunião dos processos por conexão ou continência, ainda que no processo da sua 
+competência própria venha o juiz ou tribunal a proferir sentença absolutória ou que desclassifique a infração 
+para outra que não se inclua na sua competência, continuará competente em relação aos demais processos. 
+Parágrafo único. Reconhecida inicialmente ao júri a competência por conexão ou continência, o juiz, se vier a 
+desclassificar a infração ou impronunciar ou absolver o acusado, de maneira que exclua a competência do júri, 
+remeterá o processo ao juízo competente. 
+ 
+4.5. Situação do Acusado preso Frente à Desclassificação. 
+O acusado preso não necessariamente será colocado em liberdade, ele fica à disposição do novo juiz 
+competente. 
+ 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+Nesse caso, ao receber os autos, para que o acusado permaneça preso, o juiz competente deve proferir 
+decisão fundamentada.  
+ 
+4.6. Recurso Adequado. 
+O RESE é o recurso adequado. Ele pode ser interposto pelo MP, pelo querelante e pelo assistente de acusação. 
+ 
+Existe controvérsia em relação a possibilidade do assistente de acusação interpor RESE. O entendimento 
+predominante é no sentido de ser possível. 
+ 
+É possível que o RESE seja interposto pela defesa no caso de desclassificação para crime mais grave. 
+ 
+CPP 
+Art. 581. Caberá recurso, no sentido estrito, da decisão, despacho ou sentença: (...) 
+II - que concluir pela incompetência do juízo; 
+ 
+4.7. Conflito de competência suscitado pelo Juízo Singular Competente. 
+O juiz que recebe os autos do juiz sumariante que realizou a desclassificação do crime pode suscitar conflito 
+de competência negativo caso entenda que também não é competente? 
+ 
+- 1ª corrente: não é possível porque já houve a preclusão da matéria; 
+ 
+- 2ª corrente: é possível - se trata de competência absoluta (não se submete à preclusão) e o conflito de 
+competência é analisado pela Câmara Especial do TJ (e não uma Câmara qualquer do TJ) - posição que 
+prevalece. 
+ 
+Bloco 02: 
+5. ABSOLVIÇÃO SUMÁRIA. 
+A absolvição está prevista no procedimento comum e no procedimento do tribunal do júri ao final da primeira 
+fase. 
+ 
+CPP 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+Art. 415. O juiz, fundamentadamente, absolverá desde logo o acusado, quando: (Redação dada pela Lei nº 
+11.689, de 2008) 
+I – provada a inexistência do fato; (Redação dada pela Lei nº 11.689, de 2008) 
+II – provado não ser ele autor ou partícipe do fato; (Redação dada pela Lei nº 11.689, de 2008) 
+III – o fato não constituir infração penal; (Redação dada pela Lei nº 11.689, de 2008) (atipicidade formal ou 
+especial) 
+IV – demonstrada causa de isenção de pena ou de exclusão do crime. (Redação dada pela Lei nº 11.689, de 
+2008) 
+Parágrafo único. Não se aplica o disposto no inciso IV do caput deste artigo ao caso de inimputabilidade 
+prevista no caput do art. 26 do Decreto-Lei no 2.848, de 7 de dezembro de 1940 – Código Penal, salvo quando 
+esta for a única tese defensiva. (Incluído pela Lei nº 11.689, de 2008) 
+ 
+5.1. Causas de Absolvição Sumária. 
+- Quando provada a inexistência do fato; 
+- Quando provada a negativa de autoria ou de participação; 
+- Quando o fato não constituir infração penal; 
+- Causa excludente de ilicitude ou de culpabilidade;  
+- Inimputável do art. 26, caput, do CP. 
+ 
+CP 
+Art. 26 - É isento de pena o agente que, por doença mental ou desenvolvimento mental incompleto ou 
+retardado, era, ao tempo da ação ou da omissão, inteiramente incapaz de entender o caráter ilícito do fato ou 
+de determinar-se de acordo com esse entendimento. (Redação dada pela Lei nº 7.209, de 11.7.1984) 
+ 
+O procedimento do tribunal do júri admite a absolvição sumária imprópria (aquela que gera a medida de 
+segurança do inimputável).  
+ 
+Para que seja possível a absolvição sumária imprópria, ela deve ser a única tese defensiva do inimputável. 
+ 
+5.2. Infração Conexa. 
+A infração conexa segue a sorte do principal. 
+ 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+5.3. Coisa Julgada. 
+A absolvição sumária faz coisa julgada formal e material - se equipara a sentença absolutória. 
+ 
+5.4. Recurso Adequado. 
+- Antes da Lei 11.689/08: RESE 
+Antiga redação do art. 581, VI, do CPP: 
+Art. 581. Caberá recurso, no sentido estrito, da decisão, despacho ou sentença: (…) 
+VI - que absolver o réu, nos casos do art. 411; (Revogado pela Lei nº 11.689, de 2008) 
+ 
+CPP 
+Art. 574. Os recursos serão voluntários, excetuando-se os seguintes casos, em que deverão ser interpostos, 
+de ofício, pelo juiz: 
+I - da sentença que conceder habeas corpus; 
+II - da que absolver desde logo o réu com fundamento na existência de circunstância que exclua o crime ou 
+isente o réu de pena, nos termos do art. 411. (revogado tacitamente pela Lei 11.689/08) 
+ 
+- Depois da Lei 11.689/08: apelação - pode ser interposta pelo MP, querelante, assistente da acusação e o 
+acusado/defensor. 
+ 
+O acusado e seu defensor podem apresentar apelação contra a absolvição sumária no caso de ser mais 
+benéfico ir para júri (exemplo: para conseguir coisa julgada no cível a absolvição sumária deveria ter sido 
+proferida com base na inexistência do fato, mas o juiz fundamentou a decisão na excludente de ilicitude ). 
+ 
+De acordo com o art. 574, II, a absolvição sumária é objeto de recurso de ofício. Contudo, a maioria da doutrina 
+entende que esse inciso foi revogado tacitamente pela Lei 11.689/08 porque não houve menção expressa a 
+sua subsistência. 
+ 
+ 
+Art. 416. Contra a sentença de impronúncia ou de absolvição sumária caberá apelação. (Redação dada pela 
+Lei nº 11.689, de 2008) 
+ 
+MP/GO 2024 (FGV) José responde, em juízo, pela prática dos crimes de homicídio qualificado (feminicídio) e 
+de descumprimento de medida protetiva – conexos –, em concurso material. Finda a instrução probatória na 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+primeira fase do procedimento bifásico inerente ao Tribunal do Júri, há a apresentação de alegações finais 
+orais pelo Ministério Público e pela defesa técnica. O Parquet, requer, em síntese, a pronúncia do acusado. A 
+defesa, por sua vez, traz à baila a tese de insuficiência probatória e, subsidiariamente, alega, e comprova, a 
+inimputabilidade do acusado, o qual, ao tempo da ação, era inteiramente incapaz de entender o caráter ilícito 
+dos fatos, em razão de doença mental grave. À luz do acervo probatório produzido, o juiz, titular de Vara 
+Criminal com competência exclusiva de Tribunal do Júri, se convence que há prova da existência dos fatos e 
+indícios suficientes de autoria, malgrado a inimputabilidade do réu seja cabal. Nesse cenário, considerando as 
+disposições do Código de Processo Penal, é correto afirmar que o juiz deverá: 
+(A) absolver sumariamente o acusado José em relação ao homicídio qualificado e declinar da competência 
+para o julgamento do crime de descumprimento de medida protetiva. 
+(B) pronunciar o acusado José em relação ao homicídio qualificado e absolvê-lo sumariamente no que se refere 
+ao crime de descumprimento de medida protetiva. 
+(C) absolver sumariamente o acusado José em relação ao homicídio qualificado e ao crime de descumprimento 
+de medida protetiva. 
+(D) impronunciar o acusado José em relação ao homicídio qualificado e ao crime de descumprimento de 
+medida protetiva. 
+(E) pronunciar o acusado José em relação ao homicídio qualificado e ao crime de descumprimento de medida 
+protetiva. 
+GABARITO: E 
+ 
+Bloco 03: 
+6. PRONÚNCIA. 
+A pronúncia ocorre quando o juiz sumariante está convencido da materialidade e da presença de indícios 
+suficientes de autoria. 
+ 
+Ela não é sinônimo de condenação, se trata de um juízo de admissibilidade. 
+ 
+CPP 
+Art. 413. O juiz, fundamentadamente, pronunciará o acusado, se convencido da materialidade do fato e da 
+existência de indícios suficientes de autoria ou de participação. (Redação dada pela Lei nº 11.689, de 2008) 
+ 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+Ao tratar da materialidade, a palavra “convencido” do art. 413 traz a ideia de certeza - utilizada como prova 
+semiplena - , ao passo que em relação à autoria bastam “indícios suficientes de autoria”.  
+ 
+6.1. Pressupostos: art. 413 do CPP. 
+ 
+Obs. 1: (im) possibilidade de a pronúncia estar lastreada tão somente em elementos informativos colhidos na 
+fase investigatória ou em depoimentos indiretos (‘hearsay’ – ouvir dizer); 
+ 
+O juiz sumariante não pode formar seu convencimento exclusivamente em de elemento de informação 
+colhido durante a fase investigatória - exemplo: depoimento indireto.   
+ 
+A prova é produzida em contraditório judicial, ao passo que o elemento de informativo é colhido na fase 
+investigatória. 
+ 
+Os tribunais superiores entendem que o art. 155 pode ser aplicado à decisão de pronúncia. 
+ 
+Cuidado: os tribunais superiores admitem a utilização exclusiva de elemento de informação colhido durante a 
+fase investigatória nos crimes relacionados a grupo de extermínio. 
+ 
+CPP 
+Art. 155. O juiz formará sua convicção pela livre apreciação da prova produzida em contraditório judicial, não 
+podendo fundamentar sua decisão exclusivamente nos elementos informativos colhidos na investigação, 
+ressalvadas as provas cautelares, não repetíveis e antecipadas. 
+Parágrafo único. Somente quanto ao estado das pessoas serão observadas as restrições estabelecidas na lei 
+civil. 
+ 
+No sentido de que é ilegal a pronúncia fundamentada exclusivamente em elementos informativos colhidos na 
+investigação preliminar: STF, 2ª Turma, HC 180.144/GO, Rel. Min. Celso de Mello, DJe 22/10/2020; STJ, 6ª 
+Turma, HC 589.270-GO, Rel. Min. Sebastião Reis Júnior, j. 23.02.2021; STJ, 6ª Turma, REsp 1.373.356/BA, Rel. 
+Min. Rogerio Schietti Cruz, j. 20/04/2017, DJe 28/04/2017. 
+ 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+No sentido de não admitir o juízo positivo de pronúncia sem lastro em prova produzida sob o crivo judicial: 
+STJ, 6ª Turma, HC 341.072/RS, Rel. Min. Maria Thereza de Assis Moura, DJe 29/4/2016; STJ, 6ª Turma, REsp 
+1.254.296/RS, Rel. Min. Rogerio Schietti Cruz, DJe 2/2/2016.  
+ 
+Com entendimento diverso, admitindo a pronúncia do acusado com base em indícios derivados do inquérito 
+policial, sem que isso represente afronta ao art. 155 do CPP: STJ, 6ª Turma, HC 547.442/MT, Min. Nefi 
+Cordeiro, DJe 15/4/2020; STJ, 5ª Turma, HC 314.454/SC, Min. Ribeiro Dantas, DJe 17/2/2017. 
+ 
+Atente-se para o distinguishing realizado pela 6ª Turma no julgamento do AgRg no HC 810.692/RJ (Rel. Min. 
+Sebastião Reis Júnior, j. 11.09.2023, DJe 14.09.2023), quando se entendeu que circunstâncias excepcionais do 
+caso concreto teriam o condão de justificar a inexistência de prova direta do delito: in casu, nenhuma 
+testemunha ocular fora ouvida perante o juízo, devido ao fato de todas as pessoas da comunidade terem 
+medo ou pavor dos denunciados, que integravam um grupo extremamente temido por todos, visto que agiam, 
+habitualmente, como grupo de extermínio, matando “sem medo nenhum de represália por parte da polícia”, 
+de “cara limpa”. 
+ 
+STJ: “Embora a jurisprudência do STJ considere insuficiente o testemunho indireto para fundamentar a 
+condenação pelo Tribunal do Júri, excepcionalmente, a especificidade do caso, em que a comunidade teme os 
+acusados, envolvidos com o tráfico de drogas, com atuação habitual na região, razão pela qual as pessoas que 
+presenciaram o crime não se dispuseram a testemunhar perante as autoridades policiais e judiciais, merece 
+um distinguishing”. (STJ, 5ª Turma, AgRg no REsp 2.192.889-MG, Rel. Min. Reynaldo Soares da Fonseca, j. 
+18.03.2025). 
+ 
+Teses de Recurso Especial Repetitivo fixadas no tema n. 1.260: 1. A pronúncia não pode se basear, 
+exclusivamente, em elementos informativos do inquérito, ressalvadas as exceções contidas na parte final do 
+155, caput, do CPP (provas cautelares, não repetíveis e antecipadas); 2. O testemunho indireto ou de ouvir 
+dizer é prova lícita e admissível no ordenamento jurídico brasileiro, mas, mesmo se produzido em juízo, não é 
+suficiente, por si só, para atingir o standard probatório exigido para a decisão de pronúncia; 3. Em contextos 
+de intimidação da prova, criminalidade organizada, facções criminosas, silenciamento imposto à vítima ou à 
+testemunha e outras hipóteses objetivamente demonstradas de irrepetibilidade ou dificuldade substancial de 
+produção da prova direta, o testemunho indireto qualificado poderá assumir maior relevo probatório, desde 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+que submetido a controle judicial estrito e não dissociado das garantias do contraditório e da ampla defesa”. 
+Paradigma: STJ, 3ª Seção, REsp 2.048.687/BA, Rel. Min. Reynaldo Soares da Fonseca, j. 12.08.2026). 
+ 
+ 
+ 
+30º Concurso Procurador da República (2022). Assinale a alternativa correta: 
+a. De acordo com o art. 155 do CPP, é absolutamente vedada a condenação com base exclusivamente nos 
+elementos de informação e provas do inquérito policial, que servem apenas para amparar a denúncia ou a 
+queixa; 
+b. De acordo com o art. 155 do CPP, os elementos de informação e provas do inquérito policial não podem ser 
+usados na sentença penal condenatória ou na sentença de pronúncia, podendo apenas ser utilizados em favor 
+do réu (in dubio pro reo), para atenuar a pena, anular o processo ou absolvê-lo; 
+c. Os elementos de informação e provas do inquérito podem autorizar ou subsidiar a sentença penal, ainda 
+que em caráter excepcional, a favor ou contra o réu. A decisão de pronúncia não poderá amparar-se, 
+exclusivamente, nos elementos de informação do inquérito policial, segundo a jurisprudência do STJ; 
+d. Com o advento da Lei n. 13.964, de 2019, que revogou expressamente o art. 12 do CPP, o inquérito policial 
+não poderá mais instruir a denúncia ou a queixa. O inquérito poderá, no entanto, ser consultado para fins de 
+decretação ou revogação de medidas cautelares, aí incluídas as prisões preventivas ou temporárias decretadas 
+durante o inquérito ou processo. 
+GABARITO: C 
+ 
+6.2. Regra Probatória. 
+- 1ª corrente: aplica-se o princípio do in dubio pro societate no âmbito do júri; 
+- 2ª corrente: a regra de julgamento aplicada à pronúncia e a sentença é o in dubio pro reo. 
+ 
+STF: É certo que, para a pronúncia, não se exige certeza além da dúvida razoável, diferentemente do que 
+necessário para a condenação. Contudo, a submissão de um acusado a julgamento pelo tribunal do júri 
+pressupõe a existência de lastro probatório consistente no sentido da tese acusatória, ou seja, requer-se um 
+standard probatório um pouco inferior, mas, ainda assim, dependente da preponderância de provas 
+incriminatórias. Logo, constatada a preponderância de provas no sentido da não participação de determinado 
+acusado na prática de um crime doloso contra a vida, a impronúncia é de rigor. Aliás, ainda que se reconheça 
+a existência de estado de dúvida diante de lastro probatório que contenha elementos incriminatórios e 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+absolutórios, igualmente a impronúncia se impõe. Isso porque, se houver dúvida sobre a preponderância de 
+provas, deve ser aplicado o in dubio pro reo, e não o in dubio pro societate, cuja aplicação não tem qualquer 
+amparo constitucional ou legal, e tem o condão de acarretar o completo desvirtuamento das premissas 
+racionais de valoração da prova e desvirtuar o sistema bifásico do procedimento do júri brasileiro, esvaziando 
+a própria função da decisão de pronúncia. (STF, 2ª Turma, ARE 1.067.392/CE, Rel. Min. Gilmar Mendes, j. 
+26/03/2019). 
+ 
+6.3. Natureza Jurídica. 
+A pronúncia é uma decisão interlocutória mista não terminativa. 
+ 
+É uma decisão interlocutória porque não analisa o mérito; é mista por colocar fim a uma fase procedimental; 
+não terminativa por não encerrar o processo. 
+ 
+Bloco 03: 
+6.4. Fundamentação. 
+A pronúncia deve ser fundamentada, sob pena de nulidade. 
+ 
+Não deve haver excessos, evitando-se assim indesejada influência sobre os jurados.  
+ 
+O excesso de fundamentação é chamado pela doutrina de “eloquência acusatória”. 
+ 
+Consequência da eloquência acusatória:  
+- Alguns doutrinadores que entendem que ela deixou de ser causa de nulidade com a reforma realizada em 
+2008, vez que a pronúncia deixou de ser lida como argumento de autoridade; crítica: o jurado recebe cópia da 
+pronúncia. 
+ 
+- O STJ passou a admitir em alguns julgados o envelopamento da pronúncia (Resp. 982.033), que consiste em 
+lacrar a decisão de pronúncia nos autos para que os jurados não sejam influenciados por eventual eloquência 
+acusatória. Obs.: essa possibilidade não foi aceita pelo STF. 
+ 
+- Nulidade: há controvérsia sobre a natureza absoluta (a nulidade relativa depende da comprovação do 
+prejuízo). 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+Obs.: os tribunais superiores entendem que a eloquência acusatória não é aplicada à sentença condenatória - 
+Resp. 1.315.619. 
+ 
+CPP 
+Art. 413. O juiz, fundamentadamente, pronunciará o acusado, se convencido da materialidade do fato e da 
+existência de indícios suficientes de autoria ou de participação. (Redação dada pela Lei nº 11.689, de 2008) 
+§ 1º A fundamentação da pronúncia limitar-se-á à indicação da materialidade do fato e da existência de 
+indícios suficientes de autoria ou de participação, devendo o juiz declarar o dispositivo legal em que julgar 
+incurso o acusado e especificar as circunstâncias qualificadoras e as causas de aumento de pena. (Incluído pela 
+Lei nº 11.689, de 2008) 
+ 
+6.5. Conteúdo da Pronúncia. 
+O juiz deve fazer menção ao: 
+- Tipo penal; 
+ 
+- Tipo penal por extensão: normas previstas no CP que ampliam a abrangência do tipo penal. 
+Exemplo: “A” empresta sua arma para “B” matar sua esposa; nesse caso, “A” responde pelo crime com base 
+no art. 29 do CP. 
+ 
+São exemplos de tipo penal por extensão a tentativa - art. 14, II, do CP, a omissão penalmente relevante - art. 
+13, §2º, do CP e o concurso de agentes - art. 29 do CP). 
+ 
+- Qualificadoras e majorantes. 
+ 
+- Elementos que não Devem Constar da Pronúncia:  
+- Causas de diminuição de pena (exemplo: homicídio privilegiado).  
+- Agravantes e atenuantes 
+-  
+6.6. Infrações Conexas. 
+As infrações conexas seguem a sorte do principal.  
+ 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+Uma vez pronunciado o acusado, o júri exercerá força atrativa em relação aos crimes conexos/continentete. 
+ 
+6.7. Constatação do envolvimento de outras pessoas. 
+O juiz deve determinar o retorno dos autos ao MP. 
+ 
+O MP pode aditar a denúncia ou oferecer nova denúncia - art. 80 do CPP. 
+ 
+CPP 
+Art. 417. Se houver indícios de autoria ou de participação de outras pessoas não incluídas na acusação, o juiz, 
+ao pronunciar ou impronunciar o acusado, determinará o retorno dos autos ao Ministério Público, por 15 
+(quinze) dias, aplicável, no que couber, o art. 80 deste Código. (Redação dada pela Lei nº 11.689, de 2008) 
+ 
+CPP 
+Art. 80. Será facultativa a separação dos processos quando as infrações tiverem sido praticadas em 
+circunstâncias de tempo ou de lugar diferentes, ou, quando pelo excessivo número de acusados e para não 
+lhes prolongar a prisão provisória, ou por outro motivo relevante, o juiz reputar conveniente a separação. 
+ 
+Bloco 05:  
+6.8. Efeitos da pronúncia. 
+1) Submissão do acusado a julgamento perante o Tribunal do Júri; 
+ 
+2) Limitação da acusação em plenário (correlação entre pronúncia e quesitação); 
+Se o acusado é denunciado por homicídio simples existe um limite para acusação - ela não pode ir além dessa 
+capitulação. 
+ 
+Por outro lado, uma causa de diminuição de pena pode ser suscitada pela defesa mesmo que não conste na 
+decisão de pronúncia. 
+ 
+CPP 
+Art. 482. O Conselho de Sentença será questionado sobre matéria de fato e se o acusado deve ser absolvido. 
+(Redação dada pela Lei nº 11.689, de 2008) 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+Parágrafo único. Os quesitos serão redigidos em proposições afirmativas, simples e distintas, de modo que 
+cada um deles possa ser respondido com suficiente clareza e necessária precisão. Na sua elaboração, o 
+presidente levará em conta os termos da pronúncia ou das decisões posteriores que julgaram admissível a 
+acusação, do interrogatório e das alegações das partes. (Incluído pela Lei nº 11.689, de 2008) 
+ 
+3) Preclusão das nulidades relativas não arguidas até a pronúncia: 
+ 
+CPP 
+Art. 593. Caberá apelação no prazo de 5 (cinco) dias: (Redação dada pela Lei nº 263, de 23.2.1948) 
+(...) 
+III - das decisões do Tribunal do Júri, quando: (Redação dada pela Lei nº 263, de 23.2.1948) 
+a) ocorrer nulidade posterior à pronúncia; (Redação dada pela Lei nº 263, de 23.2.1948) 
+(...) 
+ 
+4) Interrupção da prescrição; 
+A decisão de pronúncia interrompe a prescrição, mesmo em caso de desclassificação. 
+ 
+CP 
+Art. 117 - O curso da prescrição interrompe-se: (Redação dada pela Lei nº 7.209, de 11.7.1984) 
+(...) 
+II - pela pronúncia; (Redação dada pela Lei nº 7.209, de 11.7.1984) 
+ 
+Súmula 191 do STJ: A pronúncia é causa interruptiva da prescrição, ainda que o tribunal do júri venha a 
+desclassificar o crime. 
+ 
+5) Preclusão da decisão de pronúncia e sua imodificabilidade. 
+Regra: com a preclusão da decisão de pronúncia ela se torna imodificável. 
+ 
+Exceção: circunstância superveniente que altera a classificação do crime. 
+Exemplo: “A” atira em “B”, que fica em estado vegetativo no hospital. “A” é denunciado e pronunciado por 
+tentativa de homicídio, mas após a preclusão da decisão de pronúncia “B” vem a falecer, ficando constatado 
+que a morte possui relação com os disparos - nesse caso, a decisão de pronúncia pode ser modificada.  
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+CPP 
+Art. 421. Preclusa a decisão de pronúncia, os autos serão encaminhados ao juiz presidente do Tribunal do Júri. 
+(Redação dada pela Lei nº 11.689, de 2008) 
+§ 1º Ainda que preclusa a decisão de pronúncia, havendo circunstância superveniente que altere a 
+classificação do crime, o juiz ordenará a remessa dos autos ao Ministério Público. (Incluído pela Lei nº ‘11.689, 
+de 2008) 
+(...) 
+ 
+6.9. Decretação da Prisão Preventiva ou Imposição de Medidas Cautelares Diversas da Prisão por ocasião 
+da pronúncia ou da sentença condenatória. 
+ 
+- Antigamente: prisão decorrente de pronúncia ou de sentença condenatória recorrível = as duas decisões 
+tinham como consequência automática a prisão do acusado se reincidente ou com maus antecedentes. 
+ 
+Atualmente, não há falar em prisão cautelar automática - deve sempre haver fundamentação (preso/solto). 
+ 
+CPP 
+Art. 413. O juiz, fundamentadamente, pronunciará o acusado, se convencido da materialidade do fato e da 
+existência de indícios suficientes de autoria ou de participação. (Redação dada pela Lei nº 11.689, de 2008) 
+(...) 
+§ 3º O juiz decidirá, motivadamente, no caso de manutenção, revogação ou substituição da prisão ou medida 
+restritiva de liberdade anteriormente decretada e, tratando-se de acusado solto, sobre a necessidade da 
+decretação da prisão ou imposição de quaisquer das medidas previstas no Título IX do Livro I deste Código. 
+(Incluído pela Lei nº 11.689, de 2008) 
+ 
+- Acusado preso: estando o acusado preso preventivamente por ocasião da pronúncia ou de sentença 
+condenatória recorrível deve permanecer preso, salvo se deixar de existir a hipótese que autorizava sua prisão 
+- a fundamentação é obrigatória. 
+ 
+- Acusado solto:  o acusado deve permanecer solto, salvo se houver motivo para sua prisão preventiva - a 
+fundamentação é obrigatória. 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+6.10. Intimação do acusado acerca da Pronúncia. 
+- Antes de 2008: a intimação pessoal era a regra em caso de crime inafiançável. Não era cabível a intimação 
+do edital - se o acusado não era encontrado, o processo era paralisado mas a prescrição não (crise de 
+instância). 
+ 
+- Antiga redação do art. 413 do CPP: 
+Art. 413. O processo não prosseguirá até que o réu seja intimado da sentença de pronúncia. 
+Parágrafo único. Se houver mais de um réu, somente em relação ao que for intimado prosseguirá o feito. 
+ 
+- Antiga redação do art. 414 do CPP:  
+Art. 414. A intimação da sentença de pronúncia, se o crime for inafiançável, será sempre feita ao réu 
+pessoalmente. 
+ 
+- Antiga redação do art. 451, § 1°: 
+Art. 451. Não comparecendo o réu ou o acusador particular, com justa causa, o julgamento será adiado para 
+a seguinte sessão periódica, se não puder realizar-se na que estiver em curso. 
+§ 1º Se se tratar de crime afiançável, e o não-comparecimento do réu ocorrer sem motivo legítimo, far-se-á o 
+julgamento à sua revelia. 
+ 
+- Depois da Lei 11.689/08: atualmente, o acusado solto que não é encontrado pode ser intimado por edital 
+em caso de crime afiançável ou não. 
+ 
+Contudo, o acusado preso deve ser intimado pessoalmente. 
+ 
+Direito intertemporal: o parágrafo único do art. 420 foi inserido em 2008 e pode ser aplicado a todos os 
+processos já em andamento e paralisados - a doutrina entende se tratar de norma de aplicação imediata. 
+ 
+CPP 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+Art. 420. A intimação da decisão de pronúncia será feita: (Redação dada pela Lei nº 11.689, de 2008) 
+I – pessoalmente ao acusado, ao defensor nomeado e ao Ministério Público; (Incluído pela Lei nº 11.689, de 
+2008) 
+II – ao defensor constituído, ao querelante e ao assistente do Ministério Público, na forma do disposto no § 
+1o do art. 370 deste Código. (Incluído pela Lei nº 11.689, de 2008) 
+CPP, art. 420 (...) 
+Parágrafo único. Será intimado por edital o acusado solto que não for encontrado. (Incluído pela Lei nº 11.689, 
+de 2008) 
+ 
+- Prazo para o Edital. 
+A doutrina entende que se o crime é anterior à Lei 9.271/96 o art. 366 do CPP não pode ser aplicado. Nesse 
+caso, não é possível que sua intimação da decisão de pronúncia seja realizada por edital porque ele já foi 
+citado por edital e com isso o processo correria sem que ele tivesse conhecimento da acusação. 
+ 
+CPP 
+Art. 361. Se o réu não for encontrado, será citado por edital, com o prazo de 15 (quinze) dias. 
+Art. 366. Se o acusado, citado por edital, não comparecer, nem constituir advogado, ficarão suspensos o 
+processo e o curso do prazo prescricional, podendo o juiz determinar a produção antecipada das provas 
+consideradas urgentes e, se for o caso, decretar prisão preventiva, nos termos do disposto no art. 312. 
+(Redação dada pela Lei nº 9.271, de 17.4.1996) 
+ 
+- Direito intertemporal: 
+STJ: “(...) A lei nova aplica-se imediatamente na instrução criminal em curso, em decorrência do princípio 
+estampado no brocardo jurídico tempus regit actum, respeitando-se, contudo, a eficácia jurídica dos atos 
+processuais já constituídos. A nova redação conferida aos arts. 420, parágrafo único, e 457, ambos do CPP não 
+pode ser aplicada aos processos submetidos ao rito escalonado do Júri, em que houve a citação por edital e o 
+réu não compareceu em juízo ou constituiu advogado para defendê-lo, os fatos apurados ocorreram antes da 
+Lei n.º 9.271/96 e ocorreu a paralisação do feito, decorrente da regra anterior inscrita no art. 414 do CPP. Os 
+princípios constitucionais do devido processo legal - em seus consectários do contraditório e da ampla defesa 
+- impossibilitam que um acusado seja condenado pelo Conselho de Sentença sem nunca ter tomado 
+conhecimento da acusação. Hipótese dos autos em que a conduta delituosa imputada ao paciente ocorreu 
+em 06.01.1992. Não tendo ele sido citado pessoalmente da acusação, por consequência também não poderia 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+ser intimado da pronúncia por edital. Ordem concedida”. (STJ, 5ª Turma, HC 172.382/RJ, Rel. Min. Gilson Dipp, 
+DJe 15/06/2011). 
+ 
+TJ/MS 2023 (FGV) Em sentença de pronúncia, o magistrado fundamenta a decisão, entre outros argumentos, 
+com o seguinte trecho: “pela dinâmica dos fatos, é possível verificar que Aristobaldo, com ânimo homicida e 
+por motivo fútil, matou Márcio”. Diante dessa hipótese, e com fundamento na jurisprudência do Superior 
+Tribunal de Justiça, é correto afirmar que: 
+(A) a sentença é válida, uma vez que não houve excesso de linguagem ou juízo de valor sobre a conduta do 
+réu; 
+(B) a sentença é inválida, uma vez que houve juízo de certeza sobre a acusação, podendo a decisão ser 
+envelopada ou desentranhada para fins de saneamento processual; 
+(C) o recurso adequado contra a sentença de pronúncia é a apelação, sendo também cabível habeas corpus 
+contra o excesso de linguagem; 
+(D) a sentença é inválida, devendo ser anulada pelo Tribunal na análise da apelação contra a pronúncia, não 
+sendo suficiente o envelopamento para fins de saneamento processual; 
+(E) a sentença é inválida, bem como os atos consecutivos, em razão do juízo conclusivo sobre a conduta do 
+réu, motivo pelo qual é necessária a prolatação de outra sentença de pronúncia. 
+GABARITO: E 
+ 
+MP-MG 2023. Analise as seguintes assertivas, relativas ao rito aplicável aos crimes dolosos contra a vida e 
+assinale a alternativa CORRETA: 
+I. A absolvição sumária, na fase da pronúncia, é admitida, com base na inimputabilidade, apenas quando esta 
+seja a tese única ou a principal. 
+II. Não sendo localizado o acusado solto para a sua intimação da sentença de pronúncia, atualmente se admite 
+– diferentemente do que originalmente previa o Código de Processo Penal, em relação aos crimes 
+inafiançáveis – sua intimação por edital. 
+III. Havendo na sessão de julgamento pluralidade de réus e recusas, e impondo a insuficiência do número de 
+jurados aceitos a separação dos processos, o critério de precedência no julgamento, segundo o Código de 
+Processo Penal, será achar-se o acusado preso. 
+IV. No plenário do júri, o assistente falará depois do Ministério Público; se, porém, tiver sido a ação proposta 
+pelo querelante, falará o Ministério Público depois dele, salvo quando tenha seu representante retomado a 
+ação como parte principal. 
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+A) Apenas o item IV é verdadeiro. 
+B) Os itens I, II, III e IV são verdadeiros. 
+C) Apenas os itens II, III e IV são verdadeiros. 
+D) Apenas os itens II e IV são verdadeiros. 
+Gabarito: D 
+ 
+(CESPE - JUIZ SUBSTITUTO - TJ/AM-2016) Com base no entendimento pacificado dos tribunais superiores, é 
+correto afirmar que o excesso de linguagem comprovadamente existente na decisão de pronúncia ocasiona 
+(A) a proibição da entrega de cópia da decisão de pronúncia aos jurados que eventualmente a requisitarem. 
+(B) a nulidade absoluta da decisão de pronúncia e dos atos processuais subsequentes, independentemente de 
+demonstração de prejuízo causado ao réu. 
+(C) a nulidade relativa da decisão de pronúncia e dos atos processuais subsequentes, se demonstrado prejuízo 
+ao réu. 
+(D) a proibição da leitura da decisão de pronúncia pela acusação durante o julgamento no plenário do júri, 
+para evitar que os jurados sejam influenciados. 
+(E) o desentranhamento e envelopamento da decisão de pronúncia, providência adequada e suficiente para 
+cessar a ilegalidade e contemplar o princípio da economia processual. 
+Gabarito: B 
+ 
+(VUNESP – JUIZ SUBSTITUTO - TJ/SP- 2017) A decisão de pronúncia 
+(A) deve apenas indicar a materialidade do fato e a existência de indícios suficientes de autoria ou de 
+participação, cabendo ao juiz declarar o dispositivo legal em que julgar incurso o acusado, sem especificação 
+ou manifestação sobre as qualificadoras e as causas de aumento de pena, matérias de exclusiva apreciação 
+dos jurados. 
+(B) deve motivar a necessidade da decretação da prisão, tratando-se de acusado solto, mas não precisa fazê-
+lo no caso de manutenção daquela anteriormente decretada. 
+(C) exige intimação pessoal do defensor nomeado, do Ministério Público e do acusado, não se admitindo 
+quanto a este último, se solto, a intimação por edital, ainda que não encontrado. 
+(D) não pode reconhecer a causa especial de diminuição da pena relativa ao chamado homicídio privilegiado. 
+Gabarito: D 
+ 
+(MPE - PROMOTOR DE JUSTIÇA SUBSTITUTO – MP/SP – 2017) Assinale a alternativa correta. 
+
+ 
+ 
+20 
+www.g7juridico.com.br 
+(A) A absolvição sumária é excepcional e só se justifica em caso de demonstração inequívoca de excludente 
+de ilicitude ou da culpabilidade. 
+(B) O réu será intimado pessoalmente da decisão de pronúncia e sua não localização importará a suspensão 
+do processo. 
+(C) A pronúncia do réu por crime doloso contra a vida acarreta a prorrogação da competência do Tribunal do 
+Júri que apreciará e julgará o crime conexo. 
+(D) Em caso de ficar provado não ser o réu autor de crime doloso contra a vida, será ele impronunciado, 
+hipótese em que a decisão tem força de coisa julgada. 
+(E) O juiz, ao reconhecer a existência de crime que não seja da competência do Tribunal do Júri, dará a 
+qualificação específica ao fato e remeterá o processo ao juiz competente. 
+Gabarito: C 
+ 
+Bloco 06: 
+7. DESAFORAMENTO. 
+- Conceito: consiste no deslocamento da competência territorial de uma comarca para outra, a fim de que 
+nesta seja realizado o julgamento pelo Tribunal do Júri. Aplica-se exclusivamente ao julgamento em plenário. 
+No caso do sumário da culpa (1ª fase do júri), havendo dúvidas quanto à (im)parcialidade do magistrado, a 
+parte prejudicada deve se valer das exceções de suspeição, impedimento ou incompatibilidade; 
+ 
+O desaforamento é uma decisão jurisdicional (não se trata de recurso, mas é decidido pelo tribunal). 
+ 
+CPP 
+Art. 427. Se o interesse da ordem pública o reclamar ou houver dúvida sobre a imparcialidade do júri ou a 
+segurança pessoal do acusado, o Tribunal, a requerimento do Ministério Público, do assistente, do querelante 
+ou do acusado ou mediante representação do juiz competente, poderá determinar o desaforamento do 
+julgamento para outra comarca da mesma região, onde não existam aqueles motivos, preferindo-se as mais 
+próximas. (Redação dada pela Lei nº 11.689, de 2008) 
+§ 1o O pedido de desaforamento será distribuído imediatamente e terá preferência de julgamento na Câmara 
+ou Turma competente. 
+§ 2o Sendo relevantes os motivos alegados, o relator poderá determinar, fundamentadamente, a suspensão 
+do julgamento pelo júri. 
+§ 3o Será ouvido o juiz presidente, quando a medida não tiver sido por ele solicitada. 
+
+ 
+ 
+21 
+www.g7juridico.com.br 
+ 
+CPP 
+Art. 428. O desaforamento também poderá ser determinado, em razão do comprovado excesso de serviço, 
+ouvidos o juiz presidente e a parte contrária, se o julgamento não puder ser realizado no prazo de 6 (seis) 
+meses, contado do trânsito em julgado da decisão de pronúncia. 
+(...) 
+§ 1o Para a contagem do prazo referido neste artigo, não se computará o tempo de adiamentos, diligências 
+ou incidentes de interesse da defesa. 
+§ 2o Não havendo excesso de serviço ou existência de processos aguardando julgamento em quantidade que 
+ultrapasse a possibilidade de apreciação pelo Tribunal do Júri, nas reuniões periódicas previstas para o 
+exercício, o acusado poderá requerer ao Tribunal que determine a imediata realização do julgamento. 
+ 
+- Competência para julgamento do pedido de desaforamento: o desaforamento é uma decisão jurisdicional 
+(não se trata de recurso, mas é decidido pelo tribunal). 
+ 
+- Desaforamento X Princípio do Juiz Natural: não há violação ao juiz natural. 
+ 
+- Desaforamento X Incidente de Deslocamento de Competência (IDC): 
+Quanto aos pressupostos:  
+- Desaforamento: art. 427 e 428 do CP. 
+- IDC: crime cometido com grave violação a direitos humanos ou risco de descumprimento de tratados 
+internacionais em virtude da desídia do Estado na persecução penal. 
+ 
+Quanto a espécie de competência: 
+- O desaforamento é uma causa de deslocamento de competência territorial.  
+- O IDC é um deslocamento de competência de justiça (exemplo: crime de competência da justiça estadual 
+que é julgado pela justiça federal). 
+ 
+Quanto a competência: 
+- O pedido de desaforamento é apreciado pelos TJs e TRFs. 
+- O IDC é julgado pelo STJ. 
+ 
+
+ 
+ 
+22 
+www.g7juridico.com.br 
+Quanto à legitimidade: 
+- Desaforamento: MP, assistente, querelante, acusado ou juiz - art. 427 do CPP. 
+- IDC: legitimidade exclusiva do Procurador Geral da República. 
+ 
+- Desaforamento no processo penal comum e no processo penal militar: 
+No processo penal comum o desaforamento é restrito ao plenário do júri (não é admitido na primeira fase). 
+No processo penal militar o desaforamento é mais amplo - pode ser suscitado em qualquer crime, 
+independentemente do procedimento adequado. 
+ 
+LEGITIMADOS PARA O REQUERIMENTO. 
+- Ministério Público; 
+- Assistente de Acusação; 
+- Querelante; 
+- Acusado; 
+- Juiz-Presidente do Tribunal do Júri: quando não fizer o pedido, deve ser ouvido pelo Tribunal - a doutrina 
+entende não ser possível no caso do art. 428. 
+ 
+Obs.: por se tratar de decisão jurisdicional, o contraditório e a ampla defesa devem ser respeitados. 
+ 
+Súmula 712 do STF: É nula a decisão que determina o desaforamento de processo da competência do Júri sem 
+audiência da defesa.  
+ 
+MOMENTO PARA O DESAFORAMENTO. 
+CPP 
+Art. 427. (...) 
+§ 4o Na pendência de recurso contra a decisão de pronúncia ou quando efetivado o julgamento, não se 
+admitirá o pedido de desaforamento, salvo, nesta última hipótese, quanto a fato ocorrido durante ou após a 
+realização de julgamento anulado. 
+ 
+É possível o desaforamento depois do julgamento do acusado quando ele é anulado e que o fato ocorra 
+durante ou depois desse julgamento anulado. 
+ 
+
+ 
+ 
+23 
+www.g7juridico.com.br 
+HIPÓTESES QUE AUTORIZAM O DESAFORAMENTO. 
+- Interesse da ordem pública; 
+- Dúvida sobre a imparcialidade do júri; 
+- Segurança pessoal do acusado; 
+- Art. 428 do CPP. 
+ 
+CPP 
+Art. 427. Se o interesse da ordem pública o reclamar ou houver dúvida sobre a imparcialidade do júri ou a 
+segurança pessoal do acusado, o Tribunal, a requerimento do Ministério Público, do assistente, do querelante 
+ou do acusado ou mediante representação do juiz competente, poderá determinar o desaforamento do 
+julgamento para outra comarca da mesma região, onde não existam aqueles motivos, preferindo-se as mais 
+próximas. (Redação dada pela Lei nº 11.689, de 2008) 
+ 
+CPP 
+Art. 428. O desaforamento também poderá ser determinado, em razão do comprovado excesso de serviço, 
+ouvidos o juiz presidente e a parte contrária, se o julgamento não puder ser realizado no prazo de 6 (seis) 
+meses, contado do trânsito em julgado da decisão de pronúncia. 
+(...) 
+§ 1o Para a contagem do prazo referido neste artigo, não se computará o tempo de adiamentos, diligências 
+ou incidentes de interesse da defesa. 
+§ 2o Não havendo excesso de serviço ou existência de processos aguardando julgamento em quantidade que 
+ultrapasse a possibilidade de apreciação pelo Tribunal do Júri, nas reuniões periódicas previstas para o 
+exercício, o acusado poderá requerer ao Tribunal que determine a imediata realização do julgamento. 
+ 
+Informativo n. 668 do STJ (24/04/2020): a mera presunção de parcialidade dos jurados do Tribunal do Júri em 
+razão da divulgação dos fatos e da opinião da mídia é insuficiente para o desaforamento do julgamento para 
+outra comarca. No caso o impetrante requereu o desaforamento sob o argumento de que há manifesto 
+comprometimento da imparcialidade do Júri, pela ampla divulgação nos meios de comunicação, por parte da 
+acusação, da condenação do Paciente. Nos termos do art. 427 do CPP, se o interesse da ordem pública o 
+reclamar, ou se houver dúvida sobre a imparcialidade do júri ou a segurança pessoal do acusado, o Tribunal, 
+a requerimento do Ministério Público, do assistente, do querelante ou do acusado ou mediante representação 
+do juiz competente, poderá determinar o desaforamento do julgamento para outra comarca da mesma região, 
+
+ 
+ 
+24 
+www.g7juridico.com.br 
+onde não existam aqueles motivos, preferindo-se as mais próximas. A mera presunção de parcialidade dos 
+jurados em razão da divulgação dos fatos e da opinião da mídia é insuficiente para o deferimento da medida 
+excepcional do desaforamento da competência. (STJ, 5ª Turma, HC 492.964/MS, Rel. Min. Ribeiro Dantas, j. 
+03/03/2020, DJe 23/03/2020). 
+ 
+CRIMES CONEXOS E COAUTORES. 
+Os crimes conexos e os coautores também serão “atingidos” pelo desaforamento. 
+ 
+COMARCA (OU SUBSEÇÃO JUDICIÁRIA) PARA A QUAL O PROCESSO SERÁ DESAFORADO. 
+O processo é encaminhado para outra comarca da mesma região, onde não existam aqueles motivos, 
+preferindo-se as mais próximas - não necessariamente para a capital. 
+ 
+É possível o desaforamento para outro Estado da federação no âmbito da justiça federal desde que ambos os 
+Estados sejam do mesmo TRF. 
+ 
+CPP 
+Art. 427. Se o interesse da ordem pública o reclamar ou houver dúvida sobre a imparcialidade do júri ou a 
+segurança pessoal do acusado, o Tribunal, a requerimento do Ministério Público, do assistente, do querelante 
+ou do acusado ou mediante representação do juiz competente, poderá determinar o desaforamento do 
+julgamento para outra comarca da mesma região, onde não existam aqueles motivos, preferindo-se as mais 
+próximas. (Redação dada pela Lei nº 11.689, de 2008) 
+ 
+EFEITO SUSPENSIVO. 106 
+CPP 
+Art. 427. (...) 
+§ 1o O pedido de desaforamento será distribuído imediatamente e terá preferência de julgamento na Câmara 
+ou Turma competente. 
+§ 2o Sendo relevantes os motivos alegados, o relator poderá determinar, fundamentadamente, a suspensão 
+do julgamento pelo júri. 
+§ 3o Será ouvido o juiz presidente, quando a medida não tiver sido por ele solicitada. 108 
+ 
+
+ 
+ 
+25 
+www.g7juridico.com.br 
+ 
+ 
+RECURSOS. 
+Não há previsão legal de recurso para o desaforamento, admitindo HC e os recursos extraordinários. 
+ 
+- Renovação de Pedido. 
+CPPM 
+Art. 110. O pedido de desaforamento, embora denegado, poderá ser renovado se o justificar motivo 
+superveniente. 
+ 
+REAFORAMENTO. 
+O reaforamento é o retorno do processo à comarca de origem. 
+ 
+MP/BA (Fundação CEFETBAHIA – 2025) Em relação ao desaforamento, de acordo com o Código de Processo 
+Penal, Decreto-Lei no 3.689, de 3 de outubro de 1941, e suas alterações posteriores, analise as assertivas a 
+seguir. 
+I - Não há previsão legal de recurso contra decisão que admite, ou não, o desaforamento. 
+II - A pendência de recurso contra a decisão de pronúncia não impede a admissão do pedido de 
+desaforamento. 
+III - No tribunal, o pedido de desaforamento será distribuído imediatamente e terá preferência de julgamento 
+na Câmara ou turma competente. 
+IV - Admite-se desaforamento em razão do excesso de serviço, hipótese em que apenas o juiz poderá 
+representar pelo desaforamento nesse caso. 
+
+ 
+ 
+26 
+www.g7juridico.com.br 
+V - Considerados relevantes os motivos alegados para a admissão do pedido de desaforamento, o relator do 
+caso poderá determinar, fundamentalmente, a suspensão do julgamento pelo tribunal do júri até que se 
+decida a respeito do pleito. 
+Estão corretas as assertivas: 
+A) I e IV 
+B) II e IV 
+C) I, II e III 
+D) I, III e V 
+E) II, III e V 
+GABARITO: D 
+ 
+MP-MG 2023. Assinale a alternativa CORRETA:  
+A) Nos termos do que dispõe o CPP, não se admite o desaforamento do julgamento pelo júri na pendência de 
+recurso contra a decisão de pronúncia, nem tampouco, como regra, após a realização do julgamento. 
+B) O desaforamento fundado na demora no julgamento poderá ocorrer após seis meses desde o trânsito em 
+julgado da sentença de pronúncia, sendo irrelevante, para o cômputo desse prazo, que a responsabilidade 
+pelo atraso deva ser atribuída ao juízo, à acusação ou à defesa. 
+C) O desaforamento, se admitido, deve dar-se para comarca próxima, em nenhuma hipótese se admitindo, no 
+âmbito da competência da justiça estadual ou federal, que se dê para outro Estado da Federação. 
+D) Deferido, independentemente do motivo que o haja determinado, o desaforamento, sob nenhuma 
+circunstância se vem admitindo na jurisprudência, dada a ausência de expressa previsão legal, o reaforamento. 
+Gabarito: A 
+ 
+(FAPEC - PROMOTOR DE JUSTIÇA SUBSTITUTO - MP/MS - 2016) Em relação ao processo referente ao Tribunal 
+do Júri, é correto afirmar que: 
+(A) Quando houver pedido de desaforamento por uma das partes, obrigatoriamente deverá ser ouvido o juiz 
+presidente antes do julgamento na Câmara competente. 
+(B) Deve ser impronunciado o acusado se restar provado, ao final da instrução, não ter sido ele o autor do 
+crime doloso contra a vida. 
+(C) O Tribunal do Júri é composto por um juiz togado, que é seu presidente, bem como por vinte e um jurados. 
+(D) As nulidades relativas posteriores à pronúncia devem ser arguidas logo depois de realizada a leitura e 
+explicação dos quesitos. 
+
+ 
+ 
+27 
+www.g7juridico.com.br 
+(E) Em caso de crime doloso contra a vida apurado em ação penal privada subsidiária da pública, durante o 
+julgamento na Sessão do Tribunal do Júri, o Ministério Público faz uso da palavra antes do querelante. 
+Gabarito: A 
+ 
+ 

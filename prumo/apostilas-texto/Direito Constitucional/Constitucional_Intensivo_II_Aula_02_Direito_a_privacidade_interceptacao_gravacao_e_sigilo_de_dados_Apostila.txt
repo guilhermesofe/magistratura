@@ -1,0 +1,581 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO II 
+MARCELO NOVELINO 
+DIREITO CONSTITUCIONAL 
+AULA 2 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+ 
+Sumário: 
+3. Direito à privacidade 
+3.1. Distinções conceituais  
+3.1.1. Interceptação ambiental 
+3.1.2. Gravação clandestina 
+3.1.3. Quebra de sigilo de dados 
+3.1.4. Interceptação de comunicações 
+3.2. Inviolabilidade do domicílio 
+3.2.1. Âmbito de proteção 
+ 
+Bloco 01: 
+3. Direito à privacidade 
+3.1) Distinções conceituais;  
+3.2) Inviolabilidade do domicílio. 
+ 
+3.1. Distinções conceituais  
+O direito à privacidade pode ser entendido como um gênero que engloba a intimidade, a vida privada, a honra 
+e a imagem das pessoas.  
+ 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+CRFB/88, Art. 5º, X -  são invioláveis a intimidade, a vida privada, a honra e a imagem das pessoas, assegurado 
+o direito a indenização pelo dano material ou moral decorrente de sua violação; 
+ 
+Existem alguns graus de proteção dados ao direito à privacidade. O professor explica que sempre é necessário 
+levar em consideração os aspectos fáticos envolvidos, para determinar se o direito à privacidade é maior ou 
+menor. 
+ 
+Grau de proteção  
+O direito à privacidade, assim como todo direito, não é absoluto. Existindo colisão com outros direitos, como 
+geralmente ocorre com a liberdade de informação ou expressão, alguns elementos fáticos são analisados para 
+que se decida qual direito deve prevalecer no caso concreto. 
+ 
+Dependendo de determinados aspectos, o direito à privacidade pode ter peso maior ou menor na ponderação 
+que é realizada em relação a outros direitos. 
+ 
+a) Locais públicos e reservados – em local público, o grau de proteção é menor do que em local reservado. 
+ 
+b) Pessoas públicas e comuns – o grau de proteção para as pessoas comuns é muito maior do que para pessoas 
+públicas. 
+ 
+c) Fatos de interesse público e de mero interesse do público – o fato de interesse público tem um menor grau 
+de proteção do que o fato de mero interesse do público - apenas os fatos verdadeiros possuem proteção 
+constitucional; mas também terá proteção o fato que a pessoa acredita ser verdadeiro. 
+ 
+c) Esferas:  
+No Direito alemão, trabalha-se com a Teoria das Esferas: quanto mais próxima é a esfera das questões de 
+identidade do indivíduo, ou seja, daqueles elementos que fazem parte da identidade de cada pessoa, maior 
+deve ser o grau de proteção.  
+ 
+A partir dessa teoria, no direito brasileiro, é possível a divisão em três esferas: 
+I) Pública - Fatos públicos e atos praticados em local público ou com o desejo de torná-los públicos – Exemplo: 
+postagem em rede social aberta, reality shows.  
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+É possível que a renúncia seja expressa ou tácita (pessoas públicas em eventos públicos). 
+ 
+Exemplo: o fato de determinado processo judicial que não possui segredo de justiça pertence à esfera pública. 
+ 
+II) Privada - Relações com o meio social sem interesse na divulgação – Exemplo: festa privada de casamento; 
+declaração de imposto de renda e dados bancários. 
+ 
+III) Íntima - Informações confidenciais e segredos pessoais – Exemplo: diário, informações sigilosas, orientação 
+sexual. 
+ 
+d) Honra 
+A honra protegida constitucionalmente se refere a pessoas físicas e jurídicas, inclusive as de direito público. 
+ 
+A honra objetiva e a honra subjetiva estão protegidas pelo art. 5º, X da CF. 
+ 
+- CC/2002, Art. 52. Aplica-se às pessoas jurídicas, no que couber, a proteção dos direitos da personalidade; 
+ 
+- Súmula 227/STJ: A pessoa jurídica pode sofrer dano moral. 
+ 
+e) Imagem 
+A imagem das pessoas não pode ser divulgada sem que exista justa causa, motivo legítimo ou consentimento. 
+ 
+- Restrições: 
+- Fatos criminosos (exemplo: cartaz de pessoa procurada pela justiça) ou noticiáveis (exemplo: catástrofe, 
+enchente, terremoto, desabamento). 
+ 
+- Divulgação em contexto jornalístico- (exemplo: reportagens, shows).- Eventos de interesse público, 
+científico, histórico, didático ou cultural; 
+ 
+- Eventos de interesse público, científico, histórico, didático ou cultural;  
+ 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+ - Radares eletrônicos e câmeras de segurança. 
+ 
+Obs.: As restrições acima listadas não são exaustivas. 
+ 
+Bloco 02:  
+Um caso interessante ocorrido há pouco tempo se refere às biografias não autorizadas. O STF fez uma 
+interpretação conforme à CF/1988. 
+ 
+- CC/2002, Art. 20. Salvo se autorizadas, ou se necessárias à administração da justiça ou à manutenção da 
+ordem pública, a divulgação de escritos, a transmissão da palavra, ou a publicação, a exposição ou a utilização 
+da imagem de uma pessoa poderão ser proibidas, a seu requerimento e sem prejuízo da indenização que 
+couber, se lhe atingirem a honra, a boa fama ou a respeitabilidade, ou se se destinarem a fins comerciais. 
+Parágrafo único. Em se tratando de morto ou de ausente, são partes legítimas para requerer essa proteção o 
+cônjuge, os ascendentes ou os descendentes. 
+ 
+Art. 21. A vida privada da pessoa natural é inviolável, e o juiz, a requerimento do interessado, adotará as 
+providências necessárias para impedir ou fazer cessar ato contrário a esta norma.  
+ 
+- STF – ADI 4.815/DF: “EMENTA: [...] APARENTE CONFLITO ENTRE PRINCÍPIOS CONSTITUCIONAIS: LIBERDADE 
+DE EXPRESSÃO, DE INFORMAÇÃO, ARTÍSTICA E CULTURAL, INDEPENDENTE DE CENSURA OU AUTORIZAÇÃO 
+PRÉVIA (ART. 5º INCS. IV, IX, XIV; 220, §§ 1º E 2º) E INVIOLABILIDADE DA INTIMIDADE, VIDA 
+PRIVADA, HONRA E IMAGEM DAS PESSOAS (ART. 5º, INC. X) ... ADOÇÃO DE CRITÉRIO DA PONDERAÇÃO PARA 
+INTERPRETAÇÃO DE PRINCÍPIO CONSTITUCIONAL. PROIBIÇÃO DE CENSURA (ESTATAL OU PARTICULAR). 
+GARANTIA CONSTITUCIONAL DE INDENIZAÇÃO E DE DIREITO DE RESPOSTA ...9. Ação direta julgada 
+procedente para dar interpretação conforme à Constituição aos arts. 20 e 21 do Código Civil, sem redução de 
+texto, para, em consonância com os direitos fundamentais à liberdade de pensamento e de sua expressão, de 
+criação artística, produção científica, declarar inexigível autorização de pessoa biografada relativamente a 
+obras biográficas literárias ou audiovisuais, sendo também desnecessária autorização de pessoas retratadas 
+como coadjuvantes (ou de seus familiares, em caso de pessoas falecidas ou ausentes). 
+ 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+O STF entende não ser possível a proibir a divulgação de biografia, sendo cabível o direito à indenização e o 
+direito à resposta em caso de informação falsa - esse mesmo entendimento é aplicado à liberdade de 
+expressão e de informação. 
+ 
+3.1) Distinções conceituais 
+O professor destaca que, a despeito dessas distinções, muitas vezes, elas são utilizadas de forma equivocada 
+pelo próprio STF. 
+ 
+3.1.1) Interceptação ambiental; 
+3.1.2) Gravação clandestina; 
+3.1.3) Quebra de sigilo de dados; 
+3.1.4) Interceptação de comunicações. 
+ 
+3.1.1. Interceptação ambiental 
+A interceptação pressupõe que algum dos interlocutores não possui conhecimento da gravação.  
+ 
+A gravação é clandestina quando algum dos locutores dela possui conhecimento  (ele quem grava).  
+ 
+Na interceptação em sentido estrito, a gravação é feita sem que qualquer dos interlocutores saiba que ela está 
+ocorrendo. 
+ 
+Definição: a interceptação ambiental consiste na captação ambiental de sinais eletromagnéticos, ópticos ou 
+acústicos feita por terceiros sem o conhecimento de algum dos interlocutores. 
+ 
+Na escuta, também chamada de interceptação em sentido amplo, pelo menos um dos interlocutores sabe que 
+há uma gravação. 
+ 
+A interceptação ambiental será ilícita quando violar: 
+I) a expectativa de privacidade: 
+Exemplo 1: fato filmado por câmera instalada no meio da rua. Neste caso, não há a expectativa de privacidade, 
+a interceptação é lícita e pode ser utilizada como prova em um processo. 
+ 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+Exemplo 2: fato filmado por câmera escondida instalada no interior de uma residência. Neste caso, a pessoa 
+filmada possui uma expectativa de privacidade e, em princípio, a gravação será ilícita, salvo quando houver 
+prévia autorização judicial. 
+ 
+II) quando violar a confiança decorrente de relações interpessoais ou profissionais: 
+Exemplo: relação entre advogado e cliente. Se alguém, por exemplo, grava a conversa do advogado, esta 
+gravação não poderá ser utilizada como prova lícita, pois viola a expectativa de privacidade. 
+ 
+Exemplo: Suzane Von Richthofen, logo após ser presa, deu uma entrevista ao Fantástico na casa de seu 
+advogado e, durante o intervalo da gravação, o advogado dela começou a orientá-la sobre como agir diante 
+das câmeras. O repórter cinematográfico, entretanto, ligou a câmera e começou a gravar a conversa sem que 
+Suzane e o defensor soubessem. Essa prova foi levada aos autos e o TJSP determinou que ela fosse 
+desentranhada, por ser considerada ilícita, pois violava a confiança decorrente de uma relação profissional. 
+ 
+ 3.1.2. Gravação clandestina 
+Definição: a gravação clandestina consiste na captação de uma conversa telefônica, pessoal ou ambiental feita 
+por um dos interlocutores sem o conhecimento dos demais. 
+ 
+A gravação clandestina não se confunde com a interceptação ambiental, porque aquela é feita por alguém 
+que está participando do ato.  
+ 
+Em princípio, não há nenhuma vedação para que uma pessoa grave uma conversa da qual ela participa. Já a 
+sua utilização poderá ser lícita ou ilícita, dependendo da circunstância.  
+ 
+- Será ilícita quando: 
+I) utilizada sem justa causa: – Se não houver uma razão que justifique a divulgação das imagens ou sons, a 
+gravação divulgada será ilícita 
+ 
+Se houver justa causa, a utilização da gravação é admitida.  
+Exemplos em existe justa causa: gravação realizada em caso de legítima defesa, contra agente público, para 
+documentar conversas que serão utilizadas em futuro direito de defesa. 
+ 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+Exemplo: se um agente público pratica um ato ilícito, ele não pode invocar o seu direito à privacidade para 
+que tal gravação não seja utilizada como prova. 
+ 
+III) violar causa legal específica de sigilo ou de reserva de conversação. 
+Exemplos: conversas entre médico e paciente, advogado e cliente, padre e fiel . 
+ 
+STF – AI 560.223 AgR/SP: “1. A gravação ambiental meramente clandestina, realizada por um dos 
+interlocutores, não se confunde com a interceptação, objeto cláusula constitucional de reserva de jurisdição. 
+2. É lícita a prova consistente em gravação de conversa telefônica realizada por um dos interlocutores, sem 
+conhecimento do outro, se não há causa legal específica de sigilo nem de reserva da conversação. 
+Precedentes...”.  
+ 
+Bloco 03: 
+3.1.3. Quebra de sigilo de dados 
+- Definição: a quebra de sigilo de dados consiste no acesso a informações privadas contidas em transações 
+bancárias (dados bancários), declarações à Receita Federal (dados fiscais), registros de operadoras de telefonia 
+(dados telefônicos) ou arquivos eletrônicos (dados informáticos). 
+ 
+Obs.: A quebra do sigilo de dados telefônicos não se confunde com a interceptação telefônica nem com a 
+gravação telefônica clandestina. 
+ 
+Na quebra de sigilo de dados telefônicos não há acesso à conversa porque ela é posterior - demonstra apenas 
+o histórico de ligações. 
+ 
+Em 2022, foi feita uma emenda à CF/1988 (EC 115/2022, a qual introduziu o inciso LXXIX ao art. 5º, que trata 
+especificamente da proteção aos dados pessoais. 
+ 
+CF, art. 5º: “LXXIX - é assegurado, nos termos da lei, o direito à proteção dos dados pessoais, inclusive nos 
+meios digitais.   (Incluído pela Emenda Constitucional nº 115, de 2022)” 
+ 
+A EC 115/2022 também tratou da competência para regulamentar tal matéria: 
+ 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+CF, art. 21: “Compete à União: (...) 
+XXVI - organizar e fiscalizar a proteção e o tratamento de dados pessoais, nos termos da lei.  (Incluído pela 
+Emenda Constitucional nº 115, de 2022)” 
+ 
+CF, art. 22: “Compete privativamente à União legislar sobre: (...) 
+XXX - proteção e tratamento de dados pessoais.     (Incluído pela Emenda Constitucional nº 115, de 2022)” 
+ 
+A LGP foi feita em 2018 - Lei 13.709/18. 
+ 
+O direito à proteção dos dados pessoais deve ser considerado como cláusula pétrea? 
+Em regra, prevalece o entendimento de que o Poder Constituinte Reformador não pode introduzir novas 
+cláusulas pétreas. Todavia, em caso de direitos e garantias individuais, há uma exceção a essa regra no art. 60, 
+§4º, IV (“Não será objeto de deliberação a proposta de emenda tendente a abolir os direitos e garantias 
+individuais.”) que permite a ampliação dos direitos e garantias fundamentais. 
+ 
+A partir do momento em que a proteção de dados pessoais é incluída no rol de direitos e garantias individuais, 
+essa proteção não poderia ser retirada. Além disso, há o princípio da proibição do retrocesso. 
+ 
+Nesse contexto, o professor entende que a proteção de dados é cláusula pétrea. 
+ 
+A quebra de sigilo de dados será ilícita quando: 
+I) desprovida de justificação constitucional: Portanto, caso outros direitos justifiquem essa intervenção, ela 
+será legítima. 
+ 
+Exemplo: na Itália, os dados fiscais dos contribuintes foram disponibilizados publicamente. No âmbito judicial, 
+esse ato foi revertido, pois não havia justificativa legítima para tal. 
+ 
+II) não autorizada por autoridade competente: 
+Autoridades competentes: 
+ 
+Podem determinar a quebra do sigilo: 
+- PJ e CPI (federal ou estadual); 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+1) As autoridades judiciárias competentes, desde que dentro do seu âmbito de competência; 
+ 
+2) CPI (federal ou estadual) – A CPI pode determinar a quebra do sigilo de dados, mas não a interceptação. 
+ 
+As comissões parlamentares de inquérito, de acordo com o art. 58, §3º da CF, têm poderes de investigação 
+próprios de autoridade judicial.  
+ 
+A CPI instalada no âmbito municipal não pode determinar a quebra do sigilo porque não existe Poder Judiciário 
+municipal. Assim, não seria possível uma CPI municipal ter mais poderes do que a Constituição Federal atribuiu 
+aos municípios. 
+ 
+Os membros do MP e o TCU têm competência? 
+O TCU e o Ministério Público, em regra, não têm competência para quebrar sigilo. 
+ 
+Exceção: quando houver recursos públicos envolvidos, é possível que esses dois órgãos determinem a quebra 
+de sigilo. 
+ 
+STF - MS 21.729/DF: “[...] 5. Não cabe ao Banco do Brasil negar, ao Ministério Público, informações sobre 
+nomes de beneficiários de empréstimos concedidos pela instituição, com recursos subsidiados pelo erário 
+federal, sob invocação do sigilo bancário, em se tratando de requisição de informações e documentos para 
+instruir procedimento administrativo instaurado em defesa do patrimônio público.”  
+ 
+STF MS 33.340/DF: O TCU “não está autorizado a, manu militari, decretar a quebra de sigilo bancário e 
+empresarial de terceiros, medida cautelar condicionada à prévia anuência do Poder Judiciário, ou, em 
+situações pontuais, do Poder Legislativo. [...]. 8. In casu, contudo, o TCU deve ter livre acesso às operações 
+financeiras realizadas pelas impetrantes, entidades de direito privado da Administração Indireta submetidas 
+ao seu controle financeiro, mormente porquanto operacionalizadas mediante o emprego de recursos de 
+origem pública.”  
+ 
+ 
+ 
+ 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+Autoridades fazendárias têm competência? 
+A Lei Complementar 105/2001 prevê a possibilidade de autoridades fazendárias requisitarem, diretamente, 
+dados bancários a instituições financeiras. A lei prevê alguns requisitos para que isso ocorra e estabelece que 
+os dados obtidos devem ser mantidos em sigilo. 
+ 
+Esta lei foi questionada no STF, prevalecendo o entendimento de ser compatível com a CF. 
+ 
+- STF - RE 601.314/SP: “4. Verifica-se que o Poder Legislativo não desbordou dos parâmetros constitucionais, 
+ao exercer sua relativa liberdade de conformação da ordem jurídica, na medida em que estabeleceu requisitos 
+objetivos para a requisição de informação pela Administração Tributária às instituições financeiras, assim 
+como manteve o sigilo dos dados a respeito das transações financeiras do contribuinte, observando-se um 
+traslado do dever de sigilo da esfera bancária para a fiscal (...) 6. Fixação de tese em relação ao item “a” do 
+Tema 225 da sistemática da repercussão geral:  “O art. 6º da Lei Complementar 105/01 não ofende o direito 
+ao sigilo bancário, pois realiza a igualdade em relação aos cidadãos, por meio do princípio da capacidade 
+contributiva, bem como estabelece requisitos objetivos e o translado do dever de sigilo da esfera bancária 
+para a fiscal. ” 
+ 
+Bloco 04: 
+O CNJ tem competência para requisitar dados? 
+- RI/CNJ, art. 8º: “Compete ao Corregedor Nacional de Justiça, além de outras atribuições que lhe forem 
+conferidas pelo Estatuto da Magistratura: (...) 
+V - requisitar das autoridades fiscais, monetárias e de outras autoridades competentes informações, exames, 
+perícias ou documentos, sigilosos ou não, imprescindíveis ao esclarecimento de processos ou procedimentos 
+submetidos à sua apreciação, dando conhecimento ao Plenário; ” 
+ 
+De acordo com o regimento interno do CNJ, os dados fiscais e bancários podem ser requisitados pelo CNJ, 
+diretamente pelo Corregedor Nacional de Justiça. Posteriormente, o Corregedor deverá dar conhecimento ao 
+Plenário acerca da requisição.  
+ 
+Obs.: Esse dispositivo foi objeto de uma ADI proposta no STF. A Corte se manifestou no sentido de que ele é 
+compatível com a CF/1988. 
+ 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+- STF – ADI 4.709/DF: “É constitucional a requisição, sem prévia autorização judicial, de dados bancários e 
+fiscais considerados imprescindíveis pelo Corregedor Nacional de Justiça para apurar infração de sujeito 
+determinado, desde que em processo regularmente instaurado mediante decisão fundamentada e baseada 
+em indícios concretos da prática do ato.” 
+ 
+3.1.4. Interceptação de comunicações 
+- Definição: interceptação de comunicações consiste na intromissão em uma comunicação feita por terceiros 
+sem o conhecimento dos interlocutores. 
+ 
+CF, art. 5º, XII – “é inviolável o sigilo da correspondência e das comunicações telegráficas, de dados e das 
+comunicações telefônicas, salvo, no último caso, por ordem judicial, nas hipóteses e na forma que a lei 
+estabelecer para fins de investigação criminal ou instrução processual penal”. 
+ 
+a) Interceptação da correspondência  
+A correspondência, em regra, não pode ser objeto de violação. No entanto, existem hipóteses expressas no 
+texto constitucional e hipóteses implícitas, ou seja, justificadas por outros princípios ou interesses coletivos 
+de peso maior. 
+ 
+Expressamente, existem duas hipóteses previstas na Constituição Federal em que o sigilo de correspondência 
+pode ser violado:  
+I) Estado de defesa (CRFB/88, art. 136, § 1o, I, b) e estado de sítio (CRFB/88, art. 139, III);  
+ 
+II) princípios de peso maior.  
+ 
+Em uma situação de normalidade, a CF/1988 não prevê nenhuma restrição à inviolabilidade do sigilo de 
+correspondência. Entretanto, mesmo não havendo outras restrições expressas, princípios de peso maior do 
+que a privacidade também consagrados na Constituição Federal podem justificar a restrição a este sigilo.  
+ 
+Exemplo: o princípio da segurança pública justifica que uma correspondência seja violada caso ela esteja sendo 
+usada para o cometimento de crimes. 
+ 
+Lei 7.210/1984, art. 41: “Constituem direitos do preso:  
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+[...]  
+XV – contato com o mundo exterior por meio de correspondência escrita.  
+Parágrafo único. Os direitos previstos nos incisos V, X e XV poderão ser suspensos ou restringidos mediante 
+ato motivado do diretor do estabelecimento”. 
+ 
+STF - HC 70.814/SP: “A administração penitenciária, com fundamento em razões de segurança pública, de 
+disciplina prisional ou de preservação da ordem jurídica, pode, sempre excepcionalmente, e desde que 
+respeitada a norma inscrita no art. 41, parágrafo único, da Lei n. 7.210/84, proceder à interceptação da 
+correspondência remetida pelos sentenciados, eis que a cláusula tutelar da inviolabilidade do sigilo epistolar 
+não pode constituir instrumento de salvaguarda de práticas ilícitas. 
+ 
+b) Interceptação da comunicação de dados 
+Que tipo de dados estão protegidos pelo art. 5º, XII? 
+Há aqueles que entendem que os dados protegidos pelo art. 5º, XII da CF seriam apenas os dados informáticos.  
+ 
+A proteção dada pelo art. 5º, XII, da CF abrange também o conteúdo ou apenas a comunicação? 
+O professor destaca que a proteção abrange apenas a comunicação dos dados e não o seu conteúdo 
+(interpretação restritiva). 
+ 
+Há uma decisão do Ministro Sepúlveda Pertence em que ele menciona que o art. 5º, XII da CF não protege os 
+dados em si, mas apenas a sua comunicação.  
+ 
+STF - MS 21.729 (voto do rel. min. Sepúlveda Pertence): “Da minha leitura, no inciso XII da Lei Fundamental, 
+o que se protege, e de modo absoluto, até em relação ao Poder Judiciário, é a comunicação ‘de dados’, e não 
+os ‘dados’, o que tornaria impossível qualquer investigação administrativa, fosse qual fosse”. 
+ 
+O professor destaca que há um voto, mais recente, do Min. Gilmar Mendes, que tenta rever esse 
+posicionamento anteriormente adotado pelo STF: 
+ 
+- STF – HC 168.052/SP (voto do rel. min. Gilmar Mendes): “Naquela oportunidade, foi assentada a 
+impossibilidade de interpretar-se a cláusula do art. 5º, XII, da CF no sentido de proteção aos dados como 
+registro, depósito registral, porquanto a proteção constitucional seria da comunicação, e não dos dados. A 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+modificação das circunstâncias fáticas e jurídicas, a promulgação de leis posteriores e o significativo 
+desenvolvimento das tecnologias da comunicação, do tráfego de dados e dos aparelhos smartphones levam, 
+contudo, nos dias atuais, a solução distinta, em um típico caso de mutação constitucional. 
+ 
+c) Interceptação das comunicações telefônicas 
+- Âmbito de proteção: abrange a transmissão, a emissão ou a recepção de símbolos, caracteres, sinais, 
+escritos, imagens, sons ou informações de qualquer natureza realizadas por telefone, e-mail, “SMS”, 
+“WhatsApp”.  
+ 
+Lei n. 9.296/96, art. 1º: “A interceptação de comunicações telefônicas, de qualquer natureza, para prova em 
+investigação criminal e em instrução processual penal, observará o disposto nesta Lei e dependerá de ordem 
+do juiz competente da ação principal, sob segredo de justiça. 
+Parágrafo único. O disposto nesta Lei aplica-se à interceptação do fluxo de comunicações em sistemas de 
+informática e telemática”. 
+ 
+Bloco 05: 
+Restrição 
+- Requisitos: 
+I) Ordem judicial: quando a Constituição Federal fala em ordem judicial, ela está submetendo a interceptação 
+das comunicações à cláusula da reserva de jurisdição. Isso significa que determinados direitos recebem uma 
+proteção constitucional qualificada e apenas o Poder Judiciário tem a possibilidade de determinar uma 
+intervenção no âmbito de proteção desse direito. 
+ 
+Assim sendo, apenas o Poder Judiciário tem competência para intervir no âmbito de proteção desse direito (a 
+CPI não tem esse poder). 
+São matérias submetidas à cláusula de reserva de jurisdição: comunicações telefônicas, liberdade de 
+locomoção (pois a prisão só ocorre em flagrante delito ou por ordem escrita e fundamentada de autoridade 
+judiciária competente), inviolabilidade do domicílio e sigilo imposto a processos judiciais. 
+ 
+STF - MS 23.452/RJ: “O postulado da reserva constitucional de jurisdição importa em submeter, à esfera 
+única de decisão dos magistrados, a prática de determinados atos cuja realização, por efeito de explícita 
+determinação constante do próprio texto da Carta Política, somente pode emanar do juiz, e não de terceiros, 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+inclusive daqueles a quem se haja eventualmente atribuído o exercício de ‘poderes de investigação próprios 
+das autoridades judiciais. A cláusula constitucional da reserva de jurisdição - que incide sobre determinadas 
+matérias, como a busca domiciliar (CF, art. 5º, XI), a interceptação telefônica (CF, art. 5º, XII) e a decretação 
+da prisão de qualquer pessoa, ressalvada a hipótese de flagrância (CF, art. 5º, LXI) - traduz a noção de que, 
+nesses temas específicos, assiste ao Poder Judiciário, não apenas o direito de proferir a última palavra, mas, 
+sobretudo, a prerrogativa de dizer, desde logo, a primeira palavra, excluindo-se [...] a possibilidade do 
+exercício de iguais atribuições, por parte de quaisquer outros órgãos ou autoridades (...)”. 
+ 
+MS 27.483 MC-REF/DF: “Comissão Parlamentar de Inquérito não tem poder jurídico de, mediante requisição, 
+a operadoras de telefonia, de cópias de decisão nem de mandado judicial de interceptação telefônica, quebrar 
+sigilo imposto a processo sujeito a segredo de justiça. Este é oponível a Comissão Parlamentar de Inquérito, 
+representando expressiva limitação aos seus poderes constitucionais.” 
+ 
+II) Nas hipóteses e na forma que a lei estabelecer: 
+Somente pode haver interceptação telefônica nas hipóteses e na forma que a lei estabelecer (Lei 9.296/96). 
+ 
+III)- Para fins de investigação criminal ou instrução processual penal.  
+Trata-se de reserva legal qualificada. Isso porque a lei somente pode determinar a interceptação telefônica 
+para fins de investigação criminal ou instrução processual penal. 
+ 
+Questões: A interceptação telefônica, realizada em face do servidor público (para fins de investigação 
+criminal), pode ser utilizada como prova emprestada em um processo administrativo disciplinar em face do 
+mesmo servidor? Além disso, a interceptação telefônica pode ser utilizada como prova emprestada em um 
+processo administrativo disciplinar em face de outros servidores que não estavam sendo investigados 
+criminalmente?  
+O STF entendeu que sim. 
+ 
+STF - Inq. 2.424 QO-QO/RJ: “Dados obtidos em interceptação de comunicações telefônicas e em escutas 
+ambientais, judicialmente autorizadas para produção de prova em investigação criminal ou em instrução 
+processual penal, podem ser usados em procedimento administrativo disciplinar, contra a mesma ou as 
+mesmas pessoas em relação às quais foram colhidos, ou contra outros servidores cujos supostos ilícitos teriam 
+despontado à colheita dessa prova”. 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+STF - RMS 28.774/DF: “[...] 4. A jurisprudência desta Corte admite o uso de prova emprestada em processo 
+administrativo disciplinar, em especial a utilização de interceptações telefônicas autorizadas judicialmente 
+para investigação criminal. Precedentes.” 
+ 
+“Crime achado”: interceptação lícita? 
+Questão: As interceptações telefônicas podem ser utilizadas em processos envolvendo crimes inicialmente 
+desconhecidos, os quais foram descobertos no decorrer das investigações? 
+Imagine que, a interceptação telefônica é impulsionada por um crime x, mas, durante o seu curso, descobre-
+se a prática de crime y. Neste caso, é possível considerar tal interceptação lícita? Segundo o STF, sim, desde 
+de que cumpridos os requisitos para a interceptação. 
+ 
+STF - HC 129.678: “O ‘crime achado’, ou seja, a infração penal desconhecida e, portanto, até aquele momento 
+não investigada, sempre deve ser cuidadosamente analisada para que não se relativize em excesso o inciso XII 
+do art. 5º da CF. A prova obtida mediante interceptação telefônica, quando referente a infração penal 
+diversa da investigada, deve ser considerada lícita se presentes os requisitos constitucionais e legais.” 
+ 
+Pode haver prorrogações sucessivas? 
+- STF – RE 625.263: “São lícitas as sucessivas renovações de interceptação telefônica, desde que, verificados 
+os requisitos do artigo 2º da Lei 9.296/1996 e demonstrada a necessidade da medida diante de elementos 
+concretos e a complexidade da investigação, a decisão judicial inicial e as prorrogações sejam devidamente 
+motivadas, com justificativa legítima, ainda que sucinta, a embasar a continuidade das investigações [...] São 
+ilegais as motivações padronizadas ou reproduções de modelos genéricos sem relação com o caso concreto.” 
+ 
+Assim, as prorrogações devem ser devidamente fundamentadas. 
+ 
+3.2. Inviolabilidade do domicílio 
+3.2.1. Âmbito de proteção 
+CF, art. 5º, XI – “a casa é asilo inviolável do indivíduo, ninguém nela podendo penetrar sem consentimento 
+do morador, salvo em caso de flagrante delito ou desastre, ou para prestar socorro, ou, durante o dia, por 
+determinação judicial.” 
+ 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+O conceito de casa, para fins de proteção constitucional, é bastante amplo. O conceito abrange espaços 
+privados onde haja algum tipo de reserva, isto é, sem acesso ao público, inclusive onde haja o exercício de 
+atividade profissional (exemplo: estoque de loja). 
+ 
+Por exemplo, o espaço franqueado ao público em um shopping não entra no conceito de casa, mas o depósito, 
+sim. 
+ 
+STF – HC 93.050/RJ: “... o conceito normativo de ‘casa’ revela-se abrangente e, por estender-se a qualquer 
+compartimento privado não aberto ao público, onde alguém exerce profissão ou atividade (CP, art. 150, § 4º, 
+III), compreende, observada essa específica limitação espacial (área interna não acessível ao público), os 
+escritórios profissionais, inclusive os de contabilidade, ‘embora sem conexão com a casa de moradia 
+propriamente dita’ (NELSON HUNGRIA). Doutrina. Precedentes.” 
+ 
+Questão: O veículo automotor entra no conceito de casa para fins de proteção constitucional?  
+Em regra, o veículo automotor não se enquadra no conceito de casa, sendo a busca nele realizada equiparada 
+a uma busca pessoal, salvo se o automóvel for utilizado como moradia – exemplo: “motorhome”. 
+ 
+STF - RHC 117.767/DF: “As apreensões de documentos no interior de veículos automotores, por constituírem 
+hipótese de busca pessoal — caracterizada pela inspeção do corpo, das vestes, de objetos e de veículos (não 
+destinados à habitação do indivíduo) —, dispensam autorização judicial quando houver fundada suspeita de 
+que neles estão ocultados elementos necessários à elucidação dos fatos investigados, a teor do disposto no 
+art. 240, § 2º, do CPP”. 
+ 

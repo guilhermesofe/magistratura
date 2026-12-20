@@ -1,0 +1,936 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+RENATO BRASILEIRO 
+DIREITO PROCESSUAL PENAL 
+AULA 13 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+Tema: Competência Criminal III 
+Sumário: 
+● 
+9. COMPETÊNCIA DA JUSTIÇA ESTADUAL. 
+● 
+10. JUSTIÇA POLÍTICA OU EXTRAORDINÁRIA. 
+● 
+11. COMPETÊNCIA POR PRERROGATIVA DE FUNÇÃO (“RATIONE PERSONAE”/“RATIONE FUNCIONAE”). 
+● 
+12. COMPETÊNCIA TERRITORIAL  
+● 
+13. CONEXÃO E CONTINÊNCIA 
+ 
+Bloco 1 
+ 
+9. COMPETÊNCIA DA JUSTIÇA ESTADUAL. 
+⮚ Possui natureza residual. 
+A justiça estadual julga aquilo que não é de competência das demais justiças. 
+ 
+10. JUSTIÇA POLÍTICA OU EXTRAORDINÁRIA. 
+Consiste em uma atividade jurisdicional exercida por órgãos políticos, geralmente alheios ao Poder Judiciário, 
+quando se trata de crimes de responsabilidade (infrações político-administrativas). 
+ 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+Observação: essa matéria possui mais relação com o Direito Constitucional. 
+ 
+✔ Apesar de se utilizar a expressão “crimes de responsabilidade”, o que se tem aqui não são crimes 
+propriamente ditos. Tais “crimes de responsabilidade” são infrações político-administrativas. 
+Exemplo: impeachment de Dilma Rousseff. 
+ 
+11. COMPETÊNCIA POR PRERROGATIVA DE FUNÇÃO (“RATIONE PERSONAE”/“RATIONE FUNCIONAE”). 
+ 
+A competência por prerrogativa de função é o direito que certas autoridades têm de serem julgadas, 
+originariamente, por tribunais em virtude das funções por elas exercidas. 
+ 
+✔ Obs.: teoricamente, o direito outorgado a essas pessoas não é privilégio pessoal, mas é um direito 
+concedido em razão das funções exercidas por essas autoridades. 
+✔ Esse foro abrange apenas infrações penais. 
+✔ Não há que se falar em violação ao princípio do juiz natural. A competência originária dos tribunais é 
+uma garantia para o acusado e para o poder judiciário.  
+ 
+- Como dizia o Ministro Victor Nunes Leal (STF, Rcl. 473, Pet 3.230 AgR-DF, Aud. de publicação 06.06.62), 
+presume o legislador que os Tribunais de maior categoria tenham mais isenção para julgar os ocupantes de 
+determinadas funções públicas, por sua capacidade de resistir, seja à eventual influência do próprio acusado, 
+seja às influências que atuarem contra ele. A presumida independência do Tribunal de superior hierarquia é, 
+pois, uma garantia bilateral, garantia contra e a favor do acusado. 
+ 
+✔ Foro privilegiado é um termo que, na prova, não deve ser utilizado. O STF utiliza o termo Rationae 
+Funcionae. 
+ 
+11.1. Regras Básicas 
+ 
+a. (Des) necessidade de autorização judicial prévia do Ministro (ou Desembargador) Relator para fins de 
+deflagração de investigações contra autoridades dotadas de foro por prerrogativa de função;  
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+✔ Imagine que haja uma investigação rotineira (crime comum) e, durante ela, surjam indícios de 
+envolvimento de um governador de estado. Neste caso, para que haja a investigação contra o 
+governador, é necessária autorização judicial? 
+No Inq. 2411, o STF entendeu que haveria necessidade de autorização judicial prévia. 
+✔ A autorização é do ministrou desembargador. Não há necessidade de órgão colegiado. 
+✔ Ver ADI 5.331/MG – Em MG, uma norma foi alterada para prever a necessidade de autorização de 
+órgãos colegiados. O STF declarou essa norma inconstitucional. 
+ 
+● Arquivamento de inquérito nas hipóteses de atribuição originária do PGR/PGJ 
+Vide aulas sobre investigação preliminar. 
+ 
+Bloco 2 
+● Duplo grau de jurisdição:  
+Atenção: Acusados com foro por prerrogativa de função não têm direito ao duplo grau de jurisdição, o que, 
+no entanto, não significa que não possam recorrer. 
+✔ Duplo grau não é sinônimo de recurso. 
+✔ Duplo grau é a possibilidade de devolver o reexame da matéria de fato, de direito e probatória. 
+Geralmente, é concretizado por meio da apelação. 
+✔ Assim, os acusados com foro por prerrogativa de função não têm duplo grau, mas podem interpor 
+alguns recursos.  
+✔ Ver RHC 79.785 
+Exemplo: promotor da justiça é condenado pelo TJ. É possível interpor embargos de declaração, RE, 
+REsp etc. 
+o Esses recursos têm fundamentação vinculada e não materializam o duplo grau de jurisdição, 
+pois, por meio deles, não é possível obter o reexame da matéria de fato e de direito. 
+ 
+● d. (Des) necessidade de o crime ser cometido durante o exercício do cargo e relacionado às funções 
+desempenhadas pelo agente e (im) possibilidade de prorrogação da competência do respectivo 
+Tribunal quando cessado o exercício funcional.  
+ 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+Exemplo: XXX pratica um crime de roubo e é julgado por um juiz de primeira instância. Após isso, ele é 
+diplomado como deputado federal. Neste caso, o processo que estava em primeira instância é remetido ao 
+STF? Se não houver reeleição, o processo volta para a 1ª instância? 
+ 
+ 
+✔ O professor destaca que esse tema vem sendo objeto de discussões desde 1964. Em 2025, o STF 
+decidiu que a competência do tribunal é mantida ainda que cessado o exercício, desde que o crime 
+tenha sido praticado durante o exercício do mandato e guarde relação com suas funções. 
+ 
+Veja o histórico dos entendimentos: 
+ 
+⮚ Regra da contemporaneidade: a competência por prerrogativa de função deve ser preservada caso a 
+infração penal tenha sido cometida à época e em razão do exercício funcional. 
+1º momento - Essa regra era aplicada pelo STF.  
+Assim sendo, exemplificativamente, se um deputado federal praticasse um crime durante o exercício do cargo 
+e em razão das funções e não fosse reeleito, no passado, o STF entendia que o deputado mantinha o foro por 
+prerrogativa de função. 
+ 
+Essa regra (contemporaneidade) foi adotada pelo STF há muitos anos – ver Súmula 394, STF: 
+Súmula 394 do STF (editada em 03.04.1964): “Cometido o crime durante o exercício funcional, prevalece a 
+competência especial por prerrogativa de função, ainda que o inquérito ou a ação penal sejam iniciados após 
+a cessação daquele exercício. 
+ 
+Em um primeiro momento, o STF entendia que, se o crime guardasse relação com as funções, mesmo que a 
+pessoa não estivesse mais exercendo as funções, a competência por prerrogativa seria mantida. 
+ 
+⮚ Regra da atualidade 
+ 
+Regra da atualidade: o agente faz jus ao foro por prerrogativa de função apenas enquanto estiver exercendo 
+a função. Cessada a função, cessa o direito ao foro por prerrogativa de função 
+ 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+Após deixar de aplicar a regra da contemporaneidade, o STF adotou a regra da atualidade e cancelou a Súmula 
+394. Contudo, de acordo com a regra da atualidade, crimes pretéritos (praticados pelo agente antes de exercer 
+a função) passaram a ser julgados pelo tribunal com a diplomação, retornando ao primeiro grau quando 
+cessadas as funções. 
+ 
+Súmula 394 do STF (editada em 03.04.1964): “Cometido o crime durante o exercício funcional, prevalece a 
+competência especial por prerrogativa de função, ainda que o inquérito ou a ação penal sejam iniciados após 
+a cessação daquele exercício. (Cancelada "ex nunc" em data de 25.08.1999 pelos Inq 687 QO-RTJ 179/912, AP 
+315 QO-RTJ 180/11, AP 319 QO-DJ de 31/10/2001, Inq 656 QO-DJ de 31/10/2001, Inq 881 QO-RTJ 179/440 e 
+AP 313 QO-RTJ 171/745)”. 
+ 
+Obs. 1: entrada em vigor da Lei n. 10.628/02; 
+Em 2002, o Congresso Nacional reage ao cancelamento da Súmula 394 do STF, editando a Lei 10.628/02, que 
+altera o art. 84 do CPP: 
+ 
+CPP, art. 84: “A competência pela prerrogativa de função é do Supremo Tribunal Federal, do Superior Tribunal 
+de Justiça, dos Tribunais Regionais Federais e Tribunais de Justiça dos Estados e do Distrito Federal, 
+relativamente às pessoas que devam responder perante eles por crimes comuns e de responsabilidade. 
+(Redação dada pela Lei nº 10.628, de 24.12.2002) 
+§ 1º A competência especial por prerrogativa de função, relativa a atos administrativos do agente, prevalece 
+ainda que o inquérito ou a ação judicial sejam iniciados após a cessação do exercício da função pública. 
+(Incluído pela Lei nº 10.628, de 24.12.2002) (Vide ADIN nº 2797) 
+§ 2º A ação de improbidade, de que trata a Lei no 8.429, de 2 de junho de 1992, será proposta perante o 
+tribunal competente para processar e julgar criminalmente o funcionário ou autoridade na hipótese de 
+prerrogativa de foro em razão do exercício de função pública, observado o disposto no § 1º”   (Incluído pela 
+Lei nº 10.628, de 24.12.2002)   (Vide ADIN nº 2797) 
+ 
+Observação: o professor destaca que, se não bastasse o fato de terem “ressuscitado” a Súmula 394 do STF no 
+art. 84, §1º do CPP, o §2º do mesmo disposto versou sobre ação de improbidade, que é matéria cível. 
+● Posteriormente, foi ajuizada a ADI 2797 sobre os parágrafos do art. 84, CPP. O STF, então, declarou a 
+inconstitucionalidade dos dois parágrafos, pois o legislador ordinário não poderia, por meio da Lei 
+10.628/2002, alterar uma interpretação que fora feita pelo próprio STF. 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+● Obs. 3: Fuga de foro (“efeito indesejado da regra da atualidade”, nas palavras do Min. Gilmar Mendes) 
+- renúncia com a evidente intenção de não ser julgado pelo respectivo tribunal 
+ 
+- AP 333/PB – Renúncia 5 dias antes do julgamento. 
+ 
+- AP 396/RO - Renúncia 1 dia antes do julgamento – Exceção: a competência foi mantida. 
+ 
+- Questão de Ordem na Ação Penal 937 (Rel. Min. Roberto Barroso, j. 03/05/2018): 
+I – o foro por prerrogativa de função aplica-se apenas aos crimes cometidos durante o exercício do cargo e 
+relacionados às funções desempenhadas; (Pertinência temática) 
+II – após o final da instrução processual, com a publicação do despacho de intimação para apresentação de 
+alegações finais, a competência para processar e julgar ações penais não será mais afetada em razão de o 
+agente público vir a ocupar cargo ou deixar o cargo que ocupava, qualquer que seja o motivo. (houve 
+Overruling) 
+ 
+No julgamento da AP 973 o STF entendeu que: 
+1) A competência por prerrogativa de foro somente se justifica se o crime for praticado durante e em razão 
+das funções (pertinência temática); 
+2)  Para evitar a fuga de foro, foi estabelecido um marco temporal para a renúncia  daqueles que possuem a 
+prerrogativa de foro implicar retorno dos autos à primeira instância. 
+ 
+STF (Pleno, HC 232.627, Inq. 4.787, Rel. Min. Gilmar Mendes, j. 11.03.2025): “A prerrogativa de foro para 
+julgamento de crimes praticados no cargo e em razão das funções subsiste mesmo após o afastamento do 
+cargo, ainda que o inquérito ou a ação penal sejam iniciados depois de cessado seu exercício”. 
+ 
+O STF ressuscitou a súmula 394, STF. 
+Nas palavras do Relator (Min. Gilmar Mendes), ao preservar os aspectos centrais do entendimento firmado 
+na AP 937, essa nova interpretação “estabiliza o foro para julgamento de crimes praticados no exercício do 
+cargo e em razão dele, ao mesmo tempo que depura a instabilidade do sistema e inibe deslocamentos que 
+produzem atrasos, ineficiência e, no limite, prescrição”. 
+ 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+Bloco 3 
+ 
+⮚ Crime cometido após o exercício funcional 
+Nesse caso, não há direito a foro por prerrogativa de função. 
+ 
+Súmula 451, STF: A COMPETÊNCIA ESPECIAL POR PRERROGATIVA DE FUNÇÃO NÃO SE ESTENDE AO CRIME 
+COMETIDO APÓS A CESSAÇÃO DEFINITIVA DO EXERCÍCIO FUNCIONAL. 
+ 
+⮚ Crime doloso contra a vida 
+É necessário questionar: o foro por prerrogativa de função está previsto na CF?  
+1º) Quando se tratar de crime doloso contra a vida, depende de onde está previsto o foro por prerrogativa de 
+função (Constituição Federal ou Constituição Estadual). Se o foro estiver previsto na CF/1988, ele prevalecerá 
+sobre a competência do Tribunal do Júri (princípio da especialidade). 
+Se, por outro lado, o foro estiver previsto exclusivamente na Constituição Estadual, a competência para o 
+julgamento do crime doloso contra a vida será do Tribunal do Júri. 
+ 
+Súmula n. 721 do STF: “A competência constitucional do Tribunal do Júri prevalece sobre o foro por 
+prerrogativa de função estabelecido exclusivamente pela Constituição Estadual”.  
+ 
+Súmula vinculante n. 45: “A competência constitucional do Tribunal do Júri prevalece sobre o foro por 
+prerrogativa de função estabelecido exclusivamente pela Constituição Estadual”;  
+ 
+2º) A 1ª regra (resposta à questão feita) deve ser conjugada com a regra da contemporaneidade. 
+O STF, na AP 937, fixou nova orientação que é válida como regra geral para a competência por prerrogativa 
+de função (nexo funcional e contemporaneidade). Isso deve valer para todo e qualquer delito, inclusive em 
+face de crime doloso contra a vida. 
+Exemplo: Esse tema foi decidido pelo Min. Barroso no caso da deputada Flordelis. 
+ 
+TJ/DFT 2023 (CESPE/CEBRASPE) - Considerando a disciplina a respeito da competência em matéria processual 
+penal e as disposições da Lei de Organização Judiciária do Distrito Federal e dos Territórios, assinale a opção 
+correta.  
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+A  É causa de separação obrigatória de processos referentes a infrações conexas a existência de excessivo 
+número de réus, a fim de não lhes prolongar a prisão provisória.  
+B  Compete ao TJDFT processar e julgar, originariamente, secretário de governo do Distrito Federal que 
+cometa crimes comuns e de responsabilidade, ressalvada a competência da justiça eleitoral e dos juizados 
+especiais criminais.  
+C  É absoluta a nulidade decorrente da inobservância da competência penal por prevenção.  
+D  A competência constitucional do tribunal do júri prevalece sobre o foro por prerrogativa de função 
+estabelecida exclusivamente pela Constituição estadual.  
+E  A competência para o processamento e julgamento de crime de estelionato praticado mediante 
+transferência de valores entre contas bancárias será definida pelo local de domicílio da vítima, e, em caso de 
+pluralidade de vítimas residentes em circunscrições judiciárias diversas, haverá a separação dos processos. 
+GABARITO: D 
+ 
+⮚ Concurso de agentes: 
+Exemplo: Tício comete um crime junto com um deputado federal (observada a regra da contemporaneidade 
+e pertinência). 
+Questões:  
+1ª) Os dois (Tício e o deputado federal) serão julgados pelo STF? Se houver conexão ou continência, sim. Nesse 
+caso, ambos serão julgados pelo STF. 
+✔ Em regra, prevalece a competência do tribunal de maior graduação.  
+✔ Exceção: crime doloso contra a vida. 
+ 
+CPP, art. 78. Na determinação da competência por conexão ou continência, serão observadas as seguintes 
+regras: 
+(...) 
+III - no concurso de jurisdições de diversas categorias, predominará a de maior graduação;      
+ 
+2ª) A reunião dos dois perante o STF é obrigatória? Não. Veja a súmula 704 do STF. 
+Súmula 704 do STF: “não viola as garantias do juiz natural, da ampla defesa e do devido processo legal a 
+atração por continência ou conexão do processo do corréu ao foro por prerrogativa de função de um dos 
+denunciados”. 
+ 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+✔ Essa reunião dos feitos perante o tribunal de maior graduação não é obrigatória.  
+ 
+⮚ Constituições Estaduais e princípio da simetria. 
+O constituinte estadual pode outorgar foro para uma autoridade, desde que ela possua autoridade 
+correspondente no plano federal (princípio da simetria). 
+ 
+Exemplo: o constituinte estadual não pode outorgar foro aos Defensores Públicos Estaduais, pois, no plano 
+federal, os Defensores Públicos não a possuem. 
+ 
+CF, Art. 125. “Os Estados organizarão sua Justiça, observados os princípios estabelecidos nesta Constituição.” 
+ 
+- No julgamento da ADI 2.553/MA (Rel. Min. Alexandre de Moraes, j. 15/05/2019, DJe 17.08.2020), o Plenário 
+do Supremo julgou procedente pedido formulado em ação direta para declarar a inconstitucionalidade do art. 
+81, IV, da Constituição do Estado do Maranhão, acrescentado pela Emenda Constitucional 34/2001, que 
+incluía, entre as autoridades com foro criminal originário perante o tribunal de justiça, os procuradores de 
+Estado, os procuradores da assembleia legislativa, os defensores públicos e os delegados de polícia. Prevaleceu 
+o entendimento de que não seria viável, in casu, a aplicação do princípio da simetria. Interpretação que 
+conferisse às constituições estaduais a possibilidade de definir foro, considerando o princípio federativo e com 
+esteio no art. 125, § 1º, da CF, permitiria aos Estados dispor, livremente, sobre essas prerrogativas, o que seria 
+equivalente a assinar um cheque em branco. Por fim, esclareceu que o vice-governador, os secretários de 
+Estado e o comandante dos militares estaduais, por determinação expressa do art. 28 da CF, também possuem 
+prerrogativa de foro, independentemente de a constituição estadual fixá-la ou não.  
+ 
+⮚ COMPETÊNCIA TERRITORIAL  
+ 
+⮚ Regra de Fixação 
+Pouco importa o local do crime. 
+ 
+MP/RS 2023 - Assinale a alternativa correta.  
+(A) Em se tratando de crimes contra a administração pública praticados no curso do mandato, a competência 
+para os processos em que forem réus prefeitos municipais em exercício será do Tribunal de Justiça da Unidade 
+Federativa correspondente, excetuados os casos de competência da Justiça Federal.  
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+(B) Em caso de conexão entre os crimes, a jurisdição especial prevalecerá sobre a comum, salvo no concurso 
+desta com a eleitoral, hipótese em que haverá distintos processos.  
+(C) Prorroga-se a competência constitucional do Tribunal do Júri em relação a qualquer outro crime que seja 
+conexo ao doloso contra a vida. 
+(D) Tendo sido a infração penal praticada por parlamentar federal, e desde que relacionada à função, a 
+competência será do Supremo Tribunal Federal mesmo que a persecução se inicie após o final do mandato.  
+(E) Em caso de infração penal de que resulte grave violação a direitos humanos, o Procurador-Geral da 
+República poderá́ suscitar junto ao Supremo Tribunal Federal incidente de deslocamento da competência para 
+a Justiça Federal.  
+GABARITO: A 
+ 
+12. COMPETÊNCIA TERRITORIAL  
+Em regra, a competência territorial é determinada pelo local da consumação do delito. 
+Nos casos de tentativa, a competência é estabelecida com base no último ato de execução. 
+ 
+CPP, art. 70: “A competência será, de regra, determinada pelo lugar em que se consumar a infração, ou, no 
+caso de tentativa, pelo lugar em que for praticado o último ato de execução. 
+§ 1º Se, iniciada a execução no território nacional, a infração se consumar fora dele, a competência será 
+determinada pelo lugar em que tiver sido praticado, no Brasil, o último ato de execução. 
+§ 2º Quando o último ato de execução for praticado fora do território nacional, será competente o juiz do 
+lugar em que o crime, embora parcialmente, tenha produzido ou devia produzir seu resultado. 
+§ 3º Quando incerto o limite territorial entre duas ou mais jurisdições, ou quando incerta a jurisdição por ter 
+sido a infração consumada ou tentada nas divisas de duas ou mais jurisdições, a competência firmar-se-á pela 
+prevenção.” 
+ 
+Neste tópico, é necessário lembrar do momento de consumação de um delito, o qual dependerá da sua 
+natureza (crime de mera conduta, crime material, crime formal). É a partir da definição da espécie do delito 
+que é possível definir o local de sua consumação. 
+ 
+Ex: Extorsão feita por telefone em Bangu – Vítima em SP – Entrega do dinheiro em Campinas. Nesse caso, qual 
+é o juízo competente para o julgamento do crime? BH. 
+● Bangu – local da conduta (ação ou omissão). 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+● SP – local da consumação – Local onde houve o constrangimento. 
+● Campinas– local do exaurimento. 
+ 
+Bloco 4 
+ 
+CPP, art. 70: “A competência será, de regra, determinada pelo lugar em que se consumar a infração, ou, no 
+caso de tentativa, pelo lugar em que for praticado o último ato de execução. 
+§ 1º Se, iniciada a execução no território nacional, a infração se consumar fora dele, a competência será 
+determinada pelo lugar em que tiver sido praticado, no Brasil, o último ato de execução. 
+§ 2º Quando o último ato de execução for praticado fora do território nacional, será competente o juiz do 
+lugar em que o crime, embora parcialmente, tenha produzido ou devia produzir seu resultado. 
+§ 3º Quando incerto o limite territorial entre duas ou mais jurisdições, ou quando incerta a jurisdição por ter 
+sido a infração consumada ou tentada nas divisas de duas ou mais jurisdições, a competência firmar-se-á pela 
+prevenção.” 
+ 
+Obs.: A prevenção é critério residual de fixação de competência. O juiz que se anteceder aos demais na prática 
+de ato decisório é o prevento. Esse entendimento deve ser combinado com o juiz das garantias.  
+ 
+⮚ Crime permanente que se prolongou por várias comarcas: em tese, todos os juízos dessas comarcas 
+são igualmente competentes. Nesse caso, o critério a ser utilizado é a prevenção. 
+ 
+Ex.: extorsão mediante sequestro (art. 159, CP). Imagine que a vítima, sob a custódia dos bandidos, foi 
+sequestrada em Santos, depois passou por outras cidades de SP. 
+Quando se tratar de crime permanente ou infrações praticadas em continuidade que venham a atingir mais 
+de uma comarca, é necessário se valer do critério da prevenção. 
+ 
+CPP, art. 71: “ Tratando-se de infração continuada ou permanente, praticada em território de duas ou mais 
+jurisdições, a competência firmar-se-á pela prevenção.” 
+ 
+✔ A prevenção é critério residual de fixação de competência.  
+✔ Juiz prevento é o que praticar o primeiro ato decisório. 
+ 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+Atenção: nesse caso, o ato deve ter caráter decisório para tornar o juízo prevento. 
+ 
+CPP, art. 83: “Verificar-se-á a competência por prevenção toda vez que, concorrendo dois ou mais juízes 
+igualmente competentes ou com jurisdição cumulativa, um deles tiver antecedido aos outros na prática de 
+algum ato do processo ou de medida a este relativa, ainda que anterior ao oferecimento da denúncia ou da 
+queixa (arts. 70, § 3º, 71, 72, § 2º, e 78, II, c).”  
+ 
+⮚ Crimes plurilocais de homicídio (princípio do esboço do resultado) 
+Crime plurilocal é aquele em que a ação ou omissão ocorrem numa comarca e a consumação ocorre em outra 
+comarca. 
+ 
+No caso do crime de homicídio, é muito comum que ocorra a seguinte situação: 
+A pessoa se vê diante de uma conduta praticada em uma comarca X e a consumação ocorrendo em uma 
+comarca Y. 
+Exemplo: “A” leva um tiro em Sete Lagoas e morre em Belo Horizonte. Quem julga o crime? 
+À luz do art. 70, CPP, a resposta seria dada pela comarca onde ocorreu a produção do resultado. Entretanto, 
+quando se trata de crime plurilocal de homicídio, os tribunais ignoram a regra do art. 70 do CPP. Nesta 
+situação, a competência é definida pelo local da ação/omissão. 
+ 
+Em caso de crimes plurilocais, o art. 70 do CPP é colocado de lado por dois motivos: 
+● Por questões probatórias – É muito mais fácil produzir a prova no local da ação ou omissão do que no 
+local do resultado. 
+● Por razões de política criminal – Para fins político-criminais, é muito mais interessante o julgamento 
+do caso na comarca onde o delito ocorreu, pois a população local tem interesse em saber se o agente 
+será condenado ou absolvido. 
+ 
+Obs.: princípio do esboço do resultado é o que afirma que a competência deve ser definida não com base no 
+local da consumação, mas no local em que o resultado teria sido esboçado (Fernando de Almeida Pedroso). 
+ 
+⮚ Crimes Plurilocais X Crime à distância: 
+Crimes plurilocais: ambas as comarcas são do território nacional. 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+Crime à distância: Crime à distância é aquele cuja ação ou omissão se inicia no território nacional e o resultado 
+ocorre no estrangeiro (ou vice-versa) – art. 70, §§1º e 2º. 
+Exemplo: o agente atira na vítima em Foz do Iguaçu. A vítima, baleada, é levada ao Paraguai e lá ocorre o 
+resultado. Nesse caso, a competência territorial é dada pelo local da execução. 
+ 
+⮚ Crimes contra a honra praticados por meio da internet:  
+Crimes contra a honra, em regra, são de natureza formal e se consumam no exato momento em que o 
+conteúdo é disponibilizado na internet. Assim, em regra, a competência será do local da publicação. 
+Exemplo: se o agente publica a ofensa via celular de Campinas, a competência territorial será de Campinas. 
+ 
+Nessa linha: STJ, 3ª Seção, CC 184.269-PB, Rel. Min. Laurita Vaz, j. 09.02.2022.  
+ 
+✔ Se o crime for cometido por meio de mensagens privadas (honra subjetiva – crime de injúria), o crime 
+irá se consumar no local em que a vítima tomar conhecimento da ofensa. 
+ 
+⮚ Competência territorial com fundamento no domicílio do acusado 
+● Quando incerto o local da consumação do delito (art. 72 do CPP) – Neste caso, a competência é 
+definida com base no domicílio do acusado. 
+ 
+CPP, art. 72: “Não sendo conhecido o lugar da infração, a competência regular-se-á pelo domicílio ou 
+residência do réu. 
+§ 1o  Se o réu tiver mais de uma residência, a competência firmar-se-á pela prevenção. 
+§ 2o  Se o réu não tiver residência certa ou for ignorado o seu paradeiro, será competente o juiz que primeiro 
+tomar conhecimento do fato. 
+ 
+Exemplo: “A” está viajando de ônibus e “B” aproveita que “A” dormiu e furta o celular dele. Neste caso, a 
+competência é definida com base no domicílio do acusado. 
+ 
+● Nos casos de exclusiva ação penal privada: Nessa hipótese, o CPP afirma que o querelante pode optar 
+pelo domicílio do acusado, ainda que conhecido o local da consumação (art. 73, CPP) – Foro de eleição. 
+ 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+CPP, art. 73: “Nos casos de exclusiva ação privada, o querelante poderá preferir o foro de domicílio ou da 
+residência do réu, ainda quando conhecido o lugar da infração.” 
+ 
+Em suma: Nos casos de exclusiva ação penal privada, a competência pode ser determinada pelo local da 
+consumação ou domicílio do acusado. Trata-se de foro de eleição no processo penal. 
+ 
+TJ/PR 2023 (FGV) No tocante à determinação da competência para processar e julgar os feitos no processo 
+penal, é correto afirmar que nos casos de: 
+(A) exclusiva ação privada, poderá o querelante preferir o foro de domicílio ou da residência do réu, ainda 
+quando conhecido o lugar da infração; 
+(B) conexão, no concurso entre a jurisdição comum e a do juízo de menores, haverá unidade de processo e 
+julgamento;  
+(C) conexão, no concurso de jurisdições da mesma categoria, preponderará a do lugar da infração, à qual for 
+cominada a pena menos grave; 
+(D) infração continuada ou permanente, praticada em território de duas ou mais jurisdições, a competência 
+será determinada pelo domicílio da vítima; 
+(E) conexão ou continência, no concurso entre a jurisdição comum e a militar, haverá unidade de processo e 
+julgamento. 
+GABARITO: A 
+ 
+⮚ Competência territorial para o julgamento dos crimes de estelionato (Lei n. 14.155, de 2021).  
+ 
+CPP, art. 70. (...) 
+(...) 
+§4º Nos crimes previstos no art. 171 do Código Penal, quando praticados mediante depósito, mediante 
+emissão de cheques sem suficiente provisão de fundos em poder do sacado ou com o pagamento frustrado 
+ou mediante transferência de valores, a competência será definida pelo local do domicílio da vítima, e, em 
+caso de pluralidade de vítimas, a competência firmar-se-á pela prevenção. (Incluído pela Lei n. 14.155, de 
+2021) 
+ 
+✔ Esse novo regramento vale para qualquer crime do art. 171, CP. 
+ 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+Súmula 48 do STJ: “compete ao juízo do local da obtenção da vantagem ilícita processar e julgar crime de 
+estelionato cometido mediante falsificação de cheque”. 
+ 
+Súmula 244 do STJ: “compete ao foro do local da recusa processar e julgar o crime de estelionato mediante 
+cheque sem provisão de fundos”. Súmula ultrapassada 
+ 
+Súmula 521 do STF: “o foro competente para o processo e julgamento dos crimes de estelionato, sob a 
+modalidade da emissão dolosa de cheque sem provisão de fundos, é o do local onde se deu a recusa do 
+pagamento pelo sacado”. Súmula ultrapassada 
+ 
+O domicílio da vítima pode ser utilizado para definir a competência territorial. 
+ 
+- Vídeo do Youtube sobre a Lei n. 14.155, de 2021: https://www.youtube.com/watch?v=NEb-mw2NfTY 
+ 
+ 
+⮚ Crime de contrabando ou descaminho 
+ 
+Súmula 151 do STJ: “A competência para o processo e julgamento por crime de contrabando ou descaminho 
+define-se pela prevenção do juízo federal do lugar da apreensão dos bens.” 
+ 
+Em tese, o delito se consuma (descaminho) quando a pessoa passa pela alfândega (exemplo: mercadoria vinda 
+do Paraguai) e não faz o pagamento do imposto devido. À luz do art. 70, CPP, a competência seria de Foz do 
+Iguaçu. Entretanto, os tribunais ignoram a regra do art. 70 do CPP e trabalham com a regra do local de 
+apreensão da mercadoria. 
+ 
+⮚ Crime de tráfico de drogas por meio de remessa do exterior pela via postal 
+Súmula n. 528 do STJ: “Compete ao juiz federal do local da apreensão da droga remetida do exterior pela via 
+postal processar e julgar o crime de tráfico internacional” CANCELADA 
+ 
+O STJ cancelou a súmula ao perceber que, sob o ponto de vista probatório, ela é ineficaz, sendo muito melhor 
+outorgar a competência ao local de destino da droga. 
+ 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+STJ: “(...) Prestação jurisdicional efetiva depende de investigação policial eficiente. Caso inicialmente o local 
+da apreensão da droga possa apresentar-se como facilitador da colheita de provas no tocante à materialidade 
+delitiva, em um segundo momento, a distância do local de destino da droga dificulta sobremaneira as 
+investigações da autoria delitiva, sendo inegável que os autores do crime possuam  alguma ligação com o 
+endereço aposto na correspondência. A fixação da competência no local de destino da droga, quando houver 
+postagem do exterior para o Brasil com o  conhecimento do endereço designado para a entrega, proporcionará 
+eficiência da colheita de provas relativamente à autoria e, consequentemente, também viabilizará o exercício 
+da defesa de forma mais ampla. Em suma, deve ser estabelecida a competência no Juízo do local de destino 
+do entorpecente, mediante flexibilização da Súmula n. 528/STJ, em favor da facilitação da fase investigativa, 
+da 
+busca 
+da 
+verdade 
+e 
+da 
+duração 
+razoável 
+do 
+processo. 
+(STJ, 3ª Seção, CC 177.882/PR, Rel. Min. Joel Ilan Paciornik, j. 26.05.2021) 
+ 
+Bloco 5 
+ 
+13. CONEXÃO E CONTINÊNCIA 
+ 
+Em regra, elas são causas modificativas de competência. 
+ 
+A ideia é que dois acusados, se olhados de modo separado, seriam julgados por juízes distintos. Entretanto, 
+diante da continência ou conexão, o tribunal de maior graduação atrairá o julgamento do tribunal de menor 
+graduação. 
+ 
+Exemplo: roubo cometido em SP e receptação em Santos. 
+São dois crimes que, isoladamente considerados, seriam julgados em locais distintos. Entretanto, entre os dois 
+delitos do exemplo há conexão probatória. Devido a esse fato, os processos serão reunidos, ou seja, a 
+competência será modificada e os processos serão reunidos em um único feito (Simultaneus processus). 
+ 
+A conexão e a continência só podem incidir em casos de competência relativa. A competência absoluta não 
+admite modificação. 
+ 
+CPP, Art. 82.  Se, não obstante a conexão ou continência, forem instaurados processos diferentes, a 
+autoridade de jurisdição prevalente deverá avocar os processos que corram perante os outros juízes, salvo se 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+já estiverem com sentença definitiva. Neste caso, a unidade dos processos só se dará, ulteriormente, para o 
+efeito de soma ou de unificação das penas. 
+ 
+✔ A existência ou não de sentença definitiva é o limite para a reunião dos feitos. 
+✔ SÚMULA 235- A conexão não determina a reunião dos processos, se um deles já foi julgado. (decisão 
+recorrível) 
+ 
+13.1. Conexão. 
+Pode ser compreendida como o nexo, a dependência recíproca que dois ou mais fatos delituosos guardam 
+entre si, recomendando a união de todos eles em um mesmo processo penal, perante o mesmo órgão 
+jurisdicional, a fim de que este tenha uma perfeita visão do quadro probatório. 
+ 
+Art. 76.  A competência será determinada pela conexão: 
+I - se, ocorrendo duas ou mais infrações, houverem sido praticadas, ao mesmo tempo, por várias pessoas 
+reunidas, ou por várias pessoas em concurso, embora diverso o tempo e o lugar, ou por várias pessoas, umas 
+contra as outras; 
+II - se, no mesmo caso, houverem sido umas praticadas para facilitar ou ocultar as outras, ou para conseguir 
+impunidade ou vantagem em relação a qualquer delas; 
+III - quando a prova de uma infração ou de qualquer de suas circunstâncias elementares influir na prova de 
+outra infração. 
+ 
+13.1.1. Espécies de Conexão. 
+ 
+a) Conexão intersubjetiva: várias pessoas e vários delitos. 
+Na conexão intersubjetiva, há, obrigatoriamente, várias pessoas e vários crimes. A existência de vários delitos 
+a diferencia da continência. 
+ 
+Ela subdivide-se em 3 espécies: 
+ 
+a.1) Conexão intersubjetiva por simultaneidade: 
+Está prevista na primeira parte do inciso I, art. 76, CP:  
+ 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+CPP, art. 76: “A competência será determinada pela conexão: 
+I - se, ocorrendo duas ou mais infrações, houverem sido praticadas, ao mesmo tempo, por várias pessoas 
+reunidas (...)”. 
+ 
+Exemplo: saque a um supermercado. 
+✔ Nesse caso, as pessoas reunidas não estão agindo, necessariamente, em concurso de pessoas. Os 
+agentes se aproveitam das mesmas circunstâncias de tempo e de lugar para praticar os delitos. 
+ 
+a.2) Conexão intersubjetiva por concurso (concursal): 
+Está prevista na segunda parte do inciso I, art. 76, CPP:  
+ 
+CPP, art. 76: “A competência será determinada pela conexão: 
+I - “(...) ou por várias pessoas em concurso, embora diverso o tempo e o lugar (...).” 
+ 
+Exemplo: associação criminosa para tráfico.  
+ 
+Nessa situação, também há dois ou mais delitos e duas ou mais pessoas que cometem os crimes. Entretanto, 
+nesse caso, há concurso de agentes. 
+ 
+a.3) Conexão intersubjetiva por reciprocidade: 
+Há vários crimes e várias pessoas, mas, nesse caso, os delitos são praticados por uns agentes contra os outros. 
+Está prevista na parte final do inciso I, art. 76, CPP:  
+ 
+CPP, art. 76: “A competência será determinada pela conexão: 
+I - “(...) ou por várias pessoas, umas contra as outras”. 
+ 
+Atenção: na rixa, há apenas um crime (e não duas ou mais infrações).  
+ 
+✔ O melhor exemplo são as lesões corporais recíprocas (torcidas organizadas). 
+ 
+b) Conexão objetiva, lógica, material ou teleológica: 
+Está prevista no art. 76, II: 
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+CPP, art. 76, II: ““A competência será determinada pela conexão: 
+(...) 
+II- se, no mesmo caso, houverem sido umas praticadas para facilitar ou ocultar as outras, ou para conseguir 
+impunidade ou vantagem em relação a qualquer delas.” 
+ 
+c) Conexão instrumental, probatória ou processual: 
+Ocorre quando a prova de um crime influencia na existência de outra (art. 76, III, CPP): 
+CPP, art. 76, III: “quando a prova de uma infração ou de qualquer de suas circunstâncias elementares influir 
+na prova de outra infração.” 
+ 
+13.2. Continência. 
+Configura-se quando uma demanda, em face de seus elementos (partes, pedido e causa de pedir) estiver 
+contida em outra. 
+ 
+CPP, art. 77: “A competência será determinada pela continência quando: 
+I - duas ou mais pessoas forem acusadas pela mesma infração; 
+II - no caso de infração cometida nas condições previstas nos arts. 51, § 1º, 53, segunda parte, e 54 do Código 
+Penal.” 
+ 
+13.2.1. Espécies de Continência. 
+ 
+a) Continência subjetiva ou por cumulação subjetiva: 
+Há duas ou mais pessoas, mas o delito é único. 
+ 
+A previsão está no art. 77, I, CPP: 
+CPP, art. 77, I: “duas ou mais pessoas forem acusadas pela mesma infração” 
+ 
+Exemplo: “A” e “B” resolvem matar “C”. Neste caso, há um único crime de homicídio, praticado por duas 
+pessoas. Trata-se de continência por cumulação subjetiva. 
+ 
+b) Continência por cumulação objetiva: 
+
+ 
+ 
+20 
+www.g7juridico.com.br 
+Está prevista no inciso II, art. 77, CPP: 
+CPP, art. 77, II: “no caso de infração cometida nas condições previstas nos arts. 51, § 1º, 53, segunda parte, e 
+54 do Código Penal.” 
+ 
+Atenção: os artigos citados (arts. 51, § 1º; 53, segunda parte; e 54 do Código Penal) são anteriores à Reforma 
+da Parte Geral do Código Penal em 1984. Na verdade, essa continência ocorre nos casos de concurso formal 
+de crimes (art. 70, CP), aberratio ictus (art. 73, segunda parte, CP) e nos casos de resultado diverso do 
+pretendido (art. 74, segunda parte, CP). 
+ 
+CP, art. 70: “Quando o agente, mediante uma só ação ou omissão, pratica dois ou mais crimes, idênticos ou 
+não, aplica-se-lhe a mais grave das penas cabíveis ou, se iguais, somente uma delas, mas aumentada, em 
+qualquer caso, de um sexto até metade. As penas aplicam-se, entretanto, cumulativamente, se a ação ou 
+omissão é dolosa e os crimes concorrentes resultam de desígnios autônomos, consoante o disposto no artigo 
+anterior. (Redação dada pela Lei nº 7.209, de 11.7.1984) 
+Parágrafo único - Não poderá a pena exceder a que seria cabível pela regra do art. 69 deste Código. (Redação 
+dada pela Lei nº 7.209, de 11.7.1984)” 
+ 
+CP, art. 73: “Quando, por acidente ou erro no uso dos meios de execução, o agente, ao invés de atingir a 
+pessoa que pretendia ofender, atinge pessoa diversa, responde como se tivesse praticado o crime contra 
+aquela, atendendo-se ao disposto no § 3º do art. 20 deste Código. No caso de ser também atingida a pessoa 
+que o agente pretendia ofender, aplica-se a regra do art. 70 deste Código. (Redação dada pela Lei nº 7.209, 
+de 11.7.1984)” 
+ 
+CP, art. 74: “Fora dos casos do artigo anterior, quando, por acidente ou erro na execução do crime, sobrevém 
+resultado diverso do pretendido, o agente responde por culpa, se o fato é previsto como crime culposo; se 
+ocorre também o resultado pretendido, aplica-se a regra do art. 70 deste Código.  (Redação dada pela Lei nº 
+7.209, de 11.7.1984)” 
+ 
+MP/GO 2024 (FGV) - O Ministério Público ofereceu denúncia em face de Fábio, imputando-lhe a prática de 
+dois crimes de roubo, em concurso formal próprio. Em síntese, o denunciado ingressou em um coletivo e, 
+simulando portar uma arma de fogo, determinou que duas pessoas entregassem os seus pertences, o que fora 
+prontamente atendido. Na sequência, Fábio se evadiu na posse dos telefones celulares dos ofendidos. Sobre 
+
+ 
+ 
+21 
+www.g7juridico.com.br 
+a hipótese, considerando as disposições do Código de Processo Penal e o entendimento doutrinário 
+dominante, é correto afirmar que o processo e julgamento dos crimes de roubo perpetrados dar-se-á em 
+conjunto em razão da 
+(A) continência por cumulação subjetiva. 
+(B) continência por cumulação objetiva. 
+(C) conexão concursal. 
+(D) conexão objetiva. 
+(E) conexão lógica. 
+GABARITO: B 
+ 
+MP/SC 2023 (CESPE/CEBRASPE) - No que concerne ao juiz de garantias, à ação penal, à jurisdição e à 
+competência, julgue os itens a seguir.  
+100. Segundo o entendimento do STF, o arquivamento do inquérito pelo Poder Judiciário sem prévio 
+requerimento do titular da ação penal concretiza poder-dever do magistrado, que, na fase pré-processual da 
+persecução penal, atua como juiz de garantias.  
+101. O texto constitucional vigente prevê expressamente ser função institucional do Ministério Público 
+promover, privativamente, a ação penal pública, na forma da lei.  
+102. De acordo com o disposto no Código de Processo Penal, a conexão e a continência sempre importarão a 
+unidade de processo e julgamento.  
+103. De acordo com o Código de Processo Penal, é facultada ao Ministério Público a desistência da ação penal 
+na hipótese de convencimento da inexistência de razões para a condenação do réu.  
+104. Segundo o entendimento do STJ, a possibilidade de oferecimento do acordo de não persecução penal é 
+conferida exclusivamente ao Ministério Público, não cabendo ao Poder Judiciário determinar ao parquet que 
+o faça.  
+105. Conforme a jurisprudência do STJ, a ocorrência de conflito de competência independe da existência de 
+sentença com trânsito em julgado proferida por um dos juízos conflitantes.  
+GABARITO: 
+100. C 
+101. C 
+102. E 
+103. E 
+104. C 
+
+ 
+ 
+22 
+www.g7juridico.com.br 
+105. E 
+ 
+13.3. Efeitos da Conexão e da Continência 
+ 
+a) Processo e julgamento único (“simultaneus processus”): em regra, havendo conexão e continência, haverá 
+simultâneos processos (reunião de processos). 
+ 
+CPP, art. 79: “A conexão e a continência importarão unidade de processo e julgamento, salvo: 
+I - no concurso entre a jurisdição comum e a militar; 
+II - no concurso entre a jurisdição comum e a do juízo de menores.  
+§ 1º Cessará, em qualquer caso, a unidade do processo, se, em relação a algum corréu, sobrevier o caso 
+previsto no art. 152. 
+§ 2º  A unidade do processo não importará a do julgamento, se houver corréu foragido que não possa ser 
+julgado à revelia, ou ocorrer a hipótese do art. 461.”  
+ 
+Obs. 1: o art. 152 do CPP trata da doença mental superveniente à infração. 
+Exemplo: “A” e “B” matam “C”. Se “B”, durante o curso do processo, ficar doente, o Código de Processo Penal 
+prevê que o processo ficará sobrestado em relação a “B” e prosseguirá em relação a “A”. 
+ 
+Obs. 2: a hipótese do §2º do art. 79 do CPP não existe mais, pois hoje, no Tribunal do Júri, independentemente 
+da natureza do crime, o indivíduo pode ser julgado à revelia. 
+ 
+b) Um foro ou um ou um juízo exercerá força atrativa (“forum attractionis” ou “vis attractiva”): 
+ 
+CPP, art. 82: “Se, não obstante a conexão ou continência, forem instaurados processos diferentes, a 
+autoridade de jurisdição prevalente deverá avocar os processos que corram perante os outros juízes, salvo se 
+já estiverem com sentença definitiva. Neste caso, a unidade dos processos só se dará, ulteriormente, para o 
+efeito de soma ou de unificação das penas.” 
+ 
+Obs.: esse artigo traz a “avocatória”, ou seja, quando o juízo com força atrativa chama para si os demais 
+processos que devem ser reunidos devido à conexão e à continência. Se tais juízos negarem o envio de 
+processos, haverá um conflito positivo de competência, o qual será dirimido pelo respectivo tribunal. 
+
+ 
+ 
+23 
+www.g7juridico.com.br 
+ 
+Súmula 235 do STJ: “a conexão não determina a reunião dos processos, se um deles já foi julgado”. 
+ 
+13.4. Foro Prevalente. 
+ 
+a) Competência prevalente do Tribunal do Júri: 
+O Tribunal do Júri exerce força atrativa, salvo se forem crimes militares ou crimes eleitorais. 
+ 
+CPP, art. 78: “Na determinação da competência por conexão ou continência, serão observadas as seguintes 
+regras: (Redação dada pela Lei nº 263, de 23.2.1948) 
+I - no concurso entre a competência do júri e a de outro órgão da jurisdição comum, prevalecerá a 
+competência do júri; (Redação dada pela Lei nº 263, de 23.2.1948) 
+(...)”. 
+ 
+CPP, art.79: “A conexão e a continência importarão unidade de processo e julgamento, salvo: 
+I - no concurso entre a jurisdição comum e a militar; 
+II - no concurso entre a jurisdição comum e a do juízo de menores. 
+(...)” 
+ 
+b) Jurisdições distintas: 
+ 
+✔ Concurso entre jurisdição comum e especial: na visão do STF, a justiça eleitoral exerce força atrativa 
+quanto à comum (mesmo se este for da competência da justiça federal). 
+ 
+CPP, art. 78: “Na determinação da competência por conexão ou continência, serão observadas as seguintes 
+regras: (Redação dada pela Lei nº 263, de 23.2.1948) 
+(...) 
+IV - no concurso entre a jurisdição comum e a especial, prevalecerá esta. (Redação dada pela Lei nº 263, de 
+23.2.1948)” 
+ 
+- Concurso entre órgãos de jurisdição superior e inferior: 
+
+ 
+ 
+24 
+www.g7juridico.com.br 
+Exemplo: há um crime que deve ser julgado por um tribunal e um crime que deve ser julgado por um juízo de 
+1ª instância. Neste caso, prevalece a competência do tribunal de maior graduação. 
+ 
+CPP, art. 78: “Na determinação da competência por conexão ou continência, serão observadas as seguintes 
+regras: (Redação dada pela Lei nº 263, de 23.2.1948) 
+(...) 
+III - no concurso de jurisdições de diversas categorias, predominará a de maior graduação; (Redação dada 
+pela Lei nº 263, de 23.2.1948)” 
+ 
+CPP, art. 80: “Será facultativa a separação dos processos quando as infrações tiverem sido praticadas em 
+circunstâncias de tempo ou de lugar diferentes, ou, quando pelo excessivo número de acusados e para não 
+Ihes prolongar a prisão provisória, ou por outro motivo relevante, o juiz reputar conveniente a separação.” 
+ 
+- Concurso entre justiça federal e estadual: 
+Súmula 122 do STJ: “compete à Justiça Federal o processo e julgamento unificado dos crimes conexos de 
+competência federal e estadual, não se aplicando a regra do Art. 78, II, "a", do Código de Processo Penal”. 
+ 
+- Concurso entre infração penal comum e infração de menor potencial ofensivo: 
+Lei 9.099/95, Art. 60. “O Juizado Especial Criminal, provido por juízes togados ou togados e leigos, tem 
+competência para a conciliação, o julgamento e a execução das infrações penais de menor potencial ofensivo, 
+respeitadas as regras de conexão e continência. (Redação dada pela Lei nº 11.313, de 2006). 
+Parágrafo único. Na reunião de processos, perante o juízo comum ou o tribunal do júri, decorrentes da 
+aplicação das regras de conexão e continência, observar-se-ão os institutos da transação penal e da 
+composição dos danos civis.” (Incluído pela Lei nº 11.313, de 2006). 
+ 
+-  Jurisdições da mesma categoria: exemplo: roubo de veículo realizado em São Paulo e receptação realizada 
+em Santos. 
+ 
+- Regras de fixação: 
+1) Prevalece o juízo da comarca em que tiver sido praticado o delito mais grave* (CPP, art. 78, II, “a”); 
+Obs.: se a pena privativa de liberdade for semelhante, o delito mais grave será aquele em que a pena máxima 
+cominada for maior. 
+
+ 
+ 
+25 
+www.g7juridico.com.br 
+ 
+2) Local do maior número de infrações, se as penas forem de igual gravidade (CPP, art. 78, II, “b”); 
+ 
+3) Não havendo as distinções acima, o critério é o da prevenção (CPP, art. 78, II, “c”) - critério residual. 
+ 
+(Procurador da República-Março/2017). Crime apenado com 2 a 12 anos de reclusão foi cometido na jurisdição 
+federal do Município “X”. Outro crime, porém apenado com reclusão de 3 a 8 anos de reclusão, foi cometido 
+na jurisdição federal do Município “Y”. Os crimes são conexos entre si e devem ser processados conjuntamente 
+por força do art. 78, II, “a”, do CPP. Segundo entendimento preponderante na doutrina e na jurisprudência, a 
+competência é do Juízo Federal com jurisdição sobre o município “Y”.  
+GABARITO: ERRADA 
+ 
+(MPE- PROMOTOR DE JUSTIÇA –MP/SC – 2016) ANALISE OS ENUNCIADOS DAS QUESTÕES ABAIXO E ASSINALE 
+“VERDADEIRO” – (V) OU “FALSO” – (F) 
+ ( ) De acordo com o Código de Processo Penal, a conexão e a continência importarão unidade de processo e 
+julgamento, salvo no concurso entre a jurisdição comum e militar e no concurso entre a jurisdição comum e a 
+do juízo de menores. Segundo o mesmo Estatuto, na determinação da competência por conexão ou 
+continência serão observadas, entre outras, as seguintes regras: no concurso de jurisdições da mesma 
+categoria, preponderará a do lugar da infração à qual for cominada a pena mais grave; prevalecerá a do lugar 
+em que houver ocorrido o maior número de infrações, se as respectivas penas forem de igual gravidade. 
+GABARITO: VERDADEIRO 
+ 
+(MP/MG – Maio de 2018). Examine as alternativas abaixo, referentes à competência, assinalando a correta: 
+a) Entre as exceções ao princípio da unicidade, figura a situação em que o concurso de pessoas, em crime 
+doloso contra a vida, dá-se entre o agente que responde originariamente perante Tribunal de Justiça e aquele 
+que não se submete, em regra, a foro por prerrogativa de função; 
+b) Em crime praticado fora do Brasil, quando aplicável a lei brasileira, o juízo competente será sempre o da 
+Capital da República; 
+c) A teor do que dispõe o CPP, na hipótese de crimes conexos, concorrendo jurisdições da mesma categoria, 
+preponderá a determinada pela prevenção; 
+d) A unidade de processo e de julgamento imposta pelo CPP não prevalece se, ocorrendo dois crimes dolosos 
+contra a vida, conexos, for um deles de competência da Justiça Federal e outro da Justiça Estadual. 
+
+ 
+ 
+26 
+www.g7juridico.com.br 
+GABARITO: A 
+ 
+ 
+ 

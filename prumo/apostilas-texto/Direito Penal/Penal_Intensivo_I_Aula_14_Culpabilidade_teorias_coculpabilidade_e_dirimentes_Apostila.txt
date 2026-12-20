@@ -1,0 +1,586 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+INTENSIVO I 
+CLEBER MASSON 
+DIREITO PENAL 
+AULA 14 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário 
+• 
+CULPABILIDADE 
+• 
+Teorias da culpabilidade 
+• 
+Coculpabilidade 
+• 
+Dirimentes 
+• 
+IMPUTABILIDADE 
+• 
+Inimputabilidade 
+• 
+Semi-imputabilidade 
+ 
+ 
+Bloco 1 
+CULPABILIDADE 
+ 
+1. Natureza jurídica e conceito 
+ 
+A natureza jurídica de culpabilidade varia em conformidade com o conceito analítico de crime que se adota. 
+ 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+✓ Para os adeptos do conceito tripartido, a culpabilidade é elemento do crime. Neste caso, o crime 
+possui 3 elementos: fato típico, ilicitude e culpabilidade. 
+✓ De outro lado, para os bipartidos, a culpabilidade não é elemento do crime, é pressuposto para 
+aplicação da pena. 
+ 
+Conceito: A culpabilidade é o juízo de reprovabilidade, de censura, que recai sobre a formação e a 
+manifestação de vontade do agente. 
+ 
+2. Teorias da culpabilidade 
+ 
+Breves observações: 
+• 
+Teoria psicológica - adotada no sistema clássico -  A culpabilidade  era formada apenas pela 
+imputabilidade e pelo dolo normativo ou pela culpa. 
+• 
+Teoria psicológico-normativa – adotada no sistema neoclássico - A culpabilidade  era formada por 
+imputabilidade, por dolo normativo ou culpa, e por um terceiro elemento: exigibilidade de conduta 
+diversa. 
+• 
+Teoria normativa pura – adotada pelo sistema finalista. – A culpabilidade é composta por 3 elementos: 
+imputabilidade, potencial consciência de ilicitude exigibilidade de conduta diversa. 
+Na teoria normativa pura, a culpabilidade foi esvaziada no tocante aos elementos psicológicos. 
+ 
+2.1. A teoria adotada pelo Código Penal 
+ 
+A teoria adotada pelo Código Penal é a normativa pura.  
+ 
+A culpabilidade, nessa teoria, é formada por três elementos (nessa ordem): 
+• 
+Imputabilidade. 
+• 
+Potencial consciência da ilicitude. 
+• 
+Exigibilidade de conduta diversa. 
+ 
+3. Coculpabilidade 
+ 
+Coculpabilidade é uma teoria criada por Eugenio Raúl Zaffaroni. 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+A palavra coculpabilidade vem de concorrência de culpabilidades. Neste caso, há a culpabilidade do agente 
+envolvido na prática de um fato típico e ilícito, mas há também uma outra culpabilidade concorrendo com a 
+do primeiro agente. 
+ 
+De acordo com Zaffaroni, o ponto de partida dessa teoria é o entendimento de que nem todas as pessoas 
+nascem, crescem e se desenvolvem tendo as mesmas oportunidades de vida. Assim, Zaffaroni afirma que, 
+enquanto alguns têm uma vida estruturada, outras são abandonadas/marginalizadas tanto pela família quanto 
+pelo Estado e pela sociedade. As pessoas que nasceram e cresceram com mais estrutura têm uma propensão 
+muito menor de partir para o caminho da ilicitude em relação às pessoas marginalizadas. 
+ 
+Segundo Zaffaroni, a concorrência de culpabilidade envolve: 
+✓ A família; 
+✓ A sociedade; e 
+✓ O Estado. 
+ 
+Zaffaroni afirma que, quando essas pessoas marginalizadas praticam crime, elas possuem culpabilidade, 
+entretanto, também há culpabilidade da família, da sociedade e do Estado. Nesse caso, o grau de 
+reprovabilidade desse agente, segundo Zaffaroni, é menor do que o daquele agente que “nasceu em berço de 
+ouro”. 
+ 
+✓ O autor não defende que as pessoas marginalizadas têm o direito de delinquir, mas apenas que, 
+quando eles cometem crimes, o juízo de reprovabilidade delas é menor do que as pessoas que 
+nasceram e cresceram com boa estrutura familiar e social. 
+ 
+Zaffaroni escreveu essa teoria junto com um brasileiro (José Henrique Pierangelli). 
+✓ Para quem defende essa teoria no Brasil, a coculpabilidade é utilizada como atenuante inominada, 
+prevista no art. 66, CP. 
+ 
+CP, art. 66: “A pena poderá ser ainda atenuada em razão de circunstância relevante, anterior ou posterior ao 
+crime, embora não prevista expressamente em lei”.  
+ 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+Atenção: O STJ não admite essa teoria no Brasil (AgRg no REsp 1.770.619).  
+✓ O STJ afirma que essa teoria estimula a prática de delitos.  
+ 
+EMENTA: “AGRAVO REGIMENTAL NO RECURSO ESPECIAL. PENAL. ROUBO MAJORADO. EXASPERAÇÃO DA 
+PENA-BASE. CIRCUNSTÂNCIAS DO CRIME. AMEAÇA AOS FILHOS DAS VÍTIMAS. MOTIVAÇÃO SUFICIENTE. 
+ELEMENTO QUE NÃO SE AFIGURA INERENTE AO TIPO PENAL. TERCEIRA FASE DA DOSIMETRIA. AUSÊNCIA DE 
+MOTIVAÇÃO CONCRETA PARA A INCIDÊNCIA DAS QUALIFICADORAS. INVERSÃO DO JULGADO. INCIDÊNCIA DA 
+SÚMULA N.º 7 DO SUPERIOR TRIBUNAL DE JUSTIÇA. AGRAVO REGIMENTAL DESPROVIDO. 1. A majoração da 
+pena-base decorrente da valoração negativa das circunstâncias do crime foi suficientemente fundamentada à 
+vista de dados concretos, porquanto foram declinados elementos que emprestaram à conduta do Recorrente 
+especial reprovabilidade - coação psicológica sofrida pelas vítimas e ameaça dirigida aos filhos delas -, os quais 
+não se afiguram inerentes ao próprio tipo penal. Desse modo, a exasperação da reprimenda foi devidamente 
+justificada no citado vetor, que se afastou do normal à espécie. 2. A teoria da coculpabilidade não pode ser 
+erigida à condição de verdadeiro prêmio para agentes que não assumem a sua responsabilidade social e fazem 
+da criminalidade um meio de vida. 3. Segundo a jurisprudência desta Corte Superior de Justiça, a teor do 
+comando normativo contido na Súmula n.º 443/STJ, a presença de mais de uma majorante no crime, ou a 
+gravidade que é inerente a ele, não é causa obrigatória de exasperação da punição em fração acima da mínima 
+prevista, exceto quando o magistrado, no caso concreto, constate a existência de motivos idôneos que 
+indiquem a necessidade da exasperação, o que não ocorreu na espécie. 4. Na espécie, contudo, o Magistrado 
+primevo, na terceira fase da dosimetria, no que foi corroborado pelo Tribunal de origem, fixou a fração mínima 
+- 1/3 (um terço) - para a exasperação da reprimenda por força das majorantes previstas nos incisos I, II e V do 
+§ 2.º do art. 157 do Código Penal. 5. A pretensão de afastar a incidência das qualificadoras antes mencionadas 
+demandaria, necessariamente, o revolvimento do conjunto fático-probatório acostado aos autos, desiderato 
+esse incabível na via estreita do recurso especial, a teor da Súmula n.º 7 do Superior Tribunal de Justiça. 6. 
+Agravo regimental desprovido.” (AgRg no REsp 1770619 / PE, Rel. Min. Laurita Vaz. T6. Julgado em 
+06/06/2019. DJe 18/06/2019). 
+ 
+3.1. Coculpabilidade às avessas e suas perspectivas fundamentais 
+O concurso do MP de Minas Gerais cobrou a seguinte questão: “Discorra sobre a coculpabilidade às avessas e 
+suas perspectivas fundamentais”. 
+ 
+Essa coculpabilidade às avessas também não tem previsão legal e, nesse caso, não foi criada por Zaffaroni. 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+✓ Essa teoria surge no Brasil. 
+ 
+Bloco 2 
+ 
+Perspectivas fundamentais da coculpabilidade às avessas: 
+ 
+a) Propõe a identificação crítica da seletividade do sistema penal e a incriminação da vulnerabilidade. 
+Trata-se da constatação de que o sistema penal é discriminatório/segregacionista e seleciona as pessoas mais 
+pobres/frágeis e vulneráveis para serem punidas. 
+ 
+✓ A crítica aqui se refere à seletividade do Direito Penal, que escolhe quem punir: os mais pobres, 
+excluídos e marginalizados, que são aqueles que cometem os crimes de furto, roubo, tráfico etc.  
+ 
+b) Tratamento penal mais severo nos crimes praticados por pessoas dotadas de elevado poder econômico. 
+A pessoa dotada de elevado poder econômico, que abusa desse poder para cometer crimes, deve receber 
+tratamento mais severo (pena maior). Isso porque, se, de um lado, o pobre/desamparado deve receber um 
+tratamento mais brando; de outro, o rico/abastado deve receber tratamento mais severo quando comete 
+infrações penais. 
+ 
+✓ A coculpabilidade às avessas se refere à coculpabilidade ao contrário. Assim sendo, trata-se de teoria 
+que, em síntese, propõe um tratamento penal mais severo para aquele que é favorecido 
+economicamente, com boa estrutura familiar e com bom grau de educação, já que ela não teria 
+nenhum motivo para praticar crimes. 
+ 
+Questão: A coculpabilidade às avessas pode ser utilizada como agravante? 
+Não, pois não há previsão legal (princípio da reserva legal). Não se admite, no direito penal, analogia “in malam 
+partem”. 
+ 
+Essa teoria é utilizada no Brasil na fixação da pena-base (1ª fase). Trata-se de circunstância judicial 
+desfavorável (art. 59, caput, CP). 
+ 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+CP, art. 59, caput: “O juiz, atendendo à culpabilidade, aos antecedentes, à conduta social, à personalidade do 
+agente, aos motivos, às circunstâncias e conseqüências do crime, bem como ao comportamento da vítima, 
+estabelecerá, conforme seja necessário e suficiente para reprovação e prevenção do crime:” 
+ 
+4. Dirimentes 
+Dirimentes são as causas excludentes da culpabilidade.  
+✓ Não se deve confundir dirimentes com eximentes, pois estas são causas excludentes da ilicitude. 
+ 
+A culpabilidade é formada por 3 elementos: a imputabilidade, a potencial consciência da ilicitude e a 
+exigibilidade de conduta diversa. 
+Há dirimentes legais em cada um desses elementos. 
+ 
+1. IMPUTABILIDADE 
+ 
+1.1. Introdução 
+Segundo alguns autores, a imputabilidade é o próprio pressuposto da culpabilidade, ou seja, seria mais do que 
+um simples elemento da culpabilidade. 
+ 
+1.2. Conceito 
+Imputabilidade é a capacidade do agente de “entender e de querer”. É a capacidade de entendimento 
+(intelectivo) e de autodeterminação (volitivo). 
+✓ Imputabilidade é a capacidade de o agente entender o caráter ilícito do fato e de determinar-se de 
+acordo com esse entendimento. 
+ 
+A imputabilidade possui dois elementos: 
+1º) É a capacidade de entender o caráter ilícito do fato. 
+2º) É a capacidade de autodeterminação (determinar-se de acordo com esse entendimento) – Elemento 
+volitivo. 
+ 
+✓ A partir dos 18 anos, surge a presunção de imputabilidade – Critério cronológico – Trata-se de 
+presunção relativa, pois cede diante de prova em contrário. 
+ 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+1.3. Momento para análise da imputabilidade 
+ 
+CP, art. 26 caput: “É isento de pena o agente que, por doença mental ou desenvolvimento mental incompleto 
+ou retardado, era, ao tempo da ação ou da omissão, inteiramente incapaz de entender o caráter ilícito do 
+fato ou de determinar-se de acordo com esse entendimento” 
+ 
+✓ A imputabilidade penal deve ser analisada ao tempo da conduta. 
+✓ Quando o CP usa a fórmula “não há crime”, trata-se de excludente da ilicitude. Quando ele se refere 
+“é isento de pena”, trata-se de excludente da culpabilidade. 
+ 
+Bloco 3 
+Analisa-se a imputabilidade do agente no momento em que a conduta é praticada (ação ou omissão). Isso é 
+um desdobramento/consequência da teoria da atividade, adotada pelo art. 4º do CP no tocante ao tempo do 
+crime. 
+ 
+✓ As alterações posteriores são irrelevantes para fins de averiguar a imputabilidade/inimputabilidade 
+penal. 
+ 
+ 
+2. Inimputabilidade 
+Trata-se de ausência de imputabilidade. 
+ 
+2.1. Causas de inimputabilidade penal 
+O Código Penal prevê cinco causas de inimputabilidade: 
+a) Menoridade  
+b) Doença mental 
+c) Desenvolvimento mental incompleto                   
+d) Desenvolvimento mental retardado. 
+e) Embriaguez completa fortuita ou acidental  
+ 
+2.2. Sistemas (critérios ou métodos) para identificação da inimputabilidade 
+Existem 3 critérios apontados pela doutrina: 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+a) Biológico: esse sistema afirma que basta uma causa mental deficiente para que se classifique a pessoa como 
+inimputável. 
+ 
+b) Psicológico: para esse sistema, não importa se a pessoa tem ou não alguma deficiência mental. O 
+importante é verificar se a pessoa possui alguma alteração no comportamento ao tempo da conduta. 
+ 
+c) Biopsicológico: esse sistema é a fusão dos dois anteriores.  
+Assim, para se tratar uma pessoa como inimputável, o agente deve ter alguma anomalia mental e, em razão 
+dessa causa, deve apresentar uma alteração no comportamento no momento da prática da conduta. 
+ 
+Questão: Qual desses sistemas é adotado pelo ordenamento jurídico brasileiro? 
+⮚ O sistema biopsicológico é a regra geral, conforme art. 26, caput do CP.  
+⮚ Adota-se a regra geral em 3 casos: doença mental; desenvolvimento mental incompleto e 
+desenvolvimento mental retardado. 
+⮚ A título de exceção, o Brasil também adota o critério biológico, nesse caso, especificamente para os 
+menores de 18 anos.  
+⮚ O sistema psicológico também é adotado no Brasil, especificamente, no caso de embriaguez completa 
+fortuita ou acidental (exceção). 
+ 
+Em suma: O ordenamento jurídico brasileiro adota os três sistemas citados anteriormente. 
+ 
+2.3. Menoridade 
+Nesse aspecto, adota-se o sistema biológico (art. 27, CP; e art. 228, CF). 
+ 
+CP, art. 27: “Os menores de 18 (dezoito) anos são penalmente inimputáveis, ficando sujeitos às normas 
+estabelecidas na legislação especial.” 
+ 
+CF, art. 228: “São penalmente inimputáveis os menores de dezoito anos, sujeitos às normas da legislação 
+especial.” 
+ 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+O sistema biológico traz uma presunção absoluta de inimputabilidade (iuris et de iure), ou seja, os menores 
+de 18 anos são inimputáveis e não se admite prova em sentido contrário. 
+✔ Atenção: para os maiores de 18 anos, existe uma presunção relativa de imputabilidade. Para os 
+menores de 18 anos, incide uma presunção absoluta de inimputabilidade (não cabe prova em 
+contrário). 
+ 
+A inimputabilidade (no caso da menoridade) é inerente ao estado civil das pessoas e deve ser provada por 
+meio dos documentos hábeis. Isso significa que não basta a mera alegação do agente. 
+ 
+Súmula 74, STJ: “Para efeitos penais, o reconhecimento da menoridade do réu requer prova por documento 
+hábil”. 
+ 
+✓ A menoridade é provada por RG, certidão de nascimento ou outro documento equivalente. 
+ 
+2.3.1. Menor de 18 anos e emancipação civil 
+A emancipação civil não produz efeitos no direito penal. Assim sendo, capacidade civil não se confunde com 
+a imputabilidade penal. 
+ 
+A emancipação civil não exclui a inimputabilidade penal do menor de 18 anos. Neste caso, o menor de 18 anos 
+será capaz para o Direito Civil, mas continua sendo inimputável para o Direito Penal. 
+ 
+2.3.2. Crimes permanentes e superveniência da maioridade penal 
+Crimes permanentes são aqueles cuja consumação se prolonga no tempo pela vontade do agente. O agente, 
+voluntariamente, mantém aquela situação contrária ao Direito Penal. 
+ 
+Neste tipo de crime, a prisão em flagrante é cabível em qualquer momento, enquanto durar a permanência. 
+A prescrição somente começa a correr quando cessar a permanência. 
+ 
+Exemplo: extorsão mediante sequestro.  
+ 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+ 
+Neste caso, o crime se consuma com a privação da liberdade da vítima e continua se consumando até a 
+libertação dela. 
+Se o agente priva a liberdade da vítima enquanto possui 17 anos, mas prolonga o cativeiro após completar 18 
+anos, ele responderá pelo crime (a partir da data em que atingiu a maioridade penal). 
+No exemplo dado, o agente será tratado como imputável, pois ele começou a praticar o crime na condição 
+de inimputável, mas ele também praticou o crime na condição de imputável. 
+ 
+2.3.3. Menoridade penal e crimes militares 
+Como o CPM é anterior à Constituição Federal, alguns de seus artigos não foram por ela recepcionados. Um 
+exemplo é o art. 50: 
+ 
+Art. 50 do Código Penal Militar: “O menor de dezoito anos é inimputável, salvo se, já tendo completado 
+dezesseis anos, revela suficiente desenvolvimento psíquico para entender o caráter ilícito do fato e 
+determinar-se de acordo com este entendimento. Neste caso, a pena aplicável é diminuída de um terço até a 
+metade.” Modificado pela Lei 14.688/2023 
+ 
+✔ No caso do art. 50 do CPM, houve a admissão da imputabilidade penal de maiores de 16 anos. Assim 
+sendo, a parte destacada em amarelo não foi recepcionada pela CF/1988. Depois disso, a Lei 
+14.688/2023 modificou o art. Citado. 
+ 
+Bloco 4 
+2.4. Doença mental 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+A expressão doença mental deve ser interpretada em sentido amplo, abrangendo toda e qualquer 
+enfermidade de origem patológica ou toxicológica, congênita ou adquirida, permanente ou transitória, que 
+retira do agente a capacidade de entendimento e de autodeterminação. 
+ 
+Observações: 
+● Pode ser congênita ou adquirida, ou seja, a pessoa pode nascer com ela ou pode adquiri-la. 
+● De origem patológica ou toxicológica: a doença mental pode ser adquirida pelo uso de álcool e drogas. 
+● Pode ser permanente ou transitória, bastando que ela exista ao tempo da conduta, de modo a privar 
+o agente de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento.  
+Exemplo de doença mental transitória: delírios febris dos pneumônicos e dos portadores de febre 
+tifoide. 
+Observação: se ficar provado que o agente, no meio de um delírio febril, cometeu um fato típico e 
+ilícito, ele será tratado como inimputável. 
+ 
+2.4.1. Doença mental e intervalos de lucidez 
+ 
+Questão: Imagine que uma pessoa é doente mental por anos. Em determinado momento, ela possui um 
+intervalo de lucidez e comete um crime. Nesse caso, ela será tratada como imputável ou inimputável? 
+O doente mental que comete o fato durante o intervalo de lucidez deve ser tratado como imputável. Isso 
+porque, neste caso, adota-se o sistema biopsicológico, ou seja, o agente possui a doença mental (aspecto 
+biológico), mas, no caso concreto, não há alteração de comportamento (aspecto psicológico). 
+ 
+2.5. Desenvolvimento mental incompleto e desenvolvimento mental retardado 
+ 
+Desenvolvimento mental incompleto ocorre nos casos em que a pessoa, por algum motivo, ainda não alcançou 
+a plena capacidade mental para fins penais.  
+ 
+● O agente, neste caso, é maior de 18 anos, mas não atingiu a plena capacidade mental. 
+Exemplo: a doutrina traz os indígenas como exemplo de desenvolvimento mental incompleto. 
+Exemplo: a doutrina traz o surdo-mudo como exemplo de desenvolvimento mental retardado. 
+ 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+Atenção: isso não significa que todo índio e todo surdo-mudo são inimputáveis. Ambos podem ser 
+inimputáveis, a depender da avaliação no caso concreto (perícia). 
+ 
+Observação: no caso dos índios, ainda há o exame antropológico. Trata-se de exame que constata o grau de 
+adaptação do índio à vida em sociedade. A perícia, neste caso, pode chegar a três conclusões distintas: 
+1ª) O índio está perfeitamente adaptado à vida em sociedade. O índio será, nesta situação, tratado como 
+imputável. 
+ 
+2ª) O índio está parcialmente adaptado à vida em sociedade. O índio será, nesta situação, tratado como semi-
+imputável. 
+3ª) O índio não está adaptado à vida em sociedade. O índio será, nesta situação, tratado como inimputável. 
+ 
+Para o surdo-mudo, há um procedimento similar.  
+O professor destaca que o surdo-mudo pode ter a compreensão da linguagem de sinais e pode conseguir se 
+expressar do mesmo modo. Neste caso, será tratado como imputável. 
+O surdo-mudo pode, entretanto, estar parcialmente adaptado à vida em sociedade. Nesta situação, será 
+tratado como semi-imputável. 
+Se, de outra forma, constatar-se que o surdo-mudo não entende nada do que se passa à sua volta, será tratado 
+como inimputável. 
+ 
+2.6. A perícia médica 
+A perícia médica é obrigatória em razão do sistema biopsicológico. Trata-se demeio legal de prova da 
+imputabilidade. 
+ 
+A partir dos 18 anos, presume-se que a pessoa é imputável. Entretanto, essa presunção é relativa (iuris 
+tantum), pois ela pode ceder com a prova em contrário, que, no caso, é feita exclusivamente por perícia 
+médica. 
+ 
+✓ A perícia médica é o único instrumento idôneo para derrubar a presunção de imputabilidade do maior 
+de 18 anos. Trata-se do meio legal de prova da inimputabilidade dos maiores de 18 anos de idade. 
+✓ A perícia médica não pode ser substituída por outra prova. 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+Exemplo: se a pessoa tem uma interdição civil, isso não serve para provar a inimputabilidade dele na 
+esfera penal. 
+ 
+O juiz não tem conhecimentos médicos e, por isso, não pode substituir um médico (ainda que seja formado 
+em medicina também). 
+ 
+Essa perícia é chamada de “incidente de insanidade mental”. Esse incidente pode ser instaurado de ofício ou 
+mediante provocação das partes, podendo ocorrer durante o inquérito policial ou durante a ação penal. 
+ 
+Atenção: o juiz não está obrigado a instaurar o incidente de insanidade mental quando houver requerimento 
+das partes. O juiz deve verificar que há uma suspeita fundada acerca da sanidade mental do agente. 
+ 
+Esse incidente tramita em autos apartados (art. 153, CPP). 
+ 
+O incidente de insanidade mental suspende o processo, mas não suspende a prescrição.  
+✓ A suspensão da prescrição penal é algo prejudicial ao réu. Assim sendo, as causas 
+suspensivas/interruptivas da prescrição devem estar previstas em lei e, nesse caso, não há previsão. 
+ 
+A conclusão da perícia não vincula o juiz, conforme art. 182 do CPP: 
+ 
+Art. 182 do Código de Processo Penal: “O juiz não ficará adstrito ao laudo, podendo aceitá-lo ou rejeitá-lo, no 
+todo ou em parte.” 
+ 
+Essa regra do art. 182 do CPP consagra o peritum peritorum, ou seja, o juiz “é o perito dos peritos”.  
+Atenção: o juiz, caso não acate o parecer do perito, rejeitará o laudo e determinará a realização de nova 
+perícia. Isso ocorre porque o juiz não pode substituir os conhecimentos do perito/médico (ainda que seja 
+formado em medicina). 
+ 
+Bloco 5 
+ 
+2.7. Efeitos da inimputabilidade 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+Os menores de 18 anos se submetem à legislação especial (ECA – Lei 8.069/90). Nesse caso, eles não serão 
+processados criminalmente. Serão tratados pela Vara da Infância e da Juventude por meio do Procedimento 
+de Apuração de Ato Infracional. 
+ 
+Os demais inimputáveis são processados e julgados pela justiça penal. A sentença proferida em relação a eles 
+é absolutória. 
+● A absolvição do inimputável pode ser própria ou imprópria.  
+o Absolvição própria é a absolvição propriamente dita, ou seja, não é aplicada nenhuma sanção penal.  
+o Absolvição imprópria seria, para fins exclusivamente didáticos, uma espécie de “condenação do 
+inimputável”. Nesse caso, há todos os elementos para a condenação, mas falta a imputabilidade. 
+Assim, o juiz absolve, mas aplica uma medida de segurança. A absolvição imprópria está prevista no 
+art. 386, §único, CPP: 
+ 
+CPP, art. 386, parágrafo único, inc. III: 
+“Parágrafo único.  Na sentença absolutória, o juiz: 
+(...) 
+III - aplicará medida de segurança, se cabível.” 
+ 
+3. Semi-imputabilidade 
+Trata-se de causa de redução de pena. 
+ 
+CP, art. 26, parágrafo único: “A pena pode ser reduzida de um a dois terços, se o agente, em virtude de 
+perturbação de saúde mental ou por desenvolvimento mental incompleto ou retardado não era inteiramente 
+capaz de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento.” 
+ 
+✓ Há apenas uma diferença de grau entre a doença mental e a perturbação de saúde mental. 
+✓ A perturbação da saúde mental é uma doença mental. A diferença entre elas está no grau de 
+comprometimento da saúde (diferença quantitativa). 
+ 
+3.1. Terminologias 
+ 
+A expressão semi-imputabilidade é refutada por parte da doutrina.  
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+✓ Esses autores que discordam da terminologia propõem outros nomes: “imputabilidade diminuída”, 
+“imputabilidade restrita”.  
+ 
+A Lei 12.403/2011 modificou o CPP na parte da prisão, medidas cautelares e fiança. Essa lei prevê, no art. 319, 
+VII, a medida cautelar de internação provisória. Nesse dispositivo, o legislador cita o termo “semi-
+imputabilidade”. 
+ 
+CPP, art. 319, VII: 
+“VII - internação provisória do acusado nas hipóteses de crimes praticados com violência ou grave ameaça, 
+quando os peritos concluírem ser inimputável ou semi-imputável e houver risco de reiteração; “ 
+ 
+3.2. Conceito 
+ 
+A semi-imputabilidade é a causa de diminuição da pena, derivada de perturbação da saúde mental por 
+desenvolvimento mental incompleto ou desenvolvimento mental retardado, que reduz a capacidade de 
+entendimento e de autodeterminação do agente. Ela não exclui a culpabilidade nem isenta o agente de pena. 
+ 
+✓ A semi-imputabilidade não tira do agente a capacidade de entendimento e de autodeterminação, mas 
+diminui essa capacidade. 
+ 
+3.3. Natureza jurídica da semi-imputabilidade 
+A semi-imputabilidade é causa de diminuição da pena e, portanto, incide na terceira e última fase do critério 
+trifásico de aplicação da pena. 
+ 
+3.4. Sistema adotado 
+Para o semi-imputável, também se adota o sistema biopsicológico.  
+✓ Para reconhecer a semi-imputabilidade, também é necessária perícia médica, pois vigora o sistema 
+biopsicológico. 
+ 
+3.5. Efeitos 
+Os semi-imputáveis sempre são processados e julgados na justiça penal.  
+ 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+A sentença proferida em face do semi-imputável pode ser condenatória (quando o semi-imputável praticou a 
+infração penal).  
+Caso seja condenado, o juiz, obrigatoriamente, vai diminuir a pena de 1/3 a 2/3. Posteriormente, o juiz vai 
+analisar a necessidade de substituição da pena diminuída por medida de segurança. 
+ 
+✓ O semi-imputável também é chamado de “fronteiriço”. 
+ 
+Sistematizando: 
+Três etapas em caso de condenação: 
+1ª) Condenação do semi-imputável; 
+2ª) Diminuição da pena de um a dois terços; e 
+3ª) Análise da possibilidade de substituição da pena diminuída por medida de segurança. 
+ 
+Questão: Como é feita a diminuição da pena de 1/3 a 2/3? 
+No caso do semi-imputável, a perícia que vai definir, no caso concreto, o grau de afetação da capacidade de 
+entendimento e de autodeterminação. De acordo com a conclusão pericial, o agente poderá ter uma maior 
+ou uma menor diminuição da pena. 
+ 
+Observações: 
+✓ No caso do semi-imputável, a periculosidade é real/concreta, ou seja, ela não se presume - deve ser 
+provada no caso concreto. Assim, há duas situações: 
+a) O laudo indica que o agente é semi-imputável – Nesse caso, ele cumpre a pena diminuída de um a 
+dois terços. 
+b) O laudo indica que o agente é semi-imputável e possui periculosidade. Nesse caso, após o juiz 
+diminuir a pena de um a dois terços, ela será substituída por medida de segurança. 
+ 
+A Lei 7.209/1984 (reforma do Código Penal) adotou o sistema vicariante ou unitário. 
+✓ Vicariante é sinônimo de substitutivo. 
+✓ Na redação original do Código Penal (1940), adotava-se o sistema duplo binário (“dois trilhos” ou 
+“dupla via”). Neste caso, inicialmente, o semi-imputável cumpria uma pena diminuída. Após isso, 
+ele passava por uma perícia para verificar se apresentava periculosidade e, em caso positivo, ele 
+cumpria medida de segurança. 

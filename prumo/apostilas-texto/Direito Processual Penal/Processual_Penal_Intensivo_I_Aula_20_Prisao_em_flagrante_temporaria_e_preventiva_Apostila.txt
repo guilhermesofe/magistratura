@@ -1,0 +1,1355 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+INTENSIVO I 
+RENATO BRASILEIRO 
+DIREITO PROCESSUAL PENAL 
+AULA 20 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário: 
+5. PRISÃO EM FLAGRANTE. 
+5.1. Conceito. 
+5.2. (Des) necessidade de mandado de prisão nos casos de flagrante delito.  
+5.3. Espécies de Prisão em Flagrante  
+5.4. Flagrante nas várias espécies de crimes: 
+5.5. Convalidação Judicial da prisão em flagrante. 
+6. PRISÃO TEMPORÁRIA E PRISÃO PREVENTIVA. 
+6.1. Prisão preventiva  
+6.2. Prisão temporária  
+7. PRISÃO DOMICILIAR. 
+ 
+Bloco 1 
+Tema: MEDIDAS CAUTELARES DE NATUREZA PESSOAL III 
+ 
+5. PRISÃO EM FLAGRANTE. 
+CF/88 
+Art. 5º, LXI - “ninguém será preso senão em flagrante delito ou por ordem escrita e fundamentada de 
+autoridade judiciária competente, salvo nos casos de transgressão militar ou crime propriamente militar, 
+definidos em lei;” 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+Flagrante vem da palavra queimar. 
+ 
+5.1. Conceito. 
+É uma medida de autodefesa da sociedade, caracterizada pela privação da liberdade de locomoção daquele 
+que é surpreendido em situação de flagrância, a ser executada independentemente de prévia autorização 
+judicial. 
+Para saber se alguém pode ou não ser preso, é necessário verificar se a pessoa está em situação de flagrância. 
+ 
+A prisão em flagrante não depende de autorização judicial prévia (o magistrado realiza o controle em 
+momento posterior). Além disso, ela não depende de mandado de prisão. 
+ 
+5.2. (Des) necessidade de mandado de prisão nos casos de flagrante delito.  
+Não é necessário um mandado de prisão para a prisão em flagrante delito. 
+ 
+Além da prisão em flagrante (que não depende de mandado de prisão), há outras hipóteses que não 
+dependem de mandado. Veja a seguir. 
+ 
+Obs. 1: Hipóteses em que a prisão pode ser realizada sem a exibição imediata do mandado de prisão (sine 
+mandado ad capiendum): 
+ 
+1ª) De acordo com o art. 287 do CPP, se a infração for inafiançável, a falta de exibição do mandado não obstará 
+a prisão. 
+CPP, art. 287: “Se a infração for inafiançável, a falta de exibição do mandado não obstará a prisão, e o preso, 
+em tal caso, será imediatamente apresentado ao juiz que tiver expedido o mandado, para a realização de 
+audiência de custódia.” 
+ 
+CPP, art. 299: “A captura poderá ser requisitada, à vista de mandado judicial, por qualquer meio de 
+comunicação, tomadas pela autoridade, a quem se fizer a requisição, as precauções necessárias para averiguar 
+a autenticidade desta.” 
+ 
+2ª) Recaptura de réu evadido do sistema prisional (art. 684, CPP). 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+CPP, art. 684 “A recaptura do réu evadido não depende de prévia ordem judicial e poderá ser efetuada por 
+qualquer pessoa.” 
+ 
+Obs. 2: Não há necessidade de ordem judicial, nem tampouco de mandado de prisão nas hipóteses de (a) 
+prisão em flagrante; (b) transgressões militares e crimes propriamente militares; (c) durante o Estado de 
+Defesa (CF, art. 136, §3º); (d) durante o Estado de Sítio (CF, art. 139). 
+ 
+Obs. 3: “Mandado de prisão em flagrante” expedido de ofício pelo Min. Alexandre de Moraes em face do 
+Deputado Federal Daniel Silveira, que havia publicado vídeo em redes sociais no qual, além de atacar 
+frontalmente os Ministros do Supremo Tribunal Federal, por meio de diversas ameaças e ofensas, teria 
+expressamente propagado a adoção de medidas antidemocráticas contra aquela Corte, bem como instigado 
+a adoção de medidas violentas contra a vida e a segurança de seus membros, em clara afronta aos princípios 
+democráticos, republicanos e da separação de Poderes.  
+ 
+✓ Em um primeiro momento, a decisão que originou o mandado de prisão em flagrante e de ofício foi 
+monocrática e proferida pelo Min. Alexandre de Moraes.  
+✓ Na sequência, essa decisão foi levada à apreciação do Pleno do STF, que a confirmou. Veja o excerto 
+abaixo: 
+ 
+Na visão do STF (Pleno, Inq. 4.781 Ref.-DF, j. 17.02.2021) tais condutas, além de tipificarem crimes contra a 
+honra do Poder Judiciário e dos ministros do STF, são previstas, expressamente, na Lei 7.170/1983, 
+especificamente, nos arts. 17, 18, 22, I e IV, 23, I, II e IV, e 26. Configurariam, ademais, hipótese de flagrante 
+delito, pois verifica-se, de maneira clara e evidente, a perpetuação no tempo dos delitos acima mencionados, 
+uma vez que o referido vídeo permaneceu disponível e acessível a todos os usuários da rede mundial de 
+computadores. Ressaltou-se que as condutas criminosas atentariam diretamente contra a ordem 
+constitucional e o Estado Democrático, apresentando, portanto, todos os requisitos para que fosse decretada 
+a prisão preventiva, nos termos do art. 312 do CPP, tornando, consequentemente, essa prática delitiva 
+insuscetível de fiança, na exata previsão do art. 324, IV, do CPP, a configurar, assim, a possibilidade 
+constitucional de prisão em flagrante de parlamentar pela prática de crime inafiançável, nos termos do § 2º 
+do art. 53 da CF. Enfim, concluiu-se que atentar contra a democracia e o Estado de Direito não configura 
+exercício da função parlamentar a invocar a imunidade constitucional prevista no art. 53, caput, da 
+Constituição Federal. 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+MP/RS 2023 - Assinale a alternativa correta.  
+(A) Até que sobrevenha trânsito em julgado da decisão condenatória, o decreto de prisão preventiva deve ser 
+reexaminado a cada 90 (noventa) dias no tocante à necessidade de sua manutenção. 
+(B) Os agentes policiais podem efetuar prisão fora da competência territorial do juiz que expediu o mandado, 
+mesmo que este não esteja registrado no Conselho Nacional de Justiça.  
+(C) Segundo a Constituição Federal, os membros do Congresso Nacional, a partir de sua posse, não podem ser 
+presos, salvo em flagrante de crime inafiançável. 
+(D) Em se tratando de prisão temporária, a manifestação ministerial de que trata o § 1o, do art. 2º, da Lei no 
+7.960/89, quando contrária à representação da autoridade policial, torna inadmissível sua decretação.  
+(E) Segundo o Código de Processo Penal as medidas cautelares previstas no art. 319 podem ser 
+excepcionalmente decretadas de ofício pelo juiz, desde que já instaurada a ação penal. 
+Gabarito: B 
+ 
+5.3. Espécies de Prisão em Flagrante (arts. 301 e 302 do CPP) 
+ 
+a) Flagrante obrigatório/coercitivo:  
+Trata-se do flagrante da autoridade policial e de seus agentes. Tais autoridades têm o dever legal de agir e 
+efetuar esta prisão no caso de haver uma situação de flagrância. 
+ 
+Quando a autoridade policial e seus agentes têm o dever de agir e efetuam uma prisão, ele agem acobertados 
+pelo estrito cumprimento do dever legal. 
+✓ O dever legal é válido para as 24h do dia e não somente enquanto o agente policial está em serviço. 
+✓ Ver art. 1º, § único  - Lei orgânica nacional das polícias civis: 
+ 
+Parágrafo único. A função de polícia civil sujeita-se à prestação de serviços em condições adversas de 
+segurança, com risco à vida, e de serviços noturnos e a chamados a qualquer hora, inclusive com a realização 
+de diligências em todo o território nacional. 
+ 
+Obs.: O dever de agir deve ser analisado diante da possibilidade de agir.  
+ 
+✓ Obs.: os guardas civis metropolitanos podem efetuar a prisão em flagrante.   
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+b) Flagrante facultativo:  
+Trata-se de flagrante válido para qualquer pessoa do povo (art. 301 do CPP). 
+ 
+Quando uma pessoa do povo prende outrem em flagrante, age em exercício regular de um direito. Entretanto, 
+o professor destaca que não pode haver excessos. 
+ 
+CPP, art. 301: “Qualquer do povo poderá e as autoridades policiais e seus agentes deverão prender quem 
+quer que seja encontrado em flagrante delito.” 
+ 
+Obs.1: Flagrantes visíveis de plano 
+Na visão do STJ, o flagrante facultativo deve ser entendido de modo restritivo. Assim “qualquer do povo” 
+apenas pode prender alguém em flagrante quando estivermos diante de flagrante visível de plano, ou seja, 
+flagrante evidente. 
+Exemplo: em um metrô, “A” vê “B” retirando o celular de “C” do bolso, em um flagrante crime de furto. “A”, 
+neste caso, pode efetuar a prisão em flagrante de “B”. 
+ 
+c) Flagrante próprio/perfeito/real/verdadeiro 
+O flagrante próprio está previsto nos dois primeiros incisos do art. 302, CPP: 
+ 
+CPP, art. 302: “Considera-se em flagrante delito quem: 
+I - está cometendo a infração penal; 
+II - acaba de cometê-la; (...) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Iter criminis 
+Cogitação 
+Preparação 
+Execução 
+Consumação 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+✓ A cogitação não é punível e a preparação, em regra, também não (exceto se os atos preparatórios 
+sejam alçados como crime). 
+✓ Em regra, somente é possível prender o indivíduo quando ele ingressa nos atos de execução.  
+Bloco 2 
+ 
+d) Flagrante impróprio/ irreal/ imperfeito/quase flagrante: 
+Esse flagrante está previsto no art. 302, III, CPP: 
+ 
+CPP, art. 302: “Considera-se em flagrante delito quem: 
+(...) 
+III - é perseguido, logo após, pela autoridade, pelo ofendido ou por qualquer pessoa, em situação que faça 
+presumir ser autor da infração; 
+(...)” 
+ 
+Conceitos importantes do art. 302, III, CPP: 
+ 
+• 
+O quase flagrante depende de perseguição. 
+• 
+“Logo após”: trata-se do lapso temporal que ocorre entre o acionamento da polícia, seu 
+comparecimento ao local, a colheita de informações quanto ao suposto autor do delito e o início 
+imediato da perseguição.  
+• 
+É importante que a perseguição seja ininterrupta. Não pode haver uma solução de continuidade. 
+• 
+Cuidado com a ideia de que o flagrante só pode ocorrer em até 24h. É possível, em tese, que ele ocorra 
+após as 24h, desde que a perseguição não seja interrompida. Assim sendo, não pode ocorrer a solução 
+de continuidade na perseguição. 
+• 
+A doutrina entende que o conceito de “perseguição” pode ser extraído do art. 290, §1º do CPP. 
+ 
+CPP, art. 290:  “Se o réu, sendo perseguido, passar ao território de outro município ou comarca, o executor 
+poderá efetuar-lhe a prisão no lugar onde o alcançar, apresentando-o imediatamente à autoridade local, que, 
+depois de lavrado, se for o caso, o auto de flagrante, providenciará para a remoção do preso. 
+§ 1º - Entender-se-á que o executor vai em perseguição do réu, quando: 
+a) tendo-o avistado, for perseguindo-o sem interrupção, embora depois o tenha perdido de vista; 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+b) sabendo, por indícios ou informações fidedignas, que o réu tenha passado, há pouco tempo, em tal ou qual 
+direção, pelo lugar em que o procure, for no seu encalço.” 
+ 
+• 
+Observação: quando o delito é cometido contra vítimas vulneráveis, é possível que esse flagrante, a 
+depender do caso concreto, ocorra tão logo o representante legal tome conhecimento do fato e 
+acione a polícia. 
+ 
+Questão de concurso: 
+(MPE- PROMOTOR DE JUSTIÇA SUBSTITUTO –MP/SP – 2017) Assinale a alternativa correta. 
+(A) 
+Nas infrações penais de menor potencial lesivo, presente qualquer hipótese de flagrante delito, a 
+autoridade policial deve lavrar o auto de prisão em flagrante delito, não podendo substitui-lo por termo 
+circunstanciado. 
+(B) 
+Nas hipóteses de flagrante impróprio ou quase flagrante, é possível a prisão em flagrante delito dias 
+depois da consumação do delito quando houver perseguição imediata e contínua. 
+(C) 
+Para a elaboração do auto de prisão em flagrante delito, indispensável a presença de, ao menos, duas 
+testemunhas, não se incluindo nesse número a pessoa do condutor. 
+(D) 
+A conduta de policial que adquire droga, simulando ser usuário, invalida o auto de prisão em flagrante 
+delito por se tratar de hipótese de flagrante preparado e constituir prova ilícita. 
+(E) 
+A não observância das formalidades legais na elaboração do auto de prisão em flagrante delito 
+constitui nulidade absoluta, importando no relaxamento da prisão e na invalidação do auto de prisão em 
+flagrante delito como peça informativa. 
+Gabarito: B 
+ 
+e) Flagrante ficto/assimilado – Também chamado de flagrante presumido. 
+Está previsto no art. 302, IV, CPP: 
+ 
+CPP, art. 302: “IV - é encontrado, logo depois, com instrumentos, armas, objetos ou papéis que façam presumir 
+ser ele autor da infração.” 
+ 
+No art. 302, IV, CPP, o agente é encontrado, ou seja, não há perseguição. Este encontro pode ser, inclusive, 
+casual. 
+ 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+f) Flagrante preparado/provocado: 
+Também é chamado de “crime de ensaio” ou “delito putativo por obra do agente provocador”. 
+ 
+Requisitos necessários para caracterizar o flagrante preparado: 
+• 
+Indução à prática do delito – Nesse caso, há o agente provocador (pessoa que induz a prática do 
+delito), que pode ser policial ou particular. 
+• 
+Adoção de precauções para que o delito não se consume. 
+ 
+As precauções adotadas para evitar o crime fazem com que se configure o “crime impossível” em decorrência 
+da ineficácia absoluta do meio.  
+ 
+Atenção: o flagrante preparado é uma espécie de prisão ilegal. Se ela ocorrer, deve haver o relaxamento da 
+prisão.   
+ 
+Súmula n. 145 do STF: “Não há crime quando a preparação do flagrante pela polícia torna impossível a sua 
+consumação”.  
+ 
+g) Flagrante esperado: 
+No flagrante esperado, não há a figura do agente provocador, ou seja, não há o induzimento à prática do 
+delito. 
+ 
+No flagrante esperado, a autoridade toma conhecimento do delito através de investigação prévia, efetuando 
+então a prisão em flagrante. 
+✓ Essa espécie de flagrante é legal. A consequente prisão também é considerada legal. 
+ 
+TJ/SP 2023 (VUNESP) - O chamado flagrante esperado acontece quando: 
+(A)  a autoridade induz o agente a praticar o crime.  
+(B)  a autoridade encontra o agente com instrumentos do crime.  
+(C)  a autoridade tem ciência de que o agente pretende praticar o crime.  
+(D)  a autoridade persegue o agente logo após a prática do crime.  
+Gabarito: C 
+ 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+➢ Venda simulada de drogas: 
+Situação: “A” está em uma festa vendendo drogas. “B” chega até “A” e pede um cigarro de maconha. Quando 
+“A” entrega a droga a “B”, este faz a prisão em flagrante de “A” por tráfico de drogas.  
+Questão: No exemplo dado, o flagrante é preparado ou esperado? Neste caso, sempre se entendeu que havia 
+flagrante preparado em relação à venda da droga. Entretanto, como o tráfico é um crime de ação múltipla ou 
+de conteúdo variado, o agente seria responsabilizado em relação a outros verbos como “trazer consigo”, 
+“manter em depósito” etc.  
+ 
+➢ Agente policial disfarçado – Essa figura foi introduzida pela Lei 13.964/2019 no Estatuto do 
+Desarmamento e na Lei de Drogas. 
+ 
+Lei n. 10.826/03 
+Comércio ilegal de arma de fogo 
+Art. 17. Adquirir, alugar, receber, transportar, conduzir, ocultar, ter em depósito, desmontar, montar, 
+remontar, adulterar, vender, expor à venda, ou de qualquer forma utilizar, em proveito próprio ou alheio, no 
+exercício de atividade comercial ou industrial, arma de fogo, acessório ou munição, sem autorização ou em 
+desacordo com determinação legal ou regulamentar:  
+Pena - reclusão, de 6 (seis) a 12 (doze) anos, e multa. 
+§ 1º (...) 
+§ 2º Incorre na mesma pena quem vende ou entrega arma de fogo, acessório ou munição, sem autorização 
+ou em desacordo com a determinação legal ou regulamentar, a agente policial disfarçado, quando presentes 
+elementos probatórios razoáveis de conduta criminal preexistente. (Incluído pela Lei n. 13.964, de 2019)  
+ 
+Lei n. 10.826/03 
+Tráfico internacional de arma de fogo.  
+Art. 18. Importar, exportar, favorecer a entrada ou saída do território nacional, a qualquer título, de arma de 
+fogo, acessório ou munição, sem autorização da autoridade competente: 
+Pena – reclusão, de 8 a 16 anos, e multa.  
+Parágrafo único. Incorre na mesma pena quem vende ou entrega arma de fogo, acessório ou munição, em 
+operação de importação, sem autorização da autoridade competente, a agente policial disfarçado, quando 
+presentes elementos probatórios razoáveis de conduta criminal preexistente. (Incluído pela Lei n. 13.964, de 
+2019)  
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+Lei n. 11.343/06 
+Art. 33. (...)  
+§ 1º Nas mesmas penas incorre quem: 
+(...) 
+IV - vende ou entrega drogas ou matéria-prima, insumo ou produto químico destinado à preparação de drogas, 
+sem autorização ou em desacordo com a determinação legal ou regulamentar, a agente policial disfarçado, 
+quando presentes elementos probatórios razoáveis de conduta criminal preexistente. (Incluído pela Lei n. 
+13.964/19).  
+ 
+h) Flagrante retardado/diferido/ação controlada: 
+Consiste no retardamento da intervenção policial ou administrativa para que ocorra no momento mais 
+oportuno sob o ponto de vista da colheita de provas. 
+✓ Esse tema foi trabalhado nas aulas de organização criminosa. 
+ 
+5.4. Flagrante nas várias espécies de crimes: 
+A prisão em flagrante é cabível independentemente da ação penal. No caso de ação penal privada, há 
+necessidade de manifestação do interesse da vítima. 
+ 
+a) crimes permanentes: é possível a prisão em flagrante em caso de crime permanente. Nele, a consumação 
+se prolonga no tempo e o agente detém a opção de cessar a execução do delito (exemplo: extorsão mediante 
+sequestro). 
+ 
+CPP, Art. 303. “Nas infrações permanentes, entende-se o agente em flagrante delito enquanto não cessar a 
+permanência.” 
+ 
+Segundo o STF, é necessário haver fundadas razões do delito para que haja a entrada forçada em domicílio 
+(visibilidade material do flagrante delito). 
+ 
+Tese de Repercussão Geral fixada no tema n. 280: A entrada forçada em domicílio sem mandado judicial só é 
+lícita, mesmo em período noturno, quando amparada em fundadas razões, devidamente justificadas a 
+posteriori, que indiquem que dentro da casa ocorre situação de flagrante delito, sob pena de responsabilidade 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+disciplinar, civil e penal do agente ou da autoridade, e de nulidade dos atos praticados. Paradigma: STF, RE 
+603.616/RO, Rel. Min. Gilmar Mendes, j. 05.11.2015, DJ 10.05.2016  
+ 
+b) crimes habituais: é aquele que exige prática reiterada da conduta (exemplo: art. 282 do CP). 
+ 
+CP, art. 282 - “Exercer, ainda que a título gratuito, a profissão de médico, dentista ou farmacêutico, sem 
+autorização legal ou excedendo-lhe os limites: 
+Pena - detenção, de seis meses a dois anos. 
+Parágrafo único - Se o crime é praticado com o fim de lucro, aplica-se também multa.” 
+ 
+Exemplo: falso médico que possui consultório. Após denúncia anônima, a polícia se dirige até o local e 
+encontra paciente sendo atendido, outros quatro na sala de espera e tem acesso à agenda aberta no 
+computador, demonstrando atendimentos nos últimos três meses. Nesse caso, é possível que a prisão em 
+flagrante seja efetuada. 
+ 
+c) crimes de ação penal privada/ação penal pública condicionada a representação: é possível a prisão em 
+flagrante, desde que haja manifestação favorável da vítima. 
+ 
+Uso de algemas: 
+Súmula vinculante 11: “Só é lícito o uso de algemas em caso de resistência e de fundado receio de fuga ou de 
+perigo à integridade física própria ou alheia, por parte do preso ou de terceiros, justificada a excepcionalidade 
+por escrito, sob pena de responsabilidade disciplinar civil e penal do agente ou da autoridade e de nulidade 
+da prisão ou do ato processual a que se refere, sem prejuízo da responsabilidade civil do Estado”. 
+ 
+Art. 292 (...) 
+Parágrafo único. É vedado o uso de algemas em mulheres grávidas durante os atos médico-hospitalares 
+preparatórios para a realização do parto e durante o trabalho de parto, bem como em mulheres durante o 
+período de puerpério imediato. (Incluído pela Lei n. 13.434/17). 
+ 
+Bloco 3 
+ 
+5.5. Convalidação Judicial da prisão em flagrante. 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+Convalidação judicial é o procedimento a ser adotado pelo juiz diante da apresentação do flagranteado. 
+ 
+O procedimento dessa convalidação está disposto no art. 310, III, CPP.  
+CPP - (Depois da Lei n. 13.964/19) 
+“Art. 310. Após receber o auto de prisão em flagrante, no prazo máximo de até 24 (vinte e quatro) horas após 
+a realização da prisão, o juiz deverá promover audiência de custódia com a presença do acusado, seu advogado 
+constituído ou membro da Defensoria Pública e o membro do Ministério Público, e, nessa audiência, o juiz 
+deverá, fundamentadamente:  
+I – relaxar a prisão ilegal; ou 
+II – converter a prisão em flagrante em preventiva, quando presentes os requisitos constantes do art. 312 
+deste Código, e se revelarem inadequadas ou insuficientes as medidas cautelares diversas da prisão; ou 
+III – conceder liberdade provisória, com ou sem fiança. 
+(...).” 
+ 
+a) Relaxamento da prisão em flagrante ilegal 
+A prisão em flagrante ilegal deverá ser objeto de relaxamento por ordem da autoridade jurisdicional 
+competente. 
+ 
+CF/88, art. 5º, LXV: “a prisão ilegal será imediatamente relaxada pela autoridade judiciária”; 
+ 
+- Hipóteses em que deve ser reconhecida a ilegalidade da prisão em flagrante: 
+a) Ausência de situação de flagrância (ausência de flagrante delito). 
+b) Inobservância das formalidades constitucionais e/ou legais.  
+A prisão em flagrante é feita sem ordem judicial prévia. Desse modo, todos os envolvidos estão obrigados a 
+observar vários dispositivos constitucionais que garantem, exemplificativamente, a comunicação ao juiz, ao 
+MP, à defensoria da prisão do agente, bem como a assistência da família, a entrega da nota de culpa etc. 
+ 
+Cuidado: eventual relaxamento da prisão em flagrante ilegal não impede a decretação da prisão preventiva, 
+desde que presentes os seus pressupostos. 
+ 
+CF/88 
+“Art. 5º (...) 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+LXII - a prisão de qualquer pessoa e o local onde se encontre serão comunicados imediatamente ao juiz 
+competente e à família do preso ou à pessoa por ele indicada; 
+LXIII - o preso será informado de seus direitos, entre os quais o de permanecer calado, sendo-lhe assegurada 
+a assistência da família e de advogado; 
+LXIV - o preso tem direito à identificação dos responsáveis por sua prisão ou por seu interrogatório policial” 
+ 
+b) Conversão da prisão em flagrante em prisão preventiva 
+O art. 310, II, CPP, diz que pode haver a conversão da prisão em flagrante (legal) em prisão preventiva.  
+ 
+CPP, art. 310, II: “converter a prisão em flagrante em preventiva, quando presentes os requisitos constantes 
+do art. 312 deste Código, e se revelarem inadequadas ou insuficientes as medidas cautelares diversas da 
+prisão; ou”(Incluído pela Lei nº 12.403, de 2011). 
+✓ Ultima ratio inerente à prisão. 
+ 
+Observações: 
+1ª) Apesar da redação do art. 310, II, CPP, a conversão também pode ser feita em prisão temporária. Para tal, 
+o juiz deverá apontar a existência dos requisitos da Lei 7.960/1989. 
+ 
+✓ Essa conversão não pode ser feita de ofício. 
+ 
+2ª) (Des) necessidade de observância do art. 313 do CPP para fins de conversão em preventiva: 
+O art. 310, II, CPP, faz referência apenas à observância do art. 312 do CPP, o qual trata do periculum libertatis 
+e do fumus comissi delicti.  
+No momento da conversão da prisão em flagrante em prisão preventiva, é necessário observar o art. 313 do 
+CPP. 
+ 
+CPP, art. 313: “Nos termos do art. 312 deste Código, será admitida a decretação da prisão preventiva:  
+I - nos crimes dolosos punidos com pena privativa de liberdade máxima superior a 4 (quatro) anos;  
+II - se tiver sido condenado por outro crime doloso, em sentença transitada em julgado, ressalvado o disposto 
+no inciso I do caput do art. 64 do Decreto-Lei no 2.848, de 7 de dezembro de 1940 - Código Penal;  
+III - se o crime envolver violência doméstica e familiar contra a mulher, criança, adolescente, idoso, enfermo 
+ou pessoa com deficiência, para garantir a execução das medidas protetivas de urgência; 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+§1º Também será admitida a prisão preventiva quando houver dúvida sobre a identidade civil da pessoa ou 
+quando esta não fornecer elementos suficientes para esclarecê-la, devendo o preso ser colocado 
+imediatamente em liberdade após a identificação, salvo se outra hipótese recomendar a manutenção da 
+medida.  
+§2º Não será admitida a decretação da prisão preventiva com a finalidade de antecipação de cumprimento de 
+pena ou como decorrência imediata de investigação criminal ou da apresentação ou recebimento de denúncia. 
+(Redação dada pela Lei n. 13.964/19)” 
+ 
+(TRF – 5ª REGIÃO – JUIZ FEDERAL SUBSTITUTO- 2017)    Antônio foi preso em flagrante pelo crime de 
+descaminho, cuja pena é de um a quatro anos de reclusão. Ele possui diversas passagens na Vara da Infância 
+e Juventude, sem, contudo, ter qualquer condenação criminal por ato praticado depois de alcançada a 
+maioridade penal. Considerando essa situação hipotética, na audiência de custódia o juiz poderá:  
+a) Relaxar a prisão de Antônio em razão da falta dos requisitos para a decretação da prisão preventiva.  
+b) Decretar a prisão preventiva de Antônio em razão das diversas passagens na Vara da Infância e Juventude 
+e do processo atual. 
+c) Conceder liberdade provisória a Antônio, já que é ilegal a conversão da prisão em flagrante em preventiva 
+com base em registros infracionais praticados antes de o indivíduo ter alcançado a maioridade. 
+d) Decretar prisão temporária de Antônio, caso haja pedido do Ministério Público.  
+e) Conceder a Antônio liberdade provisória com medida cautelar diversa da prisão, haja vista o não cabimento 
+da prisão preventiva. 
+Gabarito: E 
+ 
+c) Concessão de liberdade provisória com ou sem fiança 
+A liberdade provisória pode ser concedida com ou sem fiança. Além disso, pode ser cumulada ou não com as 
+cautelares diversas da prisão. 
+ 
+➢ Natureza Jurídica da Prisão em Flagrante. 
+Doutrina minoritária: a prisão em flagrante é espécie de prisão cautelar. 
+ 
+Doutrina majoritária: a prisão em flagrante é medida pré-cautelar. 
+Quando alguém é preso em flagrante legal (não passível de relaxamento), tal prisão dará ensejo a uma de duas 
+possibilidades: 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+• 
+Conversão em prisão preventiva (medida cautelar). 
+• 
+Liberdade provisória com ou sem fiança, cumulada ou não com as cautelares diversas da prisão. 
+Assim, a prisão em flagrante legal antecede duas possíveis medidas cautelares. É por esse motivo que alguns 
+doutrinadores afirmam que a prisão em flagrante é medida pré-cautelar, pois ela, em tese, coloca o indivíduo 
+flagranteado à disposição do juiz para que uma de duas possíveis medidas cautelares seja adotada contra ele. 
+ 
+6. PRISÃO TEMPORÁRIA E PRISÃO PREVENTIVA. 
+ 
+TEMPORÁRIA 
+PREVENTIVA 
+Prisão cautelar 
+Prisão cautelar 
+Previsão Legal: Lei 7.960/89. Surgiu com o advento 
+da Medida Provisória 111/89. 
+ 
+Previsão Legal: artigos 311 a 316 do CPP, alterados 
+pela Lei 13964/19 
+ 
+Observações sobre o quadro: 
+✓ Tanto a prisão temporária quanto a prisão preventiva são espécies de prisão cautelar. 
+✓ A prisão preventiva está prevista no CPP (arts. 311 a 316). Já a prisão temporária está prevista na Lei 
+7.960/89. 
+✓ Parte da doutrina (professor Paulo Rangel)  afirma que a Lei 7.960/89 foi resultado da conversão da 
+MP 111/1989 e, por isso, ela seria dotada de inconstitucionalidade formal, pois não se pode admitir 
+que Medida Provisória verse sobre direito processual penal. Apesar desse posicionamento, essa tese 
+não foi encampada pelo STF (ADI 162), que considera a prisão temporária constitucional. 
+ 
+Momento: fase investigatória. Não se admite prisão 
+temporária durante a fase processual. Por fase 
+investigatória podemos entender tanto o inquérito 
+policial como outros procedimentos investigatórios. 
+ 
+ 
+Momento: 
+tanto 
+na 
+fase 
+investigatória 
+ou 
+processual. Parte da doutrina sustenta que não se 
+admite prisão preventiva na fase investigatória em 
+relação aos delitos que admitem a prisão 
+temporária. 
+ 
+ 
+✓ A prisão temporária é exclusiva da fase investigatória. Em hipótese alguma se admite prisão 
+temporária durante a fase processual.  
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+✓ Assim, iniciado o processo, caso o agente esteja preso temporariamente, há duas possibilidades: a 
+prisão temporária será revogada ou deverá ser convertida em prisão preventiva. 
+✓ A prisão preventiva é cabível na fase investigatória e na fase processual. A prisão preventiva pode ser 
+decretada até o trânsito em julgado da sentença condenatória. 
+ 
+Questão: num caso de feminicídio, durante a fase investigatória, se for necessária uma prisão cautelar, qual 
+deverá ser usada? 
+Parte da doutrina afirma que, se  o delito permite prisão temporária, é porque ela seria a única passível de 
+decretação na fase investigatória. 
+ 
+Bloco 4 
+ 
+Decretação ex officio: como se trata de prisão 
+cautelar passível de decretação exclusivamente 
+durante a fase investigatória, a prisão temporária 
+não pode ser decretada de ofício pelo juiz. Depende 
+de provocação da autoridade policial ou do 
+Ministério Público (Lei n. 7.960/89, art. 2º); 
+ 
+Decretação ex officio: com a entrada em vigor do 
+Pacote Anticrime, já não pode mais ser decretada de 
+ofício, seja na fase investigatória, seja na fase 
+processual; (CPP, art. 311). 
+ 
+✓ A prisão temporária nunca pôde ser decretada de ofício pelo juiz, pois é exclusiva da fase 
+investigatória. A prisão preventiva, com a entrada em vigor do Pacote Anticrime, não pode ser 
+decretada de ofício durante a fase investigativa e/ou processual.  
+ 
+ 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+CPP, art. 311: “Em qualquer fase da investigação ou do processo penal, caberá a prisão preventiva decretada 
+pelo juiz, a requerimento do Ministério Público, do querelante ou do assistente, ou por representação da 
+autoridade policial. (Redação dada pela Lei n. 13.964/19)” 
+ 
+Hipóteses de admissibilidade:  
+Hipóteses de admissibilidade: art. 1º, III, da Lei 
+7.960/89 (rol taxativo), conjugado com o artigo 2º, § 
+4º 
+da 
+Lei 
+8.072/90 
+(crimes 
+hediondos 
+e 
+equiparados).  
+  
+Hipóteses 
+de 
+admissibilidade: 
+Devem 
+ser 
+observados os pressupostos alternativos dos incisos 
+e §1º do art. 313 do CPP;   
+  
+ 
+ 
+Para saber se a infração penal admite ou não a prisão preventiva, é necessário analisar os pressupostos 
+alternativos dos incisos e §1º do art. 313 do CPP. Veja o dispositivo a seguir: 
+ 
+CPP, art. 313: “Nos termos do art. 312 deste Código, será admitida a decretação da prisão preventiva:     
+I - nos crimes dolosos punidos com pena privativa de liberdade máxima superior a 4 (quatro) anos;              
+II - se tiver sido condenado por outro crime doloso, em sentença transitada em julgado, ressalvado o disposto 
+no inciso I do caput do art. 64 do Decreto-Lei no 2.848, de 7 de dezembro de 1940 - Código Penal;            
+III - se o crime envolver violência doméstica e familiar contra a mulher, criança, adolescente, idoso, enfermo 
+ou pessoa com deficiência, para garantir a execução das medidas protetivas de urgência;            
+IV - (revogado).      (Revogado pela Lei nº 12.403, de 2011). 
+§ 1º  Também será admitida a prisão preventiva quando houver dúvida sobre a identidade civil da pessoa ou 
+quando esta não fornecer elementos suficientes para esclarecê-la, devendo o preso ser colocado 
+imediatamente em liberdade após a identificação, salvo se outra hipótese recomendar a manutenção da 
+medida.    (Redação dada pela Lei nº 13.964, de 2019) 
+§ 2º Não será admitida a decretação da prisão preventiva com a finalidade de antecipação de cumprimento 
+de pena ou como decorrência imediata de investigação criminal ou da apresentação ou recebimento de 
+denúncia. (Incluído pela Lei nº 13.964, de 2019)” 
+ 
+Observações sobre o art. 313, CPP: (incisos alternativos) 
+ 
+Art. 313, I do CPP: 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+• 
+O crime deve ser doloso. Não abrange contravenção penal. 
+• 
+O partamar de 4 anos (art. 313, I do CPP) foi fixado tendo por base as penas restritivas de direito. Não 
+haveria lógica decretar uma prisão preventiva para o agente que, ao final do processo, não ficaria 
+privado de sua liberdade.  
+ 
+Art. 313, II do CPP 
+• 
+O indivíduo citado no art. 313, II do CPP é o reincidente específico em crime doloso. Assim, tanto o 
+crime de origem quanto o crime futuro devem ser de natureza dolosa. 
+• 
+No caso do art. 313, II do CPP, pouco importa o quantum de pena. 
+ 
+Art. 313, III do CPP 
+• 
+Não abrange contravenção penal. 
+• 
+A violência doméstica e familiar é qualquer forma de violência do art. 7º da Lei 11.340/2016  (violência 
+física, patrimonial, sexual, moral ou psicológica) praticada em um dos contextos do art. 5º da mesma 
+lei (no âmbito da unidade doméstica, no âmbito da entidade familiar, em qualquer relação íntima de 
+afeto e independentemente de coabitação). 
+• 
+O art. 313, III do CPP é mais amplo e abrange a violência doméstica e familiar não apenas contra a 
+mulher, mas contra a criança até 12 anos incompletos), o adolescente (entre 12 e 18 anos), idoso 
+(idade igual ou superior a 60 anos), enfermo ou pessoa com deficiência. 
+ 
+Questão:  O descumprimento das medidas protetivas autoriza, por si só, a prisão preventiva? 
+Além do descumprimento, é necessário demonstrar uma das hipóteses do periculum libertatis do art. 312 do 
+CPP. 
+ 
+Art. 313, §1º do CPP 
+• 
+Apesar de o art. 313, §1º afirmar se tratar de prisão preventiva, trata-se de condução coercitiva para 
+fins de investigação. 
+• 
+O art. 313, §1º do CPP não faz nenhuma referência à espécie de crime, sendo cabível para qualquer 
+infração penal (crime ou contravenção, dolosa ou culposa). 
+ 
+Art. 313, §2º do CPP 
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+• 
+Não será admitida a decretação da prisão preventiva com a finalidade de antecipação de cumprimento 
+de pena ou como decorrência imediata de investigação criminal ou da apresentação ou recebimento 
+de denúncia.  
+ 
+A prisão temporária está estabelecida em rol taxativo: 
+Lei 7.960/89, art. 1º, III: “quando houver fundadas razões, de acordo com qualquer prova admitida na 
+legislação penal, de autoria ou participação do indiciado nos seguintes crimes: 
+a) homicídio doloso (art. 121, caput, e seu § 2°); 
+b) seqüestro ou cárcere privado (art. 148, caput, e seus §§ 1° e 2°); 
+c) roubo (art. 157, caput, e seus §§ 1°, 2° e 3°); 
+d) extorsão (art. 158, caput, e seus §§ 1° e 2°); 
+e) extorsão mediante seqüestro (art. 159, caput, e seus §§ 1°, 2° e 3°); 
+f) estupro (art. 213, caput, e sua combinação com o art. 223, caput, e parágrafo único);  (Vide Decreto-Lei nº 
+2.848, de 1940) 
+g) atentado violento ao pudor (art. 214, caput, e sua combinação com o art. 223, caput, e parágrafo único);     
+h) rapto violento (art. 219, e sua combinação com o art. 223 caput, e parágrafo único);   
+i) epidemia com resultado de morte (art. 267, § 1°); 
+j) envenenamento de água potável ou substância alimentícia ou medicinal qualificado pela morte (art. 270, 
+caput, combinado com art. 285); 
+l) quadrilha ou bando (art. 288), todos do Código Penal; 
+m) genocídio (arts. 1°, 2° e 3° da Lei n° 2.889, de 1° de outubro de 1956), em qualquer de sua formas típicas; 
+n) tráfico de drogas (art. 12 da Lei n° 6.368, de 21 de outubro de 1976); 
+o) crimes contra o sistema financeiro (Lei n° 7.492, de 16 de junho de 1986). 
+p) crimes previstos na Lei de Terrorismo.   (Incluído pela Lei nº 13.260, de 2016)” 
+ 
+Questão: É cabível a prisão temporária no crime de estupro de vulnerável? 
+Não se pode esquecer que a prisão temporária também é cabível para crimes hediondos e equiparados. Assim 
+sendo, como o crime de estupro de vulnerável foi considerado hediondo, é cabível a prisão temporária. 
+ 
+Lei 8.072/1990, art. 2º, §4º: “A prisão temporária, sobre a qual dispõe a Lei no 7.960, de 21 de dezembro de 
+1989, nos crimes previstos neste artigo, terá o prazo de 30 (trinta) dias, prorrogável por igual período em caso 
+de extrema e comprovada necessidade”.    
+
+ 
+ 
+20 
+www.g7juridico.com.br 
+ 
+ 
+Bloco 5 
+ 
+Tanto a prisão temporária quanto a prisão preventiva são medidas de ultima ratio. 
+Pressupostos: “fumus comissi delicti” (art. 1º, III, da 
+Lei 7960/89) e “periculum libertatis” (art. 1º, I ou II, 
+da Lei 7960/89). 
+  
+Pressupostos: “fumus comissi delicti” (prova da 
+existência do crime + indícios de autoria) e 
+“periculum libertatis” (garantia da ordem pública ou 
+econômica, garantia da aplicação da lei penal ou 
+conveniência da instrução criminal).   
+ 
+ 
+✓ Pressupostos da prisão temporária: 
+• 
+Fumus comissi delicti  
+Observação: para que uma prisão temporária seja decretada, o inciso III do art. 1º (Lei 
+7.960/1989) sempre deverá estar presente, ora combinado com o inciso I (“quando 
+imprescindível para as investigações do inquérito policial”), ora combinado com o inciso II 
+(“quando o indicado não tiver residência fixa ou não fornecer elementos necessários ao 
+esclarecimento de sua identidade”), todos da Lei 7.960/1989. 
+• 
+Periculum Libertatis. 
+ 
+
+ 
+ 
+21 
+www.g7juridico.com.br 
+O STF pacificou a controvérsia que existia sobre o tema: ADI’s 3.360 e 4.109 (STF, Pleno. Rel. para Acórdão 
+Min. Gilmar Mendes, j. 12.02.2022): requisitos cumulativos para fundamentar a prisão temporária. 
+ 
+ADI’s 3.360 e 4.109 (STF, Pleno, Rel. para Acórdão Min. Gilmar Mendes, j. 12.02.2022): requisitos cumulativos 
+para fundamentar a prisão temporária; 
+1. Imprescindível para as investigações do inquérito policial (periculum libertatis), constatada a partir de 
+elementos concretos, e não meras conjecturas, vedada a sua utilização como prisão para averiguações, em 
+violação ao direito a não autoincriminação, ou quando fundada no mero fato de o representado não possuir 
+residência fixa (inciso II); 
+2. Fundadas razões de autoria ou participação do indiciado nos crimes previstos no art. 1º, III, da Lei n. 
+7.960/89 (fumus comissi delicti), vedada a analogia ou interpretação extensiva do rol previsto no dispositivo; 
+3. Justificada em fatos novos ou contemporâneos que fundamentem a medida (CPP, art. 312, §2º) – princípio 
+da atualidade ou contemporaneidade; 
+ 
+Lei 7.960/89 
+Art. 1° Caberá prisão temporária: 
+I - quando imprescindível para as investigações do inquérito policial; 
+II - quando o indicado não tiver residência fixa ou não fornecer elementos necessários ao esclarecimento de 
+sua identidade; 
+III - quando houver fundadas razões, de acordo com qualquer prova admitida na legislação penal, de autoria 
+ou participação do indiciado nos seguintes crimes: 
+a) homicídio doloso (art. 121, caput, e seu § 2°); 
+b) seqüestro ou cárcere privado (art. 148, caput, e seus §§ 1º e 2º); 
+c) roubo (art. 157, caput, e seus §§ 1°, 2° e 3°); 
+d) extorsão (art. 158, caput, e seus §§ 1° e 2°) 
+e) extorsão mediante seqüestro (art. 159, caput, e seus §§ 1°, 2° e 3°); 
+f) estupro (art. 213, caput, e sua combinação com o art. 223, caput, e parágrafo único); 
+g) atentado violento ao pudor (art. 214, caput, e sua combinação com o art. 223, caput, e parágrafo único); 
+h) rapto violento (art. 219, e sua combinação com o art. 223 caput, e parágrafo único); 
+ 
+✓ O STF decidiu que o inciso II, por si só, não pode ser usado para fundamentar a prisão temporária. O 
+Periculum Libertatis deve emergir do inciso I. 
+
+ 
+ 
+22 
+www.g7juridico.com.br 
+✓ A situação de perigo que justifica a prisão temporária deve ser atual.  
+ 
+4. Medida adequada à gravidade concreta do crime, às circunstâncias do fato e às condições pessoais do 
+indiciado.  
+✓ A gravidade em abstrato do delito não justifica a prisão de ninguém. 
+ 
+CPP 
+Art. 282. As medidas cautelares previstas neste Título deverão ser aplicadas observando-se a: 
+(...) 
+II – adequação da medida à gravidade do crime, circunstâncias do fato e condições pessoais do indiciado ou 
+acusado. (Incluído pela Lei n. 12.403, de 2011) 
+ 
+5. Não for suficiente a imposição de medidas cautelares diversas, previstas nos arts. 319 e 320 do CPP. 
+(Ultima ratio) 
+ 
+CPP 
+Art. 282. (...) 
+(...) 
+§6º A prisão preventiva somente será determinada quando não for cabível a sua substituição por outra medida 
+cautelar, observado o art. 319 deste Código, e o não cabimento da substituição por outra medida cautelar 
+deverá ser justificado de forma fundamentada nos elementos presentes do caso concreto, de forma 
+individualizada. (Redação dada pela Lei n. 13.964, de 2019) 
+ 
+DPE-SP 2023 (FCC) - A prisão temporária:  
+(A)  é cabível independentemente da análise da gravidade concreta do delito, pois a lei prevê o rol taxativo 
+dos crimes que a admitem.  
+(B)  possui prazo máximo de duração previsto em lei, prorrogável uma vez por igual período, o que também 
+se verifica em outras espécies de prisão cautelar.  
+(C)  é cabível quando for imprescindível para a busca de indícios razoáveis de autoria ou participação do 
+acusado no(s) crime(s) previsto(s) em lei.  
+(D)  em nenhuma hipótese poderá ser decretada ou persistir, caso tenha sido decretada anteriormente, 
+quando já tiver sido concluída a investigação.  
+
+ 
+ 
+23 
+www.g7juridico.com.br 
+(E)  pode ser decretada mediante requerimento do Ministério Público, representação da autoridade policial 
+ou de ofício pelo juiz. 
+GABARITO: D 
+ 
+TRF 4ª Região 2022 – Dadas as assertivas abaixo, assinale a alternativa correta. 
+I – Consoante decisão tomada em sede de controle concentrado de constitucionalidade, a decretação de 
+prisão temporária resta autorizada quando, não sendo suficiente a imposição de medidas cautelares diversas, 
+dentre outros requisitos, for imprescindível para as investigações do inquérito policial, constatada a partir de 
+elementos concretos, e não de meras conjecturas, vedada a sua utilização como prisão para averiguações ou 
+quando baseada no mero fato de o representado não possuir residência fixa, devendo ser justificada em fatos 
+novos ou contemporâneos. 
+II – Se, de um lado, a jurisprudência do STJ favoreceu o princípio acusatório ao reconhecer como vedada, sob 
+pena de nulidade, a decretação da prisão preventiva de ofício na hipótese de conversão de prisão em 
+flagrante, de outro lado, amainou as consequências dessa interpretação ao entender que a posterior 
+manifestação do Ministério Público ou da autoridade policial pela decretação da prisão preventiva supre a 
+nulidade original. 
+III – Conforme a jurisprudência do STJ, a ausência da realização da audiência de custódia enseja, por si só, a 
+nulidade de prisão preventiva decorrente de conversão da prisão em flagrante, por afronta ao disciplinado no 
+CPP e na Convenção Americana sobre Direitos Humanos. 
+(a) estão corretas apenas as assertivas I e II. 
+(b) estão corretas apenas as assertivas I e III. 
+(c) estão corretas apenas as assertivas II e III. 
+(d) estão corretas todas as assertivas. 
+(e) nenhuma das assertivas está correta. 
+GABARITO: A 
+ 
+(Procurador da República-Março/2017). No que se refere ao tema de prisões cautelares: 
+I – É entendimento majoritário que na fase da investigação criminal o decreto de prisão preventiva depende 
+de requerimento, não podendo o juiz decretá-la ex officio, vedação que não se verifica na hipótese em que, 
+mesmo na investigação, receber autos de prisão em flagrante e verificar presentes os requisitos da preventiva; 
+II – A prisão temporária não é cabível no curso de ação penal já instaurada, bem assim é descabia a prisão ou 
+detenção de qualquer eleitor, no prazo de cinco dias antes e 48 horas depois do encerramento das eleições, 
+
+ 
+ 
+24 
+www.g7juridico.com.br 
+ressalvadas as hipóteses de flagrante delito ou em virtude de sentença penal condenatória por crime 
+inafiançável; 
+III – No caso de descumprimento de qualquer das medidas cautelares diversas da prisão, o juiz, de ofício ou 
+mediante requerimento do MP, de seu assistente ou do querelante, poderá substituir a medida, impor outra 
+em cumulação, ou, em último caso, decretar a prisão preventiva, se entender presentes os pressupostos 
+legais. 
+Diante das assertivas acima, analise as alternativas abaixo: 
+a) apenas as assertivas I e II estão integralmente corretas; 
+b) apenas as assertivas I e III estão integralmente corretas; 
+c) apenas as assertivas II e III estão integralmente corretas; 
+d) todas as assertivas estão integralmente corretas. 
+GABARITO: D 
+ 
+✓ Pressupostos da prisão preventiva: 
+• 
+Fumus comissi delicti – Trata-se da prova da existência do crime e indícios de autoria. 
+• 
+Periculum Libertatis - Garantia da ordem pública ou econômica, garantia da aplicação da lei 
+penal ou conveniência da instrução criminal (equivalem ao disposto no art. 282, I, CPP). 
+ 
+CPP, art. 312: “A prisão preventiva poderá ser decretada como garantia da ordem pública, da ordem 
+econômica, por conveniência da instrução criminal, ou para assegurar a aplicação da lei penal, quando houver 
+prova da existência do crime e indício suficiente de autoria e de perigo gerado pelo estado de liberdade do 
+imputado.” 
+ 
+➢ O trecho grifado em azul no art. 312 do CPP se refere ao periculum libertatis. 
+ 
+ Garantia da ordem pública: 
+1ª corrente: Segundo esse entendimento, a garantia da ordem pública é inconstitucional. Essa medida não 
+visa assegurar a eficácia do processo. Trata-se de corrente minoritária. 
+2ª corrente: De acordo com essa corrente, a garantia da ordem pública refere-se ao risco de reiteração 
+delituosa (corrente majoritária). Nessa situação, faz-se um juízo de probabilidade.  
+Neste caso, para fins de prisão preventiva, os tribunais superiores admitem a utilização de inquéritoss e 
+processos em andamento.  
+
+ 
+ 
+25 
+www.g7juridico.com.br 
+3ª corrente: Para essa corrente, além do risco de reiteração criminosa, a prisão preventiva com base na 
+garantia da ordem pública seria cabível diante da gravidade em abstrato do delito. Trata-se de corrente 
+minoritária. 
+ 
+STF: “(...) O CLAMOR PÚBLICO, AINDA QUE SE TRATE DE CRIME HEDIONDO, NÃO CONSTITUI FATOR DE 
+LEGITIMAÇÃO DA PRIVAÇÃO CAUTELAR DA LIBERDADE. O estado de comoção social e de eventual indignação 
+popular, motivado pela repercussão da prática da infração penal, não pode justificar, só por si, a decretação 
+da prisão cautelar do suposto autor do comportamento delituoso, sob pena de completa e grave aniquilação 
+do postulado fundamental da liberdade.  O clamor público - precisamente por não constituir causa legal de 
+justificação da prisão processual (CPP, art. 312) - não se qualifica como fator de legitimação da privação 
+cautelar da liberdade do indiciado ou do réu, não sendo lícito pretender-se, nessa matéria, por incabível, a 
+aplicação analógica do que se contém no art. 323, V, do CPP, que concerne, exclusivamente, ao tema da fiança 
+criminal. A acusação penal por crime hediondo não justifica, só por si, a privação cautelar da liberdade do 
+indiciado ou do réu. A PRESERVAÇÃO DA CREDIBILIDADE DAS INSTITUIÇÕES E DA ORDEM PÚBLICA NÃO 
+CONSUBSTANCIA, SÓ POR SI, CIRCUNSTÂNCIA AUTORIZADORA DA PRISÃO CAUTELAR. - Não se reveste de 
+idoneidade jurídica, para efeito de justificação do ato excepcional de privação cautelar da liberdade individual, 
+a alegação de que o réu, por dispor de privilegiada condição econômico-financeira, deveria ser mantido na 
+prisão, em nome da credibilidade das instituições e da preservação da ordem pública”. (STF, 2ª Turma, HC 
+80.719/SP, Rel. Min. Celso de Mello, DJ 28/09/2001). 
+ 
+Obs. 1: (Im) possibilidade de a gravidade em abstrato do delito justificar a decretação da prisão preventiva 
+com base na garantia da ordem pública; 
+ 
+STJ: “(...) A mera circunstância de o agente ter sido denunciado em razão dos delitos descritos na Lei n. 
+12.850/13 não justifica a imposição automática da prisão preventiva, devendo-se avaliar a presença de 
+elementos concretos, previstos no art. 312 do CPP. (...) No que concerne à prisão preventiva, é cediço que a 
+segregação cautelar é medida de exceção, devendo estar fundamentada em dados concretos, quando 
+presentes indícios suficientes de autoria e provas de materialidade delitiva e quando demonstrada sua 
+imprescindibilidade, nos termos do art. 312 do CPP. (...) Conquanto os tribunais superiores admitam a prisão 
+preventiva para interrupção da atuação de integrantes de organização criminosa, a mera circunstância de o 
+agente ter sido denunciado pelos delitos descritos na Lei n. 12.850/2013 não justifica a imposição automática 
+da custódia prisional. Com efeito, deve-se avaliar a presença de elementos concretos, previstos no art. 312 do 
+
+ 
+ 
+26 
+www.g7juridico.com.br 
+CPP, como o risco de reiteração delituosa ou indícios de que o grupo criminoso continua em atividade, 
+colocando em risco à ordem pública. Assim, diante das peculiaridades de cada caso, pode ficar esvaziada a 
+necessidade da custódia cautelar, sendo possível e suficiente a substituição da custódia prisional por outras 
+medidas cautelares para garantia da ordem pública. (STJ, 5ª Turma, HC 708.148/SP, Rel. Min. Joel Ilan 
+Paciornik, j. 05.04.2022 – Informativo n. 732 do STJ, de 11 de abril de 2022).  
+ 
+Obs. 2: (Im) possibilidade de a decretação ou manutenção da prisão preventiva com base na garantia da 
+ordem pública estar justificada por meio da existência de inquéritos e-ou processos criminais em 
+andamento;  
+ 
+Enunciado n. 10 da I Jornada de Direito Penal e Processo Penal do Centro de Estudos Judiciários do Conselho 
+da Justiça Federal (CEJ/CJF): “A decretação ou a manutenção da prisão preventiva, para a garantia da ordem 
+pública, pode ser fundamentada com base no risco de reiteração delitiva do agente em crimes com gravidade 
+concreta, justificada por meio da existência de processos criminais em andamento”.  
+ 
+ Garantia da ordem econômica 
+Trata-se do risco de reiteração delituosa, porém, em relação a crimes contra a ordem econômico-financeira. 
+Exemplos: crimes contra o sistema financeiro nacional; crimes contra a ordem tributária, etc. 
+ 
+Lei n. 7.492/86, art. 30: “Sem prejuízo do disposto no art. 312 do CPP, a prisão preventiva do acusado da 
+prática de crime previsto nesta Lei poderá ser decretada em razão da magnitude da lesão causada.” 
+ 
+✓ Atenção: Os tribunais entendem que a magnitude desses crimes, isoladamente considerada, não 
+autoriza a decretação da prisão preventiva.  A magnitude da lesão,segundo os tribunais superiores, 
+seria mera elementar dos crimes contra o sistema financeiro nacional. 
+✓ É necessário demonstrar um dos pressupostos do art. 312 do CPP. 
+ 
+STF: “(...) Verificados os pressupostos estabelecidos pela norma processual (CPP, art. 312), coadjuvando-os ao 
+disposto no art. 30 da Lei nº 7.492/86, que reforça os motivos de decretação da prisão preventiva em razão 
+da magnitude da lesão causada, não há falar em revogação da medida acautelatória. A necessidade de se 
+resguardar a ordem pública revela-se em conseqüência dos graves prejuízos causados à credibilidade das 
+
+ 
+ 
+27 
+www.g7juridico.com.br 
+instituições públicas. 5. Habeas Corpus indeferido”. (STF, Pleno, HC 80.717/SP, Rel. Min. Ellen Gracie, DJ 
+05/03/2004).  
+ 
+ Garantia de aplicação da lei penal 
+Para decretar a prisão preventiva nessa hipótese, são necessários dados concretos que demonstrem que o 
+acusado pretende fugir. 
+✓ Atenção: a fuga não pode ser presumida. 
+ 
+Bloco 6 
+ 
+Atenção para as hipóteses de ausência momentânea: os tribunais superiores entendem que a ausência 
+momentânea não se confunda com a fuga e não justifica a prisão preventiva com base na garantia da aplicação 
+da lei penal. 
+Exemplo: “A” praticou um homicídio e se apresenta apenas 24h depois do cometimento do crime. Neste caso, 
+ele não está foragido. 
+ 
+STF: “(...) PRISÃO CAUTELAR E EVASÃO DO DISTRITO DA CULPA. - A mera evasão do distrito da culpa - seja para 
+evitar a configuração do estado de flagrância, seja, ainda, para questionar a legalidade e/ou a validade da 
+própria decisão de custódia cautelar - não basta, só por si, para justificar a decretação ou a manutenção da 
+medida excepcional de privação cautelar da liberdade individual do indiciado ou do réu”. (STF, 2ª Turma, HC 
+89.501/GO, Rel. Min. Celso de Mello, DJ 16/03/2007).  
+ 
+Atenção para a prisão de estrangeiros nas hipóteses em que houver acordo de assistência judiciária:  
+Antigamente, quando um estrangeiro era pego no Brasil por um crime e aqui não tinha residência fixa, era 
+preso preventivamente. A fundamentação era a garantia de aplicação da lei penal. 
+Atualmente, entretanto, é cada vez mais comum a existência de acordos de assistência judiciária, por meio 
+dos quais uma pena fixada pela justiça de um país poderia ser executada no país de origem do estrangeiro.  
+ 
+Assim sendo, os tribunais superiores têm relativizado essa prisão preventiva quando há acordo de assistência 
+judiciária. Desse modo, na prática, nesses casos, não tem sido decretada a prisão preventiva. 
+ 
+
+ 
+ 
+28 
+www.g7juridico.com.br 
+STF: “(...) PROCESSO-CRIME - ESTRANGEIRO NÃO RESIDENTE NO BRASIL - TRATADO BRASIL-ESPANHA. 
+Prevendo o Tratado celebrado entre o Brasil e a Espanha a troca de presos, inexiste óbice ao retorno do 
+acusado ao país de origem. Conforme versado no referido tratado, inserido na ordem jurídica nacional 
+mediante o Decreto nº 2.576/98, mostra-se possível executar na Espanha eventual título condenatório 
+formalizado pelo Judiciário pátrio”. (STF, 1ª Turma, HC 91.690/SP, Rel. Min. Marco Aurélio, Dje 18 
+01/02/2008). 
+ 
+Conveniência da instrução criminal: a decretação da prisão preventiva, nesse caso, ocorre porque a prisão se 
+faz necessária para resguardar a investigação criminal ou a instrução processual penal. 
+ 
+✓ Prazos: 
+TEMPORÁRIA 
+PREVENTIVA 
+Prazo: 5 dias, prorrogáveis por igual período.  
+Crimes hediondos: 30 dias prorrogáveis por mais 30. 
+ 
+Prazo: pelo menos em regra, não há prazo 
+determinado. Não obstante, devem ser observados 
+os prazos previstos em lei para a prática dos atos 
+processuais, sob pena de excesso de prazo na 
+formação de culpa e consequente relaxamento da 
+prisão preventiva. Obs: atenção para o art. 22, 
+parágrafo único, da Lei n. 12.850/13).  
+✓ A prisão preventiva, em regra, não possui prazo determinado. Exceção: o art. 22 da lei de organizações 
+criminosas traz o prazo de 120 dias, prorrogáveis por igual período. 
+ 
+Lei n. 12.850/13, art. 22: “Os crimes previstos nesta Lei e as infrações penais conexas serão apurados mediante 
+procedimento ordinário previsto no Código de Processo Penal, observado o disposto no parágrafo único deste 
+artigo. 
+Parágrafo único. A instrução criminal deverá ser encerrada em prazo razoável, o qual não poderá exceder a 
+120 dias quando o réu estiver preso, prorrogáveis por igual período, por decisão fundamentada, 
+devidamente motivada pela complexidade da causa ou por fato procrastinatório atribuível ao réu. ” 
+ 
+Cuidado: apesar de a prisão preventiva não ter prazo pré-determinado, isso não significa que o preso 
+preventivo possa ali ficar detido por anos.  
+
+ 
+ 
+29 
+www.g7juridico.com.br 
+✓ Os tribunais superiores entendem que, por mais que não haja prazo pré-determinado, é necessário 
+levar em consideração todos os prazos previstos no CPP para a conclusão de atos processuais. 
+✓ O excesso de prazo na formação da culpa caracteriza hipótese de ilegalidade da prisão preventiva e 
+autoriza o relaxamento da prisão. 
+ 
+Súmula n. 21 do STJ: “Pronunciado o réu, fica superada a alegação do constrangimento ilegal por excesso de 
+prazo na instrução. 
+ 
+Súmula n. 52 do STJ: “Encerrada a instrução criminal, fica superada a alegação de constrangimento por excesso 
+de prazo”. 
+ 
+Súmula n. 64 do STJ: “Não constitui constrangimento ilegal o excesso de prazo na instrução provocado pela 
+defesa”. 
+ 
+✓ A prisão temporária tem prazo de 5 dias, prorrogáveis por igual período. Em crimes hediondos e 
+equiparados, o prazo é de 30 dias, prorrogáveis por igual período.  
+ 
+Lei nº 7.960/89 
+Art. 2º. A prisão temporária será decretada pelo juiz, em face da representação da autoridade policial ou de 
+requerimento do Ministério Público, e terá o prazo de 5 dias, prorrogável por igual período em caso de 
+extrema e comprovada necessidade. 
+(...) 
+§4º-A. O mandado de prisão conterá necessariamente o período de duração da prisão temporária 
+estabelecido no caput deste artigo, bem como o dia em que o preso deverá ser libertado. (Incluído pela Lei n. 
+13.869/19). 
+(...) 
+§7º. Decorrido o prazo contido no mandado de prisão, a autoridade responsável pela custódia deverá, 
+independentemente de nova ordem da autoridade judicial, pôr imediatamente o preso em liberdade, salvo se 
+já tiver sido comunicada da prorrogação da prisão temporária ou da decretação da prisão preventiva. (Incluído 
+pela Lei n. 13.869/19) 
+§8º. Inclui-se o dia do cumprimento do mandado de prisão no cômputo do prazo de prisão temporária. 
+(Redação dada pela Lei n. 13.869/19). 
+
+ 
+ 
+30 
+www.g7juridico.com.br 
+ 
+ 
+✓ Decorrido o prazo da prisão temporária, o agente deverá ser solto (sem necessidade de alvará de 
+soltura). 
+ 
+6.1. Prisão preventiva (tópico já trabalhado durante a análise do quadro comparativo). 
+ 
+6.2. Prisão temporária (tópico já trabalhado durante a análise do quadro comparativo). 
+ 
+7. PRISÃO DOMICILIAR. 
+A prisão domiciliar está prevista na LEP e no CPP. 
+ 
+a) De natureza penal (LEP):  
+Na LEP, há uma prisão domiciliar de natureza penal, pois ela funciona como substitutivo de uma prisão penal 
+decorrente do trânsito em julgado de uma condenação. 
+ 
+Lei 7.210/84, art. 117: “Somente se admitirá o recolhimento do beneficiário de regime aberto em residência 
+particular quando se tratar de: 
+I - condenado maior de 70 (setenta) anos; 
+II - condenado acometido de doença grave; 
+III - condenada com filho menor ou deficiente físico ou mental; 
+IV - condenada gestante.” 
+ 
+b) De natureza cautelar (CPP, arts. 317 e 318): atualmente, também há previsão de prisão domiciliar no CPP, 
+a qual tem o condão de substituir a prisão preventiva em razões de ordem humanitária. Neste caso, trata-se 
+de prisão cautelar. 
+ 
+CPP, art. 317:  “A prisão domiciliar consiste no recolhimento do indiciado ou acusado em sua residência, só 
+podendo dela ausentar-se com autorização judicial.” (Redação dada pela Lei nº 12.403, de 2011). 
+ 
+CPP, art. 318:  “Poderá o juiz substituir a prisão preventiva pela domiciliar quando o agente for: (Redação 
+dada pela Lei nº 12.403, de 2011). 
+
+ 
+ 
+31 
+www.g7juridico.com.br 
+I - maior de 80 (oitenta) anos; (Incluído pela Lei nº 12.403, de 2011). 
+II - extremamente debilitado por motivo de doença grave; (Incluído pela Lei nº 12.403, de 2011). 
+III - imprescindível aos cuidados especiais de pessoa menor de 6 (seis) anos de idade ou com deficiência; 
+(Incluído pela Lei nº 12.403, de 2011).  
+IV – gestante (redação dada pela Lei n. 13.257/16); 
+V – mulher com filho de até 12 (doze) anos de idade incompletos; (incluído pela Lei n. 13.257/16) 
+VI – homem, caso seja o único responsável pelos cuidados do filho de até 12 (doze) anos de idade incompletos. 
+(incluído pela Lei n. 13.257/16). 
+Parágrafo único.  Para a substituição, o juiz exigirá prova idônea dos requisitos estabelecidos neste artigo.” 
+(Incluído pela Lei nº 12.403, de 2011). 
+ 
+Observações quanto ao art. 318, CPP 
+✓ Inciso I: cita a idade de 80 anos. Lembre-se que a LEP utiliza uma idade diversa, qual seja, 70 anos. 
+✓ Inciso II: não basta ser portador de doença grave. É necessário verificar se é possível o tratamento no 
+estabelecimento prisional em que o indivíduo se encontra.  
+✓ O art. 318, caput, CPP trata apenas da prisão preventiva, não fazendo referência à prisão temporária. 
+Na opinião do professor, não é cabível a substituição de uma prisão temporária por uma prisão 
+domiciliar nas hipóteses do art. 318 do CPP e isso ocorre porque a prisão temporária possui uma curta 
+duração e, portanto, não teria o condão de produzir um efeito tão devastador quanto a prisão 
+preventiva. 
+ 
+“Com base no art. 318, II, do CPP, a 2ª Turma do STF concedeu a ordem em habeas corpus para converter a 
+custódia preventiva em prisão domiciliar humanitária de indivíduo que fora operado de tumor maligno e 
+careceria de tratamento pós-operatório adequado, circunstância incompatível com a condição de preso 
+preventivo. Tendo em vista o alto risco de saúde, a grande possibilidade de desenvolver infecções no cárcere 
+e a impossibilidade de tratamento médico adequado na unidade prisional ou em estabelecimento hospitalar 
+— tudo demostrado satisfatoriamente em laudo pericial —, a concessão do “writ” se faria necessária para 
+preservar a integridade física e moral do paciente, em respeito à dignidade da pessoa humana (CF, art. 1º, 
+III).” (STF, 2ª Turma, HC 153.961/DF, Rel. Min. Dias Toffoli, j. 27/03/2018).  
+ 
+✓ Inciso III: o disposto no inciso em comento abrange homens e mulheres. 
+ 
+
+ 
+ 
+32 
+www.g7juridico.com.br 
+STJ: “(...)  A prisão preventiva poderá ser substituída pela domiciliar quando a agente for gestante a partir do 
+7º mês de gravidez ou quando a gestação for de alto risco ou ainda quando for comprovadamente 
+imprescindível aos cuidados especiais de pessoa menor de 6 (seis) anos de idade ou com deficiência (art. 318, 
+III e IV, do CPP).  
+ 
+“Não há ilegalidade na negativa de substituição da preventiva por prisão domiciliar quando não comprovada 
+a inadequação do estabelecimento prisional à condição de gestante ou lactante da condenada, visto que 
+asseguradas todas as garantias para que tivesse a assistência médica devida e condições de amamentar o 
+recém-nascido. Habeas corpus não conhecido”. (STJ, 5ª Turma, HC 328.813/SP, Rel. Min. Leopoldo de Arruda 
+Raposo, j. 01/10/2015, Dje 08/10/2015).  
+ 
+STF: “(...)  Tráfico ilícito de entorpecentes. Paciente em estágio avançado de gravidez. Pedido de substituição 
+da prisão preventiva por domiciliar. Ausência de prévia manifestação das instâncias precedentes. Dupla 
+supressão de instância. Superação. Preenchimento dos requisitos do art. 318 do CPP. Concessão da ordem, 
+confirmando a liminar deferida”. (STF, 2ª Turma, HC 128.381/SP, Rel. Min. Gilmar Mendes, j. 09/06/2015, Dje 
+128 30/06/2015). 
+ 
+STF: Ao conceder a ordem no Habeas Corpus Coletivo n. 165.704/DF (Rel. Min. Gilmar Mendes, j. 20.10.2020), 
+a 2ª Turma do STF afirmou categoricamente que tem direito à substituição da prisão preventiva pela domiciliar 
+– desde que observados os requisitos do art. 318 do CPP e não praticados crimes mediante violência ou grave 
+ameaça ou contra os próprios filhos ou dependentes – os pais, caso sejam os únicos responsáveis pelos 
+cuidados de menor de 12 anos ou de pessoa com deficiência,  bem como outras pessoas presas, que não sejam 
+a mãe ou o pai, se forem imprescindíveis aos cuidados especiais de pessoa menor de 6 anos ou com deficiência  
+ 
+• 
+Inciso V: mulher com filho de até 12 anos de idade incompleto (há presunção de que a mãe 
+cuida do filho). 
+ 
+Obs. 1: (Des) necessidade de comprovação da imprescindibilidade dos cuidados maternos para fins de 
+concessão da prisão domiciliar às genitoras de menores de até 12 anos incompletos;  
+ 
+- Há precedentes dos Tribunais Superiores no sentido de que a concessão de prisão domiciliar às genitoras de 
+menores de até 12 anos incompletos não está condicionada à comprovação da imprescindibilidade dos 
+
+ 
+ 
+33 
+www.g7juridico.com.br 
+cuidados maternos, que é legalmente presumida, tanto que propositamente o próprio legislador retirou do 
+art. 318, V, do CPP, a referência à comprovação de que seria ela imprescindível aos cuidados do menor, como 
+fez, por exemplo, no inciso VI do mesmo dispositivo. Nesse sentido: STF, 1ª Turma, HC n. 169.406/MG, Rel. 
+Min. Rosa Weber, DJe de 26/4/2021; STJ, 5ª Turma, AgRg. No HC 731.648-SC, Rel. Min. Joel Ilan Paciornik, j. 
+07.06.2022, DJe 23.06.2022.  
+ 
+STF: A 2ª Turma, por maioria, concedeu a ordem em “habeas corpus” coletivo, impetrado em favor de todas 
+as mulheres presas preventivamente que ostentem a condição de gestantes, de puérperas ou de mães de 
+crianças sob sua responsabilidade. Determinou a substituição da prisão preventiva pela domiciliar — sem 
+prejuízo da aplicação concomitante das medidas alternativas previstas no art. 319 do CPP (1) — de todas as 
+mulheres presas, gestantes, puérperas, ou mães de crianças e deficientes sob sua guarda, nos termos do art. 
+2º do ECA (2) e da Convenção sobre Direitos das Pessoas com Deficiência (Decreto Legislativo 186/2008 e Lei 
+13.146/2015), relacionadas nesse processo pelo DEPEN e outras autoridades estaduais, enquanto perdurar tal 
+condição, excetuados os casos de crimes praticados por elas mediante violência ou grave ameaça, contra seus 
+descendentes ou, ainda, em situações excepcionalíssimas, as quais deverão ser devidamente fundamentadas 
+pelos juízes que denegarem o benefício. (...) 
+Estendeu a ordem, de ofício, às demais mulheres presas, gestantes, puérperas ou mães de crianças e de 
+pessoas com deficiência, bem assim às adolescentes sujeitas a medidas socioeducativas em idêntica situação 
+no território nacional, observadas as restrições previstas acima. Faculta-se ao juiz, sem prejuízo de cumprir, 
+desde logo, a presente determinação, requisitar a elaboração de laudo social para eventual reanálise do 
+benefício. Caso se constate a suspensão ou destituição do poder familiar por outros motivos que não a prisão, 
+a presente ordem não se aplicará. A fim de se dar cumprimento imediato a esta decisão, deverão ser 
+comunicados os Presidentes dos Tribunais Estaduais e Federais, inclusive da Justiça Militar Estadual e Federal, 
+para que prestem informações e, no prazo máximo de 60 dias a contar de sua publicação, implementem de 
+modo integral as determinações estabelecidas no presente julgamento, à luz dos parâmetros ora enunciados. 
+Com vistas a conferir maior agilidade, e sem prejuízo da medida determinada acima, também deverá ser 
+oficiado ao DEPEN para que comunique aos estabelecimentos prisionais a decisão, cabendo a estes, 
+independentemente de outra provocação, informar aos respectivos juízos a condição de gestante ou mãe das 
+presas preventivas sob sua custódia. Os juízes responsáveis pela realização das audiências de custódia, bem 
+como aqueles perante os quais se processam ações penais em que há mulheres presas preventivamente, 
+deverão proceder à análise do cabimento da prisão, à luz das diretrizes ora firmadas, de ofício. Embora a 
+provocação por meio de advogado não seja vedada para o cumprimento desta decisão, ela é dispensável, pois 
+
+ 
+ 
+34 
+www.g7juridico.com.br 
+o que se almeja é, justamente, suprir falhas estruturais de acesso à Justiça da população presa. Cabe ao 
+Judiciário adotar postura ativa ao dar pleno cumprimento a esta ordem judicial. 
+Nas hipóteses de descumprimento da presente decisão, a ferramenta a ser utilizada é o recurso, e não a 
+reclamação, como já explicitado na ADPF 347 MC/DF (DJE de 19.2.2016). Preliminarmente, a Turma entendeu 
+cabível a impetração coletiva e, por maioria, conheceu do “habeas corpus”. Destacou a ação coletiva como 
+um dos únicos instrumentos capazes de garantir o acesso à justiça dos grupos mais vulneráveis 
+socioeconomicamente. Nesse sentido, o STF tem admitido com maior amplitude a utilização da ADPF e do 
+mandado de injunção coletivo. O “habeas corpus”, por sua vez, se presta a salvaguardar a liberdade. Assim, 
+se o bem jurídico ofendido é o direito de ir e vir, quer pessoal, quer de um grupo determinado de pessoas, o 
+instrumento processual para resgatá-lo é o “habeas corpus”, individual ou coletivo. 
+Esse remédio constitucional é notadamente maleável diante de lesões a direitos fundamentais, e existem 
+dispositivos legais que encorajam o cabimento do “writ” na forma coletiva, como o art. 654, § 2º, do CPP, que 
+preconiza a competência de juízes e tribunais para expedir ordem de “habeas corpus” de ofício. O art. 580 do 
+mesmo diploma, por sua vez, permite que a ordem concedida em determinado “writ” seja estendida para 
+todos que se encontram na mesma situação. Além disso, a existência de outras ferramentas disponíveis para 
+suscitar a defesa coletiva de direitos não deve obstar o conhecimento desta ação, pois o rol de legitimados 
+não é o mesmo, mas consideravelmente mais restrito na ADPF, por exemplo. Além disso, o acesso à justiça, 
+sobretudo de mulheres presas e pobres, diante de sua notória deficiência, não pode prescindir da atuação dos 
+diversos segmentos da sociedade civil em sua defesa. 
+Essas razões, somadas ao reconhecimento do estado de coisas inconstitucional do sistema prisional, bem 
+assim à existência de decisões dissonantes sobre o alcance da redação do art. 318, IV e V, do CPP, impõem o 
+reconhecimento da competência do STF para o julgamento do “writ”, sobretudo tendo em conta a relevância 
+constitucional da matéria. No mérito, o Colegiado entendeu haver grave deficiência estrutural no sistema 
+carcerário, que faz com que mulheres grávidas e mães de crianças, bem como as próprias crianças, sejam 
+submetidas a situações degradantes, resultantes da privação de cuidados pré-natal e pós-parto e da carência 
+de berçários e creches. (STF, 2ª Turma, HC 143.641/SP, Rel. Min. Ricardo Lewandowski, j. 20/02/2018).  
+ 
+ 
+CPP 
+Art. 318-A.  A prisão preventiva imposta à mulher gestante ou que for mãe ou responsável por crianças ou 
+pessoas com deficiência será substituída por prisão domiciliar, desde que: (Incluído pela Lei n. 13.769/18) 
+I - não tenha cometido crime com violência ou grave ameaça a pessoa;  
+
+ 
+ 
+35 
+www.g7juridico.com.br 
+II - não tenha cometido o crime contra seu filho ou dependente. 
+Art. 318-B.  A substituição de que tratam os arts. 318 e 318-A poderá ser efetuada sem prejuízo da aplicação 
+concomitante das medidas alternativas previstas no art. 319 deste Código. (Incluído pela Lei n. 13.769/18) 
+ 
+STJ: “(...) A apreensão de grande quantidade e variedade de drogas não impede a concessão da prisão 
+domiciliar à mãe de filho menor de 12 anos se não demonstrada situação excepcional de prática de delito com 
+violência ou grave ameaça ou contra seus filhos, nos termos do art. 318-A, I e II, do CPP. (...) Entende o STJ 
+que "o afastamento da prisão domiciliar para mulher gestante ou mãe de criança menor de 12 anos exige 
+fundamentação idônea e casuística, independentemente de comprovação de indispensabilidade da sua 
+presença para prestar cuidados ao filho, sob pena de infringência ao art. 318, inciso V, do Código de Processo 
+Penal, inserido pelo Marco Legal da Primeira Infância (Lei n. 13.257/2016)" (HC 551.676/RN, Rel. Ministro 
+Antônio Saldanha Palheiro, Sexta Turma, DJe 25/05/2020). Entende, ainda, que "O art. 318-A, do Código de 
+Processo Penal, com a redação dada pela Lei n. 13.769, de 19/12/2018, dispõe que a prisão preventiva imposta 
+à mulher gestante ou que for mãe ou responsável por crianças ou pessoas com deficiência será substituída 
+por prisão domiciliar, desde que: I) não tenha cometido crime com violência ou grave ameaça a pessoa e que 
+II) não tenha cometido o crime contra seu filho ou dependente" (HC 623.992/SC, Rel. Ministra Laurita Vaz, 
+Sexta Turma, DJe 30/04/2021). (...) 
+ 
+(...) "Cuidados com a mulher presa que se direcionam não só a ela, mas igualmente aos seus filhos, os quais 
+sofrem injustamente as consequências da prisão, em flagrante contrariedade ao art. 227 da Constituição, cujo 
+teor determina que se dê prioridade absoluta à concretização dos direitos destes" (STF, HC Coletivo n. 
+143.641/SP, Rel. Ministro Ricardo Lewandowski, Segunda Turma, DJe 9/10/2018). No caso, sendo a paciente 
+mãe de criança de 6 anos de idade, deve ser aplicada a regra geral de proteção da primeira infância, à mingua 
+de fundamentação idônea para a mitigação da referida garantia constitucional. Isso porque, o fundamento 
+relacionado à apreensão de grande quantidade e variedade de entorpecentes não impede a concessão da 
+prisão domiciliar se não demonstrados outros motivos que evidenciam que a conduta praticada representa 
+risco à ordem pública, como indícios de comércio ilícito no local em que a agente cria os menores, nos termos 
+da jurisprudência desta Corte. (STJ, 6ª Turma, AgRg no HC 712.258-SP, Rel. Min. Olindo Menezes – 
+Desembargador convocado do TRF 1ª Região –, j. 29.03.2022, DJe 01.04.2022, Informativo n. 733 do STJ, de 
+25 de abril de 2022). 
+ 
+
+ 
+ 
+36 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 

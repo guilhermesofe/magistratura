@@ -1,0 +1,1121 @@
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+DISCIPLINAS COMPLEMENTARES 
+LANDOLFO ANDRADE 
+DIREITO DO CONSUMIDOR 
+AULA 2 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Tema: Direito do Consumidor 
+ 
+Sumário:  
+A RELAÇÃO JURÍDICA DE CONSUMO 
+CONCEITO DE CONSUMIDOR 
+DESTINATÁRIO FINAL 
+CONCEITO DE FORNECEDOR 
+CONCEITO DE PRODUTO 
+CONCEITO DE SERVIÇO 
+SERVIÇOS PÚBLICOS 
+PROTEÇÃO À SAÚDE E SEGURANÇA 
+PRODUTO OU SERVIÇO POTENCIALMENTE NOCIVO OU PERIGOSO 
+RESPONSABILIDADE  CIVIL NAS  RELAÇÕES DE  CONSUMO 
+SISTEMÁTICA DO CDC 
+TEORIA DA QUALIDADE 
+RESPONSABILIDADE CIVIL PELO FATO DO PRODUTO 
+DIREITO DE REGRESSO E DENUNCIAÇÃO DA LIDE 
+PRESSUPOSTOS DA RESPONSABILIDADE PELO FATO DO PRODUTO   
+CAUSAS DE EXCLUSÃO DA RESPONSABILIDADE 
+CASO FORTUITO E FORÇA MAIOR 
+O RISCO DO DESENVOLVIMENTO 
+ 
+ 
+
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+Bloco I 
+ 
+ 
+A RELAÇÃO JURÍDICA DE CONSUMO 
+ 
+ 
+Consumidor  
+ 
+ 
+O CDC é um microssistema. Ele não se ocupa da disciplina completa de todas as matérias 
+relacionadas ao direito do consumidor. Não define o que é um bem móvel ou imóvel, não define 
+o que é uma pessoa jurídica ou pessoa natural. Esses conceitos nós vamos encontrar no Código 
+Civil. Nós vamos emprestar os conceitos num diálogo sistemático de coerência. 
+ 
+ 
+● O que é uma relação jurídica de consumo?  
+Nós encontramos uma definição no nosso Código de Defesa do Consumidor. 
+ 
+Para compreender o que é uma relação jurídica de consumo, nós temos que compreender quais 
+são os elementos essenciais à caracterização de uma relação jurídica de consumo.  
+ 
+Quando posso olhar para uma relação jurídica, bater o carimbo e dizer, aqui há uma relação 
+jurídica de consumo, aqui incide o microssistema consumerista, as normas do CDC e outras 
+normas desse microssistema. 
+ 
+Elementos Essenciais: A relação jurídica de consumo é marcada pela presença de elementos 
+essenciais. Nós temos elementos objetivos e elementos subjetivos. 
+
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+ 
+ 
+● Elementos Objetivos da Relação Jurídica de Consumo 
+Conceito: Os elementos objetivos de uma relação jurídica de consumo é o objeto da 
+relação jurídica de consumo. 
+E qual é o objeto de uma relação jurídica de consumo? É o bem de consumo, que pode 
+ser ou um produto ou um serviço. 
+ 
+ 
+● Elementos Subjetivos da Relação Jurídica de Consumo 
+Conceito: Os outros elementos essenciais à caracterização da relação jurídica de 
+consumo são chamados elementos subjetivos, que são os sujeitos envolvidos na relação 
+jurídica de consumo. 
+De um lado o consumidor, a parte mais fraca. De outro lado o fornecedor, a parte mais 
+forte nessa relação jurídica. 
+ 
+ 
+➔ Esses conceitos, fornecedor, consumidor, produto ou serviço, são conceitos 
+interdependentes ou conceitos relacionais: para eu reconhecer a existência do 
+consumidor, na mesma relação jurídica deve existir também o fornecedor e na mesma 
+relação jurídica deve haver um bem de consumo. 
+➔ Esses conceitos são interdependentes. O consumidor não existe se não existir o 
+fornecedor na mesma relação jurídica e se não existir o bem de consumo na mesma 
+relação jurídica. 
+◆ Dependência Mútua: Um depende da existência do outro para a caracterização 
+dessa relação jurídica de consumo. 
+ 
+ 
+➢ Conceitos relacionais 
+ 
+ 
+CONCEITO DE CONSUMIDOR 
+ 
+● Consumidor em sentido estrito (standard ou stricto sensu) 
+ 
+
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+Art. 2° Consumidor é toda pessoa física ou jurídica que adquire ou utiliza produto ou serviço 
+como destinatário final. 
+ 
+Aspecto 1 - Sujeito: Pode ser tanto uma pessoa física quanto uma pessoa jurídica.  
+Aspecto 2 - Ação: O consumidor é tanto aquele que adquire o bem de consumo quanto aquele 
+que utiliza. 
+ 
+➢ Elemento nuclear do conceito: “destinatário final” 
+ 
+ 
+DESTINATÁRIO FINAL 
+ 
+a) TEORIA MAXIMALISTA (OBJETIVA) 
+● Destinatário fático 
+ 
+ 
+b) TEORIA FINALISTA (SUBJETIVA) 
+● Destinatário fático e econômico 
+ 
+ 
+● No STJ : teoria finalista empregada para afastar a incidência do CDC:  
+i. Serviço de instalação de aparelho de ar-condicionado central numa cafeteria. 
+ii. 
+Aquisição 
+de 
+aparelho 
+de 
+ultrassom 
+por 
+uma 
+clínica 
+médica. 
+iii. Serviço bancário (abertura de conta-corrente) contratado por uma empresa corretora de 
+Bitcoin. 
+ 
+❖ Abrandamento da teoria finalista pelo STJ: 
+● Vulnerabilidade 
+“in 
+concreto”  
+Ex.: taxista 
+ 
+
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+ 
+ 
+● CONSUMIDOR EQUIPARADO 
+a) Consumidor em sentido coletivo (art. 2º, parágrafo único) 
+b) Consumidor bystander (art. 17) 
+c) Consumidor potencial (art. 29)  
+ 
+- 
+Finalidade da equiparação 
+ 
+ 
+a) Consumidor 
+em 
+sentido 
+coletivo  
+ 
+CDC, Art. 2.°, parágrafo único. Equipara-se a consumidor a coletividade de pessoas, 
+ainda que indetermináveis, que haja intervindo nas relações de consumo. 
+ 
+➢ Finalidade da equiparação: instrumental – viabiliza a tutela coletiva 
+➢ Norma de equiparação mais geral 
+➢ Ex.: medicamentos com defeito 
+ 
+ 
+b) Consumidor 
+“bystander”:  
+ 
+CDC, Art. 17. Para os efeitos desta Seção, equiparam-se aos consumidores todas as 
+
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+vítimas 
+do 
+evento. 
+ 
+Ex.1: 
+explosão 
+no 
+shopping 
+de 
+Osasco. 
+Ex. 
+2: 
+incêndio 
+na 
+boate 
+Kiss, 
+em 
+Santa 
+Maria/RS. 
+Ex. 
+3: 
+acidente 
+aéreo 
+com 
+vítima 
+terrestre. 
+Ex.4: defeito em atividade de exploração de potencial hidroenergético causadora de 
+impacto ambiental, ocasionando graves prejuízos, não só de ordem econômica, social e 
+de subsistência, mas também à própria saúde da população ribeirinha, que depende da 
+integridade daquele ecossistema para sobreviver. 
+ 
+ 
+BLOCO II 
+ 
+ 
+c) Potencial ou virtual  
+CDC, Art. 29. Para os fins deste Capítulo e do seguinte, equiparam-se aos consumidores todas 
+as pessoas determináveis ou não, expostas às práticas nele previstas. 
+● práticas comerciais (cap. V) e contratuais (capítulo VI)   
+ 
+➢ Práticas Comerciais  
+Conceito: Quais são as práticas comerciais, a que se refere o código? A prática da oferta, 
+a prática da publicidade, a prática da cobrança de dívidas e a prática dos arquivos de 
+consumo. 
+ 
+➢ Práticas Contratuais 
+Conceito: O capítulo 6 disciplina a prática contratual. As pessoas expostas aos contratos 
+de adesão, as cláusulas contratuais abusivas do artigo 51 e as outras práticas contratuais 
+disciplinadas no capítulo 6 são equiparadas a consumidores. 
+ 
+● Finalidade da equiparação: viabilizar um controle preventivo e abstrato das práticas 
+ofensivas aos interesses dos consumidores 
+ 
+Exemplo Prático: Imagine que uma instituição financeira está disponibilizando um determinado 
+serviço para os consumidores, mas uma das cláusulas contratuais previstas no contrato de 
+
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+adesão necessário à contratação do serviço é uma cláusula abusiva. Ela impõe lá, condiciona um 
+serviço ao oferecimento de outro. Ela traz ali uma ideia de venda casada. Esse contrato é 
+potencialmente nocivo a uma série de consumidores. Eu posso, com base na norma do artigo 
+29, fazer um controle preventivo desse abuso nas relações contratuais, pedindo, por exemplo, 
+a proibição de comercializar esse serviço naquelas condições. A anulação desta cláusula 
+claramente abusiva por impor uma prática vedada pelo artigo 39 do CDC, a chamada venda 
+casada. Eu faço um controle preventivo e abstrato. 
+ 
+ 
+❖ Atenção: necessidade de conjugação do art. 29 com o princípio da vulnerabilidade - o 
+STJ não aplicou a norma de equiparação à pessoa jurídica empresária, quando não 
+constada a sua vulnerabilidade em concreto- contrato de franquia (REsp 687.322/RJ) e 
+atividade de factoring (REsp 938.979/DF). 
+ 
+O artigo 29 não se basta para eu equiparar alguém a consumidor. Eu tenho que identificar na 
+relação jurídica concreta a sua condição de vulnerabilidade. Em outras palavras, não basta estar 
+exposto às práticas comerciais e contratuais disciplinadas pelo CDC. Para além disso, eu tenho 
+que identificar concretamente uma situação de vulnerabilidade. 
+ 
+Exemplo - Franqueado: Um franqueado ao adquirir uma franquia ele celebra um contrato de 
+adesão. As condições da franquia são estabelecidas unilateralmente e previamente pelo 
+franqueador. É um contrato de adesão. Ele está exposto a uma prática contratual disciplinada 
+no CDC. Ele é consumidor? Não! Por quê? Porque o franqueado não é vulnerável frente ao 
+franqueador. Não é, não para os fins do código de defesa do consumidor. Falta a ele aquela 
+condição de inferioridade. Quem tem recursos para adquirir uma franquia o faça com 
+assessoramento. Não vai ser vulnerável ao ponto de ser considerado um consumidor por 
+equiparação. 
+ 
+
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+CONCEITO DE FORNECEDOR 
+ 
+CDC, Art. 3.° Fornecedor é toda pessoa física ou jurídica, pública ou privada, nacional ou 
+estrangeira, bem como os entes despersonalizados, que desenvolvem atividade de produção, 
+montagem, criação, construção, transformação, importação, exportação, distribuição ou 
+comercialização de produtos ou prestação de serviços. 
+ 
+➢ Alcance subjetivo amplo 
+➢ Enumeração das atividades – exemplificativa. 
+ 
+ 
+● Elemento nuclear do conceito: “desenvolvem atividade”  
+● Atividade profissional: 
+ 
+a) Habitualidade 
+b) Especialização 
+c) Fim econômico 
+ 
+- 
+Entidades beneficentes ou filantrópicas? “prestação de serviços médicos, hospitalares e 
+odontológicos a seus associados” (REsp 519.310/SP) 
+ 
+
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+- 
+Negócio que não guarda conexão com a atividade negocial? 
+ 
+ 
+● Atividade desenvolvida no mercado de consumo 
+ 
+➢ Definição: é o espaço ideal e não institucional, onde se desenvolvem as atividades de 
+troca de produtos e serviços avaliáveis economicamente, mediante oferta irrestrita aos 
+interessados e visando por um lado, a obtenção de vantagens econômicas (por parte 
+dos fornecedores), e por outro a satisfação de necessidades pela aquisição ou utilização 
+destes produtos e serviços (por parte dos consumidores). 
+ 
+● Súmula n. 563 do STJ: “O Código de Defesa do Consumidor é aplicável às entidades 
+abertas de previdência complementar, não incidindo nos contratos previdenciários 
+celebrados com entidades fechadas”. 
+ 
+● Súmula 608 do STJ: Aplica-se o Código de Defesa do Consumidor aos contratos de plano 
+de saúde, salvo os administrados por entidades de autogestão. 
+ 
+STJ –  CASOS DE NÃO  APLICAÇÃO DO CDC 
+Serviços advocatícios 
+Contratos de crédito educativo
+Relação condominial
+Locação predial urbana 
+Previdência privada complementar fechada (súmula 563) 
+Contratos de franquia  
+Contratos de plano de saúde administrado por entidade de autogestão (súmula 608, STJ) 
+Venda de ações no mercado de valores mobiliários por sociedade anônima de capital aberto 
+ 
+ 
+
+ 
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+CONCEITO DE PRODUTO 
+ 
+CDC, art. 3.º, § 1.º  Produto é qualquer bem, móvel ou imóvel, material ou imaterial. 
+ 
+➢ Sentido econômico 
+➢ Bem móvel ou imóvel: aproveitamento da base conceitual do CC (arts. 79 a 84) – 
+“diálogo sistemático de coerência”. 
+ 
+ 
+CONCEITO DE SERVIÇO 
+ 
+CDC, art. 3.º, § 2º. Serviço é qualquer atividade fornecida no mercado de consumo, mediante 
+remuneração, inclusive as de natureza bancária, financeira, de crédito e securitária, salvo as 
+decorrentes 
+das 
+relações 
+de 
+caráter 
+trabalhista. 
+ 
+● Remuneração: direta ou indireta  
+Ex.: Instagram, Twitter, Facebook, Tiktok, Linkedin, estacionamento “gratuito” em 
+supermercado, programa de milhagens, transporte coletivo gratuito para idosos, 
+estacionamento “gratuito” em shopping etc. 
+ 
+ 
+● Serviços bancários, financeiros, de crédito e securitários:  
+● STJ, Súmula 297: “O Código de Defesa do Consumidor é aplicável às instituições 
+financeiras”. 
+● STJ, Súmula 563: “O Código de Defesa do Consumidor é aplicável às entidades abertas 
+de previdência complementar, não incidindo nos contratos previdenciários celebrados 
+com entidades fechadas”. 
+ 
+ 
+BLOCO III 
+ 
+ 
+SERVIÇOS PÚBLICOS 
+ 
+
+ 
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+Art. 3° Fornecedor é toda pessoa física ou jurídica, pública ou privada, nacional ou estrangeira, 
+bem como os entes despersonalizados, que desenvolvem atividade de produção, montagem, 
+criação, construção, transformação, importação, exportação, distribuição ou comercialização 
+de produtos ou prestação de serviços.  
+ 
+Art. 
+4º, 
+VII 
+- 
+racionalização 
+e 
+melhoria 
+dos 
+serviços 
+públicos 
+ 
+Art. 6º, X - a adequada e eficaz prestação dos serviços públicos em geral. 
+ 
+Art. 22. Os órgãos públicos, por si ou suas empresas, concessionárias, permissionárias ou sob 
+qualquer outra forma de empreendimento, são obrigados a fornecer serviços adequados, 
+eficientes, seguros e, quanto aos essenciais, contínuos. 
+ 
+ 
+- 
+Quais serviços públicos são regulados pelo CDC? 
+❖ Dois entendimentos: 
+1. Estão sujeitos ao CDC somente os serviços públicos remunerados por meio de taxa ou 
+tarifa.  
+2. Estão sujeitos ao CDC somente os serviços públicos remunerados por meio de tarifa ou 
+preço público.  
+- 
+ponto em comum: serviços públicos divisíveis e mensuráveis (possível identificar o 
+usuário).  
+- 
+Divisibilidade: consigo identificar o usuário. 
+- 
+Mensurabilidade: consigo medir o consumo. Consigo visualizar a prestação e a 
+contraprestação.  
+ 
+ 
+➢ Posição 
+do 
+STJ: 
+(i) 
+serviços 
+públicos 
+divisíveis 
+e 
+mensuráveis 
+(uti 
+singuli); 
+e 
+(ii) remunerados por meio de tarifa ou preço público  
+○ 
+Se o serviço público divisível e mensurável é remunerado por meio de taxa, que 
+tem natureza de tributo, a relação jurídica tributária administrativa não é um 
+serviço oferecido no espaço ideal chamado mercado de consumo. 
+ 
+
+ 
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+➢ Serviços 
+notariais 
+e 
+de 
+registro? 
+CF, art. 236. Os serviços notariais e de registro são exercidos em caráter privado, por 
+delegação do Poder Público. 
+ 
+ 
+JURISPRUDÊNCIA 
+Prestação de serviço público típico não constitui relação de consumo. Aquele que utiliza serviços 
+notariais ou de registro não é consumidor (Art. 2.º do CDC), mas contribuinte, que remunera o 
+serviço mediante o pagamento de tributo (cf. ADIn 1.378/Celso de Mello). Os Cartórios de Notas 
+e de Registros não são fornecedores (art. 3.º do CDC), pois sua atividade não é oferecida no 
+mercado de consumo. A prestação de serviço público típico, que é remunerado por tributo, não 
+se submete ao regime do Código de Defesa do Consumidor, pois serviço público não é “atividade 
+fornecida no mercado de consumo” (art. 3.º, § 2.º, do CDC) (STJ, Resp 625.144/SP, 3ª T.) 
+ 
+ 
+PROTEÇÃO À SAÚDE E SEGURANÇA 
+ 
+Art. 
+6.º. 
+ 
+São 
+direitos 
+básicos 
+do 
+consumidor: 
+I – 
+a proteção da vida, saúde e segurança contra os riscos provocados por práticas no 
+fornecimento de produtos e serviços considerados perigosos ou nocivos; 
+ 
+● direito de segurança = dever de segurança   
+ 
+Art. 8° Os produtos e serviços colocados no mercado de consumo não acarretarão riscos à saúde 
+ou segurança dos consumidores, exceto os considerados normais e previsíveis em decorrência 
+de sua natureza e fruição, obrigando-se os fornecedores, em qualquer hipótese, a dar as 
+informações 
+necessárias 
+e 
+adequadas 
+a 
+seu 
+respeito. 
+ 
+● Tolerância quanto aos riscos normais e previsíveis, em decorrência de sua natureza e 
+fruição, desde que acompanhados de informações precisas e claras (Periculosidade 
+inerente). Ex.: faca, tesoura, álcool, elevador e piscina de um hotel etc. 
+ 
+Art. 8º, § 1º  Em se tratando de produto industrial, ao fabricante cabe prestar as informações a 
+que se refere este artigo, através de impressos apropriados que devam acompanhar o produto. 
+ 
+
+ 
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+ 
+● PRODUTO OU SERVIÇO POTENCIALMENTE NOCIVO OU PERIGOSO 
+ 
+Art. 9° O fornecedor de produtos e serviços potencialmente nocivos ou perigosos à saúde ou 
+segurança deverá informar, de maneira ostensiva e adequada, a respeito da sua nocividade ou 
+periculosidade, sem prejuízo da adoção de outras medidas cabíveis em cada caso concreto. 
+ 
+➢ Riscos anormais e imprevisíveis. Ex.: agrotóxicos, bebidas alcoólicas, fumo, dedetização 
+etc.  
+➢ Informação adequada e ostensiva 
+ 
+ 
+● Descumprimento do dever de informar? 
+ 
+Art. 12. O fabricante, o produtor, o construtor, nacional ou estrangeiro, e o importador 
+respondem, independentemente da existência de culpa, pela reparação dos danos causados aos 
+consumidores por defeitos decorrentes de projeto, fabricação, construção, montagem, 
+fórmulas, manipulação, apresentação ou acondicionamento de seus produtos, bem como por 
+informações 
+insuficientes 
+ou 
+inadequadas 
+sobre 
+sua 
+utilização 
+e 
+riscos. 
+ 
+Art. 63. Omitir dizeres ou sinais ostensivos sobre a nocividade ou periculosidade de produtos, 
+nas 
+embalagens, 
+nos 
+invólucros, 
+recipientes 
+ou 
+publicidade: 
+ Pena 
+- 
+Detenção 
+de 
+seis 
+meses 
+a 
+dois 
+anos 
+e 
+multa. 
+§ 1° Incorrerá nas mesmas penas quem deixar de alertar, mediante recomendações escritas 
+ostensivas, 
+sobre 
+a 
+periculosidade 
+do 
+serviço 
+a 
+ser 
+prestado. 
+§ 
+2° 
+Se 
+o 
+crime 
+é 
+culposo: 
+Pena. Detenção de um a seis meses ou multa. 
+ 
+ 
+JURISPRUDÊNCIA 
+CÓDIGO DE DEFESA DO CONSUMIDOR. Lata de tomate Arisco. Dano na abertura da lata. 
+Responsabilidade civil da fabricante. O fabricante de massa de tomate que coloca no mercado 
+produto acondicionado em latas cuja abertura requer certos cuidados, sob pena de risco à saúde 
+do consumidor, e sem prestar a devida informação, deve indenizar os danos materiais e morais 
+
+ 
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+daí resultantes. Rejeitada a denunciação da lide à fabricante da lata por falta de prova. Recurso 
+não conhecido (REsp 237.964) 
+ 
+ 
+● PERICULOSIDADE EXAGERADA 
+ 
+Art. 10. O fornecedor não poderá colocar no mercado de consumo produto ou serviço que sabe 
+ou deveria saber apresentar alto grau de nocividade ou periculosidade à saúde ou segurança. 
+Os riscos não compensam os benefícios (ex.: produto com risco de sufocação para crianças). 
+ 
+● RECALL 
+Art. 10, § 1° O fornecedor de produtos e serviços que, posteriormente à sua introdução no 
+mercado de consumo, tiver conhecimento da periculosidade que apresentem, deverá 
+comunicar o fato imediatamente às autoridades competentes e aos consumidores, mediante 
+anúncios 
+publicitários. 
+§ 2° Os anúncios publicitários a que se refere o parágrafo anterior serão veiculados na imprensa, 
+rádio e televisão, às expensas do fornecedor do produto ou serviço. 
+ 
+ 
+BLOCO IV 
+ 
+RESPONSABILIDADE  CIVIL NAS  RELAÇÕES DE  CONSUMO 
+ 
+● Noções introdutórias: 
+A responsabilidade civil no Código de Defesa do Consumidor é um tema que é recorrentemente 
+cobrado em provas de concursos públicos. 
+ 
+O consumidor tem como direito básico o direito à prevenção dos danos. Mas a despeito de todo 
+esforço do legislador, a despeito de todo esforço do fornecedor, danos acontecem no mercado 
+de consumo. 
+ 
+Quando esses danos acontecem, os consumidores têm o direito à reparação desses danos e o 
+CDC tem toda uma disciplina desse regime de responsabilidade civil dos fornecedores. 
+ 
+- 
+Contexto Histórico:  
+
+ 
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+Quando entrou em vigor o CDC lá em 1990, estava em vigor o Código Civil de 1916, que era todo 
+inspirado no direito privado tradicional. 
+ 
+No direito privado tradicional, a vítima que suportava um dano só conseguia a reparação 
+provando a culpa do causador do dano. Esse sistema que se baseia na responsabilidade do 
+causador do dano na culpa, no regime consumerista, no mercado de consumo, mostrou-se 
+muito inadequado à proteção dos consumidores. 
+ 
+Por quê? Porque os consumidores, nós já vimos, eles participam apenas da última etapa da 
+cadeia produtiva do ato de consumo. Eles não participam da produção, da distribuição. Eles não 
+têm conhecimentos técnicos sobre o bem de consumo, sobre aquele serviço, aquele produto 
+que está sendo oferecido. Esse déficit informacional faz com que os consumidores sejam 
+vulneráveis. 
+ 
+Em sendo vulneráveis é muito difícil numa sociedade de consumo em massa em que muitas 
+vezes as compras são indiretas. Você sequer sabe quem é o fabricante. Você compra de um 
+importador. É difícil nesse modelo provar a culpa do fornecedor. Você praticamente inviabiliza 
+a defesa dos direitos dos consumidores exigindo dele prova da culpa em caso de defeito do 
+produto ou vício do produto ou do serviço. 
+ 
+● Responsabilidade civil subjetiva x objetiva. 
+O Código de Defesa do Consumidor construiu o seu modelo, o seu regime de responsabilidade 
+civil com base na ideia de responsabilidade objetiva. 
+ 
+Saímos de um modelo em que a responsabilidade civil tinha como fato gerador a culpa do 
+fornecedor e entramos num modelo em que o fato gerador da responsabilidade do fornecedor 
+é o defeito ou o vício. 
+ 
+Nesse modelo a responsabilidade como regra é objetiva. Não precisa o consumidor provar culpa 
+ou dolo do fornecedor.  
+ 
+● Fundamento da responsabilidade objetiva no CDC: teoria do risco da atividade. 
+Aquele que decide empreender e colocar um bem de consumo no mercado de consumo com 
+finalidade econômica deve arcar com os riscos dessa atividade. 
+
+ 
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+Teoria do risco da atividade é que justifica, fundamenta a responsabilidade objetiva no 
+microssistema. 
+ 
+● Justiça distributiva (socialização dos riscos). 
+Essa escolha do regime de um modelo de responsabilidade objetiva é inteligente porque permite 
+que haja uma justiça distributiva. Haja uma socialização dos riscos. 
+ 
+Os fornecedores são quem controlam o mecanismo do preço e eles conseguem analisar 
+economicamente numa determinada escala de produção qual o risco de os consumidores 
+sofrerem danos em razão de vícios ou defeitos de um determinado produto. 
+ 
+Esse cálculo permite que ao fazer o preço daquele produto eles já incluam nesse preço esses 
+riscos relacionados à responsabilidade objetiva. 
+ 
+Com isso você impede que nesse modelo o risco seja depositado nos ombros de um único 
+consumidor porque através do controle do preço o fornecedor dilui esse risco para todos os 
+fornecedores que com ele irão contratar. Promovendo-se assim a chamada justiça distributiva 
+com a socialização dos riscos. 
+ 
+ 
+SISTEMÁTICA DO CDC 
+ 
+ 
+ 
+De um lado a responsabilidade pelo fato do produto ou do serviço que tem como fato gerador 
+o defeito do bem de consumo. O produto ou serviço é defeituoso. Causa dano ao consumidor. 
+Vai incidir a norma desse regime de responsabilidade pelo fato do produto ou do serviço. Os 
+chamados acidentes de consumo. 
+
+ 
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+ 
+De outro lado nós temos o regime de responsabilidade pelo vício do produto ou do serviço. 
+Nesse modelo o dano é causado ao consumidor não pelo defeito do bem de consumo, mas sim 
+pelo vício. 
+ 
+ 
+Responsabilidade pelo Fato do Produto ou Serviço 
+- 
+Fato gerador dessa responsabilidade civil é o defeito do bem de consumo. 
+- 
+O dano é causado ao consumidor pelo defeito do bem de consumo. 
+- 
+Exemplo: Se o dano decorre de um bem de consumo defeituoso, vai incidir o regime da 
+responsabilidade civil pelo fato do produto ou do serviço. Acidentes de consumo. 
+ 
+Responsabilidade pelo Vício do Produto ou Serviço 
+- 
+Fato gerador dessa responsabilidade civil é o vício do produto ou do serviço. 
+- 
+Esse dano decorre de um vício do produto ou do serviço. 
+- 
+Vai incidir o regime da responsabilidade civil pelo vício do produto ou do serviço com 
+normas especiais. 
+ 
+ 
+TEORIA DA QUALIDADE 
+ 
+● CDC → Fornecedor: dever de qualidade  
+O fornecedor é livre para empreender, mas ele só pode colocar no mercado de consumo bens 
+de consumo que apresentem qualidade. 
+ 
+a) qualidade – segurança. 
+b) qualidade – adequação. 
+ 
+● Funcionalidade da teoria da qualidade:  
+a)  Identificação do regime de responsabilidade 
+b)  Identificação do defeito e vício 
+ 
+● Teoria unitária da responsabilidade civil 
+ 
+ 
+
+ 
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+JURISPRUDÊNCIA 
+No sistema do CDC, a responsabilidade pela qualidade biparte-se na exigência de adequação e 
+segurança, segundo o que razoavelmente se pode esperar dos produtos e serviços. Nesse 
+contexto, fixa, de um lado, a responsabilidade pelo fato do produto ou do serviço, que 
+compreende os defeitos de segurança; e de outro, a responsabilidade por vício do produto ou 
+do serviço, que abrange os vícios por inadequação (STJ, REsp 967.623/RJ). 
+ 
+ 
+ 
+ 
+❖ Vício e defeito: conceitos não excludentes 
+ 
+ 
+RESPONSABILIDADE CIVIL PELO FATO DO PRODUTO 
+ 
+CDC, Art. 12. O fabricante, o produtor, o construtor, nacional ou estrangeiro, e o importador 
+respondem, independentemente da existência de culpa, pela reparação dos danos causados aos 
+consumidores por defeitos decorrentes de projeto, fabricação, construção, montagem, 
+fórmulas, manipulação, apresentação ou acondicionamento de seus produtos, bem como por 
+informações 
+insuficientes 
+ou 
+inadequadas 
+sobre 
+sua 
+utilização 
+e 
+riscos. 
+ 
+● Responsabilidade objetiva. 
+● Fato gerador da responsabilidade? 
+● Mitigação da relatividade dos efeitos dos contratos. 
+ 
+ 
+
+ 
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+● Fornecedores responsáveis: CPI do Fabricante 
+➢ Técnica do CDC: 
+i. quando o CDC emprega a expressão “fornecedor” (gênero), está imputando deveres a todos 
+os participantes da cadeia de fornecimento (ex.: art. 14). 
+ii. quando utiliza outras expressões (como construtor, produtor, importador, fabricante etc.), 
+está imputando deveres  apenas  aos  fornecedores  nominados (ex.: art. 12). 
+ 
+● Responsabilidade solidária 
+ 
+ 
+CDC, Art. 13. O comerciante é igualmente responsável, nos termos do artigo anterior, quando: 
+I – 
+o fabricante, o construtor, o produtor ou o importador não puderem ser identificados; 
+II  – 
+o produto for fornecido sem identificação clara do seu fabricante, produtor, construtor 
+ou 
+importador; 
+III – 
+não 
+conservar 
+adequadamente 
+os 
+produtos 
+perecíveis 
+ 
+- 
+Impossibilidade 
+ou 
+dificuldade 
+de 
+identificação: 
+momento? 
+ 
+- 
+Natureza 
+dessa 
+responsabilidade 
+do 
+comerciante?  
+1ª) Subsidiária (STJ e doutrina majoritária).       2ª) Direta e condicionada. 
+ 
+ 
+DIREITO DE REGRESSO E DENUNCIAÇÃO DA LIDE 
+ 
+CDC, Art. 13, Parágrafo único. Aquele que efetivar o pagamento ao prejudicado poderá exercer 
+o direito de regresso contra os demais responsáveis, segundo sua participação na causação do 
+evento danoso. 
+ 
+CDC, Art. 88. Na hipótese do art. 13, parágrafo único deste código, a ação  de regresso poderá 
+ser ajuizada em processo autônomo, facultada a possibilidade de prosseguir-se nos mesmos 
+autos, vedada a denunciação da lide. 
+ 
+● Pode ser exercido por todos os fornecedores, não apenas pelo comerciante. 
+● Ação autônoma ou nos mesmos autos, vedada a denunciação da lide.  
+ 
+
+ 
+ 
+ 
+20 
+www.g7juridico.com.br 
+ 
+➢ Esta vedação se aplica ao fato do serviço? 
+ 
+ 
+JURISPRUDÊNCIA 
+Recurso especial. Responsabilidade civil. Indenização por danos morais. Defeito na prestação do 
+serviço a consumidor. Denunciação da lide. Interpretação do art. 88 do CDC. Impossibilidade. 1. 
+A vedação à denunciação da lide prevista no art. 88 do CDC não se restringe à responsabilidade 
+de comerciante por fato do produto (art. 13 do CDC), sendo aplicável também nas demais 
+hipóteses de responsabilidade civil por acidentes de consumo (arts. 12 e 14 do CDC).  2. Revisão 
+da jurisprudência desta Corte.  3. Recurso Especial provido. (REsp 1.165.279/SP, 3.ª Turma, rel. 
+Paulo de Tarso Sanseverino, j. 22.05.2012). 
+ 
+ 
+BLOCO V 
+ 
+ 
+● PRESSUPOSTOS DA RESPONSABILIDADE PELO FATO DO PRODUTO   
+São quatro os pressupostos para a responsabilização do fornecedor por danos causados por 
+produtos defeituosos no mercado de consumo. 
+ 
+a) 
+CONDUTA. 
+b) 
+DANO.  
+- 
+extrínseco 
+ao 
+produto. 
+c) 
+NEXO 
+CAUSAL. 
+d) 
+DEFEITO. 
+- inversão legal do ônus da prova. 
+ 
+ 
+a) CONDUTA 
+● Consiste na colocação do produto no mercado de consumo por determinado 
+fornecedor. 
+ 
+b) DANO 
+● Deve haver dano ao consumidor. 
+● O dano é extrínseco ao bem de consumo. 
+
+ 
+ 
+ 
+21 
+www.g7juridico.com.br 
+ 
+● Não se limita à depreciação econômica do produto. 
+● Alcança o patrimônio mais amplo do consumidor, inclusive sua incolumidade físico-
+psíquica. 
+● Em acidentes de consumo, o dano exterioriza-se e vai além do próprio produto. 
+Exemplo: 
+● Veículo com defeito nos freios que ocasiona colisão e provoca danos materiais, físicos 
+e psíquicos ao consumidor. 
+ 
+c) NEXO CAUSAL 
+● Deve haver relação de causalidade entre a conduta do fornecedor e o dano suportado 
+pelo consumidor. 
+ 
+d) DEFEITO 
+● O defeito é o fato gerador da responsabilidade civil pelo fato do produto. 
+● Embora seja pressuposto da responsabilidade do fornecedor, não cabe ao consumidor 
+provar sua existência. 
+ 
+INVERSÃO LEGAL DO ÔNUS DA PROVA 
+● O CDC promove a inversão legal do ônus da prova quanto ao defeito. 
+● Cabe ao fornecedor provar a inexistência do defeito. 
+● Caso não se desincumba desse encargo probatório, responderá pelo fato do produto. 
+● Trata-se de hipótese de inversão legal do ônus da prova, transferindo-se desde o início 
+da ação ao fornecedor o encargo de demonstrar a inexistência do defeito. 
+ 
+CDC, Art. 12, § 1.°. O produto é defeituoso quando não oferece a segurança que dele 
+legitimamente se espera, levando-se em consideração as circunstâncias relevantes, entre as 
+quais: 
+I – 
+sua 
+apresentação; 
+II  – 
+o 
+uso 
+e 
+os 
+riscos 
+que 
+razoavelmente 
+dele 
+se 
+esperam; 
+III – 
+a época em que foi colocado em circulação. 
+ 
+ 
+
+ 
+ 
+ 
+22 
+www.g7juridico.com.br 
+ 
+ 
+ 
+Defeito de concepção ou criação: Exemplo - Medicamento: Um laboratório produz um 
+medicamento. Esse medicamento está utilizando um componente, uma matéria-prima em sua 
+fórmula que causa efeitos colaterais devastadores à saúde do consumidor. É um produto 
+defeituoso e o defeito está na concepção. Uma falha na fórmula daquele projeto, daquele 
+medicamento. 
+ 
+Defeito de Fabricação: Exemplo: uma fábrica de molho de tomate, na qual existe o processo de 
+acondicionamento. Depois que o molho é produzido ele é acondicionado em latas. Imagine que 
+nesse processo de acondicionamento, por uma falha, um inseto entra na fábrica. 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+23 
+www.g7juridico.com.br 
+ 
+Defeito de Comercialização: Exemplo: O cigarro sem informação ostensiva sobre riscos. A falta 
+de informação adequada sobre os riscos do produto. 
+ 
+ 
+● CAUSAS DE EXCLUSÃO DA RESPONSABILIDADE 
+Art. 12, § 3°. O fabricante, o construtor, o produtor ou importador só não será responsabilizado 
+quando 
+provar: 
+I 
+- 
+que 
+não 
+colocou 
+o 
+produto 
+no 
+mercado; 
+II - que, embora haja colocado o produto no mercado, o defeito inexiste (hipótese de inversão 
+legal 
+do 
+ônus 
+da 
+prova); 
+III - a culpa exclusiva do consumidor ou de terceiro. 
+ 
+➢ E se a vítima também concorrer para o dano?  
+CC, art. 945. Se a vítima tiver concorrido culposamente para o evento danoso, a sua indenização 
+será fixada tendo-se em conta a gravidade de sua culpa em confronto com a do autor do dano. 
+ 
+ 
+● CASO FORTUITO E FORÇA MAIOR 
+ 
+CC, Art. 393. (...) Parágrafo único. O caso fortuito ou de força maior verifica-se no fato 
+necessário, 
+cujos 
+efeitos 
+não 
+era 
+possível 
+evitar 
+ou 
+impedir. 
+ 
+- 
+Excluem a responsabilidade do fornecedor? 
+ 
+ 
+ 
+
+ 
+ 
+ 
+24 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+O RISCO DO DESENVOLVIMENTO 
+ 
+Definição: é aquele risco que não pode ser cientificamente conhecido ao momento do 
+lançamento do produto no mercado, vindo a ser descoberto somente após um certo tempo de 
+uso do produto e do serviço. 
+ 
+● Quem deve arcar com ele, o fornecedor ou o consumidor?  
+ 
+1ª Posição: consumidor. Argumenta-se, nesse sentido, que o Código só proíbe o fornecedor de 
+inserir no mercado produtos que saiba ou deva saber serem nocivos, sendo considerados 
+defeituosos os produtos que não atendam à segurança legitimamente esperada, tendo em vista 
+a época em que foram colocados no mercado (art. 10 c/c os arts. 12, § 1.º, II e III, e 14, § 1.º, III 
+ 
+2ª Posição: fornecedor (doutrina majoritária). Argumenta-se, nesse sentido, que o defeito 
+decorrente de risco do desenvolvimento representa uma espécie do gênero defeito de 
+concepção, pelo qual deve responder o fornecedor, único capaz de distribuir, por meio dos 
+mecanismos de preço, os custos sociais dos danos causados por tais riscos, a todos os 
+consumidores 
+(socialização 
+dos 
+riscos).  
+ 
+ 
+➢ No STJ: REsp 1.774.372-RS, Rel. Min. Nancy Andrighi,3ª Turma, j. 05.05.2020: “O risco 
+do desenvolvimento, entendido como aquele que não podia ser conhecido ou evitado 
+
+ 
+ 
+ 
+25 
+www.g7juridico.com.br 
+ 
+no momento em que o medicamento foi colocado em circulação, constitui defeito 
+existente desde o momento da concepção do produto, embora não perceptível a priori, 
+caracterizando, pois, hipótese fortuito interno” (caso do medicamento que provocou o 
+jogo patológico). 
+ 
+ 
+LANDOLFO 
+ANDRADE 
+@landolfoandrade 
+ 
+ 

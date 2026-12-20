@@ -1,0 +1,612 @@
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+INTENSIVO I 
+DIREITO CIVIL 
+MÔNICA QUEIROZ 
+AULA 18 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Tema: Pagamento indevido 
+ 
+ 
+Bloco 1 
+O pagamento indevido pode ocorrer em duas situações. 
+ 
+Ocorre quando o solvens paga: 
+• 
+à pessoa equivocada – Exemplo: Mônica deve a João, mas faz um pagamento a José. 
+• 
+à pessoa certa, porém, a mais – Exemplo: Mônica deve R$ 2 mil a João, mas paga R$ 3 mil reais. 
+Neste caso, há um pagamento indevido de R$ 1 mil. 
+ 
+Para que o pagamento indevido se concretize, é necessário o preenchimento de 3 requisitos: 
+✓ a realização de um pagamento; 
+✓ ausência de fundamento jurídico para o pagamento; 
+✓ engano da parte de quem realizou o pagamento. 
+ 
+Regras do pagamento indevido: 
+a) Quem paga mal, paga duas vezes - Exemplo: X deve a Y, mas faz um pagamento a Z. Neste caso, 
+obviamente, será necessário realizar um novo pagamento a Y. 
+b) Quem paga mal tem direito à repetição de indébito. 
+ 
+Apesar de, regra geral, quem paga mal tem direito à repetição de indébito. Há 3 exceções em que isso não 
+ocorre. 
+
+ 
+2 
+www.g7juridico.com.br 
+ 
+Exceções em que não caberá repetição de indébito: 
+1ª) Art. 880. “Fica isento de restituir pagamento indevido aquele que, recebendo-o como parte de dívida 
+verdadeira, inutilizou o título, deixou prescrever a pretensão ou abriu mão das garantias que asseguravam 
+seu direito; mas aquele que pagou dispõe de ação regressiva contra o verdadeiro devedor e seu fiador.” 
+ 
+Exemplo: João possui um crédito de R$ 5 mil para receber. A dívida vence no dia 10 e, nesse dia, ele 
+percebe um depósito em sua conta. Diante disso, João inutiliza o título ou o contrato relativos ao crédito 
+que tinha para receber, pois ele acreditava que o seu pagamento havia sido feito pelo seu devedor 
+(Mônica). Entretanto, o crédito recebido foi feito por uma pessoa enganada (pagamento indevido) e, dessa 
+forma, ele não tem mais como cobrar de seu verdadeiro devedor. Diante disso, o legislador previu que, 
+em casos como esse, ele não terá que devolver o valor de R$ 5 mil, mas a pessoa que pagou indevidamente 
+poderá cobrar do devedor original. 
+ 
+2ª) Art. 882. “Não se pode repetir o que se pagou para solver dívida prescrita, ou cumprir obrigação 
+judicialmente inexigível.” 
+Exemplo: X deve R$ 10 mil a Y. Entretanto, houve a extinção da pretensão do credor em relação à cobrança. 
+Posteriormente, X paga a dívida prescrita. Neste caso, X não pode pedir a repetição do valor da dívida 
+prescrita.  
+✓ O art. 882 do CC afirma que as obrigações, de um modo geral, ocorrem com base em dois 
+elementos: débito e a responsabilidade. 
+✓ A mesma regra se aplica à dívida de jogo. 
+ 
+3ª) Art. 883. “Não terá direito à repetição aquele que deu alguma coisa para obter fim ilícito, imoral, ou 
+proibido por lei.” 
+Exemplo: “A” faz uma negociação de compra de drogas. “A” paga um valor indevido por essa substância. 
+Neste caso, ele não pode repetir a dívida, pois se trata de objeto ilícito. 
+ 
+ 
+TEMA: TEORIA GERAL DOS CONTRATOS 
+ 
+O que é o contrato? 
+ 
+
+ 
+3 
+www.g7juridico.com.br 
+Contrato é o negócio jurídico bilateral ou plurilateral que visa à criação, à modificação ou à extinção de 
+direitos e deveres com conteúdo patrimonial.  
+ 
+✓ Todo contrato é um negócio jurídico que deve ter ao menos duas pessoas e conteúdo patrimonial. 
+ 
+O negócio jurídico decorre da autonomia privada e demonstra a liberdade das partes em alcançar os 
+efeitos jurídicos pretendidos pelas próprias partes. 
+O negócio jurídico pode ser unilateral ou bilateral.  
+• 
+Unilateral: necessária uma manifestação de vontade. Exemplo: testamento. 
+• 
+Bilateral: são necessárias duas manifestações de vontade. Exemplo: contrato. 
+Entretanto, nem todo negócio jurídico é um contrato. 
+ 
+Contrato é um negócio jurídico bilateral ou plurilateral que deve ter conteúdo patrimonial. 
+ 
+E o casamento?              
+O casamento não pode ser considerado um contrato, uma vez que nele não há, de forma preponderante, 
+a intenção patrimonial. Desta forma, o casamento é um negócio jurídico sui generis. 
+ 
+E o pacto antenupcial?             
+O pacto antenupcial é um contrato por se tratar de acordo formalizado em que se estabelecem questões 
+preponderantemente patrimoniais. 
+ 
+PRINCIPIOLOGIA CONTRATUAL 
+A principiologia do CC/16 é chamada de "Principiologia Clássica “e foi superada pela “Nova Principiologia”. 
+ 
+
+ 
+4 
+www.g7juridico.com.br 
+ 
+ 
+PRINCIPIOLOGIA CLÁSSICA 
+ 
+PREMISSAS: 
+- 
+Inspira o CC/1916; 
+ 
+- 
+Forma tradicional de contratar: significa duas pessoas em igualdade de condições, discutindo cada 
+uma das cláusulas do contrato. 
+Ex.: senhora que contrata a confecção de um vestido e a costureira - estão, em princípio, no 
+mesmo nível e discutem as cláusulas do contrato como valor, entrega, descontos etc. 
+ 
+- 
+Igualdade formal: Trata-se de mera pressuposição de igualdade.  
+A Principiologia Clássica se satisfaz com a igualdade formal, prevista na CRFB/88 (todos são iguais 
+perante a lei). 
+ 
+Bloco 2 
+ 
+PRINCÍPIOS – PRINCIPIOLOGIA CLÁSSICA: 
+ 
+1. AUTONOMIA DA VONTADE – Base para a contratação. 
+O princípio da autonomia da vontade se baseia em quatro planos: 
+ 
+ 
+ 
+ 
+A autonomia da vontade se refere a uma vontade completamente livre. 
+ 
+
+ 
+5 
+www.g7juridico.com.br 
+2. OBRIGATORIEDADE CONTRATUAL 
+Pelo princípio da obrigatoriedade contratual, uma vez entabulado o contrato, as partes se tornam 
+obrigadas a cumpri-lo. 
+De acordo com o CC/1916, ainda que o cumprimento do contrato conduzisse uma das partes à situação 
+de ruína, ele deveria ser cumprido. 
+Desta forma, o princípio da obrigatoriedade contratual se traduz na regra pacta sunt servanda (o contrato 
+faz lei entre as partes – As partes são servas do contrato). 
+ 
+ 
+ 
+3. RELATIVIDADE DOS EFEITOS 
+Por esse princípio, os efeitos de um contrato dirão respeito apenas às partes contratantes. 
+ 
+Ex.: “A” e “B” celebram um contrato. Este contrato produzirá efeitos em relação apenas a "A" e “B”. 
+ 
+ 
+ 
+NOVA PRINCIPIOLOGIA 
+Com a urbanização e o desenvolvimento do capitalismo, exigiu-se uma Nova Principiologia para orientar 
+as contratações no país. 
+ 
+PREMISSAS: 
+- 
+Inspira o CC/2002; 
+ 
+- 
+Teoria Preceptiva: para essa teoria, o contrato não é um fenômeno que possa ser reduzido 
+exclusivamente pela vontade das partes, mas sim fenômeno econômico e social. 
+ 
+- 
+Igualdade material: a Nova Principiologia busca a igualdade material. 
+
+ 
+6 
+www.g7juridico.com.br 
+Igualdade material é a efetiva igualdade. Desta forma, para a Nova Principiologia, não basta a 
+igualdade formal, é necessária a efetiva igualdade. 
+ 
+- 
+Diálogo das fontes: se traduz em uma aproximação principiológica entre o CDC e o CC/2002. 
+- 
+o CC/16 era extremamente individualista e patrimonialista, mas, com a vinda do CDC em 1990, 
+que se pautou em princípios até então inexistentes no Código Civil anterior (como a função social 
+dos contratos, a boa-fé objetiva, a justiça contratual etc.), as duas fontes, que possuíam diretrizes 
+diversas, tiveram vigor concomitante por alguns anos e, diante da drástica diferença, foi 
+sancionado o CC/02.  
+Este novo diploma, além de revogar o CC/16, absorve toda a principiologia até então existente 
+apenas no CDC. Por consequência, atualmente existe uma aproximação principiológica entre 
+ambas as fontes, motivo pelo qual se fala em “diálogo das fontes”. 
+ 
+ENUNCIADO 167, CJF: “Com o advento do Código Civil de 2002, houve forte aproximação principiológica 
+entre esse Código e o Código de Defesa do Consumidor no que respeita à regulação contratual, uma vez 
+que ambos são incorporadores de uma nova teoria geral dos contratos.” 
+ 
+PRINCÍPIOS: 
+ 
+A Nova Principiologia possui novos princípios, mas também alguns princípios redesenhados que se 
+mantêm desde a Principiologia anterior. 
+1. AUTONOMIA PRIVADA; 
+2. OBRIGATORIEDADE CONTRATUAL;  
+3. RELATIVIDADE DOS EFEITOS; 
+4. FUNÇÃO SOCIAL; 
+5. BOA-FÉ OBJETIVA; 
+6. JUSTIÇA CONTRATUAL. 
+ 
+1. AUTONOMIA PRIVADA 
+ 
+- Conceito: segundo Karl Larenz, a autonomia privada é o poder que o ordenamento concede a cada um 
+para criar suas próprias regras dentro de determinados limites. 
+
+ 
+7 
+www.g7juridico.com.br 
+✓ O trecho grifado promove a distinção entre a autonomia privada e a autonomia da vontade. Na 
+autonomia da vontade, a vontade era completamente livre. Na autonomia privada, a vontade é 
+manifestada, mas ela não é totalmente livre, pois há limites. 
+ 
+Bloco 3 
+ 
+2. OBRIGATORIEDADE CONTRATUAL 
+Pelo princípio da obrigatoriedade contratual, uma vez entabulado o contrato, as partes se tornam 
+obrigadas a cumpri-lo. 
+Desta forma, o princípio da obrigatoriedade contratual se traduz na regra pacta sunt servanda (o contrato 
+faz lei entre as partes – As partes são servas do contrato). 
+ 
+A professora destaca que esse princípio existia no CC/1916 e foi revisitado no CC/02. 
+ 
+ 
+ 
+Atenuação do pacta sunt servanda no CC/2002 (arts. 156, 157, 413 e 478). 
+ 
+CC, art. 156: “Configura-se o estado de perigo quando alguém, premido da necessidade de salvar-se, ou a 
+pessoa de sua família, de grave dano conhecido pela outra parte, assume obrigação excessivamente 
+onerosa. 
+Parágrafo único. Tratando-se de pessoa não pertencente à família do declarante, o juiz decidirá segundo 
+as circunstâncias.” 
+ 
+✓ Quando a pessoa faz algo em estado de perigo, o negócio pode ser revisado ou anulado. 
+ 
+CC, art. 157: “Ocorre a lesão quando uma pessoa, sob premente necessidade, ou por inexperiência, se 
+obriga a prestação manifestamente desproporcional ao valor da prestação oposta. 
+§ 1 o Aprecia-se a desproporção das prestações segundo os valores vigentes ao tempo em que foi 
+celebrado o negócio jurídico. 
+
+ 
+8 
+www.g7juridico.com.br 
+§ 2 o Não se decretará a anulação do negócio, se for oferecido suplemento suficiente, ou se a parte 
+favorecida concordar com a redução do proveito.” 
+ 
+✓ Quando a pessoa faz algo sob lesão, o negócio pode ser revisado ou anulado. 
+ 
+CC, art. 413: “ A penalidade deve ser reduzida eqüitativamente pelo juiz se a obrigação principal tiver sido 
+cumprida em parte, ou se o montante da penalidade for manifestamente excessivo, tendo-se em vista a 
+natureza e a finalidade do negócio.” 
+ 
+✓ O juiz pode, no caso concreto, reduzir equitativamente a cláusula penal. 
+ 
+CC, art. 478: “Nos contratos de execução continuada ou diferida, se a prestação de uma das partes se 
+tornar excessivamente onerosa, com extrema vantagem para a outra, em virtude de acontecimentos 
+extraordinários e imprevisíveis, poderá o devedor pedir a resolução do contrato. Os efeitos da sentença 
+que a decretar retroagirão à data da citação.” 
+ 
+✓ O art. 478 do CC traz a Teoria da Imprevisão. 
+ 
+3. RELATIVIDADE DOS EFEITOS 
+ 
+Pelo princípio da relatividade dos efeitos, o contrato produzirá efeitos em relação às partes contratantes. 
+ 
+Ex.: se “A” e “B” celebram um contrato este contrato produzirá efeitos entre “A" e “B”. 
+ 
+ 
+ 
+Este princípio já existia na Principiologia Clássica e se mantém na Nova Principiologia do CC/02 com nova 
+roupagem, pois produz efeitos não apenas em relação às partes contratantes: por ser um fenômeno 
+econômico e social (teoria preceptiva), ele também é importante para toda a sociedade.  
+ 
+Embora o contrato produza efeitos a outras pessoas, a um terceiro não é dado o direito de prejudicar a 
+contratação por ser estranho a ela em razão da Tutela Externa do Crédito. 
+
+ 
+9 
+www.g7juridico.com.br 
+ 
+Tutela Externa do Crédito 
+Por esta teoria, a um terceiro não é dado o direito de prejudicar a contratação alheia. 
+ 
+ 
+ 
+Ex.: Em 2004, a Nova Schin realizou a contratação do cantor Zeca Pagodinho para fazer uma propaganda 
+pelo valor de um milhão de reais, sendo a propaganda devidamente realizada. Poucos meses depois, o 
+cantor foi contratado pela Brahma para gravar uma propaganda pelo valor de nove milhões de reais em 
+que o cantor dizia “aquilo que tive no passado foi amor de verão. Quem eu amo mesmo é a Brahma”. Por 
+este motivo, a Nova Schin ajuizou ação contra o cantor e a Brahma, afirmando que, em razão da tutela 
+externa do crédito, a Brahma, como terceiro, não poderia ter prejudicado a contratação anterior. Este 
+processo teve vários desdobramentos, mas só foi possível em razão da Nova Principiologia e da tutela 
+externa do crédito, que impede prejuízo por terceiro na contratação alheia. 
+ 
+ 
+ 
+Enunciado nº 21, CJF: “A função social do contrato, prevista no art. 421 do novo Código Civil, constitui 
+cláusula geral a impor a revisão do princípio da relatividade dos efeitos do contrato em relação a terceiros, 
+implicando a tutela externa do crédito. “ 
+ 
+Essa teoria já existia no art. 608 do CC/1916. 
+ 
+4. FUNÇÃO SOCIAL (Art. 421 e 2.035, p.ú., CC) 
+
+ 
+10 
+www.g7juridico.com.br 
+O princípio da função social é mencionado nos artigos 2.035, p.ú., do CC e no artigo 421 do mesmo 
+diploma: 
+ 
+Art. 2.035. Parágrafo único: “Nenhuma convenção prevalecerá se contrariar preceitos de ordem pública, 
+tais como os estabelecidos por este Código para assegurar a função social da propriedade e dos contratos.” 
+ 
+✓ O contrato é fenômeno econômico e social. 
+✓ Contrato faz circular riqueza, distribuir renda e gerar emprego. 
+✓ Todo contrato é desempenhado para exercer a função social. 
+ 
+A Lei 13.874/19 realizou uma alteração para corrigir a redação do artigo 421 do CC, que embora já se 
+referisse à função social, era mal redigido. 
+ 
+Art. 421: “A liberdade contratual será exercida nos limites da função social do contrato. (Redação dada 
+pela Lei nº 13.874, de 2019) 
+Parágrafo único. Nas relações contratuais privadas, prevalecerão o princípio da intervenção mínima e a 
+excepcionalidade da revisão contratual. (Incluído pela Lei nº 13.874, de 2019)” 
+ 
+Anteriormente, a redação do artigo 421 previa que “a liberdade de contratar será exercida em razão e nos 
+limites da função social do contrato”, desta forma, houve a alteração do trecho “liberdade de contratar” 
+para “liberdade contratual, realizando uma substancial modificação: 
+ 
+- 
+Liberdade de contratar: é a liberdade de celebração ou não do contrato e, em princípio, não 
+comporta limites; 
+ 
+- 
+Liberdade contratual: é a liberdade para estabelecer o conteúdo do contrato - que é limitado pela 
+função social do contrato. 
+ 
+Desta forma, a Lei 13.874/19 corrige a redação deste artigo tão criticado pela doutrina para que a função 
+social limite a liberdade contratual das partes. 
+ 
+Da mesma forma, a Lei 13.874/19 inclui o parágrafo único do artigo 421, reafirmando o posicionamento 
+ideológico de menor intervenção do Estado no domínio econômico. 
+ 
+
+ 
+11 
+www.g7juridico.com.br 
+ 
+ 
+Bloco 4 
+Além disto, a Lei 13.874/19 insere o artigo 421-A: 
+Art. 421-A: “Os contratos civis e empresariais presumem-se paritários e simétricos até a presença de 
+elementos concretos que justifiquem o afastamento dessa presunção, ressalvados os regimes jurídicos 
+previstos em leis especiais, garantido também que:  
+I - as partes negociantes poderão estabelecer parâmetros objetivos para a interpretação das cláusulas 
+negociais e de seus pressupostos de revisão ou de resolução;  
+II - a alocação de riscos definida pelas partes deve ser respeitada e observada; e  
+III - a revisão contratual somente ocorrerá de maneira excepcional e limitada.” 
+ 
+O caput do artigo 421-A traz uma presunção relativa (que admite prova em sentido contrário) aos 
+contratos civis e empresariais. Em seu inc. I, traz a possibilidade de ser estabelecido no contrato que 
+determinada cláusula deve prevalecer em relação às demais, bem como a possibilidade de revisão em 
+determinado período, um percentual ou valor revisão. Da mesma forma, em seu inc. II, prevê a 
+possibilidade de alocação de riscos (valor investido e tempo de retorno do investimento) e, em seu inc. III, 
+a revisão contratual como exceção.  Trata-se de fortalecimento da autonomia privada. 
+ 
+✓ Alocação de riscos é o investimento feito em determinado negócio, associado ao resultado 
+esperado. 
+ 
+A professora ressalta que a Lei 13.874/19 reafirma os princípios da autonomia privada e da 
+obrigatoriedade contratual. 
+ 
+ 
+ 
+Obs.: Conservação ou preservação do negócio jurídico 
+
+ 
+12 
+www.g7juridico.com.br 
+Do princípio da função social, decorre o princípio da conservação ou preservação do contrato. Por este 
+princípio, os contratos devem ser preservados e conservados de forma que as partes e o juiz do caso 
+concreto devem prezar por sua manutenção para que cumpra a função social para a qual tenha sido 
+programado. 
+Exemplos de aplicação do princípio da conservação dos contratos:  
+ 
+CC, art. 144: “O erro não prejudica a validade do negócio jurídico quando a pessoa, a quem a manifestação 
+de vontade se dirige, se oferecer para executá-la na conformidade da vontade real do manifestante.” 
+ 
+CC, art. 157, §2º: “Não se decretará a anulação do negócio, se for oferecido suplemento suficiente, ou se 
+a parte favorecida concordar com a redução do proveito.” 
+ 
+Enunciado 22, CJF: “A função social do contrato, prevista no art. 421 do novo Código Civil, constitui cláusula 
+geral que reforça o princípio de conservação do contrato, assegurando trocas úteis e justas.”  
+ 
+5. BOA-FÉ OBJETIVA 
+ 
+- Conceito: Boa-fé objetiva é o padrão de comportamento que impõe às partes uma atuação honesta, 
+proba e leal, de tal modo a fazer jus à confiança que lhe foi depositada (César Fiuza). 
+ 
+- Boa-fé objetiva x boa-fé subjetiva 
+A boa-fé objetiva, que é considerada um princípio contratual, não deve ser confundida com a boa-fé 
+subjetiva.  
+ 
+A boa-fé subjetiva é um estado psicológico da pessoa que ignora o vício que macula a sua negociação.  
+Ex.: “A” solicita na cantina universitária um chocolate e um refrigerante. No caixa, ao realizar o pagamento, 
+o atendente lhe devolve a nota, o troco e o chocolate, devendo o refrigerante ser pego no balcão. “A” 
+guarda o chocolate no bolso e vai ao balcão, solicitando novamente o chocolate e o refrigerante. Um novo 
+atendente informa que o chocolate já fora dado e “A” afirma não o ter recebido. Após certo tempo, “A” 
+percebe que havia se confundido, recebendo somente o refrigerante.  O fato de “A”, confuso, afirmar que 
+não havia recebido o chocolate é um exemplo de boa-fé subjetiva.  
+ 
+➔ A boa-fé subjetiva não é suficiente para os contratos, tendo em vista a necessidade da presença 
+da boa-fé objetiva (princípio contratual). 
+
+ 
+13 
+www.g7juridico.com.br 
+➔ O oposto da boa-fé subjetiva é a má-fé. 
+ 
+Embora não seja princípio contratual, a boa-fé subjetiva é, muitas vezes, citada no Código Civil, como, por 
+exemplo, nos art. 309, na usucapião ordinária prevista no art.  1242 e no casamento putativo previsto no 
+art. 1561. 
+ 
+Funções que a boa-fé objetiva desempenha no CC/02:  
+ 
+1. Interpretativa (art. 113, CC): por esta função, a boa-fé objetiva é um instrumento para a 
+interpretação dos contratos. Neste caso, deve o juiz avaliar as relações contratuais e decidir de 
+maneira favorável ao contratante que tenha agido com boa-fé objetiva. 
+ 
+Art. 113. Os negócios jurídicos devem ser interpretados conforme a boa-fé e os usos do lugar de 
+sua celebração. 
+§ 1º  A interpretação do negócio jurídico deve lhe atribuir o sentido que: (Incluído pela Lei nº 
+13.874, de 2019) 
+I - for confirmado pelo comportamento das partes posterior à celebração do negócio; (Incluído 
+pela Lei nº 13.874, de 2019) 
+II - corresponder aos usos, costumes e práticas do mercado relativas ao tipo de negócio; (Incluído 
+pela Lei nº 13.874, de 2019) 
+III - corresponder à boa-fé; (Incluído pela Lei nº 13.874, de 2019) 
+IV - for mais benéfico à parte que não redigiu o dispositivo, se identificável; e (Incluído pela Lei nº 
+13.874, de 2019) 
+V - corresponder a qual seria a razoável negociação das partes sobre a questão discutida, inferida 
+das demais disposições do negócio e da racionalidade econômica das partes, consideradas as 
+informações disponíveis no momento de sua celebração. (Incluído pela Lei nº 13.874, de 2019) 
+§ 2º  As partes poderão livremente pactuar regras de interpretação, de preenchimento de lacunas 
+e de integração dos negócios jurídicos diversas daquelas previstas em lei. (Incluído pela Lei nº 
+13.874, de 2019) 
+ 
+2. Controle/Limitativa (art. 187, CC): por essa função, a boa-fé objetiva limita o exercício do direito 
+para que não se transforme em um abuso de direito.  
+Obs.: Abuso do direito é o exercício de um direito além de determinados limites. 
+ 
+
+ 
+14 
+www.g7juridico.com.br 
+Art. 187. Também comete ato ilícito o titular de um direito que, ao exercê-lo, excede 
+manifestamente os limites impostos pelo seu fim econômico ou social, pela boa-fé ou pelos bons 
+costumes. 
+ 
+3. Integrativa (art. 422, CC): por essa função, a boa-fé objetiva integra à obrigação principal os 
+deveres laterais ou anexos.  
+Atualmente, para que as partes saiam satisfeitas de um negócio, não basta o cumprimento da 
+obrigação principal, mas é necessário o cumprimento dos deveres anexos. 
+ 
+● Obs.: Recordar que os deveres laterais podem ser memorizados pela estratégia mnemônica 
+PICLES.  
+Os deveres laterais ou anexos são implícitos no contrato (não precisam ser expressos). 
+Se houver violação aos deveres laterais ou anexos, estaremos diante de uma hipótese de 
+inadimplemento da obrigação (violação positiva do contrato ou adimplemento ruim). 
+ 
+ 
+Neste sentido, deve-se recordar que tais princípios devem estar presentes antes, durante e depois 
+da relação obrigacional.  
+ 
+CC, art. 442: “Os contratantes são obrigados a guardar, assim na conclusão do contrato, como em 
+sua execução, os princípios de probidade e boa-fé.” 
+ 
+Para sustentar este entendimento, destacam-se os enunciados do CJF: 
+ 
+Enunciado 25: “O art. 422 do Código Civil não inviabiliza a aplicação pelo julgador do princípio da 
+boa-fé nas fases pré-contratual e pós-contratual.” 
+ 
+
+ 
+15 
+www.g7juridico.com.br 
+Enunciado 24: “Em virtude do princípio da boa-fé, positivado no art. 422 do novo Código Civil, a 
+violação dos deveres anexos constitui espécie de inadimplemento, independentemente de culpa.” 
+ 
+Enunciado 170: “A boa-fé objetiva deve ser observada pelas partes na fase de negociações 
+preliminares e após a execução do contrato, quando tal exigência decorrer da natureza do 
+contrato.” 
+ 
+Desta forma, três são as funções desempenhadas pela boa-fé objetiva no CC/02: função 
+interpretativa, função de controle e função integrativa. 
+ 
+Bloco 5 
+ 
+TEORIAS QUE DECORREM DA BOA-FÉ OBJETIVA: 
+ 
+a) Teoria da Supressio: refere-se à ideia de supressão/extinção. 
+Por essa teoria, a longa omissão  de uma pessoa resultará na omissão de um direito que ela tinha 
+anteriormente, isso porque essa longa omissão fez surgir na outra parte a expectativa de que não haveria 
+o exercício daquele direito. 
+✓ Trata-se da supressão de um direito em virtude de sua longa omissão e posterior pretensão de 
+exercício deste direito. 
+ 
+ 
+ 
+Ex.: imagine que dois indivíduos estipulam em contrato que o pagamento de determinada obrigação 
+deverá ser realizado no local X. Após diversos pagamentos realizados pelo devedor no local Y, sem que o 
+credor tenha manifestado discordância, este requisita que o devedor pague a multa estabelecida em 
+contrato por descumprimento do local de pagamento.  Neste caso, aplica-se a teoria da supressio, 
+suprimindo este direito do credor em razão do princípio de boa-fé objetiva: ele se omitiu com relação ao 
+local estipulado em contrato. 
+ 
+
+ 
+16 
+www.g7juridico.com.br 
+CC, art. 330: “O pagamento reiteradamente feito em outro local faz presumir renúncia do credor 
+relativamente ao previsto no contrato.” 
+ 
+➔ De forma geral, reconhece-se a supressio em condições que manifestem longa conduta omissiva 
+e conduta comissiva (exercício tardio de um direito).  
+➔ O art. 330 do CC é apenas um exemplo de supressio. 
+ 
+Para o STJ: 
+ 
+Em um caso de obrigação do posto de gasolina de adquirir quantidades mínimas mensais dos produtos, 
+houve um reiterado descumprimento, tolerado pela promitente vendedora (Petrobras).O  STJ entendeu 
+pelo descabimento da cláusula penal, em virtude da supressio. (REsp 1.338.432 – SP, Quarta Turma. j. 
+19/10/2017) 
+ 
+Em uma locação comercial, não tendo o locador exercido o direito de reajustar os aluguéis durante o 
+período de 5 (cinco) anos, com base em cláusula contratual expressa, houve a supressão do direito de 
+exigir um aumento reatroativo. (REsp 1.803.278, Terceira Turma, j. 22/10/2019) 
+ 
+Não confundir a supressio com prescrição e decadência: a supressio é uma teoria que decorre da boa-fé 
+objetiva (e não está perfeitamente delimitada em lei); ao passo que a prescrição e a decadência são 
+institutos definidos em lei - possuindo, portanto, regras próprias e prazos definidos. A supressio, por outro 
+lado, é definida na análise do caso concreto pelo juiz.  
+ 
+b) Teoria da Surrectio: Traz a ideia de surreição (nascimento). 
+A professora ressalta que, sempre que houver a teoria da supressio, haverá, simultaneamente, a aplicação 
+da teoria da surrectio. 
+ 
+Esta teoria estabelece o surgimento do direito para um indivíduo que anteriormente não o possuía. Neste 
+sentido, a supressio e a surrectio coexistem.  
+ 
+Ex.: no exemplo acima, enquanto se opera a supressio em relação ao direito credor, nasce a surrectio em 
+relação ao devedor, ou seja, ao mesmo tempo que o credor perde o direito de cobrar a multa do devedor, 
+também nasce o direito de o devedor pagar em local diverso do estabelecido em contrato.  
+ 
+
+ 
+17 
+www.g7juridico.com.br 
+“STJ: A Terceira Turma firmou o entendimento de que a obrigação alimentar extinta, mas que continua a 
+ser paga por mera liberalidade do alimentante, não pode ser mantida com fundamento no instituto 
+da surrectio – fenômeno jurídico que, dentro de uma relação contratual, faz surgir um direito não 
+convencionado pelas partes, em razão de seu exercício por longo período de tempo (decisão de 2019).” 
+ 
+c) Teoria da Venire contra factum proprium: não é possível ir contra fato próprio, ou seja, ser 
+contraditório. Essa teoria reprime a incoerência. 
+ 
+- Diferença entre Venire contra factum proprium x Supressio 
+Na teoria do venire contra factum proprium, as duas ações são contraditórias, isto é, ambas as condutas 
+são comissivas. Na supressio, diferentemente, há inicialmente uma omissão seguida de uma ação. 
+ 
+ 
+ 
+Exemplo: um determinado empregado pretende sair da empresa em que trabalha e, ao informar seu 
+empregador, recebe a notícia de que a empresa estava atingindo bons resultados e que, em dois meses, 
+seria possível lhe conceder um aumento. Passados os dois meses, o empregador demite o funcionário 
+justificando que a empresa estava mal financeiramente. Neste caso, o empregado ajuíza ação contra o 
+empregador pleiteando indenização em virtude deste comportamento contraditório, obtendo êxito com 
+base na teoria da venire contra factum proprium e no princípio da boa-fé objetiva. 
+ 
+Na supressio, há a extinção de direito por uma das partes e o nascimento de direito para outra parte.  
+Na teoria do venire contra factum proprium, há duas ações contraditórias. 
+ 
+STJ: 
+No particular, a franqueadora enviou à franqueada o instrumento contratual de franquia. Esta, embora 
+não tenha assinado e restituído o documento àquela, colocou em prática os termos contratados, tendo 
+recebido treinamento, utilizado a sua marca e instalado as franquias. Inclusive, pagou à franqueadora as 
+contraprestações estabelecidas no contrato. Assim, a alegação de nulidade por vício formal configura-se 
+comportamento contraditório com a conduta praticada anteriormente. Por essa razão, a boa-fé tem força 
+
+ 
+18 
+www.g7juridico.com.br 
+para impedir a invocação de nulidade do contrato de franquia (...) (REsp 1.881.149-DF, Terceira Turma, j. 
+01/06/2021). 
+ 
+d) Teoria do Tu quoque:  
+ 
+CC, art.180: “O menor, entre dezesseis e dezoito anos, não pode, para eximir-se de uma obrigação, invocar 
+a sua idade se dolosamente a ocultou quando inquirido pela outra parte, ou se, no ato de obrigar-se, 
+declarou-se maior.” 
+ 

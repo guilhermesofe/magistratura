@@ -1,0 +1,1475 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+INTENSIVO I 
+RENATO BRASILEIRO 
+DIREITO PROCESSUAL PENAL 
+AULA 12 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+SUMÁRIO 
+• 
+GUIA PARA FIXAÇÃO DE COMPETÊNCIA 
+• 
+COMPETÊNCIA CRIMINAL DA JUSTIÇA MILITAR DA UNIÃO E DOS ESTADOS 
+• 
+COMPETÊNCIA CRIMINAL DA JUSTIÇA ELEITORAL. 
+• 
+COMPETÊNCIA CRIMINAL DA JUSTIÇA DO TRABALHO 
+• 
+COMPETÊNCIA CRIMINAL DA JUSTIÇA FEDERAL 
+ 
+ 
+Bloco 1 
+Tema: Competência criminal II 
+ 
+Relembrando: 
+Na aula passada, vimos o guia para a fixação de competência e respondemos a seguinte questão: Qual a justiça 
+competente?  
+A justiça competente pode ser: Justiça Militar da União ou dos Estados (especiais), Justiça Eleitoral (especial), 
+Justiça do Trabalho; Justiça Federal (comum) e Justiça Estadual (comum). 
+ 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+6. COMPETÊNCIA CRIMINAL DA JUSTIÇA ELEITORAL. 
+ 
+Obs.: A justiça eleitoral não conta com um corpo próprio de magistrados. Assim sendo, quem atua na justiça 
+eleitoral são juízes federais e estaduais. Essa observação também é válida para o âmbito do MP. 
+ 
+Questão: O que é crime eleitoral?  
+Crimes eleitorais são aqueles definidos como tal, tanto no Código Eleitoral (Lei 4.737/65) como em outras leis. 
+ 
+A Justiça Eleitoral está prevista na CF: 
+ 
+CF, art. 121: “Lei complementar disporá sobre a organização e competência dos Tribunais, dos juízes de direito 
+e das juntas eleitorais.” 
+ 
+Questão: será que, para definir um crime como eleitoral, basta a previsão no Código Eleitoral ou em outras 
+leis ordinárias?  
+ 
+O art. 339 do Código Eleitoral traz o crime de supressão de documentos. 
+ 
+Lei 4.737/65, art. 339: “Destruir, suprimir ou ocultar urna contendo votos, ou documentos relativos à eleição: 
+Pena - reclusão de dois a seis anos e pagamento de 5 a 15 dias-multa. 
+Parágrafo único. Se o agente é membro ou funcionário da Justiça Eleitoral e comete o crime prevalecendo-se 
+do cargo, a pena é agravada.” 
+ 
+Se, exemplificativamente, um casal (“A” e “B”) briga e “A”, com raiva, rasga o título de eleitor de “B”, isso será 
+crime eleitoral? Se se trabalhar apenas com a lógica da subsunção eleitoral, será crime. Entretanto, essa 
+conduta não atinge o processo eleitoral como um todo (aspecto material do delito), assim sendo, não há lógica 
+em trazer essa conduta para a competência da justiça eleitoral. 
+O STJ, em um julgado do ano de 2015 (Conflito de competência 127.101/RS),  afirmou que, para o 
+aperfeiçoamento de crime eleitoral, não basta a subsunção formal, é necessário verificar também o aspecto 
+material do delito, ou seja, verificar se a conduta atentou contra o processo eleitoral, contra a legitimidade da 
+vontade popular, contra a liberdade do exercício dos direitos políticos etc. 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+STJ: “A simples existência, no Código Eleitoral, de descrição formal de conduta típica não se traduz, 
+incontinenti, em crime eleitoral, sendo necessário, também, que se configure o conteúdo material de tal 
+crime. Sob o aspecto material, deve a conduta atentar contra a liberdade de exercício dos direitos políticos, 
+vulnerando a regularidade do processo eleitoral e a legitimidade da vontade popular. Ou seja, a par da 
+existência do tipo penal eleitoral específico, faz-se necessária, para sua configuração, a existência de violação 
+do bem jurídico que a norma visa tutelar, intrinsecamente ligado aos valores referentes à liberdade do 
+exercício do voto, a regularidade do processo eleitoral e à preservação do modelo democrático. A destruição 
+de título eleitoral da vítima, despida de qualquer vinculação com pleitos eleitorais e com o intuito, tão 
+somente, de impedir a identificação pessoal, não atrai a competência da Justiça Eleitoral. (...)” (STJ, 3ª Seção, 
+CC 127.101/RS, Rel. Min. Rogerio Schietti Cruz, Dje 20/02/2015). 
+ 
+6.1. Conexão e continência entre Crime Eleitoral e Crime Comum. 
+Exemplo: imagine que um crime eleitoral seja cometido em conexão com um crime estadual, com um crime 
+federal ou crime doloso contra a vida. Diante dessa conexão e da continência, o que é que se deve fazer? 
+ 
+A conexão e a continência são regras modificativas de competência, ou seja, a conexão e a continência mudam 
+competências. 
+ 
+A competência da justiça eleitoral está definida na Constituição Federal. Diante disso, o aluno deve verificar 
+se as outras competências (exemplos: crime estadual, crime federal ou crime doloso contra a vida) estão ou 
+não previstas na Constituição Federal. 
+ 
+CPP, art. 78, IV: “Na determinação da competência por conexão ou continência, serão observadas as seguintes 
+regras:        
+(...) 
+IV - no concurso entre a jurisdição comum e a especial, prevalecerá esta.” 
+ 
+✓ O art. 78, IV, CPP, afirma que a competência da justiça especial prevalece sobre a competência da 
+justiça comum.  
+ 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+Fixadas as premissas iniciais, pergunta-se: havendo conexão entre crime eleitoral e crime comum, quem julga 
+os crimes? 
+Há várias hipóteses de conexão entre crime eleitoral e os demais crimes: 
+1º) Crime eleitoral e crime comum estadual: se o crime comum é estadual, os crimes serão julgados pela 
+Justiça Eleitoral (art. 78, IV, CPP). Isso porque a competência da justiça eleitoral (justiça especial) prevalecerá 
+sobre a justiça comum). 
+✓ Observação: a competência da justiça estadual não está prevista na Constituição Federal. 
+ 
+2º) Crime eleitoral e crime federal: nesse caso, o aluno deve lembrar que a competência da justiça federal 
+também está prevista na Constituição Federal (art. 109), ou seja, trata-se de competência absoluta, pois é 
+estabelecida em razão da matéria. 
+1ª corrente: Neste caso, também deveria haver a separação dos feitos e cada justiça julgaria o crime específico.  
+ 
+STJ: “(...) Constatada a existência inequívoca da prática do crime previsto no art. 171, § 3º, do Código Penal, 
+consistente no emprego de fraude para a obtenção de benefício previdenciário junto ao INSS, a competência 
+para processar e julgar o delito é da Justiça Federal. Na eventualidade de ficar caracterizado o crime do art. 
+299 do Código Eleitoral, este deverá ser processado e julgado na Justiça Eleitoral, sem interferir no andamento 
+do processo relacionado ao crime de estelionato, porquanto a competência da Justiça Federal está 
+expressamente fixada na Constituição Federal, não se aplicando, portanto, o critério da especialidade, 
+previsto nos arts. 74, IV, do CPP e 35, II, do Código Eleitoral, circunstância que impede a reunião dos 
+processos na Justiça especializada. Conflito conhecido para declarar competente o Juízo Federal da 3ª Vara 
+da Seção Judiciária do Mato Grosso, o suscitado, para processar e julgar o crime previsto no art. 171, § 3º, do 
+Código Penal, sem prejuízo de ser apurado, em sede própria, eventual crime eleitoral conexo”. (STJ, 3ª Seção, 
+CC 107.913/MT, Rel. Min. Marco Aurélio Bellizze, j. 24/10/2012, Dje 31/10/2012). 
+ 
+Observação: a decisão proferida no CC 107.913/MT está correta, pois houve a separação do crime federal e 
+do crime eleitoral. 
+ 
+2ª corrente: o STF decidiu de modo contrário à 1ª corrente, entendendo que, quando se tratar de crime 
+federal, a competência também será da justiça eleitoral. O STF, portanto, decidiu que a justiça eleitoral 
+exerce força atrativa, ainda que em relação a crimes de competência da justiça federal. 
+ 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+“O Plenário do Supremo Tribunal Federal (STF) confirmou jurisprudência no sentido da competência da Justiça 
+Eleitoral para processar e julgar crimes comuns que apresentam conexão com crimes eleitorais. A Corte 
+observou ainda que cabe à Justiça especializada analisar, caso a caso, a existência de conexão de delitos 
+comuns aos delitos eleitorais e, em não havendo, remeter os casos à Justiça competente. A matéria foi 
+apreciada no julgamento de recurso (agravo regimental) interposto pela defesa do ex-prefeito do Rio de 
+Janeiro Eduardo Paes e do deputado federal Pedro Paulo (DEM-RJ) no Inquérito (INQ) 4435, no qual 6são 
+investigados por fatos supostamente ocorridos em 2010, 2012 e 2014. O agravo foi apresentado contra 
+decisão do relator, ministro Marco Aurélio, que havia declinado da competência para a Justiça do Estado do 
+Rio de Janeiro por entender que os delitos investigados não teriam relação com o mandato de deputado 
+federal. Contra essa decisão monocrática, a defesa interpôs o recurso que foi remetido pela Primeira Turma 
+do STF ao Plenário.” 
+ 
+- Para a 2ª Turma do STF, a Justiça Eleitoral é competente para processar e julgar crime comum conexo com 
+crime eleitoral, ainda que haja o reconhecimento da prescrição da pretensão punitiva do delito eleitoral. Isso 
+porque, fixada a competência da Justiça Eleitoral por conexão ou continência, essa permanece para os demais 
+feitos, mesmo quando não mais subsistirem processos de sua competência própria em razão de sentença 
+absolutória ou de desclassificação da infração. A propósito, confira-se: STF, 2ª Turma, RHC 177.243/MG, Rel. 
+Min. Gilmar Mendes, j. 29.6.2021. 
+ 
+3º) Crime eleitoral e crime doloso contra a vida: nesse caso, numa visão doutrinária, deve haver a separação 
+dos processos e cada justiça julgará o crime específico, pois a competência para o processo e julgamento de 
+crimes dolosos contra a vida também está prevista na Constituição Federal. 
+ 
+Bloco 2 
+ 
+7. COMPETÊNCIA “CRIMINAL” DA JUSTIÇA DO TRABALHO. 
+ 
+Questão: a Justiça do Trabalho tem competência criminal? Essa discussão surgiu a partir da EC 45/2004. Isso 
+ocorreu porque, na época, a Justiça do Trabalho sofreu mudanças e o art. 114 passou a asseverar o seguinte: 
+ 
+CF, art. 114: “Compete à Justiça do Trabalho processar e julgar: (Redação dada pela Emenda Constitucional nº 
+45, de 2004) 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+(...) 
+IV os mandados de segurança, habeas corpus e habeas data , quando o ato questionado envolver matéria 
+sujeita à sua jurisdição; (Incluído pela Emenda Constitucional nº 45, de 2004) 
+(...)” 
+ 
+A partir dessa mudança na CF/1988, alguns passaram a entender que a EC 45/2004, além de outorgar essa 
+nova competência para o HC, também teria outorgado uma competência criminal genérica à Justiça do 
+Trabalho. 
+Porém, não é correto asseverar que a Constituição Federal passou a atribuir-lhe competência criminal genérica 
+para processo e julgamento de ações penais. Essa possibilidade foi descartada pelo STF no julgamento da ADI 
+3.648: 
+ 
+STF: “(...) Justiça do Trabalho. Ações penais. Processo e julgamento. Jurisdição penal genérica. Inexistência. 
+Interpretação conforme dada ao art. 114, incs. I, IV e IX, da CF, acrescidos pela EC nº 45/2004. Ação direta de 
+inconstitucionalidade. Liminar deferida com efeito ex tunc. O disposto no art. 114, incs. I, IV e IX, da 
+Constituição da República, acrescidos pela Emenda Constitucional nº 45, não atribui à Justiça do Trabalho 
+competência para processar e julgar ações penais”. (STF, Pleno, ADI 3.684 MC/DF, Rel. Min. Cezar Peluso, Dje 
+72 02/08/2007). 
+ 
+✓ Em maio/2020,houve o julgamento definitivo do caso e a conclusão foi a mesma. 
+ 
+8. COMPETÊNCIA CRIMINAL DA JUSTIÇA FEDERAL. 
+✓ O professor destaca que ele e o professor Fernando Gajardoni, recentemente, publicaram um livro 
+sobre a competência cível e criminal da justiça federal. 
+ 
+Estrutura da justiça federal 
+O art. 106 da CF indica que os Tribunais Regionais Federais e os juízes federais são órgãos da Justiça Federal. 
+ 
+CF, art. 106: “São órgãos da Justiça Federal: 
+I - os Tribunais Regionais Federais; 
+II - os Juízes Federais. 
+ 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+O professor Renato Brasileiro destaca, entretanto, que, além dos Tribunais Regionais Federais e dos juízes 
+federais, ainda há o Tribunal do Júri Federal e os juizados especiais federais. 
+ 
+O Conselho da Justiça Federal não é órgão da Justiça Federal. 
+ 
+Há seis Tribunais Regionais Federais, divididos em regiões. 
+• 
+TRF da 1ª região: sede em Brasília. Este TRF compreende o DF, Goiás, Mato Grosso, Maranhão, Pará, 
+Amazonas, Rondônia, Amapá, Roraima, Acre, Bahia, Piauí e Tocantins. 
+• 
+TRF da 2ª região: sede no Rio de Janeiro. Este TRF compreende o estado do Rio de Janeiro e o Espírito 
+Santo. 
+• 
+TRF da 3ª região: sede em São Paulo. Compreende o estado de São Paulo e do Mato Grosso do Sul. 
+• 
+TRF da 4ª região: sede em Porto Alegre. Compreende o Rio Grande do Sul, Santa Catarina e Paraná. 
+• 
+TRF da 5ª região: sede em Recife. Compreende Pernambuco, Alagoas, Ceará, Paraíba, Rio Grande do 
+Norte e Sergipe. 
+• 
+TRF da 6ª região: sede em  Belo Horizonte. Compreende Minas Gerais. 
+ 
+Obs. 1. Lei n. 14.226/21 (vigência no dia 3 de janeiro de 2022): dispõe sobre a criação do Tribunal Regional 
+Federal da 6ª Região e altera a Lei n. 11.798, de 29 de outubro de 2008, para modificar a composição do 
+Conselho da Justiça Federal;  
+ 
+Existe uma Emenda Constitucional (EC 73) que criaria mais quatro TRFs. Essa emenda constitucional teve sua 
+eficácia suspensa por decisão do Ministro Joaquim Barbosa na ADI 5.017. 
+Entretanto, o Congresso Nacional, por meio da Lei n. 14.226/21, criou o TRF6 (para MG). Diante disso, há 
+controvérsias sobre a constitucionalidade dessa lei. 
+ 
+Lei n. 14.226/21 
+Art. 1º. É criado o Tribunal Regional Federal da 6ª Região, com sede em Belo Horizonte e jurisdição no Estado 
+de Minas Gerais.  
+Art. 2º. O Tribunal Regional Federal da 6ª Região é composto de 18 (dezoito) membros. 
+Parágrafo único. São transformados 20 cargos vagos de juiz federal substituto do quadro permanente da 
+Justiça Federal da 1ª Região em 18 cargos de juiz de tribunal regional federal vinculados ao Tribunal Regional 
+Federal da 6ª Região.  
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+8.1. Competência “Ratione Materiae”: CF/88, Art. 109, IV a XI.  
+A competência da Justiça Federal é rationae materiae, isto é, para se saber o que é julgado pela Justiça Federal, 
+é necessário olhar para a natureza do delito. 
+A competência criminal está prevista na CF/1988 no art. 109, IV a XI. 
+ 
+Como está prevista na Constituição Federal, trata-se de uma competência absoluta. 
+ 
+CF/88.  
+“Art. 109. Aos juízes federais compete processar e julgar: 
+(...) 
+IV - os crimes políticos e as infrações penais praticadas em detrimento de bens, serviços ou interesse da União 
+ou de suas entidades autárquicas ou empresas públicas, excluídas as contravenções e ressalvada a 
+competência da Justiça Militar e da Justiça Eleitoral; 
+V - os crimes previstos em tratado ou convenção internacional, quando, iniciada a execução no País, o 
+resultado tenha ou devesse ter ocorrido no estrangeiro, ou reciprocamente; 
+V-A - as causas relativas a direitos humanos a que se refere o § 5º deste artigo;(Incluído pela Emenda 
+Constitucional nº 45, de 2004) 
+VI - os crimes contra a organização do trabalho e, nos casos determinados por lei, contra o sistema financeiro 
+e a ordem econômico-financeira; 
+VII - os "habeas-corpus", em matéria criminal de sua competência ou quando o constrangimento provier de 
+autoridade cujos atos não estejam diretamente sujeitos a outra jurisdição; 
+VIII - os mandados de segurança e os "habeas-data" contra ato de autoridade federal, excetuados os casos de 
+competência dos tribunais federais; 
+IX - os crimes cometidos a bordo de navios ou aeronaves, ressalvada a competência da Justiça Militar; 
+X - os crimes de ingresso ou permanência irregular de estrangeiro, a execução de carta rogatória, após o 
+"exequatur", e de sentença estrangeira, após a homologação, as causas referentes à nacionalidade, inclusive 
+a respectiva opção, e à naturalização; 
+XI - a disputa sobre direitos indígenas. 
+§ 1º - As causas em que a União for autora serão aforadas na seção judiciária onde tiver domicílio a outra 
+parte. 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+§ 2º - As causas intentadas contra a União poderão ser aforadas na seção judiciária em que for domiciliado o 
+autor, naquela onde houver ocorrido o ato ou fato que deu origem à demanda ou onde esteja situada a coisa, 
+ou, ainda, no Distrito Federal. 
+§ 3º - Lei poderá autorizar que as causas de competência da Justiça Federal em que forem parte instituição de 
+previdência social e segurado possam ser processadas e julgadas na justiça estadual quando a comarca do 
+domicílio do segurado não for sede de vara federal.         (Redação dada pela Emenda Constitucional nº 103, 
+de 2019) 
+§ 4º - Na hipótese do parágrafo anterior, o recurso cabível será sempre para o Tribunal Regional Federal na 
+área de jurisdição do juiz de primeiro grau. 
+§ 5º Nas hipóteses de grave violação de direitos humanos, o Procurador-Geral da República, com a finalidade 
+de assegurar o cumprimento de obrigações decorrentes de tratados internacionais de direitos humanos dos 
+quais o Brasil seja parte, poderá suscitar, perante o Superior Tribunal de Justiça, em qualquer fase do inquérito 
+ou processo, incidente de deslocamento de competência para a Justiça Federal. (Incluído pela Emenda 
+Constitucional nº 45, de 2004)” 
+ 
+8.2. Competência da Justiça Federal x Atribuições da Polícia Federal. 
+Atenção: o aluno, geralmente, erra ao pensar que as atribuições da polícia federal são absolutamente 
+idênticas à competência da justiça federal. As atribuições da Polícia Federal são mais amplas.  
+A polícia federal, à luz da própria CF/1988, também pode investigar crimes dotados de repercussão 
+interestadual ou internacional que exijam repressão uniforme, segundo se dispuser em lei (Lei 10.446/2002). 
+ 
+CF/88, art. 144: “A segurança pública, dever do Estado, direito e responsabilidade de todos, é exercida para a 
+preservação da ordem pública e da incolumidade das pessoas e do patrimônio, através dos seguintes órgãos: 
+I - polícia federal; 
+(...) 
+§ 1º A polícia federal, instituída por lei como órgão permanente, organizado e mantido pela União e 
+estruturado em carreira, destina-se a:(Redação dada pela Emenda Constitucional nº 19, de 1998) 
+I - apurar infrações penais contra a ordem política e social ou em detrimento de bens, serviços e interesses da 
+União ou de suas entidades autárquicas e empresas públicas, assim como outras infrações cuja prática tenha 
+repercussão interestadual ou internacional e exija repressão uniforme, segundo se dispuser em lei; 
+II - prevenir e reprimir o tráfico ilícito de entorpecentes e drogas afins, o contrabando e o descaminho, sem 
+prejuízo da ação fazendária e de outros órgãos públicos nas respectivas áreas de competência; 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+III - exercer as funções de polícia marítima, aérea e de fronteiras; 
+III - exercer as funções de polícia marítima, aeroportuária e de fronteiras; (Redação dada pela Emenda 
+Constitucional nº 19, de 1998) 
+IV - exercer, com exclusividade, as funções de polícia judiciária da União.” 
+ 
+8.3. Análise Pormenorizada da Competência Criminal Estabelecida no Art. 109 DA CF/88. 
+ 
+8.3.1. Crimes Políticos. 
+ 
+8.3.1.1. Previsão Legal. 
+ 
+Até pouco tempo atrás, os crimes políticos estavam previstos na revogada LEI Nº 7.170/1983. 
+ 
+REVOGADA LEI Nº 7.170, DE 14 DE  DEZEMBRO DE 1983 
+Define os crimes contra a segurança nacional, a ordem política e social, estabelece seu processo e julgamento 
+e dá outras providências. 
+ 
+CF/88, art. 109: “Aos juízes federais compete processar e julgar:  
+(...)  
+IV - os crimes políticos e as infrações penais praticadas em detrimento de bens, serviços ou interesse da União 
+ou de suas entidades autárquicas ou empresas públicas, excluídas as contravenções e ressalvada a 
+competência da Justiça Militar e da Justiça Eleitoral” 
+ 
+Observação: a Lei 7.170/1983 diz que compete à Justiça Militar julgar os crimes previstos nesta lei. Entretanto, 
+à luz do art. 109, IV, 1ª parte, CF, o art. 30 da Lei 7.170/83 não foi recepcionado. 
+ 
+Lei 7.170/83. 
+“Art. 30 - Compete à Justiça Militar processar e julgar os crimes previstos nesta Lei, com observância das 
+normas estabelecidas no Código de Processo Penal Militar, no que não colidirem com disposição desta Lei, 
+ressalvada a competência originária do Supremo Tribunal Federal nos casos previstos na Constituição. 
+Parágrafo único - A ação penal é pública, promovendo-a o Ministério Público.” 
+ 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+✓ A Lei n. 14.197/21 revogou a Lei 7.170/83 e criou os crimes contra o Estado Democrático de direito. 
+ 
+Lei n. 14.197/21 
+Art. 4º Revogam-se a Lei n. 7.170, de 14 de dezembro de 1983 (Lei de Segurança Nacional), e o art. 39 do 
+Decreto-Lei n. 3.688, de 3 de outubro de 1941 (Lei das Contravenções Penais).  
+ 
+Bloco 3 
+ 
+8.3.1.5. Discussão em torno da natureza política dos crimes contra o Estado Democrático de Direito. 
+1ª Corrente: considera que os crimes contra o Estado Democrático de Direito correspondem aos crimes 
+políticos e devem ser julgados pela justiça federal. Essa corrente é doutrinária.  
+Se se adotar essa corrente, o aluno deve ficar atento ao disposto no art. 102, II, b da CF, que informa qual é o 
+recurso cabível. 
+ 
+CF/88 
+Art. 102. Compete ao Supremo Tribunal Federal, precipuamente, a guarda da Constituição, cabendo-lhe: 
+(...) 
+II - julgar, em recurso ordinário: 
+(...) 
+b) o crime político; 
+ 
+2ª Corrente: considera que os crimes contra o Estado Democrático de Direito não podem ser rotulados como 
+crimes políticos, logo, não são de competência exclusiva da justiça federal. 
+ 
+✓ O professor explica que essas correntes são doutrinárias. A melhor oportunidade que o STF teve para 
+definir esse tema ocorreu com os ataques de 08/01/2023. Entretanto, o STF chamou para si essa 
+competência. 
+ 
+8.3.4. Infrações Penais Praticadas em Detrimento de Bens, Serviços ou Interesse da União ou de suas 
+Entidades Autárquicas ou Empresas Públicas. 
+No art. 109, IV da Constituição Federal, a competência da Justiça Federal é fundada em dois tripés. Veja o 
+esquema a seguir: 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+A doutrina defende a existência de dois tripés: 
+Bens 
+União 
+Serviços 
+Autarquias federais 
+Interesses 
+Empresas 
+públicas 
+federais 
+(Exemplo: correios, CEF etc) 
+ 
+Diante desse esquema, é necessário analisar o crime em questão e verificar se ele atenta contra os dois tripés 
+da Justiça Federal. 
+ 
+- Lesão direta a bens, serviços ou interesses da União, Autarquias Federais ou Empresas Públicas Federais. 
+O professor destaca que, para que a competência seja da justiça federal, a lesão deve ser direta/imediata. 
+ 
+Súmula 107 do STJ: compete à Justiça Comum Estadual processar e julgar crime de estelionato praticado 
+mediante falsificação das guias de recolhimento das contribuições previdenciárias, quando não ocorrente 
+lesão à autarquia federal. 
+ 
+Exemplo: imagine que uma pessoa roubou a agência dos Correios de sua cidade. Neste caso, é necessário 
+questionar qual a natureza jurídica dessa agência dos correios. Isso porque o Correio também funciona por 
+meio de franquias. Neste caso, a competência é da justiça estadual (e não federal). 
+ 
+O professor destaca que se houver um crime cometido contra bens da União, a competência será da Justiça 
+Federal. 
+ 
+CF, art. 20: São bens da União: 
+I - os que atualmente lhe pertencem e os que lhe vierem a ser atribuídos; 
+II - as terras devolutas indispensáveis à defesa das fronteiras, das fortificações e construções militares, das 
+vias federais de comunicação e à preservação ambiental, definidas em lei; 
+III - os lagos, rios e quaisquer correntes de água em terrenos de seu domínio, ou que banhem mais de um 
+Estado, sirvam de limites com outros países, ou se estendam a território estrangeiro ou dele provenham, bem 
+como os terrenos marginais e as praias fluviais; 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+IV as ilhas fluviais e lacustres nas zonas limítrofes com outros países; as praias marítimas; as ilhas oceânicas e 
+as costeiras, excluídas, destas, as que contenham a sede de Municípios, exceto aquelas áreas afetadas ao 
+serviço público e a unidade ambiental federal, e as referidas no art. 26, II;                 (Redação dada pela Emenda 
+Constitucional nº 46, de 2005) 
+V - os recursos naturais da plataforma continental e da zona econômica exclusiva; 
+VI - o mar territorial; 
+VII - os terrenos de marinha e seus acrescidos; 
+VIII - os potenciais de energia hidráulica; 
+IX - os recursos minerais, inclusive os do subsolo; 
+X - as cavidades naturais subterrâneas e os sítios arqueológicos e pré-históricos; 
+XI - as terras tradicionalmente ocupadas pelos índios. 
+(...)” 
+ 
+Exemplo 2: a justiça federal julga crime de moeda falsa (art. 21, VII, CF). 
+ 
+Observação: 
+INCRA, INSS, Banco Central do Brasil, Comissão de Valores Mobiliários, IBAMA e DNIT são exemplos de 
+autarquias federais são exemplos de empresas públicas federais. 
+ 
+➢ Exemplos: 
+1º) Fraude eletrônica praticada em detrimento de correntista da Caixa Econômica Federal, cuja agência está 
+localizada em São Paulo e os saques fraudulentos são realizados em Curitiba. 
+✓ O professor destaca que a fraude eletrônica pode configurar furto ou estelionato. 
+✓ No caso de crime de furto contra correntista da Caixa Econômica Federal, a competência é da justiça 
+federal da cidade de São Paulo. 
+ 
+De quem é a competência territorial: justiça federal de São Paulo ou do Paraná? 
+No exemplo dado, a competência territorial é dada pelo local de onde a coisa é retirada da esfera de 
+disponibilidade da vítima. Os tribunais superiores entendem que a consumação se dá na cidade da agência, 
+ou seja, São Paulo. 
+ 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+STJ: “(...) O furto mediante fraude não se confunde com o estelionato. A distinção se faz primordialmente com 
+a análise do elemento comum da fraude que, no furto, é utilizada pelo agente com o fim de burlar a vigilância 
+da vítima que, desatenta, tem seu bem subtraído, sem que se aperceba; no estelionato, a fraude é usada como 
+meio de obter o consentimento da vítima que, iludida, entrega voluntariamente o bem ao agente. Hipótese 
+em que o Acusado se utilizou de equipamento coletor de dados, popularmente conhecido como "chupa-
+cabra", para copiar os dados bancários relativos aos cartões que fossem inseridos no caixa eletrônico bancário. 
+De posse dos dados obtidos, foi emitido cartão falsificado, posteriormente utilizado para a realização de 
+saques fraudulentos. No caso, o agente se valeu de fraude - clonagem do cartão – para retirar indevidamente 
+valores pertencentes ao titular da conta bancária, o que ocorreu, por certo, sem o consentimento da vítima, 
+o Banco. A fraude, de fato, foi usada para burlar o sistema de proteção e de vigilância do Banco sobre os 
+valores mantidos sob sua guarda, configurando o delito de furto qualificado”. (STJ, 5ª Turma, Resp 
+1.412.971/PE, Rel. Min. Laurita Vaz, j. 07/11/2013, Dje 25/11/2013).  
+ 
+2º) Roubo contra casa lotérica: 
+Casa lotérica não se confunde com a Caixa Econômica Federal. Trata-se de pessoa jurídica de direito privado. 
+Assim sendo, nesse caso, se houver um crime cometido contra uma casa lotérica, a competência será da justiça 
+estadual. 
+ 
+3º) Roubo contra agência dos Correios: 
+Os Correios operam por meio de dois sistemas: há agências franqueadas (competência da justiça estadual) e 
+há agências da própria EBCT (competência da justiça federal). 
+ 
+STJ: “(...) Nos crimes praticados em detrimento das agências da Empresa Brasileira de Correios e Telégrafos - 
+ECT, esta Corte Superior já firmou o entendimento de que a fixação da competência depende da natureza 
+econômica do serviço prestado. Se explorado diretamente pela empresa pública - na forma de agência própria 
+-, o crime é de competência da Justiça Federal. De outro vértice, se a exploração se dá por particular, mediante 
+contrato de franquia, a competência para o julgamento da infração é da Justiça estadual. A espécie, contudo, 
+guarda peculiaridade, pois a agência alvo do roubo é tida como "comunitária". Constituída sob a forma de 
+convênio entre a ECT e a prefeitura municipal, ostenta interesse recíproco dos entes contratantes, inclusive 
+da empresa pública federal. Embora noticiado que o ilícito importou em pequeno prejuízo à empresa pública, 
+o fato é que houve perda material e prejuízo ao serviço postal; logo é o caso de firmar a competência da Justiça 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+Federal para conhecer do feito, nos termos do art. 109, IV, da Constituição Federal”. (STJ, 3ª Seção, CC 
+122.596/SC, Rel. Min. Sebastião Reis Júnior, j. 08/08/2012). 
+ 
+STJ: “(...) Se cabe à instituição financeira contratante dos serviços do Banco Postal (in casu o Banco do Brasil 
+S/A) a responsabilidade pelos serviços bancários disponibilizados pela EBCT a seus clientes e usuários, ressalta 
+nítido que eventual lesão decorrente da abertura de conta corrente por meio da utilização de documento falso 
+atingiria o patrimônio e os serviços do Banco do Brasil S/A e não da Empresa Brasileira de Correios e Telégrafos 
+- EBCT ou dos serviços típicos de sua atividade fim. Tanto é assim que, caso a empreitada delituosa tivesse tido 
+êxito, os prejuízos decorrentes da abertura de conta corrente na agência do Banco Postal seriam suportados 
+pelo Banco do Brasil S/A”. (STJ, 3ª Seção, CC 129.804/PB, Rel. Min. Reynaldo Soares da Fonseca, j. 28/10/2015, 
+Dje 06/11/2015). 
+ 
+Bloco 4 
+4º) Crime cometido em detrimento de fundações públicas federais: 
+FUNASA é uma fundação pública federal. Criminalmente, a jurisprudência entende que se trata de espécie de 
+autarquia federal. Por esse motivo, em caso de crimes contra a FUNASA, a competência é da justiça federal. 
+ 
+5º) Crime cometido em detrimento da OAB: 
+Na visão dos tribunais superiores, quando a OAB exerce funções de fiscalização profissional, ela se assemelha 
+às funções exercidas por autarquias federais.  
+Assim sendo, mesmo após o julgamento da ADI 3.026, a competência é da justiça federal (independentemente 
+da discussão acerca da natureza jurídica da OAB). 
+ 
+Exemplo: art. 205 do CP - Exercício de atividade com infração de decisão administrativa 
+ 
+CP, art. 205: “Exercer atividade, de que está impedido por decisão administrativa: 
+Pena - detenção, de três meses a dois anos, ou multa." 
+ 
+6º) Roubo contra o Banco do Brasil 
+O Banco do Brasil é sociedade de economia mista.  
+✓ Crime cometido contra sociedade de economia mista é de competência da justiça estadual. 
+ 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+Súmula 42 do STJ: compete a justiça comum estadual processar e julgar as causas cíveis em que é parte 
+sociedade de economia mista e os crimes praticados em seu detrimento.  
+ 
+STJ: “(...) Compete à Justiça Estadual Comum julgar e processar crimes cometidos contra empresa 
+concessionária de serviços públicos, por inexistir prejuízo a bens e/ou interesses da União”. (STJ, 5ª Turma, 
+RHC 19.202/SC, Rel. Min. Arnaldo Esteves Lima, Dje 08/09/2008).  
+ 
+- Compete igualmente à Justiça Estadual processar e julgar fatos envolvendo entidades integrantes do 
+denominado “Sistema S”. As entidades do “Sistema S” (Sesc, Senac, Sebrae) são pessoas jurídicas de direito 
+privado dotadas de recursos próprios, definitivamente incorporados aos seus patrimônios, ainda que com 
+base em contribuições parafiscais pagas pelos contribuintes e a elas repassadas imediatamente pela Receita 
+Federal. Portanto, mesmo que esses recursos sejam fiscalizados pelo Tribunal de Contas da União, não se trata 
+de recursos que integram os bens ou o patrimônio da União. Logo, considerando-se que, para fins de 
+subsunção à regra prevista no art. 109, IV, da CF, o interesse da União precisa ser direto e específico, não 
+sendo suficiente o interesse genérico da coletividade, há de se reconhecer a competência da Justiça Estadual 
+para o julgamento de tais delitos. Nessa linha: STF, 2ª Turma, Rcl 43.479/RJ, Rel. Min. Gilmar Mendes, j. 
+10.08.2021. 
+ 
+7º) Crimes cometidos contra bens tombados: 
+O tombamento pode ser feito por diferentes entes e, portanto, a competência para o julgamento do crime 
+em face de bens tombados dependerá da análise de quem é o ente responsável pelo tombamento. 
+✓ Se o bem for tombado pela União, a competência é da justiça federal. Nos demais casos, a 
+competência é da justiça estadual. 
+ 
+Desvio de verbas federais 
+Súmula 208 do STJ: compete a justiça federal processar e julgar prefeito municipal por desvio de verba sujeita 
+a prestação de contas perante órgão federal. 
+ 
+Súmula 209 do STJ: compete à justiça estadual processar e julgar prefeito por desvio de verba transferida e 
+incorporada ao patrimônio municipal. 
+ 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+Se a verba federal ainda estiver sujeita à prestação de contas perante órgão federal, a competência será da 
+justiça federal. 
+Entretanto, em alguns casos, não há mais fiscalização por órgão federal (a verba já está incorporada ao 
+patrimônio municipal ou estadual). Neste caso, a competência será da justiça estadual. 
+ 
+Falsificação de moeda estrangeira: 
+A falsificação de moeda nacional atenta contra interesse da União e é julgada pela justiça federal. 
+A falsificação de moeda estrangeira atenta contra interesse do BACEN, pois a circulação de moeda estrangeira 
+é fiscalizada por esta instituição. Assim, ambas as falsificações são de competência da justiça federal. 
+ 
+Falso testemunho cometido em processo trabalhista (ou perante a Justiça Eleitoral, Federal ou Militar da 
+União): 
+A Justiça do Trabalho, a Justiça Federal e a Justiça Militar da União representam o Poder Judiciário da União. 
+Assim sendo, quando há crime cometido contra uma delas, há, em última análise, crime cometido contra a 
+própria União (crime contra a administração da justiça). 
+ 
+✓ Portanto, a competência, neste caso, é da justiça federal. 
+ 
+Súmula n. 165 do STJ: “Compete à Justiça Federal processar e julgar crime de falso testemunho cometido no 
+processo trabalhista”.  
+ 
+✓ Observação: apesar de a Súmula se referir apenas ao falso testemunho, é possível interpretá-la 
+extensivamente para abranger todo e qualquer crime contra a administração da justiça. 
+ 
+STJ: “(...) O eventual ilícito decorrente do uso de artefato incendiário contra edifício-sede da Justiça Militar 
+da União em Porto Alegre/RS não é crime militar, uma vez que o bem atingido não integra patrimônio 
+militar, nem está subordinado à administração militar (art. 9º, III, a, do CPM). Conflito conhecido para 
+declarar a competência do Juízo Federal da 11ª Vara de Porto Alegre - SJ/RS, o suscitado”. (STJ, 3ª Seção, CC 
+137.378/RS, Rel. Min. Sebastião Reis Júnior, j. 11/03/2015, Dje 14/04/2015). 
+ 
+- Compete à Justiça do Distrito Federal julgar o crime de falso testemunho praticado em processos sob sua 
+jurisdição. O Tribunal de Justiça do Distrito Federal e dos Territórios, ao contrário da Justiça Trabalhista, detém 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+atribuições criminais (como também as Justiças Eleitoral e a Militar). Todavia, diferentemente de todos outros 
+braços do Poder Judiciário da União, o TJDFT possui natureza híbrida, pois sua competência jurisdicional 
+corresponde à dos Tribunais estaduais (ou seja, não se trata de Justiça especializada). Por isso, o Superior 
+Tribunal de Justiça proferiu julgados nos quais consignou que outros crimes (diversos do falso testemunho) 
+cometidos contra o MPDFT ou o TJDFT não são processados e julgados na Justiça Comum Federal. Em 
+conclusão, a índole sui generis da Justiça do Distrito Federal e dos Territórios, distinta por sua atribuição 
+jurisdicional equivalente à dos Tribunais estaduais, impede o reconhecimento de interesse direto da União na 
+causa. Nessa linha: STJ, 3ª Seção, CC 166.732-DF, Rel. Min. Laurita Vaz, j. 14.10.2020, DJe 21.10.2020. 
+ 
+Crime cometido contra (ou por) funcionário público federal: 
+É necessário analisar, no caso concreto, se o crime foi cometido em razão das funções/nexo funcional. 
+Neste caso, a competência será da justiça federal. 
+ 
+Súmula n. 147 do STJ: “Compete à Justiça Federal processar e julgar os crimes praticados contra funcionário 
+público federal, quando relacionados com o exercício da função”.  
+ 
+Tribunal do Júri Federal: o tribunal do júri se instala em caso de crime doloso contra a vida. Se se visualizar 
+que o crime doloso contra a vida foi praticado contra (ou por) funcionário público federal e ele guarda nexo 
+funcional, o julgamento será feito pelo Tribunal do Júri Federal. 
+ 
+Observação: o aluno deve ter cuidado com os casos de aberratio ictus. Neste caso, segundo o professor, a 
+competência leva em consideração critérios objetivos. Leva-se em consideração a pessoa efetivamente 
+atingida e não aquela que o agente queria, de fato, atingir. 
+ 
+É firme a jurisprudência no sentido de que suposto erro sobre a pessoa ou mesmo erro na execução do delito 
+não têm o condão de alterar a competência para a prestação jurisdicional. Não por outro motivo, em caso 
+concreto de dano contra a Polícia Federal, em que o autor do delito teria incidido em erro quanto ao 
+estabelecimento contra o qual o delito foi praticado, pois pensava dirigir sua conduta contra a Prefeitura do 
+Município, já que estava transtornado em razão de ter sido demitido de uma autarquia municipal, concluiu a 
+5ª Turma do STJ (AgRg no HC 560.391-DF, Rel. Min. Joel Ilan Paciornik, j. 04.08.2020, DJe 10.08.2020) que o 
+art. 20, §3º, do CP, que trata do erro sobre a pessoa, não pode ser invocado para alterar regras de competência 
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+definidas pela Constituição Federal, daí por que foi reconhecida a competência da Justiça Federal, haja vista a 
+lesão ao patrimônio da União (CF, art. 109, IV).    
+ 
+Crimes contra o meio-ambiente.  
+Antigamente, entendia-se que, quando o crime fosse cometido contra a fauna, a competência era federal. Isso 
+porque a fauna era entendida como bem da União.  
+Sobre o assunto, existia a Súmula 90, STJ: 
+ 
+Súmula n. 90 do STJ: “Compete à Justiça Federal processar e julgar os crimes praticados contra a Fauna” 
+(CANCELADA).  
+ 
+Em 1998, com o advento da Lei de crimes ambientais (Lei 9.605/98), a súmula citada foi cancelada. 
+✓ Atualmente, entende-se que incumbe a todos os entes federativos (União, DF, Estados e Municípios) 
+a tutela do meio ambiente. 
+ 
+Assim sendo, em regra, crimes ambientais são julgados pela justiça estadual, salvo se cometidos em 
+detrimento de bem da União ou interesse do IBAMA. 
+ 
+Exemplos: 
+a) Crime de pesca ilegal de camarão no mar territorial:  
+ 
+Atenção: a vítima do crime ambiental não é o animal, mas o dono do bem em que o crime foi cometido. 
+Entretanto, se o crime for cometido em face de bem da União ou em detrimento de interesse direto do IBAMA, 
+a competência será da justiça federal. 
+No caso de pesca de camarão no mar territorial, trata-se de competência da justiça federal (mar territorial é 
+bem da União – art. 20, VI, CF). 
+ 
+STJ: “(...) CONFLITO NEGATIVO DE COMPETÊNCIA. EXTRAÇÃO DE CASCALHO SEM AUTORIZAÇÃO. ART. 55 DA 
+LEI 9.605/98. PROPRIEDADE PRIVADA. IRRELEVÂNCIA. RECURSO MINERAL. BEM DA UNIÃO. ART. 20, IX, DA CF. 
+COMPETÊNCIA DA JUSTIÇA FEDERAL. ART. 109, IV, DA CF. Cuidando-se de delito contra bem da União, 
+explicitamente trazido no artigo 20 da Constituição Federal, mostra-se irrelevante o local de sua prática, pois 
+onde o legislador constituinte não excepcionou, não cabe ao intérprete fazê-lo. Conflito conhecido para julgar 
+
+ 
+ 
+20 
+www.g7juridico.com.br 
+competente o JUÍZO FEDERAL DE RONDONÓPOLIS - SJ/MT, suscitante”. (STJ, 3ª Seção, CC 116.447/MT, Rel. 
+Min. Maria Thereza de Assis Moura, j. 25/05/2011). 
+ 
+b) Crime ambiental cometido na Floresta Amazônica: 
+A Floresta Amazônica integra o Patrimônio Nacional.  
+Atenção: patrimônio nacional não é sinônimo de patrimônio da União. Logo, crime cometido em detrimento 
+desse patrimônio é de competência da justiça estadual. 
+ 
+STJ: “(...)Não há se confundir patrimônio nacional com bem da União. Aquela locução revela proclamação de 
+defesa de interesses do Brasil diante de eventuais ingerências estrangeiras. Tendo o crime de desmatamento 
+ocorrido em propriedade particular, área que já pertenceu - hoje não mais -  a Parque Estadual, não há se falar 
+em lesão a bem da União. Ademais, como o delito não foi praticado em detrimento do IBAMA, que apenas 
+fiscalizou a fazenda do réu, ausente prejuízo para a União. Conflito conhecido para julgar competente o JUÍZO 
+DE DIREITO DA 1A VARA DE CEREJEIRAS - RO, suscitante”. (STJ, 3ª Seção, CC 99.294/RO, Rel. Min. Maria 
+Thereza de Assis Moura, j. 12/08/2009). 
+ 
+- Crimes ambientais e contra a vida decorrentes do rompimento da barragem em Brumadinho/MG: para além 
+dos diversos crimes ambientais cometidos, o rompimento da referida barragem também acarretou a trágica 
+morte de 270 (duzentas e setenta) pessoas. Para a 6ª Turma do STJ (RHC 151.405/MG, Rel. Min. Olindo 
+Menezes – Desembargador convocado do TRF 1ª Região –, j. 19.10.2021), teria havido, in casu, ofensa a bem 
+e interesse direto e específico de órgão regulador federal e da União: as Declarações de Estabilidade da 
+Barragem, apresentadas ao antigo DNPM (autarquia federal), seriam ideologicamente falsas; os acusados 
+teriam omitido informações essenciais à fiscalização da segurança da barragem, ao não fazê-las constar do 
+SIGBM, sistema de dados acessado pela Agência Nacional de Mineração - ANM; e danos a sítios arqueológicos, 
+bem da União (art. 20, X, da CF), dados como atingidos pelo rompimento da barragem. Por tais motivos, 
+reconheceu a competência da Justiça Federal para o julgamento do feito; 
+ 
+Tese de Repercussão Geral fixada no tema n. 648: “Compete à Justiça Federal processar e julgar o crime 
+ambiental de caráter transnacional que envolva animais silvestres, ameaçados de extinção e espécimes 
+exóticas ou protegidas por compromissos internacionais assumidos pelo Brasil”. Paradigma: STF, Pleno, RE 
+835.558/SP, Rel. Min. Luiz Fux, j. 09/02/2017. 
+ 
+
+ 
+ 
+21 
+www.g7juridico.com.br 
+Bloco 5 
+ 
+Crimes contra a fé pública 
+Há, pelo menos, três regras diversas a serem analisadas nesse tópico: 
+ 
+a) Falsificação de documento: 
+Quando se tratar de crime de falsificação de documento, a competência será determinada pelo órgão 
+responsável pela emissão do documento. 
+Exemplo:  
+1) Moeda falsa (emitida pela Casa da Moeda) - o crime é de competência da justiça federal. 
+ 
+Súmula 73 do STJ: A utilização de papel-moeda grosseiramente falsificado configura, em tese, o crime de 
+estelionato, da competência da Justiça Estadual. 
+ 
+✓ Observação: todo o crime de falso deve ter potencialidade lesiva. A falsificação grosseira não tipifica 
+o crime de moeda falsa, mas pode, eventualmente, caracterizar o crime de estelionato. 
+ 
+Súmula 104 do STJ: Compete à Justiça Estadual o processo e julgamento dos crimes de falsificação e uso de 
+documento falso relativo a estabelecimento particular de ensino.  
+ 
+Exceção: Falsificação de carteira de Arrais-Amador cometido por civil. 
+A carteira de Arrais-Amador é a habilitação para pilotar embarcações de pequeno porte. 
+Esse documento é emitido pela Marinha do Brasil. Inicialmente, entendia-se que a competência era da Justiça 
+Militar da União. Porém, o STF passou a entender que não haveria motivos para o civil ser julgado pela JMU 
+por este delito, pois o crime em questão não atenta contra as finalidades precípuas das Forças Armadas, mas 
+contra atribuições subsidiárias. 
+✓ Assim sendo, atualmente, entende-se que o crime é julgado pela justiça federal, pois atenta contra a 
+fiscalização naval. 
+ 
+Súmula vinculante n. 36 (STF): “Compete à Justiça Federal Comum processar e julgar civil denunciado pelos 
+crimes de falsificação e de uso de documento falso quando se tratar de falsificação da caderneta de inscrição 
+e registro (CIR) ou de carteira de habilitação de amador (CHA), ainda que expedidas pela Marinha do Brasil”.  
+
+ 
+ 
+22 
+www.g7juridico.com.br 
+ 
+b) Uso de documento falso  
+No caso de uso de documento falso (por terceiro), não importa o órgão responsável pela emissão do 
+documento. A competência será determinada pela pessoa física ou jurídica prejudicada. 
+ 
+Exemplo: uso de carteira de habilitação (DETRAN – órgão estadual) em face da PRF – Neste caso, trata-se de 
+crime da competência da justiça federal. 
+ 
+Súmula n. 546 do STJ: “A competência para processar e julgar o crime de uso de documento falso é firmada 
+em razão da entidade ou órgão ao qual foi apresentado o documento público, não importando a 
+qualificação do órgão expedidor”; 
+ 
+c) Crime de falso como crime-meio: 
+É muito comum que o crime de falso seja cometido como crime-meio, ou seja, o agente falsifica um 
+documento para atingir um determinado fim. Nesse caso, geralmente, o falso é absorvido pelo crime-fim – 
+Súmula 17 do STJ1. 
+ 
+✓ Se o crime de falso for absorvido pelo crime-fim, a competência será determinada com base no sujeito 
+passivo desse crime-fim. Neste caso, ignora-se a falsificação e se analisa o sujeito passivo do crime-
+fim. 
+ 
+CTPS falsa: 
+ 
+Súmula 62 do STJ: “compete à Justiça Estadual processar e julgar o crime de falsa anotação na Carteira de 
+Trabalho e Previdência Social, atribuído à empresa privada.” 
+ 
+A Súmula 62 do STJ foi elaborada no dia 26 de novembro de 1992. Na época, a falsa anotação na carteira de 
+trabalho era crime de competência da justiça estadual. 
+ 
+1 Súmula 17, STJ: “quando o falso se exaure no estelionato, sem mais potencialidade lesiva, e por este 
+absorvido." 
+
+ 
+ 
+23 
+www.g7juridico.com.br 
+Entretanto, depois que a súmula foi editada, surgiu a Lei 9.983/00 (Lei de crimes previdenciários), a qual 
+acrescentou ao CP os parágrafos 3º e 4º no art. 297. Tais parágrafos cuidam dos crimes relativos à falsificação 
+de documentos destinados à Previdência Social. 
+Quando o agente falsifica uma anotação na carteira de trabalho, é necessário analisar, no caso concreto, se o 
+crime atentou contra interesse da União. 
+ 
+✓ Assim sendo, se a falsa anotação tiver o condão de atentar contra interesse do INSS, a competência 
+será da justiça federal. 
+ 
+STJ: “(...) CONFLITO NEGATIVO DE COMPETÊNCIA. PENAL. ART. 297, § 4.º, DO CÓDIGO PENAL. OMISSÃO DE 
+LANÇAMENTO DE REGISTRO. CARTEIRAS DE TRABALHO E PREVIDÊNCIA SOCIAL. INTERESSE DA PREVIDÊNCIA 
+SOCIAL. JUSTIÇA FEDERAL. O agente que omite dados na Carteira de Trabalho e Previdência Social, atentando 
+contra interesse da Autarquia Previdenciária, estará incurso nas mesmas sanções do crime de falsificação de 
+documento público, nos termos do § 4.º do art. 297 do Código Penal, sendo a competência da Justiça Federal 
+para processar e julgar o delito, consoante o art. 109, inciso IV, da Constituição Federal. 2. Competência da 
+Justiça Federal”. (STJ, 3ª Seção, CC 58.443/MG, Rel. Min. Laurita Vaz, Dje 26/03/2008). 
+ 
+- Juízo Federal da Execução Penal 
+Há pouco anos, no Brasil, só havia presídios estaduais e, nesse período, era muito comum ter no presídio 
+estadual alguém que tivesse sido condenado pela justiça federal. Nessa situação, questiona-se: qual é o juízo 
+da execução? 
+Cuidado: há quem entenda que o juiz natural (federal ou estadual) deve acompanhar o preso durante todo o 
+processo. Entretanto, na prática, esse procedimento não funciona, pois significa que haveria, dentro do 
+mesmo presídio, dois ou mais juízes proferindo decisões e isso cria instabilidade. 
+Assim sendo, a competência do juízo da execução é estabelecida de acordo com a natureza do presídio, 
+independentemente do juízo do processo de conhecimento.  
+ 
+✓ Presídio federal: juízo federal. Presídio estadual: juízo estadual.  
+ 
+Súmula 192 do STJ: compete ao juízo das execuções penais do estado a execução das penas impostas a 
+sentenciados pela justiça federal, militar ou eleitoral, quando recolhidos a estabelecimentos sujeitos a 
+administração estadual. (Súmula antiga, mas ainda em vigor). 
+
+ 
+ 
+24 
+www.g7juridico.com.br 
+ 
+Atualmente, há presídios federais de segurança máxima (cidades: Brasília, Campo Grande, Catanduva, Porto 
+Velho e Mossoró).  
+ 
+Lei 11.671/08 
+“Art. 2º.  A atividade jurisdicional de execução penal nos estabelecimentos penais federais será desenvolvida 
+pelo juízo federal da seção ou subseção judiciária em que estiver localizado o estabelecimento penal federal 
+de segurança máxima ao qual for recolhido o preso. 
+Parágrafo único. O juízo federal de execução penal será competente para as ações de natureza penal que 
+tenham por objeto fatos ou incidentes relacionados à execução da pena ou infrações penais ocorridas no 
+estabelecimento penal federal. (Incluído pela Lei n. 13.964, de 2019)”  
+ 
+STJ: “(...) Se a execução penal é transferida para outra Unidade da Federação, consectário lógico da remoção 
+operada, a teor do art. 86 da Lei nº 7.210/84, o Juiz competente para esse fim é o indicado pela Lei de 
+Organização Judiciária, ou seja, aquele da Unidade da Federação onde se executará a pena. Está-se diante não 
+de uma simples delegação de competência de um Estado para outro, mas de verdadeira modificação de 
+competência. Não há olvidar a competência do Juízo das Execuções fluminense para decidir quanto à 
+conveniência da remoção, a teor do art. 5º da Lei 11.671/2008. Entretanto, a execução das penas é da 
+competência do Juízo Federal de Catanduvas/PR, em atenção ao art. 1º, § 1º, da Resolução nº 557/07 do 
+Conselho da Justiça Federal, (redação similar ao artigo 4º, § 1º da Lei nº 11.671/2008), que determina: "A 
+execução penal da pena privativa de liberdade, no período em que se efetivar a transferência, ficará a cargo 
+do juízo federal competente." Para o fiel cumprimento da execução penal deve-se levar em conta, diante das 
+circunstâncias do caso concreto, não apenas as conveniências pessoais e familiares dos presos, bem como os 
+da Administração Pública, sobretudo quando relacionadas com o efetivo cumprimento da pena, uma vez que 
+se reconheça a impossibilidade do Juízo que solicitou o deslocamento dos apenados de se fazer presente no 
+local do cumprimento da pena para acompanhá-la e tratar de incidentes que surjam no decorrer da execução. 
+Exegese do Enunciado Sumular 192 desta Corte, a corroborar a regra disposta no art. 66, III da Lei de Execuções 
+Penais”. (STJ, 3ª Seção, CC 90.702/PR, Rel. Min. Og Fernandes, Dje 13/05/2009). 
+ 
+TRF 1ª Região 2023 (FGV) - Boi da Comuna, líder de organização criminosa no Estado do Rio de Janeiro, foi 
+transferido por decisão fundamentada de juiz estadual para a Penitenciária Federal de Porto Velho. O juiz 
+federal corregedor da Penitenciária Federal, ao analisar a transferência, determinou o retorno do preso ao 
+
+ 
+ 
+25 
+www.g7juridico.com.br 
+sistema estadual, em razão de o apenado não mais exercer liderança na organização criminosa, bem como 
+por não subsistir risco de seu retorno ao sistema penitenciário estadual. Diante da hipótese narrada, com 
+fundamento na jurisprudência do Superior Tribunal de Justiça, a decisão do juiz federal corregedor foi: 
+(A) incorreta, uma vez que não cabe ao juízo federal discutir as razões do juízo estadual, quando este solicita 
+a transferência de preso para estabelecimento prisional; 
+(B) incorreta, já que o juízo federal não deve estabelecer juízo quanto à legalidade da transferência, devendo 
+apenas analisar as questões referentes à execução da pena; 
+(C) incorreta, uma vez que somente poderia determinar o retorno do preso se enfrentasse todas as questões 
+que fundamentaram a decisão do juiz estadual; 
+(D) correta, tendo em vista que compete ao juízo federal apreciar a legalidade e o mérito da transferência de 
+presos para o sistema penitenciário federal; 
+(E) correta, tendo em vista que o sistema penitenciário federal é excepcional e a ausência de risco de retorno 
+ao sistema penitenciário estadual é motivação idônea para a não aceitação do preso. 
+GABARITO: A 
+ 
+DPE/SP 2023 (FCC) - Lionel e Diego estão presos na Penitenciária de Itaí, sujeita à administração do Estado de 
+São Paulo. Lionel foi condenado em primeira instância pelo juízo federal como incurso no delito de tráfico 
+internacional de drogas e o processo está em grau de recurso, tendo sido preenchidos os requisitos legais para 
+a progressão de regime. Diego, por sua vez, está preso preventivamente pela suposta prática do delito de 
+tráfico internacional de drogas e aguarda-se o julgamento do feito em primeiro grau pelo juízo federal, 
+restando ausentes os requisitos para a manutenção da custódia cautelar. A partir dos dados citados, a 
+competência para julgar os pedidos a serem formulados em favor de Lionel e Diego será, respectivamente, do 
+juízo  
+(A)  das execuções penais da Justiça Federal e do processo de conhecimento da Justiça Federal.  
+(B)  do processo de conhecimento da Justiça Federal, em ambos os casos.  
+(C)  das execuções penais da Justiça Estadual e do processo de conhecimento da Justiça Federal.  
+(D)  das execuções penais da Justiça Federal, em ambos os casos.  
+(E)  das execuções penais da Justiça Estadual, em ambos os casos.  
+GABARITO: C 
+ 
+- Crimes cometidos no estrangeiro: em regra, são julgados na justiça estadual. 
+ 
+
+ 
+ 
+26 
+www.g7juridico.com.br 
+- Especial atenção, todavia, deve ser dispensada ao crime praticado no exterior cujo processo penal tenha sido 
+transferido para a jurisdição brasileira, por negativa de extradição. Em caso concreto referente à participação 
+de brasileiros em suposto esquema de falsificação de documentos públicos portugueses no território lusitano, 
+a fim de posterior uso para ingressar no Canadá e nos EUA, cuja extradição foi negada por se tratar de agente 
+de nacionalidade brasileira (CF, art. 5º, LI), mas cujo processo criminal foi transferido para a jurisdição 
+brasileira em virtude do Decreto n. 1.325/1994, que incorporou ao ordenamento jurídico brasileiro o Tratado 
+de Extradição entre o Governo da República Federativa do Brasil e o Governo da República Portuguesa, 
+concluiu a 3ª Seção do STJ tratar-se de feito da competência da Justiça Federal, nos termos do art. 109, IV, da 
+Constituição Federal. Isso porque incumbe à União, segundo dispõem os arts. 21, I, e 84, VII e VIII, da Carta da 
+República, manter relações com estados estrangeiros e cumprir os tratados firmados, fixando-se a sua 
+responsabilidade na persecutio criminis nas hipóteses de crimes praticados por brasileiros no exterior, na qual 
+haja incidência da norma interna, no caso, o Direito Penal interno e não seja possível a extradição. No plano 
+interno, em decorrência da repercussão das relações da União com estados estrangeiros e o cumprimento dos 
+tratados internacionais firmados, a cooperação passiva, a teor dos arts. 105 e 109, X, da CF/88, impõe a 
+execução de rogatórias pela Justiça Federal após a chancela por esta Corte Superior. Nesse sentido: STJ, 3ª 
+Seção, CC 154.656/MG, Rel. Min. Ribeiro Dantas, j. 25/04/2018, DJe 03/05/2018.  
+ 
+➢ Contravenções penais: 
+ 
+ATENÇÃO: contravenções penais não podem ser julgadas pela Justiça Federal de primeira instância, ainda que 
+praticadas em detrimento de bens, serviços e interesses da União, autarquias ou empresas públicas. Também 
+não podem ser julgadas pela Justiça Federal de primeira instância,  mesmo se conexas a crimes federais. 
+ 
+Súmula 38 do STJ: compete à justiça estadual comum, na vigência da constituição de 1988, o processo por 
+contravenção penal, ainda que praticada em detrimento de bens, serviços ou interesse da união ou de suas 
+entidades. 
+ 
+STJ: “(...) Apesar da existência de conexão entre o crime de contrabando e contravenção penal, mostra-se 
+inviável a reunião de julgamentos das infrações penais perante o mesmo Juízo, uma vez que a Constituição 
+Federal expressamente excluiu, em seu art. 109, IV, a competência da Justiça Federal para o julgamento das 
+contravenções penais, ainda que praticadas em detrimento de bens, serviços ou interesse da União. Súmula 
+nº 38/STJ. Precedentes. Firmando-se a competência do Juízo Federal para processar e julgar o crime de 
+
+ 
+ 
+27 
+www.g7juridico.com.br 
+contrabando conexo à contravenção penal, impõe-se o desmembramento do feito, de sorte que a 
+contravenção penal seja julgada perante o Juízo estadual. Conflito conhecido para declarar competente o Juízo 
+de Direito do 8º Juizado Especial Criminal do Rio de Janeiro/RJ, o suscitado, para processar e julgar a conduta 
+relacionada à contravenção, remanescendo a competência do Juízo Federal da 9ª Vara Federal Criminal da 
+Seção Judiciária do Rio de Janeiro-RJ, suscitante, para o processo e julgamento do crime de contrabando”. 
+(STJ, 3ª Seção, CC 120.406/RJ, Rel. Min. Alderita Ramos de Oliveira, Dje 01/02/2013). 
+ 
+Questão: a contravenção penal pode ser julgada pelo TRF?  
+Os TRFs (Justiça federal de 2ª instância) podem julgar contravenções penais nos casos de competência 
+originária.  
+Ex.: promotor militar comete vias de fato contra o juiz federal da Justiça Militar. 
+ 
+8.3.5. Crimes previstos em tratado ou convenção internacional, quando, iniciada a execução no país, o 
+resultado tenha ou devesse ter ocorrido no estrangeiro, ou reciprocamente 
+A partir desse momento, o professor irá analisar o art. 109, V da CF/1988. 
+ 
+CF/88 
+“Art. 109. Aos juízes federais compete processar e julgar: 
+(...) 
+V - os crimes previstos em tratado ou convenção internacional, quando, iniciada a execução no País, o 
+resultado tenha ou devesse ter ocorrido no estrangeiro, ou reciprocamente;” 
+ 
+8.3.5.1. Requisitos. 
+ 
+O art. 109, V da CF/1988 aponta dois requisitos inseparáveis para a incidência da competência da justiça 
+federal. 
+Assim sendo, para a determinação da competência da Justiça Federal, é necessário o preenchimento de dois 
+requisitos: crime previsto em tratado ou convenção internacional + internacionalidade territorial do resultado 
+relativamente à conduta delituosa, ou seja, quando, iniciada a execução no País, o resultado tenha ou devesse 
+ter ocorrido no estrangeiro, ou reciprocamente.  
+ 
+➢ Exemplos: 
+
+ 
+ 
+28 
+www.g7juridico.com.br 
+1º) Tráfico internacional de drogas – O tráfico de drogas é previsto na Convenção das Nações Unidas contra o 
+tráfico de drogas (Convenção de Viena) e, neste caso, possui a “internacionalidade”. 
+ 
+Questão: se a pessoa está com drogas no aeroporto de Guarulhos (área de embarque e desembarque) e é 
+presa, isso é crime de tráfico internacional de drogas? 
+Sim, o resultado, nesse caso, não precisa necessariamente ter se concretizado.  
+ 
+Bloco 6 
+ 
+Súmula n. 528 do STJ: “Compete ao juiz federal do local da apreensão da droga remetida do exterior pela via 
+postal processar e julgar o crime de tráfico internacional”; 
+ 
+(PGR –PROCURADOR DA REPÚBLICA – 2015)  ANALISE AS ASSERTIVAS ABAIXO: 
+I - "A" é preso em flagrante por tráfico internacional de drogas (importação e transporte de 100kg de cocaína 
+oriunda do Paraguai, acondicionada em fundo falso de uma caminhonete) e, no mesmo momento, e 
+encontrada em sua posse, sob o banco do motorista uma arma sem a devida autorização para porte (mas não 
+usada em nenhum momento pelo preso), caracterizada estara, por esta circunstância, no caso concreto, a 
+competência da Justiça Federal para o julgamento de ambos os delitos, presente a conexão probatória 
+(Súmula 122, STJ). 
+II - Recebida a denúncia contra "A" por crimes de tráfico internacional de entorpecentes conexo com moeda 
+falsa, após a instrução, estando conclusos os autos para sentença, o Juiz Federal se convence que não há 
+provas da internacionalidade do tráfico, desclassificando a conduta para tráfico interno de entorpecentes. 
+Neste caso, achando que não há provas suficientes da autoria do delito de moeda falsa, cuja materialidade e 
+indiscutível, deverá ele, necessariamente, julgar o mérito de ambos os crimes, proferindo sentença quanto ao 
+mérito inclusive no que se refere ao delito desclassificado. 
+III - É entendimento do Supremo Tribunal Federal que, presente a usurpação de sua competência, porque 
+indevidamente investigado também um parlamentar federal em primeiro grau e presente a coautoria em tese 
+dos demais envolvidos, o provimento da reclamação ajuizada pelo parlamentar nao autoriza o deferimento 
+do pedido de extensão de nulidade formulado pelos advogados dos demais investigados. 
+Pode-se afirmar que: 
+ (a) As assertivas I e II estão erradas e a assertiva III está correta. 
+(b) As assertivas II e III estão erradas e a assertivas I está correta; 
+
+ 
+ 
+29 
+www.g7juridico.com.br 
+(c) Todas as assertivas estão corretas. 
+(d) A assertiva I está errada e as assertivas II e III estão corretas. 
+Gabarito: D 
+ 
+2º) Prática de pedofilia pela internet: 
+ 
+Atenção: o fato de praticar um crime de pedofilia pela internet não implica, necessariamente, o cometimento 
+de crime internacional. É preciso avaliar o caso concreto. 
+Exemplo 1: “A” mora em Campinas e envia, por e-mail, para “B” fotos contendo pedofilia para alguém em 
+Goiânia. Este crime não foi cometido além das fronteiras nacionais. Este crime, em tese, seria da competência 
+da justiça estadual. 
+ 
+Exemplo 2: “A” publica uma página de pedofilia na internet. Este crime é da competência da justiça federal, 
+ainda que não haja nenhum acesso do conteúdo no exterior. 
+ 
+Tese de Repercussão Geral fixada no tema n. 393: “Compete à Justiça Federal processar e julgar os crimes 
+consistentes em disponibilizar ou adquirir material pornográfico, acessível transnacionalmente, envolvendo 
+criança ou adolescente, quando praticados por meio da rede mundial de computadores (arts. 241, 241-A e 
+241-B da Lei n. 8.069/1990)”. Paradigma: STF, Pleno, RE 628.624/MG, Rel. Min. Edson Fachin, j. 29.10.2015, 
+DJ 06.04.2016 
+ 
+(TRF – 3ª REGIÃO – JUIZ FEDERAL SUBSTITUTO- 2016)  Segundo o Supremo Tribunal Federal, o julgamento dos 
+crimes relacionados à pornografia na internet compete:  
+a) À Vara da Criança e Adolescente, uma vez que o crime está previsto no ECA;  
+b) À Justiça Federal, pois, dentre outros motivos, presente a internacionalidade;  
+c) À Justiça Estadual, sempre que as imagens tiverem sido postadas no Brasil;  
+d) À Justiça Estadual, desde que as imagens tenham sido acessadas no Brasil. 
+Gabarito: B 
+ 
+(Procurador da República – Março/2017). Em razão da matéria, compete necessariamente à Justiça Federal 
+processar e julgar os crimes consistentes em disponibilizar ou adquirir material pornográfico envolvendo 
+criança ou adolescente, quando praticados por meio da rede de computadores, bastando, para tanto, que o 
+
+ 
+ 
+30 
+www.g7juridico.com.br 
+material tenha estado acessível por alguém no estrangeiro, ainda que não haja evidências de que esse acesso 
+realmente tenha ocorrido. 
+GABARITO: CORRETA 
+3) Crime de racismo cometido mediante divulgação do conteúdo em rede social por meio de perfil de 
+natureza aberta.  
+Trata-se de caso da competência da justiça federal. 
+ 
+4) Violação de direitos autorais de caráter transnacional.  
+ 
+Tese de Repercussão Geral fixada no tema n. 580: “Compete à Justiça Federal processar e julgar o crime de 
+violação de direito autoral de caráter transnacional”. Paradigma: STF, Pleno, RE 702.362/RS, Rel. Min. Luiz Fux, 
+j. 18.12.2023. 
+ 
+3.6. Incidente de Deslocamento de Competência (IDC). 
+Esse instituto é também chamado de “federalização dos crimes contra os direitos humanos”. 
+ 
+✓ O inciso V-A, art. 109, CF, foi introduzido na Carta Magna pela EC 45/2004.  
+ 
+CF/88. 
+“Art. 109 (...) 
+(...) 
+V-A as causas relativas a direitos humanos a que se refere o § 5º deste artigo;   (Incluído pela Emenda 
+Constitucional nº 45, de 2004) 
+(...) 
+§ 5º Nas hipóteses de grave violação de direitos humanos, o Procurador-Geral da República, com a finalidade 
+de assegurar o cumprimento de obrigações decorrentes de tratados internacionais de direitos humanos dos 
+quais o Brasil seja parte, poderá suscitar, perante o Superior Tribunal de Justiça, em qualquer fase do inquérito 
+ou processo, incidente de deslocamento de competência para a Justiça Federal. (Incluído pela Emenda 
+Constitucional nº 45, de 2004)” 
+ 
+Requisitos. 
+Dois requisitos são necessários para o deslocamento da competência: 
+
+ 
+ 
+31 
+www.g7juridico.com.br 
+1º) Crime praticado com grave violação de direitos humanos; e 
+2º) Risco de descumprimento de tratados internacionais de direitos humanos (firmados pelo Brasil) em virtude 
+da desídia do estado-membro em proceder à persecução penal. 
+8.3.6.1.(In) constitucionalidade do IDC. 
+Até pouco tempo, parte da doutrina sustentava a inconstitucionalidade do IDC. O STF, entretanto, reconheceu 
+a constitucionalidade do IDC. 
+ 
+STF: Ações diretas de inconstitucionalidade. Art. 1º da Emenda Constitucional n. 45/04. Inserção do inciso V-
+A e do §5º do art. 109 da Constituição Federal. Incidente de deslocamento de competência. Julgamento 
+conjunto com a ADI n. 3.493. Medida processual excepcional e subsidiária. Transferência de feitos da Justiça 
+Estadual para a Justiça Federal. Fórmula escolhida pelo poder reformador. Alternativa à previsão de 
+competência geral e aberta. Preservação da competência da Justiça Estadual. Grave violação dos direitos 
+humanos. (...) Risco de descumprimento de obrigações previstas em tratados e convenções internacionais. 
+(...) Inexistência de ofensa ao pacto federativo e à autonomia dos órgãos judiciários. Caráter nacional e de 
+unidade do Poder Judiciário. Não violação do princípio do juiz natural. (...) Desnecessidade de norma 
+regulamentadora. Inexistência de ofensas à legalidade, à segurança jurídica, ao devido processo legal, ao 
+contraditório e à ampla defesa, bem como à garantia constitucional do tribunal do júri. Pedido improcedente. 
+(STF, Pleno, ADI’s 3.486/DF e 3.493/DF, Rel. Min. Dias Toffoli, j. 11.09.2023).  
+ 
+Atenção: a primeira suscitação de IDC (IDC 1) ocorreu após o assassinato da missionária Dorothy Stang. Neste 
+caso, o STJ entendeu que o segundo requisito não estava presente, ou seja, as autoridades do estado do Pará 
+estavam atuando adequadamente e, portanto, o IDC não foi aceito. 
+ 
+8.3.6.2. Legitimidade e Competência 
+A legitimidade para suscitar o IDC é do Procurador-Geral da República. 
+ 
+TJ/MS 2023 (FGV) - O incidente de deslocamento de competência foi instituído pela Emenda Constitucional 
+nº 45/2004, que inseriu o §5º no Art. 109 da Constituição da República de 1988. Sobre o instituto, é correto 
+afirmar que: 
+(A) a constatação de grave violação efetiva e real de direitos humanos e a possibilidade de responsabilização 
+internacional, decorrente do descumprimento de obrigações assumidas em tratados internacionais, são 
+pressupostos suficientes para o acolhimento do incidente de deslocamento de competência; 
+
+ 
+ 
+32 
+www.g7juridico.com.br 
+(B) possuem legitimidade para suscitar o incidente de deslocamento de competência, perante o Superior 
+Tribunal de Justiça, o procurador geral da República, o defensor 
+público da União e o advogado geral da União, não o podendo fazer a vítima ou o grupo vitimado; 
+(C) a existência de condenação do Estado brasileiro pela Corte Interamericana de Direitos Humanos, como no 
+caso da Favela Nova Brasília/RJ, é fundamento suficiente para o deslocamento de competência para a Justiça 
+Federal, ante o inegável interesse da União; 
+(D) de acordo com o entendimento do Superior Tribunal de Justiça, é sempre necessário, entre outros 
+pressupostos, haver evidência de que os órgãos do sistema estadual não mostram condições de seguir no 
+desempenho da função de apuração, processamento e julgamento do caso com a devida isenção; 
+(E) embora largamente verificado na realidade judiciária, o incidente de deslocamento de competência impõe 
+uma exceção à regra geral de competência relativa e somente poderia ser efetuado em situações 
+excepcionalíssimas. 
+GABARITO: D 
+ 
+(TRF – 2ª REGIÃO – JUIZ FEDERAL SUBSTITUTO- 2017)   Analise as assertivas sobre a competência penal e, 
+depois, marque a opção correta: 
+I - A conexão entre crimes da competência da Justiça Federal e da Estadual não enseja a reunião dos feitos; 
+II — São requisitos para o deferimento do incidente de deslocamento de competência para a Justiça Federal 
+a grave violação de direitos humanos, a necessidade de assegurar o cumprimento, pelo Brasil, de obrigações 
+decorrentes de tratados internacionais e a incapacidade de o estado membro, por suas instituições e 
+autoridades, levar a cabo, em toda a sua extensão, a persecução penal. 
+III - Se cometidos durante o horário de expediente, compete à Justiça Federal julgar os delitos praticados por 
+funcionário público federal. 
+(a)Apenas a assertiva I está correta. 
+(b)Apenas a assertiva II está correta. 
+(c)Apenas a assertiva III está correta 
+(d)Todas as assertivas estão corretas.  
+(e)Apenas as assertivas II e III estão corretas 
+Gabarito: B 
+ 
+8.3.7. Crimes Contra a Organização do Trabalho. 
+ 
+
+ 
+ 
+33 
+www.g7juridico.com.br 
+CF/88. 
+Art. 109 (...) 
+VI - os crimes contra a organização do trabalho e, nos casos determinados por lei, contra o sistema financeiro 
+e a ordem econômico-financeira; 
+ 
+Os crimes contra a organização do trabalho estão previstos entre os arts. 197 a 207 do CP e são julgados pela 
+Justiça Estadual (interpretação restritiva). A competência será da Justiça Federal quando houver lesão coletiva 
+aos direitos dos trabalhadores. 
+ 
+Súmula 115 do TFR: compete à Justiça Federal processar e julgar os crimes contra a organização do trabalho, 
+quando tenham por objeto a organização geral do trabalho ou direitos dos trabalhadores considerados 
+coletivamente. 
+ 
+Exemplo: o crime do art. 149 do CP - redução à condição análoga à de escravo = competência da Justiça 
+Federal. 
+ 
+CP. 
+Aliciamento de trabalhadores de um local para outro do território nacional 
+Art. 207 - Aliciar trabalhadores, com o fim de levá-los de uma para outra localidade do território nacional: 
+Pena - detenção de um a três anos, e multa.  (Redação dada pela Lei nº 9.777, de 29.12.1998) 
+§ 1º Incorre na mesma pena quem recrutar trabalhadores fora da localidade de execução do trabalho, dentro 
+do território nacional, mediante fraude ou cobrança de qualquer quantia do trabalhador, ou, ainda, não 
+assegurar condições do seu retorno ao local de origem.   (Incluído pela Lei nº 9.777, de 29.12.1998) 
+§ 2º A pena é aumentada de um sexto a um terço se a vítima é menor de dezoito anos, idosa, gestante, 
+indígena ou portadora de deficiência física ou mental.  (Incluído pela Lei nº 9.777, de 29.12.1998) 
+ 
+CP. 
+Redução a condição análoga à de escravo 
+Art. 149. Reduzir alguém a condição análoga à de escravo, quer submetendo-o a trabalhos forçados ou a 
+jornada exaustiva, quer sujeitando-o a condições degradantes de trabalho, quer restringindo, por qualquer 
+meio, sua locomoção em razão de dívida contraída com o empregador ou preposto: (Redação dada pela Lei 
+nº 10.803, de 11.12.2003) 
+
+ 
+ 
+34 
+www.g7juridico.com.br 
+Pena - reclusão, de dois a oito anos, e multa, além da pena correspondente à violência. (Redação dada pela 
+Lei nº 10.803, de 11.12.2003) 
+§ 1º Nas mesmas penas incorre quem: (Incluído pela Lei nº 10.803, de 11.12.2003) 
+I – cerceia o uso de qualquer meio de transporte por parte do trabalhador, com o fim de retê-lo no local de 
+trabalho; (Incluído pela Lei nº 10.803, de 11.12.2003) 
+II – mantém vigilância ostensiva no local de trabalho ou se apodera de documentos ou objetos pessoais do 
+trabalhador, com o fim de retê-lo no local de trabalho. (Incluído pela Lei nº 10.803, de 11.12.2003) 
+§ 2º A pena é aumentada de metade, se o crime é cometido: (Incluído pela Lei nº 10.803, de 11.12.2003) 
+I – contra criança ou adolescente; (Incluído pela Lei nº 10.803, de 11.12.2003) 
+II – por motivo de preconceito de raça, cor, etnia, religião ou origem. (Incluído pela Lei nº 10.803, de 
+11.12.2003) 
+DPF/2021 (CESPE/CEBRASPE) - Considerando a posição dos tribunais superiores em relação à competência 
+criminal, julgue os itens subsequentes.  
+90. Compete à justiça federal processar e julgar o crime de redução à condição análoga à de escravo.  
+91. Em regra, cabe à justiça federal processar e julgar os crimes contra o meio ambiente.  
+92. Compete à justiça federal processar e julgar o crime de disponibilizar ou adquirir material pornográfico 
+que envolva criança ou adolescente praticado por meio de troca de informações privadas, como, por exemplo, 
+conversas via aplicativos de mensagens ou chat nas redes sociais. 
+GABARITO: 
+90: C 
+91: E 
+92: E 
+ 
+8.3.8. Crimes Contra o Sistema Financeiro e a Ordem Econômico-financeira (CF/88, art. 109, VI, “in fine”). 
+ 
+CF Art. 109 (...) 
+VI - os crimes contra a organização do trabalho e, nos casos determinados por lei, contra o sistema financeiro 
+e a ordem econômico-financeira; 
+ 
+Os crimes contra o sistema financeiro e contra a ordem econômico-financeira são julgados pela Justiça Federal 
+apenas nos casos determinados em lei.  
+ 
+
+ 
+ 
+35 
+www.g7juridico.com.br 
+1) Lei 1.521/51: trata dos crimes contra a economia popular - por ser silente em relação à competência, os 
+crimes nela previstos são julgados pela Justiça Estadual.  
+ 
+Súmula 498 do STF: “Compete à justiça dos estados, em ambas as instâncias, o processo e o julgamento dos 
+crimes contra a economia popular.” 
+ 
+2) Lei 7.492/86: trata dos crimes contra o sistema financeiro nacional e possui previsão expressa em relação 
+à competência da Justiça Federal.  
+ 
+Lei 7.492/86 
+Art. 26. A ação penal, nos crimes previstos nesta lei, será promovida pelo Ministério Público Federal, perante 
+a Justiça Federal. 
+ 
+Obs. 1: Lei n. 14.478, de 21 de dezembro de 2022 (vigência 180 dias após sua publicação oficial): dispõe sobre 
+a prestação de serviços de ativos virtuais; altera o Código Penal para prever o crime de fraude com a utilização 
+de ativos virtuais, valores mobiliários ou ativos financeiros (CP, art. 171-A), e altera a Lei que define os crimes 
+contra o sistema financeiro nacional e a Lei de lavagem de capitais;  
+ 
+Código Penal 
+Art. 171-A. Organizar, gerir, ofertar ou distribuir carteiras ou intermediar operações que envolvam ativos 
+virtuais, valores mobiliários ou quaisquer ativos financeiros com o fim de obter vantagem ilícita, em prejuízo 
+alheio, induzindo ou mantendo alguém em erro, mediante artifício, ardil ou qualquer outro meio fraudulento. 
+(Incluído pela Lei n. 14.478, de 21 de dezembro de 2022).  
+Pena – reclusão, de 4 (quatro) a 8 (oito) anos, e multa.  
+ 
+- 1ª corrente: o art. 171-A do CP prevê crime contra o sistema financeiro nacional, que é de competência da 
+Justiça Federal. 
+ 
+- 2ª corrente: o art. 171-A do CP não prevê um crime contra o sistema financeiro nacional e sim crime contra 
+o patrimônio - ele não foi inserido na Lei 7.492/86 e, por consequência, é de competência da Justiça Estadual. 
+ 
+ 
+
+ 
+ 
+36 
+www.g7juridico.com.br 
+3) Lei 8.137/90:  
+- Os crimes contra a relação de consumo e contra a ordem econômica são de competência da Justiça Estadual; 
+ 
+- Nos crimes contra a ordem tributária, a competência depende da natureza do tributo. 
+ 
+4) Lei 8.176/91: trata dos crimes de venda de combustível adulterado - competência da Justiça Estadual 
+independentemente da fiscalização realizada pela Agência Nacional de Petróleo. 
+  
+5) Lei 9.613/98: trata dos crimes de lavagem de capitais. 
+- Regra: competência da Justiça Estadual; 
+ 
+30º Concurso Procurador da República (2022). Os juízes federais são competentes para julgar: 
+a. Os crimes políticos e as infrações penais praticadas em detrimento de bens, serviços ou interesse da União, 
+de suas entidades autárquicas, empresas públicas e sociedades de economia mista de que participe, excluídas 
+as contravenções e ressalvada a competência da Justiça Militar e da Justiça Eleitoral; 
+b. Os crimes dolosos contra a vida praticados por e contra servidores públicos federais, o tráfico internacional 
+de pessoas e drogas, os crimes contra o patrimônio da Caixa Econômica Federal, não contra o Banco do Brasil; 
+c. Os crimes praticados por ou contra indígenas, os crimes praticados contra empresa pública da União, os 
+delitos cometidos a bordo de navios e aeronaves, em situação de deslocamento internacional, o 
+armazenamento, venda e compartilhamento de material pornográfico infantil em sites sediados no exterior; 
+d. Os crimes contra a organização do trabalho e, nos casos determinados por lei, contra o sistema financeiro 
+e a ordem econômico-financeira, o tráfico internacional de armas, pessoas e drogas, e delitos contra a vida 
+quando conexos com crimes da competência da justiça federal. 
+Gabarito: D 
+ 
+(CESPE –DEFENSOR PÚBLICO FEDERAL – DPU-2017) Em cada um do item seguinte é apresentada uma situação 
+hipotética, seguida de uma assertiva a ser julgada à luz das disposições constitucionais e legais a respeito de 
+competência. 
+  
+Ricardo foi denunciado pela prática do crime de lavagem de capitais provenientes do tráfico internacional de 
+drogas. Nessa situação, o crime de lavagem de capitais será processado e julgado pela justiça federal, haja 
+vista a competência constitucional do crime antecedente. 
+
+ 
+ 
+37 
+www.g7juridico.com.br 
+Gabarito: Certo 
+ 
+8.3.9. Crimes Cometidos a Bordo de Navios e Aeronaves (CF/88, art. 109, IX). 
+Competência da Justiça Federal para julgar crimes a bordo de navios e aeronaves.  
+ 
+- Conceitos.  
+Navio: embarcação de grande porte e que seja capaz de circular em alto-mar. 
+A bordo: deve ser entendido como crime praticado no interior do navio. 
+Aeronave: Lei 7.565/86, art. 106, “caput”. 
+ 
+Lei 7.565/86. 
+Art. 106. “Considera-se aeronave todo aparelho manobrável em voo, que possa sustentar-se e circular no 
+espaço aéreo, mediante reações aerodinâmicas, apto a transportar pessoas ou coisas.” 
+ 
+Compete à Justiça Estadual o julgamento de crimes ocorridos a bordo de balões de ar quente tripulados. 
+Explica-se: os aeróstatos (balões e dirigíveis) não são manobráveis, mas apenas controlados em voo, já que 
+são guiados pela corrente de ar. De outro lado, sua sustentação não ocorre por reações aerodinâmicas, mas 
+por impulsão estática, decorrente do aquecimento do ar ao seu redor, tornando-o menos denso, o que os faz 
+subir e alçar voo. Logo, não podem ser tratados como aeronave à luz do art. 106 do Código Brasileiro de 
+Aeronáutica. Nessa linha: STJ, 3ª Seção, CC 143.400/SP, Rel. Min. Ribeiro Dantas, j. 24/04/2019, DJe 
+15/05/2019. 
+ 
+8.3.10. Crimes Praticados por (ou contra) indígenas 
+ 
+CF 
+Art. 109. ”Aos juízes federais compete processar e julgar: 
+(...) 
+XI -  a disputa sobre direitos indígenas.” 
+ 
+O crime em questão será de competência da Justiça Federal quando envolver a disputa de direitos indígenas. 
+ 
+
+ 
+ 
+38 
+www.g7juridico.com.br 
+Exemplo: indígena morto em ponto de ônibus - competência da justiça comum; tentativa de exterminar uma 
+etnia - competência da Justiça Federal.  
+ 
+Súmula n. 140 do STJ: “Compete à Justiça Comum Estadual processar e julgar crime em que o indígena figure 
+como autor ou vítima. 
+ 
+CF/88. 
+Art. 231. São reconhecidos aos índios sua organização social, costumes, línguas, crenças e tradições, e os 
+direitos originários sobre as terras que tradicionalmente ocupam, competindo à União demarcá-las, proteger 
+e fazer respeitar todos os seus bens. 
+ 
+- Genocídio contra índios: Lei 2.889/56:  
+O genocídio não é crime doloso contra a vida - o bem jurídico por ele tutelado é a existência de um grupo 
+nacional étnico, racial ou religioso. Por esse motivo, ele é julgado por juiz singular. 
+O genocídio praticado contra índios é de competência de juiz singular federal (exemplo: fazendeiros que se 
+juntam para exterminar os índios). 
+ 
+Contudo, se o extermínio dos índios é realizado por meio de homicídio doloso, o crime de homicídio não é 
+absorvido pelo crime de genocídio e o agente responde pelo homicídio doloso em concurso material com o 
+crime de genocídio - o crime é de homicídio é competência do Tribunal do Júri e exerce força atrativa em 
+relação ao crime de genocídio, ou seja, ambos são julgados pelo Tribunal do Júri Federal. 
+ 
+-Quilombolas 
+- No que diz respeito aos quilombolas, é firme a jurisprudência no sentido de que compete à Justiça Estadual 
+processar e julgar causa quando não se verifica, da atuação de indiciado que se autodeclara quilomobola, 
+disputa alguma por terra quilombola ou interesse da comunidade na ação delituosa. Não por outro motivo, 
+em caso concreto envolvendo a prática dos crimes de posse irregular de arma de fogo e pesca ilegal, por 
+indivíduo que se autodeclarou quilombola, sem envolver, porém, qualquer disputa por terra quilombola ou 
+interesse da referida comunidade na ação delituosa, a 3ª Seção do STJ (CC 192.658/RO, Rel. Min. Laurita Vaz, 
+j. 10.05.2023, DJe 16.05.2023) deliberou pelo reconhecimento da competência da Justiça Estadual para julgar 
+a demanda. 
+
+ 
+ 
+39 
+www.g7juridico.com.br 
+Enquanto no período da escravidão o termo referia-se a escravos africanos e afrodescendentes que fugiram 
+dos engenhos de cana-de-açúcar, fazendas e pequenas propriedades para formar pequenos vilarejos 
+chamados quilombos, contemporaneamente refere-se aos descendentes desses povos escravizados, que 
+vivem em comunidades rurais, suburbanas e urbanas caracterizadas pela agricultura de subsistência e por 
+manifestações culturais que têm forte vínculo com o passado africano. 
+ 
+ 
+8.3.11. Conexão e Continência entre Crime “Federal” e Crime “Estadual”. 
+- Crime federal + crime estadual, mesmo que doloso contra a vida = competência da Justiça Federal;  
+ 
+Súmula 122 do STJ: compete à Justiça Federal o processo e julgamento unificado dos crimes conexos de 
+competência federal e estadual, não se aplicando a regra do Art. 78, II, "a", do Código de Processo Penal. 
+ 
+CPP. 
+Art. 78. Na determinação da competência por conexão ou continência, serão observadas as seguintes regras: 
+(Redação dada pela Lei nº 263, de 23.2.1948) 
+(...) 
+Il - no concurso de jurisdições da mesma categoria: (Redação dada pela Lei nº 263, de 23.2.1948) 
+ 
+Reconhecendo a competência da Justiça Federal para o processo e julgamento de crime de roubo armado 
+contra agência dos correios, crime de competência da Justiça Federal, conexo a tentativa de homicídio contra 
+policiais militares: STJ, 3ª Seção, CC 165.117/RS, Rel. Min. Ribeiro Dantas, j. 23/10/2019, DJe 30/10/2019. 
+ 
+(MPE- PROMOTOR DE JUSTIÇA SUBSTITUTO –MP/SP – 2017) Assinale a alternativa correta. 
+(A) 
+A competência jurisdicional só será determinada pelo domicílio do réu quando desconhecido o lugar 
+da infração. 
+(B) 
+Em homicídio praticado em coautoria, por pessoa com prerrogativa de função estabelecida pela 
+Constituição Federal e outra sem foro privilegiado, a continência importa em unidade do processo e 
+prorrogação da competência do Tribunal do Júri. 
+(C) 
+A Justiça Federal é competente para o processo e julgamento unificado dos crimes conexos de 
+competência federal e estadual, ainda que a pena aplicada ao crime de competência estadual seja mais grave. 
+
+ 
+ 
+40 
+www.g7juridico.com.br 
+(D) 
+Na hipótese de crimes conexos, o juiz que decretar a prisão preventiva de um dos acusados fica, em 
+face da prevenção, competente para a apreciação de todos os crimes, independentemente do número de 
+infrações cometidas. 
+(E) 
+No caso de crime continuado, com diversos processos em andamento, o juiz prevento deverá avocar 
+os demais, sendo nula qualquer sentença proferida por outro juízo, ainda que definitiva. 
+Gabarito: C 
+ 
+(PGR –PROCURADOR DA REPÚBLICA – 2013)  ASSINALE A ALTERNATIVA CORRETA: 
+(a) Não obstante evidente conexão entre crimes de competência da Justiça Federal e contravenções penais, 
+compete à Justiça Estadual julgar acusado da contravenção penal, devendo haver desmembramento da 
+persecução penal; 
+(b) Pessoa condenada na Justiça Estadual é transferida de presídio estadual para presídio federal. A 
+competência para a execução penal permanece na Justiça Estadual; 
+(c) A competência para julgamento de crimes ambientais é, em regra, da Justiça Federal, com exceção 
+daqueles cometidos em terras indígenas; 
+(d) Segundo a Lei n. 9.613/98, os crimes de lavagem de capitais não têm persecução penal na Justiça Estadual. 
+Gabarito: A 
+ 
+9. COMPETÊNCIA DA JUSTIÇA ESTADUAL. 
+Possui natureza residual. 
+ 
+ 

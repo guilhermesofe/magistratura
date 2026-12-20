@@ -1,0 +1,1086 @@
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+DISCIPLINAS COMPLEMENTARES 
+DIREITO URBANÍSTICO 
+THIAGO MARRARA 
+AULA 1 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Tema: Município, cidade, direito urbanístico, Estatuto da Cidade, instrumentos de política urbana 
+ 
+Sumário 
+MUNICÍPIO 
+ZONA RURAL E ZONA URBANA 
+CIDADE  
+DIREITO URBANÍSTICO  
+COMPETÊNCIAS URBANÍSTICAS 
+SÚMULAS VINCULANTES  
+NORMAS CONSTITUCIONAIS MATERIAIS 
+ESTATUTO DA CIDADE 
+DIREITO ÀS CIDADES SUSTENTÁVEIS 
+PLANEJAMENTO: DEFINIÇÃO 
+PLANO DIRETOR 
+ELABORAÇÃO DO PLANO DIRETOR 
+GESTÃO DEMOCRÁTICA 
+INSTRUMENTOS DE POLÍTICA URBANA 
+PEUC  
+CONSÓRCIO IMOBILIÁRIO 
+IPTU PROGRESSIVO 
+DESAPROPRIAÇÃO SANCIONATÓRIA 
+EIV 
+OUC 
+DIREITOS DE CONSTRUIR 
+DIREITO DE SUPERFÍCIE 
+DIREITO DE PREEMPÇÃO 
+USUCAPIÃO ESPECIAL 
+CUEM – CONCESSÃO DE USO ESPECIAL PARA FINS DE MORADIA 
+ 
+BLOCO 01 
+ 
+MUNICÍPIO 
+ 
+
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+Conceito jurídico-político-administrativo: 
+ 
+Trata-se de ente político local, pessoa jurídica de direito público interno, que constitui uma esfera federativa própria 
+desde 1988 (art. 1º e 18 da CF).  
+ 
+Art. 18. A organização político-administrativa da República Federativa do Brasil compreende a União, os Estados, o 
+Distrito Federal e os Municípios, todos autônomos, nos termos desta Constituição. 
+ 
+Distrito Federal não é dividido em municípios e também não é uma quarta esfera federativa. O DF tem tratamento 
+jurídico próprio na Constituição Federal. É algo muito parecido com cidade-estado. 
+ 
+Município goza de autonomia federativa: 
+ 
+Pilares: autogoverno, autolegislação, autoadministração e auto-organização.  
+ 
+É regido por lei orgânica própria (art. 29 da CF) – cumpre a função de fonte mais relevante do direito local. 
+ 
+É competente para tratar de assuntos de interesse local – rol de competências municipais (art. 30 da CF). 
+ 
+Redação da CF 1988 ocasionou a “farra das emancipações” 
+ 
+Em 1980, Brasil tinha 3.974; 
+Em 1991, Brasil tinha 4.491; 
+Em 2000, Brasil tinha 5.507; 
+Em 2007, Brasil tinha 5.564. 
+ 
+Art. 18, § 4º da CF (conforme EC 15/1996) prevê criação, incorporação, fusão, desmembramento de Municípios sob 
+4 condições: 
+ 
+1) Estudo de Viabilidade Municipal, feito e publicado cf. lei federal (EC 15); 
+ 
+2) Consulta à população dos Municípios envolvidos por plebiscito (EC 15; art. 5º da Lei 9.709/1998); 
+ 
+ ADI 2650 julgada em 2011 inclui no conceito “toda a população afetada pela modificação territorial, o que, 
+no caso de desmembramento, deve envolver tanto a população do território a ser desmembrado quanto 
+a do território remanescente”; 
+ 
+3) Lei estadual e 
+ 
+4) Dentro do período estabelecido por lei complementar federal (EC 15) – esta condição buscava conter a “farra 
+das emancipações”. Até hoje a lei complementar federal não foi editada. 
+ 
+ZONA RURAL E ZONA URBANA 
+ 
+Município se divide, de modo geral, em duas áreas: 
+o Zona rural e Zona urbana. 
+o A diferenciação é estabelecida pela “lei de perímetro urbano” local – cada município deve ter uma lei de 
+perímetro aprovada pelo legislativo local. 
+ 
+A lei de perímetro constitui instrumento normativo essencial para a definição das normas incidentes 
+sobre determinada propriedade. 
+o Desde 2012, essa lei é tratada no art. 42-B do Estatuto da Cidade. 
+o Dentro dessas grandes zonas, há macrozonas e zonas de uso e ocupação. 
+
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+ 
+A distinção é importante para estabelecer competências, função social, instrumentos de restrição da propriedade, 
+regras de parcelamento do solo e outras normas ambientais e normas urbanísticas. 
+ 
+Zona urbana: CTN 
+ 
+Importante: A definição da zona urbana não depende apenas dos requisitos do Estatuto da Cidade. 
+ 
+Para alguns ramos do direito, a consideração do que é urbano ou rural depende de requisitos específicos. 
+ 
+Por exemplo, para cobrança do IPTU, considera-se zona urbana, pelo art. 32, § 1º, CTN, apenas a área que tiver o 
+mínimo de dois dos seguintes elementos: meio-fio ou calçamento (com drenagem de águas), abastecimento de água, 
+esgoto, rede de iluminação, escola primária ou posto de saúde a distância máxima de 3km do imóvel. 
+ 
+Não basta que o imóvel esteja dentro da lei de perímetro urbano para fins tributários. Para que se caracterize como 
+zona urbana sob esse aspecto, é necessário o cumprimento dos requisitos específicos previstos no art. 32, §1º, do CTN. 
+ 
+CIDADE  
+ 
+Conceito extrajurídico: diferentemente do Município, a cidade configura um espaço marcado por:  
+ 
+(i) 
+Aglomeração populacional;  
+(ii) 
+Cultura própria;  
+(iii) 
+Atividades econômicas típicas; 
+(iv) 
+Propriedades urbanas e bens do domínio urbano (infraestruturas e mobiliário).  
+ 
+Nem a Constituição, nem a legislação definem a cidade.  
+ 
+No entanto, o Estatuto da Cidade aponta, como diretriz da política urbanística, a garantia do direito a 
+cidades sustentáveis. 
+ 
+Esse conceito é definido como o direito à terra urbana, à moradia, ao saneamento ambiental, à infraestrutura urbana, 
+ao transporte e aos serviços públicos, ao trabalho e ao lazer, para as presentes e futuras gerações. 
+ 
+Cidade formal e informal 
+ 
+ 
+ 
+
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+No contexto da cidade informal, fala-se em regularização. A Regularização Fundiária Urbana (REURB) é uma das 
+modalidades de regularização existentes, voltada especificamente para o ordenamento de áreas urbanas. 
+ 
+Componentes da cidade 
+ 
+A cidade pode ser dividida em dois componentes espaciais: 
+ 
+1) O lote (propriedade urbana): áreas para ocupação específica por certos proprietários. 
+ 
+o DEFINIÇÃO LEGAL: Lote é “o terreno servido de infraestrutura básica cujas dimensões atendam aos índices 
+urbanísticos definidos pelo plano diretor ou lei municipal para a zona em que se situe” (art. 2º, § 4º Lei 6.766). 
+ 
+o Lote é: imóvel autônomo ou unidade imobiliária em condomínio de lotes. 
+ 
+2) O domínio público urbano: 
+ 
+o Bens públicos ou privados para integração, circulação e provimento de serviços – ruas, avenidas, praças, 
+parques municipais, canteiros centrais, calçadas. 
+ 
+o Nele se situam os equipamentos urbanos, definidos pela Lei 6.766/1976 como “equipamentos públicos de 
+abastecimento de água, serviços de esgotos, energia elétrica, coletas de águas pluviais, rede telefônica e gás 
+canalizado” (art. 5º, parágrafo único). 
+ 
+Objetivo do direito urbanístico  
+ 
+O Direito Urbanístico tem como foco a cidade, enquanto o Direito Municipal cuida do município como ente federativo. 
+O Direito Municipal abrange temas como tributos municipais, organização dos poderes políticos e atuação dos agentes 
+públicos. Já o Direito Urbanístico trata do planejamento e do desenvolvimento urbano, dos processos de urbanização 
+e das funções urbanísticas, como mobilidade, acessibilidade, infraestrutura, iluminação pública, entre outras 
+ 
+Direito urbanístico geral:  
+o Conceitos fundamentais e princípios; 
+o Competências legislativas e executivas; 
+o Diretrizes nacionais desenvolvimento urbano; 
+o Normas gerais de planejamento urbano; 
+o Função social do lote e do domínio urbano; 
+o Instrumentos nacionais de direito urbanístico. 
+ 
+Direito urbanístico especial: 
+o Política nacional de mobilidade; 
+o Política nacional de acessibilidade; 
+o Política de proteção do patrimônio histórico; 
+o Política de habitação e regularização fundiária 
+o Política de saneamento básico etc. 
+ 
+Evolução legislativa  
+ 
+Antecedentes: Tombamento (DL 25), Desapropriação ordinária (DL3.365), Estatuto da terra (4.504) etc. 
+ 
+1979 - Lei de Parcelamento do Solo (6.766) 
+1988 - Normas constitucionais sobre a ordem urbanística 
+1997 - Código de Trânsito Brasileiro (9.503) 
+
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+2000 - Lei de Acessibilidade Urbana (10.098) 
+2001 - Estatuto da Cidade (10.257) 
+2005 - Lei de Consórcios Públicos (11.107) 
+2007 - Lei de Saneamento Básico (11.445) 
+2009 - Lei de Regularização Fundiária e MCMV (11.977) 
+2010 - Lei de Resíduos Sólidos (12.305) 
+2012 - Lei de Mobilidade Urbana (12.587) 
+2012 - Lei da Política Nacional de Defesa Civil (12.608) 
+2015 - Estatuto da Metrópole (13.089) 
+2017 - Nova Lei de regularização fundiária (13.465) 
+2020 - Reforma do Marco do Saneamento (14.026) 
+2022 - Lei das Associações de Municípios (14.341) 
+2023 - Nova Lei do MCMV (14.620) 
+ 
+BLOCO 02 
+ 
+COMPETÊNCIAS URBANÍSTICAS 
+ 
+Competências legislativas: 
+ 
+o Art. 24, inciso I, CF: União edita normas gerais (competência concorrente). 
+ 
+o Art. 24, § 2º e § 3º, CF: Estados editam normas legais nos limites das normas gerais da União.  
+ 
+o Art. 18 e art. 25, § 3º, CF: Estados editam leis de formação de Municípios e criação de unidades regionais.  
+ 
+o Art. 30, incisos I e II, CF: Municípios legislam sobre assuntos de interesse local e suplementam legislação 
+federal e estadual.  
+ 
+ 
+IMPORTANTE: teoria da preponderância do interesse local – muitos assuntos podem interessar, ao 
+mesmo tempo, a diferentes entes federativos (por exemplo, aeroportos). Para determinar se o 
+Município tem competência para legislar sobre determinada matéria, é necessário verificar se, no caso 
+concreto, o interesse local prevalece sobre os demais. 
+ 
+o Art. 182, § 1º, CF: Município aprova plano diretor por meio de lei – trata-se da lei de ordenação de seu 
+desenvolvimento urbano (não confundir Estatuto da Cidade com o Plano Diretor). 
+ 
+Competências para diretrizes: 
+ 
+o Art. 21, inciso XX CF: Cabe à União "instituir diretrizes para o desenvolvimento urbano, inclusive habitação, 
+saneamento básico e transportes urbanos". 
+ 
+o Art. 182. A política de desenvolvimento urbano, executada pelo Poder Público municipal, conforme diretrizes 
+gerais fixadas em lei, tem por objetivo ordenar o pleno desenvolvimento das funções sociais da cidade e 
+garantir o bem-estar de seus habitantes. 
+ 
+Diretriz é norma básica.       
+ 
+Competências materiais (ou executórias): 
+ 
+o Art. 21, inciso IX: União executa planos nacionais e regionais de ordenação do território; 
+ 
+
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+o Art. 23, inciso III: todos os entes devem proteger patrimônio cultural, histórico, paisagens; 
+ 
+o Art. 23, inciso VI: todos devem proteger o ambiente e combater a poluição. 
+ 
+o Art. 21, inciso IX: União executa planos nacionais e regionais de ordenação do território; 
+ 
+o Art. 23, inciso III: todos os entes devem proteger patrimônio cultural, histórico, paisagens; 
+ 
+o Art. 23, inciso VI: todos devem proteger o ambiente e combater a poluição. 
+ 
+O art. 23 da Constituição Federal prevê as competências comuns, ou seja, aquelas atribuídas simultaneamente à 
+União, aos Estados, ao Distrito Federal e aos Municípios. Isso significa que, embora existam competências 
+administrativas exclusivas de cada ente federativo, há também matérias cuja execução é compartilhada entre todos, 
+impondo atuação conjunta e cooperativa na sua implementação. 
+ 
+Na competência comum, todos esses entes devem atuar nessas áreas, de forma cooperativa, para alcançar os objetivos 
+estabelecidos. 
+ 
+Atenção: não se deve confundir competência administrativa com competência legislativa. A competência 
+administrativa refere-se à execução de políticas públicas, à prestação de serviços e à atuação prática do Estado, 
+enquanto a competência legislativa diz respeito à elaboração de normas jurídicas. 
+ 
+Competências específicas:  
+ 
+ 
+ 
+SÚMULAS VINCULANTES  
+ 
+O STF possui diversas decisões relevantes no campo do Direito Urbanístico. Neste momento do estudo, merecem 
+destaque as seguintes Súmulas Vinculantes: 
+ 
+Exemplos de conflitos sobre competência local: 
+ 
+Súmula Vinculante 49: Ofende o princípio da livre concorrência lei municipal que impede a instalação de 
+estabelecimentos comerciais do mesmo ramo em determinada área. 
+ 
+Súmula Vinculante 38: É competente o Município para fixar o horário de funcionamento de estabelecimento 
+comercial. 
+ 
+Atenção: a Súmula Vinculante nº 38 foi editada antes da promulgação da Lei de Liberdade Econômica (Lei nº 
+13.874/2019), a qual trouxe diversas normas relevantes para o Direito Urbanístico, inclusive sobre o exercício de 
+atividades econômicas em horários noturnos. 
+ 
+
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+Assim, ao interpretar e aplicar a referida súmula, é fundamental considerar a nova realidade normativa introduzida 
+pela Lei de Liberdade Econômica, que fortalece a autonomia privada e impõe limites à intervenção estatal na livre 
+iniciativa. 
+ 
+NORMAS CONSTITUCIONAIS MATERIAIS 
+ 
+1) Propriedade e reconhecimento da função social  
+o Art. 5º, inciso XXII e art. 5º, inciso XXIII da Constituição – toda propriedade deve cumprir com a função social. 
+o Reconhecem a propriedade e exigem a função social. 
+o Porém, Constituição não define o conteúdo da função social – em última instância, quem vai definir a função 
+social da propriedade urbana é o próprio Município, por meio de seu Plano Diretor e outras leis de direito 
+urbanístico. 
+o Código Civil apenas a descreve de maneira genérica.  
+ 
+Art. 1.228, § 1º: o direito de propriedade deve ser exercido em consonância com as suas finalidades 
+econômicas e sociais e de modo que sejam preservados, de conformidade com o estabelecido em lei 
+especial, a flora, a fauna, as belezas naturais, o equilíbrio ecológico e o patrimônio histórico e artístico, 
+bem como evitada a poluição do ar e das águas.   
+o Por isso, detalhamento necessita ser dado pela legislação urbanística e ambiental em grande parte.  
+ 
+Função social não se esgota na propriedade privada. 
+o Cidade também abrange domínio público urbano como conjunto de bens de uso comum do povo e bens 
+públicos de uso especial, além de certos bens particulares. 
+o O domínio urbano sustenta as funções urbanísticas de integração, de provimento e de mobilidade. 
+o Por essa razão, ainda que se trate de propriedade pública, também deve cumprir função social. 
+ 
+2) Desapropriações 
+o Desapropriação é a retirada da propriedade pelo Estado – forma de aquisição da propriedade pelo Estado. 
+o Pode ocorrer por (i) motivo de interesse público ou (ii) por razão punitiva frente ao descumprimento da função 
+social. 
+ 
+Todas as formas estão previstas na Constituição:  
+ 
+Art. 5º, inciso XXIV, desapropriações ordinárias – indenização justa, prévia e em dinheiro. 
+ 
+Art. 182, § 4º - desapropriação sancionatória urbana. 
+ 
+Art. 184 e 185 – desapropriação sancionatória rural. 
+ 
+Art. 243 - expropriação ou desapropriação confiscatória – o dispositivo constitucional trata de situações muito 
+graves em que não há indenização. 
+ 
+3) Direitos sociais urbanos (art. 6º da CF). 
+o Direito social à segurança;  
+o Direito social ao transporte (EC90/2015); 
+o Direito social à moradia (EC26/2000); 
+ 
+IMPORTANTE: moradia não se confunde com a propriedade! 
+o É possível a moradia sem propriedade; 
+o Assim como é possível a propriedade sem moradia. 
+ 
+4) Art. 182, § 4º da CF permite que o Município exija do proprietário do solo urbano não edificado, subutilizado ou 
+não utilizado, que promova seu adequado aproveitamento sob pena de, sucessivamente: 
+o Parcelamento ou edificação compulsórios; 
+o Imposto sobre a propriedade predial e territorial urbana progressivo no tempo; 
+o Desapropriação sancionatória urbana com pagamento mediante títulos da dívida pública em até dez anos 
+(parcelas anuais, iguais ou sucessivas).  
+ 
+
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+5) Art. 183 da CF prevê usucapião especial e concessão de uso para fins de moradia. 
+o Para quem ocupe área urbana de até 250 m2, por cinco anos, ininterruptamente e sem oposição, utilizando-a 
+para sua moradia ou de sua família, desde que não seja proprietário de outro imóvel urbano ou rural. 
+o § 3º reconhece imprescritibilidade do imóvel urbano público 
+o Por isso, § 1º reconhece a concessão de uso especial para fins de moradia (CUEM). 
+ 
+BLOCO 03 
+ 
+ESTATUTO DA CIDADE 
+ 
+Fundamentos Constitucionais 
+ 
+O Estatuto da Cidade (Lei 10.257, de 10 de julho de 2001) é lei nacional que regulamenta os art. 182 e 183 da 
+Constituição Federal. 
+ 
+Fundamenta-se no art. 24, inciso I, e no art. 21, inciso XX da Constituição, que garante ao Congresso competência para 
+editar normas gerais de direito urbanístico e diretrizes de desenvolvimento urbano. 
+ 
+Estados podem editar normas para suas realidades, mas sem violar normas gerais ou normas sob competência 
+exclusiva da União. Municípios também podem complementar as normas gerais (art. 30, inciso II). A ADPF 672 tratou 
+da competência local durante a pandemia. 
+ 
+Estrutura do Estatuto da Cidade 
+ 
+1) Diretrizes Gerais (art. 1º a 3º) 
+2) Dos Instrumentos da Política Urbana (art. 4º a 38) 
+3) Do Plano Diretor (art. 39 a 42) 
+4) Da Gestão Democrática da Cidade (art. 43 a 45) 
+5) Disposições Gerais (art. 46 a 58) 
+ 
+Diretrizes do Desenvolvimento urbano 
+ 
+O artigo 2º do Estatuto da Cidade traça diretrizes que norteiam as políticas urbanas de ordenação das funções sociais 
+da cidade e da propriedade urbana  
+ 
+O que seriam diretrizes? Ausência de esclarecimento na teoria do direito. Podem ser chamadas de “normas básicas”. 
+ 
+Elas atingem e orientam tanto o Legislativo, quanto o Executivo e o Judiciário, nas esferas federal, estaduais e 
+municipais. 
+ 
+Conteúdo das diretrizes (art. 2º do ECID) 
+ 
+• 
+Função social da cidade (I e V) 
+• 
+Cooperação política (III) 
+• 
+Gestão democrática (II e XIII) 
+• 
+Redução de desigualdades (IV e XIV) 
+• 
+Divisão de benefícios e ônus (IX e X) 
+• 
+Controle de uso do solo (VI) 
+• 
+Proteção ambiental (IV, XII e XIII) 
+• 
+Planejamento (IV) 
+• 
+Integração urbano-rural (VII) 
+ 
+
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+O artigo 2º passará a vigorar, a partir do dia 7 de abril de 2026, com o acréscimo do seguinte inciso: 
+ 
+XXI – adequada construção, instalação, sinalização, higienização e conservação dos equipamentos públicos e privados 
+de uso coletivo, com vistas à prevenção de acidentes e à proteção da saúde dos usuários. 
+ 
+DIREITO ÀS CIDADES SUSTENTÁVEIS 
+ 
+Uma das diretrizes mais relevantes consta do art. 2º, inciso I do ECID e se refere ao direito a cidades sustentáveis nos 
+seguintes termos: 
+ 
+I – garantia do direito a cidades sustentáveis, entendido como o direito à terra urbana, à moradia, ao saneamento 
+ambiental, à infraestrutura urbana, ao transporte e aos serviços públicos, ao trabalho e ao lazer, para as presentes e 
+futuras gerações 
+ 
+Dispositivo reconhece a sustentabilidade urbana nos sentidos:  
+ 
+(i) 
+material (avanços em vários campos) e  
+(ii) 
+temporal, como proteção transgeracional. 
+ 
+A ideia de sustentabilidade envolve dois componentes fundamentais: material e temporal. 
+ 
+Do ponto de vista material, só se pode falar em sustentabilidade quando uma política pública é capaz de promover 
+avanços simultâneos nas dimensões social, econômica e ambiental. Não basta atender apenas a um desses aspectos; 
+é necessário buscar o equilíbrio entre os três. 
+ 
+Já o componente temporal da sustentabilidade exige que as políticas públicas não se limitem a maximizar os 
+benefícios para a geração atual. É essencial que se garanta a preservação dos recursos para as gerações futuras, 
+assegurando que também elas possam viver com um mínimo de dignidade. 
+ 
+PLANEJAMENTO: DEFINIÇÃO 
+ 
+Na teoria geral, planejamento é conceito que abrange 4 elementos básicos: 
+o Realização de diagnósticos; 
+o Definição de visão de futuro, objetivos e metas; 
+o Definição de políticas, programas e ações; 
+o Avaliação e revisão frequentes. 
+ 
+Sistema de planejamento contém: 
+o Elementos objetivos (ações e atos) 
+o Elementos subjetivos (atores) 
+ 
+Planejamento territorial 
+ 
+Planejamento supralocal 
+o Nacional; estadual e metropolitano (PDUI). 
+ 
+Planejamento local 
+o Plano Diretor e Planos Microrregionais (OUC). 
+ 
+Planejamento setorial 
+o Mobilidade, saneamento, segurança pública etc. 
+ 
+
+ 
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+PLANO DIRETOR 
+ 
+Plano Diretor é um plano legal municipal – criado apenas por meio de lei – que guia o desenvolvimento da cidade e 
+sua relação com o rural. 
+ 
+Plano Diretor (PD): fundamentos 
+o Art. 30, VIII CF, art. 182, § 1º CF e   
+o Art. 4º, III, “a” e art. 39-42 do ECID. 
+ 
+Art. 30, CF. Compete ao Município: VIII - promover, no que couber, adequado ordenamento territorial, mediante 
+planejamento e controle do uso, do parcelamento e da ocupação do solo urbano. 
+ 
+Plano Diretor: obrigatoriedade 
+ 
+O Plano Diretor não é obrigatório para todos os Municípios brasileiros. A Constituição prevê uma situação de 
+obrigatoriedade e o Estatuto da Cidade a amplia para seis situações:  
+ 
+1) Municípios com mais de 20 mil habitantes (única hipótese prevista no art. 182, § 1º da CF). 
+ 
+ ADI 826 – Constituição do Estado do Amapá tentou estender para Municípios com mais de 5 mil 
+habitantes, mas STF entendeu afrontar autonomia local. 
+ 
+2) Municípios que utilizarem edificação e parcelamento obrigatórios; 
+ 
+3) Integrantes de regiões metropolitanas (art. 25, 3º). 
+ 
+ IMPORTANTE: Plano de Desenvolvimento Urbano Integrado - PDUI não exclui Plano Diretor! 
+ 
+4) Em áreas de influência de empreendimento/atividade de impacto ambiental significativo de âmbito nacional 
+ou regional: 
+ 
+Exemplos: usinas hidrelétricas e nucleares, portos etc. 
+ 
+ IMPORTANTE: Aplica-se aqui o § 1º do art. 40 do ECID: “os recursos técnicos e financeiros para a 
+elaboração do plano diretor estão inseridos entre as medidas de compensação adotadas”. 
+ 
+5) Municípios em áreas de especial interesse turístico:  
+ 
+o Lei n. 6.513, de 20/12/1977 e Decreto n. 86.176, de 06/07/1981. 
+ 
+o Tratam das áreas especiais e locais de interesse turístico e conferem especial papel à EMBRATUR 
+(agência brasileira de promoção internacional do turismo – Lei 14.002/2020). 
+ 
+o Essas áreas são instituídas por Decreto do Executivo. 
+ 
+Art. 3º - Áreas Especiais de Interesse Turístico são trechos contínuos do território nacional, inclusive suas águas 
+territoriais, a serem preservados e valorizados no sentido cultural e natural, e destinados à realização de planos e 
+projetos de desenvolvimento turístico. 
+ 
+Art. 4º - Locais de Interesse Turístico são trechos do território nacional, compreendidos ou não em Áreas especiais, 
+destinados por sua adequação ao desenvolvimento de atividades turísticas, e à realização de projetos específicos, e 
+que compreendam (...). 
+
+ 
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+ 
+6) Cidades incluídas no cadastro Nacional de Municípios com áreas suscetíveis a desastres (deslizamentos, 
+inundações etc.).  
+ 
+o Hipótese criada pela Lei n. 12.608/2012.  
+ 
+o O Decreto 10.692 de 03/05/2021 instituiu o referido cadastro no âmbito do Ministério de 
+Desenvolvimento Regional. 
+ 
+o A inscrição depende do Município ou de outros entes federados. 
+ 
+o A inscrição depende de comprovada existência de área de risco de desastre. 
+ 
+Plano Diretor em área de desastre 
+ 
+Art. 42-B do ECID: PD em área de desastre exige medidas especiais: 
+o De parcelamento, uso e ocupação; 
+o Mapeamento das áreas de ocorrência; 
+o Planejamento de intervenção preventiva e realocação da população;  
+o Drenagem urbana para prevenção e mitigação de impactos; 
+o Diretrizes para regularização fundiária de assentamentos irregulares; 
+o Diretrizes sobre ocupação de áreas verdes para reduzir impermeabilização.  
+ 
+O conteúdo do PD se harmonizará aos planos de recursos hídricos. 
+ 
+ELABORAÇÃO DO PLANO DIRETOR 
+ 
+Abrangência: “cidade como um todo”, ou seja, tanto zona rural quanto zona urbana, já que ambos são 
+interdependentes (art. 40, § 2º ECID).  
+ 
+Para sua boa elaboração, PD depende também da definição de perímetro urbano pelo Município. 
+ 
+IMPORTANTE: Art. 42-B do ECID inserido pela Lei 12.608/2012: Municípios que pretendam ampliar o perímetro devem 
+elaborar projeto a ser aprovado por lei específica local. 
+ 
+Conteúdo mínimo obrigatório do PD (art. 42 ECID): 
+o Áreas para parcelamento e edificação compulsórios; 
+o Áreas sujeitas à preempção; 
+o Áreas em que há outorga onerosa; 
+o Áreas em que há alteração de uso; 
+o Áreas em que há transferência do dir. de construir; 
+o Áreas para aplicação de operações urbanas; 
+o Sistema de acompanhamento e controle. 
+ 
+Atenção: o art. 42 do Estatuto da Cidade deve ser lido com cautela, pois muitos dos instrumentos nele mencionados 
+não são de aplicação obrigatória, o que pode levar a interpretações equivocadas durante o estudo. 
+ 
+PD tem conteúdo opcional amplo: 
+o Definição de metas de médio e longo prazo; 
+o Medidas de fomento; 
+o Definição de macrozonas; 
+o Diretrizes para LUOPS etc. 
+
+ 
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+o Em certos casos, substitui a própria LUOPS. 
+ 
+Aprovação e revisão: 
+o Por lei municipal (não há reserva de iniciativa explícita!) 
+o Revista a cada 10 anos pelo menos (art. 40, § 3º); 
+o Harmonia com leis orçamentárias (art. 40, § 1º); 
+o Se houver PDUI, respeito a suas normas. 
+ 
+O Plano Diretor impacta diversas políticas urbanísticas, motivo pelo qual o Estatuto da Cidade determina que o Plano 
+Diretor deve ser compatibilizado com o planejamento orçamentário do Município. 
+ 
+Além disso, quando o Município integra uma unidade regional, como uma região metropolitana, o Plano Diretor 
+também deve se harmonizar com o planejamento regional, especialmente com o Plano de Desenvolvimento Urbano 
+Integrado (PDUI), assegurando a coerência entre as diferentes esferas de planejamento territorial. 
+ 
+GESTÃO DEMOCRÁTICA 
+ 
+Gestão democrática da cidade é obrigatória (art. 43). 
+ 
+Para viabilizá-la, a Administração Pública pode utilizar: 
+o Conselhos como órgãos colegiados nos 3 níveis federativos; 
+o Debates, audiências, consultas públicas e conferências; 
+o Iniciativa popular de projetos, planos, programas e projetos; 
+o Gestão orçamentária participativa (art. 44).  
+ 
+Participação social também é essencial para validade do Plano Diretor. 
+o ECID exige participação na elaboração, fiscalização e implementação – o PD sem participação popular será 
+nulo; 
+o ECID exige audiências e debates, publicidade e acesso a documentos por qualquer interessado (art. 40, § 4º). 
+ 
+BLOCO 04 
+ 
+INSTRUMENTOS DE POLÍTICA URBANA 
+ 
+Além de estabelecer diretrizes gerais, o Estatuto da Cidade traz um “cardápio” de instrumentos de política urbanística 
+no art. 4º. 
+ 
+Muitos desses instrumentos são de uso facultativo pelos Municípios. 
+ 
+Alguns mecanismos deverão ser previstos no Plano Diretor e em leis de regulamentação. Outros podem ser aplicados 
+diretamente com base no Estatuto da Cidade (ex. usucapião especial).   
+ 
+Assim, em relação à maior parte dos instrumentos, cabe ao Município escolher quais pretende adotar e, então, 
+incorporá-los ao ordenamento local. No entanto, quanto aos instrumentos de Direito Civil previstos no Estatuto da 
+Cidade, o Município não possui competência para legislar sobre a matéria, de modo que esses instrumentos têm 
+aplicação imediata (por exemplo, a venda do direito de construir). 
+ 
+Instrumentos em geral (art. 4º): 
+o Parcelamento, edificação ou utilização compulsórios (Art. 5º e 6º) 
+o IPTU progressivo no tempo (Art. 7º) 
+o Desapropriação com pagamentos em títulos (Art. 8º) 
+o Usucapião especial de imóvel urbano (Art. 9º a 14) 
+
+ 
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+o Direito de superfície (Art. 21 a 24) 
+o Direito de preempção (Art. 25 a 27) 
+o Outorga onerosa do direito de construir (Art. 28 a 31) 
+o Operações urbanas consorciadas (Art. 32 a 34-A) 
+o Transferência do direito de construir (Art. 35) 
+o Estudo de impacto de vizinhança (Art. 36 a 38) 
+ 
+Outros instrumentos: 
+o Consórcio imobiliário 
+o CUEM 
+o Instrumentos do Estatuto da Metrópole 
+ 
+PEUC – Parcelamento, Edificação ou Utilização Compulsórios 
+ 
+Solo não edificado, subutilizado ou não utilizado gera vários inconvenientes urbanísticos (vazios urbanos, especulação 
+etc.). 
+ 
+O problema dos vazios urbanos é que os imóveis não construídos representam um desperdício da infraestrutura 
+instalada pelos Municípios. 
+ 
+Cf. o art. 5º, § 1º ECID, a subutilização equivale a: 
+o Aproveitamento do solo menor que o mínimo estipulado em lei! 
+o Por isso, depende da definição de coeficientes de aproveitamento mínimo e básico.  
+o VETADO: "utilização em desacordo com a legislação urbanística ou ambiental". 
+ 
+ 
+Ocorrida alguma dessas 3 hipóteses, o Município poderá: 
+o Determinar a edificação ou parcelamento compulsórios (art. 5º, caput ECID); 
+o ECID fala também de "utilização compulsória", mas não tem base constitucional!  
+ 
+ 
+ 
+Até o COMIN há um dever de construir para cumprir com a função social. 
+ 
+Entre o COMIN e o COBAS existe uma faculdade de edificar. 
+ 
+Entre COBAS e o COMAX é possível edificar, mas desde que o proprietário do terreno consiga direitos adicionais de 
+construir. 
+ 
+
+ 
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+Reserva legal e regulamentação: 
+o Uso do instrumento se limita a áreas previstas no Plano Diretor. 
+o Além disso, Município deve criar lei específica para regulamentá-lo. 
+o Lei deve definir coeficientes mínimo, básico e, eventualmente, máximo de aproveitamento. 
+o Coeficientes equivale à área da edificação dividida pelo terreno dividido. 
+o Podem variar conforme a zona. 
+ 
+Procedimento do PEUC:  
+o Município notifica o proprietário 
+o Procede à averbação no registro de imóveis.  
+o Notificação real (3x) e, em seguida, por edital (ficta). 
+o Após notificação, proprietário tem prazo mínimo de 1 ano para protocolo do projeto. 
+ 
+Eventual venda do terreno não interrompe o procedimento do PEUC. 
+o Depois da aprovação, tem prazo mínimo de 2 anos para iniciar obras.  
+o Art. 6º do ECID: transmissão não interrompe prazo! 
+ 
+CONSÓRCIO IMOBILIÁRIO 
+ 
+Art. 46 do ECID faculta uma parceria para substituir a ação do proprietário diante da PEUC. Trata-se do consórcio 
+urbanístico.  
+ 
+Consórcio é uma forma facultativa de permuta. Proprietário transfere imóvel ao Poder Público municipal. 
+ 
+Município edifica ou parcela a área e, em seguida, devolve unidades imobiliárias ao ex-proprietário. 
+ 
+Valor da unidade deve ser equivalente ao do terreno. 
+ 
+IPTU PROGRESSIVO 
+ 
+Condição de aplicação (art. 7º do ECID): 
+o Se o proprietário desrespeitar o PEUC, Município poderá elevar o IPTU; 
+o Elevação depende de previsão no PD e lei específica;  
+o Se prevista, não aceitará anistia ou isenções (art. 7º, § 3º). 
+ 
+Três limites da progressão:  
+o Elevação por 5 anos consecutivos; 
+o Nunca superior ao dobro do ano anterior; 
+o E até o teto de 15% de alíquota.  
+ 
+Duração: 
+o Até cumprimento da obrigação de parcelar/edificar (art. 7º, § 2º); 
+o Ou até desapropriação sancionatória pelo Município. 
+ 
+DESAPROPRIAÇÃO SANCIONATÓRIA 
+ 
+Desapropriação sancionatória urbana poderá ser usada após: 
+o Descumprimento do PEUC e 
+o 5 anos de IPTU progressivo. 
+ 
+Destinação do imóvel desapropriado: 
+o Município deverá proceder à adequação diretamente ou por meio de alienação ou concessão a terceiros, 
+respeitando-se a licitação (art. 9º, § 5º).  
+
+ 
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+o Município deverá realizar a adequação do imóvel no prazo de 5 anos! 
+ 
+Pagamento ao proprietário (art. 8º, § 2º ECID): 
+o Títulos públicos resgatáveis em até dez anos; 
+o Em parcelas anuais, iguais e sucessivas; 
+o No valor real da indenização, mais 6% de juros legais ao ano; 
+o Valor real será a base de cálculo do IPTU, menos valor das obras que o Poder Público realizará;  
+o Indenização não incluirá ganhos, lucros cessantes, nem juros compensatórios; 
+o Títulos não têm poder liberatório de tributos. 
+ 
+EIV 
+ 
+Estudo de Impacto de Vizinhança (EIV) é um estudo que se vincula a processos administrativos de licenciamento 
+urbanístico (art. 36 do ECID). É o equivalente urbanístico do EIA do direito ambiental. 
+ 
+Lei municipal específica definirá as atividades ou os empreendimentos urbanos, públicos ou privados, dependentes 
+de EIV para obter licença de construção, ampliação ou funcionamento. 
+ 
+Implicações: 
+o Condição para obtenção de licença e autorização; 
+o Em casos de edificação, ampliação e funcionamento; 
+o Não exclui outros mecanismos, como o EIA do direito ambiental. 
+ 
+O EIV abordará, pelo menos, os seguintes impactos da atividade ou empreendimento: 
+o Adensamento populacional, uso do solo; 
+o Valorização imobiliária, geração de tráfego; 
+o Iluminação, ventilação, paisagem etc. 
+ IMPORTANTE: Lei municipal pode estender a abrangência do estudo. 
+ 
+No estudo, que será publicizado, é preciso que se realize uma ponderação: 
+o De efeitos positivos e negativos... 
+o Do empreendimento ou da atividade... 
+o Para a qualidade de vida da população residente na área e em suas proximidades. 
+ 
+OUC 
+ 
+Operações urbanas consorciadas são operações de urbanização ou reurbanização em parceria entre Estado, mercado 
+e sociedade.  
+ 
+Finalidades:  
+o transformações urbanísticas estruturais, 
+o melhorias sociais e  
+o valorização ambiental. 
+ 
+Condições de validade: 
+o Previsão no PD; 
+o Lei específica com área de aplicação, contendo o Plano da Operação Urbana 
+ 
+Plano de Operação Urbana conterá 
+o Finalidades, programa; 
+o Índices, regras de uso, contrapartidas; 
+o EIV, forma de controle. 
+
+ 
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+ 
+Plano poderá prever Certificados de potencial construtivo (CEPAC): 
+o São vendidos por leilão ou entregues para pagamento de obras; 
+o Podem ser negociados livremente, mas restritos a uso na área da OUC. 
+ 
+Implicações jurídicas do plano: 
+o Vinculação dos recursos financeiros obtidos à área. 
+o Nulidade de licenças contrárias ao Plano. 
+ 
+BLOCO 05 
+ 
+DIREITOS DE CONSTRUIR 
+ 
+Os direitos de construir são usados para superar o coeficiente básico de aproveitamento: 
+o Coeficiente é igual a área edificável dividida pela área do terreno; 
+o Esse valor poder ser único ou diferenciado conforme a zona. 
+o Geralmente, há coeficientes mínimo, básico e máximo no PD. 
+ 
+Até COMIN – dever de construir 
+ 
+Entre COMIN e COBAS – faculdade de construir 
+ 
+Entre COBAS e COMAX – faculdade de construir, mas desde que adquira de alguma maneira o direito 
+de construir. 
+ 
+Entre o básico e o máximo, a construção depende de direitos de construir obtidos pelo proprietário mediante: 
+o Outorga onerosa (art. 28) ou 
+o Transferência do direito de construir (art. 35) 
+ 
+Outorga Onerosa 
+ 
+Outorga onerosa é a alienação, pelo Município, de direitos de construir a certo proprietário mediante contrapartida 
+(pode ser financeira, mas o Estatuto da Cidade não impõe que seja financeira, de modo que pode ocorrer de outras 
+formas como, por exemplo, reorganizar as calçadas da área).  
+ 
+A outorga deverá será usada nas áreas fixadas pelo Plano Diretor (art. 28) e regulamentada por lei, que definirá as 
+condições de outorga, cálculo, isenções e contrapartidas (art. 30).  
+ 
+Os recursos obtidos serão empregados nas finalidades previstas no art. 26, ou seja, infraestrutura, expansão urbana, 
+habitação, áreas verdes e espaços públicos de lazer, proteção histórica etc. 
+ 
+Receitas também podem ser obtidas pelo Município com a alteração onerosa de uso de imóvel urbano (art. 29) – por 
+exemplo, o Município pode estabelecer que os imóveis de determinado bairro sejam destinados a fins residenciais, 
+mas permitir, mediante contrapartida, como uma compensação financeira, que sejam utilizados para fins comerciais. 
+ 
+TDC - Transferência do Direito de Construir 
+ 
+Transferência do direito de construir se dá: 
+o Por alienação do direito de construir pelo proprietário a outrem ou  
+o Pelo uso do direito de construir em outro imóvel do mesmo proprietário (art. 35). 
+ 
+Condições da TDC: 
+o Doação do imóvel ao Município ou uso para finalidades públicas;   
+o Exemplos: imóvel útil para infraestruturas, regularização fundiária, preservação história ou ambiental;  
+o Lei municipal específica, baseada no PD, deverá estabelecer as condições para tanto. 
+
+ 
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+Outra forma de aquisição do direito de construir é o CEPAC – só pode ser usado no caso de operações urbanas 
+consorciadas. 
+ 
+DIREITO DE SUPERFÍCIE 
+ 
+A superfície é direito real sobre imóvel alheio que viabiliza construções sem a ocorrência da acessão ao imóvel. 
+ 
+Características no direito urbanístico (art. 21 do ECID). 
+o Envolve o solo, subsolo ou espaço aéreo, na forma de contrato (entre particulares ou, também, entre o 
+particular e poder público); 
+o Pode ser concedida de modo oneroso ou gratuito;  
+o Criação/extinção exige averbação no registro do imóvel (art. 21)  
+o Dura por tempo determinado ou indeterminado;  
+o Pode ser transferida a terceiros por ato inter vivos ou causa mortis, conforme contrato; 
+o Em caso de alienação do imóvel, superficiário terá preferência. 
+o Extingue-se por I – pelo advento do termo ou II – descumprimento das obrigações contratuais assumidas pelo 
+superficiário, inclusive destinação diversa. 
+ 
+DIREITO DE PREEMPÇÃO 
+ 
+Direito de preempção é um direito de preferência que o ECID atribui ao Município sobre imóvel urbano, objeto de 
+alienação onerosa entre particulares.  
+ 
+O instituto oferece o benefício de se evitar a necessidade de desapropriação de um imóvel necessário para a execução 
+de políticas urbanísticas. 
+ 
+Condições de validade: 
+o Previsão no PD; 
+o Previsão em lei específica; 
+o Vigência de cinco anos – renovável; 
+o Enquadramento nas finalidades do art. 26 do ECID. 
+ 
+Procedimento:  
+o Identificação de áreas com preempção por lei; 
+o Interesse na alienação onerosa do imóvel pelo proprietário; 
+
+ 
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+o Notificação do proprietário ao Município; 
+o Se Município apresentar interesse, adquirirá por compra e venda; 
+o Manifestação do interesse de adquirir deve ser publicada na imprensa oficial e jornal; 
+o Se Município silenciar ou negar interesse, particular poderá vender; 
+o Silêncio tem efetivo positivo liberatório. 
+ 
+Comprovação da venda conforme a proposta: 
+o Particular deve apresentar documento público de transferência; 
+o Caso verificada alienação em condições distintas sofrerá “sanções”; 
+o Lei prevê nulidade do negócio e possibilidade de o Município adquirir ou pelo valor da base de cálculo do IPTU 
+ou pelo valor indicado na proposta (o que for menor). 
+ 
+USUCAPIÃO ESPECIAL 
+ 
+Definição: Usucapião é forma de aquisição de propriedade por força do decurso do tempo somado à ocupação por um 
+não proprietário (art. 183 CF e art. 9º ECID). 
+ 
+Condições para a usucapião especial individual para fins de moradia: 
+o Área urbana de até 250 m2; 
+o Ocupada por ao menos 5 anos; 
+o Ininterruptamente e sem oposição; 
+o Para moradia própria ou da família; 
+o Desde que não tenha outra propriedade urbana ou rural; 
+o Herdeiro legítimo continua a posse do antecessor, desde que resida nele antes da sucessão. 
+ 
+Também encontra previsão no art. 1.240 do Código Civil. 
+ 
+Condições da modalidade coletiva: 
+o Art. 10 do ECID conforme Lei 13.465/2017 
+o Área urbana inferior a 250 m2 per capita;  
+o Ocupação por 5 anos sem oposição. 
+o ANTES da Lei 13.465, o ECID exigia ocupação por população de baixa renda e área superior a 250 metros 
+quadrados.  
+o DEPOIS: inexiste menção a “baixa renda”, não se fala de posse “ininterrupta”. Além disso, limita-se a área per 
+capita.  
+ 
+Solicitação e gestão:  
+o Moradores em composse ou associação de moradores solicitam (art. 12, III); 
+o Intervenção obrigatória do Ministério Público no processo;  
+o Obtida a propriedade, surge um condomínio indivisível gerido por associação;   
+o Condomínio pode ser extinto por (i) voto de 2/3 e (i) mediante urbanização. 
+ 
+CUEM – CONCESSÃO DE USO ESPECIAL PARA FINS DE MORADIA 
+ 
+Bens públicos são imprescritíveis (art. 183 da Constituição).  
+ 
+Assim, não se podem ser objeto de usucapião, devendo-se utilizar a concessão de uso especial para fins de moradia 
+(CUEM).  
+ 
+Instituto estava previsto nos art. 15 a 20 do ECID, mas foram vetados. Em seguida, surgiu a MP 2.220/2001, mais tarde 
+alterada pela Lei 13.465/2017.  
+ 
+
+ 
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+Requisitos para a CUEM:  
+o Imóvel com características e finalidade urbana ocupado até 22.12.16  
+o Antes, falava-se de imóvel em "área urbana" ocupada até 30.06.01. 
+ 
+Condições da modalidade individual:  
+ 
+o Ocupação por 5 anos em imóvel de até 250 m2; 
+o Ininterrupta e sem oposição; 
+o Para moradia própria ou da família; 
+o Ocupante não ser proprietário/concessionário de outro imóvel; 
+o Não renovação a mesma pessoa mais de uma vez. 
+ 
+Condições da modalidade coletiva:  
+ 
+o Ocupação de imóvel com mais de 250m2; 
+o Com área per capita de ocupação inferior a 250m2;  
+o Ininterrupta e sem oposição até 22 de dezembro de 2016; 
+o Por população de baixa renda; 
+o Desde que não sejam proprietários ou concessionários de outro imóvel urbano ou rural. 
+ 
+Nessa modalidade, a CUEM gera fração ideal de terreno (não superior a 250m2) para cada possuidor, a despeito da 
+dimensão da área ocupada, salvo por acordo escrito de diferenciação de área (art. 2º, § 2º da MP 2.220/01). 
+ 
+ 
+ 
+ 
+Alteração de localização:  
+o Direito de remoção em caso de risco à vida e à saúde (art. 4º)   
+o Faculdade de remoção para outro local quando (art. 5º). 
+ 
+Imóvel de uso comum do povo; 
+ 
+Imóvel destinado à urbanização; 
+ 
+Defesa nacional, preservação ambiental; 
+ 
+Construção de infraestrutura ou situado em vias de comunicação. 
+ 
+ 
+Solicitação administrativa com prazo de 12 meses para decisão;
+Se Estado recusar ou se omitir, abre-se possibilidade da via judicial (art. 6º);
+Imóvel estadual e federal depende de certidão municipal para atestar 
+localização em área urbana e destinação para moradia;
+Direito é transmissível por ato inter vivos ou causa mortis (art. 7º);
+Extinção por destinação diversa / aquisição de imóvel (art. 8º).
+PROCEDIMENTO 

@@ -1,0 +1,138 @@
+DIREITO ADMINISTRATIVO  – BARNEY BICHARA
+Aula 15
+
+9. CONVERSÃO 
+A. Conceito
+B.  Efeitos
+
+10. CONFIRMAÇÃO
+A. Conceito
+B. Requisitos
+
+A. Ato Administrativo INEFICAZ 
+1º. Mera retirada:
+▪Anulação ou Invalidação.
+▪Revogação
+2º. Recusa
+
+11. EXTINÇÃO
+A. Extinção Natural
+B. Extinção Subjetiva
+C. Extinção Objetiva
+D. Renúncia
+E. Retirada 
+
+OBS: FORMAS DE RETIRADA
+▪
+Revogação
+▪
+Anulação ou Invalidação
+▪
+Cassação 
+▪
+Caducidade
+▪
+Contraposição
+
+DIFERENÇAS
+ANULAÇÃO
+REVOGAÇÃO
+FUNDAMENTO
+Ilegalidade
+Inconveniência
+COMPETÊNCIA 
+➢Administração Pública
+➢Poder Judiciário
+Administração Pública
+EFEITOS 
+Retroativos
+Proativos
+
+RE 158.543 RS STF - Tratando-se de anulação de um ato administrativo 
+cuja formalização haja repercutido no campo dos interesses individuais, a 
+anulação não prescinde da observância do contraditório, ou seja, da 
+instauração de processo administrativo que enseje a audição daqueles que 
+terão modificada situação já alcançada – Presunção do ato administrativo 
+que não pode ser afastada unilateralmente, porque é comum à 
+Administração e ao particular.
+A exoneração de servidor público em razão da anulação do concurso 
+pressupõe a observância do devido processo legal, do contraditório e da 
+ampla defesa. STJ
+
+Não se aplica a teoria do fato consumado na hipótese em que o 
+candidato toma posse em virtude de decisão liminar, salvo situações 
+fáticas excepcionais. STJ
+Possibilidade da Administração Pública anular ato administrativo após 
+o prazo decadencial. STJ
+
+OBS: Limite temporal para anulação do ato administrativo:
+▪Autotutela: Lei 9.784/99
+Art. 54. O direito da Administração de anular os atos administrativos de que 
+decorram efeitos favoráveis para os destinatários decai em cinco anos, 
+contados da data em que foram praticados, salvo comprovada má-fé.
+§ 1o No caso de efeitos patrimoniais contínuos, o prazo de decadência 
+contar-se-á da percepção do primeiro pagamento.
+§ 2o Considera-se exercício do direito de anular qualquer medida de 
+autoridade administrativa que importe impugnação à     validade do ato.
+
+▪Decisão judicial: Decreto 20.910/1932
+Art. 1º As dívidas passivas da União, dos Estados e dos Municípios, bem 
+assim todo e qualquer direito ou ação contra a Fazenda federal, estadual ou 
+municipal, seja qual for a sua natureza, prescrevem em cinco anos contados 
+da data do ato ou fato do qual se originarem.
+
+OBS: SOBRE REVOGAÇÃO:
+▪
+Não há limite temporal para revogação do ato administrativo.
+▪
+Atos administrativos abstratos são sempre revogáveis.
+
+▪Atos administrativos concretos são revogáveis, exceto: 
+➢ atos que a lei declare irrevogáveis;
+➢ que gerem direito adquiridos;
+➢ já exauridos;
+➢ atos vinculados;
+➢ atos enunciativos, também chamados de meros atos 
+administrativos ou puros atos administrativos;
+
+➢ atos de controle;
+➢ atos que consistirem em decisão final do processo administrativo 
+contencioso;
+➢ atos complexos.
+
+A RESPONSABILIDADE CIVIL DO ESTADO
+@barneybichara
+
+1. O DANO INDENIZÁVEL
+A. Jurídico
+B. Certo
+C. Especial
+D. Anormal
+
+2. RESPONSABILIDADE CIVIL E AS FUNÇÕES LEGISLATIVA E JURIDICIONAL
+A. Função Legislativa
+1.
+Leis declaradas inconstitucionais
+2.
+Leis de efeito concreto;
+3.
+Omissões Legislativas - Mandado de Injunção 283 STF
+
+B. Função Jurisdicional
+1.
+Erro judiciário
+2.
+Prisão além do prazo fixado na sentença
+3.
+Demora na prestação jurisdicional
+ART. 5º CF
+LXXV - o Estado indenizará o condenado por erro judiciário, assim como o que ficar preso 
+além do tempo fixado na sentença;
+LXXVIII - a todos, no âmbito judicial e administrativo, são assegurados a razoável duração 
+do processo e os meios que garantam a celeridade de sua tramitação.
+
+3. EVOLUÇÃO HISTÓRICA.
+A. Teoria da Irresponsabilidade
+B. Teoria Civilista
+1º. Teoria dos atos de império e atos de gestão
+2º. Teoria da culpa civil ou da responsabilidade subjetiva 

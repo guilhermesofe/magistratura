@@ -1,0 +1,653 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+MARCELO NOVELINO 
+DIREITO CONSTITUCIONAL 
+AULA 2 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+Tema: Poder Constituinte 
+Sumário: 
+ 
+• 
+Direitos de 3ª e 4ª geração 
+• 
+Poder Constituinte  
+• 
+Características essenciais 
+• 
+Limites materiais 
+• 
+Legitimidade 
+• 
+Poder Constituinte Decorrente 
+• 
+Fundamento constitucional 
+• 
+Poder Constituinte Derivado 
+• 
+Iniciativa popular de emenda? 
+• 
+Limitações materiais 
+ 
+ 
+Bloco 1 
+ 
+Relembrando: 
+Na aula passada, o professor trabalhou as fases pelas quais o D. Constitucional passou ao longo da história e elas foram 
+divididas em 3 etapas: 
+- Constitucionalismo antigo; 
+- Constitucionalismo moderno; e  
+- Constitucionalismo contemporâneo. 
+ 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+Posteriormente, o professor versou sobre as gerações dos direitos fundamentais de Karel Vazak. 
+ 
+Direitos Fundamentais de 1ª geração 
+Esses direitos são chamados de direitos civis e políticos.  
+ 
+• Direitos:  
+➢ Direitos civis são direitos de defesa do indivíduo contra o arbítrio do Estado.  
+São direitos de caráter negativo, pois exigem uma abstenção do Estado (exemplos: direito à vida, à liberdade, à 
+igualdade formal). 
+➢ Os direitos políticos correspondem aos direitos de participação do indivíduo na vida política do Estado.  
+Os direitos políticos vão exigir do Estado uma atuação positiva (ex.: realizar eleições periódicas) e atuação 
+negativa (ex.: não interferir no resultado das eleições). 
+ 
+Direitos Fundamentais de 2ª geração 
+Na segunda fase do constitucionalismo moderno, são consagrados novos direitos fundamentais nos textos 
+constitucionais. 
+Os direitos de segunda geração são chamados direitos sociais, econômicos e culturais.  
+Esses direitos são prestacionais, ou seja, têm um caráter positivo, pois exigem uma atuação dos Poderes públicos. 
+ 
+• Garantias institucionais: essas garantias são conferidas a determinadas instituições consideradas importantes para a 
+sociedade. 
+ 
+Direitos Fundamentais de 3ª geração 
+A partir da 3ª geração, não há mais um consenso entre quais seriam os direitos que a compõe. 
+ 
+• Valor: o valor aqui consagrado é o da fraternidade/solidariedade.  
+• Direitos: na visão do professor Paulo Bonavides, os direitos de 3ª geração são os direitos ao desenvolvimento, ao meio 
+ambiente, de autodeterminação dos povos, direitos sobre o patrimônio comum da humanidade e de comunicação. 
+Obs.: o rol de direitos descrito acima é exemplificativo. 
+• Outros - a doutrina cita outros direitos de terceira geração, entre eles: consumidor, crianças e idosos. 
+ 
+O professor Paulo Bonavides reconhece que seu rol é apenas exemplificativo. 
+ 
+Direitos fundamentais de 4ª geração 
+• Paulo Bonavides: democracia, informação e pluralismo. 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+✓ A democracia teve um incremento muito grande após os períodos autoritários – exemplo: consagração do 
+sufrágio universal. 
+✓ A informação compreende o direito a informar, a ser informado e a se informar. 
+✓ Por fim, o pluralismo está consagrado na CF/88 como um dos fundamentos da República Federativa do Brasil. 
+Embora a Constituição Federal utilize a expressão “pluralismo político”, o termo pluralismo é muito mais 
+abrangente, alcançando o respeito à diversidade e às diferenças de modo geral. 
+ 
+“Temos o direito a ser tratado como iguais quando a diferença nos inferioriza. Temos o direito de ser diferentes quando 
+a igualdade nos descaracteriza” – (Boaventura de Sousa Santos) 
+ 
+• Outros - parte da doutrina aponta como direitos à quarta geração os seguintes: direitos relacionados à 
+biotecnologia e à bioengenharia; identificação genética do indivíduo. 
+ 
+ 
+Poder Constituinte 
+ 
+O Poder Constituinte é dividido em algumas espécies: 
+1) Poder Constituinte Originário (encarregado de elaborar a primeira constituição de um Estado ou uma nova 
+constituição); 
+2) Poder Constituinte Decorrente (atribuído aos estados-membros dentro de uma federação – Só existe nas 
+federações); e  
+3) Poder Constituinte Derivado (encarregado de modificar a constituição). 
+3.1) Reformador; 
+3.2) Revisor. 
+ 
+1. Poder Constituinte Originário: é o responsável pela elaboração de uma nova constituição dentro do Estado. 
+ 
+O Poder Constituinte Originário é encarregado de elaborar a Constituição do Estado. Assim sendo, o ordenamento 
+jurídico começa a partir da constituição, não havendo nenhuma outra norma antes ou acima dela. 
+ 
+1.1. Natureza 
+ 
+- Concepção jusnaturalista 
+De acordo com a visão jusnaturalista, como o Poder Constituinte Originário está subordinado ao direito natural, ele seria 
+um poder jurídico ou um poder de direito.  
+ 
+ 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+- Concepção positivista 
+Para a concepção positivista, não há nenhum outro direito além daquele posto pelo Estado. Assim, tratar-se-ia de um 
+poder político ou um poder de fato. Se não há direito acima do direito positivo, o Poder Constituinte Originário tem 
+natureza política, e não jurídica. 
+ 
+Bloco 2 
+ 
+1.2. Características essenciais (DPC/MA 2018) 
+ 
+Neste tópico, serão trabalhados os caracteres que diferenciam o Poder Constituinte Originário dos demais. 
+ 
+1º) Concepção jusnaturalista (Abade Sieyès) 
+O Abade Sieyès (principal responsável pela Teoria do Poder Constituinte) era um jusnaturalista. 
+ 
+Características: 
+a) Incondicionado juridicamente: segundo Abade Sieyès, o Poder Constituinte Originário não estaria subordinado 
+ao direito positivo e, por esse motivo, seria incondicionado juridicamente. Entretanto, ele estaria subordinado 
+ao direito natural. 
+Direito Positivo 
+ 
+Constituição Federal 
+Leis 
+Decretos 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+b) Permanente: o Poder Constituinte Originário não se esgota com o seu exercício, ou seja, ele não acaba com a 
+elaboração de uma constituição pela Assembleia Nacional Constituinte (em caso de constituição democrática). 
+Assim, os titulares desse poder podem, a qualquer momento, criar uma nova constituição. 
+O Poder Constituinte Originário permanece existindo, em estado latente. 
+ 
+c) Inalienável: a titularidade deste poder é intransferível. O titular do Poder Constituinte Originário, para o Abade 
+Sieyès, era a nação/povo.  
+ 
+ 
+2º) Concepção positivista (Georges Burdeau): 
+ 
+a) Inicial: segundo Burdeau, o Poder Constituinte Originário é poder inicial, pois não há nenhum outro poder antes 
+ou acima dele, já que ele é o responsável pela elaboração da constituição. 
+ 
+b) Autônomo: cabe ao seu titular (povo) escolher a ideia de direito que irá prevalecer dentro do Estado. 
+O Poder Constituinte Originário pode escolher o tipo de Estado (exemplo: estado unitário, federativo), o 
+sistema de governo (exemplo: presidencialismo, parlamentarismo), a forma de governo (exemplo: monarquia 
+ou república), os direitos fundamentais a serem consagrados etc. 
+ 
+c) Incondicionado: segundo os positivistas, o Poder Constituinte Originário não está sujeito a nenhuma condição: 
+nem condição formal, nem condição material.  
+O Poder Constituinte Originário não está subordinado a nenhum procedimento preexistente e a nenhum 
+conteúdo pré-determinado. 
+O Poder Constituinte Originário é fático, soberano, incondicionado e pré-existente à ordem jurídica. 
+ 
+Observação: no caso da CF/1988, houve uma convocação, por meio da EC 26/1985, para a realização de eleições que 
+ensejariam a formação da Assembleia Nacional Constituinte, a qual seria responsável por elaborar a constituição.  
+ 
+Veja a redação da EC 26/1985: 
+ 
+EC 26/85 – “Convoca Assembléia Nacional Constituinte e dá outras providências. 
+[...] 
+Art. 1º Os Membros da Câmara dos Deputados e do Senado Federal reunir-se-ão, unicameralmente, em Assembléia 
+Nacional Constituinte, livre e soberana, no dia 1º de fevereiro de 1987, na sede do Congresso Nacional. 
+Art. 2º. O Presidente do Supremo Tribunal Federal instalará a Assembléia Nacional Constituinte e dirigirá a sessão de 
+eleição do seu Presidente. 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+Art. 3º. A Constituição será promulgada depois da aprovação de seu texto, em dois turnos de discussão e votação, pela 
+maioria absoluta dos Membros da Assembléia Nacional Constituinte.” 
+ 
+✓ José Afonso da Silva denomina a constituinte de 1987/1988 de Congresso Constituinte. 
+✓ A citada emenda constitucional trouxe uma formalidade a ser observada. Diante disso, muitos autores, na época, 
+questionaram se o Poder Constituinte da CF/1988 era, de fato, originário. Prevaleceu o entendimento de que se 
+tratava de Poder Constituinte Originário, pois a Assembleia Nacional Constituinte não estava obrigada a seguir as 
+formalidades da EC 26/1985, ou seja, ela tinha liberdade para atuar. 
+✓ Embora existisse um procedimento preestabelecido pela EC 26/85, a Assembleia Nacional Constituinte poderia 
+estabelecer algum outro tipo de procedimento. Assim, ela era livre e soberana. 
+✓ O professor cita, como exemplo, o fato de que a Constituinte que elaborou a constituição americana de 1787 foi 
+convocada para alterar alguns tratados internacionais que uniam os estados americanos. Assim, o objetivo inicial 
+dos constituintes não era fazer uma constituição, mas sim elaborar um tratado internacional. Entretanto, eles 
+optaram por elaborar a constituição. Desse modo, o Poder Constituinte Originário não fica restrito às regras 
+preestabelecidas. 
+ 
+Obs.: Dentro de uma visão positivista, não há nada além do direito positivo. Em uma visão jusnaturalista, além do direito 
+positivo, existe o direito natural. 
+Entretanto, há a distinção entre positivismo e não positivismo. (Exemplo: Robert Alexy se denominava não positivista). 
+ 
+1.3. Limites materiais (ou extrajurídicos) (DPU 2017) 
+Esses limites só podem ser admitidos em uma visão não positivista do direito. 
+ 
+Limites materiais (ou extrajurídicos) que devem ser observados pelo Poder Constituinte Originário: 
+ 
+1º) Imperativos do Direito Natural: Para os jusnaturalistas, acima do direito positivo, há um conjunto de normas eternas, 
+universais e imutáveis, que formam o direito natural. Este direito natural limita a atuação do Poder Constituinte 
+Originário. 
+ 
+2º) Valores éticos, sociais e políticos (TJ/SP 2017): são os valores éticos, sociais e políticos de uma sociedade. 
+ 
+3º) Direitos fundamentais já consolidados: os direitos fundamentais conquistados por uma sociedade ao longo do 
+tempo não podem ser objeto de retrocesso. 
+ 
+A proibição do retrocesso, também chamada de “efeito cliquet”,  atua em como uma limitação extrajurídica ao Poder 
+Constituinte Originário, não podendo ser desprezada quando da elaboração de uma nova Constituição.  
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+✔     Uma nova constituição não pode retroceder naqueles direitos fundamentais que a sociedade já conquistou. 
+✔ O “efeito cliquet”, termo originário do alpinismo, o qual designa o fato de que o alpinista somente pode 
+continuar subindo. Ele não consegue retroceder em sua escalada, de forma a evitar acidentes. Assim, no 
+contexto estudado agora, o “efeito cliquet” se refere ao impedimento de retrocesso. 
+ 
+CADH, art. 4º, 3: “Não se pode restabelecer a pena de morte nos Estados que a hajam abolido.” 
+ 
+4º) Normas de Direito Internacional 
+As normas de direito internacional, segundo parte da doutrina, limitam o Poder Constituinte Originário. 
+✓ Kelsen até citava que o direito internacional estava acima do direito positivo.  
+ 
+Bloco 3 
+1.4. Legitimidade  
+Como se trata de poder que não está subordinado a uma norma jurídica, não se pode falar em constitucionalidade ou 
+legalidade do Poder Constituinte Originário. O termo a ser utilizado para analisar se o poder dever ser respeitado ou não 
+é “legitimidade”. 
+ 
+A legitimidade pode ser analisada por dois aspectos: 
+a) Subjetiva: sobre esse aspecto, a legitimidade se refere aos sujeitos responsáveis pela elaboração da constituição. 
+Para que o poder constituinte seja subjetivamente legítimo, o sujeito que exerce o poder deve corresponder ao seu titular. 
+ 
+A legitimidade subjetiva deve ser analisada fazendo-se uma distinção entre titularidade do poder e exercício deste 
+poder.  
+⮚ A titularidade se refere àquele que detém o poder.  Dentro de uma concepção democrática, a titularidade 
+pertence ao povo ou à nação.  
+ 
+b) Objetiva: está relacionado ao objeto/conteúdo da constituição.  
+Sob o aspecto objetivo, o Poder Constituinte Originário deve consagrar um conteúdo normativo em conformidade com 
+os valores considerados importantes na comunidade em um determinado momento histórico.  
+É necessário que haja correspondência entre o que foi consagrado na constituição e os valores daquela comunidade. 
+ 
+2. Poder Constituinte Decorrente (TJ/AP 2014; DPE/PE 2018) 
+Este poder somente existe em estados federados. 
+ 
+2.1. Natureza 
+Como esse poder está consagrado na CF/1988, ele é considerado um poder de direito ou poder jurídico. 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+Discute-se, na doutrina, se o Poder Constituinte Decorrente seria constituinte ou constituído. Há três posicionamentos: 
+ 
+● Constituinte: Anna Cândida da Cunha Ferraz entende que o Poder Constituinte Decorrente é um poder 
+verdadeiramente constituinte, uma vez que é o responsável por constituir o estado-membro.  
+ 
+● Derivado: Celso Bastos defende que se trataria de poder derivado, pois ele está previsto na CF/1988. Esta posição 
+foi cobrada na prova do MP/SC de 2016. Segundo essa visão, é o poder de modificar a Constituição Federal e, 
+também, o poder de elaborar constituições estaduais. 
+ 
+● 
+Dupla: Raul Machado Horta entende que o Poder Constituinte Decorrente teria uma dupla natureza: seria um 
+poder constituinte em relação à constituição do estado-membro, mas seria derivado em relação à Constituição 
+Federal. 
+ 
+ 
+2.2. Fundamento constitucional: 
+ 
+Na CF/1988, há dois dispositivos que preveem a existência do Poder Constituinte Decorrente: 
+ 
+CF, art. 25. “Os Estados organizam-se e regem-se pelas Constituições e leis que adotarem, observados os princípios desta 
+Constituição.” 
+✓ As constituições estaduais devem ser simétricas em relação à Constituição Federal (princípio da simetria).  
+Exemplo:  a CF/1988 adota o sistema Presidencialista. Ela não possui nenhum dispositivo proibindo que os estados-
+membros adotem outro sistema, mas os estados não podem “fugir” do modelo presidencialista, justamente por conta da 
+simetria. 
+O princípio da simetria é extraído destes dois dispositivos citados. Tal princípio impõe que as constituições estaduais 
+obedeçam ao modelo estabelecido pela Constituição da República. 
+ 
+Exemplo 1:  a CF/1988, ao tratar do processo legislativo, não faz referência ao processo legislativo em âmbito estadual.  
+Segundo o STF, os princípios básicos do processo legislativo são normas de observância obrigatória aos estados. 
+Assim se, exemplificativamente, na esfera federal, o veto do Presidente da República somente pode ser derrubado em 
+escrutínio aberto; o veto do governador somente pode ser derrubado em escrutínio aberto. 
+ 
+2.3. Características do Poder Constituinte Decorrente 
+O Poder Constituinte Decorrente não tem as mesmas características do Poder Constituinte Originário.  
+ 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+a) Secundário: o Poder Constituinte Decorrente é secundário, pois está previsto em uma norma constitucional. Ele não 
+inicia o ordenamento jurídico. 
+ 
+b) Limitado: ele encontra limites na Constituição Federal. 
+ 
+C) Condicionado: deve observar o conteúdo da Constituição da República. 
+ 
+Questão:  Existe Poder Constituinte Decorrente no Distrito Federal e Municípios?  
+O entendimento majoritário na doutrina é no sentido de que, no Distrito Federal, existe um Poder Constituinte 
+Decorrente. Isto porque, embora se chame Lei Orgânica, ela tem a natureza de uma Constituição Estadual tanto quanto 
+de Lei Orgânica – o Distrito Federal detém competências estaduais e municipais. (Entendimento de Pedro Lenza, Dirley 
+da Cunha Júnior, Bernardo Gonçalves). 
+ 
+No caso dos municípios, prevalece o entendimento no sentido de que não há Poder Constituinte Decorrente. Isso porque 
+a lei orgânica possui uma dupla submissão, ou seja, subordina-se à CF/1988 e à constituição estadual.  
+ 
+3. Poder Constituinte Derivado 
+Trata-se de poder previsto na Constituição para que seja possível modificar seus próprios dispositivos. 
+ 
+3.1. Espécies 
+A Constituição da República prevê duas espécies de poder derivado. 
+ 
+1º) Poder Reformador (CRFB/88, art. 60): responsável pela reforma da Constituição. A reforma pode ser definida como 
+a via ordinária de alteração da constituição. 
+✓ Obs.: Quando são necessárias mudanças pontuais e específicas na CF/1988, elas são feitas por meio de reforma. 
+ 
+2º) Poder Revisor (ADCT, art. 3): este poder é responsável pela revisão constitucional. A revisão é uma via extraordinária 
+de alteração da constituição. 
+ 
+✓ Obs.: Quando são necessárias mudanças de caráter mais geral, isso é feito pela revisão constitucional. 
+ 
+ADCT, art. 3º: “A revisão constitucional será realizada após cinco anos, contados da promulgação da Constituição, pelo 
+voto da maioria absoluta dos membros do Congresso Nacional, em sessão unicameral.” 
+ 
+✓ A revisão constitucional foi prevista para que se fizesse uma mudança mais ampla e profunda na Constituição 
+Federal caso o eleitorado optasse por modificar a forma de governo e o sistema de governo, pois o art. 2º da 
+ADCT trazia a previsão de plebiscito a ser realizado em 07/09/1993. Caso o eleitorado quisesse alterar a forma 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+ou o sistema de governo, a revisão constitucional viabilizaria todas as mudanças que seriam necessárias. 
+ 
+✓ Não é possível uma nova revisão constitucional no Brasil, pois o art. 3º da ADCT é norma de eficácia exaurida. 
+ 
+O art. 3º, ADCT, trouxe duas limitações para este poder:  
+(I) uma limitação temporal de 5 anos; e  
+(II) uma limitação formal diferente, relativa ao procedimento a ser adotado. Na revisão, o procedimento formal é menos 
+rígido do que na reforma constitucional. 
+ 
+Obs.: Como a revisão da CF/1988 já ocorreu, o art. 3º do ADCT tem eficácia exaurida. 
+ 
+É possível uma nova revisão constitucional? 
+O professor defende que, desde que haja uma circunstância fática e jurídica realmente importante, seria possível 
+estabelecer uma nova revisão.   
+ 
+✓ O professor sustenta que não é possível utilizar a revisão como maneira de burlar o procedimento de alteração 
+da CF/1988. Exemplo: não é possível implementar uma reforma política por revisão constitucional apenas 
+porque o procedimento de reforma é muito dificultoso. 
+ 
+O professor destaca que há duas decisões do STF em que a Corte aponta no sentido de impossibilidade de novas revisões 
+constitucionais. Entretanto, não se trata de precedentes, porque o STF não estava decidindo sobre esse tema 
+especificamente.  
+ 
+STF, ADI 981 MC: “Após 5 de outubro de 1993, cabia ao Congresso Nacional deliberar no sentido da oportunidade ou 
+necessidade de proceder à aludida revisão constitucional, a ser feita uma só vez.” 
+ 
+STF, ADI 1.722 MC: “Ao Poder Legislativo, Federal ou Estadual, não está aberta a via da introdução, no cenário jurídico, 
+do instituto da revisão constitucional”. 
+ 
+Bloco 4 
+ 
+3.2. Limitações 
+As limitações podem ser de quatro espécies, segundo a doutrina: 
+ 
+3.2.1. Temporais:  
+ 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+Definição: Limitações temporais são aquelas que proíbem a alteração da constituição durante um determinado período 
+de tempo.  
+✓ O professor destaca que, geralmente, a limitação temporal surge na primeira constituição de um Estado.  
+No Brasil, a Constituição Imperial de 1824 trouxe uma limitação temporal de 4 anos. 
+ 
+CIB/1824, art. 174: “Se passados quatro anos, depois de jurada a Constituição do Brasil, se conhecer, que algum dos 
+seus artigos merece reforma, se fará a proposição por escrito, a qual deve ter origem na Câmara dos Deputados, e ser 
+apoiada pela terça parte deles.” 
+ 
+A Constituição Federal de 1988 não trouxe limitação temporal para o Poder Reformador. Agora, como visto 
+anteriormente, houve uma limitação temporal de 5 anos para o Poder Revisor (art. 3º, ADCT). 
+Exemplo: em 06/10/1988 (1 dia após a promulgação da CF/1988), uma proposta de emenda constitucional prevendo a 
+pena de morte foi apresentada por Amaral Netto. 
+ 
+3.2.2. Circunstanciais (PGE/AC 2014) (PGE/PE 2018) 
+ 
+As limitações circunstanciais são aquelas que proíbem a alteração da constituição durante a vigência de situações 
+excepcionais, nas quais a livre manifestação do Poder Constituinte Reformador possa estar ameaçada.  
+Estas circunstâncias são tão graves que podem colocar em risco a livre manifestação do Poder Reformador.  
+ 
+As três circunstâncias previstas na Constituição são (art. 60, § 1º): Estado de Defesa, Estado de Sítio e Intervenção 
+Federal.  
+ 
+CF, art. 60, §1º: “A Constituição não poderá ser emendada na vigência de intervenção federal, de estado de defesa ou 
+de estado de sítio.” 
+ 
+✓ Obs.: Em 2018, houve a decretação de duas intervenções federais (as primeiras desde a CF/1988). Em 18/02/2018, 
+foi decretada a intervenção federal no Rio de Janeiro e, em 08/12/2018, foi decretada a intervenção federal no 
+estado de Roraima. Assim, durante a vigência dessas intervenções, não houve emenda à CF/1988. 
+✓ Recentemente, em janeiro de 2023, houve uma intervenção federal no DF. 
+ 
+Prevalece na doutrina que as limitações previstas se aplicam ao Poder Revisor. Assim, as mesmas limitações 
+circunstanciais do poder reformador são impostas implicitamente ao poder revisor. 
+ 
+3.2.3. Formais  
+São aquelas que impõem formalidades a serem observadas quando da alteração da Constituição.  
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+- Definição; 
+- Poder Reformador (CF, art. 60, caput e §§ 2º, 3º e 5º); 
+- Poder Revisor (ADCT, art. 3º) – Sessão unicameral e quórum de maioria absoluta 
+ 
+a) Limitações formais subjetivas: relacionadas aos sujeitos competentes para alterar a constituição.  
+ 
+CF, art. 60: “A Constituição poderá ser emendada mediante proposta: 
+I - de um terço, no mínimo, dos membros da Câmara dos Deputados ou do Senado Federal;” 
+II - do Presidente da República; 
+III - de mais da metade das Assembléias Legislativas das unidades da Federação, manifestando-se, cada uma delas, pela 
+maioria relativa de seus membros.” 
+ 
+Observações importantes (art. 60, CF): 
+✓ Ao contrário do que acontece com o projeto de lei ordinária ou complementar, que pode ser apresentado por um 
+Deputado ou um Senador, as propostas de emenda exigem, no mínimo, um terço – ou dos membros da Câmara 
+ou dos Senadores. 
+✓ O Presidente da República é o único legitimado que pode propor projeto de lei e proposta de emenda.  
+o Atenção: a iniciativa para propor emenda é a única participação que o Presidente da República pode ter 
+no processo legislativo de elaboração de Emenda Constitucional. O Presidente da República não sanciona, 
+veta, promulga ou manda publicar a proposta de emenda. 
+✓ As Assembleias Legislativas, se quiserem apresentar proposta de Emenda, devem se reunir em, no mínimo, 
+quatorze, devendo obter o voto da maioria relativa de seus membros (votos dos presentes na sessão). 
+ 
+b) Limitações formais objetivas 
+ 
+CF, art. 60, § 2º: “A proposta será discutida e votada em cada Casa do Congresso Nacional, em dois turnos, considerando-
+se aprovada se obtiver, em ambos, três quintos dos votos dos respectivos membros;” 
+ 
+b.1) Limitação relativa ao quórum: é necessário ter atenção ao quórum (3/5 dos votos = 60% - É possível fazer a relação: 
+art.60 = 60% dos votos) e para o fato de que são dois turnos de votação em cada Casa do Congresso Nacional.  
+✓ Enquanto uma lei ordinária é aprovada por maioria elativa e uma lei complementar é aprovada por maioria 
+absoluta, no caso de EC, o quórum exigido é de 60% (ou seja, 3/5 dos membros). 
+ 
+Exige-se um lapso temporal mínimo entre os dois turnos? 
+Não há previsão para lapso temporal entre esses dois turnos e, portanto, não há necessidade de observar prazo mínimo 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+entre os 2 turnos. 
+ 
+STF – ADI 4.357/DF: “1. A aprovação das emendas à Constituição não recebeu da Carta de 1988 tratamento específico 
+quanto ao intervalo temporal mínimo entre os dois turnos de votação (CF, art. 60, §2º), de sorte que inexiste parâmetro 
+objetivo que oriente o exame judicial do grau de solidez da vontade política de reformar a Lei Maior (...) A interferência 
+judicial no âmago do processo político, verdadeiro locus da atuação típica dos agentes do Poder Legislativo, tem de 
+gozar de lastro forte e categórico no que prevê o texto da Constituição Federal. Inexistência de ofensa formal à 
+Constituição brasileira.” 
+ 
+b.2) A segunda limitação se refere à promulgação da emenda.  
+Esta promulgação é feita conjuntamente por duas Mesas: a Mesa da Câmara dos Deputados e a Mesa do Senado Federal. 
+ 
+CF, art. 60, §3º: “a emenda à Constituição será promulgada pelas Mesas da Câmara dos Deputados e do Senado Federal, 
+com o respectivo número de ordem”.  
+ 
+b.3) A terceira limitação se refere à vedação de nova proposta na mesma sessão legislativa. 
+ 
+CF, art. 60, §5º: “a matéria constante da proposta de emenda rejeitada ou havida por prejudicada não pode ser objeto 
+de nova proposta na mesma sessão legislativa”.  
+ 
+✓ A sessão legislativa está prevista no art. 57 da CF e é anual. 
+CF, art. 57, caput: “O Congresso Nacional reunir-se-á, anualmente, na Capital Federal, de 2 de fevereiro a 17 de 
+julho e de 1º de agosto a 22 de dezembro.” 
+ 
+✓ Atenção: a sessão legislativa não se confunde com a legislatura, que é o período de mandato de 4 anos (art. 44, 
+§único, CF). A sessão legislativa também não se confunde com períodos legislativos, os quais são semestrais.  
+CF, art. 44, §único:” Art. 44. O Poder Legislativo é exercido pelo Congresso Nacional, que se compõe da Câmara 
+dos Deputados e do Senado Federal. 
+Parágrafo único. Cada legislatura terá a duração de quatro anos.” 
+ 
+A vedação se aplica à rejeição do “substitutivo”? 
+Obs.: o STF decidiu que a rejeição do substitutivo não impede a votação do projeto original. 
+ 
+✓ Substitutivo é uma proposição que altera integralmente a proposta de emenda ou projeto de lei. 
+Exemplo: Imagine, por exemplo, que o Presidente da República apresenta uma PEC e, posteriormente, os 
+parlamentares apresentam um substitutivo a esta PEC. Posteriormente, o substitutivo é rejeitado. Em relação a 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+essa situação, o STF entende que a rejeição do substitutivo não impede que a proposta originária seja votada na 
+mesma sessão legislativa. 
+ 
+MS 22.503/DF: “1. Não ocorre contrariedade ao §5º do art. 60 da Constituição na medida em que o Presidente da Câmara 
+dos Deputados, autoridade coatora, aplica dispositivo regimental adequado e declara prejudicada a proposição que tiver 
+substitutivo aprovado, e não rejeitado, ressalvados os destaques (art. 163, V). 2. É de ver-se, pois, que tendo a Câmara 
+dos Deputados apenas rejeitado o substitutivo, e não o projeto que veio por mensagem do Poder Executivo, não se 
+cuida de aplicar a norma do art. 60, § 5º, da Constituição. Por isso mesmo, afastada a rejeição do substitutivo, nada 
+impede que se prossiga na votação do projeto originário. O que não pode ser votado na mesma sessão legislativa é a 
+emenda rejeitada ou havida por prejudicada, e não o substitutivo que é uma subespécie do projeto originariamente 
+proposto.” 
+ 
+3.2.4. Materiais (substanciais ou cláusulas pétreas) 
+ 
+Definição: As limitações materiais são aquelas que proíbem modificações violadoras do núcleo essencial de certos 
+institutos e princípios.  
+ 
+I) Constitucionalismo x democracia 
+É importante destacar que essa limitação material faz surgir um paradoxo entre o constitucionalismo e a democracia. 
+✓ A ideia do Constitucionalismo é limitar o poder e garantir a proteção dos direitos fundamentais dos indivíduos. 
+Trata-se de limitação do poder. 
+✓ Já a democracia é o governo do povo, onde há a prevalência da vontade da maioria. Assim, a democracia se volta 
+ao fortalecimento do poder político advindo do povo. 
+ 
+Ao criar cláusulas pétreas, surgem dificuldades, pois há, de um lado, a imposição de certas normas para proteger direitos; 
+de outro, há o enfraquecimento da vontade da população naquele momento.  
+ 
+I- Dificuldades:  
+1ª) de caráter temporal: “Governo dos mortos sobre os vivos” (Thomas Jefferson): questiona-se por que a vontade de 
+gerações passadas deve prevalecer sobre a vontade da geração atual. 
+✓ Thomas Jefferson propunha uma revisão constitucional a cada 19 anos de forma que não houvesse um “governo 
+dos mortos sobre os vivos”. 
+ 
+2ª) de caráter semântico: há um déficit de legitimidade democrática dos juízes. Isso ocorre porque os magistrados dão 
+a última palavra sobre a interpretação constitucional, mas eles não são eleitos pelo povo.  
+Diante disso, pode-se questionar: Por que eles podem tomar decisões que invalidam normas feitas pela maioria da 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+população (por meio dos seus representantes) ou declarar a inconstitucionalidade de uma norma feita por 
+representantes do povo com base em princípios abstratos? 
+ 
+II- Teorias de justificação (para a criação das cláusulas pétreas) 
+ 
+Existem algumas teorias para tentar justificar a criação das cláusulas pétreas: 
+a) Teoria da democracia dualista (Bruce Ackerman) 
+b) Teoria do pré-comprometimento (Jon Elster) 
+ 
+Teoria da democracia dualista 
+ 
+a) Política ordinária: deliberações dos órgãos de representação popular, ou seja, é a atuação cotidiana do 
+Congresso Nacional (exemplo: criação de leis). 
+b) Política extraordinária: decisões tomadas pelo povo em momentos de grande mobilização. Neste caso, a política 
+extraordinária estaria em patamar superior à política ordinária e, por esse motivo, poderia impor limites 
+legítimos ao exercício desta. 
+ 
+Teoria do pré-comprometimento 
+ 
+Segundo Jon Elster, as constituições democráticas são mecanismos de autovinculação da sociedade, ou seja, são 
+mecanismos de pré-comprometimento. São adotados para que a sociedade possa se proteger de suas próprias paixões 
+e fraquezas.   
+✓ As cláusulas pétreas visam a assegurar a continuidade do processo democrático. Assim, as cláusulas pétreas 
+protegem a própria sociedade contra a suas tentações momentâneas em relação às metas de longo prazo. 
+✓ A vontade momentânea deve ser deixada de lado para que o propósito maior não seja esquecido. 
+ 
+“Ulisses e as sereias” 
+Para ilustrar essa atuação das cláusulas pétreas, Jon Elster traça um paralelo entre tais normas e a Odisseia. Nesta 
+história, Ulisses faz uma viagem, mas é alertado, anteriormente, que encontraria duas sereias que encantavam os 
+navegantes. Se ele se deixasse sucumbir pelo canto das sereias, ele não conseguiria retornar. Assim sendo, Ulisses pediu 
+aos homens da embarcação que o amarrassem ao mastro do navio e que tapassem seus ouvidos com cera. Ulisses 
+ressaltou que, se ao passar pelas sereias, ele mudasse de ideia e pedisse que os tripulantes o desamarrassem, ele deveria 
+ser amarrado ainda mais. 
+✔ Neste exemplo, a vontade de Ulisses relativa ao primeiro momento deveria prevalecer em relação à vontade 
+dele exarada em um segundo momento, pois, neste último caso, ele estaria seduzido pelo canto das sereias. 
+ 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+“Ulisses Liberto” (“Ulisses Unbound”). 
+É curioso que, posteriormente, Jon Elster adotou uma nova visão acerca das cláusulas pétreas e escreveu a obra “Ulisses 
+Unbound”, em que ele defende que as cláusulas pétreas não se referem a um pré-comprometimento. Segundo o autor, 
+a maioria, no momento de elaboração das normas, quer impor os seus valores sobre uma maioria futura.  
+ 
+Obs.: Peter drunk – Peter sober” : essa é uma outra analogia feita por Stephen Holmes. A ideia é a seguinte:  
+Pedro vai a uma festa e, antes de sair de casa, fala para o amigo que, se ele estivesse bêbado, o amigo não deveria 
+entregar a chave do carro a ele. Pedro vai à festa, fica bêbado e muda de ideia. Então, pede que o amigo lhe entregue a 
+chave do carro. O amigo se recusa a entregá-la. Diante disso, pergunta-se: por que a primeira vontade de Pedro deve 
+prevalecer sobre a segunda? Porque, no primeiro momento, ele estava sóbrio; no segundo, embriagado (em analogia 
+ao que ocorre na constituição, é como se a primeira vontade de Pedro fosse a constituição em si e a segunda fossem as 
+leis ordinárias). 
+ 
+“...mas muito mais frequente é os homens serem distraídos de seus principais interesses, mais importantes, mas mais 
+longínquos, pela sedução de tentações presentes, embora muitas vezes totalmente insignificantes. Esta grande fraqueza 
+é incurável na natureza humana.” (David Hume). 
+ 

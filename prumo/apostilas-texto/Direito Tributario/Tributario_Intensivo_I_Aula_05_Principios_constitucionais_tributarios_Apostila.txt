@@ -1,0 +1,927 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+INTENSIVO I 
+RENATO DE PRETTO 
+DIREITO TRIBUTÁRIO 
+AULA 5 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+Princípios constitucionais tributários  
+ 
+ 
+Bloco 1 
+O professor inicia a aula informando sobre uma atualização recente da jurisprudência do STF. 
+✔ Na aula 3, ele trabalhou a taxa de polícia e a taxa de serviço público. 
+✔ Em março/2025, a jurisprudência do STF entendeu que são constitucionais as taxas estaduais pela utilização 
+efetiva ou potencial dos serviços públicos de prevenção e combate a incêndios. 
+✔ Veja a seguir: 
+ 
+DIREITO TRIBUTÁRIO – ATUALIZAÇÃO (AULA 3) 
+De acordo com o noticiado, no dia 26 de março de 2025, no site do STF, taxas estaduais de prevenção e combate a 
+incêndios são constitucionais”, enquanto as taxas relacionadas à vistoria veicular e à emissão de certidões em situações 
+pertinentes à defesa de direitos ou a esclarecimento de interesse pessoal são inconstitucionais. Estavam em análise as 
+ADPFs 1028 e 1029 e o RE 1417155.  
+A tese de repercussão geral fixada para o Tema 1282 foi a seguinte: 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+“São constitucionais as taxas estaduais pela utilização efetiva ou potencial dos serviços públicos de prevenção e combate 
+a incêndios, busca, salvamento ou resgate prestados ao contribuinte ou postos à sua disposição pelos corpos de 
+bombeiros militares.” 
+ 
+✔ Desse modo, a jurisprudência antes firmada no RE 643.247 e na ADI 4411, pela inconstitucionalidade da taxa de 
+combate a incêndio, fica superada. 
+ 
+Relembrando: 
+Legalidade Tributária 
+PRINCÍPIO DA LEGALIDADE TRIBUTÁRIA 
+ 
+CF, Art. 150. “Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao Distrito 
+Federal e aos Municípios: 
+I - exigir ou aumentar tributo sem lei que o estabeleça;” 
+ 
+- Rol taxativo: o STF entende que o art. 97 do CTN se trata de rol taxativo do princípio da legalidade tributária.  
+ 
+(iii) Correção monetária e dispensa de lei: 
+A correção monetária não gera o aumento do tributo, motivo pelo qual sua incidência não depende de lei.  
+A correção monetária é a mera atualização da moeda diante do fenômeno inflacionário e não se traduz em acréscimo à 
+condenação (STF e STJ).  
+ 
+Continuação: 
+ 
+- Correção monetária e índices próprios pelos Estados: 
+- Possibilidade (art. 24, I, CF); exemplo: UFESP; 
+- Índices federais como limite: os entes federados podem fixar índices próprios de correção monetária, desde que não 
+sejam superiores aos índices oficiais estabelecidos pela União - STF 
+ 
+JURISPRUDÊNCIA: 
+Em 26/09/2019, foi publicado o acórdão de repercussão geral reconhecida e mérito julgado no ARE 1.216.078  relativo ao 
+Tema 1062 do STF, com fixação da seguinte tese: 
+“Os estados-membros e o Distrito Federal podem legislar sobre índices de correção monetária e taxas de juros de mora 
+incidentes sobre seus créditos fiscais, limitando-se, porém, aos percentuais estabelecidos pela União para os mesmos 
+fins.” 
+ 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+Súmula nº 160, STJ. “É defeso, ao Município, atualizar o IPTU, mediante decreto, em percentual superior ao índice oficial 
+de correção monetária.” 
+ 
+E para os Municípios? 
+- Acompanhar julgamento do Tema nº 1217 – Fisco - Municípios - Correção - Juros – STF, RE 1.346.152: Possibilidade de 
+os municípios fixarem índices de correção monetária e taxas de juros de mora para seus créditos tributários em percentual 
+superior ao estabelecido pela União para os mesmos fins. 
+ 
+✔ A correção monetária é a atualização da moeda diante da inflação.  
+ 
+(iv) Atualização da base de cálculo (dispensa lei) x aumento da base de cálculo (necessidade de lei):  
+A atualização é considerada constitucional quando o índice oficial de correção monetária é observado pelos entes.  
+ 
+STF, Tema 211 - Necessidade de lei em sentido formal para a atualização do valor venal de imóveis. 
+Tese firmada: 
+A majoração do valor venal dos imóveis para efeito da cobrança de IPTU não prescinde da edição de lei em sentido formal, 
+exigência que somente se pode afastar quando a atualização não excede os índices inflacionários anuais de correção 
+monetária. 
+ 
+Art. 156, §1º, CF. Sem prejuízo da progressividade no tempo a que se refere o art. 182, § 4º, inciso II, o imposto previsto 
+no inciso I poderá: 
+(...) III - ter sua base de cálculo atualizada pelo Poder Executivo, conforme critérios estabelecidos em lei municipal – EC nº 
+132/2023. 
+ 
+✔ Em dezembro de 2023, com a reforma tributária, houve alteração do Art. 156, §1º, CF. 
+ 
+(v) Medida Provisória (art. 62, § 2º, CF): possibilidade em matéria tributária, salvo se matéria tributária reservada à lei 
+complementar (art. 62, § 1º, III, CF)*. 
+ 
+Art. 62, § 2º, CF. Medida provisória que implique instituição ou majoração de impostos, exceto os previstos nos arts. 153, 
+I, II, IV, V, e 154, II, só produzirá efeitos no exercício financeiro seguinte se houver sido convertida em lei até o último dia 
+daquele em que foi editada.  
+ 
+✔ O professor destaca que a MP, em matéria tributária, é permitida pela CF/1988. 
+✔ Exceção: se a matéria tributária for reservada à lei complementar (art. 62, § 1º, III, CF), não é possível haver MP. 
+ 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+A medida provisória pode instituir tributos quando a matéria não é reservada à lei complementar. Assim, não é possível, 
+exemplificativamente, a instituição por meio de medida provisória sobre Impostos sobre grandes fortunas (art. 153, VII, 
+da CF). 
+ 
+(vi) Lei ≠ “legislação tributária” (art. 96, CTN)  
+A expressão “legislação tributária” é mais ampla e compreende leis, tratados e convenções internacionais, decretos e 
+normas complementares “que versem, no todo ou em parte, sobre tributos e relações jurídicas a eles pertinentes”. 
+ 
+CTN, Art. 96. “A expressão "legislação tributária" compreende as leis, os tratados e as convenções internacionais, os 
+decretos e as normas complementares que versem, no todo ou em parte, sobre tributos e relações jurídicas a eles 
+pertinentes.” 
+ 
+(vii) Aparentes exceções  ou “legalidade flexível” ou mitigações ou atenuações ou exceções (posição minoritária quanto 
+a esse último sinônimo – “exceções”) ao Princípio da Legalidade Tributária: 
+- Alterações que se seguem apenas para as ALÍQUOTAS (e não para a base de cálculo); 
+(a) art. 153, § 1º, CF: II, IE, IPI e IOF – impostos extrafiscais; 
+(b) Art. 155, § 4º, IV, c, CF: ICMS-combustíveis monofásico; 
+ 
+- ICMS, como regra, é plurifásico: incidência na produção, indústria e comércio; 
+(c) Art. 177, § 4º, I, b, CF: CIDE-combustíveis. 
+ 
+CF, Art. 153, § 1º. “É facultado ao Poder Executivo, atendidas as condições e os limites estabelecidos em lei, alterar as 
+alíquotas dos impostos enumerados nos incisos I, II, IV e V.” 
+ 
+✔ O art. 153, §1º da CF permite que ato do Poder Executivo estabeleça as alíquotas dos impostos de importação, 
+exportação, IPI e IOF dentro das alíquotas mínimas e máximas fixadas em lei. Por esse motivo, ele mitiga o 
+princípio da legalidade tributária. 
+Exemplo: as alíquotas dos impostos de importação, exportação, IPI e IOF podem ser fixadas por meio de decreto 
+do Presidente da República desde que sejam observados os limites mínimos e máximos previstos em lei. 
+ 
+Obs.: Os impostos extrafiscais são utilizados para estimular ou desestimular a economia e exigem atuação rápida do 
+Poder  Executivo. Por esse motivo, permite-se a alteração das alíquotas nos termos acima analisados. 
+ 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+CF, Art. 177, § 4º, I, b. “A lei que instituir contribuição de intervenção no domínio econômico relativa às atividades de 
+importação ou comercialização de petróleo e seus derivados, gás natural e seus derivados e álcool combustível deverá 
+atender aos seguintes requisitos: (Cide-Petróleos) 
+I - a alíquota da contribuição poderá ser: 
+(...)  
+b) reduzida e restabelecida por ato do Poder Executivo, não se lhe aplicando o disposto no art. 150, III, b;” 
+ 
+O art. 177, §4º, I, “b”, da CF, trata da CIDE-combustíveis/petróleo e permite que suas  sejam reduzidas e restabelecida por 
+ato do Poder Executivo, dentro das alíquotas máximas e mínimas previstas em lei. 
+ 
+CF, Art. 155, § 4º, IV, c. “Na hipótese do inciso XII, h, observar-se-á o seguinte: 
+(...)  
+IV - as alíquotas do imposto serão definidas mediante deliberação dos Estados e Distrito Federal, nos termos do § 2º, XII, 
+g, observando-se o seguinte: 
+(...)  
+c) poderão ser reduzidas e restabelecidas, não se lhes aplicando o disposto no art. 150, III, b.  
+ 
+O art. 155, § 4º, IV, c, da CF trata do ICMS-combustíveis monofásico e permite que sua alíquota seja reduzida e 
+restabelecida por meio do Convênio de ICMS (sem necessidade de lei). 
+ 
+Bloco 2 
+ 
+O disposto no inciso IV, que cita: - “as alíquotas do imposto serão definidas mediante deliberação dos Estados e Distrito 
+Federal, nos termos do § 2º, XII, g, observando-se o seguinte” necessita de Convênio de ICMS. 
+    
+- Não recepção dos arts. 21, 26 e 65 do CTN: ato do Poder Executivo não pode alterar base de cálculo do II, IE e IOF, 
+respectivamente. 
+ 
+(viii) Lei delegada (art. 68, CF): possibilidade de utilização na esfera tributária, salvo se matéria reservada à lei 
+complementar (art. 68, § 1º, CF); 
+ 
+✔ A lei delegada pode criar ou majorar um tributo, desde que a matéria não seja reservada à lei complementar. 
+ 
+(ix) Decreto ou regulamento delegado: impossibilidade (STF); 
+Exemplo: lei genérica estadual que autorizava determinado benefício fiscal, permitindo a regulamentação pelo Poder 
+Executivo. Nesse caso, a lei afrontava o princípio da separação de poderes. 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+“AÇÃO DIRETA DE INCONSTITUCIONALIDADE. DIREITO TRIBUTÁRIO. LEI PARAENSE N. 6.489/2002. AUTORIZAÇÃO 
+LEGISLATIVA PARA O PODER EXECUTIVO CONCEDER, POR REGULAMENTO, OS BENEFÍCIOS FISCAIS DA REMISSÃO E DA 
+ANISTIA. PRINCÍPIOS DA SEPARAÇÃO DOS PODERES E DA RESERVA ABSOLUTA DE LEI FORMAL. ART. 150, § 6º DA 
+CONSTITUIÇÃO FEDERAL. AÇÃO JULGADA PROCEDENTE.  1. A adoção do processo legislativo decorrente do art. 150, § 6º, 
+da Constituição Federal, tende a coibir o uso desses institutos de desoneração tributária como moeda de barganha para 
+a obtenção de vantagem pessoal pela autoridade pública, pois a fixação, pelo mesmo Poder instituidor do tributo, de 
+requisitos objetivos para a concessão do benefício tende a mitigar arbítrio do Chefe do Poder Executivo,  garantindo que 
+qualquer pessoa física ou jurídica enquadrada nas hipóteses legalmente previstas usufrua da benesse tributária,  
+homenageando-se aos princípios constitucionais da impessoalidade, da legalidade e da moralidade administrativas (art. 
+37, caput, da Constituição da República). 2. A autorização para a concessão de remissão e anistia, a ser feita “na forma 
+prevista em regulamento” (art. 25 da Lei n. 6. 489/2002),  configura delegação ao Chefe do Poder Executivo em tema 
+inafastável do Poder Legislativo.  3. Ação julgada procedente.” (STF, ADI nº 3462-6). 
+ 
+✔ Obs.: A remissão é uma causa de extinção do crédito tributário, ao passo que a anistia se trata de causa de 
+exclusão do crédito tributário, e ambos os casos pressupõem a existência de lei. 
+ 
+- Flexibilização da posição inicial pelo STF desde que exista o desenho mínimo na lei no caso de delegação legislativa: 
+O STF admite a flexibilização do princípio da legalidade tributária e permite que a complementação ou a regulamentação 
+seja realizada pelo Poder Executivo quando a lei traça seus contornos mínimos. 
+ 
+Ao remeter a disciplina do parcelamento às regras atinentes à moratória, a lei complementar exigiu que a legislação 
+definidora do instituto promovesse a especificação mínima das condições e dos requisitos para sua outorga em favor do 
+contribuinte. Em matéria de delegação legislativa, a jurisprudência da Corte tem acompanhado um movimento de 
+maior flexibilização do Princípio da Legalidade, desde que o legislador estabeleça um desenho mínimo que evite o 
+arbítrio. O grau de indeterminação com que operou a Lei estadual 11.453/2000, ao meramente autorizar o Poder 
+Executivo a conceder o parcelamento, provocou a degradação da reserva legal, consagrada pelo art. 150, I, da CF. Isso 
+porque a remessa ao ato infralegal não pode resultar em desapoderamento do legislador no trato de elementos essenciais 
+da obrigação tributária. Para o respeito do princípio da legalidade, seria essencial que a lei (em sentido estrito), além de 
+prescrever o tributo a que se aplica (IPVA) e a categoria de contribuintes afetados pela medida legislativa (inadimplentes), 
+também definisse o prazo de duração da medida, com indicação do número de prestações, com seus vencimentos, e as 
+garantias que o contribuinte deva oferecer, conforme determina o art. 153 do CTN. 
+[STF, ADI 2.304, rel. min. Dias Toffoli, j. 12-4-2018, P, DJE de 3-5-2018.] 
+ 
+Tema 829 - Validade da exigência da taxa para expedição da Anotação de Responsabilidade Técnica (ART), baseada na Lei 
+6.994/1982, que estabeleceu limites máximos para a ART. 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+(Relator: MIN. DIAS TOFFOLI, Leading Case: RE 838284)  
+ 
+– Tese fixada: 
+“Não viola a legalidade tributária a lei que, prescrevendo o teto, possibilita o ato normativo infralegal fixar o valor de 
+taxa em proporção razoável com os custos da atuação estatal, valor esse que não pode ser atualizado por ato do próprio 
+conselho de fiscalização em percentual superior aos índices de correção monetária legalmente previstos.” 
+ 
+(x) Princípio da transparência fiscal ou transparência da carga tributária ou transparência dos impostos (art. 150, § 5º, 
+CF; regulamentado pela Lei nº 12.741/12); 
+  
+- Reforço no art. 6º, III, do Código de Defesa do Consumidor (Lei nº 8.078/90); 
+ 
+CF, Art. 150, § 5º. “A lei determinará medidas para que os consumidores sejam esclarecidos acerca dos impostos que 
+incidam sobre mercadorias e serviços.” 
+ 
+(xi) Concessão de benefícios ou incentivos fiscais: lei específica indispensável (art. 150, § 6º, CF); 
+ 
+O art. 150, § 6º, da CF trata da necessidade de lei específica para concessão de benefícios fiscais. A lei específica é aquela 
+que guarda pertinência com o tema objeto da exclusão/extinção de determinado crédito tributário.  
+ 
+- Procura-se evitar o “contrabando legislativo”. 
+Exemplo: o art. 150, §6º, da CF, evita que um benefício fiscal seja inserido em projeto de lei sem que ele possua pertinência 
+com o objeto do projeto. 
+ 
+CF, Art. 150, § 6º. “Qualquer subsídio ou isenção, redução de base de cálculo, concessão de crédito presumido, anistia ou 
+remissão, relativos a impostos, taxas ou contribuições, só poderá ser concedido mediante lei específica, federal, estadual 
+ou municipal, que regule exclusivamente as matérias acima enumeradas ou o correspondente tributo ou contribuição, 
+sem prejuízo do disposto no art. 155, § 2º, XII, g.” 
+ 
+Igualdade Tributária 
+IGUALDADE EM MATÉRIA TRIBUTÁRIA 
+(i) Previsão (*): 
+ 
+CF, Art. 150. “Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao Distrito 
+Federal e aos Municípios: 
+(...)  
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+II - instituir tratamento desigual entre contribuintes que se encontrem em situação equivalente, proibida qualquer 
+distinção em razão de ocupação profissional ou função por eles exercida, independentemente da denominação jurídica 
+dos rendimentos, títulos ou direitos;” 
+ 
+O princípio da igualdade/isonomia em matéria tributária busca o mesmo tratamento aos contribuintes de situações 
+equivalentes, proibindo as discriminações arbitrárias.  
+ 
+(ii) Finalidade: 
+- Vedação a diferenciações arbitrárias, a “privilégios odiosos”; 
+ 
+- Exemplo: inconstitucionalidade de lei estadual que concedeu, indevidamente, isenção aos membros do Ministério 
+Público de custas e emolumentos (STF, ADI 3260/RN) (*); 
+ 
+O STF declarou a inconstitucionalidade de benefício fiscal relacionado a taxas judiciárias concedido por lei estadual 
+unicamente em razão da função exercida pelo contribuinte (membro do MP). 
+ 
+EMENTA: AÇÃO DIRETA DE INCONSTITUCIONALIDADE. ARTIGO 271 DA LEI ORGÂNICA E ESTATUTO DO MINISTÉRIO 
+PÚBLICO DO ESTADO DO RIO GRANDE DO NORTE --- LEI COMPLEMENTAR N. 141/96. ISENÇÃO CONCEDIDA AOS 
+MEMBROS DO MINISTÉRIO PÚBLICO, INCLUSIVE OS INATIVOS, DO PAGAMENTO DE CUSTAS JUDICIAIS, NOTARIAIS, 
+CARTORÁRIAS E QUAISQUER TAXAS OU EMOLUMENTOS. QUEBRA DA IGUALDADE DE TRATAMENTO AOS 
+CONTRIBUINTES. AFRONTA AO DISPOSTO NO ARTIGO 150, INCISO II, DA CONSTITUIÇÃO DO BRASIL. 1. A lei complementar 
+estadual que isenta os membros do Ministério Público do pagamento de custas judiciais, notariais, cartorárias e 
+quaisquer taxas ou emolumentos fere o disposto no artigo 150, inciso II, da Constituição do Brasil. (STF, ADI 3260). 
+ 
+. STF invalida leis de SE e do CE que isentam servidores estaduais de “taxa” de concurso público (maio/2022) 
+Para a maioria do colegiado, as normas criam privilégio incompatível com a ordem constitucional. O Plenário do Supremo 
+Tribunal Federal (STF) declarou a inconstitucionalidade de leis dos Estados de Sergipe e do Ceará que concediam isenção 
+do pagamento de taxa de inscrição em concursos a servidores públicos estaduais. Na sessão virtual concluída em 13/5, o 
+colegiado, por maioria, julgou procedentes as Ações Diretas de Inconstitucionalidade (ADIs) 3918 (SE) e 5818 (CE), 
+ajuizadas pela Procuradoria-Geral da República (PGR).  
+https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=487249&ori=1 
+ 
+O STF declarou recentemente a inconstitucionalidade de duas leis estaduais que tratavam de isenção de inscrição em 
+concurso público em razão da ocupação profissional de servidor estadual. 
+ 
+- Isenção de “taxa” de inscrição em concurso público para desempregado (STF, ADI 2672): constitucionalidade; 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+- Valor pago a título de inscrição em concurso público não possui natureza jurídica tributária: 
+ 
+PREJUDICADO. MINISTÉRIO PÚBLICO FEDERAL. LEGITIMIDADE E INTERESSE DE AGIR. SENTENÇA DE EXTINÇÃO SEM 
+RESOLUÇÃO DE MÉRITO. REFORMADA. MATÉRIA DE DIREITO. ARTIGO 515, §3º, CPC, APLICAÇÃO. CONCURSO PÚBLICO. 
+ISENÇÃO. TAXA DE INSCRIÇÃO. HIPOSSUFICIENTE COMPROVADA. POSSIBILIDADE. ART. 11 DA LEI 8.112/90 E ARTS. 5º E 
+37, I, DA CARTA MAGNA. VALIDADE DO CONCURSO EXAURIDA EM 02.04.2012. PERDA PARCIAL SUPERVENIENTE DO 
+OBJETO DA AÇÃO. PARTE REMANESCENTE DO PEDIDO. PROCEDENTE. 1. Ação civil pública proposto pelo Ministério 
+Público Federal para que o edital de concurso público para provimento de cargos de analista e técnico judiciários do 
+Tribunal Regional Federal da 3ª Região contenha hipóteses de isenção da taxa de inscrição aos candidatos 
+comprovadamente hipossuficientes economicamente. 2. Se o certame já foi realizado e os candidatos aprovados 
+nomeados, o agravo retido, embora reiterado, encontra-se prejudicado. 3. Evidente o interesse de agir do Parquet, pois 
+não há incidência do parágrafo único do artigo 1º da Lei nº 7.347/85 acrescentado pela MP nº 2.180-35/2001, visto que 
+a taxa de inscrição não tem natureza tributária. 4. A legitimidade do Ministério Público para ingressar em... 
+(STF, RE 1114124, Relator(a): Min. ROBERTO BARROSO, Julgamento: 10/09/2018, Publicação: 13/09/2018). 
+ 
+EMENTA Ação direta de inconstitucionalidade. Artigo 4º, parágrafo único, da Lei nº 11.449, de 2 de junho de 1988, do 
+Estado do Ceará, inserido pela Lei nº 11.551 do referido Estado, de 18 de maio de 1989. Isenção da taxa de inscrição em 
+concursos públicos concedida aos servidores públicos estaduais. Violação do princípio da isonomia ou igualdade. 
+Procedência do pedido. 1. O princípio da igualdade situa-se no âmbito dos direitos e garantias fundamentais, traduzindo-
+se em valor regente, informativo e irradiante da ordem constitucional e, por conseguinte, de todo o ordenamento jurídico. 
+Nessa esteira, no caput do art. 5º da Constituição Federal consta o preceito de que todos são iguais perante a lei, o que 
+reverbera ao longo do texto constitucional, importando não só a proibição de todas as formas de discriminação, como 
+também a submissão de todos os indivíduos ao amparo e à força da lei de forma isonômica. 2. A noção de igualdade não 
+se encerra em sua dimensão meramente formal, de igualdade perante a lei. Ela contempla ainda um caráter material, 
+pelo qual se busca concretizar a justiça social e os outros objetivos fundamentais da República (art. 3º da CRFB/88). É com 
+base nesse viés material que a lei eventualmente estabelece distinções a fim de compensar os indivíduos que se 
+encontram em situação desprivilegiada para elevá-los ao patamar dos demais. 3. No caso em apreço, o critério utilizado 
+pela norma para a isenção da taxa de inscrição nos concursos públicos estaduais é a existência da qualidade de servidor 
+público estadual. Além de não haver correlação lógica entre o fator de discriminação escolhido pelo Estado do Ceará e o 
+tratamento desigual estipulado pela norma, esse tratamento desigual também não se justifica à luz do ordenamento 
+constitucional. 4. Ao conceder a isenção a uma categoria que teria condições de arcar com os custos da inscrição no 
+certame, o Estado amplia a desvantagem daqueles que, por insuficiência de recursos, não conseguem pagar tal quantia – 
+e, portanto, sequer têm a chance de concorrer por um cargo na Administração estadual –, restringindo, 
+consequentemente, o acesso à via do concurso público. A porta de entrada para o concurso público deve ser igualmente 
+acessível a todos os cidadãos, sendo válidas as medidas que fomentem essa igualdade de acesso, e não as que ampliem 
+a desigualdade entre os possíveis candidatos. 5. A categoria beneficiada pela norma ora impugnada não vê sua 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+participação em concursos públicos obstada pela exigência do pagamento da taxa de inscrição. Consequentemente, a 
+medida ora analisada não tem a finalidade de promover a igualdade substancial, ou seja, não está voltada à mitigação de 
+uma discriminação ou de uma desigualdade constatada na sociedade. 6. Não se constata a cogitada correlação entre a 
+facilitação da inscrição para servidores públicos e o princípio da eficiência. É que, de um lado, esse benefício não se presta 
+para motivar tais servidores a continuar estudando, a participar de ações de formação continuada e/ou a se preparar para 
+outros certames no âmbito do Estado; de outro, há outras formas de fomentar o bom desempenho no mister público e 
+de valorizar a categoria, o que, porém, não pode se dar pela quebra de isonomia no acesso ao certame. 
+ 
+7. O fato de a taxa de concurso público não ostentar feição tributária não quer dizer que a concessão da sua isenção 
+estaria inserida em um espaço de completa discricionariedade. Nada obriga o Estado a conceder uma isenção dessa 
+natureza, porém, ao fazê-lo, não está autorizado a privilegiar determinados grupos de forma anti-isonômica. Isso porque 
+todo e qualquer ato da Administração Pública se encontra submetido à tábua axiológica da Constituição. Inexistindo 
+justificação razoável para a concessão da isenção, como no caso da lei cearense, a medida importa em privilégio 
+incompatível com a ordem constitucional. 8. O Supremo Tribunal Federal tem o concurso público como mecanismo que, 
+por excelência, proporciona a realização concreta dos princípios constitucionais da isonomia e da impessoalidade, motivo 
+pelo qual, em várias ocasiões, declarou a inconstitucionalidade de normas que veiculavam quebra da igualdade entre os 
+candidatos (v.g., ADI nº 1.350/RO, Rel. Min. Celso de Mello, DJ de 1º/12/06; ADI nº 2.949/MG, Tribunal Pleno, Rel. Min. 
+Joaquim Barbosa, red. do ac. Min. Marco Aurélio, DJe de 28/5/15; ADI nº 2.364/AL, Tribunal Pleno, Rel. Min. Celso de 
+Mello, DJe 7/3/19; ADI nº 3.522/RS, Tribunal Pleno, Rel. Min. Marco Aurélio, DJ de 12/5/06; e ADI nº 5.776/BA, Tribunal 
+Pleno, Rel. Min. Alexandre de Moraes, DJe de 3/4/19). De outro lado, a Suprema Corte também tem proclamado a 
+constitucionalidade de normas que, com fulcro na ideia de igualdade material, instituem benefício em favor de grupo 
+social desfavorecido (v.g., ADI nº 2.177, Tribunal Pleno, Rel. Min. Gilmar Mendes, DJe de 17/10/19; ADPF nº 186, Tribunal 
+Pleno, Rel. Min. Ricardo Lewandowski, DJe de 20/10/14; ADI nº 2.672, Tribunal Pleno, Rel. Min. Ellen Gracie, red. do ac. 
+Min. Ayres Britto, DJ de 10/11/06). 9. A norma estadual questionada não se amolda às hipóteses excepcionais 
+mencionadas, pois promove o agrupamento de candidatos em dois grupos bem distintos – os que já são servidores 
+públicos e os que não o são – e concede preferência apenas ao primeiro grupo, resultando em um desarrazoado discrímen, 
+desprovido de fundamento jurídico. 10. Pedido julgado procedente para declarar a inconstitucionalidade do parágrafo 
+único do art. 4º da Lei estadual nº 11.449, de 2 de junho de 1988, inserido pela Lei nº 11.551, de 18 de maio de 1989, do 
+Estado do Ceará. 
+(ADI 5818, Relator(a): RICARDO LEWANDOWSKI, Relator(a) p/ Acórdão: DIAS TOFFOLI, Tribunal Pleno, julgado em 16-05-
+2022, PROCESSO ELETRÔNICO DJe-155  DIVULG 04-08-2022  PUBLIC 05-08-2022) 
+ 
+Bloco 3 
+Questão de concurso 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+(2024/FGV/ENAM/Exame Nacional da Magistratura - ENAM (2024.2) Determinada Lei do Estado Alfa isentou os servidores 
+públicos do respectivo Estado do pagamento da taxa de inscrição em concursos públicos realizados por Alfa, com a 
+finalidade de motivá-los a continuar a se aperfeiçoar tecnicamente. Sobre a referida norma, assinale a afirmativa correta. 
+A) É constitucional, pois observou o princípio da eficiência ao implementar a medida que beneficia seus servidores, com 
+a finalidade de motivá-los a continuar estudando e a participar de ações de formação continuada.  
+B) É constitucional, pois observou o princípio da igualdade no viés material, já que a norma estabeleceu distinções a fim 
+de compensar os indivíduos que se encontram em situação desprivilegiada para elevá-los ao patamar dos demais. 
+C) É inconstitucional, pois a medida aprovada não tem a finalidade de promover a igualdade substancial, ou seja, não está 
+voltada à mitigação de uma discriminação ou de uma desigualdade constatada na sociedade. 
+D) É constitucional, pois a taxa de inscrição em concurso público não tem natureza tributária e, portanto, a concessão da 
+isenção está inserida em um espaço de discricionariedade administrativa para a gestão dos recursos públicos. 
+E) É inconstitucional, pois a concessão da isenção de taxa tem natureza tributária e, portanto, é necessária a observância 
+dos princípios constitucionais tributários. 
+Gabarito: C 
+ 
+Outros Precedentes do STF: 
+- Inconstitucionalidade de lei municipal que concedeu isenção de IPTU em razão da qualidade de servidor estadual do 
+contribuinte (STF, AGRAG 157.871-9); 
+ 
+- inconstitucionalidade de lei estadual que concedeu isenção de ICMS à operação de aquisição de automóveis por oficiais 
+de justiça estaduais (STF, ADI 4.276, Rel. Min. Luiz Fux). 
+ 
+- Não é possível ao Judiciário estender isenção (ex.: alíquota do IPI diferenciada para os produtores de açúcar localizados 
+nos Estados das regiões norte e nordeste) a contribuintes não contemplados pela lei, a título de isonomia, visto que a 
+concessão de tal benesse é ato discricionário, no qual o Poder Executivo implementa suas políticas fiscais, sociais e 
+econômicas (STF, RE 344.331-PR); confira ainda: arts. 108, § 2º e 111, II, ambos do CTN; 
+ 
+✔ O Poder Judiciário não pode estender benefício fiscal para contribuinte que não se enquadra na lei que o disciplina 
+(princípio da isonomia), pois ele deve ser concedido mediante lei dos Poderes Executivo e Legislativo.  
+✔ A concessão de benefício fiscal pressupõe uma faculdade do Poder Legislativo. 
+✔ Entretanto, recentemente, no julgamento da ADO 30, o STF estendeu uma isenção de IPI na aquisição de 
+automóveis para pessoas com deficiência com fundamento no princípio da isonomia e na Convenção  dos Direitos 
+da Pessoa com Deficiência, que possui  status constitucional (deficiência auditiva). 
+ 
+No entanto, confira a ADO 30 do STF: 
+ 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+“(...) 2. A isenção do IPI de que trata o art. 1º, IV, da Lei nº 8.989/95 foi estabelecida como uma forma de realizar políticas 
+públicas de natureza constitucional, consistentes no fortalecimento do processo de inclusão social das pessoas 
+beneficiadas, na facilitação da locomoção dessas pessoas e na melhoria das condições para que elas exerçam suas 
+atividades, busquem atendimento para suas necessidades e alcancem autonomia e independência. (...) 4. O poder 
+público, ao deixar de incluir as pessoas com deficiência auditiva no rol daquele dispositivo, promoveu políticas públicas 
+de modo incompleto, ofendendo, além da não discriminação, a dignidade da pessoa humana e outros direitos 
+constitucionalmente reconhecidos como essenciais, como os direitos à mobilidade pessoal com a máxima 
+independência possível, à acessibilidade e à inclusão social. Tal omissão constitui violação da Convenção sobre os 
+Direitos das Pessoas com Deficiência, aprovada conforme o art. 5, § 3º, da CF/88. Necessidade do controle jurisdicional. 
+(...) 6. Ação direta de inconstitucionalidade por omissão julgada procedente, declarando-se a inconstitucionalidade por 
+omissão da Lei nº 8.989, de 24 de fevereiro de 1995, determinando-se a aplicação de seu art. 1º, inciso IV, com a redação 
+dada pela Lei nº 10.690/03, às pessoas com deficiência auditiva, enquanto perdurar a omissão legislativa. Fica 
+estabelecido o prazo de 18 (dezoito) meses, a contar da data da publicação do acórdão, para que o Congresso Nacional 
+adote as medidas legislativas necessárias a suprir a omissão.” 
+(STF, ADO 30, Relator(a): DIAS TOFFOLI, Tribunal Pleno, julgado em 24/08/2020, PROCESSO ELETRÔNICO DJe-243  DIVULG 
+05-10-2020  PUBLIC 06-10-2020). 
+ 
+✔ No julgamento da ADO 30, o STF aplica efeito concreto e estende o benefício previsto em lei federal para pessoas 
+com deficiência auditiva. Posteriormente, a legislação federal foi alterada e passou a prever expressamente o 
+benefício às pessoas com tal deficiência. 
+ 
+JURISPRUDÊNCIA - STF 
+Simples Nacional: vedação e isonomia. 
+É constitucional a exigência contida no art. 17, V, da LC 123/2006 (“Art. 17. Não poderão recolher os impostos e 
+contribuições na forma do Simples Nacional a microempresa ou a empresa de pequeno porte: ... V - que possua débito 
+com o Instituto Nacional do Seguro Social - INSS, ou com as Fazendas Públicas Federal, Estadual ou Municipal, cuja 
+exigibilidade não esteja suspensa”). Sublinhou-se que a Corte já teria afirmado não haver ofensa ao princípio da isonomia 
+tributária se a lei, por motivos extrafiscais, imprimisse tratamento desigual a microempresas e empresas de pequeno 
+porte de capacidade contributiva distinta, ao afastar do Simples Nacional as pessoas jurídicas cujos sócios teriam condição 
+de disputar o mercado de trabalho sem assistência do Estado. A Corte, ainda, teria reconhecido a possibilidade de se 
+estabelecerem exclusões do regime simplificado com base em critérios subjetivos. Dessa forma, reputou-se não haver 
+óbice a que o legislador infraconstitucional criasse restrições de ordem subjetiva a uma proteção constitucionalmente 
+prevista. (...) Dessa perspectiva, a norma em discussão não violaria o princípio da isonomia, mas o confirmaria, pois o 
+adimplente e o inadimplente não estariam na mesma situação jurídica (STF, RE 627543/RS, rel. Min. Dias Toffoli, 
+30.10.2013) (Informativo 726, Plenário, Repercussão Geral). 
+ 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+-Tema 363 (RE/RG) - Impedimento à adesão ao regime tributário do Simples Nacional de microempresas ou empresas de 
+pequeno porte com pendências tributárias ou previdenciárias. 
+Tese: “É constitucional o art. 17, V, da Lei Complementar 123/2006, que veda a adesão ao Simples Nacional à 
+microempresa ou à empresa de pequeno porte que possua débito com o Instituto Nacional do Seguro Social - INSS ou 
+com as Fazendas Públicas Federal, Estadual ou Municipal, cuja exigibilidade não esteja suspensa”.  
+ 
+PRINCÍPIO DA IRRETROATIVIDADE TRIBUTÁRIA 
+ 
+(i) Previsão: 
+O art. 150, III, da CF protege o princípio da segurança jurídica, que zela pela previsibilidade respaldada nos princípios da 
+irretroatividade tributária (art. 150, III, “a”, CF) e anterioridade tributária (art. 150, III, “b” e “c”, CF). 
+ 
+CF, art. 150, III, a. “Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao 
+Distrito Federal e aos Municípios: 
+(...)  
+III - cobrar tributos: 
+a) em relação a fatos geradores ocorridos antes do início da vigência da lei que os houver instituído ou aumentado;” 
+ 
+Cuidado: 
+- Irretroatividade tributária: relevância da entrada em vigor da lei (vigência da lei) – Somente a partir da vigência, os fatos 
+geradores ocorridos poderão ser tributados (não é a partir da publicação). 
+≠ 
+- Anterioridade tributária: relevância da publicação da lei;  
+ 
+✔ Obs.: O princípio da irretroatividade tributária se preocupa com a vigência da lei e essa preocupação o diferencia 
+do princípio da anterioridade tributária, que se preocupa com a publicação da lei tributária. 
+ 
+(ii) Retroatividade tributária infraconstitucional - Arts. 106 e 144, § 1º, CTN. (*) 
+Embora a Constituição não trate da retroatividade da lei tributária, ela é disciplinada nos arts. 106 e 144, §1º CTN que 
+foram por ela recepcionados.  
+ 
+(ii.1) 
+CTN, Art. 106. “A lei aplica-se a ato ou fato pretérito: 
+I - em qualquer caso, quando seja expressamente interpretativa, excluída a aplicação de penalidade à infração dos 
+dispositivos interpretados; (lei tributária interpretativa) 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+II - tratando-se de ato não definitivamente julgado : (essa retroatividade de ato não definitivamente julgado engloba 
+apenas a multa tributário – não envolve o tributo) 
+a) quando deixe de defini-lo como infração; 
+b) quando deixe de tratá-lo como contrário a qualquer exigência de ação ou omissão, desde que não tenha sido 
+fraudulento e não tenha implicado em falta de pagamento de tributo; 
+c) quando lhe comine penalidade menos severa que a prevista na lei vigente ao tempo da sua prática. 
+ 
+● Inciso I – lei interpretativa; 
+- “Interpretação autêntica” (lei posterior interpretativa declara o conteúdo de lei pretérita): a interpretação autêntica é 
+realizada pelo legislativo. 
+ 
+ - Caracterização da interpretação autêntica apenas se a lei for de “conteúdo declaratório”; se de conteúdo constitutivo 
+(exemplo: mudança da jurisprudência), não pode retroagir. 
+ 
+✔ Obs.: O professor destaca que, muitas vezes, a lei se autodenomina interpretativa para que possa retroagir. 
+Contudo, seu conteúdo deve ser analisado cm atenção, pois ela somente será interpretativa se seu conteúdo for 
+meramente declaratório.  
+ 
+Exemplo: não é possível a retroatividade de uma lei com conteúdo constitutivo que pretende a revisão de jurisprudência 
+- foi o que aconteceu com a redação do art. 4º da Lei 118/05, que foi alterada para remodelar a contagem do prazo de 
+repetição de indébito tributário de tributos sujeitos ao lançamento por homologação, estabelecendo o prazo de 5 anos 
+contados do pagamento indevido. 
+ 
+- Art. 4º, LC nº 118/05. Esta Lei entra em vigor 120 (cento e vinte) dias após sua publicação, observado, quanto ao art. 3º, 
+o disposto no art. 106, inciso I, da Lei nº 5.172, de 25 de outubro de 1966 - Código Tributário Nacional. 
+ 
+Tese de Repercussão Geral: 
+É inconstitucional o art. 4º, segunda parte, da Lei Complementar 118/2005, de modo que, para os tributos sujeitos a 
+homologação, o novo prazo de 5 anos para a repetição ou compensação de indébito aplica-se tão somente às ações 
+ajuizadas após o decurso da vacatio legis de 120 dias, ou seja, a partir de 9 de junho de 2005. 
+[Tese definida no RE 566.621, rel. min. Ellen Gracie, P, j. 4-8-2011, DJE 195 de 11-10-2011, Tema 4] 
+ 
+PIS e COFINS. Cigarros. Comércio atacadista. Fabricante. Substituição tributária. Lei posterior sem conteúdo 
+interpretativo. Alargamento do beneficiário do instituto. Impossibilidade de aplicação retroativa. 
+DESTAQUE 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+O art. 29 da Lei n. 10.865/2004, ao permitir que o instituto da substituição tributária do "comerciante varejista" também 
+fosse aplicado ao "comerciante atacadista" não operou dentro do sentido e alcance das leis anteriores, de modo que não 
+há uma relação de interpretação para fins de aplicação retroativa da norma. 
+(STJ, REsp 1.515.500-RS, Rel. Ministro Benedito Gonçalves, Primeira Turma, por unanimidade, julgado em 12/3/2024, DJe 
+19/3/2024). 
+ 
+Bloco 4 
+● Inciso II - ato não definitivamente julgado por meio do qual tenha sido imposta penalidade (in dubio pro infrator - 
+retroatividade da lei tributária penalizadora mais benéfica): julgamento administrativo ou judicial (até o momento 
+anterior ao pagamento); 
+ 
+A hipótese de retroatividade da lei tributária prevista no art. 106, II, do CTN é válida apenas em relação às multas/infrações 
+tributárias, não abrangendo os tributos. Além disso, não é possível a retroatividade da lei quando o  ato já tiver sido 
+definitivamente julgado. 
+ 
+Exemplo: se o contribuinte apresenta defesa administrativa para questionar a aplicação de uma multa ou a questiona 
+judicialmente, se surge lei estabelecendo penalidade mais branda quando o ato ainda não foi definitivamente julgado, ele 
+pode ser beneficiado. 
+ 
+No âmbito administrativo, não há ato definitivamente julgado enquanto não houver o julgamento do último recurso. No 
+âmbito judicial, o STJ entende que o ato será definitivamente julgado em caso de adjudicação, arrematação ou remição. 
+ 
+STJ: 
+Tributário. Redução de Multa. Lei Estadual 9.399/96. Art. 106, II, "c", do CTN. Retroatividade. 1. O artigo 106, II, "c", do 
+CTN, admite que lei posterior por ser mais benéfica se aplique a fatos pretéritos, desde que o ato não esteja 
+definitivamente julgado. 2. Tem-se entendido, para fins de interpretação dessa condição, que só se considera como 
+encerrada a Execução Fiscal após a arrematação, adjudicação e remição, sendo irrelevante a existência ou não de 
+Embargos à Execução, procedentes ou não (STJ, REsp nº 191.530). 
+ 
+Cuidado: Como regra, uma lei que reduz/diminui o tributo não possui retroatividade (art. 144, caput, CF); exceção: 
+explícita disposição em contrário*. 
+ 
+CTN, Art. 144. “O lançamento reporta-se à data da ocorrência do fato gerador da obrigação e rege-se pela lei então 
+vigente, ainda que posteriormente modificada ou revogada.” 
+ 
+(ii.2) LEI TRIBUTÁRIA PROCEDIMENTAL OU FORMAL (eficácia imediata inclusive para fatos geradores pretéritos) 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+A lei tributária formal ou procedimental pode retroagir e, por consequência, abranger fatos geradores pretéritos. 
+ 
+A lei tributária formal ou procedimental é aquela que guarda identidade com a fiscalização, investigação, garantias ou 
+privilégios atribuídos ao crédito tributário. Por outro lado, a lei tributária material trata dos contornos da regra matriz de 
+incidência (fato gerador, elementos pessoais etc.). 
+ 
+- CTN, art. 144, § 1º. “Aplica-se ao lançamento a legislação que, posteriormente à ocorrência do fato gerador da obrigação, 
+tenha instituído novos critérios de apuração ou processos de fiscalização, ampliado os poderes de investigação das 
+autoridades administrativas, ou outorgado ao crédito maiores garantias ou privilégios, exceto, neste último caso, para o 
+efeito de atribuir responsabilidade tributária a terceiros.”  
+ 
+Exemplo: lei tributária que institui a possibilidade de a autoridade administrativa fiscal requisitar, sem prévia autorização 
+judicial, informações bancárias do contribuinte, quando presente uma das situações previstas na LC 105/01, podendo 
+alcançar fatos geradores pretéritos, por ser uma lei tributária formal ou procedimental. 
+ 
+SIGILO BANCÁRIO e APLICAÇÃO RETROATIVA DA LC 105/2001. 
+Conforme orientação jurisprudencial do STJ em REsp Repetitivo (REsp 1134665/SP – Tema 275), “a quebra do sigilo 
+bancário sem prévia autorização judicial, para fins de constituição de crédito tributário não extinto, é autorizada pela Lei 
+8.021/90 e pela Lei Complementar 105/2001, normas procedimentais, cuja aplicação é imediata, à luz do disposto no 
+artigo 144, § 1º, do CTN”. 
+  
+Fornecimento de informações financeiras ao fisco sem autorização judicial:  
+O art. 6º da LC 105/2001 não ofende o direito ao sigilo bancário, porque realiza a igualdade em relação aos cidadãos, por 
+meio do princípio da capacidade contributiva, bem como estabelece requisitos objetivos e o translado do dever de sigilo 
+da esfera bancária para a fiscal. Por sua vez, a Lei 10.174/2001 não atrai a aplicação do princípio da irretroatividade das 
+leis tributárias, tendo em vista o caráter instrumental da norma, nos termos do artigo 144, § 1º, do CTN.   
+(STF, tese firmada no julgamento do RE 601314). 
+ 
+✔ O STF reconheceu, diante da previsão legal, a possibilidade de as autoridades administrativas fiscais terem acesso 
+direto ao conteúdo da movimentação financeira do contribuinte. 
+ 
+- Decisões definitivas sobre questões tributárias perdem eficácia, como regra, com decisão contrária do STF sem a 
+necessidade de ação rescisória: 08/02/2023 
+ 
+- Teses aos Temas 881 e 885: 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+1. As decisões do STF em controle incidental de constitucionalidade, anteriores à instituição do regime de repercussão 
+geral, não impactam automaticamente a coisa julgada que se tenha formado, mesmo nas relações jurídicas tributárias de 
+trato sucessivo. 
+2. Já as decisões proferidas em ação direta ou em sede de repercussão geral interrompem automaticamente os efeitos 
+temporais das decisões transitadas em julgado nas referidas relações, respeitadas a irretroatividade, a anterioridade anual 
+e a noventena ou a anterioridade nonagesimal, conforme a natureza do tributo. 
+  
+O Supremo Tribunal Federal (STF) decidiu, nesta quarta-feira (8), que os efeitos de uma decisão definitiva sobre tributos 
+recolhidos de forma continuada perde seus efeitos no momento em que a Corte se pronunciar em sentido contrário. Por 
+maioria de votos, ficou definido que a perda de efeitos é imediata, sem a necessidade de ação rescisória. 
+Em dois recursos extraordinários - RE 955227 (Tema 885) e RE 949297 (Tema 881), de relatoria dos ministros Luís Roberto 
+Barroso e Edson Fachin, respectivamente, o colegiado, por maioria, também considerou que, como a situação é 
+semelhante à criação de novo tributo, deve ser observada a irretroatividade, a anterioridade anual e a noventena ou, 
+no caso das contribuições para a seguridade social, a anterioridade de 90 dias. 
+Os recursos foram apresentados pela União contra decisões que, na década de 1990, consideraram inconstitucional a lei 
+que instituiu a Contribuição Social sobre o Lucro Líquido (CSLL) e deram a duas empresas o direito de não recolhê-la. A 
+União alegava que, apesar da decisão contrária, a cobrança poderia ser retomada desde 2007, quando o STF declarou a 
+constitucionalidade da norma (ADI 15). 
+O julgamento foi iniciado na semana passada, e já havia maioria no sentido da perda de efeitos das decisões definitivas 
+sobre matéria tributária contrárias a entendimento, mesmo que posterior, do STF. Nesse ponto, o Plenário foi unânime. 
+Eficácia 
+Em relação ao marco temporal, prevaleceu o entendimento do ministro Barroso de que, a partir da fixação da posição do 
+STF em ação direta de inconstitucionalidade ou em recurso extraordinário com repercussão geral, cessam os efeitos da 
+decisão anterior. Seguiram essa corrente os ministros Gilmar Mendes, André Mendonça, Alexandre de Moraes, e as 
+ministras Cármen Lúcia e Rosa Weber (presidente). 
+O ministro Edson Fachin, que defendia a cessação dos efeitos a partir da publicação da ata desse julgamento, ficou 
+vencido, juntamente com os ministros Ricardo Lewandowski, Nunes Marques, Luiz Fux e Dias Toffoli, que retificou o seu 
+voto quanto ao marco temporal. 
+ 
+Exemplo: imagine que determinado “A”, por meio de uma ação judicial, consegue obter pronunciamento judicial para 
+deixar de pagar X, pois o juiz de 1ª instância entendeu se tratar de contribuição de seguridade social inconstitucional. 
+Houve o trânsito em julgado. Posteriormente, a mesma questão chega ao STF, que profere decisão oposta ao 
+entendimento do juiz de 1ª instância. O STF considera a lei constitucional. Neste caso, questiona-se: A decisão do STF 
+incide automaticamente no caso de “A”? Depende do tipo de decisão prolatada pelo STF. Se a decisão decorrer de 
+controle concentrado de constitucionalidade (ADI, ADC ou ADPF), não haverá necessidade de ação rescisória e a decisão 
+terá caráter vinculante. Se a decisão do STF for prolatada e houver a fixação de teses por força do art. 927 do CPC, também 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+é desnecessária a propositura de ação rescisória. Assim sendo, somente haverá necessidade de propositura da ação 
+rescisória quando a decisão de constitucionalidade do STF ocorrer em controle incidental de constitucionalidade. 
+ 
+Não incide multa tributária de qualquer natureza sobre o valor da Contribuição Social sobre o Lucro Líquido (CSLL) não 
+recolhida pelos contribuintes beneficiários de decisões transitadas em julgado — em ações judiciais propostas para 
+questionar a exigibilidade do referido tributo — e cujo fato gerador tenha ocorrido até 13.02.2023, data da publicação da 
+ata do julgamento do mérito realizado por esta Corte nos recursos extraordinários paradigmas dos Temas 881 e 885 da 
+sistemática da repercussão geral. Ademais, não há qualquer possibilidade de repetição de indébito para o contribuinte 
+que eventualmente já tenha efetuado o pagamento das multas.  
+(STF, RE 955.227 ED e ED-segundos/BA, relator Ministro Luís Roberto Barroso, julgamento finalizado em 04.04.2024; RE 
+949.297 ED a ED-quartos/CE, relator Ministro Luís Roberto Barroso, julgamento finalizado em 04.04.2024). 
+ 
+Questão de concurso: 
+(2023/FGV/TJ-GO/Juiz Substituto) -  A sociedade empresária Alfa ingressou com ação ordinária em face do Estado Beta, 
+visando a desconstituir crédito tributário relativo ao Imposto sobre Circulação de Mercadorias e Serviços (ICMS), 
+desonerando-a igualmente de recolhimentos futuros. O argumento era o de que a Lei nº X, utilizada pelo fisco para 
+constituir o crédito, apresentava vício de inconstitucionalidade. Alfa obteve êxito em sua pretensão, inclusive com o 
+reconhecimento, em sede incidental, pelo Órgão Especial do Tribunal de Justiça do Estado Beta, de que o referido diploma 
+normativo era incompatível com a Constituição da República. Três anos após o trânsito em julgado do acórdão favorável 
+a Alfa, o Supremo Tribunal Federal (STF) reconheceu a constitucionalidade da Lei nº X. Nesse caso, à luz da sistemática 
+vigente, é correto afirmar que: 
+A) Alfa está amparada pelos efeitos da coisa julgada, logo, o reconhecimento posterior da constitucionalidade da Lei nº X 
+pelo STF não produz efeitos em relação a ela, quer esse reconhecimento tenha ocorrido em sede de controle concentrado, 
+quer em controle difuso; 
+B) caso o STF tenha reconhecido a constitucionalidade da Lei nº X em sede de controle difuso ou concentrado, essa decisão 
+somente irá se sobrepor à coisa julgada que se formou em favor de Alfa com o manejo da ação rescisória, produzindo 
+efeitos a partir da decisão favorável obtida pelo fisco nesta última; 
+C) caso o STF tenha reconhecido a constitucionalidade da Lei nº X em sede de controle concentrado, essa decisão se 
+sobrepõe automaticamente à coisa julgada que se formou em favor de Alfa, autorizando que o Estado Beta cobre todos 
+os créditos devidos por esta sociedade empresária, anteriores e posteriores à referida decisão; 
+D) caso o STF tenha reconhecido a constitucionalidade da Lei nº X em sede de controle difuso, com repercussão geral 
+reconhecida, serão automaticamente interrompidos os efeitos da coisa julgada formada em favor de Alfa, mas isto apenas 
+para o futuro, observadas, ainda, as limitações constitucionais ao poder de tributar;  
+E) caso o STF tenha reconhecido a constitucionalidade da Lei nº X em sede de controle difuso, ainda que sem repercussão 
+geral, essa decisão se sobrepõe automaticamente à coisa julgada que se formou em favor de Alfa, de modo que o Estado 
+Beta cobre os créditos devidos por esta sociedade empresária, constituídos em momento anterior à decisão. 
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+GABARITO: D. 
+ 
+Bloco 5 
+ 
+PRINCÍPIO DA ANTERIORIDADE TRIBUTÁRIA 
+A expressão anterioridade tributária é polissêmica (possui vários sentidos): anterioridade tributária do exercício 
+financeiro; anterioridade tributária nonagesimal; e anterioridade tributária especial. 
+ 
+1. Art. 150, III, “b”, CF (anterioridade de exercício financeiro); 
+2. Art. 150, III, “c”, CF (anterioridade mínima/nonagesimal); 
+3. Art. 195, § 6º, CF (anterioridade especial - aplicada apenas às contribuições de seguridade social). 
+ 
+1. De exercício financeiro ou comum ou anual ou geral 
+- 
+princípio da “calculabilidade” (Humberto Ávila) - previsibilidade; 
+- 
+Princípio da “não surpresa”. 
+ 
+(i) Previsão: art. 150, III, b, CF* c/c art. 165, § 9º, I, CF c/c art. 34, Lei nº 4.320/64 – exercício financeiro = ano civil (01/01 
+a 31/12); 
+ 
+CF, art. 150. “Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao Distrito 
+Federal e aos Municípios: 
+III - cobrar tributos: 
+(...)  
+b) no mesmo exercício financeiro em que haja sido publicada a lei que os instituiu ou aumentou; 
+ 
+O art. 150 da CF deve ser analisado em conjunto com o art. 165, § 9º, I, CF: 
+ 
+A definição de exercício financeiro é realizada pelo art. 34 da Lei 4.320/64 e compreende ao ano civil (período de 01/01 a 
+31/12). Por esse motivo, o princípio da anterioridade tributária do exercício financeiro também é chamado de 
+anterioridade tributária anual. 
+✔ Cuidado: não é necessário aguardar o prazo de um ano neste princípio, mas sim a virada do ano. Exemplo: se uma 
+lei é publicada em 31/12 de 2023, em 01/01/2024, este princípio, isoladamente, estará cumprido. 
+✔ Este princípio visa evitar a surpresa do contribuinte. 
+✔ Obs.: O princípio da anterioridade tributária não deve ser confundido com o princípio da anualidade tributária 
+(revogado pela EC 01/69), que exigia a prévia autorização na lei orçamentária anual para a criação de tributo. 
+ 
+
+ 
+ 
+20 
+www.g7juridico.com.br 
+- relevância da publicação neste princípio da anterioridade; 
+- relevância da vigência no princípio da irretroatividade. 
+- não se confunde com o já abolido princípio da anualidade (EC 1/69), o qual exigia que o tributo tivesse prévia autorização 
+na lei orçamentária anual; 
+ 
+(ii) É cláusula pétrea: vincula-se ao art. 60, § 4º, IV, CF (STF, ADI 939) - O princípio da anterioridade tributária possui 
+relação com os direitos e garantias individuais do contribuinte; 
+  
+STF: “A EC 3, de 17-3-1993, que, no art. 2º, autorizou a União a instituir o IPMF, incidiu em vício de inconstitucionalidade, 
+ao dispor, no § 2º desse dispositivo, que, quanto a tal tributo, não se aplica "o art. 150, III, b e VI", da Constituição, porque, 
+desse modo, violou os seguintes princípios e normas imutáveis (somente eles, não outros): o princípio da anterioridade, 
+que é garantia individual do contribuinte (art. 5º, § 2º, art. 60, § 4º, IV, e art. 150, III, b, da Constituição).” [ADI 939, rel. 
+min. Sydney Sanches, j. 15-12-1993, P, DJ de 18-3-1994.] 
+ 
+Obs.: A inconstitucionalidade declarada pelo STF em relação ao IPMF foi em relação a impossibilidade de criação e 
+exigência no mesmo ano, de forma que foi possível  sua cobrança nos anos seguintes. 
+ 
+Súmula nº 239, STF. “Decisão que declara indevida a cobrança do imposto em determinado exercício não faz coisa julgada 
+em relação aos posteriores.” 
+ 
+(iii) Alteração da data de recolhimento do tributo: dispensa do cumprimento da anterioridade (*) 
+O princípio da anterioridade tributária não precisa ser observado quando a data de pagamento/recolhimento do tributo 
+for alterada. 
+ 
+ANTERIORIDADE TRIBUTÁRIA só para modificações substanciais: 
+ 
+Súmula nº 669, STF. Norma legal que altera o prazo de recolhimento da obrigação tributária não se sujeita ao princípio da 
+anterioridade. 
+ 
+Súmula Vinculante nº 50, STF. Norma legal que altera o prazo de recolhimento de obrigação tributária não se sujeita ao 
+princípio da anterioridade. 
+ 
+Exemplo: decreto que estabelece o vencimento do IPTU de 2025 para o dia 01/03/2025, revogado posteriormente por 
+outro decreto que antecipa o vencimento do IPTU para o dia 15/02/2025 - o segundo decreto pode incidir no mesmo ano 
+por não ser necessária a observância ao princípio da anterioridade tributária. 
+ 
+
+ 
+ 
+21 
+www.g7juridico.com.br 
+(iv) Exceções: 
+1- art. 150, § 1º, 1ª parte, CF:  
+- EC só do art. 148, I, CF; II, IE, IPI, IOF (art. 153, I, II, IV e V, CF) e impostos extraordinários da União (art. 154, II, CF); 
+2- art.155, § 4º, IV, c, CF:  
+- ICMS-combustíveis; 
+3- art.177, § 4º, I, b, CF:  
+- CIDE-combustíveis; 
+4- art. 195, § 6º, CF (anterioridade especial):  
+- contribuições especiais de seguridade social; 
+ 
+*Art. 150, § 1º, 1ª parte, CF. A vedação do inciso III, b, não se aplica aos tributos previstos nos arts. 148, I, 153, I, II, IV e V, 
+e 154, II; e a vedação do inciso III, c, não se aplica aos tributos previstos nos arts. 148, I, 153, I, II, III e V, e 154, II, nem à 
+fixação da base de cálculo dos impostos previstos nos arts. 155, III, e 156, I.  
+ 
+1- Art. 150, § 1º, 1ª parte, CF: EC só do art. 148, I, CF; II; IE; IPI; IOF (art. 153, I, II, IV e V, CF); e impostos extraordinários 
+da União (art. 154, II, CF); 
+ 
+São exceções ao princípio da anterioridade tributária de exercício financeiro: 
+- Apenas os empréstimos compulsórios previstos no art. 148, I, da CF (decorrentes de calamidade pública, guerra externa 
+ou sua iminência); 
+- Imposto de importação, exportação, IPI e IOF (art. 153, I, II, IV e V, CF); 
+- Impostos extraordinários lançados por motivo de guerra pela União  (art. 154, II, da CF). 
+ 
+2- Art.177, § 4º, I, b, CF: CIDE-combustíveis  
+ 
+*Art. 177, § 4º, I, b, CF.  
+§ 4º A lei que instituir contribuição de intervenção no domínio econômico relativa às atividades de importação ou 
+comercialização de petróleo e seus derivados, gás natural e seus derivados e álcool combustível deverá atender aos 
+seguintes requisitos: 
+I - a alíquota da contribuição poderá ser: 
+(...) b) reduzida e restabelecida por ato do Poder Executivo, não se lhe aplicando o disposto no art. 150, III, b; 
+ 
+✔ Obs.: As mitigações/atenuações ao princípio da legalidade tributária são exceções ao princípio da anterioridade 
+tributária. 
+ 
+3- Art.155, § 4º, IV, c, CF: ICMS-combustíveis  
+
+ 
+ 
+22 
+www.g7juridico.com.br 
+ 
+Art. 155, § 4º, IV, c, CF: 
+§ 4º Na hipótese do inciso XII, h, observar-se-á o seguinte: 
+(...) IV - as alíquotas do imposto serão definidas mediante deliberação dos Estados e Distrito Federal, nos termos do § 2º, 
+XII, g, observando-se o seguinte: 
+(...) c) poderão ser reduzidas e restabelecidas, não se lhes aplicando o disposto no art. 150, III, b.  
+ 
+4- Art. 195, § 6º, CF (anterioridade especial): só para contribuições especiais de seguridade social. 
+ 
+*Art. 195, § 6º, CF. As contribuições sociais de que trata este artigo só poderão ser exigidas após decorridos noventa dias 
+da data da publicação da lei que as houver instituído ou modificado, não se lhes aplicando o disposto no art. 150, III, b. 
+ 
+As contribuições especiais de seguridade social não observam a anterioridade tributária anual. 
+ 
+(v) Anterioridade Tributária e revogação de isenção ou redução de benefício fiscal: 
+ 
+✔ A isenção, para a maior parte da doutrina, é a dispensa legal de pagamento de um tributo. 
+ 
+POSIÇÃO TRADICIONAL 
+Súmula nº 615, STF. “O princípio constitucional da anualidade (par. 29, do art. 153 da CF) não se aplica à revogação de 
+isenção do ICM.” 
+ 
+Obs.: A súmula 615 do STF é anterior à Constituição Federal de 1988 e deve ser lida da seguinte forma: “o princípio 
+constitucional da anterioridade não se aplica à revogação de isenção do ICMS”. 
+ 
+POSIÇÃO TRADICIONAL 
+Revogada a isenção, o tributo torna-se imediatamente exigível. Em caso assim, não há que se observar o princípio da 
+anterioridade, dado que o tributo já é existente. [STF, RE 204.062, rel. min. Carlos Velloso, j. 27-9-1996, 2ª T, DJ de 19-12-
+1996.] 
+ 
+✔ - O posicionamento tradicional do STF é no sentido de ser possível a cobrança do tributo no mesmo ano, não 
+sendo necessária a observância do princípio da anterioridade. Entretanto, o posicionamento contemporâneo é 
+no sentido de que, por se tratar de aumento indireto, a revogação de isenção deve se subordinar ao princípio da 
+anterioridade anual. 
+ 
+Assim, existe questionamento sobre o tema em razão da súmula 615 do STF não ter sido revogada. 
+
+ 
+ 
+23 
+www.g7juridico.com.br 
+ 
+POSIÇÃO CONTEMPORÂNEA 
+Promovido aumento indireto do ICMS por meio da revogação de benefício fiscal, surge o dever de observância ao princípio 
+da anterioridade, geral e nonagesimal, constante das alíneas b e c do inciso III do art. 150 da Carta. Precedente – (STF, ADI 
+2.325 MC/DF, de minha relatoria, julgada em 23 de setembro de 2004; RE 564.225 AgR, rel. min. Marco Aurélio, j. 2-9-
+2014, 1ª T, DJE de 18-11-2014; RE 1.099.076 AgR-AgR-segundo, rel. min. Dias Toffoli, j. 9-4-2018, 2ª T, DJE de 27-4-2018). 
+ 
+POSIÇÃO CONTEMPORÂNEA 
+Ementa: DIREITO TRIBUTÁRIO. AGRAVO INTERNO EM RECURSO EXTRAORDINÁRIO. INCENTIVO FISCAL. REVOGAÇÃO. 
+MAJORAÇÃO INDIRETA. ANTERIORIDADE. 1. A jurisprudência do Supremo Tribunal Federal concebe que não apenas a 
+majoração direta de tributos atrai a eficácia da anterioridade nonagesimal, mas também a majoração indireta 
+decorrente de revogação de benefícios fiscais. Precedentes. 2. Agravo interno a que se nega provimento, com aplicação 
+da multa prevista no art. 1.021, § 4º, do CPC/2015. (RE 1053254 AgR, Relator(a): ROBERTO BARROSO, Primeira Turma, 
+julgado em 26/10/2018, PROCESSO ELETRÔNICO DJe-240  DIVULG 12-11-2018  PUBLIC 13-11-2018). 
+ 
+(2024-CESPE/CEBRASPE-CGE-RJ - Auditor do Estado) A respeito dos princípios constitucionais tributários e das espécies 
+tributárias, julgue o item a seguir, considerando o Código Tributário Nacional (CTN), a Constituição Federal de 1988 e a 
+jurisprudência do STF. 
+O princípio da não surpresa está inserido entre as limitações ao poder de tributar, de forma que é garantia a ser 
+assegurada aos contribuintes mesmo nos casos de majoração indireta de tributo, como a revogação de benefício fiscal. 
+(   ) Certo 
+ 
+ 
+(   ) Errado 
+GABARITO: CERTO 
+ 

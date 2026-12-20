@@ -1,0 +1,1504 @@
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+INTENSIVO II 
+DIREITO PROCESSUAL CIVIL 
+MARCELO FORLI FORTUNA 
+AULA 8 (AULA 1 DO PROF) 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+ 
+Tema: Precedentes. Incidente de Resolução de Demandas Repetitivas (IRDR) 
+ 
+ 
+ 
+SUMÁRIO 
+1. 
+Introdução. 
+1.1. 
+Civil Law (Direito Romano-Germânico) 
+1.2. 
+Common Law (Direito Anglo-Saxônico) 
+1.3. 
+Convergência entre common law e civil law. 
+1.4. 
+A tese do duplo discurso. 
+1.5. 
+Função nomofilácica das Cortes. 
+2. 
+Precedentes. 
+2.1. 
+A principiologia da Coerência e Integridade: 
+2.2. 
+Teoria dos precedentes judiciais: 
+2.3. 
+O Conceito de precedente no Direito Brasileiro. 
+2.4. 
+Natureza: Precedente vinculante é fonte do Direito? 
+2.5. 
+Finalidade dos Precedentes. 
+2.6. 
+Eficácia 
+2.7. 
+ROL - Art. 927. Os juízes e os tribunais observarão: 
+2.8. 
+Dinâmica do precedente no Brasil. 
+2.9. 
+Superação do precedente. 
+2.10. 
+Superação parcial (overriding) 
+3. 
+INCIDENTE DE RESOLUÇÃO DE DEMANDAS REPETITIVAS. 
+3.1. 
+NATUREZA JURÍDICA 
+3.2. 
+Direito comparado – inspiração. 
+3.3. 
+Legislação aplicável. (art. 976-987) 
+3.4. 
+Cabimento 
+3.5. 
+Legitimidade 
+3.6. 
+Competência dos Tribunais. 
+3.7. 
+Procedimento. 
+
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+3.7.1. 
+Pedido de instauração do IRDR 
+3.7.2. 
+Juízo de admissibilidade. 
+ 
+ 
+BLOCO 1 
+ 
+LIVRO III - DOS PROCESSOS NOS TRIBUNAIS E DOS MEIOS DE IMPUGNAÇÃO DAS DECISÕES JUDICIAIS 
+● PRECEDENTES.  
+● Incidentes nos tribunais  
+● Ações Autônomas 
+● Recursos. 
+ 
+O estudo dos processos nos tribunais abrange a teoria dos precedentes, os incidentes nos tribunais, as ações 
+autônomas nos tribunais, a teoria geral dos recursos e os recursos em espécie. A teoria dos precedentes é o tema 
+introdutório e vem sendo cada vez mais cobrada, inclusive em dissertação. 
+ 
+1. Introdução. 
+ 
+Um evento passado produzindo efeitos sobre ações do futuro! 
+ 
+As tradições jurídicas e o modo de forjar o direito.  
+ 
+No plano ocidental, existem dois modelos jurídicos amplamente difundidos, o civil law e o common law, o primeiro de 
+tradição romano-germânica, enquanto o segundo próprio da formação do direito na Inglaterra (família anglo-
+saxônica).  
+ 
+No sentido comum, precedente é um evento passado que produz efeitos sobre ações futuras. Para compreender o 
+cenário em que surge a teoria dos precedentes judiciais, é preciso distinguir as duas grandes famílias do direito 
+ocidental: a civil law e a common law. 
+ 
+1.1. Civil Law (Direito Romano-Germânico) 
+ 
+Origem: Deriva do antigo Direito Romano e consolidou-se na Europa continental 
+ 
+Fontes primárias: As leis escritas e codificadas (como códigos civis, penais) 
+ 
+
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+Papel do juiz: É predominantemente um aplicador da lei. Ele interpreta o texto escrito para resolver o caso concreto, 
+sem a função de criar novas regras gerais obrigatórias.  
+ 
+O Judiciário tem por função enunciar a concreta vontade da lei.  
+ 
+Raciocínio meramente a partir da subsunção. 
+ 
+Na visão clássica da civil law, é da lei que brota o direito: a lei garante segurança jurídica, estabilidade e confiabilidade 
+ao sistema. Por isso, o juiz é mero aplicador da lei — a “boca da lei” —, e seu raciocínio predominante é o de subsunção: 
+adequar os fatos à norma. 
+ 
+O papel clássico dos Tribunais. 
+Tribunais superiores foram criados, principalmente, para controlar a observância pelo juiz da lei, protegendo-se a 
+unidade do direito no tempo e no espaço.  
+ 
+Estrutura de órgãos jurisdicionais (tribunais), com instâncias estratificadas e superpostas (como uma pirâmide). 
+ 
+Força centrípeta → Tribunais criados como centros de ﬁxação do “verdadeiro” sentido da lei, a partir dos recursos 
+apresentados pelas partes (concentração dos entendimentos)  
+ 
+Força centrifuga → Os tribunais projetam, em senƟdo diverso (de cima para baixo), o entendimento estabelecido para 
+os órgãos inferiores, aumentando seu alcance (força centrífuga que difunde o entendimento fixado). 
+ 
+A estrutura é estratificada e superposta: juiz de primeiro grau, tribunais de segundo grau e cortes superiores. A função 
+essencial dos tribunais é verificar se o juiz, porta de entrada do Judiciário, aplicou corretamente o direito aos fatos 
+apresentados. 
+ 
+Objetivo central: Buscar a segurança jurídica e a previsibilidade por meio da norma posta.  
+ 
+A segurança jurídica e a isonomia são buscadas pelo estrito cumprimento da lei geral e abstrata.  
+ 
+A expressão precedente não tem tanto destaque. Os destaques são para jurisprudência e súmulas.  
+ 
+
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+A busca de segurança jurídica exclusivamente pela lei, porém, não foi suficiente. Com as cláusulas abertas, os conceitos 
+indeterminados e a força normativa dos princípios, cada juiz passou a decidir de uma forma, dentro da chamada 
+discricionariedade judicial — o que gera incoerência e falta de integridade. 
+ 
+1.2. Common Law (Direito Anglo-Saxônico) 
+ 
+Origem: Nasceu na Inglaterra a partir do século XII. 
+ 
+Base principal: O sistema da common law nasceu das práticas sociais e dos costumes: “A vida do direito não tem sido 
+lógica: ela tem sido experiência” (HOLMES JR., 1963, p. 1), sendo construída com base em situações concretas (caso 
+por caso). 
+ 
+Por isso, os precedentes eram utilizados com base na experiencia e respeito à tradição.  
+ 
+Função dos juízes.  
+Os juízes reconhecem e declaram os costumes.  
+Os juízes passam a ter verdadeira atividade criativa de criar o direito.  
+O direito passa a ser construído pelo juiz caso a caso. 
+Inicialmente reconhecem o precedente como atividade criadora.  
+Evoluindo historicamente incorporam a doutrina do stare decisis.   
+ 
+O juiz deixa de ser “boca da lei” para ser “oráculo dos costumes”, com verdadeira atividade criativa: cada caso 
+representa um ponto na formação da cadeia jurídica. Na common law, o precedente não nasce necessariamente 
+vinculante — é com a adoção da teoria do stare decisis que os precedentes passam a ter força vinculante: o que foi 
+decidido não deve ser perturbado, salvo nas hipóteses de superação. 
+ 
+Raciocínio jurídico. 
+Raciocínio por analogia. 
+Razões práticas para soluções de casos concretos.  
+Fundamentação argumentativa e discursiva.  
+ 
+No raciocínio por analogia, a partir de casos paradigmas, verifica-se se o caso atual é similar, se dialoga com o anterior, 
+e interpreta-se a partir disso visando a determinada conclusão. A fundamentação é muito mais argumentativa e 
+discursiva. 
+ 
+
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+Segurança jurídica e isonomia.  
+ 
+Os Estados Unidos têm um direito essencialmente jurisprudencial, e o respeito ao precedente facilita o trabalho dos 
+juízes (CARDOZO), oferece estabilidade às relações jurídicas (confiança no precedente), bem como legitima as decisões 
+das cortes – derivada da percepção de que as decisões observam padrões de direito, não sendo guiadas por caprichos 
+pessoais ou ocasiões políticas (justice MARSHALL). 
+ 
+Nos sistemas da “common law”, a partir do século XIX, a doutrina do stare decisis et non quieta movere – ficar como 
+decidido e não perturbar o que está quieto – ganhou espaço e reforçou a doutrina do precedente. 
+ 
+Na common law, a segurança jurídica e a isonomia são asseguradas pela teoria dos precedentes: onde há a mesma 
+razão, aplica-se a mesma decisão; casos similares são julgados de forma similar. 
+ 
+Segurança Jurídica / estabilidade / isonomia / racionalidade / integridade / coerência.  
+Norma (em sentido amplo) ou Precedentes 
+ 
+A pergunta é se esses valores foram mais bem preservados pela lei ou por uma teoria de precedentes vinculantes. A 
+common law promoveu resultados mais satisfatórios na preservação da segurança jurídica, da estabilidade e da 
+isonomia: o direito não pode ser uma questão de sorte, e o juiz não pode decidir com base exclusivamente em sua 
+consciência. 
+ 
+1.3. Convergência entre common law e civil law. 
+ 
+Existe crescente harmonização entre os sistemas da civil law e da common law, em processo frequentemente descrito 
+como de convergência dos sistemas jurídicos.  
+ 
+1) No common law ganha espaço o direito positivado pelo legislador.  
+→1998, a Inglaterra conta com um Código de Processo Civil (Rules of Civil Procedure – CPR), e os Estados Unidos 
+editaram, entre outras, a Federal Rules of Civil Procedure (1938). 
+ 
+2) Na civil law, evidente a crescente importância do direito jurisprudencial: necessidade de segurança jurídica.  
+ 
+Questões complexas e multifacetária: direito positivado x demandas crescentes da sociedade.  
+ 
+
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+Concretização dos direitos fundamentais inscritos na Constituição impõe papel ativo do juiz na sua respectiva 
+materialização.  
+ 
+Legislação a partir de texto aberto, com a utilização de conceitos jurídicos indeterminados. 
+ 
+Parcela da doutrina passou a sustentar a necessidade de uma “commonlização” do direito nacional, com a importação 
+de técnicas da common law para trazer mais sofisticação, segurança e isonomia — é o caso das súmulas vinculantes 
+(EC 45/2004), da repercussão geral no recurso extraordinário e da transcendência dos efeitos das decisões do controle 
+concentrado para o controle difuso. Para concurso, porém, é equivocado afirmar que o sistema brasileiro sofre uma 
+“commonlização”: o que ocorre mundialmente é a convergência entre os sistemas — na common law cresce a 
+atividade legislativa; na civil law, o direito jurisprudencial ganha cada vez mais importância. 
+ 
+Razões que justificam a importação de técnicas da common law: 
+● Nova forma de legislar (a mais importante): as cláusulas abertas demandam concretização no caso concreto 
+e podem gerar interpretações divergentes; a padronização, ou ao menos a coerência de sentido, traz 
+segurança jurídica, e os precedentes atuam de forma satisfatória nessa missão. 
+● Concretização dos direitos fundamentais: a Constituição dotada de força normativa irradia seus preceitos 
+para todo o sistema, com eficácia horizontal direta dos direitos fundamentais nas relações particulares; podem 
+surgir decisões divergentes em casos semelhantes, sobretudo nas colisões de direitos fundamentais, o que 
+exige um sistema interpretativo coerente. 
+● Questões complexas e multifacetárias: diante da complexidade da pós-modernidade, o direito positivado não 
+basta; exige-se atividade reconstrutiva do Judiciário a partir de casos concretos, considerando preceitos 
+fundamentais dotados de abertura semântica. 
+ 
+1.4. A tese do duplo discurso. 
+ 
+Marinoni, Mitidiero e Arenhart sustentam que a sentença contém decisões fundadas em razões.  
+ 
+Essas razões constam da sua justificação, que dá lugar a um duplo discurso que o processo civil é chamado a 
+desempenhar no Estado Constitucional:  
+ 
+Um discurso para o caso concreto (tradicionalmente chamado de fundamentação da sentença), direcionado às partes, 
+um discurso para a ordem Jurídica (tradicionalmente chamado de precedente) direcionado à Administração da Justiça 
+e à sociedade como um todo. 
+ 
+
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+A tese do duplo discurso já foi cobrada. O discurso para o caso concreto, por meio da fundamentação da sentença, 
+legitima o pronunciamento judicial; o discurso para a ordem jurídica — o discurso do precedente —, função essencial 
+das cortes de precedentes, busca unidade e segurança na interpretação do direito, trazendo mais coerência e 
+integridade. 
+ 
+Funções das Cortes Supremas, teriam por função uniformizar a interpretação do direito, sedimentando precedentes 
+ 
+Funções das Cortes de Justiça e dos juízes de primeiro grau. As cortes de justiça ou reativas teriam por função o 
+controle da decisão de primeiro grau dentro de um contexto de acertamento do direito em virtude dos fatos 
+apresentados. A interpretação aqui não é o fim, mas o meio de constituir-se a justiça da decisão.  
+ 
+Os juízes de primeiro grau, por seu turno, teriam a função de reconstruir o direito a partir dos fatos, sempre observando 
+a interpretação adequada em casos similares definidos pela corte suprema (MARINONI; MITIDIERO, 2020, p. 47-85). 
+ 
+Ponto já cobrado em prova oral: as funções do STF e do STJ, como cortes de precedentes, são essencialmente proativas 
+— delimitam, por meio de precedentes, interpretações que vincularão processos futuros. As funções das cortes de 
+justiça (TJs e TRFs) são essencialmente reativas — controlam a decisão do juiz de primeiro grau, verificando se aplicou 
+corretamente o direito ao caso concreto, respeitando os precedentes das cortes de precedentes. Os juízes de primeiro 
+grau, porta de entrada do Judiciário, reconstroem o direito a partir dos casos concretos, fazendo a justiça do caso 
+concreto. 
+ 
+1.5. Função nomofilácica das Cortes. 
+ 
+Discurso para a ordem Jurídica (tradicionalmente chamado de precedente) direcionado à Administração da Justiça e à 
+sociedade como um todo. 
+ 
+O STJ e o STF: Passam a ser corte de interpretação. São Cortes proativas.  
+ 
+A função nomofilácica (nomofilaquia) é a de atuar como guardião da uniformidade interpretativa e da unidade do 
+direito: STF e STJ passam a ser, acima de tudo, cortes de interpretação. Distingue-se da função dicelógica, que é a de 
+promover a justiça do caso concreto. A principal função das cortes de precedentes passa a ser a nomofilácica, e a 
+dicelógica é alcançada em virtude da uniformidade do direito. 
+ 
+
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+Diante dessa convergência, o CPC/2015 harmonizou o sistema processual com esse cenário, construindo um 
+microssistema de precedentes vinculantes e um microssistema de gerenciamento e julgamento de demandas 
+repetitivas, para prestigiar a coerência e a integridade. 
+ 
+2. Precedentes. 
+ 
+2.1. A principiologia da Coerência e Integridade: 
+ 
+Art. 926. Os tribunais devem uniformizar sua jurisprudência e mantê-la estável, íntegra e coerente. 
+ 
+Harmonia e padronização no contexto jurídico.   
+ 
+Uniformizar é harmonizar: evitar decisões discrepantes, que não conversam entre si, retirando do sistema decisões 
+inconsistentes. 
+ 
+● Estabilidade: uma vez criada a harmonia, evitam-se mudanças abruptas na forma de decidir ou no conteúdo 
+das decisões. Estabilidade não é imutabilidade nem “fossilização”: admite mudanças por mecanismos que não 
+violem — ou minimizem a afetação — à isonomia, à segurança jurídica e à confiança. 
+● Coerência: os princípios, preceitos e regras considerados em uma decisão devem ser observados em casos 
+similares — não apenas idênticos —, onde há a mesma razão de decidir. 
+● Integridade: os juízes devem decidir pautados no direito, e não em seus valores e crenças pessoais; não se 
+admite um sistema solipsista. Daí o dever de autorreferência: o tribunal deve considerar suas próprias decisões 
+ao proferir uma nova. A ideia remete a Ronald Dworkin, crítico do positivismo de Hart e da discricionariedade 
+judicial (interpretativismo): o direito é como um romance em cadeia — cada decisão deve conversar com as 
+anteriores, e as futuras devem manter sua lógica, acrescentando o capítulo necessário, mas preservando a 
+integridade do que foi decidido. 
+ 
+Dois Modelos.  
+→ precedentes vinculantes 
+→ julgamentos de demandas repeƟƟvas. 
+ 
+O microssistema de precedentes qualificados é formado pelo rol do art. 927. O de gerenciamento e julgamento de 
+demandas repetitivas — necessário porque a jurisdição massificada congestiona o Judiciário e gera incoerência — 
+compreende o IRDR e os recursos especial e extraordinário repetitivos. 
+ 
+
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+BLOCO 2 
+ 
+2.2. Teoria dos precedentes judiciais: 
+ 
+● Conceito.  
+● Natureza Jurídica. 
+● Finalidade 
+● Eficácia.  
+o Dimensão Objetiva 
+▪ 
+Ratio decidendi x obiter dictum 
+● Rol de Precedentes 
+● Dinâmica. 
+ 
+2.3. O Conceito de precedente no Direito Brasileiro. 
+ 
+FREDIE DIDIER JR: Precedente é a decisão tomada à luz de um caso concreto, cujo elemento normativo pode servir 
+como diretriz para o julgamento posterior de casos análogos. 
+ 
+Precedente é uma decisão tomada à luz de um caso concreto cuja ratio decidendi — os fundamentos determinantes 
+— se expande, se universaliza e se irradia para ser aplicada em casos similares. Não é um conjunto de decisões, mas 
+uma única decisão; há sempre o caso paradigma e o caso concreto. 
+ 
+O conceito geral não inclui o grau de eficácia. Para os precedentes vinculantes, pode ser incrementado: precedente é 
+a decisão tomada à luz de um caso concreto cuja ratio decidendi se expande para ser aplicada de forma obrigatória 
+em casos futuros. 
+ 
+Jurisprudência: conjunto de decisões judiciais sobre determinado tema. Assim, a força da jurisprudência se dá pelo 
+conjunto de decisões (julgados) no mesmo sentido, uma visão tipicamente quantitativa.  
+ 
+a) Súmula 
+ 
+As súmulas são extratos da jurisprudência dos tribunais.  
+ 
+Art. 926 § 1º Na forma estabelecida e segundo os pressupostos fixados no regimento interno, os tribunais editarão 
+enunciados de súmula correspondentes a sua jurisprudência dominante. 
+
+ 
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+§ 2º Ao editar enunciados de súmula, os tribunais devem ater-se às circunstâncias fáticas dos precedentes que 
+motivaram sua criação. 
+ 
+A força da jurisprudência é muito mais quantitativa do que qualitativa. A súmula, classicamente, é o extrato, a síntese 
+da jurisprudência (art. 926, § 1º); inserida no contexto dos precedentes qualificados, é também a síntese da ratio 
+decidendi, dos fundamentos determinantes que irão se expandir (art. 926, § 2º). 
+ 
+No sistema brasileiro, enraizado na civil law, enxerga-se melhor a ratio a partir de sua síntese — por isso, na maioria 
+das vezes, os tribunais fixam teses. Mas, para encontrar a verdadeira ratio, é preciso ler o julgado por inteiro. 
+ 
+2.4. Natureza: Precedente vinculante é fonte do Direito? 
+ 
+No sistema jurídico brasileiro, ainda que os precedentes desempenhem um papel significativo na aplicação do direito, 
+eles não são reconhecidos como fontes primárias do direito.  
+ 
+→ A colaboração entre juízes e legisladores tem sempre como referência o arcabouço do direito positivo legislado, 
+reafirmando-se que o precedente não constitui uma fonte primária do direito. 
+ 
+Os precedentes são Fontes de segundo grau, porque produzem direito a partir da interpretação de outras Fontes.  
+ 
+Não há dúvida de que o precedente meramente persuasivo não é fonte do direito; a dúvida diz respeito ao precedente 
+vinculante. Na common law, sem dúvida é fonte do direito. No Brasil, há forte divergência: a fonte primária é a 
+Constituição e a lei, e há trabalho cooperativo entre legisladores e juízes; os precedentes firmam interpretações a 
+partir de outras fontes. 
+ 
+→Precedentes são normas gerais e concreta, leis são normas gerais e abstratas . 
+ 
+Permitir aos juízes e tribunais estabelecer normas gerais e abstratas fere a separação de poderes e o princípio da 
+legalidade. 
+ 
+O precedente surge da experiência, de um caso concreto, mas sua ratio se universaliza para aplicação em casos 
+similares. O Judiciário não usurpa a função legislativa, porque legislar é criar normas gerais e abstratas. Ainda é muito 
+complicado afirmar, no sistema brasileiro, que o precedente vinculante é fonte originária pura do direito. 
+ 
+
+ 
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+Repercussão já questionada em fase avançada: o art. 8º do CPC fala em “ao aplicar o ordenamento jurídico”, e não em 
+aplicar a lei — conceito amplo o suficiente para englobar os precedentes. 
+ 
+2.5. Finalidade dos Precedentes. 
+ 
+● Confiança: casos similares decididos de forma similar geram confiança no sistema como um todo e no 
+jurisdicionado, prestigiando a segurança jurídica e a igualdade. 
+● Racionalidade: ser racional é aplicar a mesma razão para decidir questões parecidas, o que incrementa a 
+coerência e a integridade do sistema. 
+● Efetividade: dialoga com a duração razoável do processo, a eficiência processual e a primazia do julgamento 
+de mérito. Exemplos: improcedência liminar (art. 332), quando o pedido dispensar fase instrutória e contrariar 
+precedente vinculante; tutela da evidência (art. 311, II), quando o pedido estiver amparado em precedente 
+vinculante e houver prova documental. 
+● Organicidade: tudo isso se traduz em um sistema mais uniforme, que produz coerência e integridade. 
+ 
+Ano: 2024 Banca: FGV Órgão: ENAM Prova: FGV - 2024 - ENAM - Exame Nacional da Magistratura - ENAM (2024.2) 
+A estruturação dogmática de um sistema de precedentes judiciais obrigatórios é um dos pilares do Código de Processo 
+Civil de 2015. O Art. 926, ao dispor que “os tribunais devem uniformizar sua jurisprudência e mantê-la estável, íntegra 
+e coerente”, prevê deveres gerais para os tribunais no contexto da construção e manutenção de um sistema de 
+precedentes (jurisprudência e súmula), persuasivos e obrigatórios, sendo eles: o dever de uniformizar sua 
+jurisprudência; o dever de manter essa jurisprudência estável; o dever de integridade; e o dever de coerência. 
+Sobre o tema, analise as afirmativas a seguir. 
+I. O dever de uniformizar pressupõe que o tribunal não pode ser omisso diante de divergência interna, entre seus 
+órgãos fracionários, sobre a mesma questão jurídica. 
+II. As mudanças de posicionamento (superação; overruling) devem ser justificadas adequadamente, além de terem sua 
+eficácia modulada em respeito à segurança jurídica. 
+III. A coerência e a integridade são pressupostos para que a jurisprudência possa ser universalizada, sendo 
+legitimamente aplicada a outros casos semelhantes. 
+Está correto o que se afirma em 
+Alternativas 
+A) I, apenas. 
+B) I e II, apenas. 
+C) I e III, apenas. 
+D) II e III, apenas. 
+E) I, II e III.  
+
+ 
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+ 
+Gabarito: E.  
+ 
+Ano: 2024 Banca: VUNESP Órgão: TJ-SP Prova: VUNESP - 2024 - TJ-SP - Juiz Substituto 
+Os precedentes judiciais, enquanto criação diuturna dos tribunais, como resultado da atividade de interpretação e 
+aplicação do direito ao caso concreto, constituem 
+Alternativas 
+A) importantes subsídios para a elaboração das manifestações processuais. 
+B) fonte formal e secundária do direito. 
+C) fonte primária do direito costumeiro. 
+D) atualmente principal fonte do direito positivo. 
+ 
+Gabarito: B.  
+ 
+2.6. Eficácia 
+ 
+● vinculante/obrigatório (art. 927, CPC);  
+● obstativo da revisão de decisões;  
+● autorizante;  
+● rescindente/deseficacizante;  
+● persuasivo;  
+ 
+A eficácia não se reduz à dicotomia vinculante x persuasiva: os tribunais falam em eficácia qualificada ou precedentes 
+qualificados. Além de vinculantes, os precedentes possuem outras eficácias que derivam da vinculante — obstativa, 
+autorizante e rescindente —, e esse conjunto forma o precedente qualificado. Quando o STJ fala em precedente 
+qualificado, refere-se a todo esse grau eficacial. 
+ 
+1) Efeito Vinculante.  
+ 
+Deve ser observado em casos similares.  
+ 
+A vinculação pode ser horizontal e vertical.  
+ 
+É possível conhecer de ofício observando o artigo 10 do CPC. 
+ 
+
+ 
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+A força vinculante do precedente, em sentido estrito, bem como da jurisprudência, em sentido substancial, decorre 
+de sua capacidade de servir de diretriz para o julgamento posterior em casos análogos e de, assim, criar nos 
+jurisdicionados a legítima expectativa de que serão seguidos pelo próprio órgão julgador e órgãos hierarquicamente 
+inferiores e, como consequência, sugerir para o cidadão um padrão de conduta a ser seguido com estabilidade. (STJ - 
+EDcl no REsp: 1630659 DF 2016/0263672-7, Relator.: Ministra NANCY ANDRIGHI, Data de Julgamento: 27/11/2018, T3 
+- TERCEIRA TURMA, Data de Publicação: DJe 06/12/2018) 
+ 
+Há obrigação de observância, que pode ser horizontal (o tribunal observa seus próprios precedentes — dever de 
+autorreferência) ou vertical (o juiz observa o precedente da corte). No julgamento do caso concreto, o precedente 
+vinculante pode ser conhecido de ofício, observando o art. 10 do CPC, evitando-se decisões surpresa (de “terceira 
+via”). O julgado reproduzido traz o conceito de precedente, sua força horizontal e vertical e a ideia de aplicação não 
+apenas a casos idênticos, mas também a casos análogos. 
+ 
+CONTEÚDO DA DECISÃO QUE TEM EFEITO VINCULANTE.  
+ 
+A ratio decidendi (holding) são os fundamentos jurídicos que sustentam a decisão; a opção hermenêutica adotada na 
+sentença, sem a qual a decisão não teria sido proferida como foi.  
+ 
+A ratio decidendi é a essência da tese jurídica suficiente para decidir o caso concreto. 
+ 
+A eficácia vinculante não é inerente à teoria dos precedentes: adere a ela a partir do stare decisis. O conteúdo da 
+decisão que vincula é a ratio decidendi (holding). Definir a ratio é simples; difícil é identificá-la no caso concreto — há 
+inúmeros métodos para isso. 
+ 
+Das definições, a mais segura para concurso é a de que a ratio decidendi são os fundamentos determinantes que levam 
+a uma decisão. Cuidado: não confundir a ratio apenas com a fundamentação — ela vai além. 
+ 
+A ratio decidendi: leitura conjugada dos elementos decisórios (relatório, fundamentação e dispositivo);  
+a) as circunstâncias fáticas relevantes relatadas;  
+b) a interpretação dada aos preceitos normativos naquele contexto;  
+c) e a conclusão a que se chega. 
+ 
+Para compreender a ratio, é preciso entender o que está sendo julgado (circunstâncias fáticas relevantes), a 
+interpretação dada aos preceitos normativos naquele contexto e a conclusão. Por isso, ao afetar um julgamento, STF 
+
+ 
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+e STJ indicam o tema e depois fixam a tese. Embora haja divergência, a tese é a proclamação sistematizada da ratio 
+decidendi a partir de um tema. 
+ 
+BLOCO 3 
+ 
+Modelo de julgamento pelos tribunais e dificuldade da ratio.  
+ 
+Modelo por série x modelo per curiam; 
+Modelo por série (seriatim) - O Tribunal expõe suas decisões por meio de manifestações individuais  
+modelo per curiam - O Tribunal expõe a decisão como uma questão institucional 
+ 
+→ Votos Plurais, mas convergentes na decisão, podem não ensejar a ratio decidente.  
+ 
+Num julgamento proferido por órgão colegiado, se, a despeito de chegar a um mesmo resultado, os membros do 
+colegiado o fazem por razões diversas, tem-se entendido que falta ratio decidendi discernível e, portanto, está a corte 
+do caso posterior livre para decidir com base em outro parâmetro 
+ 
+Talvez por essa dificuldade, no Brasil, a fixação de teses, embora criticável, facilita a compreensão dos fundamentos 
+determinantes — mas nem sempre o que facilita é o melhor. 
+ 
+No modelo seriatim há voto do relator, do segundo julgador, do terceiro e assim por diante; no modelo per curiam, os 
+ministros aderem a uma tese institucional, sem manifestações individuais. No Brasil é amplamente dominante, por 
+tradição, o modelo seriatim, embora o STF comece a deliberar per curiam em determinadas situações. 
+ 
+Exemplo: cinco ministros votam pelo resultado X, mas um com fundamento A, outro com B, outro com C, outro com 
+D. Há convergência na decisão, mas pluralidade nas razões de decidir — não se forma ratio decidendi. Para que se 
+forme, os fundamentos determinantes devem ser adotados ao menos pela maioria dos julgadores. O ponto já foi 
+cobrado e raramente é encontrado na doutrina. 
+ 
+Obiter dictum (obiter dicta, no plural), ou dictum, é o argumento jurídico, consideração, comentário exposto apenas 
+de passagem na motivação da decisão, que se convola em juízo normativo acessório 
+ 
+Pode representar um suporte ainda que não essencial e prescindível para a construção da motivação e do raciocínio 
+ali exposto.  
+ 
+
+ 
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+Definido de forma negativa: é obiter dictum a proposição ou regra jurídica que não compuser a ratio decidendi. 
+ 
+Obiter dicta são questões ditas de passagem, argumentos jurídicos laterais não imprescindíveis para a conclusão, e 
+não produzem efeito vinculante. Podem ser relevantes para auxiliar a construção da ratio ou para, no futuro, postular 
+a superação do precedente. 
+ 
+Ano: 2024 Banca: VUNESP Órgão: TJ-SP Prova: VUNESP - 2024 - TJ-SP - Juiz Substituto 
+O cotejo da identidade de precedentes judiciais com o caso a ser julgado é feito a partir da análise 
+Alternativas 
+A) do relatório e do dispositivo do acórdão. 
+B) da parte decisória do pronunciamento judicial. 
+C) das razões de decidir de julgado considerado atual. 
+D) da procedência dos acórdãos paradigmas que examinaram questão análoga. 
+ 
+Gabarito: C.  
+ 
+2) Efeito obstativo  
+ 
+Desdobramento do efeito vinculante de certos precedentes.  
+ 
+Exemplos:  
+Art. 332 do CPC. Precedentes formados no julgamento de casos repetitivos ou de assunção de competência e 
+enunciados de súmula (do STF, STJ ou de TJ sobre direito local) autorizam a improcedência liminar da demanda (art. 
+332, CPC);  
+Art. 932 inciso IV autoriza o relator a negar provimento a recurso que for contrário a: 
+ 
+O efeito obstativo deriva do vinculante; a doutrina lhe dá esse nome porque a lei dá a entender que o precedente 
+pode obstar uma demanda ou um recurso, e a jurisprudência o inclui no conceito de precedente qualificado. O art. 
+932 estabelece competências delegadas ao relator para trazer eficiência; no inciso IV, o relator não deixa de conhecer 
+do recurso: conhece e nega monocraticamente provimento ao recurso contrário aos precedentes. 
+ 
+3) Eficácia autorizante 
+ 
+O precedente pode ser "autorizante", quando é determinante para a admissão ou acolhimento de ato postulatório 
+(como recurso, demanda ou incidente processual).  
+
+ 
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+ 
+Exemplos:  
+A existência de "tese firmada em julgamento de casos repetitivos ou em súmula vinculante", ao autorizar a concessão 
+de tutela de evidência documentada (art. 311, 11, CPC);  
+Poder do relator em dar provimento ao recurso quando a decisão contrariar o precedente. (após garantido o 
+contraditório) (art. 932, V, CPC). 
+ 
+A eficácia autorizante permite que o pronunciamento judicial acolha determinado ato postulatório. O art. 932, V, 
+permite que o relator dê provimento ao recurso, após facultadas as contrarrazões, quando a decisão impugnada 
+contrariar precedente — eficácia autorizante muito forte. 
+ 
+4) Eficácia rescindente ou deseficacizante 
+ 
+O precedente pode, ainda, ter aptidão para rescindir ou retirar a eficácia de uma decisão judicial transitada em julgado. 
+ 
+Exemplo:  
+§§12, 13 do art. 525, e dos §§5°, 6°  do art. 535, que reputam inexigível decisão judicial que se lastreie em lei ou em 
+ato normativo tidos pelo STF como inconstitucional.  
+ 
+NA AR 2876: 3. O interessado poderá apresentar a arguição de inexigibilidade do título executivo judicial amparado 
+em norma jurídica ou interpretação jurisdicional considerada inconstitucional pelo STF, seja a decisão do STF anterior 
+ou posterior ao trânsito em julgado da decisão exequenda, salvo preclusão (Código de Processo Civil, arts. 525, caput, 
+e 535, caput).” 
+ 
+Um dos fundamentos da rescisória (art. 966, V) é a decisão de mérito transitada em julgado que violar manifestamente 
+norma jurídica. Exemplo: o STF, em controle concentrado, declara inconstitucional a norma que fundamentou 
+determinada sentença — autoriza-se a rescisão, por ação rescisória ou por impugnação ao cumprimento de sentença. 
+ 
+Em síntese, pela AR 2876, cabe ao STF definir os efeitos temporais de sua decisão. Sendo a decisão do STF anterior ou 
+posterior à sentença, pode-se alegar a inexigibilidade do título na impugnação, desde que não preclusa; se posterior e 
+já preclusa a impugnação, a via será a ação rescisória. 
+ 
+5) Precedente com eficácia persuasiva  
+ 
+O precedente persuasivo gera um indicativo de uma solução racional e socialmente adequada 
+
+ 
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+ 
+Nenhum magistrado está obrigado a segui-lo. 
+ 
+2.7. ROL - Art. 927. Os juízes e os tribunais observarão: 
+ 
+I - as decisões do Supremo Tribunal Federal em controle concentrado de constitucionalidade; 
+II - os enunciados de súmula vinculante; 
+III - os acórdãos em incidente de assunção de competência ou de resolução de demandas repetitivas e em julgamento 
+de recursos extraordinário e especial repetitivos; 
+III-A – os acórdãos proferidos em julgamento de recurso especial submetido ao regime da relevância da questão de 
+direito federal infraconstitucional;    
+IV - os enunciados das súmulas do Supremo Tribunal Federal em matéria constitucional e do Superior Tribunal de 
+Justiça em matéria infraconstitucional; 
+V - a orientação do plenário ou do órgão especial aos quais estiverem vinculados. 
+ 
+Diferentemente da common law, no Brasil foi criado um rol de técnicas que formam precedentes qualificados. Nos 
+Estados Unidos, o precedente não nasce precedente: torna-se precedente a partir de reinterpretações da decisão. No 
+Brasil, o precedente já nasce precedente, desde que formado por uma das técnicas do art. 927 — por isso alguns dizem 
+que, aqui, o precedente é “doloso”, intencional. 
+ 
+Discute-se se o rol é taxativo ou exemplificativo. Para uma corrente, é taxativo e não pode ser ampliado. Para outra, o 
+rol traz técnicas formais de formação de precedentes, mas não se pode retirar das cortes de precedentes a eficácia 
+vinculante de suas decisões em determinadas situações concretas — haveria precedentes materialmente vinculantes, 
+e o rol seria exemplificativo. Com a Lei 15.484/2026 (relevância da questão federal no REsp), o art. 927 passou a 
+abranger praticamente todas as decisões das cortes de precedentes, mas a divergência permanece; dificilmente é 
+cobrada, salvo em fases avançadas. 
+ 
+Os incisos podem ser classificados conforme o cabimento de reclamação em eficácia vinculante forte, intermediária 
+ou fraca. 
+ 
+I - as decisões do Supremo Tribunal Federal em controle concentrado de constitucionalidade; 
+ 
+Descumprimento – cabe reclamação.  
+ 
+
+ 
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+Abrange ADI, ADC, ADPF, ADO e representação interventiva. Eficácia vinculante forte: do descumprimento cabe 
+reclamação diretamente ao STF, por previsão constitucional e no art. 988 do CPC. 
+ 
+II - os enunciados de súmula vinculante; 
+ 
+Reclamação.  
+Súmula qualificadas 
+Extensão subjetiva.  
+ 
+Art. 103-A. O Supremo Tribunal Federal poderá, de ofício ou por provocação, mediante decisão de dois terços dos seus 
+membros, após reiteradas decisões sobre matéria constitucional, aprovar súmula que, a partir de sua publicação na 
+imprensa oficial, terá efeito vinculante em relação aos demais órgãos do Poder Judiciário e à administração pública 
+direta e indireta, nas esferas federal, estadual e municipal, bem como proceder à sua revisão ou cancelamento, na 
+forma estabelecida em lei.     
+ 
+São súmulas qualificadas, que exigem quórum especial de dois terços.  
+ 
+Diferenças em relação às súmulas do inciso IV do art. 927: (i) a extensão da súmula vinculante é maior — vincula o 
+Judiciário e a administração pública direta e indireta nas três esferas (não vincula o Legislativo, sob pena de 
+fossilização); (ii) de seu descumprimento cabe reclamação direta ao STF. 
+ 
+Pegadinha: pelo art. 7º, § 1º, da Lei 11.417/2006, contra omissão ou ato da administração pública, a reclamação só é 
+admitida após o esgotamento das vias administrativas. Não é exceção à inafastabilidade da jurisdição, porque cabem, 
+por exemplo, mandado de segurança ou ação de conhecimento. Eficácia vinculante forte. 
+ 
+III - os acórdãos em incidente de assunção de competência ou de resolução de demandas repetitivas e em 
+julgamento de recursos extraordinário e especial repetitivos; 
+ 
+Art. 988 IV – garantir a observância de acórdão proferido em julgamento de incidente de resolução de demandas 
+repetitivas ou de incidente de assunção de competência; 
+V – em casos excepcionais, garantir a observância de acórdão proferido em julgamento de recurso especial sob o 
+regime de relevância.  
+§5º II – proposta para garantir a observância de acórdão de recurso extraordinário com repercussão geral reconhecida, 
+de acórdão de recurso especial com relevância da questão de direito federal infraconstitucional reconhecida ou de 
+acórdãos proferidos em julgamento de recursos extraordinários ou especiais repetitivos, quando não esgotadas as 
+
+ 
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+instâncias ordinárias ou o ato atacado não se mostrar manifestamente em desacordo com o precedente qualificado.     
+(Redação dada pela Lei nº 15.484, de 2026)   Vigência 
+ 
+IRDR e IAC têm eficácia vinculante forte: descumprida a tese, cabe reclamação diretamente. 
+ 
+Nos recursos especial e extraordinário repetitivos, pela leitura a contrario sensu do art. 988, § 5º, II, em princípio não 
+cabe reclamação, salvo se esgotadas as instâncias ordinárias (aquelas cujos recursos têm por objeto imediato a justiça 
+do caso concreto) ou se o ato atacado se mostrar manifestamente em desacordo com o precedente qualificado. Por 
+isso, muitos falam em eficácia vinculante intermediária. 
+ 
+Jurisprudência: o STF, quando há possibilidade de perecimento do direito, admite a reclamação mesmo sem o 
+esgotamento das vias ordinárias; o STJ, em numerosos julgados, não a admite nem mesmo esgotadas as instâncias 
+ordinárias. Para concurso, guardar a posição legal e atentar à jurisprudência. 
+ 
+III-A – os acórdãos proferidos em julgamento de recurso especial submetido ao regime da relevância da questão de 
+direito federal infraconstitucional;    
+ 
+De acordo com o art. 255-C do Regimento Interno do STJ, a relevância poderá ser examinada e decidida: a) mediante 
+técnica de formação de precedente qualificado ou b) mediante técnica de julgamento com efeito exclusivo para o 
+caso concreto. A primeira destina-se à formação de teses jurídicas com eficácia expansiva; a segunda, à solução da 
+controvérsia submetida ao Tribunal sem a produção dos efeitos próprios dos precedentes qualificados. 
+ 
+V – em casos excepcionais, garantir a observância de acórdão proferido em julgamento de recurso especial sob o 
+regime de relevância.  
+ 
+§5º II – proposta para garantir a observância de acórdão de recurso extraordinário com repercussão geral reconhecida, 
+de acórdão de recurso especial com relevância da questão de direito federal infraconstitucional reconhecida ou de 
+acórdãos proferidos em julgamento de recursos extraordinários ou especiais repetitivos, quando não esgotadas as 
+instâncias ordinárias ou o ato atacado não se mostrar manifestamente em desacordo com o precedente qualificado.     
+(Redação dada pela Lei nº 15.484, de 2026)   Vigência 
+ 
+Além do CPC, o Regimento Interno do STJ foi alterado para detalhar o tema, e prevê que a primeira hipótese — 
+formação de precedente qualificado — terá preferência. O art. 988, V, admite reclamação em casos excepcionais para 
+garantir a observância de acórdão em REsp sob o regime de relevância; resta aguardar se o STJ a admitirá 
+excepcionalmente ou manterá sua jurisprudência defensiva. A questão é recente, sem julgados em número suficiente. 
+
+ 
+ 
+ 
+20 
+www.g7juridico.com.br 
+ 
+ 
+IV - os enunciados das súmulas do Supremo Tribunal Federal em matéria constitucional e do Superior Tribunal de 
+Justiça em matéria infraconstitucional; 
+ 
+V - a orientação do plenário ou do órgão especial aos quais estiverem vinculados. 
+ 
+Inciso IV: parcela da doutrina sustenta que não há eficácia vinculante; outra, que é fraca, porque não cabe reclamação. 
+Ainda assim, há eficácias decorrentes da vinculante: obstativa (o relator nega provimento ao recurso contrário à 
+súmula) e autorizante (o relator dá provimento, facultadas as contrarrazões). 
+ 
+Inciso V: para muitos, eficácia vinculante fraca, mas com eficácia obstativa e autorizante. Muitos veem nesse inciso a 
+prova de que o rol é exemplificativo: uma ação que não envolva as técnicas do rol, mas seja julgada pelo plenário do 
+STF, tem eficácia vinculante para todos os juízes e tribunais. 
+ 
+BLOCO 4 
+ 
+Ano: 2026 Banca: FGV Órgão: ENAM Prova: FGV - 2026 - ENAM - Exame Nacional da Magistratura - ENAM - 2026.1 
+O Código de Processo Civil deu posição de destaque aos precedentes, elencando, em seu Art. 927, uma série de 
+precedentes vinculantes, e estabelecendo, em seu Art. 988, o cabimento de reclamação contra atos e decisões que 
+desrespeitem certos precedentes vinculantes. 
+Nesse sentido, é cabível o ajuizamento de reclamação para garantir a observância de enunciado de uma Súmula 
+Vinculante. 
+Considerando essa temática, avalie as afirmativas a seguir.  
+I. É cabível o ajuizamento de reclamação contra ato administrativo que violar Súmula Vinculante. No entanto, nesse 
+caso, o uso da reclamação só será admitido após o esgotamento das vias administrativas. 
+II. É cabível o ajuizamento de reclamação com a finalidade de cancelar ou revisar enunciado de uma Súmula Vinculante. 
+III. É cabível o ajuizamento de reclamação contra lei que contrarie uma Súmula Vinculante. 
+Está correto o que se afirma em  
+Alternativas 
+A) I, apenas. 
+B) I e II, apenas. 
+C) I e III, apenas. 
+D) II e III, apenas. 
+E) I, II e III.  
+ 
+
+ 
+ 
+ 
+21 
+www.g7juridico.com.br 
+ 
+Gabarito: A 
+ 
+2.8. Dinâmica do precedente no Brasil. 
+ 
+1) o Dever fundamental de consideração e comparação.  (interpretação analógica) 
+ 
+Art. 489 § 1º Não se considera fundamentada qualquer decisão judicial, seja ela interlocutória, sentença ou acórdão, 
+que: 
+V - se limitar a invocar precedente ou enunciado de súmula, sem identificar seus fundamentos determinantes nem 
+demonstrar que o caso sob julgamento se ajusta àqueles fundamentos; 
+VI - deixar de seguir enunciado de súmula, jurisprudência ou precedente invocado pela parte, sem demonstrar a 
+existência de distinção no caso em julgamento ou a superação do entendimento. 
+ 
+A interpretação sistemática do Código permite afirmar que todos os juízes e tribunais têm o dever de consideração e 
+comparação dos precedentes a partir do caso concreto, derivado especialmente do art. 489, § 1º, V e VI: não se 
+considera fundamentada a decisão que se limita a invocar precedente sem explicar por que se aplica ao caso, nem a 
+que deixa de segui-lo sem explicar por que não se aplica. 
+ 
+→ O dever de consideração, implica na possibilidade de distinção.  
+Conceito: a distinção é o método de comparação e o resultado.  
+→ LegiƟmidade para realização – a distinção pode ser feita por qualquer juízo, sempre de forma fundamentada.  
+→ Art. 1022 Parágrafo único. Considera-se omissa a decisão que: 
+I - deixe de se manifestar sobre tese firmada em julgamento de casos repetitivos ou em incidente de assunção de 
+competência aplicável ao caso sob julgamento; 
+ 
+Distinguishing é o método que permite a comparação entre o caso paradigma e o caso atual, gerando como resultado 
+a aplicação ou o afastamento do precedente; de forma alguma gera a superação. Qualquer juiz ou tribunal pode 
+promovê-lo. Sendo omissa a decisão, cabem embargos de declaração; a lei fala em tese firmada em casos repetitivos 
+ou IAC, mas a omissão abrange deixar de se manifestar sobre precedente vinculante. 
+ 
+O CPC/2015 estabelece em seu art. 926 que é dever dos tribunais uniformizar a sua jurisprudência e mantê-la estável, 
+íntegra e coerente . A integridade e coerência da jurisprudência exigem que os efeitos vinculante e persuasivo dos 
+fundamentos determinantes (arts. 489, § 1º, V; 927, § 1º; 979, § 2º; 1.038, § 3º) sejam empregados para além dos 
+processos que enfrentam a mesma questão, abarcando também processos que enfrentam questões outras, mas 
+onde os mesmos fundamentos determinantes possam ser aplicados. Tal o caso destes autos . 8. Recurso especial 
+
+ 
+ 
+ 
+22 
+www.g7juridico.com.br 
+ 
+não provido.  (STJ - REsp: 1441457 RS 2014/0054003-6, Relator.: Ministro MAURO CAMPBELL MARQUES, Data de 
+Julgamento: 16/03/2017, T2 - SEGUNDA TURMA, Data de Publicação: DJe 22/03/2017) 
+ 
+O dever de comparação não se limita a situações idênticas, alcançando as similares. O resultado da distinção pode ser 
+a ampliação da incidência do precedente — a questão pode ser distinta, mas a razão de decidir similar — ou a sua não 
+aplicação. 
+ 
+Obs.: Princípio da inércia argumentativa.  
+Facilita a elaboração da fundamentação (carga argumentativa mais fraca) para aquele que pretende aplicar o 
+precedente à resolução de caso semelhante, mas é necessário que se identifique seus fundamentos determinantes e 
+demonstre que o caso sob julgamento se ajusta àqueles fundamentos (art. 489, §1°, V, CPC).  
+Não é preciso analisar todos os fundamentos que já foram considerados no precedente.  
+ 
+O dever de fundamentação concentra-se na aplicação ou na distinção: verificada a incidência do precedente, não é 
+necessário repetir todos os seus fundamentos. 
+ 
+Vedação - não se admite distinção inconsistente.  
+Fundamento - A distinção pode ser em decorrência de circunstância fática distinta ou questão jurídica não 
+considerada.  
+ 
+Não se admite a distinção generalizada, sem fundamentação (“não se aplica porque não”): a legitimidade da atuação 
+judicial se dá pela fundamentação das decisões. A principal hipótese de distinção é a circunstância fática distinta; a 
+questão jurídica não considerada no precedente, já cobrada, muitas vezes decorre da própria circunstância fática 
+distinta. 
+ 
+Dever de dar publicidade aos precedentes. 
+Para dar efetividade ao sistema de precedentes judiciais, é necessário redimensionar o princípio da publicidade. 
+Art. 927 § 5º Os tribunais darão publicidade a seus precedentes, organizando-os por questão jurídica decidida e 
+divulgando-os, preferencialmente, na rede mundial de computadores. 
+ 
+Para manejar adequadamente a distinção, é necessária a publicidade dos precedentes. 
+ 
+
+ 
+ 
+ 
+23 
+www.g7juridico.com.br 
+ 
+Ano: 2026 Banca: FGV Órgão: TRF - 2ª REGIÃO Prova: FGV - 2026 - TRF - 2ª REGIÃO - Juiz Federal Substituto da 2ª 
+Região 
+Em Juízo Federal com competência previdenciária tramita ação ordinária em que segurado do RGPS busca a revisão 
+da renda mensal inicial (RMI) de aposentadoria concedida há mais de dez anos, sob o argumento de que períodos de 
+atividade especial não foram devidamente considerados no cálculo do benefício. 
+A matéria foi objeto de recurso especial repetitivo no STJ, que fixou tese restritiva à revisão pretendida. O INSS invoca 
+o precedente em contestação, sustentando seu caráter vinculante. 
+No curso da instrução, todavia, produzem-se documentos que revelam circunstância fática não examinada no 
+julgamento paradigma: o segurado esteve submetido a regime contributivo específico, decorrente de atividade 
+profissional regulamentada por legislação especial. 
+Na fase decisória, o magistrado reconhece o precedente vinculante, mas verifica que as peculiaridades fáticas do caso 
+concreto podem influenciar a aplicação da tese firmada pelo STJ. 
+Considerando o regime jurídico dos precedentes, os deveres de fundamentação da decisão judicial e as disposições do 
+Código de Processo Civil, assinale a afirmativa correta  
+A) A existência de tese firmada em recurso especial repetitivo impede que o magistrado examine particularidades 
+fáticas do caso concreto, devendo o precedente ser aplicado sempre que a matéria jurídica discutida seja 
+semelhante.  
+B) O precedente formado em recurso repetitivo possui força vinculante para todos os órgãos jurisdicionais, mas 
+sua aplicação exige análise da compatibilidade entre o caso concreto e o contexto fático considerado no 
+julgamento paradigma. 
+C) A tese fixada em recurso repetitivo vincula apenas os tribunais, possuindo natureza persuasiva para os juízes 
+de primeiro grau, que podem decidir livremente de forma diversa. 
+D) O magistrado somente poderá afastar a aplicação do precedente obrigatório se demonstrar expressamente a 
+superação da tese jurídica pelo tribunal superior competente. 
+E) A eventual divergência entre o caso concreto e o padrão decisório obrigatório deve ser resolvida mediante 
+suspensão do processo até nova manifestação do tribunal superior. 
+ 
+Gabarito: B.  
+ 
+2.9. Superação do precedente. 
+ 
+Conceito.  
+ 
+
+ 
+ 
+ 
+24 
+www.g7juridico.com.br 
+ 
+Modalidades: 
+1 - expressa (express overruling), quando um tribunal resolve, expressamente, adotar uma nova orientação, 
+abandonando a anterior;  
+2 - implícita (implied overruling), quando uma orientação é adotada em confronto com posição anterior, embora sem 
+expressa substituição desta última.  
+ 
+A superação implícita não é aceita no ordenamento brasileiro, tendo em vista a exigência de fundamentação adequada 
+e específica para a superação de uma determinada orientação jurisprudencial (art. 927, § 4°, CPC) 
+ 
+Superar um precedente é, de forma singela, revogá-lo — por exemplo, por alteração substancial da situação 
+econômica, política ou social, por revogação da lei que o sustentava ou por manifesta injustiça de sua aplicação. Na 
+superação implícita, o tribunal abandona o precedente e passa a aplicar outro sem revogá-lo expressamente; no Brasil, 
+prevalece amplamente que não é admitida, em razão do dever de fundamentação adequada e específica. 
+ 
+Exigências para a superação. Art. 927  
+1) A importante ampliação do contraditório - § 2º A alteração de tese jurídica adotada em enunciado de súmula ou 
+em julgamento de casos repetitivos poderá ser precedida de audiências públicas e da participação de pessoas, órgãos 
+ou entidades que possam contribuir para a rediscussão da tese. 
+A sociedade aberta dos interpretes da constituição  
+A legitimidade democrática na construção e modificação do precedente 
+ 
+Trata-se da ampliação do contraditório pela participação da sociedade. Pela tese de Peter Häberle, a interpretação da 
+Constituição — e, por analogia, da lei — se legitima ainda mais, no Estado democrático, quando a sociedade dela 
+participa. Remete ao amicus curiae, com interesse institucional e representatividade adequada. 
+ 
+2) A necessária fundamentação exauriente. - § 4º A modificação de enunciado de súmula, de jurisprudência pacificada 
+ou de tese adotada em julgamento de casos repetitivos observará a necessidade de fundamentação adequada e 
+específica, considerando os princípios da segurança jurídica, da proteção da confiança e da isonomia. 
+ 
+A fundamentação deve ser adequada, específica e exauriente, analisando tudo o que é argumentado. Por isso não se 
+admite a superação implícita: os fundamentos devem ser expostos à sociedade. 
+ 
+3) Fundamento da revogação  
+Alteração superveniente da realidade econômica, política, jurídica e social,  
+Revogação ou modificação de norma em que se fundou a tese do precedente 
+
+ 
+ 
+ 
+25 
+www.g7juridico.com.br 
+ 
+Erro manifesto ou grave injustiça  
+ 
+Também fundamenta a revogação a constatação, pela aplicação reiterada, de grave injustiça gerada pelo precedente. 
+ 
+4) Competência para o Overruling.  
+No Brasil a superação deverá ser feita pelo respectivo Tribunal.  
+Prevalece a inadmissão da "superação antecipada" (anticipatory overruling)  espécie de não aplicação preventiva, por 
+órgãos inferiores, do precedente firmado por Corte superior, nos casos em que esta última, embora sem dizê-lo 
+expressamente, indica uma alteração no seu posicionamento quanto a precedente outrora firmado. 
+ 
+Ponto muito cobrado: a superação deve ser promovida pelo próprio tribunal. O STJ supera seus precedentes; o TJ não 
+pode, de forma alguma, superar precedente do STJ. 
+ 
+Parcela da doutrina, importando o instituto da common law, admite que os tribunais inferiores superem 
+antecipadamente o precedente quando a corte indicar possível alteração. Para concurso, prevalece que a superação 
+antecipada é vedada.  
+ 
+5) Métodos de superação  
+Overruling difuso → ocorre em qualquer processo que, chegando ao tribunal, permita a superação do precedente 
+anterior. 
+Overruling concentrado → Instaura-se um procedimento autônomo, cujo objetivo é a revisão de um entendimento já 
+consolidado no tribunal. É o que ocorre com o pedido de revisão ou cancelamento de súmula vinculante (art. 3° da Lei 
+n. 11.417/2006) e com o pedido de revisão da tese firmada em incidente de resolução de demandas repetitivas (art. 
+986, CPC).  
+ 
+No overruling difuso não há método específico: o STJ fixa uma tese e, tempos depois, ao julgar outro recurso, supera 
+o precedente anterior em razão, por exemplo, de alteração substancial da realidade econômica. No concentrado, há 
+previsão expressa de pedido de revisão ou cancelamento (súmula vinculante, na Constituição e na lei) ou de revisão 
+da tese (IRDR), com foco na superação, e não no julgamento de um caso concreto. 
+ 
+6) Eficácia temporal da revogação do precedente. 
+Regra geral → a eﬁcácia temporal da revogação é retroativa.  
+Justificativa → A ﬁxação da revogação com regra prospectiva acabaria por facilitar ainda mais o overruling de 
+precedentes. 
+ 
+
+ 
+ 
+ 
+26 
+www.g7juridico.com.br 
+ 
+Há divergência, mas prevalece a eficácia ex tunc. Se fosse possível revogar com eficácia ex nunc, a estabilidade seria 
+escanteada. A insegurança é contornada pela modulação. 
+ 
+7) Modulação dos Efeitos.  
+Art. 927 § 3º Na hipótese de alteração de jurisprudência dominante do Supremo Tribunal Federal e dos tribunais 
+superiores ou daquela oriunda de julgamento de casos repetitivos, pode haver modulação dos efeitos da alteração 
+no interesse social e no da segurança jurídica. 
+A modulação de efeitos do art . 927, § 3º, do CPC/15 deve ser utilizada com parcimônia, de forma excepcional e em 
+hipóteses específicas, em que o entendimento superado tiver sido efetivamente capaz de gerar uma expectativa 
+legítima de atuação nos jurisdicionados e, ainda, o exigir o interesse social envolvido (STJ - EDcl no REsp: 1630659 DF 
+2016/0263672-7, Relator.: Ministra NANCY ANDRIGHI, Data de Julgamento: 27/11/2018, T3 - TERCEIRA TURMA, Data 
+de Publicação: DJe 06/12/2018) 
+ 
+A modulação preserva o interesse social e a segurança jurídica justamente porque a eficácia da revogação é retroativa; 
+deve ser usada com parcimônia, para não escantear a ideia de estabilidade. 
+ 
+Competência para modulação  
+Compete exclusivamente ao órgão prolator da decisão, que altera jurisprudência dominante do Supremo Tribunal 
+Federal e dos tribunais superiores ou que altera jurisprudência oriunda de julgamento de casos repetitivos, modular 
+os seus efeitos com fundamento no art. 927, § 3º, do CPC. (AREsp 1.033.647-RO, Rel. Ministro Paulo Sérgio Domingues, 
+Primeira Turma, por unanimidade, julgado em 2/4/2024, publicado em 8/4/2024.) 
+ 
+Questão que caiu: o STJ supera seu precedente e o TRF, invocando segurança jurídica e interesse social, modula os 
+efeitos da superação — não pode. Somente o STJ pode modular a sua própria superação. 
+ 
+Possibilidade de modular de ofício.  
+(...)O propósito dos presentes embargos de declaração é determinar se são necessárias a modulação dos efeitos da 
+condenação contida no acórdão embargado e a adoção de regime de transição para que a embargante se adeque ao 
+comando contido em seu dispositivo (arts. 927, § 3º, do CPC/15 e 23 da LINDB) . 2. A modulação de efeitos de decisão 
+que supera orientação jurisprudencial é matéria apreciável de ofício, razão pela qual não configura inovação recursal.  
+(STJ - EDcl no REsp: 1630659 DF 2016/0263672-7, Relator.: Ministra NANCY ANDRIGHI, Data de Julgamento: 
+27/11/2018, T3 - TERCEIRA TURMA, Data de Publicação: DJe 06/12/2018) 
+ 
+
+ 
+ 
+ 
+27 
+www.g7juridico.com.br 
+ 
+Técnica de sinalização. 
+A técnica da sinalização (technique of signaling) não é propriamente uma superação do entendimento firmando no 
+precedente 
+Na sinalização, o tribunal respeita o precedente julgando um determinado caso, porém, sinaliza que o precedente 
+pode ser revogado a qualquer momento.  
+Enunciado 320 do FPCC pontua que: “Os tribunais poderão sinalizar aos jurisdicionados sobre a possibilidade de 
+mudança de entendimento da corte, com a eventual superação ou a criação de exceções ao precedente para casos 
+futuros” 
+Julgamento alerta – não haveria certeza de alteração.  
+ 
+Alguns tratam a técnica de sinalização como sinônimo de julgamento-alerta; outros reservam o julgamento-alerta às 
+situações em que o tribunal indica que pode vir a alterar o precedente, enquanto a sinalização indicaria quase certeza 
+de alteração. A técnica dialoga com o art. 23 da LINDB. 
+ 
+LINDB Art. 23.  A decisão administrativa, controladora ou judicial que estabelecer interpretação ou orientação nova 
+sobre norma de conteúdo indeterminado, impondo novo dever ou novo condicionamento de direito, deverá prever 
+regime de transição quando indispensável para que o novo dever ou condicionamento de direito seja cumprido de 
+modo proporcional, equânime e eficiente e sem prejuízo aos interesses gerais.  
+ 
+2.10. 
+Superação parcial (overriding) 
+ 
+O overriding, no common law, é uma técnica de restrição dos precedentes sem ocorrer sua revogação.  
+O overriding aproxima-se de uma revogação parcial, pois limita ou restringe a aplicação do precedente 
+ 
+Na common law, alguns equiparam o overriding ao distinguishing. No Brasil, considerando o dever de fundamentação 
+expressa, o overriding aproxima-se de uma revogação parcial e, portanto, do overruling (revogação total), não se 
+confundindo com a distinção (não aplicação por circunstâncias fáticas distintas). Por isso, deve ser feito pelo próprio 
+tribunal que editou o precedente. 
+ 
+Transformation é a hipótese de o tribunal não aludir a distinção e fixar novo entendimento. Neste caso, implicitamente 
+seria revogado o precedente 
+ 
+Tanto no overruling quanto no transformation o precedente é negado, porém, no overruling, de forma expressa, e no 
+transformation a Corte não anuncia a revogação. 
+ 
+
+ 
+ 
+ 
+28 
+www.g7juridico.com.br 
+ 
+Não é uma técnica considerada legítima no sistema processual brasileiro.  
+ 
+No transformation, sem aludir à distinção e sem anunciar a revogação, o tribunal simplesmente deixa de aplicar o 
+precedente, “transformando” sua jurisprudência. Não é admitido porque implicaria revogação sem fundamentação — 
+verdadeira revogação implícita. 
+ 
+Em ação proposta contra o Município, o juiz de primeiro grau profere sentença em desconformidade com 
+entendimento firmado pelo Superior Tribunal de Justiça em julgamento de recurso especial repetitivo. Antes de 
+interpor apelação, o Município cogita ajuizar reclamação diretamente no Superior Tribunal de Justiça, para garantir a 
+observância do precedente repetitivo. A sentença ainda não transitou em julgado. À luz do Código de Processo Civil, 
+assinale a alternativa correta. 
+Alternativas 
+A) A reclamação é admissível porque a ausência de trânsito em julgado é o único requisito exigido pelo CPC. 
+B) A reclamação é inadmissível apenas se houver interposição simultânea de apelação. 
+C) A reclamação é admissível mesmo sem o esgotamento das instâncias ordinárias, desde que o Município 
+demonstre risco de dano grave. 
+D) A reclamação é inadmissível, pois ainda não foram esgotadas as instâncias ordinárias. 
+ 
+BLOCO 5 
+ 
+3. INCIDENTE DE RESOLUÇÃO DE DEMANDAS REPETITIVAS. 
+ 
+O estudo dos incidentes começa pelo IRDR, em que se concentra a maioria das questões e cujas regras servem de 
+comparação para o IAC. Percurso: natureza jurídica (é precedente? causa-piloto ou causa-modelo?), legislação 
+aplicável, cabimento, competência, legitimidade, instauração, posturas do relator, julgamento, eficácia vinculante e 
+recursos. 
+ 
+3.1. NATUREZA JURÍDICA 
+ 
+1) Técnica de formação de precedente vinculante e gestão de casos repetitivos. 
+ 
+Mecanismo que permitirá o julgamento de uma causa piloto, em que há a seleção de caso para a fixação do 
+precedente. 
+ 
+É um incidente. 
+
+ 
+ 
+ 
+29 
+www.g7juridico.com.br 
+ 
+ 
+Compõe o sistema de julgamento de casos repetitivos. (podem julgar questão processual ou material) 
+ 
+2) Mecanismo de julgamento de demandas repetitivas - Jurisdição Massificada ou de alta intensidade, está 
+correlacionada ao ajuizamento repetitivo de demanda, que possuem pretensões similares (isomórficas) 
+ 
+O IRDR é, ao mesmo tempo, técnica de formação de precedente qualificado, de competência inicial dos tribunais, e 
+técnica de gerenciamento e julgamento de demandas repetitivas: firma um padrão decisório com eficácia vinculante 
+forte, aplicado à jurisdição massificada, trazendo mais efetividade ao sistema. 
+ 
+Doutrina divergente 
+a) Coisa julgada sobre questão – facilitar e acelerar a resolução de demandas múltiplas em que há uma questão comum 
+a todos.  A função das Corte de Justiça é a justa solução do caso concreto e decorrente disso a uniformização de 
+jurisprudência.  
+b) Fixação de tese jurídica – depois replicada para casos futuros.  
+ 
+Para a corrente (a), somente as cortes de precedentes formam precedentes; como o IRDR tramita essencialmente nos 
+TJs e TRFs, não seria propriamente precedente. Não é a posição que prevalece para concurso: segue-se a orientação 
+legislativa e doutrinária majoritária — precedente qualificado e técnica de gerenciamento e julgamento de demandas 
+repetitivas. 
+ 
+3.2. Direito comparado – inspiração. 
+ 
+Dois modelos: 
+1) causa piloto – o órgão jurisdicional seleciona uma caso para julgar, fixando a tese a ser seguida nos demais.  
+2) causa-modelo – o órgão instaura um incidente apenas para fixar a tese não havendo escolha de uma causa.  
+ 
+Na causa-piloto, o mesmo órgão que fixa a tese julga o recurso, a remessa necessária ou a ação de competência 
+originária, sem divisão de competências. Na causa-modelo, um órgão fixa a tese e outro julga o caso concreto. 
+ 
+Exposição de motivos do CPC.  
+No direito alemão a figura se chama Musterverfahren e gera decisão que serve de modelo (= Muster) para a resolução 
+de uma quantidade expressiva de processos em que as partes estejam na mesma situação, não se tratando 
+necessariamente, do mesmo autor nem do mesmo réu. (RALF-THOMAS WITTMANN. Il “contenzioso di massa” in 
+
+ 
+ 
+ 
+30 
+www.g7juridico.com.br 
+ 
+Germania, in GIORGETTI ALESSANDRO e VALERIO VALLEFUOCO, Il Contenzioso di massa in Italia, in Europa e nel 
+mondo, Milão, Giuffrè, 2008, p. 178). 
+ 
+A exposição de motivos indicou como inspiração o Musterverfahren alemão, mais próximo da causa-modelo. O Código, 
+porém, prevê expressamente que o órgão que fixa a tese julga o recurso, a remessa necessária ou a competência 
+originária — adotou-se, como regra, a causa-piloto. 
+ 
+Brasil – adotamos a causa piloto com temperamentos.  
+Regra causa piloto. 
+Exceção – no caso de pedido de desistência do recurso e revisão de tese.  
+Consequência importante – vai afetar a questão recursal.  
+ 
+Segundo o STJ, a regra é a causa-piloto. Excepcionalmente, adota-se a causa-modelo na revisão de tese e no abandono 
+ou desistência do recurso, em que o Ministério Público assume a titularidade — nessas hipóteses, não há julgamento 
+de caso concreto. 
+ 
+9. (...)No entanto, o CPC estabeleceu, como regra, a sistemática da causa-piloto para o julgamento do IRDR, que nada 
+mais é do que um incidente instaurado em um processo já em curso no Tribunal para resolver questões de direito 
+oriundas de demandas de massa. 
+10. A adoção da sistemática da causa-modelo não é de livre escolha do Tribunal. Pelo contrário, o Código de Processo 
+Civil a permite em apenas duas hipóteses: quando houver desistência das partes que tiveram seus processos 
+selecionados como representativos da controvérsia multitudinária, nos termos do art. 976, § 1º, do CPC; e quando se 
+tratar de "pedido de revisão da tese jurídica fixada no IRDR, o qual equivaleria ao pedido de instauração do incidente 
+(art. 986 do CPC), [caso em que] o Órgão Julgador apenas analisa a manutenção das teses jurídicas fixadas em abstrato, 
+sem qualquer vinculação a qualquer caso concreto" (REsp 1.798.374/DF, Rel. Min. Mauro Campbell Marques, Corte 
+Especial, DJe de 21.6.2022). A peculiaridade deste caso é que nenhuma dessas duas hipóteses se fez presente, mas 
+mesmo assim a Corte local decidiu julgar uma causa-modelo. (REsp n. 2.023.892/AP, relator Ministro Herman 
+Benjamin, Segunda Turma, julgado em 5/3/2024, DJe de 16/5/2024.) 
+ 
+3.3. Legislação aplicável. (art. 976-987) 
+ 
+A questão do microssistema de julgamento de demandas repetitivas.  
+ 
+
+ 
+ 
+ 
+31 
+www.g7juridico.com.br 
+ 
+--> Enunciado 345 do FPPC, segundo o qual “[o] incidente de resolução de demandas repetitivas e o julgamento dos 
+recursos extraordinários e especiais repetitivos formam um microssistema de solução de casos repetitivos, cujas 
+normas de regência se complementam reciprocamente e devem ser interpretadas conjuntamente”.  
+STJ, QO na ProAfR no REsp 1.657.156, Rel. Min. Benedito Gonçalves, j. em 24.05.2017.  
+Consequência prática →  aplicação subsidiária das regras sobre recursos repetitivos que sejam compatíveis com o 
+mecanismo do IRDR. 
+ 
+Aplicam-se os arts. 976 a 987 e, por integrar o microssistema, subsidiariamente, as regras dos recursos repetitivos 
+compatíveis com o IRDR. Exemplo reiteradamente cobrado: as regras sobre o requerimento de distinção pela parte, 
+em primeiro e segundo graus, durante a suspensão, estão na disciplina dos repetitivos, mas são plenamente aplicáveis 
+ao IRDR. 
+ 
+3.4. Cabimento 
+ 
+De acordo com o art. 976, será cabível a instauração de IRDR quando se verificar, simultaneamente:  
+1) efetiva repetição de processos;  
+2) contenham controvérsia sobre a mesma questão unicamente de direito;  
+3) com risco de ofensa à isonomia e a segurança jurídica.  
+4) Ao menos uma causa no Tribunal (requisito decorrente de interpretação sistemática 
+Requisito negativo → não poderá ser admitido o IRDR se algum dos tribunais superiores já tiver afetado recurso 
+repetitivo para definição de tese jurídica sobre a mesma matéria (art. 976, § 4º). 
+ 
+Os requisitos são cumulativos (“simultaneamente”): os dois incisos do art. 976, desdobrados em três requisitos, 
+somados a um requisito criado pela jurisprudência e a um requisito negativo (§ 4º). 
+ 
+1) Efetiva repetição de processos que contenham controvérsia sobre a mesma questão unicamente de direito 
+Não há IRDR preventivo 
+Note-se que, não havendo litigiosidade seriada, fica descartado o IRDR, mas ainda será possível a formação de 
+precedentes qualificados 
+ 
+2) Controvérsia sobre a mesma questão unicamente de direito 
+É necessário, ainda, que se trate de uma questão comum de direito. O IRDR não pode tratar de questões comuns de 
+fato. 
+O julgamento de casos repetitivos tem por objeto questão de direito material ou processual. 
+ 
+
+ 
+ 
+ 
+32 
+www.g7juridico.com.br 
+ 
+ 
+3) Risco de ofensa à isonomia e à segurança jurídica 
+Risco de ofensa à isonomia: O tratamento desigual que poderá ocorrer, caso as questões comuns de direito 
+permaneçam sendo resolvidas de forma fragmentada.  
+Risco de ofensa à segurança jurídica: incerteza ocasionada por não se saber qual será a solução adotada para a questão 
+jurídica comum, tornando imprevisível o resultado da prestação da tutela jurisdicional. 
+ 
+Cuidado: a expressão “risco” não autoriza IRDR preventivo, pois se exige efetiva repetição de processos. Eventual 
+posição acadêmica em sentido contrário não serve para concurso. 
+ 
+III requisito controvertido na doutrina – o trâmite de pelo menos um processo (seja ele originário, recursal ou de 
+remessa necessária) perante a segunda instância para que o incidente tenha lugar (requisito que deriva da natureza 
+incidental do IRDR e da leitura do parágrafo único do art. 978 do CPC/2015 
+AGRAVO EM RECURSO ESPECIAL Nº 1.470.017 - SP (2019/0076015-6) 
+V - O cerne da controvérsia consiste em decidir se seria admissível a instauração do IRDR pela escolha de um caso que 
+já tenha sido objeto de julgamento, mas cujos embargos de declaração ainda não foram julgados. VI - O cabimento do 
+IRDR, condiciona-se à pendência de julgamento, no tribunal, de uma causa recursal ou originária. Se já encerrado o 
+julgamento, não caberá mais a instauração do IRDR, senão em outra causa pendente; mas não naquela que já foi 
+julgada. Nesse sentido, o Enunciado n. 344 do Fórum Permanente de Processualistas Civis. 
+ 
+Requisito negativo 
+976 § 4º É incabível o incidente de resolução de demandas repetitivas quando um dos tribunais superiores, no âmbito 
+de sua respectiva competência, já tiver afetado recurso para definição de tese sobre questão de direito material ou 
+processual repetitiva. 
+A justificativa de tal requisito negativo é evidente: não faria o menor sentido deflagrar o IRDR, cuja abrangência, em 
+princípio, está limitada ao estado ou à região do tribunal respectivo (art. 985), se já há recurso repetitivo pendente de 
+apreciação por tribunal superior, cujo resultado produzirá os mesmos efeitos em todo o território nacional. 
+Qual o marco temporal a partir do qual se impede a instauração do IRDR por esse requisito negativo? proferida a 
+decisão de afetação pelo tribunal superior (art. 1.037), fica afastada a possibilidade do IRDR.  
+ 
+O âmbito de abrangência do IRDR corresponde à jurisdição do respectivo tribunal; afetada a questão no STJ ou no STF, 
+a abrangência será nacional, e não há interesse em instaurar o IRDR. Pergunta de prova oral: o marco temporal não é 
+o conhecimento do recurso pelo presidente do tribunal, mas a decisão de afetação pelo tribunal superior. 
+ 
+
+ 
+ 
+ 
+33 
+www.g7juridico.com.br 
+ 
+3.5. Legitimidade 
+ 
+Art. 977. O pedido de instauração do incidente será dirigido ao presidente de tribunal: 
+I - pelo juiz ou relator, por ofício; 
+II - pelas partes, por petição; 
+III - pelo Ministério Público ou pela Defensoria Pública, por petição 
+MP - Se não for o requerente, o Ministério Público intervirá obrigatoriamente no incidente e deverá assumir sua 
+titularidade em caso de desistência ou de abandono. 
+ 
+A intervenção obrigatória do MP significa que ele será obrigatoriamente intimado; quem decide se se manifesta é o 
+próprio Ministério Público. 
+ 
+Se é preciso haver causa no tribunal, o juiz só pode oficiar pela instauração ao processar a apelação: o juiz não analisa 
+a admissibilidade, apenas intima o recorrido para contrarrazões e remete os autos — nesse intervalo, oficia ao 
+presidente. O presidente do tribunal não realiza o juízo de admissibilidade: apenas dá encaminhamento administrativo 
+ao pedido. 
+ 
+3.6. Competência dos Tribunais. 
+ 
+IRDR foi concebido pelo CPC para ser instaurado perante os tribunais de justiça e os tribunais regionais federais. 
+Nesses termos, aponta o Enunciado 343 do FPPC que o “incidente de resolução de demandas repetitivas compete a 
+tribunal de justiça ou tribunal regional”. 
+ 
+Competência. – Incidente de Tribunais 
+Art. 978. O julgamento do incidente caberá ao órgão indicado pelo regimento interno dentre aqueles responsáveis 
+pela uniformização de jurisprudência do tribunal. 
+Parágrafo único. O órgão colegiado incumbido de julgar o incidente e de fixar a tese jurídica julgará igualmente o 
+recurso, a remessa necessária ou o processo de competência originária de onde se originou o incidente. (causa-piloto) 
+Atenção o órgão é competente para o juízo de admissibilidade e julgamento.  
+ 
+O órgão indicado pelo regimento, vinculado à uniformização, é competente tanto para o juízo de admissibilidade 
+quanto para o julgamento. 
+ 
+Não há liberdade irrestrita para os tribunais atribuírem a competência para o IRDR a qualquer órgão interno.  
+
+ 
+ 
+ 
+34 
+www.g7juridico.com.br 
+ 
+→ É preciso que este seja responsável, de acordo com o próprio regimento interno, pela uniformização da 
+jurisprudência do tribunal, o que afasta a possibilidade de que o incidente tenha a sua competência atribuída a uma 
+câmara ou turma isolada, o que seria mesmo incompatível com a absoluta relevância da tarefa em discussão. 
+ 
+Instauração no STJ 
+(...). A instauração de incidente de resolução de demandas repetitivas diretamente no Superior Tribunal de Justiça é 
+cabível apenas nos casos de competência recursal ordinária e de competência originária e desde que preenchidos os 
+requisitos do art. 976 do CPC. 3 (STJ - AgInt na Pet: 11838 MS 2016/0330305-6, Relator: Ministra LAURITA VAZ, Data 
+de Julgamento: 07/08/2019, CE - CORTE ESPECIAL, Data de Publicação: DJe 10/09/2019) 
+PETIÇÃO 8.245 AMAZONAS REGISTRADO : MINISTRO PRESIDENTE 
+Esse importante incidente de realização da isonomia processual e formação de pauta de conduta é da competência 
+originária do tribunal estadual ou federal a que o juiz da causa estiver vinculado, pois em razão do regime de direito 
+estrito, as hipóteses de ações, recursos e incidentes da competência da Suprema Corte estão taxativamente 
+disciplinadas no art. 102 da Lei Maior. 
+ 
+Quanto ao STJ, pode-se afirmar com segurança o cabimento nas hipóteses de competência recursal ordinária (por 
+exemplo, recurso ordinário constitucional) e de competência originária. Quanto ao STF, a discussão é mais profunda e 
+não há posição final; a tendência é não admitir, porque a competência do STF é fixada exclusivamente pela 
+Constituição. Em prova, a tendência é responder que não cabe IRDR no STF. 
+ 
+3.7. Procedimento. 
+ 
+3.7.1. Pedido de instauração do IRDR 
+ 
+O pedido de instauração do IRDR deve ser veiculado por ofício (por juiz ou relator) ou por petição (formulado pelas 
+partes de algum dos processos em que haja a questão comum objeto do IRDR, pelo Ministério Público ou pela 
+Defensoria Pública). 
+ 
+→ o oİcio ou a peƟção serão endereçados ao presidente do tribunal perante o qual será instaurado o IRDR, que terá 
+apenas atribuições administrativas de supervisionar a autuação do incidente e a sua distribuição para um relator, assim 
+como a alimentação dos dados necessários ao registro eletrônico mantido pelo CNJ (art. 979). 
+ 
+O presidente do tribunal exerce atribuição meramente administrativa de encaminhamento ao órgão competente. 
+ 
+
+ 
+ 
+ 
+35 
+www.g7juridico.com.br 
+ 
+Atenção: ofício ou a petição devem indicar, de forma clara, qual a questão comum de direito que se propõe seja objeto 
+do IRDR, bem como evidências de que a questão comum proposta é objeto de efetiva repetição em vários processos. 
+ 
+Custas diante do pedido. 
+Art. 976 § 5º Não serão exigidas custas processuais no incidente de resolução de demandas repetitivas. 
+ 
+3.7.2. Juízo de admissibilidade. 
+ 
+Competência para o juízo de admissibilidade. 
+o relator encaminhará o IRDR para apreciação do colegiado, único competente para o exame definitivo de sua 
+admissibilidade (art. 981). 
+Art. 981. Após a distribuição, o órgão colegiado competente para julgar o incidente procederá ao seu juízo de 
+admissibilidade, considerando a presença dos pressupostos do art. 976. 
+ 
+O relator designado não analisa monocraticamente a admissibilidade: ela é feita pelo órgão colegiado. 
+ 
+Desistência ou abandono 
+Nos termos do art. 976, § 1º, a desistência ou o abandono do processo do qual se originou o IRDR não impede o exame 
+do mérito do incidente.  
+→ 2º Se não for o requerente, o Ministério Público intervirá obrigatoriamente no incidente e deverá assumir sua 
+titularidade em caso de desistência ou de abandono. 
+ 
+Admitido o incidente, não cabe desistência do IRDR: pode-se desistir do recurso ou abandonar a ação originária, mas 
+o MP, se não for o requerente, assume a titularidade. 
+ 
+Irrecorribilidade do juízo de admissibilidade/inadmissibilidade.   
+É irrecorrível o acórdão que admite ou inadmite o Incidente de Resolução de Demandas Repetitivas – IRDR - REsp 
+1.631.846-DF, Rel. Min. Paulo de Tarso Sanseverino, Rel. Acd. Min. Nancy Andrighi, Terceira Turma, por maioria, 
+julgado em 05/11/2019, DJe 22/11/2019 
+Enunciado 556 do FPPC: “É irrecorrível a decisão do órgão colegiado que, em sede de juízo de admissibilidade, rejeita 
+a instauração do incidente de resolução de demandas repetitivas, salvo o cabimento dos embargos de declaração”. 
+Art. 976 § 3º A inadmissão do incidente de resolução de demandas repetitivas por ausência de qualquer de seus 
+pressupostos de admissibilidade não impede que, uma vez satisfeito o requisito, seja o incidente novamente 
+suscitado. 
+ 
+
+ 
+ 
+ 
+36 
+www.g7juridico.com.br 
+ 
+O fundamento da irrecorribilidade é o § 3º do art. 976: inadmitido por ausência de pressuposto, nada impede que, 
+satisfeito o requisito, o incidente seja novamente suscitado. 
+ 
+Alguns doutrinadores citam o REsp 2.023.892/AP para afirmar que o STJ admitiu recurso contra a decisão que admitiu 
+o IRDR. Foi hipótese excepcionalíssima: havia admissão de IRDR sob a sistemática da causa-modelo, fora das hipóteses 
+legais, e o recurso especial foi admitido para interpretar as regras de admissibilidade e afirmar que a regra é a causa-
+piloto. Para concurso, a decisão que admite ou inadmite o IRDR é irrecorrível. 

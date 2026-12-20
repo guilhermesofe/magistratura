@@ -1,0 +1,867 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+,
+ 
+ 
+ 
+INTENSIVO I 
+FERNANDO GAJARDONI 
+DIREITO PROCESSUAL CIVIL 
+AULA 3 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Tema: Jurisdição e competência II 
+Sumário 
+  
+4. Competência interna 
+4.1.2. Material 
+4.1.2.1.Competência material delegada (interiorização da JF/JT !!!)  
+4.1.3. Valorativo  
+4.1.4. Territorial (arts. 46 a 53 do CPC) (leis extravagantes) 
+ 
+ 
+Bloco 1 
+ 
+Relembrando... 
+4. Competência interna  
+Na aula passada, o professor deu início à jurisdição e competência. Vimos as hipóteses em que a Jurisdição 
+Nacional será competente para decidir acerca da demanda respectiva. A partir disso, estuda-se a competência 
+interna. 
+ 
+1. Ação que tem como objeto imóvel localizado no Brasil; 
+2. Inventário, partilha e confirmação de testamento de bens no Brasil; 
+Jurisdição nacional 
+exclusiva 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+3. Partilha de bens que estão no Brasil em razão do divórcio, separação ou 
+dissolução de união estável. 
+ 
+ 
+4. Réu domiciliado no Brasil, independente da nacionalidade; 
+5. Ação que trate de obrigação a ser cumprida no Brasil; 
+6. Ação com causa de pedir em fato ou ato ocorrido no Brasil; 
+7. Ação sobre alimentos, na qual o credor de alimentos é residente ou 
+domiciliado no Brasil ou quando o réu tiver rendimentos no Brasil; 
+8. Ações de consumo, sempre que o consumidor for residente ou domiciliado no 
+Brasil; 
+9. Quando o Brasil for escolhido expressa ou tacitamente pelas partes (eleição 
+de foro). 
+ 
+Como visto na última aula, há quatro critérios usados pelo Brasil para definir a competência interna e eles devem 
+ser analisados na seguinte ordem e de modo exclusivo: critério funcional/hierárquico, critério material, critério 
+valorativo e critério territorial. 
+ 
+ 
+4.1.2. Material (continuação) – Iniciado na aula 2 
+ 
+O critério material é aquele em que  há definição do órgão da justiça competente para julgar determinado caso. 
+Assim, para melhor organização da justiça, a CF/1988 divide o Poder Judiciário em ramos, sendo eles: 
+a) Justiça Eleitoral (art. 121 da CF + Código Eleitoral) (ratione  materiae)  
+b) Justiça do Trabalho (art. 114 CF) (ratione  materiae) (súmula 363/STJ) 
+c) Justiça Federal (art. 109 da CF) (ratione personae e ratione materiae)  
+d) Justiça Estadual (residual) 
+ 
+Na aula passada, já foram trabalhados aspectos relativos à justiça eleitoral e à justiça do trabalho. 
+ 
+Jurisdição nacional 
+concorrente 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+A Súmula 363 do STJ informa que: 
+“Compete à Justiça estadual processar e julgar a ação de cobrança ajuizada por profissional liberal contra cliente.” 
+ 
+ 
+c) Justiça Federal (art. 109 da CF) (matéria/causa de pedir e parte) 
+ A competência material da Justiça Federal, diferentemente das justiças especializadas (Eleitoral e Trabalhista), 
+não se dá apenas com base na causa de pedir (assunto), mas também é motivada pela parte que atua no processo. 
+ 
+Assim, há a seguinte possibilidade: 
+i) (causa de pedir): III, V-A e XI (direitos coletivos) 
+✓ Nas hipóteses em que o fundamento é causa de pedir, não interessa quem é a parte do processo.  
+✓ Nas hipóteses em que o fundamento é a parte, não importa o assunto. 
+ 
+CF, art. 109: “os juízes federais compete processar e julgar: 
+(...) 
+III - as causas fundadas em tratado ou contrato da União com Estado estrangeiro ou organismo internacional; 
+(...) 
+V-A as causas relativas a direitos humanos a que se refere o § 5º deste artigo;         (Incluído pela Emenda 
+Constitucional nº 45, de 2004)    
+(...) 
+XI - a disputa sobre direitos indígenas. 
+ 
+ii) (partes): Neste caso, não importa a causa de pedir, pois o elemento determinante é a parte. 
+ 
+c.1) (Causa de pedir): III, V-A e XI  
+Neste momento, o professor destacará três tipos de demanda em que o que interessa é a causa de pedir (incisos 
+III, V-A e XI do art. 109 da CF). 
+ 
+1º) O art. 109, III, CF, estabelece que: 
+CF, art. 109: “Aos juízes federais compete processar e julgar: 
+(...) 
+III - as causas fundadas em tratado ou contrato da União com Estado estrangeiro ou organismo internacional.” 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+Observações: 
+Art. 109, III – Todas as vezes em que houver o traço da internacionalidade acoplado à assunção de obrigações pelo 
+Estado brasileiro, haverá a atração da justiça federal. 
+ 
+Neste caso, o que importa para definir a competência da Justiça Federal é que o fundamento da causa seja tratado 
+ou contrato da União com Estado estrangeiro ou organismo internacional. 
+✓ O inciso III se refere aos tratados ou contratos da União com Estado estrangeiro ou organismo 
+internacional em que o Brasil tenha se obrigado como nação. 
+✓ Obs.: A ação só vai para a Justiça Federal se a aplicação do contrato ou do tratado internacional gerar 
+obrigações para a União. Assim, não é qualquer contrato internacional ou tratado que atrai a competência 
+da Justiça Federal. 
+✓ Se não fosse dessa forma, qualquer causa envolvendo notas promissórias e letra de câmbio seria enviada 
+para a justiça federal, pois o tema é regulado por um tratado internacional.  
+ 
+Ex. Decreto 3.413/2000 – Convenção de Haia 
+ 
+2º) O art. 109, V-A da CF trata do incidente de deslocamento de competência (IDC). 
+ 
+O inciso V-A do art. 109, CF, dispõe que cabe à Justiça Federal processar e julgar “as causas relativas a direitos 
+humanos a que se refere o § 5º deste artigo.” 
+ 
+CF, art. 109 (...): “V-A as causas relativas a direitos humanos a que se refere o § 5º deste artigo;           
+(...) 
+§ 5º Nas hipóteses de grave violação de direitos humanos, o Procurador-Geral da República, com a finalidade de 
+assegurar o cumprimento de obrigações decorrentes de tratados internacionais de direitos humanos dos quais o 
+Brasil seja parte, poderá suscitar, perante o Superior Tribunal de Justiça, em qualquer fase do inquérito ou 
+processo, incidente de deslocamento de competência para a Justiça Federal.  (Incluído pela Emenda 
+Constitucional nº 45, de 2004)” 
+ 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+O inciso V-A do referido artigo versa sobre o incidente de deslocamento de competência em casos de grave 
+violação de direitos humanos (causa de pedir). Neste caso, o único legitimado para requerer o deslocamento da 
+competência da justiça estadual para a justiça federal é o Procurador-Geral da República. 
+ 
+Hipóteses: 
+a) grave violação de direitos humanos;  
+b) necessidade de assegurar o cumprimento, pelo Brasil, de obrigações decorrentes de tratados internacionais; e 
+c) incapacidade das instâncias e autoridades locais em oferecer resposta efetiva 
+ 
+OBSERVAÇÕES:  
+1. Apesar da recorrência do IDC no processo criminal, NÃO há impedimento para termos IDC no processo 
+civil. Exemplo: pode haver IDC em relação a um governo de estado que denigre a população carcerária. 
+2. O STJ é restritivo em relação ao IDC, pois trata-se de um instituto que excepciona o princípio do juiz 
+natural. Isso porque, constitucionalmente, a competência é da Justiça Estadual, mas por conta de um 
+expediente pós-fato se excepciona o juiz natural. 
+ 
+3º) O art. 109, XI, CF, dispõe que cabe à Justiça Federal processar e julgar as causas que envolvam “a disputa sobre 
+direitos indígenas” 
+Este inciso fala de direito coletivo do indígena (direito do povo indígena), não se referindo ao direito individual 
+do índio.  
+ 
+Bloco 2 
+ 
+c.2) (Partes): Nesta situação, não importa o assunto (causa de pedir), pois o elemento determinante é a parte. 
+O professor destaca que, em 90% das vezes, a justiça federal julga com base no art. 109, I da CF. 
+ 
+– (I) União e administração indireta federal, salvo S.E.M.  
+ 
+A justiça federal comum pode julgar qualquer assunto, desde que uma das partes seja a União, as autarquias 
+federais, fundações de direito público federal ou as empresas públicas federais. 
+Exemplo: a Caixa Econômica Federal e os Correios são empresas públicas federais. Assim sendo, as ações tramitam 
+na justiça federal. 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+CF, art. 109, I: “as causas em que a União, entidade autárquica ou empresa pública federal forem interessadas na 
+condição de autoras, rés, assistentes ou oponentes, exceto as de falência, as de acidentes de trabalho e as sujeitas 
+à Justiça Eleitoral e à Justiça do Trabalho;” 
+ 
+1º) (I) exceções: eleitoral, trabalhista, falência (RJ e insolvência) e acidentária típicas (Súmula 235/501 STF - 
+inclusive PJDP) 
+Em relação à competência da Justiça Federal, existem 4 exceções (em que a ação não vai para a justiça federal): 
+• 
+Causas da Justiça Eleitoral (a justiça eleitoral é mais especial do que as causas da justiça federal). 
+• 
+Causas da Justiça do Trabalho (também é mais especial do que as causas da justiça federal)  
+Exemplo: ação trabalhista intentada por um funcionário dos Correios, que é celetista, contra os Correios, 
+por conta de verba trabalhista, será julgada pela justiça trabalhista. 
+• 
+Causas relacionadas à falência e à recuperação judicial, nos termos da Lei 11.101/2005. 
+Exemplo: ainda que o maior credor em relação à falência seja a União, a ação tramitará na justiça estadual. 
+Trata-se de opção legislativa. 
+Observações: 
+o A interpretação do termo “falência” é feita em sentido amplo, de forma a abranger a recuperação 
+judicial e a insolvência civil. 
+o As regras de insolvência civil ainda são regidas pelo CPC/1973 (ultratividade da lei civil). 
+• 
+Ações acidentárias típicas sempre serão julgadas na justiça estadual. 
+Quando há um acidente de trabalho (celetista), o trabalhador possui duas pretensões contra pessoas 
+diferentes: a primeira é contra o empregador, a qual é intentada na justiça do trabalho (se a relação for 
+celetista). Trata-se de ação acidentária atípica. A segunda pretensão é a acidentária típica, ou seja, trata-
+se de pretensão contra o instituto de previdência (benefício acidentário). Neste último caso, a 
+competência sempre será da justiça estadual. 
+ 
+2º) (I) OAB: Tema 258/STF (aplicação genérica) 
+O STF entende que a OAB é uma entidade sui generis, já que ela é a representante de uma das funções sociais de 
+justiça, que é a advocacia. 
+✓ A OAB pode ser considerada como órgão de fiscalização profissional (e, neste caso, equipara-se a uma 
+autarquia federal); como associação de classe (pois defende os interesses dos advogados); e pode ser 
+considerada como uma instituição essencial ao funcionamento da justiça (junto com o MP). 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+No Tema 258, com Repercussão Geral, o STF entendeu que, em matéria de execução fiscal, quando a OAB atua 
+como órgão de fiscalização profissional (cobrança de anuidades), a competência para a causa é da Justiça Federal. 
+ 
+ 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+✓ Obs.: O Tema 258 tem sido aplicado genericamente para todas as ações em que a OAB é parte. O professor 
+não concorda com tal decisão. 
+ 
+Tema 258 - Competência para processar e julgar execuções ajuizadas pela OAB contra advogados inadimplentes 
+quanto ao pagamento de anuidades. 
+ 
+Bloco 3 
+ 
+3º) (I) Medicamentos contra o Poder Público: Temas 1234 e 6/STF (medicamento s/registro na ANVISA – 
+c/registro, mas não padronizado – c/registro e padronizado) – PRINCIPAIS CONCLUSÕES DO ACORDO 
+ 
+É preciso partir da premissa que o jurisdicionado, em ações em que se pleiteia medicamentos, poderá escolher 
+contra quem irá demandar, dentre os entes federados: União, Estado, DF ou Município. E mais, poderá  escolher, 
+ainda, se quer demandar contra todos estes entes de modo conjunto ou não.  
+ 
+A depender da escolha do jurisdicionado, a competência irá para Justiça Federal ou para a Justiça Estadual. 
+Exemplo: Se a União for parte, a competência será atraída para a Justiça Federal.  
+ 
+O STF concluiu, em 2024, o Tema 1234 (“Tema 1234 - Legitimidade passiva da União e competência da Justiça 
+Federal, nas demandas que versem sobre fornecimento de medicamentos registrados na Agência Nacional de 
+Vigilância Sanitária - ANVISA, mas não padronizados no Sistema Único de Saúde – SUS”) 
+ 
+Resumo (de como a situação está neste momento): 
+1) Medicamento sem registro na ANVISA (como tal, não incorporados às políticas do SUS): competência da 
+Justiça Federal (legitimidade passiva da União) (Tema 500/STF) 
+ 
+2) Medicamentos com registro na ANVISA, mas não incorporados na política pública do SUS:  
+a) Justiça Estadual (Regra Geral);  
+b) Justiça Federal, quando o valor do  tratamento anual for igual ou superior ao valor de 210 salários-
+mínimos; 
+i) 
+São considerados medicamentos não incorporados:  
+a) que não constam na política pública do SUS;  
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+b) medicamentos previstos nos PCDTs para  outras finalidades;  
+c) medicamentos sem registro na ANVISA; e  
+d) medicamentos off label sem PCDT ou que não integrem listas do componente básico. 
+ii) 
+Modulação: feitos ajuizados até o julgamento do TEMA mantém-se onde estiverem tramitando, 
+sem deslocamento de competência (sendo vedado suscitar conflito negativo de competência 
+entre órgãos jurisdicionais de competência federal e estadual, reciprocamente) 
+ 
+3) Medicamentos com registro na ANVISA e incorporados na política do SUS: seguir Anexo I dos acordos 
+(define responsabilidade pelo custeio e dispensação) 
+ 
+LEMBRANDO AINDA QUE... 
+Tema 686/STJ: Nas ações para fornecimento de medicamentos, apesar de a obrigação ser solidária entre 
+Municípios, Estados e União, caso o autor tenha proposto a ação apenas contra o Estado-membro, não cabe o 
+chamamento ao processo da União, medida que apenas iria protelar a solução da causa. 
+ 
+Tema 793/STF: Os entes da Federação, em decorrência da competência comum, são solidariamente responsáveis 
+nas demandas prestacionais na área da saúde e, diante dos critérios constitucionais de descentralização e 
+hierarquização, compete à autoridade judicial direcionar o cumprimento conforme as regras de repartição de 
+competências e determinar o ressarcimento a quem suportou o ônus financeiro. 
+ 
+Tema 500/STF: As ações que demandem fornecimento de medicamentos sem registro na ANVISA deverão 
+necessariamente ser propostas em face da União. 
+ 
+ii) (partes):  
+– (I e 108, I, “b”) Tema 775/STF (Ação Rescisória proposta pela União) (X) 
+– (II) EE ou OI X Município ou domicílio BR  (ROC/STJ – art. 105, II) 
+– (VIII) regras próprias MS – SEM/ensino/concessão – status da delegação/concessão (art. 1º e 2º 
+da Lei 12.016/2009) 
+ 
+ 
+1º) I e 108, I, “b” – Tema 775/STF (ação rescisória proposta pela União) 
+ 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+Atenção: 
+Imagine a seguinte situação: um determinado processo tramitou na justiça estadual (a União não é parte) e 
+transitou em julgado. Entretanto, esse caso afeta diretamente o interesse da União e esta deveria ter sido parte. 
+Diante disso, a União propõe uma ação rescisória contra decisão da justiça estadual. Quem julga essa ação? TJ ou 
+TRF? 
+Tecnicamente, a competência deveria ser do TJ (art. 108, I, “b”, CF – Por simetria). Entretanto, o STF, no Tema 
+775, entendeu que a ação rescisória será julgada pelo TRF. 
+ 
+CF, art. 108, I, “b”: “ - processar e julgar, originariamente: 
+(...) 
+b) as revisões criminais e as ações rescisórias de julgados seus ou dos juízes federais da região;” 
+ 
+2ª) (II) EE ou OI X Município ou domicílio BR  (ROC/STJ – art. 105, II) 
+Este dispositivo indica que compete à Justiça Federal processar e julgar “as causas entre Estado estrangeiro ou 
+organismo internacional e Município ou pessoa domiciliada ou residente no País.” 
+ 
+Exemplo: Médico, domiciliado no Brasil,  vinculado ao Programa Mais Médicos, que ingressa com ação contra 
+Organismo Internacional que fez sua contratação, para se casar em território nacional. Algo que era 
+contratualmente vedado. Esse médico entra com ação para revisar cláusulas do contrato de trabalho. Essa ação é 
+julgada na justiça federal. 
+ 
+Observação:  
+ROC- ART. 105, II, CF – quando a justiça federal ou estadual julga um processo, temos que, da decisão de 1ª 
+instância, caberá apelação que será julgado pelo TJ ou TRF. Em regra, portanto, para se levar a ação para o STJ, é 
+preciso apresentar Recurso Especial. Entretanto, tratando-se da causa do art. 109, II (Estado 
+estrangeiro/Organismo Internacional x Município ou pessoa domiciliada no Brasil), o recurso cabível será o ROC, 
+e não a apelação. E quem terá competência para julgar o ROC será o STJ. 
+ 
+“Art. 105. Compete ao Superior Tribunal de Justiça: 
+(...) 
+II - julgar, em recurso ordinário: 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+c) as causas em que forem partes Estado estrangeiro ou organismo internacional, de um lado, e, do outro, 
+Município ou pessoa residente ou domiciliada no País;” 
+ 
+3º) Art. 109, VIII (regras próprias de mandado de segurança – ensino superior/concessão de serviços pela União -  
+status da delegação/concessão – art. 1º e 2º da Lei 12.016/2009). 
+ 
+CF, art. 109, VIII: “Compete à Justiça Federal processar e julgar: 
+viii- os mandados de segurança e os habeas data contra ato de autoridade federal, excetuados os casos de 
+competência dos tribunais federais.” Se a autoridade é federal, automaticamente a competência para julgar o 
+processo também é federal.” 
+ 
+Atenção: A Lei do Mandado de Segurança possui regras próprias que estabelecem que as autoridades são 
+consideradas federais se o status da concessão ou da autorização da atividade também for federal.  
+✓ De acordo com os arts. 1º e 2º da Lei 12.016/09, todas as vezes em que um particular atuar com 
+atribuições delegadas/concedidas/(autorizadas), fazendo as vezes da União, a competência para o MS é 
+da justiça federal. 
+Exemplo 1: MS contra o superintendente da concessionária de energia elétrica é impetrado na justiça 
+federal, pois a concessão de energia elétrica advém da União. 
+Exemplo 2: MS impetrado contra o reitor de universidade particular que nega a concessão de diploma 
+para o aluno é julgado na justiça federal. 
+ 
+Essa ressalva só é válida para o mandado de segurança e isso ocorre em decorrência do disposto nos arts. 1º e 2º 
+da Lei 12.016/2009. Isso gera uma possibilidade de escolha da competência entre a justiça estadual e federal. 
+ 
+Para os atos de gestão pública, é cabível mandado de segurança. 
+Para os atos de gestão comercial, não cabe mandado de segurança. 
+ 
+Bloco 4 
+ 
+d) Justiça Estadual (residual) 
+O que não for da Justiça Eleitoral, Trabalhista e Federal, será de competência da Justiça Estadual. 
+ 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+d.1) Súmula 42 do STJ e 508/556 e 517 do STF (S.E.M.) 
+A sociedade de economia mista federal não consta no rol do art. 109 da CF. 
+Assim sendo, exemplificativamente, o Banco do Brasil e a Petrobrás (sociedades de economia mista federais) são 
+julgados pela justiça estadual. Isso ocorre porque, como essas entidades têm capital privado e são regidas pelo 
+direito privado, devem ser julgadas em igualdade de condições com os outros entes particulares que exploram 
+atividades econômicas.  
+ 
+Veja as súmulas abaixo: 
+Súmula 42, STJ: “Compete à Justiça Comum Estadual processar e julgar as causas cíveis em que é parte sociedade 
+de economia mista e os crimes praticados em seu detrimento.” 
+Súmula 508, STF: “Compete à Justiça Estadual, em ambas as instâncias, processar e julgar as causas em que for 
+parte o Banco do Brasil S.A.” 
+Súmula 556, STF: É competente a Justiça Comum para julgar as causas em que é parte sociedade de economia 
+mista.” 
+Súmula 517, STF: “As sociedades de economia mista só têm foro na Justiça Federal, quando a União intervém 
+como assistente ou opoente.”. 
+ 
+d.2) exemplos: súm. 553 (Eletrobrás - SEM), 505 (REFER) e 368 STJ 
+ 
+Súmula 553, STJ: “Nos casos de empréstimo compulsório sobre o consumo de energia elétrica, é competente a 
+Justiça estadual para o julgamento de demanda proposta exclusivamente contra a Eletrobrás. Requerida a 
+intervenção da União no feito após a prolação de sentença pelo juízo estadual, os autos devem ser remetidos ao 
+Tribunal Regional Federal competente para o julgamento da apelação se deferida a intervenção.” 
+ 
+Súmula 505, STJ: “A competência para processar e julgar as demandas que têm por objeto obrigações decorrentes 
+dos contratos de planos de previdência privada firmados com a Fundação Rede Ferroviária de Seguridade Social 
+– REFER é da Justiça estadual.” 
+ 
+Súmula 368, STJ: “Compete à Justiça comum estadual processar e julgar os pedidos de retificação de dados 
+cadastrais da Justiça Eleitoral.” 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+✓ Obs.: No caso do disposto na Súmula 368 do STJ, o professor destaca que a retificação de dados cadastrais 
+da Justiça Eleitoral não possui relação com o sufrágio nem com questões político-partidárias. Assim sendo, 
+a competência é da justiça estadual.  
+ 
+d.3) Art. 45, §1º e §2º, CPC (cumulação de pedidos e cisão) 
+ 
+CPC, art. 45. Tramitando o processo perante outro juízo, os autos serão remetidos ao juízo federal competente se 
+nele intervier a União, suas empresas públicas, entidades autárquicas e fundações, ou conselho de fiscalização de 
+atividade profissional, na qualidade de parte ou de terceiro interveniente, exceto as ações: 
+I - de recuperação judicial, falência, insolvência civil e acidente de trabalho; 
+II - sujeitas à justiça eleitoral e à justiça do trabalho. 
+§ 1º Os autos não serão remetidos se houver pedido cuja apreciação seja de competência do juízo perante o qual 
+foi proposta a ação. 
+§ 2º Na hipótese do § 1º, o juiz, ao não admitir a cumulação de pedidos em razão da incompetência para apreciar 
+qualquer deles, não examinará o mérito daquele em que exista interesse da União, de suas entidades autárquicas 
+ou de suas empresas públicas. 
+ 
+O art. 45, §§1º e 2º do CPC surge com a intenção de tentar evitar uma distorção que era praticada pelo MPF e 
+pela Defensoria Pública da União como forma de tentar ampliar a competência da justiça federal por meio da 
+formação de litisconsórcio passivo facultativo entre entes federais e não federais.  
+ 
+Por exemplo: DPU ingressava com ação contra Caixa Econômica Federal e incluía, no polo passivo da demanda, 
+outros Bancos como, por exemplo Bradesco, Itaú – formando um litisconsórcio  passivo facultativo. Os juízes 
+federais começaram a indeferir parcialmente a inicial. Aceitava a ação contra Caixa Econômica federal e 
+entendiam que não era possível o litisconsórcio passivo facultativo em relação aos demais Bancos. Esse 
+entendimento acabou sendo implementado na legislação, no artigo 45, §1º e §2º, CPC. Assim, nesse caso, deve 
+haver a cisão de tal processo e o juiz somente julgará aquilo que tem competência constitucional para julgar. 
+ 
+✓ Se, eventualmente, um processo tramitar na justiça federal e, em um dos polos, houver entes da federal 
+e entes que não sejam da federal, o juiz federal deve extinguir o processo sem análise do mérito quanto 
+aos órgãos que não são de sua competência (cisão do processo).  
+ 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+d.4) Concessões de serviço público – Súmula Vinculante 27 (estadual – salvo MS) 
+ 
+Súmula Vinculante 27 - “Compete à Justiça Estadual julgar causas entre consumidor e concessionária de serviço 
+público de telefonia, quando a ANATEL não seja litisconsorte passiva necessária, assistente, nem opoente.” 
+ 
+Como a concessionária de serviço público é empresa privada, em regra, as ações contra essas empresas tramitam 
+na justiça estadual. 
+✓ Lembrando que a intervenção da União, das autarquias federais e das empresas públicas federais atrai a 
+competência da justiça federal.  
+ 
+✓ Obs.: O mandado de segurança, conforme já estudado, tem a regra da comunicação do status da 
+delegação. Assim sendo, se couber MS contra o superintendente da concessionária, a competência será 
+da justiça federal. 
+ 
+d.5) Súmulas 150 e 224 do STJ (art. 45, §3º,CPC) – INTERESSSE JURÍDICO – Exceção: art. 5º da Lei 9.469/1997. 
+Problematização: s. 270 (não desloca JF) e 365 do STJ (desloca JF) 
+ 
+Tanto as súmulas citadas quanto o art. 45, §º3º do CPC estabelecem que, se houver intervenção de um dos entes 
+federais (art. 109, I da CF) perante um processo que corre na Justiça Estadual, o juiz estadual não tem competência 
+para dizer se há ou não interesse do órgão federal que legitime a intervenção no processo. Neste caso, o processo 
+deve ser remetido à justiça federal e ela analisará se há ou não interesse da justiça federal. 
+Se o juiz federal entender que há interesse jurídico da União, ele julga o feito. Se o juiz federal entender que não 
+há interesse jurídico da União, ele exclui o ente federal do processo e o devolve para a justiça estadual e esta, por 
+sua vez, dá prosseguimento ao processo (Súmula 224 do STJ). 
+ 
+Súmula 150, STJ “Compete à Justiça Federal decidir sobre a existência de interesse jurídico que justifique a 
+presença, no processo, da União, suas autarquias ou empresas públicas.” 
+Súmula 224, STJ “Excluído do feito o ente federal, cuja presença levará o Juiz Estadual a declinar da competência, 
+deve o Juiz Federal restituir os autos e não suscitar conflito.” 
+ 
+Exemplo: O professor destaca que, na cidade em que trabalhava, há um rio que corta dois estados. De acordo com 
+a CF/1988, os rios que cortam dois estados são bens da União. Diante disso, por vezes, alguém pratica algum ilícito 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+ambiental e o MPE instaura um inquérito civil, investiga e ingressa com uma ação civil pública ambiental. Nessa 
+situação, é necessário mandar intimar o IBAMA para manifestar se há interesse no feito. Se o IBAMA disser que 
+não possui interesse, o processo tramita na justiça estadual. Se o IBAMA tiver interesse, o magistrado remete os 
+autos para a justiça federal. 
+ 
+Atenção: O professor destaca que há casos de intervenção anômala/assistência anódina da União nos processos 
+em curso na justiça estadual e há previsão disso no art. 5º da Lei 9.469/97. Nessas hipóteses, não há deslocamento 
+de competência da justiça federal para a justiça estadual, ou seja, não se aplica o disposto na Súmula 150 do STJ 
+e nem o art. 45, §3º do CPC. 
+ 
+Se o interesse for meramente econômico, há intervenção anódina. Se houver interesse é jurídico, haverá o 
+deslocamento do processo para a justiça federal. 
+ 
+Súmula 270, STJ: “O protesto pela preferência de crédito, apresentado por ente federal em execução que tramita 
+na Justiça Estadual, não desloca a competência para a Justiça Federal.” 
+ 
+✓ De acordo com essa súmula, se o processo tramita na justiça estadual e a União quer protestar pela 
+preferência no recebimento do crédito, o interesse da União é meramente econômico e não jurídico. 
+Assim, não há deslocamento de competência. 
+ 
+Súmula 365, STJ: “A intervenção da União como sucessora da Rede Ferroviária Federal S/A (RFFSA) desloca a 
+competência para a Justiça Federal ainda que a sentença tenha sido proferida por Juízo estadual.” (interesse 
+jurídico) 
+ 
+4.1.2.1. Competência material delegada (interiorização da JF/JT !!!) 
+A competência material delegada está prevista na CF/1988 porque a justiça federal  e a justiça do trabalho ainda 
+não se interiorizaram de modo suficiente. Assim sendo, há algumas localidades no país em que só há justiça 
+federal e justiça do trabalho em maiores centros urbanos e isso poderia dificultar o acesso à justiça. 
+ 
+Em determinadas circunstâncias, a competência de outras justiças (federal e trabalhista) vai para a Justiça Estadual 
+e esta tem que processar e julgar causas que, originalmente, não seriam dela. Isso ocorre porque a Justiça Estadual 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+é a maior e a que está mais presente em cada canto do Brasil, assim, para facilitar o acesso à justiça, há a delegação 
+material de competência. 
+ 
+O recurso oriundo dessa competência delegada será dirigido ao TRT ou ao TRF, a depender da matéria. 
+ 
+a) Trabalhista para Estadual (art. 112, CF) (TRT): 1) inexistência de Vara do Trabalho; e 2) nos termos da lei (regra 
+não autoaplicável). 
+ 
+CF, art. 112: “A lei criará varas da Justiça do Trabalho, podendo, nas comarcas não abrangidas por sua jurisdição, 
+atribuí-la aos juízes de direito, com recurso para o respectivo Tribunal Regional do Trabalho.   (Redação dada pela 
+Emenda Constitucional nº 45, de 2004)” 
+ 
+O art. 112 da CF estabelece dois requisitos para tal delegação: 
+1º) Inexistência de Vara do Trabalho. 
+ 
+2º) Que a delegação seja feita nos termos da lei. 
+Do mesmo modo como ocorre no art. 109, §3º, CF (nova redação), lei federal poderá atribuir aos juízes estaduais 
+a competência para julgar ações trabalhistas nas hipóteses em que o domicílio do empregado não for sede de 
+vara do trabalho. 
+Este caso de delegação também depende da edição de lei, isto é, não é autoaplicável. 
+✓ Um eventual recurso de processo da Justiça do Trabalho que é delegado para a Justiça Estadual será 
+encaminhado ao Tribunal Regional do Trabalho. 
+ 
+b) Federal para Estadual  (TRF) (art. 109, § 3º, CF – EC 103/19): 1) somente benefícios 
+previdenciários/assistenciais (s. 183 do STJ – cancelada) (art. 381, § 4º, CPC - prejudicado); 2) nos termos da lei 
+(regra não autoaplicável - art. 15 Lei 5.010/66, cf. Lei 13.876/2019); e 3) inexistência de Vara Federal até 70km 
+(cf normativa dos TRFs). 
+ 
+Antes da EC 113/2019, em toda a comarca que não tivesse justiça federal, competia aos juízes estaduais julgarem 
+as ações previdenciárias contra o INSS. Um eventual recurso era remetido ao TRF. 
+ 
+Atualmente, a delegação de competência da justiça federal para a estadual deve observar algumas condições. 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+A EC 103/2019 trouxe muitas alterações para a delegação de competência. Toda a disciplina normativa ficou por 
+conta do art. 15 da Lei 5.010/1966, com redação dada pela Lei 13.876/2019. 
+Critério: Inexistência de vara federal até 70km de distância 
+ 
+Obs.: 
+1) ATENÇÃO: O recurso, nesse caso, será  para o TRF que abrange o território da comarca. 
+2) Somente nas hipóteses de benefícios previdenciários/assistenciais haverá delegação da federal para a 
+estadual. Desse modo, se tratar de qualquer outra matéria, o juiz estadual não estará autorizado, não terá 
+competência para julgar.  
+O art. 381, § 4º, CPC, de igual modo, está  prejudicado, portanto. 
+ 
+Bloco 5 
+ 
+4.1.3. Valorativo 
+Esse critério toma por base o valor da causa para definir a competência.  
+ 
+Nacionalmente, o valor da causa somente possui impacto na justiça federal e na justiça estadual. Isso ocorre 
+porque apenas a justiça comum (federal e estadual) possui juizados. 
+ 
+a) Nacionalmente:  
+JEC (Lei nº 9.099/1995) – teto de 40 salários-mínimos; (facultativo) 
+JEF (Lei nº 10.259/2001) – teto de 60 salários-mínimos; (obrigatório) 
+JEFP (Lei nº 12.153/2009) – teto de 60 salários-mínimos. (obrigatório) 
+ 
+Atenção: 
+O JEC processa as causas de até 40 salários-mínimos, mas a sua competência não é absoluta, mas sim relativa. O 
+processamento da ação no JEC é de faculdade da parte. 
+No caso do JEF e do JEFP, a competência valorativa é absoluta e, portanto, é obrigatória nos casos de valor da 
+causa até 60 salários-mínimos.  
+ 
+b) Leis de organização judiciária dos Estados (Lei Estadual 3.947/1983 e Resolução TJSP 02/1976- foros regionais 
+SP) 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+O professor ressalta que as leis de organização judiciária podem usar o critério valorativo para definir a 
+competência dentro dos respectivos estados. Um exemplo disso ocorre na cidade de São Paulo, que possui foros 
+regionais (valor de até 500 salários) estabelecidos na organização estadual de São Paulo. 
+ 
+4.1.4. Territorial (arts. 46 a 53 do CPC) (leis extravagantes) 
+Por meio do critério territorial, define-se o local do ajuizamento da ação. 
+✓ Obs.: O professor destaca que o aluno somente se pergunta sobre o critério territorial depois de ter 
+analisado os critérios anteriores. 
+ 
+Para que se defina o local, há um amplo regramento estabelecido nos arts. 46 a 53 do CPC. 
+As regras sobre a competência territorial, entretanto, também constam em leis extravagantes, como, por 
+exemplo: art. 4º da Lei 9.099/95; art. 2º da LACP; entre outros. 
+ 
+a) Direito pessoal e real sobre bens móveis (art. 46, CPC) 
+O art. 46, CPC, traz a regra do CPC fundadas em direito pessoal e/ou fundadas em direito real sobre bem móvel. 
+✓ A regra geral do critério territorial está preceituada no art. 46, CPC.  
+ 
+CPC, art. 46: “A ação fundada em direito pessoal ou em direito real sobre bens móveis será proposta, em regra, 
+no foro de domicílio do réu. 
+§ 1o Tendo mais de um domicílio, o réu será demandado no foro de qualquer deles. 
+§ 2o Sendo incerto ou desconhecido o domicílio do réu, ele poderá ser demandado onde for encontrado ou no 
+foro de domicílio do autor. 
+§ 3o Quando o réu não tiver domicílio ou residência no Brasil, a ação será proposta no foro de domicílio do autor, 
+e, se este também residir fora do Brasil, a ação será proposta em qualquer foro. 
+§ 4o Havendo 2 (dois) ou mais réus com diferentes domicílios, serão demandados no foro de qualquer deles, à 
+escolha do autor. 
+§ 5o A execução fiscal será proposta no foro de domicílio do réu, no de sua residência ou no do lugar onde for 
+encontrado.” 
+ 
+b) Direito real sobre bens imóveis (art. 47, CPC). 
+ 
+b.1) absoluta/funcional (art. 47, “caput”) (inclusive no 109, I – STJ, RMS 63.439) 
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+O art. 47, caput, do CPC deixa claro que há uma regra absoluta de competência funcional quando o fundamento 
+da ação for direito real sobre bens imóveis. Nestes casos, a ação será julgada no foro do local do imóvel. 
+ 
+Essa rega é válida, inclusive, para as ações relacionadas a bens imóveis dos entes federais (exemplo: “A” ingressa 
+com uma ação reivindicatória contra a União. Neste caso, “A” precisa ingressar com a ação no foro de situação da 
+coisa). Não se aplica, aqui, a regra do art. 109, I da CF. 
+ 
+CPC, art. 47, caput: “Para as ações fundadas em direito real sobre imóveis é competente o foro de situação da 
+coisa. 
+ 
+b.2) relativa: art. 47, §1º, CPC. 
+Nos casos do §1º, art. 47, a competência é relativa.  
+ 
+CPC, art. 47, §1º: “O autor pode optar pelo foro de domicílio do réu ou pelo foro de eleição se o litígio não recair 
+sobre direito de propriedade, vizinhança, servidão, divisão e demarcação de terras e de nunciação de obra nova.” 
+ 
+b.3) Possessória imobiliária (art. 47, §2º, CPC) (rescisão c.c reintegração?) 
+A ação possessória imobiliária será proposta no foro de situação da coisa, cujo juízo tem competência absoluta 
+para julgar o caso, ou seja, essas ações caem na regra geral do “caput” do art. 47, CPC (foro de situação da coisa). 
+ 
+CPC, art. 47,§2º: “A ação possessória imobiliária será proposta no foro de situação da coisa, cujo juízo tem 
+competência absoluta.” 
+ 
+Rescisão de contrato cumulada com reintegração de posse? 
+Exemplo 1: se “A” ingressa com uma ação de rescisão de contrato cumulada com a reintegração de posse, o 
+fundamento para a retomada é o descumprimento do contrato (direito obrigacional).  
+Questão: Neste caso, aplica-se o art. 47, §2º do CPC? Não.  
+Não se aplica o art. 47, §2º do CPC à hipótese de rescisão de contrato cumulada com reintegração de posse, pois 
+o fundamento da ação não é a posse, mas sim matéria de direito obrigacional. Neste caso, pode haver, inclusive, 
+foro de eleição (art. 47, §1º do CPC). 
+ 
+ 
+
+ 
+ 
+20 
+www.g7juridico.com.br 
+c) Ações de direito sucessório (art. 48, CPC) (art. 23, II e 5º, XXXI CF) 
+ 
+CPC, art. 48: “O foro de domicílio do autor da herança, no Brasil, é o competente para o inventário, a partilha, a 
+arrecadação, o cumprimento de disposições de última vontade, a impugnação ou anulação de partilha 
+extrajudicial e para todas as ações em que o espólio for réu, ainda que o óbito tenha ocorrido no estrangeiro. 
+Parágrafo único.  Se o autor da herança não possuía domicílio certo, é competente: 
+I - o foro de situação dos bens imóveis; 
+II - havendo bens imóveis em foros diferentes, qualquer destes; 
+III - não havendo bens imóveis, o foro do local de qualquer dos bens do espólio.” 
+ 
+Em caso de direito sucessório (exemplo: inventário), é necessário seguir as seguintes regras: 
+1ª) Foro do domicílio do morto; 
+2ª) Se o morto não possuía domicílio certo, é competente o foro de situação dos bens imóveis; 
+3ª) Havendo bens imóveis em foros diferentes, qualquer destes; 
+4ª) Não havendo bens imóveis, o foro do local de qualquer dos bens. 
+ 
+Neste caso, os foros são sucessivos. Assim, a parte não pode escolher qual o foro para intentar a ação, devendo 
+seguir as regras acima. 
+ 
+Não confundir a regra do art. 23, II da CF com o art. 5º, XXXI, CF. 
+De acordo com o art. 23, II da CF, apenas o Brasil pode julgar ações de direito sucessório (hipótese de jurisdição 
+nacional exclusiva). 
+Além disso, de acordo com o art. 5º, XXXI, CF, a lei estrangeira, desde que mais benéfica à prole brasileira, será 
+aplicada no Brasil, mas isso será feito por juízes brasileiros. 
+ 
+d) Contra ausente (art. 49, CPC) 
+A regra nos casos de ausente é muito parecida com as relativas à sucessão, sendo competente o foro do último 
+domicílio do ausente. 
+ 
+CPC, art. 49: “A ação em que o ausente for réu será proposta no foro de seu último domicílio, também competente 
+para a arrecadação, o inventário, a partilha e o cumprimento de disposições testamentárias.” 
+ 
+
+ 
+ 
+21 
+www.g7juridico.com.br 
+e) Contra incapaz (absoluto ou relativo) (art. 50, CPC) (Súmula 383, STJ1) 
+O CPC não faz, nesse dispositivo, diferenciação entre a incapacidade relativa e a absoluta. 
+O incapaz é demandado no foro de domicílio de seu representante ou assistente. 
+ 
+CPC, art. 50: “A ação em que o incapaz for réu será proposta no foro de domicílio de seu representante ou 
+assistente.” 
+ 
+f) União - autora e ré (arts. 109, §§ 1º e 2º da CF e 51 CPC) (capital?) – vale no MS contra autoridade federal. 
+A regra do art. 109, §§ 1º e 2º da CF fala da competência das ações propostas pelas pessoas jurídicas de direito 
+público da União ou contra elas (União e autarquias federais)- Foros concorrentes. 
+ 
+Quando a União, a autarquia federal ou fundação de direito público federal forem rés, há 5 opções: 
+1 – Domicílio do autor; 
+2 – Local do ato ou fato; 
+3 – Local do imóvel; 
+4 – DF; ou 
+5 – Capital do estado. 
+ 
+Quando a União, a autarquia federal ou fundação de direito público federal forem autoras, a ação será ajuizada 
+na justiça federal no domicílio dele. 
+ 
+CF, art. 109,§ 1º: “As causas em que a União for autora serão aforadas na seção judiciária onde tiver domicílio a 
+outra parte.” 
+ 
+CPC, art. 51: “É competente o foro de domicílio do réu para as causas em que seja autora a União. 
+Parágrafo único.  Se a União for a demandada, a ação poderá ser proposta no foro de domicílio do autor, no de 
+ocorrência do ato ou fato que originou a demanda, no de situação da coisa ou no Distrito Federal.” 
+ 
+ 
+1 Súmula 383, STJ “A competência para processar e julgar as ações conexas de interesse de menor é, em princípio, 
+do foro do domicílio do detentor de sua guarda.” 
+
+ 
+ 
+22 
+www.g7juridico.com.br 
+Se a União for ré, a competência é concorrente (5 foros), ou seja, o autor pode ingressar com a ação, na justiça 
+federal, no foro de domicílio do autor, no foro do local do ato/fato, no foro de situação da coisa, no DF ou no foro 
+da capital do estado.  
+ 
+CF, art. 109 ,§ 2º: “As causas intentadas contra a União poderão ser aforadas na seção judiciária em que for 
+domiciliado o autor, naquela onde houver ocorrido o ato ou fato que deu origem à demanda ou onde esteja 
+situada a coisa, ou, ainda, no Distrito Federal. 
+ 
+Atenção: Tudo o que foi explicado pelo professor é válido, inclusive, para o mandado de segurança contra 
+autoridade federal. Tais regras são aplicáveis a todas as pessoas jurídicas de direito público. 
+✓ Assim sendo, embora a lei do mandado de segurança fale que o MS deve ser impetrado na sede da 
+autoridade coatora, a Lei 12.019 está abaixo da CF.  
+ 
+g) Estado e DF autor e réu (art. 52 CPC) (ADI 5.492/5.737 (não vale MS) 
+Se o Estado ou o DF (ou autarquias estaduais) forem réus, também há quatro foros concorrentes, sendo possível 
+ingressar com a ação no foro de domicílio do autor, no foro do local do ato/fato, no foro de situação do imóvel ou 
+na capital do ente federado. 
+ 
+Quando o Estado (ou autarquias estaduais) forem autores, eles ingressarão com a ação na justiça estadual, no 
+foro de domicílio do réu.  
+ 
+CPC, art. 52: “É competente o foro de domicílio do réu para as causas em que seja autor Estado ou o Distrito 
+Federal. 
+Parágrafo único. Se Estado ou o Distrito Federal for o demandado, a ação poderá ser proposta no foro de domicílio 
+do autor, no de ocorrência do ato ou fato que originou a demanda, no de situação da coisa ou na capital do 
+respectivo ente federado.    (Vide ADI nº 5737)       (Vide ADI nº 5492) 
+ 
+Atenção: O STF, no julgamento da ADI nº 5737, declarou a inconstitucionalidade sem redução de texto da 
+interpretação de que o autor pode processar o estado e o DF em qualquer lugar. Assim, o autor pode processar o 
+estado, o DF, as autarquias estaduais e as fundações estaduais no foro de domicílio dele, desde que o domicílio 
+do autor seja dentro do estado. 
+ 
+
+ 
+ 
+23 
+www.g7juridico.com.br 
+Obs.:  A regra do art. 52, CPC não é válida para o mandado de segurança. De acordo com os arts. 1º e 2º da Lei 
+12.016/09, a autoridade tem a prerrogativa de ser processada na sede funcional dela. Isso ocorre porque a lei do 
+mandado de segurança é especial e não pode ser revogada ou alterada pelo art. 52 do CPC. 
+✓ Em relação às autoridades federais, o entendimento é diverso porque a própria CF/1988 indica a 
+possibilidade de se ingressar com a ação na sede do domicílio do autor, pois isso consta no art. 109. 
+ 
+h) Municípios – autor e réu (sem regra específica – art. 46 e 47 CPC) 
+O CPC não traz regra específica para ações envolvendo os municípios. Assim, aplicam-se as regras gerais do 
+sistema (art. 47 e seguintes), independentemente de ser o município autor ou réu. 
+ 
+i) Regras especiais (art. 53 CPC) (divórcio/separação e afins - Lei 13.894/2019) (cartórios) (delito) 
+O art. 53, CPC, traz regras especiais sobre competência que afastam o regramento dos artigos 46 e seguintes do 
+CPC. 
+ 
+Observações: 
+1ª) O art. 53, I do CPC sofreu alteração legislativa em 2019 (Lei 13.894/2019). Tal lei acrescentou uma regra de 
+competência benéfica à vítima de violência doméstica e familiar. 
+Assim, para ação de divórcio, separação, anulação de casamento e reconhecimento ou dissolução de união 
+estável, é competente o foro: 
+a) de domicílio do guardião de filho incapaz; 
+b) do último domicílio do casal, caso não haja filho incapaz; 
+c) de domicílio do réu, se nenhuma das partes residir no antigo domicílio do casal; 
+d) de domicílio da vítima de violência doméstica e familiar (foro preferencial) 
+Atenção: O art. 53, I do CPC traz hipóteses de foros sucessivos nas alíneas “a”, “b” e “c”. A hipótese da letra “d”, 
+entretanto, não é sucessiva, mas preferencial. 
+✓ Assim, quando há vítima de violência doméstica e familiar, não se consideram (não são válidas) as 
+hipóteses trazidas nas alíneas “a”, “b” e “c”. O foro, neste caso, será o domicílio da vítima de violência 
+doméstica e familiar. 
+ 
+2ª) O art. 53, III, “f”, CPC estabelece que as ações serão ajuizadas na sede da serventia notarial ou de registro, para 
+a ação de reparação de dano por ato praticado em razão do ofício. 
+
+ 
+ 
+24 
+www.g7juridico.com.br 
+Essa regra, segundo o professor, é ilógica/inconstitucional porque viola a igualdade, já que o dispositivo protege 
+a parte mais forte da relação (e não o vulnerável). 
+Exemplo:  O cartório de Porto Alegre faz um registro errado e registra o óbito de uma pessoa viva que mora em 
+Recife. Segundo o dispositivo, o prejudicado precisaria intentar uma ação em Porto alegre se almejasse a 
+reparação de dano por ato praticado em razão do cartorário. 
+ 
+3ª) O art. 53, V, CPC estabelece um foro concorrente para a ação de reparação de dano sofrido em razão de delito 
+ou acidente de veículos, inclusive aeronaves. 
+Assim, a ação pode ser intentada no local de domicílio do autor ou no local do fato.  
+ 
+Art. 53. É competente o foro:  (Vide ADI nº 7055)    (Vide ADI nº 6792) 
+I - para a ação de divórcio, separação, anulação de casamento e reconhecimento ou dissolução de união estável: 
+a) de domicílio do guardião de filho incapaz; 
+b) do último domicílio do casal, caso não haja filho incapaz; 
+c) de domicílio do réu, se nenhuma das partes residir no antigo domicílio do casal; 
+d) de domicílio da vítima de violência doméstica e familiar, nos termos da Lei nº 11.340, de 7 de agosto de 2006 
+(Lei Maria da Penha);            (Incluída pela Lei nº 13.894, de 2019) 
+II - de domicílio ou residência do alimentando, para a ação em que se pedem alimentos; 
+III - do lugar: 
+a) onde está a sede, para a ação em que for ré pessoa jurídica; 
+b) onde se acha agência ou sucursal, quanto às obrigações que a pessoa jurídica contraiu; 
+c) onde exerce suas atividades, para a ação em que for ré sociedade ou associação sem personalidade jurídica; 
+d) onde a obrigação deve ser satisfeita, para a ação em que se lhe exigir o cumprimento; 
+e) de residência do idoso, para a causa que verse sobre direito previsto no respectivo estatuto; 
+f) da sede da serventia notarial ou de registro, para a ação de reparação de dano por ato praticado em razão do 
+ofício; 
+IV - do lugar do ato ou fato para a ação: 
+a) de reparação de dano; 
+b) em que for réu administrador ou gestor de negócios alheios; 
+V - de domicílio do autor ou do local do fato, para a ação de reparação de dano sofrido em razão de delito ou 
+acidente de veículos, inclusive aeronaves.” 
+ 
+
+ 
+ 
+25 
+www.g7juridico.com.br 
+Em rigor, a leitura dos artigos deve ser feita de trás pra frente (53 a 46 do CPC). 

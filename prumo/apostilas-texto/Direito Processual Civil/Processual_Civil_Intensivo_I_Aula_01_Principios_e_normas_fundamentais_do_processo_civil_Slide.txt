@@ -1,0 +1,219 @@
+DIREITO PROCESSUAL CIVIL – FERNANDO GAJARDONI
+Aula 01
+
+Princípios e normas fundamentais de DPC
+
+www.g7juridico.com.br
+1. Instrumentalismo, cooperativismo,  neoprocessualismo, 
+(ultra)garantismo – interpretação CPC conforme a CF
+(1º CPC) (arts. 8º CPC, 1º/3º CF e 5º LINDB)
+2. Normas jurídicas: normas princípios e normas regras
+3. Dimensões (das normas) princípios
+a)
+Objetiva
+i)
+Vetor legislativo (função orientadora) (art. 5º, LXXVIII, CF x 
+art. 311 CPC) (art. 93, IX, CF x art. 489, §1º, CPC)
+ii) Vetor interpretativo (função integrativa) (art. 9º CPC x art. 17 
+da Lei 10.259/2001)
+b)
+Subjetiva (função normativa) (posição jurídica de vantagem)
+
+www.g7juridico.com.br
+NORMAS PRINCÍPIOS X NORMAS REGRAS
+Normas princípios
+Normas regras
+Pautas genéricas – programas abstratos
+Pautas específicas – impõem, permitem ou 
+proíbem
+Permitem adaptação conforme tempo e 
+local, mas geram insegurança (amplitude 
+interpretativa) (Ex. princípio da moralidade)
+Aumentam a segurança jurídica (menor 
+amplitude interpretativa), mas prejudicam 
+adaptação (Ex. projeto CC)
+Podem ser implícitas (Ex. princípio da non 
+reformatio in pejus)
+Como regra, são expressamente previstas
+Conflito - combinação pela ponderação
+Conflito - impossibilidade de combinação (? 
+– 489, § 2º CPC) – exclusão (art. 2º, LINDB)
+Exs. Art. 5º, LIV, CF (DPL); Art. 5º, LVI (prova 
+ilícita); Art. 5º, CPC (boa-fé) 
+Exs. Art. 5º, LXX, “a”, CF (MSC); art. 335 CPC 
+(prazo contestação)
+
+www.g7juridico.com.br
+4. Classificação dos princípios processuais (02 categorias)
+a) Princípios informativos ou formativos (axiomas jurídicos) 
+(vetores do próprio direito processual) (s/ carga ideológica)
+i)
+Lógico
+ii) Econômico
+iii) Jurídico (pré-estabelecimento de regras)
+iv) Político
+MODERNAMENTE ESTES PRINCÍPIOS TEM PERDIDO RELEVÂNCIA 
+(positivação dos princípios gerais e Estados de exceção)
+
+www.g7juridico.com.br
+4. Classificação dos princípios
+b) Princípios gerais/genéricos ou fundamentais (explícitos/implícitos)
+i)
+Constitucionais
+ii) Infraconstitucionais (CPC – 1º a 11) (TEMA DA AULA)
+ATENÇÃO: 
+•
+nem todas as normas ditas fundamentais do CPC são princípios 
+(Ex. art. 12 CPC)
+•
+há normas-princípios fora do art. 1º a 11 do CPC
+•
+sobreposição de disciplina normativa em alguns deles (CF e CPC)
+
+www.g7juridico.com.br
+5. Princípios gerais/genéricos ou fundamentais no CPC
+5.1. Demanda/inércia/dispositivo e impulso oficial (2º, CPC)
+ 
+a) Aplicação prática: 141 e 492 CPC (Ex. danos sociais -STJ Recl 12.062)
+ 
+b) Mitigação 
+i)
+pelo art. 322, § 2º, CPC (interpretação dos pedidos)
+ii)
+pelo art. 370 CPC (poderes instrutórios do juiz – princípio inquisitivo?)
+ 
+c) Exceções: i) cumulação legal de pedidos (art. 322, § 1º e 323); ii) 
+questões que não precisam ser suscitadas (278, §, 485, § 3º, 493) e iii) 
+iniciativa oficial autorizada por lei (arts. 712, 730, 738... CPC)
+
+www.g7juridico.com.br
+5. Princípios gerais/genéricos ou fundamentais no CPC
+5.2. Ação, do acesso à Justiça ou da inafastabilidade controle judicial 
+(3º CPC e 5º, XXXV, CF)
+ 
+a) 03 mudanças práticas na legislação infraconstitucional
+ 
+b) Exceções constitucionais (142, § 2º e 217, § 1º, CF)
+ 
+c) Requerimento administrativo (STF RE 631.240) (STJ Resp 1.349.453)
+ 
+d) Omissão (legislativa e probatória): solução dos arts. 140 e 373 CPC
+ 
+e) Liminares e PP (Leis 9.494/97 e 8.437/92) (1.059 CPC) (ADC4) (ADI 4296 –
+art. 7º, § 2º, da Lei 12.016/2009)
+ 
+f) Arbitragem (art. 3º, § 1º, CPC – Lei 9.307/1996)
+ 
+g) movimento de extrajudicialização (Lei 14.711/2023 – art 8ºC DL 911/69)
+ 
+
+www.g7juridico.com.br
+5. Princípios gerais/genéricos ou fundamentais no CPC
+5.3. Razoabilidade temporal (4º CPC e 5º, LXXVIII, CF)
+ 
+a) Distinção com direito à celeridade (garantias processuais)
+ 
+b) Aplicações práticas: 311, 332, 356 ... 
+ 
+c) Medidas para combate à violação (internas: arts. 233/235 e STJ 
+Resp. 1.383.776/AM) (externas- CIDH: Caso Ximenes Lopes, Garibaldi etc)
+ 
+d) Aplicação à fase satisfativa - princípio da efetivação (processo de 
+resultados) (139, IV, CPC) (STF ADI nº 5.941/DF) (Tema 1137/STJ). Limites: 
+REsp nº 1.788.950/MT, REsp nº 1.782.418/RJ, REsp nº 1.864.190/SP e HC 
+nº 558.313/SP
+
+www.g7juridico.com.br
+5. Princípios gerais/genéricos ou fundamentais no CPC
+5.4. Boa-fé (5º CPC) (422 CC) (elevação a princípio)
+ 
+a) Dispensa do elemento anímico (boa-fé objetiva) (ENUNCIADO 01 CJF: A 
+verificação da violação à boa-fé objetiva dispensa a comprovação do animus do sujeito processual.)
+ 
+b) Preservação de 02 valores: previsibilidade/confiança (partes/juiz – 
+exemplos e efeitos da violação)
+ 
+c) 
+Institutos 
+derivados: 
+(venire 
+contra 
+factum 
+proprio) 
+(surrectio/supressio) (duty to mitigate the loss) (comportamentos 
+processualmente contraditórios) (adimplemento substancial).
+ 
+
+www.g7juridico.com.br
+5. Princípios gerais/genéricos ou fundamentais no CPC
+5.5. Cooperação (6º, CPC)
+ 
+a) Democratização do processo – processo dialógico (juiz isonômico 
+no conduzir e assimétrico no decidir)
+ 
+b) Nova fase do direito processual civil?
+ 
+c) Aplicação concreta da cooperação: 
+– do juiz c/as partes: deveres de esclarecimento (dúvidas – 139, VIII), consulta 
+(oitiva prévia – 10), prevenção (advertência – 77, § 1º e 139, IX) e auxílio 
+(321)
+– das partes c/juiz: faculdade (191 e 357, § 2º) ou dever (400)? (tipicidade) 
+– de parte c/ a outra parte ? ? ? (art. 338/339 CPC) 
+
+www.g7juridico.com.br
+5. Princípios gerais/genéricos ou fundamentais do CPC
+5.6. Isonomia (7º, CPC e 5º, caput, e I, CF)
+ 
+a) Garantia de igualdade formal e material
+ 
+b) Regras em prol da igualdade formal (926/927 CPC) e material (art. 
+53, I, 63, § 3º,  180/183/186, 373, § 1º, 1.048, CPC)
+
+www.g7juridico.com.br
+5. Princípios gerais/genéricos ou fundamentais no CPC
+5.7. Contraditório (9º e 10, CPC) (art. 5º LIV e LV da CF)
+ 
+a) Conceito (tripé): 
+ 
+ 
+i) conhecer (236/275 CPC)
+ 
+ 
+ii) participar (9º, CPC) (oportunidade – diferente do crime)
+ 
+ 
+iii) influir (139, VI, 10 e 489, § 1º, CPC)
+ 
+b) Exceções (9º CPC) (contraditório diferido/postecipado)
+ 
+c) Implicações práticas do 10 CPC (485, § 3º e 332) (exceção: 487, §)
+ 
+d) enunciados ENFAM
+
+www.g7juridico.com.br
+ENUNCIADOS CPC/2015 ENFAM
+1) Entende-se por “fundamento” referido no art. 10 do CPC/2015 o substrato fático que 
+orienta o pedido, e não o enquadramento jurídico atribuído pelas partes. 
+2) Não ofende a regra do contraditório do art. 10 do CPC/2015, o pronunciamento 
+jurisdicional que invoca princípio, quando a regra jurídica aplicada já debatida no curso 
+do processo é emanação daquele princípio. 
+3) É desnecessário ouvir as partes quando a manifestação não puder influenciar na 
+solução da causa.
+4) Na declaração de incompetência absoluta não se aplica o disposto no art. 10, parte 
+final, do CPC/2015 (STJ, AgInt no RMS 61.732/SP). 
+5) Não viola o art. 10 do CPC/2015 a decisão com base em elementos de fato 
+documentados nos autos sob o contraditório. 
+6) Não constitui julgamento surpresa o lastreado em fundamentos jurídicos, ainda que 
+diversos dos apresentados pelas partes, desde que embasados em provas submetidas 
+ao contraditório. 
+
+www.g7juridico.com.br
+5. Princípios gerais/genéricos ou fundamentais no CPC
+5.8. Publicidade e motivação (11, CPC e 5º, LX e 93, IX, CF)
+ 
+a) Exceções à publicidade (189 CPC)
+ 
+b) Exceção às exceções do art. 189 CPC: interesse público no 
+conhecimento da informação (art. 93, IX, CF, in fine)
+ 
+c) Motivação substancial (art. 489, § 1º, CPC – conceito por negação)

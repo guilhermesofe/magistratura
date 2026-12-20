@@ -1,0 +1,178 @@
+DIREITO 
+PROCESSUAL CIVIL
+Aula 05
+FERNANDO GAJARDONI
+
+Execução de título extrajudicial II
+
+WWW.G7JURIDICO.COM.BR
+1. Princípios da execução (aplicável ao cumprimento – 771 CPC)
+1.1. Nulla executio sine titulo (783 e 803, I, CPC) 
+1.2. Máxima efetividade (797 CPC) (774, 840, etc)
+1.3. Menor sacrifício (805 CPC) (891, 916, etc)
+1.4. Patrimonialidade (art. 789 CPC) 
+1.5. Atipicidade dos meios executivos (139, IV e 536, § 1º, CPC) (REsp 
+1.929.230; REsp 1.788.950/MT, etc – ADI 5941) (STJ Tema 1137)
+1.6. Especificidade da execução (perdas e danos como exceção) (499)
+1.7. Responsabilidade objetiva (520, I, e 776,  CPC)
+1.8. Boa-fé e probidade processual (772, 774 e 777, CPC)
+1.9. Disponibilidade da execução (775, CPC)
+
+WWW.G7JURIDICO.COM.BR
+Medidas atípicas - CONDIÇÕES
+1.
+Esgotamento das medidas típicas (???)
+2.
+Contraditório prévio com o prejudicado
+3.
+Razoabilidade/proporcionalidade (eficácia da medida aplicada para 
+compelir o cumprimento da obrigação/revelação de bens) 
+(temporariedade?)
+4.
+Fundamentação
+5.
+Limite nas garantias constitucionais (Passaporte – STF, RHC 173.332)
+ATENÇÃO: Agravo de instrumento (art. 1.015, parágrafo, CPC) ou MS/HC
+
+WWW.G7JURIDICO.COM.BR
+2. Partes no processo de execução (aplicável ao cumprimento - 771)
+2.1. Ativa
+ 
+a) ordinária (778, caput, CPC) 
+ 
+b) ordinária derivada ou superveniente  (778, § 1º, II III e IV, CPC)
+ 
+c) extraordinária (778, § 1º, I, CPC) (art. 15 da Lei 7.347/85)
+2.2. Passiva
+ 
+a) ordinária (779, I, CPC)
+ 
+b) ordinária derivada ou superveniente  (779, II a V CPC).
+ 
+c) responsável tributário (779, VI CPC) (134 e 135 CTN) (e o 133 CPC? – Tema 1209/STJ)
+2.3. Litisconsórcio e cumulação de demandas executivas (780 X 528, § 3º, 7º e 8º)
+2.4. Intervenção de 3os (especialmente 134 CPC)
+
+WWW.G7JURIDICO.COM.BR
+3. Competência - título extrajudicial
+3.1. Execução civil (foros concorrentes) (781 e I e V) (RELATIVA)
+ 
+a) foro de eleição (preferencial se houver)
+         b) domicílio do executado
+ 
+c) situação dos bens a ela sujeitos
+ 
+d) ato/ato que deu origem ao título (executado não domiciliado)
+ATENÇÃO: regras especiais (II, III e IV, à semelhança dos §§ 46 CPC)
+3.2. Execução fiscal (foros sucessivos) (46,§ 5º ADI 5492 + ARE 
+1.327.576 - art 5º da LEF)
+3.3. Conexão (teoria materialista) (55, § 2º) (ATENÇÃO: 784, § 1º)
+
+WWW.G7JURIDICO.COM.BR
+4. Requisitos p/realização da execução (aplicável cumprimento - 771)
+4.1. Inadimplemento (situação de fato – 786/788) (RG: basta 
+alegação do credor) (exceção de contrato não cumprido: 787 CPC)
+4.2. Título executivo (situação de direito - conceito) (783/784 CPC)
+ 
+a) teoria do ato/fato (vale o que representa) (aspecto substancial)
+ 
+b) teoria do documento (vale o que é) (aspecto formal)
+
+WWW.G7JURIDICO.COM.BR
+5. Caracteres do título executivo (783 CPC) (aplicável ao cumprimento - 771)
+5.1. Certeza (indicação expressa do objeto/sujeitos da obrigação)
+5.2. Liquidez (extensão da obrigação) – característica exclusiva das 
+obrigações de pagar quantia (ATENÇÃO: 786, pu e 509, § 2º, CPC)
+5.3. 
+Exigibilidade 
+(atualidade 
+da 
+obrigação) 
+(antecede 
+o 
+inadimplemento) (514 CPC) (798, I, “c”, CPC)
+
+WWW.G7JURIDICO.COM.BR
+6. Títulos executivos extrajudiciais
+6.1. Considerações gerais
+a) Critério para eleição (variável)
+b) Abertos e fechados (alimentos? – 911/913 CPC)
+c) Rol exemplificativo (784, XII, CPC) (crítica Dinamarco) (NJP?)
+d) Ilíquidos?
+e) Estrangeiro (784, §§ 2º e 3º, CPC) (03 condições)
+f)
+Possibilidade de manejo da ação de conhecimento (785 CPC)
+g) Contra a Fazenda Pública (súmula 279 STJ) (art. 910 CPC)
+
+WWW.G7JURIDICO.COM.BR
+6. Títulos executivos extrajudiciais
+6.2. Títulos em espécie (art. 784 CPC)
+i) Títulos de crédito
+a)
+Letra de câmbio
+b)
+Debênture (art. 52 da Lei 6.404/76)
+c)
+Nota promissória: súmulas 387/STF (branco) e 258/STJ (garantia de outro 
+contrato)
+d)
+Duplicata mercantil (art. 15, § 2º, da Lei 5.474/1968)
+e)
+Cheque: súmula 370 STJ (cheque pré/pós-datado) 
+
+WWW.G7JURIDICO.COM.BR
+6. Títulos executivos extrajudiciais
+6.2. Títulos em espécie (art. 784 CPC)
+ii. Escritura pública ou documento público assinado pelo devedor
+iii. Documento particular assinado por 02 testemunhas (súmulas 
+233, 247 e 300/STJ – Lei 10.932/2004)
+iv. Instrumento de transação referendado (Advs, MP, DP e mediador)
+v. Contratos garantidos por garantia real (ou pessoal)
+vi. Contrato de seguro de vida em caso de morte (e invalidez?)
+vii. Crédito decorrente de foro (678 CC/16) e laudêmio (686 CC/16) 
+
+WWW.G7JURIDICO.COM.BR
+6. Títulos executivos extrajudiciais
+6.2. Títulos em espécie (art. 784 do CPC)
+viii.Crédito 
+decorrente 
+de 
+aluguel 
+de 
+imóvel 
+e 
+encargos 
+(documentalmente comprovado)
+ix. Certidão de dívida ativa (art. 2º, § 5º, da LEF)
+x.
+Crédito de condomínio edilício aprovado em convenção ou 
+assembleia (1334, I e 1336, I do CC/02)
+xi. Certidão de serventia notarial (!!!)
+xii. Contrato de contragarantia ou qualquer outro instrumento que 
+materialize o direito de ressarcimento da seguradora contra 
+tomadores de seguro-garantia e seus garantidores  (Lei nº 
+14.711/23)
+
+WWW.G7JURIDICO.COM.BR
+7. Responsabilidade patrimonial (aplicável ao cumprimento - 771)
+7.1. Duas regras gerais (art. 789 CPC)
+a) Responsabilidade é do devedor (distinção entre débito e 
+responsabilidade)
+b) Responsabilidade é patrimonial – bens presentes e futuros 
+(há resquícios de responsabilidade pessoal - EXCEÇÕES)
+
+WWW.G7JURIDICO.COM.BR
+7. Responsabilidade patrimonial (aplicável ao cumprimento - 771)
+7.2. Duas questões
+7.2.1. Todos os bens do devedor respondem à execução? (NÃO)
+i)
+Limitações lógicas (836 CPC)
+ii)
+Limitações políticas (impenhorabilidades) – 03 grupos 
+a)
+art. 100 da CC – bens públicos
+b)
+Bem de família legal: Lei 8.009/90 (≠ art. 1711/1722 CC). 
+Atenção: arts. 4º (má-fé) e 5º (+ um imóvel) da Lei 8.009/90
+c)
+ Impenhorabilidade absolutas e relativas (arts. 833 e 834 CPC)

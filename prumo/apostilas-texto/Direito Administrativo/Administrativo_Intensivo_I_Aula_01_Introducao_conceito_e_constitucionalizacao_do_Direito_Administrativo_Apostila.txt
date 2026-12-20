@@ -1,0 +1,530 @@
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+BARNEY BICHARA 
+ DIREITO ADMINISTRATIVO  
+AULA 1 
+ 
+ROTEIRO DE AULA 
+ 
+Tema: Introdução ao Direito Administrativo 
+ 
+SUMÁRIO 
+ 
+ 
+1. 
+INTRODUÇÃO AO DIREITO ADMINISTRATIVO ................................................................................................................................................................... 2 
+2. 
+CONCEITO DE DIREITO ADMINISTRATIVO: CRITÉRIOS ADOTADOS PARA SUA CONCEITUAÇÃO .......................................................................................... 4 
+3. 
+CONSTITUCIONALIZAÇÃO DO DIREITO ADMINISTRATIVO ................................................................................................................................................. 6 
+4. 
+COMPETÊNCIA LEGISLATIVA ............................................................................................................................................................................................. 8 
+5. 
+INTERPRETAÇÃO DO DIREITO ADMINISTRATIVO ............................................................................................................................................................ 10 
+ 
+ 
+BLOCO 1 
+ 
+Bibliografia 
+ 
+O professor destaca que todos os livros de Direito Administrativo possuem suas vantagens e cumprem seus 
+objetivos. Entretanto, as doutrinas que são seguidas por ele neste curso são: 
+ 
+1ª) Maria Sylvia Zanella di Pietro – Trata-se de doutrina abrangente, que versa sobre todos os pontos importantes 
+sem criar polêmicas. O professor Barney destaca que essa doutrina segue uma sequência linear e isso facilita os 
+estudos do aluno. 
+2ª) Celso Antônio Bandeira de Mello – Apesar de ser um excelente livro, não segue uma sequência linear e possui 
+uma linguagem um pouco mais rebuscada. 
+3ª) José dos Santos Carvalho Filho – É um livro didático e de fácil leitura. Entretanto, por vezes, o autor é prolixo. 
+4ª) Hely Lopes Meirelles – Como o autor faleceu, a essência da obra se perdeu com o tempo, pois ela é atualizada 
+por outros autores. Contudo, o professor destaca que este autor é “imbatível” nos conceitos e classificações. 
+
+2 
+www.g7juridico.com.br 
+ 
+ 
+Observação: os livros voltados para concursos públicos retiram da doutrina os pontos essenciais (resumo), agregam 
+a jurisprudência e trazem uma linguagem didática. Assim sendo, todos esses livros também são bons. 
+ 
+✓ Neste curso, será seguida a sequência adotada pela professora Maria Sylvia Zanella di Pietro, 
+completando sua obra com as diversas posições doutrinárias. 
+ 
+Considerações: 
+ 
+1ª) O professor destaca que é imprescindível o estudo da legislação que, para concursos, sobrepõe-se ao estudo da 
+própria doutrina. 
+ 
+2ª) A jurisprudência também é cada vez mais importante nos concursos, por isso, seu estudo é 
+essencial. É necessário estudar: 
+• 
+Súmulas vinculantes; 
+• 
+Súmulas do STF; 
+• 
+Súmulas do STJ; e 
+• 
+Repercussões gerais. 
+ 
+ 
+Atualmente, há jurisprudências consolidadas em teses pelo STJ e esse recurso facilita o estudo dos alunos. 
+Além disso, é preciso saber as teses de repercussão do STF.  
+ 
+3ª) O aluno também deve resolver questões sobre os temas de Direito Administrativo. 
+De acordo com o professor Barney, a resolução de questões é o método mais eficiente para a aprendizagem. 
+ 
+ 
+Em suma: o estudo deve ser organizado dentro de 4 pilares: 
+• 
+Doutrina; 
+• 
+Legislação; 
+• 
+Jurisprudência; e 
+• 
+Resolução de questões. 
+ 
+BLOCO 2 
+ 
+1. INTRODUÇÃO AO DIREITO ADMINISTRATIVO 
+ 
+A. FORMAÇÃO HISTÓRICA 
+Quando se fala em formação histórica, a referência é o Direito Administrativo francês. 
+✓ O Direito Administrativo, enquanto disciplina jurídica, tem origem na França do 
+
+3 
+www.g7juridico.com.br 
+ 
+século XIX. Há duas referências históricas que marcam a formação do Direito Administrativo: 
+a) A Lei do 28 pluvioso do ano VIII (1800) organizou juridicamente a Administração Pública na França. 
+Com a Revolução Francesa, para romper com o antigo regime, foi criado um novo calendário: “Calendário 
+revolucionário”. 
+Tal calendário tinha o mês do pluvioso, que era o mês das chuvas. 
+Assim, a Lei do 28 pluvioso organizou a estrutura administrativa francesa. 
+b) O Caso Blanco de 1873 marcou os primeiros anos da dogmática do Direito Administrativo. 
+Em 1873, Agnès Blanco atravessava a rua na cidade de Bordeaux e foi atropelada por uma vagonete, a qual pertencia 
+à Companhia Nacional de Manufaturados de Fumo de Bordeaux. A atividade desempenhada pela companhia era, na 
+época, considerada serviço público (empresa estatal francesa). 
+O pai de Agnès Blanco ajuizou uma ação em razão do acidente. 
+ 
+ 
+Observação: 
+Na França, há duas jurisdições: uma jurisdição administrativa e uma jurisdição comum. 
+A jurisdição administrativa aplicava o direito ao caso concreto para resolver conflitos sociais de modo definitivo. 
+Sempre que o conflito de interesses envolvia o Estado, quem o resolvia definitivamente era a jurisdição administrativa, 
+cuja competência era do Conselho de Estado. 
+Entretanto, havia um outro órgão que exercia a jurisdição comum do Poder Judiciário, a qual resolvia o conflito 
+entre particulares. 
+O Poder Judiciário aplicava o direito privado. Já o Conselho de Estado aplicava o direito público. Acima desses dois 
+órgãos, existia o Tribunal de Conflitos, o qual servia para dirimir conflitos de competência. 
+ 
+O pai de Agnès Blanco ajuizou uma ação na Corte de Apelação, que era o órgão que aplicava o direito privado, pois 
+quem havia causado o dano era Companhia Nacional de Manufaturados de Fumo de Bordeaux. Entretanto, a Corte 
+de Apelação afirmou não ser competente para o caso, pois a atividade exercida era um serviço público. 
+Diante disso, o pai de Agnès Blanco ajuizou uma ação no Conselho de Estado, órgão que exercia a jurisdição 
+administrativa. Este, por sua vez, também se julgou incompetente. 
+ 
+Diante do conflito negativo de competência, a questão foi encaminhada ao Tribunal de Conflitos. 
+O Tribunal de Conflitos decidiu que o órgão competente para julgar o caso era o Conselho de Estado (órgão 
+administrativo). 
+ 
+Essa história é importante porque, no momento em que o Tribunal de Conflitos atribuiu ao Conselho de Estado o 
+julgamento do caso, este órgão precisou criar um conjunto de princípios e regras de direito público para resolver a 
+questão posta. 
+ 
+✓ As premissas construídas para o julgamento desse caso vieram, posteriormente, a formar o 
+
+4 
+www.g7juridico.com.br 
+ 
+Direito Administrativo. 
+✓ Esse caso lançou as bases do Direito Administrativo e vai muita além da questão da responsabilidade 
+civil do Estado. 
+ 
+Assim sendo, na formação histórica do Direito Administrativo, tem-se uma referência legal (Lei do Pluvioso) e 
+uma referência jurisprudencial (arresto Blanco de 1873). 
+ 
+BLOCO 3 
+ 
+2. CONCEITO DE DIREITO ADMINISTRATIVO: CRITÉRIOS ADOTADOS PARA SUA CONCEITUAÇÃO 
+ 
+Toda a definição é construída a partir de uma premissa. 
+Ao longo da formação do Direito Administrativo, surgiram vários critérios com o objetivo de conceituar o 
+Direito Administrativo. 
+✓ Se eu mudo o critério, eu mudo o conceito. 
+ 
+ 
+a) Escola do Puissance Publique: trata-se da escola das “prerrogativas públicas”. 
+Para essa escola, o Direito Administrativo é o conjunto de princípios e regras que disciplina as prerrogativas 
+públicas (poderes públicos) que o ordenamento jurídico reconhece à Administração Pública para realizar o bem 
+comum. 
+ 
+*b) Escola do Serviço Público: para esta escola, o Direito Administrativo é o conjunto de princípios e regras que 
+disciplina a organização e o funcionamento do serviço público. 
+✓ Para esse critério, o objeto do Direito Administrativo é o serviço público. 
+✓ Nesse caso, o serviço público é entendido em sentido amplo para se referir a qualquer atividade estatal 
+que vise à satisfação do bem comum. 
+ 
+Até hoje, há reflexos desse conceito no Direito Administrativo. 
+Exemplo: princípio da continuidade dos serviços públicos (a atividade administrativa não pode ser interrompida). 
+ 
+ 
+c) Critério do Poder Executivo: neste caso, o Direito Administrativo é o conjunto de princípios e regras que 
+disciplina a organização e o funcionamento do Poder Executivo. 
+Este conceito não prospera, pois o Direito Administrativo não se restringe ao Poder Executivo. Outros poderes (de 
+forma atípica) exercem função administrativa e, por esse motivo, não é possível restringir esse critério ao Poder 
+Executivo. 
+ 
+d) Critério das Relações Jurídicas: neste caso, o Direito Administrativo é o conjunto de princípios e regras que 
+
+5 
+www.g7juridico.com.br 
+ 
+trata da relação jurídica existente entre a Administração e os administrados. 
+ 
+ 
+Este conceito é insuficiente, pois não traz critérios diferenciadores válidos para o Direito Administrativo, pois todo o 
+ramo do direito público disciplina essa relação jurídica (relação entre Administração e administrados). 
+ 
+e) Critério Teleológico: para o critério teleológico, o Direito Administrativo é o conjunto de princípios e 
+regras que disciplina a atividade material e concreta desempenhada pelo Estado para a realização dos seus fins. 
+ 
+Foi adotada, no Brasil, por Oswaldo Aranha Bandeira de Mello. 
+ 
+O Estado é um Pessoa Jurídica de Direto Público interno que legisla, julga e administra (funções essenciais do Estado). 
+✓ Quando o Estado legisla, ele faz o ato geral, abstrato e inovador. 
+✓ Ao julgar, o Estado aplica a lei ao caso concreto para resolver conflitos sociais com força de coisa julgada. 
+✓ Quando o Estado administra, ele aplica a lei ao caso concreto para realizar os fins do Estado. 
+ 
+ 
+Na jurisdição, o Estado aplica a lei. Na administração, o Estado também aplica a lei. Entretanto, naquela, o Estado 
+aplica a lei contenciosamente para resolver conflitos sociais com força de definitividade. 
+Quando o Estado administra, ele aplica a lei para realizar a finalidade da lei, que é a vontade do Estado. 
+✓ O Estado positiva suas vontades na lei. 
+ 
+ 
+Para o critério teleológico, o Direito Administrativo é o conjunto de princípios e regras que disciplina a atividade 
+material e concreta do Estado, voltada para realizar seus próprios fins. 
+Assim, em suma, o Direito Administrativo disciplina a atividade administrativa do Estado, a qual é uma das atividades 
+estatais. 
+ 
+f) Critério negativo ou residual: neste caso, o conceito é definido por exclusão. 
+Para este critério, o Direito Administrativo é o conjunto de princípios e regras que disciplina a atividade estatal 
+não legislativa e não jurisdicional. 
+ 
+O Estado desempenha outras atividades além de legislar, julgar e administrar. Exemplo disso é a atividade de 
+governar. 
+✓ Governo é direção. Administração é execução. 
+ 
+ 
+Há vários atos de governo que não se confundem com a administração: declarar guerra, celebrar a paz, decretar 
+estado de sítio, assinar tratados internacionais etc. 
+ 
+Além disso, a atividade de controle e fiscalização é atividade distinta de legislar e de julgar. 
+
+6 
+www.g7juridico.com.br 
+ 
+Assim, esse conceito não ganha força, pois deixa para o Direito Administrativo muitos atos que não são de sua alçada 
+(objeto amplo demais). 
+ 
+g) Critério da distinção entre a atividade jurídica e social do Estado 
+No Brasil, o professor Cretella Júnior adotou este critério. 
+Para este critério, o Direito Administrativo é o conjunto de princípios e regras que disciplina a atividade 
+administrativa (objeto) e, também, os sujeitos incumbidos de desempenhar tal função. 
+Este critério se preocupa com aspecto objetivo (a atividade administrativa) e com o aspecto subjetivo (os 
+sujeitos encarregados de desempenhá-la). 
+ 
+*h) Critério da Administração Pública: para o critério da Administração Pública, o Direito Administrativo é o conjunto 
+de princípios e regras que disciplina a organização e o funcionamento da Administração Pública. 
+✓ O objeto do Direito Administrativo é a Administração Pública. 
+ 
+ 
+No Brasil, Hely Lopes Meirelles adotou este critério e foi de suma importância para o Direito Administrativo, pois ele 
+divulgou este conceito pelo Brasil todo. 
+O professor ressalta que, pela primeira vez, uma constituição separou a Administração Pública do Poder 
+Executivo, pois a Constituição Federal de 1988 possui um capítulo específico para a Administração Pública. 
+ 
+Questão: Qual o conceito de Direito Administrativo? 
+Depende do critério a ser adotado. Foram apresentados sete critérios que surgiram ao longo da história e todos 
+tiveram a sua importância.  
+ 
+BLOCO 4 
+ 
+3. CONSTITUCIONALIZAÇÃO DO DIREITO ADMINISTRATIVO 
+O período que se seguiu à Segunda Guerra Mundial assistiu a uma constitucionalização do direito como um 
+todo. Na constitucionalização do Direito Administrativo, há dois marcos referenciais: 
+ 
+a) O pós-positivismo: pode ser traduzido pela seguinte ideia: “a observância da lei não é suficiente”. 
+O Estado que age apenas observando a legislação é um Estado que não é democrático, pois a escravidão e o 
+holocausto ocorreram com o respaldo da lei. 
+Todo o terror vivido durante a Segunda Guerra Mundial (holocausto) foi legitimado pela lei. Tratava-se de um Estado 
+de Direito que agia de acordo com a lei, mas que foi capaz de cometer várias atrocidades. Assim, percebeu-se que 
+cumprir a lei não era suficiente. Seria necessário observar todo o conjunto de princípios que compunha o 
+ordenamento jurídico para tornar possível a proteção da dignidade humana. 
+ 
+A partir do pós-positivismo, então, tem-se a constitucionalização do Direito Administrativo. 
+ 
+
+7 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+b) O Neoconstitucionalismo 
+Aqui tem-se a ideia de força normativa dos princípios. 
+A norma se desdobra em princípios e regras. Se princípio é espécie de norma, ele tem força de norma (mesmo sem 
+previsão legal). 
+ 
+As novas constituições que se ergueram a partir dessa ideia traçaram princípios que norteavam a atuação do Estado. 
+ 
+ 
+Jurisprudência: 
+ 
+ 
+RE 579951 – “A vedação ao nepotismo não exige a edição de lei formal para coibir a prática, dado que essa proibição 
+decorre diretamente dos princípios contidos no art. 37, caput, da Constituição Federal.” 
+ 
+RE 684612 - 1. A intervenção do Poder Judiciário em políticas públicas voltadas à realização de direitos 
+fundamentais, em caso de ausência ou deficiência grave do serviço, não viola o princípio da separação dos poderes. 
+2. A decisão judicial, como regra, em lugar de determinar medidas pontuais, deve apontar as finalidades a serem 
+alcançadas e determinar à Administração Pública que apresente um plano e/ou os meios adequados para alcançar 
+o resultado. 3. No caso de serviços de saúde, o déficit de profissionais pode ser suprido por concurso público ou, 
+por exemplo, pelo remanejamento de recursos humanos e pela contratação de organizações sociais (OS) e 
+organizações da sociedade civil de interesse público (OSCIP). 
+ 
+RE 592581 - “É lícito ao Judiciário impor à Administração Pública obrigação de fazer, consistente na promoção de 
+medidas ou na execução de obras emergenciais em estabelecimentos prisionais para dar efetividade ao postulado 
+da dignidade da 
+pessoa humana e assegurar aos detentos o respeito à sua integridade física e moral, nos termos do que preceitua 
+o art. 5º, XLIX, da Constituição Federal, não sendo oponível à decisão o argumento da reserva do possível nem o 
+princípio da separação dos poderes.” 
+ 
+✓ Exemplo: O juiz pode mandar a Administração Pública reformar presídio quando isso for necessário para 
+garantir a dignidade da pessoa humana. Isso é exemplo da força normativa dos princípios, pois estes não se 
+excluem, mas se ponderam. 
+✓ Entre o princípio da separação de poderes e o princípio da dignidade da pessoa humana, há a ponderação 
+e este prevalece sobre aquele. 
+✓ O professor explica que esse entendimento “fulmina” a segurança jurídica, por falta de previsibilidade.  
+ 
+RE 592317 - LIMITES 
+
+8 
+www.g7juridico.com.br 
+ 
+“Não cabe, ao Poder Judiciário, que não tem a função legislativa, aumentar vencimentos de servidores públicos sob 
+o fundamento de isonomia.” 
+ 
+✓ Princípio possui força normativa, mas há limites também. 
+✓ A LINDB foi aletrada em 2018 para inserir normas acerca de interpretação e aplicação do Direito Admnistrativo, 
+de modo a garantir segurança jurícia. Exemplo: art. 20, LINDB 1A ideia é a de que não se pode decidir 
+exclusivamente com base em princípios, sem dimensionar as consequências práticas disto – o que se denominou 
+de “consequencialismo jurídico”.  
+BLOCO 5 
+ 
+4. COMPETÊNCIA LEGISLATIVA 
+✓ Quem tem competência para legislar sobre Direito Administrativo? 
+ 
+a) Regra: União, Estados, Municípios e DF. 
+A Constituição Federal consagra, no art. 1º, caput, o federalismo. Em uma federação, a República é soberana. 
+Entretanto, cada ente da federação é autônomo e esta autonomia se traduz em três desdobramentos: 
+autoconstituição, autogoverno e autoadministração. 
+ 
+✓ Cada ente federado tem capacidade para se autoconstituir. Por isso, há a Constituição Federal, a 
+constituição estadual e há a lei orgânica do município. 
+✓ A autonomia se desdobra em autogoverno. É por esse motivo que os entes políticos têm autonomia para 
+se governar (eleições municipais, estaduais e nacional). 
+✓ A auto-organização das atividades, dos serviços, dos bens, do orçamento, dos órgãos e dos servidores é feita 
+pelo ente da federação por meio do Direito Administrativo. Assim, para tais assuntos, o ente precisa legislar 
+sobre o Direito Administrativo. 
+A competência para legislar sobre Direito Administrativo é de cada ente da federação. 
+✓ A União faz Lei Federal, que vale para a União. Cada estado faz a sua lei estadual; cada município faz a sua 
+lei municipal. 
+ 
+CF, art. 1º, caput: “A República Federativa do Brasil, formada pela união indissolúvel dos Estados e Municípios e 
+do Distrito Federal, constitui-se em Estado Democrático de Direito e tem como fundamentos:” 
+ 
+Exemplos: 
+ 
+1 Art. 20. Nas esferas administrativa, controladora e judicial, não se decidirá com base em valores jurídicos abstratos sem que sejam 
+consideradas as consequências práticas da decisão. (Incluído pela Lei nº 13.655, de 2018) (Regulamento) 
+ 
+Parágrafo único. A motivação demonstrará a necessidade e a adequação da medida imposta ou da invalidação de ato, contrato, 
+ajuste, processo ou norma administrativa, inclusive em face das possíveis alternativas. (Incluído pela Lei nº 13.655, de 2018) 
+
+9 
+www.g7juridico.com.br 
+ 
+A Lei 8.112/90 é o Estatuto do Servidor Público Federal e é válida para a União (não é válida para estados e 
+municípios). A Lei 9.637/98 (organizações sociais) é lei federal e só vale para a União. 
+A Lei 9.790/99 (OSCIP) é lei federal e só vale para a União. 
+ 
+A Lei 9.784/99 (Processo administrativo federal) é lei federal e só vale para a 
+União. A Lei 9.986/2000 (agências reguladoras) também é lei federal e só vale 
+para a União. 
+ 
+Obs.1: se o estado faz uma lei dizendo que a Lei 8.112/90 aplica-se ao estado, isso é válido. 
+ 
+ 
+Obs.2: o STF consolidou o entendimento de que a aplicação da analogia não viola o princípio da legalidade no Direito 
+Administrativo. 
+Exemplo 1: o município não tem lei sobre o processo administrativo. Neste caso, por analogia, é possível usar a lei 
+federal. Exemplo 2: um estado não tem norma sobre a prescrição do poder disciplinar. Neste caso, é possível aplicar, 
+por analogia, o prazo prescricional do poder disciplinar da Lei 8.112/90. 
+ 
+✓ Quando, por analogia, o município utiliza a Lei 9.784/99 (Processo administrativo federal), ele não está 
+utilizando essa norma como lei em si. Trata-se de analogia apenas e não há força normativa nesse caso. 
+ 
+Súmula 633, STJ: “A Lei n. 9.784/1999, especialmente no que diz respeito ao prazo decadencial para a revisão de 
+atos administrativos no âmbito da Administração Pública federal, pode ser aplicada, de forma subsidiária, aos 
+estados e municípios, se inexistente norma local e específica que regule a matéria.” 
+✓ A lei da União tem força normativa apenas para a União. A lei do estado tem força normativa apenas para o 
+estado e assim por diante. 
+ 
+Obs.3: a doutrina se encarregou de organizar o Direito Administrativo, sistematizando a disciplina e estabeleceu a 
+norma federal como parâmetro. Entretanto, a norma federal só é válida para a União. 
+O professor destaca que, como o aluno passa a vida lendo a doutrina, ele acaba guardando apenas a norma federal e 
+isso pode gerar confusão. 
+Assim sendo, diante de uma lei, é sempre necessário se perguntar a quem ela se aplica. 
+ 
+b) Exceção: União, nos termos da CF/88. 
+Excepcionalmente, há casos em que só a União pode legislar. 
+Nos casos previstos na CF/88, a competência para legislar sobre Direito Administrativo é da União e isso é feito na 
+extensão do que é estabelecido pelo próprio texto constitucional. 
+Exemplo: art. 22, II e III, CF: 
+ 
+ 
+
+10 
+www.g7juridico.com.br 
+ 
+CF, art. 22: “Compete privativamente à União legislar sobre: 
+(...) 
+II - desapropriação; 
+III - requisições civis e militares, em caso de iminente perigo e em tempo de guerra;” 
+ 
+ 
+Observação 1: os estados e municípios têm competência para desapropriar (competência administrativa), mas 
+apenas a União pode legislar sobre o tema. 
+ 
+Observação 2: apenas a União pode legislar sobre requisições civis e militares. Estados e municípios podem 
+requisitar, mas a atividade legislativa é privativa da União. 
+ 
+Em outros casos, a CF/88 estabelece que a União deve legislar sobre normas gerais. É o caso, por exemplo, do art. 
+22, XXVII: 
+ 
+CF, art. 22: “Compete privativamente à União legislar sobre: 
+(...) 
+XXVII - normas gerais de licitação e contratação, em todas as modalidades, para as administrações públicas diretas, 
+autárquicas e fundacionais da União, Estados, Distrito Federal e Municípios, obedecido o disposto no art. 37, XXI, e 
+para as empresas públicas e sociedades de economia mista, nos termos do art. 173, § 1°, III;” 
+ 
+✓ Neste caso, estados e municípios podem legislar, desde que observem as normas gerais da União. 
+ 
+Atenção: diante de uma lei federal, o aluno sempre deve ter atenção ao art. 1º da lei, pois tal dispositivo informa se 
+a lei disciplina normas federais, normas gerais ou normas cuja matéria é de competência exclusiva da União. 
+ 
+OBSERVAÇÃO: O Direito Administrativo nunca foi codificado no Brasil. As leis de Direito Administrativo são esparsas – 
+em níveis distintos. Há quem defensa a codificação das normas, pois uma condensação destas facilita a sua aplicação, 
+garantindo segurança jurídica. Por outro lado, os que criticam a codificação do Direito Administrativo, afirmam que o 
+Código engessa, pois há dificuldade em alterá-lo. Além disso, o Direito Administrativo não encontra-se em um estágio 
+de evolução que possa ser codificado.  
+ 
+5. INTERPRETAÇÃO DO DIREITO ADMINISTRATIVO 
+ 
+Questão: se o Direito Administrativo é conjunto de princípios e regras com identidade própria, como deve ser feita a 
+sua interpretação e a sua aplicação? 
+A partir do regime jurídico administrativo, é necessário definir premissas 
+interpretativas.  
+ 
+
+11 
+www.g7juridico.com.br 
+ 
+São premissas: 
+ 
+a) Reconhecimento de uma relação jurídica de desigualdade entre a Administração e os administrados: 
+interpretar o Direito Administrativo é reconhecer que a relação jurídico-administrativa é vertical, distinta do direito 
+comum - do direito  
+ 
+privado - pois neste, a relação é horizontal. 
+Interpretar o Direito Administrativo é reconhecer que as partes da relação cuidam de interesses diferentes e, 
+portanto, não são iguais (interesse privado x interesse público). 
+✓ Tais partes têm interesses diferentes e isso justifica a supremacia do interesse público sobre o particular. 
+✓ Aceitar essa premissa (relação de desigualdade) significa reconhecer poderes à Administração. 
+ 
+Observação: “Quem quer os fins deve oferecer os meios para tal”. Se a ordem jurídica impõe à Administração o dever 
+de 
+proteger o bem comum, essa mesma ordem jurídica dá a Administração os meios para tal. É por esse motivo que há 
+poderes públicos e prerrogativas administrativas. É por esse motivo que os atos administrativos são imperativos, 
+autoexecutórios, entre outras características. 
+A relação jurídico-administrativa se traduz em poderes e em prerrogativas administrativas. 
+ 
+b) Reconhecimento de uma presunção de legitimidade dos atos da Administração: interpretar o Direito 
+Administrativo é reconhecer uma presunção de legitimidade dos atos da Administração. 
+ 
+Observação: no livro de Maria Sylvia Zanella di Pietro aparece a expressão “presunção de veracidade e legitimidade”, 
+mas 
+é apenas uma forma diferente de falar a mesma coisa. 
+ 
+Interpretar o Direito Administrativo é reconhecer que os atos da Administração gozam de fé pública. 
+Exemplo: lançamento tributário do IPTU (calculado por meio do valor venal do imóvel, o qual também é estabelecido 
+pelo município). 
+ 
+A presunção de legitimidade dos atos da Administração é relativa (“iuris tantum”) e, portanto, pode ser afastada. 
+Exemplo: no caso do IPTU, se o proprietário comprovar que o valor venal do imóvel é inferior ao 
+estabelecido pelo município, afasta-se a presunção e o imposto é recalculado. 
+ 
+O ato administrativo possui os atributos imperatividade e autoexecutoriedade. Tais atributos também decorrem 
+da presunção de legitimidade do ato administrativo. 
+✓ Autoexecutoriedade: o ato pode ser praticado sem ordem judicial. Exemplo: a aplicação de 
+
+12 
+www.g7juridico.com.br 
+ 
+multa é autoexecutória, ou seja, o fiscal não precisa pedir ordem judicial para aplicá-la. 
+✓ Imperatividade: o ato administrativo cria obrigações para terceiros. Exemplo: o lançamento tributário do 
+IPTU cria para o contribuinte a obrigação de pagar. 
+ 
+ 
+ 
+ 
+Atenção: 
+O ato administrativo goza de fé pública. Se ele se presume legítimo, isso quer dizer que, mesmo ilegal, ele produz 
+os mesmos efeitos como se válido fosse. 
+✓ Assim, é possível um ato inválido e eficaz. 
+✓ A eficácia do ato decorre de sua presunção de legitimidade. 
+✓ A eficácia é a aptidão do ato para produzir efeitos. 
+Se o interessado afastar a presunção, demonstrando a ilegalidade, o ato é desfeito. 
+Exemplo: notificação de multa por dirigir falando ao celular em que o motorista sabe que não cometeu tal infração 
+administrativa. Neste caso, se o motorista resolve não impugnar a multa, mesmo sendo um ato inválido, ele terá 
+eficácia e produzirá os mesmos efeitos (perda de pontos na carteira e multa). 
+ 
+✓ Se os efeitos decorrem da presunção, mesmo ilegal, o ato produz os mesmos efeitos como se válido fosse. 
+✓ Se o interessado afasta a presunção, o ato é anulado. Assim, a anulação produz efeitos ex tunc (retroativos). 
+✓ Como os efeitos decorrem da presunção. Se a pessoa impugna o ato e afasta a presunção, os efeitos já 
+produzidos serão desconstituídos. Por esse motivo a anulação produz efeitos ex tunc. 
+ 
+c) Reconhecimento de poderes discricionários para a Administração Pública atender ao interesse público 
+Na doutrina, existem pessoas que dizem que não é correto falar em poder discricionário. Segundo eles, 
+tecnicamente, seria mais adequado falar em discricionariedade. Ambos os termos, entretanto, significam o mesmo. 
+ 
+✓ Trata-se do poder de decisão a partir critérios pré-estabelecidos pela lei. 
+ 
+Trata-se do poder de liberdade que a lei dá à Administração e que permite que ela decida, valore e pondere sobre 
+a oportunidade e a conveniência de determinadas situações. 
+ 
+Existem dois tipos de discricionariedade: 
+ 
+ 
+• 
+Discricionariedade Administrativa 
+• 
+Discricionariedade Técnica 
+ 

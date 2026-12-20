@@ -1,0 +1,825 @@
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+DISCIPLINAS COMPLEMENTARES 
+DEFESA DO PATRIMÔNIO PÚBLICO  
+LANDOLFO ANDRADE 
+AULA 4 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Continuação: Lei de Improbidade Administrativa (continuação) 
+ 
+Sumário 
+● 
+REGIME PRESCRICIONAL 
+● 
+SUSPENSÃO DO CURSO DO PRAZO PRESCRICIONAL 
+● 
+PRAZOS PARA CONCLUSÃO DO INQUÉRITO CIVIL E PROPOSITURA DA AIA 
+● 
+CAUSAS DE INTERRUPÇÃO DO PRAZO PRESCRICIONAL 
+● 
+COMUNICABILIDADE DAS CAUSAS DE SUSPENSÃO E INTERRUPÇÃO 
+● 
+PRESCRIÇÃO INTERCORRENTE 
+● 
+HÁ PRESCRIÇÃO INTERCORRENTE NA FASE DE CUMPRIMENTO DA SENTENÇA?  
+● 
+IMPRESCRITIBILIDADE DA PRETENSÃO DE RESSARCIMENTO AO ERÁRIO 
+● 
+PRETENSÃO DE RESSARCIMENTO DE DANO AO ERÁRIO - STF 
+● 
+MEDIDAS CAUTELARES NA LIA 
+● 
+MOMENTO PARA A CONCESSÃO DAS MEDIDAS CAUTELARES  
+● 
+CONCESSÃO LIMINAR DAS MEDIDAS CAUTELARES DA LIA 
+● 
+LEGITIMADOS                
+● 
+INDISPONIBILIDADE DOS BENS 
+● 
+AFASTAMENTO DO AGENTE PÚBLICO DO EXERCÍCIO DO CARGO, EMPREGO OU FUNÇÃO 
+ 
+BLOCO 01 
+ 
+REGIME PRESCRICIONAL 
+ 
+
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+Art. 23. A ação para a aplicação das sanções previstas nesta Lei prescreve em 8 (oito) anos, contados a partir da 
+ocorrência do fato ou, no caso de infrações permanentes, do dia em que cessou a permanência. 
+   
+Prazo único: 8 anos. 
+ 
+Termo de início:  
+a) Data da ocorrência do fato (regra geral); ou 
+b) Do dia em que cessou o ilícito, no caso de infrações permanentes.  
+ 
+Exemplo: o prefeito de determinado Município utiliza um trator pertencente à Prefeitura em sua propriedade 
+rural. Essa conduta caracteriza ato de improbidade administrativa por enriquecimento ilícito, pois há uso de 
+bem público em proveito próprio. Se, após alguns meses, o agente devolve o trator, cessa a situação ilícita. A 
+partir da cessação da conduta (isto é, da devolução do bem), inicia-se a contagem do prazo prescricional 
+ 
+Infrações continuadas? (art. 23 LIA, c.c. o artigo 25 da LAE)  
+ 
+Admite-se a existência de infrações continuadas no âmbito da Lei de Improbidade Administrativa. 
+ 
+Por analogia, o termo inicial do prazo prescricional será o da cessação da continuidade, isto é, quando encerrada 
+a prática ilícita. 
+ 
+Considera-se infração continuada quando duas ou mais condutas da mesma espécie, praticadas em condições 
+semelhantes de tempo, modo e lugar, são consideradas continuação da primeira, formando um único contexto 
+ilícito. 
+ 
+Supremo Tribunal Federal (Pleno, ARE 843989/PR, Rel. Min. Alexandre de Moraes, j. 18.08.2022 - Tema 1199):  
+Tese fixada: “(...) 4) O novo regime prescricional previsto na Lei 14.230/2021 é IRRETROATIVO, aplicando-se os 
+novos marcos temporais a partir da publicação da lei”. 
+ 
+Isso se dá em respeito ao ato jurídico perfeito e em observância aos princípios da segurança jurídica, do acesso 
+à justiça e da proteção da confiança, garantindo-se a plena eficácia dos atos praticados validamente antes da 
+alteração legislativa. 
+
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+ 
+A inércia nunca poderá ser caracterizada por uma lei futura que, diminuindo os prazos prescricionais, passe a 
+exigir o impossível, isto é, que, retroativamente, o poder público — que foi diligente e atuou dentro dos prazos 
+à época existentes — cumpra algo até então inexistente. 
+ 
+SUSPENSÃO DO CURSO DO PRAZO PRESCRICIONAL 
+ 
+Art. 23 (...) § 1º A instauração de inquérito civil ou de processo administrativo para apuração dos ilícitos 
+referidos nesta Lei suspende o curso do prazo prescricional por, no máximo, 180 (cento e oitenta) dias 
+corridos, recomeçando a correr após a sua conclusão ou, caso não concluído o processo, esgotado o prazo de 
+suspensão.  (Incluído pela Lei nº 14.230, de 2021) 
+ 
+Hipóteses de suspensão do curso do prazo prescricional:  
+a) Instauração de Inquérito Civil (MP); ou  
+b) Instauração de Processo Administrativo (AP) 
+ 
+Recomeço da contagem: 
+1) Conclusão das investigações do IC ou PA; ou 
+2) Decurso do prazo de 180 dias corridos. 
+ 
+PRAZOS PARA CONCLUSÃO DO INQUÉRITO CIVIL E PROPOSITURA DA AIA 
+ 
+Art. 23 (...) § 2º O inquérito civil para apuração do ato de improbidade será concluído no prazo de 365 (trezentos 
+e sessenta e cinco) dias corridos, prorrogável uma única vez por igual período, mediante ato fundamentado 
+submetido à revisão da instância competente do órgão ministerial, conforme dispuser a respectiva lei 
+orgânica.          
+ 
+§ 3º Encerrado o prazo previsto no § 2º deste artigo, a ação deverá ser proposta no prazo de 30 (trinta) dias, 
+se não for caso de arquivamento do inquérito civil.       
+ 
+Esses prazos são extintivos? 
+ 
+
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+O primeiro a enfrentar institucionalmente a questão foi o MPMG, que editou enunciados no sentido de que tais 
+prazos seriam impróprios, ou seja, não teriam natureza automaticamente extintiva. Esse entendimento foi 
+posteriormente adotado pelo MPSP e por outros Ministérios Públicos. 
+ 
+Segundo essa posição, a interpretação de que os prazos não são extintivos é a que melhor se harmoniza com o 
+princípio da independência funcional do Ministério Público e com a garantia constitucional de acesso à Justiça, 
+evitando restrições indevidas à tutela do interesse público. 
+ 
+Natureza jurídica dos prazos para conclusão do IC e ajuizamento da ação? 
+ 
+ENUNCIADO N.º 62 – “O prazo de 365 dias para conclusão de Inquérito Civil Público que verse sobre apuração 
+de ato de improbidade administrativa, previsto no artigo 23, § 2º, da Lei n.º 8429/92, introduzido pela Lei nº 
+14230/2021, e o prazo de 30 (trinta) dias para ajuizamento da ação de improbidade, previsto no § 3º do mesmo 
+dispositivo legal, são impróprios e permitem a produção de diligências investigativas ou ajuizamento de ações 
+de improbidade administrativa após a fluência deles, desde que devidamente justificada e não fulminada pelo 
+prazo prescricional estabelecido para as sanções pelo ato investigado ou imputado” (CSMP/MG) 
+ 
+Qual é o termo de início de contagem desse prazo para os ICs em curso na data da entrada das novas regras?  
+ 
+ENUNCIADO N.º 61 – “Em obediência ao princípio da irretroatividade das leis positivado no artigo 6º da Lei de 
+Introdução às Normas de Direito Brasileiro e ao postulado processual tempus regit actum, contido no artigo 14 
+do CPC, aplicável subsidiariamente, conta-se o prazo de 365 dias para conclusão de Inquérito Civil Público que 
+verse sobre apuração de ato de improbidade administrativa, previsto no artigo 23, § 2º da Lei n.º 8429/92, 
+introduzido pela Lei nº 14230/2021, a partir da data da entrada em vigor desta lei, 26 de outubro de 2021, 
+aplicando-se a sistemática de prorrogação, se necessária, apenas após o decurso de um ano da entrada em 
+vigor da Lei nº 14230/2021” (CSMP/MG) 
+ 
+Entretanto, a 1ª Turma do STJ adotou entendimento diverso, no sentido de que os prazos são extintivos. 
+ 
+STJ, REsp 2181090/DF, 1ª Turma, rel. Min. Gurgel de Faria (j. 11.11.2025):  
+
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+ADMINISTRATIVO. IMPROBIDADE ADMINISTRATIVA. INQUÉRITO CIVIL PÚBLICO. PRORROGAÇÃO ÚNICA. 
+VIOLAÇÃO. EXTEMPORANEIDADE. FUNDAMENTAÇÃO INADEQUADA. AUTONOMIA DO MINISTÉRIO PÚBLICO. 
+LIMITES LEGAIS. AJUIZAMENTO DA AÇÃO. FONTE PROBATÓRIA AUTÔNOMA. POSSIBILIDADE. 
+1. A fixação de prazos para a atuação investigativa do Ministério Público não ofende norma constitucional 
+expressa. 
+2. A autonomia institucional e a independência funcional previstas no art. 127 da Constituição Federal não 
+significam ausência absoluta de controles temporais, devendo ser exercidas dentro dos limites legais 
+estabelecidos pelo legislador. 
+3. Após as alterações promovidas pela Lei 14.230/2021, o inquérito civil para apuração de ato de improbidade 
+pode ser prorrogado apenas uma única vez por igual período de 365 dias, conforme art. 23, § 2º, da Lei 8.429/92, 
+de modo que a extrapolação desse limite caracteriza violação direta à norma legal. 
+4. O prazo de 365 dias estabelecido no § 2º do art. 23 da Lei 8.429/92 possui caráter peremptório e a sua 
+prorrogação deve ser determinada antes do término do prazo original. 
+5. O § 2º do art. 23 da Lei 8.429/92 exige que a prorrogação seja determinada "mediante ato fundamentado", 
+devendo a fundamentação demonstrar, de forma específica, as razões que tornam imprescindível a 
+continuidade das investigações. 
+6. A nulidade da prorrogação não implica extinção da pretensão punitiva, nem impede o ajuizamento da ação 
+de improbidade com base em elementos reunidos no inquérito civil até a data da prorrogação inválida ou com 
+fundamento em outras fontes probatória. 
+7. Recurso especial parcialmente provido. 
+ 
+CAUSAS DE INTERRUPÇÃO DO PRAZO PRESCRICIONAL 
+ 
+Art. 23 (...) § 4º O prazo da prescrição referido no caput deste artigo interrompe-se:         
+I - pelo ajuizamento da ação de improbidade administrativa;          
+II - pela publicação da sentença condenatória;         
+III - pela publicação de decisão ou acórdão de Tribunal de Justiça ou Tribunal Regional Federal que confirma 
+sentença condenatória ou que reforma sentença de improcedência;     
+IV - pela publicação de decisão ou acórdão do Superior Tribunal de Justiça que confirma acórdão condenatório 
+ou que reforma acórdão de improcedência;       
+V - pela publicação de decisão ou acórdão do Supremo Tribunal Federal que confirma acórdão condenatório ou 
+que reforma acórdão de improcedência.  
+
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+ 
+Interrompe o prazo prescricional o ajuizamento da ação e, também, as decisões condenatórias, seja em primeira 
+instância ou nos tribunais (segunda instância, STJ ou STF). 
+ 
+COMUNICABILIDADE DAS CAUSAS DE SUSPENSÃO E INTERRUPÇÃO 
+ 
+Art. 23 (...) § 6º A suspensão e a interrupção da prescrição produzem efeitos relativamente a todos os que 
+concorreram para a prática do ato de improbidade.  
+ 
+§ 7º Nos atos de improbidade conexos que sejam objeto do mesmo processo, a suspensão e a interrupção 
+relativas a qualquer deles estendem-se aos demais.  
+ 
+BLOCO 02 
+ 
+PRESCRIÇÃO INTERCORRENTE 
+ 
+Após a reforma da Lei de Improbidade Administrativa, passou a existir previsão expressa de prescrição 
+intercorrente nas ações de improbidade. 
+ 
+O art. 23, § 5º, da LIA passou a disciplinar essa hipótese, admitindo a prescrição no curso do processo. 
+ 
+Art. 23, § 5º Interrompida a prescrição, o prazo recomeça a correr do dia da interrupção, pela metade do prazo 
+previsto no caput deste artigo.    
+ 
+Prazo: 4 anos. 
+ 
+Exames de constitucionalidade (acesso à justiça, proteção insuficiente e retrocesso) e convencionalidade da 
+regra (prazo insuficiente, retrocesso) 
+ 
+⮚ CNJ e Faculdade de Itaúna – média de duração de uma AIA em primeira instância: 4 anos e 3 meses 
+(2015). 
+ 
+
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+⮚ Convenção de Mérida: art. 29. “Cada Estado Parte estabelecerá, quando proceder, de acordo com sua 
+legislação interna, um prazo de prescrição amplo para iniciar processos por quaisquer dos delitos 
+qualificados de acordo com a presente Convenção e estabelecerá um prazo maior ou interromperá a 
+prescrição quando o presumido delinquente tenha evadido da administração da justiça”. 
+ 
+O professor defende que a regra da prescrição intercorrente é inválida sob o prisma da constitucionalidade e 
+da convencionalidade. 
+ 
+ADI 7246  (CONAMP) – STF  
+MÉRITO: “declarar a parcial nulidade com redução de texto do artigo 23, § 5º, excluindo a expressão “pela 
+metade do prazo previsto no caput deste artigo” (voto do relator, Min. Al. Moraes). 
+CAUTELAR: “Suspensão da eficácia da expressão “pela metade do prazo previsto no caput deste artigo, contida 
+no artigo 23, § 5º, da Lei 8.429/1992, incluído pela Lei 14.230/2021” (23.09.2025).  
+ 
+HÁ PRESCRIÇÃO INTERCORRENTE NA FASE DE CUMPRIMENTO DA SENTENÇA?  
+ 
+ADMINISTRATIVO. PROCESSUAL CIVIL. IMPROBIDADE. PRESCRIÇÃO INTERCORRENTE. FASE EXECUTÓRIA. 
+INAPLICABILIDADE. HONORÁRIOS. HABILITAÇÃO DE SUCESSORES. FALTA DE INTERESSE SUPERVENIENTE. 
+FUNDAMENTO INATACADO. SÚMULA 283/STF. AGRAVO INTERNO DESPROVIDO. RECURSO ESPECIAL NÃO 
+CONHECIDO (STJ – 2ª Turma, AgInt no Resp 1.931.489-DF, j. 17.09.2025). 
+ 
+Fundamento: o art. 23, § 8°, da LIA, fala que "o juiz ou o tribunal, depois de ouvido o Ministério Público, deverá, 
+de oficio ou a requerimento da parte interessada, reconhecer a prescrição intercorrente da pretensão 
+sancionadora e decretá-la de imediato, caso, entre os marcos interruptivos referidos no § 4°, transcorra o prazo 
+previsto no § 5° deste artigo", de modo que o prazo de prescrição intercorrente correria apenas entre os marcos 
+do § 4°, sendo o último marco a publicação de decisão do STF que confirma acórdão condenatório ou que 
+reforma acórdão de improcedência. 
+ 
+Conclusão: na fase de cumprimento já não cabe falar de prescrição intercorrente, mas sim de prescrição da 
+pretensão executiva, a qual, segundo o enunciado n. 150 da Súmula STF, se dá pelo mesmo prazo da ação de 
+conhecimento, isto é, 8 (oito) anos. 
+ 
+
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+IMPRESCRITIBILIDADE DA PRETENSÃO DE RESSARCIMENTO AO ERÁRIO 
+ 
+CF, art. 37, § 5º. A lei estabelecerá os prazos de prescrição para ilícitos praticados por qualquer agente, servidor 
+ou não, que causem prejuízos ao erário, ressalvadas as respectivas ações de ressarcimento. 
+ 
+STF – RE 852.475/SP, Pleno (Tema 897 de Repercussão Geral - j. 08.08.2018)  
+Tese de julgamento: “São imprescritíveis as ações de ressarcimento ao erário fundadas na prática de ato doloso 
+tipificado na Lei de Improbidade Administrativa”.  
+ 
+Diante do entendimento formado antes da reforma da LIA: o prazo para obtenção da reparação do dano ao 
+erário decorrente de ato doloso de improbidade administrativa, à luz do art. 37, § 5º, da Constituição Federal, 
+é imprescritível. 
+ 
+A partir dessa decisão, foi preciso distinguir: 
+i. 
+Ato de improbidade administrativa doloso: a pretensão de ressarcimento do dano ao erário é 
+imprescritível (CF, art. 37, § 5º) 
+ii. 
+Ato de improbidade administrativa culposo: a pretensão de ressarcimento do dano ao erário é 
+prescritível (LIA, art. 23) 
+ 
+A partir da reforma da LIA: para qualquer ato de improbidade administrativa, a correspondente pretensão de 
+ressarcimento do dano ao erário é imprescritível (CF, art. 37, § 5º)  
+ 
+Atenção: após a reforma da LIA, apenas o ato doloso configura improbidade administrativa, de modo que não 
+se aplica mais a distinção feita pelo STF entre dolo e culpa, pois hoje toda improbidade exige dolo. 
+ 
+PRETENSÃO DE RESSARCIMENTO DE DANO AO ERÁRIO - STF 
+ 
+Tipo de ilícito 
+Pretensão 
+ressarcitória 
+Prazo 
+Norma aplicável 
+Precedente 
+a) ilícito civil comum 
+prescritível  
+3 anos 
+Art. 206, § 3º, V, CC 
+RE 
+669.069 
+(03.02.2016) 
+
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+b) Ato de improbidade 
+administrativa doloso 
+Imprescritível 
+_____ 
+Art. 37, § 5º, da CF 
+RE 
+852.475 
+(08.08.2018) 
+c) 
+irregularidade 
+reconhecida por decisão 
+do Tribunal de Contas  
+prescritível 
+5 anos 
+Art. 
+40 
+da 
+Lei 
+6830/1980, c.c. o 
+art. 174 do CTN 
+RE 
+636.868 
+(20.04.2020) 
+ 
+BLOCO 03 
+ 
+MEDIDAS CAUTELARES NA LIA 
+ 
+I - Indisponibilidade dos bens: artigo 16 
+ 
+• 
+Finalidade: assegurar a base patrimonial para a futura execução por quantia certa. 
+ 
+II - Afastamento do agente público do exercício do cargo, emprego ou função (art. 20, parágrafo único) 
+ 
+• 
+Finalidade: assegurar a normalidade da instrução ou evitar a iminente prática de novos ilícitos. 
+ 
+✔ É POSSÍVEL A APLICAÇÃO DE OUTRAS MEDIDAS CAUTELARES? 
+ 
+LIA, Art. 17 (...) § 6º-A O Ministério Público poderá requerer as tutelas provisórias adequadas e necessárias, nos 
+termos dos arts. 294 a 310 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil). 
+ 
+CPC, art. 301. A tutela de urgência de natureza cautelar pode ser efetivada mediante arresto, sequestro, 
+arrolamento de bens, registro de protesto contra alienação de bem e qualquer outra medida idônea para 
+asseguração do direito (princípio da atipicidade). 
+ 
+É possível a aplicação de outras medidas cautelares, em razão da aplicação subsidiária do CPC à LIA. 
+ 
+
+ 
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+Como o CPC adota o princípio da atipicidade das tutelas cautelares, o juiz pode determinar medidas não 
+expressamente previstas em lei, desde que adequadas e necessárias à proteção do processo e do interesse 
+público. 
+ 
+⮚ CASUÍSTICA  
+ 
+Diante da necessidade do caso concreto, todas as demais medidas de garantia patrimonial (arresto, 
+arrolamento de bens, registro de protesto contra alienação de bens – art. 301 do CPC) e probatórias (produção 
+antecipada de provas) do sistema processual civil, inclusive admissíveis com base no Poder Geral de Cautela do 
+Juiz (art. 301, in fine, do CPC), poderão, desde que presentes os requisitos legais, serem utilizadas a bem da 
+obtenção de provas ou da preservação de bens e direitos tuteláveis pela ação civil de improbidade 
+administrativa. 
+ 
+Ex.: (i.) cautelar de busca e apreensão (TJSP, Ap 0011389.86.2010.8.26.0533, rel. Evaristo Santos, 6ª Câmara de 
+D. Público); (ii). cautelar de quebra do sigilo bancário ou fiscal; (iii) cautelar de suspensão do contrato 
+administrativo em curso (Resp 1.779.976/GO, rel. Min. Herman Benjamin, 2ª T., Dje 03.05.2021). 
+ 
+✔ É POSSÍVEL A APLICAÇÃO DE TUTELAS PROVISÓRIAS DE NATUREZA SATISFATIVA? 
+ 
+Diante da necessidade do caso concreto, também é possível que se conceda, em sede de tutela provisória 
+antecipada (art. 300 do CPC) ou de evidência (art. 311 do CPC), medidas de cunho satisfativo. 
+  
+(i) 
+proibição, no curso da ação, de contratação com o Poder Público ou de receber benefícios ou incentivos 
+fiscais ou creditícios;  
+(ii) 
+afastamento de agente público em caso de ingresso mediante fraude em concurso público;  
+(iii) 
+afastamento de agente público em caso de nepotismo – art. 11, XI, da LIA (cabe tutela de evidência, com 
+base no artigo 311, II, do CPC. 
+ 
+CPC, art. 311, II - as alegações de fato puderem ser comprovadas apenas documentalmente e houver tese 
+firmada em julgamento de casos repetitivos ou em súmula vinculante; 
+ 
+
+ 
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+Ao lado das medidas cautelares típicas previstas na LIA, é possível requerer outras medidas cautelares com 
+fundamento no poder geral de cautela do juiz, em razão da aplicação subsidiária do CPC. 
+ 
+Além disso, também é cabível a concessão de outras tutelas provisórias de natureza satisfativa, como a tutela 
+antecipada ou a tutela de evidência, desde que demonstrados os requisitos legais. 
+ 
+MOMENTO PARA A CONCESSÃO DAS MEDIDAS CAUTELARES  
+  
+CPC, Art. 294. A tutela provisória pode fundamentar-se em urgência ou evidência. 
+Parágrafo único. A tutela provisória de urgência, cautelar ou antecipada, pode ser concedida em caráter 
+antecedente ou incidental. 
+ 
+Momento: 
+a) Caráter antecedente (pedido antecedente e avulso - CPC, arts. 305/310) 
+b) Incidental (na própria petição inicial ou em momento posterior)    
+ 
+LIA, Art. 16. Na ação por improbidade administrativa poderá ser formulado, em caráter antecedente ou 
+incidente, pedido de indisponibilidade de bens dos réus, a fim de garantir a integral recomposição do erário ou 
+do acréscimo patrimonial resultante de enriquecimento ilícito.       
+ 
+A própria LIA prevê expressamente a possibilidade de requerer, em caráter antecedente ou incidental, a 
+medida cautelar de indisponibilidade de bens e a de afastamento do agente público do exercício do cargo, 
+emprego ou função. 
+ 
+CONCESSÃO LIMINAR DAS MEDIDAS CAUTELARES DA LIA 
+ 
+É possível a concessão de liminar sem a oitiva prévia do réu.  
+ 
+CPC, Art. 300 (...) § 2º A tutela de urgência pode ser concedida liminarmente ou após justificação prévia. 
+ 
+LIA, Art. 16 (...) § 4º A indisponibilidade de bens poderá ser decretada sem a oitiva prévia do réu, sempre que 
+o contraditório prévio puder comprovadamente frustrar a efetividade da medida ou houver outras 
+
+ 
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+circunstâncias que recomendem a proteção liminar, não podendo a urgência ser presumida. (Incluído pela Lei 
+nº 14.230, de 2021) 
+ 
+LEGITIMADOS                
+ 
+1) Ministério Público 
+2) Pessoa Jurídica Interessada 
+ 
+STF – AÇÃO DIRETA DE INCONSTITUCIONALIDADE 7.042/DF 
+ 
+(...) 4. A supressão da legitimidade ativa das pessoas jurídicas interessadas para a propositura da ação por ato 
+de improbidade representa uma inconstitucional limitação ao amplo acesso à jurisdição (CF, art. 5º, XXXV) e a 
+defesa do patrimônio público, com ferimento ao princípio da eficiência (CF, art. 37, caput) e significativo 
+retrocesso quanto ao imperativo constitucional de combate à improbidade administrativa. (j. 31.08.2022) 
+ 
+Anota-se que a legitimidade da pessoa jurídica interessada foi restabelecida pelo STF no julgamento da ADI 
+7.042/DF, que reconheceu novamente a legitimidade do ente público lesado para propor ação de improbidade 
+administrativa, ao lado do Ministério Público. 
+ 
+I. 
+INDISPONIBILIDADE DOS BENS 
+ 
+Antes da reforma, estava prevista no art. 7º da LIA.  
+ 
+Art. 16. Na ação por improbidade administrativa poderá ser formulado, em caráter antecedente ou incidente, 
+pedido de indisponibilidade de bens dos réus, a fim de garantir a integral recomposição do erário ou do 
+acréscimo patrimonial resultante de enriquecimento ilícito.          
+ 
+§ 1º-A O pedido de indisponibilidade de bens a que se refere o caput deste artigo poderá ser formulado 
+independentemente da representação de que trata o art. 7º desta Lei.       (Incluído pela Lei nº 14.230, de 2021) 
+ 
+
+ 
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+§ 2º Quando for o caso, o pedido de indisponibilidade de bens a que se refere o caput deste artigo incluirá a 
+investigação, o exame e o bloqueio de bens, contas bancárias e aplicações financeiras mantidas pelo indiciado 
+no exterior, nos termos da lei e dos tratados internacionais.         (Redação dada pela Lei nº 14.230, de 2021) 
+ 
+BLOCO 04 
+ 
+A finalidade da medida de indisponibilidade de bens é assegurar a base patrimonial para futura recomposição 
+do patrimônio público lesado. 
+ 
+▪ 
+Hipóteses de cabimento   
+ 
+Art. 16 (...) § 10. A indisponibilidade recairá sobre bens que assegurem exclusivamente o integral ressarcimento 
+do dano ao erário, sem incidir sobre os valores a serem eventualmente aplicados a título de multa civil ou sobre 
+acréscimo patrimonial decorrente de atividade lícita. 
+ 
+Arts. 9º (enriquecimento ilícito) e 10 (lesão ao erário): a cautelar de indisponibilidade de bens tem cabimento 
+nas hipóteses de enriquecimento ilícito e lesão ao erário. 
+ 
+Art. 11 (atentar contra os princípios da administração pública): não há dano ao erário ou enriquecimento ilícito, 
+portanto, não tem utilidade pedir a modalidade de indisponibilidade de bens na modalidade do art. 11  
+  
+❖ Superada, portanto, a tese fixada no Tema repetitivo 1055: “É possível a inclusão do valor de eventual 
+multa civil na medida de indisponibilidade de bens decretada na ação de improbidade administrativa, 
+inclusive naquelas demandas ajuizadas com esteio na alegada prática de conduta prevista no art. 11 da 
+Lei 8.429/1992, tipificador da ofensa aos princípios nucleares administrativos”. 
+ 
+Caberia medida cautelar inominada para fins de assegurar a futura execução da multa civil?  E para fins de 
+assegurar futura obrigação de reparar dano moral coletivo?  
+ 
+Sim, nos termos dos arts. 300/301 do CPC, seja na forma de arresto, seja por protesto contra a alienação de 
+bens. Em qualquer hipótese, será necessário demonstrar o periculum in mora. 
+ 
+
+ 
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+Após sentença condenatória de 1º grau, poderá constituir hipoteca judiciária (art. 495 do CPC). A hipoteca 
+judiciária prescinde da demonstração de urgência e, quando constituída, implicará, para o credor hipotecário, 
+o direito de preferência, quanto ao pagamento, em relação a outros credores, observada a prioridade no 
+registro. 
+ 
+⮚ Nesse sentido: Fernando Gajardoni e Cassio Scarpinella Bueno.  
+ 
+▪ 
+Pressupostos 
+ 
+Art. 16 (...) § 3º O pedido de indisponibilidade de bens a que se refere o caput deste artigo apenas será deferido 
+mediante a demonstração no caso concreto de perigo de dano irreparável ou de risco ao resultado útil do 
+processo, desde que o juiz se convença da probabilidade da ocorrência dos atos descritos na petição inicial com 
+fundamento nos respectivos elementos de instrução, após a oitiva do réu em 5 (cinco) dias. 
+       
+❑ Fumus boni iuris 
+❑ Periculum in mora (CONCRETO) 
+ 
+Superado o tema repetitivo 701?  
+ 
+Tema repetitivo 701: “É possível a decretação da indisponibilidade de bens do promovido em Ação Civil Pública 
+por Ato de Improbidade Administrativa, quando ausente (ou não demonstrada) a prática de atos (ou a sua 
+tentativa) que induzam a conclusão de risco de alienação, oneração ou dilapidação patrimonial de bens do 
+acionado, dificultando ou impossibilitando o eventual ressarcimento futuro.” 
+ 
+Pelo tema repetitivo, o periculum in mora era presumido para a decretação da indisponibilidade de bens em 
+ações de improbidade. 
+ 
+Com a reforma da LIA (Lei 14.230/2021), passou-se a exigir a demonstração concreta do perigo de dano, não 
+sendo mais admitida a presunção. 
+ 
+Assim, o entendimento firmado no Tema 701 encontra-se superado. 
+ 
+
+ 
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+▪ 
+Indisponibilidade em casos de litisconsórcio passivo  
+ 
+Art. 16 (...) § 5º Se houver mais de um réu na ação, a somatória dos valores declarados indisponíveis não poderá 
+superar o montante indicado na petição inicial como dano ao erário ou como enriquecimento ilícito. 
+ 
+Esse limite deve ser observado no momento da efetivação da indisponibilidade e não no da sua decretação.   
+ 
+TEMA REPETITIVO 1213 – Tese: “Para fins de indisponibilidade de bens, há solidariedade entre os corréus da 
+Ação de Improbidade Administrativa, de modo que a constrição deve recair sobre os bens de todos eles, sem 
+divisão em quota-parte, limitando-se o somatório da medida ao quantum determinado pelo juiz, sendo defeso 
+que o bloqueio corresponda ao débito total em relação a cada um” (STJ, 1ª Seção, REsp n. 1955440 – DF, j. 
+22.05.2024, rel. Min. Herman Benjamin). 
+ 
+▪ 
+Limites materiais   
+ 
+Art. 16 (...)  § 13. É vedada a decretação de indisponibilidade da quantia de até 40 (quarenta) salários mínimos 
+depositados em caderneta de poupança, em outras aplicações financeiras ou em conta-corrente.         (Incluído 
+pela Lei nº 14.230, de 2021) 
+ 
+§ 14. É vedada a decretação de indisponibilidade do bem de família do réu, salvo se comprovado que o imóvel 
+seja fruto de vantagem patrimonial indevida, conforme descrito no art. 9º desta Lei.  
+ 
+▪ 
+Excepcionalmente, a indisponibilidade poderá incidir sobre bens impenhoráveis 
+ 
+1ª) quando sejam fruto de vantagem patrimonial indevida, ex vi do art. 16, §14, da LIA. Exemplo: o agente 
+público recebe propina no exercício das funções para praticar um ato de ofício e, na sequência, emprega tal 
+recurso para adquirir seu único imóvel, no qual passa a residir com a família.  
+ 
+2ª) quando a conduta ímproba também caracterizar crime, e desde que haja sentença penal condenatória com 
+trânsito em julgado, o bem de família poderá ser declarado indisponível,  por força da regra insculpida no art. 
+3º, VI, “segunda parte”, da Lei 8.009/1990;  
+ 
+
+ 
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+3ª) quando assegurada a subsistência digna do agente ímprobo e de sua família, parte do seu salário poderá ser 
+declarada indisponível, por força do disposto no art. 14, § 3º, da Lei da Ação Popular (Lei 4.717/1965), aplicável, 
+por analogia, na esfera de improbidade administrativa, em detrimento da vedação prevista no art. 833, IV, do 
+CPC. O percentual do desconto a servir de garantia não poderá exceder a 30% do valor total dos rendimentos 
+do servidor, por aplicação analógica do disposto na Lei 10.820/2003, que autoriza o desconto em folha de 30% 
+do salário para fins de pagamento de empréstimos pessoais firmados por qualquer assalariado celetista do país.  
+ 
+BLOCO 05 
+ 
+▪ 
+Recorribilidade da decisão de deferimento ou indeferimento  
+ 
+Art. 16 (...) § 9º Da decisão que deferir ou indeferir a medida relativa à indisponibilidade de bens caberá agravo 
+de instrumento, nos termos da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil). 
+ 
+▪ 
+Ordem de preferência 
+ 
+Art. 16 (...) § 11. A ordem de indisponibilidade de bens deverá priorizar veículos de via terrestre, bens imóveis, 
+bens móveis em geral, semoventes, navios e aeronaves, ações e quotas de sociedades simples e empresárias, 
+pedras e metais preciosos e, apenas na inexistência desses, o bloqueio de contas bancárias, de forma a garantir 
+a subsistência do acusado e a manutenção da atividade empresária ao longo do processo. 
+ 
+▪ 
+Se para bens e direitos de menor status, o bloqueio de ativos é preferencial – algo que se dá através da 
+aplicação integrativa do art. 835, I, do CPC -, agride a razoabilidade admitir que para a tutela do 
+patrimônio público, dignificada a nível constitucional, se possa indisponibilizar valores, apenas em 
+último caso.     
+ 
+▪ 
+Interpretação conforme: a ordem de preferência em análise não vale para a ordem de busca de bens; 
+num segundo momento, a pedido do réu, pode ser observada, na forma do artigo 847 do CPC, aplicável 
+por analogia. 
+ 
+
+ 
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+CPC, art. 847. O executado pode, no prazo de 10 (dez) dias contado da intimação da penhora, requerer a 
+substituição do bem penhorado, desde que comprove que lhe será menos onerosa e não trará prejuízo ao 
+exequente. (...) 
+ 
+§ 2º Requerida a substituição do bem penhorado, o executado deve indicar onde se encontram os bens sujeitos 
+à execução, exibir a prova de sua propriedade e a certidão negativa ou positiva de ônus, bem como abster-se 
+de qualquer atitude que dificulte ou embarace a realização da penhora. 
+ 
+Pressupostos para a substituição: 
+i. 
+Deve haver patrimônio com liquidez capaz de garantir a reparação dos prejuízos e reversão da vantagem 
+ilicitamente obtida; 
+ii. 
+Deve o ré demonstrar que a medida será menos onerosa, ou seja, que a os valores indisponibilizados 
+podem comprometer sua subsistência ou o funcionamento da atividade empresária ao longo do 
+processo. 
+ 
+⮚ Nesse sentido: Nota técnica n. 01/2021 da 5ª CCR do MPF    
+ 
+Direito intertemporal: as medidas deferidas antes da reforma da LIA, com base no artigo 7º (na redação antiga) 
+e temas 701 (presunção de periculum in mora) e 1055 (inclusão do valor da multa civil) do STJ, estão 
+automaticamente prejudicadas? 
+ 
+O STJ resolveu a questão aplicando a teoria do isolamento dos atos processuais, prevista no art. 14 do CPC. 
+Assim, a norma processual nova não retroage para atingir atos já praticados e aperfeiçoados, não havendo 
+dever automático de o juiz rever as medidas anteriormente deferidas. 
+ 
+Todavia, considerando a natureza provisória dessas medidas, é possível que o interessado provoque o juízo 
+para que reavalie a decisão à luz da nova disciplina legal. 
+ 
+⮚ Teoria do isolamento dos atos processuais 
+ 
+
+ 
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+CPC, Art. 14. A norma processual não retroagirá e será aplicável imediatamente aos processos em curso, 
+respeitados os atos processuais praticados e as situações jurídicas consolidadas sob a vigência da norma 
+revogada (isolamento dos atos processuais). 
+ 
+▪ 
+Contudo, por se tratar de tutela provisória, e como tal, revogável e modificável a qualquer tempo (art. 
+296, CPC), é lícito ao magistrado, eventualmente, rever a medida dantes deferida, por entender que o 
+novo regime jurídico da indisponibilidade é evento novo que justifica a revogação da  cautela (Nesse 
+sentido: STJ, 2 Turma, REsp 2.052.065-SP, rel. Min. Herman Benjamin, j. 20.03.2023)  
+ 
+A Primeira Seção do STJ, por unanimidade, conheceu do recurso especial interposto pelo MPMG, negando-lhe 
+provimento, nos termos do voto do Sr. Ministro Relator. Foi aprovada, por unanimidade, a seguinte tese no 
+tema repetitivo 1257: “As disposições da Lei 14.230/2021 são aplicáveis aos processos em curso, para regular 
+o procedimento da tutela provisória de indisponibilidade de bens, de modo que as medidas já deferidas 
+poderão ser reapreciadas para fins de adequação à atual redação dada à Lei 8.429/1992.” REsp nº 2074601 / 
+MG, j. 06.02.2025.  
+ 
+Em conclusão, tem-se:  
+i) 
+não há um dever de o juiz reexaminar, de ofício, todas as medidas por ele concedidas sob a vigência do 
+antigo regime da indisponibilidade de bens (art. 7º da LIA); 
+ii) 
+da mesma forma, não está o juiz obrigado a revogar a medida dantes deferida, porquanto pode entender 
+que os requisitos para a concessão da cautela subsistem, mesmo sob o novo regime; 
+iii) 
+pode a parte prejudicada pela indisponibilidade deferida no regime revogado provocar o Judiciário a 
+reavaliar a cautela deferida à luz do novo quadro normativo; 
+iv) 
+ antes de decidir pela manutenção ou revogação da cautelar, o magistrado deverá oportunizar ao autor 
+que se manifeste sobre a matéria (art. 10 do CPC).  
+ 
+II. 
+AFASTAMENTO DO AGENTE PÚBLICO DO EXERCÍCIO DO CARGO, EMPREGO OU FUNÇÃO  
+ 
+Atenção: antes da reforma da LIA, a medida cautelar de afastamento podia ser decretada tanto pela autoridade 
+judicial quanto pela autoridade administrativa. Com a nova redação da Lei de Improbidade Administrativa, 
+apenas a autoridade judicial possui competência para determinar a medida de afastamento do agente público 
+do exercício do cargo, emprego ou função. 
+
+ 
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+ 
+Art. 20. (...) § 1º A autoridade judicial competente poderá determinar o afastamento do agente público do 
+exercício do cargo, do emprego ou da função, sem prejuízo da remuneração, quando a medida for necessária 
+à instrução processual ou para evitar a iminente prática de novos ilícitos.         
+ 
+§ 2º O afastamento previsto no § 1º deste artigo será de até 90 (noventa) dias, prorrogáveis uma única vez por 
+igual prazo, mediante decisão motivada. 
+ 
+▪ 
+Requisitos: 
+ 
+1) Risco à instrução;  
+2) Iminente prática de novos ilícitos.  
+ 
+▪ 
+Prazo: 90 + 90 
+   
+Cautelares  
+previstas na LIA 
+Autoridade competente 
+para conceder a medida 
+Finalidade 
+Requisitos 
+Indisponibilidade 
+dos 
+bens (art. 16) 
+Autoridade judicial 
+Garantir 
+as 
+bases 
+patrimoniais da futura 
+execução 
+Fumus 
+boni 
+iuris 
+e 
+periculum in mora  
+Afastamento do cargo, 
+emprego ou função (art. 
+20, parágrafo único) 
+Autoridade judicial 
+Assegurar a normalidade 
+da instrução processual 
+ou 
+evitar 
+a 
+prática 
+iminente de novos ilícitos  
+Fumus boni iuris (fundados 
+indícios da prática do ato de 
+improbidade) e periculum 
+in mora (indícios concretos 
+de que o agente público 
+está criando dificuldades 
+para a instrução processual 
+ou está na iminência de 
+praticar novos ilícitos) 
+ 

@@ -1,0 +1,797 @@
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+FERNANDO GAJARDONI 
+DIREITO PROCESSUAL CIVIL 
+AULA 2 
+ 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Tema: Jurisdição e Competência 
+ 
+Sumário 
+1. Generalidades. 
+● 
+Características da jurisdição 
+● 
+Competência 
+2. Divisão 
+3. Jurisdição nacional 
+4. Competência interna 
+4.1. Critérios 
+ 
+4.1.1. Hierárquico ou funcional (ratione personae e etc.) 
+ 
+4.1.2. Material (ratione materiae ou ratione personae) 
+ 
+4.1.3. Valorativa 
+ 
+4.1.4. Territorial (ratione loci) 
+ 
+ 
+ 
+ 
+ 
+
+ 
+2 
+www.g7juridico.com.br 
+Bloco 1 
+1. Generalidades 
+ 
+1.1. Jurisdição (conceito) (estatal/privada) (investidura) (caráter nacional do PJ) (características) 
+ 
+Conceito: 
+Existem vários conceitos de jurisdição:  
+● A jurisdição é a capacidade genérica de dizer o direito de forma definitivo. 
+Diferentemente de outros órgãos que dizem o direito; a única função que tem o poder de dizer o 
+direito de modo definitivo é a jurisdição. 
+A jurisdição é uma capacidade genérica de dizer o direito. Ela é desprendida de um caso concreto. 
+ 
+Estatal/privada 
+ 
+A jurisdição não é exercida apenas por órgãos do Estado. 
+A arbitragem (Lei 9.307/96) é, à luz do art. 3º, §1º do CPC, uma forma de jurisdição. 
+CPC, art. 3º “Não se excluirá da apreciação jurisdicional ameaça ou lesão a direito. § 1º É permitida a 
+arbitragem, na forma da lei.” 
+ 
+O pronunciamento do árbitro é título executivo judicial. 
+✔ O que o árbitro decide faz coisa julgada tanto quanto o que o juiz decide. Ver art. 515, VII: 
+CPC, art. 515, VII: “São títulos executivos judiciais, cujo cumprimento dar-se-á de acordo com os 
+artigos previstos neste Título: (...) 
+VII - a sentença arbitral;” 
+ 
+● Jurisdição ESTATAL – é a regra do sistema.  
+Se as partes não combinaram a jurisdição privada, a lide será julgada por um juiz estatal.  
+A jurisdição pública é exercida pelo Poder Judiciário (função típica). 
+ 
+ATENÇÃO: Existe jurisdição de modo atípico prestada pelo Poder Legislativo no processo de impeachment (Lei 
+1.079/50). 
+A decisão relativa ao impeachment não é atacável perante o Poder Judiciário. As intervenções judiciárias 
+somente são feitas no tocante à forma. 
+
+ 
+3 
+www.g7juridico.com.br 
+✔ No processo de impeachment, é o Congresso Nacional quem dá a última palavra sobre o tema. O STF 
+não se imiscui no julgamento de mérito. 
+ 
+O pressuposto para o exercício da jurisdição é a investidura. 
+No Brasil, existem 3 espécies de investidura na função jurisdicional: 
+● Investidura privada: convenção de arbitragem.  
+As partes podem, por convenção de arbitragem, nomear uma pessoa para julgar um conflito e dar a 
+última palavra sobre o tema. 
+Quando a pessoa é árbitro, ela não é juíza de direito, ou seja, ela julga apenas o caso para o qual 
+recebeu poderes. 
+ 
+● Por concurso público – Trata-se da forma natural de investidura no Poder Judiciário e começa em 1º 
+grau (salvo a justiça eleitoral – em que há designação temporária).  
+ 
+● Investidura por nomeação de natureza política (sem necessidade de concurso): é o caso do quinto 
+constitucional; do terço constitucional do STJ;  e dos Ministros do STF. Ordinariamente, a investidura 
+política se dá no âmbito dos tribunais de 2º grau e tribunais superiores. 
+ 
+Não há esse tipo de investidura no 1º grau de jurisdição! 
+ 
+A função jurisdicional é nacional, pois o poder de dizer o direito de forma definitiva advém da CF/1988.  
+✔ Por uma questão de organização interna, o Poder Judiciário é dividido em várias estruturas (poder 
+judiciário federal comum, federal trabalhista, federal militar, federal eleitoral, e justiça estadual). 
+✔ Entretanto, desde a EC 45/2004, pacificou-se o entendimento de que o caráter do poder judiciário é 
+nacional. 
+✔ A Lei Orgânica da Magistratura é aplicada a todos os juízes (federais e estaduais) - o CNJ é 
+constitucional e não viola o pacto federativo porque o Poder Judiciário é nacional e uno. 
+ 
+Características da jurisdição 
+De modo geral, são 5 características da jurisdição: 
+ 
+Definitividade: A única função que pode dar a última palavra a respeito de um tema é a jurisdição. 
+ 
+Substitutividade: a jurisdição somente exerce o seu poder se for necessário substituir a vontade das partes. 
+
+ 
+4 
+www.g7juridico.com.br 
+✔ Obs.: O professor destaca que, se após o trânsito em julgado da decisão judicial, as partes se entendem 
+e fazem um acordo, a substituição feita pela jurisdição não se aplica. 
+ 
+Inércia: como regra, o Poder Judiciário só age quando é provocado. 
+*As exceções foram vistas na aula 1. 
+ 
+Imparcialidade: a jurisdição pressupõe um julgamento imparcial.  
+O professor afirma que a aplicação prática da imparcialidade se encontra nos arts. 144 e 145 do CPC, que 
+tratam do impedimento e da suspeição do juiz. 
+Na lei de arbitragem, a partir do art. 13, há hipóteses de afastamento do árbitro. 
+ 
+Unidade: A jurisdição é nacional. 
+ 
+1.2. Competência 
+ 
+Conceito: A competência é a capacidade de dizer o direito, de modo definitivo, no caso concreto. 
+✔ Ao contrário da jurisdição, a competência não é genérica, pois todos os juízes possuem jurisdição, mas 
+apenas um possui competência para julgar determinado caso. 
+✔ A jurisdição é pressuposto da competência. 
+ 
+Traslatio iudici: 
+O CPC, no art. 64, §4º, prevê esse instituto. 
+ 
+CPC, art. 64, §4º: “Salvo decisão judicial em sentido contrário, conservar-se-ão os efeitos de decisão proferida 
+pelo juízo incompetente até que outra seja proferida, se for o caso, pelo juízo competente.” 
+ 
+Mesmo o juiz incompetente, em casos de urgência, pode atuar e proferir tutelas de urgência. Neste caso, a 
+competência é substituída pela jurisdição (Na urgência, cessa a competência). 
+Ex.: imagine que haja um caso urgente da Justiça do Trabalho, ocorrido no fim de semana, em cidade que não 
+possui plantão judiciário dessa justiça. Nesse caso, é possível procurar o plantão judiciário da justiça estadual 
+e pedir uma tutela de urgência. 
+ 
+1.3. Previsão normativa (arts. 16, 42 e 44 CPC):  
+
+ 
+5 
+www.g7juridico.com.br 
+Há regras de jurisdição e competência na CF/1988, nas constituições estaduais, leis federais (art. 22, I, CF), 
+tratados/convenções internacionais incorporados ao ordenamento jurídico brasileiro, e leis de organização 
+judiciária (federal e dos estados). 
+ 
+CPC, art. 16: “A jurisdição civil é exercida pelos juízes e pelos tribunais em todo o território nacional, conforme 
+as disposições deste Código.” 
+ 
+CF, art. 22, I: “Compete privativamente à União legislar sobre: 
+I - direito civil, comercial, penal, processual, eleitoral, agrário, marítimo, aeronáutico, espacial e do trabalho;” 
+ 
+CPC, art. 42: “As causas cíveis serão processadas e decididas pelo juiz nos limites de sua competência, 
+ressalvado às partes o direito de instituir juízo arbitral, na forma da lei.” 
+ 
+CPC, art. 44: “Obedecidos os limites estabelecidos pela Constituição Federal, a competência é determinada 
+pelas normas previstas neste Código ou em legislação especial, pelas normas de organização judiciária e, 
+ainda, no que couber, pelas constituições dos Estados.” 
+ 
+Bloco 2 
+ 
+2. Divisão 
+ 
+2.1. Jurisdição nacional (ou jurisdição internacional)  
+Primeiro, é necessário estudar se o Brasil tem jurisdição e pode julgar um determinado caso.  
+Exemplo: Houve um acidente de trânsito em Londres, envolvendo um belga e um grego. Neste caso, a 
+princípio, o fato não possui nenhuma relação com o Brasil e, portanto, o juiz brasileiro não possui jurisdição.  
+ 
+2.2. Competência interna (análise pressupõe a jurisdição) - A análise da competência interna pressupõe a 
+existência de jurisdição nacional sobre a matéria. 
+Se o Brasil puder julgar o caso, investiga-se a competência interna, ou seja, verifica-se quem, no Brasil, é 
+competente para julgar o caso. 
+ 
+3. Jurisdição nacional 
+ 
+3.1. Princípios/critérios de direito internacional 
+
+ 
+6 
+www.g7juridico.com.br 
+Os países, de um modo geral, são soberanos e escolhem o que querem julgar, mas isso segue um padrão 
+internacional.  
+ 
+Geralmente, os países escolhem o que vão julgar com base em alguns critérios de direito internacional: 
+ 
+a) Efetividade: em regra, os países escolhem julgar aquilo que eles são capazes de executar (no exemplo dado 
+anteriormente – acidente de trânsito entre dois estrangeiros ocorrido em Londres - o Brasil não teria meios 
+para executar uma eventual decisão). 
+ 
+b) Interesse: geralmente, os países escolhem julgar aquilo que lhes interessa, ainda que, eventualmente, não 
+consigam executar a decisão. 
+ 
+✔ Curiosidade: o Estado Espanhol estabelece a jurisdição do seu Estado para julgar qualquer crime 
+contra os direitos humanos, mesmo que não tenham sido cometidos na Espanha, ou contra seus 
+cidadãos. 
+ 
+c) Submissão (positiva - arts. 22, III) + (negativa -25 CPC) 
+Por esse critério, os países costuma respeitar a vontade das partes. Assim, mesmo que não haja jurisdição, o 
+Estado pode aceitá-la se as partes o nomearem para julgar o conflito. O inverso também se aplica, ou seja, se 
+o Estado possui jurisdição, ele também aceita a vontade das partes para excluí-la e, consequentemente, não 
+julgar o conflito. 
+✔ Em suma: O Estado respeita a vontade das partes na escolha (jurisdição positiva) ou exclusão da 
+jurisdição nacional (jurisdição negativa). 
+ 
+CPC, art. 22, III: “Compete, ainda, à autoridade judiciária brasileira processar e julgar as ações: 
+(...) 
+III - em que as partes, expressa ou tacitamente, se submeterem à jurisdição nacional. 
+ 
+CPC, art. 25: “Não compete à autoridade judiciária brasileira o processamento e o julgamento da ação quando 
+houver cláusula de eleição de foro exclusivo estrangeiro em contrato internacional, arguida pelo réu na 
+contestação. 
+§ 1º Não se aplica o disposto no caput às hipóteses de competência internacional exclusiva previstas neste 
+Capítulo. 
+§ 2º Aplica-se à hipótese do caput o art. 63, §§ 1º a 4º .” 
+
+ 
+7 
+www.g7juridico.com.br 
+ 
+3.2. Dois critérios (espécies) 
+ 
+a) Exclusiva (art. 23, CPC e art. 12, §1º da LINDB)  
+Por uma questão de soberania nacional e com base em critérios da efetividade e do interesse, o Brasil somente 
+reconhece sua própria jurisdição sobre o caso, excluindo qualquer outra. 
+Assim, em determinados conflitos, só o Brasil julga e não reconhece a sentença estrangeira. 
+ 
+CPC, art. 23: “Compete à autoridade judiciária brasileira, com exclusão de qualquer outra: 
+I - conhecer de ações relativas a imóveis situados no Brasil; 
+II - em matéria de sucessão hereditária, proceder à confirmação de testamento particular e ao inventário e à 
+partilha de bens situados no Brasil, ainda que o autor da herança seja de nacionalidade estrangeira ou tenha 
+domicílio fora do território nacional; 
+III - em divórcio, separação judicial ou dissolução de união estável, proceder à partilha de bens situados no 
+Brasil, ainda que o titular seja de nacionalidade estrangeira ou tenha domicílio fora do território nacional.” 
+ 
+LINDB, art. 12, §1º: “É competente a autoridade judiciária brasileira, quando for o réu domiciliado no Brasil ou 
+aqui tiver de ser cumprida a obrigação. 
+§ 1o  Só à autoridade judiciária brasileira compete conhecer das ações relativas a imóveis situados no Brasil.” 
+ 
+b) Concorrente (art. 21 e 22 do CPC e art. 12, caput, LINDB) 
+Diferentemente da jurisdição nacional exclusiva, o Brasil julga, mas aceita a jurisdição estrangeira. 
+ 
+CPC, arts. 21 e 22:  
+“Art. 21. Compete à autoridade judiciária brasileira processar e julgar as ações em que: 
+I - o réu, qualquer que seja a sua nacionalidade, estiver domiciliado no Brasil; 
+II - no Brasil tiver de ser cumprida a obrigação; 
+III - o fundamento seja fato ocorrido ou ato praticado no Brasil. 
+Parágrafo único. Para o fim do disposto no inciso I, considera-se domiciliada no Brasil a pessoa jurídica 
+estrangeira que nele tiver agência, filial ou sucursal. 
+  Art. 22. Compete, ainda, à autoridade judiciária brasileira processar e julgar as ações: 
+I - de alimentos, quando: 
+a) o credor tiver domicílio ou residência no Brasil; 
+
+ 
+8 
+www.g7juridico.com.br 
+b) o réu mantiver vínculos no Brasil, tais como posse ou propriedade de bens, recebimento de renda ou 
+obtenção de benefícios econômicos; 
+II - decorrentes de relações de consumo, quando o consumidor tiver domicílio ou residência no Brasil; 
+III - em que as partes, expressa ou tacitamente, se submeterem à jurisdição nacional.” 
+ 
+3.3. Jurisdição nacional exclusiva (art. 23, CPC) 
+ 
+a) Hipóteses (03) (cuidado com o art. 5º, XXXI, da CF) 
+O art. 23 do CPC cita três hipóteses de competência exclusiva do Brasil. Nestes casos, por questões 
+relacionadas à soberania nacional, à efetividade e ao interesse, o Brasil julga e não aceita que Estado 
+estrangeiro julgue. 
+ 
+São essas hipóteses: 
+1º) Ações sobre bem imóvel situado no Brasil. 
+Nesta hipótese, não importa se se trata de direito real ou obrigacional. Neste caso, vale o critério do interesse 
+e se trata de soberania nacional. 
+ 
+2º) Questões relacionadas à sucessão hereditária de bens situados no Brasil. 
+CPC, art. 23: “Compete à autoridade judiciária brasileira, com exclusão de qualquer outra: 
+I - conhecer de ações relativas a imóveis situados no Brasil; 
+II - em matéria de sucessão hereditária, proceder à confirmação de testamento particular e ao inventário e à 
+partilha de bens situados no Brasil, ainda que o autor da herança seja de nacionalidade estrangeira ou tenha 
+domicílio fora do território nacional; 
+III - em divórcio, separação judicial ou dissolução de união estável, proceder à partilha de bens situados no 
+Brasil, ainda que o titular seja de nacionalidade estrangeira ou tenha domicílio fora do território nacional.” 
+ 
+Cuidado! O art. 23, II, CPC deve ser analisado em consonância com o art. 5º, XXXI, CF.  
+ 
+CF, art. 5º, XXXI: “a sucessão de bens de estrangeiros situados no País será regulada pela lei brasileira em 
+benefício do cônjuge ou dos filhos brasileiros, sempre que não lhes seja mais favorável a lei pessoal do ‘de 
+cujus’.” 
+ 
+A regra do art. 5º, XXXI, CF, não é regra de jurisdição (como a do art. 23, II do CPC), é regra de 
+extraterritorialidade da lei estrangeira. Tal artigo preceitua que a lei aplicável à sucessão de bens de 
+
+ 
+9 
+www.g7juridico.com.br 
+estrangeiro no Brasil é a lei brasileira, salvo se a lei estrangeira for mais benéfica à prole brasileira. No caso de 
+ser aplicada a lei estrangeira (por ser mais benéfica), ela ainda será aplicada, obrigatoriamente, pelo juiz 
+brasileiro. 
+Exemplo: imagine que uma lei alemã disponha que todos os bens do alemão que estão situados fora da 
+Alemanha devem ser conferidos apenas aos seus filhos estrangeiros. Se o alemão morre e deixa dois filhos no 
+Brasil, o juiz brasileiro aplicará a lei alemã (porque ela mais benéfica). 
+ 
+3º) Em casos de divórcio/dissolução de sociedade de fato – Definição situados no Brasil ou partilha de bens 
+(ainda que os titulares sejam de nacionalidade estrangeira ou tenham domicílio fora do Brasil). 
+Por questão de soberania nacional, o Brasil entende que a divisão de bens (divórcio e separação) situados no 
+Brasil deve ser decidida por juiz brasileiro. 
+✔ Obs.: A jurisprudência do STJ tem relativizado o rigor desse dispositivo (art. 23, III), aplicando-o apenas 
+em caso de litígio.  
+ 
+b) litispendência (não há por conta da exclusividade): não há litispendência entre processos que tramitam 
+em jurisdições distintas, já que a litispendência se trata de instituto de direito interno. 
+ 
+c) critério de prevalência: sempre a brasileira (art. 964 CPC) 
+Na competência exclusiva, somente é válida a sentença brasileira. Isso ocorre porque o Brasil não reconhece, 
+nas hipóteses do art. 23 do CPC, a sentença estrangeira. Assim, não há a homologação pelo STJ. 
+ 
+CPC, art. 964: “Não será homologada a decisão estrangeira na hipótese de competência exclusiva da 
+autoridade judiciária brasileira. 
+Parágrafo único. O dispositivo também se aplica à concessão do exequatur à carta rogatória.” 
+ 
+3.4. Jurisdição nacional concorrente (art. 21 e art. 22 do CPC) 
+Diferentemente da jurisdição nacional exclusiva, o Brasil julga, mas aceita a jurisdição estrangeira. 
+ 
+a) Hipóteses: 
+São seis hipóteses previstas nos artigos 21 e 22, CPC, de jurisdição concorrente: 
+1º) Qualquer ação com réu domiciliado no Brasil (não importa a nacionalidade) – Neste caso, há um elemento 
+de conexão com o Brasil, qual seja, o domicílio do réu.  
+ 
+
+ 
+10 
+www.g7juridico.com.br 
+2º) Qualquer ação que tenha o Brasil como local de cumprimento da obrigação - Neste caso, o elemento de 
+conexão é que o Brasil será o local de cumprimento da obrigação. 
+Exemplo: Uma empresa da África do Sul faz um contrato com uma empresa da Austrália, estabelecendo que 
+haverá uma prestação de serviços no Brasil. Nesta situação, é possível que a ação seja intentada no Brasil ou 
+na Austrália/África do Sul. 
+ 
+3º) Quando o Brasil é o local em que ocorreu o ato/fato que originou a ação. 
+Exemplo: dois argentinos batem o carro em Florianópolis. Neste caso, eles podem ingressar com uma ação no 
+Brasil, mas também podem fazer isso na Argentina. 
+ 
+4º) Nas ações de alimentos em que o credor (alimentando) for domiciliado/residente no Brasil ou o devedor 
+(alimentante) tiver renda/bens/vínculo no Brasil.  
+✔ Na 1ª situação, o Brasil possui interesse em garantir a alimentação daquele que aqui reside. 
+✔ Na 2ª situação, com base no critério da efetividade, o Brasil possui meios de executar a decisão.  
+Exemplo 1: o filho japonês cobra alimentos do pai que mora no Brasil. O réu é domiciliado no Brasil e, 
+portanto, é possível intentar a ação aqui. 
+Exemplo 2: o filho mora no Brasil e quer cobrar alimentos do pai que mora no Japão. Neste caso, 
+também é possível intentar a ação aqui. Trata-se do princípio do interesse. 
+Obs.: Mesmo que o autor e/ou o réu não morem no Brasil, a ação ou a execução de alimentos pode 
+ser feita no Brasil se o alimentante tiver renda aqui. Exemplo: o pai e o filho moram no Japão, mas o 
+pai possui um imóvel no Brasil. Neste caso, o filho pode ingressar com a ação no Brasil e penhorar os 
+bens dele aqui.  
+ 
+5º) Ações que envolvam relação de consumo com consumidor domiciliado no Brasil. 
+✔ Essa regra surgiu, principalmente, por conta do comércio eletrônico, já que muitas empresas não têm 
+representação no Brasil. Assim sendo, em casos de relações de consumo, ainda que a empresa não 
+possua filial/representação no Brasil, é possível ingressar com a ação aqui. 
+ 
+6º) Eleição de jurisdição  
+As partes podem, por convenção, eleger a jurisdição brasileira. 
+ 
+b) Litispendência (não há por opção política - art. 24, CPC) 
+A litispendência se trata de instituto de direito interno (competência). 
+ 
+
+ 
+11 
+www.g7juridico.com.br 
+No âmbito da jurisdição internacional concorrente, não há a o efeito da litispendência. Veja o disposto no art. 
+24 do CPC. 
+ 
+CPC, art. 24: “A ação proposta perante tribunal estrangeiro não induz litispendência e não obsta a que a 
+autoridade judiciária brasileira conheça da mesma causa e das que lhe são conexas, ressalvadas as disposições 
+em contrário de tratados internacionais e acordos bilaterais em vigor no Brasil.  
+Parágrafo único. A pendência de causa perante a jurisdição brasileira não impede a homologação de sentença 
+judicial estrangeira quando exigida para produzir efeitos no Brasil.” 
+ 
+Exemplo: No caso de um acidente de trânsito entre dois argentinos em Balneário Camboriú, imagine que uma 
+das partes ingresse com a ação no Brasil e a outra ingresse com a ação na Argentina. As ações têm a mesma 
+causa, o mesmo pedido e as mesmas partes. Neste caso, não há extinção de processo por litispendência. 
+ 
+c) critério de prevalência: primeira coisa julgada 
+Em caso de julgamento improcedente num país e procedente em outro, prevalece a primeira decisão que 
+transitar em julgado. 
+ 
+Atenção: A decisão estrangeira transita em julgado no Brasil quando homologada pelo STJ. A decisão brasileira 
+transita em julgado quando não for mais possível a interposição de recursos. 
+Exemplo: No caso do acidente de trânsito entre dois argentinos em Balneário Camboriú, uma das partes 
+ingressou com a ação no Brasil e a outra ingressou com a ação na Argentina. As ações têm a mesma causa, o 
+mesmo pedido e as mesmas partes. Como não há litispendência, valerá a ação que transitar em julgado 
+primeiro. Assim, imagine que a ação argentina transitou em julgado primeiro e a parte homologou a decisão 
+no STJ. Neste caso, a sentença argentina será a válida e a ação no Brasil será extinta. 
+Se, por outro lado, a decisão judicial brasileira transitar em julgado primeiro, o STJ não homologará a decisão 
+judicial argentina. 
+ 
+Em suma: Para verificar a jurisdição, é necessário, primeiramente, encaixar o caso em uma das nove hipóteses 
+citadas pelo professor (3 exclusivas e 6 concorrentes). Se o caso não se encaixar em nenhuma dessas nove 
+hipóteses, o Brasil não julga o caso. 
+ 
+Bloco 3 
+4. Competência interna 
+Só se fala em competência se o Brasil tiver jurisdição para o caso.  
+
+ 
+12 
+www.g7juridico.com.br 
+ 
+4.1. Critérios (organização judiciária na CF) 
+Há quatro critérios usados pelo Brasil para definir a competência interna e eles devem ser analisados na ordem 
+passada pelo professor, a qual será estudada a seguir. 
+4.1.1. Hierárquico ou funcional (ratione personae principalmente) 
+ 
+4.1.2. Material (ratione materiae ou ratione personae) 
+ 
+4.1.3. Valorativa 
+ 
+4.1.4. Territorial (ratione loci) 
+ 
+Atenção: se, ao final da análise sobre a competência interna, restar mais de um juiz competente, é necessário 
+fazer a distribuição (art. 284 do CPC). 
+CPC, art. 284: “Todos os processos estão sujeitos a registro, devendo ser distribuídos onde houver mais de um 
+juiz.” 
+ 
+4.1.1. Hierárquico e/ou funcional  
+O critério hierárquico trabalha com três hipóteses de incidência e, se uma delas estiver presente, já há a 
+definição do juízo competente e não é necessário analisar os próximos critérios. 
+ 
+a) Ações originárias (arts. 102, I, 105, I, 108, I, 114, V, CF, bem como as Constituições Estaduais) (CNJ/CNMP: 
+STF ADI 4412 e art. 106 RI CNJ) 
+Determinadas ações cíveis não começam em primeira instância. Nestes casos, a ação já é ajuizada no tribunal 
+superior (ações originárias). 
+Para saber se uma ação é originária e, portanto, se deve ser intentada diretamente no Tribunal, é necessário 
+analisar os arts. 102, I (STF); 105, I (STJ); 108, I (TRF); e 114, V (TRT), da CF/1988 e os dispositivos das 
+constituições estaduais que versam sobre o tema (TJ). 
+ 
+Observação: O art. 102, I, “r” da CRFB/88 trata das ações contra o CNJ e CNMP. 
+Na  ADI 4412, o STF pacificou o entendimento, de forma que atualmente qualquer procedimento contra o CNJ 
+ou o CNMP serão julgados pelo STF, desde que tenha relação com as funções constitucionais dos dois 
+conselhos. 
+ 
+Nessa ADI, o STF pronunciou-se acerca da constitucionalidade do art. 106 do Regimento Interno do CNJ.  
+
+ 
+13 
+www.g7juridico.com.br 
+RI, CNJ, art. 106: “O CNJ determinará à autoridade recalcitrante, sob as cominações do disposto no artigo 
+anterior, o imediato cumprimento de decisão ou ato seu, quando impugnado perante outro juízo que não o 
+Supremo Tribunal Federal.” 
+ 
+b) Foros privilegiados (ratione personae) (só no MS, HD e MI) (arts. 102, I, “d” e “q” 105, I, “b” e “h”, 108, I, 
+“c”, 114, IV da CF + CEstaduais) (súmulas 624/STF e 41/STJ) 
+ 
+Em virtude do status da pessoa/autoridade, o legislador brasileiro, em alguns tipos de ações, estabelece o foro 
+privilegiado. 
+ 
+No âmbito penal, o professor destaca que as hipóteses de foro privilegiado são mais amplas. No âmbito cível, 
+as hipóteses são restritas, uma vez que só existe o foro privilegiado no mandado de segurança, habeas data e 
+mandado de injunção. 
+ 
+No juízo cível, algumas autoridades têm foro privilegiado em razão da função que ocupam.  
+ 
+CF, art. 102, I, “d” e “q”: “Compete ao Supremo Tribunal Federal, precipuamente, a guarda da Constituição, 
+cabendo-lhe: 
+I – processar e julgar, originariamente: 
+(...) d) o habeas corpus , sendo paciente qualquer das pessoas referidas nas alíneas anteriores; o mandado de 
+segurança e o habeas data contra atos do Presidente da República, das Mesas da Câmara dos Deputados e do 
+Senado Federal, do Tribunal de Contas da União, do Procurador-Geral da República e do próprio Supremo 
+Tribunal Federal; 
+(...) 
+q) o mandado de injunção, quando a elaboração da norma regulamentadora for atribuição do Presidente da 
+República, do Congresso Nacional, da Câmara dos Deputados, do Senado Federal, das Mesas de uma dessas 
+Casas Legislativas, do Tribunal de Contas da União, de um dos Tribunais Superiores, ou do próprio Supremo 
+Tribunal Federal;” 
+ 
+CF, art. 105, I, “b” e “h”: “ Compete ao Superior Tribunal de Justiça: 
+I – processar e julgar, originariamente: 
+(...) 
+b) os mandados de segurança e os habeas data contra ato de Ministro de Estado, dos Comandantes da 
+Marinha, do Exército e da Aeronáutica ou do próprio Tribunal; 
+
+ 
+14 
+www.g7juridico.com.br 
+(...) 
+h) o mandado de injunção, quando a elaboração da norma regulamentadora for atribuição de órgão, entidade 
+ou autoridade federal, da administração direta ou indireta, excetuados os casos de competência do Supremo 
+Tribunal Federal e dos órgãos da Justiça Militar, da Justiça Eleitoral, da Justiça do Trabalho e da Justiça 
+Federal;” 
+ 
+CF, art. 108, I: “Compete aos Tribunais Regionais Federais: 
+I - processar e julgar, originariamente: 
+(...) 
+c) os mandados de segurança e os habeas data contra ato do próprio Tribunal ou de juiz federal; 
+(...) 
+ 
+CF, art. 114, IV: “Compete à Justiça do Trabalho processar e julgar:       
+(...) 
+IV - os mandados de segurança, habeas corpus e habeas data , quando o ato questionado envolver matéria 
+sujeita à sua jurisdição;” 
+ 
+Observações: 
+1ª)  Regra mnemônica: TOP julga TOP. 
+Quem julga os writs contra o ato da autoridade é o órgão do Poder Judiciário de mesmo escalonamento 
+hierárquico. 
+Exemplo 1: O STF (Top do Poder Judiciário) julga os writs constitucionais impetrados contra o Presidente da 
+República (Top do Poder Executivo), contra as Mesas da Câmara e do Senado (Tops do Poder Legislativo) e 
+contra o próprio STF (quando for cabível). 
+Mandado de segurança impetrado em face de atos dos ministros do STF são de competência para do STF. 
+ 
+Exemplo 2: Os writs constitucionais impetrados contra os ministros de Estado (sub-top do Poder Executivo) 
+são julgados pelo STJ (sub-top do Poder Judiciário). O STJ também julga os writs constitucionais impetrados 
+contra o próprio STJ. 
+ 
+Exemplo 3: O governador do estado (Top do Poder Executivo estadual) e a Mesa da Assembleia Legislativa 
+(Top do legislativo estadual) são julgados pelo TJ (Top do Poder Judiciário estadual). O TJ também julga os 
+writs constitucionais impetrados contra o próprio TJ. 
+ 
+
+ 
+15 
+www.g7juridico.com.br 
+Súmula 624, STF: “Não compete ao Supremo Tribunal Federal conhecer originariamente de mandado de 
+segurança contra atos de outros tribunais.” 
+ 
+Súmula 41 do STJ: “O Superior Tribunal de Justiça não tem competência para processar e julgar, 
+originariamente, mandado de segurança contra ato de outros tribunais ou dos respectivos órgãos.” 
+ 
+Exceção à regra: MS contra juiz de 1ª instância (estadual) é julgado no TJ (e federal é no TRF). 
+ 
+2ª) Na área cível, só existe foro privilegiado em casos de writs constitucionais (MS, HD e MI). Para todas as 
+demais ações, o foro é em 1ª instância. 
+ 
+c) Prevenção (arts. 58, 61, 299, 676, 683, 914 §1°, CPC) (286 CPC) 
+Toda a vez que já houver uma ação acessória ou conexa antecedente a ação que vai ser proposta, haverá 
+prevenção. 
+Exemplo: Embargos à execução fiscal contra ato do juiz de 3ª vara federal de XXX. Neste caso, quem julga os 
+embargos de terceiro é o mesmo juízo. 
+ 
+CPC, art. 61: “A ação acessória será proposta no juízo competente para a ação principal.” 
+ 
+CPC, art. 286: “Serão distribuídas por dependência as causas de qualquer natureza: 
+I - quando se relacionarem, por conexão ou continência, com outra já ajuizada; 
+II - quando, tendo sido extinto o processo sem resolução de mérito, for reiterado o pedido, ainda que em 
+litisconsórcio com outros autores ou que sejam parcialmente alterados os réus da demanda; 
+III - quando houver ajuizamento de ações nos termos do art. 55, § 3o, ao juízo prevento. (...)” 
+ 
+Em suma: o critério funcional hierárquico ocorrerá quando estiver presente uma das três hipóteses vistas 
+anteriormente (a, b ou c). 
+ 
+Se não for o caso das três hipóteses anteriores, é possível tirar duas conclusões: 
+1ª) A ação tramitará em 1ª instância. 
+2ª) A distribuição será livre (caso haja mais de um juiz competente). 
+ 
+Bloco 4 
+4.1.2. Material (ratione materiae ou ratione personae) 
+
+ 
+16 
+www.g7juridico.com.br 
+Antes de mais nada, é importante ressaltar que só se procede à análise do critério material se a resposta para 
+o critério funcional/hierárquico for negativa. 
+ 
+O critério material serve para definir qual é o órgão da justiça cível com competência para cada caso. Assim, a 
+justiça brasileira é una, mas é dividida por ramos, conforme a matéria.  
+A análise do critério material é feita na seguinte ordem e por exclusão: justiça eleitoral, justiça do trabalho, 
+justiça federal e justiça estadual. 
+ 
+Obs.: Costuma-se chamar a justiça eleitoral e a justiça do trabalho de justiças (federais) especiais. As justiças 
+federal e estadual são chamadas de justiça comum, pois podem julgar qualquer assunto. 
+ 
+a) Justiça Eleitoral (art. 121, CF + Código Eleitoral) (matéria/ c. causa de pedir) 
+A Justiça Eleitoral tem a previsão constitucional de competência no art. 121. 
+ 
+CF, art. 121: “Lei complementar disporá sobre a organização e competência dos tribunais, dos juízes de direito 
+e das juntas eleitorais. (...).” 
+ 
+A Lei complementar citada no art. 121, “caput”, CF, é o Código Eleitoral (lei ordinária), o qual foi recepcionado 
+pela CF/1988 como Lei Complementar. 
+ 
+✔ Na área cível, o que define a competência da justiça eleitoral é a sua causa de pedir.  
+ 
+A Justiça Eleitoral julga, na área cível, assuntos relacionados a sufrágio e a questões político-partidárias. 
+ 
+i) Sufrágio (AIRC; AIJE; RCED, AIME, etc): é qualquer tipo de consulta popular. Os três grandes exemplos são 
+as eleições, o plebiscito e o referendo. 
+AIRC = ação de impugnação de registro de candidatura. 
+AIJE = ação de investigação judicial eleitoral. 
+RCED =  Recurso contra a expedição de diploma. 
+AIME = ação de impugnação de mandato eletivo. 
+ 
+ii) Questões político-partidárias: são aquelas relacionadas aos partidos políticos, como, por exemplo, 
+fidelidade partidária, expulsão de membro de partido etc. 
+ 
+
+ 
+17 
+www.g7juridico.com.br 
+Atenção: de acordo com a Lei das Eleições (art. 105-A, Lei 9.504/97), a Justiça Eleitoral não tem competência 
+para apreciar a Ação Civil Pública. 
+ 
+Lei 9.504/97, art. 105-A: “Em matéria eleitoral, não são aplicáveis os procedimentos previstos na Lei no 7.347, 
+de 24 de julho de 1985.” 
+ 
+Questão: à medida em que o art. 105-A da Lei 9.504/97 veda o uso da ACP na justiça eleitoral, não estaria o 
+MP impedido de instaurar inquéritos civis em ações da justiça eleitoral que não sejam a ACP? 
+A jurisprudência entende, de forma pacífica, que não existe problema na instauração de inquéritos civis em 
+matéria eleitoral pelo MP.  
+ 
+✔ Existe, no STF, a ADI 4352 que versa sobre a questão (inconstitucionalidade do art. 105-A, Lei 
+9.504/97), mas ela, segundo o professor, “não deu em nada”. 
+ 
+b) Justiça do Trabalho (art. 114 CF) (s. 736 STF) (matéria/causa de pedir) 
+A Justiça do Trabalho também tem a competência baseada em sua matéria/causa de pedir. 
+ 
+Súmula 736, STF: “Compete à justiça do trabalho julgar as ações que tenham como causa de pedir o 
+descumprimento de normas trabalhistas relativas à segurança, higiene e saúde dos trabalhadores.” 
+ 
+O art. 114 da CF disciplina a competência da Justiça do Trabalho e traz vários dispositivos que foram 
+acrescentados pela EC nº 45/2004, a qual ampliou a competência desse ramo da justiça. 
+ 
+Incisos do art. 114 da CF que merecem maior destaque (incisos I, II, III, VI e IX): 
+I) Relação de trabalho (ADI 3395 e 3684) (temporários – STF/Recl. 7.126) (comissionados – STF/Rcl 7.039 e 
+STJ/CC Edcl. 184.085/SP) (Tema 1143: “A Justiça Comum é competente para julgar ação ajuizada por servidor 
+celetista contra o Poder Público, em que se pleiteia parcela de natureza administrativa”)  
+ 
+O inciso I, art. 114, CF, preceitua que compete à Justiça do Trabalho processar e julgar, inclusive, as ações 
+oriundas de trabalho dos empregados da administração pública direta e indireta da União, dos estados, do 
+Distrito Federal e dos municípios. 
+ 
+CF, art. 114, I:“Compete à Justiça do Trabalho processar e julgar:     
+
+ 
+18 
+www.g7juridico.com.br 
+I as ações oriundas da relação de trabalho, abrangidos os entes de direito público externo e da administração 
+pública direta e indireta da União, dos Estados, do Distrito Federal e dos Municípios;    (Incluído pela Emenda 
+Constitucional nº 45, de 2004)” 
+ 
+O STF, a partir das ADIs 3.395 e 3.684, decidiu conforme a Constituição e, sem redução de texto, consolidou o 
+entendimento de que quem julga a relação de trabalho é a Justiça do Trabalho, mas apenas se o vínculo 
+existente entre o trabalhador e o empregador for regido pela CLT (empregado público). 
+✔ Assim, se o que rege a relação de trabalho é a CLT, a ação é da Justiça do Trabalho, seja para 
+empregado privado, seja para o empregado público. Agora se o funcionário público é estatutário, a 
+relação é de Direito Administrativo e quem julga os conflitos é a justiça comum (federal ou estadual, 
+a depender do caso). 
+ 
+Atenção: no caso de pessoas que ocupam cargo temporário, o vínculo não é celetista, pois o vínculo é de 
+Direito Administrativo,  já que ele decorre de autorização feita pela própria CF/1988 e, por esse motivo, as 
+ações são julgadas pela justiça comum (Recl. 7.126) 
+ 
+Comissionados são pessoas que, muitas vezes, não são servidores públicos e são contratadas para cargos de 
+confiança. 
+O professor destaca que quem julga a ação do comissionado (não servidor de carreira) contra o empregador 
+é a justiça comum. 
+ 
+O STJ julgou o Tema 1143: 
+Tema 1143: “A Justiça Comum é competente para julgar ação ajuizada por servidor celetista contra o Poder 
+Público, em que se pleiteia parcela de natureza administrativa” 
+ 
+Bloco 5 
+ 
+II) direito à greve do servidor (STF, MI 670 e ARE 654.432) (STF RE 846.854 - guardas municipais e celetistas 
+de PJDP) – “A justiça comum, federal ou estadual, é competente para julgar a abusividade de greve de 
+servidores públicos celetistas da Administração pública direta, autarquias e fundações de direito público” 
+ 
+O STF já decidiu que, com exceção de servidores da segurança pública, existe direito de greve de servidor 
+público. 
+
+ 
+19 
+www.g7juridico.com.br 
+Em tese, o empregado público tem direito à greve e ela seria julgada na justiça do trabalho. O funcionário 
+público teria a greve julgada pela justiça comum. 
+ 
+✔ Observação: o MI 670 reconheceu a possibilidade de greve de alguns servidores públicos, sendo 
+aplicada a Lei 7.783/1989 (direito de greve na iniciativa privada). 
+✔ Posteriormente, no julgamento do ARE 654.432, entendeu que servidores públicos relacionados à 
+segurança pública não podem fazer greve. 
+ 
+Atenção: O STF, no julgamento do RE 846.854, entendeu que, em se tratando de pessoa jurídica de direito 
+público cujos agentes façam greve, está presente uma questão relacionada à administração pública e ao 
+serviço público como um todo e, consequentemente, não importa o vínculo existente, já que todas as ações 
+são julgadas pela justiça comum (e não pela justiça do trabalho). 
+ 
+Em conclusão: assuntos relacionados à questão trabalhista do servidor contra a Administração seguem a regra 
+geral do inciso I (estatutário na justiça comum; celetista na trabalhista). Em relação ao direito à greve, se se 
+tratar de servidor lato (empregado ou funcionário público) de administração direta, autarquias ou fundações 
+públicas, a regra a ser seguida é a justiça comum. 
+ 
+Questão: Quem julga a greve de servidor púbico? 
+O professor sempre defendeu que o mesmo entendimento do inciso I (art. 114, CF) seria aplicado ao inciso II, 
+ou seja, a Justiça do Trabalho julgaria as ações que envolvem o direito de greve de empregados (privados ou 
+públicos) regidos pela CLT; bem como a justiça comum julgaria as ações de servidores estatutários. 
+ 
+CF, art. 114, II: “Compete à Justiça do Trabalho processar e julgar:     
+(...) 
+II as ações que envolvam exercício do direito de greve;    (Incluído pela Emenda Constitucional nº 45, de 2004)” 
+ 
+III) direito sindical (segue a ADI 3395 e ARE 654.432) 
+Neste caso, segue-se o mesmo entendimento do inciso I do art. 114 da CF. Assim sendo, se a discussão 
+envolver sindicatos de celetistas (empregados públicos ou privados), a questão será resolvida pela justiça do 
+trabalho. Se a discussão envolver ocupantes de cargo estatutário, a demanda será julgada na justiça comum. 
+ 
+CF, art. 114, III: “Compete à Justiça do Trabalho processar e julgar:     
+(...) 
+
+ 
+20 
+www.g7juridico.com.br 
+III as ações sobre representação sindical, entre sindicatos, entre sindicatos e trabalhadores, e entre sindicatos 
+e empregadores;   (Incluído pela Emenda Constitucional nº 45, de 2004)” 
+ 
+VI) indenizações decorrentes da relação de trabalho  
+ 
+CF, art. 114, VI: “Compete à Justiça do Trabalho processar e julgar:     
+(...) 
+VI - as ações de indenização por dano moral ou patrimonial, decorrentes da relação de trabalho;   (Incluído 
+pela Emenda Constitucional nº 45, de 2004)” 
+ 
+Em tese, as indenizações decorrentes da relação de trabalho são julgadas na justiça do trabalho. 
+ 
+- Assédio moral e sexual (segue a ADI 3395 e 3684) 
+Obs.: Basicamente, são de competência da Justiça trabalhista, sendo o trabalhador celetista, as indenizações 
+por: 
+1º) assédio moral: é o uso da relação hierárquica para humilhar o empregado.  
+2º) assédio sexual: é a exigência, sob pena de sanções, de favores sexuais em virtude de uma relação de 
+subordinação.  
+ 
+Exemplo 1: Caso de assédio moral derivada da relação de trabalho que envolve empregado privado ou 
+empregado público celetista será julgado na justiça do trabalho. 
+Exemplo 2: Caso de assédio sexual dentro da repartição que envolve servidor público estatutário é julgado na 
+justiça comum.  
+ 
+- Acidente do trabalho contra empregador (SV 22 STF) (≠ ação acidentária típica x previ) 
+Obs.: Quando ocorre um acidente de trabalho, a vítima pode exercitar duas pretensões: 
+1ª) Pretensão contra o empregador, requerendo uma indenização. Neste caso, a competência para 
+julgamento vai variar de acordo com o vínculo com o empregador (celetista ou estatutário). 
+ 
+Súmula Vinculante 22: “A Justiça do Trabalho é competente para processar e julgar as ações de indenização 
+por danos morais e patrimoniais decorrentes de acidente de trabalho propostas por empregado contra 
+empregador, inclusive aquelas que ainda não possuíam sentença de mérito em primeiro grau quando da 
+promulgação da Emenda Constitucional 45/2004.” 
+ 
+
+ 
+21 
+www.g7juridico.com.br 
+2ª) Pretensão exercida contra o INSS, requerendo um benefício acidentário. Neste caso, a competência para 
+julgar essa ação é da justiça estadual, pois se trata de exceção do art. 109, I da CF. 
+✔ A ação acidentária típica, que é aquela ajuizada pelo segurado contra o órgão previdenciário por conta 
+de acidente previdenciário, é julgada pela justiça estadual (a despeito de o réu ser o INSS). 
+ 
+Exemplo  1: um funcionário público celetista caiu da escada. Neste caso, ele processará a prefeitura na justiça 
+do trabalho. Mas ele ingressará com uma ação contra o INSS na justiça estadual, pois ficou inválido. 
+ 
+Exemplo  2: um funcionário público federal caiu da escada. Neste caso, ele processará a União na justiça 
+federal. Entretanto, como ele ficou inválido, ingressará com uma ação contra o instituto de previdência dele 
+e isso será feito na justiça estadual (benefício acidentário). 
+ 
+Obs.: Cuidado com o INSS (autarquia federal). Se a ação for acidentária típica, a ação tramitará na justiça 
+estadual. 
+ 
+IX) residual – outras causas decorrentes da relação de trabalho (SV 23 – Possessória) (reintegração de posse 
+de bem dado em comodato pelo término da relação de trabalho) (etc.)  
+ 
+SV 23: “A Justiça do Trabalho é competente para processar e julgar ação possessória ajuizada em decorrência 
+do exercício do direito de greve pelos trabalhadores da iniciativa privada.” 
+ 
+Trata-se de hipótese de competência residual, conforme previsto no art. 114, IX, CF, a qual abrange qualquer 
+tipo de ação que se dê em virtude da relação trabalhista (CLT). 
+ 
+CF, art. 114, IX: “Compete à Justiça do Trabalho processar e julgar:     
+(...) 
+IX outras controvérsias decorrentes da relação de trabalho, na forma da lei.  (Incluído pela Emenda 
+Constitucional nº 45, de 2004)” 
+ 
+Ex.: ação de reintegração de posse para retomada de coisa dada em comodato no momento do término da 
+relação trabalhista. Neste caso, o fundamento da retomada é o fim da relação de trabalho e, por esse motivo, 
+ela é julgada na justiça do trabalho. 

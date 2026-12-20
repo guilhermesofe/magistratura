@@ -1,0 +1,1087 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+DISCIPLINAS COMPLEMENTARES 
+DIREITO PROCESSUAL COLETIVO 
+EDILSON VITORELLI 
+AULA 7 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário  
+(finalizando) Tema: processo estrutural 
+ 
+Tema: Ação popular 
+1. Introdução  
+2. Ação popular: previsão constitucional 
+3. Lei da ação popular 
+ 
+Tema: Mandado de segurança coletivo 
+1. Mandado de segurança coletivo 
+2. Lei 12.016/09 
+ 
+Tema: Mandado de Injunção Coletivo 
+1. Peculiaridades do mandado de injunção coletivo 
+ 
+Tema: Habeas corpus coletivo 
+1. Habeas corpus coletivo 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+Tema: processo estrutural 
+ 
+ 
+ 
+Características 
+● Lógica cíclica  
+● Plano com metas específicas para que haja finalização do processo ao concretizar essas metas do plano original  
+● Flexibilidade procedimental decorrente da mutabilidade do objeto litigioso; 
+● Busca do consenso, juiz como um political powerbroker (Colin Diver) 
+● Atuação prolongada e busca de melhorias incrementais 
+● Intensa atuação do Supremo Tribunal Federal x Colômbia x EUA  
+- Brasil: o lócus de processo coletivo estrutural não é necessariamente o STF. Há processos por ACPs em primeiro 
+grau. No STF há atuação por ADPF e se deu de maneira incidental (surgiu do interesse da corte no tema) 
+- Colômbia: a corte constitucional é o lócus do processo estrutural  
+- EUA: A suprema corte não tem atuado diretamente, existindo processos em primeiro grau  
+ 
+● Obs. ainda que o termo seja algo recente no Brasil, muitos magistrados já praticavam esse processo, ainda que 
+sem usar o termo específico. Portanto, a prática antecedeu a teorização  
+● Críticas: 
+- Processo sendo utilizado para intervenção em políticas públicas  
+- O processo estrutural é um método, sendo instituto de direito processual, para se realizar uma alteração 
+prospectiva, gradual e duradoura em uma realidade.  
+- Portanto não é sinônimo de intervenção em políticas públicas, ainda que bem aplicável a estas situações. Assim, 
+a crítica acima é superada 
+- Outro problema é o da capacidade institucional: judiciário não seria o órgão mais apropriado para realizar esse 
+tipo de transformação. Resposta: não se espera que o Poder Judiciário faça algo, mas apenas fomente, 
+acompanhe e monitore 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+- A terceira crítica seria de que o processo estrutural fomentaria processos muito longos para os quais o Judiciário 
+não tem capacidade operacional. Ainda que válida, essa crítica deve ser resolvida pelo Judiciário 
+- Por fim, a última crítica: atuação do STF; o processo estrutural não é exclusivo do STF; o Professor entende que 
+como as ADPFs atingiram uma amplitude tão grande de temas, que o STF deve decidir sua própria pauta de 
+atuação estrutural para limitar esse âmbito de atuação no tema; a própria amplitude das ADPFs estruturais acaba 
+por ser prejudiciais, já que esse aspecto acaba por prejudicar a definição de meios concretos de resolução dos 
+problemas; ex. litígio para tratar das pessoas em situação de rua é um bom tema, mas deve ser tratado em ACP 
+local  
+ 
+O PL abaixo representa um consenso doutrinário sobre o processo estrutural, podendo ser um bom ponto de partida para 
+o estudo do tema  
+ 
+O PL 3/2025: Identificação e processamento do caso: 
+Art. 1º Esta lei disciplina as ações civis públicas destinadas a lidar com problemas estruturais. 
+§ 1º Os problemas estruturais são aqueles que não permitem solução adequada pelas técnicas tradicionais do processo 
+comum, individual ou coletivo, e que se caracterizam por elementos como: 
+I - multipolaridade; 
+II - impacto social; 
+III - prospectividade; 
+IV - natureza incrementada e duradoura das intervenções necessárias; 
+V - complexidade; 
+VI - existência de situação grave de contínua e permanente irregularidade, por ação ou omissão; e 
+VII - intervenção no modo de atuação de instituição pública ou privada. 
+§ 2º O processo estrutural regula-se pelas disposições da Lei nº 7.347, de 24 de julho de 1985, e, supletiva e 
+subsidiariamente, pela Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil). 
+§ 3º As providências estruturais também podem ser definidas em compromisso de ajustamento de conduta e outros 
+mecanismos de autocomposição coletiva, aplicando-se, no que couber, o disposto nesta lei. 
+ 
+Procedimento 
+Art. 5º O autor indicará, na petição inicial, o caráter estrutural do litígio, apresentando a descrição do caso, bem como os 
+subsídios técnicos de que dispuser. 
+§ 1º Ao apreciar a petição inicial, o juiz poderá: 
+I - determinar que o autor a emende, sob pena de extinção do processo sem resolução do mérito; 
+II - rejeitar liminarmente o caráter estrutural do processo, determinando o seu prosseguimento pelo procedimento 
+adequado; ou 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+III - determinar a citação do réu e, se for o caso, a intimação de terceiros que possam contribuir para a análise do caráter 
+estrutural do processo. 
+§ 2º O réu será citado para, no prazo nunca inferior a 15 (quinze) dias nem superior a 30 (trinta) dias, manifestar-se sobre 
+o caráter estrutural do processo, não incidindo a preclusão sobre as demais questões suscitadas pelo autor. 
+ 
+ 
+Institucionalização do processo estrutural 
+Art. 4º O juiz poderá, fundamentadamente, solicitar ao Tribunal, entre outras providências: 
+I - designação de outros juízes para que o processo seja conduzido e julgado, em primeiro grau de jurisdição, de forma 
+colegiada; e 
+II - disponibilização de recursos humanos e materiais adequados às necessidades específicas do processo estrutural, para 
+auxiliar, entre outras atividades, na convocação de interessados, obtenção e análise da prova e efetivação das decisões 
+provisórias e definitivas. 
+§ 1º As partes e os demais interessados que participam do processo estrutural podem solicitar ao juiz a adoção das 
+providências a que alude o caput. 
+§ 2º Os tribunais, no âmbito de suas competências, expedirão normas regulamentando a composição do colegiado a que 
+se refere o caput e os procedimentos a serem adotados para seu funcionamento. 
+● Diante da complexidade do processo estrutural, é necessário que o problema seja abordado pela instituição, e 
+não apenas por um juiz (“que deu azar” de pegar o processo) 
+● O PL prevê uma espécie de colegiado de primeiro grau para isso  
+ 
+Art. 13. O Conselho Nacional de Justiça e o Conselho Nacional do Ministério Público criarão: 
+I - base de dados, de acesso público, de acordos e processos estruturais, finalizados e em andamento, com disponibilização 
+das principais peças processuais e de sumários em linguagem simples; e 
+II - mecanismos e índices próprios para a avaliação da atividade prestada por magistrados e membros do Ministério 
+Público em processos estruturais, de modo a reconhecer a complexidade e o trabalho adicional que eles representam. 
+§ 1º O juiz, diante da complexidade da causa, poderá ser desonerado, total ou parcialmente, dos demais feitos de sua 
+competência, a critério da autoridade competente, sem prejuízo da promoção de outras estratégias de apoio institucional. 
+§ 2º Os tribunais poderão estabelecer órgão de acompanhamento e apoio ao juiz na condução do processo estrutural. 
+§ 3 º O disposto neste artigo aplica-se, no que couber, ao Ministério Público, à Defensoria Pública e à Advocacia Pública. 
+● Obs. recomendação 163/25 CNJ e recomendação CN CNMP 5/25 
+ 
+Técnicas de condução do processo estrutural: primeira vertente – consenso e participação 
+Art. 2º São normas fundamentais do processo estrutural: 
+I - prevenção e resolução consensual dos litígios estruturais, judicial ou extrajudicialmente; 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+III - diálogo entre o juiz, as partes e os demais interessados, inclusive os potencialmente impactados pela decisão, para a 
+construção de um contraditório efetivo na busca da solução plural e adequada; 
+IV - participação dos grupos impactados, mediante a realização de consultas e audiências públicas e outras formas de 
+participação direta e indireta; 
+XI - boa-fé e cooperação. 
+● Note que não se defende o incremento de poderes do juiz   
+ 
+Segunda vertente – consideração da complexidade do litígio 
+Art. 2º São normas fundamentais do processo estrutural: 
+II - primazia de técnicas que compatibilizem a tutela efetiva do direito 
+com as capacidades institucionais e as atribuições dos poderes e dos agentes tomadores de decisão; 
+VI - consideração dos regramentos e dos impactos orçamentários e 
+financeiros decorrentes das medidas estruturais; 
+VIII - tratamento isonômico dos indivíduos pertencentes aos grupos 
+impactados; 
+IX - ênfase em medidas prospectivas, mediante elaboração de planos com objeto, metas, indicadores e cronogramas 
+definidos, com implementação em prazo razoável; 
+ 
+Terceira vertente – efetividade 
+Art. 2º São normas fundamentais do processo estrutural: 
+IX - ênfase em medidas prospectivas, mediante elaboração de planos com objeto, metas, indicadores e cronogramas 
+definidos, com implementação em prazo razoável; 
+Art. 7º O acordo ou a decisão judicial que atribuir caráter estrutural ao processo especificará o objeto da atuação 
+estrutural sobre a qual recairá a atividade processual. 
+§ 1º O objeto da atuação estrutural deve ser específico e, uma vez definido, pode ser alterado apenas mediante acordo 
+entre as partes, homologado pelo juiz. 
+§ 2º Observado o disposto no § 1º, as metas e indicadores da atuação estrutural podem ser alterados pelas partes, de 
+comum acordo, ou por decisão judicial, com base em fatos supervenientes, em novas informações ou em diagnósticos 
+que se tornem conhecidos no curso do processo, observado o procedimento previsto no art. 6º desta Lei. 
+ 
+Quarta vertente – flexibilidade procedimental 
+Inflexibilidade não é sinônimo de segurança.  
+O que gera segurança é previsibilidade, que está assegurada pela participação ampla (primeira vertente). 
+Art. 2º São normas fundamentais do processo estrutural: 
+VII - flexibilidade do procedimento e das providências de estruturação, observado o contraditório efetivo, nos termos dos 
+artigos 9º e 10, da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil);  
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+X - oralidade e instrumentalidade das formas; e 
+XI - boa-fé e cooperação. 
+● A flexibilidade funciona para todas as partes da demanda e considerar a dinamização social: ex. nas cirurgias 
+ortopédicas citadas em aula anterior, o número de cirurgias da época da proposição da ACP não era igual ao do 
+momento da sentença  
+ 
+Tema 698 STF  
+ 
+● MP ajuizou ação em face do município do RJ para realização de concurso público para o hospital Salgado Filho 
+(contratação de médicos e enfermeiros) em 2004 
+● Dez anos depois chegou ao STF – note, novamente, a variação social que ocorreu em razão do lapso temporal  
+● A partir desse voto a intervenção do judiciário em políticas públicas passou a ser, preferencialmente, estrutural  
+● Veja que é prioridade, mas comporta exceções: veja abaixo no tema 548   
+ 
+ADPF 976, Min. Moraes 
+● I) A formulação pela PODER EXECUTIVO FEDERAL, no prazo de 120 (cento e vinte) dias, do PLANO DE AÇÃO E 
+MONITORAMENTO PARA A EFETIVA IMPLEMENTAÇÃO DA POLÍTICA NACIONAL PARA A POPULAÇÃO EM 
+SITUAÇÃO DE RUA, com a participação, dentre outros órgãos, do Comitê intersetorial de Acompanhamento e 
+Monitoramento da Política Nacional para População em Situação de Rua (CIAMP-Rua), do Conselho Nacional de 
+Direitos Humanos (CNDH), da Defensoria Pública da União (DPU) e do Movimento Nacional da População em 
+Situação de Rua. O plano deverá, no mínimo, conter os seguintes tópicos: 
+ 
+ 
+ 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+Bloco 2  
+ 
+Tema: Ação popular 
+ 
+Introdução  
+● A AP foi introduzida no Brasil em 1965 
+● Existem instrumentos similares na Europa  
+● Note o objeto mais delimitado que a ACP: defesa do patrimônio público (ainda que ampliado)  
+● Réu sempre será o Estado ou alguém que se relacione com este  
+● Aprovada no período ditatorial  
+● Surge como forma de resposta à corrupção  
+● Diante desse período de gênese, não teve grande efetividade, fator que, posteriormente, motiva o surgimento 
+do ACP no fim da ditadura  
+ 
+Ação popular: previsão constitucional 
+● Art. 5º., LXXIII - qualquer cidadão [PF + gozo dos direitos políticos] é parte legítima para propor ação popular que 
+vise a anular ato lesivo ao patrimônio público ou de entidade de que o Estado participe, à moralidade 
+administrativa, ao meio ambiente e ao patrimônio histórico e cultural, ficando o autor, salvo comprovada má-fé, 
+isento de custas judiciais e do ônus da sucumbência; 
+ 
+Lei da ação popular 
+● A ação popular foi a primeira forma de tutela dos direitos coletivos por parte do cidadão, ainda que eles fossem 
+vistos como uma extensão do patrimônio público:  
+● Art. 1º Qualquer cidadão será parte legítima para pleitear a anulação ou a declaração de nulidade de atos lesivos 
+ao patrimônio da União, do Distrito Federal, dos Estados, dos Municípios, de entidades autárquicas, de sociedades 
+de economia mista (Constituição, art. 141, § 38), de sociedades mútuas de seguro nas quais a União represente 
+os segurados ausentes, de empresas públicas, de serviços sociais autônomos, de instituições ou fundações para 
+cuja criação ou custeio o tesouro público haja concorrido ou concorra com mais de cinqüenta por cento do 
+patrimônio ou da receita ânua, de empresas incorporadas ao patrimônio da União, do Distrito Federal, dos 
+Estados e dos Municípios, e de quaisquer pessoas jurídicas ou entidades subvencionadas pelos cofres públicos. 
+● Entidade estatal lato sensu 
+● Dinheiro público envolvido  
+ 
+Patrimônio público por equiparação 
+● § 1º - Consideram-se patrimônio público para os fins referidos neste artigo, os bens e direitos de valor econômico, 
+artístico, estético, histórico ou turístico.     
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+Objeto:  
+ 
+● Professor entende não caber matéria tributárias, mas acha de cunho duvidoso dizer que se trata de pretensão 
+individual homogênea já que denota a forma como os conceitos são nebuloso (critério de cálculo é geral, mas se 
+reflete em cobranças individuais) 
+ 
+ 
+● Veja que o julgado ressalta que esse conceito de lesão ao patrimônio público não deve ser lido na literalidade, 
+expandindo o objeto da ação popular  
+ 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+ 
+ 
+Bloco 3 
+ 
+Legitimidade ativa 
+● Art. 1º, § 3º A prova da cidadania, para ingresso em juízo, será feita com o título eleitoral, ou com documento 
+que a ele corresponda. 
+● Cidadão é diferente de eleitor  
+● Cidadão está e pleno gozo de seus direitos políticos  
+● Eleitor: apenas possui a prova de estar em pleno gozo desses direitos  
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+● Competência para AP é o domicílio do cidadão  
+● STJ: Tem-se, no início, ação popular ajuizada por cidadão residente e eleitor em Itaquaíra/MS em razão de fatos 
+ocorridos em Eldorado/MS. O magistrado de primeiro grau entendeu que esta circunstância seria irrelevante para 
+fins de caracterização da legitimidade ativa ad causam, posição esta mantida pelo acórdão recorrido - proferido 
+em agravo de instrumento.  
+2. Nas razões recursais, sustenta a parte recorrente ter havido violação aos arts. 1º, caput e § 3°, da Lei n. 
+4.717/65 e 42, p.único, do Código Eleitoral, ao argumento de que a ação popular foi movida por eleitor de 
+Município outro que não aquele onde se processaram as alegadas ilegalidades. 
+3. A Constituição da República vigente, em seu art. 5º, inc. LXXIII, inserindo no âmbito de uma democracia de 
+cunho representativo eminentemente indireto um instituto próprio de democracias representativas diretas, 
+prevê que "qualquer cidadão é parte legítima para propor ação popular que vise a anular ato lesivo ao patrimônio 
+público ou de entidade de que o Estado participe, à moralidade administrativa, ao meio ambiente e ao patrimônio 
+histórico e cultural, ficando o autor, salvo comprovada má-fé, isento de custas judiciais e do ônus da sucumbência" 
+(destaque acrescentado).  
+4. Note-se que a legitimidade ativa é deferida a cidadão. A afirmativa é importante porque, ao contrário do que 
+pretende o recorrente, a legitimidade ativa não é do eleitor, mas do cidadão. 
+5. O que ocorre é que a Lei n. 4717/65, por seu art. 1º, § 3º, define que a cidadania será provada por título de 
+eleitor. 6. Vê-se, portanto, que a condição de eleitor não é condição de legitimidade ativa, mas apenas e tão-só 
+meio de prova documental da cidadania, daí porque pouco importa qual o domicílio eleitoral do autor da ação 
+popular. (REsp 1242800/MS, Rel. Ministro MAURO CAMPBELL MARQUES, SEGUNDA TURMA, julgado em 
+07/06/2011, DJe 14/06/2011) 
+ 
+Litisconsórcio passivo necessário 
+● Art. 6º A ação será proposta contra as pessoas públicas ou privadas e as entidades referidas no art. 1º, contra as 
+autoridades, funcionários ou administradores que houverem autorizado, aprovado, ratificado ou praticado o ato 
+impugnado, ou que, por omissas, tiverem dado oportunidade à lesão, e contra os beneficiários diretos do mesmo. 
+● Pessoa que pratica o ato 
+● Pessoa que se omitiu para que o ato fosse praticado 
+● Pessoa que se beneficiou com o ato (pode ser particular como corréu) 
+ 
+Por outro lado... 
+● A jurisprudência do Superior Tribunal de Justiça firmou-se no sentido  de  que  é dispensável a formação de 
+litisconsórcio passivo necessário  em relação aos demais aprovados no concurso público, uma vez  que  possuem  
+mera expectativa de direito. Precedentes: AgRg no AREsp  151.813/GO, Rel. Ministro Napoleão Nunes Maia Filho, 
+Primeira Turma, julgado em 5/4/2016, DJe 11/4/2016; AgRg no AREsp 656.540/PI, Rel.   Ministra   Assusete  
+Magalhães,  Segunda  Turma,  julgado  em 17/3/2016,  DJe  31/3/2016; e, AgRg no REsp. 1.478.420/RR, Rel. 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+Min.Sérgio Kukina, DJe 3.2.2015. III - Agravo interno improvido. (AgInt no AREsp 939.391/PI, Rel. Ministro 
+FRANCISCO FALCÃO, SEGUNDA TURMA, julgado em 09/03/2017, DJe 16/03/2017) 
+● O professor explana que esse entendimento do STJ visa evitar um litisconsórcio muito grande (ex. em concursos 
+pequenos pode ser necessário colocar os aprovados como litisconsortes diante do impacto direto) 
+ 
+Intervenção móvel 
+● Art. 6º, § 3º A pessoas jurídica de direito público ou de direito privado, cujo ato seja objeto de impugnação, 
+poderá abster-se de contestar o pedido, ou poderá atuar ao lado do autor, desde que isso se afigure útil ao 
+interesse público, a juízo do respectivo representante legal ou dirigente. 
+● Entende-se que essa regra é válida para o microssistema processual coletivo como um todo. As pessoas jurídicas 
+de direito público têm o dever de defender o interesse público, não devendo insistir em permanecer no polo 
+passivo. 
+● Note que se trata de interesse ambíguo do ente público: como lesado e como pessoa em nome do qual o ato foi 
+praticado  
+● A mudança de polo não pode servir para fugir da responsabilidade 
+● AÇÃO  CIVIL  PÚBLICA.  NULIDADE  DE AUTORIZAÇÃO E LICENÇA AMBIENTAL. RESPONSABILIDADE  DO  ESTADO.  
+LITISCONSÓRCIO  PASSIVO  FACULTATIVO.MIGRAÇÃO  DE  ENTE  PÚBLICO  PARA  O  POLO ATIVO. INTERESSE 
+PÚBLICO. POSSIBILIDADE. 1.  Trata-se,  na  origem,  de  Ação  Civil  Pública  ajuizada  pelo Ministério  Público  do 
+Estado de São Paulo contra a Fazenda Pública do  mesmo  Estado para discutir a declaração de nulidade de licenças 
+ambientais  expedidas  pelo  DEPRN  que autorizaram, ilegalmente, a intervenção em Área de Preservação 
+Permanente. 
+2.  A  jurisprudência  do  STJ é no sentido de que o deslocamento de pessoa  jurídica  de Direito Público do polo 
+passivo para o ativo na Ação Civil Pública é possível quando presente o interesse público, a juízo do representante 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+legal ou do dirigente, nos moldes do art. 6º, §  3º,  da  Lei 4.717/1965, combinado com o art. 17, § 3º, da Lei de 
+Improbidade Administrativa.  
+3.  O  Estado  responde - em regime jurídico de imputação objetiva e solidária, mas de execução subsidiária - pelo 
+dano ambiental causado por  particular  que  se valeu de autorização ou licença ilegalmente expedida,  cabendo 
+ao autor da Ação Civil Pública, como é próprio da solidariedade  e  do  litisconsórcio passivo facultativo, escolher 
+o réu   na  relação  processual  em  formação.   
+Se  a  ação  é  movida simultaneamente  contra  o particular e o Estado, admite-se que este migre  para  o  polo  
+ativo  da  demanda. A alteração subjetiva, por óbvio, implica reconhecimento implícito dos pedidos, sobretudo 
+os de caráter   unitário   (p.  ex.,  anulação  dos  atos  administrativos impugnados), e só deve ser admitida pelo 
+juiz, em apreciação ad hoc, quando o ente público demonstrar, de maneira concreta e indubitável, que  de  boa-
+fé  e  eficazmente  tomou  as necessárias providências saneadoras  da  ilicitude,  bem como medidas disciplinares 
+contra os servidores ímprobos, omissos ou relapsos.  
+4.  No  presente caso ficou assentado pelo Tribunal de Justiça que o Estado  de São Paulo embargou as obras do 
+empreendimento e instaurou processo  administrativo  para apurar a responsabilidade dos agentes públicos  
+autores  do irregular licenciamento ambiental. Também está registrado que houve manifesto interesse em migrar 
+para o polo ativo da demanda.5. Recurso Especial provido. (REsp 1391263/SP, Rel. Ministro HERMAN BENJAMIN, 
+SEGUNDA TURMA, julgado em 06/05/2014, DJe 07/11/2016) 
+ 
+Sucumbência e litisconsórcio móvel  
+ 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+● Regra: competência da ação popular é o foro do domicílio do cidadão para facilitar o acesso a justiça 
+● Contudo, o STJ tem alguns casos excepcionais em que aplica a competência adequada  
+ 
+Decisão 
+● Art. 11. A sentença que, julgando procedente a ação popular, decretar a invalidade do ato impugnado, condenará 
+ao pagamento de perdas e danos os responsáveis pela sua prática e os beneficiários dele, ressalvada a ação 
+regressiva contra os funcionários causadores de dano, quando incorrerem em culpa. 
+● Art. 12. A sentença incluirá sempre, na condenação dos réus, o pagamento, ao autor, das custas e demais 
+despesas, judiciais e extrajudiciais, diretamente relacionadas com a ação e comprovadas, bem como o dos 
+honorários de advogado. 
+● Obs. somente se cobram custas e honorários do autor da AP se comprovada má-fé  
+ 
+Bloco 4 
+ 
+Honorários 
+● HISTÓRICO DA DEMANDA 1. Trata-se, na origem, de Ação de Reparação do Patrimônio Público movida pelo 
+Ministério Público Federal em desfavor da empresa Torque S.A. e agentes públicos da Companhia Docas do Rio 
+de Janeiro, objetivando a condenação dos réus a ressarcir o alegado prejuízo aos cofres públicos na execução dos 
+Contratos 21 (compra de guindastes para movimentação de contêineres) e 66 (compra de contêiner, celebrados 
+em 1989 entre a empresa Portos do Brasil S.A. - Portobrás, sucedida pela companhia Docas do Rio de Janeiro, e 
+Torque S.A., sucedida por Torque Equipamentos Ltda. 
+2. Na inicial, o Ministério Público Federal afirmou, em síntese, que houve "vultoso desvio de verbas públicas 
+praticado, comissiva e omissivamente, pelos Réus" durante a celebração e execução dos contratos referidos, 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+tendo a ré Torque S.A. deixado de cumprir a prestação a que se obrigou, embora a Companhia Docas do Rio de 
+Janeiro já houvesse desembolsado o valor equivalente a vinte e um milhões e quinhentos mil dólares norte-
+americanos. Destacou que os contratos em apreço foram firmados sem prévio procedimento licitatório e 
+sustentou que houve superfaturamento nos preços dos equipamentos que eram objeto da prestação contratual. 
+HONORÁRIOS ADVOCATÍCIOS 11. O Espólio de Marcos Rubens de Sá Pacheco pleiteia, em seu Recurso Especial, 
+o restabelecimento da condenação do MPF e da CDRJ ao pagamento de verbas honorárias fixadas na sentença de 
+primeiro grau, ao argumento de que o Ministério Público Federal ajuizou Ação Ordinária, não Ação Civil Pública, 
+tampouco Ação de Improbidade, de modo que cabível a condenação em honorários advocatícios. 
+12. O Tribunal regional consignou (fl. 4.713, e-STJ, grifei): "Dos honorários Advocaticios. Por fim, anoto que na 
+hipótese de ocorrer sucumbência, os institutos da ação popular e na ação civil pública estão isentos do pagamento 
+de honorários advocatícios, razão pela qual não há justificativa para o arbitramento de honorários advocatícios 
+cm desfavor do MPU. O STJ, por força do art. 5o., LXXIII e LXXXVII da Constituição Federal e do art. 18 da Lei 
+7.347/85, tem aplicado a isenção da sucumbência tanto na Ação Civil Pública como na Ação de Improbidade 
+Administrativa. Precedentes: REsp. 577.804/RS. Rel. Min. TEORI ZAVASCKI, DJU 14.02.2006; AgRg no Ag 
+1042206/SP, Rel. Ministro MAURO CAMPBELL MARQUES, SEGUNDA TURMA, julgado em 18/11/2008, DJe 
+15/12/2008) REsp 106540I/RS. Rel. Ministra ELIANA CALMON, SEGUNDA TURMA, julgado em 06/08/2009, DJe 
+21/08/2009). Com efeito, o Superior Tribunal de Justiça trafega no sentido de que a parte autora, em ações dessa 
+natureza, não deve pagar honorários de advogado, a menos que seja condenado por litigáncia de má-fé, hipótese 
+que não se verifica na espécie". 
+(REsp 1731797/RJ, Rel. Ministro HERMAN BENJAMIN, SEGUNDA TURMA, julgado em 20/08/2019, DJe 
+13/09/2019) 
+ 
+Honorários e “perda de objeto” 
+● PROCESSUAL CIVIL. RECURSO ESPECIAL. AÇÃO POPULAR. EXTINÇÃO POR SUPERVENIENTE PERDA DE INTERESSE 
+DE AGIR. CONDENAÇÃO EM HONORÁRIOS ADVOCATÍCIOS. POSSIBILIDADE. ART. 20 DO CPC/1973. PRINCÍPIO DA 
+CAUSALIDADE. 
+1. O cancelamento da 8ª Rodada de Licitações de Blocos para exploração e produção de petróleo e gás natural 
+pelas rés, ora recorridas, após a prática de diversos atos processuais, inclusive suspensão de liminar pela 
+Presidência do Supremo Tribunal Federal (SL 176/DF), representa, em último plano, o acolhimento da pretensão 
+deduzida na ação popular. Logo, a condenação em honorários advocatícios a título de sucumbência se justifica 
+por força da causalidade, princípio informador das regras que regem a rubrica em foco. Precedentes: REsp 
+916.611/SP, Relator Ministro Mauro Campbell Marques, Segunda Turma, DJe 4/10/2010; e AgRg no REsp 
+472.163/RS, Relator Ministro José Delgado, Primeira Turma, DJ 10/3/2003, p. 132. 
+2. Ainda que o cancelamento da 8ª Rodada de Licitações de Blocos para exploração e produção de petróleo e gás 
+natural tenha sido ocasionado por motivos diferentes daqueles veiculados na ação popular, como alega a ANP, é 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+forçoso reconhecer que o bem da vida almejado pela autora, ora recorrente, foi alcançado, ainda que o processo 
+tenha sido extinto. 
+(REsp 1739212/RJ, Rel. Ministro BENEDITO GONÇALVES, PRIMEIRA TURMA, julgado em 15/10/2019, DJe 
+18/10/2019) 
+ 
+● Art. 14. Se o valor da lesão ficar provado no curso da causa, será indicado na sentença; se depender de avaliação 
+ou perícia, será apurado na execução. 
+§ 3º Quando o réu condenado perceber dos cofres públicos, a execução far-se-á por desconto em folha até o 
+integral ressarcimento do dano causado, se assim mais convier ao interesse público. 
+ 
+● Art. 18. A sentença terá eficácia de coisa julgada oponível "erga omnes", exceto no caso de haver sido a ação 
+julgada improcedente por deficiência de prova; neste caso, qualquer cidadão poderá intentar outra ação com 
+idêntico fundamento, valendo-se de nova prova. 
+ 
+● 2. O Superior Tribunal de Justiça firmou o entendimento de que sentença proferida em ação civil pública faz coisa 
+julgada erga omnes, abrangendo todas as pessoas enquadráveis na situação do substituído, independentemente 
+da competência do órgão prolator da decisão. Não fosse assim, haveria graves limitações à extensão e às 
+potencialidades da ação civil pública, o que não se pode admitir. 
+3. Em recurso representativo da controvérsia, a Corte Especial do STJ firmou a orientação de que "a liquidação e 
+a execução individual de sentença genérica proferida em ação civil coletiva pode ser ajuizada no foro do domicílio 
+do beneficiário, porquanto os efeitos e a eficácia da sentença não estão circunscritos a lindes geográficos, mas 
+aos limites objetivos e subjetivos do que foi decidido, levando-se em conta, para tanto, sempre a extensão do 
+dano e a qualidade dos interesses metaindividuais postos em juízo (arts. 468, 472 e 474 do CPC e 93 e 103 do 
+CDC)" (REsp 1.243.887/PR, Rel.Min. Luis Felipe Salomão, Corte Especial, julgado sob a sistemática prevista no art. 
+543-C do CPC, em 19/10/2011, DJe 12/12/2011). 4.Precedentes: AgInt no REsp 1.733.419/RN, Rel. Min. Sérgio 
+Kukina, Primeira Turma, DJe 2/8/2018; AgInt no REsp 1.568.705/RN, Rel. Min. Mauro Campbell Marques, Segunda 
+Turma, DJe 28/9/2016; EDcl no REsp 1.319.232/DF, Rel. Min. Paulo de Tarso Sanseverino, Terceira Turma, DJe 
+25/9/2015; AgRg no REsp 1.380.787/SC, de minha relatoria, Segunda Turma, julgado em 19/8/2014, DJe 
+2/9/2014. 
+5. Embargos de declaração acolhidos, com efeitos modificativos, para extinguir sem resolução do mérito a ação 
+popular, tendo em vista o trânsito em julgado da Ação Civil Pública n. 0001627-48.1993.4.05.8200. 
+(EDcl no REsp 1272491/PB, Rel. Ministro OG FERNANDES, SEGUNDA TURMA, julgado em 08/10/2019, DJe 
+11/10/2019) 
+ 
+Declaração de inconstitucionalidade 
+● Pode ser fundamento para o julgamento do pedido, mas não pode ser o pedido principal  
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+● Note que para o efeito real não muda nada, sendo mais uma questão técnica de redação do que efetivamente de 
+conteúdo  
+● A inconstitucionalidade não transitará em julgado, nem mesmo por força da atual redação do art. 503 do CPC 
+● Obs. a AP não tem o limite sobre questão tributária que está expressa na ACP. Há controvérsia sobre a 
+possibilidade ou não de a AP ter conteúdo de matéria tributária  
+● I. Agravo interno aviado contra decisão que julgara Agravo em Recurso Especial interposto contra decisum 
+publicado na vigência do CPC/2015. II. No acórdão objeto do Recurso Especial, o Tribunal de origem manteve 
+sentença que julgara procedente o pedido, em Ação Popular ajuizada pela parte ora agravada, postulando seja 
+declarada a não recepção pela Constituição Federal, após a EC 19/98, do Decreto Legislativo 15/96, e, 
+consequentemente, a condenação do ora agravante, então Prefeito de Montes Claros, a ressarcir, aos cofres 
+municipais, os valores percebidos a título de ajuda de custo e verba de representação, no período compreendido 
+entre 1997 e 2000. 
+III. O acórdão recorrido está em conformidade com a jurisprudência do Superior Tribunal de Justiça, que "entende 
+ser possível a declaração incidental de inconstitucionalidade em Ação Popular, desde que a controvérsia 
+constitucional não figure como pedido, mas sim como causa de pedir, fundamento ou simples questão 
+prejudicial, indispensável à resolução do litígio principal, em torno da tutela do interesse público" (STJ, AgInt 
+no REsp 1.705.539/SP, Rel. Ministro HERMAN BENJAMIN, SEGUNDA TURMA, DJe de 22/04/2019). Nesse sentido: 
+STJ, AgRg nos EDcl no REsp 1.495.317/RS, Rel. Ministro HUMBERTO MARTINS, SEGUNDA TURMA, DJe de 
+22/03/2016; AgInt no REsp 1.352.498/DF, Rel. Ministro SÉRGIO KUKINA, PRIMEIRA TURMA, DJe de 08/06/2018. 
+(AgInt no AREsp 1299825/MG, Rel. Ministra ASSUSETE MAGALHÃES, SEGUNDA TURMA, julgado em 19/09/2019, 
+DJe 25/09/2019) 
+ 
+● ADMINISTRATIVO E PROCESSUAL CIVIL. AGRAVO INTERNO NO RECURSO ESPECIAL. AÇÃO POPULAR. BENEFÍCIOS 
+FISCAIS. 
+DESCONSTITUIÇÃO 
+DE 
+ATO 
+ADMINISTRATIVO 
+DE 
+EFEITOS 
+CONCRETOS. 
+CABIMENTO. 
+INCONSTITUCIONALIDADE DE DECRETO ESTADUAL. DECLARAÇÃO INCIDENTER TANTUM. POSSIBILIDADE.  
+1. É possível a declaração de inconstitucionalidade incidenter tantum de lei ou ato normativo federal ou local em 
+sede de ação popular, desde que a controvérsia constitucional não figure como pedido, mas sim como causa de 
+pedir ou questão prejudicial indispensável à resolução do litígio principal. Precedentes. 
+2. Na espécie, a ação popular ajuizada na origem se volta contra ato administrativo de efeitos concretos, emanado 
+do Poder Executivo do Estado do Espírito Santo, que firmou contrato de competitividade com sindicatos prevendo 
+a redução da base de cálculo de ICMS. Assim, infere-se que a declaração de inconstitucionalidade dos decretos 
+estaduais não figura como pedido principal da ação, mas apenas causa de pedir, o que afasta a tese de 
+inadequação da via eleita. 
+3. Agravo interno do Estado do Espírito Santo a que se nega provimento. 
+(AgInt no REsp 1792563/ES, Rel. Ministro SÉRGIO KUKINA, PRIMEIRA TURMA, julgado em 19/09/2019, DJe 
+25/09/2019) 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+Recurso 
+● Cabe agravo de instrumento contra qualquer decisão  
+ 
+● ADMINISTRATIVO. PROCESSUAL CIVIL. AÇÃO CIVIL PÚBLICA. DECISÃO INTERLOCUTÓRIA. AGRAVO DE 
+INSTRUMENTO. CABIMENTO. LACUNA EXISTENTE NA LEI Nº 7.347/85. APLICAÇÃO DO ART. 19, § 1º, DA LEI N. 
+4.717/65. ANALOGIA. COLMATAÇÃO EMPREENDIDA NO ÂMBITO DO MICROSSISTEMA LEGAL DE TUTELA DOS 
+INTERESSES TRANSINDIVIDUAIS. ART. 1.015, XIII, DO CPC. 
+1. Discute-se a aplicação, por analogia, do art. 19, § 1º, da Lei n. 
+4.717/65 (Lei da Ação Popular) na hipótese em que o agravo de instrumento é interposto contra decisão 
+interlocutória proferida no âmbito de ação civil pública, matéria que extrapola a tese firmada no julgamento dos 
+REsp's 1.696.396/MT e 1.704.520/MT (Tema nº 988), sob o rito repetitivo. 
+2. Nas ações civis públicas, cabível se revela a interposição de agravo de instrumento contra decisão 
+interlocutória, devendo a lacuna existente na Lei n. 7.347/85 (Lei de Ação Civil Pública) ser colmatada mediante 
+a aplicação de dispositivo também integrante do microssistema legal de proteção aos interesses ou direitos 
+coletivos, a saber, o art. 19, § 1º, da Lei n. 4.717/65 (Lei de Ação Popular). Nessa toada hermenêutica: REsp 
+1.473.846/SP, Rel. Ministro RICARDO VILLAS BÔAS CUEVA, TERCEIRA TURMA, julgado em 21/02/2017, DJe 
+24/02/2017. 
+3. Afora isso, o cabimento do agravo de instrumento contra decisões interlocutórias proferidas em demandas 
+coletivas também encontra amparo no próprio inciso XIII do art. 1.015 do CPC/2015, cujo dispositivo admite a 
+interposição do recurso instrumental em "outros casos expressamente referidos em lei". Nesse mesmo sentido: 
+AgInt no REsp 1.733.540/DF, Rel. Ministro GURGEL DE FARIA, PRIMEIRA TURMA, julgado em 25/11/2019, DJe 
+4/12/2019. 
+4. Recurso especial provido. 
+(REsp 1828295/MG, Rel. Ministro SÉRGIO KUKINA, PRIMEIRA TURMA, julgado em 11/02/2020, DJe 20/02/2020) 
+ 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+ 
+Execução 
+● Art. 16. Caso decorridos 60 (sessenta) dias da publicação da sentença condenatória de segunda instância, sem 
+que o autor ou terceiro promova a respectiva execução. o representante do Ministério Público a promoverá nos 
+30 (trinta) dias seguintes, sob pena de falta grave. 
+● Art. 17. É sempre permitida às pessoas ou entidades referidas no art. 1º, ainda que hajam contestado a ação, 
+promover, em qualquer tempo, e no que as beneficiar a execução da sentença contra os demais réus. 
+● Abrange, inclusive, a execução provisória  
+ 
+Alguns casos 
+● DIREITO ADMINISTRATIVO. AGRAVO INTERNO NO RECURSO ESPECIAL. AÇÃO POPULAR. ATO ADMINISTRATIVO 
+QUE AUTORIZA ENVIO DE EFETIVO DA POLÍCIA FEDERAL A CAMPEONATO ESPORTIVO PARA PRESTAR SERVIÇO DE 
+SEGURANÇA A MEMBROS DA DELEGAÇÃO BRASILEIRA DE FUTEBOL. ILEGALIDADE. VIOLAÇÃO DO ART. 535, II, DO 
+CPC/73. INEXISTÊNCIA. VIOLAÇÃO DO ART. 554, DO MESMO CODEX, POR CERCEAMENTO DE DEFESA EM SESSÃO 
+DE JULGAMENTO. 
+EXAME SOBRE DISPOSITIVO CONTIDO NO REGIMENTO INTERNO DO TRIBUNAL DE ORIGEM. IMPOSSIBILIDADE. 
+SÚMULA 280/STF. VIOLAÇÃO DA LEI FEDERAL N.º 4.717/65, ARTS. 1.º E 2.º, E DA LEI FEDERAL N.º 4.483/64, ART. 
+1.º, ALÍNEAS "C" E "D". INEXISTÊNCIA. COMPROVAÇÃO DE PREJUÍZO MATERIAL AO ERÁRIO PARA PROPOSITURA 
+DE AÇÃO POPULAR. DANO IN RE IPSA. 
+PRECEDENTES DO STJ. DISSÍDIO JURISPRUDENCIAL. AUSÊNCIA DE PREQUESTIONAMENTO. INOVAÇÃO RECURSAL. 
+SÚMULA 211/STJ. PRECEDENTES. 
+AGRAVO INTERNO NÃO PROVIDO. 
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+(AgInt no REsp 1651178/SP, Rel. Ministro BENEDITO GONÇALVES, PRIMEIRA TURMA, julgado em 18/02/2020, DJe 
+05/03/2020) 
+ 
+● II. Na origem, João Custódio de Alencar ajuizou ação popular em face do Município de Tupã, Manoel Ferreira de 
+Souza Gaspar, Clube Marajoara e José Carlos de Moraes Jardim, alegando que a Câmara Municipal do Município 
+de Tupã aprovou projeto de lei, de autoria do então Prefeito (segundo réu), com vistas a subsidiar a construção 
+de pista de aeromodelismo, com a destinação da quantia de R$ 15.000,00 (quinze mil reais) para o Clube 
+Marajoara. Afirmou-se, na inicial, que houve o emprego de maquinário e servidores do Município na construção 
+da pista, o que ferira a moralidade administrativa, considerando, ainda, a ilegalidade do referido repasse, uma 
+vez que a entidade destinatária não ostentaria conotação assistencial ou cultural. No decorrer da instrução, houve 
+a inclusão, no polo passivo da ação, dos Vereadores integrantes da Câmara Municipal, bem como da empresa 
+Prince Air Model, de José Roberto Rasi (sócio proprietário da referida empresa), e de Antenor R. Rodrigues 
+(signatário do contrato de locação do terreno em que fora construída a pista de aeromodelismo). O Tribunal de 
+origem, reformando parcialmente a sentença de procedência da ação popular, deu parcial provimento ao recurso 
+de Apelação dos Vereadores, mantendo, quanto ao mais, a sentença impugnada. 
+IV. O Tribunal de origem, com base no exame dos elementos fáticos dos autos, consignou que "a destinação de 
+verbas públicas a entidade particular, do tipo clube, com o fito de ser empregada na construção de pista de 
+aeromodelismo pouco se afina com o interesse público ou desenvolvimento do Município, sob uma perspectiva 
+universal e de amplo, franco e facilitado acesso social, muito menos tem préstimo ao atendimento dos preceitos 
+basilares que devem nortear a atuação da Administração Pública, consagrados no art. 37 da Constituição federal, 
+mormente no que toca a moralidade administrativa"; que "o Clube Marajoara não se enquadra nas definições 
+previstas em lei, para fins de recebimento da doação em exame (...) em se tratando de entidade civil que não tem 
+por finalidade caráter assistencial ou cultural, não poderia ser beneficiada com o repasse do numerário (art. 12, 
+§3°, I, da Lei n° 4.320/64)", e que, "conforme restou demonstrado nos autos, a obra em comento foi realizada em 
+imóvel de terceiro, que sequer era de propriedade do Clube citado como destinatário do repasse da verba pública 
+justificada no Projeto de Lei encaminhado à Câmara Municipal (fls. 19) ou ao PRODET". Ademais, ressaltou-se, na 
+origem, que, "na espécie, ficou comprovada a ilegalidade e a lesividade do ato impugnado, circunstância que 
+atenta contra os princípios da Administração Pública, por não se tratar de situação afinada com o interesse público 
+ou desenvolvimento do Município, razão pela qual deve ser mantido o Acórdão embargado". 
+(AgInt no AREsp 1350451/SP, Rel. Ministra ASSUSETE MAGALHÃES, SEGUNDA TURMA, julgado em 05/12/2019, 
+DJe 12/12/2019) 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+20 
+www.g7juridico.com.br 
+Tema: Mandado de segurança coletivo 
+ 
+Mandado de segurança coletivo 
+● Inovação da CF/88 
+● Art. 5º, LXX - o mandado de segurança coletivo pode ser impetrado por:  
+a) partido político COM representação no Congresso Nacional; 
+b) organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo 
+menos UM ANO, em defesa dos interesses de seus membros ou associados; 
+ 
+Perda superveniente da representação no Congresso NÃO retira a legitimidade do partido 
+● “Agravo regimental em ação direta de inconstitucionalidade. 2. Partido político. 3. Legitimidade ativa. Aferição no 
+momento de sua propositura. 4. Perda superveniente de representação parlamentar. Não desqualificação para 
+permanecer no polo ativo da relação processual. 5. Objetividade e indisponibilidade da ação. 6. Agravo provido” 
+(ADI 2618 AgR-Arg, Tribunal Pleno, j. 12.08.2004, Rel. Min. Carlos Velloso, rel. para o acórdão Min. Gilmar 
+Mendes)." 
+ 
+● Interesse de seus membros ou associados  
+ 
+Lei 12.016/09 
+● A Lei trouxe uma grande restrição para a ferramenta  
+● Ex. traz a legitimidade apenas para os previstos na CF, excluindo o MP e a defensoria portanto (há diversas 
+discussões sobre a possibilidade desses também serem legitimados, justificando-se, por exemplo, no 
+microssistema) 
+● Art. 21.  O mandado de segurança coletivo pode ser impetrado por partido político com representação no 
+Congresso Nacional, na defesa de seus interesses legítimos relativos a seus integrantes ou à finalidade partidária, 
+ou por organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há, 
+pelo menos, 1 (um) ano, em defesa de direitos líquidos e certos da totalidade, ou de parte, dos seus membros ou 
+
+ 
+ 
+21 
+www.g7juridico.com.br 
+associados, na forma dos seus estatutos e desde que pertinentes às suas finalidades, dispensada, para tanto, 
+autorização especial.  
+Parágrafo único.  Os direitos protegidos pelo mandado de segurança coletivo podem ser:  
+I - coletivos, assim entendidos, para efeito desta Lei, os transindividuais, de natureza indivisível, de que seja titular 
+grupo ou categoria de pessoas ligadas entre si ou com a parte contrária por uma relação jurídica básica;  
+II - individuais homogêneos, assim entendidos, para efeito desta Lei, os decorrentes de origem comum e da 
+atividade ou situação específica da totalidade ou de parte dos associados ou membros do impetrante.  
+ 
+Crítica 
+● A doutrina critica fortemente a previsão, por ter restringido a legitimidade ativa e os direitos passíveis de tutela 
+(difusos estão fora).  
+● O STJ chegou a mencionar, em obter dictum: ” Hodiernamente, após a constatação da importância e dos 
+inconvenientes da legitimação isolada do cidadão, não há mais lugar para o veto da legitimatio ad causam do MP 
+para a Ação Popular, a Ação Civil Pública ou o Mandado de Segurança coletivo. 
+6. Em conseqüência, legitima-se o Parquet a toda e qualquer demanda que vise à defesa dos interesses difusos e 
+coletivos, sob o ângulo material ou imaterial. 
+7. Deveras, o Ministério Público está legitimado a defender os interesses transindividuais, quais sejam os difusos, 
+os coletivos e os individuais homogêneos. (REsp 700.206/MG, Rel. Ministro LUIZ FUX, PRIMEIRA TURMA, julgado 
+em 09/03/2010, DJe 19/03/2010) 
+ 
+● S. 629, STF: A impetração de mandado de segurança coletivo por entidade de classe em favor dos associados 
+independe de autorização destes.  
+ 
+● S. 630, STF: A entidade de classe tem legitimação para o mandado de segurança ainda quando a pretensão 
+veiculada interesse apenas a uma parte da respectiva categoria. 
+ 
+● EMENTA: DIREITO PROCESSUAL CIVIL. AGRAVO INTERNO EM RECURSO EXTRAORDINÁRIO COM AGRAVO. 
+SUBSTITUÍDO PROCESSUAL. LEGITIMIDADE PARA EXECUÇÃO DE TÍTULO JUDICIAL FORMADO EM MANDADO DE 
+SEGURANÇA COLETIVO. POSSIBILIDADE. 1. O Supremo Tribunal Federal, com fundamento no art. 5º, LXX, b, da 
+Constituição, reconhece legitimidade ativa a associações para a impetração de mandado de segurança coletivo 
+em defesa dos interesses de seus associados, independentemente de expressa autorização ou da relação nominal 
+desses. Precedentes. 2. Inaplicável o art. 85, § 11, do CPC/2015, uma vez que não é cabível, na hipótese, 
+condenação em honorários advocatícios (art. 25 da Lei nº 12.016/2009 e Súmula 512/STF). 3. Agravo interno a 
+que se nega provimento. 
+(ARE 1215704 AgR-segundo, Relator(a):  Min. ROBERTO BARROSO, Primeira Turma, julgado em 20/12/2019, 
+PROCESSO ELETRÔNICO DJe-029 DIVULG 12-02-2020 PUBLIC 13-02-2020) 
+ 
+
+ 
+ 
+22 
+www.g7juridico.com.br 
+● Art. 22.  No mandado de segurança coletivo, a sentença fará coisa julgada limitadamente aos membros do grupo 
+ou categoria substituídos pelo impetrante.  
+§ 1o  O mandado de segurança coletivo não induz litispendência para as ações individuais, mas os efeitos da coisa 
+julgada não beneficiarão o impetrante a título individual se não requerer a desistência de seu mandado de 
+segurança no prazo de 30 (trinta) dias a contar da ciência comprovada da impetração da segurança coletiva.  
+- a palavra substituídos, conforme o STF, traz a ideia de substituição processual do grupo (todos do grupo são 
+beneficiados)  
+ 
+Julgado inconstitucional ADI 4296 
+● § 2o  No mandado de segurança coletivo, a liminar só poderá ser concedida após a audiência do representante 
+judicial da pessoa jurídica de direito público, que deverá se pronunciar no prazo de 72 (setenta e duas) horas.  
+● Foi julgado inconstitucional na mesma linha do art. 7º §2º da mesma lei, sob o fundamento da violação do poder 
+geral de cautela do juiz  
+● A mesma previsão, na lei 8427, não foi julgada inconstitucional – o STF não apreciou, mas o professor entende 
+que também deveria ser declarado inconstitucional  
+ 
+Alcance da decisão – Tema 1056, STJ, REsp 1845716/RJ 
+● Questão: Definição acerca dos limites subjetivos da coisa julgada formada no Mandado de Segurança Coletivo 
+2005.51.01.016159-0 (impetrado pela Associação de Oficiais Militares do Estado do Rio de Janeiro - AME/RJ), 
+presente o quanto decidido no EREsp 1.121.981/RJ, em ordem a demarcar o efetivo espectro de beneficiários 
+legitimados a executar individualmente a Vantagem Pecuniária Especial/VPE prevista na Lei nº 11.134/05. 
+Tese: A coisa julgada formada no Mandado de Segurança Coletivo 2005.51.01.016159-0 (impetrado pela 
+Associação de Oficiais Militares do Estado do Rio de Janeiro - AME/RJ, enquanto substituta processual) beneficia 
+os militares e respectivos pensionistas do antigo Distrito Federal, integrantes da categoria substituída - oficiais, 
+independentemente de terem constado da lista apresentada no momento do ajuizamento do mandamus ou de 
+serem filiados à associação impetrante. 
+ 
+IAC 17 STJ: 
+Questão submetida a julgamento: Possibilidade ou não de rediscussão, em ações individuais, de coisa julgada formada 
+em ação coletiva que tenha determinado expressamente a devolução de valores recebidos em razão de tutela antecipada 
+posteriormente revogada. 
+Tese Firmada: 1) Os docentes da Universidade Federal de Santa Catarina (UFSC) que não intervieram no mandado de 
+segurança coletivo impetrado pelo ANDES (MS 0020541-40.2001.4.01.3400) não estão submetidos aos efeitos 
+desfavoráveis da coisa julgada produzida nessa ação coletiva, não havendo óbice, nessa hipótese, a que a questão relativa 
+à restituição dos valores recebidos a título de ?diferenças de 26,05% - URP? seja discutida e decidida novamente em ações 
+individuais ajuizadas por esses docentes. 2) Não induz litispendência para com o mandado de segurança coletivo 
+
+ 
+ 
+23 
+www.g7juridico.com.br 
+impetrado pelo ANDES (MS 0020541- 40.2001.4.01.3400) o ajuizamento de ações individuais pelos docentes da UFSC 
+antes do trânsito em julgado dessa ação mandamental, ainda que idênticos os objetos das demandas. 
+● O MSC não gera coisa julgada em detrimento do grupo para eventuais ações individuais ou MS individuais que 
+essas pessoas tenham ajuizado, ainda que absolutamente idênticos, salvo se intervieram no MSC  
+ 
+Bloco 5 
+ 
+Peculiaridade da impetração por associação de municípios 
+● Obs. o art. 75 do CPC tem previsão expressa pela possibilidade de o prefeito atribuir poderes a associação de 
+municípios para que esta litigue em nome do município (única exigência é que os poderes sejam específicos)  
+● ”as normas de legitimação não podem ser interpretadas isoladamente, fora de um contexto sistemático e do 
+cenário em que foram supostas pelo legislador. É preciso considerar que as entidades associativas são pessoas 
+jurídicas de direito privado, cujos associados naturais são também pessoas físicas ou jurídicas de direito privado.  
+Já a tutela em juízo dos direitos e interesses das pessoas de direito público tem regime próprio, revestido de 
+garantias e privilégios de direito material e processual em face, justamente, da relevante circunstância de se tratar 
+da tutela do patrimônio público.  
+Nesse panorama, registrou ser absolutamente incompatível imaginar a viabilidade de delegação das atividades 
+típicas de Estado à pessoa de direito privado sob forma de substituição processual por entidade associativa, 
+abrindo-se mão dos privilégios e garantias processuais conferidos às pessoas de direito público em juízo, 
+submetendo-as ao procedimento comum.  
+Observou mostrar-se essa incompatibilidade ainda mais evidente quando se considera que o mandado de 
+segurança coletivo, tal como instituído pelos arts. 21 e 22 da Lei n. 12.016/2009, criou um sistema de vinculação 
+tácita e automática dos substituídos processuais (no caso, os associados da impetrante) ao processo coletivo, 
+viabilizando os efeitos de coisa julgada material, inclusive em caso de denegação da ordem.  
+Ademais, qualquer que seja a natureza dos direitos tutelados em mandado de segurança coletivo, é 
+indispensável que guardem relação de pertinência e compatibilidade com a razão de ser (finalidades, programas, 
+objetivo institucional) da pessoa jurídica impetrante.  
+Contudo, o estatuto da associação autora, ora recorrente, não contempla nem poderia contemplar, entre seus 
+objetivos, a defesa judicial dos municípios associados, o que leva à sua ilegitimidade. Diante desses fundamentos, 
+entre outros, a Turma negou provimento ao recurso. RMS 34.270-MG, Rel. Min. Teori Albino Zavascki, julgado 
+em 25/10/2011. 
+ 
+ 
+Suspensão da liminar ou da segurança 
+● Art. 15.  Quando, a requerimento de pessoa jurídica de direito público interessada ou do Ministério Público e para 
+evitar grave lesão à ordem, à saúde, à segurança e à economia públicas, o presidente do tribunal ao qual couber 
+
+ 
+ 
+24 
+www.g7juridico.com.br 
+o conhecimento do respectivo recurso suspender, em decisão fundamentada, a execução da liminar e da 
+sentença, dessa decisão caberá agravo, sem efeito suspensivo, no prazo de 5 (cinco) dias, que será levado a 
+julgamento na sessão seguinte à sua interposição.  
+● ATENÇÃO!!!!! 
+● CPC, Art. 1.070. É de 15 (quinze) dias o prazo para a interposição de qualquer agravo, previsto em lei ou em 
+regimento interno de tribunal, contra decisão de relator ou outra decisão unipessoal proferida em tribunal. 
+§ 1o  Indeferido o pedido de suspensão ou provido o agravo a que se refere o caput deste artigo, caberá novo 
+pedido de suspensão ao presidente do tribunal competente para conhecer de eventual recurso especial ou 
+extraordinário.  
+§ 2o  É cabível também o pedido de suspensão a que se refere o § 1o deste artigo, quando negado provimento a 
+agravo de instrumento interposto contra a liminar a que se refere este artigo.  
+§ 3o  A interposição de agravo de instrumento contra liminar concedida nas ações movidas contra o poder público 
+e seus agentes não prejudica nem condiciona o julgamento do pedido de suspensão a que se refere este artigo.  
+§ 4o  O presidente do tribunal poderá conferir ao pedido efeito suspensivo liminar se constatar, em juízo prévio, 
+a plausibilidade do direito invocado e a urgência na concessão da medida.  
+§ 5o  As liminares cujo objeto seja idêntico poderão ser suspensas em uma única decisão, podendo o presidente 
+do tribunal estender os efeitos da suspensão a liminares supervenientes, mediante simples aditamento do pedido 
+original.  
+ 
+Tema: Mandado de Injunção Coletivo 
+ 
+Peculiaridades do mandado de injunção coletivo 
+● A CF de 1988 se caracterizou pela previsão de um grande número de direitos, a maioria dos quais definidos apenas 
+genericamente, sem detalhamento de beneficiários, fonte de custeio, método de implementação etc.  
+● Como forma de tentar garantir a implementação desses direitos, a CF previu o Mandado de Injunção.  
+● Art. 5º, LXXI - conceder-se-á mandado de injunção sempre que a falta de norma regulamentadora torne inviável 
+o exercício dos direitos e liberdades constitucionais e das prerrogativas inerentes à nacionalidade, à soberania e 
+à cidadania; 
+● Assim, o mandado de injunção é um remédio constitucional destinado a garantir a implementação de direitos 
+constitucionais cujo exercício esteja obstado pela ausência de normas regulamentadoras.  
+● Mesmo antes que haja lei, o STF passou a admitir o MI, aplicando a lei do mandado de segurança.  
+● O grande problema era definir quais seriam os efeitos da decisão, algo que não consta da CF. Surgiram 2 posições:  
+1. Corrente não concretista: o Judiciário apenas comunica a autoridade omissa quanto a necessidade de elaborar 
+a norma. É a corrente mais conservadora, que só prevaleceu no STF até aproximadamente 2006. Isso 
+praticamente equiparava o MI à ADI por omissão 
+
+ 
+ 
+25 
+www.g7juridico.com.br 
+2. Corrente concretista: o Poder Judiciário, ao julgar o MI, reconhece a omissão do Poder Público em editar a 
+norma regulamentadora e edita, ele mesmo, a norma que será aplicada ao caso concreto, para viabilizar o 
+exercício do direito, ou determinará a aplicação de uma norma já existente, voltada para situação análoga.  
+Essa corrente se divide quanto a 2 aspectos:  
+2.1 Incidência 
+2.1.1 Concretista direta: não há necessidade de providência administrativa. O Judiciário concretiza o direito.  
+2.1.2 Concretista intermediária: o Judiciário primeiro dá prazo para a autoridade omissa produzir a norma e só 
+depois, descumprida a ordem, a edita, se for necessário.  
+ 
+2.2 Quanto a amplitude dos efeitos:  
+2.2.1 Concretista individual: a norma criada só vale para o impetrante. 
+2.2.2 Concretista geral: a norma valerá para todos os que estiverem naquela situação (erga omnes), até que outra 
+norma seja editada pela autoridade competente.   
+ 
+● “No julgamento do MI no 107/DF, Rel. Min. Moreira Alves, DJ 21.9.1990, o Plenário do STF consolidou 
+entendimento que conferiu ao mandado de injunção os seguintes elementos operacionais: i) os direitos 
+constitucionalmente garantidos por meio de mandado de injunção apresentam-se como direitos à expedição de 
+um ato normativo, os quais, via de regra, não poderiam ser diretamente satisfeitos por meio de provimento 
+jurisdicional do STF; ii) a decisão judicial que declara a existência de uma omissão inconstitucional constata, 
+igualmente, a mora do órgão ou poder legiferante, insta-o a editar a norma requerida;  
+iii) a omissão inconstitucional tanto pode referir-se a uma omissão total do legislador quanto a uma omissão 
+parcial; iv) a decisão proferida em sede do controle abstrato de normas acerca da existência, ou não, de omissão 
+é dotada de eficácia erga omnes, e não apresenta diferença significativa em relação a atos decisórios proferidos 
+no contexto de mandado de injunção;  
+iv) o STF possui competência constitucional para, na ação de mandado de injunção, determinar a suspensão de 
+processos administrativos ou judiciais, com o intuito de assegurar ao interessado a possibilidade de ser 
+contemplado por norma mais benéfica, ou que lhe assegure o direito constitucional invocado; v) por fim, esse 
+plexo de poderes institucionais legitima que o STF determine a edição de outras medidas que garantam a posição 
+do impetrante até a oportuna expedição de normas pelo legislador.  
+“O tema da existência, ou não, de omissão legislativa quanto à definição das possibilidades, condições e limites 
+para o exercício do direito de greve por servidores públicos civis já foi, por diversas vezes, apreciado pelo STF. Em 
+todas as oportunidades, esta Corte firmou o entendimento de que o objeto do mandado de injunção cingir-se-ia 
+à declaração da existência, ou não, de mora legislativa para a edição de norma regulamentadora específica.  
+A permanência da situação de não-regulamentação do direito de greve dos servidores públicos civis contribui 
+para a ampliação da regularidade das instituições de um Estado democrático de Direito (CF, art. 1o). Além de o 
+tema envolver uma série de questões estratégicas e orçamentárias diretamente relacionadas aos serviços 
+
+ 
+ 
+26 
+www.g7juridico.com.br 
+públicos, a ausência de parâmetros jurídicos de controle dos abusos cometidos na deflagração desse tipo 
+específico de movimento grevista tem favorecido que o legítimo exercício de direitos constitucionais seja afastado 
+por uma verdadeira "lei da selva".  
+“Tendo em vista as imperiosas balizas jurídico-políticas que demandam a concretização do direito de greve a 
+todos os trabalhadores, o STF não pode se abster de reconhecer que, assim como o controle judicial deve incidir 
+sobre a atividade do legislador, é possível que a Corte Constitucional atue também nos casos de inatividade ou 
+omissão do Legislativo.  
+“Considerada a evolução jurisprudencial do tema perante o STF, em sede do mandado de injunção, não se pode 
+atribuir amplamente ao legislador a última palavra acerca da concessão, ou não, do direito de greve dos servidores 
+públicos civis, sob pena de se esvaziar direito fundamental positivado. Tal premissa, contudo, não impede que, 
+futuramente, o legislador infraconstitucional confira novos contornos acerca da adequada configuração da 
+disciplina desse direito constitucional.  
+4.2 Considerada a omissão legislativa alegada na espécie, seria o caso de se acolher a pretensão, tão-somente no 
+sentido de que se aplique a Lei no 7.783/1989 enquanto a omissão não for devidamente regulamentada por lei 
+específica para os servidores públicos civis.  
+Em razão da evolução jurisprudencial sobre o tema da interpretação da omissão legislativa do direito de greve 
+dos servidores públicos civis e em respeito aos ditames de segurança jurídica, fixa-se o prazo de 60 (sessenta) dias 
+para que o Congresso Nacional legisle sobre a matéria. 6.7. Mandado de injunção conhecido e, no mérito, deferido 
+para, nos termos acima especificados, determinar a aplicação das Leis nos 7.701/1988 e 7.783/1989 aos conflitos 
+e às ações judiciais que envolvam a interpretação do direito de greve dos servidores públicos civis. 
+(MI 708, Relator(a):  Min. GILMAR MENDES, Tribunal Pleno, julgado em 25/10/2007, DJe-206 DIVULG 30-10-2008 
+PUBLIC 31-10-2008  
+ 
+Efeitos da decisão 
+● Obs. o professor entende que esse MI foi utilizado para restringir o direito de greve (sendo que deveria ser 
+utilizado para que o direito fosse regulamentado)   
+● Assim, a partir dessa decisão, o STF passou a adotar a corrente concretista geral.  
+● Ocorre que a Lei 13.300/16 determinou:  
+● “Art. 8o  Reconhecido o estado de mora legislativa, será deferida a injunção para: 
+I - determinar prazo razoável para que o impetrado promova a edição da norma regulamentadora; 
+II - estabelecer as condições em que se dará o exercício dos direitos, das liberdades ou das prerrogativas 
+reclamados ou, se for o caso, as condições em que poderá o interessado promover ação própria visando a exercê-
+los, caso não seja suprida a mora legislativa no prazo determinado. 
+Parágrafo único. Será dispensada a determinação a que se refere o inciso I do caput quando comprovado que o 
+impetrado deixou de atender, em mandado de injunção anterior, ao prazo estabelecido para a edição da 
+norma. 
+
+ 
+ 
+27 
+www.g7juridico.com.br 
+ 
+● Art. 9o  A decisão terá eficácia subjetiva limitada às partes e produzirá efeitos até o advento da norma 
+regulamentadora. 
+§ 1o  Poderá ser conferida eficácia ultra partes ou erga omnes à decisão, quando isso for inerente ou 
+indispensável ao exercício do direito, da liberdade ou da prerrogativa objeto da impetração. 
+§ 2o  Transitada em julgado a decisão, seus efeitos poderão ser estendidos aos casos análogos por decisão 
+monocrática do relator. 
+§ 3o  O indeferimento do pedido por insuficiência de prova não impede a renovação da impetração fundada em 
+outros elementos probatórios. 
+ 
+● Assim, a Lei adota a corrente concretista intermediária individual, em regra, e, excepcionalmente, a geral a critério 
+do juiz,.  
+ 
+Efeitos do MI coletivo 
+● Art. 13. No mandado de injunção coletivo, a sentença fará coisa julgada limitadamente às pessoas integrantes da 
+coletividade, do grupo, da classe ou da categoria substituídos pelo impetrante, sem prejuízo do disposto nos §§ 
+1o e 2o do art. 9o. 
+Parágrafo único.  O mandado de injunção coletivo não induz litispendência em relação aos individuais, mas os 
+efeitos da coisa julgada não beneficiarão o impetrante que não requerer a desistência da demanda individual no 
+prazo de 30 (trinta) dias a contar da ciência comprovada da impetração coletiva. 
+ 
+● Essas normas precisam ser conjugadas. Os efeitos do MI coletivo aplicam-se, automaticamente, a todo o grupo 
+substituído pelo impetrante. Nada impede, todavia, que o julgador aplique o art. 9º, § 1º e estenda a eficácia para 
+se tornar erga omnes.  
+● A questão de identificar quem é o grupo substituído sofre as mesmas polêmicas da legitimação coletiva, 
+notadamente no que se refere a associações e sindicatos.  
+ 
+Revisão da decisão 
+● Art. 10. Sem prejuízo dos efeitos já produzidos, a decisão poderá ser revista, a pedido de qualquer interessado, 
+quando sobrevierem relevantes modificações das circunstâncias de fato ou de direito. 
+Parágrafo único. A ação de revisão observará, no que couber, o procedimento estabelecido nesta Lei. 
+ 
+ 
+Norma superveniente 
+● Art. 11.  A norma regulamentadora superveniente produzirá efeitos ex nunc em relação aos beneficiados por 
+decisão transitada em julgado, salvo se a aplicação da norma editada lhes for mais favorável. 
+
+ 
+ 
+28 
+www.g7juridico.com.br 
+Parágrafo único.  Estará prejudicada a impetração se a norma regulamentadora for editada antes da decisão, caso 
+em que o processo será extinto sem resolução de mérito. 
+ 
+Legitimidade 
+● Individual 
+Art. 3o  São legitimados para o mandado de injunção, como impetrantes, as pessoas naturais ou jurídicas que se 
+afirmam titulares dos direitos, das liberdades ou das prerrogativas referidos no art. 2o e, como impetrado, o 
+Poder, o órgão ou a autoridade com atribuição para editar a norma regulamentadora. 
+ 
+● Coletivo:  
+Art. 12.  O mandado de injunção coletivo pode ser promovido: 
+I - pelo Ministério Público, quando a tutela requerida for especialmente relevante para a defesa da ordem jurídica, 
+do regime democrático ou dos interesses sociais ou individuais indisponíveis; 
+II - por partido político com representação no Congresso Nacional, para assegurar o exercício de direitos, 
+liberdades e prerrogativas de seus integrantes ou relacionados com a finalidade partidária; 
+III - por organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há 
+pelo menos 1 (um) ano, para assegurar o exercício de direitos, liberdades e prerrogativas em favor da totalidade 
+ou de parte de seus membros ou associados, na forma de seus estatutos e desde que pertinentes a suas 
+finalidades, dispensada, para tanto, autorização especial; 
+IV - pela Defensoria Pública, quando a tutela requerida for especialmente relevante para a promoção dos direitos 
+humanos e a defesa dos direitos individuais e coletivos dos necessitados, na forma do inciso LXXIV do art. 5o da 
+Constituição Federal. 
+ 
+Competência – STF 
+● Art. 102. Compete ao Supremo Tribunal Federal, precipuamente, a guarda da Constituição, cabendo-lhe: 
+I - processar e julgar, originariamente: 
+q) o mandado de injunção, quando a elaboração da norma regulamentadora for atribuição do Presidente da 
+República, do Congresso Nacional, da Câmara dos Deputados, do Senado Federal, das Mesas de uma dessas Casas 
+Legislativas, do Tribunal de Contas da União, de um dos Tribunais Superiores, ou do próprio Supremo Tribunal 
+Federal; 
+II - julgar, em recurso ordinário: 
+a) o habeas corpus, o mandado de segurança, o habeas data e o mandado de injunção decididos em única 
+instância pelos Tribunais Superiores, se denegatória a decisão; 
+ 
+Competência – STJ 
+● Art. 105. Compete ao Superior Tribunal de Justiça: 
+
+ 
+ 
+29 
+www.g7juridico.com.br 
+I - processar e julgar, originariamente: 
+h) o mandado de injunção, quando a elaboração da norma regulamentadora for atribuição de órgão, entidade ou 
+autoridade federal, da administração direta ou indireta, excetuados os casos de competência do Supremo 
+Tribunal Federal e dos órgãos da Justiça Militar, da Justiça Eleitoral, da Justiça do Trabalho e da Justiça Federal; 
+ 
+Petição inicial 
+● Art. 4o  A petição inicial deverá preencher os requisitos estabelecidos pela lei processual e indicará, além do órgão 
+impetrado, a pessoa jurídica que ele integra ou aquela a que está vinculado. 
+● Art.  5o Recebida a petição inicial, será ordenada: 
+I - a notificação do impetrado sobre o conteúdo da petição inicial, devendo-lhe ser enviada a segunda via 
+apresentada com as cópias dos documentos, a fim de que, no prazo de 10 (dez) dias, preste informações; 
+II - a ciência do ajuizamento da ação ao órgão de representação judicial da pessoa jurídica interessada, devendo-
+lhe ser enviada cópia da petição inicial, para que, querendo, ingresse no feito. 
+ 
+Indeferimento 
+● Art. 6o  A petição inicial será desde logo indeferida quando a impetração for manifestamente incabível ou 
+manifestamente improcedente. 
+Parágrafo único. Da decisão de relator que indeferir a petição inicial, caberá agravo, em 5 (cinco) dias, para o 
+órgão colegiado competente para o julgamento da impetração. 
+● ATENÇÃO!!!!! 
+● CPC, Art. 1.070. É de 15 (quinze) dias o prazo para a interposição de qualquer agravo, previsto em lei ou em 
+regimento interno de tribunal, contra decisão de relator ou outra decisão unipessoal proferida em tribunal. 
+● Ocorre que a LMI é posterior ao CPC!! Assim, esse prazo deve ser interpretado como de 5 dias mesmo.  
+ 
+Caso 
+● EMENTA AGRAVO INTERNO EM MANDADO DE INJUNÇÃO. PORTE DE ARMA DE FOGO POR PROFISSIONAL DA 
+ADVOCACIA. AUSÊNCIA DE DEVER CONSTITUCIONAL DE LEGISLAR SOBRE O TEMA QUE DETERMINA O INSUCESSO 
+DA IMPETRAÇÃO. 1. À míngua de direito veiculado em norma constitucional de eficácia limitada, nos moldes 
+sustentados pelo agravante, a assegurar o porte de arma de fogo por advogado, não há lacuna regulamentadora 
+suscetível de colmatação em mandado de injunção. 2. Agravo interno conhecido e não provido, com aplicação, 
+no caso de votação unânime, da penalidade prevista no art. 1.021, § 4º, do CPC/2015, calculada à razão de 1% 
+(um por cento) sobre o valor atualizado da causa. 
+(MI 6889 AgR, Relator(a):  Min. ROSA WEBER, Tribunal Pleno, julgado em 13/03/2020, PROCESSO ELETRÔNICO 
+DJe-069 DIVULG 23-03-2020 PUBLIC 24-03-2020) 
+
+ 
+ 
+30 
+www.g7juridico.com.br 
+ 
+ 
+
+ 
+ 
+31 
+www.g7juridico.com.br 
+ 
+ 
+
+ 
+ 
+32 
+www.g7juridico.com.br 
+ 
+Tema: Habeas corpus coletivo 
+ 
+Habeas corpus coletivo 
+● Não tem regulamentação legal  
+● No julgamento do HC nº 143.641, o STF admitiu a figura do HC coletivo, embora sem previsão legal, para beneficiar 
+"todas as mulheres submetidas à prisão cautelar no sistema penitenciário nacional, que ostentem a condição de 
+gestantes, de puérperas ou de mães com crianças com até 12 anos de idade sob sua responsabilidade, e das 
+próprias crianças". 
+● O fundamento seria o princípio da atipicidade das ações coletivas e analogia ao MI coletivo: CDC, Art. 83. Para a 
+defesa dos direitos e interesses protegidos por este código são admissíveis todas as espécies de ações capazes de 
+propiciar sua adequada e efetiva tutela. 
+● A questão mais problemática aqui é que as pessoas beneficiadas pelo HC estão em situações muito diversas entre 
+si. Não se sabe quem são as presas, nem quem são as autoridades coatoras, nem se há, efetivamente, coação. 
+Trata-se de uma coação hipotética, tendo o HC sido ajuizado contra todos os juízes com competência criminal do 
+país.  
+● Com isso, a ordem do STF foi apenas de que os juízes avaliem cada um dos casos, ou seja, a decisão se resume a 
+determinar que os juízes cumpram o que está na lei 13.257/2016! 
+● Esse caso houve um HC sobre coação e ordem hipotéticas  
+● Já no caso do HC 165704 houve uma atuação mais estrutural com medidas de acompanhamento para o HC. Ainda 
+assim, cai na mesma crítica de coação e grupos hipotéticos  
+● O problema do HC coletivo é o de encontrar um litígio coletivo que se refira a um grupo de pessoas que tenham 
+ameaça ou privação de liberdade  

@@ -1,0 +1,1034 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+MÁRCIO FRIGGI 
+DIREITO PENAL 
+AULA 23 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário: 
+EXTINÇÃO DA PUNIBILIDADE 
+1. Introdução 
+2. Causas extintivas da punibilidade  
+3. Efeitos 
+4. Não confundir causas de extinção da punibilidade com as escusas absolutórias: 
+5. Morte do agente 
+6. Anistia 
+7. Graça 
+8. Indulto 
+9. Abolitio criminis 
+10. Decadência 
+11. Perempção 
+12. Renúncia 
+13. Retratação do agente 
+14. Perdão judicial 
+15. Perdão aceito 
+16. Extinção da Punibilidade  
+EFEITOS DA CONDENAÇÃO 
+1. Conceito de condenação 
+2. Espécies: 
+3. Efeitos Extrapenais Genéricos (art. 91 do CP): 
+4. Efeitos extrapenais específicos (art. 92 do CP) – Não são automáticos. 
+7. Efeitos da condenação fora do Código Penal (alguns exemplos): 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+8. Suspensão dos direitos políticos: 
+9. Outros efeitos: 
+ 
+Bloco 1 
+ 
+Na aula de hoje, o professor trabalhará a extinção da punibilidade e os efeitos da condenação. 
+ 
+EXTINÇÃO DA PUNIBILIDADE 
+ 
+1. Introdução: 
+A punição é a consequência necessária e natural da prática de um fato típico, antijurídico e culpável (princípio 
+da inderrogabilidade da pena). 
+Com a prática do crime, o direito de punir do Estado, que era abstrato, torna-se concreto, surgindo a 
+punibilidade. O direito de punir abrange: a) ameaçar com pena; b) aplicar a pena; c) executar a pena. 
+ 
+✓ A punibilidade é o direito de punir do Estado.  
+✓ O direito de punir do Estado pode abarcar algumas situações: 1) direito de punir abstrato (quando há 
+a norma incriminadora lançada na lei penal); 2) direito de punir concreto (ocorre com a violação da 
+norma incriminadora; 3) direito de executar a pena. 
+✓ A punição pela violação da norma penal incriminadora é direito e dever do Estado (princípio da 
+inderrogabilidade). 
+ 
+2. Causas extintivas da punibilidade – generalidades: 
+ 
+Em algumas situações, há mitigação do princípio da inderrogabilidade. Isso se verifica quando presente uma 
+das causas extintivas da punibilidade previstas exemplificativamente no art. 107 do Código Penal.  
+ 
+O art. 107 é exemplificativo: existem outras causas extintivas da punibilidade espalhadas pelo Código Penal.  
+Ex.: art. 312, § 3º, 1ª parte (a reparação do dano no peculato culposo, antes da sentença final irrecorrível, 
+extingue a punibilidade); art. 89, § 5º, da Lei nº 9099/95; conciliação frutífera nos crimes contra a honra (arts. 
+520 a 522 do CPP); cumprimento de ANPP (art. 28-A, § 13, do CPP) etc. 
+ 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+❖ A punibilidade não é componente do conceito analítico de crime, mas consequência da prática de um 
+fato típico, antijurídico e culpável (em sentido contrário, Muñoz Conde – divisão quadripartida do 
+delito). 
+ 
+Todas as vezes em que falamos de prazos relacionados à extinção da punibilidade, trata-se de matéria 
+penal material. Tudo o que leva ao reconhecimento, modificação ou extinção do direito de punir do 
+Estado é matéria de direito penal material. 
+O professor explica que existem causas de extinção da punibilidade que estão atreladas ao exercício 
+de um determinado direito (prescrição e decadência - Ambas se referem a prazos de direito material 
+e devem ser contadas à luz do art. 10 do CP). 
+CP, Art. 10 - O dia do começo inclui-se no cômputo do prazo. Contam-se os dias, os meses e os anos 
+pelo calendário comum. (Redação dada pela Lei nº 7.209, de 11.7.1984) 
+ 
+A punibilidade não se encaixa no conceito analítico de infração penal, pois ou há um cenário bipartido 
+(fato típico + ilicitude) ou cenário tripartido (fato típico + ilicitude + culpabilidade). 
+A punibilidade nascerá em concreto com a prática do fato típico e ilícito, identificada a culpabilidade 
+do autor. 
+ 
+❖ Quando pode ser declaração extinta a punibilidade? Art. 61, caput, do CPP: possibilidade de 
+declaração na fase de investigação. Duas posições.  
+CPP, Art. 61.  Em qualquer fase do processo, o juiz, se reconhecer extinta a punibilidade, deverá 
+declará-lo de ofício. 
+Parágrafo único.  No caso de requerimento do Ministério Público, do querelante ou do réu, o juiz 
+mandará autuá-lo em apartado, ouvirá a parte contrária e, se o julgar conveniente, concederá o prazo 
+de cinco dias para a prova, proferindo a decisão dentro de cinco dias ou reservando-se para apreciar 
+a matéria na sentença final. 
+ 
+1ª posição: faz uma interpretação mais literal, indicando que somente é possível a declaração de extinção da 
+punibilidade com o processo instalado (conhecimento ou execução). 
+ 
+2ª posição: faz uma interpretação teleológica, indicando que é possível a declaração de extinção da 
+punibilidade na fase investigatória ou processual. 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+❖ São admitidas causas supralegais de extinção da punibilidade? 
+Sim, pois se trata de uma matéria favorável ao réu. Portanto, é possível falar em analogia in bonam partem.  
+ 
+Exemplo:  
+S. 554 STF: “O pagamento de cheque emitido sem provisão de fundos, após o recebimento da denúncia, não 
+obsta ao prosseguimento da ação penal”.  
+ 
+✓ Obs.: o professor destaca que as causas supralegais de extinção da punibilidade não devem ser criadas 
+aleatoriamente, mas devem ter uma fundamentação segura. 
+ 
+3. Momento de ocorrência da causa extintiva da punibilidade e efeitos: 
+Pretensão significa a exigência de subordinação do interesse próprio ao alheio. 
+• 
+PRETENSÃO PUNITIVA (antes do trânsito em julgado da condenação para ambas as partes): 
+decadência, perempção, renúncia ao direito de queixa, perdão aceito, retratação do agente e perdão 
+judicial.  
+• 
+PRETENSÃO EXECUTÓRIA (após o trânsito em julgado da condenação para ambas as partes): indulto 
+e graça (fora do art. 107 do CP podem ser citadas as hipóteses de cumprimento de sursis e livramento 
+condicional sem revogação). 
+ 
+❖ Existem causas extintivas da punibilidade que podem atingir tanto a pretensão punitiva como 
+também a pretensão executória: morte do agente, anistia*, abolitio criminis* e prescrição.  
+ 
+Efeitos: 
+ 
+• PRETENSÃO PUNITIVA: apaga todos os efeitos de eventual sentença condenatória já́ proferida. Não subsiste 
+qualquer efeito da condenação, penal  (ex.: revogação de sursis) ou extrapenal (ex.: obrigação de indenizar; 
+perda de cargo/emprego ou função pública). 
+ 
+• PRETENSÃO EXECUTÓRIA: apaga somente a pena (efeito principal da condenação). Todos os demais efeitos 
+da condenação, penais e extrapenais, permanecem intactos.  
+ 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+Bloco 2 
+ 
+❖ Em reforço, o STJ editou a Súmula nº 631: “O indulto extingue os efeitos primários da condenação 
+(pretensão executória), mas não atinge os efeitos secundários, penais ou extrapenais.” 
+❖ EXCEÇÃO: A anistia e a abolitio criminis, quando ocorrem após o trânsito em julgado para ambas as 
+partes, apagam todos os efeitos penais – principais e secundários – da condenação (art. 2º do CP), 
+mas permanecem os extrapenais. Obviamente, caso aconteçam antes do trânsito em julgado da 
+condenação para ambas as partes, uma vez que o título penal não está consolidado, não remanescerá 
+efeito de qualquer ordem. 
+ 
+4. Não confundir causas de extinção da punibilidade com as escusas absolutórias: 
+São causas que fazem com que a um fato típico, antijurídico e culpável, não se associe pena alguma, por razões 
+de utilidade pública. 
+Distinguem-se das causas extintivas da punibilidade, porque nas escusas o legislador entendeu por bem não 
+punir o agente por razões de política criminal. Impedem ab initio a investigação, ação penal e condenação. 
+Estão previstas nos arts. 181, I e II (imunidade penal absoluta nos crimes contra o patrimônio) e 348, § 2º 
+(isenção de pena no favorecimento pessoal).  
+ 
+CP, Art. 181 - É isento de pena quem comete qualquer dos crimes previstos neste título, em prejuízo:            (Vide 
+Lei nº 10.741, de 2003) 
+I - do cônjuge, na constância da sociedade conjugal; 
+II - de ascendente ou descendente, seja o parentesco legítimo ou ilegítimo, seja civil ou natural. 
+ 
+CP, art. 348,  § 2º - Se quem presta o auxílio é ascendente, descendente, cônjuge ou irmão do criminoso, fica 
+isento de pena. 
+ 
+✓ Nas escusas absolutórias, o direito de punir não nasce em concreto. Ele é obstado. 
+✓ Nas causas de extinção da punibilidade, havendo a prática do fato típico, nasce o direito de punir em 
+concreto.  
+ 
+5. Morte do agente:  
+ 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+• Fundamentos 
+a) Princípio da personalidade (intranscendência) da pena (CF, art. 5º, XLV); 
+ 
+b) “Mors omnia solvit” – A morte tudo absolve. 
+ 
+• Causa personalíssima: a extinção da punibilidade pela morte de um dos agentes não se comunica aos demais 
+agentes envolvidos no crime.  
+ 
+• Responsabilidade penal por crime ambiental e extinção da pessoa jurídica 
+PENAL E PROCESSUAL PENAL. RECURSO ESPECIAL. CRIME DE POLUIÇÃO (ART. 54, § 2º, V, DA LEI 9.605/1998). 
+CONDUTA PRATICADA POR SOCIEDADE EMPRESÁRIA POSTERIORMENTE INCORPORADA POR OUTRA. 
+EXTINÇÃO DA INCORPORADA. ART. 1.118 DO CC. PRETENSÃO DE RESPONSABILIZAÇÃO PENAL DA 
+INCORPORADORA. DESCABIMENTO. PRINCÍPIO DA INTRANSCENDÊNCIA DA PENA. APLICAÇÃO ANALÓGICA 
+DO ART. 107, I, DO CP. EXTINÇÃO DA PUNIBILIDADE MANTIDA. RECURSO ESPECIAL DESPROVIDO. 
+4. O princípio da intranscendência da pena, previsto no art. 5º, XLV, da CR/1988, tem aplicação às pessoas 
+jurídicas. Afinal, se o direito penal brasileiro optou por permitir a responsabilização criminal dos entes 
+coletivos, mesmo com suas peculiaridades decorrentes da ausência de um corpo biológico, não pode negar-
+lhes a aplicação de garantias fundamentais utilizando-se dessas mesmas peculiaridades como argumento. 
+[...] 
+6. Este julgamento tratou de situação em que a ação penal foi extinta pouco após o recebimento da denúncia, 
+muito antes da prolação da sentença. Ocorrendo fraude na incorporação (ou, mesmo sem fraude, a realização 
+da incorporação como forma de escapar ao cumprimento de uma pena aplicada em sentença definitiva), 
+haverá evidente distinção em face do precedente ora firmado, com a aplicação de consequência jurídica 
+diversa. É possível pensar, em tais casos, na desconsideração ou ineficácia da incorporação em face do Poder 
+Público, a fim de garantir o cumprimento da pena. 
+7. Diversamente, a responsabilidade civil pelos danos causados ao meio ambiente ou a terceiros, bem como 
+os efeitos extrapenais de uma sentença condenatória eventualmente já proferida quando realizada a 
+incorporação, são transmissíveis à incorporadora. 
+8. Recurso especial desprovido. (REsp n. 1.977.172/PR, relator Ministro Ribeiro Dantas, Terceira Seção, julgado 
+em 24/8/2022, DJe de 20/9/2022.) 
+ 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+• Prova da morte do agente 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+A extinção da punibilidade pela morte do agente só pode ser provada mediante certidão de óbito expedida 
+pelo Cartório de Registro Civil das Pessoas Naturais (art. 62 do CPP) 
+ 
+❖ Certidão de óbito falsa? 
+ 
+ 
+ 
+6. Anistia: 
+a) Conceito: anistia é a exclusão, por lei ordinária dotada de efeitos retroativos, de um ou mais fatos 
+criminosos do raio de incidência do Direito Penal.  
+ 
+• 
+Semelhança entre anistia e abolitio criminis: são veiculadas por lei ordinária (competência do 
+Congresso Nacional – art. 48, VIII, CF). A iniciativa é livre. A declaração de extinção da punibilidade 
+cabe ao juiz. 
+ 
+Distinção entre anistia e abolitio criminis: 
+ 
+- “Abolitio criminis”: o crime deixa de existir – Essa lei revoga o tipo penal (exemplo: crime de adultério). 
+-  Anistia: retira do campo de incidência do Direito Penal um ou mais fatos, que continuam típicos - Trata-se 
+de lei que retira todo o significado penal de determinada conduta. 
+A lei de anistia não revoga tipo penal e essa é a distinção entre anistia e abolitio criminis. 
+ 
+b) Espécies de anistia 
+• Própria e imprópria 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+ 
+• Incondicionada e condicionada:  
+ 
+ 
+ 
+• Geral (absoluta) e parcial (relativa): 
+ 
+ 
+c) Efeitos  
+A anistia tem eficácia “ex tunc”. A anistia apaga todos os efeitos penais de eventual sentença condenatória já́ 
+proferida (reincidência, maus antecedentes, entre outros). Permanecem íntegros, entretanto, os efeitos civis 
+da sentença condenatória definitiva, que, por esse motivo, subsiste como título executivo judicial no campo 
+civil.  
+ 
+d) Crimes hediondos e equiparados  
+A anistia é vedada nos crimes hediondos e equiparados (CF, art. 5º, XLIII).  
+ 
+CF, art. 5º, XLIII - a lei considerará crimes inafiançáveis e insuscetíveis de graça ou anistia a prática da tortura, 
+o tráfico ilícito de entorpecentes e drogas afins, o terrorismo e os definidos como crimes hediondos, por eles 
+respondendo os mandantes, os executores e os que, podendo evitá-los, se omitirem 
+ 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+e) Aplicação 
+ 
+❖ É possível aplicar a anistia aos crimes comuns, que não sejam políticos, eleitorais e militares? Chama-se 
+anistia especial quando incide sobre crimes políticos. 
+ 
+ 
+O professor destaca que não há vedação legal, mas o instituto está mais relacionado a crimes políticos. 
+ 
+❖ Exemplo de anistia: art. 1.º da Lei 6.683/1979 – pelo qual foi concedida anistia a todos que, no período 
+compreendido entre 2 de setembro de 1961 e 15 de agosto de 1979, cometeram crimes políticos ou 
+conexos com estes, crimes eleitorais, aos que tiveram seus direitos políticos suspensos e aos 
+servidores da Administração Direta e Indireta, de fundações vinculadas ao poder público, aos 
+servidores dos Poderes Legislativo e Judiciário, aos Militares e aos dirigentes e representantes 
+sindicais, punidos com fundamento em Atos Institucionais e Complementares. 
+ 
+7. Graça: 
+• 
+A graça também é denominada de “indulto individual”. É de iniciativa do condenado, do MP, do 
+Conselho Penitenciário ou da Autoridade Administrativa (art. 188 da LEP). 
+• 
+A graça atinge somente a pretensão executória. Portanto, ela só se manifesta após o trânsito em 
+julgado definitivo da condenação (admitiu antes do trânsito em julgado – ADI 5874/DF). 
+• 
+A graça é concedida por decreto do Presidente da República (art. 84, XII, CF). É um ato privativo e 
+discricionário (pode haver delegação a Ministros, PGR ou AGU – art. 84, parágrafo único, CF).  
+Cabe controle de constitucionalidade (ADI 5874/DF). O juiz deve declará-la. 
+ 
+a) Conceito: É a causa extintiva da punibilidade que tem como objeto crimes comuns, com sentença 
+condenatória transitada em julgado, e que beneficia pessoa determinada, mediante a extinção ou comutação 
+da pena aplicada.  
+ 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+b) Efeitos: A graça, por atingir somente a pretensão executória, apaga somente a pena. Todos os demais 
+efeitos da condenação continuam válidos, restando íntegros os efeitos penais secundários e também os 
+efeitos de natureza cível.  
+ 
+Bloco 3 
+ 
+c) Espécies: plena (ou total) e parcial 
+ 
+ 
+d) Crimes hediondos e equiparados  
+A graça também não é admitida nos crimes hediondos e equiparados (CF, art. 5º, XLIII).  
+ 
+8. Indulto: 
+a) Conceito: É a modalidade de clemência soberana, concedida de modo espontâneo pelo Presidente da 
+República a todos os condenados que preencherem os requisitos exigidos pelo decreto de indulto.  
+ 
+ 
+• 
+O indulto somente pode ser concedido após o trânsito em julgado definitivo da condenação. No 
+entanto, o STF, de forma excepcional, já admitiu o indulto antes do trânsito em julgado da condenação 
+(HC nº 87.801; ADI 5874/DF). 
+ 
+• 
+O indulto é concedido por decreto do Presidente da República (art. 84, XII, CF). É um ato privativo e 
+discricionário (pode haver delegação a Ministros, PGR ou AGU – art. 84, parágrafo único, CF). Cabe 
+controle de constitucionalidade (ADI 5874/DF). Cabe ao juiz declará-lo. 
+ 
+b) Efeitos: o indulto, por atingir somente a pretensão executória, apaga somente a pena. Todos os demais 
+efeitos da condenação continuam válidos, restando íntegros os efeitos penais secundários e os efeitos de 
+natureza cível.  
+ 
+✓ Obs.: a graça é provocada e individual. O indulto é espontâneo e coletivo. 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+c) Espécies  
+• Total e parcial: 
+ 
+ 
+• Incondicionado e condicionado:  
+ 
+ 
+ 
+d) Crimes hediondos e equiparados 
+ 
+ 
+❖ A proibição do indulto pela Lei 8072/90 (art. 2º, I) para os crimes hediondos e equiparados é 
+constitucional ou inconstitucional (art. 5º, XLIII, CF)? 
+ 
+ 
+d) Súmulas  
+• 
+Nº 535 STJ: “A prática de falta grave não interrompe o prazo para fim de comutação de pena ou 
+indulto”.  
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+• 
+Nº 631 STJ: O indulto extingue os efeitos primários da condenação (pretensão executória), mas não 
+atinge os efeitos secundários, penais ou extrapenais.  
+ 
+ 
+9. Abolitio criminis: 
+• 
+É a nova lei que exclui o significado penal de um fato até então considerado criminoso. Alcança a 
+execução e os efeitos penais – principais e secundários – da sentença condenatória (art. 2º, caput, 
+CP). Sobrevivem, entretanto, os efeitos civis de eventual condenação.  
+ 
+• 
+Quem vai declarar a extinção da punibilidade pela abolitio criminis? Depende do momento 
+procedimental em que ocorrer a abolitio criminis: 
+1. No curso do processo, seja em 1ª instância, seja em 2ª instância: o juízo natural. Em grau recursal ou 
+competência originária, por exemplo, é o Relator.  
+2. Nos processos findos com o condenado cumprindo pena: é o juízo da execução penal. Fundamento 
+legal: artigo 66, I e II, LEP e Súmula 611 STF. 
+ 
+10. Decadência: 
+ 
+• 
+Decadência é a perda do direito de queixa ou de representação em face da inércia de seu titular 
+(ofendido ou representante legal, ou, à sua falta, cônjuge, ascendente, descendente ou irmão – art. 
+24, parágrafo único, e 31 do CPP) durante o prazo legalmente previsto (Prazo de direito material – 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+art. 10 do CP). Não aplicável para os casos de ação penal condicionada à requisição do Ministro da 
+Justiça. 
+ 
+• 
+O prazo, em regra, é de seis meses e não se suspende ou se interrompe. É contado do dia em que 
+vier a saber quem é o autor ou, no caso do art. 29, do dia em que se esgotar o prazo para o 
+oferecimento de denúncia (art. 38, caput, CP e art. 103 do CP). Pode haver prazos específicos: ex. art. 
+529 do CPP. 
+ 
+A Decadência é a perda do direito de ação pelo decurso do tempo. Ela ocorre em cenários em que a ação é 
+privativa do ofendido ou de seus sucessores (CADI - cônjuge, ascendente, descendente ou irmão). 
+ 
+ 
+11. Perempção: 
+ 
+• 
+É a sanção jurídica cominada ao querelante, consistente na perda, em face de sua inércia, do direito 
+de demandar o querelado. 
+• 
+É oriunda do não exercício tempestivo do dever de movimentação do processo. 
+• 
+Querelante inerte deve ser notificado para dar andamento ao feito, o que não ocorre nos casos do 
+art. 100, par. 4º., CP (morte ou declaração de ausência do querelante) (art. 60, II, do CPP). 
+• 
+Aplicável apenas às ações penais exclusivamente privadas (art. 29 do CPP). 
+• 
+Verifica-se nas hipóteses do art. 60 do CPP. 
+ 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+CPP, Art. 29.  Será admitida ação privada nos crimes de ação pública, se esta não for intentada no prazo legal, 
+cabendo ao Ministério Público aditar a queixa, repudiá-la e oferecer denúncia substitutiva, intervir em todos 
+os termos do processo, fornecer elementos de prova, interpor recurso e, a todo tempo, no caso de negligência 
+do querelante, retomar a ação como parte principal. 
+ 
+CPP, art. 60.  Nos casos em que somente se procede mediante queixa, considerar-se-á perempta a ação penal: 
+I - quando, iniciada esta, o querelante deixar de promover o andamento do processo durante 30 dias seguidos; 
+II - quando, falecendo o querelante, ou sobrevindo sua incapacidade, não comparecer em juízo, para 
+prosseguir no processo, dentro do prazo de 60 (sessenta) dias, qualquer das pessoas a quem couber fazê-lo, 
+ressalvado o disposto no art. 36; 
+ III - quando o querelante deixar de comparecer, sem motivo justificado, a qualquer ato do processo a que 
+deva estar presente, ou deixar de formular o pedido de condenação nas alegações finais; 
+IV - quando, sendo o querelante pessoa jurídica, esta se extinguir sem deixar sucessor. 
+ 
+12. Renúncia: 
+ 
+• 
+É a abdicação do ofendido ou de seu representante legal do direito de promover a ação penal privada. 
+A renúncia somente ocorre antes de iniciada a ação penal privada, pois o art. 104, "caput“, do CP diz 
+que ela obsta o oferecimento da queixa. 
+ 
+Espécies: 
+1. Expressa: feita por declaração assinada pelo ofendido, por seu procurador com poderes especiais ou 
+representante legal; 
+2. Tácita: é a prática pelo ofendido, de ato incompatível com a vontade de quem pretende iniciar uma 
+ação penal, ressalvado por lei o fato de o ofendido receber indenização pelo dano causado pelo crime 
+(art. 104, parágrafo único, CP). 
+ 
+Bloco 4 
+• 
+Art. 49 do CPP: A renúncia ao direito de queixa, em relação a um dos autores do crime (querelados), 
+a todos se estenderá – Princípio da indivisibilidade (art. 48 do CPP). Ao reverso, se dois forem os 
+ofendidos (querelantes), a renúncia de um deles não se estenderá ao outro. 
+✓ Isso ocorre para que a queixa-crime não seja usado como instrumento de vingança pessoal. 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+• 
+Renúncia ao direito de queixa ou representação por imposição legal – composição judicial (art. 74, 
+par. ún., da L. 9099/95).  
+• 
+Tem-se admitido renúncia expressa ao direito de representação como causa de extinção da 
+punibilidade, aplicando-se o art. 107, V, CP por analogia. 
+ 
+13. Retratação do agente: 
+Conceito: retratar-se significa desdizer-se. A retratação revela o arrependimento de quem violou a lei penal. 
+A retratação só é possível nos casos em que a lei expressamente prevê esse instituto como causa extintiva 
+da punibilidade.  
+ 
+• 
+Algumas hipóteses legais:  
+• 
+CP, art. 143: calúnia e difamação. Por esse motivo, não extingue a punibilidade no crime de injúria, 
+pois nessa situação não foi expressamente prevista. 
+• 
+CP, art. 342, § 2º: falso testemunho (antes da sentença em que cometido o falso). 
+ 
+14. Perdão judicial: 
+ 
+a) Conceito: perdão judicial é o ato exclusivo de integrante do Poder Judiciário que, na sentença ou no 
+acórdão, deixa de aplicar a pena ao réu.  
+• 
+O perdão judicial  só extingue a punibilidade nas hipóteses expressamente previstas em lei.  
+Exemplo – artigo 29, § 2º Lei 9.605/98.  
+ 
+Pode haver aplicação por analogia? Duas posições. 
+O professor destaca que existe o perdão judicial para casos explícitos na legislação e um exemplo disso 
+é o homicídio culposo do CP. Entretanto, não há previsão de perdão judicial para o homicídio culposo 
+do CTB. Diante disso, há quem sustente a possibilidade de aplicar o perdão judicial por analogia nessas 
+casos. 
+ 
+❖ Importante: o ato judicial que concede o perdão tem natureza jurídica de sentença, até porque ela 
+precisa concluir se os requisitos do perdão judicial estão presentes. A sentença concessiva de perdão 
+judicial é declaratória de extinção da punibilidade (Súmula 18 STJ). 
+ 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+b) Natureza jurídica  
+Além de ser uma causa extintiva da punibilidade, o perdão judicial constitui-se em direito subjetivo do réu. 
+Portanto, o juiz tem discricionariedade para avaliar a presença dos requisitos do perdão judicial. Entretanto, 
+caso conclua que os requisitos estão presentes, ele não pode negar o benefício.  
+ 
+c) Aplicabilidade  
+Em regra, o Direito Penal brasileiro prevê o perdão judicial para crimes culposos - exemplos: homicídio 
+culposo, lesão corporal culposa e receptação culposa. Entretanto, embora essa não seja a tradição brasileira, 
+também é possível o perdão judicial em crimes dolosos – exemplos: CP, art. 140, § 1º (injúria) e perdão judicial 
+como benefício derivado do acordo de colaboração premiada (Leis nº 12.850/13 e 9.807/99, por exemplo).  
+ 
+d) Incomunicabilidade no concurso de pessoas  
+O perdão judicial tem natureza subjetiva ou pessoal. Em outras palavras, ele nã̃o se comunica no caso de 
+concurso de pessoas.  
+ 
+e) Perdão judicial x escusas absolutórias 
+ 
+ 
+ 
+ 
+f) Perdão judicial x perdão do ofendido 
+ 
+ 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+O perdão do ofendido se aproxima da renúncia porque ambos se relacionam à ação penal privada, como regra 
+geral.  
+A renúncia implica na abdicação do direito de queixa (antes do início da ação penal privada). 
+O perdão do ofendido traduz a mesma ideia da renúncia, mas após o início da ação penal privada. 
+ 
+15. Perdão aceito: 
+• 
+É o ato pelo qual, após iniciada a ação penal privada, o ofendido ou seu representante legal 
+(querelante) desiste de seu prosseguimento (107, V, 2a parte, do Código Penal); 
+• 
+Somente pode ser concedido após o início da ação penal privada e até o trânsito em julgado da 
+sentença condenatória, após o que, não mais é admitido (art. 106, § 2º, do CP); 
+• 
+O perdão do ofendido apenas produz efeitos quando é aceito - natureza bilateral. 
+ 
+Espécies: 
+1. Processual: é o concedido nos autos da ação penal privada (art. 106, "caput", 1a figura); 
+2. Extraprocessual: é o concedido fora dos autos da ação penal privada (art. 106, "caput", 2a figura); 
+ 
+3. Expresso: é o concedido por meio de declaração assinada pelo ofendido, seu representante legal ou 
+procurador com poderes especiais; 
+ 
+4. Tácito: é o que resulta da prática de ato incompatível com a vontade de prosseguir na ação (art. 106, § 1º); 
+• 
+O perdão oferecido a um dos querelados (autores do crime), a todos os demais se estende, no caso 
+de concurso de agentes (art. 106, I, do CP); 
+• 
+ Ao reverso, se dois os ofendidos (querelantes), o perdão concedido por um deles não prejudica o 
+direito do outro (art. 106, II, do CP); 
+• 
+ O perdão não produz efeito quando recusado pelo querelado (art. 106, III, do Código Penal). Natureza 
+bilateral do perdão do ofendido (o silêncio implica em aceitação – art. 58 do CPP). 
+ 
+16. Extinção da Punibilidade – Crimes Acessórios, Complexos e Conexos: 
+ 
+Regras do art. 108 do CP 
+a) A extinção da punibilidade de crime que é pressuposto de outro não se estende a este (crimes acessórios); 
+b) A extinção da punibilidade de crime que é elemento de outro não se estende a este (crimes complexos);  
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+c) A extinção da punibilidade de crime que é circunstância agravante de outro não se estende a este (figuras 
+qualificadas ou agravas pela conexão); 
+d) Nos crimes conexos, a extinção da punibilidade de um deles não impede, quanto aos outros, a agravação 
+da pena resultante da conexão (independentemente da espécie de conexão). 
+ 
+✓ A regra do art. 108 do CP é complementada pelo art. 119 do CP. 
+ 
+CP, Art. 119 - No caso de concurso de crimes, a extinção da punibilidade incidirá sobre a pena de cada um, 
+isoladamente.  (Redação dada pela Lei nº 7.209, de 11.7.1984) 
+ 
+ 
+EFEITOS DA CONDENAÇÃO 
+O professor relembra que o principal efeito da condenação é a pena criminal imposta. Também há os efeitos 
+secundários, que são os reflexos de eventual condenação: maus antecedentes, reincidência, revogação de 
+benefícios etc. 
+Também há os efeitos extrapenais da condenação, como: obrigação de indenizar, perda de 
+cargo/função/mandato, inabilitação para dirigir veículo automotor etc,. 
+ 
+1. Conceito de condenação: é o ato pelo qual o Juiz transforma o preceito sancionador da norma penal 
+incriminadora de abstrato em concreto, impondo ao condenado a execução forçada a sanção. 
+ 
+❖ A sentença que aplica medida de segurança produz efeitos da condenação? 
+• Inimputáveis: não (sentença absolutória imprópria). Ela não acarreta efeitos da condenação.; 
+• Semi-imputáveis: sim (sentença condenatória). 
+ 
+❖ A sentença proferida em sede de transação penal produz efeitos da condenação? 
+Não, pois a sentença que aplica a transação penal não é condenatória, mas meramente homologatória.  
+ 
+Súmula vinculante 35 do STF: A homologação da  transação penal prevista no artigo 76 da Lei 9.099/1995 não 
+faz coisa julgada material e, descumpridas suas cláusulas, retoma-se a situação anterior, possibilitando-se ao 
+Ministério Público a continuidade da persecução penal mediante oferecimento de denúncia ou requisição de 
+inquérito policial. 
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+2. Espécies: 
+• 
+De Natureza Penal – principal (sanção penal) e secundários (espalhados pela legislação penal e 
+processual penal); 
+• 
+De Natureza Extrapenal – Genéricos e Específicos. 
+• 
+Exemplos de efeitos penais secundários: 
+ 
+- Pressuposto da reincidência (art. 63 CP); 
+ 
+- Pode inviabilizar o sursis (art. 77, I CP); 
+ 
+- Revoga o livramento condicional (art. 81, I e § 1º CP); 
+ 
+- Pode inviabilizar a substituição da PPL por PRD (art. 44, II e III CP). 
+ 
+Os efeitos extrapenais são cíveis ou administrativos. São previstos nos art. 91 e 92 do CP. 
+Para que eles se consolidem, é necessário que haja sentença penal condenatória definitiva. 
+ 
+3. Efeitos Extrapenais Genéricos (art. 91 do CP): 
+• 
+São aplicáveis a todos os delitos. Os efeitos genéricos são automáticos e não precisam ser declarados 
+na sentença. São eles: 
+ 
+a) Reparação do dano (art. 91, I, do CP): 
+• 
+Sentença penal condenatória: título executivo no cível – art. 515, VI, CPC. Demanda liquidação (salvo 
+execução pelo mínimo fixado na sentença – art. 387, IV, CPP). Alcança os herdeiros nos limites da 
+herança. Apenas o réu condenado pode ser executado no cível. Responsável civil deve ser demandado 
+na esfera própria (art. 64, caput, CPP) (ex. Art. 932 do CC). 
+ 
+O art. 387, IV, CPP estabelece a possibilidade fixar indenização mínima, desde que haja pedido da parte autora.  
+ 
+A reparação do dano não é pena. Aliás, efeitos extrapenais de condenação não são pena. O condenado pode 
+ser executado diretamente. O responsável civil, por sua vez, precisa ser demandado em esfera própria.  
+ 
+O professor explica que existe independência entre a esfera cível e a esfera penal. Mas algumas situações 
+fazem coisa julgada no cível.  
+ 
+
+ 
+ 
+20 
+www.g7juridico.com.br 
+• 
+Pode haver ação de indenização própria com ampla discussão. Faz coisa julgada no cível 
+apenas a absolvição por inexistência material do fato, reconhecimento de que o réu não foi 
+o autor e nos casos de legítima defesa, exercício regular de direito ou estrito cumprimento 
+de dever legal (cf. arts. 935 do CC e arts. 65/66 do CPP).  
+Cuidado: não se confunde com absolvição por falta de provas. 
+• 
+No caso de absolvição por estado de necessidade, permanece a responsabilidade civil, 
+quando o proprietário da coisa destruída ou deteriorada não for o responsável pelo perigo 
+(arts. 929/930 CC) – estado de necessidade agressivo. 
+ 
+Bloco 5 
+b) Confisco 
+• 
+Confisco clássico ou tradicional (art. 91, II, do CP): recai tão somente sobre instrumentos, produto 
+ou proveito do crime (em favor da União). Os instrumentos do crime somente serão confiscados se 
+consistirem em coisas cujo fabrico, porte, uso ou alienação constitua fato ilícito.  
+Exemplo: confisco de veículo com chassi adulterado. 
+Há exceções na lei especial (ex. lei de drogas). 
+A perda é em favor da União. É possível ter regras específicas para favorecer estados, por exemplo. 
+✓ Instrumentos: coisas materiais empregadas na prática do crime; 
+✓ Produto: coisa ou vantagem direta do crime. 
+✓ Proveito:  coisa obtida mediante sucessiva especificação, valor obtido com a venda ou fabricado por 
+meio do crime, qualquer vantagem obtida em contrapartida ao crime. Ex. Paga do homicídio 
+mercenário. 
+ 
+• 
+Confisco por equivalência ou subsidiário (art. 91, §§ 1º e 2º, do CP): confisco do patrimônio lícito 
+equivalente quando produto ou proveito não forem encontrados ou estiverem no exterior. Medidas 
+cautelares. Sequestro. Alienação antecipada.  
+✓ Trata-se de confisco do produto lícito do condenado, mas que seja equivalente ao que ele auferiu 
+ilicitamente. 
+• 
+“O confisco de bens por valor equivalente (art. 91, § 1º, do CP) depende de expressa decisão judicial 
+que fundamente a medida e indique a vinculação com o produto ou proveito do crime.” (STJ – HC 
+633.069/SP, Rel. Min. Reynaldo Soares da Fonseca, 5ª Turma, julgado em 09/03/2021). 
+ 
+
+ 
+ 
+21 
+www.g7juridico.com.br 
+• 
+Confisco alargado, ampliado ou perda alargada (art. 91-A do CP): perda, como produto ou proveito 
+do crime, dos bens correspondentes à diferença entre o valor do patrimônio do condenado e aquele 
+que seja compatível com o seu rendimento lícito. 
+✓ Trata-se de confisco daquele valor que o condenado tem e que não são comprovados como lícitos. 
+Exemplo: pessoa condenada por lavagem de dinheiro, que possui mansões e carros importados e uma 
+renda lícita ínfima. 
+• 
+O confisco alargado do art. 91- A do CP deve ser declarado expressamente pelo juiz (art. 91-A, § 4º, 
+CP).  
+ 
+❖ Requisitos necessários para o confisco alargado: 
+ 
+a) Condenação por infrações às quais a lei comine pena máxima superior a 06 anos de reclusão; 
+ 
+b) Incompatibilidade do patrimônio real do condenado com o rendimento lícito: 
+• Inversão do ônus da prova? Possibilidade de demonstração da procedência lícita ou da inexistência de 
+incompatibilidade pelo condenado (art. 91-A, § 2º, CP); 
+• Pedido pelo MP e momento adequado: o confisco alargado deve ser expressamente requerido pelo 
+Ministério Público no oferecimento da denúncia (art. 91-A, § 3º, CP). 
+ 
+❖ Confisco: últimos tópicos 
+• 
+Regra especial: art. 91-A, § 5º Os instrumentos utilizados para a prática de crimes por organizações 
+criminosas e milícias deverão ser declarados perdidos em favor da União ou do Estado, dependendo 
+da Justiça onde tramita a ação penal, ainda que não ponham em perigo a segurança das pessoas, a 
+moral ou a ordem pública, nem ofereçam sério risco de ser utilizados para o cometimento de novos 
+crimes. 
+• 
+Confisco alargado e medidas cautelares reais. Discussão.  
+• 
+Divergência na doutrina quanto à possibilidade de confisco por condenação por prática de 
+contravenção. Jurisprudência majoritária sinaliza pela possibilidade. 
+ 
+4. Efeitos extrapenais específicos (art. 92 do CP) – Não são automáticos. 
+ 
+CP, Art. 92 - São também efeitos da condenação:        (Redação dada pela Lei nº 7.209, de 11.7.1984) 
+
+ 
+ 
+22 
+www.g7juridico.com.br 
+I - a perda de cargo, função pública ou mandato eletivo:         (Redação dada pela Lei nº 9.268, de 1º.4.1996) 
+ 
+a) quando aplicada pena privativa de liberdade por tempo igual ou superior a um ano, nos crimes praticados 
+com abuso de poder ou violação de dever para com a Administração Pública;         (Incluído pela Lei nº 9.268, 
+de 1º.4.1996) 
+b) quando for aplicada pena privativa de liberdade por tempo superior a 4 (quatro) anos nos demais casos.         
+(Incluído pela Lei nº 9.268, de 1º.4.1996) 
+II – a incapacidade para o exercício do poder familiar, da tutela ou da curatela nos crimes dolosos sujeitos à 
+pena de reclusão cometidos contra outrem igualmente titular do mesmo poder familiar, contra filho, filha ou 
+outro descendente, tutelado ou curatelado, bem como nos crimes cometidos contra a mulher por razões da 
+condição do sexo feminino, nos termos do § 1º do art. 121-A deste Código;     (Redação dada pela Lei nº 14.994, 
+de 2024) 
+III - a inabilitação para dirigir veículo, quando utilizado como meio para a prática de crime doloso.           (Redação 
+dada pela Lei nº 7.209, de 11.7.1984) 
+§ 1º Os efeitos de que trata este artigo não são automáticos, devendo ser motivadamente declarados na 
+sentença pelo juiz, mas independem de pedido expresso da acusação, observado o disposto no inciso III do § 
+2º deste artigo.      (Incluído pela Lei nº 14.994, de 2024) 
+§ 2º Ao condenado por crime praticado contra a mulher por razões da condição do sexo feminino, nos termos 
+do § 1º do art. 121-A deste Código serão:     (Incluído pela Lei nº 14.994, de 2024) 
+I – aplicados os efeitos previstos nos incisos I e II do caput deste artigo;     (Incluído pela Lei nº 14.994, de 2024) 
+II – vedadas a sua nomeação, designação ou diplomação em qualquer cargo, função pública ou mandato 
+eletivo entre o trânsito em julgado da condenação até o efetivo cumprimento da pena;     (Incluído pela Lei nº 
+14.994, de 2024) 
+III – automáticos os efeitos dos incisos I e II do caput e do inciso II do § 2º deste artigo.     (Incluído pela Lei nº 
+14.994, de 2024) 
+ 
+• 
+São efeitos relacionados tão somente a determinados crimes: 
+ 
+a) Perda de cargo, função pública ou mandato eletivo (art. 92, I, CP): 
+Cargo: unidade de competência prevista em lei, com número definido, retribuída por PJ de Direito Público e 
+expressa por um agente; 
+Função: exercida por servidor público ou não no interesse da administração; 
+
+ 
+ 
+23 
+www.g7juridico.com.br 
+Mandato eletivo: conquistado por voto popular por tempo certo de duração. 
+ 
+• 
+Situações: 
+I - Quando aplicada PPL por tempo igual ou superior a um ano, nos crimes praticados com abuso de poder ou 
+violação de dever para com a Administração Pública (não apenas os crimes funcionais – arts. 312 a 347 do CP) 
+ II - Quando a pena de PPL aplicada for superior a quatro anos nos demais casos. 
+ 
+• 
+Qualquer cargo, função ou atividade ou apenas aquele no exercício do qual houve o abuso? Posições 
+divergentes: 
+• 
+STJ tem entendimento no sentido de que a função pública (em sentido amplo) que pode ser atingida 
+pela condenação é aquela ocupada à época do crime, salvo se a nova função tiver relação com as 
+atribuições anteriores (Informativo 599 STJ/2017). 
+• 
+“A perda da função pública pressupõe nexo direto entre o cargo exercido no momento do crime e a 
+prática delituosa, sendo inviável sua extensão a funções ocupadas posteriormente, mesmo que da 
+mesma natureza ou vinculadas à mesma administração.” (STJ – HC 576.175/SP – Rel. Min. Laurita 
+Vaz – DJe 17/06/2020). 
+ 
+• 
+Não há previsão legal para cassação de aposentadoria (STJ). 
+• 
+Perdido o cargo, função ou mandato, não é vedada a investidura em outra função pública, mas é 
+vedada a reintegração à situação anterior (art. 93, par. ún., CP). 
+• 
+Mandatos de Deputados Federais e Senadores só podem ser perdidos por decisão da respectiva Casa 
+(art. 55, § 2º, CF). 
+ 
+• 
+Membros vitalícios do MP. Discussões: 
+• 
+MP da União (art. 208 da LC 75/93) – basta decisão judicial transitada em julgado (qualquer); 
+• 
+MP dos Estados (art. 38, § 1º, I a III da Lei 8625/93) – depende de ação civil específica movida pelo 
+PGJ. 
+ 
+b)  Incapacidade para o exercício do poder familiar, da tutela ou da curatela nos crimes dolosos sujeitos à 
+pena de reclusão cometidos contra outrem igualmente titular do mesmo poder familiar, contra filho, filha 
+ou outro descendente, tutelado ou curatelado, bem como nos crimes cometidos contra a mulher por razões 
+da condição do sexo feminino, nos termos do § 1º do art. 121-A deste Código (art. 92, II, do CP):  
+
+ 
+ 
+24 
+www.g7juridico.com.br 
+• 
+Atenção para a nova redação da Lei n° 14.994/24. Situações: 
+1. Vítima compartilha o poder familiar com o autor; 
+2. Vítima é filho ou qualquer descendente do autor; 
+3. Vítima é tutelado ou curatelado do autor; 
+4. Qualquer cenário de aplicação do § 1º do art. 121-A (art. 121-A e 129, § 13 p. ex.). 
+ 
+• 
+A incapacidade é permanente e se verifica desde que o crime seja doloso e sujeito à pena de reclusão 
+(ainda que pena de outra qualidade seja efetivamente aplicada).  
+• 
+Qualquer crime doloso (não é exigível abuso do poder familiar, tutela ou curatela). Na prática, é 
+inaplicável aos delitos contra a assistência familiar (arts. 244 a 247), apenados com detenção (exceção 
+- art. 245, par. 1º e 2º). 
+❖ Extensível apenas quanto ao filho, tutelado ou curatelado ofendido? Crime praticado contra 
+qualquer descendente pode ensejar a perda do poder familiar ou mesmo em qualquer situação de 
+contexto do art. 121-A, § 1º, CP. 
+ 
+c) Inabilitação para dirigir veículo, quando utilizado como meio para a prática de crime doloso (art. 92, III, 
+do CP):  
+• 
+O crime deve ser doloso e o automóvel deve ser o meio utilizado para a prática do crime. 
+• 
+Do que difere da suspensão ou proibição de se obter permissão ou habilitação para dirigir prevista no 
+CTB? Ex. arts. 292 e 302 da Lei 9503/97. 
+• 
+Não confundir com a PRD prevista no art. 47, III, CP (pena alternativa só aplicável aos crimes culposos 
+de trânsito – art. 57 CP, derrogada pelo CTB). 
+• 
+Possível reabilitação plena (art. 93, caput e parágrafo único, CP). 
+ 
+Nova disciplina dos efeitos extrapenais específicos da condenação (Lei nº 14.994/24). Art. 92, incisos I a III, 
+do CP: 
+ 
+ 
+➢ Regra: 
+§ 1º Os efeitos de que trata este artigo não são automáticos, devendo ser motivadamente declarados na 
+sentença pelo juiz, mas independem de pedido expresso da acusação, observado o disposto no inciso III do 
+§ 2º deste artigo. 
+ 
+
+ 
+ 
+25 
+www.g7juridico.com.br 
+➢ Exceção:  
+ 
+§ 2º Ao condenado por crime praticado contra a mulher por razões da condição do sexo feminino, nos termos 
+do § 1º do art. 121-A deste Código serão : 
+I – aplicados os efeitos previstos nos incisos I e II do caput deste artigo; 
+II – vedadas a sua nomeação, designação ou diplomação em qualquer cargo, função pública ou mandato 
+eletivo entre o trânsito em julgado da condenação até o efetivo cumprimento da pena [Trata-se de efeito 
+extrapenal novo trazido pela Lei 14.994/24];  
+III – automáticos os efeitos dos incisos I e II do caput e do inciso II do § 2º deste artigo.  
+ 
+Resumindo: os efeitos extrapenais específicos da condenação (Art. 92, incisos I a III, do CP)  não são 
+automáticos (em regra). A exceção são os crimes praticados contra a mulher por razões da condição do sexo 
+feminino. Neste caso, ocorre a perda da função pública lato sensu; incapacidade para exercício do poder 
+familiar; e impedimento para nomeação/designação/diplomação para qualquer função pública lato sensu, até 
+o efetivo cumprimento da pena. 
+ 
+7. Efeitos da condenação fora do Código Penal (alguns exemplos): 
+• 
+Lei de Falências 
+ 
+Art. 181. São efeitos da condenação por crime previsto nesta Lei: 
+I – a inabilitação para o exercício de atividade empresarial; 
+II – o impedimento para o exercício de cargo ou função em conselho de administração, diretoria ou gerência 
+das sociedades sujeitas a esta Lei; 
+III – a impossibilidade de gerir empresa por mandato ou por gestão de negócio. 
+ 
+• 
+Lei de Tortura 
+Art. 1º, § 5º A condenação acarretará a perda do cargo, função ou emprego público e a interdição para seu 
+exercício pelo dobro do prazo da pena aplicada. 
+ 
+• 
+Lei de Lavagem de Capitais 
+Art. 7º São efeitos da condenação, além dos previstos no Código Penal: I - a perda, em favor da União - e dos 
+Estados, nos casos de competência da Justiça Estadual -, de todos os bens, direitos e valores relacionados, 
+
+ 
+ 
+26 
+www.g7juridico.com.br 
+direta ou indiretamente, à prática dos crimes previstos nesta Lei, inclusive aqueles utilizados para prestar a 
+fiança, ressalvado o direito do lesado ou de terceiro de boa-fé; II - a interdição do exercício de cargo ou função 
+pública de qualquer natureza e de diretor, de membro de conselho de administração ou de gerência das 
+pessoas jurídicas referidas no art. 9º, pelo dobro do tempo da pena privativa de liberdade aplicada. 
+ 
+• 
+Lei dos Crimes resultantes de preconceito de raça ou de cor 
+Art. 16. Constitui efeito da condenação a perda do cargo ou função pública, para o servidor público, e a 
+suspensão do funcionamento do estabelecimento particular por prazo não superior a três meses. 
+Art. 18. Os efeitos de que tratam os arts. 16 e 17 desta Lei não são automáticos, devendo ser motivadamente 
+declarados na sentença. 
+  
+• 
+CPP 
+Art. 530-G: destruição de bens ilicitamente produzidos ou reproduzidos e perdimento de equipamentos 
+apreendidos (crimes contra a propriedade imaterial); 
+ 
+8. Suspensão dos direitos políticos: 
+• 
+É automática e decorre do art. 15, III, da CF (Tema 370/STF). Dura até o cumprimento ou extinção da 
+pena e é indiferente eventual substituição por penas alternativas, concessão de sursis ou de 
+livramento condicional. Atinge os direitos de natureza passiva e ativa. 
+ 
+9. Outros efeitos: 
+• 
+A condenação criminal transitada em julgado contra o empregado faz coisa julgada na Justiça do 
+Trabalho. 
+• 
+Inclusão no Cadastro Nacional de condenados por estupro (Lei 14.069/2020). 
+• 
+Exclusão da sucessão de herdeiros e legatários nos casos do art. 1814 CC (cf. 1815-A do CC). 
+ 
+Prova: FGV - 2023 - TJ-GO - Juiz Substituto 
+Réu condenado, por sentença definitiva, pela prática de crime pode vir a não cumprir a pena ou a ter a 
+execução da pena extinta, caso sobrevenha causa extintiva da punibilidade. Dentre essas causas, existem 
+aquelas que, ocorridas após a sentença condenatória irrecorrível, extinguem todos os efeitos penais da 
+condenação, principais e secundários. 
+É o que acontece com o(a): 
+
+ 
+ 
+27 
+www.g7juridico.com.br 
+Alternativas: 
+A - anistia; 
+B - graça; 
+C - indulto; 
+D - prescrição da pretensão executória; 
+E - reparação do dano, no crime de peculato culposo. 
+ 
+Prova: CESPE – 2021 – MPE – AP – Promotor de Justiça 
+Considerando-se a legislação e o entendimento jurisprudencial vigente, é correto afirmar que caracteriza 
+causa de extinção da punibilidade 
+Alternativas: 
+A - o pedido de perdão ao ofendido, independentemente de ele aceitar ou não o perdão. 
+B - a comutação das penas. 
+C - a retratação feita pelo réu acusado do crime de calúnia contra pessoa morta. 
+D - a restituição voluntária, pelo indiciado, do bem subtraído no furto, se feita antes do oferecimento da 
+denúncia. 
+E - a devolução, à Previdência Social, de valores percebidos ilicitamente quando da prática de estelionato 
+previdenciário. 
+ 
+Prova: CESPE - 2020 - MPE-CE - Promotor de Justiça de Entrância Inicial 
+Com relação a causas extintivas de punibilidade, assinale a opção correta, de acordo com a jurisprudência dos 
+tribunais superiores. 
+Alternativas 
+A- O indulto extingue os efeitos penais primários e secundários, penais e não penais, da condenação, exceto 
+para fins de reincidência penal. 
+B - Dada sua natureza hedionda, o delito de tráfico de entorpecentes privilegiado não é passível de indulto.  
+C - A reincidência penal implica o aumento, em um terço, do prazo da prescrição da pretensão punitiva. 
+D - A extinção da punibilidade de crime antecedente não interfere na punibilidade do delito de lavagem de 
+dinheiro. 
+E - A sentença que concede o perdão judicial afasta os efeitos penais da sentença penal condenatória, exceto 
+para fins de reincidência. 
+ 
+
+ 
+ 
+28 
+www.g7juridico.com.br 
+ 
+ 

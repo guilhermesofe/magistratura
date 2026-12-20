@@ -1,0 +1,544 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+CLEBER MASSON 
+DIREITO PENAL 
+AULA 3 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário: 
+Princípios do Direito Penal  
+Princípio da insignificância  
+Aplicabilidade e inaplicabilidade  
+Princípio da proibição do “bis in idem”  
+EVOLUÇÃO DOUTRINÁRIA DO DIREITO PENAL 
+Funcionalismo:  espécies  
+Direito de Intervenção 
+ 
+ 
+Bloco 1 
+Tema: Princípios do Direito Penal (continuação)  
+ 
+11. Princípio da insignificância (criminalidade de bagatela) 
+ 
+Esse princípio é o mais enfrentado pela jurisprudência e, por isso, tem muita incidência em concuso. 
+ 
+11.1. Introdução e finalidade 
+ 
+O princípio da insignificância nasceu no Direito Romano. Ele surgiu com o brocardo “de minimus non curat praetor”, isto 
+é, os tribunais não se ocupam do que é mínimo. 
+✓ No Direito Romano, esse princípio tinha a aplicabilidade restrita ao direito privado. 
+ 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+Somente na década de 1970, na Alemanha, este princípio foi trazido para o Direito Penal por meio dos estudos de Claus 
+Roxin. 
+ 
+➢ O Direito Penal não deve se ocupar de condutas insignificantes (aquelas incapazes de lesar ou colocar em perigo 
+o bem jurídico tutelado). 
+ 
+Finalidade do princípio da insignificância: 
+ O STF afirma que o princípio da insignificância tem a finalidade de efetuar uma interpretação restritiva da lei penal.  
+ 
+✓ O professor explica que o tipo penal pode ser muito amplo. Assim sendo, o princípio da insignificância surge para 
+reduzir o seu alcance na prática. 
+✓ Se não existisse este princípio, qualquer conduta, por mais ínfima que fosse  teria que ser resolvida pelo Direito 
+Penal. 
+✓ O princípio da insignificância pose ser reconhecido de ofício pelo juiz ou tribunal. 
+ 
+11.2. Natureza jurídica do princípio da insignificância 
+ 
+O princípio da insignificância é uma causa supralegal de exclusão da tipicidade.  
+ 
+O princípio da insignificância não tem previsão em lei. 
+ 
+A tipicidade penal é a soma da tipicidade formal + tipicidade material. 
+a) Tipicidade formal: é o juízo de subsunção entre o fato e a norma. Em outras palavras, o fato praticado pelo agente 
+na realidade se encaixa ao modelo de crime descrito na lei penal. Exemplo: o furto de uma garrafa de água se 
+amolda no art. 155 do CP. 
+b) Tipicidade material: é a lesão ou perigo de lesão ao bem jurídico tutelado pela norma. 
+No exemplo dado anteriormente (subtração da garrafa de água), a conduta de “B” possui tipicidade formal, pois 
+se encaixa no art. 155 do CP. Entretanto, neste mesmo exemplo, não há tipicidade material, pois a conduta de 
+“B” não é capaz de lesar nem de colocar em perigo o patrimônio de “A”. 
+ 
+✓ No princípio da insignificância, existe tipicidade formal, porém falta a tipicidade material. 
+✓ Natureza jurídica é a classe a que pertence determinado tipo de direito. 
+ 
+11.3. Requisitos: objetivos e subjetivos 
+ 
+Requisitos objetivos são aqueles ligados ao fato praticado.  
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+Requisitos subjetivos são aqueles ligados tanto ao agente quanto à vítima. 
+ 
+O valor da coisa, por si só, não autoriza a incidência do princípio da insignificância. 
+ 
+11.3.1. Requisitos objetivos 
+O princípio da insignificância, mais do que um princípio, é uma medida de política criminal.  
+✓ Política criminal é o filtro entre a letra fria da lei e a realidade atual. Diante disso, o Poder judiciário utiliza o 
+princípio da insignificância para verificar em quais casos a coletividade gostaria de ver (ou não) a aplicação do 
+Direito Penal. 
+ 
+São quatro os requisitos objetivos: 
+a) Mínima ofensividade da conduta; 
+b) Ausência de periculosidade social da ação; 
+c) Reduzido grau de reprovabilidade do comportamento; e 
+d) Inexpressividade da lesão jurídica. 
+ 
+Observação: o professor explica que não é possível definir cada um dos requisitos de modo preciso. Todos eles são muito 
+parecidos e isso torna difícil a diferenciação entre eles. 
+ 
+O professor relata 2 casos trazidos em um informativo do STF: 
+ 
+1º) Determinada pessoa voltou de Miami cheia de produtos, mas tentou burlar o pagamento de impostos. Entretanto, o 
+agente da Receita Federal do Brasil percebeu o fato e verificou que o valor de tributos devidos pela pessoa era de R$ 
+9.883,00. Nesse caso, a pessoa praticou o crime de descaminho, pois entrou no Brasil com mercadorias permitidas sem 
+pagar os tributos correspondentes.  
+ 
+2º) Dois garotos com idade em torno dos 19 anos subtraíram uma ovelha no sertão de Pernambuco. Esses garotos 
+mataram o animal e, quando iam comê-lo, foram presos em flagrante pela polícia. No caso concreto, não se tratava de 
+furto famélico. A ovelha estava avaliada em R$ 70,00. 
+ 
+Questão: Em qual desses casos o STF aplicou o princípio da insignificância?  
+No primeiro caso apenas.  
+✔ No 1º caso, de acordo com o STF, o fato não interessava ao Direito Penal. Isso porque valores até R$ 10.000,00 
+(valor aplicado à época) não eram executados pela Procuradoria da Fazenda Nacional. Segundo o STF, a União 
+gastaria mais dinheiro para cobrar aquele tributo do que o próprio valor devido. Além disso, diante da dimensão 
+da arrecadação tributária brasileira, R$ 9.883,00 foi considerado irrelevante. 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+✔ No 2º caso, embora o valor fosse muito pequeno, como o crime foi cometido em uma região muito pobre, a 
+aplicação do princípio da insignificância poderia estimular a prática de furtos como o da ovelha. Além disso, neste 
+caso, o furto do animal é relevante e lesa o patrimônio do dono do animal. 
+ 
+11.3.2. Requisitos subjetivos 
+ 
+a) Condições pessoais do agente:  
+a.1) Reincidente:  
+ 
+Questão: É possível aplicar o princípio da insignificância ao reincidente? Há duas correntes: 
+1ª) Não. Historicamente, o STF dizia que não.  
+O princípio da insignificância é um benefício conferido a quem realmente o merece. 
+O princípio da insignificância é medida de política criminal e, neste campo, vale a pena conceder tal benefício ao agente 
+primário. No caso do reincidente, não se vislumbra a conveniência de lhe atribuir esse princípio.  
+ 
+O STF não admite a aplicação desse princípio para o reincidente específico. O STF admitiu para o reincidente genérico. 
+ 
+2ª) Sim. A reincidência é uma agravante genérica e, portanto, ela é levada em conta no momento da aplicação da pena. 
+Em outras palavras, a reincidência interfere apenas na 2ª fase da dosimetria da pena e não interfere na caracterização do 
+crime.  
+Se o princípio da insignificância torna o fato atípico, a tipicidade vem muito antes da aplicação da pena. Primeiro o juiz 
+tem que decidir se o fato é típico, ilícito, se o agente é culpável, condená-lo e, somente depois, aplica a pena e reconhece 
+a reincidência. 
+ 
+No STJ, prevalece o entendimento de que é possível a aplicação do princípio da insignificância ao reincidente.  
+ 
+Bloco 2 
+ 
+a.2) Criminoso habitual:  
+Criminoso habitual é aquele que faz da prática de crimes o seu meio de vida. 
+Neste ponto, a jurisprudência do STF e do STJ afirma que não é possível aplicar o princípio da insignificância ao criminoso 
+habitual. 
+ 
+a.3) Militares:  
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+No caso de crimes praticados por militares, o entendimento predominante na jurisprudência é de que não é possível 
+aplicar o princípio da insignificância. Isso porque as relações militares se baseiam na hierarquia e na disciplina e, portanto, 
+esses valores são incompatíveis com o princípio da insignificância. 
+Além disso, o militar transmite uma ideia de segurança pública e ele não pode se aproveitar da autoridade do cargo para 
+praticar crimes. 
+Exemplo 2:  O policial entra no estabelecimento e começa a furtar chocolates, colocando-os por dentro do colete. Neste 
+caso, não é possível aplicar o princípio da insignificância, pois, mesmo que o produto tivesse um valor baixo, o policial se 
+vale de sua autoridade e prestígio para furtá-lo. 
+Exemplo 2: “A” para o carro à noite em um semáforo de uma região conhecida pela prática de crimes. “A” começa a ver 
+uma movimentação estranha de homens que cercam o seu carro. Entretanto, quando “A” começa a se preocupar, uma 
+viatura da polícia para do seu lado. Neste momento, “A” sente uma certa sensação de segurança.  
+ 
+b) Condições da vítima 
+ 
+b.1) Extensão do dano: é necessário analisar a extensão do dano causado à vítima (caso concreto). 
+Exemplo 1: furto de uma velha bicicleta Barra Forte que era usada pelo servente de pedreiro para se locomover pela 
+cidade e ir trabalhar. 
+ 
+Exemplo 2: subtração de máquina de costura que, apesar de ser velha, era o instrumento de trabalho de uma senhora e 
+gerava renda para a sua família. 
+ 
+b.2) Valor sentimental do bem: o Direito Penal não pode se importar apenas com o valor econômico do bem, devendo 
+tutelar também o valor afetivo das coisas. 
+Exemplo 1: O agente entrou em um barraco em uma comunidade carente e tinha a intenção de praticar um furto. Como 
+não havia nada de valor para ser furtado, o agente subtraiu um porta-retratos de plástico, cujo valor é ínfimo. Entretanto, 
+naquele porta-retratos, havia a única foto do filho morto da dona da casa. 
+ 
+Exemplo 2: um caso relativo ao princípio da insignificância que chegou ao STF versou sobre um furto de “disco de ouro”. 
+ 
+Neste julgado, o STF analisou se incidiria o princípio da insignificância no furto do “disco de ouro”. Ressalve-se que o 
+objeto não é efetivamente de ouro. Assim, ele não tem valor econômico, apenas sentimental. 
+ 
+✓ O STF decidiu que não se aplica o princípio da insignificância ao furto de “disco de ouro”, pois o objeto possui 
+valor sentimental, que também deve ser protegido pelo Direito Penal. 
+ 
+11.4. Aplicabilidade e inaplicabilidade 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+Regra geral:  
+O princípio da insignificância é aplicado a todo e qualquer crime que seja com ele compatível e não somente aos crimes 
+patrimoniais. 
+Exemplo: descaminho e outros crimes tributários. 
+ 
+Exceções:  
+Existem algumas situações em que não se aplica o princípio da insignificância. 
+Exemplo: crimes contra a vida e crimes praticados com violência à pessoa ou grave ameaça, etc. 
+ 
+Súmula 589: É inaplicável o princípio da insignificância nos crimes ou contravenções penais praticados contra a mulher no 
+âmbito das relações domésticas. 
+ 
+A Súmula 599 do STJ informa que o princípio da insignificância é inaplicável aos crimes contra a administração pública.  
+ 
+Súmula 599, STJ: “O princípio da insignificância é inaplicável aos crimes contra a administração pública” 
+ 
+11.5. Princípio da insignificância e acordo de não persecução penal 
+ 
+CPP, art. 28-A, § 2º: “O disposto no caput deste artigo não se aplica nas seguintes hipóteses:  
+(...)  
+II - se o investigado for reincidente ou se houver elementos probatórios que indiquem conduta criminal habitual, reiterada 
+ou profissional, exceto se insignificantes as infrações penais pretéritas.” 
+ 
+Atenção: o art. 28-A, §2º do CPP informa que o acordo de não persecução penal não se aplica ao criminoso habitual, 
+exceto se as infrações pretéritas forem insignificantes.  
+✓ O professor destaca que, se as infrações pretéritas são insignificantes, os fatos são atípicos e não há infração 
+penal. 
+✓ Condutas insignificantes não impedem o ANPP. 
+ 
+Bloco 3 
+11.6. Valoração pela autoridade policial 
+ 
+Questão: É possível que a autoridade policial valore o princípio da insignificância? 
+Há duas posições: 
+1ª) Não. A aplicação do princípio da insignificância não pode ser feita pela autoridade policial. 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+✓ Esse posicionamento já foi adotado pelo STJ (HC 154.949 – Informativo 441). 
+ 
+ “A Turma concedeu parcialmente a ordem de habeas corpus a paciente condenado pelos delitos de furto e resistência, 
+reconhecendo a aplicabilidade do princípio da insignificância somente em relação à conduta enquadrada no art. 
+155, caput, do CP (subtração de dois sacos de cimento de 50 kg, avaliados em R$ 45). Asseverou-se, no entanto, ser 
+impossível acolher o argumento de que a referida declaração de atipicidade teria o condão de descaracterizar a legalidade 
+da ordem de prisão em flagrante, ato a cuja execução o apenado se opôs de forma violenta. Segundo o Min. Relator, no 
+momento em que toma conhecimento de um delito, surge para a autoridade policial o dever legal de agir e efetuar o ato 
+prisional. O juízo acerca da incidência do princípio da insignificância é realizado apenas em momento posterior pelo Poder 
+Judiciário, de acordo com as circunstâncias atinentes ao caso concreto. Logo, configurada a conduta típica descrita no art. 
+329 do CP, não há de se falar em consequente absolvição nesse ponto, mormente pelo fato de que ambos os delitos 
+imputados ao paciente são autônomos e tutelam bens jurídicos diversos” (STJ. HC 154.949/MG. Rel. Min. Felix Fischer. DJ 
+03/08/2010). 
+ 
+2ª) Sim. A autoridade policial pode aplicar o princípio da insignificância. 
+O delegado de polícia é titular de uma carreira jurídica e possui formação para tal. Além disso, o princípio da insignificância 
+é causa de exclusão da tipicidade, ou seja, presente tal princípio, o fato é atípico e, portanto, não há lógica em aceitar que 
+o delegado instaure um inquérito para apurar fato atípico. 
+ 
+11.7. Insignificância imprópria ou bagatela imprópria 
+Trata-se de outro princípio sem previsão legal. 
+ 
+Insignificância própria 
+Insignificância imprópria 
+Fato atípico: não há crime. 
+Fato típico e ilícito. Agente culpável. Há crime. 
+Não há persecução penal. 
+ 
+Há persecução penal. Instaura-se uma ação penal contra o 
+agente. 
+ 
+✓ O princípio da insignificância imprópria se baseia na desnecessidade da pena. Perceba que o fato é típico, 
+ilícito, o agente é culpável, houve ação penal, entre outros fatores, mas o juiz se questiona se, no caso 
+concreto, há necessidade de pena. 
+ 
+Exemplo de insignificância imprópria: imagine que o agente praticou um furto simples. Instaura-se uma ação penal contra 
+o agente e, por algum motivo, essa ação fica 4 anos em trâmite. Após esse período, há a audiência de instrução e 
+julgamento. Após a oitiva das testemunhas e o interrogatório do réu, o MP constata que a pena não terá nenhuma função 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+social no caso concreto, pois o furto foi um fato isolado e o agente, no período de 4 anos, montou uma empresa, possui 
+100 funcionários, paga os impostos, cumpre o papel social de sua empresa, casou-se, tem filhos etc. 
+No caso em questão, a aplicação da pena não traria nada de útil para o agente e para a sociedade. A aplicação da pena 
+apenas estigmatizaria o agente. Neste exemplo, a pena seria desnecessária. 
+ 
+✓ O princípio da bagatela imprópria funciona como causa supralegal de extinção da punibilidade (natureza 
+jurídica). O Estado perde o seu direito de punir em razão da desnecessidade da pena. 
+✓ O princípio da insignificância imprópria trabalha com alguns pilares: necessidade da pena, utilidade da pena 
+e função social da pena. 
+ 
+12. Princípio da proibição do “bis in idem” (non bis in idem) 
+Este princípio ressalta que não se admite a dupla punição pelo mesmo fato em hipótese alguma. 
+ 
+Exemplo: se a mãe é condenada por infanticídio, não é possível aplicar a ela a agravante de crime praticado por 
+ascendente. 
+ 
+Esse princípio está previsto no art. 8º, 4, Pacto de São José da Costa Rica: 
+ 
+Art. 8º, 4, do Pacto de São José da Costa Rica: “O acusado absolvido por sentença transitada em julgado não poderá ser 
+submetido a novo processo pelos mesmos fatos”. - Incorporado ao Brasil pelo Decreto 678/1992 
+ 
+Súmula 241, STJ: “A reincidência penal não pode ser considerada como circunstância agravante e, simultaneamente, como 
+circunstância judicial.” 
+ 
+Exemplo: imagine que o réu apresenta uma condenação definitiva. No momento de seu novo julgamento, o juiz, na 1ª 
+fase da dosimetria da pena, aumenta a pena dele pelos maus antecedentes. Na 2ª fase da dosimetria da pena, o juiz utiliza 
+a mesma condenação anterior como agravante genérica (reincidência). Isso não é possível. 
+ 
+Observações: 
+✓ A reincidência é uma agravante genérica e, dessa forma, incide na segunda fase de aplicação da pena.  
+✓ A circunstância judicial citada na súmula é o chamado “mau antecedente”. 
+✓ Se o réu ostenta uma única condenação definitiva e ela caracteriza reincidência, tal condenação será utilizada 
+como agravante genérica. Por outro lado, se ela não se caracteriza como reincidência, ela será utilizada como 
+circunstância judicial desfavorável na 1ª fase de aplicação da pena.  
+✓ Se a única condenação definitiva caracterizou reincidência, ela não pode, ao mesmo tempo, ser usada como 
+circunstância judicial desfavorável (mau antecedente), pois isso caracterizaria bis in idem. Entretanto, se o agente 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+possui duas condenações definitivas, a primeira delas será usada como reincidência (agravante genérica) e a outra 
+como maus antecedentes. 
+ 
+Bloco 4 
+Tema:  EVOLUÇÃO DOUTRINÁRIA DO DIREITO PENAL 
+ 
+1. Funcionalismo penal 
+ 
+1.1. Introdução 
+Funcionalismo penal é um movimento doutrinário que surgiu na Alemanha na década de 1970. 
+Este movimento se propõe a discutir qual é a verdadeira função do Direito Penal. 
+ 
+✓ O professor destaca que não há uma única função para o Direito Penal (não há um único funcionalismo). Trata-
+se, portanto, de um conceito muito aberto, já que cada pessoa tem uma visão diferente sobre ele.  
+✓ Assim sendo, não há um único funcionalismo penal, mas diversos e isso ocorre a depender do ponto de vista de 
+cada autor do Direito Penal. 
+✓ Se o examinador falar sobre funcionalismo sem explicar a vertente a que se refere, o aluno deve considerar se 
+tratar a de Claus Roxin. 
+ 
+1.2. Características fundamentais do funcionalismo penal 
+ 
+a) Proteção do bem jurídico: o Direito Penal só é legítimo quando protege um bem jurídico e na exata medida em 
+que o protege. 
+ 
+b) Flexibilidade na aplicação do Direito Penal: O funcionalismo afirma que a lei é mero ponto de partida para a 
+aplicação do Direito Penal, mas o intérprete, no caso concreto, pode flexibilizar o rigor da lei quando ela se 
+mostrar exagerada/ demasiadamente severa para a proteção do bem jurídico. 
+Exemplo: princípio da insignificância. 
+ 
+c) Prevalência do jurista frente ao legislador: no funcionalismo penal, o jurista possui um papel mais importante de 
+que o legislador no Direito Penal. A lei não tira do jurista a liberdade de ação. 
+A lei é apenas o ponto de partida. 
+ 
+1.3. Espécies 
+Neste curso, o professor adotará os funcionalismos penais de Claus Roxin e de Günther Jakobs, pois eles são os dois 
+principais. 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+✔ Obs.: Quando o examinador não fizer diferenciação sobre a qual funcionalismo ele se refere, deve ser tomado 
+como base o funcionalismo de Claus Roxin. 
+ 
+Há duas espécies principais de funcionalismo: 
+ 
+a) Funcionalismo moderado, dualista ou de política criminal: Claus Roxin 
+Este funcionalismo é considerado moderado porque ele deve observar alguns limites: aqueles impostos pelo próprio 
+Direito Penal, pelos demais ramos do direito e por outras formas de controle social. 
+ 
+O funcionalismo é dualista, pois, apesar de ser um sistema de regras e valores, ele interage com outros ramos do direito. 
+ 
+Por fim, o funcionalismo de Roxin é de política criminal, ou seja, é mais um instrumento a serviço da sociedade para 
+ajudar na solução de seus problemas. Assim sendo, o Direito Penal é aplicado em sintonia com os anseios legítimos da 
+coletividade a que ele se destina. 
+ 
+É também chamado de funcionalismo racional-teleológico. 
+Ele é racional, pois é um funcionalismo guiado pela razão e pelo bom senso. É teleológico porque o Direito Penal é mais 
+um instrumento para ajudar a sociedade a enfrentar os seus problemas. 
+ 
+Para Roxin, a função do Direito Penal é a proteção dos bens jurídicos e isso é feito quando ele ajuda a sociedade a enfrentar 
+seus problemas. 
+ 
+b) Funcionalismo radical, monista ou sistêmico: Günther Jakobs 
+Günther Jakobs pertence à Escola de Bonn, que se refere a um Direito Penal mais rígido do que o de Roxin. 
+ 
+É considerado radical, porque o Direito Penal, segundo Jakobs, só deve respeitar os limites que lhe são impostos pelo 
+próprio Direito Penal. 
+ 
+É considerado monista porque somente observa seus próprios limites. 
+ 
+É sistêmico, pois o Direito Penal é um sistema próprio de regras e valores que independe dos demais ramos do direito e 
+dos próprios interesses da sociedade (Luhmann). 
+ 
+Jakobs buscou inspiração na “Teoria dos Sistemas” de Niklas Luhmann. Segundo essa teoria, o Direito Penal é um sistema 
+autônomo, autorreferente e autopoiético.  
+b.1) autônomo: o Direito Penal independe dos demais ramos do direito. 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+b.2) autorreferente: todos os conceitos e definições de que o Direito Penal precisa são encontrados no próprio Direito 
+Penal. 
+b.3) autopoiético (“autopoiesis”): o Direito Penal se renova por conta própria. Assim sendo, se o Direito Penal precisa de 
+algo novo ou se ele está obsoleto, ele mesmo cria esse “algo novo” ou descarta o que está obsoleto. 
+Trata-se de um direito que, segundo essa visão, atualiza-se por conta própria.  
+ 
+✓ Enquanto Roxin apresentava um Direito Penal racional e equilibrado, Jakobs propõe um Direito Penal mais radical. 
+ 
+Para Jakobs, a função do Direito Penal é a proteção da norma (“fim de proteção da norma”) no tocante à sua vigência e à 
+sua eficácia. 
+✓ A função do Direito Penal é fazer com que a lei penal seja respeitada. O Direito Penal deve buscar a autoridade e 
+a vigência da lei penal e isso é feito com a punição. Em outras palavras, o papel do Direito Penal é punir. 
+✓ A lei penal só adquire autoridade quando ela é aplicada de forma severa e reiterada.  
+✓ Para Jakobs, é a sociedade que tem que se adaptar ao Direito Penal.  
+ 
+Bloco 5 
+2. Direito de Intervenção (direito intenvencionista) 
+O direito de intervenção ou direito intervencionista é uma proposta do alemão Winfried Hassemer. 
+ 
+O direito de intervenção defende que o Direito Penal está sobrecarregado, pois ele quis resolver todos os problemas que 
+foram surgindo na sociedade por meio da criação de crimes e da cominação de penas.  
+✓ Como o Direito Penal quis abranger todos os problemas da sociedade, ele se tornou algo gigante e de pouca 
+efetividade. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Hassemer afirmava que, no Direito Penal, deveriam ficar apenas os crimes de dano e de perigo concreto contra bens 
+individuais (núcleo fundamental do Direito Penal).  
+Direito Penal 
+Direito de intervenção 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+Exemplo: em caso de homicídio, o Direito Penal possui eficiência para investigar o crime, processar e julgar o autor, bem 
+como para fazê-lo cumprir a pena. 
+ 
+Por outro lado, todos os demais crimes que hoje estão alocados no Direito Penal seriam crimes de perigo abstrato e crimes 
+contra bens jurídicos difusos e coletivos. Tais crimes devem ser deslocados para o “Direito de Intervenção”, o qual não 
+tem natureza penal (mas sim extrapenal). 
+ 
+✓ O direito de intervenção visa diminuir a intervenção do Estado no Direito Penal.  
+✓ O Direito de Intervenção não tem natureza penal e, portanto, não é aplicado pela justiça penal, mas sim pela 
+Administração Pública.  
+✓ O Direito de Intervenção se aproxima do chamado “Direito Administrativo Sancionador”, que se refere a sanções 
+sem natureza penal impostas diretamente pela Administração Pública (com base nos poderes administrativos). 
+o Exemplo: imagine que a empresa X está poluindo um riacho. No direito brasileiro atual, essa conduta 
+constitui um crime ambiental. Se, entretanto, analisarmos o fato sob a ótica de Hassemer, ele defenderia 
+que manter essa conduta dentro do Direito Penal é optar por um trâmite demorado e burocrático que 
+poderá resultar, inclusive, na continuidade da conduta delituosa. Assim o autor defende que, em casos 
+como o do exemplo, poderia ser retirado o formalismo do Direito Penal, levando o fato para a 
+Administração Pública. Desse modo, sendo um ilícito administrativo, a Administração Pública, em seu 
+poder de autotutela, pode, exemplificativamente, aplicar uma multa vultuosa, pode cassar o alvará de 
+funcionamento da empresa etc. 
+ 
+O direito de intervenção não contraria o princípio da intervenção mínima. 
+✓ Trata-se do direito que vai reforçar a intervenção mínima do Estado. 
+ 
+O penalista Jorge de Figueiredo Dias critica a proposta de Hassemer e afirma que ela rompe com a lógica do princípio da 
+subsidiariedade.  
+✓ Segundo ele, na concepção de Hassemer, ao invés de haver a preocupação com os bens jurídicos difusos e 
+coletivos, os quais são fundamentais para a existência futura da humanidade, o Direito Penal acaba “fechando os 
+olhos” para questões muito relevantes. Para ele, isso seria utopia. 
+ 
+ 
+3. Velocidades do Direito Penal 
+As “velocidades do Direito Penal” traduzem uma proposta do espanhol Jesús-Maria Silva Sánchez. 
+ 
+Segundo este autor, o Direito Penal sempre se desenvolveu em duas velocidades: 
+● Direito Penal de primeira velocidade - Trata-se do Direito Penal da prisão; 
+● Direito Penal de segunda velocidade - Refere-se ao Direito Penal sem prisão. 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+O Direito Penal de primeira velocidade é o Direito Penal da prisão e se refere aos poucos crimes que, inevitavelmente, 
+levam o agente à perda da liberdade. Exemplos: homicídio qualificado, latrocínio, extorsão mediante sequestro, etc.  
+✓ O professor representa o Direito Penal de primeira velocidade com um círculo pequeno, pois poucos crimes nele 
+se encaixam. 
+ 
+✓ O Direito Penal de primeira velocidade tem como característica principal o trâmite lento, pois é necessário aplicar 
+os direitos e garantias fundamentais em seu processamento, já que, ao final, a liberdade do indivíduo poderá ser 
+restringida. Trata-se de Direito Penal extremamente garantista. 
+Neste caso, há diversas oportunidades de defesa e de recursos. O trâmite é lento porque o que está em risco é a 
+liberdade do indivíduo. 
+Exemplo: em um caso de homicídio qualificado, o agente e as testemunhas serão ouvidos durante o inquérito 
+policial. Quando o MP oferecer denúncia, o agente será interrogado, as testemunhas de acusação e de defesa 
+serão ouvidas. Posteriormente, o agente será pronunciado e há a previsão de recurso. Na fase do Tribunal do Júri, 
+novamente as testemunhas serão ouvidas e o agente será novamente interrogado. Se o agente for condenado, 
+há mais previsão de recursos. Perceba como o procedimento é lento. 
+ 
+O Direito Penal de segunda velocidade refere-se ao Direito Penal sem prisão, ou seja, é o Direito Penal das penas 
+alternativas: restritivas de direitos, multa etc. Nestes crimes, ainda que o agente seja condenado, ele não perderá a 
+liberdade. Além disso, não é possível esquecer que esses crimes, muitas vezes, admitem institutos despenalizadores 
+(suspensão condicional do processo, acordo de não persecução penal, transação penal etc.). 
+A grande maioria dos crimes pertence a esse grupo. 
+✓ O professor representa o Direito Penal de segunda velocidade com um círculo grande, porque abrange a grande 
+maioria dos delitos. 
+ 
+✓ O que caracteriza o Direito Penal de segunda velocidade é a celeridade, pois ele admite a flexibilização dos 
+direitos e garantias fundamentais, já que não é a liberdade do indivíduo que está em jogo. 
+Exemplo: imagine que, em uma briga de bar, dois homens sofreram lesão corporal leve. A polícia leva os dois à 
+delegacia e lá o delegado instaurará um Termo Circunstanciado e encaminhará ambos para o Jecrim. Neste caso, 
+o trâmite processual é mais rápido e o MP, se for o caso, propõe a transação penal, que é a aplicação imediata 
+de uma pena restritiva de direitos ou de multa.  
+Nesta situação, o autor do fato não é réu e, se ele e sua defesa aceitarem a proposta, o juiz homologa a transação 
+e ele sai da audiência preliminar com uma pena a cumprir, mesmo sem ter sido denunciado. 
+ 
+Observações: 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+✓ No direito de intervenção, as condutas são apreciadas pela Adm. Pública e deixam de ser criminosas. Aqui, as 
+condutas continuam sendo criminosas e apreciadas pela justiça penal. 
+ 
+ 

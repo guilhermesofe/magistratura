@@ -1,0 +1,724 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+INTENSIVO II 
+MARCELO NOVELINO 
+DIREITO CONSTITUCIONAL 
+AULA 3 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário: 
+4. Ação civil pública como instrumento de controle 
+Representação de inconstitucionalidade estadual 
+Competência; 
+Legitimidade; 
+Parâmetro; 
+ 
+Bloco 01:  
+ 3.2. Inviolabilidade do domicílio 
+3.2.1. Âmbito de proteção 
+ 
+3.2.2. Restrições 
+- Expressas: 
+I) Flagrante delito. 
+II) Desastre. 
+III) Prestar socorro. 
+IV) Por determinação judicial. 
+ 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+No caso do flagrante delito, é importante que haja uma justificativa prévia à invasão do domicílio (ainda que ela 
+somente seja exposta posteriormente). A autoridade policial não pode invadir a casa para, somente depois, 
+encontrar um justo motivo. 
+  
+STF - RE 603.616/RO: “[...] 5. Justa causa. A entrada forçada em domicílio, sem uma justificativa prévia conforme 
+o direito, é arbitrária. Não será a constatação de situação de flagrância, posterior ao ingresso, que justificará a 
+medida. Os agentes estatais devem demonstrar que havia elementos mínimos a caracterizar fundadas razões 
+(justa causa) para a medida (...)6. Fixada a interpretação de que a entrada forçada em domicílio sem mandado 
+judicial só é lícita, mesmo em período noturno, quando amparada em fundadas razões, devidamente justificadas 
+a posteriori, que indiquem que dentro da casa ocorre situação de flagrante delito, sob pena de responsabilidade 
+disciplinar, civil e penal do agente ou da autoridade e de nulidade dos atos praticados. ” 
+  
+“Cláusula da reserva de jurisdição” 
+A CF/1988, expressamente, reserva alguns atos à esfera exclusiva do Poder Judiciário. A isso dá-se o nome de 
+Cláusula da reserva de jurisdição. São elas: 
+- Inviolabilidade do domicílio; 
+- Interceptação telefônica; 
+- Prisão; 
+- Sigilo imposto a processo judicial. 
+  
+Observação: O STF entende que a proteção ao domicílio está submetida à cláusula da reserva de jurisdição, ou 
+seja, somente a autoridade judiciária competente pode determinar a invasão de um domicílio. 
+● CPI não pode determinar a invasão de um domicílio. 
+  
+Critérios para delimitação do “dia” 
+Na doutrina e na jurisprudência, há dois critérios normalmente utilizados para definir o que seja dia: 
+● Cronológico: dia é o período entre 6h e 18h. 
+● Físico-astronômico: é um critério mais preciso que considera como dia o período entre a aurora e o 
+crepúsculo.  
+● Misto: conjuga os dois critérios acima - para que a invasão seja realizada é preciso que seja mais de 6h e 
+que o dia tenha amanhecido (nascer do sol; aurora), não sendo possível a invasão após às 18h ou se antes 
+das 18h o sol tiver se posto (crepúsculo).  
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+Exemplo: se a aurora ocorrer às 5h da manhã, é necessário esperar as 6h. Se, por outro lado, a aurora 
+ocorrer às 7h, não será possível ingressar em domicílio às 6h. A mesma lógica ocorre em relação ao fim 
+do dia. 
+  
+- STJ – RHC 196.496 (3ª Turma): “3. A interpretação desses dispositivos, como se sabe, no que pertine à definição 
+dos conceitos de “dia” e de “noite” para efeito de cumprimento de mandado de busca e apreensão domiciliar, 
+nunca foi objeto de consenso na doutrina, havendo quem trabalhe com o critério físico, outros que prefiram o 
+critério cronológico, além daqueles que acolhem um critério misto. [...] 4. Com o advento da Lei n. 13.869/2019, 
+abuso de autoridade, no seu art. 22, que trata dos chamados crimes de § 1º, III, estabeleceu-se um novo marco 
+temporal para o cumprimento do mandado de busca e apreensão domiciliar, definindo e delimitando, 
+expressamente, o período legal possível para a realização de tais diligências, qual seja, àquele compreendido 
+entre às 5 horas e às 21 horas. 5. Não há como desconsiderar a alteração legislativa que veio a definir como crime 
+a busca promovida "antes" das 5 horas.  A norma não fala "antes de se iniciar o dia", fala especificamente em um 
+"horário certo e definido". A interpretação do direito há de levar em conta todo arcabouço normativo e não 
+apenas um dispositivo específico. Se há dúvidas quanto ao conceito de "dia" e "noite", não tendo o art. 245 do 
+CPP indicado com clareza o que é dia e o que é noite e se há uma lei que criminaliza o descumprimento da 
+execução do mandado de busca e apreensão fora do "horário determinado e certo", deve, portanto, o primeiro 
+dispositivo ser compreendido em conjunto com o segundo.” 
+   
+Questão: Um escritório de advocacia pode ser invadido em período noturno? 
+Houve um caso analisado pelo STF que se referiu à invasão de escritório durante o período noturno para colocação 
+de um grampo telefônico. Veja o julgado abaixo: 
+  
+STF – Inq 2.424/RJ: “8. PROVA. Criminal. Escuta ambiental e exploração de local. Captação de sinais óticos e 
+acústicos. Escritório de advocacia. Ingresso da autoridade policial, no período noturno, para instalação de 
+equipamento. Medidas autorizadas por decisão judicial. Invasão de domicílio. Não caracterização. Suspeita grave 
+da prática de crime por advogado, no escritório, sob pretexto de exercício da profissão. Situação não acobertada 
+pela inviolabilidade constitucional”. 
+  
+Justificativa: 
+Inf. 529: “Não obstante a equiparação legal da oficina de trabalho com o domicílio, julgou-se ser preciso recompor 
+a ratio constitucional e indagar, para efeito de colisão e aplicação do princípio da concordância prática, qual o 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+direito, interesse ou valor jurídico tutelado por essa previsão. Tendo em vista ser tal previsão tendente à tutela 
+da intimidade, da privatividade e da dignidade da pessoa humana, considerou-se ser, no mínimo, duvidosa, a 
+equiparação entre escritório vazio com domicílio stricto sensu, que pressupõe a presença de pessoas que o 
+habitem. De toda forma, concluiu-se que as medidas determinadas foram de todo lícitas por encontrarem suporte 
+normativo explícito e guardarem precisa justificação lógico-jurídico constitucional, já que a restrição conseqüente 
+não aniquilou o núcleo do direito fundamental e está, segundo os enunciados em que desdobra o princípio da 
+proporcionalidade, amparada na necessidade da promoção de fins legítimos de ordem pública.” 
+  
+➢ O STF, ao analisar o caso, entendeu que a colocação do grampo em período diurno seria inócua. Além 
+disso, observando o princípio da proporcionalidade e considerando que ninguém foi incomodado, as 
+provas obtidas por esse procedimento foram consideradas lícitas. 
+  
+Bloco 02: 
+Questão: Com base no atributo da autoexecutoriedade, uma autoridade fazendária poderia invadir um 
+estabelecimento comercial ou industrial para exercer a fiscalização sem que haja consentimento do responsável? 
+Segundo o STF, a autoexecutoriedade foi relativizada pela inviolabilidade do domicílio. Assim, se não houver o 
+consentimento do responsável, o fiscal não pode invadir o estabelecimento com o uso da força, sendo necessária 
+a autorização judicial. Se houver o ingresso sem o consentimento (e sem ordem judicial), as provas obtidas serão 
+consideradas ilícitas. 
+  
+STF – HC 103.325 MC/RJ: “O atributo da autoexecutoriedade dos atos administrativos [...] não prevalece sobre a 
+garantia constitucional da inviolabilidade domiciliar, ainda que se cuide de atividade exercida pelo Poder Público 
+em sede de fiscalização tributária”. 
+  
+Restrições implícitas: outros princípios. 
+A inviolabilidade de domicílio é relativa, pois não existem direitos absolutos. Assim sendo, é necessário verificar 
+se, na situação apresentada, há princípios constitucionais com maior peso que justifiquem a restrição ao direito à 
+privacidade. 
+Exemplo: questão de saúde pública - o legislador infraconstitucional ponderou a inviolabilidade do domicílio com 
+outros princípios constitucionais e entendeu que o interesse coletivo deveria prevalecer sobre o interesse 
+individual. 
+  
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+Lei n. 13.301/16, art. 1º: “Na situação de iminente perigo à saúde pública pela presença do mosquito transmissor 
+do vírus da dengue, do vírus chikungunya e do vírus da zika, a autoridade máxima do Sistema Único de Saúde - 
+SUS de âmbito federal, estadual, distrital e municipal fica autorizada a determinar e executar as medidas 
+necessárias ao controle das doenças causadas pelos referidos vírus, nos termos da Lei no 8.080, de 19 de setembro 
+de 1990, e demais normas aplicáveis, enquanto perdurar a Emergência em Saúde Pública de Importância 
+Nacional – ESPIN. 
+§ 1º: Entre as medidas que podem ser determinadas e executadas para a contenção das doenças causadas pelos 
+vírus de que trata o caput, destacam-se: 
+(...) 
+IV - ingresso forçado em imóveis públicos e particulares, no caso de situação de abandono, ausência ou recusa 
+de pessoa que possa permitir o acesso de agente público, regularmente designado e identificado, quando se 
+mostre essencial para a contenção das doenças”. 
+  
+4. Direitos de liberdade 
+Temas a serem estudados neste tópico: 
+4.1) Liberdade de manifestação do pensamento; 
+4.2) Liberdade de consciência, crença e culto. 
+  
+Distinção entre liberdade negativa e liberdade positiva: 
+  
+● Liberdade negativa (liberdade civil, dos modernos, de agir): “situação na qual um sujeito tem a 
+possibilidade de agir sem ser impedido, ou de não agir sem ser obrigado por outros”. 
+ 
+O termo “liberdade dos modernos” foi cunhado por Benjamin Constant. A expressão foi criada na época 
+da Revolução Francesa. Nesse período, a liberdade almejada pelos modernos era a de fazer/não fazer 
+(liberdade negativa), e não a política, pois esta já havia sido consagrada na Grécia Antiga. 
+Outro termo utilizado é “liberdade de agir”. Isso ocorre porque essa liberdade se refere a uma situação 
+na qual um sujeito tem a possibilidade de agir sem ser impedido ou de não agir sem ser obrigado por 
+outros. 
+ 
+Em suma: trata-se da ausência de impedimento ou ausência de constrangimento. O indivíduo não pode 
+ser impedido de agir nem constrangido a agir contra a sua vontade. 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+● Liberdade positiva (liberdade política, dos antigos, de querer): “situação na qual um sujeito tem a 
+possibilidade de orientar seu próprio querer no sentido de uma finalidade sem ser determinado pelo 
+querer dos outros”. 
+ 
+Trata-se de liberdade para que os indivíduos façam suas próprias escolhas. Tal liberdade está ligada à 
+autodeterminação/autonomia do indivíduo. 
+  
+4.1. Liberdade de manifestação do pensamento 
+CF, art. 5º, IV – “É livre a manifestação do pensamento, sendo vedado o anonimato”. 
+  
+Em princípio, pode-se interpretar que a única restrição a esse direito é a vedação ao anonimato.  
+  
+4.1.1. Âmbito de proteção 
+Ao falar em liberdade de manifestação do pensamento, significa que a Constituição está protegendo não apenas 
+o pensamento em si e a liberdade de formar convicções, mas também a liberdade de manifestação do 
+pensamento. 
+  
+O professor explica que, em termos de formação de pensamento, para que uma pessoa tenha uma convicção 
+baseada em argumentos palpáveis, é necessário que haja uma liberdade anterior, permitida ou promovida pelo 
+Estado. 
+  
+Observações importantes: 
+● O indivíduo não se contenta apenas em pensar, mas ele quer manifestar o seu pensamento com fins, 
+inclusive, ao proselitismo, convencendo as pessoas de que suas ideias são as melhores. 
+● O Estado deve fornecer os meios necessários para que o indivíduo possa formar um pensamento 
+consubstanciado, de forma que ele não seja compelido a ter determinadas ideias. 
+  
+- “Mercado de ideias”: a finalidade da liberdade de manifestar o pensamento é permitir a livre competição no 
+“mercado de ideias”. Em outras palavras, é permitir que as pessoas digam aquilo que pensam para que as 
+melhores ideias possam prevalecer. 
+  
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+STF - ADPF 187/DF: “[...] O DIREITO À LIVRE MANIFESTAÇÃO DO PENSAMENTO: NÚCLEO DE QUE SE IRRADIAM OS 
+DIREITOS DE CRÍTICA, DE PROTESTO, DE DISCORDÂNCIA E DE LIVRE CIRCULAÇÃO DE IDEIAS - ABOLIÇÃO PENAL 
+(“ABOLITIO CRIMINIS”) DE DETERMINADAS CONDUTAS PUNÍVEIS - DEBATE QUE NÃO SE CONFUNDE COM 
+INCITAÇÃO À PRÁTICA DE DELITO NEM SE IDENTIFICA COM APOLOGIA DE FATO CRIMINOSO - DISCUSSÃO QUE 
+DEVE SER REALIZADA DE FORMA RACIONAL, COM RESPEITO ENTRE INTERLOCUTORES E SEM POSSIBILIDADE 
+LEGÍTIMA DE REPRESSÃO ESTATAL, AINDA QUE AS IDEIAS PROPOSTAS POSSAM SER CONSIDERADAS, PELA 
+MAIORIA, ESTRANHAS, INSUPORTÁVEIS, EXTRAVAGANTES, AUDACIOSAS OU INACEITÁVEIS. A PROTEÇÃO 
+CONSTITUCIONAL À LIBERDADE DE PENSAMENTO COMO SALVAGUARDA NÃO APENAS DAS IDEIAS E PROPOSTAS 
+PREVALECENTES NO ÂMBITO SOCIAL, MAS, SOBRETUDO, COMO AMPARO EFICIENTE ÀS POSIÇÕES QUE 
+DIVERGEM, AINDA QUE RADICALMENTE, DAS CONCEPÇÕES PREDOMINANTES EM DADO MOMENTO 
+HISTÓRICO-CULTURAL, NO ÂMBITO DAS FORMAÇÕES SOCIAIS - O PRINCÍPIO MAJORITÁRIO, QUE DESEMPENHA 
+IMPORTANTE PAPEL NO PROCESSO DECISÓRIO, NÃO PODE LEGITIMAR A SUPRESSÃO, A FRUSTRAÇÃO OU A 
+ANIQUILAÇÃO DE DIREITOS FUNDAMENTAIS, COMO O LIVRE EXERCÍCIO DO DIREITO DE REUNIÃO E A PRÁTICA 
+LEGÍTIMA DA LIBERDADE DE EXPRESSÃO, SOB PENA DE COMPROMETIMENTO DA CONCEPÇÃO MATERIAL DE 
+DEMOCRACIA CONSTITUCIONAL. INADMISSIBILIDADE DA “PROIBIÇÃO ESTATAL DO DISSENSO” - NECESSÁRIO 
+RESPEITO AO DISCURSO ANTAGÔNICO NO CONTEXTO DA SOCIEDADE CIVIL COMPREENDIDA COMO ESPAÇO 
+PRIVILEGIADO QUE DEVE VALORIZAR O CONCEITO DE “LIVRE MERCADO DE IDEIAS” – [...] A IMPORTÂNCIA DO 
+CONTEÚDO ARGUMENTATIVO DO DISCURSO FUNDADO EM CONVICÇÕES DIVERGENTES - A LIVRE CIRCULAÇÃO 
+DE IDEIAS COMO SIGNO IDENTIFICADOR DAS SOCIEDADES ABERTAS, CUJA NATUREZA NÃO SE REVELA 
+COMPATÍVEL COM A REPRESSÃO AO DISSENSO E QUE ESTIMULA A CONSTRUÇÃO DE ESPAÇOS DE LIBERDADE EM 
+OBSÉQUIO AO SENTIDO DEMOCRÁTICO QUE ANIMA AS INSTITUIÇÕES DA REPÚBLICA.” 
+  
+De acordo com o STF na ADPF 187 (“Marcha da maconha”), defender, no plano de ideias, que o uso de drogas 
+deve ser descriminalizado é diferente da prática do crime e é diferente da apologia ao fato criminoso. 
+  
+Observação: 
+A concepção material de democracia em contraposição à concepção meramente formal, significa a vontade da 
+maioria, mas com a proteção ao direito de todos, inclusive, da minoria. 
+  
+Bloco 03: 
+Segundo o Supremo Tribunal Federal, a liberdade de manifestação do pensamento tem uma “posição 
+preferencial” em relação aos demais direitos. 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+● A posição preferencial significa que tal liberdade possui uma precedência quando há colisão com outros 
+direitos fundamentais. Assim sendo, primeiro deve ser assegurada a liberdade de manifestação do 
+pensamento e, em um segundo momento, se ela se mostrar abusiva ou violadora de outros direitos, o 
+indivíduo deve ser responsabilizado. 
+● Somente em situações excepcionalíssimas, a impossibilidade de manifestação das ideias deve ser 
+assegurada a priori. 
+  
+“Posição preferencial” 
+- STF – ADPF 130/DF: “PONDERAÇÃO DIRETAMENTE CONSTITUCIONAL ENTRE BLOCOS DE BENS DE 
+PERSONALIDADE: O BLOCO DOS DIREITOS QUE DÃO CONTEÚDO À LIBERDADE DE IMPRENSA E O BLOCO DOS 
+DIREITOS À IMAGEM, HONRA, INTIMIDADE E VIDA PRIVADA. PRECEDÊNCIA DO PRIMEIRO BLOCO (...) 
+INCIDÊNCIA A POSTERIORI DO SEGUNDO BLOCO DE DIREITOS, PARA O EFEITO DE ASSEGURAR O DIREITO DE 
+RESPOSTA E ASSENTAR RESPONSABILIDADES PENAL, CIVIL E ADMINISTRATIVA, ENTRE OUTRAS CONSEQUÊNCIAS 
+DO PLENO GOZO DA LIBERDADE DE IMPRENSA.” 
+  
+STF - Rcl 18.638 MC/CE: “[...] 33. A conclusão a que se chega, portanto, é a de que o interesse público na 
+divulgação de informações – reiterando-se a ressalva sobre o conceito já pressupor a satisfação do requisito da 
+verdade subjetiva – é presumido. A superação dessa presunção, por algum outro interesse, público ou privado, 
+somente poderá ocorrer, legitimamente, nas situações-limite, excepcionalíssimas, de quase ruptura do sistema. 
+Como regra geral, não se admitirá a limitação de liberdade de expressão e de informação, tendo-se em conta a já 
+mencionada posição preferencial (preferred position) de que essas garantias gozam.” (g.n.) 
+ 
+● Segundo o STF, havendo uma colisão entre a liberdade de imprensa e o direito à privacidade, deve haver 
+uma posição preferencial da liberdade de imprensa (liberdade de expressão). Se houver abuso na 
+manifestação do pensamento ou na veiculação das informações pela imprensa, em um segundo 
+momento, serão assentadas as responsabilidades penal, civil e administrativa. Não se deve, a priori, 
+censurar a manifestação do pensamento e nem impedir a liberdade de imprensa. 
+  
+4.1.2. Restrições 
+- Vedação anonimato;  
+No texto constitucional, a única restrição expressa no artigo 5º, IV, é a vedação ao anonimato. 
+ 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+O objetivo da vedação ao anonimato é evitar manifestações abusivas do pensamento, ou seja, é evitar que aquele 
+que ofendeu o outro se esconda por trás do anonimato. 
+ 
+O indivíduo tem direito de dizer o que pensa, mas é necessário que ele se identifique. Caso contrário, haverá uma 
+violação ao texto constitucional. O objetivo é permitir que aquelas pessoas que manifestam o pensamento de 
+forma abusiva possam ser responsabilizadas. 
+  
+- Direito de resposta: 
+Caso alguém abuse de seu direito de manifestar o pensamento, a Constituição Federal assegura o direito de 
+resposta, sendo, inclusive, um direito autônomo em relação à liberdade de manifestação do pensamento: 
+  
+- CRFB, Art. 5º, V – “É assegurado o direito de resposta, proporcional ao agravo, além da indenização por dano 
+material, moral ou à imagem”. 
+  
+Mensagens apócrifas e denúncias anônimas podem ser admitidas como prova lícita? 
+- Regra:  
+Em regra, a vedação ao anonimato impede a utilização de denúncias anônimas ou mensagens apócrifas como 
+fundamento para instauração de inquérito policial ou utilização como provas em um processo penal, pois a 
+CF/1988 veda o anonimato e, portanto, elas são provas ilícitas. 
+  
+- Exceções: 
+Existem exceções, isto é, hipóteses em que a denúncia anônima ou o bilhete apócrifo podem ser utilizados como 
+prova: 
+i) mensagem apócrifa produzida pelo próprio acusado. 
+Exemplo: um indivíduo sequestra alguém e manda um bilhete apócrifo para a família da vítima. Neste caso, o 
+bilhete foi produzido pelo próprio acusado e serve como fundamento para a instauração de inquérito policial e 
+prova no processo. 
+ 
+ii) quando constitui o próprio corpo de delito do crime. 
+Exemplo: em um crime contra a honra, o indivíduo escreve uma carta/mensagem ofendendo a honra de alguém. 
+Neste caso, o que foi escrito é o próprio corpo de delito do crime e, portanto, serve como fundamento para a 
+instauração de inquérito policial e prova no processo. 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+Denúncia anônima: embora a denúncia anônima não possa servir, por si só, como fundamento para a instauração 
+do inquérito policial ou para a instrução processual penal, a autoridade competente tem o dever funcional de 
+investigar qualquer fato ilícito que chegue ao seu conhecimento. Essa investigação deve ser feita com parcimônia, 
+analisando previamente se, de fato, aquilo que foi dito na mensagem faz sentido ou não. 
+ 
+As provas obtidas através dessa averiguação é que poderão ser utilizadas no inquérito e no processo penal. 
+ 
+Segundo o STF, a investigação feita a partir da denúncia anônima é autônoma em relação à denúncia. Isso ocorre 
+porque as autoridades têm o dever funcional de investigar qualquer informação que chegue até elas. 
+  
+STF - Inq 1.957 (voto do Min. Celso de Mello): “Nada impede, contudo, que o Poder Público, provocado por 
+delação anônima (‘disque-denúncia’, p. ex.), adote medidas informais destinadas a apurar, previamente, em 
+averiguação sumária, ‘com prudência e discrição’, a possível ocorrência de eventual situação de ilicitude penal, 
+desde que o faça com o objetivo de conferir a verossimilhança dos fatos nela denunciados em ordem a promover, 
+então, em caso positivo, a formal instauração da ‘persecutio criminis’, mantendo-se, assim, completa 
+desvinculação desse procedimento estatal em relação às peças apócrifas”.  
+  
+Súmula 611 do STJ: “Desde que devidamente motivada e com amparo em investigação ou sindicância, é permitida 
+a instauração de processo administrativo disciplinar com base em denúncia anônima, em face do poder-dever 
+de autotutela imposto à Administração.” 
+  
+- Restrições implícitas: 
+- Igualdade e dignidade = vedação de incitação ao ódio. 
+ 
+Embora exista na CRFB/88 vedação apenas ao anonimato, outros direitos podem justificar a restrição à liberdade 
+e manifestação do pensamento - exemplo: dignidade da pessoa humana e princípio da liberdade religiosa. 
+ 
+Restrições implícitas são restrições externas, impostas por outros princípios de peso maior que, no caso concreto, 
+podem justificar a restrição a um determinado direito. 
+ 
+ A igualdade e a dignidade do ser humano vedam qualquer tipo de incitação ao ódio. 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+A incitação ao ódio não está protegida, de forma definitiva, pela liberdade de manifestação do pensamento. 
+  
+STF – RHC 146.303/RJ (2ª Turma): “A incitação ao ódio público contra quaisquer denominações religiosas e seus 
+seguidores não está protegida pela cláusula constitucional que assegura a liberdade de expressão. [...] A Turma 
+considerou que o exercício da liberdade religiosa e de expressão não é absoluto, pois deve respeitar restrições 
+previstas na própria Constituição. Nessa medida, os postulados da igualdade e da dignidade pessoal dos seres 
+humanos constituem limitações externas à liberdade de expressão, que não pode e não deve ser exercida com 
+o propósito subalterno de veicular práticas criminosas tendentes a fomentar e a estimular situações de 
+intolerância e de ódio público.” 
+  
+Embora, prima facie, qualquer tipo de expressão esteja dentro da liberdade de manifestação do pensamento, essa 
+proteção não se revela definitiva, em razão das limitações externas impostas por outros direitos. 
+ 
+O STF utilizou a teoria externa para adotar o entendimento de que o princípio da igualdade e da dignidade da 
+pessoa humana impedem manifestações do pensamento pautadas pelo ódio (“discurso do ódio”). 
+ 
+A teoria externa é aquela segundo a qual os direitos fundamentais encontram limites ou restrições impostos por 
+outros direitos, também consagrados no texto constitucional. 
+  
+O entendimento adotado pelo Supremo de que a incitação ao ódio não está acobertada pela liberdade de 
+manifestação do pensamento também é o adotado pelo legislador: 
+  
+Lei n. 7.716/89, art. 20: “Praticar, induzir ou incitar a discriminação ou preconceito de raça, cor, etnia, religião ou 
+procedência nacional (...) Pena...”. 
+  
+Bloco 04: 
+4.2. Liberdade de consciência, crença e culto 
+4.2.1. Âmbito de proteção 
+4.2.1.1. Definições 
+- Liberdade de consciência: consiste na faculdade de aderir a certos valores morais ou espirituais, 
+independentemente de qualquer conotação religiosa. 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+  
+- Liberdade de crença: 
+● Faculdade de crer em alguns conceitos sobrenaturais propostos por alguma religião ou revelação (teísmo). 
+● Faculdade de acreditar na existência de Deus, mas rejeitar qualquer espécie de revelação divina (deísmo). 
+● Não ter crença em Deus algum (ateísmo). 
+  
+- Liberdade de culto: é a exteriorização da liberdade de crença. 
+É uma liberdade que pode ser exercida tanto em locais públicos como em locais privados. 
+ 
+➢ A liberdade de culto está assegurada tanto em locais privados quanto em locais públicos, desde que não 
+viole o direito de terceiros. 
+  
+- CRFB, Art. 5º, VI – “é inviolável a liberdade de consciência e de crença, sendo assegurado o livre exercício dos 
+cultos religiosos e garantida, na forma da lei, a proteção aos locais de culto e a suas liturgias;”. 
+(...) 
+VII – “é assegurada, nos termos da lei, a prestação de assistência religiosa nas entidades civis e militares de 
+internação coletiva;”. 
+  
+CRFB, Art. 150: “Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao 
+Distrito Federal e aos Municípios:  
+(...) 
+VI - instituir impostos sobre:  
+(...) 
+b) templos de qualquer culto”. 
+  
+➢ O art. 150, VI, “B” traz a proteção aos locais de culto.   
+  
+4.2.1.2. Objeção de consciência (escusa de consciência ou imperativo de consciência) 
+Trata-se da possibilidade de o indivíduo invocar suas convicções para se eximir de determinadas obrigações. 
+  
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+CF, art. 5º, VIII – “ninguém será privado de direitos por motivo de crença religiosa ou de convicção filosófica ou 
+política, salvo se as invocar para eximir-se de obrigação legal a todos imposta e recusar-se a cumprir prestação 
+alternativa, fixada em lei;”. 
+  
+O professor explica que, para que a objeção de consciência seja constitucionalmente protegida, deve ser baseada 
+em convicções seriamente arraigadas, que causem um grave tormento para o indivíduo. 
+  
+Questão: Que tipo de sanção o indivíduo pode sofrer se se recusar a cumprir obrigação legal a todos imposta e se 
+recusar a cumprir prestação alternativa fixada em lei? 
+ 
+A CF/1988 prevê que o não cumprimento pode levar à perda ou à suspensão dos direitos políticos. Ela não 
+especifica quando haverá perda ou suspensão. 
+ 
+Na doutrina, a perda é considerada algo definitivo e a suspensão é algo temporário. 
+Obs.: O professor concorda com o termo “suspensão dos direitos políticos”, pois estes podem ser retomados a 
+qualquer tempo. 
+  
+Parte da doutrina constitucionalista sustenta que seria uma hipótese de perda dos direitos políticos. No Direito 
+Eleitoral, fala-se em suspensão dos direitos políticos. 
+  
+CRFB/88, Art. 15, IV: “É vedada a cassação de direitos políticos, cuja perda ou suspensão só se dará nos casos de: 
+(...) 
+IV -  recusa de cumprir obrigação a todos imposta ou prestação alternativa, nos termos do art. 5º, VIII;” 
+  
+Exemplo de obrigação legal imposta a todos:  
+Serviço militar. 
+CRFB/88, Art. 143, § 1º: Às Forças Armadas compete, na forma da lei, atribuir serviço alternativo aos que, em 
+tempo de paz, após alistados, alegarem imperativo de consciência, entendendo-se como tal o decorrente de 
+crença religiosa e de convicção filosófica ou política, para se eximirem de atividades de caráter essencialmente 
+militar. 
+§ 2º: As mulheres e os eclesiásticos ficam isentos do serviço militar obrigatório em tempo de paz, sujeitos, porém, 
+a outros encargos que a lei lhes atribuir”. 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+  
+Aquele que alega o imperativo de consciência pode ser dispensado de atividades de caráter essencialmente 
+militar, podendo prestar atividades alternativas. 
+  
+Lei n. 8.239/91, art. 3º, § 2º: “Entende-se por Serviço Alternativo o exercício de atividades de caráter 
+administrativo, assistencial, filantrópico ou mesmo produtivo, em substituição às atividades de caráter 
+essencialmente militar”. 
+  
+Obrigatoriedade do voto 
+A pessoa pode alegar a escusa de consciência para não votar? 
+De acordo com o entendimento do TRF-1, a obrigação de votar é meramente formal. Portanto, a pessoa é obrigada 
+a comparecer à votação, mas não é obrigada a votar em determinado candidato ou partido. 
+ 
+Assim sendo, não é cabível a alegação de escusa de consciência, pois, embora o indivíduo seja obrigado a 
+comparecer ao local de votação, ele não é obrigado a escolher um candidato. 
+  
+TRF1 - AC 16.203: “[...] 2. Não pode o autor eximir-se de comparecer à votação expondo como argumento a 
+inviolabilidade da liberdade de consciência e a privação de direitos referentes à convicção filosófica ou política 
+(art. 5.º, VI e VIII, da CF/1988), pois aos brasileiros alfabetizados, maiores de dezoito e menores de setenta anos, 
+o voto é obrigatório, conforme art. 14, § 1.º, I, da Constituição Federal. 3. A obrigatoriedade de votar é formal, 
+logo a liberdade está garantida pela faculdade do cidadão de votar em branco ou anular seu voto. 4. Os pedidos 
+de declaração da inexistência de obrigatoriedade do voto e da desnecessidade de justificação ou cumprimento de 
+prestação alternativa são juridicamente impossíveis em face do ordenamento constitucional (art. 14, § 1º, I da 
+CF/1988). 5. Apelação improvida”. 
+   
+Aulas e provas:  
+Questão: o indivíduo pode alegar a objeção de consciência para não assistir uma aula ou realizar prova no período 
+de guarda? 
+O professor ressalta que, em 2019, foi aprovada uma lei que incluiu o art. 7º-A na Lei de Diretrizes e Bases da 
+Educação, com fins a assegurar que os alunos não assistam à aula no dia de guarda e nem realizarem provas. 
+ 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+Neste caso, os alunos terão o direito de, gratuitamente, assistir à aula ou realizar a prova em data alternativa, de 
+forma que a liberdade religiosa seja assegurada. 
+ 
+Exemplo: uma lei na Holanda proibia o fumo em locais fechados e, para poder burlar essa proibição, um café 
+holandês se transformou em igreja. Houve uma tentativa de contorno da proibição legal, motivo pelo qual a 
+objeção de consciência não foi admitida. Este caso revela claramente a tentativa de usar a objeção de consciência 
+de uma forma simulada e artificial para poder se escusar de algo que é imposto a todos. 
+  
+Lei 9.394/1996, art. 7º-A: “Ao aluno regularmente matriculado em instituição de ensino pública ou privada, de 
+qualquer nível, é assegurado, no exercício da liberdade de consciência e de crença, o direito de, mediante prévio 
+e motivado requerimento, ausentar-se de prova ou de aula marcada para dia em que, segundo os preceitos de 
+sua religião, seja vedado o exercício de tais atividades devendo-se-lhe atribuir, a critério da instituição e sem 
+custos para o aluno, uma das seguintes prestações alternativas, nos termos do inciso VIII do caput do art. 5º da 
+Constituição Federal: 
+I - prova ou aula de reposição, conforme o caso, a ser realizada em data alternativa, no turno de estudo do aluno 
+ou em outro horário agendado com sua anuência expressa; 
+II - trabalho escrito ou outra modalidade de atividade de pesquisa, com tema, objetivo e data de entrega definidos 
+pela instituição de ensino.” 
+  
+Bloco 05:  
+4.2.2. Dever de neutralidade do Estado 
+O Brasil é um país laico (não confessional – ou seja, é neutro em relação às concepções religiosas). 
+Esse dever de neutralidade do Estado é importante para desarmar o potencial conflituoso entre as religiões e 
+garantir a liberdade a todos. 
+  
+O Brasil é uma República e esta representa o governo das razões. Em uma república, os atos políticos devem ser 
+pautados com base em argumentos racionalmente justificáveis e acessíveis a todos e não com base em 
+argumentos religiosos. 
+  
+O Brasil, atualmente, é um país laico, mas isso nem sempre foi assim. 
+ 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+Inicialmente, o Estado brasileiro estava atrelado à religião Católica Apostólica Romana e isso ocorreu na época do 
+Império. Neste período, não havia uma separação entre igreja e Império. 
+  
+CPIB/1824, art. 5: “A Religião Catholica Apostolica Romana continuará a ser a Religião do Imperio. Todas as 
+outras Religiões serão permitidas com seu culto domestico, ou particular em casas para isso destinadas, sem 
+fórma alguma exterior do Templo”. 
+  
+Com o advento da República em 15/11/1889, o Brasil deixou de ter uma religião oficial. A partir de então, o Brasil 
+passou a ser um Estado laico. 
+  
+A República é o “governo das razões”: os argumentos religiosos não podem ser utilizados na esfera pública como 
+fundamentos para a adoção de determinadas medidas estatais. 
+ 
+➢ 
+ A partir do advento da república, houve a separação entre o Estado e a igreja. 
+  
+CREUB/1891, Art. 11: “É vedado aos Estados, como à União: [...] 2º) estabelecer, subvencionar ou embaraçar o 
+exercício de cultos religiosos;” 
+(...) 
+Art. 72, § 3º: Todos os individuos e confissões religiosas podem exercer publica e livremente o seu culto...; 
+§ 4º A Republica só reconhece o casamento civil, cuja celebração será gratuita; 
+§ 5º Os cemiterios terão caracter secular e serão administrados pela autoridade municipal, ficando livre a todos 
+os cultos religiosos a pratica dos respectivos ritos em relação aos seus crentes, desde que não offendam a moral 
+publica e as leis; 
+§ 6º Será leigo o ensino ministrado nos estabelecimentos públicos;  
+§ 7º Nenhum culto ou igreja gosará de subvenção official, nem terá relações de dependencia ou alliança com o 
+Governo da União, ou o dos Estados. A representação diplomatica do Brasil junto á Santa Sé não implica violação 
+deste principio”. 
+  
+➢ A CREUB foi até mais rígida na separação entre Estado e igreja do que a CF/1988. 
+  
+Laicidade do Estado brasileiro: 
+CRFB/1988, Art. 19: “É vedado à União, aos Estados, ao Distrito Federal e aos Municípios: 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+I - estabelecer cultos religiosos ou igrejas, subvencioná-los, embaraçar-lhes o funcionamento ou manter com eles 
+ou seus representantes relações de dependência ou aliança, ressalvada, na forma da lei, a colaboração de 
+interesse público; 
+(...)”. 
+  
+➢ O Brasil é um Estado laico, não tendo uma religião oficial. O Estado laico tem o dever de neutralidade em 
+relação a todas as religiões. 
+  
+Laicidade x laicismo x ateísmo. 
+Laicidade: trata-se de dever de neutralidade do Estado em relação ao fenômeno religioso. 
+ 
+Laicismo: é uma perspectiva refratária ao fenômeno religioso. Trata-se de um Estado quase contrário à religião 
+(Exemplo de Estado laicista: França). 
+ 
+Ateísmo: negativa da existência de Deus. 
+  
+Questão: A colocação de símbolos religiosos (exemplo: crucifixos) em locais públicos viola o dever de neutralidade 
+do Estado? 
+O professor destaca que esse tema foi discutido pelo Tribunal Constitucional Federal da Alemanha, pois, certa vez, 
+na região da Baviera, um grupo de mórmons ajuizou uma ação pedindo que fossem retirados os crucifixos das 
+escolas públicas, sob a alegação de violação ao dever de neutralidade do Estado. O Tribunal Constitucional da 
+Alemanha entendeu que o grupo de mórmons estava correto e determinou a retirada dos objetos. 
+ 
+Depois dessa decisão, segundo o professor, houve um backlash na população da região da Baviera e, ao invés de 
+retirar os crucifixos, as escolas passaram a colocá-los como reação à decisão do Tribunal Constitucional Federal 
+da Alemanha. 
+  
+No Brasil, houve alguns casos semelhantes (TJ/RS). A questão foi levada ao Conselho Nacional de Justiça, pois 
+foram feitos três pedidos de providências para que os crucifixos colocados em tribunais fossem retirados. Alegou-
+se que a colocação de um crucifixo em um local público violaria o dever de neutralidade do Estado. 
+ 
+O CNJ entendeu que os crucifixos são símbolos da cultura brasileira antes de serem símbolos religiosos. Portanto, 
+eles não violam o dever de neutralidade do Estado. 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+  
+Veja o entendimento de Ronald Dworkin em relação ao comportamento do Estado diante do fenômeno religioso: 
+“Em uma sociedade secular tolerante o Estado não deve estar oficialmente comprometido com o ateísmo nem 
+com qualquer religião. Não deve tolerar qualquer referência ou insinuação religiosa ou antirreligiosa em 
+cerimônias oficiais ou em declarações políticas. [...] Não deve considerar ilegal símbolos religiosos, mas também 
+não deve instalar ou permitir que se instale tais símbolos em qualquer propriedade pública.”  (Ronald Dworkin. 
+Is democracy possible here?: principles for a new political debate). 
+  
+Ensino religioso nas escolas públicas 
+Outra questão importante se refere ao ensino religioso em escolas públicas (matrícula facultativa). 
+  
+CRFB/88, Art. 210. § 1º: “O ensino religioso, de matrícula facultativa, constituirá disciplina dos horários normais 
+das escolas públicas de ensino fundamental.” 
+  
+O art. 210, §1º da CF é regulamentado pela LDB (Lei de Diretrizes e Bases da Educação). 
+  
+LDB, Art. 33: “O ensino religioso, de matrícula facultativa, é parte integrante da formação básica do cidadão e 
+constitui disciplina dos horários normais das escolas públicas de ensino fundamental, assegurado o respeito à 
+diversidade cultural religiosa do Brasil, vedadas quaisquer formas de proselitismo. 
+§ 1º Os sistemas de ensino regulamentarão os procedimentos para a definição dos conteúdos do ensino religioso 
+e estabelecerão as normas para a habilitação e admissão dos professores. 
+§ 2º Os sistemas de ensino ouvirão entidade civil, constituída pelas diferentes denominações religiosas, para a 
+definição dos conteúdos do ensino religioso.” 
+  
+Acordo Brasil-Santa Sé: Art. 11, §1º: “O ensino religioso, católico e de outras confissões religiosas, de matrícula 
+facultativa, constitui disciplina dos horários normais das escolas públicas de ensino fundamental, assegurado o 
+respeito à diversidade cultural religiosa do Brasil, em conformidade com a Constituição e as outras leis vigentes, 
+sem qualquer forma de discriminação.” 
+  
+A LDB foi objeto de uma ADI no STF, em que se pediu uma interpretação conforme a Constituição para que o 
+ensino religioso em escolas públicas fosse não confessional. 
+  
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+O STF foi chamado a interpretar alguns dispositivos da LDB à luz da CF/1988 na ADI 4439, de modo a assegurar 
+que o ensino religioso fosse não confessional (ensino expositivo). 
+ 
+Espécies  
+Existem três espécies de ensino religioso: 
+I) confessional: transmite os princípios e dogmas de uma determinada religião; 
+II) interconfessional: são ensinados os princípios comuns às várias religiões; e 
+III) não confessional: voltado a uma visão expositiva das diversas religiões. Há apenas uma descrição do fenômeno 
+religioso (visão neutra). 
+  
+A posição que prevaleceu foi a de que o ensino religioso deve ter uma natureza confessional, ou seja, deve 
+transmitir os dogmas e princípios das religiões. A maioria dos ministros do STF entendeu que o ensino religioso 
+seria esvaziado se fosse ministrado na forma não confessional. 
+ 
+STF - ADI 4.439/DF: “ENSINO RELIGIOSO NAS ESCOLAS PÚBLICAS. CONTEÚDO CONFESSIONAL E MATRÍCULA 
+FACULTATIVA. RESPEITO AO BINÔMIO LAICIDADE DO ESTADO/LIBERDADE RELIGIOSA. IGUALDADE DE ACESSO 
+E TRATAMENTO A TODAS AS CONFISSÕES RELIGIOSAS. CONFORMIDADE COM ART. 210, §1°, DO TEXTO 
+CONSTITUCIONAL. CONSTITUCIONALIDADE DO ARTIGO 33, CAPUT E §§ 1º E 2º, DA LEI DE DIRETRIZES E BASES DA 
+EDUCAÇÃO NACIONAL E DO ESTATUTO JURÍDICO DA IGREJA CATÓLICA NO BRASIL PROMULGADO PELO DECRETO 
+7.107/2010. AÇÃO DIRETA JULGADA IMPROCEDENTE.” 
+  
+Sacrifício de animais em cultos religiosos 
+Uma questão importante que vem à baila versa sobre o sacrifício de animais em cultos religiosos. 
+  
+CF, Art. 225, §1º: “Para assegurar a efetividade desse direito (ao meio ambiente), incumbe ao Poder Público: (...) 
+VII - proteger a fauna e a flora, vedadas, na forma da lei, as práticas que coloquem em risco sua função ecológica, 
+provoquem a extinção de espécies ou submetam os animais a crueldade.” 
+  
+Uma lei do Rio Grande do Sul tratava da proibição de crueldade a animais, vedando diversos tipos de práticas. 
+Este dispositivo da lei foi questionado junto ao STF com a finalidade que fosse declarada a sua 
+inconstitucionalidade. 
+  
+
+ 
+ 
+20 
+www.g7juridico.com.br 
+Lei 11.915/2003/RS, Art. 2º: “É vedado: (...) 
+ VII - sacrificar animais com venenos ou outros métodos não preconizados pela Organização Mundial da Saúde - 
+OMS -, nos programas de profilaxia da raiva. 
+Parágrafo único. Não se enquadra nessa vedação o livre exercício dos cultos e liturgias das religiões de matriz 
+africana.” 
+  
+A ressalva do art. 2º, VII, § único da Lei 11.915/03 foi questionada diante do STF. O STF considerou que a lei do 
+Rio Grande do Sul é compatível com a Constituição Federal. 
+  
+Fundamentos (STF): 
+Os principais fundamentos utilizados pelo STF para esta decisão foram: 
+I) O sacrifício de animais é essencial aos rituais das religiões de matriz africana. 
+II) O STF considerou que seria irracional proibir o sacrifício de animais para fins religiosos sendo que a população 
+consome, diariamente, a carne desses animais. 
+III) Não se admite, nessas religiões de matriz africana, nenhum tipo de crueldade com o animal. São empregados 
+procedimentos e técnicas para que a morte seja rápida e indolor. 
+  
+Tese: 
+STF – RE 494.601/RS: “É constitucional a lei de proteção animal que, a fim de resguardar a liberdade religiosa, 
+permite o sacrifício ritual de animais em cultos de religiões de matriz africana." 
+  

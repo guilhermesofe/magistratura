@@ -1,0 +1,604 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+INTENSIVO I 
+MÔNICA QUEIROZ 
+DIREITO CIVIL 
+AULA 17 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+ 
+Bloco 1 
+ 
+JUROS 
+ 
+Os juros são tidos como bens acessórios, na modalidade de frutos, pois eles nascem e renascem. 
+ 
+CLASSIFICAÇÃO DOS JUROS 
+ 
+1. Quanto à finalidade: 
+ 
+a) Moratórios: Os juros moratórios são aqueles que têm cabimento em hipótese de mora. Os juros 
+moratórios têm a finalidade de punir aquela pessoa que se atrasou e adentrou em um estado de mora. 
+Apresentam esse caráter indenizatório e punitivo. 
+ 
+b) Compensatórios (remuneratórios): são aqueles que têm por finalidade compensar o uso do capital 
+alheio.  
+Os juros compensatórios não chegam para punir, chegam para compensar o uso do capital alheio.  
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+Exemplo: Mônica empresta R$ 100.000,00 para um amigo. Ocorre que, se ela ficasse com esses R$ 
+100.000,00 que ela vai emprestar, ao menos, ela iria investir esse dinheiro em uma caderneta de 
+poupança. À medida em que ela empresta o dinheiro, perde o rendimento. O amigo, portanto, ao 
+pagar a Mônica, vai pagar os R$ 100.000,00 e X a mais a título de juros compensatórios.  
+Ainda que se pague em dia, os juros compensatórios são devidos. Também são chamados de 
+remuneratórios. Visualizamos a aplicação desses juros no mútuo feneratício, que é o empréstimo de 
+dinheiro a juros e esses juros são os juros compensatórios.  
+Suponhamos que, no exemplo dado, chegou o dia do vencimento e o amigo não pagou, estando 
+atrasado em uma semana. Neste caso, ele vai pagar o valor emprestado, acrescido de juros 
+compensatórios (para compensar o uso do capital alheio) mais os juros moratórios.  
+ 
+2. Quanto à fixação da taxa: 
+ 
+a) Convencionais: juros convencionais decorrem de uma convenção.  
+As partes já colocam no contrato a taxa que será cobrada de juros. 
+ 
+b) Legais: São os juros que decorrem de lei 
+Os juros legais serão aplicados se as partes não convencionarem percentual de juros no contrato. 
+ 
+3. Quanto à incidência: 
+ 
+a) Simples: juros simples são aqueles cuja base de cálculo se reduz ao capital disponibilizado.  
+Exemplo: Mônica atrasou 1 dia no pagamento de sua obrigação. Ela estava devendo R$ 100,00. Neste 
+caso, se os juros forem simples, ela considerará o percentual de juros sobre o valor de R$ 100,00. 
+Em suma: quando os juros moratórios forem simples, o cálculo será feito da seguinte forma: 
+Primeiro dia de atraso será x/100. Segundo dia de atraso será x/100. Terceiro dia de atraso será x/100. 
+A base de cálculo se reduz ao capital disponibilizado. 
+ 
+b) Compostos/Anatocismo/Capitalização: ocorrem quando os juros incidirem sobre a base de cálculo, 
+o capital disponibilizado mais os juros que já tiverem incidência. É o famoso “juros sobre juros”.  
+Exemplo: Mônica está devendo R$ 100,00 e atrasou três dias. Se estivermos diante de juros 
+compostos, ela vai pagar:  
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+• 
+No primeiro dia de atraso: x/100;  
+• 
+No segundo dia de atraso: x/o valor do dia anterior;  
+• 
+No terceiro dia de atraso: x/ o valor do dia anterior.  
+ 
+Justamente por virar uma “bola de neve”, esse anatocismo é, em regra, vedado no nosso país (Súmula 121, 
+STF e Dec.-Lei 22.626/33, art. 4º - Lei da Usura). 
+ 
+Súmula n. 121 do STF: “É vedada a capitalização de juros, ainda que expressamente convencionada” 
+ 
+Decreto-Lei n. 22.626, art. 4º: “É proibido contar juros dos juros: esta proibição não compreende a 
+acumulação de juros vencidos aos saldos líquidos em conta corrente de ano a ano.” 
+ 
+A vedação do anatocismo deve ser considerada a regra, mas as instituições financeiras o praticam (S. 539 do 
+STJ). 
+ 
+Súmula 539-STJ: É permitida a capitalização de juros com periodicidade inferior à anual em contratos 
+celebrados com instituições integrantes do Sistema Financeiro Nacional a partir de 31/3/2000 (MP 1.963-
+17/00, reeditada como MP 2.170-36/01), desde que expressamente pactuada. 
+ 
+A sistemática dos juros no CC/2002 
+ 
+Importante! 
+CC, art. 406: “Quando não forem convencionados, ou quando o forem sem taxa estipulada, ou quando 
+provierem de determinação da lei, os juros serão fixados de acordo com a taxa legal.   (Redação dada pela Lei 
+nº 14.905, de 2024)   Produção de efeitos 
+§ 1º  A taxa legal corresponderá à taxa referencial do Sistema Especial de Liquidação e de Custódia (Selic), 
+deduzido o índice de atualização monetária de que trata o parágrafo único do art. 389 deste Código.    (Incluído 
+pela Lei nº 14.905, de 2024)   Produção de efeitos 
+§ 2º  A metodologia de cálculo da taxa legal e sua forma de aplicação serão definidas pelo Conselho Monetário 
+Nacional e divulgadas pelo Banco Central do Brasil.     (Incluído pela Lei nº 14.905, de 2024) 
+§ 3º  Caso a taxa legal apresente resultado negativo, este será considerado igual a 0 (zero) para efeito de 
+cálculo dos juros no período de referência.      (Incluído pela Lei nº 14.905, de 2024)   Produção de efeitos 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+➢ O art. 406 do CC versa sobre os juros legais. Assim sendo, se as partes não estabelecerem juros 
+convencionais, os juros aplicados serão os estabelecidos pelo dispositivo. 
+➢ Esse artigo era confuso em sua redação original.  
+ 
+Tínhamos uma ampla discussão em nosso país acerca de qual taxa seria considerada no art. 406 do CC (na 
+redação antiga). 
+Dois posicionamentos: 
+ 
+1º) Taxa SELIC – Sistema Especial de Liquidação e Custódia 
+• 
+É variável;  
+• 
+Fixado pelo CMN – Conselho Monetário Nacional; 
+• 
+Traz em seu bojo um índice de correção monetária. 
+Muita gente começou a criticar esse posicionamento porque a taxa SELIC é variável e, portanto, o devedor 
+não sabe quanto ele deve. Essa taxa traz insegurança jurídica para o devedor.  
+ 
+2º) Art. 161, §1º, CTN 
+• 
+Valor fixo; 
+• 
+1% a.m. 
+ 
+CTN, art. 161, §1º: “Se a lei não dispuser de modo diverso, os juros de mora são calculados à taxa de um por 
+cento ao mês.” 
+ 
+Em 2008, o STJ indicou que a taxa aplicada seria a SELIC. 
+Posteriormente, a Lei nº 14.905, de 2024, indicou que a taxa aplicada é a Selic, deduzido o IPCA. 
+ 
+Bloco 2 
+ 
+Imaginemos que, em determinado período, o índice da SELIC tenha sido negativo (art. 406, §3º, CC). Neste 
+caso, será considerado igual a 0 (zero) para efeito de cálculo dos juros no período de referência. 
+ 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+A Taxa Selic deve ser aplicada como critério para incidência de juros moratórios, quando não houver outro 
+índice especificado no título judicial, vedada sua acumulação com qualquer outro índice, e, na ausência de 
+cumulação de encargos, deve ser usada nos juros de mora, com dedução do IPCA, mesmo para obrigações 
+anteriores à Lei n. 14.905/2024. (STJ. AgInt no AREsp 2.059.743-RJ, Rel. Ministro Antonio Carlos Ferreira, 
+Quarta Turma, por unanimidade, julgado em 11/2/2025, DJEN 20/2/2025) 
+ 
+➢ E os juros convencionais? Há limitação?  
+A professora explica que, antes, havia no art. 192, § 3º da CF/1988 uma limitação para os juros 
+convencionais, que seria de 12% ao ano, equivalente a 1% ao mês. Esse dispositivo da CF foi revogado 
+pela Emenda Constitucional n. 40/2003.  
+Apesar de ter havido a revogação do dispositivo que limitava os juros convencionais, a doutrina 
+majoritária se manifesta no sentido de que deverão existir limites para os juros convencionais, os quais 
+devem se pautar na função social dos contratos e no princípio da justiça contratual. 
+Tendo por base esses princípios, os limites para os juros convencionais constam na antiga Lei da Usura. 
+ 
+Observações: 
+✓ A Lei da Usura não foi revogada. Assim, essa lei continua em vigor.  
+✓ Os juros convencionais podem ser pactuados, desde que não sejam superiores ao dobro da taxa Selic.  
+ 
+A taxa de juros nas atividades bancárias 
+ 
+• Lei nº 4.595/64 
+ 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+• Súmula 596, STF: “As disposições do Decreto 22.626/1933 não se aplicam às taxas de juros e aos outros 
+encargos cobrados nas operações realizadas por instituições públicas ou privadas, que integram o Sistema 
+Financeiro Nacional.” 
+ 
+A Lei da Usura está em vigor, mas não se aplica na relação do particular com o banco. Portanto, não é possível 
+aplicar aos bancos aquele teto do art. 1º da Lei da Usura em que juros convencionais não podem ser superiores 
+ao dobro da taxa Selic. 
+ 
+Os juros praticados pelo cartão de crédito também são assustadores, eis o motivo: 
+Súmula 283, STJ: “As empresas administradoras de cartão de crédito são instituições financeiras e, por isso, 
+os juros remuneratórios por elas cobrados não sofrem as limitações da Lei de Usura.” 
+ 
+Permitida a capitalização de juros compostos, prática do anatocismo: 
+Súmula 539, STJ: “É permitida a capitalização de juros com periodicidade inferior à anual em contratos 
+celebrados com instituições integrantes do Sistema Financeiro Nacional a partir de 31/3/2000 (MP n. 1.963-
+17/2000, reeditada como MP n. 2.170-36/2001), desde que expressamente pactuada.” 
+ 
+Art. 3º, Lei 14.905/2024. Não se aplica o disposto no Decreto nº 22.626, de 7 de abril de 1933, às obrigações: 
+I - contratadas entre pessoas jurídicas; 
+II - representadas por títulos de crédito ou valores mobiliários; 
+III - contraídas perante: 
+ 
+a) instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do 
+ 
+Brasil; 
+ 
+b) fundos ou clubes de investimento; 
+ 
+c) sociedades de arrendamento mercantil e empresas simples de crédito; 
+ 
+d) organizações da sociedade civil de interesse público de que trata a Lei nº 9.790, de 23 de março de 
+1999, que se dedicam à concessão de crédito; ou 
+IV - realizadas nos mercados financeiro, de capitais ou de valores mobiliários. 
+ 
+✓ Para os bancos, não se aplica a lei de usura. 
+ 
+ARRAS (471/420 do CC) 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+Arras vem de uma palavra grega que significa “anel”. 
+✓ Arras é o mesmo que sinal. 
+ 
+Espécies: 
+1º) Confirmatórias/ Probatórias 
+2º) Penitenciais 
+ 
+1ª) Arras Confirmatórias/Probatórias (arts. 417/419) 
+ 
+Art. 417. Se, por ocasião da conclusão do contrato, uma parte der à outra, a título de arras, dinheiro ou outro 
+bem móvel, deverão as arras, em caso de execução, ser restituídas ou computadas na prestação devida, se do 
+mesmo gênero da principal. 
+ 
+Art. 418.  Na hipótese de inexecução do contrato, se esta se der:     (Redação dada pela Lei nº 14.905, de 2024)   
+Produção de efeitos 
+I - por parte de quem deu as arras, poderá a outra parte ter o contrato por desfeito, retendo-as;     (Incluído 
+pela Lei nº 14.905, de 2024)   Produção de efeitos 
+II - por parte de quem recebeu as arras, poderá quem as deu haver o contrato por desfeito e exigir a sua 
+devolução mais o equivalente, com atualização monetária, juros e honorários de advogado.     (Incluído pela 
+Lei nº 14.905, de 2024)   Produção de efeitos 
+ 
+Art. 419. A parte inocente pode pedir indenização suplementar, se provar maior prejuízo, valendo as arras 
+como taxa mínima. Pode, também, a parte inocente exigir a execução do contrato, com as perdas e danos, 
+valendo as arras como o mínimo da indenização. 
+ 
+Funções: 
+a) Confirmar o contrato: X vai comprar um imóvel no valor de R$ 1 milhão e está fazendo a promessa de 
+compra e venda com o sujeito que é dono do imóvel e, nessa promessa de compra e venda, ela vai dar um 
+sinal, a título de arras, no valor de R$ 100 mil. Nesse momento, X está confirmando aquele contrato. 
+ 
+b) Antecipar o pagamento 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+No exemplo dado anteriormente, quando as partes forem fazer a escritura pública de compra e venda, o valor 
+de R$ 100 mil não será devolvido a X. Ela apenas fará o pagamento da diferença (R$ 900 mil). 
+ 
+O que foi dado a título de arras deve ser do mesmo gênero da dívida principal para que haja a compensação. 
+Do contrário, o que foi dado a título de arras é devolvido e deve ser pago o valor total. 
+ 
+Bloco 3 
+ 
+c) Prefixar perdas e danos: em caso de desistência. 
+- Se o desistente foi quem deu as arras: ele as perderá; 
+- Se o desistente foi quem recebeu as arras: ele deverá devolvê-las em dobro (arras + equivalente). 
+ 
+Art. 418.  Na hipótese de inexecução do contrato, se esta se der:     (Redação dada pela Lei nº 14.905, de 2024)   
+Produção de efeitos 
+I - por parte de quem deu as arras, poderá a outra parte ter o contrato por desfeito, retendo-as;     (Incluído 
+pela Lei nº 14.905, de 2024)   Produção de efeitos 
+II - por parte de quem recebeu as arras, poderá quem as deu haver o contrato por desfeito e exigir a sua 
+devolução mais o equivalente, com atualização monetária, juros e honorários de advogado.     (Incluído pela 
+Lei nº 14.905, de 2024)   Produção de efeitos 
+ 
+✓ Indenização suplementar: se, além das arras devolvidas em dobro, o comprador sofreu prejuízo 
+superior pela desistência do vendedor, a indenização suplementar pode ser exigida. Essa possibilidade 
+é mencionada no art. 419 do CC, sendo necessária a produção das provas do prejuízo excedente, sem 
+exigência de previsão contratual prévia nesse sentido. 
+ 
+2ª) Arras Penitenciais (art. 420)  
+CC, art. 420: “Se no contrato for estipulado o direito de arrependimento para qualquer das partes, as arras ou 
+sinal terão função unicamente indenizatória. Neste caso, quem as deu perdê-las-á em benefício da outra 
+parte; e quem as recebeu devolvê-las-á, mais o equivalente. Em ambos os casos não haverá direito a 
+indenização suplementar.” 
+ 
+ 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+Função (das arras penitenciais): 
+• Prefixar perdas e danos em caso de desistência culposa.  
+- Se o desistente foi quem deu: ele perderá as arras; 
+- Se o desistente foi quem recebeu: ele deverá devolvê-las em dobro. 
+ 
+- Direito de arrependimento: As arras penitenciais terão cabimento em contratos que prevejam o direito de 
+arrependimento. 
+Quando há a possibilidade do direito de arrependimento, ele não irá afastar a função de prefixar perdas e 
+danos das arras penitenciais. O direito de arrependimento irá afastar outra coisa, o direito de se pleitear 
+indenização suplementar. 
+ 
+• 
+Indenização suplementar: não se pode pedir. 
+ 
+Enunciado 165, CJF: “Em caso de penalidade, aplica-se a regra do art. 413 ao sinal, sejam as arras 
+confirmatórias ou penitenciais.” 
+✓ REsp 1513259-MS. 
+ 
+Art. 413. A penalidade deve ser reduzida eqüitativamente pelo juiz se a obrigação principal tiver sido cumprida 
+em parte, ou se o montante da penalidade for manifestamente excessivo, tendo-se em vista a natureza e a 
+finalidade do negócio. 
+ 
+TRANSMISSÃO DAS OBRIGAÇÕES (causa mortis ou ato inter vivos) 
+Neste momento, será estudada a transmissão de obrigações por ato inter vivos. 
+ 
+CESSÃO DE CRÉDITO (Arts. 286/298, CC) 
+ 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+Na cessão de crédito, em princípio, é possível que um credor (cedente) transfira a um terceiro (cessionário) os 
+direitos que ele possui na relação jurídica obrigacional.  
+ 
+Conceito: cessão de crédito é um negócio jurídico bilateral em que o credor transfere a um terceiro, a título 
+gratuito ou oneroso, os seus direitos na relação jurídica obrigacional. 
+ 
+Bloco 4 
+A cessão de crédito pode ocorrer de forma gratuita ou onerosa. 
+ 
+Objeto de cessão: 
+Em regra, qualquer crédito pode ser cedido.  
+Salvo se a isso se opuser: 
+ 
+- A natureza da obrigação (exemplos: créditos oriundos de salário e de pensão alimentícia não podem 
+ser cedidos); 
+ 
+ 
+- A lei (exemplos: crédito que já tenha sido penhorado não pode ser objeto de cessão de crédito – art. 
+298, CC). 
+Art. 298. O crédito, uma vez penhorado, não pode mais ser transferido pelo credor que tiver conhecimento 
+da penhora; mas o devedor que o pagar, não tendo notificação dela, fica exonerado, subsistindo somente 
+contra o credor os direitos de terceiro. 
+ 
+ 
+- O contrato. 
+ 
+Art. 286. O credor pode ceder o seu crédito, se a isso não se opuser a natureza da obrigação, a lei, ou a 
+convenção com o devedor; a cláusula proibitiva da cessão não poderá ser oposta ao cessionário de boa-fé, se 
+não constar do instrumento da obrigação. 
+ 
+Art. 287. Salvo disposição em contrário, na cessão de um crédito abrangem-se todos os seus acessórios. 
+ 
+Observações importantes: 
+1º) Não é necessária a anuência do devedor para que seja feita a cessão de crédito. 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+2º) É imprescindível a notificação do devedor para que a cessão produza efeitos em relação a ele (plano da 
+eficácia). 
+ 
+ 
+ 
+Se o devedor não for notificado e pagar o credor primitivo, o pagamento será considerado válido, pois a cessão 
+não produziu efeitos quanto a ele. 
+Se o devedor for notificado e pagar o credor primitivo, o cessionário poderá cobrar o devedor novamente 
+(“quem paga mal, paga duas vezes). 
+ 
+Art. 290. A cessão do crédito não tem eficácia em relação ao devedor, senão quando a este notificada; mas 
+por notificado se tem o devedor que, em escrito público ou particular, se declarou ciente da cessão feita. 
+ 
+Art. 292. Fica desobrigado o devedor que, antes de ter conhecimento da cessão, paga ao credor primitivo, ou 
+que, no caso de mais de uma cessão notificada, paga ao cessionário que lhe apresenta, com o título de cessão, 
+o da obrigação cedida; quando o crédito constar de escritura pública, prevalecerá a prioridade da notificação. 
+ 
+RESPONSABILIDADE DO CEDENTE: 
+ 
+Questão: O cessionário (novo credor) pode se voltar contra o cedente (credor antigo) se o devedor não honrar 
+a dívida? 
+ 
+Na cessão onerosa: 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+Na cessão onerosa, o cedente é responsável pela existência do crédito. Entretanto, ele não será responsável 
+pela solvência do devedor. Trata-se de cessão pro soluto. 
+ 
+Na cessão gratuita: 
+Na cessão gratuita, o cedente é responsável pela existência do crédito somente se tiver agido de má-fé. 
+Exemplo: Mônica não é credora de X e sabe que não existe nenhum tipo de crédito. Entretanto, ela cede 
+gratuitamente um crédito que não existe a Y. Quando Y vai cobrar X, este nega a existência do valor. Neste 
+caso, como Mônica agiu de má-fé, ela é responsável pela existência do crédito. 
+ 
+ 
+ 
+Excepcionalmente, será possível ampliar a responsabilidade do cedente, de tal modo que o cedente será 
+responsável não apenas pela existência do crédito, mas também pela solvência do devedor. Para tanto, essa 
+ampliação de responsabilidade deve constar no instrumento de cessão. 
+ 
+Exemplo: Mônica vai ceder seu crédito e seu cessionário exige que ela garanta não apenas a existência do 
+crédito, mas a solvência do devedor. Neste caso, é possível estabelecer essa cláusula no instrumento de 
+cessão, de forma a ampliar a responsabilidade da cedente. Trata-se de cessão pro solvendo. 
+ 
+ 
+ 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+Art. 295. Na cessão por título oneroso, o cedente, ainda que não se responsabilize, fica responsável ao 
+cessionário pela existência do crédito ao tempo em que lhe cedeu; a mesma responsabilidade lhe cabe nas 
+cessões por título gratuito, se tiver procedido de má-fé. 
+ 
+Art. 296. Salvo estipulação em contrário, o cedente não responde pela solvência do devedor. 
+ 
+ASSUNÇÃO DE DÍVIDA (Arts. 299/303, CC) 
+ 
+Na assunção de dívida, um terceiro (assuntor) assumirá a dívida do devedor. 
+ 
+ 
+ 
+Modalidades de Assunção: 
+ 
+a) Por expromissão: É aquela que decorre de um negócio feito diretamente entre o credor e o terceiro 
+assuntor.  
+ 
+ 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+b) Por delegação: É aquela que decorre de um negócio feito entre o devedor e o terceiro assuntor. 
+O devedor primitivo será chamado de delegante. 
+O terceiro assuntor será o delegatário. 
+ 
+ 
+Para evitar fraudes, a lei, ao se referir à delegação por assunção, considera imprescindível que haja autorização 
+do credor com a delegação da dívida. 
+ 
+Bloco 5 
+ 
+Efeitos da assunção: 
+ 
+a) Liberatório: É aquela em que o terceiro assuntor assume a dívida e o devedor primitivo é liberado da 
+obrigação. 
+b) Cumulativo: É aquela em que o terceiro assuntor assume a dívida, mas o devedor primitivo não é 
+totalmente liberado da obrigação. Apesar dessa assunção não estar prevista em lei, há o Enunciado 
+16 do CJF que a admite. 
+ 
+Enunciado 16, CJF: “O art. 299 do Código Civil não exclui a possibilidade da assunção cumulativa da dívida 
+quando dois ou mais devedores se tornam responsáveis pelo débito com a concordância do credor.” 
+ 
+Obs.1: Isso não seria um contrato de fiança? Não. Na assunção da dívida, o novo devedor assume a dívida 
+como própria. Na fiança, o fiador assume dívida alheia. 
+ 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+Obs.2: Novação subjetiva ativa é o mesmo que cessão de crédito? Novação subjetiva passiva é o mesmo que 
+assunção de dívida? Não. 
+A diferença dos institutos é a natureza jurídica. Enquanto a novação subjetiva é uma forma especial de 
+cumprimento das obrigações; a cessão de crédito e a assunção de dívida são modalidades de transmissão de 
+obrigação. 
+ 
+DOS ATOS UNILATERAIS 
+● São os atos jurídicos unilaterais ou as declarações unilaterais de vontade. 
+São eles: 
+- Promessa de recompensa; 
+- Gestão de negócios; 
+- Pagamento indevido 
+ 
+Princípio da vedação ao enriquecimento sem causa 
+Os atos unilaterais geram obrigações em razão do princípio da vedação ao enriquecimento sem 
+causa/ilícito/indevido. 
+ 
+CC, art. 884. “Aquele que, sem justa causa, se enriquecer à custa de outrem, será obrigado a restituir o 
+indevidamente auferido, feita a atualização dos valores monetários.” 
+ 
+PROMESSA DE RECOMPENSA 
+ 
+● Conceito: a promessa de recompensa ocorre quando uma pessoa, por meio de anúncios públicos, promete 
+gratificar outrem que cumpra uma determinada condição ou desempenhe um serviço. 
+ 
+Exemplo: gratificação fixada na esquina de uma casa, prometendo 10 mil reais a quem encontrar um cachorro 
+de estimação. Também tem direito de receber a gratificação a pessoa que encontra o animal e o entrega sem 
+conhecer a promessa.   
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+CC, art. 855. “Quem quer que, nos termos do artigo antecedente, fizer o serviço, ou satisfizer a condição, ainda 
+que não pelo interesse da promessa, poderá exigir a recompensa estipulada.” 
+ 
+- A revogação da promessa seria possível? 
+Não é possível a revogação de promessa já cumprida. Contudo, com o preenchimento concomitante dos 
+requisitos abaixo, é possível que a revogação ocorra. 
+ 
+- Requisitos para que ocorra a revogação: 
+1. Que a promessa não tenha sido prestado o serviço ou preenchida a condição; 
+ 
+2. Que não tenha sido estipulada dentro de um prazo determinado; 
+Obs.: Ao estipular um prazo para a promessa, tem-se a renúncia do direito de revogá-la. 
+ 
+3. Que a revogação seja feita pelo mesmo meio de publicidade que divulgou a promessa. 
+ 
+De acordo com o art. 856, p.ú., o candidato de boa-fé que teve despesas possui direito de reembolso em caso 
+de revogação da promessa. 
+ 
+CC, art. 856. “Antes de prestado o serviço ou preenchida a condição, pode o promitente revogar a promessa, 
+contanto que o faça com a mesma publicidade; se houver assinado prazo à execução da tarefa, entender-se-
+á que renuncia o arbítrio de retirar, durante ele, a oferta. 
+Parágrafo único. O candidato de boa-fé, que houver feito despesas, terá direito a reembolso.” 
+ 
+- E se o ato for desempenhado por várias pessoas? 
+1.  Fará jus à recompensa aquele que primeiro tiver desempenhado; 
+2. Em caso de execução simultânea: a recompensa será dividida em partes iguais; 
+3. Se não for possível a divisão: sorteio. 
+ 
+CC, art. 857. “Se o ato contemplado na promessa for praticado por mais de um indivíduo, terá direito à 
+recompensa o que primeiro o executou.” 
+ 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+CC, art. 858. “Sendo simultânea a execução, a cada um tocará quinhão igual na recompensa; se esta não for 
+divisível, conferir-se-á por sorteio, e o que obtiver a coisa dará ao outro o valor de seu quinhão.” 
+ 
+GESTÃO DE NEGÓCIOS 
+ 
+● Conceito: é a administração oficiosa de interesses alheios. 
+ 
+● Partes: 
+ 
+ 
+O gestor deve agir de acordo com a vontade presumível do dono. Caso contrário, não terá direito ao 
+ressarcimento e responderá pelo que fez, inclusive pelos casos fortuitos. 
+ 
+CC, art. 861. “Aquele que, sem autorização do interessado, intervém na gestão de negócio alheio, dirigi-lo-á 
+segundo o interesse e a vontade presumível de seu dono, ficando responsável a este e às pessoas com que 
+tratar.” 
+ 
+CC, art. 862. “Se a gestão foi iniciada contra a vontade manifesta ou presumível do interessado, responderá o 
+gestor até pelos casos fortuitos, não provando que teriam sobrevindo, ainda quando se houvesse abatido.” 
+ 
+CC, art. 863. “No caso do artigo antecedente, se os prejuízos da gestão excederem o seu proveito, poderá o 
+dono do negócio exigir que o gestor restitua as coisas ao estado anterior, ou o indenize da diferença.” 
+ 
+● Havendo vários gestores: responsabilidade solidária (art. 867, p.ú., CC) 
+ 
+CC, art. 867. “Se o gestor se fizer substituir por outrem, responderá pelas faltas do substituto, ainda que seja 
+pessoa idônea, sem prejuízo da ação que a ele, ou ao dono do negócio, contra ela possa caber. 
+Parágrafo único. Havendo mais de um gestor, solidária será a sua responsabilidade.” 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+- Com o retorno do dono do negócio: é possível que ele aprove ou desaprove a gestão. 
+ 
+- Em caso de aprovação: é devido o ressarcimento dos gastos pelas despesas realizadas pelo gestor, possuindo 
+efeito “ex tunc”, por retroagir à data de início da gestão (equivale a um contrato de mandato). 
+ 
+ 
+ 
+CC, art. 873. “A ratificação pura e simples do dono do negócio retroage ao dia do começo da gestão, e produz 
+todos os efeitos do mandato.” 
+ 
+- Em caso de desaprovação: o dono poderá exigir indenização e a restituição ao estado anterior. 
+ 
+ 
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+CC, art. 874. “Se o dono do negócio, ou da coisa, desaprovar a gestão, considerando-a contrária aos seus 
+interesses, vigorará o disposto nos arts. 862 e 863, salvo o estabelecido nos arts. 869 e 870.” 
+ 

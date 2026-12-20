@@ -1,0 +1,589 @@
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+INTENSIVO I 
+MÔNICA QUEIROZ 
+DIREITO CIVIL  
+AULA 20 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário: 
+FORMAÇÃO DOS CONTRATOS  
+3° Fase) Aceitação 
+Retratação da aceitação: 
+CONTRATO PRELIMINAR  
+Espécies de contrato preliminar: 
+O registro da promessa 
+EXCEÇÕES AO PRINCÍPIO DA RELATIVIDADE DOS EFEITOS 
+1. 
+Estipulação em favor de terceiro; 
+2. 
+Promessa de fato de terceiro; 
+3. 
+Contrato com pessoa a declarar. 
+VÍCIOS REDIBITÓRIOS 
+Vigência de cláusula de garantia 
+Venda de animais com vício redibitório: 
+ 
+ 
+Bloco 1 
+TEMA: FORMAÇÃO DOS CONTRATOS (arts. 427 ao 435, CC) 
+ 
+ 
+FASES: 
+Os contratos possuem fases de formação. São elas: 
+1°) Negociações Preliminares; 
+
+ 
+2 
+www.g7juridico.com.br 
+2°) Proposta ou Policitação; e 
+3°) Aceitação. 
+ 
+Para que um contrato esteja pronto, ele deve passar necessariamente por essas 3 fases. 
+ 
+Relembrando: 
+1ª Fase) Negociações Preliminares ou Puntuação 
+Nesta fase, são esclarecidos os pontos principais do futuro contrato que será celebrado entre as partes. 
+ 
+Nessa fase, ocorrem as sondagens e as tratativas da negociação. 
+ 
+2ª Fase) Proposta ou Policitação  
+É uma proposta séria, precisa. 
+A proposta gera uma vinculação ao proponente, por ser séria e precisa. Assim sendo, o proponente não 
+pode voltar atrás em sua proposta. 
+ 
+Continuação: 
+ 
+3° Fase) Aceitação 
+- Ocorre quando o oblato adere à proposta formulada;  
+- Com a aceitação da proposta, há a vinculação do oblato. 
+ 
+ 
+ 
+Retratação da aceitação: 
+Em regra, não é possível a retratação da aceitação, salvo nas duas situações previstas no artigo 433 do CC: 
+se antes dela ou junto com ela chegar ao proponente a retratação do aceitante. 
+ 
+CC, art. 433: “Considera-se inexistente a aceitação, se antes dela ou com ela chegar ao proponente a 
+retratação do aceitante.” 
+
+ 
+3 
+www.g7juridico.com.br 
+ 
+A aceitação poderá ser classificada em entre presente e entre ausentes: 
+ 
+ 
+ 
+a) Aceitação entre presentes: é aquela em que as partes podem se comunicar imediatamente. 
+Ex.: comprador que aceita a proposta de uma negociação presencial. 
+ 
+b) Proposta entre ausentes: é aquela em que as partes não podem se comunicar imediatamente. 
+Ex.: aceitação de uma negociação por meio de carta. 
+ 
+Questão: Quando o contrato será considerado formado? 
+✓ Sendo a aceitação entre presentes, o contrato é formado imediatamente após a aceitação. 
+✓ Contudo, no caso de aceitação entre ausentes, tende a prevalecer a teoria da expedição: o 
+contrato é considerado formado a partir da expedição (envio) da resposta, conforme previsto no 
+caput do art. 434 do CC. Excepcionalmente, adota-se a teoria da recepção prevista nos incisos do 
+art. 434, do CC. 
+  
+CC, art. 434: “Os contratos entre ausentes tornam-se perfeitos desde que a aceitação é expedida, exceto: 
+I - no caso do artigo antecedente1; 
+II - se o proponente se houver comprometido a esperar resposta; 
+III - se ela não chegar no prazo convencionado.” 
+ 
+Obs. 1: A professora destaca que, nas situações de retratação da aceitação, aplica-se a Teoria da Recepção. 
+Se se adotasse a Teoria da Expedição, não seria cabível a retratação. 
+ 
+Obs.2: A segunda exceção em que se adota a Teoria da Recepção ocorre quando o proponente se 
+comprometeu a esperar resposta. 
+ 
+1 CC, art. 433: “Considera-se inexistente a aceitação, se antes dela ou com ela chegar ao proponente a 
+retratação do aceitante.” 
+
+ 
+4 
+www.g7juridico.com.br 
+ 
+Obs.3: A terceira exceção acontece quando a aceitação não chegar no prazo convencionado. 
+ 
+Obs. 4 - Também se adota a teoria da recepção: nos contratos entre ausentes realizados por meio 
+eletrônico, conforme Enunciado 173 do CJF: 
+ 
+Enunciado 173, CJF: A formação dos contratos realizados entre pessoas ausentes, por meio eletrônico, 
+completa-se com a recepção da aceitação pelo proponente. 
+ 
+O que ocorre se, nos casos de aplicação da teoria da expedição, o oblato vier a falecer após a expedição? 
+Resposta: o contrato será considerado formado e vinculará os herdeiros.  
+ 
+Lugar da celebração do contrato 
+O contrato é considerado celebrado no lugar em que foi proposto. 
+ 
+CC, art. 435: “Reputar-se-á celebrado o contrato no lugar em que foi proposto.” 
+ 
+LINDB, art. 9º, II: “A obrigação resultante do contrato reputa-se constituída no lugar em que residir o 
+proponente. ” 
+✓ O art. 9º, II da LINDB se dirige à situação em que proponente e oblato estão em países diferentes. 
+ 
+CONTRATO PRELIMINAR  
+ 
+Obs.: Alguns autores (ex.: Flávio Tartuce) defendem que o contrato preliminar seria mais uma fase da 
+formação dos contratos, mas essa fase não seria obrigatória. Contudo, outra parte da doutrina não 
+concorda com este tratamento por ser o contrato preliminar um contrato pronto e acabado que resulta 
+das fases de negociação, proposta e aceitação (majoritário). 
+ 
+● Arts. 462/466, CC. 
+ 
+Bloco 2 
+ 
+● Sinônimos: Promessa, Compromisso, Pactum de Contrahendo, Contrato Preparatório, Pré-contrato. 
+ 
+
+ 
+5 
+www.g7juridico.com.br 
+Ex.: compromisso de compra e venda de um apartamento por não possuir o adquirente seu valor total. O 
+adquirente se compromete a realizar o pagamento de acordo com o número de parcelas e montante 
+acordado, ao passo que o vendedor se compromete a formalizar, por meio de escritura pública (art. 108 
+do CC2), o contrato de compra e venda após o término do pagamento das parcelas. 
+ 
+ 
+ 
+ 
+✓ A professora destaca que não se deve confundir a promessa com o contrato de compra e venda.  
+ 
+Conceito: é um contrato por meio do qual as partes se vinculam a, no futuro, celebrar outro contrato, que 
+será denominado de “contrato definitivo”. 
+ 
+Requisitos: Os requisitos do contrato preliminar são os mesmos do contrato definitivo, exceto quanto à 
+forma: 
+ 
+CC, art. 462: “O contrato preliminar, exceto quanto à forma, deve conter todos os requisitos essenciais ao 
+contrato a ser celebrado. 
+ 
+Exemplo: no caso de compra e venda de imóvel (exemplo dado anteriormente), as partes da promessa 
+serão as mesma que celebrarão a escritura pública no futuro; haverá necessidade de vênia conjugal em 
+ambos os contratos; o objeto de ambos os contratos será o mesmo; mas a forma do contrato de compra 
+e venda é diferente da forma da promessa de compra e venda. 
+✓ Em suma: Embora o contrato de compra e venda tenha que ser realizado por meio de escritura 
+pública quando superior a trinta vezes o salário-mínimo (art. 108 do CC), a promessa de compra e 
+venda é realizada por meio de instrumento particular. 
+ 
+2CC, art. 108: “Não dispondo a lei em contrário, a escritura pública é essencial à validade dos negócios 
+jurídicos que visem à constituição, transferência, modificação ou renúncia de direitos reais sobre imóveis 
+de valor superior a trinta vezes o maior salário mínimo vigente no País.” 
+
+ 
+6 
+www.g7juridico.com.br 
+ 
+Se, no exemplo acima, o comprador realizar o pagamento das parcelas convencionadas na promessa de 
+compra e venda, mas o vendedor não cumprir com sua obrigação de realizar o contrato de compra e venda 
+por meio de escritura definitiva, poderá o adquirente se socorrer do Poder Judiciário, solicitando em juízo 
+que se atribua caráter de definitividade à promessa de compra e venda por meio da ação de adjudicação 
+compulsória. A sentença “substituirá” o contrato de compra e venda. 
+ 
+ 
+ 
+Atenção: há casos em que não é possível se obter em juízo o caráter de definitividade da promessa, mas 
+apenas indenização por perdas e danos, como, por exemplo, no contrato de prestação de serviços. 
+ 
+CC, art. 463: “Concluído o contrato preliminar, com observância do disposto no artigo antecedente, e 
+desde que dele não conste cláusula de arrependimento, qualquer das partes terá o direito de exigir a 
+celebração do definitivo, assinando prazo à outra para que o efetive. 
+ 
+CC, art. 464: “Esgotado o prazo, poderá o juiz, a pedido do interessado, suprir a vontade da parte 
+inadimplente, conferindo caráter definitivo ao contrato preliminar, salvo se a isto se opuser a natureza da 
+obrigação.” 
+ 
+CC, art. 465: “Se o estipulante não der execução ao contrato preliminar, poderá a outra parte considerá-
+lo desfeito, e pedir perdas e danos.” 
+ 
+Espécies de contrato preliminar: 
+A) Contrato preliminar bilateral – É aquele em que ambas as partes se vinculam a, no futuro, celebrar 
+o contrato definitivo. Exemplo: promessa de compra e venda de imóvel. 
+B) Contrato preliminar unilateral (opção) – art. 466, CC - É aquele em que apenas uma das partes está 
+obrigada a realizar a celebração do contrato definitivo.  
+
+ 
+7 
+www.g7juridico.com.br 
+Exemplo: “A” liga para um restaurante e pede a reserva de mesa para 2 pessoas. Neste caso, se 
+“A” comparecer ao restaurante, este estará obrigado a prestar o serviço (contrato definitivo). Se 
+“A” não comparecer, não haverá consequências. 
+ 
+CC, art. 466: “Se a promessa de contrato for unilateral, o credor, sob pena de ficar a mesma sem efeito, 
+deverá manifestar-se no prazo nela previsto, ou, inexistindo este, no que lhe for razoavelmente assinado 
+pelo devedor.” 
+ 
+É possível a promessa de doação? 
+Existe discussão doutrinária sobre isso. Não há consenso. Alguns consideram que se trata de contrato nulo; 
+outros afirmam que sim, pois já haveria animus donandi. 
+ 
+Bloco 3 
+ 
+O registro da promessa 
+Art. 463, Parágrafo único. O contrato preliminar deverá ser levado ao registro competente. 
+ 
+Enunciado 30, CJF: 
+“A disposição do parágrafo único do art. 463 do novo Código Civil deve ser interpretada como fator de 
+eficácia perante terceiros.” 
+ 
+Conforme dispõe o parágrafo único do art. 463, o contrato preliminar deverá ser levado ao registro.  
+Entretanto, o registro só tem necessidade em relação a terceiros.  
+Tanto é assim que foi aprovado na I Jornada de Direito Civil, o Enunciado nº 30. 
+ 
+Desse modo, a imposição do “deverá”, na verdade, deve ser interpretada como “poderá” 
+ 
+Cumpre esclarecer que, em se tratando de promessa de compra e venda de imóvel, caso tenha havido o 
+registro na matrícula do imóvel, afastada estará a figura do campo obrigacional para alcançar-se um direito 
+real à aquisição, previsto nos arts. 1.417 e 1.418 do CC. Isso porque, se o contrato de promessa não for 
+registrado na matrícula do imóvel, estaremos apenas no mundo do Direito das Obrigações. Caso contrário, 
+haverá um direito real à aquisição do promitente-comprador com todos os efeitos dos Direitos Reais como, 
+por exemplo, a sequela.  
+
+ 
+8 
+www.g7juridico.com.br 
+Desse modo, se há a promessa de compra e venda registrada na matrícula do imóvel, caso o imóvel seja 
+transferido a um terceiro pelo promissário vendedor, o promitente comprador poderá tomá-lo das mãos 
+deste terceiro. Entretanto, caso não tenha havido o registro e o imóvel tenha sido transferido a um 
+terceiro, porque tão somente no mundo do Direito das Obrigações, o promitente comprador terá apenas 
+o direito a pleitear indenização por perdas e danos. 
+ 
+EXCEÇÕES AO PRINCÍPIO DA RELATIVIDADE DOS EFEITOS 
+O princípio da relatividade dos efeitos aduz que o contrato produz efeitos em relação às partes 
+contratantes.  
+✓ Esse princípio foi temperado pelo princípio da função social, pois o contrato produz efeitos em 
+relação às partes contratantes, mas também é importante para toda a sociedade. 
+ 
+São exceções ao princípio da relatividade dos efeitos: 
+1. Estipulação em favor de terceiro; 
+2. Promessa de fato de terceiro; 
+3. Contrato com pessoa a declarar. 
+ 
+Estipulação em favor de terceiro 
+Exemplo: “A” procura uma seguradora com a intenção de fazer um contrato de seguro de vida e o 
+beneficiário será “B” (filho de “A”). Trata-se de um exemplo de estipulação em favor de terceiro.  
+ 
+• 
+Arts. 436/438, CC 
+ 
+Arts. 436/438, CC: “Art. 436. O que estipula em favor de terceiro pode exigir o cumprimento da obrigação. 
+Parágrafo único. Ao terceiro, em favor de quem se estipulou a obrigação, também é permitido exigi-la, 
+ficando, todavia, sujeito às condições e normas do contrato, se a ele anuir, e o estipulante não o inovar 
+nos termos do art. 438. 
+Art. 437. Se ao terceiro, em favor de quem se fez o contrato, se deixar o direito de reclamar-lhe a execução, 
+não poderá o estipulante exonerar o devedor. 
+Art. 438. O estipulante pode reservar-se o direito de substituir o terceiro designado no contrato, 
+independentemente da sua anuência e da do outro contratante. 
+Parágrafo único. A substituição pode ser feita por ato entre vivos ou por disposição de última vontade.” 
+ 
+
+ 
+9 
+www.g7juridico.com.br 
+• 
+Conceito: ocorre quando uma das partes (o estipulante) estipula com outra pessoa (o promitente) 
+a reversão de certo benefício patrimonial em favor de um terceiro (o beneficiário). 
+ 
+ 
+Três momentos: 
+1º) Negócio feito entre o estipulante (“A”) e o promitente (seguradora). 
+2º) Após a morte de “A” (estipulante), o promitente entra em contato com o beneficiário. 
+3º) O beneficiário deve anuir/aceitar. 
+ 
+✓ Obs1: O beneficiário não precisa ter capacidade contratual. 
+✓ Obs2: Os efeitos do contrato se projetam de dentro para fora (efeitos exógenos). 
+ 
+Promessa de Fato de Terceiro 
+Exemplo: “A” promete a “B” que Roberto Carlos vai cantar na festa de “B”. Trata-se de promessa de fato 
+de terceiro. 
+ 
+• 
+Arts. 439 e 440 do CC. 
+• 
+Conceito: é o negócio celebrado entre duas partes capazes, cujo objeto se delimita em uma 
+prestação ou fato a ser realizada por um terceiro estranho à relação inicialmente entabulada. 
+ 
+Efeitos da promessa de fato de terceiro:  
+✓ Se o terceiro não anuir, ele não terá obrigação nenhuma, mas quem prometeu responderá por 
+perdas e danos. 
+ 
+CC, art. 439, CC: “Aquele que tiver prometido fato de terceiro responderá por perdas e danos, quando 
+este o não executar (não aceitar).” 
+ 
+✓ Se o terceiro anuir e não cumprir com a obrigação, ele responderá por perdas e danos. 
+  
+
+ 
+10 
+www.g7juridico.com.br 
+CC, art. 440, CC: “Nenhuma obrigação haverá para quem se comprometer por outrem, se este, depois de 
+se ter obrigado, faltar à prestação.” 
+ 
+✓ Obs.: Os efeitos são endógenos (efeitos de fora para dentro). 
+ 
+Contrato com pessoa a declarar 
+Exemplo: “A” possui uma casa que fica ao lado do terreno de “B”. “A” tem interesse em comprar o lote 
+para ampliar sua casa. Para que “B” não eleve demasiadamente o valor do imóvel, “A” pede que “C” o 
+adquira e coloque, no contrato uma cláusula em que “C” se reserva no direito de, oportunamente, indicar 
+uma pessoa que irá assumir os direitos e obrigações provenientes do contrato. Trata-se de exemplo de 
+contrato com pessoa a declarar. 
+ 
+Bloco 4 
+ 
+• 
+Arts. 467 ao 471, CC3. 
+• 
+Conceito: é o negócio que se estabelece entre duas partes, sendo que uma delas se reserva o 
+direito de oportunamente indicar a um terceiro para que esse assuma todos os direitos e 
+obrigações dele decorrentes.   
+ 
+Objetivos do contrato com pessoa a declarar: 
+ 
+3 CC, arts. 467 a 471: “Art. 467. No momento da conclusão do contrato, pode uma das partes reservar-se 
+a faculdade de indicar a pessoa que deve adquirir os direitos e assumir as obrigações dele decorrentes. 
+Art. 468. Essa indicação deve ser comunicada à outra parte no prazo de cinco dias da conclusão do 
+contrato, se outro não tiver sido estipulado. 
+Parágrafo único. A aceitação da pessoa nomeada não será eficaz se não se revestir da mesma forma que 
+as partes usaram para o contrato. 
+Art. 469. A pessoa, nomeada de conformidade com os artigos antecedentes, adquire os direitos e assume 
+as obrigações decorrentes do contrato, a partir do momento em que este foi celebrado. 
+Art. 470. O contrato será eficaz somente entre os contratantes originários: 
+I - se não houver indicação de pessoa, ou se o nomeado se recusar a aceitá-la; 
+II - se a pessoa nomeada era insolvente, e a outra pessoa o desconhecia no momento da indicação. 
+Art. 471. Se a pessoa a nomear era incapaz ou insolvente no momento da nomeação, o contrato produzirá 
+seus efeitos entre os contratantes originários.” 
+
+ 
+11 
+www.g7juridico.com.br 
+✓ Evitar a especulação; 
+✓ Promover a ampla circulação de riqueza. 
+ 
+Cláusula pro amico eligendo (cláusula pelo amigo a ser escolhido) 
+ 
+Prazo para indicação do terceiro: 
+• 
+Contrato – O pode para a indicação do terceiro pode ser estabelecido em contrato. 
+• 
+Art. 468, CC: 05 dias da conclusão do contrato. 
+• 
+Art. 468, p.ú., CC: “A aceitação da pessoa nomeada não será eficaz se não se revestir da mesma 
+forma que as partes usaram para o contrato.” 
+Exemplo: se o contrato foi feito por escrito, a aceitação deve ser feita por escrito. 
+ 
+Efeito ex tunc da aceitação do terceiro: 
+Os efeitos do negócio retroagirão à data da celebração do contrato, e não de sua nomeação (art. 469, CC). 
+ 
+Exceções em que os efeitos perdurarão em relação aos contratantes originários: 
+1. Caso não haja a indicação no prazo previsto no contrato ou em lei (art. 470, I); 
+2. Caso haja a indicação, porém o nomeado não aceite (art. 470, I); 
+3. Caso tenha havido a indicação de pessoa insolvente e a outra pessoa o desconhecia no momento 
+da indicação (art. 470, II c/c 471) 
+Exemplo: imagine que João convença Francisco a colocar no contrato uma cláusula pro eligiendo 
+e, posteriormente, João indique Mônica. Ocorre que Mônica não tem dinheiro nem patrimônio 
+para arcar com a obrigação. Neste caso, Francisco não precisa aceitar Mônica no lugar de João. 
+4. Caso haja indicação de pessoa incapaz para contratar (art. 471, CC). 
+ 
+VÍCIOS REDIBITÓRIOS 
+A professora destaca que, em situações de prova, é necessário verificar qual é a relação jurídica que subjaz 
+aquele negócio, pois isso alterará a resolução da questão. 
+ 
+Duas leis distintas tratam dos vícios redibitórios: o Código Civil (artigos 441 a 446) e o Código de Defesa do 
+Consumidor (artigos 18 a 20), motivo pelo qual os efeitos da aplicação de cada uma delas serão 
+diferenciados, assim como os prazos e os caracteres para a configuração do vício.  
+ 
+
+ 
+12 
+www.g7juridico.com.br 
+ 
+ 
+Para saber qual das duas sistemáticas deve ser aplicada, é necessária a análise do caso concreto. 
+ 
+Situação 1: “A” compra um carro de seu vizinho, sendo que este último não é vendedor de carros. Por 
+inexistir relação de consumo, caso o carro possua vício redibitório, serão aplicadas as regras do Código 
+Civil.  
+ 
+Situação 2: compra de um carro em concessionária, tendo este carro um defeito. Evidentemente, há 
+relação de consumo, motivo pelo qual se aplica o CDC. 
+ 
+● Obs.: O vício redibitório no CDC é chamado de vício do produto ou serviço. 
+ 
+Vício Redibitório pelo Código Civil:  
+ 
+● Conceito: vício redibitório é o defeito oculto que contém a coisa objeto de contrato oneroso, que a torna 
+imprópria ao uso ou prejudique o seu valor.  
+Ex1.: compra de um carro (com defeito) de um vizinho, de tal forma que o vício o torne impróprio a uso 
+ou o desvalorize.  
+ 
+Exemplo 2: compra de um cavalo (com problema respiratório) para disputar uma corrida. Trata-se de vício 
+oculto. 
+  
+● Contrato: oneroso - Para poder reclamar os vícios redibitórios o contrato deve ser oneroso.  
+Por contrato oneroso se entende aquele em que ambas as partes sofrem sacrifícios patrimoniais (ex.: 
+contrato de compra e venda). 
+ 
+
+ 
+13 
+www.g7juridico.com.br 
+✓ O oposto de contrato oneroso é o contrato gratuito, em que apenas uma das partes sofre sacrifício 
+patrimonial (ex.: doação de um veículo). Nele, não é possível a reclamação por vício redibitório.  
+ 
+✓ Exceção: doação com encargo (modal ou doação onerosa)- Art. 4414, p. ú., CC. 
+Neste caso, pode-se reclamar por vícios redibitórios.  
+Doação com encargo, também chamada de doação onerosa, é a doação realizada com a imposição 
+de um ônus/encargo, motivo pelo qual nela é possível reclamar o vício redibitório. 
+Ex.: “A” realiza a doação de um carro a “B” desde que este leve os filhos do doador à escola por 6 
+meses. 
+ 
+Bloco 5 
+ 
+● Objeto: a coisa é o objeto que padece de vício redibitório. 
+✓ Obs.: No CDC, o objeto que padece com o vício é o produto ou o serviço. 
+ 
+● Defeito: de acordo com o CC, o defeito deve ser oculto.  
+Exemplo: “A” compra o carro de seu vizinho e o veículo vem com defeito no motor. Neste caso, há um 
+defeito oculto, pois “A” é uma pessoa de conhecimentos medianos e não poderia verificar esse defeito de 
+modo fácil. 
+ 
+✓ O oposto de defeito oculto é aquele de fácil constatação/aparente. 
+✓ Obs.: No CDC, o consumidor pode reclamar o vício sejam os defeitos ocultos ou aparentes, 
+justamente pela sua vulnerabilidade. 
+ 
+● Efeitos: Ação redibitória – Por meio dela, busca-se a rescisão do contrato. 
+ 
+Ação redibitória: a ação redibitória põe fim ao contrato, possibilitando a devolução da coisa e a percepção 
+do montante pago, podendo ser cumulada com perdas e danos a depender do caso concreto, conforme 
+prescreve o art. 443 do CC: 
+ 
+ 
+4 CC, art. 441: “A coisa recebida em virtude de contrato comutativo pode ser enjeitada por vícios ou 
+defeitos ocultos, que a tornem imprópria ao uso a que é destinada, ou lhe diminuam o valor.” Parágrafo 
+único. É aplicável a disposição deste artigo às doações onerosas.” 
+
+ 
+14 
+www.g7juridico.com.br 
+CC, art. 443: “Se o alienante conhecia o vício ou defeito da coisa, restituirá o que recebeu com perdas e 
+danos; se o não conhecia, tão-somente restituirá o valor recebido, mais as despesas do contrato. 
+ 
+Com perdas e danos: é possível pleitear perdas e danos se o alienante conhecia o vício. Neste caso, será 
+possível a devolução do montante pago cumulada com perdas e danos. 
+ 
+Sem perdas e danos: se o alienante não possuía conhecimento do vício, não é possível pleitear perdas e 
+danos. 
+ 
+- Ação quanti minoris (estimatória - art. 442): também é possível que a ação  quanti minoris ou estimatória 
+seja utilizada para que o negócio não seja desfeito. Por meio desta ação, busca-se somente um abatimento 
+no preço, conforme prevê o art. 442: 
+ 
+CC, art. 442: “Em vez de rejeitar a coisa, redibindo o contrato (art. 441), pode o adquirente reclamar 
+abatimento no preço.” 
+ 
+✓ Estas duas ações são conhecidas como ações edilícias. 
+ 
+● Prazo: art. 445, caput.  
+O prazo para reclamar o vício redibitório varia de acordo com a classificação da coisa, sempre contado a 
+partir da entrega da coisa (tradição): 
+ 
+ Desta forma:  
+✓ Se for coisa móvel, o prazo é de 30 dias contados da entrega da coisa; 
+✓ Se for coisa imóvel, o prazo é de 01 ano contado da entrega da coisa 
+ 
+CC, art. 445. “O adquirente decai do direito de obter a redibição ou abatimento no preço no prazo de trinta 
+dias se a coisa for móvel, e de um ano se for imóvel, contado da entrega efetiva; se já estava na posse, o 
+prazo conta-se da alienação, reduzido à metade.” 
+ 
+Pergunta: E se o adquirente já estiver na posse da coisa? 
+Neste caso, os prazos serão reduzidos pela metade e contados da alienação, conforme dispõe a parte final 
+do caput do art. 445. 
+ 
+
+ 
+15 
+www.g7juridico.com.br 
+Desta forma, se adquirente já estiver na posse da coisa:  
+✓ Se for coisa móvel, o prazo é de 15 dias contados a partir da alienação da coisa e não da tradição; 
+✓ Se for coisa imóvel, o prazo é de 6 meses contados a partir da alienação da coisa e não da tradição. 
+ 
+Pergunta: E se o vício se manifestar tardiamente? 
+Conforme o disposto no §1º do art. 445, se o vício se manifestar tardiamente o prazo será de 30 dias para 
+bens móveis e 01 ano para bens imóveis, contados da descoberta do vício  e com os seguintes limites: 
+ 
+Desta forma, se o vício se manifestar tardiamente: 
+✓ Se for coisa móvel, o prazo é de 30 dias, contados da descoberta, não podendo ultrapassar 180 
+dias da entrega; 
+✓ Se for coisa imóvel, o prazo é de 01 ano, contado a partir da descoberta, não podendo ultrapassar 
+01 ano da entrega.  
+ 
+CC, art. 445, § 1º: “Quando o vício, por sua natureza, só puder ser conhecido mais tarde, o prazo contar-
+se-á do momento em que dele tiver ciência, até o prazo máximo de cento e oitenta dias, em se tratando 
+de bens móveis; e de um ano, para os imóveis.” 
+ 
+Exemplo 1: “A” compra de seu vizinho um carro com defeito extremamente difícil de se constatar, que 
+veio a ser descoberto 90 dias depois da entrega. Neste caso, os 30 dias são contados após a descoberta e, 
+por não poder ultrapassar o prazo de 180 dias da entrega, ”A” terá prazo de 30 dias para reclamar o vício. 
+ 
+Exemplo 2: “A” compra de seu vizinho um carro com defeito extremamente difícil de se constatar, que 
+veio a ser descoberto 170 dias depois da entrega. Neste caso, conta-se 30 dias após a descoberta e, por 
+não poder ultrapassar o prazo de 180 dias da entrega, ”A” terá prazo de 10 dias para reclamar o vício. 
+ 
+
+ 
+16 
+www.g7juridico.com.br 
+ 
+ 
+Contudo, a doutrina afirma que o disposto na parte final do artigo 445, §1º, do CC, possui aplicação prática 
+apenas em relação aos bens móveis, uma vez que, para os bens imóveis, a lei prevê prazo de um ano 
+contado da descoberta, mas, ao mesmo tempo, não pode ultrapassar um ano da entrega. Este 
+entendimento está consolidado no enunciado 174 do CJF: 
+ 
+Enunciado 174, CJF: “Em se tratando de vício oculto, o adquirente tem os prazos do caput do art. 445 para 
+obter redibição ou abatimento de preço, desde que os vícios se revelem nos prazos estabelecidos no § 1º, 
+fluindo, entretanto, a partir do conhecimento do defeito.” 
+ 
+O STJ segue este mesmo entendimento, conforme se verifica no julgamento do REsp 1.095.882-Sp. 
+ 
+RECURSO ESPECIAL. VÍCIO REDIBITÓRIO. BEM MÓVEL. PRAZO DECADENCIAL. ART. 445 DO CÓDIGO 
+CIVIL. 1. O prazo decadencial para o exercício da pretensão redibitória ou de abatimento do preço de bem 
+móvel é de 30 dias (art. 445 do CC). Caso o vício, por sua natureza, somente possa ser conhecido mais 
+tarde, o § 1º do art. 445 estabelece, em se tratando de coisa móvel, o prazo máximo de 180 dias para que 
+se revele, correndo o prazo decadencial de 30 dias a partir de sua ciência. 2. Recurso especial a que se 
+nega provimento. (REsp 1.095.882-SP, Rel. Min. Maria Isabel Gallotti, julgado em 9/12/2014, DJe 
+19/12/2014). 
+ 
+Vigência de cláusula de garantia 
+A professora destaca que, em caso de garantia oferecida pelo vendedor/fornecedor, trata-se de garantia 
+convencional, pois o legal está destacado no CDC. 
+No caso de garantia convencional, o prazo deve ser somado ao legal. 
+ 
+CC, art. 446. “Não correrão os prazos do artigo antecedente na constância de cláusula de garantia; mas o 
+adquirente deve denunciar o defeito ao alienante nos trinta dias seguintes ao seu descobrimento, sob 
+pena de decadência.” 
+
+ 
+17 
+www.g7juridico.com.br 
+ 
+Venda de animais com vício redibitório: 
+CC, art. 445, § 2º: “Tratando-se de venda de animais, os prazos de garantia por vícios ocultos serão os 
+estabelecidos em lei especial, ou, na falta desta, pelos usos locais, aplicando-se o disposto no parágrafo 
+antecedente se não houver regras disciplinando a matéria.” 
+ 
+Obs.: o art. 445, §1º do CC versa sobre o prazo de 30 dias, contado da descoberta, não podendo ultrapassar 
+180 dias da entrega. 
+ 
+ 

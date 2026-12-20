@@ -1,0 +1,243 @@
+DIREITO ADMINISTRATIVO – BARNEY BICHARA
+Aula 04
+
+H. Continuidade do serviço público
+•
+Direito de greve do servidor público:
+o MI 708 - Aplica-se a Lei 7783/89 diante da inexistência de lei que disciplina 
+o    direito de greve do servidor público.
+o É legítimo o ato da Administração que promove o desconto dos dias não 
+trabalhados pelos servidores públicos participantes de movimento grevista. 
+STJ
+•
+Posterga a exceção do contrato não cumprido nos contratos de obras, 
+serviços e compras na lei de licitações e contratos administrativos.
+
+•
+Interrupção legítima:
+➢ Art. 6º da Lei 8.987/1995 - 
+§ 3º Não se caracteriza como descontinuidade do serviço a sua interrupção 
+em situação de emergência ou após prévio aviso, quando:
+I - motivada por razões de ordem técnica ou de segurança das instalações; 
+e,
+II - por inadimplemento do usuário, considerado o interesse da coletividade.
+
+•
+É ilegítimo o corte no fornecimento de energia elétrica quando puder afetar o 
+direito à saúde e à integridade física do usuário. STJ
+•
+É legítimo o corte no fornecimento de serviços públicos essenciais quando 
+inadimplente pessoa jurídica de direito público, desde que precedido de 
+notificação e a interrupção não atinja as unidades prestadoras de serviços 
+indispensáveis à população. STJ
+•
+É ilegítimo o corte no fornecimento de energia elétrica em razão de débito 
+irrisório, por configurar abuso de direito e ofensa aos princípios da 
+proporcionalidade e razoabilidade, sendo cabível a indenização ao 
+consumidor por danos morais. STJ
+
+I.
+Publicidade
+•
+Art. 2º da LEI 9.784/1.999:
+Parágrafo único. Nos processos administrativos serão observados, entre outros, 
+os critérios de:
+V - divulgação oficial dos atos administrativos, ressalvadas as hipóteses de sigilo 
+previstas na Constituição;
+•
+ARE 652777
+É legítima a publicação, inclusive em sítio eletrônico mantido pela Administração 
+Pública, dos nomes dos seus servidores e do valor dos correspondentes 
+vencimentos e vantagens pecuniárias.
+
+•
+A divulgação no Diário Oficial é suficiente per se para dar publicidade a um 
+ato administrativo. RE 390.939 - CUIDADO
+•
+A nomeação ou a convocação para determinada fase de concurso público 
+após considerável lapso temporal entre uma fase e outra, sem a notificação 
+pessoal do interessado, viola os princípios da publicidade e da razoabilidade, 
+não sendo suficiente a publicação no Diário Oficial. STJ
+
+•
+Instrumentos previsto no direito positivo para assegura a efetividade desse 
+princípio:
+o
+Direito de Petição (Art. 5º, XXXIV,” a”)
+o
+Direito de Certidão (Art. 5º, XXXIV,” b”)
+o
+MS (Art. 5º, LXIX - Individual; LXX - Coletivo) - Lei 12.016/2009
+o
+Habeas Data (Art. 5º, LXXII da CF) - Lei 9.507/1997
+o
+Lei 12.527/2011 Lei de acesso à informação – Controle social do poder
+
+J. Moralidade administrativa
+•
+Art. 2º da LEI 9.784/1999
+Parágrafo único. Nos processos administrativos serão observados, entre outros, 
+os critérios de:
+IV - atuação segundo padrões éticos de probidade, decoro e boa-fé;
+
+•
+Instrumentos previsto no direito positivo para assegura a efetividade desse 
+princípio:
+o Ação de improbidade (Art. 37, § 4º, da CF) - Lei 8.429/1992 
+o Ação popular (Art. 5º, LXXIII da CF) - Lei 4.717/1965 
+o Ação civil pública (Art. 129, III da CF) - Lei 7.347/1985 
+o Lei da Ficha Limpa - LC 64/1.990 
+o Lei 12.846/2013 - Lei Anticorrupção
+
+•
+ADI 2.661 MC
+O princípio da moralidade administrativa – enquanto valor constitucional 
+revestido de caráter ético-jurídico – condiciona a legitimidade e a validade dos 
+atos estatais. A atividade estatal, qualquer que seja o domínio institucional de sua 
+incidência, está necessariamente subordinada à observância de parâmetros 
+ético-jurídicos que se refletem na consagração constitucional do princípio da 
+moralidade administrativa. Esse postulado fundamental, que rege a atuação do 
+Poder Público, confere substância e dá expressão a uma pauta de valores éticos 
+sobre os quais se funda a ordem positiva do Estado.
+
+K. Razoabilidade e proporcionalidade
+•
+Origem do Princípio da Razoabilidade: EUA, a partir da clausula do devido 
+processo legal substantivo.
+•
+Origem do Princípio da Proporcionalidade: ALEMANHA, princípio implícito da 
+CF alemã, partia da premissa de que se o Estado Alemão era um Estado de 
+Direito ele não seria um Estado arbitrário, excessivo.
+•
+Subprincípios da Proporcionalidade:
+➢Adequação ou idoneidade
+➢Necessidade
+➢Proporcionalidade em sentido estrito
+
+•
+Art. 2º da LEI 9.784/1.999:
+A Administração Pública obedecerá, dentre outros, aos princípios da legalidade, 
+finalidade, motivação, razoabilidade, proporcionalidade, moralidade, ampla 
+defesa, contraditório, segurança jurídica, interesse público e eficiência.
+Parágrafo único. Nos processos administrativos serão observados, entre outros, 
+os critérios de:
+VI - adequação entre meios e fins, vedada a imposição de obrigações, restrições 
+e sanções em medida superior àquelas estritamente necessárias ao atendimento 
+do interesse público;
+
+•
+O STF aplica esses princípios como se fossem fungíveis.
+•
+LINDB
+
+L. Motivação
+•
+Art. 2
+o da LEI 9784/1999:
+Parágrafo único. Nos processos administrativos serão observados, entre outros, 
+os critérios de:
+VII - indicação dos pressupostos de fato e de direito que determinarem a decisão;
+•
+LINDB
+•
+RE 589.998 - A Empresa Brasileira de Correios e Telégrafos - ECT tem o 
+dever jurídico de motivar, em ato formal, a demissão de seus empregados.
+
+M. Eficiência
+•
+Inserido pela EC-19/1998.
+•
+Busca materializar uma Administração Pública de Resultado (Administração 
+Pública Gerencial)
+•
+Denominado pelo Celso Antônio Bandeira de Mello de Princípio da Boa 
+Administração.
+•
+Não se resume a ganhos econômicos (economicidade), já que visa o interesse 
+publico de uma dimensão maior.
+
+•
+Materialização do princípio da eficiência na Constituição: 
+o
+Contrato de Gestão - Contrato de desempenho - Lei 13.934/2019
+o
+Estabilidade (Art. 41§ 4º - requisito; Art. 41§ 1º, III - perda)
+o
+Duração razoável do processo
+
+•
+Art. 2º da LEI 9784/1999:
+A Administração Pública obedecerá, dentre outros, aos princípios da legalidade, 
+finalidade, motivação, razoabilidade, proporcionalidade, moralidade, ampla 
+defesa, contraditório, segurança jurídica, interesse público e eficiência.
+•
+A nomeação de cônjuge, companheiro, ou parente, em linha reta, colateral ou 
+por afinidade, até o 3º grau, inclusive, da autoridade nomeante ou de servidor 
+da mesma pessoa jurídica, investido em cargo de direção, chefia ou 
+assessoramento, para o exercício de cargo em comissão ou de confiança, ou, 
+ainda, de função gratificada na administração pública direta e indireta, em 
+qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos 
+Municípios, compreendido o ajuste mediante designações recíprocas, viola a 
+CF - Súmula vinculante 13
+
+N. Segurança Jurídica, proteção a confiança e boa fé
+•
+A segurança jurídica pode ser decomposta em dois aspectos:
+o Aspecto Objetivo – estabilidade das relações jurídicas (Art. 5º, XXXVI)
+o Aspecto Subjetivo – proteção da boa-fé e da confiança legitima
+
+•
+Efeitos do Princípio da Confiança Legitima:
+o
+Efeito negativo: Limita o poder de autotutela da Administração.
+o
+Efeito Positivo: impõe comportamentos administrativos. 
+•
+Limite ao Princípio da Confiança Legitima:
+o
+Má fé.
+o
+Meras expectativas.
+•
+O Princípio da Proteção da Boa Fé enseja a aplicação da Teoria dos Atos 
+Próprios no Direito Administrativo (Venire contra factum proprium)
+
+•
+RE 598099 - O candidato aprovado em concurso público dentro do número de 
+vagas previsto no edital possui direito subjetivo à nomeação.
+•
+RE 636553 - Em atenção aos princípios da segurança jurídica e da confiança 
+legítima, os Tribunais de Contas estão sujeitos ao prazo de 5 anos para o 
+julgamento da legalidade do ato de concessão inicial de aposentadoria, 
+reforma ou pensão, a contar da chegada do processo à respectiva Corte de 
+Contas.
+
+•
+RE 669069 - É prescritível a ação de reparação de danos à Fazenda Pública 
+decorrente de ilícito civil.
+•
+RE 852475 - São imprescritíveis as ações de ressarcimento ao erário 
+fundadas na prática de ato doloso tipificado na Lei de Improbidade 
+Administrativa.
+•
+RE 636886 - É prescritível a pretensão de ressarcimento ao erário fundada em 
+decisão de Tribunal de Contas.
+
+•
+Art. 2º da LEI 9.784/1999
+A Administração Pública obedecerá, dentre outros, aos princípios da legalidade, 
+finalidade, motivação, razoabilidade, proporcionalidade, moralidade, ampla 
+defesa, contraditório, segurança jurídica, interesse público e eficiência.
+Parágrafo único. Nos processos administrativos serão observados, entre outros, 
+os critérios de:
+XIII - interpretação da norma administrativa da forma que melhor garanta o 
+atendimento do fim público a que se dirige, vedada aplicação retroativa de nova 
+interpretação.
+
+▪LINDB
+Art. 26. Para eliminar irregularidade, incerteza jurídica ou situação contenciosa 
+na aplicação do direito público, inclusive no caso de expedição de licença, a 
+autoridade administrativa poderá, após oitiva do órgão jurídico e, quando for o 
+caso, após realização de consulta pública, e presentes razões de relevante 
+interesse geral, celebrar compromisso com os interessados, observada a 
+legislação aplicável, o qual só produzirá efeitos a partir de sua publicação oficial.

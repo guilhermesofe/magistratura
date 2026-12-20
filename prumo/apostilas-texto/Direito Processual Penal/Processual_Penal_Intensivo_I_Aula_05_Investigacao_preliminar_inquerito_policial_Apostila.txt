@@ -1,0 +1,840 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+INTENSIVO I 
+RENATO BRASILEIRO 
+DIREITO PROCESSUAL PENAL 
+AULA 5 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Investigação Preliminar I 
+Sumário 
+• 
+Inquérito policial 
+• 
+Conceito de inquérito policial 
+• 
+Natureza jurídica do inquérito policial. 
+• 
+Finalidade do inquérito policial 
+• 
+Atribuição para a presidência do inquérito policial 
+• 
+Características do inquérito policial. 
+ 
+ 
+Bloco 1 
+Inicialmente, o professor destaca que este tema é bastante grande e ocupará 3 aulas deste curso. 
+ 
+1. Conceito de inquérito policial 
+ 
+Atenção: O inquérito policial não é o único instrumento investigatório. Ver art. 4º, § único do CPP: 
+ 
+CPP, art. 4º, Parágrafo único: “A competência definida neste artigo não excluirá a de autoridades administrativas, 
+a quem por lei seja cometida a mesma função.” 
+ 
+Há outros procedimentos, como, por exemplo, o PIC (Procedimento investigatório criminal presidido pelo MP). 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+Conceito: É o procedimento administrativo inquisitório e preparatório, presidido pela autoridade policial, com o 
+objetivo de identificar fontes de prova e colher elementos de informação quanto à autoria e a materialidade da 
+infração penal, a fim de permitir que o titular da ação penal possa ingressar em juízo. 
+ 
+O inquérito policial é um procedimento administrativo, ou seja, não é processo penal e tampouco é processo 
+administrativo.  
+ 
+Atenção: O inquérito é um procedimento, pois dele não resulta, pelo menos diretamente, a imposição de 
+nenhuma pena.  
+ 
+ Procedimento inquisitório: não é obrigatória a observância do contraditório e essa é a posição dominante 
+(Esse tema será trabalhado posteriormente). 
+ 
+ Presidido pela autoridade policial: delegado de polícia (Lei 12.830/2013). O MP jamais pode presidir o 
+inquérito. 
+ 
+ Procedimento preparatório: o inquérito policial é procedimento preparatório (não é processo). 
+ 
+ As fontes de prova mencionadas no conceito são todas as pessoas ou coisas que têm algum 
+conhecimento sobre o fato delituoso. São anteriores ao processo e existem independentemente dele.  
+Exemplo: ocorrência de um homicídio (tiros) em um terreno baldio. Neste caso, as fontes de prova são 
+as cápsulas da arma na cena do crime, a testemunha que viu o homicida, a câmera de vigilância que 
+captou o homicida etc. 
+Quando a fonte de prova é documentada no inquérito, tem-se os elementos de informação. 
+ 
+Obs. 1: Distinção entre elementos informativos e provas. 
+O professor destaca que a doutrina sempre trabalhou com a distinção entre elementos informativos e provas.  
+Com o advento da Lei 11.690/08, tal distinção foi colocada dentro do CPP (art. 155, caput). 
+ 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+CPP, art. 155: “O juiz formará sua convicção pela livre apreciação da prova produzida em contraditório judicial, 
+não podendo fundamentar sua decisão exclusivamente nos elementos informativos colhidos na investigação, 
+ressalvadas as provas cautelares, não repetíveis e antecipadas.” 
+ 
+A própria leitura do art. 155, caput do CPP afirma que a prova é aquilo produzido em contraditório judicial. Os 
+elementos informativos, por sua vez, são aqueles colhidos na fase investigatória. 
+ 
+Elementos informativos 
+- 
+Colhidos na fase investigatória (não necessariamente no IP) 
+- 
+Não é obrigatória a observância do contraditório e da ampla defesa; 
+- 
+O juiz deve intervir apenas quando necessário, e desde que seja provocado nesse sentido. 
+Na fase investigatória, o juiz não poderá agir de ofício, pois isso viola a imparcialidade judicial. 
+O juiz não é dotado de iniciativa acusatória. 
+Ver arts. 3ºA e 3ºB do CPP. 
+- 
+Finalidades:  
+a) úteis para a decretação de medidas cautelares. 
+As medidas cautelares pressupõem o fumus comissi delicti. 
+b) auxiliam na formação da opinio delicti. 
+Obs.: Opinio delicti é a convicção do titular da ação penal. 
+ 
+Questão: Será que os elementos informativos podem ser usados para formar a convicção judicial no momento da 
+sentença? 
+Para responder a essa questão, é necessário analisar o art. 155 do CPP com cautela e verificar a palavra abaixo 
+destacada. 
+ 
+CPP, art. 155: “O juiz formará sua convicção pela livre apreciação da prova produzida em contraditório judicial, 
+não podendo fundamentar sua decisão exclusivamente nos elementos informativos colhidos na investigação, 
+ressalvadas as provas cautelares, não repetíveis e antecipadas.” 
+ 
+✓ “Exclusivamente”: elementos informativos, isoladamente considerados, não podem fundamentar uma 
+sentença. Porém, tais elementos não devem ser desprezados durante a fase judicial, podendo se somar à 
+prova produzida em juízo para auxiliar na formação da convicção do magistrado.  
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+✓ A partir da análise do art. 155, CPP, é possível perceber que os elementos informativos podem ser usados 
+para fundamentar o convencimento do juiz, desde que o juiz não se valha apenas desses elementos.  
+ 
+STF: “(...) Padece de falta de justa causa a condenação que se funde exclusivamente em elementos informativos 
+do inquérito policial. Garantia do contraditório: inteligência. Ofende a garantia constitucional do contraditório 
+fundar-se a condenação exclusivamente em testemunhos prestados no inquérito policial, sob o pretexto de não 
+se haver provado, em juízo, que tivessem sido obtidos mediante coação”. (STF, 1ª Turma, RE 287.658/MG, Rel. 
+Min. Sepúlveda Pertence, DJ 03/10/2003). 
+ 
+Bloco 2 
+ 
+Provas 
+- 
+Em regra, produzidas na fase judicial*; 
+- 
+É obrigatória a observância do contraditório e da ampla defesa; 
+- 
+A prova deve ser produzida na presença do juiz; 
+- 
+Durante o curso do processo, ao juiz também não é dada nenhuma iniciativa probatória (CPP, art. 3º- A)  
+- 
+Finalidade: auxiliar na formação da convicção do juiz. 
+ 
+Atenção: O art. 155 do CPP diz que existem provas que não necessariamente são produzidas em juízo. Assim, em 
+regra, a prova é produzida na fase judicial.  
+*Exceções:  
+1) Provas cautelares; 
+2) Provas não repetíveis; e 
+3) Provas antecipadas. 
+Essas três espécies de provas foram acrescentadas pela Lei 11.690/08. 
+Em se tratando desses 3 tipos de provas, o juiz pode fundamentar sua decisão, ainda que tenham sido produzidas 
+na fase investigatória. 
+ 
+Distinção entre provas cautelares, não repetíveis e antecipadas: 
+ 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+Provas cautelares: São aquelas em que há um risco de desaparecimento da fonte de prova em razão do decurso 
+do tempo (e do comportamento do investigado). Podem ser produzidas na fase investigatória e na fase judicial. 
+Dependem de autorização judicial, sendo que o contraditório será diferido (postergado).  
+✓ A prova cautelar é medida de natureza urgente. Neste caso, se a prova não for decretada, há um risco em 
+relação à eficácia do processo. 
+✓ As provas cautelares dependem de autorização judicial, sendo que o contraditório será diferido. 
+Exemplo: interceptação telefônica. A interceptação telefônica pode ser determinada na fase 
+investigatória e na fase judicial. Ela depende de autorização judicial e possui contraditório diferido. Após 
+a interceptação ser concluída, a defesa terá acesso à integralidade da mídia e, a partir disso, será possível 
+que ela questione a idoneidade do ato. 
+ 
+Provas não repetíveis:  
+É aquela que uma vez produzida não tem como ser novamente coletada em razão do desaparecimento da fonte 
+probatória. Podem ser produzidas na fase investigatória e na fase judicial. Não dependem de autorização judicial, 
+sendo que o contraditório será diferido. 
+ 
+A prova não repetível é aquela que, em virtude do desaparecimento da fonte probatória, não pode ser repetida. 
+Essa prova não depende de autorização judicial e esta característica a diferencia da prova cautelar. 
+Exemplo: exame de corpo de delito em casos de violência doméstica. 
+Neste caso, o contraditório também é diferido. Assim, é feito o laudo pericial e, posteriormente, a defesa poderá 
+questioná-lo. 
+ 
+Provas antecipadas: São aquelas produzidas com a observância do contraditório real em momento processual 
+distinto daquele legalmente previsto, ou até mesmo antes do início do processo, em virtude de situação de 
+urgência e relevância. Podem ser produzidas na fase investigatória e na fase judicial. Dependem de autorização 
+judicial, sendo que o contraditório será real (contraditório para a prova). 
+ 
+Atenção: O contraditório, neste caso, deve ser observado durante a produção da prova antecipada, ou seja, o 
+contraditório é real e não diferido.  
+Exemplo 1: a única testemunha de um homicídio é uma pessoa que está muito doente e corre sério risco de 
+morte. Neste caso, o delegado pode ir até o hospital para ouvir a testemunha e o depoimento terá o valor de 
+elemento informativo, não podendo ser utilizado como fundamento exclusivo para uma condenação criminal. 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+No caso do exemplo, o delegado pode requerer ao juiz a colheita antecipada do depoimento da testemunha. Em 
+tese, o juiz preside a oitiva dessa testemunha, na presença do MP e de um defensor. Se isso acontecer, a prova 
+será antecipada e poderá ser utilizada, exclusivamente, para formar a convicção do magistrado. 
+ 
+Exemplo 2: depoimento especial (depoimento sem dano). 
+Lei n. 13.431, de 4 de abril de 2017 (vigência 1 ano após a publicação oficial) 
+“Art. 8o -Depoimento especial é o procedimento de oitiva de criança ou adolescente vítima ou testemunha de 
+violência perante autoridade policial ou judiciária.” 
+ 
+“Art. 11.  O depoimento especial reger-se-á por protocolos e, sempre que possível, será realizado uma única vez, 
+em sede de produção antecipada de prova judicial, garantida a ampla defesa do investigado.  
+§ 1o  O depoimento especial seguirá o rito cautelar de antecipação de prova:  
+I - quando a criança ou o adolescente tiver menos de 7 (sete) anos;  
+II - em caso de violência sexual.  
+§ 2o  Não será admitida a tomada de novo depoimento especial, salvo quando justificada a sua imprescindibilidade 
+pela autoridade competente e houver a concordância da vítima ou da testemunha, ou de seu representante legal.” 
+ 
+✓ O exemplo 2, referente ao art. 8º e ao art. 11 da Lei 13.431/2017 (depoimento sem dano), é relativo ao 
+caso em que o excesso de depoimentos da mesma pessoa pode levá-la à revitimização. 
+ 
+Dupla função do inquérito policial: 
+a)  preparatória: fornece elementos de informação para que o titular da ação penal possa ingressar em juízo, 
+além de acautelar meios de prova que poderiam desaparecer com o decurso do tempo; 
+b)   preservadora: a existência prévia de um inquérito inibe a instauração de um processo penal infundado, 
+temerário, resguardando a liberdade do inocente e evitando custos desnecessários para o Estado. 
+ 
+Para que o titular da ação penal possa ingressar em juízo (MP ou ofendido, a depender do caso), é necessário 
+haver justa causa. 
+✓ Justa causa é o lastro probatório mínimo, que demonstre a probabilidade da acusação. 
+ 
+2. Natureza jurídica do inquérito policial. 
+ 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+O inquérito policial é um procedimento administrativo, ou seja, não é processo penal e tampouco é processo 
+administrativo.  
+ 
+Atenção: O inquérito é um procedimento, pois dele não resulta, pelo menos diretamente, a imposição de 
+nenhuma pena.  
+ 
+Eventuais vícios na fase investigatória não contaminam o futuro processo judicial, salvo em se tratando de provas 
+ilícitas. 
+Bloco 3 
+ 
+3. Finalidade do inquérito policial 
+- 
+Identificar fontes de prova; 
+- 
+Colheita de elementos informativos acerca da materialidade e autoria da infração penal;  
+- 
+Inibir a instauração de um processo penal temerário; 
+ 
+4. Atribuição para a presidência do inquérito policial 
+ 
+Polícia judiciária x polícia administrativa  
+✓ Polícia administrativa: é a polícia de caráter ostensivo (segurança pública). Neste âmbito, há a polícia 
+militar. Ver art. 33 da Lei 14.751/23. 
+✓ Polícia judiciária: trata-se de polícia dotada de caráter repressivo. Neste âmbito, estão a polícia civil e a 
+polícia federal. Ver art. 4º do CPP. 
+• 
+Abrange: polícia civil, polícia federal e polícia militar e forças armadas. 
+• 
+Em alguns casos, a própria polícia militar pode exercer funções de polícia judiciária. Exemplo: 
+crimes militares. 
+ 
+CPP, Art. 4º A polícia judiciária será exercida pelas autoridades policiais no território de suas respectivas 
+circunscrições e terá por fim a apuração das infrações penais e da sua autoria.               (Redação dada pela Lei nº 
+9.043, de 9.5.1995) 
+Parágrafo único.  A competência definida neste artigo não excluirá a de autoridades administrativas, a quem por 
+lei seja cometida a mesma função. 
+ 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+4.1. Investigação criminal conduzida pelo Delegado de Polícia. 
+ 
+A atribuição para a presidência do IP é da polícia judiciária – delegado de polícia. 
+ 
+ A autoridade policial citada no conceito de inquérito policial é o delegado de polícia. 
+Observação: A Lei 12.830/2013 dispõe sobre a investigação criminal conduzida pelo delegado. Tal lei 
+informa que o delegado de polícia é a autoridade policial. 
+ 
+Lei n. 12.830/13, art. 2º: “As funções de polícia judiciária e a apuração de infrações penais exercidas pelo delegado 
+de polícia são de natureza jurídica, essenciais e exclusivas de Estado.”  
+ 
+✓ Antes do advento da Lei 12.830, havia pessoas que diziam que a função de delegado de polícia não era de 
+natureza jurídica e, portanto, não seria necessário que ele fosse bacharel em Direito. 
+✓ A citada lei, entretanto, afasta qualquer controvérsia neste sentido, dispondo que a função de polícia 
+judiciária e a apuração de infrações exercidas pelo delegado têm natureza jurídica.  
+ 
+Lei n. 14.735/23 
+(Lei Orgânica Nacional das Polícias Civis)  
+Art. 26. O delegado de polícia, além do que dispõem as normas constitucionais e legais, detém a prerrogativa de 
+direção das atividades da polícia civil, bem como a presidência, a determinação legal, o comando e o controle de 
+apurações, de procedimentos e de atividades de investigação. 
+Parágrafo único. Cabe ao delegado de polícia presidir o inquérito policial, no qual deve atuar com isenção, com 
+autonomia funcional e no interesse da efetividade da tutela penal, respeitados os direitos e as garantias 
+fundamentais e assegurada a análise técnico-jurídica do fato. 
+ 
+O art. 2, §1º da Lei 12.830/13 afirma que o delegado de polícia é a autoridade policial:  
+ 
+Lei n. 12.830/13, art. 2º, §1º: “Ao delegado de polícia, na qualidade de autoridade policial, cabe a condução da 
+investigação criminal por meio de inquérito policial ou outro procedimento previsto em lei, que tem como objetivo 
+a apuração das circunstâncias, da materialidade e da autoria das infrações penais.” 
+ 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+O art. 2, §2º, Lei nº 12.830, traz um dispositivo que trata dos poderes do delegado frente a uma investigação 
+criminal: 
+ 
+Lei n. 12.830/13, art. 2, §2º: “Durante a investigação criminal, cabe ao delegado de polícia a requisição de perícia, 
+informações, documentos e dados que interessem à apuração dos fatos.” 
+ 
+Lei n. 12.830/13, art. 2, §4o: “O inquérito policial ou outro procedimento previsto em lei em curso somente poderá 
+ser avocado ou redistribuído por superior hierárquico, mediante despacho fundamentado, por motivo de 
+interesse público ou nas hipóteses de inobservância dos procedimentos previstos em regulamento da corporação 
+que prejudique a eficácia da investigação.” 
+ 
+Obs.: O delegado não tem a garantia da inamovibilidade e isso pode gerar remoções “ilícitas”, a depender da 
+atuação do delegado. 
+ 
+✓ A Lei 12.830/2013 prevê que a remoção do delegado só pode ocorrer por ato fundamentado. Essa 
+fundamentação, em tese, permite um certo controle pelo Poder Judiciário ou pelo próprio MP. 
+ 
+Lei n. 12.830/13, art. 2, §5o: “A remoção do delegado de polícia dar-se-á somente por ato fundamentado.” 
+ 
+Obs. 1: atenção para o denominado princípio do “Delegado natural”; 
+Parte da doutrina policial cita esse princípio. 
+Este princípio não é acolhido pelos tribunais superiores. 
+ 
+De todo modo, ainda que determinada investigação tenha início perante a Polícia Federal, de modo a investigar 
+suposta prática de crimes afetos à competência da Justiça Federal,  ulterior remessa dos autos à Polícia Civil e, na 
+sequência, à Justiça Comum Estadual, em virtude do reconhecimento, respectivamente, da inexistência de 
+quaisquer das hipóteses previstas na Lei n. 10.446/02, e da presença de indícios da prática de delitos da 
+competência da Justiça Estadual, não se pode arguir a nulidade do feito com suposta repercussão na validade 
+jurídica dos elementos informativos e das provas até então obtidas. O art. 5º, LIII, da Constituição da República, 
+ao dispor que ninguém será processado nem sentenciado senão pela autoridade competente, contempla o 
+princípio do juiz natural. Não se estende, portanto, às autoridades policiais, porquanto não investidas de 
+competência para julgar. Surge inadequado, pois, pretender-se a anulação de provas ou de processos em 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+tramitação com base na ausência de atribuição da Polícia Federal para conduzir os inquéritos. A desconformidade 
+da atuação da Polícia Federal com as disposições da Lei 10.446/2002 e eventuais abusos cometidos por autoridade 
+policial deverão implicar tão somente responsabilidade no âmbito administrativo ou criminal dos agentes. Com 
+esse entendimento: STF, 1ª Turma, HC 169.348/RS, Rel. Min. Marco Aurélio, j. 17/12/2019. 
+ 
+Obs. 2. Delegados de Polícia e independência funcional.  
+O delegado não possui a garantia da independência funcional. 
+EMENTA: Ação Direta de Inconstitucionalidade. Emenda Constitucional n. 35/2012 à Constituição do Estado de 
+São Paulo. Nova redação dada ao art. 140 da Constituição. Polícia Civil do Estado de São Paulo incluída entre as 
+funções essenciais da justiça estadual. Violação aos arts. 37, 129 e 144 da Constituição Federal. Precedentes: ADI 
+5.520 e ADI 882. Ação direta de inconstitucionalidade julgada procedente. (STF, Pleno, ADI 5.522/SP, Rel. Min. 
+Gilmar Mendes, j. 21.02.2022).  
+ 
+Obs. 3. Impossibilidade de assunção da presidência do inquérito policial pelo Ministério Público. 
+Resolução CNMP 181/2017 
+Art. 2º Em poder de quaisquer peças de informação, o membro do Ministério Público poderá:  
+(...)  
+V – requisitar a instauração de inquérito policial, indicando, sempre que possível, as diligências necessárias à 
+elucidação dos fatos, sem prejuízo daquelas que vierem a ser realizadas por iniciativa da autoridade policial 
+competente”. 
+ 
+- No julgamento da ADI 5.793/DF (Rel. Cristiano Zanin, j. 28.06.2024), em que se questionava a constitucionalidade 
+do art. 2º, inciso V, da Resolução n. 181/17 do Conselho Nacional do Ministério Público, o Supremo Tribunal 
+Federal declarou a constitucionalidade do referido dispositivo legal, “desde que interpretado conforme a 
+Constituição, isto é, vedando-se que o Ministério Público assuma a presidência do inquérito, na medida em que 
+essa atribuição é privativa da autoridade policial”. 
+ 
+Bloco 4 
+ 
+4.2. Atribuições das Guardas municipais; 
+Em 2025, o STF se manifestou sobre esse tema. 
+ 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+Constituição Federal 
+Art. 144. A segurança pública, dever do Estado, direito e responsabilidade de todos, é exercida para a preservação 
+da ordem pública e da incolumidade das pessoas e do patrimônio, através dos seguintes órgãos: 
+I – polícia federal; 
+II – polícia rodoviária federal; 
+III – polícia ferroviária federal;  
+IV – polícias civis; 
+V – polícias militares e corpos de bombeiros militares; 
+VI – polícias penais federal, estaduais e distrital. (Redação dada pela Emenda Constitucional n. 104, de 2019).  
+ 
+✓ Não há menção às guardas municipais no dispositivo acima. 
+ 
+Constituição Federal 
+Art. 144. (...) 
+(...)  
+§8º Os Municípios poderão constituir guardas municipais destinadas à proteção de seus bens, serviços e 
+instalações, conforme dispuser a lei. (Estatuto geral das guardas municipais) 
+ 
+Lei n. 13.022/14  
+Estatuto Geral das Guardas Municipais 
+Art. 2º Incumbe às guardas municipais, instituições de caráter civil, uniformizadas e armadas conforme previsto 
+em lei, a função de proteção municipal preventiva, ressalvadas as competências da União, dos Estados e do 
+Distrito Federal. (Dá a ideia de polícia administrativa) 
+ 
+Lei n. 13.022/14  
+Art. 5º São competências específicas das guardas municipais, respeitadas as competências dos órgãos federais e 
+estaduais: 
+I – zelar pelos bens, equipamentos e prédios públicos do Município; 
+II - prevenir e inibir, pela presença e vigilância, bem como coibir, infrações penais ou administrativas e atos 
+infracionais que atentem contra os bens, serviços e instalações municipais; 
+III - atuar, preventiva e permanentemente, no território do Município, para a proteção sistêmica da população 
+que utiliza os bens, serviços e instalações municipais; 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+IV - colaborar, de forma integrada com os órgãos de segurança pública, em ações conjuntas que contribuam com 
+a paz social; 
+VI - exercer as competências de trânsito que lhes forem conferidas, nas vias e logradouros municipais, nos termos 
+da Lei n. 9.503, de 1997 (Código de Trânsito Brasileiro), ou de forma concorrente, mediante convênio celebrado 
+com órgão de trânsito estadual ou municipal; 
+(...)  
+XIV - encaminhar ao delegado de polícia, diante de flagrante delito, o autor da infração, preservando o local do 
+crime, quando possível e sempre que necessário; 
+(...) 
+XVI - desenvolver ações de prevenção primária à violência, isoladamente ou em conjunto com os demais órgãos 
+da própria municipalidade, de outros Municípios ou das esferas estadual e federal; 
+(...) 
+ 
+✓ Pela leitura dos dispositivos citados, é possível perceber que eles dispõem sobre as atribuições do 
+policiamento ostensivo. 
+ 
+STF: no julgamento da ADI 5.780/DF (Rel. Min. Gilmar Mendes, j. 30.06.2023), o Plenário do Supremo Tribunal 
+Federal reconheceu a constitucionalidade do Estatuto Geral das Guardas Municipais, na medida em que o referido 
+diploma normativo limitou-se a estabelecer critérios padronizados para a instituição, organização e exercício das 
+guardas municipais, preservando, assim, à luz do art. 144, §8º, da CF, a autonomia dos municípios. Para o STF, 
+cuida-se, a Lei n. 13.022/14, de norma geral, de competência da União, que, além de além de tratar da organização 
+das guardas municipais em todos os municípios do País, reconhece a prerrogativa dos entes municipais para criá-
+las ou não, por lei, e para definir sua estrutura e funcionamento. Reiterou, ademais, sua jurisprudência, segundo 
+a qual as guardas municipais podem exercer as seguintes atribuições: (as guardas podem exercer o poder de polícia 
+de trânsito e atividades de segurança pública) 
+ 
+- Mais recentemente ainda, desta vez no julgamento da ADPF 995/DF (Rel. Min. Alexandre de Moraes, j. 
+25.08.2023), o Supremo Tribunal Federal reconheceu novamente que as guardas municipais são 
+reconhecidamente órgãos de segurança pública e aquelas devidamente criadas e instituídas integram o Sistema 
+Único de Segurança Pública (SUSP). O deslocamento topográfico da disciplina das guardas municipais no texto 
+constitucional não implica a sua desconfiguração como agentes de segurança pública, de modo que não prevalece 
+o argumento acerca de sua simples ausência em pretenso rol taxativo do art. 144 da CF. A tradicional compreensão 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+sobre a taxatividade do rol do art. 144 da CF há de ceder lugar, portanto, à interpretação menos restritiva. Sob o 
+aspecto material, as guardas municipais exercem atividade típica de segurança pública, consubstanciada na 
+proteção de bens, serviços e instalações municipais (CF/1988, art. 144, § 8º), e que se afigura essencial ao 
+atendimento de necessidades inadiáveis da comunidade (CF, art. 9º, § 1º). Ademais, o Congresso Nacional, no 
+exercício de sua legítima competência legislativa (CF/1988, art. 144, § 7º), editou a Lei 13.675/2018 e colocou as 
+guardas municipais como integrantes operacionais do SUSP (art. 9º, §1º, inciso VII). 
+ 
+- Controle Externo do Ministério Público: dada a relevância das atribuições conferidas às guardas municipais, é 
+inegável que tais instituições estão igualmente sujeitas ao controle externo do Ministério Público, na forma do 
+art. 129, inciso VII, da Constituição Federal. Prova disso, aliás, é o teor do art. 1º da Resolução n. 20/07 do Conselho 
+Nacional do Ministério Público, segundo o qual estão sujeitos ao controle externo, não apenas os organismos 
+policiais relacionados no art. 144 da Constituição Federal, mas também as polícias legislativas ou qualquer outro 
+órgão ou instituição, civil ou militar, à qual seja atribuída parcela de poder de polícia, relacionada com a segurança 
+pública e persecução criminal. 
+ 
+✓ Decisões do STJ – Leading case – HC 830.530 da  3ª seção do STJ. 
+✓ Esse julgado é posterior às decisões citadas. 
+✓ O STJ, segundo o professor, fez uma interpretação completamente restritiva do art. 144, §8º da CF (Os 
+Municípios poderão constituir polícias municipais para o policiamento preventivo e comunitário, 
+preservação da ordem pública, proteção de seus bens, serviços, instalações, logradouros públicos e das 
+suas populações). 
+ 
+Tese de Repercussão Geral fixada no tema n. 656: “É constitucional, no âmbito dos municípios, o exercício de 
+ações de segurança urbana pelas Guardas Municipais, inclusive policiamento ostensivo e comunitário, respeitadas 
+as atribuições dos demais órgãos de segurança pública previstos no art. 144 da Constituição Federal e excluída 
+qualquer atividade de polícia judiciária, sendo submetidas ao controle externo da atividade policial pelo Ministério 
+Público, nos termos do artigo 129, inciso VII, da CF. Conforme o art. 144,§8º, da Constituição Federal, as leis 
+municipais devem observar as normas gerais fixadas pelo Congresso Nacional”. Paradigma: STF, Pleno, Rel. Min. 
+Luiz Fux, j. 20.02.2025).  
+ 
+Conclusões: 
+✓ O STF admite o policiamento ostensivo e comunitário; 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+✓ O STF não admite qualquer atividade de polícia judiciária. 
+✓ São submetidas ao controle externo pelo Ministério Público. 
+ 
+PEC 57/2023 
+Art. 144. (...) 
+(...) 
+VII – Policiais Municipais.  
+(...) 
+§8º Os Municípios poderão constituir polícias municipais para o policiamento preventivo e comunitário, 
+preservação da ordem pública, proteção de seus bens, serviços, instalações, logradouros públicos e das suas 
+populações, conforme dispuser a lei, observadas as seguintes disposições: 
+I – as guardas municipais legalmente instituídas passam a utilizar o nome de polícias municipais; 
+II – aos guardas municipais que ingressaram no cargo, independentemente do regime de previdência, até a data 
+de entrada em vigor deseta Emenda Constitucional e enquanto não promovidas as alterações nas legislações 
+relacionadas ao respectivo regime de previdência social, aplica-se, reconhecido o direito à paridade, o disposto 
+no art. 5º da Emenda Constitucional n. 103 de 2019. 
+ 
+Bloco 5 
+4.3. Natureza do crime e atribuição para as investigações 
+ 
+Atenção: É a natureza do crime que define a polícia judiciária que irá investigá-lo. Veja a divisão abaixo: 
+ 
+a) Crime militar da competência da Justiça Militar da União 
+Neste caso, quem investiga é um oficial das Forças Armadas, o qual será designado pelo comandante da unidade 
+como encarregado de IPM (inquérito policial militar). 
+✓ O encarregado de IPM exercerá as funções de polícia judiciária. 
+ 
+b) Crime militar da competência da Justiça Militar Estadual 
+No caso em questão, as funções serão exercidas por oficial da Polícia Militar ou do Corpo de Bombeiros. 
+ 
+Lei n. 14.751/23 
+(Lei Orgânica Nacional das Polícias Militares e dos Corpos de Bombeiros Militares) 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+Art. 5º Compete às polícias militares dos Estados, do Distrito Federal e dos Territórios, nos termos de suas 
+atribuições constitucionais e legais, respeitado o pacto federativo: 
+I - planejar, coordenar e dirigir a polícia de preservação da ordem pública, a polícia ostensiva e a polícia judiciária 
+militar dos Estados, do Distrito Federal e dos Territórios; 
+(...) 
+ 
+c) Crime eleitoral 
+A justiça eleitoral integra o Poder Judiciário da União. Assim, em relação a crimes eleitorais, a investigação é feita, 
+em regra*, pela Polícia Federal. 
+ 
+*Atenção: se na comarca em questão não houver Delegacia de Polícia Federal, as investigações poderão ser feitas 
+pela Polícia Civil. 
+ 
+d) Crime “federal” 
+Os crimes federais são da atribuição da Polícia Federal.  
+ 
+CF, art. 144, §1: “A polícia federal, instituída por lei como órgão permanente, organizado e mantido pela União e 
+estruturado em carreira, destina-se a:  
+I – apurar infrações penais contra a ordem política e social ou em detrimento de bens, serviços e interesses da 
+União ou de suas entidades autárquicas e empresas públicas, assim como outras infrações cuja prática tenha 
+repercussão interestadual ou internacional e exija repressão uniforme, segundo se dispuser em lei; 
+ 
+e) Crime comum da competência da Justiça Estadual: 
+Atenção: O professor destaca que o aluno não pode cometer o erro de achar que apenas a polícia civil investiga 
+os crimes comuns de competência da Justiça Estadual. 
+✓ Não há correspondência entre Polícia Federal e Justiça Federal. 
+ 
+Lei n. 14.735/23 
+(Lei Orgânica Nacional das Polícias Civis)  
+Art. 6º Compete à polícia civil, ressalvadas a competência da União e as infrações penais militares, executar 
+privativamente as funções de polícia judiciária civil e de apuração de infrações penais, a serem materializadas em 
+inquérito policial ou em outro procedimento de investigação, e, especificamente: 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+Os crimes de competência da justiça estadual são, em regra*, investigados pela Polícia Civil.  
+*Atenção: segundo a Constituição Federal, o crime comum também pode ser investigado pela Polícia Federal, 
+desde que haja o cumprimento de dois requisitos: 
+• 
+Quando crime for dotado de repercussão interestadual ou internacional; e 
+• 
+Quando houver previsão legal.  
+✓ Atenção: A lei mencionada pelo art. 144, §1º da CF é a Lei nº 10.446/2002, a qual versa sobre crimes que 
+podem ser investigados pela Polícia Federal. Entretanto, o aluno deve se atentar para o fato de que há 
+também a Lei do Terrorismo (Lei 13.260/2016), que diz que a Polícia Federal tem atribuições 
+investigatórias no crime de terrorismo.  
+ 
+Lei n. 10.446/02, art. 1º: “Na forma do inciso I do §1 do art. 144 da Constituição, quando houver repercussão 
+interestadual ou internacional que exija repressão uniforme, poderá o Departamento de Polícia Federal do 
+Ministério da Justiça, sem prejuízo da responsabilidade dos órgãos de segurança pública arrolados no art. 144 da 
+Constituição Federal, em especial das Polícias Militares e Civis dos Estados, proceder à investigação, dentre outras, 
+das seguintes infrações penais: 
+I – sequestro, cárcere privado e extorsão mediante sequestro (arts. 148 e 159 do Código Penal), se o agente foi 
+impelido por motivação política ou quando praticado em razão da função pública exercida pela vítima; 
+II – formação de cartel (incisos I, a, II, III e VII do art. 4º da Lei n. 8.137/90); e 
+III – relativas à violação a direitos humanos, que a República Federativa do Brasil se comprometeu a reprimir em 
+decorrência de tratados internacionais de que seja parte; e 
+IV - furto, roubo ou receptação de cargas, inclusive bens e valores, transportadas em operação interestadual ou 
+internacional, quando houver indícios da atuação de quadrilha ou bando em mais de um Estado da Federação. 
+V - falsificação, corrupção, adulteração ou alteração de produto destinado a fins terapêuticos ou medicinais e 
+venda, inclusive pela internet, depósito ou distribuição do produto falsificado, corrompido, adulterado ou alterado 
+(art. 273 do CP). (inciso V acrescentado pela Lei n. 12.894/13). 
+VI – furto, roubo ou dano contra instituições financeiras, incluindo agências bancárias ou caixas eletrônicos, 
+quando houver indícios da atuação de associação criminosa em mais de um Estado da Federação (inciso VI 
+acrescentado pela Lei n. 13.124/15, com vigência em 22/05/2015); 
+VII – quaisquer crimes praticados por meio da rede mundial de computadores que difundam conteúdo misógino, 
+definidos como aqueles que propagam o ódio ou a aversão às mulheres. (Incluído pela Lei n. 13.642, de 2018) 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+Parágrafo único. Atendidos os pressupostos do caput, o Departamento de Polícia Federal procederá à apuração 
+de outros casos, desde que tal providência seja autorizada ou determinada pelo Ministro de Estado da Justiça.” 
+ 
+Lei n. 13.260/16, art. 11: “Para todos os efeitos legais, considera-se que os crimes previstos nesta Lei são 
+praticados contra o interesse da União, cabendo à Polícia Federal a investigação criminal, em sede de inquérito 
+policial, e à Justiça Federal o seu processamento e julgamento, nos termos do inciso IV do art. 109 da Constituição 
+Federal.” 
+ 
+MP/SC 2023 (CESPE/CEBRASPE) - No exercício do controle externo da atividade policial, é legítima a avocação da 
+presidência do inquérito policial pelo membro do Ministério Público, a fim de dar o devido andamento à 
+investigação criminal. 
+Gabarito: Errado 
+ 
+5. Características do inquérito policial. 
+ 
+5.1. Procedimento escrito:  
+ 
+CPP, art. 9º: “Todas as peças do inquérito policial serão, num só processado, reduzidas a escrito ou datilografadas 
+e, neste caso, rubricadas pela autoridade.” 
+ 
+Questão: Podem ser feitas gravações audiovisuais durante o inquérito policial? 
+Sim, a gravação pode ser feita com base no art. 405, § 1º, do CPP (e não pode ser feita de modo clandestino). 
+ 
+CPP, art. 405, §1º: “Sempre que possível, o registro dos depoimentos do investigado, indiciado, ofendido e 
+testemunhas será feito pelos meios ou recursos de gravação magnética, estenotipia, digital ou técnica similar, 
+inclusive audiovisual, destinada a obter maior fidelidade das informações.” 
+ 
+✓ É interessante realizar a gravação durante o inquérito policial para que, posteriormente, o trabalho feito 
+pela autoridade policial não seja colocado em dúvida. Exemplificativamente, é comum o investigado 
+confessar o crime durante o inquérito e, na fase judicial, desmentir o que foi dito, afirmando que ele foi 
+alvo de tortura etc. 
+ 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+5.2. Procedimento dispensável 
+ 
+Caso o titular da ação penal disponha de elementos informativos acerca da materialidade e autoria ministrados 
+por outra peça de informação, poderá dispensar o inquérito policial. 
+✓ O inquérito policial não é imprescindível para que uma pessoa seja denunciada. Assim sendo, o inquérito 
+poderá ser dispensado se a justa causa necessária (suporte probatório mínimo) para a deflagração do 
+processo penal for ministrada por outro procedimento investigatório. 
+Exemplo: a sindicância realizada nas Forças Armadas é um exemplo de peça de informação. 
+ 
+CPP, art. 39, § 5º: “O órgão do Ministério Público dispensará o inquérito, se com a representação forem oferecidos 
+elementos que o habilitem a promover a ação penal, e, neste caso, oferecerá a denúncia no prazo de quinze dias.” 
+ 
+5.3. Procedimento sigiloso 
+O princípio da publicidade é de aplicação restrita à fase judicial. 
+Em regra, o elemento da surpresa é essencial para assegurar a eficácia das investigações.  
+Na fase investigatória, em regra, o procedimento é sigiloso. Isto porque o elemento do sigilo e da surpresa são 
+essenciais para a eficácia das investigações.  
+ 
+CPP, art. 20: “A autoridade assegurará no inquérito o sigilo necessário à elucidação do fato ou exigido pelo 
+interesse da sociedade.” 
+ 
+✓ A despeito de o sigilo ser a regra quanto à investigação, em algumas hipóteses, a publicidade pode ser útil 
+para a elucidação dos fatos. Trata-se, portanto, de exceção. 
+✓ Assim sendo, em situações excepcionais, é possível conferir publicidade à fase investigatória e isso 
+ocorrerá quando houver interesse público envolvido. 
+Exemplo: divulgação de retrato falado de um criminoso que tem atacado mulheres no Parque do 
+Ibirapuera. 
+ 
+Bloco 6 
+5.3.1. Acesso do advogado aos autos do procedimento investigatório. 
+ 
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+O acesso do advogado ao inquérito é assegurado pela Constituição Federal. O Estatuto da OAB (Lei 8.906/94) 
+também versa sobre o tema: 
+ 
+Constituição Federal, art. 5º, LXIII: “o preso será informado de seus direitos, entre os quais o de permanecer 
+calado, sendo-lhe assegurada a assistência da família e de advogado” 
+ 
+Lei n. 8.906/94  (redação antiga)  
+“Art. 7º São direitos do advogado: (...)  
+XIV - examinar em qualquer repartição policial, mesmo sem procuração, autos de flagrante e de inquérito, findos 
+ou em andamento, ainda que conclusos à autoridade, podendo copiar peças e tomar apontamentos.” 
+ 
+Lei n. 8.906/94 (redação dada pela Lei n. 13.245/16) 
+“Art. 7º São direitos do advogado: (...) XIV - examinar, em qualquer instituição responsável por conduzir 
+investigação, mesmo sem procuração, autos de flagrante e de investigações de qualquer natureza, findos ou em 
+andamento, ainda que conclusos à autoridade, podendo copiar peças e tomar apontamentos, em meio físico ou 
+digital;” 
+ 
+✓ O acesso do advogado não se limita aos inquéritos policiais.  
+✓ O defensor deve ter acesso a qualquer procedimento relativo a investigações, mesmo quer ela não tenha 
+natureza criminal. 
+ 
+Amplitude do acesso do advogado aos autos da investigação preliminar 
+O acesso do advogado deve ser assegurado quanto a todas as diligências já documentadas. Entretanto, ele não 
+pode ter acesso às diligências em andamento, pois isso poderia colocar em risco a eficácia da investigação. 
+ 
+Lei n. 8.906/94 (redação dada pela Lei n. 13.245/16) 
+“Art. 7º São direitos do advogado: (...) 
+§ 11.  No caso previsto no inciso XIV, a autoridade competente poderá delimitar o acesso do advogado aos 
+elementos de prova relacionados a diligências em andamento e ainda não documentados nos autos, quando 
+houver risco de comprometimento da eficiência, da eficácia ou da finalidade das diligências.          (Incluído pela 
+Lei nº 13.245, de 2016) 
+ 
+
+ 
+ 
+20 
+www.g7juridico.com.br 
+Súmula vinculante n. 14 do STF: “É direito do defensor, no interesse do representado, ter acesso amplo aos 
+elementos de prova que, já documentados em procedimento investigatório realizado por órgão com competência  
+de polícia judiciária, digam respeito ao exercício do direito de defesa”. 
+ 
+✓ A súmula vinculante 14 permite o acesso do advogado àquilo que já foi documentado no procedimento 
+investigatório. Assim sendo, podemos concluir que, se o elemento não foi documentado no procedimento 
+investigatório, o advogado não terá acesso a ele. 
+ 
+ 
+Lei n. 8.906/94 (redação dada pela Lei n. 13.245/16)  
+“Art. 7º. São direitos do advogado: (...)  
+XIV - examinar, em qualquer instituição responsável por conduzir investigação, mesmo sem procuração, autos de 
+flagrante e de investigações de qualquer natureza, findos ou em andamento, ainda que conclusos à autoridade, 
+podendo copiar peças e tomar apontamentos, em meio físico ou digital;” 
+ 
+Regras de Brady: Brady x Maryland 
+Neste caso, o membro do MP sonegou da defesa elementos colhidos na investigação porque eram favoráveis à 
+defesa. 
+ 
+Diligências documentadas: favoráveis ou não à defesa/acusação. 
+ 
+(Des) necessidade de procuração: 
+Em regra, não há necessidade de o advogado ter procuração para ter acesso aos autos. A exceção ocorre quando 
+o procedimento investigatório envolve segredo de justiça. 
+Exemplo: crimes sexuais. 
+ 
+Lei n. 8.906/94 (redação dada pela Lei n. 13.245/16) 
+“Art. 7º. São direitos do advogado: 
+(...) 
+§10. Nos autos sujeitos a sigilo, deve o advogado apresentar procuração para o exercício dos direitos de que trata 
+o inciso XIV.” 
+ 
+
+ 
+ 
+21 
+www.g7juridico.com.br 
+Consequências decorrentes da negativa de acesso aos autos da investigação preliminar e instrumentos 
+processuais a serem utilizados pelo defensor: 
+ 
+Lei n. 8.906/94 (redação dada pela Lei n. 13.245/16)  
+“Art. 7º. §12. A inobservância dos direitos estabelecidos no inciso XIV, o fornecimento incompleto de autos ou o 
+fornecimento de autos em que houve a retirada de peças já incluídas no caderno investigativo implicará 
+responsabilização criminal e funcional por abuso de autoridade do responsável que impedir o acesso do advogado 
+com o intuito de prejudicar o exercício da defesa, sem prejuízo do direito subjetivo do advogado de requerer 
+acesso aos autos ao juiz competente.” 
+ 
+Lei n. 13869/19 
+Art. 32.  Negar ao interessado, seu defensor ou advogado acesso aos autos de investigação preliminar, ao termo 
+circunstanciado, ao inquérito ou a qualquer outro procedimento investigatório de infração penal, civil ou 
+administrativa, assim como impedir a obtenção de cópias, ressalvado o acesso a peças relativas a diligências em 
+curso, ou que indiquem a realização de diligências futuras, cujo sigilo seja imprescindível:     
+Pena - detenção, de 6 (seis) meses a 2 (dois) anos, e multa. 
+ 
+✓ A consequência da negativa de acesso envolve a responsabilização criminal (crime de abuso de 
+autoridade) da autoridade responsável. 
+✓ Se o advogado não conseguir acesso aos autos da investigação preliminar, ele poderá requerer acesso aos 
+autos ao juiz competente. Além disso, a doutrina afirma que é possível a impetração de HC (quando 
+houver risco à liberdade de locomoção, sem prejuízo da impetração de um mandado de segurança. 
+✓ Há ainda quem defenda ser possível intentar uma reclamação perante o STF, pois há súmula vinculante 
+sobre a matéria.  
+ 
+(Des) necessidade de autorização judicial para o acesso do advogado aos autos do inquérito policial: 
+Em regra, não há necessidade de autorização judicial para o acesso do advogado aos autos do inquérito policial. 
+Exceção: a Lei 12.850/13 (lei de organizações criminosas). 
+ 
+Lei n. 12.850/13 
+(Nova Lei das Organizações Criminosas) 
+
+ 
+ 
+22 
+www.g7juridico.com.br 
+Art. 23. O sigilo da investigação poderá ser decretado pela autoridade judicial competente, para garantia da 
+celeridade e da eficácia das diligências investigatórias, assegurando-se ao defensor, no interesse do representado, 
+amplo acesso aos elementos de prova que digam respeito ao exercício do direito de defesa, devidamente 
+precedido de autorização judicial, ressalvados os referentes às diligências em andamento. 
+ 
+Im) possibilidade de requisição de diligências pelo advogado no curso da investigação preliminar; 
+ 
+Lei n. 8.906/94 (redação dada pela Lei n. 13.245/16) 
+Art. 7º. São direitos do advogado: 
+(...) 
+XXI - assistir a seus clientes investigados durante a apuração de infrações, sob pena de nulidade absoluta do 
+respectivo interrogatório ou depoimento e, subsequentemente, de todos os elementos investigatórios e 
+probatórios dele decorrentes ou derivados, direta ou indiretamente, podendo, inclusive, no curso da respectiva 
+apuração: 
+a) apresentar razões e quesitos; 
+b) (VETADO). 
+ 
+Razões do veto 
+“Da forma como redigido, o dispositivo poderia levar à interpretação equivocada de que a requisição a que faz 
+referência seria mandatória, resultando em embaraços no âmbito de investigações e consequentes prejuízos à 
+administração da justiça. Interpretação semelhante já foi afastada pelo Supremo Tribunal Federal - STF, em sede 
+de Ação Direita de Inconstitucionalidade de dispositivos da própria Lei no 8.906, de 4 de julho de 1994 - Estatuto 
+da Advocacia e a Ordem dos Advogados do Brasil (ADI 1127/DF). Além disso, resta, de qualquer forma, assegurado 
+o direito de petição aos Poderes Públicos em defesa de direitos ou contra ilegalidade ou abuso de poder, nos 
+termos da alínea ‘a’, do inciso XXXIV, do art. 5o, da Constituição.” 
+ 
+5.3.2. Acesso aos elementos de informação documentados nos autos do inquérito policial pelas vítimas (ou por 
+seus familiares).  
+ 
+✓ Ver RMS 70.411 
+✓ A Súmula vinculante 14 deve ser interpretada extensivamente. 
+ 
+
+ 
+ 
+23 
+www.g7juridico.com.br 
+Súmula vinculante n. 14 do STF: “É direito do defensor, no interesse do representado, ter acesso amplo aos 
+elementos de prova que, já documentados em procedimento investigatório realizado por órgão com competência 
+de polícia judiciária, digam respeito ao exercício do direito de defesa”. 
+- Caso “Gomes Lund e outros versus Brasil (Guerrilha do Araguai)”; 
+ 
+- Caso “Cosme Genoveva e outros versus Brasil (Favela Nova Brasília)”; 
+ 

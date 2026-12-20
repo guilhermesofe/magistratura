@@ -1,0 +1,644 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+CLEBER MASSON 
+DIREITO PENAL 
+AULA 5 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário: 
+Lei penal no espaço 
+Outros princípios  
+Extraterritorialidade  
+Eficácia da sentença estrangeira  
+Frações não computáveis da pena  
+Lei penal em branco  
+Lei penal  
+Conflito de leis penais no tempo  
+Espécies: abolitio criminis e novatio legis in mellius  
+ 
+Bloco 1 
+ 
+6. Lei penal no espaço 
+ 
+6.1. Introdução 
+Trata-se do âmbito de aplicação legal. 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+Quando se estuda a lei penal no espaço, há uma regra geral seguida de algumas exceções: 
+✔ Regra geral: territorialidade, ou seja, aplica-se a lei brasileira ao crime praticado no território nacional. 
+ 
+✔ Exceções:  
+1ª) Extraterritorialidade: é a aplicação da lei penal brasileira a crimes praticados no exterior.  
+2ª) Intraterritorialidade: é a aplicação da lei estrangeira a crimes praticados no Brasil. 
+Exemplo: imunidades diplomáticas e de chefes de governo estrangeiro – Imagine que diplomata de outro 
+país venha para o Brasil e aqui cometa um crime. Neste caso, ele não se submete à legislação brasileira. 
+ 
+O estudo da lei penal no espaço se relaciona ao Direito Penal Internacional.  
+✔ O Direito Penal Internacional é ramo do Direito Internacional Público que trata da aplicação da lei penal 
+quando um crime viola os interesses de dois ou mais países. 
+ 
+6.2. Princípio da territorialidade 
+Ele decorre da igualdade soberana de todos os países membros da comunidade internacional. 
+ 
+Esse princípio é a regra geral, pois se aplica a lei brasileira ao crime cometido no território nacional. 
+No Brasil, o princípio da territorialidade está previsto no art. 5º, CP:  
+ 
+CP, art. 5º, caput: “Aplica-se a lei brasileira, sem prejuízo de convenções, tratados e regras de direito internacional, 
+ao crime cometido no território nacional.” 
+ 
+Conforme o artigo citado, o Código Penal prevê a regra da territorialidade, mas admite exceções. Por esse motivo, 
+trata-se de um princípio de territorialidade temperada ou mitigada. 
+ 
+Conceito de território: Território é o espaço em que o país exerce a sua soberania política. 
+ 
+Território brasileiro por extensão 
+Questão: O que é território brasileiro por extensão?  
+O território brasileiro por extensão está previsto no art. 5º, §1º do CP: 
+ 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+CP, art. 5º, § 1º: “Para os efeitos penais, consideram-se como extensão do território nacional as embarcações e 
+aeronaves brasileiras, de natureza pública ou a serviço do governo brasileiro onde quer que se encontrem, bem 
+como as aeronaves e as embarcações brasileiras, mercantes ou de propriedade privada, que se achem, 
+respectivamente, no espaço aéreo correspondente ou em alto-mar.” 
+ 
+São territórios brasileiros por extensão: 
+1º) As embarcações e aeronaves brasileiras, de natureza pública ou a serviço do governo brasileiro onde quer que 
+se encontrem. 
+ 
+2º) As aeronaves e as embarcações brasileiras, mercantes ou de propriedade privada, que se achem, 
+respectivamente, no espaço aéreo correspondente ou em alto-mar. 
+ 
+6.3. Outros princípios 
+ 
+Atenção: O princípio da territorialidade é a regra. Entretanto, há exceções trazidas pelo próprio Código Penal. É 
+por esse motivo que se diz que o direito penal brasileiro adota uma territorialidade mitigada ou temperada. 
+ 
+Extraterritorialidade á a aplicação da lei brasileira ao crime praticado n exterior. 
+ 
+6.3.1. Princípio da personalidade ou nacionalidade 
+Esse princípio diz respeito à personalidade ou à nacionalidade do agente ou da vítima. Neste caso, o agente é 
+punido de acordo com a lei brasileira, independentemente da nacionalidade do sujeito passivo e do bem jurídico 
+tutelado. 
+ 
+a) Personalidade ativa: ocorre quando o agente é brasileiro e pratica crime no exterior. 
+Exemplo: imagine que um brasileiro estava nos EUA e lá praticou um crime. 
+ 
+A personalidade ativa está prevista no art. 7º, I, “d’ do CP: 
+ 
+Art. 7º, inc. I, “d”, do CP:  
+“Art. 7º - Ficam sujeitos à lei brasileira, embora cometidos no estrangeiro:  
+I - os crimes:  
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+(...) 
+d) de genocídio, quando o agente for brasileiro ou domiciliado no Brasil.” 
+ 
+Exemplo: imagine que um brasileiro estava na Itália e praticou um estupro lá. Depois disso, ele retornou ao Brasil. 
+Como o Brasil não extradita brasileiros natos, o agente responderá, no Brasil, pelo crime cometido na Itália. 
+O professor explica que, se não fosse assim, haveria grande impunidade, pois bastaria que o nacional, no exemplo 
+dado, voltasse para o Brasil e, não havendo extradição, ficaria impune. 
+ 
+Além disso, a personalidade ativa também está prevista no art. 7º, II, “b’ do CP: 
+ 
+Art. 7º, inc. II, “b”, do CP:  
+“Art. 7º - Ficam sujeitos à lei brasileira, embora cometidos no estrangeiro:  
+(...) 
+II - os crimes: 
+(...) 
+b) praticados por brasileiro.” 
+ 
+O fundamento do princípio da personalidade ativa está no art. 5º, LI, CF. 
+ 
+b) Personalidade passiva: o crime foi praticado no exterior contra vítima brasileira. Neste caso, a lei penal 
+brasileira é aplicada ao estrangeiro se este estiver no Brasil. 
+ 
+Art. 7º, § 3º, do CP: “A lei brasileira aplica-se também ao crime cometido por estrangeiro contra brasileiro fora do 
+Brasil, se, reunidas as condições previstas no parágrafo anterior:  
+a) não foi pedida ou foi negada a extradição;  
+b) houve requisição do Ministro da Justiça.” 
+ 
+Exemplo: uma brasileira vai para a Itália a um cidadão local lá a estupra. A brasileira volta para o Brasil e ele vem 
+para cá atrás dela. Neste caso, ele responderá no Brasil pelo estupro praticado  lá. 
+ 
+6.3.2. Princípio do domicílio:  
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+Por este princípio, o agente deve ser julgado de acordo com a lei do país em que for domiciliado, 
+independentemente de sua nacionalidade (art. 7º, I, “d”) e o local em que o crime for cometido. 
+ 
+Art. 7º, inc. I, “d”, do CP:  
+“Art. 7º - Ficam sujeitos à lei brasileira, embora cometidos no estrangeiro:  
+I - os crimes:  
+(...) 
+d) de genocídio, quando o agente for brasileiro ou domiciliado no Brasil.” 
+ 
+Exemplo: 
+Imagine que um alemão praticou um genocídio na África do Sul contra vítimas sul-africanas. Este alemão é 
+domiciliado no Brasil e, portanto, o agente se submete à lei brasileira. 
+ 
+Bloco 2 
+6.3.3. Princípio da defesa real ou da proteção 
+✔ Defesa real ou proteção se referem ao bem jurídico brasileiro. 
+ 
+Neste caso, aplica-se a lei brasileira ao crime praticado no estrangeiro que ofenda bem jurídico brasileiro, qualquer 
+que seja a nacionalidade do agente e o local do delito.  
+ 
+Este princípio está previsto no art.7º, I, “a”, “b” e “c” do Código Penal.  
+ 
+Art. 7º, inc. I, “a”, “b” e “c”, do CP:  
+“Art. 7º - Ficam sujeitos à lei brasileira, embora cometidos no estrangeiro:  
+ I - os crimes: 
+a) contra a vida ou a liberdade do Presidente da República;  
+b) contra o patrimônio ou a fé pública da União, do Distrito Federal, de Estado, de Território, de Município, de 
+empresa pública, sociedade de economia mista, autarquia ou fundação instituída pelo Poder Público;  
+c) contra a administração pública, por quem está a seu serviço.”  
+ 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+Observação: em todos os crimes citados no art.7º, I, “a”, “b” e “c” do Código Penal, existe uma ofensa a um bem 
+jurídico ligado ao Brasil. Nestes casos, pouco importa o local em que o crime foi praticado e/ou a nacionalidade 
+do agente. 
+ 
+6.3.4. Princípio da justiça universal 
+ 
+Este princípio pode aparecer como “justiça cosmopolita”, “princípio da jurisdição universal”, “princípio da 
+repressão mundial”, “justiça da competência universal” ou “universalidade do direito de punir”. 
+ 
+✔ Este princípio é ligado à cooperação penal internacional, à solidariedade na punição de crimes que 
+interessam a todos os povos. 
+✔ Ele se refere àqueles crimes cuja punição interessa a todos os países, pouco importando a nacionalidade 
+do agente ou da vítima.  
+ 
+Previsão legal: 
+Art. 7º, inc. II, “a”, do CP:  
+“Art. 7º - Ficam sujeitos à lei brasileira, embora cometidos no estrangeiro:  
+II - os crimes: 
+a) que, por tratado ou convenção, o Brasil se obrigou a reprimir” 
+ 
+Obs.: O Brasil é signatário de tratados contra o tráfico de pessoas. 
+ 
+6.3.5. Princípio da representação 
+Também chamado de “princípio da bandeira”, “princípio subsidiário” , “princípio da substituição” ou  “princípio 
+do pavilhão” (art. 7º, II, “c”, CP). 
+ 
+Art. 7º, inc. II, “c”, do CP:  
+“Art. 7º - Ficam sujeitos à lei brasileira, embora cometidos no estrangeiro:  
+II - os crimes: 
+(...) 
+c) praticados em aeronaves e embarcações brasileiras, mercantes ou de propriedade privada, quando em 
+território estrangeiro e aí não sejam julgados.” 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+Aplica-se a lei brasileira aos crimes cometidos em aeronaves e embarcações brasileiras, mercantes ou de 
+propriedade privada, quando em território estrangeiro e aí não sejam julgados. 
+ 
+Obs.: pouco importa a nacionalidade do agente. 
+ 
+Questão: E se a aeronave ou embarcação brasileira for pública ou estiver a serviço do governo brasileiro?  
+Neste caso, aplica-se o princípio da territorialidade, pois há extensão do território nacional. 
+ 
+7. Extraterritorialidade 
+ 
+7.1.Introdução 
+Extraterritorialidade é a aplicação da lei brasileira ao crime cometido no estrangeiro. 
+ 
+A extraterritorialidade pode ser incondicionada ou condicionada. 
+ 
+7.2. Extraterritorialidade incondicionada 
+A extraterritorialidade incondicionada não se sujeita a nenhuma condição legal. 
+ 
+As hipóteses de extraterritorialidade incondicionada estão previstas no art. 7º, I do CP: 
+ 
+Art. 7º, inc. I, do CP 
+“Art. 7º - Ficam sujeitos à lei brasileira, embora cometidos no estrangeiro:  
+I - os crimes:  
+a) contra a vida ou a liberdade do Presidente da República;  
+b) contra o patrimônio ou a fé pública da União, do Distrito Federal, de Estado, de Território, de Município, de 
+empresa pública, sociedade de economia mista, autarquia ou fundação instituída pelo Poder Público;  
+c) contra a administração pública, por quem está a seu serviço;  
+d) de genocídio, quando o agente for brasileiro ou domiciliado no Brasil”.  
+ 
+Obs.: as hipóteses de extraterritorialidade incondicionada abrangem o princípio real, princípio da personalidade 
+ativa e princípio do domicílio. 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+Art. 7º, § 1º, do CP: “Nos casos do inciso I, o agente é punido segundo a lei brasileira, ainda que absolvido ou 
+condenado no estrangeiro”.  
+ 
+7.3. Extraterritorialidade condicionada 
+É aquela que se submete a algumas condições. É válida para os casos previstos no art. 7º, II e §3º, CP. 
+ 
+Art. 7º, inc. II, do CP: “Art. 7º - Ficam sujeitos à lei brasileira, embora cometidos no estrangeiro:  
+(...) 
+II - os crimes:  
+a) que, por tratado ou convenção, o Brasil se obrigou a reprimir; (princípio da justiça universal) 
+b) praticados por brasileiro; (princípio da personalidade ativa) 
+c) praticados em aeronaves ou embarcações brasileiras, mercantes ou de propriedade privada, quando em 
+território estrangeiro e aí não sejam julgados”. (Princípio da bandeira/representação) 
+ 
+Art. 7º, § 3º, do CP:  
+“§ 3º - A lei brasileira aplica-se também ao crime cometido por estrangeiro contra brasileiro fora do Brasil 
+(princípio da personalidade passiva), se, reunidas as condições previstas no parágrafo anterior:  
+a) não foi pedida ou foi negada a extradição;  
+b) houve requisição do Ministro da Justiça.” 
+ 
+8. Eficácia da sentença estrangeira 
+A sentença é um ato representativo da soberania de um país.  
+Via de regra, a sentença gera efeitos no país em que foi proferida. 
+ 
+CP, art. 9º: “A sentença estrangeira, quando a aplicação da lei brasileira produz na espécie as mesmas 
+consequências, pode ser homologada no Brasil para:  
+I - obrigar o condenado à reparação do dano, a restituições e a outros efeitos civis;  
+II - sujeitá-lo a medida de segurança.” 
+ 
+Para as finalidades trazidas pelo art. 9º, a sentença estrangeira precisa ser homologada no Brasil. 
+ 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+A homologação de sentença estrangeira é matéria de competência do STJ (art. 105, “i” da CF) e isso ocorre desde 
+a EC 45/2004. No passado, essa homologação era da competência do STF. 
+ 
+O professor ressalta que, para fins de reincidência, não se exige a homologação da sentença penal estrangeira no 
+Brasil.  
+✔ Para se provar a reincidência, não será necessário que a sentença penal estrangeira seja homologada no 
+Brasil. Basta provar que a condenação definitiva existe. 
+ 
+ 
+Súmula 420 do STF: “Não se homologa sentença proferida no estrangeiro sem prova do trânsito em julgado”. 
+ 
+Cuidado com o art. 515, VIII, CPC: 
+A sentença estrangeira, homologada pelo STJ, é considerada título executivo judicial (art. 515, VIII, CPC). 
+ 
+CPC, art. 515, VIII: “São títulos executivos judiciais, cujo cumprimento dar-se-á de acordo com os artigos previstos 
+neste Título:  
+(...) 
+VIII - a sentença estrangeira homologada pelo Superior Tribunal de Justiça.” 
+ 
+9. Contagem de prazo 
+Prazo é o intervalo de tempo dentro do qual se estabelece a prática de um determinado ato. 
+✔ Todo prazo tem um termo inicial e um termo final.  
+✔ Quando os prazos são de natureza penal, o dia do começo é incluído no cômputo do prazo e o dia final é 
+excluído.  
+ 
+CP, art. 10: “O dia do começo inclui-se no cômputo do prazo. Contam-se os dias, os meses e os anos pelo 
+calendário comum” (gregoriano). 
+ 
+Para entender o dispositivo, é necessário separá-lo em duas partes: 
+1ª) “O dia do começo inclui-se no cômputo do prazo” 
+ 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+Exemplo: o agente foi condenado à pena de prisão de 1 mês. Ele começou a cumprir a pena em 02/01/2024, às 
+23h55min (5 minutos antes de acabar o dia).  
+✔ Quando os prazos são de natureza penal, o dia do começo é incluído no cômputo do prazo para favorecer 
+o réu.  
+✔ Os prazos penais são improrrogáveis. 
+✔ O fato de um prazo ser improrrogável não impede causas suspensivas e interruptivas. 
+ 
+Cuidado: no Código Penal, como visto, o dia do começo inclui-se no cômputo do prazo. Para o Código de Processo 
+Penal, entretanto, não se computa o dia do começo, mas se inclui o dia do vencimento. 
+ 
+CPP, art. 798, § 1º: “Não se computará no prazo o dia do começo, incluindo-se, porém, o do vencimento”. (exclui-
+se o dia do começo e inclui-se o dia do fim). 
+ 
+Exemplo: 
+Imagine que “A” foi intimado para recorrer de determinado processo penal na sexta-feira, tendo 5 dias para 
+interpor o recurso de apelação. Esse prazo começa a correr no dia útil seguinte, ou seja, na segunda-feira. Se o 
+último dia de prazo (sexta-feira) for feriado, o prazo é prorrogado para a segunda-feira subsequente.  
+✔ As diferenças de cômputo de prazos entre o CP e o CPP beneficiam o réu. 
+✔ No Processo Penal, a ampliação do prazo efetiva o exercício do direito de defesa. Já os prazos penais dizem 
+respeito ao direito de punir do Estado e, portanto, quanto mais rápido for, melhor será para o réu. 
+✔ Obs.: O melhor dia para ser intimado é a sexta-feira de carnaval, pois o prazo começará a correr na Quarta-
+Feira de Cinzas (se o fórum funcionar) ou na quinta-feira. 
+✔ Os prazos processuais são prorrogáveis. Os prazos penais não são. 
+ 
+Súmula 310 do STF: “Quando a intimação tiver lugar na sexta-feira, ou a publicação com efeito de intimação fôr 
+feita nesse dia, o prazo judicial terá início na segunda-feira imediata, salvo se não houver expediente, caso em 
+que começará no primeiro dia útil que se seguir”. 
+ 
+2ª) “Contam-se os dias, os meses e os anos pelo calendário comum” 
+✔ Atenção: calendário comum é também chamado de calendário gregoriano. Trata-se de calendário que 
+considera um dia como o intervalo entre a meia-noite do dia anterior até a meia-noite do dia seguinte. Os 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+meses, por sua vez, são calculados pelo número correspondente a cada um deles, pouco importando o 
+número de dias de cada um deles e isso, segundo o professor, causa alguns inconvenientes. 
+Exemplo: Imagine a pena de 1 ano de prisão. O agente começa a cumprir a pena em 10/01/2024. Neste 
+caso, a pena estará cumprida em 09/01/2025. 
+Situação 1:  Imagine a pena de 1  mês de prisão. O agente começa a cumprir a pena em 10/01/2025. Neste 
+caso, a pena estará cumprida em 09/02/2025. 
+Situação 2:  Imagine a pena de 1  mês de prisão. O agente começa a cumprir a pena em 10/02/2025. Neste 
+caso, a pena estará cumprida em 09/03/2025 (lembrando que fevereiro possui menos dias que todos os 
+outros meses). 
+Nas duas situações apresentadas, a pena era a mesma (1 mês), mas foi cumprida de forma diferenciada 
+entre os agentes. O agente da situação 1 cumpriu uma pena maior do que o agente da situação 2. 
+Essa injustiça prática é justificada pela própria segurança jurídica, pois seria inviável que os servidores 
+ficassem contando dia por dia das penas.  
+ 
+10. Frações não computáveis da pena 
+CP, art. 11: “Desprezam-se, nas penas privativas de liberdade e nas restritivas de direitos, as frações de dia, e, na 
+pena de multa, as frações de cruzeiro”. 
+ 
+Exemplo 1: imagine uma pena de 10 dias com a causa de aumento de 1/3. A pena seria de 13 dias e algumas 
+horas, mas as horas não serão cumpridas. 
+ 
+Exemplo 2: em determinado caso, a pena de multa é de R$ 1.000,38. O réu vai pagar apenas R$ 1.000,00. 
+ 
+11. Legislação especial 
+CP, art. 12: “As regras gerais deste Código aplicam-se aos fatos incriminados por lei especial, se esta não dispuser 
+de modo diverso”. 
+ 
+✔ O art. 12 do Código Penal consagrou o princípio da convivência das esferas autônomas. A Parte Geral do 
+CP dialoga com todo o direito penal, mas ela respeita as leis especiais, quando estas têm regra específica. 
+ 
+12. Lei Penal em Branco 
+ 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+12.1. Conceito 
+ 
+Franz Von Liszt falava bastante sobre esse tema em seu Tratado de Direito Penal. 
+✔ Franz Von Liszt dizia que as normas penais em branco são como “corpos errantes em busca de alma.” 
+ 
+Obs.: Toda norma penal incriminadora apresenta um preceito primário e um preceito secundário. 
+● Preceito primário: é a definição da conduta criminosa. 
+● Preceito secundário: é a pena cominada. 
+ 
+No Brasil, a norma penal em branco também é chamada de norma penal “cega” ou “aberta”. 
+Na norma penal em branco, o preceito secundário, em regra, é completo (a pena foi devidamente cominada pelo 
+legislador), mas o preceito primário precisa de complementação. 
+✔ O complemento do preceito primário pode ser uma lei ou ato administrativo. Neste último caso, não há 
+ofensa ao princípio da reserva legal. 
+ 
+Bloco 4 
+12.2. Espécies  
+ 
+ a) Homogênea ou lato sensu  
+É aquela em que o complemento tem a mesma natureza jurídica da norma a ser complementada. Em outros 
+termos, a lei penal é complementada por outra lei. 
+ 
+A lei penal em branco homogênea pode ser: 
+a.1) homovitelina: é aquela em que a norma penal e o seu complemento estão contidos no mesmo diploma 
+legislativo.  
+Exemplo: CP, art. 304 – crime de uso de documento falso. 
+ 
+CP, art. 304: “Fazer uso de qualquer dos papéis falsificados ou alterados, a que se referem os arts. 297 a 302: 
+Pena - a cominada à falsificação ou à alteração.”  
+ 
+✔ Neste caso, o art. 304 do Código Penal é complementado por outra norma do próprio Código Penal. 
+ 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+a.2) heterovitelina: é aquela em que a norma penal e o seu complemento estão contidos em diplomas legislativos 
+diversos. 
+Exemplo: crime de apropriação de tesouro. 
+ 
+CP, art. 169, parágrafo único, inc. I: “quem acha tesouro em prédio alheio e se apropria, no todo ou em parte, da 
+quota a que tem direito o proprietário do prédio”. 
+ 
+✔ Neste caso, a lei penal é complementada por outra lei. Questiona-se: Qual a origem dessa lei? Em regra, 
+trata-se de lei da União (que é quem legisla sobre o direito penal). Entretanto, excepcionalmente, ele 
+pode ter origem no estado ou município, desde que se trate de competência comum (ver art. 268 do CP 
+e Tema 1.246 de Repercussão Geral). 
+ 
+CP, art. 268: “Infringir determinação do poder público, destinada a impedir introdução ou propagação de doença 
+contagiosa: 
+Pena - detenção, de um mês a um ano, e multa. 
+Parágrafo único - A pena é aumentada de um terço, se o agente é funcionário da saúde pública ou exerce a 
+profissão de médico, farmacêutico, dentista ou enfermeiro.” 
+ 
+Tema 1246 - Constitucionalidade de complementação de norma penal em branco por ato normativo estadual ou 
+municipal, para aplicação do tipo de infração de medida sanitária preventiva (art. 268 do Código Penal). 
+ 
+b) Heterogênea, stricto sensu ou fragmentária  
+ 
+Neste caso, a norma penal é complementada por um ato administrativo.  
+Exemplo: decreto, portaria. 
+✔ Neste caso, o complemento tem natureza jurídica diversa da norma penal a ser complementada. 
+ 
+Questão: A lei penal em branco heterogênea viola o princípio da reserva legal?  
+Ela não viola o princípio da reserva legal, pois o conteúdo mínimo está descrito na lei e o ato administrativo é 
+mero complemento. 
+✔ Observação: quando se fala em taxatividade da lei penal, a lei penal deve descrever com precisão o 
+conteúdo mínimo da conduta criminosa. 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+Exemplo de norma penal heterogênea: crimes da lei de drogas. 
+Art. 33, caput, da Lei 11.343/2006: “Importar, exportar, remeter, preparar, produzir, fabricar, adquirir, vender, 
+expor à venda, oferecer, ter em depósito, transportar, trazer consigo, guardar, prescrever, ministrar, entregar a 
+consumo ou fornecer drogas, ainda que gratuitamente, sem autorização ou em desacordo com determinação 
+legal ou regulamentar”.  
+✔ Observação: no caso do exemplo citado, a relação de drogas é feita pela Portaria da ANVISA (Portaria 
+344/1998). 
+✔ A portaria é feita porque a relação de drogas é bastante grande. Além disso, ela é atualizada 
+constantemente. 
+ 
+Os crimes do estatuto do desarmamento são um outro exemplo de norma penal em branco heterogênea. Isso 
+porque as armas de fogo de uso permitido e de uso restrito mudam constantemente. 
+ 
+c) Ao avesso ou inversa  
+Na norma penal em branco ao avesso, o preceito primário é completo, mas o preceito secundário depende de 
+complementação. Em outras palavras, há o crime, mas falta a pena.  
+ 
+Exemplo de norma penal em branco ao avesso: crime de genocídio. 
+ 
+Observação: genocídio pode ser a matança generalizada, mas nem sempre o será. Pode haver genocídio sem 
+haver morte nenhuma. 
+Genocídio não é crime contra a vida, mesmo quando envolve a morte dolosa de pessoas. Genocídio é crime contra 
+a humanidade, contra a diversidade humana. Assim, é crime de competência da justiça comum (estadual ou 
+federal) e não é de competência do Tribunal do Júri. 
+ 
+Art. 1º da Lei 2.889/1956: “Art. 1º Quem, com a intenção de destruir, no todo ou em parte, grupo nacional, étnico, 
+racial ou religioso, como tal:  
+a) matar membros do grupo; 
+b) causar lesão grave à integridade física ou mental de membros do grupo; 
+c) submeter intencionalmente o grupo a condições de existência capazes de ocasionar-lhe a destruição física total 
+ou parcial; 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+d) adotar medidas destinadas a impedir os nascimentos no seio do grupo; (exemplo: realizar castração nos 
+membros de uma tribo). 
+e) efetuar a transferência forçada de crianças do grupo para outro grupo;  
+Será punido:  
+Com as penas do art. 121, § 2º, do Código Penal, no caso da letra a; 
+Com as penas do art. 129, § 2º, no caso da letra b;  
+Com as penas do art. 270, no caso da letra c;  
+Com as penas do art. 125, no caso da letra d;  
+Com as penas do art. 148, no caso da letra e;” 
+ 
+✔ Na norma penal em branco ao avesso, o complemento será obrigatoriamente uma lei, em respeito ao 
+princípio da reserva legal (“não há crime sem lei anterior que o defina, nem pena sem prévia cominação 
+legal”). 
+ 
+Bloco 5 
+d) De fundo constitucional  
+Norma penal em branco de fundo constitucional é aquela cujo complemento é uma norma da Constituição 
+Federal.  
+ 
+Exemplo:   
+Art. 121, § 2º, VII, do CP:  
+“Art. 121 - Matar alguém:   
+§ 2° Se o homicídio é cometido:  
+VII – contra autoridade ou agente descrito nos arts. 142 e 144 da Constituição Federal, integrantes do sistema 
+prisional e da Força Nacional de Segurança Pública, no exercício da função ou em decorrência dela, ou contra seu 
+cônjuge, companheiro ou parente consanguíneo até terceiro grau, em razão dessa condição.” 
+ 
+✔ O art. 121, §2º, VII do CP é complementado pelo art. 142 e pelo art. 144 da Constituição Federal. 
+ 
+ 
+e) Ao quadrado (necessita de dupla complementação) 
+A norma penal em branco ao quadrado é aquela em que o seu complemento depende de complementação. 
+ 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+Exemplo:  
+Art. 38 da Lei 9.605/1998: “Destruir ou danificar floresta considerada de preservação permanente, mesmo que 
+em formação, ou utilizá-la com infringência das normas de proteção”. 
+  
+Questão: O que é floresta de preservação permanente?  
+O complemento está no art. 6º da Lei nº 12.651/2012 (Código Florestal). 
+ 
+Art. 6º da Lei 12.651/2012: “Consideram-se, ainda, de preservação permanente, quando declaradas de interesse 
+social por ato do Chefe do Poder Executivo, as áreas cobertas com florestas ou outras formas de vegetação 
+destinadas a uma ou mais das seguintes finalidades.” 
+ 
+✔ Neste exemplo, uma norma da lei de crimes ambientais é complementada pelo Código Florestal e este, 
+por sua vez, é complementado por um ato do chefe do Poder Executivo. 
+ 
+ 
+LEI PENAL  
+ 
+1. Lei Penal no Tempo 
+ 
+1.1. Introdução 
+  
+Depois de entrar em vigor, a lei produz efeitos até ser revogada por outra lei. Em outras palavras, lei em vigência 
+só pode ser revogada por outra lei.  Trata-se do princípio da continuidade das leis. 
+ 
+Atenção: Toda lei pode ser revogada por outra lei. O costume, por mais arraigado que seja, não revoga lei. O 
+desuso também não revoga lei. 
+✔ Decisão judicial também não revoga lei. 
+ 
+1.2. Conflito de leis penais no tempo: Direito Penal intertemporal  
+O conflito ocorre quando uma nova lei entra em vigor, revogando a lei anterior. Trata-se de sucessão de leis penais 
+no tempo. 
+Esse conflito de leis penais no tempo é solucionado pelo Direito Penal Intertemporal.  
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+✔ Direito Penal intertemporal  é o conjunto de regras e princípios que solucionam o conflito de leis penais 
+no tempo.  
+● No conflito de leis no tempo, há uma regra geral: tempus regit actum (o tempo rege o ato). Aplica-se a lei 
+penal que estava em vigor na data em que o fato foi praticado.  
+● Exceção 1: retroatividade benéfica, que é direito fundamental do ser humano (art. 5º, XL, CF/1988). 
+Exceção 2: Ultratividade 
+ 
+1.3. Lei penal benéfica: retroatividade e ultratividade  
+A extratividade se subdivide em: retroatividade e ultratividade. 
+ 
+ A retroatividade é a aplicação da lei penal benéfica a fatos praticados antes da sua entrada em vigor. 
+ 
+A ultratividade é a aplicação da lei penal benéfica mesmo depois de revogada (aplicabilidade para o futuro), pois 
+o fato foi praticado enquanto ela estava em vigor.  
+  
+1.3.1. Espécies: abolitio criminis e novatio legis in mellius 
+ 
+A lei penal benéfica (gênero) pode ocorrer  em duas hipóteses: abolitio criminis e novatio legis in mellius. 
+ 
+a) Abolitio criminis  
+ Abolitio criminis é a nova lei que torna atípico o fato até então considerado criminoso. 
+ 
+A abolitio criminis depende de dois requisitos: 
+● revogação formal do tipo penal;  
+● supressão material do fato criminoso: o fato deixa de ter relevância para o direito penal, tanto para aquele 
+tipo penal revogado, como para o direito penal como um todo. (Exemplo: art. 240 do CP – antigo crime 
+de adultério). 
+O adultério deixou de ter relevância para o direito penal com a revogação do art. 240 do CP. 
+ 
+Atenção: às vezes, pode ocorrer a revogação formal do tipo penal e não ocorrer a supressão material do fato 
+criminoso. Nesse caso, não há abolitio criminis. 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+Exemplo: crime de atentado violento ao pudor, o qual constava no art. 214, CP (revogado pela Lei 12.015/2009). 
+O que era atentado violento ao pudor, atualmente, caracteriza o crime de estupro (CP, art. 213).  
+ 
+✔ Não houve abolitio criminis do atentado violento ao pudor. 
+ 
+Trata-se de manifestação do princípio da continuidade normativa ou da continuidade típico-normativa. Nesse 
+caso, ocorre um mero deslocamento geográfico do crime (transmutação topográfica do tipo penal). 
+ 
+CP, art. 2º, caput: “Ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em 
+virtude dela a execução e os efeitos penais da sentença condenatória”. 
+ 
+Natureza jurídica: abolitio criminis é causa de extinção da punibilidade (CP, art. 107, III).  
+A abolitio criminis, na verdade, é causa de exclusão da própria tipicidade do fato. Entretanto, como o fato foi 
+praticado e não é possível apagá-lo, o legislador elencou a abolitio criminis como causa extintiva da punibilidade. 
+Assim, o fato passa a ser atípico, mas como ele foi praticado, a lei retira do Estado o direito de punir o agente.  
+ 
+  
+ 

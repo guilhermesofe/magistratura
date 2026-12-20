@@ -1,0 +1,1519 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+INTENSIVO I 
+RENATO BRASILEIRO 
+DIREITO PROCESSUAL PENAL 
+AULA 17 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Tema: Provas IV 
+Sumário 
+• 
+8. Confissão 
+• 
+9. Prova Testemunhal. 
+• 
+10. Busca e Apreensão  
+• 
+11. Reconhecimento de pessoas e coisas. 
+ 
+Bloco 1 
+8. Confissão 
+Conceito: consiste na aceitação por parte do acusado da imputação da infração penal, quer perante a 
+autoridade policial, quer perante a autoridade judiciária. 
+ 
+8.1. Valor Probatório 
+A confissão não tem valor absoluto, ou seja, o valor probatório da confissão é relativo (sistema da persuasão 
+racional do juiz), sendo que seu conteúdo deve ser confrontado com os demais elementos probatórios do 
+processo. 
+Obs.: Ela não é a “rainha das provas”, como se acreditava atigamente. 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+CPP, art. 197: “O valor da confissão se aferirá pelos critérios adotados para os outros elementos de prova, e 
+para a sua apreciação o juiz deverá confrontá-la com as demais provas do processo, verificando se entre ela 
+e estas existe compatibilidade ou concordância.” 
+ 
+8.2. Espécies de confissão. 
+a) Confissão extrajudicial: é aquela feita fora do processo penal, seja perante a autoridade policial ou 
+perante o MP. Não há contraditório nem ampla defesa.  
+ 
+Teses fixadas no julgamento do AREsp 2.123.334/MG (3ª Seção, Rel. Min. Ribeiro Dantas, j. 20.06.2024, DJE 
+02.07.2024):  
+a. A confissão extrajudicial somente será admissível no processo judicial se feita formalmente e de maneira 
+documentada, dentro de um estabelecimento estatal público e oficial. Tais garantias não podem ser 
+renunciadas pelo interrogado e, se alguma delas não for cumprida, a prova será inadmissível. A 
+inadmissibilidade permanece mesmo que a acusação tente introduzir a confissão extrajudicial no processo por 
+outros meios de prova (como, por exemplo, o testemunho do policial que a colheu);  
+b. A confissão extrajudicial admissível pode servir apenas como meio de obtenção de provas, indicado à polícia 
+ou ao Ministério Público possíveis fontes de provas na investigação, mas não pode embasar a sentença 
+condenatória; 
+c. A confissão judicial, em princípio, é, obviamente, lícita. Todavia, para a condenação, apenas será 
+considerada a confissão que encontre algum sustento nas demais provas, tudo à luz do art. 197 do CPP; 
+ 
+✓ O STJ diferencia a Confissão extrajudicial da Confissão judicial, sendo que aquela não pode ser usada 
+pelo juiz para fundamentar a sentença condenatória. Ela serve como meio de obtenção de prova. 
+ 
+b) Confissão judicial: é a aquela feita durante o processo judicial, na presença do defensor e do órgão 
+ministerial. Ela tem um valor probatório maior do que a confissão extrajudicial. 
+ 
+ 
+“(...) 12.  A aplicação dessas teses fica restrita aos fatos ocorridos a partir do dia seguinte à publicação deste 
+acórdão no DJe. Modulação temporal necessária para preservar a segurança jurídica (art. 927, § 3º, do CPC). 
+13. Ainda que sejam eventualmente descumpridos seus requisitos de validade ou admissibilidade, qualquer 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+tipo de confissão (judicial ou extrajudicial, retratada ou não) confere ao réu o direito à atenuante respectiva 
+(art. 65, III, "d", do CP) em caso de condenação, mesmo que o juízo sentenciante não utilize a confissão como 
+um dos fundamentos da sentença. Orientação adotada pela Quinta Turma no julgamento do REsp 
+1.972.098/SC, de minha relatoria, em 14/6/2022, e seguida nos dois colegiados desde então”. (STJ, 3ª Seção, 
+AREsp 2.123.334/MG, Rel. Min. Ribeiro Dantas, j. 20.06.2024, DJE 02.07.2024) 
+ 
+c) Confissão explícita: trata-se de confissão feita de maneira evidente. O acusado confessa o fato 
+delituoso sem qualquer dubiedade. 
+ 
+d) Confissão implícita: ocorre quando o indivíduo paga uma indenização.  
+Exemplo: “A” atropela e mata uma pessoa. Diante disso, na esfera cível, “A” pague uma indenização. 
+Atenção: No processo penal, a confissão implícita não tem valor probatório e não é admitida no 
+processo penal. Toda confissão precisa ser explícita. 
+ 
+e) Confissão simples: ocorre quando o indivíduo confessa o fato delituoso, mas não invoca nenhuma 
+causa excludente de ilicitude ou de culpabilidade. 
+ 
+f) Confissão qualificada: é aquela em que o indivíduo confessa o fato delituoso, mas invoca uma causa 
+excludente de ilicitude ou de culpabilidade. Exemplo: “A” confessa ter matado “B”, mas alega legítima 
+defesa. 
+ 
+g) Confissão ficta: ocorre quando o acusado não contesta os fatos delituosos que lhe são imputados 
+(exemplo: revelia). Essa confissão não é aceita no direito processual penal, pois ela vem de encontro 
+ao princípio da presunção de inocência. 
+ 
+h) Confissão delatória (delação premiada): o indivíduo confessa o fato delituoso e, concomitantemente, 
+delata coautores e partícipes do crime. 
+ 
+8.3. Características da confissão 
+ 
+a) Ato personalíssimo: somente o acusado pode confessar o delito. Ninguém pode confessar o crime de outra 
+pessoa. Exemplo: o acusado não pode outorgar poderes para o advogado confessar em nome dele. 
+ 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+b) Ato livre e espontâneo: Quando alguém resolve confessar, ela deve fazer isso de modo espontâneo. Não 
+pode haver nenhum tipo de constrangimento (físico ou moral), sob pena de caracterização do crime de 
+tortura. 
+ 
+c) Ao retratável: o acusado pode se retratar da confissão. Exemplo: o indivíduo confessa diante da autoridade 
+policial e, em juízo, faz a retratação da confissão, ou seja, “volta atrás”. 
+ 
+d) Ato divisível: é possível confessar parte da imputação. Não há obrigatoriedade de confessar a integralidade 
+dos fatos.  
+ 
+CPP, art. 200: “A confissão será divisível e retratável, sem prejuízo do livre convencimento do juiz, fundado no 
+exame das provas em conjunto.” 
+ 
+8.4. Circunstância atenuante da confissão 
+Esse tema é estudado em Direito Penal. 
+ 
+CP, art. 65: “São circunstâncias que sempre atenuam a pena: 
+(...) 
+III – ter o agente: 
+(...) 
+d) Confessado espontaneamente, perante a autoridade, a autoria do crime; 
+(...)” 
+ 
+Súmula 545, STJ: "Quando a confissão for utilizada para a formação do convencimento do julgador, o réu fará 
+jus à atenuante prevista no art. 65, III, d, do Código Penal.” 
+ 
+Súmula n. 630 do STJ: “A incidência da atenuante da confissão espontânea no crime de tráfico ilícito de 
+entorpecentes exige o reconhecimento da traficância pelo acusado, não bastando a mera admissão da posse 
+ou da propriedade para uso próprio”. 
+ 
+Bloco 2 
+ 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+9. Prova Testemunhal. 
+ 
+9.1. Conceito de Testemunha. 
+É toda pessoa humana capaz de depor e estranha ao processo, chamada para declarar a respeito de fato 
+percebido por seus sentidos e relativos à causa.  
+ 
+A testemunha precisa ser uma pessoa humana.  
+A testemunha deve ser uma pessoa desinteressada, ou seja, alheia ao processo. Não pode, portanto, ser o 
+acusado ou o ofendido. 
+ 
+CPP, art. 202: “Toda pessoa poderá ser testemunha.” 
+ 
+Em regra, qualquer pessoa física pode ser testemunha no processo penal. 
+✓ Assim sendo, criança pode depor. 
+✓ Em relação às crianças, há o chamado depoimento sem dano, utilizado para casos de vítimas de abuso 
+sexual. Neste caso, o depoimento é concentrado em um único ato, realizado na fase investigatória e 
+tido como prova antecipada. 
+ 
+Obs.1: depoimento de policiais 
+Há 3 correntes sobre o tema: 
+1ª) O policial pode ser testemunha (seu depoimento tem valor probatório absoluto). Afirma que o depoimento 
+do policial deve ser sobrevalorizado, pois o policial goza de fé pública (corrente minoritária). 
+2ª) O depoimento não teria valor probatório. 
+Assim, tudo o que for dito por um policial precisa ser corroborado por outro meio de prova ou por terceiro. 
+Há alguns julgados do STJ nesse sentido. 
+3ª) A terceira corrente afirma que o depoimento de um policial deve ser valorado como qualquer outra prova 
+testemunhal (opinião do professor). 
+ 
+Informativo n. 847 do STJ (15 de abril de 2025): “O testemunho policial pode, sim, servir de prova em um 
+processo criminal, devendo, para tanto, ter seu conteúdo racionalmente valorado. (...) É importante esclarecer 
+que no processo penal não há que se defender extremos; nem de automática credibilidade, nem de 
+automática rejeição à palavra do policial. O testemunho policial pode, sim, servir de prova em um processo 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+criminal, devendo, para tanto, ter seu conteúdo racionalmente valorado. No presente processo, a versão dos 
+fatos apresentada pelos policiais, segundo a qual a arma e os projéteis pertenceriam ao paciente, foi 
+corroborada pelo pai do acusado. Por sua vez, a afirmação feita pelo genitor do réu de fato merece 
+credibilidade: a arma não seria dele, funcionário público de reputação ilibada, e sim de seu filho, quem já 
+ostenta outros crimes, conforme se verifica por sua folha de antecedentes, e quem teria motivos para, por 
+meio de uma negativa falsa oferecida em juízo, tentar se evadir de sua responsabilidade penal. (STJ, 6ª Turma, 
+HC 898.278-SP, Rel. Min. Rogerio Schietti Cruz, j. 08.04.2025).  
+ 
+9.2. Deveres das testemunhas.  
+ 
+a. Dever de depor.  
+Em regra, toda e qualquer pessoa tem a obrigação de depor.  
+ 
+Exceções: O art. 206, CPP, entretanto, destaca pessoas que podem se recusar a depor. 
+CPP, art. 206: “A testemunha não poderá eximir-se da obrigação de depor. Poderão, entretanto, recusar-se a 
+fazê-lo o ascendente ou descendente, o afim em linha reta, o cônjuge, ainda que desquitado, o irmão e o 
+pai, a mãe, ou o filho adotivo do acusado, salvo quando não for possível, por outro modo, obter-se ou 
+integrar-se a prova do fato e de suas circunstâncias.”  
+ 
+✓ As pessoas ligadas ao acusado por vínculo familiar podem depor, mas podem se recusar a depor, salvo 
+quando não for possível, por outro modo, obter-se ou integrar-se a prova do fato e de suas 
+circunstâncias. 
+✓ Nesses casos, as testemunhas serão informantes. 
+Exemplos: crime sexual praticado no interior do lar ou casos de violência doméstica. 
+ 
+Além dos familiares destacados no art. 206, CPP, estão proibidas de depor as pessoas elencadas no art. 207, 
+CPP: 
+ 
+CPP, art. 207: “São proibidas de depor as pessoas que, em razão de função, ministério, ofício ou profissão, 
+devam guardar segredo, salvo se, desobrigadas pela parte interessada, quiserem dar o seu testemunho.” 
+ 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+Exemplo: não é possível chamar um padre ou um advogado, na qualidade de testemunha, para depor sobre 
+fatos dos quais tomou conhecimento em razão do exercício de sua função.  
+ 
+O art. 207, CPP, traz uma ressalva: se as pessoas proibidas de prestar depoimento forem desobrigadas pela 
+parte interessada e quiserem dar o seu testemunho, elas poderão depor. 
+ 
+STJ: “Médico não pode acionar a polícia para investigar paciente que procurou atendimento médico-hospitalar 
+por ter praticado manobras abortivas, uma vez que se mostra como confidente necessário, estando proibido 
+de revelar segredo do qual tem conhecimento, bem como de depor a respeito do fato como testemunha. (STJ, 
+6ª Turma, Processo em segredo de justiça, Rel. Min. Sebastião Reis Júnior, j. 14.03.2023 – Informativo n. 767 
+do STJ).  
+ 
+➢ Quanto ao advogado, aplica-se o regramento específico, o qual prevê que ele pode se recusar a depor 
+ainda que seja autorizado ou solicitado pelo constituinte: 
+ 
+Lei n. 8.906/94, art. 7º: “São direitos do advogado: 
+(...) 
+XIX - recusar-se a depor como testemunha em processo no qual funcionou ou deva funcionar, ou sobre fato 
+relacionado com pessoa de quem seja ou foi advogado, mesmo quando autorizado ou solicitado pelo 
+constituinte, bem como sobre fato que constitua sigilo profissional;” 
+ 
+b. Dever de comparecimento.  
+Em regra, a testemunha intimada tem o dever de comparecimento (presencial ou remoto). 
+ 
+Exceções (art. 221, CPP): algumas autoridades têm a prerrogativa de serem ouvidas em locais previamente 
+ajustados. 
+CPP, art. 221: “O Presidente e o Vice-Presidente da República, os senadores e deputados federais, os ministros 
+de Estado, os governadores de Estados e Territórios, os secretários de Estado, os prefeitos do Distrito Federal 
+e dos Municípios, os deputados às Assembleias Legislativas Estaduais, os membros do Poder Judiciário, os 
+ministros e juízes dos Tribunais de Contas da União, dos Estados, do Distrito Federal, bem como os do Tribunal 
+Marítimo serão inquiridos em local, dia e hora previamente ajustados entre eles e o juiz.” 
+ 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+Tendo em vista a regra do art. 221 do CPP, o professor destaca que, muitas vezes, o acusado arrolava como 
+testemunhas deputado federal, senador, etc. Assim sendo, as pessoas arroladas combinavam o dia e o local 
+para a inquirição e não compareciam (de modo a postergar a instrução processual). 
+ 
+✓ Se ficar caracterizado o uso abusivo dessa prerrogativa, o juiz pode desconsiderá-la.  
+ 
+➢ Testemunha de fora da terra: é aquela que reside em outra comarca. Nesse caso, antigamente, havia 
+a necessidade de expedição de carta precatória e a testemunha era ouvida no juízo deprecado. 
+Atualmente, a inquirição é feita por videoconferência. 
+ 
+CPP, art. 222: “A testemunha que morar fora da jurisdição do juiz será inquirida pelo juiz do lugar de sua 
+residência, expedindo-se, para esse fim, carta precatória, com prazo razoável, intimadas as partes. 
+§1o A expedição da precatória não suspenderá a instrução criminal. 
+§2o Findo o prazo marcado, poderá realizar-se o julgamento, mas, a todo tempo, a precatória, uma vez 
+devolvida, será junta aos autos. 
+§ 3o Na hipótese prevista no caput deste artigo, a oitiva de testemunha poderá ser realizada por meio de 
+videoconferência ou outro recurso tecnológico de transmissão de sons e imagens em tempo real, permitida a 
+presença do defensor e podendo ser realizada, inclusive, durante a realização da audiência de instrução e 
+julgamento. 
+ 
+Observações importantes: 
+✓ Em caso de testemunha fora da terra, quando a carta precatória é expedida, as partes devem ser 
+intimadas. Se a parte não for intimada, haverá a nulidade relativa.  
+✓ Atenção: a intimação deve ocorrer quanto à expedição da precatória. As partes não precisam ser 
+intimadas quanto à data da audiência no juízo deprecado, segundo entendimento jurisprudencial. Isso 
+porque, se a parte foi intimada da expedição da carta precatória, é ônus dela diligenciar junto ao juízo 
+deprecado para tomar conhecimento da audiência. 
+ 
+Súmula n. 155 STF: “É relativa a nulidade do processo criminal por falta de intimação da expedição de 
+precatória para inquirição de testemunha”. 
+ 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+Súmula n. 273 do STJ: “Intimada a defesa da expedição da carta precatória, torna-se desnecessária a intimação 
+da data da audiência no juízo deprecado”.  
+ 
+O professor destaca que o disposto no art. 222, §3º do CPP praticamente se tornou uma regra. Atualmente, 
+são raríssimos os casos em que vemos uma carta precatória ser expedida. 
+“§ 3o Na hipótese prevista no caput deste artigo, a oitiva de testemunha poderá ser realizada por meio de 
+videoconferência ou outro recurso tecnológico de transmissão de sons e imagens em tempo real, permitida a 
+presença do defensor e podendo ser realizada, inclusive, durante a realização da audiência de instrução e 
+julgamento.” 
+ 
+A carta rogatória é aquela expedida para o exterior (para país que mantenha relações diplomáticas com o 
+Brasil). 
+ 
+CPP, art. 222-A: “As cartas rogatórias só serão expedidas se demonstrada previamente a sua 
+imprescindibilidade, arcando a parte requerente com os custos de envio.  (Lei 11.900/2009) 
+Parágrafo único.  Aplica-se às cartas rogatórias o disposto nos §§1º e 2º do art. 222 deste Código.” 
+ 
+Atenção ao art. 222-A do CPP: oitiva de testemunha no estrangeiro. 
+✓ Se a testemunha reside em outro país, a carta rogatória só será expedida se demonstrada previamente 
+a sua imprescindibilidade.  
+ 
+Bloco 3 
+ 
+c. Dever de prestar o compromisso de dizer a verdade.  
+O dever de prestar o compromisso é a regra. 
+ 
+CPP, art. 203: “A testemunha fará, sob palavra de honra, a promessa de dizer a verdade do que souber e Ihe 
+for perguntado, devendo declarar seu nome, sua idade, seu estado e sua residência, sua profissão, lugar onde 
+exerce sua atividade, se é parente, e em que grau, de alguma das partes, ou quais suas relações com qualquer 
+delas, e relatar o que souber, explicando sempre as razões de sua ciência ou as circunstâncias pelas quais 
+possa avaliar-se de sua credibilidade.” 
+ 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+Se a regra é o dever de prestar compromisso, há exceções (art. 208, CPP): 
+CPP, art. 208: “Não se deferirá o compromisso a que alude o art. 203 aos doentes e deficientes mentais e aos 
+menores de 14 (quatorze) anos, nem às pessoas a que se refere o art. 206.” 
+ 
+CPP, art. 206: “A testemunha não poderá eximir-se da obrigação de depor. Poderão, entretanto, recusar-se a 
+fazê-lo o ascendente ou descendente, o afim em linha reta, o cônjuge, ainda que desquitado, o irmão e o pai, 
+a mãe, ou o filho adotivo do acusado, salvo quando não for possível, por outro modo, obter-se ou integrar-se 
+a prova do fato e de suas circunstâncias.” 
+ 
+MP/GO 2024 (FGV) - José responde, em juízo, pela suposta prática do crime de estupro de vulnerável, que 
+teria sido perpetrado durante as festividades de réveillon, na presença de três pessoas, quais sejam: i. Caio, 
+que tem 13 anos de idade; ii. Matheus, que possui 17 anos de idade; e iii. Maria, genitora do acusado. 
+Buscando elucidar os fatos, o Ministério Pública requer a oitiva dos indivíduos, ora elencados, em sede judicial. 
+Nesse cenário, considerando as disposições do Código de Processo Penal, assinale a afirmativa correta. 
+(A) Caio e Matheus não poderão se eximir da obrigação de prestar depoimento, mas os dois não prestarão o 
+compromisso legal de dizer a verdade. Por sua vez, Maria poderá se recusar a depor, salvo quando não for 
+possível, por outro modo, obter-se ou integrar-se a prova do fato e de suas circunstâncias, hipótese em que 
+será ouvida sem prestar o compromisso legal de dizer a verdade. 
+(B) Caio e Matheus não poderão se eximir da obrigação de prestar depoimento, mas o primeiro não prestará 
+o compromisso legal de dizer a verdade. Por sua vez, Maria poderá se recusar a depor, salvo quando não for 
+possível, por outro modo, obter-se ou integrar-se a prova do fato e de suas circunstâncias, hipótese em que 
+será ouvida sem prestar o compromisso legal de dizer a verdade. 
+(C) Caio e Matheus estão proibidos de prestar depoimento. Por sua vez, Maria poderá se recusar a depor, 
+salvo quando não for possível, por outro modo, obter-se ou integrar-se a prova do fato e de suas 
+circunstâncias, hipótese em que será ouvida sem prestar o compromisso legal de dizer a verdade. 
+(D) Caio e Matheus não poderão se eximir da obrigação de prestar depoimento, sendo certo que os dois 
+prestarão o compromisso legal de dizer a verdade. Por sua vez, Maria 
+está proibida de prestar depoimento. 
+(E) Caio e Matheus estão proibidos de prestar depoimento. Por sua vez, Maria não poderá se recusar a depor, 
+mas não prestará o compromisso legal de dizer a verdade. 
+ 
+9.3. Espécies de testemunhas 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+a) Testemunhas numerárias: são as computadas para a aferição do número máximo de testemunhas 
+permitidas (procedimento comum ordinário: 8 testemunhas). São as testemunhas arroladas pelas partes  e 
+que prestam o compromisso legal de dizer a verdade. 
+b) Testemunhas extranumerárias: são as não computadas para a aferição do número máximo de testemunhas 
+legalmente permitidas.  
+As testemunhas extranumerárias são as testemunhas indicadas pelo juiz, as que não prestam o compromisso 
+legal (mesmo sendo arroladas pelas partes) e aquelas que nada sabem quanto ao fato delituoso. 
+ 
+CPP, art. 209: “O juiz, quando julgar necessário, poderá ouvir outras testemunhas, além das indicadas pelas 
+partes. 
+§1o  Se ao juiz parecer conveniente, serão ouvidas as pessoas a que as testemunhas se referirem. 
+§2o  Não será computada como testemunha a pessoa que nada souber que interesse à decisão da causa.” 
+ 
+c) Testemunha direta: é uma testemunha que depõe sobre fato que presenciou/visualizou diretamente. 
+ 
+d) Testemunha indireta: é aquela que depõe sobre fatos não presenciados. Ela ouve falar sobre o fato 
+delituoso.  
+ 
+e) Testemunha própria: é a que depõe sobre sobre a imputaçãoi constante na peça acusatória. 
+ 
+f) Testemunha imprópria, instrumentária ou fedatária: é a que depõe sobre a regularidade de um ato 
+processual/administrativo e não sobre o fato delituoso.  Exemplo: art. 304, §2º, CPP1. 
+ 
+g) Informante: informante é a pessoa ouvida que não presta o compromisso legal de dizer a verdade 
+(exemplos: familiares, menores de 14 anos).  
+ 
+h) Testemunha referida: é testemunha que, originariamente, não era conhecida, mas foi citada por outra 
+testemunha. 
+ 
+1 CPP, art. 304, §2º: “A falta de testemunhas da infração não impedirá o auto de prisão em flagrante; mas, 
+nesse caso, com o condutor, deverão assiná-lo pelo menos duas pessoas que hajam testemunhado a 
+apresentação do preso à autoridade.” 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+CPP, art. 209: “O juiz, quando julgar necessário, poderá ouvir outras testemunhas, além das indicadas pelas 
+partes. 
+§1o Se ao juiz parecer conveniente, serão ouvidas as pessoas a que as testemunhas se referirem. 
+§2o Não será computada como testemunha a pessoa que nada souber que interesse à decisão da causa.” 
+ 
+i) Depoimento ad perpetuam rei memoriam: está previsto no art. 225, CPP2. É espécie de prova antecipada.  
+Exemplo: a única testemunha do homicídio está no hospital à beira da morte. Neste caso, ela será ouvida 
+como testemunha antecipada. 
+ 
+j) Testemunha anônima: é a testemunha cuja qualificação não é revelada ao acusado.  
+ 
+k) Testemunha ausente: é aquela que não comparece pessoalmente em juízo para prestar o depoimento.  
+ 
+l) Testemunha remota: é aquela que é ouvida por videoconferência. 
+ 
+m) Testemunhas vulneráveis e depoimento sem dano: o professor ressalta que, muitas vezes, a oitiva 
+sucessiva da vítima acaba a sujeitando a um processo de revitimização que pode ser, inclusive, tão nocivo 
+quanto o próprio fato delituoso. 
+O depoimento sem dano (depoimento especial) ocorre quando a criança e/ou adolescente (atualmente 
+também se aplica à vítima de crime previsto na Lei Maria da Penha) são ouvidos em ambiente diferenciado e, 
+geralmente, por intermédio de psicólogo (principalmente no caso de crianças). A lei passou a prever que esse 
+depoimento será feito uma única vez e é prova antecipada. 
+ 
+Lei n. 13.431/17 
+“Art. 7o  Escuta especializada é o procedimento de entrevista sobre situação de violência com criança ou 
+adolescente perante órgão da rede de proteção, limitado o relato estritamente ao necessário para o 
+cumprimento de sua finalidade.  
+ 
+2 CPP, art. 225: “Se qualquer testemunha houver de ausentar-se, ou, por enfermidade ou por velhice, inspirar 
+receio de que ao tempo da instrução criminal já não exista, o juiz poderá, de ofício ou a requerimento de 
+qualquer das partes, tomar-lhe antecipadamente o depoimento.” 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+Art. 8o  Depoimento especial é o procedimento de oitiva de criança ou adolescente vítima ou testemunha de 
+violência perante autoridade policial ou judiciária.  
+Art. 9o  A criança ou o adolescente será resguardado de qualquer contato, ainda que visual, com o suposto 
+autor ou acusado, ou com outra pessoa que represente ameaça, coação ou constrangimento.  
+Art. 10.  A escuta especializada e o depoimento especial serão realizados em local apropriado e acolhedor, 
+com infraestrutura e espaço físico que garantam a privacidade da criança ou do adolescente vítima ou 
+testemunha de violência.  
+Art. 11.  O depoimento especial reger-se-á por protocolos e, sempre que possível, será realizado uma única 
+vez, em sede de produção antecipada de prova judicial, garantida a ampla defesa do investigado.  
+§ 1o  O depoimento especial seguirá o rito cautelar de antecipação de prova:  
+I - quando a criança ou o adolescente tiver menos de 7 (sete) anos;  
+II - em caso de violência sexual.  
+Art. 12.  O depoimento especial será colhido conforme o seguinte procedimento:  
+I - os profissionais especializados esclarecerão a criança ou o adolescente sobre a tomada do depoimento 
+especial, informando-lhe os seus direitos e os procedimentos a serem adotados e planejando sua participação, 
+sendo vedada a leitura da denúncia ou de outras peças processuais;  
+II - é assegurada à criança ou ao adolescente a livre narrativa sobre a situação de violência, podendo o 
+profissional especializado intervir quando necessário, utilizando técnicas que permitam a elucidação dos 
+fatos;  
+III - no curso do processo judicial, o depoimento especial será transmitido em tempo real para a sala de 
+audiência, preservado o sigilo;  
+IV - findo o procedimento previsto no inciso II deste artigo, o juiz, após consultar o Ministério Público, o 
+defensor e os assistentes técnicos, avaliará a pertinência de perguntas complementares, organizadas em 
+bloco;  
+V - o profissional especializado poderá adaptar as perguntas à linguagem de melhor compreensão da criança 
+ou do adolescente;  
+VI - o depoimento especial será gravado em áudio e vídeo.” 
+ 
+STJ: É justificável a antecipação de prova no caso de depoimento especial de adolescente vítima de possível 
+crime sexual - na forma da Lei n. 13.431/2017 - pela relevância da palavra da vítima em crimes dessa natureza 
+e na sua urgência pela falibilidade da memória de crianças e adolescentes. A controvérsia consiste em definir 
+se há nulidade na prova já produzida em depoimento especial de criança e adolescente, sob a justificativa de 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+falibilidade da memória do menor. No caso, verifica-se que a prova que se buscava afastar já foi produzida, 
+com a respectiva audiência realizada. A prova produzida se mostrou pertinente em relação ao caso concreto 
+(dois depoimentos especiais: de vítima, com apenas 14 anos de idade, de crime de natureza sexual 
+supostamente cometido pelo próprio padrasto e de testemunha que teria presenciado os fatos, com apenas 
+11 anos), foi devidamente requerida pela autoridade policial e deferida de forma fundamentada, tanto na sua 
+relevância (pela força probatória da palavra da vítima em crimes dessa natureza) e na sua urgência (pela 
+falibilidade da memória de crianças e adolescentes, em especial, quando repetidamente questionadas sobre 
+os fatos). Assim, tratava-se de prova essencial e irrepetível pela própria natureza. (STJ, 5ª Turma, Processo em 
+segredo de justiça, Rel. Min. Messod Azulay Neto, j. 06.03.2023, DJe 14.03.2023 – Informativo n. 767 do STJ).  
+ 
+9.4. Procedimento para a oitiva de testemunhas.  
+ 
+a. Substituição de Testemunha 
+• 
+No cotidiano processual, as partes, muitas vezes, arrolam testemunhas para, posteriormente, pedirem 
+a sua substituição. Essa é uma manobra procrastinatória e, por esse motivo, utiliza-se o CPC (analogia): 
+ 
+CPC, art. 451: “Depois de apresentado o rol de que tratam os §§4º e 5º do art. 357, a parte só pode substituir 
+a testemunha: 
+I – que falecer; 
+II – que, por enfermidade, não estiver em condições de depor; 
+III – que, tendo mudado de residência ou de local de trabalho, não for encontrada;” 
+ 
+b. Desistência da Oitiva de Testemunha 
+É possível desistir da oitiva de testemunha, desde que ainda não tenha sido iniciado o seu depoimento. 
+ 
+Enquanto não ocorrer o início do depoimento, as partes podem livremente desistir da oitiva de qualquer 
+testemunha, independentemente da concordância da parte contrária. 
+• 
+Obs.: Às vezes, o advogado de defesa arrola as mesmas testemunhas que a acusação. Neste caso, 
+muitas vezes, o advogado está pensando na possibilidade de o promotor desistir da oitiva e, 
+eventualmente, elas não serem ouvidas. 
+ 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+CPP, art. 401: “Na instrução poderão ser inquiridas até oito testemunhas arroladas pela acusação e oito pela 
+defesa. 
+(...) 
+§2º A parte poderá desistir da inquirição de qualquer das testemunhas arroladas, ressalvado o disposto no 
+art. 209 deste Código.” 
+ 
+CPP, art. 209: “O juiz, quando julgar necessário, poderá ouvir outras testemunhas, além das indicadas pelas 
+partes.” 
+ 
+Questão de concurso: 
+(MP/MG – Maio de 2018). Examine as alternativas abaixo, referentes à prova, assinalando a CORRETA: 
+a) Por força do princípio da comunhão da prova, a parte, para desistir da inquirição da testemunha que haja 
+arrolado, deverá obter a aquiescência da parte contrária; 
+b) As pessoas proibidas de depor em razão do dever de guardar segredo, se dispensadas pela parte a quem 
+isso interesse, estarão obrigadas a fazê-lo; 
+c) Embora não permita a lei interceptação de comunicações telefônicas para a investigação de crimes punidos 
+com detenção, os tribunais superiores admitem, com base na teoria do encontro fortuito, que aquela 
+legitimamente deferida seja empregada para subsidiar ação penal em crimes sujeitos a tal pena; 
+d) Ao Presidente e Vice-Presidente da República, presidentes da Câmara dos Deputados e Senado Federal e 
+aos Ministros do Supremo Tribunal Federal se permite, na condição de testemunhas, prestar depoimento por 
+escrito. 
+GABARITO: C 
+ 
+c. Contradita e arguição de parcialidade. 
+O professor destaca que, na prática forense, esses dois institutos acabam sendo bastante confundidos. 
+• 
+Os dois institutos (contradita e arguição de parcialidade) estão previstos no art. 214, CPP. 
+ 
+CPP, art. 214: “Antes de iniciado o depoimento, as partes poderão contraditar a testemunha ou arguir 
+circunstâncias ou defeitos, que a tornem suspeita de parcialidade, ou indigna de fé. O juiz fará consignar a 
+contradita ou arguição e a resposta da testemunha, mas só excluirá a testemunha ou não Ihe deferirá 
+compromisso nos casos previstos nos arts. 207 e 208.” 
+ 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+Diferenças: 
+Contraditar testemunha é impugnar o seu depoimento. Trata-se do ato de impedir que testemunha proibida 
+de depor seja ouvida.  
+Exemplo: o MP contradita testemunha que é médica e tomou conhecimento dos fatos na condição de 
+profissional. 
+Na contradita, a parte quer que a testemunha seja excluída, ou seja, ela não será ouvida. 
+ 
+A arguição de parcialidade tem como objetivo arguir alguma circunstância/fato que levante dúvida sobre a 
+imparcialidade da testemunha.  
+Exemplo: a testemunha é amiga íntima do acusado. Nesse caso, a testemunha é ouvida, mas o juiz fica ciente 
+de todas as circunstâncias que colocam em dúvida a sua imparcialidade. 
+ 
+Bloco 4 
+d. Retirada do acusado da sala de audiências 
+Por conta da ampla defesa, o acusado tem direito à autodefesa. Dentro da autodefesa, há o direito de 
+presença. 
+• 
+O direito de presença do acusado deve ser respeitado, mas não é direito absoluto. 
+ 
+Se a presença do réu causa temor ou constrangimento, o acusado será retirado da sala de audiências. 
+ 
+CPP, art. 217:“Se o juiz verificar que a presença do réu poderá causar humilhação, temor, ou sério 
+constrangimento à testemunha ou ao ofendido, de modo que prejudique a verdade do depoimento, fará a 
+inquirição por videoconferência e, somente na impossibilidade dessa forma, determinará a retirada do réu, 
+prosseguindo na inquirição, com a presença do seu defensor. (Redação dada pela Lei nº 11.690, de 2008) (...) 
+Parágrafo único. A adoção de qualquer das medidas previstas no caput deste artigo deverá constar do termo, 
+assim como os motivos que a determinaram.” (Incluído pela Lei nº 11.690, de 2008) 
+ 
+e. Método de colheita do depoimento 
+Até 2008, o sistema utilizado era o presidencialista: o juiz perguntava primeiro e as perguntas eram feitas por 
+intermédio do juiz. 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+• 
+Esse sistema fazia com que, muitas vezes, o juiz alterasse o conteúdo da pergunta feita pelas partes. 
+Além disso, esse procedimento causava atraso no ato e dava certo tempo para que o depoente 
+elaborasse a sua resposta. 
+ 
+CPP - Antiga redação do art. 212.  “As perguntas das partes serão requeridas ao juiz, que as formulará à 
+testemunha. O juiz não poderá recusar as perguntas da parte, salvo se não tiverem relação com o processo 
+ou importarem repetição de outra já respondida.” 
+ 
+Depois da reforma processual de 2008, o CPP passou a tratar dessa temática com o exame direto e cruzado 
+(cross examination). 
+Com a alteração do art. 212, CPP, as partes fazem as perguntas primeiro à testemunha e elas são feitas de 
+modo direto. 
+• 
+Obs.: A parte que arrolou a testemunha é a primeira a perguntar. Posteriormente, é a parte contrária 
+que fará as perguntas. Por fim, o juiz pode complementar a inquirição. 
+ 
+CPP, art. 212: “As perguntas serão formuladas pelas partes diretamente à testemunha, não admitindo o juiz 
+aquelas que puderem induzir a resposta, não tiverem relação com a causa ou importarem na repetição de 
+outra já respondida. (Redação dada pela Lei nº 11.690, de 2008) 
+Parágrafo único.  Sobre os pontos não esclarecidos, o juiz poderá complementar a inquirição”. (Incluído pela 
+Lei nº 11.690, de 2008) 
+ 
+Atenção: no plenário do júri, o juiz-presidente é quem faz as perguntas primeiro. 
+CPP, art. 473: “Prestado o compromisso pelos jurados, será iniciada a instrução plenária quando o juiz 
+presidente, o Ministério Público, o assistente, o querelante e o defensor do acusado tomarão, sucessiva e 
+diretamente, as declarações do ofendido, se possível, e inquirirão as testemunhas arroladas pela acusação. 
+(Redação dada pela Lei nº 11.689, de 2008) 
+§ 1º  Para a inquirição das testemunhas arroladas pela defesa, o defensor do acusado formulará as perguntas 
+antes do Ministério Público e do assistente, mantidos no mais a ordem e os critérios estabelecidos neste 
+artigo.” 
+(Incluído pela Lei nº 11.689, de 2008) 
+ 
+Obs. 1: consequências decorrentes da inobservância do art. 212 do CPP: 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+• 
+A inobservância do art. 212 do CPP é causa de nulidade relativa. 
+ 
+STF: “(...) A magistrada que não observa o procedimento legal referente à oitiva das testemunhas durante a 
+audiência de instrução e julgamento, fazendo suas perguntas em primeiro lugar para, somente depois, 
+permitir que as partes inquiram as testemunhas, incorre em vício sujeito à sanção de nulidade relativa, que 
+deve ser arguido oportunamente, ou seja, na fase das alegações finais, o que não ocorreu. O princípio do pas 
+de nullité sans grief exige, sempre que possível, a demonstração de prejuízo concreto pela parte que suscita 
+o vício. Precedentes. Prejuízo não demonstrado pela defesa. Ordem denegada”. (STF, 1ª Turma, HC 
+103.525/PE, Rel. Min. Cármen Lúcia, j. 03/08/2010, Dje 159 26/08/2010). 
+ 
+Obs. 2: Testemunha do Juízo. 
+• 
+Quando se tratar de testemunha do juízo, se foi o próprio juiz quem arrolou a pessoa, é o próprio juiz 
+que pergunta primeiro. 
+ 
+CPP, art. 209: “O juiz, quando julgar necessário, poderá ouvir outras testemunhas, além das indicadas pelas 
+partes.” 
+(...) 
+ 
+Obs. 3: Procedimento a ser adotado pelo juiz em relação ao art. 212 do CPP nas hipóteses em que o 
+Promotor de Justiça não comparecer à audiência destinada à oitiva das testemunhas de acusação; 
+Se o promotor estiver ausente, o juiz pode fazer as perguntas à testemunha da acusação? 
+1ª Corrente: Não pode fazer perguntas. 
+2ª Corrente: O juiz pode fazer perguntas. 
+ 
+Obs. 4: Processo penal militar 
+No processo penal militar, aplicam-se as regras do art. 212? Não. Há regra especial. 
+ 
+CPPM 
+Art. 418. As testemunhas serão inquiridas pelo auditor e, por intermédio deste, pelos juízes militares, 
+procurador, assistente e advogados. Às testemunhas arroladas pelo procurador, o advogado formulará 
+perguntas por último. Da mesma forma o procurador, às indicadas pela defesa.  
+ 
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+f. Inversão da Ordem da Oitiva de Testemunha. 
+Em regra, a inversão da ordem de oitiva de testemunha não é possível. 
+ 
+CPP, art. 400: “Na audiência de instrução e julgamento, a ser realizada no prazo máximo de 60 (sessenta) dias, 
+proceder-se-á à tomada de declarações do ofendido, à inquirição das testemunhas arroladas pela acusação e 
+pela defesa, nesta ordem, ressalvado o disposto no art. 222 deste Código, bem como aos esclarecimentos dos 
+peritos, às acareações e ao reconhecimento de pessoas e coisas, interrogando-se, em seguida, o acusado.” 
+ 
+CPP, art. 222: “A testemunha que morar fora da jurisdição do juiz será inquirida pelo juiz do lugar de sua 
+residência, expedindo-se, para esse fim, carta precatória, com prazo razoável, intimadas as partes.” 
+• 
+Se ocorrer a inversão da ordem de oitivas de testemunhas, ocorrerá a nulidade relativa, ou seja, é 
+necessário comprovar o prejuízo do ato. 
+ 
+Exceções: 
+• 
+Carta precatória ou rogatória: se houver a expedição dessas cartas, em tese, é possível que a 
+testemunha de defesa seja ouvida antes da acusação. 
+• 
+Concordância da defesa: se a parte aquiesce (defesa) com a inversão da oitiva, não há que se falar em 
+nulidade.  
+ 
+Obs. 1: precedência de policiais para serem ouvidos em audiências na qualidade de testemunhas; 
+✓ Lei 14.735/2023 – art. 30 
+✓ Lei 14.751/2023 – art. 18, XXX 
+Essas leis passaram a dar aos policiais a precedência para serem ouvidos em audiências na qualidade de 
+testemunhas. 
+ 
+10. Busca e Apreensão  
+ 
+10.1. Distinção entre busca e apreensão 
+Busca e apreensão são conceitos distintos.  
+✓ A busca é uma diligência que visa à localização de coisas ou pessoas. Exemplo: busca pessoal. 
+✓ A apreensão é uma medida de constrição por meio da qual determinado objeto e/ou determinada 
+pessoa passarão a ficar sob a custódia do Estado. 
+
+ 
+ 
+20 
+www.g7juridico.com.br 
+ 
+Pode haver busca sem apreensão e pode haver apreensão que não tenha sido precedida de busca. 
+ 
+10.2. Objeto 
+O objeto da busca pode ser pessoa ou coisa. 
+ 
+CPP, art. 240: “A busca será domiciliar ou pessoal. 
+§ 1º  Proceder-se-á à busca domiciliar, quando fundadas razões a autorizarem, para: 
+a) prender criminosos; 
+b) apreender coisas achadas ou obtidas por meios criminosos; 
+c) apreender instrumentos de falsificação ou de contrafação e objetos falsificados ou contrafeitos; 
+d) apreender armas e munições, instrumentos utilizados na prática de crime ou destinados a fim delituoso;  
+e) descobrir objetos necessários à prova de infração ou à defesa do réu; 
+f) apreender cartas, abertas ou não, destinadas ao acusado ou em seu poder, quando haja suspeita de que o 
+conhecimento do seu conteúdo possa ser útil à elucidação do fato; 
+g) apreender pessoas vítimas de crimes; 
+h) colher qualquer elemento de convicção. 
+§ 2º Proceder-se-á à busca pessoal quando houver fundada suspeita de que alguém oculte consigo arma 
+proibida ou objetos mencionados nas letras b a f e letra h do parágrafo anterior.” 
+ 
+Obs. 1: (in) constitucionalidade da apreensão de cartas:  
+Há quem discuta se a apreensão das cartas (art. 204, §1º, “f”) viola ou não sigilo de correspondência previsto 
+no art. 5º, XII da CF. 
+✓ O sigilo de correspondência não tem natureza absoluta, como qualquer outro direito. 
+ 
+STF: “(...) A administração penitenciária, com fundamento em razões de segurança pública, de disciplina 
+prisional ou de preservação da ordem jurídica, pode, sempre excepcionalmente, e desde que respeitada a 
+norma inscrita no art. 41, parágrafo único, da Lei n. 7.210/84, proceder à interceptação da correspondência 
+remetida pelos sentenciados, eis que a cláusula tutelar da inviolabilidade do sigilo epistolar não pode constituir 
+instrumento de salvaguarda de práticas ilícitas. (...)”. (STF, 1ª Turma, HC 70.814/SP, Rel. Min. Celso de Mello, 
+j. 01º/03/1994, DJ 24/06/1994). 
+ 
+
+ 
+ 
+21 
+www.g7juridico.com.br 
+10.3. Espécies de busca. 
+a) Pessoal: é toda a busca que não é domiciliar. Será a busca feita em pessoa, em veículo etc. 
+ 
+b) Domiciliar: será toda busca que tiver que ser realizada em uma casa. 
+✓ A busca domiciliar sujeita-se à cláusula de reserva de jurisdição. 
+ 
+c) Exploratória: visa à instalação de dispositivos eletrônicos para captação ambiental. 
+✓ STF, Inq 2424 
+ 
+Bloco 5 
+ 
+10.4. Busca pessoal.  
+ 
+a) busca pessoal por razões de segurança: é busca de natureza contratual e não interessa ao direito processual 
+penal. É 
+Essa busca independe de fundada suspeita. Não depende de autorização judicial. 
+Exemplo: busca pessoal feita em boates, aeroportos etc. 
+ 
+b) busca pessoal de natureza processual penal: é aquela realizada por ocasião de um possível ilícito penal. 
+Essa busca depende de fundada suspeita. Ela depende de autorização judicial. 
+ 
+CPP, art. 244: “A busca pessoal independerá de mandado, no caso de prisão ou quando houver fundada 
+suspeita de que a pessoa esteja na posse de arma proibida ou de objetos ou papéis que constituam corpo de 
+delito, ou quando a medida for determinada no curso de busca domiciliar.” 
+ 
+✓ No momento da prisão em flagrante, o indivíduo sempre é alvo de busca pessoal. 
+✓ Na busca domiciliar, o indivíduo sofre busca pessoal. 
+ 
+Uma mera intuição ou parâmetros subjetivos não são suficientes para caracterizar a fundada suspeita. São 
+necessários elementos subjetivos concretos (anteriores à busca). 
+ 
+
+ 
+ 
+22 
+www.g7juridico.com.br 
+STF: “(...) A busca pessoal independente de mandado judicial deve estar fundada em elementos indiciários 
+objetivos de que a pessoa esteja na posse de arma proibida ou de objetos ou papéis que constituam corpo de 
+delito, não sendo lícita a realização da medida com base na raça, sexo, orientação sexual, cor da pele ou 
+aparência física". (STF, Pleno, HC 208.240-SP, Rel. Min. Edson Fachin, j. 11.04.2024).  
+ 
+STF: “(...) A fundada suspeita prevista no art. 244 do CPP não pode fundar-se em parâmetros unicamente 
+subjetivos, exigindo elementos concretos que indiquem a necessidade da revista, em face do 
+constrangimento que causa. Ausência, no caso, de elementos dessa natureza, que não se pode ter por 
+configurados na alegação de que trajava, o paciente, um ‘blusão’ suscetível de esconder uma arma, sob risco 
+de referendo a condutas arbitrárias ofensivas a direitos e garantias individuais e caracterizadoras de abuso de 
+poder”. (STF, 1ª Turma, HC 81.305/GO, Rel. Min. Ilmar Galvão, DJ 22/02/2002 p. 35). 
+ 
+STF: “(...) Havendo fundada suspeita de que a pessoa esteja na posse de objetos ou papéis que constituam 
+corpo de delito, como no caso, a busca em veículo, a qual é equiparada à busca pessoal, independerá da 
+existência de mandado judicial para a sua realização. Ordem denegada”. (STF, 2ª Turma, RHC 117.767/DF, Rel. 
+Min. Teori Zavascki, j. 11/10/2016). 
+ 
+STJ: “(...) Nos termos da orientação desta Corte Superior e do art. 240, § 2.º, do Código de Processo Penal, a 
+busca veicular, que é equiparada à busca pessoal, não necessita de prévia autorização judicial quando houver 
+fundadas suspeitas de possível delito, o que não se verificou no caso concreto. Na espécie, a busca no veículo 
+não foi justificada pela autoridade policial e o Tribunal de origem limitou-se a afirmar que "os denunciados 
+trafegavam durante o fim da madrugada (por volta das 05h20rn), o que podia indicar que premeditadamente 
+aproveitavam-se daquele horário". Assim, constata-se a ilicitude das provas colhidas, conforme o art. 157 do 
+Código de Processo Penal. (...)”. (STJ, AgRg no HC 530.167-SP, Rel. Min. Laurita Vaz, j. 02.03.2021, DJe 
+11.03.2021).  
+ 
+Obs.1: (In)suficiência do nervosismo do averiguado de modo a caracterizar a ”fundada suspeita” para fins 
+de busca pessoal. 
+ 
+STJ: “(...) A percepção do nervosismo do averiguado por parte de agentes é dotada de excesso de subjetivismo 
+e, por isso, não é suficiente para caracterizar a fundada suspeita para fins de busca pessoal. (...) a execução da 
+busca pessoal sem mandado, como medida autônoma, depende da presença de fundada suspeita da posse 
+
+ 
+ 
+23 
+www.g7juridico.com.br 
+de objetos que constituam corpo de delito. Para tanto, ressalto que "não é suficiente, está claro, a mera 
+conjectura ou desconfiança sobre tal posse, mas a suspeita amparada por circunstâncias objetivas que 
+permitam uma grave probabilidade de que sejam encontradas as coisas mencionadas pela lei". Ocorre que, 
+no caso dos autos, a busca pessoal realizada pelos policiais foi justificada apenas com base no fato de que o 
+Acusado, que estava em local conhecido como ponto de venda drogas, ao avistar a viatura policial, 
+demonstrou nervosismo. No entanto, a percepção de nervosismo por parte do agente policial - ainda que 
+posteriormente confirmada pela apreensão de objetos ilícitos - é dotada de excesso de subjetivismo e, por 
+isso, não é suficiente para caracterizar a fundada suspeita, que exige mais do que mera desconfiança por parte 
+dos agentes públicos. (REsp 1961459/SP, Rel. Ministra LAURITA VAZ, SEXTA TURMA, julgado em 05/04/2022, 
+DJe 08/04/2022 – Informativo 732 do STJ). 
+ 
+Obs. 2: Fuga do indivíduo ao visualizar a guarnição policial e (im) possibilidade de realização e busca pessoal;  
+“Em decisão monocrática proferida pelo Min. Antônio Saldanha Palheiro no HC 811.634 (29.03.2023), 
+envolvendo a apreensão de 103 porções de crack, com massa bruta de 6,6g e 17 porções de cocaína, com 
+massa bruta de 8,5g, concluiu-se que a busca seria manifestamente ilegal, pois os policiais realizaram a busca 
+pessoal com lastro na fuga do agente após a visualização da guarnição policial” 
+ 
+STF: No julgamento do RE 1.491.517 AgR-Edv (Rel. Min. Cármen Lúcia, j. 11.10.2024), o Plenário deixou 
+assentado que a fuga do agente para o interior da residência ao visualizar os policiais legitima o ingresso na 
+casa para a realização da busca pessoal e familiar. Com raciocínio semelhante, em voto-vista proferido pelo 
+Min. Alexandre de Moraes no julgamento do HC 168.788/SP (Rel. Min. Alexandre de Moraes, j. 1º.03.2024), 
+sua Excelência concluiu que não há ilegalidade na ação de policiais militares que – amparada em fundadas 
+razões sobre a existência de flagrante do crime de tráfico de drogas na modalidade “ter em depósito” – 
+ingressam, sem mandado judicial, no domicílio daquele que corre, em atitude suspeita, para o interior de sua 
+residência ao notar a aproximação da viatura policial. 
+ 
+STJ: “Fugir correndo repentinamente ao avistar uma guarnição policial configura fundada suspeita a autorizar 
+busca pessoal em via pública, mas a prova desse motivo, cujo ônus é do Estado, por ser usualmente amparada 
+apenas na palavra dos policiais, deve ser submetida a especial escrutínio, o que implica rechaçar narrativas 
+inverossímeis, incoerentes ou infirmadas por outros elementos dos autos”. (STJ, 3ª Seção, HC 877.943/MS, 
+Rel. Min. Rogerio Schietti Cruz, j. 18.04.2024, DJe 15.05.2024). 
+ 
+
+ 
+ 
+24 
+www.g7juridico.com.br 
+Obs. 3: Perfilamento racial;  
+STF: “(...)  A busca pessoal independente de mandado judicial deve estar fundada em elementos indiciários 
+objetivos de que a pessoa esteja na posse de arma proibida ou de objetos ou papéis que constituam corpo de 
+delito, não sendo lícita a realização da medida com base na raça, sexo, orientação sexual, cor da pele ou 
+aparência física”. (STF, Pleno, HC 208.240/SP, Rel. Min. Edson Fachin, j. 11.04.2024). 
+ 
+10.4.1. Revista íntima em presídios.  
+Drogas, celulares e armas são introduzidas diariamente em presídios e isso, muitas vezes, é feito por mulheres 
+que se utilizam da cavidade vaginal. 
+ 
+Teses de Repercussão Geral fixadas no tema n. 998 (Paradigma: STF, Pleno, ARE 959.620, Rel. Min. Edson 
+Fachin, j. 02.04.2025): 
+1. Em visitas sociais nos presídios ou estabelecimentos de segregação é inadmissível a revista íntima vexatória 
+com o desnudamento de visitantes ou exames invasivos com finalidade de causar humilhação. A prova obtida 
+por esse tipo de revista é ilícita, salvo decisões judiciais em cada caso concreto. A presente decisão tem efeitos 
+prospectivos a partir da publicação da ata do julgamento. 
+2. A autoridade administrativa, de forma fundamentada e por escrito, tem o poder de não permitir a visita 
+diante da presença de indício robusto de ser a pessoa visitante portadora de qualquer item corporal oculto ou 
+sonegado, especialmente de material proibido, como produtos ilegais, drogas ou objetos perigosos. São 
+considerados robustos indícios embasados em elementos tangíveis e verificáveis, como informações prévias 
+de inteligência, denúncias, e comportamentos suspeitos. 
+3. Confere-se o prazo de 24 meses, a contar da data deste julgamento, para aquisição e instalação de 
+equipamentos como scanners corporais, esteiras de raio X e portais detectores de metais em todos os 
+estabelecimentos penais. 
+4. Fica determinado ao Ministério da Justiça e da Segurança Pública e aos Estados que, por meio dos recursos 
+do Fundo Penitenciário Nacional e do Fundo Nacional de Segurança Pública, promovam a aquisição ou locação, 
+e distribuição de scanners corporais para as unidades prisionais, em conformidade com sua atribuição de 
+coordenação nacional da política penitenciária, assegurando a proteção dos servidores, a integridade dos 
+detentos e a dignidade dos visitantes, prevenindo práticas abusivas e ilícitas, sem interferir na autonomia dos 
+entes federativos, e garantindo a aplicação uniforme das diretrizes de segurança penitenciária no país. 
+
+ 
+ 
+25 
+www.g7juridico.com.br 
+5. Devem os entes federados, no âmbito de suas atribuições, garantir que a aquisição ou locação de scanners 
+corporais para as unidades prisionais, esteja contemplada no respectivo planejamento administrativo e 
+orçamento, com total prioridade na aplicação dos recursos. 
+6. Excepcionalmente, na impossibilidade ou inefetividade de utilização do scanner corporal, esteira de raio-x, 
+portais detectores de metais, a revista íntima para ingresso em estabelecimentos prisionais, diante de indícios 
+robustos de suspeitas, tangíveis e verificáveis, deverá ser motivada para cada caso específico e dependerá da 
+plena concordância do visitante, vedada, em qualquer circunstância, a execução da revista como forma de 
+humilhação e de exposição vexatória; deve ser realizada em local adequado, exclusivo para tal verificação, e 
+apenas em pessoas maiores e que possam emitir consentimento válido por si ou por meio de seu 
+representante legal, de acordo com protocolos gerais e nacionais preestabelecidos e por pessoas do mesmo 
+gênero do visitante, preferencialmente por profissionais de saúde, nas hipóteses de desnudamento e exames 
+invasivos. 
+(i) O excesso ou o abuso da realização da revista íntima acarretarão responsabilidade do agente público ou do 
+profissional de saúde habilitado e ilicitude de eventual prova obtida. 
+(ii) Caso não haja concordância do visitante, a autoridade administrativa poderá, de forma fundamentada e 
+por escrito, impedir a realização da visita. 
+(iii) O procedimento de revista em criança, adolescente ou pessoa com deficiência intelectual que não possa 
+emitir consentimento válido será substituído pela revista invertida, direcionada à pessoa a ser visitada. 
+ 
+10.5. Busca domiciliar.  
+Busca domiciliar é aquela feita em uma casa. 
+ 
+a) Inviolabilidade domiciliar: 
+CF, art. 5º, XI: “a casa é asilo inviolável do indivíduo, ninguém nela podendo penetrar sem o consentimento 
+do morador, salvo em caso de flagrante delito ou desastre, ou para prestar socorro, ou, durante o dia, por 
+determinação judicial;” 
+ 
+Em regra, para entrar na casa de alguém é necessária autorização judicial. O domicílio está diretamente ligado 
+à proteção da intimidade do indivíduo e de sua vida privada. 
+A busca domiciliar está sujeita à cláusula de reserva de jurisdição. Assim sendo, em regra, é necessária uma 
+autorização judicial prévia para ingressar em domicílio (há 4 exceções na CF). 
+✓ Atenção: MP, autoridades policiais e CPI não podem determinar busca domiciliar. 
+
+ 
+ 
+26 
+www.g7juridico.com.br 
+ 
+STF: “(...) Sem que ocorra qualquer das situações excepcionais taxativamente previstas no texto constitucional 
+(art. 5º, XI), nenhum agente público, ainda que vinculado à administração tributária do Estado, poderá, contra 
+a vontade de quem de direito (“invito domino”), ingressar, durante o dia, sem mandado judicial, em espaço 
+privado não aberto ao público onde alguém exerce sua atividade profissional, sob pena de a prova resultante 
+da diligência de busca e apreensão assim executada reputar-se inadmissível, porque impregnada de ilicitude 
+material. (...) O atributo da auto-executoriedade dos atos administrativos, que traduz expressão 
+concretizadora do “privilège du préalable”, não prevalece sobre a garantia constitucional da inviolabilidade 
+domiciliar, ainda que se cuide de atividade exercida pelo Poder Público em sede de fiscalização tributária. 
+(...)”. (STF, 2ª Turma, HC 103.325/RJ, Rel. Min. Celso de Mello, j. 03/04/2012).  
+ 
+Obs.1: (Im)possibilidade de aproveitamento de mandado de prisão para fins de busca domiciliar 
+O professor destaca que, geralmente, quando um mandado de prisão é expedido, o juiz, por cautela, já 
+acrescenta a possibilidade de as autoridades ingressarem em juízo. Entretanto, a questão que se coloca é: se 
+a autoridade policial tiver em mãos apenas o mandado de prisão, este, por si só, autoriza a busca domiciliar? 
+Não. O mandado de prisão autoriza que a pessoa seja recolhida, mas não que sua casa seja devassada. 
+ 
+STJ: “(...) Admitir a entrada na residência especificamente para efetuar uma prisão não significa conceder um 
+salvo-conduto para que todo o seu interior seja vasculhado indistintamente, em verdadeira pesca probatória 
+(fishing expedition), sob pena de nulidade das provas colhidas por desvio de finalidade”. (STJ, 6ª Turma, HC 
+663.055-MT, Rel. Min. Rogerio Schietti Cruz, j. 22.03.2022 – divulgado no Informativo n. 731, de 4 de abril de 
+2022).  
+ 
+Obs.2: (Im)possibilidade de expedição de mandado de busca domiciliar de ofício pela autoridade judiciária. 
+ 
+CPC, art. 242: “A busca poderá ser determinada de ofício ou a requerimento de qualquer das partes.” 
+ 
+A despeito do que dispõe o art. 242 do CPP, a doutrina entende que a busca domiciliar não pode ser 
+determinada de ofício pelo juiz e isso ocorre pela nova disciplina que foi dada ao CPP no tocante às medidas 
+cautelares pessoais. (art. 282, §§2º e 4º). Houve a revogação tácita do art. 242 do CPP. 
+ 
+Obs.3: (im) possibilidade de expedição de mandados de busca genéricos;  
+
+ 
+ 
+27 
+www.g7juridico.com.br 
+Quando o juiz expede um mandado de busca, ele individualiza o local que será objeto do ato. 
+ 
+CPP, art. 243: “O mandado de busca deverá: 
+I – indicar, o mais precisamente possível, a casa em que será realizada a diligência e o nome do respectivo 
+proprietário ou morador; ou, no caso de busca pessoal, o nome da pessoa que terá de sofrê-la ou os sinais 
+que a identifiquem; 
+II – mencionar o motivo e os fins da diligência; 
+III – ser subscrito pelo escrivão e assinado pela autoridade que o fizer expedir. 
+§1º Se houver ordem de prisão, constará do próprio texto do mandado de busca. 
+§2º Não será permitida a apreensão de documento em poder do defensor do acusado, salvo quando constituir 
+elemento do corpo de delito.” 
+ 
+“Em caso concreto versando sobre a apuração de crimes praticados em comunidades de favelas, concluiu a 6ª 
+Turma do STJ (AgRg no HC 435.934/RJ, Rel. Min. Sebastião Reis Júnior, j. 05/11/2019, DJe 20/11/2019) ser 
+nula a decisão que havia decretado a medida de busca e apreensão coletiva, genérica e indiscriminada para a 
+entrada da polícia em qualquer residência. Isso porque a ausência de individualização das medidas de 
+apreensão estaria em rota de colisão com diversos dispositivos legais, dentre eles os arts. 240, 242, 244, 245, 
+248 e 249 do CPP, além do art. 5º, XI, da CF.” 
+ 
+Obs. 4: (Im) possibilidade de expedição de mandados de busca itinerantes.  
+STJ: “(...) O caráter itinerante excepcionalmente conferido ao mandado de busca e apreensão deferido contra 
+o recorrente encontra-se, na presente hipótese, devidamente fundamentado, em elementos concretos e 
+legítimos, motivo pelo qual não é possível considerar ilícita mencionada decisão. A hipótese dos autos não 
+revela ordem judicial genérica e indiscriminada, porquanto indicado objetivo certo e pessoa determinada, 
+além da especificidade de o recorrente ser o líder de organização criminosa que pratica crimes em diversos 
+estados da federação. Nesse contexto, não se tratando de ordem judicial genérica e indiscriminada, e estando 
+devidamente fundamentada em especificidades do caso concreto, não há se falar em nulidade da decisão que 
+deferiu a busca e apreensão contra o recorrente, de forma itinerante. Conforme destacado pelo Ministério 
+Público Federal, ‘a ordem judicial autorizava o cumprimento da busca e apreensão em local diverso do 
+inicialmente indicado, com vistas a garantir o êxito das investigações, inexistindo, portanto, qualquer 
+ilegalidade no ato’. As circunstâncias fáticas indicadas nos autos, as quais se mostraram adequadas ao 
+deferimento da medida de busca e apreensão itinerante, seriam aptas a ensejar inclusive a restrição da própria 
+
+ 
+ 
+28 
+www.g7juridico.com.br 
+liberdade do paciente, que é medida muito mais gravosa. Dessa forma, não há se falar em ilegalidade da busca 
+e apreensão, da forma como deferida, porquanto concretamente fundamentada. (...)”. (STJ, 5ª Turma, AgRg 
+no RHC 177.168/GO, Rel. Min. Reynaldo Soares da Fonseca, j. 13.11.2023, DJe 16.11.2023). 
+ 
+Bloco 6 
+Obs. 5: (I) licitude da busca domiciliar na hipótese de ausência de mandado físico, ainda que com autorização 
+judicial prévia. 
+Informativo n. 847 do STJ (15 de abril de 2025): A ausência de mandado físico, ainda que com autorização 
+judicial prévia, compromete a legalidade da busca e apreensão, tornando ilícitas as provas obtidas. Na dicção 
+do art. 241 do CPP, quando a própria autoridade policial ou judiciária não a realizar pessoalmente, a busca 
+domiciliar deverá ser precedida da expedição de mandado. Em outras palavras, o mandado não é algo 
+dispensável, mas essencial ao adequado cumprimento da diligência judicialmente determinada. Dessa forma, 
+falece legitimidade a quem deu cumprimento à determinação judicial não materializada no mandado de busca 
+e apreensão, já que a despeito das prévias investigações que deram ensejo à decisão que determinou a busca, 
+a formalidade de expedição do mandado não foi cumprida, de modo que são inválidos todos os elementos de 
+prova colhidos neste ato. (...) Portanto, a ausência de mandado físico, ainda que com autorização judicial 
+prévia, compromete a legalidade da busca e apreensão, tornando ilícitas as provas obtidas. (STJ, 5ª Turma, 
+AgRg no HC 965.224-MG, Rel. Min. Ribeiro Dantas, j. 08.04.2025).  
+ 
+ 
+b) Conceito de casa: o art. 150 do CP cuida do crime de violação de domicílio e traz o conceito de casa: 
+CP, art. 150, § 4º: “A expressão "casa" compreende: 
+I - qualquer compartimento habitado; 
+II - aposento ocupado de habitação coletiva; 
+III - compartimento não aberto ao público, onde alguém exerce profissão ou atividade. (Aqui estão incluídos, 
+inclusive, gabinetes de juízes, promotores, delegados). 
+(...) 
+§ 5º - Não se compreendem na expressão "casa": 
+I - hospedaria, estalagem ou qualquer outra habitação coletiva, enquanto aberta, salvo a restrição do n.º II do 
+parágrafo anterior; 
+II - taverna, casa de jogo e outras do mesmo gênero.” 
+ 
+
+ 
+ 
+29 
+www.g7juridico.com.br 
+✓ Atenção: Se o local é aberto ao público, ele não pode ser considerado casa. 
+ 
+Obs. 1: estabelecimentos comerciais;  
+ 
+STF: “(...) Inviolabilidade de domicílio (art. 5º, IX, CF). Busca e apreensão em estabelecimento empresarial. 
+Estabelecimentos empresariais estão sujeitos à proteção contra o ingresso não consentido. Não verificação 
+das hipóteses que dispensam o consentimento. Mandado de busca e apreensão perfeitamente delimitado. 
+Diligência estendida para endereço ulterior sem nova autorização judicial. Ilicitude do resultado da diligência. 
+Ordem concedida, para determinar a inutilização das provas”. (STF, 2ª Turma, HC 106.566/SP, Rel. Min. Gilmar 
+Mendes, j. 16/12/2014, DJe 53 18/03/2015). 
+ 
+Obs. 2: casa abandonada 
+Casa abandonada não se confunde com casa desocupada. 
+ 
+- Firmada a premissa de que a proteção constitucional no tocante à casa, independentemente de seu formato 
+e localização, de se tratar de bem móvel ou imóvel, pressupõe que o indivíduo a utilize para fins de habitação 
+ou moradia, ainda que transitoriamente, pois o art. 5º, XI, da CF, tutela, ao fim e ao cabo, o bem jurídico da 
+intimidade e da vida privada, não há falar em nulidade na busca e apreensão efetuada por policiais, sem prévio 
+mandado judicial, em uma casa (v.g., apartamento), que não revela sinais de habitação, nem mesmo de 
+maneira transitória ou eventual, notamente se a aparente ausência de residentes no local se alia à fundada 
+suspeita de que o imóvel é utilizado para a prática de crimes permanentes. Por isso, em caso concreto 
+envolvendo uma denúncia anônima detalhada de armazenamento de drogas e de armas, seguida de 
+informações dos vizinhos de que não haveria residente no imóvel, de vistoria externa na qual não foram 
+identificados indícios de ocupação, sendo visualizada, todavia, parte do material ilícito, do que decorreu o 
+ingresso de policiais no local e subsequente localização de grande quantidade de drogas, concluiu a 5ª Turma 
+do STJ (HC 588.445/SC, Rel. Min. Reynaldo Soares da Fonseca, j. 25/08/2020, DJe 31/08/2020) não haver 
+qualquer ilegalidade capaz de macular a licitude das provas obtidas. 
+ 
+Obs. 3: direito à inviolabilidade domiciliar de moradores de rua 
+ 
+STJ: “(...) Não há dificuldade em reconhecer-se, dependendo do caso concreto, a proteção da inviolabilidade 
+do domicílio em favor de um morador de rua que faz de um determinado logradouro lugar de morada (...)”. 
+(STJ, 6ª Turma, AgRg no HC 587.053-SC, Rel. Min. Rogerio Schietti Cruz, j. 04.08.2020, DJe 14.08.2020).  
+
+ 
+ 
+30 
+www.g7juridico.com.br 
+ 
+Obs. 4: busca e apreensão em casa geminada e boa-fé dos policiais. 
+Exceção de boa-fé. 
+ 
+STJ: “(...) Ao cumprirem o mandado judicial de busca e apreensão, os Policiais dirigiram-se ao endereço com 
+as características gerais indicadas no documento. Todavia, no local, descobriu-se tratar de casa geminada 
+compartilhada entre o Paciente, sua mãe e seu irmão. E, não obstante a prova acostada a este feito 
+demonstrar que no prédio havia três portas frontais distintas, o Impetrante deixou de refutar na inicial a 
+informação dos Agentes que cumpriram a diligência de que portas traseiras das unidades de habitação 
+comunicavam-se. Em outras palavras, se por um lado fotos externas do imóvel foram inseridas na petição 
+inicial, por outro a Defesa deixou de anexar na peça imagens internas ou croquis da construção que 
+permitissem concluir que se tratam de endereços de fato distintos - ônus que lhe competia. Assim, no caso 
+pressupõe-se que no imóvel - independentemente de haver compartimentação que distinga os locais de 
+residência do Paciente, sua mãe e seu irmão - há cômodos internos que se comunicam contiguamente. (...) A 
+Defesa, ao não juntar aos autos imagens internas da construção que confirmassem inequivocamente ser óbvia 
+a constatação de que no local havia três habitações de fato independentes, não logrou êxito em comprovar 
+sua alegação de que os Policiais realizaram diligência em endereço diverso do declinado no mandado judicial 
+de busca e apreensão. É razoável admitir que os Agentes, durante o cumprimento do mandado de busca e 
+apreensão, e buscando dar a devida efetividade à diligência, não poderiam presumir que se tratavam 
+efetivamente de moradias autônomas. Precedente da Suprema Corte dos Estados Unidos, no ponto, citado 
+no voto-vista do Ministro ROGERIO SCHIETTI CRUZ: United States v. Leon, 468 U.S. 897 (1984), em que foi 
+admitida a exceção da boa-fé em razão de a atuação policial ter-se dado em conformidade com o senso 
+comum de razoabilidade, e sob a confiança na legalidade dessa atuação. Deliberou-se, na oportunidade, que 
+a exclusionary rule teria lugar somente na hipótese de má conduta policial, com a finalidade manifesta de 
+violar a Constituição”. (STJ, 6ª Turma, HC 633.441-PE, Rel. Min. Laurita Vaz, j. 23.11.2021, DJe 07.02.2022).  
+ 
+c. Conceito de dia e de noite. 
+O conceito de dia e de noite varia conforme o doutrinador. 
+1ª corrente: critério cronológico – considera como dia o período compreendido entre 6:00 e 18:00; 
+2ª corrente: critério físico-astronômico – considera como dia o período compreendido entre a aurora e o 
+crepúsculo; 
+3ª corrente (mista): aplicação conjunta dos dois critérios anteriores; 
+
+ 
+ 
+31 
+www.g7juridico.com.br 
+4ª corrente: conceito de dia constante da nova Lei de Abuso de Autoridade (Art. 22, §1º, III, da Lei n. 
+13.869/19)  
+ 
+Lei n. 13.869/19, art. 22: “Invadir ou adentrar, clandestina ou astuciosamente, ou à revelia da vontade do 
+ocupante, imóvel alheio ou suas dependências, ou nele permanecer nas mesmas condições, sem 
+determinação judicial ou fora das condições estabelecidas em lei: 
+Pena - detenção, de 1 (um) a 4 (quatro) anos, e multa. 
+§ 1º  Incorre na mesma pena, na forma prevista no caput deste artigo, quem: 
+I - coage alguém, mediante violência ou grave ameaça, a franquear-lhe o acesso a imóvel ou suas 
+dependências; 
+II - (VETADO); 
+III - cumpre mandado de busca e apreensão domiciliar após as 21h (vinte e uma horas) ou antes das 5h (cinco 
+horas).” 
+ 
+Pela primeira vez, o legislador traz o conceito de noite: após as 21h (vinte e uma horas) ou antes das 5h (cinco 
+horas da manhã) 
+✓ Contrario sensu, manhã é o período entre 5h e 21h. 
+ 
+d. Flagrante delito e violação do domicílio independentemente de prévia autorização judicial.  
+Pela leitura da CF/1988, é possível perceber que, quando houver flagrante delito, é possível entrar na casa da 
+pessoa sem a autorização judicial prévia. 
+ 
+Constituição Federal 
+Art. 5º. (...) 
+XI – a casa é asilo inviolável do indivíduo, ninguém nela podendo penetrar sem o consentimento do morador, 
+salvo em caso de flagrante delito ou desastre, ou para prestar socorro, ou, durante o dia, por determinação 
+judicial; 
+ 
+Obs. 1: espécies de flagrante delito que autorizam a violação do domicílio independentemente de prévia 
+autorização judicial 
+Quais são as espécies de flagrante que autorizam a violação de domicílio? 
+1ª corrente: apenas o flagrante próprio autoriza a violação de domicílio (art. 302, I e II). 
+
+ 
+ 
+32 
+www.g7juridico.com.br 
+2ª corrente: qualquer espécie de flagrante autoriza a busca domiciliar. Esta é a posição do professor Renato 
+Brasileiro. 
+ 
+CPP, art. 302: “Considera-se em flagrante delito quem: 
+I – está cometendo a infração penal; 
+II – acaba de cometê-la; 
+III – é perseguido, logo após, pela autoridade, pelo ofendido ou por qualquer pessoa, em situação que faça 
+presumir ser autor da infração; 
+IV – é encontrado, logo depois, com instrumentos, armas, objetos ou papéis que façam presumir ser ele autor 
+da infração.” 
+ 
+STJ: “(...) Não restou demonstrada qualquer irregularidade na diligência efetuada pelos policiais na casa da tia 
+do paciente, seja em decorrência de perseguição continuada aos autores do crime de roubo, seja pelo fato de 
+a ocultação de armas de fogo sem autorização e em desacordo com a determinação legal constituir-se, por si 
+só, em crime permanente, de modo que em ambas as situações se verificam as hipóteses de exceção à regra 
+de inviolabilidade de domicílio, previstas no inciso XI do art. 5º da Constituição Federal. (...) Ordem denegada”. 
+(STJ, 5ª Turma, HC 51.897/SP, Rel. Min. Gilson Dipp, j. 20/06/2006, DJ 01/08/2006 p. 480). 
+ 
+Obs. 2: (Des) necessidade de causa provável para violação do domicílio nos casos de flagrante delito. 
+Atualmente, os tribunais têm exigido, para o flagrante delito, a comprovação de uma justa causa prévia. Assim 
+sendo, é necessário demonstrar que havia indicativos de um flagrante delito no interior de um domicílio para 
+poder ingressar nele. 
+Assim sendo, se essa justa causa prévia não for demonstrada, ainda que se ingresse no domicílio e sejam 
+encontrados elementos que indiquem a prática de crimes (exemplo: encontro de drogas ou armas), a eventual 
+prova ali obtida será considerada ilícita. 
+ 
+Tese de Repercussão Geral fixada no tema n. 280: A entrada forçada em domicílio sem mandado judicial só é 
+lícita, mesmo em período noturno, quando amparada em fundadas razões, devidamente justificadas a 
+posteriori, que indiquem que dentro da casa ocorre situação de flagrante delito, sob pena de responsabilidade 
+disciplinar, civil e penal do agente ou da autoridade, e de nulidade dos atos praticados. Paradigma: STF, RE 
+603.616/RO, Rel. Min. Gilmar Mendes, j. 05.11.2015, DJ 10.05.2016. 
+ 
+
+ 
+ 
+33 
+www.g7juridico.com.br 
+Portanto, deve ser considerada arbitrária a entrada forçada em domicílio sem uma justificativa conforme o 
+direito, ainda que, posteriormente, seja constatada a existência de situação de flagrante no interior daquela 
+casa.  
+ 
+Obs. 3: Decisões da 6ª Turma do STJ que vem reconhecendo, com base na Tese de Repercussão Geral fixada 
+no tema n. 280, a ilicitude de provas obtidas em casos envolvendo a violação de domicílio em situações de 
+flagrante delito.  
+ 
+O professor afirma que, desde que essa tese do STF foi divulgada, há julgados da 6ª Turma do STJ que têm 
+causado algumas controvérsias. 
+Não são consideradas como fundadas razões (STJ): 
+• 
+I. mera intuição de traficância (REsp 1.574.681, DJe 30.05.2017); 
+• 
+II. denúncia anônima, isoladamente considerada HC 512.418, DJe 03.12.2019); 
+• 
+III. anterior envolvimento do indivíduo com crime de tráfico de drogas (RHC 126.092, DJe 
+30.06.2020);  
+• 
+IV. denúncia anônima somada à fuga do acusado (RHC 83.501, DJe 05.04.2018; RHC 89.853, DJe 
+02.03.2020); 
+• 
+V. Denúncia anônima de que o agente vendia drogas em determinado local, comercializando 
+entorpecentes para clientes que ali aportavam de carro, para os quais entregava as drogas após 
+coletá-las em sua residência (HC 611.918, j. 07.12.2020); 
+• 
+VI. Perseguição a veículo com ulterior invasão policial de condomínio de apartamentos (AgRg no HC 
+561.360, DJe 18.06.2020); 
+• 
+VII. Constatação da presença de drogas por cão farejador ao passar em frente à determinada 
+residência e subsequente invasão domiciliar (AgInt no HC 566.818, DJe 25.06.2020); 
+• 
+VIII. Invasão de imóvel após policiais, do lado de fora, visualizarem criminosos manipulando 
+material no interior da casa (AgRg no REsp 1.865.363, DJe 29.06.2021). 
+ 
+STJ: “(...) a mera sinalização do cão de faro, seguida da abordagem de um suposto usuário - que não foi ouvido 
+em juízo - saindo do local, desacompanhada de qualquer outra diligência investigativa ou outro elemento 
+concreto indicando a necessidade de imediata ação policial naquele momento, não justifica, por si só, a 
+dispensa do mandado judicial para o ingresso em domicílio”. (STJ, 6ª Turma, AgRg no HC 729.836-MS, Rel. 
+Min. Laurita Vaz, j. 27.04.2023, DJe 02.05.2023).  
+
+ 
+ 
+34 
+www.g7juridico.com.br 
+ 
+e. Consentimento do morador para ingresso em domicílio durante o dia ou à noite. 
+Quando o morador dá o consentimento, é possível que terceira pessoa ingresse em seu domicílio durante o 
+dia ou durante a noite. 
+ 
+✓ Atualmente, prevalece o in dubio pro morador. 
+✓ O professor destaca que deve haver um auto de consentimento assinado pelo morador. 
+ 
+Obs. 1: o ingresso em domicílio que necessita de autorização do “ocupante do imóvel” ou de “quem de 
+direito” encontra previsão no art. 22 da nova Lei de Abuso de Autoridade, no art. 150 do CP e no art. 226 do 
+COM 
+ 
+Obs. 2: Teoria da aparência – define a aparência de direito como uma “situação de fato que manifesta como 
+verdadeira uma situação jurídica não verdadeira, e que, por causa do erro escusável de quem, de boa-fé, 
+tomou o fenômeno real como manifestação de uma situação jurídica verdadeira, cria um direito subjetivo 
+novo, mesmo à custa da própria realidade” (STJ, RMS 57.540). Nessa linha, se policiais pedem autorização para 
+uma pessoa que não mora na casa e essa autoriza, como, por exemplo, uma sogra, um tio ou um hóspede 
+qualquer, que, em tese, não possuem o poder de autorizar, mas os policiais desconhecem isso e acreditam 
+que a autorização é concedida por uma pessoa que possui legitimidade para concedê-la, o ingresso na 
+residência não é ilícito. Nesse sentido: STJ, RHC 141.544; RHC 154.093.   
+ 
+STJ: “(...) O tráfico ilícito de entorpecentes é crime permanente, estando em flagrante aquele que o pratica 
+em sua propriedade, ainda que na modalidade de guardar ou ter em depósito. Legítima, portanto, a entrada 
+de policiais para fazer cessar a prática do delito, independentemente de mandado judicial, desde que existam 
+elementos suficientes de probabilidade delitiva. Autorização por pessoa que chama a proprietária (usucapião) 
+da chácara de sogra e é mãe da neta da acusada. Precedentes do STF e do STJ. Neste caso, o contexto fático 
+antecedente mostra riqueza de elementos indicativos da prática delituosa, de modo que não há como acolher 
+o pleito de nulidade das provas obtidas por meio do ingresso dos policiais na residência dos recorrentes. Ad 
+argumentandum tantum, ainda que se desconsidere a autorização de entrada, dada por pessoa não residente 
+no imóvel (hóspede), as demais circunstâncias que envolvem a ocorrência fornecem elementos sobejantes 
+para permitir, em princípio, a providência tomada pelos agentes policiais (...)”. (STJ, 5ª Turma, RHC 141.544-
+PR, Rel. Min. Reynaldo da Fonseca, j. 15.06.2021).  
+
+ 
+ 
+35 
+www.g7juridico.com.br 
+ 
+Obs. 3: Voluntariedade do consentimento do morador em clima de pressão, de confronto e de estresse 
+policial 
+A 6ª Turma do STJ entende que, se houver um clima de pressão, de confronto e de estresse policial, o 
+consentimento não será voluntário e, por esse motivo, a prova deve ser considerada ilícita. 
+ 
+STJ: “(...) A declaração do investigado acerca da propriedade ou do local no qual acondicionadas as drogas, 
+proferida em clima de pressão, de confronto e estresse policial, não pode ser considerada livre e espontânea, 
+a menos que tivesse sido por escrito e testemunhada, ou documentada em vídeo, pelo que se afigura ilícita a 
+prova obtida mediante violação de domicílio desprovida de fundadas razões, ou de cobertura de ordem 
+judicial. A boa intenção dos policiais e a apreensão de droga não justificam o descumprimento da Constituição 
+quando protege a casa como asilo inviolável da pessoa (art. 5o, XI). Sem a indicação de dado concreto sobre a 
+existência de justa causa para autorizar a medida invasiva de ingresso no domicílio, deve ser reconhecida a 
+ilegalidade por ilicitude da prova, bem como das provas dela derivadas, nos termos do art. 157, caput e § 1o, 
+do CPP (...)”. (STJ, RHC 151.491-BA, Rel. Min. Olindo Menezes – Desembargador convocado do TRF 1ª Região, 
+j. 07.12.2021, DJe 13.12.2021).   
+ 
+Obs. 4: In dubio pro morador 
+STJ: “(...) Apesar da menção a informação anônima repassada pela Central de Operações da Polícia Militar - 
+Copom, não há nenhum registro concreto de prévia investigação para apurar a conformidade da notícia, ou 
+seja, a ocorrência do comércio espúrio na localidade, tampouco a realização de diligências prévias, 
+monitoramento ou campanas no local para averiguar a veracidade e a plausibilidade das informações 
+recebidas anonimamente e constatar o aventado comércio ilícito de entorpecentes. Não houve, da mesma 
+forma, menção a qualquer atitude suspeita, exteriorizada em atos concretos, nem movimentação de pessoas 
+típica de comercialização de drogas. (...) As regras de experiência e o senso comum, somadas às peculiaridades 
+do caso concreto, não conferem verossimilhança à afirmação dos agentes policiais de que o paciente teria 
+autorizado, livre e voluntariamente, o ingresso em seu próprio domicílio, de sorte a franquear àqueles a 
+apreensão de drogas e, consequentemente, a formação de prova incriminatória em seu desfavor. Ainda que 
+o acusado haja admitido a abertura do portão do imóvel para os agentes da lei, ressalvou que o fez apenas 
+porque informado sobre a necessidade de perseguirem um suposto criminoso em fuga, e não para que fossem 
+procuradas e apreendidas drogas. (...) Ademais, se, de um lado, deve-se, como regra, presumir a veracidade 
+das declarações de qualquer servidor público, não se há de ignorar, por outro lado, que a notoriedade de 
+
+ 
+ 
+36 
+www.g7juridico.com.br 
+frequentes eventos de abusos e desvios na condução de diligências policiais permite inferir como pouco crível 
+a versão oficial apresentada no inquérito policial, máxime quando interfere em direitos fundamentais do 
+indivíduo e quando se nota indisfarçável desejo de se criar narrativa que confira plena legalidade à ação 
+estatal. Essa relevante dúvida não pode, dadas as circunstâncias concretas - avaliadas por qualquer pessoa 
+isenta e com base na experiência quotidiana do que ocorre nos centros urbanos - ser dirimida a favor do 
+Estado, mas a favor do titular do direito atingido (in dubio pro libertas). Em verdade, caberia aos agentes que 
+atuam em nome do Estado demonstrar, de modo inequívoco, que o consentimento do morador foi livremente 
+prestado, ou que, na espécie, havia em curso na residência uma clara situação de comércio espúrio de droga, 
+a autorizar, pois, o ingresso domiciliar mesmo sem consentimento válido do morador. Entretanto, não se 
+demonstrou preocupação em documentar esse consentimento, quer por escrito, quer por testemunhas, quer, 
+ainda e especialmente, por registro de áudio-vídeo. (...) Dessa forma, em atenção à basilar lição de 
+hermenêutica constitucional segundo a qual exceções a direitos fundamentais devem ser interpretadas 
+restritivamente, prevalece, quanto ao consentimento, na ausência de prova adequada em sentido diverso, a 
+versão apresentada pelo morador de que apenas abriu o portão para os policiais perseguirem um suposto 
+autor de crime de roubo. (...)”. (STJ, 6ª Turma, HC 674.139-SP, Rel. Min. Rogerio Schietti Cruz, j. 15.02.2022, 
+DJe 24.02.2022). 
+ 
+Obs. 5: Comprovação do consentimento do morador pela polícia 
+ 
+- Não pode haver dúvidas acerca da voluntariedade da autorização do morador. Seu consentimento deve ser 
+inequívoco, específico e conscientemente dado, não contaminado por qualquer truculência ou coerção. Além 
+disso, cabe ao Estado o ônus de provar que o consentimento foi dado, isento de qualquer forma, direta ou 
+indireta, de coação, o que é aferível pelo teste da totalidade das circunstâncias. De fato, se, para simplesmente 
+algemar uma pessoa, já presa, exige-se a indicação, por escrito, da justificativa para o uso de tal medida 
+acautelatória (súmula vinculante n. 11), seria desarrazoado não exigir semelhante  formalidade para 
+documentar o consentimento do morador por ocasião do ingresso no seu domicílio.  
+ 
+No dia a dia, o que existe é a palavra do policial contra a palavra do morador. 
+✓ Obs.: A palavra do policial não tem valor absoluto em sede de processo penal, pois, neste âmbito, 
+vigora o princípio da presunção de inocência. 
+ 
+
+ 
+ 
+37 
+www.g7juridico.com.br 
+O STJ entendeu que, doravante, haverá necessidade de que as autoridades policiais documentem o 
+consentimento do morador. Veja a decisão abaixo: 
+ 
+STJ (HC 598.051-SP, Rel. Min. Rogerio Schietti Cruz, j. 02.03.2021): 
+1) Na hipótese de suspeita de crime em flagrante, exige-se, em termos de standard probatório para ingresso 
+no domicílio do suspeito sem mandado judicial, a existência de fundadas razões (justa causa), aferidas de 
+modo objetivo e devidamente justificadas, de maneira a indicar que dentro da casa ocorre situação de 
+flagrante delito.  
+2) O tráfico ilícito de entorpecentes, em que pese ser classificado como crime de natureza permanente, nem 
+sempre autoriza a entrada sem mandado no domicílio onde supostamente se encontra a droga. Apenas será 
+permitido o ingresso em situações de urgência, quando se concluir que do atraso decorrente da obtenção de 
+mandado judicial se possa, objetiva e concretamente, inferir que a prova do crime (ou a própria droga) será 
+destruída ou ocultada; 
+3) O consentimento do morador, para validar o ingresso de agentes estatais em sua casa e a busca e apreensão 
+de objetos relacionados ao crime, precisa ser voluntário e livre de qualquer tipo de constrangimento ou 
+coação.  
+4) A prova da legalidade e da voluntariedade do consentimento para o ingresso na residência do suspeito 
+incumbe, em caso de dúvida, ao Estado, e deve ser feita com declaração assinada pela pessoa que autorizou 
+o ingresso domiciliar, indicando-se, sempre que possível, testemunhas do ato. Em todo caso, a operação deve 
+ser registrada em áudio-vídeo, e preservada tal prova enquanto durar o processo.  
+5) A violação a essas regras e condições legais e constitucionais para o ingresso no domicílio alheio resulta na 
+ilicitude das provas obtidas em decorrência da medida, bem como das demais provas que dela decorrerem 
+em relação de causalidade, sem prejuízo de eventual responsabilização penal dos agentes públicos que 
+tenham realizado a diligência. 
+ 
+- No julgado em questão (HC 598.051), após decidir que a autorização do morador para o ingresso da polícia 
+na residência deve ser gravada em áudio e vídeo e que a prova deve ser preservada enquanto durar o 
+processo, o STJ fixou o prazo de um ano para que os Estados façam o aparelhamento e treinamento das 
+polícias de forma que todas as polícias do Brasil passem a gravar as autorizações para ingresso em domicílio, 
+de modo a, sem prejuízo do exame singular de casos futuros, evitar situações de ilicitude que possam, entre 
+outros efeitos, implicar responsabilidade administrativa, civil e/ou penal do agente estatal. 
+ 
+
+ 
+ 
+38 
+www.g7juridico.com.br 
+- Ocorre que, no julgamento do RE 1.342.077/SP (j. 02.12.2021), o Min. Alexandre de Moraes concedeu parcial 
+provimento para anular a decisão da 6ª Turma do STJ na parte em que entendeu pela necessidade de 
+documentação e registro audiovisual das diligências policiais, determinando a implementação de medidas aos 
+órgãos de segurança pública de todas as unidades da federação. Na visão do eminente Ministro, no ponto em 
+questão, a 6ª Turma do STJ teria desrespeitado os requisitos constitucionais previstos no inciso XI do art. 5º 
+da CF, restringindo as exceções à inviolabilidade domiciliar, como também, inovando em matéria 
+constitucional, criou uma nova exigência – gravação audiovisual da anuência de entrada no local – para a plena 
+efetividade dessa garantia individual, em contrariedade ao quanto decidido pelo Supremo no Tema n. 280 de 
+Repercussão Geral. De mais a mais, ao impor uma específica e determinada obrigação à Administração Pública, 
+não prevista no referido dispositivo constitucional, a 6ª Turma do STJ não teria observado os preceitos básicos 
+definidos no art. 2º da CF, que consagram a independência e a harmonia entre os poderes. 
+ 
+✓ Apesar de uma parte da decisão ter sido cassada, é possível perceber que o STJ continua exigindo a 
+comprovação do consentimento do morador. 
+ 
+11. Reconhecimento de pessoas e coisas. 
+ 
+Obs. 1: (Des) necessidade de instauração do procedimento do reconhecimento de pessoas quando a vítima 
+for capaz de individualizar o autor do fato 
+O reconhecimento não é um ato obrigatório. 
+ 
+11.1. Procedimento e consequências decorrentes da atipicidade procedimental.  
+O art. 226 do CPP detalha o modo como o reconhecimento de pessoas e coisas deve ser feito. Trata-se de 
+meio de prova nominado e típico. 
+ 
+CPP, art. 226: “Quando houver necessidade de fazer-se o reconhecimento de pessoa, proceder-se-á pela 
+seguinte forma: 
+I – a pessoa que tiver de fazer o reconhecimento será convidada a descrever a pessoa que deva ser 
+reconhecida; 
+II – a pessoa, cujo reconhecimento se pretender, será colocada, se possível, ao lado de outras que com ela 
+tiverem qualquer semelhança, convidando-se quem tiver de fazer o reconhecimento a apontá-la;  
+
+ 
+ 
+39 
+www.g7juridico.com.br 
+III – se houver razão para recear que a pessoa chamada para o reconhecimento, por efeito de intimidação ou 
+outra influência, não diga a verdade em face da pessoa que deve ser reconhecida, a autoridade providenciará 
+para que esta não veja aquela;  
+IV – do ato de reconhecimento lavrar-se-á auto pormenorizado, subscrito pela autoridade, pela pessoa 
+chamada para proceder ao reconhecimento e por duas testemunhas presenciais. 
+Parágrafo único. O disposto no n. III deste artigo não será aplicado na fase da instrução criminal ou em plenário 
+de julgamento.” 
+ 
+No reconhecimento, inicialmente, a pessoa descreve o agente a ser reconhecido. Na sequência, o agente é 
+colocado ao lado de outras pessoas semelhantes para que haja o reconhecimento. 
+ 
+✓ Obs.: Show up consiste na exibição de uma foto ou de alguém para a vítima ou testemunha antes de 
+haver a descrição da pessoa. Esse procedimento não é admitido pelos tribunais superiores. 
+ 
+Se o procedimento não for seguido (exemplo: se for feito o reconhecimento por fotos e não pessoalmente), 
+atualmente, a consequência é que o ato não poderá servir de lastro para eventual condenação, mesmo se 
+confirmado o reconhecimento em juízo. 
+ 
+Obs. 1: prevaleceu, durante anos, o entendimento jurisprudencial no sentido de que as disposições contidas 
+no art. 226 do CPP configurariam uma mera “recomendação legal”, e não uma exigência absoluta, não se 
+cuidando, portanto, de nulidade quando praticado de forma diversa da prevista em lei. Com esse 
+entendimento: STJ, 6ª Turma, AgRg no AREsp  n.  1.054.280/PE, Rel. Min. Sebastião Reis Júnior, DJe de 
+13/6/2017. Na mesma linha: STJ, 5ª Turma, AgRg no AREsp 1.662.901-ES, Rel. Min. Reynaldo Soares da 
+Fonseca, j. 05.05.2020, DJe 14.05.2020; STJ, 6ª Turma, AgRg no AgRg no AREsp 728.455/SC, Rel. Min. Sebastião 
+Reis Júnior, j. 28/06/2016, DJe 03/08/2016; STJ, 5ª Turma, AgRg no REsp 1.434.538/AC, Rel. Min. Felix Fischer, 
+j. 02/06/2016, DJe 15/06/2016. 
+ 
+Obs. 2: em paradigmática decisão da 6ª Turma do STJ - HC 598.886/SC, Rel. Min. Rogério Schietti Cruz, j. 
+27.10.2020 -, todavia, o referido Colegiado fixou as seguintes conclusões: 
+ 1. O reconhecimento de pessoas deve observar o procedimento previsto no art. 226 do Código de Processo 
+Penal, cujas formalidades constituem garantia mínima para quem se encontra na condição de suspeito da 
+prática de um crime; 
+
+ 
+ 
+40 
+www.g7juridico.com.br 
+2. À vista dos efeitos e dos riscos de um reconhecimento falho, a inobservância do procedimento descrito na 
+referida norma processual torna inválido o reconhecimento da pessoa suspeita e não poderá servir de lastro 
+a eventual condenação, mesmo se confirmado o reconhecimento em juízo; 
+3. Pode o magistrado realizar, em juízo, o ato de reconhecimento formal, desde que observado o devido 
+procedimento probatório, bem como pode ele se convencer da autoria delitiva a partir do exame de outras 
+provas que não guardem relação de causa e efeito com o ato viciado de reconhecimento; 
+4. O reconhecimento do suspeito por simples exibição de fotografia(s) ao reconhecedor, a par de dever seguir 
+o mesmo procedimento do reconhecimento pessoal, há de ser visto como etapa antecedente a eventual 
+reconhecimento pessoal e, portanto, não pode servir como prova em ação penal, ainda que confirmado em 
+juízo. 
+ 
+✓ O item 4 foi alterado pelo STJ no julgamento no HC 712781. 
+ 
+- No caso concreto, o reconhecimento de um dos acusados, em relação ao qual não foi produzida nenhuma 
+outra prova incriminadora, se deu por meio fotográfico e não seguiu minimamente o roteiro normativo 
+previsto no Código de Processo Penal. Não houve prévia descrição da pessoa a ser reconhecida e não se 
+exibiram outras fotografias de possíveis suspeitos; ao contrário, escolheu a autoridade policial fotos de um 
+suspeito que já cometera outros crimes, mas que absolutamente nada indicava, até então, ter qualquer 
+ligação com o roubo investigado. Sua altura é de 1,95 m e todos disseram que ele teria por volta de 1,70 m; 
+estavam os assaltantes com o rosto parcialmente coberto; nada relacionado ao crime foi encontrado em seu 
+poder e a autoridade policial nem sequer explicou como teria chegado à suspeita de que poderia ser ele um 
+dos autores do roubo. Sob tais condições, concluiu a 6ª Turma que o ato de reconhecimento em questão 
+deveria ser declarado absolutamente nulo, com sua consequente absolvição, ante a inexistência de qualquer 
+outra prova independente e idônea a formar o convencimento judicial sobre a autoria do crime de roubo que 
+lhe foi imputado. 
+ 
+ 
+11.2. (Des) necessidade de instauração do procedimento do art. 226 do CPP quando a vítima (ou 
+testemunha) for capaz de individualizar o autor do fato. 
+Os tribunais entendem que, se não há dúvidas quanto ao autor do delito, não é necessário fazer o 
+reconhecimento. 
+ 
+
+ 
+ 
+41 
+www.g7juridico.com.br 
+STJ: “(...) Se a vítima é capaz de individualizar o autor do fato, é desnecessário instaurar o procedimento do 
+art. 226 do CPP. (...) O art. 226 do CPP, antes de descrever o procedimento de reconhecimento de pessoa, diz 
+em seu caput que o rito terá lugar "quando houver necessidade", ou seja, o reconhecimento de pessoas deve 
+seguir o procedimento previsto quando há dúvida sobre a identificação do suposto autor. A prova de autoria 
+não é tarifada pelo Código de Processo Penal. Antes, esta Corte dizia que o procedimento não era vinculante; 
+agora, evoluiu no sentido de exigir sua observância, o que não significa que a prova de autoria deverá sempre 
+observar o procedimento do art. 226 do Código de Processo Penal. O reconhecimento de pessoa continua 
+tendo espaço quando há necessidade, ou seja, dúvida quanto à individualização do suposto autor do fato. 
+Trata-se do método legalmente previsto para, juridicamente, sanar dúvida quanto à autoria. Se a vítima é 
+capaz de individualizar o agente, não é necessário instaurar a metodologia legal. O que a nova orientação 
+buscou afastar a prática recorrente dos agentes de segurança pública de apresentar fotografias às vítimas 
+antes da realização do procedimento de reconhecimento de pessoas, induzindo determinada conclusão. No 
+caso, a condenação não se amparou, exclusivamente, no reconhecimento pessoal realizado na fase do 
+inquérito policial, destacando-se, sobretudo, que uma das vítimas reconheceu o acusado em Juízo, 
+descrevendo a negociação e a abordagem. A identificação do perfil na rede social facebook foi apenas uma 
+das circunstâncias do fato, tendo em conta que a negociação se deu por essa rede social. Isso não afastou o 
+reconhecimento dos autores do fato em juízo, razão pela qual não há falar em violação do art. 226 do Código 
+de Processo Penal. (STJ, 6ª Turma, HC 721.963-SP, Rel. Min. Sebastião Reis Júnior, j. 19.04.2022 - Informativo 
+n. 733 do STJ, de 25 de abril de 2022). 
+ 
+11.3. Resolução n. 484, de 19 de dezembro de 2022, do Conselho Nacional de Justiça: estabelece diretrizes 
+para a realização do reconhecimento de pessoas e coisas em procedimentos e processos criminais e sua 
+avaliação no âmbito do Poder Judiciário;  

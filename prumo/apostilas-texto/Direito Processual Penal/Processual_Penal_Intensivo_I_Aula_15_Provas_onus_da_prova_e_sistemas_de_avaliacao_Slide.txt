@@ -1,0 +1,737 @@
+DIREITO PROCESSUAL PENAL – RENATO BRASILEIRO DE LIMA
+Aula 15
+
+www.g7juridico.com.br
+PROVAS II
+
+www.g7juridico.com.br
+2. ÔNUS DA PROVA.
+
+www.g7juridico.com.br
+2.3. Distribuição do Ônus da Prova.
+
+www.g7juridico.com.br
+ACUSAÇÃO
+DEFESA
+-
+Existência do fato típico;
+-
+Autoria/participação;
+-
+Nexo causal;
+-
+Dolo/culpa;
+-
+Causa 
+excludente 
+da 
+ilicitude;
+-
+Causa 
+excludente 
+da 
+culpabilibidade;
+-
+Causa 
+extintiva 
+da 
+punibilidade;
+-
+Álibi.
+Grau de convencimento 
+necessário: juízo de certeza;
+Grau de convencimento 
+necessário: dúvida razoável;
+
+www.g7juridico.com.br
+CPP
+Art. 386.  O juiz absolverá o réu, mencionando a 
+causa na parte dispositiva, desde que reconheça:
+(...)
+VI – existirem circunstâncias que excluam o crime 
+ou isentem o réu de pena (arts. 20, 21, 22, 23 e 26 
+e §1º do art. 28, todos do Código Penal), ou 
+mesmo se houver fundada dúvida sobre sua 
+existência; 
+
+www.g7juridico.com.br
+2.4. Teoria da perda de uma chance probatória. 
+
+www.g7juridico.com.br
+STJ: “(...) quando a acusação não produzir todas as provas possíveis e 
+essenciais para a elucidação dos fatos, capazes de, em tese, levar à 
+absolvição do réu ou confirmar a narrativa acusatória produzida, a 
+condenação será inviável, não podendo o magistrado condenar com 
+fundamento nas provas remanescentes”. (STJ, 5ª Turma, AREsp 
+1.940.381/AL, Rel. Min. Ribeiro Dantas, j. 14.12.2021, DJe 16.12.2021). 
+Nesse caso, envolvendo a prática de ato infracional análogo a homicídio 
+tentado, 
+cuja 
+condenação 
+restou 
+lastreada 
+exclusivamente 
+em 
+testemunhos indiretos (hearsay testimony), as testemunhas oculares do 
+fato delituoso não foram identificadas nem ouvidas formalmente pela 
+polícia, tampouco em juízo. Além disso, por inércia da autoridade policial, 
+a vítima não foi submetida a exame de corpo de delito, sem que houvesse 
+qualquer justificativa válida para tanto, na forma do art. 167 do CPP.
+
+www.g7juridico.com.br
+3. SISTEMAS DE AVALIAÇÃO DA PROVA.
+
+www.g7juridico.com.br
+3.1. Sistema ordálio, da íntima convicção ou da 
+certeza moral do julgador. 
+
+www.g7juridico.com.br
+CF/88
+Art. 5º (...)
+XXXVIII - é reconhecida a instituição do júri, com a 
+organização que lhe der a lei, assegurados:
+(...)
+b) o sigilo das votações;
+(...)
+
+www.g7juridico.com.br
+3.2. 
+Sistema 
+da 
+Verdade 
+Legal/Tarifado 
+de 
+Provas/Tarifário de Provas/Certeza Moral do 
+Legislador.
+
+www.g7juridico.com.br
+- Crime material que deixa vestígios:
+CPP.
+Art. 158.  Quando a infração deixar vestígios, será 
+indispensável o exame de corpo de delito, direto 
+ou indireto, não podendo supri-lo a confissão do 
+acusado.
+
+www.g7juridico.com.br
+- Provas quanto ao estado das pessoas:
+
+www.g7juridico.com.br
+CPP
+Art. 155. (...)
+Parágrafo único. Somente quanto ao estado das 
+pessoas 
+serão 
+observadas 
+as 
+restrições 
+estabelecidas na lei civil. (Incluído pela Lei nº 
+11.690, de 2008)
+
+www.g7juridico.com.br
+CPP
+Art. 62.  No caso de morte do acusado, o juiz 
+somente à vista da certidão de óbito, e depois de 
+ouvido o Ministério Público, declarará extinta a 
+punibilidade. 
+
+www.g7juridico.com.br
+Súmula n. 74 do STJ: “Para efeitos penais, o 
+reconhecimento da menoridade do réu requer 
+prova por documento hábil”. 
+
+www.g7juridico.com.br
+Tese de Recurso Especial Repetitivo fixada no tema n. 
+1.052: Para ensejar a aplicação da causa de aumento de 
+pena prevista no art. 40, VI, da Lei n. 11.343/06, ou a 
+condenação pela prática do crime previsto no art. 244-B 
+da Lei n. 8.069/90, a qualificação do menor, constante do 
+boletim de ocorrência, deve trazer dados indicativos de 
+consulta a documento hábil – como o número do 
+documento de identidade, do CPF ou de outro registro 
+formal, tal como a certidão de nascimento. Paradigma: 
+STJ, REsp 1.619.265/MG, Rel. Min. Rogerio Schietti Cruz, j. 
+07.04.2020.
+
+www.g7juridico.com.br
+Súmula n. 636 do STJ: A folha de antecedentes 
+criminais é documento suficiente a comprovar os 
+maus antecedentes e a reincidência.
+
+www.g7juridico.com.br
+(CESPE –DEFENSOR PÚBLICO FEDERAL – DPU-2017) 
+Acerca dos sistemas de apreciação de provas e da licitude 
+dos meios de prova, julgue o item subsequente.
+Embora o ordenamento jurídico brasileiro tenha adotado 
+o sistema da persuasão racional para a apreciação de 
+provas judiciais, o CPP remete ao sistema da prova 
+tarifada, como, por exemplo, quando da necessidade de 
+se provar o estado das pessoas por meio de documentos 
+indicados pela lei civil.
+
+www.g7juridico.com.br
+Gabarito:  Certo
+
+www.g7juridico.com.br
+3.3. Sistema do livre convencimento motivado ou 
+da Persuasão Racional do Juiz.
+
+www.g7juridico.com.br
+CF/88
+Art. 93 (...)
+IX - todos os julgamentos dos órgãos do Poder Judiciário 
+serão públicos, e fundamentadas todas as decisões, sob 
+pena de nulidade, podendo a lei limitar a presença, em 
+determinados 
+atos, 
+às 
+próprias 
+partes 
+e 
+a 
+seus 
+advogados, ou somente a estes, em casos nos quais a 
+preservação do direito à intimidade do interessado no 
+sigilo não prejudique o interesse público à informação; 
+(Redação dada pela Emenda Constitucional nº 45, de 2004)
+
+www.g7juridico.com.br
+CPP
+Art. 155.  O juiz formará sua convicção pela livre 
+apreciação da prova produzida em contraditório judicial, 
+não podendo fundamentar sua decisão exclusivamente 
+nos elementos informativos colhidos na investigação, 
+ressalvadas as provas cautelares, não repetíveis e 
+antecipadas. (Redação dada pela Lei nº 11.690, de 2008)
+Parágrafo único. Somente quanto ao estado das pessoas 
+serão observadas as restrições estabelecidas na lei civil. 
+(Incluído pela Lei nº 11.690, de 2008)
+
+www.g7juridico.com.br
+(TRF – 4ª REGIÃO – JUIZ FEDERAL SUBSTITUTO- 2016) Assinale a 
+alternativa INCORRETA. Segundo a jurisprudência do Supremo 
+Tribunal Federal:
+ (a) O princípio processual penal do favor rei não ilide a possibilidade 
+de utilização de presunções hominis ou facti, pelo juiz, para decidir 
+sobre a procedência do ius puniendi, máxime porque o Código de 
+Processo Penal prevê expressamente a prova indiciária. 
+(b) O princípio do livre convencimento motivado ou da persuasão 
+racional, segundo o qual compete ao juiz da causa valorar com ampla 
+liberdade os elementos de prova constantes dos autos, desde que o 
+faça motivadamente, autoriza ao juiz condenar o réu colaborador, a 
+despeito de sua retratação, apenas lastreado nas provas por ele 
+produzidas.
+(...) 
+
+www.g7juridico.com.br
+(c) A decisão judicial que, motivada pela existência de outras provas e 
+elementos de convicção constantes dos autos, considera desnecessária a 
+realização de determinada diligência probatória e julga antecipadamente a lide 
+não ofende a cláusula constitucional da plenitude de defesa. 
+(d) O Ministério Público dispõe de competência para promover, por autoridade 
+própria e por prazo razoável, investigações de natureza penal, desde que 
+respeitados os direitos e as garantias que assistem a qualquer indiciado ou a 
+qualquer pessoa sob investigação do Estado, observadas, sempre, por seus 
+agentes, as hipóteses de reserva constitucional de jurisdição e, também, as 
+prerrogativas profissionais de que se acham investidos, em nosso País, os 
+advogados, sem prejuízo da possibilidade – sempre presente no Estado 
+Democrático de Direito – do permanente controle  jurisdicional dos atos, 
+necessariamente 
+documentados, 
+praticados 
+pelos 
+membros 
+daquela 
+instituição. 
+
+www.g7juridico.com.br
+(e) Se o órgão da persecução penal demonstrar que obteve, 
+legitimamente, novos elementos de informação a partir de uma fonte 
+autônoma de prova – que não guarde qualquer relação de 
+dependência nem decorra da prova originariamente ilícita, com esta 
+não mantendo vinculação causal –, tais dados probatórios revelar-se-
+ão plenamente admissíveis, porque não contaminados pela mácula da 
+ilicitude originária.
+
+www.g7juridico.com.br
+Gabarito: B
+
+www.g7juridico.com.br
+(CESPE – JUIZ SUBSTITUTO – TJ/ DFT - 2016). Acerca do 
+princípio do livre convencimento do juiz, assinale a opção correta.
+(A) Tendo formado sua convicção pela livre apreciação da prova 
+produzida em contraditório judicial, o juiz poderá proferir decisão 
+baseada exclusivamente nas provas não repetíveis, mas não poderá 
+fazê-lo em caso de provas antecipadas ou cautelares.
+(B) O juiz deve formar sua convicção pela livre apreciação da prova 
+produzida em contraditório judicial, não podendo proferir decisão 
+baseada exclusivamente nos elementos informativos colhidos na 
+fase de investigação, tampouco nas provas cautelares, não 
+repetíveis e antecipadas.
+
+www.g7juridico.com.br
+(C) Dada a previsão de que o juiz deve formar sua convicção pela 
+livre apreciação da prova produzida em contraditório, a prova 
+produzida na fase de investigação poderá fundamentar a decisão do 
+magistrado se a sua produção tiver sido acompanhada pelo 
+advogado do réu, ou seja, poderá o juiz fundamentar sua decisão 
+exclusivamente nos elementos informativos produzidos na fase de 
+inquérito.
+(D) Em decorrência do princípio do livre convencimento adotado pelo 
+CPP, o juiz pode decidir de acordo com sua vivência acerca dos fatos, 
+desde que sua decisão seja devidamente fundamentada.
+(E) O juiz deve formar sua convicção pela livre apreciação da prova 
+produzida em contraditório judicial, e poderá proferir decisão com 
+base exclusivamente nas provas cautelares, não repetíveis e 
+antecipadas.
+
+www.g7juridico.com.br
+Gabarito: E
+
+www.g7juridico.com.br
+4. TERMINOLOGIA DA PROVA.
+
+www.g7juridico.com.br
+- Distinção entre fontes de Prova, meios de prova 
+e meios de obtenção de Prova;
+
+www.g7juridico.com.br
+- Fontes de prova: derivam do fato delituoso em 
+si, independentemente da existência do processo, 
+sendo que sua introdução no feito se dá através 
+dos meios de prova; 
+
+www.g7juridico.com.br
+- Meios de prova: dizem respeito a uma atividade 
+endoprocessual que se desenvolve perante o juiz, 
+com a participação dialética das partes, cujo 
+objetivo 
+precípuo 
+é 
+a 
+fixação 
+de 
+dados 
+probatórios no processo; 
+
+www.g7juridico.com.br
+- Meios de obtenção de prova: referem-se a certos 
+procedimentos, em regra, extraprocessuais, que 
+têm como objetivo precípuo a identificação de 
+fontes de prova; 
+
+www.g7juridico.com.br
+- Indícios: 
+a) Sinônimo de prova indireta:
+b) Sinônimo de prova semiplena:
+
+www.g7juridico.com.br
+CPP
+Art. 239. Considera-se indício a circunstância 
+conhecida e provada, que, tendo relação com o 
+fato, 
+autorize, 
+por 
+indução, 
+concluir-se 
+a 
+existência de outra ou outras circunstâncias. 
+
+www.g7juridico.com.br
+CPP
+Art. 312.  A prisão preventiva poderá ser 
+decretada como garantia da ordem pública, da 
+ordem econômica, por conveniência da instrução 
+criminal, ou para assegurar a aplicação da lei 
+penal, quando houver prova da existência do 
+crime e indício suficiente de autoria. (Redação 
+dada pela Lei nº 12.403, de 2011).
+
+www.g7juridico.com.br
+- Forte na premissa de que o princípio processual penal do favor rei não ilide 
+a possibilidade de utilização de presunções hominis ou facti, pelo juiz, para 
+decidir sobre a procedência do ius puniendi, máxime porque o Código de 
+Processo Penal prevê expressamente a prova indiciária, a 1ª Turma do STF 
+(HC 103.118/SP, Rel. Min. Luiz Fux, j. 20.03.2012, DJe 16.04.2012) concluiu que 
+o julgador pode, através de um fato devidamente provado que não constitui 
+elemento do tipo penal, mediante raciocínio engendrado com supedâneo nas 
+suas experiências empíricas, concluir pela ocorrência de circunstância 
+relevante para a qualificação penal da conduta, sobretudo em se tratando da 
+criminalidade dedicada ao tráfico de drogas, que se organiza em sistema 
+altamente complexo, motivo pelo qual a exigência de prova direta da 
+dedicação a esse tipo de atividade, além de violar o sistema do livre 
+convencimento motivado (CF, art. 93, IX, e art. 155 do CPP), praticamente 
+impossibilitaria a efetividade da repressão a essa espécie delitiva.
+
+www.g7juridico.com.br
+(TRF – 4ª REGIÃO – JUIZ FEDERAL SUBSTITUTO- 2016) Assinale a alternativa 
+INCORRETA.
+ (a) A prova indiciária, também chamada de circunstancial, tem o mesmo valor das 
+provas diretas, como se atesta na Exposição de Motivos do Código de Processo 
+Penal, em que se afirma não haver hierarquia de provas por não existir 
+necessariamente maior ou menor prestígio de uma com relação a qualquer outra. 
+(b) A lei do crime organizado previu, entre outros meios de obtenção de prova: a 
+colaboração premiada; a captação ambiental de sinais eletromagnéticos, ópticos ou 
+acústicos; a ação controlada; o acesso a registros de ligações telefônicas e 
+telemáticas, a dados cadastrais constantes de bancos de dados públicos ou 
+privados e a informações eleitorais ou comerciais; a interceptação de comunicações 
+telefônicas e telemáticas; o afastamento dos sigilos financeiro, bancário e fiscal; a 
+infiltração, por policiais, em atividade de investigação; a cooperação entre 
+instituições e órgãos federais, distritais, estaduais e municipais na busca de provas 
+e informações de interesse da investigação ou da instrução criminal. 
+
+www.g7juridico.com.br
+(c) Segundo a lei do crime organizado, a ação controlada consiste em retardar a 
+intervenção policial ou administrativa relativa à ação praticada por organização 
+criminosa ou a ela vinculada, desde que mantida sob observação e 
+acompanhamento do Ministério Público para que a medida legal se concretize no 
+momento mais eficaz à formação de provas e à obtenção de informações. 
+(d) Uma vez realizada a interceptação telefônica de forma fundamentada, legal e 
+legítima, as informações e as provas coletadas dessa diligência podem subsidiar 
+denúncia com base em crimes puníveis com pena de detenção, desde que conexos 
+com crimes punidos com reclusão e cujos fatos sob investigação fundamentaram a 
+medida. (e) A entrada forçada em domicílio sem mandado judicial é lícita, mesmo 
+em período noturno, quando amparada em fundadas razões, devidamente 
+justificadas a posteriori, que indiquem que dentro da casa ocorre situação de 
+flagrante delito, sob pena de responsabilidade disciplinar, civil e penal do agente ou 
+da autoridade e de nulidade dos atos praticados.
+
+www.g7juridico.com.br
+Gabarito: C
+
+www.g7juridico.com.br
+c) Objeto da prova:
+
+www.g7juridico.com.br
+- Objeto da prova: é a verdade ou falsidade de 
+uma afirmação sobre um fato que interessa à 
+solução do processo;
+
+www.g7juridico.com.br
+a) O que deve ser objeto da prova no processo 
+penal:
+
+www.g7juridico.com.br
+CPP
+Art. 197.  O valor da confissão se aferirá pelos 
+critérios adotados para os outros elementos de 
+prova, e para a sua apreciação o juiz deverá 
+confrontá-la com as demais provas do processo, 
+verificando 
+se 
+entre 
+ela 
+e 
+estas 
+existe 
+compatibilidade ou concordância.
+
+www.g7juridico.com.br
+CPP
+Art. 367. O processo seguirá sem a presença do 
+acusado que, citado ou intimado pessoalmente 
+para qualquer ato, deixar de comparecer sem 
+motivo justificado, ou, no caso de mudança de 
+residência, não comunicar o novo endereço ao 
+juízo. (Redação dada pela Lei nº 9.271, de 
+17.4.1996)
+
+www.g7juridico.com.br
+CPC
+Art. 376. A parte que alegar direito municipal, 
+estadual, estrangeiro ou consuetudinário provar-
+lhe-á o teor e a vigência, se assim o juiz 
+determinar. 
+
+www.g7juridico.com.br
+b) O que não deve ser objeto da prova no 
+processo penal:
+
+www.g7juridico.com.br
+Súmula n. 593 do STJ: O crime de estupro de 
+vulnerável se configura com a conjunção carnal 
+ou prática de ato libidinoso com menor de 14 
+anos, sendo irrelevante eventual consentimento 
+da vítima para a prática do ato, sua experiência 
+sexual anterior ou existência de relacionamento 
+amoroso com o agente.
+
+www.g7juridico.com.br
+STJ: “(...) Não se admite o
+distinguishing
+realizado no 
+julgamento do AgRg no REsp 1.919.722/SP - caso de dois 
+jovens namorados, cujo relacionamento foi aprovado pelos 
+pais da vítima, sobrevindo um filho e a efetiva constituição de 
+núcleo familiar - nas hipóteses em que não há consentimento 
+dos responsáveis legais somado ao fato do acusado possuir 
+gritante diferença de idade da vítima (36 anos) - o que invalida 
+qualquer relativização da presunção de vulnerabilidade do 
+menor de 14 anos no crime de estupro de vulnerável”. (STJ, 5ª 
+Turma, Processo em segredo de justiça, Rel. Min. Reynaldo 
+Soares da Fonseca, j. 14.03.2023, DJe 17.03.2023 – Informativo 
+n. 769 do STJ). 
+
+www.g7juridico.com.br
+CPP.
+Art. 400 (...)
+§ 1º  As provas serão produzidas numa só 
+audiência, 
+podendo 
+o 
+juiz 
+indeferir 
+as 
+consideradas 
+irrelevantes, 
+impertinentes 
+ou 
+protelatórias. (Incluído pela Lei nº 11.719, de 
+2008).
+(...)
+
+www.g7juridico.com.br
+- Prova emprestada:
+
+www.g7juridico.com.br
+Conceito: consiste na utilização em um processo 
+de prova que foi produzida em outro, sendo que 
+esse “transporte” da prova é feito por meio de 
+certidão extraída daquele;
+
+www.g7juridico.com.br
+Valor probatório:
+
+www.g7juridico.com.br
+Requisitos:
+
+www.g7juridico.com.br
+Novo CPC
+Art. 372. 
+O juiz poderá admitir a utilização de 
+prova produzida em outro processo, atribuindo-
+lhe o valor que considerar adequado, observado o 
+contraditório.:
+
+www.g7juridico.com.br
+Súmula n. 591 do STJ: “É permitida a prova 
+emprestada 
+no 
+processo 
+administrativo 
+disciplinar, desde que devidamente autorizada 
+pelo 
+juízo 
+competente 
+e 
+respeitados 
+o 
+contraditório e a ampla defesa”. 
+
+www.g7juridico.com.br
+STJ: “(...) em vista das reconhecidas vantagens da prova emprestada no 
+processo civil, é recomendável que essa seja utilizada sempre que possível, 
+desde que se mantenha hígida a garantia do contraditório. No entanto, a 
+prova emprestada não pode se restringir a processos em que figurem partes 
+idênticas, sob pena de se reduzir excessivamente sua aplicabilidade, sem 
+qualquer justificativa razoável para tanto. Independentemente de haver 
+identidade de partes, o contraditório é o requisito primordial para o 
+aproveitamento da prova emprestada, de maneira que, assegurado às partes 
+o contraditório sobre a prova, isto é, o direito de se insurgir contra a prova e 
+de refutá-la adequadamente, afigura-se válido o empréstimo”. (STJ, Corte 
+Especial, EREsp 617.428-SP, Rel. Min. Nancy Andrighi, j. 04.06.2014, DJe
+17.06.2014). No sentido da possibilidade de utilização do conteúdo de 
+depoimento obtido em ação penal diversa como prova emprestada, desde que 
+respeitado o contraditório e a ampla defesa: STJ, 5ª Turma, AgRg no HC 
+407.500-AL, Rel. Min. Felix Fischer, j. 26.06.2018, DJe 02.08.2018; STJ, 5ª
+Turma, AgRg no REsp 1.823.694-SP, Rel. Min. Joel Ilan Paciornik, j. 28.04.2020,
+DJe 04.05.2020.
+
+www.g7juridico.com.br
+- Exemplo: interceptação telefônica e a (im) 
+possibilidade 
+de 
+utilização 
+dos 
+elementos 
+probatórios aí obtidos em eventual processo 
+administrativo:
+
+www.g7juridico.com.br
+STF: “(...) A jurisprudência desta Corte admite o 
+uso 
+de 
+prova 
+emprestada 
+em 
+processo 
+administrativo disciplinar, em especial a utilização 
+de 
+interceptações 
+telefônicas 
+autorizadas 
+judicialmente 
+para 
+investigação 
+criminal. 
+Precedentes. Recurso ordinário a que se nega 
+provimento”. (STF, 1ª Turma, RM 28.774/DF, Rel. 
+Min. Roberto Barroso, j. 09/08/2016).
+
+www.g7juridico.com.br
+STJ: “(...) Consolidou-se a jurisprudência desta 
+Corte 
+Superior 
+de 
+Justiça 
+no 
+sentido 
+da 
+admissibilidade, uma vez observado o devido 
+contraditório, de prova emprestada proveniente 
+de ação penal da qual não participaram as partes 
+do feito para o qual a prova será trasladada”. 
+(STJ, 6ª Turma, AgRg no REsp 1.471.625/SC, Rel. 
+Min. 
+Maria 
+Thereza 
+de 
+Assis 
+Moura, 
+DJe 
+10/06/2015). 
+
+www.g7juridico.com.br
+- Distinção entre prova nominada e inominada, 
+típica e atípica, prova anômala e prova irritual; 
+
+www.g7juridico.com.br
+- Prova (i) nominada: prova nominada é aquela 
+que 
+tem 
+previsão 
+legal, 
+com 
+ou 
+sem 
+procedimento probatório previsto em lei;
+
+www.g7juridico.com.br
+CPP
+Art. 226.  Quando houver necessidade de fazer-se o 
+reconhecimento de pessoa, proceder-se-á pela seguinte 
+forma:
+I - a pessoa que tiver de fazer o reconhecimento será 
+convidada 
+a 
+descrever 
+a 
+pessoa 
+que 
+deva 
+ser 
+reconhecida;
+Il - a pessoa, cujo reconhecimento se pretender, será 
+colocada, se possível, ao lado de outras que com ela 
+tiverem qualquer semelhança, convidando-se quem tiver 
+de fazer o reconhecimento a apontá-la;
+
+www.g7juridico.com.br
+(...)
+III - se houver razão para recear que a pessoa chamada 
+para o reconhecimento, por efeito de intimidação ou 
+outra influência, não diga a verdade em face da pessoa 
+que deve ser reconhecida, a autoridade providenciará 
+para que esta não veja aquela;
+IV - do ato de reconhecimento lavrar-se-á auto 
+pormenorizado, subscrito pela autoridade, pela pessoa 
+chamada para proceder ao reconhecimento e por duas 
+testemunhas presenciais.
+
+www.g7juridico.com.br
+Parágrafo único.  O disposto no nº III deste artigo não 
+terá aplicação na fase da instrução criminal ou
+ em plenário de julgamento.
+
+www.g7juridico.com.br
+- Prova (a) típica: prova típica é aquela que tem 
+um procedimento probatório previsto em lei; 
+
+www.g7juridico.com.br
+CPP
+Art. 7º  Para verificar a possibilidade de haver a 
+infração sido praticada de determinado modo, a 
+autoridade policial poderá proceder à reprodução 
+simulada dos fatos, desde que esta não contrarie 
+a moralidade ou a ordem pública.
+
+www.g7juridico.com.br
+- Prova anômala: é aquela utilizada para fins 
+diversos daqueles que lhe são próprios. Em 
+outras palavras, existe meio de prova legalmente 
+previsto para a colheita da prova. Todavia, deixa-
+se de lado esse meio de prova para se valer de 
+outro que tem finalidades diversas;
+
+www.g7juridico.com.br
+- 
+Prova 
+irritual: 
+é 
+aquela 
+colhida 
+sem 
+a 
+observância do modelo previsto em lei; 
+
+www.g7juridico.com.br
+STJ: “(...) É inválido o reconhecimento pessoal realizado 
+em desacordo com o modelo do art. 226 do CPP, o que 
+implica a impossibilidade de seu uso para lastrear juízo de 
+certeza da autoria do crime, mesmo que de forma 
+suplementar”. (STJ, 6ª Turma, HC 712.781-RJ, Rel. Min. 
+Rogerio Schietti Cruz, j. 15.03.2022). 
+
+www.g7juridico.com.br
+CPP
+Art. 212.  As perguntas serão formuladas pelas partes 
+diretamente à testemunha, não admitindo o juiz aquelas 
+que puderem induzir a resposta, não tiverem relação 
+com a causa ou importarem na repetição de outra já 
+respondida. (Redação dada pela Lei nº 11.690, de 2008)
+Parágrafo único.  Sobre os pontos não esclarecidos, o 
+juiz poderá complementar a inquirição. (Incluído pela 
+Lei nº 11.690, de 2008)
+
+www.g7juridico.com.br
+(MPE- PROMOTOR DE JUSTIÇA SUBSTITUTO –MP/SP – 
+2017) Assinale a alternativa correta.
+(A) Os meios de prova não precisam estar especificados em 
+lei, e as provas inonimadas, desde que não ilícitas ou 
+ilegítimas, devem ser objeto de apreciação pelo juiz ao 
+fundamentar sua decisão.
+(B) Considerando que o ônus da prova incumbe a quem alega, 
+o álibi apresentado pelo réu, não comprovado, constitui 
+elemento suficiente para embasar um decreto condenatório.
+(...)
+
+www.g7juridico.com.br
+(C) A prova emprestada e os elementos constantes do 
+inquérito policial, por não terem sido produzidos sob o pálio do 
+contraditório, não podem ser considerados na fundamentação 
+da sentença.
+(D) Nos crimes que deixam vestígios, é indispensável o exame 
+de corpo de delito, que só pode ser suprido pela confissão ou 
+prova testemunhal no caso de desaparecimento de vestígios.
+(E) A gravação de conversa telefônica sem o consentimento de 
+um dos interlocutores constitui prova ilícita por violação ao 
+direito de privacidade.
+
+www.g7juridico.com.br
+Gabarito: A
+
+www.g7juridico.com.br
+- Critérios de decisão (standards probatórios). 
+
+www.g7juridico.com.br
+- É o grau de convencimento que se exige do 
+magistrado para a prolação de uma decisão;

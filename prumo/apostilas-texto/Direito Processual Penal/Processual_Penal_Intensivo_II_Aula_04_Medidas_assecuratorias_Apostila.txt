@@ -1,0 +1,1200 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+INTENSIVO II 
+RENATO BRASILEIRO 
+DIREITO PROCESSUAL PENAL 
+AULA 4 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+Sumário 
+MEDIDAS ASSECURATÓRIAS 
+1. Noções introdutórias.  
+1.1. Conceito.  
+1.2. Jurisdicionalidade. 
+1.3. Pressupostos.  
+1.4. Contraditório prévio.  
+1.5. Bloqueio do patrimônio universal do investigado e (im) possibilidade de liberação dos honorários advocatícios.  
+2. Sequestro.  
+2.1. Conceito.  
+2.2. Momento adequado.  
+2.3. Defesa.  
+2.4. Levantamento do sequestro.  
+2.5. Destinação final do sequestro.  
+2.6. Sequestro de bens de pessoas indiciadas por crimes de que resultar prejuízo para a Fazenda Pública (Decreto-Lei n. 3.240/41). 
+3. Especialização e registro da hipoteca legal. 
+4. Arresto prévio (ou preventivo).  
+5. Arresto subsidiário de bens móveis. 
+6. Utilização de bens sequestrados, apreendidos ou sujeitos a qualquer medida assecuratória pelos órgãos de segurança pública.  
+7. Alienação antecipada.  
+7.1. Momento adequado.  
+7.2. Pressupostos.  
+7.3. Legitimidade.  
+8. Ação civil de perdimento de bens (ação civil de confisco ou ação civil de extinção de domínio). 
+ 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+Bloco 01:  
+MEDIDAS ASSECURATÓRIAS 
+1. Noções introdutórias.  
+1.1. Conceito: são medidas cautelares de natureza patrimonial que recaem sobre o patrimônio lícito ou ilícito 
+do acusado. 
+ 
+A finalidade é preservar o “patrimônio”  do acusado para que possa suportar mais adiante os efeitos da 
+condenação e o pagamento de penas pecuniárias. 
+ 
+Obs. 1: distinção entre o confisco clássico (ou tradicional), confisco por equivalência (ou subsidiário) e o 
+confisco alargado (ampliado ou perda alargada); 
+ 
+CP 
+Art. 91 - São efeitos da condenação: (pressupõe o trânsito em julgado) 
+I - tornar certa a obrigação de indenizar o dano causado pelo crime;  
+II - a perda em favor da União, ressalvado o direito do lesado ou de terceiro de boa-fé: (confisco clássico ou 
+tradicional) 
+a) dos instrumentos do crime, desde que consistam em coisas cujo fabrico, alienação, uso, porte ou detenção 
+constitua fato ilícito; 
+b) do produto do crime ou de qualquer bem ou valor que constitua proveito auferido pelo agente com a prática 
+do fato criminoso. (produto direto/indireto) 
+ 
+- Produto direto: a coisa que vem às mãos do criminoso como resultado imediato da prática delituosa. 
+Exemplo: no estelionato, o dinheiro que o estelionatário consegue é o produto direto. 
+ 
+ - Produto indireto: qualquer bem ou valor que constitua proveito auferido pelo agente com a prática do fato 
+criminoso.  
+Exemplo: com o dinheiro adquirido com o estelionato, o estelionatário adquire um veículo - nesse caso, o 
+veículo é o produto indireto. 
+ 
+O confisco por equivalência ou subsidiário é introduzido pela Lei 12.694/12. Por ser muito comum que o 
+patrimônio do criminoso seja encaminhado ao exterior. 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+Exemplo: “A” recebe quinhentos mil reais de propina para arquivar um inquérito - o produto direto é o 
+dinheiro.  
+ 
+No exemplo acima, se os bens não são encontrados ou estão no exterior, é possível que o patrimônio lícito do 
+acusado seja atingido (apartamento). 
+ 
+CP. 
+Art. 91 (...) (confisco subsidiário) 
+§1º Poderá ser decretada a perda de bens ou valores equivalentes ao produto ou proveito do crime quando 
+estes não forem encontrados ou quando se localizarem no exterior. (Incluído pela Lei n. 12.694, de 2012). 
+§2º Na hipótese do §1º, as medidas assecuratórias previstas na legislação processual poderão abranger bens 
+ou valores equivalentes do investigado ou acusado para posterior decretação de perda. (Incluído pela Lei n. 
+12.694, de 2012) (esse parágrafo deveria ter sido inserido entre os artigos 125 a 144-A do CPP) 
+ 
+Com o Pacote Anticrime, o confisco alargado é introduzido como alternativa à criminalização do 
+enriquecimento ilícito (art. 91-A). 
+ 
+Exemplo: “A” recebe anualmente o valor de seiscentos mil reais, mas seu patrimônio sofre um abrupto 
+aumento em curto período de tempo - nos ano de 2026, o patrimônio cresce 5.000,00 e seu patrimônio líquido 
+é de R$ seiscentos mil reais. Nesse caso, o confisco alargado recai sobre a diferença entre os valores.  
+ 
+CP 
+Art. 91-A. Na hipótese de condenação por infrações às quais a lei comine pena máxima superior a 6 (seis) anos 
+de reclusão, poderá ser decretada a perda, como produto ou proveito do crime, dos bens correspondentes à 
+diferença entre o valor do patrimônio do condenado e aquele que seja compatível com o seu rendimento 
+lícito. (Incluído pela Lei n. 13.964, de 2019) 
+§ 1º Para efeito da perda prevista no caput deste artigo, entende-se por patrimônio do condenado todos os 
+bens: 
+I - de sua titularidade, ou em relação aos quais ele tenha o domínio e o benefício direto ou indireto, na data 
+da infração penal ou recebidos posteriormente; e  
+II - transferidos a terceiros a título gratuito ou mediante contraprestação irrisória, a partir do início da atividade 
+criminal. 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+§2º O condenado poderá demonstrar a inexistência da incompatibilidade ou a procedência lícita do 
+patrimônio. 
+§ 3º A perda prevista neste artigo deverá ser requerida expressamente pelo Ministério Público, por ocasião 
+do oferecimento da denúncia, com indicação da diferença apurada. (imputação patrimonial) 
+§ 4º Na sentença condenatória, o juiz deve declarar o valor da diferença apurada e especificar os bens cuja 
+perda for decretada.              
+§ 5º Os instrumentos utilizados para a prática de crimes por organizações criminosas e milícias deverão ser 
+declarados perdidos em favor da União ou do Estado, dependendo da Justiça onde tramita a ação penal, ainda 
+que não ponham em perigo a segurança das pessoas, a moral ou a ordem pública, nem ofereçam sério risco 
+de ser utilizados para o cometimento de novos crimes. 
+ 
+- Não consta do art. 91-A dispositivo ao art. 91, § 2º. 
+ 
+- O professor entende que o § 2º do art. 91-A deve ser objeto de interpretação extensiva, sendo aplicado ao 
+confisco subsidiário e alargado.  
+ 
+Obs. 2: atenção para as medidas assecuratórias cautelares previstas no Marco Legal do combate ao crime 
+organizado no Brasil (Lei n. 15.358, de 2026);  
+ 
+Lei n. 15.358/26 
+DAS MEDIDAS ASSECURATÓRIAS CAUTELARES 
+Art. 9º O juiz, de ofício, a requerimento do Ministério Público ou mediante representação do delegado de 
+polícia, ouvido o Ministério Público nos prazos previstos nos §§ 2º e 3º do art. 5º, se existirem indícios 
+suficientes de que o agente tenha praticado crime previsto nos arts. 2º e 3º desta Lei, poderá decretar, no 
+curso da investigação ou da ação penal, entre outras, as seguintes medidas assecuratórias: (o professor critica 
+a atuação de ofício do juiz nesses casos) 
+I - sequestro, arresto, bloqueio ou indisponibilidade de bens móveis e imóveis, direitos e valores, inclusive 
+ativos digitais ou virtuais, cotas societárias, fundos de investimento, bens de luxo e participações empresariais, 
+mantidos no País ou no exterior em nome do investigado, do acusado ou de interpostas pessoas;  
+II - suspensão, limitação ou proibição de atividades econômicas, financeiras, empresariais ou profissionais que 
+possam ser utilizadas para dissimulação, ocultação ou movimentação de bens ou valores ilícitos;  
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+III - bloqueio cautelar de acesso a sistemas financeiros, meios de pagamento, plataformas digitais, domínios e 
+redes de comunicação eletrônica vinculados à organização criminosa ultraviolenta ou aos seus integrantes; 
+IV - proibição de emissão ou uso de instrumentos de crédito, débito, transferências eletrônicas, inclusive Pix, 
+e operações em corretoras de criptoativos, sem autorização judicial expressa;  
+V - comunicação imediata e obrigatória ao Conselho de Controle de Atividades Financeiras (Coaf), ao Banco 
+Central do Brasil, à Comissão de Valores Mobiliários, à Superintendência de Seguros Privados (Susep) e à 
+Secretaria Especial da Receita Federal do Brasil, para a adoção de medidas de bloqueio e monitoramento 
+dentro de suas esferas de competência;  
+VI - suspensão temporária de fornecimento de serviços públicos e privados comprovadamente utilizados para 
+a prática de crimes, tais como energia, telecomunicações, transporte e hospedagem digital, pelo prazo 
+necessário à interrupção da atividade ilícita; 
+VII - afastamento cautelar do cargo, do emprego ou da função, pelo tempo que durar a investigação, sem 
+prejuízo da remuneração, quando a medida se fizer necessária à investigação ou à instrução processual;  
+VIII - proibição de saída do território nacional e apreensão imediata de passaporte, quando houver risco de 
+evasão; 
+IX - comunicação compulsória às juntas comerciais, aos cartórios de registro de imóveis e aos órgãos de 
+trânsito, para bloqueio de transferência de propriedade de bens;  
+X - inidoneidade cautelar para contratar com o poder público, receber benefícios fiscais, subsídios ou 
+incentivos creditícios, até a apuração final da responsabilidade. 
+ 
+Bloco 02: 
+1.2. Jurisdicionalidade. 
+- Medidas assecuratórias que apenas podem ser decretadas pelo juiz; 
+- Cláusula de reserva de jurisdição - art. 5, LIV, CF. 
+ 
+CPP 
+Art. 282. (…)  As medidas cautelares previstas neste Título deverão ser aplicadas observando-se a: 
+(...)            
+§ 2o  As medidas cautelares serão decretadas pelo juiz a requerimento das partes ou, quando no curso da 
+investigação criminal, por representação da autoridade policial ou mediante requerimento do Ministério 
+Público. (Redação dada pela Lei n. 13.964/19)            
+ 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+Da mesma forma que o juiz não pode decretar medida cautelar de ofício, ele também não pode decretar 
+medidas assecuratórias de ofício. O mesmo entendimento se aplica ao art. 127 do CPP 
+ 
+CPP  
+Art. 127. “O juiz, de ofício, a requerimento do Ministério Público ou do ofendido, ou mediante representação 
+da autoridade policial, poderá ordenar o seqüestro, em qualquer fase do processo ou ainda antes de oferecida 
+a denúncia ou queixa.” 
+ 
+STF: “(...) Incompetência da Comissão Parlamentar de Inquérito para expedir decreto de indisponibilidade de 
+bens de particular, que não é medida de instrução - a cujo âmbito se restringem os poderes de autoridade 
+judicial a elas conferidos no art. 58, § 3º - mas de provimento cautelar de eventual sentença futura, que só 
+pode caber ao Juiz competente para proferi-la. (...)”. (STF, Pleno, MS 23.466/DF, Rel. Min. Sepúlveda Pertence, 
+j. 04/05/20000, DJ 06/04/2001).  
+ 
+1.3. Pressupostos.  
+As medidas assecuratórias não podem ser adotadas como efeito automático da infração penal. 
+ 
+ 1ª corrente: fumus comissi delicti + periculum in mora; a crítica reside no fato de que a prova do  periculum in 
+mora é impossível de ser produzida (prova diabólica). 
+ 
+- 2ª corrente: basta a presença do fumus comissi delicti, pois o periculum in mora seria presumido. 
+ 
+CPP 
+Art. 126.  Para a decretação do seqüestro, bastará a existência de indícios veementes da proveniência ilícita 
+dos bens. 
+ 
+1.4. Contraditório prévio.  
+- 1ª corrente: em regra deve ser respeitado o contraditório prévio à semelhança do que ocorre com as 
+cautelares pessoais. 
+ 
+CPP 
+Art. 282 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+§ 3º  Ressalvados os casos de urgência ou de perigo de ineficácia da medida, o juiz, ao receber o pedido de 
+medida cautelar, determinará a intimação da parte contrária, acompanhada de cópia do requerimento e das 
+peças necessárias, permanecendo os autos em juízo, e os casos de urgência ou de perigo deverão ser 
+justificados e fundamentados em decisão que contenha elementos do caso concreto que justifiquem essa 
+medida excepcional. (Redação dada pela Lei n. 13.964, de 2019) 
+ 
+2ª corrente: em sede de medidas assecuratórias, o contraditório será diferido como regra - existindo a 
+possibilidade de oposição de embargos pelo interessado. 
+ 
+STJ: “(...) A manifestação prévia da defesa não ocorre na medida cautelar patrimonial de sequestro, a qual é 
+determinada inaldita altera pars, em prol da integridade patrimonial e contra a sua eventual dissipação; sendo 
+o contraditório postergado, podendo a defesa insurgir-se em oposição a determinação judicial, dispondo dos 
+meios recursais legais previstos para tanto. Recurso ordinário em mandado de segurança a que se nega 
+provimento”. (STJ, 6ª Turma, RMS 30.172/MT, Rel. Min. Maria Thereza de Assis Moura, DJe 11/12/2012). 
+ 
+Lei n. 15.358/26 
+Art. 9º (...) 
+(...) 
+§1º As medidas previstas neste artigo poderão ser decretadas sem prévia oitiva da parte, aplicando-se o 
+contraditório diferido. 
+(...) 
+ 
+1.5. Bloqueio do patrimônio universal do investigado e (im) possibilidade de liberação dos honorários 
+advocatícios.  
+É comum o bloqueio de todo o patrimônio do investigado. Contudo, ainda nesses casos é possível a liberação 
+de até 20% dos bens bloqueados para pagamento de honorários advocatícios. 
+ 
+Contudo, o STJ caminha no sentido de evitar eventuais fraudes. 
+ 
+Lei n. 8.906/94 
+Art. 24-A. No caso de bloqueio universal do patrimônio do cliente por decisão judicial, garantir-se-á ao 
+advogado a liberação de até 20% dos bens bloqueados para fins de recebimento de honorários e reembolso 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+de gastos com a defesa, ressalvadas as causas relacionadas aos crimes previstos na Lei n. 11.343/06 (Lei de 
+Drogas), e observado o disposto no parágrafo único do art. 243 da Constituição Federal. (Incluído pela Lei n. 
+14.365, de 2022).  
+(...) 
+ 
+CF 
+Art. 243. As propriedades rurais e urbanas de qualquer região do País onde forem localizadas culturas ilegais 
+de plantas psicotrópicas ou a exploração de trabalho escravo na forma da lei serão expropriadas e destinadas 
+à reforma agrária e a programas de habitação popular, sem qualquer indenização ao proprietário e sem 
+prejuízo de outras sanções previstas em lei, observado, no que couber, o disposto no art. 5º. 
+Parágrafo único. Todo e qualquer bem de valor econômico apreendido em decorrência do tráfico ilícito de 
+entorpecentes e drogas afins e da exploração de trabalho escravo será confiscado e reverterá a fundo especial 
+com destinação específica, na forma da lei. 
+ 
+Bloco 03: 
+2. Sequestro.  
+2.1. Conceito: medida cautelar de natureza patrimonial que em regra recai sobre o produto indireto da 
+infração penal visando assegurar ulterior confisco. 
+ 
+Até a Lei 12.694/12 o sequestro só poderia recair sobre bens de origem ilícita. 
+Depois da Lei 12.694/12 (art. 91, § 2o do CP) o sequestro pode recair sobre bens de origem lícita (em caso 
+confisco subsidiário ou alargado). 
+ 
+Dessa forma, o art. 125 do CPP deve ser lido à luz do art. 91, § 2o do CP.  
+ 
+CPP 
+Art. 125.  Caberá o sequestro dos bens imóveis, adquiridos pelo indiciado com os proventos da infração, ainda 
+que já tenham sido transferidos a terceiro. 
+ 
+CPP 
+Art. 126.  Para a decretação do seqüestro, bastará a existência de indícios veementes da proveniência ilícita 
+dos bens. 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+O sequestro pode recair sobre bens móveis ou imóveis, podendo ser decretado na fase investigatória ou 
+processual. 
+ 
+O sequestro de bens móveis deve ser decretado apenas quando não for cabível a busca e apreensão.  
+ 
+Em relação ao produto direto = busca e apreensão; 
+Em relação ao produto indireto = sequestro. 
+ 
+CPP 
+Art. 132.  Proceder-se-á ao sequestro dos bens móveis se, verificadas as condições previstas no art. 126, não 
+for cabível a medida (busca e apreensão) regulada no Capítulo Xl do Título Vll deste Livro. 
+ 
+CP 
+Art. 91. (…) 
+§ 1º Poderá ser decretada a perda de bens ou valores equivalentes ao produto ou proveito do crime quando 
+estes não forem encontrados ou quando se localizarem no exterior.  (confisco subsidiário - bens de origem 
+lícita ou ilícita) 
+§ 2º Na hipótese do § 1o, as medidas assecuratórias previstas na legislação processual poderão abranger bens 
+ou valores equivalentes do investigado ou acusado para posterior decretação de perda.  (Incluído pela Lei nº 
+12.694, de 2012). (bens lícitos) 
+ 
+CPP 
+Art. 126.  Para a decretação do seqüestro, bastará a existência de indícios veementes da proveniência ilícita 
+dos bens. 
+ 
+Obs. 1: bens de família;  
+A vedação da penhora de bem de família não se aplica ao sequestro.  
+ 
+Lei n. 8.009/90 
+Art. 3º A impenhorabilidade é oponível em qualquer processo de execução civil, fiscal, previdenciária, 
+trabalhista ou de outra natureza, salvo se movido: 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+(...) 
+VI - por ter sido adquirido com produto de crime ou para execução de sentença penal condenatória a 
+ressarcimento, indenização ou perdimento de bens. (sequestro) 
+ 
+Obs. 2: (im) possibilidade de o sequestro recair sobre bens de pessoa jurídica;  
+O CPP não trata do assunto, mas a jurisprudência admite que o sequestro recaia sobre bens de pessoa jurídica.  
+ 
+- é firme o entendimento jurisprudêncial no sentido de que se admite o sequestro de bens de pessoa jurídica, 
+ainda que esta não conste do polo passivo da investigação ou do processo penal, desde que verificada a 
+presença de indícios veementes de que tenha sido utilizada para a prática de delitos. Se, todavia, se tratar de 
+um fundo de investimentos, que é um condomínio de natureza especial destinado à aplicação em ativos 
+financeiros, bens e direitos de qualquer natureza (CC, art. 1.368), o valor da constrição deverá ser proporcional 
+às cotas pertencentes ao acusado, evitando-se, assim, que os demais cotistas, que não fazem parte da relação 
+processual penal, tenham o seu patrimônio afetado indevidamente pelo bloqueio. Nesse sentido: STJ, 5ª 
+Turma, AgRg no REsp 1.712.934/SP, Rel. Min. Reynaldo Soares da Fonseca, j. 21.02.2019, DJe 01.03.2019. 
+Admitindo o deferimento de medida assecuratória contra pessoa jurídica utilizada para fins de ocultação de 
+bens provenientes da prática de crimes previstos na Lei n. 8.137/1990: STJ, 5ª Turma, AgRg no REsp 
+1.637.352/SC, Rel. Min. Felix Fischer, j. 20.09.2018, DJe 26.09.2018; STJ, 6ª Turma, AgInt no AREsp 
+1.110.340/SC, Rel. Min. Rogerio Schietti Cruz, j. 21.11.2017, DJe 28.11.2017; STJ, 5ª Turma, REsp 1.729.816/SC 
+(decisão monocrática), Rel. Min. Joel Ilan Paciornik, j. 10.04.2018, DJe 13.04.2018; STJ, 6ª Turma, AgRg no RMS 
+58.018/RJ, Rel. Min. Olindo Menezes – Desembargador convocado do TRF 1ª Região –, j. 23.08.2022, DJe 
+26.08.2022; STJ, 3ª Turma, REsp 1.965.982/SP, Rel. Min. Ricardo Villas Bôas Cueva, j. 05/04/2022, DJe de 
+08/04/2022. 
+ 
+Obs. 3: atenção para o marco legal do combate ao crime organizado no Brasil;  
+O Marco Legal do Combate ao Crime Organizado no Brasil prevê expressamente a possibilidade de adoção de 
+cautelares contra pessoas jurídicas e a possibilidade de afastamento dos sócios e intervenção judicial.  
+ 
+Lei n. 15.358/26 
+Art. 10. No curso da investigação, se existirem indícios concretos de que uma pessoa jurídica esteja sendo 
+beneficiada por organização criminosa ultraviolenta, grupo paramilitar ou milícia privada, o juiz determinará, 
+mediante requerimento do Ministério Público ou representação do delegado de polícia, sem prejuízo da 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+aplicação das demais medidas previstas nesta Lei, o imediato afastamento dos sócios e a intervenção judicial 
+em sua administração, como medidas assecuratórias de natureza cautelar. 
+§ 1º A intervenção judicial terá por finalidade interromper a atividade criminosa, preservar empregos e 
+contratos de boa-fé e assegurar a destinação lícita dos bens e valores. 
+§ 2º A decretação da intervenção judicial acarretará o bloqueio imediato de qualquer operação financeira, 
+societária ou de gestão de fundos ou ativos financeiros, até a efetiva nomeação do interventor. 
+§ 3º O juiz nomeará interventor judicial com comprovada idoneidade, qualificação técnica e experiência em 
+gestão ou compliance, que assumirá a administração da empresa pelo prazo de 6 (seis) meses, prorrogável 
+por períodos iguais e sucessivos, caso subsistam as razões que determinaram a medida. 
+§ 4º Durante a intervenção judicial, o interventor poderá: 
+I - suspender contratos e operações suspeitas; 
+II - rescindir vínculos com pessoas investigadas; 
+III - realizar auditorias financeiras e contábeis; 
+IV - identificar, segregar e promover as medidas judiciais cabíveis para o perdimento de bens, direitos ou 
+valores de origem ilícita; 
+V - solicitar ao juízo que seja impedida ou autorizada a saída do território nacional ou a entrada ou 
+permanência nele, conforme o caso, dos dirigentes, dos representantes ou dos associados da empresa;  
+VI - propor plano de saneamento ou liquidação judicial; 
+VII - destinar recursos líquidos à conta judicial vinculada, sob fiscalização do juízo. 
+§ 5º Decretada a intervenção judicial, os contratos firmados com entes públicos poderão ser cautelarmente 
+suspensos, mediante decisão judicial ou administrativa fundamentada que demonstre o interesse público da 
+medida, sem prejuízo da aplicação de penalidades. 
+§ 6º A decisão de suspensão dos contratos poderá ser estendida a pessoas jurídicas controladas por terceiros, 
+desde que comprovada sua utilização para a prática de infrações penais descritas no caput deste artigo. 
+§ 7º O interventor judicial deverá prestar contas trimestrais ao juízo e ao Ministério Público sobre a situação 
+financeira e operacional da pessoa jurídica, respondendo civil, penal e administrativamente por atos ilícitos, 
+de má-fé, negligência ou conluio, sujeitando-se à perda da remuneração e às penalidades previstas em lei.  
+§ 8º Nos casos em que a pessoa jurídica detiver valor econômico lícito ou possa ser saneada, o juiz poderá 
+autorizar, a requerimento do interventor judicial, a venda antecipada das cotas, das ações ou dos demais 
+ativos, destinando-se o produto da alienação, após a quitação dos passivos legítimos: 
+I - ao Fundo de Segurança Pública do respectivo Estado ou do Distrito Federal, quando o delito estiver sendo 
+investigado pelas autoridades locais; 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+II - ao Fundo Nacional de Segurança Pública, quando o delito estiver sendo investigado pela Polícia Federal;  
+III - em caso de atuação conjunta entre a Polícia Federal e as forças de segurança pública estaduais ou distritais, 
+os valores serão rateados em partes iguais entre o Fundo Nacional de Segurança Pública e os Fundos de 
+Segurança Pública dos respectivos Estados ou do Distrito Federal. 
+§ 9º A pessoa jurídica fica cautelarmente impedida de celebrar contratos, participar de licitações com a 
+administração pública ou receber incentivos fiscais e créditos de instituições oficiais, enquanto durar a 
+intervenção judicial por indícios de ligação com organização criminosa ultraviolenta. 
+§ 10. Concluída a intervenção judicial, o juiz decidirá, com base em relatório circunstanciado do interventor e 
+em manifestação do Ministério Público, por uma das seguintes medidas: 
+I - restituição da empresa aos sócios de boa-fé, caso comprovada a inexistência de dolo ou de participação na 
+atividade criminosa; 
+II - liquidação judicial da pessoa jurídica, com alienação de seus bens e ativos, quando comprovada a 
+participação dolosa ou culposa grave, caso em que o produto da alienação será destinado: 
+a) ao Fundo de Segurança Pública do respectivo Estado ou do Distrito Federal, quando o delito estiver sendo 
+investigado pelas autoridades locais; 
+b) ao Fundo Nacional de Segurança Pública, quando o delito estiver sendo investigado pela Polícia Federal; 
+c) em caso de atuação conjunta entre a Polícia Federal e as forças de segurança pública estaduais ou distritais, 
+os valores serão rateados em partes iguais entre o Fundo Nacional de Segurança Pública e os Fundos de 
+Segurança Pública dos respectivos Estados ou do Distrito Federal; 
+III - decretação de perdimento total dos bens, direitos e valores, quando comprovado que o patrimônio da 
+empresa é essencialmente oriundo da atividade ilícita. 
+§ 11. As disposições desta Lei relativas à destinação de bens, direitos e valores, inclusive de natureza virtual, 
+não se aplicam às hipóteses que envolvam o tráfico ilícito de drogas, permanecendo tais ativos submetidos ao 
+regime jurídico específico previsto em legislação própria, com recolhimento ao fundo federal responsável pela 
+Política Nacional sobre Drogas. 
+ 
+Bloco 04:  
+2.2. Momento adequado.  
+O sequestro pode ser decretado “em qualquer fase do processo ou ainda antes de oferecida a denúncia ou 
+queixa”. 
+ 
+ 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+CPP 
+Art. 127.  O juiz, de ofício, a requerimento do Ministério Público ou do ofendido, ou mediante representação 
+da autoridade policial, poderá ordenar o sequestro, em qualquer fase do processo ou ainda antes de 
+oferecida a denúncia ou queixa. 
+ 
+Obs. 1: ação controlada;  
+A ação controlada pode recair sobre a prisão e medidas assecuratórias. 
+ 
+Lei n. 9.613/98 
+Art. 4º-B.  A ordem de prisão de pessoas ou as medidas assecuratórias de bens, direitos ou valores poderão 
+ser suspensas pelo juiz, ouvido o Ministério Público, quando a sua execução imediata puder comprometer as 
+investigações. (Incluído pela Lei nº 12.683, de 2012) 
+ 
+2.3. Defesa.  
+Como visto, prevalece o entendimento de que o contraditório é diferido, de forma que o acusado vai tomar 
+ciência do sequestro após sua decretação. 
+ 
+a) Embargos do acusado:  
+O art. 130 do CPP foi redigido quando o sequestro só recaia sobre bens de origem ilícita (confisco clássico). 
+Atualmente, com o art. 91, § 2º, do CP (depois da Lei 12.694/12), o sequestro pode recair sobre bens de origem 
+lícita, que não guardam relação com a prática delituosa, desde que em valor equivalente quando os bens de 
+origem ilícita não são encontrados ou estejam no exterior.  
+  
+CPP 
+Art. 130.  O sequestro poderá ainda ser embargado: 
+I - pelo acusado, sob o fundamento de não terem os bens sido adquiridos com os proventos da infração; 
+ 
+Em relação ao dispositivo abaixo a doutrina esclarece que em relação ao confisco clássico, para que o 
+sequestro seja decretado há a necessidade da comprovação do fumus boni iuris. Caso o acusado queira a 
+liberação do bem recai sobre ele, durante o processo, o ônus de comprovar a licitude de sua origem.    
+ 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+A comprovação da licitude do bem perdura apenas durante o decorrer do processo porque o juiz ordena a 
+liberação caso o MP não consiga comprovar a ilicitude da origem dos bens/valores.  
+ 
+Lei n. 9.613/98 
+Art. 4º (…) 
+§ 2º  O juiz determinará a liberação total ou parcial dos bens, direitos e valores quando comprovada a licitude 
+de sua origem, mantendo-se a constrição dos bens, direitos e valores necessários e suficientes à reparação 
+dos danos e ao pagamento de prestações pecuniárias, multas e custas decorrentes da infração penal. (Redação 
+dada pela Lei nº 12.683, de 2012) 
+ 
+CP 
+Art. 91. (…) 
+§ 1º Poderá ser decretada a perda de bens ou valores equivalentes ao produto ou proveito do crime quando 
+estes não forem encontrados ou quando se localizarem no exterior.   
+§ 2º Na hipótese do § 1o, as medidas assecuratórias previstas na legislação processual poderão abranger bens 
+ou valores equivalentes do investigado ou acusado para posterior decretação de perda.  (Incluído pela Lei nº 
+12.694, de 2012). 
+ 
+STJ: “(...) Portanto, para que o sequestro seja válido, necessária a presença de indícios de que o bem tenha 
+sido adquirido com proventos da infração. In casu, observa-se que os fatos delituosos descritos na denúncia 
+ocorreram, em tese, a partir do ano de 2002, razão pela qual merece provimento a irresignação da recorrente, 
+uma vez que o imóvel objeto de constrição foi adquirido pela mesma em 1987, consoante cópias de escritura 
+pública e certidão do cartório de registro de imóveis juntadas aos autos em apenso. Recurso ordinário 
+provido”. (STJ, 5ª Turma, RMS 28.627/RJ, Rel. Min. Jorge Mussi, DJe 30/11/2009). 
+ 
+b) Embargos de terceiro estranho à infração penal; 
+O terceiro em questão é completamente alheio ao acusado e a infração penal. Eles devem ser apreciados de 
+imediato pelo juízo penal.  
+Exemplo: o juiz determina o sequestro da casa “A” e o efetivam na casa “B”. 
+ 
+CPP 
+Art. 129.  O sequestro autuar-se-á em apartado e admitirá embargos de terceiro. 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+c) Embargos de terceiro que comprou o bem do acusado de boa-fé; 
+A aquisição deve ter sido realizada à título oneroso e  deve ficar evidenciada a boa-fé (preço da coisa). Eles 
+são apreciados apenas após o trânsito em julgado da sentença condenatória. 
+ 
+CPP 
+Art. 130.  O sequestro poderá ainda ser embargado: 
+(...) 
+II - pelo terceiro, a quem houverem os bens sido transferidos a título oneroso, sob o fundamento de tê-los 
+adquirido de boa-fé. 
+ 
+STF: “(...) O recorrente registrou, em nome de seus filhos absolutamente incapazes, bens imóveis adquiridos 
+durante o período investigado nos autos principais. Tal procedimento indica o possível intuito de fraudar ao 
+erário, caso o recorrente venha a ser condenado nos autos principais. Fraude ao erário que não guarda relação 
+com ilícito tributário, razão pela qual a instauração ou não de procedimento administrativo fiscal contra o 
+recorrente é irrelevante para a manutenção do arresto. Agravo regimental desprovido”. (STF, Pleno, AC 1.011 
+AgR/MG, Rel. Min. Joaquim Barbosa, j. 10/11/2006, DJ 02/02/2007).  
+ 
+Bloco 05: 
+2.4. Levantamento do sequestro.  
+É a perda da eficácia da medida. 
+ 
+CPP 
+Art. 131.  O sequestro será levantado: 
+I - se a ação penal não for intentada no prazo de sessenta dias, contado da data em que ficar concluída a 
+diligência; (esse prazo pode ser prorrogado) 
+II - se o terceiro, a quem tiverem sido transferidos os bens, prestar caução que assegure a aplicação do disposto 
+no art. 74, II, b, segunda parte, do Código Penal; (essa hipótese só se aplica ao terceiro) 
+III - se for julgada extinta a punibilidade ou absolvido o réu, por sentença transitada em julgado. (a doutrina 
+entende que a sentença que extingue a punibilidade ou absolve o réu já autoriza o levantamento do sequestro 
+pois eventual recurso não possui  efeito suspensivo e a própria decisão afasta o fumu boni iuris) 
+ 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+Obs.: A procedência dos embargos também autoriza o levantamento do sequestro. 
+ 
+STJ: “(...) Realizada a constrição dos bens em 22.8.2003, o oferecimento da denúncia depois de transcorrido 
+mais de sete anos do bloqueio, sem previsão para o término do processo, configura constrangimento ilegal a 
+determinar a concessão de habeas corpus de ofício para liberação dos bens apreendidos. (…) Habeas corpus 
+concedido de ofício para determinar a liberação dos bens 
+apreendidos, mediante a nomeação de seu legítimo proprietário como depositário”. (STJ, 6ª Turma, REsp 
+865.163/CE, Rel. Min. Og Fernandes, DJe  01/07/2011). 
+ 
+CPP 
+Art. 386. Parágrafo único.  Na sentença absolutória, o juiz: 
+II – ordenará a cessação das medidas cautelares e provisoriamente aplicadas; (Redação dada pela Lei n. 
+11.690/08). 
+ 
+2.5. Destinação final do sequestro.  
+O juiz se manifesta sobre a destinação na sentença. 
+ 
+O professor esclarece que é possível a alienação antecipada de determinados bens em razão da dificuldade 
+da manutenção da constrição. 
+ 
+Exemplo: Ferrari, Porsche, helicóptero.  
+ 
+CPP 
+Art. 387. (...) 
+§ 1º  O juiz decidirá, fundamentadamente, sobre a manutenção ou, se for o caso, a imposição de prisão 
+preventiva ou de outra medida cautelar, sem prejuízo do conhecimento de apelação que vier a ser interposta. 
+ 
+CPP 
+Art. 133.  Transitada em julgado a sentença condenatória, o juiz, de ofício ou a requerimento do interessado 
+ou do Ministério Público, determinará a avaliação e a venda dos bens em leilão público ujo perdimento tenha 
+sido decretado. (Redação dada pela Lei n. 13.964/19) 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+§1º Do dinheiro apurado, será recolhido aos cofres públicos o que não couber ao lesado ou a terceiro de boa-
+fé.  
+§2º O valor apurado deverá ser recolhido ao Fundo Penitenciário Nacional, exceto se houver previsão diversa 
+em lei especial. 
+ 
+CPP 
+Art. 124-A. Na hipótese de decretação de perdimento de obras de arte ou de outros bens de relevante valor 
+cultural ou artístico, se o crime não tiver vítima determinada, poderá haver destinação dos bens a museus 
+públicos.  
+ 
+MP/GO 2024 (FGV) - José, responsável por grande operação de subtração e posterior alienação de 
+motocicletas em âmbito nacional, adquiriu diversos imóveis com os valores pecuniários arrecadados por 
+intermédio da atividade ilícita. Desta forma, após tomar ciência dos fatos, João, Delegado de Polícia, deflagra 
+inquérito policial para investigar os crimes perpetrados por José, mapeando todos os apartamentos e casas 
+que pertencem ao agente e que são proventos das diversas infrações penais perpetradas, visando à adoção 
+das medidas legais cabíveis. Nesse cenário, considerando as disposições do Código de Processo Penal, assinale 
+a afirmativa correta. 
+(A) O juiz, de ofício, a requerimento do Ministério Público, do ofendido ou mediante representação da 
+autoridade policial, poderá ordenar o sequestro, em qualquer fase do processo ou ainda antes de oferecida a 
+denúncia. 
+(B) O sequestro dos bens imóveis, adquiridos pelo investigado com os proventos da infração, é cabível, salvo 
+se já tiveram sido transferidos a terceiro. 
+(C) O sequestro será levantado se a ação penal não for intentada no prazo de trinta dias, contado da data em 
+que ficar concluída a diligência. 
+(D) O sequestro autuar-se-á em apartado e admitirá embargos infringentes e de nulidade. 
+(E) Para a decretação do sequestro, bastará a existência de indícios mínimos da proveniência ilícita dos bens. 
+GABARITO: A 
+ 
+TJ/MS 2023 (FGV) Marcus Aurelius, funcionário público estadual, que desfruta de patrimônio evidentemente 
+superior aos seus ganhos, mas com pouquíssimos bens efetivamente em seu nome, é investigado pelos crimes 
+de corrupção e de lavagem de dinheiro. O Ministério Público requereu cautelarmente o sequestro dos bens 
+de Marcus Aurelius, tantos quanto bastem para assegurar, ao final da ação penal, a recomposição ao erário e 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+o perdimento dos bens que configuram produto dos referidos crimes. Quanto ao sequestro requerido, é 
+correto afirmar que: 
+(A) poderá o juiz decretar o sequestro alargado, vale dizer, dos bens correspondentes à diferença entre o valor 
+do patrimônio de Marcus Aurelius e aquele que seja compatível com seus rendimentos lícitos como 
+funcionário público; 
+(B) será o sequestro levantado pelo juiz se a ação penal não for intentada pelo Ministério Público, em face de 
+Marcus Aurelius, no prazo de quinze dias, contados da data em que 
+ficar concluída a diligência; 
+(C) poderá o juiz decretar o sequestro abrangendo bens ou valores equivalentes ao produto ou proveito dos 
+crimes quando estes não forem encontrados no patrimônio de Marcus Aurelius, ou quando se localizarem no 
+exterior; 
+(D) será necessária, para a decretação do sequestro pelo juiz, a existência de indícios veementes da 
+proveniência ilícita dos bens adquiridos por Marcus Aurelius com os proventos das infrações, se tais bens não 
+tiverem sido transferidos a terceiros; 
+(E) poderá o sequestro ser embargado pelo terceiro, a quem os bens tiverem sido transferidos por Marcus 
+Aurelius, a título gratuito, sob o fundamento de os terem adquirido sem má-fé. 
+GABARITO: C 
+ 
+TJ/GO 2023 (FGV) - Henrique, investigado em razão da prática de vultoso crime de estelionato cometido contra 
+Enéas, possui em seu patrimônio bens suficientes para assegurar a reparação do dano causado ao ofendido. 
+Nesse contexto, é correto afirmar que poderá: 
+(A) o ofendido Enéas requerer ao juiz a busca e apreensão dos bens constantes do patrimônio de Henrique; 
+(B) o ofendido Enéas requerer cautelarmente a perda alargada dos bens constantes do patrimônio de 
+Henrique;  
+(C) o ofendido Enéas requerer ao juiz a decretação do sequestro dos bens constantes do patrimônio de 
+Henrique; 
+(D) o Ministério Público requerer ao juiz o sequestro alargado dos bens constantes do patrimônio de Henrique; 
+(E) o juiz de ofício decretar cautelarmente a perda alargada dos bens constantes do patrimônio de Henrique. 
+GABARITO: C 
+ 
+(MPE- PROMOTOR DE JUSTIÇA – MP/PR - 2016). Assinale a alternativa correta: 
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+(A) O sequestro, modalidade de medida cautelar real, pode recair sobre bens imóveis e móveis, desde que 
+sejam estes produtos do crime, ou seja, produtos diretos da infração; 
+(B) O levantamento do sequestro ocorrerá exclusivamente nas hipóteses de não ajuizamento da ação penal 
+no prazo de 60 dias, a contar da data em que for concluída a diligência, extinção da punibilidade ou absolvição 
+do réu; 
+(C) O sequestro é cabível em qualquer fase do processo ou mesmo antes de oferecida a denúncia, hipótese na 
+qual pode ser decretado pela autoridade não investida de jurisdição, como é o caso da Comissão Parlamentar 
+de Inquérito; 
+(D) Decretado o sequestro em processo que se apura a prática do crime de tráfico de drogas, os embargos em 
+que se pleiteia a liberação do bem ou valores será decidida apenas após o trânsito em julgado da respectiva 
+sentença absolutória; 
+(E) Caso não sejam encontrados os bens adquiridos com o produto do crime, ou localizando-se estes no 
+exterior, podem ser sequestrados bens ou valores lícitos equivalentes pertencentes ao investigado ou 
+acusado. 
+Gabarito: E 
+ 
+(MP/MG – Maio de 2018). Examine as alternativas abaixo, assinalando a incorreta: 
+a) A exigência de trânsito em julgado da sentença condenatória, para o julgamento de embargos opostos ao 
+sequestro, não se aplica ao terceiro inteiramente estranho ao fato criminoso; 
+b) Pode o juiz, no curso do processo ou antes dele, de ofício ou a requerimento da parte, determinar a 
+produção de prova, a hipoteca legal e o sequestro de bens; 
+c) Será o sequestro levantado se a ação penal não for intentada no prazo de sessenta dias da conclusão da 
+diligência, o mesmo ocorrendo com o arresto se o réu for absolvido ou for julgada extinta sua punibilidade; 
+d) A legitimidade do Ministério Público para promover medidas assecuratórias, na hipótese de o ofendido 
+pobre que lhe requeira, sujeita-se à inconstitucionalidade progressiva. 
+GABARITO: B 
+ 
+(Procurador da República-Março/2017). No caso de embargos de terceiro em que se sustenta que os bens 
+foram transferidos a título oneroso e adquiridos de boa fé, é integralmente correto dizer que há expressa 
+determinação na legislação de que não poderá ser pronunciada decisão nesses embargos antes de passar em 
+julgado a sentença condenatória, bem assim que se esse terceiro de boa fé a quem tiverem sido transferidos 
+os bens prestar caução que garanta a reparação poderá ser levantado o sequestro. 
+
+ 
+ 
+20 
+www.g7juridico.com.br 
+GABARITO: ERRADA 
+ 
+2.6. Sequestro de bens de pessoas indiciadas por crimes de que resultar prejuízo para a Fazenda Pública 
+(Decreto-Lei n. 3.240/41). 
+De acordo com a jurisprudência, o Decreto-Lei n. 3.240/41 continua válido - ele é considerado como norma 
+especial em relação ao CPP, com aplicação restrita aos casos que resultem prejuízo a Fazenda Pública (sendo 
+essa a especificidade). 
+ 
+Decreto-Lei n. 3.240/41 
+Art. 1º Ficam sujeitos a sequestro os bens de pessoa indiciada por crime de que resulta prejuízo para a Fazenda 
+Pública, ou por crime definido no Livro II, Títulos V, VI e VII da Consolidação das Leis Penais desde que dele 
+resulte locupletamento ilícito para o indiciado.  
+ 
+Decreto-Lei n. 3.240/41 
+Art. 4º O sequestro pode recair sobre todos os bens do indiciado, e compreender os bens em poder de 
+terceiros desde que estes os tenham adquirido dolosamente, ou com culpa grave. (pode recair sobre bens de 
+origem lícita ou ilícita) 
+Os bens doados após a prática do crime serão sempre compreendidos no sequestro. 
+ 
+MP/SC 2023 (CESPE/CEBRASPE) - Acerca das questões e procedimentos incidentes, do sequestro de bens e 
+das provas, julgue os seguintes itens.  
+106. Segundo o Código de Processo Penal, em caso de arguição de suspeição do membro do Ministério 
+Público, o magistrado, depois de ouvi-lo, decidirá, sem recurso, sendo possível a produção de provas.  
+107. Segundo a jurisprudência do STF, são lícitas as sucessivas renovações de interceptação telefônica, desde 
+que, verificados os requisitos legais e demonstradas a necessidade da medida diante de elementos concretos 
+e a complexidade da investigação, a decisão judicial inicial e as prorrogações sejam devidamente motivadas, 
+com justificativa legítima, ainda que sucinta, a embasar a continuidade das investigações.  
+108. De acordo com o Decreto-lei n. 3.240/1941, o sequestro é decretado pela autoridade judiciária, sem 
+audiência da parte, a requerimento do Ministério Público fundado em representação da autoridade incumbida 
+do processo administrativo ou do inquérito policial.  
+
+ 
+ 
+21 
+www.g7juridico.com.br 
+109. Embora esteja incorporada ao direito processual penal brasileiro nos âmbitos doutrinário e 
+jurisprudencial, a aplicação da teoria dos frutos da árvore envenenada não é legalmente prevista pelo 
+ordenamento jurídico pátrio.  
+GABARITO: 
+106. C 
+107. C 
+108. C 
+109. E 
+ 
+3. Especialização e registro da hipoteca legal. 
+A hipoteca é direito real de garantia que recai sobre bem imóvel. Ela pode ser: 
+- convencional: decorre de acordo entre as partes; 
+- judicial: imposta pelo magistrado para assegurar direito do credor; 
+- legal: decorre de lei. 
+ 
+Obs.: A hipoteca legal é conceituada no CC/02. O CPP apenas prescreve o procedimento para que ela seja 
+registrada em cartório. 
+ 
+A hipoteca só pode ser realizada durante o curso do processo, ou seja, a especialização e o registro da hipoteca 
+legal não é cabível na fase investigatória. 
+ 
+Ela pode recair apenas sobre bens imóveis. 
+ 
+CPP 
+Art. 134.  A hipoteca legal sobre os imóveis do indiciado poderá ser requerida pelo ofendido em qualquer fase 
+do processo, desde que haja certeza da infração e indícios suficientes da autoria. 
+ 
+O art. 135 do CPP trata do procedimento: 
+CPP 
+Art. 135.  Pedida a especialização mediante requerimento, em que a parte estimará o valor da 
+responsabilidade civil, e designará e estimará o imóvel ou imóveis que terão de ficar especialmente 
+
+ 
+ 
+22 
+www.g7juridico.com.br 
+hipotecados, o juiz mandará logo proceder ao arbitramento do valor da responsabilidade e à avaliação do 
+imóvel ou imóveis. 
+§1º A petição será instruída com as provas ou indicação das provas em que se fundar a estimação da 
+responsabilidade, com a relação dos imóveis que o responsável possuir, se outros tiver, além dos indicados no 
+requerimento, e com os documentos comprobatórios do domínio. 
+§2º  O arbitramento do valor da responsabilidade e a avaliação dos imóveis designados far-se-ão por perito 
+nomeado pelo juiz, onde não houver avaliador judicial, sendo-lhe facultada a consulta dos autos do processo 
+respectivo. 
+§3o  O juiz, ouvidas as partes no prazo de dois dias, que correrá em cartório, poderá corrigir o arbitramento 
+do valor da responsabilidade, se Ihe parecer excessivo ou deficiente. 
+§4o  O juiz autorizará somente a inscrição da hipoteca do imóvel ou imóveis necessários à garantia da 
+responsabilidade. 
+§5o  O valor da responsabilidade será liquidado definitivamente após a condenação, podendo ser requerido 
+novo arbitramento se qualquer das partes não se conformar com o arbitramento anterior à sentença 
+condenatória. 
+§6o  Se o réu oferecer caução suficiente, em dinheiro ou em títulos de dívida pública, pelo valor de sua cotação 
+em Bolsa, o juiz poderá deixar de mandar proceder à inscrição da hipoteca legal. 
+ 
+Código Civil de 1916 
+Art. 827. A lei confere hipoteca: 
+(...) 
+VII – ao ofendido, ou aos seus herdeiros, sobre os imóveis do delinquente, para satisfação do dano causado 
+pelo delito e pagamento das custas; 
+VII – à Fazenda Pública Federal, Estadual ou Municipal, sobre os imóveis do delinquente, para o cumprimento 
+das penas pecuniárias e o pagamento das custas. (essa hipótese deixou de existir - art. 1.489, III, CC/02) 
+ 
+Código Civil 
+Art. 1.489. A lei confere hipoteca: 
+(...) 
+III - ao ofendido, ou aos seus herdeiros, sobre os imóveis do delinqüente, para satisfação do dano causado 
+pelo delito e pagamento das despesas judiciais; 
+ 
+
+ 
+ 
+23 
+www.g7juridico.com.br 
+Obs. 1: distinção entre o sequestro e a especialização e registro da hipoteca legal;  
+O sequestro é cabível em qualquer fase da persecução penal , podendo recair sobre bens móveis ou imóveis. 
+O registro da hipoteca legal só pode ser realizado durante o processo e em relação a bens imóveis. 
+ 
+O sequestro pode recair sobre bens de origem ilícita (regra) e lícita (subsidiário). O registro da hipoteca legal 
+só pode recair sobre bem de origem lícita.  
+ 
+Obs. 2: bens de família;  
+O registro da hipoteca legal pode recair sobre bens de família. 
+ 
+Lei n. 8.009/90 
+Art. 3º A impenhorabilidade é oponível em qualquer processo de execução civil, fiscal, previdenciária, 
+trabalhista ou de outra natureza, salvo se movido: 
+(...) 
+VI - por ter sido adquirido com produto de crime ou para execução de sentença penal condenatória a 
+ressarcimento, indenização ou perdimento de bens. 
+ 
+Obs. 3: momento adequado - apenas durante a fase processual. 
+ 
+CPP 
+Art. 134.  A hipoteca legal sobre os imóveis do indiciado poderá ser requerida pelo ofendido em qualquer fase 
+do processo, desde que haja certeza da infração e indícios suficientes da autoria. 
+ 
+Obs. 4: pressupostos - basta a comprovação do fumus boni iuris. 
+ 
+Obs. 5: legitimidade;  
+Regra: ofendido. 
+ 
+MP: pode atuar no interesse da Fazenda Pública ou no caso da vítima ser pobre. 
+ 
+Em relação a Fazenda Pública: 
+
+ 
+ 
+24 
+www.g7juridico.com.br 
+- 1ª corrente: afirma a inexistência da possibilidade de atuação do MP em favor da Fazenda Pública porque o 
+CC/02 não contempla essa hipótese. Além disso, o art. 129, IX, da CF, veda essa atuação. 
+ 
+- 2ª corrente: a jurisprudência entende ser possível essa atuação do MP em favor  da Fazenda Pública porque 
+ele estaria agindo para resguardar o pagamento das penas pecuniárias. 
+ 
+Em relação a vítima pobre: a doutrina entende que o trecho “ou se o ofendido for pobre e o requerer” do art. 
+142 do CPP deve ser interpretado sob a mesma ótica do art. 68 do CPP - se existe ou não a presença de 
+Defensoria Pública na Comarca. 
+ 
+CPP 
+Art. 142.  Caberá ao Ministério Público promover as medidas estabelecidas nos arts. 134 e 137, se houver 
+interesse da Fazenda Pública, ou se o ofendido for pobre e o requerer. 
+ 
+CPP 
+Art. 144.  Os interessados ou, nos casos do art. 142, o Ministério Público poderão requerer no juízo cível, 
+contra o responsável civil, as medidas previstas nos arts. 134, 136 e 137. 
+ 
+CF 
+Art. 129. São funções institucionais do Ministério Público: 
+(...)  
+IX - exercer outras funções que lhe forem conferidas, desde que compatíveis com sua finalidade, sendo-lhe 
+vedada a representação judicial e a consultoria jurídica de entidades públicas. 
+ 
+STJ: “(...) Com a edição da Lei n. 9.268/96, a qual deu nova redação ao art. 51 do Código Penal, modificou-se 
+o procedimento de cobrança da pena de multa, passando-se a aplicar as regras referentes à Fazenda Pública 
+sem que, no entanto, a pena de multa tenha perdido sua natureza jurídica de sanção penal. Hipótese na qual 
+a legitimidade do Ministério Público para requerer o pedido de arresto está assegurada tanto pelo art. 142 do 
+Código de Processo Penal quanto pela própria titularidade da ação penal, conferida pela Constituição Federal. 
+(...)”. (STJ, 6ª Turma, Resp 1.275.834/PR, Rel. Min. Cericson Maranho – Desembargador convocado do TJ/SP, 
+DJe 25/03/2015). 
+ 
+
+ 
+ 
+25 
+www.g7juridico.com.br 
+MP-MG 2023. Assinale a alternativa CORRETA:  
+A)  O sequestro previsto como medida assecuratória no Código de Processo Penal fundamenta-se no interesse 
+estatal e deve recair necessariamente sobre bens imóveis determinados.  
+B)  Na previsão do Código de Processo Penal, o Ministério Público tem legitimidade para requerer a 
+especialização da hipoteca legal.  
+C)  As medidas assecuratórias previstas na legislação processual penal não podem ser usadas para garantir 
+valores a serem perdidos no confisco por equivalência.  
+D)  O veículo apreendido em transporte de droga ilícita poderá ser utilizado, mediante autorização judicial, 
+pelos órgãos de segurança pública, salvo se provada sua origem lícita.  
+Gabarito: B  
+ 
+TJ/DFT 2023 (CESPE/CEBRASPE) - De acordo com o CPP e com a jurisprudência dos tribunais superiores, 
+assinale a opção correta, relativa a questões e processos incidentes.  
+A. A hipoteca legal sobre os imóveis do indiciado pode ser requerida em qualquer fase do processo pelo 
+ofendido, desde que haja certeza da infração e indícios suficientes de autoria.  
+B. Para a decretação do sequestro, são necessários indícios seguros de autoria criminosa.  
+C. É cabível sequestro de bens móveis, advindos de infração penal, salvo se transferidos a terceiro.  
+D. A arguição de falsidade feita por procurador não exige poderes especiais.  
+E. É cabível mandado de segurança contra decisão que indefira o pleito de restituição dos bens sequestrados.  
+GABARITO: A 
+ 
+Bloco 06:  
+4. Arresto prévio (ou preventivo): medida pré-cautelar que visa resguardar ulterior inscrição da hipoteca legal. 
+ 
+CPP  
+Art. 136. O arresto do imóvel poderá ser decretado de início, revogando-se, porém, se no prazo de 15 (quinze) 
+dias não for promovido o processo de inscrição da hipoteca legal. (Redação dada pela Lei nº 11.435, de 2006) 
+ 
+5. Arresto subsidiário de bens móveis: ele é subsidiário em relação à hipoteca legal. 
+ 
+CPP 
+
+ 
+ 
+26 
+www.g7juridico.com.br 
+Art. 137.  Se o responsável não possuir bens imóveis ou os possuir de valor insuficiente, poderão ser arrestados 
+bens móveis suscetíveis de penhora, nos termos em que é facultada a hipoteca legal dos imóveis. 
+§1º Se esses bens forem coisas fungíveis e facilmente deterioráveis, proceder-se-á na forma do §5º do art. 
+120. 
+§2º Das rendas dos bens móveis poderão ser fornecidos recursos arbitrados pelo juiz, para a manutenção do 
+indiciado e de sua família. 
+ 
+Obs. 1: distinção entre o registro da hipoteca legal e o arresto subsidiário do art. 137 do CPP - o registro da 
+hipoteca legal recai apenas sobre bens móveis. 
+ 
+Obs. 2: bens de família - não é possível o arresto subsidiário de bem de família 
+ 
+Lei n. 8.009/90 
+Art. 3º A impenhorabilidade é oponível em qualquer processo de execução civil, fiscal, previdenciária, 
+trabalhista ou de outra natureza, salvo se movido: 
+(...) 
+VI - por ter sido adquirido com produto de crime ou para execução de sentença penal condenatória a 
+ressarcimento, indenização ou perdimento de bens. 
+ 
+Lei n. 8.009/90 
+Art. 1º O imóvel residencial próprio do casal, ou da entidade familiar, é impenhorável e não responderá por 
+qualquer tipo de dívida civil, comercial, fiscal, previdenciária ou de outra natureza, contraída pelos cônjuges 
+ou pelos pais ou filhos que sejam seus proprietários e nele residam, salvo nas hipóteses previstas nesta lei. 
+Parágrafo único. A impenhorabilidade compreende o imóvel sobre o qual se assentam a construção, as 
+plantações, as benfeitorias de qualquer natureza e todos os equipamentos, inclusive os de uso profissional, 
+ou móveis que guarnecem a casa, desde que quitados. 
+ 
+6. Utilização de bens sequestrados, apreendidos ou sujeitos a qualquer medida assecuratória pelos órgãos 
+de segurança pública.  
+Esse tema foi introduzido no CPP pelo Pacote Anticrime. 
+ 
+Obs.: a utilização do bem deve versar exclusivamente sobre o interesse público. 
+
+ 
+ 
+27 
+www.g7juridico.com.br 
+ 
+CPP 
+Art. 133-A. O juiz poderá autorizar, constatado o interesse público, a utilização de bem sequestrado, 
+apreendido ou sujeito a qualquer medida assecuratória pelos órgãos de segurança pública previstos no art. 
+144 da CF, do sistema prisional, do sistema socioeducativo, da Força Nacional de Segurança Pública e do 
+Instituto Geral de Perícia, para o desempenho de suas atividades. (Incluído pela Lei n. 13.964, de 2019) 
+§ 1º O órgão de segurança pública participante das ações de investigação ou repressão da infração penal que 
+ensejou a constrição do bem terá prioridade na sua utilização.    
+§ 2º Fora das hipóteses anteriores, demonstrado o interesse público, o juiz poderá autorizar o uso do bem 
+pelos demais órgãos públicos.   
+§ 3º Se o bem a que se refere o caput deste artigo for veículo, embarcação ou aeronave, o juiz ordenará à 
+autoridade de trânsito ou ao órgão de registro e controle a expedição de certificado provisório de registro e 
+licenciamento em favor do órgão público beneficiário, o qual estará isento do pagamento de multas, encargos 
+e tributos anteriores à disponibilização do bem para a sua utilização, que deverão ser cobrados de seu 
+responsável.  
+§ 4º Transitada em julgado a sentença penal condenatória com a decretação de perdimento dos bens, 
+ressalvado o direito do lesado ou terceiro de boa-fé, o juiz poderá determinar a transferência definitiva da 
+propriedade ao órgão público beneficiário ao qual foi custodiado o bem.   
+ 
+7. Alienação antecipada.  
+CPP 
+Art. 144-A.  O juiz determinará a alienação antecipada para preservação do valor dos bens sempre que 
+estiverem sujeitos a qualquer grau de deterioração ou depreciação, ou quando houver dificuldade para sua 
+manutenção. (Incluído pela Lei n. 12.694/12). §1º O leilão far-se-á preferencialmente por meio eletrônico. 
+§ 2o  Os bens deverão ser vendidos pelo valor fixado na avaliação judicial ou por valor maior. Não alcançado 
+o valor estipulado pela administração judicial, será realizado novo leilão, em até 10 (dez) dias contados da 
+realização do primeiro, podendo os bens ser alienados por valor não inferior a 80% (oitenta por cento) do 
+estipulado na avaliação judicial.                  
+§ 3o  O produto da alienação ficará depositado em conta vinculada ao juízo até a decisão final do processo, 
+procedendo-se à sua conversão em renda para a União, Estado ou Distrito Federal, no caso de condenação, 
+ou, no caso de absolvição, à sua devolução ao acusado. (a doutrina afirma que somente após ser resguardada 
+a reparação do dano e que só pode ser decretada durante a fase judicial) 
+
+ 
+ 
+28 
+www.g7juridico.com.br 
+§ 4o  Quando a indisponibilidade recair sobre dinheiro, inclusive moeda estrangeira, títulos, valores 
+mobiliários ou cheques emitidos como ordem de pagamento, o juízo determinará a conversão do numerário 
+apreendido em moeda nacional corrente e o depósito das correspondentes quantias em conta judicial.        
+§5º No caso da alienação de veículos, embarcações ou aeronaves, o juiz ordenará à autoridade de trânsito ou 
+ao equivalente órgão de registro e controle a expedição de certificado de registro e licenciamento em favor 
+do arrematante, ficando este livre do pagamento de multas, encargos e tributos anteriores, sem prejuízo de 
+execução fiscal em relação ao antigo proprietário. 
+ § 6o  O valor dos títulos da dívida pública, das ações das sociedades e dos títulos de crédito negociáveis em 
+bolsa será o da cotação oficial do dia, provada por certidão ou publicação no órgão oficial. 
+ 
+7.1. Momento adequado: somente na fase judicial. 
+ 
+7.2. Pressupostos:  
+A finalidade é preservação do valor da coisa e o bem deve estar sujeito a um grau absurdo de deterioração ou 
+depreciação ou que exista dificuldade em sua manutenção.  
+ 
+- a 5ª Turma do STJ (AgRg no RMS 68.895/MS, Rel. Min. Joel Ilan Paciornik, j. 06.03.2023, Dje 09.03.2023) 
+admitiu a alienação antecipada de aeronave usada para o transporte aéreo internacional de drogas, eis que 
+se trata de bem que não pode simplesmente ficar guardado em um hangar sem a realização de diversos 
+procedimentos, como o funcionamento do motor e checagem dos sistemas de direção e hidráulica, entre 
+outros, os quais oneram sobremaneira a sua guarda, além da desvalorização a cada ano que passa. Na mesma 
+linha: STJ, 5a Turma, AgRg no REsp 1.964.491/MT, Rel. Min. Reynaldo Soares da Fonseca, DJe de 31/3/2022. 
+ 
+7.3. Legitimidade: todos os interessados. 
+- MP; 
+- Ofendido; 
+- Acusado. 
+ 
+8. Ação civil de perdimento de bens (ação civil de confisco ou ação civil de extinção de domínio). 
+Para a reparação do dano existe a reparação civil ex delicto. 
+Para o confisco existe a ação civil de perdimento de bens. 
+ 
+
+ 
+ 
+29 
+www.g7juridico.com.br 
+Até o Marco Legal o confisco só poderia existir como efeito da condenação, sendo necessário o trânsito em 
+julgado da sentença penal condenatória.  
+ 
+Ela é um processo judicial in rem, ou seja, instaurado contra a propriedade e não contra o autor do delito - é 
+mais célere e o princípio da presunção de inocência é afastado por se tratar de processo cível. 
+ 
+Cuidado: só se aplica aos crimes previstos na Lei 15.358/36. 
+  
+Lei n. 15.358/26 
+DA AÇÃO CIVIL DE PERDIMENTO DE BENS 
+Art. 12. Para os crimes previstos nesta Lei, fica instituída a ação civil autônoma de perdimento de bens, que 
+tem por objeto a extinção dos direitos de posse e propriedade e de todos os demais direitos, reais ou pessoais, 
+sobre bens de qualquer natureza ou valores, que sejam produto ou proveito, direto ou indireto, de atividade 
+ilícita ou com a qual estejam relacionados, bem como sua transferência em favor da União, dos Estados, do 
+Distrito Federal ou dos Municípios, sem direito a indenização.   
+§ 1º A perda civil de bens abrangerá a propriedade ou a posse de coisas corpóreas e incorpóreas e outros 
+direitos, reais ou pessoais, e seus frutos.  
+§ 2º Poderá ser decretada a perda de bens ou valores equivalentes ao produto ou proveito da atividade ilícita 
+quando eles não forem encontrados ou quando se localizarem no exterior. 
+§ 3º A ação civil de perdimento de bens é imprescritível. 
+Art. 13. A perda civil de bens será declarada, na forma do art. 12 desta Lei, nas hipóteses em que o bem, 
+direito, valor, patrimônio ou seu incremento:  
+I - proceda, direta ou indiretamente, dos crimes previstos nesta Lei;  
+II - seja utilizado como meio ou instrumento para a realização dos crimes previstos nesta Lei;  
+III - esteja relacionado ou destinado à prática dos crimes previstos nesta Lei; 
+IV - seja utilizado para ocultar, encobrir ou dificultar a identificação ou a localização de bens oriundos dos 
+crimes previstos nesta Lei;  
+V - proceda de alienação, de permuta ou de outra espécie de negócio jurídico com bens abrangidos por 
+quaisquer das hipóteses previstas nos incisos I, II, III e IV deste caput.  
+§ 1º A transmissão de bens a terceiros não obstará a declaração de perda civil de bens, nos termos desta Lei.  
+
+ 
+ 
+30 
+www.g7juridico.com.br 
+§ 2º O disposto neste artigo não se aplica ao lesado e ao terceiro interessado que, agindo de boa-fé, pelas 
+circunstâncias ou pela natureza do negócio, por si ou por seu representante, não tinham condições de 
+conhecer a procedência, utilização ou destinação ilícita do bem. 
+ 
+Art. 14. Caberá a perda civil de bens, direitos ou valores situados no Brasil, ainda que a atividade ilícita tenha 
+sido praticada no exterior.   
+§ 1º Na falta de previsão em tratado, os bens, direitos ou valores objeto da perda civil por solicitação de 
+autoridade estrangeira competente, ou os recursos provenientes da sua alienação, serão repartidos em partes 
+iguais entre o Brasil e o Estado requerente.  
+§ 2º Antes da repartição, serão deduzidas as despesas efetuadas com a guarda e manutenção dos bens, assim 
+como aquelas decorrentes dos custos necessários à alienação ou à devolução. 
+Art. 15. O Ministério Público e o órgão de representação judicial da pessoa jurídica legitimada, da 
+administração direta ou indireta da União, dos Estados, do Distrito Federal ou dos Municípios poderão 
+instaurar procedimento preparatório para o ajuizamento de ação declaratória de perda civil da propriedade 
+ou da posse. 
+Parágrafo único. O Ministério Público poderá requisitar e o órgão de representação judicial da pessoa jurídica 
+de direito público ou privado, da administração pública direta ou indireta, legitimado poderá solicitar de 
+qualquer órgão ou entidade pública e banco de dados de natureza pública certidões, informações, exames, 
+perícias ou informações de particular que julgarem necessários para a instrução dos procedimentos de que 
+trata o caput deste artigo, no prazo que assinalar, em conformidade com a urgência e a complexidade da 
+apuração.  
+ 
+Art. 16. O órgão ou entidade pública que verificar indícios de que bens, direitos ou valores se encontrem nas 
+hipóteses de perda civil previstas nesta Lei deverá comunicar o fato ao Ministério Público e ao órgão de 
+representação judicial da pessoa jurídica de direito público a que estiver vinculado. 
+Parágrafo único. Verificada a existência de interesse de outra pessoa jurídica de direito público, as informações 
+recebidas na forma do caput deste artigo deverão ser compartilhadas com o respectivo Ministério Público e 
+com órgão de representação judicial.  
+Art. 17. A declaração de perda civil independe da aferição de responsabilidade civil ou criminal, bem como do 
+desfecho das respectivas ações civis ou penais, ressalvada a sentença penal absolutória que taxativamente 
+reconheça a inexistência do fato. 
+
+ 
+ 
+31 
+www.g7juridico.com.br 
+Parágrafo único. Se o pedido de perdimento de bens for julgado, em definitivo, improcedente por insuficiência 
+de provas, qualquer legitimado poderá propor outra ação com idêntico fundamento, valendo-se de nova 
+prova. 
+ 
+Art. 18. A ação será proposta:  
+I - pela União, pelos Estados, pelo Distrito Federal ou pelos Municípios e pelas respectivas entidades da 
+administração pública indireta;  
+II - pelo Ministério Público Federal nos casos de competência cível da Justiça Federal;   
+III - pelo Ministério Público dos Estados ou do Distrito Federal e Territórios nos demais casos.  
+§ 1º Nos casos em que não for autor, o Ministério Público intervirá obrigatoriamente como fiscal da ordem 
+jurídica.  
+§ 2º Quando intervier como fiscal da ordem jurídica, o Ministério Público poderá aditar a petição inicial e, em 
+caso de desistência ou abandono da ação por ente legitimado, assumirá a titularidade ativa.  
+Art. 19. Figurará no polo passivo da ação o titular ou possuidor dos bens, direitos ou valores.  
+Parágrafo único. O preposto, gerente ou administrador de pessoa jurídica estrangeira presume-se autorizado 
+a receber citação inicial.  
+ 
+Art. 20. Se não for possível determinar o proprietário ou o possuidor, figurarão no polo passivo da ação réus 
+incertos, que serão citados por edital, do qual constará a descrição dos bens.  
+§ 1º Quando qualquer pessoa física ou jurídica se apresentar como titular dos bens, ela poderá ingressar no 
+polo passivo da relação processual, recebendo o processo na fase e no estado em que se encontra.  
+§ 2º Aos réus incertos será nomeado curador especial, mesmo na hipótese do § 1º deste artigo.  
+Art. 21. A ação poderá ser proposta no foro do local do fato ou do dano e, se não forem conhecidos, no foro 
+da situação dos bens ou do domicílio do réu. 
+Parágrafo único. A propositura da ação prevenirá a competência do juízo para todas as ações de perda civil de 
+bens posteriormente intentadas que possuam a mesma causa de pedir ou o mesmo objeto.  
+ 
+Art. 22. A ação de que trata esta Lei comportará, a qualquer tempo, a concessão de quaisquer medidas de 
+urgência que se mostrem necessárias para garantir a eficácia do provimento final, mesmo que ainda não tenha 
+sido identificado o titular dos bens.  
+§ 1° As medidas de urgência, concedidas em caráter preparatório, perderão a sua eficácia se a ação de 
+conhecimento não for proposta no prazo de 365 (trezentos e sessenta e cinco) dias, contado da sua efetivação, 
+
+ 
+ 
+32 
+www.g7juridico.com.br 
+prorrogável por igual período, desde que reconhecida a necessidade em decisão fundamentada pelo juiz da 
+causa.  
+§ 2° Sem prejuízo da manutenção da eficácia das medidas de urgência enquanto presentes os seus 
+pressupostos, eventuais pedidos de liberação serão examinados caso a caso, podendo o juiz determinar a 
+prática dos atos necessários à conservação de bens, direitos ou valores.  
+§ 3° Realizada a constrição do bem, o juiz imediatamente deliberará a respeito da alienação antecipada, ou 
+sobre a nomeação de administrador.  
+§ 4º Uma vez efetivada a constrição do bem, o processo judicial terá prioridade de tramitação.  
+ 
+Art. 23. O juiz, quando necessário, após ouvir o Ministério Público, nomeará pessoa física ou jurídica 
+qualificada para a administração dos bens, direitos ou valores sujeitos a medidas de urgência, mediante termo 
+de compromisso.  
+Art. 24. A pessoa responsável pela administração dos bens:  
+I - fará jus à remuneração de até 10% (dez por cento) do valor dos bens envolvidos no objeto da ação, fixada 
+pelo juiz, que será satisfeita, preferencialmente, com os frutos dos bens objeto da administração;  
+II - prestará contas da gestão dos bens periodicamente em prazo a ser fixado pelo juiz, quando for destituída 
+da administração, quando encerrado o processo de conhecimento e sempre que o juiz assim o determinar,  
+III - realizará todos os atos inerentes à manutenção dos bens, inclusive a contratação de seguro quando 
+necessária, vedada a prática de qualquer ato de alienação de domínio;  
+IV - poderá ceder onerosamente a utilização dos bens para terceiros, exigindo-se contratação de seguro por 
+parte do cessionário, se assim determinar o juiz em razão da natureza do bem ou das circunstâncias relativas 
+ao seu uso.   
+ 
+Art. 25. Julgado procedente o pedido, o juiz determinará as medidas necessárias à transferência definitiva dos 
+bens, direitos ou valores.  
+Parágrafo único. Se o pedido for julgado improcedente por insuficiência de provas, qualquer legitimado 
+poderá propor nova ação com idêntico fundamento, desde que instruída com nova prova. 
+Art. 26. Na ação civil de perdimento de bens, não haverá adiantamento de custas, emolumentos, honorários 
+periciais e quaisquer outras despesas, nem condenação do autor, salvo a hipótese de comprovada má-fé, em 
+honorários de advogado, custas e despesas processuais. 
+§ 1º Se for necessária perícia, ela será realizada preferencialmente por peritos integrantes dos quadros da 
+administração pública direta e indireta.   
+
+ 
+ 
+33 
+www.g7juridico.com.br 
+§ 2º Nos casos de realização de perícia a requerimento do autor ou de ofício, se for imprescindível a nomeação 
+de perito não integrante da administração pública, as despesas para a sua efetivação serão adiantadas pela 
+União, pelo Estado, pelo Distrito Federal ou pelo Município interessado na ação prevista nesta Lei, conforme 
+o caso.  
+§ 3º As despesas com a perícia e os honorários do perito não integrante da administração pública serão pagos 
+ao final pelo réu, caso vencido, ou pela União, pelo Estado, pelo Distrito Federal ou pelo Município, conforme 
+o caso. 
+ 
+Art. 27. Em caso de procedência definitiva do pedido, os recursos auferidos com a declaração de perda civil 
+de bens e as multas previstas nesta Lei serão incorporados ao domínio da União, dos Estados, do Distrito 
+Federal ou dos Municípios, conforme o caso.   
+Parágrafo único. Na hipótese de improcedência do pedido, os valores a que se refere o caput deste artigo, 
+corrigidos monetariamente, serão restituídos ao seu titular.  
+Art. 28. O terceiro que, não sendo réu na ação penal correlata, espontaneamente prestar informações ou 
+fornecer provas efetivamente relevantes para o esclarecimento das questões de fato relativas ao mérito da 
+ação de que trata esta Lei e colaborar, ainda, de modo eficaz para a localização dos bens fará jus à retribuição 
+de até 5% (cinco por cento) do produto obtido com a liquidação dos bens.   
+Parágrafo único. A retribuição pecuniária ao terceiro colaborador será, de modo fundamentado, fixada na 
+sentença. 
+ 

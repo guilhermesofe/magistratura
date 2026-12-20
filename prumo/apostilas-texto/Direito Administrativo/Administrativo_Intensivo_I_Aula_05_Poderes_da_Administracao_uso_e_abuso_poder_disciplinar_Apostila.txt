@@ -1,0 +1,326 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+INTENSIVO I 
+BARNEY BICHARA 
+DIREITO ADMINISTRATIVO 
+AULA 5 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário 
+ 
+Poderes da Administração  
+Uso e abuso de poder  
+Modalidade de poderes da administração 
+Poder disciplinar  
+ 
+ 
+ 
+ 
+ 
+Bloco 1 
+ 
+ 
+Tema: Poderes da Administração 
+ 
+1. CONCEITO 
+ 
+Os poderes da Administração são o conjunto de prerrogativas que a ordem jurídica reconhece à Administração 
+Pública para garantir a supremacia do interesse público sobre o interesse particular. 
+ 
+É importante distinguir os poderes constitucionais dos poderes administrativos. 
+✓ Os poderes Administrativos possuem natureza instrumental (são prerrogativas); ao passo que os 
+poderes constitucionais são orgânicos.  
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+✓ Lembre-se que “quem quer os fins, oferece os meios”. Se a ordem jurídica pretende que a 
+Administração garanta o interesse público, ela deve oferecer os meios para tanto, que são os poderes 
+da Administração. 
+ 
+O professor destaca que, ao longo da matéria poderes da Administração, há foco para a questão da vinculação 
+e discricionariedade. 
+✓ O poder vinculado é a ideia de que a Administração, presentes os requisitos legais, deve aplicar a lei e 
+praticar o ato (sem margem de liberdade). 
+✓ O poder  discricionário é aquele que a lei dá liberdade para o administrador decidir. 
+ 
+Conceitualmente, todos os poderes administrativos são vinculados no âmbito do dever de agir. A grande 
+questão que se coloca aqui é quanto ao modo de agir. 
+Assim sendo, o professor destaca que, sempre que estivermos falando de vinculação e discricionariedade, isso 
+se refere ao modo de exercer o poder (não quanto ao dever de exercer). 
+ 
+2. FUNDAMENTO 
+ 
+O fundamento dos poderes Administrativos é o princípio da supremacia do interesse público sobre o interesse 
+individual, ou seja, o interesse público é mais importante do que o interesse individual. 
+Além disso, o professor destaca que, para que o interesse público predomine, o Estado tem poderes para 
+garantir isso. 
+ 
+Existe uma supremacia geral e uma supremacia específica: 
+a) Supremacia geral ocorre quando a Administração alcança todas as pessoas, de forma indeterminada. 
+Exemplo: o poder de polícia é submetido a todos. 
+b) Supremacia específica ocorre quando a Administração ostenta a qualidade de autoridade dentro de 
+uma relação jurídica específica. Nem todas as pessoas se sujeitam a essa supremacia. Exemplo: o 
+poder disciplinar somente alcança pessoas específicas, que têm vínculo com o Estado (por exemplo, 
+servidor público). 
+ 
+A administração tem prazo para exercer o poder de polícia e o poder disciplinar e esses prazos constam em 
+leis específicas (de cada ente federativo). 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+Entretanto, o prazo para a Administração exercer o poder de polícia é contado do dia em que o fato ocorreu. 
+Já o prazo para a Administração exercer o poder disciplinar é contado do dia em que a Administração tomar 
+conhecimento do fato. 
+ 
+3. USO E ABUSO DE PODER  
+Se os poderes da Administração são instrumentos para a garantia do bem comum, o exercício dessas 
+prerrogativas deve acontecer de acordo com a lei. 
+ 
+- Uso regular de um poder: é o exercício de prerrogativas públicas e poderes Administrativos de acordo com 
+as regras legais. 
+  
+O art. 78 do CTN conceitua o poder de polícia, vez que seu exercício regular é fato gerador do tributo taxa. O 
+exercício regular do poder de polícia, por sua vez, é conceituado no parágrafo único deste artigo, que se aplica 
+ao exercício de qualquer poder/prerrogativa. 
+  
+CTN, art. 78, Parágrafo único. “Considera-se regular o exercício do poder de polícia quando desempenhado 
+pelo órgão competente nos limites da lei aplicável, com observância do processo legal e, tratando-se de 
+atividade que a lei tenha como discricionária, sem abuso ou desvio de poder.” 
+ 
+Bloco 2 
+ 
+- Abuso de poder: é o exercício arbitrário (sem observância da lei) das prerrogativas públicas e dos poderes 
+Administrativos.  
+A doutrina divide o abuso de poder em duas espécies: excesso de poder e desvio de poder. 
+ 
+A. Excesso de Poder 
+O excesso de poder ocorre quando a autoridade exorbita sua atribuição legal e pratica ato que não possui 
+competência.  
+ 
+Exemplo: o agente possui competência para praticar o ato “A”, mas pratica o ato “B” sem possuir competência 
+para tanto. Nesse caso, o ato “B” é ilegal. 
+ 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+O estatuto do servidor público federal (Lei 8.112/90), ao tratar dos atos disciplinares, os descreve em conjunto 
+com a autoridade que pode praticá-los. São atos disciplinares a advertência, a suspensão por até noventa dias 
+ou a demissão.  
+ 
+Em regra, compete: 
+- À autoridade máxima do órgão/entidade: a aplicação de advertência e suspensão por até trinta dias; 
+- Aos Ministros: a aplicação de suspensão de trinta a noventa dias; e  
+- Ao Chefe do Poder Executivo (Presidente): a aplicação da pena de demissão.  
+ 
+O professor destaca que excesso de poder é incompetência, porque quem fez o ato não poderia ter feito. Se 
+a pessoa que praticou o ato, de outro lado, não possui atribuição alguma, trata-se de usurpação de função 
+pública (crime). 
+ 
+B. Desvio de Poder (desvio de finalidade) 
+No desvio de poder, também chamado de desvio de finalidade, o agente competente e no exercício de sua 
+competência pratica ato visando fim diverso do descrito em lei. Assim, o desvio de poder se trata de 
+vício/ilegalidade na finalidade. 
+ 
+O professor destaca que o ato administrativo possui 5 elementos: 
+• 
+Sujeito: quem pratica o ato. 
+• 
+Forma: meio pelo qual o ato se exterioriza. 
+• 
+Objeto: resultado que o ato produz. 
+• 
+Motivo: pressuposto de fato e direito que enseja a prática do ato. 
+• 
+Finalidade: o objetivo para descrever o ato. 
+  
+A finalidade é um elemento do ato administrativo. Ela comporta o sentido amplo e o sentido restrito. 
+ 
+✓ A finalidade do ato pode ser em: 
+- Sentido amplo: interesse público - é a finalidade de todos os atos administrativos; 
+ 
+- Sentido estrito: é o objetivo fixado pela lei, o efeito jurídico mediato que o ato produz. 
+Exemplo: A Administração demite X. Em sentido estrito, a finalidade é punir servidor que cometeu falta grave. 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+Há desvio de finalidade quando a Administração pratica ato visando outro fim, que não o descrito em lei. 
+ 
+Exemplo: nomeação do ex-presidente Lula para Ministro da Casa Civil. Nesse caso, o ato foi anulado por ter 
+sido praticado com desvio de finalidade: pretendia deslocar o foro das investigações da Operação Lava Jato. 
+Assim, o ato cumpria sua finalidade em sentido estrito, mas não em sentido amplo. 
+ 
+O professor cita outro exemplo: de remoção de servidor com função de “punição”. Neste caso, em tese, 
+também haveria desvio de finalidade. A exceção é se o estatuto daquela categoria indicar a remoção como 
+forma de punição. 
+ 
+Bloco 3 
+ 
+4. MODALIDADE DE PODERES DA ADMINISTRAÇÃO 
+ 
+A. Poder Vinculado e Poder Discricionário. 
+B. Poder Disciplinar 
+C. Poder Hierárquico 
+D. Poder Regulamentar 
+E. Poder de Polícia 
+  
+O professor destaca que as cinco espécies acima foram divididas por Hely Lopes Meirelles: 
+- Se a Administração tem liberdade para agir/decidir, o poder é discricionário; 
+- Se a Administração não tem poder para agir/decidir, o poder é vinculado; 
+- Se a Administração tem poder para investigar e punir aqueles submetidos à sua autoridade interna, o poder 
+é disciplinar; 
+- Se a Administração tem poder para ordenar a atuação administrativa, o poder é hierárquico; 
+- Se a Administração tem poder para editar normas administrativas complementares à lei, o poder é 
+regulamentar; 
+- Se a Administração tem poder para limitar o exercício de direitos individuais em favor do bem comum, o 
+poder é de polícia. 
+ 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+✓ A doutrina mais moderna preferiu não classificar os poderes dos itens A a C como poderes. 
+✓ Assim sendo, Hely Lopes Meirelles trouxe a base para os doutrinadores atuais. 
+ 
+5. PODER VINCULADO E PODER DISCRICIONÁRIO 
+ 
+A classificação dos poderes em vinculado e discricionário observa apenas a existência ou não de liberdade na 
+atuação administrativa. 
+ 
+- Se a lei não confere liberdade para a Administração decidir, o poder é vinculado. Por esse motivo, no poder 
+vinculado a decisão é legislativa. 
+ 
+- Se a lei confere liberdade para a Administração decidir, o poder é discricionário. 
+ 
+OBS: considerações doutrinárias 
+A doutrina atual entende que não existe poder vinculado ou discricionário, mas apenas a vinculação e a 
+discricionariedade: se não existe liberdade para decidir, não se trata de poder, mas sim de limitação/restrição 
+(Maria Sylvia Zanella di Pietro). 
+  
+Assim, a vinculação e a discricionariedade não são poderes, mas sim características de determinados poderes 
+e competências. 
+ 
+Em suma:  
+1) Quando o poder é vinculado, a Administração não tem liberdade para decidir. Neste caso, a escolha é 
+do legislador.  
+ 
+2) No poder discricionário, a decisão é administrativa. O legislador não decidiu.  
+ 
+6. PODER DISCIPLINAR 
+Obs.: a Administração é a União, os estados, o DF e os municípios, cada qual no âmbito de suas respectivas 
+competências. 
+O poder disciplinar também pode ser exercido pela autarquia, pela fundação, pela empresa pública, pela 
+sociedade de economia mista, dentro de suas respectivas competências. 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+A. Conceito: é o poder da Administração Pública para apurar infrações e aplicar penalidades em face daqueles 
+que se sujeitam à sua autoridade interna, sejam servidores públicos ou não. 
+  
+Bloco 4 
+ 
+O poder disciplinar não alcança  totalidade das pessoas. Ele é restrito àquelas que se submetem à autoridade 
+interna da Administração (sujeição própria).  
+ 
+O poder disciplinar não alcança apenas servidores (exemplo: contratos administrativos, alunos de escolas 
+públicas e de universidades federais etc.). 
+ 
+Nesta matéria, o poder disciplinar é visto em 2 cenários principais, entre eles, o poder disciplinar na lei do 
+servidor público (atenção que cada ente federativo possui sua lei específica/estatuto). 
+ 
+✓ Atenção: A Lei 8.112/90 prevê a sindicância e o PAD. Entretanto, cada ente federativo possui sua lei 
+específica/estatuto e seus respectivos instrumentos de poder disciplinar. 
+✓ O aluno sempre deve ter essa questão em mente, inclusive para interpretar jurisprudência. 
+✓ Cada ente federativo pode trazer nomes diferentes para os seus instrumentos de poder disciplinar 
+(Exemplo: PARF – procedimento administrativo de responsabilização do fornecedor). 
+ 
+Bloco 5 
+ 
+Se a Administração tem poder para investigar e punir aqueles submetidos à sua autoridade interna, há o 
+poder é disciplinar. 
+ 
+B. Principal característica: 
+ 
+A discricionariedade é a principal característica do poder disciplinar. Contudo, o poder da Administração de 
+apurar e de investigar não é discricionário. Assim, quanto ao poder de investigar e apurar infrações, o poder 
+disciplinar é vinculado. Por esse motivo, a doutrina afirma que os poderes da Administração são poderes-
+deveres ou deveres/poderes. 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+Obs.: O poder de apurar é vinculado e se trata de poder-dever irrenunciável. Entretanto, o poder de aplicar 
+penalidade (modo) pode ser: 
+ 
+- Fixado em lei: nesse caso, a aplicação da penalidade será vinculada. Exemplo: no caso de demissão, as ações 
+são descritas em lei. 
+ 
+- Não ser fixado em lei: nesse caso, como a lei descreve a penalidade, mas não a define com precisão, sua 
+aplicação é discricionária (oportunidade e conveniência). 
+ 
+Exemplo: 
+ 
+Lei 8.112/90, Art. 132: “A demissão será aplicada nos seguintes casos: 
+(...) 
+V - incontinência pública e conduta escandalosa, na repartição;” 
+ 
+A lei em questão não define o que seria a “incontinência pública” e a “conduta escandalosa”. Neste caso, a 
+Administração define, a partir de uma avaliação de oportunidade e conveniência, a abrangência desses 
+termos. 
+ 
+✓ Segundo o professor, a discricionariedade está na qualificação da conduta e na aplicação da 
+penalidade (quando a lei descreve mais de uma opção). 
+ 
+• 
+PAD (necessário decorar) 
+SÚMULA 674 STJ  - A autoridade administrativa pode se utilizar de fundamentação per relationem nos 
+processos disciplinares. 
+ 
+✓ A fundamentação per relationem, segundo o professor, é a fundamentação aliunde, ou seja, aquilo 
+que está em outro lugar. 
+Exemplo: A União abriu um PAD em relação a José. Entretanto, já havia um PAD similar em relação à 
+Mônica. Neste caso, a União pode utilizar, no PAD do José, a fundamentação do PAD da Mônica. 
+  
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+SÚMULA 672 STJ  - A alteração da capitulação legal da conduta do servidor, por si só, não enseja a nulidade 
+do processo administrativo disciplinar. 
+ 
+✓ O servidor se defende de fatos e não de capitulação legal. 
+✓ Se a capitulação errada gerar prejuízo, haverá a nulidade do processo administrativo disciplinar. 
+ 
+SÚMULA 665 STJ  - O controle jurisdicional do processo administrativo disciplinar restringe-se ao exame da 
+regularidade do procedimento e da legalidade do ato, à luz dos princípios do contraditório, da ampla defesa e 
+do devido processo legal, não sendo possível incursão no mérito administrativo, ressalvadas as hipóteses de 
+flagrante ilegalidade, teratologia ou manifesta desproporcionalidade da sanção aplicada. 
+ 
+✓ A penalidade aplicada é mérito. Se é mérito, não pode o Poder Judiciário se imiscuir nessa questão, 
+salvo se houver flagrante ilegalidade, teratologia ou manifesta desproporcionalidade da sanção 
+aplicada. 
+ 
+ 

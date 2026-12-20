@@ -1,0 +1,389 @@
+DIREITO TRIBUTÁRIO – RENATO DE PRETTO
+Aula 01
+
+www.g7juridico.com.br
+- Apresentação:
+- Instagram: @renatodepretto
+
+www.g7juridico.com.br
+INTENSIVO, Módulo I.2025 – Direito Tributário: 8 aulas de 2h30min 
+Conteúdo Programático:
+- Estado e o poder de tributar.  
+- Sistema Tributário Nacional e Competência Tributária.
+- Espécies Tributárias. 
+- Princípios Constitucionais Tributários.
+- Imunidades Tributárias.
+- Repartição de Receitas Tributárias.
+- Tributo.
+Bibliografia básica: Ricardo Alexandre, 18ª ed., Salvador: Ed. JusPodivm, 2024.
+
+www.g7juridico.com.br
+- Item 14 de Direito Constitucional nos Editais 1/24 e 2/24 do ENAM:
+14. Princípios do direito tributário e da ordem econômica. Sistema tributário 
+nacional. 
+Tributos 
+em 
+espécie: 
+noções 
+gerais. 
+Competência 
+tributária: 
+classificação, exercício da competência tributária. Capacidade tributária. 
+Limitações constitucionais ao Poder de Tributar. Imunidade tributária, isenção e 
+não incidência. Orçamento e finanças públicas. Repartição de receitas públicas. 
+
+www.g7juridico.com.br
+ESTADO E O PODER DE TRIBUTAR
+(relação jurídico-econômica-tributária) 
+* ORIGENS DO DIREITO TRIBUTÁRIO
+(i) Magna Carta de 1215 (“não há tributação sem prévia representação” – no 
+taxation without representation);
+(ii) Lei Tributária Alemã (1919) – sistematização do direito tributário;
+(iii) Brasil: EC 18/65 (aparecimento por meio do “direito financeiro”);
+
+www.g7juridico.com.br
+- Antes da EC 18/65, não havia “sistema tributário” (conjunto harmônico de 
+normas tributárias) mas mero “regime tributário” (problemas até então relativos à 
+bitributação, à falta de base econômica e ao planejamento);
+(iv) CTN (Lei nº 5.172/66): foi editado como LO, pois a Constituição de 1946 não 
+estabelecia distinção entre LC e LO, o que só veio a acontecer na CF 1967;
+
+www.g7juridico.com.br
+(v) dever fundamental do contribuinte na CB88: Estado Democrático de 
+Direito, Social e Tributário – Estado Fiscal ou Estado Tributário.
+ 
+ 
+- dever de colaboração (princípio da capacidade de colaboração, 
+inclusive de terceiros): validação de obrigações tributárias acessórias e de 
+terceiros (por exemplo, arts. 128, 134, 135 e 197 do CTN).
+
+www.g7juridico.com.br
+Art. 128, CTN. Sem prejuízo do disposto neste Capítulo, a lei pode atribuir de 
+modo expresso a responsabilidade pelo crédito tributário a terceira pessoa, 
+vinculada 
+ao 
+fato 
+gerador 
+da 
+respectiva 
+obrigação, 
+excluindo 
+a 
+responsabilidade do contribuinte ou atribuindo-a a este em caráter supletivo do 
+cumprimento total ou parcial da referida obrigação.
+
+www.g7juridico.com.br
+* Finalidades do direito tributário:
+(i) ensejar arrecadação ao Estado (teoria da interpretação econômica); e
+(ii) proteção ao contribuinte.
+ 
+ 
+
+www.g7juridico.com.br
+- Sacha Calmon: O Direito Tributário centra-se na relação jurídica e não na 
+atividade estatal de obtenção de receitas (Direito Financeiro).  Logo, não é Direito 
+do Estado, mas relação jurídica entre sujeitos de direito, permeada pelos 
+princípios da legalidade e da igualdade.
+- Benjamim Franklin: “neste mundo nada está garantido, senão a morte e os 
+impostos”.
+- John Marshall: “o poder de tributar envolve o pode de destruir”.
+
+www.g7juridico.com.br
+SISTEMA CONSTITUCIONAL TRIBUTÁRIO (arts. 145/162, CF)
+(i) Conceito: conjunto de normas jurídicas (princípios e regras) que regula a 
+tributação (ação estatal de exigir tributos). 
+(ii) CF na área tributária (“a Constituição não criou tributo”):
+1- discriminou competências tributárias;
+2- classificou os tributos em espécies e subespécies;
+3- traçou a regra-matriz das várias espécies e subespécies tributárias;
+4- apontou as limitações ao “poder de tributar” (“Estatuto do Contribuinte”);
+5- delimitou a repartição de receitas tributárias (arts. 157/162, CF). 
+
+www.g7juridico.com.br
+SISTEMA TRIBUTÁRIO NACIONAL
+e
+EMENDA CONSTITUCIONAL Nº 132, de 20 de dezembro de 2023
+(Altera o Sistema Tributário Nacional)
+
+www.g7juridico.com.br
+EMENDA CONSTITUCIONAL Nº 132, de 20 de dezembro de 2023
+1. Objetivos principais:
+(i) Unificar impostos sobre o consumo:
+ – ICMS, ISS, IPI (redução ante o art. 126, III, do ADCT), PIS e COFINS – por meio 
+da CBS (contribuição federal – cobrança definitivamente em 2027 – art. 195, V, CF 
+c/c art. 126, I, “a”, do ADCT) e do IBS (imposto de competência compartilhada 
+estadual/distrital/municipal – cobrança definitivamente em 2033 – art. 156-A, CF c/c 
+art. 129 do ADCT);
+
+www.g7juridico.com.br
+
+www.g7juridico.com.br
+
+www.g7juridico.com.br
+Aprovação da LC nº 214/25, publicada em 17/01/2025: Institui o Imposto sobre Bens 
+e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto 
+Seletivo (IS); cria o Comitê Gestor do IBS e altera a legislação tributária.
+A lei possui 544 artigos.
+
+www.g7juridico.com.br
+(ii) Eliminar a guerra fiscal - instituição do IBS no destino (Estado/Município 
+consumidor da mercadoria);
+(iii) Atribuir maior transparência à tributação.
+
+www.g7juridico.com.br
+(2024/FGV/Câmara dos Deputados/Analista Legislativo/Consultoria - Consultor Legislativo - 
+Área III - Reaplicação)  O projeto de reforma tributária sobre o consumo sofreu diversas 
+alterações durante o trâmite no Congresso Nacional.  Em relação às premissas originais do 
+projeto de reforma tributária, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas 
+(F).
+( ) O projeto original de reforma tributária previa a criação de um Imposto sobre Bens e 
+Serviços (IBS), não cumulativo, de caráter nacional, e com base ampla de incidência.
+( ) Com o objetivo de alinhar a tributação sobre o consumo no Brasil ao padrão 
+internacional, o projeto original da reforma estabelecia a tributação das operações no 
+destino.
+( ) A proposta original de reforma tributária sobre o consumo tinha como objetivo substituir 
+os atuais tributos por um único imposto, razão pela qual não havia previsão para a criação 
+de impostos seletivos.
+
+www.g7juridico.com.br
+As afirmativas são, respectivamente
+A) V – V – F.
+B) V – F – F.
+C) F – V – F.
+D) F – F – V. 
+E) V – V – V.
+
+www.g7juridico.com.br
+GABARITO: A.
+
+www.g7juridico.com.br
+2. Novos princípios tributários explícitos:
+
+www.g7juridico.com.br
+Art. 145, § 3º, CF. O Sistema Tributário Nacional deve observar os princípios da 
+simplicidade, da transparência, da justiça tributária, da cooperação e da 
+defesa do meio ambiente.
+
+www.g7juridico.com.br
+- simplicidade: o sistema tributário deve ser mais claro e de acessível aplicação;
+- transparência: previsibilidade do sistema tributário, credibilidade ao planejamento 
+tributário dos contribuintes – art. 150, § 5º, art. 156-A, § 1º, XIII, CF;
+- justiça tributária: maior equidade na tributação;
+- cooperação: relação de colaboração fisco-contribuinte.
+- defesa do meio ambiente: proteção à vida sustentável e à defesa desse direito 
+fundamental de terceira dimensão/geração - ex.: arts. 153, VIII (IS), 225, § 1º, VIII 
+(medida de indução tributária pelo Estado – biocombustíveis e hidrogênio), art. 43, § 4º, 
+CF (concessão de incentivos regionais sob critérios de sustentabilidade ambiental e 
+redução das emissões de carbono).
+
+www.g7juridico.com.br
+(2024/FGV/Prefeitura de Cuiabá – MT/Auditor Fiscal Tributário da Receita Municipal - Gestão 
+Tributária) A reforma tributária introduziu novos princípios no Sistema Tributário Nacional, refletindo 
+uma evolução na relação entre o Estado e os contribuintes e marcando a transição de um sistema 
+centralizado para um modelo mais democrático. Com base nesse contexto, assinale a opção que 
+apresenta alguns dos princípios adicionados à Constituição Federal de 1988 pela reforma tributária.
+A) Princípios da simplicidade, da transparência, da justiça tributária, da cooperação e da defesa do meio 
+ambiente.
+B) Princípios da unidade, da boa-fé, da clareza, da regionalização e do desenvolvimento sustentável.
+C) Princípios da transparência, do desenvolvimento sustentável, da participação pública e da publicidade.
+D) Princípios da boa-fé, da justiça tributária, e da publicidade e do equilíbrio tributário.
+E) Princípios da justiça tributária, da cooperação, do desenvolvimento sustentável e da regionalização.
+
+www.g7juridico.com.br
+GABARITO: A.
+
+www.g7juridico.com.br
+3. Atenuação da regressividade fiscal:
+- Na regressividade, quanto menor a renda da pessoa, proporcionalmente, maior 
+será o tributo pago em relação a pessoa com maior renda;
+- vide, por exemplo, a possibilidade do cashback (parte do imposto pago é 
+devolvida para pessoas físicas integrantes de famílias de baixa renda; 
+mecanismo também de combate à evasão fiscal ante a solicitação de nota fiscal) 
+no IBS -  art. 156-A, § 5º, inciso VIII e § 13, da CF. Vide, ainda, arts. 112 a 124 da 
+Lei Complementar nº 214/2025.
+
+www.g7juridico.com.br
+Art. 145, § 4º, CF. As alterações na legislação tributária buscarão atenuar efeitos 
+regressivos.
+
+www.g7juridico.com.br
+COMPETÊNCIA TRIBUTÁRIA
+(i) Conceito: aptidão para criar, em abstrato, tributos. Pertence apenas aos entes 
+federados (U, E, DF e M). 
+
+www.g7juridico.com.br
+(ii) criação dos tributos (sempre por lei – art. 150, I, CF): 
+ 
+ 
+- Lei Ordinária (regra); 
+ 
+ 
+- Lei Complementar (exceção) -  7 hipóteses:
+ 
+ 
+ 
+- art. 148, CF (Empréstimos Compulsórios);
+ 
+ 
+ 
+- art.153, VII, CF (Imposto sobre Grandes Fortunas); 
+ 
+ 
+ 
+- art. 153, VIII, CF (Imposto Seletivo); EC 132/2023
+ 
+ 
+ 
+- art.154, I, CF (Impostos Residuais da União);
+ 
+ 
+ 
+- art. 156-A, CF (IBS); EC 132/2023
+ 
+ 
+ 
+- art. 195, V, CF (CBS); EC 132/2023
+ 
+ 
+ 
+- art. 195, § 4º, CF (Contribuições de seguridade social residuais).
+
+www.g7juridico.com.br
+Art. 124, parágrafo único, do ADCT. A contribuição prevista no art. 195, V, será 
+instituída pela mesma lei complementar de que trata o art. 156-A, ambos da 
+Constituição Federal.
+IBS: possibilidade de alíquotas próprias por lei específica estadual, distrital ou 
+municiapl - art. 156-A, § 1º, V, CF).
+
+www.g7juridico.com.br
+* ATENÇÃO: apenas a União possui competência para tributos (impostos e 
+contribuições) residuais.
+
+www.g7juridico.com.br
+- Hierarquia entre Lei Complementar e Lei Ordinária? Não:
+
+www.g7juridico.com.br
+STF, RE-377457: inexistência de hierarquia constitucional entre lei complementar 
+e lei ordinária, espécies normativas formalmente distintas exclusivamente tendo 
+em vista a matéria eventualmente reservada à primeira pela própria CF.  (...) Com 
+base nisso, afirmou-se que o conflito aparente entre o art. 56 da Lei 9.430/96 e o 
+art. 6º, II, da LC 70/91 não se resolve por critérios hierárquicos, mas, sim, 
+constitucionais quanto à materialidade própria a cada uma dessas espécies 
+normativas. No ponto, ressaltou-se que o art. 56 da Lei 9.430/96 é dispositivo 
+legitimamente veiculado por legislação ordinária (CF, art. 146, III, b, a contrario 
+sensu, e art. 150, § 6º) que importou na revogação de dispositivo inserto em 
+norma materialmente ordinária (LC 70/91, art. 6º, II).
+
+www.g7juridico.com.br
+- O Executivo não possui competência privativa para o início do processo 
+legislativo tributário:
+
+www.g7juridico.com.br
+STF: A norma não reserva à iniciativa privativa do Presidente da República toda e 
+qualquer lei que cuide de tributos, senão apenas a matéria tributária dos 
+Territórios.
+[ARE 743.480 RG, voto do rel. min. Gilmar Mendes, j. 10-10-2013, P, DJE de 20-
+11-2013, Tema 682.].
+
+www.g7juridico.com.br
+STF: A Constituição de 1988 admite a iniciativa parlamentar na instauração do processo 
+legislativo em tema de direito tributário. A iniciativa reservada, por constituir matéria de 
+direito estrito, não se presume e nem comporta interpretação ampliativa, na medida em 
+que, por implicar limitação ao poder de instauração do processo legislativo, deve 
+necessariamente derivar de norma constitucional explícita e inequívoca. O ato de legislar 
+sobre direito tributário, ainda que para conceder benefícios jurídicos de ordem fiscal, não 
+se equipara, especialmente para os fins de instauração do respectivo processo 
+legislativo, ao ato de legislar sobre o orçamento do Estado. [ADI 724 MC, rel. min. Celso 
+de Mello, j. 7-5-1992, P, DJ de 27-4-2001.] = RE 590.697 ED, rel. min. Ricardo 
+Lewandowski, j. 23-8-2011, 2ª T, DJE de 6-9-2011.
+
+www.g7juridico.com.br
+(iii) Competência para legislar sobre direito tributário (“legislar sobre tributo já 
+instituído”):
+
+www.g7juridico.com.br
+Art. 24, I, CF. Compete à União, aos Estados e ao Distrito Federal legislar 
+concorrentemente sobre:
+I - direito tributário, financeiro, penitenciário, econômico e urbanístico;
+
+www.g7juridico.com.br
+(iv) Competência tributária para impostos – CF 88:
+1) Federais (arts. 153 e 154, CF): II, IE, IR, IPI (alteração em 2027 – art. 126, III, ADCT*), IOF 
+(exclusão do seguro em 2027 – art. 3º, EC 132/23**), ITR, IGF, IS***, Impostos Residuais e 
+Impostos Extraordinários;
+2) Estatuais e distritais (art. 155, CF): ITCMD, ICMS e IPVA;
+3) Municipais e distritais (art. 156 c/c o art. 147, parte final, CF): IPTU, ITBI e ISS.
+- Distrito Federal: possui competência cumulativa ou múltipla para os impostos municipais e 
+estaduais (art. 147, parte final e art. 155, ambos da CF).
+4) Imposto de competência compartilhada entre Estados, Distrito Federal e Municípios: IBS 
+(art. 156-A, CF). 
+
+www.g7juridico.com.br
+*Art. 126, ADCT. A partir de 2027:
+I - serão cobrados:
+a) a contribuição prevista no art. 195, V, da Constituição Federal;
+b) o imposto previsto no art. 153, VIII, da Constituição Federal;
+II - serão extintas as contribuições previstas no art. 195, I, "b", e IV, e a contribuição para o 
+Programa de Integração Social de que trata o art. 239, todos da Constituição Federal, desde que 
+instituída a contribuição referida na alínea "a" do inciso I;
+III - o imposto previsto no art. 153, IV, da Constituição Federal:
+a) terá suas alíquotas reduzidas a zero, exceto em relação aos produtos que tenham 
+industrialização incentivada na Zona Franca de Manaus, conforme critérios estabelecidos 
+em lei complementar; e
+b) não incidirá de forma cumulativa com o imposto previsto no art. 153, VIII, da Constituição 
+Federal."
+
+www.g7juridico.com.br
+**Art. 3º, EC nº 132/23. A Constituição Federal passa a vigorar com as seguintes 
+alterações:      
+(...) "Art. 153. (...)
+(...) V - operações de crédito e câmbio ou relativas a títulos ou valores mobiliários;
+Art. 23, EC nº 132/23. Esta Emenda Constitucional entra em vigor:
+I - em 2027, em relação aos arts. 3º e 11;
+- operações de seguro sujeitar-se-ão, a partir de 2027, à tributação por IBS sob 
+regime específico (art. 156-A, § 6º, II, da CF c/c art. 10, I, “a”, EC 132/2023).
+
+www.g7juridico.com.br
+***Art. 153, CF. Compete à União instituir impostos sobre:
+(...) VIII - produção, extração, comercialização ou importação de bens e serviços 
+prejudiciais à saúde ou ao meio ambiente, nos termos de lei complementar. 
+ 
+- cobrança possível a partir de 2027 – art. 126, I, “b”, ADCT.
+ 
+- “imposto seletivo” ou “imposto do pecado”;
+ 
+- o IS tem caráter regulatório e extrafiscal.
+
+www.g7juridico.com.br
+(2024/CESPE / CEBRASPE/Prefeitura de Cachoeiro de Itapemirim - ES – 
+Procurador) A respeito do Sistema Tributário Nacional e da reforma 
+tributária, implementada por meio da Emenda Constitucional nº 132/2023, 
+julgue o item seguinte.
+Com a reforma tributária, foi prevista para os municípios uma nova 
+competência tributária, que corresponde à instituição da contribuição sobre 
+bens e serviços.
+(   ) Certo 
+ 
+(   ) Errado
+
+www.g7juridico.com.br
+GABARITO: ERRADO.
+
+www.g7juridico.com.br
+(2025/IGEDUC/Prefeitura de Calumbi - PE - Fiscal de Tributos) A Constituição 
+Federal delineou as espécies de impostos existentes bem como o ente 
+competente para instituir o referido tributo, se a União, o Estado, o Distrito 
+Federal e os Municípios. Sobre esse tema, é correto afirmar que o imposto 
+sobre a propriedade territorial rural é de competência:
+A) Dos Municípios.
+B) Da União.
+C) Dos Municípios e do Distrito Federal.
+D) Dos Estados.
+
+www.g7juridico.com.br
+GABARITO: B.
+
+www.g7juridico.com.br
+- Bibliografia básica às matérias ministradas na aula 1: Direito Tributário, 
+Ricardo Alexandre, 18ª ed., Salvador: Ed. JusPodivm, 2024, páginas 43-51, 273-
+291, 291-302.

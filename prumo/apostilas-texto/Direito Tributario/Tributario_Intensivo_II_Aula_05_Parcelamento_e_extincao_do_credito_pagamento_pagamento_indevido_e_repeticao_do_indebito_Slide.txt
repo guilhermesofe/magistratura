@@ -1,0 +1,904 @@
+DIREITO TRIBUTÁRIO
+Aula 5
+RENATO DE PRETTO
+
+PARCELAMENTO
+WWW.G7JURIDICO.COM.BR
+
+5. PARCELAMENTO (art. 155-A, CTN)
+(i) Necessidade de lei específica (do ente federado competente - art. 
+155-A, CTN);
+WWW.G7JURIDICO.COM.BR
+
+Art. 155-A, CTN. O parcelamento será concedido na forma e condição 
+estabelecidas em lei específica.
+WWW.G7JURIDICO.COM.BR
+
+- teto de adesão ao parcelamento simplificado: possibilidade, como 
+regra, de sua instituição por legislação tributária (art. 96 do CTN)
+WWW.G7JURIDICO.COM.BR
+
+Tese no Tema 997/STJ: O estabelecimento de teto para adesão ao parcelamento 
+simplificado, por constituir medida de gestão e eficiência na arrecadação e 
+recuperação do crédito público, pode ser feito por ato infralegal, nos termos do art. 
+96 do CTN. Excetua-se a hipótese em que a lei em sentido restrito definir 
+diretamente o valor máximo e a autoridade administrativa, na regulamentação da 
+norma, fixar quantia inferior à estabelecida na lei, em prejuízo do contribuinte.
+(REsp 
+1.679.536-RN, 
+Rel. 
+Ministro 
+Herman 
+Benjamin, 
+Primeira 
+Seção, 
+por 
+unanimidade, julgado em 20/6/2024, DJe 1º/7/2024. (Tema 997).
+REsp 1.728.239-SC, Rel. Ministro Herman Benjamin, Primeira Seção, por unanimidade, 
+julgado em 20/6/2024, DJe 1º/7/2024 (Tema 997).
+REsp 
+1.724.834-SC, 
+Rel. 
+Ministro 
+Herman 
+Benjamin, 
+Primeira 
+Seção, 
+por 
+unanimidade, julgado em 20/6/2024, DJe 1º/7/2024 (Tema 997).
+WWW.G7JURIDICO.COM.BR
+
+PROCESSUAL CIVIL. TRIBUTÁRIO. RECURSO ESPECIAL. PIS E COFINS. OPERADORAS DE 
+PLANO DE SAÚDE. PRETENSÃO DE REDIMENSIONAMENTO DA BASE DE CÁLCULO DE 
+DÉBITO OBJETO DE PARCELAMENTO ATIVO. PRESCRIÇÃO QUINQUENAL. ART. 1º DO 
+DECRETO N. 20.910/1932. TERMO A QUO. DATA DA ADESÃO AO PARCELAMENTO.
+I - A confissão operada por ocasião da adesão ao parcelamento representa ato inequívoco 
+de reconhecimento da dívida; configurando seu marco de certeza e liquidez, e, por 
+conseguinte, o termo a quo (actio nata) do prazo prescricional quinquenal.
+II - Inexistindo disciplina específica no Código Tributário Nacional acerca do prazo para a ação 
+que visa ao redimensionamento de dívida confessada em parcelamento ainda ativo, e, 
+tratando-se de hipótese que não se amolda à repetição do indébito, por não se estar diante de 
+extinção do crédito tributário, aplica-se o disposto no art. 1º do Decreto n. 20.910/1932.
+III - Recurso especial da Fazenda Nacional conhecido em parte e, nessa extensão, provido para 
+reconhecer a prescrição. Recurso especial da contribuinte prejudicado.
+(STJ, REsp n. 1.978.133/SP, relatora Ministra Regina Helena Costa, Primeira Turma, julgado em 
+16/6/2026, DJEN de 22/6/2026.)
+WWW.G7JURIDICO.COM.BR
+
+• 
+Multa 
+moratória. 
+Parcelamento 
+tributário. 
+Termo 
+final. 
+Pagamento da primeira parcela.
+• Destaque
+• Em caso de parcelamento tributário, o termo final para a cobrança da 
+multa de mora deve ser a data na qual o contribuinte inicia o 
+pagamento do valor devido.
+(STJ, AgInt no REsp 1.857.783-SP, Rel. Ministro Paulo Sérgio 
+Domingues, Primeira Turma, por unanimidade, julgado em 10/2/2026).
+WWW.G7JURIDICO.COM.BR
+
+(ii) Não exclui, como regra, os juros e multas (§ 1º):
+WWW.G7JURIDICO.COM.BR
+
+Art. 155-A, § 1º, CTN. Salvo disposição de lei em contrário, o 
+parcelamento do crédito tributário não exclui a incidência de juros e 
+multas. 
+WWW.G7JURIDICO.COM.BR
+
+(iii) Aplicação subsidiária das normas da moratória (§ 2º):
+WWW.G7JURIDICO.COM.BR
+
+Art. 155-A, § 2º, CTN. Aplicam-se, subsidiariamente, ao parcelamento 
+as disposições desta Lei, relativas à moratória. 
+WWW.G7JURIDICO.COM.BR
+
+(iv) segunda lei específica para devedores em recuperação judicial 
+(§§ 3º e 4º):
+- Lei (1) geral de parcelamento;
+- Lei (2) específica para devedores em recuperação judicial; pressupõe-
+se tratamento mais favorecido do que o da Lei (1);
+WWW.G7JURIDICO.COM.BR
+
+Art. 155-A, § 3º, CTN. Lei específica disporá sobre as condições de 
+parcelamento dos créditos tributários do devedor em recuperação 
+judicial.    
+§ 4º. A inexistência da lei específica a que se refere o § 3º deste artigo 
+importa na aplicação das leis gerais de parcelamento do ente da 
+Federação ao devedor em recuperação judicial, não podendo, neste 
+caso, ser o prazo de parcelamento inferior ao concedido pela lei 
+federal específica. 
+WWW.G7JURIDICO.COM.BR
+
+- Parcelamento no âmbito federal: edição da Lei nº 13.043/14, a qual 
+estabeleceu o parcelamento para empresa em recuperação judicial no 
+art. 10-A da Lei nº 10.522/02 – 84 parcelas, enquanto que o 
+parcelamento geral de citada lei é de 60 parcelas;
+- Com a alteração pela Lei nº 14.112/20, parcelamento da dívida 
+consolidada em até 120 (cento e vinte) prestações mensais e 
+sucessivas.
+WWW.G7JURIDICO.COM.BR
+
+(v) Parcelamento e Interrupção do prazo prescricional (art. 174, p.ú., 
+IV, CTN):
+WWW.G7JURIDICO.COM.BR
+
+Súmula 653, STJ. O pedido de parcelamento fiscal, ainda que 
+indeferido, interrompe o prazo prescricional, pois caracteriza confissão 
+extrajudicial do débito. 
+WWW.G7JURIDICO.COM.BR
+
+(FCC - 2023 / Direito Tributário / DPE-SP / Defensor Público) Sobre o 
+parcelamento do crédito tributário:
+A) O parcelamento do crédito tributário, via de regra, exclui a incidência de juros e 
+multas.
+B) Não se aplicam ao parcelamento as normas relativas à revogação de concessão 
+de moratória.
+C) O pedido de parcelamento fiscal, ainda que indeferido, interrompe o prazo 
+prescricional, pois caracteriza confissão extrajudicial do débito.
+D) A moratória equivale ao parcelamento fiscal, eis que ambos suspendem o crédito 
+antes de seu vencimento original possibilitando a divisão do pagamento em 
+parcelas periódicas. 
+E) O parcelamento decorre de decisão judicial emanada no curso da execução fiscal, 
+motivo por que a concessão independe de previsão em lei específica.
+WWW.G7JURIDICO.COM.BR
+
+GABARITO: C.
+WWW.G7JURIDICO.COM.BR
+
+(vi) Parcelamento tributário enseja a imediata liberação da penhora 
+na execução fiscal?
+WWW.G7JURIDICO.COM.BR
+
+O bloqueio de ativos financeiros do executado via sistema BACENJUD, em 
+caso de concessão de parcelamento fiscal, seguirá a seguinte orientação: 
+(i) será levantado o bloqueio se a concessão é anterior à constrição; e 
+(ii) fica mantido o bloqueio se a concessão ocorre em momento posterior à 
+constrição, ressalvada, nessa hipótese, a possibilidade excepcional de 
+substituição da penhora online por fiança bancária ou seguro garantia, 
+diante das peculiaridades do caso concreto, mediante comprovação 
+irrefutável, a cargo do executado, da necessidade de aplicação do princípio 
+da menor onerosidade.
+[STJ. 1ª Seção. REsp 1.696.270-MG, Rel. Min. Mauro Campbell Marques, julgado 
+em 08/06/2022 (Recurso Repetitivo – Tema 1012, Informativo 740)]
+WWW.G7JURIDICO.COM.BR
+
+(FGV - 2023 / Direito Tributário / CGE-SC / Auditor) Em determinada execução 
+fiscal, antes da citação do devedor, a Fazenda celebrou acordo de 
+parcelamento da dívida. Entretanto, já havia obtido medida cautelar de 
+arresto parcial do valor devido, via SISBAJUD. Nesta hipótese,
+A) há liberação da constrição sobre a conta bancária do devedor em virtude do 
+acordo firmado.
+B)  o acordo firmado retira da certidão da dívida ativa sua liquidez e certeza.
+C) após o pagamento da primeira cota do parcelamento, pode ser suspensa a 
+constrição.
+D) a constrição realizada via SISBAJUD deve ser mantida para o caso de 
+descumprimento do acordo.
+E) o parcelamento do débito, antes da citação, determina a perda do objeto da 
+execução.
+WWW.G7JURIDICO.COM.BR
+
+GABARITO: D.
+WWW.G7JURIDICO.COM.BR
+
+(vii) Precedentes envolvendo Parcelamento:
+WWW.G7JURIDICO.COM.BR
+
+a) homologação expressa ou tácita do pedido formulado pelo 
+contribuinte junto ao Fisco:
+WWW.G7JURIDICO.COM.BR
+
+(...) de acordo com orientação jurisprudencial do STJ, firmada em 
+Recurso 
+Especial 
+Repetitivo 
+(957.509), 
+"o 
+parcelamento 
+fiscal, 
+concedido na forma e condição estabelecidas em lei específica, é 
+causa suspensiva da exigibilidade do crédito tributário, à luz do 
+disposto no artigo 151, VI, do CTN. 2. Consequentemente, a produção 
+de efeitos suspensivos da exigibilidade do crédito tributário, advindos 
+do parcelamento, condiciona-se à homologação expressa ou tácita do 
+pedido formulado pelo contribuinte junto ao Fisco”.
+WWW.G7JURIDICO.COM.BR
+
+b) crédito tributário superior a quinhentos mil reais e necessidade 
+de homologação expressa do comitê gestor e a constituição de 
+garantia por meio do arrolamento de bens:
+WWW.G7JURIDICO.COM.BR
+
+Súmula nº 437, STJ. A suspensão da exigibilidade do crédito tributário 
+superior a quinhentos mil reais para opção pelo Refis pressupõe a 
+homologação expressa do comitê gestor e a constituição de garantia 
+por meio do arrolamento de bens.
+WWW.G7JURIDICO.COM.BR
+
+c) notificação do ato de exclusão do Refis pelo Diário Oficial ou pela 
+Internet: validade 
+WWW.G7JURIDICO.COM.BR
+
+Súmula nº 355, STJ. É válida a notificação do ato de exclusão do 
+programa de recuperação fiscal do Refis pelo Diário Oficial ou pela 
+Internet. 
+WWW.G7JURIDICO.COM.BR
+
+d) Necessidade de prévia intimação para exclusão do contribuinte 
+ao parcelamento:
+WWW.G7JURIDICO.COM.BR
+
+PARCELAMENTO TRIBUTÁRIO
+Para que ocorra a exclusão do contribuinte do REFIS é indispensável a 
+sua prévia intimação
+É inconstitucional o art. 1º da Resolução 20/2001 do Comitê Gestor do 
+Programa de Recuperação Fiscal (CG/Refis), no que suprimiu a 
+notificação da pessoa jurídica optante do Refis, prévia ao ato de 
+exclusão.
+(STF, Plenário, RE 669196/DF, Rel. Min. Dias Toffoli, julgado em 
+23/10/2020, Repercussão Geral – Tema 668, Info 996).
+WWW.G7JURIDICO.COM.BR
+
+E) Parcelamento municipal e isenção pela respectiva lei municipal 
+dos honorários advocatícios:
+WWW.G7JURIDICO.COM.BR
+
+É inconstitucional — por violar a competência privativa da União para 
+legislar sobre direito processual (art. 22, I, CF/88) — norma municipal que 
+isenta de pagamento de honorários de sucumbência os contribuintes 
+que aderirem ao Programa Especial de Regularização Tributária (PERT) e 
+desistirem das ações judiciais que tratem dos débitos que são objeto do 
+referido programa.  A norma municipal que isenta o pagamento de 
+honorários advocatícios de sucumbência devidos aos procuradores 
+municipais invade a esfera do direito processual, violando a competência 
+legislativa reservada privativamente à União. 
+(STF, Plenário, ADPF 1.066/MG, Rel. Min. Nunes Marques, julgado em 
+30/04/2025 - Informativo 1175) 
+WWW.G7JURIDICO.COM.BR
+
+F) Telas e extratos de sistemas eletrônicos utilizados pela 
+Administração Pública à comprovação do parcelamento:
+WWW.G7JURIDICO.COM.BR
+
+Tese no Tema 527/STJ (Processo REsp 2.179.441-DF, Rel. Ministra Maria 
+Thereza de Assis Moura, Segunda Turma, por unanimidade, julgado 
+em 10/3/2026):
+As telas e os extratos de sistemas eletrônicos utilizados pela 
+Administração Pública constituem prova digital válida no processo 
+judicial e gozam de presunção relativa de veracidade, sendo aptos a 
+comprovar o parcelamento de débito tributário para fins de interrupção 
+do 
+prazo 
+prescricional, 
+cabendo 
+ao 
+contribuinte 
+impugnar 
+especificamente sua autenticidade ou veracidade.
+WWW.G7JURIDICO.COM.BR
+
+EXTINÇÃO DO CRÉDITO TRIBUTÁRIO
+(noções gerais)
+WWW.G7JURIDICO.COM.BR
+
+EXTINÇÃO DO CRÉDITO TRIBUTÁRIO – arts. 156/174, CTN
+(i) Causas de extinção – art. 156, CTN
+WWW.G7JURIDICO.COM.BR
+
+EXTINÇÃO DO CRÉDITO TRIBUTÁRIO – arts. 156/174, CTN
+(i) Causas de extinção – art. 156, CTN
+WWW.G7JURIDICO.COM.BR
+
+Art. 156, CTN. Extinguem o crédito tributário:
+I - o pagamento;
+II - a compensação;
+III - a transação;
+IV - a remissão;
+V - a prescrição e a decadência;
+VI - a conversão de depósito em renda;
+VII - o pagamento antecipado e a homologação do lançamento nos 
+termos do disposto no artigo 150 e seus §§ 1º e 4º;
+WWW.G7JURIDICO.COM.BR
+
+VIII - a consignação em pagamento, nos termos do disposto no § 2º do artigo 
+164;
+IX - a decisão administrativa irreformável, assim entendida a definitiva na 
+órbita administrativa, que não mais possa ser objeto de ação anulatória;
+X - a decisão judicial passada em julgado;
+XI - a dação em pagamento em bens imóveis, na forma e condições 
+estabelecidas em lei.
+XII – a sentença arbitral, proferida no âmbito da arbitragem especial 
+tributária e aduaneira, favorável ao sujeito passivo transitada em julgado;     
+(Incluído pela Lei Complementar nº 236, de 2026)
+XIII – o cumprimento do acordo de mediação. (Incluído pela Lei 
+Complementar nº 236, de 2026)
+WWW.G7JURIDICO.COM.BR
+
+(2022/FCC/MPE-PE/Promotor de Justiça Substituto) De acordo com 
+o que prevê expressamente o Código Tributário Nacional, 
+extinguem o crédito tributário:
+A) a conversão do depósito em renda, a remissão, a moratória e o 
+parcelamento. 
+B) a novação, a confusão, a isenção e a anistia.
+C)  a isenção, a anistia, a consignação em pagamento e a 
+compensação. 
+D) o pagamento, a decadência, a prescrição e a transação
+E) a imunidade, a isenção, a anistia e a decisão judicial passada em 
+julgado.
+WWW.G7JURIDICO.COM.BR
+
+GABARITO: D.
+WWW.G7JURIDICO.COM.BR
+
+(CESPE / CEBRASPE - 2023 / TCE-RJ / Procurador) Em relação às 
+fontes do direito tributário, ao crédito tributário e à legislação e às 
+obrigações tributárias, julgue o item subsequente.  
+A dação em pagamento de bens móveis é uma modalidade de 
+extinção do crédito tributário expressamente prevista no Código 
+Tributário Nacional. 
+(   ) Certo 
+ 
+(   ) Errado
+WWW.G7JURIDICO.COM.BR
+
+GABARITO: ERRADO.
+WWW.G7JURIDICO.COM.BR
+
+(ii) Taxatividade do rol do art. 156? 
+ii.1 – Sim, pelo teor do art. 141, CTN 
+ii.2 – Nã,o pela redação do art. 111, I, CTN, a contrario sensu.
+WWW.G7JURIDICO.COM.BR
+
+Art. 141, CTN. O crédito tributário regularmente constituído somente 
+se modifica ou extingue, ou tem sua exigibilidade suspensa ou 
+excluída, nos casos previstos nesta Lei, fora dos quais não podem ser 
+dispensadas, sob pena de responsabilidade funcional na forma da lei, a 
+sua efetivação ou as respectivas garantias.
+x
+Art. 111, CTN. Interpreta-se literalmente a legislação tributária que 
+disponha sobre:
+I - suspensão ou exclusão do crédito tributário;
+WWW.G7JURIDICO.COM.BR
+
+(iii) art. 141, CTN x criação por normas locais de outras formas de 
+extinção do crédito tributário:
+- Tendência do STF: impossibilidade de novas formas, salvo por lei 
+complementar federal (art. 146, III, “b”, CF).
+WWW.G7JURIDICO.COM.BR
+
+1. ADI nº 2.405, STF (DJ 17.02.2006):
+Ação direta de inconstitucionalidade: medida cautelar: L. estadual (RS) 11.475, de 28 
+de abril de 2000, que introduz alterações em leis estaduais (6.537/73 e 9.298/91) que 
+regulam o procedimento fiscal administrativo do Estado e a cobrança judicial de 
+créditos inscritos em dívida ativa da fazenda pública estadual, bem como prevê a 
+dação em pagamento como modalidade de extinção de crédito tributário. I - 
+Extinção de crédito tributário criação de nova modalidade (dação em pagamento) 
+por lei estadual: possibilidade do Estado-membro estabelecer regras específicas de 
+quitação de seus próprios créditos tributários. Alteração do entendimento firmado 
+na ADInMC 1917-DF, 18.12.98, Marco Aurélio, DJ 19.09.2003: consequente ausência de 
+plausibilidade da alegação de ofensa ao art. 146, III, b, da Constituição Federal, que 
+reserva à lei complementar o estabelecimento de normas gerais reguladoras dos 
+modos de extinção e suspensão da exigibilidade de crédito tributário.
+WWW.G7JURIDICO.COM.BR
+
+2. ADI nº 1.917, STF (DJ 24.08.2007):
+CRÉDITO TRIBUTÁRIO - EXTINÇÃO. As formas de extinção do crédito tributário 
+estão previstas no Código Tributário Nacional, recepcionado pela Carta de 1988 
+como lei complementar. Surge a relevância de pedido formulado em ação direta de 
+inconstitucionalidade considerada lei local prevendo nova forma de extinção do 
+crédito tributário na modalidade civilista da dação em pagamento. Suspensão de 
+eficácia da Lei Ordinária do Distrito Federal de nº 1.624/97. /# -  Mérito /# AÇÃO 
+DIRETA DE INCONSTITUICIONALIDADE. OFENSA AO PRINCÍPIO DA LICITAÇÃO (CF, 
+ART. 37, XXI). I - Lei ordinária distrital - pagamento de débitos tributários por meio 
+de dação em pagamento. II - Hipótese de criação de nova causa de extinção do 
+crédito tributário. III - Ofensa ao princípio da licitação na aquisição de materiais 
+pela administração pública. IV - Confirmação do julgamento cautelar em que se 
+declarou a inconstitucionalidade da lei ordinária distrital 1.624/1997. 
+WWW.G7JURIDICO.COM.BR
+
+3. ADI 124, STF.
+- Extinção do crédito tributário por lei estadual ante decurso do prazo 
+para apreciação de defesa administrativa: nova forma de tratamento 
+da decadência – inconstitucionalidade da norma regional(*):
+WWW.G7JURIDICO.COM.BR
+
+“Norma do Estado de Santa Catarina que estabelece hipótese de extinção do crédito tributário por 
+transcurso de prazo para apreciação de recurso administrativo fiscal. (...) A determinação do 
+arquivamento de processo administrativo tributário por decurso de prazo, sem a possibilidade de revisão 
+do lançamento equivale à extinção do crédito tributário cuja validade está em discussão no campo 
+administrativo. Em matéria tributária, a extinção do crédito tributário ou do direito de constituir o crédito 
+tributário por decurso de prazo, combinado a qualquer outro critério, corresponde à decadência. Nos 
+termos do Código Tributário Nacional (Lei 5.172/1966), a decadência do direito do Fisco ao crédito 
+tributário, contudo, está vinculada ao lançamento extemporâneo (constituição), e não, propriamente, ao 
+decurso de prazo e à inércia da autoridade fiscal na revisão do lançamento originário. Extingue-se um 
+crédito que resultou de lançamento indevido, por ter sido realizado fora do prazo, e que goza de 
+presunção de validade até a aplicação dessa regra específica de decadência. O lançamento tributário não 
+pode durar indefinidamente, sob risco de violação da segurança jurídica, mas a Constituição de 1988 
+reserva à lei complementar federal aptidão para dispor sobre decadência em matéria tributária. Viola o 
+art. 146, III, b, da CF, norma que estabelece hipótese de decadência do crédito tributário não prevista 
+em lei complementar federal” 
+(STF, ADI 124, Rel. Min. Joaquim Barbosa, julgamento em 1º-8-2008, Plenário, DJE de 17-4-2009).
+WWW.G7JURIDICO.COM.BR
+
+*Inadmissibilidade 
+da 
+prescrição 
+intercorrente 
+no 
+processo 
+administrativo tributário: 
+WWW.G7JURIDICO.COM.BR
+
+“I. O voto condutor do acórdão embargado apreciou fundamentadamente, de modo 
+coerente e completo, todas as questões necessárias à solução da controvérsia, 
+concluindo no sentido de que é pacífica a jurisprudência do STJ de que "o recurso 
+administrativo suspende a exigibilidade do crédito tributário, enquanto perdurar o 
+contencioso administrativo, nos termos do art. 151, III do CTN, desde o lançamento 
+(efetuado concomitantemente com auto de infração), momento em que não se 
+cogita do prazo decadencial, até seu julgamento ou a revisão ex officio, sendo certo 
+que somente a partir da notificação do resultado do recurso ou da sua revisão, tem 
+início a contagem do prazo prescricional, afastando-se a incidência da prescrição 
+intercorrente em sede de processo administrativo fiscal, pela ausência de 
+previsão normativa específica" (REsp 1.113.959/RJ, Rel. Ministro Luiz Fux, Primeira 
+Turma, Dje de 11/03/2010). (STJ; EDcl-AgRg-AREsp 519.222; Proc. 2014/0119596-7; RS; 
+Segunda Turma; Relª Min. Assusete Magalhães; DJE 14/03/2016).
+WWW.G7JURIDICO.COM.BR
+
+TRIBUTÁRIO. PROCESSUAL CIVIL. VIOLAÇÃO AO ART. 1.022 DO CPC. 
+ALEGAÇÃO 
+GENÉRICA. 
+SÚMULA 
+N. 
+284/STF. 
+PROCESSO 
+ADMINISTRATIVO 
+FISCAL. 
+PRESCRIÇÃO 
+INTERCORRENTE. 
+IMPOSSIBILIDADE.
+(...) 2. A jurisprudência deste Superior Tribunal de Justiça é no 
+sentido de que não ocorre a incidência da prescrição intercorrente 
+em sede de processo administrativo fiscal, dada a ausência de 
+previsão normativa específica. Precedentes.
+• 3. Agravo interno não provido.
+• (STJ, AgInt no REsp n. 2.109.509/RS, relator Ministro Sérgio Kukina, 
+Primeira Turma, julgado em 5/8/2025, DJEN de 21/8/2025.)
+WWW.G7JURIDICO.COM.BR
+
+Novas hipótese de extinção na LC 214/25, art. 27:
+Art. 27, LC nº 214/25. Os débitos do IBS e da CBS decorrentes da incidência sobre 
+operações com bens ou com serviços serão extintos mediante as seguintes 
+modalidades:
+I - compensação com créditos, respectivamente, de IBS e de CBS apropriados pelo 
+contribuinte, nos termos dos arts. 47 a 56 e das demais disposições desta Lei 
+Complementar;
+II - pagamento pelo contribuinte;
+III - recolhimento na liquidação financeira da operação (split payment), nos termos 
+dos arts. 31 a 35 desta Lei Complementar;
+IV - recolhimento pelo adquirente, nos termos do art. 36 desta Lei Complementar; ou
+V - pagamento por aquele a quem esta Lei Complementar atribuir responsabilidade.
+WWW.G7JURIDICO.COM.BR
+
+PAGAMENTO
+WWW.G7JURIDICO.COM.BR
+
+Causas de extinção do crédito tributário (art. 156, CTN):
+1. Pagamento (arts. 157/164, CTN)
+(i) art. 157, CTN: cumulação de penalidade/multa ao tributo;
+WWW.G7JURIDICO.COM.BR
+
+Art. 157, CTN. A imposição de penalidade não ilide o pagamento 
+integral do crédito tributário.
+WWW.G7JURIDICO.COM.BR
+
+(ii) art. 158, CTN: não-presunção de pagamento 
+- Manutenção dos recibos até a prescrição dos créditos tributários (art. 
+195, p.ú., CTN);
+- Diferença do CTN com o art. 322, Código Civil (*);
+WWW.G7JURIDICO.COM.BR
+
+Art. 158, CTN. O pagamento de um crédito não importa em presunção 
+de pagamento:
+I - quando parcial, das prestações em que se decomponha;
+II - quando total, de outros créditos referentes ao mesmo ou a outros 
+tributos.
+X
+Art. 322, Código Civil. Quando o pagamento for em quotas periódicas, 
+a quitação da última estabelece, até prova em contrário, a presunção 
+de estarem solvidas as anteriores.
+WWW.G7JURIDICO.COM.BR
+
+ADMINISTRATIVO. TRIBUTÁRIO. IPVA. PAGAMENTO. PROVA. CERTIFICADO DE REGISTRO E 
+LICENCIAMENTO DE VEÍCULO. QUITAÇÃO DAS PARCELAS SUBSEQÜENTES. IRRELEVÂNCIA.
+1. A expedição de certificado de registro e licenciamento de veículo, embora condicionada à 
+quitação de tributos incidentes sobre a propriedade de veículo automotor, não é dotada de 
+qualquer eficácia liberatória de obrigação fiscal (REsps nºs 627.675/RS, DJ de 25/10/2004, e 
+511.480/RS, DJ de 04/08/2003, Rel. Min. Luiz Fux). 2. A quitação de tributos se promove via 
+Documento de Arrecadação Fiscal - DARF, com recibo emitido pela instituição financeira 
+credenciada ao recebimento dos valores recolhidos a esse título, não se prestando a esse 
+mister certificado lavrado por terceiro estranho à relação tributária, mesmo que órgão 
+público, vinculado ao Estado credor (Precedentes: REsp 590.461/RS, Ministro Castro Meira, 
+Segunda Turma, DJ 25.08.2006; REsp 688.649/RS, Ministro José Delgado, Primeira Turma, DJ 
+11.04.2005). 3. No Direito Tributário, a quitação de parcelas subseqüentes não cria a presunção 
+de pagamento das anteriores. Inteligência do art. 158 do CTN. 4. Recurso especial provido. (STJ, 
+REsp n. 776.570/RS, relator Ministro Luiz Fux, Primeira Turma, julgado em 13/2/2007, DJ de 
+2/4/2007, p. 239.)
+WWW.G7JURIDICO.COM.BR
+
+(iii) arts. 159/160, CTN (normas supletivas): 
+- local: domicílio do sujeito passivo – regra;
+WWW.G7JURIDICO.COM.BR
+
+Art. 159, CTN. Quando a legislação tributária não dispuser a respeito, o 
+pagamento é efetuado na repartição competente do domicílio do 
+sujeito passivo.
+WWW.G7JURIDICO.COM.BR
+
+prazo de pagamento – 30 dias da notificação do lançamento:
+WWW.G7JURIDICO.COM.BR
+
+Art. 160, CTN. Quando a legislação tributária não fixar o tempo do 
+pagamento, o vencimento do crédito ocorre trinta dias depois da data 
+em que se considera o sujeito passivo notificado do lançamento.
+Parágrafo único. A legislação tributária pode conceder desconto pela 
+antecipação do pagamento, nas condições que estabeleça.
+WWW.G7JURIDICO.COM.BR
+
+Fixação do prazo de pagamento: é suficiente legislação tributária; 
+não se condiciona, ainda, ao princípio da anterioridade tributária (*);
+WWW.G7JURIDICO.COM.BR
+
+Súmula vinculante nº 50, STF. Norma legal que altera o prazo de 
+recolhimento de obrigação tributária não se sujeita ao princípio da 
+anterioridade. 
+WWW.G7JURIDICO.COM.BR
+
+(iv) art. 161, CTN – mora ex re (imediata com o não pagamento): 
+Juros e penalidades – cumulação cabível (*)
+- Correção monetária: atualização da moeda diante do fenômeno 
+inflacionário;
+- Juro de mora: preço pelo capital indevidamente retido.
+No plano federal: utilização da SELIC como índice único de correção e 
+de juros (art. 61, § 3º, da Lei nº 9.430/96 e do art. 35 da Lei nº 8.212/91, 
+com a redação da Lei n. 11.941/09).
+WWW.G7JURIDICO.COM.BR
+
+Art. 161, CTN. O crédito não integralmente pago no vencimento é 
+acrescido de juros de mora, seja qual for o motivo determinante da 
+falta, sem prejuízo da imposição das penalidades cabíveis e da 
+aplicação de quaisquer medidas de garantia previstas nesta Lei ou em 
+lei tributária.
+§ 1º Se a lei não dispuser de modo diverso, os juros de mora são 
+calculados à taxa de um por cento ao mês.
+§ 2º O disposto neste artigo não se aplica na pendência de consulta 
+formulada pelo devedor dentro do prazo legal para pagamento do 
+crédito.
+WWW.G7JURIDICO.COM.BR
+
+§ 3º A propositura de ação judicial na qual foi concedida medida 
+liminar ou tutela provisória interrompe a incidência da multa de mora, 
+desde a concessão da medida judicial, até 30 (trinta) dias após a data 
+de publicação da decisão judicial que considerar devido o tributo.    
+(Incluído pela Lei Complementar nº 236, de 2026)
+WWW.G7JURIDICO.COM.BR
+
+- Consulta (§ 2º do art. 161 do CTN): suspensão da mora se realizada 
+dentro do prazo para pagamento do tributo, desde que a consulta seja 
+séria e fundada, não possuindo intuito procrastinatório.
+Exemplo: art. 48, Lei nº 9.430/96; arts. 54/58 do Decreto nº 70.235/72.
+WWW.G7JURIDICO.COM.BR
+
+(v) art. 162, CTN: formas de pagamento (moeda corrente, cheque, vale 
+postal, estampilha, papel selado e processo mecânico);
+WWW.G7JURIDICO.COM.BR
+
+Art. 162, CTN. O pagamento é efetuado:
+I - em moeda corrente, cheque ou vale postal;
+II - nos casos previstos em lei, em estampilha, em papel selado, ou por processo mecânico.
+§ 1º A legislação tributária pode determinar as garantias exigidas para o pagamento por 
+cheque ou vale postal, desde que não o torne impossível ou mais oneroso que o pagamento 
+em moeda corrente.
+§ 2º O crédito pago por cheque somente se considera extinto com o resgate deste pelo 
+sacado.
+§ 3º O crédito pagável em estampilha considera-se extinto com a inutilização regular daquela, 
+ressalvado o disposto no artigo 150.
+§ 4º A perda ou destruição da estampilha, ou o erro no pagamento por esta modalidade, não 
+dão direito a restituição, salvo nos casos expressamente previstos na legislação tributária, ou 
+naquelas em que o erro seja imputável à autoridade administrativa.
+§ 5º O pagamento em papel selado ou por processo mecânico equipara-se ao pagamento em 
+estampilha.
+WWW.G7JURIDICO.COM.BR
+
+(vi) art. 163, CTN: imputação de pagamento - critérios: 
+1. Obrigação própria: contribuinte → responsável; 
+2. Tributos contraprestacionais: grau de retributividade; 
+3. Débitos mais antigos: ordem crescente da prescrição; 
+4. Débitos maiores: ordem decrescente dos montantes.
+WWW.G7JURIDICO.COM.BR
+
+Art. 163, CTN. Existindo simultaneamente dois ou mais débitos vencidos do mesmo 
+sujeito passivo para com a mesma pessoa jurídica de direito público, relativos ao 
+mesmo ou a diferentes tributos ou provenientes de penalidade pecuniária ou juros 
+de mora, a autoridade administrativa competente para receber o pagamento 
+determinará a respectiva imputação, obedecidas as seguintes regras, na ordem em 
+que enumeradas:
+I - em primeiro lugar, aos débitos por obrigação própria, e em segundo lugar aos 
+decorrentes de responsabilidade tributária;
+II - primeiramente, às contribuições de melhoria, depois às taxas e por fim aos 
+impostos;
+III - na ordem crescente dos prazos de prescrição;
+IV - na ordem decrescente dos montantes.
+WWW.G7JURIDICO.COM.BR
+
+– inaplicabilidade da regra do art. 354 do Código Civil no âmbito 
+tributário:
+WWW.G7JURIDICO.COM.BR
+
+Súmula nº 464, STJ. A regra de imputação de pagamentos 
+estabelecida no art. 354 do Código Civil não se aplica às hipóteses de 
+compensação tributária. 
+Art. 354, CC. Havendo capital e juros, o pagamento imputar-se-á 
+primeiro nos juros vencidos, e depois no capital, salvo estipulação em 
+contrário, ou se o credor passar a quitação por conta do capital.
+WWW.G7JURIDICO.COM.BR
+
+(FGV - 2023 / PGM - Niterói / Procurador Municipal) Maria tem 
+diversos débitos tributários com o Município de Niterói em taxas e 
+impostos, por obrigação própria e como responsável tributário. O 
+pagamento será feito da seguinte forma: 
+A) em primeiro lugar as taxas, e depois os impostos; 
+B) na ordem decrescente dos prazos de prescrição;
+C) na ordem crescente dos montantes; 
+D) em primeiro lugar aos decorrentes de responsabilidade tributária e, 
+em segundo lugar, aos débitos por obrigação própria;
+E) em qualquer ordem, pois não há prioridade entre os decorrentes de 
+responsabilidade tributária e os por obrigação própria. 
+WWW.G7JURIDICO.COM.BR
+
+GABARITO: A.
+WWW.G7JURIDICO.COM.BR
+
+(CESPE / CEBRASPE - 2023 / MPE-PA / Promotor de Justiça) Com base no Código Tributário Nacional 
+(CTN) e na jurisprudência dos tribunais superiores, assinale a opção correta, a respeito do 
+pagamento como forma de extinção do crédito tributário.
+A) Julgada improcedente a ação de consignação em pagamento de determinado crédito tributário 
+formalizada pelo contribuinte não será possível acrescer juros de mora à cobrança do crédito tributário.
+B) Existindo mais de um crédito tributário relativo ao mesmo imposto, o pagamento total de um deles 
+gera presunção de adimplemento em relação aos demais.
+C) Não havendo o pagamento integral do crédito tributário no vencimento, ser-lhe-ão acrescidos juros de 
+mora, ainda que na pendência de consulta formalizada pelo contribuinte à administração tributária 
+dentro do prazo legal para o pagamento do tributo.
+D) A concessão de desconto em razão da antecipação do pagamento somente poderá ser concedida por 
+meio de lei em sentido estrito.
+E) No caso de o sujeito passivo possuir, perante determinado estado da Federação, dois débitos 
+tributários vencidos atinentes ao ICMS, sendo um na condição de responsável tributário e outro por 
+obrigação própria, este último deverá ser considerado em primeiro lugar na ordem de imputação de 
+pagamento a ser implementada pela autoridade tributária.
+WWW.G7JURIDICO.COM.BR
+
+GABARITO: E.
+WWW.G7JURIDICO.COM.BR
+
+REPETIÇÃO DO INDÉBITO TRIBUTÁRIO
+WWW.G7JURIDICO.COM.BR
+
+PAGAMENTO INDEVIDO E REPETIÇÃO DO INDÉBITO (arts. 165/169, 
+CTN)
+(i) prova do erro? Desnecessária (“independentemente de prévio 
+protesto” – art. 165, caput, CTN ≠ art. 877, CC);
+ 
+- tributo é obrigação ex lege (art. 3º, CTN)
+WWW.G7JURIDICO.COM.BR
+
+Art. 165, CTN. O sujeito passivo tem direito, independentemente de 
+prévio protesto, à restituição total ou parcial do tributo, seja qual for a 
+modalidade do seu pagamento, ressalvado o disposto no § 4º do artigo 
+162, nos seguintes casos:
+I - cobrança ou pagamento espontâneo de tributo indevido ou maior que 
+o devido em face da legislação tributária aplicável, ou da natureza ou 
+circunstâncias materiais do fato gerador efetivamente ocorrido;
+II - erro na identificação do sujeito passivo, na determinação da alíquota 
+aplicável, no cálculo do montante do débito ou na elaboração ou 
+conferência de qualquer documento relativo ao pagamento;
+III - reforma, anulação, revogação ou rescisão de decisão condenatória.
+WWW.G7JURIDICO.COM.BR
+
+Art. 165-A, CTN. Os indébitos tributários serão atualizados pelos mesmos 
+índices de atualização dos créditos tributários da União, dos Estados, do 
+Distrito Federal e dos Municípios, conforme o caso.     (Incluído pela Lei 
+Complementar nº 236, de 2026)
+WWW.G7JURIDICO.COM.BR
+
+(FCC - 2022 / DPE-MT / Defensor Público) Como requisito para 
+exercício do direito à repetição do indébito, em caso de erro no 
+pagamento, exige-se
+A) ter ressalvado anteriormente o caráter indevido do pagamento. 
+B) a prova de que o pagamento foi feito sob protesto.
+C) a prova de que o pagamento se deu por erro.
+D) não ter havido confissão de dívida tributária pelo pagamento 
+espontâneo de certa quantia. 
+E) que se evidencie a inexistência de obrigação tributária. 
+WWW.G7JURIDICO.COM.BR
+
+Gabarito: E.
+WWW.G7JURIDICO.COM.BR
+
+(ii) Legitimidade ativa à repetição do indébito: pessoa física ou 
+jurídica que figura na relação jurídico-tributária como sujeito passivo;
+WWW.G7JURIDICO.COM.BR
+
+- ilegitimidade do mero pagador (*):
+WWW.G7JURIDICO.COM.BR
+
+“IPTU. RESTITUIÇÃO DE INDÉBITO. LEGITIMIDADE ATIVA DO DESTINATÁRIO DO 
+CARNÊ. IMPOSSIBILIDADE. ENTENDIMENTO DA PRIMEIRA SEÇÃO DO STJ NO 
+AGRG NO RESP 836.089/SP. 1. Configura-se matéria de direito o debate acerca 
+da legitimidade ativa para postulação de repetição de indébito de IPTU. 2. O 
+entendimento da Primeira Seção deste Superior Tribunal de Justiça é pela 
+impossibilidade de que pessoa diferente do proprietário do imóvel seja 
+legitimado ativo para postular repetição de indébito de IPTU, uma vez que, 
+seja locatário, seja destinatário do carnê, a obrigação contratual entre este e 
+o proprietário do imóvel (contribuinte) não pode ser oponível à Fazenda 
+(AgRg no REsp 836.089/SP, Rel. Ministro Luiz Fux, Primeira Seção, DJe 
+26/04/2011).” (STJ, 1ª T., AgRg no AgRg no AREsp 143.631/RJ, Rel. Ministro 
+BENEDITO GONÇALVES, out/2012).
+WWW.G7JURIDICO.COM.BR
+
+Súmula nº 614, STJ. O locatário não possui legitimidade ativa para 
+discutir a relação jurídico-tributária de IPTU e de taxas referentes ao 
+imóvel alugado nem para repetir indébito desses tributos.
+WWW.G7JURIDICO.COM.BR
+
+(iii) Cabível a repetição do indébito (devolução do crédito tributário 
+indevidamente quitado) para crédito decaído ou prescrito (STJ);
+WWW.G7JURIDICO.COM.BR
+
+(iv) restituição de tributo indireto ou que repercute:
+- tributo indireto é aquele cujo ônus financeiro é arcado pelo 
+contribuinte de fato ou consumidor final – exemplos: ICMS, IPI. 
+- art. 166, CTN e Súmula nº 546, STF;
+- contribuinte de direito (sujeito passivo da obrigação tributária) e 
+contribuinte de fato (quem arca com o ônus tributário).
+WWW.G7JURIDICO.COM.BR
+
+Art. 166, CTN. A restituição de tributos que comportem, por sua 
+natureza, transferência do respectivo encargo financeiro somente será 
+feita a quem prove haver assumido referido encargo, ou, no caso de 
+tê-lo transferido a terceiro, estar por este expressamente autorizado a 
+recebê-la.
+WWW.G7JURIDICO.COM.BR
+
+Súmula 
+nº 
+546, 
+STF. 
+Cabe 
+a 
+restituição 
+do 
+tributo 
+pago 
+indevidamente, quando reconhecido por decisão que o contribuinte 
+‘de jure’ não recuperou do contribuinte ‘de facto’ o ‘quantum’ 
+respectivo. 
+WWW.G7JURIDICO.COM.BR
+
+“(...) Contribuinte de direito é o sujeito passivo que tem relação 
+pessoal e direta com o fato gerador, nos termos do art. 121, parágrafo 
+único, I, do CTN. Indicado na lei para ocupar o polo passivo da 
+obrigação tributária, é também quem deve, em última análise, 
+recolher o tributo ao Fisco. 5. Assim, contribuinte de direito é, por 
+definição, aquele e somente aquele determinado pela lei. 6. 
+Contribuinte de fato é quem suporta o ônus econômico do tributo, 
+ou seja, a quem a carga do tributo indireto é repassada, normalmente 
+o consumidor final.” (STJ, 2ª T., REsp 928875/MT, Rel. Ministro HERMAN 
+BENJAMIN, mai/2010).
+WWW.G7JURIDICO.COM.BR
+
+- Novo requisito para restituição do IBS e da CBS (art. 38 da LC 
+214/2025) - 
+WWW.G7JURIDICO.COM.BR
+
+Art. 38, LC nº 214/25. Em caso de pagamento indevido ou a maior, a 
+restituição do IBS e da CBS somente será devida ao contribuinte na 
+hipótese em que:
+I - a operação não tenha gerado crédito para o adquirente dos bens ou 
+serviços; e
+II - tenha sido observado o disposto no art. 166 da Lei nº 5.172, de 25 de 
+outubro de 1966 (Código Tributário Nacional).
+WWW.G7JURIDICO.COM.BR
+
+- ilegitimidade, como regra, do contribuinte de fato para a ação de 
+repetição do indébito tributário:
+WWW.G7JURIDICO.COM.BR
+
+“1. Segundo o decidido no recurso representativo da controvérsia REsp. 
+n. 903.394/AL, Primeira Seção, Rel. Ministro Luiz Fux, DJe de 26.04.2010, 
+submetido ao rito do artigo 543-C do CPC[1973], em regra o 
+contribuinte de fato não tem legitimidade ativa para manejar a 
+repetição de indébito tributário, ou qualquer outro tipo de ação contra 
+o Poder Público de cunho declaratório, constitutivo, condenatório ou 
+mandamental, objetivando tutela preventiva ou repressiva, que vise a 
+afastar a incidência ou repetir tributo que entenda indevido” (STJ, 2ª T., 
+AgRg no AgRg no REsp 1228837/PE, Rel. Ministro MAURO CAMPBELL 
+MARQUES, set/2013).
+WWW.G7JURIDICO.COM.BR
+
+- legitimidade excepcional do contribuinte de fato para a ação de 
+repetição do indébito tributário envolvendo concessionárias de 
+serviços públicos: 
+WWW.G7JURIDICO.COM.BR
+
+REPRESENTATIVO DA CONTROVÉRSIA. ART. 543-C CÓDIGO DE PROCESSO CIVIL. 
+CONCESSÃO DE SERVIÇO PÚBLICO. ENERGIA ELÉTRICA. INCIDÊNCIA DO ICMS SOBRE A 
+DEMANDA ‘CONTRATADA E NÃO UTILIZADA’. LEGITIMIDADE DO CONSUMIDOR PARA 
+PROPOR AÇÃO DECLARATÓRIA C/C REPETIÇÃO DE INDÉBITO. – Diante do que dispõe a 
+legislação que disciplina as concessões de serviço público e da peculiar relação envolvendo o 
+Estado-concedente, a concessionária e o consumidor, esse último tem legitimidade para 
+propor ação declaratória c/c repetição de indébito na qual se busca afastar, no tocante ao 
+fornecimento de energia elétrica, a incidência do ICMS sobre a demanda contratada e não 
+utilizada. – O acórdão proferido no REsp 903.394/AL (repetitivo), da Primeira Seção, Ministro 
+Luiz Fux, DJe de 26.4.2010, dizendo respeito a distribuidores de bebidas, não se aplica ao casos 
+de fornecimento de energia elétrica. Recurso especial improvido. Acórdão proferido sob o rito 
+do art. 543-C do Código de Processo Civil.” (STJ, Primeira Seção, REsp 1299303/SC, Rel. Min. 
+CESAR ASFOR ROCHA, ago/2012).
+WWW.G7JURIDICO.COM.BR
+
+(v) Legitimidade passiva à repetição do indébito: sujeito ativo na 
+obrigação tributária (responsável pela cobrança); 
+- ilegitimidade do mero destinatário da cobrança.
+WWW.G7JURIDICO.COM.BR
+
+Art. 119, CTN. Sujeito ativo da obrigação é a pessoa jurídica de direito 
+público, titular da competência para exigir o seu cumprimento.
+WWW.G7JURIDICO.COM.BR
+
+"[...] 
+CONTRIBUIÇÃO 
+AO 
+SISTEMA 
+'S'. 
+HIGIDEZ 
+DA 
+COBRANÇA. 
+QUESTIONAMENTO 
+JUDICIAL. 
+ILEGITIMIDADE 
+DAS 
+ENTIDADES 
+DESTINATÁRIAS. [...] A hodierna jurisprudência do STJ é no sentido de que 
+‘não se verifica a legitimidade dos serviços sociais autônomos para 
+constarem no polo passivo de ações judiciais em que são partes o 
+contribuinte e o/a INSS/União Federal e nas quais se discutem a relação 
+jurídico-tributária e a repetição de indébito, porquanto aqueles (os 
+serviços sociais) são meros destinatários de subvenção econômica’ 
+(EREsp 1.619.954/SC, Rel. Ministro Gurgel de Faria, Primeira Seção, julgado 
+em 10/04/2019, DJe 1º/07/2019). [...]" (STJ, AgInt no AREsp 1509165 RS, 
+relator Ministro Sérgio Kukina, Primeira Turma, julgado em 12/6/2023, DJe 
+de 15/6/2023).
+WWW.G7JURIDICO.COM.BR
+
+Súmula nº 666, STJ. A legitimidade passiva, em demandas que visam 
+à restituição de contribuições de terceiros, está vinculada à 
+capacidade tributária ativa; assim, nas hipóteses em que as entidades 
+terceiras são meras destinatárias das contribuições, não possuem elas 
+legitimidade ad causam para figurar no polo passivo, juntamente 
+com a União. (Primeira Seção, aprovada em 18/4/2024).
+WWW.G7JURIDICO.COM.BR
+
+(vi) Repetição do indébito e opção: precatório ou compensação – S. 
+461, STJ (*);
+WWW.G7JURIDICO.COM.BR
+
+Súmula nº 461, STJ. O contribuinte pode optar por receber, por meio 
+de precatório ou por compensação, o indébito tributário certificado 
+por sentença declaratória transitada em julgado.
+WWW.G7JURIDICO.COM.BR
+
+- Bibliografia básica às matérias ministradas nesta aula 5: Direito 
+Tributário, Ricardo Alexandre, 20ª ed., Salvador: Ed. JusPodivm, 2026, 
+páginas 548-577.
+WWW.G7JURIDICO.COM.BR

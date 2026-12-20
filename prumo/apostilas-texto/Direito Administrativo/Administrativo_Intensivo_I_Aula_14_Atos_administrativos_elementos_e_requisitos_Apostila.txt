@@ -1,0 +1,488 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+BARNEY BICHARA 
+DIREITO ADMINISTRATIVO 
+AULA 14 
+________________________________________________________________________________________
+ROTEIRO DE AULA 
+ 
+ 
+ 
+Tema: atos administrativos – elementos e requisitos 
+ 
+ 
+ 
+Sumário 
+6. ELEMENTOS - CONTINUAÇÃO 
+A. 
+SUJEITO 
+B. 
+FORMA 
+C. 
+OBJETO 
+D. 
+MOTIVO 
+E. 
+FINALIDADE  
+7. MÉRITO 
+8. CONVALIDAÇÃO 
+ 
+ 
+BLOCO 1 
+ 
+6. ELEMENTOS - CONTINUAÇÃO 
+ 
+Elementos e requisitos se referem aquilo que compõe o ato administrativo. 
+ 
+O ato é declaração de vontade.  
+ 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+Elementos essenciais da declaração de vontade:  
+• 
+Sujeito 
+• 
+Forma 
+• 
+Objeto  
+• 
+Motivo  
+• 
+Finalidade 
+ 
+A. SUJEITO 
+ 
+Conceito: agente público que pratica o ato administrativo  
+ 
+Características: capacidade e competência – o sujeito que pratica o ato administrativo deve ser capaz nos 
+termos da lei civil e competente nos termos da lei administrativa 
+ 
+➢ Competência: atribuição normativa para agir 
+ 
+Vício na capacidade:  
+ 
+Sujeito é o agente que declara a vontade do Estado, ou seja, que pratica o ato administrativo. O sujeito deve 
+ter capacidade e competência, logo, se não for capaz o ato é ilegal, mesmo se ele for competente.  
+ 
+Vícios:  
+• 
+Impedimento  
+• 
+Suspeição 
+• 
+Incapacidade do Direito Civil  
+ 
+As hipóteses de impedimento e suspeição estão previstas em lei, mas preservam a lógica segundo a qual o 
+impedimento decorre de interesse direto na causa ou de vínculo de parentesco com as partes, enquanto a 
+suspeição se relaciona a motivos de ordem subjetiva, como amizade íntima ou inimizade. 
+ 
+Lei nº 9.784/99  
+ 
+Art. 18. É impedido de atuar em processo administrativo o servidor ou autoridade que: 
+ 
+I - tenha interesse direto ou indireto na matéria; 
+ 
+II - tenha participado ou venha a participar como perito, testemunha ou representante, ou se tais situações 
+ocorrem quanto ao cônjuge, companheiro ou parente e afins até o terceiro grau; 
+ 
+III - esteja litigando judicial ou administrativamente com o interessado ou respectivo cônjuge ou companheiro. 
+ 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+Art. 19. A autoridade ou servidor que incorrer em impedimento deve comunicar o fato à autoridade 
+competente, abstendo-se de atuar. 
+ 
+Parágrafo único. A omissão do dever de comunicar o impedimento constitui falta grave, para efeitos 
+disciplinares. 
+ 
+O dispositivo é importante porque caracteriza hipótese de demissão (falta disciplinar grave). 
+ 
+Art. 20. Pode ser argüida a suspeição de autoridade ou servidor que tenha amizade íntima ou inimizade 
+notória com algum dos interessados ou com os respectivos cônjuges, companheiros, parentes e afins até o 
+terceiro grau. 
+ 
+Art. 21. O indeferimento de alegação de suspeição poderá ser objeto de recurso, sem efeito suspensivo. 
+ 
+Vício na Competência: é a incompetência, isto é, quando o ato é praticado por autoridade sem atribuição 
+legal para tanto. Em outras palavras, o agente atua fora dos limites da competência que a lei lhe confere, de 
+modo que quem praticou o ato não poderia fazê-lo. 
+ 
+Vícios:  
+• 
+Excesso de poder: ocorre quando o agente possui competência, mas extrapola os limites legais de sua 
+atuação, praticando ato que excede o âmbito de sua atribuição; 
+• 
+Função de fato: configura-se quando o ato é praticado por alguém sem investidura legal (agente 
+público de fato). O vício decorre da ilegalidade na investidura; 
+o Na função de fato, o ato reputa-se válido perante terceiros de boa-fé, em decorrência do 
+princípio da proteção da confiança legítima 
+• 
+Usurpação de função pública: ocorre quando pessoa totalmente estranha à Administração pratica ato 
+sem qualquer título jurídico, usurpando função pública. 
+ 
+Lei 4.717/65 
+ 
+Art. 2º, parágrafo único, alínea a). A incompetência fica caracterizada quando o ato não se incluir nas 
+atribuições legais do agente que o praticou. 
+ 
+Código Penal 
+ 
+Art. 328 - Usurpar o exercício de função pública: 
+Pena - detenção, de três meses a dois anos, e multa. 
+ 
+A usurpação de função pública ocorre quando alguém que jamais foi investido na qualidade de agente público 
+pratica ato próprio de autoridade. Nessa hipótese, falta totalmente o vínculo jurídico entre o agente e a 
+Administração, o que torna o ato inexistente. 
+ 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+Diferença entre função de fato e usurpação de função pública: na função de fato, há investidura, mas ela é 
+ilegal ou irregular no momento da prática do ato; já na usurpação de função pública, nunca houve investidura, 
+nem mesmo irregular. A pessoa é completamente estranha à Administração. 
+ 
+Natureza no vício no sujeito:  
+ 
+• 
+Regra: vício sanável 
+• 
+Exceção: Insanável (competência exclusiva e ato inexistente) 
+ 
+BLOCO 02 
+ 
+B. FORMA 
+ 
+Conceito: meio pelo qual o ato administrativo é exteriorizado  
+ 
+Lei 9784/99 
+ 
+Art. 22. Os atos do processo administrativo não dependem de forma determinada senão quando a lei 
+expressamente a exigir. 
+ 
+O ato administrativo não depende de forma específica, salvo quando a lei exigir, bastando ser escrito em 
+português, datado e assinado.  
+ 
+O Estado pode declarar sua vontade de outras formas? Sim.  
+ 
+Embora a forma escrita seja a regra geral na Administração Pública, o Estado pode manifestar sua vontade por 
+outros meios, previsto em lei. 
+ 
+Exemplos: 
+ 
+• 
+Contrato verbal de pequena compra ou prestação de serviço, permitido pela legislação até o limite de 
+R$ 10.000,00 (art. 95, §2º, da Lei nº 14.133/2021 — Nova Lei de Licitações e Contratos 
+Administrativos). 
+• 
+Ato administrativo não escrito, como o apito do agente de trânsito, que constitui forma sonora de 
+manifestação de vontade da Administração, orientando ou determinando uma conduta imediata. 
+ 
+Princípios aplicáveis à forma:  
+• 
+Solenidade – o ato administrativo é um ato do Estado e, por isso, exige seriedade  
+• 
+Instrumentalidade das formas – o ato não depende de forma determinada, salvo quando a lei exigir 
+ 
+Vício na forma:  
+ 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+Lei 4717/65 
+ 
+Art. 2º, parágrafo único, alínea b). Consiste na omissão ou na observância incompleta ou irregular de 
+formalidades indispensáveis à existência ou seriedade do ato. 
+ 
+Natureza no vício na forma: 
+ 
+• 
+Regra: vício sanável 
+• 
+Exceção: Insanáveis (forma essencial) 
+ 
+Obs.: vícios no contraditório é vício de forma.  
+ 
+Motivação  
+ 
+Conceito: é a exposição do fato e do direito que ensejaram a prática do ato. 
+ 
+Obrigatoriedade: a motivação será obrigatória sempre que a lei expressamente o exigir.  
+ 
+Entretanto, a dúvida surge nas situações em que a lei é silente, ou seja, não impõe nem dispensa a motivação. 
+Nesses casos, prevalece o entendimento de que a Administração Pública tem o dever de motivar todos os seus 
+atos.  
+ 
+Decreto-Lei nº 4.657/42 (Lei de Introdução às Normas do Direito Brasileiro),  
+ 
+Art. 20.  Nas esferas administrativa, controladora e judicial, não se decidirá com base em valores jurídicos 
+abstratos sem que sejam consideradas as consequências práticas da decisão. 
+ 
+Parágrafo único. A motivação demonstrará a necessidade e a adequação da medida imposta ou da invalidação 
+de ato, contrato, ajuste, processo ou norma administrativa, inclusive em face das possíveis alternativas. 
+ 
+Lei 9784/99 
+ 
+Art. 50. Os atos administrativos deverão ser motivados, com indicação dos fatos e dos fundamentos jurídicos, 
+quando: 
+ 
+I - neguem, limitem ou afetem direitos ou interesses; 
+ 
+II - imponham ou agravem deveres, encargos ou sanções; 
+ 
+III - decidam processos administrativos de concurso ou seleção pública; 
+ 
+IV - dispensem ou declarem a inexigibilidade de processo licitatório; 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+V - decidam recursos administrativos; 
+ 
+VI - decorram de reexame de ofício; 
+ 
+VII - deixem de aplicar jurisprudência firmada sobre a questão ou discrepem de pareceres, laudos, propostas 
+e relatórios oficiais; 
+ 
+VIII - importem anulação, revogação, suspensão ou convalidação de ato administrativo. 
+ 
+ 
+ 
+§ 1º A motivação deve ser explícita, clara e congruente, podendo consistir em declaração de concordância 
+com fundamentos de anteriores pareceres, informações, decisões ou propostas, que, neste caso, serão parte 
+integrante do ato. 
+ 
+C. OBJETO 
+ 
+Conceito: objeto é o efeito jurídico imediato que o ato produz. 
+ 
+Vício no objeto 
+ 
+Lei 4717/65 
+ 
+Art. 2º, parágrafo único, alínea c). A ilegalidade do objeto ocorre quando o resultado do ato importa em 
+violação de lei, regulamento ou outro ato normativo. 
+ 
+Exemplo: o dono de uma boate, diante do baixo movimento, decide transformá-la em um bordel e solicita 
+autorização ao município. Caso o município conceda essa autorização, o ato administrativo será inválido e 
+inexistente, pois o objeto do ato administrativo viola a lei.  
+ 
+Natureza no vício no objeto: insanável. 
+ 
+BLOCO 03 
+ 
+D. MOTIVO 
+ 
+Conceito: motivo é o fato ou direito que ensejou a prática do ato.  
+ 
+Vício no motivo  
+ 
+Lei 4717/65 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+Art. 2º, parágrafo único, alínea d). A inexistência dos motivos se verifica quando a matéria de fato ou de 
+direito, em que se fundamenta o ato, é materialmente inexistente ou juridicamente inadequada ao resultado 
+obtido; 
+ 
+O vício no motivo recebe o nome de “inexistência dos motivos”. Essa expressão, contudo, não significa que o 
+motivo não exista, mas apenas designa o vício. 
+ 
+Natureza no vício no Motivo: insanável.  
+ 
+Teoria dos Motivos Determinantes: 
+ 
+A Teoria dos Motivos Determinantes foi desenvolvida na França, a partir da jurisprudência do Conselho de 
+Estado Francês, e posteriormente acolhida pela doutrina e pela jurisprudência brasileiras. 
+ 
+Segundo essa teoria, os motivos apresentados para a prática de um ato vinculam a sua validade. Assim, se o 
+motivo declarado for falso, inexistente ou juridicamente inadequado, o ato será inválido. 
+ 
+Motivo apresentado chama-se motivação, que é a exposição dos fundamentos de fato e de direito que 
+levaram à sua edição. Portanto, a motivação vincula a validade do ato administrativo. 
+ 
+O pressuposto da teoria dos motivos determinantes é, justamente, a motivação.  
+ 
+Obs.: motivo é o fato ou direito que enseja a prática do ato; motivação é a exposição do fato ou direito. É 
+preciso haver congruência entre motivo e motivação. 
+ 
+BLOCO 04 
+ 
+E. FINALIDADE  
+ 
+Conceito: finalidade é o efeito jurídico mediato que o ato produz (não confundir com o conteúdo do “objeto”). 
+ 
+Exemplo: ato administrativo de demissão, efeito imediato (objeto) desligar o servidor do serviço público; 
+efeito mediato (finalidade) punir que cometeu falta grave.  
+ 
+Vício na finalidade: desvio de finalidade ou desvio de poder. 
+ 
+Obs.: abuso de poder é gênero que se divide em excesso de poder e desvio de poder (desvio de finalidade).  
+ 
+Lei 4717/65 
+ 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+Art. 2º, parágrafo único, alínea e). O desvio de finalidade se verifica quando o agente pratica o ato visando a 
+fim diverso daquele previsto, explícita ou implicitamente, na regra de competência 
+ 
+Natureza no vício na Finalidade: insanável 
+ 
+ 
+ 
+Vinculação e discricionariedade nos elementos do ato administrativo 
+ 
+O ato vinculado é aquele que a autoridade pratica sem margem de liberdade, pois a lei o descreve. Nesse tipo 
+de ato, todos os elementos — sujeito, forma, motivo, objeto e finalidade — são vinculados, não havendo 
+espaço para valoração subjetiva pela autoridade. 
+ 
+O ato discricionário é aquele em que a lei confere à autoridade certa liberdade de decisão, permitindo-lhe 
+avaliar a conveniência e a oportunidade do ato. Essa liberdade, no entanto, não é absoluta: mesmo nos atos 
+discricionários, os elementos sujeito, forma e finalidade permanecem vinculados, pois a lei determina quem 
+pode praticar o ato, de que modo ele deve ser praticado e com qual finalidade. Assim, a discricionariedade se 
+manifesta apenas em relação aos elementos motivo e objeto, podendo recair sobre um ou ambos, conforme 
+o caso. 
+ 
+Exemplo: aplicação de multa administrativa 
+ 
+Imagine uma norma que disponha que dirigir acima da velocidade permitida na via pública gera multa de R$ 
+500,00 e suspensão do direito de dirigir de até 6 meses. 
+ 
+Nesse caso: 
+ 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+• 
+O ato administrativo é a multa; 
+• 
+O motivo (dirigir acima da velocidade permitida) é vinculado, pois a infração e sua verificação estão 
+objetivamente descritas na lei; 
+• 
+O objeto:  
+o Quanto à multa de R$ 500,00, é vinculado, porque o valor é fixado pela norma; 
+o A duração da suspensão do direito de dirigir (até 6 meses) é discricionária, pois a lei estabelece 
+mais de um resultado possível, permitindo à autoridade avaliar, de acordo com a gravidade 
+do caso concreto, a medida mais adequada. 
+ 
+Portanto, o ato administrativo será discricionário quando a lei prever mais de uma forma ou mais de um objeto 
+possível para sua prática, conferindo à Administração liberdade de escolha dentro dos limites legais. 
+ 
+Os elementos motivo e objeto compõem o chamado mérito do ato administrativo. O mérito consiste na 
+avaliação de conveniência e oportunidade que o agente público realiza ao decidir se, quando e como praticar 
+o ato, buscando o atendimento do interesse público. 
+ 
+BLOCO 05 
+ 
+7. MÉRITO 
+ 
+O mérito é a liberdade que a lei reconhece à Administração Pública para valorar os motivos do ato e definir o 
+seu objeto, com base no binômio oportunidade e conveniência. O mérito somente existe nos atos 
+discricionários. 
+ 
+O fundamento do mérito é o princípio da separação de poderes, porque o poder legislativo, através da lei, dá 
+liberdade para a administração decidir – o espaço é reservado para a escolha administrativa.  
+ 
+Obs.: o poder judiciário pode analisar a legalidade de todos os atos administrativos, inclusive do ato 
+discricionário. Porém, o judiciário não pode analisar o mérito, porque o mérito é reservado à administração 
+(escolha administrativa). 
+ 
+Controle judicial de políticas públicas 
+ 
+O STF entende que o controle judicial de políticas públicas voltado à concretização de direitos fundamentais 
+encontra fundamento no princípio da dignidade da pessoa humana.  
+ 
+Assim, quando há conflito entre o princípio da separação dos poderes e a dignidade da pessoa humana, o STF 
+tem afirmado que a separação de poderes deve ceder, prevalecendo a efetivação dos direitos fundamentais. 
+ 
+Desse modo, todas as vezes em que a omissão ou inadequação do Poder Público comprometer a realização 
+de direitos fundamentais, o Poder Judiciário poderá intervir, determinando medidas concretas para assegurar 
+sua implementação, ainda que isso implique atuar no espaço típico da Administração. 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+684612 - 1. A intervenção do Poder Judiciário em políticas públicas voltadas à realização de direitos 
+fundamentais, em caso de ausência ou deficiência grave do serviço, não viola o princípio da separação dos 
+poderes. 2. A decisão judicial, como regra, em lugar de determinar medidas pontuais, deve apontar as 
+finalidades a serem alcançadas e determinar à Administração Pública que apresente um plano e/ou os meios 
+adequados para alcançar o resultado. 3. No caso de serviços de saúde, o déficit de profissionais pode ser 
+suprido por concurso público ou, por exemplo, pelo remanejamento de recursos humanos e pela contratação 
+de organizações sociais (OS) e organizações da sociedade civil de interesse público (OSCIP). 
+ 
+RE 592581 - É lícito ao Judiciário impor à Administração Pública obrigação de fazer, consistente na promoção 
+de medidas ou na execução de obras emergenciais em estabelecimentos prisionais para dar efetividade ao 
+postulado da dignidade da pessoa humana e assegurar aos detentos o respeito à sua integridade física e 
+moral, nos termos do que preceitua o art. 5º, XLIX, da Constituição Federal, não sendo oponível à decisão o 
+argumento da reserva do possível nem o princípio da separação dos poderes. 
+ 
+RE 632853 - Os critérios adotados por banca examinadora de um concurso não podem ser revistos pelo Poder 
+Judiciário. (critério constitui mérito) 
+ 
+A Administração atua com discricionariedade na escolha das regras do edital de concurso público, desde que 
+observados os preceitos legais e constitucionais. STJ 
+ 
+O Poder Judiciário não analisa critérios de formulação e correção de provas em concursos públicos, salvo nos 
+casos de ilegalidade ou inobservância das regras do edital. STJ 
+ 
+Decreto-Lei nº 4.657/1942 (Lei de Introdução às Normas do Direito Brasileiro) 
+ 
+Art. 22.  Na interpretação de normas sobre gestão pública, serão considerados os obstáculos e as dificuldades 
+reais do gestor e as exigências das políticas públicas a seu cargo, sem prejuízo dos direitos dos administrados. 
+ 
+§ 1º Em decisão sobre regularidade de conduta ou validade de ato, contrato, ajuste, processo ou norma 
+administrativa, serão consideradas as circunstâncias práticas que houverem imposto, limitado ou 
+condicionado a ação do agente. 
+ 
+8. CONVALIDAÇÃO  
+ 
+ 
+Conceito: convalidação, chamada também de sanatória, é o ato administrativo por meio do qual a 
+Administração corrige um ato administrativo anulável. 
+ 
+Obs.: ato anulável é o ato inválido que possui um vício sanável.  
+ 
+Vícios sanáveis: sujeito e forma (há casos em que o vício será insanável) 
+ 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+Efeitos: ex tunc – retroativos.  
+ 
+Obrigatoriedade: a convalidação é discricionária – a administração poderá convalidar os atos.  
+ 
+Lei 9784/99  
+ 
+Art. 55 Em decisão na qual se evidencie não acarretarem lesão ao interesse público nem prejuízo a terceiros, 
+os atos que apresentarem defeitos sanáveis poderão ser convalidados pela própria Administração. 
+ 

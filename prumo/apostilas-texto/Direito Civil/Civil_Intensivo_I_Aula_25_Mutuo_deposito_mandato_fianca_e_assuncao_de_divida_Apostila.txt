@@ -1,0 +1,790 @@
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+INTENSIVO I 
+DIREITO CIVIL 
+MÔNICA QUEIROZ 
+AULA 25 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Bloco 1 
+ 
+MÚTUO 
+ 
+Mútuo o empréstimo de bem fungível.  
+ 
+O mútuo feito a menor: 
+O mútuo é um contrato e, para ser celebrado, exige a capacidade de fato das partes. 
+ 
+Atenção: o mútuo feito a menor de idade não pode ser reavido nem do mutuário, nem de seus fiadores. 
+Para que seja possível reaver o bem, é necessária a autorização prévia de quem tem a guarda do menor. 
+ 
+CC, art. 588: “O mútuo feito a pessoa menor, sem prévia autorização daquele sob cuja guarda estiver, não 
+pode ser reavido nem do mutuário, nem de seus fiadores.” 
+ 
+Exceções em que se autoriza a cobrança: 
+ 
+CC, art. 589: “Cessa a disposição do artigo antecedente: 
+I - se a pessoa, de cuja autorização necessitava o mutuário para contrair o empréstimo, o ratificar 
+posteriormente; (confirmação superveniente) 
+II - se o menor, estando ausente essa pessoa, se viu obrigado a contrair o empréstimo para os seus 
+alimentos habituais; (Exemplo: a criança pega um empréstimo para comprar alimentos) 
+
+ 
+2 
+www.g7juridico.com.br 
+III - se o menor tiver bens ganhos com o seu trabalho. Mas, em tal caso, a execução do credor não lhes 
+poderá ultrapassar as forças; (se o menor possui renda proveniente do trabalho, ele já se emancipou e 
+tem capacidade de fato.) 
+IV - se o empréstimo reverteu em benefício do menor; (Exemplo: a criança pega um empréstimo para 
+comprar um imóvel para si própria – aumento de patrimônio) 
+V - se o menor obteve o empréstimo maliciosamente.” (Exemplo: o menor engana o mutuante, dizendo 
+que é maior de idade). 
+ 
+CC, Art. 180. O menor, entre dezesseis e dezoito anos, não pode, para eximir-se de uma obrigação, invocar 
+a sua idade se dolosamente a ocultou quando inquirido pela outra parte, ou se, no ato de obrigar-se, 
+declarou-se maior. 
+ 
+Prazo do mútuo 
+CC, Art. 592. Não se tendo convencionado expressamente, o prazo do mútuo será: 
+I - até a próxima colheita, se o mútuo for de produtos agrícolas, assim para o consumo, como para 
+semeadura; 
+II - de trinta dias, pelo menos, se for de dinheiro; 
+III - do espaço de tempo que declarar o mutuante, se for de qualquer outra coisa fungível. 
+ 
+Mútuo feneratício: 
+ 
+✓ Trata-se de empréstimo de dinheiro a juros; 
+✓ Presume-se que os juros terão incidência automaticamente. 
+Existem duas espécies de juros: 
+1) Juros moratórios – Incidem em decorrência da mora. Trata-se de uma espécie de punição pelo 
+atraso. 
+2) Juros compensatórios ou remuneratórios – Esses juros têm por finalidade compensar o uso do 
+capital alheio.  
+No mútuo feneratício, há a incidência de juros compensatórios. 
+✓ Trata-se dos juros compensatórios ou remuneratórios; 
+CC, art. 591: “Art. 591.  Destinando-se o mútuo a fins econômicos, presumem-se devidos juros.   (Redação 
+dada pela Lei nº 14.905, de 2024)   Produção de efeitos 
+Parágrafo único.  Se a taxa de juros não for pactuada, aplica-se a taxa legal prevista no art. 406 deste 
+Código.     (Incluído pela Lei nº 14.905, de 2024)   Produção de efeitos 
+
+ 
+3 
+www.g7juridico.com.br 
+ 
+✓ Se a taxa de juros não for pactuada, aplicar-se-á a taxa do art. 406 do CC. 
+ 
+CC, Art. 406.  Quando não forem convencionados, ou quando o forem sem taxa estipulada, ou quando 
+provierem de determinação da lei, os juros serão fixados de acordo com a taxa legal.   (Redação dada pela 
+Lei nº 14.905, de 2024)   Produção de efeitos 
+§ 1º  A taxa legal corresponderá à taxa referencial do Sistema Especial de Liquidação e de Custódia (Selic), 
+deduzido o índice de atualização monetária de que trata o parágrafo único do art. 389 deste Código.    
+(Incluído pela Lei nº 14.905, de 2024)   Produção de efeitos 
+§ 2º  A metodologia de cálculo da taxa legal e sua forma de aplicação serão definidas pelo Conselho 
+Monetário Nacional e divulgadas pelo Banco Central do Brasil.     (Incluído pela Lei nº 14.905, de 2024) 
+§ 3º  Caso a taxa legal apresente resultado negativo, este será considerado igual a 0 (zero) para efeito de 
+cálculo dos juros no período de referência.      (Incluído pela Lei nº 14.905, de 2024)   Produção de efeitos 
+ 
+✓ A Lei nº 14.905, de 2024, indicou que a taxa aplicada é a Selic. 
+ 
+Contrato de depósito  
+ 
+Depositum é a confiança. Assim, a base do contrato de depósito é a confiança. 
+ 
+Conceito: Depósito é o contrato por meio do qual uma das partes entrega a outra um bem móvel para que 
+esta segunda o guarde até que a primeira a reclame. 
+ 
+As partes no contrato de depósito 
+ 
+ 
+ 
+• 
+Depositante é aquele que entrega a coisa. 
+• 
+Depositário é aquele que guarda a coisa. 
+ 
+Dever de custódia: é o traço preponderante do contrato de depósito. 
+
+ 
+4 
+www.g7juridico.com.br 
+A professora explica que a custódia/guarda também pode estar presente em outros contratos. Exemplo: 
+contrato de comodato. 
+ 
+Natureza jurídica: 
+ 
+✓ Real - Não basta o consenso das partes, é necessário que haja a entrega da coisa para o contrato 
+se aperfeiçoar.  
+✓ Unilateral - Apenas uma das partes terá obrigação (depositário – guardar e restituir a coisa). 
+✓ Gratuito – Em regra, o depositante não terá que pagar nada ao depositário.  
+Excepcionalmente: oneroso e bilateral – Bilateral porque, caso seja oneroso, haverá obrigação 
+para ambas as partes. 
+CC, art. 628: “O contrato de depósito é gratuito, exceto se houver convenção em contrário, se 
+resultante de atividade negocial ou se o depositário o praticar por profissão. 
+Parágrafo único. Se o depósito for oneroso e a retribuição do depositário não constar de lei, nem 
+resultar de ajuste, será determinada pelos usos do lugar, e, na falta destes, por arbitramento.” 
+✓ Pessoal – O contrato de depósito é pessoal/personalíssimo/intuitu personae. 
+Excepcionalmente: impessoal – Geralmente, a impessoalidade ocorre nos casos de contrato de 
+depósito bilateral e oneroso.  
+✓ Informal – A lei não exige forma para esse contrato. 
+Obs.: CC, art. 646: “O depósito voluntário provar-se-á por escrito”. 
+ 
+MODALIDADES DE DEPÓSITO 
+ 
+1. Depósito Convencional ou Voluntário – É aquele que surge de uma convenção, ou seja, da vontade das 
+partes. 
+ 
+2. Depósito Necessário ou Obrigatório 
+✓ Independe da vontade das partes; 
+✓ Arts. 647 ao 652, CC; 
+✓ Não é presumido como gratuito; 
+✓ Subdivide-se em depósito legal e depósito miserável. 
+ 
+CC, art. 647: “É depósito necessário: 
+I - o que se faz em desempenho de obrigação legal; (depósito legal) 
+
+ 
+5 
+www.g7juridico.com.br 
+II - o que se efetua por ocasião de alguma calamidade, como o incêndio, a inundação, o naufrágio ou o 
+saque.” (depósito miserável) 
+ 
+Bloco 2 
+ 
+a) Depósito legal: é aquele que se faz em desempenho de obrigação legal (art. 647, I, CC). 
+Exemplo: CC, art. 1.233: “Quem quer que ache coisa alheia perdida há de restituí-la ao dono ou legítimo 
+possuidor.” 
+ 
+O art. 1.233 do CC traz o instituto da descoberta. Segundo o CC, se a pessoa encontra algo, ela tem a 
+obrigação de restituir o bem ao dono. Em troca disso, ela faz jus a um achádego (recompensa). 
+ 
+b) Depósito miserável: 
+É aquele que se efetua por ocasião de alguma calamidade. Como um incêndio, uma inundação, um 
+naufrágio ou um saque. 
+ 
+3. Depósito do hospedeiro 
+O depósito do hospedeiro se equipara a um depósito necessário. 
+✓ É aquele que é realizado pelo hospedeiro em relação à bagagem dos hóspedes. 
+✓ A remuneração está incluída no preço da hospedagem (art. 651, CC). 
+ 
+CC, art. 649: "Aos depósitos previstos no artigo antecedente é equiparado o das bagagens dos viajantes 
+ou hóspedes nas hospedarias onde estiverem. 
+Parágrafo único. Os hospedeiros responderão como depositários, assim como pelos furtos e roubos que 
+perpetrarem as pessoas empregadas ou admitidas nos seus estabelecimentos.” 
+ 
+CC, art. 650: "Cessa, nos casos do artigo antecedente, a responsabilidade dos hospedeiros, se provarem 
+que os fatos prejudiciais aos viajantes ou hóspedes não podiam ter sido evitados.” 
+ 
+4. Depósito regular ou ordinário 
+É aquele em que o objeto depositado é a coisa perfeitamente individuada, infungível e inconsumível, 
+devendo ser devolvido exatamente o mesmo bem. 
+ 
+5. Depósito irregular 
+
+ 
+6 
+www.g7juridico.com.br 
+✓ É aquele em que o objeto depositado é coisa fungível e consumível, podendo ser devolvida outra 
+da mesma espécie, qualidade e quantidade. 
+✓ Será regido pelas regras do contrato de mútuo (arts. 586/592, CC). 
+ 
+• 
+Mútuo não é sinônimo de contrato de depósito irregular. 
+Quando se fala em mútuo, não é possível cobrar a restituição da coisa antes do prazo avençado. 
+No depósito irregular, se a parte entrega um bem fungível para depósito, ainda que haja prazo 
+pré-estabelecido, é possível cobrar o bem antes de findo o prazo. 
+ 
+6. Depósito judicial 
+É aquele que decorre de ordem judicial em que um terceiro é designado para guardar e conservar a coisa 
+litigiosa até que a demanda seja decidida.  
+ 
+CC, art. 635: " Ao depositário será facultado, outrossim, requerer depósito judicial da coisa, quando, por 
+motivo plausível, não a possa guardar, e o depositante não queira recebê-la. ” 
+ 
+Extinção do contrato de depósito 
+ 
+Resilição unilateral – Fim do contrato pela vontade de uma das partes. 
+A resilição unilateral é um direito potestativo dado pela lei em relação a alguns contratos.  
+ 
+Há a possibilidade de o depositante exigir a coisa de volta imediatamente. As exceções se encontram no 
+art. 633 do CC. 
+ 
+CC, art. 633: "Ainda que o contrato fixe prazo à restituição, o depositário entregará o depósito logo que se 
+lhe exija, salvo se tiver o direito de retenção a que se refere o art. 644, se o objeto for judicialmente 
+embargado, se sobre ele pender execução, notificada ao depositário, ou se houver motivo razoável de 
+suspeitar que a coisa foi dolosamente obtida. ” 
+ 
+
+ 
+7 
+www.g7juridico.com.br 
+CC, art. 644: "O depositário poderá reter o depósito até que se lhe pague a retribuição devida, o líquido 
+valor das despesas, ou dos prejuízos a que se refere o artigo anterior, provando imediatamente esses 
+prejuízos ou essas despesas. “ 
+ 
+Sobre o depositário infiel: 
+Trata-se daquele que frustra a devolução da coisa que lhe foi confiada em guarda. 
+ 
+CC, art. 652: "Seja o depósito voluntário ou necessário, o depositário que não o restituir quando exigido 
+será compelido a fazê-lo mediante prisão não excedente a um ano, e ressarcir os prejuízos.” 
+ 
+• 
+O STF afirmou que o depositário infiel não pode ser preso e isso decorre do Pacto de São José da 
+Costa Rica, que tem caráter supralegal. 
+ 
+Em 2008: STF colocou fim à possibilidade de prisão do depositário infiel. 
+ 
+Pacto de São José da Costa Rica: somente admite a prisão pelo descumprimento de pensão alimentícia – 
+caráter supralegal. 
+ 
+• 
+O Pacto de São José da Costa Rica afirma que somente pode haver prisão civil nos casos de 
+inadimplemento de pensão alimentícia. 
+• 
+O Pacto de São José da Costa Rica tem caráter supralegal, portanto, está acima do Código Civil. 
+• 
+A professora explica que, a despeito de o Pacto de São José da Costa Rica ser um tratado de direitos 
+humanos, ele não foi aprovado pelo quórum qualificado de emenda constitucional. 
+ 
+O art. 5º, LXVII da CF admite a prisão do depositário infiel, mas ela não prevalece pelo princípio do pro 
+homine. 
+ 
+CF/88, art. 5º, LXVII - não haverá prisão civil por dívida, salvo a do responsável pelo inadimplemento 
+voluntário e inescusável de obrigação alimentícia e a do depositário infiel; 
+ 
+Princípio pro homine: a norma ser aplicada ao caso concreto deve ser a mais favorável ao ser humano. 
+Súmula 619, STF: “A prisão do depositário judicial pode ser decretada no próprio processo em que se 
+constituiu o encargo, independentemente da propositura de ação de depósito.” (revogada) 
+ 
+
+ 
+8 
+www.g7juridico.com.br 
+Súmula vinculante 25: “É ilícita a prisão civil de depositário infiel, qualquer que seja a modalidade do 
+depósito.” 
+ 
+Súmula 419, STJ: “Descabe a prisão civil do depositário  judicial infiel”. 
+ 
+Bloco 3 
+ 
+MANDATO 
+ 
+MANDATO x MANDADO 
+• 
+Mandato é contrato a ser estudado na aula de hoje.  
+• 
+Mandado é ordem. 
+ 
+Conceito: é aquele por meio do qual uma das partes outorga poderes à outra para que pratique atos ou 
+administre interesses em nome da primeira. 
+✓ A professora explica que a base do contrato de mandato é a representação convencional. 
+ 
+ 
+ 
+A representação é gênero e se subdivide em duas espécies: representação convencional e representação 
+legal. 
+• 
+A representação convencional decorre de convenção/acordo entre as partes. 
+• 
+A representação legal decorre de imposição legal. Exemplo: os pais representam os filhos; o tutor 
+representa os tutelados etc. 
+ 
+ 
+Partes no contrato de mandato: 
+
+ 
+9 
+www.g7juridico.com.br 
+ 
+ 
+• 
+Mandante é aquele que outorga/concede poderes; 
+• 
+Mandatário é aquele que receberá poderes para agir em nome do mandante. 
+ 
+Sobre o mandatário: 
+Em princípio, o mandatário deve ter capacidade de fato. Entretanto, o legislador autoriza que os poderes 
+sejam outorgados a uma pessoa que tenha entre 16 e 18 anos (relativamente incapaz). 
+ 
+CC, art. 666: “O maior de dezesseis e menor de dezoito anos não emancipado pode ser mandatário, mas 
+o mandante não tem ação contra ele senão de conformidade com as regras gerais, aplicáveis às obrigações 
+contraídas por menores.” 
+ 
+A professora explica que é plenamente possível que os poderes sejam outorgados a uma pessoa que tenha 
+entre 16 e 18 anos. Entretanto, o mandante não poderá reclamar se o mandatário agir de forma 
+equivocada. 
+ 
+Natureza Jurídica: 
+✓ Unilateral ou bilateral – Geralmente, o contrato de mandato é unilateral (apenas o mandatário 
+tem obrigação: representar o mandante). Entretanto, é possível que ele seja bilateral, pois o 
+mandante pode ter que remunerar o mandatário. 
+✓ Gratuito ou oneroso – O contrato é gratuito quando apenas uma das partes sofre sacrifício. Será 
+oneroso se o mandante precisar remunerar o mandatário. 
+✓ Consensual - O contrato de mandato se aperfeiçoa com o mero consenso entre as partes. 
+✓ Pessoal – O contrato de mandato é pessoal, pois o mandatário não outorga poderes a qualquer 
+pessoa. 
+ 
+Da Procuração 
+Não devemos confundir mandato com procuração. 
+✓ Procuração é o instrumento do mandato; 
+✓ Não confundir o mandato com a procuração. 
+
+ 
+10 
+www.g7juridico.com.br 
+ 
+CC, art. 653: “Opera-se o mandato quando alguém recebe de outrem poderes para, em seu nome, praticar 
+atos ou administrar interesses. A procuração é o instrumento do mandato.” 
+ 
+ 
+ 
+✓ O mandato pode ocorrer tacitamente. 
+ 
+Forma da procuração: 
+ 
+CC, art. 654: “Todas as pessoas capazes são aptas para dar procuração mediante instrumento particular, 
+que valerá desde que tenha a assinatura do outorgante. 
+ 
+✓ Toda pessoa capaz pode conceder poderes por instrumento particular. 
+✓ Obs.: Absoluta e relativamente incapazes – escritura pública. 
+ 
+O que deverá conter na procuração por instrumento particular? Art. 654, §1º, CC 
+✓ a indicação do lugar onde foi passado; 
+✓ a qualificação do outorgante e do outorgado;  
+✓ a data e o objetivo da outorga; 
+✓ a designação e a extensão dos poderes conferidos. 
+ 
+CC, art. 654, §1º: “O instrumento particular deve conter a indicação do lugar onde foi passado, a 
+qualificação do outorgante e do outorgado, a data e o objetivo da outorga com a designação e a extensão 
+dos poderes conferidos. 
+ 
+
+ 
+11 
+www.g7juridico.com.br 
+Exige firma reconhecida? Não. O reconhecimento de firma não é obrigatório, mas o terceiro com quem o 
+mandatário tratar poderá exigir que a procuração traga a firma reconhecida. 
+ 
+CC, art. 654, §2º: “O terceiro com quem o mandatário tratar poderá exigir que a procuração traga a firma 
+reconhecida.” 
+ 
+Do Substabelecimento 
+Ocorre quando o mandatário transfere os poderes que lhe foram outorgados a um terceiro, podendo 
+manter-se como mandatário ou afastar-se de tal condição. 
+ 
+CC, art. 655: “Ainda quando se outorgue mandato por instrumento público, pode substabelecer-se 
+mediante instrumento particular. 
+ 
+• 
+Obs.: Em princípio, ainda que o contrato de mandato tenha sido feito por instrumento público, é 
+possível substabelecer por instrumento particular. Entretanto, o Enunciado 182 do CJF 
+regulamentou a questão: 
+ 
+Enunciado 182, CJF: “O mandato outorgado por instrumento público previsto no art. 655 do Código Civil 
+somente admite substabelecimento por instrumento particular quando a forma pública for facultativa e 
+não integrar a substância do ato. ” 
+ 
+• 
+Partes no substabelecimento: 
+ 
+• 
+Substabelecente: quem transfere poderes ao substabelecido. 
+• 
+Substabelecido: terceiro que recebe os poderes do substabelecente/mandatário. 
+ 
+O substabelecimento pode ser com ou sem reserva de poderes ao mandatário. 
+
+ 
+12 
+www.g7juridico.com.br 
+ 
+ 
+Possibilidades: 
+1ª) O contrato de mandato é silente em relação à possibilidade de substabelecimento. 
+ 
+CC, art. 667: “O mandatário é obrigado a aplicar toda sua diligência habitual na execução do mandato, e a 
+indenizar qualquer prejuízo causado por culpa sua ou daquele a quem substabelecer, sem autorização, 
+poderes que devia exercer pessoalmente. ” 
+ 
+Neste caso, se o substabelecido se equivoca ou causa algum dano, o substabelecente/mandatário apenas 
+responderá por isso se o substabelecido tiver agido com culpa. 
+ 
+2ª) O contrato de mandato veda o substabelecimento. 
+CC, art. 667, §1º: “Se, não obstante proibição do mandante, o mandatário se fizer substituir na execução 
+do mandato, responderá ao seu constituinte pelos prejuízos ocorridos sob a gerência do substituto, 
+embora provenientes de caso fortuito, salvo provando que o caso teria sobrevindo, ainda que não tivesse 
+havido substabelecimento. 
+ 
+Neste caso, se o substabelecido se equivoca ou causa algum dano, o mandatário irá responder (mesmo 
+que o dano não tenha decorrido de culpa do substabelecido). A única exceção a isso ocorre quando for 
+possível provar que o caso teria sobrevindo, ainda que não tivesse havido substabelecimento. 
+ 
+3ª) O contrato de mandato autoriza o substabelecimento. 
+CC, art. 667, §2º: “Havendo poderes de substabelecer, só serão imputáveis ao mandatário os danos 
+causados pelo substabelecido, se tiver agido com culpa na escolha deste ou nas instruções dadas a ele. 
+ 
+
+ 
+13 
+www.g7juridico.com.br 
+Neste caso, se o substabelecido se equivoca ou causa algum dano, só serão imputáveis ao mandatário os 
+danos causados pelo substabelecido, se tiver agido com culpa na escolha deste ou nas instruções dadas a 
+ele. 
+ 
+Bloco 4 
+ 
+MODALIDADES DO CONTRATO DE MANDATO 
+ 
+1. Quanto ao procurador: 
+a) Mandato singular: os poderes são dados a único procurador. 
+b) Mandato plural: os poderes são conferidos a mais de um procurador. 
+ 
+2. Quanto ao conteúdo: 
+a) Mandato em termos gerais: é aquele em que os poderes são outorgados para a prática de atos genéricos 
+de administração. 
+ 
+b) Mandato com poderes especiais: é aquele em que são outorgados poderes para alienar, hipotecar, 
+transigir, ou praticar outros quaisquer atos quem exorbitem a administração ordinária. 
+ 
+CC, art. 661: “O mandato em termos gerais só confere poderes de administração. 
+§ 1 o Para alienar, hipotecar, transigir, ou praticar outros quaisquer atos que exorbitem da administração 
+ordinária, depende a procuração de poderes especiais e expressos.” 
+ 
+Ratificação superveniente 
+É possível haver a ratificação dos atos praticados sem mandato. 
+ 
+CC, art. 662: “Os atos praticados por quem não tenha mandato, ou o tenha sem poderes suficientes, são 
+ineficazes em relação àquele em cujo nome foram praticados, salvo se este os ratificar. 
+Parágrafo único. A ratificação há de ser expressa, ou resultar de ato inequívoco, e retroagirá à data do ato. 
+ 
+3. Quanto à finalidade:  
+a) Mandato ad negotia: é aquele em que o mandatário atuará fora da esfera judicial. 
+Exemplo: “A” faz um contrato de mandato com “B” para este participar da reunião de condomínio. 
+ 
+
+ 
+14 
+www.g7juridico.com.br 
+B) Mandato ad judicia: é aquele em que o mandatário atuará dentro da esfera judicial.  
+Exemplo: Contrato de mandato feito entre cliente e advogado. 
+ 
+c) Mandato em causa própria (in rem suam): 
+É aquele em que o mandatário age para si próprio, podendo celebrar um negócio com ele mesmo. 
+ 
+Exemplo: “A” faz uma promessa de compra e venda de imóvel com “B”. Eles acertaram uma data para que 
+fosse feita a escritura pública de compra e venda. Neste caso, é possível que “A” outorgue poderes a “B” 
+para que ele represente “A” no ato da escritura pública de compra e venda. 
+ 
+Extinção do contrato de mandato 
+a) Pela revogação ou pela renúncia – O mandante pode revogar o contrato de mandato. Do mesmo 
+modo, o mandatário pode renunciar aos poderes outorgados pelo contrato de mandato. 
+b) Pela morte ou interdição de uma das partes; 
+c) Pela mudança de estado que inabilite o mandante a conferir os poderes, ou o mandatário para os 
+exercer; 
+d) Pelo término do mandato ou pela conclusão do negócio. 
+ 
+A possibilidade de revogação e de renúncia ocorre porque o contrato de mandato requer confiança entre 
+as partes. 
+ 
+Resilição unilateral do contrato de mandato:  
+Resilição unilateral = o contrato termina pela vontade de uma das partes. 
+✓ Por parte do mandante: revogação. 
+✓ Por parte do mandatário: renúncia. 
+ 
+A revogação deverá ser comunicada ao mandatário e aos terceiros. 
+ 
+CC, art. 686: “A revogação do mandato, notificada somente ao mandatário, não se pode opor aos terceiros 
+que, ignorando-a, de boa-fé com ele trataram; mas ficam salvas ao constituinte as ações que no caso lhe 
+possam caber contra o procurador. ” 
+ 
+FIANÇA 
+
+ 
+15 
+www.g7juridico.com.br 
+Exemplo: “A” quer alugar o apartamento de “B” e, para tanto, chama “C” para ser seu fiador. O contrato 
+de fiança, nesse caso, é feito entre o fiador (“C”) e o locador (“B”). 
+ 
+✓ O contrato de fiança é acessório. 
+ 
+Conceito: é aquele por meio do qual uma das partes se compromete a cumprir a obrigação assumida por 
+terceiro, caso este não a cumpra.  
+ 
+ 
+A fiança é uma espécie de garantia e esta pode ser: 
+• 
+Real: neste caso, a base garantidora é um bem. Exemplo: hipoteca. 
+• 
+Fidejussória: a garantia fidejussória ou pessoal é aquela em que o que garante a dívida é o 
+patrimônio de uma pessoa. Exemplos: contrato de fiança, aval. 
+ 
+Distinções necessárias: 
+✓ Fiança x aval 
+✓ Fiança x assunção de dívida 
+ 
+FIANÇA 
+AVAL 
+É um contrato. 
+É uma declaração unilateral de vontade. 
+É ampla, garante qualquer espécie de 
+obrigação.  
+Regulado por princípios cambiários e tem por 
+finalidade garantir o pagamento de um título de 
+crédito.  
+O fiador poderá ter responsabilidade 
+solidária ou não.  
+O avalista tem responsabilidade solidária. 
+ 
+
+ 
+16 
+www.g7juridico.com.br 
+ 
+FIANÇA  
+ASSUNÇÃO DE DÍVIDA 
+É um contrato. 
+É uma modalidade de transmissão de 
+obrigação. 
+Assume-se uma responsabilidade por 
+dívida alheia. 
+A dívida passa a ser própria. 
+ 
+Natureza jurídica 
+✓ Consensual - Ele se aperfeiçoa com o simples consenso das partes. 
+✓ Acessório - O contrato de fiança é acessório. A fiança somente existe em decorrência de um 
+contrato principal. 
+✓ Unilateral – Somente uma das partes tem obrigação (fiador). 
+✓ Gratuito – Apenas o fiador sofre sacrifício patrimonial. 
+Excepcionalmente, o contrato de fiança pode ser bilateral e oneroso. 
+✓ Bilateral – É possível que o contrato de fiança estabeleça obrigações para ambas as partes. 
+✓ Oneroso – Ambas as partes sofrem sacrifícios patrimoniais. 
+Exemplo: a instituição financeira é contratada para ser fiadora. 
+✓ Pessoal – O contrato de fiança é pessoal, pois o fiador é escolhido pela idoneidade moral e 
+financeira. 
+✓ Formal – A lei traz uma forma para o contrato de fiança. Não se admite a forma verbal. 
+CC, art. 819: “A fiança dar-se-á por escrito, e não admite interpretação extensiva.” 
+Não é possível presumir que uma pessoa é fiadora de outra.  
+ 
+Sobre a interpretação do contrato de fiança: 
+• 
+Não admite interpretação extensiva (art. 819) – Assim sendo, não é possível, por interpretação, 
+ampliar os deveres do fiador. 
+• 
+Não se pode ampliar as obrigações assumidas pelo fiador. 
+ 
+Súmula 214, STJ: “O fiador na locação não responde por obrigações resultantes de aditamento ao qual não 
+anuiu. ” 
+ 
+Fiança e novação 
+
+ 
+17 
+www.g7juridico.com.br 
+A professora relembra que, na novação, há uma obrigação primitiva que será extinta e, no lugar dela, surge 
+uma nova obrigação. 
+ 
+CC, art. 366: “Importa exoneração do fiador a novação feita sem seu consenso com o devedor principal.” 
+ 
+✓ Se o fiador não consentiu com a novação, ele deve ser liberado do contrato de fiança (art. 366, 
+CC). 
+ 
+Bloco 5 
+ 
+Enunciado 547, CJF: “Na hipótese de alteração da obrigação principal sem o consentimento do fiador, a 
+exoneração deste é automática, não se aplicando o disposto no art. 835 do Código Civil quanto à 
+necessidade de permanecer obrigado pelo prazo de 60 (sessenta) dias após a notificação ao credor, ou de 
+120 (cento e vinte) dias no caso de fiança locatícia. ” 
+ 
+CC, art. 835: “O fiador poderá exonerar-se da fiança que tiver assinado sem limitação de tempo, sempre 
+que lhe convier, ficando obrigado por todos os efeitos da fiança, durante sessenta dias após a notificação 
+do credor. ” 
+ 
+Súmula 656, STJ: É válida a cláusula de prorrogação automática de fiança na renovação do contrato 
+principal. A exoneração do fiador depende da notificação prevista no art. 835 do Código Civil. 
+ 
+Art. 40, Lei 8.245/91: “O locador poderá exigir novo fiador ou a substituição da modalidade de garantia, 
+nos seguintes casos: 
+X – prorrogação da locação por prazo indeterminado uma vez notificado o locador pelo fiador de sua 
+intenção de desoneração, ficando obrigado por todos os efeitos da fiança, durante 120 (cento e vinte) dias 
+após a notificação ao locador. ” 
+ 
+Se o contrato de fiança não delimitar até onde vai a responsabilidade do fiador: 
+ 
+CC, art. 822: “Não sendo limitada, a fiança compreenderá todos os acessórios da dívida principal, inclusive 
+as despesas judiciais, desde a citação do fiador.” 
+ 
+Partes no contrato de fiança 
+
+ 
+18 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Exemplo: “A” quer alugar o apartamento de “B” e, para tanto, chama “C” para ser seu fiador. O contrato 
+de fiança, nesse caso, é feito entre o fiador (“C”) e o credor (“B”). 
+✓ O devedor não faz parte do contrato de fiança. 
+✓ O contrato de fiança pode ser feito, inclusive, com a oposição do devedor. 
+ 
+ 
+CC, art. 820: “Pode-se estipular a fiança, ainda que sem consentimento do devedor ou contra a sua 
+vontade.” 
+ 
+CC, art. 825: “Quando alguém houver de oferecer fiador, o credor não pode ser obrigado a aceitá-lo se não 
+for pessoa idônea, domiciliada no município onde tenha de prestar a fiança, e não possua bens suficientes 
+para cumprir a obrigação.” 
+ 
+Se o fiador se tornar insolvente ou incapaz: 
+CC, art. 826: “Se o fiador se tornar insolvente ou incapaz, poderá o credor exigir que seja substituído. 
+ 
+Fiador casado: vênia conjugal (art. 1647, III c/c 1649, CC). 
+Se a pessoa é casada, em regra, ela precisa de vênia conjugal para celebrar um contrato de fiança. A 
+exceção se encontra no regime de separação absoluta de bens. 
+ 
+CC, art. 1.647: “Ressalvado o disposto no art. 1.648, nenhum dos cônjuges pode, sem autorização do outro, 
+exceto no regime da separação absoluta: 
+(...) 
+III - prestar fiança ou aval; ” 
+ 
+CC, art. 1.649: “A falta de autorização, não suprida pelo juiz, quando necessária (art. 1.647), tornará 
+anulável o ato praticado, podendo o outro cônjuge pleitear-lhe a anulação, até dois anos depois de 
+terminada a sociedade conjugal. ” 
+ 
+CREDOR 
+FIADOR 
+
+ 
+19 
+www.g7juridico.com.br 
+Súmula 332, STJ: A fiança prestada sem autorização de um dos cônjuges implica a ineficácia total da 
+garantia. 
+ 
+✓ O contrato de fiança sem a outorga conjugal é ineficaz. 
+ 
+Objeto da fiança: 
+CC, art. 823: “A fiança pode ser de valor inferior ao da obrigação principal e contraída em condições menos 
+onerosas, e, quando exceder o valor da dívida, ou for mais onerosa que ela, não valerá senão até ao limite 
+da obrigação afiançada.” 
+ 
+✓ O valor da fiança deve ser igual ou inferior ao valor da dívida. Qualquer excesso que exista no 
+contrato de fiança não será considerado. 
+ 
+CC, art. 821: “As dívidas futuras podem ser objeto de fiança; mas o fiador, neste caso, não será demandado 
+senão depois que se fizer certa e líquida a obrigação do principal devedor.” 
+ 
+A fiança é um contrato acessório, portanto: 
+• 
+Obrigação principal nula = a fiança também será nula. 
+• 
+Fiança nula = obrigação principal válida. 
+ 
+Efeitos da fiança: 
+  
+1. O benefício de ordem 
+O benefício de ordem é um direito que o fiador tem de, primeiramente, ver a execução dos bens do 
+devedor principal. 
+ 
+CC, art. 827: “O fiador demandado pelo pagamento da dívida tem direito a exigir, até a contestação da 
+lide, que sejam primeiro executados os bens do devedor. 
+Parágrafo único. O fiador que alegar o benefício de ordem, a que se refere este artigo, deve nomear bens 
+do devedor, sitos no mesmo município, livres e desembargados, quantos bastem para solver o débito.” 
+ 
+2. O afastamento do benefício de ordem: 
+Em alguns contratos de fiança, há uma cláusula que afasta o benefício de ordem. 
+ 
+
+ 
+20 
+www.g7juridico.com.br 
+CC, art. 828: “Não aproveita este benefício ao fiador: 
+I - se ele o renunciou expressamente; 
+II - se se obrigou como principal pagador, ou devedor solidário; 
+III - se o devedor for insolvente, ou falido.” 
+ 
+A fiança conjunta: solidariedade. 
+A fiança conjunta ocorre na situação em que há vários fiadores. 
+ 
+CC, art. 829: “A fiança conjuntamente prestada a um só débito por mais de uma pessoa importa o 
+compromisso de solidariedade entre elas, se declaradamente não se reservarem o benefício de divisão. 
+Parágrafo único. Estipulado este benefício, cada fiador responde unicamente pela parte que, em 
+proporção, lhe couber no pagamento.” 
+ 
+✓ O benefício da divisão (entre fiadores) não é presumido. 
+ 
+Obs.: Não confundir pluralidade de fiadores com a figura de um abonador. 
+✓ Abonador é o fiador do fiador. Abonador era uma figura que constava expressamente no Código 
+Civil anterior. 
+ 
+Direitos do fiador: 
+1. Benefício de ordem (art. 827) 
+2. Promover o andamento da execução iniciada contra o devedor, caso o credor demore 
+injustificadamente (art. 834) 
+3. Direito de se voltar contra o devedor, exigindo juros (art. 833). 
+ 
+CC, art. 833: “O fiador tem direito aos juros do desembolso pela taxa estipulada na obrigação principal, e, 
+não havendo taxa convencionada, aos juros legais da mora.” 
+ 
+Extinção da fiança 
+1. Pelo cumprimento da obrigação principal; 
+2. Pelo término do prazo estabelecido no contrato ou, em se tratando de contrato com prazo 
+indeterminado, pela manifestação do fiador (art. 835, CC). 
+3. Pela morte do fiador. 
+ 
+
+ 
+21 
+www.g7juridico.com.br 
+CC, art. 836: “A obrigação do fiador passa aos herdeiros; mas a responsabilidade da fiança se limita ao 
+tempo decorrido até a morte do fiador, e não pode ultrapassar as forças da herança. ” 
+ 
+4. Outras situações de extinção do contrato de fiança: 
+CC, art. 838: “O fiador, ainda que solidário, ficará desobrigado: 
+I - se, sem consentimento seu, o credor conceder moratória ao devedor; 
+II - se, por fato do credor, for impossível a sub-rogação nos seus direitos e preferências; 
+III - se o credor, em pagamento da dívida, aceitar amigavelmente do devedor objeto diverso do que este 
+era obrigado a lhe dar, ainda que depois venha a perdê-lo por evicção. ” 
+ 
+CC, art. 839: “Se for invocado o benefício da excussão e o devedor, retardando-se a execução, cair em 
+insolvência, ficará exonerado o fiador que o invocou, se provar que os bens por ele indicados eram, ao 
+tempo da penhora, suficientes para a solução da dívida afiançada. 
+ 
+A penhora de bem de família do fiador 
+A professora explica que o bem de família do fiador não possui direito à impenhorabilidade. 
+✓ O imóvel do fiador, portanto, pode ser penhorado. 
+ 
+Art. 3º, Lei 8009/90: “A impenhorabilidade é oponível em qualquer processo de execução civil, fiscal, 
+previdenciária, trabalhista ou de outra natureza, salvo se movido: 
+VII - por obrigação decorrente de fiança concedida em contrato de locação.” 
+ 
+STF, em 2005, decisão monocrática do Min. Carlos Velloso (RE 352.940 – SP): o inc. VII, art. 3º, Lei 8.009/90 
+é inconstitucional (por não ter sido recepcionado pela EC 26/2000; por ferir o princípio da isonomia)  
+ 
+STF, em 2006, o Plenário por maioria dos votos decidiu (RE 407.688): o inc. VII, art. 3º, da Lei 8.009/90 é 
+constitucional. 
+✓ Esse posicionamento prevalece até hoje. 
+ 
+Súmula 549, STJ: É válida a penhora de bem de família pertencente a fiador de contrato de locação. 
+ 
+Prazo para o fiador cobrar o pagamento do devedor principal 
+O fiador que paga se sub-roga na posição do credor (art. 346, III c/c art. 349, CC).  
+ 
+
+ 
+22 
+www.g7juridico.com.br 
+• 
+O prazo prescricional para o fiador se voltar contra o devedor principal será o mesmo a ser 
+considerado em relação à obrigação primitiva. 
+• 
+STJ: REsp 1.432.999 – SP, j. 16/05/2017. 
+ 

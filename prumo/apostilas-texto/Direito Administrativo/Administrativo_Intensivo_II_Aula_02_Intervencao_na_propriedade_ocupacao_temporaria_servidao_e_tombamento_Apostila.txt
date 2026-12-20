@@ -1,0 +1,205 @@
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO II 
+BARNEY BICHARA 
+DIREITO ADMINISTRATIVO 
+AULA 2 
+ 
+ 
+ROTEIRO DE AULA  
+ 
+ 
+Sumário: 
+INTERVENÇÃO DO ESTADO NA PROPRIEDADE 
+1. FUNDAMENTOS DA INTERVENÇÃO DO ESTADO NA PROPRIEDADE 
+2. MODALIDADES DE INTERVENÇÃO DO ESTADO NA PROPRIEDADE 
+3. PRESCRIÇÃO 
+4. LIMITAÇÕES ADMINISTRATIVAS 
+5. REQUISIÇÃO ADMINISTRATIVA 
+ 
+Bloco 01: 
+6. OCUPAÇÃO TEMPORÁRIA 
+A. Conceito 
+Forma de intervenção coercitiva e temporária do Estado na propriedade privada não edificada, 
+mediante indenização posterior, para a execução de obras de interesse público ou pesquisas de 
+interesse da coletividade. 
+ 
+B. Atributo da Propriedade Afetado 
+Afeta o uso e o gozo da propriedade (a posse transitória), sem retirar o domínio do proprietário. 
+ 
+C. Espécies 
+1º - Ocupação temporária vinculada à desapropriação 
+
+ 
+2 
+www.g7juridico.com.br 
+ 
+Decreto-Lei 
+nº 
+3.365/1941 
+ Art. 36. É permitida a ocupação temporária, que será indenizada, afinal, por ação própria, de 
+terrenos não edificados, vizinhos às obras e necessários à sua realização. O expropriante 
+prestará caução, quando exigida. 
+  
+2º - Ocupação temporária para outros fins de interesse público 
+Lei 
+nº 
+3.924/1961 
+ Art. 13. A União, bem como os Estados e Municípios mediante autorização federal, poderão 
+proceder a escavações e pesquisas, no interesse da arqueologia e da pré-história em terrenos 
+de propriedade particular, com exceção das áreas muradas que envolvem construções 
+domiciliares. 
+  
+D. Formas de Instituição 
+• 
+Por 
+ato 
+administrativo 
+unilateral 
+ou 
+por 
+acordo 
+com 
+o 
+proprietário. 
+• Pode decorrer de vínculo com processo expropriatório (DL 3365/41) ou legislação específica de 
+interesse público. 
+ 
+E. Indenização 
+É garantida a indenização ulterior (afinal) se e quando houver prejuízo efetivo causado ao proprietário 
+do imóvel. 
+ 
+7. SERVIDÃO ADMINISTRATIVA 
+A. Conceito 
+Decreto-Lei 
+nº 
+3.365/1941 
+ Art. 40. O expropriante poderá constituir servidões, mediante indenização na forma desta lei. 
+  
+OBS (Servidão administrativa sobre bem público): É admissível a constituição de servidão 
+administrativa sobre bens públicos, desde que respeitada a hierarquia federativa (ex.: União sobre 
+bens estaduais ou municipais). 
+ 
+OBS (STJ): Admite-se a possibilidade de construções que não afetem a prestação do serviço público 
+na faixa de servidão (art. 3º do Decreto n. 35.851/1954). 
+ 
+=B. Atributo da Propriedade Afetado 
+
+ 
+3 
+www.g7juridico.com.br 
+ 
+Incide diretamente sobre o caráter absoluto do direito de propriedade, impondo um ônus real de uso 
+parcial do bem em favor do serviço público. 
+C. Formas de Instituição 
+·        Por acordo (mediante escritura pública) 
+·        Por sentença judicial (na falta de acordo) 
+·        Por Lei (hipóteses expressamente autorizadas) 
+D. Registro 
+Lei 
+nº 
+6.015/1973 
+(Lei 
+de 
+Registros 
+Públicos) 
+ Art. 
+167 
+- 
+No 
+Registro 
+de 
+Imóveis, 
+além 
+da 
+matrícula, 
+serão 
+feitos: 
+ I 
+- 
+o 
+registro: 
+ 6) das servidões em geral 
+  
+E. Indenização 
+STJ (Súmula 56): Na desapropriação para instituir servidão administrativa são devidos os juros 
+compensatórios pela limitação de uso da propriedade. 
+STJ: Nas hipóteses em que ficar demonstrado que a servidão de passagem abrange área superior 
+àquela prevista na escritura pública, impõe-se o dever de indenizar, sob pena de violação do princípio 
+do justo preço. 
+8. TOMBAMENTO 
+A. Patrimônio Cultural Brasileiro 
+Constituição 
+Federal 
+de 
+1988 
+ Art. 216. Constituem patrimônio cultural brasileiro os bens de natureza material e imaterial, 
+tomados individualmente ou em conjunto, portadores de referência à identidade, à ação, à 
+memória dos diferentes grupos formadores da sociedade brasileira, nos quais se incluem: 
+ I 
+- 
+as 
+formas 
+de 
+expressão; 
+ II 
+- 
+os 
+modos 
+de 
+criar, 
+fazer 
+e 
+viver; 
+ III 
+- 
+as 
+criações 
+científicas, 
+artísticas 
+e 
+tecnológicas; 
+ IV - as obras, objetos, documentos, edificações e demais espaços destinados às manifestações 
+artístico-culturais; 
+ V - os conjuntos urbanos e sítios de valor histórico, paisagístico, artístico, arqueológico, 
+paleontológico, 
+ecológico 
+e 
+científico. 
+ 
+ § 1º O Poder Público, com a colaboração da comunidade, promoverá e protegerá o patrimônio 
+
+ 
+4 
+www.g7juridico.com.br 
+ 
+cultural brasileiro, por meio de inventários, registros, vigilância, tombamento e desapropriação, 
+e de outras formas de acautelamento e preservação. 
+  
+B. Conceito e Observações Importantes 
+OBS (Registro em Cartório): O registro no cartório de imóveis é ato extrínseco ao tombamento, já que 
+este se consuma com a inscrição do bem tombado no Livro do Tombo. 
+OBS (Natureza Jurídica): Predomina o entendimento de que o tombamento tem natureza 
+discricionária. 
+OBS (Tombamento Legal): O STF (Reclamação 1312) manifestou-se contrariamente à possibilidade de 
+tombamento feito diretamente por lei ordinária. 
+OBS (Tombamento Judicial): Trata-se da possibilidade de determinação de tombamento pelo Poder 
+Judiciário em sede de ação civil pública quando constatada a omissão culposa/dola do Poder 
+Executivo. 
+OBS (Tombamento Constitucional): Previsto diretamente pela Carta Magna: 
+Constituição 
+Federal 
+- 
+Art. 
+216, 
+§ 
+5º 
+ Art. 216, § 5º: Ficam tombados todos os documentos e os sítios detentores de reminiscências 
+históricas dos antigos quilombos. 
+  
+ 

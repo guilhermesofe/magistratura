@@ -1,0 +1,196 @@
+DIREITO ADMINISTRATIVO  – BARNEY BICHARA
+Aula 16
+
+3. EVOLUÇÃO HISTÓRICA.
+A. Teoria da Irresponsabilidade
+B. Teoria Civilista
+1º. Teoria dos atos de império e atos de gestão
+2º. Teoria da culpa civil ou da responsabilidade subjetiva 
+
+C. Teoria Publicista
+1º. Teoria da culpa administrativa ou culpa do serviço
+2º. Teoria da responsabilidade objetiva ou teoria do risco
+•
+Teoria do risco administrativo
+•
+Teoria do risco integral
+ 
+
+OBS: Evolução Histórica no Brasil
+1º. Código Civil de 1916 – Responsabilidade subjetiva das Pessoas Jurídicas de Direito 
+Público.
+2º. Constituição de 1934 e 1937 – Responsabilidade solidária entre o Estado e o servidor.
+3º. Constituição de 1946 – Responsabilidade objetiva das Pessoas Jurídicas de Direito 
+Público e direito de regresso em face do servidor na hipótese de culpa.
+
+5º. Constituição de 1967 e 1969 – Responsabilidade objetiva das Pessoas Jurídicas de 
+Direito Público e direito de regresso em face do servidor na hipótese de culpa ou dolo.
+6º. Constituição de 1988 – Responsabilidade objetiva das Pessoas Jurídicas de Direito 
+Público e das Pessoas Jurídicas de Direito Privado Prestadoras de Serviços Públicos e 
+direito de regresso em face do causador do dano na hipótese de dolo ou culpa.
+7º. Código Civil de 2002 – Responsabilidade objetiva das Pessoas Jurídicas de Direito 
+Público e das Pessoas Jurídicas de Direito Privado Prestadoras de Serviços Públicos e 
+direito de regresso em face do causador do dano na hipótese de dolo ou culpa.
+
+OBS: Teoria do Risco no Brasil
+ 
+RE 136861/Tribunal Pleno
+Ementa: RECURSO EXTRAORDINÁRIO COM REPERCUSSÃO GERAL RECONHECIDA. 
+DIREITO CONSTITUCIONAL E ADMINISTRATIVO. RESPONSABILIDADE CIVIL DO 
+ESTADO POR OMISSÃO. ART. 37, § 6º, DA CONSTITUIÇÃO FEDERAL. FISCALIZAÇÃO 
+DO COMÉRCIO DE FOGOS DE ARTIFÍCIO. TEORIA DO RISCO ADMINISTRATIVO. 
+RESPONSABILIDADE OBJETIVA. NECESSIDADE DE VIOLAÇÃO DO DEVER JURÍDICO 
+ESPECÍFICO DE AGIR. 
+
+1. A Constituição Federal, no art. 37, § 6º, consagra a responsabilidade civil objetiva das 
+pessoas jurídicas de direito público e das pessoas de direito privado prestadoras de 
+serviços públicos. Aplicação da teoria do risco administrativo. Precedentes da CORTE. 
+2. Para a caracterização da responsabilidade civil estatal, há a necessidade da observância 
+de requisitos mínimos para aplicação da responsabilidade objetiva, quais sejam: a) 
+existência de um dano; b) ação ou omissão administrativa; c) ocorrência de nexo causal 
+entre o dano e a ação ou omissão administrativa; e d) ausência de causa excludente da 
+responsabilidade estatal. 
+(...)
+
+5. SUJEITOS À NORMA CONTIDA NO ART. 37 §6º DA CONSTITUIÇÃO FEDERAL
+A. Pessoas JURÍDICAS de direito público
+B. Pessoas JURÍDICAS de direito privado prestadoras de serviços públicos
+STF: A responsabilidade civil das pessoas jurídicas de direito privado prestadoras de 
+serviço público é objetiva relativamente a terceiros usuários e não usuários do serviço, 
+segundo decorre do art. 37, § 6º, da Constituição Federal. RE 591874 (repercussão geral)
+
+5. SUJEITOS À NORMA CONTIDA NO ART. 37 §6º DA CONSTITUIÇÃO FEDERAL
+A. Pessoas JURÍDICAS de direito público
+B. Pessoas JURÍDICAS de direito privado prestadoras de serviços públicos
+STF: A responsabilidade civil das pessoas jurídicas de direito privado prestadoras de 
+serviço público é objetiva relativamente a terceiros usuários e não usuários do serviço, 
+segundo decorre do art. 37, § 6º, da Constituição Federal. RE 591874 (repercussão geral)
+
+OBS: Responsabilidade dos notários e oficiais de registro 
+RE 842846 
+O Estado responde, objetivamente, pelos atos dos tabeliães e registradores oficiais que, no 
+exercício de suas funções, causem dano a terceiros, assentado o dever de regresso contra 
+o responsável, nos casos de dolo ou culpa, sob pena de improbidade administrativa. 
+
+6. SITUAÇÕES QUE ENSEJAM A RESPONSABILIDADE CIVIL DO ESTADO
+A. Condutas comissivas - Responsabilidade Objetiva
+B. Condutas omissivas - Responsabilidade Subjetiva
+C. Situações de risco criadas pelo Estado - Responsabilidade Objetiva
+
+OBS: Hely Lopes e decisões do STF - Responsabilidade objetiva na omissão
+RE 841526 - Em caso de inobservância do seu dever específico de proteção previsto no 
+art. 5°, inciso XLIX, da Constituição Federal, o Estado é responsável pela morte de detento. 
+EMENTA: A responsabilidade civil estatal, segundo a Constituição Federal de 1988, em seu 
+artigo 37, § 6º, subsume-se à teoria do risco administrativo, tanto para as condutas estatais 
+comissivas quanto paras as omissivas, posto rejeitada a teoria do risco integral
+(...)
+
+7. A JURISPRUDÊNCIA STF E STJ - SITUAÇÕES ESPECÍFICAS
+RE 136861 - Para que fique caracterizada a responsabilidade civil do Estado por danos decorrentes 
+do comércio de fogos de artifício, é necessário que exista a violação de um dever jurídico específico 
+de agir, que ocorrerá quando for concedida a licença para funcionamento sem as cautelas legais ou 
+quando for de conhecimento do poder público eventuais irregularidades praticadas pelo particular.
+RE 724347 - Na hipótese de posse em cargo público determinada por decisão judicial, o servidor não 
+faz jus à indenização sob fundamento de que deveria ter sido investido em momento anterior, salvo 
+situação de arbitrariedade flagrante.
+RE 580252 - Considerando que é dever do Estado, imposto pelo sistema normativo, manter em seus 
+presídios os padrões mínimos de humanidade previstos no ordenamento jurídico, é de sua 
+responsabilidade, nos termos do art. 37, § 6º, da Constituição, a obrigação de ressarcir os danos, 
+inclusive morais, comprovadamente causados aos detentos em decorrência da falta ou insuficiência 
+das condições legais de encarceramento 
+
+RE 1209429 - É objetiva a Responsabilidade Civil do Estado em relação a profissional da imprensa 
+ferido por agentes policiais durante cobertura jornalística, em manifestações em que haja tumulto ou 
+conflitos entre policiais e manifestantes. Cabe a excludente da responsabilidade da culpa exclusiva da 
+vítima, nas hipóteses em que o profissional de imprensa descumprir ostensiva e clara advertência 
+sobre acesso a áreas delimitadas, em que haja grave risco à sua integridade física.
+RE 608880 - Nos termos do artigo 37, § 6º, da Constituição Federal, não se caracteriza a 
+responsabilidade civil objetiva do Estado por danos decorrentes de crime praticado por pessoa 
+foragida do sistema prisional, quando não demonstrado o nexo causal direto entre o momento da fuga 
+e a conduta praticada.
+ARE 1385315 - (i) O Estado é responsável, na esfera cível, por morte ou ferimento decorrente de 
+operações de segurança pública, nos termos da Teoria do Risco Administrativo; (ii) É ônus probatório 
+do ente federativo demonstrar eventuais excludentes de responsabilidade civil;(iii) A perícia 
+inconclusiva sobre a origem de disparo fatal durante operações policiais e militares não é suficiente, 
+por si só, para afastar a responsabilidade civil do Estado, por constituir elemento indiciário.
+
+STJ - A responsabilidade civil do Estado por condutas omissivas é subjetiva, devendo ser 
+comprovados a negligência na atuação estatal, o dano e o nexo de causalidade.
+STJ: - Há responsabilidade civil do Estado nas hipóteses em que a omissão de seu dever de fiscalizar 
+for determinante para a concretização ou o agravamento de danos ambientais.
+STJ - Não há nexo de causalidade entre o prejuízo sofrido por investidores em decorrência de quebra 
+de instituição financeira e a suposta ausência ou falha na fiscalização realizada pelo Banco Central no 
+mercado de capitais.
+STJ - O Estado não responde civilmente por atos ilícitos praticados por foragidos do sistema 
+penitenciário, salvo quando os danos decorrem direta ou imediatamente do ato de fuga.
+STJ - A Administração Pública pode responder civilmente pelos danos causados por seus agentes, 
+ainda que estes estejam amparados por causa excludente de ilicitude penal.
+
+STJ - É objetiva a responsabilidade civil do Estado pelas lesões sofridas por vítima baleada em 
+razão de tiroteio ocorrido entre policiais e assaltantes.
+STJ - O Estado possui responsabilidade objetiva nos casos de morte de custodiado em unidade 
+prisional.
+STJ - O Estado responde objetivamente pelo suicídio de preso ocorrido no interior de 
+estabelecimento prisional.
+STJ - A existência de lei específica que rege a atividade militar (Lei n. 6.880/1980) não isenta a 
+responsabilidade do Estado pelos danos morais causados em decorrência de acidente sofrido 
+durante as atividades militares.
+Súmula 652 STJ - A responsabilidade civil da Administração Pública por danos ao meio ambiente, 
+decorrente de sua omissão no dever de fiscalização, é de caráter solidário, mas de execução 
+subsidiária.
+ 
+
+8. A PARTICIPAÇÃO DA VÍTIMA
+A. Culpa exclusiva da vítima
+STJ: A despeito de situações fáticas variadas no tocante ao descumprimento do dever de 
+segurança e vigilância contínua das vias férreas, a responsabilização da concessionária é 
+uma constante, passível de ser elidida tão somente quando cabalmente comprovada a 
+culpa exclusiva da vítima. (Tese julgada sob o rito do art. 543-C do CPC/73 - Tema 517)
+ 
+
+B. Culpa concorrente
+STJ: No caso de atropelamento de pedestre em via férrea, configura-se a concorrência de 
+causas, impondo a redução da indenização por dano moral pela metade, quando: (i) a 
+concessionária do transporte ferroviário descumpre o dever de cercar e fiscalizar os limites 
+da linha férrea, mormente em locais urbanos e populosos, adotando conduta negligente no 
+tocante às necessárias práticas de cuidado e vigilância tendentes a evitar a ocorrência de 
+sinistros; e (ii) a vítima adota conduta imprudente, atravessando a via férrea em local 
+inapropriado. (Tese julgada sob o rito do art. 543-C do CPC/73 - Tema 518)
+
+9. A REPARAÇÃO DO DANO
+A. Formas de reparação do Dano
+1º. Administrativa  
+2º. Judicial 
+
+B. Réu na Ação de Reparação de Danos
+1º. Somente a pessoa jurídica 
+2º. Agente causador do dano 
+RE 1027633 - A teor do disposto no art. 37, § 6º, da Constituição Federal, a ação por danos 
+causados por agente público deve ser ajuizada contra o Estado ou a pessoa jurídica de 
+direito privado prestadora de serviço público, sendo parte ilegítima para a ação o autor do 
+ato, assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa.
+
+C. Prescrição
+1º. Pessoas jurídicas de direito público - Decreto 20.910/1932
+Art. 1º As dívidas passivas da União, dos Estados e dos Municípios, bem assim todo e 
+qualquer direito ou ação contra a Fazenda federal, estadual ou municipal, seja qual for a 
+sua natureza, prescrevem em cinco anos contados da data do ato ou fato do qual se 
+originarem.
+2º. Pessoas jurídicas de direito privado prestadoras de serviços públicos - Lei 9.494/1997 
+Art. 1º-C. Prescreverá em cinco anos o direito de obter indenização dos danos causados 
+por agentes de pessoas jurídicas de direito público e de pessoas jurídicas de direito privado 
+prestadoras de serviços públicos. 
+
+STJ: As ações indenizatórias decorrentes de violação a direitos fundamentais 
+ocorridas durante o regime militar são imprescritíveis, não se aplicando o prazo 
+quinquenal previsto no art. 1º do Decreto n. 20.910/1932.
+
+10. O DIREITO DE REGRESSO
+A. Fundamento
+B. Formas de exercício do direito de regresso
+1º. Amigável 
+2º. Judicial
+
+C. Prescrição 
+RE 669069 - É prescritível a ação de reparação de danos à Fazenda Pública decorrente de 
+ilícito civil.

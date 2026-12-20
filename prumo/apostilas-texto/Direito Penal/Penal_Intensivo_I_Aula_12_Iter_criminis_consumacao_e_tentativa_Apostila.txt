@@ -1,0 +1,550 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+CLEBER MASSON 
+DIREITO PENAL 
+AULA 12 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário 
+● 
+Iter criminis  
+● 
+Consumação  
+● 
+Tentativa  
+● 
+Punibilidade da tentativa  
+● 
+Teoria adotada pelo Código Penal  
+● 
+Espécies de tentativa  
+● 
+DESISTÊNCIA VOLUNTÁRIA E ARREPENDIMENTO EFICAZ 
+ 
+Bloco 1 
+ 
+“ITER CRIMINIS” (continuação) 
+ 
+3. Preparação (atos preparatórios) 
+✔ Atos preparatórios são atos indispensáveis à prática do crime. O agente vai se municiar dos 
+instrumentos necessários à prática do crime. Exemplo: o agente arruma uma arma de fogo e coloca 
+munição. 
+ 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+Os atos preparatórios, em regra, não são puníveis. Isso ocorre porque, nesta fase, ainda não há um dano ou 
+perigo ao bem jurídico. 
+ 
+✔ O Código Penal brasileiro vinculou a punibilidade de um crime à prática de atos de execução. 
+ 
+Cuidado com as exceções! 
+O art. 5º, caput da Lei 13.260/16 (Lei de terrorismo) pune expressamente os atos preparatórios de terrorismo. 
+ 
+Atenção: Crime-obstáculo é aquele em que o legislador pega um ato preparatório de um crime e o trata como 
+delito autônomo. 
+Exemplos: porte ilegal de arma de fogo; petrechos para falsificação de moeda1. 
+ 
+CP, art. 14, II: “Diz-se o crime: (...) 
+II - tentado, quando, iniciada a execução, não se consuma por circunstâncias alheias à vontade do 
+agente. (Incluído pela Lei nº 7.209, de 11.7.1984) 
+ 
+ 
+4. Execução (atos executórios) 
+Como regra, é nesse momento que surge a punibilidade no Direito Penal (art. 14, II, CP). 
+ 
+✔ Obs.: Crime tentado é o início da execução de um crime que somente não se consuma por 
+circunstâncias alheias à vontade do agente. 
+ 
+Os atos executórios são aqueles em que o agente inicia a realização do núcleo do tipo. 
+ 
+Os atos executórios devem ser idôneos e inequívocos 92 características). 
+● Ato idôneo: é aquele capaz de ofender um bem jurídico. Exemplo: o disparo de arma de fogo em 
+direção à vítima é ato idôneo a matar alguém. 
+ 
+1 CP, art. 291: “Fabricar, adquirir, fornecer, a título oneroso ou gratuito, possuir ou guardar maquinismo, 
+aparelho, instrumento ou qualquer objeto especialmente destinado à falsificação de moeda: 
+Pena - reclusão, de dois a seis anos, e multa.” 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+● Ato inequívoco: é o ato que se dirige à lesão do bem jurídico. Exemplo: o disparo de arma de fogo em 
+direção ao chão não é ato inequívoco a matar alguém. 
+ 
+4.1. Transição dos atos preparatórios para os atos executórios 
+Existem teorias que buscam explicar quando o ato deixa de ser preparatório e passa a ser executório. 
+ 
+a) Teoria subjetiva: para essa teoria, não há diferença entre ato preparatório e ato executório. O que vale é a 
+vontade do agente. 
+✔ Essa teoria não foi adotada no Brasil. 
+ 
+b) Teoria objetiva 
+Para essa teoria, ato de execução é aquele em que o agente dá início à realização do tipo penal (não basta a 
+vontade do agente). 
+Segundo essa teoria, para se falar em atos executórios, é necessário extrapolar a esfera anímica do agente e 
+adentar na esfera externa, ou seja, na realização do tipo penal. 
+ 
+⮚ Essa teoria se subdivide em: 
+ 
+b.1) Teoria da hostilidade ao bem jurídico 
+Essa teoria foi criada por Max Ernst Mayer.  
+✔ No Brasil, Nelson Hungria e José Frederico Marques adotaram essa teoria.  
+ 
+A ato de execução é aquele em que o agente inicia um ataque ao bem jurídico. Ato preparatório, por sua vez, 
+é aquele em que o agente não ataca o bem jurídico e mantém inalterado o “estado de paz” do bem jurídico. 
+A ato de execução, por sua vez, é aquele em que o agente inicia um ataque ao bem jurídico. 
+ 
+b.2) Teoria objetivo-formal ou lógico-formal 
+Para essa teoria, ato de execução é aquele em que o agente começa a realizar o “núcleo do tipo” (verbo da 
+conduta criminosa).  
+ 
+✔ Essa teoria é a preferida pela doutrina e jurisprudência brasileiras. 
+ 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+Essa teoria foi criada por Franz Von Liszt. 
+ 
+b.3) Teoria objetivo-material 
+Para essa teoria, ato de execução é aquele em que o agente realiza o “núcleo do tipo”, bem como os atos que 
+lhe são imediatamente anteriores, na visão de um terceiro observador.  
+ 
+Exemplo: “A” passa na rua e vê “B” subindo um muro alto, com um pé de cabra nos ombros. Na visão de “A” 
+(terceiro observador), “B” começou a furtar a casa. 
+ 
+✔ Obs.: Essa teoria aumenta o campo de incidência dos atos de execução.  
+✔ Essa teoria foi criada por Reinhard Frank. 
+✔ Essa teoria é adotada expressamente pelo art. 22 do Código Penal Português. 
+ 
+Bloco 2 
+b.4) Teoria objetivo-individual 
+Atos de execução são aqueles em que o agente realiza o núcleo do tipo e, também, os atos imediatamente 
+anteriores, de acordo com o plano concreto do autor. 
+ 
+✔ Ela amplia os atos de execução. 
+ 
+Exemplo: “A” está com um revólver, atrás de uma árvore, esperando “B” chegar. “B” aparece do outro lado 
+da rua. “A” mira o revólver em seu alvo e espera o melhor momento para atirar. Para essa teoria, no plano 
+concreto do autor, já se trata de ato de execução.  
+ 
+Essa teoria foi criada por Hans Welzel e tem como defensor Zaffaroni. 
+ 
+5. Consumação (crime consumado) 
+✔ Em latim, falava-se em “summatum opus”. 
+✔ A consumação também é chamada de crime pleno, crime completo ou crime perfeito.  
+ 
+Questão: Quando um crime se consuma? 
+O crime se consuma quando o agente realiza todos os elementos do tipo legal do crime. 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+Art. 14, inc. I, do CP:   
+“Art. 14 - Diz-se o crime: 
+I - consumado, quando nele se reúnem todos os elementos de sua definição legal”. 
+ 
+O crime material se consuma quando o agente pratica a conduta e produz o resultado naturalístico. 
+✔ Crime material é aquele que contém conduta e resultado naturalístico e exige a produção deste para 
+a consumação. 
+O crime formal (crime de consumação antecipada ou resultado cortado) e o crime de mera conduta se 
+consumam com a prática da conduta típica. 
+O crime de mera conduta é aquele em que o tipo se limita a descrever uma conduta e não há resultado 
+naturalístico. 
+ 
+6. Exaurimento: conceito e reflexos jurídicos 
+✔ O exaurimento não integra o “iter criminis”. 
+ 
+O exaurimento também é chamado de crime exaurido ou crime esgotado.  
+ 
+O exaurimento representa um conjunto de efeitos posteriores à consumação. Neste caso, o crime já se 
+consumou, mas continua produzindo efeitos jurídicos. 
+ 
+O exaurimento é instituto típico dos crimes formais. 
+✔ No crime formal, o tipo penal possui conduta e resultado naturalístico, mas a produção desse último 
+é dispensável para a consumação do crime.  
+ 
+✔ O crime se consuma com a conduta e o resultado naturalístico pode até ocorrer, mas não é necessário 
+para a consumação.  Se o resultado naturalístico ocorrer, será exaurimento. 
+Exemplo: na extorsão mediante sequestro, o crime se consuma com a privação da liberdade da vítima. 
+Até é possível o recebimento do resgate pelo agente, mas isso configurará mero exaurimento. 
+ 
+Zaffaroni chama o exaurimento de consumação material. O autor fala que se trata da consumação material 
+de um crime formal. 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+Atenção: O exaurimento tem relevância no Direito Penal: 
+Em um primeiro momento, o exaurimento deve influir na fixação da pena-base, como circunstância judicial 
+desfavorável. 
+ 
+CP, art. 59, caput: “O juiz, atendendo à culpabilidade, aos antecedentes, à conduta social, à personalidade do 
+agente, aos motivos, às circunstâncias e conseqüências do crime, bem como ao comportamento da vítima, 
+estabelecerá, conforme seja necessário e suficiente para reprovação e prevenção do crime”. 
+ 
+Em alguns casos, o exaurimento pode se caracterizar como qualificadora. 
+Exemplo: crime de resistência. 
+ 
+Art. 329, § 1º, do CP:  
+“Art. 329 - Opor-se à execução de ato legal, mediante violência ou ameaça a funcionário competente para 
+executá-lo ou a quem lhe esteja prestando auxílio:  
+§ 1º - Se o ato, em razão da resistência, não se executa: Pena -reclusão, de um a três anos”. (Neste caso, o 
+exaurimento é uma qualificadora). 
+ 
+Existem casos em que o exaurimento pode funcionar como causa de aumento da pena.  
+Exemplo: crime de corrupção passiva. 
+  
+Art. 317, § 1º, do CP:  
+“Art. 317 - Solicitar ou receber, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou 
+antes de assumi-la, mas em razão dela, vantagem indevida, ou aceitar promessa de tal vantagem:  
+§ 1º - A pena é aumentada de um terço, se, em conseqüência da vantagem ou promessa, o funcionário retarda 
+ou deixa de praticar qualquer ato de ofício ou o pratica infringindo dever funcional”. 
+ 
+✔ O crime de corrupção passiva se consuma com a solicitação da vantagem indevida, 
+independentemente de o agente praticar ou deixar de praticar ato de ofício. Entretanto, se o agente 
+pratica, retarda ou deixa de praticar ato de ofício em razão do recebimento de vantagem indevida, 
+haverá causa de aumento de pena. 
+ 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+Em suma: o exaurimento não integra o iter criminis, mas ele tem relevância penal. No mínimo, ele é 
+circunstância judicial desfavorável, que vai ser levado em conta na fixação da pena-base. 
+TENTATIVA 
+ 
+1. Conceito 
+Tentativa é o início de execução de um crime, que somente não se consuma por circunstâncias alheias à 
+vontade do agente. 
+ 
+Art. 14, inc. II, do CP:  
+“Art. 14 - Diz-se o crime:    
+ II - tentado, quando, iniciada a execução, não se consuma por circunstâncias alheias à vontade do agente”. 
+ 
+Ato de tentativa é igual a ato de execução. 
+ 
+2. Denominação 
+Um nome usado para se referir à tentativa é “conatus”. Entretanto, a tentativa pode ser chamada de “crime 
+imperfeito”, “crime incompleto” ou “crime manco”. 
+ 
+Bloco 3 
+3. Elementos 
+São três os elementos da tentativa: 
+● Início da execução do crime; 
+● Não consumação por circunstâncias alheias à vontade do agente; e 
+● Dolo de consumação. 
+ 
+Obs.: o dolo do crime tentado é exatamente o mesmo dolo do crime consumado. 
+ 
+4. Punibilidade da tentativa: teorias 
+ 
+a) Subjetiva: também conhecida como voluntarística ou monista.  
+Para essa teoria, não há diferença entre a tentativa e a consumação, pois o que vale é o aspecto subjetivo do 
+agente. Assim, a vontade do agente (dolo) no crime tentado é a mesma do crime consumado. 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+✔ A tentativa recebe o mesmo tratamento da consumação.  
+ 
+b) Sintomática: essa teoria nasce na Escola Positiva do Direito Penal (Ferri, Lombroso, Garofalo).  
+Para essa teoria, o agente que pratica um delito, ainda que tentado, revela a sua periculosidade.  
+O agente deve ser punido pelo seu maior ou menor grau de periculosidade. 
+ 
+b) Objetiva: também conhecida como realística ou dualista.  
+Para essa teoria, a punição da tentativa deve ser mais branda do que a punição do crime consumado. Isso 
+ocorre porque o dano ao bem jurídico no crime tentado (se existente) é inferior ao dano no crime consumado. 
+ 
+4.1. Teoria adotada pelo Código Penal 
+ 
+O Código Penal contempla uma regra geral, mas ela admite exceções. 
+Regra geral: teoria objetiva. 
+ 
+CP, art. 14, §único: “Salvo disposição em contrário, pune-se a tentativa com a pena correspondente ao crime 
+consumado, diminuída de um a dois terços”. 
+ 
+✔ O Código Penal prevê a pena do crime consumado. A pena do crime tentado é exatamente a mesma 
+do crime consumado, só que é diminuída de um a dois terços. 
+✔ O cálculo da diminuição leva em conta a maior ou menor proximidade da consumação. 
+ 
+O Código Penal adota, como regra geral, a teoria objetiva. Entretanto, existem, no Brasil, exceções subjetivas.  
+Obs.: Crime de atentado ou de empreendimento é aquele em que a tentativa é equiparada à consumação. 
+ 
+Exemplos: 
+1º) Crime de evasão mediante violência à pessoa. 
+CP, art. 352 – “Evadir-se ou tentar evadir-se o preso ou o indivíduo submetido a medida de segurança 
+detentiva, usando de violência contra a pessoa: 
+Pena - detenção, de três meses a um ano, além da pena correspondente à violência.” 
+ 
+2º) Art. 309, Código Eleitoral 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+CE, art. 309: “Votar ou tentar votar mais de uma vez, ou em lugar de outrem: 
+Pena - reclusão até três anos. 
+4.2. Diminuição da pena. O Código Penal Militar 
+Adota-se, como regra geral, a teoria objetiva, ou seja, pune-se a tentativa com a pena do crime consumado, 
+diminuída de 1/3 a 2/3.  
+ 
+Cuidado: 
+O art. 30, §único, CPM, traz uma peculiaridade: 
+ 
+CPM, art. 30, §único: “Pune-se a tentativa com a pena correspondente ao crime, diminuída de um a dois 
+terços, podendo o juiz, no caso de excepcional gravidade, aplicar a pena do crime consumado.” 
+ 
+5. Espécies de tentativa 
+ 
+a) Tentativa branca ou incruenta 
+A tentativa incruenta é aquela em que a vítima não é atingida. 
+Neste caso, a diminuição da pena deve incidir em patamar maior. 
+ 
+b) Tentativa vermelha ou tentativa cruenta 
+Tentativa cruenta ou vermelha é aquela em que o objeto material é atingido. 
+ 
+c) Tentativa perfeita e tentativa imperfeita:  
+A tentativa perfeita (acabada/ crime falho) é aquela em que o agente esgota todos os meios de execução que 
+tinha ao seu alcance e, ainda assim, o crime não se consuma por circunstâncias alheias à sua vontade. 
+Exemplo: o agente possui um revólver com 6 projéteis. Ele faz todos os disparos em direção à vítima, mas não 
+consegue matá-la.  
+Perceba que, no exemplo, o agente esgotou todos os meios que estavam ao seu alcance e, ainda assim, o 
+crime não se consuma por circunstâncias alheias à sua vontade. 
+ 
+A tentativa imperfeita ou inacabada é também chamada de tentativa propriamente dita. Nesse caso, o agente 
+não consegue esgotar os meios de execução que estavam à sua disposição e o crime não se consuma por 
+circunstâncias alheias à sua vontade. 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+Exemplo: o agente possui um revólver com 6 projéteis. Ele faz 1 disparo em direção à vítima, mas não consegue 
+matá-la. Neste momento, a polícia aparece e o agente foge sem realizar os outros disparos. 
+Perceba que, no exemplo, o agente não esgotou todos os meios que estavam ao seu alcance (existência de 
+mais 5 projéteis). 
+ 
+6. Admissibilidade e inadmissibilidade da tentativa 
+A regra geral, no Brasil, é de que os crimes admitem a tentativa, desde que sejam plurissubsistentes. 
+ 
+Plurissubsistentes são os crimes em que a conduta é composta de dois ou mais atos que se unem para, juntos, 
+produzirem a consumação. 
+Quando a conduta é composta de dois ou mais atos, é possível fracioná-la. 
+ 
+Bloco 4 
+ 
+Exceções: os crimes que não admitem tentativa são: 
+a) Crimes culposos: há uma incompatibilidade lógica entre os crimes culposos e a tentativa. Isso porque, no 
+crime culposo, o resultado é involuntário (apenas a conduta é voluntária). 
+Assim, nos crimes culposos, ou o resultado é produzido e o crime está consumado; ou o resultado não ocorre 
+e o fato é atípico.  
+ 
+Exceção: no caso da culpa imprópria, a tentativa é admitida, pois esta culpa, na verdade, é dolo que, por 
+política criminal, o legislador trata como se fosse culpa. 
+ 
+b) Crimes preterdolosos: são aqueles em que há dolo na conduta inicial e culpa no resultado agravador. 
+Se há uma parte culposa, não cabe a tentativa. 
+ 
+c) Crimes unissubsistentes: são aqueles em que a conduta é composta de um único ato, que é suficiente para 
+a consumação. Não há como fracionar o iter criminis. 
+ 
+d) Crimes omissivos próprios ou puros: são os crimes em que a omissão está descrita no próprio tipo penal. 
+Ele também não admitem tentativa, pois são crimes unissubsistentes. 
+Não é possível dividir o “iter criminis”. 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+Exemplo: crime de omissão de socorro. Neste caso, ou a pessoa presta socorro a quem necessita e não pratica 
+crime algum ou ela deixa de prestar socorro e o crime está consumado. 
+ 
+e) Crimes de perigo abstrato (presumido). 
+No caso dos crimes de perigo abstrato, praticada a conduta prevista em lei, presume-se de forma absoluta o 
+risco ao bem jurídico. 
+Exemplo: porte ilegal de arma de fogo. 
+ 
+Nestes casos, se foi praticada a conduta, o crime está consumado. 
+Estes crimes são unissubsistentes. 
+ 
+f) Contravenções penais: a tentativa de contravenção penal não possui relevância jurídica. 
+ 
+LCP, art. 4º: “Não é punível a tentativa de contravenção”. 
+ 
+g) Crimes condicionados: são aqueles cuja lei condiciona a existência do delito à ocorrência de um 
+determinado resultado. 
+ 
+h) Crimes de atentado ou de empreendimento: são aqueles em que se equiparou a tentativa à consumação. 
+ 
+Exemplo:  
+CP, art. 352 – “Evadir-se ou tentar evadir-se o preso ou o indivíduo submetido a medida de segurança 
+detentiva, usando de violência contra a pessoa: 
+Pena - detenção, de três meses a um ano, além da pena correspondente à violência.” 
+ 
+i) Crimes subordinados a uma condição objetiva de punibilidade 
+A condição objetiva de punibilidade é aquele fator indispensável para que o Estado possa exercer seu poder 
+punitivo contra o agente. 
+ 
+Exemplo: crimes falimentares. 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+Imagine que o empresário já esteja insolvente, mas, mesmo assim, ele pratica atos definidos como crimes 
+falimentares. Tais condutas somente serão punidas se já houver sido declarada a falência do agente. Isto 
+significa que a declaração de falência é condição objetiva de punibilidade. 
+ 
+Lei 11.101/2005, art. 180: “A sentença que decreta a falência, concede a recuperação judicial ou concede a 
+recuperação extrajudicial de que trata o art. 163 desta Lei é condição objetiva de punibilidade das infrações 
+penais descritas nesta Lei.” 
+ 
+j) Crimes habituais  
+Crime habitual é aquele cuja consumação depende de uma reiteração de atos indicativos do estilo de vida do 
+agente. 
+Exemplo: exercício ilegal da medicina (art. 282, CP).  
+ 
+✔ Historicamente, se defende que crimes habituais não admitem tentativa. 
+✔ Mirabete apresenta uma ideologia diferente e defende que, em alguns casos, crimes habituais 
+admitem tentativa. Exemplo: imagine que uma determinada pessoa tem um consultório, secretária, 
+agenda de consultas cheia e, no primeiro dia de atendimento do falso médico, a polícia chega e dá um 
+flagrante. Neste caso, há uma tentativa de exercício ilegal da medicina. 
+ 
+k) Crimes obstáculo: são aqueles em que o legislador incriminou, de forma autônoma, atos que representam 
+a mera preparação de outros crimes. 
+Exemplo: petrechos de falsificação de moeda. 
+ 
+l) Crimes com tipo penal composto de condutas amplamente abrangentes: nesses casos, o tipo penal traz uma 
+conduta tão ampla que qualquer ato do agente acarreta a consumação do delito. 
+ 
+Exemplo: crime de parcelamento irregular do solo urbano. 
+Lei 6.766/79, art. 50, I: “Constitui crime contra a Administração Pública. 
+I - dar início, de qualquer modo, ou efetuar loteamento ou desmembramento do solo para fins urbanos, sem 
+autorização do órgão público competente, ou em desacordo com as disposições desta Lei ou das normas 
+pertinentes do Distrito Federal, Estados e Municípios” 
+ 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+No exemplo acima, o tipo penal é tão amplo que qualquer comportamento do agente pode configurar a 
+consumação (exemplos: realização de terraplanagem, colocação de placa divulgando o loteamento etc.). 
+ 
+Bloco 5 
+7. Crimes punidos somente na forma tentada 
+Neste caso, os crimes não admitem a consumação. Isso ocorre quando aquilo que seria a consumação acaba 
+interessando apenas outras áreas do Direito. 
+ 
+Havia dois exemplos (revogados pela Lei 14.197/21): 
+Art. 9º da Lei 7.170/1983: “Tentar submeter o território nacional, ou parte dele, ao domínio ou à soberania de 
+outro país. Pena: reclusão, de 4 a 20 anos”. 
+Art. 11 da Lei 7.170/1983: “Art. 11 - Tentar desmembrar parte do território nacional para constituir país 
+independente. Pena: reclusão, de 4 a 12 anos”. 
+No caso do exemplo, o crime só é punido na forma tentada porque, se fosse consumado, o problema não seria 
+de Direito Penal, mas sim do Direito Internacional. 
+ 
+✔ Os crimes contra a segurança nacional foram revogados pelos crimes contra o Estado democrático de 
+direito.  
+ 
+Exemplo: art. 359-L, CP 
+ 
+Abolição violenta do Estado Democrático de Direito         (Incluído pela Lei nº 14.197, de 2021)        (Vigência) 
+Art. 359-L. Tentar, com emprego de violência ou grave ameaça, abolir o Estado Democrático de Direito, 
+impedindo ou restringindo o exercício dos poderes constitucionais:         (Incluído pela Lei nº 14.197, de 
+2021)        (Vigência) 
+Pena - reclusão, de 4 (quatro) a 8 (oito) anos, além da pena correspondente à violência.         (Incluído pela Lei 
+nº 14.197, de 2021)        (Vigência) 
+ 
+DESISTÊNCIA VOLUNTÁRIA E ARREPENDIMENTO EFICAZ 
+ 
+1.  Dispositivo legal. Distinção com a tentativa 
+ 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+CP, art. 15: “O agente que, voluntariamente, desiste de prosseguir na execução ou impede que o resultado se 
+produza, só responde pelos atos já praticados.”   (desistência voluntária) 
+ 
+CP, art. 15: “O agente que, voluntariamente, desiste de prosseguir na execução ou impede que o resultado se 
+produza, só responde pelos atos já praticados.”   (arrependimento eficaz) 
+ 
+Atenção: desistência voluntária e arrependimento eficaz versus tentativa. 
+● Na tentativa, o agente queria consumar o crime, entretanto, o crime somente não se consuma por 
+circunstâncias alheias à vontade do agente.  
+● Na desistência voluntária e no arrependimento eficaz, o agente podia consumar o crime, mas não quis 
+fazê-lo. Neste caso, o crime não se consuma em razão da vontade do agente. 
+ 
+✔ A desistência voluntária e o arrependimento eficaz são também chamados de “tentativa” 
+abandonada. Nestes casos, há o chamado “dolo abandonado”. 
+ 
+Reinhard Frank criou a seguinte fórmula: 
+Na tentativa, o agente diz: “Quero, mas não posso”. Na desistência voluntária e no arrependimento eficaz, o 
+agente diz: “Posso, mas não quero.” 
+ 
+2. Fundamento 
+Na desistência voluntária e no arrependimento, o agente não responde pela tentativa do crime inicialmente 
+desejado. O agente somente responde pelos atos praticados. 
+✔ Fundamento: política criminal. 
+ 
+A desistência voluntária e o arrependimento eficaz surgem na Alemanha como manifestação do Direito 
+Premial. 
+✔ O direito premial se manifesta sempre que o Estado decide oferecer um prêmio ao criminoso 
+arrependido, de modo a incentivá-lo a colaborar. 
+ 
+Franz von Liszt se referia à desistência voluntária e ao arrependimento eficaz como “Pontes de ouro” do Direito 
+Penal. 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+Exemplo: imagine um rio em que as margens representem, de um lado, o caminho da legalidade e, de outro, 
+o caminho da criminalidade. Quando o agente começa a praticar um crime, ele atravessa o rio e vai em direção 
+ao caminho da criminalidade. Entretanto, quando o agente opta pela desistência voluntária ou pelo 
+arrependimento eficaz, ele terá uma “ponte de ouro” para retornar à legalidade. 
+ 
+A expressão “ponte de prata” é utilizada para fazer referência ao arrependimento posterior (art. 16 do CP). 
+Fala-se, ainda, em “ponte de bronze” para se referir à atenuante genérica (art. 65, III, “d” do CP). “Ponte de 
+diamante”, por sua vez, refere-se ao acordo de imunidade da Lei do Crime Organizado (art. 4º, §4º da Lei 
+12.850/2013). 
+ 
+3. Natureza jurídica (posições) 
+a) Causa pessoal de extinção da punibilidade: (Nelson Hungria; Magalhães Noronha; Zaffaroni)  
+Nesta situação, há uma causa pessoal de extinção da punibilidade. Assim, em razão do arrependimento eficaz 
+ou da desistência voluntária, o Estado perderia o direito de punir. 
+ 
+b) Causa de exclusão da culpabilidade: (Hans Welzel e Claus Roxin). 
+Para essa posição, culpabilidade tem relação com o juízo de reprovabilidade. Com a desistência voluntária e 
+arrependimento eficaz, exclui-se a reprovabilidade no tocante ao crime inicialmente desejado pelo agente. 
+ 
+c) Causa de exclusão da tipicidade: (Damásio de Jesus) 
+Neste caso, exclui-se a tipicidade do resultado inicialmente desejado pelo agente. O agente só responde pelos 
+atos praticados. 
+ 
+ 
+ 

@@ -1,0 +1,678 @@
+DIREITO CONSTITUCIONAL – MARCELO NOVELINO
+Aula 11
+
+DIREITO CONSTITUCIONAL – MARCELO NOVELINO
+Aula 8
+
+www.g7juridico.com.br
+CONTROLE DIFUSO-INCIDENTAL
+1) Aspectos gerais;
+2) Cláusula da reserva de plenário;
+3) Suspensão da execução de lei pelo Senado;
+4) ACP como instrumento de controle;
+5) Tendência de abstrativização.
+
+www.g7juridico.com.br
+1) ASPECTOS GERAIS
+1.1) Competência
+- Qualquer juiz ou tribunal (CRFB/88, art. 97);
+1.2) Finalidade
+- Proteção de direitos subjetivos (processo  
+constitucional subjetivo).
+
+www.g7juridico.com.br
+1.3) Legitimidade ativa e passiva
+- Titular do direito/dever subjetivo;
+1.4) Parâmetro
+- Norma formalmente constitucional;
+1.5) Objeto
+- Ato emanado dos poderes públicos.
+
+www.g7juridico.com.br
+- STF - RE 556.664/RS: “[...] Inconstitucionalidade 
+dos arts. 45 e 46 da Lei 8.212/91, por violação do art. 
+146, III, b, da Constituição de 1988, e do parágrafo 
+único do art. 5º do Decreto-lei 1.569/77, em face do § 
+1º do art. 18 da Constituição de 1967/69.”
+
+www.g7juridico.com.br
+1.6) Efeitos da decisão 
+a) Quanto ao aspecto objetivo: 
+ 
+- Incidenter tantum (questão prejudicial de 
+mérito; fundamentação).
+
+www.g7juridico.com.br
+b) Quanto ao aspecto subjetivo
+- Regra: “Inter partes”;
+- STF - Rcl 10.403/RJ: “[...] 3.Ineficácia em 
+relação a terceiros do que decidido em controle 
+difuso de constitucionalidade. A jurisprudência do 
+STF, desde muito tempo, faz a distinção entre o 
+juízo de constitucionalidade concentrado e o difuso, 
+para fins de invocação do decisum como paradigma 
+da reclamação.”
+ 
+
+www.g7juridico.com.br
+- Exceção: STF (“Erga omnes” e vinculante);
+- STF - ADI 3.406/RJ e ADI 3.470/RJ (29.11.2017): “A 
+partir da manifestação do ministro Gilmar Mendes, o 
+Colegiado entendeu ser necessário, a fim de evitar 
+anomias e fragmentação da unidade, equalizar a 
+decisão que se toma tanto em sede de controle 
+abstrato quanto em sede de controle incidental.” 
+(Informativo 886/STF) 
+ 
+
+www.g7juridico.com.br
+- STF - RCL 28.623 AgR/BA, Primeira Turma 
+(12/12/2017): “[...] 3. A alegação de descumprimento 
+de tese firmada em repercussão geral exige o 
+esgotamento das vias ordinárias (art. 988, § 5º, II, 
+do CPC/2015).”
+
+www.g7juridico.com.br
+c) Quanto ao aspecto temporal 
+- Regra: “Ex tunc”;
+- Exceção: Modulação temporal dos efeitos da 
+decisão; (TJ/CE 2018)
+ 
+- “Ex nunc”;
+ 
+- “Pro futuro”.
+
+www.g7juridico.com.br
+- STF - RE 556.664/RS: “V. MODULAÇÃO DOS 
+EFEITOS DA DECISÃO. SEGURANÇA JURÍDICA. 
+São legítimos os recolhimentos efetuados nos 
+prazos previstos nos arts. 45 e 46 da Lei 8.212/91 e 
+não impugnados antes da data de conclusão 
+deste julgamento.”
+
+www.g7juridico.com.br
+- STF - RE 197.917/SP: “[...] 8. Efeitos. Princípio da 
+segurança jurídica. Situação excepcional em que a 
+declaração de nulidade, com seus normais efeitos 
+ex tunc, resultaria grave ameaça a todo o sistema 
+legislativo vigente. Prevalência do interesse público 
+para assegurar, em caráter de exceção, efeitos pro 
+futuro 
+à 
+declaração 
+incidental 
+de 
+inconstitucionalidade. 
+Recurso 
+extraordinário 
+conhecido e em parte provido.”
+
+www.g7juridico.com.br
+É possível modulação de norma pré-constitucional? 
+- STF - RE 600.885/RS: “[...] 5. O princípio da 
+segurança jurídica impõe que, mais de vinte e dois anos 
+de vigência da Constituição, nos quais dezenas de 
+concursos foram realizados se observando aquela regra 
+legal,
+modulem-se os efeitos da
+não-recepção: 
+manutenção da validade dos limites de idade fixados 
+em editais e regulamentos fundados no art. 10 da Lei n. 
+6.880/1980 até 31 de dezembro de 2011. 6. Recurso 
+extraordinário desprovido, com modulação de seus 
+efeitos.”
+
+www.g7juridico.com.br
+- STF - RE 600.885/RS: [...] 1. Embargos de 
+declaração acolhidos para deixar expresso que a 
+modulação da declaração de não recepção da 
+expressão “nos regulamentos da Marinha, do 
+Exército e da Aeronáutica” do art. 10 da Lei n. 
+6.880/1980 não alcança os candidatos com ações 
+ajuizadas nas quais se discute o mesmo objeto deste 
+recurso 
+extraordinário. 
+2. 
+Prorrogação 
+da 
+modulação dos efeitos da declaração de não 
+recepção até 31 de dezembro de 2012.”
+
+www.g7juridico.com.br
+2) Cláusula da reserva de plenário (full bench) 
+(MP/CE 2020)
+- CRFB/88, Art. 97. Somente pelo voto da maioria 
+absoluta de seus membros ou dos membros do 
+respectivo órgão especial poderão os tribunais 
+declarar a inconstitucionalidade de lei ou ato 
+normativo do poder público.
+
+www.g7juridico.com.br
+- CRFB/88, Art. 93, XI - nos tribunais com número 
+superior a vinte e cinco julgadores, poderá ser 
+constituído órgão especial, com o mínimo de onze 
+e o máximo de vinte e cinco membros, para o 
+exercício 
+das 
+atribuições 
+administrativas 
+e 
+jurisdicionais 
+delegadas 
+da 
+competência 
+do 
+tribunal pleno, provendo-se metade das vagas por 
+antigüidade e a outra metade por eleição pelo 
+tribunal pleno.
+
+www.g7juridico.com.br
+2.1) Controle difuso e concentrado
+2.2) Tribunais
+- Maioria absoluta: Pleno ou órgão especial;
+A CRP se aplica às turmas recusais de JE? 
+(TJ/MS 2020)
+
+www.g7juridico.com.br
+Aplica-se aos tribunais de contas?
+- 
+TCU 
+– 
+Acórdão 
+4.360/2014: 
+“A 
+norma 
+constitucional de reserva de plenário (art. 97) é 
+dirigida aos Tribunais indicados no art. 92 da 
+Constituição Federal e aos respectivos órgãos 
+especiais de que trata o art. 93, inciso XI, não 
+alcançando automaticamente o TCU.”
+
+www.g7juridico.com.br
+- Súmula 005/TCE-RO: “Em obediência ao art. 481 § 
+único do CPC, os órgãos fracionários deste tribunal 
+de contas não submeterão ao plenário, a argüição 
+de inconstitucionalidade de lei ou ato normativo 
+quando já houver pronunciamento deste ou do 
+Plenário do Supremo Tribunal Federal sobre a 
+questão.”
+
+www.g7juridico.com.br
+2.3) Declaração de inconstitucionalidade
+- STF - ARE 705.316 AgR/DF: “As normas editadas 
+quando da vigência das Constituições anteriores se 
+submetem somente ao juízo de recepção ou não 
+pela atual ordem constitucional, o que pode ser 
+realizado por órgão fracionário dos Tribunais sem 
+que se tenha por violado o art. 97 da CF”. 
+
+www.g7juridico.com.br
+- STF - AI 838.188 RG/RS: “Apresenta repercussão 
+geral recurso extraordinário que verse sobre a 
+exigência de observância da regra constitucional da 
+reserva de plenário quando, eventualmente, for o 
+caso de negar-se aplicação de norma anterior à 
+Constituição Federal de 1988.” (Substituído para 
+julgamento de tema de repercussão geral pelo RE 
+660.968/RS)
+
+www.g7juridico.com.br
+- Súmula Vinculante nº 10/STF: “Viola a cláusula 
+de reserva de Plenário a decisão de órgão 
+fracionário de tribunal que, embora não declare 
+expressamente a inconstitucionalidade de lei ou ato 
+normativo do poder público, afasta sua incidência 
+no todo ou em parte”. (TJ/MS 2020)
+
+www.g7juridico.com.br
+- RE 579.721/MG: “[...] A interpretação conforme a 
+Constituição, por veicular juízo afirmativo da 
+constitucionalidade 
+da 
+norma 
+interpretada, 
+dispensa, quando exercida no âmbito do controle 
+concreto 
+e 
+difuso 
+de 
+constitucionalidade, 
+a 
+instauração do incidente processual atinente ao 
+princípio da reserva de plenário ('full bench') de que 
+trata o art. 97 da CR/88.”
+
+www.g7juridico.com.br
+Procedimento (CPC):
+
+www.g7juridico.com.br
+- CPC/2015, Art. 948. Arguida, em controle difuso, 
+a inconstitucionalidade de lei ou de ato normativo do 
+poder público, o relator, após ouvir o Ministério 
+Público e as partes, submeterá a questão à turma 
+ou à câmara à qual competir o conhecimento do 
+processo.
+
+www.g7juridico.com.br
+- CPC/2015, Art. 949. Se a arguição for:
+I - rejeitada, prosseguirá o julgamento;
+II - acolhida, a questão será submetida ao plenário 
+do tribunal ou ao seu órgão especial, onde houver.
+Parágrafo único. 
+Os órgãos fracionários dos 
+tribunais não submeterão ao plenário ou ao órgão 
+especial a arguição de inconstitucionalidade quando 
+já houver pronunciamento destes ou do plenário 
+do Supremo Tribunal Federal sobre a questão. 
+(TJ/MS 2020)
+
+www.g7juridico.com.br
+3) Suspensão da execução de lei pelo Senado 
+- CRFB/88, Art. 52. Compete privativamente ao 
+Senado Federal: 
+[...] 
+X - suspender a execução, no todo ou em parte, 
+de lei declarada inconstitucional por decisão 
+definitiva do Supremo Tribunal Federal.
+
+www.g7juridico.com.br
+- Ato de suspender: discricionário ou vinculado?
+- “No todo ou em parte”;
+- “Lei”: Ato normativo?, Somente federal?;
+- “Inconstitucional”: atos pré-constitucionais?;
+- Efeitos da resolução: “ex tunc” ou “ex nunc”?
+
+www.g7juridico.com.br
+- Decreto 2.346/97, Art. 1º, § 1º Transitada em 
+julgado decisão do Supremo Tribunal Federal que 
+declare a inconstitucionalidade de lei ou ato 
+normativo, em ação direta, a decisão, dotada de 
+eficácia ex tunc, produzirá efeitos desde a 
+entrada 
+em 
+vigor 
+da 
+norma 
+declarada 
+inconstitucional, salvo se o ato praticado com base 
+na lei ou ato normativo inconstitucional não mais for 
+suscetível de revisão administrativa ou judicial.
+
+www.g7juridico.com.br
+- Decreto 2.346/97, Art. 1º, § 2º O disposto no 
+parágrafo anterior aplica-se, igualmente, à lei ou 
+ao 
+ato 
+normativo 
+que 
+tenha 
+sua 
+inconstitucionalidade proferida, incidentalmente, 
+pelo Supremo Tribunal Federal, após a suspensão 
+de sua execução pelo Senado Federal.
+
+www.g7juridico.com.br
+4) Ação civil pública (TJ/PR 2017)
+Pode ser admitida como instrumento de 
+controle de constitucionalidade?
+- Inconstitucionalidade: fundamento do pedido
+(causa de pedir; questão prejudicial de mérito);
+- Objeto do pedido => sucedâneo da ADI.
+
+www.g7juridico.com.br
+-
+STF
+-
+RE
+424.993/DF:
+“A
+jurisprudência
+do
+Supremo Tribunal Federal tem reconhecido que se
+pode pleitear a inconstitucionalidade de determinado
+ato normativo na ação civil pública, desde que
+incidenter tantum. Veda-se, no entanto, o uso da
+ação civil pública para alcançar a declaração de
+inconstitucionalidade com efeitos erga omnes.”
+
+www.g7juridico.com.br
+- STJ - REsp 557.646/DF: “3. O efeito erga omnes da
+coisa julgada material na ação civil pública será de
+âmbito nacional, regional ou local conforme a extensão
+e a indivisibilidade do dano ou ameaça de dano,
+atuando no plano dos fatos e litígios concretos, por
+meio,
+principalmente,
+das
+tutelas
+condenatória,
+executiva e mandamental, que lhe asseguram eficácia
+prática,
+diferentemente
+da
+ação
+declaratória
+de
+inconstitucionalidade, que faz coisa julgada material
+erga omnes no âmbito da vigência espacial da lei ou
+ato normativo impugnado.”
+
+www.g7juridico.com.br
+- STF - RCL 2.353/MT: “1. A pretensão deduzida nos
+autos da ação civil pública se destina a dissimular
+o controle abstrato de constitucionalidade da
+Emenda Constitucional nº 39/2002, que incluiu o art.
+149-A na Constituição Federal de 1988, instituindo a
+competência tributária dos municípios e do Distrito
+Federal para a cobrança de contribuição de custeio
+do serviço de iluminação pública. [...] 3. Reclamação
+julgada procedente.”
+
+www.g7juridico.com.br
+5) Tendência de abstrativização (TJ/GO 2015)
+- Common Law => Stare decisis;
+- Âmbito constitucional: EC 45/2004 (arts. 103-A e
+102, § 3º);
+- Âmbito legislativo: CPC/2015, arts. 525, 535, 927,
+332 e 932, IV e V.
+
+www.g7juridico.com.br
+- CPC/2015, Art. 525, § 12. Para efeito do disposto
+no inciso III do § 1o deste artigo, considera-se
+também inexigível a obrigação reconhecida em
+título executivo judicial fundado em lei ou ato
+normativo
+considerado
+inconstitucional
+pelo
+Supremo Tribunal Federal, ou fundado em aplicação
+ou interpretação da lei ou do ato normativo tido pelo
+Supremo Tribunal Federal como incompatível com
+a
+Constituição
+Federal,
+em
+controle
+de
+constitucionalidade concentrado ou difuso.
+
+www.g7juridico.com.br
+-
+CPC/2015,
+Art.
+927.
+Os
+juízes
+e
+os
+tribunais
+observarão: I - as decisões do Supremo Tribunal Federal
+em controle concentrado de constitucionalidade; II - os
+enunciados de súmula vinculante; III - os acórdãos em
+incidente de assunção de competência ou de resolução
+de demandas repetitivas e em julgamento de recursos
+extraordinário e especial repetitivos; IV - os enunciados
+das súmulas do Supremo Tribunal Federal em matéria
+constitucional e do Superior Tribunal de Justiça em
+matéria infraconstitucional; V - a orientação do plenário
+ou do órgão especial aos quais estiverem vinculados.
+
+www.g7juridico.com.br
+- CPC/2015, Art. 332. Nas causas que dispensem a fase
+instrutória, o juiz, independentemente da citação do réu,
+julgará liminarmente improcedente o pedido que
+contrariar: I - enunciado de súmula do Supremo Tribunal
+Federal ou do Superior Tribunal de Justiça; II - acórdão
+proferido
+pelo
+Supremo
+Tribunal
+Federal
+ou
+pelo
+Superior Tribunal de Justiça em julgamento de recursos
+repetitivos; III - entendimento firmado em incidente de
+resolução de demandas repetitivas ou de assunção de
+competência; IV - enunciado de súmula de tribunal de
+justiça sobre direito local.
+
+www.g7juridico.com.br
+- CPC/2015, Art. 932. Incumbe ao relator: [...]
+IV - negar provimento a recurso que for contrário a:
+a) súmula do STF, do STJ ou do próprio tribunal;
+b) acórdão proferido pelo STF ou pelo STJ em
+julgamento de recursos repetitivos;
+c) entendimento firmado em incidente de resolução
+de
+demandas
+repetitivas
+ou
+de
+assunção
+de
+competência;
+
+www.g7juridico.com.br
+V
+-
+depois
+de
+facultada
+a
+apresentação
+de
+contrarrazões,
+dar
+provimento
+ao
+recurso
+se
+a
+decisão recorrida for contrária a:
+a) súmula do STF, do STJ ou do próprio tribunal;
+b) acórdão proferido pelo STF ou pelo STJ em
+julgamento de recursos repetitivos;
+c) entendimento firmado em incidente de resolução
+de
+demandas
+repetitivas
+ou
+de
+assunção
+de
+competência;
+
+www.g7juridico.com.br
+- Âmbito jurisprudencial: 
+- RE 197.917/SP; 
+- MI 708; 
+- Rcl 4.335/AC; 
+- ADI 3.406/RJ e ADI 3.470/RJ.
+
+www.g7juridico.com.br
+REPRESENTAÇÃO DE 
+INCONSTITUCIONALIDADE ESTADUAL
+1) Competência;
+2) Legitimidade;
+3) Parâmetro;
+4) Objeto;
+5) Decisão de mérito.
+
+www.g7juridico.com.br
+- CRFB/88, Art. 125, § 2º. Cabe aos Estados a
+instituição
+de
+representação
+de
+inconstitucionalidade
+de
+leis
+ou
+atos
+normativos estaduais ou municipais em face da
+Constituição estadual, vedada a atribuição da
+legitimação para agir a um único órgão.
+
+www.g7juridico.com.br
+1) Competência
+- Tribunal de Justiça;
+- STF - ADI 717 MC/AC: “[...] Incompetência do
+Supremo Tribunal Federal para a apreciação e
+julgamento de ação direta de inconstitucionalidade
+de textos normativos locais, frente a Constituição
+do Estado-Membro. Não conhecimento da ação.”
+
+www.g7juridico.com.br
+2) Legitimidade
+-
+STF
+-
+ADI
+558
+MC/RJ:“[...]
+:
+Argüição
+de
+invalidade, em face do modelo federal do art. 103
+CF, da outorga de legitimação ativa a deputados
+estaduais
+e
+comissões
+da
+Assembléia
+Legislativa, assim como aos procuradores-gerais
+do Estado e da Defensoria Pública: suspensão
+cautelar indeferida, a vista do art. 125, par. 2., da
+Constituição Federal.”
+
+www.g7juridico.com.br
+- CE/MG, Art. 118. São partes legítimas para propor
+ação direta de inconstitucionalidade de lei ou ato
+normativo estadual ou municipal, em face desta
+Constituição: I – o Governador do Estado; II – a Mesa
+da Assembleia; III – o Procurador-Geral de Justiça; IV
+– o Prefeito ou a Mesa da Câmara Municipal; V – o
+Conselho da Ordem dos Advogados do Brasil, Seção
+do Estado de Minas Gerais; VI – partido político com 
+representação na Assembleia Legislativa do Estado;
+VII – entidade sindical ou de classe com base
+territorial no Estado; VIII – a Defensoria Pública.
+
+www.g7juridico.com.br
+- STF - ADI 119/RO: “Não é inconstitucional norma da
+Constituição do Estado que atribui ao procurador da
+Assembleia
+Legislativa
+ou,
+alternativamente,
+ao
+procurador-geral
+do
+Estado,
+a
+incumbência
+de
+defender a constitucionalidade de ato normativo
+estadual
+questionado
+em
+controle
+abstrato
+de
+constitucionalidade
+na
+esfera
+de
+competência
+do
+Tribunal de Justiça. Previsão que não afronta a CF, já
+que ausente o dever de simetria para com o modelo
+federal, que impõe apenas a pluralidade de legitimados
+para a propositura da ação (art. 125, § 2º, CF/1988).”
+
+www.g7juridico.com.br
+3) Parâmetro
+(FGV - TJ/AP 2022 e TJ/PR 2021; MP/PR 2019)
+- Regra: Normas da constituição estadual;
+- Tipologia das normas estaduais:
+ 
+- Normas de mera repetição;
+ 
+- Normas de observância obrigatória 
+x 
+normas de reprodução obrigatória;
+ 
+- Normas remissivas. (MP/PR 2019)
+
+www.g7juridico.com.br
+Normas remissivas (exemplo):
+- CE/PI, Art. 5º. O Estado assegura, no seu território e
+nos limites de sua competência, a inviolabilidade dos
+direitos
+e
+garantias
+fundamentais
+que
+a
+Constituição Federal confere aos brasileiros e aos
+estrangeiros residentes no país.
+
+www.g7juridico.com.br
+Admite-se LOM como parâmetro?
+- STF - RE 175.087/RS: “EMENTA: Recurso 
+Extraordinário. 
+2. 
+Controle 
+concentrado 
+de 
+constitucionalidade de lei municipal em face da Lei 
+Orgânica do Município. Inexistência de previsão 
+constitucional. 3. Recurso não conhecido.”
+
+www.g7juridico.com.br
+Admite-se normas da CRFB como parâmetro?
+(MP/PR 2019; TJ/ES 2023)
+- STF - RE 650.898/RS: “Tribunais de Justiça
+podem
+exercer
+controle
+abstrato
+de
+constitucionalidade
+de
+leis
+municipais
+utilizando
+como
+parâmetro
+normas
+da
+Constituição
+Federal,
+desde
+que
+se
+trate
+de
+normas
+de
+reprodução obrigatória pelos Estados.”
+
+www.g7juridico.com.br
+- STF - RE 598.016 AgR/MA: “A omissão da
+Constituição estadual não constitui óbice a que o
+Tribunal de Justiça local julgue a ação direta de
+inconstitucionalidade contra lei municipal que cria
+cargos em comissão em confronto com o art. 37,
+V,
+da
+Constituição
+do
+Brasil,
+norma
+de
+reprodução obrigatória.”
+
+www.g7juridico.com.br
+E se o TJ considerar o próprio parâmetro 
+inconstitucional?

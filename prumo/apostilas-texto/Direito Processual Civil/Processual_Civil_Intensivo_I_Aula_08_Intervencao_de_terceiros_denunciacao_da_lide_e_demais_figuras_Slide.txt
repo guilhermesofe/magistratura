@@ -1,0 +1,127 @@
+DIREITO PROCESSUAL CIVIL – FERNANDO GAJARDONI
+Aula 08
+
+Intervenção de Terceiros II
+
+www.g7juridico.com.br
+3. Denunciação à lide (125/129 CPC)
+3.1. Fundamento, conceito e natureza (2 RJs)
+3.2. Hipóteses de cabimento (125 CPC)
+a)
+transferência da propriedade/posse (evicção – 447/457 CC)
+b)
+direito de regresso por contrato (757 e 787 CC – Lei 15.040/2024) (Lei 9.610/1998)
+c)
+direito de regresso por lei (932/934 CC) (garantia própria e imprópria?)
+3.3. Legitimidade (autor/réu) (126 CPC)
+3.4. Momento e preclusão (126 CPC) (intempestiva: REsp 1.637.108)
+3.5. Procedimento (variável conforme pelo autor/réu) e 
+formação de litisconsórcio entre denunciante/denunciado na 
+ação (127/128 CPC – 229 CPC: 2x)
+
+www.g7juridico.com.br
+3. Denunciação à lide (125/129 CPC)
+3.6. Casuística
+a) FACULTATIVA (art. 125, § 1º, CPC) (1.072 CPC e revogação art. 456 CC)
+b) Denunciações sucessivas (uma única vez no CPC – art. 125, § 2º, CPC). 
+c) Denunciação per saltum (revogação do art. 456 do CC) (impossibilidade 
+– art. 125, I, CPC)
+d) Denunciação à lide no CDC (arts. 13 e 88 do CDC) (STJ: não cabimento 
+amplo - REsp n. 1.165.279/SP; AgInt no AREsp n. 2.199.836/SP)
+e) Denunciação à lide e ação regressiva contra servidor público (37, § 6º, 
+CF) (Tema 940/STF – TEORIA DA DUPLA GARANTIA)
+
+www.g7juridico.com.br
+3. Denunciação à lide (125/129 CPC)
+3.6. Casuística
+f)
+Mau deferimento-indeferimento: inexistência nulidade (125, § 1º, CPC) 
+(REsp 1.713.096/SP) (EXCEÇÃO: o caso do TEMA 940/STF)
+g) Condenação/execução direta do denunciado pelo autor da ação 
+principal, nos limites da apólice (art. 128, parágrafo único, CPC) (súmula 
+537 do STJ)
+h) Extinção sem mérito da denunciação em caso de vitória do denunciante, 
+sem prejuízo da sucumbência (art. 129, parágrafo único, CPC)
+i)
+Denunciação de quem já é parte no processo: possibilidade (STJ, REsp 
+1.670.232 – art. 934 do CC)
+
+www.g7juridico.com.br
+4. Chamamento ao processo (130/132 CPC)
+4.1. Conceito e hipóteses de cabimento (130 CPC)
+ 
+a) fiador – afiançado (818 CC)
+ 
+b) fiador – cofiadores (829 CC)
+ 
+c) devedores solidários (275 CC)
+ATENÇÃO> a hipótese do art. 1.698 do CC não é
+4.2. Legitimidade, momento e procedimento (131 CPC)
+4.3. Formação de título executivo contra e entre todos (132 CPC)
+4.4. Diferença com a denunciação à lide (inserção/réu/mesma RJ)
+4.5. Nos casos de saúde (Tema 793/STF) (REsp 1.805.886/SP)
+
+www.g7juridico.com.br
+5. Incidente de desconsideração personalidade jurídica
+5.1. Conceito e objetivo: suporte ritual aos arts. 50 CC e 28 CDC 
+(133 e 134, § 4º, CPC), inclusive na forma inversa/expansiva
+5.2. Dois modelos: 
+a) ação (134, § 2º, CPC) (litisconsórcio passivo eventual) (contestação 
+bifronte do desconsiderando) (recurso: apelação)
+b) incidente (c/suspensão do processo – 134, § 3º, CPC) (recurso: RG AI)
+5.3. Momento e cabimento do incidente (art. 134 e 1.062 CPC)
+5.4. Legitimação (art. 133 CPC) (NÃO PODE DE OFÍCIO)
+
+www.g7juridico.com.br
+5. Incidente de desconsideração personalidade jurídica
+5.5. Procedimento incidental (134, §§ 1º, 3º e 4º): a) requerimento 
+c/ 50 CC ou 28 CDC; b) suspensão automática (na execução segue 
+contra o executado originário – STJ, Resp 1918813-PR); c) citação; d) 
+defesa (15 dias); e) instrução; f) decisão (sucumbência? – Resp 
+2072206); g) agravo de instrumento (136 e parágrafo e 1.015, IV, CPC)
+5.6. Embargos de terceiro quando não instaurado o incidente 
+(art. 674, § 2º CPC)
+5.7. Responsabilidade tributária (arts. 134 e 135 CTN) e IDPJ (STJ, 
+Resp. 1.173.201/SC, AREsp n. 1.700.670/GO; REsp 1.963.597/DF): 
+TEMA 1.209/STJ (pendente)
+
+Aula: o juiz no processo civil I
+
+www.g7juridico.com.br
+1. Do juiz
+1.1. Deveres/poderes (139 CPC) (COOPERAÇÃO – art. 6º CPC)
+ 
+I) igualdade de tratamento (7º CPC)
+ 
+II) razoável duração do processo (art. 4º CPC) (art. 5º, LXXVIII, CF)
+ 
+III) preservação da probidade processual (5º, 77 a 81, 772, I, 774, CPC)
+IV) dever de efetivação (MEDIDAS ATÍPICAS – STJ, RHC 97.876) (STF ADI 5941)
+(TEMA 1137)
+ 
+V) incentivar a autocomposição (art. 3º, 334 e 695 CPC)
+ 
+VI) flexibilização procedimental legal genérica MITIGADA (437 CPC)
+ 
+VII) poder de polícia (78 e 360 CPC)
+ 
+VIII) interrogatório judicial (diferente de depoimento pessoal – art. 385 CPC)
+IX) interesse jurisdicional no conhecimento do mérito (338/339 e 932 CPC)
+ 
+X) Representação para coletivização de demandas (art. 7º da LACP)
+
+www.g7juridico.com.br
+Medidas atípicas - CONDIÇÕES
+1.
+Esgotamento das medidas típicas (???)
+2.
+Contraditório prévio com o prejudicado
+3.
+Razoabilidade/proporcionalidade: a) eficácia da medida aplicada 
+para compelir o cumprimento da obrigação ou revelação de bens; 
+b) temporariedade
+4.
+Fundamentação
+5.
+Limite nas garantias constitucionais (Passaporte – STF, RHC 173.332)
+ATENÇÃO: Agravo de instrumento (art. 1.015, parágrafo, CPC) ou MS/HC

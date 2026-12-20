@@ -1,0 +1,743 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+INTENSIVO I 
+MARCELO NOVELINO 
+DIREITO CONSTITUCIONAL 
+AULA 10 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Controle concentrado-abstrato (continuação) 
+Sumário 
+• 
+Liminar 
+o 
+Quórum 
+o 
+Eficácia objetiva e subjetiva 
+o 
+Eficácia temporal 
+• 
+Decisão de mérito 
+o 
+Quórum 
+o 
+Eficácia objetiva e subjetiva 
+o 
+Eficácia temporal 
+o 
+Técnicas de decisão 
+ 
+ 
+Bloco 1 
+6. Liminar 
+ 
+6.1. Quórum  
+ 
+Em regra, no controle concentrado-abstrato, a liminar deve ser concedida pela maioria absoluta dos ministros 
+do STF.  
+ 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+Regra do quórum: maioria absoluta. 
+➢ Como são 11 ministros, ao menos 6 devem votar a favor da concessão da liminar. 
+➢ 8 ministros devem estar presentes na sessão de julgamento. Dentre esses 8 ministros, ao menos 6 
+deles têm que votar a favor para haver a concessão da liminar.  
+ 
+Exceções (liminar concedida sem o quórum de maioria absoluta): 
+ 
+ ADI: a lei prevê, como regra geral, que a concessão da liminar deve ser feita pelo Plenário. Entretanto, 
+no período de recesso, é possível a concessão de liminar monocraticamente. 
+No recesso, quem atua é o presidente ou vice-presidente da corte. 
+ 
+Lei n. 9.868/99, art. 10: “Salvo no período de recesso, a medida cautelar na ação direta será concedida por 
+decisão da maioria absoluta dos membros do Tribunal, observado o disposto no art. 22, após a audiência dos 
+órgãos ou autoridades dos quais emanou a lei ou ato normativo impugnado, que deverão pronunciar-se no 
+prazo de cinco dias”. 
+ 
+✓ Embora a lei somente traga a possibilidade de concessão monocrática de liminar no período do 
+recesso, os ministros do STF admitem a sua concessão, de forma monocrática, fora do recesso, 
+quando houver urgência. 
+ 
+STF - ADI 4.638 MC/DF: “Reconheço que, conforme o preceito do artigo 21, inciso IV, do Regimento Interno, 
+incumbia-me submetê-lo ao Colegiado Maior. Fi-lo, observando a Lei interna. Encerrados os trabalhos, abre-
+se a oportunidade para o acionamento do disposto no inciso V do referido artigo do Regimento Interno, a 
+sinalizar ser atribuição do relator ‘determinar, em caso de urgência, as medidas do inciso anterior, ad 
+referendum do Plenário ou da Turma. Daí a providência que ora implemento, presente a circunstância de o 
+processo ter sido incluído na pauta de várias sessões do Plenário, no total de treze, isso sem considerar as 
+outras que ocorreram após a liberação para o crivo do Colegiado.” 
+ 
+ ADPF: como regra geral, a concessão da liminar deve ser feita pela maioria absoluta dos membros do 
+STF. Contudo, a lei prevê expressamente que, em algumas hipóteses, é possível a concessão de liminar 
+pelo Relator. 
+ 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+Lei n. 9.882/99, art. 5º: “O Supremo Tribunal Federal, por decisão da maioria absoluta de seus membros, 
+poderá deferir pedido de medida liminar na argüição de descumprimento de preceito fundamental.  
+§ 1º: Em caso de extrema urgência ou perigo de lesão grave, ou ainda, em período de recesso, poderá o relator 
+conceder a liminar, ad referendum do Tribunal Pleno. (...)”. 
+ 
+Exceções à regra geral de concessão da liminar: 
+• 
+Presidente ou vice-Presidente do Tribunal (período de recesso) – Apesar de a lei falar que o relator 
+pode conceder a liminar no período de recesso, apenas o Presidente ou vice-Presidente do Tribunal 
+ficam de plantão neste período e, portanto, a concessão da liminar é feita por eles. 
+• 
+Relator (extrema urgência e perigo de grave lesão).              
+ 
+6.2. Eficácia objetiva e subjetiva 
+ 
+A eficácia objetiva remete às partes da decisão que produzem os efeitos. 
+A eficácia subjetiva se refere aos sujeitos (pessoas, órgãos, entidades vinculados à decisão). 
+ 
+Assim como toda a decisão de mérito, a liminar, em um processo constitucional objetivo, possui: 
+• 
+Eficácia “erga omnes” - A decisão é válida para todos.  
+• 
+Eficácia vinculante - Refere-se a determinados órgãos e poderes públicos. 
+ 
+A concessão da liminar na ADC, ADI e ADPF possui alguns efeitos específicos, os quais serão trabalhados 
+separadamente a partir de agora. 
+ 
+I – ADC: 
+A liminar em ADC produz os seguintes efeitos:  
+• 
+Suspensão do julgamento de processos (não se trata de suspensão da tramitação do processo). 
+• 
+Suspensão de decisões (jurisprudência do STF). 
+• 
+Proibição de afastamento da aplicabilidade da norma (jurisprudência do STF)   
+ 
+Lei n. 9.868/99, art. 21: “O Supremo Tribunal Federal, por decisão da maioria absoluta de seus membros, 
+poderá deferir pedido de medida cautelar na ação declaratória de constitucionalidade, consistente na 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+determinação de que os juízes e os Tribunais suspendam o julgamento dos processos que envolvam a 
+aplicação da lei ou do ato normativo objeto da ação até seu julgamento definitivo. 
+Parágrafo único: “Concedida a medida cautelar, o Supremo Tribunal Federal fará publicar em seção especial 
+do Diário Oficial da União a parte dispositiva da decisão, no prazo de dez dias, devendo o Tribunal proceder 
+ao julgamento da ação no prazo de cento e oitenta dias, sob pena de perda de sua eficácia”. 
+ 
+Obs.: A lei prevê um prazo de 180 dias para o julgamento do mérito da ação pelo STF. Se, dentro desse período, 
+o STF não julgar a ação, em tese, a liminar perderá os efeitos. Na prática, entretanto, o STF pode renovar a 
+concessão da liminar. 
+ 
+II – ADI: 
+Efeitos: 
+• 
+Suspensão do julgamento de processos (não há previsão legal – analogia feita pelo STF); 
+• 
+Suspensão da vigência e/ou eficácia da norma – Parte da doutrina sustenta que, quando há a 
+concessão da liminar nesse tipo de ação, a vigência da norma continua e a eficácia fica suspensa. 
+Outros (Min. Gilmar Mendes) entendem que a liminar suspende a eficácia da norma e a vigência. 
+ 
+Questão: A negativa de concessão da liminar produz efeitos vinculantes? Não. A análise que o STF faz é 
+processual (e não de mérito). 
+ 
+III- ADPF: 
+ 
+Efeitos: 
+• 
+A liminar suspende a tramitação de processos, de efeitos de decisões judiciais ou de medidas, salvo 
+se decorrentes da coisa julgada. 
+✓ Atenção para a expressão grifada acima: a liminar em ADPF suspende a tramitação de processos (e 
+não suspensão do julgamento de processos). 
+✓ Os efeitos de decisões judiciais somente podem ser suspensos se a decisão judicial ainda não transitou 
+em julgado. 
+ 
+Lei n. 8.882/99, art. 5º, § 3º: “A liminar poderá consistir na determinação de que juízes e tribunais suspendam 
+o andamento de processo ou os efeitos de decisões judiciais, ou de qualquer outra medida que apresente 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+relação com a matéria objeto da argüição de descumprimento de preceito fundamental, salvo se decorrentes 
+da coisa julgada”. 
+ 
+Bloco 2 
+ 
+6.3. Eficácia temporal (momento a partir do qual a liminar começa a produzir efeitos) 
+ 
+I – ADC 
+Na ADC, em regra, a concessão da liminar tem efeito “ex nunc”, ou seja, seus efeitos não retroagem, valendo 
+somente a partir da data da decisão tomada. 
+Todavia, é possível que o STF confira outra eficácia à liminar (“ex tunc” – efeito retroativo), como o fez no 
+julgamento abaixo: 
+ 
+STF - ADC 12/DF:  “[...] Medida liminar deferida para, com efeito vinculante: a) emprestar interpretação 
+conforme para incluir o termo "chefia" nos incisos II, III, IV, V do artigo 2° do ato normativo em foco; b) 
+suspender, até o exame de mérito desta ADC, o julgamento dos processos que tenham por objeto questionar 
+a constitucionalidade da Resolução nº 07/2005, do Conselho Nacional de Justiça; c) obstar que juízes e 
+Tribunais venham a proferir decisões que impeçam ou afastem a aplicabilidade da mesma Resolução nº 
+07/2005, do CNJ; e d) suspender, com eficácia ex tunc, os efeitos daquelas decisões que, já proferidas, 
+determinaram o afastamento da sobredita aplicação”. 
+ 
+II – ADI: 
+✓ A lógica é a mesma da ADC, ou seja, a suspensão ocorre com efeitos ex nunc (em regra). Assim, na 
+ADI, em regra, a decisão tem efeito “ex nunc.” 
+ 
+Na ADI, a lei cita o efeito repristinatório tácito. 
+Exemplo: a lei “A” foi revogada pela lei “B”. Posteriormente, é proposta uma ADI e o STF concede uma liminar 
+suspendendo os efeitos da lei “B”. De acordo com o art. 11, §2º da Lei 9868/99, a concessão de medida 
+cautelar suspendendo uma determinada norma torna aplicável a legislação anterior existente (salvo se o 
+Tribunal entender de forma diversa). 
+✓ Assim sendo, em regra, a legislação revogada pela nova lei impugnada voltará a produzir efeitos 
+(efeito repristinatório tácito - automático). 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+✓ Se, na decisão, o Supremo não disser nada de forma expressa a respeito da legislação anterior, esta 
+automaticamente voltará a produzir efeitos. Para que isso não ocorra, é necessária a manifestação 
+expressa do Supremo na liminar. 
+ 
+Lei n. 9.868/99, art. 11, § 1º: “A medida cautelar, dotada de eficácia contra todos, será concedida com efeito 
+ex nunc [regra], salvo se o Tribunal entender que deva conceder-lhe eficácia retroativa [exceção: efeito ‘ex 
+tunc’]”. 
+ 
+Lei n. 9.868/99, art. 11, § 2º: “A concessão da medida cautelar torna aplicável a legislação anterior acaso 
+existente, salvo expressa manifestação em sentido contrário”. [efeito repristinatório tácito]. 
+ 
+III - ADPF:  
+A Lei n. 9.882/99 não diz qual é o efeito temporal da decisão liminar, mas, por analogia, aplica-se o mesmo 
+entendimento relativo à ADI (“ex nunc”). 
+✓ Assim sendo, em regra, a eficácia da concessão da liminar é ex nunc. 
+ 
+7. Decisão de mérito 
+Temas a serem trabalhados: 
+7.1) Quórum; 
+7.2) Eficácia objetiva e subjetiva; 
+7.3) Eficácia temporal; 
+7.4) Técnicas de decisão. 
+ 
+Lei n. 9.868/99, art. 26: “A decisão que declara a constitucionalidade ou a inconstitucionalidade da lei ou do 
+ato normativo em ação direta ou em ação declaratória é irrecorrível, ressalvada a interposição de embargos 
+declaratórios, não podendo, igualmente, ser objeto de ação rescisória”. 
+ 
+➢ Igual previsão para ADPF: 
+ 
+Lei n. 9.882/99, art. 12: “A decisão que julgar procedente ou improcedente o pedido em argüição de 
+descumprimento de preceito fundamental é irrecorrível, não podendo ser objeto de ação rescisória”. 
+ 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+✓ Observação: no caso da ADPF, não há previsão expressa quanto à exceção dos embargos 
+declaratórios, mas isso, segundo o professor, não significa que eles não são cabíveis. 
+✓ Os embargos declaratórios servem para o aperfeiçoamento da decisão e, portanto, são admitidos na 
+ADPF, a despeito da ausência de previsão legal. 
+ 
+Obrigatoriedade  
+ 
+✓ A obrigatoriedade de uma decisão na ADI, ADC e ADPF é semelhante àquela relativa a uma lei, isto é, 
+as pessoas precisam ter ciência da decisão para que possam se submeter àquele mandamento. Assim 
+sendo, a obrigatoriedade ocorre a partir da publicação da ata de sessão de julgamento. 
+ 
+STF – RCL 3.473 Agr/DF: “(...) I. A jurisprudência do Supremo Tribunal Federal é no sentido de que o efeito da 
+decisão proferida pela Corte, que proclama a constitucionalidade ou a inconstitucionalidade de lei ou ato 
+normativo federal, inicia-se com a publicação da ata da sessão de julgamento. II – Precedente: Rcl 2.576/SC, 
+Ellen Gracie, “DJ” de 20.8.2004. III. Agravo não provido.” 
+ 
+7.1. Quórum 
+ 
+I - Votação: mínimo de 8. 
+São necessários 2/3 dos ministros presentes (Lei n. 9.868/99, art. 22). 
+✓ Para que haja o julgamento do mérito ou da liminar, devem estar presentes na sessão de julgamento 
+pelo menos 8 dos 11 Ministros. 
+ 
+II - Declaração da (in) constitucionalidade: 6 Ministros (maioria absoluta) (Lei n. 9.868/99, art. 23). 
+✓ Para que haja a declaração de constitucionalidade ou de inconstitucionalidade, é necessário que 6 
+ministros tenham o mesmo voto (maioria absoluta). 
+ 
+Imagine a seguinte situação: apesar de o STF ser composto de 11 ministros, há 2 ministros que se declaram 
+impedidos/suspeitos, ou seja, somente 9 ministros estão atuando. Neste caso, exemplificativamente, o STF 
+julgou determinada ação e o resultado foi de 5 x 4, ou seja, não atingiu o quórum de 6 ministros para declarar 
+a disposição constitucional ou inconstitucional. 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+Neste caso, se o quórum mínimo de seis ministros não for alcançado para proclamar a constitucionalidade ou 
+a inconstitucionalidade, a decisão não produzirá efeitos “erga omnes” e vinculantes. 
+ 
+STF – ADI 4.167/DF: [...] o Tribunal julgou a ação improcedente, por maioria. Quanto à eficácia erga omnes e 
+ao efeito vinculante da decisão em relação ao § 4º do art. 2º da Lei nº 11.738/2008, o Tribunal decidiu que 
+tais eficácias não se aplicam ao respectivo juízo de improcedência, contra os votos dos Senhores Ministros 
+Joaquim Barbosa (Relator) e Ricardo Lewandowski. 
+ 
+STF – ADI 4.066/DF: [...] No mérito, o Tribunal computou cinco votos (...) pela procedência da ação, e quatro 
+votos (...) pela improcedência da ação, e, por não se ter atingido o quorum exigido pelo artigo 97 da 
+Constituição, não se pronunciou a inconstitucionalidade do art. 2º da Lei 9.055/1995, em julgamento 
+destituído de eficácia vinculante. Impedidos os Ministros Roberto Barroso e Dias Toffoli.  
+ 
+Bloco 3 
+ 
+7.2. Eficácia objetiva e subjetiva 
+Eficácia objetiva são as partes da decisão que produzem efeitos. 
+Efeitos subjetivos são os sujeitos atingidos pela decisão. 
+ 
+- Eficácia contra todos e efeito vinculante 
+As decisões em ADI,  ADC e ADPF produzem eficácia erga omnes (contra todos) e efeito vinculante.  
+ 
+Observações importantes: 
+✓ Em relação à ADI, originariamente, a CF/1988 apenas citava o efeito erga omnes (não fazia menção ao 
+efeito vinculante). Posteriormente, a EC 3/1993 criou a ADC e, juntamente com ela, criou o efeito 
+vinculante. Posteriormente, a jurisprudência do STF estendeu o efeito vinculante à ADI. 
+✓ Um dos motivos da introdução do efeito vinculante foi o fato de que, antes de sua criação, uma ADI 
+julgada improcedente não conferia nenhum tipo de eficácia. Somente quando ela era julgada 
+procedente é que conferia eficácia erga omnes.  
+ 
+✓ Com o surgimento da Lei 9.868/99, ela consagrou o efeito vinculante também para a ADI. 
+ 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+✓ A EC 45/2004 passou a prever expressamente o efeito vinculante para ADI e para a ADC. 
+ 
+CF, art. 102, § 2º: “As decisões definitivas de mérito, proferidas pelo Supremo Tribunal Federal, nas ações 
+diretas de inconstitucionalidade e nas ações declaratórias de constitucionalidade produzirão eficácia contra 
+todos e efeito vinculante, relativamente aos demais órgãos do Poder Judiciário e à administração pública 
+direta e indireta, nas esferas federal, estadual e municipal”. 
+ 
+Lei n. 9.868/99, art. 28, parágrafo único: “A declaração de constitucionalidade ou de inconstitucionalidade, 
+inclusive a interpretação conforme a Constituição e a declaração parcial de inconstitucionalidade sem redução 
+de texto, têm eficácia contra todos e efeito vinculante em relação aos órgãos do Poder Judiciário e à 
+Administração Pública federal, estadual e municipal” 
+ 
+Em relação à ADPF, a redação da Lei 9882/99 é um pouco diferente: 
+ 
+Lei n. 9.882/99, art. 10, § 3º: “A decisão terá eficácia contra todos e efeito vinculante relativamente aos demais 
+órgãos do Poder Público”. 
+ 
+Embora a redação seja diferente, o STF tem o entendimento de que os efeitos na ADPF são exatamente os 
+mesmos da ADI e ADC. 
+ 
+➢ Diferenças: 
+ 
+a) Quanto à eficácia subjetiva (sujeitos) 
+Quando se fala em eficácia subjetiva, há uma referência aos sujeitos que são atingidos pela decisão. 
+• 
+Quanto à eficácia subjetiva, o efeito “erga omnes” atinge a todos: poderes públicos e particulares. 
+• 
+Já a eficácia vinculante atinge apenas os poderes públicos (PJ, PE e PL) – Não há referência aos 
+particulares. 
+ 
+Poderes públicos: 
+❖ Poder Judiciário:  
+Todos os órgãos do Poder Judiciário, com exceção do STF, ficam vinculados pela decisão do STF. 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+✓ Se o STF declarou a lei como sendo constitucional, o STF não fica vinculado pela sua decisão. Assim 
+sendo, se houver mudança das circunstâncias fático-jurídicas, a Corte pode ser novamente provocada 
+e pode mudar seu posicionamento. 
+ 
+✓ Atenção: o Plenário do STF não está vinculado a entendimentos anteriormente adotados. Contudo, 
+os ministros (monocraticamente) e as turmas não podem decidir de modo diverso da decisão do 
+Plenário. 
+ 
+RISTF, art. 101: “A declaração de constitucionalidade ou inconstitucionalidade de lei ou ato normativo, 
+pronunciada por maioria qualificada, aplica-se aos novos feitos submetidos às Turmas ou ao Plenário, salvo o 
+disposto no art. 103”.  
+ 
+✓ Não é possível, de forma fracionária ou monocraticamente, alterar a decisão. 
+ 
+❖ Poder Executivo: 
+ 
+Questão: O chefe do Poder Executivo fica vinculado pela decisão proferida pelo STF? 
+Sim, exceto em sua atuação no processo legislativo. 
+✓ O chefe do Poder Executivo (Presidente, governador e prefeito) somente não fica vinculado pela 
+decisão do STF em relação à sua participação no processo legislativo.  
+✓ Não há uma vinculação da atividade legiferante, não importando se ela foi praticada pelo Poder 
+Legislativo ou pelo Executivo (atuações relacionadas ao processo legislativo). Assim, a função 
+legislativa não fica vinculada. 
+✓ O professor explica que a função legiferante não pode ser obstaculizada pelo tribunal e isso se aplica 
+ao Poder Executivo e ao Poder Legislativo. A atribuição legislativa não fica vinculada à decisão do STF. 
+ 
+❖ Poder Legislativo: 
+A não vinculação do Supremo ou da atividade legiferante evita a chamada “fossilização da constituição”.  
+✓ Trata-se da petrificação de suas normas, ou seja, seria a constituição ficar de tal forma petrificada que 
+não pudesse mais ser modificada por novos entendimentos, inclusive melhores. 
+✓ Exemplo: ADPF 378 
+ 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+Atenção: O Poder Legislativo fica vinculado às decisões do STF. O que não fica vinculada é a atuação legiferante 
+(função típica de legislar do Poder Legislativo). Em qualquer outra função que o Poder Legislativo desempenhe, 
+como a função de fiscalizar (que também é típica), a de administrar ou a de julgar (exemplo: casos de 
+impeachment), há vinculação. 
+ 
+✓ Quando a função é administrativa, há a vinculação de todos os poderes. 
+ 
+b) Quanto à eficácia objetiva 
+Quando se fala em eficácia objetiva da decisão, há a referência às partes da decisão proferida pelo STF que 
+produzem os efeitos.  
+Toda decisão judicial pode ser dividida em três partes: 
+• 
+Relatório (não produz efeitos) 
+• 
+Fundamentação. 
+• 
+Dispositivo (produz efeitos “erga omnes” e vinculante) 
+ 
+I – Fundamentação  
+Questão: A fundamentação da decisão produz eficácia erga omnes e vinculante? 
+ 
+Em relação à fundamentação, há duas teorias: 
+ 
+a) Teoria extensiva: o efeito vinculante atinge não só o dispositivo da decisão, mas também a fundamentação 
+(motivos determinantes).  
+Trata-se da teoria da transcendência dos motivos determinantes: os motivos que foram determinantes para 
+se chegar a um determinado resultando transcendem aquela decisão e se aplicam a outros casos. 
+ 
+O professor explica que a fundamentação da decisão é composta por duas partes diferentes: 
+✓ Há a chamada “ratio decidendi” (razões que levaram o Tribunal a adotar aquele entendimento). Tais 
+razões são essenciais para a tomada da decisão. 
+✓ Há as questões ditas apenas de passagem (“obiter dicta”). Estas não vinculam e são acessórias do 
+julgado. 
+ 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+De acordo com a transcendência dos motivos, a ratio decidendi se aplica ao caso de origem e transcende e 
+vincula outros casos futuros.  
+ 
+Questão: O STF adota a teoria da transcendência dos motivos determinantes? 
+Atualmente, o STF (Plenário) não tem adotado a teoria da transcendência dos motivos. 
+ 
+STF - RCL 2.990-AgR: “EMENTA: I. Reclamação. Ausência de pertinência temática entre o caso e o objeto da 
+decisão paradigma. Seguimento negado. II. Agravo regimental. Desprovimento. Em recente julgamento, o 
+Plenário do Supremo Tribunal Federal rejeitou a tese da eficácia vinculante dos motivos determinantes das 
+decisões de ações de controle abstrato de constitucionalidade (RCL 2475-AgR, j. 2.8.07).”  
+ 
+b) Teoria restritiva: defende que o efeito vinculante atinge apenas o dispositivo da decisão. 
+ 
+II – Dispositivo: “erga omnes” e vinculante. 
+Em relação ao dispositivo da decisão, não há dúvidas de que se aplica a ele os efeitos “erga omnes” e 
+vinculantes.  
+ 
+Bloco 4 
+ 
+7.3. Eficácia temporal 
+ 
+I –Regra 
+ 
+Questão: Qual é a natureza de um ato inconstitucional? 
+ 
+Há três teorias sobre a natureza do ato inconstitucional: 
+• 
+A lei inconstitucional tem natureza de ato inexistente. Segundo esse entendimento, se um ato não foi 
+feito de acordo com seu fundamento de validade, ele não pertence ao ordenamento jurídico, logo, 
+ele não existe (Seabra Fagundes). 
+O problema dessa tese é que uma lei inconstitucional pode acabar sendo aplicada por vários anos e, 
+assim, é difícil sustentar que tal lei é inexistente. Trata-se de tese minoritária. 
+• 
+A lei inconstitucional tem natureza de ato nulo, pois possui vício de origem.  
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+Essa teoria é adotada nos EUA. 
+• 
+A lei inconstitucional tem natureza de ato anulável.  
+Kelsen dizia que, como a lei tem uma presunção de constitucionalidade, enquanto não houver decisão 
+judicial dizendo que a lei é inconstitucional, a lei deverá ser aplicada e obedecida.  
+ 
+De acordo com o entendimento do STF, a lei inconstitucional tem a natureza de um ato nulo: ela possui um 
+vício de origem e a decisão tem natureza apenas declaratória. Portanto, as decisões, em regra, possuem efeito 
+“ex tunc” (eficácia retroativa). 
+ 
+STF – ADI 875/DF: [...] “o princípio da nulidade continua a ser a regra também no direito brasileiro. O 
+afastamento de sua incidência dependerá de um severo juízo de ponderação que, tendo em vista análise 
+fundada no princípio da proporcionalidade, faça prevalecer a ideia de segurança jurídica ou outro princípio 
+constitucional manifestado sob a forma de interesse social relevante.” 
+ 
+✓ O princípio da nulidade, que impõe o efeito retroativo, deve ser ponderado com outros princípios, 
+como o da segurança jurídica ou o princípio do interesse social relevante. Quando estes últimos 
+princípios tiverem um peso maior do que aquele, a nulidade da lei poderá ser matizada e poderá haver 
+uma modulação temporal dos efeitos da decisão. 
+ 
+II - Exceções: com a modulação temporal dos efeitos da decisão, esta pode ter efeitos “ex nunc” ou “pro 
+futuro” (fixação de momento futuro a partir do qual a lei não poderá mais ser aplicada).  
+ 
+Requisitos básicos para a modulação: 
+• 
+Quórum de 2/3 dos Ministros (oito). 
+• 
+Razões de segurança jurídica ou de excepcional interesse social.  
+ 
+A modulação temporal dos efeitos da decisão ocorre quando, por razões de segurança jurídica ou de 
+excepcional interesse social, o STF altera a regra geral dos efeitos ex tunc e dá a ela efeitos ex nunc ou pro 
+futuro. 
+ 
+Lei n. 9.868/99, art. 27: “Ao declarar a inconstitucionalidade de lei ou ato normativo, e tendo em vista razões 
+de segurança jurídica ou de excepcional interesse social, poderá o Supremo Tribunal Federal, por maioria de 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+dois terços de seus membros, restringir os efeitos daquela declaração ou decidir que ela só tenha eficácia a 
+partir de seu trânsito em julgado ou de outro momento que venha a ser fixado”. 
+ 
+Lei n. 9.882/99, art. 11: “Ao declarar a inconstitucionalidade de lei ou ato normativo, no processo de argüição 
+de descumprimento de preceito fundamental, e tendo em vista razões de segurança jurídica ou de excepcional 
+interesse social, poderá o Supremo Tribunal Federal, por maioria de dois terços de seus membros, restringir 
+os efeitos daquela declaração ou decidir que ela só tenha eficácia a partir de seu trânsito em julgado ou de 
+outro momento que venha a ser fixado”. 
+ 
+➢ Exemplo de decisão com efeito “ex nunc”: 
+ 
+STF – ADI 4.029/AM: “[...] O Tribunal acolheu questão de ordem suscitada pelo Advogado-Geral da União, 
+para, alterando o dispositivo do acórdão da Ação Direta de Inconstitucionalidade nº 4.029, ficar constando 
+que o Tribunal julgou improcedente a ação, com declaração incidental de inconstitucionalidade do artigo 5º, 
+caput, artigo 6º, §§ 1º e 2º, da Resolução nº 01/2002, do Congresso Nacional, com eficácia ex nunc em relação 
+à pronúncia dessa inconstitucionalidade”. 
+ 
+Observações: 
+✓ A Resolução nº 01 do Congresso Nacional autorizava uma pessoa indicada pela Comissão Mista a 
+emitir parecer sobre a constitucionalidade da medida provisória e isso contraria o texto constitucional. 
+Assim, o STF considerou a resolução citada como sendo inconstitucional e silenciou sobre os efeitos, 
+ou seja, aplicou-se a regra e os efeitos dados à decisão foram retroativos. 
+✓ Entretanto, o STF acolheu a questão de ordem levantada pelo Advogado-Geral da União de modo a 
+modular os efeitos da declaração de inconstitucionalidade (efeitos ex nunc). Isso porque o Congresso 
+Nacional já havia aprovado mais de 500 MPs por meio do procedimento que havia sido declarado 
+inconstitucional pelo STF. Se não houvesse a modulação de efeitos, muitas medidas provisórias 
+convertidas em lei seriam questionadas perante o STF. 
+ 
+➢ Exemplo de decisão com efeito “pro futuro”: 
+ 
+STF – ADI 1.842/RJ: “[...] 6. Modulação de efeitos da declaração de inconstitucionalidade. Em razão da 
+necessidade de continuidade da prestação da função de saneamento básico, há excepcional interesse social 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+para vigência excepcional das leis impugnadas, nos termos do art. 27 da Lei n. 9868/1999, pelo prazo de 24 
+meses, a contar da data de conclusão do julgamento, lapso temporal razoável dentro do qual o legislador 
+estadual deverá reapreciar o tema...”. 
+ 
+✓ Para que não houvesse uma lacuna no ordenamento jurídico e o tema não ficasse sem tratamento 
+legislativo, o Supremo declarou inconstitucional o diploma legal, mas fixou o prazo de 24 meses para 
+que uma nova lei fosse feita. 
+ 
+7.4. Técnicas de decisão 
+a) Declaração de inconstitucionalidade com redução total ou parcial de texto;  
+b) Declaração de inconstitucionalidade sem redução de texto; (MP/PR 2019) 
+c) Interpretação conforme a constituição; (TJ/CE 2018; MP/PR 2019)  
+d) Declaração de inconstitucionalidade sem pronúncia de nulidade. 
+ 
+Bloco 5 
+Lei 9.868/99, art. 28, parágrafo único: “A declaração de constitucionalidade ou de inconstitucionalidade, 
+inclusive a interpretação conforme a Constituição e a declaração parcial de inconstitucionalidade sem redução 
+de texto, têm eficácia contra todos e efeito vinculante em relação aos órgãos do Poder Judiciário e à 
+Administração Pública federal, estadual e municipal”. 
+ 
+✓ Embora o legislador fale em Administração Pública federal, estadual e municipal apenas, a 
+administração pública do DF também fica vinculada. 
+ 
+a) Declaração de inconstitucionalidade (ou de nulidade) com redução de texto 
+Neste caso, uma parte do texto ou o texto integral será invalidado, ou seja, há a exclusão de parte da lei ou de 
+toda a lei. 
+ 
+a.1) Declaração de inconstitucionalidade com redução total de texto 
+Todo o texto da lei é declarado inconstitucional. Nesse caso, a declaração de inconstitucionalidade pode atingir 
+todo o texto de uma lei ou todo o ato normativo.  
+ 
+a.2) Declaração de inconstitucionalidade com redução parcial de texto 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+Esta técnica de decisão é utilizada quando apenas uma parte do dispositivo (ou da lei) é declarada 
+inconstitucional. 
+ 
+Ao contrário do que ocorre com o veto parcial (CF, art. 66, § 2º1), na declaração de inconstitucionalidade com 
+redução parcial de texto, o STF poderá, em regra, declarar inconstitucional apenas uma palavra ou uma 
+expressão. 
+ 
+✓ Atenção: o STF, em regra, poderá declarar inconstitucional apenas uma palavra ou uma expressão, 
+desde que não modifique o sentido do restante do dispositivo, isto é, ele não poderá declarar 
+inconstitucional uma palavra que altere o significado do restante do dispositivo que permanecerá 
+válido. 
+✓ A Declaração de inconstitucionalidade com redução parcial de texto não se confunde com o veto 
+parcial. O veto parcial somente pode incidir sobre todo o dispositivo (artigo, parágrafo, alínea ou 
+inciso). 
+ 
+Exemplos (parcial): 
+STF - ADI 508/MG: “Ação Direta julgada procedente, pelo S.T.F., para declarar a inconstitucionalidade das 
+expressões "e da Constituição da República" e "em face da Constituição da República", constantes do art. 106, 
+alínea "h", e do parágrafo 1° do art. 118, todos da Constituição de Minas Gerais...”. 
+ 
+STF - ADI 2645 MC/TO: “[...] II. Ação direta de inconstitucionalidade parcial: incindibilidade do contexto do 
+diploma legal: impossibilidade jurídica. 1. Da declaração de inconstitucionalidade adstrita à regra de 
+aproveitamento automático decorreria, com a subsistência da parte inicial do art. 170, a inversão do sentido 
+inequívoco do pertinente conjunto normativo da L. 1284/01.” 
+ 
+b) Declaração de inconstitucionalidade sem redução de texto 
+c) Interpretação conforme a Constituição 
+ 
+ Declaração de inconstitucionalidade sem redução de texto x interpretação conforme 
+ 
+1 CF, art. 66, §2º: “O veto parcial somente abrangerá texto integral de artigo, de parágrafo, de inciso ou de 
+alínea.” 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+STF: técnicas de decisão judicial equivalentes (controle abstrato). 
+No controle abstrato, essas duas técnicas são consideradas equivalentes na jurisprudência do STF. Isso 
+significa que, na ADI, ADC e ADPF, o STF não diferencia essas duas técnicas. 
+ 
+Embora o STF trate tais técnicas, no controle abstrato, como equivalentes, elas têm pontos em comum e 
+diferenças.  
+ 
+➢ Pontos comuns:  
+I – A utilização dessas duas técnicas só é possível no caso de normas polissêmicas ou plurissignificativa.  
+✓ Norma polissêmica ou plurissignificativa é a denominação dada a um dispositivo que possa revelar 
+mais de um sentido possível. 
+✓ Assim sendo, só é possível utilizar essas duas técnicas quando, do texto normativo, for possível extrair 
+mais de uma interpretação, ou seja, quando o texto não for unívoco. Do contrário, nenhuma delas 
+pode ser utilizada. 
+ 
+II - Redução do possível âmbito de aplicação do dispositivo.  
+Quando se aplica uma dessas duas técnicas, ocorre uma redução do possível âmbito de aplicação do 
+dispositivo. 
+Exemplo: a norma “C” possui o âmbito de aplicação “A” e “B” (sentidos possíveis). Assim sendo, se eu utilizar 
+a declaração de inconstitucionalidade sem redução de texto ou a interpretação conforme a Constituição para 
+atribuir, exemplificativamente, o sentido “A” à norma “C”, o sentido “B” será excluído. 
+ 
+III – Ausência de alteração no texto normativo. 
+Ao se empregarem as duas técnicas, o texto não sofre qualquer tipo de modificação. O que é alterado é o 
+significado atribuído ao dispositivo. Assim sendo, o texto permanece intacto. 
+ 
+➢ Diferenças 
+I – A declaração de nulidade sem redução de texto é uma técnica de decisão judicial apenas (não é um princípio 
+interpretativo) e, como tal, somente pode ser utilizada no controle abstrato.  
+ 
+Essa técnica não pode ser utilizada no controle difuso-incidental, sobretudo por juízes e tribunais. 
+ 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+Já a interpretação conforme a Constituição pode ser utilizada tanto no controle difuso-incidental quanto no 
+controle abstrato. Ela pode ser utilizada indistintamente por qualquer juiz ou tribunal, pois ela não é somente 
+uma técnica de decisão judicial, mas também um princípio interpretativo. 
+✓ Na condição de princípio interpretativo, como diretriz hermenêutica, ele pode ser utilizado em 
+qualquer âmbito, por qualquer pessoa. 
+ 
+II – Na declaração de nulidade sem redução de texto, o juiz afasta um sentido da norma (inconstitucional) e 
+permite os demais significados (juízo de inconstitucionalidade). 
+ 
+Já a interpretação conforme confere um sentido à norma (compatível com a Constituição) e afasta os demais 
+sentidos (juízo de constitucionalidade). 
+ 
+✓ Atenção: caso o dispositivo possua apenas duas interpretações possíveis – uma incompatível e outra 
+compatível - qualquer das duas técnicas adotadas produzirão o mesmo resultado prático. No entanto, 
+se o dispositivo possuir três (ou mais) sentidos distintos, ao conferir uma interpretação conforme a 
+constituição a um sentido, afastam-se os dois outros; caso aplicada a técnica de declaração de 
+nulidade sem redução de texto, exclui-se um sentido, mas o texto poderá ser interpretado de duas 
+outras formas. 
+ 
+Exemplos: 
+ 
+STF – ADI 3.685/DF: “Pedido que se julga procedente para dar interpretação conforme no sentido de que a 
+inovação trazida no art. 1º da EC 52/06 somente seja aplicada após decorrido um ano da data de sua vigência.” 
+ 
+✓ O art. 1º da EC 52/06 trouxe modificação nas regras eleitorais e entrou em vigor menos de 1 ano antes 
+das eleições.  
+✓ Esta emenda excluiu a regra da verticalização nas eleições presidenciais. 
+✓ Neste caso, o STF declarou constitucional o fim da verticalização, mas disse que, em razão do princípio 
+da anterioridade eleitoral, a regra somente poderia ser aplicada às eleições subsequentes. 
+ 
+STF - ADPF 132/RJ: “[...] Ante a possibilidade de interpretação em sentido preconceituoso ou discriminatório 
+do art. 1.723 do Código Civil, não resolúvel à luz dele próprio, faz-se necessária a utilização da técnica de 
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+‘interpretação conforme à Constituição’. Isso para excluir do dispositivo em causa qualquer significado que 
+impeça o reconhecimento da união contínua, pública e duradoura entre pessoas do mesmo sexo como família. 
+Reconhecimento que é de ser feito segundo as mesmas regras e com as mesmas consequências da união 
+estável heteroafetiva.” 
+ 
+d) Declaração de inconstitucionalidade sem pronúncia de nulidade 
+Neste caso, a rigor, o que o STF faz é uma modulação temporal dos efeitos da decisão. O tribunal modula os 
+efeitos no tempo e confere à decisão um efeito “pro futuro”, ou seja, ele diz que a norma é inconstitucional, 
+mas não declara a nulidade dessa norma naquele instante. Portanto, o tribunal fixa um prazo para que a 
+nulidade se estabeleça.  
+ 
+O objetivo é evitar que haja um vácuo jurídico – Assim, o STF visa evitar que a supressão pura e simples do 
+ato normativo pelo Poder Público possa gerar um vácuo jurídico que, concretamente, possa ser muito mais 
+danoso ao texto constitucional do que a manutenção da norma invalidada. 
+✓ Neste caso, o tribunal faz uma ponderação entre o custo da medida e os benefícios trazidos por ela. 
+Se o tribunal perceber que a declaração de inconstitucionalidade imediata de determinada lei trará 
+mais prejuízos do que benefícios, ele fará a declaração de inconstitucionalidade sem pronúncia de 
+nulidade. 
+ 
+Exemplos: 
+STF - ADI 429/CE: “[...] 12. Pedido de inconstitucionalidade julgado parcialmente procedente para declarar: (i) 
+inconstitucional o parágrafo 2º do art. 192, sem a pronúncia de nulidade, por um prazo de doze meses (ii) 
+parcialmente inconstitucional o caput do art. 193, dando-lhe interpretação conforme para excluir de seu 
+âmbito de incidência o ICMS;”. 
+ 
+STF - ADI 2.240/BA: “[...] LEI N. 7.619/00, DO ESTADO DA BAHIA, QUE CRIOU O MUNICÍPIO DE LUÍS EDUARDO 
+MAGALHÃES. INCONSTITUCIONALIDADE DE LEI ESTADUAL POSTERIOR À EC 15/96. AUSÊNCIA DE LEI 
+COMPLEMENTAR FEDERAL PREVISTA NO TEXTO CONSTITUCIONAL. AFRONTA AO DISPOSTO NO ARTIGO 18, § 
+4º, DA CRFB. OMISSÃO DO PODER LEGISLATIVO. EXISTÊNCIA DE FATO. SITUAÇÃO CONSOLIDADA. PRINCÍPIO 
+DA SEGURANÇA DA JURÍDICA (...) 9. Cumpre verificar o que menos compromete a força normativa futura da 
+Constituição e sua função de estabilização. No aparente conflito de inconstitucionalidades impor-se-ia o 
+reconhecimento da existência válida do Município, a fim de que se afaste a agressão à federação. 10. O 
+
+ 
+ 
+20 
+www.g7juridico.com.br 
+princípio da segurança jurídica prospera em benefício da preservação do Município. 11. Princípio da 
+continuidade do Estado (...) 13. Ação direta julgada procedente para declarar a inconstitucionalidade, mas não 
+pronunciar a nulidade pelo prazo de 24 meses, da Lei n. 7.619, de 30 de março de 2000, do Estado da Bahia.” 
+ 
+✓ No caso da ADI 2.240, a justificativa da declaração de inconstitucionalidade sem pronúncia de nulidade 
+foi o princípio da segurança jurídica. 
+✓ Neste caso, a pronúncia da nulidade da lei e, por consequência, a extinção do município, trariam mais 
+prejuízos do que benefícios. 
+ 
+ 

@@ -1,0 +1,786 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+INTENSIVO I 
+RENATO BRASILEIRO 
+DIREITO PROCESSUAL PENAL 
+AULA 3 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Tema: Noções introdutórias  
+Sumário: 
+• 
+Noções introdutórias  
+• 
+Princípio da presunção de inocência  
+• 
+Limite temporal  
+• 
+Princípio do contraditório 
+• 
+Princípio da ampla defesa 
+ 
+Bloco 1 
+ 
+NOÇÕES INTRODUTÓRIAS (Serão 2 aulas sobre o tema) 
+ 
+1. PRETENSÃO PUNITIVA 
+ 
+Exemplo: ao abrir o CP, o aluno encontra, no art. 121, a previsão do homicídio simples, preceituando que o ato de 
+matar alguém acarreta uma pena de reclusão de 6 a 20 anos. 
+ 
+Quando o congresso Nacional elabora um tipo penal, surge para o Estado o direito de punir (de modo abstrato). 
+Entretanto, imagine que, mesmo diante de tal previsão legislativa, o agente cometa o crime. Quando alguém 
+pratica uma infração penal, surge para o Estado o poder-dever de puni-lo, de forma concreta (pretensão punitiva). 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+✓ A pretensão punitiva é aquela que o Estado tem o poder-dever de punir quem praticou uma infração 
+penal (investigação + processo judicial). 
+ 
+Conceito: consiste no poder do Estado de exigir de quem comete um delito a submissão à sanção penal. Através 
+da pretensão punitiva, o Estado-Administração procura tornar efetivo o ius puniendi, exigindo do autor do crime, 
+que está obrigado a sujeitar-se à sanção penal, o cumprimento dessa obrigação, que consiste em sofrer as 
+consequências do crime e se concretiza no dever de abster-se de qualquer resistência contra os órgãos estatais a 
+que cumpre executar a pena. Porém, tal pretensão não poderá ser voluntariamente resolvida sem um processo, 
+não podendo nem o Estado impor a sanção penal, nem o infrator submeter-se à pena. Assim sendo, tal pretensão 
+já nasce insatisfeita.  
+ 
+2. SISTEMAS PROCESSUAIS.  
+O professor explica que esse tema foi trabalhado na aula de “juiz das garantias”. 
+ 
+3. Princípio da presunção de inocência (estado de inocência ou presunção de não culpabilidade). 
+ 
+Obs. Sobre a terminologia:  
+✓ As convenções internacionais de direitos humanos, geralmente, utilizam a expressão “inocência” e daí 
+advém o nome “princípio da presunção de inocência. 
+✓ O nome “princípio de presunção de não culpabilidade” é compatível com o disposto na Constituição 
+Federal (art. 5º, LVII). 
+CF, art. 5º, LVII: “ninguém será considerado culpado até o trânsito em julgado de sentença penal 
+condenatória” 
+ 
+a) Conceito de presunção de inocência: consiste no direito de não ser declarado culpado, senão após trânsito em 
+julgado de sentença penal condenatória (STF, ADC’s 43, 44 e 54), ao término do devido processo legal, em que o 
+acusado tenha se utilizado de todos os meios de prova pertinentes para sua defesa (ampla defesa) e para a 
+destruição da credibilidade das provas apresentadas pela acusação (contraditório).  
+ 
+b) Previsão constitucional e convencional: 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+ 
+✓ A CF/1988 é redigida em sentido negativo, pois utiliza o termo “culpado”, enquanto a Convenção 
+Americana de Direitos Humanos utiliza o termo “inocência”. 
+✓ O estabelecido na CF em relação ao limite temporal é muito mais amplo do que o estabelecido na CADH. 
+Trânsito em julgado é algo mais concreto do que a prova da culpa. 
+✓ A CADH afirma que o acusado tem direito ao duplo grau de jurisdição. Assim sendo, a culpa do acusado 
+ocorrerá quando este tiver exercido o duplo grau de jurisdição. Ou seja, segundo a CADH, a culpa ocorre 
+com o exaurimento do duplo grau de jurisdição. 
+ 
+Bloco 2 
+ 
+c) Dimensões de atuação do princípio da presunção de inocência: 
+ 
+c.1) Interna ao processo: diz respeito às relações que existem dentro do processo. 
+ 
+Ela se desdobra em duas: 
+- 
+Regra de tratamento. 
+- 
+Regra probatória. 
+ 
+c.2) Externa ao processo: o princípio da presunção de inocência e as garantias constitucionais da imagem, 
+dignidade e privacidade demandam uma proteção contra a publicidade abusiva e a estigmatização do acusado, 
+funcionando como limites democráticos à abusiva exploração midiática em torno do fato criminoso e do próprio 
+processo judicial. 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+✓ Trata-se da presunção de inocência projetada para fora do processo. Assim sendo, se a própria CF/1988 
+preceitua que ninguém será considerado culpado até o trânsito em julgado do processo, não é possível 
+tratar o acusado como culpado, estigmatizando-o perante a sociedade. 
+✓ Há alguns anos, quando alguém era preso, essa pessoa era exibida na TV e isso é errado. 
+ 
+CPP, art. 3º-F. “O juiz das garantias deverá assegurar o cumprimento das regras para o tratamento dos presos, 
+impedindo o acordo ou ajuste de qualquer autoridade com órgãos da imprensa para explorar a imagem da pessoa 
+submetida à prisão, sob pena de responsabilidade civil, administrativa e penal. 
+Parágrafo único. Por meio de regulamento, as autoridades deverão disciplinar, em 180 (cento e oitenta) dias, o 
+modo pelo qual as informações sobre a realização da prisão e a identidade do preso serão, de modo padronizado 
+e respeitada a programação normativa aludida no caput deste artigo, transmitidas à imprensa, assegurados a 
+efetividade da persecução penal, o direito à informação e a dignidade da pessoa submetida à prisão. 
+ 
+✓ O art. 3º F foi considerado constitucional pelo STF. 
+ 
+- Caso J. vs. Peru: a Corte Interamericana de Direitos Humanos responsabilizou o Peru por violação ao estado de 
+inocência, previsto no art. 8.2 da CADH; 
+ 
+- Caso J. vs. Peru: a Sra. J. foi presa durante o cumprimento de medida de busca e apreensão residencial. 
+Processada criminalmente por terrorismo e associação ao terrorismo, em virtude de suposta vinculação com o 
+grupo armado Sendero Luminoso, foi absolvida em junho de 1993. Logo após ser solta, deixou o território 
+peruano. Em dezembro do mesmo ano, a Corte Suprema Peruana cassou a sentença absolutória, determinou um 
+novo julgado e decretou sua prisão; 
+- Para a CIDH, os distintos pronunciamentos públicos das autoridades estatais, sobre a culpabilidade de J. violaram 
+o estado de inocência, princípio determinante que o Estado não condene, nem mesmo informalmente, emitindo 
+juízo perante a sociedade e contribuindo para formar a opinião pública, enquanto não existir decisão judicial 
+condenatória. Para a Corte, a apresentação da imagem da acusada para a imprensa, escrita e televisiva, ocorreu 
+quando ela estava sob absoluto controle do Estado, além de as entrevistas posteriores também terem sido levadas 
+a cabo sob conhecimento e controle do Estado, por meio de seus funcionários; 
+- A Corte acentuou não impedir o estado de inocência que as autoridades mantenham a sociedade informada 
+sobre investigações criminais, mas requer que isso seja feito com a discrição e a contextualização necessárias, de 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+tal modo a garantir o estado de inocência. Assim, fazer declarações públicas, sem os devidos cuidados, sobre 
+processos penais, gera na sociedade a crença sobre a culpabilidade do acusado; 
+ 
+d) Regras fundamentais que derivam do princípio da presunção de inocência (dimensão interna): 
+ 
+d.1) Regra probatória (in dubio pro reo): recai sobre a acusação o ônus de comprovar a culpabilidade do acusado, 
+além de qualquer dúvida razoável, e não deste de provar sua inocência. 
+ 
+Se o acusado é presumido como inocente, recai sobre a acusação o ônus de provar a culpabilidade do acusado.  
+É da regra probatória que se origina o princípio do in dubio pro reo (regra de julgamento em que o juiz é 
+destinatário).  
+ 
+O in dubio pro reo é uma regra de julgamento que tem o juiz como destinatário. 
+✓ Entre a condenação de um possível inocente a absolvição de um possível culpado, a segunda opção é a 
+mais viável. 
+ 
+A comprovação de culpa deve ser feita além de qualquer dúvida razoável, pois a dúvida autoriza a absolvição do 
+acusado (art. 386, VI do CPP). 
+ 
+CPP, art. 386, VI: “O  juiz  absolverá  o  réu,  mencionando  a  causa  na  parte  dispositiva,  desde  que reconheça: 
+(...) 
+VI – existirem circunstâncias que excluam o crime ou isentem o réu de pena (arts. 20, 21, 22, 23, 26 e § 1º do art. 
+28, todos do Código Penal), ou mesmo se houver fundada dúvida sobre sua existência;” 
+ 
+Exemplo: em uma briga de bar em que todos estão bêbados e não é possível saber quem iniciou as agressões, a 
+saída é a absolvição de ambos. 
+ 
+d.2) Regra de tratamento: a privação cautelar da liberdade de locomoção, sempre qualificada pela nota da 
+excepcionalidade, somente se justifica em hipóteses estritas. Em outras palavras, a regra é que o acusado 
+permaneça em liberdade durante a investigação e o processo; a imposição de medidas cautelares pessoais (v.g., 
+prisão preventiva ou cautelares diversas da prisão) é a exceção. 
+ 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+À luz dessa regra, o poder público não pode tratar o acusado como se fosse culpado sem haver o trânsito em 
+julgado de sentença condenatória. 
+✓ O acusado deve ser tratado como se fosse inocente pelo menos até o trânsito em julgado de sentença 
+condenatória. 
+✓ À luz dessa regra, a prisão cautelar deve ser entendida como medida excepcional. Assim sendo, a regra é 
+que o acusado deve permanecer em liberdade. Em situações excepcionais, admite-se que o indivíduo seja 
+submetido à prisão ou às medidas cautelares. 
+ 
+Bloco 3 
+ 
+Desdobramentos a regra de tratamento: 
+Súmula 444, STJ: “É vedada a utilização de inquéritos policiais e ações penais em curso para agravar a pena-base.” 
+ 
+✓ Inquéritos policiais e processos em curso não podem ser utilizados contra o acusado a título de “maus 
+antecedentes” para agravar a pena. Isso porque há a regra de tratamento que deriva da presunção de 
+inocência, ou seja, ainda não houve trânsito em julgado e, portanto, não é possível considerá-lo culpado 
+por aquelas condutas.  
+ 
+Tese de Recurso Especial Repetitivo no Tema n. 1.139: É vedada a utilização de inquéritos e/ou ações penais em 
+curso para impedir a aplicação do art. 33, § 4.º, da Lei n. 11.343/06. Paradigma: STJ, 3ª Seção, REsp 1.977.027/PR, 
+Rel. Min. Laurita Vaz. J. 10.08.2022. 
+ 
+O art. 33, § 4.º, da Lei n. 11.343/06 versa sobre o tráfico privilegiado.  
+ 
+Tese de Repercussão Geral fixada no tema n. 129: “A existência de inquéritos policiais ou de ações penais sem 
+trânsito em julgado não pode ser considerada como maus antecedentes para fins de dosimetria da pena”.  
+ 
+- Tese de Repercussão Geral fixada no tema n. 22 (RE 560.900/DF, Rel. Min. Roberto Barroso, j. 05/02/2020): “Sem 
+previsão constitucional adequada e instituída por lei, não é legítima a cláusula de edital de concurso público que 
+restrinja a participação de candidato pelo simples fato de responder a inquérito ou ação penal”. Na visão do STF, 
+a simples existência de inquéritos ou processos penais em curso não autoriza a eliminação de candidatos em 
+concursos públicos, o que pressupõe: (i) condenação por órgão colegiado ou definitiva; e (ii) relação de 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+incompatibilidade entre a natureza do crime em questão e as atribuições do cargo concretamente pretendido, a 
+ser demonstrada de forma motivada por decisão da autoridade competente. A lei pode instituir requisitos mais 
+rigorosos para determinados cargos, em razão da relevância das atribuições envolvidas, como é o caso, por 
+exemplo, das carreiras da magistratura, das funções essenciais à justiça e da segurança pública (CF, art. 144), 
+sendo vedada, em qualquer caso, a valoração negativa de simples processo em andamento, salvo situações 
+excepcionalíssimas e de indiscutível gravidade. 
+ 
+✓ Em regra, Inquéritos policiais e processos em curso não são óbice à aprovação e investidura em cargo 
+público. 
+ 
+Tese de Repercussão Geral fixada no tema n. 1.190: “A suspensão dos direitos políticos prevista no artigo 15, III, 
+da Constituição Federal (‘condenação criminal transitada em julgado, enquanto durarem seus efeitos’) não 
+impede a nomeação e posse de candidato aprovado em concurso público, desde que não incompatível com a 
+infração penal praticada, em respeito aos princípios da dignidade da pessoa humana e do valor social do trabalho 
+(CF, art. 1o, III e IV) e do dever do Estado em proporcionar as condições necessárias para a harmônica integração 
+social do condenado, objetivo principal da execução penal, nos termos do artigo 1º da LEP (Lei no 7.210/84). O 
+início do efetivo exercício do cargo ficará condicionado ao regime da pena ou à decisão judicial do juízo de 
+execuções, que analisará a compatibilidade de horários”. Paradigma: STF, Pleno, RE 1.282.553/RR, Rel. Min. 
+Alexandre de Moraes, j. 04.10.2023. No caso concreto apreciado pelo STF, o conde- nado fora aprovado em 
+concurso público para o cargo de auxiliar de indigenismo, o qual, na visão da Corte, não se mostraria incompatível 
+com uma condenação por tráfico de drogas, sobretudo porque o agente fora beneficiado pelo livramento 
+condicional, de modo a afastar eventual conflito de horários para o exercício das atribuições do cargo.  
+ 
+- (In) constitucionalidade da consulta pública à qualificação das pessoas condenadas em 1ª instância por certos 
+crimes contra a dignidade sexual através do Cadastro Nacional de Pedófilos e Predadores Sexuais.  
+ 
+Código Penal 
+Título VI 
+Dos crimes contra a dignidade sexual 
+(...) 
+Capítulo VII 
+Disposições Gerais 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+Art. 234-B. Os processos em que se apuram crimes definidos neste Título correrão em segredo de justiça. (Incluído 
+pela Lei n. 12.015, de 2009) 
+(...) 
+ 
+✓ Trata-se de exemplo de publicidade restrita. 
+✓ Recentemente, foram incluídos 2 parágrafos à lei 12.015, de 2009 pela Lei n. 15.035, de 2024. 
+ 
+Código Penal 
+Art. 234-B. (...) 
+§1º O sistema de consulta processual tornará de acesso público o nome completo do réu, seu número de inscrição 
+no Cadastro de Pessoas Físicas (CPF) e a tipificação penal do fato a partir da condenação em primeira instância 
+pelos crimes tipificados nos arts. 213, 216-B, 217-A, 218-B, 227, 228, 229 e 230 deste Código, inclusive com os 
+dados da pena ou da medida de segurança imposta, ressalvada a possibilidade de o juiz fundamentadamente 
+determinar a manutenção do sigilo. (Incluído pela Lei n. 15.035, de 2024) 
+§2º Caso o réu seja absolvido em grau recursal, será restabelecido o sigilo sobre as informações a que se refere o 
+§1º deste artigo. (Incluído pela Lei n. 15.035, de 2024). 
+§3º O réu condenado passará a ser monitorado por dispositivo eletrônico. (Incluído pela Lei n. 15.035, de 2024). 
+Lei n. 14.069, de 1º de outubro de 2020 Cria o Cadastro Nacional de Pessoas Condenadas por crime de estupro 
+ 
+Art. 2º-A. É determinada a criação do Cadastro Nacional de Pedófilos e Predadores Sexuais, sistema desenvolvido 
+a partir dos dados constantes do Cadastro Nacional de Pessoas Condenadas por Crime de Estupro, que permitirá 
+a consulta pública do nome completo e do número de inscrição no Cadastro de Pessoas Físicas (CPF) das pessoas 
+condenadas por esse crime. (Incluído pela Lei n. 15.035, de 2024) Parágrafo único. VETADO. 
+ 
+STF: “(...) os cadastros instituídos pelas Leis 10.315/2015 e 10.915/2019 do Estado de Mato Grosso constituem 
+mecanismos voltados a subsidiar os órgãos públicos no controle de dados e informações relevantes para a 
+persecução penal e para a adoção de políticas públicas, e fornecem à sociedade mato-grossense a possibilidade 
+de monitoramento desses dados. Trata-se de uma medida apta a contribuir para a prevenção de novos delitos. 
+(...) A sistematização de dados relativos a condenações penais contribui para o enfrentamento e a prevenção de 
+duas espécies criminosas extremamente graves. A sua disponibilização, em sítio eletrônico, exige o respectivo 
+trânsito em julgado. (...) A previsão de que o Cadastro contenha o nome de pessoas que não foram condenadas, 
+todavia, viola o princípio da presunção de inocência, (art. 5º, LVII, da CF). Incluir o suspeito e o indiciado em um 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+cadastro público apresenta-se como medida excessiva, por difundir, ainda que de forma restrita, informação a 
+respeito de pessoa que ainda não foi submetida a um juízo condenatório. Ação Direta julgada parcialmente 
+procedente para (a) declarar a inconstitucionalidade da expressão "o suspeito, indiciado ou" constante do inciso 
+I do art. 3º da Lei 10.315/2015 de Mato Grosso; (b) conferir interpretação conforme à Constituição ao inciso I do 
+art. 4º da Lei 10.315/2015 de Mato Grosso, para delimitar que (b.1) não será dada publicidade ao nome da vítima 
+ou a dado cuja correlação seja capaz de reconhecer o nome da vítima; (b.2) o termo "condenados" refere-se a 
+sentença penal condenatória transitada em julgado; (b.3) a expressão "reabilitação judicial" refere-se ao fim do 
+cumprimento da pena; e (c) conferir interpretação conforme à Constituição ao inciso II do art. 4º da Lei Estadual 
+10.315/2015, para estabelecer que as autoridades referidas neste dispositivo não terão acesso ao nome da vítima 
+ou a qualquer circunstância que possibilite a sua identificação, ressalvado ordem judicial”. (STF, Pleno, ADI 
+6.620/MT, Rel. Min. Alexandre de Moraes, j. 18.04.2024, DJe 20.06.2024). 
+ 
+✓ Trata-se de um julgamento do STF acerca de uma lei do Mato Grosso. 
+ 
+e) Limite temporal do princípio da presunção de inocência: 
+ 
+Até quando o acusado pode ser presumido como inocente? 
+ 
+CF/1988: presunção de inocência (histórico). 
+• 
+Até o ano de 2009, o STF entendia que a presunção de inocência cessava com o esgotamento da instância 
+no 2º grau de jurisdição. O argumento era de que os recursos extraordinários não são dotados de efeito 
+suspensivo. 
+CPP, Art. 637. O recurso extraordinário não tem efeito suspensivo, e uma vez arrazoados pelo recorrido 
+os autos do traslado, os originais baixarão à primeira instância, para a execução da sentença. 
+ 
+• 
+No HC 84.078 (2009), o STF alterou o seu entendimento e decidiu que indivíduo perderia o status de 
+inocente apenas com o trânsito em julgado da ação - Princípio Pro homine 
+CADH 
+Art. 29. Nenhuma disposição desta Convenção pode ser interpretada no sentido de: 
+(...) 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+b) Limitar o gozo e exercício de qualquer direito ou liberdade que possam ser reconhecidos de acordo 
+com as leis de qualquer dos Estados-Partes ou de acordo com outra convenção em que seja parte um dos 
+referidos Estados; 
+ 
+HABEAS CORPUS. INCONSTITUCIONALIDADE DA CHAMADA "EXECUÇÃO ANTECIPADA DA PENA". ART. 5º, LVII, DA 
+CONSTITUIÇÃO DO BRASIL. DIGNIDADE DA PESSOA HUMANA. ART. 1º, III, DA CONSTITUIÇÃO DO BRASIL. 1. O art. 
+637 do CPP estabelece que "[o] recurso extraordinário não tem efeito suspensivo, e uma vez arrazoados pelo 
+recorrido os autos do traslado, os originais baixarão à primeira instância para a execução da sentença". (...) A Lei 
+de Execução Penal condicionou a execução da pena privativa de liberdade ao trânsito em julgado da sentença 
+condenatória. A Constituição do Brasil de 1988 definiu, em seu art. 5º, inciso LVII, que "ninguém será considerado 
+culpado até o trânsito em julgado de sentença penal condenatória". 2. Daí que os preceitos veiculados pela Lei n. 
+7.210/84, além de adequados à ordem constitucional vigente, sobrepõem-se, temporal e materialmente, ao 
+disposto no art. 637 do CPP. 3. A prisão antes do trânsito em julgado da condenação somente pode ser decretada 
+a título cautelar. 4. A ampla defesa, não se a pode visualizar de modo restrito. Engloba todas as fases processuais, 
+inclusive as recursais de natureza extraordinária. Por isso a execução da sentença após o julgamento do recurso 
+de apelação significa, também, restrição do direito de defesa, caracterizando desequilíbrio entre a pretensão 
+estatal de aplicar a pena e o direito, do acusado, de elidir essa pretensão. (STF, Pleno, HC 84.078, Rel. Min. Eros 
+Grau, j. 05/02/2009). 
+ 
+• 
+Posteriormente, no HC 126.292 (17/02/2016), o STF entendeu que seria cabível a execução provisória da 
+pena quando houvesse o esgotamento do feito no segundo grau de jurisdição, independentemente do 
+trânsito em julgado da sentença. 
+Essa orientação foi reafirmada no ARE 964.246. 
+✓ Argumentos: 
+- Recurso extraordinário não tem efeito suspensivo; 
+- Em nenhum outro país se condiciona a execução de uma pena a um referendo do STF; 
+- Recurso extraordinário não devolve ao Tribunal a matéria de fato. 
+ 
+• 
+Em 2019, no julgamento das ADC’s 43, 44 e 54 (07/11/2019), o STF entendeu que haveria necessidade do 
+trânsito em julgado de sentença penal condenatória para considerar o indivíduo como culpado.  
+Essa é a atual orientação do STF. 
+ 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+STF (ADC’s 43, 44 e 54)  
+- o Supremo Tribunal Federal voltou a apreciar a matéria em novembro de 2019. Porém, dessa vez, e novamente 
+por maioria (6 a 5), julgou procedentes pedidos formulados nas Ações Declaratórias de Constitucionalidade 43/DF, 
+44/DF e 54 (Rel. Min. Marco Aurélio, j. 07/11/2019) para assentar a constitucionalidade do art. 283 do CPP, que 
+condiciona o início do cumprimento da pena ao trânsito em julgado do título condenatório. Como consequência, 
+determinou a suspensão imediata de toda e qualquer execução provisória de pena cuja decisão a encerrá-la ainda 
+não tivesse transitado em julgado. Desse modo, determinou a libertação daqueles que tenham sido presos, ante 
+exame de apelação, reservando-se o recolhimento aos casos verdadeiramente enquadráveis no art. 312 do CPP, 
+sem prejuízo, ademais, de implementação das cautelares diversas da prisão. Prevaleceu o voto do Min. Marco 
+Aurélio (Relator), que foi acompanhado pelos ministros Rosa Weber, Ricardo Lewandowski, Gilmar Mendes, Celso 
+de Mello e Dias Toffoli. 
+ 
+Bloco 4 
+ 
+f) Execução provisória no caso de condenação pelo Júri, independentemente do total da pena aplicada; 
+ 
+Tese de Repercussão Geral fixada no tema n. 1.068 (j. 12.09.2024): “A soberania dos veredictos do Tribunal do 
+Júri autoriza a imediata execução de condenação imposta pelo corpo de jurados, independentemente do total da 
+pena aplicada”.  
+ 
+https://www.youtube.com/watch?v=RDoc7qt86qc 
+ 
+g) (Des) necessidade do trânsito em julgado para fins de execução da pena restritiva de direitos. 
+Súmula n. 643 do STJ: “A execução da pena restritiva de direitos depende do trânsito em julgado da condenação”. 
+ 
+Atualmente, com o entendimento do STF exarado nas ADC’s 43, 44 e 54, há necessidade do trânsito em julgado 
+e, portanto, isso é válido para pena privativa der liberdade e para pena restritiva de direitos. 
+ 
+h. (Des) necessidade do trânsito em julgado de sentença penal condenatória para fins de reconhecimento, no 
+âmbito administrativo carcerário, de falta grave decorrente do cometimento de fato definido como crime 
+doloso.  
+ 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+A lei de execução penal prevê que a prática de fato previsto como crime doloso constitui falta grave. Veja abaixo: 
+ 
+LEP, art. 52: “A prática de fato previsto como crime doloso constitui falta grave e, quando ocasionar subversão da 
+ordem ou disciplina internas, sujeitará o preso provisório, ou condenado, nacional ou estrangeiro, sem prejuízo 
+da sanção penal, ao regime disciplinar diferenciado, com as seguintes características: 
+(...)” 
+ 
+Súmula n. 526 do STJ: “O reconhecimento de falta grave decorrente do cometimento de fato definido como crime 
+doloso no cumprimento da pena prescinde do trânsito em julgado de sentença penal condenatória no processo 
+penal instaurado para apuração do fato”.   
+ 
+Tese de Repercussão Geral fixada no tema n. 758: “O reconhecimento de falta grave consistente na prática de 
+fato definido como crime doloso no curso da execução penal dispensa o trânsito em julgado da condenação 
+criminal no juízo do conhecimento, desde que a apuração do ilícito disciplinar ocorra com observância do devido 
+processo legal, do contraditório e da ampla defesa, podendo a instrução em sede executiva ser suprida por 
+sentença criminal condenatória que verse sobre a materialidade, a autoria e as circunstâncias do crime 
+correspondente à falta grave”  
+ 
+4. Princípio do contraditório 
+ 
+O princípio em comento está previsto no art. 5º, LV, CF: 
+CF, art. 5º. “(...) LV: “aos litigantes, em processo judicial ou administrativo, e aos acusados em geral são 
+assegurados o contraditório e ampla defesa, com os meios e recursos a ela inerentes.” 
+ 
+4.1. Conceito 
+ 
+Ao estudar as lições do professor Joaquim Canuto Mendes de Almeida, é possível perceber que a ideia inicial do 
+princípio do contraditório era composta por uma ciência bilateral dos atos do processo + possibilidade de reação. 
+ 
+Em síntese: 
+1. Informação/Ciência (não é possível levar um processo adiante sem que as partes tenham ciência dos atos 
+praticados pelo juiz – Nessa toada, surgem os atos de comunicação); e 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+2. Direito à reação. 
+ 
+Consiste na ciência bilateral dos atos ou termos do processo e a possibilidade de contrariá-. Eis o motivo pelo qual 
+se vale a doutrina da expressão “audiência bilateral”, consubstanciada pela expressão em latim audiatur et altera 
+pars (seja ouvida também a parte adversa).  
+ 
+Obs.: O professor destaca que, na concepção original do contraditório, havia a necessidade de ciência bilateral 
+somada a uma possibilidade de reação. Entretanto, atualmente, sobretudo em sede processual penal, há a ideia 
+de que a reação não deve ser apenas possível, mas sim efetiva. Isso ocorre porque, no processo penal, há 
+interesses indisponíveis (pretensão punitiva do Estado e liberdade de locomoção do indivíduo). Desse modo, não 
+é possível se contentar com a mera possibilidade de reação. 
+ 
+4.2. Elementos. 
+a) direito à informação -  Neste ponto, reside a importância da comunicação de atos processuais. 
+b) direito de participação – (efetiva)  
+O contraditório seria, assim, a necessária informação às partes e a possível reação a atos desfavoráveis. 
+ 
+Súmula 707 do Supremo Tribunal Federal: “Constitui nulidade a falta de intimação do denunciado para oferecer 
+contrarrazões ao recurso interposto da rejeição da denúncia, não a suprindo a nomeação de defensor dativo.” 
+ 
+Exemplificando a questão tratada na súmula: 
+✓ Imagine que um promotor de justiça ofereça uma denúncia. Rejeitada a denúncia, a acusação pode 
+interpor um RESE (art. 581, I, CPP). Interposto o recurso em sentido estrito, ele não pode ir para o tribunal 
+sem que a parte contrária tenha a oportunidade de oferecer contrarrazões.  
+ 
+4.3. Contraditório efetivo e equilibrado.  
+A mera possibilidade de reação não atende os interesses do acusado. À luz do princípio da isonomia, é necessário 
+buscar a igualdade substancial (paridade de armas). 
+ 
+ 
+4.4. Contraditório para a prova (contraditório real) e contraditório sobre a prova (diferido).  
+A contraditório real demanda que as partes atuem na própria formação do elemento de prova (é a regra).  
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+Exemplo: oitiva de testemunha é feita em contraditório real. 
+ 
+Entretanto, em algumas situações excepcionais, o contraditório poderá ser diferido. Neste caso, o contraditório 
+será exercido após a formação da prova.  
+ 
+Bloco 5 
+ 
+5. Princípio da ampla defesa 
+Este princípio também está previsto no art. 5º, LV, CF: 
+ 
+CF, art. 5º, LV: “aos litigantes, em processo judicial ou administrativo, e aos acusados em geral são assegurados o 
+contraditório e ampla defesa, com os meios e recursos a ela inerentes.” 
+ 
+A ampla defesa subdivide-se em duas: 
+a) Defesa técnica (defesa processual/específica) – é aquela exercida por profissional da advocacia; e 
+b) Autodefesa (defesa material/genérica) – é aquela exercida pelo próprio acusado.  
+ 
+5.1. Defesa técnica (processual ou específica). 
+É também chamada de processual ou específica. É aquela exercida por um profissional da advocacia e 
+regularmente inscrito nos quadros da OAB. 
+ 
+✓ A defesa técnica não pode ser feita por promotores/juízes. Eles são impedidos de exercer a advocacia. 
+✓ A defesa técnica é irrenunciável. Sobre o assunto, há o disposto no art. 261, CPP: 
+ 
+CPP, art. 261: “Nenhum acusado, ainda que ausente ou foragido, será processado ou julgado sem defensor. 
+Parágrafo único. A defesa técnica, quando realizada por defensor público ou dativo, será sempre exercida através 
+de manifestação fundamentada. (Incluído pela Lei nº 10.792, de 1º.12.2003)” 
+ 
+✓ A consequência da ausência de defesa técnica é a nulidade absoluta do processo (o prejuízo é presumido e, 
+em regra, essa nulidade pode ser arguida a qualquer momento). 
+ 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+Súmula 523 do STF: “No processo penal, a falta da defesa constitui nulidade absoluta, mas a sua deficiência só o 
+anulará se houver prova de prejuízo para o réu”. 
+ 
+ Caráter irrenunciável da defesa técnica 
+ 
+Súmula n. 708 do Supremo: “É nulo o julgamento da apelação se, após a manifestação nos autos da renúncia do 
+único defensor, o réu não foi previamente intimado para constituir outro”.  
+ 
+O professor explica que, quando uma apelação é levada a julgamento perante os tribunais, esse julgamento pode 
+demorar anos. Nesse período, muitas vezes, o defensor pode renunciar (por ter passado em um concurso, por 
+exemplo). Assim sendo, se ele for o único defensor e a apelação for julgada sem que haja outro defensor técnico 
+constituído, haverá nulidade. 
+ 
+ Direito de escolha do defensor pelo próprio acusado. 
+A escolha do defensor envolve uma relação de confiança e, portanto, o defensor deve ser escolhido pelo próprio 
+acusado. 
+✓ O juiz somente pode nomear defensor diante da inércia do acusado. 
+Exemplo: “A” tem advogado constituído. Ele compareceu à audiência, participou do interrogatório, mas, 
+em determinado momento, ele desapareceu. Neste caso, o juiz não pode mandar os autos para a 
+defensoria pública de plano, pois o advogado tem direito de constituir novo advogado. 
+O juiz deve intimar pessoalmente o advogado para constituir novo defensor e, em caso de inércia, os 
+autos devem ser remetidos para a defensoria pública. 
+✓ A nomeação imediata de defensor dativo viola o direito de escolha do próprio defensor. 
+ 
+Súmula 707 do Supremo Tribunal Federal: “Constitui nulidade a falta de intimação do denunciado para oferecer 
+contrarrazões ao recurso interposto da rejeição da denúncia, não a suprindo a nomeação de defensor dativo.” 
+ 
+Sobre o direito de o acusado escolher o próprio defensor, a jurisprudência do STJ é bastante didática: 
+ 
+STJ: “(...) A escolha de defensor, de fato, é um direito inafastável do réu, porquanto deve haver uma relação de 
+confiança entre ele e o seu patrono. Assim, é de rigor que uma vez verificada a ausência de defesa técnica a 
+amparar o acusado, por qualquer motivo que se tenha dado, deve-se conceder prazo para que o réu indique outro 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+profissional de sua confiança, ainda que revel, para só então, caso permaneça inerte, nomear-lhe defensor dativo. 
+Habeas Corpus concedido, nos termos do parecer ministerial, para anular o feito a partir da decisão que nomeou 
+o defensor dativo, a fim de que seja oportunizado ao réu a indicação de advogado de sua confiança, mantido 
+paciente na situação processual em que se encontra”. (STJ, 5ª Turma, HC 162.785/AC, Rel. Min. Napoleão Nunes 
+Maia Filho, j. 13/04/2010, DJe 03/05/2010). Na mesma linha: STJ, 5ª Turma, HC 132.108/PA, Rel. Min. Laurita Vaz, 
+j. 16/12/2010, DJe 07/02/2011. 
+ 
+CPP, art. 265. O defensor não poderá abandonar o processo sem justo motivo, previamente comunicado ao juiz, 
+sob pena de responder por infração disciplinar perante o órgão correicional competente. (Redação dada pela Lei 
+n. 14.752, de 2023). 
+(...) 
+§3º Em caso de abandono do processo pelo defensor, o acusado será intimado para constituir novo defensor, se 
+assim o quiser, e, na hipótese de não ser localizado, deverá ser nomeado advogado dativo para a sua defesa. 
+(Incluído pela Lei n. 14.752, de 2023) 
+ 
+ (Im) possibilidade de o acusado exercer a sua própria defesa técnica 
+É possível que o acusado exerça a sua própria defesa técnica, desde que ele seja profissional da advocacia. Entretanto, 
+o professor destaca que isso nem sempre é aconselhável. 
+ 
+Obs.: Os membros do MP e da magistratura não podem exercer a advocacia e, portanto, não podem exercer sequer 
+a defesa técnica deles mesmos. 
+ 
+STF: “(...)Nas ações penais originárias, a defesa preliminar (L. 8.038/90, art. 4º), é atividade privativa dos advogados. 
+Os membros do Ministério Público estão impedidos de exercer advocacia, mesmo em causa própria. São atividades 
+incompatíveis (L. 8.906/94, art. 28). Nulidade decretada”. (STF, 2ª Turma, HC 76.671/RJ, Rel. Min. Nelson Jobim, j. 
+09/06/1998, DJ 10/08/2000). 
+ 
+ Patrocínio da defesa técnica de dois ou mais acusados pelo mesmo defensor. 
+É possível que um mesmo advogado realize a defesa técnica de dois ou mais acusados, desde que não haja a 
+colidência das teses. 
+Um mesmo advogado não pode defender dois ou mais acusados se as teses forem colidentes. Assim, em um caso 
+concreto em que isso possa ocorrer, o juiz precisa intervir para evitar que haja prejuízo aos acusados. 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+STJ: “(...) Hipótese em que o paciente e seu filho foram acusados de tráfico de drogas, sendo que o filho imputava 
+a responsabilidade penal a seu pai e ambos foram patrocinados pelo mesmo advogado. O defensor apresentou 
+alegações finais defendendo apenas o filho e acusando o pai. Havendo teses defensivas conflitantes, fica clara a 
+impossibilidade de que pai e filho fossem patrocinados pelo mesmo advogado. É evidente, assim, o conflito de 
+interesses e a colidência de defesa, que provocou prejuízo ao paciente, haja vista a condenação à reprimenda de 
+12 (doze) anos de reclusão. Ordem concedida para anular o feito, apenas com relação ao paciente, a partir das 
+alegação (sic) preliminares, inclusive”. (STJ, 6ª Turma, HC 86.392/PA, Rel. Min. Maria Thereza de Assis Moura, j. 
+25/05/2010, Dje 21/06/2010). 
+ 
+5.2. Autodefesa (material ou genérica) 
+É aquela exercida pelo próprio acusado.  
+Neste caso, o acusado pode optar pelo não exercício dessa defesa.  
+ 
+Segundo a doutrina, a autodefesa desdobra-se em três: 
+a) Direito de audiência; 
+b) Direito de presença; e  
+c) Capacidade postulatória autônoma do acusado. 
+ 
+a) Direito de audiência: é o direito que o acusado tem de ser ouvido pelo juiz.  
+ 
+✓ Natureza jurídica do interrogatório: trata-se de um meio de defesa. 
+✓ Obs.: O interrogatório está inserido no capítulo que versa sobre os meios de prova. Entretanto, não é 
+correto alegar que o interrogatório é meio de prova, pois, se assim o fosse, o acusado seria obrigado a 
+responder às perguntas que lhe são formuladas. Assim sendo, atualmente, prevalece o entendimento de 
+que o interrogatório é meio de defesa.  
+ 
+STF: “(...) O INTERROGATÓRIO JUDICIAL COMO MEIO DE DEFESA DO RÉU. Em sede de persecução penal, o 
+interrogatório judicial, notadamente após o advento da Lei nº 10.792/2003, qualifica-se como ato de defesa do 
+réu, que, além de não ser obrigado a responder a qualquer indagação feita pelo magistrado processante, também 
+não pode sofrer qualquer restrição em sua esfera jurídica em virtude do exercício, sempre legítimo, dessa especial 
+prerrogativa (...)” (STF, 2ª Turma, HC 94.016/SP, Rel. Min. Celso de Mello, j. 16/09/2008, Dje 38 26/02/2009).  
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+b) Direito de presença: é o direito que o acusado possui de acompanhar os atos da instrução probatória ao lado 
+de seu defensor. 
+✓ O acusado tem o direito de estar presente de modo que possa auxiliar o seu defensor, pois o acusado é 
+quem melhor detém conhecimento sobre os fatos.  
+✓ O direito de presença pode ser exercido de maneira real/direta ou de maneira remota. 
+✓ O direito de presença não tem natureza absoluta.  
+ 
+ Natureza relativa do direito de presença. 
+Atenção: o direito de presença pode sofrer restrições, pois nenhum direito é absoluto. 
+Exemplo disso é quando a presença do acusado representa um constrangimento à testemunha ou ao ofendido. 
+Neste caso, o acusado sai do recinto, mas o seu defensor permanece. 
+O assunto foi disciplinado no art. 217, CPP: 
+ 
+CPP, art. 217: “Se o juiz verificar que a presença do réu poderá causar humilhação, temor, ou sério 
+constrangimento à testemunha ou ao ofendido, de modo que prejudique a verdade do depoimento, fará a 
+inquirição por videoconferência e, somente na impossibilidade dessa forma, determinará a retirada do réu, 
+prosseguindo na inquirição, com a presença do seu defensor. (Redação dada pela Lei nº 11.690, de 2008) 
+Parágrafo único. A adoção de qualquer das medidas previstas no caput deste artigo deverá constar do termo, 
+assim como os motivos que a determinaram. (Incluído pela Lei nº 11.690, de 2008)” 
+ 
+Obs.: A depender do caso concreto, se o juiz verificar que há um constrangimento à testemunha ou ao ofendido, 
+o acusado será ouvido por videoconferência. Caso isso não seja possível, o juiz determinará a retirada do acusado 
+da sala de audiências. 
+ 
+STF: “(...) Revela-se lícita a retirada dos acusados da sala de audiências, se as testemunhas de acusação 
+demonstram temor e receio em depor na presença dos réus. Se o patrono do paciente não apresentou nenhuma 
+irresignação quanto aos termos da assentada, havendo assinado e concordado com seu conteúdo, resulta 
+preclusa a argüição de qualquer vício a macular o ato de ouvida das testemunhas de acusação. Ordem denegada”. 
+(STF, 1ª Turma, HC 86.572/PE, Rel. Min. Carlos Britto, j. 06/12/2005, DJ 30/03/2008). 
+ 
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+ (Des) necessidade de deslocamento de acusado preso para oitiva de testemunhas perante o juízo 
+deprecado. 
+Atualmente, os Tribunais Superiores entendem que o direito de presença deve ser respeitado, mas pode ser 
+realizado de maneira remota (videoconferência). 
+Além disso, há entendimento de que, se esse direito não for respeitado, a nulidade será relativa, ou seja, deve 
+haver a prova de prejuízo. 
+ 
+STF: “(...) A alegação de necessidade da presença do réu em audiências deprecadas, estando ele preso, configura 
+nulidade relativa, devendo-se, comprovar a oportuna requisição e também a presença de efetivo prejuízo à 
+defesa. O pedido, no caso, foi indeferido motivadamente pelo juiz de primeiro grau, diante das peculiaridades do 
+caso concreto, em especial diante da periculosidade do réu, e da ausência de efetivo prejuízo. Ordem denegada”. 
+(STF, 1ª Turma, HC 100.382/PR, Rel. Min. Ricardo Lewandowski, j. 08/06/2010, Dje 164 02/09/2010). 
+ 
+Tese de Repercussão Geral fixada no tema n. 240: “Inexiste nulidade pela ausência, em oitiva de testemunha por 
+carta precatória, de réu preso que não manifestou expressamente intenção de participar da audiência”  
+ 
+c) Capacidade postulatória autônoma. 
+Ainda que o acusado não seja profissional da advocacia, o acusado pode praticar certos atos postulatórios. 
+Como, no processo penal, estamos lidando com um bem de natureza indisponível (liberdade de locomoção), o 
+ordenamento jurídico dá ao acusado a possibilidade de praticar atos postulatórios, mesmo que ele não seja 
+advogado. 
+ 
+Os atos postulatórios que podem ser praticados pelo acusado de forma autônoma são: 
+• 
+Interposição de alguns recursos; 
+• 
+Impetração habeas corpus e revisão criminal. 
+ 
+5.3. Ampla defesa no processo administrativo disciplinar 
+A ampla defesa, no processo administrativo disciplinar, é obrigatória. 
+ 
+Questão: É obrigatória a presença de advogado? Não. 
+Sobre o assunto, é necessário ter cuidado com a Súmula 343, STJ, que preceitua: 
+
+ 
+ 
+20 
+www.g7juridico.com.br 
+Súmula n. 343 do STJ: “É obrigatória a assistência de advogado em todas as fases do processo administrativo 
+disciplinar, de forma a assegurar a garantia constitucional do contraditório”. (Cancelada em 3 de maio de 2021) 
+ 
+A posição do STF não é a mesma da Súmula 343 do STJ. A Súmula Vinculante 5 diz: 
+Súmula vinculante nº 5: “A falta de defesa técnica por advogado no processo administrativo disciplinar não ofende 
+a constituição”. 
+ 
+Atenção: na visão do STF, a ampla defesa é obrigatória no processo administrativo disciplinar, mas não é 
+necessário advogado. 
+ 
+6.4. Ampla defesa na execução penal 
+Na execução penal, a ampla defesa e a presença de defensor são obrigatórias. 
+ 
+✓ Atenção: a Súmula Vinculante n. 5 não é aplicável à execução penal, pois, neste caso, há interesses 
+indisponíveis em jogo, principalmente, a liberdade de locomoção. 
+ 
+Súmula n. 533 do STJ: “Para o reconhecimento da prática de falta disciplinar no âmbito da execução penal, é 
+imprescindível a instauração de procedimento administrativo pelo diretor do estabelecimento prisional, 
+assegurado o direito de defesa, a ser realizado por advogado constituído ou defensor público nomeado”.  
+ 
+Obs.: o aluno deve tomar cuidado para não confundir o disposto na Súmula Vinculante 5 (restrita a processos 
+administrativos) com a execução penal quando da instauração de procedimento administrativo para apurar, por 
+exemplo, uma falta disciplinar. Neste último caso, é necessário respeitar a ampla defesa e garantir o direito de o 
+acusado ter um advogado constituído ou um defensor público nomeado.  
+ 
+“Sem embargo dos dizeres da súmula n. 533 do STJ, parte da doutrina sempre sustentou que a omissão na 
+instauração do procedimento administrativo disciplinar poderia ser suprida pela posterior realização de audiência 
+judicial de oitiva do apenado para justificativa da falta praticada, com a devida assistência de advogado, 
+garantindo-se, assim, o exercício do contraditório e da ampla defesa. Em um sistema congestionado como o da 
+Execução Penal, qualquer atividade redundante ou puramente formal significa desvio de recursos humanos da 
+atividade principal do Juízo, inclusive e notadamente a de assegurar os benefícios legais para que ninguém 
+permaneça no cárcere por período superior à condenação. Com base nesses argumentos, o Plenário do Supremo 
+
+ 
+ 
+21 
+www.g7juridico.com.br 
+deu provimento ao RE 972.598/RS (Rel. Min. Roberto Barroso, j. 04.05.2020, DJe 06.08.2020), com a fixação da 
+seguinte tese: “A oitiva do condenado pelo Juízo da Execução Penal, em audiência de justificação realizada na 
+presença do defensor e do Ministério Público, afasta a necessidade de prévio Procedimento Administrativo 
+Disciplinar (PAD), assim como supre eventual ausência ou insuficiência de defesa técnica no PAD instaurado para 
+apurar a prática de falta grave durante o cumprimento da pena”. Fundado nesta recente orientação do Supremo, 
+o STJ também passou a proferir decisões no sentido de que a Súmula n. 533 do STJ deve ser relativizada, sobretudo 
+em casos em que o reeducando praticar a falta grave fora do estabelecimento prisional e não for realizado o PAD, 
+porém tiver sido efetuada audiência de justificação, garantindo ao sentenciado o direito ao contraditório e à 
+ampla defesa, pois, dessa forma, a ausência de realização do PAD não causaria prejuízo à defesa do apenado. 
+Nesse contexto: STJ, 5ª Turma, HC 577.233/PR, Rel. Min. Reynaldo Soares da Fonseca, j. 18.08.2020.” 
+ 
+✓ No caso da transferência de presos para presídios federais, em regra, há a necessidade de contraditório 
+prévio. Entretanto, em casos excepcionais, pode haver a transferência do preso sem contraditório prévio. 
+Neste caso, o contraditório será diferido. 
+ 
+Súmula n. 639 do STJ: “Não fere o contraditório e o devido processo decisão que, sem ouvida prévia da defesa, 
+determine transferência ou permanência de custodiado em estabelecimento penitenciário federal”.  
+ 
+MP/SC 2023 (CESPE/CEBRASPE) - Ana, advogada, foi denunciada pela prática de tentativa de homicídio qualificado 
+por motivo torpe contra o marido. Por não ter sido encontrada nos endereços fornecidos, foi citada por edital. O 
+advogado de Ana apresentou defesa.  A partir dessa situação hipotética, julgue os itens seguintes.  
+110. Ana poderá optar por fazer sua própria defesa técnica na ação penal.  
+111. O marido de Ana poderá habilitar-se como assistente de acusação para apelar da sentença do plenário do 
+júri, sem efeito suspensivo, ainda que o Ministério Público não recorra.  
+112. O juiz deverá determinar a produção antecipada de provas, após suspender o processo e o curso do prazo 
+prescricional, até que Ana seja localizada.  
+113. Caso se constate que um dos jurados foi colega de faculdade de Ana, ficará configurado impedimento legal, 
+o que implicará a nulidade do julgamento.  
+114. Caso se verifique, em laudo apresentado na resposta à acusação, que Ana é inimputável, caberá ao juiz 
+absolver sumariamente a ré.  
+ 
+GABARITO: 
+
+ 
+ 
+22 
+www.g7juridico.com.br 
+110. C 
+111. C 
+112. E 
+113. E 
+114. E 
+ 

@@ -1,0 +1,923 @@
+DIREITO PROCESSUAL PENAL – RENATO BRASILEIRO DE LIMA
+Aula 08
+
+www.g7juridico.com.br
+AÇÃO PENAL
+
+www.g7juridico.com.br
+1. Direito de ação penal.
+
+www.g7juridico.com.br
+Conceito: é o direito que a parte acusadora – 
+Ministério Público ou ofendido (querelante) – 
+tem de pedir ao Estado-Juiz a aplicação do 
+direito penal objetivo ao caso concreto por 
+meio do devido processo legal. 
+
+www.g7juridico.com.br
+Fundamento constitucional:
+CF/88
+Art. 5º (...)
+(...)
+XXXV - a lei não excluirá da apreciação do 
+Poder Judiciário lesão ou ameaça a direito;
+
+www.g7juridico.com.br
+2. CONDIÇÕES DA AÇÃO PENAL.
+
+www.g7juridico.com.br
+- “Condição da ação” é uma categoria criada pela 
+Teoria Geral do Processo com o objetivo de 
+identificar uma determinada espécie de questão 
+submetida à cognição judicial. Funciona como 
+uma questão relacionada a um dos elementos da 
+ação (partes, pedido e causa de pedir), que 
+estaria em uma zona intermediária entre as 
+questões 
+de 
+mérito 
+e 
+as 
+questões 
+de 
+admissibilidade.  
+
+www.g7juridico.com.br
+- Novo CPC: fim da categoria “condição da 
+ação” ???
+
+www.g7juridico.com.br
+ANTIGO CPC
+Art. 
+267. 
+Extingue-se 
+o 
+processo, 
+sem 
+resolução de mérito:
+(...)
+Vl - quando não concorrer qualquer das 
+condições da ação, como a possibilidade 
+jurídica, a legitimidade das partes e o interesse 
+processual;
+
+www.g7juridico.com.br
+NOVO CPC
+Art. 485. O juiz não resolverá o mérito quando: 
+(...)
+VI – verificar ausência de legitimidade ou de 
+interesse processual; 
+(...)
+§ 3º O juiz conhecerá de ofício da matéria constante 
+dos incisos IV, V, VI e IX, em qualquer tempo e grau 
+de jurisdição, enquanto não ocorrer o trânsito em 
+julgado. 
+
+www.g7juridico.com.br
+NOVO CPC
+Art. 17. Para postular em juízo é necessário ter 
+interesse e legitimidade. 
+
+www.g7juridico.com.br
+NOVO CPC
+Art. 337. Incumbe ao réu, antes de discutir o 
+mérito, alegar: 
+(...)
+XI – ausência de legitimidade ou de interesse 
+processual; 
+
+www.g7juridico.com.br
+CPP
+Art. 395.  A denúncia ou queixa será rejeitada 
+quando:
+(...)
+II - faltar pressuposto processual ou condição 
+para o exercício da ação penal; ou  (Incluído 
+pela Lei nº 11.719, de 2008).
+
+www.g7juridico.com.br
+2.1. Espécies de Condições da Ação Penal.
+
+www.g7juridico.com.br
+a) Genéricas;
+b)Específicas (condições de procedibilidade);
+
+www.g7juridico.com.br
+2.2. Consequências da Ausência de uma 
+Condição da Ação.
+
+www.g7juridico.com.br
+a) Por ocasião do juízo de admissibilidade da 
+peça acusatória:
+
+www.g7juridico.com.br
+CPP
+Art. 395.  A denúncia ou queixa será rejeitada 
+quando:
+(...)
+II - faltar pressuposto processual ou condição 
+para o exercício da ação penal; ou  (Incluído 
+pela Lei nº 11.719, de 2008).
+
+www.g7juridico.com.br
+b) Verificada durante o curso do processo:
+
+www.g7juridico.com.br
+CPP
+Art. 564.  A nulidade ocorrerá nos seguintes 
+casos:
+(...)
+II - por ilegitimidade de parte;
+
+www.g7juridico.com.br
+ANTIGO CPC
+Art. 
+267. 
+Extingue-se 
+o 
+processo, 
+sem 
+resolução de mérito:
+(...)
+Vl - quando não concorrer qualquer das 
+condições da ação, como a possibilidade 
+jurídica, a legitimidade das partes e o interesse 
+processual;
+
+www.g7juridico.com.br
+NOVO CPC
+Art. 485. O juiz não resolverá o mérito quando: 
+(...)
+VI – verificar ausência de legitimidade ou de 
+interesse processual; 
+(...)
+§ 3º O juiz conhecerá de ofício da matéria constante 
+dos incisos IV, V, VI e IX, em qualquer tempo e grau 
+de jurisdição, enquanto não ocorrer o trânsito em 
+julgado. 
+
+www.g7juridico.com.br
+STJ: “(...) O fato de a denúncia já ter sido recebida não 
+impede o Juízo de primeiro grau de, logo após o 
+oferecimento da resposta do acusado, prevista nos arts. 
+396 e 396-A do Código de Processo Penal, reconsiderar a 
+anterior decisão e rejeitar a peça acusatória, ao constatar 
+a presença de uma das hipóteses elencadas nos incisos 
+do art. 395 do Código de Processo Penal, suscitada pela 
+defesa. As matérias numeradas no art. 395 do Código de 
+Processo Penal dizem respeito a condições da ação e 
+pressupostos processuais, cuja aferição não está sujeita 
+à preclusão (art. 267, § 3º, do CPC, c/c o art. 3º do CPP). 
+(...)
+
+www.g7juridico.com.br
+(...) Hipótese concreta em que, após o recebimento da 
+denúncia, o Juízo de primeiro grau, ao analisar a resposta 
+preliminar do acusado, reconheceu a ausência de justa 
+causa para a ação penal, em razão da ilicitude da prova 
+que lhe dera suporte. (...) Recurso especial parcialmente 
+conhecido e, nessa parte, improvido”. (STJ, 6ª Turma, 
+Resp 1.318.180/DF, Rel. Min. Sebastião Reis Júnior, j. 
+16/05/2013, Dje 29/05/2013). 
+
+www.g7juridico.com.br
+3. CONDIÇÕES GENÉRICAS DA AÇÃO PENAL.
+3.1. Possibilidade jurídica do pedido.
+
+www.g7juridico.com.br
+CC/02
+Art. 814. As dívidas de jogo ou de aposta não 
+obrigam a pagamento; mas não se pode 
+recobrar a quantia, que voluntariamente se 
+pagou, salvo se foi ganha por dolo, ou se o 
+perdente é menor ou interdito.
+
+www.g7juridico.com.br
+NOVO CPC
+Art. 485. O juiz não resolverá o mérito quando: 
+(...)
+VI – verificar ausência de legitimidade ou de 
+interesse processual; 
+(...)
+§ 3º O juiz conhecerá de ofício da matéria constante 
+dos incisos IV, V, VI e IX, em qualquer tempo e grau 
+de jurisdição, enquanto não ocorrer o trânsito em 
+julgado. 
+
+www.g7juridico.com.br
+NOVO CPC
+Art. 332. 
+Nas causas que dispensem a fase instrutória, o juiz, 
+independentemente 
+da 
+citação 
+do 
+réu, 
+julgará 
+liminarmente 
+improcedente o pedido que contrariar:
+I - enunciado de súmula do Supremo Tribunal Federal ou do Superior 
+Tribunal de Justiça;
+II - acórdão proferido pelo Supremo Tribunal Federal ou pelo Superior 
+Tribunal de Justiça em julgamento de recursos repetitivos;
+III - entendimento firmado em incidente de resolução de demandas 
+repetitivas ou de assunção de competência;
+IV - enunciado de súmula de tribunal de justiça sobre direito local.
+§ 1o O juiz também poderá julgar liminarmente improcedente o pedido 
+se verificar, desde logo, a ocorrência de decadência ou de prescrição.
+
+www.g7juridico.com.br
+- Obs. 1: a improcedência liminar do pedido é a decisão 
+jurisdicional que, antes da citação do demandado, julga 
+improcedente o pedido formulado pelo demandante. É decisão 
+de mérito, definitiva, apta a produzir coisa julgada formal e 
+material. Funciona como técnica de aceleração do processo, ou 
+seja, em situações de manifesta improcedência do pedido, o 
+legislador dispensa a citação do demandado, autorizando que se 
+profira um julgamento a ele favorável. Não há, portanto, qualquer 
+violação ao contraditório, tendo em vista que se trata de um 
+julgamento de improcedência. O demandado não precisa ser 
+ouvido para sair vitorioso. Não há qualquer prejuízo para o réu 
+decorrente da prolação de uma decisão que lhe favorece. 
+
+www.g7juridico.com.br
+CPP
+Art. 397.  Após o cumprimento do disposto no art. 396-
+A, e parágrafos, deste Código, o juiz deverá absolver 
+sumariamente o acusado quando verificar: (Redação 
+dada pela Lei nº 11.719, de 2008).
+I - a existência manifesta de causa excludente da 
+ilicitude do fato; (Incluído pela Lei nº 11.719, de 2008).
+II - a existência manifesta de causa excludente da 
+culpabilidade 
+do 
+agente, 
+salvo 
+inimputabilidade; 
+(Incluído pela Lei nº 11.719, de 2008).
+(...)
+
+www.g7juridico.com.br
+Art. 397.
+(...)
+III - que o fato narrado evidentemente não constitui 
+crime; ou (Incluído pela Lei nº 11.719, de 2008).
+IV - extinta a punibilidade do agente. (Incluído pela Lei 
+nº 11.719, de 2008).
+
+www.g7juridico.com.br
+3.2. Legitimidade para Agir (“legitimatio ad 
+causam”).
+
+www.g7juridico.com.br
+3.2.1. 
+Legitimidade 
+ad 
+causam 
+ativa 
+no 
+processo penal:
+
+www.g7juridico.com.br
+a)Ação penal pública:
+CF/88
+Art. 
+129. 
+São 
+funções 
+institucionais 
+do 
+Ministério Público:
+I - promover, privativamente, a ação penal 
+pública, na forma da lei;
+
+www.g7juridico.com.br
+b) Ação penal privada:
+
+www.g7juridico.com.br
+- Exemplos de ilegitimidade ad causam ativa 
+no processo penal: 
+
+www.g7juridico.com.br
+a) queixa-crime oferecida pela prática do crime 
+de calúnia praticada durante a propaganda 
+eleitoral;
+
+www.g7juridico.com.br
+CP
+Art. 138 - Caluniar alguém, imputando-lhe 
+falsamente fato definido como crime:
+Pena - detenção, de seis meses a dois anos, e 
+multa.
+§ 1º - Na mesma pena incorre quem, sabendo 
+falsa a imputação, a propala ou divulga.
+§ 2º - É punível a calúnia contra os mortos.
+
+www.g7juridico.com.br
+CE
+Art. 324. Caluniar alguém, na propaganda 
+eleitoral, 
+ou 
+visando 
+fins 
+de 
+propaganda, 
+imputando-lhe falsamente fato definido como 
+crime:
+Pena - detenção de seis meses a dois anos, e 
+pagamento de 10 a 40 dias-multa.
+§ 1° Nas mesmas penas incorre quem, 
+sabendo falsa a imputação, a propala ou divulga.
+
+www.g7juridico.com.br
+CE
+Art. 355. As infrações penais definidas neste 
+Código são de ação pública.
+
+www.g7juridico.com.br
+3.2.2. Legitimidade ad causam passiva no 
+processo penal:
+
+www.g7juridico.com.br
+STF: “(...) AÇÃO PENAL - LEGITIMIDADE PASSIVA - 
+IDENTIFICAÇÃO 
+DATILOSCOPICA 
+- 
+IMPRESSÕES 
+DIGITAIS DISCREPANTES. Exsurgindo descompasso 
+entre as impressões digitais constantes do boletim de 
+identificação criminal alusivo ao delito e as do acusado 
+via 
+denuncia, 
+impõe-se 
+a 
+conclusão 
+sobre 
+a 
+ilegitimidade passiva, declarando-se nulo o processo a 
+partir, inclusive, da peca primeira, ou seja, da 
+denuncia”. (STF, 2ª Turma, HC 72.451/SP, Rel. Min. 
+Marco Aurélio, j. 27/02/1996, DJ 19/04/1996).
+
+www.g7juridico.com.br
+3.2.3. Legitimidade ad causam ativa e passiva 
+da Pessoa Jurídica no Processo Penal e teoria 
+da dupla imputação.
+
+www.g7juridico.com.br
+CF/88
+Art. 225. 
+(...)
+§ 3º - As condutas e atividades consideradas 
+lesivas 
+ao 
+meio 
+ambiente 
+sujeitarão 
+os 
+infratores, pessoas físicas ou jurídicas, a 
+sanções 
+penais 
+e 
+administrativas, 
+independentemente da obrigação de reparar os 
+danos causados.
+
+www.g7juridico.com.br
+CF/88
+Art. 
+225. 
+Todos 
+têm 
+direito 
+ao 
+meio 
+ambiente 
+ecologicamente equilibrado, bem de uso comum do povo 
+e essencial à sadia qualidade de vida, impondo-se ao 
+Poder Público e à coletividade o dever de defendê-lo e 
+preservá-lo para as presentes e futuras gerações (...)
+§ 3º - As condutas e atividades consideradas lesivas ao 
+meio ambiente sujeitarão os infratores, pessoas físicas 
+ou jurídicas, a sanções penais e administrativas, 
+independentemente da obrigação de reparar os danos 
+causados.
+
+www.g7juridico.com.br
+STJ: “(...) Admite-se a responsabilidade penal da pessoa jurídica em 
+crimes ambientais desde que haja a imputação simultânea do ente 
+moral e da pessoa física que atua em seu nome ou em seu benefício, 
+uma vez que "não se pode compreender a responsabilização do ente 
+moral dissociada da atuação de uma pessoa física, que age com 
+elemento subjetivo próprio" cf. Resp nº 564960/SC, 5ª Turma, Rel. 
+Ministro Gilson Dipp, DJ de 13/06/2005 (Precedentes). No caso em 
+tela, o delito foi imputado tão-somente à pessoa jurídica, não 
+descrevendo a denúncia a participação de pessoa física que teria 
+atuado em seu nome ou proveito, inviabilizando, assim, a instauração 
+da persecutio criminis in iudicio (Precedentes)”. (STJ, 5ª Turma, RMS
+20.601/SP, Rel. Min. Felix Fischer, DJU 14/08/2006).
+
+www.g7juridico.com.br
+STF: a 1ª Turma concluiu ser perfeitamente 
+possível a condenação de pessoa jurídica pela 
+prática 
+de 
+crime 
+ambiental, 
+ainda 
+que 
+absolvidas as pessoas físicas ocupantess de 
+cargo de presidência ou de direção do órgão 
+responsável pela prática criminosa (1ª Turma, 
+RE 548.181/PR, Rel. Min. Rosa Weber, j. 
+06/08/2013).
+
+www.g7juridico.com.br
+STJ: “(...) Conforme orientação da 1ª Turma do STF, ‘O art. 225, § 3º, da 
+Constituição Federal não condiciona a responsabilização penal da 
+pessoa jurídica por crimes ambientais à simultânea persecução penal 
+da pessoa física em tese responsável no âmbito da empresa. A norma 
+constitucional não impõe a necessária dupla imputação.’ (RE 548181).  
+Tem-se, assim, que é possível a responsabilização penal da pessoa 
+jurídica 
+por 
+delitos 
+ambientais 
+independentemente 
+da 
+responsabilização concomitante da pessoa física que agia em seu 
+nome. Precedentes desta Corte. 3. A personalidade fictícia atribuída à 
+pessoa jurídica não pode servir de artifício para a prática de condutas 
+espúrias por parte das pessoas naturais responsáveis pela sua 
+condução. 4. Recurso ordinário a que se nega provimento”. (STJ, 5ª 
+Turma, RMS 39.173/BA, Rel. Min. Reynaldo Soares da 
+Fonseca, j. 06/08/2015, Dje 13/08/2015).
+
+www.g7juridico.com.br
+MP/RS 2023 - Assinale a alternativa correta. 
+(A) Nas infrações penais em que a pena mínima cominada for inferior a 4 
+(quatro) anos, praticadas sem violência ou grave ameaça, deverá o Ministério 
+Público propor acordo de não persecução penal, salvo quando ausente 
+confissão do investigado na fase policial.
+(B) Considera-se perempta a ação penal quando o Ministério Público deixa de 
+formular pedido de condenação em sua manifestação final. 
+(C) Nos casos de ação penal originariamente privada, movida contra vários 
+querelados, o perdão concedido a um deles a todos aproveitará, desde que 
+aceito por aquele expressamente perdoado.
+(D) Conforme o art. 366 do diploma processual, a ausência de citação pessoal 
+do réu determina a suspensão do processo e da prescrição pelo prazo máximo 
+em abstrato previsto para o delito no art. 109 do Código Penal. 
+(E) De acordo com entendimento dos Tribunais Superiores, a responsabilização 
+penal de pessoa jurídica independe da concomitante responsabilização da 
+pessoa física que agia em seu nome.
+
+www.g7juridico.com.br
+GABARITO: E
+
+www.g7juridico.com.br
+(PGR –PROCURADOR DA REPÚBLICA – 2015) NO QUE DIZ 
+RESPEITO A DENÚNCIAS NO PROCESSO PENAL:
+I - É entendimento atual no Supremo Tribunal Federal que, nos crimes 
+ambientais, para ser admitida a denuncia oferecida contra pessoa jurídica 
+não e essencial a concomitante imputação dos fatos correlatos as 
+pessoas físicas em tese responsáveis no âmbito da empresa.
+II - Praticado crime de sonegação fiscal previsto no art. 1°, III, da Lei n. 
+8.137/90 por "A", "B" e "C", no âmbito da empresa "X", da qual são todos 
+sócios administradores, em que estão presentes todos os demais 
+pressupostos processuais exigidos pelo art. 41, CPP, a eventual exclusão, 
+por ilegitimidade passiva, dos três administradores do polo passivo de 
+correlata execução fiscal no âmbito cível enseja reclamação no Supremo 
+Tribunal Federal por violação da Súmula Vinculante n. 24, STF.
+
+www.g7juridico.com.br
+III - A denúncia por crime de lavagem de dinheiro será da competência da 
+Justiça Federal quando praticado contra o sistema financeiro ou em 
+detrimento de bens, serviços ou interesses da União, de suas entidades 
+autárquicas ou empresas publicas, ou ainda, quando a infração penal 
+antecedente for de competência da Justiga Federal.
+IV - Se o Tribunal de Contas aprovar as contas a ele submetidas haverá 
+obice a eventual denúncia criminal oferecida pelo Ministério Público em 
+relação aos fatos apurados, inviabilizando a propositura de ação penal 
+mesmo se houver o entendimento do Ministério Público de que estão 
+presentes a autoria e a materialidade.
+Pode-se afirmar que:
+(a) Todas as assertivas estão incorretas;  (b) Estão corretas apenas as 
+assertivas I e III; (c) Estão corretas apenas as assertivas II e III; (d) Estão 
+corretas apenas as assertivas I, III e IV.  
+
+www.g7juridico.com.br
+Gabarito: B
+
+www.g7juridico.com.br
+3.3. Interesse de agir. 
+
+www.g7juridico.com.br
+Súmula 693 do STF: não cabe "habeas corpus" 
+contra decisão condenatória a pena de multa, 
+ou relativo a processo em curso por infração 
+penal a que a pena pecuniária seja a única 
+cominada.
+
+www.g7juridico.com.br
+3.3.1. 
+Prescrição 
+em 
+perspectiva 
+(virtual/hipotética): 
+consiste 
+no 
+reconhecimento antecipado da prescrição em 
+virtude da constatação de que, no caso de 
+possível condenação, eventual pena que venha 
+a ser imposta ao acusado estaria fulminada 
+pela 
+prescrição 
+da 
+pretensão 
+punitiva 
+retroativa, tornando inútil a instauração do 
+processo penal.
+
+www.g7juridico.com.br
+Exemplo: furto simples cometido por menor de 
+21 anos em data de 25 de outubro de 2005, 
+com abertura de vista dos autos do inquérito 
+ao MP em 12 de maio de 2008.
+
+www.g7juridico.com.br
+Súmula 438 do STJ: é inadmissível a extinção 
+da punibilidade pela prescrição da pretensão 
+punitiva com fundamento em pena hipotética, 
+independentemente da existência ou sorte do 
+processo penal
+
+www.g7juridico.com.br
+Tese de Repercussão Geral fixada no tema n. 
+239: É inadmissível a extinção da punibilidade 
+em virtude de prescrição da pretensão punitiva 
+com 
+base 
+em 
+previsão 
+da 
+pena 
+que 
+hipoteticamente 
+seria 
+aplicada, 
+independentemente da existência ou sorte do 
+processo criminal. 
+
+www.g7juridico.com.br
+3.4. Justa causa 
+
+www.g7juridico.com.br
+CPP
+Art. 395. A denúncia ou queixa será rejeitada 
+quando:
+I - for manifestamente inepta;
+II - faltar pressuposto processual ou condição 
+para o exercício da ação penal; ou 
+III - faltar justa causa para o exercício da ação 
+penal.
+
+www.g7juridico.com.br
+STF: “(...) A justa causa é exigência legal para o recebimento da 
+denúncia, instauração e processamento da ação penal, nos termos 
+do artigo 395, III, do Código de Processo Penal, e consubstancia-se 
+pela somatória de três componentes essenciais: (a) TIPICIDADE 
+(adequação de uma 
+conduta fática 
+a um tipo penal); (b) 
+PUNIBILIDADE (além de típica, a conduta precisa ser punível, ou seja, 
+não existir quaisquer das causas extintivas da punibilidade); e (c) 
+VIABILIDADE (existência de fundados indícios de autoria). 3 . Esses 
+três componentes estão presentes na denúncia ofertada pelo 
+Ministério Público, que, nos termos do artigo 41 do CPP, apontou a 
+exposição do fato criminoso, com todas as suas circunstâncias, a 
+qualificação do acusado e a classificação do crime. 4. Habeas corpus 
+denegado”. (STF, 1ª Turma, HC 129.678/SP, Rel. Min. Alexandre de 
+Moraes, j. 13/06/2017, DJe 182 17/08/2017).
+ 
+
+www.g7juridico.com.br
+Natureza jurídica da justa causa:
+ 
+
+www.g7juridico.com.br
+3.4.1. Justa causa duplicada.
+
+www.g7juridico.com.br
+Lei n. 9.613/98
+Art. 2º (...)
+§1º A denúncia será instruída com indícios 
+suficientes da existência da infração penal 
+antecedente, sendo puníveis os fatos previstos 
+nesta Lei, ainda que desconhecido ou isento 
+de pena o autor, ou extinta a punibilidade da 
+infração penal antecedente.
+
+www.g7juridico.com.br
+4. 
+CONDIÇÃO 
+DE 
+PROSSEGUIBILIDADE 
+(condição superveniente da ação).
+
+www.g7juridico.com.br
+Condição 
+de 
+procedibilidade: 
+Funciona 
+como 
+condição necessária para o início do processo.
+Condição de prosseguibilidade: alguns autores 
+denominam de condição superveniente da ação. 
+Ocorre quando o processo já está em andamento e 
+esta condição deve ser implementada para que o 
+processo possa seguir seu curso normal.
+
+www.g7juridico.com.br
+Lei 9.099/95.
+Art. 88. Além das hipóteses do Código Penal e da 
+legislação especial, dependerá de representação a 
+ação penal relativa aos crimes de lesões corporais 
+leves e lesões culposas.
+Art. 91. Nos casos em que esta Lei passa a exigir 
+representação para a propositura da ação penal 
+pública, o ofendido ou seu representante legal será 
+intimado para oferecê-la no prazo de trinta dias, sob 
+pena de decadência.
+
+www.g7juridico.com.br
+5. CLASSIFICAÇÃO DAS AÇÕES PENAIS 
+CONDENATÓRIAS.
+
+www.g7juridico.com.br
+5.1. Ação Penal Pública.
+
+www.g7juridico.com.br
+CF/88.
+Art. 
+129. 
+São 
+funções 
+institucionais 
+do 
+Ministério Público:
+I - promover, privativamente, a ação penal 
+pública, na forma da lei;
+
+www.g7juridico.com.br
+a) Ação penal pública incondicionada:
+
+www.g7juridico.com.br
+b) Ação penal pública condicionada:
+
+www.g7juridico.com.br
+c) Ação penal pública subsidiária da pública:
+
+www.g7juridico.com.br
+DL 201/67.
+Art. 2º O processo dos crimes definidos no artigo 
+anterior é o comum do juízo singular, estabelecido 
+pelo Código de Processo Penal, com as seguintes 
+modificações:
+(...) § 2º Se as previdências para a abertura do 
+inquérito policial ou instauração da ação penal não 
+forem atendidas pela autoridade policial ou pelo 
+Ministério Público estadual, poderão ser requeridas ao 
+Procurador-Geral da República.
+
+www.g7juridico.com.br
+CE.
+Art. 357. Verificada a infração penal, o Ministério Público 
+oferecerá a denúncia dentro do prazo de 10 (dez) dias.
+(...)
+§ 3º Se o órgão do Ministério Público não oferecer a denúncia 
+no prazo legal representará contra êle a autoridade judiciária, 
+sem prejuízo da apuração da responsabilidade penal.
+§ 4º Ocorrendo a hipótese prevista no parágrafo anterior o juiz 
+solicitará ao Procurador Regional a designação de outro 
+promotor, que, no mesmo prazo, oferecerá a denúncia.
+
+www.g7juridico.com.br
+CF/88.
+Art. 
+109. 
+Aos 
+juízes 
+federais 
+compete 
+processar e julgar:
+(...)
+V-A as causas relativas a direitos humanos a 
+que se refere o § 5º deste artigo;(Incluído pela 
+Emenda Constitucional nº 45, de 2004)
+(...)
+
+www.g7juridico.com.br
+CF/88, art. 109 (...)
+§ 5º Nas hipóteses de grave violação de direitos 
+humanos, o Procurador-Geral da República, com a 
+finalidade 
+de 
+assegurar 
+o 
+cumprimento 
+de 
+obrigações decorrentes de tratados internacionais 
+de direitos humanos dos quais o Brasil seja parte, 
+poderá suscitar, perante o Superior Tribunal de 
+Justiça, em qualquer fase do inquérito ou processo, 
+incidente de deslocamento de competência para a 
+Justiça 
+Federal. 
+(Incluído 
+pela 
+Emenda 
+Constitucional nº 45, de 2004)
+
+www.g7juridico.com.br
+5.2. Ação Penal de Iniciativa Privada.
+
+www.g7juridico.com.br
+a) Ação penal privada personalíssima:
+
+www.g7juridico.com.br
+CP.
+Induzimento 
+a 
+erro 
+essencial 
+e 
+ocultação 
+de 
+impedimento
+Art. 236 - Contrair casamento, induzindo em erro 
+essencial 
+o 
+outro 
+contraente, 
+ou 
+ocultando-lhe 
+impedimento que não seja casamento anterior:
+Pena - detenção, de seis meses a dois anos.
+Parágrafo único - A ação penal depende de queixa do 
+contraente enganado e não pode ser intentada senão 
+depois de transitar em julgado a sentença que, por 
+motivo de erro ou impedimento, anule o casamento.
+
+www.g7juridico.com.br
+b) Ação penal exclusivamente privada:
+
+www.g7juridico.com.br
+CPP.
+Art. 31.  No caso de morte do ofendido ou 
+quando declarado ausente por decisão judicial, 
+o direito de oferecer queixa ou prosseguir na 
+ação 
+passará 
+ao 
+cônjuge, 
+ascendente, 
+descendente ou irmão.
+
+www.g7juridico.com.br
+c) Ação penal privada subsidiária da pública:
+
+www.g7juridico.com.br
+CPP.
+Art. 29.  Será admitida ação privada nos crimes de 
+ação pública, se esta não for intentada no prazo 
+legal, cabendo ao Ministério Público aditar a 
+queixa, repudiá-la e oferecer denúncia substitutiva, 
+intervir em todos os termos do processo, fornecer 
+elementos de prova, interpor recurso e, a todo 
+tempo, no caso de negligência do querelante, 
+retomar a ação como parte principal.
+
+www.g7juridico.com.br
+6. PRINCÍPIOS DA AÇÃO PENAL.
+1º quadro: princípios comuns;
+2º quadro: princípios específicos.
+
+www.g7juridico.com.br
+AÇÃO PENAL PÚBLICA
+AÇÃO PENAL PRIVADA
+“Ne procedat iudex ex officio” (princípio da inércia da 
+jurisdição)
+“Ne bis in idem” processual
+Princípio da instranscendência
+
+www.g7juridico.com.br
+AÇÃO PENAL PÚBLICA
+AÇÃO PENAL PRIVADA
+Obrigatoriedade (legalidade 
+processual)
+Oportunidade/
+Conveniência
+Indisponibilidade 
+(“indesistibilidade”) da ação penal 
+pública
+Disponibilidade da ação penal 
+privada
+Posição minoritária: 
+Indivisibilidade
+Indivisibilidade
+Posição majoritária: Divisibilidade
+
+www.g7juridico.com.br
+6.1. Princípios Comuns à Ação Penal Pública e 
+à Ação Penal Privada.
+
+www.g7juridico.com.br
+6.1.1. “Ne Procedat Iudex ex Officio”.
+
+www.g7juridico.com.br
+- Processo judicialiforme:
+CPP.
+Art. 26.  A ação penal, nas contravenções, será 
+iniciada com o auto de prisão em flagrante ou 
+por meio de portaria expedida pela autoridade 
+judiciária ou policial.
+
+www.g7juridico.com.br
+-HC de ofício:
+
+www.g7juridico.com.br
+CPP
+Art. 647-A. No âmbito de sua competência jurisdicional, qualquer 
+autoridade judicial poderá expedir de ofício ordem de habeas corpus, 
+individual ou coletivo, quando, no curso de qualquer processo 
+judicial, verificar que, por violação ao ordenamento jurídico, alguém 
+sofre ou se acha ameaçado de sofrer violência ou coação em sua 
+liberdade de locomoção. (Incluído pela Lei n. 14.836, de 2024)
+Parágrafo único. A ordem de habeas corpus poderá ser concedida de 
+ofício pelo juiz ou pelo tribunal em processo de competência 
+originária ou recursal, ainda que não conhecidos a ação ou o recurso 
+em que veiculado o pedido de cessação de coação ilegal. (Incluído 
+pela Lei n. 14.836, de 2024)
+
+www.g7juridico.com.br
+CPP
+Art. 654.  O habeas corpus poderá ser impetrado por 
+qualquer pessoa, em seu favor ou de outrem, bem 
+como pelo Ministério Público.
+(...)
+§ 2º  Os juízes e os tribunais têm competência para 
+expedir de ofício ordem de habeas corpus, quando no 
+curso de processo verificarem que alguém sofre ou 
+está na iminência de sofrer coação ilegal.
+
+www.g7juridico.com.br
+6.1.2. 
+“Ne 
+Bis 
+In 
+Idem” 
+Processual 
+(inadmissibilidade 
+da 
+persecução 
+penal 
+múltipla);
+
+www.g7juridico.com.br
+Convenção Americana de Direitos Humanos.
+Artigo 8º - Garantias judiciais
+(...)
+4. 
+O 
+acusado 
+absolvido 
+por 
+sentença 
+transitada 
+em 
+julgado 
+não 
+poderá 
+ser 
+submetido a novo processo pelos mesmos 
+fatos.
+
+www.g7juridico.com.br
+6.1.3. Intranscendência.
+
+www.g7juridico.com.br
+CF/88.
+Art. 5º (...)
+XLV – Nenhuma pena passará da pessoa do 
+condenado, podendo a obrigação de reparar o 
+dano e a decretação do perdimento de bens 
+ser, nos termos da lei, estendidas aos 
+sucessores e contra eles executadas, até o 
+limite do valor do patrimônio transferido.
+
+www.g7juridico.com.br
+6.2. Princípios Específicos da Ação Penal 
+Pública.
+
+www.g7juridico.com.br
+6.2.1. Princípio da Obrigatoriedade.

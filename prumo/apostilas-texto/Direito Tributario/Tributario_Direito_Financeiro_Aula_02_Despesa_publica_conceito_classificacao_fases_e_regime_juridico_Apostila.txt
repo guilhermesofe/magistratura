@@ -1,0 +1,4003 @@
+ 
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+  
+ 
+ 
+ 
+DISCIPLINAS COMPLEMENTARES 
+DIREITO FINANCEIRO 
+ROBERTO BALDACCI 
+AULA 2 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+TEMA: DESPESAS PÚBLICAS  
+ 
+DESPESA PÚBLICA — CONCEITO E DELIMITAÇÃO 
+• Conceito amplo 
+Toda saída de numerário do Estado: pagamentos orçamentários, restituições, depósitos, consignações e demais 
+fluxos financeiros. 
+ 
+• Conceito técnico-orçamentário 
+Despesa pública é a aplicação de recursos autorizada na LOA ou em créditos adicionais, destinada à execução de 
+ações governamentais. 
+ 
+• Distinção indispensável 
+Despesa orçamentária ≠ toda saída de caixa. 
+Ingressos e saídas extraorçamentárias podem transitar pelo caixa sem integrar o orçamento. 
+ 
+Base normativa 
+Lei nº 4.320/1964: art. 3º; arts. 12 e 13; arts. 58 a 65. 
+a) Lei 4.320/64, art. 12: 
+“A despesa será discriminada por elementos, obedecidos os princípios da classificação funcional-programática.” 
+ 
+
+ 
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+ 
+b) CF/88, art. 167, I: 
+Veda o início de programas ou projetos não incluídos na lei orçamentária anual. 
+ 
+Ponto de prova 
+✔ despesa pública, em sentido estrito, exige autorização orçamentária 
+✔ dispêndio público é categoria financeira mais ampla 
+ 
+2. DISPÊNDIO PÚBLICO: CATEGORIA MAIS AMPLA 
+O conceito de dispêndio público é mais abrangente que o de despesa pública, englobando toda saída de numerário 
+do Estado. 
+ 
+• Classificação dos dispêndios 
+2.1 Dispêndio efetivo → implica redução do patrimônio líquido estatal 
+Ex: pagamento de pessoal, aquisição de bens de consumo 
+ 
+2.2 Dispêndio não efetivo (compensatório) → não altera o patrimônio líquido 
+Ex: devolução de depósitos, pagamento de consignações 
+ 
+CONSEQUÊNCIA TÉCNICA 
+1) despesa orçamentária → em regra, dispêndio efetivo 
+2) despesa extraorçamentária → Ɵpicamente dispêndio compensatório 
+ 
+Relação de gênero e espécie 
+• 
+Gasto → gênero 
+• 
+Despesa → espécie de gasto 
+• 
+Dispêndio → momento ﬁnanceiro do gasto 
+ 
+Frase clássica de prova: 
+Toda despesa é gasto; nem todo gasto é despesa; e o dispêndio é a materialização financeira do gasto. 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+ 
+Quadro Comparativo Essencial (decore) 
+ 
+ 
+3. DESPESAS ORÇAMENTÁRIAS E EXTRAORÇAMENTÁRIAS 
+• 3.1 Despesa Orçamentária - É aquela que: 
+integra a LOA ou créditos adicionais 
+depende de autorização legislativa (CF, art. 167, I) 
+segue os estágios legais de execução 
+Despesas orçamentárias são aquelas fixadas na Lei Orçamentária Anual (LOA), autorizadas pelo Poder Legislativo, 
+e que representam aplicação definitiva de recursos públicos. 
+ 
+São as despesas “típicas” do Estado. 
+ 
+• 3.2 Despesa Extraorçamentária: Refere-se a saídas financeiras que: 
+não constam da LOA 
+não dependem de autorização legislativa 
+decorrem de obrigações de restituição ou repasse 
+ 
+Despesas extraorçamentárias são saídas de recursos financeiros que NÃO constam da LOA, não representam 
+gasto público definitivo e não dependem de autorização legislativa orçamentária. 
+Obs. não atravessa o ciclo de 3 estágios  
+ 
+Ponto central de prova: 
+Não são despesas em sentido material, mas movimentações financeiras transitórias. 
+ 
+Fundamento legal 
+Lei 4.320/64, art. 3º: 
+“Não se consideram receitas para os fins desta lei as entradas compensatórias, que não integrem o patrimônio 
+público.” 
+ 
+Por simetria conceitual, aplica-se à despesa extraorçamentária. 
+
+ 
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+ 
+ 
+Obs. entradas compensatórias: ingressos financeiros temporário nos cofres públicos, sendo o Estado apenas 
+depositário. Registra-se um aumento no ativo e uma correspondente obrigação no passivo, sendo devolvidas 
+posteriormente, zerando o ativo/passivo 
+ 
+Características principais 
+ Não integram a LOA 
+ Não dependem de crédito orçamentário 
+ Não percorrem o ciclo da despesa 
+ Não alteram o patrimônio líquido do Estado 
+ Correspondem a valores de terceiros ou obrigações temporárias 
+ 
+Natureza jurídica 
+A despesa extraorçamentária é uma devolução ou restituição de valores que: 
+I - não pertencem ao Estado; ou 
+II - já ingressaram com destinação vinculada à devolução. 
+ 
+• Principais despesas extraorçamentárias (alta incidência em prova) 
+Devolução de cauções e garantias 
+Restituição de depósitos judiciais 
+Pagamento de consignações (ex: INSS retido) 
+Devolução de saldos de convênios 
+Restituição de receitas arrecadadas indevidamente 
+Movimentações de fundos de terceiros 
+Repasses vinculados a terceiros sem integração patrimonial 
+ 
+Critério central de distinção: Integração (ou não) à Lei Orçamentária Anual – LOA 
+ 
+
+ 
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+ 
+ 
+4. CLASSIFICAÇÃO ECONÔMICA DA DESPESA 
+Base: Lei nº 4.320/1964, arts. 12 e 13; MCASP 11ª edição 
+ 
+4.1 DESPESAS CORRENTES 
+São despesas destinadas à manutenção da máquina estatal, ao funcionamento dos serviços públicos e a 
+transferências sem formação direta de capital. 
+Subcategorias da Lei 4.320/1964 
+✔ despesas de custeio: pessoal, material de consumo, serviços, manutenção administrativa 
+✔ transferências correntes: subvenções, benefícios, repasses correntes, previdência e assistência 
+ 
+Leitura atual pelo MCASP 
+Categoria econômica 3 — despesas correntes. 
+Grupos: pessoal e encargos; juros e encargos; outras despesas correntes. 
+ 
+Ponto de prova 
+Despesa corrente não forma capital, mas pode ter impacto patrimonial e fiscal relevante. 
+ 
+Conceito 
+São as despesas que: 
+ não contribuem diretamente para a formação ou aquisição de bens de capital; 
+ mantêm o funcionamento regular da Administração. 
+ 
+DESPESAS CORRENTES = “CONSUMO CONTINUADO”: 
+a) Funcionamento da máquina pública; 
+b) Manutenção dos serviços públicos; 
+c) Cumprimento das obrigações Constitucionais; 
+d) Em regra: permanentes e caráter continuado. 
+ 
+Subclassificação (art. 12, §2º) 
+A) Despesas de Custeio 
+CORRENTES DE CUSTEIO: aquelas com contrapartida ao ente público pagador (consome para “usar” algo em troca). 
+ 
+B) Transferências Correntes 
+
+ 
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+ 
+CORRENTES DE TRANSFERÊNCIA: aquelas decorrentes de obrigações legais ou contratuais e sem contrapartida ao 
+ente pagador. 
+ 
+Exemplos (mínimo 2) 
+Pagamento de salários 
+Compra de material de consumo 
+Serviços de limpeza e vigilância 
+Pagamento de benefícios previdenciários 
+* Principal Caso: Pacto Federativo – União -> FPE e FPM. 
+ 
+4.2 DESPESAS DE CAPITAL 
+São despesas que contribuem para formação ou aquisição de bens de capital, aumento patrimonial, redução de 
+passivos ou transferências destinadas a investimento. 
+ 
+Subcategorias da Lei 4.320/1964 
+A) Investimentos 
+✔ obras públicas 
+✔ instalações e equipamentos 
+✔ material permanente 
+✔ constituição ou aumento de capital de empresas que não sejam comerciais ou financeiras 
+B) Inversões financeiras 
+✔ aquisição de imóveis já em utilização 
+✔ aquisição de títulos representativos de capital de empresas em funcionamento 
+✔ constituição ou aumento de capital de empresas comerciais ou financeiras 
+C) Transferências de capital 
+✔ repasses para investimento ou inversão financeira de outros entes ou entidades 
+Ponto de prova 
+Despesa de capital é central para a regra de ouro: CF, art. 167, III. 
+ 
+Conceito 
+São as despesas que: 
+ contribuem para a formação ou aquisição de bens de capital; 
+ aumentam o patrimônio público ou reduzem o passivo. 
+
+ 
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+ 
+ 
+DESPESAS DE CAPITAL = AQUISIÇÃO/FORMAÇÃO PATRIMOINIAL 
+a) Investimentos; 
+b) Aquisições patrimoniais; 
+c) Apoios e Ações Institucionais; 
+  
+Conversão da disponibilidade em capital.  
+ 
+Bloco 2  
+ 
+Subclassificação (art. 12, §4º) 
+A) Investimentos 
+- aplicação de recursos com a finalidade de gerar retorno futuro. Exemplo: obras de infraestrutura; 
+ 
+B) Inversões Financeiras 
+– aquisição de patrimônio permanente ou de bens duráveis; 
+ 
+C) Transferências de Capital 
+- representam exceção, pois o ente não recebe nada em troca, revelando, em geral, arranjos políticos com 
+municípios. 
+ 
+Cuidado - transferências: 
+ 
+Transferências correntes – cunho obrigatório e impositivo. Exemplo: aposentadoria. 
+ 
+Transferências voluntárias – facultativas e institucionais. 
+ 
+Exemplos (mínimo 2) 
+Construção de escolas [investimento] 
+Aquisição de imóveis [inversão] 
+Amortização da dívida pública [transferência] 
+Participação societária estatal [investimento] 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+ 
+Quadro-síntese da classificação econômica 
+ 
+ 
+5. CLASSIFICAÇÃO QUANTO À OBRIGATORIEDADE 
+ 
+5.1 DESPESAS OBRIGATÓRIAS 
+São despesas cuja execução decorre da Constituição, de lei ou de obrigação jurídica previamente constituída. 
+Exemplos de alta incidência 
+✔ pessoal ativo e inativo 
+✔ benefícios previdenciários e assistenciais 
+✔ serviço da dívida 
+✔ transferências constitucionais 
+✔ mínimos de saúde e educação 
+✔ precatórios e RPVs 
+✔ despesas obrigatórias de caráter continuado — LRF, art. 17 
+ 
+Atualizações 2025/2026 
+EC nº 136/2025 alterou o regime constitucional dos precatórios. 
+LC nº 226/2026 pode gerar impactos em despesa de pessoal por contagem retroativa de tempo de serviço. 
+Ponto avançado 
+Obrigatoriedade não elimina controle de legalidade, programação financeira, ordem de pagamento e 
+compatibilidade fiscal. 
+ 
+5.2 DESPESAS DISCRICIONÁRIAS 
+ 
+São despesas cuja execução depende de escolha administrativa, conforme conveniência, oportunidade, 
+planejamento, prioridades e disponibilidade fiscal. 
+ 
+ 
+
+ 
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+ 
+Características 
+✔ flexibilidade maior 
+✔ sujeição ordinária ao contingenciamento — LRF, art. 9º 
+✔ execução condicionada à programação financeira — LRF, art. 8º 
+✔ vinculadas à implementação de políticas públicas 
+ 
+Exemplos 
+investimentos novos, custeio administrativo reprogramável, convênios, projetos não iniciados, obras com 
+cronograma flexível. 
+ 
+Ponto de prova 
+Discricionariedade orçamentária não é liberdade absoluta: deve observar PPA, LDO, LOA, metas fiscais, motivação 
+e controle. 
+ 
+LEITURA OBRIGATÓRIA — CONCEITO E CLASSIFICAÇÃO DA DESPESA 
+BASE CONSTITUCIONAL E LEGAL 
+• CF, arts. 165, §5º; 167, I e II; 169. 
+• Lei nº 4.320/1964, arts. 3º, 4º, 12, 13 e 15. 
+• Lei nº 4.320/1964, arts. 58 a 65: ciclo da despesa. 
+• LRF, arts. 15 a 17: geração de despesa e despesa obrigatória continuada. 
+• LRF, arts. 19 a 23: limites de despesa com pessoal. 
+• CF, arts. 198, §2º; 212; 212-A: mínimos constitucionais vinculados. 
+ 
+CONSTITUIÇÃO FEDERAL — CF/88 
+Art. 165, § 5º 
+§ 5º A lei orçamentária anual compreenderá: 
+I - o orçamento fiscal referente aos Poderes da União, seus fundos, órgãos e entidades da administração direta e 
+indireta, inclusive fundações instituídas e mantidas pelo Poder Público; 
+II - o orçamento de investimento das empresas em que a União, direta ou indiretamente, detenha a maioria do 
+capital social com direito a voto; 
+III - o orçamento da seguridade social, abrangendo todas as entidades e órgãos a ela vinculados, da administração 
+direta ou indireta, bem como os fundos e fundações instituídos e mantidos pelo Poder Público. (Presidência da 
+República) 
+
+ 
+ 
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+ 
+ 
+Art. 167, I e II 
+Art. 167. São vedados: 
+I - o início de programas ou projetos não incluídos na lei orçamentária anual; 
+II - a realização de despesas ou a assunção de obrigações diretas que excedam os créditos orçamentários ou 
+adicionais; (Presidência da República) 
+ 
+Art. 169 
+Art. 169. A despesa com pessoal ativo e inativo e pensionistas da União, dos Estados, do Distrito Federal e dos 
+Municípios não pode exceder os limites estabelecidos em lei complementar. 
+§ 1º A concessão de qualquer vantagem ou aumento de remuneração, a criação de cargos, empregos e funções ou 
+alteração de estrutura de carreiras, bem como a admissão ou contratação de pessoal, a qualquer título, pelos 
+órgãos e entidades da administração direta ou indireta, inclusive fundações instituídas e mantidas pelo poder 
+público, só poderão ser feitas: 
+I - se houver prévia dotação orçamentária suficiente para atender às projeções de despesa de pessoal e aos 
+acréscimos dela decorrentes; 
+II - se houver autorização específica na lei de diretrizes orçamentárias, ressalvadas as empresas públicas e as 
+sociedades de economia mista. 
+§ 2º Decorrido o prazo estabelecido na lei complementar referida neste artigo para a adaptação aos parâmetros ali 
+previstos, serão imediatamente suspensos todos os repasses de verbas federais ou estaduais aos Estados, ao 
+Distrito Federal e aos Municípios que não observarem os referidos limites. 
+§ 3º Para o cumprimento dos limites estabelecidos com base neste artigo, durante o prazo fixado na lei 
+complementar referida no caput, a União, os Estados, o Distrito Federal e os Municípios adotarão as seguintes 
+providências: 
+I - redução em pelo menos vinte por cento das despesas com cargos em comissão e funções de confiança; 
+II - exoneração dos servidores não estáveis. 
+§ 4º Se as medidas adotadas com base no parágrafo anterior não forem suficientes para assegurar o cumprimento 
+da determinação da lei complementar referida neste artigo, o servidor estável poderá perder o cargo, desde que 
+ato normativo motivado de cada um dos Poderes especifique a atividade funcional, o órgão ou unidade 
+administrativa objeto da redução de pessoal. 
+§ 5º O servidor que perder o cargo na forma do parágrafo anterior fará jus a indenização correspondente a um mês 
+de remuneração por ano de serviço. 
+§ 6º O cargo objeto da redução prevista nos §§ 3º e 4º será considerado extinto, vedada a criação de cargo, emprego 
+ou função com atribuições iguais ou assemelhadas pelo prazo de quatro anos. 
+
+ 
+ 
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+ 
+§ 7º Lei federal disporá sobre as normas gerais a serem obedecidas na efetivação do disposto no § 4º. (Presidência 
+da República) 
+ 
+Art. 198, § 2º — Saúde 
+§ 2º A União, os Estados, o Distrito Federal e os Municípios aplicarão, anualmente, em ações e serviços públicos 
+de saúde recursos mínimos derivados da aplicação de percentuais calculados sobre: 
+I - no caso da União, a receita corrente líquida do respectivo exercício financeiro, não podendo ser inferior a 15% 
+(quinze por cento); 
+II - no caso dos Estados e do Distrito Federal, o produto da arrecadação dos impostos a que se referem os arts. 155 
+e 156-A e dos recursos de que tratam os arts. 157 e 159, I, "a", e II, deduzidas as parcelas que forem transferidas 
+aos respectivos Municípios; 
+III - no caso dos Municípios e do Distrito Federal, o produto da arrecadação dos impostos a que se referem os arts. 
+156 e 156-A e dos recursos de que tratam os arts. 158 e 159, I, "b", e § 3º. (Presidência da República) 
+ 
+Art. 212 — Educação 
+Art. 212. A União aplicará, anualmente, nunca menos de dezoito, e os Estados, o Distrito Federal e os Municípios 
+vinte e cinco por cento, no mínimo, da receita resultante de impostos, compreendida a proveniente de 
+transferências, na manutenção e desenvolvimento do ensino. 
+§ 1º A parcela da arrecadação de impostos transferida pela União aos Estados, ao Distrito Federal e aos Municípios, 
+ou pelos Estados aos respectivos Municípios, não é considerada, para efeito do cálculo previsto neste artigo, receita 
+do governo que a transferir. 
+§ 2º Para efeito do cumprimento do disposto no "caput" deste artigo, serão considerados os sistemas de ensino 
+federal, estadual e municipal e os recursos aplicados na forma do art. 213. 
+§ 3º A distribuição dos recursos públicos assegurará prioridade ao atendimento das necessidades do ensino 
+obrigatório, no que se refere a universalização, garantia de padrão de qualidade e equidade, nos termos do plano 
+nacional de educação. 
+§ 4º Os programas suplementares de alimentação e assistência à saúde previstos no art. 208, VII, serão financiados 
+com recursos provenientes de contribuições sociais e outros recursos orçamentários. 
+§ 5º A educação básica pública terá como fonte adicional de financiamento a contribuição social do salário-
+educação, recolhida pelas empresas na forma da lei. 
+§ 6º As cotas estaduais e municipais da arrecadação da contribuição social do salário-educação serão distribuídas 
+proporcionalmente ao número de alunos matriculados na educação básica nas respectivas redes públicas de 
+ensino. 
+
+ 
+ 
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+ 
+§ 7º É vedado o uso dos recursos referidos no caput e nos §§ 5º e 6º deste artigo para pagamento de aposentadorias 
+e de pensões. 
+§ 8º Na hipótese de extinção ou de substituição de impostos, serão redefinidos os percentuais referidos no caput 
+deste artigo e no inciso II do caput do art. 212-A, de modo que resultem recursos vinculados à manutenção e ao 
+desenvolvimento do ensino, bem como os recursos subvinculados aos fundos de que trata o art. 212-A desta 
+Constituição, em aplicações equivalentes às anteriormente praticadas. 
+§ 9º A lei disporá sobre normas de fiscalização, de avaliação e de controle das despesas com educação nas esferas 
+estadual, distrital e municipal. (Presidência da República) 
+ 
+Art. 212-A — FUNDEB 
+Art. 212-A. Os Estados, o Distrito Federal e os Municípios destinarão parte dos recursos a que se refere o caput 
+do art. 212 desta Constituição à manutenção e ao desenvolvimento do ensino na educação básica e à 
+remuneração condigna de seus profissionais, respeitadas as seguintes disposições: 
+I - a distribuição dos recursos e de responsabilidades entre o Distrito Federal, os Estados e seus Municípios é 
+assegurada mediante a instituição, no âmbito de cada Estado e do Distrito Federal, de um Fundo de Manutenção e 
+Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (Fundeb), de natureza 
+contábil; 
+II - os fundos referidos no inciso I do caput deste artigo serão constituídos por 20% (vinte por cento): 
+a) das parcelas dos Estados no imposto de que trata o art. 156-A; 
+b) da parcela do Distrito Federal no imposto de que trata o art. 156-A, relativa ao exercício de sua competência 
+estadual, nos termos do art. 156-A, § 2º; e 
+c) dos recursos a que se referem os incisos I, II e III do caput do art. 155, o inciso II do caput do art. 157, os incisos 
+II, III e IV do caput do art. 158 e as alíneas "a" e "b" do inciso I e o inciso II do caput do art. 159 desta Constituição; 
+III - os recursos referidos no inciso II do caput deste artigo serão distribuídos entre cada Estado e seus Municípios, 
+proporcionalmente ao número de alunos das diversas etapas e modalidades da educação básica presencial 
+matriculados nas respectivas redes, nos âmbitos de atuação prioritária, conforme estabelecido nos §§ 2º e 3º do 
+art. 211 desta Constituição, observadas as ponderações referidas na alínea "a" do inciso X do caput e no § 2º deste 
+artigo; 
+IV - a União complementará os recursos dos fundos a que se refere o inciso II do caput deste artigo; 
+V - a complementação da União será equivalente a, no mínimo, 23% (vinte e três por cento) do total de recursos a 
+que se refere o inciso II do caput deste artigo, distribuída da seguinte forma: 
+a) 10 (dez) pontos percentuais no âmbito de cada Estado e do Distrito Federal, sempre que o valor anual por aluno 
+(VAAF), nos termos do inciso III do caput deste artigo, não alcançar o mínimo definido nacionalmente; 
+
+ 
+ 
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+ 
+b) no mínimo, 10,5 (dez inteiros e cinco décimos) pontos percentuais em cada rede pública de ensino municipal, 
+estadual ou distrital, sempre que o valor anual total por aluno (VAAT), referido no inciso VI do caput deste artigo, 
+não alcançar o mínimo definido nacionalmente; 
+c) 2,5 (dois inteiros e cinco décimos) pontos percentuais nas redes públicas que, cumpridas condicionalidades de 
+melhoria de gestão previstas em lei, alcançarem evolução de indicadores a serem definidos, de atendimento e 
+melhoria da aprendizagem com redução das desigualdades, nos termos do sistema nacional de avaliação da 
+educação básica; 
+VI - o VAAT será calculado, na forma da lei de que trata o inciso X do caput deste artigo, com base nos recursos a 
+que se refere o inciso II do caput deste artigo, acrescidos de outras receitas e de transferências vinculadas à 
+educação, observado o disposto no § 1º e consideradas as matrículas nos termos do inciso III do caput deste artigo; 
+VII - os recursos de que tratam os incisos II e IV do caput deste artigo serão aplicados pelos Estados e pelos 
+Municípios exclusivamente nos respectivos âmbitos de atuação prioritária, conforme estabelecido nos §§ 2º e 3º 
+do art. 211 desta Constituição; 
+VIII - a vinculação de recursos à manutenção e ao desenvolvimento do ensino estabelecida no art. 212 desta 
+Constituição suportará, no máximo, 30% (trinta por cento) da complementação da União, considerados para os fins 
+deste inciso os valores previstos no inciso V do caput deste artigo; 
+IX - o disposto no caput do art. 160 desta Constituição aplica-se aos recursos referidos nos incisos II e IV do caput 
+deste artigo, e seu descumprimento pela autoridade competente importará em crime de responsabilidade; 
+X - a lei disporá, observadas as garantias estabelecidas nos incisos I, II, III e IV do caput e no § 1º do art. 208 e as 
+metas pertinentes do plano nacional de educação, nos termos previstos no art. 214 desta Constituição, sobre: 
+a) a organização dos fundos referidos no inciso I do caput deste artigo e a distribuição proporcional de seus 
+recursos, as diferenças e as ponderações quanto ao valor anual por aluno entre etapas, modalidades, duração da 
+jornada e tipos de estabelecimento de ensino, observados as respectivas especificidades e os insumos necessários 
+para a garantia de sua qualidade; 
+b) a forma de cálculo do VAAF decorrente do inciso III do caput deste artigo e do VAAT referido no inciso VI do 
+caput deste artigo; 
+c) a forma de cálculo para distribuição prevista na alínea "c" do inciso V do caput deste artigo; 
+d) a transparência, o monitoramento, a fiscalização e o controle interno, externo e social dos fundos referidos no 
+inciso I do caput deste artigo, assegurada a criação, a autonomia, a manutenção e a consolidação de conselhos de 
+acompanhamento e controle social, admitida sua integração aos conselhos de educação; 
+e) o conteúdo e a periodicidade da avaliação, por parte do órgão responsável, dos efeitos redistributivos, da 
+melhoria dos indicadores educacionais e da ampliação do atendimento; 
+XI - proporção não inferior a 70% (setenta por cento) de cada fundo referido no inciso I do caput deste artigo, 
+excluídos os recursos de que trata a alínea "c" do inciso V do caput deste artigo, será destinada ao pagamento dos 
+
+ 
+ 
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+ 
+profissionais da educação básica em efetivo exercício, observado, em relação aos recursos previstos na alínea "b" 
+do inciso V do caput deste artigo, o percentual mínimo de 15% (quinze por cento) para despesas de capital; 
+XII - lei específica disporá sobre o piso salarial profissional nacional para os profissionais do magistério da educação 
+básica pública; 
+XIII - a utilização dos recursos a que se refere o § 5º do art. 212 desta Constituição para a complementação da União 
+ao Fundeb, referida no inciso V do caput deste artigo, é vedada; 
+XIV - no exercício de 2025, da complementação de que trata o inciso V do caput, até 10% (dez por cento) dos valores 
+de cada uma das modalidades referidas nesse dispositivo poderão ser repassados pela União para ações de fomento 
+à criação de matrículas em tempo integral na educação básica pública, considerados indicadores de atendimento, 
+melhoria da qualidade e redução de desigualdades, mantida a classificação orçamentária do repasse como Fundeb, 
+não se aplicando, para fins deste inciso, os critérios de que tratam as alíneas "a", "b" e "c" do inciso V deste artigo; 
+XV - a partir do exercício de 2026, no mínimo 4% (quatro por cento) dos recursos dos fundos referidos no inciso I 
+do caput deste artigo serão destinados pelos Estados, pelo Distrito Federal e pelos Municípios à criação de 
+matrículas em tempo integral na educação básica, conforme diretrizes pactuadas entre a União e demais entes da 
+Federação, até o atingimento das metas de educação em tempo integral estabelecidas pelo Plano Nacional de 
+Educação. 
+§ 1º O cálculo do VAAT, referido no inciso VI do caput deste artigo, deverá considerar, além dos recursos previstos 
+no inciso II do caput deste artigo, pelo menos, as seguintes disponibilidades: 
+I - receitas de Estados, do Distrito Federal e de Municípios vinculadas à manutenção e ao desenvolvimento do 
+ensino não integrantes dos fundos referidos no inciso I do caput deste artigo; 
+II - cotas estaduais e municipais da arrecadação do salário-educação de que trata o § 6º do art. 212 desta 
+Constituição; 
+III - complementação da União transferida a Estados, ao Distrito Federal e a Municípios nos termos da alínea "a" do 
+inciso V do caput deste artigo. 
+§ 2º Além das ponderações previstas na alínea "a" do inciso X do caput deste artigo, a lei definirá outras relativas 
+ao nível socioeconômico dos educandos e aos indicadores de disponibilidade de recursos vinculados à educação e 
+de potencial de arrecadação tributária de cada ente federado, bem como seus prazos de implementação. 
+§ 3º Será destinada à educação infantil a proporção de 50% (cinquenta por cento) dos recursos globais a que se 
+refere a alínea "b" do inciso V do caput deste artigo, nos termos da lei. (Presidência da República) 
+ 
+LEI Nº 4.320/1964 
+Arts. 3º e 4º 
+Art. 3º A Lei de Orçamento compreenderá tôdas as receitas, inclusive as de operações de crédito autorizadas em 
+lei. 
+
+ 
+ 
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+ 
+Parágrafo único. Não se consideram para os fins deste artigo as operações de crédito por antecipação da receita, 
+as emissões de papel-moeda e outras entradas compensatórias, no ativo e passivo financeiros. 
+Art. 4º A Lei de Orçamento compreenderá tôdas as despesas próprias dos órgãos do Govêrno e da administração 
+centralizada, ou que, por intermédio dêles se devam realizar, observado o disposto no artigo 2º. (Presidência da 
+República) 
+ 
+Arts. 12, 13 e 15 
+Art. 12. A despesa será classificada nas seguintes categorias econômicas: 
+DESPESAS CORRENTES 
+Despesas de Custeio 
+Transferências Correntes 
+DESPESAS DE CAPITAL 
+Investimentos 
+Inversões Financeiras 
+Transferências de Capital 
+§ 1º Classificam-se como Despesas de Custeio as dotações para manutenção de serviços anteriormente criados, 
+inclusive as destinadas a atender a obras de conservação e adaptação de bens imóveis. 
+§ 2º Classificam-se como Transferências Correntes as dotações para despesas as quais não corresponda 
+contraprestação direta em bens ou serviços, inclusive para contribuições e subvenções destinadas a atender à 
+manutenção de outras entidades de direito público ou privado. 
+§ 3º Consideram-se subvenções, para os efeitos desta lei, as transferências destinadas a cobrir despesas de custeio 
+das entidades beneficiadas, distinguindo-se como: 
+I - subvenções sociais, as que se destinem a instituições públicas ou privadas de caráter assistencial ou cultural, sem 
+finalidade lucrativa; 
+II - subvenções econômicas, as que se destinem a emprêsas públicas ou privadas de caráter industrial, comercial, 
+agrícola ou pastoril. 
+§ 4º Classificam-se como investimentos as dotações para o planejamento e a execução de obras, inclusive as 
+destinadas à aquisição de imóveis considerados necessários à realização destas últimas, bem como para os 
+programas especiais de trabalho, aquisição de instalações, equipamentos e material permanente e constituição ou 
+aumento do capital de emprêsas que não sejam de caráter comercial ou financeiro. 
+§ 5º Classificam-se como Inversões Financeiras as dotações destinadas a: 
+I - aquisição de imóveis, ou de bens de capital já em utilização; 
+II - aquisição de títulos representativos do capital de emprêsas ou entidades de qualquer espécie, já constituídas, 
+quando a operação não importe aumento do capital; 
+
+ 
+ 
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+ 
+III - constituição ou aumento do capital de entidades ou emprêsas que visem a objetivos comerciais ou financeiros, 
+inclusive operações bancárias ou de seguros. 
+§ 6º São Transferências de Capital as dotações para investimentos ou inversões financeiras que outras pessoas de 
+direito público ou privado devam realizar, independentemente de contraprestação direta em bens ou serviços, 
+constituindo essas transferências auxílios ou contribuições, segundo derivem diretamente da Lei de Orçamento ou 
+de lei especial anterior, bem como as dotações para amortização da dívida pública. 
+Art. 13. Observadas as categorias econômicas do art. 12, a discriminação ou especificação da despesa por 
+elementos, em cada unidade administrativa ou órgão de govêrno, obedecerá ao seguinte esquema: 
+DESPESAS CORRENTES 
+Despesas de Custeio 
+ 
+Pessoa Civil 
+ 
+Pessoal Militar 
+ 
+Material de Consumo 
+ 
+Serviços de Terceiros 
+ 
+Encargos Diversos 
+Transferências Correntes 
+ 
+Subvenções Sociais 
+ 
+Subvenções Econômicas 
+ 
+Inativos 
+ 
+Pensionistas 
+ 
+Salário Família e Abono Familiar 
+ 
+Juros da Dívida Pública 
+ 
+Contribuições de Previdência Social 
+ 
+Diversas Transferências Correntes 
+DESPESAS DE CAPITAL 
+Investimentos 
+ 
+Obras Públicas 
+ 
+Serviços em Regime de Programação Especial 
+ 
+Equipamentos e Instalações 
+ 
+Material Permanente 
+ 
+Participação em Constituição ou Aumento de Capital de Emprêsas ou Entidades Industriais ou Agrícolas 
+Inversões Financeiras 
+ 
+Aquisição de Imóveis 
+ 
+Participação em Constituição ou Aumento de Capital de Emprêsas ou Entidades Comerciais ou Financeiras 
+
+ 
+ 
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+ 
+ 
+Aquisição de Títulos Representativos de Capital de Emprêsas em Funcionamento 
+ 
+Constituição de Fundos Rotativos 
+ 
+Concessão de Empréstimos 
+ 
+Diversas Inversões Financeiras 
+Transferências de Capital 
+ 
+Amortização da Dívida Pública 
+ 
+Auxílios para Obras Públicas 
+ 
+Auxílios para Equipamentos e Instalações 
+ 
+Auxílios para Inversões Financeiras 
+ 
+Outras Contribuições. 
+Art. 15. Na Lei de Orçamento a discriminação da despesa far-se-á no mínimo por elementos. 
+§ 1º Entende-se por elementos o desdobramento da despesa com pessoal, material, serviços, obras e outros meios 
+de que se serve a administração pública para consecução dos seus fins. 
+§ 2º Para efeito de classificação da despesa, considera-se material permanente o de duração superior a dois anos. 
+(Presidência da República) 
+ 
+Arts. 58 a 65 — CICLO DA DESPESA 
+Art. 58. O empenho de despesa é o ato emanado de autoridade competente que cria para o Estado obrigação de 
+pagamento pendente ou não de implemento de condição. 
+Art. 59. O empenho da despesa não poderá exceder o limite dos créditos concedidos. 
+§ 1º Ressalvado o disposto no Art. 67 da Constituição Federal, é vedado aos Municípios empenhar, no último mês 
+do mandato do Prefeito, mais do que o duodécimo da despesa prevista no orçamento vigente. 
+§ 2º Fica, também, vedado aos Municípios, no mesmo período, assumir, por qualquer forma, compromissos 
+financeiros para execução depois do término do mandato do Prefeito. 
+§ 3º As disposições dos parágrafos anteriores não se aplicam nos casos comprovados de calamidade pública. 
+§ 4º Reputam-se nulos e de nenhum efeito os empenhos e atos praticados em desacordo com o disposto nos 
+parágrafos 1º e 2º deste artigo, sem prejuízo da responsabilidade do Prefeito nos termos do Art. 1º, inciso V, do 
+Decreto-lei n.º 201, de 27 de fevereiro de 1967. 
+Art. 60. É vedada a realização de despesa sem prévio empenho. 
+§ 1º Em casos especiais previstos na legislação específica será dispensada a emissão da nota de empenho. 
+§ 2º Será feito por estimativa o empenho da despesa cujo montante não se possa determinar. 
+§ 3º É permitido o empenho global de despesas contratuais e outras, sujeitas a parcelamento. 
+Art. 61. Para cada empenho será extraído um documento denominado "nota de empenho" que indicará o nome 
+do credor, a especificação e a importância da despesa bem como a dedução desta do saldo da dotação própria. 
+
+ 
+ 
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+ 
+Art. 62. O pagamento da despesa só será efetuado quando ordenado após sua regular liquidação. 
+Art. 63. A liquidação da despesa consiste na verificação do direito adquirido pelo credor tendo por base os títulos 
+e documentos comprobatórios do respectivo crédito. 
+§ 1º Essa verificação tem por fim apurar: 
+I - a origem e o objeto do que se deve pagar; 
+II - a importância exata a pagar; 
+III - a quem se deve pagar a importância, para extinguir a obrigação. 
+§ 2º A liquidação da despesa por fornecimentos feitos ou serviços prestados terá por base: 
+I - o contrato, ajuste ou acôrdo respectivo; 
+II - a nota de empenho; 
+III - os comprovantes da entrega do material ou da prestação efetiva do serviço. 
+Art. 64. A ordem de pagamento é o despacho exarado por autoridade competente, determinando que a despesa 
+seja paga. 
+Parágrafo único. A ordem de pagamento só poderá ser exarada em documentos processados pelos serviços de 
+contabilidade. 
+Art. 65. O pagamento da despesa será efetuado por tesouraria ou pagadoria regularmente instituídas por 
+estabelecimentos bancários credenciados e, em casos excepcionais, por meio de adiantamento. (Presidência da 
+República) 
+ 
+LEI COMPLEMENTAR Nº 101/2000 — LRF 
+Arts. 15 a 17 
+Art. 15. Serão consideradas não autorizadas, irregulares e lesivas ao patrimônio público a geração de despesa ou 
+assunção de obrigação que não atendam o disposto nos arts. 16 e 17. 
+Art. 16. A criação, expansão ou aperfeiçoamento de ação governamental que acarrete aumento da despesa será 
+acompanhado de: 
+I - estimativa do impacto orçamentário-financeiro no exercício em que deva entrar em vigor e nos dois 
+subseqüentes; 
+II - declaração do ordenador da despesa de que o aumento tem adequação orçamentária e financeira com a lei 
+orçamentária anual e compatibilidade com o plano plurianual e com a lei de diretrizes orçamentárias. 
+§ 1º Para os fins desta Lei Complementar, considera-se: 
+I - adequada com a lei orçamentária anual, a despesa objeto de dotação específica e suficiente, ou que esteja 
+abrangida por crédito genérico, de forma que somadas todas as despesas da mesma espécie, realizadas e a realizar, 
+previstas no programa de trabalho, não sejam ultrapassados os limites estabelecidos para o exercício; 
+
+ 
+ 
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+ 
+II - compatível com o plano plurianual e a lei de diretrizes orçamentárias, a despesa que se conforme com as 
+diretrizes, objetivos, prioridades e metas previstos nesses instrumentos e não infrinja qualquer de suas disposições. 
+§ 2º A estimativa de que trata o inciso I do caput será acompanhada das premissas e metodologia de cálculo 
+utilizadas. 
+§ 3º Ressalva-se do disposto neste artigo a despesa considerada irrelevante, nos termos em que dispuser a lei de 
+diretrizes orçamentárias. 
+§ 4º As normas do caput constituem condição prévia para: 
+I - empenho e licitação de serviços, fornecimento de bens ou execução de obras; 
+II - desapropriação de imóveis urbanos a que se refere o § 3º do art. 182 da Constituição. 
+Art. 17. Considera-se obrigatória de caráter continuado a despesa corrente derivada de lei, medida provisória ou 
+ato administrativo normativo que fixem para o ente a obrigação legal de sua execução por um período superior a 
+dois exercícios. 
+§ 1º Os atos que criarem ou aumentarem despesa de que trata o caput deverão ser instruídos com a estimativa 
+prevista no inciso I do art. 16 e demonstrar a origem dos recursos para seu custeio. 
+§ 2º Para efeito do atendimento do § 1º, o ato será acompanhado de comprovação de que a despesa criada ou 
+aumentada não afetará as metas de resultados fiscais previstas no anexo referido no § 1º do art. 4º, devendo seus 
+efeitos financeiros, nos períodos seguintes, ser compensados pelo aumento permanente de receita ou pela redução 
+permanente de despesa. 
+§ 3º Para efeito do § 2º, considera-se aumento permanente de receita o proveniente da elevação de alíquotas, 
+ampliação da base de cálculo, majoração ou criação de tributo ou contribuição. 
+§ 4º A comprovação referida no § 2º, apresentada pelo proponente, conterá as premissas e metodologia de cálculo 
+utilizadas, sem prejuízo do exame de compatibilidade da despesa com as demais normas do plano plurianual e da 
+lei de diretrizes orçamentárias. 
+§ 5º A despesa de que trata este artigo não será executada antes da implementação das medidas referidas no § 2º, 
+as quais integrarão o instrumento que a criar ou aumentar. 
+§ 6º O disposto no § 1º não se aplica às despesas destinadas ao serviço da dívida nem ao reajustamento de 
+remuneração de pessoal de que trata o inciso X do art. 37 da Constituição. 
+§ 7º Considera-se aumento de despesa a prorrogação daquela criada por prazo determinado. (Presidência da 
+República) 
+ 
+Arts. 19 a 23 — DESPESA COM PESSOAL 
+Art. 19 
+
+ 
+ 
+ 
+ 
+20 
+www.g7juridico.com.br 
+ 
+ 
+Art. 19. Para os fins do disposto no caput do art. 169 da Constituição, a despesa total com pessoal, em cada período 
+de apuração e em cada ente da Federação, não poderá exceder os percentuais da receita corrente líquida, a seguir 
+discriminados: 
+I - União: 50% (cinqüenta por cento); 
+II - Estados: 60% (sessenta por cento); 
+III - Municípios: 60% (sessenta por cento). 
+§ 1º Na verificação do atendimento dos limites definidos neste artigo, não serão computadas as despesas: 
+I - de indenização por demissão de servidores ou empregados; 
+II - relativas a incentivos à demissão voluntária; 
+III - derivadas da aplicação do disposto no inciso II do § 6º do art. 57 da Constituição; 
+IV - decorrentes de decisão judicial e da competência de período anterior ao da apuração a que se refere o § 2º do 
+art. 18; 
+V - com pessoal, do Distrito Federal e dos Estados do Amapá e Roraima, custeadas com recursos transferidos pela 
+União na forma dos incisos XIII e XIV do art. 21 da Constituição e do art. 31 da Emenda Constitucional nº 19; 
+VI - com inativos e pensionistas, ainda que pagas por intermédio de unidade gestora única ou fundo previsto no 
+art. 249 da Constituição Federal, quanto à parcela custeada por recursos provenientes: 
+a) da arrecadação de contribuições dos segurados; 
+b) da compensação financeira de que trata o § 9º do art. 201 da Constituição; 
+c) de transferências destinadas a promover o equilíbrio atuarial do regime de previdência, na forma definida pelo 
+órgão do Poder Executivo federal responsável pela orientação, pela supervisão e pelo acompanhamento dos 
+regimes próprios de previdência social dos servidores públicos. 
+§ 2º Observado o disposto no inciso IV do § 1º, as despesas com pessoal decorrentes de sentenças judiciais serão 
+incluídas no limite do respectivo Poder ou órgão referido no art. 20. 
+§ 3º Na verificação do atendimento dos limites definidos neste artigo, é vedada a dedução da parcela custeada com 
+recursos aportados para a cobertura do déficit financeiro dos regimes de previdência. (Presidência da República) 
+ 
+Art. 20 
+Art. 20. A repartição dos limites globais do art. 19 não poderá exceder os seguintes percentuais: 
+I - na esfera federal: 
+a) 2,5% (dois inteiros e cinco décimos por cento) para o Legislativo, incluído o Tribunal de Contas da União; 
+b) 6% (seis por cento) para o Judiciário; 
+c) 40,9% (quarenta inteiros e nove décimos por cento) para o Executivo, destacando-se 3% (três por cento) para as 
+despesas com pessoal decorrentes do que dispõem os incisos XIII e XIV do art. 21 da Constituição e o art. 31 da 
+Emenda Constitucional nº 19, repartidos de forma proporcional à média das despesas relativas a cada um destes 
+
+ 
+ 
+ 
+ 
+21 
+www.g7juridico.com.br 
+ 
+ 
+dispositivos, em percentual da receita corrente líquida, verificadas nos três exercícios financeiros imediatamente 
+anteriores ao da publicação desta Lei Complementar; 
+d) 0,6% (seis décimos por cento) para o Ministério Público da União; 
+II - na esfera estadual: 
+a) 3% (três por cento) para o Legislativo, incluído o Tribunal de Contas do Estado; 
+b) 6% (seis por cento) para o Judiciário; 
+c) 49% (quarenta e nove por cento) para o Executivo; 
+d) 2% (dois por cento) para o Ministério Público dos Estados; 
+III - na esfera municipal: 
+a) 6% (seis por cento) para o Legislativo, incluído o Tribunal de Contas do Município, quando houver; 
+b) 54% (cinqüenta e quatro por cento) para o Executivo. 
+§ 1º Nos Poderes Legislativo e Judiciário de cada esfera, os limites serão repartidos entre seus órgãos de forma 
+proporcional à média das despesas com pessoal, em percentual da receita corrente líquida, verificadas nos três 
+exercícios financeiros imediatamente anteriores ao da publicação desta Lei Complementar. 
+§ 2º Para efeito deste artigo entende-se como órgão: 
+I - o Ministério Público; 
+II - no Poder Legislativo: 
+a) Federal, as respectivas Casas e o Tribunal de Contas da União; 
+b) Estadual, a Assembléia Legislativa e os Tribunais de Contas; 
+c) do Distrito Federal, a Câmara Legislativa e o Tribunal de Contas do Distrito Federal; 
+d) Municipal, a Câmara de Vereadores e o Tribunal de Contas do Município, quando houver; 
+III - no Poder Judiciário: 
+a) Federal, os tribunais referidos no art. 92 da Constituição; 
+b) Estadual, o Tribunal de Justiça e outros, quando houver. 
+§ 3º Os limites para as despesas com pessoal do Poder Judiciário, a cargo da União por força do inciso XIII do art. 
+21 da Constituição, serão estabelecidos mediante aplicação da regra do § 1º. 
+§ 4º Nos Estados em que houver Tribunal de Contas dos Municípios, os percentuais definidos nas alíneas a e c do 
+inciso II do caput serão, respectivamente, acrescidos e reduzidos em 0,4% (quatro décimos por cento). 
+§ 5º Para os fins previstos no art. 168 da Constituição, a entrega dos recursos financeiros correspondentes à despesa 
+total com pessoal por Poder e órgão será a resultante da aplicação dos percentuais definidos neste artigo, ou 
+aqueles fixados na lei de diretrizes orçamentárias. 
+§ 6º (VETADO). 
+
+ 
+ 
+ 
+ 
+22 
+www.g7juridico.com.br 
+ 
+ 
+§ 7º Os Poderes e órgãos referidos neste artigo deverão apurar, de forma segregada para aplicação dos limites de 
+que trata este artigo, a integralidade das despesas com pessoal dos respectivos servidores inativos e pensionistas, 
+mesmo que o custeio dessas despesas esteja a cargo de outro Poder ou órgão. (Presidência da República) 
+ 
+Art. 21 
+Art. 21. É nulo de pleno direito: 
+I - o ato que provoque aumento da despesa com pessoal e não atenda: 
+a) às exigências dos arts. 16 e 17 desta Lei Complementar e o disposto no inciso XIII do caput do art. 37 e no § 1º 
+do art. 169 da Constituição Federal; e 
+b) ao limite legal de comprometimento aplicado às despesas com pessoal inativo; 
+II - o ato de que resulte aumento da despesa com pessoal nos 180 (cento e oitenta) dias anteriores ao final do 
+mandato do titular de Poder ou órgão referido no art. 20; 
+III - o ato de que resulte aumento da despesa com pessoal que preveja parcelas a serem implementadas em 
+períodos posteriores ao final do mandato do titular de Poder ou órgão referido no art. 20; 
+IV - a aprovação, a edição ou a sanção, por Chefe do Poder Executivo, por Presidente e demais membros da Mesa 
+ou órgão decisório equivalente do Poder Legislativo, por Presidente de Tribunal do Poder Judiciário e pelo Chefe 
+do Ministério Público, da União e dos Estados, de norma legal contendo plano de alteração, reajuste e 
+reestruturação de carreiras do setor público, ou a edição de ato, por esses agentes, para nomeação de aprovados 
+em concurso público, quando: 
+a) resultar em aumento da despesa com pessoal nos 180 (cento e oitenta) dias anteriores ao final do mandato do 
+titular do Poder Executivo; ou 
+b) resultar em aumento da despesa com pessoal que preveja parcelas a serem implementadas em períodos 
+posteriores ao final do mandato do titular do Poder Executivo. 
+§ 1º As restrições de que tratam os incisos II, III e IV: 
+I - devem ser aplicadas inclusive durante o período de recondução ou reeleição para o cargo de titular do Poder ou 
+órgão autônomo; e 
+II - aplicam-se somente aos titulares ocupantes de cargo eletivo dos Poderes referidos no art. 20. 
+§ 2º Para fins do disposto neste artigo, serão considerados atos de nomeação ou de provimento de cargo público 
+aqueles referidos no § 1º do art. 169 da Constituição Federal ou aqueles que, de qualquer modo, acarretem a 
+criação ou o aumento de despesa obrigatória. (Presidência da República) 
+ 
+Art. 22 
+Art. 22. A verificação do cumprimento dos limites estabelecidos nos arts. 19 e 20 será realizada ao final de cada 
+quadrimestre. 
+
+ 
+ 
+ 
+ 
+23 
+www.g7juridico.com.br 
+ 
+ 
+Parágrafo único. Se a despesa total com pessoal exceder a 95% (noventa e cinco por cento) do limite, são vedados 
+ao Poder ou órgão referido no art. 20 que houver incorrido no excesso: 
+I - concessão de vantagem, aumento, reajuste ou adequação de remuneração a qualquer título, salvo os derivados 
+de sentença judicial ou de determinação legal ou contratual, ressalvada a revisão prevista no inciso X do art. 37 da 
+Constituição; 
+II - criação de cargo, emprego ou função; 
+III - alteração de estrutura de carreira que implique aumento de despesa; 
+IV - provimento de cargo público, admissão ou contratação de pessoal a qualquer título, ressalvada a reposição 
+decorrente de aposentadoria ou falecimento de servidores das áreas de educação, saúde e segurança; 
+V - contratação de hora extra, salvo no caso do disposto no inciso II do § 6º do art. 57 da Constituição e as situações 
+previstas na lei de diretrizes orçamentárias. (Presidência da República) 
+ 
+Art. 23 
+Art. 23. Se a despesa total com pessoal, do Poder ou órgão referido no art. 20, ultrapassar os limites definidos no 
+mesmo artigo, sem prejuízo das medidas previstas no art. 22, o percentual excedente terá de ser eliminado nos 
+dois quadrimestres seguintes, sendo pelo menos um terço no primeiro, adotando-se, entre outras, as providências 
+previstas nos §§ 3º e 4º do art. 169 da Constituição. 
+§ 1º No caso do inciso I do § 3º do art. 169 da Constituição, o objetivo poderá ser alcançado tanto pela extinção de 
+cargos e funções quanto pela redução dos valores a eles atribuídos. 
+§ 2º É facultada a redução temporária da jornada de trabalho com adequação dos vencimentos à nova carga 
+horária. 
+§ 3º Não alcançada a redução no prazo estabelecido e enquanto perdurar o excesso, o Poder ou órgão referido no 
+art. 20 não poderá: 
+I - receber transferências voluntárias; 
+II - obter garantia, direta ou indireta, de outro ente; 
+III - contratar operações de crédito, ressalvadas as destinadas ao pagamento da dívida mobiliária e as que visem à 
+redução das despesas com pessoal. 
+§ 4º As restrições do § 3º aplicam-se imediatamente se a despesa total com pessoal exceder o limite no primeiro 
+quadrimestre do último ano do mandato dos titulares de Poder ou órgão referidos no art. 20. 
+§ 5º As restrições previstas no § 3º deste artigo não se aplicam ao Município em caso de queda de receita real 
+superior a 10% (dez por cento), em comparação ao correspondente quadrimestre do exercício financeiro anterior, 
+devido a: 
+I - diminuição das transferências recebidas do Fundo de Participação dos Municípios decorrente de concessão de 
+isenções tributárias pela União; e 
+
+ 
+ 
+ 
+ 
+24 
+www.g7juridico.com.br 
+ 
+ 
+II - diminuição das receitas recebidas de royalties e participações especiais. 
+§ 6º O disposto no § 5º deste artigo só se aplica caso a despesa total com pessoal do quadrimestre vigente não 
+ultrapasse o limite percentual previsto no art. 19 desta Lei Complementar, considerada, para este cálculo, a receita 
+corrente líquida do quadrimestre correspondente do ano anterior atualizada monetariamente. (Presidência da 
+República) 
+ 
+JURISPRUDÊNCIA / SÚMULAS 
+• ADI 2.238/STF — estrutura constitucional da LRF e limites fiscais nacionais. 
+• ADI 4.167/STF — piso nacional do magistério e reflexo em despesa obrigatória. 
+• SV 37/STF — Judiciário não aumenta vencimentos de servidores com fundamento em isonomia. 
+• Tema 1.218/STF — observância do piso nacional do magistério por Estados, DF e Municípios. 
+ 
+6. ESTÁGIOS DA DESPESA ORÇAMENTÁRIA (BASE NORMATIVA CENTRAL: LEI Nº 4.320/1964, ARTS. 58 A 64) 
+Ciclo da despesa orçamentária (execução) 
+Nos termos da Lei 4.320/64: 
+1º) Empenho (art. 58) 
+Ato que cria obrigação de pagamento para o Estado E torna a dotação indisponível. 
+ 
+2º) Liquidação (art. 63) 
+Verificação do direito adquirido pelo credor. 
+ 
+3º) Pagamento (art. 64) 
+Quitação da obrigação. 
+ 
+ATENÇÃO: Despesa orçamentária só existe após o empenho. 
+Noções Gerais do Ciclo da Despesa 
+Fundamento legal 
+Lei nº 4.320/1964, arts. 58 a 65 
+ 
+CF/88, art. 167, especialmente incisos I, II e V 
+ 
+Regra fundamental de prova 
+Despesa orçamentária somente existe com empenho válido. 
+ 
+
+ 
+ 
+ 
+ 
+25 
+www.g7juridico.com.br 
+ 
+ 
+6.1 EMPENHO 
+• 6.1.1 Conceito técnico aprofundado: Empenho é o ato administrativo vinculado que reserva parcela da dotação 
+orçamentária e constitui obrigação potencial de pagamento para o Estado, condicionada ao implemento de 
+requisitos fáticos e jurídicos posteriores (liquidação). 
+ 
+Nos termos do art. 58 da Lei 4.320/64, o empenho: 
+1º)  cria obrigação “pendente ou não de implemento de condição”; 
+2º) Torna a dotação indisponível. 
+ 
+Lei 4.320/64, art. 58: 
+“Empenho da despesa é o ato emanado de autoridade competente que cria para o Estado obrigação de pagamento, 
+pendente ou não de implemento de condição.” 
+ 
+• 6.1.2 Natureza jurídica 
+ato administrativo vinculado (não há discricionariedade quanto à sua necessidade) 
+ato constitutivo-condicionado (constitui obrigação condicionada) 
+ato contábil-jurídico híbrido (efeitos simultaneamente jurídicos e orçamentários) 
+ 
+ Ato administrativo unilateral 
+ Ato vinculado à existência de crédito orçamentário 
+ Ato constitutivo da obrigação estatal 
+ 
+• 6.1.3 Finalidades estruturais: 
+Garantia de disciplina orçamentária → impede assunção de obrigações sem cobertura financeira 
+Reserva de dotação → evita dupla uƟlização do mesmo crédito 
+Instrumento de controle → permite rastreabilidade da despesa pública 
+ 
+Pegadinha: 
+Empenho não é pagamento, nem liquidação. 
+ 
+a) Ato administrativo discricionário; 
+ 
+b) Inicia a realização da despesa; 
+ 
+
+ 
+ 
+ 
+ 
+26 
+www.g7juridico.com.br 
+ 
+ 
+c) Privativo do ORDENADOR DA DEPESA; 
+ 
+Gera DOIS EFEITOS principais:  
+ 
+CRIA o DEVER DE PAGAMENTO (sujeito a implemento de condição);  
+ 
+IMPÕE A OBRIGATÓRIA RESERVA DAS RECEITAS ORÇAMENTÁRIAS para garantir futuro pagamento (são 
+tornadas “indisponíveis” ou “Carimbadas”). 
+ 
+6.1.4 EFEITOS JURÍDICOS DO EMPENHO 
+ 
+O empenho produz efeitos relevantes: 
+✔ reserva parcela da dotação orçamentária 
+✔ impede sua utilização para outra finalidade 
+✔ formaliza a obrigação orçamentária 
+✔ gera expectativa juridicamente protegida ao credor 
+✔ permite controle contábil, fiscal e externo 
+✔ antecede liquidação e pagamento 
+ 
+Correção técnica 
+O empenho não gera, por si só, direito líquido ao pagamento. 
+O direito exigível depende da liquidação regular da despesa. 
+ 
+Ponto de prova 
+Empenho = obrigação orçamentária potencial. 
+Liquidação = verificação do direito do credor. 
+Pagamento = saída financeira regular. 
+ 
+6.1.5 OBRIGATORIEDADE DO EMPENHO 
+Regra estrutural 
+É vedada a realização de despesa sem prévio empenho. 
+Fundamento: Lei nº 4.320/1964, art. 60. 
+ 
+Função do empenho 
+✔ evita despesa sem dotação 
+
+ 
+ 
+ 
+ 
+27 
+www.g7juridico.com.br 
+ 
+ 
+✔ controla o saldo orçamentário 
+✔ vincula a despesa ao exercício 
+✔ permite controle interno, externo e contábil 
+ 
+Integração com a LRF 
+ 
+A despesa também deve observar: 
+✔ estimativa de impacto — arts. 16 e 17, quando exigida 
+✔ compatibilidade com PPA, LDO e LOA 
+✔ programação financeira e limitação de empenho — arts. 8º e 9º 
+✔ disponibilidade de caixa no final de mandato — art. 42 
+ 
+Ponto crítico 
+Sem empenho válido, não há despesa orçamentária regular. 
+ 
+Bloco 3 
+ 
+6.1.6 ORDENADOR DE DESPESA 
+O empenho é praticado por autoridade competente denominada ordenador de despesa. 
+ 
+• Conceito 
+Ordenador de despesa é o agente público que possui competência legal para: 
+autorizar a despesa 
+determinar o empenho 
+ordenar o pagamento 
+ 
+Ordenador da despesa é a autoridade administrativa: 
+ competente para autorizar empenho, 
+ ordenar a despesa, 
+ e autorizar o pagamento. 
+ 
+Conceito consagrado pelo TCU e pela prática administrativa. 
+ 
+
+ 
+ 
+ 
+ 
+28 
+www.g7juridico.com.br 
+ 
+ 
+• Responsabilidade 
+1) responde administrativamente, civilmente e penalmente 
+2) sujeita-se ao controle dos Tribunais de Contas (CF, art. 71) 
+ 
+O ordenador: 
+ responde pessoalmente por atos ilegais; 
+ pode sofrer imputação de débito pelo TCU; [dolo ou erro grave grosseiro – semelhante ao previsto na LIA 
+– entendimento da AGU] 
+ não se exime por delegação irregular. 
+ O ordenador não é necessariamente o chefe do Poder. 
+ 
+ 
+6.1.7 DESFAZIMENTO DO EMPENHO: O EMPENHO PODE SER DESCONSTITUÍDO: 
+a) Anulação → quando há ilegalidade 
+Ex: despesa sem base contratual válida 
+ 
+b) Cancelamento → quando desaparece o moƟvo da despesa 
+Ex: contrato rescindido 
+ 
+c) Redução (estorno parcial) → ajuste do valor empenhado 
+ 
+d) contingenciar: retardar/postergar o empenho (início de execução da despesa) 
+ 
+• 6.1.8 Controle judicial do empenho - O Poder Judiciário pode exercer controle sobre o empenho, especialmente 
+quanto à: legalidade, finalidade, compatibilidade com devido processo orçamentário. 
+ 
+• Jurisprudência relevante 
+O STF admite controle judicial de atos em matéria financeira, afirmando que atos orçamentários não são imunes 
+ao controle jurisdicional, embora haja deferência institucional ao Executivo. 
+ 
+Possibilidade 
+O empenho pode ser cancelado quando: 
+ não houver execução do objeto; 
+ houver anulação do contrato; 
+
+ 
+ 
+ 
+ 
+29 
+www.g7juridico.com.br 
+ 
+ 
+ ocorrer perda do objeto. 
+ 
+Pegadinha: 
+Empenho cancelado libera a dotação? 
+Ou somente com a anulação da despesa? 
+ 
+Diferença entre cancelamento de empenho e anulação de despesa 
+I - Cancelamento de empenho: quando o empenho é cancelado (por exemplo, porque a despesa não vai mais 
+ocorrer), a dotação orçamentária volta a ficar disponível. Ou seja, o valor que estava comprometido deixa de estar 
+reservado e pode ser usado para outro empenho. 
+ 
+II - Anulação de despesa: refere-se a quando uma despesa já foi liquidada ou paga e, por algum motivo, precisa ser 
+anulada. Nesse caso, não é apenas o empenho que se desfaz, mas também o registro da despesa. A devolução de 
+recursos depende do estágio em que a despesa estava (liquidação, pagamento etc.). 
+ 
+蠷
+ Resumindo 
+I - Se só houve empenho e ele é cancelado, a dotação é liberada imediatamente. 
+II - Se a despesa já foi liquidada ou paga, não basta cancelar o empenho: é preciso anular a despesa para que haja 
+liberação ou ajuste. 
+Em termos práticos: cancelamento de empenho libera a dotação para uso; já a anulação de despesa é necessária 
+quando o gasto já avançou além do empenho. 
+ 
+ 
+6.1.9 TIPOS DE EMPENHO (COM ANÁLISE FUNCIONAL) 
+• a) Empenho ordinário 
+→ valor previamente determinado 
+→ execução imediata 
+Exemplo: compra de equipamento com preço fixo 
+ORDINÁRIO (1x1) – também denominada de comum, o administrador empenha uma despesa certa com valor 
+máximo determinado; 
+ 
+• b) Empenho global 
+→ cobre despesas contratuais de execução continuada 
+Exemplo: 
+
+ 
+ 
+ 
+ 
+30 
+www.g7juridico.com.br 
+ 
+ 
+I - contrato de limpeza por 12 meses 
+II – Locação de imóvel por 2 anos 
+III – Grandes Obras 
+GLOBAL (X x 1) – Utilizado quando se trata do pagamento de um conjunto de despesas que possuem a mesma 
+origem; ou são, pela sua natureza, indissociáveis. 
+ 
+• c) Empenho por estimativa 
+→ valor não previamente determinável 
+Exemplo: 
+I - contas de energia elétrica 
+II - consumo de água 
+ESTIMATIVA (1x?) – despesa certa, porém, de valor indeterminado no momento do empenho; 
+ 
+LEITURA OBRIGATÓRIA — EMPENHO E ORDENADOR DE DESPESA 
+BASE CONSTITUCIONAL E LEGAL 
+• Lei nº 4.320/1964, arts. 58, 59, 60 e 61. 
+• Lei nº 4.320/1964, arts. 62 a 65: liquidação e pagamento como etapas posteriores. 
+• CF, art. 167, I e II: vedação de despesa sem autorização orçamentária. 
+• LRF, arts. 8º e 9º: programação financeira e limitação de empenho. 
+• LRF, arts. 15, 16, 17 e 42: assunção de obrigação e final de mandato. 
+• CF, arts. 70 e 71: controle externo e responsabilidade do gestor. 
+ 
+LEI Nº 4.320/1964 
+Arts. 58, 59, 60 e 61 — Empenho 
+Art. 58. O empenho de despesa é o ato emanado de autoridade competente que cria para o Estado obrigação de 
+pagamento pendente ou não de implemento de condição. 
+Art. 59. O empenho da despesa não poderá exceder o limite dos créditos concedidos. 
+§ 1º Ressalvado o disposto no Art. 67 da Constituição Federal, é vedado aos Municípios empenhar, no último mês 
+do mandato do Prefeito, mais do que o duodécimo da despesa prevista no orçamento vigente. 
+§ 2º Fica, também, vedado aos Municípios, no mesmo período, assumir, por qualquer forma, compromissos 
+financeiros para execução depois do término do mandato do Prefeito. 
+§ 3º As disposições dos parágrafos anteriores não se aplicam nos casos comprovados de calamidade pública. 
+
+ 
+ 
+ 
+ 
+31 
+www.g7juridico.com.br 
+ 
+ 
+§ 4º Reputam-se nulos e de nenhum efeito os empenhos e atos praticados em desacordo com o disposto nos 
+parágrafos 1º e 2º deste artigo, sem prejuízo da responsabilidade do Prefeito nos termos do Art. 1º, inciso V, do 
+Decreto-lei n.º 201, de 27 de fevereiro de 1967. 
+Art. 60. É vedada a realização de despesa sem prévio empenho. 
+§ 1º Em casos especiais previstos na legislação específica será dispensada a emissão da nota de empenho. 
+§ 2º Será feito por estimativa o empenho da despesa cujo montante não se possa determinar. 
+§ 3º É permitido o empenho global de despesas contratuais e outras, sujeitas a parcelamento. 
+Art. 61. Para cada empenho será extraído um documento denominado "nota de empenho" que indicará o nome 
+do credor, a especificação e a importância da despesa bem como a dedução desta do saldo da dotação própria. 
+(Presidência da República) 
+ 
+LEI Nº 4.320/1964 
+Arts. 62 a 65 — Liquidação e pagamento 
+Art. 62. O pagamento da despesa só será efetuado quando ordenado após sua regular liquidação. 
+Art. 63. A liquidação da despesa consiste na verificação do direito adquirido pelo credor tendo por base os títulos 
+e documentos comprobatórios do respectivo crédito. 
+§ 1º Essa verificação tem por fim apurar: 
+I - a origem e o objeto do que se deve pagar; 
+II - a importância exata a pagar; 
+III - a quem se deve pagar a importância, para extinguir a obrigação. 
+§ 2º A liquidação da despesa por fornecimentos feitos ou serviços prestados terá por base: 
+I - o contrato, ajuste ou acordo respectivo; 
+II - a nota de empenho; 
+III - os comprovantes da entrega do material ou da prestação efetiva do serviço. 
+Art. 64. A ordem de pagamento é o despacho exarado por autoridade competente, determinando que a despesa 
+seja paga. 
+Parágrafo único. A ordem de pagamento só poderá ser exarada em documentos processados pelos serviços de 
+contabilidade. 
+Art. 65. O pagamento da despesa será efetuado por tesouraria ou pagadoria regularmente instituídas por 
+estabelecimentos bancários credenciados e, em casos excepcionais, por meio de adiantamento. (Presidência da 
+República) 
+ 
+CONSTITUIÇÃO FEDERAL — ART. 167, I E II 
+Art. 167. São vedados: 
+
+ 
+ 
+ 
+ 
+32 
+www.g7juridico.com.br 
+ 
+ 
+I - o início de programas ou projetos não incluídos na lei orçamentária anual; 
+II - a realização de despesas ou a assunção de obrigações diretas que excedam os créditos orçamentários ou 
+adicionais; (Planalto.gov.br) 
+ 
+LEI DE RESPONSABILIDADE FISCAL — LRF 
+Arts. 8º e 9º — Programação financeira e limitação de empenho 
+Art. 8º. Até trinta dias após a publicação dos orçamentos, nos termos em que dispuser a lei de diretrizes 
+orçamentárias e observado o disposto na alínea c do inciso I do art. 4º, o Poder Executivo estabelecerá a 
+programação financeira e o cronograma de execução mensal de desembolso. 
+Parágrafo único. Os recursos legalmente vinculados a finalidade específica serão utilizados exclusivamente para 
+atender ao objeto de sua vinculação, ainda que em exercício diverso daquele em que ocorrer o ingresso. 
+Art. 9º. Se verificado, ao final de um bimestre, que a realização da receita poderá não comportar o cumprimento 
+das metas de resultado primário ou nominal estabelecidas no Anexo de Metas Fiscais, os Poderes e o Ministério 
+Público promoverão, por ato próprio e nos montantes necessários, nos trinta dias subseqüentes, limitação de 
+empenho e movimentação financeira, segundo os critérios fixados pela lei de diretrizes orçamentárias. 
+§ 1º No caso de restabelecimento da receita prevista, ainda que parcial, a recomposição das dotações cujos 
+empenhos foram limitados dar-se-á de forma proporcional às reduções efetivadas. 
+§ 2º Não serão objeto de limitação as despesas que constituam obrigações constitucionais e legais do ente, inclusive 
+aquelas destinadas ao pagamento do serviço da dívida, as relativas à inovação e ao desenvolvimento científico e 
+tecnológico custeadas por fundo criado para tal finalidade e as ressalvadas pela lei de diretrizes orçamentárias. 
+§ 3º No caso de os Poderes Legislativo e Judiciário e o Ministério Público não promoverem a limitação no prazo 
+estabelecido no caput, é o Poder Executivo autorizado a limitar os valores financeiros segundo os critérios fixados 
+pela lei de diretrizes orçamentárias. (Presidência da República) 
+ 
+LRF — ARTS. 15, 16 E 17 
+Art. 15 
+Art. 15. Serão consideradas não autorizadas, irregulares e lesivas ao patrimônio público a geração de despesa ou 
+assunção de obrigação que não atendam o disposto nos arts. 16 e 17. 
+Art. 16 
+Art. 16. A criação, expansão ou aperfeiçoamento de ação governamental que acarrete aumento da despesa será 
+acompanhado de: 
+I - estimativa do impacto orçamentário-financeiro no exercício em que deva entrar em vigor e nos dois 
+subseqüentes; 
+
+ 
+ 
+ 
+ 
+33 
+www.g7juridico.com.br 
+ 
+ 
+II - declaração do ordenador da despesa de que o aumento tem adequação orçamentária e financeira com a lei 
+orçamentária anual e compatibilidade com o plano plurianual e com a lei de diretrizes orçamentárias. 
+§ 1º Para os fins desta Lei Complementar, considera-se: 
+I - adequada com a lei orçamentária anual, a despesa objeto de dotação específica e suficiente, ou que esteja 
+abrangida por crédito genérico, de forma que somadas todas as despesas da mesma espécie, realizadas e a realizar, 
+previstas no programa de trabalho, não sejam ultrapassados os limites estabelecidos para o exercício; 
+II - compatível com o plano plurianual e a lei de diretrizes orçamentárias, a despesa que se conforme com as 
+diretrizes, objetivos, prioridades e metas previstos nesses instrumentos e não infrinja qualquer de suas disposições. 
+§ 2º A estimativa de que trata o inciso I do caput será acompanhada das premissas e metodologia de cálculo 
+utilizadas. 
+§ 3º Ressalva-se do disposto neste artigo a despesa considerada irrelevante, nos termos em que dispuser a lei de 
+diretrizes orçamentárias. 
+§ 4º As normas do caput constituem condição prévia para: 
+I - empenho e licitação de serviços, fornecimento de bens ou execução de obras; 
+II - desapropriação de imóveis urbanos a que se refere o § 3º do art. 182 da Constituição. 
+Art. 17 
+Art. 17. Considera-se obrigatória de caráter continuado a despesa corrente derivada de lei, medida provisória ou 
+ato administrativo normativo que fixem para o ente a obrigação legal de sua execução por um período superior a 
+dois exercícios. 
+§ 1º Os atos que criarem ou aumentarem despesa de que trata o caput deverão ser instruídos com a estimativa 
+prevista no inciso I do art. 16 e demonstrar a origem dos recursos para seu custeio. 
+§ 2º Para efeito do atendimento do § 1º, o ato será acompanhado de comprovação de que a despesa criada ou 
+aumentada não afetará as metas de resultados fiscais previstas no anexo referido no § 1º do art. 4º, devendo seus 
+efeitos financeiros, nos períodos seguintes, ser compensados pelo aumento permanente de receita ou pela redução 
+permanente de despesa. 
+§ 3º Para efeito do § 2º, considera-se aumento permanente de receita o proveniente da elevação de alíquotas, 
+ampliação da base de cálculo, majoração ou criação de tributo ou contribuição. 
+§ 4º A comprovação referida no § 2º, apresentada pelo proponente, conterá as premissas e metodologia de cálculo 
+utilizadas, sem prejuízo do exame de compatibilidade da despesa com as demais normas do plano plurianual e da 
+lei de diretrizes orçamentárias. 
+§ 5º A despesa de que trata este artigo não será executada antes da implementação das medidas referidas no § 2º, 
+as quais integrarão o instrumento que a criar ou aumentar. 
+§ 6º O disposto no § 1º não se aplica às despesas destinadas ao serviço da dívida nem ao reajustamento de 
+remuneração de pessoal de que trata o inciso X do art. 37 da Constituição. 
+
+ 
+ 
+ 
+ 
+34 
+www.g7juridico.com.br 
+ 
+ 
+§ 7º Considera-se aumento de despesa a prorrogação daquela criada por prazo determinado. (Presidência da 
+República) 
+ 
+LRF — ART. 42 — FINAL DE MANDATO 
+Art. 42. É vedado ao titular de Poder ou órgão referido no art. 20, nos últimos dois quadrimestres do seu mandato, 
+contrair obrigação de despesa que não possa ser cumprida integralmente dentro dele, ou que tenha parcelas a 
+serem pagas no exercício seguinte sem que haja suficiente disponibilidade de caixa para este efeito. 
+Parágrafo único. Na determinação da disponibilidade de caixa serão considerados os encargos e despesas 
+compromissadas a pagar até o final do exercício. (Presidência da República) 
+ 
+CONSTITUIÇÃO FEDERAL — ARTS. 70 E 71 
+Art. 70 — Controle externo e interno 
+Art. 70. A fiscalização contábil, financeira, orçamentária, operacional e patrimonial da União e das entidades da 
+administração direta e indireta, quanto à legalidade, legitimidade, economicidade, aplicação das subvenções e 
+renúncia de receitas, será exercida pelo Congresso Nacional, mediante controle externo, e pelo sistema de 
+controle interno de cada Poder. 
+Parágrafo único. Prestará contas qualquer pessoa física ou jurídica, pública ou privada, que utilize, arrecade, 
+guarde, gerencie ou administre dinheiros, bens e valores públicos ou pelos quais a União responda, ou que, em 
+nome desta, assuma obrigações de natureza pecuniária. (Planalto.gov.br) 
+ 
+Art. 71 — Tribunal de Contas da União 
+Art. 71. O controle externo, a cargo do Congresso Nacional, será exercido com o auxílio do Tribunal de Contas da 
+União, ao qual compete: 
+I - apreciar as contas prestadas anualmente pelo Presidente da República, mediante parecer prévio que deverá ser 
+elaborado em sessenta dias a contar de seu recebimento; 
+II - julgar as contas dos administradores e demais responsáveis por dinheiros, bens e valores públicos da 
+administração direta e indireta, incluídas as fundações e sociedades instituídas e mantidas pelo Poder Público 
+federal, e as contas daqueles que derem causa a perda, extravio ou outra irregularidade de que resulte prejuízo ao 
+erário público; 
+III - apreciar, para fins de registro, a legalidade dos atos de admissão de pessoal, a qualquer título, na administração 
+direta e indireta, incluídas as fundações instituídas e mantidas pelo Poder Público, excetuadas as nomeações para 
+cargo de provimento em comissão, bem como a das concessões de aposentadorias, reformas e pensões, 
+ressalvadas as melhorias posteriores que não alterem o fundamento legal do ato concessório; 
+
+ 
+ 
+ 
+ 
+35 
+www.g7juridico.com.br 
+ 
+ 
+IV - realizar, por iniciativa própria, da Câmara dos Deputados, do Senado Federal, de Comissão técnica ou de 
+inquérito, inspeções e auditorias de natureza contábil, financeira, orçamentária, operacional e patrimonial, nas 
+unidades administrativas dos Poderes Legislativo, Executivo e Judiciário, e demais entidades referidas no inciso II; 
+V - fiscalizar as contas nacionais das empresas supranacionais de cujo capital social a União participe, de forma 
+direta ou indireta, nos termos do tratado constitutivo; 
+VI - fiscalizar a aplicação de quaisquer recursos repassados pela União mediante convênio, acordo, ajuste ou outros 
+instrumentos congêneres, a Estado, ao Distrito Federal ou a Município; 
+VII - prestar as informações solicitadas pelo Congresso Nacional, por qualquer de suas Casas, ou por qualquer das 
+respectivas Comissões, sobre a fiscalização contábil, financeira, orçamentária, operacional e patrimonial e sobre 
+resultados de auditorias e inspeções; 
+VIII - aplicar aos responsáveis, em caso de ilegalidade de despesa ou irregularidade de contas, as sanções previstas 
+em lei, que estabelecerá, entre outras cominações, multa proporcional ao dano causado ao erário; 
+IX - assinar prazo para que o órgão ou entidade adote as providências necessárias ao exato cumprimento da lei, se 
+verificada ilegalidade; 
+X - sustar, se não atendido, a execução do ato impugnado, comunicando a decisão à Câmara dos Deputados e ao 
+Senado Federal; 
+XI - representar ao Poder competente sobre irregularidades ou abusos apurados. (Planalto.gov.br) 
+ 
+JURISPRUDÊNCIA / SÚMULAS 
+• ADI 2.238/STF — responsabilidade fiscal e conformação constitucional da LRF. 
+• ADI 4.048/STF — atos orçamentários e financeiros não são imunes ao controle judicial. 
+• Tema 899/STF — prescritibilidade do ressarcimento ao erário fundado em decisão de Tribunal de Contas. 
+• Súmula 347/STF — Tribunal de Contas pode apreciar constitucionalidade no exercício de suas atribuições 
+ 
+6.2 SUPRIMENTO DE FUNDOS (REGIME ESPECIAL/ADIANTAMENTOS) 
+ 
+• 6.2.1 Conceito técnico: Suprimento de fundos é o regime excepcional de execução de despesa pública mediante 
+entrega de numerário a servidor, para realização de despesas que não possam seguir o procedimento ordinário. 
+ 
+• 6.2.2 Explicação em linguagem simples 
+É uma espécie de “adiantamento controlado”: 
+→ o Estado entrega dinheiro a um servidor 
+→ ele realiza pequenas despesas de execução imediata 
+→ depois presta contas 
+
+ 
+ 
+ 
+ 
+36 
+www.g7juridico.com.br 
+ 
+ 
+ 
+• 6.2.3 Base normativa: Lei 4.320/64, art. 68 e regulamentos administrativos (ex: D. 93.872/86) 
+ 
+• 6.2.4 Finalidade 
+Permitir a realização de despesas: 
+de execução imediata; 
+de pequeno valor; 
+de difícil planejamento prévio. 
+ 
+6.2.5 GESTÃO DO SUPRIMENTO DE FUNDOS 
+Ordenador derivado:  gestor do suprimento de fundos  
+ 
+O suprimento é: 
+✔ concedido por autoridade competente 
+✔ gerido por servidor responsável 
+✔ limitado a hipóteses excepcionais 
+✔ submetido à prestação de contas obrigatória 
+ 
+Agente suprido 
+O servidor que recebe o suprimento executa a despesa, conserva os comprovantes e presta contas no prazo 
+regulamentar. 
+ 
+Cartão de pagamento 
+O chamado “cartão corporativo” é instrumento de pagamento utilizado em regime de suprimento de fundos, não 
+verba livre do agente. 
+ 
+Ponto de controle 
+O cartão não afasta empenho, finalidade pública, limite de valor, documentação, transparência e prestação de 
+contas. 
+ 
+Obs. Nota de empenho de despesa: registro formal de empenho orçamentário feito (suprimento de fundos não 
+tem) 
+ 
+
+ 
+ 
+ 
+ 
+37 
+www.g7juridico.com.br 
+ 
+ 
+6.2.7 LIMITES, RESTRIÇÕES E RESPONSABILIDADE 
+O suprimento de fundos: 
+✔ possui limite de valor definido em regulamento 
+✔ é restrito a despesas específicas 
+✔ exige urgência, pequeno valor ou inviabilidade do procedimento ordinário 
+✔ não substitui licitação nem contratação regular 
+ 
+Exclusivo para pequenos pagamentos de execução imediata  
+ 
+É vedado para: 
+ despesas previsíveis de grande valor 
+ serviços permanentes 
+ fracionamento indevido de despesa 
+ burla ao processo normal de execução 
+ 
+Uso indevido pode gerar: 
+✔ glosa 
+✔ dever de ressarcimento 
+✔ sanção administrativa 
+✔ responsabilização perante o Tribunal de Contas 
+✔ improbidade apenas se presentes os requisitos legais, especialmente dolo após a Lei 14.230/2021 
+ 
+Obs. alcance financeiro: ilícito do gestor do suprimento de fundos que fez uso de forma ilegal/indevida  
+ 
+LEITURA OBRIGATÓRIA — SUPRIMENTO DE FUNDOS 
+BASE CONSTITUCIONAL E LEGAL 
+• Lei nº 4.320/1964, art. 68: regime de adiantamento. 
+• Lei nº 4.320/1964, arts. 60 a 63: empenho e liquidação também informam o regime especial. 
+• CF, arts. 37, caput; 70; 71, II e VIII: legalidade, prestação de contas e sanções. 
+• LRF, art. 1º, §1º: ação planejada, transparente e responsável. 
+• Lei nº 14.133/2021, arts. 72 e 75: contratação direta e vedação de burla ao procedimento regular. 
+• Lei nº 8.429/1992, arts. 9º, 10 e 11, com redação da Lei nº 14.230/2021. 
+
+ 
+ 
+ 
+ 
+38 
+www.g7juridico.com.br 
+ 
+ 
+ 
+LEI Nº 4.320/1964 
+Art. 68 — Regime de adiantamento 
+Art. 68. O regime de adiantamento é aplicável aos casos de despesas expressamente definidos em lei e consiste na 
+entrega de numerário a servidor, sempre precedida de empenho na dotação própria para o fim de realizar despesas, 
+que não possam subordinar-se ao processo normal de aplicação. 
+ 
+Arts. 60 a 63 — Empenho e liquidação 
+Art. 60. É vedada a realização de despesa sem prévio empenho. 
+§ 1º Em casos especiais previstos na legislação específica será dispensada a emissão da nota de empenho. 
+§ 2º Será feito por estimativa o empenho da despesa cujo montante não se possa determinar. 
+§ 3º É permitido o empenho global de despesas contratuais e outras, sujeitas a parcelamento. 
+Art. 61. Para cada empenho será extraído um documento denominado "nota de empenho" que indicará o nome 
+do credor, a especificação e a importância da despesa bem como a dedução desta do saldo da dotação própria. 
+Art. 62. O pagamento da despesa só será efetuado quando ordenado após sua regular liquidação. 
+Art. 63. A liquidação da despesa consiste na verificação do direito adquirido pelo credor tendo por base os títulos 
+e documentos comprobatórios do respectivo crédito. 
+§ 1º Essa verificação tem por fim apurar: 
+I - a origem e o objeto do que se deve pagar; 
+II - a importância exata a pagar; 
+III - a quem se deve pagar a importância, para extinguir a obrigação. 
+§ 2º A liquidação da despesa por fornecimentos feitos ou serviços prestados terá por base: 
+I - o contrato, ajuste ou acordo respectivo; 
+II - a nota de empenho; 
+III - os comprovantes da entrega do material ou da prestação efetiva do serviço. 
+ 
+CONSTITUIÇÃO FEDERAL 
+Art. 37, caput 
+Art. 37. A administração pública direta e indireta de qualquer dos Poderes da União, dos Estados, do Distrito Federal 
+e dos Municípios obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência e, 
+também, ao seguinte: (...) 
+ 
+Art. 70 
+
+ 
+ 
+ 
+ 
+39 
+www.g7juridico.com.br 
+ 
+ 
+Art. 70. A fiscalização contábil, financeira, orçamentária, operacional e patrimonial da União e das entidades da 
+administração direta e indireta, quanto à legalidade, legitimidade, economicidade, aplicação das subvenções e 
+renúncia de receitas, será exercida pelo Congresso Nacional, mediante controle externo, e pelo sistema de 
+controle interno de cada Poder. 
+Parágrafo único. Prestará contas qualquer pessoa física ou jurídica, pública ou privada, que utilize, arrecade, 
+guarde, gerencie ou administre dinheiros, bens e valores públicos ou pelos quais a União responda, ou que, em 
+nome desta, assuma obrigações de natureza pecuniária. 
+ 
+Art. 71, II e VIII 
+Art. 71. O controle externo, a cargo do Congresso Nacional, será exercido com o auxílio do Tribunal de Contas da 
+União, ao qual compete: 
+II - julgar as contas dos administradores e demais responsáveis por dinheiros, bens e valores públicos da 
+administração direta e indireta, incluídas as fundações e sociedades instituídas e mantidas pelo Poder Público 
+federal, e as contas daqueles que derem causa a perda, extravio ou outra irregularidade de que resulte prejuízo ao 
+erário público; 
+(...) 
+VIII - aplicar aos responsáveis, em caso de ilegalidade de despesa ou irregularidade de contas, as sanções previstas 
+em lei, que estabelecerá, entre outras cominações, multa proporcional ao dano causado ao erário; 
+ 
+LEI COMPLEMENTAR Nº 101/2000 — LRF 
+Art. 1º, § 1º 
+§ 1º A responsabilidade na gestão fiscal pressupõe a ação planejada e transparente, em que se previnem riscos e 
+corrigem desvios capazes de afetar o equilíbrio das contas públicas, mediante o cumprimento de metas de 
+resultados entre receitas e despesas e a obediência a limites e condições no que tange a renúncia de receita, 
+geração de despesas com pessoal, da seguridade social e outras, dívidas consolidada e mobiliária, operações de 
+crédito, inclusive por antecipação de receita, concessão de garantia e inscrição em Restos a Pagar. (Presidência da 
+República) 
+ 
+LEI Nº 14.133/2021 — NOVA LEI DE LICITAÇÕES 
+Art. 72 — Contratação direta 
+Art. 72. O processo de contratação direta, que compreende os casos de inexigibilidade e de dispensa de licitação, 
+deverá ser instruído com os seguintes documentos: 
+I - documento de formalização de demanda e, se for o caso, estudo técnico preliminar, análise de riscos, termo de 
+referência, projeto básico ou projeto executivo; 
+
+ 
+ 
+ 
+ 
+40 
+www.g7juridico.com.br 
+ 
+ 
+II - estimativa de despesa, que deverá ser calculada na forma estabelecida no art. 23 desta Lei; 
+III - parecer jurídico e pareceres técnicos, se for o caso, que demonstrem o atendimento dos requisitos exigidos; 
+IV - demonstração da compatibilidade da previsão de recursos orçamentários com o compromisso a ser assumido; 
+V - comprovação de que o contratado preenche os requisitos de habilitação e qualificação mínima necessária; 
+VI - razão da escolha do contratado; 
+VII - justificativa de preço; 
+VIII - autorização da autoridade competente. 
+Parágrafo único. O ato que autoriza a contratação direta ou o extrato decorrente do contrato deverá ser divulgado 
+e mantido à disposição do público em sítio eletrônico oficial. (Presidência da República) 
+ 
+Art. 75 — Dispensa de licitação 
+Art. 75. É dispensável a licitação: 
+I - para contratação que envolva valores inferiores a R$ 100.000,00, no caso de obras e serviços de engenharia ou 
+de serviços de manutenção de veículos automotores; 
+II - para contratação que envolva valores inferiores a R$ 50.000,00, no caso de outros serviços e compras; 
+III - para contratação que mantenha todas as condições definidas em edital de licitação realizada há menos de 1 
+(um) ano, quando se verificar que naquela licitação: 
+a) não surgiram licitantes interessados ou não foram apresentadas propostas válidas; 
+b) as propostas apresentadas consignaram preços manifestamente superiores aos praticados no mercado ou 
+incompatíveis com os fixados pelos órgãos oficiais competentes; 
+(...) 
+VIII - nos casos de emergência ou de calamidade pública, quando caracterizada urgência de atendimento de 
+situação que possa ocasionar prejuízo ou comprometer a continuidade dos serviços públicos ou a segurança de 
+pessoas, obras, serviços, equipamentos e outros bens, públicos ou particulares, e somente para aquisição dos bens 
+necessários ao atendimento da situação emergencial ou calamitosa e para as parcelas de obras e serviços que 
+possam ser concluídas no prazo máximo de 1 (um) ano, contado da data de ocorrência da emergência ou da 
+calamidade, vedadas a prorrogação dos respectivos contratos e a recontratação de empresa já contratada com 
+base no disposto neste inciso. (Presidência da República) 
+§ 1º — cuidado com fracionamento/burla 
+§ 1º Para fins de aferição dos valores que atendam aos limites referidos nos incisos I e II do caput deste artigo, 
+deverão ser observados: 
+I - o somatório do que for despendido no exercício financeiro pela respectiva unidade gestora; 
+II - o somatório da despesa realizada com objetos de mesma natureza, entendidos como tais aqueles relativos a 
+contratações no mesmo ramo de atividade. (Presidência da República) 
+
+ 
+ 
+ 
+ 
+41 
+www.g7juridico.com.br 
+ 
+ 
+ 
+LEI Nº 8.429/1992 — IMPROBIDADE ADMINISTRATIVA 
+Redação atualizada pela Lei nº 14.230/2021. 
+
+
+ Ponto fundamental para prova: atualmente, os atos dos arts. 9º, 10 e 11 exigem conduta dolosa. A Lei 
+14.230/2021 retirou a modalidade culposa do sistema de improbidade. (Presidência da República) 
+Art. 9º — Enriquecimento ilícito 
+Art. 9º. Constitui ato de improbidade administrativa importando em enriquecimento ilícito auferir, mediante a 
+prática de ato doloso, qualquer tipo de vantagem patrimonial indevida em razão do exercício de cargo, de mandato, 
+de função, de emprego ou de atividade nas entidades referidas no art. 1º desta Lei, e notadamente: 
+I - receber, para si ou para outrem, dinheiro, bem móvel ou imóvel, ou qualquer outra vantagem econômica, direta 
+ou indireta, a título de comissão, percentagem, gratificação ou presente de quem tenha interesse, direto ou 
+indireto, que possa ser atingido ou amparado por ação ou omissão decorrente das atribuições do agente público; 
+II - perceber vantagem econômica, direta ou indireta, para facilitar a aquisição, permuta ou locação de bem móvel 
+ou imóvel, ou a contratação de serviços pelas entidades referidas no art. 1º por preço superior ao valor de mercado; 
+III - perceber vantagem econômica, direta ou indireta, para facilitar a alienação, permuta ou locação de bem público 
+ou o fornecimento de serviço por ente estatal por preço inferior ao valor de mercado; 
+IV - utilizar, em obra ou serviço particular, qualquer bem móvel, de propriedade ou à disposição de qualquer das 
+entidades referidas no art. 1º desta Lei, bem como o trabalho de servidores, de empregados ou de terceiros 
+contratados por essas entidades; 
+V - receber vantagem econômica de qualquer natureza, direta ou indireta, para tolerar a exploração ou a prática 
+de jogos de azar, de lenocínio, de narcotráfico, de contrabando, de usura ou de qualquer outra atividade ilícita, ou 
+aceitar promessa de tal vantagem; 
+VI - receber vantagem econômica de qualquer natureza, direta ou indireta, para fazer declaração falsa sobre 
+qualquer dado técnico que envolva obras públicas ou qualquer outro serviço ou sobre quantidade, peso, medida, 
+qualidade ou característica de mercadorias ou bens fornecidos a qualquer das entidades referidas no art. 1º desta 
+Lei; 
+VII - adquirir, para si ou para outrem, no exercício de mandato, de cargo, de emprego ou de função pública, e em 
+razão deles, bens de qualquer natureza, decorrentes dos atos descritos no caput deste artigo, cujo valor seja 
+desproporcional à evolução do patrimônio ou à renda do agente público, assegurada a demonstração pelo agente 
+da licitude da origem dessa evolução; 
+VIII - aceitar emprego, comissão ou exercer atividade de consultoria ou assessoramento para pessoa física ou 
+jurídica que tenha interesse suscetível de ser atingido ou amparado por ação ou omissão decorrente das atribuições 
+do agente público, durante a atividade; 
+
+ 
+ 
+ 
+ 
+42 
+www.g7juridico.com.br 
+ 
+ 
+IX - perceber vantagem econômica para intermediar a liberação ou aplicação de verba pública de qualquer 
+natureza; 
+X - receber vantagem econômica de qualquer natureza, direta ou indiretamente, para omitir ato de ofício, 
+providência ou declaração a que esteja obrigado; 
+XI - incorporar, por qualquer forma, ao seu patrimônio bens, rendas, verbas ou valores integrantes do acervo 
+patrimonial das entidades mencionadas no art. 1º desta Lei; 
+XII - usar, em proveito próprio, bens, rendas, verbas ou valores integrantes do acervo patrimonial das entidades 
+mencionadas no art. 1º desta Lei. (Presidência da República) 
+ 
+Art. 10 — Prejuízo ao erário 
+Art. 10. Constitui ato de improbidade administrativa que causa lesão ao erário qualquer ação ou omissão dolosa, 
+que enseje, efetiva e comprovadamente, perda patrimonial, desvio, apropriação, malbaratamento ou dilapidação 
+dos bens ou haveres das entidades referidas no art. 1º desta Lei, e notadamente: 
+I - facilitar ou concorrer, por qualquer forma, para a indevida incorporação ao patrimônio particular, de pessoa 
+física ou jurídica, de bens, de rendas, de verbas ou de valores integrantes do acervo patrimonial das entidades 
+referidas no art. 1º desta Lei; 
+II - permitir ou concorrer para que pessoa física ou jurídica privada utilize bens, rendas, verbas ou valores 
+integrantes do acervo patrimonial das entidades mencionadas no art. 1º desta Lei, sem a observância das 
+formalidades legais ou regulamentares aplicáveis à espécie; 
+III - doar à pessoa física ou jurídica bem como ao ente despersonalizado, ainda que de fins educativos ou 
+assistências, bens, rendas, verbas ou valores do patrimônio de qualquer das entidades mencionadas no art. 1º desta 
+Lei, sem observância das formalidades legais e regulamentares aplicáveis à espécie; 
+IV - permitir ou facilitar a alienação, permuta ou locação de bem integrante do patrimônio de qualquer das 
+entidades referidas no art. 1º desta Lei, ou ainda a prestação de serviço por parte delas, por preço inferior ao de 
+mercado; 
+V - permitir ou facilitar a aquisição, permuta ou locação de bem ou serviço por preço superior ao de mercado; 
+VI - realizar operação financeira sem observância das normas legais e regulamentares ou aceitar garantia 
+insuficiente ou inidônea; 
+VII - conceder benefício administrativo ou fiscal sem a observância das formalidades legais ou regulamentares 
+aplicáveis à espécie; 
+VIII - frustrar a licitude de processo licitatório ou de processo seletivo para celebração de parcerias com entidades 
+sem fins lucrativos, ou dispensá-los indevidamente, acarretando perda patrimonial efetiva; 
+IX - ordenar ou permitir a realização de despesas não autorizadas em lei ou regulamento; 
+
+ 
+ 
+ 
+ 
+43 
+www.g7juridico.com.br 
+ 
+ 
+X - agir ilicitamente na arrecadação de tributo ou de renda, bem como no que diz respeito à conservação do 
+patrimônio público; 
+XI - liberar verba pública sem a estrita observância das normas pertinentes ou influir de qualquer forma para a sua 
+aplicação irregular; 
+XII - permitir, facilitar ou concorrer para que terceiro se enriqueça ilicitamente; 
+XIII - permitir que se utilize, em obra ou serviço particular, veículos, máquinas, equipamentos ou material de 
+qualquer natureza, de propriedade ou à disposição de qualquer das entidades mencionadas no art. 1º desta Lei, 
+bem como o trabalho de servidor público, empregados ou terceiros contratados por essas entidades; 
+(...) 
+XXII - conceder, aplicar ou manter benefício financeiro ou tributário contrário ao que dispõem o caput e o § 1º do 
+art. 8º-A da Lei Complementar nº 116, de 31 de julho de 2003. 
+§ 1º Nos casos em que a inobservância de formalidades legais ou regulamentares não implicar perda patrimonial 
+efetiva, não ocorrerá imposição de ressarcimento, vedado o enriquecimento sem causa das entidades referidas no 
+art. 1º desta Lei. 
+§ 2º A mera perda patrimonial decorrente da atividade econômica não acarretará improbidade administrativa, 
+salvo se comprovado ato doloso praticado com essa finalidade. (Presidência da República) 
+ 
+Art. 11 — Violação aos princípios 
+Art. 11. Constitui ato de improbidade administrativa que atenta contra os princípios da administração pública a 
+ação ou omissão dolosa que viole os deveres de honestidade, de imparcialidade e de legalidade, caracterizada por 
+uma das seguintes condutas: 
+I - (revogado); 
+II - (revogado); 
+III - revelar fato ou circunstância de que tem ciência em razão das atribuições e que deva permanecer em segredo, 
+propiciando beneficiamento por informação privilegiada ou colocando em risco a segurança da sociedade e do 
+Estado; 
+IV - negar publicidade aos atos oficiais, exceto em razão de sua imprescindibilidade para a segurança da sociedade 
+e do Estado ou de outras hipóteses instituídas em lei; 
+V - frustrar, em ofensa à imparcialidade, o caráter concorrencial de concurso público, de chamamento ou de 
+procedimento licitatório, com vistas à obtenção de benefício próprio, direto ou indireto, ou de terceiros; 
+VI - deixar de prestar contas quando esteja obrigado a fazê-lo, desde que disponha das condições para isso, com 
+vistas a ocultar irregularidades; 
+VII - revelar ou permitir que chegue ao conhecimento de terceiro, antes da respectiva divulgação oficial, teor de 
+medida política ou econômica capaz de afetar o preço de mercadoria, bem ou serviço; 
+
+ 
+ 
+ 
+ 
+44 
+www.g7juridico.com.br 
+ 
+ 
+VIII - descumprir as normas relativas à celebração, fiscalização e aprovação de contas de parcerias firmadas pela 
+administração pública com entidades privadas; 
+IX - (revogado); 
+X - (revogado); 
+XI - nomear cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até o terceiro grau, 
+inclusive, da autoridade nomeante ou de servidor da mesma pessoa jurídica investido em cargo de direção, chefia 
+ou assessoramento, para o exercício de cargo em comissão ou de confiança ou, ainda, de função gratificada na 
+administração pública direta e indireta em qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos 
+Municípios, compreendido o ajuste mediante designações recíprocas; 
+XII - praticar, no âmbito da administração pública e com recursos do erário, ato de publicidade que contrarie o 
+disposto no § 1º do art. 37 da Constituição Federal, de forma a promover inequívoco enaltecimento do agente 
+público e personalização de atos, de programas, de obras, de serviços ou de campanhas dos órgãos públicos. 
+(Presidência da República) 
+ 
+JURISPRUDÊNCIA / SÚMULAS 
+• Tema 899/STF — pretensão de ressarcimento fundada em decisão de Tribunal de Contas é prescritível. 
+• Tema 1.199/STF — Lei nº 14.230/2021 e exigência de dolo para improbidade administrativa. 
+• Súmula 347/STF — controle de constitucionalidade incidental pelos Tribunais de Contas. 
+• Sem súmula específica do STF/STJ exclusivamente sobre suprimento de fundos. 
+ 
+Bloco 4 
+ 
+LIQUIDAÇÃO DA DESPESA PÚBLICA – 2º ESTÁGIO DO CICLO DA DESPESA 
+(Base normativa: Lei nº 4.320/1964, art. 63) 
+ 
+1. CONCEITO E FUNÇÃO SISTÊMICA 
+A liquidação da despesa é a fase da execução orçamentária destinada a verificar o direito adquirido pelo credor, 
+tendo por base: 
+o título jurídico que originou a obrigação 
+a comprovação da prestação (bem entregue ou serviço executado) 
+a apuração do valor devido 
+ 
+Nos termos do art. 63 da Lei 4.320/64, a liquidação consiste na verificação do direito do credor, com base nos títulos 
+e documentos comprobatórios. 
+
+ 
+ 
+ 
+ 
+45 
+www.g7juridico.com.br 
+ 
+ 
+ 
+Lei 4.320/64, art. 63: 
+“A liquidação da despesa consiste na verificação do direito adquirido pelo credor.” 
+ 
+Natureza jurídica: 
+ato administrativo vinculado 
+fase de controle material da despesa 
+etapa que transforma a obrigação potencial (empenho) em obrigação certa, líquida e exigível 
+ 
+Verifica-se: 
+ A entrega do bem ou serviço 
+ A conformidade com o contrato 
+ O valor exato a pagar 
+ Multas ou sanções 
+ A identificação do credor 
+ 
+Liquidação não cria obrigação — apenas confirma. 
+ 
+a) Procedimento administrativo de verificação; 
+ 
+b) A Administração pode realizar GLOSAS (deduções e descontos sobre o valor pendente de pagamento). 
+ 
+c) Quando liquidado: EMPENHO PROCESSADO (DIREITO ADQUIRIDO); 
+ 
+d) Quando liquidado e as glosas alcançarem o valor total: CANCELADO. 
+ 
+e) Quando não for possível liquidar: NÃO PROCESSADO. 
+ 
+ 
+2. QUEM REALIZA A LIQUIDAÇÃO 
+A liquidação é realizada pela Administração Pública, por meio de agentes competentes vinculados à unidade 
+gestora da despesa. 
+ 
+• Sujeitos envolvidos: 
+
+ 
+ 
+ 
+ 
+46 
+www.g7juridico.com.br 
+ 
+ 
+1º) Servidor responsável pela conferência 
+verifica execução contratual 
+ 
+2º) Fiscal do contrato 
+atesta a prestação (Lei 14.133/2021, art. 117 – referência complementar) 
+ 
+3º) Setor contábil/financeiro 
+formaliza a liquidação 
+ 
+4º) Ordenador de despesa 
+autoridade máxima responsável pela validação final 
+ 
+• RESPONSABILIDADE 
+A liquidação envolve responsabilidade: 
+I - técnica (quem atesta) 
+II - administrativa (ordenador) 
+III - contábil (registro) 
+ 
+3. COMO É FEITA A LIQUIDAÇÃO 
+• Procedimento técnico: A liquidação exige a verificação cumulativa de três elementos: 
+1. Origem da obrigação 
+contrato 
+empenho 
+instrumento equivalente 
+ 
+2. Cumprimento da prestação 
+entrega do bem 
+execução do serviço 
+ 
+3. Exatidão do valor devido 
+cálculo 
+conferência de preços 
+adequação ao contrato 
+ 
+
+ 
+ 
+ 
+ 
+47 
+www.g7juridico.com.br 
+ 
+ 
+4. OBJETIVOS DA LIQUIDAÇÃO 
+ 
+A liquidação cumpre funções estruturais essenciais: 
+• a) Controle da legalidade material 
+Verifica se a despesa: 
+corresponde ao contrato 
+respeita a lei 
+ 
+• b) Proteção do erário 
+Evita: 
+pagamentos indevidos 
+superfaturamento 
+duplicidade 
+ 
+• c) Garantia do equilíbrio fiscal 
+Assegura que apenas obrigações legítimas avancem para pagamento. 
+ 
+5. EFEITOS JURÍDICOS DA LIQUIDAÇÃO 
+Quando concluída positivamente, a liquidação: 
+✔ verifica o direito do credor 
+✔ transforma a obrigação potencial em obrigação certa 
+✔ apura o valor devido 
+✔ habilita a despesa para pagamento 
+✔ permite classificar o gasto como processado 
+ 
+Consequência prática 
+Após a liquidação, o credor passa a ter crédito reconhecido pela Administração, respeitados: 
+ordem administrativa, ordem cronológica quando aplicável, disponibilidade financeira e regras legais de 
+pagamento. 
+ 
+Efeitos negativos 
+Irregularidade, pendência documental, inexecução ou divergência de valor podem impedir a liquidação total ou 
+parcial. 
+
+ 
+ 
+ 
+ 
+48 
+www.g7juridico.com.br 
+ 
+ 
+ 
+6. RELAÇÃO COM EMPENHO PROCESSADO E NÃO PROCESSADO 
+• Empenho não processado → ainda não houve liquidação. 
+I - obrigação não verificada 
+II - alto risco de inconsistência 
+ 
+• Empenho processado → já passou pela liquidação. 
+I - obrigação reconhecida 
+II - base para pagamento imediato 
+ 
+Relevância direta para restos a pagar. 
+ 
+ 
+7. GLOSAS NA LIQUIDAÇÃO 
+7.1 CONCEITO: Glosa é o ato de rejeição total ou parcial de valores apresentados pelo credor, quando identificada 
+irregularidade, inconsistência ou descumprimento contratual. 
+Glosa é: 
+• 
+a exclusão parcial ou total de valores na liquidação, 
+• 
+quando constatada irregularidade, excesso ou descumprimento contratual. 
+ 
+Exemplo: 
+• 
+Serviço entregue parcialmente → pagamento proporcional 
+ 
+7.2 NATUREZA JURÍDICA: ato administrativo vinculado ao controle da despesa. 
+ 
+7.3 QUEM REALIZA A GLOSA 
+A glosa pode ser realizada por: 
+fiscal do contrato 
+comissão de medição 
+setor técnico competente 
+ordenador de despesa (validação final) 
+ 
+
+ 
+ 
+ 
+ 
+49 
+www.g7juridico.com.br 
+ 
+ 
+7.4 HIPÓTESES MAIS COMUNS DE GLOSA 
+Inexecução parcial do contrato 
+Serviço prestado em desacordo com especificações 
+Erro de medição (especialmente em obras) 
+Cobrança indevida ou superfaturamento 
+Ausência de documentação comprobatória 
+Descumprimento de cláusulas contratuais 
+ 
+7.5 EFEITOS DA GLOSA 
+redução do valor a ser pago 
+impedimento da liquidação integral 
+eventual necessidade de correção pelo contratado 
+ 
+CONSEQUÊNCIA PRÁTICA 
+A despesa pode: 
+ser parcialmente liquidada 
+permanecer pendente 
+ser rejeitada integralmente 
+ 
+7.6 GLOSA E CANCELAMENTO DE EMPENHO 
+• Situação parcial 
+→ glosa parcial 
+→ liquidação parcial do empenho 
+ 
+• Situação total 
+→ glosa total 
+→ pode levar a: 
+não liquidação 
+cancelamento do empenho 
+ 
+• FUNDAMENTO 
+Se não há direito do credor: 
+→ não há liquidação 
+→ não há razão para manutenção do empenho 
+
+ 
+ 
+ 
+ 
+50 
+www.g7juridico.com.br 
+ 
+ 
+ 
+8. PAGAMENTO 
+É o 3º estágio da despesa pública. 
+Lei 4.320/64, art. 64: 
+“O pagamento da despesa só será efetuado quando ordenado após sua regular liquidação.” 
+a) Somente EMPENHOS PROCESSADOS; 
+ 
+b) ATÉ 31 de dezembro. 
+ 
+Consiste na entrega de numerário ao credor, após empenho e liquidação regulares. 
+ 
+Requisitos básicos 
+✔ empenho válido 
+✔ liquidação regular 
+✔ ordem de pagamento 
+✔ disponibilidade financeira 
+✔ observância das regras de execução 
+ 
+Correção técnica 
+O pagamento não precisa ocorrer até 31 de dezembro. 
+Se a despesa foi empenhada e não paga até o encerramento do exercício, poderá ser inscrita em restos a pagar, 
+desde que preenchidos os requisitos legais. 
+ 
+Ponto de prova 
+Pagamento sem liquidação regular gera risco de dano ao erário e responsabilização. 
+Prazo para pagamento 
+Regra geral 
+O orçamento é anual: Vigora de 1º de janeiro a 31 de dezembro (CF/88, art. 165, §5º); 
+ 
+Pagamento plurianual 
+É possível quando: 
+ houver autorização legal 
+ despesas vinculadas a contratos plurianuais 
+
+ 
+ 
+ 
+ 
+51 
+www.g7juridico.com.br 
+ 
+ 
+ observância do PPA e LDO 
+ 
+O que ocorre se não pagar até 31 de dezembro? 
+Surge o instituto dos RESTOS A PAGAR. 
+ 
+ 
+LEITURA OBRIGATÓRIA — LIQUIDAÇÃO, GLOSA E PAGAMENTO 
+BASE CONSTITUCIONAL E LEGAL 
+• Lei nº 4.320/1964, arts. 62, 63, 64 e 65. 
+• Lei nº 14.133/2021, arts. 117, 140 e 141: fiscalização, recebimento e ordem cronológica. 
+• CF, arts. 37, caput; 70; 71: legalidade, economicidade e controle. 
+• LRF, arts. 16, 17 e 42: regularidade fiscal da obrigação. 
+• Lei nº 4.320/1964, art. 36: vínculo com restos a pagar processados. 
+• CF, art. 100: pagamento de débitos judiciais por precatório ou RPV, quando aplicável. 
+ 
+1. Lei nº 4.320/1964 — arts. 62 a 65 
+Lei nº 4.320/1964 — Planalto 
+Art. 62 — PAGAMENTO 
+Art. 62. O pagamento da despesa só será efetuado quando ordenado após sua regular liquidação. 
+ 
+Art. 63 — LIQUIDAÇÃO 
+Art. 63. A liquidação da despesa consiste na verificação do direito adquirido pelo credor tendo por base os títulos 
+e documentos comprobatórios do respectivo crédito. 
+§ 1º Essa verificação tem por fim apurar: 
+I - a origem e o objeto do que se deve pagar; 
+II - a importância exata a pagar; 
+III - a quem se deve pagar a importância, para extinguir a obrigação. 
+§ 2º A liquidação da despesa por fornecimentos feitos ou serviços prestados terá por base: 
+I - o contrato, ajuste ou acordo respectivo; 
+II - a nota de empenho; 
+III - os comprovantes da entrega do material ou da prestação efetiva do serviço. 
+(Presidência da República) 
+ 
+Art. 64 — ORDEM DE PAGAMENTO 
+
+ 
+ 
+ 
+ 
+52 
+www.g7juridico.com.br 
+ 
+ 
+Art. 64. A ordem de pagamento é o despacho exarado por autoridade competente, determinando que a despesa 
+seja paga. 
+Parágrafo único. A ordem de pagamento só poderá ser exarada em documentos processados pelos serviços de 
+contabilidade. 
+(Presidência da República) 
+ 
+Art. 65 — PAGAMENTO 
+Art. 65. O pagamento da despesa será efetuado por tesouraria ou pagadoria regularmente instituídas por 
+estabelecimentos bancários credenciados e, em casos excepcionais, por meio de adiantamento. 
+(Presidência da República) 
+ 
+2. Lei nº 14.133/2021 — fiscalização, recebimento e ordem cronológica 
+Lei nº 14.133/2021 — Planalto 
+Art. 117 — FISCALIZAÇÃO 
+Art. 117. A execução do contrato deverá ser acompanhada e fiscalizada por 1 (um) ou mais fiscais do contrato, 
+representantes da Administração especialmente designados conforme requisitos estabelecidos no art. 7º desta Lei, 
+ou pelos respectivos substitutos, permitida a contratação de terceiros para assisti-los e subsidiá-los com 
+informações pertinentes a essa atribuição. 
+§ 1º O fiscal do contrato anotará em registro próprio todas as ocorrências relacionadas à execução do contrato, 
+determinando o que for necessário para a regularização das faltas ou dos defeitos observados. 
+§ 2º O fiscal do contrato informará a seus superiores, em tempo hábil para a adoção das medidas convenientes, a 
+situação que demandar decisão ou providência que ultrapasse sua competência. 
+(Presidência da República) 
+ 
+3. Art. 140 — RECEBIMENTO 
+Art. 140. O objeto do contrato será recebido: 
+I - em se tratando de obras e serviços: 
+a) provisoriamente, pelo responsável por seu acompanhamento e fiscalização, mediante termo detalhado, quando 
+verificado o cumprimento das exigências de caráter técnico; 
+b) definitivamente, por servidor ou comissão designada pela autoridade competente, mediante termo detalhado 
+que comprove o atendimento das exigências contratuais; 
+II - em se tratando de compras: 
+a) provisoriamente, de forma sumária, pelo responsável por seu acompanhamento e fiscalização, com verificação 
+posterior da conformidade do material com as exigências contratuais; 
+
+ 
+ 
+ 
+ 
+53 
+www.g7juridico.com.br 
+ 
+ 
+b) definitivamente, por servidor ou comissão designada pela autoridade competente, mediante termo detalhado 
+que comprove o atendimento das exigências contratuais. 
+§ 1º O objeto do contrato poderá ser rejeitado, no todo ou em parte, quando estiver em desacordo com o contrato. 
+§ 2º O recebimento provisório ou definitivo não excluirá a responsabilidade civil pela solidez e pela segurança da 
+obra ou serviço nem a responsabilidade ético-profissional pela perfeita execução do contrato, nos limites 
+estabelecidos pela lei ou pelo contrato. 
+(Presidência da República) 
+ 
+4. Art. 141 — ORDEM CRONOLÓGICA 
+Art. 141. No dever de pagamento pela Administração, será observada a ordem cronológica para cada fonte 
+diferenciada de recursos, subdividida nas seguintes categorias de contratos: 
+I - fornecimento de bens; 
+II - locações; 
+III - prestação de serviços; 
+IV - realização de obras. 
+O §1º permite alteração da ordem cronológica somente em situações específicas e mediante prévia justificativa 
+da autoridade competente e posterior comunicação ao controle interno e ao Tribunal de Contas competente. 
+(Presidência da República) 
+ 
+5. Constituição Federal — arts. 37, 70 e 71 
+Constituição Federal — Planalto 
+Art. 37, caput 
+Art. 37. A administração pública direta e indireta de qualquer dos Poderes da União, dos Estados, do Distrito Federal 
+e dos Municípios obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência e, 
+também, ao seguinte: 
+(Presidência da República) 
+ 
+Art. 70 — CONTROLE 
+Art. 70. A fiscalização contábil, financeira, orçamentária, operacional e patrimonial da União e das entidades da 
+administração direta e indireta, quanto à legalidade, legitimidade, economicidade, aplicação das subvenções e 
+renúncia de receitas, será exercida pelo Congresso Nacional, mediante controle externo, e pelo sistema de controle 
+interno de cada Poder. 
+
+ 
+ 
+ 
+ 
+54 
+www.g7juridico.com.br 
+ 
+ 
+Parágrafo único. Prestará contas qualquer pessoa física ou jurídica, pública ou privada, que utilize, arrecade, 
+guarde, gerencie ou administre dinheiros, bens e valores públicos ou pelos quais a União responda, ou que, em 
+nome desta, assuma obrigações de natureza pecuniária. 
+(Presidência da República) 
+ 
+Art. 71 — TCU 
+O caput estabelece: 
+Art. 71. O controle externo, a cargo do Congresso Nacional, será exercido com o auxílio do Tribunal de Contas da 
+União, ao qual compete: 
+Entre as competências mais importantes: 
+II — julgar as contas dos administradores e demais responsáveis por dinheiro, bens e valores públicos; 
+VIII — aplicar aos responsáveis, em caso de ilegalidade de despesa ou irregularidade de contas, as sanções previstas 
+em lei, incluindo multa proporcional ao dano causado ao erário, quando cabível. (Presidência da República) 
+ 
+6. LRF — arts. 16, 17 e 42 
+Lei de Responsabilidade Fiscal — Planalto 
+Art. 16 — aumento de despesa 
+A criação, expansão ou aperfeiçoamento de ação governamental que aumente despesa deve ser acompanhado de: 
+I — estimativa do impacto orçamentário-financeiro no exercício em que entrar em vigor e nos dois seguintes; 
+II — declaração do ordenador da despesa de que o aumento tem adequação orçamentária e financeira com a LOA 
+e compatibilidade com PPA e LDO. 
+(Presidência da República) 
+ 
+Art. 17 — despesa obrigatória continuada 
+Art. 17. Considera-se obrigatória de caráter continuado a despesa corrente derivada de lei, medida provisória ou 
+ato administrativo normativo que fixem para o ente a obrigação legal de sua execução por um período superior a 
+dois exercícios. 
+(Presidência da República) 
+ 
+7. Art. 42 da LRF — RESTOS A PAGAR NO FINAL DO MANDATO 
+Art. 42. É vedado ao titular de Poder ou órgão referido no art. 20, nos últimos dois quadrimestres do seu mandato, 
+contrair obrigação de despesa que não possa ser cumprida integralmente dentro dele, ou que tenha parcelas a 
+serem pagas no exercício seguinte sem que haja suficiente disponibilidade de caixa para este efeito. 
+
+ 
+ 
+ 
+ 
+55 
+www.g7juridico.com.br 
+ 
+ 
+Parágrafo único. Na determinação da disponibilidade de caixa serão considerados os encargos e despesas 
+compromissadas a pagar até o final do exercício. 
+(Presidência da República) 
+ 
+8. Lei 4.320/1964 — Art. 36: RESTOS A PAGAR 
+Art. 36. Consideram-se Restos a Pagar as despesas empenhadas mas não pagas até o dia 31 de dezembro, 
+distinguindo-se as processadas das não processadas. 
+Parágrafo único. Os empenhos que sorvem a conta de créditos com vigência plurienal, que não tenham sido 
+liquidados, só serão computados como Restos a Pagar no último ano de vigência do crédito. 
+(Presidência da República) 
+ 
+9. CF — Art. 100: PRECATÓRIO E RPV 
+Art. 100. Os pagamentos devidos pelas Fazendas Públicas Federal, Estaduais, Distrital e Municipais, em virtude de 
+sentença judiciária, far-se-ão exclusivamente na ordem cronológica de apresentação dos precatórios e à conta dos 
+créditos respectivos, proibida a designação de casos ou de pessoas nas dotações orçamentárias e nos créditos 
+adicionais abertos para este fim. 
+O artigo também disciplina as hipóteses constitucionais de RPV, além da ordem de pagamento dos precatórios e 
+suas exceções/regras específicas. (Presidência da República) 
+ 
+JURISPRUDÊNCIA / SÚMULAS 
+• RE 870.947/STF — Tema 810: atualização de condenações contra a Fazenda Pública. 
+• REsp 1.495.146/STJ — Tema 905: índices de correção e juros em condenações contra a Fazenda. 
+• SV 17/STF — juros de mora no período constitucional de pagamento de precatório. 
+• Tema 899/STF — efeitos de decisões de Tribunais de Contas e ressarcimento ao erário. 
+ 
+RESTOS A PAGAR – VERSÃO AVANÇADA (NÍVEL MAGISTRATURA) 
+Base normativa central: Lei nº 4.320/1964, art. 36; e Lei de Responsabilidade Fiscal) 
+Lei 4.320/64, art. 36: 
+“Consideram-se Restos a Pagar as despesas empenhadas, mas não pagas até o encerramento do exercício.” 
+ 
+a) Credores de despesas empenhadas em um ano, porém não pagos até 31 de Dezembro. 
+ 
+b) Nominal e por ordem cronológica; 
+ 
+
+ 
+ 
+ 
+ 
+56 
+www.g7juridico.com.br 
+ 
+ 
+c) Quando a despesa estiver programada com crédito plurianual, só haverá a inscrição em restos a pagar após 
+o esgotamento do último ano de vigência da dotação. 
+ 
+d) NÃO pode haver inscrição em restos a pagar nos DOIS ÚLTIMOS QUADRIMESTRES DE MANDATO do 
+governante. 
+ 
+Organização dos restos a pagar 
+ Inscrição no exercício seguinte 
+ Controle contábil específico 
+ Observância da LRF (disponibilidade financeira) 
+ 
+1 CONCEITO E NATUREZA JURÍDICA 
+Restos a pagar são as despesas orçamentárias empenhadas e não pagas até o encerramento do exercício financeiro 
+(31 de dezembro). 
+→ ConsƟtuem mecanismo de conƟnuidade da execução orçamentária, permitindo que obrigações validamente 
+assumidas ultrapassem o exercício financeiro. 
+ 
+• Natureza jurídica 
+prolongamento da execução orçamentária 
+obrigação já constituída (ao menos em nível de empenho) 
+não configuram nova despesa 
+não violam o princípio da anualidade 
+ 
+2 CLASSIFICAÇÃO DOS RESTOS A PAGAR 
+• a) Restos a pagar processados 
+→ despesas empenhadas e liquidadas, mas não pagas 
+a. obrigação certa, líquida e exigível 
+b. credor já cumpriu sua parte 
+ 
+• b) Restos a pagar não processados 
+→ despesas empenhadas, mas não liquidadas 
+a. obrigação ainda não verificada 
+b. depende da execução do contrato ou Entrega 
+ 
+
+ 
+ 
+ 
+ 
+57 
+www.g7juridico.com.br 
+ 
+ 
+ 
+3. REGRAS DE INSCRIÇÃO EM RESTOS A PAGAR 
+Pressuposto básico 
+Existência de empenho válido até 31/12. 
+Requisitos materiais 
+✔ despesa regularmente empenhada 
+✔ obrigação juridicamente existente 
+✔ classificação correta: processado ou não processado 
+✔ observância das regras fiscais e da disponibilidade de caixa 
+Restrição fundamental — LRF, art. 42 
+ 
+Nos dois últimos quadrimestres do mandato, é vedado contrair obrigação de despesa que não possa ser paga no 
+exercício ou que não tenha disponibilidade de caixa. 
+ 
+Consequência 
+Inscrição irregular pode gerar infração fiscal, rejeição de contas, sanção administrativa e responsabilização. 
+Improbidade exige análise dos requisitos da Lei nº 8.429/1992, especialmente dolo. 
+ 
+4. INSCRIÇÃO E PAGAMENTO DOS RESTOS A PAGAR 
+Competência 
+A inscrição é realizada pela unidade responsável pela execução orçamentária, sob responsabilidade do ordenador 
+de despesa e dos setores contábil-financeiros. 
+ 
+Procedimento 
+1º verificar empenhos não pagos em 31/12 
+2º classificar como processados ou não processados 
+3º registrar contabilmente no encerramento do exercício 
+4º controlar disponibilidade de caixa e vinculações 
+ 
+Pagamento 
+
+ 
+ 
+ 
+ 
+58 
+www.g7juridico.com.br 
+ 
+ 
+Ocorre no exercício seguinte, com base no empenho original, disponibilidade financeira, ordem administrativa e 
+regularidade da obrigação. 
+ 
+Reempenho? 
+Regra geral: não há novo empenho. O empenho original permanece como suporte do resto a pagar. 
+ 
+Pagamento dos restos a pagar 
+Condições: 
+ disponibilidade de caixa 
+ prioridade para os processados 
+ 
+Quem pode constar em restos a pagar? 
+✔ Somente: 
+despesas empenhadas 
+ 
+ Nunca: 
+I - despesas não empenhadas 
+II - despesas extraorçamentárias 
+ 
+RESTOS A PAGAR – PROIBIÇÕES, RESTRIÇÕES E EXCEÇÕES (VERSÃO AVANÇADA) 
+(Base: Lei nº 4.320/1964, art. 36; Lei de Responsabilidade Fiscal, especialmente art. 42) 
+ 
+1. REGRA GERAL DE ADMISSIBILIDADE 
+A inscrição em restos a pagar é admitida quando houver: 
+I - despesa regularmente empenhada até 31/12 
+II - obrigação juridicamente existente 
+III - observância das regras fiscais (especialmente disponibilidade de caixa) 
+ 
+2. PROIBIÇÕES ABSOLUTAS (NÚCLEO DURO) 
+2.1 DESPESA SEM EMPENHO → VEDADO EM QUALQUER HIPÓTESE 
+Fundamento: Lei 4.320, art. 60 
+✔ não há restos a pagar sem empenho 
+✔ inscrição sem empenho = nulidade 
+
+ 
+ 
+ 
+ 
+59 
+www.g7juridico.com.br 
+ 
+ 
+ 
+3. INSCRIÇÃO SEM DISPONIBILIDADE DE CAIXA 
+Fundamento central 
+LRF, art. 42. 
+Vedação 
+Nos últimos dois quadrimestres do mandato, é proibido contrair obrigação que: 
+I — não possa ser paga no exercício; ou 
+II — não tenha disponibilidade de caixa suficiente. 
+ 
+Interpretação avançada 
+A vedação alcança: 
+✔ empenho irregular 
+✔ inscrição indevida em restos a pagar 
+✔ postergação artificial de despesas 
+✔ transferência irresponsável de obrigações ao sucessor 
+ 
+Sujeito ativo 
+Aplica-se ao titular do Poder ou órgão autônomo e aos ordenadores responsáveis pela assunção da obrigação. 
+ 
+Ponto de prova 
+O problema não é o resto a pagar em si, mas a obrigação sem lastro financeiro. 
+ 
+RESTOS A PAGAR EM FINAL DE MANDATO 
+Regra 
+São admissíveis, desde que: 
+✔ haja empenho regular 
+✔ exista obrigação válida 
+✔ haja disponibilidade de caixa, quando exigida 
+✔ seja respeitado o art. 42 da LRF 
+ 
+Ponto crítico 
+O final de mandato não proíbe automaticamente restos a pagar. 
+A vedação recai sobre obrigação sem capacidade de pagamento ou sem disponibilidade de caixa. 
+
+ 
+ 
+ 
+ 
+60 
+www.g7juridico.com.br 
+ 
+ 
+ 
+Não se deve inscrever 
+ despesa extraorçamentária 
+ despesa sem empenho 
+ obrigação inexistente, prescrita ou extinta 
+ empenho cancelado 
+ despesa sem execução mínima 
+ 
+Atualização 
+LC nº 212/2025 criou o art. 41-A da LRF, com reação fiscal contra insuficiência de caixa a partir de 2027. 
+ 
+Bloco 5 
+ 
+REGIME ORÇAMENTÁRIO DA DESPESA 
+Competência orçamentária × caixa financeiro 
+ 
+Regra da Lei nº 4.320/1964 
+Pertencem ao exercício financeiro as despesas nele legalmente empenhadas — art. 35, II. 
+ 
+Sentido técnico 
+A despesa orçamentária é apropriada no exercício do empenho, ainda que a liquidação ou o pagamento ocorram 
+posteriormente. 
+ 
+Não confundir 
+✔ regime orçamentário da despesa: critério do empenho 
+✔ regime financeiro de caixa: saída efetiva de numerário 
+✔ regime contábil patrimonial: reconhecimento conforme normas contábeis aplicáveis 
+ 
+Ponto de prova 
+Restos a pagar existem justamente porque a despesa pertence ao exercício do empenho, mas o pagamento pode 
+ocorrer em exercício posterior. 
+ 
+DESPESAS DE EXERCÍCIOS ANTERIORES — DEA 
+
+ 
+ 
+ 
+ 
+61 
+www.g7juridico.com.br 
+ 
+ 
+Conceito 
+Despesas relativas a exercícios encerrados que não foram pagas nem regularmente mantidas como restos a pagar. 
+ 
+Base normativa 
+Lei nº 4.320/1964, art. 37. 
+ 
+Hipóteses clássicas 
+✔ despesa cujo crédito existia, mas não foi processada na época própria 
+✔ restos a pagar cancelados, com direito do credor ainda vigente 
+✔ compromissos reconhecidos após o encerramento do exercício 
+ 
+Regime 
+✔ exigem dotação própria no orçamento atual 
+✔ dependem de reconhecimento administrativo 
+✔ exigem novo empenho no exercício em que serão pagas 
+✔ não podem servir para mascarar falhas deliberadas de execução 
+ 
+Ponto de prova 
+DEA não é sinônimo de resto a pagar. 
+ 
+Quadro Comparativo Completo (Decore) 
+ 
+ 
+LEITURA OBRIGATÓRIA — RESTOS A PAGAR E EXERCÍCIOS ANTERIORES 
+BASE CONSTITUCIONAL E LEGAL 
+• Lei nº 4.320/1964, arts. 35, II; 36; 37; 38. 
+
+ 
+ 
+ 
+ 
+62 
+www.g7juridico.com.br 
+ 
+ 
+• Lei nº 4.320/1964, arts. 58 a 65: empenho, liquidação e pagamento. 
+• LRF, arts. 8º, 9º e 42: programação, limitação e disponibilidade de caixa. 
+• LRF, art. 41-A: reação fiscal a insuficiência de caixa persistente. 
+• CF, art. 100: precatórios e RPVs. 
+• CF, arts. 165 a 169: sistema orçamentário e limites. 
+ 
+Lei nº 4.320/1964 — arts. 35, II; 36; 37; 38 
+Art. 35. Pertencem ao exercício financeiro: 
+II - as despesas nêle legalmente empenhadas. 
+Art. 36. Consideram-se Restos a Pagar as despesas empenhadas mas não pagas até o dia 31 de dezembro 
+distinguindo-se as processadas das não processadas. 
+Parágrafo único. Os empenhos que correm à conta de créditos com vigência plurienal, que não tenham sido 
+liquidados, só serão computados como Restos a Pagar no último ano de vigência do crédito. 
+Art. 37. As despesas de exercícios encerrados, para as quais o orçamento respectivo consignava crédito próprio, 
+com saldo suficiente para atendê-las, que não se tenham processado na época própria, bem como os Restos a Pagar 
+com prescrição interrompida e os compromissos reconhecidos após o encerramento do exercício correspondente 
+poderão ser pagos à conta de dotação específica consignada no orçamento, discriminada por elementos, 
+obedecida, sempre que possível, a ordem cronológica. 
+Art. 38. Reverte à dotação a importância de despesa anulada no exercício; quando a anulação ocorrer após o 
+encerramento dêste considerar-se-á receita do ano em que se efetivar. (Presidência da República) 
+Lei nº 4.320/1964 — arts. 58 a 65 
+Art. 58. O empenho de despesa é o ato emanado de autoridade competente que cria para o Estado obrigação de 
+pagamento pendente ou não de implemento de condição. 
+Art. 59. O empenho da despesa não poderá exceder o limite dos créditos concedidos. 
+§ 1º Ressalvado o disposto no Art. 67 da Constituição Federal, é vedado aos Municípios empenhar, no último mês 
+do mandato do Prefeito, mais do que o duodécimo da despesa prevista no orçamento vigente. 
+§ 2º Fica, também, vedado aos Municípios, no mesmo período, assumir, por qualquer forma, compromissos 
+financeiros para execução depois do término do mandato do Prefeito. 
+§ 3º As disposições dos parágrafos anteriores não se aplicam nos casos comprovados de calamidade pública. 
+§ 4º Reputam-se nulos e de nenhum efeito os empenhos e atos praticados em desacordo com o disposto nos 
+parágrafos 1º e 2º deste artigo, sem prejuízo da responsabilidade do Prefeito nos termos do Art. 1º, inciso V, do 
+Decreto-lei n.º 201, de 27 de fevereiro de 1967. 
+Art. 60. É vedada a realização de despesa sem prévio empenho. 
+§ 1º Em casos especiais previstos na legislação específica será dispensada a emissão da nota de empenho. 
+
+ 
+ 
+ 
+ 
+63 
+www.g7juridico.com.br 
+ 
+ 
+§ 2º Será feito por estimativa o empenho da despesa cujo montante não se possa determinar. 
+§ 3º É permitido o empenho global de despesas contratuais e outras, sujeitas a parcelamento. 
+Art. 61. Para cada empenho será extraído um documento denominado "nota de empenho" que indicará o nome 
+do credor, a especificação e a importância da despesa bem como a dedução desta do saldo da dotação própria. 
+Art. 62. O pagamento da despesa só será efetuado quando ordenado após sua regular liquidação. 
+Art. 63. A liquidação da despesa consiste na verificação do direito adquirido pelo credor tendo por base os títulos 
+e documentos comprobatórios do respectivo crédito. 
+§ 1º Essa verificação tem por fim apurar: 
+I - a origem e o objeto do que se deve pagar; 
+II - a importância exata a pagar; 
+III - a quem se deve pagar a importância, para extinguir a obrigação. 
+§ 2º A liquidação da despesa por fornecimentos feitos ou serviços prestados terá por base: 
+I - o contrato, ajuste ou acôrdo respectivo; 
+II - a nota de empenho; 
+III - os comprovantes da entrega do material ou da prestação efetiva do serviço. 
+Art. 64. A ordem de pagamento é o despacho exarado por autoridade competente, determinando que a despesa 
+seja paga. 
+Parágrafo único. A ordem de pagamento só poderá ser exarada em documentos processados pelos serviços de 
+contabilidade. 
+Art. 65. O pagamento da despesa será efetuado por tesouraria ou pagadoria regularmente instituídas por 
+estabelecimentos bancários credenciados e, em casos excepcionais, por meio de adiantamento. (Presidência da 
+República) 
+LRF — arts. 8º e 9º 
+Art. 8º Até trinta dias após a publicação dos orçamentos, nos termos em que dispuser a lei de diretrizes 
+orçamentárias e observado o disposto na alínea c do inciso I do art. 4º, o Poder Executivo estabelecerá a 
+programação financeira e o cronograma de execução mensal de desembolso. 
+Parágrafo único. Os recursos legalmente vinculados a finalidade específica serão utilizados exclusivamente para 
+atender ao objeto de sua vinculação, ainda que em exercício diverso daquele em que ocorrer o ingresso. 
+Art. 9º Se verificado, ao final de um bimestre, que a realização da receita poderá não comportar o cumprimento 
+das metas de resultado primário ou nominal estabelecidas no Anexo de Metas Fiscais, os Poderes e o Ministério 
+Público promoverão, por ato próprio e nos montantes necessários, nos trinta dias subseqüentes, limitação de 
+empenho e movimentação financeira, segundo os critérios fixados pela lei de diretrizes orçamentárias. 
+§ 1º No caso de restabelecimento da receita prevista, ainda que parcial, a recomposição das dotações cujos 
+empenhos foram limitados dar-se-á de forma proporcional às reduções efetivadas. 
+
+ 
+ 
+ 
+ 
+64 
+www.g7juridico.com.br 
+ 
+ 
+§ 2º Não serão objeto de limitação as despesas que constituam obrigações constitucionais e legais do ente, inclusive 
+aquelas destinadas ao pagamento do serviço da dívida, as relativas à inovação e ao desenvolvimento científico e 
+tecnológico custeadas por fundo criado para tal finalidade e as ressalvadas pela lei de diretrizes orçamentárias. 
+§ 3º No caso de os Poderes Legislativo e Judiciário e o Ministério Público não promoverem a limitação no prazo 
+estabelecido no caput, é o Poder Executivo autorizado a limitar os valores financeiros segundo os critérios fixados 
+pela lei de diretrizes orçamentárias. 
+§ 4º Até o final dos meses de maio, setembro e fevereiro, o Ministro ou Secretário de Estado da Fazenda 
+demonstrará e avaliará o cumprimento das metas fiscais de cada quadrimestre e a trajetória da dívida, em audiência 
+pública na comissão referida no § 1º do art. 166 da Constituição Federal ou conjunta com as comissões temáticas 
+do Congresso Nacional ou equivalente nas Casas Legislativas estaduais e municipais. 
+§ 5º No prazo de noventa dias após o encerramento de cada semestre, o Banco Central do Brasil apresentará, em 
+reunião conjunta das comissões temáticas pertinentes do Congresso Nacional, avaliação do cumprimento dos 
+objetivos e metas das políticas monetária, creditícia e cambial, evidenciando o impacto e o custo fiscal de suas 
+operações e os resultados demonstrados nos balanços. (Presidência da República) 
+LRF — art. 41-A 
+Art. 41-A. A partir de 1º de janeiro de 2027, se verificado, ao final de um exercício, que a disponibilidade de caixa 
+não é suficiente para honrar os compromissos com Restos a Pagar processados e não processados inscritos e com 
+as demais obrigações financeiras, aplica-se imediatamente ao respectivo Poder ou órgão referido no art. 20, até a 
+próxima apuração anual, a vedação à concessão ou à ampliação de incentivo ou benefício de natureza tributária. 
+Parágrafo único. Se verificado que a insuficiência de que trata o caput perdura por 2 (dois) anos consecutivos, 
+aplicam-se imediatamente ao respectivo Poder ou órgão, enquanto perdurar a insuficiência, as vedações previstas 
+nos incisos I, II e III do parágrafo único do art. 22, bem como a vedação à concessão ou à ampliação de incentivo ou 
+benefício de natureza tributária. (Presidência da República) 
+LRF — art. 42 
+Art. 42. É vedado ao titular de Poder ou órgão referido no art. 20, nos últimos dois quadrimestres do seu mandato, 
+contrair obrigação de despesa que não possa ser cumprida integralmente dentro dele, ou que tenha parcelas a 
+serem pagas no exercício seguinte sem que haja suficiente disponibilidade de caixa para este efeito. 
+Parágrafo único. Na determinação da disponibilidade de caixa serão considerados os encargos e despesas 
+compromissadas a pagar até o final do exercício. (Presidência da República) 
+Constituição Federal — art. 100 
+Art. 100. Os pagamentos devidos pelas Fazendas Públicas Federal, Estaduais, Distrital e Municipais, em virtude de 
+sentença judiciária, far-se-ão exclusivamente na ordem cronológica de apresentação dos precatórios e à conta dos 
+créditos respectivos, proibida a designação de casos ou de pessoas nas dotações orçamentárias e nos créditos 
+adicionais abertos para este fim. 
+
+ 
+ 
+ 
+ 
+65 
+www.g7juridico.com.br 
+ 
+ 
+§ 1º Os débitos de natureza alimentícia compreendem aqueles decorrentes de salários, vencimentos, proventos, 
+pensões e suas complementações, benefícios previdenciários e indenizações por morte ou por invalidez, fundadas 
+em responsabilidade civil, em virtude de sentença judicial transitada em julgado, e serão pagos com preferência 
+sobre todos os demais débitos, exceto sobre aqueles referidos no § 2º deste artigo. 
+§ 2º Os débitos de natureza alimentícia cujos titulares, originários ou por sucessão hereditária, tenham 60 
+(sessenta) anos de idade, ou sejam portadores de doença grave, ou pessoas com deficiência, assim definidos na 
+forma da lei, serão pagos com preferência sobre todos os demais débitos, até o valor equivalente ao triplo fixado 
+em lei para os fins do disposto no § 3º deste artigo, admitido o fracionamento para essa finalidade, sendo que o 
+restante será pago na ordem cronológica de apresentação do precatório. 
+§ 3º O disposto no caput deste artigo relativamente à expedição de precatórios não se aplica aos pagamentos de 
+obrigações definidas em leis como de pequeno valor que as Fazendas referidas devam fazer em virtude de sentença 
+judicial transitada em julgado. 
+§ 4º Para os fins do disposto no § 3º, poderão ser fixados, por leis próprias, valores distintos às entidades de direito 
+público, segundo as diferentes capacidades econômicas, sendo o mínimo igual ao valor do maior benefício do 
+regime geral de previdência social. 
+§ 19-A. A União fica autorizada a instituir linha de crédito especial, por intermédio de instituições financeiras 
+estatais federais, destinada exclusivamente à quitação dos precatórios referidos no § 19 deste artigo, nos termos 
+de lei complementar. 
+§ 20. Caso haja precatório com valor superior a 15% (quinze por cento) do montante dos precatórios apresentados 
+nos termos do § 5º deste artigo, 15% (quinze por cento) do valor deste precatório serão pagos até o final do 
+exercício seguinte e o restante em parcelas iguais nos cinco exercícios subsequentes, acrescidas de juros de mora 
+e correção monetária, ou mediante acordos diretos, perante Juízos Auxiliares de Conciliação de Precatórios, com 
+redução máxima de 40% (quarenta por cento) do valor do crédito atualizado, desde que em relação ao crédito não 
+penda recurso ou defesa judicial e que sejam observados os requisitos definidos na regulamentação editada pelo 
+ente federado. 
+§ 21. Ficam a União e os demais entes federativos, nos montantes que lhes são próprios, desde que aceito por 
+ambas as partes, autorizados a utilizar valores objeto de sentenças transitadas em julgado devidos a pessoa jurídica 
+de direito público para amortizar dívidas, vencidas ou vincendas: 
+I - nos contratos de refinanciamento cujos créditos sejam detidos pelo ente federativo que figure como devedor na 
+sentença de que trata o caput deste artigo; 
+II - nos contratos em que houve prestação de garantia a outro ente federativo; 
+III - nos parcelamentos de tributos ou de contribuições sociais; e 
+IV - nas obrigações decorrentes do descumprimento de prestação de contas ou de desvio de recursos. 
+§ 22. A amortização de que trata o § 21 deste artigo: 
+
+ 
+ 
+ 
+ 
+66 
+www.g7juridico.com.br 
+ 
+ 
+I - nas obrigações vencidas, será imputada primeiramente às parcelas mais antigas; 
+II - nas obrigações vincendas, reduzirá uniformemente o valor de cada parcela devida, mantida a duração original 
+do respectivo contrato ou parcelamento. 
+§ 23. Os pagamentos de precatórios pelos Estados, pelo Distrito Federal e pelos Municípios, relativos às suas 
+administrações diretas e indiretas, estão limitados, observado o disposto nos §§ 24, 25, 26 e 28 deste artigo, a: 
+§ 25. Toda medida efetiva de redução de estoque de precatórios promovida pelos Estados, pelo Distrito Federal e 
+pelos Municípios deverá ser contabilizada para fins de apuração do cumprimento do respectivo plano anual de 
+pagamento de precatórios. 
+§ 26. Os pagamentos de precatórios realizados nos termos dos §§ 11 e 21 deste artigo não são considerados para 
+aplicação dos limites de que trata o § 23 deste artigo. 
+§ 27. Se os recursos destinados aos pagamentos de precatórios dos Estados, do Distrito Federal e dos Municípios, 
+observados os limites do § 23 deste artigo, não forem tempestivamente liberados, no todo ou em parte: 
+I - os limites de que trata o § 23 deste artigo serão suspensos; 
+II - o Presidente do Tribunal de Justiça local determinará o sequestro, até o limite do valor devido, das contas 
+municipais, estaduais ou distrital do ente federativo inadimplente para fins de pagamento de precatórios; 
+III - o Governador do Estado ou do Distrito Federal ou o Prefeito do Município inadimplente responderá na forma 
+da legislação de responsabilidade fiscal e de improbidade administrativa; 
+IV - o Estado, o Distrito Federal ou o Município ficará impedido de receber transferências voluntárias, enquanto 
+perdurar a omissão. 
+§ 28. Os Estados, o Distrito Federal e os Municípios, mediante dotação orçamentária específica, poderão efetuar 
+pagamentos de precatórios que superem os limites previstos no § 23 deste artigo. 
+§ 29. É facultado ao credor de precatório dos Estados, do Distrito Federal e dos Municípios que não tenha sido pago 
+em razão do disposto nos §§ 20 ou 23 deste artigo, sem prejuízo dos procedimentos previstos nos §§ 9º e 21 deste 
+artigo, optar pelo recebimento, mediante acordos diretos perante Juízos Auxiliares de Conciliação de Pagamento 
+de Condenações Judiciais contra a Fazenda Pública estadual, municipal ou do Distrito Federal, em parcela única, 
+até o final do exercício seguinte, com renúncia de parcela do valor desse crédito. 
+§ 30. Os valores efetivamente aportados pelos entes federativos nas contas especiais do Poder Judiciário destinadas 
+ao pagamento de precatórios deverão ser imediatamente excluídos do estoque da dívida para fins de apuração do 
+saldo devedor, vedada a incidência de juros, de correção monetária ou de quaisquer acréscimos legais sobre esses 
+valores após sua transferência. (Planalto.gov.br) 
+Constituição Federal — arts. 165 a 169 
+Art. 165. Leis de iniciativa do Poder Executivo estabelecerão: 
+I - o plano plurianual; 
+II - as diretrizes orçamentárias; 
+
+ 
+ 
+ 
+ 
+67 
+www.g7juridico.com.br 
+ 
+ 
+III - os orçamentos anuais. 
+§ 1º A lei que instituir o plano plurianual estabelecerá, de forma regionalizada, as diretrizes, objetivos e metas da 
+administração pública federal para as despesas de capital e outras delas decorrentes e para as relativas aos 
+programas de duração continuada. 
+§ 2º A lei de diretrizes orçamentárias compreenderá as metas e prioridades da administração pública federal, 
+estabelecerá as diretrizes de política fiscal e respectivas metas, em consonância com trajetória sustentável da dívida 
+pública, orientará a elaboração da lei orçamentária anual, disporá sobre as alterações na legislação tributária e 
+estabelecerá a política de aplicação das agências financeiras oficiais de fomento. 
+§ 3º O Poder Executivo publicará, até trinta dias após o encerramento de cada bimestre, relatório resumido da 
+execução orçamentária. 
+§ 4º Os planos e programas nacionais, regionais e setoriais previstos nesta Constituição serão elaborados em 
+consonância com o plano plurianual e apreciados pelo Congresso Nacional. 
+§ 5º A lei orçamentária anual compreenderá: 
+I - o orçamento fiscal referente aos Poderes da União, seus fundos, órgãos e entidades da administração direta e 
+indireta, inclusive fundações instituídas e mantidas pelo Poder Público; 
+II - o orçamento de investimento das empresas em que a União, direta ou indiretamente, detenha a maioria do 
+capital social com direito a voto; 
+III - o orçamento da seguridade social, abrangendo todas as entidades e órgãos a ela vinculados, da administração 
+direta ou indireta, bem como os fundos e fundações instituídos e mantidos pelo Poder Público. 
+§ 6º O projeto de lei orçamentária será acompanhado de demonstrativo regionalizado do efeito, sobre as receitas 
+e despesas, decorrente de isenções, anistias, remissões, subsídios e benefícios de natureza financeira, tributária e 
+creditícia. 
+§ 7º Os orçamentos previstos no § 5º, I e II, deste artigo, compatibilizados com o plano plurianual, terão entre suas 
+funções a de reduzir desigualdades inter-regionais, segundo critério populacional. 
+§ 8º A lei orçamentária anual não conterá dispositivo estranho à previsão da receita e à fixação da despesa, não se 
+incluindo na proibição a autorização para abertura de créditos suplementares e contratação de operações de 
+crédito, ainda que por antecipação de receita, nos termos da lei. 
+§ 9º Cabe à lei complementar: 
+I - dispor sobre o exercício financeiro, a vigência, os prazos, a elaboração e a organização do plano plurianual, da lei 
+de diretrizes orçamentárias e da lei orçamentária anual; 
+II - estabelecer normas de gestão financeira e patrimonial da administração direta e indireta bem como condições 
+para a instituição e funcionamento de fundos; 
+
+ 
+ 
+ 
+ 
+68 
+www.g7juridico.com.br 
+ 
+ 
+III - dispor sobre critérios para a execução equitativa, além de procedimentos que serão adotados quando houver 
+impedimentos legais e técnicos, cumprimento de restos a pagar e limitação das programações de caráter 
+obrigatório, para a realização do disposto nos §§ 11 e 12 do art. 166. 
+§ 10. A administração tem o dever de executar as programações orçamentárias, adotando os meios e as medidas 
+necessários, com o propósito de garantir a efetiva entrega de bens e serviços à sociedade. 
+§ 11. O disposto no § 10 deste artigo, nos termos da lei de diretrizes orçamentárias: 
+I - subordina-se ao cumprimento de dispositivos constitucionais e legais que estabeleçam metas fiscais ou limites 
+de despesas e não impede o cancelamento necessário à abertura de créditos adicionais; 
+II - não se aplica nos casos de impedimentos de ordem técnica devidamente justificados; 
+III - aplica-se exclusivamente às despesas primárias discricionárias. (Presidência da República) 
+Art. 166. Os projetos de lei relativos ao plano plurianual, às diretrizes orçamentárias, ao orçamento anual e aos 
+créditos adicionais serão apreciados pelas duas Casas do Congresso Nacional, na forma do regimento comum. 
+§ 1º Caberá a uma Comissão mista permanente de Senadores e Deputados: 
+I - examinar e emitir parecer sobre os projetos referidos neste artigo e sobre as contas apresentadas anualmente 
+pelo Presidente da República; 
+II - examinar e emitir parecer sobre os planos e programas nacionais, regionais e setoriais previstos nesta 
+Constituição e exercer o acompanhamento e a fiscalização orçamentária, sem prejuízo da atuação das demais 
+comissões do Congresso Nacional e de suas Casas, criadas de acordo com o art. 58. 
+§ 2º As emendas serão apresentadas na Comissão mista, que sobre elas emitirá parecer, e apreciadas, na forma 
+regimental, pelo Plenário das duas Casas do Congresso Nacional. 
+§ 3º As emendas ao projeto de lei do orçamento anual ou aos projetos que o modifiquem somente podem ser 
+aprovadas caso: 
+I - sejam compatíveis com o plano plurianual e com a lei de diretrizes orçamentárias; 
+II - indiquem os recursos necessários, admitidos apenas os provenientes de anulação de despesa, excluídas as que 
+incidam sobre: 
+a) dotações para pessoal e seus encargos; 
+b) serviço da dívida; 
+c) transferências tributárias constitucionais para Estados, Municípios e Distrito Federal; ou 
+III - sejam relacionadas: 
+a) com a correção de erros ou omissões; ou 
+b) com os dispositivos do texto do projeto de lei. 
+§ 4º As emendas ao projeto de lei de diretrizes orçamentárias não poderão ser aprovadas quando incompatíveis 
+com o plano plurianual. 
+
+ 
+ 
+ 
+ 
+69 
+www.g7juridico.com.br 
+ 
+ 
+§ 5º O Presidente da República poderá enviar mensagem ao Congresso Nacional para propor modificação nos 
+projetos a que se refere este artigo enquanto não iniciada a votação, na Comissão mista, da parte cuja alteração é 
+proposta. 
+§ 6º Os projetos de lei do plano plurianual, das diretrizes orçamentárias e do orçamento anual serão enviados pelo 
+Presidente da República ao Congresso Nacional, nos termos da lei complementar a que se refere o art. 165, § 9º. 
+§ 7º Aplicam-se aos projetos mencionados neste artigo, no que não contrariar o disposto nesta seção, as demais 
+normas relativas ao processo legislativo. 
+§ 8º Os recursos que, em decorrência de veto, emenda ou rejeição do projeto de lei orçamentária anual, ficarem 
+sem despesas correspondentes poderão ser utilizados, conforme o caso, mediante créditos especiais ou 
+suplementares, com prévia e específica autorização legislativa. (Presidência da República) 
+Art. 167. São vedados: 
+I - o início de programas ou projetos não incluídos na lei orçamentária anual; 
+II - a realização de despesas ou a assunção de obrigações diretas que excedam os créditos orçamentários ou 
+adicionais; 
+III - a realização de operações de créditos que excedam o montante das despesas de capital, ressalvadas as 
+autorizadas mediante créditos suplementares ou especiais com finalidade precisa, aprovados pelo Poder Legislativo 
+por maioria absoluta; 
+IV - a vinculação de receita de impostos a órgão, fundo ou despesa, ressalvadas a repartição do produto da 
+arrecadação dos impostos a que se referem os arts. 158 e 159, a destinação de recursos para as ações e serviços 
+públicos de saúde, para manutenção e desenvolvimento do ensino e para realização de atividades da administração 
+tributária, como determinado, respectivamente, pelos arts. 198, § 2º, 212 e 37, XXII, e a prestação de garantias às 
+operações de crédito por antecipação de receita, previstas no art. 165, § 8º, bem como o disposto no § 4º deste 
+artigo; 
+V - a abertura de crédito suplementar ou especial sem prévia autorização legislativa e sem indicação dos recursos 
+correspondentes; 
+VI - a transposição, o remanejamento ou a transferência de recursos de uma categoria de programação para outra 
+ou de um órgão para outro, sem prévia autorização legislativa; 
+VII - a concessão ou utilização de créditos ilimitados; 
+VIII - a utilização, sem autorização legislativa específica, de recursos dos orçamentos fiscal e da seguridade social 
+para suprir necessidade ou cobrir déficit de empresas, fundações e fundos, inclusive dos mencionados no art. 165, 
+§ 5º; 
+IX - a instituição de fundos de qualquer natureza, sem prévia autorização legislativa; 
+
+ 
+ 
+ 
+ 
+70 
+www.g7juridico.com.br 
+ 
+ 
+X - a transferência voluntária de recursos e a concessão de empréstimos, inclusive por antecipação de receita, pelos 
+Governos Federal e Estaduais e suas instituições financeiras, para pagamento de despesas com pessoal ativo, 
+inativo e pensionista, dos Estados, do Distrito Federal e dos Municípios; 
+XI - a utilização dos recursos provenientes das contribuições sociais de que trata o art. 195, I, a, e II, para a realização 
+de despesas distintas do pagamento de benefícios do regime geral de previdência social de que trata o art. 201; 
+XII - na forma estabelecida na lei complementar de que trata o § 22 do art. 40, a utilização de recursos de regime 
+próprio de previdência social, incluídos os valores integrantes dos fundos previstos no art. 249, para a realização 
+de despesas distintas do pagamento dos benefícios previdenciários do respectivo fundo vinculado àquele regime e 
+das despesas necessárias à sua organização e ao seu funcionamento; 
+XIII - a transferência voluntária de recursos, a concessão de avais, as garantias e as subvenções pela União e a 
+concessão de empréstimos e de financiamentos por instituições financeiras federais aos Estados, ao Distrito Federal 
+e aos Municípios na hipótese de descumprimento das regras gerais de organização e de funcionamento de regime 
+próprio de previdência social. 
+XIV - a criação de fundo público, quando seus objetivos puderem ser alcançados mediante a vinculação de receitas 
+orçamentárias específicas ou mediante a execução direta por programação orçamentária e financeira de órgão ou 
+entidade da administração pública. 
+§ 1º Nenhum investimento cuja execução ultrapasse um exercício financeiro poderá ser iniciado sem prévia 
+inclusão no plano plurianual, ou sem lei que autorize a inclusão, sob pena de crime de responsabilidade. 
+§ 2º Os créditos especiais e extraordinários terão vigência no exercício financeiro em que forem autorizados, salvo 
+se o ato de autorização for promulgado nos últimos quatro meses daquele exercício, caso em que, reabertos nos 
+limites de seus saldos, serão incorporados ao orçamento do exercício financeiro subseqüente. 
+§ 3º A abertura de crédito extraordinário somente será admitida para atender a despesas imprevisíveis e urgentes, 
+como as decorrentes de guerra, comoção interna ou calamidade pública, observado o disposto no art. 62. 
+(Presidência da República) 
+Art. 168. Os recursos correspondentes às dotações orçamentárias, compreendidos os créditos suplementares e 
+especiais, destinados aos órgãos dos Poderes Legislativo e Judiciário, do Ministério Público e da Defensoria Pública, 
+ser-lhes-ão entregues até o dia 20 de cada mês, em duodécimos, na forma da lei complementar a que se refere o 
+art. 165, § 9º. 
+§ 1º É vedada a transferência a fundos de recursos financeiros oriundos de repasses duodecimais. 
+§ 2º O saldo financeiro decorrente dos recursos entregues na forma do caput deste artigo deve ser restituído ao 
+caixa único do Tesouro do ente federativo, ou terá seu valor deduzido das primeiras parcelas duodecimais do 
+exercício seguinte. 
+Art. 169. A despesa com pessoal ativo e inativo e pensionistas da União, dos Estados, do Distrito Federal e dos 
+Municípios não pode exceder os limites estabelecidos em lei complementar. 
+
+ 
+ 
+ 
+ 
+71 
+www.g7juridico.com.br 
+ 
+ 
+§ 1º A concessão de qualquer vantagem ou aumento de remuneração, a criação de cargos, empregos e funções ou 
+alteração de estrutura de carreiras, bem como a admissão ou contratação de pessoal, a qualquer título, pelos 
+órgãos e entidades da administração direta ou indireta, inclusive fundações instituídas e mantidas pelo poder 
+público, só poderão ser feitas: 
+I - se houver prévia dotação orçamentária suficiente para atender às projeções de despesa de pessoal e aos 
+acréscimos dela decorrentes; 
+II - se houver autorização específica na lei de diretrizes orçamentárias, ressalvadas as empresas públicas e as 
+sociedades de economia mista. 
+§ 2º Decorrido o prazo estabelecido na lei complementar referida neste artigo para a adaptação aos parâmetros ali 
+previstos, serão imediatamente suspensos todos os repasses de verbas federais ou estaduais aos Estados, ao 
+Distrito Federal e aos Municípios que não observarem os referidos limites. 
+§ 3º Para o cumprimento dos limites estabelecidos com base neste artigo, durante o prazo fixado na lei 
+complementar referida no caput, a União, os Estados, o Distrito Federal e os Municípios adotarão as seguintes 
+providências: 
+I - redução em pelo menos vinte por cento das despesas com cargos em comissão e funções de confiança; 
+II - exoneração dos servidores não estáveis. 
+§ 4º Se as medidas adotadas com base no parágrafo anterior não forem suficientes para assegurar o cumprimento 
+da determinação da lei complementar referida neste artigo, o servidor estável poderá perder o cargo, desde que 
+ato normativo motivado de cada um dos Poderes especifique a atividade funcional, o órgão ou unidade 
+administrativa objeto da redução de pessoal. 
+§ 5º O servidor que perder o cargo na forma do parágrafo anterior fará jus a indenização correspondente a um mês 
+de remuneração por ano de serviço. 
+§ 6º O cargo objeto da redução prevista nos parágrafos anteriores será considerado extinto, vedada a criação de 
+cargo, emprego ou função com atribuições iguais ou assemelhadas pelo prazo de quatro anos. 
+§ 7º Lei federal disporá sobre as normas gerais a serem obedecidas na efetivação do disposto no § 4º. (Presidência 
+da República) 
+ 
+JURISPRUDÊNCIA / SÚMULAS 
+• ADI 2.238/STF — validade estrutural da LRF e limites à gestão fiscal irresponsável. 
+• ADI 6.357/STF — flexibilização fiscal excepcional em situação extraordinária. 
+• RE 870.947/STF — Tema 810: reflexos financeiros em condenações da Fazenda. 
+• STJ, Tema 905 — atualização monetária e juros contra a Fazenda Pública. 
+ 
+ 
+
+ 
+ 
+ 
+ 
+72 
+www.g7juridico.com.br 
+ 
+ 
+CODIFICAÇÃO DA DESPESA — NATUREZA DA DESPESA 
+Base técnica: MCASP 11ª edição e Portarias STN/SOF 
+ 
+Finalidade 
+A codificação da despesa pública permite: 
+✔ padronizar a identificação do gasto 
+✔ consolidar contas públicas nacionais 
+✔ controlar execução orçamentária e fiscal 
+✔ comparar dados entre entes federativos 
+✔ alimentar RREO, RGF, Siconfi e demonstrativos fiscais 
+Estrutura mínima da natureza da despesa 
+Categoria econômica + grupo de natureza + modalidade de aplicação + elemento de despesa. 
+ 
+Formato usual 
+C.G.MM.EE 
+Exemplo: 3.3.90.30 
+3 = corrente | 3 = outras correntes | 90 = aplicação direta | 30 = material de consumo 
+ 
+Ponto de prova 
+A codificação é operacional, mas tem função jurídica de controle e transparência. 
+ 
+A codificação da despesa é o sistema numérico que: 
+ identifica e organiza a despesa orçamentária; 
+ permite padronização nacional; 
+ viabiliza controle, execução, transparência e consolidação das contas públicas. 
+ 
+➡ Trata-se de técnica contábil-orçamentária, não de princípio jurídico. 
+ 
+Para garantir a organização e a transparência na gestão pública.  
+ 
+São códigos de no mínimo 6 dígitos e no máximo 8, que identificam a natureza, a função e o objeto das despesas.  
+ 
+Aqui está um resumo da codificação: 
+
+ 
+ 
+ 
+ 
+73 
+www.g7juridico.com.br 
+ 
+ 
+1. Primeiro Dígito: Categoria Econômica 
+2. Segundo Dígito: Grupo de Natureza de Despesa 
+3. Terceiro e Quarto Dígitos: Modalidade de Aplicação 
+4. Quinto e Sexto Dígitos: Elemento de Despesa 
+5. Sétimo e Oitavo Dígitos: Item de Despesa (facultativos). 
+ 
+Ex: x.x.xx.xx  ou x.x.xx.xx.yy  
+ 
+CODIFICAÇÃO — LEITURA PRÁTICA 
+Estrutura mínima — 6 dígitos 
+C.G.MM.EE 
+C — categoria econômica 
+3: despesas correntes 
+4: despesas de capital 
+ 
+G — grupo de natureza da despesa 
+1 pessoal e encargos 
+2 juros e encargos da dívida 
+3 outras despesas correntes 
+4 investimentos 
+5 inversões financeiras 
+6 amortização da dívida 
+ 
+MM — modalidade de aplicação 
+Indica se a aplicação é direta, transferência a outro ente, consórcio, entidade privada etc. 
+ 
+EE — elemento de despesa 
+Identifica o objeto do gasto: material, serviço, obras, equipamentos, pessoal, indenizações. 
+ 
+Desdobramento facultativo 
+7º e 8º dígitos podem detalhar subelemento. 
+ 
+A codificação mínima obrigatória da despesa orçamentária possui 6 dígitos, assim distribuídos: 
+Toda despesa orçamentária deve ser identificada, no mínimo, por 6 dígitos. 
+
+ 
+ 
+ 
+ 
+74 
+www.g7juridico.com.br 
+ 
+ 
+a) Categoria econômica (1º dígito) 
+• 
+3 → Despesas Correntes 
+• 
+4 → Despesas de Capital 
+ 
+b) Grupo de Natureza da Despesa – GND (2º dígito) 
+ 
+c) Modalidade de aplicação (3º e 4º dígitos) 
+Indica: 
+como os recursos serão aplicados; 
+- se diretamente ou por transferência; 
+- se a execução é intraorçamentária. 
+ 
+ 
+d) Elemento de despesa (5º e 6º dígitos) 
+Identifica:  
+I - o objeto do gasto; 
+II - o tipo de bem ou serviço adquirido. 
+ 
+Exemplos: 
+30 → Material de consumo 
+39 → Outros serviços de terceiros – pessoa jurídica 
+ 
+Exemplo completo de codificação mínima (6 dígitos) 
+3.3.90.39 
+Interpretação: 
+3 → Despesa corrente 
+3 → Outras despesas correntes 
+90 → Aplicação direta 
+39 → Serviços de terceiros – PJ 
+ 
+DETALHAMENTO OPCIONAL – ATÉ 8 DÍGITOS 
+
+ 
+ 
+ 
+ 
+75 
+www.g7juridico.com.br 
+ 
+ 
+A codificação pode ser detalhada além do mínimo, para: 
+ maior controle gerencial; 
+ transparência; 
+ necessidades específicas do ente federativo. 
+ 
+➡ Esse detalhamento é opcional, não obrigatório. 
+. 
+ 
+LEITURA OBRIGATÓRIA — CODIFICAÇÃO E NATUREZA DA DESPESA 
+BASE CONSTITUCIONAL E LEGAL 
+• Lei nº 4.320/1964, arts. 12 e 13: classificação econômica. 
+• Lei nº 4.320/1964, arts. 85 a 89: contabilidade pública e evidenciação. 
+• LRF, arts. 48 e 48-A: transparência da gestão fiscal. 
+• LRF, arts. 52 a 55: RREO e RGF. 
+• CF, art. 70: fiscalização contábil, financeira, orçamentária, operacional e patrimonial. 
+• Normas STN/SOF: MCASP, MDF e classificação por natureza da despesa. 
+ 
+Lei nº 4.320/1964 — arts. 12 e 13 
+Art. 12. A despesa será classificada nas seguintes categorias econômicas: 
+DESPESAS CORRENTES 
+Despesas de Custeio 
+Transferências Correntes 
+DESPESAS DE CAPITAL 
+Investimentos 
+Inversões Financeiras 
+Transferências de Capital 
+§ 1º Classificam-se como Despesas de Custeio as dotações para manutenção de serviços anteriormente criados, 
+inclusive as destinadas a atender a obras de conservação e adaptação de bens imóveis. 
+§ 2º Classificam-se como Transferências Correntes as dotações para despesas as quais não corresponda 
+contraprestação direta em bens ou serviços, inclusive para contribuições e subvenções destinadas a atender à 
+manutenção de outras entidades de direito público ou privado. 
+§ 3º Consideram-se subvenções, para os efeitos desta lei, as transferências destinadas a cobrir despesas de custeio 
+das entidades beneficiadas, distinguindo-se como: 
+
+ 
+ 
+ 
+ 
+76 
+www.g7juridico.com.br 
+ 
+ 
+I - subvenções sociais, as que se destinem a instituições públicas ou privadas de caráter assistencial ou cultural, sem 
+finalidade lucrativa; 
+II - subvenções econômicas, as que se destinem a emprêsas públicas ou privadas de caráter industrial, comercial, 
+agrícola ou pastoril. 
+§ 4º Classificam-se como investimentos as dotações para o planejamento e a execução de obras, inclusive as 
+destinadas à aquisição de imóveis considerados necessários à realização destas últimas, bem como para os 
+programas especiais de trabalho, aquisição de instalações, equipamentos e material permanente e constituição ou 
+aumento do capital de emprêsas que não sejam de caráter comercial ou financeiro. 
+§ 5º Classificam-se como Inversões Financeiras as dotações destinadas a: 
+I - aquisição de imóveis, ou de bens de capital já em utilização; 
+II - aquisição de títulos representativos do capital de emprêsas ou entidades de qualquer espécie, já constituídas, 
+quando a operação não importe aumento do capital; 
+III - constituição ou aumento do capital de entidades ou emprêsas que visem a objetivos comerciais ou financeiros, 
+inclusive operações bancárias ou de seguros. 
+§ 6º São Transferências de Capital as dotações para investimentos ou inversões financeiras que outras pessoas de 
+direito público ou privado devam realizar, independentemente de contraprestação direta em bens ou serviços, 
+constituindo essas transferências auxílios ou contribuições, segundo derivem diretamente da Lei de Orçamento ou 
+de lei especial anterior, bem como as dotações para amortização da dívida pública. 
+Art. 13. Observadas as categorias econômicas do art. 12, a discriminação ou especificação da despesa por 
+elementos, em cada unidade administrativa ou órgão de govêrno, obedecerá ao seguinte esquema: 
+DESPESAS CORRENTES 
+Despesas de Custeio 
+Pessoa 
+Civil 
+Pessoa 
+Militar 
+Material 
+de 
+Consumo 
+Serviços 
+de 
+Terceiros 
+Encargos Diversos 
+Transferências Correntes 
+Subvenções 
+Sociais 
+Subvenções 
+Econômicas 
+Inativos 
+Pensionistas 
+Salário 
+Família 
+e 
+Abono 
+Familiar 
+Juros 
+da 
+Dívida 
+Pública 
+
+ 
+ 
+ 
+ 
+77 
+www.g7juridico.com.br 
+ 
+ 
+Contribuições 
+de 
+Previdência 
+Social 
+Diversas Transferências Correntes. 
+DESPESAS DE CAPITAL 
+Investimentos 
+Obras 
+Públicas 
+Serviços 
+em 
+Regime 
+de 
+Programação 
+Especial 
+Equipamentos 
+e 
+Instalações 
+Material 
+Permanente 
+Participação em Constituição ou Aumento de Capital de Emprêsas ou Entidades Industriais ou Agrícolas 
+Inversões Financeiras 
+Aquisição 
+de 
+Imóveis 
+Participação em Constituição ou Aumento de Capital de Emprêsas ou Entidades Comerciais ou Financeiras 
+Aquisição 
+de 
+Títulos 
+Representativos 
+de 
+Capital 
+de 
+Emprêsas 
+em 
+Funcionamento 
+Constituição 
+de 
+Fundos 
+Rotativos 
+Concessão 
+de 
+Empréstimos 
+Diversas Inversões Financeiras 
+Transferências de Capital 
+Amortização 
+da 
+Dívida 
+Pública 
+Auxílios 
+para 
+Obras 
+Públicas 
+Auxílios 
+para 
+Equipamentos 
+e 
+Instalações 
+Auxílios 
+para 
+Inversões 
+Financeiras 
+Outras Contribuições. (Presidência da República) 
+Lei nº 4.320/1964 — arts. 85 a 89 
+Art. 85. Os serviços de contabilidade serão organizados de forma a permitirem o acompanhamento da execução 
+orçamentária, o conhecimento da composição patrimonial, a determinação dos custos dos serviços industriais, o 
+levantamento dos balanços gerais, a análise e a interpretação dos resultados econômicos e financeiros. 
+Art. 86. A escrituração sintética das operações financeiras e patrimoniais efetuar-se-á pelo método das partidas 
+dobradas. 
+Art. 87. Haverá contrôle contábil dos direitos e obrigações oriundos de ajustes ou contratos em que a administração 
+pública fôr parte. 
+Art. 88. Os débitos e créditos serão escriturados com individuação do devedor ou do credor e especificação da 
+natureza, importância e data do vencimento, quando fixada. 
+Art. 89. A contabilidade evidenciará os fatos ligados à administração orçamentária, financeira patrimonial e 
+industrial. (Presidência da República) 
+
+ 
+ 
+ 
+ 
+78 
+www.g7juridico.com.br 
+ 
+ 
+LRF — arts. 48 e 48-A 
+Art. 48. São instrumentos de transparência da gestão fiscal, aos quais será dada ampla divulgação, inclusive em 
+meios eletrônicos de acesso público: os planos, orçamentos e leis de diretrizes orçamentárias; as prestações de 
+contas e o respectivo parecer prévio; o Relatório Resumido da Execução Orçamentária e o Relatório de Gestão 
+Fiscal; e as versões simplificadas desses documentos. 
+§ 1º A transparência será assegurada também mediante: 
+I – incentivo à participação popular e realização de audiências públicas, durante os processos de elaboração e 
+discussão dos planos, lei de diretrizes orçamentárias e orçamentos; 
+II – liberação ao pleno conhecimento e acompanhamento da sociedade, em tempo real, de informações 
+pormenorizadas sobre a execução orçamentária e financeira, em meios eletrônicos de acesso público; 
+III – adoção de sistema integrado de administração financeira e controle, que atenda a padrão mínimo de qualidade 
+estabelecido pelo Poder Executivo da União e ao disposto no art. 48-A. 
+§ 2º A União, os Estados, o Distrito Federal e os Municípios disponibilizarão suas informações e dados contábeis, 
+orçamentários e fiscais conforme periodicidade, formato e sistema estabelecidos pelo órgão central de 
+contabilidade da União, os quais deverão ser divulgados em meio eletrônico de amplo acesso público. 
+§ 3º Os Estados, o Distrito Federal e os Municípios encaminharão os dados contábeis, orçamentários e fiscais 
+conforme periodicidade, formato e sistema estabelecidos pelo órgão central de contabilidade da União, os quais 
+deverão ser divulgados em meio eletrônico de amplo acesso público. 
+§ 4º A inobservância do disposto nos §§ 2º e 3º ensejará as penalidades previstas no § 2º do art. 51. 
+§ 5º Nos casos de envio conforme disposto no § 2º, para todos os efeitos, será considerado o ente da Federação 
+que tiver realizado o envio no prazo e nas condições estabelecidas. 
+Art. 48-A. Para os fins a que se refere o inciso II do parágrafo único do art. 48, os entes da Federação disponibilizarão 
+a qualquer pessoa física ou jurídica o acesso a informações referentes a: 
+I – quanto à despesa: todos os atos praticados pelas unidades gestoras no decorrer da execução da despesa, no 
+momento de sua realização, com a disponibilização mínima dos dados referentes ao número do correspondente 
+processo, ao bem fornecido ou ao serviço prestado, à pessoa física ou jurídica beneficiária do pagamento e, quando 
+for o caso, ao procedimento licitatório realizado; 
+II – quanto à receita: o lançamento e o recebimento de toda a receita das unidades gestoras, inclusive referente a 
+recursos extraordinários. (Presidência da República) 
+LRF — arts. 52 a 55 
+Art. 52. O relatório a que se refere o § 3º do art. 165 da Constituição abrangerá todos os Poderes e o Ministério 
+Público, será publicado até trinta dias após o encerramento de cada bimestre e composto de: 
+I - balanço orçamentário, que especificará, por categoria econômica, as: 
+a) receitas por fonte, informando as realizadas e a realizar, bem como a previsão atualizada; 
+
+ 
+ 
+ 
+ 
+79 
+www.g7juridico.com.br 
+ 
+ 
+b) despesas por grupo de natureza, discriminando a dotação para o exercício, a despesa liquidada e o saldo; 
+II - demonstrativos da execução das: 
+a) receitas, por categoria econômica e fonte, especificando a previsão inicial, a previsão atualizada para o exercício, 
+a receita realizada no bimestre, a realizada no exercício e a previsão a realizar; 
+b) despesas, por categoria econômica e grupo de natureza da despesa, discriminando dotação inicial, dotação para 
+o exercício, despesas empenhada e liquidada, no bimestre e no exercício; 
+c) despesas, por função e subfunção. 
+§ 1º Os valores referentes ao refinanciamento da dívida mobiliária constarão destacadamente nas receitas de 
+operações de crédito e nas despesas com amortização da dívida. 
+§ 2º O descumprimento do prazo previsto neste artigo sujeita o ente às sanções previstas no § 2º do art. 51. 
+Art. 53. Acompanharão o Relatório Resumido demonstrativos relativos a: 
+I - apuração da receita corrente líquida, na forma definida no inciso IV do art. 2º, sua evolução, assim como a 
+previsão de seu desempenho até o final do exercício; 
+II - receitas e despesas previdenciárias a que se refere o inciso IV do § 2º do art. 4º; 
+III - resultados nominal e primário; 
+IV - despesas com juros, na forma do inciso II do art. 4º; 
+V - Restos a Pagar, detalhando, por Poder e órgão referido no art. 20, os valores inscritos, os pagamentos realizados 
+e o montante a pagar. 
+§ 1º O relatório referente ao último bimestre do exercício será acompanhado também de demonstrativos: 
+I - do atendimento do disposto no inciso III do art. 167 da Constituição, conforme o § 3º do art. 32; 
+II - das projeções atuariais dos regimes de previdência social, geral e próprio dos servidores públicos; 
+III - da variação patrimonial, evidenciando a alienação de ativos e a aplicação dos recursos dela decorrentes. 
+§ 2º Quando for o caso, serão apresentadas justificativas: 
+I - da limitação de empenho; 
+II - da frustração de receitas, especificando as medidas de combate à sonegação e à evasão fiscal, adotadas e a 
+adotar, e as ações de fiscalização e cobrança. 
+Art. 54. Ao final de cada quadrimestre será emitido pelos titulares dos Poderes e órgãos referidos no art. 20 
+Relatório de Gestão Fiscal, assinado pelo: 
+I - Chefe do Poder Executivo; 
+II - Presidente e demais membros da Mesa Diretora ou órgão decisório equivalente, conforme regimentos internos 
+dos órgãos do Poder Legislativo; 
+III - Presidente de Tribunal e demais membros de Conselho de Administração ou órgão decisório equivalente, 
+conforme regimentos internos dos órgãos do Poder Judiciário; 
+IV - Chefe do Ministério Público, da União e dos Estados. 
+
+ 
+ 
+ 
+ 
+80 
+www.g7juridico.com.br 
+ 
+ 
+Parágrafo único. O relatório também será assinado pelas autoridades responsáveis pela administração financeira 
+e pelo controle interno, bem como por outras definidas por ato próprio de cada Poder ou órgão referido no art. 20. 
+Art. 55. O relatório conterá: 
+I - comparativo com os limites de que trata esta Lei Complementar, dos seguintes montantes: 
+a) despesa total com pessoal, distinguindo a com inativos e pensionistas; 
+b) dívidas consolidada e mobiliária; 
+c) concessão de garantias; 
+d) operações de crédito, inclusive por antecipação de receita; 
+II - indicação das medidas corretivas adotadas ou a adotar, se ultrapassado qualquer dos limites; 
+III - demonstrativos, no último quadrimestre: 
+a) do montante das disponibilidades de caixa em trinta e um de dezembro; 
+b) da inscrição em Restos a Pagar, das despesas: 
+1) liquidadas; 
+2) empenhadas e não liquidadas, inscritas por atenderem a uma das condições do inciso II do art. 41; 
+3) empenhadas e não liquidadas, inscritas até o limite do saldo da disponibilidade de caixa; 
+c) do cumprimento do disposto no inciso II e na alínea b do inciso IV do art. 38. (Presidência da República) 
+Constituição Federal — art. 70 
+Art. 70. A fiscalização contábil, financeira, orçamentária, operacional e patrimonial da União e das entidades da 
+administração direta e indireta, quanto à legalidade, legitimidade, economicidade, aplicação das subvenções e 
+renúncia de receitas, será exercida pelo Congresso Nacional, mediante controle externo, e pelo sistema de controle 
+interno de cada Poder. 
+Parágrafo único. Prestará contas qualquer pessoa física ou jurídica, pública ou privada, que utilize, arrecade, 
+guarde, gerencie ou administre dinheiros, bens e valores públicos ou pelos quais a União responda, ou que, em 
+nome desta, assuma obrigações de natureza pecuniária. (Planalto.gov.br) 
+ 
+JURISPRUDÊNCIA / SÚMULAS 
+• ADPF 854/STF — transparência material, rastreabilidade e controle democrático da despesa. 
+• ADI 2.238/STF — responsabilidade fiscal e demonstrativos de controle. 
+• Súmula 347/STF — função de controle pelos Tribunais de Contas. 
+• Sem súmula específica do STF/STJ sobre codificação contábil da despesa. 
+ 
+CONTINGENCIAMENTO — ESTUDO AVANÇADO 
+Base: LRF, arts. 8º e 9º; CF, arts. 165 e 167; LC 200/2023 
+ 
+
+ 
+ 
+ 
+ 
+81 
+www.g7juridico.com.br 
+ 
+ 
+Conceito 
+Contingenciamento é a limitação de empenho e de movimentação financeira usada para adequar a execução da 
+despesa às metas fiscais quando houver risco de frustração de receita ou descumprimento de resultado. 
+ 
+Duas dimensões 
+I — limitação de empenho: impede assunção de novas obrigações. 
+II — limitação financeira: restringe desembolso e pagamento. 
+ 
+Atualização 
+No regime fiscal sustentável, a execução deve ser lida em conjunto com metas fiscais, limites de despesa primária, 
+programação financeira e avaliações bimestrais. 
+Ponto de prova 
+Contingenciamento não é corte definitivo de dotação; é instrumento de gestão da execução. 
+ 
+2. FUNDAMENTOS NORMATIVOS DO CONTINGENCIAMENTO 
+1. LRF, art. 8º 
+Exige programação financeira e cronograma mensal de desembolso. 
+ 
+2. LRF, art. 9º 
+Diante de frustração de receita ou risco de descumprimento das metas, os Poderes e órgãos autônomos devem 
+promover limitação de empenho e movimentação financeira. 
+ 
+3. LDO 
+Define critérios, prioridades, despesas ressalvadas e metodologia de limitação. 
+ 
+4. LC 200/2023 
+Integra o contingenciamento ao regime fiscal sustentável, especialmente metas de resultado primário e limite de 
+crescimento da despesa primária. 
+ 
+5. CF, arts. 165 e 167 
+Fornecem a estrutura do sistema orçamentário e suas vedações. 
+Ponto crítico 
+O contingenciamento deve ser motivado, proporcional e transparente. 
+ 
+
+ 
+ 
+ 
+ 
+82 
+www.g7juridico.com.br 
+ 
+ 
+QUANDO SE APLICA E SOBRE QUAIS DESPESAS INCIDE 
+Pressupostos 
+1º frustração de receita ou risco fiscal aferido periodicamente. 
+2º risco de descumprimento das metas fiscais da LDO. 
+3º necessidade de compatibilizar execução orçamentária e financeira. 
+ 
+Incidência ordinária 
+ 
+Prioritariamente sobre despesas discricionárias. 
+ 
+Despesas tipicamente alcançadas 
+✔ custeio administrativo reprogramável 
+✔ contratos passíveis de ajuste de cronograma 
+✔ investimentos não iniciados 
+✔ obras e equipamentos com execução flexível 
+✔ convênios e transferências discricionárias 
+ 
+Ponto de prova 
+Limitação de empenho não pode ser usada para descumprir obrigações constitucionais ou legais indisponíveis. 
+ 
+DESPESAS NÃO ALCANÇADAS OU COM PROTEÇÃO 
+A LRF, a Constituição e a LDO protegem determinados gastos contra contingenciamento amplo. 
+ 
+Núcleo duro 
+✔ pessoal e encargos sociais 
+✔ benefícios previdenciários e assistenciais 
+✔ serviço da dívida 
+✔ transferências constitucionais 
+✔ precatórios e RPVs 
+✔ mínimos constitucionais de saúde e educação 
+Atenção 
+A proteção não significa ausência de gestão. Pode haver reprogramação administrativa, controle de legalidade e 
+ajuste de cronograma, sem supressão do piso ou da obrigação. 
+
+ 
+ 
+ 
+ 
+83 
+www.g7juridico.com.br 
+ 
+ 
+ 
+Atualizações relevantes 
+EC nº 136/2025 alterou o regime dos precatórios. 
+Leis complementares recentes criaram hipóteses específicas de tratamento fiscal excepcional para certas despesas. 
+Ponto de prova 
+Obrigatória não significa ilimitada; discricionária não significa imune a direitos fundamentais. 
+ 
+JUDICIALIZAÇÃO E DESPESA PÚBLICA 
+Premissa estrutural 
+O Judiciário não elabora o orçamento nem substitui a Administração na formulação ordinária de políticas públicas. 
+ 
+Mas pode intervir quando houver: 
+✔ omissão estatal grave 
+✔ deficiência relevante de serviço público 
+✔ violação de direito fundamental 
+✔ proteção do mínimo existencial 
+✔ ilegalidade orçamentária ou administrativa 
+ 
+Tema 698/STF — tese de referência 
+A intervenção judicial em políticas públicas de direitos fundamentais, quando há ausência ou deficiência grave do 
+serviço, não viola a separação de poderes. 
+ 
+Diretriz atual 
+Em regra, o Judiciário deve indicar a finalidade a ser alcançada e exigir plano ou meios adequados, evitando 
+substituir integralmente a Administração. 
+ 
+RESERVA DO POSSÍVEL × MÍNIMO EXISTENCIAL 
+Teses essenciais para concursos 
+I — reserva do possível não pode ser alegada genericamente. 
+II — o Estado deve demonstrar impossibilidade concreta, com dados orçamentários e financeiros. 
+III — mínimo existencial possui proteção reforçada. 
+IV — a decisão judicial deve considerar efeitos sistêmicos, igualdade, planejamento e impacto orçamentário. 
+ 
+
+ 
+ 
+ 
+ 
+84 
+www.g7juridico.com.br 
+ 
+ 
+Jurisprudência estrutural 
+RE 592581/STF: possibilidade de intervenção judicial para assegurar condições mínimas em estabelecimentos 
+prisionais. 
+ 
+Tema 698/STF: preferência por decisões estruturais, planos de ação e meios adequados de implementação. 
+Ponto de prova 
+ 
+Controle judicial da despesa pública é possível, mas deve ser tecnicamente responsável e institucionalmente 
+deferente. 
+ 
+LEITURA OBRIGATÓRIA — CONTINGENCIAMENTO E JUDICIALIZAÇÃO 
+BASE CONSTITUCIONAL E LEGAL 
+• CF, arts. 2º, 5º, XXXV; 37; 165; 167; 196; 205. 
+• LRF, arts. 8º e 9º: programação financeira e limitação de empenho. 
+• LRF, arts. 4º, 48 e 48-A: metas, riscos fiscais e transparência. 
+• LC nº 200/2023: regime fiscal sustentável e metas fiscais. 
+• CF, arts. 198, §2º; 212; 212-A: pisos e vinculações imunes a supressão ordinária. 
+• Lei nº 12.527/2011: transparência fiscal e controle social. 
+ 
+Constituição Federal — art. 2º 
+Art. 2º São Poderes da União, independentes e harmônicos entre si, o Legislativo, o Executivo e o Judiciário. 
+(Presidência da República) 
+Constituição Federal — art. 5º, XXXV 
+Art. 5º Todos são iguais perante a lei, sem distinção de qualquer natureza, garantindo-se aos brasileiros e aos 
+estrangeiros residentes no País a inviolabilidade do direito à vida, à liberdade, à igualdade, à segurança e à 
+propriedade, nos termos seguintes: 
+XXXV - a lei não excluirá da apreciação do Poder Judiciário lesão ou ameaça a direito; (Presidência da República) 
+Constituição Federal — art. 37 
+Art. 37. A administração pública direta e indireta de qualquer dos Poderes da União, dos Estados, do Distrito Federal 
+e dos Municípios obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência e, 
+também, ao seguinte: (Presidência da República) 
+Constituição Federal — art. 165 
+Art. 165. Leis de iniciativa do Poder Executivo estabelecerão: 
+I - o plano plurianual; 
+
+ 
+ 
+ 
+ 
+85 
+www.g7juridico.com.br 
+ 
+ 
+II - as diretrizes orçamentárias; 
+III - os orçamentos anuais. 
+§ 1º A lei que instituir o plano plurianual estabelecerá, de forma regionalizada, as diretrizes, objetivos e metas da 
+administração pública federal para as despesas de capital e outras delas decorrentes e para as relativas aos 
+programas de duração continuada. 
+§ 2º A lei de diretrizes orçamentárias compreenderá as metas e prioridades da administração pública federal, 
+estabelecerá as diretrizes de política fiscal e respectivas metas, em consonância com trajetória sustentável da dívida 
+pública, orientará a elaboração da lei orçamentária anual, disporá sobre as alterações na legislação tributária e 
+estabelecerá a política de aplicação das agências financeiras oficiais de fomento. 
+§ 3º O Poder Executivo publicará, até trinta dias após o encerramento de cada bimestre, relatório resumido da 
+execução orçamentária. 
+§ 4º Os planos e programas nacionais, regionais e setoriais previstos nesta Constituição serão elaborados em 
+consonância com o plano plurianual e apreciados pelo Congresso Nacional. 
+§ 5º A lei orçamentária anual compreenderá: 
+I - o orçamento fiscal referente aos Poderes da União, seus fundos, órgãos e entidades da administração direta e 
+indireta, inclusive fundações instituídas e mantidas pelo Poder Público; 
+II - o orçamento de investimento das empresas em que a União, direta ou indiretamente, detenha a maioria do 
+capital social com direito a voto; 
+III - o orçamento da seguridade social, abrangendo todas as entidades e órgãos a ela vinculados, da administração 
+direta ou indireta, bem como os fundos e fundações instituídos e mantidos pelo Poder Público. 
+§ 6º O projeto de lei orçamentária será acompanhado de demonstrativo regionalizado do efeito, sobre as receitas 
+e despesas, decorrente de isenções, anistias, remissões, subsídios e benefícios de natureza financeira, tributária e 
+creditícia. 
+§ 7º Os orçamentos previstos no § 5º, I e II, deste artigo, compatibilizados com o plano plurianual, terão entre suas 
+funções a de reduzir desigualdades inter-regionais, segundo critério populacional. 
+§ 8º A lei orçamentária anual não conterá dispositivo estranho à previsão da receita e à fixação da despesa, não se 
+incluindo na proibição a autorização para abertura de créditos suplementares e contratação de operações de 
+crédito, ainda que por antecipação de receita, nos termos da lei. 
+§ 9º Cabe à lei complementar: 
+I - dispor sobre o exercício financeiro, a vigência, os prazos, a elaboração e a organização do plano plurianual, da lei 
+de diretrizes orçamentárias e da lei orçamentária anual; 
+II - estabelecer normas de gestão financeira e patrimonial da administração direta e indireta bem como condições 
+para a instituição e funcionamento de fundos; 
+
+ 
+ 
+ 
+ 
+86 
+www.g7juridico.com.br 
+ 
+ 
+III - dispor sobre critérios para a execução equitativa, além de procedimentos que serão adotados quando houver 
+impedimentos legais e técnicos, cumprimento de restos a pagar e limitação das programações de caráter 
+obrigatório, para a realização do disposto nos §§ 11 e 12 do art. 166. 
+§ 10. A administração tem o dever de executar as programações orçamentárias, adotando os meios e as medidas 
+necessários, com o propósito de garantir a efetiva entrega de bens e serviços à sociedade. (Presidência da 
+República) 
+Constituição Federal — art. 167 
+Art. 167. São vedados: 
+I - o início de programas ou projetos não incluídos na lei orçamentária anual; 
+II - a realização de despesas ou a assunção de obrigações diretas que excedam os créditos orçamentários ou 
+adicionais; 
+III - a realização de operações de créditos que excedam o montante das despesas de capital, ressalvadas as 
+autorizadas mediante créditos suplementares ou especiais com finalidade precisa, aprovados pelo Poder Legislativo 
+por maioria absoluta; 
+IV - a vinculação de receita de impostos a órgão, fundo ou despesa, ressalvadas a repartição do produto da 
+arrecadação dos impostos a que se referem os arts. 158 e 159, a destinação de recursos para as ações e serviços 
+públicos de saúde, para manutenção e desenvolvimento do ensino e para realização de atividades da administração 
+tributária, como determinado, respectivamente, pelos arts. 198, § 2º, 212 e 37, XXII, e a prestação de garantias às 
+operações de crédito por antecipação de receita, previstas no art. 165, § 8º, bem como o disposto no § 4º deste 
+artigo; 
+V - a abertura de crédito suplementar ou especial sem prévia autorização legislativa e sem indicação dos recursos 
+correspondentes; 
+VI - a transposição, o remanejamento ou a transferência de recursos de uma categoria de programação para outra 
+ou de um órgão para outro, sem prévia autorização legislativa; 
+VII - a concessão ou utilização de créditos ilimitados; 
+VIII - a utilização, sem autorização legislativa específica, de recursos dos orçamentos fiscal e da seguridade social 
+para suprir necessidade ou cobrir déficit de empresas, fundações e fundos, inclusive dos mencionados no art. 165, 
+§ 5º; 
+IX - a instituição de fundos de qualquer natureza, sem prévia autorização legislativa; 
+X - a transferência voluntária de recursos e a concessão de empréstimos, inclusive por antecipação de receita, pelos 
+Governos Federal e Estaduais e suas instituições financeiras, para pagamento de despesas com pessoal ativo, 
+inativo e pensionista, dos Estados, do Distrito Federal e dos Municípios; 
+XI - a utilização dos recursos provenientes das contribuições sociais de que trata o art. 195, I, a, e II, para a realização 
+de despesas distintas do pagamento de benefícios do regime geral de previdência social de que trata o art. 201; 
+
+ 
+ 
+ 
+ 
+87 
+www.g7juridico.com.br 
+ 
+ 
+XII - na forma estabelecida na lei complementar de que trata o § 22 do art. 40, a utilização de recursos de regime 
+próprio de previdência social, incluídos os valores integrantes dos fundos previstos no art. 249, para a realização 
+de despesas distintas do pagamento dos benefícios previdenciários do respectivo fundo vinculado àquele regime e 
+das despesas necessárias à sua organização e ao seu funcionamento; 
+XIII - a transferência voluntária de recursos, a concessão de avais, as garantias e as subvenções pela União e a 
+concessão de empréstimos e de financiamentos por instituições financeiras federais aos Estados, ao Distrito Federal 
+e aos Municípios na hipótese de descumprimento das regras gerais de organização e de funcionamento de regime 
+próprio de previdência social; 
+XIV - a criação de fundo público, quando seus objetivos puderem ser alcançados mediante a vinculação de receitas 
+orçamentárias específicas ou mediante a execução direta por programação orçamentária e financeira de órgão ou 
+entidade da administração pública. 
+§ 1º Nenhum investimento cuja execução ultrapasse um exercício financeiro poderá ser iniciado sem prévia 
+inclusão no plano plurianual, ou sem lei que autorize a inclusão, sob pena de crime de responsabilidade. 
+§ 2º Os créditos especiais e extraordinários terão vigência no exercício financeiro em que forem autorizados, salvo 
+se o ato de autorização for promulgado nos últimos quatro meses daquele exercício, caso em que, reabertos nos 
+limites de seus saldos, serão incorporados ao orçamento do exercício financeiro subseqüente. 
+§ 3º A abertura de crédito extraordinário somente será admitida para atender a despesas imprevisíveis e urgentes, 
+como as decorrentes de guerra, comoção interna ou calamidade pública, observado o disposto no art. 62. 
+(Presidência da República) 
+Constituição Federal — art. 196 
+Art. 196. A saúde é direito de todos e dever do Estado, garantido mediante políticas sociais e econômicas que visem 
+à redução do risco de doença e de outros agravos e ao acesso universal e igualitário às ações e serviços para sua 
+promoção, proteção e recuperação. (Planalto.gov.br) 
+Constituição Federal — art. 205 
+Art. 205. A educação, direito de todos e dever do Estado e da família, será promovida e incentivada com a 
+colaboração da sociedade, visando ao pleno desenvolvimento da pessoa, seu preparo para o exercício da 
+cidadania e sua qualificação para o trabalho. (Presidência da República) 
+LRF — arts. 8º e 9º 
+Art. 8º Até trinta dias após a publicação dos orçamentos, nos termos em que dispuser a lei de diretrizes 
+orçamentárias e observado o disposto na alínea c do inciso I do art. 4º, o Poder Executivo estabelecerá a 
+programação financeira e o cronograma de execução mensal de desembolso. 
+Parágrafo único. Os recursos legalmente vinculados a finalidade específica serão utilizados exclusivamente para 
+atender ao objeto de sua vinculação, ainda que em exercício diverso daquele em que ocorrer o ingresso. 
+
+ 
+ 
+ 
+ 
+88 
+www.g7juridico.com.br 
+ 
+ 
+Art. 9º Se verificado, ao final de um bimestre, que a realização da receita poderá não comportar o cumprimento 
+das metas de resultado primário ou nominal estabelecidas no Anexo de Metas Fiscais, os Poderes e o Ministério 
+Público promoverão, por ato próprio e nos montantes necessários, nos trinta dias subseqüentes, limitação de 
+empenho e movimentação financeira, segundo os critérios fixados pela lei de diretrizes orçamentárias. (Presidência 
+da República) 
+LRF — art. 4º 
+Art. 4º A lei de diretrizes orçamentárias atenderá o disposto no § 2º do art. 165 da Constituição e: 
+I - disporá também sobre: 
+a) equilíbrio entre receitas e despesas; 
+b) critérios e forma de limitação de empenho, a ser efetivada nas hipóteses previstas na alínea b do inciso II deste 
+artigo, no art. 9º e no inciso II do § 1º do art. 31; 
+c) normas relativas ao controle de custos e à avaliação dos resultados dos programas financiados com recursos dos 
+orçamentos; 
+d) demais condições e exigências para transferências de recursos a entidades públicas e privadas; 
+II - estabelecerá: 
+a) (VETADO) 
+b) condições e exigências para transferências de recursos a entidades públicas e privadas; 
+c) (VETADO) 
+d) (VETADO) 
+§ 1º Integrará o projeto de lei de diretrizes orçamentárias Anexo de Metas Fiscais, em que serão estabelecidas 
+metas anuais, em valores correntes e constantes, relativas a receitas, despesas, resultados nominal e primário e 
+montante da dívida pública, para o exercício a que se referirem e para os dois seguintes. 
+§ 2º O Anexo conterá, ainda: 
+I - avaliação do cumprimento das metas relativas ao ano anterior; 
+II - demonstrativo das metas anuais, instruído com memória e metodologia de cálculo que justifiquem os resultados 
+pretendidos, comparando-as com as fixadas nos três exercícios anteriores, e evidenciando a consistência delas com 
+as premissas e os objetivos da política econômica nacional; 
+III - evolução do patrimônio líquido, também nos últimos três exercícios, destacando a origem e a aplicação dos 
+recursos obtidos com a alienação de ativos; 
+IV - avaliação da situação financeira e atuarial: 
+a) dos regimes geral de previdência social e próprio dos servidores públicos e do Fundo de Amparo ao Trabalhador; 
+b) dos demais fundos públicos e programas estatais de natureza atuarial; 
+V - demonstrativo da estimativa e compensação da renúncia de receita e da margem de expansão das despesas 
+obrigatórias de caráter continuado. 
+
+ 
+ 
+ 
+ 
+89 
+www.g7juridico.com.br 
+ 
+ 
+§ 3º A lei de diretrizes orçamentárias conterá Anexo de Riscos Fiscais, onde serão avaliados os passivos contingentes 
+e outros riscos capazes de afetar as contas públicas, informando as providências a serem tomadas, caso se 
+concretizem. 
+§ 4º A mensagem que encaminhar o projeto da União apresentará, em anexo específico, os objetivos das políticas 
+monetária, creditícia e cambial, bem como os parâmetros e as projeções para seus principais agregados e variáveis, 
+e ainda as metas de inflação, para o exercício subseqüente. (Presidência da República) 
+LRF — arts. 48 e 48-A 
+Art. 48. São instrumentos de transparência da gestão fiscal, aos quais será dada ampla divulgação, inclusive em 
+meios eletrônicos de acesso público: os planos, orçamentos e leis de diretrizes orçamentárias; as prestações de 
+contas e o respectivo parecer prévio; o Relatório Resumido da Execução Orçamentária e o Relatório de Gestão 
+Fiscal; e as versões simplificadas desses documentos. 
+§ 1º A transparência será assegurada também mediante: 
+I – incentivo à participação popular e realização de audiências públicas, durante os processos de elaboração e 
+discussão dos planos, lei de diretrizes orçamentárias e orçamentos; 
+II – liberação ao pleno conhecimento e acompanhamento da sociedade, em tempo real, de informações 
+pormenorizadas sobre a execução orçamentária e financeira, em meios eletrônicos de acesso público; 
+III – adoção de sistema integrado de administração financeira e controle, que atenda a padrão mínimo de qualidade 
+estabelecido pelo Poder Executivo da União e ao disposto no art. 48-A. 
+Art. 48-A. Para os fins a que se refere o inciso II do parágrafo único do art. 48, os entes da Federação disponibilizarão 
+a qualquer pessoa física ou jurídica o acesso a informações referentes a: 
+I – quanto à despesa: todos os atos praticados pelas unidades gestoras no decorrer da execução da despesa, no 
+momento de sua realização, com a disponibilização mínima dos dados referentes ao número do correspondente 
+processo, ao bem fornecido ou ao serviço prestado, à pessoa física ou jurídica beneficiária do pagamento e, quando 
+for o caso, ao procedimento licitatório realizado; 
+II – quanto à receita: o lançamento e o recebimento de toda a receita das unidades gestoras, inclusive referente a 
+recursos extraordinários. (Presidência da República) 
+Lei Complementar nº 200/2023 
+Art. 1º Fica instituído regime fiscal sustentável para garantir a estabilidade macroeconômica do País e criar as 
+condições adequadas ao crescimento socioeconômico, com fundamento no art. 6º da Emenda Constitucional nº 
+126, de 21 de dezembro de 2022, e no inciso VIII do caput e no parágrafo único do art. 163 da Constituição Federal. 
+§ 1º O disposto nesta Lei Complementar: 
+I - aplica-se às receitas primárias e às despesas primárias dos orçamentos fiscal e da seguridade social da União; 
+II - não afasta as limitações e as condicionantes para geração de despesa e de renúncia de receita estabelecidas na 
+Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal), observadas as disposições da lei 
+
+ 
+ 
+ 
+ 
+90 
+www.g7juridico.com.br 
+ 
+ 
+de diretrizes orçamentárias, inclusive em relação aos efeitos das renúncias de receita sobre a sustentabilidade do 
+regime fiscal instituído nesta Lei Complementar. 
+§ 2º A política fiscal da União deve ser conduzida de modo a manter a dívida pública em níveis sustentáveis, 
+prevenindo riscos e promovendo medidas de ajuste fiscal em caso de desvios, garantindo a solvência e a 
+sustentabilidade intertemporal das contas públicas. 
+§ 3º Integram o conjunto de medidas de ajuste fiscal a obtenção de resultados fiscais compatíveis com a 
+sustentabilidade da dívida, a adoção de limites ao crescimento da despesa, a aplicação das vedações previstas nos 
+incisos I a X do caput do art. 167-A da Constituição Federal, bem como a recuperação e a gestão de receitas públicas. 
+Art. 2º A lei de diretrizes orçamentárias, nos termos do § 2º do art. 165 da Constituição Federal e do art. 4º da Lei 
+Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal), estabelecerá as diretrizes de política 
+fiscal e as respectivas metas anuais de resultado primário do Governo Central, para o exercício a que se referir e 
+para os 3 (três) seguintes, compatíveis com a trajetória sustentável da dívida pública. 
+§ 1º Considera-se compatível com a sustentabilidade da dívida pública o estabelecimento de metas de resultados 
+primários, nos termos das leis de diretrizes orçamentárias, até a estabilização da relação entre a D vida Bruta do 
+Governo Geral (DBGG) e o Produto Interno Bruto (PIB), conforme o Anexo de Metas Fiscais de que trata o § 5º do 
+art. 4º da Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal). (Presidência da 
+República) 
+Constituição Federal — art. 198, § 2º 
+§ 2º A União, os Estados, o Distrito Federal e os Municípios aplicarão, anualmente, em ações e serviços públicos de 
+saúde recursos mínimos derivados da aplicação de percentuais calculados sobre: 
+I - no caso da União, a receita corrente líquida do respectivo exercício financeiro, não podendo ser inferior a 15% 
+(quinze por cento); 
+II - no caso dos Estados e do Distrito Federal, o produto da arrecadação dos impostos a que se refere o art. 155 e 
+dos recursos de que tratam os arts. 157 e 159, inciso I, alínea “a”, e inciso II, deduzidas as parcelas que forem 
+transferidas aos respectivos Municípios; 
+III - no caso dos Municípios e do Distrito Federal, o produto da arrecadação dos impostos a que se refere o art. 156 
+e dos recursos de que tratam os arts. 158 e 159, inciso I, alínea “b” e § 3º. (Planalto.gov.br) 
+Constituição Federal — art. 212 
+Art. 212. A União aplicará, anualmente, nunca menos de dezoito, e os Estados, o Distrito Federal e os Municípios 
+vinte e cinco por cento, no mínimo, da receita resultante de impostos, compreendida a proveniente de 
+transferências, na manutenção e desenvolvimento do ensino. (Presidência da República) 
+Constituição Federal — art. 212-A 
+
+ 
+ 
+ 
+ 
+91 
+www.g7juridico.com.br 
+ 
+ 
+Art. 212-A. Os Estados, o Distrito Federal e os Municípios destinarão parte dos recursos a que se refere o caput do 
+art. 212 desta Constituição à manutenção e ao desenvolvimento do ensino na educação básica e à remuneração 
+condigna de seus profissionais, respeitadas as seguintes disposições: 
+I - a distribuição dos recursos e de responsabilidades entre o Distrito Federal, os Estados e seus Municípios é 
+assegurada mediante a instituição, no âmbito de cada Estado e do Distrito Federal, de um Fundo de Manutenção e 
+Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (Fundeb), de natureza 
+contábil; 
+II - os fundos referidos no inciso I do caput deste artigo serão constituídos por 20% (vinte por cento) dos recursos 
+a que se referem os incisos I, II e III do caput do art. 155, o inciso II do caput do art. 157, os incisos II, III e IV do caput 
+do art. 158 e as alíneas “a” e “b” do inciso I e o inciso II do caput do art. 159 desta Constituição; 
+III - os recursos referidos no inciso II do caput deste artigo serão distribuídos entre cada Estado e seus Municípios, 
+proporcionalmente ao número de alunos das diversas etapas e modalidades da educação básica presencial 
+matriculados nas respectivas redes, nos âmbitos de atuação prioritária, conforme estabelecido nos §§ 2º e 3º do 
+art. 211 desta Constituição, observadas as ponderações referidas na alínea “a” do inciso X do caput e no § 2º deste 
+artigo; 
+IV - a União complementará os recursos dos fundos a que se refere o inciso II do caput deste artigo; 
+V - a complementação da União será equivalente a, no mínimo, 23% (vinte e três por cento) do total de recursos a 
+que se refere o inciso II do caput deste artigo, distribuída para os fundos por meio das seguintes modalidades: 
+a) complementação-VAAF: 10 (dez) pontos percentuais no âmbito de cada Estado e do Distrito Federal, sempre que 
+o valor anual por aluno (VAAF), nos termos do inciso III do caput deste artigo, não alcançar o mínimo definido 
+nacionalmente; 
+b) complementação-VAAT: no mínimo, 10,5 (dez inteiros e cinco décimos) pontos percentuais, em cada rede 
+pública de ensino municipal, estadual ou distrital, sempre que o valor anual total por aluno (VAAT), nos termos do 
+inciso VI do caput deste artigo, não alcançar o mínimo definido nacionalmente; 
+c) complementação-VAAR: 2,5 (dois inteiros e cinco décimos) pontos percentuais nas redes públicas que, cumpridas 
+condicionalidades de melhoria de gestão previstas em lei, alcançarem evolução de indicadores a serem definidos, 
+de atendimento e melhoria da aprendizagem com redução das desigualdades, nos termos do sistema nacional de 
+avaliação da educação básica; 
+VI - o VAAT será calculado, na forma da lei de que trata o inciso X do caput deste artigo, com base nos recursos a 
+que se refere o inciso II do caput deste artigo, acrescidos de outras receitas e transferências vinculadas à educação, 
+observado o disposto no § 1º e consideradas as diferenças e as ponderações aplicáveis; 
+VII - os recursos de que tratam os incisos II e V do caput deste artigo serão aplicados pelos Estados e Municípios 
+exclusivamente nos respectivos âmbitos de atuação prioritária, conforme estabelecido nos §§ 2º e 3º do art. 211 
+desta Constituição; 
+
+ 
+ 
+ 
+ 
+92 
+www.g7juridico.com.br 
+ 
+ 
+VIII - a vinculação de recursos à manutenção e ao desenvolvimento do ensino estabelecida no art. 212 desta 
+Constituição suportará, no máximo, 10% (dez por cento) da complementação da União, considerando-se para os 
+fins deste inciso os valores previstos no inciso V do caput deste artigo; 
+IX - o não cumprimento do disposto no inciso V do caput deste artigo implicará a aplicação das vedações previstas 
+no § 3º do art. 167 desta Constituição; 
+X - a lei disporá, observadas as garantias estabelecidas nos incisos I, II, III e IV do caput deste artigo, sobre: 
+a) a organização dos Fundos e a distribuição proporcional de seus recursos, as diferenças e as ponderações quanto 
+ao valor anual por aluno entre etapas, modalidades, duração da jornada e tipos de estabelecimento de ensino, 
+observados os fatores de ponderação de que trata o § 2º deste artigo; 
+b) a forma de cálculo do VAAF decorrente do inciso III do caput deste artigo e do VAAT referido no inciso VI do 
+caput deste artigo; 
+c) a forma de cálculo da complementação-VAAR de que trata a alínea “c” do inciso V do caput deste artigo; 
+d) a transparência, o monitoramento, a fiscalização e a avaliação dos Fundos; 
+e) a forma de cálculo do valor anual mínimo por aluno; 
+XI - proporção não inferior a 70% (setenta por cento) de cada Fundo referido no inciso I do caput deste artigo será 
+destinada ao pagamento dos profissionais da educação básica em efetivo exercício; 
+XII - lei específica disporá sobre o piso salarial profissional nacional para os profissionais do magistério da educação 
+básica pública; 
+XIII - é vedada a utilização dos recursos referidos no § 5º do art. 212 desta Constituição para pagamento de 
+aposentadorias e de pensões; 
+XIV - no exercício de 2025, da complementação de que trata o inciso V do caput, até 10% (dez por cento) dos valores 
+de cada uma das modalidades referidas nesse dispositivo poderão ser repassados pela União para ações de fomento 
+à criação de matrículas em tempo integral na educação básica pública, considerados indicadores de atendimento, 
+melhoria da qualidade e redução de desigualdades, mantida a classificação orçamentária do repasse como Fundeb, 
+não se aplicando, para fins deste inciso, os critérios de que tratam as alíneas “a”, “b” e “c” do inciso V deste artigo; 
+XV - a partir do exercício de 2026, no mínimo 4% (quatro por cento) dos recursos dos fundos referidos no inciso I 
+do caput deste artigo serão destinados pelos Estados, pelo Distrito Federal e pelos Municípios à criação de 
+matrículas em tempo integral, conforme diretrizes pactuadas entre a União e demais entes da Federação, até o 
+atingimento das metas de educação em tempo integral estabelecidas pelo Plano Nacional de Educação. 
+(Presidência da República) 
+ 
+JURISPRUDÊNCIA / SÚMULAS 
+• Tema 698/STF — intervenção judicial em políticas públicas quando há ausência ou deficiência grave de serviço. 
+• RE 592.581/STF — Tema 220: obras em presídios para assegurar direitos fundamentais. 
+
+ 
+ 
+ 
+ 
+93 
+www.g7juridico.com.br 
+ 
+ 
+• ADPF 854/STF — orçamento, transparência e rastreabilidade da despesa pública. 
+• SV 37/STF — limite institucional do Judiciário em matéria de despesa com pessoal. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 

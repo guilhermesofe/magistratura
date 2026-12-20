@@ -1,0 +1,590 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+INTENSIVO I 
+CLEBER MASSON 
+DIREITO PENAL 
+AULA 8 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário 
+• 
+Sistemas penais 
+• 
+Fato típico 
+• 
+Teorias da omissão 
+• 
+Exclusão da conduta 
+• 
+Resultado 
+ 
+Bloco 1 
+2. Sistemas penais 
+A evolução do Direito Penal e a análise dos sistemas penais passam pelo estudo da conduta e da culpabilidade. 
+ 
+2.1. Sistema clássico 
+ 
+Principais representantes: Liszt, Beling e Radbruch. 
+Esses autores não se autointitularam como clássicos. 
+ 
+A expressão “sistema clássico” foi cunhada pelos finalistas e não pelos adeptos do sistema clássico. 
+ O professor destaca que o nome “clássico” foi dado pelos finalistas como algo pejorativo, de modo a 
+chamar o sistema “clássico” de ultrapassado/velho. 
+ 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+Estrutura do crime (sistema clássico): 
+ 
+Fato típico 
+Ilicitude 
+Culpabilidade 
+Conduta 
+ 
+Imputabilidade 
+Resultado
+Dolo (normativo) ou culpa 
+Relação de causalidade 
+Tipicidade
+ 
+ 
+ Conduta, para a teoria causalista, é o comportamento humano voluntário que produz um resultado no 
+mundo exterior.  
+ 
+ A ilicitude é a relação de contrariedade entre o fato típico e o direito. 
+ 
+ A culpabilidade é composta por imputabilidade e Dolo (normativo) ou culpa. 
+ 
+O sistema clássico, no tocante à conduta, adota a Teoria causalista, causal, naturalística ou mecanicista. 
+ Conduta é o comportamento humano voluntário que produz um resultado no mundo exterior. 
+ A conduta representa uma “fotografia do crime”. 
+ A conduta independe da presença do dolo ou culpa. 
+ 
+Exemplo: imagine que a pessoa saiu do trabalho às 12h para almoçar. O carro está em perfeitas condições de 
+uso e o motorista está em baixa velocidade (20km/h) e dirigindo adequadamente. Na calçada, há uma mãe 
+andando de mãos dadas com um filho pequeno. De repente, a criança se solta da mãe e se joga na frente do 
+carro. Nesse momento, perceba a fotografia do crime: o motorista no volante, o para-choque dianteiro do 
+carro amassado, poça de sangue no chão e uma criança no chão. 
+ 
+Neste exemplo, vamos verificar se houve crime (com base no sistema clássico). 
+• 
+Há conduta? Sim. Trata-se de comportamento humano voluntário (dirigir um carro) que produz 
+um resultado no mundo exterior (morte da criança). 
+• 
+Há resultado? Sim. Há a morte da criança. 
+• 
+Há relação de causalidade? Sim. A criança morreu em razão do atropelamento. 
+• 
+Há tipicidade? Sim. A conduta de matar alguém encontra adequação no art. 121 do CP. 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+• 
+Há ilicitude? Sim. No presente exemplo, não há estado de necessidade, legítima defesa, estrito 
+cumprimento do dever legal nem exercício regular de direito. 
+ 
+o A culpabilidade, nessa teoria, era o mero vínculo psicológico, representado pelo dolo normativo 
+ou pela culpa, entre o agente imputável e o fato típico e ilícito por ele praticado (teoria psicológica 
+da culpabilidade). 
+o A culpabilidade é o vínculo psicológico, representado pelo dolo ou pela culpa, que se estabelece 
+entre o agente imputável e o fato típico e ilícito por ele praticado. 
+o Dolo normativo é aquele que traz em seu interior a consciência atual/real da ilicitude: o agente 
+pratica um comportamento sabendo que aquilo é contrário ao Direito. 
+ 
+• 
+O agente é culpável? Há culpabilidade? Como o agente (motorista) é imputável, sim. 
+• 
+O agente agiu com dolo? Não.  
+• 
+O agente agiu com culpa? Não. O motorista não agiu com imprudência, negligência ou imperícia. 
+ 
+Nessa situação, para o sistema clássico, não há crime por ausência de culpabilidade (falta de dolo ou de culpa). 
+ 
+O professor ressalta que quem é clássico, obrigatoriamente, é tripartido. Não é possível ser clássico e 
+bipartido, pois se tirarmos a culpabilidade haverá responsabilidade penal objetiva. 
+ 
+ 
+2.2. Sistema neoclássico (ou Neokantista) 
+Obs.: O professor destaca que o nome “Neokantista” é muito utilizado para denotar esse sistema. Entretanto, 
+Kant não foi um penalista, mas sim um filósofo que versou sobre a teoria da pena. 
+ 
+O sistema neoclássico surgiu na Alemanha, no ano de 1907, pelos estudos de Reinhart Frank. 
+Reinhart Frank desenvolveu a teoria da normalidade das circunstâncias concomitantes (teoria da 
+“evitabilidade” no Direito Penal).  
+ 
+ De acordo com essa teoria, só é culpável o agente que pratica o fato típico e ilícito em uma situação 
+de normalidade, ou seja, quando lhe era exigível uma conduta diversa. 
+ Neste caso, cria-se mais um elemento: exigibilidade de conduta diversa. 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+Situação 1: “A” está endividado e deve para o banco. “A” pode trabalhar mais para ganhar mais e 
+pagar a dívida, pode tentar renegociá-la, pode arrumar outro emprego, entre outras possibilidades. 
+Essa é uma situação de normalidade. 
+Situação 2: “A” está endividado e deve para o banco. “A” decide roubar algumas lojas para arrecadar 
+o dinheiro e pagar o banco. Perceba que, nesse caso, “A” roubou o dinheiro em uma situação de 
+normalidade e o direito podia exigir dele um comportamento diverso, mas ele optou por cometer o 
+crime. Neste caso, o agente é culpável. 
+ 
+Estrutura do crime: 
+ 
+Fato típico 
+Ilicitude 
+Culpabilidade 
+Conduta
+ 
+Imputabilidade
+Resultado 
+Dolo (normativo) ou culpa 
+Relação de causalidade 
+Exigibilidade de conduta diversa 
+Tipicidade
+ 
+O sistema neoclássico adota a Teoria Psicológico-normativa. O sistema neoclássico mantém o aspecto 
+psicológico, ou seja, o dolo e a culpa continuam sendo integrantes da culpabilidade. Entretanto, ela 
+também assume um lado normativo: exigibilidade de conduta diversa. 
+ 
+Bloco 2 
+ 
+2.3. Sistema finalista 
+O finalismo surgiu na Alemanha, em 1930, com os estudos de Hans Welzel (pai do Finalismo Penal).  
+Hans Welzel criou o finalismo penal com a obra “O novo sistema jurídico penal”. 
+ 
+Estrutura do crime (sistema finalista): 
+ 
+Fato típico 
+Ilicitude 
+Culpabilidade 
+Conduta (dolo e culpa) 
+ 
+Imputabilidade 
+Resultado
+Potencial consciência de ilicitude
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+Relação de causalidade 
+Exigibilidade de conduta diversa 
+Tipicidade 
+ 
+ 
+Observações: 
+ No sistema clássico e no sistema neoclássico, o dolo e a culpa estavam na culpabilidade. No finalismo, o 
+dolo e culpa são deslocados para a conduta. 
+ A culpabilidade passa a ser representada pela Teoria normativa pura. 
+ Toda a conduta penalmente relevante é necessariamente dolosa ou culposa. 
+ 
+No finalismo, o dolo é chamado de “natural”. 
+O dolo natural independe da consciência da ilicitude. Basta que haja a conduta. 
+ 
+Questão: Por que essa teoria é chamada de normativa pura? Porque tudo o que a culpabilidade tinha de 
+psicológico (dolo e culpa) foram para a conduta. 
+ A culpabilidade finalista é também chamada de culpabilidade vazia, pois ela foi esvaziada no tocante 
+aos seus elementos psicológicos (dolo e culpa). 
+ 
+ A grande mudança do finalismo penal foi no tratamento da conduta e da culpabilidade: 
+ O dolo e culpa, que estavam na culpabilidade, foram deslocados para o fato típico, dentro da conduta. 
+• 
+A consciência da ilicitude fica na culpabilidade e deixa de ser atual e passa a ser potencial. 
+Obs.: O dolo, no sistema clássico e no sistema neoclássico, era normativo, ou seja, ele trazia em seu bojo a 
+consciência da atual da ilicitude. No finalismo, o dolo e culpa são deslocados para a conduta, mas a consciência 
+da ilicitude fica na culpabilidade e deixa de ser atual e passa a ser potencial. 
+ 
+ Para a teoria finalista, a conduta é a ação ou a omissão humana, consciente e voluntária, dirigida a um 
+fim. 
+ Ação ou a omissão humana = o agente faz ou deixa de fazer algo. 
+ Consciente e voluntária = o agente sabe o que está fazendo. 
+ Dirigida a um fim = buscando uma finalidade. 
+ 
+A causalidade de Wetzel é cega, pois ela não analisa o querer interno do agente. 
+O finalismo, por ser guiado, é vidente. 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+Pegando o mesmo exemplo do acidente do carro em que a criança foi atropelada, sob a ótica do sistema 
+clássico, o fato era típico, ilícito, mas não havia culpabilidade, pois não havia dolo ou culpa.  
+No sistema finalista, tomando como base o mesmo exemplo, tem-se: 
+• 
+O fato é atípico. Não há crime por ausência de conduta. 
+• 
+Não há conduta penalmente relevante. A conduta não foi dolosa nem culposa, pois o agente não 
+queria matar a criança, não assumiu o risco de matá-la. Ele também não foi imprudente, negligente 
+ou imperito. 
+Lembrando que conduta é a ação ou omissão humana consciente e voluntária dirigida a um fim.  
+ 
+ Quem é finalista pode ser bipartido ou tripartido. 
+ Quem é finalista pode ser bipartido porque o dolo e a culpa estão no fato típico. Assim sendo, não 
+está caracterizada a responsabilidade penal objetiva. 
+ 
+ 
+3. Fato típico 
+ 
+3.1. Conceito 
+Fato típico é o primeiro elemento do crime. 
+Fato típico é o fato humano que se amolda aos elementos descritos no tipo penal. 
+Fato atípico é a conduta humana que não encontra correspondência a nenhum tipo penal. 
+Exemplo: furto culposo. 
+ 
+3.2. Elementos 
+• 
+Conduta. 
+• 
+Resultado (naturalístico). 
+• 
+Relação de causalidade (nexo causal). 
+• 
+Tipicidade. 
+ 
+3.2.1. Crimes materiais, formais e de mera conduta 
+Essa divisão doutrinária leva em conta a relação que se estabelece entre a conduta e o resultado naturalístico. 
+ 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+a) Crimes materiais  
+Obs.: O STF também chama os crimes materiais de crimes de resultado. 
+ 
+Crimes materiais são aqueles em que o tipo penal contém conduta e resultado naturalístico, e exigem a 
+produção deste último para a consumação. 
+Exemplo: homicídio. A conduta é matar alguém e o resultado naturalístico é a morte da vítima. A consumação 
+desse crime depende da morte da vítima. 
+ 
+Atenção: os quatro elementos do fato típico somente estarão presentes nos crimes materiais consumados.  
+ 
+Bloco 3 
+ 
+b) Crimes formais 
+Os crimes formais são também chamados de crimes de consumação antecipada ou de resultado cortado. 
+ 
+O tipo penal contém conduta e resultado naturalístico, mas dispensa este último para fins de consumação. 
+Neste caso, o resultado naturalístico pode até ocorrer, mas ele é prescindível para fins de consumação. 
+ 
+Exemplo: extorsão mediante sequestro (art. 159 do CP). O crime se consuma com a privação da liberdade da 
+vítima (conduta), não se exigindo o resultado (pagamento do resgate). Neste caso, o resultado naturalístico 
+pode ocorrer, mas ele não é necessário para fins de consumação.  
+ 
+c) Crimes de mera conduta 
+Os crimes de mera conduta são também chamados de crimes de simples atividade. 
+Neste caso, o tipo penal se limita a descrever uma conduta. Ele não prevê resultado naturalístico. 
+ 
+Exemplo: ato obsceno (art. 233, CP).  
+ 
+Obs.: O STF chama os crimes formais e os crimes de mera conduta de crimes sem resultado. 
+ 
+Questões: 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+• 
+Qual é o ponto comum entre crimes formais e crimes de mera conduta? Ambos se consumam com a 
+prática da conduta (crimes sem resultado). 
+ 
+• 
+Qual é a diferença entre crimes formais e crimes de mera conduta? 
+ Nos crimes formais, a consumação se dá com a prática da conduta. O resultado naturalístico 
+não é necessário para fins de consumação, mas ele pode ocorrer, pois ele está previsto no 
+tipo penal.  
+Exemplo: extorsão mediante sequestro. O crime se consuma com a privação da liberdade da 
+vítima, mas o agente pode receber a vantagem econômica indevida como condição ou preço 
+do resgate, ou seja, o resultado naturalístico não é necessário para fins de consumação, mas 
+ele pode ocorrer. 
+Se ele ocorrer, estar-se-á diante do exaurimento.  
+Obs.: o exaurimento é instituto inerente aos crimes formais.  
+Zaffaroni chama o exaurimento de consumação material de um crime formal. 
+ Nos crimes de mera conduta, o resultado naturalístico jamais ocorrerá porque ele não existe, 
+já que o tipo penal não o prevê.  
+ 
+ 
+CONDUTA 
+ 
+1. Conceito na teoria finalista 
+ 
+✔ A Teoria Finalista surgiu em 1939 pelos estudos de Hans Welzel. 
+ 
+Conceito: A conduta é a ação ou omissão humana, consciente e voluntária (dolo), dirigida a um fim.  
+Em outras palavras, o agente faz ou deixa de fazer algo (ação ou omissão), de maneira consciente e com fins 
+a obter um determinado resultado. 
+✔ No finalismo, toda conduta é dolosa ou culposa. 
+ 
+Crítica: a grande crítica é que a conduta, na teoria finalista, não consegue explicar os crimes culposos. 
+No crime culposo, há uma conduta voluntária e um resultado involuntário.  
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+Assim sendo, a teoria finalista não explica, de forma satisfatória, os crimes culposos. Ao conceituar a conduta 
+como sendo dirigida a um fim, ignora que, no crime culposo, o fim não é o desejado pelo agente. 
+ 
+Obs.: Welzel reconheceu que o finalismo é insatisfatório em relação aos crimes culposos. 
+ 
+ 
+2. Teoria cibernética 
+Welzel, para suprir as falhas da teoria finalista, criou a teoria cibernética. 
+O autor definiu a conduta como sendo a ação biociberneticamente antecipada. 
+ 
+Essa teoria se preocupava com o controle da vontade e não mais com o controle da finalidade (resultado). 
+✔ O controle da vontade existe tanto nos crimes dolosos quanto nos crimes culposos.  
+✔ Posteriormente, Welzel abandonou a teoria cibernética e retornou ao finalismo penal. 
+ 
+3. Teoria social  
+Essa teoria foi desenvolvida pelo alemão Johannes Wessels. 
+✔ A teoria social possui base finalista. Assim, ela acrescenta o aspecto social à teoria finalista. 
+✔ Para o autor, a conduta é o comportamento humano com transcendência social. Para essa teoria, todo 
+tipo penal possui um elemento implícito. 
+✔ Somente haverá conduta quando existir resultado socialmente relevante.  
+✔ Para ter relevância penal, é necessário que a conduta apresente resultado socialmente relevante. 
+ 
+A vantagem dessa teoria é a de colocar o Direito Penal em sintonia com a sociedade, ou seja, ela permite uma 
+harmonia entre a evolução da sociedade e o Direito Penal. 
+ 
+A crítica à teoria é que ela cria uma insegurança jurídica muito grande, pois a relevância da conduta é 
+facilmente variável de um local para outro e de uma pessoa para outra. As definições de “resultado 
+socialmente relevante” e “transcendência social” variam de pessoa para pessoa e de lugar para lugar. 
+ 
+Bloco 4 
+ 
+4. Características da conduta 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+a) Apenas o ser humano pratica conduta penalmente relevantes 
+Apenas seres humanos podem praticar condutas penalmente relevantes (e não animais nem eventos 
+naturais).  
+ 
+b) Somente a conduta voluntária interessa ao D. Penal 
+ 
+c) somente os atos projetados no mundo exterior ingressam no conceito de conduta 
+Apenas os atos projetados no mundo exterior ingressam no conceito de conduta.  
+ 
+Segundo Nelson Hungria, enquanto a vontade criminosa não se liberta do “claustro psíquico” que existe na 
+mente do agente, o Direito Penal não pode agir. 
+✔ O Direito Penal não pune a cogitação. Em outras palavras, a mera vontade criminosa, por si só, não 
+interessa ao Direito Penal.  
+✔ Nesse contexto, surge o direito à perversão, o qual diz respeito à não punição da cogitação. O 
+professor explica que, em nossos pensamentos, todos nós temos o direito de ser pessoas perversas e 
+o Direito Penal não pode fazer nada.  
+✔ A mera cogitação não tem relevância penal e nunca é punível. Nessa fase, ainda não há risco ao bem 
+jurídico.  
+  
+5. Formas de conduta 
+A conduta pode ser praticada por ação ou omissão. 
+ 
+a) Ação: crime comissivo.  
+Crime comissivo é aquele praticado por ação, mediante uma conduta positiva. 
+A grande maioria dos crimes são comissivos. 
+ 
+Nesse caso, a norma penal é proibitiva. 
+Exemplo: Quando a lei proíbe a pessoa de “matar alguém” (art. 121, CP), ela indica que a conduta aceita é, na 
+verdade, não matar. Caso contrário, haverá a aplicação de sanção.  
+ 
+b) Omissão: crime omissivo.  
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+Neste caso, o agente viola uma norma penal preceptiva, ou seja, a lei impõe a prática de um determinado 
+comportamento e o agente omite essa prática. 
+Neste caso, o agente viola uma norma preceptiva. 
+ 
+Exemplo: omissão de socorro (art. 135 do CP). Neste dispositivo, há a ideia de que é necessário prestar 
+assistência, pois, do contrário, a pessoa se submeterá a uma pena. 
+ 
+CP, art. 135: “Deixar de prestar assistência, quando possível fazê-lo sem risco pessoal, à criança abandonada 
+ou extraviada, ou à pessoa inválida ou ferida, ao desamparo ou em grave e iminente perigo; ou não pedir, 
+nesses casos, o socorro da autoridade pública: 
+Pena - detenção, de um a seis meses, ou multa. 
+Parágrafo único - A pena é aumentada de metade, se da omissão resulta lesão corporal de natureza grave, e 
+triplicada, se resulta a morte.” 
+ 
+Os crimes omissivos se subdividem em: próprios ou impróprios. 
+• Próprios ou puros: são aqueles em que a omissão está descrita no próprio tipo penal.  
+O tipo penal descreve uma conduta negativa, um não fazer. 
+ 
+Quanto ao sujeito ativo, em regra, os crimes omissivos próprios são comuns ou gerais, o que significa que eles 
+podem ser praticados por qualquer pessoa.  
+Exemplo: há uma criança abandonada na rua em situação de perigo. Caso a pessoa não preste socorro, ela 
+cometerá o crime de omissão de socorro. Este crime pode ser cometido por qualquer pessoa. 
+ 
+Esses crimes omissivos próprios não admitem tentativa por serem unissubsistentes. 
+✔ Crime unissubsistente é aquele em que a conduta é composta de um único ato, suficiente para a 
+consumação. Neste caso, não é possível fracionar o iter criminis. 
+✔ No caso do exemplo da criança abandonada: ou a pessoa presta o socorro e não pratica nenhum crime, 
+ou a pessoa deixa de prestar socorro e o crime está consumado. 
+ 
+Os crimes omissivos próprios, em regra, são crimes de mera conduta.  
+✔ O tipo penal se limita a descrever uma conduta. Não há previsão de resultado naturalístico. 
+ 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+• Impróprios, espúrios ou comissivos por omissão: o tipo penal descreve uma ação, mas a inércia do agente 
+que descumpre o seu dever de agir (art. 13, § 2º, do CP) leva à produção do resultado naturalístico. 
+ 
+Quanto ao sujeito ativo, os crimes omissivos impróprios são próprios ou especiais, ou seja, só podem ser 
+praticados por quem tem o dever de agir para evitar o resultado. 
+ 
+Esses crimes omissivos impróprios admitem tentativa, pois são plurissubsistentes.  
+✔ No caso de crimes plurissubsistentes, a conduta é composta de dois ou mais atos que se unem para, 
+juntos, produzirem a consumação. 
+ 
+Exemplo: A mãe fica com a criança e, dolosamente, está deixando seu filho passar fome durante dias, com a 
+intenção de matá-lo. A criança está fraca e quase morrendo. O pai, inesperadamente, aparece na casa e 
+percebe aquilo. Ele leva a criança para o hospital e ela sobrevive. A mãe responderá por tentativa de homicídio, 
+pois ela iniciou a prática do crime de homicídio, mas não consumou o delito por circunstâncias alheias à 
+vontade dele. 
+ 
+Em regra, são crimes materiais, pois a consumação depende do resultado naturalístico.  
+ 
+c) Crimes de conduta mista: são aqueles que têm uma fase inicial praticada por ação e uma fase final praticada 
+por omissão.  
+Exemplo: Apropriação de coisa achada (art. 169, parágrafo único, II) – “res desperdicta”. A pessoa encontra 
+uma carteira e se apropria dela (parte inicial praticada por ação), posteriormente, deixa de entregá-la à pessoa 
+devida ou à autoridade pública (parte final praticada por omissão). 
+ 
+Bloco 5 
+5.1. Teorias da omissão  
+ 
+a) Teoria naturalística: segundo essa teoria, quem se omite, na verdade, faz alguma coisa. 
+A teoria naturalística não foi adotada pelo Direito Penal brasileiro. 
+ 
+b) Teoria normativa:  
+Para essa teoria, omitir-se não é simplesmente nada fazer, e sim não fazer o que a lei determina que seja feito.  
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+✔ Essa foi a teoria adotada pelo Direito Penal brasileiro. 
+✔ Nos crimes omissivos próprios, a omissão já está descrita no próprio tipo penal (Exemplo: crime de 
+omissão de socorro). Nos crimes omissivos impróprios, a relevância da omissão está disposta no art. 
+13, §2º do CP. 
+ 
+6. Exclusão da conduta 
+ 
+a) Caso fortuito ou força maior: são acontecimentos imprevisíveis e inevitáveis que escapam ao controle da 
+vontade humana. 
+No caso fortuito e na força maior, não há vontade. Somente a conduta voluntária interessa ao Direito Penal. 
+✔ Toda a conduta deve ser dolosa ou, ao menos, culposa. 
+ 
+O entendimento que prevalece na doutrina é de que o caso fortuito tem origem humana (exemplo: greve de 
+ônibus atrapalha a mãe a chegar em casa e dar remédio ao filho), enquanto a força maior tem origem na 
+natureza (exemplo: tempestades, deslizamentos de terra etc.). 
+ 
+b) Sonambulismo e hipnose - Estados de inconsciência: sem consciência, não há vontade; sem vontade, não 
+há conduta. 
+O sonambulismo e a hipnose são caracterizados pelo estado de inconsciência. 
+Exemplo: imagine que alguém, em estado de sonambulismo, mate alguém. Se ficar comprovado que a pessoa 
+estava em estado de sonambulismo, não haverá conduta e o fato será atípico. 
+O mesmo ocorre com a hipnose, pois, neste caso, a pessoa hipnotizada obedece ao comando de quem a 
+hipnotizou. 
+ 
+c) Coação física irresistível* (vis absoluta): Neste caso, o coagido é fisicamente controlado pelo coator.  
+Na coação física irresistível, não há concurso de pessoas. O coagido funciona como um mero instrumento do 
+crime a serviço do coator. 
+ 
+Exemplo: imagine um homem de 2 metros de altura coagindo um homem pequeno a matar a vítima. Neste 
+caso, o homem grande pega a mão do homem pequeno e, fisicamente, o força a puxar o gatilho. Se houver 
+perícia, serão encontradas as digitais do coagido. 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+Na coação física irresistível, o coagido é fisicamente dominado pelo coator. A coação física irresistível exclui a 
+conduta e, consequentemente, o fato é atípico. 
+ 
+*Observação: não confundir com a coação moral irresistível (vis compulsiva). Nesse tipo de coação, o coagido 
+é intimidado pelo coator. Nesse caso, o coagido tem vontade, porém, ela está viciada pela ameaça.  
+ 
+Atenção: 
+● A coação física irresistível exclui a conduta do coagido, consequentemente, o fato é atípico. 
+● A coação moral irresistível exclui a exigibilidade de conduta diversa e, consequentemente, exclui a 
+culpabilidade. 
+ 
+c) Atos ou movimentos reflexos: são reações corporais a um determinado estímulo dos sentidos. Nessa 
+situação, também não há vontade e, sem vontade, não há conduta.  
+ 
+Exemplo: “A” vai a um ortopedista porque está com dores no joelho. O médico bate um martelinho no joelho 
+do paciente e ele, por meio de um movimento reflexo, chuta o médico. Neste caso, não há lesão corporal, pois 
+não houve vontade de “A”. 
+ 
+Observações:   
+1ª) Não confundir os atos ou movimentos reflexos com as denominadas ações em curto-circuito, que são as 
+explosões emocionais repentinas que podem ser controladas pela vontade humana.   
+ 
+Exemplo: “A” está parado em um ônibus e alguém passa e esbarra nele. “A”, diante disso, vira o corpo e dá 
+um soco na pessoa que esbarrou nele. 
+✔ As ações em curto-circuito não excluem a conduta no Direito Penal. 
+ 
+2ª) Não confundir os atos ou movimentos reflexos com os chamados atos habituais, mecânicos ou 
+automáticos, que são aqueles realizados repetidamente por estar a pessoa habituada a fazer aquilo.  
+ 
+Exemplo de atos habituais: Conduzir veículo automotor com apenas uma das mãos ao volante ou dirigir 
+olhando o celular.  
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+Caso o agente atropele e mate alguém, responderá pelo crime, pois tal hábito não exclui a conduta no Direito 
+Penal. 
+✔ Observação: hábito é diferente de costume.  
+No costume, a ação é feita repetidamente por acreditar que ela seja obrigatória.   
+Os atos habituais, mecânicos ou automáticos consistem na reiteração de um comportamento.  
+ 
+RESULTADO  
+  
+1. Conceito  
+Resultado é o efeito, é a consequência da conduta do agente.  
+  
+2. Denominação  
+É amplamente aceita a denominação “resultado”, que é utilizada no Código Penal. No entanto, há parte da 
+doutrina que utiliza o termo “evento” para se referir ao resultado. 
+  
+3. Espécies  
+a) Jurídico ou normativo: É a violação da lei penal, com ofensa ao bem jurídico tutelado. 
+Exemplo: no homicídio, o resultado jurídico é a violação do art. 121 do CP, com ofensa ao bem jurídico “vida 
+humana”.  
+  
+b) Material ou naturalístico: É a modificação do mundo exterior, provocada pela conduta criminosa. Trata-se 
+de algo palpável/constatável no mundo real. 
+ 
+Questão: Existe crime sem resultado?  
+Depende. 
+Todo crime tem resultado jurídico ou normativo, pois todo crime viola a lei penal e ofende bem jurídico. Nem 
+todo crime, entretanto, tem resultado material ou naturalístico. O resultado naturalístico só existe, 
+obrigatoriamente, nos crimes materiais consumados.  
+ 
+ 

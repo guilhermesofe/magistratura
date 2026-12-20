@@ -1,0 +1,732 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+INTENSIVO I 
+MARCELO NOVELINO 
+DIREITO CONSTITUCIONAL 
+AULA 11 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+Tema: Controle difuso-incidental 
+ 
+Sumário: 
+1) Aspectos gerais; 
+2) Cláusula da reserva de plenário; 
+3) Suspensão da execução de lei pelo Senado; 
+4) Ação civil pública como instrumento de controle; 
+5) Tendência de abstrativização. 
+ 
+Bloco 1 
+1. Aspectos gerais 
+ 
+1.1. Competência 
+ 
+Quanto à competência do órgão jurisdicional, é possível haver dois tipos de controle: controle 
+concentrado/reservado (concentrado apenas em um tribunal) e o controle difuso/aberto (pode ser exercido 
+por qualquer órgão do Poder Judiciário). 
+Em suma: 
+• 
+O controle concentrado é reservado a apenas um órgão (STF na esfera federal e TJ na esfera estadual).  
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+• 
+Já o controle difuso pode ser exercido por qualquer órgão do Poder Judiciário. Portanto, qualquer juiz 
+ou tribunal, dentro da sua esfera de competência, no curso de um processo, afastar a aplicação de 
+uma lei por considerá-la incompatível com a Constituição. 
+ 
+ 
+Obs.: No âmbito dos tribunais, é necessário observar a cláusula de reserva de Plenário (art. 97, CF). 
+ 
+Dentro do controle difuso, o interessado vai questionar a violação ao seu direito subjetivo. Para isso, é 
+necessário que o juiz afasta a aplicação daquela lei ou ato normativo no caso concreto. 
+ 
+1.2. Finalidade 
+ 
+O controle incidental (concreto, por via de exceção ou por via de defesa) é feito diante de um caso concreto 
+e, nesta hipótese, incidentalmente, o juiz afasta a aplicação de uma lei por considerá-la incompatível com a 
+Constituição. 
+No controle incidental, a análise da constitucionalidade da lei não é no objeto da ação e não é feita no 
+dispositivo. Trata-se apenas de uma causa de pedir, a qual é colocada na fundamentação. 
+No controle incidental, a finalidade principal é a proteção de direitos subjetivos e não a proteção da 
+supremacia da Constituição. 
+Neste caso, a pretensão é deduzida em juízo através de um processo constitucional subjetivo; diferentemente 
+do controle abstrato, em que a pretensão é deduzida em juízo por meio de um processo constitucional 
+objetivo (sem partes formais). 
+ 
+1.3. Legitimidade ativa e passiva 
+ 
+Como visto nas últimas aulas, no controle abstrato, não há partes formais (autor e réu), mas há legitimados. 
+Isso ocorre porque, naquele caso, há um processo constitucional objetivo, voltado a assegurar a supremacia 
+da Constituição. 
+ 
+Em relação ao controle difuso-incidental, há um processo constitucional subjetivo que não se diferencia dos 
+demais processos.  
+Assim sendo, neste caso, existem partes formais e essas partes defendem interesses próprios e não a 
+supremacia da Constituição. 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+Diante dessas considerações, é possível perceber que qualquer pessoa que se afirme titular de um direito terá 
+legitimidade ativa.  
+ 
+A legitimidade passiva é de quem tem o dever subjetivo de suportar o ônus da decisão. 
+ 
+1.4. Parâmetro 
+ 
+No controle abstrato, conforme já estudado, o parâmetro de uma ADI e de uma ADC é uma norma 
+formalmente constitucional, a qual deve estar vigente. No caso da ADPF, o parâmetro somente pode ser 
+preceito fundamental. 
+ 
+No controle difuso-incidental, qualquer norma formalmente constitucional pode ser invocada como 
+parâmetro. 
+Adota-se o princípio do tempus regit actum. 
+  
+1.5. Objeto 
+ 
+O objeto do controle de constitucionalidade pode ser qualquer ato emanado dos poderes públicos. 
+ 
+Questão: Se o parâmetro constitucional já foi revogado, ainda assim pode haver um controle de 
+constitucionalidade incidental? No processo constitucional subjetivo, como a finalidade principal é a proteção 
+de direitos subjetivos, não importa se a norma está vigente ou se foi revogada. 
+✓ Como o objetivo é proteger direitos subjetivos, pode ser que uma norma tenha sido revogada, mas 
+durante o período em que ela esteve em vigor, ela violou direitos subjetivos. Portanto, o que importa 
+não é se a norma está vigente (ou não) no momento da propositura da ação, mas se a norma estava 
+vigente ao tempo em que o fato ocorreu. Assim sendo, é possível que uma norma constitucional 
+revogada possa ser utilizada como parâmetro no controle difuso-incidental. 
+ 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+ 
+✓ Qualquer ato emanado dos poderes públicos que tenha violado a CF/1988 pode ser objeto do controle 
+incidental, mesmo que já tenha sido revogado.  
+ 
+1.6. Efeitos da decisão 
+ 
+a) Quanto ao aspecto objetivo 
+Conforme visto anteriormente, a decisão possui três partes: relatório, fundamentação e dispositivo. 
+ 
+Questão: No controle difuso-incidental, em que parte da decisão a inconstitucionalidade é analisada? 
+No controle incidental, a análise da inconstitucionalidade é feita na fundamentação da decisão, porque ela é 
+uma questão “incidenter tantum”. Em outras palavras, trata-se de uma questão prejudicial de mérito, isto é, 
+para decidir, o tribunal deve analisar inicialmente se a lei é compatível ou não com a Constituição Federal. 
+ 
+✓ Obs.: Na parte dispositiva, o juiz vai julgar o pedido procedente ou improcedente apenas. Ele não vai 
+julgar a lei constitucional ou inconstitucional, pois isso seria controle abstrato. 
+ 
+b) Quanto ao aspecto subjetivo 
+Em regra, uma decisão proferida no controle incidental produz efeitos apenas “inter partes”, pois quem está 
+ajuizando a ação quer assegurar o seu direito subjetivo. Portanto, em regra, a decisão não ultrapassa os limites 
+da lide. 
+Tradicionalmente, o STF, ao declarar a inconstitucionalidade de uma norma no controle incidental, aplicava 
+os efeitos da decisão apenas às partes envolvidas.  
+ 
+STF - Rcl 10.403/RJ: “[...] 3.Ineficácia em relação a terceiros do que decidido em controle difuso de 
+constitucionalidade. A jurisprudência do STF, desde muito tempo, faz a distinção entre o juízo de 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+constitucionalidade concentrado e o difuso, para fins de invocação do decisum como paradigma da 
+reclamação.” 
+ 
+Exceção: STF (“erga omnes” e vinculante) 
+ 
+Aos poucos, o entendimento adotado (exemplo: Rcl 10.403/RJ) foi sendo alterado.  
+No julgamento da ADI 3.406/RJ e ADI 3.470/RJ, o STF adotou o entendimento de que as decisões proferidas 
+no controle difuso incidental tinham que ser equiparadas às decisões no controle abstrato. Portanto, a decisão 
+do Supremo tem efeito “erga omnes” e vinculante. 
+Em suma: Atualmente, a jurisprudência do STF entende que qualquer decisão proferida em matéria de 
+controle de constitucionalidade possui efeito erga omnes e vinculante. 
+ 
+STF - ADI 3.406/RJ e ADI 3.470/RJ (29.11.2017): “A partir da manifestação do ministro Gilmar Mendes, o 
+Colegiado entendeu ser necessário, a fim de evitar anomias e fragmentação da unidade, equalizar a decisão 
+que se toma tanto em sede de controle abstrato quanto em sede de controle incidental.” (Informativo 
+886/STF). 
+ 
+Questão: Atualmente, o STF tem admitido a reclamação no âmbito do controle difuso-incidental? Embora o 
+STF tenha equalizado os efeitos das decisões, para evitar que o tribunal fique sobrecarregado de ações, não 
+tem sido admitido o cabimento de reclamações per saltum, ou seja, sem o prévio esgotamento das vias 
+ordinárias. 
+ 
+Bloco 2 
+ 
+STF - RCL 28.623 AgR/BA, Primeira Turma (12/12/2017): “[...] 3. A alegação de descumprimento de tese 
+firmada em repercussão geral exige o esgotamento das vias ordinárias (art. 988, § 5º, II, do CPC/2015).” 
+ 
+c) Quanto ao aspecto temporal: 
+Como visto anteriormente, no Brasil, a tese adotada pelo STF é de que o ato inconstitucional tem a natureza 
+de ato nulo, ou seja, possui vício de origem (nasceu inconstitucional). Assim sendo, em regra, quando o 
+Tribunal declara a inconstitucionalidade, isso é feito de modo retroativo, de forma que a decisão possui uma 
+natureza declaratória (e não constitutiva). 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+No controle incidental, a regra geral também é que a declaração de inconstitucionalidade tem efeitos “ex 
+tunc”, ou seja, possui efeitos retroativos.  
+ 
+No entanto, assim como ocorre no controle concentrado, no controle difuso-incidental também é possível 
+fazer a modulação temporal dos efeitos da decisão.  
+✓ Como não há previsão legal acerca da modulação temporal no controle difuso-incidental, o STF utiliza 
+os mesmos requisitos previstos para o controle concentrado-abstrato (art. 27 da Lei 9.868/99), quais 
+sejam: 
+• 
+Razões de segurança jurídica ou de excepcional interesse social; e 
+• 
+Quórum de 2/3 (8 ministros). 
+✓ Assim sendo, o STF pode conferir uma eficácia “ex nunc” ou “pro futuro” à decisão proferida. 
+ 
+Exemplos de utilização desses efeitos na jurisprudência do STF: 
+ 
+Exemplo 1: efeito ex nunc 
+STF - RE 556.664/RS: V. MODULAÇÃO DOS EFEITOS DA DECISÃO. SEGURANÇA JURÍDICA. São legítimos os 
+recolhimentos efetuados nos prazos previstos nos arts. 45 e 46 da Lei 8.212/91 e não impugnados antes da 
+data de conclusão deste julgamento.” 
+ 
+Exemplo 2: efeito pro futuro 
+O STF, ao julgar o RE 197.917/SP (controle difuso-incidental), conferiu um efeito “pro futuro” para sua decisão, 
+de modo a não alterar o número de parlamentares municipais que foram eleitos na época. 
+ 
+STF - RE 197.917/SP: “[...] 8. Efeitos. Princípio da segurança jurídica. Situação excepcional em que a declaração 
+de nulidade, com seus normais efeitos ex tunc, resultaria grave ameaça a todo o sistema legislativo vigente. 
+Prevalência do interesse público para assegurar, em caráter de exceção, efeitos pro futuro à declaração 
+incidental de inconstitucionalidade. Recurso extraordinário conhecido e em parte provido.” 
+ 
+Questão: É possível a modulação temporal dos efeitos da decisão em relação a normas pré-constitucionais? 
+Ou seja, no caso de não recepção, é possível modulação? 
+O Min. Celso de Mello defendia que a modulação apenas seria possível quando houvesse a declaração de 
+inconstitucionalidade. Segundo ele, no caso de não recepção de normas, não se aplicaria a modulação 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+temporal dos efeitos da decisão. De outro lado, o Min. Gilmar Mendes defendia que a modulação seria possível 
+nos casos de não recepção da norma. 
+Prevaleceu, no STF, o posicionamento do ministro Gilmar Mendes que defende o fato de que é possível a 
+modulação dos efeitos também no caso de norma pré-constitucional, pois as mesmas razões que justificam a 
+modulação no controle de constitucionalidade, também justificam em matéria de não recepção. 
+ 
+STF - RE 600.885/RS: “[...] 5. O princípio da segurança jurídica impõe que, mais de vinte e dois anos de vigência 
+da Constituição, nos quais dezenas de concursos foram realizados se observando aquela regra legal, modulem-
+se os efeitos da não-recepção: manutenção da validade dos limites de idade fixados em editais e 
+regulamentos fundados no art. 10 da Lei n. 6.880/1980 até 31 de dezembro de 2011. 6. Recurso extraordinário 
+desprovido, com modulação de seus efeitos.” 
+ 
+✓ Embora a Lei n. 6.880/1980 seja anterior à CF/1988, como ela foi aplicada por mais de 20 anos mesmo 
+sendo incompatível com a Constituição, o STF, por razões de segurança jurídica, declarou que ela havia 
+sido recepcionada durante o período em que esteve vigente, bem como declarou que ela deveria ser 
+válida até 31 de dezembro de 2011 (efeito pro futuro). 
+✓ Apesar da modulação pro futuro, o legislador não fez nova norma dentro do prazo estabelecido pelo 
+STF. Assim sendo, novamente, o STF foi questionado e deu uma nova decisão prorrogando o prazo até 
+31 de dezembro de 2012. 
+ 
+STF - RE 600.885/RS: [...] 1. Embargos de declaração acolhidos para deixar expresso que a modulação da 
+declaração de não recepção da expressão “nos regulamentos da Marinha, do Exército e da Aeronáutica” do 
+art. 10 da Lei n. 6.880/1980 não alcança os candidatos com ações ajuizadas nas quais se discute o mesmo 
+objeto deste recurso extraordinário. 2. Prorrogação da modulação dos efeitos da declaração de não recepção 
+até 31 de dezembro de 2012.” 
+ 
+2. Cláusula da reserva de plenário (“full bench”) (MP/CE 2020) 
+Algumas decisões são reservadas ao plenário (“tribunal cheio”). Isso significa que os órgãos fracionários do 
+tribunal não podem exercer esse tipo de competência, mas tão somente o plenário (pela maioria absoluta de 
+seus membros) ou, em alguns casos, o órgão especial. 
+ 
+Previsão: 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+CF, art. 97: “Somente pelo voto da maioria absoluta de seus membros ou dos membros do respectivo órgão 
+especial poderão os tribunais declarar a inconstitucionalidade de lei ou ato normativo do poder público”. 
+ 
+Considerações: 
+1ª) O quórum exigido é de maioria absoluta. 
+2ª) A competência do art. 97 da CF é apenas atribuída ao plenário ou ao órgão especial. 
+3ª) Somente se aplica a tribunais. 
+ 
+Órgão especial é previsto na CF/1988 com a finalidade de exercer algumas funções delegadas pelo Pleno. 
+O órgão especial pode ser criado nos tribunais com mais de 25 julgadores. 
+✓ O órgão especial precisa ter entre 11 e 25 membros. 
+ 
+CF, art. 93, XI: “nos tribunais com número superior a vinte e cinco julgadores, poderá ser constituído órgão 
+especial, com o mínimo de onze e o máximo de vinte e cinco membros, para o exercício das atribuições 
+administrativas e jurisdicionais delegadas da competência do tribunal pleno, provendo-se metade das vagas 
+por antigüidade e a outra metade por eleição pelo tribunal pleno”. 
+ 
+O órgão especial pode exercer funções administrativas e jurisdicionais delegadas pelo Plenário. 
+✓ Obs.: Não é qualquer tipo de função que pode ser delegada pelo Plenário. As atribuições legislativas 
+(exemplo: elaboração de regimento interno) ou políticas (exemplo: eleição do presidente do tribunal) 
+não podem ser delegadas ao órgão especial. 
+✓ Apenas as funções administrativas (exemplo: realização de um concurso público) ou jurisdicionais 
+(exemplo: reserva de Plenário) podem ser delegadas pelo Plenário.  
+ 
+2.1. Controle difuso e concentrado 
+Embora a cláusula de reserva de Plenário esteja sendo estudada dentro da temática do controle difuso-
+incidental de constitucionalidade, ela se aplica ao controle concentrado de constitucionalidade. 
+✓ O art. 97 da Constituição não restringe a cláusula de reserva de Plenário apenas ao controle difuso-
+incidental. 
+✓ O professor ressalta que, no caso do controle abstrato, a Lei 9.868/99 e a Lei 9.882/99 regulamentam 
+a disposição constitucional (art. 97) de forma específica. A existência de tais disposições específicas 
+justifica o fato de a cláusula de reserva de Plenário estar sendo estudada somente agora.  
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+2.2. Tribunais 
+A cláusula de reserva de Plenário somente se aplica aos tribunais. 
+Obs.: um juiz singular pode (sozinho) afastar a aplicação de uma lei em um determinado caso concreto, mas o 
+Tribunal não pode fazer isso por meio de seu órgão fracionário ou por meio de um desembargador. 
+ 
+- Maioria absoluta: Pleno ou órgão especial. 
+No âmbito dos tribunais, apenas a maioria absoluta dos membros pode reconhecer a inconstitucionalidade 
+da norma. 
+✓ Maioria absoluta é mais da metade dos membros do Pleno ou, onde houver, do órgão especial. 
+ 
+Questão 1: Turmas recursais de Juizados Especiais precisam observar a cláusula de reserva de plenário? Não, 
+pois turmas recursais não são tribunais. 
+ 
+Bloco 3 
+ 
+Questão 2: A cláusula de reserva de plenário se aplica aos tribunais de contas? 
+ 
+Súmula 347-STF: O Tribunal de Contas, no exercício de suas atribuições, pode apreciar a constitucionalidade 
+das leis e dos atos do poder público. 
+ 
+Embora alguns defendam que tal súmula está superada, ela se refere apenas à decisão com efeitos erga omnes 
+e vinculante. Assim, no entendimento do professor, tal súmula não está superada. 
+ 
+A cláusula de reserva de plenário está prevista no art. 97 da CFR, dentro da parte que versa sobre o Poder 
+Judiciário. A partir disso, o TCU interpreta que a cláusula de reserva de plenário não vincula o tribunal de 
+contas.  
+ 
+TCU – Acórdão 4360/2014: “A norma constitucional de reserva de plenário (art. 97) é dirigida aos Tribunais 
+indicados no art. 92 da Constituição Federal e aos respectivos órgãos especiais de que trata o art. 93, inciso 
+XI, não alcançando automaticamente o TCU.” 
+ 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+Em suma: Os tribunais de contas não são órgãos do Poder Judiciário. Dessa forma, a cláusula de reserva de 
+plenário não se aplica automaticamente a eles.  
+ 
+Nada impede que a Corte de Contas queira observar essa regra e crie uma norma interna nesse sentido. Assim 
+sendo, eles não estão obrigados a adotar essa cláusula. 
+ 
+Súmula 005/TCE-RO: “Em obediência ao art. 481 § único do CPC, os órgãos fracionários deste tribunal de 
+contas não submeterão ao plenário, a argüição de inconstitucionalidade de lei ou ato normativo quando já 
+houver pronunciamento deste ou do Plenário do Supremo Tribunal Federal sobre a questão.” 
+ 
+2.3. Declaração de inconstitucionalidade 
+A CF/1988 cita que o tribunal deve observar a cláusula de reserva de plenário quando declarar a 
+inconstitucionalidade de lei ou ato normativo.  
+Diante disso, questiona-se: Se o tribunal declarar a constitucionalidade de lei ou ato normativo, será 
+necessário observar a cláusula de reserva de plenário? 
+Para declarar a constitucionalidade de uma norma, não é necessário submetê-la ao Plenário. O próprio órgão 
+fracionário do tribunal pode declarar a lei constitucional, até porque existe uma presunção de 
+constitucionalidade. Portanto, somente no caso de entender que a lei é inconstitucional, é necessário observar 
+essa cláusula. 
+ 
+Questão: No caso de não recepção de norma, o tribunal precisa observar a reserva de plenário (já que não se 
+trata de inconstitucionalidade)? 
+O entendimento atual do STF é que, no caso de não recepção, não é necessária a observância da cláusula de 
+reserva de plenário. 
+ 
+STF - ARE 705.316 AgR/DF: “As normas editadas quando da vigência das Constituições anteriores se submetem 
+somente ao juízo de recepção ou não pela atual ordem constitucional, o que pode ser realizado por órgão 
+fracionário dos Tribunais sem que se tenha por violado o art. 97 da CF”. 
+ 
+Obs.: O Supremo reconheceu a existência de repercussão geral sobre o tema e a questão vai ser novamente 
+discutida pelo STF: 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+STF - AI 838.188 RG/RS: “Apresenta repercussão geral recurso extraordinário que verse sobre a exigência de 
+observância da regra constitucional da reserva de plenário quando, eventualmente, for o caso de negar-se 
+aplicação de norma anterior à Constituição Federal de 1988.” (Substituído para julgamento de tema de 
+repercussão geral pelo RE 660.968) 
+ 
+A cláusula de reserva de plenário era tão descumprida pelos tribunais (principalmente pelo STJ), que o STF 
+teve que elaborar um enunciado de súmula vinculante para repetir o que foi previsto na CF/1988. 
+ 
+Súmula Vinculante n. 10: “Viola a cláusula de reserva de Plenário a decisão de órgão fracionário de tribunal 
+que, embora não declare expressamente a inconstitucionalidade de lei ou ato normativo do poder público, 
+afasta sua incidência no todo ou em parte”. (TJ/MS 2020). 
+ 
+Quando o Supremo editou a Súmula vinculante n. 10, alguns autores entenderam que ela estava sendo feita 
+exatamente para a interpretação conforme, isto é, para que os tribunais observassem a reserva de plenário 
+quando da utilização deste princípio. 
+No entanto, a partir de uma análise dos debates que originaram a súmula, verifica-se que ela foi criada porque 
+vários 
+tribunais, 
+principalmente 
+o 
+STJ, 
+estavam 
+dando 
+uma 
+“declaração 
+escamoteada 
+de 
+inconstitucionalidade”. Isto é, o tribunal deixava de aplicar a lei, por considerá-la incompatível com a 
+Constituição, mas não dizia isso de uma forma clara, evitando submeter a questão ao Plenário. 
+No caso de interpretação conforme a constituição, não é necessária a observância da cláusula de reserva de 
+plenário. 
+ 
+RE 579.721/MG: “[...] A interpretação conforme a Constituição, por veicular juízo afirmativo da 
+constitucionalidade da norma interpretada, dispensa, quando exercida no âmbito do controle concreto e 
+difuso de constitucionalidade, a instauração do incidente processual atinente ao princípio da reserva de 
+plenário ('full bench') de que trata o art. 97 da CR/88”. 
+ 
+Previsão no CPC/2015 
+ 
+Procedimento nos tribunais: 
+Exemplo: imagine que um juiz estadual entenda que determinada lei é inconstitucional. Dessa decisão, cabe 
+recurso para o TJ.  
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+➢ Quando o processo em que há, incidentalmente, o questionamento da inconstitucionalidade de uma 
+norma chega ao tribunal, o Relator submete ao órgão fracionário a questão (câmaras). 
+➢ Há a oitiva do MP. 
+➢ A câmara pode entender que a lei é constitucional ou inconstitucional. 
+✓ Se o órgão fracionário entender que a lei é constitucional, ele mesmo lavrará o acórdão e decidirá. De 
+outro lado, se ele acolher o pedido de inconstitucionalidade, ela terá que submeter a questão ao Pleno 
+ou ao órgão especial para que este se pronuncie a respeito da inconstitucionalidade da lei (em tese). 
+✓ O que será analisado pelo Pleno ou pelo órgão especial é apenas se a lei ou o ato normativo, em tese, 
+é compatível com a Constituição. A decisão dada pelo Plenário (ou órgão especial) será um precedente 
+que deverá ser observado no julgamento de todos os demais casos que chegarem ao tribunal 
+envolvendo a aplicação daquela lei (decisão vinculante para os órgãos fracionários daquele tribunal). 
+ 
+CPC, art. 948: “Arguida, em controle difuso, a inconstitucionalidade de lei ou de ato normativo do poder 
+público, o relator, após ouvir o Ministério Público e as partes, submeterá a questão à turma ou à câmara à 
+qual competir o conhecimento do processo”. 
+ 
+CPC, art. 949: “Se a arguição for: 
+I - rejeitada, prosseguirá o julgamento; 
+II - acolhida, a questão será submetida ao plenário do tribunal ou ao seu órgão especial, onde houver. 
+Parágrafo único.  Os órgãos fracionários dos tribunais não submeterão ao plenário ou ao órgão especial a 
+arguição de inconstitucionalidade quando já houver pronunciamento destes ou do plenário do Supremo 
+Tribunal Federal sobre a questão”. 
+ 
+Bloco 4 
+3. Suspensão da execução de lei pelo Senado 
+O professor destaca que esse procedimento é uma invenção brasileira e não se trata de função típica do Poder 
+Legislativo. 
+Esse procedimento foi criado no direito brasileiro porque, em 1891, a primeira constituição republicana, 
+seguindo o modelo norte-americano, introduziu o controle difuso de constitucionalidade no direito brasileiro. 
+Entretanto, nos EUA, existe o stare decisis (devido peso aos precedentes), sistema típico da common law. 
+✓ Nos EUA, quando um tribunal superior dá uma decisão, a decisão produz o efeito vinculante (binding 
+effect) em relação aos demais órgãos do Poder Judiciário. 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+✓ No Brasil, houve a cópia do procedimento, mas isso ocorreu de forma incompleta, porque não houve 
+a introdução do binding effect. Para tentar contornar isso, a Constituição de 1934 criou a suspensão 
+da execução de lei pelo Senado. 
+ 
+CF, art. 52: “Compete privativamente ao Senado Federal: 
+(...) 
+X – suspender a execução, no todo ou em parte, de lei declarada inconstitucional por decisão definitiva do 
+Supremo Tribunal Federal; 
+(...)”. 
+ 
+I - Ato de suspender: ato discricionário ou vinculado?  
+Há divergências sobre o tema na doutrina: 
+• 
+Vinculado (Zeno Veloso): o Senado Federal estaria obrigado a suspender a execução da lei declarada 
+inconstitucional pelo Supremo.  
+• 
+Discricionário (Senado e STF): o Senado não está obrigado a suspender a execução da lei. Assim sendo, 
+o Senado apenas suspende a execução da lei se quiser e quando quiser. Esse é o entendimento que 
+prevalece. 
+ 
+II - “No todo ou em parte” 
+Questão: Quando a CF/1988 fala “suspender no todo ou em parte”, ela está dizendo que o Senado tem 
+discricionariedade para decidir se suspende tudo o que o STF disse que é inconstitucional? O Senado poderia 
+suspender apenas uma parte? 
+O Senado não tem discricionariedade para decidir que parte da lei suspenderá, devendo se ater aos exatos 
+limites da decisão do Supremo.  
+✓ Em suma: o Senado Federal não pode ir além e nem ficar aquém da decisão do STF, pois, embora 
+possua discricionariedade para decidir sobre a suspensão e sobre o momento em que ela será 
+realizada, tal ato deve se dar nos exatos termos declarados pelo STF. 
+ 
+III - “Lei” - Ato normativo? Somente federal? 
+A Constituição, ao referir-se à “lei”, faz alusão à lei em sentido amplo. Assim, não são apenas as leis ordinárias 
+e complementares que serão objeto de suspensão pelo Senado – o Senado poderá suspender a execução de 
+quaisquer leis ou atos normativos incompatíveis com a Constituição. 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+Questões: Como o Senado é um órgão do Congresso Nacional, a suspensão é restrita às leis federais? Ou o 
+Senado poderia suspender também leis estaduais e municipais? Tal hipótese violaria o princípio federativo?   
+O Senado poderá suspender a execução não apenas de leis ou atos normativos federais, mas também de leis 
+ou atos normativos estaduais, distritais e municipais. Tal suspensão não viola o princípio federativo, pois o 
+Senado Federal é um órgão que atua não apenas como órgão federal, mas também como órgão de caráter 
+nacional.  
+ 
+✓ O Senado tem caráter federal e nacional, pois atua nos interesses da União e no interesse dos demais 
+entes da federação. 
+✓ A característica do Senado Federal que o legitima a atuar como órgão nacional é a sua composição, 
+pois é composto por representantes de todos os estados.  
+ 
+IV - “Inconstitucional”: 
+ 
+Questão: Atos pré-constitucionais podem ser objeto da suspensão de lei pelo Senado?  
+Neste caso, vale o mesmo entendimento visto ao estudarmos a reserva de plenário. O STF tem considerado 
+que apenas leis inconstitucionais se submetem à reserva de plenário e que, no caso de não recepção, não é 
+necessário que o tribunal submeta, ao plenário, a questão. 
+Como a CF/1988 fala de “lei declarada inconstitucional em decisão definitiva proferida pelo STF”, a suspensão 
+da execução pelo Senado somente ocorre no caso de leis posteriores ao parâmetro constitucional. No caso de 
+normas pré-constitucionais, como a hipótese é de recepção ou não recepção, o Senado não pode suspender 
+a execução da lei. 
+ 
+V - Efeitos da resolução do Senado 
+ 
+Questão: A resolução que suspende a lei possui efeito “ex tunc” ou “ex nunc”?  
+Na doutrina, há divergências: 
+• 
+José Afonso da Silva defende que o efeito é “ex nunc”.  
+✓ Argumento: a resolução suspende a lei ou ato normativo que foram declarados 
+inconstitucionais pelo STF e a suspensão, por uma questão lógica, é sempre algo prospectivo. 
+ 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+• 
+Gilmar Mendes: “ex tunc” (retroativo).  
+✓ Argumento: 
+✓ Sobrecarregamento do Poder Judiciário por ações propostas com o objetivo de o Poder 
+Judiciário reconhecer a inconstitucionalidade da lei no período anterior à resolução do 
+Senado.  
+ 
+No âmbito federal, existe um decreto que prevê que a resolução do Senado, ao suspender a execução da lei, 
+deve ter efeitos retroativos (se a decisão que declarou a inconstitucionalidade tiver efeitos retroativos). 
+ 
+Dec. n. 2.346, art. 1º: “(...).  
+§ 1º: Transitada em julgado decisão do Supremo Tribunal Federal que declare a inconstitucionalidade de lei 
+ou ato normativo, em ação direta, a decisão, dotada de eficácia ex tunc, produzirá efeitos desde a entrada em 
+vigor da norma declarada inconstitucional, salvo se o ato praticado com base na lei ou ato normativo 
+inconstitucional não mais for suscetível de revisão administrativa ou judicial”. 
+§ 2º: O disposto no parágrafo anterior aplica-se, igualmente, à lei ou ao ato normativo que tenha sua 
+inconstitucionalidade proferida, incidentalmente, pelo Supremo Tribunal Federal, após a suspensão de sua 
+execução pelo Senado Federal. 
+(...)”. 
+ 
+4. Ação civil pública 
+ 
+Questão: A ação civil pública pode ser admitida como instrumento de controle de constitucionalidade?  
+Sim. A jurisprudência admite que a ação civil pública seja utilizada como instrumento de controle de 
+constitucionalidade, desde que a inconstitucionalidade seja analisada incidentalmente.  
+✓ Para que a ação civil pública possa ser utilizada no controle, é necessário que a inconstitucionalidade 
+seja o fundamento do pedido, a causa de pedir ou questão prejudicial de mérito. A 
+inconstitucionalidade, na ação civil pública, não pode ser objeto do pedido. 
+✓ A ação civil pública nunca pode ser o objeto do pedido. Caso a ação civil pública seja utilizada como 
+sucedâneo da ADI, há uma usurpação da competência do Supremo Tribunal Federal.  
+ 
+RE 424.993/DF: “A jurisprudência do Supremo Tribunal Federal tem reconhecido que se pode pleitear a 
+inconstitucionalidade de determinado ato normativo na ação civil pública, desde que incidenter tantum. Veda-
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+se, no entanto, o uso da ação civil pública para alcançar a declaração de inconstitucionalidade com efeitos 
+erga omnes”. 
+ 
+STJ - REsp 557.646/DF: “3. O efeito erga omnes da coisa julgada material na ação civil pública será de âmbito 
+nacional, regional ou local conforme a extensão e a indivisibilidade do dano ou ameaça de dano, atuando no 
+plano dos fatos e litígios concretos, por meio, principalmente, das tutelas condenatória, executiva e 
+mandamental, que lhe asseguram eficácia prática, diferentemente da ação declaratória de 
+inconstitucionalidade, que faz coisa julgada material erga omnes no âmbito da vigência espacial da lei ou ato 
+normativo impugnado.” 
+ 
+Bloco 5 
+Se houver a usurpação da competência do STF, ou seja, se  a declaração de inconstitucionalidade for objeto 
+do pedido, caberá reclamação, com a finalidade de preservar a competência do STF. 
+ 
+RCL 2.353/MT: “1. A pretensão deduzida nos autos da ação civil pública se destina a dissimular 
+o controle abstrato de constitucionalidade da Emenda Constitucional nº 39/2002, que incluiu o art. 149-A na 
+Constituição Federal de 1988, instituindo a competência tributária dos municípios e do Distrito Federal para a 
+cobrança de contribuição de custeio do serviço de iluminação pública. [...] 3. Reclamação julgada procedente.” 
+ 
+5. Tendência de abstrativização  
+A tendência de abstrativização revela uma aproximação entre o sistema da civil law (adotado pelo Brasil) e o 
+sistema da common law.  
+✓ Nos países que adotam a “common law“(como os EUA), têm aumentado  a quantidade de leis escritas. 
+Nos EUA, por exemplo, há muito mais leis escritas do que na legislação brasileira. 
+✓ Por outro lado, países como o Brasil, que adotam a “civil law”, têm dado maior importância aos 
+precedentes judiciais.  
+✓ A tendência de abstrativização significa a atribuição de características e efeitos típicos do controle 
+abstrato ao controle concreto ou incidental. 
+ 
+Essa tendência traz uma aproximação dos dois sistemas porque, na common law, há o chamado stare decisis, 
+o qual exige que seja dado o devido peso aos precedentes judiciais.  
+ 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+Tendências de abstrativização: 
+➢ Âmbito constitucional  
+Com a EC n. 45/2004 (reforma do Poder Judiciário), houve o surgimento de dois novos institutos que 
+caracterizam a tendência de abstrativização. São eles: 
+• 
+CF, art. 103-A: súmula vinculante.  
+O enunciado de súmula com efeito vinculante é a consolidação de um entendimento reiterado, 
+adotado pelo Supremo Tribunal Federal, sobre matéria constitucional.  
+A Súmula Vinculante possui os mesmos efeitos de uma ADI, ADC ou ADPF, pois ela vincula os demais 
+órgãos do Poder Judiciário e a Administração Pública de todas as esferas. 
+Assim, as diversas decisões proferidas pelo STF no controle incidental são sintetizadas em um 
+enunciado, o qual passa a ter o efeito vinculante. Em outras palavras, o Supremo atribui eficácia 
+vinculante a um entendimento surgido no controle difuso-incidental. 
+ 
+• 
+CF, art. 102, § 3º: requisito da repercussão geral para admissibilidade do Recurso Extraordinário. 
+Este requisito exige a presença do binômio: transcendência x relevância  para que um recurso 
+extraordinário seja admitido. 
+O RE sempre foi instrumento típico de controle incidental, ou seja, instrumento típico do processo 
+constitucional subjetivo. Hoje, entretanto, o principal requisito para ele ser admitido não é a violação 
+a interesses subjetivos, mas sim a repercussão social, econômica, política ou jurídica. Em outras 
+palavras, o que faz o RE ser admitido não é o fato de haver uma efetiva violação ao direito subjetivo, 
+mas o fato de aquele tema interessar à sociedade como um todo.  
+O RE, para ser admitido, deve demonstrar ainda que a questão discutida transcende o interesse das 
+partes envolvidas, ou seja, o instrumento que antes era típico do controle incidental passa a ter uma 
+característica do controle abstrato. 
+ 
+➢ Âmbito legislativo: CPC/2015, arts. 525, 535, 927, 332 e 932, IV e V. 
+A partir do CPC/2015, houve mudanças para reforçar a vinculação dos precedentes. Os arts. 525, 535, 927, 
+332 e 932, IV e V deixam muito nítida a tendência de valorização dos precedentes  e de conferir efeitos 
+próprios do controle abstrato ao controle incidental. 
+ 
+CPC, art. 525, §12: “Para efeito do disposto no inciso III do § 1º deste artigo, considera-se também inexigível 
+a obrigação reconhecida em título executivo judicial fundado em lei ou ato normativo considerado 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+inconstitucional pelo Supremo Tribunal Federal, ou fundado em aplicação ou interpretação da lei ou do ato 
+normativo tido pelo Supremo Tribunal Federal como incompatível com a Constituição Federal , em controle 
+de constitucionalidade concentrado ou difuso.” 
+ 
+CPC, art. 927: “Os juízes e os tribunais observarão (obrigatoriedade): 
+I – as decisões do Supremo Tribunal Federal em controle concentrado de constitucionalidade; 
+II – os enunciados de súmula vinculante; 
+III – os acórdãos em incidente de assunção de competência ou de resolução de demandas repetitivas e em 
+julgamento de recursos extraordinário e especial repetitivos; 
+IV – os enunciados das súmulas do Supremo Tribunal Federal em matéria constitucional e do Superior Tribunal 
+de Justiça em matéria infraconstitucional; 
+V – a orientação do plenário ou do órgão especial aos quais estiverem vinculados [eficácia horizontal]. 
+(...)”.  
+ 
+CPC, art. 332: “Nas causas que dispensem a fase instrutória, o juiz, independentemente da citação do réu, 
+julgará liminarmente improcedente o pedido que contrariar: 
+I – enunciado de súmula do Supremo Tribunal Federal ou do Superior Tribunal de Justiça; 
+II – acórdão proferido pelo Supremo Tribunal Federal ou pelo Superior Tribunal de Justiça em julgamento de 
+recursos repetitivos; 
+III – entendimento firmado em incidente de resolução de demandas repetitivas ou de assunção de 
+competência; 
+IV – enunciado de súmula de tribunal de justiça sobre direito local. (...)”. 
+ 
+CPC, art. 932: “Incumbe ao relator: (...) 
+IV – negar provimento a recurso que for contrário a: 
+a) súmula do Supremo Tribunal Federal, do Superior Tribunal de Justiça ou do próprio tribunal; 
+b) acórdão proferido pelo Supremo Tribunal Federal ou pelo Superior Tribunal de Justiça em julgamento de 
+recursos repetitivos; 
+c) entendimento firmado em incidente de resolução de demandas repetitivas ou de assunção de competência; 
+V - depois de facultada a apresentação de contrarrazões, dar provimento ao recurso se a decisão recorrida for 
+contrária a: 
+a) súmula do Supremo Tribunal Federal, do Superior Tribunal de Justiça ou do próprio tribunal; 
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+b) acórdão proferido pelo Supremo Tribunal Federal ou pelo Superior Tribunal de Justiça em julgamento de 
+recursos repetitivos; 
+c) entendimento firmado em incidente de resolução de demandas repetitivas ou de assunção de competência; 
+(...)” 
+ 
+➢ Âmbito jurisprudencial 
+No âmbito da jurisprudência, é possível verificar a tendência de abstrativização em algumas decisões 
+paradigmáticas: 
+ 
+RE 197.917/SP – Já mencionado no início dessa aula. 
+✓ No RE 197.917, discutia-se uma lei de um município do estado de São Paulo que tratava do número 
+de vereadores da cidade.  
+✓ A decisão dada no RE 197.917, em tese, valeria apenas para o município envolvido. Entretanto, os 
+ministros se manifestaram no sentido de que a decisão teria efeito transcendente e seria válida para 
+todos os municípios brasileiros. 
+ 
+MI 708 
+✓ No MI 708, foi discutido o direito de greve dos servidores públicos. 
+✓ No MI 708, o STF determinou que fosse aplicada aos servidores públicos a legislação do direito de 
+greve da iniciativa privada. A decisão proferida foi válida para todos os servidores públicos (e não 
+somente para os servidores que ingressaram com a ação). 
+✓ Embora o mandado de injunção individual seja instrumento de controle concreto, no MI 708, o STF 
+conferiu efeito erga omnes a ele. 
+ 
+Rcl 4.335/AC: o Supremo declarou que as decisões teriam efeitos “ultra partes” (eficácia expansiva). 
+ 
+✓ Na Rcl 4.335, houve o entendimento do Ministro Teori Zavascki, o qual defendeu que a decisão não 
+teria efeitos erga omnes e vinculantes (como na ADI), mas teria eficácia expansiva (efeitos “ultra 
+partes”), pois a decisão ultrapassava os limites do julgamento em que foi proferido. 
+ 
+ADI 3.406/RJ e ADI 3.470/RJ 
+
+ 
+ 
+20 
+www.g7juridico.com.br 
+✓ No fim de 2017, no julgamento das ADIs 3.406 e 3.470, o STF adotou o entendimento de que os efeitos 
+no controle difuso-incidental deveriam ser os mesmos do controle concentrado-abstrato (efeitos erga 
+omnes e vinculantes). 
+ 
+Tema: Representação de inconstitucionalidade estadual 
+ 
+A Constituição de 1967/69 utilizava a denominação “representação de inconstitucionalidade”, substituída, na 
+Constituição de 1988, pelo termo “ação direta de inconstitucionalidade”.  
+ 
+Temas a serem trabalhados: 
+1) Competência; 
+2) Legitimidade; 
+3) Parâmetro; 
+4) Objeto; e 
+5) Efeitos da decisão de mérito. 
+ 
+ 

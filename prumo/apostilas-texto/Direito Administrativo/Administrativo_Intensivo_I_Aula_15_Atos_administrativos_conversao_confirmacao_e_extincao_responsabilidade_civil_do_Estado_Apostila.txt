@@ -1,0 +1,455 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+BARNEY BICHARA 
+DIREITO ADMINISTRATIVO 
+AULA 15 
+________________________________________________________________________________________
+ROTEIRO DE AULA 
+ 
+ 
+Tema: atos administrativos – continuação; responsabilidade civil do Estado 
+ 
+ 
+Sumário 
+ATOS ADMINISTRATIVOS - CONTINUAÇÃO 
+9. CONVERSÃO  
+10. CONFIRMAÇÃO 
+11. EXTINÇÃO 
+A. 
+Extinção Natural 
+B. 
+Extinção Subjetiva 
+C. 
+Extinção Objetiva 
+D. 
+Renúncia 
+E. 
+Retirada 
+ 
+RESPONSABILIDADE CIVIL DO ESTADO 
+1. O DANO INDENIZÁVEL  
+A. 
+Jurídico 
+B. 
+Certo 
+C. 
+Especial 
+D. 
+Anormal 
+2. RESPONSABILIDADE CIVIL E AS FUNÇÕES LEGISLATIVA E JURIDICIONAL 
+A. 
+Função Legislativa 
+B. 
+Função Jurisdicional  
+ 
+BLOCO 1 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+ATOS ADMINISTRATIVOS – CONTINUAÇÃO  
+ 
+9. CONVERSÃO  
+ 
+Conceito: é o ato administrativo por meio do qual a Administração transforma (transmuda) um ato 
+administrativo inválido de determinada categoria jurídica em outro ato administrativo válido, pertencente a 
+categoria jurídica diversa. 
+ 
+O ato administrativo é uma declaração de vontade. Assim, para converter um ato inválido em válido, a 
+Administração deve manifestar a sua vontade, declarando expressamente a intenção de transformar o ato 
+originário em outro de natureza distinta. 
+ 
+O vício que atinge o ato original não pode ser sanável, pois, se o fosse, seria caso de convalidação e não de 
+conversão. Na conversão, portanto, o vício é insanável, e a Administração, em vez de simplesmente sanar o 
+ato, o transforma em outro juridicamente válido. 
+Enquanto na convalidação o “ato X” inválido (por ilegalidade) continua sendo o “ato X”, apenas tornando-se 
+válido, na conversão o “ato X” inválido é transformado em um “ato Y” válido. 
+ 
+Exemplo: a Administração concede uma permissão de uso de bem público. Com a entrada em vigor da nova 
+Lei de Licitações, a permissão de uso passa a depender de prévio procedimento licitatório, tornando o ato 
+original inválido. Para adequá-lo à legalidade, a Administração converte o ato de permissão de uso em 
+autorização de uso de bem público, modalidade que dispensa licitação, tornando o novo ato válido. 
+ 
+Efeitos: ex tunc.  
+ 
+Para José dos Santos Carvalho Filho, a convalidação constitui gênero do qual a conversão é espécie. Segundo 
+o autor, toda vez que a Administração corrige um ato ilegal com efeitos retroativos (ex tunc), há convalidação. 
+A conversão, por sua vez, é uma espécie de convalidação, em que a correção ocorre justamente por meio da 
+transformação do ato inválido em outro válido, também com efeitos ex tunc. 
+ 
+10. CONFIRMAÇÃO 
+ 
+Conceito: é o ato administrativo pelo qual a Administração reconhece a existência de uma ilegalidade, mas, 
+ao mesmo tempo, decide manter os efeitos do ato, por entender que o seu desfazimento seria mais prejudicial 
+ao interesse público do que a sua manutenção. Aplica-se a chamada teoria do fato consumado 
+ 
+Requisitos: 
+• 
+Não causar dano ao erário  
+• 
+Não causar prejuízo a terceiros 
+• 
+Prevalecer o interesse público  
+ 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+Será realizada uma ponderação de interesses: embora o ato seja ilegal e não possa ser corrigido, o seu 
+desfazimento revela-se mais prejudicial ao interesse público do que a sua manutenção. Nessa hipótese, a 
+Administração opta por confirmar o ato 
+ 
+A nova Lei de Licitações e Contratos Administrativos expressamente admite a confirmação de atos 
+administrativos ilegais, desde que a decisão seja devidamente motivada e demonstre que a manutenção do 
+ato é menos danosa ao interesse público do que a sua invalidação. 
+ 
+BLOCO 02 
+ 
+Atenção! O tema classificação dos atos administrativos deve ser estudado com base na doutrina, razão pela 
+qual não será tratado em aula. Da mesma forma, o assunto referente às espécies de atos administrativos não 
+será abordado em aula, devendo ser estudado de forma autônoma pelo aluno, com o apoio das obras 
+doutrinárias.  
+ 
+11. EXTINÇÃO 
+O ato administrativo pode apresentar-se eficaz ou ineficaz, e essa distinção repercute diretamente na forma 
+de sua extinção. 
+ 
+A anulação, por exemplo, de um ato ineficaz, não gera efeitos, uma vez que o ato ainda não havia produzido 
+consequências jurídicas. Por outro lado, quando o ato anulado é eficaz, ele já produziu efeitos no mundo 
+jurídico, razão pela qual, ao ser anulado, discute-se se tais efeitos devem ser mantidos ou desfeitos. 
+ 
+Portanto, neste item, será analisada a extinção dos atos administrativos eficazes 
+ 
+A. Extinção Natural: é o jeito natural de o ato se encerrar; 
+ 
+B. Extinção Subjetiva: ocorre quando o ato administrativo se extingue em razão da perda do sujeito da 
+relação jurídica por ele constituída.  
+ 
+Exemplo: o Governador, por meio de ato administrativo de nomeação, nomeia José para o cargo de 
+Secretário de Agricultura. Com o falecimento de José, o ato de nomeação extingue-se, uma vez que o 
+sujeito da relação jurídica deixou de existir. 
+ 
+C. Extinção Objetiva: ocorre com a perda do objeto da relação jurídica constituída pelo ato 
+administrativo 
+ 
+Exemplo: Maria recebe uma permissão de uso de espaço público no Município de Porto Alegre. Em 
+decorrência de uma grande enchente, o local é destruído, o que implica a perda do objeto do ato 
+administrativo. Nesse caso, opera-se a extinção objetiva pela inexistência superveniente do bem 
+jurídico que fundamentava o ato. 
+ 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+D. Renúncia: ocorre quando o beneficiário do ato administrativo desiste voluntariamente, ou seja, 
+renuncia a relação jurídica estabelecida pelo ato.  
+ 
+E. Retirada: consiste no desfazimento de um ato administrativo pela própria Administração Pública. 
+Como o ato administrativo é uma declaração de vontade, a retirada ocorre quando a Administração 
+manifesta uma nova vontade, com o objetivo de eliminar os efeitos do ato anterior. Assim, a retirada 
+é o ato administrativo pelo qual a Administração desfaz outro ato administrativo previamente emitido. 
+ 
+Formas de retirada: 
+ 
+• 
+Revogação: ato que retira ato legal, porém, inconveniente. Somente ato discricionário.  
+ 
+• 
+Anulação ou Invalidação: retirada do ato ilegal. Toda anulação traduz ilegalidade.  
+ 
+• 
+Cassação: retirada do ato legal por descumprimento de requisito legal.  
+ 
+• 
+Caducidade: é a retirada de ato legal em razão de norma superveniente incompatível com o ato. 
+ 
+• 
+Contraposição: também denominada “derrubada”, ocorre quando a Administração Pública pratica 
+um novo ato administrativo, fundado em competência diversa e com efeitos jurídicos opostos aos de 
+um ato anterior. 
+ 
+DIFERENÇAS 
+ANULAÇÃO 
+REVOGAÇÃO 
+ 
+FUNDAMENTO 
+Ilegalidade 
+Inconveniência 
+COMPETÊNCIA 
+Administração Pública 
+Poder Judiciário 
+ 
+Administração Pública 
+ 
+EFEITOS 
+ 
+Retroativos 
+Proativos 
+ 
+A anulação do ato administrativo pode ser realizada tanto pela Administração Pública quanto pelo Poder 
+Judiciário, observadas as respectivas competências.  
+ 
+A Administração Pública possui competência para anular seus próprios atos com fundamento no princípio da 
+autotutela. A anulação pode ocorrer de ofício ou a requerimento do interessado, sempre que o ato for ilegal, 
+produzindo, assim, sua extinção com efeitos retroativos (ex tunc). 
+ 
+O Poder Judiciário, por sua vez, também pode anular atos administrativos, mas somente mediante provocação 
+da parte interessada, no exercício do controle de legalidade. Nesse caso, a anulação se dá por meio de 
+sentença judicial. 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+Quanto aos efeitos, embora a anulação produza efeitos ex tunc, é necessário observar os casos em que 
+terceiros de boa-fé são protegidos em razão da proteção a confiança legítima.  
+ 
+Jurisprudência: 
+ 
+RE 158.543 RS STF - Tratando-se de anulação de um ato administrativo cuja formalização haja repercutido no 
+campo dos interesses individuais, a anulação não prescinde da observância do contraditório, ou seja, da 
+instauração de processo administrativo que enseje a audição daqueles que terão modificada situação já 
+alcançada – Presunção do ato administrativo que não pode ser afastada unilateralmente, porque é comum à 
+Administração e ao particular. 
+ 
+A exoneração de servidor público em razão da anulação do concurso pressupõe a observância do devido 
+processo legal, do contraditório e da ampla defesa. STJ 
+ 
+ 
+ 
+Não se aplica a teoria do fato consumado na hipótese em que o candidato toma posse em virtude de decisão 
+liminar, salvo situações fáticas excepcionais. STJ 
+ 
+Possibilidade da Administração Pública anular ato administrativo após o prazo decadencial. STJ 
+ 
+Obs: Limite temporal para anulação do ato administrativo: 
+ 
+Autotutela: Lei 9.784/99 
+ 
+Art. 54. O direito da Administração de anular os atos administrativos de que decorram efeitos favoráveis para 
+os destinatários decai em cinco anos, contados da data em que foram praticados, salvo comprovada má-fé. 
+ 
+§ 1º No caso de efeitos patrimoniais contínuos, o prazo de decadência contar-se-á da percepção do primeiro 
+pagamento. 
+ 
+§ 2º Considera-se exercício do direito de anular qualquer medida de autoridade administrativa que importe 
+impugnação à     validade do ato. 
+ 
+Decisão judicial: Decreto 20.910/1932 
+ 
+Art. 1º As dívidas passivas da União, dos Estados e dos Municípios, bem assim todo e qualquer direito ou ação 
+contra a Fazenda federal, estadual ou municipal, seja qual for a sua natureza, prescrevem em cinco anos 
+contados da data do ato ou fato do qual se originarem. 
+ 
+Sobre revogação: 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+Não há limite temporal para revogação do ato administrativo. 
+ 
+Atos administrativos abstratos são sempre revogáveis. 
+ 
+Atos administrativos concretos são revogáveis, exceto:  
+• 
+Atos que a lei declare irrevogáveis; 
+• 
+Que gerem direito adquiridos; 
+• 
+Já exauridos; 
+• 
+Atos vinculados; 
+• 
+Atos enunciativos, também chamados de meros atos administrativos ou puros atos administrativos; 
+• 
+Atos de controle; 
+• 
+Atos que consistirem em decisão final do processo administrativo contencioso; 
+• 
+Atos complexos. 
+ 
+BLOCO 03 
+RESPONSABILIDADE CIVIL DO ESTADO 
+ 
+A responsabilidade civil corresponde ao dever jurídico de reparar um dano causado a outrem. 
+ 
+O Estado, enquanto pessoa jurídica de direito público e sujeito de direito, pode causar danos a particulares 
+por meio de sua atuação, razão pela qual também se submete ao dever de indenizar. 
+ 
+Esses danos podem decorrer tanto de uma relação contratual quanto de um comportamento extracontratual. 
+Assim, o Estado pode responder civilmente de forma contratual ou extracontratual. 
+ 
+A responsabilidade contratual do Estado é estudada no contexto da Lei nº 14.133/2021 (Lei de Licitações e 
+Contratos Administrativos), que disciplina as hipóteses de inadimplemento ou descumprimento de obrigações 
+contratuais pela Administração. 
+ 
+Portanto, a partir deste ponto, será analisada a responsabilidade civil extracontratual do Estado, ou seja, 
+aquela decorrente de condutas administrativas que causem dano a terceiros fora de uma relação contratual. 
+ 
+Obs.: outras pessoas jurídicas, que não são o Estado, praticam atos administrativos, em razão de 
+descentralização – como autarquias, fundações públicas, empresas públicas etc. – e, por isso, também 
+respondem civilmente pelos danos que causarem a terceiros.  
+ 
+Como regra, os atos legislativos e os atos judiciais não geram dano indenizável. Isso ocorre porque, em razão 
+das características próprias das funções legislativa e jurisdicional, presume-se que a atividade é imune à 
+responsabilização civil. Desse modo, o Estado, via de regra, não responde civilmente por prejuízos decorrentes 
+da edição de leis nem por decisões judiciais regularmente proferidas. 
+ 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+O tema que passaremos a estudar no próximo tópico é, portanto, a responsabilidade civil extracontratual do 
+Estado, bem como das entidades que atuam em seu lugar no exercício da função administrativa. 
+ 
+1. O DANO INDENIZÁVEL  
+  
+Sem dano não há responsabilidade civil. 
+ 
+Características do dano indenizável:  
+ 
+A. Jurídico: comportamento do Estado que gera lesão ao direito.  
+ 
+B. Certo: somente é indenizável o dano certo, isto é, efetivo, concreto e real. Não se indeniza dano 
+hipotético ou meramente eventual.  
+ 
+Exemplo: um candidato aprovado para a segunda fase de concurso público é impedido de realizar a 
+prova em razão de ato ilegal da Administração. Nesse caso, há dano certo, pois o ato estatal impediu 
+a realização do exame. São indenizáveis os valores efetivamente dispendidos (taxa de inscrição, 
+despesas de deslocamento, hospedagem etc.), além do dano moral decorrente da frustração e 
+constrangimento experimentados. 
+ 
+Não há, contudo, indenização por lucros cessantes (como salários e vantagens que receberia caso 
+fosse aprovado) ou perda de uma chance, pois inexiste certeza quanto à sua aprovação no certame – 
+trata-se de mero dano hipotético. 
+ 
+BLOCO 04 
+ 
+C. Especial: é aquele que atinge um destinatário certo. Por outro lado, se o ato estatal atinge a todos, de 
+forma indistinta, o dano será geral e, portanto, não comporta indenização.  
+ 
+Exemplo: em um bairro densamente povoado, o Município decide construir um viaduto. Contudo, a 
+obra é executada de forma que obstrui a vista das sacadas de dois imóveis, acarretando sua 
+desvalorização. Nesse caso, há dano especial, pois a intervenção estatal atingiu apenas esses 
+proprietários, e não a coletividade em geral. Como o prejuízo recaiu sobre indivíduos determinados, 
+e não sobre todos, impõe-se a indenização. 
+ 
+D. Anormal: é o dano que supera os pequenos incômodos ou prejuízos ordinários da vida em sociedade. 
+Não se indenizam meras contrariedades ou transtornos cotidianos; a lesão deve representar um ônus 
+relevante.  
+ 
+Exemplo: em um cruzamento entre duas avenidas há uma praça (representada em amarelo) cercada 
+por estabelecimentos comerciais (vermelho). O Município decide realizar uma obra pública de 
+revitalização urbana. No entanto, a execução da obra impacta de forma diferente os imóveis ao redor: 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+Lado azul: a intervenção foi mais extensa, durou aproximadamente 8 meses e bloqueou 
+completamente a passagem de pedestres, reduzindo drasticamente o fluxo de clientes. As lojas 
+localizadas nesse trecho sofreram prejuízo significativo e comprovado. 
+ 
+Lado roxo: a obra foi apenas de jardinagem, teve duração aproximada de 2 meses e não impediu a 
+circulação de pessoas, razão pela qual não houve queda relevante no movimento comercial. 
+ 
+Diante dessa situação, somente os comerciantes do lado afetado pela obra mais longa e restritiva 
+(lado azul) têm direito à indenização, pois o dano foi jurídico, certo, especial (atingiu apenas alguns 
+estabelecimentos) e anormal (superou os incômodos normais decorrentes de obras públicas). Já os 
+lojistas do lado roxo não fazem jus à reparação, uma vez que não sofreram prejuízo relevante. 
+ 
+  
+BLOCO 05 
+ 
+2. RESPONSABILIDADE CIVIL E AS FUNÇÕES LEGISLATIVA E JURIDICIONAL 
+  
+A. Função Legislativa 
+ 
+O ato legislativo caracteriza-se por ser geral, abstrato, obrigatório e inovador na ordem jurídica. Como regra, 
+a lei não retroage, especialmente quando a retroatividade implicaria prejuízo ao direito adquirido, à coisa 
+julgada ou ao ato jurídico perfeito. 
+ 
+A lei, por ser geral e abstrata, incide sobre todos de maneira indistinta. Por essa razão, não produz dano 
+especial — isto é, não afeta de forma diferenciada um indivíduo ou grupo determinado — e, 
+consequentemente, não gera dever de indenizar por parte do Estado. 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+Excepcionalmente, atos legislativos podem causar dano:  
+   
+• 
+Leis declaradas inconstitucionais 
+ 
+Exemplo: a União edita lei que impõe nova obrigação acessória aos contribuintes do IPI no setor 
+automobilístico, com o objetivo de aprimorar a fiscalização. Para cumpri-la, a Volkswagen é obrigada 
+a adquirir um sistema de tecnologia avançado, ao custo de R$ 5.000.000,00. Posteriormente, a 
+Associação Brasileira de Montadoras de Veículos propõe ADI contra a norma. Dois anos depois, o STF 
+declara a lei inconstitucional. Nessa hipótese, a Volkswagen faz jus à indenização pelos prejuízos 
+suportados, pois, embora a lei seja geral e abstrata, a sua posterior declaração de 
+inconstitucionalidade geram o direito de indenização pelos gastos realizados (dano). 
+ 
+• 
+Leis de efeito concreto – é uma lei, porque partiu do legislativo, mas que materialmente possuem 
+conteúdo de ato administrativo, uma vez que se dirigem a destinatários determinados e produzem 
+efeitos individuais e concretos. De modo que, se gerar dano, haverá reparação. 
+ 
+• 
+Omissões Legislativas – configuram-se quando o Estado, embora tenha o dever constitucional de 
+legislar, deixa de fazê-lo, podendo gerar prejuízo a terceiros. Caso o indivíduo comprove ter sofrido 
+dano em razão dessa inércia normativa, poderá haver responsabilidade estatal e, consequentemente, 
+direito à indenização. Trata-se, contudo, de hipótese predominantemente doutrinária, pois, diante da 
+ausência de norma que viabilize o exercício de um direito, o meio adequado de reação é, em regra, o 
+mandado de injunção, destinado a suprir a omissão legislativa. 
+ 
+Mandado de Injunção 283 STF. 
+ 
+B. Função Jurisdicional 
+ 
+Quando o Estado exerce a jurisdição, ele, mediante provocação, aplica a lei ao caso concreto com o objetivo 
+de solucionar, de forma definitiva, um conflito social. Nesse exercício, o Estado “diz o direito”, e a decisão 
+somente se torna imutável após o esgotamento de um complexo sistema recursal. 
+ 
+Assim, regra geral, a atividade jurisdicional não gera lesão a direito, razão pela qual os atos judiciais, em si 
+mesmos, não configuram dano indenizável. 
+ 
+Excepcionalmente, a função jurisdicional pode causar dano: 
+ 
+• 
+Erro judiciário 
+ 
+• 
+Prisão além do prazo fixado na sentença 
+ 
+• 
+Demora na prestação jurisdicional 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+  
+Art. 5º CF 
+ 
+LXXV - o Estado indenizará o condenado por erro judiciário, assim como o que ficar preso além do tempo 
+fixado na sentença; 
+ 
+LXXVIII - a todos, no âmbito judicial e administrativo, são assegurados a razoável duração do processo e os 
+meios que garantam a celeridade de sua tramitação.  

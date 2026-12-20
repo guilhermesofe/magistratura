@@ -1,0 +1,122 @@
+DIREITO PROCESSUAL CIVIL – FERNANDO GAJARDONI
+Aula 14
+
+Sanemento e organização do processo
+
+www.g7juridico.com.br
+Saneamento/organização do processo  (357 CPC)
+1. Só se houver necessidade instrução/provas (do contrário julgamento cf estado)
+2.Forma: regra geral escrita (sem audiência - faculdade)
+3. Objetivos (357, caput, CPC)
+a.
+Resolver questões processuais pendentes se houver (aplicar o 10 CPC)
+b.
+Delimitar questões de fato (“pontos controvertidos”)
+c.
+Delimitar questões de direito relevantes para decisão de mérito
+d.
+Redefinir a distribuição do ônus da prova (373, § 1º, CPC), se o caso
+e.
+Eventualmente designar audiência de instrução (358/368 CPC – 
+arrolamento de testemunhas – 357, § 4º, 6º e 7º, CPC) ou a produção de 
+outras provas (v.g. perícia)
+
+www.g7juridico.com.br
+Saneamento e organização do processo (357 CPC)
+4. Particularidades
+a.
+Pedido de esclarecimentos e ajustes (357, § 1º, CPC) – estabilização! 
+(prazo para Agravo de Instrumento: REsp 1703571/DF)
+b.
+Convenção processual de saneamento e organização (357, § 2º, c.c. 190 
+e 6º, CPC) (art. 471 CPC – escolha perito)
+c.
+Saneamento compartilhado em audiência (357, § 3º, 5º e 9º) (191 – 
+calendarização) (471, CPC – nomeação de perito)
+
+Teoria Geral da Prova
+
+www.g7juridico.com.br
+Teoria Geral da Prova
+1. Generalidades sobre a prova (conceito: aspectos objetivo e subjetivo) 
+(garantia constitucional – direito não absoluto: 5º, LVI, CF e 448, II, CPC)
+2. Classificação das provas (principais)
+ 
+a) Quanto à preparação (constituendas e constituídas)
+ 
+b) Quanto à previsão legal (típicas e atípicas)
+3. Padrão da atipicidade (369 CPC) e provas ilícitas (uso do art. 157 CPP)
+4. Prova emprestada (art. 372 CPC): requisitos
+5. Ata notarial (art. 384 CPC)
+6. Produção antecipada de provas (art. 381 CPC) (direito autônomo)
+
+www.g7juridico.com.br
+PROVA EMPRESTADA
+É admissível, assegurado o contraditório, prova emprestada de processo do qual não participaram as partes do 
+processo para o qual a prova será trasladada. A grande valia da prova emprestada reside na economia processual 
+que proporciona, tendo em vista que se evita a repetição desnecessária da produção de prova de idêntico conteúdo. 
+Igualmente, a economia processual decorrente da utilização da prova emprestada importa em incremento de 
+eficiência, na medida em que garante a obtenção do mesmo resultado útil, em menor período de tempo, em 
+consonância com a garantia constitucional da duração razoável do processo, inserida na CF pela EC 45/2004. Assim, é 
+recomendável que a prova emprestada seja utilizada sempre que possível, desde que se mantenha hígida a garantia 
+do contraditório. Porém, a prova emprestada não pode se restringir a processos em que figurem partes idênticas, 
+sob pena de se reduzir excessivamente sua aplicabilidade sem justificativa razoável para isso. Assegurado às partes 
+o contraditório sobre a prova, isto é, o direito de se insurgir contra a prova e de refutá-la adequadamente, o 
+empréstimo será válido. STJ, CE, REsp 617.428-SP, Rel. Min, Nancy Andrighi, j. 4/6/2014.
+
+www.g7juridico.com.br
+Teoria Geral da Prova
+7. Objeto da prova (“alegações” de fato) (controvertidos) (relevantes – 370, pu) 
+8. Prova do direito – EXCEPCIONAL (376 CPC)
+9. Fatos que independem de provas (374 CPC)
+ 
+a) notórios
+ 
+b) confessados (erro: é fato provado) (exceção: 392 CPC)
+ 
+c) incontroversos (exceção: 392 CPC)
+ 
+d) presunções (ponto de partida)
+• judiciais ou simples (375 CPC) (ponte pelo juiz: raciocínio lógico)
+• legais (ponte pela lei: opção política): absolutas (art. 932 do CC), relativas (arts. 
+1.597 e 324 do CC, art. 344 CPC, etc.) e mistas (?)
+
+www.g7juridico.com.br
+Teoria Geral da Prova
+10. Destinatário da prova (princípios da comunhão universal da prova e da 
+aquisição processual) (a questão da desistência das testemunhas)
+11. Poderes instrutórios do juiz (370 CPC): 
+ 
+i) ofende princípios processuais? (dispositivo, igualdade e imparcialidade)
+ 
+ii) limites (02 posições)
+12. Métodos de valoração da prova
+ 
+a) prova legal ou tarifada (406 CPC)
+ 
+b) (livre) convencimento puro
+ 
+c) (livre) convencimento motivado ou persuasão racional (370 CPC)
+
+www.g7juridico.com.br
+Teoria Geral da Prova
+13. Ônus da prova
+a) Ônus
+b) Regra de fechamento do sistema (“desempate”)
+c) Subsidiário aos poderes  instrutórios do juiz (sibi non liquet)
+d) Critério distributivo e estático do ônus da prova (RG – 373 CPC) (exceções)
+e) Prova do fato negativo: absoluto (indefinido) e relativas (definido)
+f)
+Casuística (Exs: Súmula 251/STJ X 1.667 do CC) 
+
+www.g7juridico.com.br
+Teoria Geral da Prova
+14. Modificação do padrão legal do ônus da prova
+a) pelas partes – NJP  (373, §§ 3º e 4º, CPC)
+b) pela lei – PRESUNÇÕES LEGAIS RELATIVAS (Exs. 344, CPC e 1.597 do CC)
+c)
+pelo juiz – DISTRIBUIÇÃO DINÂMICA E INVERSÃO DO ÔNUS DA PROVA (373, 
+§ 1º e 2º, CPC X 6º, VIII, do CDC)
+ATENÇÃO 
+Momento para modificação do padrão legal pelo juiz: no saneamento 
+(357, III, CPC)

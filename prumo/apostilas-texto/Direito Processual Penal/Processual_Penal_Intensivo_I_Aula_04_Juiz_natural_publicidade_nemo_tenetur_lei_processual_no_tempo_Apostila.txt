@@ -1,0 +1,862 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+INTENSIVO I 
+RENATO BRASILEIRO 
+DIREITO PROCESSUAL PENAL 
+AULA 4 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário: 
+Princípio do juiz natural  
+Princípio da publicidade  
+Princípio do “Nemo Tenetur se Detegere” 
+Lei processual penal no tempo  
+Interpretação da lei processual penal  
+ 
+ 
+ 
+Bloco 1 
+ 
+Noções introdutórias II 
+ 
+ 
+6. Princípio do juiz natural 
+ 
+6.1. Conceito:  
+Consiste no direito que cada cidadão possui de conhecer antecipadamente a autoridade jurisdicional que irá 
+processar e julgá-lo caso venha a praticar um fato delituoso. 
+ 
+✓ Juiz natural é aquele cuja competência é fixada antes da prática do delito. 
+✓ O princípio do juiz natural visa resguardar a garantia da imparcialidade. 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+6.2. Previsão constitucional: 
+ 
+Este princípio pode ser extraído de, pelo menos, dois incisos da CF (art. 5º, XXXVII e art. 5º, LIII). 
+O art. 5º, XXXVII, trata da impossibilidade de haver juiz de exceção, ou seja, não é permitido que se crie um tribunal 
+após a prática do fato, especificadamente, para o seu julgamento.  
+ 
+CF, art. 5º: 
+“(...) 
+XXXVII - não haverá juízo ou tribunal de exceção; 
+(...) 
+LIII - ninguém será processado nem sentenciado senão pela autoridade competente; 
+(...)” 
+ 
+✓ O oposto do juiz natural é o juiz de exceção, que é aquele criado após o fato delituoso especificamente 
+para julgá-lo. 
+ 
+6.3. Observações pontuais quanto aos Tribunais de Exceção: 
+São criados após o fato delituoso especificamente para julgá-lo. 
+ 
+A Justiça Eleitoral e a Justiça Militar (justiças especiais) não constituem tribunais de exceção, isso porque ambas 
+têm previsão na própria CF. 
+ 
+A competência por prerrogativa de função também não constitui tribunal de exceção.  
+ 
+✓ O julgamento originário feito pelos tribunais também está previsto na CF/1988. 
+ 
+6.4. Regras de proteção que derivam do juiz natural 
+ 
+Do princípio do juiz natural derivam, ao menos, três regras importantes: 
+ 
+• 
+Só podem exercer jurisdição os órgãos instituídos pela Constituição; 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+• 
+Ninguém pode ser julgado por órgão instituído após o fato (vedação aos tribunais de exceção); 
+• 
+Entre os Juízos pré-constituídos vigora uma ordem taxativa de competências que exclui qualquer 
+alternativa deferida à discricionariedade de quem quer que seja. 
+ 
+No caso da terceira regra citada, é importante destacar que a competência sempre deve ser fixada com base em 
+critérios objetivos pré-estabelecidos. 
+ 
+✓ A competência jamais poderá ser fixada com base na discricionariedade de alguém. 
+ 
+7.4.1. Descontaminação do julgado.  
+Também chamada de “desentranhamento do juiz”. A ideia é que o juiz fica “contaminado” ao ter contato com 
+uma prova ilícita desentranhada dos autos. 
+ 
+CPP 
+Art. 157 (...) 
+(...) 
+§5º. O juiz que conhecer do conteúdo da prova declarada inadmissível não poderá proferir a sentença ou acórdão 
+(Incluído pela Lei n. 13.964/19).  
+ 
+✓ O professor destaca que esse dispositivo teve a inconstitucionalidade declarada pelo STF. 
+✓ O STF entendeu que essa regra poderia violar o princípio do juiz natural. Se toda as vezes que um juiz 
+tivesse contato com uma prova ilícita fosse afastado, isso poderia gerar exclusões ardilosas. 
+ 
+ 
+ 
+6.5. Lei modificadora da competência e sua possível aplicação imediata aos processos em andamento. 
+ 
+Questão: a lei que modifica a competência tem aplicação imediata aos processos em andamento? 
+1ª corrente: Só terá aplicação aos processos futuros (Prof. Badaró).  
+✓ Trata-se de doutrina minoritária. 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+2ª corrente (majoritária nos Tribunais superiores): Sim.  
+✓ Obs.: na visão dos Tribunais Superiores, norma que altera competência tem aplicação imediata aos 
+processos em andamento, salvo se já houver sentença relativa ao mérito, hipótese em que os autos 
+permanecem na justiça de origem. 
+ 
+Exemplo 1: Lei 9.299/96 
+Exemplo 2: tráfico internacional de drogas cometido em comarca onde não há vara federal. 
+Exemplo 3: CPP, art. 70, §4º 
+ 
+Bloco 2 
+ 
+7. Princípio da publicidade.  
+A publicidade é a garantia do acesso de todo e qualquer cidadão aos atos processuais. 
+ 
+✓ A publicidade é a regra. 
+ 
+A doutrina costuma se referir ao princípio da publicidade como uma espécie de “garantia de segundo grau ou 
+garantia de garantia” (Ferrajoli).  
+✓ Esta concepção ocorre porque é a publicidade que possibilita a aferição do respeito a outras garantias 
+constitucionais. 
+ 
+7.1. Previsão constitucional, convencional e legal. 
+O princípio da publicidade está previsto no art. 93, IX, CF, o qual afirma que todos os julgamentos dos órgãos do 
+Poder Judiciário serão públicos (em regra), sob pena de nulidade, podendo a lei limitar a presença, em 
+determinados atos, às próprias partes e a seus advogados, ou somente a estes, em casos nos quais a preservação 
+do direito à intimidade do interessado no sigilo não prejudique o interesse público à informação.  
+ 
+Segundo o art. 5º, LX, da Carta Magna, a regra geral é a publicidade. Entretanto, a lei poderá restringi-la quando 
+a defesa da intimidade ou o interesse social o exigirem. 
+ 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+CF, art. 93, IX: “todos os julgamentos dos órgãos do Poder Judiciário serão públicos, e fundamentadas todas as 
+decisões, sob pena de nulidade, podendo a lei limitar a presença, em determinados atos, às próprias partes e a 
+seus advogados, ou somente a estes, em casos nos quais a preservação do direito à intimidade do interessado no 
+sigilo não prejudique o interesse público à informação; ” 
+ 
+CF, art. 5º, LX: “a lei só poderá restringir a publicidade dos atos processuais quando a defesa da intimidade ou o 
+interesse social o exigirem;” 
+ 
+CADH 
+“Art. 8º (...) 
+(...) 
+5. o processo penal deve ser público, salvo no que for necessário para preservar os interesses da justiça;” 
+ 
+CPP, art. 792: “As audiências, sessões e os atos processuais serão, em regra, públicos e se realizarão nas sedes dos 
+juízos e tribunais, com assistência dos escrivães, do secretário, do oficial de justiça que servir de porteiro, em dia 
+e hora certos, ou previamente designados. 
+§1o  Se da publicidade da audiência, da sessão ou do ato processual, puder resultar escândalo, inconveniente 
+grave ou perigo de perturbação da ordem, o juiz, ou o tribunal, câmara, ou turma, poderá, de ofício ou a 
+requerimento da parte ou do Ministério Público, determinar que o ato seja realizado a portas fechadas, limitando 
+o número de pessoas que possam estar presentes. 
+§2o  As audiências, as sessões e os atos processuais, em caso de necessidade, poderão realizar-se na residência do 
+juiz, ou em outra casa por ele especialmente designada.” 
+ 
+7.2. Divisão da publicidade 
+A doutrina trabalha com duas espécies de publicidade: 
+ 
+a. Publicidade ampla (plena, absoluta, popular ou geral). 
+Na publicidade ampla, o acesso aos autos é assegurado às partes, aos advogados e à sociedade. 
+✓ A publicidade ampla é a regra. 
+ 
+b. Publicidade restrita (segredo de justiça). 
+Publicidade restrita se caracteriza quando houver alguma limitação à publicidade dos atos do processo.  
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+Neste caso, a publicidade ficará restrita às partes e advogados do processo ou, a depender do caso, apenas aos 
+advogados (em caso de constrangimento/ameaça às vítimas e testemunhas – art. 217, CPP) 
+Exemplos: 
+CP, art. 234-B: “Os processos em que se apuram crimes definidos neste Título correrão em segredo de justiça.” 
+ 
+Lei n. 11.340/06, art. 17-A. O nome da ofendida ficará sob sigilo nos processos em que se apuram crimes 
+praticados no contexto de violência doméstica e familiar contra a mulher. (Incluído pela Lei n. 14.857, de 2024) 
+Parágrafo único. O sigilo referido no caput deste artigo não abrange o nome do autor do fato, tampouco os demais 
+dados do processo. (Incluído pela Lei n. 14.857, de 2024) 
+ 
+Segredo de justiça e cláusula de reserva de jurisdição 
+ 
+CPI de grampos – O segredo de justiça pode ser impostos às CPIs. 
+ 
+✓ Assim, se o segredo de justiça foi decretado, apenas o Poder Judiciário pode quebrá-lo (CPI não pode). 
+ 
+STF: “(...) Comissão Parlamentar de Inquérito não tem poder jurídico de, mediante requisição, a operadoras de 
+telefonia, de cópias de decisão nem de mandado judicial de interceptação telefônica, quebrar sigilo imposto a 
+processo sujeito a segredo de justiça. Este é oponível a Comissão Parlamentar de Inquérito, representando 
+expressiva limitação aos seus poderes constitucionais”. (STF, Tribunal Pleno, MS 27.483/DF, Rel. Min. Cezar 
+Peluso, DJe 192 09/10/2008). 
+ 
+8. Princípio do “Nemo Tenetur se Detegere”  
+Esse princípio veda a autoincriminação. Trata-se da ideia de que ninguém é obrigado a produzir prova contra si 
+mesmo. 
+ 
+✓ Esse princípio veda a autoincriminação. 
+ 
+8.1. Previsão constitucional e convencional: 
+ 
+CADH, art. 8º Garantias judiciais (...) 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+“2. Toda pessoa acusada de um delito tem direito a que se presuma sua inocência, enquanto não for legalmente 
+comprovada sua culpa. Durante o processo, toda pessoa tem direito, em plena igualdade, às seguintes garantias 
+mínimas: 
+(...) 
+g) direito de não ser obrigada a depor contra si mesma, nem a confessar-se culpada.” 
+ 
+CF/88, art. 5º, LXIII: “o preso será informado de seus direitos, entre os quais o de permanecer calado, sendo-lhe 
+assegurada a assistência da família e de advogado;” 
+ 
+✓ Atenção: O direito ao silêncio é apenas um dos desdobramentos do Nemo Tenetur se Detegere. 
+ 
+8.2. Titular do Direito a Não-Autoincriminação 
+O titular do direito de não-autoincriminação não é apenas o preso (art. 5º, LXIII, CF). A CF/1988, nesse ponto, não 
+deve ser interpretada literalmente. Assim sendo, o titular do direito à não-autoincriminação é todo aquele que 
+figure na condição de imputado, estando preso ou solto. 
+✓ O titular do direito é o investigado, o indiciado e o acusado. 
+✓ Não importa se a pessoa está presa ou solta. De qualquer modo, ela terá o direito de não produzir prova 
+contra si mesmo.  
+ 
+➢ Testemunha: 
+Questão: A testemunha pode invocar o direito ao silêncio? 
+• 
+A testemunha, enquanto terceiro desinteressado ao feito, tem a obrigação de dizer a verdade, sob pena 
+de responder, inclusive, criminalmente (art. 342, CP). Neste caso, ela não tem direito ao silêncio. 
+• 
+Se, entretanto, das perguntas que forem formuladas à testemunha puder resultar autoincriminação, ela 
+terá direito ao silêncio. 
+ 
+Bloco 3 
+ 
+STF: “(...) Paciente que, embora rotulado de testemunha, em verdade encontrava-se na condição de investigado. 
+Direito constitucional ao silêncio. Atipicidade da conduta. Ordem concedida para trancar a ação penal ante 
+patente falta de justa causa para prosseguimento”. (STF, 2ª Turma, HC 106.876/RN, Rel. Min. Gilmar Mendes, j. 
+14/06/2011, DJe 125 30/06/2011). No mesmo contexto: STF, Pleno, HC 73.035/DF, Rel. Min. Carlos Velloso, j. 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+13/11/1996, DJ 19/12/1996; STF, 2ª Turma, RHC 122.279/RJ, Rel. Min. Gilmar Mendes, j. 12/08/2014, DJe 213 
+29/10/2014. 
+ 
+Questão de concurso: 
+MP/SP 2023 - Assinale a alternativa correta. 
+(A) A presunção hominis pautada em regras de experiência sempre demanda prova. 
+(B) A regra do nemo tenetur se detegere também se aplica à testemunha compromissada. 
+(C) A estrutura acusatória do processo penal retira do juiz o seu poder instrutório. 
+(D) Pela atual sistemática processual penal, o silêncio poderá constituir elemento de prova para a formação do 
+convencimento do juiz.  
+(E) O descumprimento dos procedimentos previstos para a cadeia de custódia invalida necessariamente o exame 
+de corpo de delito em sentido estrito. 
+Gabarito: B 
+ 
+8.3. Advertência quanto ao direito de não produzir prova contra a si mesmo. 
+ 
+Questão 1: Existe o dever de advertência quanto ao direito ao silêncio?  
+ 
+• 
+1ª corrente (minoritária): afirma que não existe dever de advertência. O argumento utilizado por essa 
+corrente é que se presume o conhecimento da lei por todas as pessoas. 
+• 
+2ª corrente (majoritária): afirma que existe um dever de advertência prévia, sob pena de ilicitude de 
+eventual confissão. 
+ 
+CF/88, art. 5º, LXIII: “o preso será informado de seus direitos, entre os quais o de permanecer calado, sendo-lhe 
+assegurada a assistência da família e de advogado” 
+ 
+STF: “(...) Gravação clandestina de “conversa informal” do indiciado com policiais. Ilicitude decorrente - quando 
+não da evidência de estar o suspeito, na ocasião, ilegalmente preso ou da falta de prova idônea do seu 
+assentimento à gravação ambiental - de constituir, dita “conversa informal”, modalidade de “interrogatório” sub- 
+reptício, o qual - além de realizar-se sem as formalidades legais do interrogatório no inquérito policial (C.Pr.Pen., 
+art. 6º, V) -, se faz sem que o indiciado seja advertido do seu direito ao silêncio. O privilégio contra a auto-
+incriminação - nemo tenetur se detegere -, erigido em garantia fundamental pela Constituição - além da 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+inconstitucionalidade superveniente da parte final do art. 186 C.Pr.Pen. - importou compelir o inquiridor, na 
+polícia ou em juízo, ao dever de advertir o interrogado do seu direito ao silêncio: a falta da advertência - e da sua 
+documentação formal - faz ilícita a prova que, contra si mesmo, forneça o indiciado ou acusado no interrogatório 
+formal e, com mais razão, em “conversa informal” gravada, clandestinamente ou não. (...)”. (STF, 1ª Turma, HC 
+80.949/RJ, Rel. Min. Sepúlveda Pertence, DJ 14/12/2001). 
+ 
+➢ O dever de advertência assemelha-se ao “Aviso de Miranda” do direito norte-americano: 
+ 
+Aviso de Miranda: Os Miranda rights ou Miranda warnings têm origem no famoso julgamento Miranda V. Arizona, 
+verificado em 1966, em que a Suprema Corte americana, por cinco votos contra quatro, firmou o entendimento 
+de que nenhuma validade pode ser conferida às declarações feitas pela pessoa à polícia, a não ser que antes ela 
+tenha sido claramente informada de: 1) que tem o direito de não responder; 2) que tudo o que disser pode vir a 
+ser utilizado contra ele; 3) que tem o direito à assistência de defensor escolhido ou nomeado. 
+ 
+Questão: A imprensa precisa respeitar o dever de advertência? 
+• 
+1ª corrente: Alguns doutrinadores entendem que sim. Trata-se de eficácia horizontal dos direitos 
+fundamentais.  
+• 
+2ª corrente (majoritária): O STF possui precedentes que dizem que a imprensa não precisa respeitar o 
+dever de advertência. 
+ 
+STF: “(...) Alegação de ilicitude da prova, consistente em entrevista concedida pelo paciente ao jornal “A Tribuna”, 
+na qual narra o modus operandi de dois homicídios perpetrados no Estado do Espírito Santo, na medida em que 
+não teria sido advertido do direito de permanecer calado. Entrevista concedida de forma espontânea. 
+Constrangimento ilegal não caracterizado. Ordem denegada”. (STF, 2ª Turma, HC 99.558/ES, Rel. Min. Gilmar 
+Mendes, j. 14/12/2010). 
+ 
+Questão de concurso: 
+MP-MG 2023. Assinale a alternativa INCORRETA:  
+A)  O Código de Processo Penal não exige que policiais, em momento de abordagem de suspeito e/ou busca 
+pessoal voltada à constatação de estado de flagrante delito, cientifiquem o abordado quanto ao seu direito em 
+permanecer em silêncio (“Aviso de Miranda”), uma vez que tal prática somente é exigida pela Lei nos 
+interrogatórios policial e judicial.  
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+B)  O Superior Tribunal de Justiça, acompanhando posicionamento consolidado no Supremo Tribunal Federal, 
+firmou o entendimento de que eventual irregularidade na informação acerca do direito de permanecer em 
+silêncio é causa de nulidade relativa, cujo reconhecimento depende da comprovação do prejuízo.  
+C)  A testemunha compromissada, enquanto ouvida formalmente nessa condição, não pode deixar de responder 
+a pergunta da autoridade invocando a garantia contra a autoincriminação, embora suas declarações, neste caso, 
+não tenham valor probatório de confissão.  
+D)  É lícita e pode ser utilizada como prova pela acusação a confissão em entrevista concedida pelo indiciado a 
+órgão de imprensa por ocasião de sua prisão em flagrante. 
+Gabarito: C 
+ 
+8.4. Desdobramentos do Princípio 
+Trata-se de manifestação passiva do direito ao silêncio. 
+ 
+a) Direito ao silêncio ou de permanecer calado 
+O exercício do direito ao silêncio não poderá causar prejuízo ao acusado. Não se trata de confissão ficta. 
+ 
+Veja a redação do art. 198 do CPP: 
+ 
+CPP, art. 198: “O silêncio do acusado não importará confissão, mas poderá constituir elemento para a formação 
+do convencimento do juiz.” 
+ 
+✓ Atenção: A parte final do art. 198 do CPP não foi recepcionada pela CF/1988. 
+✓ O professor afirma que o disposto no art. 198 é contraditório. 
+ 
+b) Direito ao silêncio no Tribunal do Júri e sua utilização como argumento de autoridade 
+O direito ao silêncio é válido em qualquer processo ou investigação criminal. Assim, há direito ao silêncio perante 
+o Tribunal do Júri, inclusive diante do plenário.  
+ 
+Questão: Sob o ponto de vista da defesa, é recomendável que o acusado permaneça em silêncio perante os 
+jurados? 
+Segundo o professor, não. Isso ocorre porque o jurado, geralmente, é leigo e, diante disso, ela poderá acreditar 
+que “quem cala, consente”. 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+✓ A Lei 11.689/2008 trouxe várias alterações para o procedimento do Júri e uma delas foi prever a 
+possibilidade de ausência do acusado, independentemente da natureza do delito (afiançável ou 
+inafiançável). Essa ausência está diretamente ligada ao direito ao silêncio. 
+✓ Outra novidade trazida por essa lei se refere à previsão de que o exercício do direito ao silêncio no Tribunal 
+do Júri não pode ser usado como argumento de autoridade. Assim, o promotor de justiça, em sua fala, 
+não pode usar o silêncio do acusado para provar a sua culpa. 
+ 
+CPP, art. 478: “Durante os debates as partes não poderão, sob pena de nulidade, fazer referências:    
+I – à decisão de pronúncia, às decisões posteriores que julgaram admissível a acusação ou à determinação do uso 
+de algemas como argumento de autoridade que beneficiem ou prejudiquem o acusado; 
+II – ao silêncio do acusado ou à ausência de interrogatório por falta de requerimento, em seu prejuízo.” 
+ 
+c) Direito à mentira ou inexigibilidade de dizer a verdade: 
+ 
+Questão: No Brasil, há direito a mentir? 
+1ª Corrente: Há doutrinadores que afirmam que há o direito a mentir. No Brasil, não há o crime de perjúrio. 
+✓ Na opinião do professor, em um Estado democrático de Direito, não se pode admitir que o próprio Estado 
+assegure aos cidadãos direito a um comportamento antiético e imoral. 
+ 
+2ª Corrente: Segundo essa corrente, a verdade não é exigível do imputado, pois não há crime de perjúrio no Brasil. 
+ 
+STF: “(...) O direito de permanecer em silêncio insere-se no alcance concreto da cláusula constitucional do devido 
+processo legal. E nesse direito ao silêncio inclui-se até mesmo por implicitude, a prerrogativa processual de o 
+acusado negar, ainda que falsamente, perante a autoridade policial ou judiciária, a prática da infração penal”. 
+(STF, 1ª Turma, HC 68.929/SP, Rel. Min. Celso de Mello, DJ 28/08/1992). 
+ 
+Bloco 4 
+ 
+d) Direito de não praticar qualquer comportamento ativo que possa incriminá-lo: 
+Vários meios de obtenção de prova dependem do acusado.  Diante disso, há o entendimento de que não se pode 
+exigir um comportamento ativo do acusado (facere) quando, de seu comportamento, possa resultar a 
+autoincriminação. 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+Por outro lado, quando for um meio de prova passivo, não há a proteção do nemo tenetur se detegere. 
+ 
+Exemplo de comportamento ativo: Reconstituição do crime. Neste caso, há necessidade de um comportamento 
+ativo do acusado e, portanto, ele não é obrigado a produzir a prova. 
+ 
+Exemplo de comportamento passivo: no reconhecimento de pessoas e coisas, o acusado é colocado ao lado de 
+outras pessoas semelhantes e, portanto, não há comportamento ativo por parte do indivíduo. Neste caso, a 
+pessoa não está acobertada pelo princípio do nemo tenetur se detegere. 
+ 
+STF: “(...) O privilégio contra a auto-incriminação, garantia constitucional, permite ao paciente o exercício do 
+direito de silêncio, não estando, por essa razão, obrigado a fornecer os padrões vocais necessários a subsidiar 
+prova pericial que entende lhe ser desfavorável. Ordem deferida, em parte, apenas para, confirmando a medida 
+liminar, assegurar ao paciente o exercício do direito de silêncio, do qual deverá ser formalmente advertido e 
+documentado pela autoridade designada para a realização da perícia”. (STF, 2ª Turma, HC 83.096/RJ, Rel. Min. 
+Ellen Gracie, DJ 12/12/2003 p. 89). 
+ 
+e) Direito de não permitir a prática de prova invasiva: 
+ 
+Prova invasiva 
+Prova não invasiva 
+Prova invasiva é aquela que exige algum tipo de 
+penetração no organismo humano. 
+É uma mera inspeção ou verificação corporal. Não há 
+penetração no organismo humano. 
+Pode ser produzida, inclusive, contra a vontade do 
+acusado. 
+Está protegida pelo nemo tenetur se detegere 
+Não está protegida pelo nemo tenetur se detegere 
+Exemplo de prova invasiva: exame de sangue feito à 
+força. 
+ 
+Exemplo de prova não invasiva: exame de raio-x em 
+aeroportos para detectar se a pessoa transporta 
+drogas em seu corpo. 
+ 
+ 
+STJ: “(...) A Constituição Federal, na esteira da Convenção Americana de Direitos Humanos e do Pacto de São José 
+da Costa Rica, consagrou, em seu art. 5º, inciso LXIII, o princípio de que ninguém pode ser compelido a produzir 
+prova contra si. Não há, nos autos, qualquer comprovação de que tenha havido abuso por parte dos policiais na 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+obtenção da prova que ora se impugna. Ao contrário, verifica-se que os pacientes assumiram a ingestão da droga, 
+narrando, inclusive, detalhes da ação que culminaria no tráfico internacional da cocaína apreendida para a Angola, 
+o que denota cooperação com a atividade policial, refutando qualquer alegação de coação na colheita da prova. 
+Ademais, é sabido que a ingestão de cápsulas de cocaína causa risco de morte, motivo pelo qual a constatação do 
+transporte da droga no organismo humano, com o posterior procedimento apto a expeli-la, traduz em verdadeira 
+intervenção estatal em favor da integridade física e, mais ainda, da vida, bens jurídicos estes largamente tutelados 
+pelo ordenamento. Mesmo não fossem realizadas as radiografias abdominais, o próprio organismo, se o pior não 
+ocorresse, expeliria naturalmente as cápsulas ingeridas, de forma a permitir a comprovação da ocorrência do 
+crime de tráfico de entorpecentes. (...) Ordem denegada”. (STJ, 6ª Turma, HC 149.146/SP, Rel. Min. Og Fernandes, 
+julgado em 05/04/2011). 
+ 
+- Análise de material descartado (inclusive do próprio ser humano) 
+Exemplo: Glória Trevi (cantora) – Houve coleta da placenta para exame de DNA e isso foi julgado válido. Veja o 
+trecho do julgado abaixo: 
+ 
+STF: “(...) Coleta de material biológico da placenta, com propósito de se fazer exame de DNA, para averigüação de 
+paternidade do nascituro, embora a oposição da extraditanda. (....) Mantida a determinação ao Diretor do 
+Hospital Regional da Asa Norte, quanto à realização da coleta da placenta do filho da extraditanda. (...) Bens 
+jurídicos constitucionais como “moralidade administrativa”, “persecução penal pública” e “segurança pública” 
+que se acrescem, - como bens da comunidade, na expressão de Canotilho, - ao direito fundamental à honra (CF, 
+art. 5°, X), bem assim direito à honra e à imagem de policiais federais acusados de estupro da extraditanda, nas 
+dependências da Polícia Federal, e direito à imagem da própria instituição, em confronto com o alegado direito 
+da reclamante à intimidade e a preservar a identidade do pai de seu filho. (...) Mérito do pedido do Ministério 
+Público Federal julgado, desde logo, e deferido, em parte, para autorizar a realização do exame de DNA do filho 
+da reclamante, com a utilização da placenta recolhida, sendo, entretanto, indeferida a súplica de entrega à Polícia 
+Federal do “prontuário médico” da reclamante”. (STF, Tribunal Pleno, Rcl-QO 2.040/DF, Rel. Min. Néri da Silveira, 
+DJ 27/06/2003 p. 31). 
+ 
+8.5. Exercício total ou parcial (horizontal ou vertical) do direito de não produzir prova contra si mesmo. 
+O exercício total do direito de não produzir provas contra si mesmo ocorre quando a pessoa se recusa a produzir 
+qualquer prova capaz de incriminá-la. 
+ 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+O exercício parcial do direito de não produzir prova contra si mesmo ocorre quando a pessoa opta por praticar 
+certas condutas capazes de incriminá-la e opta por não praticar outras condutas. 
+ 
+O exercício parcial do direito de não produzir prova contra si mesmo pode ocorrer de forma horizontal ou vertical. 
+• 
+Horizontal (momentâneo): Neste caso, o agente se cala completamente em um dos interrogatórios, mas 
+não em outros.  
+• 
+Vertical:  Em um interrogatório, o agente responde a algumas indagações e deixa outras sem resposta 
+nenhuma. 
+ 
+Silêncio seletivo:  o acusado escolhe quais perguntas ele quer responder (e de quem ele quer responder). 
+Os Tribunais superiores entendem que é direito do acusado exercer o direito ao silêncio, ora de maneira total, ora 
+de maneira parcial. 
+ 
+Lei 13.869/19 
+Art. 15. (...) 
+Pena – detenção, de 1 (um) a 4 (quatro) anos, e multa. 
+Parágrafo único. Incorre na mesma pena quem prossegue com o interrogatório: 
+I – de pessoa que tenha decidido exercer o direito ao silêncio; ou 
+(...) 
+ 
+✓ Segundo o professor, o silêncio seletivo é possível. Esse é o entendimento dos tribunais superiores. 
+ 
+É ilegal, portanto, o encerramento do interrogatório do acusado que se negar a responder aos questionamentos 
+do juiz antes de oportunizar as indagações pela defesa. Afinal, não há nenhuma previsão legal que determine o 
+encerramento do interrogatório sem possibilidade de indagações pela defesa após a declaração da opção do 
+exercício do direito ao silêncio seletivo pelo acusado. Na verdade, o art.186 do CPP prevê que, depois de 
+devidamente qualificado e cientificado do inteiro teor da acusação, o acusado será informado pelo juiz, antes de 
+iniciar o interrogatório, do seu direito de permanecer calado e de não responder perguntas que lhe forem 
+formuladas. A letra da lei é clara ao dizer que serão formuladas perguntas, às quais o réu pode ou não responder. 
+Significa que o interrogatório, como meio de defesa, permite a possibilidade de responder a todas, nenhuma ou 
+a algumas perguntas direcionadas ao acusado, que tem direito de poder escolher a estratégia que melhor lhe 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+aprouver. Nesse sentido: STJ, 6ª Turma, HC 703.978/SC, Rel. Min. Olindo Menezes – Desembargador convocado 
+do TRF 1ª Região –, j. 05.04.2022, DJe 07.04.2022. 
+ 
+Questão de concurso: 
+MP/RS 2023 - Assinale a afirmativa correta.  
+(A) Entende-se que, em regra, amplitude e plenitude de defesa, ambas referidas no texto constitucional brasileiro, 
+não são expressões equivalentes, sendo a primeira mais abrangente que a segunda. 
+(B) O entendimento recente do Supremo Tribunal Federal é no sentido de que o sistema acusatório vigente 
+impede o juiz de determinar, ex officio, a realização de diligências suplementares visando dirimir dúvida sobre 
+questão que lhe pareça relevante para o julgamento do mérito.  
+(C) Segundo o Superior Tribunal de Justiça, o princípio nemo tenetur se detegere, em que se compreende o direito 
+dos investigados e acusados permanecerem em silêncio quando chamados a prestar depoimento perante 
+autoridade encarregada da persecução penal, pode ser exercido de modo seletivo.  
+(D) Em processo penal o princípio do contraditório (art. 5o, LV, CF), enquanto corolário da máxima audiatur et 
+altera pars, aproveita tão somente à defesa.  
+(E) O princípio do juiz natural é incompatível com o julgamento proferido por Câmara ou Turma integrada 
+majoritariamente por juízes convocados para substituir Desembargadores licenciados.  
+Gabarito: C 
+ 
+30º Concurso Procurador da República. Assinale a assertiva correta: 
+a. De acordo com a jurisprudência do STJ, não é inepta a denúncia que, apesar de indicar os tipos penais violados, 
+não menciona as qualificadoras, as causas de aumento de pena e as circunstâncias agravantes do crime. No 
+entanto, o juiz não pode reconhecer qualificadoras, causas de aumento ou de diminuição de pena sem pedido 
+expresso da acusação ou da defesa, podendo reconhecer apenas circunstâncias agravantes ou atenuantes de 
+ofício; 
+b. De acordo com a jurisprudência do STJ, o juiz só poderá dar nova tipificação ao fato narrado na denúncia 
+(emendatio libelli) se previamente intimar as partes sobre essa possibilidade (princípio da não surpresa), 
+assegurando-lhes o contraditório efetivo e a ampla defesa; 
+c. No Tribunal do Júri, durante os debates o MP não poderá, sob pena de nulidade, fazer referências à decisão de 
+pronúncia, às decisões posteriores que julgaram admissível a acusação ou à determinação do uso de algemas 
+como argumento de autoridade que prejudiquem o acusado. Não haverá nulidade, porém, se a defesa assim 
+proceder (favor rei); 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+d. De acordo com a jurisprudência do STJ, o direito ao silêncio é aplicável ao investigado preso ou solto, que deverá 
+ser previamente informado dessa garantia constitucional, sob pena de nulidade do ato, podendo o réu se limitar 
+a responder as perguntas de seu advogado. 
+Gabarito: D 
+ 
+Bloco 5 
+ 
+8.6. Nemo tenetur se detegere e a prática de outros ilícitos 
+Não é possível, neste caso, invocar o princípio do nemo tenetur se detegere. 
+ 
+✓ Apesar de ninguém ser obrigado a produzir provas contra si mesmo, nenhum direito pode ser usado como 
+escudo protetor para a realização de atividades ilícitas, pois não há nenhum direito com valor absoluto. 
+ 
+Exemplo: o professor cita o caso do casal Nardoni, o qual foi acusado e condenado por fraude processual. A 
+defesa, no caso deste crime específico (alteração da cena do crime), alegou o princípio do nemo tenetur se 
+detegere, afirmando que ninguém é obrigado a produzir provas contra si mesmo. Entretanto, tal princípio não dá 
+direito à pessoa de cometer outras infrações para se eximir da anterior. 
+ 
+“O Superior Tribunal de Justiça assim se pronunciou no habeas corpus impetrado em favor de A. N. e A. C. J, 
+denunciados pelo homicídio triplamente qualificado de Isabela Nardoni, e também por fraude processual, em 
+decorrência da alteração do local do crime: “(...) O direito à não auto-incriminação não abrange a possibilidade de 
+os acusados alterarem a cena do crime, inovando o estado de lugar, de coisa ou de pessoa, para, criando 
+artificiosamente outra realidade, levar peritos ou o próprio Juiz a erro de avaliação relevante (...)”. (STJ, 5ª Turma, 
+HC 137.206/SP, Rel. Min. Napoleão Nunes Maia Filho, j. 01/12/2009, DJe 01/02/2010). 
+ 
+Súmula 522, STJ: “A conduta de atribuir-se falsa identidade perante autoridade policial é típica, ainda que em 
+situação de alegada autodefesa.” 
+ 
+Tese de repercussão geral fixada no tema n. 478: “O princípio constitucional da autodefesa (art. 5º, LXIII, da CF/88) 
+não 
+alcança aquele que atribui falsa identidade perante autoridade policial com o intento de ocultar maus 
+antecedentes, sendo, portanto, típica a conduta praticada pelo agente (art. 307 do CP).” 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+(In) constitucionalidade do crime do art. 305 do CTB. 
+ 
+CTB, art. 305. “Afastar-se o condutor do veículo do local do sinistro, para fugir à responsabilidade penal ou civil 
+que lhe possa ser atribuída: (Redação dada pela Lei nº 14.599, de 2023) 
+Penas - detenção, de seis meses a um ano, ou multa.” 
+ 
+STF: “(...) “A regra que prevê o crime do art. 305 do CTB é constitucional posto não infirmar o princípio da não 
+incriminação, garantido o direito ao silêncio e as hipóteses de exclusão de tipicidade e de antijuridicidade”. À 
+semelhança do que já fora decidido pelo Supremo no julgamento do RE 640.139, quando se afirmou que o 
+princípio constitucional da autoincriminação não alcança aquele que atribui falsa identidade perante autoridade 
+policial com o intuito de ocultar maus antecedentes, prevaleceu o entendimento de que não há direitos absolutos 
+e que, no sistema de ponderação de valores, há de ser admitida certa mitigação, até mesmo do princípio da não 
+autoincriminação. Na visão da Corte, a exigência de permanência no local do acidente e de identificação perante 
+a autoridade de trânsito não obriga o condutor a assumir expressamente sua responsabilidade civil ou penal e 
+tampouco enseja que seja aplicada contra ele qualquer penalidade caso assim não o proceda. Na verdade, a 
+depender do caso concreto, a sua permanência no local pode até constituir um meio de autodefesa, na medida 
+em que terá a oportunidade de esclarecer, de imediato, eventuais circunstâncias do acidente que lhe sejam 
+favoráveis”. (STF, Pleno, RE 971.959/RS, Rel. Min. Luiz Fux, j. 14/11/2018). 
+ 
+Tese de Repercussão Geral fixada no Tema n. 1.079: “Não viola a Constituição a previsão legal de imposição das 
+sanções administrativas ao condutor de veículo automotor que se recuse à realização dos testes, exames clínicos 
+ou perícias voltados a aferir a influência de álcool ou outra substância psicoativa (art. 165-A e art. 277, §§ 2º e 3º, 
+todos do Código de Trânsito Brasileiro, na redação dada pela Lei 13.281/2016)”. STF, Pleno, RE 1.224.374/RS, ADI’s 
+4.017/DF e 4.103-DF, Rel. Min. Luiz Fux, j. 19.5.2022. 
+ 
+ 
+9. Lei processual penal no tempo 
+ 
+9.1. Normas de Direito Penal 
+O critério do direito intertemporal no Direito Penal é o da irretroatividade da lei penal mais gravosa. 
+ 
+9.2. Normas de Direito Processual Penal 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+Em relação às normas de direito processual penal, é necessário verificar a espécie da norma.  
+Segundo a doutrina, há a seguinte divisão: 
+ 
+a. Norma genuinamente processual: são aquelas que cuidam de procedimentos, atos processuais, técnicas do 
+processo 
+Exemplo: norma que altera competência. 
+ 
+No caso das normas genuinamente processuais, o critério do direito intertemporal a ser aplicado à norma é o do 
+art. 2º, CPP, ou seja, é o princípio da aplicação imediata. Esse princípio é traduzido pela frase: tempus regit actum.  
+ 
+CPP, art. 2º: “A lei processual penal aplicar-se-á desde logo, sem prejuízo da validade dos atos realizados sob a 
+vigência da lei anterior.” 
+ 
+Cuidado: 
+✓ No caso das normas genuinamente processuais, há aplicação imediata delas. 
+✓ Os atos processuais praticados antes da nova lei são válidos, pois foram praticados de acordo com a 
+legislação então vigente. 
+✓ As normas genuinamente processuais jamais poderão ter aplicação retroativa. 
+ 
+Exemplo: extinção do protesto por novo júri pela Lei 11.689/08. 
+ 
+LEI 11.689, DE 9 DE JUNHO DE 2008. 
+Art. 4º  Ficam revogados o inciso VI do caput do art. 581 e o Capítulo IV do Título II do Livro III, ambos do Decreto-
+Lei no 3.689, de 3 de outubro de 1941 – Código de Processo Penal. 
+ 
+STF: “(...) se lei nova vier a prever recurso antes inexistente, após o julgamento realizado, a decisão permanece 
+irrecorrível, mesmo que ainda não tenha decorrido o prazo para a interposição do novo recurso; se lei nova vier 
+a suprimir ou abolir recurso existente antes da prolação da sentença, não há falar em direito ao exercício do 
+recurso revogado. Se a modificação ou alteração legislativa vier a ocorrer na data da decisão, a recorribilidade 
+subsiste pela lei anterior. Há de se ter em conta que a matéria é regida pelo princípio fundamental de que a 
+recorribilidade se rege pela lei em vigor na data em que a decisão for publicada. (...) No caso em exame, os 
+recorrentes foram condenados pelo Tribunal do Júri de São Paulo em 26 de março de 2010. No ato de interposição 
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+do recurso de apelação, formalizaram o pedido alternativo de recebimento da impugnação recursal como 
+“protesto por novo júri”, pleito que não foi acolhido porque esse recurso sui generis fora extinto pela Lei 11.689, 
+que entrou em vigor em 8 de agosto de 2008, antes, portanto, da prolação da sentença penal condenatória. 
+Acolhimento do pedido alternativo de recebimento da apelação como recurso de “protesto por novo júri”, mesmo 
+após o julgamento do recurso de apelação, contra o qual também houve a formalização de recursos de natureza 
+extraordinária. Pretensão insubsistente e intenção de, por via oblíqua, desde logo cassar o acórdão da apelação, 
+cujos fundamentos ainda não estão sob o crivo desta Corte. Agravo regimental ao qual se nega provimento”. (STF, 
+2ª Turma, RE 752.988 AgR/SP, Rel. Min. Ricardo Lewandowski, j. 10/12/2013, Dje 22 31/01/2014).  
+ 
+b) Norma processual material (mista ou híbrida): são aquelas que abrigam naturezas diversas, de caráter penal 
+e de caráter processual penal. Normas penais são aquelas que cuidam do crime, da pena, da medida de segurança, 
+dos efeitos da condenação e do direito de punir do Estado (v.g., causas extintivas da punibilidade). De sua vez, 
+normas processuais penais são aquelas que versam sobre o processo desde o seu início até o final da execução ou 
+extinção da punibilidade. Assim, se um dispositivo legal, embora inserido em lei processual, versa sobre regra 
+penal, de direito material, a ele serão aplicáveis os princípios que regem a lei penal, de ultratividade e 
+retroatividade da lei mais benigna. 
+ 
+O melhor exemplo de norma processual material é o art. 366, CPP. Para explicar o porquê dessa afirmação, é 
+necessário analisar a antiga redação deste artigo: 
+ 
+Antiga redação do art. 366: “O processo prosseguirá à revelia do acusado que, citado inicialmente ou intimado 
+para qualquer ato do processo, deixar de comparecer sem motivo justificado.’ 
+ 
+O art. 366 do CPP refere-se à citação por edital do acusado. Na antiga redação do art. 366, CPP, quando o indivíduo 
+era citado por edital e não comparecia, o processo seguia à revelia do acusado.  
+Este procedimento feria a ampla defesa no aspecto do direito de ciência do indivíduo acerca da ação.  
+Por este motivo, o art. 366, CPP, foi alterado pela Lei 9.271/96, tendo a seguinte redação: 
+ 
+Nova redação do art. 366.  
+“Art. 366. Se o acusado, citado por edital, não comparecer, nem constituir advogado, ficarão suspensos o processo 
+e o curso do prazo prescricional, podendo o juiz determinar a produção antecipada das provas consideradas 
+
+ 
+ 
+20 
+www.g7juridico.com.br 
+urgentes e, se for o caso, decretar prisão preventiva, nos termos do disposto no art. 312. (Redação dada pela Lei 
+n. 9.271/96).  
+§ 1o  (Revogado pela Lei n. 11.719/08). 
+§ 2o (Revogado pela Lei n. 11.719/08).” 
+ 
+Obs.: A nova redação do art. 366 do CPP traz a previsão de suspensão do processo (norma processual) e a 
+suspensão do prazo prescricional (norma penal mais gravosa). Diante da existência concomitante de norma 
+processual e norma penal no mesmo dispositivo legal, o STF entendeu que a nova redação do art. 366 do CPP não 
+poderia ser aplicada retroativamente, só se aplicando aos crimes cometidos após a vigência da lei. 
+ 
+✓ O art. 366 do CPP é, portanto, norma processual mista. 
+✓ Atenção: a partir do momento em que essa norma repercute no direito de liberdade do indivíduo (norma 
+processual material), o critério do direito intertemporal a ser aplicado é o da irretroatividade da lex 
+gravior. 
+ 
+ 
+STF: “(...) Citação por edital e revelia: L. 9.271/96: aplicação no tempo. Firme, na jurisprudência do Tribunal, que 
+a suspensão do processo e a suspensão do curso da prescrição são incindíveis no contexto do novo art. 366 CPP 
+(cf. L. 9.271/96), de tal modo que a impossibilidade de aplicar-se retroativamente a relativa à prescrição, por seu 
+caráter penal, impede a aplicação imediata da outra, malgrado o seu caráter processual, aos feitos em curso 
+quando do advento da lei nova. Precedentes. (...)”. (STF, 1ª Turma, HC 83.864/DF, Rel. Min. Sepúlveda Pertence, 
+j. 20/04/2004, DJ 21/05/2004).  
+ 
+9.3. Normas processuais heterotópicas. 
+
+ 
+ 
+21 
+www.g7juridico.com.br 
+- Há determinadas regras que, não obstante previstas em diplomas processuais penais, possuem conteúdo 
+material, devendo, pois, retroagir para beneficiar o acusado. Outras, no entanto, inseridas em leis materiais, são 
+dotadas de conteúdo processual, a elas sendo aplicável o critério da aplicação imediata (tempus regit actum). É aí 
+que surge o fenômeno denominado de heterotopia, ou seja, situação em que, apesar de o conteúdo da norma 
+conferir-lhe uma determinada natureza, encontra-se ela prevista em diploma de natureza distinta. 
+ 
+- Tais normas não se confundem com as normas processuais materiais. Enquanto a heterotópica possui uma 
+determinada natureza (material ou processual), em que pese estar incorporada a diploma de caráter distinto, a 
+norma processual mista ou híbrida apresenta dupla natureza, vale dizer, material em uma determinada parte e 
+processual em outra. Como exemplos de disposições heterotópicas, pode ser citado o direito ao silêncio 
+assegurado ao acusado em seu interrogatório, o qual, apesar de previsto no CPP (art. 186), possui caráter 
+nitidamente assecuratório de direitos (material), assim como as normas gerais que trataram da competência da 
+Justiça Federal, que, conquanto previstas no art. 109 da Carta Magna, que é um diploma material, são dotadas de 
+natureza evidentemente processual; 
+ 
+Questão de concurso: 
+MP/BA 2023 (CESPE/CEBRASPE) - No que diz respeito aos princípios, aos sistemas e às normas processuais penais, 
+julgue os itens a seguir.  
+I. A decisão que, sem a oitiva prévia da defesa, determina a transferência ou a permanência de custodiado em 
+estabelecimento penitenciário federal viola os princípios do contraditório e do devido processo.  
+II. No ordenamento jurídico brasileiro, em regra, a aplicação da lei processual penal rege-se pelo princípio do 
+tempus regit actum.  
+III. Segundo a doutrina majoritária, o sistema inquisitório é caracterizado pela presença de partes distintas (actum 
+trium personarum), contrapondo-se acusação e defesa em igualdade de condições, sobrepondo-se a ambas um 
+juiz equidistante e imparcial.  
+IV. A lei processual penal brasileira veda a adoção das regras de hermenêutica jurídica ubi eadem legis ratio ibi 
+eadem dispositivo (onde há a mesma razão de ser, deve prevalecer a mesma razão de decidir) e ubi eadem ratio 
+ibi idem jus (onde há o mesmo fundamento, há o mesmo direito).  
+Assinale a opção correta.  
+A. Nenhum item está́ certo. 
+B. Apenas o item II está certo. 
+C. Apenas os itens I e II estão certos. 
+
+ 
+ 
+22 
+www.g7juridico.com.br 
+D. Apenas os itens III e IV estão certos.  
+E. Apenas os itens I, III e IV estão certos.  
+GABARITO: B 
+ 
+30º Concurso Procurador da República (2022). Assinale a alternativa correta: 
+a. De acordo com o art. 2º do CPP, a lei processual penal não retroagirá, salvo para beneficiar o réu, sendo válidos 
+os atos praticados na vigência da lei anterior/revogada; 
+b. De acordo com o enunciado n. 98 da 2ª Câmara de Coordenação e Revisão do MPF, é cabível o oferecimento 
+do acordo de não persecução penal no curso da ação penal, isto é, antes do trânsito em julgado da sentença, 
+quando se tratar de inquéritos ou processos que estavam em andamento quando da introdução da Lei n. 
+13.964/19 (Pacote Anticrime); 
+c. De acordo com a jurisprudência do STJ, a exigência de representação no crime de estelionato introduzida pela 
+Lei n. 13.964/19, é aplicável aos inquéritos e processos em andamento quando da sua entrada em vigor enquanto 
+não houver o trânsito em julgado da sentença; 
+d. De acordo com o art. 2º do CPP, a lei processual penal posterior, que, de qualquer modo, favorecer o agente, 
+aplica-se aos fatos anteriores, ainda que decididos por sentença condenatória transitada em julgado. 
+Gabarito: B 
+ 
+10. Interpretação da lei processual penal.  
+ 
+CPP, art. 3º: “A lei processual penal admitirá interpretação extensiva e aplicação analógica, bem como o 
+suplemento dos princípios gerais de direito.” 
+ 
+10.1. Interpretação quanto ao resultado 
+ 
+Pela leitura do art. 3º do CPP, é possível perceber que é importante diferenciar interpretação extensiva e a 
+analogia. 
+✓ Interpretação extensiva: a lei disse menos do que pretendia dizer. 
+ 
+10.2. Analogia 
+ 
+Atenção: Analogia não é método de interpretação, mas sim de integração. 
+
+ 
+ 
+23 
+www.g7juridico.com.br 
+✓ Integrar significa suprir lacunas. 
+ 
+A analogia pressupõe uma lacuna/omissão.  
+✓ A analogia consiste em aplicar, para um caso concreto não previsto em lei, dispositivo legal previsto para 
+uma hipótese semelhante. 
+✓ A analogia pode ser usada no processo penal. 
+ 
+10.3. Aplicação supletiva e subsidiária do novo CPC ao processo penal.  
+ 
+Questão: Tendo em vista que o CPP é de 1941 (com vigência em 1942), é possível utilizar o CPC/2015 de forma 
+subsidiária no processo penal? 
+ 
+CPC, art. 15: “Na ausência de normas que regulem processos eleitorais, trabalhistas ou administrativos, as 
+disposições deste Código lhes serão aplicadas supletiva e subsidiariamente.” 
+ 
+✓ A doutrina entende que o art. 15 do CPC deve ser objeto de interpretação extensiva, de modo a ser 
+aplicado aos processos criminais de modo supletivo e subsidiário. 
+ 
+Obs. 1: etimologicamente, existe uma diferença entre aplicação supletiva e aplicação subsidiária. A primeira se 
+destina a suprir algo que não existe em uma determinada legislação, enquanto a subsidiária serve de ajuda ou de 
+subsídio para a interpretação de alguma norma ou mesmo um instituto.  
+ 
+O pressuposto básico para o emprego da analogia é a existência de uma lacuna no CPP. Só é possível utilizar o CPC 
+se o CPP for omisso ou deficiente em relação ao tema. 
+ 
+Exemplo: Contagem dos prazos exclusivamente em dias úteis. 
+ 
+CPC, art. 219: “Na contagem de prazo em dias, estabelecido por lei ou pelo juiz, computar-se-ão somente os dias 
+úteis.” 
+✓ Não se aplica ao processo penal (ver art. 798 do CPP). 
+ 
+ 
+
+ 
+ 
+24 
+www.g7juridico.com.br 
+ 

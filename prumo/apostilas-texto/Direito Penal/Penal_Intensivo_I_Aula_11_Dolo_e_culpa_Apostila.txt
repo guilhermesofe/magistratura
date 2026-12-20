@@ -1,0 +1,563 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+INTENSIVO I 
+Cleber Masson 
+Direito Penal 
+Aula 11 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário: 
+• 
+Dolo  
+• 
+Culpa 
+• 
+Elementos do crime culposo 
+• 
+Espécies de culpa  
+• 
+Culpa própria e culpa imprópria  
+• 
+Graus de culpa  
+• 
+Exclusão da culpa  
+• 
+Preterdolo  
+• 
+Iter criminis  
+ 
+ 
+Bloco 1 
+ 
+4.3. Dolo de propósito e dolo de ímpeto (repentino) 
+O dolo de propósito também é chamado de dolo refletido. É aquele em existe uma reflexão do agente sobre 
+a prática do crime. 
+ 
+O dolo de propósito ocorre, sobretudo, nos crimes premeditados. 
+✓ Obs.: O professor destaca que, às vezes, a premeditação pode revelar uma resistência à prática do 
+crime. 
+ 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+O dolo de ímpeto, também chamado de dolo repentino, é aquele em que não há reflexão do agente e o crime 
+é fruto de uma explosão emocional repentina. É muito comum em crimes passionais. 
+ 
+4.4. Dolo genérico e dolo específico 
+ 
+A divisão entre dolo genérico e dolo específico advém do sistema clássico.  
+ 
+Dolo genérico é, hoje, chamado apenas de dolo. Neste caso, o agente quer praticar a conduta típica, sem 
+nenhuma finalidade específica. 
+✓ Trata-se da consciência e da vontade de realizar o núcleo do tipo (sem finalidade específica). 
+ 
+O dolo específico é o nome que o sistema clássico utilizava para se referir àquilo que, hoje, é chamado de 
+elemento subjetivo específico. 
+✓ Trata-se da finalidade específica buscada pelo agente que vai além do dolo atinente ao núcleo do tipo. 
+Exemplo: “A” tem o dolo de matar com a finalidade de um motivo torpe. 
+ 
+4.5. Dolo presumido 
+É também conhecido como dolo “in re ipsa”.  
+✓ Não é aceito no Brasil, pois caracteriza responsabilidade penal objetiva. 
+ 
+4.6.  Dolo de primeiro grau e dolo de segundo grau. Existe dolo de terceiro grau? 
+ 
+Dolo de primeiro grau é aquele em que a vontade do agente é dirigida a um determinado resultado e ele 
+utiliza os meios necessários para produzi-lo. 
+Exemplo: “A” quer matar “B” e para tal, pega uma faca e desfere vários golpes. 
+ 
+O dolo de segundo grau também é chamado de dolo de consequências necessárias.  
+ 
+Dolo de segundo grau é a vontade do agente, dirigida a um determinado resultado realmente desejado e, para 
+alcançá-lo, o agente assume o risco de produzir outros resultados que serão consequências do primeiro. 
+Exemplo: para matar o Presidente da República de determinado país (dolo de 1º grau), o agente coloca uma 
+bomba no avião e, com essa conduta, ele aceita que matará outras pessoas (dolo de 2º grau). 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+No exemplo dado, em relação ao Presidente da República, há dolo de 1º grau. Em relação às demais pessoas 
+que estarão na aeronave, há dolo de 2º grau. 
+ 
+Questão: Existe dolo de terceiro grau?  
+Exemplo: o agente, querendo matar um desafeto em uma festa (dolo de 1º grau), veste-se de garçom e coloca 
+veneno na bebida que irá servir à vítima e a outros convidados (dolo de 2º grau). Se, entre as possíveis vítimas, 
+há uma grávida que ingere a bebida envenenada, o aborto ocasionado seria um caso de dolo de 3º grau (desde 
+que o agente tenha ciência da gestação). 
+ 
+✔ O professor acredita que não existe dolo de 3º grau, pois, na verdade, o dolo de 2º grau abarca todos 
+os resultados possíveis que possam decorrer da conduta do agente, inclusive o crime de aborto. 
+ 
+4.7. Dolo geral (“dolus generalis”) ou dolo por erro sucessivo 
+Trata-se de dolo que diz respeito ao meio de execução do crime. 
+✔ O agente pratica uma conduta e acredita ter alcançado o resultado desejado. Depois, ele pratica uma 
+nova conduta, com finalidade diversa, e descobre que foi a segunda conduta que produziu o resultado 
+desejado. 
+ 
+Exemplo: “A” encontra “B” no alto de uma ponte. “A” quer matar “B” e, para tal, dá 6 tiros no peito da vítima. 
+“B” cai na ponte e está sangrando muito. “A” acredita que já matou “B” e, desse modo, joga o corpo no mar 
+com a finalidade de ocultar o cadáver. 
+Dias depois, o cadáver aparece boiando na praia e a perícia constata que o que matou “B” foi a asfixia 
+decorrente do afogamento. 
+ 
+✔ O erro sucessivo é acidental. O agente responderá por homicídio consumado. 
+✔ O dolo é geral. “A” queria matar “B” e o matou. O crime é de homicídio doloso. 
+ 
+Questão: nesse caso, incide a qualificadora da asfixia?  
+Há divergências doutrinárias sobre essa resposta, mas o professor acredita ser mais correta a que afirma que 
+sim, pois o dolo é geral. 
+ 
+CULPA 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+1. Introdução 
+ 
+No Finalismo Penal, tanto o dolo como a culpa estão na conduta. 
+✔ A culpa é o elemento normativo da conduta – juízo de valor. 
+ 
+Obs.: No sistema clássico, a culpa estava alocada na culpabilidade. Com o Finalismo Penal, o dolo e a culpa 
+foram deslocados para a conduta. 
+Se a culpa é o elemento normativo da conduta, a sua análise requer um “juízo de valor”, pois os crimes 
+culposos são previstos em tipos penais abertos. 
+ 
+Tipo penal aberto é aquele que não contém a descrição detalhada da conduta criminosa. 
+ 
+Exemplo: o art. 121, §3º do CP prevê o homicídio culposo. Neste caso, o intérprete terá que analisar se houve 
+negligência, imprudência ou imperícia.  
+Além disso, deverá verificar se o resultado era previsível e se o agente podia, de algum modo, evitá-lo. 
+ 
+Questão: No CP, existe algum crime culposo previsto em tipo penal fechado? Sim. Trata-se do art. 180, §3º do 
+CP (receptação culposa). 
+ 
+CP, art. 180, §3º: “Adquirir ou receber coisa que, por sua natureza ou pela desproporção entre o valor e o 
+preço, ou pela condição de quem a oferece, deve presumir-se obtida por meio criminoso:         (Redação dada 
+pela Lei nº 9.426, de 1996) 
+ Pena - detenção, de um mês a um ano, ou multa, ou ambas as penas.           (Redação dada pela Lei nº 9.426, 
+de 1996)” 
+ 
+Bloco 2 
+ 
+2. Fundamento da punibilidade da culpa 
+ 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+Já houve uma época, no direito italiano, em que se defendia que a culpa não deveria ser objeto do direito 
+penal, pois se trataria de fato acidental. Esse entendimento mudou posteriormente, pois passou-se a entender 
+que, por uma questão de necessidade social, a culpa deveria ser punida. 
+✔ Assim sendo, o que fundamenta a punição do crime culposo é a cautela e o interesse público, pois 
+este não pode aceitar ataques a bens jurídicos em razão de condutas desleixadas e despreocupadas. 
+ 
+Observação: o desvalor do resultado, tanto nos crimes culposos quanto nos dolosos, é o mesmo.  
+ 
+Exemplo: o crime de homicídio doloso e o crime de homicídio culposo possuem o mesmo resultado: morte da 
+vítima. 
+O que diferencia os crimes culposos dos crimes dolosos é o desvalor da conduta do agente. 
+ 
+✔ Atenção: Os crimes culposos têm penas sensivelmente inferiores às penas dos crimes dolosos, pois o 
+desvalor do resultado é o mesmo do crime doloso, mas o desvalor da conduta do agente é menor.  
+✔ O direito não pode permitir que as pessoas sejam incautas. 
+ 
+3. Crime culposo: 
+ 
+Conceito: “Crime culposo é aquele que se verifica quando o agente, deixando de observar o dever objetivo de 
+cuidado, por imprudência, negligência ou imperícia, realiza uma conduta voluntária que produz um resultado 
+naturalístico não previsto nem querido, mas objetivamente previsível, e excepcionalmente previsto e querido, 
+o qual podia, com a devida atenção, ter evitado”. 
+ 
+✔ Esse conceito fornece os elementos do crime culposo e as espécies de culpa.  
+ 
+4. Elementos do crime culposo 
+ 
+a) Conduta voluntária: no crime culposo, a conduta do agente é voluntária e o resultado é involuntário. 
+Exemplo 1: o agente quer dirigir em excesso de velocidade (conduta voluntária).  
+ 
+Muitas vezes, a conduta voluntária, por si só, é penalmente irrelevante ou caracteriza um crime diverso.  
+ 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+Exemplo: o agente está dirigindo um veículo automotor em excesso de velocidade. Tal conduta, por si só, é 
+penalmente irrelevante. A conduta pode até originar uma multa de trânsito (infração administrativa), mas 
+crime não existe. 
+ 
+b) Violação do dever objetivo de cuidado 
+Violação a um dever objetivo de cuidado é o dever imposto a todas as pessoas para uma vida regular em 
+sociedade.  
+ 
+O dever objetivo de cuidado pode ser violado por: 
+● Imprudência 
+● Negligência  
+● Imperícia  
+ 
+A imprudência, a negligência e a imperícia são as formas pelas quais a culpa se revela.  
+✔ Atenção: Elas não são espécies de culpa. 
+ 
+b.1) Imprudência (culpa positiva ou culpa “in agendo”): Neste caso, o agente faz algo que a 
+cautela/prudência/bom senso não recomenda. 
+Exemplo: o agente manuseia uma arma de fogo carregada na presença de outras pessoas. 
+ 
+A imprudência se desenvolve paralelamente à conduta do agente, isto é, conforme o agente vai praticando a 
+conduta, ele vai sendo imprudente. 
+ 
+b.2) Negligência (culpa negativa ou “in omitendo”): Negligenciar é deixar de fazer algo que a cautela 
+recomenda. 
+✔ A negligência é anterior à conduta do agente.  
+ 
+Exemplo 1: o agente vai viajar para a praia na sexta-feira à noite, mas a negligência (ausência de verificação 
+do óleo de freio do veículo) ocorreu na sexta-feira à tarde. Ao dirigir e descer a serra para ir à praia (conduta 
+criminosa), o carro está sem freio e o agente mata alguém. 
+ 
+ 
+Modalidades de culpa  
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+b.3) Imperícia (culpa profissional): a imperícia se manifesta no desempenho de uma arte, profissão ou ofício 
+que o agente está autorizado a exercer, mas ele não reúne conhecimentos teóricos ou práticos suficientes 
+para tanto. 
+Exemplo 1: o médico vai fazer uma cirurgia cardíaca e é imperito, pois ele não reúne conhecimentos teóricos 
+e práticos para tal. Além disso, ele é imprudente, pois decide realizar a cirurgia da forma mais arriscada que 
+existe. 
+ 
+Exemplo 2: um motorista profissional possui a carteira de habilitação para dirigir um ônibus, mas ele não sabe, 
+de fato, dirigi-lo. Neste exemplo, o motorista vai descer uma serra muito íngreme e causa um acidente por 
+total imperícia. 
+ 
+O professor destaca que a imperícia pode coexistir com imprudência e com negligência. 
+ 
+Não se pode confundir a imperícia com o erro profissional.  
+➢ A imperícia é modalidade de culpa. Com a imperícia, está caracterizada a culpa do agente. 
+➢ No erro profissional, não há culpa do agente, mas sim falha da ciência. 
+ 
+c) Resultado naturalístico involuntário:  
+A conduta é voluntária, mas o resultado é involuntário. 
+ 
+Os crimes culposos ingressam no grupo dos crimes materiais (em regra). Isso porque a consumação de um 
+crime culposo depende da produção de um resultado naturalístico. 
+ 
+Observação: como os crimes culposos são materiais e o resultado naturalístico é involuntário, os crimes 
+culposos não admitem tentativa (em regra). Assim sendo, ou o resultado naturalístico ocorre e o crime culposo 
+está consumado ou o resultado naturalístico não ocorre e não há crime (nem na forma tentada). 
+Exemplo 1: imagine que o agente dirige em excesso de velocidade. Neste momento, passa uma pessoa na rua 
+e o agente a atropela. A pessoa morre. Neste exemplo, há o crime homicídio culposo consumado. 
+ 
+Exemplo 2: imagine que o agente dirige em excesso de velocidade. No caso concreto, ele não atropela nem 
+mata ninguém. Neste caso, não há o crime homicídio culposo e o fato é atípico. 
+Bloco 3 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+d) Nexo causal 
+ O crime culposo é crime material e a consumação depende da produção de um resultado naturalístico. Assim, 
+exige-se nexo causal entre a conduta e o resultado naturalístico.  
+ 
+e) Tipicidade: a tipicidade é elemento de todo e qualquer crime, não apenas do crime culposo. 
+É necessário que a conduta do agente se enquadre ao modelo de crime culposo previsto em lei. 
+ 
+f) Previsibilidade objetiva (no tocante ao resultado naturalístico) 
+A previsibilidade objetiva é a possibilidade de um “homem médio” (pessoa comum) prever o resultado 
+naturalístico que pode advir de sua conduta. 
+ 
+✓ Homem médio: é figura hipotética que representa a normalidade das pessoas em geral. Trata-se de 
+um ser humano de inteligência e prudência medianas. 
+Exemplo: em uma determinada rua, o limite de velocidade é de 40Km/h. O agente está dirigindo a 
+100Km/h e a rua está cheia de transeuntes. Neste caso, qualquer homem médio pode prever que, 
+dirigindo dessa forma, é possível ocorrer um acidente. 
+✓ Observação: Tal previsibilidade é objetiva e tem como parâmetro o homem médio. Isso significa que 
+não importa se o agente previu ou se ele podia prever o resultado. O direito penal não pode ser curvar 
+a pessoas incautas. 
+ 
+Em um caso concreto, o juiz afasta a figura do agente (réu) e coloca o “homem médio” na mesma situação. Se 
+o homem médio pudesse ter previsto a situação, havia previsibilidade objetiva e, portanto, há crime culposo. 
+Do contrário, não havia previsibilidade objetiva e, consequentemente, não há crime culposo. 
+ 
+g) Ausência de previsão  
+Regra geral: o resultado era objetivamente previsível ao homem médio, mas o agente, no caso concreto, não 
+o previu. 
+ 
+5. Espécies de culpa 
+ 
+5.1. Culpa inconsciente e culpa consciente 
+ 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+A culpa inconsciente é também chamada de culpa ex ignorantia (culpa sem previsão): o agente não previu, no 
+caso concreto, o resultado que era objetivamente previsível (previsível ao homem médio). 
+ 
+Culpa consciente é também chamada de culpa com previsão (ou culpa ex lascívia). 
+Na culpa consciente, o agente prevê o resultado, mas acredita sinceramente que ele não ocorrerá.  
+Exemplo: o agente está dirigindo em direção à entrevista de trabalho. Entretanto, por algum motivo, o trânsito 
+fica parado. Assim, ele decide entrar na contramão para chegar ao seu destino. Ao ponderar a situação, ele 
+prevê que pode atropelar alguém, mas acredita honestamente que isso não acontecerá.  
+ 
+Diferença entre culpa consciente e dolo eventual 
+✓ Na culpa consciente, adota-se a teoria da representação.  Basta a previsão do resultado. 
+✓ No dolo eventual, adota-se a teoria do assentimento. Não basta a previsão do resultado, pois o agente 
+deve correr o risco do resultado. 
+ 
+5.2. Culpa própria e culpa imprópria 
+A culpa própria (culpa propriamente dita) é aquela em que o agente não quer o resultado nem assume o risco 
+de produzi-lo.  
+ 
+A culpa imprópria também é chamada de culpa por extensão, por equiparação ou por assimilação. É aquela 
+em que o agente, após prever o resultado e desejar a sua produção, realiza a conduta com erro inescusável 
+quanto à ilicitude do fato.  
+ 
+✓ O agente, por erro, supõe uma situação de exclusão da ilicitude que não existe, mas, se existisse, 
+tornaria a sua ação legítima. 
+✓ O agente acredita na presença de uma causa excludente da ilicitude (estado de necessidade, legítima 
+defesa, exercício regular de direito e estrito cumprimento do dever legal). 
+ 
+Exemplo: os pais proíbem o namoro da filha adolescente de 15 anos. Para tanto, eles trancam a casa à noite 
+para a menina não sair com o namorado. A garota, entretanto, pula a janela do quarto dos pais para sair à 
+noite. Ao voltar para a casa, a menina pula a janela novamente, mas o pai acorda, vê um vulto e atira na 
+pessoa, pois acredita ser um ladrão. 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+Nesse caso, o agente (pai) imaginou que estava em situação de legítima defesa (que não existia – erro 
+inescusável) e atirou para matar – culpa imprópria. 
+ 
+✓ A culpa imprópria, na verdade, é dolo que, por política criminal, o legislador pune como se fosse culpa.  
+ 
+Bloco 4 
+ 
+5.3. Culpa mediata ou indireta 
+A culpa mediata (indireta) é aquela em que o resultado é indiretamente produzido a título de culpa. 
+Exemplo: o estuprador pega uma mulher e coloca no carro para violentá-la. A vítima consegue fugir do carro 
+e atravessa a rodovia correndo. Entretanto, ao fugir, a vítima é atropelada e morre.  
+Nesse caso, o agente responderá pelo estupro tentado e, mediatamente, pelo homicídio produzido a título de 
+culpa. 
+ 
+5.4. Culpa presumida 
+É a culpa “in re ipsa”. É aquela que decorre do mero descumprimento de uma disposição legal ou 
+regulamentar. 
+Exemplo: dirigir sem habilitação. 
+ 
+✓ A culpa presumida não pode ser admitida no direito penal moderno, pois não se admite a 
+responsabilidade penal objetiva.  
+✓ A culpa não se presume. Ela deve ser provada. 
+ 
+6. Graus de culpa 
+ 
+Questão: Existem graus de culpa no Direito Penal?  
+No passado, a culpa era dividida em graus: grave, leve e levíssima. 
+• 
+A culpa grave era equiparada ao dolo. 
+• 
+A culpa leve era a culpa propriamente dita. 
+• 
+A culpa levíssima era equipara ao caso fortuito ou força maior. 
+ 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+No Direito Penal moderno, entretanto, não há graus de culpa, ou seja, ou a culpa está caracterizada ou não 
+está. 
+ 
+7. Compensação de culpas 
+É possível a compensação de culpas no Direito Penal?  
+O Direito Penal não admite a compensação de culpas. A compensação de culpas é fenômeno do direito 
+privado, em que pode ocorrer a diminuição ou a exclusão da indenização a ser paga a alguém. 
+ 
+✓ No Direito Penal, a eventual culpa da vítima não exclui a culpa do agente. 
+ 
+Exemplo: o motorista “A” se depara com o motociclista “B” e ambos cruzam a via com o sinal fechado. Ambos 
+estão errados causam um acidente. Entretanto, a eventual culpa de “B” não exclui a culpa de “A” (e vice-
+versa). Cada um responderá pelo crime que cometeu. 
+ 
+Obs.: Não confundir a compensação de culpas com a culpa exclusiva da vítima. Neste último caso, não há 
+culpa do agente (fato atípico). 
+ 
+8. Concorrência de culpas 
+ 
+Questão: É possível a concorrência de culpas no Direito Penal? Sim.  
+Exemplo: “A” atravessa o cruzamento com seu carro em sinal vermelho. “B” vira no cruzamento na contramão. 
+Ambos atropelam um pedestre ao confrontarem. A vítima morre e há concorrência de culpas. 
+ 
+A concorrência de culpas no Direito Penal ocorre quando duas ou mais pessoas colaboram culposamente para 
+a produção do resultado naturalístico. 
+ 
+✓ Não há concurso de pessoas na concorrência de culpas, pois não há vínculo subjetivo (liame 
+psicológico). Neste caso, os agentes não têm a vontade de colaborar para o resultado final. 
+ 
+9. Caráter excepcional do crime culposo 
+ 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+CP, art. 18, p. único: “Salvo os casos expressos em lei, ninguém pode ser punido por fato previsto como crime, 
+senão quando o pratica dolosamente”. 
+ 
+Os crimes, em regra, são dolosos. Os crimes culposos são exceção. 
+ 
+✓ Só se admite crime culposo se houver previsão legal expressa (exemplo: homicídio culposo - art. 121, 
+§3º, CP). 
+ 
+10. Exclusão da culpa 
+ 
+Hipóteses: 
+ 
+• 
+a) Caso fortuito (origem humana) e força maior (origem na natureza): são acontecimentos 
+imprevisíveis ou inevitáveis que escapam do controle do agente. 
+• 
+b) Erro profissional: neste caso, a culpa é da própria ciência que não está pronta para enfrentar 
+determinadas situações. 
+• 
+c) Princípio da confiança: quem respeita as regras da vida em sociedade pode confiar que as demais 
+pessoas também as respeitarão. 
+O princípio da confiança surgiu para ser aplicado aos crimes de trânsito e, posteriormente, ele se 
+irradiou para todo o Direito Penal. 
+• 
+d) Risco tolerado – A evolução da humanidade depende do enfrentamento de alguns riscos. Exemplo: 
+testes feitos em aviões, vacinas etc. 
+ 
+ 
+PRETERDOLO 
+ 
+1. Introdução 
+Preterdolo vem da expressão em Latim “praeter dolum”, a qual significa “além do dolo”.  
+Trata-se de crime em que a conduta dolosa do agente produz um resultado mais grave do que o desejado pelo 
+agente. 
+➢ Existe dolo no antecedente e culpa no consequente. 
+ 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+Bloco 5 
+ 
+2. Versari in re illicita 
+Trata-se de instituto do Direito Canônico. 
+Em uma tradução literal: versar sobre coisa ilícita. 
+ 
+Em relação ao chamado Versari in re illicita, entende-se que quem mexe com algo ilícito dever suportar tudo 
+o que decorre de sua conduta. 
+ 
+✓ O Versari in re illicita é uma reminiscência da responsabilidade penal objetiva. Desse modo, o Direito 
+Penal moderno não aceita este instituto. 
+✓ No crime preterdoloso, a culpa não se presume, mas deve ser provada. Assim, a culpa que torna o 
+crime mais grave deve ser provada. 
+ 
+3. Crimes qualificados/agravados pelo resultado: conceito e espécies 
+Crime qualificado pelo resultado é aquele em que o delito posterior faz surgir uma figura mais grave. 
+ 
+a) Dolo na conduta antecedente + dolo no resultado agravador  
+Exemplo: latrocínio - dolo no roubo e dolo na morte.  
+ 
+b) Dolo na conduta antecedente + culpa no resultado agravador 
+✓ Neste caso, há o crime preterdoloso. 
+ 
+Exemplo de crime expressamente preterdoloso: lesão corporal seguida de morte (art. 129, §3º, CP). 
+ 
+c) Culpa na conduta antecedente + culpa no resultado agravador  
+É possível haver um crime culposo qualificado por um resultado agravador que também é culposo. 
+ 
+Exemplo: Imagine um incêndio culposo, qualificado pela morte culposa ou pela lesão corporal culposa. Neste 
+caso, há culpa no antecedente e culpa no consequente. 
+ 
+Exemplo: art. 258, CP (in fine) 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+CP, art. 258: “Se do crime doloso de perigo comum resulta lesão corporal de natureza grave, a pena privativa 
+de liberdade é aumentada de metade; se resulta morte, é aplicada em dobro. No caso de culpa, se do fato 
+resulta lesão corporal, a pena aumenta-se de metade; se resulta morte, aplica-se a pena cominada ao 
+homicídio culposo, aumentada de um terço”. 
+ 
+d) Culpa na conduta antecedente + dolo no resultado agravador 
+Neste caso, há um crime culposo agravado por um resultado doloso. 
+ 
+Exemplo:  
+Art. 303 da Lei 9.503/1997 – Código de Trânsito Brasileiro: “Praticar lesão corporal culposa na direção de 
+veículo automotor:  
+Penas - detenção, de seis meses a dois anos e suspensão ou proibição de se obter a permissão ou a habilitação 
+para dirigir veículo automotor. 
+“§ 1o Aumenta-se a pena de 1/3 (um terço) à metade, se ocorrer qualquer das hipóteses do § 1o do art. 302.” 
+ 
+No exemplo dado, há uma lesão corporal culposa na direção de veículo automotor (culpa), mas o agente, 
+dolosamente, foge para não prestar socorro (dolo - §1º do art. 303). 
+ 
+✓ Todo crime preterdoloso é crime qualificado pelo resultado, mas nem todo crime qualificado pelo 
+resultado é crime preterdoloso. 
+ 
+“ITER CRIMINIS” 
+ 
+1. Conceito. Fase interna e fase externa 
+ 
+“Iter criminis” é o itinerário do crime (caminho do crime). Em outras palavras, trata-se das fases de realização 
+do crime. 
+ 
+O “Iter criminis” é composto de uma fase interna e uma fase externa: 
+• 
+Fase interna: fase da cogitação. Essa fase se esgota no pensamento do agente. 
+• 
+Fase externa: subdivide-se em três momentos: 
+o Preparação; 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+o Execução; 
+o Consumação. 
+ 
+Atenção: o exaurimento não integra o “iter criminis”. 
+ 
+2. Cogitação 
+A cogitação se passa exclusivamente na cabeça do  agente. 
+A fase da cogitação é dividida em três etapas: 
+• 
+Idealização: é a ideia criminosa que surge na cabeça do agente. 
+• 
+Deliberação: o agente pondera os prós e contras da prática do crime. 
+• 
+Resolução: nesse momento, o agente decide praticar o crime. 
+ 
+A cogitação nunca é punível, pois ela nunca poderia ser provada. Além disso, na cogitação, não há perigo de 
+dano ao bem jurídico. 
+ 
+Questão: Por que a cogitação não é punível? 
+1º) Não é possível adentrar a mente do agente para apurar uma vontade criminosa. 
+2º) Na fase da cogitação, não há sequer perigo ao bem jurídico tutelado pela norma. 
+✓ Na cogitação, surge o direito à perversão: em seus pensamentos, o ser humano tem o direito de ser 
+mau e o Estado nada pode fazer. 
+ 

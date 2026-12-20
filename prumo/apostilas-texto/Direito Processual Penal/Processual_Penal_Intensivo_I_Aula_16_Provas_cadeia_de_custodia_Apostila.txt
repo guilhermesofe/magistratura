@@ -1,0 +1,1182 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+INTENSIVO I 
+RENATO BRASILEIRO 
+DIREITO PROCESSUAL PENAL 
+AULA 16 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário 
+5. Cadeia de custódia das provas 
+5.1. Início da cadeia de custódia. 
+5.2. Etapas do rastreamento do vestígio na cadeia de custódia.  
+5.3. Coleta dos vestígios.  
+5.4. Recipientes para acondicionamento de vestígios.  
+5.5. Centrais de custódia.  
+5.6. Consequências decorrentes da quebra da cadeia de custódia.  
+6. Exame de Corpo de Delito e Outras Perícias 
+6.1. Conceitos 
+6.2. Momento para Juntada do Laudo Pericial. 
+6.3. Obrigatoriedade de Realização do Exame de Corpo de Delito. 
+6.4. Exame de Corpo de Delito Direto e Indireto. 
+6.5. Perito. 
+6.6. Assistente Técnico. 
+7. Interrogatório judicial. 
+ 
+Bloco 1 
+Meios de prova e meios de obtenção de prova em espécie 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+O professor destaca que esse tema é muito constante nos tribunais e tem muita chance de cair em prova. 
+ 
+5. Cadeia de custódia das provas 
+Até a Lei 13.964/2019 (Pacote anticrime), esse tema era tratado apenas pela doutrina e por julgados pioneiros 
+do STJ (Ver HC 160.662). 
+ 
+Após o Pacote Anticrime (Lei 13.964/2019): atualmente, o que era doutrina e jurisprudência foi transformado 
+em lei. 
+ 
+O professor inicia a explicação fazendo uma analogia com o procedimento de coleta de sangue e os cuidados 
+tomados pelos profissionais de saúde neste ato. Todo o procedimento é feito de modo a se evitar equívoco 
+na conclusão final do exame de sangue. Essa mesma ideia é trazida, atualmente, para o processo penal, de 
+forma a garantir, por exemplo, que a droga apreendida na cena do crime seja a mesma droga que foi periciada 
+e cujo laudo foi juntado aos autos do processo. 
+ 
+O exemplo clássico sobre este tema é o caso de OJ Simpson. Trata-se de ex-jogador de futebol americano que 
+foi acusado de ter matado sua ex-esposa e o namorado dela. Segundo o professor, tudo indicava que ele era 
+autor dos crimes, mas, como as provas foram muito mal produzidas, ele demonstrou que houve a quebra da 
+cadeia de custódia e foi absolvido. 
+ 
+Conceito: Funciona como a documentação formal de um procedimento destinado a manter e documentar a 
+história cronológica de uma evidência, evitando-se, assim, eventuais interferências internas e externas 
+capazes de colocar em dúvida o resultado da atividade probatória. 
+ 
+Fundamenta-se no chamado princípio da “autenticidade da prova” (ou princípio da mesmidade), um princípio 
+básico pelo qual se entende que determinado vestígio relacionado à infração penal, encontrado, por exemplo, 
+no local do crime, é o mesmo que o magistrado está usando para formar seu convencimento. Daí o porquê de 
+tamanho cuidado na formação e preservação dos elementos probatórios no âmbito processual penal.  
+No sentido de que a autenticação de uma prova é um dos métodos que assegura ser o item apresentado aquilo 
+que se afirma ele ser, denominado pela doutrina de princípio da mesmidade: STJ, 6ª Turma, HC 653.515/RJ, 
+Rel. Min. Rogerio Schietti Cruz, j. 23.11.2021.  
+ 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+✓ A cadeia de custódia aplica-se a qualquer crime. 
+ 
+STJ: “(...) 1. O instituto da cadeia de custódia visa a garantir que o tratamento dos elementos probatórios, 
+desde sua arrecadação até a análise pela autoridade judicial, seja idôneo e livre de qualquer interferência que 
+possa macular a confiabilidade da prova. (...) 4. A observação do princípio da mesmidade visa a assegurar a 
+confiabilidade da prova, a fim de que seja possível se verificar a correspondência entre aquilo que foi colhido 
+e o que resultou de todo o processo de extração da prova de seu substrato digital. Uma forma de se garantir 
+a mesmidade dos elementos digitais é a utilização da técnica de algoritmo hash, a qual deve vir acompanhada 
+da utilização de um software confiável, auditável e amplamente certificado, que possibilite o acesso, a 
+interpretação e a extração dos dados do arquivo digital. 
+5. De relevo trazer à baila o entendimento majoritário desta Quinta Turma no sentido de que "é ônus do 
+Estado comprovar a integridade e confiabilidade das fontes de prova por ele apresentadas. É incabível, aqui, 
+simplesmente presumir a veracidade das alegações estatais, quando descumpridos os procedimentos 
+referentes à cadeia de custódia" (AgRg no RHC n. 143.169/RJ, relator Ministro Messod Azulay Neto, relator 
+para acórdão Ministro Ribeiro Dantas, Quinta Turma, DJe de 2/3/2023). 6. Neste caso, não houve a adoção de 
+procedimentos que assegurassem a idoneidade e a integridade dos elementos obtidos pela extração dos 
+dados do celular apreendido. Logo, evidentes o prejuízo causado pela quebra da cadeia de custódia e a 
+imprestabilidade da prova digital. (STJ, 5ª Turma, AgRg no HC 828.054-RN, Rel. Min. Joel Ilan Paciornik, j. 
+23.04.2024, DJe 29.04.2024).  
+ 
+STJ: “(...) Apesar de ter sido franqueado o acesso aos autos, parte das provas obtidas a partir da interceptação 
+telemática foi extraviada, ainda na Polícia, e o conteúdo dos áudios telefônicos não foi disponibilizado da 
+forma como captado, havendo descontinuidade nas conversas e na sua ordem, com omissão de alguns áudios. 
+A prova produzida durante a interceptação não pode servir apenas aos interesses do órgão acusador, sendo 
+imprescindível a preservação da sua integralidade, sem a qual se mostra inviabilizado o exercício da ampla 
+defesa, tendo em vista a impossibilidade da efetiva refutação da tese acusatória, dada a perda da unidade da 
+prova. (...) Mostra-se lesiva ao direito à prova, corolário da ampla defesa e do contraditório - 
+constitucionalmente garantidos -, a ausência da salvaguarda da integralidade do material colhido na 
+investigação, repercutindo no próprio dever de garantia da paridade de armas das partes adversas. (...)  
+Decorre da garantia da ampla defesa o direito do acusado à disponibilização da integralidade de mídia, 
+contendo o inteiro teor dos áudios e diálogos interceptados. (...) Ordem concedida, de ofício, para anular as 
+provas produzidas nas interceptações telefônica e telemática, determinando, ao Juízo de 1º Grau, o 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+desentranhamento integral do material colhido, bem como o exame da existência de prova ilícita por 
+derivação (...)”. (STJ, 6ª Turma, HC 160.662/RJ, Rel. Min. Assusete Magalhães, j. 18/02/2014, DJe 17/03/2014).  
+ 
+✓ No caso que originou o HC 160.662/RJ, parte das provas obtidas por meio da interceptação foi 
+extraviada. A partir disso, o STJ decidiu que o extravio gerou uma dúvida sobre a credibilidade do 
+material e, portanto, seria necessário anular as provas produzidas nas interceptações telefônica e 
+telemática. 
+ 
+Em relação à quebra da cadeia de custódia, há duas correntes: 
+1ª – Sustenta que a prova seria ilícita. Assim sendo, a prova deverá ser desentranhada dos autos. 
+2ª - Sustenta que a prova seria ilegítima. Assim, o problema deveria ser solucionado à luz da teoria das 
+nulidades. 
+ 
+5.1. Início da cadeia de custódia. 
+ 
+O início da cadeia de custódia ocorre com a preservação do local de crime ou com procedimentos policiais ou 
+periciais nos quais seja detectada a existência de vestígio. 
+ 
+CPP, art. 158-A: “Considera-se cadeia de custódia o conjunto de todos os procedimentos utilizados para 
+manter e documentar a história cronológica do vestígio coletado em locais ou em vítimas de crimes, para 
+rastrear sua posse e manuseio a partir de seu reconhecimento até o descarte. (Incluído pela Lei n. 13.964, de 
+2019) 
+§ 1º O início da cadeia de custódia dá-se com a preservação do local de crime ou com procedimentos policiais 
+ou periciais nos quais seja detectada a existência de vestígio. 
+§ 2º O agente público que reconhecer um elemento como de potencial interesse para a produção da prova 
+pericial fica responsável por sua preservação. 
+§ 3º Vestígio é todo objeto ou material bruto, visível ou latente, constatado ou recolhido, que se relaciona à 
+infração penal.” 
+ 
+O início da cadeia de custódia pode se dar de 3 formas: (1) com a preservação do local de crime (exemplo: 
+queda de avião); (2) ou com procedimentos policiais (exemplo: imagine que a polícia, ao realizar um 
+patrulhamento, descubra um cadáver no porta-malas de um veículo); (3) ou procedimentos periciais, nos quais 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+seja detectada a existência de vestígio (exemplo: durante a realização de uma prova pericial em uma 
+interceptação telefônica, os peritos encontram vestígios de outro crime). 
+ 
+5.2. Etapas do rastreamento do vestígio na cadeia de custódia.  
+ 
+a. Fase externa: começa com o início da cadeia de custódia e vai até a chegada do vestígio ao órgão pericial. 
+ 
+CPP, art. 158-B: “A cadeia de custódia compreende o rastreamento do vestígio nas seguintes etapas: (Incluído 
+pela Lei n. 13.964, de 2019) 
+I - reconhecimento: ato de distinguir um elemento como de potencial interesse para a produção da prova 
+pericial; 
+II - isolamento: ato de evitar que se altere o estado das coisas, devendo isolar e preservar o ambiente imediato, 
+mediato e relacionado aos vestígios e local de crime; 
+III - fixação: descrição detalhada do vestígio conforme se encontra no local de crime ou no corpo de delito, e 
+a sua posição na área de exames, podendo ser ilustrada por fotografias, filmagens ou croqui, sendo 
+indispensável a sua descrição no laudo pericial produzido pelo perito responsável pelo atendimento; 
+IV - coleta: ato de recolher o vestígio que será submetido à análise pericial, respeitando suas características e 
+natureza; 
+V - acondicionamento: procedimento por meio do qual cada vestígio coletado é embalado de forma 
+individualizada, de acordo com suas características físicas, químicas e biológicas, para posterior análise, com 
+anotação da data, hora e nome de quem realizou a coleta e o acondicionamento;      
+VI - transporte: ato de transferir o vestígio de um local para o outro, utilizando as condições adequadas 
+(embalagens, veículos, temperatura, entre outras), de modo a garantir a manutenção de suas características 
+originais, bem como o controle de sua posse; 
+VII - recebimento: ato formal de transferência da posse do vestígio, que deve ser documentado com, no 
+mínimo, informações referentes ao número de procedimento e unidade de polícia judiciária relacionada, local 
+de origem, nome de quem transportou o vestígio, código de rastreamento, natureza do exame, tipo do 
+vestígio, protocolo, assinatura e identificação de quem o recebeu;     (Do reconhecimento – inciso I -  até o 
+recebimento – inciso VII -, há a fase externa. A partir do inciso VIII, há a fase interna). 
+VIII - processamento: exame pericial em si, manipulação do vestígio de acordo com a metodologia adequada 
+às suas características biológicas, físicas e químicas, a fim de se obter o resultado desejado, que deverá ser 
+formalizado em laudo produzido por perito;     
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+IX - armazenamento: procedimento referente à guarda, em condições adequadas, do material a ser 
+processado, guardado para realização de contraperícia, descartado ou transportado, com vinculação ao 
+número do laudo correspondente; 
+X - descarte: procedimento referente à liberação do vestígio, respeitando a legislação vigente e, quando 
+pertinente, mediante autorização judicial.” 
+ 
+STJ: “(...) A quebra da cadeia de custódia, em razão da falta de numeração individualizada do material objeto 
+da perícia definitiva, que resulte na impossibilidade de se distinguir, com segurança, se a reconhecida 
+inconsistência de parte da perícia, relativa a natureza entorpecente do material apreendido, referia-se às 
+substâncias apreendidas por ocasião da busca pessoal ou das provas declaradas ilícitas por desrespeito à 
+inviolabilidade domiciliar, acarreta a absolvição do acusado por falta de materialidade delitiva”. (STJ, 6ª Turma, 
+REsp 2.024.992/SP, Rel. Min. Teodoro Silva Santos, j. 05.03.2024).  
+ 
+b. Fase interna: compreende todas as etapas do procedimento compreendidas desde a entrada do vestígio 
+no órgão pericial até a devolução. 
+ 
+5.3. Coleta dos vestígios.  
+O procedimento da coleta citada no art. 158-B, IV do CPP está descrito no art. 158-C do CPP: 
+ 
+CPP, art. 158-C: “A coleta dos vestígios deverá ser realizada preferencialmente por perito oficial, que dará o 
+encaminhamento necessário para a central de custódia, mesmo quando for necessária a realização de exames 
+complementares. (Incluído pela Lei n. 13.964/19) 
+§ 1º Todos vestígios coletados no decurso do inquérito ou processo devem ser tratados como descrito nesta 
+Lei, ficando órgão central de perícia oficial de natureza criminal responsável por detalhar a forma do seu 
+cumprimento.    
+§ 2º É proibida a entrada em locais isolados bem como a remoção de quaisquer vestígios de locais de crime 
+antes da liberação por parte do perito responsável, sendo tipificada como fraude processual a sua realização.” 
+ 
+5.4. Recipientes para acondicionamento de vestígios.  
+ 
+CPP, art. 158-D: “O recipiente para acondicionamento do vestígio será determinado pela natureza do material. 
+(Incluído pela Lei n. 13.964/19) 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+§ 1º Todos os recipientes deverão ser selados com lacres, com numeração individualizada, de forma a garantir 
+a inviolabilidade e a idoneidade do vestígio durante o transporte.     
+§ 2º O recipiente deverá individualizar o vestígio, preservar suas características, impedir contaminação e 
+vazamento, ter grau de resistência adequado e espaço para registro de informações sobre seu conteúdo.  
+§ 3º O recipiente só poderá ser aberto pelo perito que vai proceder à análise e, motivadamente, por pessoa 
+autorizada. 
+§ 4º Após cada rompimento de lacre, deve se fazer constar na ficha de acompanhamento de vestígio o nome 
+e a matrícula do responsável, a data, o local, a finalidade, bem como as informações referentes ao novo lacre 
+utilizado.  
+§ 5º O lacre rompido deverá ser acondicionado no interior do novo recipiente.” 
+ 
+5.5. Centrais de custódia.  
+São os locais custódia destinados à guarda e ao controle dos vestígios. 
+ 
+CPP, art. 158-E: “Todos os Institutos de Criminalística deverão ter uma central de custódia destinada à guarda 
+e controle dos vestígios, e sua gestão deve ser vinculada diretamente ao órgão central de perícia oficial de 
+natureza criminal. (Incluído pela Lei n. 13.964/19) 
+§ 1º Toda central de custódia deve possuir os serviços de protocolo, com local para conferência, recepção, 
+devolução de materiais e documentos, possibilitando a seleção, a classificação e a distribuição de materiais, 
+devendo ser um espaço seguro e apresentar condições ambientais que não interfiram nas características do 
+vestígio.  
+§ 2º Na central de custódia, a entrada e a saída de vestígio deverão ser protocoladas, consignando-se 
+informações sobre a ocorrência no inquérito que a eles se relacionam.   
+§ 3º Todas as pessoas que tiverem acesso ao vestígio armazenado deverão ser identificadas e deverão ser 
+registradas a data e a hora do acesso. 
+§ 4º Por ocasião da tramitação do vestígio armazenado, todas as ações deverão ser registradas, consignando-
+se a identificação do responsável pela tramitação, a destinação, a data e horário da ação.” 
+ 
+CPP, art. 158-F: “Após a realização da perícia, o material deverá ser devolvido à central de custódia, devendo 
+nela permanecer. (Incluído pela Lei n. 13.964, de 2019) 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+Parágrafo único. Caso a central de custódia não possua espaço ou condições de armazenar determinado 
+material, deverá a autoridade policial ou judiciária determinar as condições de depósito do referido material 
+em local diverso, mediante requerimento do diretor do órgão central de perícia oficial de natureza criminal.  
+ 
+5.6. Consequências decorrentes da quebra da cadeia de custódia.  
+Questão: Quais são as consequências decorrentes da quebra da cadeia de custódia? 
+1ª) Corrente: defende que se trata de prova ilícita e, como tal, deve ser desentranhada do processo. 
+ 
+2ª) Corrente: Nos tribunais superiores e na doutrina, prevalece o entendimento de que se trata de prova 
+ilegítima. Neste caso, o problema deve ser resolvido com base na teoria das nulidades. 
+ 
+“Na visão da 6ª Turma do STJ (HC 653.515/RJ, Rel. Min. Rogerio Schietti Cruz, j. 23.11.2021), as irregularidades 
+constantes da cadeia de custódia devem ser sopesadas pelo magistrado com todos os elementos produzidos 
+na instrução, a fim de aferir se a prova é confiável. Se é certo que, por um lado, o legislador trouxe, nos arts. 
+158-A a 158-F do CPP, determinações extremamente detalhadas de como se deve preservar a cadeia de 
+custódia da prova, também é certo que, por outro, quedou-se silente em relação aos critérios objetivos para 
+definir quando ocorre a quebra da cadeia de custódia e quais as consequências jurídicas, para o processo 
+penal, dessa quebra ou do descumprimento de um desses dispositivos legais. Respeitando aqueles que 
+defendem a tese de que a violação da cadeia de custódia implica, de plano e por si só, a inadmissibilidade da 
+prova, de modo a atrair as regras de exclusão da prova ilícita, parece ser mais adequada aquela posição que 
+sustenta que as irregularidades constantes da cadeia de custódia devem ser sopesadas pelo magistrado com 
+todos os elementos produzidos na instrução, a fim de aferir se a prova é confiável. Assim, à míngua de outras 
+provas capazes de dar sustentação à acusação, deve a pretensão ser julgada improcedente, por insuficiência 
+probatória, e o réu ser absolvido. 
+Obs: no caso concreto apreciado pela 6a Turma do STJ, a substância entorpecente apreendida pela polícia fora 
+entregue à perícia em embalagem inadequada e sem lacre, razão pela qual se deliberou pela concessão da 
+ordem para fins de absolver o acusado em relação à imputação de tráfico de drogas.” 
+ 
+Bloco 2 
+ 
+6. Exame de Corpo de Delito e Outras Perícias  
+O exame de corpo de delito não é a única espécie de perícia. 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+Exemplo: o exame de insanidade mental é uma espécie de perícia. 
+ 
+CPP, art. 158: “Quando a infração deixar vestígios, será indispensável o exame de corpo de delito, direto ou 
+indireto, não podendo supri-lo a confissão do acusado. (Incluído dada pela Lei nº 13.721, de 2018) 
+Parágrafo único. Dar-se-a prioridade a realização do exame de corpo de delito quando se tratar de crime que 
+envolva: 
+I – violência doméstica e familiar contra a mulher; 
+II – violência contra criança, adolescente, idoso ou pessoa com deficiência.” (sistema tarifário de provas) 
+ 
+✓ O art. 158 do CPP é resquício do sistema da prova tarifada, pois, se o delito tiver deixado vestígios, 
+será indispensável o exame de corpo de delito. 
+ 
+6.1. Conceitos 
+ 
+a) Corpo de delito: é o conjunto de vestígios materiais deixados pela infração penal. A expressão “corpo de 
+delito” não necessariamente significa o corpo de uma pessoa, mas sim os vestígios deixados pelo crime, ou 
+seja, diz respeito à materialidade da infração penal. 
+Atenção: Corpo de delito não necessariamente é sinônimo de corpo/cadáver. Assim, há corpo de delito em 
+qualquer infração que deixe vestígios. 
+ 
+b) Exame de corpo de delito: é uma análise feita por pessoas com conhecimentos técnicos ou científicos sobre 
+os vestígios deixados pela infração penal, seja para fins de comprovação da materialidade do crime, seja para 
+fins de comprovação da autoria. 
+ 
+c) Laudo de exame de corpo de delito: é a peça técnica elaborada por perito oficial ou por dois peritos não 
+oficiais quando da realização dos exames periciais. 
+ 
+6.2. Momento para Juntada do Laudo Pericial. 
+Em regra, o laudo pericial não é uma condição de procedibilidade – ele pode ser juntado durante o processo 
+e não precisa estar pronto quando do oferecimento da denúncia. 
+ 
+Exceções: o laudo pericial é exigido para que a peça acusatória seja oferecida:  
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+- Lei de Drogas: a lei de drogas exige laudo pericial até mesmo para a lavratura do APF. 
+ 
+Lei 11.343/06, art. 50, § 1º: “Para efeito da lavratura do auto de prisão em flagrante e estabelecimento da 
+materialidade do delito, é suficiente o laudo de constatação da natureza e quantidade da droga, firmado por 
+perito oficial ou, na falta deste, por pessoa idônea.” 
+ 
+- Crimes contra a propriedade imaterial. 
+CPP, art. 525: “No caso de haver o crime deixado vestígio, a queixa ou a denúncia não será recebida se não for 
+instruída com o exame pericial dos objetos que constituam o corpo de delito.” 
+ 
+Obs.: o laudo pericial pode ser juntado durante o processo. 
+ 
+Pergunta: Até quando o laudo pericial pode ser juntado? 
+ 
+CPP, art. 400: “Na audiência de instrução e julgamento, a ser realizada no prazo máximo de 60 (sessenta) dias, 
+proceder-se-á à tomada de declarações do ofendido, à inquirição das testemunhas arroladas pela acusação e 
+pela defesa, nesta ordem, ressalvado o disposto no art. 222 deste Código, bem como aos esclarecimentos dos 
+peritos, às acareações e ao reconhecimento de pessoas e coisas, interrogando-se, em seguida, o acusado.” 
+(Redação dada pela Lei nº 11.719, de 2008). 
+ 
+O laudo pericial deve ser juntado com até 10 dias de antecedência da audiência una de instrução e julgamento. 
+Como as partes podem requerer a oitiva dos peritos com até 10 dias de antecedência da audiência de 
+instrução, o laudo pericial deve ser apresentado até ela porque sem a juntada do laudo não é possível que as 
+partes apresentem pedido de esclarecimento. 
+ 
+CPP, art. 159, § 5º, I: “Durante o curso do processo judicial, é permitido às partes, quanto à 
+perícia:                   (Incluído pela Lei nº 11.690, de 2008) 
+I – requerer a oitiva dos peritos para esclarecerem a prova ou para responderem a quesitos, desde que o 
+mandado de intimação e os quesitos ou questões a serem esclarecidas sejam encaminhados 
+com  antecedência  mínima de 10 (dez) dias, podendo apresentar as respostas em laudo 
+complementar;                       (Incluído pela Lei nº 11.690, de 2008)” 
+ 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+Obs. (Im) possibilidade de comprovação do crime de violação de direito autoral por laudo pericial feito por 
+amostragem do produto apreendido e (des) necessidade de identificação dos titulares dos direitos autorais 
+violados. 
+Exemplo: CD pirata. 
+ 
+Súmula n. 574 do STJ: Para a configuração do delito de violação de direito autoral e a comprovação de sua 
+materialidade, é suficiente a perícia realizada por amostragem do produto apreendido, nos aspectos externos 
+do material, e é desnecessária a identificação dos titulares dos direitos autorais violados ou daqueles que os 
+representem. (Tese de Recurso Especial Repetitivo fixada no tema n. 926). Paradigma: STJ, 3ª Seção, REsp 
+1.456.239-MG, Rel. Min. Rogerio Schietti Cruz, j. 12.08.2015. 
+ 
+6.3. Obrigatoriedade de Realização do Exame de Corpo de Delito. 
+ 
+CPP, art. 158: “Quando a infração deixar vestígios, será indispensável o exame de corpo de delito, direto ou 
+indireto, não podendo supri-lo a confissão do acusado.” 
+ 
+a) Infrações transeuntes (delito de fato transeunte): é a infração que não deixa vestígios - nesse caso não é 
+possível fazer o exame de corpo de delito  
+ 
+b) Infrações não transeuntes (delito de fato permanente): é a infração que não deixa vestígios – nesse caso, 
+a realização de exame de corpo de delito é obrigatória. 
+ 
+CPP, art. 158: “Quando a infração deixar vestígios, será indispensável o exame de corpo de delito, direto ou 
+indireto, não podendo supri-lo a confissão do acusado. 
+ 
+Bloco 3 
+ 
+6.4. Exame de Corpo de Delito Direto e Indireto. 
+a) Direto: é aquele realizado diretamente pelo perito oficial (ou por dois peritos não oficiais) sobre o próprio 
+corpo de delito (é a regra).  
+ 
+É o exame realizado diretamente sobre os vestígios deixados pela inflação penal. 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+b) Indireto:  
+1ª corrente: o exame de corpo de delito indireto é aquele realizado diretamente pelo perito oficial (ou por 
+dois peritos não oficiais) com base na oitiva de testemunhas e na análise de documentos. Ocorre quando 
+houver o desaparecimento dos vestígios. 
+Exemplo: a mulher espancada pelo marido que não procura a polícia, mas vai ao pronto socorro alegando ter 
+sofrido acidente doméstico. Como os vestígios (hematomas) desaparecem com o tempo, o exame de corpo 
+de delito indireto poderia ser feito pela análise de seu prontuário médico e pela oitiva do filho do casal. 
+ 
+2ª corrente (majoritária): não se trata de um exame – Na verdade, corresponde à prova 
+testemunhal/documental, substituindo o exame direto em virtude do desaparecimento dos vestígios. 
+ 
+CPP, art. 167: “Não sendo possível o exame de corpo de delito (direto), por haverem desaparecido os vestígios, 
+a prova testemunhal poderá suprir-lhe a falta.” 
+ 
+O professor cita o crime praticado contra Eliza Samudio (o crime foi desvendado por meio de provas 
+testemunhais e vestígios de sangue da vítima – exame indireto). 
+ 
+6.5. Perito. 
+Conceito: É um auxiliar do juízo, dotado de conhecimentos técnicos ou científicos sobre determinada área do 
+conhecimento humano, que tem a função estatal de realizar exames periciais, fornecendo dados capazes de 
+auxiliar o magistrado por ocasião da sentença. 
+ 
+Por ser auxiliar do juízo, a atuação do perito deve ser imparcial. Por esse motivo, contra ele podem ser opostas 
+as mesmas causas de impedimento e suspeição aplicáveis aos magistrados. 
+ 
+Obs.: Se o perito é oficial, basta que apenas um elabore o laudo pericial (regra). Caso contrário, o exame deve 
+ser realizado por ao menos dois peritos não oficiais – leigos (exemplo: o exame de eficiência de arma de fogo 
+pode ser realizado por policiais). 
+ 
+ 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+Súmula n. 361 do STF: “No processo penal, é nulo o exame realizado por um só perito, considerando-se 
+impedido o que tiver funcionado, anteriormente, na diligência de apreensão”. 
+ 
+✓ A Súmula 361 do STF foi elaborada antes da Lei 11.690/08. Por esse motivo, ela continua válida em 
+relação ao perito não oficial, mas se operou o fenômeno overruling no que tange ao perito oficial 
+ 
+O exame pode ser realizado por mais de um perito oficial a depender da complexidade da perícia. 
+ 
+CPP, 159, §7º: “Tratando-se de perícia complexa que abranja mais de uma área de conhecimento 
+especializado, poder-se-á designar a atuação de mais de um perito oficial, e a parte indicar mais de um 
+assistente técnico.” 
+ 
+CPP. 
+Art. 159 (...) 
+§ 1º “Na falta de perito oficial, o exame será realizado por 2 (duas) pessoas idôneas, portadoras de diploma 
+de curso superior preferencialmente na área específica, dentre as que tiverem habilitação técnica relacionada 
+com a natureza do exame.” (Redação dada pela Lei nº 11.690, de 2008) 
+ 
+Se a perícia for feita por um único perito não oficial, haverá nulidade relativa. 
+ 
+6.5.1. Obrigatoriedade de realização de exames periciais em vítimas de crimes sexuais do sexo feminino por 
+legista mulher.  
+O STF entendeu que o mesmo raciocínio do art. 249 do CPP1 pode ser aplicado aos exames periciais realizados 
+em vítimas de crimes sexuais do sexo feminino desde que não importe em retardamento ou prejuízo da 
+diligência. 
+ 
+“Aos olhos do Supremo Tribunal Federal, na mesma linha do que prescreve o art. 249 do CPP, segundo o qual 
+a busca em mulher será feita por outra mulher, se não importar retardamento ou prejuízo da diligência, 
+crianças e adolescentes do sexo feminino vítimas de crimes sexuais devem ser, obrigatoriamente, examinadas 
+por legista mulher, desde que isso não importe retardamento ou prejuízo da diligência. Ora, conquanto seja 
+ 
+1 CPP, art. 249: “A busca em mulher será feita por outra mulher, se não importar retardamento ou prejuízo da diligência.” 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+salutar que o exame seja feito prioritariamente por legista do sexo feminino, o fato de impedir ou retardar a 
+realização de exame por médico do sexo masculino poderia acabar por deixá-las desassistidas da proteção 
+criminal, direito que decorre do disposto no art. 39 da Convenção sobre os Direitos das Crianças e de outros 
+diplomas legais. Além disso, na medida em que se nega o acesso à produção da prova na jurisdição penal, há 
+também ofensa à proteção prioritária, porquanto se afasta a efetividade da norma, que exige a punição severa 
+do abuso de crianças e adolescentes.” (STF, Pleno, ADI 6.039 MC/RJ, Rel. Min. Edson Fachin, j. 13/03/2019).  
+ 
+Assim, em regra, se o crime sexual for cometido contra vítima do sexo feminino, quem deverá realizar o exame 
+pericial é outra mulher. Entretanto, essa regra não é absoluta para não inviabilizar, na prática, a realização do 
+exame.  
+ 
+6.5.2. (Im) prescindibilidade da assinatura do laudo toxicológico definitivo pelo perito criminal para fins de 
+comprovação da materialidade do tráfico de drogas 
+ 
+Tese de Recurso Especial Repetitivo fixada no tema n. 1.206: “A simples falta de assinatura do perito 
+encarregado pela lavratura do laudo toxicológico definitivo constitui mera irregularidade e não tem o condão 
+de anular a prova pericial na hipótese de existirem outros elementos que comprovem a sua autenticidade, 
+notadamente quando o expert estiver devidamente identificado e for constatada a existência de substância 
+ilícita”. Paradigma: STJ, 3ª Seção, REsp 2.048.422/MG, REsp 2.048.645/MG, REsp 2.048.440/MG, Rel. Min. 
+Sebastião Reis Júnior, j. 22.11.2023. 
+ 
+6.6. Assistente Técnico. 
+O assistente técnico foi introduzido no Código de Processo Penal pela Lei 11.690/08. Ele é um auxiliar das 
+partes em relação ao trabalho dos peritos (possui conhecimento técnico) e, por esse motivo, atua de forma 
+parcial.  
+ 
+CPP, art. 159, § 5º: “Durante o curso do processo judicial, é permitido às partes, quanto à perícia: (Incluído 
+pela Lei nº 11.690, de 2008) 
+(...) 
+II – indicar assistentes técnicos que poderão apresentar pareceres em prazo a ser fixado pelo juiz ou ser 
+inquiridos em audiência”. (Incluído pela Lei nº 11.690, de 2008) 
+ 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+Diferenças entre perito e assistente técnico: 
+ 
+ 
+- Enquanto o perito é um auxiliar do juízo e atua de forma imparcial, o assistente técnico é auxiliar das partes 
+e atua de forma parcial; 
+ 
+- O perito e o assistente podem atuar na fase investigatória e processual. 
+ 
+- O perito é funcionário público para fins penais (art. 327 do CP) e, portanto, responde pelos crimes previstos 
+nos artigos 312 a 326 do CP. Além disso, também responde pelo crime de falsa perícia previsto no art. 342 do 
+CP. Como o assistente técnico não é funcionário público, ele não responde por falsa perícia. 
+ 
+MP/GO 2024 (FGV) - João, Delegado de Polícia, recebe denúncia anônima no sentido de que na Rua XYZ, 
+próximo ao número 123, haveria um grande depósito, contendo, em seu interior, centenas de discos clássicos 
+que consistem em reproduções totais de obras artísticas de profissional brasileiro consagrado pela crítica 
+especializada. Com efeito, após apurar a verossimilhança do alegado, a autoridade policial obtém, em juízo, 
+mandado de busca e apreensão, vindo a constatar, in loco, que as informações recebidas eram fidedignas. 
+Sobre a hipótese narrada, considerando as disposições do Código de Processo Penal e o entendimento do 
+Superior Tribunal de Justiça sobre o processo e julgamento dos crimes contra a propriedade imaterial, assinale 
+a afirmativa correta. 
+(A) A autoridade policial procederá à apreensão dos bens ilicitamente reproduzidos, em sua totalidade, 
+juntamente com os equipamentos, suportes e materiais que possibilitaram a sua existência, desde que sejam 
+bens cujo fabrico constitua fato ilícito. 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+(B) Ressalvada a possibilidade de se preservar o corpo de delito, o juiz poderá determinar, de ofício ou 
+mediante requerimento do Ministério Público ou do ofendido, a destruição dos bens apreendidos, desde que 
+não haja impugnação quanto à sua ilicitude. 
+(C) No caso de haver o crime deixado vestígio, a denúncia não será recebida se não for instruída com o exame 
+pericial dos objetos que constituam o corpo de delito, vedando-se a realização de perícia do produto 
+apreendido por amostragem. 
+(D) Na ocasião da apreensão será lavrado termo, assinado por três ou mais testemunhas, com a descrição de 
+todos os bens apreendidos e as informações sobre suas origens, o qual 
+deverá integrar o inquérito policial ou o processo. 
+(E) Após a apreensão, será realizada, por perito oficial, ou, na falta deste, por pessoa tecnicamente habilitada, 
+perícia sobre todos os bens apreendidos e elaborado o laudo que deverá integrar o inquérito policial ou o 
+processo. 
+GABARITO: E 
+ 
+(VUNESP – JUIZ SUBSTITUTO - TJ/SP- 2017) No que diz respeito ao exame de corpo de delito e às perícias em 
+geral, é correto afirmar que 
+(A) será facultada ao Ministério Público, ao assistente de acusação, ao ofendido, ao querelante e ao acusado 
+a indicação de assistente técnico, vedada, porém, a formulação de quesitos. 
+(B) é permitido às partes, durante o curso do processo, requerer a oitiva dos peritos para esclarecerem a 
+prova, desde que o mandado de intimação e as questões a serem esclarecidas sejam encaminhados com 
+antecedência mínima de 10 (dez) dias, podendo apresentar as respostas em laudo complementar. 
+(C) é nulo o exame realizado por um só perito, considerando-se impedido o que tiver funcionado, 
+anteriormente, na diligência de apreensão. 
+(D) o assistente técnico atuará a partir de sua admissão pelo juiz, sempre antes da conclusão dos exames e 
+elaboração do laudo pelo perito oficial, sendo as partes intimadas desta decisão. 
+Gabarito: B 
+ 
+Bloco 4 
+ 
+7. INTERROGATÓRIO JUDICIAL.  
+ 
+7.1. Conceito. 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+É o ato processual por meio do qual o juiz ouve o acusado sobre a sua pessoa e sobre a imputação que lhe é 
+feita. 
+ 
+A partir de2003, o juiz foi obrigado a perguntar sobre a pessoa, pois isso possibilita a avaliação das 
+circunstâncias judiciais do acusado. 
+✓ O juiz indaga o acusado sobre a imputação e sobre sua pessoa (para viabilizar a análise das 
+circunstâncias judiciais - art. 59 do CP). 
+ 
+CPP, art. 187: “O interrogatório será constituído de duas partes: sobre a pessoa do acusado e sobre os fatos. 
+(Redação dada pela Lei nº 10.792, de 1º.12.2003) 
+§ 1º Na primeira parte o interrogando será perguntado sobre a residência, meios de vida ou profissão, 
+oportunidades sociais, lugar onde exerce a sua atividade, vida pregressa, notadamente se foi preso ou 
+processado alguma vez e, em caso afirmativo, qual o juízo do processo, se houve suspensão condicional ou 
+condenação, qual a pena imposta, se a cumpriu e outros dados familiares e sociais. (Incluído pela Lei nº 10.792, 
+de 1º.12.2003) 
+§ 2º Na segunda parte será perguntado sobre: (Incluído pela Lei nº 10.792, de 1º.12.2003) 
+I - ser verdadeira a acusação que lhe é feita; (Incluído pela Lei nº 10.792, de 1º.12.2003) 
+II - não sendo verdadeira a acusação, se tem algum motivo particular a que atribuí-la, se conhece a pessoa ou 
+pessoas a quem deva ser imputada a prática do crime, e quais sejam, e se com elas esteve antes da prática da 
+infração ou depois dela; (Incluído pela Lei nº 10.792, de 1º.12.2003) 
+III - onde estava ao tempo em que foi cometida a infração e se teve notícia desta; (Incluído pela Lei nº 10.792, 
+de 1º.12.2003) 
+IV - as provas já apuradas; (Incluído pela Lei nº 10.792, de 1º.12.2003) 
+V - se conhece as vítimas e testemunhas já inquiridas ou por inquirir, e desde quando, e se tem o que alegar 
+contra elas; (Incluído pela Lei nº 10.792, de 1º.12.2003) 
+VI - se conhece o instrumento com que foi praticada a infração, ou qualquer objeto que com esta se relacione 
+e tenha sido apreendido; (Incluído pela Lei nº 10.792, de 1º.12.2003) 
+VII - todos os demais fatos e pormenores que conduzam à elucidação dos antecedentes e circunstâncias da 
+infração; (Incluído pela Lei nº 10.792, de 1º.12.2003) 
+VIII - se tem algo mais a alegar em sua defesa.” (Incluído pela Lei nº 10.792, de 1º.12.2003) 
+ 
+Obs.1: Informações acerca da existência de filhos. 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+O juiz deve coletar informações acerca da existência de filhos do acusado para fins de substituição da prisão 
+cautelar por prisão domiciliar. 
+ 
+CPP, art. 185, §10: “Do interrogatório deverá constar a informação sobre a existência de filhos, respectivas 
+idades e se possuem alguma deficiência e o nome e o contato de eventual responsável pelos cuidados dos 
+filhos, indicado pela pessoa presa.” 
+ 
+CPP, art. 318: “Poderá o juiz substituir a prisão preventiva pela domiciliar quando o agente for:  
+(...) 
+V - mulher com filho de até 12 (doze) anos de idade incompletos; (Incluído pela Lei n. 13.257/16);  
+VI - homem, caso seja o único responsável pelos cuidados do filho de até 12 (doze) anos de idade incompletos.” 
+(Incluído pela Lei n. 13.257/16).  
+ 
+7.2. Natureza Jurídica do interrogatório judicial. 
+- 1ª corrente: o interrogatório judicial é meio de prova em razão de sua localização topográfica no CPP 
+(inserido logo após o dispositivo que trata do exame pericial, o que indica se tratar de meio de prova). 
+ 
+- 2ª corrente (majoritária): o interrogatório judicial é meio de defesa porque a ampla defesa se subdivide em: 
+- Defesa técnica;  
+- Autodefesa (inclui o direito que o acusado possui de ser ouvido pelo magistrado para tentar convencê-lo de 
+sua inocência). 
+ 
+7.3. Momento da Realização do Interrogatório Judicial no Procedimento Comum e no Procedimento no Júri. 
+- Antes de 2008: o interrogatório do acusado era realizado no início da instrução processual. 
+ 
+Obs.: O interrogatório do acusado como primeiro ato da audiência é prejudicial para sua defesa (é muito 
+melhor para o acusado ter uma ideia de todo o conjunto probatório antes de ser interrogado). 
+ 
+- Após 2008: o interrogatório do acusado passa a ser o último ato da audiência de instrução. 
+ 
+CPP, art. 400: “Na audiência de instrução e julgamento, a ser realizada no prazo máximo de 60 (sessenta) dias, 
+proceder-se-á à tomada de declarações do ofendido, à inquirição das testemunhas arroladas pela acusação e 
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+pela defesa, nesta ordem, ressalvado o disposto no art. 222 deste Código, bem como aos esclarecimentos dos 
+peritos, às acareações e ao reconhecimento de pessoas e coisas, interrogando-se, em seguida, o acusado. 
+(Redação dada pela Lei nº 11.719, de 2008). 
+§ 1º As provas serão produzidas numa só audiência, podendo o juiz indeferir as consideradas irrelevantes, 
+impertinentes ou protelatórias. (Incluído pela Lei nº 11.719, de 2008). 
+§ 2º Os esclarecimentos dos peritos dependerão de prévio requerimento das partes”. (Incluído pela Lei nº 
+11.719, de 2008). 
+ 
+Cuidado: a alteração da ordem de oitiva do acusado na audiência foi realizada apenas no CPP. Dessa forma, 
+não houve alteração da ordem de oitiva das legislações especiais. Assim, existem alguns procedimentos 
+especiais que dispõem que o interrogatório do acusado é o primeiro ato da instrução processual: 
+- Lei de Drogas. 
+- CPPM. 
+- Procedimento originário dos tribunais. 
+ 
+Contudo, o STF entendeu que o interrogatório do acusado deve ser o último ato da audiência de instrução, 
+ainda que exista previsão em sentido contrário na legislação especial. 
+ 
+“STF decide que interrogatório ao final da instrução criminal se aplica a processos militares: por maioria de 
+votos, o Plenário do Supremo Tribunal Federal (STF) decidiu que se aplica ao processo penal militar a exigência 
+de realização do interrogatório do réu ao final da instrução criminal, conforme previsto no artigo 400 do 
+Código de Processo Penal (CPP). Na sessão desta quinta-feira (3), os ministros negaram o pedido no caso 
+concreto – Habeas Corpus (HC) 127900 – tendo em vista o princípio da segurança jurídica. 
+No entanto, fixaram a orientação no sentido de que, a partir da publicação da ata do julgamento, seja aplicável 
+a regra do CPP às instruções não encerradas nos processos de natureza penal militar e eleitoral e a todos os 
+procedimentos penais regidos por legislação especial.” 
+ 
+✓ A decisão acima se aplica à Lei de Drogas, ao CPPM e à Lei 8.038/90. 
+ 
+Obs. 1: expedição de carta precatória para a oitiva de testemunhas e (im) possibilidade de inversão da 
+ordem de realização do interrogatório judicial. 
+
+ 
+ 
+20 
+www.g7juridico.com.br 
+O art. 222 do CPP trata da expedição de carta precatória para oitiva de testemunhas. Em razão da exceção 
+prevista no art. 400 do CPP, é possível que uma testemunha de defesa seja ouvida antes das testemunhas de 
+acusação. O interrogatório do acusado, entretanto, não pode ser realizado antes do retorno de precatória 
+expedida para oitiva de testemunhas.  
+ 
+CPP 
+Art. 222. “A testemunha que morar fora da jurisdição do juiz será inquirida pelo juiz do lugar de sua 
+residência, expedindo-se para esse fim, carta precatória, com prazo razoável, intimadas as partes. 
+§1º A expedição da precatória não suspenderá a instrução criminal. 
+§2º Findo o prazo marcado, poderá realizar-se o julgamento, mas, a todo tempo, a precatória, uma vez 
+devolvida, será juntada aos autos. 
+§3º Na hipótese prevista no caput deste artigo, a oitiva de testemunha poderá ser realizada por meio de 
+videoconferência ou outro recurso tecnológico de transmissão de sons e imagens em tempo real, permitida a 
+presença do defensor e podendo ser realizada, inclusive, durante a realização da audiência de instrução e 
+julgamento. (Incluído pela Lei n. 11.900, de 2009).” 
+ 
+Tese de Recurso Especial Repetitivo no tema n. 1.114: “O interrogatório do réu é o último ato da instrução 
+criminal. A inversão da ordem prevista no art. 400 do CPP tangencia somente à oitiva das testemunhas e não 
+ao interrogatório. O eventual reconhecimento da nulidade se sujeita à preclusão, na forma do art. 571, I e II, 
+do CPP, e à demonstração do prejuízo para o réu”. Paradigma: STJ, 3ª Seção, REsp 1.933.759/PR, REsp 
+1.946.472/PR, Rel. Min. Messod Azulay Neto, j. 13.09.2023. No mesmo contexto: STJ, 5ª Turma, RHC 
+115.858/MG, Rel. Min. Reynaldo Soares da Fonseca, j. 18.05.2021, DJe 24.05.2021. 
+ 
+7.4. Condução Coercitiva 
+O tema é tratado no Manual de Processo Penal do professor Renato Brasileiro entre as páginas 1135 a 1138. 
+ 
+Obs. 1: Pessoas que podem ser objeto de condução coercitiva: 
+- Ofendido; 
+- Testemunha; 
+- Acusado; e 
+- Perito. 
+ 
+
+ 
+ 
+21 
+www.g7juridico.com.br 
+CPP, art. 201: “Sempre que possível, o ofendido será qualificado e perguntado sobre as circunstâncias da 
+infração, quem seja ou presuma ser o seu autor, as provas que possa indicar, tomando-se por termo as suas 
+declarações. (Redação dada pela Lei n. 11.690/08) 
+§1º Se, intimado para esse fim, deixar de comparecer sem motivo justo, o ofendido poderá ser conduzido à 
+presença da autoridade. (...)” 
+ 
+✓ A condução coercitiva é uma cautelar diversa da prisão, por meio da qual o indivíduo é privado 
+momentaneamente de sua liberdade de locomoção. 
+ 
+CPP, art. 218: “Se, regularmente intimada, a testemunha deixar de comparecer sem motivo justificado, o juiz 
+poderá requisitar à autoridade policial a sua apresentação ou determinar seja conduzida por oficial de justiça, 
+que poderá solicitar o auxílio da força pública.” 
+ 
+CPP, art. 260: “Se o acusado não atender à intimação para o interrogatório, reconhecimento ou qualquer outro 
+ato que, sem ele, não possa ser realizado, a autoridade poderá mandar conduzi-lo à sua presença. 
+Parágrafo único.  O mandado conterá, além da ordem de condução, os requisitos mencionados no art. 352, 
+no que Ihe for aplicável. 
+ 
+CPP, art. 278: “No caso de não-comparecimento do perito, sem justa causa, a autoridade poderá determinar 
+a sua condução.” 
+ 
+Bloco 5 
+ 
+Obs. 2: atenção para o art. 313, §1º, do CPP 
+CPP, art. 313: “Nos termos do art. 312 deste Código, será admitida a decretação da prisão preventiva: 
+(...) 
+§1º Também será admitida a prisão preventiva quando houver dúvida sobre a identidade civil da pessoa ou 
+quando esta não fornecer elementos suficientes para esclarecê-la, devendo o preso ser colocado 
+imediatamente em liberdade após a identificação, salvo se outra hipótese recomendar a manutenção da 
+medida. (Redação dada pela Lei n. 13.964/19)” 
+ 
+
+ 
+ 
+22 
+www.g7juridico.com.br 
+Tradicionalmente, o art. 313, §1º do CPP é estudado e apontado como uma espécie de prisão preventiva. Na 
+opinião do professor, apesar do dispositivo mencionar prisão preventiva, trata-se, na verdade, de espécie de 
+condução coercitiva para fins de identificação criminal, inexistindo inconstitucionalidade por não estar 
+acobertado pelo princípio do nemo tenetur se detegere. 
+ 
+Obs. 3: autoridade dotada de competência para expedir mandados de condução coercitiva 
+- 1ª corrente: o juiz ou autoridade policial -  há um precedente do STF (HC 107.644) no sentido de que uma 
+autoridade policial (delegado) pode determinar a condução coercitiva. 
+ 
+STF: “(...) CONDUÇÃO DO INVESTIGADO À AUTORIDADE POLICIAL PARA ESCLARECIMENTOS. POSSIBILIDADE. 
+INTELIGÊNCIA DO ART. 144, § 4º, DA CONSTITUIÇÃO FEDERAL E DO ART. 6º DO CPP. DESNECESSIDADE DE 
+MANDADO DE PRISÃO OU DE ESTADO DE FLAGRÂNCIA. (...) A própria Constituição Federal assegura, em seu 
+art. 144, § 4º, às polícias civis, dirigidas por delegados de polícia de carreira, as funções de polícia judiciária e 
+a apuração de infrações penais. O art. 6º do Código de Processo Penal, por sua vez, estabelece as providências 
+que devem ser tomadas pela autoridade policial quando tiver conhecimento da ocorrência de um delito, todas 
+dispostas nos incisos II a VI. Legitimidade dos agentes policiais, sob o comando da autoridade policial 
+competente (art. 4º do CPP), para tomar todas as providências necessárias à elucidação de um delito, 
+incluindo-se aí a condução de pessoas para prestar esclarecimentos, resguardadas as garantias legais e 
+constitucionais dos conduzidos. (...)”. (STF, 1ª Turma, HC 107.644, Rel. Min. Ricardo Lewandowski, j. 
+06.09.2011, DJ 18.10.2011).  
+ 
+- 2ª corrente (melhor orientação): apenas o magistrado pode determinar a condução coercitiva – o delegado 
+não pode restringir a liberdade de locomoção quando não existe flagrante delito ou autorização judicial prévia. 
+ 
+Obs.4: condução coercitiva e princípio do nemo tenetur se detegere 
+O STF entende que a condução coercitiva é válida, desde que determinada para ato não acobertado pelo 
+princípio do nemo tenetur se deteger. 
+ 
+ 
+CPP, art. 260: “Se o acusado não atender à intimação para o interrogatório, reconhecimento ou qualquer outro 
+ato que, sem ele, não possa ser realizado, a autoridade poderá mandar conduzi-lo à sua presença. 
+
+ 
+ 
+23 
+www.g7juridico.com.br 
+Parágrafo único.  O mandado conterá, além da ordem de condução, os requisitos mencionados no art. 352, 
+no que Ihe for aplicável.” 
+ 
+“Por maioria, o Plenário do STF julgou procedente o pedido formulado nas ADPF’s 395/DF e 444/DF para 
+declarar a não recepção da expressão “para o interrogatório” constante do art. 260 do CPP, e a 
+incompatibilidade com a Constituição Federal da condução coercitiva de investigados ou de réus para 
+interrogatório, sob pena de responsabilidade disciplinar, civil e penal do agente ou da autoridade e de ilicitude 
+das provas obtidas, sem prejuízo da responsabilidade civil do Estado. O Tribunal destacou que a decisão não 
+teria o condão de desconstituir interrogatórios realizados até a data do referido julgamento, ainda que os 
+interrogados tivessem sido coercitivamente conduzidos para o referido ato processual. Esclareceu, ademais, 
+que a condução coercitiva objeto da decisão seria tão somente àquela destinada à condução de investigados 
+e acusados à presença da autoridade policial ou judicial para serem interrogados, é dizer, não foi analisada a 
+condução de outras pessoas como testemunhas, ou mesmo de investigados ou acusados para atos diversos 
+do interrogatório, não abrangidos pelo princípio que veda a autoincriminação, como, por exemplo, aquela 
+decretada pela autoridade judiciária quando houver dúvida sobre a identidade civil do imputado (CPP, art. 
+313, §1º), ou aquela determinada para fins de qualificação do acusado, já que esta primeira parte do 
+interrogatório não está abrangida pelo direito ao silêncio. (STF, Pleno, ADPF 395/DF e ADPF 444/DF, Rel. Min. 
+Gilmar Mendes, j. 14/06/2018).” 
+ 
+Exemplo: não é possível a determinação de condução coercitiva para realização de interrogatório e 
+reconstituição de crime; a condução coercitiva pode ser determinada para identificação criminal e 
+reconhecimento de pessoas e coisas.  
+ 
+Obs. 5: condução coercitiva e abuso de autoridade; 
+A lei de abuso de autoridade trata de crime relacionado a prisão coercitiva: 
+ 
+Lei n. 13.869/19 
+Art. 10. “Decretar a condução coercitiva de testemunha ou investigado manifestamente descabida ou sem 
+prévia intimação de comparecimento ao juízo: 
+Pena – detenção, de 1 (um) a 4 (quatro) anos, e multa.” 
+MP-SP 2025 - Assinale a alternativa correta a respeito das provas no processo penal. 
+
+ 
+ 
+24 
+www.g7juridico.com.br 
+(A) Os prints de WhatsApp somente terão valor probatório se forem autenticados por ata notarial ou por 
+perícia em um dos aparelhos usados para transmissão ou recepção das mensagens, ou se forem validados por 
+plataforma que atenda aos padrões e princípios de coleta e preservação da cadeia de custódia de provas 
+digitais, com base nas recomendações forenses aderentes à ISO 27037:2013 (Diretrizes para identificação, 
+coleta, aquisição e preservação de evidência digital). 
+(B) A serendipidade (encontro fortuito de provas) não é admitida no ordenamento jurídico, por caracterizar a 
+hipótese de fishing expedition (pescaria probatória), prática que viola as garantias constitucionais da 
+intimidade e da privacidade. 
+(C) É pacífico no Superior Tribunal de Justiça o entendimento de que o fato de o agente mentir acerca da 
+ocorrência delituosa constitui violação à lealdade e boa-fé processual, podendo servir como circunstância 
+judicial desfavorável na fixação da pena (personalidade ou conduta social). 
+(D) O Supremo Tribunal Federal proclamou que não foi recepcionada a expressão “para o interrogatório” 
+constante do artigo 260 do Código de Processo Penal, e declarou a inconstitucionalidade da condução 
+coercitiva de investigados ou de réus para interrogatório policial ou judicial. Tal decisão, porém, não abrange 
+a condução coercitiva do investigado ou acusado para atos que dependam da sua presença, como a 
+identificação criminal. 
+(E) O depoimento especial de crianças ou adolescentes vítimas ou testemunhas de violência não pode ser 
+realizado perante a autoridade policial, pois a lei exige a observância do rito específico para a produção 
+antecipada de prova judicial. Assim, cabe à autoridade policial determinar a realização de escuta especializada 
+e, caso considere necessário o depoimento especial, representar ao Ministério Público para que este proponha 
+a ação cautelar de antecipação de prova. 
+Gabarito: D 
+ 
+7.5. Ausência do interrogatório 
+A realização do interrogatório é obrigatória (sob pena de nulidade absoluta). Contudo, o acusado, 
+devidamente intimado, pode optar por não ser ouvido. 
+ 
+✓ Não há nulidade se o acusado é intimado e deixa de comparecer porque, nesse caso, ele renuncia ao 
+seu direito de defesa.  
+ 
+7.5.1. Não realização de interrogatório por videoconferência de acusado foragido. 
+
+ 
+ 
+25 
+www.g7juridico.com.br 
+Neste caso, há um mandado de prisão expedido contra a pessoa. Entretanto, no dia da audiência, o defensor 
+pede um link para que a participação seja virtual. Neste caso, há duas correntes: 
+1ª corrente – A Segunda turma do STF entende que deve ser disponibilizado o link (HC 233.191) 
+2ª corrente – O acusado  optou por não exercer a autodefesa (STJ e Primeira Turma do STF). 
+ 
+7.6. Características do Interrogatório judicial. 
+a) Ato personalíssimo: deve ser exercido pessoalmente pelo acusado – exceção: pessoa jurídica (ouvida na 
+pessoa de seu representante legal). 
+ 
+b) Ato contraditório:  
+• 
+Antes da Lei 10.792/2003: o interrogatório era ato privativo do juiz - a presença de advogado era 
+dispensada (apenas o juiz realizava perguntas); 
+ 
+• 
+Depois da Lei 10.792/2003: a presença de advogado e do membro do MP no interrogatório passa a 
+ser obrigatória; passa a ser possível a realização de perguntas pelas partes (direito ao contraditório).  
+ 
+CPP, art. 188: “Após proceder ao interrogatório, o juiz indagará das partes se restou algum fato para ser 
+esclarecido, formulando as perguntas correspondentes se o entender pertinente e relevante.” (Redação dada 
+pela Lei n. 10.792, de 1º.12.2003) 
+ 
+c) Assistido tecnicamente 
+A presença de defensor passou a ser obrigatória com o advento da Lei 10.792/2003. Além disso, passou a ser 
+direito do acusado a entrevista prévia com seu defensor. 
+ 
+STF: “(...) A exigência de defesa técnica para observância do devido processo legal impõe a presença do 
+profissional da advocacia na audiência de interrogatório do acusado. Não bastasse o disposto no artigo 261 
+do Código de Processo Penal, a Lei nº 10.792/2003 apenas explicitou a formalidade de cunho nitidamente 
+constitucional - artigo 5º, inciso LV, da Carta Federal”. (STF, 1ª Turma, RE 459.518/RS, Rel. Min. Marco Aurélio, 
+DJ 018 31/01/2008). 
+ 
+Obs. 1: Pluralidade de acusados e direito de reperguntas pelos demais defensores;  
+Existindo pluralidade de acusados e defensores, as perguntas deverão ser feitas por todos os defensores. 
+
+ 
+ 
+26 
+www.g7juridico.com.br 
+ 
+STF: “(...) Assiste, a cada um dos litisconsortes penais passivos, o direito - fundado em cláusulas constitucionais 
+(CF, art. 5º, incisos LIV e LV) - de formular reperguntas aos demais co-réus, que, no entanto, não estão 
+obrigados a respondê-las, em face da prerrogativa contra a auto-incriminação, de que também são titulares. 
+O desrespeito a essa franquia individual do réu, resultante da arbitrária recusa em lhe permitir a formulação 
+de reperguntas, qualifica-se como causa geradora de nulidade processual absoluta, por implicar grave 
+transgressão ao estatuto constitucional do direito de defesa. Doutrina. Precedente do STF”. (STF, 2ª Turma, 
+HC 94.016/SP, Rel. Min. Celso de Mello, DJe 038 26/02/2009). 
+ 
+Obs. 2: (Des) necessidade da presença de defensor por ocasião da realização do interrogatório na fase 
+investigatória. 
+A presença do defensor é obrigatória no interrogatório judicial. Contudo, o professor afirma inexistir 
+obrigatoriedade em relação ao interrogatório policial. 
+ 
+Ainda que o art. 15, §único da Lei 13.869/2019 prescreva crime de abuso de autoridade no caso em que o 
+interrogatório policial é realizado sem a presença do advogado, o Código de Processo Penal não foi alterado 
+para prever essa obrigatoriedade. 
+ 
+Lei n. 13.869/19, art. 15: “Pena – detenção, de 1 a 4 anos, e multa. 
+Parágrafo único. Incorre na mesma pena quem prossegue com o interrogatório: 
+(...) 
+II – de pessoa que tenha optado por ser assistida por advogado ou defensor público, sem a presença de seu 
+patrono.  
+ 
+CPP 
+Art. 6º. “Logo que tiver conhecimento da prática da infração penal, a autoridade policial deverá: 
+(...) 
+V – ouvir o indiciado, com observância, no que for aplicável, do disposto no Capítulo III do Título VII deste 
+Livro, devendo o respectivo termo ser assinado por duas testemunhas que lhe tenham ouvido a leitura;” 
+ 
+d) Ato público 
+A regra é que os atos processuais sejam realizados com publicidade. 
+
+ 
+ 
+27 
+www.g7juridico.com.br 
+ 
+Local da realização do interrogatório 
+CPP, art. 185, § 1o: “O interrogatório do réu preso será realizado, em sala própria, no estabelecimento em que 
+estiver recolhido, desde que estejam garantidas a segurança do juiz, do membro do Ministério Público e dos 
+auxiliares bem como a presença do defensor e a publicidade do ato.” 
+ 
+Em relação ao réu preso, a publicidade é restrita e a ordem preferencial é que o interrogatório seja feito no 
+próprio estabelecimento prisional. Por inexistir segurança, geralmente o acusado é conduzido até o fórum ou 
+o ato é realizado por videoconferência. 
+ 
+e) Ato oral: 
+Em regra, o interrogatório é feito de forma oral. 
+ 
+Em relação ao indivíduo surdo-mudo, o procedimento a ser adotado possui previsão no art. 192 do CPP: 
+CPP, art. 192: “O interrogatório do mudo, do surdo ou do surdo-mudo será feito pela forma seguinte: 
+I - ao surdo serão apresentadas por escrito as perguntas, que ele responderá oralmente;  
+II - ao mudo as perguntas serão feitas oralmente, respondendo-as por escrito;  
+III - ao surdo-mudo as perguntas serão formuladas por escrito e do mesmo modo dará as respostas.  
+Parágrafo único. Caso o interrogando não saiba ler ou escrever, intervirá no ato, como intérprete e sob 
+compromisso, pessoa habilitada a entendê-lo.” 
+ 
+(MPE- PROMOTOR DE JUSTIÇA –MP/SC – 2016) ANALISE OS ENUNCIADOS DAS QUESTÕES ABAIXO E ASSINALE 
+“VERDADEIRO” – (V) OU “FALSO” – (F) 
+ ( ) De acordo com o Código de Processo Penal, o interrogatório do mudo, do surdo ou do surdo-mudo será 
+feito pela forma seguinte: ao surdo serão apresentadas por escrito as perguntas, que ele responderá 
+oralmente; ao mudo as perguntas serão feitas oralmente, respondendo-as por escrito; ao surdo-mudo as 
+perguntas serão formuladas por escrito e do mesmo modo dará as respostas; caso o interrogando não saiba 
+ler ou escrever, intervirá no ato, como intérprete e sob compromisso, pessoa habilitada a entendê-lo. 
+Gabarito: VERDADEIRO 
+ 
+f) Ato individual 
+Caso exista mais de um acusado, eles serão interrogados separadamente. 
+
+ 
+ 
+28 
+www.g7juridico.com.br 
+ 
+CPP, art. 191: “Havendo mais de um acusado, serão interrogados separadamente.” 
+ 
+STF: “(...) Possibilidade de os interrogatórios de corréus serem realizados separadamente, em cumprimento 
+ao que dispõe o art. 191 do Código de Processo Penal. Precedente. O fato de o paciente advogar em causa 
+própria não é suficiente para afastar essa regra, pois, além de inexistir razão jurídica para haver essa distinção 
+entre acusados, a questão pode ser facilmente resolvida com a constituição de outro causídico para 
+acompanhar especificamente o interrogatório do corréu. Assim, e considerando que a postulação é para que 
+se renove o interrogatório com a presença do acusado na sala de audiências, não há falar em ilegalidade do 
+ato ou cerceamento de defesa. (...) Ordem denegada”. (STF, 2ª Turma, HC 101.021/SP, Rel. Min. Teori Zavascki, 
+j. 20/05/2014). 
+ 
+g) Ato protegido pelo direito ao silêncio 
+O direito ao silêncio é garantido ao acusado. 
+ 
+CPP, art. 186: “Depois de devidamente qualificado e cientificado do inteiro teor da acusação, o acusado será 
+informado pelo juiz, antes de indicar o interrogatório, do seu direito de permanecer calado e de não responder 
+perguntas que lhe forem formuladas. (Redação dada pela Lei n. 10.792/03) 
+Parágrafo único. O silêncio, que não importará confissão, não poderá ser interpretado em prejuízo da defesa. 
+(Incluído pela Lei n. 10.792/03)” 
+ 
+CPP, art. 198: “O silêncio do acusado não importará confissão, mas poderá constituir elemento para a 
+formação do convencimento do juiz.” 
+ 
+A doutrina entende que a parte final do art. 198 do CPP (“mas poderá constituir elemento para a formação do 
+convencimento do juiz”) não foi recepcionada pela CF/1988, já que não é possível admitir que o exercício de 
+um direito seja utilizado em desfavor do acusado. 
+ 
+Obs. 1: atenção para o dever legal de interrupção imediata do interrogatório quando o imputado optar pelo 
+exercício do direito ao silêncio. 
+
+ 
+ 
+29 
+www.g7juridico.com.br 
+O interrogatório deve ser interrompido quando o acusado opta por permanecer em silêncio. O art. 15, §único 
+da Lei 13.869/2019, tipifica como crime a conduta de prosseguir com o interrogatório de investigado que opta 
+por permanecer em silêncio. 
+ 
+Lei n. 13.869/19, art. 15: “Constranger a depor, sob ameaça de prisão, pessoa que, em razão de função, 
+ministério, ofício ou profissão, deva guardar segredo ou resguardar sigilo: 
+Pena - detenção, de 1 (um) a 4 (quatro) anos, e multa. 
+Parágrafo único.  Incorre na mesma pena quem prossegue com o interrogatório: 
+I - de pessoa que tenha decidido exercer o direito ao silêncio; ou 
+II - de pessoa que tenha optado por ser assistida por advogado ou defensor público, sem a presença de seu 
+patrono.” 
+ 
+ 
+Obs. 2: (Im) possibilidade de encerramento do interrogatório judicial de acusado que se nega a responder 
+aos questionamentos do juiz antes de oportunizar as indagações pela defesa. 
+ 
+O acusado pode exercer o direito ao silêncio de forma total ou parcial. 
+Exemplo: o acusado pode optar por responder apenas as perguntas do seu advogado. 
+ 
+STJ: “(...) É ilegal o encerramento do interrogatório do paciente que se nega a responder aos questionamentos 
+do juiz instrutor antes de oportunizar as indagações pela defesa. (...) Não há nenhuma previsão legal que 
+determine o encerramento do interrogatório sem possibilidade de indagações pela defesa após a declaração 
+da opção do exercício do direito ao silêncio seletivo pelo acusado. Na verdade, o art. 186 do CPP prevê que, 
+depois de devidamente qualificado e cientificado do inteiro teor da acusação, o acusado será informado pelo 
+juiz, antes de iniciar o interrogatório, do seu direito de permanecer calado e de não responder perguntas que 
+
+ 
+ 
+30 
+www.g7juridico.com.br 
+lhe forem formuladas. A letra da lei é clara ao dizer que serão formuladas perguntas, às quais o réu pode ou 
+não responder. Significa que o interrogatório, como meio de defesa, permite a possibilidade de responder a 
+todas, nenhuma ou a algumas perguntas direcionadas ao acusado, que tem direito de poder escolher a 
+estratégia que melhor lhe aprouver. (STJ, 6ª Turma, HC 703.978-SC, Rel. Min. Olindo Menezes – 
+Desembargador convocado do TRF 1ª Região –, j. 05.04.2022, DJe 07.04.2022, Informativo n. 732 do STJ, de 
+11 de abril de 2022).  
+ 
+7.7. Interrogatório por videoconferência 
+O interrogatório por videoconferência surge com a Lei 11.819/2005 do Estado de São Paulo.  
+ 
+No julgamento do HC 90.900, o STF reconheceu a inconstitucionalidade formal da lei paulista, por ser de 
+competência da União legislar sobre direito processual penal.  
+ 
+Diante disso, o Congresso Nacional editou a Lei 11.900/09 para alterar o CPP e viabilizar a realização do 
+interrogatório por videoconferência. 
+ 
+STF: “(...) Interrogatório do réu. Videoconferência. Lei nº 11.819/05 do Estado de São Paulo. 
+Inconstitucionalidade formal. Competência exclusiva da União para legislar sobre matéria processual. Art. 22, 
+I, da Constituição Federal. A Lei nº 11.819/05 do Estado de São Paulo viola, flagrantemente, a disciplina do art. 
+22, inciso I, da Constituição da República, que prevê a competência exclusiva da União para legislar sobre 
+matéria processual. Habeas corpus concedido”. (STF, Tribunal Pleno, HC 90.900/SP, Rel. Min. Menezes Direito, 
+DJe 200 22/10/2009). 
+ 
+STJ: “(...) Na linha da jurisprudência deste Superior Tribunal de Justiça, é nulo o ato do interrogatório realizado 
+pelo sistema de videoconferência antes da vigência da Lei 11.900/2009. Precedente. Anulado o processo, 
+desde o ato do interrogatório, inclusive, resulta manifesto o excesso de prazo da prisão, efetivada há quase 3 
+(três) anos. Habeas corpus conhecido em parte, com a concessão parcial da ordem”. (STJ, 6ª Turma, HC 
+128.600/SP, Rel. Min. Celso Limongi, j. 18/02/2010, DJe 01/03/2010). 
+ 
+CPP, art. 185, § 2º: “Excepcionalmente, o juiz, por decisão fundamentada, de ofício ou a requerimento das 
+partes, poderá realizar o interrogatório do réu preso por sistema de videoconferência ou outro recurso 
+
+ 
+ 
+31 
+www.g7juridico.com.br 
+tecnológico de transmissão de sons e imagens em tempo real, desde que a medida seja necessária para 
+atender a uma das seguintes finalidades: (Redação dada pela Lei nº 11.900, de 2009) 
+I - prevenir risco à segurança pública, quando exista fundada suspeita de que o preso integre organização 
+criminosa ou de que, por outra razão, possa fugir durante o deslocamento; (Incluído pela Lei nº 11.900, de 
+2009) 
+II - viabilizar a participação do réu no referido ato processual, quando haja relevante dificuldade para seu 
+comparecimento em juízo, por enfermidade ou outra circunstância pessoal; (Incluído pela Lei nº 11.900, de 
+2009) 
+III - impedir a influência do réu no ânimo de testemunha ou da vítima, desde que não seja possível colher o 
+depoimento destas por videoconferência, nos termos do art. 217 deste Código; (Incluído pela Lei nº 11.900, 
+de 2009) 
+IV - responder à gravíssima questão de ordem pública”. (Incluído pela Lei nº 11.900, de 2009) 
+ 
+• 
+O interrogatório por videoconferência é medida excepcional. 
+• 
+O §2º do art. 185 do CPP lista os casos em que o interrogatório do acusado pode ser realizado por 
+videoconferência. 
+• 
+Na pandemia, os interrogatórios por videoconferência foram realizados com fundamento no art. 185, 
+§2º, IV, do CPP. 
+ 
+Obs. 1: atenção para o regime disciplinar diferenciado;  
+Atualmente, a realização de videoconferência é obrigatória no regime disciplinar diferenciado diante da 
+alteração realizada pelo Pacote Anticrime. 
+ 
+LEP 
+Art. 52. “A prática de fato previsto como crime doloso constitui falta grave e, quando ocasionar subversão da 
+ordem ou disciplina internas, sujeitará o preso provisório, ou condenado, nacional ou estrangeiro, sem 
+prejuízo da sanção penal, ao regime disciplinar diferenciado, com as seguintes características: (Redação dada 
+pela Lei n. 13.964/19) 
+(...) 
+VII – participação em audiências judiciais preferencialmente por videoconferência, garantindo-se a 
+participação do defensor no mesmo ambiente do preso.” (Incluído pela Lei n. 13.964/19) 
+ 
+
+ 
+ 
+32 
+www.g7juridico.com.br 
+Obs. 1: (In) constitucionalidade da realização do interrogatório por videoconferência e Síndrome de “Maria 
+Bethânia”; 
+Música Olhos nos Olhos: “olhos nos olhos, quero ver o que você diz”;  
+ 
+- 1ª corrente: a realização do interrogatório do acusado por videoconferência é inconstitucional. 
+- 2ª corrente (posição majoritária): não há inconstitucionalidade na realização do interrogatório do acusado 
+por videoconferência. 
+ 
+(MPE- PROMOTOR DE JUSTIÇA –MP/SC – 2016) ANALISE OS ENUNCIADOS DAS QUESTÕES ABAIXO E ASSINALE 
+“VERDADEIRO” – (V) OU “FALSO” – (F) 
+ ( ) De acordo com o Código de Processo Penal, excepcionalmente, o juiz, por decisão fundamentada, de ofício 
+ou a requerimento das partes, poderá realizar o interrogatório do réu preso por sistema de videoconferência 
+ou outro recurso tecnológico de transmissão de sons e imagens em tempo real, desde que a medida seja 
+necessária para atender a uma das seguintes finalidades: viabilizar a participação do réu no referido ato 
+processual, quando haja relevante dificuldade para seu comparecimento em juízo, por enfermidade ou outra 
+circunstância pessoal; impedir a influência do réu no ânimo de testemunha ou da vítima, desde que não seja 
+possível colher o depoimento destas por videoconferência, nos termos do artigo 217 do Código de Processo 
+Penal; e responder à gravíssima questão de ordem pública. 
+Gabarito: VERDADEIRO 
+ 
+(CESPE – JUIZ SUBSTITUTO - TJ/PR- 2017) .  Considerando os princípios que norteiam o interrogatório do 
+acusado e os requisitos para a realização desse ato, assinale a opção correta. 
+(A) É válido o interrogatório do acusado que dispensa a presença do advogado e permanece em silêncio, pois, 
+se o silêncio não puder ser interpretado contra a defesa, não haverá prejuízo, considerando-se o princípio pas 
+de nullité sans grief. 
+(B) Se o interrogado não souber escrever, não puder ou não quiser assinar, o juiz nomeará curador e este, 
+após a leitura do interrogatório, assinará o termo. 
+(C) Por não contar com as garantias constitucionais da ampla defesa e do contraditório, a confissão 
+extrajudicial, ainda que indireta, não é admitida como meio de prova. 
+(D)O exercício do direito ao silêncio não gera presunção de culpabilidade para o acusado, tampouco pode ser 
+interpretado em prejuízo da defesa. 
+Gabarito:  D 
+
+ 
+ 
+33 
+www.g7juridico.com.br 
+ 
+(TRF – 4ª REGIÃO – JUIZ FEDERAL SUBSTITUTO- 2016) Assinale a alternativa correta.  
+(a) De acordo com o Código de Processo Penal, poderá o juiz, de ofício ou a requerimento das partes, proferir 
+decisão fundamentada determinando que, em caráter excepcional, o interrogatório do réu preso seja feito 
+por sistema de videoconferência ou por outro recurso tecnológico de transmissão de sons e imagens em 
+tempo real, desde que tal medida seja necessária para atender a uma das finalidades especificamente 
+previstas no referido diploma legal.  
+(b) Na audiência criminal, as perguntas às testemunhas são feitas diretamente pela acusação e pela defesa e, 
+por força do princípio acusatório, o juiz não pode complementar a inquirição. 
+(c) Em nosso sistema processual penal, que segue o sistema acusatório puro, não pode o juiz determinar de 
+ofício a produção de quaisquer provas.  
+(d) Prevalece no Supremo Tribunal Federal e no Superior Tribunal de Justiça o entendimento de que o princípio 
+da indivisibilidade da ação penal também se aplica às ações penais públicas.  
+(e) Da decisão do juiz singular que julgar procedente a exceção de suspeição, cabe recurso em sentido estrito; 
+da sentença que pronunciar o réu, cabe apelação. 
+Gabarito: A 
+ 

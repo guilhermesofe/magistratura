@@ -1,0 +1,578 @@
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+INTENSIVO I 
+DIREITO CIVIL 
+MÔNICA QUEIROZ 
+AULA 22 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+ 
+Bloco 1 
+TEMA: DOS CONTRATOS EM ESPÉCIE 
+ 
+COMPRA E VENDA 
+ 
+A professora informa que se trata do contrato mais utilizado no dia a dia. 
+ 
+O contrato de compra e venda é aquele por meio do qual uma das partes se compromete a transferir a 
+propriedade de algo para outrem, mediante o pagamento de uma remuneração, denominada “preço”. 
+ 
+CC, art. 481: “Pelo contrato de compra e venda, um dos contratantes se obriga a transferir o domínio de 
+certa coisa, e o outro, a pagar-lhe certo preço em dinheiro.” 
+ 
+Contrato translativo: gera no devedor a obrigação de transferir a propriedade do bem. 
+A propriedade de um bem é transferida a depender de ele ser bem móvel ou imóvel. 
+✓ Bem móvel: tradição (entrega da coisa). 
+✓ Bem imóvel: registro do título. 
+ 
+Elementos do contrato de compra e venda: 
+1. Partes 
+2. Coisa 
+
+ 
+2 
+www.g7juridico.com.br 
+3. Preço 
+ 
+1. Partes no contrato de compra e venda: 
+✓ Comprador e vendedor – Enquanto o vendedor se obriga a promover a transferência do bem, o 
+comprador se obriga a pagar o preço. 
+✓ Capacidade de fato – A pessoa que será compradora ou vendedora do bem precisa ter capacidade 
+de fato (aptidão para, sozinha, praticar o ato). 
+✓ Legitimação (art. 1.647, I, CC) – A depender do objeto do contrato de compra e venda, pode ser 
+necessária a legitimação.  
+Se a parte vai alienar ou gravar bem imóvel e é casada, em regra, dependerá de vênia conjugal 
+(legitimação). 
+ 
+CC, art. 1.647, I: “Ressalvado o disposto no art. 1.648, nenhum dos cônjuges pode, sem autorização do 
+outro, exceto no regime da separação absoluta: 
+I - alienar ou gravar de ônus real os bens imóveis;” 
+ 
+2. A coisa no contrato de compra e venda: 
+✓ Objeto lícito, possível, determinado ou determinável. 
+Objeto lícito é aquele que está de acordo com o ordenamento jurídico. Exemplo: um contrato de 
+compra e venda de cocaína não é válido. 
+Objeto possível é aquele que se refere à possibilidade material do objeto. Exemplo: compra e 
+venda de lotes na lua é algo impossível. 
+Objeto determinado ou determinável é aquele que é possível indicar. 
+✓ Alienável – Bem que pode ser transferido. 
+Alguns bens podem ter cláusula de inalienabilidade e, nesse caso, não é possível que ele seja 
+objeto de compra e venda. 
+✓ Atual ou futura. 
+ 
+CC, art. 483: “A compra e venda pode ter por objeto coisa atual ou futura. Neste caso, ficará sem efeito o 
+contrato se esta não vier a existir, salvo se a intenção das partes era de concluir contrato aleatório.” 
+ 
+3. O preço no contrato de compra e venda: 
+Não existe contrato de compra e venda sem o preço (pois isso seria doação). 
+ 
+
+ 
+3 
+www.g7juridico.com.br 
+CC, art. 315: “As dívidas em dinheiro deverão ser pagas no vencimento, em moeda corrente e pelo valor 
+nominal, salvo o disposto nos artigos subsequentes.” 
+ 
+✓ Princípio da pontualidade – as dívidas em dinheiro deverão ser pagas no vencimento. 
+✓ O Real é a moeda corrente. 
+✓ Princípio do nominalismo = valor nominal do Real. 
+ 
+CC, art. 316: “É lícito convencionar o aumento progressivo de prestações sucessivas.” 
+ 
+CC, art. 317: “Quando, por motivos imprevisíveis, sobrevier desproporção manifesta entre o valor da 
+prestação devida e o do momento de sua execução, poderá o juiz corrigi-lo, a pedido da parte, de modo 
+que assegure, quanto possível, o valor real da prestação. ” 
+ 
+Curso forçado da moeda nacional – Estando no Brasil, em regra, não é possível realizar negócios utilizando 
+moedas estrangeiras. Isso ocorre para a proteção da moeda e da soberania nacional. 
+ 
+CC, art. 318: “São nulas as convenções de pagamento em ouro ou em moeda estrangeira, bem como para 
+compensar a diferença entre o valor desta e o da moeda nacional, excetuados os casos previstos na 
+legislação especial.” 
+ 
+✓ A professora informa que, se uma lei especial autorizar, é possível, por exemplo, utilizar o outo 
+como moeda. 
+ 
+Regras importantes: 
+✓ A fixação do preço pode ser deixada ao arbítrio de um terceiro (art. 485, CC); 
+ 
+CC, Art. 485. A fixação do preço pode ser deixada ao arbítrio de terceiro, que os contratantes logo 
+designarem ou prometerem designar. Se o terceiro não aceitar a incumbência, ficará sem efeito o 
+contrato, salvo quando acordarem os contratantes designar outra pessoa. 
+ 
+✓ Nulo é o contrato de compra e venda, quando se deixa ao arbítrio exclusivo de uma das partes a 
+fixação do preço. (art. 489, CC). 
+ 
+
+ 
+4 
+www.g7juridico.com.br 
+✓ Não sendo a venda a crédito, o vendedor não é obrigado a entregar a coisa antes de receber o 
+preço. (art. 491, CC).  
+Em regra, portanto, primeiro paga-se o preço, depois a mercadoria é entregue. 
+ 
+C/c art. 476, CC: Nos contratos bilaterais, nenhum dos contratantes, antes de cumprida a sua obrigação, 
+pode exigir o implemento da do outro. 
+ 
+✓ A exceção do contrato não cumprido (defesa) está disposta no art. 476 do CC. 
+ 
+Bloco 2 
+ 
+Não confundir preço com despesas do contrato: 
+Por vezes, em decorrência de um contrato de compra e venda, podem surgir outras despesas. Neste caso, 
+o encargo da obrigação dependerá do bem que está sendo negociado. 
+✓ Negociação de bem imóvel: se o imóvel valer mais de 30 salários-mínimos, haverá despesas com 
+a escritura pública. Além disso, há dessas com o registro – a cargo do comprador. 
+ 
+✓ Negociação de bem móvel: despesas com a tradição – a cargo do vendedor. 
+ 
+CC, art. 490: “Salvo cláusula em contrário, ficarão as despesas de escritura e registro a cargo do comprador, 
+e a cargo do vendedor as da tradição.” 
+ 
+Natureza jurídica da compra e venda: 
+• 
+Bilateral ou sinalagmático – Ambas as partes têm obrigações. O oposto de contrato bilateral é 
+contrato unilateral, em que apenas uma das partes possui obrigações. 
+Exemplo de contrato bilateral: o comprador tem a obrigação de pagar o preço e o vendedor tem 
+a obrigação de transferir a propriedade. 
+• 
+Comutativo (em regra), excepcionalmente aleatório – Contrato comutativo é aquele em que as 
+partes sabem o valor das prestações. Exemplo: contrato de compra e venda de um carro com 
+prestações definidas. 
+Excepcionalmente, o contrato de compra e venda pode ser aleatório. Exemplo: um contrato de 
+compra e venda de safras de soja no próximo ano. Neste caso, não é possível saber de antemão a 
+quantidade que será colhida. 
+• 
+Típico – O contrato de compra e venda é típico porque apresenta uma disciplina mínima em lei. 
+
+ 
+5 
+www.g7juridico.com.br 
+• 
+Formal ou informal (a depender do objeto). 
+Contrato formal é aquele para o qual a lei impõe determinada forma. Exemplo: contrato de 
+compra e venda de imóvel, cujo valor seja superior a 30 salários-mínimos. 
+Contrato informal é aquele que independe de forma. Exemplo: compra e venda de relógio. 
+• 
+Consensual – Contrato consensual é aquele que se aperfeiçoa a partir de um consenso entre as 
+partes. É a regra geral. Exemplo: contrato de compra e venda. 
+O oposto de contrato consensual é o contrato real, ou seja, é aquele que, para o aperfeiçoamento 
+do contrato não basta o consenso entre as partes, sendo necessária a entrega de coisa. Exemplo: 
+contrato de depósito.  
+Obs.: No caso da compra e venda, o contrato se aperfeiçoa com a vontade das partes e a entrega 
+pode ser feita no futuro. 
+ 
+CC, art. 482: “A compra e venda, quando pura, considerar-se-á obrigatória e perfeita, desde que as partes 
+acordarem no objeto e no preço.” 
+✓ Obs.: a entrega ou o registro dizem respeito ao cumprimento do contrato. 
+ 
+A venda por amostras, protótipos ou modelos: 
+Quando o contrato de compra e venda se baseia em amostras, protótipos ou modelos, entende-se que o 
+vendedor assegura ter a coisa vendida as qualidades que a elas correspondem. 
+ 
+CC, art. 484: “Se a venda se realizar à vista de amostras, protótipos ou modelos, entender-se-á que o 
+vendedor assegura ter a coisa as qualidades que a elas correspondem. 
+Parágrafo único. Prevalece a amostra, o protótipo ou o modelo, se houver contradição ou diferença com 
+a maneira pela qual se descreveu a coisa no contrato.” 
+ 
+As coisas vendidas conjuntamente 
+ 
+Exemplo: imagine que “A” compre uma caixa com 30 garrafas de vinho. Ao abri-la, “A” constata que uma 
+das garrafas está imprópria para consumo. Neste caso, não é possível desfazer o negócio por completo, 
+pois apenas um item está imprestável. 
+ 
+CC, art. 503: “Nas coisas vendidas conjuntamente, o defeito oculto de uma não autoriza a rejeição de 
+todas.” 
+ 
+
+ 
+6 
+www.g7juridico.com.br 
+Compra e venda de imóveis 
+Existem duas espécies de compra e venda de imóvel, conforme se verifica a seguir: 
+ 
+1. Venda ad corpus – A coisa é vendida como um corpo certo e determinado. 
+Exemplo: “A” comprará a Fazenda São José. Neste caso, se houver uma alteração no tamanho do imóvel, 
+isso não será algo relevante para o fechamento do negócio. 
+ 
+CC, art. 500, §3º: “Não haverá complemento de área, nem devolução de excesso, se o imóvel for vendido 
+como coisa certa e discriminada, tendo sido apenas enunciativa a referência às suas dimensões, ainda que 
+não conste, de modo expresso, ter sido a venda ad corpus.” 
+ 
+2. Venda ad mensuram/por medida/por extensão 
+Neste caso, o que importa para o negócio é a exata medida do imóvel (extensão). 
+ 
+Exemplo: compra e venda de imóvel de 10.000 metros quadrados. Nessa situação, é possível que o 
+comprador reclame se o imóvel tiver área menor do que a estabelecida, ou o vendedor pode reclamar a 
+devolução de área maior do que a estabelecida. 
+ 
+CC, art. 500: “Se, na venda de um imóvel, se estipular o preço por medida de extensão, ou se determinar 
+a respectiva área, e esta não corresponder, em qualquer dos casos, às dimensões dadas, o comprador terá 
+o direito de exigir o complemento da área, e, não sendo isso possível, o de reclamar a resolução do 
+contrato ou abatimento proporcional ao preço.” 
+ 
+Se faltar área, o comprador pode reclamar: 
+ 
+a) Complementação da área (ação ex empto) – Só é possível exigir isso se o dono do terreno vizinho 
+for o alienante. 
+b)  Abatimento no preço (ação quanti minoris ou estimatória) 
+c) Resolução (ação redibitória) – Desfazimento do negócio. 
+ 
+Bloco 3 
+ 
+Presunção de tolerância: 1/20 ou 5% do tamanho do imóvel. 
+
+ 
+7 
+www.g7juridico.com.br 
+Há uma presunção de tolerância do comprador se o desfalque não superar 5% do tamanho do imóvel. Essa 
+presunção é relativa. 
+ 
+CC, art. 500, §1º: “Presume-se que a referência às dimensões foi simplesmente enunciativa, quando a 
+diferença encontrada não exceder de um vigésimo da área total enunciada, ressalvado ao comprador o 
+direito de provar que, em tais circunstâncias, não teria realizado o negócio.” (Inversão do ônus da prova) 
+ 
+Se ao invés da faltar área, houver excesso de tamanho: 
+ 
+CC, art. 500, §2º: “Se em vez de falta houver excesso, e o vendedor provar que tinha motivos para ignorar 
+a medida exata da área vendida, caberá ao comprador, à sua escolha, completar o valor correspondente 
+ao preço ou devolver o excesso.” 
+ 
+✓ Pode haver a complementação do valor correspondente ao preço faltante; 
+✓ Pode haver a devolução da área excedente. 
+ 
+Prazo decadencial: 01 ano a contar do registro. 
+ 
+CC, art. 501: “Decai do direito de propor as ações previstas no artigo antecedente o vendedor ou o 
+comprador que não o fizer no prazo de um ano, a contar do registro do título. 
+Parágrafo único. Se houver atraso na imissão de posse no imóvel, atribuível ao alienante, a partir dela 
+fluirá o prazo de decadência.” 
+ 
+✓ A parte prejudicada tem 1 ano, a contar do registro do imóvel, para reclamar a incongruência no 
+tamanho do imóvel. 
+✓ Se houver atraso na imissão de posse no imóvel, atribuível ao alienante, a partir dela fluirá o prazo 
+de decadência. 
+ 
+RESTRIÇÕES À COMPRA E VENDA 
+A autonomia privada se traduz no direito que as partes têm de escolher as regras do negócio jurídico, 
+dentro de determinados limites. 
+ 
+• 
+Da venda de ascendente para descendente 
+
+ 
+8 
+www.g7juridico.com.br 
+Em regra, um pai não pode vender para o próprio filho. Isso ocorre para evitar fraudes que 
+beneficiem um filho em detrimento de outro, por exemplo. 
+Regra: não pode ocorrer a venda de ascendente para descendente. 
+Exceção: autorização dos demais descendentes e do cônjuge. 
+ 
+Observações interessantes: 
+• 
+Se entre os descendentes houver menor de idade, será necessário curador especial; 
+• 
+Exige-se a anuência dos herdeiros necessários ao tempo da alienação. Se a venda se deu antes do 
+reconhecimento da filiação, o reconhecido não poderá invalidá-la. 
+Exemplo: Imagine que “A” conseguiu a autorização de todos os seus filhos e vendeu um imóvel 
+para seu filho “B”. De anos depois, ele descobriu que possuía “C”, filho havido fora do casamento. 
+Neste caso, “C” não poderá invalidar a venda. 
+• 
+Não é necessária a outorga convivencial, em caso de união estável. 
+ 
+CC, art. 496: “É anulável a venda de ascendente a descendente, salvo se os outros descendentes e o 
+cônjuge do alienante expressamente houverem consentido. 
+Parágrafo único. Em ambos os casos, dispensa-se o consentimento do cônjuge se o regime de bens for o 
+da separação obrigatória.” 
+ 
+Obs.: O art. 1.641 do CC traz situações em que a pessoa precisa se casar em regime de separação 
+obrigatória de bens. 
+ 
+CC, art. 1.641: “É obrigatório o regime da separação de bens no casamento: 
+I - das pessoas que o contraírem com inobservância das causas suspensivas da celebração do casamento; 
+II – da pessoa maior de 70 (setenta) anos; (Redação dada pela Lei nº 12.344, de 2010) 
+III - de todos os que dependerem, para casar, de suprimento judicial.” 
+ 
+Enunciado 177, CJF: “Por erro de tramitação, que retirou a segunda hipótese de anulação de venda entre 
+parentes (venda de descendente para ascendente), deve ser desconsiderada a expressão "em ambos os 
+casos", no parágrafo único do art. 496.” 
+ 
+• 
+E se faltar a autorização?  
+Se faltar a autorização, o negócio será anulável (prazo de 2 anos). 
+ 
+
+ 
+9 
+www.g7juridico.com.br 
+CC, art. 179: “Quando a lei dispuser que determinado ato é anulável, sem estabelecer prazo para pleitear-
+se a anulação, será este de dois anos, a contar da data da conclusão do ato.” 
+ 
+✓ A doutrina informa que esse prazo é contado da ciência do ato (flexibilização do prazo do art. 179 
+do CC). 
+ 
+Enunciado 545, CJF: O prazo para pleitear a anulação de venda de ascendente a descendente sem anuência 
+dos demais descendentes e/ou do cônjuge do alienante é de 2 (dois) anos, contados da ciência do ato, que 
+se presume absolutamente, em se tratando de transferência imobiliária, a partir da data do registro de 
+imóveis. 
+ 
+Súmula 494, STF: “A ação para anular venda de ascendente a descendente, sem consentimento dos 
+demais, prescreve (decai) em vinte anos, contados da data do ato, revogada a Súmula nº 152.” (Essa 
+súmula caiu em desuso) 
+ 
+Enunciado 368, CJF: “O prazo para anular venda de ascendente para descendente é decadencial de dois 
+anos (art. 179 do Código Civil).” 
+ 
+Bloco 4 
+ 
+• 
+Da venda de bens sob administração 
+Tendo por base preceitos éticos e considerando o princípio da moralidade na Administração Pública, o 
+administrador não pode pretender comprar bem que ele administra. 
+ 
+ 
+ 
+
+ 
+10 
+www.g7juridico.com.br 
+CC, art. 497: “Sob pena de nulidade, não podem ser comprados, ainda que em hasta pública: 
+I - pelos tutores, curadores, testamenteiros e administradores, os bens confiados à sua guarda ou 
+administração; 
+II - pelos servidores públicos, em geral, os bens ou direitos da pessoa jurídica a que servirem, ou que 
+estejam sob sua administração direta ou indireta; 
+III - pelos juízes, secretários de tribunais, arbitradores, peritos e outros serventuários ou auxiliares da 
+justiça, os bens ou direitos sobre que se litigar em tribunal, juízo ou conselho, no lugar onde servirem, ou 
+a que se estender a sua autoridade; 
+IV - pelos leiloeiros e seus prepostos, os bens de cuja venda estejam encarregados.” 
+ 
+Sanção: nulidade absoluta 
+ 
+Da venda de bens entre cônjuges 
+ 
+ 
+ 
+ 
+ 
+A professora destaca que é possível a compra e venda entre cônjuges, mas apenas em relação a bens 
+excluídos da comunhão. 
+ 
+Será que um bem gravado com cláusula de incomunicabilidade pode ser vendido para o outro cônjuge? 
+ 
+Dois posicionamentos: 
+ 
+a) Não poderá ocorrer a venda por representar burla à própria incomunicabilidade apresentada pela 
+cláusula (art. 1.848, CC1). 
+ 
+1 CC, art. 1848: “Salvo se houver justa causa, declarada no testamento, não pode o testador estabelecer 
+cláusula de inalienabilidade, impenhorabilidade, e de incomunicabilidade, sobre os bens da legítima. 
+§ 1 o Não é permitido ao testador estabelecer a conversão dos bens da legítima em outros de espécie 
+diversa. 
+§ 2 o Mediante autorização judicial e havendo justa causa, podem ser alienados os bens gravados, 
+convertendo-se o produto em outros bens, que ficarão sub-rogados nos ônus dos primeiros.” 
+Bens excluí dos da 
+comunha o 
+
+ 
+11 
+www.g7juridico.com.br 
+b) Poderá haver a venda já que a incomunicabilidade não implica inalienabilidade do bem. Na 
+realidade, a inalienabilidade do bem é que geraria a sua incomunicabilidade (art. 1.911, CC2). 
+ 
+Da venda de bens em condomínio 
+✓ Condomínio é a propriedade em comum. 
+ 
+ 
+Há duas espécies de condomínio: 
+1) Pro diviso – É aquele que é dividido no plano fático. Exemplo: prédio de apartamentos (condomínio 
+edilício). 
+2) Pro indiviso – É aquele que não é dividido no plano fático/físico. Exemplo: “A”, “B” e “C” são 
+proprietários da fazenda X, mas não há divisão fática desse imóvel. 
+ 
+Da venda de bens em condomínio 
+ 
+ 
+ 
+ 
+2 CC, art. 1.911: “A cláusula de inalienabilidade, imposta aos bens por ato de liberalidade, implica 
+impenhorabilidade e incomunicabilidade. 
+Parágrafo único. No caso de desapropriação de bens clausulados, ou de sua alienação, por conveniência 
+econômica do donatário ou do herdeiro, mediante autorização judicial, o produto da venda converter-se-
+á em outros bens, sobre os quais incidirão as restrições apostas aos primeiros.” 
+
+ 
+12 
+www.g7juridico.com.br 
+ 
+No caso de venda de condomínio pro diviso, não há necessidade de que o vendedor ofereça o imóvel aos 
+outros condôminos antes de oferecê-lo a terceiros. 
+ 
+No caso de venda de condomínio pro indiviso, há necessidade de que o vendedor ofereça o imóvel aos 
+outros condôminos antes de oferecê-lo a terceiros. Neste caso, há a restrição da preferência 
+legal/preempção/prelação legal. 
+ 
+CC, art. 504: “Não pode um condômino em coisa indivisível vender a sua parte a estranhos, se outro 
+consorte a quiser, tanto por tanto. O condômino, a quem não se der conhecimento da venda, poderá, 
+depositando o preço, haver para si a parte vendida a estranhos, se o requerer no prazo de cento e oitenta 
+dias, sob pena de decadência.” 
+ 
+❑ Coisa indivisível. 
+❑ Prazo para reclamar a preferência: 180 dias (prazo decadencial). 
+ 
+RESTRIÇÕES À COMPRA E VENDA 
+ 
+✓ Da venda de ascendente para descendente; 
+✓ Da venda de bens sob administração; 
+✓ Da venda de bens entre cônjuges; e 
+✓ Da venda de bens em condomínio. 
+ 
+CLÁUSULAS ESPECIAIS NO CONTRATO DE COMPRA E VENDA (PACTOS ADJETOS) 
+Essas cláusulas devem estar expressas em um contrato. 
+ 
+1. Da retrovenda (art. 505/508) 
+✓ Só existe em contrato de compra e venda de bens imóveis. 
+ 
+Conceito: É a cláusula acessória em contrato de compra e venda de bem imóvel que estabelece que o 
+vendedor da coisa tem o direito de recobrá-la no prazo máximo de 3 anos (direito de retrato). 
+ 
+O bem pode ser alienado. 
+ 
+
+ 
+13 
+www.g7juridico.com.br 
+CC, art. 507: “O direito de retrato, que é cessível e transmissível a herdeiros e legatários, poderá ser 
+exercido contra o terceiro adquirente.” 
+ 
+✓ O direito de retrato apenas poderá ser cobrado se ele tiver previsão no registro do imóvel. 
+ 
+2. Da venda a contento e sujeita à prova (art. 509/512) 
+ 
+ 
+ 
+➢ Condição suspensiva – Tanto na venda a contento quanto na venda sujeita à prova, há uma 
+condição suspensiva. 
+➢ A entrega da coisa não é suficiente, é necessário que o comprador manifeste o seu agrado. 
+ 
+CC, art. 509: “A venda feita a contento do comprador entende-se realizada sob condição suspensiva, ainda 
+que a coisa lhe tenha sido entregue; e não se reputará perfeita, enquanto o adquirente não manifestar 
+seu agrado.” 
+ 
+CC, art. 510: “Também a venda sujeita a prova presume-se feita sob a condição suspensiva de que a coisa 
+tenha as qualidades asseguradas pelo vendedor e seja idônea para o fim a que se destina.” 
+ 
+Enquanto o comprador não manifestar o seu agrado, ele será considerado como um mero comodatário. 
+(art. 511, CC). 
+ 
+CC, art. 511. Em ambos os casos, as obrigações do comprador, que recebeu, sob condição suspensiva, a 
+coisa comprada, são as de mero comodatário, enquanto não manifeste aceitá-la. 
+ 
+Bloco 5 
+
+ 
+14 
+www.g7juridico.com.br 
+ 
+➢ Se não houver prazo para o comprador se manifestar: se o contrato não trouxer um prazo para o 
+comprador se manifestar, o vendedor terá direito de intimá-lo, judicial ou extrajudicialmente, para 
+que o faça em prazo improrrogável. 
+ 
+CC, art. 512: “Não havendo prazo estipulado para a declaração do comprador, o vendedor terá direito de 
+intimá-lo, judicial ou extrajudicialmente, para que o faça em prazo improrrogável.” 
+ 
+3. Preempção ou preferência ou prelação convencional (art. 513/520) 
+✓ Esse direito de preferência é convencional, ou seja, é estabelecido entre as partes. 
+ 
+É a obrigação que tem o comprador de, ao pretender vender o bem, ter que oferecê-lo, inicialmente, ao 
+seu vendedor.  
+ 
+Prazo máximo: 
+• 
+Se coisa móvel: 180 dias; 
+• 
+Se coisa imóvel: 02 anos. 
+ 
+CC, art. 513, parágrafo único: “O prazo para exercer o direito de preferência não poderá exceder a cento 
+e oitenta dias, se a coisa for móvel, ou a dois anos, se imóvel.” 
+ 
+CC, art. 516: “Inexistindo prazo estipulado, o direito de preempção caducará, se a coisa for móvel, não se 
+exercendo nos três dias, e, se for imóvel, não se exercendo nos sessenta dias subsequentes à data em que 
+o comprador tiver notificado o vendedor.” 
+ 
+• 
+Se coisa móvel: 3 dias; 
+• 
+Se coisa imóvel: 60 dias. 
+ 
+A professora explica que, por vezes, a própria notificação do vendedor consta um prazo diverso (exemplo: 
+10 dias para coisa móvel). 
+ 
+4. Da venda com reserva de domínio (521/528) 
+A cláusula de reserva de domínio só pode existir em contrato de compra e venda de bem móvel. 
+ 
+
+ 
+15 
+www.g7juridico.com.br 
+Conceito: É o pacto acessório ao contrato de compra e venda pelo qual o vendedor se reserva a 
+propriedade do bem móvel vendido, enquanto não houver o pagamento integral do preço.  
+ 
+✓ A transferência da propriedade ao comprador: ocorrerá com o pagamento integral do preço.  
+ 
+✓ Pelos riscos da coisa responde o comprador, a partir de quando lhe foi entregue: exceção à regra 
+do res perit domino. Aqui aplica-se res perit emptoris (a coisa se perde para o comprador). 
+ 
+✓ Objeto: móvel e infungível. 
+ 
+✓ Será estipulada por escrito e depende de registro no domicílio do comprador para valer contra 
+terceiros. 
+ 
+✓ Se houver o inadimplemento do comprador (art. 526), o vendedor poderá: 
+– Ajuizar ação de cobrança da prestações vencidas e vincendas; 
+– Recuperar a posse da coisa devida (ação de busca e apreensão. Não se trata de ação de 
+reintegração de posse). 
+ 
+Obs.1: Teoria do adimplemento substancial ou inadimplemento mínimo 
+Por essa teoria, se o adquirente cumprir com grande parte de sua obrigação, o credor das parcelas não 
+terá o direito de reaver a coisa. 
+Essa teoria se pauta no princípio da boa-fé objetiva e no princípio da função social. 
+Exemplo: o comprador pagou 45 parcelas de 48. Neste caso, houve um cumprimento substancial das 
+parcelas.  
+ 
+Obs.2: Não confundir: 
+ 
+
+ 
+16 
+www.g7juridico.com.br 
+ 
+ 
+Observações:  
+I - A alienação fiduciária em garantia é um direito real e, como tal, é estudada no Direito das Coisas. 
+II – O arrendamento mercantil é um contrato atípico, ou seja, não apresenta disciplina mínima em lei. 
+O VRG pode ser diluído nas parcelas da locação e isso não desnatura tal contrato.  
+ 
+5. Da venda sobre documentos (art. 529/532) 
+✓ Grande aplicabilidade no comércio exterior – Às vezes, dois países fazem uma transação comercial. 
+Neste caso, a tradição do objeto é substituída pela entrega de um documento representativo. 
+Exemplo: uma empresa brasileira vai comprar uma máquina industrial de uma empresa alemã. 
+Neste caso, representantes alemães vêm para o Brasil e entregam um documento representativo 
+da venda para a empresa brasileira (tradição ficta). 
+✓ A tradição da coisa é substituída pela entrega do seu título representativo. 
+✓ Não havendo estipulação em contrário, o pagamento deve ser efetuado na data e no lugar da 
+entrega dos documentos. 
+✓ Há tradição ficta ou presumida. 
+ 
+Em suma: Cláusulas Especiais no contrato de compra e venda (Pactos adjetos) 
+1. Retrovenda 
+2. Venda a contento e sujeita a prova 
+3. Preempção/Preferência/Prelação convencional 
+4. Reserva de domínio 
+5. Venda sobre documentos 

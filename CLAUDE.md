@@ -10,7 +10,7 @@ Sempre que o usuário mandar foto de uma página de doutrina (livro), sem precis
 
 1. **Identificar** livro, autor, página e matéria (se faltar, perguntar só o que faltar).
 2. **Achar a aula da apostila** que trata do mesmo assunto (`itens`: matéria, curso, aula; textos em
-   `/home/user/apostilas` ajudam a localizar) — pode ser mais de uma aula se a página tratar de temas diferentes.
+   `prumo/apostilas-texto/` ajudam a localizar) — pode ser mais de uma aula se a página tratar de temas diferentes.
 3. **Nova migration** (próximo número livre, registrada em `src-tauri/src/lib.rs`) com `INSERT INTO anotacoes`
    (tipo `nota`, `item_id` da aula) para cada tema da página:
    - 1ª linha: `📖 Autor, Obra, p. N — tema`;

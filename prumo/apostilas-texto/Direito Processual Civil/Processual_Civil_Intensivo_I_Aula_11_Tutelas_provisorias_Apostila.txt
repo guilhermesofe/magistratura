@@ -1,0 +1,1702 @@
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+DIREITO PROCESSUAL CIVIL 
+FERNANDO GAJARDONI 
+AULA 11 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+ 
+ 
+Tema: Tutelas provisórias II 
+ 
+ 
+ 
+Sumário 
+3. Principais questões 
+3.1. Fim das tutelas cautelares em espécie (poder geral de cautela do juiz   - 300 a 301) (exceções?) 
+3.2. Sumariedade da cognição (probabilidade) (cognição vertical) (graus de probabilidade entre TE/TA/TC - 300 x 311) 
+3.3. Urgência ou preventividade (periculum in mora) (300) (diversidade de periculum na TA/TC?) (ñ vale TE) 
+3.4.Reversibilidade: precariedade, revogabilidade e mutabilidade (300, § 3º e 296)  (Enunciado 25 ENFAM – irreversibilidade) (fato consumado: STF/Tema 476) 
+(devolução INSS – Tema 692/STJ) 
+3.5. Inexistência de coisa julgada material (310). Exceções 
+3.6. Fungibilidade (305, parágrafo (mão dupla) (vale TE?) 
+3.7. Responsabilidade objetiva por dano processual (302) (???) 
+3.8. Retirada do efeito suspensivo da apelação (1.012 § 1º V) 
+3.9. Recurso cabível da decisão sobre tutela provisória (1015, I) (1.012, § 1º, V) e concessão no Tribunal (932, II e 1.021) 
+3.10. Aplicação nos Juizados (art. 4º Lei JEF) (enun. 163/FONAJE) 
+3.11. Tutela provisória e FP (1.059) (Art. 7º, § 2º, da Lei 12.016/09 - STF, ADI 4296) 
+3.12. Tutela antecipada antecedente (SATISFATIVA) (art. 303 e §§) 
+a) 2 hipóteses de uso: urgência extrema ou estratégia processual (exemplos) 
+b) Inicial sumarizada (06 requisitos) 
+c) Decisão e aditamento/emenda nos mesmos autos (sem novas custas - §§ 3º e 4o) (deferimento da TA - § 1º) (indeferimento da TA - § 6º)  
+ 
+PRAZO: STJ, Resp. 1.766.376-TO (3ª T., j. 25.08.20): intimação específica (prazos para aditar/recorrer não concomitantes, são subsequentes) 
+d) Não aditamento/emenda – extinção (485 CPC) 
+3.13. Estabilização da tutela antecipada antecedente (art. 304) 
+a) Funcionamento da técnica da estabilização no Brasil (304 §§ 1º e 3º) 
+b) Não cabimento da estabilização: TAI, TCA, TCI, TE e TAA Parcial (?) 
+c) Condição para não ocorrência da estabilização: recurso? (304, caput) (Resp. 1.760.966/SP X  REsp 1.797.365-RS) (conhecimento – 28 ENFAM) 
+d) Sentença e extinção da TAA (304, § 1º) (honorários – enunc. 18 ENFAM) 
+e) Revisão/reforma/invalidação da TA estabilizada (304, §§ 2º e 4º) (s/limite tema) (TA - 26 ENFAM) 
+f) Prazo p/ “ação revisional” (2 POSIÇÕES) e termo inicial (304, § 1º e § 5º) 
+g) Coisa julgada e cabimento de ação rescisória após 02 anos (27 ENFAM) 
+3.14. Tutela cautelar antecedente (CONSERVATIVA) (arts. 305/310 CPC) 
+a) 
+inicial sumarizada (extrema urgência) (04 requisitos – 305 e 308) (valor da causa – enunciado 44 CJF) 
+b) 
+formulação do pedido principal em 30 dias úteis (STJ, EREsp 2066868) (sem novas custas – ENAM/2024) e consequências da não formulação/efetivação da 
+tutela concedida (308 e 309) (Exceções: Tema 1249/STJ) 
+3.15. Tutela da evidência (SATISFATIVA) (art. 311 CPC) 
+
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+a) Inicial completa (formulação do pedido principal) (SÓ INCIDENTAL) 
+b) Hipóteses de cabimento (04 parte geral + parte especial + Lei 12.529/2011, conforme Lei 14.470/2022) (ampliação e intepretação extensiva  - 30 e 31 ENFAM) 
+c) Possibilidade de concessão liminar (311, parágrafo único, e 9º, CPC) 
+ 
+BLOCO 1 
+ 
+3. Principais questões 
+ 
+3.1. Fim das tutelas cautelares em espécie (poder geral de cautela do juiz   - 300 a 301) (exceções?) 
+ 
+3.2. Sumariedade da cognição (probabilidade) (cognição vertical) (graus de probabilidade entre TE/TA/TC - 300 x 311) 
+ 
+A cognição judicial é aquilo que o juiz aprecia ou leva em consideração para decidir. O juiz aprecia para decidir os fatos, o 
+direito, provas, alegações, questões de ordem pública, questões postas pelas partes. 
+ 
+A cognição, no plano vertical (plano que analisa a profundidade da cognição), pode ser dividida em duas espécies (elas se 
+diferenciam pela profundidade)): 
+ 
+- sumária: se o juiz analisa os fatos, as provas, as questões de ordem pública, etc, ou seja, analisa aquilo que ele precisa 
+para decidir, de modo sumário, isto é, com base em juízo de probabilidade, estamos no quadrante da cognição sumária. 
+Isso porque o juiz, ao analisar, o faz de modo superficial, com base na probabilidade do direito. A vantagem aqui é que 
+ganhamos na celeridade, embora se perde na segurança (já que o juiz analisa na probabilidade, havendo mais chance de 
+erro). 
+ 
+- exauriente/profunda: se o juiz analisa com toda qualidade, com toda profundidade, com todo exaurimento da análise 
+dos fatos, das provas, do direito e das alegações, essa cognição será profunda ou exauriente. Nela haverá perda de 
+celeridade, mas se ganha em segurança (como o juiz analisa com mais lentidão e atenção, a probabilidade dele errar é 
+muito menor). 
+ 
+No quadrante das tutelas provisórias se utiliza o modelo da sumariedade da cognição. Isso porque o juiz, para conceder 
+uma tutela provisória, ele analisa com base na probabilidade a bem de uma maior velocidade na concessão da tutela. 
+Com isso se ganha no tempo, mas a probabilidade do erro aumenta.  
+ 
+A cognição profunda e exauriente será obtida no prosseguimento do processo. Ou seja, o processo vai prosseguir e, no 
+final, o juiz terá que verificar, se não houver estabilização, se aquela tutela provisória será confirmada ou não. 
+Consequentemente, quando chega no final do processo em que já foram colhidas todas as provas, ocorreram os debates 
+e o juiz já conhece todo acervo probatório, não haverá mais cognição sumária, decidindo o juiz com base na cognição 
+
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+exauriente. Nesse caso, haverá maior segurança jurídica, menor probabilidade de erro, embora se tenha menor 
+celeridade. 
+ 
+O grande segredo do sistema seria encontrar a exata medida entre celeridade e segurança, para não precisar nem de 
+tutela provisória muito rápida e muito insegura e nem de tutela de cognição profunda e exauriente tão lenta. O ideal seria 
+um processo que equilibrasse a celeridade e a segurança.  
+ 
+Nossos sistema trabalha com esses dois modelos de cognição: ora opta por cognição exauriente, ora topa ir por cognição 
+sumária.  
+ 
+Graus de probabilidade entre tutela de evidência, tutela antecipada e tutela cautelar – art. 300 X art. 311 
+ 
+O art. 300 do CPC (principal artigo das tutelas provisórias de urgência) diz que a tutela de urgência será concedida quando 
+houver elementos que evidenciem a probabilidade do direito. 
+ 
+Já o art. 311 diz que a tutela de evidência será concedida independentemente de demonstração do perigo de dano em 
+suas hipóteses.  
+ 
+Então é usada a “probabilidade” no art. 300, que fala das tutelas provisórias de urgência e usa “evidência” no art. 311.  
+ 
+Portanto, existem graus distintos de probabilidade entre tutela de evidência e tutela de urgência.  
+ 
+Para que o juiz conceda tutela de evidência o grau de probabilidade tem que ser maior do que aquele necessário para 
+concessão da tutela de urgência. Isso ocorre porque na tutela de evidência não tem urgência, não tem periculum in mora. 
+Para se antecipar o resultado final para o autor sem urgência, logo na abertura do processo, é porque o direito tem que 
+ser altissimamente provado (hipóteses do art. 311).  
+ 
+Existe diferença de grau de probabilidade entre tutela provisória de urgência antecipada e tutela provisória de urgência 
+cautelar? Isso porque o art. 300 trata das duas e usa uma palavra só: “probabilidade”. Na doutrina brasileira existem duas 
+posições a respeito desse tema. 
+ 
+Para a maioria da doutrina, após o CPC de 2015, não há distinção de graus de probabilidade para o juiz conceder tutela 
+cautelar ou tutela antecipada. Entendem que, na verdade, o que muda é a natureza do provimento desejado. Se o que se 
+quer é a conservação do direito, isso é tutela cautelar, com um grau de probabilidade que “é um”. Quando se quer uma 
+tutela satisfativa, com a fruição do bem da vida, o grau de probabilidade seria o mesmo da tutela cautelar. Não haveria 
+
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+diferença para o juiz conceder uma ou outra, a não ser a natureza da tutela desejada. Não seria a probabilidade a 
+diferenciação. 
+ 
+Outra parte da doutrina, minoritária, a qual o STJ concorda, entende que existe diferença de probabilidade entre tutela 
+cautelar e antecipada. Para o juiz dar uma tutela antecipada, ele precisa estar muito mais convencido do direito do autor, 
+do que precisa para dar uma tutela cautelar. Logo, também há graus de probabilidade entre tutela provisória e cautelar. 
+A probabilidade varia conforme a natureza da tutela provisória desejada. Se há probabilidade “++”; tutela de evidência; 
+se há probabilidade “++”, tutela antecipada de urgência; se há probabilidade “+”, tutela cautelar.  
+ 
+Art. 300. A tutela de urgência será concedida quando houver elementos que evidenciem a probabilidade do direito e o 
+perigo de dano ou o risco ao resultado útil do processo. 
+§ 1 o Para a concessão da tutela de urgência, o juiz pode, conforme o caso, exigir caução real ou fidejussória idônea para 
+ressarcir os danos que a outra parte possa vir a sofrer, podendo a caução ser dispensada se a parte economicamente 
+hipossuficiente não puder oferecê-la. 
+§ 2º A tutela de urgência pode ser concedida liminarmente ou após justificação prévia. 
+§ 3º A tutela de urgência de natureza antecipada não será concedida quando houver perigo de irreversibilidade dos efeitos 
+da decisão. 
+ 
+Art. 311. A tutela da evidência será concedida, independentemente da demonstração de perigo de dano ou de risco ao 
+resultado útil do processo, quando: 
+I - ficar caracterizado o abuso do direito de defesa ou o manifesto propósito protelatório da parte; 
+II - as alegações de fato puderem ser comprovadas apenas documentalmente e houver tese firmada em julgamento de 
+casos repetitivos ou em súmula vinculante; 
+III - se tratar de pedido reipersecutório fundado em prova documental adequada do contrato de depósito, caso em que 
+será decretada a ordem de entrega do objeto custodiado, sob cominação de multa; 
+IV - a petição inicial for instruída com prova documental suficiente dos fatos constitutivos do direito do autor, a que o réu 
+não oponha prova capaz de gerar dúvida razoável. 
+Parágrafo único. Nas hipóteses dos incisos II e III, o juiz poderá decidir liminarmente. 
+ 
+ 
+3.3. Urgência ou preventividade (periculum in mora) (300) (diversidade de periculum na TA/TC?) (ñ vale TE) 
+ 
+Para concessão de tutelas provisórias de urgência, é necessário o periculum in mora. O próprio art. 300, parte final, diz: 
+perigo de dano ou o risco ao resultado útil do processo. Significa que para concessão de tutela provisória de urgência, seja 
+
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+cautelar, seja antecipada, é necessário que não se possa esperar até o final. Se esperar até o final, o direito corre o risco 
+de perecer ou haverá risco ao resultado útil do processo. 
+ 
+A maioria da doutrina usa o termo urgência. Mas há entendimento por chamar de preventividade. O professor tratará 
+aqui como sinônimos. 
+ 
+Não vale essa característica para as tutelas de evidência do art. 311 e outras. Isso porque a tutela de evidência se 
+caracteriza por ausência de urgência.  
+ 
+Existe diversidade de periculum in mora entre tutela antecipada e tutela cautelar? 
+Embora isso seja polêmico na doutrina, o professor vê diferenças nos graus de probabilidade entre tutela antecipada, 
+tutela de evidência e tutela cautelar. Exige-se “+++” na evidência, “++” na antecipada e “+” na cautelar. A urgência muda 
+entre a tutela antecipada e a cautelar? Sim. A urgência para a cautelar é diferente da urgência antecipada. O próprio art. 
+300 do CPC apresenta.  
+ 
+Art. 300. A tutela de urgência será concedida quando houver elementos que evidenciem a probabilidade do direito e o 
+perigo de dano ou o risco ao resultado útil do processo. 
+ 
+Para o professor, a urgência da tutela antecipada é o “perigo de dano ao direito”. E o risco ao “resultado útil do processo” 
+é a urgência da tutela cautelar. Toda vez que se precisar de uma tutela satisfativa, antecipada, se quer por meio da 
+satisfação imediata evitar o perigo de dano ao direito. Na cautelar conservativa se quer, na verdade, evitar o risco ao 
+resultado útil do processo.   
+ 
+Bloco 2 
+ 
+3.4.Reversibilidade: precariedade, revogabilidade e mutabilidade (300, § 3º e 296)  (Enunciado 25 ENFAM – 
+irreversibilidade) (fato consumado: STF/Tema 476) (devolução INSS – Tema 692/STJ) 
+ 
+Toda vez em que se tenha decisões baseadas em juízo de probabilidade, se troca a segurança pela celeridade.  
+ 
+As tutelas provisórias, como regra geral, são reversíveis, ou seja, são precárias, mutáveis, revogáveis, a qualquer tempo. 
+A precariedade significa que ela durará até à tutela final em cognição exauriente. Revogável significa que o juiz pode dar 
+e tirar a qualquer momento. Mutável significa que o juiz pode ampliar ou diminuir a qualquer tempo. Disto consta no 
+seguintes dispositivos:  
+ 
+
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+Art. 300, § 3º A tutela de urgência de natureza antecipada não será concedida quando houver perigo de irreversibilidade 
+dos efeitos da decisão. 
+ 
+ Art. 296. A tutela provisória conserva sua eficácia na pendência do processo, mas pode, a qualquer tempo, ser revogada 
+ou modificada. 
+Parágrafo único. Salvo decisão judicial em contrário, a tutela provisória conservará a eficácia durante o período de 
+suspensão do processo. 
+ 
+O motivo é que a cognição é sumária. 
+ 
+Obs1 - Irreversibilidade de dadas tutelas: a jurisprudência do STJ diz que a tutela provisória, uma vez concedida, tem que 
+ser necessariamente reversível. Significa que, se o juiz vislumbrar a irreversibilidade, ou seja, a impossibilidade de voltar 
+atrás, o juiz não deve conceder a tutela provisória. O STJ chama isso de “periculum in mora inverso”.  
+ 
+No entanto, em determinadas situações, não há como conceder uma tutela provisória sem observar que haverá 
+irreversibilidade. Ou seja, uma vez concedida, não há como se voltar atrás. Ex: tutela provisória para se determinar a 
+transfusão de sangue em pessoa que, por crença religiosa, não aceita a transfusão. Ou também em um caso em que se 
+determine que o plano de saúde efetue uma cirurgia cardíaca em uma paciente, sob fundamento de que, além de risco 
+de dano à vida dele, há alta probabilidade do direito, pois ele se encontra com plano de saúde em dia.  
+ 
+Nesses casos, tem-se estabelecido duas alternativas: I reversibilidade em pecúnia – pode haver irreversibilidade fática, 
+mas é possível que se resolve essas questões em indenização; II aplicação da teoria do “mal menor” – estabelecida no 
+enunciado 25 do ENFAM: 
+ 
+Enunciado 25 do ENFAM: A vedação da concessão de tutela de urgência cujos efeitos possam ser irreversíveis (art. 300, § 
+3º, do CPC/2015) pode ser afastada no caso concreto com base na garantia do acesso à Justiça (art. 5º, XXXV, da CRFB) 
+ 
+Se observa que a tutela é irreversível, mas deve ser aplicado ao caso a proporcionalidade. No caso se deve verificar o que 
+é “menos ruim”: conceder a tutela ou não? (no exemplo do transplante, pesar no plano de saúde que não receberá esse 
+dinheiro ou salvar a vida da pessoa?). 
+ 
+Obs2 – Teoria do fato consumado: essa teoria é aquela em que apregoa que, ao final do processo, quando o juiz vai julgar, 
+ficar constatado que não dá mais para voltar atrás, o juiz acaba por julgando extinto o processo, mesmo verificando que 
+o autor não tem o direito. Ou seja, para essa teoria, uma vez concedida a tutela provisória, com o processo prosseguindo, 
+ao se chegar ao seu final, e o juiz, em cognição exauriente, perceber que o autor não tinha razão, para os que apregoam 
+
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+a teoria do fato consumado, o juiz deveria deixar “para lá”. Se o juiz fosse julgar, iria julgar improcedente e cassar a tutela 
+provisória. E a pessoa iria para gozar daquele bem da vida, que ela recebeu de modo antecipado ou de modo cautelar. 
+Mas a essa “altura do campeonato, já era”. Cuidado quando a essa teoria:  
+ 
+TEMA 
+ 
+• 
+476/STF: Não é compatível com o regime constitucional de acesso aos cargos públicos a manutenção no cargo, 
+sob fundamento de fato consumado, de candidato não aprovado que nele tomou posse em decorrência de 
+execução provisória de medida liminar ou outro provimento judicial de natureza precária, supervenientemente 
+revogado ou modificado. 
+ 
+Obs3 – Devolução de valores ao INSS por conta de benefícios previdenciários recebidos a título de tutela provisória 
+ 
+Ex: Muitas vezes um idoso e pobre entra com ação previdenciária. O juiz, diante do quadro, verificando os requisitos do 
+periculum in mora e da probabilidade do direito, acaba concedendo o benefício previdenciário de maneira antecipada. 
+Mas o processo corre e, no fim, é julgado improcedente o pedido. Nesse caso, devolve o dinheiro?  
+ 
+Deve se feita a devolução, veja: 
+ 
+TEMA 
+ 
+• 
+ 692/STJ: A reforma da decisão que antecipa os efeitos da tutela final obriga o autor da ação a devolver os valores 
+dos benefícios previdenciários ou assistenciais recebidos, o que pode ser feito por meio de desconto em valor 
+que não exceda 30% (trinta por cento) da importância de eventual benefício que ainda lhe estiver sendo pago, 
+restituindo-se as partes ao estado anterior e liquidando-se eventuais prejuízos nos mesmos autos, na forma do 
+art. 520, II, do CPC/2015 (art. 475-O, II, do CPC/73). 
+ 
+ 
+3.5. Inexistência de coisa julgada material (310). Exceções 
+ 
+O art. 310 é feito para as tutelas de urgência cautelar.  
+ 
+Temos uma situação interessante em que as tutelas provisórias são concedidas com base em cognição sumária, com 
+probabilidade. Como é concedida com probabilidade, se preferir mais celeridade e menos segurança. A contrapartida do 
+sistema é que como a cognição não é profunda, não é exauriente, não se coloca o “selinho” da coisa julgada sobre essa 
+
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+tutela provisória. E isso ocorre em razão da probabilidade de erro ser muito grande. Só se colocará o “selinho” da coisa 
+julgada (com imutabilidade e indisponibilidade – art. 502) quando se tem segurança para dizer que a probabilidade 
+daquela decisão estar errada é baixa. Se a decisão tem a probabilidade de não estar errada, se tem a imutabilidade e a 
+indiscutibilidade agregadas aos efeitos da sentença. No modelo da tutela provisória, ainda que eventualmente o juiz tenha 
+dado uma decisão e ninguém tenha recorrido, nada impede que no final do processo o juiz chegue a conclusão que aquilo 
+está errado. E o juiz pode mudar pois não há coisa julgada material. 
+ 
+Exemplo: Uma mulher chegou em casa, percebeu que o marido estava bravo (caso antes da lei Maria da Penha) e ele a 
+unhou inteira. Unhar é uma lesão estranha para homem. O padrão masculino é agredir por soco e chute. Essa conclusão 
+se dá por estatística. Unhada é algo atípico para homem. Mas na dúvida o juiz determinou que o marido saísse da casa. 
+Posteriormente houve o divórcio do casal e, nesse processo, ficou comprovado que a mulher se auto unhou. Ela provocou 
+aquela situação para tirar o marido da casa. O juiz, em razão disso, pode cassar a tutela provisória que determinou a saída 
+do marido da casa. Aquela decisão da cautelar não pode bitolar o que será decidido no pedido principal, pois não há coisa 
+julgada material em razão da sumariedade da cognição.  
+ 
+Exceções – estão no próximo art. 310 do CPC. Ele quer dizer que, se na análise da cautelar, o juiz já verificar que tem 
+prescrição ou decadência, ele já pronuncia isso na cautelar. Consequentemente, essa decisão da cautelar vai valer para o 
+pedido principal.  
+ 
+Ex: Uma pessoa ajuíza um pedido cautelar de produção antecipada de provas dizendo que há risco de perecimento da 
+prova, do direito, pois a única testemunha está prestes a morrer, e precisa ser ouvida a respeito dos fatos que ocorreram 
+há 15 anos. O juiz na própria cautelar verá que o pedido de indenização que vai surgir, se a prova der algum resultado, 
+está prescrito. O juiz então, no próprio pedido cautelar, diz que o pedido está prescrito e não irá produzir a prova porque, 
+mesmo que a pessoa saiba de algo, quando for entrar com o pedido principal, ele já prescreveu.  
+ 
+Art. 310. O indeferimento da tutela cautelar não obsta a que a parte formule o pedido principal, nem influi no julgamento 
+desse, salvo se o motivo do indeferimento for o reconhecimento de decadência ou de prescrição. 
+ 
+Só tem coisa julgada material se a prescrição e decadência forem reconhecidas pelo juiz da cautelar. Se não o forem, nada 
+impede que no pedido principal as sejam. O que bitola é o reconhecimento da prescrição e decadência, não a decisão 
+sobre a prescrição e decadência.  
+ 
+Alguns autores criticam esse art. 310 dizendo que esse dispositivo acaba por dizer que não há coisa julgada material no 
+processo cautelar. Eles dizem que, quando se tem mudança no estado de fato e de direito, na verdade, não tem a mesma 
+ação reproduzida. Então, nada impediria que uma pessoa propusesse vários pedidos, desde que os fatos narrados fossem 
+
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+diversos. É uma visão mais moderna do fenômeno. A doutrina tradicional diz que não existe coisa julgada material nas 
+decisões proferidas no processo cautelar em razão da sumariedade da cognição, salvo no reconhecimento da prescrição 
+e decadência.   
+ 
+ 
+3.6. Fungibilidade (305, parágrafo (mão dupla) (vale TE?) 
+ 
+O art. 305, parágrafo único, do CPC diz que há existência de fungibilidade entre tutela antecipada e cautelar.  
+ 
+Art. 305. A petição inicial da ação que visa à prestação de tutela cautelar em caráter antecedente indicará a lide e seu 
+fundamento, a exposição sumária do direito que se objetiva assegurar e o perigo de dano ou o risco ao resultado útil do 
+processo. 
+Parágrafo único. Caso entenda que o pedido a que se refere o caput tem natureza antecipada, o juiz observará o disposto 
+no art. 303 . 
+ 
+Se, eventualmente, a parte faz pedido dizendo ser cautelar e o juiz entende que o pedido é antecipatório de tutela, o juiz 
+determinaria as correções necessárias e processaria o pedido de cautelar como sendo de tutela antecipada. Essa é a ideia 
+de fungibilidade. É a ideia de se substituir o errado pelo certo desde que o certo seja capaz de atender o pedido da parte. 
+ 
+Ex: Uma pessoa entra com pedido de transplante de coração alegando que tem o direito, fazendo pedido de tutela 
+cautelar dizendo que se não for dado o pedido ele irá morrer. O juiz lê o pedido e percebe que a tutela pedida seria 
+antecipada. O juiz, então, converte um no outro. O juiz recebe como pedido de tutela antecipada o pedido cautelar.  
+ 
+O CPC, no art. 305, parágrafo único, diz que se a parte pede tutela cautelar e o juiz entende que é tutela antecipada, o 
+juiz defere e adapta. O CPC, para a maioria da doutrina, disse menos do que queria dizer. Não existe fungibilidade de mão 
+única. Ele tem que ser de mão dupla. Por isso, a maioria da doutrina diz que o contrário também é verdadeiro. Se a parte 
+pede tutela antecipada e o juiz entende que o caso é de cautelar, ele adapta. Recebe como cautelar e processa com base 
+no art. 305 e seguintes.  
+ 
+A fungibilidade do art. 305, parágrafo único, vale para tutela de evidência? 
+A questão ainda está em aberto. Mas a maioria da doutrina diz que não há fungibilidade entre tutela provisória de 
+urgência e tutela de evidência. Isso ocorre porque a tutela de evidência não tem urgência. Se a pessoa pede erradamente 
+uma tutela de urgência, quando o caso era de tutela de evidência, o juiz não irá receber uma por outra, porque a tutela 
+de evidência não tem urgência.  
+ 
+
+ 
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+Bloco 3 
+ 
+3.7. Responsabilidade objetiva por dano processual (302) (???) 
+ 
+O CPC estabelece no art. 302 que, independentemente da reparação por dano processual, a parte autora responde pelo 
+prejuízo que ela causou ao adverso pela efetivação da tutela provisória, em quatro hipóteses que ele discrimina. Veja:  
+ 
+Art. 302. Independentemente da reparação por dano processual, a parte responde pelo prejuízo que a efetivação da tutela 
+de urgência causar à parte adversa, se: 
+I - a sentença lhe for desfavorável; 
+II - obtida liminarmente a tutela em caráter antecedente, não fornecer os meios necessários para a citação do requerido 
+no prazo de 5 (cinco) dias; 
+III - ocorrer a cessação da eficácia da medida em qualquer hipótese legal; 
+IV - o juiz acolher a alegação de decadência ou prescrição da pretensão do autor. 
+Parágrafo único. A indenização será liquidada nos autos em que a medida tiver sido concedida, sempre que possível. 
+ 
+Esse rol é meramente exemplificativo.  
+ 
+A ideia é a seguinte. Se alguém pede tutela provisória, não interessa se é de urgência ou de evidência, se requereu com 
+base em cognição sumária que o juiz desse algo em juízo de probabilidade e depois, na análise do pleito final, chega-se à 
+conclusão de que não se tinha o direito, o réu que sofreu os efeitos da tutela provisória sofreu prejuízo, tendo o autor 
+que responder pelos prejuízos causados a ele.  
+ 
+Para a larga maioria da doutrina brasileira trata-se de hipótese de responsabilidade objetiva. Se foi obtida a tutela 
+provisória, já gera para o solicitante dela a responsabilidade de reparar os danos ao adversário, se ele sofreu prejuízo e, 
+no final, ganhou a ação. 
+ 
+ Ex: Tenho uma execução de título de crédito contra você. Faço um bloqueio de um bem seu. Faço o arresto de seu carro. 
+O carro foi bloqueado e não pode andar. Um ano depois o juiz reconhece a prescrição da pretensão. Ao final, portanto, 
+se revelou crédito inexistente. E mesmo que não se tenha agido com nenhum elemento anímico, o exequente terá que 
+pagar indenização pelo período que o carro ficou sem uso em razão do arresto.   
+ 
+A larguíssima maioria da doutrina e a jurisprudência aceitam que o art. 302 é de responsabilidade objetiva. Mas há autores 
+que, ao menos na hipótese do art. 302, inciso I, entendem que a responsabilidade deveria ser subjetiva (Daniel Mitidiero).  
+ 
+
+ 
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+ 
+3.8. Retirada do efeito suspensivo da apelação (1.012 § 1º V) 
+ 
+A grande reforma esperada para o CPC de 2015 era a retirada do efeito suspensivo automático da apelação. A larguíssima 
+maioria dos mundos, como o juiz de primeiro grau sentencia, cabem recursos. Mas os últimos não são dotados de efeito 
+suspensivo automático. Isso significa dizer que esse indivíduo que foi condenado já pode ser executado provisoriamente, 
+ou seja, terá que pagar. 
+ 
+O problema é que houve no Brasil uma resistência enorme, principalmente da advocacia, quanto a retirada do efeito 
+suspensivo automático da apelação. Por algum motivo, o efeito suspensivo automático da apelação acabou ficando. Hoje 
+a sentença do juiz de primeiro grau com todo respeito “não vale”. Ele acaba decidindo quem vai recorrer. Se julgar a favor 
+do autor, o réu recorre; se julgar a favor do réu, o autor recorre. E isso faz com que, na maioria dos casos, as pessoas 
+recorram. Esse é o defeito do efeito suspensivo automático. Aquele que perder irá recorrer para ganhar um tempo a mais, 
+diante do efeito suspensivo. 
+ 
+Mas estrategicamente o CPC tenha construído uma saída para o efeito automático da apelação. O art. 1.012, parágrafo 
+primeiro, inciso V, há exceção ao efeito suspensivo da apelação, a sentença que confirma, concede ou revoga tutela 
+provisória.  
+ 
+Art. 1.012. A apelação terá efeito suspensivo. 
+§ 1º Além de outras hipóteses previstas em lei, começa a produzir efeitos imediatamente após a sua publicação a sentença 
+que: 
+V - confirma, concede ou revoga tutela provisória; 
+ 
+Nesses casos, a apelação da sentença não será dotada de efeito suspensivo. Isso significa que o juiz pode tirar o efeito 
+suspensivo da apelação, antes da parte apelar.  
+ 
+Ex: Um juiz confirma na sentença a tutela antecipada de concessão de benefício previdenciário. Quando o INSS apelar da 
+decisão, essa última não impede a implantação do benefício. Como o juiz confirmou a tutela antecipada, o INSS deve 
+continuar pagando o benefício. E o mesmo ocorre se o juiz concede esse benefício na sentença.  
+ 
+ 
+3.9. Recurso cabível da decisão sobre tutela provisória (1015, I) (1.012, § 1º, V) e concessão no Tribunal (932, II e 1.021) 
+ 
+
+ 
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+A tutela provisória pode ser concedida por decisão interlocutória e na sentença. Se ela for concedida por decisão 
+interlocutória, o recurso cabível é o agravo de instrumento com base no art. 1.015, inciso I. Se ela for concedida na 
+sentença, caberá apelação, por conta do sistema da unirrecorribilidade.  
+ 
+Art. 1.015. Cabe agravo de instrumento contra as decisões interlocutórias que versarem sobre: 
+I - tutelas provisórias; 
+ 
+Art. 1.012. A apelação terá efeito suspensivo. 
+§ 1º Além de outras hipóteses previstas em lei, começa a produzir efeitos imediatamente após a sua publicação a sentença 
+que: 
+V - confirma, concede ou revoga tutela provisória; 
+ 
+A concessão da tutela provisória pode ser feita diretamente no tribunal de segundo grau, seja no TJ ou TRF. E essa 
+concessão será atacada pelo que?  
+ 
+Geralmente quem aprecia o pedido de tutela provisória nos tribunais são os relatores. Veja: 
+ 
+Art. 932. Incumbe ao relator: 
+II - apreciar o pedido de tutela provisória nos recursos e nos processos de competência originária do tribunal; 
+ 
+Se o relator de um recurso deferiu um indeferiu uma tutela provisória, o recurso cabível será de agravo interno, que será 
+julgado pelo colegiado.  
+ 
+Art. 1.021. Contra decisão proferida pelo relator caberá agravo interno para o respectivo órgão colegiado, observadas, 
+quanto ao processamento, as regras do regimento interno do tribunal. 
+§ 1º Na petição de agravo interno, o recorrente impugnará especificadamente os fundamentos da decisão agravada. 
+§ 2º O agravo será dirigido ao relator, que intimará o agravado para manifestar-se sobre o recurso no prazo de 15 (quinze) 
+dias, ao final do qual, não havendo retratação, o relator levá-lo-á a julgamento pelo órgão colegiado, com inclusão em 
+pauta. 
+§ 3º É vedado ao relator limitar-se à reprodução dos fundamentos da decisão agravada para julgar improcedente o agravo 
+interno. 
+§ 4º Quando o agravo interno for declarado manifestamente inadmissível ou improcedente em votação unânime, o órgão 
+colegiado, em decisão fundamentada, condenará o agravante a pagar ao agravado multa fixada entre um e cinco por 
+cento do valor atualizado da causa. 
+
+ 
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+§ 5º A interposição de qualquer outro recurso está condicionada ao depósito prévio do valor da multa prevista no § 4º, à 
+exceção da Fazenda Pública e do beneficiário de gratuidade da justiça, que farão o pagamento ao final. 
+ 
+ 
+3.10. Aplicação nos Juizados (art. 4º Lei JEF) (enun. 163/FONAJE)  
+ 
+Cabe aplicar as regras do art. 294 e seguintes no sistema dos juizados especiais? 
+ 
+O sistema dos juizados especiais é tripartido no Brasil: temos os juizados especiais cíveis (lei 9.099/95), os juizados 
+especiais federais (lei 10.259 de 2001) e juizados especiais da fazenda pública (lei 12.153 de 2009). As regras do art. 294 
+e seguintes do CPC só se aplicam nos juizados naquilo que for compatível. Isso porque o sistema dos juizados tem um 
+modelo próprio, baseado no art. 2º da lei 9.099 (informalidade, celeridade, pequena complexidade, etc).  
+ 
+O que é compatível? 
+É mais fácil dizer o que não é compatível. Veja a posição de enunciado do FONAJE: 
+ 
+Art. 4o O Juiz poderá, de ofício ou a requerimento das partes, deferir medidas cautelares no curso do processo, para evitar 
+dano de difícil reparação. 
+ 
+Quando se pede tutela provisória de urgência, ela pode ser feita antes do pedido final ou no curso do próprio pedido 
+principal. O sistema dos juizados é incompatível com esse pedido de tutela cautelar antecedente. Isso porque não 
+multiplica procedimentos no juizados. Tudo é feito em um processo só.  
+ 
+Se não há pedido de tutela cautelar e nem de tutela antecipada antecedente, não há estabilização da tutela antecipada 
+antecedente. O art. 304 é incompatível com os juizados. Embora não haja previsão na lei 9.099 de 1995 da tutela 
+provisória, tanto na lei 10.259, quanto na lei 12.153, tem previsão da possibilidade do juiz conceder as tutelas provisórias.   
+ 
+ENUNCIADO 163 – Os procedimentos de tutela de urgência requeridos em caráter antecedente, na forma prevista nos 
+arts. 303 a 310 do CPC/2015, são incompatíveis com o Sistema dos Juizados Especiais. 
+ 
+ 
+3.11. Tutela provisória e Fazenda Pública (1.059) (Art. 7º, § 2º, da Lei 12.016/09 - STF, ADI 4296) 
+ 
+Cabe tutela cautelar, antecipada, da evidência, quando o réu for o estado, pessoa jurídica de direito público? 
+ 
+
+ 
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+Sim. Isso na medida que o art. 1.059 do CPC, nos atos finais das disposições transitórias, diz que a tutela provisória contra 
+a fazenda pública aplica-se o disposto nos arts. 1º a 4º da Lei nº 8.437 , e o art. 7º, § 2º, da Lei nº 12.016, de 7 de agosto 
+de 2009 . 
+ 
+Art. 1.059. À tutela provisória requerida contra a Fazenda Pública aplica-se o disposto nos arts. 1º a 4º da Lei nº 8.437, de 
+30 de junho de 1992 , e no art. 7º, § 2º, da Lei nº 12.016, de 7 de agosto de 2009 . 
+ 
+Art. 7º, §2º, lei 12.016/09 - Não será concedida medida liminar que tenha por objeto a compensação de créditos 
+tributários, a entrega de mercadorias e bens provenientes do exterior, a reclassificação ou equiparação de servidores 
+públicos e a concessão de aumento ou a extensão de vantagens ou pagamento de qualquer natureza.       (Vide ADIN 4296) 
+ 
+Não há dúvida que cabe tutela provisória de urgência e evidência contra a fazenda pública. Ex: liminar contra o estado em 
+razão de medicamentos. O art. 1.059 colocou um “break”. Diz que se aplica o regime da lei 8.437 e o regime do art. 7º, 
+§2º, da lei de MS. Esses artigos tinham 4 vedações à concessão de tutela provisória contra a fazenda pública. Esses temas 
+são: desembaraço de mercadoria de procedência estrangeira, compensação em matéria tributária, benefício 
+remuneratório a servidor público e equiparação funcional a servidor público. Se discutia se essas vedações eram 
+compatíveis com a CF. E prevalecia que eram compatíveis até  julgamento pelo STF da ADI 4296.  
+ 
+Na ADI 4296 foi entendido pelo STF que o art. 7º, §2º, da lei de mandado de segurança é inconstitucional. Viola o princípio 
+do acesso à justiça a vedação à concessão de tutelas provisórias com base no argumento genérico de que isso pode ser 
+ruim para a fazenda pública. Então, não há mais vedação temática à concessão de tutelas provisórias contra a fazenda 
+pública.  
+ 
+ADI 4296 
+ 
+Ementa 
+EMENTA: AÇÃO DIRETA DE INCONSTITUCIONALIDADE. ARTS. 1º, §2º, 7º, III E §2º, 22, §2º, 23 E 25, DA LEI DO MANDADO 
+DE SEGURANÇA (LEI 12.016/2009). ALEGADAS LIMITAÇÕES À UTILIZAÇÃO DESSA AÇÃO CONSTITUCIONAL COMO 
+INSTRUMENTO DE PROTEÇÃO DE DIREITOS INDIVIDUAIS E COLETIVOS. SUPOSTA OFENSA AOS ARTS. 2º E 5º, XXXV E LXIX, 
+DA CONSTITUIÇÃO. NÃO CABIMENTO DO “WRIT” CONTRA ATOS DE GESTÃO COMERCIAL DE ENTES PÚBLICOS, 
+PRATICADOS NA EXPLORAÇÃO DE ATIVIDADE ECONÔMICA, ANTE A SUA NATUREZA ESSENCIALMENTE PRIVADA. 
+EXCEPCIONALIDADE QUE DECORRE DO PRÓPRIO TEXTO CONSTITUCIONAL. POSSIBILIDADE DE O JUIZ EXIGIR 
+CONTRACAUTELA PARA A CONCESSÃO DE MEDIDA LIMINAR. MERA FACULDADE INERENTE AO PODER GERAL DE CAUTELA 
+DO MAGISTRADO. INOCORRÊNCIA, QUANTO A ESSE ASPECTO, DE LIMITAÇÃO AO JUÍZO DE COGNIÇÃO SUMÁRIA. 
+CONSTITUCIONALIDADE DO PRAZO DECADENCIAL DO DIREITO DE IMPETRAÇÃO E DA PREVISÃO DE INVIABILIDADE DE 
+
+ 
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+CONDENAÇÃO AO PAGAMENTO DE HONORÁRIOS SUCUMBENCIAIS. JURISPRUDÊNCIA CONSOLIDADA DO SUPREMO 
+TRIBUNAL FEDERAL. PROIBIÇÃO DE CONCESSÃO DE LIMINAR EM RELAÇÃO A DETERMINADOS OBJETOS. 
+CONDICIONAMENTO DO PROVIMENTO CAUTELAR, NO ÂMBITO DO MANDADO DE SEGURANÇA COLETIVO, À PRÉVIA 
+OITIVA DA PARTE CONTRÁRIA. IMPOSSIBILIDADE DE A LEI CRIAR ÓBICES OU VEDAÇÕES ABSOLUTAS AO EXERCÍCIO DO 
+PODER GERAL DE CAUTELA. EVOLUÇÃO DO ENTENDIMENTO JURISPRUDENCIAL. CAUTELARIDADE ÍNSITA À PROTEÇÃO 
+CONSTITUCIONAL AO DIREITO LÍQUIDO E CERTO. RESTRIÇÃO À PRÓPRIA EFICÁCIA DO REMÉDIO CONSTITUCIONAL. 
+PREVISÕES LEGAIS EIVADAS DE INCONSTITUCIONALIDADE. PARCIAL PROCEDÊNCIA DA AÇÃO. 1. O mandado de segurança 
+é cabível apenas contra atos praticados no desempenho de atribuições do Poder Público, consoante expressamente 
+estabelece o art. 5º, inciso LXIX, da Constituição Federal. Atos de gestão puramente comercial desempenhados por entes 
+públicos na exploração de atividade econômica se destinam à satisfação de seus interesses privados, submetendo-os a 
+regime jurídico próprio das empresas privadas. 2. No exercício do poder geral de cautela, tem o juiz a faculdade de exigir 
+contracautela para o deferimento de medida liminar, quando verificada a real necessidade da garantia em juízo, de acordo 
+com as circunstâncias do caso concreto. Razoabilidade da medida que não obsta o juízo de cognição sumária do 
+magistrado. 3. Jurisprudência pacífica da CORTE no sentido da constitucionalidade de lei que fixa prazo decadencial para 
+a impetração de mandado de segurança (Súmula 632/STF) e que estabelece o não cabimento de condenação em 
+honorários de sucumbência (Súmula 512/STF). 4. A cautelaridade do mandado de segurança é ínsita à proteção 
+constitucional ao direito líquido e certo e encontra assento na própria Constituição Federal. Em vista disso, não será 
+possível a edição de lei ou ato normativo que vede a concessão de medida liminar na via mandamental, sob pena de 
+violação à garantia de pleno acesso à jurisdição e à própria defesa do direito líquido e certo protegida pela Constituição. 
+Proibições legais que representam óbices absolutos ao poder geral de cautela. 5. Ação julgada parcialmente procedente, 
+apenas para declarar a inconstitucionalidade dos arts. 7º, §2º, e 22º, §2º, da Lei 12.016/2009, reconhecendo-se a 
+constitucionalidade dos arts. 1º, § 2º; 7º, III; 23 e 25 dessa mesma lei. 
+ 
+ 
+3.12. Tutela antecipada antecedente (SATISFATIVA) (art. 303 e §§) 
+ 
+A lei autoriza que a parte possa formular o pedido de tutela antecipada, ou só esse pedido de maneira antecedente, ou 
+pode já entrar com a ação e pedir a tutela provisória incidentalmente.  
+ 
+Porque se faria o pedido antecedente? 
+ 
+a) 2 hipóteses de uso: urgência extrema ou estratégia processual (exemplos) 
+ 
+
+ 
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+Se faz o pedido antecedente: ou porque se está diante de uma urgência extrema (não há tempo para ajuizar o pedido 
+principal) ou por estratégia processual para obter a estabilização do art. 304 do CPC (não há urgência absurda para usar, 
+mas por estratégia se quer a estabilização). 
+ 
+b) Inicial sumarizada (06 requisitos) 
+ 
+A inicial da tutela antecipada antecedente é uma inicial sumarizada com 6 requisitos. 
+ 
+Art. 303. Nos casos em que a urgência for contemporânea à propositura da ação, a petição inicial pode limitar-se ao 
+requerimento da tutela antecipada e à indicação do pedido de tutela final (2), com a exposição da lide (3), do direito que 
+se busca realizar (4) e do perigo de dano ou do risco ao resultado útil do processo (5). 
+§ 1º Concedida a tutela antecipada a que se refere o caput deste artigo: 
+I - o autor deverá aditar a petição inicial, com a complementação de sua argumentação, a juntada de novos documentos 
+e a confirmação do pedido de tutela final, em 15 (quinze) dias ou em outro prazo maior que o juiz fixar; 
+II - o réu será citado e intimado para a audiência de conciliação ou de mediação na forma do art. 334 ; 
+III - não havendo autocomposição, o prazo para contestação será contado na forma do art. 335 . 
+§ 2º Não realizado o aditamento a que se refere o inciso I do § 1º deste artigo, o processo será extinto sem resolução do 
+mérito. 
+§ 3º O aditamento a que se refere o inciso I do § 1º deste artigo dar-se-á nos mesmos autos, sem incidência de novas 
+custas processuais.  
+§ 4º Na petição inicial a que se refere o caput deste artigo, o autor terá de indicar o valor da causa, que deve levar em 
+consideração o pedido de tutela final. (6) 
+§ 5º O autor indicará na petição inicial, ainda, que pretende valer-se do benefício previsto no caput deste artigo. (1) 
+§ 6º Caso entenda que não há elementos para a concessão de tutela antecipada, o órgão jurisdicional determinará a 
+emenda da petição inicial em até 5 (cinco) dias, sob pena de ser indeferida e de o processo ser extinto sem resolução de 
+mérito. 
+ 
+c) Decisão e aditamento/emenda nos mesmos autos (sem novas custas - §§ 3º e 4º) (deferimento da TA - § 1º) 
+(indeferimento da TA - § 6º)  
+ 
+ 
+Feita a petição inicial, o pedido vai para o juiz que, ou defere ou indefere. Se defere, a parte, conforme art. 303, §1º, inciso 
+I, vai promover o aditamento do pedido antecedente, transformando em pedido principal (nos mesmos autos, sem novas 
+custas – custas foram pagas no pedido da tutela antecipada antecedente).  
+ 
+
+ 
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+§ 3º O aditamento a que se refere o inciso I do § 1º deste artigo dar-se-á nos mesmos autos, sem incidência de novas 
+custas processuais. 
+ 
+§ 4º Na petição inicial a que se refere o caput deste artigo, o autor terá de indicar o valor da causa, que deve levar em 
+consideração o pedido de tutela final. 
+ 
+§ 1º Concedida a tutela antecipada a que se refere o caput deste artigo: 
+I - o autor deverá aditar a petição inicial, com a complementação de sua argumentação, a juntada de novos documentos 
+e a confirmação do pedido de tutela final, em 15 (quinze) dias ou em outro prazo maior que o juiz fixar; 
+II - o réu será citado e intimado para a audiência de conciliação ou de mediação na forma do art. 334 ; 
+III - não havendo autocomposição, o prazo para contestação será contado na forma do art. 335 . 
+ 
+Se for indeferimento, o §6º do art. 303, diz que deverá ser promovida a emenda da petição inicial, para transformar em 
+pedido principal também.  
+ 
+O CPC quis dizer que as consequências são diferentes quando defere ou indefere, mas, na verdade, chama de aditamento 
+o pedido para transformar em pedido principal, e chama de emenda quando indefere para transformar em pedido 
+principal. Não tinha que ter essa distinção entre aditamento e emenda. É tudo transformado em pedido principal. 
+ 
+§ 6º Caso entenda que não há elementos para a concessão de tutela antecipada, o órgão jurisdicional determinará a 
+emenda da petição inicial em até 5 (cinco) dias, sob pena de ser indeferida e de o processo ser extinto sem resolução de 
+mérito. 
+ 
+Alguns autores tentam salvar este §6º dizendo que a emenda é para tentar pedir a tutela provisória de novo. Mas aí fica 
+sem sentido, pois se pedirá a tutela provisória outra vez e o juiz indefere novamente. Aí se emenda novamente e ele 
+indefere outra vez. Vira um círculo. Toda hora que ele indeferir haveria emenda.  
+ 
+Logo, para o professor, se não se obteve a tutela provisória antecedente, se deve fazer o pedido principal. Isso porque 
+pode ser que, após a cognição exauriente e profunda, se tenha ao final o direito.   
+  
+PRAZO: STJ, Resp. 1.766.376-TO (3ª T., j. 25.08.20): intimação específica (prazos para aditar/recorrer não concomitantes, 
+são subsequentes) 
+ 
+
+ 
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+O STJ, para compatibilizar esse prazo de 15 dias do deferimento com o art. 304 do CPC, entende que o prazo para aditar 
+a inicial sumarizada e transformar em pedido principal, demanda uma intimação específica. Isso porque os prazos para 
+aditar e recorrer são não concomitantes. São subsequentes.  
+ 
+Ex: Se uma pessoa entra com pedido para declarar que já havia pago a dívida (tutela antecipada antecedente). É concedido 
+pelo juiz. Pela lei, o autor tem 15 dias para transformar esse pedido de tutela antecipada antecedente em ação 
+declaratória de inexistência de dívida contra a empresa para quem ela devia. Se a empresa não recorrer dessa decisão, 
+vai ocorrer o fenômeno da estabilização. Só que o autor tinha 15 dias para aditar e o réu 15 dias para recorrer. Logo, o 
+prazo do autor acaba antes de saber se o réu recorreu. Não faz sentido que o autor tenha que aditar e transformar o 
+pedido em principal, se já houve estabilização. O STJ, corrigindo esse defeito que tem os artigos 303 e 304, ele diz que 
+esse prazo para aditar depende de intimação específica.  
+ 
+Ementa 
+RECURSO ESPECIAL. PROCESSUAL CIVIL. TUTELA ANTECIPADA REQUERIDA EM CARÁTER ANTECEDENTE. PROCEDIMENTO. 
+ARTS. 303 E 304 DO CPC/15. ADITAMENTO DA INICIAL. INTIMAÇÃO ESPECÍFICA. PRINCÍPIOS DA PRIMAZIA DO 
+JULGAMENTO 
+DE 
+MÉRITO 
+E 
+DA 
+ECONOMIA 
+PROCESSUAL. 
+ARTS. 
+4º, 
+139, 
+IX, 
+321, CAPUT, 304, CAPUT E § 1º, e 1.003, § 5º, do CPC/15. PETIÇÃO. JUNTADA. CONTEÚDO. CONHECIMENTO INEQUÍVOCO. 
+HIPÓTESE 
+CONCRETA. 
+NÃO 
+CARACTERIZAÇÃO. 
+1. Ação de tutela antecipada em caráter antecedente, na qual se pleiteia o cumprimento de contrato de prestação de 
+serviços, fornecimento e instalação de sistemas de controle de acesso, provedor de internet, telefonia VOIP e de 
+monitoramento 
+digital 
+de 
+imagens. 
+2. Recurso especial interposto em 17/07/17 e concluso ao gabinete em 14/09/18. Julgamento: CPC/15. 
+3. O propósito recursal consiste em determinar se a juntada de petição pelo autor após a concessão da tutela antecipada 
+antecedente é apta a: a) configurar a ciência inequívoca da parte a respeito de seu conteúdo e; b) demarcar o início do 
+prazo de 15 (quinze) dias para o aditamento da petição inicial previsto no art. 303, § 1º, I, do CPC/15. 
+4. Nosso direito processual civil é instrumental e adota o sistema da legalidade das formas, de modo que é preciso que seu 
+rigorismo formal seja observado com vistas a se oferecer segurança jurídica e previsibilidade à atuação do juiz e das partes, 
+sendo 
+abrandado 
+quando 
+o 
+ato 
+atingir 
+a 
+finalidade 
+que 
+motiva 
+sua 
+vigência. 
+5. A intimação das partes acerca dos conteúdos decisórios é indispensável ao exercício da ampla defesa e do contraditório, 
+pois somente o conhecimento dos atos e dos termos do processo permite a cada litigante encontrar os meios necessários 
+e 
+legítimos 
+à 
+proteção 
+de 
+seus 
+interesses. 
+6. No processo eletrônico, a ciência pessoal de todo o conteúdo do processo é presumida, em regra, com a intimação 
+formal. 
+Precedente. 
+7. Excepciona-se essa regra na juntada superveniente de petição cujo conteúdo revele a indispensável ciência de todo o 
+conteúdo decisório, isto é, o inequívoco conhecimento da decisão e a plena ciência da parte de que deve tomar alguma 
+
+ 
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+atitude 
+processual. 
+Precedentes. 
+8. No CPC/15, a tutela provisória passa a ser uma técnica aplicada na relação processual de conhecimento ou de execução, 
+mas que, na forma do art. 303, pode ser também requerida em caráter antecedente à própria formação da relação jurídica 
+processual 
+da 
+tutela 
+definitiva. 
+9. O propósito da previsão dos arts. 303 e 304 do CPC é, especificamente, proporcionar oportunidade à estabilização da 
+medida provisória satisfativa, valorizando a economia processual por evitar o desenvolvimento de um processo de 
+cognição plena e exauriente, quando as partes se contentarem com o provimento sumário para solucionar a lide. 
+10. O procedimento da tutela provisória é, portanto, eventualmente autônomo em relação à tutela definitiva, pois, para 
+a superação dessa autonomia, é preciso que o requerido recorra da decisão que concede a antecipação da tutela, sob pena 
+de 
+a 
+tutela 
+estabilizar-se 
+e 
+o 
+processo 
+ser 
+extinto. 
+11. Como, na inicial da tutela antecipada antecedente, o autor somente faz a indicação do pedido de tutela final, existe a 
+previsão de que deve complementar sua argumentação, com a confirmação do pedido de tutela final, no prazo de 15 
+(quinze) 
+dias 
+ou 
+outro 
+maior 
+fixado 
+pelo 
+juiz. 
+12. Os prazos do requerido, para recorrer, e do autor, para aditar a inicial, não são concomitantes, mas subsequentes. 
+13. Solução diversa acarretaria vulnerar os princípios da economia processual e da primazia do julgamento de mérito, 
+porquanto poderia resultar na extinção do processo a despeito da eventual ausência de contraposição por parte do 
+adversário 
+do 
+autor, 
+suficiente 
+para 
+solucionar 
+a 
+lide 
+trazida 
+a 
+juízo. 
+14. Como a interposição do agravo de instrumento é eventual e representa o marco indispensável para a passagem do 
+"procedimento provisório" para o da tutela definitiva, impõe-se a intimação específica do autor para que tome 
+conhecimento desta circunstância, sendo indicada expressa e precisamente a necessidade de que complemente sua 
+argumentação 
+e 
+pedidos. 
+15. Na hipótese dos autos, o conteúdo da petição juntada pelo autor, na qual requer a aplicação de multa em razão do 
+descumprimento da tutela antecipada, não permite concluir por seu conhecimento inequívoco da determinação de aditar 
+a 
+inicial. 
+16. Além disso, a intimação do autor para o aditamento da inicial e o início do prazo de 15 (quinze) dias para a prática 
+desse ato, previstos no art. 303, § 1º, I, do CPC/15, exigem intimação específica com indicação precisa da emenda 
+necessária, 
+como 
+realizado 
+pelo 
+juízo 
+do 
+primeiro 
+grau 
+de 
+jurisdição. 
+17. Recurso especial desprovido. 
+ 
+d) Não aditamento/emenda – extinção (485 CPC) 
+ 
+Se eventualmente o juiz deferiu ou indeferiu e a parte não aditou ou não emendou, o juiz extingue o pedido de tutela 
+cautelar antecedente. Isso porque, se ele não transformou aquele pedido em pedido principal, não há o porque se 
+continuar com isso.  
+
+ 
+ 
+ 
+20 
+www.g7juridico.com.br 
+ 
+ 
+Art. 485. O juiz não resolverá o mérito quando: 
+I - indeferir a petição inicial; 
+II - o processo ficar parado durante mais de 1 (um) ano por negligência das partes; 
+III - por não promover os atos e as diligências que lhe incumbir, o autor abandonar a causa por mais de 30 (trinta) dias; 
+IV - verificar a ausência de pressupostos de constituição e de desenvolvimento válido e regular do processo; 
+V - reconhecer a existência de perempção, de litispendência ou de coisa julgada; 
+VI - verificar ausência de legitimidade ou de interesse processual; 
+VII - acolher a alegação de existência de convenção de arbitragem ou quando o juízo arbitral reconhecer sua competência; 
+VIII - homologar a desistência da ação; 
+IX - em caso de morte da parte, a ação for considerada intransmissível por disposição legal; e 
+X - nos demais casos prescritos neste Código 
+ 
+Bloco 4 
+ 
+3.13. Estabilização da tutela antecipada antecedente (art. 304) 
+ 
+a) Funcionamento da técnica da estabilização no Brasil (304 §§ 1º e 3º) 
+ 
+Essa estabilização da tutela antecipada antecedente foi uma cópia, com algumas adaptações, do modelo francês.  
+ 
+O que interessa para o jurisdicionado é o bem da vida ou a sentença formalmente adequada. Todos concordam que é o 
+bem da vida. E a técnica da estabilização da tutela antecipada antecedente parte dessa premissa. Se o autor entra com 
+ação só pedindo a tutela antecipada antecedente é porque não necessita de uma tutela perfeita. Ou porque há urgência 
+extrema ou há estratégia processual por trás do pedido. Diante da concessão do pedido pelo juiz, para o autor, isso já 
+basta. O réu foi citado dessa tutela dada contra ele. E, vendo que a probabilidade de perder é alta, por exemplo, decide 
+não resistir ou opor a tutela. Se está bom para o autor e réu, não se segue adiante. E, por isso, dispõe o art. 304 do CPC:  
+ 
+Art. 304. A tutela antecipada, concedida nos termos do art. 303 , torna-se estável se da decisão que a conceder não for 
+interposto o respectivo recurso. 
+§ 1º No caso previsto no caput , o processo será extinto. 
+§ 3º A tutela antecipada conservará seus efeitos enquanto não revista, reformada ou invalidada por decisão de mérito 
+proferida na ação de que trata o § 2º. 
+ 
+
+ 
+ 
+ 
+21 
+www.g7juridico.com.br 
+ 
+O juiz extinguirá, aqui, o processo. Os efeitos da tutela provisória se perenizam. E passam a contar com grau de 
+estabilidade que não existia na tutela provisória. Ou seja, em virtude do comportamento do réu, que nos termos do art. 
+304, que não recorreu, essa tutela provisória muda de status, e passa a ganhar grau de estabilidade e, consequentemente, 
+aquilo que ficou decidido vai valer, se ninguém criar caso adiante, de modo definitivo, como se sentença definitiva fosse.    
+ 
+b) Não cabimento da estabilização: TAI, TCA, TCI, TE e TAA Parcial (?) 
+ 
+Só cabe tutela antecipada antecedente estabilizada. Isso por duas razões: I- o art. 304 diz que, nos casos de tutela 
+antecipada do art. 303, já limita. A lei queria que só existisse esse instituto para o pedido de tutela antecipada feito em 
+separado; II- por razões de ordem lógico-política – o legislador se tocou que talvez só valesse seguir na linha da 
+estabilização nas hipóteses dos pedidos feitos com base no art. 303.  
+ 
+Na prática isso significa que não vai ter estabilização na tutela antecipada incidental. Ex: ação de alimentos com pedido 
+de tutela antecipada ali no meio. Por uma opção política. Se mesmo eventualmente for conseguida essa tutela antecipada 
+incidental e não houver recurso, não haverá estabilização. Vai ter que haver citação do réu, prazo para contestação, vai 
+ter que ter eventualmente provas. Vai ter que ter sentença, pode caber apelação. Isso porque a lei, até poderia permitir 
+a estabilização de tutela antecipada incidental, mas só permitiu para tutela antecipada antecedente.  
+ 
+Não há estabilização de tutela cautelar antecedente também. Não há porque a tutela cautelar é conservativa. Ela não 
+satisfaz. Logo, não pode estabilizar. Ex: Faço pedido de arresto e o juiz defere, havendo o bloqueio de bens. Mas será 
+preciso ainda pagar o credor. Se estabilizar o bloqueio, isso não significa o pagamento. Não satisfaz o direito. Outro 
+exemplo é a separação de corpos que, mesmo deferida, não significa o divórcio. 
+ 
+Não cabe  também na tutela cautelar incidental, pelos mesmos motivos acima. A tutela cautelar é conservativa e a 
+estabilização do que conserva não satisfaz.  
+ 
+Por opção política, não cabe estabilização da tutela de evidência. O legislador não previu essa hipótese. 
+ 
+Há a tutela antecipada parcial. É a tutela antecipada antecedente dada de modo parcial, ou seja, dada apenas em parte. 
+Ex: Há pedido de três medicamentos e se faz pedido de tutela antecipada antecedente. O juiz defere dois medicamentos 
+e indefere o terceiro. O estado não recorre do deferimento de dois. O juiz indeferiu um deles e o autor deverá aditar a 
+inicial para formular o pedido de ação de obrigação de fazer contra estado do terceiro medicamento. A dúvida é: 
+estabilizada quanto aos dois medicamentos concedidos e prossegue apenas o aditamento contra um? Ou, já que se terá 
+um processo, se deve aditar contra os três, para ter uma sentença que já fala dos três medicamentos, mesmo a fazenda 
+não tendo recorrido de dois? 
+
+ 
+ 
+ 
+22 
+www.g7juridico.com.br 
+ 
+ 
+ 
+O professor entende que a ideia da estabilização é acabar o processo. Logo, só há estabilização se eventualmente não for 
+preciso de nenhum tipo de aditamento. Se, no caso, precisar de aditamento para pelo menos um dos pedidos que forem 
+indeferidos, o sistema vai ter que de todo modo ter um processo. Assim já se aprecia tudo de uma vez. Por isso o professor 
+entende que na tutela antecipada antecedente parcial não haverá estabilização da parte não recorrida.  
+ 
+Mas a questão é super polêmica e aberta na doutrina e jurisprudência.   
+ 
+Art. 304. A tutela antecipada, concedida nos termos do art. 303 , torna-se estável se da decisão que a conceder não for 
+interposto o respectivo recurso. 
+§ 1º No caso previsto no caput , o processo será extinto. 
+§ 2º Qualquer das partes poderá demandar a outra com o intuito de rever, reformar ou invalidar a tutela antecipada 
+estabilizada nos termos do caput . 
+§ 3º A tutela antecipada conservará seus efeitos enquanto não revista, reformada ou invalidada por decisão de mérito 
+proferida na ação de que trata o § 2º. 
+§ 4º Qualquer das partes poderá requerer o desarquivamento dos autos em que foi concedida a medida, para instruir a 
+petição inicial da ação a que se refere o § 2º, prevento o juízo em que a tutela antecipada foi concedida. 
+§ 5º O direito de rever, reformar ou invalidar a tutela antecipada, previsto no § 2º deste artigo, extingue-se após 2 (dois) 
+anos, contados da ciência da decisão que extinguiu o processo, nos termos do § 1º. 
+§ 6º A decisão que concede a tutela não fará coisa julgada, mas a estabilidade dos respectivos efeitos só será afastada 
+por decisão que a revir, reformar ou invalidar, proferida em ação ajuizada por uma das partes, nos termos do § 2º deste 
+artigo. 
+ 
+c) Condição para não ocorrência da estabilização: recurso? (304, caput) (Resp. 1.760.966/SP X  REsp 1.797.365-RS) 
+(conhecimento – 28 ENFAM) 
+ 
+O art. 304 do CPC diz que não haverá estabilização, nos termos do art. 303, nas hipóteses em que houve a concessão da 
+tutela antecipada nos termos do art. 303, quando houver recurso. O problema da palavra recurso é que, para parte da 
+doutrina, acabou sendo, de certa maneira, amparada por um julgamento da 3ª Turma do STJ Resp. 1.760.966/SP (Direito 
+privado), e entende que o recurso acabou sendo utilizado aqui no sentido atécnico. Portanto, o recurso do art. 304 seria 
+qualquer meio de manifestação do réu de que não concorda.  
+ 
+Existe uma segunda posição, também amparada na doutrina e na jurisprudência, adotada pela primeira turma do STJ, no 
+REsp 1.797.365-RS (Direito público), no sentido de que o recurso tem uma acepção técnica. Sendo recurso apenas os 
+
+ 
+ 
+ 
+23 
+www.g7juridico.com.br 
+ 
+instrumentos indicados no art. 994 do CPC. E o recurso, conforme o enunciado 28 do Enfam, mencionado abaixo, 
+precisaria, ao menos, ser conhecido. Não precisa ser provido.  
+ 
+Não há posição adotada. Se cair em prova de teste, irão anular. Em prova aberta ou oral se deve demonstrar os dois 
+posicionamentos.  
+ 
+Art. 994. São cabíveis os seguintes recursos: 
+I - apelação; 
+II - agravo de instrumento; 
+III - agravo interno; 
+IV - embargos de declaração; 
+V - recurso ordinário; 
+VI - recurso especial; 
+VII - recurso extraordinário; 
+VIII - agravo em recurso especial ou extraordinário; 
+IX - embargos de divergência. 
+ 
+REsp 1760966 
+Ementa 
+RECURSO ESPECIAL. PEDIDO DE TUTELA ANTECIPADA REQUERIDA EM CARÁTER ANTECEDENTE. ARTS. 303 E 304 DO 
+CÓDIGO DE PROCESSO CIVIL DE 2015. JUÍZO DE PRIMEIRO GRAU QUE REVOGOU A DECISÃO CONCESSIVA DA TUTELA, 
+APÓS A APRESENTAÇÃO DA CONTESTAÇÃO PELO RÉU, A DESPEITO DA AUSÊNCIA DE INTERPOSIÇÃO DE AGRAVO DE 
+INSTRUMENTO. PRETENDIDA ESTABILIZAÇÃO DA TUTELA ANTECIPADA. IMPOSSIBILIDADE. EFETIVA IMPUGNAÇÃO DO 
+RÉU. 
+NECESSIDADE 
+DE 
+PROSSEGUIMENTO 
+DO 
+FEITO. 
+RECURSO 
+ESPECIAL 
+DESPROVIDO. 
+1. A controvérsia discutida neste recurso especial consiste em saber se poderia o Juízo de primeiro grau, após analisar as 
+razões apresentadas na contestação, reconsiderar a decisão que havia deferido o pedido de tutela antecipada requerida 
+em caráter antecedente, nos termos dos arts. 303 e 304 do CPC/2015, a despeito da ausência de interposição de recurso 
+pela 
+parte 
+ré 
+no 
+momento 
+oportuno. 
+2. O Código de Processo Civil de 2015 inovou na ordem jurídica ao trazer, além das hipóteses até então previstas no 
+CPC/1973, a possibilidade de concessão de tutela antecipada requerida em caráter antecedente, a teor do que dispõe o 
+seu art. 303, o qual estabelece que, nos casos em que a urgência for contemporânea à propositura da ação, a petição 
+inicial poderá se limitar ao requerimento da tutela antecipada e à indicação do pedido de tutela final, com a exposição da 
+lide, do direito que se busca realizar e do perigo de dano ou do risco ao resultado útil do processo. 
+2.1. Por essa nova sistemática, entendendo o juiz que não estão presentes os requisitos para a concessão da tutela 
+antecipada, o autor será intimado para aditar a inicial, no prazo de até 5 (cinco) dias, sob pena de ser extinto o processo 
+
+ 
+ 
+ 
+24 
+www.g7juridico.com.br 
+ 
+sem 
+resolução 
+de 
+mérito. 
+Caso concedida a tutela, o autor será intimado para aditar a petição inicial, a fim de complementar sua argumentação, 
+juntar novos documentos e confirmar o pedido de tutela final. O réu, por sua vez, será citado e intimado para a audiência 
+de conciliação ou mediação, na forma prevista no art. 334 do CPC/2015. E, não havendo autocomposição, o prazo para 
+contestação 
+será 
+contado 
+na 
+forma 
+do 
+art. 
+335 
+do 
+referido 
+diploma 
+processual. 
+3. Uma das grandes novidades trazidas pelo novo Código de Processo Civil é a possibilidade de estabilização da tutela 
+antecipada requerida em caráter antecedente, instituto inspirado no référé do Direito francês, que serve para abarcar 
+aquelas situações em que ambas as partes se contentam com a simples tutela antecipada, não havendo necessidade, 
+portanto, de se prosseguir com o processo até uma decisão final (sentença), nos termos do que estabelece o art. 304, §§ 
+1º 
+a 
+6º, 
+do 
+CPC/2015. 
+3.1. Segundo os dispositivos legais correspondentes, não havendo recurso do deferimento da tutela antecipada requerida 
+em caráter antecedente, a referida decisão será estabilizada e o processo será extinto, sem resolução de mérito. No prazo 
+de 2 (dois) anos, porém, contado da ciência da decisão que extinguiu o processo, as partes poderão pleitear, perante o 
+mesmo Juízo que proferiu a decisão, a revisão, reforma ou invalidação da tutela antecipada estabilizada, devendo se valer 
+de 
+ação 
+autônoma 
+para 
+esse 
+fim. 
+3.2. É de se observar, porém, que, embora o caput do art. 304 do CPC/2015 determine que "a tutela antecipada, concedida 
+nos termos do art. 303, torna-se estável se da decisão que a conceder não for interposto o respectivo recurso", a leitura 
+que deve ser feita do dispositivo legal, tomando como base uma interpretação sistemática e teleológica do instituto, é que 
+a estabilização somente ocorrerá se não houver qualquer tipo de impugnação pela parte contrária, sob pena de se 
+estimular a interposição de agravos de instrumento, sobrecarregando desnecessariamente os Tribunais, além do 
+ajuizamento da ação autônoma, prevista no art. 304, § 2º, do CPC/2015, a fim de rever, reformar ou invalidar a tutela 
+antecipada 
+estabilizada. 
+4. Na hipótese dos autos, conquanto não tenha havido a interposição de agravo de instrumento contra a decisão que 
+deferiu o pedido de antecipação dos efeitos da tutela requerida em caráter antecedente, na forma do art. 303 do 
+CPC/2015, a ré se antecipou e apresentou contestação, na qual pleiteou, inclusive, a revogação da tutela provisória 
+concedida, sob o argumento de ser impossível o seu cumprimento, razão pela qual não há que se falar em estabilização 
+da tutela antecipada, devendo, por isso, o feito prosseguir normalmente até a prolação da sentença. 
+5. Recurso especial desprovido. 
+ 
+REsp 1.797.365 
+Ementa 
+PROCESSUAL CIVIL. ESTABILIZAÇÃO DA TUTELA ANTECIPADA CONCEDIDA EM CARÁTER ANTECEDENTE. ARTS. 303 E 304 
+DO CÓDIGO DE PROCESSO CIVIL DE 2015. NÃO INTERPOSIÇÃO DE AGRAVO DE INSTRUMENTO. PRECLUSÃO. 
+APRESENTAÇÃO 
+DE 
+CONTESTAÇÃO. 
+IRRELEVÂNCIA. 
+I - Nos termos do disposto no art. 304 do Código de Processo Civil de 2015, a tutela antecipada, deferida em caráter 
+
+ 
+ 
+ 
+25 
+www.g7juridico.com.br 
+ 
+antecedente 
+(art. 
+303), 
+estabilizar-se-á, 
+quando 
+não 
+interposto 
+o 
+respectivo 
+recurso. 
+II - Os meios de defesa possuem finalidades específicas: a contestação demonstra resistência em relação à tutela 
+exauriente, enquanto o agravo de instrumento possibilita a revisão da decisão proferida em cognição sumária. Institutos 
+inconfundíveis. 
+III - A ausência de impugnação da decisão mediante a qual deferida a antecipação da tutela em caráter antecedente, 
+tornará, 
+indubitavelmente, 
+preclusa 
+a 
+possibilidade 
+de 
+sua 
+revisão. 
+IV - A apresentação de contestação não tem o condão de afastar a preclusão decorrente da não utilização do instrumento 
+proessual 
+adequado 
+- 
+o 
+agravo 
+de 
+instrumento. 
+V - Recurso especial provido. 
+ 
+d) Sentença e extinção da TAA (304, § 1º) (honorários – enunc. 18 ENFAM) 
+ 
+Se o juiz constatar que não houve nenhuma manifestação do réu, intimado e citado da decisão que concedeu tutela 
+antecipada nos termos do art. 303, o juiz vai proferir uma sentença de extinção do processo. Assim estabelece o art. 304, 
+§1º: 
+ 
+Art. 304. A tutela antecipada, concedida nos termos do art. 303 , torna-se estável se da decisão que a conceder não for 
+interposto o respectivo recurso. 
+§ 1º No caso previsto no caput , o processo será extinto. 
+ 
+A tutela provisória terá os efeitos estabilizados. Isso é uma sentença, cabe apelação e essa sentença fixa honorários. Mas 
+ela fixa honorários de forma inteligente. O advogado do autor trabalha pouquinho. Ele faz petição inicial sumarizada, o 
+juiz concede a tutela antecipada antecedente, o réu vai ser citado e não apresentará recurso ou impugnação. Isso parece 
+muito a ação monitória (O autor faz a petição inicial e se o réu não apresenta embargos ao mandado monitório, o art. 701 
+do CPC diz que o mandado de pagamento se converte em título executivo judicial. E se o réu pagar nos 15 dias da 
+monitória, haverá uma redução do honorários para 5%). O Enfam ampliou a regra do art.701 para a estabilização.   
+ 
+Enunciado 18 do ENFAM: 18) Na estabilização da tutela antecipada, o réu ficará isento do pagamento das custas e os 
+honorários deverão ser fixados no percentual de 5% sobre o valor da causa (art. 304, caput, c/c o art. 701, caput, do 
+CPC/2015). 
+ 
+e) Revisão/reforma/invalidação da TA estabilizada (304, §§ 2º e 4º) (s/limite tema) (TA - 26 ENFAM) 
+ 
+
+ 
+ 
+ 
+26 
+www.g7juridico.com.br 
+ 
+Imagine que o juiz concedeu a tutela antecipada antecedente. Ex: Determinou o transplante; determinou a concessão de 
+remédio para uma pessoa com problema grave de diabetes.. O réu não apresenta irresignação. Há estabilização. Depois 
+de um período de um ano, de um ano e oito meses depois, surge um estudo novo dizendo que aquele medicamento 
+caríssimo de diabetes que está sendo concedido por levar a pessoa a desenvolver câncer. Ou, no caso de transplante, o 
+plano de saúde, após um ano e meio, descobre que o paciente não tinha direito ao transplante porque ele tinha falsificado 
+os pagamentos do boleto bancário de plano de saúde. Nesses casos a tutela estava estabilizada. O que pode ser feito?  
+ 
+Art. 304:  
+§ 2º Qualquer das partes poderá demandar a outra com o intuito de rever, reformar ou invalidar a tutela antecipada 
+estabilizada nos termos do caput . 
+§ 4º Qualquer das partes poderá requerer o desarquivamento dos autos em que foi concedida a medida, para instruir a 
+petição inicial da ação a que se refere o § 2º, prevento o juízo em que a tutela antecipada foi concedida. 
+ 
+A parte que se sentir prejudicada poderá requerer a revisão (reanálise), reforma (mudança) ou a invalidação (anulação), 
+da tutela antecipada estabilizada.  
+ 
+A estabilização não impede que se peça a revisão, a reforma ou a invalidação. E isso se pede por uma ação que ocorre 
+perante o próprio juízo que concedeu a estabilização. Alguns chamam isso de ação revisional de tutela antecipada 
+estabilizada.  
+ 
+Qual o prazo para essa ação revisional? Temos duas posições: I- legal (art. 304, §s1º e 5º): diz que esse prazo é de dois 
+anos a contar da sentença do art. 304, §1º; II- defendida por Marinoni e Teresa Arruda Alvim, que sustenta que esse prazo 
+de dois anos é inconstitucional. Isso porque dizem que a tutela provisória em cognição sumária sempre tem poder ser 
+revista. A tutela provisória é muito rápida e pouco segura, logo, não se pode permitir que depois de dois anos nada mais 
+possa ser feito. Dessa maneira, esse pedido de revisão poderia ser feito a qualquer tempo.  
+ 
+ 
+ENFAM – Enunciado 26: Caso a demanda destinada a rever, reformar ou invalidar a tutela antecipada estabilizada seja 
+ajuizada tempestivamente, poderá ser deferida em caráter liminar a antecipação dos efeitos da revisão, reforma ou 
+invalidação pretendida, na forma do art. 296, parágrafo único, do CPC/2015, desde que demonstrada a existência de 
+outros elementos que ilidam os fundamentos da decisão anterior.  
+ 
+f) Prazo p/ “ação revisional” (2 POSIÇÕES) e termo inicial (304, § 1º e § 5º) 
+ 
+g) Coisa julgada e cabimento de ação rescisória após 02 anos (27 ENFAM) 
+
+ 
+ 
+ 
+27 
+www.g7juridico.com.br 
+ 
+ 
+Existe um debate em que, se prevalecer a posição da lei de que o prazo revisional é de dois anos, se algo poderia ser feito 
+depois de dois anos. Ouse já, depois desses dois anos, haveria coisa julgada? Haveria algo que pudesse ser feito?  
+ 
+Existem duas posições sobre isso na doutrina:  
+ 
+I- Depois desses dois anos para a revisional, começa a correr o prazo de mais dois anos para a rescisória. E, portanto, algo 
+deveria ser feito dentro desses 4 anos. Depois não se poderia fazer mais nada. Nos dois primeiros anos o tema para revisão 
+é livre. Mas nos dois anos seguintes só cabe nas hipóteses do art. 966 do CPC.  
+ 
+Art. 966. A decisão de mérito, transitada em julgado, pode ser rescindida quando: 
+I - se verificar que foi proferida por força de prevaricação, concussão ou corrupção do juiz; 
+II - for proferida por juiz impedido ou por juízo absolutamente incompetente; 
+III - resultar de dolo ou coação da parte vencedora em detrimento da parte vencida ou, ainda, de simulação ou colusão 
+entre as partes, a fim de fraudar a lei; 
+IV - ofender a coisa julgada; 
+V - violar manifestamente norma jurídica; 
+VI - for fundada em prova cuja falsidade tenha sido apurada em processo criminal ou venha a ser demonstrada na própria 
+ação rescisória; 
+VII - obtiver o autor, posteriormente ao trânsito em julgado, prova nova cuja existência ignorava ou de que não pôde fazer 
+uso, capaz, por si só, de lhe assegurar pronunciamento favorável; 
+VIII - for fundada em erro de fato verificável do exame dos autos. 
+ 
+II- Depois de dois anos, nada mais pode ser feito. Mas, diferentemente da coisa julgada, que tem os efeitos positivos e 
+negativos, a decisão estabilizada somente tem os efeitos negativos da coisa julgada. Ele só impede que no processo em 
+que houve a estabilização a discussão seja reaberta (efeito negativo da coisa julgada). Mas não há efeito positivo da coisa 
+julgada pois se trata de estabilização e não de coisa julgada. Significa que não há impedimento para que, em outro 
+processo, outro juiz decida de maneira diversa. Essa posição prevalece até mais que a outra. , 
+ 
+ENUNCIADOS ENFAM 
+ 
+18. Na estabilização da tutela antecipada, o réu ficará isento do pagamento das custas e os honorários deverão ser fixados 
+no percentual de 5% sobre o valor da causa (art. 304, caput, c/c o art. 701, caput, do CPC/2015).  
+ 
+
+ 
+ 
+ 
+28 
+www.g7juridico.com.br 
+ 
+25. A vedação da concessão de tutela de urgência cujos efeitos possam ser irreversíveis (art. 300, § 3º, do CPC/2015) pode 
+ser afastada no caso concreto com base na garantia do acesso à Justiça (art. 5º, XXXV, da CRFB). 
+ 
+26. Caso a demanda destinada a rever, reformar ou invalidar a tutela antecipada estabilizada seja ajuizada 
+tempestivamente, poderá ser deferida em caráter liminar a antecipação dos efeitos da revisão, reforma ou invalidação 
+pretendida, na forma do art. 296, parágrafo único, do CPC/2015, desde que demonstrada a existência de outros elementos 
+que ilidam os fundamentos da decisão anterior. 
+ 
+27. Não é cabível ação rescisória contra decisão estabilizada na forma do art. 304 do CPC/2015. 
+ 
+28. Admitido o recurso interposto na forma do art. 304 do CPC/2015, converte-se o rito antecedente em principal para 
+apreciação definitiva do mérito da causa, independentemente do provimento ou não do referido recurso. 
+ 
+Bloco 5 
+ 
+3.14. Tutela cautelar antecedente (CONSERVATIVA) (arts. 305/310 CPC) 
+ 
+A tutela cautelar antecedente é satisfativa. Se quer, antes de formular o pedido principal, proteger, bens, direitos e 
+pessoas, para que, quando se  julgue o pedido principal, eles estejam em condições de serem utilmente tutelados.  
+ 
+A previsão legal da tutela cautelar antecedente está nos artigos 305 a 310.  
+ 
+Professor pede que sejam lidos: 
+ 
+Art. 305. A petição inicial da ação que visa à prestação de tutela cautelar em caráter antecedente indicará a lide e seu 
+fundamento, a exposição sumária do direito que se objetiva assegurar e o perigo de dano ou o risco ao resultado útil do 
+processo. 
+Parágrafo único. Caso entenda que o pedido a que se refere o caput tem natureza antecipada, o juiz observará o disposto 
+no art. 303 . 
+ 
+Art. 306. O réu será citado para, no prazo de 5 (cinco) dias, contestar o pedido e indicar as provas que pretende produzir. 
+ 
+Art. 307. Não sendo contestado o pedido, os fatos alegados pelo autor presumir-se-ão aceitos pelo réu como ocorridos, 
+caso em que o juiz decidirá dentro de 5 (cinco) dias. 
+Parágrafo único. Contestado o pedido no prazo legal, observar-se-á o procedimento comum. 
+
+ 
+ 
+ 
+29 
+www.g7juridico.com.br 
+ 
+ 
+Art. 308. Efetivada a tutela cautelar, o pedido principal terá de ser formulado pelo autor no prazo de 30 (trinta) dias, caso 
+em que será apresentado nos mesmos autos em que deduzido o pedido de tutela cautelar, não dependendo do 
+adiantamento de novas custas processuais. 
+§ 1º O pedido principal pode ser formulado conjuntamente com o pedido de tutela cautelar. 
+§ 2º A causa de pedir poderá ser aditada no momento de formulação do pedido principal. 
+§ 3º Apresentado o pedido principal, as partes serão intimadas para a audiência de conciliação ou de mediação, na forma 
+do art. 334 , por seus advogados ou pessoalmente, sem necessidade de nova citação do réu. 
+§ 4º Não havendo autocomposição, o prazo para contestação será contado na forma do art. 335 . 
+ Art. 309. Cessa a eficácia da tutela concedida em caráter antecedente, se: 
+I - o autor não deduzir o pedido principal no prazo legal; 
+II - não for efetivada dentro de 30 (trinta) dias; 
+III - o juiz julgar improcedente o pedido principal formulado pelo autor ou extinguir o processo sem resolução de mérito. 
+Parágrafo único. Se por qualquer motivo cessar a eficácia da tutela cautelar, é vedado à parte renovar o pedido, salvo sob 
+novo fundamento. 
+ 
+Art. 310. O indeferimento da tutela cautelar não obsta a que a parte formule o pedido principal, nem influi no julgamento 
+desse, salvo se o motivo do indeferimento for o reconhecimento de decadência ou de prescrição. 
+ 
+a) inicial sumarizada (extrema urgência) (04 requisitos – 305 e 308) (valor da causa – enunciado 44 CJF) 
+ 
+Elas possuem uma inicial sumarizada. Aqui não tem estratégia porque não se tem estabilização. Há possibilidade da pessoa 
+pedir apenas tutela cautelar. Ex: se pede a separação de corpos para preparar a ação de divórcio; se pede o arresto para 
+preparar a ação de execução; se pede a produção antecipada de provas para colher a prova e instruir a ação futura. 
+ 
+A inicial tem os requisitos parecidos com a tutela antecipada antecedente (arts. 305 e 308) 
+ 
+Art. 305. A petição inicial da ação que visa à prestação de tutela cautelar em caráter antecedente indicará a lide e seu 
+fundamento, a exposição sumária do direito que se objetiva assegurar e o perigo de dano ou o risco ao resultado útil do 
+processo. 
+Parágrafo único. Caso entenda que o pedido a que se refere o caput tem natureza antecipada, o juiz observará o disposto 
+no art. 303 . 
+ 
+
+ 
+ 
+ 
+30 
+www.g7juridico.com.br 
+ 
+Art. 308. Efetivada a tutela cautelar, o pedido principal terá de ser formulado pelo autor no prazo de 30 (trinta) dias, caso 
+em que será apresentado nos mesmos autos em que deduzido o pedido de tutela cautelar, não dependendo do 
+adiantamento de novas custas processuais. 
+§ 1º O pedido principal pode ser formulado conjuntamente com o pedido de tutela cautelar. 
+§ 2º A causa de pedir poderá ser aditada no momento de formulação do pedido principal. 
+§ 3º Apresentado o pedido principal, as partes serão intimadas para a audiência de conciliação ou de mediação, na forma 
+do art. 334 , por seus advogados ou pessoalmente, sem necessidade de nova citação do réu. 
+§ 4º Não havendo autocomposição, o prazo para contestação será contado na forma do art. 335 . 
+ 
+b) formulação do pedido principal em 30 dias úteis (STJ, EREsp 2066868) (sem novas custas – ENAM/2024) e 
+consequências da não formulação/efetivação da tutela concedida (308 e 309) (Exceções: Tema 1249/STJ) 
+ 
+Tanto quanto no pedido de tutela antecipada antecedente, aqui também o valor da causa será o valor da pretensão 
+principal. Será o valor da pretensão principal porque se irá recolher custas uma vez só. Por exemplo, se faz o pedido de 
+separação de corpos e já se coloca o valor da causa o do divórcio. Isso porque, quando se fizer o aditamento para o 
+divórcio, já estarão recolhidos às custas.  
+ 
+Os dispositivos dos artigos 308 e 309 do CPC tratam da tutela cautelar. Fala do prazo de formulação do pedido principal. 
+O juiz concedeu o divórcio ou o arresto. É preciso que a parte formule o pedido principal nos próprios autos da cautelar 
+antecedente, aditando e transformando aquilo no pedido principal. Se quer isso para não ficar naquele estado de 
+conservação a vida inteira. É necessário definir o direito.  
+ 
+O CPC estabelece que a formulação do pedido principal nos próprios autos, sem novas custas, precisa ser formulado em 
+30 dias úteis, conforme o STJ (EREsp 2066868). São dias úteis pois o prazo é processual, interno ao processo. Esses 30 dias 
+são contados da efetivação da tutela concedida.   
+ 
+Art. 308. Efetivada a tutela cautelar, o pedido principal terá de ser formulado pelo autor no prazo de 30 (trinta) dias, caso 
+em que será apresentado nos mesmos autos em que deduzido o pedido de tutela cautelar, não dependendo do 
+adiantamento de novas custas processuais. 
+§ 1º O pedido principal pode ser formulado conjuntamente com o pedido de tutela cautelar. 
+§ 2º A causa de pedir poderá ser aditada no momento de formulação do pedido principal. 
+§ 3º Apresentado o pedido principal, as partes serão intimadas para a audiência de conciliação ou de mediação, na forma 
+do art. 334 , por seus advogados ou pessoalmente, sem necessidade de nova citação do réu. 
+§ 4º Não havendo autocomposição, o prazo para contestação será contado na forma do art. 335 . 
+ 
+
+ 
+ 
+ 
+31 
+www.g7juridico.com.br 
+ 
+Art. 309. Cessa a eficácia da tutela concedida em caráter antecedente, se: 
+I - o autor não deduzir o pedido principal no prazo legal; 
+II - não for efetivada dentro de 30 (trinta) dias; 
+III - o juiz julgar improcedente o pedido principal formulado pelo autor ou extinguir o processo sem resolução de mérito. 
+Parágrafo único. Se por qualquer motivo cessar a eficácia da tutela cautelar, é vedado à parte renovar o pedido, salvo sob 
+novo fundamento. 
+ 
+EREsp 2066868 Ementa 
+ 
+EMBARGOS DE DIVERGÊNCIA EM RECURSO ESPECIAL. PROCESSUAL CIVIL. TUTELA ANTECIPADA ANTECEDENTE. PRAZO 
+PARA FORMULAÇÃO DO PEDIDO PRINCIPAL (ART. 308 DO CPC/2015). NATUREZA PROCESSUAL. CONTAGEM EM DIAS 
+ÚTEIS. 
+1. Divergência verificada para dirimir controvérsia sobre se o prazo de 30 (trinta) dias para a formulação do pedido 
+principal previsto no art. 308 do Código de Processo Civil possui natureza jurídica material ou processual e se sua contagem 
+é 
+realizada 
+em 
+dias 
+corridos 
+ou 
+dias 
+úteis. 
+2. Alteração no CPC/2015 com relação ao procedimento para requerimento de tutelas cautelares antecedentes, devendo 
+o pedido principal ser formulado nos mesmos autos, não sendo necessário ajuizamento de nova demanda (extinção da 
+autonomia 
+do 
+processo 
+cautelar). 
+3. Atual sistemática que prevê apenas um processo, com etapa inicial que cuida de tutela cautelar antecedente, com 
+possibilidade 
+de 
+posterior 
+ampliação 
+da 
+cognição. 
+4. A dedução do pedido principal, nesse caso, é um ato processual que produz efeitos no processo já em curso, e o 
+transcurso 
+do 
+prazo 
+em 
+branco 
+apenas 
+faz 
+cessar 
+a 
+eficácia 
+da 
+medida 
+concedida 
+(art. 
+309, 
+II, 
+do 
+CPC/2015), 
+fato 
+que 
+não 
+afeta 
+o 
+direito 
+material 
+em 
+discussão. 
+5. Constatação de que o prazo de 30 (trinta) dias para a formulação do pedido principal previsto no art. 308 do Código de 
+Processo Civil possui natureza jurídica processual e, consequentemente, sua contagem deve ser realizada em dias úteis, 
+nos 
+termos 
+do 
+art. 
+219 
+do 
+CPC. 
+6. Embargos de divergência conhecidos e não providos. 
+ 
+Se a parte não fizer esse aditamento, nos termos dos artigos 308 e 309, cessa a eficácia da medida. A rigor, se 
+eventualmente, se fez o arresto, o obteve e efetivou, e não fez ele virar execução em 30 dias úteis, desbloqueia o bem. 
+Porque senão a pessoa pediria o bloqueio e não faria mais nada. A legislação estabelece que a consequência para o não 
+cumprimento da formulação do pedido principal, é a cessação da eficácia da tutela provisória concedida.  
+ 
+Exceções: há raras situações em que a ausência da formulação do pedido principal no prazo de 30 dias, contados da 
+efetivação da medida, não gera a cessação da eficácia da medida.  
+
+ 
+ 
+ 
+32 
+www.g7juridico.com.br 
+ 
+ 
+As duas principais exceções são: 
+ 
+1º: 
+ 
+TEMA 1249/STJ 
+ 
+I - As medidas protetivas de urgência (MPUs) têm natureza jurídica de tutela inibitória e sua vigência não se subordina à 
+existência (atual ou vindoura) de boletim de ocorrência, inquérito policial, processo cível ou criminal. 
+II - A duração das MPUs vincula-se à persistência da situação de risco à mulher, razão pela qual devem ser fixadas por 
+prazo temporalmente indeterminado; 
+III - Eventual reconhecimento de causa de extinção de punibilidade, arquivamento do inquérito policial ou absolvição do 
+acusado não origina, necessariamente, a extinção da medida protetiva de urgência, máxime pela possibilidade de 
+persistência da situação de risco ensejadora da concessão da medida. 
+IV - Não se submetem a prazo obrigatório de revisão periódica, mas devem ser reavaliadas pelo magistrado, de ofício ou 
+a pedido do interessado, quando constatado concretamente o esvaziamento da situação de risco. A revogação deve 
+sempre ser precedida de contraditório, com as oitivas da vítima e do suposto agressor. Em caso de extinção da medida, a 
+ofendida deve ser comunicada, nos termos do art. 21 da Lei n. 11.340/2006. 
+ 
+Se a separação de corpos é fundada em violência doméstica e familiar, ainda que a pessoa não proponha o divórcio em 
+30 dias, a separação de corpos continua valendo. Isso por causa da natureza da medida. De acordo com o tema 1249 do 
+STJ é tutela inibitória.  
+ 
+Havendo separação de corpos, tirou o marido de casa, se a esposa não propôs em 30 dias a ação de divórcio, não cessa a 
+eficácia.  
+2ª: 
+ 
+Esse prazo de 30 dias do art. 308 é quando houver impedimento para a propositura do pedido principal. Às vezes a pessoa 
+não consegue propor o pedido principal no prazo de 30 dias porque a lei veda que ela o faça. Ex: Tenho uma nota 
+promissória que vencerá em 2027. Só que em 2026 o devedor dilapida o patrimônio para não pagar. Então o credor faz 
+pedido cautelar de arresto e o juiz defere. Não haverá aqui a necessidade de propor a ação principal em 30 dias para se 
+transformar o arresto em execução. O título só vence em 2027, não sendo possível formular o pedido principal. Nesse 
+caso, portanto, o prazo corre de quando vencer o título. 
+ 
+ 
+
+ 
+ 
+ 
+33 
+www.g7juridico.com.br 
+ 
+3.15. Tutela da evidência (SATISFATIVA) (art. 311 CPC) 
+ 
+Art. 311. A tutela da evidência será concedida, independentemente da demonstração de perigo de dano ou de risco ao 
+resultado útil do processo, quando: 
+I - ficar caracterizado o abuso do direito de defesa ou o manifesto propósito protelatório da parte; 
+II - as alegações de fato puderem ser comprovadas apenas documentalmente e houver tese firmada em julgamento de 
+casos repetitivos ou em súmula vinculante; 
+III - se tratar de pedido reipersecutório fundado em prova documental adequada do contrato de depósito, caso em que 
+será decretada a ordem de entrega do objeto custodiado, sob cominação de multa; 
+IV - a petição inicial for instruída com prova documental suficiente dos fatos constitutivos do direito do autor, a que o réu 
+não oponha prova capaz de gerar dúvida razoável. 
+Parágrafo único. Nas hipóteses dos incisos II e III, o juiz poderá decidir liminarmente. 
+ 
+A tutela da evidência é satisfativa e muito parecida com a tutela antecipada nesse aspecto. Ambas são satisfativas. Mas, 
+ao mesmo tempo dessa semelhança, tem uma enorme diferença. A tutela antecipada é satisfativa, mas é de urgência, 
+precisando de um periculum in mora para justificar a concessão. Já a tutela de evidência, não. Ela é deferida com base na 
+altíssima probabilidade do autor ter o direito. Por questão de razoável duração do processo, não faz sentido que ele 
+espere até o final do processo. Faz sentido que se obtenha imediatamente o bem da vida, a satisfação do direito.  
+ 
+a) Inicial completa (formulação do pedido principal) (SÓ INCIDENTAL) 
+ 
+A tutela provisória de evidência somente pode ser formulada de forma incidental. Não existe tutela de evidência 
+antecedente.  
+ 
+b) Hipóteses de cabimento (04 parte geral + parte especial + Lei 12.529/2011, conforme Lei 14.470/2022) (ampliação e 
+intepretação extensiva  - 30 e 31 ENFAM) 
+ 
+Temos 4 grandes blocos delas no CPC. 
+ 
+Hipótese A- está na parte geral – art. 311 traz 4 hipóteses 
+ 
+Art. 311. A tutela da evidência será concedida, independentemente da demonstração de perigo de dano ou de risco ao 
+resultado útil do processo, quando: 
+I - ficar caracterizado o abuso do direito de defesa ou o manifesto propósito protelatório da parte; (tem que ter a 
+probabilidade do direito, não bastando o abuso) 
+
+ 
+ 
+ 
+34 
+www.g7juridico.com.br 
+ 
+ 
+Boa parte da doutrina chama essa hipótese de tutela de evidência sanção. 
+ 
+II - as alegações de fato puderem ser comprovadas apenas documentalmente e houver tese firmada em julgamento de 
+casos repetitivos ou em súmula vinculante; 
+ 
+Ex: Caso do policial militar em que o STF decidiu em uma vinculante que o policial militar que entrou na corporação esse 
+ano tem direito ao abono. Não há urgência mas é evidente o direito.  
+ 
+III - se tratar de pedido reipersecutório fundado em prova documental adequada do contrato de depósito, caso em que 
+será decretada a ordem de entrega do objeto custodiado, sob cominação de multa; 
+ 
+Ação de depósito é aquela em que a parte, por meio do contrato de depósito, demonstra que alguém deveria devolver a 
+coisa que estava guardando para o depositante. Se há a prova disso, o juiz pode determinar a imediata entrega da coisa, 
+pois se trata de pedido reipersecutório. Isso se faz pela evidência e não pela urgência.  
+ 
+IV - a petição inicial for instruída com prova documental suficiente dos fatos constitutivos do direito do autor, a que o réu 
+não oponha prova capaz de gerar dúvida razoável. 
+Parágrafo único. Nas hipóteses dos incisos II e III, o juiz poderá decidir liminarmente. 
+ 
+O autor tem prova documental muito boa e o réu na contestação não opõe nenhum óbice a isso. É para casos de 
+contestação furada, em que o réu está se defendendo sem nenhuma razão.  
+ 
+Isso não seria caso de julgamento antecipado de mérito? Sim. Mas é caso dos dois. O juiz pode aplicar o art. 355, inciso I, 
+julgando antecipadamente o mérito sem marcar audiência e, na sentença, aplicar a tutela provisória de evidência. E isso 
+é relevante para tirar o efeito suspensivo da apelação.  
+ 
+Art. 355. O juiz julgará antecipadamente o pedido, proferindo sentença com resolução de mérito, quando: 
+I - não houver necessidade de produção de outras provas; 
+  
+Hipótese B- hipóteses de tutela de evidência na parte especial.  
+Ex: liminar nas possessórias; liminar nos embargos de terceiro, liminar na busca e apreensão do decreto 911 de 1969;  
+ 
+Hipótese C- surgiu com alteração da lei 12.529 pela lei 14.470 de 2022. Veja o art. 47-A 
+ 
+
+ 
+ 
+ 
+35 
+www.g7juridico.com.br 
+ 
+Art. 47.  Os prejudicados, por si ou pelos legitimados referidos no art. 82 da Lei no 8.078, de 11 de setembro de 1990, 
+poderão ingressar em juízo para, em defesa de seus interesses individuais ou individuais homogêneos, obter a cessação 
+de práticas que constituam infração da ordem econômica, bem como o recebimento de indenização por perdas e danos 
+sofridos, independentemente do inquérito ou processo administrativo, que não será suspenso em virtude do ajuizamento 
+de ação.  
+(...) 
+ 
+Art. 47-A. A decisão do Plenário do Tribunal referida no art. 93 desta Lei é apta a fundamentar a concessão de tutela da 
+evidência, permitindo ao juiz decidir liminarmente nas ações previstas no art. 47 desta Lei.   (Incluído pela Lei nº 14.470,de 
+2022) 
+ 
+Quando o CADE decidir em determinado sentido, as partes que se sentirem eventualmente alcançadas pela decisão, 
+podem entrar com ação na justiça e pedir tutela da evidência base decisão do plenário do CADE.  
+ 
+Dúvidas finais: 
+ 
+É possível, fora dessas hipóteses, desses três grupos, a tutela de evidência?  
+ 
+Não. A tutela de evidência não existe sempre que haja alta probabilidade do direito. É sempre necessária a alta 
+probabilidade do direito acoplada a uma hipótese legal dentro desses grupos acima (hipóteses A, B e C). 
+ 
+ Não se pode interpretar, especialmente o art. 311, inciso II, de modo extensivo? Não se pode entender que esses “casos 
+repetitivos ou em súmula vinculante” do dispositivo seria possível se aplicar outras súmulas que não apenas as vinculantes, 
+casos com repercussão geral, e outras hipóteses?  
+ 
+Art. 311. A tutela da evidência será concedida, independentemente da demonstração de perigo de dano ou de risco ao 
+resultado útil do processo, quando: 
+II - as alegações de fato puderem ser comprovadas apenas documentalmente e houver tese firmada em julgamento de 
+casos repetitivos ou em súmula vinculante; 
+ 
+Tem prevalecido que é possível interpretar expansivamente o art. 311, inciso II, para admitir a tutela de evidência não só 
+nas hipóteses de casos repetitivos e súmulas vinculantes. 
+ 
+Temos dois enunciados do ENFAM nesse sentido: 
+ 
+
+ 
+ 
+ 
+36 
+www.g7juridico.com.br 
+ 
+ENUNCIADOS ENFAM 
+ 
+29. Para a concessão da tutela de evidência prevista no art. 311, III, do CPC/2015, o pedido reipersecutório deve ser 
+fundado em prova documental do contrato de depósito e também da mora. 
+ 
+30. É possível a concessão da tutela de evidência prevista no art. 311, II, do CPC/2015 quando a pretensão autoral estiver 
+de acordo com orientação firmada pelo Supremo Tribunal Federal em sede de controle abstrato de constitucionalidade ou 
+com tese prevista em súmula dos tribunais, independentemente de caráter vinculante. 
+ 
+31. A concessão da tutela de evidência prevista no art. 311, II, do CPC/2015 independe do trânsito em julgado da decisão 
+paradigma. 
+ 
+c) Possibilidade de concessão liminar (311, parágrafo único, e 9º, CPC) 
+ 
+Por opção política, o art. 311, parágrafo único, e art. 9º do CPC, não permitem a concessão de tutela provisória de 
+evidência inaudita altera pars, nas hipóteses do art. 311, I e IV, do CPC. Ou seja, não se permite a concessão sem ouvir o 
+réu. Nas hipóteses dos incisos II e III seria possível.  
+ 
+Art. 311. A tutela da evidência será concedida, independentemente da demonstração de perigo de dano ou de risco ao 
+resultado útil do processo, quando: 
+I - ficar caracterizado o abuso do direito de defesa ou o manifesto propósito protelatório da parte; 
+IV - a petição inicial for instruída com prova documental suficiente dos fatos constitutivos do direito do autor, a que o réu 
+não oponha prova capaz de gerar dúvida razoável. 
+Parágrafo único. Nas hipóteses dos incisos II e III, o juiz poderá decidir liminarmente. 
+ 
+Art. 9º Não se proferirá decisão contra uma das partes sem que ela seja previamente ouvida. 
+Parágrafo único. O disposto no caput não se aplica: 
+I - à tutela provisória de urgência; 
+II - às hipóteses de tutela da evidência previstas no art. 311, incisos II e III ; 
+III - à decisão prevista no art. 701 . 

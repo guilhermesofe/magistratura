@@ -1,0 +1,795 @@
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+DISCIPLINAS COMPLEMENTARES 
+DEFESA DO PATRIMÔNIO PÚBLICO  
+LANDOLFO ANDRADE 
+AULA 5 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Continuação: Ação de Improbidade Administrativa 
+ 
+ 
+Sumário 
+AÇÃO DE IMPROBIDADE ADMINISTRATIVA 
+O NOVO ARTIGO 17-D DA LIA 
+DISCIPLINA PROCESSUAL DA LIA 
+LEGITIMIDADE 
+PROCEDIMENTO DA AÇÃO DE IMPROBIDADE ADMINISTRATIVA 
+COMPETÊNCIA 
+PETIÇÃO INICIAL 
+PEDIDO 
+CITAÇÃO E DEFESA DO RÉU  
+RÉPLICA NA AIA 
+PROVIDÊNCIAS PRELIMINARES 
+ 
+BLOCO 01 
+ 
+AÇÃO DE IMPROBIDADE ADMINISTRATIVA 
+ 
+CF, art. 37 (...) § 4º. Os atos de improbidade administrativa importarão a suspensão dos direitos políticos, a perda da 
+função pública, a indisponibilidade dos bens e o ressarcimento ao erário, na forma e gradação previstas em lei, sem 
+prejuízo da ação penal cabível. 
+ 
+A expressão “sem prejuízo da ação penal cabível” consagra o princípio da independência entre as instâncias, segundo o 
+qual o agente que pratica ato de improbidade administrativa pode responder na esfera civil, por meio da ação de 
+
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+improbidade, sem prejuízo da possibilidade de também responder na esfera penal, caso o mesmo fato também configure 
+crime. 
+ 
+A ação de improbidade administrativa não se insere no âmbito do direito sancionador penal, mas sim no campo do direito 
+sancionador extrapenal. Trata-se de ilícito de natureza civil, dotado de regime jurídico próprio, que se distingue das 
+infrações penais quanto à sua natureza, pressupostos e consequências jurídicas. 
+ 
+Conclusões:  
+● Positivação do princípio da independência entre as instâncias. 
+● Natureza civil da ação de improbidade administrativa: doutrina amplamente majoritária + jurisprudência do STF 
+e STJ. 
+ 
+No STF: “a ação de improbidade é uma ação civil: evidencia-o o artigo 37, §4º, da Constituição, ao explicitar que as 
+sanções que comina à improbidade administrativa serão impostas sem prejuízo da ação penal cabível” (ADI 2797/DF; 
+no mesmo sentido: PET 3240/DF). 
+ 
+No STJ (REsp 1.142.292/PB). 
+ 
+O NOVO ARTIGO 17-D DA LIA: natureza civil da AIA é posta em xeque  
+ 
+LIA, art. 17-D. A ação por improbidade administrativa é repressiva, de caráter sancionatório, destinada à aplicação de 
+sanções de caráter pessoal previstas nesta Lei, e não constitui ação civil, vedado seu ajuizamento para o controle de 
+legalidade de políticas públicas e para a proteção do patrimônio público e social, do meio ambiente e de outros interesses 
+difusos, coletivos e individuais homogêneos.  
+ 
+Parágrafo único. Ressalvado o disposto nesta Lei, o controle de legalidade de políticas públicas e a responsabilidade de 
+agentes públicos, inclusive políticos, entes públicos e governamentais, por danos ao meio ambiente, ao consumidor, a 
+bens e direitos de valor artístico, estético, histórico, turístico e paisagístico, a qualquer outro interesse difuso ou coletivo, 
+à ordem econômica, à ordem urbanística, à honra e à dignidade de grupos raciais, étnicos ou religiosos e ao patrimônio 
+público e social submetem-se aos termos da Lei nº 7.347, de 24 de julho de 1985. 
+ 
+Seria tal regra capaz de modificar a natureza da ação de improbidade administrativa? Não! 
+ 
+
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+Alguns autores passaram a sustentar que, com a nova redação do art. 17-D da Lei de Improbidade Administrativa, a ação 
+de improbidade teria deixado de ostentar natureza de ação civil, passando a ser qualificada como uma ação sancionatória 
+de natureza não penal, inserida no âmbito do direito administrativo sancionador. 
+ 
+A regra prevista no art. 17-D deve ser interpretada em conformidade com a Constituição Federal e em harmonia com as 
+demais disposições da Lei de Improbidade Administrativa, de modo a preservar a coerência do sistema jurídico e a unidade 
+normativa do diploma legal. 
+ 
+● Status constitucional (art. 37, § 4º, CF) – Ao ressalvar a responsabilidade na esfera penal, a Constituição Federal 
+indica que a responsabilização por atos de improbidade administrativa se dá fora do âmbito penal, situando-se 
+na esfera cível lato sensu. Essa distinção evidencia que as sanções por improbidade possuem natureza autônoma 
+em relação às sanções penais, embora possam coexistir quando os mesmos fatos também configurem crime. 
+ 
+● O direito brasileiro adota o pleito cível lato sensu. Isso significa que o processo civil é o mesmo para qualquer área 
+do direito não-penal, ainda que seja possível criar procedimentos especiais e jurisdições especiais. Nas precisas 
+palavras do professor Hermes Zaneti, “natureza cível deve ser entendida aqui como natureza de direito privado, 
+que realmente não é o objeto dessa lei”; 
+ 
+● O novo art. 17, caput, da LIA, com o enunciado dado pela Lei 14.230/2021, determina expressamente a aplicação 
+do procedimento comum previsto no Código de Processo Civil. Ora, como admitir que uma ação que tramita 
+seguindo o rito ordinário do CPC não tenha natureza cível? 
+ 
+● A natureza civil da ação de improbidade administrativa foi reiterada pelo STF no julgamento do Tema 1.199 (RE 
+843989/PR), no qual se decidiu sobre a retroatividade ou não de algumas normas mais benéficas da Lei 
+14.230/2021.  
+ 
+A lei acabou por dizer menos do que pretendia nesse ponto. Ao que tudo indica, a intenção da Lei nº 14.230/2021 não 
+foi afastar a natureza civil da ação de improbidade administrativa, mas sim explicitar que esse instrumento processual 
+não pode ser utilizado como sucedâneo da ação civil pública, uma vez que com ela não se confunde e possui regime 
+jurídico próprio. 
+ 
+A ação de improbidade administrativa é uma espécie de ação coletiva? 
+ 
+Pré-reforma: sim, a ação de improbidade administrativa tem por objeto a tutela de interesses de natureza difusa, a saber, 
+o patrimônio público e a moralidade administrativa.  
+
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+ 
+Desse teor o art. 129, III, da CF: “São funções institucionais do Ministério Público: (...) III - promover o inquérito civil e a 
+ação civil pública, para a proteção do patrimônio público e social, do meio ambiente e de outros interesses difusos e 
+coletivos”.  
+ 
+Doutrina amplamente majoritária e jurisprudência pacífica do STJ e do STF  
+ 
+⮚ No STJ: AgInt no REsp 1784751 / MG, j. 21.02.2022; REsp 507.142/MA, 2.ª Turma, rel. Min. João Otávio de 
+Noronha, j. 15.12.2005; REsp 1085218/RS, 1.ª Turma, rel. Min. Luiz Fux, j. 15.10.2009; REsp 805.080/SP, rel. Min. 
+Denise Arruda, 1.ª Turma, j. 23.06.2009, DJe 06.08.2009; REsp 820.162/MT, rel. Min. José Delgado, 1.ª Turma, j. 
+03.08.2006, DJ 31.08.2006, p. 249; REsp 516.190/MA, rel. Min. João Otávio de Noronha, 2.ª Turma, j. 06.03.2007, 
+DJ 26.03.2007, p. 219; REsp 510150/MA, rel. Min. Luiz Fux, 1.ª Turma, j. 17.02.2004, DJ 29.03.2004 p. 173; REsp 
+1003179/RO, 1.ª Turma, rel. Luiz Fux, DJe 18.08.2008; REsp 1028248/SP, rel. Min. Francisco Falcão, 1ª Turma, DJ 
+30.04.2008; REsp 861566/GO, rel. Min. Luiz Fux, 1.ª Turma, DJ 23.04.2008; REsp 944295/SP, rel. Min. Castro 
+Meira, 2ª Turma, DJ 18.09.2007.  
+ 
+⮚ No STF:  ARE 1175650 RG (Pleno, j. 25.04.2019); Rcl 41557 (2ª T., j. 15.12.2020); Pet 3067 AgR (Pleno, j. 
+19.11.2014) 
+ 
+Pós-reforma: há 2 entendimentos: 
+ 
+1) Não é mais espécie de ação coletiva: Luis Manoel Gomes Junior, Rogerio Favreto e Fredie Didier. 
+ 
+Fundamentos:  
+I. 
+Natureza exclusivamente repressiva da AIA, de caráter sancionador, que não se confunde com uma ação civil 
+pública (art. 17-D);  
+II. 
+Na ação coletiva, o formalismo processual é estruturado de forma a proteger os interesses dos grupos, ao passo 
+que na AIA o formalismo processual é estruturado em ordem a proteger os interesses do réu; e  
+III. 
+Ausência das normas próprias do processo coletivo (ex.: extensão in utilibus da coisa julgada para os membros do 
+grupo). 
+ 
+2) Continua sendo uma espécie de ação coletiva: Fernando Gajardoni, Hermes Zanetti Jr, Daniel Assumpção, Ricardo 
+de Barros Leonel, Gregório Assagra, dentre outros.  
+ 
+Fundamentos:  
+
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+I. 
+Natureza difusa dos bens tutelados pela LIA, reconhecida pela própria CF (art. 129, III) – matriz constitucional;  
+II. 
+Possibilidade de conversão da AIA em ACP (art. 17, §16);  
+III. 
+Dupla face da ação de improbidade administrativa – incidência das regras do microssistema em relação aos outros 
+pedidos deduzidos na ação de improbidade administrativa;  
+IV. 
+Coerência do microssistema de defesa do patrimônio público, haja vista que o artigo 21 da LAE determina a 
+aplicação do rito da LACP às ações de responsabilização por atos lesivos à Administração Pública;  
+V. 
+Previsão no texto reformado de que o MP se valerá do IC para a investigação dos atos de improbidade;  
+VI. 
+Legitimidade superveniente do MP para liquidar e/ou executar a sentença coletiva condenatória na parcela 
+reparatória, a exemplo do que ocorre em todas as sentenças coletivas não executadas por outros legitimados no 
+prazo legal (art. 15 da LACP; art. 16 da LAP e art. 100 do CDC); e 
+VII. 
+As demandas coletivas podem discutir questões que são eminentemente administrativas e tutelar bens jurídicos 
+protegidos pelo direito administrativo.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Na decisão, o STF ressaltou a natureza civil da ação de improbidade administrativa, fazendo referência à jurisprudência 
+da Corte no sentido de que referida ação é uma espécie de ação civil pública, porquanto voltada à tutela de interesse 
+difuso (Patrimônio Público). Identifica-se, neste particular, um importante referencial hermenêutico: a ação de 
+improbidade tem natureza cível e integra o microssistema de tutela coletiva, por imperativo constitucional. 
+ 
+DISCIPLINA PROCESSUAL DA LIA:  
+ 
+Art. 17. A ação para a aplicação das sanções de que trata esta Lei será proposta pelo Ministério Público e seguirá o 
+procedimento comum previsto na Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil), salvo o disposto nesta 
+Lei.     
+    
+I. 
+Normas da própria LIA 
+II. 
+Normas do microssistema de tutela processual coletiva 
+III. 
+Normas do CPC 
+ 
+BLOCO 02 
+ 
+LEGITIMIDADE 
+ 
+Legitimidade Ativa 
+ 
+ADI 7042 – STF - Procedente em parte 
+TRIBUNAL PLENO (j. 31.08.2022) 
+Decisão: O Tribunal, por maioria, julgou parcialmente procedentes os pedidos formulados na ação direta para: (a) 
+declarar a inconstitucionalidade parcial, sem redução de texto, do caput e dos §§ 6º-A e 10-C do art. 17, assim como 
+do caput e dos §§ 5º e 7º do art. 17-B, da Lei 8.429/1992, na redação dada pela Lei 14.230/2021, de modo a 
+restabelecer a existência de legitimidade ativa concorrente e disjuntiva entre o Ministério Público e as pessoas jurídicas 
+interessadas para a propositura da ação por ato de improbidade administrativa e para a celebração de acordos de não 
+persecução civil 9 (...);  
+
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+Art. 17. A ação para a aplicação das sanções de que trata esta Lei será proposta pelo Ministério Público e seguirá o 
+procedimento comum previsto na Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil), salvo o disposto nesta 
+Lei. 
+     
+Pré-reforma: Ministério Público + Pessoa jurídica interessada  
+ 
+Pós-reforma: Ministério Público 
+ 
+A alteração na legitimidade ativa promovida pela reforma da Lei de Improbidade Administrativa foi objeto de controle 
+concentrado de constitucionalidade, ocasião em que o Supremo Tribunal Federal conferiu interpretação conforme à 
+Constituição ao dispositivo impugnado. 
+ 
+Na oportunidade, a Corte entendeu que lei ordinária não pode excluir a legitimidade de instituições e entidades da 
+administração pública para a propositura de ações de improbidade administrativa. 
+ 
+Assim, firmou-se o entendimento de que tais entes permanecem legitimados para o ajuizamento de ações de 
+improbidade administrativa, preservando-se a amplitude dos mecanismos institucionais destinados à tutela do 
+patrimônio público e da moralidade administrativa. 
+ 
+STF - ADI 7042-MC/DF: o STF decidiu que as instituições e entidades da administração pública (União, governos 
+estaduais e municipais) lesadas por atos tipificados na LIA podem propor ações de improbidade administrativa. Relator 
+das ações, o Ministro Alexandre de Moraes fundamentou sua decisão nos princípios constitucionais da proibição do 
+retrocesso no combate à improbidade administrativa, do acesso à jurisdição e da eficiência. Em respeito às citadas 
+normas constitucionais, a previsão do §1º, do art. 129 da Constituição Federal indica um comando impeditivo à previsão 
+de exclusividade por parte do Ministério Público nas ações civis por ato de improbidade administrativa, impondo, assim, 
+a necessidade de uma interpretação teleológica do texto constitucional (j. 17.02.2022). 
+ 
+CF, Art. 129 (...) § 1º - A legitimação do Ministério Público para as ações civis previstas neste artigo não impede a de 
+terceiros, nas mesmas hipóteses, segundo o disposto nesta Constituição e na lei. 
+ 
+Natureza jurídica da legitimação:  
+ 
+● Ministério Público: legitimado extraordinário (art. 129, III); 
+● Pessoa jurídica interessada: legitimada ordinária (art. 23, I, CF – ADI 7042); 
+ 
+Art. 23. É competência comum da União, dos Estados, do Distrito Federal e dos Municípios: 
+I - zelar pela guarda da Constituição, das leis e das instituições democráticas e conservar o patrimônio público; 
+ 
+Pela menção à regra de competência fixada no art. 23, I, da CF, é imperioso concluir que as entidades particulares 
+referidas nos §§ 6º e 7º do art. 1.º da LIA não possuem legitimidade ativa. 
+ 
+● Legitimidade disjuntiva e concorrente; 
+● Litisconsórcio facultativo entre legitimados 
+ 
+Na ação ajuizada pelo MP, qual será a posição processual da pessoa jurídica interessada? 
+ 
+Pré-reforma: art. 17, § 3º, da LIA, c.c. o art. 6.º, § 3.º, da Lei 4.717/1965:  
+a) Contestar o pedido e atuar no polo passivo (litisconsórcio facultativo passivo); 
+b) Aderir ao pedido do autor e atuar no polo ativo (litisconsórcio facultativo ativo); ou 
+c) Manter-se inerte e, por consequência, fora da relação jurídica processual.   
+ 
+Pós-reforma: art. 17, § 14, da LIA 
+
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+ 
+Art. 17, § 14. Sem prejuízo da citação dos réus, a pessoa jurídica interessada será intimada para, caso queira, intervir no 
+processo. 
+ 
+● Qualidade dessa intervenção? 
+● Momento para a intimação?  
+ 
+A LIA não disciplina expressamente a qualidade da intervenção, tampouco o momento em que deve ser intimada. Embora 
+a questão ainda não tenha solução pacífica, há entendimento de que se deve aplicar o procedimento anteriormente 
+adotado, com base nas normas do microssistema da tutela coletiva. Diante da lacuna legislativa, aplica-se o artigo 6º, § 
+3º, da Lei nº 4.717/1965. Além disso, a intimação da pessoa jurídica interessada deve após a resposta do réu. 
+ 
+Ausência de intimação da pessoa jurídica interessada gera nulidade? 
+ 
+Não! 
+ 
+Fundamentos: (i) litisconsórcio facultativo; (ii) princípio da instrumentalidade das formas (CPC, art. 277). 
+ 
+CPC, Art. 277. Quando a lei prescrever determinada forma, o juiz considerará válido o ato se, realizado de outro modo, 
+lhe alcançar a finalidade. 
+ 
+No STJ: REsp 886.524/SP. 
+ 
+A posição assumida pela pessoa jurídica interessada na ação de improbidade proposta pelo MP é retratável?  
+ 
+O STJ já vinha admitindo a retratação nas ações populares, condicionada à presença de interesse público, sob os 
+seguintes argumentos:   
+  
+I. 
+Se a Administração Pública pode revogar e anular seus atos, poderá também alterar sua posição no curso da 
+demanda; 
+II. 
+Não há que se falar em preclusão, uma vez que a LAP não traz limitação quanto ao momento em que deve ser 
+realizada a migração; 
+III. 
+O art. 17 da LAP preceitua que a entidade pode, ainda que tenha contestado a ação, proceder à execução da 
+sentença na parte que lhe caiba, ficando evidente a viabilidade de composição do polo ativo a qualquer tempo 
+(cf. REsp 945.238/SP). 
+ 
+❖ Também vinha admitindo essa retratação na AIA: 
+ 
+“O deslocamento de pessoa jurídica de Direito Público do polo passivo para o ativo na Ação Civil Pública é possível, quando 
+presente o interesse público, a juízo do representante legal ou do dirigente, nos moldes do art. 6º, § 3º, da Lei 4.717/1965, 
+combinado com o art. 17, § 3º, da Lei de Improbidade Administrativa” (STJ, AgRg no REsp 1.012.960 – PR). 
+ 
+● art. 17, §3º, da LIA. c.c. art. 6º, § 3º, LAP;  
+● art. 5º, § 2º, LACP - faculta ao Poder Público “habilitar-se como litisconsorte de qualquer das partes”. 
+● Não vislumbro razões para modificar esse entendimento pós-reforma da LIA: atual artigo 17, § 14    
+ 
+Decomposição de pedidos – presença da pessoa jurídica interessada em ambos os polos – é possível? 
+ 
+“In casu, a União é demandada para cumprir obrigação de fazer consistente na exação do dever de fiscalizar a atuação 
+dos delegatários do SUS e, ao mesmo tempo, beneficiária do pedido formulado de recomposição de seu patrimônio por 
+força de repasse de verbas. Revelam-se notórios, o interesse e a legitimidade da União, quanto a esse outro pedido de 
+reparação pecuniária, mercê de no mérito aferir-se se realmente a entidade federativa maior deve ser compelida a fazer 
+
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+o que consta do pedido do parquet. Recurso especial desprovido para manter a União em ambos os polos em relação 
+aos pedidos distintos em face da mesma formulados (STJ, REsp 791.042/PR)”. 
+ 
+❖ Ex.: Projeto Especial – transporte clandestino no município X – ação improbidade – aplicação das sanções ao 
+agente ímprobo e condenação do Município em obrigação de fazer 
+ 
+BLOCO 03 
+ 
+Legitimidade Passiva 
+ 
+a) agentes públicos (LIA, art. 2.º) – aquele que exerce função na administração pública (sentido estrito) ou nos entes 
+privados previstos na lei (por equiparação);  
+ 
+b) terceiros que induziram ou concorreram para a prática do ato (LIA, art. 3.º). 
+ 
+Art. 3º As disposições desta Lei são aplicáveis, no que couber, àquele que, mesmo não sendo agente público, induza ou 
+concorra dolosamente para a prática do ato de improbidade.  
+ 
+Em relação aos terceiros, tem-se um litisconsórcio passivo necessário? Não!  
+ 
+Não se trata de hipótese de litisconsórcio passivo necessário.  
+ 
+A LIA não prevê expressamente essa forma de litisconsórcio, e a própria natureza da relação jurídica discutida na ação 
+não exige o litisconsórcio passivo.  
+ 
+É perfeitamente possível o ajuizamento da ação contra apenas um dos responsáveis pelos atos de improbidade. 
+ 
+CPC, Art. 114.  O litisconsórcio será necessário por disposição de lei ou quando, pela natureza da relação jurídica 
+controvertida, a eficácia da sentença depender da citação de todos que devam ser litisconsortes. 
+ 
+No STJ: REsp 896.044/PA  
+ 
+Pode o particular figurar sozinho no polo passivo de uma ação de improbidade administrativa 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Exceção? 
+ 
+a) Acordo de Não Persecução Civil - ANPC celebrado com o agente público – negativa do particular; 
+ 
+b) Provas a respeito da responsabilidade do particular são supervenientes ao ajuizamento da ação de improbidade 
+em face do agente público, não havendo mais a possibilidade de aditar a petição inicial para inserir o particular 
+no polo passivo; 
+ 
+c) Ação de improbidade administrativa ajuizada exclusivamente contra particular quando há pretensão de 
+responsabilizar agentes públicos pelos mesmos fatos em outra demanda conexa (ARESp 1402806/TO, j. 
+19.10.2021, informativo n. 714). 
+ 
+Os arts. 1.º e 3.º da Lei 8.429/92 são expressos ao prever a responsabilização de todos, agentes públicos ou não, que 
+induzam ou concorram para a prática do ato de improbidade ou dele se beneficiem sob qualquer forma, direta ou 
+indireta. Não figurando no polo passivo qualquer agente público, não há como o particular figurar sozinho como réu 
+em Ação de Improbidade Administrativa (REsp 1.155.992/PA). 
+
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+Sucessão processual no polo passivo 
+ 
+Art. 8° O sucessor ou o herdeiro daquele que causar dano ao erário ou que se enriquecer ilicitamente estão sujeitos 
+apenas à obrigação de repará-lo até o limite do valor da herança ou do patrimônio transferido. 
+ 
+1. Falecimento antes do início da ação: será proposta contra o sucessor (espólio ou herdeiros); 
+ 
+2. Falecimento no curso da ação: sucessão processual, na forma dos arts. 689 (habilitação) e 313, § 2º, I, do CPC   
+ 
+Lembrando: 
+ 
+São transmissíveis aos sucessores as apenas seguintes cominações: 
+a) Ressarcimento do dano; 
+b) Perdimento dos bens; e 
+ 
+PROCEDIMENTO DA AÇÃO DE IMPROBIDADE ADMINISTRATIVA 
+ 
+Art. 17. A ação para a aplicação das sanções de que trata esta Lei será proposta pelo Ministério Público e seguirá o 
+procedimento comum previsto na Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil), salvo o disposto nesta 
+Lei. (Redação dada pela Lei nº 14.230, de 2021) (Vide ADIN 7043) 
+ 
+● Eliminação da fase de admissibilidade da ação (art. 17, §§ 6.º a 12)  
+ 
+● Procedimento comum (CPC) – ressalvadas as particularidades procedimentais da própria LIA.  
+ 
+COMPETÊNCIA 
+ 
+Competência de jurisdição  
+ 
+Justiça Especializada X Justiça Comum (critério material) 
+ 
+● Justiça Eleitoral? (CF, art. 14, § 10) Não, a competência da justiça eleitoral é para decidir questões relacionadas 
+ao processo eleitoral e a ação de improbidade administrativa tem como causa de pedir questões estranhas ao 
+processo eleitoral. 
+o STJ: CC 36.533/MG (ACP) 
+o TSE, RCED n.º 698, de 25.6.2009 
+o Atenção: ARE 1.428.742/SP (Tema 1260 – ato de improbidade e crime eleitoral) 
+ 
+Tema 1260: Crime eleitoral e improbidade administrativa: (I) a possibilidade de dupla responsabilização por crime eleitoral 
+– “caixa dois” – (art. 350 do Código Eleitoral) e ato de improbidade administrativa (Lei 8.429/1992); (II) Justiça competente 
+para julgar ação de improbidade administrativa por ato que também configure crime eleitoral. Art. 350 da Lei 4.737/1965. 
+ 
+Descrição: Recurso extraordinário em que se discute, à luz dos artigos 5º, LIII, e 93, IX, da Constituição Federal, 
+entendimento do Tribunal de origem de que (i) a omissão de doação de recursos a companhas eleitorais (caixa dois), 
+tipificada como crime eleitoral no art. 350 da Lei 4.737/1965, possa também ser objeto de investigação sobre a existência 
+de eventual ato ímprobo do agente público, quando praticado no exercício do cargo e para beneficiar o doador (Lei 
+8.429/1992, na redação da Lei 14.230/2021); e (ii) havendo indícios da prática de atos de improbidade administrativa, 
+seria competente a Justiça estadual, e não a eleitoral, para processar e julgar a lide ajuizada, no caso, pelo Ministério 
+Público. 
+ 
+● Justiça do Trabalho? (CF, art. 114) Não. 
+o STF: Ag no ARE 798293/RJ, 2ª T., j. 08.09.2015/ Súmula 736. 
+
+ 
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+o TST: RR 531-3-.2003.5.14.0402 
+ 
+Justiça Militar? 
+ 
+● Justiça Militar da União: competência para processar e julgar os crimes militares definidos em lei (art. 124, caput, 
+CF) – não é competente para processar e julgar ação de improbidade administrativa 
+ 
+● Justiça Militar Estadual: competência para processar e julgar os crimes militares definidos em lei + ações judiciais 
+cíveis contra atos disciplinares (CF, art. 125, § 4º) – é competente para processar e julgar ação de improbidade 
+administrativa 
+ 
+CF, art. 125, § 4º. Compete à Justiça Militar estadual processar e julgar os militares dos Estados, nos crimes militares 
+definidos em lei e as ações judiciais contra atos disciplinares militares, (...)  
+ 
+⮚ Na hipótese em que o ato de improbidade administrativa decorrer de um ato disciplinar praticado por servidor 
+militar estadual (ex.: recebimento de propina na condução de um processo administrativo disciplinar), o STF tem 
+entendido que a correspondente ação de improbidade administrativa será da competência da Justiça Militar 
+estadual – RE 972778/SE, Rel. Min. Dias Toffoli).   
+ 
+Justiça Comum: Justiça Federal X Justiça Estadual ou Distrital 
+ 
+⮚ Competência civil da Justiça Federal 
+ 
+CF, Art. 109. Aos juízes federais compete processar e julgar: 
+I - as causas em que a União, entidade autárquica ou empresa pública federal forem interessadas na condição de autoras, 
+rés, assistentes ou oponentes, exceto as de falência, as de acidentes de trabalho e as sujeitas à Justiça Eleitoral e à Justiça 
+do Trabalho;  
+ 
+Critério ratione personae: estabelece, portanto, competência absoluta em razão da pessoa (ratione personae), 
+configurada pela presença dos entes elencados no dispositivo constitucional na relação processual, independentemente 
+da natureza da relação jurídica litigiosa. 
+ 
+BLOCO 04 
+ 
+A simples presença do MPF no polo ativo da ação atrai a competência da Justiça Federal? 
+ 
+A presença do MPF atrai, num primeiro momento, a competência da Justiça Federal. No entanto, essa competência não 
+se mantém automaticamente. Para a permanência do processo na Justiça Federal, que o juiz da causa verifique a 
+existência de interesse jurídico da União ou de alguma das entidades referidas no art. 109, I, da CF. Ausente esse interesse, 
+a competência será da Justiça Estadual. 
+ 
+STF: RE 669.952 AGR-ED/BA, Plenário, j. 09.11.2016 
+  
+i. 
+No momento da propositura, a competência para processar e julgar ação proposta pelo MPF é da Justiça Federal 
+– aqui se está, ainda, a observar unicamente a parte processual;  
+ 
+ii. 
+A presença do MPF no polo ativo, entretanto, não é suficiente para determinar a perpetuação da competência da 
+Justiça Federal; se não houver interesse da União, fica afastada a legitimidade do Ministério Público Federal, com 
+o consequente deslocamento da competência para outro ramo do Judiciário 
+ 
+STJ: mesma linha – cf. AgRg no REsp 1383054 / RS6;  
+ 
+
+ 
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+INCORPORAÇÃO AO PATRIMÔNIO MUNICIPAL DE VERBA RECEBIDA DA UNIÃO 
+ 
+A fixação da competência depende da análise das pessoas que figuram nos polos da ação (CF, Art. 109, I):  
+ 
+Legitimidade ativa concorrente e disjuntiva entre a União e o Município, entre o Ministério Público Federal e o Ministério 
+Público Estadual; 
+ 
+Súmulas 208 e 209 referem-se a matéria penal, havendo necessidade de temperamento; 
+ 
+Entendimento pacífico na jurisprudência do STJ (CC 131.323-TO, 1ª Seção, rel. Min. Napoleão Nunes Maia Filho, j. 
+25.03.2015; CC 174.764-MA, Rel. Min. Mauro Campbell Marques, 1ª Seção, por unanimidade, julgado em 09/02/2022 
+(Info 724). 
+ 
+Nas ações de ressarcimento ao erário e improbidade administrativa ajuizadas em face de eventuais irregularidades 
+praticadas na utilização ou prestação de contas de valores decorrentes de convênio federal, o simples fato de as verbas 
+estarem sujeitas à prestação de contas perante o Tribunal de Contas da União, por si só, não justifica a competência da 
+Justiça Federal. Igualmente, a mera transferência e incorporação ao patrimônio municipal de verba desviada, no âmbito 
+civil, não pode impor de maneira absoluta a competência da Justiça Estadual. Se houver manifestação de interesse jurídico 
+por ente federal que justifique a presença no processo, (v.g. União ou Ministério Público Federal) regularmente 
+reconhecido pelo Juízo Federal nos termos da Súmula 150/STJ, a competência para processar e julgar a ação civil de 
+improbidade administrativa será da Justiça Federal. As Súmulas 208 e 209 do STJ provêm da 3ª Seção do STJ e versam 
+hipóteses de fixação da competência em matéria penal, em que basta o interesse da União ou de suas autarquias para 
+deslocar a competência para a Justiça Federal, nos termos do inciso IV do art. 109 da CF. Logo, não podem ser utilizadas 
+como critério para as demandas cíveis. Diante disso, é possível afirmar que a competência cível da Justiça Federal deve 
+ser definida em razão da presença das pessoas jurídicas de direito público previstas no art. 109, I, da CF/88 na relação 
+processual, seja como autora, ré, assistente ou oponente e não em razão da natureza da verba federal sujeita à fiscalização 
+do TCU. Assim, em regra, compete à Justiça Estadual processar e julgar agente público acusado de desvio de verba 
+recebida em razão de convênio firmado com o ente federal, salvo se houver a presença das pessoas jurídicas de direito 
+público previstas no art. 109, I, da CF/88 na relação processual. STJ. 1ª Seção. CC 174.764-MA, Rel. Min. Mauro Campbell 
+Marques, julgado em 09/02/2022 (Info 724). 
+ 
+Atualmente, o entendimento do STJ é no sentido de que a competência deve ser definida com base nas partes que figuram 
+no polo ativo e passivo da ação (critério ratione personae). Assim, somente se a União e/ou entidade federal for parte 
+no processo, haverá competência da Justiça Federal. Na ausência dessas pessoas jurídicas federais, a competência será 
+da Justiça Estadual, ainda que os recursos desviados sejam de origem federal. 
+ 
+Malversação ou desvio de verbas públicas oriundas do FUNDEB:  
+ 
+Qual Justiça será competente? Para o STF (Ação Civil Originária 1.109/SP, Pleno, j. 05.10.2011), é preciso delimitar 
+adequadamente a natureza civil ou criminal da matéria envolvida: 
+ 
+a) Para fins penais: a competência é da Justiça Federal (CF, art. 109, IV): a política nacional de educação é de interesse da 
+União; 
+ 
+b) Para fins da LIA (civis), convém distinguir:  
+ 
+I. 
+quando não houver repasse de recursos federais a título de complementação, será competente a Justiça Estadual; 
+e 
+ 
+II. 
+quando houver repasse de recursos federais a título de complementação, deverão ser observadas as regras do 
+art. 109, I, da CF. 
+ 
+
+ 
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+Conclusão: o MP estadual sempre terá legitimidade para ajuizar ação de improbidade administrativa em caso de desvio 
+de recursos do FUNDEB (MPRJ). 
+ 
+Competência de Foro 
+ 
+Pré-reforma 
+● Omissão da LIA 
+● Aplicação do art. 2.º da LACP: local do dano 
+ 
+Art. 2º As ações previstas nesta Lei serão propostas no foro do local onde ocorrer o dano, cujo juízo terá competência 
+funcional para processar e julgar a causa. 
+ 
+⮚ ratio legis: proporcionar maior celeridade no processamento, na instrução e, por conseguinte, no julgamento do 
+feito. 
+ 
+Jurisprudência 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Pós-reforma 
+● Suprida a omissão: 
+ 
+Art. 17 (...) § 4º-A.  A ação a que se refere o caput deste artigo deverá ser proposta perante o foro do local onde ocorrer 
+o dano ou da pessoa jurídica prejudicada. 
+ 
+● A Lei disse menos do que queria: “local da sede da pessoa jurídica lesada”. 
+ 
+● Maior proximidade do juiz com a prova e com a repercussão do ato praticado na comunidade: princípios da 
+celeridade processual, duração razoável do processo e ampla defesa.  
+ 
+● Competência de foro de natureza absoluta, ou funcional (art. 2º da LACP).  
+ 
+Atos de improbidade praticados em diferentes unidades da federação (possível abrangência nacional do dano) – qual 
+o foro competente? 
+ 
+“CONFLITO NEGATIVO DE COMPETÊNCIA. AÇÃO DE IMPROBIDADE ADMINISTRATIVA. LOCAL DO DANO - ART. 2º DA LEI 
+7.347/85. DIVERGÊNCIA QUANTO À AMPLITUDE DO DANO. PREVALÊNCIA DA LOCALIDADE ONDE SE LOCALIZAM A MAIOR 
+PARTE DOS ELEMENTOS PROBATÓRIOS. PREJUÍZOS MAIS GRAVES SOBRE A SEDE DE TRABALHO DOS SERVIDORES 
+PÚBLICOS ENVOLVIDOS. INTERPRETAÇÃO TELEOLÓGICA. CELERIDADE PROCESSUAL, AMPLA DEFESA E RAZOÁVEL 
+DURAÇÃO DO PROCESSO” (STJ, 1ª Seção, CC 97.351/SP). 
+ 
+● Competência do local alvo da maioria dos atos ímprobos; 
+ 
+● Não se aplicou a regra do artigo 93, II, do CDC (foro da capital do Estado ou do DF, para os danos de âmbito 
+regional ou nacional); 
+ 
+“Não há na Lei 8.429/92 regramento específico acerca da competência territorial para processar e julgar as ações de 
+improbidade. Diante de tal omissão, tem-se aplicado, por analogia, o art. 2.º da Lei 7.347/85, ante a relação de mútua 
+complementaridade entre os feitos exercitáveis em âmbito coletivo, autorizando-se que a norma de integração seja 
+obtida no âmbito do microssistema processual da tutela coletiva” (STJ, CC 97.351/SP, rel. Min. Castro Meira, 1.ª Seção, 
+j. 27.05.2009). 
+
+ 
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+● Prestação jurisdicional mais eficiente, em linha com a ideia de competência adequada.   
+ 
+BLOCO 05 
+ 
+Existe prerrogativa de foro na esfera de improbidade? 
+ 
+STF - Pet 3240/DF – Pleno (por maioria, j. 10.05.2018)  
+ 
+1) “O foro especial por prerrogativa de função previsto na Constituição Federal (CF) em relação às infrações penais 
+comuns não é extensível às ações de improbidade administrativa”. 
+ 
+2) “Os agentes políticos, com exceção do Presidente da República (CF, art. 85, V), encontram-se sujeitos a duplo 
+regime sancionatório, de modo que se submetem tanto à responsabilização civil pelos atos de improbidade 
+administrativa quanto à responsabilização político-administrativa por crimes de responsabilidade”. 
+ 
+Conexão e juízo prevento 
+ 
+Art. 17 (...) § 5º A propositura da ação a que se refere o caput deste artigo prevenirá a competência do juízo para todas 
+as ações posteriormente intentadas que possuam a mesma causa de pedir ou o mesmo objeto. 
+ 
+CPC, Art. 55. Reputam-se conexas 2 (duas) ou mais ações quando lhes for comum o pedido ou a causa de pedir. 
+ 
+O momento para aferir a prevenção será: 
+ 
+1. o do protocolo (registro), onde só houver um juízo potencialmente competente; 
+2. o da distribuição, onde houver mais de um juízo potencialmente competente. 
+ 
+PETIÇÃO INICIAL 
+ 
+Art. 17 (...) § 6º A petição inicial observará o seguinte:          
+I - deverá individualizar a conduta do réu e apontar os elementos probatórios mínimos que demonstrem a ocorrência das 
+hipóteses dos arts. 9º, 10 e 11 desta Lei e de sua autoria, salvo impossibilidade devidamente fundamentada; 
+II - será instruída com documentos ou justificação que contenham indícios suficientes da veracidade dos fatos e do dolo 
+imputado ou com razões fundamentadas da impossibilidade de apresentação de qualquer dessas provas, observada a 
+legislação vigente, inclusive as disposições constantes dos arts. 77 e 80 da Lei nº 13.105, de 16 de março de 2015 (Código 
+de Processo Civil).      
+ 
+Indeferimento da petição inicial 
+ 
+Art. 17 (...) § 6º-B A petição inicial será rejeitada nos casos do art. 330 da Lei nº 13.105, de 16 de março de 2015 (Código 
+de Processo Civil), bem como quando não preenchidos os requisitos a que se referem os incisos I e II do § 6º deste artigo, 
+ou ainda quando manifestamente inexistente o ato de improbidade imputado. 
+ 
+Hipóteses de rejeição: 
+1. As mesmas previstas no artigo 330 do CPC (inépcia, parte manifestamente ilegítima etc.); 
+2. Desatendimento dos requisitos do artigo 17, § 6º, I e II; 
+3. Manifesta inexistência do ato de improbidade administrativa (sentença definitiva). 
+ 
+Recurso cabível: apelação, com efeito regressivo, por analogia ao previsto no CPC   
+         
+PEDIDO 
+ 
+
+ 
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+Espécies de pretensão: 
+a) Repressivo-punitiva           
+b) Repressivo-reparatória 
+ 
+É possível a cumulação de outros pedidos, de natureza diferente?  
+ 
+Dois entendimentos:  
+ 
+1) Sim, com base no artigo 321, § 1º, do CPC.  
+I - os pedidos sejam compatíveis entre si; 
+II - seja competente para conhecer deles o mesmo juízo; 
+III - seja adequado para todos os pedidos o tipo de procedimento. 
+ 
+2) Não. A AIA é exclusivamente sancionatória   
+ 
+CITAÇÃO E DEFESA DO RÉU  
+ 
+Art. 17 (...) § 7º Se a petição inicial estiver em devida forma, o juiz mandará autuá-la e ordenará a citação dos requeridos 
+para que a contestem no prazo comum de 30 (trinta) dias, iniciado o prazo na forma do art. 231 da Lei nº 13.105, de 16 
+de março de 2015 (Código de Processo Civil). 
+ 
+● Embora não haja previsão de designação de audiência de conciliação (art. 334 do CPC), nada impede que o juiz a 
+designe, para os fins do art. 17-B da LIA (ANPC) 
+ 
+● A expressa menção ao prazo comum de 30 dias retira a possibilidade de que esse prazo seja contado em dobro, 
+ainda que caracterizada a hipótese prevista no artigo. 229 do CPC.    
+ 
+RÉPLICA NA AIA 
+ 
+Art. 17 (...) § 10-C. Após a réplica do Ministério Público (...)       
+ 
+I. 
+Alegação de defesa de mérito indireta (art. 350 do CPC): ex.: prescrição. 
+II. 
+Alegação de preliminares (art. 351 do CPC): ex.: coisa julgada, ilegitimidade de parte etc. 
+III. 
+Juntada de documentos pelo réu (art. 437 do CPC). 
+ 
+Prazo? Por uma questão de isonomia processual, o prazo para a réplica na AIA deverá ser de 30 (trinta) dias. 
+ 
+PROVIDÊNCIAS PRELIMINARES  
+ 
+Art. 17 (...) § 10-B. Oferecida a contestação e, se for o caso, ouvido o autor, o juiz:         
+I - procederá ao julgamento conforme o estado do processo, observada a eventual inexistência manifesta do ato de 
+improbidade;        
+ 
+Obs.1: inexistência de preclusão temporal: nos termos do art. 17, §11, “Em qualquer momento do processo, verificada a 
+inexistência do ato de improbidade, o juiz julgará a demanda improcedente”.    
+ 
+Obs.2:  análise crítica - na fase de julgamento conforme o estado do processo, o juiz da ação de improbidade poderá:  
+(i) 
+Extinguir o processo sem resolução de mérito (art. 354); 
+(ii) 
+Promover o julgamento antecipado do mérito (art. 355 do CPC); ou  
+(iii) 
+Promover o julgamento antecipado parcial do mérito (art. 356 do CPC).  
+ 
+Art. 17 (...) § 10-B, II - poderá desmembrar o litisconsórcio, com vistas a otimizar a instrução processual.    

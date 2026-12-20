@@ -1,0 +1,574 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO II 
+CLEBER MASSON 
+DIREITO PENAL 
+AULA 3 
+ 
+ 
+ROTEIRO DE AULA  
+ 
+Sumário 
+FIXAÇÃO DO REGIME PRISIONAL 
+1. Regime prisional: conceito e espécies 
+2. Regime inicial de cumprimento da pena privativa de liberdade 
+2.1. Fatores determinantes na fixação do regime inicial 
+2.2. Competência para fixação do regime prisional 
+2.3. Fixação do regime inicial e concurso de crimes (concurso material ou formal e crime continuado) 
+2.4. Regime inicial e crimes hediondos ou equiparados 
+3. Pena de reclusão 
+3.1. Critérios 
+4. Pena de detenção 
+4.1. Critérios 
+5. Pena de prisão simples 
+6. Pena-base no mínimo legal e regime prisional mais gravoso do que o correspondente à pena aplicada 
+REINCIDÊNCIA 
+1. Introdução: 
+2. Natureza jurídica: art. 61, I, do Código Penal 
+3. Conceito 
+4. Prova da reincidência 
+5. Crime e contravenção penal 
+6. Espécies de reincidência 
+7. Validade da condenação para fins de reincidência: Art. 64, inc. I, do Código Penal 
+8. Crimes militares e políticos: art. 64, inc. II, do Código Penal 
+9. Reincidência e maus antecedentes 
+10. Terminologias: reincidente, primário, tecnicamente primário e multireincidente 
+ 
+Bloco 01: 
+FIXAÇÃO DO REGIME PRISIONAL 
+1. Regime prisional: conceito e espécies 
+O regime prisional também é chamado de regime penitenciário e sistema prisional ou sistema 
+penitenciário. 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+ 
+- Conceito: é o meio pelo qual se efetiva o cumprimento da pena privativa de liberdade. 
+ 
+Art. 33, § 1º, do Código Penal: “Considera-se: 
+a) regime fechado a execução da pena em estabelecimento de segurança máxima ou média; 
+b) regime semi-aberto a execução da pena em colônia agrícola, industrial ou estabelecimento similar; 
+c) regime aberto a execução da pena em casa de albergado ou estabelecimento adequado.” 
+ 
+O art. 33, § 1º, do CP se refere à pena privativa de liberdade (reclusão ou detenção, prisão simples). 
+ 
+Obs.: o regime semiaberto também pode ser chamado de regime semi fechado. 
+ 
+A Lei 11.671/08 trata do regime fechado de segurança máxima - é um regime fechado com 
+características especiais.  
+ 
+2. Regime inicial de cumprimento da pena privativa de liberdade 
+O juiz fixa o regime inicial de cumprimento da pena privativa de liberdade na sentença condenatória, 
+mas também pode ser fixado pelo tribunal. 
+ 
+O tribunal pode condenar e fixar o regime inicial de cumprimento da pena privativa de liberdade em 
+grau de recurso, quando a sentença é absolutória, ou nos crimes de competência originária do próprio 
+tribunal.  
+ 
+Art. 33, §§ 2º e 3º, do Código Penal: 
+“§ 2º - As penas privativas de liberdade deverão ser executadas em forma progressiva, segundo o 
+mérito do condenado, observados os seguintes critérios e ressalvadas as hipóteses de transferência a 
+regime mais rigoroso: 
+a) o condenado a pena superior a 8 (oito) anos deverá começar a cumpri-la em regime fechado; 
+b) o condenado não reincidente, cuja pena seja superior a 4 (quatro) anos e não exceda a 8 (oito), 
+poderá, desde o princípio, cumpri-la em regime semi-aberto; 
+c) o condenado não reincidente, cuja pena seja igual ou inferior a 4 (quatro) anos, poderá, desde o 
+início, cumpri-la em regime aberto. 
+§ 3º - A determinação do regime inicial de cumprimento da pena far-se-á com observância dos critérios 
+previstos no art. 59 deste Código.” 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+ 
+O CP e a Lei de Execução Penal adotam o sistema progressivo de cumprimento da pena - o condenado 
+inicia o cumprimento da pena em determinado regime e depois de cumprir parte da pena passa para 
+o regime mais brando (exemplo: regime fechado => regime semiaberto => regime aberto). 
+ 
+No trecho “observados os seguintes critérios e ressalvadas as hipóteses de transferência a regime mais 
+rigoroso” o CP se refere a regressão (regime aberto => regime fechado). 
+ 
+2.1. Fatores determinantes na fixação do regime inicial 
+a) Reincidência ou primariedade: o condenado reincidente inicia o cumprimento da pena privativa de 
+liberdade em regime aberto. Contudo, a fixação do regime inicial do condenado primário dependerá 
+da quantidade da pena 
+ 
+b) Quantidade da pena aplicada: ; e 
+ 
+c) Circunstâncias judiciais (art. 59, caput, do CP). 
+ 
+2.2. Competência para fixação do regime prisional 
+A competência para fixação do regime prisional é do “juiz” da ação penal - juiz de primeira instância 
+ou o tribunal nos casos de competência originária. 
+ 
+- Superveniência de novas condenações durante o cumprimento da pena: o regime prisional é 
+definido pelo juízo da execução. 
+ 
+Exemplo: enquanto “A” cumpre a pena privativa de liberdade em regime semiaberto surgem outras 
+condenações. 
+ 
+Obs.: o juiz da execução penal não pode fixar o regime inicial da pena privativa de liberdade, mas pode 
+adaptar o regime prisional a depender da quantidade da pena final nos casos de superveniência de 
+condenação durante seu cumprimento. 
+ 
+Exemplo: enquanto “A” cumpre pena de 05 anos em regime semiaberto sobrevém nova condenação 
+também de 05 anos - nesse caso, o juiz da execução ao somar as penas deve fixar o regime fechado. 
+ 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+2.3. Fixação do regime inicial e concurso de crimes (concurso material ou formal e crime continuado) 
+O juiz deve observar a pena final. 
+ 
+Exemplo: “A” é condenado a três penas - a primeira de 04 anos, a segunda de 03 anos e a terceira de 
+02 anos - como a pena final é 09 anos, o juiz deve fixar o regime fechado. 
+ 
+2.4. Regime inicial e crimes hediondos ou equiparados  
+A Lei 8.072/90 é a lei dos crimes hediondos. Inicialmente, ela estabeleceu que a pena privativa de 
+liberdade deveria ser cumprida integralmente em regime fechado. 
+ 
+O STF defendeu a constitucionalidade dessa previsão por 15 anos. Com a Lei 9.455/97, o regime inicial 
+de cumprimento da pena do crime de torutura é fixado como inicialmente em regime fechado.  
+ 
+Como o crime de tortura é crime equiparado a hediondo, surgiu o posicionamento no sentido de que 
+os demais crimes hediondo também deveriam ter o mesmo tratamento. 
+ 
+Inicialmente, o STF manteve seu posicionamento e editou a Súmula 698: “não se estende aos demais 
+crimes hediondos a admissibilidade de progressão no regime de execução da pena aplicada ao crime 
+de tortura”.  
+ 
+Bloco 03: 
+Entretanto, em 2005, quando o então Ministro da Justiça afirmou em entrevista que a lei dos crimes 
+hediondos deveria ser revista diante da superlotação do sistema prisional, os Ministros do STF 
+mudaram o posicionamento da Corte que a partir de então passou a considerar como inconstitucional 
+o dispositivo que estabelecia o regime de cumprimento da pena dos crime hediondos como 
+integralmente em regime fechado no julgamento de um HC que tratava de um caso de estupro de 
+vulnerável. 
+ 
+Nesse contexto, a teoria da transcendência dos motivos determinantes no controle de 
+constitucionalidade, também chamada de inconstitucionalidade por arrastamento, é criada pelo STF 
+ao conceder efeito erga omnes a uma decisão proferida em ação individual. 
+ 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+Posteriormente, para evitar que o cumprimento da pena em caso de crime hediondo possuísse 
+semelhança com os crimes comuns (cumprimento de 1/6 da pena + mérito à época), a legislação passa 
+a prever que o regime inicialmente fechado para os crimes hediondos. 
+ 
+Mais tarde, o STF declarou como inconstitucional a fixação do regime inicialmente fechado para os 
+crimes hediondos e adotou o entendimento de que nos crimes hediondos o regime de cumprimento 
+da pena deve seguir o art. 33 do CP - pode ser fechado, aberto ou semiaberto. 
+ 
+3. Pena de reclusão 
+O regime inicial de cumprimento da pena de reclusão pode ser fechado, aberto ou semiaberto. 
+ 
+CP, art. 33, “caput”, 1ª parte: “A pena de reclusão deve ser cumprida em regime fechado, semi-aberto 
+ou aberto.” 
+ 
+3.1. Critérios 
+a) Reincidente: o CP fixa o regime inicial fechado pouco importando a quantidade da pena aplicada.  
+ 
+Entretanto, o STJ admite que o regime inicial de cumprimento pena do reincidente também seja 
+semiaberto ou aberto nas penas iguais ou inferiores a 04 anos desde que o acusado possua 
+circunstâncias judiciais favoráveis. 
+ 
+Súmula 269 do STJ: “É admissível a adoção do regime prisional semiaberto aos reincidentes 
+condenados a pena igual ou inferior a 4 (quatro) anos se favoráveis as circunstâncias judiciais.” 
+ 
+b) Primário: observa a quantidade da pena aplicada. 
+ 
+i) Pena superior a 08 anos = regime fechado - o CP não admite que nas penas maiores que 08 anos o 
+regime inicial seja aberto ou semiaberto; 
+ 
+ii) Pena superior a 04 anos até 08 anos: regime semiaberto; 
+ 
+iii) Pena de até 04 anos: regime aberto. 
+ 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+Nos itens II e III o acusado pode inciar o cumprimento da pena em regime semiaberto ou aberto, mas 
+no item I o condenado deve iniciar o cumprimento em regime fechado. 
+ 
+Exemplo: é possível que uma pena superior a 04 anos até 08 anos seja cumprida em regime fechado 
+em razão das circunstâncias judiciais. 
+ 
+c) Circunstâncias judiciais 
+O regime prisional pode ser mais gravoso do que o correspondente à pena aplicada quando as 
+circunstâncias judiciais são desfavoráveis ao acusado. 
+ 
+Exemplo: “A” é primário e condenado à pena de 06 anos de reclusão - em tese o início do cumprimento 
+da pena pode ser em regime semiaberto, mas pode ser fechado se possuir circunstâncias judiciais 
+desfavoráveis. 
+ 
+Obs.: para aplicar regime inicial mais severo do que o previsto no CP o juiz deve realizar 
+fundamentação concreta e detalhada da situação do réu. 
+ 
+Súmula 718 do STF: “A opinião do julgador sobre a gravidade em abstrato do crime não constitui 
+motivação idônea para a imposição de regime mais severo do que o permitido segundo a pena 
+aplicada.” 
+ 
+Súmula 719 do STF: “A imposição de regime de cumprimento mais severo do que a pena aplicada 
+permitir exige motivação idônea.” 
+ 
+Antes da edição dessas súmulas era muito comum a condenação pelo crime de roubo com emprego 
+de arma, que possuía como pena mínima 04 anos e majorante de 1/3 a 1/2, com pena final de 05 anos 
+e 06 meses - isso acontecia na maioria dos casos: aplicação da pena mínima de 04 anos e a majorante 
+no mínimo de 1/3 + regime inicial em regime fechado, sem qualquer justificativa. 
+ 
+Bloco 03: 
+4. Pena de detenção 
+Os crimes punidos com pena de detenção, em tese, possuem condutas menos gravosas e por esse 
+motivo as penas são quantitativamente menores. 
+ 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+CP, art. 33, “caput”, parte final: “A de detenção, em regime semiaberto, ou aberto, salvo necessidade 
+de transferência a regime fechado.” 
+ 
+A pena de detenção não admite o regime inicial fechado - ele será aberto ou semiaberto, salvo em 
+caso de regressão do acusado. 
+ 
+Exemplo: “A” inicia o cumprimento da pena no regime semiaberto, pratica falta grave/comete novo 
+crime = nesse caso, a lei admite que seja realizada a transferência ao regime fechado. 
+ 
+Atualmente não existe exceção a essa regra, mas já existiu no passado em razão do art. 10 da Lei 
+9.094/95. 
+ 
+4.1. Critérios 
+a) Reincidente: começa a cumprir a pena de detenção em regime semiaberto, pouco importando a 
+quantidade da pena aplicada. 
+ 
+b) Primário: possui como fator determinante a quantidade da pena aplicada. 
+ 
+- Pena superior a 04 anos =  o início de cumprimento da pena deve ser em  regime semiaberto; 
+- Pena de até 04 anos = o início de cumprimento da pena pode ser no regime aberto - dependerá das 
+circunstâncias judiciais.  
+ 
+c) Circunstâncias judiciais: 
+- Desfavoráveis = o juiz pode aplicar o regime mais grave que o correspondente a pena aplicada - 
+observando as Súmulas 718 e 719 do STF; 
+ 
+5. Pena de prisão simples 
+A pena de prisão simples é a pena privativa de liberdade cominada às contravenções penais. 
+  
+Lei das Contravenções – Decreto-lei 3.688/1941 
+“Art. 6º A pena de prisão simples deve ser cumprida, sem rigor penitenciário, em estabelecimento 
+especial ou seção especial de prisão comum, em regime semi-aberto ou aberto. 
+§ 1º O condenado a pena de prisão simples fica sempre separado dos condenados a pena de reclusão 
+ou de detenção.” 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+ 
+6. Pena-base no mínimo legal e regime prisional mais gravoso do que o correspondente à pena 
+aplicada 
+Exemplo:  
+- 1ª fase: pena base aplicada no mínimo legal; 
+- Réu primário; 
+- Pena definitiva = 06 anos; 
+- Regime prisional da pena aplicada = semiaberto; 
+ 
+Nesse caso, não é possível aplicar regime inicial mais gravoso porque na primeira fase a pena foi 
+aplicada no mínimo legal. 
+ 
+A pena base é aplicada no mínimo legal quando todas as circunstâncias judiciais são favoráveis ao réu 
+- Se as circunstâncias judiciais são favoráveis ao réu na primeira fase, elas não podem ser desfavoráveis 
+na fixação do regime prisional. 
+ 
+Súmula 440 do STJ: “Fixada a pena-base no mínimo legal, é vedado o estabelecimento de regime 
+prisional mais gravoso do que o cabível em razão da sanção imposta, com base apenas na gravidade 
+abstrata do delito.” 
+ 
+REINCIDÊNCIA 
+1. Introdução: 
+A reincidência é uma agravante genérica, mas gera vários efeitos no CP, CPP e na legislação 
+extravagante (exemplo: regime fechado para a pena de reclusão e semiaberto para a pena de 
+detenção, efeitos na prisão preventiva e na dosimetria da pena etc.) 
+  
+- A reincidência é constitucional? Ela representa resquício do direito penal do autor? Existe bis in idem? 
+O Plenário do STF enfrentou essas questões no julgamento do RE 453.000 - Inf. 400 entendendo que: 
+ 
+- Finalidades da pena:  
+A reincidência enquanto agravante genérica é constitucional - ela revela que a pena não cumpriu sua 
+finalidade retributiva e de prevenção especial (o “castigo” não foi suficiente e não evitou a 
+reincidência). 
+ 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+- Fundamento: a punição anterior foi insuficiente e a pena deve ser maior para atender a prevenção 
+especial e a prevenção. 
+ 
+- Direito penal de autor?: não há resquícios do direito penal do autor - o acusado não está sendo 
+punido porque é reincidente, mas sim porque praticou um crime mesmo possuindo condenação 
+anterior. 
+ 
+“Bis in idem”?: não há que se falar em bis in idem porque o acusado não é punido duas vezes pelo 
+crime anterior. 
+ 
+Bloco 04: 
+- Art. 9º do Código Penal: Eficácia de sentença estrangeira: a sentença proferida em outro país pode 
+surtir efeitos no Brasil desde que homologada no STJ. 
+ 
+Art. 9º - A sentença estrangeira, quando a aplicação da lei brasileira produz na espécie as mesmas 
+conseqüências, pode ser homologada no Brasil para: (Redação dada pela Lei nº 7.209, de 11.7.1984) 
+I - obrigar o condenado à reparação do dano, a restituições e a outros efeitos civis;  
+II - sujeitá-lo a medida de segurança.  
+ 
+O art. 9º do CP não trata da reincidência - por esse motivo, é possível concluir que a reincidência pode 
+existir no Brasil independentemente da homologação da sentença estrangeira pelo STJ. 
+ 
+Dessa forma, para fins de reincidência, basta a prova da existência de condenação penal proferida no 
+exterior. 
+ 
+2. Natureza jurídica: art. 61, I, do Código Penal 
+A natureza jurídica da reincidência, de acordo com o art. 61, I, do CP, é de agravante genérica. 
+(aplicada aos crimes em geral e com incidência na segunda fase da aplicação da pena) 
+ 
+“Art. 61 - São circunstâncias que sempre agravam a pena, quando não constituem ou qualificam o 
+crime:  
+I - a reincidência;” 
+ 
+ 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+3. Conceito 
+A reincidência é a agravante genérica de natureza pessoal ou subjetiva, prevista no art. 61, I, do CP, 
+que se verifica “quando o agente comete novo crime, depois de transitar em julgado a sentença que, 
+no País ou no estrangeiro, o tenha condenado por crime anterior.” 
+ 
+“Art. 63 - Verifica-se a reincidência quando o agente comete novo crime, depois de transitar em 
+julgado a sentença que, no País ou no estrangeiro, o tenha condenado por crime anterior.” 
+ 
+Da leitura do art. 63 do CP é possível concluir que a reincidência depende de três requisitos ordenados 
+cronologicamente: 
+a) Prática de um crime, cometido no Brasil ou no estrangeiro 
+b) Condenação definitiva (transitada em julgado) por esse crime; e 
+c) Prática de novo crime. 
+ 
+Exemplo 01: “A” pratica o crime 01 e é condenado definitivamente por ele. Depois da condenação, 
+ele praticou o crime 02 = no crime 02 “A” é considerado reincidente. 
+ 
+ 
+ 
+Exemplo 02: “A” pratica o crime 01, depois o crime 02 e por último o crime 03. Depois de praticar o 
+crime 03 ele é condenado definitivamente pelo crime 01, depois pelo crime 02 e por último pelo crime 
+03. 
+ 
+No crime 01, 02 e 03, “A” é primário. Trata-se do termo criado pela jurisprudência “réu técnicamente 
+primário”. 
+ 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+ 
+ 
+Para “A” ser considerado reincidente, ele teria que cometer o crime 04 depois de ter uma condenação 
+definitiva em qualquer dos outros três crimes. 
+ 
+ 
+ 
+Obs.: a reincidência possui natureza pessoal e subjetiva - por esse motivo não se comunica no 
+concurso de pessoas. 
+ 
+4. Prova da reincidência 
+Existem duas posições: 
+- 1ª posição: basta a folha de antecedentes (F.A.); 
+ 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+- 2ª posição: é necessária a certidão judicial da condenação - o juízo em que o processo tramita oficia 
+o juízo da condenação anterior e ele encaminha a  certidão da condenação com um resumo do 
+processo anterior. 
+ 
+A primeira posição prevalece: 
+Súmula 636 do STJ: “A folha de antecedentes criminais é documento suficiente a comprovar os maus 
+antecedentes e a reincidência”. 
+ 
+Bloco 05: 
+5. Crime e contravenção penal 
+Art. 7º da Lei das Contravenções Penais: “Verifica-se a reincidência quando o agente pratica uma 
+contravenção depois de passar em julgado a sentença que o tenha condenado, no Brasil ou no 
+estrangeiro, por qualquer crime, ou, no Brasil, por motivo de contravenção.” 
+ 
+Art. 63 do Código Penal: “Verifica-se a reincidência quando o agente comete novo crime, depois de 
+transitar em julgado a sentença que, no País ou no estrangeiro, o tenha condenado por crime anterior.  
+ 
+O crime anterior pode ter sido praticado no Brasil ou no exterior, mas a contravenção penal anterior 
+deve ter sido praticada no Brasil.  
+ 
+Não há extraterritorialidade da lei brasileira para fins de contravenção penal, mas apenas 
+territorialidade.  
+ 
+Na relação entre crime e contravenção é possível que existam quatro situações distintas: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Infração penal anterior Infração penal posterior 
+Resultado  
+Crime 
+Crime 
+Reincidente- art. 63, CP 
+Contravenção penal 
+Contravenção penal 
+Reincidente - art. 7º, LCP 
+Crime 
+Contravenção penal 
+Reincidente - art. 7º, LCP 
+Contravenção penal 
+Crime 
+Primário - lacuna legislativa 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+6. Espécies de reincidência 
+a) Quanto a necessidade de cumprimento da pena imposta pela condenação anterior: 
+- Real, própria ou verdadeira: só há reincidência quando o condenado cumpre efetivamente a pena 
+imposta pela condenação anterior. 
+ 
+- Presumida, ficta, imprópria ou falsa: basta que exista a condenação anterior - adotada pelo CP. 
+ 
+b) Quanto às categorias dos crimes: 
+- Genérica: o crime anterior e o posterior podem ser de qualquer natureza - não precisam ser idênticos 
+entre si. 
+Exemplo: crime de furto => tráfico de drogas. 
+ 
+- Específica: o crime anterior e o posterior estão previstos no mesmo tipo penal. 
+Exemplo: furto => furto.   
+ 
+Art. 44, §3º, do Código Penal: “Se o condenado for reincidente, o juiz poderá aplicar a substituição, 
+desde que, em face de condenação anterior, a medida seja socialmente recomendável e a reincidência 
+não se tenha operado em virtude da prática do mesmo crime.” 
+ 
+Regra geral o CP penal adota a reincidência genérica e em poucas exceções adota a reincidência 
+específica. 
+ 
+7. Validade da condenação para fins de reincidência: Art. 64, inc. I, do Código Penal 
+Art. 64 - Para efeito de reincidência:   
+I - não prevalece a condenação anterior, se entre a data do cumprimento ou extinção da pena e a 
+infração posterior tiver decorrido período de tempo superior a 5 (cinco) anos, computado o período 
+de prova da suspensão ou do livramento condicional, se não ocorrer revogação;    
+ 
+O art. 64, I, do CP, trata do período depurador da reincidência, também chamado de caducidade da 
+reincidência = a condenação anterior é válida para fins de reincidência por 05 anos contados a partir 
+da data do cumprimento ou da extinção da pena (o prazo de 05 anos não é contado a partir da data 
+da condenação definitiva) . 
+ 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+O Código Penal adota o sistema da temporariedade porque admite o período depurador da 
+reincidência. 
+ 
+8. Crimes militares e políticos: art. 64, inc. II, do Código Penal 
+Regra: a condenação definitiva por qualquer crime anterior gera a reincidência; 
+ 
+Art. 64 - “Para efeito de reincidência:   
+(...) 
+II - não se consideram os crimes militares próprios e políticos.” 
+ 
+Crime militar próprio é aquele previsto exclusivamente no CPM - exemplo: deserção, traição, motim. 
+ 
+Cuidado:  
+- Não há reincidência entre crime militar próprio e crime comum; 
+ 
+- É possível  a reincidência entre crimes militares próprios - art. 71 do CPM; 
+ 
+- O crime militar impróprio (previsto no CPM e na legislação comum) gera a reincidência - exemplo: 
+estupro;  
+ 
+- Não há reincidência quando o crime anterior é um crime político - crime político é aquele que possui 
+motivação política e ofende a estrutura do Estado (exemplo: matar o Presidente da República para 
+assumir seu lugar).  
+ 
+9. Reincidência e maus antecedentes 
+Súmula 241 do STJ: “A reincidência penal não pode ser considerada como circunstância agravante e, 
+simultaneamente, como circunstância judicial.” 
+ 
+A condenação definitiva não pode ser utilizada duas vezes: 
+- Se ela caracterizar agravante genérica deve incidir na segunda fase da dosimetria da pena. 
+- Se ela não caracterizar reincidência deve incidir na primeira fase da dosimetria da pena como 
+circunstância judicial desfavorável (antecedente). 
+ 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+Dessa forma, não é possível que a mesma condenação seja utilizada como agravante genérica e 
+circunstância judicial desfavorável pois existiria bis in idem. 
+ 
+10. Terminologias: reincidente, primário, tecnicamente primário e multireincidente 
+- Reincidente: aquele que pratica novo crime depois de ser definitivamente condenado por crime 
+anterior. 
+ 
+- Primário: todo aquele que não é reincidente. 
+ 
+- Tecnicamente primário: aquele que possui condenação definitiva mas não é reincidente - ocorre em 
+duas situações: 
+i) o sujeito não pratica outro crime após a condenação definitiva; 
+ii) depois de ultrapassado o período depurador da reincidência, ou seja, a pena foi extinta por seu 
+cumprimento ou qualquer outra causa e o sujeito pratica novo crime após o prazo de 05 anos. 
+ 
+- Multireincidente: reincidente que possui três ou mais condenações definitivas. 
+ 
+ 
+ 
+ 

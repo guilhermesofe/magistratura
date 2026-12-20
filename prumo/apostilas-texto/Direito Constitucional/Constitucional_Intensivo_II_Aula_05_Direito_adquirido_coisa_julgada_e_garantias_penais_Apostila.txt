@@ -1,0 +1,677 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO II 
+MARCELO NOVELINO 
+DIREITO CONSTITUCIONAL 
+AULA 5 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário: 
+1.2. Princípio da não retroatividade das leis 
+1.2.1. Direito adquirido  
+1.2.2. Direito adquirido e normas constitucionais 
+1.2.3) Coisa julgada 
+2) GARANTIA DE NATUREZA PENAL 
+2.1. Presunção de inocência  
+3. Mandados constitucionais de criminalização 
+4. Ações constitucionais 
+4.1. “Habeas data”  
+ 
+ 
+Bloco 01:  
+1.2. Princípio da não retroatividade das leis 
+1.2.1. Direito adquirido  
+- Direito adquirido x  Expectativa de direito 
+Há direito adquirido quando preenchidos todos os requisitos para seu exercício.  
+ 
+Há expectativa de direito quando o ciclo de eventos previstos para aquisição do direito foi iniciado mas ainda não 
+se completou (exemplo: aposentadoria). 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+- Princípio da proteção da confiança legítima (direito à transição razoável) 
+Esse princípio confere o direito à transição razoável quando há expectativa de direito mesmo quando ele ainda 
+não foi adquirido. 
+ 
+Diante de uma possível mudança na legislação é necessário que haja uma regra de transição para que a 
+expectativa do direito não seja completamente violada (exemplo: regras previdenciárias). 
+ 
+Direito adquirido na jurisprudência do STF 
+- Não cabe alegação de direito adquirido contra a mudança de regime jurídico (RE n. 957.768 – AgR/PB). 
+ 
+Exemplo: o servidor público ingressa no serviço público, sendo regido por determinados direitos e deveres. O 
+regime fixado na ocasião de sua entrada não é um regime que gere para ele um direito adquirido. Ou seja, poderá 
+ocorrer uma modificação desse regime enquanto ele estiver exercendo sua função de servidor público – exemplo: 
+extinção dos quinquênios. 
+  
+- A irredutibilidade de vencimentos é uma “modalidade qualificada” de direito adquirido (RE 364.317/RS). 
+O que a Constituição Federal proíbe com a irredutibilidade de vencimentos é que o valor total recebido pelo 
+servidor público seja reduzido, não impedindo que determinadas parcelas sejam reduzidas ou retiradas dos 
+vencimentos. 
+ 
+Exemplo: a extinção dos quinquênios - aquele que ingressou no serviço público e recebia valores dele decorrentes 
+deixou receber novos quinquênios, mas os quinquênios já recebidos foram incorporados ao valor total da 
+remuneração (não foram retirados para evitar a redução dos vencimentos). 
+  
+Súmula 654 do STF: “A garantia da irretroatividade da lei, prevista no art. 5º, XXXVI, da Constituição da República, 
+não é invocável pela entidade estatal que a tenha editado”. 
+  
+Súmula 473 do STF: “A administração pode anular seus próprios atos, quando eivados de vícios que os tornam 
+ilegais, porque deles não se originam direitos; ou revogá-los, por motivo de conveniência ou oportunidade, 
+respeitados os direitos adquiridos, e ressalvada, em todos os casos, a apreciação judicial”. 
+  
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+Se o ato administrativo é ilegal, não cabe a alegação de direito adquirido. 
+ 
+A anulação do ato não precisa observar o direito adquirido, pois um ato ilegal não gera direito adquirido. 
+ 
+No caso da revogação, cabe a alegação de direito adquirido. 
+  
+1.2.2. Direito adquirido e normas constitucionais 
+Outro aspecto envolvendo direitos adquiridos é em relação à possibilidade de invocá-los em face de uma 
+constituição. 
+ 
+Neste ponto, deve ser feita uma distinção entre o direito adquirido e uma nova constituição e entre o direito 
+adquirido e uma emenda constitucional. 
+  
+I - Normas constitucionais originárias: 
+As normas constitucionais originárias não são obrigadas a observar direitos adquiridos, pois as normas anteriores 
+não vinculam o Poder Constituinte Originário. 
+  
+As normas constitucionais originárias possuem uma retroatividade mínima. 
+ 
+- Retroatividade mínima (automática): atinge os efeitos futuros de fatos ocorridos no passado. 
+ 
+Exemplo: um determinado fato ocorreu antes da CF/1988 e há uma situação vinculada ao salário-mínimo. Com o 
+advento da CF/1988, não haverá qualquer vinculação com o salário-mínimo, pois isso está disposto na CF/1988. 
+Neste caso, a aplicação da CF é automática. 
+ 
+Para que a Constituição tenha retroatividade média e máxima, é necessária expressa previsão constitucional. 
+ 
+Obs.: a retroatividade média e máxima: necessitam de previsão expressa no texto constitucional. 
+ 
+- Retroatividade média: é aquela que alcança fatos passados pendentes de consumação. 
+ 
+Exemplo: prestações que já estão vencidas, mas ainda não foram pagas. 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+Imagine que a pessoa celebrou um contrato de locação antes da CF/1988 e as prestações são pagas mensalmente. 
+No exemplo dado, imagine que o indivíduo não pagou a locação de alguns meses de 1987 (anterior à CF/1988). 
+Se a nova constituição atingir essa prestação vencida e não paga, haverá uma retroatividade média. Esta situação 
+é possível, mas ela deve constar expressamente na nova constituição. 
+ 
+- Retroatividade máxima: alcança fatos consumados no passado.  
+  
+- Exemplo de retroatividade mínima: 
+STF - RE 242.740/GO: “EMENTA: Pensão especial cujo valor é estabelecido em número de salários mínimos. 
+Vedação contida na parte final do artigo 7º, IV, da Carta Magna, a qual tem aplicação imediata. - Esta Primeira 
+Turma, ao julgar o RE 140.499, que versava caso análogo ao presente, assim decidiu: "Pensões especiais vinculadas 
+a salário mínimo. Aplicação imediata a elas da vedação da parte final do inciso IV do artigo 7º da Constituição de 
+1988. Já se firmou a jurisprudência desta Corte no sentido de que os dispositivos constitucionais têm vigência 
+imediata, alcançando os efeitos futuros de fatos passados (retroatividade mínima). Salvo disposição expressa em 
+contrário - e a Constituição pode fazê-lo -, eles não alcançam os fatos consumados no passado nem as prestações 
+anteriormente vencidas e não pagas (retroatividades máxima e média)...”. 
+  
+- Exemplo de retroatividade média: 
+STF - RE 168.618/PR: “A Constituição tem eficácia imediata, alcançando os efeitos futuros de fatos passados 
+(retroatividade mínima). Para alcançar, porém, hipótese em que, no passado, não havia foro especial que só foi 
+outorgado quando o réu não mais era Prefeito - hipótese que configura retroatividade média, por estar 
+tramitando o processo penal -, seria mister que a Constituição o determinasse expressamente, o que não ocorre 
+no caso...”. 
+  
+- Exemplo de retroatividade máxima: 
+CF, art. 231, §6º: “São nulos e extintos, não produzindo efeitos jurídicos, os atos que tenham por objeto a 
+ocupação, o domínio e a posse das terras a que se refere este artigo, ou a exploração das riquezas naturais do 
+solo, dos rios e dos lagos nelas existentes, ressalvado relevante interesse público da União, segundo o que dispuser 
+lei complementar, não gerando a nulidade e a extinção direito a indenização ou a ações contra a União, salvo, na 
+forma da lei, quanto às benfeitorias derivadas da ocupação de boa-fé.” 
+  
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+Essa norma traz um exemplo de retroatividade máxima porque diz, expressamente, que são nulos e não produzem 
+efeitos jurídicos os atos que tenham por objeto a ocupação, o domínio e a posse das terras indígenas. Portanto, 
+ela retroagiu para atingir fatos ocorridos antes de sua elaboração. 
+  
+Bloco 02: 
+Aplica-se em relação às emendas? 
+Questão: O Poder Constituinte Derivado pode violar os direitos adquiridos? Os direitos adquiridos têm proteção? 
+Em relação às emendas, existe uma controvérsia por ocasião do disposto no art. 5º, XXXVI, CF: 
+  
+CF, art. 5º, XXXVI – “a lei não prejudicará o direito adquirido, o ato jurídico perfeito e a coisa julgada”. 
+ 
+O Supremo Tribunal Federal, até a Constituição Federal de 1988, interpretava os dispositivos das constituições 
+anteriores, semelhantes a este, no sentido de que a palavra “lei” significava lei em sentido estrito. Ou seja, o 
+legislador infraconstitucional não poderia desrespeitar direitos adquiridos, mas, por emenda, a violação ao direito 
+adquirido poderia ocorrer. Portanto, o princípio da não retroatividade, na jurisprudência do Supremo até a 
+Constituição Federal de 1988, era oponível apenas ao legislador ordinário, não ao legislador constituinte. 
+ 
+Atualmente, se consolidou o entendimento de que mesmo o poder constituinte derivado reformador deve 
+respeitar os direitos adquiridos, interpretando a palavra “lei” em sentido amplo. 
+  
+STF - ADI 2.356 MC/DF: “[...] O art. 78 do ADCT, acrescentado pelo art. 2.º da EC 30/2000, ao admitir a liquidação 
+‘em prestações anuais, iguais e sucessivas, no prazo máximo de dez anos’ dos ‘precatórios pendentes na data de 
+promulgação’ da emenda, violou o direito adquirido do beneficiário do precatório, o ato jurídico perfeito e a coisa 
+julgada. [...] Pelo que a alteração constitucional pretendida encontra óbice nos incisos III e IV do § 4.º do art. 60 
+da Constituição, pois afronta ‘a separação dos Poderes’ e ‘os direitos e garantias individuais’”.  
+  
+1,2.2) Ato jurídico perfeito 
+Era muito comum, sobretudo antes da CF/1988, o entendimento de que o ato jurídico perfeito não poderia ser 
+invocado em face de leis de ordem pública. Trata-se de um entendimento superado. Toda e qualquer lei (inclusive 
+as de ordem pública) deve respeitar o ato jurídico perfeito. 
+  
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+RE 200.514/RS: “Esta Corte já firmou o entendimento (assim, entre outros precedentes, na ADIN 493-0, de que 
+fui relator) de que o princípio constitucional segundo o qual a lei nova não prejudicará o ato jurídico (artigo 5º, 
+XXXVI, da Carta Magna) se aplica, também, às leis infraconstitucionais de ordem pública”. 
+  
+1.2.3. Coisa julgada 
+Ao tratar da coisa julgada, a Constituição Federal se refere não só à coisa julgada formal, mas também à coisa 
+julgada material: 
+ 
+- Formal: produz efeitos endoprocessuais (dentro do processo), tornando a sentença insuscetível de reexame e 
+imutável dentro do mesmo processo. É um pressuposto para a coisa julgada material. 
+ 
+- Material: torna imutáveis os efeitos produzidos pela sentença no mesmo processo e em qualquer outro 
+processo. 
+  
+A proteção conferida pela Constituição abrange a coisa julgada formal e a coisa julgada material. 
+  
+A proteção engloba a coisa julgada administrativa? 
+De acordo com o Supremo Tribunal Federal, a proteção constitucional à coisa julgada não se aplica à coisa julgada 
+administrativa. 
+  
+STF - RE n. 144.996: “A coisa julgada a que se refere o artigo 5º, XXXVI, da Carta Magna é, como conceitua o § 3º 
+do artigo 6º da Lei de Introdução do Código Civil, a decisão judicial de que já não caiba recurso, e não a 
+denominada ´coisa julgada administrativa”. 
+  
+Relativização 
+A coisa julgada judicial também não é um direito absoluto, podendo ser relativizada em determinadas hipóteses. 
+  
+- Fundamento: 
+Dois são os fundamentos para a relativização: o princípio da força normativa da constituição e o princípio da 
+máxima efetividade das normas constitucionais. 
+  
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+Segundo o Supremo, as decisões divergentes em relação ao texto constitucional enfraquecem a força normativa 
+da constituição. 
+ 
+Como o STF é o guardião da Constituição, cabe a ele dar a última palavra sobre o modo como ela deve ser 
+interpretada. Assim, se houver uma decisão transitada em julgado em sentido diverso do entendimento adotado 
+pelo STF, a decisão poderá ser relativizada dentro do prazo da ação rescisória. 
+  
+Em relação à Súmula 343 do STF, questiona-se: a súmula em questão está superada? 
+  
+Súmula 343 do STF: “Não cabe ação rescisória por ofensa a literal dispositivo de lei, quando a decisão rescindenda 
+se tiver baseado em texto legal de interpretação controvertida nos tribunais”. 
+  
+Não. Em relação à Súmula 343, o STF faz o chamado distinguishing (distinção), afirmando que ela continua válida 
+e deve ser aplicada às divergências sobre a interpretação de texto de lei, mas não sobre a interpretação de norma 
+constitucional. 
+ 
+No caso de texto constitucional, em razão dos princípios da força normativa da constituição e da máxima 
+efetividade, admite-se a relativização da coisa julgada. 
+  
+A ação rescisória somente é cabível quando a decisão rescindenda for contrária ao entendimento adotado pelo 
+STF anteriormente ou quando, à época da decisão, não existia jurisprudência do STF sobre esta matéria. 
+ 
+Atenção: Se o Supremo tinha um posicionamento consolidado sobre o assunto e a decisão transitada em julgado 
+foi dada no mesmo sentido, a posterior mudança de entendimento não autoriza o cabimento da ação rescisória. 
+  
+STF - RE 590.809/RS: “Não cabe ação rescisória quando o julgado estiver em harmonia com o entendimento 
+firmado pelo Plenário do Supremo à época da formalização do acórdão rescindendo, ainda que ocorra posterior 
+superação do precedente”. 
+  
+2) GARANTIA DE NATUREZA PENAL 
+2.1. Presunção de inocência  
+- Objetivo: 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+O princípio da presunção de inocência (ou presunção de não culpabilidade) tem como objetivo servir como 
+instrumento de proteção da liberdade. Ele visa evitar juízos condenatórios precipitados, protegendo indivíduos 
+potencialmente culpáveis contra eventuais excessos das autoridades públicas. 
+  
+- Disposições normativas 
+I) Âmbito internacional: O princípio da presunção de inocência foi consagrado em diversos tratados e convenções 
+internacionais de direitos humanos, dentre eles, destacam-se: 
+ 
+● DUDHC/ 1786, art. 9: “Todo homem é inocente até que seja declarado culpado”. 
+ 
+● DUDH/19848, art. 11.1: “Toda pessoa acusada de um delito tem direito a que se presuma sua inocência 
+enquanto não se prove sua culpabilidade conforme a lei”. 
+ 
+● CADH/1969, art. 8, parágrafo I: “Toda pessoa acusada de um delito tem direito a que se presuma sua 
+inocência enquanto não se comprove legalmente sua culpabilidade”. 
+  
+Nenhuma das declarações acima cita a necessidade de trânsito em julgado da condenação. 
+  
+II) Âmbito constitucional: 
+● CF, art. 5º, LVII – “ninguém será considerado culpado até o trânsito em julgado de sentença penal 
+condenatória;”. 
+ 
+● CF, art. 5º, LXI – “ninguém será preso senão em flagrante delito ou por ordem escrita e fundamentada de 
+autoridade judiciária competente, salvo nos casos de transgressão militar ou crime propriamente militar, 
+definidos em lei”. 
+  
+O texto constitucional afirma que ninguém será considerado culpado até o trânsito em julgado de sentença penal 
+condenatória (e não preso). A prisão é tratada em outro dispositivo constitucional. 
+  
+III) Âmbito legal: 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+● CPP, art. 283: “Ninguém poderá ser preso senão em flagrante delito ou por ordem escrita e fundamentada 
+da autoridade judiciária competente, em decorrência de sentença condenatória transitada em julgado ou, 
+no curso da investigação ou do processo, em virtude de prisão temporária ou prisão preventiva”. 
+ 
+● CPP, art. 637: “O recurso extraordinário não tem efeito suspensivo, e uma vez arrazoados pelo recorrido 
+os autos do traslado, os originais baixarão à primeira instância, para a execução da sentença”. 
+  
+Observação: embora o artigo 283 do CPP, em sua redação literal, seja claro ao dizer que a prisão só poderá ocorrer 
+após o trânsito em julgado, em uma interpretação sistemática com o art. 637 do CPP, é possível também se adotar 
+o entendimento de que, como os recursos extraordinários não têm efeito suspensivo, seria possível a execução 
+da sentença e a prisão antes do trânsito em julgado. 
+  
+Bloco 03: 
+Durante os primeiros vinte anos de vigência da Constituição Federal de 1988, o Supremo Tribunal Federal adotou 
+o entendimento de que não seria necessário aguardar o trânsito em julgado para haver a prisão. 
+  
+HC 72.061/RJ (26.04.1995): “I. - Não configura constrangimento ilegal o fato de réu condenado aguardar na prisão 
+o julgamento dos recursos que interpôs. II. - O Supremo Tribunal decidiu, pelo seu Plenário, que a prisão de réu 
+condenado por decisão ainda pendente de recurso não afronta o princípio da presunção de não culpabilidade 
+previsto no art. 5º, LVII, da Constituição. III. - H.C. indeferido”. 
+  
+No ano de 2009, a jurisprudência foi alterada e o STF passou a entender que a prisão formalizada antes do trânsito 
+em julgado seria incompatível com o texto constitucional e com as garantias fundamentais asseguradas ao réu. 
+  
+HC 84.078/MG (05.02.2009): “1. O art. 637 do CPP estabelece que ‘[o] recurso extraordinário não tem efeito 
+suspensivo, e uma vez arrazoados pelo recorrido os autos do traslado, os originais baixarão à primeira instância 
+para a execução da sentença’. A Lei de Execução Penal condicionou a execução da pena privativa de liberdade ao 
+trânsito em julgado da sentença condenatória. A Constituição do Brasil de 1988 definiu, em seu art. 5º, inciso LVII, 
+que ‘ninguém será considerado culpado até o trânsito em julgado de sentença penal condenatória’. 2. Daí que os 
+preceitos veiculados pela Lei n. 7.210/84, além de adequados à ordem constitucional vigente, sobrepõem-se, 
+temporal e materialmente, ao disposto no art. 637 do CPP. 3. A prisão antes do trânsito em julgado da condenação 
+somente pode ser decretada a título cautelar...”. 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+  
+Em 2016, o STF revisitou o tema e, em apertada decisão, voltou a adotar o entendimento estabelecido nas duas 
+primeiras décadas de vigência da Constituição Federal.  
+  
+HC 126.292/SP (17.02.2016): “1. A execução provisória de acórdão penal condenatório proferido em grau de 
+apelação, ainda que sujeito a recurso especial ou extraordinário, não compromete o princípio constitucional da 
+presunção de inocência afirmado pelo artigo 5º, inciso LVII da Constituição Federal. 2. Habeas corpus denegado.” 
+  
+Em 2019, esse tema foi novamente analisado pelo STF e o entendimento da Corte, mais uma vez, foi alterado. 
+Assim, em 2019, ao julgar as ADCs 43/DF, 44/DF e 54/DF, as quais pediam a declaração de constitucionalidade do 
+art. 283 do CPP, o STF adotou o entendimento de que somente é possível a prisão após o trânsito em julgado da 
+sentença penal condenatória. 
+  
+STF - ADC 43/DF, 44/DF e 54/DF: “O Tribunal, por maioria, nos termos e limites dos votos proferidos, julgou 
+procedente a ação para assentar a constitucionalidade do art. 283 do Código de Processo Penal, na redação dada 
+pela Lei nº 12.403, de 4 de maio de 2011, vencidos o Ministro Edson Fachin, que julgava improcedente a ação, e 
+os Ministros Alexandre de Moraes, Roberto Barroso, Luiz Fux e Cármen Lúcia, que a julgavam parcialmente 
+procedente para dar interpretação conforme.” 
+  
+Questão: É possível que, por meio de uma emenda constitucional, o dispositivo constitucional que fala que 
+ninguém será considerado culpado até o trânsito em julgado de sentença seja alterado? 
+ 
+Embora tal dispositivo seja uma cláusula pétrea, a CF/1988 não preceitua a intangibilidade literal do dispositivo.  
+ 
+A jurisprudência do STF é pacífica no sentido de que o que se protege com as cláusulas pétreas é o núcleo essencial 
+de determinados princípios e institutos consagrados na Constituição. 
+  
+Na opinião do professor, no caso da presunção de inocência, não há dúvidas de que o núcleo essencial poderia 
+ser preservado com a alteração da redação do dispositivo. 
+  
+Presunção de inocência e eliminação de concurso público 
+Questão 01: O dispositivo constitucional que consagra a presunção de inocência pode ser alterado por emenda? 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+Questão 02: O simples fato de responder a inquérito ou a ação penal é suficiente para impedir a participação de 
+candidato em concurso público? 
+ 
+Essa questão foi analisada pelo STF no Tema 22 (RE 560.900). 
+ 
+De acordo com as regras de ponderação, para que o indivíduo seja impedido de participar de processo seletivo 
+para ingresso em cargo público ou para ser vedada a sua promoção, é necessário que haja incompatibilidade entre 
+a natureza do crime e as atribuições do cargo público. 
+ 
+A Corte entendeu que, neste caso, é necessária a existência de previsão legal para o impedimento (não sendo 
+válida apenas a previsão em edital) e é necessário que o inquérito/processo a que o indivíduo esteja respondendo 
+tenha relação com o cargo que ele irá exercer, de forma a inviabilizar a participação do candidato no pleito. 
+  
+STF – RE 560.900/DF (Tema 22 - Tese): “Sem previsão constitucionalmente adequada e instituída por lei, não é 
+legítima a cláusula de edital de concurso público que restrinja a participação de candidato pelo simples fato de 
+responder a inquérito ou a ação penal.” 
+  
+3. Mandados constitucionais de criminalização 
+- Definição: Os mandados constitucionais de criminalização, também denominados de mandamentos 
+constitucionais de criminalização, podem ser definidos como normas constitucionais que determinam a 
+criminalização de determinadas condutas para a proteção de bens e valores especialmente relevantes para a 
+sociedade. 
+  
+Assim sendo, quando a Constituição quer proteger de forma especial um determinado bem ou valor que a 
+sociedade considere muito importante, ela impõe que determinadas condutas sejam criminalizadas. Essa 
+criminalização deve observar o princípio da proporcionalidade, sobretudo, na faceta relativa à proibição de 
+proteção deficiente. 
+ 
+Em suma: não basta que o legislador infraconstitucional criminalize as condutas previstas no texto constitucional, 
+pois ele deve observar o princípio da proporcionalidade, especialmente na vertente de proibição de proteção 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+insuficiente, que é aquele viés do princípio da proporcionalidade que determina que a conduta estatal não fique 
+aquém do desejado pela Constituição. 
+  
+STF - HC 102.087: “[...] 1.1. Mandados constitucionais de criminalização: A Constituição de 1988 contém 
+significativo elenco de normas que, em princípio, não outorgam direitos, mas que, antes, determinam a 
+criminalização de condutas (CF, art. 5º, XLI, XLII, XLIII, XLIV; art. 7º, X; art. 227, § 4º). Em todas essas é possível 
+identificar um mandado de criminalização expresso, tendo em vista os bens e valores envolvidos. Os direitos 
+fundamentais não podem ser considerados apenas como proibições de intervenção (...), expressando também 
+um postulado de proteção (...). Pode-se dizer que os direitos fundamentais expressam, não apenas uma proibição 
+do excesso (...), como também podem ser traduzidos em proibições de proteção insuficiente ou imperativos de 
+tutela (...). Os mandados constitucionais de criminalização, portanto, impõem ao legislador, para seu devido 
+cumprimento, o dever de observância do princípio da proporcionalidade como proibição de excesso e proibição 
+de proteção insuficiente”. 
+  
+Dentro desses mandados de criminalização, a Constituição Federal aponta alguns crimes que são inafiançáveis, 
+imprescritíveis e outros que são insuscetíveis de graça ou anistia. 
+  
+Bloco 04: 
+- Crimes inafiançáveis e imprescritíveis: 
+I) Racismo; e 
+ 
+II) Ação de grupos armados, civis ou militares, contra a ordem constitucional e o Estado Democrático. 
+ 
+Cuidado: Apenas estes dois crimes são imprescritíveis. A lei não pode prever outras espécies de crimes 
+considerados imprescritíveis - somente a CF possui essa prerrogativa. 
+ 
+Obs.: O STF admite interpretação extensiva dessas duas hipóteses - a Corte possui o entendimento de que o crime 
+de injúria racial deve ser equiparado ao de racismo para fins de imprescritibilidade. 
+  
+- Crimes inafiançáveis e insuscetíveis de graça ou anistia: 
+I) Tortura; 
+II) Tráfico ilícito de entorpecentes e drogas afins; 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+III) Terrorismo; e 
+IV) Crimes hediondos. 
+  
+Dispositivos constitucionais: 
+CF, art. 5º, XLII – “a prática do racismo constitui crime inafiançável e imprescritível, sujeito à pena de reclusão, nos 
+termos da lei;”. 
+ 
+CF, art. 5º, XLIII – “a lei considerará crimes inafiançáveis e insuscetíveis de graça ou anistia a prática da tortura, o 
+tráfico ilícito de entorpecentes e drogas afins, o terrorismo e os definidos como crimes hediondos, por eles 
+respondendo os mandantes, os executores e os que, podendo evitá-los, se omitirem;”. 
+ 
+CF, art. 5º, XLIV – “constitui crime inafiançável e imprescritível a ação de grupos armados, civis ou militares, contra 
+a ordem constitucional e o Estado Democrático;”. 
+ 
+- STF - RE 600.851/DF: “1. Ressalvados os crimes de racismo e as ações de grupos armados contra a ordem 
+constitucional e o Estado Democrático listados no art. 5º, incisos XLII e XLIV, da Constituição Federal, a regra geral 
+no ordenamento jurídico brasileiro é de que as pretensões penais devem ser exercidas dentro de marco 
+temporal limitado. Histórico da prescrição no Direito pátrio. Precedente do Supremo Tribunal Federal.”  
+  
+4. Ações constitucionais 
+4.1. “Habeas data”  
+O habeas data é uma ação constitucional que foi introduzida pela CF/1988 em reação ao regime anterior 
+(autoritário), no qual informações sobre a ideologia e convicções das pessoas eram obtidas e armazenadas pelo 
+governo de forma sigilosa. Para vedar esse tipo de conduta, a CF/1988 facultou o acesso às informações pessoais, 
+constantes de registros ou bancos de dados de entidades governamentais ou de caráter público. 
+  
+CF, art. 5º, LXXII – “conceder-se-á “habeas-data”: 
+a) para assegurar o conhecimento de informações relativas à pessoa do impetrante, constantes de registros ou 
+bancos de dados de entidades governamentais ou de caráter público; 
+b) para a retificação de dados, quando não se prefira fazê-lo por processo sigiloso, judicial ou administrativo”. 
+  
+- Legitimidade ativa: 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+A Lei 9.507/97 e a CF/1988 não fazem qualquer referência à legitimidade ativa nas ações de habeas data. 
+ 
+- Doutrina majoritária: 
+De acordo com a doutrina majoritária, a legitimidade ativa para a impetração do “habeas data” é ampla. Portanto, 
+podem impetrar o “habeas data” qualquer pessoa física ou jurídica, inclusive de direito público, nacional ou 
+estrangeira para a obtenção, retificação ou complementação de informações a seu respeito. 
+  
+- Ação personalíssima: 
+A ação de “habeas data” é considerada personalíssima, ou seja, a tutela se restringe às informações relativas à 
+pessoa do impetrante. Portanto, em regra, ninguém pode impetrá-lo para ter acesso à informação de outras 
+pessoas. No entanto, existe uma única exceção, conforme a jurisprudência: 
+  
+STF - HD 147/DF: “É parte legítima para impetrar habeas data o cônjuge sobrevivente na defesa de interesse do 
+falecido”. 
+  
+Questão: O Ministério Público tem legitimidade para impetrar habeas data? 
+Por se tratar de ação personalíssima, o MP não tem legitimação extraordinária nesta situação. A legitimidade do 
+Ministério Público para impetrar “habeas data” somente seria possível para a obtenção de informações 
+relacionadas ao próprio órgão, como qualquer outro órgão ou pessoa jurídica. 
+ 
+Em suma: o órgão ministerial não tem legitimidade ativa para impetrar o “habeas data” para ter acesso a 
+informações relacionadas a terceiros. 
+  
+- Legitimidade passiva: 
+Tem legitimidade passiva qualquer órgão ou entidade (pessoa jurídica) detentor da informação que se pretende 
+obter, retificar ou complementar. 
+  
+Lei n. 9.507/97, art. 2º: “O requerimento será apresentado ao órgão ou entidade depositária do registro ou banco 
+de dados e será deferido ou indeferido no prazo de quarenta e oito horas”. 
+  
+Questão: O órgão ou entidade que figurará no polo passivo deve ter natureza pública ou pode ter natureza 
+privada? 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+  
+CF, art. 5º, LXXII – “(...) constantes de registros ou bancos de dados de entidades governamentais ou de caráter 
+público;”. 
+  
+A rigor, a natureza pública não é do órgão, mas sim da própria informação pretendida. Isso significa que a 
+informação deve poder ser transmissível a terceiros, ou seja, não deve ser de uso privativo da instituição. 
+  
+Lei 9.507, art. 1º, § único: “Parágrafo único. Considera-se de caráter público todo registro ou banco de dados 
+contendo informações que sejam ou que possam ser transmitidas a terceiros ou que não sejam de uso privativo 
+do órgão ou entidade produtora ou depositária das informações.” 
+  
+Portanto, o caráter público previsto na Constituição Federal é o da informação e não do órgão ou entidade que 
+detém a informação. 
+ 
+Informação de caráter público é aquela que não fica restrita apenas ao órgão, sendo compartilhada com terceiros 
+(exemplo: informações do Serasa). 
+  
+- Objeto: 
+O “habeas data” visa tutelar dois direitos fundamentais (objeto): 
+- Privacidade; 
+- Acesso à informação - somente informações de caráter pessoal podem ser objeto de habeas data. 
+  
+CF, art. 5º, XXXIII – “Todos têm direito a receber dos órgãos públicos informações de seu interesse particular, ou 
+de interesse coletivo ou geral, que serão prestadas no prazo da lei, sob pena de responsabilidade, ressalvadas 
+aquelas cujo sigilo seja imprescindível à segurança da sociedade e do Estado.” 
+  
+A ressalva constante no art. 5º, XXXIII da CF/1988 não pode ser oposta em relação a informações de caráter 
+pessoal. 
+  
+STJ – REsp 781.969/RJ: “[...] o mesmo direito pode ser exercido de forma ampla, com ressalva para as informações 
+‘cujo sigilo seja imprescindível à segurança da sociedade e do Estado’; essa restrição não se aplica no caso do 
+habeas data, que protege a própria intimidade da pessoa.” 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+- Objetivo:  
+O objetivo da ação de “habeas data” é assegurar o conhecimento, a retificação e/ou a complementação de 
+informações de caráter pessoal, constantes de bancos de dados de caráter público. 
+  
+Bloco 05: 
+- Hipóteses de cabimento 
+1ª hipótese: conhecimento de informações pessoais. 
+Lei n. 9.507/97, art. 7º: “Conceder-se-á habeas data: 
+I – para assegurar o conhecimento de informações relativas à pessoa do impetrante, constantes de registro ou 
+banco de dados de entidades governamentais ou de caráter público; 
+(...)”. 
+  
+A hipótese do art. 7º, I da Lei 9.507/97 está condicionada à natureza da informação pretendida - ela deve ser 
+(pessoal). 
+ 
+A solicitação independe de qualquer motivo a ser demonstrado, bastando a simples vontade do impetrante ter 
+conhecimento daquelas informações. 
+  
+STJ – REsp 781.969/RJ: “[...] A pretensão do impetrante, de obter certidão para o cômputo do adicional por tempo 
+de serviço, respeita ao direito de informação, cuja previsão encontra-se no art. 5.º, XXXIII, da Carta Magna de 
+1988, devendo ser pleiteada via mandado de segurança.” 
+  
+Em suma: Se houver a negativa de fornecimento de dados que contenham informações para outras finalidades 
+(que não sejam o conhecimento de informações pessoais), a ação cabível será o mandado de segurança. 
+  
+2ª hipótese: retificação de dados. 
+Lei n. 9.507/97, art. 7º: “Conceder-se-á habeas data: 
+(...) 
+II – para a retificação de dados, quando não se prefira fazê-lo por processo sigiloso, judicial ou administrativo; 
+(...)”. 
+  
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+Questão: É possível impetrar um Habeas Data para ter conhecimento da informação e, ao mesmo tempo, solicitar 
+a retificação dos dados? 
+ 
+Em razão do princípio da economia processual e da celeridade, deveria ser admitida a cumulação. 
+ 
+De acordo com o STJ, entretanto, não é possível admitir a cumulação de habeas data para conhecimento e 
+retificação de dados. 
+ 
+O habeas data para a retificação de dados só é admitido se o indivíduo já tiver conhecimento da informação. Se 
+ele não tiver, primeiro ele deve impetrar um habeas data para conhecimento da informação e, posteriormente, 
+ele pode pedir a retificação. 
+  
+STJ – HD 160/DF: “Em razão da necessidade de comprovação de plano do direito do demandante, mostra-se 
+inviável a pretensão de que, em um mesmo habeas data, se assegure o conhecimento de informações e se 
+determine a sua retificação. É logicamente impossível que o impetrante tenha, no momento da propositura da 
+ação, demonstrado a incorreção desses dados se nem ao menos sabia o seu teor. Por isso, não há como conhecer 
+do habeas data no tocante ao pedido de retificação de eventual incorreção existente na base de dados do Banco 
+Central do Brasil”. 
+  
+3ª hipótese: complementação de dados - anotação nos assentamentos do interessado. 
+Lei n. 9.507/97, art. 7º: “Conceder-se-á habeas data: 
+(...) 
+III – para a anotação nos assentamentos do interessado, de contestação ou explicação sobre dado verdadeiro mas 
+justificável e que esteja sob pendência judicial ou amigável”. 
+  
+Neste caso, exige-se a demonstração do interesse de agir, ou seja, é necessário demonstrar que a ausência da 
+anotação pode gerar algum dano concreto (de ordem material ou moral). 
+ 
+Nesta situação, se o impetrante não demonstrar esse interesse em agir, não será julgado procedente o pedido. 
+ 
+- Interesse de agir 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+A Lei 9.507/97 exige que o indivíduo tenha tido uma recusa na obtenção da informação ou que haja demora na 
+obtenção da informação para que o habeas data seja admitido. 
+ 
+Para que haja interesse de agir, deve haver uma pretensão resistida. 
+  
+Lei n. 9.507/97, art. 8º, parágrafo único: “A petição inicial deverá ser instruída com prova: 
+I – da recusa ao acesso às informações ou do decurso de mais de dez dias sem decisão; 
+II – da recusa em fazer-se a retificação ou do decurso de mais de quinze dias, sem decisão; ou 
+III – da recusa em fazer-se a anotação a que se refere o § 2.º do art. 4.º ou do decurso de mais de quinze dias sem 
+decisão”. 
+  
+Essa exigência se caracteriza como interesse de agir e também não se confunde com a exigibilidade de 
+esgotamento da via administrativa. 
+  
+Súmula 2 do STJ: “Não cabe o habeas data se não houve recusa de informações por parte da autoridade 
+administrativa”. 
+  
+No mesmo sentido: STF - RHD 22/DF e RHD 24/DF. 
+  
+Liminar e decisão de mérito. 
+Questão: Admite-se liminar em Habeas Data? 
+A Lei 9.507/97 não prevê o cabimento de liminar, mas versa apenas sobre a decisão de mérito. 
+ 
+O procedimento da lei é tão célere que não justifica a concessão de uma liminar. 
+ 
+Entretanto, a doutrina majoritária entende que há possibilidade de concessão de medida liminar em situações 
+excepcionais. 
+  
+Lei n. 9.507/97, art. 13: “Na decisão, se julgar procedente o pedido, o juiz marcará data e horário para que o 
+coator: 
+I – apresente ao impetrante as informações a seu respeito, constantes de registros ou bancos de dadas; ou 
+II – apresente em juízo a prova da retificação ou da anotação feita nos assentamentos do impetrante”. 
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+  
+Natureza jurídica da decisão de mérito: há divergências na doutrina sobre esse tema. 
+I - Natureza mandamental (Carreira Alvim, Barbosa Moreira, Daniel Neves).  
+  
+II - Natureza constitutiva (Rogério Tucci); 
+ 
+III - "Habeas data” “cognitivo” (aquele impetrado para conhecimento de informações a respeito do impetrante) = 
+natureza mandamental; “retificatório” e “completivo”: constitutiva (Vicente Greco Filho). 
+ 
+O professor considera que o posicionamento de Vicente Greco Filho é o mais correto. 
+  
+ 

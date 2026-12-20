@@ -1,0 +1,528 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+CLEBER MASSON 
+DIREITO PENAL 
+AULA 19 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário 
+Prescrição 
+1. Introdução 
+2. Conceito 
+3. Natureza jurídica 
+4. Localização na Teoria Geral do Direito 
+5. Fundamentos 
+6. Imprescritibilidade penal 
+7. Diferenças entre prescrição e decadência 
+8. Espécies de prescrição 
+9. Prescrição da pena privativa de liberdade 
+ 
+ 
+Tema: Prescrição 
+ 
+Bloco 1 
+1. Introdução 
+ 
+O Estado é o titular exclusivo do direito de punir.  
+O Estado tem o monopólio do direito de punir. 
+ 
+Atenção: o direito de punir é limitado. 
+Existem limites ao poder punitivo do Estado: limites materiais, formais e temporais. 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+a) Limites Materiais: Nem toda matéria interessa ao Direito Penal (Exemplos: princípio da reserva legal, 
+princípio da insignificância etc.). 
+ 
+b) Limites Formais: o Estado não pode punir do modo que quiser (Exemplos: o Estado deve respeitar o devido 
+processo legal, a ampla defesa, o contraditório, etc.). 
+ 
+c) Limites Temporais: O Estado não pode punir quando quiser. Ele deve punir em prazos previamente 
+estabelecidos em lei. 
+✔ A prescrição funciona como um limite temporal ao poder punitivo do Estado. 
+✔ Se o Estado não punir o indivíduo que violou a lei penal dentro do prazo previamente estabelecido em 
+lei, ele perde o direito de punir. 
+✔ Analogia: o limite temporal funciona como uma ampulheta que contabiliza o tempo que o Estado tem 
+para punir o indivíduo que cometeu uma infração penal. 
+ 
+2. Conceito 
+ 
+Prescrição é a perda da pretensão punitiva ou da pretensão executória em face da inércia do Estado durante 
+determinado prazo previsto em lei. 
+ 
+● Pretensão Punitiva – É o interesse do Estado em aplicar a pena a quem violou a lei penal.  
+Ela somente se manifesta antes do trânsito em julgado da condenação para ambas as partes (acusação 
+e defesa). 
+ 
+● Pretensão Executória – Diz respeito ao cumprimento da pena.  
+É o interesse do Estado em fazer com que uma pena que já foi aplicada seja efetivamente cumprida. 
+A pretensão executória diz respeito ao cumprimento da pena e  somente se manifesta após o trânsito 
+em julgado da condenação para ambas as partes (acusação e defesa). 
+Já existe pena definitiva. 
+ 
+3. Natureza jurídica 
+ 
+A prescrição é uma causa de extinção da punibilidade, prevista no artigo 107, IV, Código Penal.  
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+CP, art. 107: “Extingue-se a punibilidade:    
+(...) 
+IV - pela prescrição, decadência ou perempção;” 
+ 
+A prescrição é causa extintiva da punibilidade, logo, o crime não é atingido pela prescrição. A prescrição retira 
+do Estado o direito de punir. 
+ 
+Atenção: a prescrição não apaga o crime. Ela apenas retira do Estado o direito de punir. 
+ 
+O professor relembra que as posições quanto ao conceito de crime são: 
+1ª) Posição tripartida – O crime possui 3 elementos: fato típico, ilicitude e culpabilidade. 
+2ª) Posição bipartida - O crime possui 2 elementos: fato típico e ilicitude. 
+Para qualquer dessas posições, a punibilidade não é elemento do crime, mas consequência deste. 
+ 
+Obs.: o professor destaca que o crime não prescreve. O que prescreve é a pena.  
+✔ Assim sendo, o aluno não deve dizer que o crime X prescreveu, mas sim que a pena do crime X 
+prescreveu. 
+ 
+4. Localização na Teoria Geral do Direito 
+ 
+A prescrição é matéria de Direito Penal, embora ela produza efeitos no processo penal. 
+✔ Ela é matéria de Direito Penal porque ela afeta diretamente o direito de punir do Estado. 
+ 
+Observações: 
+1ª) Os prazos prescricionais são improrrogáveis, ou seja, eles não se prorrogam até o próximo dia útil quando 
+eles acabam em sábados, domingos, feriados etc. 
+Há causas suspensivas e interruptivas da prescrição.  
+ 
+2ª) A prescrição é matéria preliminar e de ordem pública. 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+● Trata-se de matéria preliminar porque ela antecede a análise do mérito. Se o juiz reconhecer a 
+prescrição, ele não ingressará no mérito da ação penal. Se ele rejeitar a prescrição, deverá enfrentar 
+o mérito. 
+Assim, a prescrição é matéria preliminar e prejudicial ao mérito. 
+● A prescrição é matéria de ordem pública. Isso significa que a prescrição pode e deve ser reconhecida 
+a qualquer tempo e em qualquer grau de jurisdição, independentemente de provocação das partes 
+(inclusive de ofício pelo juiz – art. 61, caput, do CPP). O juiz pode, portanto, reconhecê-la de ofício. 
+ 
+5. Fundamentos 
+ 
+a) Segurança jurídica ao responsável pela infração penal. 
+✔ Segurança jurídica é a estabilidade/certeza nas relações jurídicas.  
+✔ O Estado deve respeitar os prazos prescricionais previamente estabelecidos. 
+Exemplo: imagine que “A” pratica um crime de furto simples aos 18 anos. Aos 90 anos de idade, uma viatura 
+da polícia para em frente à casa de “A” e o prende pelo crime cometido há 72 anos. Nesse exemplo, não há 
+segurança jurídica, pois o Estado não pode punir quando quiser. 
+ 
+b) Impertinência da sanção penal aplicada muito tempo depois da prática do crime. 
+Cesare Beccaria já afirmava que a pena aplicada muito tempo depois da prática do crime deixa de atender as 
+finalidades de ressocialização e se torna mero instrumento de vingança do Estado contra quem violou a lei 
+penal. 
+ 
+c) Luta contra a ineficiência do Estado 
+A eficiência é um dos princípios vetores da Administração Pública (CF, art. 37, “caput”).  
+✔ Mesmo existindo a prescrição, a impunidade é gigantesca, pois a persecução penal é muito lenta. 
+Assim sendo, a impunidade seria ainda maior caso não existisse a prescrição. 
+ 
+6. Imprescritibilidade penal 
+ 
+Histórico dos Códigos: 
+1º- Código Criminal do Império (1830): o art. 65 desse código dizia que as penas impostas aos condenados não 
+prescreviam em tempo algum. 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+2º - Código Penal Republicano (1890): consagrou a prescrição. 
+3º- Atual Código Penal (1940): manteve a prescrição como regra geral.  
+ 
+A regra geral, no Brasil, é a prescrição, inclusive para as penas dos crimes hediondos e equiparados. 
+ 
+Exceções:  há alguns casos de imprescritibilidade penal e estes estão previstos na Constituição Federal, como 
+cláusulas pétreas: 
+ 
+Bloco 2 
+ 
+CF, art. 5º, XLII – “a prática do racismo constitui crime inafiançável e imprescritível, sujeito à pena de reclusão, 
+nos termos da lei” 
+ 
+CF, art. 5º, XLIV – “constitui crime inafiançável e imprescritível a ação de grupos armados, civis ou militares, 
+contra a ordem constitucional e o Estado Democrático” 
+ 
+✔ A Constituição Federal é da década de 1980, momento em que ocorreu o Apartheid na África do Sul. 
+Diante disso, o professor destaca que a CF tentou mostrar que, no Brasil, o racismo seria algo 
+inaceitável. 
+✔ Os crimes de racismo constam na Lei 7.716/1989. Os crimes contra a ordem constitucional e o Estado 
+Democrático estão no próprio CP. 
+✔ A ação de grupos armados, civis ou militares, contra a ordem constitucional e o Estado Democrático 
+está elencada entre os crimes contra o Estado Democrático de Direito (Título XII – Parte Especial do 
+CP). 
+ 
+Questão: É possível criar outras hipóteses de imprescritibilidade penal? 
+ 
+Há duas posições sobre o tema: 
+1ª) Não – Se a CF estabeleceu no art. 5º, XLII e XLIV, que o racismo e a ação de grupos armados são crimes 
+com penas imprescritíveis, ela, indiretamente, disse que as penas de todos os demais crimes prescrevem.  
+Para essa posição, a prescrição é direito fundamental do ser humano, ou seja, todos têm direito de ser 
+investigados/processados/julgados/punidos dentro de prazos previamente fixados em lei. 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+✔ Conforme essa posição, o rol constitucional de imprescritibilidade penal é taxativo. 
+ 
+2ª) Sim – Conforme essa posição, o rol constitucional é exemplificativo. Para essa posição, a CF/1988 não 
+esgota as possibilidades de imprescritibilidade penal, mas se limita a indicar as suas hipóteses. 
+✔ No passado, o STF já se manifestou nesse sentido (RE 460.971  - Análise do art. 366 do CPP).  
+ 
+O professor ressalta que o TPI (Tribunal Penal Internacional) foi criado pelo Estatuto de Roma. O Decreto 
+4.388/2002 incorporou o Estatuto de Roma ao ordenamento jurídico brasileiro.  
+O art. 29 do Estatuto de Roma afirma que os crimes da competência do TPI nunca prescrevem. 
+ 
+Decreto 4.388/2002, art. 29: “Os crimes da competência do Tribunal não prescrevem.” 
+ 
+✔ Diante disso, nada impede que um crime praticado no Brasil seja julgado no TPI. Neste caso, a pena 
+será imprescritível. 
+ 
+7. Diferenças entre prescrição e decadência 
+ 
+Dicas:  
+1ª) Em segunda fase de concurso, os alunos têm o vício de responder apenas aquilo que foi perguntado pelo 
+examinador. 
+Obs.: Se o examinador, exemplificativamente, perguntou a diferença entre dois institutos é porque, antes de 
+serem diferentes, eles apresentam pontos em comum. Neste caso, antes de responder, efetivamente, a 
+questão, o aluno deve fazer uma introdução mostrando ao examinador os pontos comuns. Além disso, o aluno 
+deve tentar enriquecer a sua resposta. 
+2ª) Estudar para concurso é concorrer com outros candidatos. Assim sendo, não basta tirar a nota mínima 
+para passar, é necessário ter um desempenho melhor do que o dos outros. 
+ 
+Pontos em comum: 
+Prescrição e decadência são causas extintivas da punibilidade, previstas no art. 107, IV do Código Penal, que 
+ocorrem em razão da inércia do titular de um direito durante determinado prazo previsto em lei. 
+Diferenças: 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+Bloco 3 
+ 
+8. Espécies de prescrição 
+ 
+Prescrição é a perda da pretensão punitiva ou a perda da pretensão executória em face da inércia do Estado 
+durante determinado prazo legalmente previsto. 
+Quando se fala em prescrição, há duas grandes espécies: prescrição da pretensão punitiva (PPP) e prescrição 
+da pretensão executória (PPE). 
+ 
+● Prescrição da Pretensão Punitiva (PPP) 
+Na prescrição da pretensão punitiva, não há trânsito em julgado da condenação para ambas as partes 
+(acusação e defesa). 
+ 
+Subdivide-se em 3: 
+1ª) Prescrição da pretensão punitiva propriamente dita (prescrição da ação): neste caso, não há trânsito em 
+julgado da condenação para nenhuma das partes. 
+ 
+2ª) Prescrição retroativa: nessa situação, há trânsito em julgado para a acusação, mas não há trânsito em 
+julgado para a defesa. 
+ 
+3ª) Prescrição intercorrente ou superveniente: há trânsito em julgado da condenação para a acusação. Não 
+há trânsito em julgado para a defesa. 
+ 
+● Prescrição da Pretensão Executória (PPE) – É também chamada de prescrição da condenação. 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+Na prescrição da pretensão executória, há trânsito em julgado da condenação para ambas as partes. Neste 
+caso, já há uma pena definitiva. 
+ 
+8.1. Efeitos da prescrição e competência para seu reconhecimento. 
+ 
+a) Prescrição da pretensão punitiva (PPP) 
+A prescrição da pretensão punitiva obsta o exercício da ação penal. Neste caso, não há efeitos da condenação, 
+pois não trânsito em julgado da condenação para ambas as partes. 
+ 
+A prescrição da pretensão punitiva (PPP) apaga todos os efeitos de eventual sentença condenatória já 
+proferida (a sentença condenatória não gerará reincidência, não gerará maus antecedentes, não gerará 
+obrigação de reparar o dano etc.).  
+ 
+A competência para reconhecê-la é do membro do Juízo ou do Tribunal em que tramita a ação penal (juízo de 
+conhecimento). 
+ 
+b) Prescrição da pretensão executória (PPE) 
+A prescrição da pretensão executória extingue somente a pena, que é o efeito principal da condenação. 
+Subsistem todos os demais efeitos penais e extrapenais da condenação. Todos os demais efeitos da 
+condenação (penais e extrapenais) permanecem intactos. 
+Exemplo: o agente continua reincidente, com maus antecedentes, ainda tem a obrigação de reparar o dano 
+etc. 
+ 
+A competência para reconhecer a PPE é do juízo da execução, pouco importando a origem da condenação.  
+✔ O recurso cabível contra essa decisão é o agravo em execução (art. 197 da LEP). 
+ 
+9. Prescrição da pena privativa de liberdade 
+ 
+9.1. Prescrição da pretensão punitiva propriamente dita ou prescrição da ação penal 
+O que a caracteriza é o fato de que não há trânsito em julgado da condenação para ambas as partes. 
+ 
+9.1.1. Previsão legal 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+CP, art. 109, “caput”: “A prescrição, antes de transitar em julgado a sentença final, salvo o disposto no § 1º do 
+art. 110 deste Código, regula-se pelo máximo da pena privativa de liberdade cominada ao crime...” 
+ 
+A prescrição da pretensão punitiva propriamente dita é calculada com base na pena máxima em abstrato. 
+ 
+Fundamento (Por que a PPP é calculada com base na pena máxima em abstrato?) 
+A prescrição retira do Estado o direito de punir. Para retirar de alguém um direito, é preciso dar ao titular do 
+direito todas as chances de exercê-lo. Assim, para retirar do Estado o direito de punir, é preciso dar a ele todas 
+as chances de exercitar esse direito.  
+ 
+✔ O professor ressalta que é necessário dar ao Estado todas as chances para punir quem violou a lei 
+penal antes de tirar dele o direito/poder de punir. Isso é feito a partir da análise da situação, em tese, 
+mais favorável ao Estado: máximo da pena cominada a um delito. 
+✔ Se não há trânsito em julgado da condenação para nenhuma das partes, é possível, em tese, que a 
+pena chegue ao máximo legal, sendo esta situação mais favorável para o Estado. 
+ 
+9.1.2. Cálculo 
+ 
+Para realizar o cálculo, é necessário enquadrar a pena máxima em abstrato no art. 109 do CP1: 
+ 
+1 CP, art. 109: “A prescrição, antes de transitar em julgado a sentença final, salvo o disposto no § 1o do art. 110 
+deste Código, regula-se pelo máximo da pena privativa de liberdade cominada ao crime, verificando-
+se: (Redação dada pela Lei nº 12.234, de 2010). 
+I - em vinte anos, se o máximo da pena é superior a doze; 
+II - em dezesseis anos, se o máximo da pena é superior a oito anos e não excede a doze; 
+III - em doze anos, se o máximo da pena é superior a quatro anos e não excede a oito; 
+IV - em oito anos, se o máximo da pena é superior a dois anos e não excede a quatro; 
+V - em quatro anos, se o máximo da pena é igual a um ano ou, sendo superior, não excede a dois; 
+VI - em 3 (três) anos, se o máximo da pena é inferior a 1 (um) ano.(Redação dada pela Lei nº 12.234, de 2010).” 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+Considerações sobre o quadro: 
+1ª) O Código Penal adotou um critério lógico e objetivo para o cálculo da prescrição. Isso porque, quanto mais 
+grave é o crime, maior é a pena e maior é o prazo prescricional.  
+✔ Quando o crime é mais grave, mais complexa é a sua apuração. Diante disso, o Estado precisa de mais 
+tempo para exercer o seu poder punitivo. 
+ 
+2ª) Atenção: prescreve em 3 anos a pena “inferior a 1 ano” (não é “até 1 ano”). 
+ 
+3ª) O prazo prescricional de 3 anos é o único prazo ímpar previsto no Código Penal. 
+O menor prazo prescricional previsto no CP para a pena privativa de liberdade é de 3 anos. Antes da Lei 
+12.234/2010, tal prazo era de 2 anos.  
+ 
+4ª) O maior prazo prescricional previsto no CP é de 20 anos. 
+✔ Na sistemática do CP, em 20 anos, toda e qualquer pena é apagada.  
+  
+Atenção: O prazo prescricional de 3 anos é o menor previsto (1) no Código Penal (2) para pena privativa de 
+liberdade. 
+Questão: No Código Penal, há algum prazo prescricional menor do que 3 anos (no CP ou na legislação 
+extravagante)? Sim. Há prazo inferior no Código Penal e na legislação extravagante. 
+ 
+Bloco 4 
+✔ 1ª Hipótese: pena de multa: 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+CP, art. 114, I: “A prescrição da pena de multa ocorrerá: 
+I - em 2 (dois) anos, quando a multa for a única cominada ou aplicada.” 
+Obs.: se for cumulada com pena privativa de liberdade, ela prescreve no mesmo prazo desta. 
+ 
+✔ 2ª Hipótese - Art. 28 da Lei 11.343/2006 – Drogas: 
+“Art. 30. Prescrevem em 2 (dois) anos a imposição e a execução das penas, observado, no tocante à 
+interrupção do prazo, o disposto nos arts. 107 e seguintes do Código Penal.” 
+Obs.: no caso do art. 28 da lei de drogas, não há pena privativa de liberdade. Além disso, o prazo 
+prescricional da pena desse delito não está previsto no CP. 
+ 
+✔ 3ª Hipótese - Art. 125, inc. VII, do CPM 
+“Art. 125. A prescrição da ação penal, salvo o disposto no § 1º deste artigo, regula-se pelo máximo da 
+pena privativa de liberdade cominada ao crime, verificando-se: 
+(…) 
+VII - em dois anos, se o máximo da pena é inferior a um ano.” 
+ 
+Atenção: No Código Penal, o maior prazo prescricional para pena privativa de liberdade é de 20 anos. 
+Entretanto, há o prazo prescricional de 30 anos previsto no Código Penal Militar em caso de pena de morte. 
+ 
+✔ Pena de morte: art. 125, inc. I, do CPM 
+“Art. 125. A prescrição da ação penal, salvo o disposto no § 1º deste artigo, regula-se pelo máximo da 
+pena privativa de liberdade cominada ao crime, verificando-se: 
+I - em trinta anos, se a pena é de morte.” 
+Obs.: a pena de morte é admitida em Brasil no caso de guerra declarada. 
+ 
+Observação: Todos os prazos prescricionais (art. 109, CP) são reduzidos pela metade quando o agente se 
+encontra nas situações do art. 115 do CP (menoridade relativa e senilidade): 
+ 
+CP, art. 115: “São reduzidos de metade os prazos de prescrição quando o criminoso era, ao tempo do crime, 
+menor de 21 (vinte e um) anos, ou, na data da sentença, maior de 70 (setenta) anos.” 
+ 
+✔ O art. 115 do Código Penal é aplicável a todas as espécies de prescrição (PPP e PPE). 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+Hipóteses: 
+a) Menoridade relativa (menor de 21 anos ao tempo do crime, pouco importa a data da sentença). 
+Se “A” praticou um crime aos 20 anos de idade, mas foi condenado apenas quando tinha 30 anos de idade, o 
+prazo prescricional será reduzido pela metade. 
+ 
+✔ Fundamento da redução pela metade e da atenuante para o caso de menoridade relativa: na vigência 
+do Código Civil de 1916, o menor de 21 anos era considerado relativamente incapaz, sendo que a 
+capacidade civil plena só era atingida aos 21 anos (ingenuidade do agente).  
+ 
+Questão: A redução da prescrição pela metade continua valendo perante o atual Código Civil? 
+Sim. Essa redução pela metade do prazo prescricional pela menoridade relativa continua válida, mesmo com 
+a alteração do CC/1916 para o CC/2002, pois se trata de norma favorável ao réu. Não se admite a analogia in 
+malam partem. 
+ 
+Não basta o réu invocar a menoridade relativa, ele tem que provar com qualquer documento hábil. 
+ 
+Súmula 74 do STJ: “Para efeitos penais, o reconhecimento da menoridade do réu requer prova por documento 
+hábil.” 
+ 
+b) Senilidade (maior de 70 anos ao tempo da sentença) 
+ 
+CP, art. 115: “São reduzidos de metade os prazos de prescrição quando o criminoso era, ao tempo do crime, 
+menor de 21 (vinte e um) anos, ou, na data da sentença, maior de 70 (setenta) anos.” 
+ 
+Para a senilidade reduzir a prescrição pela metade, basta que o agente seja maior de 70 (setenta) anos de 
+idade “ao tempo da sentença”, ou seja, pouco importa a data em que o fato foi praticado.  
+Exemplo: a pessoa cometeu o crime com 69 anos de idade e foi condenado com 71 anos. Neste caso, o prazo 
+prescricional também é reduzido pela metade (fragilidade do agente). 
+ 
+✔ O fundamento dessa redução do prazo prescricional é a fragilidade do agente para cumprir uma pena 
+após os 70 anos. 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+O agente deve ser maior de 70 anos de idade ao tempo da sentença ou do acórdão (ao tempo da 1ª decisão 
+condenatória contra ele proferida). 
+ 
+Para o Estatuto do Idoso, considera-se idoso aquele que tem 60 anos ou mais. 
+Questiona-se: A redução da prescrição pela metade é para o maior de 70 anos de acordo com o CP. Será que, 
+com o Estatuto do Idoso, tal redução não passa a ser para o maior de 60 anos? 
+Não. A redução da prescrição pela metade continua valendo para o maior de 70 anos, não vale para o maior 
+de 60 anos.  
+✔ O professor explica que o Estatuto do Idoso e a redução do prazo prescricional pela metade em razão 
+da senilidade possuem finalidades distintas. 
+● A redução do prazo prescricional pela metade em razão da senilidade ocorre quando o idoso é o 
+agente, ou seja, é o responsável pela prática da infração penal. 
+● O Estatuto do Idoso tem o objetivo de proteger o idoso quando ele é vítima (do abuso, do descaso, do 
+abandono da família, do Estado, da sociedade), enquanto pessoa hipossuficiente. Assim, não se aplica 
+a redução prescricional ao idoso criminoso, que não se enquadra como destinatário da proteção dada 
+pelo Estatuto.  
+ 
+Bloco 5 
+ 
+9.1.3. Termo inicial 
+Termo inicial é o momento a partir do qual a prescrição começa a fluir. 
+ 
+Questão: A partir de que momento a prescrição da pretensão punitiva começa a correr? 
+ 
+CP, art. 111: “A prescrição, antes de transitar em julgado a sentença final, começa a correr: 
+I - do dia em que o crime se consumou; (regra geral) 
+II- no caso de tentativa, do dia em que cessou a atividade criminosa; (primeira exceção) 
+III - nos crimes permanentes, do dia em que cessou a permanência; (segunda exceção) 
+IV - nos de bigamia e nos de falsificação ou alteração de assentamento do registro civil, da data em que o fato 
+se tornou conhecido. (terceira exceção) 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+V - nos crimes contra a dignidade sexual de crianças e adolescentes, previstos neste Código ou em legislação 
+especial, da data em que a vítima completar 18 (dezoito) anos, salvo se a esse tempo já houver sido proposta 
+a ação penal.” (quarta exceção) 
+ 
+● Regra geral: a prescrição começa a correr do dia em que o crime se consumou.  
+✔ Atenção: Para fins de prescrição, o Código Penal adota a Teoria do Resultado.  
+ 
+Se houver dúvida acerca da data da consumação do crime, utiliza-se a situação mais favorável ao réu, isto é, a 
+data mais remota. 
+Exemplo: imagine que o crime foi praticado no ano de 2018, mas não é possível saber o dia nem o mês. Para 
+fins de prescrição, considera-se que o crime foi praticado em 01/01/2018. 
+ 
+● Exceções: estão expressamente previstas na lei (rol taxativo). Toda exceção é prejudicial ao réu. 
+1ª) No caso de tentativa, leva-se em consideração a data em que cessou a atividade criminosa, ou seja, a 
+prescrição começa a fluir da data do último ato de execução. 
+ 
+2ª) Nos crimes permanentes, a prescrição começa a fluir a partir do dia em que cessou a permanência.  
+✔ Crimes permanentes são aqueles em que a consumação se prolonga no tempo pela vontade do agente 
+(neste caso, a prisão em flagrante é possível em qualquer tempo, enquanto durar a permanência). 
+ 
+Exemplo: “A” sequestra o homem mais rico do Brasil, recebe o valor do resgate, mas o mantém 20 anos em 
+cárcere privado. Neste caso, a prescrição somente começa a correr com a libertação da vítima. 
+ 
+3ª) Nos crimes de bigamia e nos de falsificação ou alteração de assentamento do registro civil, a prescrição 
+somente começa a fluir a partir da data em que o fato se tornou conhecido por quem tenha poderes para 
+provocar a ação penal (MP, autoridade policial etc.). 
+ 
+Obs.: o professor destaca que houve um caso muito marcante que aconteceu em Goiás (caso “dona Vilma e 
+menino Pedrinho”). Neste caso, a agente sequestrou e registrou como sendo seu filho o menino Pedrinho. 
+Como se tratava de falsificação de assentamento do registro civil, a prescrição somente começou a fluir a 
+partir da data em que o fato se tornou conhecido por quem tinha poderes para deflagrar a ação penal. 
+ 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+4ª) Nos crimes contra a dignidade sexual de crianças e adolescentes, considera-se a data em que a vítima 
+completar 18 anos, salvo se a esse tempo já houver sido proposta a ação penal. 
+O inciso V, art. 111, CP, foi incluído pela Lei 12.650/2012 (Lei Joanna Maranhão). 
+Esse dispositivo foi modificado recentemente pela lei Henry Borel (Lei 14.344/2022). 
+✔ Joanna Maranhão foi uma esportista/nadadora vítima de abusos sexuais pelo seu então treinador.  
+ 
+Em qualquer crime sexual contra menor de 18 anos, a prescrição apenas começa a correr quando a vítima 
+atingir a maioridade, pouco importa a data em que o crime foi praticado. 
+ 
+Com a lei Henry Borel, essa mesma proteção foi ampliada para qualquer tipo de violência praticada contra 
+crianças e adolescentes no ambiente doméstico. Assim sendo, a prescrição começa a correr quando a criança 
+completa 18 anos. 
+ 
+Em suma:  
+Qualquer crime sexual contra menor de 18 anos pode gerar duas situações: 
+● 1ª) Não foi proposta a ação penal: mesmo sendo de ação penal pública incondicionada, esses crimes 
+são, geralmente, cometidos no ambiente doméstico e, portanto, não chegam ao conhecimento das 
+autoridades. 
+Neste caso, a vítima, ao completar 18 anos, pode optar por dar início ou não à persecução penal. A 
+partir do momento em que a vítima completa 18 anos, começa a correr o prazo prescricional. 
+● 2ª) Já foi proposta a ação penal: neste caso, a prescrição começa a fluir a partir da data da propositura 
+da ação penal.  
+ 
+ 

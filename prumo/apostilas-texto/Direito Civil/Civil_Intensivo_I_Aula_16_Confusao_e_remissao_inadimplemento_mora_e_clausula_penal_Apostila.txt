@@ -1,0 +1,497 @@
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+INTENSIVO I 
+DIREITO CIVIL 
+MÔNICA QUEIROZ 
+AULA 16 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário 
+• 
+FORMAS ESPECIAIS DE CUMPRIMENTO DA OBRIGAÇÃO (continuação) 
+• 
+7. Confusão (art. 381 e ss) 
+• 
+8. Remissão de dívida (art. 385 e ss) 
+• 
+Tema: Inadimplemento das Obrigações 
+• 
+Moras simultâneas do devedor e do credor 
+• 
+Espécies de Mora do devedor: 
+• 
+3) Violação Positiva do Contrato 
+• 
+Teoria do Inadimplemento Mínimo ou Adimplemento Substancial 
+• 
+TEMA: CLÁUSULA PENAL (arts. 408/416, CC) 
+• 
+● Espécies de Cláusula Penal 
+ 
+Bloco 1 
+ 
+FORMAS ESPECIAIS DE CUMPRIMENTO DA OBRIGAÇÃO (continuação) 
+ 
+7. Confusão (art. 381 e ss) 
+A confusão ocorre quando a mesma pessoa concentra em si as qualidades de credor e devedor 
+simultaneamente. Nesses casos, por incompatibilidade lógica, essa obrigação será extinta. 
+ 
+
+ 
+2 
+www.g7juridico.com.br 
+Exemplo.: a filha empresta de seu pai o valor de 100 mil reais e, antes do pagamento, o pai vem a falecer. 
+A filha é a única herdeira e herda todo o patrimônio, inclusive os créditos, tornando-se credora de si 
+própria. Por incompatibilidade lógica, essa obrigação será extinta pela confusão. 
+ 
+Espécies de confusão:  
+ 
+a) Confusão total: é aquela que diz respeito à dívida por completo. 
+Exemplo: herdeira, anteriormente devedora do pai, torna-se, ao mesmo tempo, devedora e credora da 
+dívida de 100 mil reais.  
+ 
+b) Confusão parcial: é aquela que diz respeito à parte da dívida. 
+Exemplo: Um pai falece deixando dois herdeiros, sendo um deles devedor de empréstimo no valor de R$ 
+100.000,00. Neste caso, há confusão parcial, na qual um dos irmãos torna-se devedor do outro, mas 
+apenas no montante de 50 mil reais. 
+ 
+8. Remissão de dívida (art. 385 e ss) 
+ 
+- Conceito: A remissão ocorre quando o credor graciosamente libera o devedor do vínculo obrigacional.  
+É um negócio jurídico bilateral, porque se concretiza com a aceitação do devedor. 
+ 
+- Espécies:  
+• 
+A remissão pode ser classificada como total ou parcial: 
+ 
+a) Remissão total: é aquela que diz respeito à totalidade da dívida. 
+Exemplo: perdão da dívida completa por parte do credor ao devedor. 
+ 
+b) Remissão parcial: é aquela que diz respeito a parte da dívida. 
+Exemplo: o perdão de metade da dívida. 
+ 
+• 
+A remissão também poderá ser classificada como expressa ou tácita: 
+ 
+a) Expressa: é aquela que decorre da manifestação inequívoca do credor no sentido de desobrigar o seu 
+devedor. 
+Exemplo: o devedor escreve em uma folha de papel que perdoa a devedor no valor de “x” reais. 
+
+ 
+3 
+www.g7juridico.com.br 
+ 
+b) Tácita: ocorre quando há a devolução do título ao devedor. 
+Exemplo: o credor devolve ao devedor a nota promissória não paga. 
+ 
+Atenção: Quando o credor renuncia ao objeto empenhado, não há remissão tácita, mas apenas da 
+garantia, de forma que a dívida subsiste (art. 387 do CC). 
+ 
+Ex.: “A” empresta R$ 10.000,00 para “B”, que oferece um anel de ouro em garantia (penhor). Se “A” 
+devolve o anel para “B”, “A” opta por não receber a joia como garantia e renuncia ao objeto empenhado, 
+mas não realiza o perdão da dívida em questão. Não se trata, portanto, de remissão tácita, mas apenas de 
+renúncia da garantia.  
+ 
+CC, art. 387: “A restituição voluntária do objeto empenhado prova a renúncia do credor à garantia real, 
+não a extinção da dívida. 
+ 
+Tema: Inadimplemento das Obrigações 
+ 
+O inadimplemento das obrigações é o descumprimento, possuindo três espécies: 
+1. Inadimplemento relativo (Mora); 
+2. Inadimplemento absoluto; 
+3. Violação Positiva do Contrato. 
+ 
+1. Inadimplemento Relativo (Mora) 
+A mora pode ocorrer por parte do credor ou por parte do devedor. 
+ 
+- Conceito: A mora ocorre quando o devedor não pagar ou o credor não receber em tempo, lugar ou forma 
+previstos em lei ou no contrato. 
+ 
+ 
+
+ 
+4 
+www.g7juridico.com.br 
+CC, art. 394: “Considera-se em mora o devedor que não efetuar o pagamento e o credor que não quiser 
+recebê-lo no tempo, lugar e forma que a lei ou a convenção estabelecer. 
+ 
+Exemplo de mora do devedor: atraso no pagamento. 
+Exemplo de mora do credor: “A” deve entregar um carro para “B”. “B”, entretanto, não pode receber o 
+carro por falta de lugar para guardá-lo e opta por não receber o carro de “A”. Neste caso, a mora será do 
+credor. 
+ 
+● Mora do devedor → mora solvendi 
+● Mora do credor → mora accipiendi 
+ 
+Moras simultâneas do devedor e do credor 
+ 
+Quanto à possibilidade de moras simultâneas do credor e devedor, há divergência na doutrina: 
+• 
+Para a Profa. Giselda Hironaka: não são possíveis moras simultâneas pois se anulam. 
+ 
+• 
+Para Maria Helena Diniz: é possível, havendo compensação dos atrasos, como se nenhuma parte 
+tivesse incorrido em mora. 
+ 
+Bloco 2 
+ 
+Espécies de Mora do devedor: 
+ 
+a) Mora ex re (art. 397, caput, CC): ocorre nas obrigações com prazo determinado e incide de pleno direito 
+(automaticamente).   
+ 
+Exemplo.: “A” deve realizar o pagamento do valor de 100,00 em 20/11 (obrigação com prazo 
+determinado). Se o pagamento não for realizado, o devedor estará em mora no dia seguinte. 
+ 
+Nesta perspectiva, há um brocardo latino comumente utilizado: “Dies interpellat pro homine”, cujo 
+significado é “o dia interpela pelo homem”.  
+ 
+CC, art. 397: “O inadimplemento da obrigação, positiva e líquida, no seu termo, constitui de pleno direito em mora o 
+devedor.” 
+
+ 
+5 
+www.g7juridico.com.br 
+ 
+b) Mora ex persona (art. 397, p. ú., CC): é aquela que tem cabimento nas obrigações com prazo 
+indeterminado. Não incide de pleno direito. Nela, a pessoa do credor deve constituir o devedor em mora. 
+ 
+Exemplo: “A” empresta sua casa de praia para “B” e realiza contrato de comodato sem data estabelecida, 
+isto é, com prazo de entrega indeterminado. O proprietário, em seguida, interpela/notifica “B” informando 
+prazo de trinta dias para entrega do imóvel. Passado este prazo sem a saída, “B” adentra em estado de 
+mora ex persona.  
+ 
+CC, art. 397: “O inadimplemento da obrigação, positiva e líquida, no seu termo, constitui de pleno direito em mora o 
+devedor.  
+Parágrafo único. Não havendo termo, a mora se constitui mediante interpelação judicial ou extrajudicial.” 
+ 
+ 
+ 
+Atenção: Não existem espécies de mora do credor.  
+ 
+Efeitos da Mora 
+ 
+a) Do devedor: art. 395 e art. 399 do CC: 
+ 
+CC, art. 395: “Art. 395.  Responde o devedor pelos prejuízos a que sua mora der causa, mais juros, 
+atualização dos valores monetários e honorários de advogado.      (Redação dada pela Lei nº 14.905, de 
+2024)    
+ 
+Art. 395: 
+- Prejuízos que a sua mora der causa; 
+- Juros moratórios; 
+- Correção monetária; 
+
+ 
+6 
+www.g7juridico.com.br 
+- Honorários de advogado → contratuais (STJ, REsp 1.134.725 - MG; AgRg no Resp 1.354.856 - MG.) 
+ 
+➔ Obs.1: Juros moratórios e correção monetária não devem ser confundidos: o primeiro tem a 
+função de punir o devedor pelo atraso da dívida; ao passo que o segundo é a atualização do valor 
+da moeda em razão da inflação e é utilizado como base um índice oficial. 
+ 
+CC, art. 389, Parágrafo único: “Na hipótese de o índice de atualização monetária não ter sido 
+convencionado ou não estar previsto em lei específica, será aplicada a variação do Índice Nacional de 
+Preços ao Consumidor Amplo (IPCA), apurado e divulgado pela Fundação Instituto Brasileiro de Geografia 
+e Estatística (IBGE), ou do índice que vier a substituí-lo.      (Incluído pela Lei nº 14.905, de 2024)” 
+ 
+➔ Obs.2: Quanto aos honorários de advogado, há uma discussão doutrinária que debate se eles se 
+referem aos honorários sucumbenciais ou decorrentes do contrato advocatício. O STJ manifestou-
+se em duas decisões (STJ, REsp 1.134.725 - MG; AgRg no REsp 1.354.856 - MG), entendendo se 
+tratar de honorários contratuais, já que os honorários sucumbenciais estão previstos no CPC. 
+ 
+Art. 339, CC: perpetuação da obrigação 
+Em caso de perda da coisa pelo devedor que se encontra em mora, o credor sempre poderá exigir perdas 
+e danos, independente da perda ter ocorrido com ou sem culpa do devedor: 
+ 
+ 
+ 
+ 
+ 
+- Regra geral: Em caso de perda da coisa durante a mora do devedor, o devedor deve indenizar o credor 
+em perdas e danos independente de ter culpa pela perda. 
+ 
+- Exceções (2 casos): o devedor em mora não arcará com perdas e danos se conseguir provar que: 
+ 
+1. Não agiu com culpa pelo atraso;  
+  
+
+ 
+7 
+www.g7juridico.com.br 
+2. A perda se daria ainda que ele estivesse cumprindo com a obrigação tempestivamente. 
+Exemplo: “A” deveria entregar a vaca a “B”, mas o animal permaneceria na mesma fazenda. Se “A” não 
+realiza a entrega da vaca no dia combinado e durante o período de mora ela morre por conta da queda de 
+um raio, ainda que “A” tivesse cumprido com a obrigação tempestivamente, a perda ocorreria e, portanto, 
+as perdas e danos não são devidas. 
+ 
+Bloco 3 
+ 
+b) Do credor: art. 400 do CC. 
+ 
+CC, art. 400: “A mora do credor subtrai o devedor isento de dolo à responsabilidade pela conservação da 
+coisa, obriga o credor a ressarcir as despesas empregadas em conservá-la, e sujeita-o a recebê-la pela 
+estimação mais favorável ao devedor, se o seu valor oscilar entre o dia estabelecido para o pagamento e 
+o da sua efetivação.” 
+ 
+São efeitos da mora do credor: 
+ 
+1º Efeito: A mora do credor libera o devedor isento de dolo da responsabilidade pela conservação da coisa.   
+ 
+2º Efeito: A mora obriga o credor a ressarcir o devedor nas despesas empregadas com a conservação da 
+coisa.  
+Exemplo: pagamento de estacionamento. 
+ 
+3º Efeito: Se a coisa oscilar de valor, deve ser considerado o valor mais favorável ao devedor.   
+ 
+A mora decorrente da prática de um ato ilícito (Mora presumida ou mora irregular) 
+Exemplo: Se “A” colide no carro de “B”, “A” terá praticado um ato ilícito e, portanto, terá uma obrigação. 
+“A” será devedor e “B” será credor. 
+ 
+Caso o devedor se abstenha de realizar o pagamento dos reparos devidos, o credor ajuizará ação em que 
+a procedência acarretará o pagamento do valor devido e, neste montante, incidirão juros de mora desde 
+a prática do ato ilícito, conforme prescreve o art. 398: 
+ 
+
+ 
+8 
+www.g7juridico.com.br 
+CC, art. 398: “Nas obrigações provenientes de ato ilícito, considera-se o devedor em mora, desde que o 
+praticou.” 
+ 
+Súmula 54, STJ: “Os juros moratórios fluem a partir do evento danoso, em caso de responsabilidade 
+extracontratual.” 
+ 
+- Purga da Mora 
+Purgar a mora significa sanar a mora.  
+ 
+a) Do devedor (art. 401, I): o devedor purga a mora quando realiza o pagamento e assume os efeitos da 
+mora previstos no art. 395 do CC (juros de mora, correção monetária, honorários do advogado).  
+ 
+CC, art. 401. “Purga-se a mora: 
+I - por parte do devedor, oferecendo este a prestação mais a importância dos prejuízos decorrentes do dia 
+da oferta;” 
+ 
+b) Do credor (art. 402, II): o credor purga sua mora ao receber o pagamento e assumir seus efeitos 
+previstos no art. 400 do CC (exemplo: ressarcimento das despesas para conservar a coisa). 
+ 
+CC, art. 401, II. “por parte do credor, oferecendo-se este a receber o pagamento e sujeitando-se aos efeitos 
+da mora até a mesma data.” 
+ 
+2) Inadimplemento absoluto 
+O inadimplemento absoluto ocorre quando há a total impossibilidade de cumprimento da obrigação.  
+ 
+- Hipóteses: 
+a. Quando há total perda ou destruição da coisa:  
+Exemplo: “A” deve um carro para “B”, mas a perda total do carro ocorre antes da entrega.  
+ 
+b. Quando há a total recusa do devedor em cumprir com a obrigação:  
+Exemplo: devedor que deve pintar uma casa e se recusa a realizar o serviço. 
+ 
+c. Quando a prestação se torna inútil para o credor (art. 395, p.ú., CC):  
+
+ 
+9 
+www.g7juridico.com.br 
+Exemplo: entrega do vestido de noiva no dia seguinte ao casamento, quando devia ser entregue 3 dias 
+antes do casamento. Nesse caso, há a situação de mora que se transforma em inadimplemento absoluto. 
+  
+Enunciado 162, CFJ: “A inutilidade da prestação que autoriza a recusa da prestação por parte do credor 
+deverá ser aferida objetivamente, consoante o princípio da boa-fé e a manutenção do sinalagma, e não de 
+acordo com o mero interesse subjetivo do credor.” 
+ 
+De acordo com o Enunciado 162 do CFJ, não é em qualquer situação que a prestação será considerada 
+inútil para o devedor. Por esse motivo, todas as circunstâncias do caso concreto são analisadas de acordo 
+com o princípio da boa-fé objetiva e o equilíbrio das prestações. 
+ 
+- Efeito: Resolução da obrigação 
+O inadimplemento absoluto gera a resolução da obrigação, isto é, a obrigação é extinta e o credor pode 
+exigir indenização por perdas e danos quando existe culpa do devedor. 
+ 
+3) Violação Positiva do Contrato 
+A violação positiva do contrato ocorre quando, apesar de haver o cumprimento da decisão principal, não 
+foram cumpridos os deveres laterais ou anexos. 
+ 
+Os deveres laterais ou anexos são: proteção, informação, cooperação, lealdade e solidariedade. 
+ 
+ 
+A violação positiva do contrato ocorre quando, tendo havido o cumprimento da obrigação principal, não 
+foram cumpridos os deveres laterais ou anexos.  
+ 
+Exemplo: cliente recebe o lanche que comprou e se acidenta porque o chão da lanchonete estava 
+molhado. Nesse caso, o cliente pode ajuizar ação pleiteando indenização em razão do descumprimento 
+das obrigações laterais de proteção e informação ainda que receba outro lanche. 
+
+ 
+10 
+www.g7juridico.com.br 
+ 
+A violação positiva do contrato também pode ser chamada de adimplemento ruim. 
+ 
+Enunciado 24, CJF: “Em virtude do princípio da boa-fé, positivado no art. 422 do novo Código Civil, a 
+violação dos deveres anexos constitui espécie de inadimplemento, independentemente de culpa.” 
+ 
+Bloco 4 
+ 
+Teoria do Inadimplemento Mínimo ou Adimplemento Substancial 
+ 
+ 
+ 
+O inadimplemento mínimo ocorre quando o devedor cumpre grande parte de sua obrigação. Nesses casos, 
+a teoria do inadimplemento mínimo, também chamada de adimplemento substancial, afasta o direito 
+potestativo do credor de resolver/extinguir a obrigação, subsistindo o direito de realizar a cobrança do 
+valor que lhe é devido (princípio da função social do contrato e da boa-fé objetiva). 
+ 
+Exemplo: negócio acordado em 24 parcelas em que o devedor deixa de pagar apenas duas parcelas. 
+  
+Enunciado n° 361, CJF: “O adimplemento substancial decorre dos princípios gerais contratuais, de modo a 
+fazer preponderar a função social do contrato e o princípio da boa-fé objetiva, balizando a aplicação do 
+art. 475.”  
+ 
+CC, art. 475. "A parte lesada pelo inadimplemento pode pedir a resolução do contrato, se não preferir 
+exigir-lhe o cumprimento, cabendo, em qualquer dos casos, indenização por perdas e danos.” 
+ 
+Atenção:  
+
+ 
+11 
+www.g7juridico.com.br 
+No REsp 1.622.555/MG, o STJ afastou a aplicabilidade da teoria do adimplemento substancial em caso de 
+contrato de alienação fiduciária, em que 92% do contrato foi cumprido, permitindo ao Banco promover a 
+busca e apreensão (2ª Seção , 2017).  
+ 
+Nesse caso, o STJ entendeu não ser possível a aplicação da teoria do inadimplemento mínimo sob o 
+fundamento de que a ausência de previsão legal impede que seja afastada a lei especial que rege o tema. 
+Em outra decisão, o STJ também afastou a aplicação da teoria nas relações familiares. 
+ 
+STJ: “A teoria do adimplemento substancial não se aplica aos vínculos jurídicos familiares, máxime em se 
+tratando de prestações alimentares. Assim, o julgamento sobre a irrelevância do inadimplemento não se 
+prende ao exame exclusivo do critério quantitativo.” (HC 439.973 – MG). 
+ 
+De acordo com o julgado acima, a teoria do adimplemento mínimo não se aplica aos vínculos familiares. 
+Exemplo: prestação de alimentos - não basta a aplicação do critério quantitativo (quantidade de parcelas), 
+pois o critério qualitativo (qualidade) também deve ser observado. 
+ 
+Enunciado 586, CJF: “Para a caracterização do adimplemento substancial (tal qual reconhecido pelo 
+Enunciado 361 da IV Jornada de Direito Civil - CJF), levam-se em conta tanto aspectos quantitativos quanto 
+qualitativos.” 
+ 
+TEMA: CLÁUSULA PENAL (arts. 408/416, CC) 
+ 
+● Sinônimos: multa contratual/pena convencional. 
+A cláusula penal é a penalidade prevista em contrato e convencionada entre as partes. 
+ 
+● Funções: 
+- Coerção: impõe às partes o fiel cumprimento do contrato; 
+ 
+- Prefixar perdas e danos, em caso de inadimplemento culposo: por já prefixar o valor a cláusula penal, 
+facilita a cobrança das perdas e danos em caso de inadimplemento culposo (não é preciso a comprovação 
+do prejuízo). 
+ 
+● Espécies de Cláusula Penal: 
+- Cláusula Penal Moratória: possui cabimento em caso de mora; 
+
+ 
+12 
+www.g7juridico.com.br 
+ 
+- Cláusula Penal Compensatória: possui cabimento em caso de inadimplemento absoluto.  
+ 
+✓ Obs.: 1: Em um mesmo contrato, poderá haver a cláusula penal moratória e a cláusula penal 
+compensatória, pois se aplicam a situações distintas. 
+✓ Obs.2: a cláusula penal poderá estar presente no contrato ou em apartado. 
+ 
+ 
+ 
+Bloco 5 
+ 
+CLÁUSULA PENAL MORATÓRIA 
+ 
+→ Característica: a cláusula penal moratória é complementar à prestação principal.  
+Exemplo: no pagamento de prestação atrasada, deve ser realizado o pagamento do valor principal e da 
+cláusula penal moratória (fixa) e os juros moratórios (dia após dia). 
+ 
+→ Teto da cláusula penal moratória: 
+ 
+● Relação de consumo: 2% (art. 52, § 1°, CDC). 
+CDC, art. 52, § 1°. “As multas de mora decorrentes do inadimplemento de obrigações no seu termo não 
+poderão ser superiores a dois por cento do valor da prestação.” 
+ 
+● Nos contratos bancários: 2% (Súmula 285, STJ). 
+Súmula 285, STJ: “Nos contratos bancários posteriores ao Código de Defesa do Consumidor incide a multa 
+moratória nele prevista.” 
+
+ 
+13 
+www.g7juridico.com.br 
+ 
+● Despesa condominial: 2% (art. 1.336, § 1°, CC). 
+CC, art. 1.336, § 1°. “O condômino que não pagar a sua contribuição ficará sujeito aos juros moratórios 
+convencionados ou, não sendo previstos, os de um por cento ao mês e multa de até dois por cento sobre 
+o débito.” 
+ 
+Obs.: No CC/16, o teto da cláusula penal moratória era de 20%.  
+ 
+● Para as demais situações: STJ - 10% (Art. 9º, DL 22.626/33 – Lei da usura). 
+ 
+O STJ entende que, na ausência de previsão legal, o teto da cláusula penal moratória é de 10%. Com 
+fundamento no DL 22.626/33. 
+ 
+DL 22.626/33, Art. 9º. “Não é válida a cláusula penal superior a importância de 10% do valor da dívida.” 
+ 
+CLÁUSULA PENAL COMPENSATÓRIA 
+A cláusula penal compensatória se aplica ao inadimplemento absoluto (substitui a obrigação principal). 
+ 
+● Característica: substitutiva. 
+ 
+● Teto: o valor da obrigação principal (art. 412, CC). 
+ 
+CC, Art. 412. “O valor da cominação imposta na cláusula penal não pode exceder o da obrigação principal.” 
+ 
+Cuidado: O art. 412 do CC trata do teto da cláusula penal compensatória. Os tetos da cláusula penal 
+moratória estão previstos em outras leis. 
+ 
+● Indenização suplementar: a indenização complementar pode ser exigida se o contrato formalizado a 
+admitir expressamente e a parte prejudicada deve comprovar o prejuízo excedente. 
+ 
+CC, art. 416, parágrafo único. “Ainda que o prejuízo exceda ao previsto na cláusula penal, não pode o 
+credor exigir indenização suplementar se assim não foi convencionado. Se o tiver sido, a pena vale como 
+mínimo da indenização, competindo ao credor provar o prejuízo excedente.” 
+ 
+
+ 
+14 
+www.g7juridico.com.br 
+● Redução equitativa da cláusula penal (art. 413, CC). 
+A depender das circunstâncias do caso concreto, o magistrado pode reduzir a cláusula penal ainda que ela 
+tenha sido fixada dentro dos tetos legais.  
+ 
+CC, art. 413. “A penalidade deve ser reduzida eqüitativamente pelo juiz se a obrigação principal tiver sido 
+cumprida em parte, ou se o montante da penalidade for manifestamente excessivo, tendo-se em vista a 
+natureza e a finalidade do negócio.” 
+ 
+Atenção: O art. 413 do CC é matéria de ordem pública e permite a redução cláusula penal de ofício pelo 
+magistrado. Além disso, ela não pode ser afastada por meio de contrato.  
+ 
+Enunciado 355, CJF: “Não podem as partes renunciar à possibilidade de redução da cláusula penal se 
+ocorrer qualquer das hipóteses previstas no art. 413 do Código Civil, por se tratar de preceito de ordem 
+pública.” 
+ 
+Enunciado 356, CJF: “Nas hipóteses previstas no art. 413 do Código Civil, o juiz deverá reduzir a cláusula 
+penal de ofício.”  
+ 
+Manifestações interessantes do STJ sobre a cláusula penal: 
+1º) REsp 1.186.789-RJ – Caso Celso de Freitas X Rede Globo 
+2º) REsp 1.466.177-SP – Caso Latino x Rede TV 
+3º) REsp 1.641.131-SP (Critérios para aplicação do art. 413, CC) 
+4º) REsp 1.580.278- SP (Aplicação do art. 413 aos contratos de consumo) 
+ 

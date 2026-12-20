@@ -1,0 +1,943 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+INTENSIVO II 
+RENATO DE PRETTO 
+DIREITO TRIBUTÁRIO 
+AULA 6 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Tema: extinção do crédito tributário – repetição do indébito, compensação, transação, remissão e decadência 
+ 
+ 
+ 
+SUMÁRIO  
+PAGAMENTO INDEVIDO 
+2. 
+COMPENSAÇÃO (arts. 170 e 170-A, CTN) 
+3. 
+TRANSAÇÃO (art. 171, CTN) 
+4. 
+REMISSÃO (art. 172, CTN) 
+5. 
+DECADÊNCIA OU CADUCIDADE (art. 173, CTN) 
+ 
+BLOCO 01 
+ 
+PAGAMENTO INDEVIDO 
+ 
+(...) 
+ 
+Súmula nº 461. STJ e correlação com a Tese no Tema 1262/STF (julgamento em 28/8/2023, no Recurso Extraordinário 
+com Agravo n. 1.420.691/SP):  
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+“Não se mostra admissível a restituição administrativa do indébito reconhecido na via judicial, sendo indispensável a 
+observância do regime constitucional de precatórios, nos termos do art. 100 da Constituição Federal”.  STF. Plenário. RE 
+1.420.691/SP, Rel. Min. Rosa Weber, julgado em 21/8/2023 (Repercussão Geral - Tema 1262) 
+ 
+Reconhecido o indébito por sentença judicial transitada em julgado, a devolução se dá por ofício requisitório — 
+precatório, para valores maiores, ou requisição de pequeno valor (RPV), para montantes menos vultosos — ou, havendo 
+autorização legal, por compensação tributária (Súmula 461/STJ). 
+ 
+Exemplo: o contribuinte pagou tributo indevidamente, requereu a devolução na via administrativa e teve o pedido 
+indeferido; ajuizou ação, que foi julgada procedente, com trânsito em julgado. Não pode, com esse título, receber o 
+indébito administrativamente: deve observar o regime de precatórios (art. 100 da CF) ou, nos termos da Súmula 461/STJ, 
+optar pela compensação. 
+ 
+(vii) 
+A restituição pelo fisco deve se dar com juros e correção monetária (art. 167, CTN) – S. 188, STJ (*) e S. 162, 
+STJ (*). 
+ 
+Art. 167, CTN. A restituição total ou parcial do tributo dá lugar à restituição, na mesma proporção, dos juros de mora e 
+das penalidades pecuniárias, salvo as referentes a infrações de caráter formal não prejudicadas pela causa da restituição. 
+Parágrafo único. A restituição vence juros não capitalizáveis, a partir do trânsito em julgado da decisão definitiva que a 
+determinar. 
+ 
+As infrações de caráter formal são aquelas decorrentes da inobservância de obrigação tributária acessória. O parágrafo 
+único é expresso quanto ao termo inicial dos juros de mora — o trânsito em julgado —, mas nada diz sobre a correção 
+monetária, cujo termo inicial foi fixado pela jurisprudência do STJ. 
+ 
+Súmula nº 162, STJ. Na repetição de indébito tributário, a correção monetária incide a partir do pagamento indevido. 
+ 
+Súmula nº 188, STJ. Os juros moratórios, na repetição do indébito tributário, são devidos a partir do trânsito em julgado 
+da sentença. 
+ 
+Dois encargos incidem sobre o montante a devolver, com termos iniciais diversos. A correção monetária não é um 
+acréscimo à condenação, mas mera atualização da moeda diante do fenômeno inflacionário; por isso, retroage à data do 
+pagamento indevido. Os juros moratórios só incidem a partir do trânsito em julgado. 
+ 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+Súmula nº 523, STJ. A taxa de juros de mora incidente na repetição de indébito de tributos estaduais deve corresponder 
+à utilizada para cobrança do tributo pago em atraso, sendo legítima a incidência da taxa Selic, em ambas as hipóteses, 
+quando prevista na legislação local, vedada sua cumulação com quaisquer outros índices. 
+ 
+No âmbito federal, a SELIC funciona como índice único, que absorve a um só tempo correção monetária e juros 
+moratórios; via de regra, os demais entes federados também a utilizam. Pelo princípio da isonomia, se o fisco exige o 
+tributo pago em atraso com a SELIC, a devolução do indébito também deve ser feita pela SELIC.  
+ 
+A cumulação com outros índices é vedada justamente porque a SELIC já abrange os dois encargos: não se pode acrescer 
+a ela correção monetária ou juros. 
+ 
+Art. 165-A, CTN. Os indébitos tributários serão atualizados pelos mesmos índices de atualização dos créditos tributários 
+da União, dos Estados, do Distrito Federal e dos Municípios, conforme o caso.     (Incluído pela Lei Complementar nº 236, 
+de 2026) 
+ 
+O novo art. 165-A do CTN apenas positiva, por aplicação do princípio da isonomia, o que já se garantia pela Súmula 
+523/STJ: o que servia de suporte na jurisprudência passou a constar do próprio Código. 
+ 
+(viii) 
+prazo no âmbito administrativo ou judicial à repetição do indébito: 5 anos (art. 168, CTN) 
+ 
+1) extinção não-contenciosa;  
+2) extinção contenciosa.  
+ 
+Celeuma se prazo decadencial/prescricional:  
+ 
+Prazo prescricional: STJ, REsp 1.274.495, Rel. MAURO CAMPBELL MARQUES, j. em abril/2012) x doutrina (prazo 
+decadencial); 
+ 
+O prazo de cinco anos — prazo regra contra a Fazenda Pública — vale tanto para a extinção não contenciosa (o 
+contribuinte paga voluntariamente, sem impugnar o crédito) quanto para a contenciosa (o contribuinte impugna na via 
+administrativa, perde o processo administrativo tributário e então paga). 
+ 
+Quanto à natureza do prazo, o questionamento é contraproducente diante da divergência doutrinária, mas, se for preciso 
+responder em prova, deve-se assinalar que é prescricional, conforme julgados do STJ. 
+ 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+O prazo conta-se do pagamento indevido. Exemplo: se o contribuinte toma ciência da irregularidade seis anos depois do 
+pagamento, a pretensão à repetição já está prescrita. 
+ 
+Art. 168, CTN. O direito de pleitear a restituição extingue-se com o decurso do prazo de 5 (cinco) anos, contados: 
+I - nas hipóteses dos incisos I e II do artigo 165, da data da extinção do crédito tributário; 
+II - na hipótese do inciso III do artigo 165, da data em que se tornar definitiva a decisão administrativa ou passar em 
+julgado a decisão judicial que tenha reformado, anulado, revogado ou rescindido a decisão condenatória. 
+§ 1º (VETADO).     (Incluído pela Lei Complementar nº 236, de 2026) 
+§ 2º O disposto no caput deste artigo aplica-se à habilitação do indébito perante a administração tributária.     (Incluído 
+pela Lei Complementar nº 236, de 2026) 
+§ 3º O prazo para habilitação prevista no § 2º deste artigo contar-se-á da certificação do trânsito em julgado.    (Incluído 
+pela Lei Complementar nº 236, de 2026) 
+ 
+O prazo de cinco anos também se aplica quando o contribuinte formula o pedido de repetição perante a administração 
+tributária. Havendo título judicial, a habilitação do indébito na via administrativa deve ser feita em cinco anos contados 
+da certificação do trânsito em julgado. 
+ 
+* Lançamento por homologação: repetição do indébito em 5 anos do pagamento – LC 118/05: 
+ 
+Art. 3º, LC 118/05. Para efeito de interpretação do inciso I do art. 168 da Lei no 5.172, de 25 de outubro de 1966 – Código 
+Tributário Nacional, a extinção do crédito tributário ocorre, no caso de tributo sujeito a lançamento por homologação, no 
+momento do pagamento antecipado de que trata o § 1º do art. 150 da referida Lei. 
+ 
+Nos tributos sujeitos a lançamento por homologação (autolançamento), o próprio contribuinte presta as informações, faz 
+o enquadramento jurídico dos fatos, antecipa o pagamento e aguarda a homologação pelo fisco. Havia dúvida sobre o 
+termo inicial do prazo de repetição nesses casos, e o STJ chegou a adotar a tese dos “cinco mais cinco”: cinco anos para o 
+fisco homologar e, depois, outros cinco para a ação de repetição.  
+ 
+Essa tese deve ser esquecida: a LC 118/2005, em reação legislativa à jurisprudência do STJ (efeito backlash), explicitou 
+que o prazo de cinco anos se conta do pagamento indevido, independentemente do tipo de lançamento. 
+ 
+Irrelevância para tal prazo quanto à decisão do STF que declara a inconstitucionalidade do tributo (STJ, REsp 1.110.578) 
+(*): 
+ 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+STJ: A declaração de inconstitucionalidade da Lei instituidora do tributo em controle concentrado, pelo STF, ou a resolução 
+do senado (declaração de inconstitucionalidade em controle difuso) é despicienda para fins de contagem do prazo 
+prescricional tanto em relação aos tributos sujeitos ao lançamento por homologação, quanto em relação aos tributos 
+sujeitos ao lançamento de ofício (REsp 1.110.578/SP, Rel. Min. Luiz Fux, DJE 21.5.2010, submetido ao regime do art. 543-
+C do CPC/73 e da resolução STJ 8/2008).  
+ 
+Não importa se a lei tributária foi declarada inconstitucional pelo STF em controle concentrado e abstrato (ADI, ADC, 
+ADPF) ou em controle difuso: o termo inicial do prazo quinquenal continua sendo a data do pagamento indevido. 
+ 
+(ix) 
+prazo no âmbito judicial para anulatória (prévio requerimento de repetição indeferido na esfera 
+administrativa) – art. 169, CTN: 
+ 
+a) via judicial direta – 5 anos;  
+b) prévia via administrativa – prazo prescricional de 2 anos para anulação da decisão administrativa contrária aos 
+interesses do sujeito passivo da obrigação tributária. 
+ 
+Art. 169, CTN. Prescreve em 2 (dois) anos a ação anulatória da decisão administrativa que denegar a restituição. 
+Parágrafo único. O prazo de prescrição é interrompido pelo início da ação judicial, recomeçando o seu curso, por metade, 
+a partir da data da intimação validamente feita ao representante judicial da Fazenda Pública interessada. 
+ 
+Não há conflito entre os prazos. O contribuinte pode pleitear a repetição na via administrativa ou na judicial. Se ingressa 
+diretamente em juízo, sem prévio requerimento administrativo, tem cinco anos contados do pagamento indevido. Se opta 
+pela via administrativa e o pedido é negado em decisão definitiva, abre-se o prazo de dois anos para a ação anulatória 
+dessa decisão administrativa. 
+ 
+(FGV - 2023 / TRF - 1ª REGIÃO / Juiz Federal) Uma hipotética Lei federal ordinária nº XXX, publicada em 10/02/2019, 
+determinou que prescreveria em três anos a ação anulatória da decisão administrativa que denegasse a restituição do 
+indébito tributário, e que os efeitos dessa lei se produziriam imediatamente na data de sua publicação. João, após o 
+trâmite do processo administrativo tributário em que requeria restituição de imposto de renda do ano-base de 2019, teve 
+decisão administrativa negando a restituição, a ele notificada em 10/03/2021. Contudo, somente em 10/06/2023 
+procurou um advogado para ingressar com a referida ação anulatória desta decisão administrativa. Diante desse cenário, 
+é correto afirmar que: 
+A) o prazo prescricional tributário para a propositura de tal ação anulatória é de cinco anos, o qual não poderia ter sido 
+alterado por mera lei ordinária; 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+B) quando procurou o advogado, tal ação anulatória já teria sido alcançada pela prescrição, pois seu prazo é de dois anos, 
+não podendo ser alterado por mera lei ordinária; 
+C) o prazo prescricional quinquenal, no caso, conta-se de 01/01/2021, primeiro dia do exercício seguinte àquele em que 
+foi entregue a declaração de imposto de renda do ano base de 2019; 
+D) por se tratar de restituição do indébito tributário quanto imposto de renda, é possível que tal lei alterasse o prazo 
+quinquenal da prescrição tributária aplicável à prescrição de cobrança de tributos federais;  
+E) em razão do princípio da anterioridade tributária, como esta lei diminuiu o prazo prescricional previsto no Código 
+Tributário Nacional, não poderia ter efeitos imediatos devendo aguardar o exercício financeiro seguinte. 
+ 
+GABARITO: B. 
+ 
+Fundamento do erro das demais alternativas: o prazo da ação anulatória da decisão administrativa que denega a 
+restituição é de dois anos (art. 169 do CTN), e a matéria só pode ser tratada por lei complementar federal (art. 146, III, b, 
+da CF) — a lei ordinária que o alterou é inconstitucional. Notificado em 10/03/2021, João procurou o advogado em 2023, 
+quando a pretensão já estava prescrita. A erra o prazo (é de dois anos, não de cinco); a C confunde a contagem — a 
+repetição conta-se do pagamento indevido e, havendo decisão administrativa prévia, aplica-se o prazo bienal da 
+anulatória; a D admite alteração por lei ordinária; e a E erra duplamente: a lei não diminuiu o prazo, mas o aumentou (de 
+dois para três anos), e a anterioridade incide na criação ou aumento de tributo, não na ampliação de prazo favorável ao 
+contribuinte — o vício está na espécie normativa utilizada. 
+ 
+BLOCO 02 
+ 
+2. COMPENSAÇÃO (arts. 170 e 170-A, CTN) 
+ 
+(i) 
+pressupostos: mesmas partes, lei (não é autoaplicável a compensação no CTN) e dívida líquida, certa e de 
+crédito vencido ou vincendo; 
+ 
+Certa similaridade com o art. 368, Código Civil. 
+ 
+O rol do art. 156 do CTN foi ampliado pela LC 236/2026, mas a compensação já figurava entre as causas clássicas de 
+extinção. 
+ 
+A grande diferença em relação à compensação civil (art. 368 do CC) é que a compensação tributária deriva sempre de lei, 
+em atenção ao princípio da legalidade tributária; no direito civil, a compensação pode decorrer também de acordo de 
+vontades. 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+“Mesmas partes” significa que o contribuinte tem um crédito perante o fisco e, ao mesmo tempo, um débito perante ele 
+— há um encontro de contas. Atenção: no direito tributário, a compensação pode envolver crédito vincendo, o que não 
+ocorre no Código Civil, que se refere apenas a crédito vencido. 
+ 
+Art. 170, CTN. A lei pode, nas condições e sob as garantias que estipular, ou cuja estipulação em cada caso atribuir à 
+autoridade administrativa, autorizar a compensação de créditos tributários com créditos líquidos e certos, vencidos ou 
+vincendos, do sujeito passivo contra a Fazenda pública.          
+Parágrafo único. Sendo vincendo o crédito do sujeito passivo, a lei determinará, para os efeitos deste artigo, a apuração 
+do seu montante, não podendo, porém, cominar redução maior que a correspondente ao juro de 1% (um por cento) ao 
+mês pelo tempo a decorrer entre a data da compensação e a do vencimento. 
+ 
+(ii) 
+Não gera direito subjetivo a simples previsão do art. 170 do CTN; 
+ 
+Há necessidade de lei específica (federal, estadual, distrital ou municipal) à compensação concreta (opção política do ente 
+federado competente); 
+ 
+O CTN trata da compensação em termos gerais.  
+ 
+Exemplo: para saber se é possível compensar IPTU, é preciso verificar se há lei municipal específica autorizando; sem ela, 
+a compensação é inviável. Tributo federal exige lei federal específica; estadual, lei estadual; municipal, lei municipal. 
+ 
+(iii) 
+art. 170-A, CTN - trânsito em julgado imperioso à efetivação da compensação tributária como extinção ao 
+crédito tributário. 
+ 
+Art. 170-A, CTN. É vedada a compensação mediante o aproveitamento de tributo, objeto de contestação judicial pelo 
+sujeito passivo, antes do trânsito em julgado da respectiva decisão judicial.  
+ 
+Somente com decisão transitada em julgado o crédito do contribuinte pode ser utilizado para extinguir um débito perante 
+o fisco: decisão liminar não pode autorizar a extinção do crédito tributário pela compensação. 
+ 
+JURISPRUDÊNCIA - STF 
+ 
+STF declara inconstitucionais dispositivos da nova Lei do Mandado de Segurança (ADI 4296): 
+Por maioria dos votos, a Corte considerou inconstitucionais: 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+(i) O § 2º do art. 7º da Lei nº 12.016/09, o qual proíbe a concessão de liminar para a compensação de créditos tributários 
+e para a entrega de mercadorias e bens provenientes do exterior; 
+(ii) O § 2º do art. 22 da Lei nº 12.016/09, que exige a oitiva prévia do representante da pessoa jurídica de direito público 
+como condição para a concessão de liminar em mandado de segurança coletivo. 
+ 
+Art. 7º, § 2º, Lei nº 12.016/09. Não será concedida medida liminar que tenha por objeto a compensação de créditos 
+tributários, a entrega de mercadorias e bens provenientes do exterior, a reclassificação ou equiparação de servidores 
+públicos e a concessão de aumento ou a extensão de vantagens ou pagamento de qualquer natureza. 
+ 
+De outro lado, no mesmo julgamento (ADI 4296), o STF declarou a constitucionalidade: 
+ 
+(i) 
+do § 2º do art. 1º da Lei nº 12.016/09 (proibição de MS contra atos de gestão comercial praticados pelos 
+administradores de empresas públicas, de sociedade de economia mista e de concessionárias de serviço 
+público); 
+ 
+(ii) 
+do inciso III do art. 7º da Lei nº 12.016/09 (possibilidade de o juiz, à concessão da liminar, exigir do impetrante 
+caução, fiança ou depósito, com o objetivo de assegurar o ressarcimento à pessoa jurídica); 
+ 
+(iii) 
+do art. 23 da Lei nº 12.016/09 (prazo de decadência de 120 dias à impetração do MS, inclusive como institui 
+a Súmula nº 632/STF); 
+ 
+(iv) 
+do art. 25 da Lei nº 12.016/09 (não cabimento de honorários advocatícios em MS, nos moldes do que 
+estabelece a Súmula nº 512/STF). 
+ 
+STF, ADI 4296: “4. A cautelaridade do mandado de segurança é ínsita à proteção constitucional ao direito líquido e certo 
+e encontra assento na própria Constituição Federal. Em vista disso, não será possível a edição de lei ou ato normativo que 
+vede a concessão de medida liminar na via mandamental, sob pena de violação à garantia de pleno acesso à jurisdição e 
+à própria defesa do direito líquido e certo protegida pela Constituição. Proibições legais que representam óbices absolutos 
+ao poder geral de cautela. 5. Ação julgada parcialmente procedente, apenas para declarar a inconstitucionalidade dos 
+arts. 7º, §2º, e 22º, §2º, da Lei 12.016/2009, reconhecendo-se a constitucionalidade dos arts. 1º, § 2º; 7º, III; 23 e 25 dessa 
+mesma lei.” 
+ 
+A declaração de inconstitucionalidade do art. 7º, § 2º, da Lei 12.016/2009 não contradiz o art. 170-A do CTN, porque são 
+situações distintas. A extinção do crédito tributário pela compensação exige trânsito em julgado. A liminar que autoriza a 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+compensação não extingue o crédito, mas suspende sua exigibilidade, já que a liminar em mandado de segurança é causa 
+de suspensão (art. 151 do CTN). 
+ 
+Quanto ao art. 22, § 2º, há situações de urgência que não permitem aguardar a manifestação prévia da pessoa jurídica de 
+direito público. A vedação em todos os casos viola o art. 5º, XXXV, da CF: a proteção contra ameaça de lesão a direito é o 
+que fundamenta a tutela provisória, inclusive a liminar. 
+ 
+Quanto ao art. 7º, III, a constitucionalidade não significa que toda liminar exija caução: o juiz pode, por cautela, 
+condicionar o deferimento à prestação de garantia. A vedação de honorários em mandado de segurança já constava da 
+Súmula 512/STF, anterior à Constituição de 1988. 
+ 
+(iv) 
+Formas da compensação: 
+ 
+Pelo contribuinte (possibilidade da DCOMP – art. 74, Lei nº 9.430/96; art. 66 da Lei nº 8.383/91); 
+ 
+De ofício pelo Fisco (art. 73, Lei nº 9.430/96) 
+ 
+A DCOMP (declaração de compensação) é preenchida pelo próprio contribuinte, que nela registra seu débito e seu crédito 
+tributário — é a compensação por provocação do contribuinte. 
+ 
+Tema 736 - Constitucionalidade da multa prevista no art. 74, §§ 15 e 17, da Lei 9.430/1996 para os casos de 
+indeferimento dos pedidos de ressarcimento e de não homologação das declarações de compensação de créditos 
+perante a Receita Federal. (Rel. MIN. EDSON FACHIN, RE 796939)  
+Tese: "É inconstitucional a multa isolada prevista em lei para incidir diante da mera negativa de homologação de 
+compensação tributária por não consistir em ato ilícito com aptidão para propiciar automática penalidade pecuniária". 
+(STF, Plenário, Sessão Virtual de 10.3.2023 a 17.3.2023). 
+ 
+É inconstitucional — por violar o direito fundamental de petição e o princípio da proporcionalidade — a aplicação de 
+multa isolada pela mera não homologação de declaração de compensação quando não caracterizados má-fé, falsidade, 
+dolo ou fraude. STF. Plenário. ADI 4905/DF, Rel. Min. Gilmar Mendes, julgado em 20/03/2023 (Informativo nº 1087). 
+ 
+A jurisprudência já tem aparecido em provas objetivas. O fundamento é o direito fundamental de petição (art. 5º, XXXIV, 
+da CF): ao apresentar a declaração de compensação, o contribuinte exerce esse direito, e a mera rejeição pelo fisco não 
+pode gerar penalidade se ele estava de boa-fé. Assim, a rejeição da DCOMP pode ser acompanhada de multa a depender 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+da conduta do contribuinte: de boa-fé, não há multa; agindo de má-fé (dolo, fraude, simulação), a rejeição pode vir 
+acompanhada de multa tributária. 
+ 
+(v) 
+Lembrança indispensável de Súmulas do STJ: 
+ 
+Súmula nº 212, STJ. A compensação de créditos tributários não pode ser deferida em ação cautelar ou por medida liminar 
+cautelar ou antecipatória.  
+ 
+SÚMULA (212) CANCELADA: A Primeira Seção, na sessão de 14/09/2022, ao apreciar o Projeto de Súmula n. 375, 
+determinou o CANCELAMENTO da Súmula 212 do STJ (DJe 19/09/2022). 
+ 
+O cancelamento decorreu do julgamento da ADI 4296: é possível liminar em mandado de segurança autorizando a 
+compensação, que, nesse caso, suspende — e não extingue — a exigibilidade do crédito. Questões antigas que cobravam 
+a literalidade da Súmula 212 estão desatualizadas. 
+ 
+Súmula nº 213, STJ. O mandado de segurança constitui ação adequada para a declaração do direito à compensação 
+tributária. 
+ 
+Sumula nº 460, STJ. É incabível o mandado de segurança para convalidar a compensação tributária realizada pelo 
+contribuinte. 
+ 
+As duas súmulas devem ser estudadas em conjunto, e a palavra-chave é o verbo. Para declarar o direito à compensação, 
+o mandado de segurança é adequado: basta verificar se o contribuinte preenche os requisitos da lei específica. Para 
+convalidar a compensação já realizada, não cabe mandado de segurança. Exemplo: o contribuinte apresenta a DCOMP e 
+ela é indeferida; ele pode ir a juízo discutir eventual incorreção do indeferimento, mas não pela via do mandado de 
+segurança. 
+ 
+Súmula nº 461, STJ. O contribuinte pode optar por receber, por meio de precatório ou por compensação, o indébito 
+tributário certificado por sentença declaratória transitada em julgado. 
+ 
+A compensação do indébito também depende de lei específica. 
+ 
+Limitação à compensação de créditos tributários decorrentes de decisões judiciais transitadas em julgado – ADI 
+7.587/DF e ADI 7.609/DF, Relator: Ministro Cristiano Zanin ADI 7.587/DF, relator Ministro Cristiano Zanin, julgamento 
+virtual finalizado em 14.09.2026 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+- Artigos 74, § 3º, X, e 74-A da Lei nº 9.430/1996, na redação conferida pela Lei nº 14.873/2024 
+ 
+É constitucional – por estar sujeita à conformação do legislador ordinário e não violar o direito de propriedade, a coisa 
+julgada ou a legalidade tributária – a imposição de limites mensais à compensação de créditos tributários decorrentes de 
+decisões judiciais transitadas em julgado em montante superior a R$ 10.000.000,00, observados os parâmetros fixados 
+em lei. (STF, ADI 7.609/DF, relator Ministro Cristiano Zanin, julgamento virtual finalizado em 14.09.2026). 
+ 
+Se é a lei específica que autoriza a compensação, nada impede que ela estabeleça seus requisitos, inclusive tetos e limites 
+— o que se correlaciona com a Súmula 461/STJ. 
+ 
+Súmula nº 464, STJ. A regra de imputação de pagamentos estabelecida no art. 354 do Código Civil não se aplica às 
+hipóteses de compensação tributária. 
+ 
+Pela regra civil, havendo pagamento parcial, imputa-se primeiro nos juros e só depois no capital. No direito tributário, a 
+imputação segue critérios próprios (art. 163 do CTN). 
+ 
+BLOCO 03 
+ 
+Súmula nº 625, STJ. O pedido administrativo de compensação ou de restituição não interrompe o prazo prescricional para 
+a ação de repetição de indébito tributário de que trata o art. 168 do CTN nem o da execução de título judicial contra a 
+Fazenda Pública. 
+ 
+Súmula muito cobrada. O protocolo do pedido administrativo de compensação ou de restituição não interrompe o prazo 
+quinquenal contado do pagamento indevido. Na prática, se o fisco demorar mais de cinco anos para responder e negar o 
+pedido, a pretensão estará prescrita; por isso, o contribuinte deve acompanhar o pedido administrativo e, aproximando-
+se o fim do prazo sem resposta, ajuizar a ação judicial. 
+ 
+Ação de repetição de indébito. Prazo prescricional. Pedido ou impugnação administrativa. Não interrupção do prazo 
+prescricional. Súmula 625/STJ. Aplicabilidade.  
+O pedido ou impugnação administrativa, qualquer que seja sua forma ou fundamento, não interrompe o prazo 
+prescricional da ação de repetição de indébito tributário, nos termos da Súmula 625/STJ. (STJ, REsp 2.176.108-RS, Rel. 
+Ministra Maria Thereza de Assis Moura, Segunda Turma, por unanimidade, julgado em 7/4/2026, DJEN 14/4/2026). 
+ 
+O julgado reforça o conteúdo da Súmula 625/STJ. 
+ 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+3. TRANSAÇÃO (art. 171, CTN) 
+ 
+(i) 
+Imprescindibilidade de lei e de processo (“litígio” - administrativo ou judicial) 
+ 
+- Certa similaridade com o art. 840, Código Civil; 
+- Não há transação preventiva no Direito Tributário; 
+- Necessidade de lei de cada ente federado competente. 
+ 
+Art. 171, CTN. A lei pode facultar, nas condições que estabeleça, aos sujeitos ativo e passivo da obrigação tributária 
+celebrar transação que, mediante concessões mútuas, importe em determinação de litígio e consequente extinção de 
+crédito tributário. 
+Parágrafo único. A lei indicará a autoridade competente para autorizar a transação em cada caso. 
+ 
+O texto do art. 171 fala em “determinação de litígio”, mas há equívoco de redação: leia-se “terminação de litígio”. 
+ 
+A transação submete-se ao princípio da legalidade tributária: só existe com autorização expressa de lei específica do ente 
+competente (por exemplo, transação de IPVA depende de lei estadual). Exige também litígio — processo judicial ou 
+administrativo tributário, indistintamente; sem litígio, não há transação. A semelhança com a transação civil (art. 840 do 
+CC) para aí: no direito civil, o acordo de vontades basta. 
+ 
+Lei nº 13.988/20: dispõe sobre a transação nas hipóteses que especifica; e altera as Leis nos 13.464, de 10 de julho de 
+2017, e 10.522, de 19 de julho de 2002. 
+ 
+No âmbito federal, as hipóteses concretas de transação são as reguladas pela Lei 13.988/2020. Nos estados e municípios, 
+é preciso verificar se há regulamentação própria; sem lei, a transação é inviável. 
+ 
+Transação tributária. Renúncia para fins de adesão. Silêncio da legislação. Condenação em honorários advocatícios com 
+base no art. 90 do CPC/2015. Não cabimento. Princípios da segurança jurídica, da boa-fé, da proteção e da confiança. 
+Violação: 
+ 
+A cobrança, pela Fazenda Pública, de honorários advocatícios sem previsão na legislação que instituiu as condições da 
+transação tributária viola os princípios da segurança jurídica, da boa-fé do administrado e da proteção da confiança. (STJ, 
+REsp 2.032.814-RS, Rel. Ministro Gurgel de Faria, Rel. para acórdão Ministro Paulo Sérgio Domingues, Primeira Turma, 
+por maioria, julgado em 10/6/2025, DJEN 30/6/2025). 
+ 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+Exemplo: o contribuinte verifica os requisitos legais, adere e celebra a transação; depois, o fisco exige o pagamento de 
+honorários advocatícios sem previsão na lei. Para o STJ, essa cobrança é indevida, ainda que se invoque o art. 90 do CPC. 
+ 
+Art. 171-A, CTN. Lei especial autorizará a arbitragem especial tributária e aduaneira, com vistas a promover a solução de 
+controvérsias e a resolução do contencioso tributário e aduaneiro administrativo e judicial.    (Incluído pela Lei 
+Complementar nº 236, de 2026) 
+Parágrafo único. A sentença arbitral será vinculante e produzirá os mesmos efeitos que a decisão judicial.     (Incluído pela 
+Lei Complementar nº 236, de 2026) 
+ 
+A arbitragem passa a figurar como causa de extinção do crédito tributário, sempre pressupondo contencioso tributário 
+ou aduaneiro, judicial ou administrativo; a sentença arbitral produz os mesmos efeitos da decisão judicial. 
+ 
+Art. 171-B, CTN. Lei estabelecerá os critérios e as condições para a mediação de controvérsias tributárias e aduaneiras, a 
+ser exercida por terceiro sem poder decisório, que, escolhido ou aceito pelas partes, as auxiliará e as estimulará na 
+identificação ou na construção de soluções consensuais.  (Incluído pela Lei Complementar nº 236, de 2026) 
+ 
+Art. 171-C, CTN. A transação, a mediação e a arbitragem especial tributária e aduaneira não caracterizam renúncia de 
+receita para fins do disposto no art. 14 da Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade 
+Fiscal).   (Incluído pela Lei Complementar nº 236, de 2026) 
+ 
+O art. 14 da Lei de Responsabilidade Fiscal exige prévio estudo do impacto orçamentário-financeiro para a concessão de 
+benefícios fiscais. Pelo art. 171-C do CTN, a transação, a mediação e a arbitragem não caracterizam renúncia de receita, 
+de modo que essa exigência não se aplica a elas. 
+ 
+4. REMISSÃO (art. 172, CTN) 
+ 
+Conceito 
+ 
+Arts. 156, IV e 172, CTN; 
+ 
+Remissão, com dois “s”, é o perdão legal da dívida tributária, total ou parcial. Não se confunde com remição, com “ç”, que 
+corresponde a pagamento. Como as demais causas de suspensão, extinção e exclusão do crédito tributário, a remissão 
+sujeita-se ao princípio da legalidade tributária (art. 97, VI, do CTN). 
+ 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+Art. 26, Lei nº 6.830/80. Se, antes da decisão de primeira instância, a inscrição de Divida Ativa for, a qualquer título, 
+cancelada, a execução fiscal será extinta, sem qualquer ônus para as partes. 
+ 
+Execução fiscal. Cancelamento de CDA. Art. 26 da Lei de Execução Fiscal. Tema 143/STJ. Honorários advocatícios. 
+Causalidade. Fixação por equidade. Possibilidade.  
+ 
+No caso em que a execução fiscal é extinta antes da decisão de mérito de primeira instância, em razão da desistência 
+voluntária do ente público consubstanciada no cancelamento administrativo da CDA, é cabível a condenação da Fazenda 
+ao pagamento de honorários de sucumbência, os quais devem ser fixados por equidade, na forma do art. 85, § 8º, do CPC. 
+(STJ, AREsp 3.090.386-RJ, Rel. Ministro Francisco Falcão, Segunda Turma, por unanimidade, julgado em 17/6/2026, DJEN 
+22/6/2026). 
+ 
+O art. 26 da LEF fala em extinção “sem qualquer ônus para as partes”, mas isso não abrange os honorários sucumbenciais, 
+que seguem o princípio da causalidade: paga quem deu causa à propositura da ação. Se o cancelamento decorre de causa 
+atribuível ao próprio fisco, a Fazenda arca com os honorários, fixados por equidade. Diferentemente, se a dívida existia, 
+a execução foi proposta, o executado foi citado e a lei concede remissão posteriormente, quem deu causa à execução foi 
+o contribuinte em débito — que, em tese, não pode cobrar honorários pela extinção da execução. 
+ 
+(ii) 
+Necessidade de “lei específica” (art. 150, § 6º, CF); 
+ 
+Art. 150, § 6º, CF. Qualquer subsídio ou isenção, redução de base de cálculo, concessão de crédito presumido, anistia ou 
+remissão, relativos a impostos, taxas ou contribuições, só poderá ser concedido mediante lei específica, federal, estadual 
+ou municipal, que regule exclusivamente as matérias acima enumeradas ou o correspondente tributo ou contribuição, 
+sem prejuízo do disposto no art. 155, § 2.º, XII, g.  
+ 
+Lei específica é aquela em que o benefício fiscal guarda pertinência temática com o restante do conteúdo da lei. O 
+constituinte quis evitar o chamado contrabando legislativo: um projeto de lei sobre determinada matéria, com mais de 
+cem artigos, que esconde em um parágrafo a remissão de um tributo (por exemplo, imposto de renda) sem relação com 
+o tema principal. Nesse caso, a concessão do benefício é inconstitucional. A ressalva final do dispositivo remete aos 
+convênios de ICMS (art. 155, § 2º, XII, g, da CF). 
+ 
+Art. 172, CTN. A lei pode autorizar a autoridade administrativa a conceder, por despacho fundamentado, remissão total 
+ou parcial do crédito tributário, atendendo: 
+I - à situação econômica do sujeito passivo; 
+II - ao erro ou ignorância escusáveis do sujeito passivo, quanto a matéria de fato; 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+III - à diminuta importância do crédito tributário; 
+IV - a considerações de equidade, em relação com as características pessoais ou materiais do caso; 
+V - a condições peculiares a determinada região do território da entidade tributante.  
+Parágrafo único. O despacho referido neste artigo não gera direito adquirido, aplicando-se, quando cabível, o disposto no 
+artigo 155. 
+ 
+O CTN não institui, em concreto, nenhuma remissão: o cabimento depende da existência de lei específica do ente 
+federado competente. 
+ 
+Exemplo:  
+Lei nº 13.254/16 (Lei da Repatriação): regularização de ativos mantidos no exterior mediante pagamento de imposto de 
+renda e de multa que, somados, implicavam 30% do montante devido. 
+ 
+A Lei da Repatriação concedeu remissão parcial de imposto de renda — tributo federal, por lei específica federal — a 
+quem realizou a repatriação de seus bens no prazo estipulado. 
+ 
+Equidade: art. 172, IV, CTN (remissão pelo legislador) ≠ art. 108, § 2º, CTN (integração pelo aplicador do direito); 
+ 
+Art. 172, CTN. A lei pode autorizar a autoridade administrativa a conceder, por despacho fundamentado, remissão total 
+ou parcial do crédito tributário, atendendo: 
+(...) IV - a considerações de equidade, em relação com as características pessoais ou materiais do caso; 
+ 
+x 
+ 
+Art. 108, § 2º, CTN. O emprego da eqüidade não poderá resultar na dispensa do pagamento de tributo devido. 
+ 
+Pelo art. 108 do CTN, na integração da legislação tributária, em caso de lacuna, utilizam-se sucessivamente a analogia, os 
+princípios gerais de direito tributário, os princípios gerais de direito público e a equidade. O § 1º veda o uso da analogia 
+para exigir tributo não previsto em lei; o § 2º veda o uso da equidade para dispensar o pagamento de tributo devido. 
+ 
+A aparente contradição com o art. 172, IV, resolve-se pelo destinatário da norma: o art. 108, § 2º, dirige-se ao aplicador 
+do direito — a autoridade fiscal e o juiz não podem dispensar tributo por equidade ao integrar uma lacuna —, enquanto 
+o legislador pode considerar situações de equidade para conceder remissão por lei específica. 
+ 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+BLOCO 04 
+ 
+(iii) 
+Arts 113, ADCT e 14 da Lei Complementar nº 101/00 (Lei de Responsabilidade Fiscal): a remissão pressupõe 
+o acompanhamento “da estimativa do impacto orçamentário-financeiro”; 
+ 
+Princípio da sustentabilidade orçamentária (art. 113 do ADCT) 
+ 
+Art. 113, ADCT. A proposição legislativa que crie ou altere despesa obrigatória ou renúncia de receita deverá ser 
+acompanhada da estimativa do seu impacto orçamentário e financeiro.  
+ 
+Os arts. 113 do ADCT e 14 da LRF são compatíveis e dizem basicamente o mesmo: um benefício fiscal, como a remissão, 
+só pode ser concedido mediante prévio estudo do impacto orçamentário-financeiro, com base na responsabilidade na 
+gestão fiscal e no princípio da sustentabilidade orçamentária. Quem apresenta o projeto pode ser generoso, mas deve 
+indicar o impacto e como a receita renunciada será compensada. Concedido o benefício sem esse estudo, há 
+inconstitucionalidade por ofensa ao art. 113 do ADCT e violação ao art. 14 da LRF. 
+ 
+STF, ADI 7633 – tese fixada: “O art. 14 da Lei de Responsabilidade Fiscal e o art. 113 do Ato das Disposições Constitucionais 
+Transitórias devem ser observados no processo legislativo que trate de concessão ou ampliação de incentivo ou benefício 
+de natureza tributária e para proposições que criem ou alterem despesa obrigatória”. (STF, ADI 7.633/DF, relator Ministro 
+Cristiano Zanin, julgamento finalizado em 30.04.2026).  
+ 
+Art. 14, LC 101/00. A concessão ou ampliação de incentivo ou benefício de natureza tributária da qual decorra renúncia 
+de receita deverá estar acompanhada de estimativa do impacto orçamentário-financeiro no exercício em que deva iniciar 
+sua vigência e nos dois seguintes, atender ao disposto na lei de diretrizes orçamentárias e a pelo menos uma das seguintes 
+condições: 
+I - demonstração pelo proponente de que a renúncia foi considerada na estimativa de receita da lei orçamentária, na 
+forma do art. 12, e de que não afetará as metas de resultados fiscais previstas no anexo próprio da lei de diretrizes 
+orçamentárias; 
+II - estar acompanhada de medidas de compensação, no período mencionado no caput, por meio do aumento de receita, 
+proveniente da elevação de alíquotas, ampliação da base de cálculo, majoração ou criação de tributo ou contribuição. 
+§ 1º A renúncia compreende anistia, remissão, subsídio, crédito presumido, concessão de isenção em caráter não geral, 
+alteração de alíquota ou modificação de base de cálculo que implique redução discriminada de tributos ou contribuições, 
+e outros benefícios que correspondam a tratamento diferenciado. 
+ 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+(iv) 
+Abrangência da remissão: tributo e/ou multa; 
+ 
+≠ anistia (só abrangência da multa);  
+≠ isenção (só abrangência do tributo). 
+ 
+Isenção e anistia são as duas únicas causas de exclusão do crédito tributário (art. 175 do CTN). A remissão, causa de 
+extinção, pode abranger somente o tributo, somente a multa ou ambos; a isenção abrange unicamente o tributo, e a 
+anistia, tão somente a multa. 
+ 
+(v) 
+decreto ou regulamento delegado: impossibilidade de concessão de remissão nesse formato (STF*); 
+ 
+AÇÃO DIRETA DE INCONSTITUCIONALIDADE. DIREITO TRIBUTÁRIO. LEI PARAENSE N. 6.489/2002. AUTORIZAÇÃO 
+LEGISLATIVA PARA O PODER EXECUTIVO CONCEDER, POR REGULAMENTO, OS BENEFÍCIOS FISCAIS DA REMISSÃO E DA 
+ANISTIA. PRINCÍPIOS DA SEPARAÇÃO DOS PODERES E DA RESERVA ABSOLUTA DE LEI FORMAL. ART. 150, § 6º DA 
+CONSTITUIÇÃO FEDERAL. AÇÃO JULGADA PROCEDENTE.  1. A adoção do processo legislativo decorrente do art. 150, § 6º, 
+da Constituição Federal, tende a coibir o uso desses institutos de desoneração tributária como moeda de barganha para 
+a obtenção de vantagem pessoal pela autoridade pública, pois a fixação, pelo mesmo Poder instituidor do tributo, de 
+requisitos objetivos para a concessão do benefício tende a mitigar arbítrio do Chefe do Poder Executivo,  garantindo que 
+qualquer pessoa física ou jurídica enquadrada nas hipóteses legalmente previstas usufrua da benesse tributária, 
+homenageando-se aos princípios constitucionais da impessoalidade, da legalidade e da moralidade administrativas (art. 
+37, caput, da Constituição da República). 2. A autorização para a concessão de remissão e anistia, a ser feita “na forma 
+prevista em regulamento” (art. 25 da Lei n. 6. 489/2002),  configura delegação ao Chefe do Poder Executivo em tema 
+inafastável do Poder Legislativo.  3. Ação julgada procedente. (STF, ADI nº 3462-6). 
+ 
+O precedente já foi visto no estudo do princípio da legalidade: o STF veda o chamado decreto ou regulamento delegado. 
+No caso, a lei estadual concedia a remissão de tributo estadual, mas remetia a regulamentação dos requisitos a decreto 
+do governador. Não basta que o benefício conste da lei e seja delegado ao Executivo: a própria lei deve descrever as 
+situações em que ele incide, sob pena de violação da legalidade e da separação de poderes. 
+ 
+5. DECADÊNCIA OU CADUCIDADE (art. 173, CTN) 
+ 
+(i) 
+Impede o nascimento do crédito tributário, embora seja causa extintiva dele pelo CTN (art. 156, V, CTN); 
+ 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+O inciso V do art. 156 contempla a decadência e a prescrição. No direito tributário, esses institutos são muito mais simples 
+e objetivos do que no direito civil, em que há diversos prazos e oscilações jurisprudenciais. A decadência é regulada no 
+art. 173 do CTN, e a prescrição, no art. 174. 
+ 
+“Caducidade” é sinônimo de decadência, expressão encontrada em parte da doutrina. Tecnicamente, a decadência 
+impede o nascimento do crédito tributário, mas o CTN a cataloga como causa de extinção, apesar das críticas doutrinárias. 
+O ponto já foi explorado na primeira fase da magistratura do TJSP. 
+ 
+(ii) 
+Relevância do lançamento para a distinção da decadência e da prescrição: 
+ 
+“decai-se do direito de lançar o crédito tributário”, enquanto a “prescrição abrange o direito de cobrar o crédito 
+tributário”; 
+ 
+A palavra-chave da decadência é lançar: se o lançamento, que constitui o crédito tributário, não ocorrer em cinco anos, 
+opera-se a decadência. Na prescrição, o verbo é cobrar: o prazo de cinco anos (art. 174) é para cobrar o crédito já 
+constituído. Assim, não lançado o crédito em cinco anos, há decadência; lançado, abre-se o prazo de cinco anos para a 
+cobrança, e, não cobrado nesse prazo, há prescrição. Associar cada instituto ao seu verbo elimina muitas alternativas na 
+prova. 
+ 
+(iii) 
+Prazo: 5 anos e necessidade de regulamentação por meio de lei complementar: 
+ 
+Art. 146, III, b, CF e Súmula Vinculante nº 8, STF  
+ 
+Art. 146, III, b, CF. Cabe à lei complementar:  
+(...) III - estabelecer normas gerais em matéria de legislação tributária, especialmente sobre:  
+(...) b) obrigação, lançamento, crédito, prescrição e decadência tributários; 
+ 
+A ordem do dispositivo segue a cronologia estudada: primeiro nasce a obrigação; o lançamento constitui o crédito; depois 
+vêm a prescrição e a decadência. Ambas estão reguladas no CTN, recepcionado pela Constituição de 1988 como lei 
+complementar federal. 
+ 
+Súmula Vinculante nº 8, STF. São inconstitucionais o parágrafo único do artigo 5º do Decreto-Lei nº 1.569/1977 e os 
+artigos 45 e 46 da Lei nº 8.212/1991, que tratam de prescrição e decadência de crédito tributário.  
+ 
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+O Decreto-Lei 1.569/1977 foi declarado inconstitucional em face da Constituição de 1969, que também exigia lei 
+complementar. A Lei 8.212/1991, relativa ao custeio da seguridade social, dobrou os prazos de decadência e prescrição 
+das contribuições para dez anos; a inconstitucionalidade não decorreu da extensão do prazo, mas da espécie normativa 
+— lei ordinária não pode tratar de decadência e prescrição (art. 146, III, b, da CF). 
+ 
+(iv) 
+Contagem da decadência: 
+ 
+a) Regra geral: art. 173, I, CTN (1º dia do exercício); Ex.: IPTU/2026. 
+b) Regra da antecipação de contagem: art. 173, p.ú., CTN (qualquer medida preparatória ao lançamento); somente se 
+aplica, frise-se, para antecipação da contagem-regra do inciso I do art. 173 do CTN; 
+ 
+Exemplo da regra geral: o IPTU de 2026 não foi lançado em 2026 (o contribuinte não recebeu o carnê). Não há o que 
+comemorar no réveillon: o prazo decadencial sequer começou. Ele se inicia em 1º de janeiro de 2027, e o fisco tem cinco 
+anos para lançar. 
+ 
+Exemplo da antecipação: no mesmo caso, em julho de 2026, fiscais do município vão ao imóvel conferir a metragem 
+construída. Essa fiscalização é medida preparatória indispensável ao lançamento e antecipa a contagem, que passa a 
+correr de julho de 2026. Se a medida só ocorresse em julho de 2027, o parágrafo único seria irrelevante, pois a contagem 
+já teria começado pela regra do inciso I: ele só serve para antecipar a contagem. 
+ 
+c) Regra da anulação do lançamento por vício formal: art. 173, II, CTN: 
+ 
+- somente compreende vício formal (exemplos: cerceamento de defesa, incompetência da autoridade lançadora etc.);  
+- não abrange vício material (“lançamento improcedente”); 
+- natureza jurídica: novo prazo x interrupção de prazo decadencial-CESPE/FCC x causa de suspensão do prazo 
+prescricional? 
+ 
+O vício material implica lançamento improcedente, com julgamento de mérito.  
+ 
+Exemplo do inciso II: o contribuinte recebe o carnê do IPTU de 2026 e apresenta impugnação administrativa, que suspende 
+a exigibilidade do crédito; em 2030, o fisco decide definitivamente e reconhece a nulidade do lançamento por vício formal. 
+Os cinco anos contam-se a partir de 2030, e não de 2026. 
+ 
+Sobre a natureza jurídica, há três correntes: (1) mero novo prazo; (2) causa de suspensão do prazo prescricional; (3) 
+interrupção do prazo decadencial — a que deve ser indicada na prova, já adotada em provas da CESPE/CEBRASPE e da 
+
+ 
+ 
+20 
+www.g7juridico.com.br 
+FCC. A decisão que declara a nulidade zera o prazo para lançar e abre novo prazo: excepcionalmente, no direito tributário, 
+há causa de interrupção da decadência. 
+ 
+Art. 173, CTN. O direito de a Fazenda Pública constituir o crédito tributário extingue-se após 5 (cinco) anos, contados: 
+I - do primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido efetuado; 
+II - da data em que se tornar definitiva a decisão que houver anulado, por vício formal, o lançamento anteriormente 
+efetuado. 
+Parágrafo único. O direito a que se refere este artigo extingue-se definitivamente com o decurso do prazo nele previsto, 
+contado da data em que tenha sido iniciada a constituição do crédito tributário pela notificação, ao sujeito passivo, de 
+qualquer medida preparatória indispensável ao lançamento. 
+ 
+BLOCO 05 
+ 
+Ilustrativamente: 
+ 
+ 
+ 
+
+ 
+ 
+21 
+www.g7juridico.com.br 
+Ilustrativamente: 
+ 
+ 
+ 
+Impossibilidade de se reavivar crédito tributário decaído (art. 149, p.ú. c/c art. 156, V, ambos do CTN): 
+ 
+Art. 149, p.ú., CTN. A revisão do lançamento só pode ser iniciada enquanto não extinto o direito da Fazenda Pública. 
+ 
+STJ – REsp Repetitivo: Consoante o art. 156, V do CTN, a decadência é forma de extinção do crédito tributário, e pode ser 
+conhecida de ofício a qualquer tempo ou grau de jurisdição. Uma vez extinto o direito, não pode ser reavivado por 
+qualquer sistemática de lançamento ou autolançamento, seja ela via documento de confissão de dívida, declaração de 
+débitos, parcelamento ou de outra espécie qualquer (DCTF, GIA, DCOMP, GFIP, etc.) (STJ, REsp 1355947 SP 2012/0252270-
+2, Rel. Ministro MAURO CAMPBELL MARQUES, DJe 21/06/2013). 
+ 
+Exemplo: decorridos os cinco anos sem lançamento, o contribuinte assina confissão de dívida para parcelar o crédito. Essa 
+confissão não “ressuscita” o crédito extinto, o que decorre do art. 149, parágrafo único, do CTN e do recurso especial 
+repetitivo. O mesmo vale para DCTF (declaração de débitos e créditos de tributos federais), GIA (guia de informação e 
+apuração do ICMS), DCOMP e GFIP. O julgado já foi cobrado inúmeras vezes em provas. 
+ 
+(v) 
+Contagem da decadência nos tributos sujeitos a lançamento por homologação: 
+ 
+1) tributo não declarado e nem pago ou dolo, fraude ou simulação – art. 173, I, CTN e S. 555, STJ; 
+
+ 
+ 
+22 
+www.g7juridico.com.br 
+ 
+2) pagamento (total ou parcial) realizado, sem dolo, fraude ou simulação – art. 150, § 4º, CTN (5 anos, a contar da 
+ocorrência do fato gerador); 
+ 
+3) tributo declarado e não pago – sem decadência – S. 436, STJ. 
+ 
+No lançamento por homologação, quase tudo fica nas mãos do sujeito passivo. No imposto de renda da pessoa física, por 
+exemplo, o contribuinte presta as informações, faz o enquadramento jurídico, indica o que é dedutível, escolhe a 
+declaração completa ou simplificada e antecipa o pagamento, aguardando a homologação. A sistematização das três 
+situações vale também para o ICMS e para os futuros tributos sobre o consumo (IBS e CBS). 
+ 
+Ilustrativamente: 
+ 
+ 
+1) tributo não declarado e nem pago ou declarado e pago com dolo, fraude ou simulação – art. 173, I, CTN e S. 555, STJ; 
+ 
+Súmula nº 555 do STJ. Quando não houver declaração do débito, o prazo decadencial quinquenal para o Fisco constituir 
+o crédito tributário conta-se exclusivamente na forma do art. 173, I, do CTN, nos casos em que a legislação atribui ao 
+sujeito passivo o dever de antecipar o pagamento sem prévio exame da autoridade administrativa. 
+ 
+DECADÊNCIA TRIBUTÁRIA e FRAUDE. 
+
+ 
+ 
+23 
+www.g7juridico.com.br 
+Conforme orientação jurisprudencial do STJ, “o prazo decadencial nos tributos sujeitos a lançamento por homologação, 
+caso tenha havido dolo, fraude ou simulação por parte do sujeito passivo, tem início no primeiro dia do ano seguinte ao 
+qual poderia o tributo ter sido lançado” (REsp 1.086.798/PR, Rel. Ministro Castro Meira, Segunda Turma, DJe 24/04/2013).  
+Logo, incide, no caso, a regra geral de decadência tributária prevista no art. 173, I, do CTN, pouco importando a data em 
+que a Fazenda toma ciência da irregularidade praticada. 
+ 
+A primeira situação abrange tanto o tributo não declarado e não pago quanto o tributo declarado e pago com sonegação 
+— por exemplo, o contribuinte declara e paga o imposto de renda, mas omite rendimentos recebidos, praticando evasão 
+fiscal. Em ambos os casos, o fisco deve lançar em cinco anos contados na forma do art. 173, I, do CTN. 
+ 
+Art. 150, § 5º, CTN. No caso de dolo, fraude ou simulação, o prazo previsto no § 4º deste artigo é contado na forma do 
+inciso I do caput do art. 173 desta Lei. (Incluído pela Lei Complementar nº 236, de 2026) 
+ 
+O novo § 5º do art. 150 apenas consolida no CTN o que antes decorria da jurisprudência do STJ. 
+ 
+(2024/FGV/AL-TO/Procurador Jurídico) João é contribuinte do imposto sobre a renda. No entanto, no prazo legal, não 
+declarou e nem antecipou o pagamento do tributo.  Sobre o fato narrado, assinale a afirmativa correta. 
+A) Tratando-se de tributo sujeito ao lançamento por homologação, o prazo decadencial de cinco anos para a Fazenda 
+Nacional constituir o crédito é contado da ocorrência do fato gerador. 
+B) Tratando-se de tributo sujeito ao lançamento por declaração, a Fazenda Nacional, o prazo decadencial de cinco anos 
+para a Fazenda Nacional constituir o crédito é contado da ocorrência do fato gerador. 
+C) Tratando-se de tributo sujeito ao lançamento por ofício, o prazo decadencial de cinco anos para a Fazenda Nacional 
+constituir o crédito é contado do primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido 
+efetuado. 
+D)  Tratando-se de tributo sujeito ao lançamento por homologação, o prazo decadencial de cinco anos para a Fazenda 
+Nacional constituir o crédito é contado do primeiro dia do exercício seguinte àquele em que o lançamento poderia ter 
+sido efetuado.  
+E) Tratando-se de tributo sujeito ao lançamento por declaração, o prazo decadencial de cinco anos para a Fazenda 
+Nacional constituir o crédito é contado da data em que a declaração deveria ter sido entregue. 
+ 
+GABARITO: D. 
+ 
+Fundamento do erro das demais alternativas: João não declarou nem pagou imposto de renda, tributo sujeito a 
+lançamento por homologação; o prazo decadencial conta-se na forma do art. 173, I, do CTN. A A erra o termo inicial (não 
+
+ 
+ 
+24 
+www.g7juridico.com.br 
+é a ocorrência do fato gerador); a B e a E erram ao tratar o imposto de renda como tributo sujeito a lançamento por 
+declaração; a C erra ao tratá-lo como sujeito a lançamento de ofício. 
+ 
+2) pagamento (total ou parcial) realizado (sem dolo, fraude ou simulação) – art. 150, § 4º, CTN (5 anos a contar da 
+ocorrência do fato gerador) e novidade do § 6º do mesmo artigo; 
+ 
+Art. 150, § 6º, CTN. No caso de pagamento parcial do tributo sujeito a lançamento por homologação, o prazo decadencial 
+é contado da ocorrência do fato gerador.     (Incluído pela Lei Complementar nº 236, de 2026) 
+ 
+Exemplo: o contribuinte, de boa-fé, declara e paga o imposto de renda, mas deduz gastos com óculos e vacina, que não 
+são dedutíveis. O fisco lançará a diferença em cinco anos contados da ocorrência do fato gerador. Essa já era a solução 
+extraída da primeira parte do art. 150, § 4º, do CTN; o novo § 6º apenas a explicitou — a novidade é meramente legislativa. 
+ 
+3) tributo declarado e não pago – sem decadência – Súmula nº 436, STJ. 
+ 
+Súmula nº 436 do STJ. A entrega de declaração pelo contribuinte reconhecendo débito fiscal constitui o crédito tributário, 
+dispensada qualquer outra providência por parte do fisco. 
+ 
+Exemplo: o comerciante vende a mercadoria, emite a GIA declarando o ICMS devido, mas não paga. Ao declarar, 
+reconhece perante a Fazenda estadual o débito e constitui o crédito tributário naquele montante, dispensada qualquer 
+providência do fisco — por isso não se fala em decadência. 
+ 
+(FGV - 2023 / Receita Federal / Auditor Fiscal da Receita Federal) A sociedade empresária Sigma Ltda. incorretamente 
+declarou a menor, pagando também a menor, ainda que dentro do prazo previsto na legislação tributária, seus débitos 
+referentes ao IPI. Assim, quanto à parte remanescente que não foi declarada nem paga, a Secretaria Especial da Receita 
+Federal do Brasil (SERFB) disporá, para lançar a parcela restante do tributo, de 
+A) prazo prescricional de 5 anos, contados da data da constituição definitiva do crédito tributário.  
+B) prazo prescricional de 5 anos, contados da data do fato gerador da obrigação tributária. 
+C) prazo prescricional de 5 anos, contados do primeiro dia do exercício seguinte àquele em que o lançamento poderia ter 
+sido efetuado. 
+D) prazo decadencial de 5 anos, contados do primeiro dia do exercício seguinte àquele em que o lançamento poderia ter 
+sido efetuado. 
+E) prazo decadencial de 5 anos, contados da data do fato gerador da obrigação tributária. 
+ 
+GABARITO: E. 
+
+ 
+ 
+25 
+www.g7juridico.com.br 
+ 
+Fundamento do erro das demais alternativas: o enunciado fala em prazo “para lançar”, o que remete à decadência, e não 
+à prescrição — o que elimina de imediato A, B e C. Houve declaração e pagamento a menor, sem dolo, fraude ou 
+simulação; aplica-se o prazo de cinco anos contado do fato gerador (art. 150, § 4º, primeira parte, hoje explicitado no § 
+6º do mesmo artigo), e não do primeiro dia do exercício seguinte (D). 
+ 
+- Bibliografia básica às matérias ministradas nesta aula 6: Direito Tributário, Ricardo Alexandre, 20ª ed., Salvador: Ed. 
+JusPodivm, 2026, páginas 577-626. 

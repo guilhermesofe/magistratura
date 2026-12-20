@@ -1,0 +1,437 @@
+DIREITO CIVIL
+Aula 01
+MÔNICA QUEIROZ
+
+ESPÉCIES DE RESPONSABILIDADE 
+Responsabilidade 
+Penal
+Responsabilidade 
+Civil
+
+RESPONSABILIDADE CIVIL
+Responsabilidade 
+Contratual
+(Arts. 389 e ss.,CC)
+
+RESPONSABILIDADE CIVIL
+Responsabilidade 
+Contratual
+(Arts. 389 e ss.,CC)
+Responsabilidade 
+Extracontratual
+ou Aquiliana
+(Arts. 927 e ss., CC)
+
+E o prazo prescricional para a pretensão de reparação civil?
+Responsabilidade 
+Contratual
+Responsabilidade 
+Extracontratual
+10 anos                                                           03 anos
+        (art. 205, CC)                                            (art. 206, §3º, V, CC)
+
+•
+EREsp 1.281.594, Corte Especial, j. 15/05/2019 – REsp 1.758.298 – 
+MT, Terceira Turma, j. 03/05/2022. 
+•
+REsp 1.677.773 - RJ – Não existe prescrição gradual (2019) – O 
+momento em que a vítima escolhe processar o ofensor não é 
+critério para diminuir o quantum indenizatório.
+•
+A demora para ajuizar ação por dano moral não configura perdão 
+tácito (TST. RR-532/2006-006-18-00.0) (2009)
+
+            culpa lato sensu                                                           dano
+(art. 927, caput c/c art. 186, CC)                  (art. 927, p.ú.; 187; e outros, CC)
+                                                                                    - independente de culpa -             
+Responsabilidade 
+Subjetiva
+Responsabilidade 
+Objetiva
+
+RESPONSABILIDADE CIVIL SUBJETIVA
+PRESSUPOSTOS:
+1. Conduta humana antijurídica
+2. Dano
+3. Nexo causal 
+
+RESPONSABILIDADE CIVIL SUBJETIVA
+Conduta humana antijurídica (ilícita)
+Princípio geral de direito: “neminem laedere”
+
+Formas psicológicas: 
+                  a) dolo
+ 
+       
+  b) culpa em sentido estrito – 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Modalidades     negligência
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  imprudência
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  imperícia
+
+ 
+ 
+ 
+ 
+ 
+   
+   CULPA 
+ 
+ 
+ 
+ 
+ 
+         
+ 
+ 
+ 
+ 
+ 
+ 
+LATO SENSU
+Dolo e Culpa 
+em sentido 
+estrito
+
+• Culpa concorrente ou recíproca:
+Art. 945, CC. Se a vítima tiver concorrido culposamente 
+para o evento danoso, a sua indenização será fixada tendo-
+se em conta a gravidade de sua culpa em confronto com a 
+do autor do dano.
+Efeito: redução de indenização 
+
+Excludentes de ilicitude:
+Art. 188. Não constituem atos ilícitos:
+I - os praticados em legítima defesa ou no exercício regular de 
+um direito reconhecido;
+II - a deterioração ou destruição da coisa alheia, ou a lesão a 
+pessoa, a fim de remover perigo iminente.
+
+EXCLUDENTE DE ILICITUDE
+Ato Lícito
+Afastamento da Responsabilidade Civil
+(em regra)
+
+EXCEÇÃO:
+Excludente de ilicitude
+Ato lícito
+Não há o afastamento da responsabilidade civil
+
+Art. 929. Se a pessoa lesada, ou o dono da coisa, 
+no caso do inciso II do art. 188, não forem 
+culpados do perigo, assistir-lhes-á direito à 
+indenização do prejuízo que sofreram.
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ESTADO DE
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+NECESSIDADE
+
+DANO
+• A importância do dano para a responsabilidade civil.
+
+Dano
+                                  Bem patrimonial          
+Bem jurídico
+                                   Bem moral
+Dano
+Material
+Dano 
+Moral
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Dano emergente
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+(dano positivo)  
+ 
+ 
+ 
+                              
+ 
+ 
+ 
+                       P/D
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Lucro cessante                     
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+(dano negativo)
+Dano 
+Material
+
+Art. 402. Salvo as exceções expressamente 
+previstas em lei, as perdas e danos devidas ao 
+credor abrangem, além do que ele efetivamente 
+perdeu, o que razoavelmente deixou de lucrar.
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Dano emergente
+ 
+ 
+ 
+          
+ 
+ 
+Perda de uma chance 
+ 
+ 
+ 
+           
+ 
+ 
+Lucro cessante
+ 
+ 
+ 
+ 
+ 
+ 
+Dano 
+Material
+
+Perda de uma chance
+✓Conceito
+                                          OBTER UMA VANTAGEM
+ 
+ 
+           
+ 
+    EVITAR UM PREJUÍZO 
+Perda de uma oportunidade
+SÉRIA E REAL
+
+✓Exemplos
+✓Leading Case: Show do Milhão (REsp 788.459 - 
+BA)
+✓Indenização: juízo de probabilidade
+
+STJ: entendeu pela aplicabilidade da teoria da perda de uma chance no caso de 
+descumprimento de contrato de coleta de células-tronco embrionárias. 
+(REsp 
+1.291.247 – RJ)
+STJ: foi aplicada a teoria da perda de uma chance em um caso concreto no qual a 
+paciente sofria de câncer de mama, e por erro do profissional aplicou-se um 
+tratamento inadequado. (REsp 1.254.141/PR)
+STJ: foi aplicada a teoria da perda de uma chance para estabelecer a responsabilidade 
+de um banco pelo prejuízo que um investidor teve ao ser privado de negociar suas 
+ações por valor maior, após elas serem vendidas sem sua autorização. (REsp 1.540.153)
+
+STJ: reconheceu cabimento de indenização por perda de uma chance 
+em caso em que um escritório de advocacia que, contratado para 
+atuar em ação de prestação de contas, deixou o processo tramitar 
+durante quase três anos sem qualquer intervenção, o que culminou 
+na condenação dos clientes ao pagamento de quase R$ 1 milhão. 
+(REsp 1.877.375 – RS)
+
+Dano Moral
+- Conceito
+Art. 5º, V e X, CF/88
+Art. 6º, VI e VII, CDC
+Art. 186, CC
+
+Funções da reparação do dano moral:
+1ª) Função compensatória
+
+2ª) Função punitiva:  “Teoria do Desestímulo”
+             Nos EUA: teoria dos “punitives damages”
+
+3ª) Funções compensatória + punitiva: adotada 
+pelo STJ. “Teoria do Desestímulo Mitigada”.
+
+Enunciado nº 379, CJF:
+“O art. 944, caput, do Código Civil não afasta a 
+possibilidade de se reconhecer a função punitiva 
+ou pedagógica da responsabilidade civil.”
+
+Classificação do dano moral: 
+1) Quanto à produção probatória:
+a) Dano moral provado
+b)Dano moral presumido (“in re ipsa”)
+
+Súmula 370, STJ: “Caracteriza dano moral a 
+apresentação antecipada de cheque pré-datado.”
+Súmula 388, STJ: “A simples devolução indevida de 
+cheque caracteriza dano moral.”
+Súmula 403, STJ: “Independe de prova do prejuízo a 
+indenização pela publicação não autorizada de 
+imagem de pessoa com fins econômicos ou 
+comerciais.”
+
+•
+ENUNCIADO 587, CJF : O dano à imagem restará configurado quando presente a 
+utilização indevida desse bem jurídico, independentemente da concomitante lesão 
+a outro direito da personalidade, sendo dispensável a prova do prejuízo do lesado 
+ou do lucro do ofensor para a caracterização do referido dano, por se tratar de 
+modalidade de dano in re ipsa. 
+
+Decisões do STJ sobre dano moral presumido:
+✓Agressão à criança (REsp 1.642.318)
+✓Recusa do plano de saúde a autorizar tratamento médico emergencial 
+(REsp 1.839.506)
+✓Contaminação de alimento com corpo estranho (REsp 1.899.304)
+✓Violência contra a mulher no âmbito doméstico (REsp 1.675.874)
+
+Atenção: a presunção é relativa!
+Súmula 385, STJ: Da anotação irregular em cadastro de 
+proteção ao crédito, não cabe indenização por dano 
+moral, 
+quando 
+preexistente 
+legítima 
+inscrição, 
+ressalvado o direito ao cancelamento.
+
+Não configura dano moral presumido para o STJ:
+✓Vazamento de dados pessoais comuns (não sensíveis). (STJ. AREsp 
+2.130.619-SP. Segunda Turma, j. 7/3/2023)
+ 
+
+Dano moral presumido. Vazamento de dados.
+O vazamento de dados pessoais, a despeito de se tratar de falha 
+indesejável no tratamento de dados de pessoa natural por pessoa jurídica, 
+não tem o condão, por si só, de gerar dano moral indenizável. Ou seja, o 
+dano moral não é presumido, sendo necessário que o titular dos dados 
+comprove eventual dano decorrente da exposição dessas informações. 
+Diferente seria se, de fato, estivéssemos diante de vazamento de dados 
+sensíveis, que dizem respeito à intimidade da pessoa natural. (STJ. AREsp 
+2.130.619-SP, Rel. Ministro Francisco Falcão, Segunda Turma, por 
+unanimidade, julgado em 7/3/2023, DJe 10/3/2023.)
+ 
+
+WWW.G7JURIDICO.COM.BR
+DISPONIBILIZAÇÃO DE DADOS PESSOAIS: dano moral presumido?
+A disponibilização de dados pessoais, por si só, não configura dano moral presumido, 
+sendo imprescindível a comprovação de que a conduta do gestor de banco de dados 
+resultou em abalo significativo aos direitos de personalidade do titular. (STJ. REsp 
+2.221.650-SP, Rel. Ministra Maria Isabel Gallotti, Quarta Turma, por unanimidade, 
+julgado em 4/11/2025.)
+
+Não configura dano moral presumido para o STJ:
+✓Vazamento de dados pessoais comuns (não sensíveis). (STJ. AREsp 
+2.130.619-SP. Segunda Turma, j. 7/3/2023)
+✓Demora em fila de banco. O simples descumprimento do prazo fixado 
+em legislação específica para a prestação de serviço bancário não gera 
+dano moral presumido. Houve fixação de tese. (STJ. Segunda Seção. 
+REsp 1.962.275-GO, j. 24/4/2024)
+ 
+
+✓O atraso ou o cancelamento de voo não gera dano moral presumido. 
+(STJ. AgInt no AREsp 2.150.150, Quarta Turma, j. 21/5/2024)
+
+Classificação do dano moral: 
+2) Quanto à incidência:
+a) Dano moral direto
+b)Dano moral reflexo/por ricochete/indireto
+
+REsp nº 1.734.536-RS: Dano moral reflexo prescinde de morte da vítima 
+direta do evento danoso (STJ, 4ª T, j. 06/08/2019)
+Trecho do voto do Min. Luis Felipe Salomão:
+“Assim, penso que o dano reflexo pode se caracterizar ainda que a vítima 
+direta do evento danoso sobreviva e, consequentemente, haverá o direito à 
+reparação dos danos, se for o caso, quando comprovada sua ocorrência. É 
+que o dano moral em ricochete não significa o pagamento da indenização 
+pelo dano moral aos indiretamente lesados, por não ser mais possível, devido 
+ao falecimento, indenizar a vítima direta. São indenizações autônomas, por 
+isso devidas independentemente do falecimento da vítima do evento 
+causador do dano.”
+
+Planos do dano moral
+• Físico          
+• Psíquico 
+• Moral
+
+Enunciado 
+nº 
+159, 
+CJF: 
+O 
+dano 
+moral, 
+assim 
+compreendido todo dano extrapatrimonial, não se 
+caracteriza quando há mero aborrecimento inerente a 
+prejuízo material.
+Enunciado nº 445, CJF: O dano moral indenizável não 
+pressupõe necessariamente a verificação de sentimentos 
+humanos desagradáveis como dor ou sofrimento.
+
+Planos do dano moral
+• Físico             Dano estético   
+• Psíquico 
+• Moral

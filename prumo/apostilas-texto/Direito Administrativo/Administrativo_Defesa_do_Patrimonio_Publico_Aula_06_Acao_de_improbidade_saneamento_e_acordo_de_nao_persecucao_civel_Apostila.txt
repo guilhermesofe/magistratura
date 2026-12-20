@@ -1,0 +1,997 @@
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+DISCIPLINAS COMPLEMENTARES 
+DEFESA DO PATRIMÔNIO PÚBLICO  
+LANDOLFO ANDRADE 
+AULA 6 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Continuação: Ação de Improbidade Administrativa. Acordo de Não Persecução Cível 
+ 
+ 
+ 
+Sumário 
+Ação de Improbidade Administrativa - continuação 
+Decisão de saneamento e organização do processo 
+Especificação de provas 
+Ônus da prova 
+Prerrogativas na produção da prova oral 
+Interrogatório 
+Revelia 
+Conversão da AIA em Ação Civil Pública 
+Sentença 
+Atividade jurisdicional desenvolvida na sentença 
+Mitigação ao princípio da independência entre as instâncias 
+Unificação das sanções 
+Remessa necessária 
+Cabimento de Agravo de Instrumento  
+Acordo de Não Persecução Cível 
+Diretrizes para a celebração do ANPC 
+Natureza jurídica do ANPC 
+Requisitos específicos do ANPC 
+Sanções aplicáveis no ANPC 
+Outras obrigações que podem ser pactuadas  
+Revisão da decisão do promotor natural de não celebrar o ANPC 
+Legitimidade para o acordo 
+Momento para a celebração do ANPC 
+Defesa técnica 
+Descumprimento do acordo 
+
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+ 
+BLOCO 01 
+ 
+DECISÃO DE SANEAMENTO E ORGANIZAÇÃO DO PROCESSO 
+ 
+Art. 17 (...) § 10-C. Após a réplica do Ministério Público, o juiz proferirá decisão na qual indicará com precisão a tipificação 
+do ato de improbidade administrativa imputável ao réu, sendo-lhe vedado modificar o fato principal e a capitulação legal 
+apresentada pelo autor. 
+ 
+Após a apresentação da réplica, o magistrado proferirá decisão de saneamento e organização do processo, nos termos da 
+sistemática introduzida pela reforma da Lei de Improbidade Administrativa (Lei nº 14.230, de 2021). 
+ 
+Na decisão de saneamento, não pode o juiz fazer uma alteração do enquadramento típico (capitulação jurídica) ou o fato 
+principal (causa de pedir remota).  
+ 
+Na ADI 7236, o Ministro Relator reconheceu a inconstitucionalidade parcial do dispositivo, com redução de texto, para 
+excluir a expressão “capitulação legal apresentada pelo autor”. 
+ 
+Com isso, firmou-se o entendimento de que, na decisão de saneamento, cabe ao juiz delimitar com precisão o tipo de 
+improbidade administrativa imputado ao réu. Nessa atividade, o magistrado não pode modificar o fato jurídico descrito 
+na inicial, mas não se encontra vinculado à capitulação jurídica atribuída pelo autor. 
+ 
+● Voto do relator (ADI 7236): declaração parcial de inconstitucionalidade, com redução de texto (parte final que 
+veda ao juiz mudar a capitulação legal apresentada pelo autor); 
+ 
+● Voto divergente do Min. GM: constitucionalidade. 
+ 
+Art. 17, § 10-D. Para cada ato de improbidade administrativa, deverá necessariamente ser indicado apenas um tipo dentre 
+aqueles previstos nos arts. 9º, 10 e 11 desta Lei. 
+ 
+● Voto do relator (ADI 7236): inconstitucionalidade. 
+ 
+● Voto divergente do Min. GM: constitucionalidade. 
+ 
+A iniciativa vai ao encontro do que impõe o art. 357 do CPC, que, bem aplicado, como se espera dos dispositivos aqui 
+examinados, permite que se dê início à fase instrutória com a indispensável ciência de quais são especificamente as 
+imputações feitas aos réus e, no melhor contexto do “processo cooperativo”, viabilizando que cada sujeito processual 
+possa atuar mais adequadamente na desincumbência de seus ônus processuais. Até porque é com base em tal deliberação 
+que as partes poderão especificar os meios de prova que pretendem produzir, nos ditames do art. 17, § 10-E, da LIA. 
+ 
+Como conjugar tais regras com o quanto estatuído pelo inciso I do § 10-F do art. 17 da LIA? 
+ 
+Art. 17 (...) § 10-F. Será nula a decisão de mérito total ou parcial da ação de improbidade administrativa que: 
+ 
+I - condenar o requerido por tipo diverso daquele definido na petição inicial; (...) 
+
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+ 
+Trata-se de hipótese em que o Ministério Público propõe ação de improbidade imputando ao réu a prática de conduta 
+tipificada no art. 10 da LIA. Nessa situação, não é lícito ao juiz, ao proferir sentença, condená-lo com fundamento em tipo 
+diverso, como o previsto no art. 11 da mesma lei. 
+ 
+Ainda que, no curso da instrução processual, se verifique que os fatos narrados não se subsumem à tipologia jurídica 
+indicada na petição inicial, mas a outra diversa, de acordo com o art. 17, §10-F, da LIA, o magistrado fica impedido de 
+condenar por tipo diverso. A sentença, portanto, deve respeitar estritamente o enquadramento típico delineado pelo 
+autor da ação. 
+ 
+O dispositivo, porém, vai na contramão daquilo que a doutrina e a jurisprudência definem como princípio da congruência 
+da decisão judicial. A doutrina e a jurisprudência consolidaram o entendimento de que a vinculação judicial recai 
+primordialmente sobre os fatos narrados (causa de pedir remota), admitindo-se, em regra, a requalificação jurídica desses 
+fatos. 
+ 
+A inovação introduzida pelo art. 17, § 10-F, I, da LIA, contudo, limita essa possibilidade ao vedar a condenação com base 
+em tipo diverso daquele indicado na inicial, ainda que os fatos comprovados em juízo autorizassem enquadramento 
+jurídico distinto. O dispositivo, de acordo com o professor, é incompatível com a Constituição, porque impede o juiz de 
+aplicar o melhor direito ao caso concreto (acesso à justiça). 
+ 
+Congruência da decisão judicial 
+ 
+CPC, Art. 141. O juiz decidirá o mérito nos limites propostos pelas partes, sendo-lhe vedado conhecer de questões não 
+suscitadas a cujo respeito a lei exige iniciativa da parte. 
+ 
+CPC, Art. 492. É vedado ao juiz proferir decisão de natureza diversa da pedida, bem como condenar a parte em quantidade 
+superior ou em objeto diverso do que lhe foi demandado. 
+ 
+Adstrição do juiz ao pedido e à causa de pedir remota (fato jurídico narrado na inicial) 
+ 
+“Processo civil e administrativo. Ato de improbidade. Art. 10, inciso XII, da Lei 8.429/92. Princípio da congruência. 
+Elemento subjetivo. Demonstração de prejuízo ao erário. Não infringe o princípio da congruência a decisão judicial que 
+enquadra o ato de improbidade em dispositivo diverso do indicado na inicial, eis que deve a defesa ater-se aos fatos e 
+não à capitulação legal” (REsp 842428, 2.a Turma, rel. Min. Eliana Calmon, j. 24.04.2007. No mesmo sentido: REsp 
+439280/RS, 1.a Turma, rel. Min. Luiz Fux, DJU 16.06.2003; REsp 1.096.702/SP, 2.a Turma, rel. Min. Castro Meira, j. 
+04.02.2010). 
+ 
+O artigo 17, §10-F, da LIA é, portanto, mais restritivo do que a própria ação penal. Isso porque, na ação de improbidade, 
+o juiz está vinculado não apenas ao pedido e à causa de pedir remota, mas também à causa de pedir próxima, ou seja, à 
+capitulação jurídica atribuída aos fatos. 
+ 
+Necessário exame de constitucionalidade: a aparente vedação de alteração da tipificação do ato, reconhecida no 
+saneamento (artigo 17, §10-C), associada à nulidade da sentença que condenar por tipo diverso do indicado na inicial 
+(artigo 17, §10-F, I), aparentemente colide com a garantia da ação (artigo 5o, XXXV, da CF). Esta não se esgota na 
+possibilidade de propor a demanda em juízo, alcançando a efetiva chance de obter tutela jurisdicional, com decisão 
+
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+favorável ou desfavorável ao autor. Também parece esbarrar na estrutura de divisão de poder e de seu exercício, 
+impedindo que o juiz cumpra seu papel, ou seja, julgue. 
+ 
+Aproximação da AIA com a ação penal: emendatio e mutatio libelli (arts. 383 e 384 do CPP) 
+ 
+O regime da LIA não pode ser mais garantista do que o regime da ação penal 
+ 
+Conclusão: a sentença que condenar o réu por tipo diverso do indicado na inicial só será nula quando o juiz, para alcançar 
+tal resultado, modificar os fatos jurídicos descritos na petição inicial, ou ainda, condenar por tipo diverso, sem que, 
+previamente, tenha sido assegurado o contraditório. 
+ 
+Na ADI 7236: 
+ 
+Voto do relator: julgar parcialmente procedente o pedido para dar interpretação conforme ao art. 17, § 10-F, inc. I, no 
+sentido de que será nula a decisão de mérito total ou parcial da ação de improbidade administrativa que condenar o 
+requerido por tipo diverso daquele definido na petição inicial, desde que não tenha tido a possibilidade de ampla defesa, 
+observado o parágrafo 10-C; 
+ 
+Voto divergente do Min. GM: constitucionalidade da regra. Opção legislativa válida, contemplada na margem de 
+conformação do § 4o do art. 37 da CF, reservada ao legislador ordinário.  
+ 
+ESPECIFICAÇÃO DE PROVAS 
+ 
+Art. 17, § 10-E. Proferida a decisão referida no § 10-C deste artigo, as partes serão intimadas a especificar as provas que 
+pretendem produzir. 
+ 
+● Não há necessidade de o autor especificar as provas que pretende produzir já na petição inicial. 
+● Não há necessidade de o réu especificar as provas que pretende produzir já na contestação. 
+ 
+Nulidade por indeferimento de produção de prova 
+ 
+Art. 17 (...) § 10-F. Será nula a decisão de mérito total ou parcial da ação de improbidade administrativa que: 
+ 
+II - condenar o requerido sem a produção das provas por ele tempestivamente especificadas. 
+ 
+Uma interpretação meramente literal do dispositivo pode conduzir à equivocada conclusão de que a ausência de 
+produção de prova requerida pelo réu implicaria, automaticamente, a nulidade da sentença. Tal leitura, contudo, não se 
+sustenta. 
+ 
+Isso porque ela não se harmoniza com a diretriz fundamental que rege a instrução probatória, tanto no processo civil 
+quanto no processo penal: a diretriz da relevância. A atividade instrutória não se orienta pela simples iniciativa das partes, 
+mas pela utilidade e pertinência dos meios de prova para o esclarecimento dos fatos controvertidos. 
+ 
+Nesse sentido, compete ao juiz decidir sobre as provas requeridas, podendo indeferi-las quando reputadas impertinentes, 
+irrelevantes ou protelatórias. O indeferimento fundamentado de prova, portanto, não enseja nulidade da decisão. 
+
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+ 
+Assim, a nulidade somente se configura quando a prova tiver sido tempestivamente requerida pelo réu, for efetivamente 
+relevante e estiver demonstrado o prejuízo decorrente de sua não produção. 
+ 
+CPC, Art. 370, Parágrafo único. O juiz indeferirá, em decisão fundamentada, as diligências inúteis ou meramente 
+protelatórias.  
+ 
+CPP, art. 400, § 1º. As provas serão produzidas numa só audiência, podendo o juiz indeferir as consideradas irrelevantes, 
+impertinentes ou protelatórias. 
+ 
+Conclusão: Haverá nulidade da sentença, sim, caso seja negada a produção de prova relevante, tempestivamente 
+solicitada pelo réu, e desde que demonstrado o prejuízo decorrente da sua não produção. Afinal, não se declara nulidade 
+sem prejuízo (CPC, art. 282, § 1o), tampouco se decreta a nulidade em proveito de quem lhe deu causa (CPC, art. 276). 
+ 
+ÔNUS DA PROVA 
+ 
+CPC, Art. 373. O ônus da prova incumbe: 
+ 
+I - ao autor, quanto ao fato constitutivo de seu direito; 
+ 
+II - ao réu, quanto à existência de fato impeditivo, modificativo ou extintivo do direito do autor. 
+ 
+§ 1º Nos casos previstos em lei ou diante de peculiaridades da causa relacionadas à impossibilidade ou à excessiva 
+dificuldade de cumprir o encargo nos termos do caput ou à maior facilidade de obtenção da prova do fato contrário, 
+poderá o juiz atribuir o ônus da prova de modo diverso, desde que o faça por decisão fundamentada, caso em que deverá 
+dar à parte a oportunidade de se desincumbir do ônus que lhe foi atribuído. 
+ 
+§ 2º A decisão prevista no § 1º deste artigo não pode gerar situação em que a desincumbência do encargo pela parte seja 
+impossível ou excessivamente difícil.  
+ 
+O Código de Processo Civil adotou, como regra, a teoria da distribuição estática do ônus da prova, nos termos do art. 373, 
+I e II, atribuindo ao autor a demonstração dos fatos constitutivos de seu direito e ao réu a prova dos fatos impeditivos, 
+modificativos ou extintivos. 
+ 
+No entanto, essa divisão tradicional pode ser inadequada em determinadas situações, especialmente quando há uma 
+evidente assimetria probatória entre as partes. Nesses casos, a manutenção da distribuição estática pode comprometer 
+a efetividade da tutela jurisdicional e, em última análise, o próprio acesso à justiça.  
+ 
+Diante disso, o CPC admite a flexibilização dessa regra, autorizando o magistrado, à luz das peculiaridades do caso 
+concreto, a redistribuir o ônus da prova. Assim, poderá atribuir à parte que detém melhores condições de produzir a prova 
+o encargo probatório correspondente, ainda que, em regra, tal ônus recaísse sobre a parte adversa. Trata-se da chamada 
+distribuição dinâmica do ônus da prova, prevista no artigo 373, § 1º, do CPC. 
+ 
+LIA, Art. 17 (...) § 19º. Não se aplicam na ação de improbidade administrativa: 
+ 
+
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+II - a imposição de ônus da prova ao réu, na forma dos §§ 1º e 2º do art. 373 da Lei no 13.105, de 16 de março de 2015 
+(Código de Processo Civil); 
+ 
+A LIA veda expressamente a aplicação da distribuição dinâmica do ônus da prova nas ações por ato de improbidade. Isso 
+se deve ao fato de a improbidade administrativa possuir natureza sancionadora, o que impõe a observância estrita ao 
+princípio do devido processo legal. Assim, cabe sempre ao autor o ônus de provar os fatos constitutivos da imputação, 
+não sendo possível transferir tal encargo ao réu.  
+ 
+Posso pactuar a inversão do ônus da prova, nos termos do artigo 373, § 3º, do CPC? Sim, considerando que a LIA não 
+proíbe a modificação do encargo probatório por iniciativa das partes. 
+ 
+PRERROGATIVAS NA PRODUÇÃO DA PROVA ORAL 
+ 
+Pré-Reforma: 
+ 
+Art. 17, § 12. Aplica-se aos depoimentos ou inquirições realizadas nos processos regidos por esta Lei o disposto no art. 
+221, caput e § 1o, do Código de Processo Penal. 
+ 
+Pós-reforma: revogação do art. 17, § 12 
+ 
+Conclusões: 
+1) Seguem as regras do CPC para oitiva de testemunhas (arts. 450 a 463); 
+2) Fim da prerrogativa, por certas autoridades, de optarem pela prestação de depoimento por escrito. 
+ 
+BLOCO 02 
+ 
+INTERROGATÓRIO 
+ 
+Art. 17 (...) § 18. Ao réu será assegurado o direito de ser interrogado sobre os fatos de que trata a ação, e a sua recusa ou 
+o seu silêncio não implicarão confissão.  
+ 
+Direito ao silêncio como decorrência do princípio do “nemo tenetur se detegere” (art. 1º, § 4º, da LIA) 
+ 
+É direito do réu e meio de defesa, ao contrário do interrogatório previsto no art. 139, VIII, do CPC, que é uma mera 
+faculdade do juiz e tem natureza de meio de prova. 
+ 
+Momento? Final da instrução (art. 400 do CPP) 
+ 
+Incompatibilidade lógica com o depoimento pessoal e com o interrogatório previsto no art. 139, VIII, do CPC. 
+ 
+REVELIA 
+ 
+Art. 17 (...) § 19. Não se aplicam na ação de improbidade administrativa: 
+ 
+I - a presunção de veracidade dos fatos alegados pelo autor em caso de revelia; 
+
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+ 
+Pode ser declarada a revelia do réu numa AIA? Sim, as a revelia não gera o efeito da presunção de veracidade dos fatos 
+alegados.  
+ 
+CPC, Art. 346. Os prazos contra o revel que não tenha patrono nos autos fluirão da data de publicação do ato decisório 
+no órgão oficial. 
+ 
+O dispositivo do CPC traz um segundo efeito da revelia, que é a desnecessidade de intimação do réu para os atos 
+processuais. Trata-se de hipótese de efeito da revelia que tem aplicabilidade na ação de improbidade administrativa. 
+ 
+CONVERSÃO DA AIA EM AÇÃO CIVIL PÚBLICA 
+ 
+Art. 17 (...) § 16. A qualquer momento, se o magistrado identificar a existência de ilegalidades ou de irregularidades 
+administrativas a serem sanadas sem que estejam presentes todos os requisitos para a imposição das sanções aos agentes 
+incluídos no polo passivo da demanda, poderá, em decisão motivada, converter a ação de improbidade administrativa em 
+ação civil pública, regulada pela Lei no 7.347, de 24 de julho de 1985. 
+ 
+Incidência da regra: 
+1) Juízo de certeza quanto à atipicidade da conduta ou quanto à prescrição da pretensão punitiva; e 
+2) Juízo de dúvida sobre a existência de ilegalidades ou irregularidades a serem sanadas 
+ 
+Ex.: juiz se convence de que a conduta é atípica, por falta de dolo, mas há indícios de culpa e lesão ao erário. 
+ 
+Tal regra se aplica às hipóteses de atos dolosos lesivos ao erário, em relação aos quais tenha havido a prescrição das 
+sanções?  
+ 
+Ex.: caso as sanções prescrevam no curso de uma ação de improbidade administrativa, remanescendo apenas a pretensão 
+ressarcitória, poderá o magistrado converter a demanda em ação civil pública, para que nela se apure a efetiva 
+ocorrência do dano ao erário decorrente da prática de ato doloso de improbidade administrativa. Nesse sentido: 
+ 
+AGRAVO INTERNO. RECURSO EXTRAORDINÁRIO COM AGRAVO. AÇÃO DE IMPROBIDADE PRESCRITA. RESSARCIMENTO AO 
+ERÁRIO. IMPRESCRITIBILIDADE, A DEPENDER DA DEMONSTRAÇÃO DE QUE O ATO FOI DOLOSO E CORRESPONDE A 
+IMPROBIDADE ADMINISTRATIVA. 1. Na ação de improbidade, uma vez prescritas as sanções, o ressarcimento ao erário, 
+imprescritível, depende da prova de que o ato foi doloso e configura ato de improbidade administrativa, para que se abra 
+a ampla defesa e o contraditório, a fim de evitar a responsabilidade objetiva. 2. Recurso Extraordinário provido, 
+determinando o retorno do processo à origem para que se comprove o ato de improbidade (STF, 1a Turma, Ag. Reg. no 
+RE com agravo n. 1.475.101/SP, rel. Min. Alexandre de Morais, j. 22.12.2024). 
+ 
+SENTENÇA 
+ 
+Requisitos formais: 
+ 
+Art. 17-C. A sentença proferida nos processos a que se refere esta Lei deverá, além de observar o disposto no art. 489 da 
+Lei no 13.105, de 16 de março de 2015 (Código de Processo Civil): 
+ 
+
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+Essa regra reforça a natureza civil da AIA: a sentença de mérito deverá ter relatório, fundamentação e dispositivo. 
+ 
+I - indicar de modo preciso os fundamentos que demonstram os elementos a que se referem os arts. 9o, 10 e 11 desta 
+Lei, que não podem ser presumidos; 
+ 
+O objetivo do requisito previsto no inciso I é evitar sentenças genéricas, que condenem o réu sem a devida 
+fundamentação, sem a análise precisa dos fatos e sem o adequado enquadramento típico da conduta. 
+ 
+II - considerar as consequências práticas da decisão, sempre que decidir com base em valores jurídicos abstratos; 
+ 
+Reprodução da regra prevista no art. 20 da LINDB (pragmatismo jurídico) 
+ 
+III - considerar os obstáculos e as dificuldades reais do gestor e as exigências das políticas públicas a seu cargo, sem 
+prejuízo dos direitos dos administrados e das circunstâncias práticas que houverem imposto, limitado ou condicionado a 
+ação do agente; 
+ 
+Incorporou a diretriz fixada no art. 22 da LINDB 
+ 
+Os incisos II e III reforçam a possibilidade de se cumular outros pedidos na AIA 
+ 
+ATIVIDADE JURISDICIONAL DESENVOLVIDA NA SENTENÇA 
+ 
+ 
+ 
+Critérios para a aplicação das sanções 
+ 
+Art. 17-C. A sentença proferida nos processos a que se refere esta Lei deverá, além de observar o disposto no art. 489 da 
+Lei no 13.105, de 16 de março de 2015 (Código de Processo Civil): (...) 
+ 
+IV - considerar, para a aplicação das sanções, de forma isolada ou cumulativa: 
+ 
+a) os princípios da proporcionalidade e da razoabilidade; 
+ 
+b) a natureza, a gravidade e o impacto da infração cometida; 
+ 
+c) a extensão do dano causado; 
+ 
+d) o proveito patrimonial obtido pelo agente; 
+ 
+e) as circunstâncias agravantes ou atenuantes; 
+ 
+
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+f) a atuação do agente em minorar os prejuízos e as consequências advindas de sua conduta omissiva ou comissiva; 
+ 
+g) os antecedentes do agente; 
+ 
+MITIGAÇÃO AO PRINCÍPIO DA INDEPENDÊNCIA ENTRE AS INSTÂNCIAS 
+ 
+Há independência entre a instância penal e a instância de improbidade administrativa, reconhecida na própria 
+Constituição Federal. Contudo, essa independência não é absoluta, uma vez que não se pode ignorar que um mesmo fato 
+pode atrair, simultaneamente, mais de uma esfera de responsabilização. 
+ 
+Para que se preserve a racionalidade sistêmica, essa independência não pode ser compreendida de forma absoluta, sob 
+pena de se admitir uma reação estatal desproporcional. Nesse contexto, a LIA estabelece mecanismos de coordenação 
+entre as instâncias, vejamos:  
+ 
+Art. 17-C (...) V - considerar na aplicação das sanções a dosimetria das sanções relativas ao mesmo fato já aplicadas ao 
+agente. 
+ 
+Inspiração: LINDB, art. 22, § 3º. As sanções aplicadas ao agente serão levadas em conta na dosimetria das demais sanções 
+de mesma natureza e relativas ao mesmo fato. 
+ 
+Condição: natureza definitiva da decisão prolatada na outra instância de responsabilização. 
+ 
+Em sentido semelhante: 
+ 
+Art. 21 (...) § 5º Sanções eventualmente aplicadas em outras esferas deverão ser compensadas com as sanções aplicadas 
+nos termos desta Lei. 
+ 
+Se a pena aplicada em outra instância tem a mesma natureza jurídica – o juiz deverá fazer a compensação.  
+ 
+Se não há pena com a mesma natureza jurídica – o juiz deverá fazer a consideração. 
+ 
+BLOCO 03 
+ 
+Vinculação entre as diferentes instâncias de responsabilização 
+ 
+Art. 21 (...) § 3º As sentenças civis e penais produzirão efeitos em relação à ação de improbidade quando concluírem pela 
+inexistência da conduta ou pela negativa da autoria.       (Incluído pela Lei nº 14.230, de 2021) 
+ 
+§ 4º A absolvição criminal em ação que discuta os mesmos fatos, confirmada por decisão colegiada, impede o trâmite da 
+ação da qual trata esta Lei, havendo comunicação com todos os fundamentos de absolvição previstos no art. 386 do 
+Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal).        
+ 
+A absolvição criminal não impede o reconhecimento da responsabilidade civil, salvo quando reconhecida a inexistência 
+do fato ou a negativa de autoria (artigos 66 e 67 do CPP.; art. 935 do CC). 
+ 
+
+ 
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+Princípio geral no qual se assenta o ordenamento nacional é o da independência das instâncias, civil e criminal, com 
+algumas ressalvas. Estas demandam justificativa racional e lógica. O sistema, como posto, tem equilíbrio. 
+ 
+A reforma promovida na LIA subverte, indevidamente, tal orientação. Prevê que a absolvição criminal "confirmada por 
+decisão colegiada” - sem qualquer restrição, inclusive por insuficiência de provas, atipicidade do fato, excludente de 
+ilicitude, e antes do trânsito em julgado - impede o trâmite da ação de improbidade; 
+ 
+A solução correta (para respeito à garantia da ação, ao devido processo legal, ao juiz natural e para o equilíbrio sistêmico) 
+seria reservar ao juiz, quando da sentença, a análise da influência do julgado penal sobre a ação de improbidade, 
+mantendo-se os parâmetros hoje existentes (independência das instâncias, com as ressalvas antes mencionadas). 
+ 
+Regra flagrantemente inconstitucional, por violar os princípios da independência entre as instâncias, do juiz natural, do 
+livre convencimento motivado e da inafastabilidade da jurisdição. 
+ 
+STF - ADI 7.236/DF (CONAMP) 
+ 
+Voto do relator AM: declarar a parcial inconstitucionalidade com interpretação conforme do art. 21, § 4º, da referida Lei, 
+no sentido de que a absolvição criminal, em ação que discuta os mesmos fatos, confirmada por decisão colegiada, 
+somente impede o trâmite da ação de improbidade administrativa nas hipóteses dos arts. 65 (sentença penal que 
+reconhecer ter sido o ato praticado em estado de necessidade, em legítima defesa, em estrito cumprimento de dever 
+legal ou no exercício regular de direito); 386, I (estar provada a inexistência do fato); e 386, IV (estar provado que o réu 
+não concorreu para a infração penal), todos do Código de Processo Penal; 
+ 
+Voto divergente do Min. GM: Artigo 21, parágrafo 4º. Inconstitucionalidade parcial, para excluir apenas a hipótese 
+prevista no inciso III do art. 386 do CPP (não constituir o fato infração penal).  Todas as demais hipóteses de absolvição 
+criminal se comunicam. 
+ 
+UNIFICAÇÃO DAS SANÇÕES 
+ 
+Pode acontecer que um mesmo agente público seja processado mais de uma vez pela prática de mais de um ato de 
+improbidade administrativa. Quando ele é condenado nessas ações diferentes, cada ação dessa terá uma sentença a ser 
+cumprida, nesse cenário é que foi criada a unificação das sanções.  
+ 
+A unificação das sanções se dá em duas situações:  
+● Quando há continuidade de ato de improbidade  
+● Quando há concurso material de atos de improbidade 
+ 
+Art. 18-A. A requerimento do réu, na fase de cumprimento da sentença, o juiz unificará eventuais sanções aplicadas com 
+outras já impostas em outros processos, tendo em vista a eventual continuidade de ilícito ou a prática de diversas 
+ilicitudes, observado o seguinte: 
+ 
+I - no caso de continuidade de ilícito, o juiz promoverá a maior sanção aplicada, aumentada de 1/3 (um terço), ou a soma 
+das penas, o que for mais benéfico ao réu; 
+ 
+II - no caso de prática de novos atos ilícitos pelo mesmo sujeito, o juiz somará as sanções. 
+
+ 
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+ 
+Parágrafo único. As sanções de suspensão de direitos políticos e de proibição de contratar ou de receber incentivos fiscais 
+ou creditícios do poder público observarão o limite máximo de 20 (vinte) anos. 
+ 
+Continuidade de ilícito: ocorre quando duas ou mais condutas, em razão das condições de tempo, lugar e modo de 
+execução, podem ser consideradas uma continuação da outra. 
+ 
+REMESSA NECESSÁRIA 
+ 
+Antes da reforma da Lei de Improbidade Administrativa, não havia, no texto legal, regra expressa acerca do reexame 
+necessário nas hipóteses de improcedência ou de extinção do processo sem resolução do mérito. Diante dessa lacuna 
+normativa, a jurisprudência do Superior Tribunal de Justiça passou a admitir a aplicação da disciplina da ação popular, que 
+prevê o reexame necessário. Assim, consolidou-se o entendimento de que tais decisões, nas ações de improbidade, 
+estavam sujeitas ao reexame necessário. 
+ 
+Com a reforma da LIA, contudo, o legislador passou a disciplinar expressamente a matéria, estabelecendo que não se 
+aplica o reexame necessário às ações de improbidade administrativa, afastando, portanto, a orientação jurisprudencial 
+anteriormente consolidada. 
+ 
+Art. 17 (...) § 19. Não se aplicam na ação de improbidade administrativa: 
+ 
+IV - o reexame obrigatório da sentença de improcedência ou de extinção sem resolução de mérito. 
+ 
+Antes da reforma: EREsp n. 1120667, 1a Seção, j. 24.05.2017(informativo 607) 
+ 
+Sentença prolatada antes das alterações trazidas pela Lei 14.230/2021? 
+ 
+CPC, Art. 14. A norma processual não retroagirá e será aplicável imediatamente aos processos em curso, respeitados os 
+atos processuais praticados e as situações jurídicas consolidadas sob a vigência da norma revogada. 
+ 
+“A vedação ao reexame necessário da sentença de improcedência ou de extinção do processo sem resolução do mérito, 
+prevista pelos art. 17, § 19, IV, c/c o art. 17-C, § 3º, da Lei de Improbidade Administrativa, com redação dada pela Lei n. 
+14.230/2021, não se aplica aos processos em curso, quando a sentença for anterior à vigência da Lei n. 14.230/2021” 
+(REsp 2.117.355-MG, rel. Min. Teodoro Silva Santos, Primeira Seção, por unanimidade, j. 11.6.2025. (Tema 1284). 
+ 
+CABIMENTO DE AGRAVO DE INSTRUMENTO  
+ 
+Art. 17. (...) § 21. Das decisões interlocutórias caberá agravo de instrumento, inclusive da decisão que rejeitar questões 
+preliminares suscitadas pelo réu em sua contestação. 
+ 
+Neste particular, a reforma encampou a jurisprudência do STJ: 
+ 
+REsp 1.925.492-RJ, Rel. Min. Herman Benjamin, Segunda Turma, por unanimidade, julgado em 04/05/2021. RAMO DO 
+DIREITO DIREITO ADMINISTRATIVO, DIREITO PROCESSUAL CIVIL TEMA Improbidade administrativa. Decisão interlocutória 
+
+ 
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+que indefere pedido de depoimento pessoal. Agravo de instrumento. Cabimento. Prevalência de previsão contida na Lei 
+da Ação Popular sobre o artigo 1.015 do CPC/2015. Microssistema de tutela coletiva (Informativo n. 695). 
+LAP, art. 19 (...) § 1º. Das decisões interlocutórias cabe agravo de instrumento.  
+ 
+ACORDO DE NÃO PERSECUÇÃO CÍVEL 
+ 
+Estágios da autocomposição no domínio da LIA: 
+ 
+ 
+ 
+DIRETRIZES PARA A CELEBRAÇÃO DO ANPC 
+ 
+I. 
+A LIA integra o Microssistema de Tutela Coletiva – essa diretriz deve orientar a celebração do ANPC  
+II. 
+A LIA adotou um modelo de “Acordo Pleno” – significa que o acordo deve ser customizado de acordo com as 
+circunstâncias do caso concreto.  
+III. 
+O ANPC deve atender às finalidades da LIA – punir o infrator aplicando a ele medidas punitivas e recompor o 
+patrimônio público lesados 
+IV. 
+A atuação do MP na autocomposição deve ser resolutiva – produção de resultados concretos  
+ 
+Falta de resolutividade da atuação do MP no modelo de tutela por adjudicação judicial – CNJ (2015) 
+ 
+Pesquisa CNJ - Universidade Itaúna: 
+ 
+Baixa eficiência das ações de improbidade administrativa, especialmente em seu viés ressarcitório. 
+ 
+O ressarcimento dos danos causados, ou seja, de natureza patrimonial e de forma total, foi observado em 4,00% e o de 
+natureza parcial ocorreu em 6,40% dos processos. 
+ 
+NATUREZA JURÍDICA DO ANPC 
+ 
+Trata-se de um negócio jurídico, na medida em que depende da clara e livre manifestação de vontade das partes. Embora 
+os efeitos mais importantes deste negócio jurídico estejam previstos na lei, a declaração de vontade, ínsita ao acordo de 
+não persecução cível, tornará específica a forma de incidência da norma no caso concreto, vinculando os pactuantes aos 
+efeitos expressos no ajuste; 
+ 
+
+ 
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+⮚ Existe um direito subjetivo ao acordo? Não!  
+ 
+STJ, AgInt no RE nos EDcl no AgInt no AGRAVO EM RECURSO ESPECIAL No 1.341.323 – RS, j. 05.05.2020). 
+ 
+⮚ Pode ser imposto ao agente ímprobo? Não! 
+ 
+O ANPC pode assumir os contornos tanto de um acordo de pura reprimenda, no qual o investigado/réu aceita a aplicação 
+imediata das penas propostas pelo legitimado, independentemente de qualquer colaboração concreta com as 
+investigações, como de um acordo de colaboração, em que o agente infrator precisa cooperar com o Estado para receber 
+algum tipo de benefício. 
+ 
+REQUISITOS ESPECÍFICOS DO ANPC 
+ 
+▪ 
+Requisitos genéricos (art. 104 do CC) 
+▪ 
+Requisitos específicos (art. 17-B da LIA) 
+ 
+1. Reparação integral do dano e reversão da vantagem indevida obtida (art. 17-B, I e II): requisito de validade 
+ 
+Piso mínimo ressarcitório 
+ 
+BLOCO 04 
+ 
+Para fins de cálculo do valor do dano, incidem correção monetária e juros de mora? Qual é o termo de início? Como regra, 
+incidem correção monetária e juros de mora. 
+ 
+Valores devidos pelo agente ímprobo   natureza jurídica civil: 
+ 
+CC, Art. 398. Nas obrigações provenientes de ato ilícito, considera-se o devedor em mora, desde que o praticou. 
+ 
+STJ, súmula 54: Os juros moratórios fluem a partir do evento danoso, em caso de responsabilidade extracontratual. 
+ 
+STJ, súmula 43: Incide correção monetária sobre dívida por ato ilícito a partir da data do efetivo prejuízo.  
+ 
+É possível flexibilizar a incidência dos juros legais?  
+ 
+Resolução CNMP 306/2025, art. 6º, VII – quantificação e extensão do dano causado e dos valores acrescidos ilicitamente, 
+quando presentes, atualizados monetariamente e acrescidos de juros legais a partir da prática do ilícito, permitindo-se, 
+entretanto, a depender da situação concreta e da devida justificação, a flexibilização destes últimos, como forma de 
+preservar a atuação resolutiva do Ministério Público; 
+ 
+§ 4º No que se refere à reparação do dano, é vedada composição que importe concessão sobre o montante apurado, 
+admitindo-se apenas a divisão de responsabilidades entre investigados diversos e disposições sobre a forma, prazo e 
+modo de cumprimento da obrigação, bem como convenção sobre juros. 
+ 
+2. Oitiva do ente lesado (art. 17, § 1o, I): requisito de validade 
+
+ 
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+ 
+Nos acordos celebrados pelo MP, a oitiva do ente lesado é obrigatória, independentemente do momento da celebração 
+do ajuste. 
+ 
+A manifestação do ente lesado, embora obrigatória, não vincula a atuação do Ministério Público 
+ 
+Se houver concordância quanto à solução proposta no ANPC, nada impede que o Ministério Público celebre o negócio 
+jurídico em conjunto com a entidade lesada, hipótese em que restará dispensada a providência prevista no art. 17, § 1o, 
+I, da LIA. 
+ 
+Qual é o momento ideal para a oitiva do ente lesado? 
+ 
+Res. CNMP n. 306/2025 
+ 
+Art. 9º (...) § 1º Quando o acordo for celebrado na fase extrajudicial, a oitiva do ente lesado deverá ser realizada 
+preferencialmente antes do controle da avença pelo órgão de revisão ministerial, previsto no artigo 17-B, § 1o, inciso II, 
+da Lei 8.429/1992. 
+ 
+Não haverá nenhuma ilegalidade, contudo, se a oitiva do ente lesado ocorrer depois da aprovação do ANPC pelo órgão 
+de revisão ministerial, desde que anterior à homologação judicial do acordo. 
+ 
+Atenção: Uma vez restabelecida a legitimidade do ente lesado para a propositura de AIA e para a celebração de ANPC 
+(STF, ADIs 7.042 e 7.043), por uma questão de coerência sistêmica, torna-se imperativa a prévia oitiva do Ministério 
+Público nos processos de homologação judicial dos acordos celebrados pela administração pública antes ou após o 
+ajuizamento da ação, na condição de fiscal da ordem jurídica, aplicando-se, por analogia, o disposto no § 1.o do art. 5.o 
+da LACP. 
+ 
+3. Aprovação do órgão de revisão ministerial em caso de ANPC extrajudicial (art. 17, § 1o, II): requisito de eficácia 
+ 
+Conforme estabelecido no artigo 14 da Resolução CNMP n. 306/2025, o CSMP ou a CCR, ao fazer a análise do acordo de 
+não persecução civil, poderá: 
+ 
+a) aprovar o acordo, quando entender que as condições pactuadas protegem de maneira suficiente o patrimônio 
+público e a moralidade administrativa (art. 14, I, Res. CNMP 306/2025); 
+ 
+b) devolver os autos ao membro do Ministério Público que celebrou o acordo, quando houver discordância apenas 
+em relação aos termos da avença, indicando os pontos que devem ser ajustados, para que seja reformulada a 
+proposta, colhendo-se, na sequência, a concordância do celebrante e seu defensor (art. 14, II, Res. CNMP 
+306/2025); 
+ 
+c) converter o julgamento em diligência para a realização de atos imprescindíveis à sua decisão, especificando-os e 
+remetendo os autos ao membro do Ministério Público que celebrou o acordo (v.g. melhor apuração da extensão 
+do dano ao erário); 
+ 
+
+ 
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+d) reprovar o acordo, indicando os fundamentos de fato e de direito de sua decisão, deliberando pelo 
+prosseguimento das investigações ou pelo ajuizamento da ação de improbidade administrativa ou de outra ação 
+cabível, remetendo os autos ao membro do Ministério Público que celebrou o acordo, e, no caso de recusa 
+fundamentada, ao órgão competente para designar o outro membro que irá atuar. 
+ 
+Na hipótese referida no item “b”, acaso o membro do Ministério Público que celebrou o acordo não concorde, de forma 
+fundamentada, com os ajustes propostos pelo órgão de revisão, este adotará as providências relativas à designação de 
+outro membro do Ministério Público para atuação (art. 14, §1o). 
+ 
+Por outro lado, se o investigado discordar dos ajustes propostos pelo Ministério Público, o órgão de revisão poderá 
+reprovar o acordo, deliberando pelo prosseguimento das investigações ou pelo ajuizamento da ação de improbidade 
+administrativa (art. 14, § 2º). 
+ 
+Note-se que esse controle pelo órgão de revisão ministerial só se aplica aos acordos celebrados extrajudicialmente. Os 
+acordos celebrados pelo MP no curso da ação de improbidade administrativa se sujeitam, exclusivamente, ao crivo 
+judicial. 
+ 
+4. Homologação judicial do acordo (art. 17-B, § 1o, III) 
+ 
+Cuida-se de condição de eficácia do negócio jurídico, sem a qual o acordo em tema de improbidade não tem capacidade 
+de gerar os efeitos desejados pelas partes celebrantes. 
+ 
+No modelo implementado pela Lei 14.230/2021, existem duas maneiras de se obter um título executivo judicial a partir 
+de um acordo de não persecução cível: 
+ 
+● A primeira é requerer em juízo a homologação de uma autocomposição extrajudicial, o que se fará por intermédio 
+de procedimento de jurisdição voluntária, nos termos do art. 725, VIII, do CPC. O pedido de homologação deverá 
+ser apresentado por ambas as partes, perante o juízo que seria competente para o processo e julgamento da AIA 
+(art. 17, § 4o, da LIA); 
+ 
+● A segunda é celebrar o acordo no curso de uma ação de improbidade, hipótese em que o pedido de homologação 
+da avença será feito por petição conjunta das partes nos próprios autos. 
+ 
+5. Constatação, no caso concreto, de que a resolução consensual é mais vantajosa ao interesse público 
+ 
+LIA, Art. 17-B (...) § 2o Em qualquer caso, a celebração do acordo a que se refere o caput deste artigo considerará a 
+personalidade do agente, a natureza, as circunstâncias, a gravidade e a repercussão social do ato de improbidade, bem 
+como as vantagens, para o interesse público, da rápida solução do caso. 
+ 
+No caso concreto, como aferir se a solução negociada atende ao interesse público? 
+ 
+1) Diretrizes básicas: adequada, justa e razoável (juízes EUA - aprovação e revisão dos acordos coletivos nas Class 
+Actions) – Legitimidade ao acordo 
+ 
+
+ 
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+2) Testes de fatores: orientações dos Tribunais americanos com base em diretrizes da Suprema Corte, que orientam 
+os juízes de primeiro grau na revisão e aprovação de acordos nas Class Actions. 
+ 
+O CNMP já adota os testes de fatores para avaliar a resolutividade dos membros e das unidades do MP. Basta conferir, 
+nesse sentido, as diretrizes orientativas constantes no artigo 13, § 2o, da Recomendação de caráter Geral CNMP-CN n. 
+02, de 21 de julho de 2018, que dispõe sobre parâmetros para a avaliação da resolutividade e da qualidade da atuação 
+dos Membros e das Unidades do Ministério Público pelas Corregedorias-Gerais e estabelece outras diretrizes. 
+ 
+Resolução CNMP 306/2025 também adota testes de fatores: 
+ 
+Art. 2º. O acordo de não persecução civil poderá ser celebrado a qualquer tempo, desde que proporcione suficiente 
+proteção do patrimônio público e da moralidade administrativa, mediante avaliação das peculiaridades do caso concreto 
+que indiquem ser mais vantajoso ao interesse público do que o ajuizamento da ação de improbidade administrativa ou o 
+seu prosseguimento, levando-se em consideração, dentre outros fatores: 
+ 
+I – a complexidade, o custo e a provável duração do processo; 
+ 
+II – a adequação das medidas preventivas, ressarcitórias e punitivas contempladas, racionalmente relacionadas com a 
+gravidade do fato, o proveito patrimonial obtido pelo agente, a extensão do dano, a personalidade do infrator e a 
+repercussão social do ilícito; 
+ 
+III – os prognósticos sobre prováveis efeitos fáticos e jurídicos, a curto, médio e longo prazos; 
+ 
+IV – a colaboração do agente infrator com a solução negociada e sua capacidade para o cumprimento do que for acordado; 
+ 
+V – a adoção de medidas para garantir a ausência, na proposta de acordo, de colusão ou de qualquer espécie de fraude; 
+ 
+VI – o prognóstico do resultado útil das medidas judiciais e extrajudiciais cabíveis, com a comparação entre o acordo 
+proposto e o provável resultado de um julgamento judicial sobre o mérito da demanda, com ênfase na responsabilidade 
+e nos danos 
+ 
+6. Aplicação de uma ou mais sanções  
+ 
+● perda da função pública;  
+● suspensão dos direitos políticos; 
+● multa civil; e 
+● proibição de contratar com o poder público ou receber benefícios ou incentivos fiscais ou creditícios, direta ou 
+indiretamente, ainda que por intermédio de pessoa jurídica da qual seja sócio majoritário. 
+ 
+Piso mínimo punitivo. 
+ 
+É possível celebrar ANPC sem sanção?  
+ 
+Necessidade de interpretação lógico-sistemática da LIA, sob o influxo do mandamento constitucional de punição dos atos 
+de improbidade (art. 37, § 4º)  
+
+ 
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+ 
+Problematizando: a questão envolvendo o artigo 11. 
+ 
+ O artigo 1º, § 4º e o artigo 17-D, ambos inseridos na LIA pela Lei 14.230/2021, conferiram à ação de improbidade 
+administrativa, apesar de civil, natureza predominantemente punitiva, pese a admissão do pedido de reparação de danos. 
+A necessidade de o acordo contemplar ao menos uma das medidas genuinamente punitivas previstas no artigo 12, 
+portanto, decorre do fato de a LIA refletir nítido caráter punitivo-repressivo. 
+ 
+CNMP: essa possibilidade de conceder ao agente colaborador a isenção de pena no ANPC é corroborada pelos artigos 3º, 
+caput, e 6º, IX, ambos da Resolução CNMP n. 306/2025, que estabelecem que o acordo poderá contemplar a aplicação 
+de uma ou mais sanções previstas na Lei 8.429/1992, quando necessário para a reprovação e prevenção do ilícito.  
+ 
+Nesse particular, é oportuno destacar que essa “faculdade” conferida pela Resolução CNMP n. 306/2025 ao membro do 
+Ministério Público para pactuar ou não sanções no ANPC só alcança as avenças nas quais o celebrante colaborar 
+efetivamente com a investigação e o processo.  
+ 
+No demais casos, em que o acordo é celebrado sem essa colaboração do infrator, a pactuação de pelo menos uma pena 
+será sempre necessária à reprovação e prevenção do ilícito, por imperativo constitucional (art. 37, §4º, da CF), ainda que 
+o ato de improbidade administrativa seja considerado de menor gravidade.  
+Esse entendimento é reforçado pela regra inserida pela Lei 14.230/2021 no § 5º do art. 12 da LIA, que assim dispõe:  
+ 
+Art. 12 (...) § 5º No caso de atos de menor ofensa aos bens jurídicos tutelados por esta Lei, a sanção limitar-se-á à aplicação 
+de multa, sem prejuízo do ressarcimento do dano e da perda dos valores obtidos, quando for o caso, nos termos 
+do caput deste artigo.  
+ 
+Conclusão : a celebração do ANPC deve contemplar tanto o integral ressarcimento do dano e a reversão ao ente lesado 
+dos benefícios ilícitos havidos pelo infrator (piso mínimo ressarcitório), quando presentes, como a sujeição do celebrante 
+às sanções previstas na Lei n. 8.429/1992 (piso mínimo punitivo), que podem ser aplicadas isolada ou cumulativamente, 
+observados os parâmetros e critérios fixados no art. 12, nos incisos IV, V e VI do artigo 17-C, ambos da LIA, e no artigo 2º 
+da Resolução CNMP n. 306/2025, ressalvada a possibilidade excepcional de isenção de pena na hipótese em que o infrator 
+colaborar efetivamente com as investigações e o processo. 
+ 
+Normativas internas dos MPs: 
+  
+● Resolução 12/2024- CPJ – MPPA: art. 90, XI: admite a redução ou a isenção de penas, na hipótese de acordo de 
+colaboração.  
+● Resolução do MPMA: idem (art. 3º, § 3º). 
+● Resolução CPJ 1190/2020 (MPSP): idem. 
+ 
+Também pensamos assim: aplicação analógica da regra prevista no art. 4º da Lei 12.850/2013 
+ 
+BLOCO 05 
+ 
+SANÇÕES APLICÁVEIS NO ANPC 
+ 
+
+ 
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+a) perda dos bens ou valores acrescidos ilicitamente ao patrimônio;  
+b) ressarcimento integral do dano;  
+c) perda da função pública;  
+d) suspensão dos direitos políticos; 
+e) multa civil; e 
+f) proibição de contratar com o poder público ou receber benefícios ou incentivos fiscais ou creditícios, direta ou 
+indiretamente, ainda que por intermédio de pessoa jurídica da qual seja sócio majoritário. 
+ 
+Outras questões relativas às sanções 
+ 
+Para os atos ofensivos aos princípios da administração pública (art. 11), podem ser pactuadas as sanções de perda da 
+função pública e suspensão dos direitos políticos? Essas sanções não estão previstas no rol do art. 12, inciso III, razão pela 
+qual, em princípio, não se aplicam à modalidade do art. 11 da LIA. Contudo, no âmbito da tutela por autocomposição, 
+admite-se que o Ministério Público preveja tais sanções, desde que haja proporcionalidade e pertinência em relação à 
+conduta praticada. 
+ 
+Posso pactuar multa civil em valor abaixo do previsto no artigo 12 da LIA? A lei prevê a multa civil para as modalidades 
+dos arts. 9º, 10 e 11. Em regra, não é possível a fixação da multa em patamar inferior ao mínimo legal, devendo ser 
+observados os limites estabelecidos. Todavia, admite-se uma hipótese excepcional: o acordo de colaboração, em que se 
+autoriza a flexibilização desses parâmetros. 
+ 
+Posso alterar ou excluir sanções depois do trânsito em julgado da sentença condenatória? Sim, em tese é possível. Isso 
+somente será possível se restar demonstrado interesse público.  
+ 
+Em relação à pena de multa, também incidem correção monetária e juros de mora?  
+ 
+STJ/Tema Repetitivo 1128:  “Na multa civil prevista na Lei 8.429/1992, a correção monetária e os juros de mora devem 
+incidir a partir da data do ato ímprobo, nos termos das Súmulas 43 e 54/STJ” (REsp 1942196-PR, Primeira Seção, rel. Min. 
+Afrânio Vilela, j. 18.03.2025). 
+ 
+Pode o ANPC flexibilizar os juros de mora na multa? Sim. Não é possível flexibilizar a correção monetária, pois esta possui 
+natureza de recomposição do valor da moeda. Já os juros de mora podem ser flexibilizados, uma vez que possuem 
+natureza sancionatória, destinando-se a penalizar o devedor pelo atraso no cumprimento da obrigação. 
+ 
+OUTRAS OBRIGAÇÕES QUE PODEM SER PACTUADAS (cláusulas diferenciadas)  
+ 
+Art. 17-B (...) § 6º O acordo a que se refere o caput deste artigo poderá contemplar a adoção de mecanismos e 
+procedimentos internos de integridade, de auditoria e de incentivo à denúncia de irregularidades e a aplicação efetiva de 
+códigos de ética e de conduta no âmbito da pessoa jurídica, se for o caso, bem como de outras medidas em favor do 
+interesse público e de boas práticas administrativas.       
+ 
+● Inabilitação para o exercício de qualquer função pública por um determinado período de tempo. 
+● Reparação de danos morais coletivos e sociais. 
+● Doação de valores a entidade de interesse público ou social (REsp 1.921.272-SP, j. 17.11.2021 – biblioteca da 
+USP). 
+
+ 
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+● Convenções processuais.  
+ 
+REVISÃO DA DECISÃO DO PROMOTOR NATURAL DE NÃO CELEBRAR O ANPC 
+ 
+RESOLUÇÃO CNMP 306/2025 
+ 
+Art. 4º Poderá o membro do Ministério Público, mediante motivação idônea, recusar-se a oferecer proposta de acordo 
+de não persecução civil, ou ainda, rejeitar proposta de acordo apresentada pelo investigado ou demandado, quando 
+constatar, no caso concreto, que o ajuizamento da ação de improbidade administrativa ou o seu prosseguimento é mais 
+conveniente ao interesse público. 
+ 
+§ 1º Nas hipóteses de recusa de oferecimento de proposta de acordo de não persecução civil ou de discordância com as 
+condições exigidas pelo Ministério Público é cabível pedido de revisão ao órgão competente do Ministério Público, no 
+prazo de 10 (dez) dias contados da ciência pelo interessado.  
+ 
+§ 2º Não havendo reconsideração da decisão de recusa ou ajustes nas condições pelo membro oficiante, o pedido de 
+revisão deve ser submetido à instância superior em 3 (três) dias.  
+ 
+§ 3º O pedido de revisão previsto nos parágrafos anteriores não tem efeito suspensivo, podendo o Ministério Público 
+seguir nas apurações ou na proposição de demandas judiciais cabíveis. 
+ 
+Qual é a autoridade competente?  
+Quais são os limites desse controle?  
+ 
+Sugestão de leitura: https://www.conjur.com.br/2025-fev-25/resolucao-cnmp-306-2025-os-limites-do-controle-da-
+decisao-do-promotor-natural-de-nao-celebrar-o-anpc/ 
+ 
+Nesse sentido: Resoluções do MPMA e MPMS. 
+ 
+LEGITIMIDADE PARA O ACORDO 
+ 
+Art. 17-B. O Ministério Público poderá, conforme as circunstâncias do caso concreto, celebrar acordo de não persecução 
+civil, desde que dele advenham, ao menos, os seguintes resultados: 
+ 
+Pessoa jurídica interessada? Sim.  
+ 
+STF - ADIs 7042 e 7043-MC/DF: CONCEDEU INTERPRETAÇÃO CONFORME A CONSTITUIÇÃO FEDERAL ao caput e §§ 6o-A, 
+10-C e 14, do artigo 17 da Lei no 8.429/92, com a redação dada pela Lei no 14.230/2021, no sentido da EXISTÊNCIA DE 
+LEGITIMIDADE ATIVA CONCORRENTE ENTRE O MINISTÉRIO PÚBLICO E AS PESSOAS JURÍDICAS INTERESSADAS PARA A 
+PROPOSITURA DA AÇÃO POR ATO DE IMPROBIDADE ADMINISTRATIVA E CELEBRAÇÃO DE ANPC. 
+ 
+MOMENTO PARA A CELEBRAÇÃO DO ANPC 
+ 
+Art. 17 (...) § 4o O acordo a que se refere o caput deste artigo poderá ser celebrado no curso da investigação de apuração 
+do ilícito, no curso da ação de improbidade ou no momento da execução da sentença condenatória. 
+
+ 
+ 
+ 
+20 
+www.g7juridico.com.br 
+ 
+ 
+A marcha processual não é impedido ao acordo, mas é critério para a aplicação das sanções 
+ 
+DEFESA TÉCNICA 
+ 
+Art. 17-B (...) § 5o As negociações para a celebração do acordo a que se refere o caput deste artigo ocorrerão entre o 
+Ministério Público, de um lado, e, de outro, o investigado ou demandado e o seu defensor. 
+ 
+É obrigatória a participação de defensor.  
+ 
+DESCUMPRIMENTO DO ACORDO 
+ 
+Art. 17-B (...) § 7o Em caso de descumprimento do acordo a que se refere o caput deste artigo, o investigado ou o 
+demandado ficará impedido de celebrar novo acordo pelo prazo de 5 (cinco) anos, contado do conhecimento pelo 
+Ministério Público do efetivo descumprimento. 

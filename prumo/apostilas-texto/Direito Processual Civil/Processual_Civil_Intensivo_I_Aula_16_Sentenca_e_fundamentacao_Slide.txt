@@ -1,0 +1,224 @@
+DIREITO PROCESSUAL CIVIL – FERNANDO GAJARDONI
+Aula 16
+
+Aula: Sentença e fundamentação
+
+www.g7juridico.com.br
+1.Conceito de sentença (importância para aferição da recorribilidade)
+ 
+a) efeitos
+ 
+b) conteúdo
+ 
+c) conteúdo/efeitos (203, § 1º, CPC)
+2.Classificação das sentença
+ 
+a) quanto ao prolator (204 CPC) (conteúdo dos acórdãos? – art. 1.008)
+ 
+b) quanto aos efeitos 
+ 
+c) quanto ao conteúdo (485 e 487)
+
+www.g7juridico.com.br
+SENTENÇAS QUANTO AOS EFEITOS
+Objetivo
+Meramente declaratória
+(art. 19 do CPC)
+Declarar a existência, inexistência ou modo de 
+ser de um relação jurídica
+(Des) Constitutiva
+Criar, modificar ou extinguir relação jurídica
+Condenatória
+Reconhecer e impor o cumprimento de 
+obrigação (prestação: fazer, não fazer, dar ou 
+pagar quantia)
+Executiva (lato sensu)
+Condenatória, porém com cumprimento 
+oficioso
+Mandamental
+Condenatória, porém com cumprimento 
+oficioso e por ordem judicial (desobediência)
+
+www.g7juridico.com.br
+3. Elementos da sentença (489 CPC)
+4. Fundamentação das sentenças/votos (funções: 1 endo e 2 extra)
+ 
+a) decisão não fundamentada (489, § 1º, CPC) (decisão sucinta - 10 ENFAM)
+i.
+paráfrase/reprodução (per relationem: STJ, HC 216.659; STF HC 150.872-SP) (Tema 1306/STJ)
+ii.
+conceitos jurídicos indeterminados
+iii.
+decisões padronizadas para casos diferentes (pode para casos iguais)
+iv.
+enfrentamentos dos argumentos capazes de infirmar a decisão tomada (o que era para ser na 
+doutrina (o que é na juris) (de todo modo: bom temperamento enunciados 12 e 13 ENFAM)
+v.
+adequação fática do precedente
+vi.
+inaplicação do precedente qualificado (só 927 - enunciado 11 ENFAM – julgados simples: STJ 
+AResp 1267283/MG) SEM distinção ou superação
+ 
+b) ônus argumentativo das partes (Exs. art. 932, III,  1021, § 1º, CPC, etc)
+
+www.g7juridico.com.br
+DIREITO PROCESSUAL CIVIL. HIPÓTESE DE NÃO CABIMENTO DE EMBARGOS DE 
+DECLARAÇÃO. Mesmo após a vigência do CPC/2015, não cabem embargos de declaração 
+contra decisão que não se pronuncie tão somente sobre argumento incapaz de 
+infirmar a conclusão adotada. Os embargos de declaração, conforme dispõe o art. 1.022 do 
+CPC/2015, destinam-se a suprir omissão, afastar obscuridade ou eliminar contradição 
+existente no julgado. O julgador não está obrigado a responder a todas as questões 
+suscitadas pelas partes, quando já tenha encontrado motivo suficiente para 
+proferir a decisão. A prescrição trazida pelo inciso IV do § 1º do art. 489 do CPC/2015 ["§ 
+1º Não se considera fundamentada qualquer decisão judicial, seja ela interlocutória, 
+sentença ou acórdão, que: (...) IV - não enfrentar todos os argumentos deduzidos no 
+processo capazes de, em tese, infirmar a conclusão adotada pelo julgador"] veio 
+confirmar
+a
+jurisprudência já sedimentada pelo STJ, sendo dever do julgador 
+apenas enfrentar as questões capazes de infirmar a conclusão adotada na decisão. STJ,
+EDcl no MS 21.315-DF, Rel. Min. Diva Malerbi (Desembargadora convocada do TRF da 3ª
+Região), julgado em 8/6/2016, DJe 15/6/2016.
+
+www.g7juridico.com.br
+Mesmo após o advento no novo Código de Processo Civil, prevalece no 
+Superior Tribunal de Justiça o entendimento de que "o julgador não é 
+obrigado a rebater cada um dos argumentos aventados pela defesa ao 
+proferir decisão no processo, bastando que pela motivação apresentada seja 
+possível aferir as razões pelas quais acolheu ou rejeitou as pretensões da 
+parte“ (STJ, AgRg no AREsp 1009720/SP, Rel. Ministro JORGE MUSSI, Quinta
+Turma, julgado em 25/04/2017, DJe 05/05/2017).
+
+www.g7juridico.com.br
+ENUNCIADOS ENFAM
+10) A fundamentação sucinta não se confunde com a ausência de fundamentação 
+e não acarreta a nulidade da decisão se forem enfrentadas todas as questões cuja 
+resolução, em tese, influencie a decisão da causa. 
+11) Os precedentes a que se referem os incisos V e VI do § 1º do art. 489 do 
+CPC/2015 são apenas os mencionados no art. 927 e no inciso IV do art. 332. 
+12) Não ofende a norma extraível do inciso IV do § 1º do art. 489 do CPC/2015 a 
+decisão que deixar de apreciar questões cujo exame tenha ficado prejudicado em 
+razão da análise anterior de questão subordinante. 
+13) O art. 489, § 1º, IV, do CPC/2015 não obriga o juiz a enfrentar os fundamentos 
+jurídicos invocados pela parte, quando já tenham sido enfrentados na formação 
+dos precedentes obrigatórios
+
+www.g7juridico.com.br
+5. Outras questões
+a)
+defeitos da sentença: princípio da demanda-correlação/adstrição (492 CPC) 
+i.
+estruturais (falta de elementos)
+ii.
+de fundamentação (ver art. 1.013, § 3º, IV, CPC: causa madura)
+iii.
+de correlação/adstrição (arts. 141 e 492 CPC) (slide)
+b) sentenças de pagar quantia líquidas (RG) e ilíquidas (hipóteses) – arts. 491 
+(opção política) e 324, § 1º (liquidação: 509 e ss. CPC)
+c)
+fato superveniente e art. 10 (493 CPC) (em grau recursal: conhecimento)
+d) estabilidade da sentença após a publicação/baixa (494 CPC) (exceções)
+e)
+efeitos secundários/anexos da sentença: independe de pedido ou declaração 
+(hipoteca judiciária – 495 CPC) (protesto – 517 CPC)
+f)
+art. 489, § 1º e Juizados (enunciados 162 do FONAJE X 37 CJF)
+
+www.g7juridico.com.br
+DEFEITOS DA SENTENÇA À LUZ DA CORRELAÇÃO
+DEFEITO
+RECURSO 
+CONSEQUÊNCIA
+EXTRA PETITA
+FORA DO PEDIDO
+APELAÇÃO
+RG. ANULAÇÃO
+(eventualmente 
+aplicando o art. 1.013, § 
+3º, CPC)
+ULTRA PETITA
+ALÉM DO PEDIDO
+APELAÇÃO
+RG. READEQUAÇÃO DA 
+SENTENÇA AOS LIMITES 
+DO PEDIDO
+CIFRA OU 
+INFRA PETITA
+NÃO APRECIA 
+PEDIDOS E/OU 
+CAUSAS DE PEDIR
+EMBARGOS DE 
+DECLARAÇÃO
+RG. INTEGRAÇÃO DA 
+SENTENÇA OMISSA
+
+Aula: Reexame necessário
+
+www.g7juridico.com.br
+Reexame necessário
+1. Natureza jurídica (sucedâneo recursal)
+2. Conceito (súmula 423 do STF)
+3. Hipóteses de cabimento 
+ 
+a) Regime geral: art. 496, I e II CPC (PJDPúblico sucumbente)
+ 
+b) Regime especial (excluída aplicação do CPC): 
+i.
+14 da Lei 12.016/2009 (MS)
+ii.
+19 da Lei 4.717/65 (AP) (invertido) (ACP) (AIA?- Tema 1042 e Lei 14.230/2021)
+iii.
+28, § 1º, do DL 3365/41 (desapropriação)
+
+www.g7juridico.com.br
+2. Reexame necessário
+2.4. Hipóteses de não cabimento (regras aplicáveis ao regime geral)
+ 
+a) ações originárias
+ 
+b) SEM/EP (PJDPrivado)
+ 
+c) 496, § 3º , CPC (SALVO: súmula 490 do STJ – Tema 1.081)
+ 
+d) 496, § 4º, I, II e III CPC (verticalização - 927) (aplicação ao MS em debate)
+ 
+e) JEF – 13 da Lei 10.259/2001 
+ 
+f) JEFP – 11 da Lei 12.153/2009
+ 
+g) sem resolução do mérito 
+ 
+h) dispensa admin. de recurso (art. 19, § 2º, Lei 10.522/02 e 496, § 4º, IV, CPC)
+
+www.g7juridico.com.br
+2. Reexame necessário
+2.5. Outras questões
+ 
+a) sem preparo ou contrarrazões
+ 
+b) avocação (496, § 1º, CPC)
+ 
+c) cabimento mesmo com recurso voluntário da parte? (496, § 1º, CPC)
+ 
+d) sem recurso adesivo (997, §§ 1º e 2º, CPC)
+ 
+e) julgamento monocrático do reexame: possibilidade (súmula 253 STJ)
+ 
+f) sem ampliação do colegiado (súmula 390 STJ) (942, § 4º, II, CPC)
+ 
+g) impossibilidade de reformatio in pejus (súmula 45 do STJ)
+
+Aula: Coisa julgada I
+
+www.g7juridico.com.br
+1. Conceito (502) (art. 5º, XXXVI, CF) (qualidade/autoridade dos efeitos) 
+a) Razão que inspira a existência (segurança jurídica)
+b) Coisa julgada sobre decisão/sentença de mérito (rescisória - 966) 
+c) Imutabilidade (efeito negativo) e indiscutibilidade (efeito positivo)
+2. Espécies 
+ 
+a) formal – preclusão máxima (eficácia endoprocessual)
+ 
+b) material (eficácia extraprocessual) (a verdadeira)
+ 
+c) soberana (José Frederico Marques) (após o prazo do art. 975 CPC)

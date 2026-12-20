@@ -1,0 +1,1429 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO II 
+RENATO BRASILEIRO 
+DIREITO PROCESSUAL PENAL 
+AULA 10 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+Sumário 
+8. PREPARAÇÃO DO PROCESSO PARA JULGAMENTO EM PLENÁRIO (IUDICIUM CAUSAE OU JUÍZO DA CAUSA). 
+8.1. Ordenamento do Processo (despacho saneador). 
+8.2. Habilitação do Assistente de Acusação. 
+9. Organização do Júri. 
+9.1. Requisitos para ser jurado. 
+10. SESSÃO DE JULGAMENTO. 
+10.1. Distinção entre reunião periódica e sessão de julgamento. 
+10.2. Ausências justificadas e injustificadas à sessão de julgamento. 
+10.3. Verificação da presença de pelo menos 15 jurados. 
+10.4. Empréstimo de Jurados 
+10.5. Recusas. 
+10.6. Instrução em plenário. 
+10.6.1. Leitura de peças. 
+10.7.1. Réplica e tréplica. 
+10.7.2. Exibição e leitura de documentos no plenário do Júri. 
+10.7.3. Argumento de autoridade. 
+10.7.4. Direito ao aparte 
+10.7.5. Sociedade indefesa 
+10.7.6. Acusado indefeso 
+11. QUESITAÇÃO. 
+12. DESCLASSIFICAÇÃO PELOS JURADOS. 
+ 
+Bloco 01: 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+TRIBUNAL DO JÚRI III 
+8. PREPARAÇÃO DO PROCESSO PARA JULGAMENTO EM PLENÁRIO (IUDICIUM CAUSAE OU JUÍZO DA 
+CAUSA). 
+Marca o início da segunda fase, com a precisão da pronúncia. 
+ 
+CPP 
+Art. 421.  Preclusa a decisão de pronúncia, os autos serão encaminhados ao juiz presidente do Tribunal do Júri. 
+(Redação dada pela Lei nº 11.689, de 2008) 
+§ 1º Ainda que preclusa a decisão de pronúncia, havendo circunstância superveniente que altere a 
+classificação do crime, o juiz ordenará a remessa dos autos ao Ministério Público. (Incluído pela Lei nº 11.689, 
+de 2008) 
+§ 2º  Em seguida, os autos serão conclusos ao juiz para decisão. (Incluído pela Lei nº 11.689, de 2008) 
+ 
+Obs. 1: (Im) possibilidade de haver julgamento pelo júri na pendência de recurso especial ou extraordinário 
+em face da decisão de pronúncia; 
+ 
+1ª corrente: a interposição de recurso especial ou extraordinário em face da pronúncia impede a realização 
+do Júri. Afinal, o art. 421 do CPP determina que a fase de preparação do processo para julgamento em plenário 
+so está autorizada se preclusa estiver a decisão de pronúncia; 
+ 
+2ª corrente: a pendência de tais recursos não impede a realização imediata do julgamento pelo Júri, porquanto 
+são eles desprovidos de efeito suspensivo. Há precedente do STF nesse sentido: HC 143.767, Rel. Min. Gilmar 
+Mendes, j. 25/05/2017. (posição majoritária) 
+ 
+CPP. 
+Art. 422.  Ao receber os autos, o presidente do Tribunal do Júri determinará a intimação do órgão do Ministério 
+Público ou do querelante, no caso de queixa, e do defensor, para, no prazo de 5 (cinco) dias, apresentarem rol 
+de testemunhas que irão depor em plenário, até o máximo de 5 (cinco), oportunidade em que poderão juntar 
+documentos e requerer diligência. (Redação dada pela Lei nº 11.689, de 2008) 
+ 
+Rol de testemunhas:  
+- Cláusula de imprescindibilidade;  
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+- Endereço + intimação por mandado. 
+ 
+Apenas assim será possível que o júri não seja realizado caso a testemunha não compareça. 
+ 
+CPP. 
+Art. 461.  O julgamento não será adiado se a testemunha deixar de comparecer, salvo se uma das partes tiver 
+requerido a sua intimação por mandado, na oportunidade de que trata o art. 422 deste Código, declarando 
+não prescindir do depoimento e indicando a sua localização. (Redação dada pela Lei nº 11.689, de 2008) 
+ 
+8.1. Ordenamento do Processo (despacho saneador). 
+O juiz profere despacho saneador (art. 423 do CPP), com relatório sucinto, imparcial e com moderação de 
+linguagem (sem análise de mérito porque será entregue aos jurados). 
+ 
+Art. 423.  Deliberando sobre os requerimentos de provas a serem produzidas ou exibidas no plenário do júri, 
+e adotadas as providências devidas, o juiz presidente:           (Redação dada pela Lei nº 11.689, de 2008) 
+I – ordenará as diligências necessárias para sanar qualquer nulidade ou esclarecer fato que interesse ao 
+julgamento da causa;           (Incluído pela Lei nº 11.689, de 2008) 
+II – fará relatório sucinto do processo, determinando sua inclusão em pauta da reunião do Tribunal do Júri.           
+(Incluído pela Lei nº 11.689, de 2008) 
+ 
+CPP. 
+Art. 472.  Formado o Conselho de Sentença, o presidente, levantando-se, e, com ele, todos os presentes, fará 
+aos jurados a seguinte exortação: (Redação dada pela Lei nº 11.689, de 2008) 
+Em nome da lei, concito-vos a examinar esta causa com imparcialidade e a proferir a vossa decisão de acordo 
+com a vossa consciência e os ditames da justiça. 
+Os jurados, nominalmente chamados pelo presidente, responderão: 
+Assim o prometo. 
+ 
+CPP. 
+Art. 472 (...) 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+Parágrafo único.  O jurado, em seguida, receberá cópias da pronúncia ou, se for o caso, das decisões 
+posteriores que julgaram admissível a acusação e do relatório do processo. (Incluído pela Lei nº 11.689, de 
+2008) 
+  
+- Ordem de Julgamentos 
+CPP. 
+Art. 429. Salvo motivo relevante (exemplo: prescrição iminente) que autorize alteração na ordem dos 
+julgamentos, terão preferência: (Redação dada pela Lei nº 11.689, de 2008) 
+I – os acusados presos; (Incluído pela Lei nº 11.689, de 2008) 
+II – dentre os acusados presos, aqueles que estiverem há mais tempo na prisão; (Incluído pela Lei nº 11.689, 
+de 2008) 
+III – em igualdade de condições, os precedentemente pronunciados. (Incluído pela Lei nº 11.689, de 2008) 
+  
+8.2. Habilitação do Assistente de Acusação. 
+O assistente da acusação é o ofendido ou seus sucessores que se habilitam na fase judicial de crimes de ação 
+penal pública. 
+ 
+Em regra, a habilitação pode ser realizada a qualquer momento, até o trânsito em julgado - art. 268 do CPP. 
+No júri, há exceção prevista no art. 430 do CPP. 
+ 
+CPP. 
+Art. 430.  O assistente somente será admitido se tiver requerido sua habilitação até 5 (cinco) dias antes da 
+data da sessão na qual pretenda atuar. (Redação dada pela Lei nº 11.689, de 2008) 
+  
+9. Organização do Júri. 
+CPP  
+Art. 447.  O Tribunal do Júri é composto por 1 (um) juiz togado, seu presidente e por 25 (vinte e cinco) jurados 
+que serão sorteados dentre os alistados, 7 (sete) dos quais constituirão o Conselho de Sentença em cada 
+sessão de julgamento.  
+ 
+O MP e o advogado de defesa atuam no Tribunal do Júri, mas dele não fazem parte. 
+ 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+Bloco 02: 
+9.1. Requisitos para ser jurado. 
+- Se trata de obrigatoriedade a brasileiros natos ou naturalizados maiores de 18 anos. 
+- Não há idade limite, mas a partir de 70 anos é possível solicitar dispensa. 
+- Existem causas de isenção. 
+- O jurado deve saber ler. 
+- A doutrina entende que surdos e mudos não podem atuar como jurados em razão da impossibilidade de 
+incomunicabilidade - eles precisam de intérpretes e podem ser influenciados. 
+- A recusa injustificada gera o pagamento de multa. 
+ 
+CPP 
+Art. 436.  O serviço do júri é obrigatório. O alistamento compreenderá os cidadãos maiores de 18 (dezoito) 
+anos de notória idoneidade.            
+§1o  Nenhum cidadão poderá ser excluído dos trabalhos do júri ou deixar de ser alistado em razão de cor ou 
+etnia, raça, credo, sexo, profissão, classe social ou econômica, origem ou grau de instrução. 
+§2o  A recusa injustificada ao serviço do júri acarretará multa no valor de 1 (um) a 10 (dez) salários mínimos, 
+a critério do juiz, de acordo com a condição econômica do jurado.     
+ 
+CPP 
+ Art. 437.  Estão isentos do serviço do júri: 
+I – o Presidente da República e os Ministros de Estado; 
+II – os Governadores e seus respectivos Secretários; 
+III – os membros do Congresso Nacional, das Assembleias Legislativas e das Câmaras Distrital e Municipais; 
+IV – os Prefeitos Municipais; 
+V – os Magistrados e membros do Ministério Público e da Defensoria Pública; 
+VI – os servidores do Poder Judiciário, do Ministério Público e da Defensoria Pública; 
+VII – as autoridades e os servidores da polícia e da segurança pública; 
+  
+CPP 
+Art. 437.  (...) 
+VIII – os militares em serviço ativo; 
+IX – os cidadãos maiores de 70 (setenta) anos que requeiram sua dispensa; 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+X – aqueles que o requererem, demonstrando justo impedimento.   
+ 
+(MP/MG – Maio de 2018). Examine as alternativas abaixo, relativas ao Tribunal do Júri, assinalando a correta: 
+a) Desde a reforma empreendida pela Lei n. 11.689/08, não mais é possível a juntada de documentos durante 
+a audiência de instrução; 
+b) Dar-se-á obrigatoriamente o adiamento do julgamento do acusado preso que não comparecer à sessão do 
+Tribunal do Júri, salvo havendo pedido de dispensa formulado por ele ou seu defensor; 
+c) Segundo entendimento já pacificado, sendo dois ou mais acusados que tenham constituído um mesmo 
+defensor, poderá este recusar peremptoriamente no máximo até três jurados; 
+d) Embora vedada expressamente pelo CPP qualquer forma de discriminação de cidadãos, a condição de 
+alfabetizado é imprescindível para o exercício da função de jurado. 
+GABARITO: D 
+  
+- Jurado profissional: não é admitido. 
+   
+CPP 
+Art. 426. (...) 
+§ 4o  O jurado que tiver integrado o Conselho de Sentença nos 12 (doze) meses que antecederem à publicação 
+da lista geral fica dela excluído. 
+  
+- Lista geral dos jurados: dela são sorteados os 25 jurados que são convocados. 
+ 
+CPP 
+Art. 426.  A lista geral dos jurados, com indicação das respectivas profissões, será publicada pela imprensa até 
+o dia 10 de outubro de cada ano e divulgada em editais afixados à porta do Tribunal do Júri. 
+§ 1o  A lista poderá ser alterada, de ofício ou mediante reclamação de qualquer do povo ao juiz presidente até 
+o dia 10 de novembro, data de sua publicação definitiva. 
+ 
+- O art. 581, XIV, prescreve que o RESE é o recurso adequado para impugnação da lista geral de jurados - de 
+competência do TJ/TRF. Contudo, parte da doutrina entende que esse inciso foi revogado tacitamente pela 
+reforma de 2008, que acrescentou o §1° ao art. 426. 
+  
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+CPP  
+Art. 581.  Caberá recurso, no sentido estrito, da decisão, despacho ou sentença: 
+(...) 
+XIV - que incluir jurado na lista geral ou desta o excluir; 
+ 
+- Recusa injustificada: 
+  
+CPP 
+Art. 436.  (...) 
+§2° A recusa injustificada ao serviço do júri acarretará multa no valor de 1 (um) a 10 (dez) salários mínimos, a 
+critério do juiz, de acordo com a condição econômica do jurado.  
+  
+CPP 
+Art. 442.  Ao jurado que, sem causa legítima, deixar de comparecer no dia marcado para a sessão ou retirar-
+se antes de ser dispensado pelo presidente será aplicada multa de 1 (um) a 10 (dez) salários mínimos, a critério 
+do juiz, de acordo com a sua condição econômica.  
+  
+- Direitos dos jurados: 
+CPP  
+Art. 439.  O exercício efetivo da função de jurado constituirá serviço público relevante e estabelecerá 
+presunção de idoneidade moral. 
+ 
+Art. 440.  Constitui também direito do jurado, na condição do art. 439, preferência, em igualdade de 
+condições, nas licitações públicas e no provimento, mediante concurso, de cargo ou função pública, bem como 
+nos casos de promoção funcional ou remoção voluntária.         
+ 
+Existe controvérsia em relação ao que seria o exercício efetivo da função de jurado: embora exista 
+posicionamento no sentido de que basta a convocação entre os 25 jurados, há o entendimento de que deve 
+estar entre os 07 jurados escolhidos para integrar o Conselho de Sentença e atuar como jurado. 
+ 
+CPP     
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+Art. 441.  Nenhum desconto será feito nos vencimentos ou salário do jurado sorteado que comparecer à 
+sessão do júri.  
+ 
+- Escusa de consciência: 
+CF 
+Art. 5º (...) 
+VIII - ninguém será privado de direitos por motivo de crença religiosa ou de convicção filosófica ou política, 
+salvo se as invocar para eximir-se de obrigação legal a todos imposta e recusar-se a cumprir prestação 
+alternativa, fixada em lei; 
+ 
+CF 
+Art. 15. É vedada a cassação de direitos políticos, cuja perda ou suspensão só se dará nos casos de: 
+(...) 
+IV - recusa de cumprir obrigação a todos imposta ou prestação alternativa, nos termos do art. 5º, VIII; 
+ 
+Antes da Lei 11.689/08, não existia previsão legal em relação a prestação alternativa.  
+  
+CPP 
+Art. 438.  A recusa ao serviço do júri fundada em convicção religiosa, filosófica ou política importará no dever 
+de prestar serviço alternativo, sob pena de suspensão dos direitos políticos, enquanto não prestar o serviço 
+imposto. 
+§1o  Entende-se por serviço alternativo o exercício de atividades de caráter administrativo, assistencial, 
+filantrópico ou mesmo produtivo, no Poder Judiciário, na Defensoria Pública, no Ministério Público ou em 
+entidade conveniada para esses fins. 
+§2o  O juiz fixará o serviço alternativo atendendo aos princípios da proporcionalidade e da razoabilidade.    
+ 
+Bloco 03:   
+10. SESSÃO DE JULGAMENTO. 
+10.1. Distinção entre reunião periódica e sessão de julgamento. 
+A reunião periódica é a época do ano em que o Tribunal do Júri se reúne para realizar as sessões de julgamento 
+(geralmente nas comarcas pequenas). 
+ 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+A sessão de julgamento é o ato processual concentrado em que será realizado de fato o julgamento.  
+ 
+10.2. Ausências justificadas e injustificadas à sessão de julgamento. 
+- Ausência do Promotor: o art. 28 deve ser aplicado. 
+ 
+- Ausência de testemunha: em regra o júri não é adiado, salvo se a testemunha tiver sido arrolada com cláusula 
+de imprescindibilidade, com apresentação de endereço e requerimento de intimação por mandado. 
+ 
+- Ausência do advogado de defesa: art. 456 do CPP - é direito do acusado constituir seu próprio defensor - ele 
+é informado sobre a nova data e, caso assim não faça, o juiz já realiza em conjunto a intimação da Defensoria 
+Pública para que a sessão não seja remarcada novamente. 
+ 
+CPP 
+Art. 453.  O Tribunal do Júri reunir-se-á para as sessões de instrução e julgamento nos períodos e na forma 
+estabelecida pela lei local de organização judiciária. 
+Art. 454.  Até o momento de abertura dos trabalhos da sessão, o juiz presidente decidirá os casos de isenção 
+e dispensa de jurados e o pedido de adiamento de julgamento, mandando consignar em ata as deliberações. 
+  
+CPP 
+Art. 455.  Se o Ministério Público não comparecer, o juiz presidente adiará o julgamento para o primeiro dia 
+desimpedido da mesma reunião, cientificadas as partes e as testemunhas. 
+Parágrafo único.  Se a ausência não for justificada, o fato será imediatamente comunicado ao Procurador-
+Geral de Justiça com a data designada para a nova sessão. 
+  
+CPP 
+Art. 456.  Se a falta, sem escusa legítima, for do advogado do acusado, e se outro não for por este constituído, 
+o fato será imediatamente comunicado ao presidente da seccional da Ordem dos Advogados do Brasil, com a 
+data designada para a nova sessão. 
+§1o  Não havendo escusa legítima, o julgamento será adiado somente uma vez, devendo o acusado ser julgado 
+quando chamado novamente. 
+§2o  Na hipótese do § 1o deste artigo, o juiz intimará a Defensoria Pública para o novo julgamento, que será 
+adiado para o primeiro dia desimpedido, observado o prazo mínimo de 10 (dez) dias. 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+CPP 
+Art. 457.  O julgamento não será adiado pelo não comparecimento do acusado solto, do assistente ou do 
+advogado do querelante, que tiver sido regularmente intimado.            
+§1o  Os pedidos de adiamento e as justificações de não comparecimento deverão ser, salvo comprovado 
+motivo de força maior, previamente submetidos à apreciação do juiz presidente do Tribunal do Júri. 
+§ 2o  Se o acusado preso não for conduzido, o julgamento será adiado para o primeiro dia desimpedido da 
+mesma reunião, salvo se houver pedido de dispensa de comparecimento subscrito por ele e seu defensor. 
+  
+CPP 
+Art. 458.  Se a testemunha, sem justa causa, deixar de comparecer, o juiz presidente, sem prejuízo da ação 
+penal pela desobediência, aplicar-lhe-á a multa prevista no §2º do art. 436 deste Código. 
+ 
+Obs. 1: (Im) possibilidade de aplicação de multa na eventualidade de não comparecimento dos advogados 
+à sessão de julgamento; 
+  
+CPP 
+(Redação anterior à Lei n. 14.752, de 2023) 
+Art. 265. O defensor não poderá abandonar o processo senão por motivo imperioso, comunicado previamente 
+o juiz, sob pena de multa de 10 a 100 salários mínimos, sem prejuízo das demais sanções cabíveis. 
+(...) 
+ 
+STF: “(...) AÇÃO DIRETA DE INCONSTITUCIONALIDADE. CAPUT DO ART. 265 DO CÓDIGO DE PROCESSO PENAL. 
+APLICAÇÃO DE MULTA DE DEZ A CEM SALÁRIOS MÍNIMO AO ADVOGADO QUE ABANDONA 
+INJUSTIFICADAMENTE O PROCESSO, SEM COMUNICAÇÃO PRÉVIA AO JUÍZO. CONSTITUCIONALIDADE. 
+DISPOSIÇÃO LEGAL QUE VISA ASSEGURAR A ADMINISTRAÇÃO DA JUSTIÇA, A RAZOÁVEL DURAÇÃO DO 
+PROCESSO E O DIREITO INDISPONÍVEL DO RÉU À DEFESA TÉCNICA. AÇÃO DIRETA JULGADA IMPROCEDENTE”. 
+(STF, Pleno, ADI 4.398, Rel. Min. Cármen Lúcia, DJe 29.09.2020). 
+  
+CPP 
+(Redação dada pela Lei n. 14.752, de 2023) 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+Art. 265. O defensor não poderá abandonar o processo sem justo motivo, previamente comunicado ao juiz, 
+sob pena de responder por infração disciplinar perante o órgão correicional competente. 
+(...) 
+§3º Em caso de abandono do processo pelo defensor, o acusado será intimado para constituir novo defensor, 
+se assim o quiser, e, na hipótese de não ser localizado, deverá ser nomeado defensor público ou advogado 
+dativo para a sua defesa. 
+  
+STJ: “1. O cancelamento do júri pelo não comparecimento dos advogados à sessão plenária não pode ser 
+punido por sanção pecuniária; 2. A Lei n. 14.752/2023 alterou o art. 265 do Código de Processo Penal para 
+suprimir a multa por abandono da causa, estabelecendo que eventual falta ética deve ser apurada 
+exclusivamente pela Ordem dos Advogados do Brasil (OAB)”. (STJ, 6ª Turma, Processo em segredo de justiça, 
+Rel. Min. Sebastião Reis Júnior, j. 05.05.2026, DJEN 12.05.2026). 
+ 
+- Antes de 2008: a presença do acusado era obrigatória no plenário do júri em caso de crime inafiançável. 
+- Depois de 2008: o acusado se apresenta de acordo com seu interesse. 
+  
+10.3. Verificação da presença de pelo menos 15 jurados. 
+CPP 
+Art. 463.  Comparecendo, pelo menos, 15 (quinze) jurados, o juiz presidente declarará instalados os trabalhos, 
+anunciando o processo que será submetido a julgamento. (Redação dada pela Lei nº 11.689, de 2008) 
+§ 1º O oficial de justiça fará o pregão, certificando a diligência nos autos. (Incluído pela Lei nº 11.689, de 2008) 
+§ 2º Os jurados excluídos por impedimento ou suspeição serão computados para a constituição do número 
+legal. (Incluído pela Lei nº 11.689, de 2008) 
+  
+CPP. 
+Art. 464.  Não havendo o número referido no art. 463 deste Código, proceder-se-á ao sorteio de tantos 
+suplentes quantos necessários, e designar-se-á nova data para a sessão do júri. (Redação dada pela Lei nº 
+11.689, de 2008) 
+  
+TJ/SP 2023 (VUNESP) - No início de julgamento em plenário pelo Tribunal do Júri, o Juiz Presidente verifica que 
+estão presentes menos de 15 jurados daqueles convocados. Nesse caso, a providência deverá: 
+a. suspender o julgamento e imediatamente convocar os jurados suplentes para a mesma sessão. 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+b. realizar o julgamento, desde que as partes estejam de acordo. 
+c. determinar ao oficial de justiça que conduza coerciti- vamente os jurados faltantes. 
+d. sortear jurados suplentes e designar nova data para o julgamento para data seguinte desimpedida. 
+GABARITO: D 
+ 
+Bloco 04: 
+10.4. Empréstimo de Jurados: 
+Ocorre em comarcas maiores, quando mais de um júri é realizado concomitantemente. 
+ 
+Exemplo: se no júri 01 existem 25 jurados presentes e no júri 02 apenas 14, é possível que um dos 25 jurados 
+do júri 01 seja emprestado ao júri 02 para que ele possa ser realizado. 
+ 
+- 1ª corrente: não é possível o empréstimo de jurados porque faz parte do direito de defesa e contraditório 
+que o acusado conheça previamente todos os 25 jurados convocados, principalmente para que seja possível 
+direcionar as recusas imotivadas. 
+ 
+- 2ª corrente: entende pela possibilidade do empréstimo de jurados - entendimento do STJ. 
+  
+10.5. Recusas. 
+Trata-se da recusa de jurados, realizada antes do sorteio. 
+  
+a) Recusa motivada: se baseia em causa de impedimento ou suspeição (exemplo: pai e filho entre os 25 
+jurados) - não há limitação, podendo ser utilizada quantas forem necessárias. 
+ 
+CPP. 
+Art. 448.  São impedidos de servir no mesmo Conselho: (Redação dada pela Lei nº 11.689, de 2008) 
+I – marido e mulher; (Incluído pela Lei nº 11.689, de 2008) 
+II – ascendente e descendente; (Incluído pela Lei nº 11.689, de 2008) 
+III – sogro e genro ou nora; (Incluído pela Lei nº 11.689, de 2008) 
+IV – irmãos e cunhados, durante o cunhadio; (Incluído pela Lei nº 11.689, de 2008) 
+V – tio e sobrinho; (Incluído pela Lei nº 11.689, de 2008) 
+VI – padrasto, madrasta ou enteado. (Incluído pela Lei nº 11.689, de 2008) 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+§ 1º  O mesmo impedimento ocorrerá em relação às pessoas que mantenham união estável reconhecida como 
+entidade familiar. (Incluído pela Lei nº 11.689, de 2008) 
+§ 2º  Aplicar-se-á aos jurados o disposto sobre os impedimentos, a suspeição e as incompatibilidades dos juízes 
+togados. (Incluído pela Lei nº 11.689, de 2008) 
+  
+Art. 449.  Não poderá servir o jurado que: (Redação dada pela Lei nº 11.689, de 2008) 
+I – tiver funcionado em julgamento anterior do mesmo processo, independentemente da causa determinante 
+do julgamento posterior; (Incluído pela Lei nº 11.689, de 2008) 
+II – no caso do concurso de pessoas, houver integrado o Conselho de Sentença que julgou o outro acusado; 
+(Incluído pela Lei nº 11.689, de 2008) 
+III – tiver manifestado prévia disposição para condenar ou absolver o acusado. (Incluído pela Lei nº 11.689, de 
+2008)  
+ 
+Súmula n. 206 do STF: “É nulo o julgamento ulterior pelo Júri com a participação de jurado que funcionou em 
+julgamento anterior do mesmo processo”. 
+  
+Obs. 1: consequências da participação de jurado impedido, suspeito ou incompatível em um mesmo 
+Conselho de Sentença: 
+- Antes de 2008: nulidade relativa - caso o resultado de um ou mais dos quesitos era 04 x 03, um dos votos 
+teria sido decisivo e a nulidade pode ser reconhecida; em caso de placar 5x2 a 7x0 não se falava em nulidade. 
+ 
+- Depois de 2008: nulidade absoluta - como a contagem passa a ser interrompida ao atingir a maioria dos 
+votos, deixa de existir a possibilidade de  votação unânime. 
+ 
+b) Recusa imotivada (peremptória): não há necessidade de declinar o motivo para recusar o jurado, sendo 
+permitido até 03. 
+ 
+CPP 
+Art. 468.  À medida que as cédulas forem sendo retiradas da urna, o juiz presidente as lerá, e a defesa e, depois 
+dela, o Ministério Público poderão recusar os jurados sorteados, até 3 (três) cada parte, sem motivar a recusa. 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+Parágrafo único.  O jurado recusado imotivadamente por qualquer das partes será excluído daquela sessão de 
+instrução e julgamento, prosseguindo-se o sorteio para a composição do Conselho de Sentença com os jurados 
+remanescentes. 
+  
+CPP 
+Art. 469.  Se forem 2 (dois) ou mais os acusados, as recusas poderão ser feitas por um só defensor. 
+§1o  A separação dos julgamentos somente ocorrerá se, em razão das recusas, não for obtido o número 
+mínimo de 7 (sete) jurados para compor o Conselho de Sentença. 
+§2o  Determinada a separação dos julgamentos, será julgado em primeiro lugar o acusado a quem foi atribuída 
+a autoria do fato ou, em caso de co-autoria, aplicar-se-á o critério de preferência disposto no art. 429 deste 
+Código (ordem de julgamento). 
+  
+Se os acusados são defendidos pelo mesmo advogado, a doutrina entende que, por existir apenas uma 
+estratégia de defesa, apenas três recusas são permitidas. Contudo, o STJ possui julgados em sentido contrário. 
+ 
+- Estouro de urna: ocorre quando não é possível a formação do Conselho de Sentença com 7 jurados, seja em 
+virtude do não comparecimento de alguns dos 25 jurados convocados, seja por conta das recusas motivadas 
+e imotivadas. Nesse caso, o julgamento deverá ser adiado, convocando-se jurados suplentes. 
+  
+CESPE – PROMOTOR DE JUSTIÇA – MPE/RR -2017) Considerando o entendimento dos tribunais superiores, 
+assinale a opção correta a respeito do MP como parte atuante e fundamental no tribunal do júri. 
+(A) Tem-se nulidade no caso de o oficial de justiça não entregar ao acusado o termo de recurso no momento 
+da intimação da decisão de pronúncia. 
+(B) Em razão do princípio da soberania dos veredictos, previsto na 
+CF, revisão criminal de decisão proferida por tribunal do júri poderá apenas anular a sentença atacada, 
+devendo um novo júri decidir a questão. 
+(C) O direito às recusas imotivadas de jurados é garantido em relação a cada um dos réus, mesmo no caso de 
+os vários réus terem um mesmo defensor. 
+(D) A simples leitura da pronúncia conduz, por si só, à nulidade do julgamento. 
+Gabarito: C 
+  
+10.6. Instrução em plenário. 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+O art. 473 do CPP se trata de regra especial em detrimento do art. 212 do CPP. 
+ 
+CPP 
+Art. 473. Prestado o compromisso pelos jurados, será iniciada a instrução plenária quando o juiz presidente, 
+o Ministério Público, o assistente, o querelante e o defensor do acusado tomarão, sucessiva e diretamente, as 
+declarações do ofendido, se possível, e inquirirão as testemunhas arroladas pela acusação. 
+§1o Para a inquirição das testemunhas arroladas pela defesa, o defensor do acusado formulará as perguntas 
+antes do Ministério Público e do assistente, mantidos no mais a ordem e os critérios estabelecidos neste 
+artigo. 
+§ 2o Os jurados poderão formular perguntas ao ofendido e às testemunhas, por intermédio do juiz presidente. 
+§3o As partes e os jurados poderão requerer acareações, reconhecimento de pessoas e coisas e 
+esclarecimento dos peritos, bem como a leitura de peças que se refiram, exclusivamente, às provas colhidas 
+por carta precatória e às provas cautelares, antecipadas ou não repetíveis.  
+  
+Bloco 05: 
+10.6.1. Leitura de peças. 
+Antes de 2008, as partes podiam requerer a leitura de quaisquer peças - isso gerava morosidade em razão da 
+ausência de boa-fé (exemplo: júri em que a leitura de peças demorou onze dias). 
+ 
+Atualmente, o §3° do art. 473 restringe as peças passíveis de leitura. 
+ 
+CPP 
+Art. 473. (...) 
+§3o As partes e os jurados poderão requerer acareações, reconhecimento de pessoas e coisas e 
+esclarecimento dos peritos, bem como a leitura de peças que se refiram, exclusivamente, às provas colhidas 
+por carta precatória e às provas cautelares, antecipadas ou não repetíveis.  
+  
+Obs. 1: cartas psicografadas:  
+É a carta escrita por médium que recebe determinada mensagem. 
+ 
+A doutrina é contrária à possibilidade de leitura de cartas psicografadas - O STJ recentemente analisou a 
+questão e entendeu pela impossibilidade no julgamento do  RHC 167.478. 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+10.6.2. Interrogatório do acusado e uso de algemas. 
+O interrogatório do acusado é realizado ao final e, como regra, as algemas não são utilizadas.   
+  
+CPP 
+Art. 474.  A seguir será o acusado interrogado, se estiver presente, na forma estabelecida no Capítulo III do 
+Título VII do Livro I deste Código, com as alterações introduzidas nesta Seção.            
+§1o  O Ministério Público, o assistente, o querelante e o defensor, nessa ordem, poderão formular, 
+diretamente, perguntas ao acusado. 
+§2o  Os jurados formularão perguntas por intermédio do juiz presidente. 
+§ 3o  Não se permitirá o uso de algemas no acusado durante o período em que permanecer no plenário do 
+júri, salvo se absolutamente necessário à ordem dos trabalhos, à segurança das testemunhas ou à garantia da 
+integridade física dos presentes.  (Súmula Vinculante n° 11) 
+   
+CPP 
+Art. 474.  (...) 
+§ 3o  Não se permitirá o uso de algemas no acusado durante o período em que permanecer no plenário do 
+júri, salvo se absolutamente necessário à ordem dos trabalhos, à segurança das testemunhas ou à garantia da 
+integridade física dos presentes.  
+ 
+Súmula vinculante n. 11: “Só é lícito o uso de algemas em casos de resistência e de fundado receio de fuga ou 
+de perigo à integridade física própria ou alheia, por parte do preso ou de terceiros, justificada a 
+excepcionalidade por escrito, sob pena de responsabilidade disciplinar, civil e penal do agente ou da 
+autoridade e de nulidade da prisão ou do ato processual a que se refere, sem prejuízo da responsabilidade 
+civil do Estado”. 
+ 
+Informativo n. 964 do STF (05/02/2020): a Primeira Turma, em conclusão e por maioria, negou provimento a 
+agravo regimental interposto contra decisão que negou seguimento a reclamação em que se requereu a 
+decretação de nulidade de julgamento do tribunal do júri por inobservância da Súmula Vinculante 11. No caso, 
+durante julgamento em plenário, a juíza de direito presidente do tribunal do júri indeferiu o pleito da defesa 
+de retirada das algemas do reclamante. Determinou que, excepcionalmente, fosse o acusado mantido 
+algemado, na forma do que autoriza o referido verbete sumular, tendo em conta ofício exibido pela escolta 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+do Departamento Penitenciário Nacional (DEPEN), o qual justificaria o uso de algemas. O juízo de origem 
+considerou, ainda, que os policiais federais responsáveis pela escolta, quando consultados, afirmaram não 
+poder opinar favoravelmente à retirada das algemas sem ferir o procedimento recomendado pelo órgão a que 
+pertencem, em relação ao réu custodiado em presídio federal de segurança máxima. (...) 
+ 
+(...) O tribunal de justiça local, em sede de apelação, afastou a apontada nulidade. Citou o envolvimento do 
+réu com milícias, bem como seus maus antecedentes e acautelamento em presídio de segurança máxima. O 
+colegiado entendeu que a juíza de primeiro grau justificou devidamente a manutenção do uso das algemas e 
+que todas as circunstâncias fáticas exigiriam que o acusado estivesse algemado. Destacou que o réu integra 
+milícia, possui extensa folha de antecedentes criminais e foi transferido para presídio de segurança máxima, 
+em virtude da sua alta periculosidade, além da possibilidade de sua fuga ou de seu resgate. O ministro Roberto 
+Barroso ressaltou, sobretudo, o que consignado pelo tribunal de justiça ao decidir a matéria. Para ele, não se 
+pode desconsiderar o que está nos autos do processo e na decisão do juízo a quo. Salientou que a questão da 
+periculosidade, ou não, do réu, é assunto de polícia e não de juiz. Se a polícia informa que o réu é perigoso, o 
+juiz, que, normalmente, entra em contato com o réu pela primeira vez, tem de confiar na presunção de 
+legitimidade da informação passada pela autoridade policial. Fora dos casos de abuso patente, é preciso dar 
+credibilidade àquele que tem o encargo de zelar pela segurança pública, inclusive no âmbito do tribunal. (STF, 
+1ª Turma, Rcl 32.970 AgR/RJ, Rel. Min. Alexandre de Moraes, j. 17/12/2019). 
+ 
+- Condução do interrogatório de forma firme e suposta quebra da imparcialidade do juiz presidente; 
+  
+STJ: “(...) A condução do interrogatório do réu de forma firme durante o júri não importa, necessariamente, 
+em quebra da imparcialidade do magistrado e em influência negativa nos jurados. No caso analisado, verifica-
+se que o tribunal de origem reconheceu a imparcialidade do magistrado, deixando assente que Sua Excelência, 
+embora tenha sido "firme" com o réu, não desbordou seu comportamento, conduzindo o julgamento com a 
+isenção que é esperada do togado em um plenário do Júri. Agir com firmeza não é motivo para imputar ao 
+magistrado a pecha da falta de imparcialidade. O juiz não é mero espectador do julgamento e tem, não só o 
+direito, mas o dever (art. 497 do Código de Processo Penal) de conduzi-lo. A quebra da imparcialidade tem de 
+estar atrelada a alguma conduta do magistrado que possa desequilibrar a balança do contraditório, ou seja, 
+favorecer, para qualquer dos lados, a atuação das partes. (STJ, 6ª Turma, HC 410.161/PR, Rel. Min. Maria 
+Thereza de Assis Moura, j. 17/04/2018, DJe 27/04/2018). 
+   
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+- Indeferimento do pedido de apresentação do acusado preso com roupas civis em plenário; 
+ 
+STJ: “(...) A utilização de roupas sociais pelo réu durante seu julgamento pelo Tribunal do Júri é um direito e 
+não traria qualquer insegurança ou perigo, tendo em vista a existência de ostensivo policiamento nos Fóruns 
+do Estado. Ressalte-se, ainda, que é possível a utilização das Regras de Mandela ao caso concreto (Regra 19), 
+que dispõe: ‘Em circunstâncias excepcionais, sempre que um recluso obtenha licença para sair do 
+estabelecimento, deve ser autorizado a vestir as suas próprias roupas ou roupas que não chamem a atenção’. 
+(...) Concedo a ordem de habeas corpus para declarar a nulidade da sessão de julgamento, submetendo o 
+paciente a novo julgamento, de forma a permitir que o réu use roupas civis na Sessão do Tribunal do Júri”. 
+(STJ, 5ª Turma, HC 778.503/MG, Rel. Min. Daniela Teixeira, j. 12.03.2024, DJe 19.03.2024). 
+  
+10.7. Debates. 
+CPP 
+Art. 477.  O tempo destinado à acusação e à defesa será de uma hora e meia para cada, e de uma hora para a 
+réplica e outro tanto para a tréplica. (Redação dada pela Lei nº 11.689, de 2008) 
+§ 1º Havendo mais de um acusador ou mais de um defensor, combinarão entre si a distribuição do tempo, 
+que, na falta de acordo, será dividido pelo juiz presidente, de forma a não exceder o determinado neste artigo. 
+(Incluído pela Lei nº 11.689, de 2008) 
+§ 2º Havendo mais de 1 (um) acusado, o tempo para a acusação e a defesa será acrescido de 1 (uma) hora e 
+elevado ao dobro o da réplica e da tréplica, observado o disposto no § 1º deste artigo. (Incluído pela Lei nº 
+11.689, de 2008) 
+ 
+- Nulidade do Júri em que membro do Conselho de Sentença afirma a existência de crime em plena fala da 
+acusação: durante os debates os jurados devem permanecer em silêncio, sem manifestar opinião por meio de 
+expressões faciais. 
+ 
+ STJ: “(...) Durante um julgamento pelo tribunal do júri, houve, por parte de um dos membros do conselho de 
+sentença, expressa manifestação ouvida por todos e repreendida pelo juiz, acerca do próprio mérito da 
+acusação, pois afirmou que havia "crime", durante a fala da acusação. Em tal hipótese, houve quebra da 
+incomunicabilidade dos jurados, o que, por expressa disposição legal, era causa de dissolução do conselho de 
+sentença e de imposição de multa ao jurado que cometeu a falta. Veja-se que, afirmar um jurado que há crime, 
+em plena argumentação do Ministério Público, pode, sim, ter influenciado o ânimo dos demais e, pois, é de 
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+se reconhecer a nulidade, como adverte a doutrina: "a quebra da incomunicabilidade não implica apenas 
+exclusão do jurado do conselho de sentença, mas a dissolução do conselho de sentença, se for constatada 
+durante o julgamento, ou a nulidade absoluta do julgamento, caso somente seja constatada depois de 
+encerrada a sessão." (STJ, 6ª Turma, HC 436.241/SP, Rel. Min. Maria Thereza de Assis Moura, j. 19/06/2018, 
+DJe 27/06/2018). 
+  
+10.7.1. Réplica e tréplica. 
+A réplica é a sustentação do MP após a manifestação do advogado de defesa.  
+ 
+Ela não é obrigatória. 
+ 
+A defesa possui direito a tréplica em caso de réplica. 
+ 
+Obs. 1: (Im) possibilidade de inovação da tese defensiva na tréplica: 
+- 1ª corrente: não é possível violar o contraditório - se a defesa inova em sede de tréplica a acusação fica 
+impedida de se manifestar - entendimento do MP 
+ 
+- 2ª corrente: é possível, não sendo necessária a oitiva do MP. 
+ 
+- 3ª corrente: é possível desde que a acusação seja ouvida (resguarda a plenitude de defesa e o contraditória) 
+ 
+Obs. 2: (Im) possibilidade de acordo entre as partes para fins de divisão do tempo para debates; 
+Para a jurisprudência, é possível, mediante acordo entre as partes, estabelecer uma divisão de tempo para 
+debates de acusação e defesa que melhor se ajuste às peculiaridades do caso. Considerando-se o rigor formal 
+do procedimento do júri, não é possível que, unilateralmente, o juiz de primeiro grau estabeleça prazos 
+diversos daqueles definidos pelo legislador, para mais ou para menos, sob pena de chancelar uma decisão 
+contra legem. Não obstante, nada impede que, no início da sessão de julgamento, mediante acordo entre as 
+partes, seja estabelecida uma divisão de tempo que melhor se ajuste às peculiaridades do caso concreto. O 
+novo CPC consagrou a denominada cláusula geral de negociação processual, ao dispor, em seu art. 190, que 
+“versando o processo sobre direitos que admitam autocomposição, é lícito às partes plenamente capazes 
+estipular mudanças no procedimento para ajustá-lo às especificidades da causa e convencionar sobre os seus 
+ônus, poderes, faculdades e deveres processuais, antes ou durante o processo”. Logo, à luz do disposto no art. 
+
+ 
+ 
+20 
+www.g7juridico.com.br 
+3º do CPP, é viável a aplicação analógica do referido dispositivo, já que, isoladamente considerada, a divisão 
+do tempo para debates não é matéria que guarda relação direta com direitos indisponíveis. Nessa linha: STJ, 
+6ª Turma, HC 703.912/RS, Rel. Min. Rogerio Schietti Cruz, j. 23.11.2021. 
+  
+10.7.2. Exibição e leitura de documentos no plenário do Júri. 
+Não é possível a leitura de documentos e coisas novas que não tenham sido juntados com antecedência 
+mínima de 03 dias úteis (contraditório e ampla defesa). 
+ 
+Obs 01.: a restrição recai apenas sobre documentos ou coisas que versam sobre matéria de fato. 
+ 
+Obs. 02: não basta a juntada - a outra parte deve ser cientificada. 
+ 
+Obs.: o art. 479 do CPP é aplicado para todas as partes (acusação e defesa). 
+ 
+CPP 
+Art. 231.  Salvo os casos expressos em lei, as partes poderão apresentar documentos em qualquer fase do 
+processo. 
+ 
+CPP 
+Art. 479.  Durante o julgamento não será permitida a leitura de documento ou a exibição de objeto que não 
+tiver sido juntado aos autos com a antecedência mínima de 3 (três) dias úteis, dando-se ciência à outra parte. 
+(Redação dada pela Lei nº 11.689, de 2008) 
+Parágrafo único.  Compreende-se na proibição deste artigo a leitura de jornais ou qualquer outro escrito, bem 
+como a exibição de vídeos, gravações, fotografias, laudos, quadros, croqui ou qualquer outro meio 
+assemelhado, cujo conteúdo versar sobre a matéria de fato submetida à apreciação e julgamento dos jurados. 
+(Incluído pela Lei nº 11.689, de 2008) 
+   
+STJ: “(...) Hipótese em que se sustenta ilegalidade na exibição de fita de vídeo do programa “Linha Direta”, no 
+qual se reconstituiu crime cuja autoria é imputada ao paciente, na Sessão Plenária do Tribunal do Júri. O 
+conteúdo da referida fita não se apresenta como prova surpresa, não esperada pela defesa, ao contrário, 
+trata-se de prova submetida ao crivo do contraditório. A simples exibição de fita de vídeo contendo programa 
+de televisão, em Sessão Plenária de Júri, não é suficiente para caracterizar a perda da parcialidade dos jurados. 
+
+ 
+ 
+21 
+www.g7juridico.com.br 
+Precedente desta Corte. (...). Ordem denegada”. (STJ, 5ª Turma, HC 65.144/BA, Rel. Min. Jorge Mussi, j. 
+15/09/2009, DJe 03/11/2009). Na mesma linha: STJ, 5ª Turma, HC 31.181/RJ, Rel. Min. Gilson Dipp, j. 
+03/08/2004, DJ 06/09/2004 p. 275. 
+  
+Obs. 1: Bilateralidade da restrição fixada pelo art. 479 do CPP; 
+ 
+STF: “(...) Ao contrário de afrontar o princípio constitucional da soberania do veredicto do Tribunal do Júri, a 
+exibição de documentos nitidamente capazes de influenciar no ânimo dos jurados, sobre os quais a acusação 
+não teve a oportunidade de examinar no prazo legal previsto no art. 475 do Código de Processo Penal (atual 
+art. 479), justifica a necessidade de realização de um novo julgamento pelo Tribunal do Júri. Habeas corpus 
+denegado”. (STF, 1ª Turma, HC 102.442/MT, Rel. Min. Cármen Lúcia, j. 26/10/2010, DJe 225 23/11/2010). 
+  
+TJ/GO 2023 (FGV) - Relativamente às regras e ao procedimento para o julgamento dos crimes dolosos contra 
+a vida no Tribunal do Júri, é correto afirmar que: 
+(A) os jurados, em razão da incomunicabilidade, não poderão formular perguntas ao acusado, ao ofendido e 
+às testemunhas; 
+(B) nos debates, a defesa poderá ir à réplica e a acusação ir à tréplica, sendo possível a reinquirição de 
+testemunhas já ouvidas; 
+(C) a acusação poderá fazer referência ao silêncio do acusado como argumento de autoridade em prejuízo 
+deste, sem que isso implique nulidade; 
+(D) durante o julgamento não será permitida a leitura de documento que não tiver sido juntado aos autos com 
+a antecedência de três dias úteis, dando-se ciência à outra parte; 
+(E) para a inquirição das testemunhas arroladas pela defesa, o defensor do acusado formulará as perguntas 
+após o Ministério Público e o assistente. 
+GABARITO: D 
+ 
+(PGR –PROCURADOR DA REPÚBLICA – 2015) NO QUE SE REFERE AO JÚRI, ASSINALE A ALTERNATIVA 
+INCORRETA: 
+(a) É correto afirmar que, em grau de apelação interposta em favor do réu, havendo prova inequlvoca da 
+utilização incorreta diante das provas dos autos quanto a, exclusivamente, uma qualificadora (emboscada), 
+nao pode o tribunal afastar sua incidência para readequar a pena. 
+(b) Contra a sentença de impronúncia ou de absolvição sumária caberá apelação. 
+
+ 
+ 
+22 
+www.g7juridico.com.br 
+(c) Julgada procedente revisão criminal quando constatado indubitavelmente que a decisão tomada pelo Júri 
+foi manifestamente contraria a prova dos autos, o tribunal poderá determinar a submissão do réu a novo 
+julgamento, mas, presentes as mesmas circunstâncias de fato e de direito, a pena imposta no segundo 
+julgamento nao poderá ser maior do que a do primeiro juri, presente o principio da proibição de reformatio 
+in pejus. 
+(d) Durante o julgamento perante o Plenário do Tribunal do Juri não sera permitida a leitura de documento 
+ou a exibição de objeto que nao tiver sido juntado aos autos com antecedência minima de três dias úteis, 
+mediante ciência a outra parte. 
+Gabarito: C 
+ 
+10.7.3. Argumento de autoridade. 
+O argumento de autoridade é aquele que não possui fundamentação fática ou jurídica (exemplo: tentar 
+convencer os jurados com a decisão de pronúncia).   
+ 
+CPP 
+Art. 478.  Durante os debates as partes não poderão, sob pena de nulidade, fazer referências: (Redação dada 
+pela Lei nº 11.689, de 2008) 
+I – à decisão de pronúncia, às decisões posteriores que julgaram admissível a acusação ou à determinação do 
+uso de algemas como argumento de autoridade que beneficiem ou prejudiquem o acusado; (Incluído pela Lei 
+nº 11.689, de 2008) II – ao silêncio do acusado ou à ausência de interrogatório por falta de requerimento, em 
+seu prejuízo. (Incluído pela Lei nº 11.689, de 2008) 
+  
+Obs. 1: Taxatividade do rol do art. 478 do CPP; 
+ - 1ª corrente: rol exemplificativo; 
+- 2ª corrente: rol taxativo. 
+ 
+STJ: “A utilização de documentos relacionados com a vida pregressa do acusado no plenário do júri, desde que 
+observados os prazos legais, não viola o art. 478 do CPP, cujo rol é taxativo”. (STJ, 6ª Turma, AREsp 
+2.944.944/GO, Rel. Min. Otávio de Almeida Toledo – Desembargador convocado do TJSP –, j. 12.08.2025). 
+ 
+TJ/PR 2023 (FGV) - Rômulo foi processado pelo Ministério Público pelo crime de homicídio doloso qualificado 
+praticado contra Remo, sendo aquele submetido a julgamento pelo Tribunal do Júri. Durante seu 
+
+ 
+ 
+23 
+www.g7juridico.com.br 
+interrogatório em juízo, Rômulo permaneceu em silêncio e não respondeu às perguntas que lhe foram 
+formuladas. Já a viúva de Remo, por intermédio de seu advogado, foi admitida como assistente de acusação, 
+tendo participado dos debates. Diante desse cenário, é correto afirmar que, durante os debates: 
+(A) o Ministério Público poderá fazer referência ao silêncio do acusado em seu interrogatório como argumento 
+de autoridade em prejuízo deste, sem que disso resulte 
+nulidade; 
+(B) o assistente de acusação poderá fazer referência à decisão de pronúncia como argumento de autoridade 
+que prejudique o acusado, sem que disso resulte nulidade; 
+(C) o Ministério Público não poderá, sob pena de nulidade, fazer referência à determinação do uso de algemas 
+pelo acusado como argumento de autoridade em prejuízo deste; 
+(D) o assistente de acusação poderá exibir objeto que tiver sido juntado aos autos com antecedência de 24 
+horas, sem que disso resulte nulidade; 
+(E) o Ministério Público e o assistente de acusação não poderão, sob pena de nulidade, fazer referência aos 
+depoimentos constantes dos autos que sejam prejudiciais ao acusado. 
+GABARITO: C 
+   
+Bloco 06:  
+10.7.4. Direito ao aparte: 
+O aparte é a interrupção da parte contrária durante a sustentação oral da outra parte.  
+ 
+Possui prazo máximo de três minutos, que é acrescido ao tempo daquela que faz a sustentação. 
+ 
+CPP 
+Art. 497.  São atribuições do juiz presidente do Tribunal do Júri, além de outras expressamente referidas neste 
+Código: 
+(...) 
+XII – regulamentar, durante os debates, a intervenção de uma das partes, quando a outra estiver com a 
+palavra, podendo conceder até 3 (três) minutos para cada aparte requerido, que serão acrescidos ao tempo 
+desta última. 
+  
+10.7.5. Sociedade indefesa: 
+O juiz pode reconhecer que o acusado é indefeso porque seu defensor não atua corretamente.  
+
+ 
+ 
+24 
+www.g7juridico.com.br 
+ 
+A doutrina defende a possibilidade de aplicação da sociedade indefesa nos casos em que o MP atua de forma 
+desidiosa - o juiz deve comunicar os órgãos correcionais. 
+ 
+Em ambos os casos, o juiz deve dissolver o Conselho de Sentença e designar nova data para julgamento.  
+  
+CPP 
+Art. 497.  São atribuições do juiz presidente do Tribunal do Júri, além de outras expressamente referidas neste 
+Código: 
+(...) 
+V – nomear defensor ao acusado, quando considerá-lo indefeso, podendo, neste caso, dissolver o Conselho e 
+designar novo dia para o julgamento, com a nomeação ou a constituição de novo defensor; 
+  
+10.7.6. Acusado indefeso: 
+- Sustentação oral realizada em tempo reduzido e deficiência de defesa técnica; 
+  
+STJ: “(...) Na hipótese, busca-se a invalidação da Sessão do Plenário do Júri sob a alegação de que o causídico 
+constituído à época não desempenhou fielmente a defesa do paciente em plenário tendo em vista que a sua 
+sustentação oral, descontados os cumprimentos iniciais, durou apenas 7 minutos, tempo esse que se 
+mostraria exíguo, irrisório e ineficaz. Ressalta-se que, diante das peculiaridades do Tribunal do Júri, o fato de 
+ter havido sustentação oral em plenário por tempo reduzido não implica, necessariamente, a conclusão de 
+que o réu esteve indefeso. Principalmente quando se verifica a ausência de recursos das partes ou de alguns 
+resultados concretos, a sugerir a conformidade entre acusação e defesa. A própria alegação da nulidade, sem 
+a sua efetiva demonstração, e por meio de habeas corpus – meio impugnativo de cognoscibilidade estreita –, 
+inviabiliza aferir se houve ou não a inquinada deficiência defensiva, que não pode ser reconhecida apenas 
+porque a sustentação oral foi sucinta e o julgamento culminou em resultado contrário aos interesses do réu. 
+(STJ, 6ª Turma, HC 365.008/PB, Rel. Min. Sebastião Reis Júnior, j. 17/04/2018, DJe 21/05/2018). 
+   
+Informativo n. 970 do STF (16/03/2020): a Segunda Turma, em conclusão, negou provimento a agravo 
+regimental em habeas corpus no qual se sustentava a ocorrência de nulidade absoluta, consistente na suposta 
+ausência de defesa do agravante quando de seu julgamento e condenação perante o Tribunal do Júri. No caso, 
+o Ministério Público proferiu sustentação oral perante o conselho de sentença por uma hora e meia e, ao final, 
+
+ 
+ 
+25 
+www.g7juridico.com.br 
+requereu a absolvição do acusado. Ato contínuo, a defesa técnica nomeada pelo ora agravante requereu 
+igualmente a absolvição, em manifestação que durou três minutos. De acordo com a impetração, cabe ao 
+magistrado declarar o réu indefeso ainda que ele tenha mantido o mesmo patrono após o julgamento que 
+culminou em sua condenação, e que a sustentação oral, de duração tão pequena, não consubstanciou defesa 
+mínima, efetiva ou substancial. A Turma destacou que o agravante foi acompanhado pela sua defesa na sessão 
+de julgamento pelo Tribunal do Júri realizada na origem, tendo reiterado o mandato conferido ao seu defensor 
+na interposição da apelação. Além disso, no caso, não houve ausência de defesa, de modo que descabe cogitar 
+de nulidade absoluta. Assim, se houve nulidade, foi apenas relativa, a qual depende da demonstração de 
+efetivo prejuízo, o que não ocorreu. Não se pode classificar como insatisfatória a atuação do advogado, que 
+exerceu a defesa de acordo com a estratégia que considerou melhor no caso. Nesse sentido, a sustentação 
+oral mais sucinta pode funcionar em benefício da defesa. (STF, 2ª Turma, HC 164.535 AgR/RJ, Rel. Min. Cármen 
+Lúcia, j. 17/03/2020). 
+   
+(MP-SP 2025) - Assinale a alternativa correta a respeito dos debates no Tribunal do Júri. 
+(A) Caberá ao juiz presidente regulamentar os apartes requeridos pelas partes, podendo, no entanto, proibi-
+los, caso entenda ser medida necessária à manutenção do decoro e da ordem no julgamento. 
+(B) Não será permitida a leitura de documento ou a exibição de objeto que não tiver sido juntado aos autos 
+com a antecedência mínima de três dias úteis. A proibição compreende a leitura de jornais ou qualquer outro 
+escrito, bem como a exibição de vídeos, gravações, fotografias, laudos, quadros, croqui ou qualquer outro 
+meio assemelhado, cujo conteúdo versar sobre os índices de criminalidade na comarca ou se referir à matéria 
+de fato submetida a apreciação e julgamento dos jurados.  
+(C) Concluídos os debates, o juiz presidente prestará os esclarecimentos eventualmente solicitados pelos 
+jurados. O juiz presidente poderá dissolver o Conselho de Sentença para verificação de fato essencial para o 
+julgamento da causa. Se houver necessidade de prova pericial, o juiz presidente nomeará perito e formulará 
+quesitos. As partes também podem formulá-los e indicar assistentes técnicos. 
+(D) O defensor não poderá inovar na tréplica, apresentando tese até então não debatida nos autos. Caso isso 
+aconteça, o juiz presidente não poderá conceder ao acusador tempo adicional para refutar os argumentos da 
+defesa, que tem sempre o direito de falar por último. Assim, o juiz deverá dissolver o Conselho de Sentença, 
+diante da manifesta impossibilidade de assegurar o princípio da igualdade entre as partes. 
+(E) Acarreta nulidade a referência feita pelo acusador à decisão que, em audiência de custódia, converteu 
+prisão em flagrante em preventiva, com fundamento no perigo gerado pelo estado de liberdade do imputado. 
+GABARITO: C 
+
+ 
+ 
+26 
+www.g7juridico.com.br 
+  
+11. QUESITAÇÃO. 
+Os quesitos são perguntas realizadas aos jurados. 
+ 
+Os jurados são submetidos ao sistema da íntima convicção - eles votam por meio de duas cédulas - sim e não 
+- e não fundamentam o voto. 
+ 
+O quesito deve ser formulado de forma simples, com proposições afirmativas para evitar qualquer dúvida aos 
+jurados. 
+ 
+São fontes dos quesitos: a decisão de pronúncia, as alegações das partes e o interrogatório do acusado. 
+ 
+Existindo mais de um crime ou mais de um acusado os quesitos devem ser formulados em separado para cada 
+crime e para cada acusado. 
+ 
+Obs.1.: havendo mais de um acusado, os quesitos serão formulados em séries distintas. Logo, a absolvição (ou 
+condenação) de um corréu não interfere no destino do outro (CPP, art. 483, § 6º). 
+  
+Obs.2: em caso de delitos conexos, formula-se em primeiro lugar os quesitos pertinentes ao crime doloso 
+contra a vida, para, em seguida, serem quesitados os demais delitos. 
+  
+SISTEMA UTILIZADO PARA QUESITAÇÃO. 
+  
+ANTES DA LEI
+ Nº 11.689/08 
+DEPOIS DA LEI
+ Nº 11.689/08 
+Era utilizado apenas o sistema francês: o 
+veredito era colhido através da formulação de 
+vários quesitos aos jurados. 
+Passamos a adotar um sistema misto (francês e 
+anglo-americano): ainda são feitos vários 
+quesitos aos jurados, tal como acontecia antes 
+da Lei n. 11.689/08 (sistema francês). No 
+entanto, passou a existir um quesito genérico 
+sobre a absolvição do acusado (sistema anglo-
+
+ 
+ 
+27 
+www.g7juridico.com.br 
+americano). A inovação está prevista no art. 
+483, § 2º, do CPP. 
+ 
+- LEITURA DOS QUESITOS. 
+Antes de encaminhar os jurados para sala de votação, o juiz deve realizar a leitura dos quesitos para 
+oportunizar eventuais impugnações das partes sob pena de preclusão. 
+ 
+CPP 
+Art. 484.  A seguir, o presidente lerá os quesitos e indagará das partes se têm requerimento ou reclamação a 
+fazer, devendo qualquer deles, bem como a decisão, constar da ata. 
+Parágrafo único.  Ainda em plenário, o juiz presidente explicará aos jurados o significado de cada quesito.     
+ 
+- VOTAÇÃO. 
+Cédulas (CPP, art. 486): a cada um dos sete jurados serão entregues cédulas dobráveis de papel opaco, uma 
+com a palavra “sim” e outra com a palavra “não”. Em seguida, o oficial de justiça recolherá em urnas separadas 
+as cédulas relativas aos votos e as não utilizadas, após o que o juiz-presidente determinará que o escrivão 
+registre no termo a votação de cada quesito. 
+ 
+- Contradição e prejudicialidade: 
+Em caso de contradição, o juiz deve repetir os quesitos. 
+ 
+A prejudicialidade ocorre quando uma resposta impede que um novo quesito seja apresentado aos jurados - 
+é possível desde que a qualificadora possua natureza objetiva(exemplo: homicídio qualificado privilegiado = 
+“A” mata por relevante valor moral com uso de fogo - nesse caso o privilégio possui natureza subjetiva e a 
+qualificadora natureza objetiva, caso o jurado responda de forma afirmativa para o privilegio, 
+automaticamente estão prejudicadas as qualificadoras de natureza subjetiva).  
+ 
+CPP 
+
+ 
+ 
+28 
+www.g7juridico.com.br 
+Art. 490.  Se a resposta a qualquer dos quesitos estiver em contradição com outra ou outras já dadas, o 
+presidente, explicando aos jurados em que consiste a contradição, submeterá novamente à votação os 
+quesitos a que se referirem tais respostas. 
+Parágrafo único.  Se, pela resposta dada a um dos quesitos, o presidente verificar que ficam prejudicados os 
+seguintes, assim o declarará, dando por finda a votação.      
+ 
+- Ambas as Turmas Criminais do STJ entendem que haverá contradição na resposta dos quesitos quando a 
+negativa de autoria for a única defesa apresentada e, afastado o argumento com a votação positiva quanto 
+ao segundo quesito, houver a absolvição pelo quesito genérico, o que permite a renovação do questionário. 
+Ora, se a tese da defesa foi, única e exclusivamente, negativa de autoria, a absolvição reconhecida pelos 
+jurados, no terceiro quesito (obrigatório) conflita com a resposta afirmativa dos leigos para os dois primeiros. 
+Plausível, portanto, e até recomendada a repetição da série quesitária, após explicação aos jurados sobre o 
+ocorrido, nos termos do art. 490 do CPP. Nesse sentido: STJ, 5ª Turma, AgRg no HC 695.442/SP, Rel. Min. 
+Reynaldo Soares da Fonseca, j. 19.10.2021, DJe 25.10.2021; STJ, 6ª Turma, AgRg no REsp 1.610.764/SP, Rel. 
+Min. Maria Thereza de Assis Moura, j. 14/08/2018, DJe 29/08/2018; STJ, 5ª Turma, HC 421.422/SP, Rel. Min. 
+Jorge Mussi, j. 06.06.2019, DJe 12.06.2019. 
+  
+(MPE- PROMOTOR DE JUSTIÇA SUBSTITUTO – MP/PR - 2017).  Aponte a alternativa correta: 
+(A) Flúvio é absolvido pelo júri por negativa ao quesito da autoria e, depois de transitado em julgado tal 
+veredito, a polícia reúne novas provas, inclusive que Lindoro atirou também contra a vítima; a absolvição de 
+Flúvio enseja automaticamente falta de justa causa de denúncia porventura oferecida contra Lindoro. 
+(B) Flúvio responde por crimes de homicídio e aborto, contra vítimas distintas, mas num mesmo contexto 
+fático; decidindo o juiz que não se trata de crime de homicídio, mas sim, lesão corporal seguida de morte e 
+aborto, remeterá os autos ao juízo comum, ante a incompetência do júri popular. 
+(C) Constando no dispositivo da decisão de pronúncia o concurso material de infrações, o juizpresidente do 
+júri fica vinculado a este particular da pronúncia para formular a quesitação, no entanto, cada crime será 
+julgado pelos jurados em séries distintas 
+(D) Sendo dois acusados submetidos a júri numa mesma sessão de julgamento, inocentado um deles, por meio 
+do acatamento pelo júri do quesito genérico de absolvição, isto nem sempre implica a prejudicialidade dos 
+quesitos referentes ao coautor, que ainda não foi julgado pelos jurados. 
+
+ 
+ 
+29 
+www.g7juridico.com.br 
+(E) Se Flúvio e Lindoro respondem homicídio em coautoria, a absolvição sumária de Flúvio após a instrução na 
+primeira fase implicará sempre estendê-la a Lindoro, ainda que em sede de recurso; o mesmo não ocorre se 
+Flúvio for impronunciado. 
+Gabarito: D 
+ 
+- ORDEM DOS QUESITOS. 
+CPP 
+Art. 483.  Os quesitos serão formulados na seguinte ordem, indagando sobre: 
+I – a materialidade do fato; 
+II – a autoria ou participação; 
+III – se o acusado deve ser absolvido; 
+IV – se existe causa de diminuição de pena alegada pela defesa; 
+V – se existe circunstância qualificadora ou causa de aumento de pena reconhecidas na pronúncia ou em 
+decisões posteriores que julgaram admissível a acusação. 
+§ 1o  A resposta negativa, de mais de 3 (três) jurados, a qualquer dos quesitos referidos nos incisos I e II do 
+caput deste artigo encerra a votação e implica a absolvição do acusado. 
+§ 2o  Respondidos afirmativamente por mais de 3 (três) jurados os quesitos relativos aos incisos I e II do caput 
+deste artigo será formulado quesito com a seguinte redação: 
+O jurado absolve o acusado? 
+§3o  Decidindo os jurados pela condenação, o julgamento prossegue, devendo ser formulados quesitos sobre: 
+I – causa de diminuição de pena alegada pela defesa; 
+II – circunstância qualificadora ou causa de aumento de pena, reconhecidas na pronúncia ou em decisões 
+posteriores que julgaram admissível a acusação. 
+§4o  Sustentada a desclassificação da infração para outra de competência do juiz singular, será formulado 
+quesito a respeito, para ser respondido após o 2o (segundo) ou 3o (terceiro) quesito, conforme o caso.         
+§5o  Sustentada a tese de ocorrência do crime na sua forma tentada ou havendo divergência sobre a tipificação 
+do delito, sendo este da competência do Tribunal do Júri, o juiz formulará quesito acerca destas questões, 
+para ser respondido após o segundo quesito. 
+§6o  Havendo mais de um crime ou mais de um acusado, os quesitos serão formulados em séries distintas.  
+  
+1º) MATERIALIDADE DO FATO (CPP, art. 483, I): 
+
+ 
+ 
+30 
+www.g7juridico.com.br 
+1º) no dia (...), na rua (...), a vítima foi atingida por disparos de arma de fogo que causaram as lesões descritas 
+no laudo de fls. (...)? 
+2º) Essas lesões foram a causa eficiente da morte da vítima? 
+   
+2º) AUTORIA OU PARTICIPAÇÃO: 
+1) Autoria: Tício foi o autor dos disparos referidos no primeiro quesito? 
+2) Coautoria: Ao pilotar a motocicleta usada na abordagem da vítima, Mévio concorreu para a conduta referida 
+no quesito anterior? 
+3) Participação: Fulano, ao instigar o atirador, concorreu de alguma forma para realização dos disparos? 
+ 
+3º) TENTATIVA OU DESCLASSIFICAÇÃO PARA OUTRO CRIME DA COMPETÊNCIA DO JÚRI: 
+Exemplo de tentativa: Tício, assim agindo, deu início à execução de um crime de homicídio, que não se 
+consumou por circunstâncias alheias à sua vontade, consistente na imediata intervenção de policiais que 
+passavam pelo local? Se os jurados responderem “sim”, estão reconhecendo a existência de tentativa de 
+homicídio. Se disserem “não”, houve desclassificação para o crime de lesão corporal, com a consequente 
+transferência da competência do julgamento para o juiz presidente, encerrando-se a votação (CPP, art. 492, § 
+1º). 
+ 
+MP/GO (FGV – 2026) – Ao tratar da quesitação no âmbito do Tribunal do Júri, a legislação processual preconiza 
+que os quesitos serão redigidos em proposições afirmativas, simples e distintas, de modo que cada um deles 
+possa ser respondido com suficiente clareza e necessária precisão. Na sua elaboração, o presidente levará em 
+conta os termos da pronúncia ou das decisões posteriores que julgaram admissível a acusação, do 
+interrogatório e das alegações das partes. Considerando a narrativa apresentada e as disposições do Código 
+de Processo Penal que orientam a estruturação dos quesitos, analise as afirmativas a seguir. 
+I. Sustentada a desclassificação da infração para outra de competência do juiz singular, será formulado quesito 
+a respeito, para ser respondido após o segundo ou terceiro quesito, conforme o caso. 
+II. Sustentada a tese de ocorrência do crime na sua forma tentada ou havendo divergência sobre a tipificação 
+do delito, sendo este da competência do Tribunal do Júri, o juiz formulará quesito acerca destas questões, 
+para ser respondido após o segundo quesito. 
+III. Havendo mais de um crime ou mais de um acusado, os quesitos serão formulados em séries distintas. 
+ À luz das disposições do Código de Processo Penal, está correto o que se afirma em: 
+(A) I, apenas. 
+
+ 
+ 
+31 
+www.g7juridico.com.br 
+(B) II, apenas. 
+(C) III, apenas. 
+(D) I e III, apenas. 
+(E) I, II e III. 
+GABARITO: E 
+ 
+MP-MG 2023. Considere o caso e as assertivas numeradas abaixo para, à luz do Código de Processo Penal e 
+da Jurisprudência do Superior Tribunal de Justiça, assinalar a alternativa CORRETA: O sargento James 
+Buchanan Barnes foi levado a julgamento em sessão plenária do Tribunal do Júri da Comarca de 
+Camanducaia/MG, pronunciado por crimes de homicídio qualificado por motivo torpe, emprego de explosivo 
+e recurso que impossibilitou a defesa da vítima (art. 121, p. 2, I, III e IV, CP) e porte ilegal de arma de fogo de 
+uso restrito (art. 16, Lei 10.826/03). Em relação ao crime de homicídio qualificado, o Ministério Público 
+sustentou integralmente a acusação; a Defesa, por sua vez, pediu a absolvição, sustentando que o réu agiu 
+sob o pálio da excludente de ilicitude do estrito cumprimento do dever legal; e, subsidiariamente, a 
+desclassificação para o crime de explosão com resultado morte (art. 251, c/c art. 258, ambos do a Código 
+Penal) por ausência de dolo homicida. Em relação ao crime de porte ilegal de arma de fogo de uso restrito, o 
+Ministério Público requereu a desclassificação para o crime de porte ilegal de arma de fogo de uso permitido 
+e a Defesa manifestou-se de acordo com a pretensão desclassificatória ministerial. 
+I. Sustentando a defesa tese subsidiária de desclassificação para crime de competência do juiz singular, deve 
+o respectivo quesito ser formulado após os referentes à materialidade do fato, à autoria e ao obrigatório “o 
+jurado absolve o acusado”. 
+II. Se houver desclassificação imprópria na votação da primeira série de quesitos (referente ao homicídio 
+doloso), a segunda série, referente ao crime conexo de porte de arma, deverá ser votada pelo Conselho de 
+Sentença.  
+III. Não havendo tese absolutória em relação ao crime conexo, o quesito “o jurado absolve o acusado” não 
+deve ser formulado na segunda série de quesitos, porquanto obrigatório apenas em relação aos crimes 
+dolosos contra a vida. 
+Apenas o item I é verdadeiro. 
+B) Apenas o item II é verdadeiro. 
+C) Apenas os itens I e III são verdadeiros. 
+D) Apenas os itens II e III são verdadeiros. 
+GABARITO: A 
+
+ 
+ 
+32 
+www.g7juridico.com.br 
+  
+4º) SE O ACUSADO DEVE SER ABSOLVIDO (CPP, art. 483, III): 
+ 
+Obs. 1: (des) necessidade de formulação do quesito absolutório genérico quando as teses defensivas 
+versarem exclusivamente sobre a inexistência do fato delituoso e negativa de autoria; 
+O tema é controverso; 
+- 1ª corrente: entende que esse quesito sempre deve ser apresentado aos jurados, independente da tese 
+trabalhada pela defesa; 
+- 2ª defesa: em caso de reconhecimento da negativa de autoria, esse quesito não deve ser realizado. 
+ 
+STJ: Em situações nas quais a negativa de autoria é a única proposição defensiva, a absolvição do agente no 
+terceiro quesito não deve subsistir quando houve votação positiva dos dois primeiros, ocasião em que os 
+jurados rejeitaram a tese da defesa, porquanto afirmaram ser o acusado o autor do delito. (STJ, 6ª Turma, 
+AgRg no AREsp 2.756.710-SP, Rel. Min. Rogerio Schietti Cruz, j. 17.12.2024, DJEN 23.12.2024). 
+  
+Obs. 2: (des) necessidade de individualização do quesito absolutório diante da existência de duas ou  mais 
+teses defensivas; 
+ 
+Em determinadas situações a tese defensiva versa sobre legítima defesa, coação moral irresistível, estado de 
+necessidade etc. - nesses casos, questiona-se se o quesito absolutório genérico deve ser individualizado. 
+ 
+- 1ª corrente: há necessidade - posição minoritária. 
+- 2ª corrente: em regra, não há necessidade (sob pena de quesitar matéria de direito, vez que os jurados 
+apenas são quesitados sobre matéria de fato). A exceção diz respeito à eventual inimputabilidade por ser 
+necessário identificar se a absolvição decorre da inimputabilidade e gera a aplicação de medida de segurança, 
+ou se decorre de uma legítima defesa por ex. 
+  
+Obs. 3: cabimento da apelação interposta pela acusação com base no art. 593, III, “d”, do CPP, se acaso o 
+acusado vier a ser absolvido com base nesse quesito, ou se tal recurso seria exclusivo da defesa para atacar 
+eventual decisão condenatória do júri; 
+  
+CPP 
+
+ 
+ 
+33 
+www.g7juridico.com.br 
+Art. 593. Caberá apelação no prazo de 5 (cinco) dias: 
+(...) 
+III - das decisões do Tribunal do Júri, quando:  (Redação dada pela Lei nº 263, de 23.2.1948) 
+(…) 
+d) For a decisão dos jurados manifestamente contrária à prova dos autos. 
+ 
+Teses de Repercussão Geral fixadas no Tema n. 1.087: 1. É cabível recurso de apelação com base no artigo 
+593, III, ‘d’, do Código de Processo Penal, nas hipóteses em que a decisão do Tribunal do Júri, amparada em 
+quesito genérico, for considerada pela acusação como manifestamente contrária à prova dos autos; 2. O 
+Tribunal de Apelação não determinará novo Júri quando tiver ocorrido a apresentação, constante em Ata, de 
+tese conducente à clemência ao acusado, e esta for acolhida pelos jurados, desde que seja compatível com a 
+Constituição, os precedentes vinculantes do Supremo Tribunal Federal e com as circunstâncias fáticas 
+apresentadas nos autos. 
+Paradigma: STF, Pleno, ARE 1.225.185/MG, Rel. Min. Edson Fachin, j. 03.10.2024. 
+  
+5º) CAUSA DE DIMINUIÇÃO ALEGADA PELA DEFESA (CPP, art. 483, § 3º, I): 
+As causas de diminuição de pena devem ser quesitadas obrigatoriamente sob pena de nulidade absoluta. 
+ 
+Súmula 162 do STF: é absoluta a nulidade do julgamento pelo júri, quando os quesitos da defesa não precedem 
+aos das circunstâncias agravantes. 
+ 
+O termo “circunstâncias agravantes” é utilizado de forma genérica - a súmula continua válida. 
+ 
+Atualmente, as circunstâncias agravantes e atenuantes não são quesitadas aos jurados - são de competência 
+do juiz presidente. 
+ 
+TJ/SP (2025 – VUNESP) - Segundo as normas que regem o julgamento pelo tribunal do júri, assinale a 
+alternativa correta. 
+(A) É válido o julgamento ulterior pelo Júri com a participação de jurado que funcionou em julgamento anterior 
+do mesmo processo. 
+(B) É absoluta a nulidade do julgamento, pelo Júri, por falta de quesito obrigatório. 
+(C) O desaforamento pode ser determinado durante a fase investigatória. 
+
+ 
+ 
+34 
+www.g7juridico.com.br 
+(D) Se os jurados entenderem que o réu praticou fato definido como crime e ocorrer a desclassificação para a 
+competência do juiz singular, este necessariamente proferirá sentença condenatória. 
+GABARITO: B 
+ 
+- Embora seja necessária a quesitação aos jurados sobre a incidência das minorantes, a escolha do quantum 
+de diminuição de pena cabe ao juiz sentenciante, e não ao Júri. Nessa linha: STJ, 5ª Turma, REsp 1.973.397/MG, 
+Rel. Min. Ribeiro Dantas, j. 06.09.2022. 
+  
+MP/RS 2023 - Assinale a alternativa correta. 
+(A) No caso de impronunciar o réu ou absolvê-lo sumariamente quanto ao crime de competência originária 
+do Tribunal do Júri, caberá ao juiz presidente decidir desde logo sobre o mérito de eventuais crimes conexos, 
+ressalvados os casos em que estes sejam da competência do Juizado Especial Criminal. 
+(B) Ainda que preclusa a decisão de pronúncia, havendo circunstância superveniente que altere a classificação 
+do crime, o juiz ordenará abertura de vista ao Ministério Público, que neste caso poderá promover aditamento 
+tanto objetivo quanto subjetivo. 
+(C) Acolhida pelos Jurados a tese defensiva de homicídio privilegiado, restam prejudicadas eventuais 
+qualificadoras de cunho subjetivo, que mesmo constando da denúncia e acolhidas pela decisão de pronúncia 
+não deverão ser submetidas ao Conselho de Sentença. 
+(D) Em caso de homicídio consumado, a tese defensiva de negativa de dolo, quando alegada pela defesa, será 
+submetida aos Jurados, devendo o quesito correspondente ser formulado logo após aquele de que trata o 
+inciso III, do art. 483 do CPP. 
+(E) O jurado que tiver integrado o Conselho de Sentença nos 24 (vinte e quatro) meses antecedentes à 
+publicação da lista geral fica dela excluído, devendo quanto a isso a referida lista ser atualizada anualmente.  
+GABARITO: C 
+  
+(MPE- PROMOTOR DE JUSTIÇA SUBSTITUTO – MP/PR - 2017) . Sobre quesitação no Tribunal do Júri e votação 
+dos jurados, é correto afirmar: 
+(A) Os quesitos são elaborados pelo juiz-presidente do júri exclusivamente com base na pronúncia e no 
+interrogatório do réu, podendo as partes, quando da leitura dos quesitos, solicitarem correções. 
+(B) Caso algum jurado considere a falta de algum quesito reputado como obrigatório, apontará a falha ao juiz 
+quando da leitura das perguntas na sala especial ou secreta, na forma da lei, sendo cogente a formulação do 
+
+ 
+ 
+35 
+www.g7juridico.com.br 
+quesito pelo magistrado, haja vista serem os jurados juízes naturais da causa, não podendo as partes se 
+manifestarem na ocasião. 
+(C) Devem ser formulados quesitos na seguinte ordem legal: materialidade do crime, autoria ou participação 
+do acusado, se o jurado absolve ou não o réu, causas de aumento de pena e de diminuição de pena (se 
+existentes), incumbindo-se ao juiz deliberar sobre agravantes e atenuantes, desde que alegadas pelas partes 
+nos debates. 
+(D) Gera nulidade absoluta a circunstância do jurado, que inicialmente votou com a minoria vencida pelo 
+reconhecimento de negativa de autoria para absolver o acusado, mudar seu voto na sequência para responder 
+“não” à pergunta: “O jurado absolve o acusado?”. 
+(E) Apresentados os quesitos, se ambas as partes objetam a falta de um quesito sobre a tese de homicídio 
+privilegiado, efetivamente levantada pela defesa nos debates, deve o juiz-presidente formular pergunta a 
+respeito, sob a pena de decretação de nulidade absoluta do júri, em sede de eventual recurso da defesa. 
+Gabarito: E 
+  
+6º) Qualificadora ou causa de aumento de pena: 
+Ex. Qualificadora do motivo fútil: o acusado agiu por motivo fútil consistente numa briga de trânsito? 
+Ex. Majorante do homicídio contra criança ou adolescente: a vítima era menor de 14 anos e o acusado tinha 
+consciência dessa circunstância? 
+  
+AGRAVANTES E ATENUANTES. 
+Atualmente, as circunstâncias agravantes e atenuantes não são quesitadas aos jurados - elas são analisadas 
+pelo juiz presidente. 
+ 
+CPP. 
+Art. 492.  Em seguida, o presidente proferirá sentença que: (Redação dada pela Lei nº 11.689, de 2008) 
+I – no caso de condenação: (Redação dada pela Lei nº 11.689, de 2008) 
+(...) 
+b) considerará as circunstâncias agravantes ou atenuantes alegadas nos debates; (Incluído pela Lei nº 11.689, 
+de 2008) 
+  
+CPP. 
+
+ 
+ 
+36 
+www.g7juridico.com.br 
+Art. 385.  Nos crimes de ação pública, o juiz poderá proferir sentença condenatória, ainda que o Ministério 
+Público tenha opinado pela absolvição, bem como reconhecer agravantes, embora nenhuma tenha sido 
+alegada. 
+  
+- Reconhecimento de Agravante Definida Também Como Qualificadora. 
+O juiz não pode reconhecer como agravante algo que também é uma qualificadora do crime se ela não consta 
+da pronúncia. 
+  
+CP. 
+Art. 61 - São circunstâncias que sempre agravam a pena, quando não constituem ou qualificam o crime: 
+(Redação dada pela Lei nº 7.209, de 11.7.1984) 
+(...) 
+II - ter o agente cometido o crime: (Redação dada pela Lei nº 7.209, de 11.7.1984) 
+a) por motivo fútil ou torpe; 
+b) para facilitar ou assegurar a execução, a ocultação, a impunidade ou vantagem de outro crime; 
+ 
+Art. 121. Matar alguém: 
+(...) 
+§ 2° Se o homicídio é cometido: 
+(...) 
+II - por motivo fútil; 
+V - para assegurar a execução, a ocultação, a impunidade ou vantagem de outro crime: 
+(...) 
+  
+- (Im) possibilidade de aplicação da atenuante da confissão espontânea fundada em confissão extrajudicial 
+que conste dos autos e tenha servido à apuração dos fatos, ainda que a matéria não tenha sido debatida 
+em plenário; 
+  
+STJ: Em processos de competência do Tribunal do Júri, o juiz togado pode reconhecer e aplicar a atenuante 
+da confissão espontânea fundada em confissão extrajudicial que conste dos autos e tenha servido à apuração 
+dos fatos, ainda que a matéria não tenha sido debatida em plenário. A controvérsia consiste em saber se, em 
+processos de competência do Tribunal do Júri, o reconhecimento da atenuante da confissão espontânea 
+
+ 
+ 
+37 
+www.g7juridico.com.br 
+decorrente de confissão extrajudicial, ainda que a circunstância não tenha sido objeto de debate em plenário, 
+ofende o art. 492, I, b, do CPP e a soberania dos veredictos. A Terceira Seção do Superior Tribunal de Justiça, 
+no julgamento do Tema n. 1.194, pacificou o entendimento de que a atenuante genérica da confissão 
+espontânea, prevista no art. 65, inciso III, alínea d, do Código Penal, é apta a abrandar a pena 
+independentemente de ter sido utilizada na formação do convencimento do julgador e mesmo que existam 
+outros elementos probatórios suficientes, desde que não haja retratação ou, havendo-a, que a confissão tenha 
+servido à apuração dos fatos. (...) 
+ 
+(...) O art. 492, inciso I, alínea b, do Código de Processo Penal, estabelece que o juiz presidente "considerará 
+as circunstâncias agravantes ou atenuantes alegadas nos debates", contudo, não exclui a possibilidade de o 
+magistrado reconhecer e aplicar a atenuante da confissão extrajudicial constante dos autos, ainda que não 
+expressamente ventilada pela defesa perante o Conselho de Sentença. Com a alteração procedimental 
+promovida pela Lei n. 11.689/2008, expurgou-se do questionário submetido aos jurados a indagação 
+específica acerca das circunstâncias agravantes e atenuantes. A análise de tais vetores foi transferida de forma 
+exclusiva ao juiz togado por ocasião da dosimetria da pena. Cumpre ressaltar que a regra de julgamento das 
+decisões do Tribunal do Júri é pautada pelo princípio da íntima convicção dos jurados, limitados ao 
+reconhecimento da materialidade, da autoria e das circunstâncias fático-jurídicas essenciais da imputação, 
+sendo a valoração técnico-jurídica de agravantes e atenuantes tarefa própria do juiz presidente, de modo que 
+o reconhecimento da atenuante em grau recursal, com base na confissão extrajudicial, não viola a soberania 
+dos veredictos. Sendo assim, a razão de decidir firmada no Tema n. 1.194 do STJ é plenamente aplicável aos 
+crimes dolosos contra a vida, não configurando ofensa à lei federal ou à soberania dos veredictos o agir do 
+Tribunal de origem que, em sede de apelação, reconhece a atenuante em favor do réu com base no acervo 
+processual. (STJ, 5ª Turma, REsp 2.257.660/MG, Rel. Min. Maria Marluce Caldas, j. 03.06.2026, DJEN 
+10.06.2026). 
+   
+12. DESCLASSIFICAÇÃO PELOS JURADOS. 
+A desclassificação ocorre quando os jurados entendem não se tratar de crime doloso contra a vida. 
+ 
+Nesse caso, o juiz presidente deve julgar a imputação desclassificada e eventuais crimes conexos. 
+ 
+
+ 
+ 
+38 
+www.g7juridico.com.br 
+Cuidado para não confundir a desclassificação com a absolvição do crime doloso contra a vida - se os jurados 
+absolvem o acusado em relação ao crime doloso contra a vida é porque existe competência e, por 
+consequência, eles também julgam as infrações conexas. 
+  
+- Desclassificação e Infração de Menor Potencial Ofensivo. 
+Se da classificação resultar a necessidade de julgamento, pelo juiz presidente, de crime de menor potencial 
+ofensivo, o processo não precisa ser encaminhado ao JECRIM, basta a aplicação da Lei 9.099/95. 
+  
+CPP. 
+Art. 492 (...) 
+§ 1º Se houver desclassificação da infração para outra, de competência do juiz singular, ao presidente do 
+Tribunal do Júri caberá proferir sentença em seguida, aplicando-se, quando o delito resultante da nova 
+tipificação for considerado pela lei como infração penal de menor potencial ofensivo, o disposto nos arts. 69 
+e seguintes da Lei no 9.099, de 26 de setembro de 1995. (Redação dada pela Lei nº 11.689, de 2008) 
+  
+- Desclassificação pelos jurados e competência para o julgamento dos crimes conexos e/ou continentes: 
+  
+CPP 
+Art. 492 (...) 
+§ 2º Em caso de desclassificação, o crime conexo que não seja doloso contra a vida será julgado pelo juiz 
+presidente do Tribunal do Júri, aplicando-se, no que couber, o disposto no § 1o deste artigo. (Redação dada 
+pela Lei nº 11.689, de 2008) 
+  
+- Absolvição pelos jurados e competência para o julgamento dos crimes conexos e/ou continentes: a 
+absolvição demonstra a competência dos jurados, de forma que cabe a eles o julgamento dos crimes conexos. 
+   
+MP/SP 2023 - Em relação ao procedimento dos crimes dolosos contra a vida, é lícito afirmar: 
+(A) A leitura de obras jurídicas em plenário do júri é causa de nulidade do julgamento. 
+(B) É defeso ao Ministério Público recorrer contra decisão absolutória do Conselho de Sentença, sob o 
+argumento de ser manifestamente contrária à prova dos autos. 
+(C) Em homenagem à plenitude do direito de defesa, o advogado do acusado terá direito à tréplica, posto que 
+o Ministério Público não tenha se manifestado na réplica. 
+
+ 
+ 
+39 
+www.g7juridico.com.br 
+(D)  Todas as alternativas estão INCORRETAS. 
+(E)  Operando-se a desclassificação em plenário em relação ao crime doloso contra a vida, os jurados 
+continuarão competentes para a apreciação dos delitos conexos. 
+GABARITO: D 
+  
+(MP/MG – maio de 2018). Examine as alternativas abaixo, relativas ao Tribunal do Júri, assinalando a correta: 
+a) No plenário, após o interrogatório do acusado pelo juiz, por seu intermédio a ele formularão perguntas, 
+nesta ordem, o Ministério Público, o assistente, o querelante e o defensor; 
+b) Se o Conselho de Sentença promover a desclassificação, própria ou imprópria, do crime inicialmente 
+atribuído à competência do Tribunal do Júri, serão ele e o conexo julgados pelo juiz presidente;  
+c) O prazo decadencial para o ofertamento de representação, na hipótese em que o Tribunal do Júri 
+desclassifique crime de homicídio tentado para lesões corporais leves, corre, segundo pacífico entendimento, 
+da data do conhecimento da autoria; 
+d) Não tendo sido nesse particular alterada a disciplina original do CPP, aos jurados devem ser submetidos, 
+obrigatoriamente, quesitos relativos às agravantes e atenuantes alegadas pelas partes. 
+ GABARITO: B 
+  
+  
+  
+  
+  
+  
+  
+  
+  
+ 
+ 
+ 

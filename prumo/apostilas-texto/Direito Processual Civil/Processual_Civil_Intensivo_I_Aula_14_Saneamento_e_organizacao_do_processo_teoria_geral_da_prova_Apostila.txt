@@ -1,0 +1,1324 @@
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+DIREITO PROCESSUAL CIVIL 
+FERNANDO GAJARDONI 
+AULA 14 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+ 
+ 
+Tema: Saneamento e organização do processo e Teoria Geral da Prova 
+ 
+ 
+ 
+Sumário 
+Saneamento/organização do processo  (357 CPC) 
+1.  Só se houver necessidade instrução/provas (do contrário julgamento cf estado) 
+2.Forma: regra geral escrita (sem audiência - faculdade) 
+3. Objetivos (357, caput, CPC) 
+4. Particularidades 
+Teoria Geral da Prova 
+1. Generalidades sobre a prova (conceito: aspectos objetivo e subjetivo) (garantia constitucional – direito não absoluto: 5º, LVI, CF e 448, II, CPC) 
+2. Classificação das provas (principais) 
+3. Padrão da atipicidade (369 CPC) e provas ilícitas (uso do art. 157 CPP) 
+4. Prova emprestada (art. 372 CPC): requisitos 
+5. Ata notarial (art. 384 CPC) 
+6. Produção antecipada de provas (art. 381 CPC) (direito autônomo) 
+7. Objeto da prova (“alegações” de fato) (controvertidos) (relevantes – 370, pu)  
+8. Prova do direito – EXCEPCIONAL (376 CPC) 
+9. Fatos que independem de provas (374 CPC) 
+10. Destinatário da prova (princípios da comunhão universal da prova e da aquisição processual) (a questão da desistência das testemunhas) 
+11. Poderes instrutórios do juiz (370 CPC):  
+12. Métodos de valoração da prova 
+13. Ônus da prova 
+14.  Modificação do padrão legal do ônus da prova 
+ 
+ 
+
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+BLOCO 1 
+ 
+Saneamento/organização do processo  (357 CPC) 
+ 
+Pode ser que depois da fase postulatória, inicial, audiência de conciliação e mediação, contestação, réplica, o processo 
+vá para o juiz, e ele entenda que não dá para fazer o julgamento conforme o estado do processo. Não dá para aplicar 
+os arts. 354, 355 e  356. Assim o juiz entende porque precisa produzir provas nesse processo para se julgar 
+adequadamente. Existem fatos que precisam ser provados com, por exemplo, por outros documentos, inspeção 
+judicial, prova testemunhal, perícia, depoimento pessoal, etc. Nesses casos, se passa para a fase de saneamento e 
+organização do processo. 
+ 
+Essa fase fica entre outras duas fases do processo de conhecimento, que é dividido em três fases: postulatória, 
+probatória/instrutória e decisória. Entre as fases postulatória e probatória, teremos o saneamento  e organização do 
+processo. Esse último serve para encaminhar o processo da fase postulatória para a probatória, definindo as provas a 
+serem produzidas e outras coisas mais. Há autores que defendem, inclusive, que a organização e saneamento do 
+processo é uma fase. Logo, teríamos 4 fases: postulatória, saneadora, probatória e decisória.  
+ 
+Art. 357. Não ocorrendo nenhuma das hipóteses deste Capítulo, deverá o juiz, em decisão de saneamento e de 
+organização do processo: 
+I - resolver as questões processuais pendentes, se houver; 
+II - delimitar as questões de fato sobre as quais recairá a atividade probatória, especificando os meios de prova 
+admitidos; 
+III - definir a distribuição do ônus da prova, observado o art. 373 ; 
+IV - delimitar as questões de direito relevantes para a decisão do mérito; 
+V - designar, se necessário, audiência de instrução e julgamento. 
+§ 1º Realizado o saneamento, as partes têm o direito de pedir esclarecimentos ou solicitar ajustes, no prazo comum de 
+5 (cinco) dias, findo o qual a decisão se torna estável. 
+§ 2º As partes podem apresentar ao juiz, para homologação, delimitação consensual das questões de fato e de direito 
+a que se referem os incisos II e IV, a qual, se homologada, vincula as partes e o juiz. 
+§ 3º Se a causa apresentar complexidade em matéria de fato ou de direito, deverá o juiz designar audiência para que 
+o saneamento seja feito em cooperação com as partes, oportunidade em que o juiz, se for o caso, convidará as partes 
+a integrar ou esclarecer suas alegações. 
+§ 4º Caso tenha sido determinada a produção de prova testemunhal, o juiz fixará prazo comum não superior a 15 
+(quinze) dias para que as partes apresentem rol de testemunhas. 
+§ 5º Na hipótese do § 3º, as partes devem levar, para a audiência prevista, o respectivo rol de testemunhas. 
+
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+§ 6º O número de testemunhas arroladas não pode ser superior a 10 (dez), sendo 3 (três), no máximo, para a prova de 
+cada fato. 
+§ 7º O juiz poderá limitar o número de testemunhas levando em conta a complexidade da causa e dos fatos 
+individualmente considerados. 
+§ 8º Caso tenha sido determinada a produção de prova pericial, o juiz deve observar o disposto no art. 465 e, se possível, 
+estabelecer, desde logo, calendário para sua realização. 
+§ 9º As pautas deverão ser preparadas com intervalo mínimo de 1 (uma) hora entre as audiências. 
+ 
+ 
+1.  Só se houver necessidade instrução/provas (do contrário julgamento cf estado) 
+ 
+Não há essa fase se não precisar produzir provas. Não havendo essa necessidade o juiz aplica o julgamento conforme 
+o estado dos artigos 354 a 356 do CPC (já vistos na aula passada). 
+ 
+ 
+2.Forma: regra geral escrita (sem audiência - faculdade) 
+ 
+Regra geral, esse saneamento e organização do processo é um ato solitário do juiz, é feito por escrito. Como regra não 
+é feita audiência para tanto.  
+ 
+ 
+3. Objetivos (357, caput, CPC) 
+ 
+Essa audiência tem 5 objetivos: 
+ 
+Art. 357. Não ocorrendo nenhuma das hipóteses deste Capítulo, deverá o juiz, em decisão de saneamento e de 
+organização do processo: 
+ 
+a. 
+Resolver questões processuais pendentes se houver (aplicar o 10 CPC) 
+ 
+O réu na contestação pode alegar ilegitimidade de parte, falta de condição da ação, litispendência, coisa julgada, 
+incompetência absoluta, defesa processual do art. 337. Aqui é o momento para que o juiz verifique se aquelas 
+alegações são pertinentes.  
+ 
+
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+Se o juiz, por exemplo, for acolher a ilegitimidade, ele vai aplicar o art. 354 do CPC, fazendo o julgamento conforme o 
+estado do processo. Mas se ele for rejeitar a alegação de ilegitimidade, ele fará também nesse momento.  
+ 
+O juiz vai limpar o processo, sanear. Sanear vem de sarar, limpar, que é a atividade que o juiz faz, ou seja, deixar o 
+processo sem questões pendentes para as fases posteriores que são a postulatória e decisória. 
+ 
+Se o juiz verificar algo errado que ninguém viu, terá que aplicar o art. 10 do CPC que, como já vimos, em regra, o juiz 
+não pode tomar decisões sem previamente debater com as partes. O contraditório exige que o juiz somente pode 
+decidir após ter tido a possibilidade de ser influenciado pelos argumentos das partes.  
+ 
+Art. 10. O juiz não pode decidir, em grau algum de jurisdição, com base em fundamento a respeito do qual não se tenha 
+dado às partes oportunidade de se manifestar, ainda que se trate de matéria sobre a qual deva decidir de ofício. 
+ 
+b. 
+Delimitar questões de fato (“pontos controvertidos”) 
+ 
+O processo terá questões de fato que a prova precisará elucidar. Há aqui uma série de circunstâncias fáticas que são 
+controvertidas. O processo pode ter vários argumentos de fato do autor e vários argumentos de fato do réu. Na medida 
+em que eles são argumentos que se contrapõe, eles são questões, e o juiz no saneador as dirá. 
+ 
+A expressão “pontos controvertidos” é tecnicamente inadequada. Ponto é algo que não precisa responder pois há um 
+ponto final. Se o ponto é controvertido, ele não é um ponto, é uma questão. Já que essa última que precisa ser 
+respondida pelo juiz. Logo, a rigor, é errada a expressão ponto controvertido, porque se é controvertido não é ponto, 
+mas sim questão.  
+ 
+c. 
+Delimitar questões de direito relevantes para decisão de mérito 
+ 
+Ainda que a prova, em regra, não recaia sobre o direito. A organização e saneamento do processo é um momento 
+importante para o juiz verificar as controvérsias de fato entre autor e réu, mas também as controvérsias da 
+interpretação do direito havida entre eles.  
+ 
+O juiz, no saneamento e organização do processo, irá também dizer a questão a ser dirimida no processo de direito é 
+“essa”.  
+ 
+Isso facilita o que decidir no fim do processo. Na sentença só responderá o que interessa, ou seja, qual o fato 
+efetivamente provado e a adequada interpretação do direito adotada.  
+
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+ 
+d. 
+Redefinir a distribuição do ônus da prova (373, § 1º, CPC), se o caso 
+ 
+Embora o padrão brasileiro do art. 373, caput, seja o padrão estático de distribuição do ônus da prova, com o autor 
+provando o fato constitutivo e réu provando o fato modificativo, impeditivo e extintivo; em determinadas 
+circunstâncias o juiz pode mudar o padrão estático, podendo dinamizar as regras do ônus da prova. Ou seja, o juiz tem 
+o poder, nos termos do art. 373, §1º, primeiro de redistribuir o ônus da prova e mudar a regra de desempate do 
+processo, atribuindo ao autor o ônus do processo que, pelo caput, seria do réu; e atribuindo ao réu, o ônus do processo 
+que, pelo caput, seria do autor.  
+ 
+Para que ninguém seja pego de surpresa, entende-se que essa regra é de procedimento (e não de julgamento). Sendo 
+assim, o juiz é obrigado a avisar as partes de que ele vai mudar a regra de desempate. Isso é fundamental para se evitar 
+decisão surpresa.  
+ 
+Se o juiz nada disser será aplicada a regra do caput. Por que aqui é “se o caso”.  
+ 
+§ 1º Nos casos previstos em lei ou diante de peculiaridades da causa relacionadas à impossibilidade ou à excessiva 
+dificuldade de cumprir o encargo nos termos do caput ou à maior facilidade de obtenção da prova do fato contrário, 
+poderá o juiz atribuir o ônus da prova de modo diverso, desde que o faça por decisão fundamentada, caso em que 
+deverá dar à parte a oportunidade de se desincumbir do ônus que lhe foi atribuído. 
+ 
+e. 
+Eventualmente designar audiência de instrução (358/368 CPC – arrolamento de testemunhas – 357, § 4º, 6º 
+e 7º, CPC) ou a produção de outras provas (v.g. perícia) 
+ 
+Concluída as etapas anteriores, resta agora encaminhar o processo para a fase instrutória. Isso é feito definindo as 
+provas que serão produzidas. Com isso ele irá, se for necessário prova oral, designar audiência de instrução e 
+julgamento; se for caso de outro tipo de prova, irá designá-la. Ou seja, nesse momento o juiz vai deferir ou indeferir 
+as provas que serão produzidas e determinar providências para que essas provas sejam colhidas.  
+ 
+A partir desse momento será terminada a fase postulatória e se entra na fase instrutória, com a colheita de provas.  
+ 
+Art. 358. No dia e na hora designados, o juiz declarará aberta a audiência de instrução e julgamento e mandará 
+apregoar as partes e os respectivos advogados, bem como outras pessoas que dela devam participar. 
+ 
+
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+Art. 357. Não ocorrendo nenhuma das hipóteses deste Capítulo, deverá o juiz, em decisão de saneamento e de 
+organização do processo: 
+§ 4º Caso tenha sido determinada a produção de prova testemunhal, o juiz fixará prazo comum não superior a 15 
+(quinze) dias para que as partes apresentem rol de testemunhas. 
+§ 6º O número de testemunhas arroladas não pode ser superior a 10 (dez), sendo 3 (três), no máximo, para a prova de 
+cada fato. 
+§ 7º O juiz poderá limitar o número de testemunhas levando em conta a complexidade da causa e dos fatos 
+individualmente considerados. 
+ 
+ 
+4. Particularidades 
+ 
+a. 
+Pedido de esclarecimentos e ajustes (357, § 1º, CPC) – estabilização! (prazo para Agravo de Instrumento: 
+REsp 1703571/DF) 
+ 
+O juiz fará a decisão de saneamento e organização que é longa. Após isso, a parte irá ler essa decisão e podem ter 
+dúvidas. Por exemplo, não constar questão de fato. As partes terão o prazo de 5 dias, conforme 357, §1º, para fazer o 
+pedido de esclarecimentos. Após esse pedido, o juiz vai decidir. Se o juiz decidiu ou a parte não apresentou o pedido 
+de esclarecimento, essa decisão de saneamento e organização vai se estabilizar. O que ficou decidido as partes não 
+poderão mais alegar adiante. Essa decisão terá um grau de estabilidade maior que da mera preclusão. Por isso não é 
+dado às partes depois reclamar.  
+ 
+§ 1º Realizado o saneamento, as partes têm o direito de pedir esclarecimentos ou solicitar ajustes, no prazo comum de 
+5 (cinco) dias, findo o qual a decisão se torna estável. 
+ 
+Cuidado: o STJ, no julgamento do Resp. 1703571, entendeu que o prazo para  aparte agravar de instrumento contra a 
+decisão de saneamento e organização conta da estabilização 
+ 
+PROCESSO CIVIL. RECURSO ESPECIAL. SANEAMENTO DO PROCESSO. ART. 357, § 1º, DO CPC/2015. AGRAVO DE 
+INSTRUMENTO. TEMPESTIVIDADE. TERMO INICIAL. PUBLICAÇÃO DA DECISÃO DE PEDIDO DE ESCLARECIMENTO E/OU 
+AJUSTE. 
+TRANSCURSO 
+DO 
+QUINQUÍDIO 
+LEGAL. 
+RECURSO 
+PROVIDO. 
+1. O termo inicial para interposição do agravo de instrumento, na hipótese do pedido previsto no art. 357, § 1º, do 
+CPC/2015, somente se inicia depois de estabilizada a decisão de saneamento, o que ocorre após publicada a 
+deliberação do juiz sobre os esclarecimentos e/ou ajustes ou, não havendo requerimento, com o transcurso do prazo 
+de 
+5 
+(cinco) 
+dias. 
+
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+2. Recurso especial provido para, reconhecendo a tempestividade do agravo de instrumento, determinar o retorno dos 
+autos à origem, a fim de que seja julgado o recurso. 
+ 
+b. 
+Convenção processual de saneamento e organização (357, § 2º, c.c. 190 e 6º, CPC) (art. 471 CPC – escolha 
+perito) 
+ 
+O saneamento e organização do processo é uma decisão trabalhosa, tanto quanto a sentença. Muitas vezes, o juiz não 
+consegue fazê-la com toda calma. A lei permite que nos processos em que as partes sejam capazes, com direito 
+autocomponível, as partes possam sentar e fixar as questões de fato e de direito. Podem dizer o que o art. 357, incisos 
+II e IV, exigem do juiz. De comum acordo, apresentam para o juiz uma convenção processual de delimitação de 
+questões de fato e de direito.  
+ 
+O juiz não é obrigado a colher. Pode rejeitar, complementar, ou mesmo aceitar.  
+ 
+Isso é relevante porque se pode casar essa convenção com a escolha de perito, prevista no art. 471 (que permite às 
+partes escolherem o perito do processo).  
+ 
+§ 2º As partes podem apresentar ao juiz, para homologação, delimitação consensual das questões de fato e de direito 
+a que se referem os incisos II e IV, a qual, se homologada, vincula as partes e o juiz. 
+ 
+Art. 190. Versando o processo sobre direitos que admitam autocomposição, é lícito às partes plenamente capazes 
+estipular mudanças no procedimento para ajustá-lo às especificidades da causa e convencionar sobre os seus ônus, 
+poderes, faculdades e deveres processuais, antes ou durante o processo. 
+ 
+Parágrafo único. De ofício ou a requerimento, o juiz controlará a validade das convenções previstas neste artigo, 
+recusando-lhes aplicação somente nos casos de nulidade ou de inserção abusiva em contrato de adesão ou em que 
+alguma parte se encontre em manifesta situação de vulnerabilidade. 
+ 
+Art. 6º Todos os sujeitos do processo devem cooperar entre si para que se obtenha, em tempo razoável, decisão de 
+mérito justa e efetiva. 
+ 
+Art. 471. As partes podem, de comum acordo, escolher o perito, indicando-o mediante requerimento, desde que: 
+I - sejam plenamente capazes; 
+II - a causa possa ser resolvida por autocomposição. 
+
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+§ 1º As partes, ao escolher o perito, já devem indicar os respectivos assistentes técnicos para acompanhar a realização 
+da perícia, que se realizará em data e local previamente anunciados. 
+§ 2º O perito e os assistentes técnicos devem entregar, respectivamente, laudo e pareceres em prazo fixado pelo juiz. 
+§ 3º A perícia consensual substitui, para todos os efeitos, a que seria realizada por perito nomeado pelo juiz. 
+ 
+c. 
+Saneamento compartilhado em audiência (357, § 3º, 5º e 9º) (191 – calendarização) (471, CPC – nomeação 
+de perito) 
+ 
+Quando a causa for complexa, o juiz designará audiência de saneamento compartilhado. Essa audiência é feita em 
+conjunto com as partes, pois através do diálogo o juiz terá melhores condições de saber as questões de fato, de direito, 
+quais são as provas que precisam ser produzidas, testemunhas que serão ouvidas e deliberar com as partes como vai 
+se transitar da fase postulatória para a instrutoria. Caso as partes entendam adequado, podem junto com o juiz fazer 
+a calendarização do processo, com previsão do art. 191 do CPC.   
+ 
+Art. 357 (...) 
+§ 3º Se a causa apresentar complexidade em matéria de fato ou de direito, deverá o juiz designar audiência para que 
+o saneamento seja feito em cooperação com as partes, oportunidade em que o juiz, se for o caso, convidará as partes 
+a integrar ou esclarecer suas alegações. 
+ 
+§ 5º Na hipótese do § 3º, as partes devem levar, para a audiência prevista, o respectivo rol de testemunhas. 
+ 
+§ 9º As pautas deverão ser preparadas com intervalo mínimo de 1 (uma) hora entre as audiências. 
+ 
+Art. 191. De comum acordo, o juiz e as partes podem fixar calendário para a prática dos atos processuais, quando for 
+o caso. 
+§ 1º O calendário vincula as partes e o juiz, e os prazos nele previstos somente serão modificados em casos excepcionais, 
+devidamente justificados. 
+§ 2º Dispensa-se a intimação das partes para a prática de ato processual ou a realização de audiência cujas datas 
+tiverem sido designadas no calendário. 
+ 
+Art. 471. As partes podem, de comum acordo, escolher o perito, indicando-o mediante requerimento, desde que: 
+I - sejam plenamente capazes; 
+II - a causa possa ser resolvida por autocomposição. 
+§ 1º As partes, ao escolher o perito, já devem indicar os respectivos assistentes técnicos para acompanhar a realização 
+da perícia, que se realizará em data e local previamente anunciados. 
+
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+§ 2º O perito e os assistentes técnicos devem entregar, respectivamente, laudo e pareceres em prazo fixado pelo juiz. 
+§ 3º A perícia consensual substitui, para todos os efeitos, a que seria realizada por perito nomeado pelo juiz. 
+ 
+Bloco 2 
+ 
+Teoria Geral da Prova 
+ 
+Para que se aplique o direito há necessidade de um suporte probatório. Isso porque a hipótese de incidência normativa 
+sempre tem um fato por trás dela. Em qualquer quadrante não se resolve a aplicação da norma jurídica sem o fato que 
+ela faça referência. E para que esse fato seja levado a conhecimento do aplicador do direito, é necessário a produção 
+de provas. 
+ 
+Prova não é tema unicamente do direito. É algo que se tem em todas as ciências, como a médica, química, etc. 
+ 
+ 
+1. Generalidades sobre a prova (conceito: aspectos objetivo e subjetivo) (garantia constitucional – direito não 
+absoluto: 5º, LVI, CF e 448, II, CPC) 
+ 
+Conceito jurídico de prova:  
+ 
+- sob aspecto objetivo: é o conjunto de meios pelos quais se leva ao conhecimento do julgador os fatos relevantes para  
+julgamento do processo. Tudo que se usa para levar ao conhecimento do julgador os fatos relevantes e necessários, 
+para que ele possa julgar o processo, é a prova. Nesse aspecto, prova se confunde com meios de prova.  
+ 
+- sob aspecto subjetivo: prova é sinônimo de convicção judicial a respeito da existência ou inexistência de um fato. É 
+sinônimo de convicção judicial. 
+ 
+Ambas são relevantes.  
+ 
+O direito à prova é uma garantia constitucional. A CF inteira somente fala em prova no art. 5º, inciso LVI: 
+ 
+Art. 5º, LVI, CF  - são inadmissíveis, no processo, as provas obtidas por meios ilícitos; 
+ 
+Não há dispositivo dizendo que a todos é garantido o direito à prova.  
+ 
+
+ 
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+O contraditório é um tripé: 
+ 
+- conhecimento – às partes, para ter contraditório, devem saber o que está acontecendo. 
+- participação – as partes, para poder ter contraditório, precisam participar do processo. 
+- influência – só há contraditório se houver influência. 
+ 
+Só há contraditório se houver conhecimento, participação e influência.  
+ 
+O contraditório participação diz que as duas maneiras da parte participar do processo é através de manifestações e 
+por meio da produção de provas. O direito à produção de provas é um corolário, um subprincípio do contraditório. 
+Ao se dizer que o processo civil brasileiro é plasmado pelo contraditório, a consequência prática é que como o 
+contraditório depende do poder das partes participarem do processo, e como a participação das partes do processo 
+se dá pelas manifestações e produções de prova, esta última está inserida no contraditório e, portanto, a prova, o 
+direito a produzir provas, é uma garantia constitucional. Toda vez que o juiz julga um processo sem permitir que as 
+partes produzam provas, o que o juiz está fazendo é uma inconstitucionalidade. Está dando tutela jurisdicional sem 
+garantir a parte o contraditório e sem garantir o direito constitucional de produção de provas. 
+ 
+Se quer produzir prova e o juiz não deixar, apesar de ser norma constitucional, não é direito absoluto. Ou seja, o direito 
+a produzir prova não é um direito absoluto. A lei, por questões relacionadas à relevância, por questões de natureza 
+político constitucional, pode vedar a produção ou limitá-la, tanto quanto a lei veda ou limita várias outras garantias 
+constitucionais.  
+ 
+É vedada a produção no processo de provas obtidas por meio ilícito. É uma opção político constitucional do legislador 
+para dizer que determinadas provas do modo como foram colhidas não podem ser admitidas. Ex: confissão mediante 
+tortura, documento obtido mediante invasão de domicílio. É opção política que colocou a dignidade da pessoa 
+humana, a intimidade, no valor mais alto do que o direito de descobrir a verdade. Logo, a prova não vale. 
+ 
+O próprio CPC tem o seguinte dispositivo: 
+ 
+Art. 448. A testemunha não é obrigada a depor sobre fatos: 
+II - a cujo respeito, por estado ou profissão, deva guardar sigilo. 
+ 
+ 
+2. Classificação das provas (principais) 
+ 
+
+ 
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+a) Quanto à preparação (constituendas e constituídas) 
+ 
+Provas constituendas – são aquelas que serão produzidas no processo. Os fatos serão demonstrados no processo. Ex: 
+perícia no processo.  
+ 
+Provas constituídas ou pré-constituídas: são aquelas já produzidas, já existentes, antes da propositura do processo. Já 
+existem antes do momento tradicional de produção de provas no processo. Ex: regra geral, a prova pré-constituída 
+por excelência é a prova documental.   
+ 
+Existem alguns processos no Brasil que somente admitem provas pré-constituídas ou só admitem em uma fase inicial 
+prova pré-constituída. São eles: mandado de segurança (para sua impetração há necessidade de demonstração do 
+direito líquido e certo – expressão que significa que o fato precisa ser provado por prova pré-constituída); ação 
+monitória do art. 700 – exige prova documental escrita, prova pré-constituída. Não tem monitória oral.  
+ 
+Art. 700, § 1º A prova escrita pode consistir em prova oral documentada, produzida antecipadamente nos termos 
+do art. 381 . 
+ 
+ 
+b) Quanto à previsão legal (típicas e atípicas) 
+ 
+Prova típica: é aquela disciplinada em lei. A lei brasileira a trata como prova ou meio de prova. A partir do art. 384 do 
+CPC até 484, há enumeração de provas. Ler esses artigos para a prova de teste. 
+ 
+Prova atípica: é aquela não prevista em lei. 
+ 
+No Brasil são possíveis de serem feitas? 
+ 
+ 
+3. Padrão da atipicidade (369 CPC) e provas ilícitas (uso do art. 157 CPP) 
+ 
+O CPC estabelece no art. 369 o padrão da atipicidade. Qualquer tipo de prova, desde que não seja ilegal e imoral, pode 
+ser admitida no prova.  
+Art. 369. As partes têm o direito de empregar todos os meios legais, bem como os moralmente legítimos, ainda que 
+não especificados neste Código, para provar a verdade dos fatos em que se funda o pedido ou a defesa e influir 
+eficazmente na convicção do juiz. 
+ 
+
+ 
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+Exemplos: 
+- Prova estatística (professor discorda pois entende ser prova pericial).  
+ 
+- Outro exemplo seria a “constatação” por oficial de justiça – se o juiz quer ver o que está acontecendo, ele usa inspeção 
+judicial, que é uma prova típica. Mas, às vezes, o juiz substitui a inspeção judicial por mandar o oficial de justiça como 
+“olhos dele” ver o que está acontecendo. Isso não tem previsão legal.  
+ 
+- Prova psicografada – envolve uma série de questões filosófico religiosas, mas há relatos de seu uso dentro do feito. 
+Não há previsão legal. Já foi usada e há discussão se seu uso seria legal e moral.  
+ 
+O limite do uso das provas no Brasil, sejam as típicas ou atípicas, é a licitude da prova. O art. 369 estabelece que 
+somente são admitidas as legais e moralmente legítimas. Por força do art. 5º, LXVI, da CF, não são admitidas o uso de 
+provas ilícitas.  
+ 
+Usamos no processo civil o art. 157 do CPP por analogia. Ele trata da prova ilícita no processo penal. Eventualmente, 
+ainda que seja apresentada no processo uma prova obtida por meio ilícito no processo civil, mas a informação chegou 
+por meio também lícito (veio de duas fontes), é fonte autônoma da prova. Será admitida pelo meio lícito. 
+ 
+No entanto, se prova foi obtida em razão da descoberta de um fato pela prova ilícita, houve a contaminação.  
+ 
+Tudo que vemos no processo penal vale no processo civil.   
+ 
+Art. 157.  São inadmissíveis, devendo ser desentranhadas do processo, as provas ilícitas, assim entendidas as obtidas 
+em violação a normas constitucionais ou legais.                    (Redação dada pela Lei nº 11.690, de 2008) 
+§ 1o  São também inadmissíveis as provas derivadas das ilícitas, salvo quando não evidenciado o nexo de causalidade 
+entre umas e outras, ou quando as derivadas puderem ser obtidas por uma fonte independente das 
+primeiras.                  (Incluído pela Lei nº 11.690, de 2008) 
+§ 2o  Considera-se fonte independente aquela que por si só, seguindo os trâmites típicos e de praxe, próprios da 
+investigação ou instrução criminal, seria capaz de conduzir ao fato objeto da prova.             (Incluído pela Lei nº 11.690, 
+de 2008) 
+§ 3o  Preclusa a decisão de desentranhamento da prova declarada inadmissível, esta será inutilizada por decisão 
+judicial, facultado às partes acompanhar o incidente.                     (Incluído pela Lei nº 11.690, de 2008) 
+§ 4o  (VETADO)                  (Incluído pela Lei nº 11.690, de 2008) 
+
+ 
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+§ 5º O juiz que conhecer do conteúdo da prova declarada inadmissível não poderá proferir a sentença ou 
+acórdão.        (Incluído pela Lei nº 13.964, de 2019)    (Vide ADI 6.298)       (Vide ADI 6.299)   (Vide ADI 6.300)       (Vide 
+ADI 6.305) 
+ 
+ 
+4. Prova emprestada (art. 372 CPC): requisitos 
+ 
+É a possibilidade de se usar a prova colhida em um processo, com o mesmo valor probatório, em outro. Ela está prevista 
+no art.372 do CPC: 
+ 
+Art. 372. O juiz poderá admitir a utilização de prova produzida em outro processo, atribuindo-lhe o valor que considerar 
+adequado, observado o contraditório. 
+ 
+Requisitos para se admitir o uso da prova emprestada, conforme o entendimento doutrinário e jurisprudencial:  
+ 
+- a prova emprestada tem que ser colhida em contraditório na origem 
+ 
+- a prova tenha sido inserida no destino em contraditório 
+ 
+Ex: Inquérito policial em que foi feito o depoimento de uma testemunha por lesão corporal culposa. Por conta de um 
+acidente de trânsito, a testemunha depôs e disse que fulano foi visto dirigindo na contramão, bêbado, às duas horas 
+da manhã, sem lanterna acesa. Portanto, a causa foi feita por ele. O inquérito foi arquivado por falta de elementos 
+suficientes. Não houve lesão, mas houve dano material (no carro). A parte vítima do acidente pega, entra com ação 
+judicial para cobrar do causador do acidente, os danos. E utiliza desse testemunho no inquérito na ação cível. Não 
+pode. Isso porque, na origem, esse testemunho foi prestado fora do contraditório. A parte pode juntar esse documento 
+no processo, mas não como prova testemunhal. Não será prova emprestada. 
+ 
+Ex: No mesmo inquérito o promotor apresentou denúncia e a mesma testemunha ouvida na polícia foi ouvida, 
+também, na ação penal. Houve pleno contraditório e a testemunha confirma os mesmos fatos. A parte, na ação cível, 
+poderá usar esse testemunho no processo civil. Pode porque se tem contraditório na origem e no destino. Não será 
+necessário ouvir essa testemunha novamente. 
+ 
+No passado, a pessoa Ada Pellegrini Grinover, sustentava que havia mais um requisito: as partes do processo de origem 
+e destino deveriam ser as mesmas. Mas esse entendimento não prevalece na jurisprudência.  
+ 
+
+ 
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+Julgado do STJ sobre o ponto: 
+ 
+PROVA EMPRESTADA 
+ 
+É admissível, assegurado o contraditório, prova emprestada de processo do qual não participaram as partes do 
+processo para o qual a prova será trasladada. A grande valia da prova emprestada reside na economia processual que 
+proporciona, tendo em vista que se evita a repetição desnecessária da produção de prova de idêntico conteúdo. 
+Igualmente, a economia processual decorrente da utilização da prova emprestada importa em incremento de 
+eficiência, na medida em que garante a obtenção do mesmo resultado útil, em menor período de tempo, em 
+consonância com a garantia constitucional da duração razoável do processo, inserida na CF pela EC 45/2004. Assim, é 
+recomendável que a prova emprestada seja utilizada sempre que possível, desde que se mantenha hígida a garantia 
+do contraditório. Porém, a prova emprestada não pode se restringir a processos em que figurem partes idênticas, 
+sob pena de se reduzir excessivamente sua aplicabilidade sem justificativa razoável para isso. Assegurado às partes 
+o contraditório sobre a prova, isto é, o direito de se insurgir contra a prova e de refutá-la adequadamente, o 
+empréstimo será válido. STJ, CE, REsp 617.428-SP, Rel. Min, Nancy Andrighi, j. 4/6/2014. 
+ 
+Bloco 3 
+ 
+5. Ata notarial (art. 384 CPC) 
+ 
+No regime do CPC de 1973 era considerada atípica. Com o CPC de 2015 ela foi positivada.  
+ 
+Art. 384. A existência e o modo de existir de algum fato podem ser atestados ou documentados, a requerimento do 
+interessado, mediante ata lavrada por tabelião. 
+Parágrafo único. Dados representados por imagem ou som gravados em arquivos eletrônicos poderão constar da ata 
+notarial. 
+ 
+Principalmente nesse mundo de redes sociais e internet, com facilidade de postagem e retirada de conteúdo, de modo 
+muito rápido, a ata notarial é um importante instrumento probatório. Se entrar com uma ação na justiça contra uma 
+pessoa que fez post indevido contra o autor, pedindo indenização por danos morais, até o processo ser processado e 
+chegar no momento do juiz avaliar, é provável que o post já tenha sido excluído por quem postou ou por política da 
+própria rede social ou internet de exclusão de conteúdos ilícitos. 
+ 
+
+ 
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+Existe um meio muito rápido de demonstrar que houve a postagem ou a publicação de um conteúdo ilícito. É possível 
+a parte ir a um tabelião de notas e pagar para ser lavrada uma ata notarial. O tabelião acessará o conteúdo do post e 
+faz uma ata descrevendo o dia, hora e local do post e seu conteúdo.  
+ 
+ 
+6. Produção antecipada de provas (art. 381 CPC) (direito autônomo) 
+ 
+O CPC, a partir do art. 369, inaugura um capítulo chamado “Das provas” com disposições gerais, a teoria geral da prova. 
+Após o art. 380, ele começaria a falar das provas em espécie, nas respectivas sessões. Mas antes disso, ele abriu uma 
+sessão para tratar da produção antecipada de provas, como fosse uma espécie própria de prova. Mas não é. A 
+produção antecipada de provas não se relaciona com o tipo de prova, mas sim com o momento. Nela se produz prova 
+oral, prova pericial, documental, ou qualquer outro meio de prova. Dessa maneira, não deveria haver uma sessão 
+autônoma para ela, devendo ser prevista na teoria geral.  
+ 
+A produção antecipada de provas nada mais é do que a possibilidade da parte colher, antes do momento oportuno, 
+antes da fase instrutória do processo, a prova necessária para demonstração dos fatos. Em determinadas hipóteses, a 
+legislação brasileira permite que a parte colha a prova antes da fase instrutória do processo, e isso que chamamos de 
+produção antecipada de provas.  
+ 
+4 hipóteses de produção antecipada de provas no direito brasileiro: 
+ 
+I- art. 381, inciso I – risco de perecimento da prova. Se eu tenho uma única testemunha de eventual evento e, até 
+chegar na fase processual de sua oitiva ela, provavelmente, já morreu, a lei permite ajuizar o pedido de produção 
+antecipada de provas. Se ajuíza como se fosse uma ação e diz para o juiz que a testemunha está para morrer. Logo, o 
+juiz antecipa, colhe a prova e, depois, com calma, o autor pode entrar com a ação. 
+ 
+Muitos chamam essa hipótese de produção antecipada de provas cautelar, porque tem periculum in mora.  
+ 
+II- art. 381, inciso II – é possível quando a prova a ser produzida viabilizar a autocomposição. Às vezes as partes não 
+fazem acordo porque não há nenhum elemento probatório. Ex: Uma pessoa é fechada no trânsito pelo motorista de 
+uma transportadora. O que foi fechado vai atrás do dono da transportadora. O último diz que o motorista da 
+transportadora afirma que não foi ele, mas se demonstrar minimamente, pagará indenização. A parte faz a produção 
+antecipada de provas, houve as testemunhas e obtém elemento probatório de que foi o motorista da transportadora 
+que fechou. Isso permite o acordo.  
+ 
+
+ 
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+III- art. 381, inciso III – quando a prova a ser produzida puder justificar ou evitar o ajuizamento da ação.  
+ 
+Essa hipótese é hoje utilizada para ações de exibição de documentos. Ex: ação contra o banco para obter o contrato e 
+ver se está sofrendo descontos ilegais na conta. 
+ 
+IV- art. 700, §1º - a parte que quiser entrar com monitória mas não tiver prova documental, poderá primeiro fazer 
+produção antecipada de provas, escriturar o depoimento de testemunhas e depois ajuizar ação monitória.  
+ 
+Art. 700, § 1º A prova escrita pode consistir em prova oral documentada, produzida antecipadamente nos termos 
+do art. 381 . 
+ 
+Art. 381. A produção antecipada da prova será admitida nos casos em que: 
+I - haja fundado receio de que venha a tornar-se impossível ou muito difícil a verificação de certos fatos na pendência 
+da ação; 
+II - a prova a ser produzida seja suscetível de viabilizar a autocomposição ou outro meio adequado de solução de 
+conflito; 
+III - o prévio conhecimento dos fatos possa justificar ou evitar o ajuizamento de ação. 
+§ 1º O arrolamento de bens observará o disposto nesta Seção quando tiver por finalidade apenas a realização de 
+documentação e não a prática de atos de apreensão. 
+§ 2º A produção antecipada da prova é da competência do juízo do foro onde esta deva ser produzida ou do foro de 
+domicílio do réu. 
+§ 3º A produção antecipada da prova não previne a competência do juízo para a ação que venha a ser proposta. 
+§ 4º O juízo estadual tem competência para produção antecipada de prova requerida em face da União, de entidade 
+autárquica ou de empresa pública federal se, na localidade, não houver vara federal. 
+§ 5º Aplica-se o disposto nesta Seção àquele que pretender justificar a existência de algum fato ou relação jurídica para 
+simples documento e sem caráter contencioso, que exporá, em petição circunstanciada, a sua intenção. 
+ 
+O direito brasileiro, nos incisos I e II, do art. 381, adotou o que a doutrina chama de “direito autônomo à produção a 
+prova”. Isso significa dizer que, independente do resultado da prova e do objeto que está por de trás da produção, a 
+parte tem o direito de só produzir a prova. É como se fosse um direito material a obter a prova, mesmo que não a use 
+para nada.  
+ 
+Quando se propõe uma produção antecipada de provas, não precisa justificar de ter ou não o direito material. A 
+justificativa é a possibilidade daquela prova ser útil. Por isso é direito autônomo de produção da prova.  
+ 
+
+ 
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+ 
+7. Objeto da prova (“alegações” de fato) (controvertidos) (relevantes – 370, pu)  
+ 
+Aqui o que se pergunta é: sobre o que se recai a prova? Se prova o que no processo para que o juiz se convença de 
+que estou certo? 
+ 
+O objeto da prova é tripartido:  
+ 
+- o objeto da prova não são os fatos, mas sim as alegações de fato. O juiz não permite que se produza a prova de fatos 
+que não foram alegados, porque o ônus da alegação é pressuposto do direito de se aprovar o fato. Fato não alegado 
+é fato não existente. E fato não existente não vai ser provado porque o que não está nos autos, não está no mundo.  
+ 
+O direito à prova acaba por ter como pressuposto a alegação do fato que se pretende provar. Se não houver alegação 
+de fato, a prova não será permitida. Logo, será errado afirmar que a prova recai sobre fatos. Ela recai sobre as alegações 
+de fato.  
+ 
+- Somente serão provados os fatos controvertidos, ou seja, as questões de fato. Isso porque, quando o fato é afirmado 
+por uma parte e ele não é impugnado, esse fato será presumido como verdadeiro nos termos do art. 474 do CPC. Fato 
+alegado e não impugnado é ponto, E ponto é fato tido como verdadeiro. 
+ 
+Art. 474. As partes terão ciência da data e do local designados pelo juiz ou indicados pelo perito para ter início a 
+produção da prova. 
+ 
+- Fatos devem ser relevantes – o direito à prova não é um direito absoluto. É um direito que é visto no contexto de 
+proteção a dignidade, a intimidade, eficiência do poder judiciário. Não será permitida a produção de provas sobre a 
+alegação de fatos controvertidos, porém completamente irrelevantes para o deslinde da causa. Sendo irrelevante, não 
+tem que se fazer a prova. O juiz irá indeferir.  
+ 
+Art. 370, Parágrafo único. O juiz indeferirá, em decisão fundamentada, as diligências inúteis ou meramente 
+protelatórias. 
+ 
+ 
+8. Prova do direito – EXCEPCIONAL (376 CPC) 
+ 
+
+ 
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+Regra geral o direito não precisa ser provado. Vige no sistema brasileiro o brocardo “jure/iura novit curia”, que significa 
+que o estado/juiz conhece o direito. Porém, essa regra em país federado como o nosso, aplica-se ao direito federal. 
+Quanto ao direito federal, o juiz não exige que a parte prove o teor e o direito. 
+ 
+No entanto, outros tipos de direito podem não ser de conhecimento do juiz. São eles: direito municipal, estadual, 
+estrangeiro e costume (direito consuetudinário). Nesses casos, o juiz exigirá que a parte prove o teor e a vigência. 
+ 
+Art. 376. A parte que alegar direito municipal, estadual, estrangeiro ou consuetudinário provar-lhe-á o teor e a vigência, 
+se assim o juiz determinar. 
+ 
+Com relação ao direito estadual e municipal, serão provados por repositório oficial ou, não os tendo, por certidão da 
+Câmara dos Vereadores ou da Assembleia Legislativa, que diga que aquela lei está em vigor. Quanto ao direito 
+estrangeiro, se prova por atestado da embaixada ou do consulado do respectivo país, dizendo que ele vige naquele 
+país. Por fim, quanto aos costumes, são provados por prova oral.   
+ 
+ 
+9. Fatos que independem de provas (374 CPC) 
+ 
+A lei diz que algumas alegações de fato não precisam ser provadas. São eles:  
+ 
+Art. 374. Não dependem de prova os fatos: 
+I - notórios; 
+II - afirmados por uma parte e confessados pela parte contrária; 
+III - admitidos no processo como incontroversos; 
+IV - em cujo favor milita presunção legal de existência ou de veracidade. 
+ 
+ 
+a) notórios 
+ 
+É o fato de conhecimento geral. É aquele fato que uma parcela ou a totalidade da população tenha conhecimento. Se 
+essa parcela ou totalidade da população tiver representada no processo, ou seja, se as partes do processo integrem 
+aquela população que reconheça a existência daquele fato, esse último não precisa ser provado. Será um fato notório.   
+ 
+Ex: Não se precisa provar que de novembro/dezembro de 2020 a começo de 2022, o mundo viveu uma pandemia da 
+Covid-19 e, portanto, havia restrição de mobilidade. Se tiver uma ação que se discute onde estava a parte, mais em 
+
+ 
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+casa ou mais na rua, naquela época, teremos por fato notório que, em regra, ela ficava mais em casa, por conta da 
+restrição de mobilidade. 
+ 
+Ex2: É fato notório que vivemos no Brasil em regime militar de 1964 a 1984/1985. Logo, no contexto de uma ação de 
+um perseguido político que foi exilado para fora do Brasil, não será preciso provar o motivo dele ter sido exilado, 
+porque é fato notório, já que vigia no Brasil o regime militar. 
+ 
+A notoriedade não precisa ser tão ampla assim. Por exemplo: Ação entre produtores de café e a colheita ocorre no 
+mês de maio. Não será preciso provar que a colheita ocorreu em maio. É fato notório.  
+ 
+O fato notório varia de caso para caso, mas ele não precisa ser de notoriedade universal. Basta que aquele seguimento 
+representado no processo esteja naquele grupo que tem conhecimento do fato para que não precise ser provado. 
+ 
+ 
+b) confessados (erro: é fato provado) (exceção: 392 CPC) 
+ 
+Isso é um erro do CPC. O motivo é que um dos meios de prova é exatamente a confissão. Se entro com ação, digo um 
+fato, e a parte contrária diz que isso realmente aconteceu, não é fato que independe de prova. É fato provado pois 
+houve confissão.  
+ 
+Nos termos do art. 392 do CPC não pode haver confissão com relação a fatos indisponíveis. Os fatos relacionados a 
+incapacidade, a personalidade das pessoas não podem ser confessados.  
+ 
+Art. 392. Não vale como confissão a admissão, em juízo, de fatos relativos a direitos indisponíveis. 
+§ 1º A confissão será ineficaz se feita por quem não for capaz de dispor do direito a que se referem os fatos confessados. 
+§ 2º A confissão feita por um representante somente é eficaz nos limites em que este pode vincular o representado. 
+ 
+ 
+c) incontroversos (exceção: 392 CPC) 
+ 
+Não precisa de prova os fatos incontroversos. A prova recai apenas sobre fatos impugnados, questões. Os fatos não 
+impugnados são pontos. E sendo pontos, não dependem de prova, pois são presumidos verdadeiros. A contestação se 
+rege por dois princípios: da eventualidade e da impugnação especificada dos fatos. O réu deve na contestação atacar 
+fato por fato afirmado pelo autor, sob pena de ser presumido como verdadeiro. Fato não impugnado é ponto, e ponto 
+não se prova pois se presume verdadeiro.  
+ 
+ Art. 392. Não vale como confissão a admissão, em juízo, de fatos relativos a direitos indisponíveis. 
+
+ 
+ 
+ 
+20 
+www.g7juridico.com.br 
+ 
+§ 1º A confissão será ineficaz se feita por quem não for capaz de dispor do direito a que se referem os fatos confessados. 
+§ 2º A confissão feita por um representante somente é eficaz nos limites em que este pode vincular o representado. 
+ 
+ 
+d) presunções (ponto de partida) 
+ 
+Bloco 4 
+ 
+A presunção é um ponto de partida. Saímos de determinado fato provado e, por meio dele, dou por provado outro 
+fato, um segundo fato, necessário para o julgamento do processo. Há um dado provado, mas que não é necessário 
+para o julgamento da causa. Mas a partir desse ponto de partida, que é o fato provado, se chega em outro fato, dou 
+ele por demonstrado, e esse sim é o necessário para julgar o processo. 
+ 
+Dentro de modelo de presunções no processo, existem dois modelos: 
+ 
+• 
+judiciais ou simples (375 CPC) (ponte pelo juiz: raciocínio lógico) 
+ 
+São aquelas desenhadas no art. 375 do CPC: 
+ 
+Art. 375. O juiz aplicará as regras de experiência comum subministradas pela observação do que ordinariamente 
+acontece e, ainda, as regras de experiência técnica, ressalvado, quanto a estas, o exame pericial. 
+ 
+Presume-se que o juiz é um homem com capacidade de inteligência média. E com essa capacidade, ele consegue 
+observar coisas que ordinariamente ocorrem na vida.  
+ 
+Exemplos: Se sabe que se um carro em alta velocidade freia, deixará marcas no solo. Se tiver muita chuva e não houver 
+escoamento da água, inunda. Sabe-se que a gravidez de uma mulher é variável entre 6 a 10 meses. Se eventualmente 
+alguém bater na traseira de um carro, ordinariamente, está errado. Se o juiz tiver diante de um processo que tiver que 
+julgar um acidente de trânsito, mesmo sem ninguém filmando ou vendo no momento do acidente, se constatar que 
+houve batida por trás, e havendo a presunção de que quem bate por trás está errado, ele irá julgar o processo contra 
+aquele que bateu por trás.  
+ 
+Outro exemplo: a parte, em um acidente de trânsito, diz que o outro estava em altíssima velocidade. Ninguém estava 
+lá medindo isso. Mas o juiz constata que há uma frenagem enorme do veículo do réu. O fato provado é a frenagem, o 
+juiz fará a ponte, chegando à conclusão, pelo que ordinariamente acontece, que a pessoa estava em alta velocidade.  
+ 
+
+ 
+ 
+ 
+21 
+www.g7juridico.com.br 
+ 
+As presunções judiciais são pontes feitas pelo juiz, que sai de um fato provado (ponto de partida) e, por raciocínio 
+lógico, chega ao fato que precisa ser provado. E, com base nisso, irá julgar o processo.   
+ 
+• 
+legais (ponte pela lei: opção política): absolutas (art. 932 do CC), relativas (arts. 1.597 e 324 do CC, art. 344 
+CPC, etc.) e mistas (?) 
+ 
+Nela há um ponto de partida, um fato provado, para alcançar um outro fato. Porém, a grande diferença aqui é que 
+quem faz a ponte entre o fato inicial, ponto de partida, e o fato que se pretende demonstrar, não é mais o juiz, mas 
+sim a lei. É uma opção política. A lei diz ”se tiver provado o fato A”, presume-se que o “fato B ocorreu”.  
+ 
+Exemplo: Art. 932 do CC – trata das hipóteses em que haverá responsabilidade por fato praticado por terceiro: 
+ 
+Art. 932. São também responsáveis pela reparação civil: 
+I - os pais, pelos filhos menores que estiverem sob sua autoridade e em sua companhia; 
+II - o tutor e o curador, pelos pupilos e curatelados, que se acharem nas mesmas condições; 
+III - o empregador ou comitente, por seus empregados, serviçais e prepostos, no exercício do trabalho que lhes competir, 
+ou em razão dele; 
+IV - os donos de hotéis, hospedarias, casas ou estabelecimentos onde se albergue por dinheiro, mesmo para fins de 
+educação, pelos seus hóspedes, moradores e educandos; 
+V - os que gratuitamente houverem participado nos produtos do crime, até a concorrente quantia. 
+ 
+Se estiver provado no processo o fato mal feito do empregado, o legislador faz a ponte, presumindo a culpa do patrão. 
+Não precisou do raciocínio lógico do juiz.  
+ 
+Outro exemplo:  
+ 
+Art. 1.597 do CC. Presumem-se concebidos na constância do casamento os filhos: 
+I - nascidos cento e oitenta dias, pelo menos, depois de estabelecida a convivência conjugal; 
+II - nascidos nos trezentos dias subsequentes à dissolução da sociedade conjugal, por morte, separação judicial, 
+nulidade e anulação do casamento; 
+ 
+Isso porque a gestação humana dura de 6 a 10 meses. 
+ 
+III - havidos por fecundação artificial homóloga, mesmo que falecido o marido; 
+
+ 
+ 
+ 
+22 
+www.g7juridico.com.br 
+ 
+IV - havidos, a qualquer tempo, quando se tratar de embriões excedentários, decorrentes de concepção artificial 
+homóloga; 
+V - havidos por inseminação artificial heteróloga, desde que tenha prévia autorização do marido. 
+ 
+Mais um exemplo – revelia: 
+ 
+Art. 344. Se o réu não contestar a ação, será considerado revel e presumir-se-ão verdadeiras as alegações de fato 
+formuladas pelo autor. 
+ 
+O fato é que há algumas alegações na inicial, sem contestação. A conclusão é se dar por provado a existência da dívida, 
+porque presumem-se verdadeiros os fatos. A legislação faz a ponte. 
+ 
+Dentro das presunções legais, a doutrina faz uma diferença: presunção absoluta e presunção relativa.  
+ 
+Presunção legal absoluta – não cabe prova em contrário. É uma verdade absoluta. O art. 932 do CC traz presunção 
+absoluta. Alguns dizem que ela é a presunção “jure et de jure”. 
+ 
+Art. 932. São também responsáveis pela reparação civil: 
+I - os pais, pelos filhos menores que estiverem sob sua autoridade e em sua companhia; 
+II - o tutor e o curador, pelos pupilos e curatelados, que se acharem nas mesmas condições; 
+III - o empregador ou comitente, por seus empregados, serviçais e prepostos, no exercício do trabalho que lhes competir, 
+ou em razão dele; 
+IV - os donos de hotéis, hospedarias, casas ou estabelecimentos onde se albergue por dinheiro, mesmo para fins de 
+educação, pelos seus hóspedes, moradores e educandos; 
+V - os que gratuitamente houverem participado nos produtos do crime, até a concorrente quantia. 
+ 
+Presunção legal relativa – conhecida como “juris tantum”. É aquela que a ponte pode ser quebrada por prova em 
+contrário do prejudicado. O prejudicado pelo fato presumido pode demonstrar que o fato não é aquele. Cabe prova 
+em contrário. Exemplos seriam a revelia e o art. 1597 do CC. 
+ 
+Art. 344. Se o réu não contestar a ação, será considerado revel e presumir-se-ão verdadeiras as alegações de fato 
+formuladas pelo autor 
+ 
+Art. 1.597 do CC. Presumem-se concebidos na constância do casamento os filhos: 
+I - nascidos cento e oitenta dias, pelo menos, depois de estabelecida a convivência conjugal; 
+
+ 
+ 
+ 
+23 
+www.g7juridico.com.br 
+ 
+II - nascidos nos trezentos dias subsequentes à dissolução da sociedade conjugal, por morte, separação judicial, 
+nulidade e anulação do casamento; 
+ 
+Presunção legal mista – no direito brasileiro hoje a doutrina tem dificuldade de dar exemplos. Só existem na doutrina. 
+Seria uma presunção que cabe prova em contrário, porém apenas aquela que a lei diz. Por isso é mista. 
+ 
+ 
+10. Destinatário da prova (princípios da comunhão universal da prova e da aquisição processual) (a questão da 
+desistência das testemunhas) 
+ 
+Para quem se produz a prova? A doutrina diz que há dois destinatários: imediato (direto, mais próximo) e o mediato 
+(vem logo depois, mais remoto). 
+ 
+O destinatário imediato é o julgador. A prova não é produzida para si, em princípio. A produz para o juiz, para convencê-
+lo quanto à ocorrência de um fato.  
+ 
+Modernamente se fala em um destinatário mediato, que seriam as próprias partes. Para Luhmann, que possui como 
+grande teoria a da “legitimação pelo procedimento”, quanto mais as partes participassem do processo, manifestando 
+e provando, maior é o grau de convencimento do acerto da decisão. Isso diminuiria as frustrações com o resultado do 
+processo. É mais fácil conformar-se com a derrota e aceitar a decisão, quando participei da construção dela. Se fui 
+condenado e perder sem ter a chance de participar, tendo a rebelar. E, portanto, o grau de aceitação e de rebeldia é 
+muito maior. Então, as provas serviriam imediatamente para as partes. Pois acabariam convencendo ou se 
+conformando de um modo melhor a respeito do resultado do processo. 
+ 
+Existe o princípio da comunhão universal da prova ou princípio da aquisição processual. São dois nomes distintos para 
+o mesmo fenômeno. Ele significa que a prova, uma vez produzida, é do processo, e não do autor ou do réu. Na prática, 
+isso significa que a prova pode ser utilizada inclusive contra quem requereu sua produção.  
+ 
+ 
+11. Poderes instrutórios do juiz (370 CPC):  
+ 
+Não há dúvida que o juiz pode determinar a produção de prova de ofício. Isso está positivado no CPC vigente. Há uma 
+forte crítica de uma corrente de pensamento, forte na Espanha, que influencia, autores brasileiros, que se 
+autointitulam garantistas/ultragarantistas. Essa corrente ultragarantista sustenta que a possibilidade do juiz produzir 
+provas no processo civil brasileiro civil e penal violaria a Constituição Federal. Seria o art. 370 do CPC inconstitucional.   
+
+ 
+ 
+ 
+24 
+www.g7juridico.com.br 
+ 
+ 
+Art. 370. Caberá ao juiz, de ofício ou a requerimento da parte, determinar as provas necessárias ao julgamento do 
+mérito. 
+Parágrafo único. O juiz indeferirá, em decisão fundamentada, as diligências inúteis ou meramente protelatórias. 
+ 
+Motivo do entendimento pela inconstitucionalidade: viola os princípios do dispositivo, da igualdade e da 
+imparcialidade.  
+ 
+ 
+i) ofende princípios processuais? (dispositivo, igualdade e imparcialidade) 
+ 
+Para a maioria da doutrina brasileira não há ofensa a esses princípios. 
+ 
+O princípio do dispositivo é aquele em que o juiz somente pode apreciar pedidos formulados pelas partes. Ele se 
+relaciona com pedidos e causa de pedir. Não tem relação com provas. Se relaciona a pedidos e não sobre provas para 
+verificar se o pedido será acolhido ou não. Em tema de prova, o modelo processual brasileiro é do princípio inquisitivo 
+no processo civil. O juiz, portanto, teria possibilidade de produção de provas. Não se violaria o princípio do dispositivo. 
+ 
+Não violaria o princípio da igualdade ou isonomia porque, nos últimos, no tocante ao art. 7º do CPC, a isonomia 
+garantida é a formal e material. Significa que pode a legislação e o juiz, a bem de igualar as forças das partes, dar 
+tratamento diferenciado, que ao invés de tornar a balança mais desigual, na verdade, a balança se equivaleria.  
+ 
+Não viola a imparcialidade porque o juiz, quando o determina a produção de prova de ofício, ele não sabe o resultado 
+da prova. Se determina a prova pericial em investigação de paternidade, não se tem ideia do resultado da perícia. Mas 
+se o juiz já sabe de antemão o resultado da prova e a determine, aí, talvez, viole a imparcialidade. Mas se não souber, 
+não viola. 
+ 
+Para a larga maioria do processo civil brasileiro o juiz pode produzir prova de ofício.  
+ 
+ 
+ii) limites (02 posições) 
+ 
+O art. 370 não é uma carta em branco. Ele tem limitações. E sobre elas, temos duas posições da doutrina 
+ 
+I O limite do juiz é a alegação do fato ou a referência do fato nos autos. É um limite muito tênue. Há necessidade de 
+referência das provas nos autos. Ex: Uma testemunha falou de outra. Esse é o limite. O juiz poderia ouvir essa outra 
+testemunha. Ele não poderia, sem essa informação, apenas da mente dele, determinar a oitiva dessa testemunha.  
+
+ 
+ 
+ 
+25 
+www.g7juridico.com.br 
+ 
+ 
+Por essa posição, o juiz poderia produzir a prova de ofício, desde que a prova tivesse referida nos autos.  
+ 
+II Distingue as limitações quanto ao tipo do direito em debate. Se ele fosse indisponível, não haveria limites ao juiz. 
+Ex: caso envolvendo curatela, capacidade de estado de pessoa, negatória de paternidade. Se o direito fosse patrimonial 
+disponível, o juiz estaria limitado a produzir provas apenas em caráter suplementar ao das partes. Parece a primeira 
+posição. A prova precisa ter sido referida por outras provas colhidas no processo.   
+ 
+Bloco 5 
+ 
+12. Métodos de valoração da prova 
+ 
+Existem três grandes métodos, que são vistos como o modo pelo qual o juiz valora a prova.  
+ 
+ 
+a) prova legal ou tarifada (406 CPC) 
+ 
+Esse modelo é subsidiário no direito brasileiro. Ele existe. Às vezes a legislação estabelece que somente se prova 
+determinado fato com dado tipo de prova. Só se tem por provado o fato se aquela prova típica for produzida. 
+ 
+Art. 406. Quando a lei exigir instrumento público como da substância do ato, nenhuma outra prova, por mais especial 
+que seja, pode suprir-lhe a falta. 
+ 
+Exemplo: art. 108 do CC - Art. 108. Não dispondo a lei em contrário, a escritura pública é essencial à validade dos 
+negócios jurídicos que visem à constituição, transferência, modificação ou renúncia de direitos reais sobre imóveis de 
+valor superior a trinta vezes o maior salário mínimo vigente no País. 
+ 
+ 
+b) (livre) convencimento puro 
+ 
+Nele o juiz valoraria de modo absolutamente livre e só teria como limite sua própria consciência. Julgaria conforme 
+ache certo ou errado. É o modelo mais arbitrário que existe. Ele não se aplica ao processo civil brasileiro, no entanto, 
+é adotado no processo penal no júri, em sua segunda fase, no julgamento em plenário. Por esse modelo, é possível 
+que uma testemunha valha mais que dez em sentido contrário. Se o juiz fosse obrigado a seguir as dez, seria prova 
+legal tarifária.  
+ 
+ 
+c) (livre) convencimento motivado ou persuasão racional (370 CPC) 
+
+ 
+ 
+ 
+26 
+www.g7juridico.com.br 
+ 
+ 
+É a regra do processo civil brasileiro. O art. 370 diz que o juiz valorará a prova, mas deverá explicar o trajeto lógico de 
+interpretação por meio da fundamentação. O constrangimento do juiz para explicar que ele foi em determinado 
+sentido na valoração da prova, está exatamente na exposição das razões pelas quais ele entende que a melhor 
+interpretação é aquela. 
+ 
+Art. 370. Caberá ao juiz, de ofício ou a requerimento da parte, determinar as provas necessárias ao julgamento do 
+mérito. 
+Parágrafo único. O juiz indeferirá, em decisão fundamentada, as diligências inúteis ou meramente protelatórias. 
+ 
+Existe uma “birra” de parte da doutrina com a palavra “livre”, dizendo que o CPC acabou com o livre convencimento 
+motivado. Mas não acabou. Isso porque o “livre” não significa que existe a possibilidade do juiz julgar do jeito que 
+quisesse. O juiz se limita aos fatos e ao direito. E quanto aos fatos, ele precisa explicar o percurso lógico. O CPC tirou a 
+palavra “livre”, não porque não é autônomo o modo do juiz interpretar a prova, mas sim, para tirar da mente dos maus 
+juízes a ideia de julgar conforme quiserem. 
+ 
+ 
+13. 
+Ônus da prova 
+ 
+a) 
+Ônus 
+ 
+O ônus é imperativo do próprio interesse. Ninguém pode obrigar o outro a cumprir o ônus. Não há sanção, não tem 
+consequência impositiva para o cumprimento do ônus. Isso porque, quanto ao ônus, se cumpre se quiser. Mas se 
+cumpre, se terá vantagens. Não o cumpre, terá desvantagens. Mas ninguém obriga a fazer.  
+ 
+Exemplo: Contestação – contestar é ônus. Ninguém no processo civil brasileiro obriga a parte a contestar. É ônus no 
+processo civil. A prova é a mesma coisa. Quando alguém tem o ônus probatório, significa que ele tem, pelo modelo, a 
+sujeição de provar a lei sujeita a ele ao papel de produzir a prova. 
+ 
+Ônus não significa obrigação e dever. 
+ 
+b) 
+Regra de fechamento do sistema (“desempate”) 
+ 
+
+ 
+ 
+ 
+27 
+www.g7juridico.com.br 
+ 
+O dispositivo mais importante do CPC é o 373. É a regra de fechamento, de desempate, do sistema. Se chegar ao final 
+do processo e o autor e réu não provarem nada, não dá para o juiz julgar empatado o processo. Ele irá julgar com base 
+na regra de desempate de quem deveria ter provado e não provou. Logo, tal dispositivo é muito importante.  
+ 
+Pelo sistema brasileiro, devido a regra da indeclinabilidade, o juiz tem que julgar.  
+ 
+c) Subsidiário aos poderes instrutórios do juiz (sibi non liquet) 
+ 
+No sistema brasileiro, o art. 370 autoriza o juiz a produzir provas de ofício. Por isso, alguns sustentam que as regras do 
+ônus da prova se aplicariam depois de verificar se o juiz tem como determinar oficiosamente a produção da prova que 
+está faltando. Logo, se sustenta que os poderes instrutórios do juiz vêm antes da aplicação da regra do desempate. Se 
+o juiz tiver condições de achar o fato que está faltando é preferível que ele busque a verdade em vez de se aplicar uma 
+regra de desempate, com base na inércia das partes. 
+ 
+c) 
+Critério distributivo e estático do ônus da prova (RG – 373 CPC) (exceções) 
+ 
+A regra geral de desempate é a regra do art. 373 do CPC: 
+ 
+Art. 373. O ônus da prova incumbe: 
+I - ao autor, quanto ao fato constitutivo de seu direito; 
+II - ao réu, quanto à existência de fato impeditivo, modificativo ou extintivo do direito do autor. 
+§ 1º Nos casos previstos em lei ou diante de peculiaridades da causa relacionadas à impossibilidade ou à excessiva 
+dificuldade de cumprir o encargo nos termos do caput ou à maior facilidade de obtenção da prova do fato contrário, 
+poderá o juiz atribuir o ônus da prova de modo diverso, desde que o faça por decisão fundamentada, caso em que 
+deverá dar à parte a oportunidade de se desincumbir do ônus que lhe foi atribuído. 
+§ 2º A decisão prevista no § 1º deste artigo não pode gerar situação em que a desincumbência do encargo pela parte 
+seja impossível ou excessivamente difícil. 
+§ 3º A distribuição diversa do ônus da prova também pode ocorrer por convenção das partes, salvo quando: 
+I - recair sobre direito indisponível da parte; 
+II - tornar excessivamente difícil a uma parte o exercício do direito. 
+§ 4º A convenção de que trata o § 3º pode ser celebrada antes ou durante o processo. 
+ 
+Ele segue a regra do caráter distributivo e estático do ônus da prova. É distributivo porque dá o ônus da prova conforme 
+o fato alegado. Se o fato alegado é constitutivo, prova o autor (art. 373, inciso I). Se o fato alegado é impeditivo, 
+extintivo ou modificativo do direito do autor, prova o réu.  
+ 
+
+ 
+ 
+ 
+28 
+www.g7juridico.com.br 
+ 
+Esse critério é distributivo porque distribui conforme a natureza do fato alegado. É estático porque isso é fixo, não 
+muda. Quem alega fato constitutivo prova, por exemplo. Essa regra geral é aplicada à larguíssima maioria dos 
+processos. Mas é evidente que existem determinados regimes jurídicos especiais em que a regra de desempate é 
+diferente. Ex: No CDC há regramento dos artigos 14 e 18 que estabelecem regra diferente. Estabelece que em 
+determinadas situações, quem tem que provar que a propaganda é certa é o fornecedor e não o consumidor, apesar 
+de ser fato constitutivo.  
+ 
+Exceções: há casos em que o critério distributivo estativo falha. Isso ocorre nas ações declaratórias negativas. Nelas 
+não dá para usar o padrão do art. 373. Ele não funciona. A ação declaratória negativa é aquela que visa declarar a 
+inexistência de um fato ou de uma relação jurídica. Por exemplo: Autor entra com ação declaratória negativa para 
+provar que já pagou a dívida de que é cobrado. Nesse caso ele não terá que provar o fato constitutivo, mas sim fato 
+extintivo, ou seja, o pagamento. Não dá para usar o art. 373, mas sim a máxima de quem alega prova.  
+ 
+d) 
+Prova do fato negativo: absoluto (indefinido) e relativas (definido) 
+ 
+Existe uma lenda comum de que fato negativo não se prova. Isso é meia verdade. A narrativa de um fato que digo que 
+não aconteceu pode ser provado, se se tratar de negativa relativa, de um fato definido. A negativa que não se prova é 
+a negativa de fato absoluto, indefinido. É o que se chama de prova diabólica. Ou seja, que não pode ser feita.  
+ 
+O fato ou negativa relativa pode ser provado por outro fato oposto. Exemplo: Não posso provar que nunca estive em 
+Brasília. Mas posso provar que em 12 de janeiro de 2026 não estive em Brasília, provando que estava em outro lugar. 
+ 
+e) 
+Casuística (Exs: Súmula 251/STJ X 1.667 do CC)  
+ 
+A regra padrão do direito processual civil é o art. 373. É a prova do desempate. Há regimes jurídicos especiais com 
+regras legais específicas. Mas há situações em que a jurisprudência cria questões quanto ao modo de interpretar as 
+regras do ônus da prova, de modo que sempre se deve analisar a jurisprudência, antes de se julgar uma causa, decidir 
+um processo, para verificar quem tem que provar o quê. Se chegar no final e verificar que quem deveria provar não 
+provar, o pedido será julgado improcedente. Ele vai perder a ação. 
+ 
+Súmula 251 STJ: Enunciado: A meação só responde pelo ato ilícito quando o credor, na execução fiscal, provar que o 
+enriquecimento dele resultante aproveitou ao casal. 
+ 
+
+ 
+ 
+ 
+29 
+www.g7juridico.com.br 
+ 
+Ela diz que em execução fiscal compete ao fisco provar que o ato ilícito praticado pelo cônjuge aproveitou o outro. O 
+ônus é do fisco, do credor. Se no fim da execução fiscal não houver a prova de que o mal feito da mulher ou marido 
+aproveitou ao outro, a meação ficará protegida. O ônus da prova é do fisco.  
+ 
+Art. 1.667. O regime de comunhão universal importa a comunicação de todos os bens presentes e futuros dos cônjuges 
+e suas dívidas passivas, com as exceções do artigo seguinte. 
+ 
+Se o regime for da comunhão universal de bens, a eventual cobrança da dívida de ambos os cônjuges presume que foi 
+feita em benefício do casal, de modo que o ônus de provar o não benefício é do cônjuge. Então, aqui, compete ao 
+cônjuge, e não ao credor, provar que ele não se beneficiou.  
+ 
+ 
+14. Modificação do padrão legal do ônus da prova 
+ 
+O padrão legal é a do art. 373. Mas ela pode ser mudada? 
+ 
+Sim, de três formas: 
+ 
+a) 
+pelas partes – por meio de NJP – negócio jurídico processual típico (373, §§ 3º e 4º, CPC) 
+ 
+§ 3º A distribuição diversa do ônus da prova também pode ocorrer por convenção das partes, salvo quando: 
+I - recair sobre direito indisponível da parte; 
+II - tornar excessivamente difícil a uma parte o exercício do direito. 
+ 
+§ 4º A convenção de que trata o § 3º pode ser celebrada antes ou durante o processo. 
+ 
+b) 
+pela lei – PRESUNÇÕES LEGAIS RELATIVAS (Exs. 344, CPC e 1.597 do CC) 
+ 
+Se trata das presunções legais relativas, já estudadas. Se tem um fato provado e a lei faz a ponte para um fato que se 
+considerará provado. E nas presunções legais relativas há uma modificação legal do padrão da prova.  
+ 
+Ex: Entro com ação cobrando de você dez mil reais. O réu contesta fora do prazo. A lei mudou a regra do ônus da prova. 
+O autor tem que provar o fato constitutivo, mas como o réu não contestou, presumiu verdadeiro o fato. Agora o réu 
+que deve provar que não deve. Se no fim do processo não houver prova de que o réu não deve, ele perde.  
+ 
+
+ 
+ 
+ 
+30 
+www.g7juridico.com.br 
+ 
+Art. 344. Se o réu não contestar a ação, será considerado revel e presumir-se-ão verdadeiras as alegações de fato 
+formuladas pelo autor. 
+ 
+Se o filho entra com ação e prova que nasceu até 180 dias depois do início do relacionamento ou até 10 meses após o 
+término do relacionamento, presume-se que o fulano é o pai. Se o fulano não fizer prova em sentido contrário, será 
+pai. O ônus da prova é dele.  
+ 
+Art. 1.597. Presumem-se concebidos na constância do casamento os filhos: 
+I - nascidos cento e oitenta dias, pelo menos, depois de estabelecida a convivência conjugal; 
+II - nascidos nos trezentos dias subsequentes à dissolução da sociedade conjugal, por morte, separação judicial, 
+nulidade e anulação do casamento; 
+III - havidos por fecundação artificial homóloga, mesmo que falecido o marido; 
+IV - havidos, a qualquer tempo, quando se tratar de embriões excedentários, decorrentes de concepção artificial 
+homóloga; 
+V - havidos por inseminação artificial heteróloga, desde que tenha prévia autorização do marido. 
+ 
+c) 
+pelo juiz – DISTRIBUIÇÃO DINÂMICA E INVERSÃO DO ÔNUS DA PROVA (373, § 1º e 2º, CPC X 6º, VIII, do CDC) 
+ 
+Distribuição dinâmica: 
+ 
+Art. 373. O ônus da prova incumbe: 
+§ 1º Nos casos previstos em lei ou diante de peculiaridades da causa relacionadas à impossibilidade ou à excessiva 
+dificuldade de cumprir o encargo nos termos do caput ou à maior facilidade de obtenção da prova do fato contrário, 
+poderá o juiz atribuir o ônus da prova de modo diverso, desde que o faça por decisão fundamentada, caso em que 
+deverá dar à parte a oportunidade de se desincumbir do ônus que lhe foi atribuído. 
+§ 2º A decisão prevista no § 1º deste artigo não pode gerar situação em que a desincumbência do encargo pela parte 
+seja impossível ou excessivamente difícil. 
+ 
+Inversão do ônus da prova:  
+ 
+ Art. 6º São direitos básicos do consumidor: 
+ VIII - a facilitação da defesa de seus direitos, inclusive com a inversão do ônus da prova, a seu favor, no processo civil, 
+quando, a critério do juiz, for verossímil a alegação ou quando for ele hipossuficiente, segundo as regras ordinárias de 
+experiências; 
+ 
+
+ 
+ 
+ 
+31 
+www.g7juridico.com.br 
+ 
+O regime deles são bem parecidos. O art. 6º, inciso VIII, do CDC é exclusivo para as relações de consumo. Já o da 
+distribuição dinâmica, conforme o CPC, é possível para todas as possibilidades cíveis. O art. 6º, inciso VIII, do CPC é o 
+precursor e a previsão do CPC a consequência do precursor.  
+ 
+Na inversão do ônus da prova, prevista no CDC, diante de uma alegação verossimilhante do consumidor, o juiz 
+verificando a hipossuficiência probatória poderá inverter o ônus. Pode pegar o ônus do autor e passar para o 
+fornecedor.  
+ 
+Na distribuição dinâmica se permite ao juiz, na mesma hipótese, quando houver facilidade de produção de provas por 
+uma das partes, maior do que a outra, o juiz pode distribuir a carga com pesos diferentes. Não é inverter, mas dar um 
+pouco da produção do ônus para cada um. No fim do processo o juiz verificará que cumpriu o ônus da prova. Essa 
+possibilidade considerará a facilidade que a parte tem de produzir a prova.   
+ 
+ATENÇÃO  
+Momento para modificação do padrão legal pelo juiz: no saneamento  
+(357, III, CPC) 
+ 
+Se o juiz trocar a regra do ônus da prova, ele deverá fazer isso na decisão de saneamento. Isso para que ninguém seja 
+pego de surpresa.  
+ 
+Art. 357. Não ocorrendo nenhuma das hipóteses deste Capítulo, deverá o juiz, em decisão de saneamento e de 
+organização do processo: 
+III - definir a distribuição do ônus da prova, observado o art. 373 ; 
+ 

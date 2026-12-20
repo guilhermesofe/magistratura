@@ -1,0 +1,656 @@
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+INTENSIVO I 
+DIREITO CIVIL 
+MÔNICA QUEIROZ 
+AULA 11 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário 
+ 
+• 
+6. Prazos Prescricionais (art. 205 a 206) 
+• 
+7. Prescrição da exceção 
+• 
+LINDB 
+• 
+Princípios informadores da eficácia das leis 
+• 
+Revogação da lei 
+• 
+Repristinação 
+• 
+Integração do ordenamento jurídico 
+• 
+Conflito de leis no tempo 
+• 
+Conflito de leis no espaço 
+ 
+Bloco 1 
+ 
+6) Prazos prescricionais 
+No CC/02, os prazos prescricionais se concentram apenas nos artigos 205 e 206. Desta forma, qualquer 
+outro prazo previsto no CC/02 será decadencial. 
+ 
+O artigo 206 do CC traz diversos incisos e, caso nele não conste a pretensão que se busca, o artigo 205 
+deverá ser aplicado por trazer um prazo geral de 10 anos. 
+ 
+Há alguns parágrafos que costumam ser os mais cobrados em provas, sendo: 
+
+ 
+2 
+www.g7juridico.com.br 
+ 
+ 
+• 
+Art. 206, §2º: prevê prazo de dois anos para a cobrança de alimentos. 
+Obs.: o art. 197, II, CC, informa que não corre a prescrição entre ascendentes e descendentes, 
+durante o poder familiar. O poder familiar acaba quando o descendente alcança a maioridade. 
+ 
+• 
+Art. 206, §3º, inc. I: traz o prazo de três anos para a cobrança de aluguéis. 
+Obs.: se, exemplificativamente, o locador for um jovem de 14 anos (devidamente representado), 
+a prescrição pela ausência de pagamento de aluguéis apenas se iniciará quando ele completar 16 
+anos. 
+ 
+• 
+Art. 206, §3º, inc. V: traz o prazo de três anos para a reparação civil (decorrente de 
+responsabilidade extracontratual). 
+ 
+• 
+Art. 206, §5º: traz o prazo de cinco anos para a cobrança de dívida decorrente de instrumento 
+particular ou público (inciso I). 
+ 
+Questão: O prazo prescricional pode ser alterado por convenção entre as partes? 
+Não pode. De acordo com o artigo 192, os prazos prescricionais são apenas os previstos em lei, não 
+podendo ser alterados pelas partes.  
+ 
+CC, art. 192: “Os prazos de prescrição não podem ser alterados por acordo das partes.” 
+ 
+Da mesma forma, a prescrição já iniciada contra uma pessoa continua a correr contra seus sucessores, 
+conforme dispõe o artigo 196. 
+ 
+CC, art. 196: “A prescrição iniciada contra uma pessoa continua a correr contra o seu sucessor.” 
+ 
+Ex.: “A” é credor de “B” e possui 05 anos para cobrar seu crédito. Contudo, “A” falece faltando apenas um 
+ano para sua pretensão prescrever, de forma que seus herdeiros deverão assim proceder no prazo de um 
+ano. 
+ 
+✓ Morte de credor não é causa suspensiva ou interruptiva. 
+ 
+
+ 
+3 
+www.g7juridico.com.br 
+Teoria da Actio Nata 
+ 
+• 
+Vertente objetiva: o prazo corre a partir da violação do direito (regra). 
+• 
+Vertente subjetiva: o prazo corre a partir do conhecimento da parte prejudicada da violação. STJ: 
+REsp 1.020.801 – SP; CDC: art. 27; Enunc. 579, CJF. 
+ 
+Ex.: “A” fez uma cesariana há muitos anos e o médico esqueceu dentro da barriga dela um instrumento 
+cirúrgico, mas ela nunca descobriu o fato. Passados mais de 20 anos, ao realizar um raio-x, ela descobriu 
+o instrumento cirúrgico dentro de sua barriga. 
+Aplicando a teoria da actio nata a essa situação, o prazo prescricional se inicia somente quando “A” toma 
+conhecimento do ocorrido, de forma que não estará prescrita sua pretensão. 
+ 
+STJ: Prescrição na ação de petição de herança cumulada com investigação de paternidade 
+Súmula 149, STF: “É imprescritível a ação de investigação de paternidade, mas não o é a de petição de 
+herança".  
+✓ O prazo é de 10 anos para a petição de herança (prazo geral). 
+ 
+Bloco 2 
+No caso de petição de herança: 
+Quanto ao termo inicial do prazo prescricional para a ação de petição de herança:  
+✓ Terceira Turma do STJ:  "o termo inicial para o ajuizamento da ação de petição de herança é a data 
+do trânsito em julgado da ação de investigação de paternidade". Tal orientação, vinculada à teoria 
+da actio nata, decorre do fundamento "de que antes do conhecimento da lesão ao direito 
+subjetivo pelo seu titular, não se pode considerar iniciado o cômputo do prazo prescricional".  
+✓ Quarta Turma do STJ: "o termo inicial do prazo prescricional da pretensão de petição de herança 
+conta-se da abertura da sucessão [...], momento em que [...] nasce para o herdeiro, ainda que não 
+legalmente reconhecido, o direito de reivindicar os direitos sucessórios"  
+ 
+Ação de petição de herança 
+Petição de herança. Prescrição. Termo inicial. Abertura da sucessão. Princípio da actio nata. Aplicação da 
+corrente objetiva. 
+ 
+O prazo prescricional para propor ação de petição de herança conta-se da abertura da sucessão. 
+
+ 
+4 
+www.g7juridico.com.br 
+STJ, EAREsp 1.260.418/MG, Relator Ministro Antonio Carlos Ferreira, Segunda Seção, julgado em 
+26/10/2022, DJe de 24/11/2022. 
+ 
+STJ: Prazo prescricional da indenização por abuso sexual na infância não começa automaticamente com 
+a maioridade civil. É preciso considerar o momento em que a pessoa adquiriu total consciência dos danos 
+em sua vida. (STJ. REsp 2.123.047. Quarta Turma. Rel. Min. Antônio Carlos Ferreira. j. 23/04/2024. 
+p.30/04/2024) 
+ 
+7) A prescrição da exceção 
+Exceção, neste caso, significa defesa. 
+ 
+ 
+ 
+Ex.: João é credor de Maria e, por não realizar a cobrança do débito, há a prescrição de sua pretensão. 
+Muitos anos se passam e Maria se torna credora de João e, diante de seu inadimplemento, ingressa com 
+a ação cabível tempestivamente. Ocorre que João, na sua exceção (defesa), pugna pela compensação 
+entre seu crédito prescrito e o débito discutido. Contudo, diante do disposto no artigo 190 do CC, a 
+compensação não será possível. 
+ 
+CC, art. 190: “A exceção (defesa) prescreve no mesmo prazo em que a pretensão.” 
+ 
+DECADÊNCIA 
+A decadência, também chamada de caducidade, extingue o direito potestativo. 
+ 
+Se a pessoa possui um direito potestativo e vai exercitar esse direito, a ação cabível é a 
+constitutiva/desconstitutiva. Entretanto, muitas vezes, há um prazo para manejarmos essa ação e, se ela 
+não for ajuizada nesse interregno, haverá a decadência. 
+ 
+
+ 
+5 
+www.g7juridico.com.br 
+ 
+A decadência se difere da prescrição, pois a prescrição somente é prevista em lei, podendo a decadência 
+ser prevista em lei (decadência legal) ou por convenção entre as partes (decadência convencional). 
+ 
+Ex.: decadência legal prevista no artigo 26 do CDC, que estabelece prazo de 90 dias para reclamação se o 
+produto for durável (trata-se de um direito à garantia, ou seja, um direito potestativo). 
+ 
+Ex.: decadência convencional em que a loja oferece uma garantia de seis meses. Neste caso, há um 
+exemplo de decadência convencional (por ser além da garantia legal prevista no artigo 26 do CDC).  
+ 
+De acordo com o artigo 50 do CDC, os prazos decadenciais são somados. 
+ 
+CDC, art. 50: “A garantia contratual é complementar à legal e será conferida mediante termo escrito. 
+Parágrafo único. O termo de garantia ou equivalente deve ser padronizado e esclarecer, de maneira 
+adequada em que consiste a mesma garantia, bem como a forma, o prazo e o lugar em que pode ser 
+exercitada e os ônus a cargo do consumidor, devendo ser-lhe entregue, devidamente preenchido pelo 
+fornecedor, no ato do fornecimento, acompanhado de manual de instrução, de instalação e uso do 
+produto em linguagem didática, com ilustrações.” 
+ 
+1) Renuncia à decadência 
+a) Dec. Legal: de acordo com o art. 209 do CC, é nula a renúncia à decadência legal. 
+ 
+CC, art. 209: “É nula a renúncia à decadência fixada em lei.” 
+ 
+b) Dec. Convencional: é possível haver a decadência convencional, uma vez que a lei não a proíbe. 
+ 
+2) Momento de alegação 
+ 
+a) Dec. Legal: a decadência legal pode ser alegada em qualquer grau de jurisdição, embora não exista 
+previsão legal, já que é possível inclusive na decadência convencional. 
+
+ 
+6 
+www.g7juridico.com.br 
+ 
+b) Dec. Convencional: de acordo com o art. 211 do CC, a decadência convencional pode ser alegada em 
+qualquer grau de jurisdição. 
+ 
+CC, art. 211: “Se a decadência for convencional, a parte a quem aproveita pode alegá-la em qualquer grau 
+de jurisdição, mas o juiz não pode suprir a alegação.” 
+ 
+✓ O ideal é que a parte alegue a decadência o mais rápido possível, mas é possível alegá-la na 
+apelação. 
+ 
+Atenção: A professora ressalta que a decadência, assim como a prescrição, não pode ser alegada pela 
+primeira vez em sede de Resp ou RE por serem recursos que dependem de prequestionamento da matéria. 
+ 
+3)  Suprimento de ofício 
+a) Dec. Legal: sim (art. 210). 
+ 
+✓ A decadência legal deve ser suprida de ofício. 
+ 
+CC, art. 210: “Deve o juiz, de ofício, conhecer da decadência, quando estabelecida por lei.” 
+ 
+b) Dec. Convencional: não (art. 211). 
+✓ A decadência convencional não pode ser suprida de ofício. 
+ 
+CC, art. 211: “Se a decadência for convencional, a parte a quem aproveita pode alegá-la em qualquer grau 
+de jurisdição, mas o juiz não pode suprir a alegação. 
+ 
+4) Causas impeditivas, suspensivas e interruptivas da prescrição: 
+ 
+As causas impeditivas, suspensivas e interruptivas da prescrição, previstas nos artigos 197 a 200 e artigo 
+202 do CC, em regra, não se aplicam à decadência. 
+ 
+CC, art. 207: “Salvo disposição legal em contrário, não se aplicam à decadência as normas que impedem, 
+suspendem ou interrompem a prescrição.” 
+ 
+
+ 
+7 
+www.g7juridico.com.br 
+Atenção: A impossibilidade de suspensão ou interrupção da decadência é a regra geral, uma vez que, 
+excepcionalmente, é possível em razão de disposição de lei em contrário (conforme 1ª parte do artigo 207 
+do CC). 
+ 
+Ex.: o artigo 208 do CC prevê a aplicabilidade do artigo 198, inc. I, à decadência. 
+ 
+De acordo com o artigo 198, inc. I, não corre prescrição contra o absolutamente incapaz, de forma que, 
+em razão do disposto no artigo 208 do CC, a decadência também não correrá contra o absolutamente 
+incapaz. 
+ 
+CC, art. 208: “Aplica-se à decadência o disposto nos arts. 195 e 198, inciso I.” 
+ 
+Bloco 3 
+ 
+LINDB 
+ 
+• Lei de Introdução às Normas do Direito Brasileiro (DL nº 4.657/42). 
+ 
+• LICC → LINDB (Lei nº 12.376/10): na origem, a lei era chamada de Lei de Introdução ao Código Civil (LICC), 
+passando a ser denominada de LINDB com a Lei 12.376/10. 
+  
+• Norma de sobredireito ou de apoio: a LINDB busca disciplinar a aplicação de outras normas. 
+  
+Abrangência da LINDB 
+• Critérios de vigência e eficácia das leis; 
+• Conflito de leis no tempo e no espaço; 
+• Critérios de integração do ordenamento jurídico; 
+• Normas de Direito Internacional Privado (art. 7º ao 19, LINDB); 
+• Lei nº 13.655/18: arts. 20 ao 30 (LINDB): Regras sobre segurança jurídica e eficiência na criação e na 
+aplicação do Direito Público. 
+ 
+Natureza jurídica da LINDB: trata-se de lei ordinária. 
+ 
+
+ 
+8 
+www.g7juridico.com.br 
+CF/88, Art. 59, p.ú.: “Lei complementar disporá sobre a elaboração, redação, alteração e consolidação das 
+leis.” 
+✓ A Lei referida no art. 59 da CF é a Lei Complementar 95/98. 
+ 
+LC nº 95/98 - Dispõe sobre a elaboração das leis e regulamenta o art. 59, p.ú da CRFB/88. 
+ 
+LC nº 95/98, Art. 10. Os textos legais serão articulados com observância dos seguintes princípios: 
+I - a unidade básica de articulação será o artigo, indicado pela abreviatura "Art.", seguida de numeração 
+ordinal até o nono e cardinal a partir deste; 
+II - os artigos desdobrar-se-ão em parágrafos ou em incisos; os parágrafos em incisos, os incisos em alíneas 
+e as alíneas em itens; 
+III - os parágrafos serão representados pelo sinal gráfico "§", seguido de numeração ordinal até o nono e 
+cardinal a partir deste, utilizando-se, quando existente apenas um, a expressão "parágrafo único" por 
+extenso; 
+IV - os incisos serão representados por algarismos romanos, as alíneas por letras minúsculas e os itens por 
+algarismos arábicos; 
+V - o agrupamento de artigos poderá constituir Subseções; o de Subseções, a Seção; o de Seções, o 
+Capítulo; o de Capítulos, o Título; o de Títulos, o Livro e o de Livros, a Parte; 
+VI - os Capítulos, Títulos, Livros e Partes serão grafados em letras maiúsculas e identificados por algarismos 
+romanos, podendo estas últimas desdobrar-se em Parte Geral e Parte Especial ou ser subdivididas em 
+partes expressas em numeral ordinal, por extenso; 
+VII - as Subseções e Seções serão identificadas em algarismos romanos, grafadas em letras minúsculas e 
+postas em negrito ou caracteres que as coloquem em realce; 
+VIII - a composição prevista no inciso V poderá também compreender agrupamentos em Disposições 
+Preliminares, Gerais, Finais ou Transitórias, conforme necessário. 
+ 
+✓ Obs.: Entre os arts. 1º a 9º, a leitura é feita como numeral ordinal (primeiro, segundo ...). A partir 
+do art. 10, a leitura é de numeral cardinal (dez, onze, doze ...). 
+ 
+VIGÊNCIA DAS LEIS 
+1º) A própria lei irá trazer o início de sua vigência; 
+ 
+2º) Se a lei não estipular: 
+
+ 
+9 
+www.g7juridico.com.br 
+LINDB, Art. 1o “Salvo disposição contrária, a lei começa a vigorar em todo o país quarenta e cinco dias 
+depois de oficialmente publicada.” 
+ 
+• No exterior, a obrigatoriedade da lei brasileira, quando admitida, se inicia 3 (três) meses depois de 
+oficialmente publicada (art. 1º, § 1º, LINDB). 
+ 
+A LINDB adota o sistema do prazo de vigência único/sincrônico/simultâneo.  
+ 
+Sistema do prazo de vigência único/sincrônico/simultâneo: sistema pelo qual a lei entra em vigor de uma 
+só vez em todo o país. 
+ 
+A doutrina entende que o art. 8º da LC 95/98 não revogou o art. 1º da LINDB. Assim, o art. 1º da LINDB é 
+aplicado quando a lei não menciona expressamente a data de sua entrada em vigor. 
+ 
+LC 95/98, Art. 8º: “A vigência da lei será indicada de forma expressa e de modo a contemplar prazo razoável 
+para que dela se tenha amplo conhecimento, reservada a cláusula ‘entra em vigor na data de sua 
+publicação’ para as leis de pequena repercussão.”  
+ 
+VACÂNCIA DA LEI OU VACATIO LEGIS 
+A vacância da lei ou a vacatio legis é o período que medeia a publicação da lei e sua entrada em vigor.  
+ 
+ 
+ 
+A vacatio legis não é obrigatória, embora seja recomendada pelo art. 8º da LC 95/98 para que a sociedade 
+se acostume com a nova lei que entrará em vigor. 
+ 
+Contagem da vacatio legis 
+LC 95/98, Art. 8º, §1º: “A contagem do prazo para entrada em vigor das leis que estabeleçam período de 
+vacância far-se-á com a inclusão da data da publicação e do último dia do prazo, entrando em vigor no dia 
+subsequente à sua consumação integral.” 
+ 
+
+ 
+10 
+www.g7juridico.com.br 
+LEI COM INCORREÇÕES OU ERROS MATERIAIS 
+A lei pode ser corrigida no período de vacatio legis caso exista equívoco de natureza material (exemplo: 
+correção ortográfica), mas não pode ser realizada alteração em seu conteúdo. Após a correção, a lei será 
+novamente publicada e o prazo de vacatio legis será reiniciado. 
+ 
+ 
+ 
+LINDB, Art. 1º, § 3º: “Se, antes de entrar a lei em vigor, ocorrer nova publicação de seu texto, destinada a 
+correção, o prazo deste artigo e dos parágrafos anteriores começará a correr da nova publicação.” 
+ 
+LINDB, Art. 1º, §4º: “As correções a texto de lei já em vigor consideram-se lei nova.”  
+ 
+PRINCÍPIOS INFORMADORES DA EFICÁCIA DAS LEI 
+ 
+1. Princípio da obrigatoriedade das leis: o desconhecimento de uma lei não pode ser alegado para que 
+ela seja descumprida. 
+ 
+LINDB, Art. 3º: “Ninguém se escusa de cumprir a lei, alegando que não a conhece.” 
+ 
+2. Princípio do Iura Novit Curia: o juiz é conhecedor das leis. Assim, não há necessidade de ser comprovada 
+a existência de uma lei. 
+ 
+3. Princípio da continuidade das leis: uma lei produz os seus efeitos até que outra a revogue ou a 
+modifique. Assim, apenas uma lei pode revogar outra lei, salvo a lei temporária. 
+ 
+LINDB, Art. 2º: “Não se destinando à vigência temporária, a lei terá vigor até que outra a modifique ou 
+revogue.” 
+
+ 
+11 
+www.g7juridico.com.br 
+Bloco 4 
+REVOGAÇÃO DA LEI 
+ 
+Espécies de revogação: 
+a) Ab-rogação x Derrogação:  
+- Ab-rogação: é a revogação total da lei; 
+- Derrogação: é a revogação parcial da lei anterior. 
+ 
+ 
+b) Expressa x Tácita:  
+- Expressa: a nova lei informa expressamente quais as leis ou dispositivos serão revogados. 
+- Tácita: ocorre quando o texto da nova lei se mostra incompatível com a lei anterior ou quando a nova lei 
+regula inteiramente a matéria tratada na lei anterior. 
+ 
+ 
+LINDB, Art. 2º, §1º: “A lei posterior revoga a anterior quando expressamente o declare, quando seja com 
+ela incompatível ou quando regule inteiramente a matéria de que tratava a lei anterior.” 
+ 
+LC 95/98, Art. 9º: “Quando necessária a cláusula de revogação, esta deverá indicar expressamente as leis 
+ou disposições legais revogadas.” 
+ 
+✓ Obs.: Prevalece na doutrina o entendimento de que a revogação tácita continua existindo. O art. 
+9º da LC 95/98 apenas demonstra a afeição que o legislador possui pela revogação expressa.  
+ 
+REPRISTINAÇÃO 
+ 
+Conceito: Repristinação é a restauração da vigência de uma lei anteriormente revogada, em razão da 
+revogação da lei anterior. 
+ 
+Exemplo: A lei 1 é revogada pela lei 2. Posteriormente, a lei 2 é revogada pela lei 3. A lei 3 é a lei 
+repristinadora. 
+ 
+
+ 
+12 
+www.g7juridico.com.br 
+ 
+ 
+- Lei repristinadora é a lei que ressuscita outra lei já revogada.  
+ 
+Atenção: A repristinação expressa é admitida no Brasil. A repristinação tácita não é admitida no 
+ordenamento. 
+ 
+LINDB, Art. 2º, §3º: “Salvo disposição em contrário, a lei revogada (L1) não se restaura por ter a lei 
+revogadora (L2) perdido a vigência.” 
+ 
+✓ Assim sendo, a repristinação não ocorre de forma automática no Brasil. 
+ 
+INTEGRAÇÃO DO ORDENAMENTO JURÍDICO 
+É impossível que o legislador preveja todos os fatos que podem ocorrer na vida de uma pessoa. Assim, a 
+integração do ordenamento jurídico é utilizada para suprir eventuais lacunas e omissões legais. 
+ 
+LINDB, Art. 4º: “Quando a lei for omissa, o juiz decidirá o caso de acordo com a analogia, os costumes e os 
+princípios gerais de direito.” 
+ 
+CPC/15, Art. 140: “O juiz não se exime de decidir sob a alegação de lacuna ou obscuridade do ordenamento 
+jurídico.” 
+ 
+Mecanismos de integração do ordenamento jurídico: 
+- Analogia; 
+- Costumes; 
+- Princípios gerais de direito.  
+ 
+- Analogia: consiste em aplicar uma lei semelhante existente a um caso concreto que não possua lei 
+disciplinadora específica.  
+ 
+
+ 
+13 
+www.g7juridico.com.br 
+- Costume: é a repetição, de maneira constante e uniforme, em razão da convicção de sua obrigatoriedade. 
+ 
+- Princípios gerais de Direito: são as vigas mestras do ordenamento jurídico. 
+ 
+✓ Os princípios são mecanismos de integração e informam a sociedade sobre a lei, visando ao 
+convívio regular e funcional da sociedade. 
+ 
+Equidade 
+A equidade avizinha-se à ideia de justiça e pode ser aplicada pelo magistrado apenas se a lei o autorizar.  
+ 
+CPC/15, Art. 140: “O juiz só decidirá por equidade nos casos previstos em lei.”  
+ 
+Exemplo: art. 413 do CC - cláusula penal prevista em contrato pode ser reduzida pelo magistrado. 
+ 
+CC, art. 413: “A penalidade deve ser reduzida eqüitativamente pelo juiz se a obrigação principal tiver sido 
+cumprida em parte, ou se o montante da penalidade for manifestamente excessivo, tendo-se em vista a 
+natureza e a finalidade do negócio.” 
+ 
+CONFLITO DE LEIS NO TEMPO 
+LINDB, Art. 6º: “A lei em vigor terá efeito imediato e geral, respeitados o ato jurídico perfeito, o direito 
+adquirido e a coisa julgada.” 
+ 
+CRFB/88, Art. 5º, XXXVI: “a lei não prejudicará o direito adquirido, o ato jurídico perfeito e a coisa julgada”. 
+ 
+Obs.: O art. 6º da LINDB contempla o princípio da irretroatividade e está em conformidade com o art. 5º, 
+XXXVI da CRFB/88. 
+ 
+Lei nova: será aplicada para os para casos pendentes e futuros, admitindo duas exceções. 
+Excepcionalmente, é possível retroagir: 
+a) Se houver expressa previsão na lei (disposições transitórias); 
+b) Desde que essa retroatividade não ofenda o ato jurídico perfeito, o direito adquirido e a coisa julgada. 
+ 
+Bloco 5 
+CONFLITO DE LEIS NO ESPAÇO 
+ 
+
+ 
+14 
+www.g7juridico.com.br 
+ 
+Tema de Direito Internacional Privado  
+ 
+Arts. 7º ao 19, LINDB 
+ 
+Elementos de Conexão 
+ 
+São regras que definem qual deve ser a lei a ser aplicada ao caso concreto em situações jurídicas 
+transnacionais. 
+ 
+Ex.: Um estrangeiro que venha para o Brasil e aqui faça um contrato. Qual lei será aplicada a lei brasileira 
+ou a lei estrangeira? 
+ 
+1. LEX DOMICILII: é um elemento de conexão utilizado para resolver problemas relacionados a 
+situações de: 
+✓ Começo e fim da personalidade da pessoa; 
+✓ Capacidade;  
+✓ Nome; 
+✓ Direito de família.  
+       
+O país que você escolhe para o seu domicílio é que irá reger essas questões. 
+ 
+Ex.: uma brasileira que se mude para a Arábia Saudita irá se submeter às regras da Arábia Saudita no que 
+respeita a essas questões. 
+ 
+Art. 7º, LINDB. A lei do país em que domiciliada a pessoa determina as regras sobre o começo e o fim da 
+personalidade, o nome, a capacidade e os direitos de família. 
+ 
+Além disso: 
+  
+✓ Questões sucessórias                                           
+✓ Questões relativas à ausência   
+ 
+
+ 
+15 
+www.g7juridico.com.br 
+Art.  10, LINDB.  A sucessão por morte ou por ausência obedece à lei do país em que domiciliado o defunto 
+ou o desaparecido, qualquer que seja a natureza e a situação dos bens.  
+ 
+Ex.: quem é herdeiro, ordem de vocação hereditária. 
+ 
+Conclusões: 
+1. Será regido pela lei brasileira o estrangeiro aqui domiciliado, sendo irrelevante, em regra, a 
+nacionalidade do estrangeiro. 
+Imagine um estrangeiro residente no Brasil. Neste caso, aplicam-se a ele as regras relativas ao 
+início da personalidade, capacidade, nome e direito de família. Além disso, questões sucessórias e 
+questões afetas à ausência. 
+2. Da mesma forma, o brasileiro domiciliado no exterior não será mais regulado pela lei brasileira no 
+tocante a aquelas questões.  
+ 
+Particularidades: 
+ 
+Art. 7º, § 1o  Realizando-se o casamento no Brasil, será aplicada a lei brasileira quanto aos impedimentos 
+dirimentes e às formalidades da celebração. 
+ 
+LOCUS REGIT ACTUM – arts. 1.525, 1.521, 1.548,I e 1550, CC. 
+ 
+Art. 7º, § 2º , LINDB. O casamento de estrangeiros poderá celebrar-se perante autoridades diplomáticas 
+ou consulares do país de ambos os nubentes.  
+Ex.: um casal de italianos poderá se casar perante um cônsul italiano. 
+Trata-se de uma exceção à regra do caput, do art. 7º, LINDB.  
+ 
+Obs.: De igual modo, um casal de brasileiros também poderá se casar no exterior, perante cônsul 
+brasileiro. 
+ 
+Art. 18, LINDB. Tratando-se de brasileiros, são competentes as autoridades consulares brasileiras para lhes 
+celebrar o casamento e os mais atos de Registro Civil e de tabelionato, inclusive o registro de nascimento 
+e de óbito dos filhos de brasileiro ou brasileira nascido no país da sede do Consulado.   
+ 
+
+ 
+16 
+www.g7juridico.com.br 
+Art. 7º, § 3o , LINDB. Tendo os nubentes domicílio diverso, regerá os casos de invalidade do matrimônio a 
+lei do primeiro domicílio conjugal. 
+Obs.: “A nulidade de um casamento há de reger-se pela lei a que ele obedeceu ao ser celebrado. O §3º do 
+art. 7º da Lei de Introdução resultou de equívoco evidente e não há como aplicá-lo.” (STF. Sentença 
+Estrangeira n. 2.085). A mera pendência de ação judicial no Brasil não impede a homologação da sentença 
+estrangeira, mas a existência de decisão judicial proferida no Brasil contrária ao conteúdo da sentença 
+estrangeira impede a sua homologação. (STJ. Informativo 739. Processo sob segredo judicial. Rel. Min. 
+Jorge Mussi. Corte Especial. J. 01/06/2022)  
+ 
+Art. 7º, § 4º, , LINDB: O regime de bens, legal ou convencional, obedece à lei do país em que tiverem os 
+nubentes domicílio, e, se este for diverso, a do primeiro domicílio conjugal. 
+ 
+Art. 7º, § 5º, LINDB.  O estrangeiro casado, que se naturalizar brasileiro, pode, mediante expressa anuência 
+de seu cônjuge, requerer ao juiz, no ato de entrega do decreto de naturalização, se apostile ao mesmo a 
+adoção do regime de comunhão parcial de bens, respeitados os direitos de terceiros e dada esta adoção 
+ao competente registro.  
+ 
+- 
+O dispositivo versa sobre a possibilidade de mudança do regime de bens do casamento do 
+estrangeiro que se naturalizar brasileiro.  
+ 
+- 
+Art. 1.639, §2º, CC. 
+ 
+Art. 7º, § 6º, LINDB. O divórcio realizado no estrangeiro, se um ou ambos os cônjuges forem brasileiros, só 
+será reconhecido no Brasil depois de 1 (um) ano da data da sentença, salvo se houver sido antecedida de 
+separação judicial por igual prazo, caso em que a homologação produzirá efeito imediato, obedecidas as 
+condições estabelecidas para a eficácia das sentenças estrangeiras no país. O Superior Tribunal de Justiça, 
+na forma de seu regimento interno, poderá reexaminar, a requerimento do interessado, decisões já 
+proferidas em pedidos de homologação de sentenças estrangeiras de divórcio de brasileiros, a fim de que 
+passem a produzir todos os efeitos legais. 
+- Deve prevalecer o art. 226, §6º, do CF/88 em relação ao art. 7º, § 6º, LINDB, desse modo, não existem 
+mais prazos temporais mínimos para o divórcio, seja interna ou externamente. 
+ 
+Art. 7º, § 7º, LINDB. Salvo o caso de abandono, o domicílio do chefe da família estende-se ao outro cônjuge 
+e aos filhos não emancipados, e o do tutor ou curador aos incapazes sob sua guarda. 
+
+ 
+17 
+www.g7juridico.com.br 
+ 
+- Não existe mais a noção de “chefe de família”. À luz da isonomia constitucional, o domicílio do casal é 
+escolhido por ambos os cônjuges ou companheiros, não por um só.  
+ 
+Art. 7º, § 8º, LINDB. Quando a pessoa não tiver domicílio, considerar-se-á domiciliada no lugar de sua 
+residência ou naquele em que se encontre. 
+ 
+- Art. 73, CC. 
+Art. 73. Ter-se-á por domicílio da pessoa natural, que não tenha residência habitual, o lugar onde for 
+encontrada. 
+ 
+A Lex domicilii também se aplica a: 
+  
+✓ Questões sucessórias                                           
+✓ Questões relativas à ausência   
+ 
+Art.  10, LINDB.  A sucessão por morte ou por ausência obedece à lei do país em que domiciliado o defunto 
+ou o desaparecido, qualquer que seja a natureza e a situação dos bens.  
+Ex: Quem é herdeiro, ordem de vocação hereditária. 
+ 
+Art.  10, § 1º, LINDB. A sucessão de bens de estrangeiros, situados no País, será regulada pela lei brasileira 
+em benefício do cônjuge ou dos filhos brasileiros, ou de quem os represente, sempre que não lhes seja 
+mais favorável a lei pessoal do de cujus.  
+ 
+(Exceção à regra geral) – CF: 5º, XXXI, CF 
+XXXI - a sucessão de bens de estrangeiros situados no País será regulada pela lei brasileira em benefício do 
+cônjuge ou dos filhos brasileiros, sempre que não lhes seja mais favorável a lei pessoal do "de cujus"; 
+ 
+Questão de concurso: 
+(FGV.II ENAM.2024) Alice Semedo, estrangeira, viúva, oriunda do país Alpha, proprietária de dois imóveis 
+no Estado da Bahia, Brasil, realizou testamento no Brasil, deixando metade de todo seu patrimônio para 
+uma Organização Não Governamental com sede em Salvador, Bahia. Alice tem dois filhos brasileiros com 
+idades de 5 e 7 anos. A legislação do país de Alice prevê que, em caso de falecimento, deixando o de cujus 
+
+ 
+18 
+www.g7juridico.com.br 
+filhos, dois terços da herança devem ser destinados a eles na condição de herdeiros necessários.  Na 
+situação hipotética narrada, assinale a opção que apresenta, corretamente, a legislação aplicável ao caso.  
+a) Como os bens imóveis situam-se no Brasil, a legislação brasileira será aplicada exclusivamente em 
+detrimento da lei pessoal do de cujus.  
+b) O ordenamento jurídico impõe aplicação exclusiva da legislação pessoal do de cujus, 
+independentemente da existência de filhos.  
+c) Deve ser cumprida a vontade do de cujus, visto que a autonomia da vontade sempre impera nos atos 
+de última vontade.  
+d) A legislação brasileira impõe a junção da norma nacional com a lei pessoal do de cujus, limitando a 
+vontade do de cujus, independentemente da existência de herdeiros necessários.  
+e) A sucessão de bens de estrangeiros, situados no país, será regulada pela lei brasileira em benefício dos 
+filhos brasileiros, sempre que não lhes seja mais favorável a lei pessoal do de cujus.  
+Resposta: Letra E. 
+ 
+Art. 10. § 2º, LINDB.  A lei do domicílio do herdeiro ou legatário regula a capacidade para suceder.  
+• 
+Capacidade para suceder - Exemplos: exclusão por indignidade 
+• 
+Não se aplica a lei do domicílio do falecido , mas sim a lei do domicílio do herdeiro, pois se exige 
+do herdeiro um comportamento ético de acordo com o lugar em que ele vive.  
+ 

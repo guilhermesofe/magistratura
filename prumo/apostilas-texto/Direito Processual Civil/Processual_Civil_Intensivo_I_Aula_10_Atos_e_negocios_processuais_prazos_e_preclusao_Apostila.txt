@@ -1,0 +1,1024 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+FERNANDO GAJARDONI 
+DIREITO PROCESSUAL CIVIL 
+AULA 10 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Tema: Atos processuais, prazos e preclusão II 
+Sumário 
+• 
+ATOS OU NEGÓCIOS (JURÍDICOS) PROCESSUAIS 
+• 
+Quanto aos sujeitos 
+o 
+Forma atos processuais 
+o 
+Lugar atos processuais 
+o 
+Tempo atos processuais 
+• 
+PRAZOS 
+• 
+PRECLUSÃO 
+• 
+Tutelas provisórias 
+• 
+Tutelas provisórias e berço constitucional (art. 5º, XXXV e LXXVIII, da CF) 
+• 
+Tutelas provisórias no CPC 
+• 
+Principais questões 
+ 
+Bloco 1 
+O professor encerrou a aula passada fazendo a classificação dos atos processuais em 2 espécies: 
+ 
+Quanto à vontade para que se aperfeiçoe: 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+ - Atos/negócios unilaterais. 
+- Atos/negócios bilaterais. 
+- Atos/negócios plurilaterais. 
+ 
+Quanto aos sujeitos 
+- Atos das partes (190 e 200/202) (destaques:190 e 200) 
+- Atos do escrivão ou chefe da secretaria (arts. 206/211) (destaques: 203, §4º e 153) 
+Ainda falta falar sobre os atos/pronunciamentos do juiz. 
+Continuação: 
+ 
+c) atos (pronunciamentos) do juiz (203/205 CPC) (destaque: 203 e §§) 
+O professor destaca que os atos do juiz não estão elencados apenas nos arts. 203/205 do CPC.  
+ 
+O professor destaca que é importante definir a natureza do pronunciamento judicial, pois isso influenciará no 
+recurso cabível. 
+ 
+O art. 203, §§, CPC, classifica o pronunciamento do juiz em: 
+● Sentenças – De acordo com o art. 203, §1º do CPC, somente é sentença o pronunciamento que tem o 
+efeito de pôr fim ao processo em 1º grau ou extinguir a execução. Além disso, a sentença deve ter o 
+conteúdo dos artigos 485 e 487 do CPC (são duas exigências, portanto: conteúdo e efeito). 
+Exemplo: imagine que o juiz percebe que a petição é inepta e sequer cabe emenda à inicial. Neste 
+caso, ele indefere a inicial com base no art. 330 do CPC. O indeferimento da inicial tem  conteúdo do 
+art. 485, I, CPC. Além disso, ele põe ao processo em 1º grau. 
+Atenção: De acordo com o art. 1009 do CPC, contra a sentença cabe apelação.  
+ 
+● Decisões interlocutórias (art. 203, § 2º e 1.015) (gravame) – Trata-se de conceito por negativa (é 
+interlocutória aquilo que não é sentença, mas desde que haja gravame à parte/prejuízo à parte).  
+Exemplo: imagine que o juiz determina uma multa a título de astreinte. Trata-se de decisão 
+interlocutória. 
+Atenção: De acordo com o art. 1.015, CPC (rol de taxatividade mitigada), algumas decisões interlocutórias 
+podem ser atacadas por agravo de instrumento.  
+ 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+Tema 988 – STJ-  O rol do art. 1.015 do CPC é de taxatividade mitigada, por isso admite a interposição de 
+agravo de instrumento quando verificada a urgência decorrente da inutilidade do julgamento da questão no 
+recurso de apelação. 
+ 
+• 
+Acórdãos (art. 204 e 102, III e 1.029 e ss.) (natureza do ato atacado – art. 1.008) – Decisão proferida 
+no âmbito dos tribunais.  
+O professor destaca que se define a natureza do acórdão a partir do efeito substitutivo do recurso. 
+Assim sendo, se o acórdão for recurso contra a sentença, ele terá a natureza de sentença. Se o recurso 
+for contra decisão interlocutória, ele terá a natureza de decisão interlocutória. 
+ 
+CPC, art. 1008: “O julgamento proferido pelo tribunal substituirá a decisão impugnada no que tiver sido objeto 
+de recurso.” 
+ 
+● Despachos (art. 203, §§ 3º e 4º e 1.001) (sem gravame) 
+O despacho de mero expediente não possui conteúdo decisório, pois não causa prejuízo às partes. 
+Do despacho, não cabe recurso (art. 1.001, CPC). 
+Exemplo: o juiz despacha abrindo vista ao MP. 
+ 
+⮚ Artigos 203 a 205, CPC: 
+“Art. 203.  Os pronunciamentos do juiz consistirão em sentenças, decisões interlocutórias e despachos. 
+§ 1o Ressalvadas as disposições expressas dos procedimentos especiais, sentença é o pronunciamento por 
+meio do qual o juiz, com fundamento nos arts. 485 e 487, põe fim à fase cognitiva do procedimento comum, 
+bem como extingue a execução. 
+§ 2o Decisão interlocutória é todo pronunciamento judicial de natureza decisória que não se enquadre no § 
+1o. 
+§ 3o São despachos todos os demais pronunciamentos do juiz praticados no processo, de ofício ou a 
+requerimento da parte. 
+§ 4o Os atos meramente ordinatórios, como a juntada e a vista obrigatória, independem de despacho, devendo 
+ser praticados de ofício pelo servidor e revistos pelo juiz quando necessário. 
+Art. 204.  Acórdão é o julgamento colegiado proferido pelos tribunais. 
+Art. 205.  Os despachos, as decisões, as sentenças e os acórdãos serão redigidos, datados e assinados pelos 
+juízes. 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+§ 1o Quando os pronunciamentos previstos no caput forem proferidos oralmente, o servidor os documentará, 
+submetendo-os aos juízes para revisão e assinatura. 
+§ 2o A assinatura dos juízes, em todos os graus de jurisdição, pode ser feita eletronicamente, na forma da lei. 
+§ 3o Os despachos, as decisões interlocutórias, o dispositivo das sentenças e a ementa dos acórdãos serão 
+publicados no Diário de Justiça Eletrônico.” 
+ 
+1.5. Forma dos atos processuais (188/192) 
+a) liberdade das formas (188) (Exceções - 489 CPC, 246 e ss. do CPC, etc.). Vício e atendimento ao fim.   
+ 
+CPC, art. 188: “Os atos e os termos processuais independem de forma determinada, salvo quando a lei 
+expressamente a exigir, considerando-se válidos os que, realizados de outro modo, lhe preencham a finalidade 
+essencial.” 
+ 
+No Brasil, se não houver previsão expressa de formalidade para os atos processuais, há liberdade das formas.  
+ 
+Exceções (exemplos): 
+1ª) A sentença (art. 489 do CPC) possui forma definida e deve conter relatório, os fundamentação e a parte 
+dispositiva. A ausência dessas partes essenciais causa o vício da sentença.  
+2ª) A citação é um dos atos mais importantes do processo e, portanto, ela possui forma própria, devendo 
+seguir as disposições do art. 246 do CPC. 
+ 
+Observação: o CPC preceitua que, mesmo que haja a exigência de forma para a prática do ato, a forma 
+inadequada será considerada eficaz se o ato preencher a sua finalidade essencial. Trata-se do princípio da 
+instrumentalidade das formas. 
+ 
+b) publicidade e segredo (189) (93, IX, CF) (ver aula 1 – bloco 5) 
+Em regra, os atos processuais são públicos.  
+ 
+Há 4 exceções para a publicidade (art. 189, CPC): 
+CPC, art. 189: “Os atos processuais são públicos, todavia tramitam em segredo de justiça os processos: 
+I - em que o exija o interesse público ou social; 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+II - que versem sobre casamento, separação de corpos, divórcio, separação, união estável, filiação, alimentos 
+e guarda de crianças e adolescentes; 
+III - em que constem dados protegidos pelo direito constitucional à intimidade; 
+IV - que versem sobre arbitragem, inclusive sobre cumprimento de carta arbitral, desde que a 
+confidencialidade estipulada na arbitragem seja comprovada perante o juízo.(...).” 
+ 
+✔ O professor remete o aluno à Aula 1 deste curso, em que ele analisou os incisos do art. 189. 
+ 
+CF, art. 93, IX: “todos os julgamentos dos órgãos do Poder Judiciário serão públicos, e fundamentadas todas 
+as decisões, sob pena de nulidade, podendo a lei limitar a presença, em determinados atos, às próprias partes 
+e a seus advogados, ou somente a estes, em casos nos quais a preservação do direito à intimidade do 
+interessado no sigilo não prejudique o interesse público à informação;   (Redação dada pela Emenda 
+Constitucional nº 45, de 2004)” 
+ 
+c) vernáculo (192 e 162/164) (STJ, Resp. 616.103/SC – Protocolo de Las Leñas) 
+O art. 192 do CPC estabelece que os atos processuais devem ser praticados em língua portuguesa.  
+ 
+CPC, art. 192:  “Em todos os atos e termos do processo é obrigatório o uso da língua portuguesa. 
+Parágrafo único.  O documento redigido em língua estrangeira somente poderá ser juntado aos autos quando 
+acompanhado de versão para a língua portuguesa tramitada por via diplomática ou pela autoridade central, 
+ou firmada por tradutor juramentado.” 
+ 
+CPC, art. 162 a 164: 
+Art. 162.  O juiz nomeará intérprete ou tradutor quando necessário para: 
+I - traduzir documento redigido em língua estrangeira; 
+II - verter para o português as declarações das partes e das testemunhas que não conhecerem o idioma 
+nacional; 
+III - realizar a interpretação simultânea dos depoimentos das partes e testemunhas com deficiência auditiva 
+que se comuniquem por meio da Língua Brasileira de Sinais, ou equivalente, quando assim for solicitado. 
+Art. 163.  Não pode ser intérprete ou tradutor quem: 
+I - não tiver a livre administração de seus bens; 
+II - for arrolado como testemunha ou atuar como perito no processo; 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+III - estiver inabilitado para o exercício da profissão por sentença penal condenatória, enquanto durarem seus 
+efeitos. 
+Art. 164.  O intérprete ou tradutor, oficial ou não, é obrigado a desempenhar seu ofício, aplicando-se-lhe o 
+disposto nos arts. 157 e 158. 
+ 
+O documento ou ato em língua estrangeira, salvo algumas poucas exceções, deve ser acompanhado de 
+tradução juramentada. 
+ 
+O Protocolo de Las Leñas versa sobre cooperação judiciária entre os países integrantes do Mercosul. Ele 
+estabelece que, entre tais países, a cooperação judiciária autoriza a dispensa de tradução juramentada de 
+países componentes do mesmo bloco.  
+✔ Diante disso, o STJ preceitua que, a princípio, não é necessário ter tradução juramentada do espanhol 
+para o português, se o documento for de fácil compreensão. Do contrário, é necessária a tradução. 
+ 
+Bloco 2 
+1.6. Lugar atos processuais (217) 
+Como regra geral, os atos processuais são praticados, ordinariamente, na sede do juízo. Entretanto, nos dias 
+atuais, não é possível olvidar dos atos virtuais (principalmente pós-pandemia). 
+ 
+CPC, art. 217: “Os atos processuais realizar-se-ão ordinariamente na sede do juízo, ou, excepcionalmente, em 
+outro lugar em razão de deferência, de interesse da justiça, da natureza do ato ou de obstáculo arguido pelo 
+interessado e acolhido pelo juiz.” 
+ 
+a) sede do juízo (exemplo art. 449 CPC) (era a RG no pré-pandemia) 
+ 
+CPC, art. 449: “Salvo disposição especial em contrário, as testemunhas devem ser ouvidas na sede do juízo. 
+Parágrafo único.  Quando a parte ou a testemunha, por enfermidade ou por outro motivo relevante, estiver 
+impossibilitada de comparecer, mas não de prestar depoimento, o juiz designará, conforme as circunstâncias, 
+dia, hora e lugar para inquiri-la.” 
+ 
+✔ Obs.: o professor destaca que é necessário relativizar essas regras, em razão dos recursos tecnológicos 
+existentes na atualidade.  
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+b) algumas exceções: testemunhas egrégias (454); cartas (260/268) 
+Sem contar a relativização citada anteriormente, há exceções previstas em lei. Um exemplo disso está no art. 
+454, CPC (testemunhas egrégias – São aquelas pessoas de grande importância na organização do poder 
+brasileiro): 
+ 
+CPC, art. 454: “São inquiridos em sua residência ou onde exercem sua função: 
+I - o presidente e o vice-presidente da República; 
+II - os ministros de Estado; 
+III - os ministros do Supremo Tribunal Federal, os conselheiros do Conselho Nacional de Justiça e os ministros 
+do Superior Tribunal de Justiça, do Superior Tribunal Militar, do Tribunal Superior Eleitoral, do Tribunal 
+Superior do Trabalho e do Tribunal de Contas da União; 
+IV - o procurador-geral da República e os conselheiros do Conselho Nacional do Ministério Público; 
+V - o advogado-geral da União, o procurador-geral do Estado, o procurador-geral do Município, o defensor 
+público-geral federal e o defensor público-geral do Estado; 
+VI - os senadores e os deputados federais; 
+VII - os governadores dos Estados e do Distrito Federal; 
+VIII - o prefeito; 
+IX - os deputados estaduais e distritais; 
+X - os desembargadores dos Tribunais de Justiça, dos Tribunais Regionais Federais, dos Tribunais Regionais do 
+Trabalho e dos Tribunais Regionais Eleitorais e os conselheiros dos Tribunais de Contas dos Estados e do 
+Distrito Federal; 
+XI - o procurador-geral de justiça; 
+XII - o embaixador de país que, por lei ou tratado, concede idêntica prerrogativa a agente diplomático do 
+Brasil.(...).” 
+ 
+Outro exemplo são as testemunhas ouvidas por cartas (art. 260/268 do CPC – carta precatória, rogatória) 
+ 
+CPC, art. 260: “São requisitos das cartas de ordem, precatória e rogatória: 
+I - a indicação dos juízes de origem e de cumprimento do ato; 
+II - o inteiro teor da petição, do despacho judicial e do instrumento do mandato conferido ao advogado; 
+III - a menção do ato processual que lhe constitui o objeto; 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+IV - o encerramento com a assinatura do juiz. 
+§ 1º O juiz mandará trasladar para a carta quaisquer outras peças, bem como instruí-la com mapa, desenho 
+ou gráfico, sempre que esses documentos devam ser examinados, na diligência, pelas partes, pelos peritos ou 
+pelas testemunhas. 
+§ 2º Quando o objeto da carta for exame pericial sobre documento, este será remetido em original, ficando 
+nos autos reprodução fotográfica. 
+§ 3º A carta arbitral atenderá, no que couber, aos requisitos a que se refere o caput e será instruída com a 
+convenção de arbitragem e com as provas da nomeação do árbitro e de sua aceitação da função.” 
+ 
+C) audiências virtuais (Resoluções CNJ n. 227/2016; 343/20; 345/20; 352/20, 465/22 e 481/22) 
+ 
+1.7. Tempo atos processuais (212/216) 
+ 
+CPC, arts. 212 a 216: 
+“Art. 212.  Os atos processuais serão realizados em dias úteis, das 6 (seis) às 20 (vinte) horas. 
+§ 1o Serão concluídos após as 20 (vinte) horas os atos iniciados antes, quando o adiamento prejudicar a 
+diligência ou causar grave dano. 
+§ 2o Independentemente de autorização judicial, as citações, intimações e penhoras poderão realizar-se no 
+período de férias forenses, onde as houver, e nos feriados ou dias úteis fora do horário estabelecido neste 
+artigo, observado o disposto no art. 5o, inciso XI, da Constituição Federal. 
+§ 3o Quando o ato tiver de ser praticado por meio de petição em autos não eletrônicos, essa deverá ser 
+protocolada no horário de funcionamento do fórum ou tribunal, conforme o disposto na lei de organização 
+judiciária local. 
+Art. 213.  A prática eletrônica de ato processual pode ocorrer em qualquer horário até as 24 (vinte e quatro) 
+horas do último dia do prazo. 
+Parágrafo único.  O horário vigente no juízo perante o qual o ato deve ser praticado será considerado para fins 
+de atendimento do prazo. 
+Art. 214.  Durante as férias forenses e nos feriados, não se praticarão atos processuais, excetuando-se: 
+I - os atos previstos no art. 212, § 2o; 
+II - a tutela de urgência. 
+Art. 215.  Processam-se durante as férias forenses, onde as houver, e não se suspendem pela superveniência 
+delas: 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+I - os procedimentos de jurisdição voluntária e os necessários à conservação de direitos, quando puderem ser 
+prejudicados pelo adiamento; 
+II - a ação de alimentos e os processos de nomeação ou remoção de tutor e curador; 
+III - os processos que a lei determinar. 
+Art. 216.  Além dos declarados em lei, são feriados, para efeito forense, os sábados, os domingos e os dias em 
+que não haja expediente forense.” 
+ 
+a) Dias úteis (212) das 06 às 20hs (212 - EREsp 1.745.855-PI) (salvo processo eletrônico – 213: Lei 
+11.419/2006) 
+Os atos processuais físicos/presenciais são praticados em dias úteis, das 6 (seis) às 20 (vinte) horas (observada 
+a legislação estadual acerca do funcionamento dos fóruns). 
+ 
+O STJ, no julgamento do EREsp 1.745.855-PI, entendeu que ato do TJ local não pode restringir o expediente 
+forense. Se isso ocorrer, o prazo se prorroga para o dia seguinte. 
+ 
+Obs.: em processos eletrônicos, o ato pode ser praticado até as 24h do dia em que se encerrar o prazo (art. 
+213, CPC e art. 4º da Lei 11.419/2006). 
+ 
+b) Férias coletivas dos Tribunais Superiores (art. 93, XII CF X art. 66 LOMAN) X recesso (20.12 a 06.01 – art. 
+62, I, da Lei 5.010/1966 e Resolução CNJ 244/2016) X suspensão de prazos (art. 220 CPC) 
+O art. 93, XII da CF (com redação dada pela EC  45/2004) proibiu as férias forenses em 1º e 2º graus.  
+Não há proibição no âmbito de tribunais superiores. Assim, o STJ, STF, TST e TSE não trabalham no mês de 
+janeiro e no mês de julho. 
+O art. 66 LOMAN estabelece que em janeiro e julho não há expediente nos tribunais superiores. 
+ 
+Art. 62, I, da Lei 5.010/1966 -  O recesso forense ocorrem entre 20/12 a 06/01. Neste período, a justiça para e 
+somente há plantão judiciário. 
+ 
+Por fim, o art. 220 do CPC previu a suspensão do prazo processual entre 20 de dezembro e 20 de janeiro 
+(“férias dos advogados”). 
+ 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+CF, art. 93, XII: “a atividade jurisdicional será ininterrupta, sendo vedado férias coletivas nos juízos e tribunais 
+de segundo grau, funcionando, nos dias em que não houver expediente forense normal, juízes em plantão 
+permanente” 
+ 
+CPC, art. 220: “Suspende-se o curso do prazo processual nos dias compreendidos entre 20 de dezembro e 20 
+de janeiro, inclusive. 
+§ 1o Ressalvadas as férias individuais e os feriados instituídos por lei, os juízes, os membros do Ministério 
+Público, da Defensoria Pública e da Advocacia Pública e os auxiliares da Justiça exercerão suas atribuições 
+durante o período previsto no caput. 
+§ 2o Durante a suspensão do prazo, não se realizarão audiências nem sessões de julgamento.” 
+ 
+c) Princípio da continuidade da jurisdição – processos que podem ser processados em hipóteses urgentes 
+(214/215 CPC) – PLANTÃO (Resolução CNJ n. 71/2009) 
+Tendo em vista o princípio da continuidade da jurisdição, alguns atos podem ser praticados mesmo durante 
+recesso forense ou em dias não úteis. 
+ 
+CPC, arts. 214 e 215: 
+“Art. 214. Durante as férias forenses e nos feriados, não se praticarão atos processuais, excetuando-se: 
+I - os atos previstos no art. 212, § 2º ; 
+II - a tutela de urgência. 
+ Art. 215. Processam-se durante as férias forenses, onde as houver, e não se suspendem pela superveniência 
+delas: 
+I - os procedimentos de jurisdição voluntária e os necessários à conservação de direitos, quando puderem ser 
+prejudicados pelo adiamento; 
+II - a ação de alimentos e os processos de nomeação ou remoção de tutor e curador; 
+III - os processos que a lei determinar.” 
+ 
+2. PRAZOS 
+ 
+2.1. Classificação 
+ 
+a) quanto à forma de contagem (minutos, horas, dias, meses, etc.)  
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+Os prazos processuais podem ser contados em minutos, horas, dias, meses, desde que fixada pela lei ou pelo 
+juiz. 
+Exemplo 1:  prazo em minutos para alegações finais (art. 364. CPC) 
+ 
+Art. 364. Finda a instrução, o juiz dará a palavra ao advogado do autor e do réu, bem como ao membro do 
+Ministério Público, se for o caso de sua intervenção, sucessivamente, pelo prazo de 20 (vinte) minutos para 
+cada um, prorrogável por 10 (dez) minutos, a critério do juiz. 
+ 
+Exemplo 2: o prazo de suspensão do processo é previsto em meses (art. 313, § 2º, I do CPC). 
+ 
+CPC, art. 313, §2º, I: “falecido o réu, ordenará a intimação do autor para que promova a citação do respectivo 
+espólio, de quem for o sucessor ou, se for o caso, dos herdeiros, no prazo que designar, de no mínimo 2 (dois) 
+e no máximo 6 (seis) meses;” 
+ 
+À luz do art. 219 do CPC, a contagem de prazos ocorre em dias úteis. A consequência disso é que um prazo de 
+48h é diferente de um prazo de 2 dias. 
+ 
+b) quanto à origem (arts. 218 e § 1º CPC e 190 CPC) (na omissão: § 3º) 
+Quanto à origem, os prazos podem ser legais,  judiciais ou convencionais. 
+ 
+I - De acordo com o art. 218 e §1º, CPC, prazos legais são os fixados pelo legislador. Trata-se da regra geral. 
+ 
+II - No silêncio da lei, é o juiz quem fixa o prazo.  
+Exemplo: arts. 536 e 537 do CPC. 
+ 
+III – Os prazos convencionais são autorizados pelo art. 190 do CPC. 
+Exemplo: as partes convencionam que o prazo para a contestação será de 30 dias (e não de 15 dias úteis). 
+ 
+CPC, art. 190: “Versando o processo sobre direitos que admitam autocomposição, é lícito às partes 
+plenamente capazes estipular mudanças no procedimento para ajustá-lo às especificidades da causa e 
+convencionar sobre os seus ônus, poderes, faculdades e deveres processuais, antes ou durante o processo. 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+Parágrafo único.  De ofício ou a requerimento, o juiz controlará a validade das convenções previstas neste 
+artigo, recusando-lhes aplicação somente nos casos de nulidade ou de inserção abusiva em contrato de adesão 
+ou em que alguma parte se encontre em manifesta situação de vulnerabilidade.” 
+ 
+Questão: Se a lei ou o juiz não fixarem o prazo e as partes não convencionarem, qual é o prazo para o ato? 
+Neste caso, o prazo é de 5 dias, conforme art. 218, § 3º do CPC. 
+ 
+CPC, art. 218, § 3º: “Os atos processuais serão realizados nos prazos prescritos em lei. 
+(...) 
+§ 3o Inexistindo preceito legal ou prazo determinado pelo juiz, será de 5 (cinco) dias o prazo para a prática de 
+ato processual a cargo da parte (...)” 
+ 
+c) quanto à cogência (peremptórios? arts. 222, § 1º x 139, VI CPC) 
+Os prazos são dilatórios (prazos que podiam ser alterados pelas partes) e peremptórios (prazos obrigatórios). 
+O professor entende que essa classificação está prejudicada pelo art. 139 do CPC. 
+ 
+✓ Com o CPC/2015, o CPC estabeleceu no art. 139, VI que o juiz pode ampliar qualquer prazo previsto 
+no CPC. Diante disso, segundo o professor,  não faz mais sentido a classificação entre prazos dilatórios 
+e peremptórios, pois este último não existiria mais, já que o juiz e as partes podem mexer em qualquer 
+prazo. 
+ 
+CPC, art. 139, VI: “O juiz dirigirá o processo conforme as disposições deste Código, incumbindo-lhe: 
+(...) 
+VI - dilatar os prazos processuais e alterar a ordem de produção dos meios de prova, adequando-os às 
+necessidades do conflito de modo a conferir maior efetividade à tutela do direito;” 
+na omissão da lei e do juiz, o prazo será de 5 dias (art. 218, §3º, CPC). 
+ 
+d) quanto ao destinatário (arts. 226/228 e 233/235 CPC) 
+Quanto aos destinatários, os prazos podem ser destinados às partes do processo ou prazos destinados a juízes 
+e a servidores. 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+A diferença fundamental entre esses prazos é que os prazos das partes (próprios), como regra, estão sujeitos 
+à preclusão temporal. De outro lado, no caso de prazos impróprios, em regra, não há preclusão (pois é prazo 
+administrativo/interno). 
+ 
+Obs.: os prazos previstos nos artigos 226 a 228 (prazos impróprios), caso descumpridos, podem gerar 
+responsabilidade administrativa (arts. 233 a 235, CPC). 
+ 
+CPC, arts. 226 a 228: 
+“Art. 226.  O juiz proferirá: 
+I - os despachos no prazo de 5 (cinco) dias; 
+II - as decisões interlocutórias no prazo de 10 (dez) dias; 
+III - as sentenças no prazo de 30 (trinta) dias. 
+Art. 227.  Em qualquer grau de jurisdição, havendo motivo justificado, pode o juiz exceder, por igual tempo, 
+os prazos a que está submetido. 
+Art. 228.  Incumbirá ao serventuário remeter os autos conclusos no prazo de 1 (um) dia e executar os atos 
+processuais no prazo de 5 (cinco) dias, contado da data em que: 
+I - houver concluído o ato processual anterior, se lhe foi imposto pela lei; 
+II - tiver ciência da ordem, quando determinada pelo juiz. 
+§ 1o Ao receber os autos, o serventuário certificará o dia e a hora em que teve ciência da ordem referida no 
+inciso II. 
+§ 2o Nos processos em autos eletrônicos, a juntada de petições ou de manifestações em geral ocorrerá de 
+forma automática, independentemente de ato de serventuário da justiça.” 
+ 
+CPC, arts. 233 a 235: 
+“Art. 233. Incumbe ao juiz verificar se o serventuário excedeu, sem motivo legítimo, os prazos estabelecidos 
+em lei. 
+§ 1º Constatada a falta, o juiz ordenará a instauração de processo administrativo, na forma da lei. 
+§ 2º Qualquer das partes, o Ministério Público ou a Defensoria Pública poderá representar ao juiz contra o 
+serventuário que injustificadamente exceder os prazos previstos em lei. 
+Art. 234. Os advogados públicos ou privados, o defensor público e o membro do Ministério Público devem 
+restituir os autos no prazo do ato a ser praticado. 
+§ 1º É lícito a qualquer interessado exigir os autos do advogado que exceder prazo legal. 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+§ 2º Se, intimado, o advogado não devolver os autos no prazo de 3 (três) dias, perderá o direito à vista fora de 
+cartório e incorrerá em multa correspondente à metade do salário-mínimo. 
+§ 3º Verificada a falta, o juiz comunicará o fato à seção local da Ordem dos Advogados do Brasil para 
+procedimento disciplinar e imposição de multa. 
+§ 4º Se a situação envolver membro do Ministério Público, da Defensoria Pública ou da Advocacia Pública, a 
+multa, se for o caso, será aplicada ao agente público responsável pelo ato. 
+§ 5º Verificada a falta, o juiz comunicará o fato ao órgão competente responsável pela instauração de 
+procedimento disciplinar contra o membro que atuou no feito. 
+Art. 235. Qualquer parte, o Ministério Público ou a Defensoria Pública poderá representar ao corregedor do 
+tribunal ou ao Conselho Nacional de Justiça contra juiz ou relator que injustificadamente exceder os prazos 
+previstos em lei, regulamento ou regimento interno. 
+§ 1º Distribuída a representação ao órgão competente e ouvido previamente o juiz, não sendo caso de 
+arquivamento liminar, será instaurado procedimento para apuração da responsabilidade, com intimação do 
+representado por meio eletrônico para, querendo, apresentar justificativa no prazo de 15 (quinze) dias. 
+§ 2º Sem prejuízo das sanções administrativas cabíveis, em até 48 (quarenta e oito) horas após a apresentação 
+ou não da justificativa de que trata o § 1º, se for o caso, o corregedor do tribunal ou o relator no Conselho 
+Nacional de Justiça determinará a intimação do representado por meio eletrônico para que, em 10 (dez) dias, 
+pratique o ato. 
+§ 3º Mantida a inércia, os autos serão remetidos ao substituto legal do juiz ou do relator contra o qual se 
+representou para decisão em 10 (dez) dias.” 
+ 
+e) quanto ao curso do prazo (art. 107, § 2º, CPC) 
+Quanto ao curso do prazo, pode-se classificar em prazo simples (corre apenas para uma das partes – Exemplo: 
+apenas 1 réu na ação) e prazo comum (corre para mais de uma parte concomitantemente - Exemplo: mais de 
+um réu na mesma ação). 
+ 
+Essa classificação é útil para processos físicos. Isso porque, quando o processo for físico e o prazo for simples, 
+a parte pode retirar o processo no balcão do fórum. Entretanto, se o prazo é físico e o prazo é comum, a 
+retirada dos autos pode prejudicar a outra parte. Neste caso, o art. 107, §2º, CPC, determina que os autos não 
+podem sair da secretaria, salvo se as partes combinarem o oposto. 
+ 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+CPC, art. 107, §2º: “Sendo o prazo comum às partes, os procuradores poderão retirar os autos somente em 
+conjunto ou mediante prévio ajuste, por petição nos autos.” 
+ 
+CPC, art. 107, §3º: “Na hipótese do § 2º, é lícito ao procurador retirar os autos para obtenção de cópias, pelo 
+prazo de 2 (duas) a 6 (seis) horas, independentemente de ajuste e sem prejuízo da continuidade do prazo.” 
+(carga rápida) 
+ 
+Atenção: essa classificação somente é válida para processos físicos. 
+ 
+Bloco 3 
+ 
+2.2. Regras de contagem de prazo (7 regras) 
+As regras estão dispostas na ordem que o aluno deve memorizar. 
+ 
+2.2.1. Termo inicial  
+Para fixar as regras de termo inicial, há 3 observações: 
+ 
+I - Regras: arts.  231 e §§ (geral) e 1003, §§ 1º, 2º e 4º , CPC (recursos). 
+ 
+O art. 231, CPC, traz as regras gerais de contagem de prazos. Já o art. 1.003, CPC, traz regra especial de 
+contagem de prazos (recursos). 
+ 
+CPC, art. 231: “Salvo disposição em sentido diverso, considera-se dia do começo do prazo: 
+I - a data de juntada aos autos do aviso de recebimento, quando a citação ou a intimação for pelo correio; 
+II - a data de juntada aos autos do mandado cumprido, quando a citação ou a intimação for por oficial de 
+justiça; 
+III - a data de ocorrência da citação ou da intimação, quando ela se der por ato do escrivão ou do chefe de 
+secretaria; 
+IV - o dia útil seguinte ao fim da dilação assinada pelo juiz, quando a citação ou a intimação for por edital; 
+V - o dia útil seguinte à consulta ao teor da citação ou da intimação ou ao término do prazo para que a consulta 
+se dê, quando a citação ou a intimação for eletrônica; 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+VI - a data de juntada do comunicado de que trata o art. 232 ou, não havendo esse, a data de juntada da carta 
+aos autos de origem devidamente cumprida, quando a citação ou a intimação se realizar em cumprimento de 
+carta; 
+VII - a data de publicação, quando a intimação se der pelo Diário da Justiça impresso ou eletrônico; 
+VIII - o dia da carga, quando a intimação se der por meio da retirada dos autos, em carga, do cartório ou da 
+secretaria. 
+IX - o quinto dia útil seguinte à confirmação, na forma prevista na mensagem de citação, do recebimento da 
+citação realizada por meio eletrônico.    (Incluído pela Lei nº 14.195, de 2021) 
+§ 1º Quando houver mais de um réu, o dia do começo do prazo para contestar corresponderá à última das 
+datas a que se referem os incisos I a VI do caput . 
+§ 2º Havendo mais de um intimado, o prazo para cada um é contado individualmente. 
+§ 3º Quando o ato tiver de ser praticado diretamente pela parte ou por quem, de qualquer forma, participe 
+do processo, sem a intermediação de representante judicial, o dia do começo do prazo para cumprimento da 
+determinação judicial corresponderá à data em que se der a comunicação. 
+§ 4º Aplica-se o disposto no inciso II do caput à citação com hora certa.” 
+ 
+CPC, art. 1.003: “O prazo para interposição de recurso conta-se da data em que os advogados, a sociedade de 
+advogados, a Advocacia Pública, a Defensoria Pública ou o Ministério Público são intimados da decisão. 
+§ 1o Os sujeitos previstos no caput considerar-se-ão intimados em audiência quando nesta for proferida a 
+decisão. 
+§ 2o Aplica-se o disposto no art. 231, incisos I a VI, ao prazo de interposição de recurso pelo réu contra decisão 
+proferida anteriormente à citação. 
+§ 3o No prazo para interposição de recurso, a petição será protocolada em cartório ou conforme as normas de 
+organização judiciária, ressalvado o disposto em regra especial. 
+§ 4o Para aferição da tempestividade do recurso remetido pelo correio, será considerada como data de 
+interposição a data de postagem. 
+§ 5o Excetuados os embargos de declaração, o prazo para interpor os recursos e para responder-lhes é de 15 
+(quinze) dias. 
+§ 6o O recorrente comprovará a ocorrência de feriado local no ato de interposição do recurso.” 
+ 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+✔ Obs.: O professor pede para o aluno ter muita atenção ao art. 1003, §1º do CPC, pois, neste caso, as 
+partes são intimadas em audiência quando nesta for proferida a decisão. Consequentemente, a 
+audiência é o termo inicial do prazo. 
+ 
+II - Termo inicial intimação no DOE (art.4º, § 3º, Lei 11.419/2006 = 224, § 2º CPC) 
+Quando há intimação no diário oficial eletrônico, considera-se que a publicação se deu no primeiro dia útil 
+seguinte à disponibilização no diário eletrônico. Isso ocorre para não prejudicar a parte, pois ela pode ter 
+acesso à publicação apenas no fim do dia (exemplo: acesso às 23h59min). 
+ 
+Exemplo: se a publicação foi feita no diário oficial eletrônico na segunda-feira, considera-se publicado na terça-
+feira e, a partir disso, começa a computar o prazo. 
+ 
+Lei 11.419/06, art. 4º, §3º: “Considera-se como data da publicação o primeiro dia útil seguinte ao da 
+disponibilização da informação no Diário da Justiça eletrônico.” 
+ 
+CPC, art. 224, §2º: “Considera-se como data de publicação o primeiro dia útil seguinte ao da disponibilização 
+da informação no Diário da Justiça eletrônico.” 
+ 
+III - Termo inicial citação eletrônica: portal X email: art. 231, V e 6º e 5º, § 1º e 3º, da Lei 11.419/2006 X art. 
+231, IX e 246 e § 1ºA e C,, CPC, cf Lei 14.195/21 
+A citação, no Brasil, é feita preferencialmente por meio eletrônico. 
+ 
+Existem 2 espécies de citação eletrônica no CPC/2015. 
+Citação por meio eletrônico é aquela feita através de expedientes informatizados e isso pode ser feito por e-
+mail ou pelo portal. 
+ 
+Observações: 
+1ª) O professor destaca que o art. 231, V do CPC versa sobre os casos de citação e intimação eletrônica por 
+meio do portal eletrônico. 
+ 
+● As pessoas jurídicas de direito público e de direito privado, faziam um cadastro no sistema de 
+intimação e citação dos tribunais. A partir disso, elas recebiam as comunicações neste portal. 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+● Os artigos 5º e 6º da Lei 11.419/2006 disciplinam a intimação e a citação eletrônicas. Uma vez 
+encaminhada pelo portal a intimação ou a citação eletrônica, o destinatário tem o prazo de 10 dias 
+corridos para abrir o e-mail. Decorrido o prazo de 10 dias corridos sem que a pessoa tenha acessado 
+a intimação ou a citação eletrônica, começa a correr o prazo. 
+ 
+2ª) A nova lei (Lei 14.195/2021) versa sobre um outro tipo de citação eletrônica no art. 231, IX do CPC, que é 
+a citação eletrônica por e-mail (e não por portal eletrônico). Neste caso, o termo inicial é o quinto dia útil 
+seguinte à confirmação do recebimento da citação. 
+✔ Essa regra se aplica às pessoas jurídicas não cadastradas no portal. 
+✔ De acordo com o art. 246, §1º-A, se a pessoa não abrir o e-mail em 3 dias úteis, a pessoa será citada 
+por outros meios. 
+ 
+CPC, art. 231, IX: “IX - o quinto dia útil seguinte à confirmação, na forma prevista na mensagem de citação, do 
+recebimento da citação realizada por meio eletrônico.    (Incluído pela Lei nº 14.195, de 2021)” 
+ 
+CPC, art. 246, §1º-A: “A ausência de confirmação, em até 3 (três) dias úteis, contados do recebimento da 
+citação eletrônica, implicará a realização da citação:     (Incluído pela Lei nº 14.195, de 2021) 
+I - pelo correio;    (Incluído pela Lei nº 14.195, de 2021) 
+II - por oficial de justiça;    (Incluído pela Lei nº 14.195, de 2021) 
+III - pelo escrivão ou chefe de secretaria, se o citando comparecer em cartório;     (Incluído pela Lei nº 14.195, 
+de 2021) 
+IV - por edital.     (Incluído pela Lei nº 14.195, de 2021) 
+§ 1º-B Na primeira oportunidade de falar nos autos, o réu citado nas formas previstas nos incisos I, II, III e IV 
+do § 1º-A deste artigo deverá apresentar justa causa para a ausência de confirmação do recebimento da 
+citação enviada eletronicamente.    (Incluído pela Lei nº 14.195, de 2021) 
+§ 1º-C Considera-se ato atentatório à dignidade da justiça, passível de multa de até 5% (cinco por cento) do 
+valor da causa, deixar de confirmar no prazo legal, sem justa causa, o recebimento da citação recebida por 
+meio eletrônico.    (Incluído pela Lei nº 14.195, de 2021) 
+§ 2º O disposto no § 1º aplica-se à União, aos Estados, ao Distrito Federal, aos Municípios e às entidades da 
+administração indireta. 
+§ 3º Na ação de usucapião de imóvel, os confinantes serão citados pessoalmente, exceto quando tiver por 
+objeto unidade autônoma de prédio em condomínio, caso em que tal citação é dispensada. 
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+§ 4º As citações por correio eletrônico serão acompanhadas das orientações para realização da confirmação 
+de recebimento e de código identificador que permitirá a sua identificação na página eletrônica do órgão 
+judicial citante.     (Incluído pela Lei nº 14.195, de 2021) 
+§ 5º As microempresas e as pequenas empresas somente se sujeitam ao disposto no § 1º deste artigo quando 
+não possuírem endereço eletrônico cadastrado no sistema integrado da Rede Nacional para a Simplificação 
+do Registro e da Legalização de Empresas e Negócios (Redesim).    (Incluído pela Lei nº 14.195, de 2021) 
+§ 6º Para os fins do § 5º deste artigo, deverá haver compartilhamento de cadastro com o órgão do Poder 
+Judiciário, incluído o endereço eletrônico constante do sistema integrado da Redesim, nos termos da 
+legislação aplicável ao sigilo fiscal e ao tratamento de dados pessoais.     (Incluído pela Lei nº 14.195, de 2021)” 
+ 
+2.2.2. Exclusão do dia do começo e inclusão do dia final (224, CPC) 
+O art. 224 do CPC estabelece que haverá a exclusão do dia do começo na contagem do prazo e a inclusão do 
+dia final. 
+ 
+O dia do termo inicial não é contado no prazo. 
+Exemplo 1: Se houve a juntada do mandado na segunda-feira (termo inicial), o prazo é contado a partir da 
+terça-feira. 
+Exemplo 2: o AR (aviso de recebimento) de citação foi juntado ao processo na segunda-feira (termo inicial). 
+Neste caso, o início da contagem de prazo é contado a partir da terça-feira. 
+ 
+CPC, art. 224: “Salvo disposição em contrário, os prazos serão contados excluindo o dia do começo e incluindo 
+o dia do vencimento. 
+§ 1o Os dias do começo e do vencimento do prazo serão protraídos para o primeiro dia útil seguinte, se 
+coincidirem com dia em que o expediente forense for encerrado antes ou iniciado depois da hora normal ou 
+houver indisponibilidade da comunicação eletrônica. 
+§ 2o Considera-se como data de publicação o primeiro dia útil seguinte ao da disponibilização da informação 
+no Diário da Justiça eletrônico. 
+§ 3o A contagem do prazo terá início no primeiro dia útil que seguir ao da publicação.” 
+ 
+Atenção: Cuidado com as hipóteses de citação por diário eletrônico e intimação no diário oficial eletrônico. 
+Nessas hipóteses, a lei considera que há diferença entre a disponibilização e a publicação.  
+
+ 
+ 
+20 
+www.g7juridico.com.br 
+Exemplo: se a decisão foi disponibilizada na segunda-feira, a terça-feira é considerada o dia da publicação 
+(ciência) e o prazo é considerado a partir de quarta-feira.  
+ 
+Em suma: O início da contagem de prazo não inclui o dia do começo do prazo, mas inclui o dia do final. 
+ 
+2.2.3. Início apenas em dia útil e c/expediente regular (224, §§ 1º e 2º) 
+O prazo inicia-se apenas no primeiro dia útil seguinte (e com expediente regular) à ocorrência do 
+ato/publicação. 
+ 
+CPC, art. 224, §§1º e 2º: “§ 1o Os dias do começo e do vencimento do prazo serão protraídos para o primeiro 
+dia útil seguinte, se coincidirem com dia em que o expediente forense for encerrado antes ou iniciado depois 
+da hora normal ou houver indisponibilidade da comunicação eletrônica. 
+§ 2o Considera-se como data de publicação o primeiro dia útil seguinte ao da disponibilização da informação 
+no Diário da Justiça eletrônico.” 
+ 
+Em suma: Se, exemplificativamente, o fórum abrir mais tarde, fechar mais cedo ou não houver expediente, os 
+dias do começo e do vencimento do prazo serão postergados para o primeiro dia útil seguinte. 
+ 
+2.2.4. Término apenas em dia útil e c/expediente regular (224, §1, CPC) 
+✔ O término do prazo também ocorre em dia útil (e com expediente regular). 
+ 
+Exemplo: uma determinada decisão saiu publicada no diário oficial eletrônico de segunda-feira (prazo de 3 
+dias). A decisão considera-se publicada na terça-feira (termo inicial). Neste caso, o prazo começaria a ser 
+contado na quarta-feira. Entretanto, sexta-feira o fórum fechou mais cedo. O prazo é prorrogado para o 
+primeiro dia útil subsequente (segunda-feira). 
+ 
+Atenção: CONTAM-SE OS DIAS COM EXPEDIENTE REDUZIDO OCORRIDOS NO MEIO DO PRAZO 
+Exemplo: uma determinada decisão saiu publicada no diário oficial eletrônico de terça-feira. A decisão 
+considera-se publicada na quarta-feira (termo inicial). Neste caso, o prazo começa a ser contado na quinta-
+feira (5 dias). Se, exemplificativamente, na sexta-feira, o fórum fechou mais cedo; e, na segunda-feira, ele 
+abriu mais tarde, esses dois dias são computados no prazo (pois não são dias de começo ou término de prazo). 
+ 
+
+ 
+ 
+21 
+www.g7juridico.com.br 
+Em suma: a regra de que o expediente deve ser regular para que o termo inicial da contagem ou o término do 
+prazo sejam devidamente computados não se aplica se, eventualmente, o expediente irregular ocorrer no 
+meio do prazo. Apenas o primeiro e o último dia do prazo devem ser “dias cheios”.  
+ 
+Bloco 4 
+ 
+2.2.5. Contagem só em dias úteis (219 CPC e 12-A Lei 9.099/95) (prazos processuais) (Ex. EREsp 2.066.868/SP 
+– art. 308 CPC) (Exceção: 152, § 2º, ECA e art. 5º, § 3º, da Lei 11.419/2006) (cuidado prazos materiais: STJ 
+REsp 1770863 – artigo 3º, §  2º, do DL 911/69) 
+O CPC, no art. 219, estabelece a contagem de prazos em dias úteis. Essa regra vale para a justiça comum e 
+para os juizados especiais cíveis (federais e da Fazenda Pública). 
+ 
+Exemplo: uma determinada decisão saiu publicada no diário oficial eletrônico de segunda-feira (5 dias de 
+prazo). A decisão considera-se publicada na terça-feira (termo inicial). Neste caso, o prazo começa a ser 
+contado na quarta-feira (não são computados sábado e domingo). Segunda-feira é feriado. O prazo acaba na 
+quarta-feira (se o expediente for normal) 
+ 
+CPC, art. 219: “Na contagem de prazo em dias, estabelecido por lei ou pelo juiz, computar-se-ão somente os 
+dias úteis. 
+Parágrafo único.  O disposto neste artigo aplica-se somente aos prazos processuais.” 
+ 
+Lei 9.099, art. 12-A: “Na contagem de prazo em dias, estabelecido por lei ou pelo juiz, para a prática de 
+qualquer ato processual, inclusive para a interposição de recursos, computar-se-ão somente os dias 
+úteis.  (Incluído pela Lei nº 13.728, de 2018).” 
+ 
+Obs.1: a contagem em dias úteis é válida ainda que o expediente seja anormal no meio do prazo. 
+Obs.2: se, no meio da contagem do prazo, houver dia não útil, esses dias não serão contados. 
+ 
+O STJ entendeu que o prazo de 30 dias para a formulação do pedido principal previsto no art. 308 do Código 
+de Processo Civil possui natureza jurídica processual e, consequentemente, sua contagem deve ser realizada 
+em dias úteis, nos termos do art. 219 do CPC.” 
+
+ 
+ 
+22 
+www.g7juridico.com.br 
+(EREsp 2.066.868-SP, Rel. Min. Sebastião Reis Júnior, Corte Especial, unanimidade, j. 03/04/24, DJe 09/04/24) 
+(Info 807 – STJ) 
+ 
+Exceção: 152, § 2º, do ECA, com redação pela Lei 13.509/2017 
+ 
+ECA, art. 152, §2º: “Os prazos estabelecidos nesta Lei e aplicáveis aos seus procedimentos são contados em 
+dias corridos, excluído o dia do começo e incluído o dia do vencimento, vedado o prazo em dobro para a 
+Fazenda Pública e o Ministério Público. (Incluído pela Lei nº 13.509, de 2017)” 
+ 
+Art. 5º, § 3º, da Lei 11.419/2006 - § 3º A consulta referida nos §§ 1º e 2º deste artigo deverá ser feita em até 
+10 (dez) dias corridos contados da data do envio da intimação, sob pena de considerar-se a intimação 
+automaticamente realizada na data do término desse prazo. 
+ 
+2.2.6.Recesso/obstáculo suspende(220/221 e 313)(suspensão X interrupção) 
+Nas hipóteses de recesso forense ou nas hipóteses de obstáculo (art. 221 do CPC), haverá a suspensão do 
+prazo. 
+✔ Suspensão: o prazo para e depois volta a correr de onde parou. 
+ 
+Exemplo: imagine que a pessoa foi intimada pelo diário oficial eletrônico em 17 de dezembro (segunda-feira) 
+para praticar um ato em 5 dias. Terça-feira considera-se publicada a decisão (18/12). Quarta-feira (19/12) 
+começa a contar o prazo para a prática do ato. No dia 20/12, inicia-se o recesso e há a suspensão do prazo. 
+Neste caso, o prazo volta a correr em 21/01 (segunda-feira). O prazo acaba em 24/01 (quarta-feira). 
+ 
+Às vezes, o sistema processual civil cita a ocorrência da interrupção do prazo processual. 
+✔ Interrupção: o prazo inicia-se novamente (exemplo: art. 1.026, CPC – Embargos de declaração).  
+ 
+CPC, art. 1.026: “Os embargos de declaração não possuem efeito suspensivo e interrompem o prazo para a 
+interposição de recurso.” 
+ 
+2.2.7. Prazos especiais (180, 183, 186 e 229) (mais de uma causa?) 
+MP, Defensoria Pública, advocacia pública têm prazos especiais – prazo em dobro (art. 180, 183 e 186 do CPC). 
+
+ 
+ 
+23 
+www.g7juridico.com.br 
+Os litisconsortes com diferentes procuradores (de escritórios diferentes), em processo físico, têm prazo em 
+dobro também (art. 229, CPC). 
+ 
+Cuidado: a dobra de prazo só se aplica em uma causa (a dobra ocorre uma única vez). 
+Exemplo: se há uma causa entre MP, defensoria e a Fazenda Pública, os prazos não são contados em dobro 
+por 3x, mas haverá apenas uma dobra. 
+ 
+ATENÇÃO: ATO PREMATURO – art. 218, § 4º (possibilidade) 
+No regime revogado, o STJ entendia que, se a pessoa praticasse o ato antes do termo inicial, o ato era 
+considerado intempestivo. 
+No CPC de 2015, entretanto, o ato praticado antes do termo inicial do prazo é considerado tempestivo. 
+ 
+CPC, art. 218, § 4º: “Será considerado tempestivo o ato praticado antes do termo inicial do prazo.” 
+ 
+3. PRECLUSÃO 
+ 
+3.1. Generalidades  
+ 
+a) conceito (da relação c/ prazos: marcha processual) 
+A preclusão é a perda da faculdade de praticar dado ato processual, em virtude do comportamento da parte. 
+✔ Se não houvesse prazos e preclusão, o processo não teria andamento. 
+ 
+A relação entre prazos e preclusão tem íntima relação com a garantia constitucional da razoável duração dos 
+processos. 
+ 
+b) não se aplica às questões de ordem pública (485, § 3º, CPC): a preclusão não se aplica às questões de 
+ordem pública (exemplos: pressupostos processuais, condições da ação, nulidades absolutas). 
+ 
+CPC, art. 485, §3º: “O juiz conhecerá de ofício da matéria constante dos incisos IV, V, VI e IX, em qualquer 
+tempo e grau de jurisdição, enquanto não ocorrer o trânsito em julgado.” 
+ 
+
+ 
+ 
+24 
+www.g7juridico.com.br 
+Obs.: O entendimento majoritário é que os Tribunais Superiores (STF e STJ) não podem, de ofício, reconhecer 
+violação de questão de ordem pública, pois estes tribunais apenas podem julgar questões prequestionadas. 
+ 
+3.2. Espécies (preclusão para as partes) 
+ 
+a) Lógica (Exemplo art. 1.000, CPC): é a prática de um ato (pela parte) logicamente contrário àquele que se 
+lhe facultou praticar. Em outras palavras, é a perda da faculdade para a prática de ato processual pela prática 
+de outro ato incompatível com o que era esperado. 
+ 
+CPC, art. 1.000: “A parte que aceitar expressa ou tacitamente a decisão não poderá recorrer. 
+Exemplo: o indivíduo é condenado a pagar 5 mil reais. No prazo de apelação, ele deposita o valor para o 
+devedor. Esse ato de pagar é incompatível com o recurso (preclusão lógica). 
+ 
+b) Consumativa (dúvida à luz do 223, CPC): perda da faculdade para a prática de ato processual pela prática 
+do próprio ato processual esperado. 
+Exemplo: se a parte tem 15 dias para contestar e faz isso no 4º dia, os outros dias se esvaem. 
+ 
+A lógica dessa preclusão é fazer com que o processo ande adiante mais rapidamente, ou seja, se a parte 
+praticou o ato antes do prazo, o processo passará para a próxima fase. 
+ 
+c) Temporal (223, CPC) (distinção c/ prescrição/decadência) (justa causa - §§) (revelia e coisa julgada: 
+preclusões qualificadas pelos efeitos):  
+É a perda da faculdade para a prática de ato processual em virtude do decurso do prazo fixado e da inércia do 
+titular. 
+ 
+Obs. 1:  Não confundir preclusão temporal com prescrição e decadência. A raiz dos 3 institutos é o transcurso 
+do prazo. 
+✔ A preclusão é a perda da faculdade para a prática de ato processual em virtude do decurso do prazo 
+fixado e da inércia do titular. Trata-se de fenômeno interno ao processo (direito processual).  
+✔ A prescrição e a decadência são institutos externos ao processo. 
+● Na prescrição, há a perda do prazo e isso gera a perda da pretensão. 
+● Na decadência, há a perda do prazo e isso gera a perda do próprio direito material. 
+
+ 
+ 
+25 
+www.g7juridico.com.br 
+ 
+Obs.2: o art. 223, CPC, cita que o juiz poderá relevar a preclusão se for comprovada a justa causa. Justa causa 
+é o evento incerto e que não depende da vontade da parte. 
+ 
+CPC, art. 223: “Decorrido o prazo, extingue-se o direito de praticar ou de emendar o ato processual, 
+independentemente de declaração judicial, ficando assegurado, porém, à parte provar que não o realizou por 
+justa causa. 
+§ 1o Considera-se justa causa o evento alheio à vontade da parte e que a impediu de praticar o ato por si ou 
+por mandatário. 
+§ 2o Verificada a justa causa, o juiz permitirá à parte a prática do ato no prazo que lhe assinar.” 
+ 
+Obs.3:  existem dois fenômenos intimamente ligados à preclusão temporal: revelia (art. 344, CPC) e coisa 
+julgada (art. 502 do CPC). Esses institutos são espécies de preclusão temporal, mas são tão importantes que 
+são estudados separadamente. 
+✔ A revelia ocorre quando a parte não apresenta contestação no prazo ou na forma legal. Gera os efeitos 
+do art. 344 do CPC). 
+✔ A coisa julgada ocorre quando não cabe mais recursos ou quando a parte não apresenta recursos no 
+prazo ou na forma legal. Neste caso, há imutabilidade e indiscutibilidade da decisão. Gera os efeitos 
+do art. 502 do CPC. 
+ 
+3.3. Preclusão pro judicato (para o juiz) (02 posições) 
+ 
+⮚ Existe preclusão para o juiz? Há duas posições na doutrina: 
+a) não existe: posição minoritária.  
+b) existe, ao menos a lógica e a consumativa (art. 5º, CPC) (exceções: questões de ordem pública): o juiz 
+está sujeito à preclusão lógica e à preclusão consumativa,  à luz do princípio da boa-fé.  
+ 
+Bloco 5 
+ 
+TUTELAS PROVISÓRIAS I 
+ 
+
+ 
+ 
+26 
+www.g7juridico.com.br 
+1. Tutelas provisórias e berço constitucional (art. 5º, XXXV1 e LXXVIII2 da CF) 
+As tutelas provisórias são precárias e vão durar tão somente até haver uma decisão definitiva. 
+ 
+As tutelas provisórias têm berço constitucional. 
+ 
+A CF estabelece, no art. 5º, XXXV, que não podem ser excluídas da proteção do Poder Judiciário situações de 
+ameaça a direitos. Neste momento, nascem as tutelas provisórias de urgência. 
+O inciso LXXVIII, art. 5º, CF estabelece o princípio da razoabilidade temporal ao asseverar que os processos, 
+no Brasil, devem durar por um tempo razoável. Há situações em que o direito da parte é tão evidente que 
+seria irracional conceder a tutela jurisdicional apenas ao final do processo. Por essa razão, justifica-se a criação 
+das tutelas de evidência. 
+ 
+Em suma: o princípio do acesso à justiça sustenta as tutelas de urgência. O princípio da razoável duração do 
+processo sustenta as tutelas de evidência. 
+ 
+Obs.: Alguns doutrinadores afirmaram que o CPC de 2015 acabaria com as tutelas cautelares, mas isso não é 
+verdade, pois, ainda que o legislador infraconstitucional quisesse, ele não conseguiria fazer isso, pois há 
+disposição constitucional sobre o tema. 
+ 
+2. Tutelas provisórias na doutrina  
+a) Tutela de urgência (300/302 CPC) (com periculum in mora) 
+i) satisfativa/antecipada (303/304 CPC) (incidental/antecedente) 
+ii) conservativa/cautelar (305/310CPC) (incidental/antecedente) 
+b) Tutela da evidência (311 CPC + procedimentos especiais) (sem periculum in mora) (só incidental) 
+ 
+a) Tutela de urgência (300/302 CPC) (com periculum in mora) 
+i) Tutela antecipada (satisfativa provisional de urgência) 
+ii) Tutela cautelar (conservativa provisional de urgência) 
+ 
+1 CF, art. 5º, XXXV: “a lei não excluirá da apreciação do Poder Judiciário lesão ou ameaça a direito;” 
+2 CF, art. 5º, LXXVIII: “LXXVIII - a todos, no âmbito judicial e administrativo, são assegurados a razoável duração 
+do processo e os meios que garantam a celeridade de sua tramitação.” 
+
+ 
+ 
+27 
+www.g7juridico.com.br 
+✔ Enquanto a tutela de urgência antecipada é satisfativa (antecipa a providência desejada), a tutela 
+cautelar/conservativa protege o bem/provas/pessoas até a decisão final do processo. 
+Exemplo: imagine que há uma disputa entre duas pessoas por um aparelho de celular.  
+o Se o juiz retira o celular de um e entrega para outro em tutela de urgência, haverá uma tutela 
+de urgência antecipada, pois o pedido final do processo é o próprio celular. 
+o Se o juiz retira o celular de um e entrega para um terceiro guardá-lo até a decisão final do 
+processo, haverá uma tutela de urgência cautelar. 
+ 
+Outros exemplos: 
+Exemplo 1 (tutela provisória de urgência satisfativa antecipada): ações relativas ao atendimento imediato 
+contra plano de saúde. Neste caso, a pessoa pleiteia o atendimento para satisfazer seu direito à vida. 
+ 
+Exemplo 2 (tutela provisória de urgência cautelar): separação de corpos do casal antes do divórcio. 
+ 
+Exemplo 3 (tutela provisória de urgência cautelar): arresto de bens para evitar que sejam alienados. 
+ 
+b) Tutela da evidência (311 CPC + procedimentos especiais) (sem periculum in mora) (só incidental) 
+No caso da tutela de evidência, não há urgência do autor em obter a proteção estatal, mas seu direito é tão 
+evidente que não faz sentido fazer com que ele se submeta ao custo da demora do processo. 
+ 
+Exemplo: um policial militar tem direito legal a determinado abono. Entretanto, isso é negado 
+administrativamente. Ao entrar com um processo, o direito dele é tão nítido, que ele consegue a tutela de 
+evidência. 
+ 
+✔ Em rigor, a tutela de evidência é uma tutela satisfativa sem urgência. 
+✔ O sistema tem outras hipóteses de tutela de evidência fora do art. 311 do CPC. 
+Exemplo: liminar da ação possessória de força nova é o típico caso de tutela de evidência. Imaginem 
+que a pessoa possui 150 imóveis. Se uma das casas for invadida, ela pode ingressar com tutela de 
+evidência (dentro de ano e dia) e obter a liminar na ação possessória. 
+ 
+3. Principais questões 
+ 
+
+ 
+ 
+28 
+www.g7juridico.com.br 
+3.1. Fim das tutelas cautelares em espécie (poder geral de cautela do juiz - arts. 300 a 301). Exceções? 
+No CPC/1973, havia cautelares em espécie, pois o legislador entendia que era necessário haver várias 
+previsões legais para disciplinar amplamente as medidas que poderiam ser concedidas. 
+✔ No CPC revogado, havia tutelas cautelares típicas (previstas em lei – Exemplo: arresto, sequestro, 
+separação de corpos) e atípicas (sem previsão legal). 
+✔ Havia o poder geral de cautela do juiz. O CPC de 1973 citava que, havendo probabilidade do direito e 
+urgência, o juiz poderia dar qualquer tutela cautelar atípica (exemplo: suspensão de obrigações 
+sociais). 
+ 
+Atualmente, todas as tutelas provisórias são dadas com base no poder geral de cautela do juiz (art. 300 a 301 
+do CPC). 
+✔ O CPC de 2015 não prevê tutela cautelar em espécie. A regra geral no Brasil é de que todas as 
+cautelares serão dadas desde que haja probabilidade do direito e perigo de dano.  
+✔ Qualquer tutela conservativa pode ser dada com base no poder geral de cautela de juiz. 
+ 
+Exceções: há uma pequena parte da doutrina que sustenta a existência de duas cautelares em espécie (tema 
+controverso):  
+1º) Produção antecipada de provas – art. 381, I, CPC. 
+O art. 381, I do CPC estabelece que é possível a produção antecipada de provas toda a vez que houver risco 
+de perecimento da prova. 
+ 
+2º) Cautelar típica de atentado – Previsão no art. 77, VI, CPC,  c/c o art. 77, § 2º, CPC.  
+Atentado é a prática de uma conduta que causa uma inovação artificial no estado da coisa do processo. 
+ 

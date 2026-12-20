@@ -1,0 +1,819 @@
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+INTENSIVO II 
+DIREITO PROCESSUAL CIVIL 
+FERNANDO GAJARDONI 
+AULA 2 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+ 
+ 
+Tema: procedimentos especiais em espécie II 
+ 
+ 
+ 
+Sumário 
+1. Ação de consignação em pagamento 
+1.6. 
+Consignação extrajudicial (539 e §§) (BACEN Res. 2814/2001) 
+1.7. 
+Consignação judicial 
+1.7.1. 
+Competência territorial (art. 540 CPC) (art. 58, II, Lei 8.245/1991) 
+1.7.2. 
+Legitimidade 
+1.7.3. 
+Procedimento 
+1.8. 
+Consignação nos casos de incognitio (547/548) 
+1.9. 
+Consignação de prestações sucessivas (541) 
+1.10. 
+Consignação na lei de locações (art. 67 da Lei 8.245/91) 
+1.11. 
+Consignação em matéria tributária (164 do CTN) 
+2. 
+Ação de exigir contas 
+2.1. 
+Generalidade de direito material 
+2.2. 
+Regime jurídico da prestação de contas 
+2.3. 
+SEM do rito especial da ação de dar/prestar contas (rito comum) 
+2.4. 
+Competência (53, IV, “b”, CPC) 
+2.5. 
+Legitimidade da ação de exigir contas (ativa e passiva) (transmissibilidade) 
+2.6. 
+Ação de exigir contas e objetivos (02) – procedimento bifásico 
+2.7. 
+Procedimento BIFÁSICO 
+2.8. 
+Outras questões 
+ 
+
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+ 
+BLOCO 1 
+ 
+Procedimentos Especiais em espécie 
+ 
+1. Ação de consignação em pagamento 
+ 
+1.6. Consignação extrajudicial (539 e §§) (BACEN Res. 2814/2001) 
+ 
+Possui previsão no art. 539 e parágrafos do CPC, bem como na Resolução nº 2.814 do Banco Central, por se tratar de 
+procedimento realizado por instituição bancária, independentemente de intervenção judicial. 
+ 
+Art. 539. Nos casos previstos em lei, poderá o devedor ou terceiro requerer, com efeito de pagamento, a consignação 
+da quantia ou da coisa devida. 
+§ 1º Tratando-se de obrigação em dinheiro, poderá o valor ser depositado em estabelecimento bancário, oficial onde 
+houver, situado no lugar do pagamento, cientificando-se o credor por carta com aviso de recebimento, assinado o 
+prazo de 10 (dez) dias para a manifestação de recusa. 
+§ 2º Decorrido o prazo do § 1º, contado do retorno do aviso de recebimento, sem a manifestação de recusa, 
+considerar-se-á o devedor liberado da obrigação, ficando à disposição do credor a quantia depositada. 
+§ 3º Ocorrendo a recusa, manifestada por escrito ao estabelecimento bancário, poderá ser proposta, dentro de 1 (um) 
+mês, a ação de consignação, instruindo-se a inicial com a prova do depósito e da recusa. 
+§ 4º Não proposta a ação no prazo do § 3º, ficará sem efeito o depósito, podendo levantá-lo o depositante. 
+ 
+a) Facultativa (salvo para alguns: arts. 33 e 38 da Lei 6.766/79) 
+ 
+A consignação extrajudicial é facultativa, ou seja, é uma opção do devedor.  
+ 
+Alguns autores defendem a existência de hipótese de consignação obrigatória, prevista nos arts. 33 e 38 da Lei nº 
+6.766/1979 (Lei de Parcelamento do Solo Urbano). Nesses casos, se o adquirente de lote precisar consignar as 
+prestações em razão da recusa ou dificuldade imposta pelo credor para o recebimento, ou diante de indícios de 
+irregularidade do loteamento, deverá efetuar o depósito perante o Cartório de Registro de Imóveis competente. 
+ 
+Art. 33. Se o credor das prestações se recusar recebê-las ou furtar-se ao seu recebimento, será constituído em mora 
+mediante notificação do Oficial do Registro de Imóveis para vir receber as importâncias depositadas pelo devedor no 
+próprio Registro de Imóveis. Decorridos 15 (quinze) dias após o recebimento da intimação, considerar-se-á efetuado 
+
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+o pagamento, a menos que o credor impugne o depósito e, alegando inadimplemento do devedor, requeira a 
+intimação deste para os fins do disposto no art. 32 desta Lei. 
+ 
+Art. 38. Verificado que o loteamento ou desmembramento não se acha registrado ou regularmente executado ou 
+notificado pela Prefeitura Municipal, ou pelo Distrito Federal quando for o caso, deverá o adquirente do lote suspender 
+o pagamento das prestações restantes e notificar o loteador para suprir a falta. 
+§ 1º Ocorrendo a suspensão do pagamento das prestações restantes, na forma do caput deste artigo, o adquirente 
+efetuará o depósito das prestações devidas junto ao Registro de Imóveis competente, que as depositará em 
+estabelecimento de crédito, segundo a ordem prevista no inciso I do art. 666 do Código de Processo Civil, em conta 
+com incidência de juros e correção monetária, cuja movimentação dependerá de prévia autorização judicial. 
+§ 2º A Prefeitura Municipal, ou o Distrito Federal quando for o caso, ou o Ministério Público, poderá promover a 
+notificação ao loteador prevista no caput deste artigo. 
+§ 3º Regularizado o loteamento pelo loteador, este promoverá judicialmente a autorização para levantar as prestações 
+depositadas, com os acréscimos de correção monetária e juros, sendo necessária a citação da Prefeitura, ou do Distrito 
+Federal quando for o caso, para integrar o processo judicial aqui previsto, bem como audiência do Ministério Público. 
+§ 4º Após o reconhecimento judicial de regularidade do loteamento, o loteador notificará os adquirentes dos lotes, 
+por intermédio do Registro de Imóveis competente, para que passem a pagar diretamente as prestações restantes, a 
+contar da data da notificação. 
+§ 5º No caso de o loteador deixar de atender à notificação até o vencimento do prazo contratual, ou quando o 
+loteamento ou desmembramento for regularizado pela Prefeitura Municipal, ou pelo Distrito Federal quando for o 
+caso, nos termos do art. 40 desta Lei, o loteador não poderá, a qualquer titulo, exigir o recebimento das prestações 
+depositadas. 
+ 
+b) Autotutela 
+ 
+Parte da doutrina considera a consignação em pagamento extrajudicial uma forma de autotutela, pois permite ao 
+devedor satisfazer sua própria pretensão pela própria razão, sem depender da intervenção de terceiro ou de decisão 
+judicial para solucionar o conflito. 
+ 
+Em regra, a autotutela é vedada no ordenamento jurídico brasileiro, podendo caracterizar o crime de exercício 
+arbitrário das próprias razões, quando praticada por particular, ou abuso de autoridade, quando praticada por agente 
+público. Excepcionalmente, porém, a lei autoriza determinadas formas de autotutela. A consignação extrajudicial 
+constitui uma dessas hipóteses, pois permite ao devedor satisfazer sua pretensão sem intervenção judicial e sem 
+emprego de força, mediante procedimento expressamente previsto em lei. 
+ 
+
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+c) Só nas obrigações por quantia 
+ 
+A consignação em pagamento tem por objeto obrigações de pagar quantia em dinheiro ou de entregar coisa, pois o 
+depósito pressupõe uma prestação material e corpórea. Não se aplica às obrigações de fazer ou de não fazer, nas 
+quais, pela própria natureza da prestação, inexiste objeto passível de depósito. Portanto, somente dinheiro ou coisa 
+podem ser consignados em instituição bancária ou em juízo. 
+ 
+Na consignação extrajudicial, contudo, o legislador restringiu o procedimento às obrigações de pagar quantia em 
+dinheiro, não sendo admitido o depósito de coisa. Trata-se de opção política/sistêmica.  
+ 
+d) Não cabe contra a Fazenda Pública 
+ 
+A consignação extrajudicial não é cabível contra a Fazenda Pública por uma razão de ordem técnica: não há segurança 
+de que a comunicação bancária do depósito será efetivamente recebida pelo órgão de representação judicial 
+competente. 
+ 
+e) Só quando o credor for certo, capaz e de endereço conhecido 
+ 
+Não cabe a consignação nos casos de incognitio (dúvida sobre quem é o credor, litígio sobre o objeto do pagamento) 
+e quando o credor for incapaz ou estiver em local incerto e não sabido.  
+ 
+f) Reações do credor e consequências (art. 839, §§) 
+ 
+Realizado o depósito extrajudicial, o credor será cientificado pela instituição bancária, por carta com aviso de 
+recebimento, e terá o prazo de 10 dias para manifestar eventual recusa. 
+ 
+O credor poderá adotar três condutas: 
+ 
+1. Levantar o valor depositado: o levantamento implica aceitação do pagamento e quitação da obrigação. Não 
+se admite o levantamento parcial para posterior cobrança da diferença: o credor deve levantar integralmente 
+o valor ou recusá-lo. 
+ 
+2. Permanecer inerte: se o credor não levantar o valor nem manifestar recusa no prazo de 10 dias, seu silêncio 
+produzirá efeito liberatório, ficando o devedor desobrigado da prestação. 
+ 
+
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+3. Recusar o depósito: o credor poderá comunicar sua recusa à instituição bancária, sem necessidade de 
+apresentar justificativa. 
+ 
+Havendo recusa, o devedor poderá ajuizar ação de consignação em pagamento no prazo de um mês, instruindo a 
+petição inicial com a prova do depósito e da recusa, conforme o art. 539, § 3º, do CPC. 
+ 
+Esse prazo não possui natureza decadencial e seu decurso não impede o posterior ajuizamento da ação.  
+ 
+Se esse prazo não for observado, a ação ainda poderá ser ajuizada posteriormente. O prazo de um mês serve apenas 
+para aproveitar o depósito extrajudicial já realizado, evitando a mora e a incidência de juros contra o devedor. Assim, 
+se a ação for proposta após esse período, deverão ser pagos os juros de mora correspondentes. 
+Art. 839, § 1º Tratando-se de obrigação em dinheiro, poderá o valor ser depositado em estabelecimento bancário, 
+oficial onde houver, situado no lugar do pagamento, cientificando-se o credor por carta com aviso de recebimento, 
+assinado o prazo de 10 (dez) dias para a manifestação de recusa. (...) 
+§ 3º Ocorrendo a recusa, manifestada por escrito ao estabelecimento bancário, poderá ser proposta, dentro de 1 (um) 
+mês, a ação de consignação, instruindo-se a inicial com a prova do depósito e da recusa. 
+§ 4º Não proposta a ação no prazo do § 3º, ficará sem efeito o depósito, podendo levantá-lo o depositante. 
+ 
+BLOCO 02 
+ 
+1.7. Consignação judicial 
+ 
+Quando haverá a consignação judicial: 
+● Quando o devedor quiser usar a via judicial; 
+● Quando houver recusa do depósito extrajudicial; 
+● Quando não couber a consignação extrajudicial.  
+ 
+1.7.1. Competência territorial (art. 540 CPC) (art. 58, II, Lei 8.245/1991) 
+ 
+Em regra, a ação de consignação em pagamento deve ser proposta no lugar do pagamento, conforme o art. 540 do 
+CPC. Esse local será definido pelo contrato ou pelo direito material (lei que rege a obrigação). Na ausência de disposição 
+específica, o pagamento será realizado, ordinariamente, no domicílio do devedor. Portanto, a determinação da 
+competência dependerá das circunstâncias do caso concreto. 
+ 
+
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+Nas relações locatícias, aplica-se a regra específica do art. 58, II, da Lei nº 8.245/1991: a ação de consignação de 
+aluguéis e acessórios da locação deverá ser proposta no foro do lugar do imóvel, salvo se houver foro de eleição 
+estabelecido no contrato. 
+ 
+1.7.2. Legitimidade 
+ 
+a) Ativa (4) (arts. 304, 305 e 345 CC) 
+o Devedor/devedores  
+o Terceiro juridicamente interessado na extinção da obrigação  
+▪ 
+Atenção: o devedor primitivo não pode se opor ao pagamento 
+▪ 
+Quando o terceiro juridicamente interessado paga a dívida, ele se sub-roga no crédito objeto 
+do pagamento. Isso significa que passa a ocupar a posição de credor em relação ao devedor 
+originário, salvo se houver convenção em sentido contrário (recebe o crédito nas mesmas 
+condições). 
+o Terceiro desinteressado no pagamento da dívida (arts. 304 e 305 do CC) 
+▪ 
+Quando o terceiro que quer consignar for desinteressado, pode haver oposição por parte do 
+devedor primitivo; além disso, o pagamento não gera a sub-rogação.  
+o Suposto credor (art. 345 do CC) 
+ 
+b) Passiva (2) (art. 547 CPC) 
+o Credor/credores  
+▪ 
+Se for hipótese de obrigação solidária, há a possibilidade de litisconsórcio facultativo 
+o Incognitio  
+▪ 
+O devedor deverá propor contra todos os supostos credores – litisconsórcio necessário 
+ 
+1.7.3. Procedimento: 
+ 
+a) Petição inicial (319 e 542 CPC) e cumulação de pedidos (STJ) 
+ 
+A petição inicial precisa atender os requisitos do art. 319 do CPC e os requisitos do art. 542 do CPC. 
+ 
+Art. 542. Na petição inicial, o autor requererá: 
+I - o depósito da quantia ou da coisa devida, a ser efetivado no prazo de 5 (cinco) dias contados do deferimento, 
+ressalvada a hipótese do art. 539, § 3º; 
+II - a citação do réu para levantar o depósito ou oferecer contestação. 
+
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+Parágrafo único. Não realizado o depósito no prazo do inciso I, o processo será extinto sem resolução do mérito. 
+ 
+Na petição inicial, o devedor deverá indicar e demonstrar a hipótese que autoriza a consignação em pagamento, a qual 
+constitui a causa de pedir da demanda. Deverá, ainda, requerer a realização do depósito judicial ou, se já houver 
+depósito extrajudicial, sua conversão em depósito judicial. 
+ 
+Admite-se a cumulação do pedido de consignação em pagamento com outros pedidos, sendo comum sua cumulação 
+com o pedido revisional. Segundo o STJ, essa cumulação é possível com fundamento no art. 327, § 2º, do CPC, desde 
+que observados os requisitos legais de compatibilidade procedimental (rito comum + técnica especial). 
+ 
+Art. 327, § 2º Quando, para cada pedido, corresponder tipo diverso de procedimento, será admitida a cumulação se o 
+autor empregar o procedimento comum, sem prejuízo do emprego das técnicas processuais diferenciadas previstas 
+nos procedimentos especiais a que se sujeitam um ou mais pedidos cumulados, que não forem incompatíveis com as 
+disposições sobre o procedimento comum. 
+ 
+BLOCO 03 
+ 
+b) Admissibilidade (autorização para depósito e depositário) 
+ 
+Aqui haverá três opções: 
+1. Indeferir a inicial – hipóteses dos artigos 330 do CPC. 
+2. Mandar emendar a inicial – art. 321 do CPC.  
+3. Juiz admite a petição inicial: 
+o Autorizar o depósito.  
+▪ 
+Obrigação de quantia – o depósito será feito no banco oficial  
+▪ 
+Obrigação de entrega – o juiz autoriza o depósito, mas nomeia um depositário  
+● O depositário deverá ser remunerado (art. 159 CPC) 
+● O próprio devedor poderá ser depositário – inversão do título (deixa de ser devedor e 
+passa a ser depositário) 
+ 
+Obs.: Se o juiz autorizar o depósito e o devedor não o realizar no prazo de cinco dias, o processo será extinto sem 
+resolução do mérito 
+ 
+Obs.: Se o devedor já tiver realizado o depósito extrajudicial, o juiz determinará sua conversão em depósito judicial. 
+ 
+
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+c) Tutela antecipada: possibilidade (Resp. 382.904-PR) 
+ 
+É possível a concessão de tutela antecipada na ação de consignação em pagamento, embora sua natureza seja 
+declaratória, pois o pagamento decorre do depósito, cabendo à sentença apenas reconhecer a quitação. 
+ 
+Exemplo: o devedor precisa participar de licitação, mas possui débito protestado e não localiza o credor. Ao ajuizar a 
+consignatória e efetuar o depósito, poderá requerer tutela antecipada para suspender ou cancelar o protesto, sem 
+precisar aguardar o julgamento definitivo. 
+ 
+d) citação (parte geral)  
+ 
+Audiência de conciliação: Na ação de consignação em pagamento não há audiência de conciliação, de modo que o 
+credor é citado para levantar o depósito e contestar.  
+ 
+Citação: Não há regra própria para a citação na ação de consignação em pagamento, aplicando-se as normas do 
+procedimento comum. 
+ 
+Cognição judicial: A cognição judicial corresponde às matérias e questões que podem ser apreciadas pelo juiz. Em 
+regra, é ilimitada, permitindo às partes deduzir todas as alegações pertinentes. Contudo, determinados procedimentos 
+especiais estabelecem limites legais à cognição. Na ação de consignação em pagamento, a defesa do réu possui 
+cognição limitada, isso porque ele somente poderá suscitar as quatro matérias. Alegações estranhas a essas hipóteses 
+não poderão ser apreciadas nesse procedimento. 
+ 
+Art. 544. Na contestação, o réu poderá alegar que: 
+I - não houve recusa ou mora em receber a quantia ou a coisa devida; 
+II - foi justa a recusa; 
+III - o depósito não se efetuou no prazo ou no lugar do pagamento; 
+IV - o depósito não é integral. 
+Parágrafo único. No caso do inciso IV, a alegação somente será admissível se o réu indicar o montante que entende 
+devido. 
+ 
+● Depósito a menor (03 observações!) 
+ 
+Se a alegação for de depósito a menor, temos três observações. 
+o O credor deverá dizer o quanto está faltando; 
+
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+o O devedor será intimado para depositar a diferença do depósito em 10 dias; 
+o Caso haja controvérsia sobre o valor, o credor poderá fazer o levantamento do valor já depositado. 
+ 
+● Ação dúplice (art. 545 §2º CPC) 
+ 
+A ação dúplice apresenta duas características: (i) o desacolhimento do pedido do autor implica a concessão de tutela 
+jurisdicional em favor do réu, com a formação de título executivo; (ii) independentemente de pedido expresso, ou seja, 
+de forma automática. 
+ 
+O que caracteriza é o direito material e não o processo civil.  
+ 
+Art. 545, § 2º A sentença que concluir pela insuficiência do depósito determinará, sempre que possível, o montante 
+devido e valerá como título executivo, facultado ao credor promover-lhe o cumprimento nos mesmos autos, após 
+liquidação, se necessária. 
+ 
+e) Sentença (natureza) (depósito a menor: Tema 967) 
+ 
+A sentença que julga ação de consignação em pagamento é de natureza é declaratória, haja vista que apenas declara 
+que houve o pagamento (ex tunc).  
+ 
+O STJ firmou o entendimento de que a insuficiência do depósito conduz à improcedência, e não à procedência parcial, 
+da ação de consignação em pagamento. A quitação pressupõe o depósito integral da dívida. 
+ 
+Tema 967 do STJ: Em ação consignatória, a insuficiência do depósito realizado pelo devedor conduz ao julgamento de 
+improcedência do pedido, pois o pagamento parcial da dívida não extingue o vínculo obrigacional. 
+ 
+f) Sucumbência (art. 546 CPC) 
+ 
+Aplica o princípio da causalidade, de modo que quem paga a sucumbência é aquele que deu causa ao ajuizamento da 
+ação.  
+ 
+Art. 546. Julgado procedente o pedido, o juiz declarará extinta a obrigação e condenará o réu ao pagamento de custas 
+e honorários advocatícios. 
+Parágrafo único. Proceder-se-á do mesmo modo se o credor receber e der quitação. 
+ 
+
+ 
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+g) Recurso  
+ 
+O recurso cabível contra a sentença que julgar ação de consignação em pagamento é o da apelação. 
+ 
+BLOCO 3 
+ 
+1.8. Consignação nos casos de incognitio (547/548) 
+ 
+a) Legitimidade passiva (art. 547)  
+ 
+Há litisconsórcio necessário entre todos os supostos credores nessa modalidade de consignação em pagamento.  
+ 
+b) Procedimento superespecial  
+ 
+O art. 548 do CPC estabelece procedimento específico para os casos de incognitio, em que há dúvida sobre quem é o 
+legítimo credor. 
+ 
+Após a citação, podem ocorrer três situações: 
+● 
+Nenhum credor comparece: o depósito será convertido em arrecadação de coisas vagas.  
+● 
+Apenas um credor comparece: o juiz decidirá de plano sobre seu direito ao valor.  
+● 
+Mais de um credor comparece: o juiz declara extinta a obrigação do devedor, que é excluído do processo, e a 
+demanda prossegue somente entre os possíveis credores para definir a titularidade do crédito. 
+ 
+1.9. Consignação de prestações sucessivas (541) 
+ 
+Art. 541. Tratando-se de prestações sucessivas, consignada uma delas, pode o devedor continuar a depositar, no 
+mesmo processo e sem mais formalidades, as que se forem vencendo, desde que o faça em até 5 (cinco) dias contados 
+da data do respectivo vencimento. 
+ 
+Nas obrigações de trato sucessivo, consignada uma prestação, o devedor poderá depositar as parcelas seguintes no 
+mesmo processo, em até cinco dias após cada vencimento. Essa regra evita o ajuizamento de diversas ações 
+consignatórias relativas à mesma obrigação. 
+ 
+1.10. Consignação na lei de locações (art. 67 da Lei 8.245/91) 
+ 
+
+ 
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+A Lei de Locações prevê procedimento específico para a consignação de aluguéis e acessórios da locação. Se o locatário 
+depositar valor inferior ao efetivamente devido, o locador poderá, na contestação, formular pedido de despejo por 
+falta de pagamento. 
+ 
+Assim, a ação proposta pelo locatário poderá resultar tanto na rejeição da consignação quanto na decretação do 
+despejo. 
+ 
+Art. 67. Na ação que objetivar o pagamento dos aluguéis e acessórios da locação mediante consignação, será 
+observado o seguinte: 
+I – a petição inicial, além dos requisitos exigidos pelo art. 282 do Código de Processo Civil, deverá especificar os aluguéis 
+e acessórios da locação com indicação dos respectivos valores; 
+II – determinada a citação do réu, o autor será intimado a, no prazo de vinte e quatro horas, efetuar o depósito judicial 
+da importância indicada na petição inicial, sob pena de ser extinto o processo; 
+III – o pedido envolverá a quitação das obrigações que vencerem durante a tramitação do feito e até ser prolatada a 
+sentença de primeira instância, devendo o autor promover os depósitos nos respectivos vencimentos; 
+IV – não sendo oferecida a contestação, ou se o locador receber os valores depositados, o juiz acolherá o pedido, 
+declarando quitadas as obrigações, condenando o réu ao pagamento das custas e honorários de vinte por cento do 
+valor dos depósitos; 
+V – a contestação do locador, além da defesa de direito que possa caber, ficará adstrita, quanto à matéria de fato, a: 
+a) não ter havido recusa ou mora em receber a quantia devida; 
+b) ter sido justa a recusa; 
+c) não ter sido efetuado o depósito no prazo ou no lugar do pagamento; 
+d} não ter sido o depósito integral; 
+VI – além de contestar, o réu poderá, em reconvenção, pedir o despejo e a cobrança dos valores objeto da 
+consignatória ou da diferença do depósito inicial, na hipótese de ter sido alegado não ser o mesmo integral; 
+VII – o autor poderá complementar o depósito inicial, no prazo de cinco dias contados da ciência do oferecimento da 
+resposta, com acréscimo de dez por cento sobre o valor da diferença. Se tal ocorrer, o juiz declarará quitadas as 
+obrigações, elidindo a rescisão da locação, mas imporá ao autor-reconvindo a responsabilidade pelas custas e 
+honorários advocatícios de vinte por cento sobre o valor dos depósitos; 
+VIII – havendo, na reconvenção, cumulação dos pedidos de rescisão da locação e cobrança dos valores objeto da 
+consignatória, a execução desta somente poderá ter início após obtida a desocupação do imóvel, caso ambos tenham 
+sido acolhidos. 
+Parágrafo único. O réu poderá levantar a qualquer momento as importâncias depositadas sobre as quais não penda 
+controvérsia. 
+ 
+
+ 
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+1.11. Consignação em matéria tributária (164 do /CTN) 
+ 
+O art. 164 do CTN prevê disciplina específica para a consignação em pagamento do crédito tributário. Apenas o 
+depósito integral e em dinheiro suspende sua exigibilidade. Portanto, o depósito de valor inferior ao exigido pelo Fisco 
+não produz esse efeito, salvo se houver tutela provisória determinando a suspensão. 
+ 
+ Art. 164. A importância de crédito tributário pode ser consignada judicialmente pelo sujeito passivo, nos casos: 
+I - de recusa de recebimento, ou subordinação dêste ao pagamento de outro tributo ou de penalidade, ou ao 
+cumprimento de obrigação acessória; 
+II - de subordinação do recebimento ao cumprimento de exigências administrativas sem fundamento legal; 
+III - de exigência, por mais de uma pessoa jurídica de direito público, de tributo idêntico sôbre um mesmo fato gerador. 
+§ 1º A consignação só pode versar sobre o crédito que o consignante se propõe pagar. 
+§ 2º Julgada procedente a consignação, o pagamento se reputa efetuado e a importância consignada é convertida em 
+renda; julgada improcedente a consignação no todo ou em parte, cobra-se o crédito acrescido de juros de mora, sem 
+prejuízo das penalidades cabíveis. 
+ 
+2. 
+Ação de exigir contas 
+ 
+2.1. Generalidade de direito material 
+ 
+O dever de prestar contas surge quando alguém administra bens, valores ou direitos alheios. Essa obrigação pode 
+decorrer: 
+ 
+a) Da lei ou de decisão judicial: como ocorre com o inventariante (arts. 618 e 619 do CPC), o síndico ou 
+administrador judicial da massa falida, o tutor (art. 1.755 do CC) e o curador (art. 1.774 do CC). 
+ 
+b) De contrato: como nos contratos de mandato, inclusive o mandato conferido a advogado, e de depósito, nos 
+quais uma pessoa administra bens ou interesses de outra. 
+ 
+2.2. Regime jurídico da prestação de contas 
+ 
+a) dever legal de administrar (INCIDENTE PROCESSUAL – 553 CPC) 
+ 
+
+ 
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+Quando o dever de prestar contas decorre de imposição legal ou de nomeação judicia, a prestação de contas se dá 
+dentro do próprio processo em que houve a nomeação. As contas são prestadas em incidente ao processo no qual o 
+administrador foi nomeado.  
+ 
+O juiz pode determinar a prestação de contas de ofício, independentemente de requerimento. 
+ 
+ 
+Art. 553. As contas do inventariante, do tutor, do curador, do depositário e de qualquer outro administrador serão 
+prestadas em apenso aos autos do processo em que tiver sido nomeado. 
+Parágrafo único. Se qualquer dos referidos no caput for condenado a pagar o saldo e não o fizer no prazo legal, o juiz 
+poderá destituí-lo, sequestrar os bens sob sua guarda, glosar o prêmio ou a gratificação a que teria direito e determinar 
+as medidas executivas necessárias à recomposição do prejuízo. 
+ 
+b) dever contratual de administrar (AÇÃO AUTÔNOMA - PROCEDIMENTO ESPECIAL) 
+ 
+Quando o dever de prestar contas decorre de contrato celebrado entre o administrador e o titular dos bens ou direitos 
+administrados, aplica-se o procedimento especial da ação de exigir contas. 
+ 
+Nesse caso, o administrado ajuíza ação autônoma contra o administrador, para que este apresente e justifique as 
+contas relativas à gestão realizada. 
+ 
+2.3. SEM do rito especial da ação de dar/prestar contas (rito comum) 
+ 
+A ação de exigir contas é proposta pelo administrado contra o administrador e segue procedimento especial bifásico: 
+verifica-se a existência do dever de prestar contas; reconhecido esse dever, as contas são apresentadas e julgadas.  
+ 
+Quando a iniciativa parte do próprio administrador, que pretende prestar contas ao administrado, trata-se de ação de 
+dar contas, submetida ao procedimento comum e monofásico. Como o autor reconhece seu dever de prestar contas, 
+não há necessidade da primeira fase. 
+ 
+Exemplo: advogado que pretende prestar contas ao cliente, mas não consegue fazê-lo extrajudicialmente. 
+ 
+2.4. Competência (53, IV, “b”, CPC) 
+ 
+A ação de exigir contas deve ser proposta no local em que a administração é feita. 
+ 
+
+ 
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+Art. 53 do CPC. É competente o foro: 
+IV - do lugar do ato ou fato para a ação: 
+b) em que for réu administrador ou gestor de negócios alheios; 
+ 
+2.5. Legitimidade da ação de exigir contas (ativa e passiva) (transmissibilidade) 
+ 
+A legitimidade ativa é do administrado. 
+ 
+A legitimidade passiva é do administrador. 
+ 
+Transmissibilidade da ação de exigir contas 
+● No polo ativo, o direito de exigir contas transmite-se aos herdeiros do administrado. 
+● No polo passivo, a regra é a intransmissibilidade, em razão do caráter pessoal do dever de prestar contas. 
+Assim, falecendo o administrador, o processo será, em regra, extinto sem resolução do mérito, nos termos do 
+art. 485, IX, do CPC, ressalvadas as hipóteses excepcionais em que os herdeiros disponham dos elementos 
+necessários à prestação. 
+ 
+Art. 485. O juiz não resolverá o mérito quando: 
+IX - em caso de morte da parte, a ação for considerada intransmissível por disposição legal; e 
+ 
+Exceção: admite-se a sucessão processual quando o administrador tiver apresentado as contas antes de falecer, pois 
+o ato personalíssimo já terá sido praticado. Nesse caso, o processo prosseguirá contra os herdeiros para o julgamento 
+das contas. Se as contas ainda não tiverem sido apresentadas, o processo será extinto sem resolução do mérito, diante 
+da impossibilidade de transmissão do dever personalíssimo. 
+ 
+2.6. Ação de exigir contas e objetivos (02) – procedimento bifásico 
+ 
+A ação de exigir contas possui dois objetivos, correspondentes às duas fases do procedimento: 
+1. verificar a existência do dever de prestar contas;  
+2. reconhecido esse dever, receber e julgar as contas apresentadas. 
+ 
+BLOCO 05 
+ 
+2.7. Procedimento BIFÁSICO 
+ 
+
+ 
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+1ª FASE (verificar se há o dever de prestar contas) 
+ 
+a) Petição inicial (319 e 550, § 1º: período) (cumulação – STJ, REsp 1.497.831) 
+ 
+Além dos requisitos gerais do art. 319 do CPC, a petição inicial deverá especificar detalhadamente as razões pelas quais 
+o autor exige as contas e o período da administração a que se referem as contas. Essa indicação permite ao réu 
+identificar o período sobre o qual deverá prestar esclarecimentos e possibilita a análise da prescrição.  
+ 
+Art. 550. Aquele que afirmar ser titular do direito de exigir contas requererá a citação do réu para que as preste ou 
+ofereça contestação no prazo de 15 (quinze) dias. 
+§ 1º Na petição inicial, o autor especificará, detalhadamente, as razões pelas quais exige as contas, instruindo-a com 
+documentos comprobatórios dessa necessidade, se existirem. 
+ 
+Segundo o STJ, não se admite a cumulação da ação de exigir contas com pedido de revisão das cláusulas contratuais, 
+sendo inaplicável o art. 327, § 2º, do CPC, pois as contas devem ser prestadas com base nas condições contratuais 
+vigentes. 
+ 
+b) Citação e respostas do requerido (15 dias) 
+ 
+Possíveis comportamentos do réu: 
+● Presta as contas de forma adequada (pula direto para a 2ª FASE) (rito comum) (550, §2º) 
+o Se o administrador, citado, já presta as contas pedidas, será pulada a primeira fase.  
+● Revelia – juiz decide se há ou não o dever de prestar contas (550, § 4º) 
+● Nega o dever de prestar – 355 CPC ou instrução 
+ 
+c) Conclusão da 1ª fase: improcedente (Ex. do seguro de vida - REsp 1.738.657-DF) (sentença/apelação) ou 
+procedente (decisão interlocutória/parcial de mérito/agravo): 550, § 5º e 6º: honorários (REsp 1.874.920-DF)? 
+- sem multa 
+ 
+Se o juiz julgar improcedente, significa que inexiste o dever de prestar contas. Logo, o processo será extinto por 
+sentença, contra a qual caberá apelação. Nesse caso, não haverá segunda fase.  
+ 
+Exemplo — REsp nº 1.738.657/DF: o STJ entendeu que a seguradora não tem o dever de prestar contas ao segurado, 
+pois os valores dos prêmios passam a integrar seu patrimônio, inexistindo administração de bens ou direitos alheios. 
+ 
+
+ 
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+Se o juiz julgar procedente a primeira fase, reconhecerá o dever do réu de prestar contas. Trata-se de decisão 
+interlocutória, pois não encerra o processo, que prosseguirá para a segunda fase. O recurso cabível é o agravo de 
+instrumento, nos termos do art. 1.015 do CPC. 
+ 
+O entendimento anterior do STJ admitia a aplicação da fungibilidade quando interposta apelação. Atualmente, porém, 
+considera-se erro grosseiro a utilização desse recurso, afastando-se a fungibilidade, pois o recurso adequado é o agravo 
+de instrumento. 
+ 
+Julgada procedente a primeira fase, o juiz determinará que o réu preste as contas no prazo de 15 dias. Esse prazo 
+poderá ser ampliado, mediante decisão fundamentada, com base no art. 139, VI, do CPC. 
+ 
+Se o réu apresentar as contas no prazo, o processo seguirá para a segunda fase. Se não o fizer, o juiz determinará que 
+o autor as apresente, ficando o réu impedido de impugná-las, conforme o art. 550, § 6º, do CPC. 
+ 
+Ao final da primeira fase, haverá fixação de honorários advocatícios, de acordo com a jurisprudência do STJ. Na ação 
+de exigir contas, os honorários são fixados em ambas as fases do procedimento.  
+ 
+2ª FASE (receber e julgar as contas) (já começa se o AI da 1ª fase não tiver efeito suspensivo) (int via adv REsp 
+1.847.194) 
+ 
+A segunda fase destina-se à apresentação e ao julgamento das contas pelo administrador. Ela poderá iniciar 
+imediatamente se não houver agravo de instrumento contra a decisão da primeira fase ou se o recurso for interposto 
+sem efeito suspensivo. 
+ 
+Nesse caso, o administrador será intimado, por intermédio de seu advogado, para apresentar as contas, conforme o 
+entendimento firmado no REsp nº 1.847.194.  
+ 
+a) Requerido presta as contas (sem docs – 551 e § 1º CPC) – impugnação específica do autor (550, § 3º, CPC) 
+ 
+O réu deverá apresentar as contas de forma adequada, especificando as receitas, as despesas, os investimentos e o 
+saldo apurado. 
+ 
+Art. 551. As contas do réu serão apresentadas na forma adequada, especificando-se as receitas, a aplicação das 
+despesas e os investimentos, se houver. 
+
+ 
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+§ 1º Havendo impugnação específica e fundamentada pelo autor, o juiz estabelecerá prazo razoável para que o réu 
+apresente os documentos justificativos dos lançamentos individualmente impugnados. 
+ 
+O autor deverá impugná-las de maneira fundamentada e específica, indicando expressamente cada lançamento 
+questionado. Havendo impugnação, o juiz fixará prazo razoável para que o réu apresente os respectivos documentos 
+comprobatório 
+ 
+Art. 550, § 3º A impugnação das contas apresentadas pelo réu deverá ser fundamentada e específica, com referência 
+expressa ao lançamento questionado. 
+ 
+b) Requerido não presta as contas – direito do autor (com docs - 551, § 2º, CPC), c/pena de o réu ñ poder 
+impugnar (550, § 5º e 6º) 
+ 
+Se o réu não prestar as contas no prazo de 15 dias, caberá ao autor apresentá-las, também em 15 dias, acompanhadas 
+dos documentos justificativos. 
+ 
+Como consequência da omissão, o réu não poderá impugnar as contas apresentadas pelo autor, sem prejuízo da 
+análise judicial e da eventual realização de perícia. 
+ 
+Art. 551, § 2º As contas do autor, para os fins do art. 550, § 5º , serão apresentadas na forma adequada, já instruídas 
+com os documentos justificativos, especificando-se as receitas, a aplicação das despesas e os investimentos, se houver, 
+bem como o respectivo saldo. 
+ 
+Art. 550, § 5º A decisão que julgar procedente o pedido condenará o réu a prestar as contas no prazo de 15 (quinze) 
+dias, sob pena de não lhe ser lícito impugnar as que o autor apresentar. 
+§ 6º Se o réu apresentar as contas no prazo previsto no § 5º, seguir-se-á o procedimento do § 2º, caso contrário, o 
+autor apresentá-las-á no prazo de 15 (quinze) dias, podendo o juiz determinar a realização de exame pericial, se 
+necessário. 
+ 
+c) Instrução (perícia contábil) (550, § 6º, CPC) 
+ 
+Se necessário para a análise dos lançamentos e a apuração do saldo, o juiz poderá determinar a realização de perícia 
+contábil, conforme o art. 550, § 6º, do CPC. 
+ 
+d) Sentença/sucumbência/apelação. AÇÃO DÚPLICE (art. 552, CPC) 
+
+ 
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+ 
+A segunda fase será encerrada por sentença, contra a qual caberá apelação, com nova fixação de honorários 
+sucumbenciais. 
+ 
+A ação possui natureza dúplice, pois a sentença poderá: 
+1. reconhecer a inexistência de saldo;  
+2. apurar saldo em favor do administrado; ou  
+3. apurar saldo em favor do administrador.  
+ 
+O saldo reconhecido constituirá título executivo judicial, independentemente de reconvenção ou pedido contraposto. 
+Assim, se o administrador tiver empregado recursos próprios na gestão, poderá executar o administrado pelo valor 
+apurado em seu favor. 
+ 
+ 
+2.8. Outras questões 
+ 
+a) Uso da ação de exigir contas para fins de fiscalizar gastos com alimentos (1.583, § 5º, do CC; STJ, Resp. 
+1.814.639, 05.2020 – impossibilidade de repetição de saldo) – Resp. 1.767.456. 
+ 
+Com fundamento no art. 1.583, § 5º, do CC, admite-se a ação de exigir contas para fiscalizar a aplicação da pensão 
+alimentícia administrada pelo genitor responsável pelo incapaz, desde que existam indícios de utilização inadequada 
+dos recursos. 
+ 
+A ação, contudo, não possui finalidade restitutória: ainda que constatada a má aplicação, não será reconhecido crédito 
+em favor do alimentante, pois os valores pertencem ao alimentado. Também não se presta à revisão dos alimentos 
+nem à modificação da guarda, que devem ser discutidas em ações próprias (REsps nº 1.814.639 e 1.767.456). 
+ 
+Art. 1.583, § 5º A guarda unilateral obriga o pai ou a mãe que não a detenha a supervisionar os interesses dos filhos, 
+e, para possibilitar tal supervisão, qualquer dos genitores sempre será parte legítima para solicitar informações e/ou 
+prestação de contas, objetivas ou subjetivas, em assuntos ou situações que direta ou indiretamente afetem a saúde 
+física e psicológica e a educação de seus filhos. (Incluído pela Lei nº 13.058, de 2014) 
+ 
+b) Uso da ação de exigir contas contra condomínio e sociedades personificadas (STJ, Resps 1.046.652-RJ e 
+1.102.688-RS) 
+ 
+
+ 
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+Segundo o STJ, deve-se observar o momento e o procedimento legalmente previstos para a prestação de contas por 
+condomínios e sociedades personificadas (REsps nº 1.046.652/RJ e 1.102.688/RS). 
+ 
+O síndico presta contas anualmente à assembleia de condôminos, assim como o administrador da sociedade o faz 
+perante os sócios. Em regra, não cabe a cada condômino ou sócio exigir contas individualmente e a qualquer momento, 
+pois sua apreciação deve ocorrer de forma colegiada pelo órgão competente. 
+ 
+c) Prescrição (variável conforme natureza da obrigação) (Exs. Art. 25-A da Lei 8.906/94; súmula 477 do STJ, etc.) 
+ 
+O prazo prescricional varia conforme a natureza da relação jurídica que fundamenta o dever de prestar contas. 
+ 
+Exemplo: nos termos do art. 25-A da Lei nº 8.906/1994, a pretensão de exigir contas do advogado prescreve em cinco 
+anos, contados do término do mandato. 
+ 
+De acordo com a Súmula nº 477 do STJ, os prazos decadenciais do art. 26 do CDC não se aplicam à pretensão de 
+prestação de contas destinada a esclarecer a cobrança de taxas, tarifas e encargos bancários. 
+ 
+d) Ação de exigir conta x cobrança (diferença)  
+ 
+Se o titular já conhece o ilícito e o valor devido, a medida adequada é a ação de cobrança. 
+ 
+Se há dúvida sobre a regularidade da administração ou sobre a existência de saldo, a medida adequada é a ação de 
+exigir contas. 

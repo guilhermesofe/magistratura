@@ -1,0 +1,1632 @@
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+DIREITO CONSTITUCIONAL 
+RAFAEL COSTA 
+AULA 14 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+ 
+ 
+Tema: Teoria dos direitos fundamentais  
+ 
+ 
+Sumário 
+1) Aspectos introdutórios; 
+2) Classificações; 
+3) Características; 
+4) Eficácia dos direitos fundamentais; 
+5) Direitos humanos e direitos fundamentais; 
+6) Dimensão subjetiva e dimensão objetiva; 
+7) Conteúdo essencial; 
+8) Restrições aos direitos fundamentais; 
+9) Limites dos limites; 
+10) Postulado da proporcionalidade. 
+11) Justiça de transição 
+12) “Ponto cego legislativo” 
+ 
+ 
+BLOCO 1 
+ 
+Apresentação do Professor 
+ 
+• 
+Promotor de Justiça no Estado de São Paulo. 
+• 
+Professor na Escola Superior do Ministério Público. 
+• 
+Professor Visitante na Universidade da Califórnia-Berkeley (EUA). 
+• 
+Doutor em Direito pela UFMG. 
+• 
+Mestre em Direito pela UFMG. 
+• 
+Graduado em Direito pela Universidade de Wisconsin (EUA) / UFMG. 
+
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+ 
+Apresentação da Disciplina 
+• 
+Aspectos importantes: 
+ 
+1) Tirem as dúvidas. 
+• 
+Errar nas aulas não é problema; não se pode é errar nas provas. 
+ 
+2) Iremos aprofundar! 
+• 
+A aula não será básica, mas aprofundada. 
+• 
+Busca pela excelência! 
+ 
+3) O Direito Constitucional é complexo e sistemático!  
+• 
+Há uma conexão entre as várias normas, o que não ocorre em todos os outros ramos. 
+ 
+Apresentação da Disciplina 
+ 
+4) O material de aula é fruto da fusão de inúmeros livros, artigos e estudos! 
+ 
+5) Alguns conceitos serão lançados e posteriormente explicados. 
+ 
+Instagram: rafael.deoliveiracosta 
+Bibliografia: Direito Constitucional – Coleção ENAM – Editora Método 
+ 
+TEORIA DOS DIREITOS FUNDAMENTAIS 
+1) Aspectos introdutórios; 
+2) Classificações; 
+3) Características; 
+4) Eficácia dos direitos fundamentais; 
+5) Direitos humanos e direitos fundamentais; 
+6) Dimensão subjetiva e dimensão objetiva; 
+7) Conteúdo essencial; 
+8) Restrições aos direitos fundamentais; 
+9) Limites dos limites; 
+10) Postulado da proporcionalidade. 
+ 
+
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+ 
+Teoria geral dos direitos fundamentais 
+ 
+1) Aspectos introdutórios 
+1. Conceito; 
+1.1) Aplicabilidade e eficácia dos direitos fundamentais; 
+1.2) Localização topográfica; 
+1.3) Hierarquia dos tratados. 
+ 
+1) Conceito 
+ 
+1. Conceito de direitos fundamentais: conjunto de direitos estabelecidos por determinada comunidade política 
+organizada com o intuito de garantir a dignidade da pessoa humana. 
+ 
+2. Distinção conceitual:  
+ 
+a) Direitos do Homem (concepção jusnaturalista – que expressa valores não-positivados); 
+ 
+b) Direitos Fundamentais (concepção constitucionalista - valores positivados e previstos na Constituição); 
+ 
+c) Direitos Humanos (concepção internacionalista - valores positivados em tratados e convenções internacionais). 
+ 
+3. Embora a Constituição não elenque os deveres fundamentais, a lacuna é intencional: quando o constituinte enuncia 
+um direito (sujeito ativo), está a prescrever deveres para as outras pessoas (sujeitos passivos). 
+ 
+1.1) Aplicabilidade 
+ 
+1. CRFB/88, Art. 5º, § 1º As normas definidoras dos direitos e garantias fundamentais têm aplicação imediata.  
+ 
+1.1 Como interpretar tal dispositivo se muitos diplomas que consagram direitos fundamentais exigem lei 
+regulamentadora?  
+ 
+Exemplos:  
+ 
+a) CRFB/88, Art. 5º, XXIX -  a lei assegurará aos autores de inventos industriais privilégio temporário para sua 
+utilização, bem como proteção às criações industriais, à propriedade das marcas, aos nomes de empresas e a outros 
+signos distintivos, tendo em vista o interesse social e o desenvolvimento tecnológico e econômico do País;  
+
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+ 
+b) LXXVII -  são gratuitas as ações de habeas corpus e habeas data, e, na forma da lei, os atos necessários ao exercício 
+da cidadania; 
+ 
+E como se deve interpretar o art. 5º, §1º, da Constituição à luz desses dispositivos art. 5º que estabelecem a 
+necessidade de edição de lei para a aplicabilidade plena de determinados direitos fundamentais? 
+ 
+1.2 Há duas vias interpretativas diante dessa aparente contradição: 
+ 
+1ª) O art. 5º, §1º, da Constituição, consagra uma regra, cuja exceção ocorre apenas nos casos em que há previsão 
+expressa em sentido contrário na Carta Magna. Ou seja, as normas de direitos e garantias fundamentais têm 
+aplicabilidade imediata, exceto quando a própria Constituição dispõe em sentido contrário. 
+ 
+2º) De acordo com Ingo Sarlet, o art. 5°, §1°, da Constituição não consagra uma regra, mas um princípio. Assim, as 
+“normas definidoras dos direitos e garantias fundamentais têm aplicação imediata, na maior medida possível, de 
+acordo com as circunstâncias fáticas e jurídicas existentes”. Em outras palavras, as normas sobre direitos fundamentais 
+teriam natureza principiológica. 
+ 
+Será necessário sempre analisar qual é o âmbito de incidência, qual é a intensidade daquele princípio previsto na 
+Constituição em determinadas circunstâncias fáticas, em determinado caso concreto.  
+ 
+2. Atenção! No que tange à eficácia, às normas de direitos fundamentais pode até, eventualmente, ser de eficácia 
+plena, mas, em regra, teremos normas de eficácia contida (ex. liberdade de expressão) ou normas de eficácia limitada 
+(ex. direito à saúde – art. 6°, da Constituição). 
+ 
+1.2) Diretrizes interpretativas dos normas de direitos fundamentais 
+ 
+1. Cláusula da primazia do tratamento mais favorável ou princípio pro persona ou pro homine: as normas de direitos 
+fundamentais devem ser interpretadas de forma mais benéfica aos titulares do respectivo direito. 
+ 
+- 
+Cuida-se de uma metanorma apta a resolver antinomias (ex. se o ordenamento interno veda a prisão por prazo 
+superior a 40 anos e, no âmbito internacional, a vedação é apenas à prisão perpétua, independente do critério 
+hierárquico, vai prevalecer o limite de 40 anos – isso porque essa norma é mais favorável ao titular do direito 
+fundamental). 
+ 
+
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+- 
+ATENÇÃO! A Constituição não prevê expressamente a cláusula da primazia. 
+ 
+- 
+Contudo, no âmbito infraconstitucional, ela está prevista no art. 29, do Pacto de São José. 
+ 
+ARTIGO 29 
+Normas de Interpretação 
+Nenhuma disposição desta Convenção pode ser interpretada no sentido de: 
+a) permitir a qualquer dos Estados-Partes, grupo ou pessoa, suprimir o gozo e exercício dos direitos e liberdades 
+reconhecidos na Convenção ou limitá-los em maior medida do que a nela prevista; 
+b) limitar o gozo e exercício de qualquer direito ou liberdade que possam ser reconhecidos de acordo com as leis de 
+qualquer dos Estados-Partes ou de acordo com outra convenção em que seja parte um dos referidos Estados; 
+c) excluir outros direitos e garantias que são inerentes ao ser humano ou que decorrem da forma democrática 
+representativa de governo; e 
+d) excluir ou limitar o efeito que possam produzir a Declaração Americana dos Direitos e Deveres do Homem e outros 
+atos internacionais da mesma natureza. 
+ 
+2. Cláusula da vedação ao retrocesso ou “efeito cliquet” – sentidos: 
+ 
+Essa cláusula estabelece a vedação a qualquer retrocesso ao nível de garantias já alcançado pelo texto normativo 
+constitucional. Se fala em “efeito cliquet” porque decorre da ideia dos alpinistas que, ao escalarem a montanha, 
+utilizam um cinto que, caso venham a cair, esse cinto acaba travando, fazendo o “cliquet”.  
+ 
+Esse princípio encontra duas concepções distintas: 
+ 
+a) Amplo – abrange toda forma de garantia contra medidas do poder público que tenham por objetivo suprimir ou 
+reduzir a proteção conferida aos direitos fundamentais, sejam eles sociais ou não. Inclui as cláusulas pétreas e a 
+garantia da não retroatividade; 
+ 
+b) Estrito – proíbe apenas as tentativas de involução em relação aos direitos sociais (ex. não é possível reduzir os níveis 
+de tutela já conferidos aos cidadãos no que tange à seguridade social).  
+ 
+Tendências dentro desse corrente estrita para a doutrina: 
+ 
+1) Radical: ela funciona como limite suprapositivo a impedir até mesmo a atuação do constituinte originário; 
+ 
+
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+2) Peremptória: não limita o poder constituinte originário, mas apenas ao poder constituinte derivado e o legislador 
+ordinário; 
+ 
+3) Intermediária (majoritária – Canotilho e Sarlet): a vedação ao retrocesso é princípio constitucional que deve ser 
+ponderado perante outros princípios, devendo ser sempre preservado o “núcleo essencial” do direito fundamental. 
+ 
+Obs. A vedação ao retrocesso não está expressamente prevista na Constituição. 
+ 
+Obs. 2 – STF já acolheu a vedação ao retrocesso na ADI 3104/DF (vedação à imposição de novos requisitos à concessão 
+de aposentadoria). 
+ 
+Ementa 
+EMENTA: CONSTITUCIONAL. PREVIDENCIÁRIO. ART. 2º E EXPRESSÃO '8º' DO ART. 10, AMBOS DA EMENDA 
+CONSTITUCIONAL N. 41/2003. APOSENTADORIA. TEMPUS REGIT ACTUM. REGIME JURÍDICO. DIREITO ADQUIRIDO: 
+NÃO-OCORRÊNCIA. 1. A aposentadoria é direito constitucional que se adquire e se introduz no patrimônio jurídico do 
+interessado no momento de sua formalização pela entidade competente. 2. Em questões previdenciárias, aplicam-se 
+as normas vigentes ao tempo da reunião dos requisitos de passagem para a inatividade. 3. Somente os servidores 
+públicos que preenchiam os requisitos estabelecidos na Emenda Constitucional 20/1998, durante a vigência das normas 
+por ela fixadas, poderiam reclamar a aplicação das normas nela contida, com fundamento no art. 3º da Emenda 
+Constitucional 41/2003. 4. Os servidores públicos, que não tinham completado os requisitos para a aposentadoria 
+quando do advento das novas normas constitucionais, passaram a ser regidos pelo regime previdenciário estatuído na 
+Emenda Constitucional n. 41/2003, posteriormente alterada pela Emenda Constitucional n. 47/2005. 5. Ação Direta de 
+Inconstitucionalidade julgada improcedente. 
+(...) Não me parece lógico, até porque um dos sentidos das cláusulas pétreas é impedir o retrocesso. É garantir o avanço. 
+Esse o significado último de uma cláusula pétrea. A nova Constituição traz uma conquista política, social, econômica e 
+fraternal, de que natureza for, e a petrealidade passa a operar como uma garantia do avanço, então obtido. Uma 
+interdição ao retrocesso.  
+ 
+Obs. 3 O que significa living constitution? Ela é compatível com a vedação ao retrocesso social? 
+ 
+ 
+- Os não-interpretativistas defendem a Living Constitution ou Constituição Viva: a Constituição como verdadeiro 
+organismo vivo, adaptável às mudanças no ambiente que as circunda.  
+ 
+- A Living Constitution é a Constituição em processo de permanente evolução, aceitando mutações constitucionais e 
+evolução por ação da sociedade e dos poderes públicos, independentemente de emendas constitucionais.  
+
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+ 
+ 
+- A ideia de Constituição Viva é plenamente compatível com a vedação ao retrocesso social. 
+ 
+Atenção! “Efeito cliquet” não se confunde com entrincheiramento (entrenchment ou amesquinhamento).  
+ 
+ 
+- Efeito cliquet: impossibilidade de retroceder a um determinado nível de proteção dos direitos fundamentais, através 
+da modificação do texto normativo. 
+ 
+ 
+- Entrincheiramento (entrenchment ou amesquinhamento): restrição de um direito fundamental pode ocorrer sem 
+que seja realizada uma alteração direta no âmbito normativo. Ex. diminuição das verbas destinadas ao ensino básico, 
+com a consequente redução das vagas disponibilizadas na rede pública. 
+ 
+Bloco 2 
+ 
+1.3) Localização topográfica 
+ 
+1. CRFB/88, Art. 5º, § 2º Os direitos e garantias expressos nesta Constituição não excluem outros decorrentes do 
+regime e dos princípios por ela adotados, ou dos tratados internacionais em que a República Federativa do Brasil seja 
+parte. 
+ 
+Esse dispositivo “abraça” a teoria material dos direitos fundamentais.  
+ 
+1.1 Teoria material dos direitos fundamentais: a Constituição, no art. 5° e seguintes (Título II), consagra, de forma 
+sistematizada, os direitos e garantias fundamentais.  
+ 
+1.2 Entretanto, os direitos fundamentais não se restringem aos previstos no Título II e existem, inclusive, fora da 
+Constituição.  
+ 
+- Exemplos: princípio da anterioridade eleitoral (art. 16, da Constituição),  princípio da anterioridade tributária (art. 
+150, CF), inimputabilidade dos menores de 18 anos, Pacto de São José da Costa Rica, entre outros. 
+ 
+É possível a previsão de direitos fundamentais pela legislação infraconstitucional? É possível que um direito 
+fundamental não esteja previsto na Constituição, mas sim em uma lei ordinária, em uma lei complementar? 
+ 
+
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+A essa possibilidade nós conferimos o nome de direitos fundamentais extravagantes, pois não estão previstos na 
+Constituição. Prevalece majoritariamente na doutrina a admissibilidade dessa hipótese. Não é posição unânime.  
+ 
+2. “Fertilização cruzada” (cross-fertilization): uso do Direito Comparado como campo propício à troca de experiências 
+sobre direitos fundamentais entre Tribunais. 
+ 
+O STF vai se valer das construções realizadas pela Suprema Corte dos EUA, pelo Tribunal Constitucional alemão, no 
+que tange a temática dos direitos fundamentais para decidir seus casos.  
+ 
+2.1 Cláusula de complementariedade: É o princípio segundo o qual o rol de direitos humanos reconhecidos pelo direito 
+internacional serve de complemento ao rol de direitos fundamentais no âmbito interno. 
+A partir do art. 5º, §2º, parcela da doutrina passou a sustentar a existência de uma cláusula de complementariedade. 
+Os direitos humanos reconhecidos pelos tratados e convenções internacionais servem de complemento caso nossa 
+Constituição não os preveja na qualidade de direitos fundamentais.  
+ 
+Obs. O Brasil adota a complementariedade condicionada, tendo em vista que a aplicação das normas de direito 
+internacional depende: 
+ 
+a) da conformidade constitucional da norma internacional (princípio da supremacia da Constituição – STF , RHC 
+79.785); 
+ 
+A norma internacional que estabeleça direito humano deve estar em conformidade com nossa Constituição, pois aqui 
+vigora o princípio da supremacia da Constituição. 
+ 
+EMENTA: I. Duplo grau de jurisdição no Direito brasileiro, à luz da Constituição e da Convenção Americana de Direitos 
+Humanos. 1. Para corresponder à eficácia instrumental que lhe costuma ser atribuída, o duplo grau de jurisdição há de 
+ser concebido, à moda clássica, com seus dois caracteres específicos: a possibilidade de um reexame integral da 
+sentença de primeiro grau e que esse reexame seja confiado à órgão diverso do que a proferiu e de hierarquia superior 
+na ordem judiciária. 2. Com esse sentido próprio - sem concessões que o desnaturem - não é possível, sob as sucessivas 
+Constituições da República, erigir o duplo grau em princípio e garantia constitucional, tantas são as previsões, na 
+própria Lei Fundamental, do julgamento de única instância ordinária, já na área cível, já, particularmente, na área 
+penal. 3. A situação não se alterou, com a incorporação ao Direito brasileiro da Convenção Americana de Direitos 
+Humanos (Pacto de São José), na qual, efetivamente, o art. 8º, 2, h, consagrou, como garantia, ao menos na esfera 
+processual penal, o duplo grau de jurisdição, em sua acepção mais própria: o direito de "toda pessoa acusada de delito", 
+durante o processo, "de recorrer da sentença para juiz ou tribunal superior". 4. Prevalência da Constituição, no Direito 
+
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+brasileiro, sobre quaisquer convenções internacionais, incluídas as de proteção aos direitos humanos, que impede, no 
+caso, a pretendida aplicação da norma do Pacto de São José: motivação. II. A Constituição do Brasil e as convenções 
+internacionais de proteção aos direitos humanos: prevalência da Constituição que afasta a aplicabilidade das cláusulas 
+convencionais antinômicas. 1. Quando a questão - no estágio ainda primitivo de centralização e efetividade da ordem 
+jurídica internacional - é de ser resolvida sob a perspectiva do juiz nacional - que, órgão do Estado, deriva da 
+Constituição sua própria autoridade jurisdicional - não pode ele buscar, senão nessa Constituição mesma, o critério da 
+solução de eventuais antinomias entre normas internas e normas internacionais; o que é bastante a firmar a 
+supremacia sobre as últimas da Constituição, ainda quando esta eventualmente atribua aos tratados a prevalência no 
+conflito: mesmo nessa hipótese, a primazia derivará da Constituição e não de uma apriorística força intrínseca da 
+convenção internacional. 2. Assim como não o afirma em relação às leis, a Constituição não precisou dizer-se 
+sobreposta aos tratados: a hierarquia está ínsita em preceitos inequívocos seus, como os que submetem a aprovação 
+e a promulgação das convenções ao processo legislativo ditado pela Constituição e menos exigente que o das emendas 
+a ela e aquele que, em conseqüência, explicitamente admite o controle da constitucionalidade dos tratados (CF, art. 
+102, III, b). 3. Alinhar-se ao consenso em torno da estatura infraconstitucional, na ordem positiva brasileira, dos 
+tratados a ela incorporados, não implica assumir compromisso de logo com o entendimento - majoritário em recente 
+decisão do STF (ADInMC 1.480) - que, mesmo em relação às convenções internacionais de proteção de direitos 
+fundamentais, preserva a jurisprudência que a todos equipara hierarquicamente às leis ordinárias. 4. Em relação ao 
+ordenamento pátrio, de qualquer sorte, para dar a eficácia pretendida à cláusula do Pacto de São José, de garantia do 
+duplo grau de jurisdição, não bastaria sequer lhe conceder o poder de aditar a Constituição, acrescentando-lhe 
+limitação oponível à lei como é a tendência do relator: mais que isso, seria necessário emprestar à norma convencional 
+força ab-rogante da Constituição mesma, quando não dinamitadoras do seu sistema, o que não é de admitir. III. 
+Competência originária dos Tribunais e duplo grau de jurisdição. 1. Toda vez que a Constituição prescreveu para 
+determinada causa a competência originária de um Tribunal, de duas uma: ou também previu recurso ordinário de sua 
+decisão (CF, arts. 102, II, a; 105, II, a e b; 121, § 4º, III, IV e V) ou, não o tendo estabelecido, é que o proibiu. 2. Em tais 
+hipóteses, o recurso ordinário contra decisões de Tribunal, que ela mesma não criou, a Constituição não admite que o 
+institua o direito infraconstitucional, seja lei ordinária seja convenção internacional: é que, afora os casos da Justiça do 
+Trabalho - que não estão em causa - e da Justiça Militar - na qual o STM não se superpõe a outros Tribunais -, assim 
+como as do Supremo Tribunal, com relação a todos os demais Tribunais e Juízos do País, também as competências 
+recursais dos outros Tribunais Superiores - o STJ e o TSE - estão enumeradas taxativamente na Constituição, e só a 
+emenda constitucional poderia ampliar. 3 .À falta de órgãos jurisdicionais ad qua, no sistema constitucional, 
+indispensáveis a viabilizar a aplicação do princípio do duplo grau de jurisdição aos processos de competência originária 
+dos Tribunais, segue-se a incompatibilidade com a Constituição da aplicação no caso da norma internacional de 
+outorga da garantia invocada. 
+ 
+b) do devido processo de internalização (art. 49, inciso I, da Constituição).  
+
+ 
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+ 
+Para que um tratado ou convenção possam produzir efeitos internos é necessário o devido processo de internalização 
+previsto no art. 49, inciso I, da CF: 
+ 
+ Art. 49. É da competência exclusiva do Congresso Nacional: 
+I - resolver definitivamente sobre tratados, acordos ou atos internacionais que acarretem encargos ou compromissos 
+gravosos ao patrimônio nacional; 
+ 
+Inflação de direitos fundamentais: consiste na criação de direitos ordinários, tradicionais, sem o conteúdo essencial, 
+como se fossem direitos fundamentais. O efeito disso é a vulgarização e desvalorização de direitos fundamentais. Se 
+todo e qualquer direito ordinário passa a ser direito fundamental, com conteúdo material fundamental, tudo passa a 
+ser direito fundamental e, ao mesmo tempo, esse direito não recebe um tratamento mais adequado pelo 
+ordenamento jurídico.  
+ 
+1.4) Hierarquia dos tratados  
+ 
+1. Até 2008, a jurisprudência do STF considerava que todo e qualquer tratado internacional seria equivalente à lei 
+ordinária. 
+ 
+2. Com o advento da EC n. 45/04, que acrescentou o parágrafo 3º ao art. 5º, a Constituição passou a preceituar que os 
+tratados e convenções internacionais de direitos humanos (aspecto material) teriam status constitucional, desde que 
+fossem aprovados por 3/5 dos membros do Congresso Nacional em dois turnos de votação (aspecto formal). Vejamos: 
+ 
+- CRFB/88, Art. 5º, § 3º Os tratados e convenções internacionais sobre direitos humanos (requisitos materiais) que 
+forem aprovados, em cada Casa do Congresso Nacional, em dois turnos, por três quintos dos votos (requisitos formais) 
+dos respectivos membros, serão equivalentes às emendas constitucionais.  
+ 
+3. Em 2008, o STF resolveu alterar a sua jurisprudência em relação a tratados e convenções internacionais de direitos 
+humanos que não tivessem sido aprovados pelo no quórum (ex. Pacto de São José da Costa Rica, que foi incorporado 
+ao ordenamento jurídico brasileiro antes da EC 45/2004), passando a serem dotados de supralegalidade.   
+ 
+- STF - RE 466.343/SP (voto Min. Gilmar Mendes): “[...] parece mais consistente a interpretação que atribui a 
+característica de supralegalidade aos tratados e convenções de direitos humanos. Essa tese pugna pelo argumento de 
+que os tratados sobre direitos humanos seriam infraconstitucionais, porém, diante de seu caráter especial em relação 
+aos demais atos normativos internacionais, também seriam dotados de um atributo de supralegalidade.”  
+
+ 
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+ 
+4. A hierarquia normativa atual é a seguinte: 
+ 
+1º) Tratados e Convenções internacionais de direitos humanos, desde que aprovados por 3/5 e em dois turnos de 
+votação – equivalem às emendas constitucionais. 
+ 
+2º) Tratados e Convenções internacionais de direitos humanos não aprovados de acordo com o rito do art. 5º, § 3º – 
+supralegalidade (abaixo da Constituição, mas acima das leis). 
+ 
+3º) Tratados e Convenções internacionais que não sejam de direitos humanos – equiparados às leis ordinárias. 
+ 
+Obs. As normas sobre direitos fundamentais são normas materialmente constitucionais. 
+ 
+Obs. Direito Supraconstitucional (Valério Mazzuoli e Luís Flávio Gomes): normas jurídicas que estão acima da 
+Constituição de um país, exercendo influência e autoridade sobre ela.  
+ 
+ 
+- Essas normas decorrem de um universalismo gerado pela força dos tratados internacionais, convenções, 
+pactos e outros instrumentos legais que possuem uma natureza normativa superior à Constituição nacional.  
+ 
+- O Direito Supraconstitucional baseia-se na ideia de que certos princípios e direitos são universais e devem 
+ser aplicados independentemente das Constituições nacionais. 
+ 
+- Crítica: uso imperialista dos direitos humanos.  
+ 
+Essa expressão “Direito Supraconstitucional” e seus ensinamentos são adotados pelo nosso ordenamento jurídico? 
+Prevalece que não. Pois aqui vigora o princípio da supremacia constitucional, estando a Constituição acima de qualquer 
+outra norma, inclusive de índole internacional.  
+ 
+2) Classificações dos Direitos Fundamentais 
+ 
+Veremos as mais importantes, que mais caem no concurso público.  
+ 
+2.1) Classificação segundo a Constituição (literal) - Título II (arts. 5º ao 17): 
+ 
+a) 
+Direitos individuais (art. 5º). 
+b) 
+Direitos coletivos (os direitos coletivos, embora estejam expressos no art. 5º, estão consagrados, 
+principalmente no art. 6º e seguintes da Constituição). 
+
+ 
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+c) 
+Direitos sociais (art. 6º ao art. 11). 
+d) 
+Direitos de nacionalidade (art. 12). 
+e) 
+Direitos políticos (art. 14 ao art. 17). 
+ 
+Obs. Qual a relevância da classificação feita pelo texto constitucional?  
+ 
+- O art. 60, § 4º, IV, ao tratar das cláusulas pétreas, faz expressa referência aos direitos e garantias individuais, não 
+mencionando expressamente os direitos e garantias fundamentais.  
+ 
+- Portanto, a interpretação literal levaria à conclusão de que apenas os direitos e garantias individuais, elencados no 
+artigo 5°, seriam cláusulas pétreas expressas (1ª Corrente).  
+ 
+- Todavia, parte considerável da doutrina entende que, embora a Constituição se refira apenas aos direitos e garantias 
+individuais, todos os direitos fundamentais seriam cláusulas pétreas (2ª Corrente). 
+ 
+2.1.1 – Crítica à classificação: não percebe a existência de direitos fundamentais consagrados em outras partes da 
+Constituição. Ex: Anterioridade tributária, direitos fundamentais previstos no Pacto de San José, entre outros. 
+ 
+2.2) Classificação funcional - Teoria dos “status” (Georg Jellinek): trata das funções que os direitos fundamentais 
+desempenham nas relações entre os particulares e o Estado. 
+ 
+ 
+I) Status passivo (ou subjectionis) - o indivíduo é detentor de deveres perante o Estado. Há uma relação de 
+sujeição/subordinação ao Estado. Exemplo: alistamento eleitoral e voto; 
+ 
+II) Status negativo - o indivíduo goza de um espaço de liberdade diante da ingerência do poder público. O Estado, 
+portanto, tem um dever de abstenção. Exemplo: o Estado não pode impedir a liberdade de manifestação artística. 
+ 
+III) Status positivo (ou civitatis) - o indivíduo tem o direito de exigir uma atuação positiva do Estado (prestações 
+materiais ou jurídicas). Exemplo: prestação de medicamentos. 
+ 
+IV) Status ativo - o indivíduo possui competências para influenciar a formação da vontade política do Estado, 
+participando como membro da comunidade. Exemplo: direito de votar. 
+ 
+2.3) Classificação estrutural 
+ 
+
+ 
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+A) Teoria Unitária 
+ 
+- Definição: a profunda semelhança entre os direitos fundamentais impede sua classificação em categorias 
+estruturalmente distintas. Ou seja, todos os direitos fundamentais comporiam uma única teoria no que tange a sua 
+estrutura. Para essa teoria não há que se falar em divisão para os direitos fundamentais.  
+ 
+- Defensor: Jairo Schäfer (Obra: Classificação dos direitos fundamentais: do sistema geracional ao sistema unitário). 
+ 
+B) Dualista - os direitos fundamentais podem ser divididos em dois grupos: 
+ 
+- Direitos de defesa (são as liberdades negativas – ex. direitos individuais); e  
+ 
+- Direitos a prestações (são as liberdades positivas – ex. direito à saúde). 
+ 
+- Defensor: Ingo Sarlet (Obra: A eficácia dos direitos fundamentais). 
+ 
+C) Trialista (posição majoritária) - os direitos fundamentais são divididos em três grupos: 
+ 
+1) Direitos de defesa (status negativo) - exigem do Estado uma abstenção (exemplo: liberdade religiosa); 
+ 
+2) Direitos a prestações (status positivo) - exigem do Estado uma atuação positiva (ex. direitos sociais); e  
+ 
+3) Direitos de participação (status ativo) - permitem ao indivíduo participar da vida política do Estado. Trata-se dos 
+direitos de nacionalidade e direitos políticos. 
+ 
+- Defensores: Dimitri Dimoulis e Leonardo Martins (Obra: Teoria geral dos direitos fundamentais).  
+ 
+2.4) Classificação dos deveres fundamentais: 
+ 
+A) Deveres fundamentais conexos ou correlatos: tomam forma a partir dos direitos fundamentais aos quais se 
+encontram atrelados (ex. dever de proteção ao meio ambiente equilibrado decorre do direito ao meio ambiente e o 
+dever de proteção à saúde decorre do direito à saúde do indivíduo). 
+ 
+B) Deveres fundamentais autônomos: não se relacionam à conformação de nenhum direito fundamental (ex. dever de 
+pagar impostos, prestar serviço militar, colaborar na administração eleitoral, votar, dentre outros). 
+
+ 
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+ 
+Bloco 3 
+ 
+3) Características dos direitos fundamentais 
+ 
+3.1) Universalidade 
+ 
+1. Conceito de universalidade: os direitos fundamentais são de titularidade de todo o gênero humano, sem restrições 
+de grupo, sexo, ou classe de pessoas (igual dignidade de todos os seres humanos); 
+ 
+2. Validade universal X uniformidade - dizer que os direitos são direitos universais não significa que eles sejam 
+uniformes em todos os ordenamentos jurídicos (o multiculturalismo e os aspectos intranacionais exigem, muitas vezes, 
+[...] que os direitos fundamentais sejam relativizados. Exemplo: Algumas tribos, no Brasil, admitem que recém-nascidos 
+sejam mortos por causa de deficiência física).  
+ 
+Como se dá a solução desse conflito: universalidade dos direitos humanos e o relativismo cultural? 
+ 
+- Concepção universalista dos direitos humanos X relativismo cultural - até que ponto as vicissitudes culturais de cada 
+País seriam um entrave à afirmação da validade universal dos direitos humanos?  
+ 
+- Majoritária - forte proteção aos direitos humanos e fraco relativismo cultural: o relativismo cultural não pode ser 
+ignorado, mas não pode ser defendido a ponto de legitimar violações a direitos humanos.  
+ 
+Quando estamos diante de direitos humanos e direitos fundamentais devemos dar primazia para seu aspecto universal 
+e, apenas em casos específicos, é que se deve respeitar o relativismo cultural de determinada região ou povo. 
+ 
+3. Titularidade: a universalidade não significa que todo e qualquer indivíduo poderá usufruir de todo e qualquer direito 
+fundamental. Existem alguns direitos fundamentais cuja titularidade depende de requisitos ou de determinadas 
+condições. Ex. nacionalidade – art. 12, da Constituição. Nem todos serão considerados brasileiros natos.  
+ 
+3.1 – Titulares dos direitos fundamentais (hoje prevalece uma corrente ampliativa): 
+ 
+1) Brasileiros, natos e naturalizados; 
+ 
+ 
+ 
+
+ 
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+2) Estrangeiros residentes no Brasil - Art. 5º Todos são iguais perante a lei, sem distinção de qualquer natureza, 
+garantindo-se aos brasileiros e aos estrangeiros residentes no País a inviolabilidade [...]; 
+ 
+3) Estrangeiros não residentes (STF, HC 94.016); 
+ 
+HC 94.016: 
+ 
+Ementa 
+E M E N T A: "HABEAS CORPUS" - SÚMULA 691/STF - INAPLICABILIDADE AO CASO - OCORRÊNCIA DE SITUAÇÃO 
+EXCEPCIONAL QUE AFASTA A RESTRIÇÃO SUMULAR - ESTRANGEIRO NÃO DOMICILIADO NO BRASIL - IRRELEVÂNCIA - 
+CONDIÇÃO JURÍDICA QUE NÃO O DESQUALIFICA COMO SUJEITO DE DIREITOS E TITULAR DE GARANTIAS 
+CONSTITUCIONAIS E LEGAIS - PLENITUDE DE ACESSO, EM CONSEQÜÊNCIA, AOS INSTRUMENTOS PROCESSUAIS DE 
+TUTELA DA LIBERDADE - NECESSIDADE DE RESPEITO, PELO PODER PÚBLICO, ÀS PRERROGATIVAS JURÍDICAS QUE 
+COMPÕEM O PRÓPRIO ESTATUTO CONSTITUCIONAL DO DIREITO DE DEFESA - A GARANTIA CONSTITUCIONAL DO "DUE 
+PROCESS OF LAW" COMO EXPRESSIVA LIMITAÇÃO À ATIVIDADE PERSECUTÓRIA DO ESTADO (INVESTIGAÇÃO PENAL E 
+PROCESSO PENAL) - O CONTEÚDO MATERIAL DA CLÁUSULA DE GARANTIA DO "DUE PROCESS" - INTERROGATÓRIO 
+JUDICIAL - NATUREZA JURÍDICA - MEIO DE DEFESA DO ACUSADO - POSSIBILIDADE DE QUALQUER DOS LITISCONSORTES 
+PENAIS PASSIVOS FORMULAR REPERGUNTAS AOS DEMAIS CO-RÉUS, NOTADAMENTE SE AS DEFESAS DE TAIS 
+ACUSADOS SE MOSTRAREM COLIDENTES - PRERROGATIVA JURÍDICA CUJA LEGITIMAÇÃO DECORRE DO POSTULADO 
+CONSTITUCIONAL DA AMPLA DEFESA - PRECEDENTE DO SUPREMO TRIBUNAL FEDERAL (PLENO) - MAGISTÉRIO DA 
+DOUTRINA - CONSTRANGIMENTO ILEGAL CARACTERIZADO - "HABEAS CORPUS" CONCEDIDO "EX OFFICIO", COM 
+EXTENSÃO DE SEUS EFEITOS AOS CO-RÉUS. DENEGAÇÃO DE MEDIDA LIMINAR - SÚMULA 691/STF - SITUAÇÕES 
+EXCEPCIONAIS QUE AFASTAM A RESTRIÇÃO SUMULAR. - A jurisprudência do Supremo Tribunal Federal tem admitido o 
+afastamento, "hic et nunc", da Súmula 691/STF, em hipóteses nas quais a decisão questionada divirja da jurisprudência 
+predominante nesta Corte ou, então, veicule situações configuradoras de abuso de poder ou de manifesta ilegalidade. 
+Precedentes. Hipótese ocorrente na espécie. O SÚDITO ESTRANGEIRO, MESMO AQUELE SEM DOMICÍLIO NO BRASIL, 
+TEM DIREITO A TODAS AS PRERROGATIVAS BÁSICAS QUE LHE ASSEGUREM A PRESERVAÇÃO DO "STATUS LIBERTATIS" 
+E A OBSERVÂNCIA, PELO PODER PÚBLICO, DA CLÁUSULA CONSTITUCIONAL DO "DUE PROCESS". - O súdito estrangeiro, 
+mesmo o não domiciliado no Brasil, tem plena legitimidade para impetrar o remédio constitucional do "habeas corpus", 
+em ordem a tornar efetivo, nas hipóteses de persecução penal, o direito subjetivo, de que também é titular, à 
+observância e ao integral respeito, por parte do Estado, das prerrogativas que compõem e dão significado à cláusula 
+do devido processo legal. - A condição jurídica de não-nacional do Brasil e a circunstância de o réu estrangeiro não 
+possuir domicílio em nosso país não legitimam a adoção, contra tal acusado, de qualquer tratamento arbitrário ou 
+discriminatório. Precedentes. - Impõe-se, ao Judiciário, o dever de assegurar, mesmo ao réu estrangeiro sem domicílio 
+no Brasil, os direitos básicos que resultam do postulado do devido processo legal, notadamente as prerrogativas 
+
+ 
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+inerentes à garantia da ampla defesa, à garantia do contraditório, à igualdade entre as partes perante o juiz natural e 
+à garantia de imparcialidade do magistrado processante. A ESSENCIALIDADE DO POSTULADO DO DEVIDO PROCESSO 
+LEGAL, QUE SE QUALIFICA COMO REQUISITO LEGITIMADOR DA PRÓPRIA "PERSECUTIO CRIMINIS". - O exame da 
+cláusula referente ao "due process of law" permite nela identificar alguns elementos essenciais à sua configuração 
+como expressiva garantia de ordem constitucional, destacando-se, dentre eles, por sua inquestionável importância, as 
+seguintes prerrogativas: (a) direito ao processo (garantia de acesso ao Poder Judiciário); (b) direito à citação e ao 
+conhecimento prévio do teor da acusação; (c) direito a um julgamento público e célere, sem dilações indevidas; (d) 
+direito ao contraditório e à plenitude de defesa (direito à autodefesa e à defesa técnica); (e) direito de não ser 
+processado e julgado com base em leis "ex post facto"; (f) direito à igualdade entre as partes; (g) direito de não ser 
+processado com fundamento em provas revestidas de ilicitude; (h) direito ao benefício da gratuidade; (i) direito à 
+observância do princípio do juiz natural; (j) direito ao silêncio (privilégio contra a auto-incriminação); (l) direito à prova; 
+e (m) direito de presença e de "participação ativa" nos atos de interrogatório judicial dos demais litisconsortes penais 
+passivos, quando existentes. - O direito do réu à observância, pelo Estado, da garantia pertinente ao "due process of 
+law", além de traduzir expressão concreta do direito de defesa, também encontra suporte legitimador em convenções 
+internacionais que proclamam a essencialidade dessa franquia processual, que compõe o próprio estatuto 
+constitucional do direito de defesa, enquanto complexo de princípios e de normas que amparam qualquer acusado em 
+sede de persecução criminal, mesmo que se trate de réu estrangeiro, sem domicílio em território brasileiro, aqui 
+processado por suposta prática de delitos a ele atribuídos. O INTERROGATÓRIO JUDICIAL COMO MEIO DE DEFESA DO 
+RÉU. - Em sede de persecução penal, o interrogatório judicial - notadamente após o advento da Lei nº 10.792/2003 - 
+qualifica-se como ato de defesa do réu, que, além de não ser obrigado a responder a qualquer indagação feita pelo 
+magistrado processante, também não pode sofrer qualquer restrição em sua esfera jurídica em virtude do exercício, 
+sempre legítimo, dessa especial prerrogativa. Doutrina. Precedentes. POSSIBILIDADE JURÍDICA DE UM DOS 
+LITISCONSORTES PENAIS PASSIVOS, INVOCANDO A GARANTIA DO "DUE PROCESS OF LAW", VER ASSEGURADO O SEU 
+DIREITO DE FORMULAR REPERGUNTAS AOS CO-RÉUS, QUANDO DO RESPECTIVO INTERROGATÓRIO JUDICIAL. - Assiste, 
+a cada um dos litisconsortes penais passivos, o direito - fundado em cláusulas constitucionais (CF, art. 5º, incisos LIV e 
+LV) - de formular reperguntas aos demais co-réus, que, no entanto, não estão obrigados a respondê-las, em face da 
+prerrogativa contra a auto-incriminação, de que também são titulares. O desrespeito a essa franquia individual do réu, 
+resultante da arbitrária recusa em lhe permitir a formulação de reperguntas, qualifica-se como causa geradora de 
+nulidade processual absoluta, por implicar grave transgressão ao estatuto constitucional do direito de defesa. Doutrina. 
+Precedente do STF. 
+ 
+4) Pessoas jurídicas (Que fazem jus a direitos a indenização por danos morais, direito à imagem, direito de propriedade, 
+por exemplo).  
+ 
+Os animais podem ser tidos como titulares dos direitos fundamentais do nosso ordenamento?  
+
+ 
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+ 
+Sobre o tema temos 2 posições: 
+ 
+I- Posição que prevalece: os animais não são titulares dos direitos fundamentais, pois a tutela dos animais deve ser 
+realizada com base na atribuição de deveres à pessoa e ao estado. Visão voltada ao antropocentrismo.  
+ 
+II- Os animais são titulares de direitos fundamentais, de modo que podem assumir a condição de sujeitos de direitos.  
+ 
+III- Embora os animais não sejam sujeitos de direitos, devem ser adotadas medidas que resguardem o seu bem-estar. 
+Posição minoritária, menos expressiva. (Animal Welfare – bem-estar dos animais) 
+ 
+Obs2: A Constituição do Equador de 2008 admite direitos que sejam de titularidade da natureza (pacha mama). É uma 
+concepção que sustenta que a natureza pode ser titular de direitos fundamentais. Nosso ordenamento jurídico ainda 
+não admite essa posição.  
+ 
+3.2) Historicidade 
+ 
+1. Surgimento => evolução => extinção(?) - os direitos fundamentais são históricos, ou seja, eles surgem, modificam-
+se e podem até ser extintos.  
+ 
+- Exemplo: o direito ao meio-ambiente ganha força após a Revolução Industrial e, com a evolução tecnológica, pode 
+ser que não haja mais risco, deixando de ser considerado direito fundamental. 
+ 
+Obs. A historicidade possui um viés positivista, ou seja, é incompatível com a fundamentação jusnaturalista dos direitos 
+fundamentais, que entende que os direitos naturais são eternos, universais e imutáveis. 
+ 
+Obs. 2 Historicidade “expansiva”: a caminhada histórica é sempre no sentido de reconhecer novos direitos e ampliar 
+a proteção à pessoa, não se admitindo suprimir direitos já reconhecidos na ordem jurídica, pois isso configuraria um 
+retrocesso. 
+ 
+3.3) Inalienabilidade, imprescritibilidade, indisponibilidade e irrenunciabilidade  
+ 
+1. Ausência de conteúdo econômico-patrimonial - os direitos fundamentais são considerados inalienáveis (a 
+titularidade não pode ser transferida), imprescritíveis, indisponíveis (o titular não pode fazer o que ele quiser com seu 
+
+ 
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+direito) e irrenunciáveis (a pessoa não pode abrir mão do direito de forma absoluta e permanente) por terem 
+fundamento na dignidade da pessoa humana. 
+ 
+1.1 Fundamento (De onde se retira essas características?): DUDH/1948: Considerando que o reconhecimento da 
+dignidade inerente a todos os membros da família humana e dos seus direitos iguais e inalienáveis constitui o 
+fundamento da liberdade, da justiça e da paz no mundo (...). 
+ 
+2. Imprescritibilidade: os direitos fundamentais não se extinguem pela simples inércia de seu titular (ex. escravo desde 
+o nascimento não perde o seu direito à liberdade). 
+ 
+2.1 Pretensão reparatória de lesão ao direito fundamental: prescritível (ex. prescrição do pedido de indenização por 
+danos decorrentes de atos de exceção praticados durante o regime militar – STF AOE 27/DF). A pretensão reparatória 
+se submete a prescrição.  
+ 
+AOE 27 STF: https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=AC&docID=628296 
+ 
+3. Irrenunciabilidade - Em regra, os direitos fundamentais são irrenunciáveis. Não pode haver renúncia genérica, 
+abstrata a direito fundamental. Porém, diante de um caso concreto tem-se admitido a renúncia excepcional e 
+temporária a direito fundamental. Ex: Big Brother – renunciam, ainda que parcialmente, a sua privacidade; 
+ 
+3. Renúncia da titularidade x Renúncia do exercício (“prima facie”);  
+ 
+- A renúncia à titularidade de direito fundamental não é admitida pelo ordenamento jurídico. Ninguém pode renunciar 
+a ser titular de um direito fundamental de forma total, perpétua e irreversível. Exemplo: o indivíduo não pode dizer 
+que abrirá mão do seu direito de propriedade. 
+ 
+- A renúncia ao exercício do direito pode ocorrer em alguns casos específicos (ex. renúncia ao direito de interpor um 
+recurso). 
+ 
+3.1 Pressupostos para a ocorrência da renúncia parcial: 
+ 
+I) Vontade livre e autodeterminada; 
+ 
+II) Espécie de direito fundamental envolvido (ex. não é possível renunciar ao direito à vida). 
+ 
+
+ 
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+- Exemplos de direitos fundamentais que admitem renúncia: 
+ 
+a) CC, Art. 1.275. Além das causas consideradas neste Código, perde-se a propriedade: [...] II - pela renúncia;  
+ 
+b) CRFB/88, Art. 12, § 4º - Será declarada a perda da nacionalidade do brasileiro que: [...] II - adquirir outra 
+nacionalidade. 
+ 
+3.4) Relatividade (ou limitabilidade) 
+ 
+1. Segundo o STF, não existem direitos absolutos, pois todos encontram limites em direitos de terceiros ou em 
+interesses da coletividade (ex. o direito à vida foi relativizado na ADPF 54 – aborto de fetos anencefálicos). 
+ 
+1.1 Exceções à relatividade (Bobbio) – ou seja, são direitos absolutos: 
+ 
+- Direito a não ser escravizado; 
+- Direito a não ser torturado. 
+ 
+3.5) Complementariedade 
+ 
+1. Os direitos fundamentais não podem ser lidos isoladamente, mas demandam um esforço de conjugação em um só 
+sistema de direitos, lógica e coerentemente integrados. 
+ 
+4) Eficácia dos direitos fundamentais 
+ 
+4.1) Espécies: 
+ 
+- Eficácia vertical (ou de subordinação) – proteção dos indivíduos contra o poder do Estado; 
+ 
+Se dá em uma relação de subordinação entre o indivíduo e o estado. 
+ 
+- Eficácia vertical ascendente: de baixo para cima, invocada de um particular em face do estado. Ex: particular 
+querendo exercer seu direito à privacidade em face do estado.  
+ 
+- Eficácia vertical descendente: invocada de cima para baixo. Invocada pelo estado em face do indivíduo. Ex: direito 
+de propriedade da própria fazenda pública. 
+
+ 
+ 
+ 
+20 
+www.g7juridico.com.br 
+ 
+ 
+- Eficácia vertical com repercussão lateral: refere-se à eficácia em relação aos particulares decorrente da incidência 
+do direito fundamental à tutela jurisdicional. Ao fornecer a tutela jurisdicional, protegendo o direito amparado pelo 
+legislador, a atuação do juiz repercute na situação dos particulares, viabilizando o direito fundamental pretendido, o 
+que faz com que o direito à tutela jurisdicional tenha repercussão lateral sobre os particulares. 
+ 
+Seria o estado juiz resguardando direitos fundamentais entre particulares. 
+ 
+- Eficácia diagonal - aplicação dos direitos fundamentais a relações entre particulares nas quais há um desequilíbrio 
+fático (ex. entre patrões e empregados; conveniado e plano de saúde); 
+ 
+- Eficácia horizontal (externa, em relação a terceiros ou privada) – proteção dos interesses de particulares, situados 
+em um mesmo plano (ex. contraditório e ampla defesa). 
+ 
+Bloco 4 
+ 
+Essa teoria se subdivide em 4 subteorias: 
+ 
+4.2) Teorias sobre a Eficácia Horizontal dos Direitos Fundamentais: 
+4.2.1) Teoria da ineficácia horizontal; 
+4.2.2) Teoria da eficácia horizontal indireta; 
+4.2.3) Teoria da eficácia horizontal direta; 
+4.2.4) Teoria integradora. 
+ 
+4.2.1) Teoria da ineficácia horizontal 
+ 
+1. Surgiu nos EUA - não admite a aplicação (em regra) dos direitos fundamentais às relações entre particulares. 
+ 
+2. Fundamentos: 
+ 
+ 
+I) liberalismo (o Estado deve respeitar o espaço de liberdade dos indivíduos);  
+ 
+II) autonomia privada. 
+ 
+3. Exceção - doutrina da “state action” (admite a eficácia horizontal):  
+ 
+
+ 
+ 
+ 
+21 
+www.g7juridico.com.br 
+ 
+I) pressuposto - a violação a um direito fundamental só pode ocorrer por meio de uma ação estatal;  
+ 
+II) artifício - equiparação de determinados atos privados a atos estatais. 
+ 
+ 
+ 
+- Ex. “Company Town” - empresa norte-americana em que os funcionários viviam com suas famílias e proibiu 
+as testemunhas de Jeová de pregarem em seus horários de descanso. A Suprema Corte entendeu que a empresa pode 
+ser equiparada a “uma cidade” e os atos do proprietário e dos diretores se equiparam a um ato estatal, de modo que 
+não é possível impedir a liberdade religiosa dos funcionários. 
+ 
+4.2.2) Teoria da eficácia horizontal indireta 
+ 
+1. Fundamento: é possível a aplicação dos direitos fundamentais às relações entre particulares, mas apenas de modo 
+indireto, ou seja, com a intermediação do legislador (edição de lei). 
+ 
+2. Surgimento: Alemanha => Estudos de Günter Dürig. 
+ 
+3. Críticas à aplicação indireta: 
+ 
+ 
+I) Ameaça à autonomia privada; 
+ 
+II) Incompatível com os princípios democrático, da separação dos poderes e da segurança jurídica. 
+ 
+4.2.3) Teoria da eficácia horizontal direta (Direkte Drittwirkung) 
+ 
+1. Principal expoente: Hans Carl Nipperdey. 
+ 
+2. Prevalece em Portugal, Espanha, Itália e Brasil (STF) (TJ/AM 2013). 
+ 
+3. Fundamento - autonomia da vontade: os direitos fundamentais podem ser aplicados diretamente às relações entre 
+particulares sem a intermediação do legislador, embora tal aplicação não ocorra com a mesma intensidade que ocorre 
+nas relações entre o Estado e o particular, tendo em vista que deve ser respeitada a autonomia da vontade.  
+ 
+3.1 Em outras palavras, deve-se fazer uma ponderação entre o direito fundamental e a autonomia da vontade.  
+ 
+- Ex. embora a isonomia deva sempre ser respeitada pelo Estado (ex. licitações), pode ser relativizada nas relações 
+entre particulares (ex. a empresa pode contratar com determinada pessoa que tenha preferência). 
+
+ 
+ 
+ 
+22 
+www.g7juridico.com.br 
+ 
+ 
+O STF tem adotado a teoria da eficácia horizontal direta: 
+ 
+- STF - RE 158.215/RS: “COOPERATIVA - EXCLUSÃO DE ASSOCIADO - CARÁTER PUNITIVO - DEVIDO PROCESSO LEGAL. 
+Na hipótese de exclusão de associado decorrente de conduta contrária aos estatutos, impõe-se a observância ao 
+devido processo legal, viabilizado o exercício amplo da defesa. Simples desafio do associado à assembléia geral, no 
+que toca à exclusão, não é de molde a atrair adoção de processo sumário. Observância obrigatória do próprio estatuto 
+da cooperativa.” 
+ 
+- STF - RE 201.819/RJ: “[...] A autonomia privada, que encontra claras limitações de ordem jurídica, não pode ser 
+exercida em detrimento ou com desrespeito aos direitos e garantias de terceiros, especialmente aqueles positivados 
+em sede constitucional, pois a autonomia da vontade não confere aos particulares, no domínio de sua incidência e 
+atuação, o poder de transgredir ou de ignorar as restrições postas e definidas pela própria Constituição, cuja eficácia 
+e força normativa também se impõem, aos particulares, no âmbito de suas relações privadas, em tema de liberdades 
+fundamentais.” (DPE/SC 2017) 
+ 
+- STF - RE 161.243/DF: “[...] Ao recorrente, por não ser francês, não obstante trabalhar para a empresa francesa, no 
+Brasil, não foi aplicado o Estatuto do Pessoal da Empresa, que concede vantagens aos empregados, cuja aplicabilidade 
+seria restrita ao empregado de nacionalidade francesa. Ofensa ao princípio da igualdade: C.F., 1967, art. 153, § 1º; 
+C.F., 1988, art. 5º, caput).”  
+ 
+- Síntese - a Air France reconheceu direitos distintos para seus funcionários que eram franceses e aqueles que tinham 
+outras nacionalidades. O STF entendeu que essa distinção ofende o princípio da igualdade.  
+ 
+4.2.4) Teoria integradora 
+ 
+1. Fundamento: integra a teoria da eficácia horizontal indireta com a teoria da eficácia horizontal direta. Propõe uma 
+fusão entre elas. 
+ 
+2. Expoentes: Robert Alexy e Ernst-Wolfgang Böckenförde; 
+ 
+3. A regra é a aplicação indireta (edição de lei) dos direitos fundamentais. A aplicação direta somente pode ocorrer em 
+hipóteses excepcionais. 
+ 
+4.2.5) Síntese sobre a eficácia dos direitos fundamentais 
+
+ 
+ 
+ 
+23 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+5) Dignidade da pessoa humana e direitos fundamentais 
+ 
+5.1) Natureza da dignidade da pessoa humana – correntes: 
+ 
+ 
+a) Valor constitucional supremo (núcleo axiológico da constituição).  
+ 
+ 
+b) Qualidade intrínseca a todo ser humano (Ingo Sarlet). 
+ 
+A dignidade da pessoa humana é a base de todo o sistema constitucional de direitos fundamentais. 
+ 
+5.2) Sistema de direitos fundamentais - Os direitos fundamentais podem ser considerados como um sistema? Sim, 
+porque todos os direitos fundamentais têm o mesmo núcleo comum: a dignidade da pessoa humana. 
+ 
+5.3) Derivações de 1º e 2º graus: nem todo direito fundamental tem a mesma ligação com a dignidade da pessoa 
+humana. Existem direitos fundamentais que são considerados derivações de 1º grau pois estão muito próximos da 
+dignidade da pessoa humana (exemplos: vida, liberdade e igualdade) e existem outros direitos que são considerados 
+derivações de 2º grau (exemplo: o 13º salário constitui direito social indiretamente ligado à dignidade). 
+ 
+5.4) “Protoprincípio”: a dignidade da pessoa humana serve de fundamento aos outros princípios que consagram os 
+direitos fundamentais. 
+
+ 
+ 
+ 
+24 
+www.g7juridico.com.br 
+ 
+ 
+5.5) A consagração da dignidade da pessoa humana na Constituição impõe a observância de três deveres distintos:  
+ 
+I) Dever de respeito (caráter negativo): impõe aos poderes públicos e aos particulares um dever de abstenção/não 
+agir, ou seja, um dever de não adotar condutas violadoras aos seres humanos;  
+ 
+- Quando será violado o dever de respeito? Em duas hipóteses: 
+ 
+1) “Fórmula do objeto” (Kant) - a dignidade da pessoa humana é violada todas as vezes em que o ser humano é tratado 
+como um objeto e, não, como um fim em si mesmo; 
+ 
+2) “Expressão do desprezo” (Tribunal Constitucional Federal da Alemanha) - é necessário que o tratamento como meio 
+seja fruto de uma expressão de desprezo por aquele ser humano. Ex: Arremesso de anões. O tribunal entendeu que 
+violava a dignidade humana, mas muitos anões queriam continuar com os eventos porque ganhavam a vida por meio 
+deles. A Suprema Corte da França entendeu que essa situação viola o dever de respeito e não admitiu mais. 
+ 
+ 
+
+ 
+ 
+ 
+25 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+II) Dever de proteção: 
+ 
+ 
+- Imposto aos poderes públicos e, secundariamente, aos particulares: 
+ 
+ 
+ 
+ 
+a) O Poder Constituinte deve resguardar os direitos individuais decorrentes da dignidade; 
+ 
+b) O Poder Judiciário deve adotar a dignidade como “vetor interpretativo”. 
+ 
+ 
+III) Dever de promoção: 
+
+ 
+ 
+ 
+26 
+www.g7juridico.com.br 
+ 
+ 
+ 
+- O Estado deve adotar medidas voltadas à promoção de condições dignas de existência, sobretudo através da 
+consagração de direitos sociais e de políticas públicas. 
+ 
+- “Teoria do Mínimo Existencial”: existe um conjunto de bens e utilidades indispensáveis a uma vida humana digna.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+- Conteúdo do mínimo existencial (Ana Paula de Barcellos): é integrado por: direito à saúde, direito à educação básica, 
+proteção aos desamparados e acesso à justiça. 
+ 
+5.6 Parâmetros que norteiam decisões sobre políticas públicas relacionadas a direitos fundamentais:  
+ 
+O STF, no recente tema 698 (RE 684.612), fixou os seguintes parâmetros: 
+ 
+1. A intervenção do Poder Judiciário em políticas públicas voltadas à realização de direitos fundamentais, em caso de 
+ausência ou deficiência grave do serviço, não viola o princípio da separação dos poderes.  
+ 
+ 
+2. A decisão judicial, como regra, em lugar de determinar medidas pontuais, deve apontar as finalidades a serem 
+alcançadas e determinar à Administração Pública que apresente um plano e/ou os meios adequados para alcançar o 
+resultado.  
+ 
+Aqui o STF se vale da lógica das medidas estruturais e de processos estruturais para que tenhamos a implementação 
+dessas políticas públicas.  
+ 
+ 
+3. No caso de serviços de saúde, o déficit de profissionais pode ser suprido por concurso público ou, por exemplo, pelo 
+remanejamento de recursos humanos e pela contratação de organizações sociais (OS) e organizações da sociedade 
+civil de interesse público (OSCIP) (discussão no âmbito da improbidade) (STF. Plenário. RE 684.612/RJ, Rel. Min. Ricardo 
+Lewandowski, relator do acórdão Min. Roberto Barroso, julgado em 01/7/2023 (Repercussão Geral – Tema 698) (Info 
+1101) 
+ 
+Bloco 5 
+ 
+6) Dimensões dos Direitos Fundamentais 
+ 
+6.1) Dimensão subjetiva – direitos fundamentais sob a perspectiva do indivíduo titular do direito fundamental (ex. o 
+indivíduo possui o direito à vida, à liberdade religiosa, à manifestação do pensamento, dentre outros). 
+
+ 
+ 
+ 
+27 
+www.g7juridico.com.br 
+ 
+ 
+- O direito fundamental outorga ao seu titular a possibilidade jurídica de impor interesses pessoais em face de órgãos 
+estatais. 
+ 
+6.2) Dimensão objetiva (MP/PR 2016) - direitos fundamentais sob a perspectiva da comunidade/coletividade (ex. a 
+vida como relevante para toda a coletividade, não apenas pela ótica do indivíduo).  
+ 
+ 
+- O direito fundamental forma a base do ordenamento jurídico em um Estado Democrático de Direito. 
+ 
+ 
+6.2.1 - Dimensão objetiva => aplicações: 
+ 
+ 
+ 
+ 
+I) Atuação dos direitos fundamentais como normas de competência negativa: o Estado não tem competência para 
+intervir na esfera de liberdade conferida ao indivíduo; 
+ 
+ 
+ 
+ 
+II) Atuação dos direitos fundamentais enquanto pautas interpretativas - impõe que a legislação infraconstitucional 
+seja interpretada à luz dos direitos fundamentais. Exemplo: - STF - ADPF 187/DF: “AS PLURISSIGNIFICAÇÕES DO ART. 
+287 DO CÓDIGO PENAL 
+ 
+(Apologia de crime ou criminoso): NECESSIDADE DE INTERPRETAR ESSE PRECEITO LEGAL EM HARMONIA COM AS 
+LIBERDADES FUNDAMENTAIS DE REUNIÃO, DE EXPRESSÃO E DE PETIÇÃO - LEGITIMIDADE DA UTILIZAÇÃO DA 
+TÉCNICA DA INTERPRETAÇÃO CONFORME À CONSTITUIÇÃO NOS CASOS EM QUE O ATO ESTATAL TENHA CONTEÚDO 
+POLISSÊMICO - ARGUIÇÃO DE DESCUMPRIMENTO DE PRECEITO FUNDAMENTAL JULGADA PROCEDENTE.” 
+ 
+O caso dizia respeito à seguinte situação: as passeatas a favor da legalização da maconha (“marcha da maconha”) 
+poderiam caracterizar a responsabilidade criminal de todos aqueles que participavam dela com base no art. 287 do CP 
+(apologia ao crime)?  
+ 
+Para o STF, NÃO.   
+ 
+III) Os direitos fundamentais impõem o dever de proteção e promoção de posições jurídicas fundamentais contra 
+possíveis violações por terceiros – Ex. Na ADI 3510/DF, em que se discutia a constitucionalidade da pesquisa com 
+células-tronco-embrionárias, o Min. Lewandowski defendeu que o direito à vida está consagrado na CF/1988 e, 
+portanto, a proteção independe de o feto ou de o embrião serem titulares de direitos (dimensão objetiva do direito 
+fundamental). 
+ 
+
+ 
+ 
+ 
+28 
+www.g7juridico.com.br 
+ 
+- STF - ADI 3.510/DF (voto Min. Lewandowski): “[...] penso que a discussão travada nestes autos não deve limitar-se 
+a saber se os embriões merecem ou não ser tratados de forma condigna, ou se possuem ou não direitos subjetivos na 
+fase pré-implantacional, ou, ainda, se são ou não dotados de vida antes de sua introdução em um útero humano. Creio 
+que o debate deve centrar-se no direito à vida entrevisto como um bem coletivo, pertencente à sociedade ou mesmo 
+à humanidade como um todo, sobretudo tendo em conta os riscos potenciais que decorrem da manipulação do código 
+genético humano.” 
+ 
+7) Conteúdo essencial 
+ 
+A ideia é evitar que o poder judiciário, ao aplicar as leis, e o poder legislativo, ao legislar, venham a violar esse conteúdo 
+essencial dos direitos fundamentais, ou seja, desfigurem o direito fundamental. 
+ 
+7.1) Objetivo da determinação do conteúdo essencial de um direito: evitar que o Poder Legislativo e o Poder 
+Judiciário, ao regulamentarem um direito fundamental ou interpretarem a Constituição, desconfigurem o direito 
+fundamental. 
+ 
+7.2) Formas de determinação do conteúdo essencial:  
+ 
+7.2.1) Teoria absoluta; 
+7.2.2) Teoria relativa. 
+ 
+7.2.1) Teoria absoluta 
+ 
+a) 
+ Divide o conteúdo dos direitos fundamentais em duas partes: 
+ 
+ 
+1 – Conteúdo essencial: “núcleo duro” do direito fundamental. É definido de modo absoluto (ou seja, intransponível, 
+não podendo sofrer intervenção legislativa);  
+ 
+ 
+2 - Periferia: parte passível de intervenção legislativa. 
+ 
+b) Crítica: o juiz decide o que faz e o que não faz parte do núcleo duro, mas não justifica a sua escolha. 
+ 
+O STF já adotou essa teoria: 
+ 
+
+ 
+ 
+ 
+29 
+www.g7juridico.com.br 
+ 
+- Exemplo de adoção da teoria absoluta (caso do exercício da profissão de jornalista): STF - ADPF 130 (voto Min. 
+Ayres Britto): “A uma atividade que já era ‘livre’ (incisos IV e IX do art. 5º), a Constituição Federal acrescentou o 
+qualificativo de ‘plena’ (§ 1º do art. 220). Liberdade plena que, repelente de qualquer censura prévia, diz respeito à 
+essência mesma do jornalismo (o chamado ‘núcleo duro’ da atividade), assim entendidas as coordenadas de tempo e 
+de conteúdo da manifestação do pensamento, da informação e da criação lato sensu, sem o que não se tem o 
+desembaraçado trânsito das ideias e opiniões, tanto quanto da informação e da criação. Interdição à lei quanto às 
+matérias nuclearmente de imprensa (núcleo duro), retratadas no tempo de início e de duração do concreto exercício 
+da liberdade, assim como de sua extensão ou tamanho do seu conteúdo. As matérias reflexamente de imprensa 
+(periferia), suscetíveis, portanto, de conformação legislativa, são as indicadas pela própria Constituição, tais como: 
+direitos de resposta e de indenização, proporcionais ao agravo; proteção do sigilo da fonte ("quando necessário ao 
+exercício profissional"); responsabilidade penal por calúnia, injúria e difamação; diversões e espetáculos públicos [...]”. 
+ 
+7.2.2) Teoria relativa 
+ 
+a) 
+Inexistência de barreiras intransponíveis: não há nenhum limite do direito fundamental que não possa ser 
+ultrapassado pelo Poder Legislativo ou pelo Judiciário. 
+ 
+b) Definição do âmbito de proteção: depende das circunstâncias fáticas e jurídicas envolvidas. 
+ 
+c) Critérios para solucionar as colisões:  
+ 
+a) princípio da proporcionalidade; 
+ 
+b) princípio da concordância prática ou harmonização; e 
+ 
+c) interpretação constitucional sistemática. 
+ 
+O STF já adotou a teoria relativa.  
+ 
+- Exemplo de adoção da teoria relativa (caso do Exame da OAB): STF - RE 603.583/RS (voto Min. Luiz Fux): “No que 
+concerne, por seu turno, à eventual violação do núcleo essencial da liberdade profissional, também não se enxerga a 
+sua ocorrência. Como visto acima [princípio da proporcionalidade], qualquer bacharel em Direito pode prestar o 
+Exame de Ordem quantas vezes for necessário até a sua aprovação, sendo certo que não há qualquer limitação 
+numérica de aprovados...”.  
+ 
+
+ 
+ 
+ 
+30 
+www.g7juridico.com.br 
+ 
+8) Restrições aos direitos fundamentais 
+ 
+8.1) Formas de fixação de limites aos direitos fundamentais: 
+ 
+ 
+8.1.1) Teoria interna; 
+ 
+8.1.2) Teoria externa. 
+ 
+8.1.1) Teoria interna 
+ 
+1. Sustenta que um direito fundamental possui seus próprios limites (possui dentro de si mesmo).  
+ 
+- 
+Em outras palavras, o direito fundamental já possui limites que lhe são imanentes (“limites imanentes”), sem 
+a necessidade de análise de outras normas para restringir o direito fundamental. 
+ 
+- 
+Cada direito apresenta limites lógicos, oriundos da própria estrutura e natureza do direito. 
+ 
+2. Como ocorre a fixação desses limites? Através da interpretação (MPDFT – 29º concurso). 
+ 
+3. “Âmbito de proteção definitivo” dos direitos fundamentais: é alcançado por uma estrutura similar à de uma regra 
+(“tudo ou nada”). 
+  
+- 
+Exemplo (caso das células-tronco): a Constituição não protege a vida do embrião, razão pela qual não há 
+colisão com o direito à vida e à saúde previstos na Constituição (STF - ADI 3.510/DF (voto Min. Ayres Britto): “O Magno 
+Texto Federal não dispõe sobre o início da vida humana ou o preciso instante em que ela começa.  [...] 
+ 
+Não faz de todo e qualquer estádio da vida humana um autonomizado bem jurídico, mas da vida que já é própria de 
+uma concreta pessoa, porque nativiva (teoria ‘natalista’, em contraposição às teorias ‘concepcionista’ ou da 
+‘personalidade condicional’). E quando se reporta a ‘direitos da pessoa humana’ e até dos ‘direitos e garantias 
+individuais’ como cláusula pétrea está falando de direitos e garantias do indivíduo-pessoa, que se faz destinatário dos 
+direitos fundamentais ‘à vida, à [...] à liberdade, à igualdade, à segurança e à propriedade’, entre outros direitos e 
+garantias igualmente distinguidos com o timbre da fundamentalidade (como direito à saúde e ao planejamento 
+familiar). O Direito infraconstitucional protege por modo variado cada etapa do desenvolvimento biológico do ser 
+humano. Os momentos da vida humana anteriores ao nascimento devem ser objeto de proteção pelo direito 
+comum. O embrião pré-implanto é um bem a ser protegido, mas não uma pessoa no sentido biográfico a que se refere 
+a Constituição.” 
+
+ 
+ 
+ 
+31 
+www.g7juridico.com.br 
+ 
+ 
+8.2.2) Teoria externa 
+ 
+1. Fundamento: as restrições a um  direito fundamental lhe são externas, pois fixadas por outros direitos fundamentais 
+consagrados pela Constituição. 
+ 
+1.1 Os direitos fundamentais contam inicialmente apenas com um âmbito de proteção não definitivo. Só é possível 
+alcançar o âmbito de proteção definitivo a partir da sua limitação pelos demais. 
+ 
+2. Etapas na restrição de um direito fundamental pela Teoria Externa: 
+ 
+ 
+1ª) Direito “prima facie” (princípio): o conteúdo inicialmente protegido é determinado da forma mais ampla possível.  
+ 
+ 
+ 
+- Exemplo: liberdade artística - qualquer tipo de manifestação da liberdade de expressão artística estaria, inicialmente, 
+protegida, inclusive o direito pintar uma avenida às 18h de uma sexta-feira.  
+ 
+ 
+2ª) Âmbito definitivo (regra): definição dos limites externos decorrentes da necessidade de conciliar o direito 
+fundamental com outros direitos.  
+ 
+ 
+ 
+- No caso da liberdade artística, não é possível pintar uma avenida às 18h de uma sexta-feira, sob pena de violação à 
+liberdade de locomoção das demais pessoas. 
+ 
+ 
+ 
+- Sintetizando: após a ponderação dos princípios à luz das circunstâncias fáticas e jurídicas envolvidas, é possível 
+identificar qual é o direito definitivamente protegido. A partir de uma ponderação de princípios, cria-se uma regra. 
+ 
+ 
+3ª) Teoria dos limites dos limites (schranken-schranken): o regime legal decorrente da restrição de um direito 
+fundamental deve observar o núcleo essencial do direito. 
+ 
+ 
+ 
+- Núcleo essencial: âmbito mínimo de proteção do direito fundamental e que serve de limite às próprias limitações 
+que este pode sofrer (limites dos limites). 
+ 
+ 
+ 
+- Ex. Não é possível restringir a liberdade artística “em parte” da calçada da via avenida às 18h de uma sexta-feira. Não 
+inviabilizará o exercício do direito de locomoção das demais pessoas.  
+ 
+Nossa doutrina estabeleceu requisitos para essa teoria: 
+
+ 
+ 
+ 
+32 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+- Exemplo de adoção da teoria externa: STF – RHC 146.303/RJ: “A incitação ao ódio público contra quaisquer 
+denominações religiosas e seus seguidores não está protegida pela cláusula constitucional que assegura a liberdade 
+de expressão. [...] os postulados da igualdade e da dignidade pessoal dos seres humanos constituem limitações 
+externas à liberdade de expressão, que não pode e não deve ser exercida com o propósito subalterno de veicular 
+práticas criminosas tendentes a fomentar e a estimular situações de intolerância e de ódio público.” 
+ 
+9) Postulado da proporcionalidade 
+ 
+9.1) Fundamentos do postulado da proporcionalidade 
+ 
+Dentro dele nós encontramos três grandes teorias: 
+ 
+- “Cláusula do devido processo legal substantivo” (posição que prevalece nos EUA); 
+ 
+- Princípio do Estado de Direito (posição que prevalece na Alemanha); 
+ 
+
+ 
+ 
+ 
+33 
+www.g7juridico.com.br 
+ 
+- Sistema de direitos fundamentais (posição defendida por Canotilho). 
+ 
+Bloco 6 
+ 
+9.2) Máximas parciais da proporcionalidade: 
+ 
+ 
+I) Adequação (relação entre meio e fim): os meios adotados pelos Poderes Públicos devem ser aptos a atingirem os 
+objetivos almejados; 
+ 
+ 
+ 
+ 
+- Exemplo: exame de ordem (STF - RE 603.583/RS: “Com efeito, trata-se de medida adequada à finalidade a que se 
+destina, qual seja, a aferição da qualificação técnica necessária ao exercício da advocacia em caráter preventivo, com 
+vistas a evitar que a atuação do profissional inepto cause prejuízo à sociedade”.). 
+ 
+II) Necessidade ou exigibilidade 
+ 
+ 
+ 
+ 
+- Meio menos oneroso possível: dentre os vários meios existentes para se atingir um determinado fim, deve ser 
+adotado o meio menos oneroso possível. 
+ 
+ 
+ 
+ 
+-Há margem de ação epistêmica – havendo dúvida razoável, existe um espaço conferido ao Poder Legislativo para que 
+ele possa optar por uma determinada medida. 
+ 
+ 
+ 
+ 
+- Exemplo 1: na Alemanha, surgiu uma lei que proibia a venda de um floco de arroz semelhante ao chocolate. 
+ 
+O argumento utilizado pelos Poderes Públicos para proibir a venda do doce: ele era muito parecido com o chocolate, 
+podendo confundir os consumidores. 
+ 
+ 
+ 
+✓ Nesse caso, embora o objetivo fosse legítimo (proteger o consumidor), existiam outros meios menos gravosos e 
+similarmente eficazes para evitar que o consumidor fosse enganado – exemplo: colocar uma advertência na 
+embalagem do produto. 
+ 
+ 
+ 
+- Exemplo 2 - A necessidade também foi analisada no julgamento envolvendo o exame de ordem: STF - RE 603.583/RS 
+(voto Min. Luiz Fux): “[...] o Exame de Ordem também atende ao subprincípio da necessidade ou exigibilidade, 
+traduzindo-se no meio menos gravoso de atingir o resultado pretendido. Afinal, cuida-se de exame realizado com 
+periodicidade quadrimestral, de modo que o bacharel em Direito dispõe de três oportunidades anuais para o prestar. 
+O exame é objetivo e impessoal, padronizado...”. 
+
+ 
+ 
+ 
+34 
+www.g7juridico.com.br 
+ 
+ 
+ 
+III) Proporcionalidade em sentido estrito 
+ 
+ 
+ 
+- Aqui adota-se a “Lei material do sopesamento”: “quanto maior for o grau de não-satisfação ou de afetação de um 
+princípio, tanto maior terá que ser a importância da satisfação do outro” (Robert Alexy). 
+ 
+ 
+ 
+ 
+ 
+- Como proceder quando houver um efetivo “empate” entre os princípios? Incide o princípio democrático: cabe ao 
+legislador, democraticamente eleito, decidir qual deles deve prevalecer. 
+ 
+ 
+ 
+ 
+ 
+- Ex. No caso do Exame de Ordem, a proteção à coletividade deve ser uma razão suficientemente forte para justificar 
+a restrição à liberdade do exercício da profissão de advogado (STF - RE 603.583/RS - “... atendimento do subprincípio 
+da proporcionalidade em sentido estrito, na medida em que os benefícios gerados superam as restrições impostas. 
+De fato, uma limitação ao exercício de atividade profissional que será superável em qualquer tempo pelo indivíduo 
+que lograr aprovação no Exame de Ordem é muito reduzida diante do evidente ganho da sociedade...”). 
+ 
+- 9.3 – Crítica à adoção do princípio da proporcionalidade como solução para o conflito entre princípios: a doutrina 
+sustenta que adotar o princípio da proporcionalidade é realizar uma leitura individualista, solipsista, presa a uma visão 
+de mundo exclusiva do magistrado que prolata a decisão (isso gera o decisionismo individualista). Cada juiz, com seus 
+valores, com suas próprias vivências de mundo vai dizer o que é ou não proporcional a restrição dos direitos 
+fundamentais. 
+ 
+10.3) Corolários do princípio da proporcionalidade:  
+ 
+ 
+1) Proibição de excesso: busca evitar cargas coativas excessivas na esfera jurídica particular (“menor ingerência 
+possível do Estado”). 
+ 
+ 
+2) Princípio da proibição de proteção deficiente (ou insuficiente) – exige-se uma atuação positiva do Estado, que não 
+fique aquém do necessário, na tutela de forma adequada e suficiente dos direitos fundamentais. 
+ 
+Exemplo: pena muito baixa para crime muito grave que protege bem jurídico essencial. 
+ 
+Outro exemplo de aplicação do princípio da proibição da proteção deficiente: licença maternidade na adoção  (STF 
+- RE 778.889/PE: “1. A licença maternidade prevista no artigo 7º, XVIII, da Constituição abrange tanto a licença gestante 
+quanto à licença adotante, ambas asseguradas pelo prazo mínimo de 120 dias. Interpretação sistemática da 
+
+ 
+ 
+ 
+35 
+www.g7juridico.com.br 
+ 
+Constituição à luz da dignidade da pessoa humana, da igualdade entre filhos biológicos e adotados, da doutrina da 
+proteção integral, do princípio da prioridade e do interesse superior do menor... 
+ 
+... 2. As crianças adotadas constituem grupo vulnerável e fragilizado. Demandam esforço adicional da família para sua 
+adaptação, para a criação de laços de afeto e para a superação de traumas. Impossibilidade de se lhes conferir proteção 
+inferior àquela dispensada aos filhos biológicos, que se encontram em condição menos gravosa. Violação do princípio 
+da proporcionalidade como vedação à proteção deficiente... 
+ 
+...3. Quanto mais velha a criança e quanto maior o tempo de internação compulsória em instituições, maior tende a 
+ser a dificuldade de adaptação à família adotiva. Maior é, ainda, a dificuldade de viabilizar sua adoção, já que 
+predomina no imaginário das famílias adotantes o desejo de reproduzir a paternidade biológica e adotar bebês. 
+Impossibilidade de conferir proteção inferior às crianças mais velhas. Violação do princípio da proporcionalidade 
+como vedação à proteção deficiente.”). 
+ 
+10.4) Proporcionalidade e constituição dúctil 
+ 
+ 
+- O que é constituição dúctil (Gustavo Zagrebelsky)? A “ductilidade constitucional” traduz uma ideia de fluidez, 
+consubstanciada em uma noção de pluralismo, que seria um metavalor absoluto do sistema jurídico-constitucional. 
+ 
+ 
+- A constituição deve possibilitar a convivência entre os princípios e a solução amistosa, combinatória ou 
+compensatória, entre valores sociais, bem como refletir o pluralismo ideológico, moral, político e econômico existente 
+nas sociedades. É uma constituição que combina e compensa, entre os diversos valores sociais, um pluralismo de 
+ideias, um pluralismo moral, um pluralismo político e econômico.  
+ 
+Compatibilidade entre a ideia de constituição dúctil com o princípio da proporcionalidade: há compatibilidade. 
+ 
+O STJ firmou no tema 692 o entendimento de que, caso a pessoa tenha recebido benefícios previdenciários ou 
+assistenciais em decorrência de uma liminar, caso essa liminar venha a cair na sentença, a pessoa precisa devolver os 
+valores devolvidos.  
+ 
+Ocorre que há o entendimento seguinte do STF:  
+ 
+- Atenção! Devolução de verbas recebidas de boa-fé para custear direitos fundamentais de natureza essencial: o 
+segurado de plano de saúde não precisa devolver produtos e serviços obtidos por meio de provimento jurisdicional 
+
+ 
+ 
+ 
+36 
+www.g7juridico.com.br 
+ 
+para custear direitos fundamentais de natureza essencial, ainda que o medicamento ou serviço não possuíssem 
+registro nos órgãos competentes. 
+ 
+- Lembrar da discussão no Direito Previdenciário - aqui a solução adotada pelo STF e STJ é distinta.  (Tema 692/STJ – 
+há necessidade de devolução dos benefícios previdenciários ou assistenciais pela reforma da decisão que antecipa a 
+tutela). Se houver a reforma da decisão que antecipa a tutela, a pessoa que recebeu determinados benefícios 
+previdenciários é obrigada a devolver ao INSS os valores recebidos. 
+ 
+ 
+- Fundamentos: direito à vida, à saúde e à boa-fé (STF. 2ª Turma. RE 1.319.935 AgR ED/SP, julgado em 19/09/2023 - 
+Info 1109) 
+ 
+Veja: https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=TP&docID=760517448 
+ 
+EMENTA: AGRAVO REGIMENTAL EM RECURSO EXTRAORDINÁRIO. DIREITO ADMINISTRATIVO. PLANO DE SAÚDE. 
+NEGATIVA DE COBERTURA. MEDICAMENTO. PERÍODO ANTERIOR AO REGISTRO PELA ANVISA. TEMA 990 DO STJ. 
+SISTEMÁTICA DE RECURSOS REPETITIVOS. DEFICIÊNCIA NA DEMONSTRAÇÃO DA REPERCUSSÃO GERAL DA MATÉRIA. 
+INEXISTÊNCIA DE IMPUGNAÇÃO DO FUNDAMENTO DA DECISÃO AGRAVADA. 1. É ônus do recorrente impugnar de 
+modo específico os fundamentos da decisão agravada, nos termos dos arts. 1.021, § 1º, CPC, e 317, § 1º, RISTF. 2. 
+Agravo regimental não conhecido. Inaplicável o art. 85, § 11 do CPC, em virtude da sucumbência recíproca reconhecida 
+na instância de origem 
+ 
+10.5) Teoria da Reserva do Possível 
+ 
+1. 
+Conceito: objeções de ordem fática e jurídica, em especial da ordem econômica, podem justificar a 
+impossibilidade, total ou parcial, de prestar obrigações previstas em normas de direito fundamental. 
+ 
+2. Concepções da reserva do possível: 
+ 
+a) Sentido amplo: impossibilidades fáticas e jurídicas. 
+ 
+b) Sentido estrito: reserva do financeiramente possível. Abrange os obstáculos econômicos à efetivação de direitos 
+fundamentais que exigem prestações. 
+ 
+3. Qual o entendimento do STF sobre o tema?  
+ 
+
+ 
+ 
+ 
+37 
+www.g7juridico.com.br 
+ 
+Em regra, não é possível a alegação da reserva do possível (STF - ADPF-MC 45/DF: a teoria da reserva do possível não 
+pode afastar a garantia do mínimo existencial, pois a ponderação revela que não existem razões de ordem financeira 
+que justifiquem a recusa em cumpri-los). 
+ 
+3.1 - Exceção: quando houver a alocação de recursos e ainda implicar em real insuficiência orçamentária - STJ, REsp 
+1.185.474/SC – “Porém é preciso fazer uma ressalva no sentido de que mesmo com a alocação dos recursos no 
+atendimento do mínimo existencial persista a carência [...] orçamentária para atender a todas as demandas. Nesse 
+caso, a escassez não seria fruto da escolha de atividades não prioritárias, mas sim da real insuficiência orçamentária. 
+Em situações limítrofes como essa, não há como o Poder Judiciário imiscuir-se nos planos governamentais, pois estes, 
+dentro do que é possível, estão de acordo com a Constituição, não havendo omissão injustificável. Todavia, a real 
+insuficiência de recursos deve ser demonstrada pelo Poder Público, não sendo admitido que a tese seja utilizada como 
+uma desculpa genérica para a omissão estatal no campo da efetivação dos direitos fundamentais, principalmente os 
+de cunho social.” 
+ 
+Ex: O Município investe todos os seus recursos em educação e saúde e, ainda assim, não sobra dinheiro para 
+implementar vagas para todas as pessoas em creche ou atender a solicitação de um medicamento e alto custo. Nesse 
+caso, o STJ admite a aplicação da teoria da reserva do possível. 
+ 
+11) Justiça de Transição 
+ 
+1. Objetivos da Justiça de Transição:  
+ 
+
+ 
+ 
+ 
+38 
+www.g7juridico.com.br 
+ 
+a) 
+processamento dos violadores de direitos humanos (direito das vítimas à verdade e direito à memória 
+coletiva);  
+ 
+b) 
+investigação e revelação da verdade acerca dos crimes cometidos;  
+ 
+c) 
+fornecimento de reparações às vítimas; e  
+ 
+d) 
+reforma das instituições que possibilitaram as violações, de forma a evitar a repetição. 
+ 
+12) “Ponto cego legislativo” (legislative blidspot) e direitos fundamentais 
+ 
+12.1 O poder legislativo pessoal tem como função típica a edição e criação de leis.  
+ 
+12.1. Contudo, quando ele não exerce essa função a contento, a sociedade pode se deparar com uma barreira na 
+implementação dos direitos fundamentais.  
+ 
+12.3 Essa barreira, em razão da ausência de norma regulamentadora da matéria, caracteriza um ponto cego legislativo. 
+Ou seja, são temas em que o debate parlamentar não alcança. Legisladores e governantes temem custos políticos 
+decorrentes da escolha por esse caminho, acarretando a incapacidade da democracia parlamentar e dos governantes 
+popularmente eleitos de resolver graves problemas de direitos fundamentais.” (STF, ADPF 347) 
+ 
+Diante da inércia do legislativo, o judiciário acaba adotando uma postura ativa na interpretação do texto 
+constitucional, a fim de adequá-lo às necessidades sociais e culturais, podendo ocasionar, inclusive, o chamado 
+ativismo judicial. 
+ 
+ 
+ 

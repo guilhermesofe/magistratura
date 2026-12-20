@@ -1,0 +1,760 @@
+DIREITO FINANCEIRO
+ROBERTO BALDACCI
+Aula 01
+
+DIREITO FINANCEIRO
+PARTE GERAL
+ROBERTO BALDACCI
+Para carreiras jurídicas
+
+1. CONCEITO E DELIMITAÇÃO
+• Conceito técnico - Ramo do Direito Público que disciplina a atividade financeira do 
+Estado, compreendida como o conjunto de atos voltados à:
+obtenção de recursos (receita)
+gestão e planejamento (orçamento)
+aplicação de recursos (despesa)
+captação via endividamento (crédito público)
+• Objeto
+Regulação jurídica da:
+captação
+gestão
+alocação
+de recursos públicos
+Ponto de prova: Direito Financeiro ≠ apenas arrecadação
+→ abrange todo o ciclo financeiro estatal
+WWW.G7JURIDICO.COM.BR
+
+2. ATIVIDADE FINANCEIRA DO ESTADO
+• Estrutura nuclear
+A atividade financeira se organiza em quatro eixos:
+Receita pública
+Despesa pública
+Orçamento público
+Crédito público
+Interpretação sistêmica
+Esses elementos são interdependentes:
+receita condiciona despesa
+orçamento organiza ambos
+crédito atua como mecanismo complementar
+WWW.G7JURIDICO.COM.BR
+
+3. DIREITO FINANCEIRO × DIREITO TRIBUTÁRIO
+• Critério material
+Síntese técnica
+Tributo ⊂Receita ⊂Direito Financeiro
+Ponto crítico de prova
+Direito Financeiro → perspectiva macro (gestão)
+Direito Tributário → perspectiva micro (relação jurídica)
+Quadro comparativo
+Objeto: DF = atividade financeira global | DT = tributos
+Abrangência: DF = receita, despesa, orçamento e crédito | DT = espécie de receita
+Foco: DF = gestão de recursos | DT = relação jurídico-tributária
+WWW.G7JURIDICO.COM.BR
+
+LEITURA OBRIGATÓRIA — PARTE GERAL
+BASE CONSTITUCIONAL E LEGAL
+• CF, arts. 24, I e II; 163; 165; 167, III.
+• Lei nº 4.320/1964, arts. 1º, 2º, 35 e 58 a 65.
+• LRF, art. 1º, §1º.
+• CF, arts. 145 a 156: sistema tributário como parcela da 
+receita pública.
+JURISPRUDÊNCIA / SÚMULAS
+• ADI 4.048/STF — controle dos requisitos do crédito 
+extraordinário.
+• Sem súmula específica do STF/STJ para o conceito 
+geral do ramo.
+WWW.G7JURIDICO.COM.BR
+
+4. COMPETÊNCIA LEGISLATIVA
+• Previsão constitucional
+CF, art. 24, I e II: competência concorrente em direito financeiro e orçamento.
+• Regime
+União → normas gerais nacionais
+Estados/DF → suplementação
+Municípios → não integram o art. 24, mas suplementam no interesse local (art. 30, I e II) e 
+elaboram orçamento próprio.
+• Atualização relevante
+O art. 163 da CF ganhou densidade recente: responsabilidade fiscal, sustentabilidade da dívida, 
+regime fiscal e limites/condições para benefícios fiscais.
+Ponto de prova
+Município não edita normas gerais nacionais
+Pode suplementar e exercer autonomia financeira local
+WWW.G7JURIDICO.COM.BR
+
+LEITURA OBRIGATÓRIA — COMPETÊNCIA LEGISLATIVA
+BASE CONSTITUCIONAL E LEGAL
+• CF, art. 24, I e II e §§1º a 4º.
+• CF, art. 30, I e II: interesse local e suplementação 
+municipal.
+• CF, art. 163: normas gerais de finanças públicas.
+• CF, art. 165, §9º: normas gerais orçamentárias.
+JURISPRUDÊNCIA / SÚMULAS
+• ADI 2.238/STF — LRF como norma nacional 
+vinculante.
+• Tema 917/STF — iniciativa legislativa municipal e 
+separação de poderes, quando houver impacto 
+orçamentário indireto.
+WWW.G7JURIDICO.COM.BR
+
+5. FONTES DO DIREITO FINANCEIRO
+• Fontes primárias
+Constituição Federal → arts. 163 a 169; 70 a 75; 100; ADCT
+Leis Complementares → LRF, LC 200/2023, LC 212/2025, LC 214/2025, LC 224/2025
+Lei nº 4.320/1964 → normas gerais de orçamento, receita, despesa, exercício financeiro e balanços
+Leis orçamentárias → PPA, LDO, LOA e créditos adicionais
+Resoluções do Senado → dívida, operações de crédito e garantias
+• Atualizações indispensáveis
+EC 135/2024 → benefícios fiscais e vinculações
+EC 136/2025 → precatórios e dívidas previdenciárias
+EC 139/2026 → Tribunais de Contas como órgãos permanentes e essenciais
+WWW.G7JURIDICO.COM.BR
+
+LEI Nº 4.320/1964 — STATUS JURÍDICO
+• Natureza constitucional
+A Lei nº 4.320/1964 foi recepcionada pela CF/88 como lei materialmente complementar nas 
+normas gerais de Direito Financeiro.
+• Ponto sensível
+Ela não é integralmente lei complementar.
+O status materialmente complementar recai sobre os dispositivos que veiculam normas gerais 
+nacionais.
+• Fundamentos constitucionais
+Art. 24, I e II, CF → competência concorrente
+Art. 163, CF → normas gerais de finanças públicas
+Art. 165, §9º, CF → normas gerais sobre orçamento
+Ponto de prova
+recepção material parcial
+não se deve afirmar que toda a Lei 4.320 tem hierarquia de LC
+WWW.G7JURIDICO.COM.BR
+
+CONTEÚDOS COM FORÇA MATERIAL DE LC
+• Normas estruturantes
+conceito e classificação de receitas e despesas
+princípios gerais orçamentários
+elaboração e execução orçamentária
+exercício financeiro e restos a pagar
+empenho, liquidação e pagamento
+estrutura dos balanços públicos
+• Exemplos relevantes
+Art. 2º → conteúdo e universalidade da LOA
+Arts. 35 a 38 → exercício financeiro e restos a pagar
+Arts. 58 a 65 → execução da despesa
+Justificativa
+Uniformização nacional das finanças públicas e necessidade de normas gerais obrigatórias para 
+todos os entes.
+Quadro de status
+Normas gerais de Direito Financeiro → força material de lei complementar
+Normas específicas ou operacionais → lei ordinária, quando não veicularem norma geral
+WWW.G7JURIDICO.COM.BR
+
+LEI Nº 4.320/1964 — ATUALIZAÇÃO 2025/2026
+• Não houve alteração textual direta em 2025 nem em 2026 até 25.07.2026.
+• Última alteração direta relevante
+LC nº 208/2024 → acrescentou o art. 39-A.
+• Art. 39-A — cessão onerosa de créditos
+Permite cessão de direitos creditórios tributários e não tributários, desde que preservados:
+natureza do crédito
+garantias e privilégios
+cobrança pela Fazenda Pública
+autorização legal
+registro e tratamento orçamentário adequados
+Ponto de prova
+A novidade é de 2024, mas produz efeitos práticos centrais em 2025/2026, sobretudo no 
+refinanciamento de dívidas e gestão de ativos.
+WWW.G7JURIDICO.COM.BR
+
+FONTES COMPLEMENTARES E SECUNDÁRIAS
+• Resoluções do Senado Federal
+Art. 52, VI, VII, VIII e IX, CF
+limites da dívida consolidada
+operações de crédito
+garantias
+endividamento externo
+• Fontes secundárias
+Decretos de programação orçamentária e financeira
+Portarias STN / MDF / MCASP / PCASP
+Regulamentos de execução orçamentária
+Limite
+Regulamento não pode criar despesa, renunciar receita ou inovar contra lei.
+Atualização 2025/2026
+Atenção ao MDF 15ª edição, MCASP 11ª edição e decretos anuais de programação financeira.
+WWW.G7JURIDICO.COM.BR
+
+LEITURA OBRIGATÓRIA — FONTES E LEI Nº 4.320/1964
+BASE CONSTITUCIONAL E LEGAL
+• CF, arts. 163 e 165, §9º.
+• Lei nº 4.320/1964, arts. 2º, 3º a 6º, 35 a 38 e 58 a 65.
+• Lei nº 4.320/1964, art. 39-A: cessão onerosa de créditos.
+• CF, art. 52, VI a IX: dívida, operações de crédito e 
+garantias.
+• Resoluções do Senado sobre endividamento e 
+operações de crédito.
+JURISPRUDÊNCIA / SÚMULAS
+• ADI 2.238/STF — validade estrutural da LRF.
+• STF: recepção da Lei nº 4.320/1964 com força material 
+complementar nas normas gerais.
+WWW.G7JURIDICO.COM.BR
+
+6. MEDIDA PROVISÓRIA EM MATÉRIA FINANCEIRA
+• Regra
+Art. 62, §1º, I, “d”, CF
+vedada MP sobre matéria orçamentária.
+• Exceção constitucional
+Art. 167, §3º, CF
+abertura de crédito extraordinário.
+• Requisitos do crédito extraordinário
+urgência
+imprevisibilidade
+relevância
+• Jurisprudência relevante
+ADI 4048/STF: o STF admite controle jurisdicional dos requisitos constitucionais.
+Ponto de prova
+MP pode afetar finanças públicas, mas não substitui o processo constitucional da LOA nem serve 
+para crédito suplementar ordinário.
+WWW.G7JURIDICO.COM.BR
+
+LEITURA OBRIGATÓRIA — MP E CRÉDITO EXTRAORDINÁRIO
+BASE CONSTITUCIONAL E LEGAL
+• CF, art. 62, §1º, I, d: vedação de MP sobre matéria 
+orçamentária.
+• CF, art. 167, §3º: crédito extraordinário por 
+imprevisibilidade e urgência.
+• CF, art. 166: processo legislativo orçamentário.
+• Lei nº 4.320/1964, arts. 40 a 46: créditos adicionais.
+JURISPRUDÊNCIA / SÚMULAS
+• ADI 4.048/STF — controle judicial dos requisitos 
+constitucionais.
+• ADI 4.049/STF — racionalidade constitucional dos 
+créditos extraordinários.
+WWW.G7JURIDICO.COM.BR
+
+7. REGIME JURÍDICO DO DIREITO FINANCEIRO
+• Natureza
+Ramo de Direito Público, submetido à legalidade orçamentária qualificada.
+• Fundamentos constitucionais
+Legalidade → art. 37, caput, CF
+Controle → arts. 70 a 75, CF
+Orçamento → arts. 165 a 169, CF
+Responsabilidade fiscal → art. 163, CF e LRF
+• Consequências
+legalidade estrita
+indisponibilidade do interesse público
+motivação e transparência
+controle interno, externo, judicial e social
+gestão fiscal responsável
+Correção técnica
+Evitar a expressão “responsabilidade fiscal objetiva” como regra geral. A responsabilização do 
+agente depende do regime jurídico aplicável, da conduta, do elemento subjetivo exigido e do 
+nexo com o dano ou infração.
+WWW.G7JURIDICO.COM.BR
+
+7. REGIME JURÍDICO — INDISPONIBILIDADE E MASC
+• Princípio da indisponibilidade
+→ Recursos públicos:
+não pertencem ao gestor
+não podem ser livremente renunciados
+Base:
+art. 37, caput, CF
+art. 1º, §1º, LRF
+WWW.G7JURIDICO.COM.BR
+
+7.1 USO DE MASC NO DIREITO FINANCEIRO
+• Base normativa atual
+LINDB, arts. 20, 21, 26 e 30
+Lei nº 14.133/2021, arts. 151 a 154
+LRF, art. 1º, §1º
+Normas de controle e consensualidade dos Tribunais de Contas
+• Regra atual
+consensualidade é admitida no Direito Público
+pode alcançar matéria com reflexo financeiro
+não autoriza renúncia fiscal irregular, burla orçamentária ou afastamento de limites 
+constitucionais
+• Condições mínimas
+legalidade, motivação, interesse público, transparência, controle, estimativa de impacto 
+quando exigida e compatibilidade orçamentária.
+WWW.G7JURIDICO.COM.BR
+
+APLICAÇÃO EM DIREITO FINANCEIRO
+ADMISSÍVEL
+Ajustes de execução contratual com impacto financeiro
+Regularização de passivos administrativos
+Cronogramas de pagamento
+Soluções consensuais em controle externo
+Termos de ajustamento, quando houver base normativa
+NÃO ADMISSÍVEL
+Renúncia irregular de receita → LRF, arts. 14 e 14-A
+Afastamento de limites fiscais → pessoal, dívida e metas
+Flexibilização da regra de ouro → art. 167, III, CF
+Dispensa de controle, prestação de contas ou transparência
+Ponto de prova
+Acordo administrativo não substitui lei, dotação orçamentária nem estimativa fiscal obrigatória.
+WWW.G7JURIDICO.COM.BR
+
+LIMITES ESTRUTURAIS DA CONSENSUALIDADE
+• Legalidade estrita
+Acordo não cria despesa sem autorização legal e orçamentária.
+• Responsabilidade fiscal
+Benefício, renúncia ou despesa obrigatória exigem impacto orçamentário-financeiro e 
+compensação quando cabível.
+• Atualização 2025/2026
+LC nº 224/2025 reforçou o regime de benefícios fiscais e criou o art. 14-A da LRF.
+ADI 7633/STF reforçou a exigência de impacto fiscal durante todo o processo legislativo.
+• LINDB
+Art. 20 → consequências práticas
+Art. 21 → motivação qualificada
+Art. 26 → compromisso administrativo
+Tese de prova
+Consensualidade sim; irresponsabilidade fiscal, não.
+WWW.G7JURIDICO.COM.BR
+
+LEITURA OBRIGATÓRIA — REGIME JURÍDICO E CONSENSUALIDADE
+BASE CONSTITUCIONAL E LEGAL
+• CF, arts. 37, 70 a 75 e 165 a 169.
+• LRF, arts. 1º, §1º, 14, 14-A, 15 a 17 e 48.
+• LINDB, arts. 20, 21, 26 e 30.
+• Lei nº 14.133/2021, arts. 151 a 154.
+• LC nº 224/2025: benefícios fiscais e alteração da LRF.
+JURISPRUDÊNCIA / SÚMULAS
+• ADI 7.633/STF — impacto fiscal e devido processo 
+legislativo.
+• ADI 2.238/STF — responsabilidade fiscal como padrão 
+nacional.
+WWW.G7JURIDICO.COM.BR
+
+8. PRINCÍPIOS GERAIS APLICÁVEIS
+• Legalidade orçamentária
+Arts. 37, 165, 167 e 169, CF
+• Planejamento
+PPA, LDO e LOA como sistema integrado.
+• Responsabilidade fiscal
+Art. 1º, §1º, LRF: ação planejada e transparente, prevenção de riscos e correção de desvios.
+• Transparência e controle
+Art. 70, CF; LRF; Lei de Acesso à Informação; dados abertos fiscais.
+• Sustentabilidade fiscal
+Art. 163, CF; LC 200/2023; equilíbrio intertemporal.
+Ponto de prova
+Controle financeiro envolve legalidade, legitimidade, economicidade, eficiência, transparência e 
+resultado.
+WWW.G7JURIDICO.COM.BR
+
+LEITURA OBRIGATÓRIA — PRINCÍPIOS GERAIS
+BASE CONSTITUCIONAL E LEGAL
+• CF, arts. 37, caput; 70; 165; 167; 169.
+• LRF, arts. 1º, §1º, 4º, 9º, 48 e 48-A.
+• LC nº 200/2023, arts. 1º a 5º.
+• Lei nº 12.527/2011: transparência e acesso à informação.
+JURISPRUDÊNCIA / SÚMULAS
+• ADPF 854/STF — transparência, rastreabilidade e 
+republicanismo orçamentário.
+• Súmula 347/STF — controle de constitucionalidade 
+pelos Tribunais de Contas no exercício de suas 
+atribuições.
+WWW.G7JURIDICO.COM.BR
+
+9.1 FEDERALISMO FINANCEIRO: AUTONOMIA × VINCULAÇÃO
+• Regra estrutural: autonomia dos entes
+Base: Base constitucional:
+Art. 1º, CF (forma federativa)
+Art. 18, CF (organização político-administrativa)
+Art. 30, III, CF (competência financeira municipal)
+• Conteúdo da autonomia financeira
+Cada ente possui competência para:
+instituir receitas próprias (arts. 145–156, CF)
+elaborar seu orçamento (art. 165, CF)
+gerir despesas
+contrair crédito (com limites)
+Ponto de prova
+autonomia financeira = elemento essencial da Federação
+WWW.G7JURIDICO.COM.BR
+
+REGRA: INDEPENDÊNCIA ENTRE OS ENTES
+Não há hierarquia entre União, Estados, DF e Municípios.
+Fundamento: princípio federativo — arts. 1º e 18, CF.
+Consequência
+A União não pode interferir livremente na gestão financeira dos demais entes.
+EXCEÇÕES: VINCULAÇÃO / COORDENAÇÃO
+A autonomia é limitada por normas nacionais obrigatórias.
+• Normas gerais de Direito Financeiro
+Art. 24, I e II, CF; art. 163, CF
+Exemplos: Lei 4.320/1964, LRF, LC 200/2023, LC 224/2025.
+• Jurisprudência relevante
+ADI 2238/STF: LRF é norma nacional obrigatória que vincula todos os entes federativos.
+WWW.G7JURIDICO.COM.BR
+
+(2) LIMITES FISCAIS E RESPONSABILIDADE
+Base: Base constitucional
+Arts. 163, 167 e 169, CF
+Base: Base infraconstitucional
+LRF: arts. 1º, 9º, 14, 14-A, 19, 20, 22, 23, 29 a 42.
+Limites obrigatórios
+Despesa com pessoal
+Endividamento
+Operações de crédito
+Metas fiscais
+Restos a pagar e disponibilidade de caixa
+Benefícios fiscais
+• Atualização
+LC nº 212/2025 criou o art. 41-A da LRF, com restrições a partir de 2027 em caso de insuficiência de 
+caixa persistente.
+Jurisprudência: ADI 6357/STF — flexibilização fiscal é excepcional e exige fundamento 
+constitucional.
+WWW.G7JURIDICO.COM.BR
+
+(3) SISTEMA ORÇAMENTÁRIO NACIONAL
+Base:
+Art. 165, CF
+Estrutura obrigatória para TODOS:
+1. PPA
+2. LDO
+3. LOA
+Efeito
+há padronização mínima nacional
+WWW.G7JURIDICO.COM.BR
+
+(4) CONTROLE EXTERNO E PADRÕES NACIONAIS
+Base constitucional
+Arts. 70 a 75, CF
+• Controle externo
+Titular político: Poder Legislativo
+Órgão técnico: Tribunal de Contas
+• Atualização constitucional
+EC nº 139/2026 alterou os arts. 31 e 75 da CF para estabelecer que os Tribunais de Contas são 
+órgãos permanentes e essenciais ao controle externo da Administração Pública.
+• Efeitos
+vedação de extinção dos órgãos existentes
+vedação de criação ou instalação de novos Tribunais/Conselhos de Contas municipais
+reforço da simetria nacional do controle financeiro
+Ponto de prova
+Controle externo não elimina autonomia federativa, mas impõe conformidade financeira.
+WWW.G7JURIDICO.COM.BR
+
+(5) TRANSFERÊNCIAS INTERGOVERNAMENTAIS
+Base:
+Arts. 157 a 162, CF
+Repartição de receitas:
+1. obrigatória
+2. vinculante
+Efeito
+limita autonomia financeira plena
+WWW.G7JURIDICO.COM.BR
+
+(6) CONDICIONANTES PARA OPERAÇÕES DE CRÉDITO
+Base:
+Art. 52, CF (Senado)
+LRF
+União (via Senado) fixa:
+I - limites de endividamento
+II - condições para crédito
+Consequência
+entes subnacionais submetem-se a controle federal
+WWW.G7JURIDICO.COM.BR
+
+(7) INTERVENÇÃO COMO MECANISMO EXTREMO
+Base:
+Arts. 34 e 35, CF
+Hipóteses:
+I - não pagamento da dívida fundada
+II - descumprimento de ordem judicial
+Natureza
+quebra excepcional da autonomia
+WWW.G7JURIDICO.COM.BR
+
+QUADRO-SÍNTESE
+Regra → autonomia financeira dos entes.
+Não há hierarquia federativa.
+Há vinculação obrigatória em:
+normas gerais de Direito Financeiro
+responsabilidade fiscal
+estrutura PPA/LDO/LOA
+controle externo
+transferências constitucionais
+endividamento e operações de crédito
+mínimos de saúde e educação
+benefícios fiscais e renúncias de receita
+Atualizações obrigatórias
+EC 135/2024 → benefícios fiscais e vinculações
+EC 136/2025 → precatórios e dívidas previdenciárias
+EC 139/2026 → Tribunais de Contas
+LC 224/2025 → art. 14-A da LRF
+Ponto crítico
+Autonomia federativa ≠ soberania financeira.
+WWW.G7JURIDICO.COM.BR
+
+LEITURA OBRIGATÓRIA — FEDERALISMO FINANCEIRO
+BASE CONSTITUCIONAL E LEGAL
+• CF, arts. 1º, 18, 30, III, 34, 35, 52, VI a IX.
+• CF, arts. 157 a 162: repartição de receitas.
+• CF, arts. 163, 167 e 169: responsabilidade e limites 
+fiscais.
+• LRF, arts. 19 a 23 e 29 a 42.
+• EC nº 139/2026: Tribunais de Contas permanentes e 
+essenciais.
+JURISPRUDÊNCIA / SÚMULAS
+• ADI 2.238/STF — LRF vincula todos os entes.
+• ADI 6.357/STF — flexibilização fiscal apenas em 
+cenário excepcional e constitucionalmente justificado.
+WWW.G7JURIDICO.COM.BR
+
+9.2 POLÍTICAS NACIONAIS E VINCULAÇÃO ORÇAMENTÁRIA
+Ideia central
+A autonomia federativa existe, mas a Constituição impõe políticas públicas nacionais obrigatórias 
+que vinculam escolhas orçamentárias.
+Efeitos
+restringem a discricionariedade orçamentária
+impõem deveres de gasto mínimo ou implementação
+condicionam transferências e cooperação federativa
+(1) SAÚDE — modelo central
+Base: arts. 196 a 200, CF
+SUS: descentralizado, regionalizado, hierarquizado e com direção única em cada esfera.
+Vinculação orçamentária
+Art. 198, §2º, CF: mínimos constitucionais para ações e serviços públicos de saúde.
+Mínimos de saúde
+União → regra vinculada à receita corrente líquida
+Estados → mínimo de 12% da receita
+Municípios → mínimo de 15% da receita
+WWW.G7JURIDICO.COM.BR
+
+(2) EDUCAÇÃO
+Base constitucional
+Art. 212, CF
+• Vinculação mínima
+• FUNDEB
+Art. 212-A, CF
+mecanismo nacional de redistribuição
+complementação da União
+coordenação federativa
+• Atualização relevante
+EC nº 135/2024 alterou pontos do Fundeb e reforçou a conexão entre vinculações, educação em 
+tempo integral e sustentabilidade fiscal.
+Impacto na autonomia
+Parte relevante do orçamento fica constitucionalmente vinculada, reduzindo a margem de 
+escolha discricionária do gestor.
+Mínimos da educação
+União → 18% da receita resultante de impostos
+Estados, DF e Municípios → 25% da receita resultante de impostos
+WWW.G7JURIDICO.COM.BR
+
+(3) SEGURIDADE SOCIAL
+Base: Arts. 194 a 204, CF
+• Estrutura
+Sistema integrado:
+saúde
+previdência
+assistência social
+• Característica
+orçamento próprio (art. 165, §5º, III, CF)
+fontes vinculadas
+Impacto:
+receitas e despesas vinculadas constitucionalmente
+limitação relevante da autonomia
+WWW.G7JURIDICO.COM.BR
+
+(4) ASSISTÊNCIA SOCIAL
+Base constitucional
+Art. 203, CF
+• Características
+política nacional descentralizada
+execução compartilhada
+proteção a vulnerabilidades sociais
+Exemplo central
+Benefício de Prestação Continuada — BPC.
+• Jurisprudência relevante
+RE 567985/STF: relativização do critério estrito de renda para acesso ao BPC, conforme 
+análise concreta da vulnerabilidade.
+Impacto financeiro
+Benefícios assistenciais são despesas obrigatórias relevantes, exigem previsão 
+orçamentária e condicionam a margem fiscal da União.
+WWW.G7JURIDICO.COM.BR
+
+(5) PISO NACIONAL DO MAGISTÉRIO
+Base: Art. 206, VIII, CF
+Lei: Lei 11.738/2008
+• Jurisprudência
+ADI 4167 STF
+• Tese
+União pode fixar piso nacional
+vincula Estados e Municípios
+Impacto
+interfere diretamente na despesa com pessoal
+limita autonomia financeira
+WWW.G7JURIDICO.COM.BR
+
+(6) SEGURANÇA PÚBLICA (COORDENAÇÃO NACIONAL)
+Base: Art. 144, CF
+• Característica
+competência compartilhada
+coordenação nacional crescente
+Impacto
+menor grau de vinculação orçamentária direta
+maior coordenação institucional
+WWW.G7JURIDICO.COM.BR
+
+(7) POLÍTICAS AMBIENTAIS
+Base:
+Art. 225, CF
+• Estrutura
+competência comum (art. 23, CF)
+normas gerais federais
+Impacto
+vinculação indireta (obrigações de atuação)
+possível impacto orçamentário
+WWW.G7JURIDICO.COM.BR
+
+(8) REGIME FISCAL E RESPONSABILIDADE
+Base constitucional
+Art. 163, CF
+Arts. 165 a 169, CF
+Normas centrais
+LRF — LC 101/2000
+Regime Fiscal Sustentável — LC 200/2023
+LC 212/2025 — Propag e art. 41-A da LRF
+LC 214/2025 — reforma tributária e reflexos na RCL
+LC 224/2025 — benefícios fiscais e art. 14-A da LRF
+Conteúdo
+metas fiscais
+limites obrigatórios
+despesa com pessoal
+endividamento
+renúncia de receita
+transparência e controle
+Impacto
+Vinculação transversal sobre todas as políticas públicas.
+WWW.G7JURIDICO.COM.BR
+
+MODELO CONSTITUCIONAL (SÍNTESE) → FEDERALISMO COOPERATIVO
+Características:
+autonomia relativa
+coordenação nacional
+vinculações constitucionais
+execução descentralizada
+• Regra; 
+autonomia orçamentária
+• Exceção relevante: 
+políticas nacionais obrigatórias
+• Principais hipóteses
+saúde (art. 198)
+educação (art. 212)
+FUNDEB (art. 212-A)
+seguridade social (arts. 194–204)
+assistência social (art. 203)
+piso do magistério (art. 206, VIII)
+responsabilidade fiscal (LRF)
+WWW.G7JURIDICO.COM.BR
+
+LEITURA OBRIGATÓRIA — POLÍTICAS NACIONAIS E ORÇAMENTO
+BASE CONSTITUCIONAL E LEGAL
+• CF, arts. 196 a 200 e art. 198, §2º: saúde.
+• CF, arts. 205 a 214, especialmente 206, VIII; 212; 212-A: 
+educação e FUNDEB.
+• CF, arts. 194 a 204: seguridade e assistência social.
+• CF, arts. 144 e 225: segurança pública e meio 
+ambiente.
+• LC nº 141/2012; Lei nº 11.738/2008.
+JURISPRUDÊNCIA / SÚMULAS
+• RE 567.985/STF — BPC e relativização do critério 
+econômico estrito.
+• ADI 4.167/STF — constitucionalidade do piso nacional 
+do magistério.
+WWW.G7JURIDICO.COM.BR
+
+10. JURISPRUDÊNCIA ESTRUTURANTE — ORÇAMENTO SECRETO (RP9)
+• Contexto institucional
+As chamadas emendas de relator — RP9 — foram utilizadas para alocação de recursos sem 
+identificação suficiente dos responsáveis políticos pela indicação.
+Problemas centrais
+baixa transparência
+dificuldade de rastreabilidade
+critérios opacos de distribuição
+fragilização do controle social e externo
+Base formal
+Inserção na LOA e operacionalização pela relatoria-geral do orçamento.
+Questão constitucional
+A legalidade formal da dotação não basta: orçamento público exige transparência material, 
+controle democrático e identificação dos responsáveis.
+WWW.G7JURIDICO.COM.BR
+
+10.2 CONTROLE CONSTITUCIONAL — ADPF 854 E CONEXAS
+Questão jurídica central
+Saber se a execução orçamentária por meio de RP9 respeitava publicidade, 
+impessoalidade, moralidade, transparência e republicanismo.
+Fundamentos do STF
+(1) Publicidade
+Art. 37, caput, CF
+Não basta publicação formal: exige-se transparência efetiva.
+(2) Rastreabilidade
+A execução deve permitir identificar origem da indicação, beneficiário, objeto, 
+execução, pagamento e prestação de contas.
+Tese de prova
+Recursos públicos não podem circular em circuito opaco de decisão política.
+WWW.G7JURIDICO.COM.BR
+
+(3) PRINCÍPIO DA TRANSPARÊNCIA
+Base constitucional
+Art. 37, caput, CF
+Art. 70, CF
+LRF — transparência da gestão fiscal
+Conteúdo
+A transparência é requisito material da despesa 
+pública.
+(4) PRINCÍPIO REPUBLICANO
+Base
+Art. 1º, CF
+Interpretação
+Recursos públicos não podem ser apropriados 
+politicamente de modo opaco ou personalista.
+(5) SEPARAÇÃO DE PODERES
+Base
+Art. 2º, CF
+Problema identificado
+Distorção do processo orçamentário e deslocamento 
+informal de poder decisório para atores não 
+identificados.
+WWW.G7JURIDICO.COM.BR
+
+(6) DEVIDO PROCESSO ORÇAMENTÁRIO
+Base constitucional
+Arts. 165 e 166, CF
+Tese
+O orçamento exige previsibilidade, compatibilidade, motivação, controle, publicidade e 
+racionalidade.
+Conclusão do STF
+Inconstitucionalidade do modelo de orçamento secreto baseado em RP9.
+Determinações estruturais
+transparência integral
+identificação dos autores das indicações
+publicidade dos critérios de distribuição
+rastreabilidade da execução
+controle sobre beneficiários e objeto
+Atualização 2025/2026
+A ADPF 854 continuou a produzir efeitos estruturais sobre emendas parlamentares, 
+especialmente quanto a plano de trabalho, conta específica, controle e prestação de contas.
+WWW.G7JURIDICO.COM.BR
+
+IMPACTO SISTÊMICO NO DIREITO FINANCEIRO
+(1) Reforço da juridicidade do orçamento
+O orçamento deixa de ser visto como mera peça política e se consolida como ato jurídico-
+financeiro controlável.
+(2) Transparência como requisito de validade material
+Legalidade formal é insuficiente sem rastreabilidade e controle democrático.
+(3) Integração com a LRF
+A decisão reforça transparência fiscal, responsabilidade na gestão e controle da execução da 
+despesa.
+Leitura para magistratura
+Tese-chave: o STF declarou inconstitucional o orçamento secreto por violação à publicidade, 
+transparência, impessoalidade e republicanismo.
+Tese avançada: o julgamento constitucionaliza materialmente o orçamento e amplia o controle 
+judicial sobre práticas orçamentárias opacas.
+WWW.G7JURIDICO.COM.BR
+
+LEITURA OBRIGATÓRIA — ORÇAMENTO SECRETO E RP9
+BASE CONSTITUCIONAL E LEGAL
+• CF, arts. 1º, 2º, 37, caput, 70, 165 e 166.
+• LRF, arts. 48 e 48-A: transparência fiscal.
+• Lei nº 12.527/2011: publicidade e acesso à informação.
+• Regras constitucionais de emendas parlamentares e 
+execução orçamentária.
+JURISPRUDÊNCIA / SÚMULAS
+• ADPF 854/STF e conexas — inconstitucionalidade do 
+modelo RP9 sem transparência material.
+• Decisões de acompanhamento em 2024/2026: plano 
+de trabalho, conta específica, autoria e rastreabilidade.
+WWW.G7JURIDICO.COM.BR

@@ -1,0 +1,845 @@
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+INTENSIVO II 
+DIREITO PROCESSUAL CIVIL 
+FERNANDO GAJARDONI 
+AULA 1 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+ 
+Tema: Teoria Geral dos Procedimentos Especial, Negócio Jurídico Processual  
+ 
+Sumário 
+1. 
+Teoria geral dos procedimentos especiais 
+1.1. 
+Processo e procedimento: conceito e necessidade de se estabelecer a distinção no Brasil  
+1.2. 
+Falso federalismo e unificação dos problemas do processo na esfera da União – CPC/2015 
+1.3. 
+Modelos procedimentais cognitivos no CPC 
+1.4. 
+Modelos procedimentais executivos no CPC 
+1.5. 
+Modelos procedimentais de urgência no CPC (cautelar e tutela antecipada)  
+1.6. 
+Fundamento para a eleição dos procedimentos especiais 
+1.7. 
+Procedimentos especiais fungíveis e infungíveis 
+1.8. 
+Tipicidade, déficit procedimental e flexibilização do procedimento  
+2. 
+Negócio jurídico processual 
+2.1. 
+Classificação dos negócios processuais (03) 
+2.1.1. 
+Quanto à previsão legal específica 
+2.1.2. 
+Quanto ao momento 
+2.1.3. 
+Quanto ao conteúdo 
+2.2. 
+Condições dos negócios processuais (gerais e específicas) 
+2.2.1. 
+Condições gerais 
+2.2.2. 
+Condições específicas  
+2.3. 
+Controle de validade do NJP (art. 190, parágrafo único, do CPC) e desnecessidade de homologação pelo juiz (art. 200 do 
+CPC) 
+2.4. 
+Calendarização (art. 191 CPC) 
+PROCEDIMENTOS ESPECIAIS EM ESPÉCIE 
+1. 
+Ação de consignação em pagamento 
+1.1. 
+Generalidades de direito material  
+1.2. 
+Obrigações consignáveis (539 do CPC e 335 do CC) 
+1.3. 
+Hipótese de cabimento (334 e 335 do CC) 
+
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+1.4. 
+Efeitos da consignação (02 efeitos) 
+1.5. 
+Dois procedimentos 
+ 
+ 
+BLOCO 1 
+ 
+1. Teoria geral dos procedimentos especiais 
+ 
+1.1. Processo e procedimento: conceito e necessidade de se estabelecer a distinção no Brasil (arts. 22, I e 24, X 
+e XI, da CF) 
+ 
+No Brasil, a teoria dominante é de que o processo é uma entidade complexa. Isso porque ele é composto por mais de 
+um elemento. Isso porque o processo é composto de dois grandes elementos: relação jurídica processual + 
+procedimento (rito)  
+ 
+Relação jurídica processual 
+ 
+É um conjunto de direitos, deveres, ônus, obrigações, faculdades, que ligam os atores processuais entre si.  
+ 
+A relação jurídica processual é a subsistência do processo, o elemento intrínseco do processo. Sem ela, o processo não 
+teria esse monte de direitos, deveres, ônus, obrigações e faculdades que vemos.  
+ 
+Procedimento 
+ 
+Procedimento é a forma como os atos do processo se combinam no tempo e no espaço. 
+ 
+O processo se desenvolve em vários atos. A forma como se monta esses atos representa o procedimento.  
+ 
+O procedimento é a faceta extrínseca do processo, é a faceta visível. O que se vê desenvolvendo em juízo é o 
+procedimento, o rito.  
+ 
+O processo resulta da combinação desses dois elementos: relação jurídica processual e procedimento. Essa distinção 
+é relevante no Brasil, embora em outros países ela não tenha a mesma importância.  
+ 
+No Brasil, essa distinção é importante porque a Constituição Federal atribui à União competência privativa para legislar 
+sobre processo: 
+
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+ 
+Art. 22. Compete privativamente à União legislar sobre: 
+I - direito civil, comercial, penal, processual, eleitoral, agrário, marítimo, aeronáutico, espacial e do trabalho; 
+ 
+Quanto ao procedimento, a União define as normas gerais, enquanto os Estados e o Distrito Federal podem 
+estabelecer regras específicas, de acordo com suas particularidades locais e regionais. Veja: 
+ 
+Art. 24. Compete à União, aos Estados e ao Distrito Federal legislar concorrentemente sobre: 
+X - criação, funcionamento e processo do juizado de pequenas causas; 
+XI - procedimentos em matéria processual; 
+ 
+Isso significa na prática dizer que, em matéria de direito processual, a competência legislativa é privativa da União. 
+Quanto aos procedimentos em matéria processual, Estados e Distrito Federal também podem legislar, permitindo a 
+adoção de procedimentos adaptados às particularidades regionais. 
+ 
+1.2. Falso federalismo e unificação dos problemas do processo na esfera da União – CPC/2015 
+ 
+Apesar da competência dos Estados e do DF para legislar sobre procedimentos em matéria processual, essa 
+competência é pouco exercida. Na prática, há uma centralização legislativa na União, de modo que o CPC disciplina 
+tanto normas processuais gerais quanto regras de procedimento, aplicáveis em todo o território nacional 
+ 
+1.3. Modelos procedimentais cognitivos no CPC 
+ 
+O CPC prevê os processos de conhecimento e de execução.  
+ 
+O processo de conhecimento tem por finalidade declarar o direito e compreende dois grandes ritos: 
+ 
+a) Comum (arts. 318 e ss.) 
+ 
+É o procedimento padrão e mais amplo do processo de conhecimento, disciplinado a partir do art. 318 do CPC. 
+ 
+Art. 318. Aplica-se a todas as causas o procedimento comum, salvo disposição em contrário deste Código ou de lei. 
+Parágrafo único. O procedimento comum aplica-se subsidiariamente aos demais procedimentos especiais e ao 
+processo de execução. 
+ 
+
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+Na falta de regras dos demais procedimentos, se aplicam as regras do processo de conhecimento do rito comum.   
+ 
+b) Especiais (livro I da parte especial + lei extravagante) 
+ 
+São processos de conhecimento que não seguem o procedimento comum do art. 318 do CPC.  
+ 
+A maioria está prevista no Livro I da Parte Especial do CPC, embora também existam procedimentos especiais em 
+legislação extravagante, como o mandado de segurança (Lei nº 12.016/2009), a ação popular (Lei nº 4.717/1965), a 
+desapropriação e as ações previstas na Lei de Locações (Lei nº 8.245/1991). 
+ 
+Observações:  
+ 
+● O procedimento comum é subsidiariamente aplicável aos procedimentos especiais na ausência de regra 
+específica. 
+ 
+● Independentemente de o procedimento ser comum ou especial, a relação jurídica processual é a mesma. 
+ 
+1.4. Modelos procedimentais executivos no CPC 
+ 
+O processo de execução tem por finalidade satisfazer o direito. Para a execução, é necessária a existência de título 
+executivo, que pode ser judicial, decorrente do processo de conhecimento, ou extrajudicial. 
+ 
+Modelos procedimentos da execução: 
+ 
+a) Comuns  
+ 
+Compreendem as obrigações de: 
+● 
+pagar quantia (arts. 523 e 824); 
+● 
+fazer ou não fazer (arts. 536 e 814); 
+● 
+dar ou entregar coisa (arts. 538 e 806). 
+ 
+b) Especiais  
+ 
+Compreendem: 
+● 
+execução de alimentos (arts. 528 e 911); 
+
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+● 
+execução de quantia contra a Fazenda Pública (arts. 534 e 910); 
+● 
+execução contra devedor insolvente (art. 1.052 – ultratividade da lei processual revogada). 
+● 
+execução fiscal (lei nº 6.830) 
+ 
+1.5. Modelos procedimentais de urgência no CPC (cautelar e tutela antecipada)  
+ 
+As tutelas provisórias de urgência podem ter natureza cautelar (conservativa) ou antecipada (satisfativa). Quando 
+requeridas em caráter antecedente, há dois procedimentos: 
+ 
+a) Antecedentes (303/304 e 305/310) 
+ 
+Art. 303. Nos casos em que a urgência for contemporânea à propositura da ação, a petição inicial pode limitar-se ao 
+requerimento da tutela antecipada e à indicação do pedido de tutela final, com a exposição da lide, do direito que se 
+busca realizar e do perigo de dano ou do risco ao resultado útil do processo. 
+§ 1º Concedida a tutela antecipada a que se refere o caput deste artigo: 
+I - o autor deverá aditar a petição inicial, com a complementação de sua argumentação, a juntada de novos 
+documentos e a confirmação do pedido de tutela final, em 15 (quinze) dias ou em outro prazo maior que o juiz fixar; 
+II - o réu será citado e intimado para a audiência de conciliação ou de mediação na forma do art. 334 ; 
+III - não havendo autocomposição, o prazo para contestação será contado na forma do art. 335 . 
+§ 2º Não realizado o aditamento a que se refere o inciso I do § 1º deste artigo, o processo será extinto sem resolução 
+do mérito. 
+§ 3º O aditamento a que se refere o inciso I do § 1º deste artigo dar-se-á nos mesmos autos, sem incidência de novas 
+custas processuais. 
+§ 4º Na petição inicial a que se refere o caput deste artigo, o autor terá de indicar o valor da causa, que deve levar em 
+consideração o pedido de tutela final. 
+§ 5º O autor indicará na petição inicial, ainda, que pretende valer-se do benefício previsto no caput deste artigo. 
+§ 6º Caso entenda que não há elementos para a concessão de tutela antecipada, o órgão jurisdicional determinará a 
+emenda da petição inicial em até 5 (cinco) dias, sob pena de ser indeferida e de o processo ser extinto sem resolução 
+de mérito. 
+ 
+Art. 304. A tutela antecipada, concedida nos termos do art. 303 , torna-se estável se da decisão que a conceder não 
+for interposto o respectivo recurso. 
+§ 1º No caso previsto no caput , o processo será extinto. 
+§ 2º Qualquer das partes poderá demandar a outra com o intuito de rever, reformar ou invalidar a tutela antecipada 
+estabilizada nos termos do caput . 
+
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+§ 3º A tutela antecipada conservará seus efeitos enquanto não revista, reformada ou invalidada por decisão de mérito 
+proferida na ação de que trata o § 2º. 
+§ 4º Qualquer das partes poderá requerer o desarquivamento dos autos em que foi concedida a medida, para instruir 
+a petição inicial da ação a que se refere o § 2º, prevento o juízo em que a tutela antecipada foi concedida. 
+§ 5º O direito de rever, reformar ou invalidar a tutela antecipada, previsto no § 2º deste artigo, extingue-se após 2 
+(dois) anos, contados da ciência da decisão que extinguiu o processo, nos termos do § 1º. 
+§ 6º A decisão que concede a tutela não fará coisa julgada, mas a estabilidade dos respectivos efeitos só será afastada 
+por decisão que a revir, reformar ou invalidar, proferida em ação ajuizada por uma das partes, nos termos do § 2º 
+deste artigo. 
+ 
+CAPÍTULO III 
+DO PROCEDIMENTO DA TUTELA CAUTELAR REQUERIDA EM CARÁTER ANTECEDENTE 
+ 
+ Art. 305. A petição inicial da ação que visa à prestação de tutela cautelar em caráter antecedente indicará a lide e seu 
+fundamento, a exposição sumária do direito que se objetiva assegurar e o perigo de dano ou o risco ao resultado útil 
+do processo. 
+Parágrafo único. Caso entenda que o pedido a que se refere o caput tem natureza antecipada, o juiz observará o 
+disposto no art. 303 . 
+ 
+Art. 306. O réu será citado para, no prazo de 5 (cinco) dias, contestar o pedido e indicar as provas que pretende 
+produzir. 
+ 
+Art. 307. Não sendo contestado o pedido, os fatos alegados pelo autor presumir-se-ão aceitos pelo réu como ocorridos, 
+caso em que o juiz decidirá dentro de 5 (cinco) dias. 
+Parágrafo único. Contestado o pedido no prazo legal, observar-se-á o procedimento comum. 
+ 
+Art. 308. Efetivada a tutela cautelar, o pedido principal terá de ser formulado pelo autor no prazo de 30 (trinta) dias, 
+caso em que será apresentado nos mesmos autos em que deduzido o pedido de tutela cautelar, não dependendo do 
+adiantamento de novas custas processuais. 
+§ 1º O pedido principal pode ser formulado conjuntamente com o pedido de tutela cautelar. 
+§ 2º A causa de pedir poderá ser aditada no momento de formulação do pedido principal. 
+§ 3º Apresentado o pedido principal, as partes serão intimadas para a audiência de conciliação ou de mediação, na 
+forma do art. 334 , por seus advogados ou pessoalmente, sem necessidade de nova citação do réu. 
+§ 4º Não havendo autocomposição, o prazo para contestação será contado na forma do art. 335 . 
+ 
+
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+Art. 309. Cessa a eficácia da tutela concedida em caráter antecedente, se: 
+I - o autor não deduzir o pedido principal no prazo legal; 
+II - não for efetivada dentro de 30 (trinta) dias; 
+III - o juiz julgar improcedente o pedido principal formulado pelo autor ou extinguir o processo sem resolução de 
+mérito. 
+Parágrafo único. Se por qualquer motivo cessar a eficácia da tutela cautelar, é vedado à parte renovar o pedido, salvo 
+sob novo fundamento. 
+ 
+Art. 310. O indeferimento da tutela cautelar não obsta a que a parte formule o pedido principal, nem influi no 
+julgamento desse, salvo se o motivo do indeferimento for o reconhecimento de decadência ou de prescrição. 
+ 
+b) Incidentais (294, parágrafo único) (na verdade sem modelo) 
+ 
+ 
+Não constituem propriamente um modelo procedimental autônomo, pois são requeridas incidentalmente no processo 
+de conhecimento ou de execução, sem rito próprio. Além disso, as tutelas incidentais não possuem tipicidade. 
+ 
+Art. 294. A tutela provisória pode fundamentar-se em urgência ou evidência. 
+Parágrafo único. A tutela provisória de urgência, cautelar ou antecipada, pode ser concedida em caráter antecedente 
+ou incidental. 
+ 
+BLOCO 2  
+ 
+1.6. Fundamento para a eleição dos procedimentos especiais 
+ 
+Os procedimentos especiais justificam-se pelas particularidades objetivas e subjetivas ligadas ao direito material em 
+debate, que justificam tutelas jurisdicionais diferenciadas. Sua criação decorre, portanto, de uma opção legislativa à 
+luz das especificidades do direito material. 
+ 
+Ex.: Ação de alimentos (Lei nº 5.478/1968): possui procedimento especial e sumaríssimo, com audiência concentrada 
+para conciliação, defesa, réplica, provas e sentença. Demonstrado o vínculo que fundamenta a obrigação alimentar, 
+podem ser fixados alimentos provisórios, independentemente da urgência. O rito diferenciado justifica-se pela 
+natureza do direito material tutelado: o direito à vida. 
+ 
+
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+Ex.: Ações possessórias (arts. 554 e ss. do CPC): possuem procedimento especial em razão da proteção diferenciada 
+conferida à posse, que também funciona como forma de proteção da propriedade. Se o esbulho ou a turbação ocorrer 
+dentro de ano e dia, admite-se a concessão de liminar possessória antes da contestação do réu. 
+ 
+Ex.: Recuperação judicial e falência (Lei nº 11.101/2005): o procedimento especial justifica-se pela existência de 
+múltiplos credores e pela situação de crise do devedor. A falência possui natureza de execução coletiva, com satisfação 
+dos credores conforme as classes preferenciais, enquanto a recuperação judicial apresenta feição de processo 
+estrutural, buscando a preservação da empresa e dos empregos. 
+ 
+Princípio da adequação: trata-se de um princípio constitucional, corolário do devido processo legal, para que o 
+legislador, toda vez que observasse uma particularidade objetiva ou subjetiva no direito material, ele previsse um 
+procedimento especial.  
+ 
+O princípio da adequação tem como destinatário o legislador – federal e estadual (em razão do art. 24, inciso XI, da 
+CF). 
+ 
+1.7. Procedimentos especiais fungíveis e infungíveis 
+ 
+É possível substituir o procedimento especial pelo comum? Regra geral, sim, pois prevalece o entendimento de que 
+os procedimentos especiais são fungíveis.  
+ 
+Assim, quem pode o mais (utilizar o procedimento especial) pode o menos (optar pelo procedimento comum). 
+ 
+Ex.: É possível optar pelo procedimento comum em vez do especial, como nas ações possessórias e na ação de 
+alimentos. Na execução de alimentos, também é possível optar pelo rito da prisão ou pelo rito da penhora. 
+ 
+Porém, existem procedimentos especiais infungíveis, cuja substituição pelo procedimento comum comprometeria a 
+tutela jurisdicional. 
+ 
+Ex.: recuperação judicial. 
+ 
+Ex.: inventário e partilha. 
+ 
+Ex.: ação de divisão e demarcação.  
+ 
+
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+1.8. Tipicidade, déficit procedimental e flexibilização do procedimento  
+ 
+Pelo princípio da adequação, cabe ao legislador criar procedimentos especiais, considerando as particularidades do 
+direito material. Por isso, os procedimentos especiais são típicos, pois previstos em lei. 
+ 
+Contudo, o legislador não consegue acompanhar a velocidade do surgimento de novos direitos e relações jurídicas, 
+gerando situações de déficit procedimental, caracterizadas pela insuficiência ou ineficiência do procedimento 
+existente para assegurar a adequada tutela do direito material. 
+ 
+Diante do déficit procedimental, as partes e o juiz podem flexibilizar o procedimento estabelecido pelo legislador? 
+ 
+Sim. As partes e o juiz podem flexibilizar o procedimento, criando ou modificando regras procedimentais para adequá-
+lo às necessidades do caso concreto. 
+ 
+Modelos de flexibilização procedimental no CPC e doutrina 
+ 
+a) Flexibilização legal alternativa (JUIZ) – é o padrão. 
+ 
+A própria lei autoriza o juiz a adaptar o procedimento, oferecendo-lhe alternativas previamente estabelecidas. Assim, 
+há flexibilidade, mas dentro das opções previstas pelo legislador. 
+ 
+Ex.: art. 932 do CPC, que confere ao relator diferentes possibilidades de atuação na condução e julgamento do 
+processo; e julgamento conforme o estado do processo. 
+ 
+b) Flexibilização legal genérica (e mitigada) (139, VI e 327, § 2º, CPC) (JUIZ) 
+ 
+A lei autoriza o juiz a adaptar o procedimento sem prever previamente as alternativas, permitindo que escolha a 
+solução mais adequada ao caso concreto.  
+ 
+No Brasil, esse modelo é mitigado, restringindo-se a três hipóteses: 
+1. Dilatação dos prazos processuais – o juiz pode ampliá-los, mas não os reduzir (art. 139, VI); 
+2. Alteração da ordem de produção das provas (art. 139, VI); 
+3. Combinação de procedimentos, mediante utilização de técnicas de procedimentos especiais compatíveis com 
+o procedimento comum (art. 327, § 2º). 
+ 
+
+ 
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+c) Flexibilização judicial (JUIZ) (en. 35 da ENFAM) (ADPF 219) 
+ 
+É o modelo mais controvertido, por sua associação ao ativismo judicial. Permite ao juiz adaptar o procedimento mesmo 
+sem autorização legal expressa, quando o rito previsto se mostrar insuficiente ou ineficiente para a tutela do direito 
+material. 
+ 
+Fundamenta-se no devido processo legal e no princípio da adaptabilidade: se o legislador, pelo princípio da 
+adaptabilidade, não estabeleceu procedimento adequado, o juiz pode adaptá-lo às necessidades do caso concreto, 
+preservadas as garantias fundamentais do processo. 
+ 
+Enunciados ENFAM 35: Além das situações em que a flexibilização do procedimento é autorizada pelo art. 139, VI, do 
+CPC/2015, pode o juiz, de ofício, preservada a previsibilidade do rito, adaptá-lo às especificidades da causa, observadas 
+as garantias fundamentais do processo. 
+ 
+Ex.: ADPF 219 – execução invertida: o STF admitiu, nos Juizados Especiais Federais, que o juiz determine ao próprio 
+ente público devedor a apresentação dos cálculos necessários à execução, embora esse procedimento não estivesse 
+expressamente previsto em lei. 
+ 
+d) Flexibilização voluntária do procedimento (art. 190 CPC – cláusula geral de negócio jurídico processual) – 
+(PARTES) NEOLIBERALISMO PROCESSUAL (mitigação do hiperpublicismo) 
+ 
+As partes podem, conforme suas expectativas e as particularidades do caso, celebrar negócios jurídicos processuais, 
+adaptando o procedimento às suas necessidades. Nesse modelo, prevalece a autonomia das partes, cabendo ao juiz, 
+em regra, o controle da validade do negócio. 
+ 
+O art. 190 do CPC estabelece uma cláusula geral de negócio jurídico processual. Relaciona-se ao chamado 
+neoliberalismo processual, com mitigação do hiperpublicismo e valorização da autonomia das partes. 
+ 
+Art. 190. Versando o processo sobre direitos que admitam autocomposição, é lícito às partes plenamente capazes 
+estipular mudanças no procedimento para ajustá-lo às especificidades da causa e convencionar sobre os seus ônus, 
+poderes, faculdades e deveres processuais, antes ou durante o processo. 
+Parágrafo único. De ofício ou a requerimento, o juiz controlará a validade das convenções previstas neste artigo, 
+recusando-lhes aplicação somente nos casos de nulidade ou de inserção abusiva em contrato de adesão ou em que 
+alguma parte se encontre em manifesta situação de vulnerabilidade. 
+ 
+
+ 
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+BLOCO 3 
+ 
+2. Negócio jurídico processual 
+ 
+Negócio jurídico é a manifestação de vontade destinada a adquirir, modificar, extinguir, preservar ou exercer direitos. 
+ 
+O negócio jurídico processual é essa manifestação de vontade realizada no âmbito do processo. 
+ 
+2.1. Classificação dos negócios processuais (03) 
+ 
+Existem três grandes classificações 
+ 
+2.1.1. Quanto à previsão legal específica 
+ 
+a) Típicos: são os negócios processuais expressamente previstos em lei.    
+ 
+Eles podem ser:  
+ 
+i. 
+Bilaterais: há necessidade das vontades do autor e do réu manifestadas. Exemplos: foro de eleição 
+(art. 63), suspensão do processo por vontade das partes (art. 313, II), convenção sobre ônus da prova 
+(373, § 3º), convenção de arbitragem (art. 485, VII), crédito com juros reduzidos (arts. 15 e 16 da Lei 
+15.252/25), etc. 
+ 
+ii. 
+Unilaterais: basta a manifestação de uma das partes para que o negócio jurídico opere efeitos. 
+Exemplos: desistência do recurso (art. 998), reconhecimento jurídico do pedido (art. 487, III, “a”), 
+renúncia ao recurso (art. 999), etc. 
+ 
+iii. 
+Plurilaterais: são aqueles que para gerarem efeitos precisam da concordância das partes e de 
+terceiros. Não basta apenas a manifestação de vontade das partes, sendo necessária a manifestação 
+de vontade do terceiro.  Exemplos: sucessão do alienante ou cedente pelo adquirente ou cessionário 
+da coisa litigiosa (art. 109), calendarização (art. 191), etc. 
+ 
+b) Atípicos - cláusula geral de negócio jurídico processual (art. 190 CPC) – só convenções (negócios bilaterais) 
+ 
+
+ 
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+São convenções processuais bilaterais pelas quais as partes, de comum acordo, podem modificar regras 
+procedimentais não previamente previstas pelo legislador. O art. 190 do CPC funciona, assim, como cláusula geral de 
+negociação processual. 
+ 
+Ex.: as partes podem renunciar à denunciação da lide; convencionar prazo de 60 dias para interposição de apelação; 
+etc.  
+ 
+2.1.2. Quanto ao momento 
+ 
+a) Pré-processual: são aqueles celebrados antes do processo se iniciar. Antes de haver um litígio em juízo. Ex.: 
+convenção de arbitragem, foro de eleição, acordo de não denunciação a lide.  
+ 
+b) Processual (≅ compromisso arbitral): são aqueles celebrados no curso do processo. Ex.: acordo entre as 
+partes, em processo já em curso, que o prazo de apelação será de 60 dias.  
+ 
+2.1.3. Quanto ao conteúdo 
+ 
+a) Convenções sobre procedimento (art. 190, CPC, 1ª parte)  
+ 
+As partes podem modificar as regras do procedimento, adaptando o rito às particularidades do caso. 
+ 
+b) Convenções sobre situação jurídica (ônus, poderes, faculdades e deveres processuais) (art. 190, CPC, 2ª parte) 
+ 
+As partes podem convencionar sobre seus ônus, poderes, faculdades e deveres processuais, modificando a própria 
+relação jurídica processual. 
+ 
+Assim, o negócio jurídico processual é mais amplo que a flexibilização voluntária do procedimento, pois pode alcançar 
+tanto o rito quanto as relações jurídicas processuais das partes. 
+ 
+2.2. Condições dos negócios processuais (gerais e específicas) 
+ 
+2.2.1. Condições gerais 
+ 
+
+ 
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+O negócio jurídico processual é espécie do gênero negócio jurídico. A diferença está no objeto da manifestação de 
+vontade: enquanto o negócio jurídico em geral visa criar, modificar, resguardar ou extinguir direitos materiais, o 
+negócio jurídico processual produz esses efeitos sobre direitos processuais. 
+ 
+Por isso, seus requisitos dividem-se em: 
+ 
+● Gerais: aplicáveis a qualquer negócio jurídico, material ou processual; 
+● Específicos: próprios dos negócios jurídicos processuais. 
+ 
+Requisitos gerais de validade: agente capaz, objeto lícito, forma prescrita ou não defesa em lei e autonomia da 
+vontade. 
+ 
+a) Capacidade genérica das partes (art. 104, I, do CC – “seus”) (Enunciado 36 ENFAM) (REsp 1810444, 4ª T, Rel. 
+Min. LFS, j.  02.2021) 
+ 
+As partes somente podem negociar sobre situações jurídicas processuais que lhes pertençam, como seus direitos, 
+ônus, faculdades e deveres. 
+ 
+Ex.: podem renunciar à denunciação da lide, convencionar sobre a divisão das custas ou ampliar o prazo para apelação. 
+ 
+Não podem, contudo, dispor sobre poderes e deveres do juiz. 
+ 
+Ex.: não podem estipular prazo para o juiz decidir, afastar a aplicação de sanção por litigância de má-fé ou determinar 
+previamente a concessão de medida cautelar. 
+ 
+O STJ, no julgamento do REsp 1810444/SP, reconheceu a invalidade de convenção que vinculava previamente o juiz à 
+concessão de bloqueio de bens em caso de inadimplemento, pois as partes não podem dispor sobre o poder geral de 
+cautela do magistrado. 
+ 
+Enunciado 36: A regra do art. 190 do CPC/2015 não autoriza às partes a celebração de negócios jurídicos processuais 
+atípicos que afetem poderes e deveres do juiz, tais como os que: a) limitem seus poderes de instrução ou de sanção à 
+litigância ímproba; b) subtraiam do Estado/juiz o controle da legitimidade das partes ou do ingresso de amicus curiae; 
+c) introduzam novas hipóteses de recorribilidade, de rescisória ou de sustentação oral não previstas em lei; d) 
+estipulem o julgamento do conflito com base em lei diversa da nacional vigente; e e) estabeleçam prioridade de 
+julgamento não prevista em lei.  
+
+ 
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+ 
+b) Objeto lícito (arts. 104, II, 2035 do CC e art. 21, § 2º, da LA) (Enunciado 37 ENFAM)  
+ 
+O negócio jurídico processual deve respeitar as garantias constitucionais do processo, não podendo afastar ou 
+modificar normas de hierarquia constitucional. 
+ 
+Ex.: não se pode admitir prova ilícita, eliminar o contraditório, dispensar a fundamentação das decisões ou modificar 
+regras de competência absoluta. 
+ 
+Enunciado 37: São nulas, por ilicitude do objeto, as convenções processuais que violem as garantias constitucionais do 
+processo, tais como as que: a) autorizem o uso de prova ilícita; b) limitem a publicidade do processo para além das 
+hipóteses expressamente previstas em lei; c) modifiquem o regime de competência absoluta; e d) dispensem o dever 
+de motivação.  
+ 
+c) Forma (aplicação integrativa do art. 63, § 1º, do CPC e art. 4º, § 1º, da LA) – escrita ou reduzida a termo 
+(Enunciado 39 ENFAM) 
+ 
+Há divergência doutrinária quanto à forma dos negócios jurídicos processuais: 
+ 
+● 
+1ª posição: admite a celebração inclusive oral, diante da ausência de forma específica prevista no CPC; 
+ 
+● 
+2ª posição: exige forma escrita ou redução a termo, mediante aplicação integrativa das regras sobre eleição 
+de foro e cláusula compromissória. 
+ 
+A segunda posição é adotada pelo Enunciado 39 da ENFAM, segundo o qual não é válida convenção pré-processual 
+oral. 
+ 
+Enunciado 39: Não é válida convenção pré-processual oral (art. 4º, § 1º, da Lei n. 9.307/1996 e 63, § 1º, do CPC/2015).  
+ 
+BLOCO 04 
+ 
+d) Preservação da autonomia da vontade (art. 190, parágrafo único) 
+ 
+A manifestação de vontade deve ser livre e isenta de vícios. Por isso, o juiz deve controlar a validade do negócio jurídico 
+processual, recusando sua aplicação quando houver: 
+
+ 
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+ 
+● 
+nulidade ou anulabilidade: presença de vícios sociais ou do consentimento; 
+ 
+● 
+inserção abusiva em contrato de adesão: o negócio processual pode constar de contrato de adesão, desde 
+que a cláusula não seja abusivamente imposta ao aderente; 
+ 
+● 
+manifesta vulnerabilidade: relacionada à capacidade de compreender adequadamente o conteúdo e as 
+consequências da negociação processual, especialmente pela ausência de conhecimento ou assistência 
+jurídica. 
+ 
+Art. 190. Parágrafo único. De ofício ou a requerimento, o juiz controlará a validade das convenções previstas neste 
+artigo, recusando-lhes aplicação somente nos casos de nulidade ou de inserção abusiva em contrato de adesão ou em 
+que alguma parte se encontre em manifesta situação de vulnerabilidade. 
+ 
+ 
+2.2.2. Condições específicas  
+ 
+a) Partes plenamente (?) capazes (Enunciado 38 ENFAM) 
+ 
+Há duas posições sobre o significado de “plenamente capazes”: 
+ 
+● 
+1ª posição: a expressão reforça a exigência de autonomia da vontade e compreensão do negócio. Assim, o 
+incapaz pode celebrar negócio jurídico processual, desde que devidamente representado ou assistido. 
+ 
+● 
+2ª posição: “plenamente capaz” significa absolutamente capaz, restringindo os negócios processuais aos 
+maiores de 18 anos. O fundamento decorre, por analogia, da Lei de Arbitragem, visando proteger o incapaz 
+da criação de regras processuais distintas daquelas estabelecidas pelo legislador. 
+ 
+Crítica à 2ª posição: a vedação absoluta impede inclusive negócios processuais que possam ser favoráveis ao incapaz. 
+ 
+O Enunciado 38 da ENFAM adota a 2ª posição, estabelecendo que somente partes absolutamente capazes podem 
+celebrar convenção pré-processual atípica (arts. 190 e 191 do CPC). 
+ 
+b) Direitos que admitam autocomposição 
+ 
+
+ 
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+Regras de processo só poderiam ser modificadas quando o direito material também fosse sujeito a autocomposição.  
+ 
+ 
+i. 
+Fazenda Pública (art. 1º e §§ da Lei 9.307/96) 
+ 
+A Fazenda Pública pode celebrar negócios jurídicos processuais. Se pode celebrar convenção de arbitragem, afastando 
+a jurisdição estatal, também pode celebrar convenções processuais. 
+ 
+Quanto à necessidade de autorização legal: 
+ 
+● 
+Em causas de até 60 salários-mínimos, a celebração é sempre possível, diante da autorização prevista nas Leis 
+nº 10.259/2001 e nº 12.153/2009 para celebração de acordos; 
+ 
+● 
+Em causas de valor superior a 60 salários-mínimos, é possível mediante autorização legal específica do 
+respectivo ente público.  
+ii. 
+MP (art. 5º, § 6º, LACP, Res. CNMP 179/17, art. 17-B, da LIA e Res. CNMP 306/2025) 
+ 
+O Ministério Público pode celebrar negócios jurídicos processuais. Se possui legitimidade para celebrar acordos sobre 
+direito material, como o TAC, também pode, em regra, convencionar sobre matéria processual.  
+ 
+iii. Consumidor 
+ 
+O consumidor pode celebrar negócios jurídicos processuais, pois seus direitos são disponíveis. A ressalva recai sobre a 
+inserção abusiva de cláusula processual em contrato de adesão, hipótese em que o negócio não será válido. 
+ 
+ 
+iv. Dissídios individuais de trabalho (art. 2º, II, da Resolução TST 203/2016 X art. 507-A da CLT) 
+ 
+O art. 507-A da CLT admite arbitragem nos dissídios individuais envolvendo empregados cuja remuneração supere 
+duas vezes o teto do RGPS. Se, nessas hipóteses, admite-se a arbitragem, também seria possível, em tese, a celebração 
+de negócio jurídico processual. 
+ 
+Atenção: a Resolução TST nº 203/2016 veda os negócios jurídicos processuais no processo do trabalho, em razão da 
+hipossuficiência do trabalhador e do caráter protetivo da legislação trabalhista. 
+ 
+BLOCO 05 
+ 
+
+ 
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+2.3. Controle de validade do NJP (art. 190, parágrafo único, do CPC) e desnecessidade de homologação pelo juiz 
+(art. 200 do CPC) 
+ 
+Ao juiz cabe apenas o controle de validade do NJP, verificando o preenchimento de seus requisitos. Se válido, deve 
+aplicá-lo; se inválido, recusará sua aplicação. O negócio jurídico processual independe de concordância ou 
+homologação judicial, produzindo efeitos conforme a vontade das partes. 
+ 
+Art. 200. Os atos das partes consistentes em declarações unilaterais ou bilaterais de vontade produzem 
+imediatamente a constituição, modificação ou extinção de direitos processuais. 
+Parágrafo único. A desistência da ação só produzirá efeitos após homologação judicial. 
+ 
+Art. 190. Versando o processo sobre direitos que admitam autocomposição, é lícito às partes plenamente capazes 
+estipular mudanças no procedimento para ajustá-lo às especificidades da causa e convencionar sobre os seus ônus, 
+poderes, faculdades e deveres processuais, antes ou durante o processo. 
+Parágrafo único. De ofício ou a requerimento, o juiz controlará a validade das convenções previstas neste artigo, 
+recusando-lhes aplicação somente nos casos de nulidade ou de inserção abusiva em contrato de adesão ou em que 
+alguma parte se encontre em manifesta situação de vulnerabilidade. 
+ 
+2.4. Calendarização (art. 191 CPC) 
+ 
+a) Negócio jurídico processual típico 
+ 
+Permite a fixação prévia de datas para a prática dos atos processuais, dispensando novas intimações para os atos já 
+calendarizados. 
+ 
+b) Bilateral ou plurilateral (o papel da vontade do juiz) 
+ 
+A calendarização depende da concordância do juiz, inclusive porque sua estrutura pode inviabilizar o cumprimento 
+das datas fixadas. 
+ 
+Há divergência sobre sua natureza bilateral ou plurilateral. O professor defende ser bilateral, pois a vontade do juiz 
+não integra o negócio jurídico processual.  
+ 
+c) Imposição? (negativo) 
+ 
+
+ 
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+A calendarização não pode ser imposta: nem as partes podem obrigar o juiz a adotá-la, nem o juiz pode impô-la às 
+partes. 
+ 
+PROCEDIMENTOS ESPECIAIS EM ESPÉCIE 
+ 
+1. Ação de consignação em pagamento 
+ 
+1.1. Generalidades de direito material  
+ 
+A consignação em pagamento decorre de situação peculiar de direito material: o devedor pretende cumprir a 
+obrigação, mas encontra impedimento para realizar o pagamento. Essa particularidade justifica a existência de 
+procedimento específico. 
+ 
+1.2. Obrigações consignáveis (539 do CPC e 335 do CC) 
+ 
+Das três espécies de obrigação — pagar quantia, entregar coisa e fazer ou não fazer — somente são consignáveis as 
+duas primeiras. Assim, não cabe consignação em pagamento de obrigação de fazer ou não fazer. 
+ 
+1.3. Hipótese de cabimento (334 e 335 do CC) 
+ 
+a) Mora accipiens (335, I, II e III do CC) 
+ 
+É a mora do credor, caracterizada quando o devedor pretende cumprir a obrigação, mas não consegue porque o credor 
+recusa o pagamento ou a quitação, é incapaz ou encontra-se em local incerto ou não sabido. 
+ 
+Art. 335. A consignação tem lugar: 
+I - se o credor não puder, ou, sem justa causa, recusar receber o pagamento, ou dar quitação na devida forma; 
+II - se o credor não for, nem mandar receber a coisa no lugar, tempo e condição devidos; 
+III - se o credor for incapaz de receber, for desconhecido, declarado ausente, ou residir em lugar incerto ou de acesso 
+perigoso ou difícil; 
+ 
+b) Incognitiio (335, IV e V do CC) 
+ 
+Caracteriza-se pela dúvida ou incerteza sobre quem deve receber o pagamento, ou pela existência de litígio sobre seu 
+objeto. Para evitar o pagamento indevido, o devedor realiza a consignação em juízo. 
+
+ 
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+ 
+Art. 335. A consignação tem lugar: 
+IV - se ocorrer dúvida sobre quem deva legitimamente receber o objeto do pagamento; 
+V - se pender litígio sobre o objeto do pagamento. 
+ 
+1.4. Efeitos da consignação (02 efeitos) 
+ 
+A consignação em pagamento produz dois efeitos principais: 
+ 
+a) Extinção da obrigação: é o efeito primário da consignação, previsto no art. 334 do CC. 
+b) Afastamento dos efeitos da mora: 
+o 
+obrigação de pagar quantia: afasta a incidência dos juros de mora; 
+o 
+obrigação de entregar coisa: afasta do devedor os riscos decorrentes do perecimento da coisa após a 
+consignação. 
+ 
+1.5. Dois procedimentos  
+ 
+A consignação em pagamento pode ocorrer por duas vias: 
+ 
+a) Extrajudicial (art. 539 do CPC): depósito da quantia devida fora do Poder Judiciário. 
+ 
+b) Judicial: realizada por meio da ação de consignação em pagamento. 
+ 
+ 
+ 

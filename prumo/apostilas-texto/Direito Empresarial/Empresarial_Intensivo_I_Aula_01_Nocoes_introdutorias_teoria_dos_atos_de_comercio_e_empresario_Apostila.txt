@@ -1,0 +1,1261 @@
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+DIREITO EMPRESARIAL 
+ALEXANDRE GIALUCCA 
+AULA 1 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+ 
+ 
+Tema: Direito Empresarial – Noções Introdutórias e conceituais 
+ 
+ 
+Sumário 
+ 
+ 
+1. 
+Direito Comercial no Brasil 
+1.1. Código Comercial de 1850 e a “Teoria dos atos de comércio” 
+2. 
+Empresário 
+2.1. Incidência do Conceito de Empresário 
+2.2. Conceito de Empresário 
+2.3. Equiparados a Empresário 
+3. 
+ Agentes econômicos excluídos do conceito de empresário 
+3.1. Profissional Intelectual 
+3.2. Sociedade de Advogados 
+3.3. Exercente de atividade rural sem registro na junta comercial: 
+3.4. Sociedades cooperativas 
+4. 
+Conceito de Empresa 
+5. 
+Empresário Individual 
+5.1. Conceito  
+5.2. Requisitos 
+5.3. Hipóteses excepcionais para o incapaz ser empresário individual 
+5.4. Responsabilidade do empresário individual 
+5.5. Empresário individual casado 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+ 
+DICA – INDICAÇÃO DE BIBLIOGRAFIA: 
+ 
+ 
+ 
+ 
+ 
+BLOCO 1 
+ 
+1. Direito Comercial no Brasil: 
+ 
+Iniciaremos fazendo uma introdução acerca do Direito Empresarial antes do CC de 2002.  
+ 
+1.1. Código Comercial de 1850 e a “Teoria dos atos de comércio”. 
+ 
+O Código Comercial de 1850, assim como a grande maioria dos códigos editados nos anos 1800, adotou a teoria francesa 
+dos atos de comércio, por influência da codificação napoleônica. Trata-se da chamada Teoria dos Atos de Comércio.  
+ 
+O Código Comercial de 1850, traz três capítulos:  
+ 
+✓ Parte I – Do Comércio em Geral – Nessa parte, o Código Comercial definiu a figura do “comerciante”. Tratava-se 
+daquele que exercia a “mercancia” (atos de comércio) de forma habitual, como sua profissão. Além disso, também 
+se regulou a figura da “sociedade comercial”.  
+ 
+✓ Parte II – Do Comércio Marítimo;  
+
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+ 
+✓ Parte III – Das Quebras – Aqui, cabe uma observação: A parte terceira, do Código Comercial de 1850,  já havia 
+sido revogada pelo Decreto-Lei 766/45 (antiga Lei de Falência), que regulava os temas “falência” e “concordata”. 
+Desse modo, o Código Comercial de 1850, era aplicado apenas em sua parte I e II, uma vez que no que tange aos 
+temas “falência e concordata” se aplicava o Decreto-Lei 766/45.  
+ 
+No Código Comercial de 1850, o “comerciante” era, necessariamente, pessoa física. Ao passo que, a “sociedade comercial” 
+era uma pessoa jurídica. Mas, para que fossem classificados como “comerciante” ou “sociedade comercial”, 
+respectivamente, ainda era preciso exercer a mercancia (atos de comércio) de forma habitual, como profissão.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Perceba, então, que os chamados “atos de comércio” estavam presentes tanto para classificar o “comerciante”, quanto 
+a “sociedade comercial”. Portanto, surge a seguinte dúvida: O que seria considerado “atos de comércio”?  
+ 
+ 
+O Código Comercial de 1850 não previa o que se considerava “atos de comércio”. Portanto, o legislador logo cuidou de 
+fazê-lo, no Regulamento 737, também de 1850.  
+ 
+Segundo o art. 19 do referido diploma legislativo, considerava-se “mercancia' (atos de comércio):  
+ 
+“§ 1° a compra e venda ou troca de efeitos móveis ou semoventes para os vender por grosso ou 
+a retalho, na mesma espécie ou manufaturados, ou para alugar o seu uso; 
+ 
+§ 2° as operações de câmbio, banco e corretagem; 
+ 
+§ 3.° as empresas de fábricas; de comissões; de depósito; de expedição, consignação, e 
+transporte de mercadorias; de espetáculos públicos; 
+ 
+Pessoa física  
+Atos de Comércio   
+Habitualidade    
+Comerciante   
+Pessoa jurídica 
+Atos de Comércio   
+Habitualidade    
+Sociedade 
+Comercial  
+
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+§ 4 ° os seguros, fretamentos, riscos e quaisquer contratos relativos ao comércio marítimo; 
+ 
+§ 5° a armação e expedição de navios." 
+ 
+ 
+ 
+ 
+O rol trazido pelo art. 19, acima mencionado, era taxativo. Dessa forma, outras atividades que não estavam enumeradas 
+no rol do art. 19 do Decreto 737/1850, NÃO eram consideradas como “atos de comércio”, ou seja, atividades mercantis. 
+E isso desencadeou um sério problema. Isso porque, a pessoa física que praticasse uma atividade fora das elencadas neste 
+rol, NÃO seria reconhecida como “comerciante”, e em sendo pessoa jurídica – NÃO poderia ser classificada como 
+“sociedade comercial”.  Exemplo: a compra e venda imobiliária não estava prevista no referido rol. Portanto, a venda 
+imobiliária não constituía atividade comercial. Se tal atividade fosse praticada por uma pessoa física, esta não seria 
+enquadrada como “comerciante”. E, se tal atividade fosse desempenhada por uma pessoa jurídica, esta não seria 
+enquadrada como “sociedade comercial”. Pode surgir a dúvida acerca de quais seriam as consequências ou problemas 
+que podem surgir do fato de não se classificar uma dada atividade como “atos de comércio” e, consequentemente, quem 
+os pratica como “comerciante” ou “sociedade comercial”. Pois bem, a conseqüência prejudicial é a de que antes do 
+CC/2002 aplicava-se a Lei de Falência e Concordata (Decreto-Lei 766/45), que preconizava que somente poderia ter o 
+benefício de concordata o “comerciante” ou a “sociedade comercial” – ficando de fora deste beneficio, portanto, aqueles 
+que não se enquadrassem como comerciantes e sociedades comerciais.  
+ 
+ 
+ 
+Percebeu-se, então, que a noção do direito comercial fundada exclusiva ou preponderantemente na figura dos atos de 
+comércio, com o passar do tempo, mostrou-se uma noção totalmente ultrapassada, já que a não correspondia com as 
+inúmeras atividades existentes no do mercado. Sobretudo após a Revolução Industrial, que acarretou no surgimento de 
+diversas outras atividades econômicas relevantes, e muitas delas não estavam compreendidas no conceito de “ato de 
+comércio” ou de “mercancia”, e ficavam de fora da aplicação da Lei de Falência e Concordata.  
+ 
+Em 1942, ou seja, mais de um século após a edição da codificação napoleônica, a Itália edita um novo Código Civil, 
+trazendo enfim um novo sistema delimitador da incidência do regime jurídico comercial: a teoria da empresa. A referida 
+Teoria foi adotada no Brasil, no CC/2002. Veja:  
+ 
+TEORIA DOS ATOS DE COMÉRCIO – ART. 19, REGULAMENTO 737/45 (ROL TAXATIVO):
+TEORIA DA EMPRESA – ART. 2045, CC/2002 
+
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+Art. 2.045. Revogam-se a Lei no 3.071, de 1º de janeiro de 1916 - Código Civil e a Parte Primeira 
+do Código Comercial, Lei no 556, de 25 de junho de 1850. 
+ 
+ 
+ 
+Com a adoção da teoria da Empresa, pelo CC/2002, não temos mais a aplicação da Teoria dos Atos de Comércio, que 
+comtemplava as figuras do “comerciante” e da “sociedade comercial”. Agora, em seu lugar temos a figura do 
+“empresário” – própria da Teoria da Empresa. 
+ 
+ 
+ 
+ 
+ATENÇÃO: Perceba que, o CC/2002, revogou apenas a Parte Primeira do Código Comercial. Lembre-se que, a 
+Parte Terceira já havia sido revogada pela Lei de Falências e Concordata (Decreto-Lei 766/45). Desse modo, estando 
+revogadas a Parte Primeira e a Parte Terceira, continua em vigor a Parte Segunda que trata do Comércio Marítimo.  
+JÁ CAIU EM PROVA.... 
+ 
+(TJ Minas Gerais – 2012) 71.  Com a vigência do Novo Código Civil, à luz do artigo 966, é correto afirmar que o Direito 
+brasileiro concluiu a transição para a: 
+ 
+(A) “teoria da empresa”, de matriz francesa. 
+(B) “teoria da empresa”, de matriz italiana. 
+(C) “teoria dos atos de comércio”, de matriz francesa. 
+(D) “teoria dos atos de comércio”, de matriz italiana. 
+ 
+(DEFENSORIA – ES – 2012 (cespe): 33 - No Código Comercial do Império do Brasil, adotou-se, por influência dos 
+códigos francês, espanhol e português, a teoria dos atos de comércio, no que se refere à sua abrangência e aplicação.  
+ 
+Gabarito: Errada - No Brasil, vimos que a nossa primeira regulamentação é o Código Comercial de 1850, que segue 
+a influência do Código Francês de 1808, adotando o critério objetivista da teoria dos atos de comércio. Com o 
+advento do CC/02, por influência do Código Civil Italiano de 1942. 
+GABARITO: B  
+GABARITO: ERRADO 
+
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+2. Empresário: 
+ 
+2.1. Incidência do Conceito de Empresário:  
+ 
+ 
+                                          PESSOA FÍSICA → EMPRESÁRIO INDIVIDUAL  
+ 
+ 
+ 
+                                         PESSOA JURÍDICA:  
+ 
+ 
+→ SOCIEDADE EMPRESÁRIA 
+ 
+→ EIRELI: Não existe mais!!! 
+OBSERVAÇÃO IMPORTANTE – EMPRESÁRIO – PESSOA FÍSICA – CNPJ:  
+ 
+Vimos que a atividade empresarial pode ser exercida por empresário individual ou sociedade empresária. No caso do 
+empresário individual, a atividade empresarial respectiva é promovida por pessoa física singular (art. 966 do Código 
+Civil). Veja:  
+ 
+Art. 966. Considera-se empresário quem exerce profissionalmente atividade econômica 
+organizada para a produção ou a circulação de bens ou de serviços. 
+ 
+Parágrafo único. Não se considera empresário quem exerce profissão intelectual, de 
+natureza científica, literária ou artística, ainda com o concurso de auxiliares ou 
+colaboradores, salvo se o exercício da profissão constituir elemento de empresa. 
+ 
+Sobre o tema, convém ressaltar que o empresário individual NÃO tem natureza de pessoa jurídica, a despeito de poder 
+ter inscrição no Cadastro Nacional de Pessoa Jurídicas (CNPJ). Essa possibilidade é conferida apenas para que seja 
+submetido ao mesmo tratamento tributário concedido a outras pessoas jurídicas que exercem atividade 
+empresária. 
+ 
+Dessa forma, desnecessária a instauração de incidente de desconsideração da personalidade jurídica, uma vez que 
+tal instituto apenas tem razão de existir quando há separação do patrimônio da pessoa jurídica e de seus sócios. 
+
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+2.2. Conceito de Empresário:  
+ 
+Como vimos, o Código Civil de 2002 adotou a teoria da empresa em substituição à antiga teoria dos atos de comércio, 
+portanto, não utilizam mais as expressões “ato de comércio” e “comerciante”, que foram substituídas pelas expressões 
+“empresa” e “empresário”.  
+ 
+O conceito de empresário encontra-se previsto no art. 966 do Código Civil: (...) “considera-se empresário quem exerce 
+profissionalmente atividade econômica organizada para a produção ou a circulação de bens ou de serviços”.  
+ 
+Desse conceito, podemos extrair, portanto, os principais elementos indispensáveis caracterização de “empresário”, os 
+quais passamos a analisar. 
+Elementos do art. 966, CC:    
+ 
+a. Profissionalmente: Somente será considerado “empresário”, aquele que exercer determinada atividade 
+econômica de forma profissional, ou seja, que fizer do exercício daquela atividade a sua profissão habitual. Quem 
+
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+exerce determinada atividade econômica de forma esporádica, por exemplo, não será considerado empresário, 
+Mesmo sendo abrangido, portanto, pelo regime jurídico empresarial. 
+ 
+ 
+Continuaremos a analisar os elementos que caracterizam o “empresário”.  
+ 
+b. Atividade econômica: empresa é uma atividade exercida com intuito lucrativo. Afinal, conforme veremos, é 
+característica intrínseca das relações empresariais a onerosidade. Mas não é só à ideia de lucro que a expressão 
+atividade econômica remete. Ela indica também que o empresário, sobretudo em função do intuito lucrativo de 
+sua atividade, é aquele que assume os riscos técnicos e econômicos de sua atividade. 
+ 
+BLOCO 2 
+ 
+ 
+c. Organizada: significa  que “empresário” é aquele que articula os fatores de produção (capital, mão de obra, 
+insumos e tecnologia). O exercício de empresa pressupõe, necessariamente, a organização de pessoas e meios 
+para o alcance da finalidade almejada.  
+ 
+ 
+ 
+ 
+  JÁ CAIU NA PROVA... 
+ 
+TJPI – 2012 – JUIZ. Com relação ao empresário, assinale a opção correta. 
+ 
+a) É considerado empresário individual o comerciante que leve, ele mesmo, a mercadoria comercializada até a 
+residência dos potenciais consumidores. 
+b) Não é considerada empresária a pessoa que organiza episodicamente a produção de certa mercadoria, ainda que 
+destinada à venda no mercado. 
+c) Por força de lei, aplicam-se aos sócios da sociedade empresária as regras próprias do empresário individual. 
+d) O menor com dezesseis anos de idade que não seja emancipado somente poderá dar início a empresa mediante 
+autorização de juiz. 
+e) É considerada empresária a pessoa que, exercendo profissão intelectual de natureza artística, contrate empregados 
+para auxiliá-la no trabalho. 
+GABARITO: B 
+
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+Organização empresarial = reunião harmoniosa dos 4 fatores de produção:  
+ 
+1. Mão de obra;  
+2. Matéria prima/insumos; 
+3. Capital 
+4. Tecnologia  
+ 
+Exemplo: Churrascaria = capital para comprar mesas, cadeiras, pratos, talheres, site, cardápio, etc. Além disso, será 
+preciso mão de obra. Em seguida, será preciso comprar matéria prima, ou seja, é preciso comprar as carnes. E, por fim, é 
+preciso tecnologia.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+ 
+ 
+d. Produção ou circulação de bens ou de serviços: Por fim, a última expressão destacada demonstra a abrangência 
+da teoria da empresa, em contraposição à antiga teoria dos atos de comércio, a qual, como visto, restringia o 
+âmbito de incidência do regime jurídico comercial a determinadas atividades econômicas elencadas na lei (rol 
+taxativo). Para a teoria da empresa, em contrapartida, qualquer atividade econômica poderá, em princípio, 
+submeter-se ao regime jurídico empresarial, bastando que seja exercida profissionalmente, de forma organizada 
+e com intuito lucrativo. Sendo , assim, a expressão produção ou circulação de bens ou de serviços deixa claro que 
+nenhuma atividade econômica está excluída, a priori, do âmbito de incidência do direito empresarial. Além disso, 
+é possível concluir que só restará caracterizada a empresa quando a produção ou circulação de bens ou serviços 
+destinar-se ao mercado e não ao consumo próprio.  
+ 
+ 
+ 
+OBSERVAÇÃO: Alguns autores, como o Professor Fábio Ulhôa Coelho, ao analisar o requisito da 
+organização para a caracterização da empresa, chega a afirmar que não se deve considerar como empresário 
+aquele que não organiza nenhum dos fatores de produção. Ocorre que, há novas formas de se explorar a 
+atividade econômica e em razão disso, a ideia fechada de que a organização dos fatores de produção é 
+absolutamente imprescindível para a caracterização do empresário vem perdendo força no atual contexto da 
+economia capitalista. Com efeito, basta citar o caso dos microempresários, os quais, não raro, exercem 
+atividade empresarial única ou preponderantemente com trabalho próprio. Pode-se citar também o caso dos 
+empresários virtuais, que muitas vezes atuam completamente sozinhos, resumindo-se sua atividade à 
+intermediação de produtos ou serviços por meio da internet. Contudo, para fins de concurso, deve-se adotar o 
+entendimento de que, para ser considerado empresário é imprescindível o elemento “organização”.  
+
+ 
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+ 
+ 
+2.3. Equiparados a Empresário:  
+ 
+ 
+O Código Civil também se preocupou em dar um tratamento especial ao exercício de atividade econômica rural, excluindo 
+aqueles que se dedicam a tal atividade da obrigatoriedade de registro na Junta Comercial, prevista no art. 967 do Código.  
+ 
+  JÁ CAIU NA PROVA...  
+ 
+TJ/RS 2018 -  artigo 966 do Código Civil define como empresário aquele que exerce: 
+ 
+(a) atividade profissional econômica organizada com a finalidade de produção ou circulação de bens ou de serviços. 
+(b) atividade eventual econômica, organizada com a finalidade de circulação de bens ou serviços. 
+(c) atividade profissional organizada com a finalidade de produção ou circulação de bens ou de serviços. 
+(d) atividade profissional econômica organizada com a finalidade de produção e circulação de bens ou de serviços. 
+(e) atividade eventual econômica não organizada com a finalidade de produção e circulação de bens ou de serviços. 
+ 
+ 
+ 
+(CESPE - 2013 - TJ-MA - Juiz) Assinale a opção correta referente ao direito de empresa.  
+ 
+a) O adquirente de um estabelecimento responde pelo pagamento dos débitos anteriores à transferência do bem, desde que 
+regularmente contabilizados, continuando o devedor primitivo solidariamente obrigado, pelo prazo de seis meses, a pagar os 
+créditos vencidos a partir da publicação, e os demais, a partir da data do vencimento. 
+b) De acordo com disposição expressa do novo Código Civil, o incapaz não pode exercer atividade empresarial. 
+c) De acordo com o Código Civil, considera-se empresário quem exerce profissionalmente atividade econômica organizada para 
+a produção ou a circulação de bens ou serviços. Segundo a doutrina, organização é entendida como a cumulação necessária de 
+capital, mão de obra, insumos e tecnologia. 
+d) O Código Civil reconhece a figura da empresa individual de responsabilidade limitada, constituída por uma única pessoa 
+natural titular da totalidade do capital social subscrito, que deverá ser igual ou superior a cem vezes o maior salário-mínimo 
+vigente no país. 
+ 
+ 
+GABARITO: A 
+GABARITO: C 
+
+ 
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+Todo empresário, antes de iniciar o exercício da atividade empresarial, tem que se registrar na Junta ;Comercial, seja 
+empresário individual ou sociedade empresária. Para aqueles que exercem atividade econômica rural, todavia, o Código 
+Civil concedeu a faculdade de se registrar ou não perante a Junta Comercial da sua unidade federativa.  
+ 
+Assim sendo, se aquele que exerce atividade econômica Rural e não se registrar na Junta Comercial, será considerado 
+empresário, para os efeitos legais (por exemplo, se submeterá ao regime jurídico da Lei 11.101/2005, que trata da falência 
+e da recuperação judicial e extrajudicial).  
+ 
+Ressalta-se que, se ele optar por se registrar, será considerado empresário para todos os efeitos legais. Esta regra está 
+contida no art. 971 do Código Civil:  
+ 
+Art. 971. O empresário, cuja atividade rural constitua sua principal profissão, pode, observadas 
+as formalidades de que tratam o art. 968 e seus parágrafos, requerer inscrição no Registro 
+Público de Empresas Mercantis da respectiva sede, caso em que, depois de inscrito, ficará 
+equiparado, para todos os efeitos, ao empresário sujeito a registro. 
+ 
+ 
+O §único do art. 971, CC, ainda, preceitua que:  
+ 
+Art. 971, § único. Aplica-se o disposto no caput deste artigo à associação que desenvolva 
+atividade futebolística em caráter habitual e profissional, caso em que, com a inscrição, será 
+considerada empresária, para todos os efeitos.        (Incluído pela Lei nº 14.193, de 2021) 
+ 
+Dessa forma, se um time de futebol na condição de Associação optar por fazer a inscrição na Junta Comercial será 
+considerado “empresário” para todos os efeitos. Ou seja, tanto aquele que desempenha atividade rural quanto aqueles 
+que desempenham atividade futebolística são equiparados à empresários para todos os fins, podendo inclusive requerer 
+falência.  
+ 
+3.  Agentes econômicos excluídos do conceito de empresário 
+ 
+Temos enfatizado, até aqui, que a teoria da empresa, como critério delimitador do âmbito de incidência do direito 
+empresarial, superou uma grande deficiência da antiga teoria dos atos de comércio, a qual acarretava um tratamento 
+anti-isonômico dos agentes econômicos, na medida em que certas atividades, como a prestação de serviços e a 
+negociação imobiliária, eram excluídas do regime jurídico comercial, fazendo com que seus exercentes não gozassem das 
+
+ 
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+mesmas prerrogativas conferidas àqueles abrangidos pelo direito comercial de então, como por exemplo, requerer 
+concordata.  
+ 
+Vimos que, a teoria da empresa, sem se preocupar em estabelecer um rol de atividades sujeitas ao regime jurídico 
+empresarial, optou por fixar um critério material para a conceituação do empresário.  
+ 
+A teoria da empresa, opta por não excluir, em princípio, nenhuma atividade econômica do seu âmbito de incidência. 
+Ocorre que esse critério - previsto no art. 966 do Código Civil - não se aplica a determinados agentes econômicos 
+específicos, situação essa prevista no §único do art. 966, CC. Veja:  
+ 
+Art. 966, § único, CC. Não se considera empresário quem exerce profissão intelectual, de 
+natureza científica, literária ou artística, ainda com o concurso de auxiliares ou colaboradores, 
+salvo se o exercício da profissão constituir elemento de empresa. 
+ 
+ 
+Isso significa dizer que o conceito de empresário previsto no art. 966 do Código Civil, que, em princípio, parece englobar 
+toda e qualquer pessoa, física (empresário individual) ou jurídica (sociedade empresária), que exerça toda e qualquer 
+atividade econômica organizada, não abrange toda e qualquer atividade econômica, conforme previsto no art. 966, 
+§único, CC. Ou seja, existem agentes econômicos que, a despeito de exercerem atividades econômicas, não são 
+considerados empresários pelo legislador. 
+ 
+Esses agentes econômicos (indivíduos e sociedades que exercem atividade econômica não empresarial) não são 
+considerados empresários pelo Código Civil.  
+ 
+Como não são classificados como empresários, a nomenclatura que deve ser utilizada para designar tais agentes 
+econômicos será:  
+ 
+▪ 
+Se pessoa física: Autônomo ou profissional liberal.  
+▪ 
+Se pessoa jurídica: Sociedade simples – por força do que dispõe o art. 982, CC. Veja:  
+ 
+Art. 982. Salvo as exceções expressas, considera-se empresária a sociedade que tem por objeto 
+o exercício de atividade própria de empresário sujeito a registro (art. 967); e, simples, as demais. 
+ 
+Trata-se de um método de exclusão – se não for classificada como sociedade empresária, por exclusão será considerada 
+sociedade simples.  
+
+ 
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+ 
+Basicamente, tais agentes são:  
+ 
+3.1. Profissional Intelectual:  
+ 
+ 
+Art. 966, Parágrafo único do CC - Não se considera empresário quem exerce profissão 
+intelectual, de natureza científica, literária ou artística, ainda com o concurso de auxiliares ou 
+colaboradores, salvo se o exercício da profissão constituir elemento de empresa. 
+ 
+ 
+A situação específica dos profissionais intelectuais, também chamados de profissionais liberais, está disciplinada no art. 
+966, parágrafo único, do Art. 966, CC: “não se considera empresário quem exerce profissão intelectual, de natureza 
+científica, literária ou artística, ainda com o concurso ; de auxiliares ou colaboradores, salvo se o exercício da profissão 
+constituir  elemento de empresa”.  
+ 
+Exemplo: advogados, médicos, professores etc.  
+ 
+Desse modo, o Código Civil prevê que o profissional intelectual que apenas exerce a sua atividade intelectual, ainda que 
+com o intuito de lucro e mesmo contratando alguns auxiliares, NÃO será considerado empresário para os efeitos legais.  
+ 
+A ideia é de que, no exercício de profissão intelectual, o essencial é a atividade pessoal do agente econômico, o que não 
+acontece com o empresário. Para os profissionais intelectuais, em regra, não se visualiza essa organização dos fatores de 
+produção, ou seja, exercem suas atividades sem a necessidade de organizar um estabelecimento empresarial, vale dizer, 
+sem a necessidade, por exemplo, de contratar funcionários, de criar uma marca, de fixar um ponto de negócio etc. (é o 
+caso do músico que toca em festas de casamento, do professor que ministra aulas particulares, dentre outras situações). 
+É por essa razão, em suma, que o profissional intelectual, em regra, não é considerado empresário segundo os 
+fundamentos da teoria da empresa, adotada pelo nosso atual Código Civil.  
+ 
+A profissão intelectual se subdivide em:    
+ 
+ 
+  
+  
+             Profissão intelectual 
+  
+ 
+ 
+ 
+Cientifica – exemplo: veterinário, médico.  
+ 
+Literária – exemplo: jornalista.  
+ 
+Artística – exemplo: ator, dançarino. 
+
+ 
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+ 
+BLOCO 3 
+ 
+ 
+ 
+BLOCO 3 
+ 
+Ocorre que o elemento de empresa:  
+ 
+a) quando a atividade intelectual estiver integrada em um objeto mais complexo (amplo), próprio da atividade 
+empresarial. Exemplo: Imagine uma clínica veterinária constituída por dois veterinários. Se a atividade desta 
+clínica for, única e exclusivamente, a veterinária estaremos diante de uma sociedade simples. Trata-se de 
+atividade intelectual científica. Agora, imagine que além dos serviços veterinários se ofereça outros serviços como 
+hospedagens, vendas de produtos, banho e tosa, espaço para eventos. Nesse caso, a atividade intelectual passou 
+a fazer parte de um objeto mais amplo de atividade empresarial. Perceba, então, que a aditividade intelectual é 
+apenas um dos elementos da empresa. Portanto, para se constatar se a atividade intelectual compõe um dos 
+elementos de empresa é preciso analisar no caso concreto se há mais de um ramo de atividade sendo exercido.  
+ 
+b) ocorre quando o serviço não se caracteriza personalíssimo, tendo em vista um cliente individualizado, mas sim 
+um serviço impessoal, direcionado a uma clientela indistinta. Será considerado empresário quando oferecer a 
+terceiros prestações intelectuais de pessoas contratadas a seu serviço. Exemplo: Imagine que um determinado 
+fotografo possui um estúdio de fotografia. Nesse caso, é um profissional liberal. Porém, o estúdio cresce e o 
+OBSERVAÇÕES IMPORTANTES:  
+ 
+• 
+As atividades intelectuais são prestadas de forma pessoal, e ainda que contenha auxiliares ou colaboradores 
+o personalismo prevalece. 
+ 
+• 
+Na profissão intelectual a exclusão decorre do papel secundário que a organização assume nessas atividades.  
+ATENÇÃO – EXCEÇÃO: Se o profissional intelectual exercer sua atividade de forma empresarial 
+(“impessoalizando”(expressão utilizada pelo Professor André Santa Cruz) - sua atuação e passando a ostentar mais a 
+característica de organizador da atividade desenvolvida), será considerado empresário e passará a ser regido pelas 
+normas do direito empresarial. Ou seja, se o exercício da atividade intelectual constituir elemento de empresa.  
+
+ 
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+fotografo forma uma equipe de fotógrafos para atender a demanda, ou seja, há contratação de terceiros para o 
+desempenho da atividade-fim. Outro exemplo, seriam as franquias de clínicas odontológicas.  
+ 
+SINTETIZANDO – Teremos a atividade intelectual como um elemento de empresa quando:  
+ 
+(i) 
+há mais de um ramo de atividade sendo exercido, ou se; 
+(ii) 
+ há contratação de terceiros para o desempenho da atividade-fim. 
+ 
+ 
+Nesse sentido, são bastante elucidativos os Enunciados 193, 194 e 195 do Conselho da Justiça Federal, aprovados na III 
+Jornada de Direito Civil, realizada em 2005, os quais dispõem, respectivamente, que: 
+ 
+Enunciado 193:  “o exercício das atividades de natureza exclusivamente intelectual está excluído 
+do conceito de empresa”;  
+ 
+Enunciado 194: “os profissionais liberais não são considerados empresários, salvo se a 
+organização dos fatores de produção for mais importante que a atividade pessoal 
+desenvolvida”;  
+ 
+Enunciado 195: “a expressão ‘elemento de empresa’ demanda interpretação econômica, 
+devendo ser analisada sob a égide da absorção da atividade intelectual, de natureza científica, 
+literária ou artística, como um dos fatores da organização empresarial”. 
+ 
+  JÁ CAIU NA PROVA...  
+ 
+Procurador da Fazenda Nacional – 2023 – CESPE/CEBRASPE - No que se refere à teoria da empresa e ao empresário, 
+assinale a opção correta, considerando o Código Civil e a jurisprudência dos tribunais superiores.   
+ 
+A) Quanto à inscrição no registro competente e aos efeitos dela decorrentes, a legislação assegura tratamento 
+favorecido, diferenciado e simplificado ao empresário rural, ao pequeno empresário e à associação que 
+desenvolva atividade futebolística em caráter habitual e profissional.  
+
+ 
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+B) A adoção da teoria da empresa pelo Código Civil consolidou, no ordenamento jurídico nacional, o importante 
+papel da empresa como sujeito de direitos → Errada, pois atualmente é considerado “sujeitos de direito”, tão 
+somente, o empresário individual e a sociedade empresária.  
+C) Quem exerce profissão intelectual - de natureza científica, literária ou artística - visando à obtenção de lucro é 
+necessariamente empresário, nos termos do Código Civil → Errada, pois somente será considerado empresário, 
+se a atividade intelectual se tornar elemento de empresa.  
+D) A inscrição do empresário no Registro Público de Empresas Mercantis é ato obrigatório e principal requisito para 
+a constituição da qualidade de empresário. 
+E) A constituição de estabelecimento secundário - sucursal, filial ou agência - sempre deverá ser averbada no 
+Registro Público de Empresas Mercantis da respectiva sede. 
+ 
+TRF - 2ª REGIÃO - 2018 - Juiz Federal - Analise as alternativas abaixo e marque a opção correta, considerando o Código 
+Civil e os Enunciados das Jornadas de Direito Civil: 
+ 
+I- Os profissionais liberais não são considerados empresários, salvo se a organização dos fatores da produção for mais 
+importante que a atividade pessoal desenvolvida → Correto 
+ 
+II- A expressão “elemento de empresa” demanda interpretação econômica, devendo ser analisada sob a égide da 
+absorção da atividade intelectual, de natureza científica, literária ou artística, como um dos fatores da organização 
+empresarial. → Correto 
+ 
+III- O exercício da empresa por empresário incapaz, representado ou assistido somente é possível nos casos de 
+incapacidade superveniente ou incapacidade do sucessor na sucessão por morte → Correto 
+ 
+Estão corretas: 
+A) apenas as assertivas I e II. 
+B) Todas as assertivas estão corretas. 
+C) Estão corretas as assertivas II e III. 
+D) Estão corretas as assertivas I e III. 
+E) Somente a assertiva I está correta. 
+ 
+ 
+ 
+ 
+ 
+GABARITO: B 
+
+ 
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+ 
+ 
+DPE/TO – 2022 - Defensor Público Substituto -  Assinale a opção correta, a respeito do empresário e de seu regime 
+jurídico. 
+  
+a) Considera-se empresário quem exerce profissionalmente atividade econômica organizada para a produção de bens, 
+excluída a prestação de serviços. (Errada) 
+b) Aquele que desempenha atividade intelectual ou artística pode ser considerado empresário, bastando que haja 
+concurso de auxiliares ou colaboradores. (Será considerado empresário, se a sua atividade intelectual se tornar elemento 
+de empresa – Errada).  
+c) O empresário que se tornar incapaz não poderá continuar sua empresa, ainda que assistido ou representado. 
+d) O empresário que instituir filial em lugar sujeito à jurisdição de outro registro público de empresas mercantis deverá 
+inscrevê-la também neste lugar, com a prova da inscrição originária. Porém, a constituição do estabelecimento secundário 
+deverá ser averbada no Registro Público de Empresas Mercantis da respectiva sede. 
+e) A inscrição do empresário ou sociedade empresária é essencial para a sua caracterização. 
+ 
+ 
+DPE/CE – 2022 - Defensor Público Substituto -  Assinale a opção correta, a respeito do empresário e de seu regime 
+jurídico. De acordo com o regramento do direito de empresa no Código Civil: 
+ 
+a. não poderá ser considerado empresário quem exercer atividade intelectual, de natureza científica, literária ou 
+artística, mesmo se o exercício da profissão constituir elemento de empresa → Errada 
+b. é desnecessária a outorga conjugal para alienação dos imóveis que integram o patrimônio da empresa de 
+empresário casado, independentemente do regime de bens adotado no casamento. 
+c. a inscrição do empresário no Registro Público de Empresas Mercantis da respectiva sede só é obrigatória após o 
+início da atividade empresarial. 
+d. os cônjuges podem constituir sociedade empresária entre si, independentemente do regime de bens adotado.  
+e. a pessoa menor de 16 (dezesseis) anos está impedida de integrar sociedade empresarial, tendo em vista que é 
+absolutamente incapaz. 
+ 
+3.2. Sociedade de Advogados:  
+ 
+A Lei 8.906/1994 (Estatuto da Advocacia e da Ordem dos Advogados do Brasil) versa, em seus arts. 15 a 17, sobre a 
+sociedade de advogados, dispondo que ela é uma “sociedade civil de prestação de serviço de advocacia” submetida à 
+regulação específica prevista na referida lei.  
+
+ 
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+ 
+Art. 15.  Os advogados podem reunir-se em sociedade simples de prestação de serviços de 
+advocacia ou constituir sociedade unipessoal de advocacia, na forma disciplinada nesta Lei e 
+no regulamento geral. (Redação dada pela Lei nº 13.247, de 2016) 
+ 
+Art. 16.  Não são admitidas a registro nem podem funcionar todas as espécies de sociedades 
+de advogados que apresentem forma ou características de sociedade empresária, que adotem 
+denominação de fantasia, que realizem atividades estranhas à advocacia, que incluam como 
+sócio ou titular de sociedade unipessoal de advocacia pessoa não inscrita como advogado ou 
+totalmente proibida de advogar. (Redação dada pela Lei nº 13.247, de 2016) 
+ 
+ 
+Diante disso, afirma-se que a sociedade de advogados é uma sociedade de natureza civil - simples, na dicção do Código 
+Civil de 2002 - e organizada sob a forma de sociedade em nome coletivo, ou seja, respondem todos os sócios de maneira 
+solidária e ilimitada pelas obrigações sociais.  
+ 
+ 
+3.3. Exercente de atividade rural sem registro na junta comercial: 
+ 
+Para o exercente de atividade econômica rural, o registro na Junta Comercial tem natureza constitutiva, e não meramente 
+declaratória. Portanto, o registro não é requisito para que alguém seja considerado empresário, mas apenas uma 
+obrigação legal imposta aos praticantes de atividade econômica. Quanto ao exercente de atividade rural, essa regra é 
+excepcionada, sendo o registro na Junta, pois, condição indispensável para sua caracterização como empresário e 
+consequente submissão ao regime jurídico empresarial. Assim sendo, se aquele que exerce atividade econômica Rural 
+não se registrar na Junta Comercial, NÃO será considerado empresário, para os efeitos legais. 
+ 
+3.4. Sociedades cooperativas: 
+ 
+De acordo com o art. 966, CC, uma sociedade será considerada empresária se exercer, profissionalmente, uma atividade 
+econômica organizada para a produção ou a circulação de bens ou de serviços.  
+ 
+Caso não preencha tais requisitos, estaremos diante de uma sociedade simples. É o que se extrai da leitura do art 
+982,§único, do Código Civil. Veja:  
+ 
+
+ 
+ 
+ 
+20 
+www.g7juridico.com.br 
+ 
+Art. 982, Parágrafo único do CC/02 - Independentemente de seu objeto, considera-se 
+empresária a sociedade por ações; e, simples, a cooperativa. 
+Portanto, será o objeto explorado pela sociedade que definirá a sua natureza empresarial ou não. Assim, se uma sociedade 
+explora atividade empresarial, será considerada uma sociedade empresária, registrando-se na Junta Comercial e 
+submetendo-se ao regime jurídico empresarial. Se, todavia, uma sociedade não explora atividade empresarial, será 
+considerada uma sociedade simples. 
+ 
+Entretanto, o início do próprio dispositivo, faz-se uma ressalva, deixando-se claro, portanto, que em algumas situações 
+não se deve recorrer ao critério material do art. 966 do Código Civil para definir se uma determinada sociedade é 
+empresária ou não. É o que ocorre, por exemplo, com as cooperativas.  
+ 
+Porém, para saber se uma sociedade cooperativa é empresária, não se utiliza o critério material previsto no art. 966 do 
+CC, mas um critério legal, estabelecido no art. 982, parágrafo único, o qual dispõe que “independentemente de seu objeto, 
+considera-se empresária a sociedade por ações; e, simples, a cooperativa”.  
+ 
+O legislador determinou que a cooperativa é sempre uma sociedade simples, pouco importando se ela exerce uma 
+atividade empresarial de forma organizada e com intuito de lucro. 
+ 
+ 
+ 
+ 
+ 
+  JÁ CAIU NA PROVA...  
+ 
+TJ-PR/2019 – Juiz de Direito - CESPE  - Conforme o Código Civil, equipara-se à condição de pessoa empresária:  
+A) um grupo de pessoas que pretenda constituir uma cooperativa para intermediar a venda de produtos fabricados 
+em determinada comunidade. 
+B) um casal que resolva criar um instituto exclusivamente para difundir informações sobre determinada causa social. 
+C) um empresário rural cuja principal atividade seja a agricultura e que esteja devidamente inscrito no Registro 
+Público de Empresas Mercantis. 
+D) um artista plástico famoso que angarie grandes valores com a venda de obras plásticas por ele confeccionadas. 
+ 
+ 
+Gabarito E  
+
+ 
+ 
+ 
+21 
+www.g7juridico.com.br 
+ 
+ 
+ 
+4. Conceito de empresa:  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+O conceito de “empresa” fica claro quando da leitura do art. 1142, CC, veja:  
+ 
+ 
+Art. 1.142 do CC: Considera-se estabelecimento todo complexo de bens organizado, para 
+exercício da empresa, por empresário, ou por sociedade empresária. 
+ 
+BLOCO 4 
+ 
+5. Empresário Individual: 
+ 
+ 
+ 
+ 
+ 
+ 
+5.1. Conceito:  É a pessoa natural (pessoa física), que individualmente, de forma profissional, exerce uma 
+atividade econômica organizada para a produção ou circulação de bens ou serviços. 
+ 
+ 
+ 
+ 
+ 
+É a ATIVIDADE econômica organizada para a produção ou circulação de bens ou de serviços.  
+
+ 
+ 
+ 
+22 
+www.g7juridico.com.br 
+ 
+5.2. Requisitos: 
+ 
+Art. 972 do CC: Podem exercer a atividade de empresário os que estiverem em pleno gozo da 
+capacidade civil e não forem legalmente impedidos. 
+ 
+O art. 972, CC traz os seguintes requisitos cumulativos:  
+ 
+A. Pleno gozo da capacidade civil;  
+B. Não haver impedimento legal.  
+ 
+ Impedimentos: 
+ 
+Vimos que o empresário individual é a pessoa física que exerce profissionalmente atividade econômica organizada para a 
+produção ou a circulação de bens ou serviços (art. 966 do Código Civil).  
+ 
+O CC estabeleceu, ainda,  algumas vedações ao exercício individual de empresa. Essas vedações decorrem ou de 
+proibições que a legislação estabelece (impedimentos legais), ou da incapacidade do agente, econômico. Nesse sentido, 
+dispõe o Código Civil, em seu art. 972, que “podem exercer a atividade de empresário os que estiverem em pleno gozo 
+da capacidade civil e não forem legalmente impedidos”. 
+ 
+Vejamos:  
+ 
+• Membros do Ministério Público para exercer o comércio individual ou participar de sociedade comercial (art.128, § 5º, 
+II, “c”, da CF), salvo se acionista ou cotista, obstada a função de administrador (art. 44, III, da Lei 8.625/1993); 
+ 
+• Os magistrados (art. 36, I, Lei Complementar n. 35/1977 – Lei Orgânica da Magistratura) nos mesmo moldes da limitação 
+imposta aos membros do Ministério Público. 
+ 
+• Empresários falidos, enquanto não forem reabilitados (Lei de Falências, art. 195); 
+ 
+• Leiloeiros (art. 36 do Decreto n° 21.891/32 – proíbe os leiloeiros de exercerem a empresa direta ou indiretamente, bem 
+como constituir sociedade empresária, sob pena de destituição);  
+ 
+• Despachantes aduaneiros (art.10, inciso I, do Decreto nº 646/92 – não podem manter empresa de exportação ou 
+importação de mercadorias nem podem comercializar mercadorias estrangeiras no país); 
+
+ 
+ 
+ 
+23 
+www.g7juridico.com.br 
+ 
+ 
+• Cônsules, nos seus distritos, salvo os não-remunerados (Decreto nº 4868/82, art. 11 e Decreto nº 3.529/89, art. 82); 
+ 
+• Médicos, para o exercício simultâneo da farmácia, drogaria ou laboratórios farmacêuticos, e os farmacêuticos, para o 
+exercício simultâneo da medicina (Decreto nº 19.606/31 c/c Decreto nº 20.877/31 e Lei nº 5.991/73); 
+ 
+• Pessoas condenadas a pena que vede, ainda que temporariamente, o acesso a cargos públicos, ou por crime falimentar, 
+de prevaricação, peita ou suborno, concussão, peculato ou contra a economia popular, contra o sistema financeiro 
+nacional, contra as normas de defesa da concorrência, contra as relações de consumo, a fé pública ou a propriedade, 
+enquanto perdurarem os efeitos da condenação; 
+ 
+• Servidores públicos civis da ativa (Lei nº 1.711/52) e servidores federais (Lei nº 8.112/90, art. 117, X, inclusive Ministros 
+de Estado e ocupantes de cargos públicos comissionados em geral). Aqui é importante observar que o funcionário público 
+pode participar como sócio cotista, comanditário ou acionista, sendo obstada a função de administrador; 
+ 
+• Servidores militares da ativa das Forças Armadas e das Polícias Militares (Código Penal Militar, arts. 180 e 204 e Decreto-
+Lei nº 1.029/69; arts 29 e 35 da lei nº 6.880/80), neste caso, também poderão integrar sociedade empresário, na qualidade 
+de cotista ou acionista, sendo obstada a função de administrador; 
+ 
+• Os deputados e senadores não poderão ser proprietários, controladores ou diretores de empresa, que goze de favor 
+decorrente de contrato com pessoa jurídica de direito público, nem exercer nela função remunerada ou cargo de 
+confiança, sob pena de perda do mandato – arts 54 e 55 da Constituição Federal). 
+ 
+5.3. Hipóteses excepcionais para o incapaz ser empresário individual 
+ 
+ 
+A outra vedação ao exercício de empresa diz respeito à incapacidade. Só pode exercer empresa quem é capaz, 
+quem está no pleno gozo de sua capacidade civil, conforme determina o art. 972, CC. 
+ 
+Inicialmente, é preciso fazer uma distinção: uma coisa é o incapaz como “empresário individual” e, outra coisa, 
+é o incapaz como sócio.  
+ 
+O próprio Código abre a seguinte exceção, permitindo que o incapaz exerça individualmente empresa 
+(empresário individual), conforme preceitua o art. 974 do Código Civil, o qual prevê que: “poderá o incapaz, 
+
+ 
+ 
+ 
+24 
+www.g7juridico.com.br 
+ 
+por meio de representante ou devidamente assistido, continuar a empresa antes exercida por ele enquanto 
+capaz, por seus pais ou pelo autor de herança”.  
+ 
+Desse modo, o incapaz NÃO pode ser empresário individual. O incapaz não pode iniciar uma atividade como 
+empresário individual.  
+ 
+Situação distinta, é a hipótese do incapaz ser sócio de sociedade empresária. De acordo com art. 974, §3º, CC 
+isso será possível, desde que presentes os seguintes requisitos. Veja:  
+ 
+Art. 974, §3º, CC - O Registro Público de Empresas Mercantis a cargo das Juntas Comerciais 
+deverá registrar contratos ou alterações contratuais de sociedade que envolva sócio incapaz, 
+desde que atendidos, de forma conjunta, os seguintes pressupostos: (Incluído pela Lei nº 
+12.399, de 2011) 
+I – o sócio incapaz não pode exercer a administração da sociedade; (Incluído pela Lei nº 12.399, 
+de 2011) 
+II – o capital social deve ser totalmente integralizado; (Incluído pela Lei nº 12.399, de 2011) 
+III – o sócio relativamente incapaz deve ser assistido e o absolutamente incapaz deve ser 
+representado por seus representantes legais. (Incluído pela Lei nº 12.399, de 2011) 
+ 
+Outra situação é a tratada no art. 974, caput, CC. Veja:  
+ 
+Art. 974. Poderá o incapaz, por meio de representante ou devidamente assistido, continuar a 
+empresa antes exercida por ele enquanto capaz, por seus pais ou pelo autor de herança. 
+ 
+Veja, portanto, que o referido artigo trata da hipótese em que o incapaz excepcionalmente continua a exercer empresa 
+(empresário individual), e NÃO abrange a hipótese de se iniciar o exercício de uma atividade empresarial. O incapaz nunca 
+poderá ser autorizado a iniciar o exercício de uma empresa, apenas poderá ser autorizado, excepcionalmente, a dar 
+continuidade a uma atividade empresarial. Isso ocorrerá nos casos em que: 
+ 
+(i) 
+ele mesmo já exercia a atividade empresarial, sendo a incapacidade, portanto, superveniente;  
+ 
+(ii) 
+a atividade empresarial era exercida por outrem, de quem o incapaz adquire a titularidade do seu exercício 
+por sucessão causa mortis.  
+ 
+
+ 
+ 
+ 
+25 
+www.g7juridico.com.br 
+ 
+A finalidade do caput do art. 974, CC é a preservação da empresa, é a continuidade da empresa.  
+ 
+Nesse sentido, aliás, é o Enunciado 203 do CJF, aprovado na III Jornada de Direito Civil:  
+ 
+“O exercício de empresa por empresário incapaz, representado ou assistido, somente é possível 
+nos casos de incapacidade superveniente ou incapacidade do sucessor na sucessão por morte”.  
+ 
+ 
+ 
+ 
+PERGUNTA-SE: Quais são os requisitos para que o incapaz possa continuar a atividade empresarial ? 
+ 
+Art. 974, § 1° Nos casos deste artigo, precederá autorização judicial, após exame das 
+circunstâncias e dos riscos da empresa, bem como da conveniência em continuá-la, podendo a 
+autorização ser revogada pelo juiz, ouvidos os pais, tutores ou representantes legais do menor 
+ou do interdito, sem prejuízo dos direitos adquiridos por terceiros. 
+ 
+ 
+Veja que, a autorização para que o incapaz continue o exercício da empresa será dada pelo juiz, em procedimento de 
+jurisdição voluntária e após a oitiva do Ministério Público, conforme determina o art 178, II, do Código de Processo Civil.  
+ 
+  JÁ CAIU NA PROVA...  TJ/SP – 2023 – Juiz Substituto – VUNESP - Maria, que sempre sonhou em “ser dona 
+do próprio negócio”, decide se informar juridicamente e descobre que, segundo as regras atuais, 
+  
+a) a lei assegurará tratamento favorecido, diferenciado e simplificado a empresários rurais e pequenos empresários 
+quanto à inscrição e aos efeitos daí decorrentes. 
+b) inexiste previsão de obrigatoriedade de inscrição do empresário no Registro Público de Empresas Mercantis da 
+respectiva sede antes do início da atividade. 
+c) caso se torne absolutamente ou relativamente incapaz, não poderá continuar na atividade empresarial por serem 
+com esta incompatíveis os institutos da representação e da assistência → Errada.  
+d) poderá contratar qualquer tipo de sociedade com seu cônjuge independentemente do regime de bens adotado no 
+casamento. 
+
+ 
+ 
+ 
+26 
+www.g7juridico.com.br 
+ 
+Art. 178. O Ministério Público será intimado para, no prazo de 30 (trinta) dias, intervir como 
+fiscal da ordem jurídica nas hipóteses previstas em lei ou na Constituição Federal e nos 
+processos que envolvam:  
+I - interesse público ou social;  
+II - interesse de incapaz;  
+III - litígios coletivos pela posse de terra rural ou urbana.  
+Parágrafo único. A participação da Fazenda Pública não configura, por si só, hipótese de 
+intervenção do Ministério Público.  
+ 
+ 
+JÁ CAIU NA PROVA... III- O exercício da empresa por empresário incapaz, representado ou assistido somente é 
+possível nos casos de incapacidade superveniente ou incapacidade do sucessor na sucessão por morte → Correto 
+ 
+ 
+CESPE / CEBRASPE - MP/PI -2019 - Promotor de Justiça - À luz dos dispositivos legais do Código Civil acerca do direito de 
+empresa, assinale a opção correta a respeito de empresário e de sociedade empresarial. 
+ 
+A - Empresários são tanto aqueles que exercem atividade econômica organizada quanto aqueles que exercem profissões 
+intelectuais, científicas, literárias ou artísticas, ainda que estas atividades não constituam elementos da empresa. 
+ 
+B - Pessoa que exercer atividade própria de empresário, apesar de legalmente impedida, não responderá pelas obrigações 
+contraídas ao longo do exercício empresarial. 
+ 
+C - Sócio que se tornar incapaz poderá, nessa condição, dar continuidade à empresa antes administrada por ele enquanto 
+capaz, desde que seja representado ou assistido por seu tutor ou curador, independentemente de autorização judicial→ 
+ERRADA. Há a exigência de autorização judicial.  
+ 
+D - Em regra, o empresário individual casado sob qualquer regime matrimonial dependerá de outorga conjugal para 
+alienar imóveis que integrarem o patrimônio da empresa. 
+ 
+E - Celebram contrato de sociedade as pessoas que, reciprocamente, se obrigam a contribuir com bens ou serviços para 
+o exercício de uma atividade econômica e a partilhar dos resultados, podendo ser restrita a atividade a um ou mais 
+negócios determinados. 
+ 
+ 
+GABARITO: E 
+
+ 
+ 
+ 
+27 
+www.g7juridico.com.br 
+ 
+ 
+AGU/2015 - Acerca dos impedimentos, direitos e deveres do empresário, julgue os itens que se seguem de acordo com 
+a legislação vigente - O incapaz não pode ser autorizado a iniciar o exercício de uma atividade empresarial individual, 
+mas, excepcionalmente, poderá ele ser autorizado a dar continuidade a atividade preexistente. 
+ 
+ 
+ 
+BLOCO 5 
+ 
+ 
+5.4. Responsabilidade do empresário individual 
+ 
+ 
+A responsabilidade do empresário individual é ilimitada, ou seja, ele pode responder com bens pessoais às obrigações 
+assumidas pela empresa.  
+ 
+ 
+ 
+Mas deverá seguir uma ordem?  
+ 
+Sim. Há uma ordem de preferência, ou seja, primeiro às dívidas recairão sobre os bens destinados à atividade empresarial. 
+Porém, se esses bens forem insuficientes, às dívidas recairão sobre os bens pessoas.  Veja:  
+ 
+Enunciado 5 da primeira jornada de Direito Comercial: Quanto às obrigações decorrentes de sua 
+atividade, o empresário individual tipificado no art. 966 do Código Civil responderá 
+primeiramente com os bens vinculados à exploração de sua atividade econômica, nos termos 
+do art. 1.024 do Código Civil. 
+ 
+ 
+Tem alguma exceção ??? 
+ 
+Sim! Veja o que prevê o art. 974, §2º, CC:  
+GABARITO: CORRETA 
+
+ 
+ 
+ 
+28 
+www.g7juridico.com.br 
+ 
+ 
+§ 2o Não ficam sujeitos ao resultado da empresa os bens que o incapaz já possuía, ao tempo da 
+sucessão ou da interdição, desde que estranhos ao acervo daquela, devendo tais fatos constar 
+do alvará que conceder a autorização. 
+ 
+Vimos que, o incapaz poderá continuar a empresa antes exercida por ele enquanto capaz, por seus pais ou pelo autor de 
+herança. 
+ 
+A questão que surge é acerca de eventuais dívidas advindas dessa empresa, ou seja, o patrimônio do incapaz empresário 
+individual responderá por tais dívidas? 
+ 
+O art. 974, §2º, CPC, prevê que NÃO ficam sujeitos ao resultado da empresa os bens que o incapaz já possuía, ao tempo 
+da sucessão ou da interdição, desde que estranhos ao acervo daquela, devendo tais fatos constar do alvará que conceder 
+a autorização. É o que se denomina de afetação patrimonial. 
+ 
+5.5. Empresário individual casado: 
+ 
+ O Código Civil também trouxe algumas regras especiais aplicáveis ao empresário casado. De acordo com o art. 978 do 
+Código Civil, “o empresário casado pode, sem necessidade de outorga conjugal, qualquer que seja o regime de bens, 
+alienar os imóveis que integrem o patrimônio da empresa ou gravá-los de ônus real”.  
+ 
+Já o art. 979 do Código Civil, por sua vez, determina que, “além de no Registro Civil, serão arquivados e averbados, no 
+Registro Público de Empresas Mercantis, os pactos e declarações antenupciais do empresário, o título de doação, herança, 
+ou legado, de bens clausulados de incomunicabilidade ou inalienabilidade”.  
+ 
+Portanto, se não houver o registro de tais atos na Junta Comercial, o empresário não poderá opô-los contra terceiros. Por 
+fim, no mesmo sentido da regra acima comentada, dispõe o art. 980 do Código Civil: “a sentença que decretar ou 
+homologar a separação judicial do empresário e o ato de reconciliação não podem ser opostos a terceiros, antes de 
+arquivados e averbados no Registro Público de Empresas Mercantis”. 
+ 
+Desse modo, o empresário casado não precisa de outorga conjugal para alienar ou gravar com ônus real os imóveis que 
+integram o patrimônio da empresa, conforme determina o art. 978 do CC/2002. 
+ 
+ No entanto, o art. 1.647, I, do CC/2002 dispõe que nenhum dos cônjuges pode, sem autorização do outro, exceto no 
+regime de separação absoluta, alienar ou gravar de ônus real os bens imóveis. 
+
+ 
+ 
+ 
+29 
+www.g7juridico.com.br 
+ 
+ 
+Diante disso, surge a seguinte dúvida: O empresário individual casado nos regimes da comunhão parcial, participação final 
+nos aquestos e da comunhão universal deverá observar a norma do art. 978 ou a do art. 1.647, I, do CC/2002? 
+ 
+ 
+O empresário individual casado não é considerado pessoa jurídica. Logo, o empresário e seu cônjuge possuem o mesmo 
+patrimônio. Ou seja, não há afetação (separação) de patrimônios na legislação, como regra geral. 
+ 
+Quando o art. 1.647, I, determina que nenhum dos cônjuges pode, sem autorização do outro, exceto no regime da 
+separação absoluta, alienar ou gravar de ônus real os bens imóveis está referindo que o cônjuge na constituição do capital 
+em seu requerimento de empresário não o poderá fazer seu o consentimento do outro cônjuge. 
+ 
+O art. 978 demonstra que o “empresário casado pode, sem necessidade de outorga conjugal, qualquer que seja o regime 
+de bens, alienar os imóveis que integrem o patrimônio da empresa ou gravá-los de ônus real”.  
+ 
+O que temos é que, quando da inscrição do requerimento de inscrição do empresário junto à Junta Comercial, este deverá 
+ter a anuência do cônjuge, mas após esta constituição, o patrimônio, apesar de uno, passa a compor o capital social do 
+empresário. Assim, o empresário poderá dispor de bens imóveis sem na anuência do cônjuge. 
+ 
+O Enunciado nº 58 da II Jornada de Direito Comercial expõe que: 
+ 
+“O empresário individual casado é o destinatário da norma do art. 978 do CCB e não depende 
+da outorga conjugal para alienar ou gravar de ônus real o imóvel utilizado no exercício da 
+empresa, desde que exista prévia averbação de autorização conjugal à conferência do imóvel ao 
+patrimônio empresarial no cartório de registro de imóveis, com a consequente averbação do 
+ato à margem de sua inscrição no registro público de empresas mercantis.” 
+ 
+ O art. 979 do CC/2002 também determina que sejam “arquivados e averbados no Registro das Empresas, os pactos e 
+declarações antenupciais do empresário, o título de doação ou herança, de bens clausulados de incomunicabilidade ou 
+inalienabilidade”. 
+ 
+ A norma do art. 979 do CC/2002 tem como destinatários todos os empresários, mas a preocupação fundamental se 
+destina ao empresário individual e os empresários que integrem sociedades não-personificadas ou que se submetam aos 
+riscos da responsabilidade ilimitada, posto que nestes casos os empresários submetam o seu patrimônio à execução de 
+
+ 
+ 
+ 
+30 
+www.g7juridico.com.br 
+ 
+seus credores, em caso de falência ou inadimplemento. Sendo assim, os credores ou consumidores destes empresários 
+contarão com uma garantia maior na fiscalização e controle sobre o patrimônio disponível. 
+ 
+JÁ CAIU NA PROVA... 
+ 
+(CESPE/2011-TJ/Paraíba - Juiz Substituto) A respeito da disciplina aplicável ao empresário individual, assinale a opção 
+correta. 
+ 
+a) O empresário individual que venha a se tornar civilmente incapaz poderá obter autorização judicial para continuação 
+de sua atividade; tal autorização, entretanto, deverá ser averbada na junta comercial e servirá para atos singulares, não 
+podendo ser genérica. 
+b) O servidor público pode ser empresário individual, desde que a atividade empresarial seja compatível com o cargo 
+público que ele exerça. 
+c) Ao empresário individual é permitida a alienação, sem a outorga de seu cônjuge, de bens imóveis destinados à sua 
+atividade empresarial. 
+d) O empresário individual assume os riscos da empresa até o limite do capital que houver destinado à atividade, não 
+respondendo com seus bens pessoais por dívidas da empresa. 
+e) Em atenção ao princípio da continuidade da empresa, os bens destinados pelo empresário individual à exploração de 
+sua atividade não respondem por suas dívidas pessoais. 
+ 
+(FCC/2011-TJ/PE - Juiz Substituto) É correto afirmar que: 
+ 
+a) a lei assegurará tratamento isonômico ao empresário rural e ao pequeno empresário, quanto à inscrição empresarial e 
+aos efeitos dela decorrentes. 
+b) o empresário casado pode, sem necessidade de outorga conjugal, qualquer que seja o regime de bens, alienar os 
+imóveis que integrem o patrimônio da empresa ou gravá-los de ônus real. 
+c) é facultativa a inscrição do empresário no Registro Público de Empresas Mercantis da sede respectiva, antes do início 
+de sua atividade. 
+d) quem estiver legalmente impedido de exercer atividade própria de empresário, se a exercer, não responderá pelas 
+obrigações que contrair. 
+e) é vedado aos cônjuges contratar sociedade entre si ou com terceiros, qualquer que seja o regime de bens escolhido. 
+ 
+ 
+ 
+GABARITO: C 
+GABARITO: B 
+
+ 
+ 
+ 
+31 
+www.g7juridico.com.br 
+ 
+ 
+ 
+(CESPE – JUIZ SUBSTITUTO –TJ/PR -2017) Com relação a empresário e atividade de empresa, assinale a opção correta. 
+ 
+(A) Para instituir sucursal em lugar sujeito à competência de outro registro público de empresas mercantis, bastará ao 
+empresário averbar a constituição do estabelecimento secundário no registro público de empresas mercantis da 
+respectiva sede. 
+(B) A empresária casada sob o regime de comunhão universal não precisa da outorga conjugal para alienar os imóveis que 
+integrem o patrimônio da empresa. 
+(C) A continuidade do exercício de empresa por quem era capaz e deixou de sê-lo prescinde de autorização judicial. 
+(D) É vedada a transformação de registro de empresário individual em registro de sociedade empresária. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+GABARITO: B 

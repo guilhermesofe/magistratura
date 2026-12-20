@@ -1,0 +1,683 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO II 
+MARCELO NOVELINO 
+DIREITO CONSTITUCIONAL  
+AULA 8 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário: 
+3.4.1. Expulsão 
+3.4.2. Deportação 
+3.4.3.“Surrender” (“entrega”) 
+4. Perda da nacionalidade 
+4.1. Reaquisição da nacionalidade 
+DIREITOS POLÍTICOS 
+1) Definição 
+2) Espécies 
+2.1) Direitos políticos positivos  
+2.1.1) Direito de sufrágio 
+2.1.2. Alistabilidade  
+2.1.3. Elegibilidade (capacidade eleitoral passiva)  
+2.2) Direitos políticos negativos 
+2.2.1. Inelegibilidades 
+ 
+Bloco 01:  
+3.4.1. Expulsão 
+Lei n. 13.445/17, art. 54: “A expulsão consiste em medida administrativa de retirada compulsória de migrante ou 
+visitante do território nacional, conjugada com o impedimento de reingresso por prazo determinado”. 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+§ 1º: Poderá dar causa à expulsão a condenação com sentença transitada em julgado relativa à prática de: 
+I - crime de genocídio, crime contra a humanidade, crime de guerra ou crime de agressão, nos termos definidos 
+pelo Estatuto de Roma do Tribunal Penal Internacional, de 1998, promulgado pelo Decreto no 4.388, de 25 de 
+setembro de 2002; ou 
+II- crime comum doloso passível de pena privativa de liberdade, consideradas a gravidade e as possibilidades de 
+ressocialização em território nacional. 
+(...)”. 
+ 
+Existem algumas diferenças em relação à extradição e à expulsão. Segundo o professor, uma dessas diferenças se 
+refere à possibilidade de expulsão de um estrangeiro que seja casado com brasileiro (a) ou que tenha filho 
+brasileiro que dependa dele (a) para seu sustento. 
+ 
+STF – Súmula 1: “É vedada a expulsão de estrangeiro casado com brasileira, ou que tenha filho brasileiro, 
+dependente da economia paterna.” 
+ 
+Lei n. 13.445/17, art. 55: “Não se procederá à expulsão quando: 
+I - a medida configurar extradição inadmitida pela legislação brasileira;  
+II - o expulsando: 
+a) tiver filho brasileiro que esteja sob sua guarda ou dependência econômica ou socioafetiva ou tiver pessoa 
+brasileira sob sua tutela; 
+b) tiver cônjuge ou companheiro residente no Brasil, sem discriminação alguma, reconhecido judicial ou 
+legalmente; 
+(...)” 
+ 
+3.4.2. Deportação 
+Na deportação, o indivíduo não comete crime nem no Brasil nem no exterior, mas está em situação irregular no 
+território brasileiro. 
+ 
+Lei n. 13.445/17, art. 50: “A deportação é medida decorrente de procedimento administrativo que consiste na 
+retirada compulsória de pessoa que se encontre em situação migratória irregular em território nacional”. 
+ 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+Em suma: Na extradição, o indivíduo cometeu um crime em outro país e este solicita a extradição ao Brasil. Na 
+expulsão, a pessoa pratica algum tipo de ato que viola os interesses do Estado brasileiro. Na deportação, o 
+indivíduo não praticou crime no exterior nem no Brasil, mas se encontra em situação irregular. 
+ 
+O art. 53 da lei de migração não permite que haja a deportação quando a medida configurar extradição não 
+admitida pela legislação brasileira. 
+ 
+Lei n. 13.445/17, art. 53: “Não se procederá à deportação se a medida configurar extradição não admitida pela 
+legislação brasileira”. 
+ 
+3.4.3.“Surrender” (“entrega”) 
+Extradição x “surrender”: 
+- A natureza e as finalidades da extradição e do surrender são diversas: 
+ 
+No Estatuto do Tribunal Penal Internacional, do qual o Brasil faz parte, existe a previsão de pena de caráter 
+perpétuo (algo inadmitido pela legislação brasileira). No TPI, também pode haver julgamento de brasileiros natos. 
+ 
+Natureza:  
+● A extradição consiste na entrega de uma pessoa por um Estado a um outro Estado.  
+● No surrender, o indivíduo é entregue por um Estado ao Tribunal Penal Internacional (do qual o Brasil faz 
+parte).  
+Obs.: Na extradição, o indivíduo necessariamente irá cumprir a execução penal no Estado para o qual ele 
+foi extraditado. No surrender, existe a possibilidade de que a execução penal possa ocorrer no próprio 
+Estado (Exemplo: um brasileiro é entregue ao TPI e a execução da pena imposta pode ocorrer no Brasil). 
+ 
+Finalidades:  
+● A extradição de brasileiro nato é vedada de forma absoluta para evitar o risco de um julgamento sem que 
+haja imparcialidade e sem que sejam asseguradas as garantias penais e processuais adequadas.  
+● No surrender, o Brasil participou da elaboração do estatuto e, portanto, nele estão previstas garantias 
+processuais e penais adequadas. 
+● A segunda finalidade da vedação de extradição é impedir que o nacional seja processado e julgado com 
+base em uma legislação construída sem a sua participação (em tese).  
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+Em suma: No caso do surrender, tais finalidades não fazem sentido, pois quem vai julgar o caso é o Tribunal Penal 
+Internacional (Estatuto de Roma), do qual o Brasil faz parte. Neste caso, o próprio Brasil manifestou sua adesão 
+ao TPI e, portanto, as normas que foram construídas tiveram a participação do Estado brasileiro. 
+ 
+CF, art. 5º, § 4º: “O Brasil se submete à jurisdição de Tribunal Penal Internacional a cuja criação tenha manifestado 
+adesão”. 
+ 
+Estatuto de Roma, art. 102: “Termos usados para os fins do presente Estatuto: 
+a) Por "entrega", entende-se a entrega de uma pessoa por um Estado ao Tribunal nos termos do presente Estatuto. 
+b) Por "extradição", entende-se a entrega de uma pessoa por um Estado a outro Estado conforme previsto em um 
+tratado, em uma convenção ou no direito interno”. 
+ 
+O professor destaca que a grande preocupação para diferenciar tais institutos (extradição e surrender) envolve 
+duas questões: 
+1º) O brasileiro nato não pode ser extraditado, mas será que ele pode ser entregue ao TPI?  
+Sim, pois a natureza do surrender é diferente da extradição. 
+2º) O Estatuto de Roma não admite qualquer tipo de ressalva em relação aos países aderentes.  
+ 
+✔ O professor explica que existe, na legislação do Estatuto de Roma, a previsão de pena de caráter perpétuo, 
+o que é vedado pela CF/1988. Diante disso, algumas polêmicas surgem sobre a possibilidade (ou não) de 
+prisão perpétua de brasileiro imposta pelo TPI. Parte da doutrina, contudo, admite essa possibilidade, 
+mas não há nenhuma decisão do Tribunal nesse sentido. 
+ 
+Bloco 02: 
+4. Perda da nacionalidade 
+A perda da nacionalidade brasileira pode ocorrer por duas razões previstas no art. 12, §4º da CF: 
+ 
+CF, art. 12, § 4º: “Será declarada a perda da nacionalidade do brasileiro que: 
+I - tiver cancelada sua naturalização, por sentença judicial, em virtude de fraude relacionada ao processo de 
+naturalização ou de atentado contra a ordem constitucional e o Estado Democrático;       (Redação dada pela 
+Emenda Constitucional nº 131, de 2023)” 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+Obs.: a pessoa que tem sua naturalização cancelada não pode voltar a adquiri-la, salvo em caso de ação rescisória. 
+ 
+CF, art. 12, § 4º: “Será declarada a perda da nacionalidade do brasileiro que: 
+II - fizer pedido expresso de perda da nacionalidade brasileira perante autoridade brasileira competente, 
+ressalvadas situações que acarretem apatridia.     (Redação dada pela Emenda Constitucional nº 131, de 2023) 
+ 
+✔ Atualmente, a pessoa somente perde a naturalidade brasileira se, expressamente, fizer esse 
+requerimento. 
+ 
+4.1. Reaquisição da nacionalidade 
+O brasileiro nato que perde a nacionalidade brasileira pode voltar a adquiri-la como brasileiro nato. 
+ 
+CF, art. 12, § 5º. A renúncia da nacionalidade, nos termos do inciso II do § 4º deste artigo, não impede o 
+interessado de readquirir sua nacionalidade brasileira originária, nos termos da lei. 
+ 
+Lei n. 13.445/17, art. 76: “O brasileiro que, em razão do previsto no inciso II do § 4º do art. 12 da Constituição 
+Federal, houver perdido a nacionalidade, uma vez cessada a causa, poderá readquiri-la ou ter o ato que declarou 
+a perda revogado, na forma definida pelo órgão competente do Poder Executivo”. 
+ 
+Tema: DIREITOS POLÍTICOS 
+ 1) Definição 
+Os direitos políticos são direitos públicos subjetivos fundamentais, conferidos aos cidadãos para que possam 
+participar da vida política do Estado. 
+  
+2) Espécies 
+2.1) Direitos políticos positivos 
+Direitos políticos positivos são os consubstanciados em normas que asseguram a participação do indivíduo no 
+processo político e nos órgãos governamentais (exemplo: sufrágio). 
+  
+2.2) Direitos políticos negativos 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+São determinações constitucionais impositivas de privações ao direito de participar do processo político e dos 
+órgãos governamentais. Essa espécie impede que o indivíduo exerça os direitos políticos positivos. 
+  
+2.1) Direitos políticos positivos 
+2.1.1) Direito de sufrágio 
+O direito de sufrágio é a essência do direito político. Trata-se do direito de votar, de ser votado, de participar  do 
+processo político eleitoral. 
+  
+Distinção: Sufrágio x voto x escrutínio 
+O sufrágio é mais amplo e não deve ser confundido com o voto e com o escrutínio. 
+  
+O voto é o exercício do direito de sufrágio. 
+ 
+O escrutínio é o modo como o exercício do voto se realiza. Assim, o escrutínio pode ser aberto (exemplo: 
+derrubada do veto do Presidente da República) ou secreto (exemplo: votações para a escolha dos governantes – 
+eleições gerais). 
+ 
+Quando a CF afirma, no art. 60, §4º, que uma das cláusulas pétreas é o voto direto, secreto, universal e periódico, 
+a Constituição não está se referindo ao voto, mas sim ao direito de sufrágio - porque ele é universal - e ao 
+escrutínio - sistema de votação que é secreto. 
+ 
+- Espécies de sufrágio: 
+I ) restrito: essa espécie de sufrágio é aquele em que a participação política de um cidadão sofre certos tipos de 
+restrições substanciais. 
+ 
+Tais restrições podem ocorrer quanto à condição econômica, à capacidade intelectual ou ao sexo. 
+  
+I.1) Censitário: relacionado a uma condição econômica para que a pessoa participe do processo político. 
+  
+CPIB/1824, art.95: “Todos os que podem ser eleitores, abeis para serem nomeados deputados. Exceptuam-se I. 
+Os que não tiverem 400mil réis de renda líquida...” 
+  
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+I.2) Capacitário: exige alguma capacidade intelectual do indivíduo possa votar – Exemplo: exigência de curso 
+superior. 
+ 
+Essa espécie nunca foi adotada no Brasil.  
+ 
+No Brasil, os analfabetos podem votar mas não podem ser eleitos e possuem voto facultativo. 
+ 
+O fato dos analfabetos não possuírem capacidade eleitoral passiva não significa que o sufrágio, no país, seja 
+capacitário.  
+  
+I.3) Em razão do gênero: 
+O professor destaca que as duas constituições anteriores (1824 e 1891) não vedavam o direito ao voto para as 
+mulheres. Entretanto, na época, era algo tão arraigado na cultura do povo, que a constituição sequer precisava 
+trazer disposição nesse sentido. 
+ 
+A primeira constituição a consagrar o direito ao voto para as mulheres foi a de 1934. 
+  
+CREUB/1934, art.108: “são eleitores os brasileiros de um e de outro sexo, maiores de 18 anos, que se alistarem 
+na forma de lei.” 
+  
+Bloco 03: 
+Os requisitos formais para participação do direito político, como idade mínima, alistamento eleitoral, filiação 
+partidária, nacionalidade brasileira etc., não retiram a universalidade do sufrágio. 
+ 
+Para que o sufrágio deixe de ser universal deve existir exigência de caráter substancial, normalmente 
+discriminatório/preconceituoso. 
+ 
+II) Universal: a CF/1988 não adotou o sufrágio restrito, mas sim o universal. 
+ 
+O sufrágio universal não impede que sejam impostas determinadas regras para que a pessoa participe do processo 
+político. Essas regras não excluem os indivíduos, mas regulamentam a participação no processo eleitoral. 
+  
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+CRFB/1988, art.14: “A soberania popular será exercida pelo sufrágio universal e pelo voto direto e secreto, com 
+valor igual para todos, e nos termos da lei, mediante: 
+I- plesbicito; 
+II- referendo; 
+III- iniciativa popular” 
+  
+Embora não exista consenso, o entendimento que predomina na doutrina é no sentido de que o plebiscito é uma 
+consulta prévia e que o referendo é uma consulta posterior. A iniciativa popular se aplica no caso de leis. 
+ 
+- Regulamentação: Lei 9.709/98. 
+  
+2.1.2. Alistabilidade (capacidade eleitoral ativa) 
+A capacidade eleitoral ativa é exercida através do voto. 
+  
+- Características do voto no Brasil: 
+I) Direto 
+A regra é que os cidadãos votem diretamente em seus representantes do Poder Executivo e Legislativo em todas 
+as esferas da federação. 
+ 
+Existem duas exceções na CF/88 que admitem a escolha indireta: 
+1. Governador de Territórios: é escolhido pelo Presidente da República caso venha a ser criado algum território; 
+2. Eleição indireta para os cargos de Presidente e Vice Presidente da República: ocorre quando há vacância desses 
+dois cargos nos dois últimos anos de mandato – é realizada pelo Congresso Nacional.  
+  
+II) Igual 
+O voto tem o mesmo valor para todos os eleitores, independentemente da capacidade econômica, intelectual, do 
+sexo ou da idade. 
+- “One person, one vote”. 
+  
+III) Periódico 
+A periodicidade do voto é materializada por meio das eleições. A alternância de poder é essencial em um sistema 
+republicano. 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+  
+IV) Personalíssimo 
+O voto é personalíssimo, ou seja, apenas a própria pessoa pode votar. Ela não pode passar uma procuração para 
+que outra pessoa vote em seu lugar. 
+ 
+V) Livre 
+O professor destaca que, no Brasil, o voto é livre e o que garante isso é o escrutínio secreto. Tal procedimento 
+impede que exista coação para que os cidadãos votem em determinados candidatos. 
+ 
+Obs.: Por esse motivo, o STF já declarou a inconstitucionalidade da impressão do voto com a identificação da 
+pessoa que votou. 
+  
+Obs.: Voto impresso. 
+Com bastante frequência, há pessoas que tentam colocar em dúvida o processo eleitoral e a eficácia das urnas 
+eletrônicas. 
+ 
+A impressão do voto foi considerada inconstitucional pelo STF, pois ela poderia macular a liberdade do voto. 
+  
+STF – ADI 5889/DF (6.6.2018): “O ministro Alexandre (relator) considerou que o Art.59-A e o seu parágrafo único 
+permitem a identificação de quem votou, ou seja, a quebra do sigilo, e, consequentemente, a diminuição da 
+liberdade do voto. Cabe ao legislador fazer a opção pelo voto impresso, eletrônico ou híbrido, visto que a CF nada 
+dispõe a esse respeito, observadas, entretanto, as características do voto nela previstas. Ressaltou o sucesso da 
+adoção das urnas eletrônicas no Brasil e a ausência de indícios de fraude generalizada ou de mal funcionamento 
+do sistema a justificar a implantação do voto impresso. O modelo híbrido trazido pelo dispositivo impugnado 
+constitui efetivo retrocesso aos avanços democráticos conquistados pelo Brasil para garantir eleições realmente 
+livres, em que as pessoas possam escolher os candidatos que preferirem.” (Info/STF-905). 
+  
+VI) Obrigatório 
+A obrigatoriedade abrange o voto e o alistamento eleitoral para aqueles que têm mais de 18 e menos de 70 anos, 
+exceto os analfabetos. 
+  
+Obs.: O voto obrigatório não é cláusula pétrea. 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+  
+CF, art. 14, § 1º: “O alistamento eleitoral e o voto são: 
+I - obrigatórios para os maiores de dezoito anos; 
+II - facultativos para: 
+a) os analfabetos; 
+b) os maiores de setenta anos; 
+c) os maiores de dezesseis e menores de dezoito anos.” 
+ 
+Para os maiores de dezesseis e menores de dezoito anos, para os maiores de setenta anos e para os analfabetos 
+o voto e o alistamento eleitoral são facultativos. Trata-se de exceção à regra geral de obrigatoriedade do voto. 
+  
+Inalistáveis 
+No Brasil, os inalistáveis são os estrangeiros e conscritos (além dos menores de 16 anos). 
+  
+CF, art. 14, § 2º: “Não podem alistar-se como eleitores os estrangeiros e, durante o período do serviço militar 
+obrigatório, os conscritos. ” 
+  
+Os estrangeiros não podem se alistar como eleitores porque a nacionalidade é requisito para o exercício da 
+cidadania em sentido estrito. A única exceção a essa regra é o caso dos portugueses equiparados, caso haja 
+reciprocidade em Portugal em face dos brasileiros (a chamada “quase nacionalidade”). 
+ 
+Conscritos são aqueles que prestam o serviço militar obrigatório. Tal conceito abrange, inclusive, médicos, 
+dentistas, farmacêuticos e veterinários que prestam tais serviços após a conclusão da graduação (art. 4º, Lei 
+5.292/67). 
+  
+Lei 5.292/67, art. 4º: “Os concluintes dos cursos nos IEs destinados à formação de médicos, farmacêuticos, 
+dentistas e veterinários que não tenham prestado o serviço militar inicial obrigatório no momento da convocação 
+de sua classe, por adiamento ou dispensa de incorporação, deverão prestar o serviço militar no ano seguinte ao 
+da conclusão do respectivo curso ou após a realização de programa de residência médica ou pós-graduação. 
+(Redação dada pela Lei nº 12.336/2010).” 
+  
+2.1.3. Elegibilidade (capacidade eleitoral passiva) – Direito de ser votado. 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+- Plena cidadania: no Brasil, a plena cidadania é adquirida com a idade de 35 anos. Isso ocorre porque tal idade é 
+a idade mínima para que um indivíduo concorra aos cargos de Presidente da República, vice-Presidente e Senador. 
+  
+- Inelegibilidades (LC 64/1990, alterada pela LC 135/2010) x condições de elegibilidade (Lei 4737/1965 – Código 
+Eleitoral). 
+ 
+Não se deve confundir a inelegibilidade com as condições de elegibilidade. 
+1. Inelegibilidade é direito político negativo. As hipóteses de inelegibilidades são criadas por lei complementar.  
+2. As condições de elegibilidade devem ser regulamentadas por lei ordinária. 
+3. A lei que regulamenta as inelegibilidades é a LC 64/90. A lei que regulamenta as condições de elegibilidade é a 
+Lei 4.737/65 (Código Eleitoral). 
+  
+CF, art.14, § 3º: “São condições de elegibilidade, na forma da lei: 
+I - a nacionalidade brasileira; 
+II - o pleno exercício dos direitos políticos; 
+III - o alistamento eleitoral; 
+IV - o domicílio eleitoral na circunscrição; 
+V - a filiação partidária; 
+VI - a idade mínima de: 
+a) trinta e cinco anos para Presidente e Vice-Presidente da República e Senador; 
+b) trinta anos para Governador e Vice-Governador de Estado e do Distrito Federal; 
+c) vinte e um anos para Deputado Federal, Deputado Estadual ou Distrital, Prefeito, Vice-Prefeito e juiz de paz; 
+d) dezoito anos para Vereador.” 
+  
+O domicílio eleitoral na circunscrição e a filiação partidária devem ocorrer no prazo de 06 meses para que a pessoa 
+possa concorrer. 
+  
+Lei 9.504/97, art. 9º: “Para concorrer às eleições, o candidato deverá possuir domicílio eleitoral na respectiva 
+circunscrição pelo prazo de seis meses e estar com a filiação deferida pelo partido no mesmo prazo. 
+Parágrafo único. Havendo fusão ou incorporação de partidos após o prazo estipulado no caput, será considerada, 
+para efeito de filiação partidária, a data de filiação do candidato ao partido de origem.” 
+  
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+  
+A última condição de elegibilidade (art. 14, §3º VI, CF) é a idade mínima. 
+CF, art. 14, §3º VI: 
+“VI - a idade mínima de: 
+a) trinta e cinco anos para Presidente e Vice-Presidente da República e Senador; 
+b) trinta anos para Governador e Vice-Governador de Estado e do Distrito Federal; 
+c) vinte e um anos para Deputado Federal, Deputado Estadual ou Distrital, Prefeito, Vice-Prefeito e juiz de paz; 
+d) dezoito anos para Vereador.” 
+  
+Condições de elegibilidade: 
+Em regra, as condições de elegibilidade devem ser atendidas a partir do momento do registro da candidatura. 
+Todavia, no caso de idade mínima para a elegibilidade, há uma exceção, onde idade mínima é exigida no momento 
+da posse. 
+ 
+Lei 9.504/97 (Código Eleitoral), art. 11, § 2º: “A idade mínima constitucionalmente estabelecida como condição 
+de elegibilidade é verificada tendo por referência a data da posse, salvo quando fixada em dezoito anos, hipótese 
+em que será aferida na data-limite para o pedido de registro.” 
+ 
+Atenção: Todos os candidatos, com exceção dos vereadores, devem ter a idade mínima na data da posse e não 
+na data do registro da candidatura. 
+ 
+A idade mínima de 18 anos (para concorrer ao cargo de vereador) deve ser aferida na data limite do pedido de 
+registro da candidatura e não na data da posse (trata-se de exceção da exceção). 
+ 
+2.2. Direitos políticos negativos 
+Os direitos políticos negativos são aqueles consubstanciados em normas impositivas de privações ao direito de 
+participar do processo político e dos órgãos governamentais. 
+ 
+2.2.1. Inelegibilidades 
+Possui duas espécies: 
+i. Inelegibilidade absoluta: não admite descompatibilização, está relacionada a alguma condição pessoal do 
+indivíduo.  
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+Possui previsão na CF/88; a lei não pode estabelecer outras hipóteses. A lei não pode criar outras hipóteses de 
+inelegibilidade absoluta. 
+  
+De acordo com o § 4º, art. 14 da CF, são inelegíveis os inalistáveis e os analfabetos (únicas hipóteses de 
+inelegibilidade absoluta). 
+  
+CF, art. 14, § 4º: “São inelegíveis os inalistáveis e os analfabetos” 
+  
+Cuidado: os analfabetos possuem capacidade eleitoral ativa - o alistamento e o voto são facultativos; mas não 
+podem ser votados - não possuem capacidade eleitoral passiva. 
+ 
+São inalistáveis: 
+● Menores de 16 anos; 
+● Estrangeiros, com exceção dos portugueses se houver equiparação (CF, art. 12, § 1º); e 
+● Conscritos, durante o serviço militar obrigatório. 
+  
+ii. Inelegibilidade relativa: estão relacionadas ao cargo ocupado pelo indivíduo - pode permitir a 
+descompatibilização e pode ser prevista por lei complementar. 
+ 
+a) Cargos eletivos 
+A inelegibilidade relativa sempre está relacionada ao cargo de chefe do Poder Executivo (Presidente, Governador 
+e Prefeito). 
+  
+As inelegibilidades relativas relacionadas a cargos eletivos podem ser em relação ao mesmo cargo que o indivíduo 
+ocupa ou em relação a outros cargos. 
+ 
+Em relação ao mesmo cargo, veja o que dispõe o art. 14, §5º da CF. 
+  
+CF, art. 14, § 5º: “O Presidente da República, os Governadores de Estado e do Distrito Federal, os Prefeitos e quem 
+os houver sucedido, ou substituído no curso dos mandatos poderão ser reeleitos para um único período 
+subsequente”. 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+Obs.: A sucessão é definitiva e a substituição é temporária. 
+  
+A CF/1988 cita que, tanto o titular quanto aquele que o houver sucedido ou substituído somente podem ser 
+candidatos à reeleição uma única vez. Todavia, a jurisprudência do STF faz uma distinção entre essas duas 
+hipóteses de substituição e sucessão (ao contrário do entendimento do TSE). 
+ 
+Em 1994, Mário Covas foi eleito governador de São Paulo e Geraldo Alckmin foi eleito vice. Neste mandato, 
+Geraldo Alckmin substituiu o governador por alguns períodos. Em 1998, ambos foram reeleitos e, posteriormente, 
+Mário Covas faleceu e Geraldo Alckmin assumiu o governo de São Paulo (sucessão de mandato). Em 2002, Alckmin 
+foi candidato ao governo de São Paulo e venceu a eleição. Os partidos de oposição ajuizaram uma ação dizendo 
+que ele não poderia ter se candidatado, pois a eleição em 2002 constituiria um terceiro mandato consecutivo. 
+Diante disso, o STF se manifestou na decisão abaixo: 
+  
+STF – RE 366.488/SP: “Vice-Governador eleito duas vezes para o cargo de Vice-Governador. No segundo mandato 
+de vice, sucedeu o titular. Certo que, no seu primeiro mandato de vice, teria substituído o Governador. 
+Possibilidade de reeleger-se ao cargo de Governador, porque o exercício da titularidade do cargo dá-se mediante 
+eleição ou por sucessão. Somente quando sucedeu o titular é que passou a exercer o seu primeiro mandato como 
+titular do cargo. Inteligência do disposto no § 5.º do art. 14 da Constituição Federal”. 
+ 
+O professor destaca que o STF possui um entendimento diferente do TSE porque esse último adotou posição 
+diferente ao analisar uma consulta relacionada ao cargo de prefeito. 
+ 
+O TSE possui um entendimento de que, tanto na hipótese de sucessão quanto na substituição, computa-se como 
+se houvesse transcorrido um mandato. 
+  
+TSE – Consulta 1.699-37/DF: “O Vice-Prefeito que assumir a chefia do Poder Executivo em decorrência do 
+afastamento, ainda que temporário, do titular, seja por que razão for, somente poderá candidatar-se ao cargo de 
+Prefeito para um único período subsequente”. 
+ 
+ 
+ 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+Em outubro de 2025 o STF reafirmou seu entendimento: 
+- STF – RE 1.355.228 (j. 22.10.2025): “O exercício temporário da Chefia do Executivo nos seis meses anteriores à 
+eleição, quando ocorre de maneira involuntária, por curto período e mediante decisão judicial provisória, não 
+impede a reeleição. Tal situação excepcional não configura a perpetuação no cargo vedada pela Constituição, 
+preservando-se os princípios da alternância de poder e da razoabilidade.” (Tema 1.229) 
+  
+Bloco 05: 
+- “Prefeito itinerante” ou “prefeito profissional” – Trata-se da figura caracterizada pela mudança do domicílio 
+eleitoral com o objetivo de burlar a regra da reeleição. 
+  
+Hipótese: Um prefeito de determinado município é reeleito. Consequentemente, ele não poderia concorrer ao 
+cargo de prefeito do mesmo município na eleição subsequente. Entretanto, o prefeito altera seu domicílio 
+eleitoral para município vizinho e concorre ao cargo de prefeito deste município (vizinho). 
+  
+A hipótese acima é denominada pelo Supremo Tribunal Federal de “prefeito itinerante” ou “prefeito 
+profissional”. Segundo a Corte, a figura do “prefeito itinerante” ou “prefeito profissional” é incompatível com o 
+princípio republicano, que exige uma alternância de pessoas e grupos familiares no poder, não podendo ser 
+admitida. Precedente: 
+  
+- STF – RE 637.485/RJ: “(...) O instituto da reeleição tem fundamento não somente no postulado da continuidade 
+administrativa, mas também no princípio republicano, que impede a perpetuação de uma mesma pessoa ou 
+grupo no poder. O princípio republicano condiciona a interpretação e a aplicação do próprio comando da norma 
+constitucional, de modo que a reeleição é permitida por apenas uma única vez. Esse princípio impede a terceira 
+eleição não apenas no mesmo município, mas em relação a qualquer outro município da federação. 
+Entendimento contrário tornaria possível a figura do denominado “prefeito itinerante” ou do “prefeito 
+profissional”, o que claramente é incompatível com esse princípio, que também traduz um postulado de 
+temporariedade/alternância do exercício do poder. Portanto, ambos os princípios – continuidade administrativa 
+e republicanismo – condicionam a interpretação e a aplicação teleológicas do art. 14, § 5º, da Constituição. O 
+cidadão que exerce dois mandatos consecutivos como prefeito de determinado município fica inelegível para o 
+cargo da mesma natureza em qualquer outro município da federação (...). (2.1) o art. 14, § 5º, da Constituição, 
+deve ser interpretado no sentido de que a proibição da segunda reeleição é absoluta e torna inelegível para 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+determinado cargo de Chefe do Poder Executivo o cidadão que já exerceu dois mandatos consecutivos (reeleito 
+uma única vez) em cargo da mesma natureza, ainda que em ente da federação diverso”. 
+  
+b) Outro cargo 
+Esta hipótese se aplica apenas aos cargos do Poder Executivo. 
+ 
+De acordo com a Constituição Federal, para que o chefe do executivo possa se candidatar a qualquer outro cargo, 
+é necessária a desincompatibilização até seis meses antes do pleito. Isso ocorre para evitar que ele utilize a 
+máquina administrativa para se promover. 
+  
+CF, art. 14, § 6º: “Para concorrerem a outros cargos, o Presidente da República, os Governadores de Estado e do 
+Distrito Federal e os Prefeitos devem renunciar aos respectivos mandatos até seis meses antes do pleito”. 
+  
+c) Cargos não eletivos 
+A Constituição Federal prevê 3 casos de inelegibilidade relativa para outros cargos não eletivos: militares, juízes e 
+membros do Ministério Público. 
+  
+I – Militar: 
+CF, art. 14, § 8º: “O militar alistável é elegível, atendidas as seguintes condições: 
+I - se contar menos de dez anos de serviço, deverá afastar-se da atividade; 
+II - se contar mais de dez anos de serviço, será agregado pela autoridade superior e, se eleito, passará 
+automaticamente, no ato da diplomação, para a inatividade”. 
+  
+A agregação é a situação em que o militar da ativa deixa de ocupar uma vaga na escala hierárquica do seu Corpo, 
+Quadro, Arma ou Serviço, nela permanecendo sem número. 
+  
+II – Juízes: para concorrer à eleição devem deixar o cargo de forma definitiva. 
+ 
+CF, art. 95, parágrafo único: “Aos juízes é vedado: 
+(...) 
+III - dedicar-se à atividade político-partidária. 
+(...)”. 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+  
+III – Membros do Ministério Público: 
+CF, art. 128, § 5º: “Leis complementares da União e dos Estados, cuja iniciativa é facultada aos respectivos 
+Procuradores-Gerais, estabelecerão a organização, as atribuições e o estatuto de cada Ministério Público, 
+observadas, relativamente a seus membros: (...) 
+II - as seguintes vedações: (...) 
+e) exercer atividade político-partidária; 
+(...)”. 
+ 
+Obs.: Antes da EC 45/2004, os membros do Ministério Público poderiam, nos termos da lei, afastar-se 
+temporariamente de seus cargos para se candidatarem às eleições. Posteriormente, eles podiam retornar ao 
+cargo ministerial. Essa regra foi extinta em 2004. 
+ 
+Atualmente, os juízes e membros do MP, se quiserem se candidatar a algum cargo eletivo, terão que deixar as 
+respectivas funções. 
+  
+d) Inelegibilidade em razão do parentesco 
+Essa inelegibilidade é também chamada de “inelegibilidade reflexa”. 
+  
+CF, art. 14, § 7º: “São inelegíveis, no território de jurisdição do titular, o cônjuge e os parentes consanguíneos ou 
+afins, até o segundo grau ou por adoção, do Presidente da República, de Governador de Estado ou Território, do 
+Distrito Federal, de Prefeito ou de quem os haja substituído dentro dos seis meses anteriores ao pleito, salvo se 
+já titular de mandato eletivo e candidato à reeleição”. 
+  
+Esse tipo de inelegibilidade atinge o cônjuge e parentes, consanguíneos ou afins, até o segundo grau ou por 
+adoção, de pessoas que ocupem cargos de Chefe do Poder Executivo. 
+  
+Observação:  Quando o cônjuge ou parentes já são titulares de mandato eletivo, eles podem concorrer à reeleição 
+no mesmo cargo. 
+  
+O princípio republicano deve informar a interpretação do art. 14, §7º (alternância de poder). 
+  
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+TSE - Acórdão 19.442/2001: “O Cônjuge e os parentes do chefe do Executivo são elegíveis para o mesmo cargo 
+do titular, quando este for reelegível e tiver se afastado definitivamente até seis meses antes do pleito”. 
+  
+Exemplo: o professor destaca que Garotinho era governador do estado do Rio em 1998 (1998 a 2002) e teve 
+apenas um mandato. Posteriormente, ele foi se candidatar a Presidente da República e precisou se 
+desincompatibilizar. Assim sendo, a incompatibilidade que existia para os parentes de Garotinho passou a ser 
+aplicada ao vice-governador que assumiu após a desincompatibilização. 
+ 
+Neste caso, questiona-se: A esposa de Garotinho poderia se candidatar pelo estado do Rio de Janeiro em 2002? 
+Sim, pois Garotinho ainda tinha direito a uma reeleição, já que apenas atuou por uma legislatura. 
+  
+Súmula Vinculante 18 do STF: “A dissolução da sociedade conjugal, no curso do mandato, não afasta a 
+inelegibilidade prevista no § 7º art. 14 da CF”. 
+  
+Obs.: A razão do entendimento exarado na Súmula Vinculante 18 foi a ocorrência de separações fictícias 
+verificadas em vários entes da Federação. Assim, para coibir essa espécie de artifício, o TSE e o STF adotaram esse 
+entendimento. Portanto, se há a dissolução da sociedade conjugal no curso do mandato, não poderá haver a 
+candidatura do cônjuge que se separou, inclusive quando ele concorre com o próprio ex-cônjuge. Entretanto, há 
+uma exceção, verificada quando há a morte do titular do cargo. 
+  
+STF – AC 3.298 MC-AgR/PB: “[...] 2. Há plausibilidade na alegação de que a morte de Prefeito, no curso do mandato 
+(que passou a ser exercido pelo Vice-Prefeito), não acarreta a inelegibilidade do cônjuge, prevista no art. 14, § 
+7º, da Constituição Federal. Trata-se de situação diferente da que ocorre nos casos de dissolução da sociedade 
+conjugal no curso do mandato, de que trata a Súmula Vinculante 18. 3. Agravo regimental improvido.” 
+  
+Em relação ao cônjuge, a interpretação da inelegibilidade reflexa é bastante extensiva e, portanto, não há 
+necessidade de que haja um casamento religioso ou civil. O professor ressalta que a inelegibilidade reflexa 
+abrange uniões estáveis ou outro relacionamento que, aos olhos da sociedade, caracterize um casal. 
+ 
+Veja o entendimento do TSE sobre o tema:  
+TSE - Consulta 845/DF: “É inelegível o irmão ou irmã daquele ou daquela que mantém união estável com o prefeito 
+ou prefeita”. 
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+  
+TSE - REsp 24.564/PA: “Os sujeitos de uma relação estável homossexual, à semelhança do que ocorre com os de 
+relação estável, de concubinato e de casamento, submetem-se à regra de inelegibilidade prevista no art. 14, § 7º, 
+da Constituição Federal”. 
+  
+STF – RE 106.043: “Inelegibilidade da candidata eleita Vereadora, por ser casada religiosamente com o então 
+titular do cargo de Prefeito”. 
+  
+STF - RE 158.314: “inelegível para o cargo de Prefeito de Município resultante de desmembramento territorial o 
+irmão do atual chefe do Poder Executivo do Município-mãe”. 
+  
+Essa inelegibilidade é interpretada de forma a abranger todas as situações em que os laços familiares possam 
+beneficiar determinada candidatura.  A ideia da legislação é evitar que uma mesma família se perpetue no poder. 
+  
+ 

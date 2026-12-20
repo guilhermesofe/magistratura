@@ -1,0 +1,499 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+INTENSIVO I 
+CLEBER MASSON 
+DIREITO PENAL 
+AULA 13 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário 
+• 
+Desistência voluntária 
+• 
+Arrependimento eficaz (resipiscência) 
+• 
+Crime impossível e aspectos processuais. 
+• 
+Incompatibilidade com os crimes culposos 
+• 
+Tentativa qualificada 
+• 
+Arrependimento posterior 
+• 
+Crime impossível 
+ 
+ 
+Bloco 1 
+ 
+4. Desistência voluntária 
+Tanto a desistência voluntária quanto o arrependimento eficaz são tratados pelo art. 15 do CP: 
+ 
+CP, art. 15: “O agente que, voluntariamente, desiste de prosseguir na execução ou impede que o resultado se 
+produza, só responde pelos atos já praticados.”    
+ 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+Na desistência voluntária, o agente interrompe voluntariamente o processo de execução do crime.  
+Exemplo: o agente possui um revólver com 6 projéteis no tambor. Ele faz 1 disparo em direção à vítima para 
+matá-la. A vítima cai e o agente pode atirar para matá-la, mas ele desiste. 
+ 
+✓ Esse instituto tem alguma relação com a tentativa imperfeita (crime falho). 
+✓ Na desistência voluntária, o agente pode prosseguir, mas não quer. 
+✓ Reinhard Frank criou a seguinte fórmula: 
+Na tentativa, o agente diz: “Quero, mas não posso”. Na desistência voluntária e no arrependimento 
+eficaz, o agente diz: “Posso, mas não quero.” 
+ 
+A desistência voluntária, em regra, caracteriza-se por uma conduta negativa do agente. O agente se abstém 
+de continuar a prática do crime. 
+Atenção: excepcionalmente, a desistência voluntária pode se caracterizar mediante uma conduta positiva e 
+isso ocorre no caso de crimes omissivos impróprios (o tipo penal descreve uma ação, mas a inércia do agente, 
+que descumpre com seu dever de agir, leva à produção do resultado naturalístico). 
+Exemplo: a mãe dolosamente está deixando o bebê morrer de fome. A genitora, entretanto, desiste de seu 
+propósito e dá alimento ao bebê (conduta positiva do agente). 
+ 
+✓ A desistência voluntária não é admitida nos crimes unissubsistentes (conduta composta por um único 
+ato, suficiente para a consumação). Isso porque não há como desistir de algo que já se consumou. 
+ 
+5. Arrependimento eficaz (resipiscência) 
+ 
+O arrependimento eficaz é também chamado de resipiscência, que é o nome dado pelo direito italiano a este 
+instituto. 
+ 
+CP, art. 15: “O agente que, voluntariamente, desiste de prosseguir na execução ou impede que o resultado se 
+produza, só responde pelos atos já praticados.”    
+ 
+No arrependimento eficaz, a execução do crime já se encerrou. O agente adota providências para impedir a 
+consumação.  
+Exemplo: o agente colocou veneno no café da vítima, arrependeu-se e deu o antídoto a ela. 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+✓ Esse instituto tem alguma relação com a tentativa perfeita ou acabada. O agente esgota os meios que 
+tinha a sua disposição. 
+ 
+Atenção: O arrependimento eficaz só é cabível nos crimes materiais/causais. Isso ocorre porque somente nos 
+crimes materiais é que o resultado naturalístico é imprescindível à consumação.  
+ 
+✓ A desistência voluntária e o arrependimento eficaz são incompatíveis com crimes formais e de mera 
+conduta. 
+✓ Não é cabível nos crimes formais e de mera conduta, pois estes se consumam com a prática da 
+conduta. 
+ 
+6. Requisitos 
+Tanto a desistência voluntária quanto o arrependimento eficaz dependem de dois requisitos cumulativos: 
+ 
+a) voluntariedade – voluntariedade, no Direito Penal, é sinônimo de “livre de coação”.  
+A voluntariedade não se confunde com a espontaneidade.  
+• 
+Espontânea é a ideia que brota da livre reflexão do agente. Exemplo: imagine que “A” deu um tiro em 
+“B” e este está caído e sangrando. No momento em que poderia dar outros disparos e matar “B”, “A” 
+pensa melhor e desiste do crime. 
+• 
+Voluntário é sinônimo de “livre de coação”. Exemplo: imagine que “A” deu um tiro em “B” e este está 
+caído e sangrando. “A” liga para o seu advogado para avisar que está matando “B”. O advogado o 
+aconselha a não matar “B” e “A” desiste de prosseguir no crime. 
+ 
+✓ No direito penal, não se exige a espontaneidade, basta a voluntariedade. 
+ 
+b) eficácia – não basta que o agente desista ou se arrependa, é necessário que o agente, efetivamente, impeça 
+a consumação do crime. 
+Eficácia é a capacidade de impedir o resultado. 
+Exemplo: “A” envenena “B”, arrepende-se e dá o antídoto. Entretanto, o antídoto não faz efeito e a vítima 
+morre. Neste caso, “A” responderá por homicídio. 
+ 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+Observação: se o agente se arrepende ou desiste voluntariamente, mas, mesmo assim, o crime se consuma, 
+ele responderá pelo crime, mas será beneficiado por uma atenuante genérica (art. 65, III, b, 1ª parte).  
+Em suma: nesta hipótese, o agente responderá pelo crime inicialmente desejado, mas terá em seu favor uma 
+atenuante genérica. 
+ 
+CP, art. 65, III, “b”: “São circunstâncias que sempre atenuam a pena: 
+(...) 
+III - ter o agente:                          
+b) procurado, por sua espontânea vontade e com eficiência, logo após o crime, evitar-lhe ou minorar-lhe as 
+conseqüências, ou ter, antes do julgamento, reparado o dano;” 
+ 
+7. Motivos 
+Pouco importam os motivos que levaram o agente a desistir ou a se arrepender.  
+✓ Assim sendo, não importa se o motivo para a desistência ou para o arrependimento eficaz foi nobre. 
+O motivo pode, inclusive, ser vil que, ainda assim, o instituto estará caracterizado. 
+Exemplo 1: “A” desistiu de matar “B” porque tem medo de ficar preso por vários anos. 
+Exemplo 2: “A” desistiu de matar “B” porque tem medo de ir para o inferno. 
+Pouco importa qual é o motivo que levou o agente à desistência voluntária ou ao arrependimento 
+eficaz. 
+ 
+Bloco 2 
+ 
+8. Incompatibilidade com os crimes culposos 
+A desistência voluntária e o arrependimento eficaz são incompatíveis com os crimes culposos, porque, no 
+crime culposo, o resultado é involuntário, assim, não há como o agente desistir ou se arrepender de algo que 
+ele não quer. 
+✓ Exceção: culpa imprópria (dolo que, por razões de política criminal, o legislador tratou como culpa). 
+ 
+9. Comunicabilidade da desistência voluntária e do arrependimento eficaz 
+✓ Comunicabilidade é a transmissão desses institutos para outras pessoas que concorrem para o crime.  
+ 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+Há duas posições, mas a que prevalece é a que defende que, no concurso de pessoas, a desistência voluntária 
+e o arrependimento eficaz se comunicam aos demais agentes. Para essa posição, a desistência voluntária e o 
+arrependimento eficaz têm natureza mista. 
+ 
+Exemplo: “A” contrata “B” para matar C. “A” é autor e “B” é partícipe. “B” atira, mas desiste de matar “C”. 
+ 
+✓ A participação tem natureza acessória. A punibilidade do partícipe depende da conduta do autor. 
+✓ No concurso de pessoas, o CP adota uma teoria monista ou unitária. 
+ 
+10. Tentativa qualificada 
+Fala-se em tentativa qualificada quando, no contexto de um crime mais grave, já existe um delito menos grave 
+(já consumado). 
+Exemplo: “A” atira em “B” para matar, mas desiste de matá-lo e responde por lesão corporal. 
+Neste exemplo, há um início de crime mais grave (homicídio) e um crime menos grave já consumado (lesão 
+corporal). 
+ 
+✓ Isso ocorre da desistência voluntária e no arrependimento eficaz. 
+ 
+ 
+ARREPENDIMENTO POSTERIOR 
+ 
+1. Conceito  
+Veja o art. 16 do CP: 
+CP, art. 16: “Nos crimes cometidos sem violência ou grave ameaça à pessoa, reparado o dano ou restituída a 
+coisa, até o recebimento da denúncia ou da queixa, por ato voluntário do agente, a pena será reduzida de um 
+a dois terços.” 
+ 
+Arrependimento posterior é a causa obrigatória de diminuição de pena, prevista no art. 16 do CP, que se 
+verifica quando, nos crimes cometidos sem violência ou grave ameaça à pessoa, o agente repara o dano ou 
+restitui a coisa, até o recebimento da denúncia ou da queixa, de forma voluntária. 
+ 
+2. Localização do instituto 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+O professor faz uma crítica à localização desse instituto no CP. 
+O arrependimento posterior (art. 16, CP) é apenas uma causa de diminuição da pena. Assim sendo, o 
+arrependimento posterior não deveria estar situado juntamente com outros que tratam da teoria do crime. 
+Este instituto deveria estar na parte do Código Penal que trata da aplicação da pena. 
+✓ O arrependimento posterior não tem relação com o fato típico. 
+No arrependimento posterior, o crime já se consumou e, muitas vezes, já há inquérito ou até apresentação de 
+denúncia ou queixa (a depender do caso).  
+✓ O arrependimento posterior não guarda nenhuma relação com a teoria do crime. É instituto que se 
+refere exclusivamente à aplicação da pena. 
+ 
+3. Natureza jurídica 
+O arrependimento posterior é causa de diminuição da pena. Deste modo, incide na terceira e última fase de 
+aplicação da pena privativa de liberdade. 
+Trata-se de causa obrigatória de diminuição da pena. 
+ 
+4. Fundamentos 
+a) Proteção da vítima: a vítima tem o dano reparado ou a coisa restituída. 
+ 
+✓ O arrependimento posterior é um dos institutos ligados à vitimologia. Neste instituto, a vítima terá 
+seu dano reparado ou a coisa restituída, ou seja, houve certa preocupação com a vítima do crime. 
+ 
+b) Estímulo do arrependimento do agente: em razão dessa causa de diminuição da pena, o legislador acaba 
+estimulando o agente a reparar o dano e/ou a restituir a coisa para receber o benefício legal. 
+ 
+5. Aplicabilidade 
+O arrependimento posterior é aplicável a qualquer crime que seja com ele compatível (e não somente aos 
+crimes contra o patrimônio).  
+Exemplo: peculato. 
+ 
+✓ Ver REsp 1.561.276 – Informativo 590 
+ 
+6. Requisitos 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+O art. 16 do CP exige três requisitos cumulativos para a caracterização do arrependimento posterior: 
+ 
+a) Natureza do crime: deve se tratar de crime cometido sem violência à pessoa ou grave ameaça. Não é 
+possível em face de roubo ou extorsão, por exemplo. 
+ 
+Observações: 
+1ª) Admite-se o arrependimento posterior nos crimes cometidos mediante violência contra a coisa.  
+Exemplo: furto cometido mediante destruição ou rompimento de obstáculo. 
+ 
+2ª) Prevalece o entendimento de que o arrependimento posterior é admitido no caso de crime cometido com 
+violência culposa.  
+Exemplo: o crime de lesão corporal culposa é compatível com o arrependimento posterior. 
+ 
+3ª) A violência imprópria é o meio de execução, diverso da violência à pessoa e da grave ameaça, que retira 
+da vítima a possibilidade de resistência.  
+Exemplo de violência imprópria: uso de sonífero na vítima para facilitar a prática do crime de roubo. 
+ 
+Bloco 3 
+ 
+Questão: Na violência imprópria, cabe o arrependimento posterior? Há duas correntes: 
+1ª) Não. Defende que não cabe o arrependimento posterior ao crime cometido mediante violência imprópria, 
+pois a violência imprópria é uma forma de violência contra a pessoa.  
+✓ Esta posição prevalece. 
+ 
+2ª) Sim. Defende que cabe o arrependimento posterior ao crime cometido mediante violência imprópria. 
+✓ Observação: se o aluno for prestar um concurso da defensoria pública, deve defender que cabe o 
+arrependimento posterior ao crime cometido mediante violência imprópria, já que, se o legislador 
+quisesse ter excluído a violência imprópria do arrependimento posterior, ele deveria ter feito isso 
+expressamente. 
+✓ Essa corrente afirma que excluir o arrependimento posterior na violência imprópria é analogia in 
+malam partem. 
+ 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+b) Reparação do dano ou restituição da coisa:  
+Exemplo de reparação do dano: “A” furtou o celular de “B”. Neste caso, para reparar o dano, “A” paga, em 
+dinheiro, o exato valor do bem. 
+Exemplo de restituição da coisa: “A” furtou o celular de “B”. Posteriormente, “A” devolve o objeto para “B”. 
+ 
+A reparação do dano e a restituição da coisa devem ser voluntárias, pessoais e integrais. 
+b.1) Voluntária: livre de coação. 
+✓ Não incide o arrependimento posterior quando a coisa for restituída à vítima por intervenção policial. 
+ 
+b.2) Pessoal: a conduta deve ser efetuada pessoalmente pelo próprio agente, salvo quando comprovada a 
+impossibilidade de fazê-lo. 
+ 
+✓ Não há arrependimento posterior quando a reparação da coisa decorre de apreensão do bem pela 
+polícia. 
+ 
+b.3) Integral: a reparação do dano deve ser integral. 
+Exemplo: se o dano ocasionado à vítima é de R$ 100 mil, o agente deve reparar o valor de R$ 100 mil. 
+ 
+Atenção: o STF já admitiu o arrependimento posterior na restituição da coisa ou reparação do dano de modo 
+parcial – HC 98.658 (Informativo 608). 
+ 
+c) Limite temporal: a reparação do dano e/ou a restituição da coisa devem ocorrer até o recebimento da 
+denúncia ou queixa pelo Poder Judiciário.  
+ 
+Atenção: se a reparação do dano ou a restituição da coisa ocorrer após o recebimento da denúncia ou da 
+queixa, mas antes da sentença, haverá uma atenuante genérica (art. 65, III, “b”, CP). 
+ 
+CP, art. 65, III, “b”: “São circunstâncias que sempre atenuam a pena: 
+(...) 
+III - ter o agente:                          
+b) procurado, por sua espontânea vontade e com eficiência, logo após o crime, evitar-lhe ou minorar-lhe as 
+conseqüências, ou ter, antes do julgamento, reparado o dano;” 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+7. Comunicabilidade no concurso de pessoas 
+O arrependimento posterior tem natureza objetiva, logo, ele se comunica aos demais coautores e partícipes 
+do crime. 
+Exemplo: “A” e “B” praticam um furto em concurso de pessoas. “B” repara o dano à vítima. Entretanto, a 
+reparação do dano efetuada por “B” se estende a “A”. 
+ 
+✓ A comunicabilidade no concurso de pessoas se refere ao fato de que o que é de um dos agentes se 
+transmite aos demais.  
+✓ Ver REsp 1.187.976 – Informativo 531. 
+ 
+8. A recusa do ofendido 
+A recusa da vítima não impede, automaticamente, o reconhecimento do arrependimento posterior em favor 
+do agente. 
+Caso a vítima se recuse a ser reparada ou ter seu bem restituído, há algumas opções: 
+1º) Entregar a coisa para a autoridade policial. 
+2º) O agente pode, em juízo, fazer o depósito do bem (ação de consignação). 
+ 
+9. Dispositivos especiais acerca da reparação do dano 
+O arrependimento posterior é a regra geral em caso de reparação do dano ou restituição da coisa. Entretanto, 
+a regra geral não impede a existência de dispositivos especiais sobre o tema. 
+ 
+Exemplo 1: reparação do dano no peculato culposo. 
+CP, art. 312, §3º: “No caso do parágrafo anterior, a reparação do dano, se precede à sentença irrecorrível, 
+extingue a punibilidade; se lhe é posterior, reduz de metade a pena imposta.” 
+ 
+✓ No caso do art. 312, §3º do CP, a pena é reduzida de metade se a reparação do dano ocorrer após o 
+trânsito em julgado da condenação.  
+✓ Não há dispositivo específico para o peculato doloso. Neste caso, pode ficar caracterizado o 
+arrependimento posterior (art. 16). 
+ 
+Exemplo 2: composição dos danos civis. 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+Lei 9.099/95, art. 74, § único: “Tratando-se de ação penal de iniciativa privada ou de ação penal pública 
+condicionada à representação, o acordo homologado acarreta a renúncia ao direito de queixa ou 
+representação.” 
+ 
+✓ Em crimes de ação penal privada ou de ação penal pública condicionada à representação, a 
+composição dos danos civis, na audiência preliminar, acarreta a renúncia ao direito de queixa ou de 
+representação e, consequentemente, a extinção da punibilidade. 
+ 
+Exemplo 3: 
+Súmula 554, STF: “O pagamento de cheque emitido sem provisão de fundos, após o recebimento da denúncia, 
+não obsta ao prosseguimento da ação penal.” 
+ 
+✓ Essa súmula se aplica ao art. 171, §2º, VI do CP. 
+✓ A interpretação contrario sensu da súmula leva a entender que o pagamento de cheque emitido sem 
+provisão de fundos, até o recebimento da denúncia, impede o prosseguimento da ação penal. 
+✓ Essa súmula é anterior ao atual art. 16 do CP. Mesmo diante disso, o STF sustenta que tal súmula 
+continua vigente. 
+ 
+Bloco 4 
+ 
+CRIME IMPOSSÍVEL 
+ 
+1. Conceito 
+O crime impossível é a causa de atipicidade do fato, prevista no art. 17 do CP, que se verifica quando, por 
+ineficácia absoluta do meio ou por absoluta impropriedade do objeto, é impossível consumar-se o crime. 
+ 
+CP, art. 17: “Não se pune a tentativa quando, por ineficácia absoluta do meio ou por absoluta impropriedade 
+do objeto, é impossível consumar-se o crime.” 
+ 
+2. Natureza jurídica 
+Atenção: crime impossível não é causa de não punibilidade da tentativa.  
+ 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+✓ O crime impossível é causa de atipicidade do fato. No crime impossível, o fato é atípico. 
+✓ O crime impossível, na verdade, não é crime. 
+ 
+O crime impossível pode ser chamado de “tentativa inadequada”, “tentativa inidônea”, “tentativa impossível”, 
+“tentativa irreal” ou “tentativa supersticiosa”. Também já se utilizou a expressão “quase crime” e “crime oco”. 
+ 
+3. Teorias sobre o crime impossível 
+ 
+a) Subjetiva: para essa teoria, no crime impossível, deve ser levada em conta a vontade do agente. Segundo 
+ela, o crime impossível não existe. 
+✓ O crime impossível é equiparado à tentativa. 
+ 
+b) Sintomática: para essa teoria, o crime impossível é uma manifestação da periculosidade do agente, razão 
+pela qual ele deve receber uma medida de segurança. 
+ 
+c) Objetiva:  
+A teoria objetiva subdivide-se em: 
+c.1) Teoria objetiva pura: afirma que há crime impossível sempre que há uma inidoneidade do meio de 
+execução ou uma do objeto material, sejam elas absolutas ou relativas. 
+ 
+c.2) Teoria objetiva temperada ou intermediária: só há crime impossível quando a inidoneidade do meio de 
+execução ou do objeto material forem absolutas. Assim sendo, se inidoneidade do meio de execução ou do 
+objeto forem relativas, estará caracterizada a tentativa. 
+✓ O CP adotou a teoria objetiva temperada. 
+ 
+4. Espécies de crime impossível 
+a) Por ineficácia absoluta do meio. 
+Trata-se de ineficácia absoluta do meio de execução do crime.  
+ 
+✓ Meio de execução absolutamente ineficaz é aquele incapaz de produzir o resultado desejado pelo 
+agente e sequer coloca em risco o bem jurídico.  Exemplo: tentar matar alguém com arma de plástico 
+que esguicha água. 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+Obs.: A ineficácia absoluta do meio de execução deve ser avaliada no caso concreto (e não em abstrato). 
+ 
+Bloco 5 
+b)  Por impropriedade absoluta do objeto. 
+Trata-se de impropriedade absoluta do objeto material do crime (pessoa ou coisa sobre a qual recai a conduta 
+criminosa).  
+ 
+✓ Objeto material absolutamente impróprio é aquele que não existia ao tempo da conduta. 
+ 
+Exemplo: tentar matar pessoa que já está morta. 
+ 
+Cuidado: se o objeto material existe, há tentativa. Em outras palavras, a mera existência do objeto material é 
+capaz de caracterizar a tentativa. 
+ 
+Súmula 567, STJ: “Sistema de vigilância realizado por monitoramento eletrônico ou por existência de 
+segurança no interior de estabelecimento comercial, por si só, não torna impossível a configuração do crime 
+de furto.” 
+Exemplo: o agente entra no supermercado e pega alguns itens caros. Ao tentar sair do estabelecimento, o 
+segurança para o agente e o prende em flagrante. Isso é tentativa de furto (não se trata de crime impossível). 
+ 
+4.1. Crime putativo por obra do agente provocador 
+ 
+Trata-se de crime imaginário/erroneamente suposto. 
+✓ É aquele crime que só existe na mente do agente. 
+✓ Há o agente provocador e o provocado. 
+ 
+O crime putativo por obra do agente provocador é composto por dois atos: 
+a) ato de indução; e 
+b) ato de impedimento. 
+ 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+Exemplo: a patroa está desconfiada que a empregada é ladra e deixa joias e dinheiro jogados pela casa. Ao 
+mesmo tempo, deixa uma câmera de segurança ligada e espera a ação da empregada com a polícia. 
+Neste exemplo, há um crime putativo por obra do agente provocador, pois a preparação do flagrante torna 
+impossível a consumação do delito. 
+ 
+Trata-se de crime de ensaio; crime de experiência; flagrante provocado. 
+ 
+✓ Uma pessoa induz o agente a praticar o crime e, ao mesmo tempo, adota providências para impedir a 
+sua consumação. 
+ 
+Súmula 145, STF: “Não há crime, quando a preparação do flagrante pela polícia torna impossível a sua 
+consumação.” 
+ 
+5. Crime impossível e aspectos processuais. 
+ 
+O crime impossível, na verdade, não é crime. Trata-se de fato atípico. Dessa forma, se o MP estiver diante de 
+um crime impossível, ele deverá pedir o arquivamento do inquérito policial. 
+ 
+Se o MP não promover o arquivamento e oferecer a denúncia, o juiz deve rejeitar a denúncia pela falta de 
+justa causa (art. 395, III, CPP). 
+ 
+CPP, art. 395, III:  “A denúncia ou queixa será rejeitada quando:    
+(...) 
+III - faltar justa causa para o exercício da ação penal.”      
+ 
+Se o MP oferecer denúncia e o juiz não a rejeitar, na sentença, o juiz deve absolver o réu com fundamento no 
+art. 386, III do CPP. 
+ 
+CPP, art. 386, III: “O juiz absolverá o réu, mencionando a causa na parte dispositiva, desde que reconheça: 
+(...) 
+III - não constituir o fato infração penal;” 
+ 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+Nos crimes de competência do Tribunal do Júri, o rito é bifásico. Ao finalizar a primeira fase, o juiz, 
+fundamentadamente, absolverá desde logo o acusado quando o fato não constituir infração penal (CPP, art. 
+415, III). Trata-se de caso de absolvição sumária. 
+ 
+CPP, art. 415, III: “ juiz, fundamentadamente, absolverá desde logo o acusado, quando:           (Redação dada 
+pela Lei nº 11.689, de 2008) 
+(...) 
+III – o fato não constituir infração penal;           (Redação dada pela Lei nº 11.689, de 2008)” 
+ 

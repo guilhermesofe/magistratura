@@ -1,0 +1,1450 @@
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+DIREITO PROCESSUAL PENAL 
+RENATO BRASILEIRO 
+AULA 9 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+ 
+ 
+Tema: Ação Penal II 
+ 
+ 
+Sumário 
+AÇÃO PENAL II 
+6. Princípios da ação penal 
+7. REPRESENTAÇÃO DO OFENDIDO. 
+8. REQUISIÇÃO DO MINISTRO DA JUSTIÇA 
+9. Causas extintivas da punibilidade relativas à ação penal privada. 
+10. AÇÃO PENAL PRIVADA SUBSIDIÁRIA DA PÚBLICA (AÇÃO PENAL ACIDENTALMENTE PRIVADA/SUPLETIVA).. 
+11. AÇÃO PENAL POPULAR. 
+12. AÇÃO PENAL ADESIVA. 
+13. AÇÃO DE PREVENÇÃO PENAL 
+14. AÇÃO PENAL SECUNDÁRIA 
+ 
+BLOCO 1 
+ 
+AÇÃO PENAL II 
+ 
+6. PRINCÍPIOS DA AÇÃO PENAL. 
+ 
+1º quadro: princípios comuns; 
+ 
+2º quadro: princípios específicos. 
+ 
+ 
+ 
+
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+AÇÃO PENAL PÚBLICA 
+AÇÃO PENAL PRIVADA 
+Obrigatoriedade (legalidade processual) 
+Oportunidade/ 
+Conveniência 
+Indisponibilidade (“indesistibilidade”) da ação penal 
+pública 
+Disponibilidade da ação penal privada 
+Posição minoritária: Indivisibilidade 
+Indivisibilidade 
+Posição majoritária: Divisibilidade 
+  
+ 
+ 
+6.1. Princípios Comuns à Ação Penal Pública e à Ação Penal Privada. 
+ 
+6.2. Princípios Específicos da Ação Penal Pública. 
+ 
+6.2.1. Princípio da Obrigatoriedade. 
+ 
+Presentes as condições da ação penal, e havendo justa causa, o MP é obrigado a oferecer a denúncia. Lá atrás, o 
+entendimento era de que o MP não tinha nenhum critério de oportunidade ou conveniência se deve ou não oferecer 
+denúncia. Se visualizar que estão presentes as condições da ação e que, além delas, existe o suporte probatório mínimo 
+necessário para o início do processo, é obrigatório o oferecimento da denúncia. 
+ 
+A doutrina entende que ele está previsto no art. 24 do CPP: 
+ 
+CPP 
+Art. 24.  Nos crimes de ação pública, esta será (a doutrina extrai daqui esse princípio) promovida por denúncia do 
+Ministério Público, mas dependerá, quando a lei o exigir, de requisição do Ministro da Justiça, ou de representação do 
+ofendido ou de quem tiver qualidade para representá-lo. 
+(…)  
+ 
+
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+Essa parte final do art. 24 vai tratar da chamada ação penal pública condicionada. Em regra as ações penais são públicas 
+incondicionadas. Mas quando a lei o disser expressamente, a atuação do MP poderia ficar dependendo de atuação do 
+Ministro da Justiça ou de representação do ofendido ou de quem tiver qualidade para representá-lo.  
+ 
+Esse princípio, estando no art. 24 do CPP, significa que está previsto em lei ordinária. Logo, pode-se deduzir que esse 
+princípio pode ser excepcionado por outras leis ordinárias. E hoje temos leis excepcionando tal princípio. 
+ 
+- Obrigatoriedade X pedido de absolvição pelo MP. 
+ 
+Presentes as condições e havendo o suporte probatório, o Promotor é obrigado a oferecer a denúncia. Mas isso não 
+significa dizer que o MP sempre deverá pedir a condenação.  
+ 
+No início do processo (presentes as condições da ação e havendo o suporte probatório) há obrigação de se promover a 
+denúncia.  
+ 
+Mas e no final do processo? Será que por conta do princípio da obrigatoriedade estaria o promotor obrigado a fazer 
+pedido de condenação?   
+ 
+Não. Vejamos a redação do art. 385 do CPP: 
+ 
+CPP 
+Art. 385.  Nos crimes de ação pública, o juiz poderá proferir sentença condenatória, ainda que o Ministério Público tenha 
+opinado pela absolvição, bem como reconhecer agravantes, embora nenhuma tenha sido alegada. 
+ 
+Mesmo nos crimes de ação penal pública o promotor pode opinar pela absolvição. O MP é o titular da defesa de interesses 
+individuais indisponíveis, entre os quais, a liberdade de locomoção.  
+ 
+Se o MP opinar pela absolvição, o juiz é obrigado a absolver ou pode proferir sentença condenatória? 
+ 
+1º Corrente: para parte da doutrina, diante de um pedido absolutório formulado pelo MP, o juiz seria obrigado a absolver. 
+Entendem que, quando o MP pede a absolvição, é como se o MP estivesse retirando a acusação. Se o juiz pudesse, nessa 
+hipótese condenar, estaria ele agindo de ofício, violando o princípio do “Ne Procedat Iudex ex Officio”.  
+ 
+Não adotar em provas, salvo para carreira da Defensoria Pública.  
+ 
+2ª Corrente: (STF e STJ) Para os tribunais superiores, o que importa é o momento inicial. Se o juiz foi provocado no 
+momento inicial do oferecimento da denúncia, mesmo que no final do processo o MP peça a absolvição, esse pedido 
+absolutório não vincula o juiz. Nos crimes de ação pública, mesmo que tenha havido pedido absolutório formulado pelo 
+MP, o juiz pode proferir sentença condenatória, sem que haja ofensa ao princípio do “Ne Procedat Iudex ex Officio”. 
+ 
+- Mecanismos de fiscalização do princípio da obrigatoriedade. 
+ 
+Temos dois: 
+ 
+I-  Art. 28 do CPP – aqui vamos lembrar do controle do arquivamento. O STF restaurou no art. 28 o controle jurisdicional. 
+No julgamento do “juiz das garantias”, o STF voltou com um controle jurisdicional. Com as mudanças promovidas pela lei 
+13.964, o juiz foi retirado dali, mas o STF mandou voltar.  
+ 
+Quando se pretende arquivar, se deve submeter a manifestação a controle jurisdicional. Dessa maneira, ocorre um certo 
+controle do princípio da obrigatoriedade, no qual o juiz exerce uma função anômala de fiscal desse princípio. 
+ 
+II- Art. 29 do CPP. 
+
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+ 
+Ele trata da ação penal privada subsidiária da pública. Ela é cabível quando há inércia ministerial.  
+ 
+CPP. 
+Art. 29.  Será admitida ação privada nos crimes de ação pública, se esta não for intentada no prazo legal, cabendo ao 
+Ministério Público aditar a queixa, repudiá-la e oferecer denúncia substitutiva, intervir em todos os termos do processo, 
+fornecer elementos de prova, interpor recurso e, a todo tempo, no caso de negligência do querelante, retomar a ação 
+como parte principal. 
+ 
+- Exceções ao princípio da obrigatoriedade  
+ 
+O princípio da obrigatoriedade é princípio com status de lei ordinária – art. 24 do CPP. Dessa forma, significa que outras 
+leis ordinárias podem excepcioná-lo. Há tantas exceções a tal princípio que hoje se fala, dentro desse tópico, ao chamado 
+princípio da oportunidade ou conveniência da ação penal pública. Cuidado: o princípio da oportunidade é princípio 
+específico da ação penal privada.  
+ 
+Obs: princípio da oportunidade da ação penal pública – são tantas as exceções ao princípio da obrigatoriedade que hoje 
+a quem se refira a ele como princípio da oportunidade da ação penal pública. Durante décadas a ideia do MP era denunciar 
+tudo. No entanto, com o passar dos anos, isso se tornou uma falácia, já que não é possível oferecer denúncia contra todo 
+mundo. É inviável. Diante disso, a ideia é que se conscientizaram que a obrigatoriedade é um mito inatingível, algo que 
+não pode ser alcançado. Logo, o MP deve concentrar os esforços na criminalidade de maior importância. Tudo aquilo que 
+tiver uma menor importância, ao invés de oferecer denúncia, se vai buscar outras soluções (Ex: transação penal, entre 
+outras). 
+ 
+a) Transação penal (a época se chamava isso de princípio da obrigatoriedade regrada – o MP não era obrigado a oferecer 
+a denúncia, já propondo celebração de acordo na fase pré-processual dos juizados): 
+ 
+Lei 9.099/95. 
+Art. 76. Havendo representação ou tratando-se de crime de ação penal pública incondicionada, não sendo caso de 
+arquivamento, o Ministério Público poderá propor a aplicação imediata de pena restritiva de direitos ou multas, a ser 
+especificada na proposta. 
+(...) 
+ 
+b) Acordo de leniência (acordo de brandura ou acordo de doçura) – é uma espécie de colaboração premiada nos crimes 
+contra a ordem econômica e financeira. 
+ 
+Lei 12.529/11. 
+Art. 86.  O Cade, por intermédio da Superintendência-Geral, poderá celebrar acordo de leniência, com a extinção da ação 
+punitiva da administração pública ou a redução de 1 (um) a 2/3 (dois terços) da penalidade aplicável, nos termos deste 
+artigo, com pessoas físicas e jurídicas que forem autoras de infração à ordem econômica, desde que colaborem 
+efetivamente com as investigações e o processo administrativo e que dessa colaboração resulte: (...) 
+ 
+Lei 12.529/11. 
+Art. 87.  Nos crimes contra a ordem econômica, tipificados na Lei no 8.137, de 27 de dezembro de 1990, e nos demais 
+crimes diretamente relacionados à prática de cartel, tais como os tipificados na Lei no 8.666, de 21 de junho de 1993, e 
+os tipificados no art. 288 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940  - Código Penal, a celebração de acordo de 
+leniência, nos termos desta Lei, determina a suspensão do curso do prazo prescricional e impede o oferecimento da 
+denúncia com relação ao agente beneficiário da leniência.  
+Parágrafo único.  Cumprido o acordo de leniência pelo agente, extingue-se automaticamente a punibilidade dos crimes a 
+que se refere o caput deste artigo.  
+ 
+c) Parcelamento do crédito tributário:  
+
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+ 
+Lei  9.430/96. 
+Art. 83.  A representação fiscal para fins penais relativa aos crimes contra a ordem tributária previstos nos arts. 1o e 2o 
+da Lei no 8.137, de 27 de dezembro de 1990, e aos crimes contra a Previdência Social, previstos nos arts. 168-A e 337-A 
+do Decreto-Lei no 2.848, de 7 de dezembro de 1940 (Código Penal), será encaminhada ao Ministério Público depois de 
+proferida a decisão final, na esfera administrativa, sobre a exigência fiscal do crédito tributário correspondente. (Redação 
+dada pela Lei nº 12.350, de 2010) (...) 
+ 
+Lei 9.430/96. 
+Art. 83 (...) § 2º  É suspensa a pretensão punitiva do Estado referente aos crimes previstos no caput, durante o período 
+em que a pessoa física ou a pessoa jurídica relacionada com o agente dos aludidos crimes estiver incluída no 
+parcelamento, desde que o pedido de parcelamento tenha sido formalizado antes do recebimento da denúncia criminal. 
+(Incluído pela Lei nº 12.382, de 2011). 
+ 
+d) Termo de ajustamento de conduta em crimes ambientais. 
+ 
+Há controvérsias.  
+ 
+1ª Corrente: (alguns julgados do STJ) – entende que o termo de ajustamento de conduta não gera reflexos no âmbito 
+penal.  
+ 
+2ª Corrente: (alguns doutrinadores e alguns julgados do STF). Entende que SIM. O autor do delito ambiental, para ter 
+estímulo no cumprimento do termo de ajustamento, o cumprirá se tiver certeza que não será processado criminalmente. 
+Boa parte da doutrina sustenta que se o agente celebrou o termo e vem cumprindo, o MP estaria impedido de oferecer 
+denúncia, não havendo interesse de agir. 
+ 
+O tema é controverso.  
+ 
+STJ: “(...) A assinatura de termo de ajustamento de conduta, com a reparação do dano ambiental são circunstâncias que 
+possuem relevo para a seara penal, a serem consideradas na hipótese de eventual condenação, não se prestando para 
+elidir a tipicidade penal”. (STJ, 6ª Turma, HC 187.043/RS, Rel. Min. Maria Thereza de Assis Moura, j. 22/03/2011, Dje 
+11/04/2011). 
+ 
+e) Colaboração premiada na nova Lei das Organizações Criminosas. 
+ 
+Se fizer o acordo, o MP poderá deixar de oferecer a denúncia.  
+ 
+Lei n. 12.850/13 
+Art. 4º (...) 
+§4º. Nas mesmas hipóteses do caput, o Ministério Público poderá deixar de oferecer denúncia se a proposta de acordo 
+de colaboração referir-se a infração de cuja existência não tenha prévio conhecimento e o colaborador (Redação dada 
+pela Lei n. 13.964, de 2019): 
+I - não for o líder da organização criminosa; 
+II - for o primeiro a prestar efetiva colaboração nos termos deste artigo. 
+ 
+F) Acordo de não persecução penal (ANPP) 
+ 
+Art. 28-A 
+ 
+Art. 28-A. Não sendo caso de arquivamento e tendo o investigado confessado formal e circunstancialmente a prática de 
+infração penal sem violência ou grave ameaça e com pena mínima inferior a 4 (quatro) anos, o Ministério Público poderá 
+propor acordo de não persecução penal, desde que necessário e suficiente para reprovação e prevenção do crime, 
+
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+mediante as seguintes condições ajustadas cumulativa e alternativamente:    (Incluído pela Lei nº 13.964, de 
+2019)      (Vigência)   (Vide ADI 6.298) 
+I - reparar o dano ou restituir a coisa à vítima, exceto na impossibilidade de fazê-lo;     (Incluído pela Lei nº 13.964, de 
+2019)      (Vigência) 
+II - renunciar voluntariamente a bens e direitos indicados pelo Ministério Público como instrumentos, produto ou proveito 
+do crime;     (Incluído pela Lei nº 13.964, de 2019)      (Vigência) 
+III - prestar serviço à comunidade ou a entidades públicas por período correspondente à pena mínima cominada ao delito 
+diminuída de um a dois terços, em local a ser indicado pelo juízo da execução, na forma do art. 46 do Decreto-Lei nº 2.848, 
+de 7 de dezembro de 1940 (Código Penal);          (Incluído pela Lei nº 13.964, de 2019)      (Vigência)   (Vide ADI 6.298) 
+IV - pagar prestação pecuniária, a ser estipulada nos termos do art. 45 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 
+(Código Penal), a entidade pública ou de interesse social, a ser indicada pelo juízo da execução, que tenha, 
+preferencialmente, como função proteger bens jurídicos iguais ou semelhantes aos aparentemente lesados pelo delito; 
+ou       (Incluído pela Lei nº 13.964, de 2019)      (Vigência)   (Vide ADI 6.298) 
+V - cumprir, por prazo determinado, outra condição indicada pelo Ministério Público, desde que proporcional e compatível 
+com a infração penal imputada.      (Incluído pela Lei nº 13.964, de 2019)      (Vigência) 
+ 
+Presentes os requisitos o MP poderá deixar de oferecer denúncia. 
+ 
+(PGR –PROCURADOR DA REPÚBLICA – 2013) ASSINALE A ALTERNATIVA CORRETA: 
+ 
+(a) O Ministério Público, no processo penal, é sempre parte e deve atuar, no processo, para defender a sociedade. Tendo 
+sido oferecida a denúncia, deve zelar para que os fatos nela descritos sejam provados e, não podendo desistir da ação, 
+não pode e não deve, também, manifestar-se pela absolvição; 
+(b) Havendo conduta típica, ilícita e culpável e indícios de autoria, o Ministério Público, não vendo hipótese para proposta 
+de transação penal, deve oferecer denúncia. O Ministério Público não pode desistir da ação e não pode desistir do recurso 
+interposto. O Ministério Público, verificando constrangimento ilegal, pode impetrar habeas corpus em favor do indiciado 
+ou acusado; 
+(c) Mesmo que procedimento de investigação tenha apurado que a conduta praticada é definida na lei como criminosa, 
+o Ministério Público, fundamentando-se em oportunidade e conveniência, pode pedir arquivamento; 
+(d) A Lei n. 9.099/95 e o instituto da delação premiada relativizaram regras do processo penal e, também, conferiram 
+maior flexibilidade à atuação do Ministério Púbico, não mais atrelado à legalidade estrita. Com os novos institutos, o 
+Ministério Público não mais precisa registrar e documentar todas as diligências realizadas, bastando que demonstre 
+eficiência no alcance dos resultados. 
+ 
+Gabarito: B 
+ 
+6.2.2. Princípio da Indisponibilidade (“indesistibilidade”). 
+ 
+A indisponibilidade ocorre durante o processo (a obrigatoriedade é antes do início do processo).  
+ 
+Entende-se que, nos processo versando sobre crime de ação penal pública, o MP não pode dispor da pretensão.  
+ 
+Previsão normativa: 
+ 
+CPP. 
+ 
+Art. 42.  O Ministério Público não poderá desistir da ação penal. 
+ 
+Art. 576.  O Ministério Público não poderá desistir de recurso que haja interposto. 
+ 
+O MP não é obrigado a interpor recurso porque vige, quanto aos recursos, o princípio da voluntariedade. Mas uma vez 
+interposto, não se pode dele desistir, pois haveria violação do princípio da indisponibilidade da ação penal pública.  
+
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+ 
+- 
+Exceções ao princípio da indisponibilidade: 
+ 
+Suspensão condicional do processo – art. 89 da lei 9.099 de 1995. Na suspensão condicional do processo ocorre o 
+oferecimento da denúncia. E, concomitantemente com a última, oferece uma proposta de suspensão. O juiz recebe a 
+denúncia e vai ouvir o acusado. Se ele aceitar, o processo continuará suspenso. Por isso há exceção ao princípio da 
+obrigatoriedade.  
+ 
+Lei 9.099/95. 
+Art. 89. Nos crimes em que a pena mínima cominada for igual ou inferior a um ano, abrangidas ou não por esta Lei, o 
+Ministério Público, ao oferecer a denúncia, poderá propor a suspensão do processo, por dois a quatro anos, desde que o 
+acusado não esteja sendo processado ou não tenha sido condenado por outro crime, presentes os demais requisitos que 
+autorizariam a suspensão condicional da pena (art. 77 do Código Penal). 
+ 
+Bloco 2 
+ 
+6.2.3. Princípio da Divisibilidade. 
+ 
+Há aqui um ponto controverso. Existe uma discussão doutrinária sobre qual seria o princípio aplicável a ação pública: 
+divisibilidade ou a indivisibilidade. 
+ 
+1ª corrente: (minoritária) Sustenta que na ação penal pública vigora o princípio da indivisibilidade. Para os adeptos dessa 
+posição, havendo presentes as condições da ação e justa causa, o MP está obrigado a oferecer denúncia contra todos. 
+Pela indivisibilidade, o MP não pode escolher a pessoa que será processada.   
+ 
+2ª corrente: (majoritária) Adotada pelos tribunais superiores. Entende que a divisibilidade se aplica na ação pública, 
+enquanto a indivisibilidade na ação privada.  
+ 
+Divisibilidade como princípio aplicável na ação penal pública: o MP oferece denúncia contra alguns investigados sem 
+prejuízo do prosseguimento das investigações em relação a outros. Essa é a ideia.  
+ 
+- No sentido de que o princípio da indivisibilidade da ação, expressamente previsto no art. 48 do CPP, prevendo a 
+impossibilidade de fracionamento da ação penal, é restrito à ação penal privada: STF, 1ª Turma, RHC n. 111.211/STF, Rel. 
+Min. Luix Fux, DJ de 20/11/2012; STJ, 5ª Turma, AgRg no RHC 104.363/SE, Rel. Min. Reynaldo Soares da Fonseca, j. 
+18.08.2020, DJe 24.08.2020; STJ, 6ª Turma, Resp 388.473/PR, Rel. Min. Paulo Medina, j. 07/08/2003, DJ 15/09/2003 p. 
+411; STJ, 6ª Turma, RHC 34.233/SP, Rel. Min. Maria Thereza de Assis Moura, j. 6/5/2014; 
+ 
+6.3. Princípios Específicos da Ação Penal Privada. 
+ 
+6.3.1. Princípio da Oportunidade/Conveniência 
+ 
+Nos crimes de ação penal privada, o ofendido, mediante critérios próprios de oportunidade e conveniência, escolhe se 
+vai processar criminalmente ou não o autor do delito.  
+ 
+Aqui fala-se o escândalo do processo. 
+ 
+- Escândalos do processo ou “exceptio judicius”: há certas situações em que, às vezes, é melhor “deixar para lá”. Ou seja, 
+a persecução penal pode trazer para a vítima um prejuízo ainda maior. Por isso que a lei, nesse caso, vai transferir para o 
+próprio ofendido, ou seu representante legal, a possibilidade de ingressar em juízo. 
+ 
+Fala-se em oportunidade ou conveniência antes do exercício do direito de queixa.  
+ 
+
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+Opções dadas ao ofendido caso não queira oferecer queixa: 
+ 
+- decadência – perda do direito de queixa ou representação em virtude do seu não exercício dentro do prazo legal.  
+ 
+- renúncia – abrir mão de um direito que não foi exercido.  
+ 
+6.3.2. Princípio da disponibilidade. 
+ 
+Deve ser trabalhada durante o processo. Durante ele que o querelante pode dispor do feito. Ainda que o processo já 
+tenha se iniciado, o querelante poderá dele dispor.  
+ 
+Opções dadas ao querelante caso queira dispor do processo: 
+ 
+- Perdão do ofendido – ato bilateral que depende de aceitação. 
+ 
+- perempção – perda do direito de prosseguir no exercício da ação penal exclusivamente privada, em virtude da desídia 
+do querelante.  
+ 
+- conciliação nos crimes contra a honra – o CPP tem um procedimento especial para os crimes contra a honra da 
+competência do juiz singular. Hoje esse procedimento foi esvaziado porque a maioria dos crimes contra a honra acabam 
+indo para o Jecrim. Se não tiver ido para o Jecrim e permanecer perante o juiz singular, existe a possibilidade de 
+conciliação.  
+ 
+Art. 522.  No caso de reconciliação, depois de assinado pelo querelante o termo da desistência, a queixa será arquivada. 
+ 
+6.3.3. Princípio da Indivisibilidade 
+ 
+A queixa contra um dos autores do delito obriga ao processo de todos.  
+ 
+A ideia é lembrar que nos crimes de ação privada não se é obrigado a oferecer queixa (oportunidade e conveniência). 
+Ainda que oferecida a queixa, se pode dispor do processo em andamento (disponibilidade). 
+ 
+Mas se resolver processar um, é obrigado a processar todos.  
+ 
+Sobre o assunto:   
+ 
+CPP 
+Art. 48.  A queixa contra qualquer dos autores do crime obrigará ao processo de todos, e o Ministério Público velará pela 
+sua indivisibilidade. 
+ 
+- Fiscalização do Princípio da Indivisibilidade. 
+ 
+É feita pelo MP. 
+ 
+Se houver renúncia concedida a um dos coautores, ela será estendida aos demais.  
+ 
+O CPP atribui a fiscalização desse princípio ao MP.  
+ 
+Mas como ele fiscaliza esse princípio? 
+ 
+
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+- Se houver uma omissão voluntária – conscientemente se omite alguém. O querelante sabia do envolvimento de três 
+pessoas, mas ofereceu queixa contra uma só. Se deixou de incluir na queixa coautores de maneira voluntária, é porque 
+se teria renunciado quanto a eles. E essa renúncia comunica-se aos demais, inclusive aquele colocado na queixa.   
+ 
+- Se houver uma omissão involuntária – não se coloca os coautores na queixa porque não sabia do envolvimento deles. 
+Nesse caso, o MP não pode aditar, já que não possui legitimidade. Trata-se aqui de ação penal privada. O MP vai pedir a 
+intimação do querelante para que proceda ao aditamento, de modo a incluir coautores e partícipes, ficando desde já 
+advertido que, se não o fizer, subentende-se que terá havido renúncia. E a última, a luz da indivisibilidade, vai se comunicar 
+aos demais.  
+ 
+STJ: “(...)O reconhecimento da renúncia tácita ao direito de queixa exige a demonstração de que a não inclusão de 
+determinados autores ou partícipes na queixa-crime se deu de forma deliberada pelo querelante” (STJ, HC 186.405/RJ, 
+Quinta Turma, Rel. Min. Jorge Mussi, DJe de 11/12/2014).  
+ 
+- Obs. 1: Os tribunais superiores vêm entendendo pela aplicação do princípio da indivisibilidade exclusivamente nos casos 
+de coautoria ou participação; 
+ 
+Ou seja, não se aplica esse princípio nos casos de crimes praticados no contexto de autoria colateral, paralela ou 
+imprópria.  
+ 
+Exemplo de ofensa em redes sociais – imagine que uma pessoa faça um post na rede social praticando uma injúria 
+(chamando “A” de ladrão). E, no post, cem pessoas comentam que “A” é ladrão sim. Será que na hora de oferecer queixa, 
+teria que a oferecer contra o autor do post e também contra as cem pessoas que colocaram comentários? Não. Pois 
+entende-se, nesse caso, que o crime ali não é em coautoria, não é participação. O caso é de autoria colateral.  
+ 
+AgRg no RHC 188454  
+Ementa 
+AGRAVO REGIMENTAL NO RECURSO ORDINÁRIO EM HABEAS CORPUS. PROCESSO PENAL. RENÚNCIA AO DIREITO DE 
+QUEIXA. EXTENSÃO A COAUTORES. PRINCÍPIO DA INDIVISIBILIDADE. CONTEXTO AUTÔNOMO. INEXISTÊNCIA DE 
+COAUTORIA. POSSIBILIDADE DE OFERECIMENTO DE QUEIXA-CRIME CONTRA APENAS UM DOS ENVOLVIDOS. AGRAVO 
+PROVIDO. 
+1. O princípio da indivisibilidade da ação penal privada destina-se a evitar o uso do Poder Judiciário para propósitos de 
+vingança privada. No entanto, a sua aplicação exige a presença de coautoria ou participação no contexto dos delitos 
+contra a honra, sendo inaplicável quando se trata de delitos autônomos em contextos distintos. 
+2. No caso em análise, as ofensas supostamente proferidas pelo querelado durante uma live não configuram coautoria 
+com terceiros que, em situações independentes, possam ter manifestado opiniões semelhantes em outras ocasiões. Não 
+há se falar em renúncia tácita pela querelante quanto ao exercício do direito de queixa em relação a outros indivíduos 
+desconhecidos 
+ou 
+precariamente 
+identificados. 
+3. A omissão da querelante em apresentar queixa-crime contra outras pessoas que, em outros contextos, poderiam ter 
+proferido ofensas semelhantes, não caracteriza renúncia ao direito de ação contra o querelado, protagonista de 
+campanha 
+difamatória 
+em 
+específico. 
+4. Agravo regimental provido para negar provimento ao recurso ordinário em habeas corpus. 
+ 
+TRF 1ª Região 2023 (FGV) - Mateus oferece queixa-crime contra João, alegando, supostamente, que o querelado, 
+juntamente com Tiago, teria feito postagens nas redes sociais, afirmando ser o querelante corrupto e fraudador de 
+licitações. Diante da hipótese narrada, é correto afirmar que o crime praticado é o de: 
+(A) injúria, e a queixa-crime deverá ser rejeitada ante o princípio da indivisibilidade, embora sem que haja a extinção da 
+punibilidade de João; 
+(B) calúnia, e a queixa-crime deverá ser rejeitada ante o princípio da indivisibilidade, embora sem que haja a extinção da 
+punibilidade de João; 
+(C) injúria, e João deverá ter extinta a sua punibilidade, ante a aplicação do princípio da indivisibilidade; 
+(D) calúnia, e João deverá ter extinta a sua punibilidade, ante a aplicação do princípio da indivisibilidade; 
+
+ 
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+(E) injúria, e a queixa-crime deverá ser rejeitada, com possibilidade de futuro ajuizamento contra Tiago. 
+ 
+GABARITO: A 
+ 
+Bloco 3 
+ 
+7. REPRESENTAÇÃO DO OFENDIDO. 
+ 
+7.1. Conceito. 
+ 
+Representação é a manifestação do ofendido ou de seu representante legal no sentido de que possui interesse na 
+persecução penal do fato delituoso. 
+ 
+Hoje o estelionato depende de representação.  
+ 
+- necessidade de vítima: 
+ 
+A representação é a manifestação da vontade da vítima. Só há falar na ação penal pública condicionada a representação 
+se houver uma vítima determinada.  
+ 
+Exemplo: 
+ 
+CP. 
+Invasão de dispositivo informático  (Incluído pela Lei nº 12.737, de 2012)      
+ 
+Art. 154-A.  Invadir dispositivo informático alheio, conectado ou não à rede de computadores, mediante violação indevida 
+de mecanismo de segurança e com o fim de obter, adulterar ou destruir dados ou informações sem autorização expressa 
+ou tácita do titular do dispositivo ou instalar vulnerabilidades para obter vantagem ilícita:       
+Pena - detenção, de 3 (três) meses a 1 (um) ano, e multa.  
+§ 1º  Na mesma pena incorre quem produz, oferece, distribui, vende ou difunde dispositivo ou programa de computador 
+com o intuito de permitir a prática da conduta definida no caput. 
+ 
+CP. 
+Art. 154-B.  Nos crimes definidos no art. 154-A, somente se procede mediante representação, salvo se o crime é cometido 
+contra a administração pública direta ou indireta de qualquer dos Poderes da União, Estados, Distrito Federal ou 
+Municípios ou contra empresas concessionárias de serviços públicos.      (Incluído pela Lei nº 12.737, de 2012) 
+ 
+É uma lei de 2012 (Lei Carolina Dieckmann). A atriz Carolina Dieckmann teve seu celular subtraído e começaram a 
+extorquir.  
+ 
+A lei diz que os crimes do art. 154-A dependem de representação. Mas quais crimes do art. 154-A: do caput e do §1º ou 
+apenas os do caput? 
+ 
+Conforme o art. 153-B, o crime do caput é de ação penal pública condicionada à representação. Tal delito tem vítima 
+determinada. Logo, a vítima oferece a representação. 
+ 
+Já o §1º não apresenta vítima determinada. Dessa maneira, como dizer que ele necessita de representação se não ter a 
+vítima determinada? Não haveria lógica.  
+ 
+Por isso, na opinião do professor, o art. 154-B deve ser interpretado restritivamente, com o entendimento de que apenas 
+no caput será necessária a representação. No §1º, como é delito que não possui vítima determinada, o ideal é deduzir 
+que, nesse caso, estamos diante de delito de ação penal pública incondicionada.  
+
+ 
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+7.2. Natureza Jurídica 
+ 
+Em regra, a representação é uma condição de procedibilidade (condição específica da ação penal).  
+ 
+No entanto, é possível que a representação seja necessária para o prosseguimento do feito. É a chamada condição de 
+prosseguibilidade. Ocorreu, por exemplo, para lesão leve e culposa, quando entrou em vigor a lei dos juizados. Isso porque 
+o art. 91 passou a exigir a representação inclusive para os processos que já estavam em andamento. Nesse caso, a 
+representação deixa de ter natureza jurídica de condição de procedibilidade e passa a ter natureza jurídica de condição 
+de prosseguibilidade ou condição superveniente da ação. 
+ 
+7.3. Formalismo 
+ 
+Na hora de oferecer a representação, há necessidade de formalismo? 
+ 
+Não há necessidade de formalismo. Os tribunais superiores entendem que o que interessa é verificar se a vítima 
+manifestou sua vontade. Não precisa de um “papel escrito”.  
+ 
+Exemplo: boletim de ocorrência – é manifestação nítida da vontade no sentido da persecução penal. 
+ 
+STJ: “(...) A jurisprudência da Terceira Seção desta Corte, na esteira da orientação sedimentada no âmbito do STF, firmou 
+o entendimento de que a representação - nos crimes de ação penal pública condicionada -, prescinde de maiores 
+formalidades, sendo suficiente a demonstração inequívoca de que a vítima tem interesse na persecução penal. O mero 
+comparecimento da vítima perante a autoridade policial só pode ser considerado como representação quando é 
+espontâneo, tal como ocorre nas hipóteses em que comparece à Delegacia para fins de registrar ocorrência policial ou 
+mesmo no Instituto Médico Legal para fins de submissão ao respectivo exame médico legal, pois, em tais casos, está 
+implícita a vontade da vítima em dar início à persecução penal. Por outro lado, quando esse comparecimento não é 
+espontâneo, ou seja, a vítima comparece em observância ao mandado de intimação previamente expedido pela 
+autoridade policial, incumbe à autoridade colher a representação, ainda que circunstanciando esse fato no próprio termo 
+de declaração. (...)”. (STJ, 6ª Turma, REsp 2.097.134-RJ, Rel. Min. Sebastião Reis Júnior, j. 21.11.2023). 
+ 
+Conforme o STJ, é relevante a forma como se deu o comparecimento. Uma coisa é o comparecimento espontâneo perante 
+a autoridade policial. Se isso ocorreu é porque a vítima estaria “representando” contra  o autor do delito. Mas se o 
+comparecimento ocorreu de maneira coercitiva, obrigatória, nesse caso não se entende que ocorreu a representação.  
+ 
+7.4. Retratação da Representação. 
+ 
+Retratar-se significa voltar atrás, se arrepender.  
+ 
+É possível oferecer a representação e voltar atrás. Isso até o oferecimento da denúncia (limite temporal para a retratação).  
+ 
+CPP 
+Art. 25. A representação será irretratável depois de oferecida a denúncia. 
+ 
+Cuidado na prova: para tentar confundir trocarão o “oferecida” do dispositivo acima por “recebida”. 
+ 
+Exceção: 
+ 
+- Retratação da representação na Lei Maria da Penha 
+ 
+
+ 
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+Lei 11.340/06 
+Art. 16.  Nas ações penais públicas condicionadas à representação da ofendida de que trata esta Lei, só será admitida a 
+renúncia à representação perante o juiz, em audiência especialmente designada com tal finalidade, antes do recebimento 
+da denúncia e ouvido o Ministério Público. 
+ 
+Aqui o momento é o recebimento. 
+ 
+Apesar da lei falar em renúncia, se está dizendo que pode ser até o recebimento, é porque o promotor, eventualmente, 
+já pode ter oferecido a denúncia. Como é que o MP pode ter oferecido esta denúncia se a representação não havia sido 
+oferecida? A renúncia é quando se abre mão de um direito que jamais foi exercido. Se a denúncia foi oferecida, é porque 
+a representação já ocorreu. O que há aqui não é uma renúncia, mas sim uma retratação. 
+ 
+Se a regra do CPP é que a retratação pode se dar até o oferecimento, cuidado com o art. 16 da lei Maria da Penha. Isso 
+porque, nesta última, a retratação pode se dar até o recebimento.  
+ 
+É cabível a retratação da retratação à representação? 
+ 
+A pessoa representa, antes do oferecimento se retrata. Mas, na sequência, se arrepende, e decide representar sim. É a 
+retratação, da retratação, da representação. É como se estivesse fazendo uma nova representação em relação a aquele 
+mesmo fato delituoso.  
+ 
+A maioria da doutrina entende possível, desde que não tenha ocorrido a decadência.  
+ 
+7.5. Eficácia Objetiva da Representação. 
+ 
+Ex: João apresenta representação contra Pedro, em razão do delito de estelionato, praticado em 10 de maio de 2025. O 
+inquérito é feito e apura que Pedro atua com Marcelo. Foram praticados um estelionato em 10 de maio e outro em 20 de 
+junho de 2025. 
+ 
+Chegando o inquérito nas mãos do MP. E lembrando que a representação foi feita apenas para com Pedro e com relação 
+ao delito de maio. O MP pode denunciar Marcelo e o estelionato de junho? 
+ 
+Isso é o que se entende por eficácia objetiva da representação. A representação é válida para o crime. Se ela foi feita para 
+o crime, o MP pode denunciar todos os envolvidos nesse fato delituoso. Se a representação não foi feita contra 
+determinado crime ou a vítima não quis representar, o MP nada poderá fazer. 
+ 
+No exemplo: houve representação para com o estelionato de maio de 2025. O MP pode denunciar, quanto a ele, João e 
+Pedro. No entanto, não poderá denunciar pelo delito de 20 de junho de 2025 (não houve representação quanto a ele).  
+ 
+STF: “(...) O fato que constitui objeto da representação oferecida pelo ofendido (ou, quando for o caso, por seu 
+representante legal) traduz limitação material ao poder persecutório do Ministério Público, que não poderá, agindo "ultra 
+vires", proceder a uma indevida ampliação objetiva da "delatio criminis" postulatória, para, desse modo, incluir, na 
+denúncia, outros delitos cuja perseguibilidade, embora dependente de representação, não foi nesta pleiteada por aquele 
+que a formulou. (...) Hipótese em que o Ministério Público ofereceu denúncia por suposta prática dos crimes de calúnia, 
+difamação e injúria, não obstante pleiteada, unicamente, pelo magistrado autor da delação postulatória (representação), 
+instauração de "persecutio criminis" pelo delito de injúria. Inadmissibilidade dessa ampliação objetiva da acusação penal”. 
+(STF, 2ª Turma, HC 98.237/SP, Rel. Min. Celso de Mello, j. 15/12/2009).  
+ 
+MP/RS 2023 - Considere as seguintes afirmações.  
+ 
+
+ 
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+I - Segundo o princípio da correlação, caso no curso da instrução se tenha notícia de alguma circunstância elementar do 
+crime não contida (explícita ou implicitamente) na denúncia, será caso de emendatio libelli, devendo o Promotor de 
+Justiça aditar a denúncia. 
+II - No crime de ameaça, quando praticado no âmbito da violência doméstica, a vítima poderá oferecer a representação 
+perante a autoridade policial, mas só poderá retratá-la em juízo.  
+III - O prazo para propositura de ação penal privada subsidiária é de seis meses, contados a partir do dia em que se esgotar 
+o prazo para o oferecimento de denúncia, devendo ser computado o dia do início e excluído o dia do final. 
+IV - Em se tratando de ação penal privada a formalidade prevista no art. 44 do Código de Processo Penal pode ser suprida 
+a qualquer tempo.  
+V - Em sendo caso de ação pública condicionada, a representação do ofendido em relação a um dos autores do fato 
+autoriza o oferecimento de denúncia contra todos.  
+Quais afirmações estão corretas?  
+ 
+(A)  Apenas I e IV.  
+(B)  Apenas III e IV.  
+(C)  Apenas I, III e V.  
+(D)  Apenas II, III e V.  
+(E)  I, II, III, IV e V.  
+ 
+GABARITO: D 
+ 
+(FAPEC- PROMOTOR DE JUSTIÇA SUBSTITUTO-MP/MS- 2016) .Assinale a alternativa correta: 
+(A) As condições genéricas da ação penal são indispensáveis para todas as espécies de ação penal, enquanto as condições 
+específicas da ação penal somente podem ser exigidas para as ações penais privadas. 
+(B) Tendo a autoridade policial recebido a representação, poderá ela deixar de instaurar inquérito policial sempre que 
+aquela vier suficientemente instruída para a imediata propositura da ação penal, remetendo-a imediatamente ao 
+Ministério Público para tal finalidade. 
+(C) Tendo uma mulher, maior e capaz, sido vítima de estupro cometido por dois indivíduos em concurso de agentes, dos 
+quais apenas um deles foi reconhecido perante a autoridade policial, sendo em relação a ele oferecida representação, 
+caso o segundo indivíduo venha ser identificado posteriormente, não há necessidade de nova representação, estando o 
+Ministério Público autorizado a propor a ação penal contra ambos. 
+(D) É possível a ação penal pública ex officio em uma única hipótese prevista na Constituição Federal. 
+(E) Para a propositura da ação penal por crime contra a ordem tributária, é condição de procedibilidade a representação 
+fiscal. 
+ 
+Gabarito: C 
+ 
+Bloco 4 
+ 
+8. REQUISIÇÃO DO MINISTRO DA JUSTIÇA 
+ 
+8.1. Conceito. 
+ 
+Ocorre quando a persecução penal estiver condicionada a manifestação da vontade do Ministro da Justiça.  
+ 
+É a manifestação do Ministro da Justiça demonstrando interesse na persecução penal.  
+ 
+Ex: Crimes contra honra do presidente da república ou chefe de estado estrangeiro. 
+ 
+ Art. 141 do CP - As penas cominadas neste Capítulo aumentam-se de um terço, se qualquer dos crimes é cometido: 
+I - contra o Presidente da República, ou contra chefe de governo estrangeiro; 
+ 
+
+ 
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+Art. 145 do CP: Parágrafo único.  Procede-se mediante requisição do Ministro da Justiça, no caso do inciso I do caput do 
+art. 141 deste Código, e mediante representação do ofendido, no caso do inciso II do mesmo artigo, bem como no caso 
+do § 3o do art. 140 deste Código.       (Redação dada pela Lei nº 12.033.  de 2009) 
+ 
+Ex2: extraterritorialidade da lei penal brasileira -  
+ 
+Art. 7º, § 3º, do CP - A lei brasileira aplica-se também ao crime cometido por estrangeiro contra brasileiro fora do Brasil, 
+se, reunidas as condições previstas no parágrafo anterior: (Incluído pela Lei nº 7.209, de 1984) 
+a) não foi pedida ou foi negada a extradição; (Incluído pela Lei nº 7.209, de 1984) 
+b) houve requisição do Ministro da Justiça. (Incluído pela Lei nº 7.209, de 1984) 
+ 
+8.2. Natureza Jurídica. 
+ 
+Em regra é condição de procedibilidade. Se, eventualmente, a lei passar a exigir a requisição para um processo que já 
+esteja em andamento, será uma condição de prosseguibilidade. 
+ 
+Essa requisição do Ministro da Justiça não é sinônimo de ordem, pois o titular da ação penal pública continua sendo o MP. 
+Logo, mesmo com a requisição, o MP não é obrigado a oferecer a denúncia.  
+ 
+8.3. Retratação da requisição 
+ 
+Há controvérsias, mas prevalece o entendimento que sim, até o oferecimento de denúncia (mesma lógica da 
+representação). O CPP não trata de maneira expressa, mas essa é a posição que prevalece na doutrina. 
+ 
+8.4. Inexistência de prazo decadencial 
+ 
+Ao contrário da representação, que está sujeita a decadência, a requisição do Ministro da Justiça não se sujeita ao prazo 
+decadencial.  
+ 
+No entanto, o crime está sujeito a prescrição.  
+ 
+9. Causas extintivas da punibilidade relativas à ação penal privada. 
+ 
+O Código Penal lista várias causas extintivas da punibilidade no art. 107. Há algumas ali previstas que estão relacionadas 
+exclusivamente aos crimes de ação penal privada.   
+ 
+CP. 
+Art. 107 - Extingue-se a punibilidade:  (Redação dada pela Lei nº 7.209, de 11.7.1984) 
+(...) 
+IV - pela prescrição, decadência ou perempção; 
+V - pela renúncia do direito de queixa ou pelo perdão aceito, nos crimes de ação privada; 
+(...) 
+ 
+Elas só terão o condão de extinguir a punibilidade nos crimes de ação penal privada exclusiva ou nos delitos de ação penal 
+privada personalíssima. Não haverá a extinção da punibilidade, nesses casos, nos casos de ação penal privada subsidiária 
+da pública (aqui esses delitos jamais deixarão de ser crimes de ação penal pública, por isso as causas extintivas ora 
+estudadas não se aplicam a ela).  
+ 
+9.1. Decadência do direito de ação privada (ou de representação). 
+ 
+É a perda do direito de ação penal privada, ou de representação, em virtude do seu não exercício dentro do prazo legal. 
+ 
+
+ 
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+Sua natureza jurídica é de causa extintiva da punibilidade, restrita aos crimes de ação penal privada ou de ação penal 
+privada personalíssima.  
+ 
+Qual é o prazo decadencial? 
+ 
+A regra está no art. 38 do CPP: 
+ 
+CPP. 
+Art. 38.  Salvo disposição em contrário, o ofendido, ou seu representante legal, decairá no direito de queixa ou de 
+representação, se não o exercer dentro do prazo de seis meses, contado do dia em que vier a saber quem é o autor do 
+crime, ou, no caso do art. 29, do dia em que se esgotar o prazo para o oferecimento da denúncia. 
+ 
+O prazo, em regra, é de 6 meses. Começa a fluir a partir do conhecimento da autoria. Decair é perder o direito do qual se 
+poderia ter exercido. Só se pode exercer o direito de queixa se se sabe quem é o autor do delito.  
+ 
+Exceção: se houver previsão legal em contrário. 
+ 
+EXCEÇÕES: 
+1-  Art. 236, § único, do CP (Induzimento a erro essencial e ocultação de impedimento): 
+Art. 236 - Contrair casamento, induzindo em erro essencial o outro contraente, ou ocultando-lhe impedimento que não 
+seja casamento anterior: 
+Pena - detenção, de seis meses a dois anos. 
+Parágrafo único - A ação penal depende de queixa do contraente enganado e não pode ser intentada senão depois de 
+transitar em julgado a sentença que, por motivo de erro ou impedimento, anule o casamento. 
+O prazo aqui começa a fluir do trânsito em julgado e não do conhecimento da autoria. 
+2- Crimes contra a propriedade imaterial  - Art. 529 do CPP: 
+ 
+Art. 529.  Nos crimes de ação privativa do ofendido, não será admitida queixa com fundamento em apreensão e em perícia, 
+se decorrido o prazo de 30 dias, após a homologação do laudo. 
+Parágrafo único.  Será dada vista ao Ministério Público dos autos de busca e apreensão requeridas pelo ofendido, se o 
+crime for de ação pública e não tiver sido oferecida queixa no prazo fixado neste artigo. 
+ 
+Esse prazo de 6 meses é um prazo PENAL. Se se tratar de causa extintiva da punibilidade, capaz de provocar a extinção da 
+punibilidade, o prazo é penal.  
+ 
+Sendo o prazo penal, o dia do começo inclui na contagem. Se há um crime contra a honra e o conhecimento da autoria 
+ocorre em 10 de março de 2025. A decadência se opera a decadência em 09 de setembro de 2025 (dia 10 de março de 
+2025 já conta).  
+ 
+CP. 
+Art. 10 - O dia do começo inclui-se no cômputo do prazo. Contam-se os dias, os meses e os anos pelo calendário comum. 
+(Redação dada pela Lei nº 7.209, de 11.7.1984) 
+ 
+STJ: “(...) Como regra, o prazo da decadência é de 06 (seis) meses e em se tratando de causa de extinção da punibilidade 
+o prazo tem natureza penal, devendo ser contado nos termos do art. 10 do Código Penal e não de acordo com o art. 798, 
+§ 1º do Código de Processo Penal, quer dizer, inclui-se no cômputo do prazo o dies a quo. Assim, tendo em vista que 
+ambas as queixas foram oferecidas quando já esgotado o prazo legal, há que se reconhecer a extinção da punibilidade do 
+querelado em razão da decadência. Queixas rejeitadas”. (STJ, Corte Especial, Apn 562/MS, Rel. Min. Felix Fischer, j. 
+02/06/2010). 
+ 
+
+ 
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+STJ: “(...) Proposta a ação no prazo fixado para o seu exercício, ainda que perante juízo incompetente, não há falar em 
+decurso do prazo decadencial. Precedentes do STF e do STJ”. (STJ, 6ª Turma, HC 11.291/SE, Rel. Min. Hamilton Carvalhido, 
+DJ 23/10/2000). 
+ 
+A decadência é a perda de um direito que não foi exercido. Se há o oferecimento da queixa, é o quanto basta. Mesmo 
+que oferecida perante um juízo incompetente, o direito foi exercido.  
+ 
+A decadência não está sujeita a interrupção e nem a suspensão. Não se submete às causas interruptivas e suspensivas da 
+prescrição.  
+ 
+E a instauração do inquérito? Não é causa de suspensão da decadência. Cuidado.  
+ 
+No que consiste a decadência imprópria? 
+ 
+Ela ocorre nos casos de ação penal privada subsidiária da pública.  
+ 
+CPP. 
+Art. 38.  Salvo disposição em contrário, o ofendido, ou seu representante legal, decairá no direito de queixa ou de 
+representação, se não o exercer dentro do prazo de seis meses, contado do dia em que vier a saber quem é o autor do 
+crime, ou, no caso do art. 29, do dia em que se esgotar o prazo para o oferecimento da denúncia. 
+ 
+O art. 29 trata da ação penal privada subsidiária da pública.  
+ 
+Art. 29.  Será admitida ação privada nos crimes de ação pública, se esta não for intentada no prazo legal, cabendo ao 
+Ministério Público aditar a queixa, repudiá-la e oferecer denúncia substitutiva, intervir em todos os termos do processo, 
+fornecer elementos de prova, interpor recurso e, a todo tempo, no caso de negligência do querelante, retomar a ação 
+como parte principal. 
+ 
+No caso do art. 29, conta-se do dia que esgotar o prazo para oferecimento da denúncia. Essa é a decadência imprópria, 
+que consiste na decadência aplicável a ação penal privada subsidiária da pública. O prazo aqui continua sendo de 6 meses. 
+A regra para o marco inicial é o conhecimento da autoria. Mas na ação penal privada subsidiária, o pressuposto para 
+surgimento desse direito é a inércia do MP. Então esse prazo de 6 meses começa a fluir a partir do momento em que se 
+restar caracterizada a inércia do órgão ministerial. 
+ 
+Ex: MP recebe o inquérito relatado envolvendo investigado solto. Tem prazo de 15 dias. No 16º dia o MP não fez nada. A 
+partir do 16º dia se contará 6 meses (prazo que o ofendido teria para oferecer ação penal privada subsidiária da pública). 
+E se o ofendido não oferecer nesses 6 meses? Aí teremos a decadência imprópria. Não haverá a extinção da punibilidade, 
+apesar de se tratar de decadência. Isso porque não se trata de crime de ação penal privada exclusiva ou personalíssima. 
+Por isso essa decadência se chama de imprópria. O ofendido perde o direito de ingressar em juízo, mas não haverá a 
+extinção da punibilidade, já que subsiste, para o MP, a possibilidade de oferecer a denúncia, desde que observado o prazo 
+prescricional.   
+ 
+9.2. Renúncia ao direito de queixa 
+ 
+Conceito: ato unilateral e voluntário por meio do qual a pessoa legitimada ao exercício da ação penal privada abdica do 
+seu direito de queixa. É abrir mão de um direito que não foi exercido. Ela é trabalhada antes do exercício do direito de 
+queixa. Por isso foi analisada quando vimos o princípio da conveniência da ação penal privada.  
+ 
+A renúncia é ato unilateral – ainda que o autor do delito não concorde, haverá a extinção da punibilidade.  
+Cuida-se de causa extintiva da punibilidade nas hipóteses de ação penal exclusivamente privada ou privada 
+personalíssima. 
+ 
+
+ 
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+- Espécies de renúncia: expressa e tácita: 
+ 
+Expressa: declaração inequívoca do ofendido abrindo mão de seu direito.  
+ 
+Tácita: é a prática de um ato incompatível com a vontade de processar criminalmente. Ex: Convite de ser padrinho de 
+casamento. Não há como se processar criminalmente alguém se esse último foi convidado a ser padrinho de casamento.  
+ 
+CP. 
+Art. 104. O direito de queixa não pode ser exercido quando renunciado expressa ou tacitamente. 
+Parágrafo único. Importa renúncia tácita ao direito de queixa a prática de ato incompatível com a vontade de exercê-lo; 
+não a implica, todavia, o fato de receber o ofendido a indenização do dano causado pelo crime. 
+ 
+O fato de receber uma indenização não significa renúncia tácita. Essa é a regra. 
+ 
+Exceção - composição dos danos civis: 
+ 
+Lei n. 9.099/95 
+Art. 74. A composição dos danos civis será reduzida a escrito e homologada pelo juiz mediante sentença irrecorrível, terá 
+eficácia de título a ser executado no juízo civil competente. 
+Parágrafo único. Tratando-se de ação penal de iniciativa privada ou de ação penal pública condicionada à representação, 
+o acordo homologado acarreta a renúncia ao direito de queixa ou representação.  
+ 
+- Renúncia e aplicação do princípio da indivisibilidade: 
+ 
+Se renunciar em relação a um, ela se estende aos demais, pouco importando se há aceitação. 
+ 
+CPP. 
+Art. 49. A renúncia ao exercício do direito de queixa, e relação a um dos autores do crime, a todos se estenderá. 
+ 
+MPE-SP/2018 - Assinale a alternativa correta.  
+(A) O perdão do querelante a um dos querelados, em razão do princípio da indivisibilidade da ação penal, beneficia aos 
+demais.  
+(B) Nos crimes de ação pública condicionada, oferecida a representação contra um dos autores do crime, o Ministério 
+Público deverá oferecer denúncia contra todos os autores.  
+(C) O prazo decadencial para o oferecimento de queixa crime começa a fluir para o cônjuge, ascendente, descendente ou 
+irmão a partir da morte do ofendido.  
+(d) No caso de infração de menor potencial lesivo, a composição amigável dos danos civis homologada pelo juízo, acarreta 
+a renúncia ao direito de queixa ou representação.  
+(E) A decadência e a perempção são formas de extinção da punibilidade que só ocorrem na ação privada em que vigora o 
+princípio da oportunidade.  
+ 
+GABARITO: D 
+ 
+Bloco 5 
+ 
+9.3. Perdão do ofendido 
+ 
+É um ato bilateral. Significa que depende de aceitação.  
+ 
+CPP. 
+Art. 58.  Concedido o perdão, mediante declaração expressa nos autos, o querelado será intimado a dizer, dentro de três 
+dias, se o aceita, devendo, ao mesmo tempo, ser cientificado de que o seu silêncio importará aceitação. 
+
+ 
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+Parágrafo único.  Aceito o perdão, o juiz julgará extinta a punibilidade. 
+ 
+Ele é cabível após o exercício do direito de queixa e até o trânsito em julgado da sentença condenatória. Mesmo que se 
+trate de crime de ação penal privada, se transitou em julgado, acabou. O querelante não possui nenhuma ingerência 
+durante a execução da pena. A pena é executada pelo estado.  
+ 
+CP. 
+Art. 106 - O perdão, no processo ou fora dele, expresso ou tácito:  (Redação dada pela Lei nº 7.209, de 11.7.1984) 
+I - se concedido a qualquer dos querelados, a todos aproveita;  (Redação dada pela Lei nº 7.209, de 11.7.1984) 
+II - se concedido por um dos ofendidos, não prejudica o direito dos outros;  (Redação dada pela Lei nº 7.209, de 11.7.1984) 
+III - se o querelado o recusa, não produz efeito. (Redação dada pela Lei nº 7.209, de 11.7.1984) 
+ 
+O perdão pode ser concedido de maneira expressa ou tácita. 
+ 
+O inciso prevê que se concedido a qualquer dos querelados, a todos aproveita. Isso é manifestação do princípio da 
+indivisibilidade. Se o querelante perdoar um dos querelados, todos serão beneficiados. A todos aproveita se houver 
+aceitação. Se um dos querelados não aceita o perdão, o processo continua em relação a ele.  
+ 
+CP, art. 106 (...) 
+§ 1º - Perdão tácito é o que resulta da prática de ato incompatível com a vontade de prosseguir na ação.   (Redação dada 
+pela Lei nº 7.209, de 11.7.1984) 
+§ 2º - Não é admissível o perdão depois que passa em julgado a sentença condenatória.   (Redação dada pela Lei nº 7.209, 
+de 11.7.1984) 
+ 
+O perdão está relacionado ao princípio da disponibilidade da ação penal privada.  
+ 
+Conceito: ato bilateral e voluntário por meio do qual o querelante resolve não prosseguir com o processo que já estava 
+em andamento, perdoando o acusado. Trata-se de causa extintiva da punibilidade nos casos de ação penal exclusivamente 
+privada ou privada personalíssima. 
+ 
+- Perdão do ofendido X perdão judicial. 
+ 
+O perdão do ofendido é o tema ora trabalhado (art. 107, inciso V). Já o perdão judicial é outro instituto, previsto no art. 
+107, inciso IX. É causa extintiva da punibilidade concedido pelo juiz nos casos previstos em lei. Ex: §5º do art. 121 do CP 
+–      § 5º - Na hipótese de homicídio culposo, o juiz poderá deixar de aplicar a pena, se as conseqüências da infração 
+atingirem o próprio agente de forma tão grave que a sanção penal se torne desnecessária. (Incluído pela Lei nº 6.416, de 
+24.5.1977) – Exemplo do pai que esquece o filho no carro e ele morre.  
+ 
+O perdão do ofendido só é cabível na ação penal privada exclusiva e personalíssima. Já o perdão judicial é cabível em 
+qualquer espécie de ação penal.  
+ 
+O perdão do ofendido é um ato bilateral que depende de aceitação. Já o perdão judicial, não. Ele é concedido pelo juiz.  
+ 
+CP. 
+Art. 107 - Extingue-se a punibilidade:  (Redação dada pela Lei nº 7.209, de 11.7.1984) 
+(...) 
+V - pela renúncia do direito de queixa ou pelo perdão aceito, nos crimes de ação privada; 
+(...) 
+IX - pelo perdão judicial, nos casos previstos em lei. 
+ 
+Exemplo de perdão judicial: 
+CP. 
+
+ 
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+Art. 121  (...) § 5º - Na hipótese de homicídio culposo, o juiz poderá deixar de aplicar a pena, se as consequências da 
+infração atingirem o próprio agente de forma tão grave que a sanção penal se torne desnecessária. (Incluído pela Lei nº 
+6.416, de 24.5.1977) 
+ 
+MP/BA 2023 (CESPE/CEBRASPE) - A respeito da ação penal, assinale a opção correta.  
+A. A representação é irretratável somente depois de recebida a denúncia.  
+B. A renúncia meramente tácita não impede o exercício do direito de queixa.  
+C. É inadmissível o perdão após o recebimento da denúncia.  
+D. O perdão do ofendido, nos casos em que somente se procede  mediante representação, obsta o prosseguimento da 
+ação.  
+E. O perdão, se recusado pelo agente do crime, não produz efeito.  
+  
+GABARITO: E 
+ 
+9.4. Perempção 
+ 
+Conceito: é a perda do direito de prosseguir no exercício da ação penal privada em virtude da negligência do querelante, 
+com a consequente extinção da punibilidade nos crimes de ação penal exclusivamente privada ou privada personalíssima. 
+ 
+Nela já se deu início ao processo, mas durante o andamento dele, o agente se mostra desidioso. Não se poderá valer do 
+exercício abusivo do direito. Se o juiz vislumbrar o exercício do direito de queixa de maneira abusiva, punirá com a 
+perempção. 
+ 
+- Perempção X decadência 
+ 
+As duas extinguem a punibilidade. 
+ 
+A perempção é a perda do direito de prosseguir. Já foi exercido o direito de queixa. Já a decadência é a perda do direito 
+de dar início ao processo em crimes de ação penal privada em virtude do seu não exercício no prazo legal.  
+ 
+Causas de perempção: 
+ 
+CPP. 
+Art. 60.  Nos casos em que somente se procede mediante queixa, considerar-se-á perempta a ação penal: 
+ 
+I - quando, iniciada esta, o querelante deixar de promover o andamento do processo durante 30 dias seguidos; 
+ 
+Aqui há controvérsias se precisa ou não intimar o querelante. O que temos aqui é uma espécie de abandono do processo. 
+Diante disso, é necessário intimar o querelante? Há quem entenda que não. Para o professor se deve intimar. Pode 
+ocorrer, por exemplo, do seu advogado ter morrido sem sua ciência.  
+ 
+II - quando, falecendo o querelante, ou sobrevindo sua incapacidade, não comparecer em juízo, para prosseguir no 
+processo, dentro do prazo de 60 (sessenta) dias, , ressalvado o disposto no art. 36; 
+ 
+Aqui se tem a sucessão processual. A lei dá aos sucessores o prazo de 60 dias para se habilitarem no processo. Novamente 
+há aqui a discussão: precisa intimar? Há quem entenda que sim. Para o professor não há necessidade. Entende que a 
+intimação será feita nas pessoas referidas no artigo (qualquer das pessoas a quem couber fazê-lo), que são o CADI – 
+cônjuge, ascendente, descendente e irmão. Alguns também incluem o companheiro. Como que dentro de um processo 
+penal se conseguirá identificar todos esses sucessores para intimá-los pessoalmente? É inviável.  
+ 
+III - quando o querelante deixar de comparecer, sem motivo justificado, a qualquer ato do processo a que deva estar 
+presente, ou deixar de formular o pedido de condenação nas alegações finais; 
+
+ 
+ 
+ 
+20 
+www.g7juridico.com.br 
+ 
+ 
+Sempre cai em prova a chamada “audiência de conciliação”. No procedimento dos crimes contra a honra da competência 
+do juiz singular, o CPP prevê uma audiência de conciliação. E essa é sempre cobrada em prova. Se o querelante não 
+comparecer há perempção? Não. Se o querelante não compareceu à audiência de conciliação, é porque não tinha 
+interesse em fazer acordo. Logo, não há falar em abandono do processo para fins de perempção.  
+ 
+Também há aqui a hipótese de deixar de formular o pedido de condenação nas alegações finais. O CPP exige que, em se 
+tratando de ação penal privada exclusiva ou personalíssima, o querelante deve fazer o pedido de condenação. Se não 
+fizer, haverá perempção. 
+ 
+Isso é diferente do art. 385 (Art. 385.  Nos crimes de ação pública, o juiz poderá proferir sentença condenatória, ainda 
+que o Ministério Público tenha opinado pela absolvição, bem como reconhecer agravantes, embora nenhuma tenha sido 
+alegada.). Neste último, a previsão é para delitos de ação penal pública. Não se aplica essa lógica para os delitos de ação 
+penal privada personalíssima. O CPP não permite. Se o querelante pede a absolvição, o juiz terá que reconhecer a 
+perempção e a extinção da punibilidade. 
+ 
+IV - quando, sendo o querelante pessoa jurídica, esta se extinguir sem deixar sucessor. 
+ 
+TJ/PR 2023 (FGV) - Honório, 12 meses após tomar conhecimento de que Alarico atentou contra a sua honra, ajuizou contra 
+este queixa-crime, por intermédio de advogado com a devida procuração, imputando a Alarico o delito de difamação. 
+Contudo, referida queixa-crime deve ser rejeitada pelo juízo em razão da ocorrência de: 
+ 
+(A) perempção do direito de queixa; 
+(B) prescrição do delito de difamação; 
+(C) decadência do direito de queixa; 
+(D) renúncia tácita ao direito de queixa; 
+(E) perdão tácito ao querelado. 
+ 
+GABARITO: C 
+ 
+(MPE- PROMOTOR DE JUSTIÇA SUBSTITUTO –MP/SP – 2017) .Assinale a alternativa correta. 
+(A) 
+O perdão do querelante a um dos querelados, em razão do princípio da indivisibilidade da ação penal, beneficia 
+aos demais. 
+(B) 
+Nos crimes de ação pública condicionada, oferecida a representação contra um dos autores do crime, o Ministério 
+Público deverá oferecer denúncia contra todos os autores. 
+(C) 
+O prazo decadencial para o oferecimento de queixa crime começa a fluir para o cônjuge, ascendente, descendente 
+ou irmão a partir da morte do ofendido 
+(D) 
+No caso de infração de menor potencial lesivo, a composição amigável dos danos civis homologada pelo juízo, 
+acarreta a renúncia ao direito de queixa ou representação. 
+(E) 
+A decadência e a perempção são formas de extinção da punibilidade que só ocorrem na ação privada em que 
+vigora o princípio da oportunidade. 
+ 
+Gabarito: D 
+ 
+(MPE- PROMOTOR DE JUSTIÇA –MP/SC – 2016) . ANALISE OS ENUNCIADOS DAS QUESTÕES ABAIXO E ASSINALE 
+“VERDADEIRO” – (V) OU “FALSO” – (F) 
+ 
+ ( ) Nos termos do Código de Processo Penal, nos casos em que somente se procede mediante queixa, considerar-se-á 
+perempta a ação penal: quando, iniciada esta, o querelante deixar de promover o andamento do processo durante 
+sessenta dias seguidos; quando o querelante deixar de comparecer, sem motivo justificado, a qualquer ato do processo a 
+que deva estar presente, ou deixar de formular o pedido de condenação nas alegações finais; quando, sendo o querelante 
+pessoa jurídica, esta se extinguir sem deixar sucessor. 
+
+ 
+ 
+ 
+21 
+www.g7juridico.com.br 
+ 
+ 
+Gabarito: FALSO 
+ 
+10. AÇÃO PENAL PRIVADA SUBSIDIÁRIA DA PÚBLICA (AÇÃO PENAL ACIDENTALMENTE PRIVADA/SUPLETIVA). 
+ 
+Fundamento constitucional: 
+ 
+CF/88. 
+Art. 5º (...) 
+LIX - será admitida ação privada nos crimes de ação pública, se esta não for intentada no prazo legal; 
+ 
+E por qual motivo esta espécie de ação penal privada estaria prevista no rol de direitos fundamentais?  
+ 
+Isso ocorre porque a Constituição quer garantir o direito da vítima, o direito de uma persecução penal justa. Por mais que 
+o MP seja o titular da ação penal pública, ele não pode ser considerado um “senhor absoluto”. Há um sistema de freios e 
+contrapesos. Esse poder do MP não é absoluto, devendo haver controle. Um desses mecanismos de controle é 
+exatamente a ação penal privada subsidiária da pública.  
+ 
+Essa ação penal privada subsidiária da pública será cabível apenas nos crimes de ação penal pública. O crime continuará 
+sendo de ação penal pública. Não é porque surgiu para a vítima a possibilidade de propor uma queixa-crime subsidiária 
+que o crime mudou a espécie de ação penal. Continuará sendo de ação penal pública. 
+ 
+10.1. Cabimento 
+ 
+Quando houver a inércia do órgão ministerial. Se o MP pediu arquivamento, por exemplo, não há inércia.  
+ 
+Obs. 1: requisição de diligências procrastinatórias e inércia do MP; 
+ 
+Se o MP requisitar diligências, há inércia? 
+ 
+Depende. Se a requisição for uma “bobagem” (Ex: pediu ao Delegado para numerar páginas), diligências que não são 
+imprescindíveis à formação da “opinio delicti”. Se as diligências requisitadas são procrastinatórias, inúteis e irrelevantes, 
+subentende-se que houve inércia, sendo cabível a ação penal privada subsidiária da pública. 
+ 
+Obs. 2: requisição de diligências internas ao Ministério Público e inércia ministerial;  
+ 
+Alguns Ministérios Públicos possuem de corpo técnico pericial (tem peritos). Se há pedido de diligência interno, STF 
+entende que teria restado caracterizada a inércia do órgão ministerial. A diligência interna configura inércia. Só não há 
+inércia se a diligência for externa.  
+ 
+- No julgamento de Recurso Extraordinário com repercussão geral reconhecida (ARE 859.251, Rel. Min. Gilmar Mendes, j. 
+16.04.2015 - Tese 811), o Supremo Tribunal Federal manifestou-se no seguinte sentido em relação à ação penal privada 
+subsidiária da pública: a) o ajuizamento da ação penal privada pode ocorrer após o decurso do prazo legal, sem que seja 
+oferecida denúncia, ou promovido o arquivamento, ou requisitadas diligências externas ao Ministério Público. Diligências 
+internas são irrelevantes; b) a conduta do Ministério Público posterior ao surgimento do direito de queixa não prejudica 
+sua propositura. Assim, o oferecimento de denúncia, a promoção do arquivamento ou a requisição de diligências externas 
+ao Ministério Público, posterior ao decurso do prazo legal para a propositura da ação penal não afastam o direito de 
+queixa. Nem mesmo a ciência da vítima ou da família quanto a tais diligências afasta esse direito, por não representar 
+concordância com a falta de iniciativa da ação penal pública. 
+ 
+(Procurador da República-Março/2017). É entendimento do STF que o oferecimento de denúncia, promoção de 
+arquivamento ou requisição ou determinação de diligências externas ao procedimento investigatório, posterior ao 
+
+ 
+ 
+ 
+22 
+www.g7juridico.com.br 
+ 
+decurso de prazo para a propositura da ação penal pública, afastam o direito da ação penal privada subsidiária, pois não 
+há inércia do titular da ação. 
+ 
+GABARITO: CORRETA 
+ 
+Obs. 3: Direito Penal e Processo penal militar; 
+ 
+O COM prevê expressamente: 
+ 
+CPM 
+Art. 121. A ação penal é promovida pelo Ministério Público, na forma da lei. (Redação dada pela Lei n. 14.688, de 2023) 
+Parágrafo único. Será admitida ação privada, se a ação pública não for intentada no prazo legal. (Incluído pela Lei n. 
+14.688, de 2023) 
+ 
+Bloco 6 
+ 
+Obs. 4: Necessidade de vítima determinada 
+ 
+A lógica aqui é a mesma da representação. Só se pode imaginar que alguém vai oferecer queixa subsidiária se o crime em 
+questão, crime de ação penal pública, possuir vítima determinada.  
+ 
+É cabível a ação penal privada subsidiária da pública no crime de tráfico de drogas? 
+ 
+Tal crime é crime de perigo, contra a saúde pública. Quem oferecerá essa queixa? O morador da cidade não é vítima desse 
+delito não tendo legitimidade para tanto. Por mais que a Constituição faça referência apenas ao crime de ação penal 
+pública, subentende-se que há necessidade de uma vítima determinada. Somente ela teria legitimidade para propor essa 
+queixa-crime subsidiária. 
+ 
+- Exceções: 
+ 
+a. Crimes contra as relações de consumo (Lei 8.078/90); 
+ 
+Lei 8.078/90 (CDC) 
+Art. 80. No processo penal atinente aos crimes previstos neste código, bem como a outros crimes e contravenções que 
+envolvam relações de consumo, poderão intervir, como assistentes do Ministério Público, os legitimados indicados no art. 
+82, inciso III e IV, aos quais também é facultado propor ação penal subsidiária, se a denúncia não for oferecida no prazo 
+legal. 
+ 
+Art. 82. Para os fins do art. 81, parágrafo único, são legitimados concorrentemente: (Redação dada pela Lei nº 9.008, de 
+21.3.1995) 
+(...)  
+III - as entidades e órgãos da Administração Pública, direta ou indireta, ainda que sem personalidade jurídica, 
+especificamente destinados à defesa dos interesses e direitos protegidos por este código; 
+IV - as associações legalmente constituídas há pelo menos um ano e que incluam entre seus fins institucionais a defesa 
+dos interesses e direitos protegidos por este código, dispensada a autorização assemblear. 
+ 
+Essas pessoas do incisos III e IV podem intervir como assistentes do MP e podem também propor ação penal subsidiária 
+se a denúncia não for oferecida no prazo legal. Dessa maneira, uma associação estabelecida para a proteção dos direitos 
+do consumidor pode propor uma ação penal privada subsidiária da pública.  
+ 
+ 
+b. Crimes falimentares (Lei 11.101/05). 
+
+ 
+ 
+ 
+23 
+www.g7juridico.com.br 
+ 
+ 
+É o mesmo raciocínio anterior.  
+ 
+Lei 11.101/05 
+Art. 184. Os crimes previstos nesta Lei são de ação penal pública incondicionada. 
+Parágrafo único. Decorrido o prazo a que se refere o art. 187, § 1º, sem que o representante do Ministério Público ofereça 
+denúncia, qualquer credor habilitado ou o administrador judicial poderá oferecer ação penal privada subsidiária da 
+pública, observado o prazo decadencial de 6 (seis) meses. 
+ 
+10.2. Prazo decadencial (decadência imprópria). 
+ 
+Já vimos.  
+ 
+CPP. 
+Art. 38.  Salvo disposição em contrário, o ofendido, ou seu representante legal, decairá no direito de queixa ou de 
+representação, se não o exercer dentro do prazo de seis meses, contado do dia em que vier a saber quem é o autor do 
+crime, ou, no caso do art. 29, do dia em que se esgotar o prazo para o oferecimento da denúncia. 
+Parágrafo único.  Verificar-se-á a decadência do direito de queixa ou representação, dentro do mesmo prazo, nos casos 
+dos arts. 24, parágrafo único, e 31. 
+ 
+10.3. Poderes do MP na ação penal privada subsidiária da pública. 
+ 
+Os poderes do MP são os mais amplos possíveis, pois estamos diante de ação penal pública.  
+ 
+Os poderes estão listados no art. 29 do CPP: 
+ 
+CPP. 
+Art. 29.  Será admitida ação privada nos crimes de ação pública, se esta não for intentada no prazo legal, cabendo ao 
+Ministério Público aditar a queixa (para inclusão de elementos essenciais – novos fatos delituosos - ou acidentais – 
+circunstâncias de tempo, lugar e modus operandi), repudiá-la (nesse caso a doutrina entende que ele é obrigado a oferecer 
+denúncia substitutiva) e oferecer denúncia substitutiva, intervir em todos os termos do processo, fornecer elementos de 
+prova, interpor recurso e, a todo tempo, no caso de negligência do querelante, retomar a ação como parte principal (se 
+restar caracterizada a negligência do querelante, o exercício abusivo do direito de ação penal privada subsidiária, o MP 
+reassume como parte principal*).  
+ 
+Denúncia substitutiva – ocorre quando, nos casos de ação penal privada subsidiária da pública, o MP manifesta-se por 
+repudiar a queixa subsidiária.  
+ 
+*Como se chama essa hipótese em que o MP retoma a ação como parte principal? A doutrina chama isso de ação penal 
+indireta.  
+ 
+TJ/GO 2023 (FGV) - Em crime de roubo praticado por Orestes, no qual Saulo figurou como ofendido, o Ministério Público, 
+ao fim da investigação, não ofereceu denúncia tampouco se manifestou no prazo legal. Diante disso, Saulo, por intermédio 
+de seu advogado, ajuizou ação privada subsidiária da pública, a qual foi recebida pelo juízo. Contudo, no curso do feito, 
+Saulo, apesar de devidamente intimado por três vezes, deixou de promover o andamento do processo por seis meses 
+seguidos. Nessa hipótese, é correto afirmar que deverá: 
+ 
+(A) o juiz declarar a ocorrência da perempção e a consequente extinção da punibilidade de Orestes; 
+(B) o Ministério Público requerer a extinção do feito em razão da decadência do direito de queixa de Saulo; 
+(C) o juiz declarar a ocorrência da renúncia tácita de Saulo e a consequente extinção da punibilidade de Orestes; 
+(D) o Ministério Público retomar a ação como parte principal em razão da negligência de Saulo; 
+(E) o juiz declarar a ocorrência do perdão tácito de Saulo e a consequente extinção da punibilidade de Orestes. 
+
+ 
+ 
+ 
+24 
+www.g7juridico.com.br 
+ 
+ 
+GABARITO: D 
+ 
+(PGR –PROCURADOR DA REPÚBLICA – 2013) A AÇÃO PENAL PRIVADA SUBSIDIÁRIA:  
+I - é um direito do ofendido tão só pelo não oferecimento da denúncia, pelo Ministério Público, no prazo legal;  
+II - só pode ser instaurada pelo ofendido maior de 18 anos e, no caso de sua morte ou ausência judicialmente reconhecida, 
+por cônjuge, ascendente, descendente ou irmão;  
+III - é uma garantia fundamental para proteção de interesse privado na persecução penal, constituindo mecanismo de 
+controle interno do Ministério Público;  
+IV - pode ser proposta, em crime contra relações de consumo, pela Agência Nacional de Vigilância Sanitária 
+ANALISANDO AS ASSERTIVAS ACIMA, PODE-SE AFIRMA QUE: 
+  
+ (a) são corretos os itens I e III; 
+ (b) são corretos os itens II e IV; 
+ (c) apenas é correto o item IV; 
+ (d) todos os itens são corretos. 
+ 
+Gabarito: C 
+ 
+11. AÇÃO PENAL POPULAR 
+ 
+Existe ou não existe? 
+ 
+Parte da doutrina vai dizer que há, pelo menos, duas espécies de ação penal popular em nosso ordenamento jurídico. 
+ 
+1ª Habeas Corpus – ele pode ser impetrado por qualquer pessoa. Seja física, jurídica, capaz ou incapaz. Não é a mesma 
+coisa que a ação popular no cível, em que precisa ser um cidadão. Não é o caso aqui. Aqui uma criança, por exemplo, 
+pode impetrar. 
+ 
+2ª Faculdade de qualquer cidadão oferecer denúncia contra agentes políticos por crime de responsabilidade.  
+ 
+Esses crimes de responsabilidade dos agentes públicos não são crimes propriamente ditos. É uma infração político-
+administrativa. Não é um crime como conduta típica, antijurídica e culpável. Tecnicamente não há se falar em crime. Por 
+isso que quando as leis de regência falam em “denúncia”, isso não é, tecnicamente, nossa denúncia como peça acusatória 
+de um processo penal. É, na verdade, uma “notitia criminis”, onde se leva ao conhecimento a prática desse crime de 
+responsabilidade. Por isso que essa colocação, de parte da doutrina, no sentido de que haveria crime de responsabilidade, 
+ela é objeto de críticas. Primeiro porque o habeas corpus não é uma ação penal condenatória propriamente dita. Pelo 
+contrário, ele visa a proteção da liberdade de locomoção. E segundo porque aqui não há um processo penal propriamente 
+dito. Estamos tratando de infrações político-administrativas em que se leva ao conhecimento, geralmente do poder 
+legislativo, da prática dessa infração. 
+ 
+12. AÇÃO PENAL ADESIVA 
+ 
+Há duas correntes: 
+ 
+1ª Corrente: ela estaria presente quando houvesse um litisconsórcio ativo entre o MP (em crime de ação pública) e o 
+querelante em crime de ação penal privada.  
+ 
+Supondo que haja uma conexão probatória, uma conexão qualquer, envolvendo dois crimes. Só que um deles é de ação 
+penal pública (roubo, por exemplo) e o outro de ação penal privada (ex: injúria). O MP vai oferecer denúncia quanto ao 
+seu e o ofendido irá oferecer queixa quanto ao seu. Será, então, formado um simultâneo processos com os dois. Há quem 
+se refira a isso como ação penal adesiva.  
+
+ 
+ 
+ 
+25 
+www.g7juridico.com.br 
+ 
+ 
+2ª A ação penal adesiva estaria presente no ordenamento jurídico alemão. Nele é possível que o MP ingresse com 
+denúncia em crime de ação penal privada, caso visualize a presença de interesse público, hipótese em que o ofendido vai 
+se habilitar no processo como parte adesiva.  
+ 
+Isso não ocorre no ordenamento jurídico brasileiro porque no Brasil o MP não pode oferecer denúncia em delito de ação 
+penal privada, ainda que visualize a presença de interesse público.  
+ 
+13. AÇÃO DE PREVENÇÃO PENAL 
+ 
+É aquela ajuizada contra o inimputável do art. 26, caput, objetivando a aplicação de medida de segurança.  
+ 
+Para o inimputável do art. 26, caput, o código penal reserva a ele a aplicação de uma medida de segurança. A depender 
+do grau de periculosidade, internação ou tratamento ambulatorial.  
+ 
+A espécie de ação penal ajuizada objetivando-se a aplicação de medida de segurança se chama ação de prevenção penal.  
+ 
+CP. Art. 26. É isento de pena o agente que, por doença mental ou desenvolvimento mental incompleto ou retardado, era, 
+ao tempo da ação ou da omissão, inteiramente incapaz de entender o caráter ilícito do fato ou de determinar-se de acordo 
+com esse entendimento. (Redação dada pela Lei nº 7.209, de 11.7.1984) 
+Parágrafo único - A pena pode ser reduzida de um a dois terços, se o agente, em virtude de perturbação de saúde mental 
+ou por desenvolvimento mental incompleto ou retardado não era inteiramente capaz de entender o caráter ilícito do fato 
+ou de determinar-se de acordo com esse entendi-mento.(Redação dada pela Lei nº 7.209, de 11.7.1984) 
+ 
+14. AÇÃO PENAL SECUNDÁRIA 
+ 
+Ocorre quando as circunstâncias do caso concreto alteram a espécie de ação penal. Isso surge por conta do caso concreto. 
+Alguns crimes dão para nós a regra da ação penal, mas se estiver presente alguma outra condição, vai haver uma mudança 
+da espécie da ação penal.  
+ 
+Exemplo: Crimes contra a honra – ele tem uma regra que é a ação penal privada. Mas se coloca uma circunstância aqui, 
+muda tudo. Se o crime contra a honra envolver como vítima o presidente da república, a ação será pública condicionada 
+à requisição. Se esse crime for contra o funcionário público em razão das funções, a legitimidade será alternativa, pois 
+pode ser mediante queixa do ofendido ou do MP condicionada a representação.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 

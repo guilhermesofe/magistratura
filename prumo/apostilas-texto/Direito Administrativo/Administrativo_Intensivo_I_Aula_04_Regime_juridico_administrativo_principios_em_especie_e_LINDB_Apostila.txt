@@ -1,0 +1,570 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+INTENSIVO I 
+BARNEY BICHARA 
+DIREITO ADMINISTRATIVO 
+AULA 4 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Tema: Regime jurídico administrativo 
+ 
+ 
+ 
+Bloco 1 
+ 
+O professor destaca que falar em Regime jurídico administrativo é o mesmo que dize Regime jurídico de 
+Direito Público. 
+O Regime jurídico administrativo é um conjunto de regras e princípios, que começamos a estudar na aula 
+anterior. 
+ 
+LINDB, Art. 20.  Nas esferas administrativa, controladora e judicial, não se decidirá com base em valores 
+jurídicos abstratos sem que sejam consideradas as consequências práticas da decisão.                    (Incluído pela 
+Lei nº 13.655, de 2018)     (Regulamento) 
+Parágrafo único. A motivação demonstrará a necessidade e a adequação da medida imposta ou da invalidação 
+de ato, contrato, ajuste, processo ou norma administrativa, inclusive em face das possíveis alternativas.              
+(Incluído pela Lei nº 13.655, de 2018) 
+ 
+✔ Os “valores jurídicos abstratos” trazem certa insegurança jurídica. 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+Continuação: 
+H. Continuidade do serviço público (princípio da permanência do serviço público) 
+O serviço público não pode parar, pois ele deve atender ao interesse público. 
+ 
+Serviço público, neste caso, tem um sentido amplo, já que se trata da função administrativa, exercida pelo 
+Estado, para garantir o bem comum. Assim, o professor destaca que o sentido atribuído ao serviço público 
+nesse princípio é o mesmo da Escola Francesa. 
+ 
+Atualmente, a noção de serviços públicos é mais restrita, sendo a atividade administrativa, prestada pelo 
+próprio Estado ou por quem lhe faça as vezes, que consiste em satisfazer necessidades públicas. Quando o 
+Estado presta este serviço, ele pode ser tarifado ou gratuito. 
+ 
+CF, art. 175. Incumbe ao Poder Público, na forma da lei, diretamente ou sob regime de concessão ou 
+permissão, sempre através de licitação, a prestação de serviços públicos. 
+Parágrafo único. A lei disporá sobre: 
+I - o regime das empresas concessionárias e permissionárias de serviços públicos, o caráter especial de seu 
+contrato e de sua prorrogação, bem como as condições de caducidade, fiscalização e rescisão da concessão 
+ou permissão; 
+II - os direitos dos usuários; 
+III - política tarifária; 
+IV - a obrigação de manter serviço adequado. 
+ 
+O Poder Público é a união, são os estados, os municípios e o DF, dentro de suas competências constitucionais. 
+✔ A CF traz as atribuições constitucionais de cada ente federativo. 
+ 
+O princípio da continuidade do serviço público se aplica ao serviço público em sentido amplo e ao serviço 
+público em sentido restrito. 
+ 
+Exemplos: 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+O professor destaca que o servidor público tem o direito de fazer greve, mas a lei condiciona esse direito a 
+alguns parâmetros (norma constitucional de eficácia limitada). Isso ocorre para não prejudicar a continuidade 
+do serviço público. 
+ 
+O professor destaca que policiais não têm o direito de fazer greve e isso também decorre deste princípio 
+também. 
+ 
+Por fim, ele também cita a exceção do contrato não cumprido em que, mesmo se a Administração não pagar 
+o contratado, não é possível a ele suspender a prestação de serviços (por um determinado período de tempo). 
+Nestes casos, a exceção do contrato não cumprido é diferida e isso ocorre para não prejudicar a continuidade 
+do serviço público. 
+• 
+Posterga a exceção do contrato não cumprido nos contratos de obras, serviços e compras na lei de 
+licitações e contratos administrativos. 
+ 
+Esse mecanismo utilizado para possibilitar a continuidade do serviço público funciona de modo a postergar a 
+exceção do contrato não cumprido nos contratos de obras, serviços e compras celebrados a partir de um 
+contrato administrativo. 
+Diante do descumprimento da obrigação pela Administração Pública, o contratado deve aguardar o prazo legal 
+antes de suspender a execução do contrato.  
+ 
+o MI 708 - Aplica-se a Lei 7783/89 diante da inexistência de lei que disciplina o    direito de greve do 
+servidor público. 
+o É legítimo o ato da Administração que promove o desconto dos dias não trabalhados pelos servidores 
+públicos participantes de movimento grevista. STJ 
+• 
+Posterga a exceção do contrato não cumprido nos contratos de obras, serviços e compras na lei de 
+licitações e contratos administrativos. 
+ 
+Interrupção legítima: 
+ 
+Art. 6º da Lei 8.987/1995: “§ 3º Não se caracteriza como descontinuidade do serviço a sua interrupção em 
+situação de emergência ou após prévio aviso, quando: 
+I - motivada por razões de ordem técnica ou de segurança das instalações; e, 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+II - por inadimplemento do usuário, considerado o interesse da coletividade.” 
+ 
+O serviço público pode ser interrompido, de forma legítima, em algumas situações especificadas em lei 
+(serviço público em sentido estrito). Neste caso, não se caracteriza a descontinuidade. 
+ 
+As regras e interrupção legítima valem para os serviços públicos em sentido estrito (art. 175, CF – remete às 
+competências de cada ente). 
+ 
+CF, art. 175. Incumbe ao Poder Público, na forma da lei, diretamente ou sob regime de concessão ou 
+permissão, sempre através de licitação, a prestação de serviços públicos. 
+Parágrafo único. A lei disporá sobre: 
+I - o regime das empresas concessionárias e permissionárias de serviços públicos, o caráter especial de seu 
+contrato e de sua prorrogação, bem como as condições de caducidade, fiscalização e rescisão da concessão 
+ou permissão; 
+II - os direitos dos usuários; 
+III - política tarifária; 
+IV - a obrigação de manter serviço adequado. 
+ 
+Bloco 2 
+ 
+Há duas hipóteses que justificam a interrupção: casos de emergência (exemplo: a Administração descobre que 
+terroristas envenenaram o reservatório de água do município. Neste caso, a Administração interrompe o 
+fornecimento de água) ou casos em que haja notificação prévia, determinado por razões de ordem técnica ou 
+de segurança das instalações ou por inadimplemento do usuário (exemplo: notificação da companhia elétrica 
+agendando dia e hora em que o serviço será interrompido para manutenção técnica). 
+ 
+Neste caso, a norma se refere aos serviços públicos tarifados. 
+ 
+Obs.: o corte de serviços públicos por inadimplemento do usuário não pode prejudicar a coletividade.  
+Exemplo: uma santa Casa de Misericórdia deixa de pagar a conta de energia. Neste caso, não é possível 
+interromper o fornecimento, pois isso prejudicaria a coletividade. 
+ 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+Teses consolidadas pelo STJ: 
+ 
+“É ilegítimo o corte no fornecimento de energia elétrica quando puder afetar o direito à saúde e à integridade 
+física do usuário. “Tese consolidada pelo STJ 
+ 
+Exemplo: o usuário não pagou a conta de energia elétrica, mas depende do fornecimento desse serviço para 
+se manter vivo, já que utiliza um aparelho respiratório que deve permanecer ligado o dia todo. Nesse caso, 
+não há interrupção do serviço. 
+ 
+“É legítimo o corte no fornecimento de serviços públicos essenciais quando inadimplente pessoa jurídica de 
+direito público, desde que precedido de notificação e a interrupção não atinja as unidades prestadoras de 
+serviços indispensáveis à população”. Tese consolidada pelo STJ 
+ 
+✔ É possível interromper o fornecimento de energia elétrica se o inadimplente for pessoa jurídica de 
+direito público. Exemplo: corte de energia da prefeitura. 
+✔ Não é possível, entretanto, que o corte prejudique a coletividade. Exemplo: não é possível realizar o 
+corte da energia elétrica de um posto de saúde, de uma escola municipal etc. 
+ 
+“É ilegítimo o corte no fornecimento de energia elétrica em razão de débito irrisório, por configurar abuso de 
+direito e ofensa aos princípios da proporcionalidade e razoabilidade, sendo cabível a indenização ao 
+consumidor por danos morais.” Tese consolidada pelo STJ 
+ 
+I. Publicidade 
+ 
+Conceito: 
+O princípio da publicidade é o dever de a Administração ser transparente. Assim, a Administração deve 
+divulgar, informar, prestar contas, já que ela administra algo que não pertence a ela, mas sim à coletividade. 
+✔ O dever de publicidade tem a finalidade de proporcionar que a sociedade exerça controle sobre os 
+atos da Administração (dever de prestar contas). 
+ 
+Trata-se de princípio expresso no art. 37, caput da CF/1988. 
+Esse princípio é decorrente da relação da Administração Pública, que administra o que não é dela. 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+CF, art. 37, caput: “A administração pública direta e indireta de qualquer dos Poderes da União, dos Estados, 
+do Distrito Federal e dos Municípios obedecerá aos princípios de legalidade, impessoalidade, moralidade, 
+publicidade e eficiência e, também, ao seguinte: (...)” 
+ 
+Art. 2º da LEI 9.784/1.999: 
+Parágrafo único. Nos processos administrativos serão observados, entre outros, os critérios de: 
+V - divulgação oficial dos atos administrativos, ressalvadas as hipóteses de sigilo previstas na Constituição; 
+ 
+Obs.: O dever de publicar atos administrativos no órgão oficial não exaure o princípio da publicidade (exemplo: 
+colocar informações no site do órgão).  
+● publicidade oficial é uma dimensão da publicidade. Trata-se de requisito para a eficácia dos atos da 
+Administração.  
+A publicação no órgão oficial serve para dar eficácia ao ato administrativo. A publicidade serve para 
+dar transparência. 
+✔ A publicidade oficial é instrumento para viabilizar a publicidade, mas é condição de eficácia dos atos 
+da Administração. 
+✔ Há publicidade ainda que não haja publicação oficial. 
+ 
+Observação: 
+• 
+A divulgação no Diário Oficial é suficiente per se para dar publicidade a um ato administrativo. RE 
+390.939 - CUIDADO 
+ 
+✔ A publicidade, na Lei de Licitações, ocorre com a publicação se dá com a divulgação do ato no site – 
+Portal Nacional de contas Públicas (não é no DOU nem em jornal de grande circulação). 
+ 
+ARE 652777 – “É legítima a publicação, inclusive em sítio eletrônico mantido pela Administração Pública, dos 
+nomes dos seus servidores e do valor dos correspondentes vencimentos e vantagens pecuniárias.” 
+ 
+• 
+A nomeação ou a convocação para determinada fase de concurso público após considerável lapso 
+temporal entre uma fase e outra, sem a notificação pessoal do interessado, viola os princípios da 
+publicidade e da razoabilidade, não sendo suficiente a publicação no Diário Oficial. STJ 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+⮚ Instrumentos previstos no direito positivo para assegurar a efetividade desse princípio: 
+1. Direito de Petição (Art. 5º, XXXIV,” a”) 
+2. Direito de Certidão (Art. 5º, XXXIV,” b”) – A lógica aqui é simples: se o cidadão tem o direito de pedir 
+informações, a Administração Pública tem o dever de responder. 
+3. MS (Art. 5º, LXIX - Individual; LXX - Coletivo) - Lei 12.016/2009 
+4. Habeas Data (Art. 5º, LXXII da CF) - Lei 9.507/1997 
+5. Lei 12.527/2011: Lei de Acesso à Informação – Controle Social do Poder. 
+ 
+Bloco 3 
+ 
+O professor destaca que muitos alunos estudam errado, pois somente leem resumos ou estudam de forma 
+“recortada”. 
+ 
+J. Moralidade administrativa 
+É princípio constitucional expresso no art. 37, caput, CF.  
+✔ Moralidade é o dever de ética, decoro e probidade no trato da coisa pública. 
+ 
+A lei 9.784/99 conceitua este princípio: 
+ 
+LEI 9.784/1.999, art. 2º, §único, IV:   
+“Parágrafo único. Nos processos administrativos serão observados, entre outros, os critérios de: 
+ IV - atuação segundo padrões éticos de probidade, decoro e boa-fé;” 
+ 
+⮚ Instrumentos previstos no direito positivo para assegura a efetividade desse princípio: 
+ 1. Ação de improbidade (Art. 37, § 4º, da CF)1 - Lei 8.429/1992  
+2. Ação popular (Art. 5º, LXXIII da CF2) - Lei 4.717/1965  
+ 
+1 CF, art. 37, §4º: “Os atos de improbidade administrativa importarão a suspensão dos direitos políticos, a 
+perda da função pública, a indisponibilidade dos bens e o ressarcimento ao erário, na forma e gradação 
+previstas em lei, sem prejuízo da ação penal cabível.” 
+2 CF, art. 5º, LXXIII: “ qualquer cidadão é parte legítima para propor ação popular que vise a anular ato lesivo 
+ao patrimônio público ou de entidade de que o Estado participe, à moralidade administrativa, ao meio 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+3. Ação civil pública (Art. 129, III da CF) - Lei 7.347/1985  
+4. Lei da Ficha Limpa - LC 64/1.990  
+5. Lei 12.846/2013 - Lei Anticorrupção. 
+ 
+✔ O professor destaca que o aluno deve estudar esse tema pela doutrina. 
+ 
+ADI 2.661 MC 
+“O princípio da moralidade administrativa – enquanto valor constitucional revestido de caráter ético-jurídico 
+– condiciona a legitimidade e a validade dos atos estatais. A atividade estatal, qualquer que seja o domínio 
+institucional de sua incidência, está necessariamente subordinada à observância de parâmetros ético-jurídicos 
+que se refletem na consagração constitucional do princípio da moralidade administrativa. Esse postulado 
+fundamental, que rege a atuação do Poder Público, confere substância e dá expressão a uma pauta de valores 
+éticos sobre os quais se funda a ordem positiva do Estado.” 
+ 
+K. Razoabilidade e proporcionalidade 
+A CF não fala, no art. 37, da razoabilidade. Portanto, não se trata de um princípio expresso na CF1988. 
+ 
+A Lei Federal 9.784/99 é a lei do processo administrativo federal. O art. 2º dessa lei traz os princípios aplicáveis 
+à Administração Pública Federal e seus respectivos conceitos. 
+ 
+LEI 9.784/1.999, art. 2º, §único, VI: “A Administração Pública obedecerá, dentre outros, aos princípios da 
+legalidade, finalidade, motivação, razoabilidade, proporcionalidade, moralidade, ampla defesa, contraditório, 
+segurança jurídica, interesse público e eficiência. 
+Parágrafo único. Nos processos administrativos serão observados, entre outros, os critérios de: 
+ (...) 
+VI - adequação entre meios e fins, vedada a imposição de obrigações, restrições e sanções em medida superior 
+àquelas estritamente necessárias ao atendimento do interesse público;” 
+ 
+ 
+ambiente e ao patrimônio histórico e cultural, ficando o autor, salvo comprovada má-fé, isento de custas 
+judiciais e do ônus da sucumbência;” 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+✔ De acordo com a Lei Federal 9784/99, uma conduta é razoável quando há proporcionalidade entre a 
+finalidade a ser alcançada e os meios a serem utilizados. 
+ 
+A LINDB é norma nacional (e não federal) e também prevê a proporcionalidade. 
+ 
+LINDB, art. 21: “A decisão que, nas esferas administrativa, controladora ou judicial, decretar a invalidação de 
+ato, contrato, ajuste, processo ou norma administrativa deverá indicar de modo expresso suas consequências 
+jurídicas e administrativas. 
+Parágrafo único.  A decisão a que se refere o caput deste artigo deverá, quando for o caso, indicar as condições 
+para que a regularização ocorra de modo proporcional e equânime e sem prejuízo aos interesses gerais, não 
+se podendo impor aos sujeitos atingidos ônus ou perdas que, em função das peculiaridades do caso, sejam 
+anormais ou excessivos.” 
+ 
+É importante realizar a distinção entre proporcionalidade e razoabilidade, mas estes, muitas vezes, são 
+tratados como sinônimos. 
+ 
+Cada um destes princípios tem origem no direito brasileiro por vias diversas:  
+✔ O princípio da razoabilidade ingressa no direito brasileiro por influência do direito norte-americano, 
+derivado da cláusula do devido processo legal substancial.  
+✔ O princípio da proporcionalidade, por sua vez, ingressa no direito brasileiro por influência do direito 
+alemão. A conduta é proporcional quando atende a 3 requisitos: adequação, necessidade e 
+proporcionalidade em sentido estrito. 
+ 
+● Origem do Princípio da Proporcionalidade: ALEMANHA, princípio implícito da constituição alemã.  
+Subprincípios da Proporcionalidade: 
+o Adequação ou idoneidade; 
+o Necessidade; e 
+o Proporcionalidade em sentido estrito. 
+ 
+Toda conduta, para ser razoável, precisa ser proporcional. 
+Alguns doutrinadores e juristas defendem que a proporcionalidade deve ser tratada como dimensão da 
+razoabilidade, pois não há conduta razoável que não seja proporcional. 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+✔ A proporcionalidade integra a razoabilidade, mas elas não são sinônimas. 
+✔ O professor ressalta que a Lei 9784/99 não cita a impessoalidade de forma expressa. Mas a ideia do 
+princípio está contida na finalidade. 
+ 
+Atenção: O STF aplica os dois institutos como se fossem idênticos (fungibilidade dos princípios). 
+ 
+L. Motivação 
+A motivação é o dever da Administração Pública de justificar suas decisões. Consiste na indicação do fato e do 
+direito que ensejam a prática do ato administrativo. 
+ 
+✔ Resumidamente, a motivação é a indicação dos pressupostos de fato e de direito que determinarem 
+a decisão. 
+✔ Se a lei manda motivar o ato, isso se torna obrigatoriedade. Em alguns casos, a lei não manda motivar 
+(exemplo nomeação de cargos em comissão). 
+ 
+LEI 9.784/1999, art. 2º, §único, VII: 
+“Parágrafo único. Nos processos administrativos serão observados, entre outros, os critérios de: 
+ (...) 
+VII - indicação dos pressupostos de fato e de direito que determinarem a decisão.” 
+ 
+▪ 
+RE 589.998 
+A Empresa Brasileira de Correios e Telégrafos - ECT tem o dever jurídico de motivar, em ato formal, a demissão 
+de seus empregados. 
+ 
+Obs.: A Lei Federal 9.784/99, em seu art. 50, enumerou uma série de casos em que a motivação é obrigatória. 
+ 
+LEI 9.784/1999, art. 50: “Os atos administrativos deverão ser motivados, com indicação dos fatos e dos 
+fundamentos jurídicos, quando: 
+ I - neguem, limitem ou afetem direitos ou interesses; 
+II - imponham ou agravem deveres, encargos ou sanções; 
+III - decidam processos administrativos de concurso ou seleção pública; 
+IV - dispensem ou declarem a inexigibilidade de processo licitatório; 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+V - decidam recursos administrativos; 
+VI - decorram de reexame de ofício; 
+VII - deixem de aplicar jurisprudência firmada sobre a questão ou discrepem de pareceres, laudos, propostas 
+e relatórios oficiais; 
+VIII - importem anulação, revogação, suspensão ou convalidação de ato administrativo.” 
+ 
+✔ Nos demais casos (que não os elencados no art. 50), segundo o professor, a motivação não seria 
+obrigatória. 
+✔ O debate sobre a necessidade ou não de motivação é para os casos em que a lei não tenha trazido 
+previsão expressa, ou seja, a lei não definiu a regra. 
+ 
+LINDB, art. 20: “Nas esferas administrativa, controladora e judicial, não se decidirá com base em valores 
+jurídicos abstratos sem que sejam consideradas as consequências práticas da decisão. 
+Parágrafo único. A motivação demonstrará a necessidade e a adequação da medida imposta ou da invalidação 
+de ato, contrato, ajuste, processo ou norma administrativa, inclusive em face das possíveis alternativas.” 
+ 
+✔ A LINDB ampliou a motivação. A Lei 9784/99 afirma que a motivação é a indicação do fato e do direito 
+que determinar a decisão. A LINDB afirma que a motivação indicará a necessidade e a adequação da 
+medida imposta. 
+ 
+Bloco 4 
+M. 
+Eficiência 
+Denominado pelo Celso Antônio Bandeira de Mello de “Princípio da Boa Administração”. 
+ 
+Este princípio está expresso no art. 37, caput, CF desde a EC 19/1998 (reforma do Estado). 
+ 
+A finalidade da EC 19/1998 foi transformar a administração burocrática em administração gerencial. 
+ 
+A Reforma da Administração (Reforma do Estado) consistiu em uma série de modificações no texto 
+constitucional e teve, entre outras finalidades, o objetivo de romper com o regime burocrático e trazer 
+eficiência. 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+✔ Nos anos 1990, houve uma série de mudanças no mundo e houve a aceleração da globalização. Neste 
+contexto, surgiu o Plano diretor da Reforma do Estado. 
+✔ Em 1988, surgiu a atual constituição e os anos 90 se iniciaram com as primeiras eleições democráticas 
+desde o Golpe de 1964. 
+✔ Nesse contexto, surge a EC 19/1998, que implementou uma série de alterações no Direito 
+Administrativo, entre eles, o modelo gerencial, que é aquele focado no resultado e na qualidade.  
+✔ Burocracia, em sentido técnico, é o modelo de gestão focado no procedimento, na forma e na 
+legalidade estrita. A burocracia foi criada para se permitir o controle. O grande problema é que a 
+burocracia, em seu sentido técnico, demonstrou-se lenta, cara e ineficiente. Isso porque a 
+preocupação com a forma, com o procedimento e com a legalidade estrita ganhou mais peso do que 
+a finalidade. 
+✔ O princípio da eficiência, inserido no art. 37,   caput, CF, resume toda a dinâmica da EC 19/1998. 
+✔ O professor explica que o modelo burocrático se mostrou caro, ineficiente e lento. Assim sendo, a 
+Reforma do Estado passou a construir mecanismos para romper com o modelo de gestão burocrática 
+e implantar o modelo gerencial de resultados. 
+✔ Nesse momento, houve as grandes privatizações, o monopólio do petróleo e das telecomunicações 
+foi extinto. Houve a venda da Vale etc.  
+✔ Nesse contexto, houve a criação das agências reguladoras. 
+ 
+Em suma: O princípio da eficiência foi: 
+⮚ Inserido pela EC-19/1998. 
+⮚ Busca materializar uma Administração Pública de Resultado (Administração Pública Gerencial). 
+⮚ Não se resume a ganhos econômicos (economicidade), já que visa ao interesse público de uma 
+dimensão maior. 
+ 
+A eficiência não pode ser tratada como super princípio. 
+ 
+- Inserido pela EC-19/1998. 
+- Busca materializar uma Administração Pública de Resultado (Administração Pública Gerencial) 
+- Denominado pelo Celso Antônio Bandeira de Mello de Princípio da Boa Administração. 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+- Não se resume a ganhos econômicos (economicidade), já que visa o interesse publico de uma dimensão 
+maior. 
+ 
+⮚ Materialização do princípio da eficiência na constituição:  
+● Contrato de Gestão - Contrato de desempenho - Lei 13.934/2019. 
+● Estabilidade (Art. 41, § 4º - requisito; art. 41, § 1º, III - perda) - Com a EC 19, houve o fim do Regime 
+Jurídico obrigatório. 
+● Obs. No fim de 2024, o STF considerou a EC 19/98 constitucional. 
+● Duração razoável do processo. 
+ 
+LEI 9.784/1999, art. 2º, caput: “A Administração Pública obedecerá, dentre outros, aos princípios da 
+legalidade, finalidade, motivação, razoabilidade, proporcionalidade, moralidade, ampla defesa, contraditório, 
+segurança jurídica, interesse público e eficiência.” 
+  
+A Súmula Vinculante 13 proíbe a prática do nepotismo. 
+✔ O nepotismo consiste em nomear parentes para cargos em comissão e função de confiança.  
+ 
+Súmula vinculante 13: “A nomeação de cônjuge, companheiro, ou parente, em linha reta, colateral ou por 
+afinidade, até o 3º grau, inclusive, da autoridade nomeante ou de servidor da mesma pessoa jurídica, investido 
+em cargo de direção, chefia ou assessoramento, para o exercício de cargo em comissão ou de confiança, ou, 
+ainda, de função gratificada na administração pública direta e indireta, em qualquer dos Poderes da União, 
+dos Estados, do Distrito Federal e dos Municípios, compreendido o ajuste mediante designações recíprocas, 
+viola a CF.”  
+ 
+Obs.: o fundamento da vedação da prática do nepotismo são os princípios constitucionais da Administração 
+(moralidade, impessoalidade e da eficiência). 
+ 
+✔ Um dos fundamentos para se proibir o nepotismo é o princípio da eficiência, já que o critério que 
+orienta a nomeação é o parentesco, não a competência técnica. 
+ 
+Bloco 5 
+N. 
+Segurança Jurídica, proteção a confiança e boa fé 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+A LINDB foi alterada em 2018 para inserir, na lei, normas relativas à interpretação e à aplicação do 
+direito público, com a finalidade de obter segurança jurídica. 
+ 
+O professor destaca a importância de o aluno estudar a LINDB. 
+ 
+O princípio da segurança jurídica pode ser decomposto em dois aspectos: 
+1. Aspecto Objetivo – ligado à ideia de estabilidade das relações jurídicas (Art. 5º, XXXVI3). 
+2. Aspecto Subjetivo – ligado à ideia de proteção da boa-fé e da confiança legítima. 
+ 
+ 
+⮚ Efeitos do Princípio da Confiança Legitima: 
+ 
+● Efeito negativo: Limita o poder de autotutela da Administração. 
+Este efeito limita o poder de autotutela da Administração. Assim, é possível rever os próprios atos, mas isso 
+não pode ser feito de qualquer modo. É necessário preservar a segurança jurídica. 
+✔ A Administração pode rever seus próprios atos, mas existe uma série de limites a isso.  
+Exemplo: a Administração não pode anular atos favoráveis ao administrado, depois de 5 anos. 
+ 
+● Efeito Positivo: impõe comportamentos administrativos.  
+O princípio da proteção da confiança impõe comportamentos administrativos, ou seja, a Administração 
+Pública deve agir de uma determinada forma para garantir o que se espera de seu comportamento. 
+Exemplo: a Administração Pública precisa nomear o candidato aprovado em concurso e dentro do número de 
+vagas.  
+ 
+⮚ Limites ao Princípio da Confiança Legitima: 
+ 
+● Má-fé - a má-fé limita a confiança legítima. 
+ALei 9784/99 afirma que a Administração pode rever seus atos dentro de 5 anos, ressalvada a má-fé. Assim 
+sendo, se o administrado age de má-fé, é possível que a Administração anule o ato mesmo após 5 anos. 
+ 
+ 
+3 CF, art. 5º, XXXVI: “a lei não prejudicará o direito adquirido, o ato jurídico perfeito e a coisa julgada” 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+● Meras expectativas: as meras expectativas de direito não são protegidas por este princípio. (Exemplo: 
+pessoa aprovada em concurso fora do número de vagas possui a mera expectativa do direito). 
+ 
+⮚ O Princípio da Proteção da Boa-Fé enseja a aplicação da Teoria dos Atos Próprios no Direito 
+Administrativo (Venire contra factum proprium). 
+O direito proíbe condutas contraditórias, pois estas violam a segurança jurídica (proteção da confiança 
+legítima).  
+ 
+RE 598099 - O candidato aprovado em concurso público dentro do número de vagas previsto no edital possui 
+direito subjetivo à nomeação. 
+ 
+RE 636553 - Em atenção aos princípios da segurança jurídica e da confiança legítima, os Tribunais de Contas 
+estão sujeitos ao prazo de 5 anos para o julgamento da legalidade do ato de concessão inicial de 
+aposentadoria, reforma ou pensão, a contar da chegada do processo à respectiva Corte de Contas. 
+ 
+RE 669069 - É prescritível a ação de reparação de danos à Fazenda Pública decorrente de ilícito civil. 
+ 
+RE 852475 - São imprescritíveis as ações de ressarcimento ao erário fundadas na prática de ato doloso 
+tipificado na Lei de Improbidade Administrativa. 
+ 
+RE 636886 - É prescritível a pretensão de ressarcimento ao erário fundada em decisão de Tribunal de Contas. 
+ 
+Art. 2º da LEI 9.784/1999 
+A Administração Pública obedecerá, dentre outros, aos princípios da legalidade, finalidade, motivação, 
+razoabilidade, proporcionalidade, moralidade, ampla defesa, contraditório, segurança jurídica, interesse 
+público e eficiência. 
+  
+Parágrafo único. Nos processos administrativos serão observados, entre outros, os critérios de: 
+ XIII - interpretação da norma administrativa da forma que melhor garanta o atendimento do fim público a 
+que se dirige, vedada aplicação retroativa de nova interpretação. 
+ 
+Para a Administração aplicar a lei, ela precisa interpretar a lei. 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+LINDB 
+Art. 26. Para eliminar irregularidade, incerteza jurídica ou situação contenciosa na aplicação do direito público, 
+inclusive no caso de expedição de licença, a autoridade administrativa poderá, após oitiva do órgão jurídico e, 
+quando for o caso, após realização de consulta pública, e presentes razões de relevante interesse geral, 
+celebrar compromisso com os interessados, observada a legislação aplicável, o qual só produzirá efeitos a 
+partir de sua publicação oficial. 
+ 
+ 
+ 

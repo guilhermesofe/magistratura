@@ -1,0 +1,478 @@
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+INTENSIVO I 
+DIREITO CIVIL 
+MÔNICA QUEIROZ 
+AULA 23 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+TEMA: DOS CONTRATOS EM ESPÉCIE (continuação) 
+ 
+Bloco 1 
+ 
+DOAÇÃO 
+ 
+No contrato de doação, o doador se compromete a transferir graciosamente bens de seu patrimônio ao 
+donatário. 
+ 
+ 
+ 
+ 
+ 
+Doador = autor da liberalidade. 
+Donatário = destinatário da liberalidade. 
+ 
+Transferência do bem doado: 
+✓ Bem móvel: tradição 
+✓ Bem imóvel: registro 
+ 
+CC, art. 538: “Considera-se doação o contrato em que uma pessoa, por liberalidade, transfere do seu 
+patrimônio bens ou vantagens para o de outra.” 
+Doador -------------- Donatário 
+
+ 
+2 
+www.g7juridico.com.br 
+ 
+Natureza Jurídica: 
+✓ Gratuito – É aquele em que apenas uma das partes sofre sacrifício patrimonial. No contrato e 
+doação, apenas o doador sofre tal sacrifício. 
+Obs.: O oposto de contrato gratuito é o contrato oneroso (em que ambas as partes sofrem um 
+sacrifício patrimonial). 
+ 
+✓ Unilateral (em regra). Excepcionalmente poderá ser bilateral. 
+O contrato de doação é unilateral (em regra), ou seja, apenas uma das partes possui obrigação. 
+Contrato de doação bilateral é aquele em que o donatário possui um encargo/ônus. Exemplo: “A” 
+doa um veículo a “B” com a finalidade de que “B” leve os filhos de “A” para a escola por 6 meses 
+(doação com encargo ou doação modal). 
+Neste último caso, a doação não deixa de ser gratuita, pois toda a doação, necessariamente, é 
+gratuita. 
+Há quem chame a doação bilateral de doação onerosa. Entretanto, essa terminologia não é boa. 
+ 
+✓ Consensual - O contrato de doação se aperfeiçoa com o simples consenso das partes.  
+ 
+✓ Formal (em regra) - O contrato de doação é formal (em regra), pois a lei impõe uma forma.  
+A lei impõe a forma escrita (escritura pública ou instrumento particular). Exemplo: Doação de 
+imóvel que vale mais do que 30 salários-mínimos (escritura pública). Se a doação for de um relógio, 
+será feita por “escrito particular”. 
+ 
+CC, art. 541: “A doação far-se-á por escritura pública ou instrumento particular. ” 
+ 
+Excepcionalmente: Doação Manual 
+É possível haver uma doação verbal, desde que ela preencha 3 requisitos: bem móvel, de pequeno 
+valor e com a entrega imediata. Exemplo: “A” doa um livro a “B” (doação manual). 
+ 
+CC, art. 541, p.ú.: “A doação verbal será válida, se, versando sobre bens móveis e de pequeno 
+valor, se lhe seguir incontinenti a tradição. ” 
+ 
+Enunciado 622, CJF: “Para a análise do que seja bem de pequeno valor, nos termos do que consta 
+do art. 541, parágrafo único, do Código Civil, deve-se levar em conta o patrimônio do doador. ” 
+
+ 
+3 
+www.g7juridico.com.br 
+ 
+Classificação da doação quanto aos elementos acidentais (condição, termo e encargo): 
+– Doação pura ou simples – É aquela que não se submete a nenhuma condição, termo ou 
+cumprimento de um encargo. 
+ 
+– Doação condicional - É aquela que está subordinada ao implemento de uma condição 
+(elemento futuro e incerto). Exemplo: Doação condicionada a um casamento futuro. 
+ 
+– Doação a termo - É aquela que está subordinada a um termo (elemento futuro e certo). 
+Exemplo: Doação prometida para 25/12/25. 
+ 
+– Doação com encargo (doação modal) - É aquela que está subordinada a um encargo 
+(liberalidade + ônus). O encargo deve ser cumprido, sob pena de revogação da doação. 
+Exemplo: “A” doa um veículo a “B” com a finalidade de que “B” leve os filhos de “A” para 
+a escola por 6 meses. Se “B” não cumprir o encargo, a doação pode ser revogada. 
+Quem sofre o sacrifício patrimonial ainda é apenas o doador. Trata-se de contrato 
+bilateral, pios ambas as partes têm obrigações. 
+ 
+Aceitação da doação:  
+• 
+Doação pura: se o doador conceder prazo para a aceitação e o donatário ficar em silêncio, reputar-
+se-á aceita a doação. 
+ 
+• 
+Doação com encargo: se o doador conceder prazo para a aceitação e o donatário ficar em silêncio, 
+não será possível aplicar a presunção de aceitação. 
+ 
+CC, art. 539: “O doador pode fixar prazo ao donatário, para declarar se aceita ou não a liberalidade. Desde 
+que o donatário, ciente do prazo, não faça, dentro dele, a declaração, entender-se-á que aceitou, se a 
+doação não for sujeita a encargo.” 
+ 
+Bloco 2 
+ 
+Se o donatário for absolutamente incapaz (menor de 16 anos): em se tratando de doação pura, será 
+dispensada a aceitação. 
+ 
+
+ 
+4 
+www.g7juridico.com.br 
+CC, art. 543: “Se o donatário for absolutamente incapaz, dispensa-se a aceitação, desde que se trate de 
+doação pura. 
+ 
+O art. 543 do CC apenas dispensa a aceitação se a doação for pura/simples e se tratar de absolutamente 
+incapaz. 
+ 
+Modalidades de doação: 
+1. Doação contemplativa; 
+2. Doação remuneratória; 
+3. Doação conjuntiva; 
+4. Doação realizada a entidade futura; 
+5. Doação sob forma de subvenção periódica; 
+6. Doação em contemplação de casamento futuro; 
+7. Doação com cláusula de reversão. 
+ 
+1. Doação contemplativa: 
+Trata-se da doação cujo objetivo é homenagear ou contemplar merecimento alheio. 
+Exemplo: “A” salvou a vida de “B”, diante disso, recebe uma doação de R$ 100 mil de “B”. 
+ 
+2. Doação remuneratória: 
+Trata-se da doação que expressa gratidão do doador que pretende retribuir um serviço que lhe foi 
+prestado. 
+Exemplo: “A” contratou um professor particular para ajudá-lo a ser aprovado em um concurso. “A” foi 
+aprovado e, diante disso, resolve pagar dez vezes a mais do que o combinado. 
+ 
+3. Doação conjuntiva:  
+✓ É a doação feita a mais de uma pessoa. Exemplo: “A” vai doar R$ 100.000,00 a “B” e “D” 
+conjuntamente.  
+✓ Presume-se que a cada um caberá a mesma fração, se nada for determinado em sentido contrário. 
+✓ Em regra, não há direito de acrescer entre os donatários. Isso, entretanto, pode estar estipulado 
+em contrato. 
+✓ Se os donatários forem cônjuges, caso ocorra o falecimento de um, ao outro caberá a sua cota. 
+Exemplo: doação de 1 milhão de reais ao casal João e Maria. Se Maria morre, os R$ 500 mil dela 
+são acrescidos a João. 
+
+ 
+5 
+www.g7juridico.com.br 
+Trata-se de situação excepcional do direito de acrescer. Neste caso, o legislador afastou qualquer 
+ordem de vocação hereditária prevista em lei (direito de acrescer entre cônjuges) 
+ 
+ 
+CC, art. 551: “Salvo declaração em contrário, a doação em comum a mais de uma pessoa entende-se 
+distribuída entre elas por igual. 
+Parágrafo único. Se os donatários, em tal caso, forem marido e mulher, subsistirá na totalidade a doação 
+para o cônjuge sobrevivo. ” 
+ 
+4. Doação realizada a entidade futura 
+ 
+✓ Trata-se da doação feita à pessoa jurídica que ainda não foi constituída.  
+✓ Doação condicional. 
+✓ Caso a pessoa jurídica não venha a ser constituída em 02 anos, a doação caducará. 
+ 
+É possível fazer uma doação a uma entidade futura, mas essa doação é condicional (pois está condicionada 
+à constituição da pessoa jurídica). 
+Assim sendo, caso a pessoa jurídica não venha a ser constituída em 02 anos, a doação caducará. 
+ 
+CC, art. 554: “A doação a entidade futura caducará se, em dois anos, esta não estiver constituída 
+regularmente. ” 
+ 
+5. Doação sob a forma de subvenção periódica 
+Trata-se do estabelecimento de uma doação de trato sucessivo para o donatário. 
+Exemplo: “A” promete doar a “B” 5 mil mensalmente, durante 5 anos. 
+ 
+CC, art. 545: “A doação em forma de subvenção periódica ao beneficiado extingue-se morrendo o doador, 
+salvo se este outra coisa dispuser, mas não poderá ultrapassar a vida do donatário.” 
+ 
+✓ Se falecer o doador, a doação permanecerá apenas se isso tiver sido estabelecido pelo doador e 
+estiver dentro das forças da herança. 
+
+ 
+6 
+www.g7juridico.com.br 
+✓ Se falecer o doador, extingue-se a obrigação, salvo disposição em contrário. 
+ 
+✓ Se falecer o donatário, não haverá a projeção da doação para o herdeiro do donatário (caráter 
+alimentar e personalíssimo). 
+✓ Se falecer o donatário, extingue-se a obrigação. 
+ 
+6. Doação em contemplação de casamento futuro (doação propter nuptias) 
+ 
+✓ Neste caso, a doação se contrapõe ao casamento por afeto. 
+✓ Doação condicional. 
+✓ Dispensa-se a aceitação do donatário. 
+ 
+CC, art. 546: “A doação feita em contemplação de casamento futuro com certa e determinada pessoa, 
+quer pelos nubentes entre si, quer por terceiro a um deles, a ambos, ou aos filhos que, de futuro, 
+houverem um do outro, não pode ser impugnada por falta de aceitação, e só ficará sem efeito se o 
+casamento não se realizar.” 
+ 
+Bloco 3 
+ 
+7. Doação com cláusula de reversão 
+ 
+Ocorre quando o doador estabelece que o bem doado retorne ao seu patrimônio em caso de falecimento 
+do donatário. 
+✓ O donatário terá propriedade resolúvel. 
+ 
+CC, art. 547: “O doador pode estipular que os bens doados voltem ao seu patrimônio, se sobreviver ao 
+donatário.” 
+ 
+E se o doador falecer antes do donatário?  
+O bem doado irá se incorporar ao patrimônio do donatário de forma definitiva. 
+ 
+ 
+DOAÇÕES VEDADAS 
+ 
+
+ 
+7 
+www.g7juridico.com.br 
+1. Doação inoficiosa 
+2. Doação universal 
+3. Doação do cônjuge adúltero ao seu cúmplice 
+ 
+1. Doação Inoficiosa 
+ 
+É a doação que excede a parte disponível do patrimônio do doador, caso esse apresentem herdeiros 
+necessários. 
+ 
+Exemplo: “A” possui um herdeiro necessário (filho). Diante disso, o filho tem direito à legítima, ou seja, 
+“A” só pode doar a outra pessoa até 50% de seu patrimônio, sob pena de a doação ser inoficiosa. 
+ 
+✓ O excesso nessa doação é considerado nulo. 
+ 
+CC, art. 549: “Nula é também a doação quanto à parte que exceder à de que o doador, no momento da 
+liberalidade, poderia dispor em testamento.” 
+ 
+STJ: “O herdeiro que cede seus direitos hereditários possui legitimidade para pleitear a declaração de 
+nulidade de doação inoficiosa. Isso porque o fato de o herdeiro ter feito a cessão de seus direitos 
+hereditários não lhe retira a qualidade de herdeiro, que é personalíssima.” (REsp 1.361.983 – SC). 
+ 
+✓ Obs.: lembrando que não é possível negociar herança de pessoa viva.  
+ 
+2. Doação Universal 
+ 
+Doação universal é a doação de todos os bens do doador. 
+ 
+✓ É nula a doação universal. 
+✓ O doador não pode se tornar um fardo para o Estado.  
+✓ Além disso, aplica-se a teoria do patrimônio mínimo (mínimo existencial). 
+ 
+CC, art. 548: “É nula a doação de todos os bens sem reserva de parte, ou renda suficiente para a 
+subsistência do doador. ” 
+ 
+
+ 
+8 
+www.g7juridico.com.br 
+A professora explica que, diante do disposto no art. 548 do CC, o doador pode fazer a doação com a reserva 
+de usufruto e, dessa forma, não ser impossibilitado de doar. Assim, ele transmite a nua-propriedade 
+apenas. 
+ 
+3. Doação do cônjuge adúltero ao seu cúmplice 
+ 
+Não é possível doar bens ao amante. Se isso ocorrer, a doação pode ser anulada pelo outro cônjuge ou por 
+seus herdeiros necessários, até dois anos depois de dissolvida a sociedade conjugal. 
+ 
+CC, art. 550: “A doação do cônjuge adúltero ao seu cúmplice pode ser anulada pelo outro cônjuge, ou por 
+seus herdeiros necessários, até dois anos depois de dissolvida a sociedade conjugal. 
+ 
+✓ O art. 550 do CC traz uma causa obstativa do curso do prazo decadencial. 
+ 
+DOAÇÕES COM RESSALVAS 
+ 
+1. Doação ao nascituro 
+2. Doação de ascendente para descendente 
+3. Doação entre cônjuges 
+ 
+1. Doação a nascituro 
+ 
+Nascituro é aquele que foi concebido, mas que ainda não nasceu. 
+É possível a doação ao nascituro. A única ressalva é a aceitação do representante legal. 
+ 
+CC, art. 542: “A doação feita ao nascituro valerá, sendo aceita pelo seu representante legal. ” 
+ 
+Bloco 4 
+ 
+2. Doação de ascendente para descendente 
+Obs.: a professora relembra que, em regra, o pai/mãe não pode vender bem para um filho. Salvo se o pai 
+tiver a autorização dos demais descendentes e do cônjuge. Se o pai vende o bem para o filho sem atender 
+a essas condições, a venda será anulável.  
+ 
+
+ 
+9 
+www.g7juridico.com.br 
+Questão: O ascendente pode doar o bem para o filho? 
+O ascendente pode fazer doação ao descendente, sem necessitar de autorização. Entretanto, quando o 
+ascendente falecer, o bem recebido pelo descendente por doação deve ser apresentado em juízo (art. 
+2002 do CC1), pois representará um adiantamento de legítima. 
+ 
+CC, art. 2.005. São dispensadas da colação as doações que o doador determinar saiam da parte disponível, 
+contanto que não a excedam, computado o seu valor ao tempo da doação. 
+Parágrafo único. Presume-se imputada na parte disponível a liberalidade feita a descendente que, ao 
+tempo do ato, não seria chamado à sucessão na qualidade de herdeiro necessário. 
+ 
+✓ O ascendente pode dar 50% da parte disponível e entregar a um dos filhos, por exemplo. Assim 
+sendo, o ascendente pode fazer constar, no ato de doação, que tal bem está saindo da parte 
+disponível de seu patrimônio, de forma que, ao morrer, o filho não precise levar o bem à colação. 
+✓ O art. 2005  prevalece sobre o art. 544 do CC. 
+✓ Em relação ao parágrafo único, pense no seguinte esquema: avô – filho – neto. Se o avô morre, o 
+neto, embora seja descendente, não é herdeiro necessário. 
+ 
+CC, art. 544: “A doação de ascendentes a descendentes, ou de um cônjuge a outro, importa adiantamento 
+do que lhes cabe por herança. ” 
+ 
+3. Doação entre cônjuges 
+ 
+Um cônjuge pode doar ao outro cônjuge. Entretanto, isso também é considerado um adiantamento de 
+herança. 
+ 
+CC, art. 544: “A doação de ascendentes a descendentes, ou de um cônjuge a outro, importa adiantamento 
+do que lhes cabe por herança.” 
+ 
+Promessa de doação 
+ 
+1 CC, art. 2002: “Os descendentes que concorrerem à sucessão do ascendente comum são obrigados, para 
+igualar as legítimas, a conferir o valor das doações que dele em vida receberam, sob pena de sonegação. 
+Parágrafo único. Para cálculo da legítima, o valor dos bens conferidos será computado na parte 
+indisponível, sem aumentar a disponível.” 
+
+ 
+10 
+www.g7juridico.com.br 
+ 
+A promessa de doação é possível?  
+Há 2 posicionamentos: 
+ 
+1º- Não é possível. Um ato de liberalidade não é compatível com a obrigatoriedade. 
+2º - É possível, pois, na promessa, já há animus donandi. 
+ 
+ 
+REVOGAÇÃO DA DOAÇÃO 
+ 
+Revogação é palavra que remete à resilição unilateral. 
+ 
+ 
+ 
+Bloco 5 
+ 
+Revogação da doação por ingratidão do donatário 
+ 
+Hipóteses: 
+ 
+O art. 557 do CC traz as situações de ingratidão do donatário.  
+ 
+CC, art. 557: “Podem ser revogadas por ingratidão as doações: 
+I - se o donatário atentou contra a vida do doador ou cometeu crime de homicídio doloso contra ele; (não 
+há menção ao homicídio culposo. Obs.: não é necessária a sentença transitada em julgado, segundo a 
+doutrina) 
+II - se cometeu contra ele ofensa física;  
+
+ 
+11 
+www.g7juridico.com.br 
+III - se o injuriou gravemente ou o caluniou; 
+IV - se, podendo ministrá-los, recusou ao doador os alimentos de que este necessitava.” (sendo possível, 
+o donatário não presta alimentos ao doador – Isso deve ser aferido no caso concreto). 
+ 
+CC, art. 558: “Pode ocorrer também a revogação quando o ofendido, nos casos do artigo anterior, for o 
+cônjuge, ascendente, descendente, ainda que adotivo, ou irmão do doador.” 
+ 
+Enunciado 33, CJF: O novo Código Civil estabeleceu um novo sistema para a revogação da doação por 
+ingratidão, pois o rol legal previsto no art. 557 deixou de ser taxativo, admitindo, excepcionalmente, 
+outras hipóteses. 
+ 
+Observações importantes: 
+ 
+• 
+O direito de revogação é potestativo, intransmissível e personalíssimo (cabe ao doador revogar a 
+doação, pois ele pode querer perdoar a ingratidão). 
+• 
+Exceção - Art. 561. No caso de homicídio doloso do doador, a ação caberá aos seus herdeiros, 
+exceto se aquele houver perdoado.  
+Exemplo: se o doador perdoar o donatário após a tentativa de homicídio doloso; ocorrendo o 
+falecimento posteriormente, os herdeiros não poderão reclamar a doação. 
+ 
+• 
+O direito de revogação não admite renúncia prévia (mas admite renúncia posterior). 
+ 
+• 
+Prazo para revogar - Art. 559. A revogação por qualquer desses motivos deverá ser pleiteada 
+dentro de um ano, a contar de quando chegue ao conhecimento do doador o fato que a autorizar, 
+e de ter sido o donatário o seu autor. 
+ 
+Exemplo: João doa um carro de R$ 50 mil a Maria. Posteriormente, Maria vende o carro para 
+Manoel. Depois disso, João e Maria brigam e o donatário lesiona o doador. Neste caso, Manoel 
+não será prejudicado caso João queira revogar a doação, mas Maria deve restituir R$ 25 mil a João. 
+ 
+ 
+• 
+E se o bem tiver sido alienado pelo donatário antes da prática do ato que autoriza a revogação? 
+ 
+
+ 
+12 
+www.g7juridico.com.br 
+CC, art. 563: “A revogação por ingratidão não prejudica os direitos adquiridos por terceiros, nem obriga o 
+donatário a restituir os frutos percebidos antes da citação válida; mas sujeita-o a pagar os posteriores, e, 
+quando não possa restituir em espécie as coisas doadas, a indenizá-la pelo meio termo do seu valor.” 
+ 
+Atenção - Hipóteses em que não caberá a revogação: 
+ 
+CC, art. 564: “Não se revogam por ingratidão: 
+I - as doações puramente remuneratórias; 
+II - as oneradas com encargo já cumprido; 
+ 
+ 
+III - as que se fizerem em cumprimento de obrigação natural; 
+IV - as feitas para determinado casamento. 
+ 
+Observações sobre o art. 564 do CC: 
+1ª) Nas doações remuneratórias, o doador expressa a sua gratidão e remunera o donatário (que prestou 
+um serviço) com um valor maior do que o combinado. 
+Exemplo: “A” contratou “B” para ministrar aulas como forma de ser aprovado em um concurso. “A” é 
+aprovado e paga a “B” um valor 10 vezes maior do que o combinado. Trata-se de exemplo de doação 
+remuneratória. Neste caso, ainda que “B” pratique um ato de ingratidão contra “A”, a doação não poderá 
+ser revogada.  
+ 
+2ª) Doação com encargo é aquela que estabelece um ônus ao donatário. 
+Exemplo: “A” dá a “B” um carro, mas estabelece que, para tal, o donatário deverá levar o filho de “A” à 
+escola por 6 meses. Se “B” cumpre esse encargo, “A” não pode revogar a doação, ainda que “B” pratique 
+ato de ingratidão. 
+ 
+3ª) Exemplo de obrigação natural: dívida prescrita. 
+Imagine que “A” deve para “B”, a dívida prescreve, mas, posteriormente, “A” faz uma doação a “B” 
+representando o cumprimento da obrigação natural. Neste caso, se o donatário praticar um ato de 
+ingratidão contra o doador, a doação não poderá ser revogada. 
+ 
+4ª) Se o doador fizer doação para determinado casamento, não caberá a revogação da doação por 
+ingratidão. 
+ 
+Revogação da doação por descumprimento de encargo: 
+
+ 
+13 
+www.g7juridico.com.br 
+ 
+ 
+ 
+Se o donatário não cumpre o encargo, a revogação pode ser revogada.  
+ 
+CC, art. 553: “O donatário é obrigado a cumprir os encargos da doação, caso forem a benefício do doador, 
+de terceiro, ou do interesse geral. 
+Parágrafo único. Se desta última espécie for o encargo, o Ministério Público poderá exigir sua execução, 
+depois da morte do doador, se este não tiver feito.” 
+ 
+✓ Se o encargo for em benefício do interesse geral, o Ministério Público poderá exigir sua execução 
+depois da morte do doador. 
+ 
+CC, art. 562: “A doação onerosa pode ser revogada por inexecução do encargo, se o donatário incorrer em 
+mora. Não havendo prazo para o cumprimento, o doador poderá notificar judicialmente o donatário, 
+assinando-lhe prazo razoável para que cumpra a obrigação assumida.” 
+ 
+ 
+ 
+ 

@@ -1,0 +1,1522 @@
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+DIREITO EMPRESARIAL  
+ALEXANDRE GIALLUCA 
+AULA 5 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+ 
+Tema: Propriedade Industrial (continuação)  
+ 
+ 
+Sumário 
+ 
+ 
+3.7. Concessão da Patente e seu Prazo de vigência (art. 40 da Lei) 
+3.8 Prazo da patente 
+3.9. Patente mailbox 
+3.9. Cessão / Licenciamento  
+ 3.9.1 - Cessão da patente 
+3.9.2 Licenciamento  
+3.9.3 Licenciamento da patente 
+3.10.  Da proteção conferida pela patente  
+3.11. Formas de extinção da patente  
+3.12 – Nulidade de patente:  
+3.12.1 – processo administrativo 
+3.12.2 -  ação de nulidade 
+4. Registro 
+4.1. Conceito  
+4.2. Bens registráveis 
+4.3. Prazo de vigência  
+4.4. Titularidade e os direitos do titular 
+4.5 Formas de extinção do registro 
+5) Marca 
+5.1 Classificação das Marcas  
+5.1.1. Espécies de Marca, quanto à sua natureza 
+5.1.2 Espécies de Marca, quanto à sua apresentação 
+5.2.Princípios da Marca 
+
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+5.3 Requisitos da Marca 
+5.4 - Marcas evocativas e o STJ 
+ 
+Bloco 1 
+ 
+3.7. Concessão da Patente e seu Prazo de vigência (art. 40 da Lei) 
+ 
+Art. 38. A patente será concedida depois de deferido o pedido, e comprovado o pagamento 
+da retribuição correspondente, expedindo-se a respectiva carta-patente. 
+§ 1º O pagamento da retribuição e respectiva comprovação deverão ser efetuados no prazo 
+de 60 (sessenta) dias contados do deferimento. 
+§ 2º A retribuição prevista neste artigo poderá ainda ser paga e comprovada dentro de 30 
+(trinta) dias após o prazo previsto no parágrafo anterior, independentemente de notificação, 
+mediante pagamento de retribuição específica, sob pena de arquivamento definitivo do 
+pedido. 
+ 
+ 
+O art. 38, prevê que a patente será concedida depois de deferido o PEDIDO e comprovado o PAGAMENTO da contribuição 
+correspondente.  
+ 
+Desse modo, teremos o seguinte procedimento:  
+ 
+1. Depósito: Pedido inicial do interessado contendo todas as informações necessárias ao INPI;  
+2.  Deferimento do INPI;  
+3. Pagamento da contribuição correspondente dentro do prazo de 60 dias a contar do requerimento.  
+4. INPI emite a Carta Patente.  
+ 
+Modelo de Carta Patente:  
+ 
+
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+ 
+ 
+PRAZO DA PATENTE:  
+ 
+ INVENÇÃO: terá prazo de 20 anos a contar da data do depósito;  
+ MODELO DE UTILIDADE:  terá prazo de 15 anos a contar da data do depósito; 
+ 
+ATENÇÃO: OS DOIS PRAZOS ACIMA SÃO PRAZOS IMPRORROGÁVEIS.  
+ 
+ 
+Art. 40. A patente de invenção vigorará pelo prazo de 20 (vinte) anos e a de modelo de 
+utilidade pelo prazo 15 (quinze) anos contados da data de depósito. 
+Parágrafo único. O prazo de vigência não será inferior a 10 (dez) anos para a patente de 
+invenção e a 7 (sete) anos para a patente de modelo de utilidade, a contar da data de 
+concessão, ressalvada a hipótese de o INPI estar impedido de proceder ao exame de mérito 
+do pedido, por pendência judicial comprovada ou por motivo de força maior.        (Vide 
+ADIN 5529)    (Revogado pela Lei nº 14.195, de 2021) 
+ 
+Como vimos,  o prazo de vigência da patente é improrrogável, isso significa que ultrapassado o prazo a patente cairá em 
+domínio público.  
+ 
+ 
+
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+MP/PA – 2023 – Promotor de Justiça Substituto - Assinale a opção correta de acordo com a Lei n.º 9.279/1996. 
+  
+a) Uma pessoa ou empresa somente pode requerer patente em nome próprio.  
+b) Os métodos matemáticos se enquadram como modelos de utilidade. 
+c) A vigência máxima da patente de invenção é de quinze anos, a contar da data da publicação do trabalho inventivo. 
+d) A invenção é nova quando compreendida no estado da técnica. 
+e) A ação destinada a reparar dano a direito de propriedade industrial se sujeita ao prazo prescricional de cinco anos. 
+ 
+CASO PRÁTICO: Imagine que, se tenha feito o depósito e se tenha obtido a emissão da carta patente. O prazo de duração 
+da patente de invenção é de 20 anos a contar da data do depósito. Suponha que, da data do depósito até a emissão da 
+carta patente,  já tenha transcorrido o prazo de 15 anos, faltando, portanto, apenas 5 anos de duração da patente. O art. 
+40, §único (revogado) trazia a previsão de um tempo mínimo de duração, que era de 10 anos para patente de invenção e 
+de 7 anos para a patente de modelo de invenção, a contar da data de concessão da carta patente. Desse modo, no 
+exemplo se teria mais 10 anos para se desfrutar da patente e não somente os 5 anos.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Apesar do §único ter sido revogado, ele é importante na compressão da chamada “patente mailbox”.   
+ 
+3.8. Patente mailbox 
+ 
+Patentes Mailbox é um instituto compreendido pelas disposições transitórias da lei 9279 de 1996 (a lei de propriedade 
+industrial, LPI). 
+ 
+Mais precisamente, Mailbox tem a ver com a transição entre a lei 9279 de 1996 e a lei 5772 de 1971 no que tange às 
+objeções legais da lei anterior para as referidas indústrias: química, farmacêutica e agricultura.  
+ 
+Note-se que, no o artigo 9º as alíneas “b” e “c”1 da antiga lei de propriedade industrial (lei 5772 de 1971) proibiam a 
+concessão de patentes brasileiras para os referidos gêneros: 
+ 
+1 Art. 9° Não são privilegiáveis: 
+ 
+Depósito 
+Concessão 
+ 
+Carta Patente  
+15 anos 
+Duração: 20 
+anos  
+5 anos + 5 anos = 10 
+anos  
+
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+ 
+ 
+Em 1996, por conta assinatura do tratado TRIPS (01/01/1995) imposto pelo Organização Mundial do Comércio ao Brasil, 
+nosso país teve de incluir em nossa legislação de propriedade industrial a possibilidade de patenteamento dos referidos 
+gêneros outrora excluídos deste privilégio. Foi aí que o Brasil, editou a lei 9276/1996. Ressalta-se que,  as duas alíneas 
+desse artigo não encontram mais respaldo na lei de propriedade industrial atual. 
+ 
+Ocorre que, a Lei 9279/1996 teve um período de vacatio legis, somente entrando em vigência em 15/05/1997. Do dia 
+01/01/1995 a 14/05/1997 como tratar dos pedidos de patente nesse período? Tais pedidos ficarão em uma “caixa de 
+correio” (mailbox), ou seja, não podem ser apreciados e teriam que ficar aguardando para serem analisados, partir de 
+15/05/1997, já sob a égide da lei 9279/1996. Veja:  
+ 
+Art. 229.  Aos pedidos em andamento serão aplicadas as disposições desta Lei, exceto quanto 
+à patenteabilidade dos pedidos depositados até 31 de dezembro de 1994, cujo objeto de 
+proteção sejam substâncias, matérias ou produtos obtidos por meios ou processos químicos 
+ou substâncias, matérias, misturas ou produtos alimentícios, químico-farmacêuticos e 
+medicamentos de qualquer espécie, bem como os respectivos processos de obtenção ou 
+modificação e cujos depositantes não tenham exercido a faculdade prevista nos arts. 230 e 
+231 desta Lei, os quais serão considerados indeferidos, para todos os efeitos, devendo o INPI 
+publicar a comunicação dos aludidos indeferimentos.       (Redação dada pela Lei nº 
+10.196, de 2001) 
+  
+Parágrafo único.  Aos pedidos relativos a produtos farmacêuticos e produtos químicos para a 
+agricultura, que tenham sido depositados entre 1o de janeiro de 1995 e 14 de maio de 1997, 
+aplicam-se os critérios de patenteabilidade desta Lei, na data efetiva do depósito do pedido 
+no Brasil ou da prioridade, se houver, assegurando-se a proteção a partir da data da concessão 
+da patente, pelo prazo remanescente a contar do dia do depósito no Brasil, limitado ao prazo 
+previsto no caput do art. 40.        (Incluído pela Lei nº 10.196, de 2001) 
+ 
+ 
+b) as substâncias, matérias ou produtos obtidos por meios ou processos químicos, ressalvando-se, porém, a privilegiabilidade dos 
+respectivos processos de obtenção ou modificação; 
+ 
+c) as substâncias, matérias, misturas ou produtos alimentícios, químico-farmacêuticos e medicamentos, de qualquer espécie, bem 
+como os respectivos processos de obtenção ou modificação; 
+ 
+
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+ 
+Explicando o §único: Imagine que, foi feito um pedido de depósito no dia 10/01/1995. E, se concedeu a patente em 
+10/01/2007. O art. 40, caput,  prevê que o prazo da patente será de 20 anos a contar da data do depósito, portanto expira 
+em 10/01/2015. Portanto, da concessão se teriam mais 8 anos para se desfrutar da patente. A Indústria Farmacêutica se 
+volta contra essa disposição e passa a pugnar pela aplicação do art. 40, §único, requerendo o prazo de 10 anos. O STJ 
+decide sobre o tema (veja mais a abaixo) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+O professor explica que:  
+ 
+Os pedidos relativos a produtos farmacêuticos e produtos químicos para agricultura, que foram depositados no período 
+compreendido entre 1º de janeiro de 1995 e 14 de maio de 1997, tornaram-se conhecidos como mailbox ou “caixa de 
+correio”, em uma tradução literal, já que deveriam aguardar a entrada em vigor da LPI para, só então, serem analisados 
+segundo suas disposições.  
+ 
+Obs.: A intenção da norma foi evitar que tais pedidos fossem analisados conforme as regras da lei anterior, o chamado 
+Código da Propriedade Industrial – CPI (Lei nº 5772/71). Isto porque o art. 9º, “c” do CPI proibia o patenteamento de 
+produtos químicos farmacêuticos. 
+ 
+Depósito 
+Concessão 
+ 
+Carta Patente  
+10/01/1995 
+10/01/2007 
+10/01/2015 
+20 anos 
+10 anos 
+8 anos 
+SINTETIZANDO:  
+ 
+• 
+Em 1º de janeiro de 1995, foi internalizado o Acordo sobre Aspectos dos Direitos de Propriedade Intelectual 
+Relacionados ao Comércio (TRIPS), mediante o Decreto nº 1.355, de 30 de dezembro de 1994; 
+• 
+Em 15 de maio de 1997, entraram em vigor os dispositivos da Lei nº 9.279/96 referentes ao exame de patentes. 
+• 
+Art. 229 visou proteger os pedidos de patente depositados entre 1º de janeiro de 1995 e 14 de maio de 1997   
+
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+Decisão do STJ sobre o tema:  
+ 
+T3 - TERCEIRA TURMA - Data do Julgamento: 17/04/2018. Data da Publicação/Fonte. DJe 20/04/2018 
+RECURSO ESPECIAL. PROPRIEDADE INTELECTUAL. MEDICAMENTOS. PATENTE MAILBOX. SISTEMA TRANSITÓRIO. 
+ACORDO TRIPS. PRAZO DE VIGÊNCIA. REGRA ESPECÍFICA. 20 ANOS CONTADOS DA DATA DO DEPÓSITO. INPI. DESRESPEITO 
+AO PRAZO LEGAL DE ANÁLISE. CONSEQUÊNCIAS JURÍDICAS. AUSÊNCIA DE PREVISÃO LEGAL. IMPOSIÇÃO DOS ÔNUS 
+DECORRENTES DA DEMORA À SOCIEDADE. AUSÊNCIA DE RAZOABILIDADE. VIOLAÇÃO DA BOA-FÉ E DA SEGURANÇA 
+JURÍDICA. NÃO OCORRÊNCIA. INTERPRETAÇÃO PASSÍVEL DE GERAR TRATAMENTO DISCRIMINATÓRIO A SETORES 
+TECNOLÓGICOS ESPECÍFICOS. TRATADO INTERNACIONAL E LEI INTERNA. PARIDADE HIERÁRQUICA. PRECEDENTE DO STF. 
+1- Ação ajuizada em 12/9/2013. Recurso especial interposto em 22/1/2016 e concluso ao Gabinete em 7/11/2017. 2- O 
+propósito recursal é definir se o prazo de vigência da patente mailbox concedida ao recorrente (PI9507594-1) é de 20 
+anos contados da data do depósito ou de 10 anos contados de sua concessão. 3- O sistema denominado mailbox consistiu 
+em mecanismo transitório adotado para salvaguarda de pedidos de patentes relacionadas a produtos farmacêuticos e 
+produtos agroquímicos, cuja tutela jurídica resultou da internalização no País, em 1/1/1995, do Acordo TRIPS (Acordo 
+sobre Aspectos dos Direitos de Propriedade Intelectual Relacionados ao Comércio).  4- Tratando-se de patentes 
+excepcionalmente requeridas pelo sistema mailbox, a Lei de Propriedade Industrial, em suas disposições finais e 
+transitórias, estabeleceu regra expressa assegurando proteção, a partir da data da respectiva concessão, limitada ao prazo 
+remanescente previsto no caput do seu art. 40 (20 anos contados do dia do depósito), circunstância que afasta, como 
+corolário, a possibilidade de incidência do prazo excepcional do respectivo parágrafo único (10 anos a partir da 
+concessão). 5- A norma que prescreve que o prazo de vigência de patente de invenção não deve ser inferior a 10 anos da 
+data de sua concessão está inserida em capítulo da LPI que versa sobre regras gerais, aplicáveis ao sistema ordinário de 
+concessão de patentes, de modo que, à míngua de remição legal específica, não irradia efeitos sobre matéria a qual foi 
+conferido tratamento especial pela mesma lei.  6- A LPI não prescreve quaisquer consequências para a eventualidade de 
+a análise dos pedidos de patente mailbox extrapolar o prazo nela fixado. 7- Tratando-se de medicamentos, adiar a entrada 
+em domínio público das invenções significa retardar o acesso ao mercado de genéricos, causando, como consequência, o 
+prolongamento de preços mais altos, o que contribui para a oneração das políticas públicas de saúde e dificulta o acesso 
+da população a tratamentos imprescindíveis. 8- Inexistência, na espécie, de violação à proteção da boa-fé e da segurança 
+jurídica. A um, porque a concessão da proteção patentária por período de tempo em evidente descompasso com o texto 
+expresso da LPI, facilmente observável no particular, não pode ser considerada fonte de criação de expectativa legítima 
+em seus titulares.  A dois, porque a questão jurídica posta a desate extrapola a mera relação existente entre a autarquia 
+e a empresa recorrente, sendo certo que os efeitos do ato administrativo irradiam-se por todo o tecido social, não se 
+afigurando razoável impor pesados encargos à coletividade em benefício exclusivo dos interesses econômicos da empresa 
+recorrente. 9- Cuidando-se de eventual conflito envolvendo tratado internacional e lei interna, o Supremo Tribunal 
+Federal assentou que vigora no Brasil um sistema que lhes atribui paridade hierárquica, daí resultando que eventuais 
+dicotomias devem ser solucionadas pelo critério da especialidade ou pelo critério cronológico. 10- O autor do invento 
+
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+possui tutela legal que lhe garante impedir o uso, por terceiros, do produto ou processo referente ao requerimento 
+depositado, além de indenização por exploração indevida de seu objeto, a partir da data da publicação do pedido (e não 
+apenas a partir do momento em que a patente é concedida).  Dessa forma, apesar da expedição tardia da carta-patente 
+pelo INPI, a invenção do recorrente não esteve, em absoluto, desprovida de amparo jurídico durante esse lapso temporal. 
+11- Recurso especial não provido. 
+ 
+Em suma: O STJ não acolheu o pedido da Indústria Farmacêutica, de aplicação o §único, do art. 40, como esta pleiteava. 
+Sendo assim, o prazo será de 20 anos a contar da data do depósito. Não se ampliou o prazo como a Indústria Farmacêutica 
+queria. O fundamento foi o de que, essa ampliação  prejudicaria toda a população que aguardava o medicamento 
+genérico. Isso porque, somente é possível fazer o remédio genérico, após a “patente cair” e termos o domínio público. 
+Com a ampliação do prazo, isso demoraria mais para ocorrer. E, como a finalidade da patente é atender interesse social 
+e o desenvolvimento tecnológico e econômico, ampliar o prazo e obstacularizar o medicamento genérico seria tentar 
+contra a propria finalidade da patente de assegurar o interesse social e o desenvolvimento tecnológico e econômico.  
+ 
+Essa questão chega ao STF, na Adi 5529, que declara a inconstitucionalidade do §único do art. 40. Veja:  
+ 
+ADIN 5529 Decisão: O Tribunal, por maioria, modulou os efeitos da decisão de declaração de inconstitucionalidade do 
+parágrafo único do art. 40 da LPI, conferindo-se a ela efeitos ex nunc, a partir da publicação da ata deste julgamento, 
+de forma a se manter as extensões de prazo concedidas com base no preceito legal, mantendo, assim, a validade das 
+patentes já concedidas e ainda vigentes em decorrência do aludido preceito, ficando ressalvadas da modulação (i) as 
+ações judiciais propostas até o dia 7 de abril de 2021, inclusive (data da concessão parcial da medida cautelar no 
+presente processo) e (ii) as patentes que tenham sido concedidas com extensão de prazo relacionadas a produtos e 
+processos farmacêuticos e a equipamentos e/ou materiais de uso em saúde, operando-se, em ambas as situações, o 
+efeito ex tunc, o que resultará na perda das extensões de prazo concedidas com base no 
+parágrafo único do art. 40 da LPI, respeitado o prazo de vigência da patente estabelecido no caput do art. 40 da Lei 
+9.279/1996 e resguardados eventuais efeitos concretos já produzidos em decorrência da extensão de prazo das 
+referidas patentes. Tudo nos termos do voto do Relator, vencidos os Ministros Edson Fachin, Rosa Weber e Marco 
+Aurélio. Os Ministros Roberto Barroso e Luiz Fux (Presidente) modulavam os efeitos da decisão em maior extensão. 
+Plenário, 12.05.2021 (Sessão realizada por videoconferência - Resolução 672/2020/STF). 
+ 
+No dia 12 de maio de 2021, oito dos 11 ministros concordaram que a regra é considerada inconstitucional, a partir da 
+publicação da decisão da Suprema Corte, com algumas exceções. Em resumo, decidiram que: 
+ 
+(i) Todas as patentes farmacêuticas e de dispositivos médicos concedidas a partir de 8 de abril de 2021 passam a ostentar 
+período de vigência de 20 anos, no caso de invenção, e de 15 anos, no de modelo de utilidade, contatos do depósito; 
+
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+ 
+(ii) Nos casos de as ações judiciais propostas até o dia 7 de abril de 2021, que eventualmente tenham como objeto a 
+constitucionalidade do parágrafo único do art. 40 da LPI, a norma será considerada inconstitucional; 
+ 
+(iii) As patentes farmacêuticas e de dispositivos médicos que, no dia da publicação da decisão do Supremo Tribunal 
+Federal, só estejam válidas devido à aplicação do parágrafo único, terão suas datas reduzidas de acordo com a regra de 
+20 anos, no caso de invenção, e de 15 anos, no de modelo de utilidade, contatos do depósito. 
+ 
+iv) Outras patentes concedidas com a aplicação do parágrafo único, que não sejam patentes farmacêuticas nem de 
+dispositivos médicos, permanecem com o prazo estendido decorrente do parágrafo único do art. 40 da LPI; e, 
+ 
+(v) Tendo em vista que a publicação da ata de julgamento ocorreu em 13.05.2021, o INPI, ao conceder uma patente, não 
+mais poderá fazê-lo com a extensão prevista no parágrafo único do art. 40 da LPI, de modo que o privilégio durará pelos 
+prazos de 20 anos, no caso de invenção, e de 15 anos, no de modelo de utilidade, contatos do depósito. 
+ 
+Prazo de vigência de patentes mailbox é de 20 anos contados da data do depósito do pedido pelo interessado. 
+ 
+A Segunda Seção do Superior Tribunal de Justiça (STJ) definiu, no rito dos recursos repetitivos, que o prazo de vigência e 
+o marco inicial previstos no parágrafo único do artigo 40 da Lei de Propriedade Industrial (LPI) não são aplicáveis às 
+patentes depositadas na forma estipulada pelo artigo 229, parágrafo único, dessa mesma lei – as chamadas 
+patentes mailbox (Tema 1.065). 
+ 
+Com a decisão, o prazo que passa a valer para esse tipo é de 20 anos, contados da data do pedido pelo interessado – 
+posição também adotada pelo Tribunal Regional Federal da 2ª Região (TRF2) no julgamento do Incidente de Resolução de 
+Demandas Repetitivas (IRDR) que deu origem ao repetitivo. 
+ 
+No recurso escolhido como representativo da controvérsia, ao requerer a unificação da jurisprudência sobre o tema, uma 
+empresa alegou que o Instituto Nacional da Propriedade Industrial (INPI), após mais de 16 anos outorgando a proteção 
+pelo prazo de dez anos a partir da data de concessão, ajuizou mais de 40 ações buscando a nulidade total ou, 
+subsidiariamente, a redução da validade de 240 patentes, dos mais diversos titulares, para o prazo previsto no artigo 
+40, caput, da LPI. 
+ 
+A tese vencedora no julgamento do repetitivo foi apresentada pela ministra Nancy Andrighi. A ministra destacou, ao 
+analisar a Ação Direta de Inconstitucionalidade (ADI) 5.529,que o Supremo Tribunal Federal (STF) declarou 
+
+ 
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+inconstitucional a norma do parágrafo único do artigo 40 da LPI – dispositivo que serviu de fundamento para a concessão 
+das patentes mailbox objeto das ações de nulidade que deram causa à instauração do IRDR pelo TRF2. 
+ 
+Nancy Andrighi explicou que, diante disso, surgiram duas situações. A primeira se refere a todas as patentes concedidas 
+com extensão de prazo (artigo 40, parágrafo único, da LPI), relacionadas a produtos ou processos farmacêuticos, bem 
+como a equipamentos ou materiais de uso em saúde, em que foi aplicado efeito ex tunc (retroativo) – o que resultou, 
+conforme expressamente decidido pelo STF, justamente na perda dessas extensões. 
+ 
+"Para essas patentes – sejam elas ordinárias, sejam mailbox –, deve ser respeitado o prazo de 
+vigência estabelecido no caput do artigo 40 da LPI (20 anos contados da data do depósito), sem 
+exceção", declarou. 
+ 
+No segundo caso, inserem-se as que foram concedidas a outros tipos de produtos ou processos, situação em que houve 
+a modulação de efeitos pelo STF, de maneira que, "sob o prisma estrito da constitucionalidade", não foram invalidadas as 
+extensões de prazo concedidas com base no parágrafo único do artigo 40 da LPI. Para essas, a relatora seguiu os 
+precedentes já firmados pela Terceira Turma nos Recursos Especiais 1.721.711 e 1.840.910 e no Agravo em Recurso 
+Especial 1.457.351. 
+ 
+Nesses julgados, o colegiado definiu, por unanimidade, que o referido dispositivo – o qual garantiria que as patentes 
+vigorassem por dez anos a contar da data da respectiva concessão pelo INPI – não poderia incidir nas patentes mailbox. 
+ 
+A magistrada salientou, ainda, que o privilégio garantido no caput do artigo 40 da LPI, segundo a regra do parágrafo único 
+do mesmo dispositivo (revogada pela Lei 14.195/21), não pode – excetuadas as hipóteses em que o INPI estiver impedido 
+de proceder ao exame do pedido por pendência judicial ou força maior – ser inferior a dez anos (invenção) e sete anos 
+(modelos de utilidade) desde a respectiva concessão. 
+ 
+"Tratando-se de patentes excepcionalmente depositadas pelo sistema mailbox, a LPI, em suas 
+disposições finais e transitórias (artigo 229, parágrafo único), estabeleceu regra expressa 
+assegurando proteção limitada unicamente ao lapso de 20 anos (ou 15, para modelos de 
+utilidade) contados do dia do depósito (conforme estipulado pelo citado artigo 40, caput)", 
+afirmou. 
+ 
+Outro ponto destacado pela relatora é o interesse social envolvido em tais questões. Por isso, lembrou, qualquer tentativa 
+de extensão do prazo de vigência – e, consequentemente, de sua entrada em domínio público – deve ser apreciada com 
+cautela adicional, pois necessariamente importa prejuízo para a sociedade. 
+
+ 
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+ 
+"A questão jurídica posta a desate extrapola, como antes assinalado, a mera relação existente 
+entre o INPI e os titulares dos direitos questionados, sendo certo que os efeitos do ato 
+administrativo de concessão das patentes se irradiam por todo o tecido social, afetando 
+diretamente o público consumidor e impondo restrições à esfera concorrencial, além de 
+contribuir para encarecer a execução de políticas públicas", disse a ministra. 
+ 
+Para Nancy Andrighi, sopesados os interesses em conflito, não seria razoável "impor pesados encargos à coletividade em 
+benefício exclusivo dos interesses econômicos dos titulares de direitos patentários, sendo certo que eventual prejuízo 
+causado pela demora do INPI não autoriza que tal ônus seja transferido à sociedade". 
+ 
+Fonte: REsp 1.869.959. 
+ 
+ 
+ 
+Em suma: Todos os prazos, seja de “patente de invenção” ou “patente de modelo de utilidade” terão o mesmo prazo de 
+duração, aplicando-se o caput do art. 40:  
+ 
+ INVENÇÃO: terá prazo de 20 anos a contar da data do depósito;  
+ MODELO DE UTILIDADE:  terá prazo de 15 anos a contar da data do depósito; 
+ 
+BLOCO 2 
+ 
+3.9. Cessão / Licenciamento  
+ 
+ 3.9.1 - Cessão da patente: 
+ 
+
+ 
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+A patente possui a natureza jurídica de um bem móvel imaterial. Isso significa que essa patente pode ser “negociada”, 
+“vendida”, ou seja, ser objeto de cessão. 
+ 
+O titular de uma patente pode ceder a sua propriedade para outra pessoa. É como se ele “vendesse” a patente para um 
+terceiro. Isso está previsto no art. 58 da Lei nº 9.276/98: 
+ 
+Art. 58. O pedido de patente ou a patente, ambos de conteúdo indivisível poderão ser cedidos, 
+total ou parcialmente. 
+ 
+Essa cessão será averbada no INPI (art. 59 da LPI). 
+ 
+3.9.2 Licenciamento  
+ 
+ Licenciamento da patente:  
+ 
+Uma outra forma de negociação da patente consiste no licenciamento. 
+ 
+A principal diferença para a cessão, é que no licenciamento o titular não cede a propriedade da patente.  
+ 
+No licenciamento, é como se o titular “alugasse” a patente, para que uma outra pessoa a explore.  
+ 
+ 
+Licença voluntária: 
+ 
+Ocorre quando, o titular celebra um contrato permitindo que uma outra pessoa (chamada de “licenciado”) explore a 
+patente. Como contraprestação, esse licenciado pagará ao titular uma contraprestação chamada de royalty. 
+ 
+LICENÇA
+VOLUNTÁRIA
+COMPULSÓRIA
+
+ 
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+Art. 61. O titular de patente ou o depositante poderá celebrar contrato de licença para 
+exploração. 
+Parágrafo único. O licenciado poderá ser investido pelo titular de todos os poderes para agir 
+em defesa da patente. 
+ 
+O contrato de licença deverá ser averbado no INPI para que produza efeitos em relação a terceiros (art. 62). 
+ 
+Licença compulsória:  
+ 
+Art. 68. O titular ficará sujeito a ter a patente licenciada compulsoriamente se exercer os 
+direitos dela decorrentes de forma abusiva, ou por meio dela praticar abuso de poder 
+econômico, comprovado nos termos da lei, por decisão administrativa ou judicial. 
+ § 1º Ensejam, igualmente, licença compulsória: 
+I - a não exploração do objeto da patente no território brasileiro por falta de fabricação ou 
+fabricação incompleta do produto, ou, ainda, a falta de uso integral do processo patenteado, 
+ressalvados os casos de inviabilidade econômica, quando será admitida a importação; ou 
+II - a comercialização que não satisfizer às necessidades do mercado 
+   § 2º A licença só poderá ser requerida por pessoa com legítimo interesse e que tenha 
+capacidade técnica e econômica para realizar a exploração eficiente do objeto da patente, que 
+deverá destinar-se, predominantemente, ao mercado interno, extinguindo-se nesse caso a 
+excepcionalidade prevista no inciso I do parágrafo anterior. 
+ § 3º No caso de a licença compulsória ser concedida em razão de abuso de poder econômico, 
+ao licenciado, que propõe fabricação local, será garantido um prazo, limitado ao estabelecido 
+no art. 74, para proceder à importação do objeto da licença, desde que tenha sido colocado 
+no mercado diretamente pelo titular ou com o seu consentimento. 
+§ 4º No caso de importação para exploração de patente e no caso da importação prevista no 
+parágrafo anterior, será igualmente admitida a importação por terceiros de produto fabricado 
+de acordo com patente de processo ou de produto, desde que tenha sido colocado no mercado 
+diretamente pelo titular ou com o seu consentimento. 
+ § 5º A licença compulsória de que trata o § 1º somente será requerida após decorridos 3 (três) 
+anos da concessão da patente. 
+ 
+A licença compulsória será determinada nas hipóteses de:  
+ 
+✓ Exercício de forma abusiva;  
+
+ 
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+✓ Por meio da patente se pratica abuso de poder econômico; 
+✓ Não exploração do objeto da patente por falta de fabricação ou por fabricação incompleta; 
+✓ A comercialização não satisfaz às necessidades do mercado.  
+ 
+OBSERVAÇÃO: O titular da patente receberá um percentual pelo licenciamento compulsório, de modo a não ficar no 
+prejuízo. .  
+ 
+TJ/DFT – 2023 – Juiz de Direito Substituto – CESPE/CEBRASPE -  A patente viabiliza a exploração do invento, com 
+exclusividade e por tempo determinado, pelo titular. Não obstante, há hipóteses em que o titular da patente é obrigado 
+a deixar que outras pessoas explorem o bem patenteado. Nesse sentido, o chamado licenciamento compulsório é cabível 
+em caso de: I exercício abusivo dos direitos da patente. II abuso do poder econômico pelo titular da patente. III não 
+exploração do objeto da patente. IV comercialização que não satisfaça às necessidades do mercado. 
+ 
+Assinale a opção correta 
+a) Apenas os itens I, II e III estão certos.  
+b) Apenas os itens I, II e IV estão certos. 
+c) Apenas os itens I, III e IV estão certos.  
+d) Apenas os itens II, III e IV estão certos. 
+e) Todos os itens estão certos. 
+ 
+PGE/SE – 2023 – Procurador do Estado - CESPE/CEBRASPE - Com base na Lei n.º 9.279/1996, que versa sobre direitos e 
+obrigações relativos à propriedade industrial, julgue os itens a seguir. 
+ 
+I Ao titular da marca é assegurado o direito de impedir que comerciantes ou distribuidores utilizem sinais distintivos que 
+lhes são próprios, juntamente com a marca do produto, para a sua promoção e comercialização. 
+ 
+II O Instituto Nacional da Propriedade Industrial (INPI) possui legitimidade ativa para promover ação judicial de nulidade 
+de patente de invenção. 
+ 
+III Havendo viabilidade econômica na fabricação do produto patenteado, a sua não exploração no território brasileiro por 
+falta de fabricação é situação legal a ensejar licença compulsória → CORRETO 
+ 
+Assinale a opção correta. 
+ 
+a) Apenas o item II está certo.  
+GABARITO: E 
+
+ 
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+b) Apenas o item III está certo.   
+c) Apenas os itens I e II estão certos. 
+d) Apenas os itens II e III estão certos. 
+e) Todos os itens estão certos. 
+ 
+Outra espécie de licenciamento compulsório é o previsto no art. 71, que trata de hipóteses de: 
+ 
+✓ Emergência nacional ou internacional; 
+✓ Interesse público declarado em lei ou em ato do Poder Executivo Federal;  
+✓ Reconhecimento de estado de calamidade de âmbito nacional pelo CN. 
+ 
+Art. 71. Nos casos de emergência nacional ou internacional ou de interesse público declarados 
+em lei ou em ato do Poder Executivo federal, ou de reconhecimento de estado de calamidade 
+pública de âmbito nacional pelo Congresso Nacional, poderá ser concedida licença 
+compulsória, de ofício, temporária e não exclusiva, para a exploração da patente ou do pedido 
+de patente, sem prejuízo dos direitos do respectivo titular, desde que seu titular ou seu 
+licenciado não atenda a essa necessidade.   (Redação dada pela Lei nº 14.200, de 2021) 
+§ 1º O ato de concessão da licença estabelecerá seu prazo de vigência e a possibilidade de 
+prorrogação.   (Renumerado do parágrafo único pela Lei nº 14.200, de 2021) 
+Esse licenciamento compulsório: 
+ 
+✓ Pode ser de ofício;  
+✓ Será temporário;  
+✓ Não exclusivo;  
+✓ Sem prejuízo para o seu titular, ou seja, terá direitos de recebimento.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+SINTETIZANDO:  
+ 
+a) interesse público, emergência nacional ou calamidade pública 
+b) Temporária  
+c) Sem exclusividade 
+d) Remuneração paga ao titular 
+
+ 
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+ 
+EXEMPLO:  
+ 
+O Decreto 6018/2007, permitiu o licenciamento compulsório do chamado “coquetel de medicamentos para AIDS”.  
+ 
+DECRETO Nº 6.108, DE 4 DE MAIO DE 2007.  
+(Revogado pelo Decreto nº 9.917, de 2019) 
+ 
+O PRESIDENTE DA REPÚBLICA, no uso da atribuição que lhe confere o art. 84, inciso IV, da 
+Constituição, e tendo em vista o disposto nos arts. 71 da Lei no 9.279, de 14 de maio de 1996, 
+e 4o do Decreto no 3.201, de 6 de outubro de 1999,  
+ 
+DECRETA:  
+ 
+Art. 1º  Fica concedido, de ofício, licenciamento compulsório por interesse público das 
+Patentes nos 1100250-6 e 9608839-7.  
+ 
+§ 1º  O licenciamento compulsório previsto no caput é concedido sem exclusividade e para 
+fins de uso público não-comercial, no âmbito do Programa Nacional de DST/Aids, nos termos 
+da Lei no 9.313, de 13 de novembro de 1996, tendo como prazo de vigência cinco anos, 
+podendo ser prorrogado por até igual período.     (Prorrogação de prazo) 
+ 
+§ 2º O licenciamento compulsório previsto no caput extinguir-se-á mediante ato do Ministro 
+de Estado da Saúde, se cessarem as circunstâncias de interesse público que o determinaram.  
+ 
+Art. 2º A remuneração do titular das patentes de que trata o art. 1o é fixada em um inteiro e 
+cinco décimos por cento sobre o custo do medicamento produzido e acabado pelo Ministério 
+da Saúde ou o preço do medicamento que lhe for entregue.  
+ 
+Art. 3º O titular das patentes licenciadas no art. 1o está obrigado a disponibilizar ao Ministério 
+da Saúde todas as informações necessárias e suficientes à efetiva reprodução dos objetos 
+protegidos, devendo a União assegurar a proteção cabível dessas informações contra a 
+concorrência desleal e práticas comerciais desonestas.  
+ 
+ 
+
+ 
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+ 
+Ano: 2015, Banca: CESPE, Concurso: DPE/PE, Cargo: Defensor Público - Julgue os itens a seguir, a respeito de empresa de 
+pequeno porte e de propriedade industrial. Ao requerente de licença compulsória que invoque abuso de direitos 
+patentários ou abuso de poder econômico será concedida, pelo Instituto Nacional da Propriedade Industrial, licença com 
+iguais privilégios concedidos ao inventor, como, por exemplo, a exclusividade para a exploração da licença → ERRADA 
+ 
+3.10 – Da proteção conferida pela patente:  
+ 
+Nesse tópico estudaremos o tipo de proteção auferida pela emissão da carta patente.  
+ 
+O art. 19, assim prevê:  
+ 
+Art. 19. O pedido de patente, nas condições estabelecidas pelo INPI, conterá: 
+        I - requerimento; 
+        II - relatório descritivo; 
+        III - reivindicações; 
+        IV - desenhos, se for o caso; 
+        V - resumo; e 
+        VI - comprovante do pagamento da retribuição relativa ao depósito. 
+ 
+ 
+ 
+
+ 
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+ 
+Feito o pedido nos termos do art. 19, e uma vez concedida a carta patente, o art. 41, preconiza que:  
+ 
+Art. 41. A extensão da proteção conferida pela patente será determinada pelo teor das 
+reivindicações, interpretado com base no relatório descritivo e nos desenhos. 
+ 
+Ou seja, a carta patente assegura ao seu titular tudo aquilo que foi pleiteado no pedido.  
+ 
+Art. 42. A patente confere ao seu titular o direito de impedir terceiro, sem o seu 
+consentimento, de produzir, usar, colocar à venda, vender ou importar com estes propósitos: 
+        I - produto objeto de patente; 
+        II - processo ou produto obtido diretamente por processo patenteado. 
+        § 1º Ao titular da patente é assegurado ainda o direito de impedir que terceiros 
+contribuam para que outros pratiquem os atos referidos neste artigo. 
+        § 2º Ocorrerá violação de direito da patente de processo, a que se refere o inciso II, 
+quando o possuidor ou proprietário não comprovar, mediante determinação judicial 
+específica, que o seu produto foi obtido por processo de fabricação diverso daquele protegido 
+pela patente. 
+ 
+Procurador do Estado/MG 2022 – FGV - Sobre a proteção dos direitos relativos à propriedade industrial analise as 
+afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa. 
+ 
+( ) A invenção é nova quando não compreendida no estado da técnica, porém não será considerada como estado da 
+técnica a divulgação de invenção, quando ocorrida durante os 12 (doze) meses que precederem a data de depósito ou a 
+da prioridade do pedido de patente, se promovida pelo inventor. 
+ 
+( ) Consideram-se bens móveis, para os efeitos legais, os direitos de propriedade industrial, exceto o direito à proteção 
+pela indicação geográfica. 
+ 
+( ) A extensão da proteção conferida pela patente será determinada pelo teor das reivindicações, interpretado com base 
+no relatório descritivo e nos desenhos → CORRETA 
+ 
+As afirmativas são, na ordem apresentada, respectivamente, 
+a) F – V – F.  
+b) V – V – F.  
+
+ 
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+c) V – F – V. 
+d) F – F – F. 
+e) F – F – V.  
+ 
+GABARITO: C 
+ 
+3.11. Formas de extinção da patente:  
+ 
+• 
+Expiração do prazo de vigência 
+• 
+Renúncia do titular 
+• 
+Caducidade – Exemplo: O art. 802 prevê que havendo licença compulsória, passados 2 anos sem que seja 
+suficiente para sanar o problema, haverá a caducidade da patente.  
+• 
+Falta de retribuição anual 
+• 
+Inobservância do art. 217 da Lei3 
+ 
+3.12 – Nulidade de patente: A nulidade da patente pode se dar de duas formas:  
+ 
+a. Processo administrativo. 
+b. Ação de nulidade.  
+ 
+ 
+3.12.1 – PROCESSO ADMINISTRATIVO: O prazo será de 6 meses contados da concessão da patente. 
+ 
+Art. 51. O processo de nulidade poderá ser instaurado de ofício ou mediante requerimento de 
+qualquer pessoa com legítimo interesse, no prazo de 6 (seis) meses contados da concessão da 
+patente. 
+Parágrafo único. O processo de nulidade prosseguirá ainda que extinta a patente. 
+ 
+ 
+ 
+2 Art. 80. Caducará a patente, de ofício ou a requerimento de qualquer pessoa com legítimo interesse, se, decorridos 2 (dois) anos 
+da concessão da primeira licença compulsória, esse prazo não tiver sido suficiente para prevenir ou sanar o abuso ou desuso, salvo 
+motivos justificáveis. 
+ 
+3 “Art. 217. A pessoa domiciliada no exterior deverá constituir e manter procurador devidamente qualificado e domiciliado no País, 
+com poderes para representá-la administrativa e judicialmente, inclusive para receber citações.” 
+ 
+
+ 
+ 
+ 
+20 
+www.g7juridico.com.br 
+ 
+3.12.2 -  AÇÃO DE NULIDADE:  
+ 
+✓ Enquanto a patente for vigente, será possível a propositura da ação de nulidade.  
+✓ Qualquer pessoa interessada poderá ajuizar a ação, inclusive o INPI. E se o INPI, não for o autor da ação, este 
+deverá intervir no processo.  
+✓ Frisa-se, que essa ação é de competência da Justiça Federal.  
+✓ A nulidade poderá ser arguida como matéria de defesa.  
+✓ O juiz poderá preventiva ou incidentalmente, determinar a suspensão dos efeitos da patente. 
+ 
+Art. 56. A ação de nulidade poderá ser proposta a qualquer tempo da vigência da patente, 
+pelo INPI ou por qualquer pessoa com legítimo interesse. 
+§ 1º A nulidade da patente poderá ser argüida, a qualquer tempo, como matéria de defesa. 
+§ 2º O juiz poderá, preventiva ou incidentalmente, determinar a suspensão dos efeitos da 
+patente, atendidos os requisitos processuais próprios. 
+Art. 57. A ação de nulidade de patente será ajuizada no foro da Justiça Federal e o INPI, quando 
+não for autor, intervirá no feito. 
+§ 1º O prazo para resposta do réu titular da patente será de 60 (sessenta) dias. 
+§ 2º Transitada em julgado a decisão da ação de nulidade, o INPI publicará anotação, para 
+ciência de terceiros. 
+ 
+É possível a arguição de nulidade incidental de patentes na justiça estadual? 
+ 
+Essa questão chegou até o STJ, que determinou ser possível, diante do princío da economia processual. Veja:  
+ 
+A possibilidade de arguição de nulidade de patentes como matéria de defesa no contexto de 
+uma ação de infração, além de evitar custos e aproveitar a uma discussão já em andamento, 
+também evita a propositura de uma ação de nulidade autônoma, permitindo que o juiz 
+reconheça que não há infração apenas com relação ao demandado naqueles autos - uma vez 
+que, caso constatado vício no título, inexiste infração. 
+ 
+O STJ, ainda, ressalvou que:  
+ 
+O ministro Salomão pontuou que a ação de nulidade de patente proposta perante a Justiça 
+Federal, com a participação do INPI, teria efeitos ex tunc e eficácia erga omnes; já a declaração 
+incidental de nulidade pelo juízo estadual (que pode se dar sem a participação do INPI), teria 
+
+ 
+ 
+ 
+21 
+www.g7juridico.com.br 
+ 
+efeitos inter partes, "isto é, para fins de atribuir ou eximir eventual responsabilidade naquela 
+relação processual específica, não atingindo quaisquer outras pessoas ou instituições o efeito 
+desse reconhecimento, nem mesmo o próprio INPI" STJ. REsp 1.522.339/PR. 4ª turma. min. 
+rel. Luis Felipe Salomão, j. 30/6/17. 
+ 
+ 
+Ou seja, o STJ determinou que:  
+ 
+ Apesar de ser possível a alegação de nulidade incidentalmente perante a justiça estadual, está produzirá somente 
+efeitos “inter partes”.  
+ 
+ Já uma nulidade proposta em ação autônoma ´proposta perante a Justiça federal terá eficácia erga omnes e efeito 
+ex tunc.   
+ 
+BLOCO 3 
+ 
+4) Registro 
+ 
+4.1. Conceito: “ É o registro confere direito de propriedade temporária sobre marca ou desenho industrial, pelo qual 
+assegura o seu uso exclusivo em todo o território nacional”. 
+ 
+4.2. Bens registráveis: 
+ 
+a) Desenho industrial: Considera-se desenho industrial a forma plástica ornamental de um objeto ou o conjunto 
+ornamental de linhas e cores que possa ser aplicado a um produto, proporcionando resultado visual novo e 
+original na sua configuração externa e que possa servir de tipo de fabricação industrial. Exemplo:  
+ 
+ 
+ 
+
+ 
+ 
+ 
+22 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+b) Marca: é o sinal distintivo, visualmente perceptível, não compreendido nas proibições legais. Portanto, somente pode 
+ser registrado aquilo que é visivelmente perceptível, nesse sentido, não é possível registrar sons e olfatos. Exemplo: não 
+é possível registrar o “plm plim” da Globo.  
+ 
+ 
+ 
+ 
+ 
+TRF 2Região -2018 - Um empresário manifestou interesse em depositar no INPI - Instituto Nacional de Propriedade 
+Industrial, um pedido de marca para uma bicicleta híbrida (elétrica e com força muscular). Conhecedor da concorrência 
+no seguimento explorado, procurou proteger algumas peculiaridades do produto através da proteção da marca. Analise 
+as proposições abaixo, que estejam em conformidade com o ordenamento jurídico brasileiro e marque a opção correta:  
+ 
+I- A bicicleta faz um som característico, que individualiza o produto, de modo que o empresário incluiu na proteção da 
+marca o sinal sonoro;  
+ 
+II- A bicicleta emprega material de fibra de carbono, onde foi acrescentado uma substância olfativa capaz de individualizar 
+o produto, e consta no pedido da marca a proteção olfativa da bicicleta;  
+
+ 
+ 
+ 
+23 
+www.g7juridico.com.br 
+ 
+ 
+III- A bicicleta com características de sustentabilidade ambiental, levou o empresário a utilizar no depósito da sua marca,  
+ 
+um elemento figurativo de uma folha verde. 
+a) Apenas as assertivas I e II estão corretas. 
+b) Apenas as assertivas II e III estão corretas. 
+c) Apenas as assertivas I e III estão corretas. 
+d) Todas as assertivas estão corretas. 
+e) Apenas a assertiva III está correta 
+ 
+ 
+4.3. Prazo de vigência  
+ 
+Desenho Industrial: 
+ 
+Art. 108. O registro vigorará pelo prazo de 10 (dez) anos contados da data do depósito, 
+prorrogável por 3 (três) períodos sucessivos de 5 (cinco) anos cada. 
+ 
+Marca:  
+ 
+Art. 133. O registro da marca vigorará pelo prazo de 10 (dez) anos, contados da data da 
+concessão do registro, prorrogável por períodos iguais e sucessivos. 
+ 
+§ 1º O pedido de prorrogação deverá ser formulado durante o último ano de vigência do 
+registro, instruído com o comprovante do pagamento da respectiva retribuição. 
+ 
+§ 2º Se o pedido de prorrogação não tiver sido efetuado até o termo final da vigência do 
+registro, o titular poderá fazê-lo nos 6 (seis) meses subseqüentes, mediante o pagamento de 
+retribuição adicional. 
+ 
+ § 3º A prorrogação não será concedida se não atendido o disposto no art. 128. 
+ 
+IMPORTANTE: Na marca o prazo é de 10 anos a contar da prorrogação, e não do depósito.  
+ 
+ 
+GABARITO: E 
+
+ 
+ 
+ 
+24 
+www.g7juridico.com.br 
+ 
+TJ/RS 2016 – Juiz Substituto  
+  
+O prazo de vigência para o registro de marca, segundo disposto na Lei nº 9.279/96, é de 
+  
+a) 5 (cinco) anos, improrrogável. 
+b) 5 (cinco) anos, prorrogável por 3 (três) períodos sucessivos de 5 (cinco) anos cada. 
+c) 10 (dez) anos, improrrogável. 
+d) 10 (dez) anos, prorrogável por períodos iguais e sucessivos. 
+e) 70 (setenta) anos, improrrogável. 
+ 
+ 
+TJ/RS 2022 – Juiz Substituto  
+  
+Assinale a afirmação INCORRETA sobre o registro e a proteção de marcas. 
+  
+A) O registro da marca perante o INPI tem caráter constitutivo. 
+B) Marcas semelhantes podem coexistir para identificar produtos distintos e sem afinidade mercadológica, segundo 
+o princípio da especialidade.   
+C) O registro da marca garante ao titular seu uso exclusivo em todo o território nacional. 
+D) Segundo a legislação brasileira, na indenização pelo uso indevido de marca, os lucros cessantes serão 
+determinados pelo critério mais favorável ao prejudicado. 
+E) O pedido de prorrogação do registro de marca pode ser realizado a qualquer momento, desde que durante a sua 
+vigência.  
+ 
+TJ/PR 2019 – Juiz Substituto – CESPE  
+ O nome empresarial identifica o sujeito de direito; a marca identifica, direta ou indiretamente, produtos ou serviços. A 
+respeito desses dois institutos — nome empresarial e marca —, assinale a opção correta. 
+a) O registro da marca no Instituto Nacional da Propriedade Industrial (INPI) garante, consequentemente, a proteção do 
+nome empresarial, independentemente do registro deste nas juntas comerciais. 
+b) A proteção conferida ao nome empresarial se exaure nos limites do estado federado onde fica a junta comercial na 
+qual se fez seu registro, sendo sua proteção nos demais estados condicionada ao seu registro nas respectivas juntas 
+comerciais. 
+c) Devido ao princípio da especificidade, a proteção da marca de alto renome e do nome empresarial se restringe aos 
+segmentos dos produtos ou serviços passíveis de dúvidas. 
+GABARITO: D 
+GABARITO: E 
+
+ 
+ 
+ 
+25 
+www.g7juridico.com.br 
+ 
+d) O direito de utilização exclusiva de marca se extingue em vinte anos, podendo ser prorrogado, ao passo que o do nome 
+empresarial vigora por prazo indeterminado. 
+ 
+ 
+ 
+ 
+4.4. Titularidade e os direitos do titular:  
+ 
+O titular pode ser pessoa física ou pessoa jurídica (direito privado ou direito público). (art. 128 da Lei). 
+ 
+Art. 128. Podem requerer registro de marca as pessoas físicas ou jurídicas de direito público 
+ou de direito privado. 
+        § 1º As pessoas de direito privado só podem requerer registro de marca relativo à 
+atividade que exerçam efetiva e licitamente, de modo direto ou através de empresas que 
+controlem direta ou indiretamente, declarando, no próprio requerimento, esta condição, sob 
+as penas da lei. 
+      § 2º O registro de marca coletiva só poderá ser requerido por pessoa jurídica 
+representativa de coletividade, a qual poderá exercer atividade distinta da de seus membros. 
+       § 3º O registro da marca de certificação só poderá ser requerido por pessoa sem interesse 
+comercial ou industrial direto no produto ou serviço atestado. 
+    § 4º A reivindicação de prioridade não isenta o pedido da aplicação dos dispositivos 
+constantes deste Título. 
+ 
+ 
+ 
+ 
+GABARITO: B 
+
+ 
+ 
+ 
+26 
+www.g7juridico.com.br 
+ 
+ 
+Direitos do titular:  
+ 
+Art. 130. Ao titular da marca ou ao depositante é ainda assegurado o direito de: 
+        I - ceder seu registro ou pedido de registro; 
+        II - licenciar seu uso; 
+        III - zelar pela sua integridade material ou reputação 
+ 
+ 
+O titular da marca NÃO poderá:  
+ 
+Art. 132. O titular da marca não poderá: 
+        I - impedir que comerciantes ou distribuidores utilizem sinais distintivos que lhes são 
+próprios, juntamente com a marca do produto, na sua promoção e comercialização; 
+        II - impedir que fabricantes de acessórios utilizem a marca para indicar a destinação do 
+produto, desde que obedecidas as práticas leais de concorrência; 
+        III - impedir a livre circulação de produto colocado no mercado interno, por si ou por 
+outrem com seu consentimento, ressalvado o disposto nos §§ 3º e 4º do art. 68; e 
+        IV - impedir a citação da marca em discurso, obra científica ou literária ou qualquer outra 
+publicação, desde que sem conotação comercial e sem prejuízo para seu caráter distintivo. 
+ 
+ 
+PGE/SE – 2023 – Procurador do Estado - CESPE/CEBRASPE - Com base na Lei n.º 9.279/1996, que versa sobre direitos e 
+obrigações relativos à propriedade industrial, julgue os itens a seguir. 
+ 
+I Ao titular da marca é assegurado o direito de impedir que comerciantes ou distribuidores utilizem sinais distintivos que 
+lhes são próprios, juntamente com a marca do produto, para a sua promoção e comercialização → ERRADA 
+ 
+II O Instituto Nacional da Propriedade Industrial (INPI) possui legitimidade ativa para promover ação judicial de nulidade 
+de patente de invenção. 
+ 
+III Havendo viabilidade econômica na fabricação do produto patenteado, a sua não exploração no território brasileiro por 
+falta de fabricação é situação legal a ensejar licença compulsória. 
+ 
+Assinale a opção correta. 
+
+ 
+ 
+ 
+27 
+www.g7juridico.com.br 
+ 
+ 
+a) Apenas o item II está certo.  
+b) Apenas o item III está certo.   
+c) Apenas os itens I e II estão certos. 
+d) Apenas os itens II e III estão certos. 
+e) Todos os itens estão certos. 
+ 
+4.5 Formas de extinção do registro 
+ 
+ Expiração do prazo de vigência. 
+Obs. a marca é o único que não tem limite de prorrogação, a cada 10 anos ela pode ser prorrogada. 
+ 
+ Renúncia do titular 
+ 
+ Falta de pagamento das taxas do INPI 
+ 
+ Caducidade (ART. 1434) 
+ 
+ 
+ Inobservância do art. 217 da Lei5 
+BLOCO 4 
+TRF2 Regiao 2017 - Sociedade empresária obteve, em 2010, o registro da marca “Lord Ello”, para assinalar produtos que, 
+mais tarde, tencionava fabricar. Devido a critérios internos, a fabricação foi adiada e a marca não foi usada. Em 2017, 
+outra pessoa jurídica estuda adotar idêntico designativo, para assinalar produtos da mesma classe e do mesmo segmento 
+consumidor. Indique a opção correta: 
+ 
+4 Art. 143 - Caducará o registro, a requerimento de qualquer pessoa com legítimo interesse se, decorridos 5 (cinco) anos da sua 
+concessão, na data do requerimento: 
+I - o uso da marca não tiver sido iniciado no Brasil; ou 
+II - o uso da marca tiver sido interrompido por mais de 5 (cinco) anos consecutivos, ou se, no mesmo prazo, a marca tiver sido usada 
+com modificação que implique alteração de seu caráter distintivo original, tal como constante do certificado de registro. 
+ 
+5“Art. 217. A pessoa domiciliada no exterior deverá constituir e manter procurador devidamente qualificado e domiciliado no País, 
+com poderes para representá-la administrativa e judicialmente, inclusive para receber citações.” 
+ 
+
+ 
+ 
+ 
+28 
+www.g7juridico.com.br 
+ 
+A. Como o registro foi deferido à anterior requerente, o uso legítimo da marca, por outrem, exige licença, certo que, 
+dentro dos dez anos de proteção inicial, é indiferente a falta de uso. 
+B. Em regra, a falta de uso implica, após o prazo previsto em lei, nulidade absoluta do registro. 
+C. A falta de uso pode gerar a anulação do registro, se decorrente de capricho ou de intuito de especulação, mas a 
+invalidade não ocorre quando a abstenção é oriunda de critérios lógicos, como, no caso, prioridades 
+mercadológicas da fabricante. 
+D. .A falta de uso pode implicar caducidade do registro, decorrido o prazo previsto em lei, desde que as anuidades 
+não sejam pagas. 
+E. Em princípio, afigura-se presente, no caso, hipótese de caducidade da marca, apta a ser requerida pela sociedade 
+que apresenta interesse em adotá-la e pronunciada pelo Instituto Nacional de Propriedade Industrial. 
+ 
+ 
+ 
+5) Marca 
+ 
+5.1 Classificação das Marcas  
+ 
+5.1.1. Espécies de Marca, quanto à sua natureza: 
+ 
+a) Marca de Produto/Serviço:  aquela usada para distinguir produto ou serviço de outro idêntico, semelhante ou afim, de 
+origem diversa; Exemplo:  
+ 
+ 
+b) Marca de Certificação: aquela usada para atestar a conformidade de um produto ou serviço com determinadas 
+normas ou especificações técnicas, notadamente quanto à qualidade, natureza, material utilizado e metodologia 
+empregada; e Exemplo:  
+ 
+GABARITO: E 
+
+ 
+ 
+ 
+29 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+c) Marca Coletiva: aquela usada para identificar produtos ou serviços provindos de membros de uma determinada 
+entidade. Exemplo:  
+ 
+ 
+ 
+5.1.2 Espécies de Marca, quanto à sua apresentação: 
+ 
+a) Nominativa: Marca nominativa é o sinal constituído por uma ou mais palavras no sentido amplo do alfabeto 
+romano, compreendendo, também, os neologismos e as combinações de letras e/ou algarismos romanos e/ou 
+arábicos, desde que esses elementos não se apresentem sob forma fantasiosa ou figurativa. 
+ 
+ 
+
+ 
+ 
+ 
+30 
+www.g7juridico.com.br 
+ 
+ 
+ 
+b) Figurativa: Marca figurativa ou emblemática é o sinal constituído por: 
+ 
+• 
+desenho, imagem, figura e/ou símbolo; 
+• 
+qualquer forma fantasiosa ou figurativa de letra ou algarismo isoladamente, ou acompanhado por desenho, 
+imagem, figura ou símbolo; 
+• 
+palavras compostas por letras de alfabetos distintos da língua vernácula, tais como hebraico, cirílico, árabe, etc; 
+• 
+ideogramas, tais como o japonês e o chinês. 
+ 
+ 
+c) Mista: Marca mista, ou composta, é o sinal constituído pela combinação de elementos nominativos e figurativos 
+ou mesmo apenas por elementos nominativos cuja grafia se apresente sob forma fantasiosa ou estilizada. 
+ 
+ 
+ 
+
+ 
+ 
+ 
+31 
+www.g7juridico.com.br 
+ 
+d) Tridimensional: Marca tridimensional é o sinal constituído pela forma plástica distintiva em si, capaz de 
+individualizar os produtos ou serviços a que se aplica. Assim, é possível registrar a marca da própria forma plástica 
+desse produto ou mesmo da embalagem.  
+ 
+ 
+ 
+ 
+ 
+ 
+5.2 Princípios da Marca: 
+ 
+São três os princípios fundamentais que regem o direito de marcas: 
+ 
+• 
+Territorialidade 
+• 
+Especialidade 
+• 
+Sistema atributivo 
+ 
+a) Territorialidade: 
+ 
+O artigo 129 da LPI consagra o princípio da proteção territorial quando prescreve: “a propriedade da marca adquire-se 
+pelo registro validamente expedido, conforme as disposições desta lei, sendo assegurado ao titular seu uso exclusivo em 
+todo o território nacional (...)”. 
+ 
+A proteção conferida pelo Estado não ultrapassa os limites territoriais do país e, somente nesse espaço físico, é 
+reconhecido o direito de exclusividade de uso da marca registrada. 
+ 
+b) Especialidade: A proteção assegurada à marca recai sobre produtos ou serviços correspondentes à atividade do 
+requerente, visando a distingui-los de outros idênticos ou similares, de origem diversa. 
+
+ 
+ 
+ 
+32 
+www.g7juridico.com.br 
+ 
+ 
+c) Sistema Atributivo/Constitutivo O sistema de registro de marca adotado no Brasil é atributivo de direito, isto é, 
+sua propriedade e seu uso exclusivo só são adquiridos pelo registro, conforme define o art. 129 da LPI. 
+ 
+ 
+Art. 129. A propriedade da marca adquire-se pelo registro validamente expedido, conforme 
+as disposições desta Lei, sendo assegurado ao titular seu uso exclusivo em todo o território 
+nacional, observado quanto às marcas coletivas e de certificação o disposto nos arts. 147 e 
+148. 
+ 
+ 
+5.3 Requisitos da Marca: 
+ 
+a) Novidade 
+b) Não ter impedimento legal  
+c) Não ter colidência com marca notória 
+ 
+a) Novidade: Trata-se de uma novidade relativa. Por isso, é que é possível termos “VEJA” revista e “VEJA” 
+desinfetante. Ou seja, a proteção é, tão somente, dentro do seu ramo de atividade.  
+ 
+ 
+BLOCO 5 
+ 
+b) Não ter impedimento legal: Temos o art. 124, que traz as hipóteses que não podem ser registradas como marca:  
+ 
+Art. 124. Não são registráveis como marca: 
+ 
+
+ 
+ 
+ 
+33 
+www.g7juridico.com.br 
+ 
+I - brasão, armas, medalha, bandeira, emblema, distintivo e monumento oficiais, públicos, 
+nacionais, estrangeiros ou internacionais, bem como a respectiva designação, figura ou 
+imitação; 
+ 
+II - letra, algarismo e data, isoladamente, salvo quando revestidos de suficiente forma 
+distintiva; 
+ 
+III - expressão, figura, desenho ou qualquer outro sinal contrário à moral e aos bons costumes 
+ou que ofenda a honra ou imagem de pessoas ou atente contra liberdade de consciência, 
+crença, culto religioso ou ideia e sentimento dignos de respeito e veneração; 
+ 
+IV - designação ou sigla de entidade ou órgão público, quando não requerido o registro pela 
+própria entidade ou órgão público; 
+V - reprodução ou imitação de elemento característico ou diferenciador de título de 
+estabelecimento ou nome de empresa de terceiros, suscetível de causar confusão ou 
+associação com estes sinais distintivos; 
+ 
+VI - sinal de caráter genérico, necessário, comum, vulgar ou simplesmente descritivo, quando 
+tiver relação com o produto ou serviço a distinguir, ou aquele empregado comumente para 
+designar uma característica do produto ou serviço, quanto à natureza, nacionalidade, peso, 
+valor, qualidade e época de produção ou de prestação do serviço, salvo quando revestidos de 
+suficiente forma distintiva; 
+ 
+VII - sinal ou expressão empregada apenas como meio de propaganda → slogan 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+34 
+www.g7juridico.com.br 
+ 
+ 
+VIII - cores e suas denominações, salvo se dispostas ou combinadas de modo peculiar e 
+distintivo; 
+ 
+IX - indicação geográfica, sua imitação suscetível de causar confusão ou sinal que possa 
+falsamente induzir indicação geográfica; 
+ 
+X - sinal que induza a falsa indicação quanto à origem, procedência, natureza, qualidade ou 
+utilidade do produto ou serviço a que a marca se destina; 
+ 
+XI - reprodução ou imitação de cunho oficial, regularmente adotada para garantia de padrão 
+de qualquer gênero ou natureza; 
+ 
+XII - reprodução ou imitação de sinal que tenha sido registrado como marca coletiva ou de 
+certificação por terceiro, observado o disposto no art. 154; 
+ 
+XIII - nome, prêmio ou símbolo de evento esportivo, artístico, cultural, social, político, 
+econômico ou técnico, oficial ou oficialmente reconhecido, bem como a imitação suscetível 
+de criar confusão, salvo quando autorizados pela autoridade competente ou entidade 
+promotora do evento; 
+ 
+XIV - reprodução ou imitação de título, apólice, moeda e cédula da União, dos Estados, do 
+Distrito Federal, dos Territórios, dos Municípios, ou de país; 
+ 
+XV - nome civil ou sua assinatura, nome de família ou patronímico e imagem de terceiros, 
+salvo com consentimento do titular, herdeiros ou sucessores; 
+ 
+XVI - pseudônimo ou apelido notoriamente conhecidos, nome artístico singular ou coletivo, 
+salvo com consentimento do titular, herdeiros ou sucessores; 
+ 
+XVII - obra literária, artística ou científica, assim como os títulos que estejam protegidos pelo 
+direito autoral e sejam suscetíveis de causar confusão ou associação, salvo com 
+consentimento do autor ou titular; 
+ 
+
+ 
+ 
+ 
+35 
+www.g7juridico.com.br 
+ 
+XVIII - termo técnico usado na indústria, na ciência e na arte, que tenha relação com o produto 
+ou serviço a distinguir; 
+ 
+XIX - reprodução ou imitação, no todo ou em parte, ainda que com acréscimo, de marca alheia 
+registrada, para distinguir ou certificar produto ou serviço idêntico, semelhante ou afim, 
+suscetível de causar confusão ou associação com marca alheia; 
+ 
+XX - dualidade de marcas de um só titular para o mesmo produto ou serviço, salvo quando, no 
+caso de marcas de mesma natureza, se revestirem de suficiente forma distintiva; 
+ 
+XXI - a forma necessária, comum ou vulgar do produto ou de acondicionamento, ou, ainda, 
+aquela que não possa ser dissociada de efeito técnico; 
+ 
+XXII - objeto que estiver protegido por registro de desenho industrial de terceiro; e 
+ 
+XXIII - sinal que imite ou reproduza, no todo ou em parte, marca que o requerente 
+evidentemente não poderia desconhecer em razão de sua atividade, cujo titular seja sediado 
+ou domiciliado em território nacional ou em país com o qual o Brasil mantenha acordo ou que 
+assegure reciprocidade de tratamento, se a marca se destinar a distinguir produto ou serviço 
+idêntico, semelhante ou afim, suscetível de causar confusão ou associação com aquela marca 
+alheia. 
+ 
+TRF 1ª Região 2023 – FGV – Juiz Federal - Embora a marca seja um sinal distintivo, visualmente perceptível, que identifica 
+e distingue produtos e serviços de outro idêntico ou semelhante de origem diversa, nem todo sinal pode ser registrado, 
+em razão de proibições legais. Considerando-se tais proibições e suas especificidades, analise as afirmativas a seguir. 
+ 
+I. É nulo o registro de marca nominativa de símbolo olímpico ou paraolímpico.  
+ 
+II. O símbolo partidário pode ser registrado como marca para que se resguarde a exploração econômica por agremiações 
+políticas do uso de marca de produtos/serviços, ainda que não exerçam precipuamente atividade empresarial.   
+ 
+III. Para que um nome civil, ou patronímico, seja registrado como marca, impõe-se a autorização pelo titular ou sucessores, 
+de forma limitada e específica àquele registro, em classe e item pleiteados. 
+ 
+Está correto o que se afirma em: 
+
+ 
+ 
+ 
+36 
+www.g7juridico.com.br 
+ 
+ 
+a) somente II; 
+b) somente III; 
+c) somente I e II; 
+d) somente l e III; 
+e) I, II e lll. 
+ 
+ 
+ 
+TJ/PR 2021 – JUIZ SUBSTITUTO – FGV - Em ação cominatória de abstenção do uso de marca cumulada com danos morais 
+e materiais, versou o mérito sobre a proteção às expressões e sinais empregados apenas como meio de propaganda. Em 
+razão das disposições legais relativas ao registro de marcas, é correto afirmar que: 
+  
+A) são registráveis como marca as expressões ou sinais empregados apenas como meio de propaganda quando 
+fizerem parte do estabelecimento do empresário como elementos incorpóreos distintivos; 
+B) não são registráveis como marca as expressões ou sinais empregados apenas como meio de propaganda, porque 
+eles já são objeto de registro junto com o desenho industrial no Instituto Nacional da Propriedade Industrial 
+(INPI);  
+C) são registráveis como marca as expressões ou sinais empregados apenas como meio de propaganda, desde que 
+o requerente comprove sua utilização ininterrupta por pelo menos dez anos; 
+D) D) não são registráveis como marca as expressões ou sinais empregados apenas como meio de propaganda e 
+tais elementos distintivos são insuscetíveis de registro no âmbito da propriedade industrial;  
+E) E) São registráveis como marca as expressões ou sinais empregados apenas como meio de propaganda caso não 
+representem imitação ou reprodução indevida de nome empresarial ou título de estabelecimento de terceiro. 
+ 
+ 
+ 
+ 
+c) Não colidência com marca notória: A marca não pode confrontar uma marca notória, que é aquela de 
+reconhecimento mundial.  
+               Marca Notoriamente Conhecida é: 
+ 
+ 
+Art. 126. A marca notoriamente conhecida em seu ramo de atividade nos termos do art. 
+6 bis (I), da Convenção da União de Paris para Proteção da Propriedade Industrial, goza de 
+GABARITO: E 
+GABARITO: D 
+
+ 
+ 
+ 
+37 
+www.g7juridico.com.br 
+ 
+proteção especial, independentemente de estar previamente depositada ou registrada no 
+Brasil. 
+§ 1º A proteção de que trata este artigo aplica-se também às marcas de serviço. 
+ § 2º O INPI poderá indeferir de ofício pedido de registro de marca que reproduza ou imite, no 
+todo ou em parte, marca notoriamente conhecida. 
+As marcas notoriamente conhecidas, que gozam da proteção do art. 6º   bis,   1,   da   CUP,   
+constituem   exceção  ao  princípio  da territorialidade,  isto  é, mesmo não registradas no país, 
+impedem o registro de outra marca que a reproduzam em seu ramo de atividade. 
+Exemplo:  
+ 
+ 
+ 
+ O art. 126 preconiza que, quando a marca for notória, como o Brasil, é signatário da Convenção da União de Paris, 
+o Brasil, será obrigado a proteger essa marca, ainda, que ela não tenha sido registrada no Brasil. Exemplo: Burger 
+King.  
+ 
+ Essa proteção se dará somente para o ramo de atividade, no qual a marca é conhecida 
+ 
+ A ideia é proteger o consumidor. Não deixa-lo ser induzido a erro.  
+ 
+ 
+TJ/CE – Juiz substituto – 2018 -  Marca notoriamente conhecida em seu ramo de atividade goza de proteção 
+  
+a) do direito industrial brasileiro, desde que registrada no INPI. 
+b) exclusivamente em seu ramo de atuação, independentemente de estar previamente depositada ou registrada no 
+Brasil. 
+c) para preservar seu titular de usurpação, não sendo relevante nessa seara a proteção ao consumidor. 
+d) em todos os ramos possíveis de atuação, sendo definida em lei como marca de alto renome registrada no Brasil. 
+
+ 
+ 
+ 
+38 
+www.g7juridico.com.br 
+ 
+e) em todos os ramos da indústria, independentemente de registro no Brasil. 
+ 
+ 
+ 
+ 
+ 
+OBSERVAÇÃO: Marca de notória NÃO é sinônimo de marca de alto renome. Uma marca de alto renome é uma marca de 
+prestígio, reputação e tradição incontestáveis, que a levam a extrapolar seu escopo primitivo, motivo pelo qual recebe 
+proteção ampliada. 
+ 
+Art. 125. À marca registrada no Brasil considerada de alto renome será assegurada proteção 
+especial, em todos os ramos de atividade. 
+ 
+Exemplos: 
+ 
+ 
+DIFERENÇAS ENTES MARCA NOTÓRIA E MARCA DE ALTO RENOME:  
+ 
+MARCA NOTÓRIA 
+ 
+MARCA ALTO RENOME 
+  
+  
+Reconhecimento internacional 
+Art. 125. À marca registrada no Brasil considerada de 
+alto renome será assegurada proteção especial, em 
+todos os ramos de atividade.  
+ Não necessita ser internacional 
+  
+Não precisa de registro 
+  
+  
+Precisa de registro 
+Proteção ao Ramo de atividade específico da marca notória 
+  
+A proteção se dá a todos os ramos de atividade 
+GABARITO: B 
+
+ 
+ 
+ 
+39 
+www.g7juridico.com.br 
+ 
+É uma exceção ao princípio da territoriedade, porque terá 
+proteção mesmo que não tenha registro no país. 
+É uma exceção ao princípio da especialidade. Esse 
+princípio determina que o registro de uma marca 
+deve estar adstrito a um ramo específico. Como a 
+marca de alto renome tem proteção em todos os 
+ramos de atividade, temos uma exceção ao princípio 
+da especialidade.  
+ 
+ 

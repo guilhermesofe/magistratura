@@ -1,0 +1,820 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+DISCIPLINAS COMPLEMENTARES 
+FILOSOFIA DO DIREITO 
+JOÃO LORDELO 
+AULA 4 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário  
+3. A interpretação do direito 
+4. Superação dos métodos de interpretação mediante puro raciocínio lógico-dedutivo 
+5. O método de interpretação pela lógica do razoável 
+6. Interpretação constitucional, pré-compreensão e capacidades institucionais do intérprete 
+7. Principais métodos da hermenêutica jurídica: 
+8. A formação do ordenamento jurídico brasileiro 
+9. Constitucionalismo norte-americano 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+3. A interpretação do direito 
+ 
+• 
+EMILIO BETTI: hermenêutica é uma ciência do espírito destinada a compreender a atividade humana 
+de interpretar.  
+ 
+• 
+O prefixo do aludido ramo do conhecimento deriva do nome do deus grego Hermes, considerado o 
+mensageiro dos deuses. 
+ 
+• 
+Hermenêutica = interpretação? 
+ 
+O prefixo de hermenêutica é Hermes, o deus grego mensageiro que tem as asas nos pés. A hermenêutica é uma 
+ciência do espírito, diz Emilio Betti, uma ciência não exata e não empírica, destinada a compreender a atividade 
+humana de interpretar. Interpretação é um substantivo, uma atividade. Hermenêutica jurídica é um ramo do 
+conhecimento que estuda as condições para a interpretação jurídica. 
+ 
+ 
+ 
+Métodos são condições mais amplas e princípios são ferramentas mais específicas que podem ser aplicadas em 
+vários métodos. A hermenêutica fornece subsídios para a interpretação, que por sua vez revela ou constrói a 
+norma. Revela o sentido e o alcance das disposições normativas.  
+ 
+• 
+Interpretação = duas atividades: a de revelar/atribuir sentido ao enunciado normativo (texto) e a de 
+concretizá-lo.  
+ 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+• 
+Construction e interpretação. Interpretação = na arte de descobrir sentido das palavras ou símbolos, 
+enquanto a construction = função mais ampla, de esclarecer o significado de toda a Constituição, através 
+de dados indicados pela linguagem, permitindo a mutação constitucional.  
+ 
+• 
+Atualmente, tem prevalecido o entendimento de ser a construction um estágio da interpretação, ao 
+lado da concretização e da aplicação. 
+ 
+Interpretação, ao mesmo tempo, atribui sentido a um símbolo e aplica esse sentido a uma situação concreta. 
+Existe no direito americano uma diferença entre construction e interpretação. A interpretação consiste na arte de 
+descobrir sentido das palavras ou símbolos e a construction é uma função mais ampla, de esclarecer o significado 
+de toda a Constituição através de dados indicados pela linguagem, permitindo a mutação constitucional.  
+ 
+Toda vez que há uma discussão constitucional relevante, a interpretação revela e atribui sentido a um texto, a um 
+dispositivo específico, aplica esse sentido, mas existe um estágio anterior de atribuir sentido a dispositivo 
+específico, que é o da construction, de olhar para a Constituição como um todo.  
+ 
+Vamos supor que está sendo discutido no Brasil um dispositivo sobre imunidade tributária. Temos que saber o 
+alcance do texto constitucional do art. X. Antes de revelar o sentido deste texto, da proibição ou não do confisco, 
+olhamos qual o sentido que o constituinte dá ao sistema tributário como um todo, baseado no federalismo fiscal.  
+ 
+Primeiro criamos premissas do que queria o constituinte com a Constituição ao criar o sistema tributário, depois 
+vamos ao texto específico e aí tentamos extrair o sentido que se adeque à essa construction para posteriormente 
+interpretar e aplicar tal sentido ao caso concreto. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+• 
+Correntes interpretativistas e não interpretativistas do Direito: 
+ 
+ 
+O termo “interpretativista” pode dar a impressão de ser mais fluido, mais permissivo, mas é o contrário. Nessa 
+corrente, o juiz tem função mais restrita, sem criatividade na interpretação. Ele capta e declara o sentido, não 
+podendo se valer de valores substantivos de justiça, ou seja, a palavra “interpretativista”, portanto é pejorativa 
+no sentido de limitar a interpretação.  
+ 
+Pelas correntes não interpretativistas, o juiz tem papel mais amplo porque a legislação não é capaz de dar 
+respostas para todos os casos e, portanto, o juiz inevitavelmente terá um papel criativo, mas existe a questão de 
+como ele deve se conter, para não ser excessivamente criativo. 
+ 
+4. Superação dos métodos de interpretação mediante puro raciocínio lógico-dedutivo 
+ 
+• 
+Constitucionalismo liberal. Primeiras constituições escritas, concretizando-se os ideais preconizados 
+pelo jusnaturalismo moderno. Séculos XVIII e XIX: surgiram formalmente os Estados nacionais, sob os 
+ideais revolucionários burgueses. Preocupação muito grande com a liberdade dos juízes na 
+interpretação do direito, aliada à necessidade de positivação dos valores revolucionários. Forma de 
+assegurar uma rígida separação de poderes = juiz era limitado a uma interpretação literal (gramatical). 
+ 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+Essa é um grande desafio do direito e autores como Dworkin respondem bem à melhor forma de lidar com isso. 
+De um lado, um juiz que é interpretativista e somente revela o sentido do texto buscando o que o legislador quis 
+fazer no passado, tentando apenas sinalizar a vontade do legislador e o texto da forma mais literal possível, ele 
+engessa a realidade, esperando que o legislador mude as normas conforme mudar de ideia. 
+ 
+Por outro lado, o juiz que é não-interpretativista corre o risco de aplicar suas preferências individuais e acabar 
+suprimindo o caráter representativo do legislador. Dworkin coloca entre esses dois extremos o elemento da 
+integridade do direito porque direito não é só texto e norma, o direito é integridade. O juiz tem que se valer de 
+um exercício de uma razão pública e não de uma razão particular. 
+ 
+Quando o jusnaturalismo vence e os reis são guilhotinados na Europa Continental e quando o parlamento se torna 
+uma instituição valiosa, ou seja, uma parcela do povo passa a exercer poder e não apenas um monarca, os valores 
+do jusnaturalismo moderno precisam ser positivados para criar estabilidade.  
+ 
+No período da revolução francesa houve uma imensa discussão sobre como criar uma constituição adequada e a 
+separação de poderes foi escolhida como um dos elementos mais importantes. Antes da revolução francesa, os 
+juízes eram vinculados aos reis na França e em outros países, então os juízes eram aristocratas. Os franceses 
+desconfiaram dos juízes e os limitaram a uma interpretação literal, gramatical. 
+ 
+• 
+Curiosamente, a consolidação dos valores do jusnaturalismo resultou em sua própria morte. 
+ 
+• 
+Crise do Estado liberal (marcada por uma dissociação entre a ideologia liberal e a realidade social). 
+Constitucionalismo social. Período compreendido entre o final do século XIX e o início do século XX. 
+Novos elementos interpretativos desenvolvidos por SAVIGNY: métodos histórico, lógico e sistemático. 
+Partes de um mesmo método interpretativo, devendo, portanto, ser utilizados conjuntamente. 
+ 
+O jusnaturalismo defende a ideia de que o direito é algo inato, ou seja, é anterior ao ser humano. O jusnaturalismo 
+defende a ideia de que existe uma ordem que deve controlar a ordem positiva, ou seja, o direito escrito se for 
+justo é inválido porque precisa respeitar uma ordem natural que pode ser divina ou racional.  
+ 
+Temos que o jusnaturalismo moderno foi uma reação ao direito divino dos reis, dizendo que o correto seria um 
+direito natural, anterior ao direito positivo, só que essas revoluções liberais conseguem derrotar os absolutistas e 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+positivam as suas conquistas em textos legais. Nietzche diz que todo revolucionário é um fariseu, um conservador 
+que vai querer conservar depois que ganha. 
+ 
+O Estado Liberal entra em crise porque começa a haver uma dissociação entre a ideologia liberal e a realidade 
+social. O liberalismo precisava ser repensado no modelo em que se encontrava porque se não houvesse o 
+reconhecimento de outras categorias de direitos, as coisas não andariam muito bem para a humanidade.  
+ 
+A indústria tinha se desenvolvido bastante e as condições de trabalho eram péssimas. Nesse momento, as 
+constituições passam a incorporar novos elementos interpretativos e Savigny é uma grande referência e o método 
+teleológico foi inserido por Heck.  
+ 
+Foram ampliados os métodos de interpretação porque a hermenêutica, o ramo do conhecimento que estuda as 
+condições interpretativas, vai se desenvolvendo a partir do desenvolvimento da complexidade histórica e 
+constitucional. Toda vez que se agregam mais direitos, é necessário que se desenvolva melhor a interpretação e 
+por isso houve uma ampliação dos métodos interpretativos. 
+ 
+• 
+Constitucionalismo contemporâneo (neoconstitucionalismo). Pós 2ª Guerra. Decadência da 
+interpretação mediante puro raciocínio lógico-dedutivo é consequência direta da decadência do 
+positivismo, que, por sua vez, é associada à derrota do fascismo na Itália e do nazismo na Alemanha. 
+Mudanças: teoria da norma, hermenêutica jurídica, teoria dos direitos fundamentais. 
+ 
+Houve um hiato antidemocrático que é uma reação ao constitucionalismo social. Antigamente se dizia que esse 
+período (1929-1939) era uma reação às crises liberais, mas muitos autores hoje dizem que esse período autoritário 
+foi uma reação ao Estado social.  
+ 
+Depois do final da Segunda Guerra, surge o constitucionalismo contemporâneo marcado pela decadência da 
+interpretação mediante puro raciocínio lógico-dedutivo, ou seja, os métodos interpretativos se desenvolveram 
+mais ainda. O positivismo, embora não tenha deixado do existir, foi enriquecido com elementos que são mais 
+próximos do jusnaturalismo, agregando elementos valorativos aos sistemas jurídicos. 
+ 
+ 
+ 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+5. O método de interpretação pela lógica do razoável 
+ 
+• 
+A expressão “lógica do razoável” é comumente atribuída a LUÍS RECASÉNS SICHES (1903-1977).  
+ 
+• 
+Filósofo nascido na Cidade da Guatemala, foi catedrático das universidades de Santiago, Salamanca, 
+Valladolid e Madrid.  
+ 
+• 
+Seu pensamento possui íntima conexão com a nova hermenêutica jurídica desenvolvida na segunda 
+metade do século XX, como decorrência do neoconstitucionalismo. 
+ 
+O razoável é aquilo que busca evitar o absurdo, sendo o oposto do absurdo. Nunca antes se falou tanto em 
+absurdo quanto na literatura pós-Guerra (Kafka, Camus, Chaplin e outros). 
+ 
+• 
+Para Siches, o emprego da lógica meramente formal seria insuficiente para a aplicação do Direito, que 
+deve levar em consideração as circunstâncias sociais e históricas de cada momento – e não apenas a 
+vontade “da lei” ou “do legislador” –, incorporando a razoabilidade como principal elemento.  
+ 
+• 
+Mais do que satisfazer premissas lógicas para se chegar a um resultado formalmente válido, o autor se 
+preocupa com a realização do valor “justiça” na interpretação jurídica. 
+ 
+Esse período é de baixa das ferramentas meramente formais e baixa da busca de um sentido estagnado, daquilo 
+que o legislador pensou no passado quando criou o texto. Existe naturalmente uma permeabilidade dos 
+sentimentos de justiça e dos aspectos morais, no sentido de razão pública. A moral, para não ficar parecendo uma 
+moral religiosa, o elemento formal é aliado com a ideia de razão pública. 
+ 
+• 
+O filósofo destaca o papel da equidade como elemento da lógica do razoável, por permitir, na aplicação 
+do Direito, a apreciação de circunstâncias não pensadas originariamente pelo legislador.  
+ 
+• 
+Reconhece o papel da tópica jurídica como método interpretativo legítimo, em que o aplicador do 
+Direito primeiramente busca a solução mais justa para o caso para, posteriormente, justificá-la nas 
+fontes jurídicas formais. 
+ 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+• 
+Esse movimento, para Siches, deve ser admitido, mas não há de buscar a fundamentação 
+exclusivamente na lógica formal – e sim no que pode ser considerado razoável, de acordo com as 
+circunstâncias fáticas do caso concreto. 
+ 
+Em determinados casos, é possível derrogar, deixar de aplicar regras jurídicas e aplicar a equidade. Falamos disso 
+quando estudamos o exemplo do ônibus com a placa de proibido de animais. A tópica jurídica é um método de 
+interpretação em que o julgador primeiro busca a solução mais justa de acordo com o critério de razoabilidade e 
+depois tenta justificar nas fontes jurídicas formais.  
+ 
+Ele olha para o caso e constata que é absurdo um cego não poder entrar com um cão-guia, assim o decidindo 
+antes de olhar para o direito. Depois ele olha para o direito e vê se consegue encaixar essa decisão nas fontes 
+formais. A lógica do razoável valoriza a equidade, a tópica jurídica e tenta prevenir o direito de soluções absurdas. 
+ 
+Bloco 2  
+ 
+• 
+A lógica do razoável possui sete marcas fundamentais:  
+• 
+a) ser limitada pela realidade concreta do mundo em que opera (aspecto histórico);  
+• 
+b) ser impregnada de valores (aspecto valorativo);  
+• 
+c) seus valores são concretos, vinculados a uma determinada situação humana (aspecto 
+concreto);  
+• 
+d) busca objetivos e finalidades no agir humano (aspecto teleológico);  
+• 
+e) as finalidades e os objetivos condicionam-se à realidade humana (aspecto cultural);  
+ 
+Ao se interpretar uma norma jurídica, deve levar em consideração a realidade histórica. Se o legislador proibiu 
+entrar com cachorros no ônibus em uma época em que sequer existia cão-guia, não podemos interpretar esse 
+texto levando em consideração o passado, senão desprezaremos o aspecto histórico. Tem um aspecto valorativo, 
+que é a conexão com a moral. Deve ser um aspecto concreto e não abstrato, transcendental ou religioso. 
+ 
+• 
+A lógica do razoável possui sete marcas fundamentais:  
+• 
+f) rege-se por razões de congruência e adequação (aspecto proporcional);  
+• 
+g) vincula-se aos ensinamentos extraídos da experiência humana e histórica (aspecto fático). 
+ 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+A melhor solução para um caso concreto é aquela solução que realize de forma proporcional o que se busca.  
+ 
+Qual é a diferença entre razoabilidade e proporcionalidade? 
+ 
+Razoabilidade vem do direito norteamericano (origem anglo-saxã), significando a proibição do absurdo, vedando 
+condutas arbitrárias. Proporcionalidade é uma noção germânica, alemã, que significa compatibilidade entre meios 
+e fins. São sinônimos em alguns aspectos, mas de origens distintas. 
+ 
+6. Interpretação constitucional, pré-compreensão e capacidades institucionais do intérprete 
+ 
+• 
+Um dos destaques da nova hermenêutica – com ampla influência de autores da fenomenologia, a 
+exemplo de MARTIN HEIDEGGER –, consiste no reconhecimento do papel central da chamada pré-
+compreensão dos intérpretes. Cuida-se também de uma decorrência direta do chamado “giro 
+linguístico” (“linguistic turn”) do século XX, tendo como referência autores da filosofia da linguagem, a 
+exemplo de LUDWIG WITTGENSTEIN. 
+ 
+Essa nova hermenêutica jurídica tem uma influência gigantesca da fenomenologia que tem como autor de 
+referência Martin Heidegger. A fenomenologia é um campo da filosofia que, entre outras coisas, reconhece o 
+papel da pré-compreensão dos intérpretes. Isso também é decorrência lógica do giro linguístico de autores como 
+Ludwig Wittgenstein.  
+ 
+Ambos reconhecem o papel da pré-compreensão dos intérpretes, ou seja, qualquer pessoa que vai interpretar 
+um texto jurídico para chegar em uma norma está inserida em uma realidade, tem seus vieses. Todo ser humano 
+é um agente histórico e já tem suas compreensões de justo e injusto, bem como suas experiências. 
+ 
+• 
+Pré-compreensão por Sarmento: “nenhum ser humano habita um vazio axiológico-cultural. Todos nós 
+somos seres enraizados, que compartilhamos ideias, valores e preconceitos com nossos semelhantes, 
+e não nos despimos deles na hora de interpretar e aplicar o Direito”. 
+• 
+Mas cuidado: “há uma diferença significativa entre reconhecer o papel da pré-compreensão na 
+hermenêutica jurídica e advogar que a fidelidade à pré-compreensão seja o caminho para a busca da 
+melhor resposta interpretativa no Direito, rejeitando qualquer método que permita o seu controle”. 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+• 
+E mais: “vivemos num mundo plural, complexo [...], em que não há mais uma única pré-compreensão 
+em cada sociedade, mas múltiplas cosmovisões [...]”. Logo, “se não há uma única pré-compreensão 
+socialmente aceita, [...] prescrever a fidelidade à pré-compreensão na hermenêutica jurídica liberar o 
+arbítrio individual de quaisquer amarras [...]”. O intérprete deve buscar a razão pública, e não uma 
+metafísica particular. 
+ 
+• 
+Capacidades institucionais. Os intérpretes do direito, com todas as suas pré-compreensões, não 
+raramente integram instituições. Qualidades e fragilidades próprias, além de atuarem de acordo com 
+procedimentos determinados.  
+ 
+• 
+Preocupações de DANIEL SARMENTO: uma boa teoria da interpretação não é aquela que parte de uma 
+idealização do intérprete, mas sim aquela que se baseia em uma visão realista sobre suas capacidades 
+institucionais. 
+ 
+• 
+Evita imagens romantizadas das capacidades institucionais dos variados agentes. 
+ 
+• 
+O tema da idealização do intérprete tem recebido especial atenção nos últimos anos, diante das 
+preocupações a respeito do ativismo judicial e do controle de políticas públicas. Waldron e a 
+juristocracia. 
+ 
+A fenomenologia e a filosofia da linguagem reconhecem essa ideia de pré-compreensão. Se cair em uma prova 
+que a fenomenologia e o giro linguístico reconhecem o papel da pré-compreensão dos intérpretes, você marca 
+verdadeiro, mas se cair em prova que ela advoga pela fidelidade à pré-compreensão, tem que marcar falso.  
+ 
+Uma coisa é dizer que a pré-compreensão dos intérpretes existe e outra coisa é dizer que a pré-compreensão tem 
+que ser reforçada e aplicada. Esses autores não estão dizendo que os intérpretes sempre devem seguir, consolidar 
+e repetir a pré-compreensão. Eles apenas dizem que isso existe no processo decisório.  
+ 
+O fato de alguém estar envolvido em uma realidade, ter seus valores e preconceitos não significa que deve decidir 
+fortalecendo tais preconceito, ou seja, o intérprete não precisa se livrar de todo tipo de amarra e ser livre para 
+fazer sua pré-compreensão prevalecer, ele tem que reconhecer que a sua pré-compreensão tem que ser refletida 
+e controlada porque ele deve exercer uma razão pública e não uma metafísica, uma moral particular. 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+Assim, temos o importante conceito das capacidades institucionais dos intérpretes. A pessoa que aplica o direito 
+é juiz, membro do MP, advogado, defensor público, legislador, analista, etc. Como tal, ele tem qualidades e 
+fragilidades próprias, além dos procedimentos e da cultura das instituições. A interpretação jurídica tem que evitar 
+ao máximo a idealização e romantização das capacidades institucionais.  
+ 
+O intérprete não pode idealizar a sua capacidade e nem sua instituição. O Poder Judiciário não pode romantizar e 
+achar que ele realiza justiça social. Isso atrai o que alguns autores, como Waldron, chamam de juristocracia, o que 
+pode gerar um ativismo excessivo legislativo do MP, etc. É importante reconhecer as próprias limitações como 
+agente público e as limitações da instituição com a qual está vinculado. 
+ 
+A hermenêutica constitucional costuma trazer algumas principais escolas interpretativas, que seriam os métodos. 
+Savigny chama de método histórico-gramatical-sistemático. 
+ 
+Bloco 3  
+ 
+7. Principais métodos da hermenêutica jurídica: 
+• 
+HERMENÊUTICO-CLÁSSICO ou JURÍDICO (Ernest Forsthoft) 
+• 
+CIENTÍFICO-ESPIRITURAL (Rudolf Smend) 
+• 
+TÓPICO-PROBLEMÁTICO (Theodor Viehweg) 
+• 
+HERMENÊUTICO-CONCRETIZADOR (Hesse) 
+• 
+NORMATIVO-ESTRUTURANTE (Friedrich Muller) 
+• 
+CONSTITUIÇÃO ABERTA (Peter Häberle). 
+ 
+O método hermenêutico-clássico ou jurídico aplica na interpretação constitucional os métodos clássicos de 
+interpretação das leis de Savigny, como o histórico, gramatical, lógico e sistemático, além do teleológico de Heck.  
+ 
+O método científico-espiritual acrescenta ao método hermenêutico clássico a necessidade de se levar em 
+consideração a realidade social subjacente, ou seja, para além dos métodos clássicos, precisamos ter em mente 
+também a realidade social subjacente. (função integradora da constituição) 
+ 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+O terceiro método é o tópico-problemático que parte do problema para a norma. Ele diz que o intérprete, quando 
+vai resolver um problema, primeiro é preciso analisar o caso concreto, pensar no que ele acha mais justo e depois 
+olha para a norma jurídica e tenta achar aquilo que fundamente o que ele já escolheu.  
+ 
+O método hermenêutico-concretizador é justamente o contrário do tópico-problemático. Hesse diz que primeiro 
+o intérprete precisa olhar a lei e aí achar na lei a melhor resposta ao caso concreto e é por isso que Hesse defende 
+que o intérprete jurídico tem que ser uma pessoa qualificada, deve haver um círculo fechado de intérpretes.  
+ 
+O método normativo-estruturante é aquele que diferencia texto, norma e realidade social, como o exemplo da 
+placa de proibido biquíni que pode significar coisas distintas a depender da realidade social em que está inserido. 
+Texto como “ponta do iceberg”, sendo um ponto de partida.  
+ 
+A constituição aberta de Häberle diz que todos são intérpretes constitucionais porque todo mundo é destinatário 
+das normas jurídicas. Quando você celebra um contrato, você está pensando nas limitações constitucionais às 
+relações contratuais. Esse método fundamenta a amplitude do debate no processo de controle de 
+constitucionalidade e nas ações coletivas. Por isso há audiências públicas e a participação de amicus curiae. Veja 
+que é o oposto do círculo fechado de intérpretes defendido por Hesse 
+ 
+8. A formação do ordenamento jurídico brasileiro 
+8.1 Introdução 
+▪ 
+A maior parte das constituições que tivemos não logrou limitar, de forma eficaz, a ação dos governantes 
+em favor dos governados. 
+▪ 
+Conturbado processo político, em que abundam golpes e desvios múltiplos das prescrições das 
+constituições vigentes. 
+▪ 
+Patologias sociais: patrimonialismo, autoritarismo, exclusão social e violação de direitos. 
+▪ 
+Desde 1988: período de estabilidade institucional. 
+ 
+8.2 A Constituição de 1824 
+▪ 
+Lembre-se: o constitucionalismo moderno tem forte influência da constituição de 1791 da França e de 
+1987 dos EUA. Ambas visavam a limitação de poder. 
+▪ 
+Antecedentes:  
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+▪ 
+a) 1808: vinda da Coroa portuguesa ao Brasil, com adoção de medidas reformistas (abertura dos 
+portos, revogação da proibição de manufaturas, impressão de jornais, fundação de escolas e 
+universidades, fundação do Banco do Brasil; 
+▪ 
+b) 1817: começa a pressão portuguesa pelo retorno da família real. 1820: revolução 
+constitucionalista de Porto, que objetiva o retorno de D. João VI, limitação do absolutismo e 
+redução da autonomia brasileira; 
+▪ 
+c) 1821: retorno de D. João VI, deixando o príncipe regente Pedro I; 
+▪ 
+d) Pressão pelo retorno de Pedro I, que resolve permanecer (dia do fico). Independência do Brasil 
+em 1822, proclamada por D. Pedro I. Separação do Reino Unido de Portugal, Brasil e Algarve; 
+▪ 
+e) Convocação de uma Assembleia Constituinte em 1822. Reunião em 1823. Ambiguidade: 
+impossibilidade de retorno ao absolutismo de outrora (conquistas liberais) + promessa de D. 
+Pedro de que a última palavra deveria ser sua. Prevalecimento do sentimento liberal 
+(“Constituição da Mandioca”). Dissolução em 1823. Dissolução por D. Pedro. 
+▪ 
+f) Nova Assembleia Constituinte que introduz a ideia do “Poder Moderador”, instituição central e 
+controvertida que dava amplos poderes ao Imperador. 
+ 
+▪ 
+Traços essenciais da Constituição de 1824: 
+▪ 
+a) Compromisso entre o liberalismo conservador e o absolutismo. Influência da Constituição 
+francesa de 1814, outorgada por Luís XVIII na Restauração; 
+▪ 
+b) Modelo censitário de direitos políticos; 
+▪ 
+c) Poder Moderador (releitura enviesada da teoria de Benjamin Constant); 
+▪ 
+d) Certa sensibilidade ao social, antecipando o direito aos “socorros públicos” e à instrução 
+primária gratuita; 
+▪ 
+e) Forma de governo: monarquia hereditária; 
+▪ 
+f) Inviolabilidade e sacralidade do Imperador (“constitucionalização do absolutismo”); 
+▪ 
+g) Religião oficial: católica, permitindo-se o culto doméstico de outras crenças. Regime do 
+padroado (clero = agente público); 
+▪ 
+Quatro poderes: L, E, J e PM. Legislativo bicameral (Câmara e Senado), com eleições indiretas. 
+Ausência de controle de constitucionalidade. Possibilidade de suspender magistrados; 
+▪ 
+Forma de Estado unitária, com divisão em províncias; 
+▪ 
+Generoso elenco de direitos individuais sem efetividade (liberdade de expressão, associação, 
+imprensa, propriedade etc.); 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+▪ 
+1840: início do 2º Reinado (Golpe de Maioridade de D. Pedro II aos 14 anos). Arremedo de 
+Parlamentarismo (Imperador + Presidente do Conselho de Ministros). 
+ 
+8.3 Constituição de 1891 
+▪ 
+Antecedentes: 
+▪ 
+Limitação e fim da escravidão (Lei Eusébio de Queiroz proscreve o tráfico em 1850; Lei do Ventre 
+Livre em 1871; Lei dos Sexagenários em 1885; Lei Áurea em 1888). Ausência de indenização aos 
+ex-proprietários; 
+▪ 
+Crise nas relações do Imperador com o clero (“a questão religiosa”) e o Exército (“a questão 
+militar”); 
+▪ 
+Perda de suporte do regime na maior parte dos segmentos sociais, inclusive a elite rural; 
+▪ 
+Militares: sob a chefia de Deodoro da Fonseca, promovem um movimento que resulta na 
+proclamação da República. O povo não passou de mero expectador; 
+▪ 
+Imperador e família real exilados na Europa; 
+▪ 
+Assembleia Constituinte de 1889: eleição direta e sem restrições censitárias. Elabora projeto de 
+Constituição revisado por Rui Barbosa, que o altera significativamente. Influência da Constituição 
+dos Estados Unidos. 
+ 
+▪ 
+Traços essenciais: 
+▪ 
+Encarnação, em um texto legal, da teoria liberal na sua pureza. 
+▪ 
+Novo nome: Estados Unidos do Brasil. 
+▪ 
+Mais enxuto texto que tivemos: 90 artigos. 
+▪ 
+Forma de Estado: federativa. Sistema de governo presidencialista. Legislativo bicameral eleito 
+diretamente. 
+▪ 
+Judiciário dual (Federal e estadual).. Supremo Tribunal Federal com 15 membros. Controle difuso 
+de constitucionalidade. 
+▪ 
+Direitos políticos amplos, salvo analfabetos, mendigos e praças militares. Sem restrição formal às 
+mulheres. 
+▪ 
+Vasto elenco de liberdades públicas: de religião, associação, expressão, reunião, locomoção, 
+profissional etc. Direito de propriedade. Garantias processuais e penais. Habeas corpus 
+constitucionalizado. Abolição de privilégios de nascimento (republicanismo). 
+▪ 
+Ausência de sensibilidade ao social. 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+▪ 
+Rigidez. 
+ 
+8.4 Constituição de 1934 
+▪ 
+Antecedentes: 
+▪ 
+Crise entre militares e Congresso (Deodoro o fecha em 1891 e depois renuncia) 
+▪ 
+Insatisfação do coronelismo local com a República Velha 
+▪ 
+Início da política do café com leite com Prudente de Morais (1894), porta-voz dos cafeicultores. 
+▪ 
+Fraude eleitoral generalizada. 
+▪ 
+Crise da política do café com leite: a) tenentismo de 1920, movimento militar contra fraudes 
+eleitorais e o poder das oligarquias; b) quebra da Bolsa de NY em 1929; c) tentativa de Washington 
+Luís de lançar o paulista Júlio Prestes como seu sucessor; d) Revolução de 1930: Getúlio Vargas 
+assume o governo. 
+▪ 
+Revolução constitucionalista de São Paulo de 1932: desejava a imediata reconstitucionalização do 
+país em face de um governo “provisório” de Vargas que já durava 2 anos. 
+▪ 
+1933: Assembleia Constituinte. CF promulgada (como a de 1891) 
+ 
+Bloco 5 
+ 
+▪ 
+Características: 
+▪ 
+Inaugura o constitucionalismo social, rompendo com o modelo liberal anterior 
+▪ 
+Influência da Constituição de Weimar de 1919 
+▪ 
+Por um lado: modelo cooperativo, com competências concorrentes entre U, EM e M 
+▪ 
+Por outro: centraliza temas na União (ex.: direito processual) 
+▪ 
+Justiça Eleitoral (criada por Vargas) prevista na CF 
+▪ 
+Amplo elenco de direitos, garantias e remédios constitucionais (inclusive o mandado de segurança 
+e a ação popular, novidades) 
+▪ 
+Previsão de direitos sociais e da disciplina da ordem econômica, da família, da educação e da 
+cultura 
+▪ 
+Direito ao salário-mínimo, limite de 8 horas de jornada de trabalho, repouso semanal 
+remunerado, férias anuais, indenização por justa causa etc. 
+ 
+ 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+8.5 Constituição de 1937 
+▪ 
+Antecedentes: 
+▪ 
+Perseguição a partidos políticos (ANL dissolvida) feita por Vargas 
+▪ 
+Eleições presidenciais marcadas para 1936 e a pretensão varguista do “continuísmo” 
+▪ 
+Estratagema ardiloso: Plano Cohen, divulgado pelo General Góes Monteiro. Congresso aprova 
+declaração de estado de guerra. Exército e PM cercam o Congresso e Vargas anuncia a outorga 
+da nova Carta. CF outorgada. 
+ 
+▪ 
+Características: 
+▪ 
+Redigida por Francisco Campos, de inspiração fascista 
+▪ 
+Influência da Carta Polaca de 1935 
+▪ 
+Dissolveu o PL e PE (inclusive nos estados) 
+▪ 
+Governo por meio de decretos-leis 
+▪ 
+Decretação de estado de emergência por tempo indeterminado 
+▪ 
+Suspensão de garantias constitucionais 
+▪ 
+Apesar de a Constituição prever um parlamento, ele não funcionou durante o Estado Novo 
+▪ 
+Previsão de censura de imprensa e pena de morte por crimes políticos 
+▪ 
+Manutenção dos direitos trabalhistas 
+▪ 
+Linha intervencionista-nacionalista 
+ 
+8.6 Constituição de 1946 
+▪ 
+Antecedentes: 
+▪ 
+Onda de constitucionalismo global que se seguiu ao fim da 2ª Guerra Mundial, com o fim de 
+regimes totalitários na Europa 
+▪ 
+Vargas edita a Lei Constitucional nº 09, convocando a eleição do parlamento, inclusive para 
+elaborar uma nova CF 
+▪ 
+Comissão Constituinte criada em 1945 
+ 
+▪ 
+Características: 
+▪ 
+Liberalismo democrático 
+▪ 
+CF analítica promulgada 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+▪ 
+Restaura o federalismo asfixiado pelo E. Novo 
+▪ 
+Similaridade com a CF de 1934 
+ 
+8.7. Constituições de 1967 e 1969 
+▪ 
+Antecedentes: 
+▪ 
+Mandato de Dutra sem maiores incidentes 
+▪ 
+Vargas eleito em 1950, aprofundando o trabalhismo com João Goulard 
+▪ 
+Eleição de Jânio Quadros em 1960 (Jango Vice) Renúncia de Jânio em 1961, com 7 meses de 
+governo. 
+▪ 
+Instabilidade política: parlamentarismo instituído em 1961 até o golpe de 1963, com o plebiscito. 
+Vitória de Jango na questão 
+▪ 
+Proximidade de Jango com a esquerda. Greves, polarização política, “Comício das Reformas” de 
+Jango em 1964, anunciando estatizações e desapropriações de terras improdutivas 
+▪ 
+Golpe de 1964. Assume Ranieri Mazzilli, presidente da Câmara 
+▪ 
+AI-1 (1964): convoca eleição indireta para escolha do Presidente e Vice pelo Congresso. 
+Homologação da escolha de Castelo Branco. Ampliação de poderes presidenciais no processo 
+legislativo. Poder de decretar estado de sítio. Suspensão de garantias de agentes públicos, 
+permitindo demissões e aposentadorias compulsórias, inclusive de ministros do STF. Suspensão 
+de direitos políticos. Cassação de mandatos. 
+▪ 
+AI-2 (1965): torna permanente a eleição indireta para o Executivo. Permite ao Presidente baixar 
+atos complementares dos atos institucionais, bem como decretos-leis. Amplia o STF (16 ministros) 
+▪ 
+AI-4: convoca uma Assembleia Constituinte (1966). 
+ 
+▪ 
+Características: 
+▪ 
+CF 1967: refletiu o propósito do grupo moderado, que era hegemônico durante o governo de 
+Castelo Branco. Reconstitucionalização limitada, em razão dos traços autoritários. O objetivo era 
+o de criar alguns limites para o exercício do poder, para, no futuro, devolvê-lo a civis. Fachada 
+liberal (direitos e garantias individuais formalmente reconhecidos). Eleições indiretas para PR. 
+▪ 
+CF 1969: pós-AI-5 em 1968, editado depois de a balança política se inverter durante o governo de 
+Costa e Silva (integrante da “linha-dura”).O AI-5 permitiu ao PR cassar mandatos e suspender 
+direitos políticos, demitir/aposentar agentes públicos. Suspendeu HC para crimes políticos. A CF, 
+outorgada pelos ministros da Marinha, Exército e Aeronáutica, consolida essa hipertrofia. Amplia 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+mandato do PR de 4 para 5 anos. Aumento do campo de incidência do decreto-lei. Restrição à 
+liberdade de expressão “contra costumes”. Manteve o AI-5. 
+ 
+9. Constitucionalismo norte-americano 
+▪ 
+Formação colonial: liberais/conservadores puritanos. Influências: John Locke e João Calvino. Busca por 
+mais liberdade religiosa e descontentamento com a reforma inglesa. Ideais iluministas. 
+▪ 
+Papel de John Locke como legislador colonial (Carolina). 
+▪ 
+Intensas rebeliões envolvendo indígenas e escravos. Ato para uma Melhor Ordenança e Governo dos 
+Negros (Carolina do Sul, 1740). 
+▪ 
+Busca por mais liberdade de imprensa. Papel destacado de Benjamin Franklin (Secretário da Assembleia 
+da Província da Pensilvânia), nascido em 1706, em Boston, MA. Filho de puritano.  
+▪ 
+“Plano da União” projeto de Franklin apresentado no Congresso de Albany em 1745, para ser 
+administrado por um “Presidente Geral”. Rejeitado por todos, por ser “muito democrático”. 
+▪ 
+Guerra Franco-indígena (1754-1763). Uma das fases da Guerra dos Sete Anos. Disputa entre ingleses, 
+franceses e espanhóis por terras americanas. Fim: Tratado de Paris (1763). Perda de possessões francesas 
+na América do Norte. 
+▪ 
+Consequências da Guerra: a) restrição à ocupação de terras indígenas, imposta pela Inglaterra; b) Lei da 
+Receita Pública Americana (ou “Lei do Açúcar”, 1764), que fortalecia a cobrança de tributos; c) retração 
+do crédito e depressão econômica; d) Lei do Selo (1765), que impunha a tributação de tudo que era 
+impresso; e) Lei do Chá (1773), que reafirmava o direito do Parlamento de cobrar tributos na colônia. 
+▪ 
+Resultado: Primeiro Congresso Continental (1774). Participação de delegados de doze das treze colônias. 
+Órgão representativo das colônias e embrião da independência. 
+▪ 
+Segundo Congresso Continental (1775). Declaração da Independência dos Estados Unidos (redigido por 
+Thomas Jefferson). Aprovado em 1776. Influência da Declaração de Direitos de Virgínia, do mesmo ano. 
+Indicação de George Washington como primeiro comandante do Exército Continental. 
+▪ 
+Fim da guerra: 1783, com o acordo de paz em Paris. Fim da escravidão na Inglaterra. Tensão escravista 
+nos EUA 
+ 
+9.1 A Constituição de 1987 
+▪ 
+Em 1787, adveio a Constituição dos Estados Unidos, pacificamente discutida e aprovada por um processo 
+constituinte, a Convenção Constitucional de Filadélfia (no estado da Pensilvânia), entre 25 de maio e 17 
+de setembro de 1787. Cuida-se da primeira e, até hoje, única constituição.  
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+▪ 
+Resultado de muitos princípios do Estado de Direito desenvolvidos na Europa ao longo dos séculos. 
+Importância dos “Papeis Federalistas”. 
+▪ 
+O problema escravista e a fugitive slave clause. 
+▪ 
+Principais características: a) Constituição escrita dotada de rigidez; b) ideia de supremacia da Constituição; 
+c) consagração da forma federativa de Estado; d) adoção de um regime político democrático e forma 
+republicana de governo; e) valorização do controle de constitucionalidade; f) sistema de freios e 
+contrapesos. 
+▪ 
+Bill of Rights americano (10 primeiras emendas): 1791. liberdade de expressão, religião, imprensa, 
+associação, direito de petição, porte de armas, devido processo, vedação do "bis in idem" etc. 
+▪ 
+O sistemas judiciários estaduais e federal. 
+▪ 
+SCOTUS: o judicial review no caso Marbury vs. Madison (1803). 
+▪ 
+A questão escravista em Dred Scott v. Sandford (1857) e a Guerra de Sesseção (1861 a 1865). 
+▪ 
+A vedação da escravidão na XIII Emenda (1865) e as Jim Crow laws. O Caso Plessy v. Ferguson (1896).  
+▪ 
+O movimento dos civil rights e o fim da segregação racial em Brown v. Board of Education of Topeka (de 
+1954)  
+▪ 
+O devido processo substantivo em Lochner v. New York  (1905). 
+ 

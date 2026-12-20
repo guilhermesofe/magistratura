@@ -1,0 +1,479 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+BARNEY BICHARA 
+DIREITO ADMINISTRATIVO 
+AULA 2 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+ 
+Sumário: 
+● 
+INTERPRETAÇÃO DO DIREITO ADMINISTRATIVO 
+● 
+LINDB  
+● 
+FONTES DO DIREITO ADMINISTRATIVO  
+● 
+SISTEMAS ADMINISTRATIVOS  
+● 
+ADMINISTRAÇÃO PÚBLICA  
+ 
+ 
+ 
+ 
+Tema: Introdução ao Direito Administrativo 
+Bloco 1 
+ 
+5 - INTERPRETAÇÃO DO DIREITO ADMINISTRATIVO (CONTINUAÇÃO) 
+Na aula passada, o professor ensinou que, inicialmente, as premissas para interpretar o direito administrativo 
+foram dadas pela doutrina. Entretanto, em 2018, o legislador incluiu essas premissas na LINDB. 
+ 
+✔ O professor destaca que, com a alteração da LINDB em 2018, foram incluídas normas referentes à 
+interpretação e à aplicação do Direito Público, do qual faz parte o Direito Administrativo.  
+ 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+✔ Assim sendo, atualmente, há a positivação de normas relativas à interpretação e à aplicação do Direito 
+Administrativo. Entretanto, muito antes da alteração da LINDB, várias premissas interpretativas já haviam 
+sido consagradas pela doutrina. 
+ 
+a) Reconhecimento de uma relação jurídica de desigualdade entre a Administração e os administrados: 
+interpretar o Direito Administrativo é reconhecer que a relação jurídico-administrativa é desigual. 
+Por ocasião dessa desigualdade, há prerrogativas/poderes em favor da Administração. 
+ 
+b) Reconhecimento de uma presunção de legitimidade dos atos da Administração: interpretar o Direito 
+Administrativo é reconhecer que existe uma presunção de legitimidade dos atos da Administração (presunção 
+relativa em favor da Administração). 
+Essa premissa se desdobra em várias consequências. Exemplos: o ato administrativo é autoexecutório; mesmo 
+inválido, o ato produz efeitos (como se válido fosse). 
+ 
+c) Reconhecimento de poderes discricionários para a Administração Pública atender ao interesse público 
+A doutrina nunca foi uníssona sobre a expressão o “poder discricionário”. Poder discricionário é a liberdade de 
+que a administração dispõe para decidir. 
+ 
+Alguns doutrinadores não utilizam a expressão “poder discricionário”. Segundo eles, tecnicamente, seria mais 
+adequado falar em discricionariedade.  
+ 
+Existem dois tipos de discricionariedade: 
+● Discricionariedade Administrativa; 
+● Discricionariedade Técnica. 
+  
+Discricionariedade Administrativa – É a liberdade que a lei dá à Administração para essa tomar decisões 
+administrativas a partir de um juízo de oportunidade e conveniência. 
+Exemplo: Concurso para o TJ do RS – As matérias constantes dos editais serão definidas pelo próprio órgão, de 
+modo discricionário. 
+ 
+Discricionariedade técnica – É a liberdade que a lei dá à Administração para decidir o que é melhor para o 
+interesse público a partir de critérios técnicos. 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+✔ Neste caso, a Administração precisa recorrer a informações técnicas/científicas para decidir. 
+Exemplo: Compete à ANVISA fazer o registro de vacinas. Neste caso, a ANVISA, antes de registrar (ou não) recorre 
+a dados técnicos e pode decidir positivamente ou negativamente.  Trata-se de discricionariedade técnica. 
+✔ Neste exemplo, a autoridade administrativa tem liberdade para decidir, mas o critério utilizado para tal é 
+técnico e não meramente administrativo.  
+ 
+OBS: Hipóteses nas quais a norma reconhece discricionariedade à Administração 
+ 
+1. Quando a lei expressamente reconhece. 
+Exemplos: Cargos de provimento em comissão; casos de dispensa de licitação. 
+ 
+2. Quando a lei não é capaz de descrever todas as situações enfrentadas pela Administração. 
+Segundo o princípio da legalidade, a Administração faz o que a lei manda. Entretanto, a lei não capaz de 
+descrever todas as situações enfrentadas pela Administração, cabendo a esta, diante de determinada 
+situação, decidir como agirá (DE MODO DISCRICIONÁRIO) 
+Exemplo: art. 74 da Lei 14.133/2021 - Neste caso, o legislador exemplificou os casos em que a competição 
+seria inviável, já que não é possível estabelecer todas as hipóteses de inviabilidade. 
+Atenção: Na inexigibilidade de licitação, a discricionariedade não está na escolha entre fazer ou não fazer 
+a licitação, mas sim no poder para aferir a viabilidade da competição. 
+ 
+3. Quando a lei atribui uma competência e não descreve o modo de exercê-la. 
+Neste caso, a lei atribui uma determinada competência à Administração, mas não fixa o modo de exercê-
+la. Neste caso, o modo de exercício é discricionário. 
+Exemplo: o Ibama multará quem desrespeitar a legislação ambiental em até 5 milhões de reais. O modo 
+pode ser uma multa de 1 real até o teto. 
+ 
+Bloco 2 
+ 
+Obs.: Limites à discricionariedade administrativa: 
+1. O Princípio da Legalidade – Só há discricionariedade administrativa nos estritos limites da lei.  
+2. O Princípio da razoabilidade e proporcionalidade – As decisões administrativas sempre devem ser 
+razoáveis e proporcionais. 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+3. O Princípio da motivação – A Administração precisa justificar suas decisões, indicando motivos de fato e 
+de direito. 
+4. A responsabilidade pessoal do agente público – com os poderes vêm as responsabilidades. 
+Segundo o professor, a concretização de direitos fundamentais também é um limitador à 
+discricionariedade administrativa (exemplo: a situação precária dos presídios brasileiros). 
+ 
+d) A Lei de Introdução às Normas do Direito Brasileiro - Decreto-Lei nº 4.657/1942  
+conforme já dito, os critérios para interpretar o direito administrativo foram construídos pela doutrina. 
+A LINDB foi alterada em 2018 para positivar essas regras de interpretação. A LINDB estabeleceu, em nível 
+legislativo, regras de aplicação e interpretação do D. Administrativo, para proteger a segurança jurídica. 
+ 
+✔ A LINDB é uma lei nacional e é válida para todos. 
+✔ A LINDB é uma lei sobre as leis. 
+ 
+Decreto-Lei nº 4.657, art. 20: “Nas esferas administrativa, controladora e judicial, não se decidirá com base em 
+valores jurídicos abstratos sem que sejam consideradas as consequências práticas da decisão. 
+Parágrafo único. A motivação demonstrará a necessidade e a adequação da medida imposta ou da invalidação de 
+ato, contrato, ajuste, processo ou norma administrativa, inclusive em face das possíveis alternativas.” 
+ 
+✔ A Administração deve considerar as consequências práticas da decisão. 
+✔ Os princípios têm força normativa. 
+✔ Valores jurídicos abstratos são princípios (ideias abstratas e fundamentais). 
+✔ A LINDB amplia o espectro da motivação. 
+✔ Motivação é a indicação dos pressupostos de fato e de direito que determinam a prática do ato. A 
+motivação deve indicar a necessidade e adequação do ato. 
+✔ Obs.: A proporcionalidade no direito alemão se decompõem em necessidade, adequação e 
+proporcionalidade em sentido estrito. 
+ 
+Bloco 2 
+Bloco 3 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+Decreto-Lei nº 4.657, art. 22: “Na interpretação de normas sobre gestão pública, serão considerados os obstáculos 
+e as dificuldades reais do gestor e as exigências das políticas públicas a seu cargo, sem prejuízo dos direitos dos 
+administrados.” 
+ 
+✔ A LINDB quer definir um equilíbrio entre o interesse dos administrados e a realidade enfrentada pela 
+Administração. 
+✔ As limitações reais do gestor são orçamentárias, técnicas e de pessoal.  
+✔ Obs.: Existe uma pressão muito grande em torno da Administração para que ela aja no sentido de 
+concretizar direitos do cidadão. Entretanto, a LINDB foi alterada para visualizar as reais dificuldades do 
+gestor. 
+✔ O professor destaca que a mesma sociedade civil/imprensa que demanda uma atuação eficiente do 
+Estado é aquela que reclama de gastos públicos. 
+✔ Administrar é gerir escassez. 
+ 
+Decreto-Lei nº 4.657, art. 23: “A decisão administrativa, controladora ou judicial que estabelecer interpretação 
+ou orientação nova sobre norma de conteúdo indeterminado, impondo novo dever ou novo condicionamento de 
+direito, deverá prever regime de transição quando indispensável para que o novo dever ou condicionamento de 
+direito seja cumprido de modo proporcional, equânime e eficiente e sem prejuízo aos interesses gerais.” 
+ 
+✔ A lei exige norma de transição. 
+✔ Quando a questão envolve interpretação de normas relativas à gestão pública, aqueles que interpretam 
+e aplicam a norma devem observar as limitações reais do gestor e os direitos dos administrados. 
+✔ Cada governo pode fazer uma nova interpretação, segundo o professor. 
+✔ O professor destaca que um novo governo implica nova Administração. O governo aponta o fim e a 
+Administração aplica a lei ao caso concreto para alcançar esse fim. 
+✔ Muitas vezes, a lei traz conteúdos indeterminados e isso revela a discricionariedade da Administração. 
+Entretanto, nessa toada, a mudança de governo, muitas vezes, gera nova interpretação de leis e normas, 
+e isso muda o rumo do país. 
+ 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+Decreto-Lei nº 4.657, art. 24: “A revisão, nas esferas administrativa, controladora ou judicial, quanto à validade 
+de ato, contrato, ajuste, processo ou norma administrativa cuja produção já se houver completado levará em 
+conta as orientações gerais da época, sendo vedado que, com base em mudança posterior de orientação geral, se 
+declarem inválidas situações plenamente constituídas. 
+Parágrafo único.  Consideram-se orientações gerais as interpretações e especificações contidas em atos públicos 
+de caráter geral ou em jurisprudência judicial ou administrativa majoritária, e ainda as adotadas por prática 
+administrativa reiterada e de amplo conhecimento público.” 
+ 
+✔ Imagine o ato administrativo X, que foi praticado em determinado contexto. Ele foi praticado com base 
+nas orientações gerais da época que, agora, mudaram. Esse ato não será anulado. 
+✔ Isso ocorre para evitar que a alternância de poder prejudique os administrados. 
+✔ Consideram-se orientações gerais as interpretações e especificações contidas em atos públicos de caráter 
+geral ou em jurisprudência judicial ou administrativa majoritária, e ainda as adotadas por prática 
+administrativa reiterada e de amplo conhecimento público (costumes). 
+ 
+6. FONTES DO DIREITO ADMINISTRATIVO 
+O direito é obra social, é construído pelo homem. 
+Fonte é de onde o direito nasce/surge. O direito é resultado da construção humana. 
+ 
+a) Doutrina Tradicional 
+A doutrina tradicional sempre dividiu as fontes do Direito em primárias e secundárias. 
+ 
+✔ Fonte primária é a matriz, ou seja, é de onde surge o Direito.  
+A fonte primária do Direito Administrativo é a lei, entendida em seu sentido amplo e abrangendo todas 
+as normas jurídicas produzidas pelo Estado: Constituição, emendas à Constituição, as leis em sentido 
+estrito (ato legislativo que depende de sanção do Executivo), as resoluções legislativas, as MPs, os 
+decretos-legislativos e os regulamentos administrativos. 
+ 
+✔ Fontes secundárias complementam as fontes primárias, suprindo os espaços não preenchidos pela lei. 
+o O Direito não comporta lacunas.  
+o As fontes secundárias não podem contrariar a fonte primária e nem ir além dela. 
+ 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+São fontes secundárias:  
+● A doutrina – Direito Administrativo enquanto ciência do Direito. 
+● A jurisprudência – o conjunto de decisões reiteradas de tribunais no mesmo sentido. A 
+jurisprudência nacionaliza o direito administrativo. 
+● Os costumes – são os comportamentos reiterados que se desenvolvem a partir da crença de que 
+há previsão legal.  
+ 
+O professor destaca que a jurisprudência tem ganhado cada vez mais espaço como fonte do direito. 
+✔ Nos últimos tempos, a jurisprudência acabou ganhando uma maior importância no Direito brasileiro. 
+Neste contexto, surgiram as súmulas vinculantes, os recursos extraordinários com repercussão geral 
+reconhecida, entre outros.  
+ 
+b) Maria Sylvia Di Pietro 
+Diante dessas transformações ocorridas, Maria Sylvia Zanella Di Pietro propõe a classificação das fontes do Direito 
+Administrativo em duas categorias:  
+ 
+Bloco 4 
+ 
+1º. Fontes Supranacionais: normas que nascem fora do Estado brasileiro. 
+ 
+● Os tratados e as convenções - Surgem em âmbito externo, mas ingressam no ordenamento jurídico 
+brasileiro à medida que o Brasil deles participa e, internamente, ratifica-os. 
+Exemplo: Convenção Interamericana de Direitos Humanos. 
+● Princípios Jurídicos Supranacionais – Trata-se dos princípios que qualquer povo civilizado reconhece. Eles 
+não dependem de previsão no ordenamento jurídico interno. 
+Exemplos: proibição do tribunal de exceção; princípio do devido processo legal. 
+ 
+2º. Fontes Nacionais: criam o Direito Administrativo e têm origem no ordenamento jurídico brasileiro. 
+ 
+● Fontes formais – São as normas estatais (atos normativos do Estado). Elas criam o D. Administrativo. 
+Equivalem à fonte primária. 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+São fontes formais do Direito Administrativo: a Constituição, as emendas à Constituição, as leis, as 
+resoluções legislativas, os decretos legislativos etc. (leis em sentido amplo).  
+Observação: a jurisprudência é fonte quando as decisões se propagam para além das partes iniciais do 
+processo de origem (força vinculante das decisões).  
+ 
+● Fontes materiais – À medida em que se aplica o direito, este é criado. 
+Equivalem à fonte secundária. 
+O Direito Administrativo nasce à medida em que ele é aplicado.  
+São fontes materiais: a doutrina, a jurisprudência (quando não possui efeitos vinculantes), os costumes e 
+os princípios gerais de direito brasileiro. 
+ 
+OBS: Hipóteses que a jurisprudência é fonte formal 
+1º. Sentenças com efeito “erga onmes” nas ações coletivas, na ação popular, ação civil pública, mandado de 
+segurança coletivo. 
+2º. Súmulas de Efeito Vinculante – art. 102 §2º da CF (EC 45/2004) e Lei 14.417/2006. 
+3º. Repercussão Geral (art. 1.035 do NCPC). 
+  
+7. SISTEMAS ADMINISTRATIVOS 
+Neste ponto, o professor retoma a aula 1. 
+Como visto, com a Revolução Francesa, nasce o chamado Estado de Direito. Este é aquele submisso à lei. 
+Apesar de o Estado ser soberano para legislar (império da lei), ele deveria criar normas a serem observadas por 
+todos, inclusive pelo próprio Estado. Neste caso, foi necessário criar instrumentos de controle do Estado. 
+ 
+Submeter o Estado à lei significou garantir a proteção do indivíduo, de suas liberdades e da propriedade contra o 
+arbítrio do Estado. Neste momento, nasceu o princípio da legalidade e se iniciou a formação de uma nova 
+disciplina jurídica, cujo objetivo era limitar o poder do Estado e proteger as liberdades individuais. 
+Além disso, nasce o controle jurisdicional, que se caracteriza pela definitividade de sua atuação. 
+ 
+O Estado de direito repousa sobre dois grandes pilares: 
+● Legalidade; e 
+● Controle judicial – Denominado de sistemas administrativos. 
+O Estado exerce jurisdição e esta consiste em aplicar a lei ao caso concreto com força de definitividade. 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+a) Conceito: sistemas administrativos são mecanismos de controle jurisdicional dos atos do Poder Público.  
+✔ Trata-se de meios para garantir o Estado de Direito. 
+ 
+b)  Modalidades (duas): 
+ 
+1º - Sistema Francês ou Sistema do Contencioso Administrativo - Neste sistema, existem duas jurisdições: há uma 
+jurisdição comum e há uma jurisdição administrativa. 
+ 
+A jurisdição comum aplica o direto privado. A jurisdição administrativa aplica o direito público. 
+● Assim sendo, se a lide (conflito de interesses qualificado por uma pretensão resistida) ocorre entre 
+particulares, a jurisdição comum é a competente para processar, julgar e decidir. 
+ 
+Se a lide ocorre entre o Estado e o cidadão, a jurisdição administrativa é a competente para processar, julgar e 
+decidir com força de definitividade. 
+ 
+✔ Cabe à jurisdição administrativa o controle judicial dos atos da Administração. 
+✔ Na França, a jurisdição administrativa se chama Conselho de Estado.  
+ 
+2º- Sistema Inglês ou Sistema Judiciário  
+ 
+No sistema inglês, há a common law, ou seja, o direito é comum. Neste caso, existe apenas um direito para o 
+Estado e para o cidadão.  
+Não há divisão entre o direito público e o privado na common law. 
+Se o direito é comum, há apenas uma jurisdição, monopolizada pelo Poder Judiciário. 
+ 
+Neste sistema, o Poder Judiciário monopoliza a jurisdição, ou seja, somente o Poder Judiciário exerce, de forma 
+típica, a jurisdição. 
+ 
+✔ Só existe uma jurisdição e, portanto, ela exerce o controle judicial de qualquer ato (inclusive dos atos do 
+Estado). 
+ 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+OBS: No Brasil, desde que a República foi formada, as constituições positivaram o sistema inglês - Art. 5º, XXXV 
+da CF/88. 
+ 
+✔ Desde a Proclamação da República, todas as constituições brasileiras (inclusive a de 1988) positivaram o 
+sistema inglês, ou o sistema da unicidade da jurisdição. Neste caso, a lei não excluirá da apreciação do 
+Poder Judiciário lesão ou ameaça a direito. 
+ 
+✔ O Direito Administrativo brasileiro é diretamente influenciado pelo direito francês, mas, quanto ao 
+sistema de controle da Administração, sempre se adotou o sistema inglês, 
+ 
+Bloco 5 
+ 
+8. ADMINISTRAÇÃO PÚBLICA 
+A “Administração Pública” é o objeto do Direito Administrativo e, portanto, é necessário definir o conceito desta 
+expressão. 
+ 
+a) Administração Pública em Sentido Amplo:  a expressão “Administração Pública”, em sentido amplo, refere-se 
+ao governo e à Administração em sentido estrito. 
+ 
+Governo   +   Administração Pública em sentido estrito. 
+ 
+b) Governo: esta palavra comporta dois significados: 
+ 
+1º - Sentido Objetivo: Nesse sentido, o governo é uma das atividades estatais. 
+No sentido objetivo, governo é a função de governar. Trata-se de atividade política (uma das atividades essenciais 
+do Estado). 
+✔ Em sentido objetivo, governo é uma das finalidades do Estado (ao lado da jurisdição, da administração e 
+da legislação). 
+✔ Exemplo: declarar guerra; celebrar paz. 
+✔ O Estado exerce funções de governo - função política. 
+ 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+A partir dessa ideia, Celso Antônio Bandeira de Mello conceitua agente político. Para o autor, agente político é o 
+agente público encarregado de exercer a atividade política. 
+Trata-se do agente público constitucionalmente encarregado de dirigir o Estado. 
+ 
+Para Celso Antônio Bandeira de Mello, são agentes políticos: chefes do poder executivo e vices; auxiliares 
+imediatos, e parlamentares. 
+Observação: Celso Antônio Bandeira de Mello afirma que o magistrado não é agente político, pois a sua função 
+estatal é a jurisdição (e não atividade de governo). 
+ 
+2º - Sentido Subjetivo  
+Em sentido subjetivo, governo são os órgãos constitucionais encarregados de exercer a função política. 
+O governo dirige. A Administração executa. 
+O governo aponta o fim. A Administração aplica a lei ao caso concreto para viabilizar esse fim. 
+O governo é a atividade estatal superior, que forma a vontade do Estado. A Administração executa. 
+ 
+No ordenamento jurídico brasileiro, a atividade de governo é dividida basicamente entre dois órgãos: Poder 
+Executivo e Poder Legislativo. 
+ 
+Exemplo 1: quem declara a guerra é o Presidente da República (Poder Executivo), autorizado pelo Congresso 
+Nacional (Poder Legislativo). 
+ 
+Exemplo 2: o chefe do Poder Executivo assina o tratado internacional, mas este só entra no ordenamento jurídico 
+se o Poder Legislativo o ratificar. 
+ 
+c) Administração Pública em Sentido Estrito 
+A expressão “Administração Pública” em sentido estrito é uma expressão que exclui do seu alcance a ideia de 
+governo. Isso porque, se se incluir o governo, há a “Administração Pública” em sentido amplo. 
+ 
+A Administração Pública em Sentido Estrito é um objeto do D. administrativo, pois o governo é matéria do D. 
+constitucional. 
+ 
+1º Sentido Objetivo: a Administração Pública é a função administrativa (uma das funções essenciais do Estado). 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+2º Sentido Subjetivo: a Administração Pública são os órgãos encarregados de desempenhar a função 
+administrativa.  
+✔ São os órgãos públicos (adm. direta) e as entidades (adm. indireta) incumbidos de exercer a atividade 
+administrativa.  
+ 
+Como visto, a expressão “Administração Pública” em sentido objetivo é a própria atividade administrativa.  
+ 
+A atividade administrativa, segundo a doutrina, desdobra-se em 4 atividades: 
+▪ 
+Serviços Públicos – atividade prestada pelo Estado ou por quem lhe faça as vezes, para satisfazer 
+necessidades coletivas ou oferecer vantagens à coletividade. 
+▪ 
+Poder de Polícia – atividade administrativa que consiste em limitar/restringir exercício de direito 
+individual em favor do bem comum. 
+▪ 
+Fomento – atividade que consiste em estimular atividades privadas de interesse público. 
+▪ 
+Intervenção (indireta) no Domínio Econômico. 
+ 
+Observações: 
+Sentido Subjetivo: é sinônimo de formal. 
+Sentido objetivo: é sinônimo de material. 
+ 
+OBS.: Intervenção no domínio econômico 
+A intervenção no domínio econômico pode ocorrer de maneira direta e de maneira indireta. 
+ 
+1º Direta – exploração de atividade econômica. 
+O Estado pode intervir na atividade econômica de duas formas: em regime de livre iniciativa e em regime de 
+monopólio (art. 1731 e 1772 CF/88). 
+ 
+1 CF, art. 173, caput: “Ressalvados os casos previstos nesta Constituição, a exploração direta de atividade 
+econômica pelo Estado só será permitida quando necessária aos imperativos da segurança nacional ou a relevante 
+interesse coletivo, conforme definidos em lei.” 
+2 CF, art. 177, incisos: “Constituem monopólio da União: 
+I - a pesquisa e a lavra das jazidas de petróleo e gás natural e outros hidrocarbonetos fluidos; 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+2º. Indireta – regulação – art. 177, §2º, II CF/883 - Neste caso, o estado regula o mercado. 
+Essa distinção é importante porque a CF informa que o estado não explorará diretamente a atividade econômica, 
+salvo para atender aos imperativos da segurança nacional ou a relevante interesse coletivo. Neste caso, fará isso 
+por intermédio de empresas públicas e sociedades de economia mista. 
+✔ A empresa pública e a sociedade de economia mista são Adm. Pública em sentido subjetivo, pois 
+integram a administração indireta. 
+✔ Exemplo: o Banco do Brasil é Adm. Pública em sentido subjetivo, mas a atividade por ele exercida não é 
+atividade administrativa, mas sim exploração da atividade econômica. 
+ 
+ 
+ 
+II - a refinação do petróleo nacional ou estrangeiro; 
+III - a importação e exportação dos produtos e derivados básicos resultantes das atividades previstas nos incisos 
+anteriores; 
+IV - o transporte marítimo do petróleo bruto de origem nacional ou de derivados básicos de petróleo produzidos 
+no País, bem assim o transporte, por meio de conduto, de petróleo bruto, seus derivados e gás natural de qualquer 
+origem; 
+V - a pesquisa, a lavra, o enriquecimento, o reprocessamento, a industrialização e o comércio de minérios e 
+minerais nucleares e seus derivados, com exceção dos radioisótopos cuja produção, comercialização e utilização 
+poderão ser autorizadas sob regime de permissão, conforme as alíneas b e c do inciso XXIII do caput do art. 21 
+desta Constituição Federal.         (Redação dada pela Emenda Constitucional nº 49, de 2006)” 
+3 CF, art. 177, §2º, II: “ A lei a que se refere o § 1º disporá sobre:         (Incluído pela Emenda Constitucional nº 9, 
+de 1995) 
+(...) II - as condições de contratação;” 

@@ -1,0 +1,1061 @@
+DIREITO ADMINISTRATIVO – BARNEY BICHARA
+Aula 10
+
+ORGANIZAÇÃO ADMINISTRATIVA
+@barneybichara
+
+1.
+CONCENTRAÇÃO E DESCONCENTRAÇÃO
+2.
+CENTRALIZAÇÃO E DESCENTRALIZAÇÃO
+
+3.
+FORMAS DE DESCENTRALIZAÇÃO
+A. Descentralização geográfica ou territorial
+B. Descentralização técnica, por serviços ou funcional
+C. Descentralização por colaboração ou delegação
+
+4.
+FORMAS DE DELEGAÇÃO
+A. Concessão de Serviços Públicos
+B. Permissão de Serviços Públicos
+C. Autorização de Serviços Públicos
+
+A. Concessão de Serviços Públicos:
+1º . Concessão Comum de Serviços Públicos – LEI 8.987/95
+•
+Concessão de Serviços Públicos
+•
+Concessão de Obra Pública
+2º. Concessão Especial de Serviços Públicos – LEI 11.079/04
+•
+PPP Patrocinada
+•
+PPP Administrativa
+
+PERMISSÃO DE SERVIÇOS PÚBLICOS – LEI 8.987/1995
+Art. 2º
+IV - PERMISSÃO DE SERVIÇO PÚBLICO: a delegação, a título precário,
+mediante licitação, da prestação de serviços públicos, feita pelo poder
+concedente à pessoa física ou jurídica que demonstre capacidade para
+seu desempenho, por sua conta e risco.
+
+Art. 40 - A PERMISSÃO DE SERVIÇO PÚBLICO será formalizada
+mediante contrato de adesão, que observará os termos desta Lei, das
+demais normas pertinentes e do edital de licitação, inclusive quanto à
+precariedade e à revogabilidade unilateral do contrato pelo poder
+concedente.
+Parágrafo único. Aplica-se às permissões o disposto nesta Lei.
+
+C. Autorização Públicos
+OBS: Concessão, permissão e autorização de uso de bem público
+
+5.
+ADMINISTRAÇÃO DIRETA
+A. Conceito
+1º. Sentido Amplo
+2º. Sentido Estrito
+
+CONSTITUIÇÃO 1988
+Art. 37 A administração pública direta e indireta de qualquer dos Poderes
+da União, dos Estados, do Distrito Federal e dos Municípios obedecerá
+aos princípios de legalidade, impessoalidade, moralidade, publicidade e
+eficiência e, também, ao seguinte:
+
+DL 200/1967
+Art. 4° A Administração Federal compreende:
+I - A ADMINISTRAÇÃO DIRETA, que se constitui dos serviços integrados
+na estrutura administrativa da Presidência da República e dos Ministérios
+
+B. Teoria do Órgão
+•
+OBS: Princípio da Imputação Volitiva
+•
+OBS: A Teoria do Órgão significou uma evolução em relação a Teoria
+do Mandato e à Teoria da Representação
+
+C. Conceito de Órgãos Públicos
+LEI 9.784/1999
+Art. 1º
+§ 2º Para os fins desta Lei, consideram-se:
+I - órgão - a unidade de atuação integrante da estrutura da Administração
+direta e da estrutura da Administração indireta;
+
+D. Criação e Extinção de Órgãos Públicos
+CONSTITUIÇÃO 1988
+Art. 48. Cabe ao Congresso Nacional, com a sanção do Presidente da
+República, não exigida esta para o especificado nos arts. 49, 51 e 52,
+dispor sobre todas as matérias de competência da União, especialmente
+sobre:
+XI – criação e extinção de Ministérios e órgãos da administração pública
+
+Art. 84. Compete privativamente ao Presidente da República:
+VI – dispor, mediante decreto, sobre:
+a)
+organização e funcionamento da administração federal, quando não
+implicar aumento de despesa nem criação ou extinção de órgãos
+públicos;
+b)
+extinção de funções ou cargos públicos, quando vagos;
+
+E.
+Principal Caraterísticas de Órgãos Público
+INSTRUÇÃO NORMATIVA RFB Nº 1863/2018
+Art. 4º São também obrigados a se inscrever no CNPJ:
+I - órgãos públicos de qualquer dos Poderes da União, dos estados, do
+Distrito Federal e dos municípios, desde que se constituam em unidades
+gestoras de orçamento.
+
+F. Capacidade Processual
+CÓDIGO DE DEFESA DO CONSUMIDOR
+Art. 81. A defesa dos interesses e direitos dos consumidores e das vítima
+poderá ser exercida em juízo individualmente, ou a título coletivo.
+Parágrafo único. A defesa coletiva será exercida quando se tratar de:
+(...)
+
+Art.
+82.
+Para
+os
+fins
+do
+art.
+81,
+parágrafo
+único,
+são
+legitimados
+concorrentemente:
+I - o Ministério Público,
+II - a União, os Estados, os Municípios e o Distrito Federal;
+III - as entidades e órgãos da Administração Pública, direta ou indireta, ainda
+que sem personalidade jurídica, especificamente destinados à defesa dos
+interesses e direitos protegidos por este código;
+IV - as associações legalmente constituídas há pelo menos um ano e que incluam
+entre seus fins institucionais a defesa dos interesses e direitos protegidos por
+este código, dispensada a autorização assemblear.
+
+LEI 7.347/85
+Art. 5º Têm legitimidade para propor a ação principal e a ação cautelar
+I - o Ministério Público;
+II - a Defensoria Pública;
+(...)
+
+INFORMATIVO 851 STF
+Adotou, para tanto, o entendimento fixado no julgamento da ADI 1557/DF (DJ de
+18.6.2004) e da ADI 94/RO, no sentido de reconhecer a possibilidade de
+existência de procuradorias especiais para representação judicial de assembleia
+legislativa e de tribunal de contas nos casos em que necessitem praticar em juízo,
+em nome próprio, uma série de atos processuais na defesa de sua autonomia e
+independência em face dos demais poderes, as quais também podem ser
+responsáveis pela consultoria e pelo assessoramento jurídico de seus demais
+órgãos. (ADI-4070)
+Súmula 525 STJ - A Câmara de Vereadores não possui personalidade jurídica,
+apenas personalidade judiciária, somente podendo demandar em juízo para
+defender os seus direitos institucionais.
+
+G. Capacidade Contratual
+CONSTITUIÇÃO 1988
+Art. 37, § 8º A autonomia gerencial, orçamentária e financeira dos órgãos
+e entidades da administração direta e indireta poderá ser ampliada
+mediante contrato, a ser firmado entre seus administradores e o poder
+público, que tenha por objeto a fixação de metas de desempenho para o
+órgão ou entidade, cabendo à lei dispor sobre:
+I - o prazo de duração do contrato;
+II - os controles e critérios de avaliação de desempenho, direitos,
+obrigações e responsabilidade dos dirigentes;
+III - a remuneração do pessoal."
+
+Lei nº 13.934, de 11 de dezembro de 2019
+Art. 1o
+Esta Lei regulamenta o contrato referido no § 8º do art. 37 da
+Constituição Federal, denominado “contrato de desempenho”, no âmbito
+da administração pública federal direta de qualquer dos Poderes da
+União e das autarquias e fundações públicas federais.
+Art. 2º Contrato de desempenho é o acordo celebrado entre o órgão ou
+entidade supervisora e o órgão ou entidade supervisionada, por meio de
+seus administradores, para o estabelecimento de metas de desempenho
+do supervisionado, com os respectivos prazos de execução e indicadores
+de qualidade, tendo como contrapartida a concessão de flexibilidades ou
+autonomias especiais.
+
+6.
+ADMINISTRAÇÃO INDIRETA
+A. Conceito
+LEI 9.784/1999
+Art. 1º
+§ 2º Para os fins desta Lei, consideram-se:
+II - ENTIDADE - a unidade de atuação dotada de personalidade jurídica;
+
+B. Integrantes
+DL 200/1967
+Art. 4° A Administração Federal compreende:
+II - A ADMINISTRAÇÃO INDIRETA, que compreende as seguintes
+categorias de entidades, dotadas de personalidade jurídica própria:
+a) Autarquias;
+b) Empresas Públicas;
+c) Sociedades de Economia Mista.
+d) fundações públicas
+
+•
+OBS: Empresas Público Privadas
+•
+OBS: Empresas Subsidiarias
+CONSTITUIÇÃO 1988
+Art. 37
+XX - depende de autorização legislativa, em cada caso, a criação de
+subsidiárias das entidades mencionadas no inciso anterior, assim
+como a participação de qualquer delas em empresa privada;
+
+EMENTA: AÇÃO DIRETA DE INCONSTITUCIONALIDADE. LEI 9478/97.
+AUTORIZAÇÃO À PETROBRÁS PARA CONSTITUIR SUBSIDIÁRIAS.
+OFENSA AOS ARTIGOS 2º E 37, XIX E XX, DA CONSTITUIÇÃO
+FEDERAL. INEXISTÊNCIA. ALEGAÇÃO IMPROCEDENTE. 1. A Lei
+9478/97 não autorizou a instituição de empresa de economia mista, mas
+sim
+a
+criação
+de
+subsidiárias
+distintas
+da
+sociedade-matriz,
+em
+consonância com o inciso XX, e não com o XIX do artigo 37 da
+Constituição Federal. 2. É dispensável a autorização legislativa para a
+criação de empresas subsidiárias, desde que haja previsão para esse fim
+na própria lei que instituiu a empresa de economia mista matriz, tendo em
+vista que a lei criadora é a própria medida autorizadora. Ação direta de
+inconstitucionalidade julgada improcedente. ADI 1649
+
+C. Princípios
+1º. Princípio da Reserva Legal
+CONSTITUIÇÃO 1988
+Art. 37
+XIX – somente por lei específica poderá ser criada autarquia e autorizada
+a instituição de empresa pública, de sociedade de economia mista e de
+fundação, cabendo à lei complementar, neste último caso, definir as
+áreas de sua atuação;
+
+2º. Princípio da Independência
+3º. Princípio da Especialidade
+LEI 6.404/1976
+Art. 237. A companhia de economia mista somente poderá explorar os
+empreendimentos ou exercer as atividades previstas na lei que autorizou
+a sua constituição.
+
+4º. Princípio da Tutela
+DL 200/1967
+Art. 4° A Administração Federal compreende:
+(...)
+Parágrafo único. As entidades compreendidas na Administração Indireta
+vinculam-se
+ao
+Ministério
+em
+cuja
+área
+de
+competência
+estiver
+enquadrada sua principal atividade.
+
+7.
+AUTARQUIAS
+A. Conceito
+DL 200/1967
+Art. 5º Para os fins desta lei, considera-se:
+I - Autarquia - o serviço autônomo, criado por lei, com personalidade
+jurídica, patrimônio e receita próprios, para executar atividades típicas da
+Administração Pública, que requeiram, para seu melhor funcionamento,
+gestão administrativa e financeira descentralizada.
+
+B. Criação e Extinção
+CONSTITUIÇÃO 1988
+Art. 37
+XIX – somente por lei específica poderá ser criada autarquia e autorizada
+a instituição de empresa pública, de sociedade de economia mista e de
+fundação, cabendo à lei complementar, neste último caso, definir as
+áreas de sua atuação;
+
+C. Patrimônio
+CÓDIGO CIVIL/2002
+Art. 98. São públicos os bens do domínio nacional pertencentes às
+pessoas jurídicas de direito público interno; todos os outros são
+particulares, seja qual for a pessoa a que pertencerem.
+
+D. Pessoal
+CONSTITUIÇÃO 1988
+Art. 39. A União, os Estados, o Distrito Federal e os Municípios instituirão,
+no âmbito de sua competência, regime jurídico único e planos de carreira
+para os servidores da administração pública direta, das autarquias e das
+fundações públicas. (Vide ADIN nº 2.135-4)
+
+E.
+Atos e Contratos
+CONSTITUIÇÃO 1988
+Art. 37
+XXI - ressalvados os casos especificados na legislação, as obras,
+serviços, compras e alienações serão contratados mediante processo de
+licitação pública que assegure igualdade de condições a todos os
+concorrentes, com cláusulas que estabeleçam obrigações de pagamento,
+mantidas as condições efetivas da proposta, nos termos da lei, o qual
+somente permitirá as exigências de qualificação técnica e econômica
+indispensáveis à garantia do cumprimento das obrigações..
+
+F.
+Responsabilidade Civil
+CONSTITUIÇÃO 1988
+Art. 37
+§ 6º As pessoas jurídicas de direito público e as de direito privado
+prestadoras de serviços públicos responderão pelos danos que seus
+agentes, nessa qualidade, causarem a terceiros, assegurado o direito de
+regresso contra o responsável nos casos de dolo ou culpa.
+
+G. Prescrição
+DECRETO 20.910/1932
+Art. 1º As dívidas passivas da União, dos Estados e dos Municípios, bem
+assim todo e qualquer direito ou ação contra a Fazenda federal, estadual
+ou municipal, seja qual for a sua natureza, prescrevem em cinco anos
+contados da data do ato ou fato do qual se originarem.
+RE 669069 - É prescritível a ação de reparação de danos à Fazenda
+Pública decorrente de ilícito civil.
+
+H.
+Prerrogativas Tributárias
+CONSTITUIÇÃO 1988
+Art. 150
+§ 2º A vedação do inciso VI, "a", é extensiva às autarquias e às
+fundações instituídas e mantidas pelo Poder Público, no que se refere ao
+patrimônio, à renda e aos serviços, vinculados a suas finalidades
+essenciais ou às delas decorrentes.
+
+I.
+Prerrogativas Processuais
+CÓDIGO DE PROCESSO CIVIL
+Art. 183. A União, os Estados, o Distrito Federal, os Municípios e suas
+respectivas autarquias e fundações de direito público gozarão de prazo
+em dobro para todas as suas manifestações processuais, cuja contagem
+terá início a partir da intimação pessoal.
+§ 1o A intimação pessoal far-se-á por carga, remessa ou meio eletrônico.
+§ 2o Não se aplica o benefício da contagem em dobro quando a lei
+estabelecer, de forma expressa, prazo próprio para o ente público.
+
+Art. 496. Está sujeita ao duplo grau de jurisdição, não produzindo efeito
+senão depois de confirmada pelo tribunal, a sentença:
+I - proferida contra a União, os Estados, o Distrito Federal, os Municípios
+e suas respectivas autarquias e fundações de direito público;
+II - que julgar procedentes, no todo ou em parte, os embargos à execução
+fiscal. (...)
+ARE 648629
+A prerrogativa processual da Fazenda Pública Federal de receber
+intimações pessoais, nos termos do art. 17 da Lei 10.910/2004, não tem
+aplicação no âmbito do procedimento dos Juizados Especiais Federais.
+
+J.
+Controle
+1.
+Administrativo
+2. Legislativo
+3. Judicial
+
+K. Conselhos Profissionais
+EMENTA: DIREITO CONSTITUCIONAL E ADMINISTRATIVO. AÇÃO DIRETA DE
+INCONSTITUCIONALIDADE DO ART. 58 E SEUS PARÁGRAFOS DA LEI
+FEDERAL Nº 9.649, DE 27.05.1998, QUE TRATAM DOS SERVIÇOS DE
+FISCALIZAÇÃO DE PROFISSÕES REGULAMENTADAS.
+(...)
+2. Isso porque a interpretação conjugada dos artigos 5°, XIII, 22, XVI, 21, XXIV,
+70, parágrafo único, 149 e 175 da Constituição Federal, leva à conclusão, no
+sentido da indelegabilidade, a uma entidade privada, de atividade típica de
+Estado, que abrange até poder de polícia, de tributar e de punir, no que concerne
+ao exercício de atividades profissionais regulamentadas, como ocorre com os
+dispositivos impugnados. 3. Decisão unânime. ADI -1717
+
+Ação Direta de Inconstitucionalidade. §1º do artigo 79 da Lei nº. 8906/9,
+2ª Parte. "Servidores" da Ordem dos Advogados do Brasil. Preceito que
+possibilita a opção pelo regime celestista. Compensação pela escolha do
+regime jurídico no momento da aposentadoria. Indenização. Imposição
+dos
+ditames
+inerentes
+à
+Administração
+Pública
+Direta
+e
+Indireta.
+Concurso público (Art. 37, II da Constituição do Brasil). Inexigência de
+concurso público para a admissão dos contratados pela OAB. Autarquias
+especiais e agências. Caráter jurídico da OAB. Entidade prestadora de
+serviço
+público
+independente.
+Categoria
+ímpar
+no
+elenco
+das
+personalidades jurídicas existentes no direito brasileiro. Autonomia e
+independência da entidade. Princípio da moralidade. Violação do artigo
+37, caput, da Constituição do Brasil. Não ocorrência. ADI 3026
+
+RE 603583
+O Exame, inicialmente previsto no artigo 48, inciso III, da Lei nº 4.215/63 e hoje
+no artigo 8º, inciso IV, da Lei nº 8.906/94, mostra-se consentâneo com a
+Constituição Federal. Com ela é compatível a prerrogativa conferida à Ordem dos
+Advogados do Brasil para aplicação do exame de suficiência relativo ao acesso à
+advocacia.
+RE 595332
+Compete à Justiça Federal processar e julgar ações em que a Ordem dos
+Advogados do Brasil, quer mediante o Conselho Federal, quer seccional, figure
+na relação processual.
+
+RE 938837
+Os pagamentos devidos, em razão de pronunciamento judicial, pelos Conselhos
+de Fiscalização não se submetem ao regime de precatórios.
+
+STJ: Com a suspensão da redação dada pela Emenda Constitucional n. 19/1998
+ao caput do art. 39 da Constituição Federal de 1988, no julgamento da Medida
+Cautelar em Ação Direta de Inconstitucionalidade n. 2.135/DF, o regime jurídico
+dos conselhos profissionais deve ser, obrigatoriamente, o estatutário.
+STJ: Os servidores dos conselhos de fiscalização profissional submetem-se ao
+regime jurídico único, de modo que a aposentadoria ocorrida após a publicação
+das decisões proferidas nas ADI n. 1.717/DF e ADI n. 2.135/DF, esta última em
+sede de liminar, segue o regime estatutário.
+STJ: Os conselhos de fiscalização profissionais não podem registrar seus
+veículos como oficiais porque compõem a administração pública indireta e o §1º
+do art. 120 do Código de Trânsito Brasileiro - CTB autoriza apenas o registro de
+veículos oficiais da administração direta.
+
+STJ: Os conselhos profissionais têm poder de polícia para fiscalizar as profissões
+regulamentadas, inclusive no que concerne à cobrança de anuidades e à
+aplicação de sanções.
+STJ: A partir da vigência da Lei n. 12.514/2011, o fato gerador para a cobrança de
+anuidades de órgão de fiscalização profissional é o registro no conselho e não
+mais o efetivo exercício da profissão.
+STJ: As anuidades devidas aos conselhos profissionais constituem contribuição
+de interesse das categorias profissionais, de natureza tributária, sujeita a
+lançamento de ofício.
+STJ: Os conselhos de fiscalização profissionais possuem natureza jurídica de
+autarquia, sujeitando-se, portanto, ao regime jurídico de direito público.
+
+STJ: O prazo prescricional para cobrança de anuidades pagas aos conselhos
+profissionais tem início somente quando o total da dívida inscrita atingir o valor
+mínimo correspondente a 4 (quatro) anuidades, conforme disposto no art. 8º da
+Lei n. 12.514/2011.
+STJ: A Ordem dos Advogados do Brasil - OAB, embora possua natureza jurídica
+especialíssima, submete-se ao disposto no art. 8º da Lei n. 12.514/2011, que
+determina que os conselhos de classe somente executarão dívida de anuidade
+quando o total do valor inscrito atingir o montante mínimo correspondente a 4
+(quatro) anuidades.
+STJ: Compete a Justiça Federal processar e julgar execução fiscal promovida por
+Conselho de Fiscalização Profissional. (Súmula n. 66/STJ)
+
+STJ: Não se aplica o art. 20 da Lei n. 10.552/2002, que determina o
+arquivamento provisório das execuções de pequeno valor, às execuções fiscais
+propostas pelos conselhos regionais de fiscalização profissional.
+STJ: Em execução fiscal ajuizada por conselho de fiscalização profissional, seu
+representante judicial possui a prerrogativa de ser pessoalmente intimado. (Tese
+julgada sob o rito do art. 1.039 do CPC/2015 - TEMA 580)
+STJ: O benefício da isenção do preparo, conferido aos entes públicos previstos
+no art. 4º, caput, da Lei n. 9.289/1996, é inaplicável aos conselhos de fiscalização
+profissional. (Tese julgada sob o rito do art. 1.036 do CPC/2015 - TEMA 625)
+
+STJ: A atividade de músico é manifestação artística protegida pela garantia da
+liberdade de expressão, de modo que a exigência de inscrição na Ordem dos
+Músicos do Brasil - OMB, bem como de pagamento de anuidade para o exercício
+de tal profissão, torna-se incompatível com a Constituição Federal de 1988.
+STJ: As empresas de factoring convencional não precisam ser registradas nos
+conselhos regionais de administração, visto que suas atividades são de natureza
+eminentemente mercantil, ou seja, não envolvem gestões estratégicas, técnicas e
+programas de execução voltados a um objetivo e ao desenvolvimento de
+empresa.
+STJ: O ato do Conselho de Contabilidade, que requisita dos contadores e dos
+técnicos livros e fichas contábeis de seus clientes, não viola os princípios da
+privacidade e do sigilo profissional, já que visa à fiscalização da atividade contábil
+dos profissionais nele inscritos.
+
+STJ: Os Conselhos Regionais de Farmácia possuem atribuição para fiscalizar e
+autuar as farmácias e as drogarias quanto ao cumprimento da exigência de
+manter profissional legalmente habilitado (farmacêutico) durante todo o período
+de funcionamento dos respectivos estabelecimentos. (Súmula n. 561/STJ) (Tese
+julgada sob o rito do art. 543-C do CPC/1973 - TEMA 715)
+STJ: O registro de restaurantes e de bares no Conselho Regional de Nutrição e a
+presença de profissional técnico (nutricionista) não são obrigatórios, pois a
+atividade básica desses estabelecimentos não é a fabricação de alimentos
+destinados ao consumo humano (art. 18 do Decreto n. 84. 444/1980), nem se
+aproxima do conceito de saúde trazido pela legislação específica.
+
+L.
+Agencias Executivas
+LEI Nº 9.649/1998
+Art. 51. O Poder Executivo poderá qualificar como Agência Executiva a
+autarquia ou fundação que tenha cumprido os seguintes requisitos:
+I - ter um plano estratégico de reestruturação e de desenvolvimento
+institucional em andamento;
+II - ter celebrado Contrato de Gestão com o respectivo Ministério
+supervisor.
+
+§ 1º A qualificação como Agência Executiva será feita em ato do Presidente da
+República.
+Art.
+52.
+Os planos estratégicos de reestruturação e
+de desenvolvimento
+institucional
+definirão
+diretrizes,
+políticas
+e
+medidas
+voltadas
+para
+a
+racionalização de estruturas e do quadro de servidores, a revisão dos processos
+de trabalho, o desenvolvimento dos recursos humanos e o fortalecimento da
+identidade institucional da Agência Executiva.
+§ 1º Os Contratos de Gestão das Agências Executivas serão celebrados com
+periodicidade mínima de um ano e estabelecerão os objetivos, metas e
+respectivos indicadores de desempenho da entidade, bem como os recursos
+necessários e os critérios e instrumentos para a avaliação do seu cumprimento.
+
+M. Agências Reguladoras
+LEI 9.986/2000
+Dispõe sobre a gestão de recursos humanos das Agências Reguladoras
+e dá outras providências.
+Lei13.848/2019 
+Dispõe sobre a gestão, a organização, o processo decisório e o controle 
+social das agências reguladoras
+
+Lei13.848/2019
+Art. 2º
+Consideram-se agências reguladoras, para os fins desta Lei e
+para os fins da Lei nº 9.986, de 18 de julho de 2000:
+I - a Agência Nacional de Energia Elétrica (Aneel);
+II - a Agência Nacional do Petróleo, Gás Natural e Biocombustíveis
+(ANP);
+III - a Agência Nacional de Telecomunicações (Anatel);
+IV - a Agência Nacional de Vigilância Sanitária (Anvisa);
+
+V - a Agência Nacional de Saúde Suplementar (ANS);
+VI - a Agência Nacional de Águas (ANA);
+VII - a Agência Nacional de Transportes Aquaviários (Antaq);
+VIII - a Agência Nacional de Transportes Terrestres (ANTT);
+IX - a Agência Nacional do Cinema (Ancine);
+X - a Agência Nacional de Aviação Civil (Anac);
+XI - a Agência Nacional de Mineração (ANM).
+
+Art.
+3º
+A
+natureza
+especial
+conferida
+à
+agência
+reguladora
+é
+caracterizada pela ausência de tutela ou de subordinação hierárquica,
+pela autonomia funcional, decisória, administrativa e financeira e pela
+investidura a termo de seus dirigentes e estabilidade durante os
+mandatos, bem como pelas demais disposições constantes desta Lei ou
+de leis específicas voltadas à sua implementação.
+§ 2º A autonomia administrativa da agência reguladora é caracterizada
+pelas seguintes competências:
+
+I - solicitar diretamente ao Ministério da Economia:
+a) autorização para a realização de concursos públicos;
+b) provimento dos cargos autorizados em lei para seu quadro de pessoal,
+observada a disponibilidade orçamentária;
+c) alterações no respectivo quadro de pessoal, fundamentadas em
+estudos de dimensionamento, bem como alterações nos planos de
+carreira de seus servidores;
+
+II - conceder diárias e passagens em deslocamentos nacionais e
+internacionais e autorizar afastamentos do País a servidores da agência;
+III - celebrar contratos administrativos e prorrogar contratos em vigor
+relativos a atividades de custeio, independentemente do valor.
+§ 3º As agências reguladoras devem adotar práticas de gestão de riscos
+e de controle interno e elaborar e divulgar programa de integridade, com
+o objetivo de promover a adoção de medidas e ações institucionais
+destinadas à prevenção, à detecção, à punição e à remediação de
+fraudes e atos de corrupção.
+
+LEI 9.986/2000
+Art. 4º As agências terão como órgão máximo o Conselho Diretor ou a Diretoria 
+Colegiada, que será composto de até 4 (quatro) Conselheiros ou Diretores e 1 
+(um) Presidente, Diretor-Presidente ou Diretor-Geral.
+§ 1º Os mandatos dos membros do Conselho Diretor ou da Diretoria Colegiada 
+serão não coincidentes, de modo que, sempre que possível, a cada ano, ocorra o 
+término de um mandato e uma consequente nova indicação.
+§ 2º Os mandatos que não forem providos no mesmo ano em que ocorrer sua 
+vacância terão a duração reduzida, a fim de viabilizar a observância à regra de 
+não coincidência de que trata o § 1º deste artigo.
+
+Art. 5º
+O Presidente, Diretor-Presidente ou Diretor-Geral (CD I) e os demais
+membros do Conselho Diretor ou da Diretoria Colegiada (CD II) serão brasileiros,
+indicados pelo Presidente da República e por ele nomeados, após aprovação
+pelo Senado Federal, nos termos da alínea “f” do inciso III do art. 52 da
+Constituição Federal,
+entre cidadãos de reputação ilibada e de notório
+conhecimento no campo de sua especialidade, devendo ser atendidos 1 (um) dos
+requisitos das alíneas “a”, “b” e “c” do inciso I e, cumulativamente, o inciso II:
+
+I - ter experiência profissional de, no mínimo:
+a) 10 (dez) anos, no setor público ou privado, no campo de atividade da agência 
+reguladora ou em área a ela conexa, em função de direção superior; ou
+b) 4 (quatro) anos ocupando pelo menos um dos seguintes cargos:
+1. cargo de direção ou de chefia superior em empresa no campo de atividade da 
+agência reguladora, entendendo-se como cargo de chefia superior aquele situado 
+nos 2 (dois) níveis hierárquicos não estatutários mais altos da empresa;
+2. cargo em comissão ou função de confiança equivalente a DAS-4 ou superior, 
+no setor público;
+3. cargo de docente ou de pesquisador no campo de atividade da agência 
+reguladora ou em área conexa; ou
+
+c) 10 (dez) anos de experiência como profissional liberal no campo de atividade
+da agência reguladora ou em área conexa; e
+II - ter formação acadêmica compatível com o cargo para o qual foi indicado.
+§ 7º Ocorrendo vacância no cargo de Presidente, Diretor-Presidente, Diretor-
+Geral, Diretor ou Conselheiro no curso do mandato, este será completado por
+sucessor
+investido
+na
+forma
+prevista
+no
+caput
+e
+exercido
+pelo
+prazo
+remanescente, admitida a recondução se tal prazo for igual ou inferior a 2 (dois)
+anos
+§ 8º O início da fluência do prazo do mandato dar-se-á imediatamente após o
+término
+do
+mandato
+anterior,
+independentemente
+da
+data
+de
+indicação,
+aprovação ou posse do membro do colegiado.
+
+Art. 6º O mandato dos membros do Conselho Diretor ou da Diretoria Colegiada
+das agências reguladoras será de 5 (cinco) anos, vedada a recondução,
+ressalvada a hipótese do § 7º do art. 5º.
+Parágrafo único. Em caso de vacância no curso do mandato, este será
+completado por sucessor investido na forma prevista no art. 5o.
+Art. 8º Os membros do Conselho Diretor ou da Diretoria Colegiada ficam
+impedidos de exercer atividade ou de prestar qualquer serviço no setor regulado
+pela respectiva agência, por período de 6 (seis) meses, contados da exoneração
+ou do término de seu mandato, assegurada a remuneração compensatória.
+§ 1o Inclui-se no período a que se refere o caput eventuais períodos de férias não
+gozadas.
+
+Art. 8º-A. É vedada a indicação para o Conselho Diretor ou a Diretoria
+Colegiada:
+I - de Ministro de Estado, Secretário de Estado, Secretário Municipal, dirigente
+estatutário de partido político e titular de mandato no Poder Legislativo de
+qualquer ente da federação, ainda que licenciados dos cargos;
+II - de pessoa que tenha atuado, nos últimos 36 (trinta e seis) meses, como
+participante de estrutura decisória de partido político ou em trabalho vinculado a
+organização, estruturação e realização de campanha eleitoral;
+III - de pessoa que exerça cargo em organização sindical;
+
+IV - de pessoa que tenha participação, direta ou indireta, em empresa ou entidade 
+que atue no setor sujeito à regulação exercida pela agência reguladora em que 
+atuaria, ou que tenha matéria ou ato submetido à apreciação dessa agência 
+reguladora;
+V - de pessoa que se enquadre nas hipóteses de inelegibilidade previstas no 
+inciso I do caput do art. 1º da Lei Complementar nº 64, de 18 de maio de 1990;
+VII - de membro de conselho ou de diretoria de associação, regional ou nacional, 
+representativa de interesses patronais ou trabalhistas ligados às atividades 
+reguladas pela respectiva agência.
+Parágrafo único. A vedação prevista no inciso I do caput estende-se também aos 
+parentes consanguíneos ou afins até o terceiro grau das pessoas nele 
+mencionadas.
+
+Art. 8º-B. Ao membro do Conselho Diretor ou da Diretoria Colegiada é vedado:
+I - receber, a qualquer título e sob qualquer pretexto, honorários, percentagens ou
+custas;
+II - exercer qualquer outra atividade profissional, ressalvado o exercício do
+magistério, havendo compatibilidade de horários;
+III - participar de sociedade simples ou empresária ou de empresa de qualquer
+espécie, na forma de controlador, diretor, administrador, gerente, membro de
+conselho de administração ou conselho fiscal, preposto ou mandatário;
+
+IV - emitir parecer sobre matéria de sua especialização, ainda que em tese, ou
+atuar como consultor de qualquer tipo de empresa;
+V - exercer atividade sindical;
+VI - exercer atividade político-partidária;
+VII - estar em situação de conflito de interesse, nos termos da Lei nº 12.813, de
+16 de maio de 2013.
+
+Art. 9º
+O membro do Conselho Diretor ou da Diretoria Colegiada somente
+perderá o mandato:
+I - em caso de renúncia;
+II - em caso de condenação judicial transitada em julgado ou de condenação em
+processo administrativo disciplinar;
+III - por infringência de quaisquer das vedações previstas no art. 8º-B desta Lei.
+STJ: As agências reguladoras podem editar normas e regulamentos no
+seu âmbito de atuação quando autorizadas por lei.
+
+N.
+Banco Central
+Lei Complementar nº 179/2021
+Art. 6º O Banco Central do Brasil é autarquia de natureza especial
+caracterizada pela ausência de vinculação a Ministério, de tutela ou de
+subordinação
+hierárquica,
+pela
+autonomia
+técnica,
+operacional,
+administrativa e financeira, pela investidura a termo de seus dirigentes e pela
+estabilidade durante seus mandatos, bem como pelas demais disposições
+constantes desta Lei Complementar ou de leis específicas destinadas à sua
+implementação.
+
+O. Consórcios Públicos
+LEI 11.107/2005
+Art. 1º Esta Lei dispõe sobre normas gerais para a União, os Estados, o
+Distrito Federal e os Municípios contratarem consórcios públicos para a
+realização de objetivos de interesse comum e dá outras providências.
+§ 1º O consórcio público constituirá associação pública ou pessoa jurídica de
+direito privado.
+§ 2º A União somente participará de consórcios públicos em que também
+façam parte todos os Estados em cujos territórios estejam situados os
+Municípios consorciados.
+
+LEI Nº 13.822, DE 3 DE MAIO DE 2019
+Altera o § 2º do art. 6º da Lei nº 11.107, de 6 de abril de 2005, para 
+estabelecer que, no consórcio público com personalidade jurídica de 
+direito público, o pessoal será regido pela Consolidação das Leis do 
+Trabalho (CLT).
+
+LEI 8.666/1993
+Art. 23
+§ 8º No caso de consórcios públicos, aplicar-se-á o dobro dos valores
+mencionados no caput deste artigo quando formado por até 3 (três) entes
+da Federação, e o triplo, quando formado por maior número.
+
+8.
+FUNDAÇÕES PÚBLICAS
+A.
+Conceito
+DL 200/1967
+Art. 5º Para os fins desta lei, considera-se:
+IV - FUNDAÇÃO PÚBLICA - a entidade dotada de personalidade jurídica de
+direito privado, sem fins lucrativos, criada em virtude de autorização
+legislativa, para o desenvolvimento de atividades que não exijam execução
+por órgãos ou entidades de direito público, com autonomia administrativa,
+patrimônio
+próprio
+gerido
+pelos
+respectivos
+órgãos
+de
+direção,
+e
+funcionamento custeado por recursos da União e de outras fontes.
+
+B. Criação e Extinção
+CONSTITUIÇÃO 1988
+Art. 37
+XIX – somente por lei específica poderá ser criada autarquia e autorizada
+a instituição de empresa pública, de sociedade de economia mista e de
+fundação, cabendo à lei complementar, neste último caso, definir as
+áreas de sua atuação;
+•
+OBS: Prescinde de controle pelo Ministério Público.
+
+C. Natureza Jurídica
+RE 716378 - 07/08/2019
+1. A qualificação de uma fundação instituída pelo Estado como sujeita ao
+regime público ou privado depende (i) do estatuto de sua criação ou
+autorização e (ii) das atividades por ela prestadas. As atividades de
+conteúdo econômico e as passíveis de delegação, quando definidas
+como objetos de dada fundação, ainda que essa seja instituída ou
+mantida pelo Poder público, podem-se submeter ao regime jurídico de
+direito privado.
+
+D. Objeto
+CONSTITUIÇÃO 1988
+Art. 37
+XIX – somente por lei específica poderá ser criada autarquia e autorizada
+a instituição de empresa pública, de sociedade de economia mista e de
+fundação, cabendo à lei complementar, neste último caso, definir as
+áreas de sua atuação;
+
+9.
+EMPRESAS PÚBLICAS E SOCIEDADE DE ECONOMIA MISTA
+A. Conceito de Empresa Pública
+OBS: Espécies de Empresa Pública
+
+LEI 13.303/2016
+Art. 3o Empresa Pública é a entidade dotada de personalidade jurídica de direito
+privado, com criação autorizada por lei e com patrimônio próprio, cujo capital
+social é integralmente detido pela União, pelos Estados, pelo Distrito Federal ou
+pelos Municípios.
+Parágrafo único.
+Desde que a maioria do capital votante permaneça em
+propriedade da União, do Estado, do Distrito Federal ou do Município, será
+admitida, no capital da empresa pública, a participação de outras pessoas
+jurídicas de direito público interno, bem como de entidades da administração
+indireta da União, dos Estados, do Distrito Federal e dos Municípios.
+
+B. Conceito de Sociedade de Economia Mista
+LEI 13.303/2016
+Art.
+4º
+Sociedade
+De
+Economia
+Mista
+é
+a
+entidade
+dotada
+de
+personalidade jurídica de direito privado, com criação autorizada por lei,
+sob a forma de sociedade anônima, cujas ações com direito a voto
+pertençam em sua maioria à União, aos Estados, ao Distrito Federal, aos
+Municípios ou a entidade da administração indireta.
+
+§ 1º A pessoa jurídica que controla a sociedade de economia mista tem
+os
+deveres
+e
+as
+responsabilidades
+do
+acionista
+controlador,
+estabelecidos na Lei nº 6.404, de 15 de dezembro de 1976, e deverá
+exercer o poder de controle no interesse da companhia, respeitado o
+interesse público que justificou sua criação.
+§ 2º Além das normas previstas nesta Lei, a sociedade de economia
+mista com registro na Comissão de Valores Mobiliários sujeita-se às
+disposições da Lei no 6.385, de 7 de dezembro de 1976.
+
+C. Finalidade
+1º. prestar serviços públicos
+2º. explorar atividade econômica
+RE 599628 - Sociedades de economia mista que desenvolvem atividade
+econômica em regime concorrencial não se beneficiam do regime de
+precatórios, previsto no art. 100 da Constituição da República
+
+STJ: Aplica-se a prescrição quinquenal do Decreto n. 20.910/32 às empresas
+públicas e às sociedades de economia mista responsáveis pela prestação de
+serviços públicos próprios do Estado e que não exploram atividade econômica.
+STJ: As empresas públicas e as sociedades de economia mista prestadoras de
+serviços públicos possuem legitimidade ativa ad causam para a propositura de
+pedido de suspensão, quando na defesa de interesse público primário.
+STJ: Não é possível a aplicação de sanções pecuniárias por sociedade de
+economia mista, facultado o exercício do poder de polícia fiscalizatório.
+
+D. Função Social
+LEI 13.303/2016
+Art. 27.
+A empresa pública e a sociedade de economia mista terão a
+função social de realização do interesse coletivo ou de atendimento a
+imperativo
+da
+segurança
+nacional
+expressa
+no
+instrumento
+de
+autorização legal para a sua criação.
+§ 1o A realização do interesse coletivo de que trata este artigo deverá ser
+orientada para o alcance do bem-estar econômico e para a alocação
+socialmente eficiente dos recursos geridos pela empresa pública e pela
+sociedade de economia mista, bem como para o seguinte:
+
+I - ampliação economicamente sustentada do acesso de consumidores
+aos produtos e serviços da empresa pública ou da sociedade de
+economia mista;
+II - desenvolvimento ou emprego de tecnologia brasileira para produção e
+oferta de produtos e serviços da empresa pública ou da sociedade de
+economia mista, sempre de maneira economicamente justificada.
+
+§ 2o A empresa pública e a sociedade de economia mista deverão, nos
+termos da lei, adotar práticas de sustentabilidade ambiental e de
+responsabilidade social corporativa compatíveis com o mercado em que
+atuam.
+§ 3º
+A empresa pública e a sociedade de economia mista poderão
+celebrar convênio ou contrato de patrocínio com pessoa física ou com
+pessoa
+jurídica
+para
+promoção
+de
+atividades
+culturais,
+sociais,
+esportivas,
+educacionais
+e
+de
+inovação
+tecnológica,
+desde
+que
+comprovadamente
+vinculadas
+ao
+fortalecimento
+de
+sua
+marca,
+observando-se, no que couber, as normas de licitação e contratos desta
+Lei.
+
+E.
+Criação e Extinção
+CF/1988
+Art. 37
+XIX – somente por lei específica poderá ser criada autarquia e autorizada
+a instituição de empresa pública, de sociedade de economia mista e de
+fundação, cabendo à lei complementar, neste último caso, definir as
+áreas de sua atuação;
+
+No julgamento da ADI 234/RJ, ao apreciar dispositivos da Constituição do
+Rio de Janeiro que vedavam a alienação de ações de sociedades de
+economia mista estaduais, o STF conferiu interpretação conforme à
+Constituição da República, no sentido de serem admitidas essas
+alienações, condicionando-as à autorização legislativa, por lei em sentido
+formal, tão somente quando importarem em perda do controle acionário
+por parte do Estado. Naquela assentada, se decidiu também que o chefe
+do Poder Executivo estadual não poderia ser privado da competência
+para dispor sobre a organização e o funcionamento da administração
+estadual. Conteúdo análogo
+das normas impugnadas nesta ação;
+distinção apenas na vedação dirigida a uma sociedade de economia
+mista estadual específica, o Banco do Estado do Rio de Janeiro S.A.
+(Banerj). ADI 1.348, rel. min. Cármen Lúcia, j. 21-2-2008, P, DJE de 7-
+3-2008.
+
+F.
+Regime Jurídico
+G. Patrimônio
+CÓDIGO CIVIL/2002
+Art. 98. São públicos os bens do domínio nacional pertencentes às
+pessoas jurídicas de direito público interno; todos os outros são
+particulares, seja qual for a pessoa a que pertencerem.
+
+H. Falência
+LEI 11.101/2005
+Art. 2º Esta Lei não se aplica a:
+I – Empresa Pública e Sociedade de Economia Mista
+I. Pessoal
+
+J.
+Regime Tributário
+CONSTITUIÇÃO 1988
+Art. 173.
+§ 1º A lei estabelecerá o estatuto jurídico da empresa pública, da
+sociedade de economia mista e de suas subsidiárias que explorem
+atividade econômica de produção ou comercialização de bens ou de
+prestação de serviços, dispondo sobre:
+
+II - a sujeição ao regime jurídico próprio das empresas privadas, inclusive
+quanto aos direitos e obrigações civis, comerciais, trabalhistas e tributários
+(...)
+§ 2º As empresas públicas e as sociedades de economia mista não poderão
+gozar de privilégios fiscais não extensivos às do setor privado.
+
+RE 1320054 - 07/05/2021
+As empresas públicas e as sociedades de economia mista delegatárias de
+serviços públicos essenciais, que não distribuam lucros a acionistas privados
+nem
+ofereçam
+risco
+ao
+equilíbrio
+concorrencial,
+são
+beneficiárias
+da
+imunidade tributária recíproca prevista no artigo 150, VI, a, da Constituição
+Federal, independentemente de cobrança de tarifa como contraprestação do
+serviço.
+
+RE 773992 - A imunidade tributária recíproca reconhecida à Empresa Brasileira 
+de Correios e Telégrafos - ECT alcança o IPTU incidente sobre imóveis de sua 
+propriedade e por ela utilizados, não se podendo estabelecer, a priori, nenhuma 
+distinção entre os imóveis afetados ao serviço postal e aqueles afetados à 
+atividade econômica
+ARE 638315
+A Empresa Brasileira de Infraestrutura Aeroportuária - INFRAERO, empresa 
+pública prestadora de serviço público, faz jus à imunidade recíproca prevista no 
+art. 150, VI, a, da Constituição Federal.
+
+K. Atos e Contratos
+LEI 13.303/2016
+Art. 31. As licitações realizadas e os contratos celebrados por empresas
+públicas e sociedades de economia mista destinam-se a assegurar a
+seleção da proposta mais vantajosa, inclusive no que se refere ao ciclo
+de vida do objeto, e a evitar operações em que se caracterize sobrepreço
+ou superfaturamento, devendo observar os princípios da impessoalidade,
+da moralidade, da igualdade, da publicidade, da eficiência, da probidade
+administrativa,
+da
+economicidade,
+do
+desenvolvimento
+nacional
+sustentável, da vinculação ao instrumento convocatório, da obtenção de
+competitividade e do julgamento objetivo.
+
+L.
+Responsabilidade Civil
+CONSTITUIÇÃO 1988
+Art. 37, § 6º As pessoas jurídicas de direito público e as de direito privado
+prestadoras de serviços públicos responderão pelos danos que seus
+agentes, nessa qualidade, causarem a terceiros, assegurado o direito de
+regresso contra o responsável nos casos de dolo ou culpa.;
+RE 591874 - A responsabilidade civil das pessoas jurídicas de direito
+privado prestadoras de serviço público é objetiva relativamente a
+terceiros usuários e não usuários do serviço, segundo decorre do art. 37,
+§ 6º, da Constituição Federal.
+
+LEI 13.303/2016 - Responsabilidade do Acionista
+Art. 15. O acionista controlador da empresa pública e da sociedade de
+economia mista responderá pelos atos praticados com abuso de poder,
+nos termos da Lei nº 6.404, de 15 de dezembro de 1976 .
+§ 1º A ação de reparação poderá ser proposta pela sociedade, nos
+termos do art. 246 da Lei no 6.404, de 15 de dezembro de 1976 , pelo
+terceiro prejudicado ou pelos demais sócios, independentemente de
+autorização da assembleia-geral de acionistas.
+§ 2º Prescreve em 6 (seis) anos, contados da data da prática do ato
+abusivo, a ação a que se refere o § 1º.
+
+M. Controle
+1º. Controle administrativo
+2º. Controle legislativo
+3º. Controle judicial
+
+N. Diferenças
+DIFERENÇAS
+EMPRESA PÚBLICA
+SOCIEDADE DE 
+ECONOMIA MISTA
+CAPITAL
+100% público
+público + privado
+FORMA JURÍDICA
+qualquer
+S/A
+FORO
+justiça federal
+justiça estadual

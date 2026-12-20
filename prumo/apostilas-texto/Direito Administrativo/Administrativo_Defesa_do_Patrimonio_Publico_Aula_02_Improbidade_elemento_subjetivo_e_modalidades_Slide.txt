@@ -1,0 +1,729 @@
+DEFESA DO PATRIMÔNIO PÚBLICO
+AULA 2
+LANDOLFO ANDRADE
+
+WWW.G7JURIDICO.COM.BR
+ 
+ELEMENTO SUBJETIVO DO ATO ÍMPROBO  
+❑DIREITO SANCIONADOR
+• Princípio da culpabilidade ou da responsabilidade subjetiva.
+SISTEMÁTICA ORIGINAL DA LIA
+
+Art. 1º. (...)
+§1º
+Consideram-se
+atos
+de
+improbidade
+administrativa as condutas dolosas tipificadas nos
+arts. 9º, 10 e 11 desta Lei, ressalvados tipos previstos
+em leis especiais.
+§ 2º Considera-se dolo a vontade livre e consciente de
+alcançar o resultado ilícito tipificado nos arts. 9º, 10 e
+11 desta Lei, não bastando a voluntariedade do
+agente.
+§ 3º O mero exercício da função ou desempenho de
+competências públicas, sem comprovação de ato
+doloso com fim ilícito, afasta a responsabilidade por
+ato de improbidade administrativa.
+SISTEMÁTICA 
+ATUAL 
+
+DOLO ESPECÍFICO?
+Doutrina: “O dolo, para fins de caracterização de ato de 
+improbidade, poderá e deverá ser tratado como a vontade 
+livre e consciente de praticar os atos de tal maneira que vai 
+além do ato praticado sem cuidado, sem cautela, e sim 
+com o específico propósito ou a ausência de cuidado 
+deliberados, para lesar o erário” (in Dolo específico como 
+requisito para caracterização do ato de improbidade – 
+premissas para uma identificação adequada – art. 1º, § 2º e 
+§ 3º, Luana Pedroso. Comentários à nova Lei de 
+Improbidade Administrativa).
+
+SUPERIOR TRIBUNAL DE JUSTIÇA 
+❖Tema Repetitivo 1108: “O afastamento do elemento subjetivo
+de tal conduta dá-se em razão da dificuldade de identificar o
+dolo genérico, situação que foi alterada com a edição da Lei n.
+14.230/2021, que conferiu tratamento mais rigoroso, ao
+estabelecer não mais o dolo genérico, mas o dolo específico
+como requisito para a caracterização do ato de improbidade
+administrativa, ex vi do seu art. 1º, §§ 2º e 3º, em que é
+necessário aferir a especial intenção desonesta do agente de
+violar o bem jurídico tutelado (1ª Seção, REsp 1.926.832/TO,
+Rel. Min. Gurgel de Faria, j. 11.05.2022).
+❑CASO: contratação de servidores públicos temporários sem
+concurso público, baseada em legislação municipal.
+❖Tema 1397 STJ: “Definir se, a partir da Lei 14.230/2021, exige-
+se comprovação de dolo específico para a configuração dos
+atos de improbidade, inclusive em relação aos casos já em
+andamento à época da promulgação”.
+
+SUPREMO TRIBUNAL FEDERAL, 2ª TURMA
+Tese de julgamento:
+1. A Lei nº 14.230/2021 exige a comprovação de dolo específico para a
+condenação por atos de improbidade administrativa previstos nos arts. 9º, 10 e 11
+da Lei nº 8.429/1992.
+2. A nova exigência de dolo específico aplica-se retroativamente aos processos
+em curso, sem condenação transitada em julgado, inclusive àqueles baseados
+em culpa grave ou dolo genérico.
+3. A revaloração jurídica da moldura fática do acórdão recorrido permite concluir
+pela ausência de dolo específico, tornando insubsistente a condenação por
+improbidade administrativa (ARE 1543951 AGR /RS, rel. para o acórd. Min. André
+Mendonça, j. 15.09.2025).
+Caso: revogação de licitação e posterior contratação por preço maior.
+
+❑Pela pertinência, destaca-se trecho do voto do Min. André Mendonça:
+(...) 
+19. Sendo esse o cenário fático, é compreensível que tais alegações tenham sido 
+afastadas à luz do entendimento então prevalecente na jurisprudência, no sentido de que 
+o dolo específico seria prescindível para caracterizar a conduta ímproba, conforme se vê, 
+por exemplo do seguinte trecho daquela decisão:
+ 
+“Ainda que a má-fé do corréu não fosse explícita, estaria configurada a culpa 
+grave do administrador, pois revogou procedimento licitatório na iminência de 
+aumento de preço do bem a ser adquirido. Ora! O administrador responsável por realizar 
+a compra de insumos cujo preço é  determinado por fatores externos tem o dever de se 
+manter informado e acompanhar as tendências do mercado internacional e as 
+ocorrências capazes de alterar o preço no âmbito interno. Em não o fazendo, age sem 
+qualquer respaldo técnico, de forma aventureira e imprudente, violando 
+frontalmente o princípio da eficiência.”
+ 
+
+• Teoria clássica: dolo genérico e dolo específico.
+• Teoria finalista: elemento subjetivo geral do tipo (dolo) e elemento subjetivo
+especial do tipo.
+• Conclusões:
+1) os §§ 2º e 3º do artigo 1º afastam a possibilidade de se ter atos de improbidade
+culposos e rejeitam que o exame da ação ímproba, sob o ângulo subjetivo, esgote-
+se na voluntariedade da conduta;
+2)
+as expressões “resultado ilícito” e “fim ilícito” presentes em tais dispositivos 
+referem-se ao desejo do agente de violar a probidade administrativa por meio da 
+prática das condutas vedadas pelos tipos. 
+(…) § 2º Considera-se dolo a vontade livre e consciente de alcançar o resultado ilícito tipificado nos arts.
+9º, 10 e 11 desta Lei, não bastando a voluntariedade do agente.
+§ 3º O mero exercício da função ou desempenho de competências públicas, sem comprovação de ato 
+doloso com fim ilícito, afasta a responsabilidade por ato de improbidade administrativa.
+
+Art. 11 (...) § 1º Nos termos da Convenção das Nações Unidas contra a Corrupção,
+promulgada pelo Decreto nº 5.687, de 31 de janeiro de 2006, somente haverá
+improbidade administrativa, na aplicação deste artigo, quando for comprovado na
+conduta funcional do agente público o fim de obter proveito ou benefício indevido
+para si ou para outra pessoa ou entidade.
+❑ELEMENTO SUBJETIVO ESPECIAL DO TIPO: norma de extensão (sistemática
+semelhante à da Lei do Abuso de Autoridade - art. 1º, § 1º).
+TIPO SUBJETIVO DOS ATOS OFENSIVOS AOS PRINCÍPIOS DA 
+ADMINISTRAÇÃO PÚBLICA
+dolo
+Elemento 
+subjetivo 
+especial 
+do tipo
+Tipo 
+subjetivo 
+do artigo 
+11
+
+APLICAÇÃO PRÁTICA
+Art. 11. Constitui ato de improbidade administrativa que atenta contra os 
+princípios da administração pública a ação ou omissão dolosa que viole os deveres 
+de honestidade, de imparcialidade e de legalidade, caracterizada por uma das 
+seguintes condutas: 
+(…) IV - negar publicidade aos atos oficiais, exceto em razão de sua
+imprescindibilidade para a segurança da sociedade e do Estado ou de outras
+hipóteses instituídas em lei;
+Ex.: prefeito do municipio X, agindo de forma consciente e voluntária, deixa de
+publicar no DO a portaria de nomeação de um servidor para assumir um cargo
+comissionado.
+
+WWW.G7JURIDICO.COM.BR
+BLOCO II
+
+❑O ALCANCE DA NORMA DE EXTENSÃO PREVISTA NO ARTIGO 11, § 2º
+Art. 11 (...) § 2º Aplica-se o disposto no § 1º deste artigo a quaisquer atos de 
+improbidade administrativa tipificados nesta Lei e em leis especiais e a quaisquer outros 
+tipos especiais de improbidade administrativa instituídos por lei.
+➢Interpretação literal do dispositivo.
+➢Interpretação conforme a Convenção de Mérida. 
+•
+Dos 11 ilícitos da CM, apenas 1 exige essa finalidade especial: o artigo 19 (abuso de 
+funções         art. 11 da LIA).
+•
+Nos ilícitos correspondentes aos atos de lesão ao erário (art. 17) e enriquecimento 
+ilícito (art. 20), não se exige nenhuma finalidade especial.
+
+• Pode a LIA exigir essa finalidade especial para os atos dos artigos 9º e 10,
+quando a CM não o exige para a configuração dos ilícitos a eles
+assemelhados?
+• A LIA estaria sendo menos restritiva do que a CM, em ofensa ao disposto
+em seu artigo 65, parágrafo nº 2, que assim dispõe: "Cada Estado Parte
+poderá adotar medidas mais estritas ou severas que as previstas na
+presente Convenção a fim de prevenir e combater a corrupção“.
+• Conclusão: o artigo 11, § 2º, da LIA estendeu a exigência dessa finalidade
+especial apenas para os atos de improbidade administrativa ofensivos aos
+princípios da administração pública previstos em leis esparsas, caso do
+Estatuto da Cidade (Lei 10.257/2001), da Lei de Acesso às Informações (Lei
+12.527/2011) e da Lei das Eleições (Lei 9.504/1997).
+
+▪Considerações importantes sobre o art. 11, § 1º da LIA:
+i.
+O especial fim de agir deve ser detalhadamente descrito na petição inicial da ação de 
+improbidade administrativa, que deverá estar instruída com elementos de convicção mínimos 
+da sua ocorrência. Isso porque, consoante disposto no art. 17, § 6º, incisos I e II da LIA, a 
+petição inicial deverá individualizar a conduta do réu e apontar os elementos probatórios 
+mínimos que demonstrem a ocorrência das hipóteses dos arts. 9º, 10 e 11 e de sua autoria, e 
+será instruída com documentos ou justificação que contenham indícios suficientes da 
+veracidade dos fatos e do dolo imputado. Ausente a descrição detalhada da finalidade 
+específica de obter proveito ou benefício indevido, para si ou para terceiro, impõe-se a rejeição 
+da peça vestibular, ex vi do artigo 17, § 6º-B, da LIA;
+ii.
+ Por força do princípio da especialidade, os tipos de improbidade administrativa que já 
+apresentam um elemento subjetivo especial em seu enunciado (v.g., artigo 11, VI – 
+“deixar de prestar contas quando esteja obrigado a fazê-lo, desde que disponha das 
+condições para isso, com vistas a ocultar irregularidades”) não são alcançados pela 
+regra geral do artigo 11, § 1º, da LIA; 
+
+iii. É qualquer  vantagem, proveito ou benefício que possa vir a ser obtido pelo 
+agente público, pouco importando se se trata de interesse de ordem 
+patrimonial ou moral.
+iv. A intenção de obter proveito indevido que se requer como elemento do ilícito 
+poderá inferir-se de circunstâncias fáticas objetivas (artigo 28 da Convenção 
+de Mérida): teoria dos indicadores externos (Winfried Hassemer) – o dolo 
+nada mais é do que a sua própria demonstração concreta. Por outras 
+palavras, o que se exige provar, quer seja em relação ao dolo, quer seja em 
+relação ao elemento subjetivo especial do tipo, não é se o ato era desejado 
+pelo indivíduo que o realizou, mas se pode ser a ele efetivamente imputado 
+segundo parâmetros de racionalidade.
+❖Sugestão de leitura: https://www.conjur.com.br/2023-mai-04/landolfo-
+andrade-tipo-subjetivo-ato-improbidade#_edn7
+
+Modalidades de improbidade
+Tipo Subjetivo
+• Enriquecimento ilícito (art. 9.º)
+• Dolo (elemento subjetivo geral)
+• Lesão ao erário (art. 10)
+• Dolo (elemento subjetivo geral)
+• Ofensa aos princípios da 
+Administração Pública (art. 11)
+• Dolo 
+(elemento 
+subjetivo 
+geral) 
++ 
+especial fim de agir (elemento subjetivo 
+especial do tipo)
+SISTEMÁTICA ATUAL DA LEI 8.429/1992
+
+❑SUPREMO TRIBUNAL FEDERAL (Pleno, ARE 843989/PR, Rel. Min. Alexandre de 
+Moraes, j. 18.08.2022 (Tema 1199).
+Tese fixada: “É necessária a comprovação de responsabilidade subjetiva para a 
+tipificação dos atos de improbidade administrativa, exigindo-se - nos artigos 9º, 10 e 
+11 da LIA - a presença do elemento subjetivo – DOLO”; 
+Sobre a decisão do STF, convém destacar: 
+1) Não se discutiu a exigência de elemento subjetivo especial do tipo (“DOLO 
+ESPECÍFICO”), previsto no artigo 11, §§ 1º e 2º da LIA;
+2) A supressão da modalidade culposa do ato de improbidade administrativa — 
+independentemente da concordância ou não com seu mérito — foi considerada válida, 
+sob o fundamento de que é a própria Constituição que delega à legislação ordinária a 
+forma e tipificação dos atos de improbidade administrativa e a gradação das sanções 
+constitucionalmente estabelecidas (CF, art. 37, §4º) 
+
+IMPROBIDADE CULPOSA NO STF
+* Após voto do Min. André Mendonça, que julgava prejudicada a ADI, pediu vista o Min. 
+Alexandre de Moraes.
+1º ESTÁGIO: 
+constitucionalidade e 
+aplicação da LIA sem 
+restrições.
+2º ESTÁGIO: o artigo 12, 
+INCISOS II e III, da LIA e sua 
+interpretação conforme à 
+CF (ADI 6.678/DF, liminar 
+de 01.10.2021).*
+3º ESTÁGIO: revogação da 
+forma culposa e sua 
+retroatividade mitigada 
+(Tema 1199, j. 
+18.08.2022).
+4º ESTÁGIO: 
+inconstitucionalidade da 
+forma culposa e 
+modulação dos efeitos 
+(Tema de Repercussão 
+Geral n. 309).
+
+Pleno, RE 656.558-SP, Rel. Min. Dias Toffoli, j. 04.11.2024 (Tema de 
+Repercussão Geral n. 309).
+Tese: "O dolo é necessário para a configuração de qualquer ato de improbidade 
+administrativa (art. 37, § 4º, da Constituição Federal), de modo que é 
+inconstitucional a modalidade culposa de ato de improbidade administrativa 
+prevista nos arts. 5º e 10 da Lei nº 8.429/92, em sua redação originária”.
+❑ Embargos de declaração
+➢Voto do Relator Dias Toffoli: a) ficam mantidas as situações consolidadas até 
+4/11/24, data da publicação da ata do julgamento do mérito, observada a 
+liminar do Ministro Gilmar Mendes deferida na ADI nº 6.678/DF; b) as 
+condenações em razão de ato culposo de improbidade administrativa ou de 
+responsabilidade objetiva por ato de improbidade administrativa transitadas em 
+julgado não poderão ser mais executadas a partir da referida data.
+➢Voto do Min. Flávio Dino: acompanhou o relator; pedido de vista pelo Min. 
+Alexandre de Moraes.
+
+❑EFEITOS DA DECISÃO?
+❖Se o voto do relator restar vencedor, os títulos executivos 
+constituídos depois do dia 4 de novembro de 2024, com amparo na 
+forma culposa de improbidade administrativa, serão considerados 
+inexigíveis, isto é, não poderão mais ser executados, preservando-se 
+as condenações transitadas em julgado antes dessa data. 
+❖Em sendo assim, no que se refere às decisões condenatórias por ato 
+culposo de improbidade transitadas em julgado depois dessa data, 
+aplicado o entendimento mais atual do STF na matéria, poderá o 
+interessado arguir a inexigibilidade do título judicial nos próprios 
+autos do cumprimento de sentença, independentemente do 
+ajuizamento de ação rescisória autônoma. 
+
+BLOCO III
+
+MODALIDADES  DE  IMPROBIDADE  ADMINISTRATIVA
+a) Antes da reforma:
+I - Enriquecimento ilícito (art. 9º)
+II – Lesão ao erário (art. 10)
+III – Ofensa aos princípios da administração pública (art. 11)
+➢Técnica legislativa: 
+a. Descrição genérica no caput
+b. Rol exemplificativo nos incisos 
+
+b) Depois da reforma:
+I - Enriquecimento ilícito (art. 9º): rol exemplificativo
+II – Lesão ao erário (art. 10): rol exemplificativo
+III – Ofensa aos princípios da administração pública (art. 11): rol taxativo
+Art. 11. Constitui ato de improbidade administrativa que atenta contra os princípios da 
+administração pública qualquer ação ou omissão que viole os deveres de honestidade, 
+imparcialidade, legalidade, e lealdade às instituições, e notadamente:
+Art. 11. Constitui ato de improbidade administrativa que atenta contra os princípios da 
+administração pública a ação ou omissão dolosa que viole os deveres de honestidade, de 
+imparcialidade e de legalidade, caracterizada por uma das seguintes condutas:
+
+I - ENRIQUECIMENTO ILÍCITO
+LIA, Art. 9.°, caput. Constitui
+ato
+de improbidade administrativa
+importando em enriquecimento ilícito auferir, mediante a prática de ato
+doloso, qualquer tipo de vantagem patrimonial indevida em razão do
+exercício de cargo, de mandato, de função, de emprego ou de atividade
+nas entidades referidas no art. 1º desta Lei, e notadamente:
+• Descrição genérica.  
+• Rol exemplificativo.
+
+❑Vantagem patrimonial: qualquer modalidade de prestação positiva (apropriação de bens) 
+ou negativa (economia de recursos) geradora de um plus patrimonial ao agente público.
+❑Nexo causal: não é necessário que, no momento do recebimento da vantagem, o agente 
+esteja no exercício da função. Basta que a vantagem patrimonial indevida se vincule a tal 
+exercício.
+
+• Exige-se a ocorrência de dano ao erário? 
+• Ex.: art. 9º, IX - perceber vantagem econômica para intermediar a liberação ou 
+aplicação de verba pública de qualquer natureza;
+• Exclui a responsabilização criminal? 
+Ex.: peculato, concussão, corrupção passiva etc.
+ 
+Corrupção passiva
+ 
+Art. 317 - Solicitar ou receber, para si ou para outrem, direta ou indiretamente, ainda que fora da função 
+ou antes de assumi-la, mas em razão dela, vantagem indevida, ou aceitar promessa de tal vantagem:
+ Pena – reclusão, de 2 (dois) a 12 (doze) anos, e multa.
+(Redação dada pela Lei nº 10.763, de 
+12.11.2003)
+
+▪Condutas específicas exemplificativas (art. 9.° da LIA):
+I - receber, para si ou para outrem, dinheiro, bem móvel ou imóvel, ou qualquer outra 
+vantagem econômica, direta ou indireta, a título de comissão, percentagem, 
+gratificação ou presente de quem tenha interesse, direto ou indireto, que possa ser 
+atingido ou amparado por ação ou omissão decorrente das atribuições do agente 
+público (ex.: oficial de justiça que recebe propina para “acelerar” um mandado);
+II - perceber vantagem econômica, direta ou indireta, para facilitar a aquisição, 
+permuta ou locação de bem móvel ou imóvel, ou a contratação de serviços pelas 
+entidades referidas no art. 1° por preço superior ao valor de mercado (ex.: 
+sobrepreço em aluguel de imóvel);
+III - perceber vantagem econômica, direta ou indireta, para facilitar a alienação, 
+permuta ou locação de bem público ou o fornecimento de serviço por ente estatal 
+por preço inferior ao valor de mercado (ex.: alienação de bem público por preço 
+inferior ao do mercado);
+
+IV - utilizar, em obra ou serviço particular, qualquer bem móvel, de propriedade ou 
+à disposição de qualquer das entidades referidas no art. 1º desta Lei, bem como o 
+trabalho de servidores, de empregados ou de terceiros contratados por essas 
+entidades (prestação negativa);
+V - receber vantagem econômica de qualquer natureza, direta ou indireta, para 
+tolerar a exploração ou a prática de jogos de azar, de lenocínio, de narcotráfico, de 
+contrabando, de usura ou de qualquer outra atividade ilícita, ou aceitar promessa 
+de tal vantagem; 
+❖Rol de atividades ilícitas é exemplificativo (ex.: obra irregular; atividade 
+poluidora);
+❖O simples aceite atrai a incidência do tipo.
+
+VI - receber vantagem econômica de qualquer 
+natureza, 
+direta 
+ou 
+indireta, 
+para 
+fazer 
+declaração falsa sobre qualquer dado técnico 
+que envolva obras públicas ou qualquer outro 
+serviço ou sobre quantidade, peso, medida, 
+qualidade ou característica de mercadorias ou 
+bens fornecidos a qualquer das entidades 
+referidas no art. 1º desta Lei
+➢Caso: “MÁFIA DA CDHU” - engenheiros falsearam 
+a medição das casas construídas.
+ 
+
+EVOLUÇÃO DESPROPORCIONAL DO PATRIMÔNIO DO AGENTE PÚBLICO
+❑Há presunção legal de enriquecimento ilícito? 
+❖Antes da reforma:
+1ª) Não: a LIA não prevê a inversão do ônus da prova; princípio de presunção de inocência.
+2ª) Sim: presume-se a inidoneidade do agente público; essa presunção é relativa; a evolução desproporcional do 
+patrimônio é de aplicação residual; relativa autonomia entre os incisos e o caput do art. 9º da LIA) – precedentes 
+do STJ e do STF.
+REDAÇÃO ORIGINAL
+REDAÇÃO ATUAL
+Art. 9º (...) VII – adquirir, para si ou para 
+outrem, 
+no 
+exercício 
+de 
+mandato, 
+cargo, 
+emprego ou função pública, bens de qualquer 
+natureza cujo valor seja desproporcional à 
+evolução do patrimônio ou à renda do agente 
+público;
+Art. 9º (...) VII - adquirir, para si ou para outrem, no 
+exercício de mandato, de cargo, de emprego ou de 
+função pública, e em razão deles, bens de qualquer 
+natureza, 
+decorrentes 
+dos 
+atos 
+descritos 
+no caput deste artigo, cujo valor seja desproporcional 
+à evolução do patrimônio ou à renda do agente 
+público, assegurada a demonstração pelo agente da 
+licitude 
+da 
+origem 
+dessa 
+evolução;
+(grifou-
+se) (Redação dada pela Lei nº 14.230, de 2021)
+
+❖Depois da reforma:  o novo enunciado reforça a jurisprudência do STF e do STJ, à 
+medida em que atribui ao agente público o ônus de demonstrar a origem lícita desse 
+patrimônio desproporcional à sua renda, conforme se depreende da ressalva 
+“assegurada a demonstração pelo agente da licitude da origem dessa evolução", 
+inserida na LIA pela Lei 14.230/2021. 
+❑Registre-se que essa interpretação está em consonância com o artigo 20 da Convenção 
+de Mérida. Confira-se:
+Artigo 20
+Enriquecimento ilícito
+Com sujeição a sua constituição e aos princípios fundamentais de seu ordenamento jurídico, cada 
+Estado Parte considerará a possibilidade de adotar as medidas legislativas e de outras índoles que 
+sejam necessárias para qualificar como delito, quando cometido intencionalmente, o enriquecimento 
+ilícito, ou seja, o incremento significativo do patrimônio de um funcionário público relativos aos seus 
+ingressos legítimos que não podem ser razoavelmente justificados por ele.
+
+Evolução patrimonial a descoberto, manifestada por bens materiais, despesas ou 
+estilo de vida incompatíveis com rendimentos efetivamente recebidos, independe de 
+alegação ou prova pelo Estado de conduta ilícita do servidor público. Ao revés, 
+incumbe a este o ônus de cabalmente justificar a origem e a legitimidade do capital ou 
+meios 
+exibidos. 
+Precedentes 
+do 
+STJ.
+Vale destacar que a nova redação do art. 9º, VII, da Lei 8.429/1992, conferida pela Lei 
+14.230/2021 - em que pese inaplicável ao caso presente ante os limites do quanto 
+decidido pelo STF no Tema 1.199 (irretroatividade do novo regime, salvo em relação 
+às ações em andamento atinentes aos tipos culposos extintos) -, reforça o 
+entendimento jurisprudencial supraapontado, porque o próprio dispositivo ressalva 
+que será "assegurada a demonstração pelo agente da licitude da origem dessa 
+evolução (STJ, 2º Turma, Recurso Especial n. 1.923.138/RJ, DJe 19/12/2022).
+SUPERIOR TRIBUNAL DE JUSTIÇA
+
+BLOCO IV
+
+II – ATOS LESIVOS AO ERÁRIO
+LIA, Art. 10, caput. Constitui ato de improbidade administrativa que causa lesão ao 
+erário qualquer ação ou omissão, dolosa ou culposa, que enseje perda patrimonial, 
+desvio, apropriação, malbaratamento ou dilapidação dos bens ou haveres das entidades 
+referidas no art. 1.º desta lei, e notadamente: (...).
+Art. 10. Constitui ato de improbidade administrativa que causa lesão ao erário qualquer 
+ação ou omissão dolosa, que enseje, efetiva e comprovadamente, perda patrimonial, 
+desvio, apropriação, malbaratamento ou dilapidação dos bens ou haveres das entidades 
+referidas no art. 1º desta Lei, e notadamente: (Descrição genérica)
+➢Rol exemplificativo.
+➢Perda patrimonial (gênero).
+
+ELEMENTOS ESSENCIAIS À CARACTERIZAÇÃO DA LESÃO AO ERÁRIO (ART. 10)
+• CONDUTA DOLOSA DO AGENTE PÚBLICO
+• PERDA PATRIMONIAL 
+• NEXO CAUSAL ENTRE O EXERCÍCIO FUNCIONAL E A PERDA PATRIMONIAL
+
+PERDA PATRIMONIAL
+▪
+Essa perda patrimonial precisa ser efetiva?
+❖Antes da reforma: nas hipóteses de fraude a licitação e contratação direta indevida, a 
+jurisprudência majoritária do STJ entendia que o dano é presumido (in re ipsa – inciso VIII); nas 
+demais hipóteses, devia ser demonstrado em concreto. Confira-se:
+Nas hipóteses em que se discute a regularidade de procedimento licitatório, a 
+jurisprudência desta Corte é no sentido de que a contratação direta de empresa, quando 
+não caracterizada situação de inexigibilidade ou dispensa de licitação, gera lesão ao 
+erário, na medida em que o Poder Público deixa de contratar a melhor proposta, dando 
+ensejo ao chamado dano in re ipsa, decorrente da própria ilegalidade do ato praticado, 
+descabendo exigir do autor da Ação Civil Pública prova a respeito do tema. Citam-se 
+precedentes: AgInt no REsp 1.604.421/MG, Rel. Ministro Sérgio Kukina, Primeira Turma, 
+DJe 2/8/2018; AgInt no REsp 1.584.362/PB, Rel. Ministro Francisco Falcão, Segunda Turma, 
+DJe 22/6/2018 ( REsp 1807536/RN, 2ª T., j. 10.09.2019).
+
+❖ Pós-reforma:
+Art. 10. Constitui ato de improbidade administrativa que causa lesão ao erário qualquer ação ou 
+omissão dolosa, que enseje, efetiva e comprovadamente, perda patrimonial (...)
+§ 1º Nos casos em que a inobservância de formalidades legais ou regulamentares não implicar 
+perda patrimonial efetiva, não ocorrerá imposição de ressarcimento, vedado o enriquecimento 
+sem causa das entidades referidas no art. 1º desta Lei.
+(Incluído pela Lei nº 14.230, de 2021)
+Art. 21. A aplicação das sanções previstas nesta lei independe:
+I -  da efetiva ocorrência de dano ao patrimônio público, salvo quanto à pena de ressarcimento e 
+às condutas previstas no art. 10 desta Lei
+❖No particular, cabe registar que o STJ desafetou o tema repetitivo 1.096, no qual se definiria “se 
+a conduta de frustrar a licitude de procedimento licitatório ou dispensá-lo indevidamente 
+configura ato de improbidade que causa dano presumido ao erário (in re ipsa)”, com 
+fundamento no artigo 10, VIII, da LIA.
+
+ADMINISTRATIVO E PROCESSO CIVIL. EMBARGOS DE DIVERGÊNCIA EM RECURSO 
+ESPECIAL. AÇÃO CIVIL  PÚBLICA. IMPROBIDADE ADMINISTRATIVA. CONTRATAÇÃO 
+DIRETA DE ESCRITÓRIO DE ADVOCACIA. FRUSTRAÇÃO  À LICITUDE DO PROCESSO 
+LICITATÓRIO. DANO PRESUMIDO (IN RE IPSA ). CONSTRUÇÃO JURISPRUDENCIAL. 
+SUPERVENIÊNCIA DA LEI N. 14.230/2021. EXIGÊNCIA DE PERDA PATRIMONIAL EFETIVA. 
+TEMA 1.199/STF. RETROATIVIDADE. ABOLITIO. PUNIBILIDADE EXTINTA. RECURSO 
+PREJUDICADO. EMBARGOS DE DIVERGÊNCIA PREJUDICADOS.
+1. A conduta de frustrar a licitude de processo licitatório ou dispensá-lo indevidamente, tipificada no art. 
+10, inciso VIII, da Lei n. 8.429/1992, com a redação alterada pela Lei n. 14.230/2021, além de prever 
+exclusivamente o dolo, passou a exigir a comprovação de perda patrimonial efetiva para caracterização 
+como ato que causa lesão ao erário. 2. A possibilidade de condenação com base em dano presumido (in re 
+ipsa) era fruto de entendimento jurisprudencial, que não mais se coaduna com a nova disposição legal da 
+matéria. 3. Apesar de o Tema 1199 do STF não tratar especificamente da retroatividade de tal dispositivo, 
+impõe-se a sua aplicação no caso para reconhecer a atipicidade superveniente da conduta baseada 
+exclusivamente em dano presumido ao erário. Precedentes das duas Turmas de Direito Público do STJ. 4. 
+Julgada extinta a punibilidade do embargante em razão da superveniente atipicidade da conduta a ele 
+imputada; e, por conseguinte, julgado prejudicados os embargos de divergência (STJ, 1ª Seção, rel. Min. 
+Teodoro Silva Santos, j. 29.11.2024).
+
+✓Aplica-se o princípio da insignificância no domínio da LIA? 
+i.
+Inexistência de ofensa insignificante ao princípio da moralidade administrativa.
+ii.
+Indisponibilidade do interesse público.
+•
+Súmula 599, STJ: “O princípio da insignificância é inaplicável aos crimes contra a 
+administração pública”.
+•
+STJ: 1ª(Resp 892.818/RS)  e 2ª (AgInt no AREsp 1.1140.901-DF)Turmas.
+•
+Pós-reforma: novo conceito de ato de improbidade administrativa.
+Art. 12, § 5º No caso de atos de menor ofensa aos bens jurídicos tutelados por esta Lei, a sanção 
+limitar-se-á à aplicação de multa, sem prejuízo do ressarcimento do dano e da perda dos valores 
+obtidos, quando for o caso, nos termos do caput deste artigo.
+Juízo de 
+improbidade 
+da conduta
+Juízo de 
+aplicação da 
+sanção
+Dispositivo 
+condenatório
+
+• Condutas específicas exemplificativas (art. 10 da LIA):
+I)
+Facilitar ou concorrer para incorporação de bens ou 
+valores públicos ao patrimônio particular (ex.: permitir 
+que particular desvie material de construção de canteiro 
+de obras)
+II)
+Permitir ou concorrer para o uso ilegal de bens ou 
+valores públicos por particular (ex.: permitir o uso de 
+ônibus da prefeitura para transporte de convidados a 
+evento social)
+
+IV) permitir ou facilitar a alienação, permuta ou locação de 
+bem integrante do patrimônio de qualquer das entidades 
+referidas no art. 1º desta lei, ou ainda a prestação de 
+serviço por parte delas, por preço inferior ao de mercado 
+(ex.: venda de letras financeiras do tesouro municipal com 
+deságio excessivo);
+V) permitir ou facilitar a aquisição, permuta ou locação de 
+bem ou serviço por preço superior ao de mercado 
+(sobrepreço – ex.: locação de imóvel para instalação de 
+posto de saúde por valor acima da média do mercado);
+
+BLOCO V
+
+VIII) - frustrar a licitude de processo licitatório ou de processo seletivo para 
+celebração de parcerias com entidades sem fins lucrativos, ou dispensá-los 
+indevidamente, acarretando perda patrimonial efetiva;      (Redação dada pela 
+Lei nº 14.230, de 2021)
+▪Frustrar a licitude de processo licitatório significa descumprir as normas e os princípios da 
+licitação, de forma a restringir, comprometer ou mesmo eliminar o seu caráter competitivo, 
+em prejuízo real da igualdade entre os concorrentes e da seleção da proposta mais vantajosa 
+para a Administração Pública.
+▪A frustração da licitude do certame pode ocorrer em todas as etapas do processo 
+licitatório, inclusive na denominada “etapa interna”, que se desenvolve no âmbito exclusivo 
+da Administração, não se exteriorizando perante terceiros 
+▪O ato de frustrar ou fraudar o caráter competitivo do procedimento licitatório também 
+poderá configurar o tipo penal previsto no art. 337-F do Código Penal. 
+ 
+
+ 
+• Antes da reforma promovida pela Lei 14.230/2021, havia sido consolidado no 
+âmbito das duas Turmas que compõem a Primeira Seção do STJ o 
+entendimento de que o prejuízo decorrente da fraude à licitação ou da dispensa 
+indevida de licitação é presumido (dano in re ipsa), consubstanciado na 
+impossibilidade da contratação pela Administração da melhor proposta, por 
+condutas ilícitas de administradores.
+• No particular, remarque-se que o Superior Tribunal de Justiça desafetou o 
+julgamento do Recurso Especial n. 1.912.668/GO (tema repetitivo 1.096), para 
+definir “se a conduta de frustrar a licitude de procedimento licitatório ou 
+dispensá-lo indevidamente configura ato de improbidade que causa dano 
+presumido ao erário (in re ipsa)”, com fundamento no artigo 10, VIII, da LIA.
+ 
+
+ 
+• Se não bastasse, a Lei 14.230/2021 inseriu uma nova figura típica no rol do artigo 11 da 
+LIA, consistente na frustração, em ofensa à imparcialidade, de chamamento ou 
+processo licitatório: “V - frustrar, em ofensa à imparcialidade, o caráter 
+concorrencial de concurso público, de chamamento ou de procedimento 
+licitatório, com vistas à obtenção de benefício próprio, direto ou indireto, ou de 
+terceiros”;  
+• Trata-se de conduta típica não prevista na redação original da LIA e que reforça a ideia 
+de que o tipo do artigo 10, VIII exige a comprovação da ocorrência de perda patrimonial 
+efetiva. Na sistemática do texto reformado da LIA, a incidência do novo tipo de ato 
+ofensivo aos princípios da administração pública se dará quando a fraude à licitação 
+não resultar em dano real ao patrimônio público.
+• Nas imputações de fraude à licitação sem dano efetivo ao erário, dá-se a 
+continuidade típico-normativa. A conduta que era enquadrada no tipo do art. 10, VIII, 
+passa a ser enquadrada no tipo do artigo 11, V. 
+
+ 
+❑DISPENSA INDEVIDA DE LICITAÇÃO SEM DANO EFETIVO AO ERÁRIO É FATO 
+ATÍPICO PARA OS FINS DA LIA?
+• Embora a Lei 14.230/2021 tenha oferecido uma continuidade típico-normativa 
+para a conduta de frustrar a licitude de processo licitatório sem causar dano 
+efetivo ao erário, ao criar um novo tipo de ato ofensivo aos princípios da 
+administração pública no art. 11, inciso V, da LIA, o mesmo cuidado não foi 
+observado em relação às situações de dispensa indevida de licitação.
+• Se, no Direito brasileiro, a licitação constitui regra fundamental para contratação 
+em geral pela Administração Pública, sendo a dispensa a exceção, conforme 
+dispõe o artigo 37, XXI, da CF, é imperioso concluir que a contratação direta ilegal 
+também frustra a licitude do processo licitatório.
+
+ 
+Esse entendimento, inclusive, já foi adotado pela Primeira Turma do STJ. Confira-se:
+(...) V. Na espécie, o Tribunal de origem, com base no conjunto fático e probatório 
+constante dos autos, atestou a prática de ato ímprobo, em razão da fraude de 
+procedimento licitatório para contratação do banco, ora requerido, para prestação de 
+serviço de gestão de folha de pagamento dos servidores públicos do Município de 
+Valença/RJ e para a realização de operações bancárias em geral para a 
+Municipalidade, através de dispensa indevida de licitação. VI. A conduta de frustrar o 
+procedimento licitatório encontra correspondência, mesmo após o advento da Lei 
+14.230/2021, com a hipótese prevista no inciso V do art. 11 da LIA, de maneira a atrair 
+a continuidade típico-normativa. VII. O agente público que dispensa licitação em 
+contrariedade à decisão proferida pelo Tribunal de Contas age com dolo específico 
+com vista à obtenção de benefício próprio ou de terceiros, para fins do art. 11, V, da 
+Lei nº 8.429/1992 (AgInt no REsp 1939626-RJ, 1.ª T., rel. Min. Francisco Falcão, j. 
+12.03.2025).
+
+ 
+❖EM CONCLUSÃO, TEM-SE: 
+(i) as hipóteses de fraude à licitação e dispensa indevida de licitação com 
+comprovação de dano efetivo ao erário atraem a tipologia do art. 10, VIII, da 
+LIA; se não houver prova do dano efetivo ao erário, incide o tipo do art. 11, 
+inciso V;
+(ii) sem prejuízo disso, poderão configurar ilícito administrativo e crime (art. 337-
+E do CP).
+
+❑APLICAÇÃO DA TEORIA DO PRODUTO BRUTO MITIGADO: a fim de garantir 
+que as sanções aplicadas tenham força dissuasória de novos ilícitos, as Cortes 
+de Contas desenvolveram a teoria do produto bruto mitigado, que pressupõe a 
+restituição tanto de eventual sobrepreço praticado pelo contratado de má-fé, 
+quanto do lucro sobre a parte que ele efetivamente executou, com fundamento 
+no art. 884 do CC e nos arts. 148 e 149 da Lei 14.133/2021.
+➢Direito comparado:
+i.
+Espanha: teoria do produto bruto mitigado;
+ii.
+EUA: disgorgement.
+
+➢BRASIL: FUNDAMENTO JURÍDICO?
+•
+Código Civil 
+Art. 884. Aquele que, sem justa causa, se enriquecer à custa de outrem, será obrigado a restituir o 
+indevidamente auferido, feita a atualização dos valores monetários.
+•
+Lei Geral de Licitações e Contratos (Lei 14.133/2021)
+Art. 148. A declaração de nulidade do contrato administrativo requererá análise prévia do interesse 
+público envolvido, na forma do art. 147 desta Lei, e operará retroativamente, impedindo os efeitos 
+jurídicos que o contrato deveria produzir ordinariamente e desconstituindo os já produzidos.
+Art. 149. A nulidade não exonerará a Administração do dever de indenizar o contratado pelo que houver 
+executado até a data em que for declarada ou tornada eficaz, bem como por outros prejuízos 
+regularmente comprovados, desde que não lhe seja imputável, e será promovida a responsabilização de 
+quem lhe tenha dado causa.
+▪
+Parâmetros para cálculo: TCU (taxa de lucro ou de remuneração do orçamento do contrato - BDI – 
+benefícios e despesas indiretas – taxa de remuneração ou lucro).
+
+• NA JURISPRUDÊNCIA DO STJ:
+“Em relação ao contratado de má-fé, não lhe é retirada a posição normal de quem sofre
+com a declaração de invalidade do contrato - retorno ao estado anterior, prevista no
+caput do artigo 49 do Decreto-Lei 2.300/86. Esse retorno faz-se com a recolocação das
+partes no estado anterior ao contrato, o que por vezes se mostra impossível, jurídica ou
+materialmente, como ocorre nos autos (obra pública), pelo que as partes deverão ter
+seu patrimônio restituído em nível equivalente ao momento anterior, no caso, pelo
+custo básico do que foi produzido, sem qualquer margem de lucro” (REsp 1153337, 2ª
+Turma, rel. Min. Castro Meira, j. 15.05.2012).
+• Os principais fundamentos que têm sido invocados pelo STJ dizem respeito à lei de
+licitações, ao princípio da vedação do enriquecimento sem causa e aos efeitos
+decorrentes da declaração de nulidade, no sentido de que se deve buscar, na medida
+do possível, o retorno ao status quo ante.
+
+SITUAÇÃO 1: FRAUDE À LICITAÇÃO SEM DANO 
+AO ERÁRIO COMPROVADO
+Acaso o contratado tenha concorrido para a fraude, poderá o Ministério Público pleitear
+na petição inicial da ação de improbidade administrativa:
+(i) a aplicação das sanções do art. 12, III, da LIA em face dos agentes públicos e
+dirigentes ou prepostos da pessoa jurídica que concorreram para o ilícito (art. 11, V, da
+LIA);
+(ii) a aplicação das sanções do artigo 19 da Lei 12.846/2013 (LAE) em face da pessoa
+jurídica contratada (art. 5º, IV, “a”, da LAE); e
+(iii) a condenação da empresa contratada à proibição de recebimento dos lucros
+ilegítimos, ou ainda, a sua restituição, quando já pagos.
+❖As mesmas penas e medidas podem ser aplicadas em sede de ANPC.
+
+SITUAÇÃO 2: DISPENSA INDEVIDA DE LICITAÇÃO 
+SEM DANO AO ERÁRIO COMPROVADO
+Acaso o contratado tenha concorrido para a ilegalidade, poderá o Ministério Público
+pleitear na petição inicial da ação de improbidade administrativa:
+(i) a aplicação das sanções do art. 12, III, da LIA em face dos agentes públicos e
+dirigentes ou prepostos da pessoa jurídica que concorreram para o ilícito (art. 11, V, da
+LIA);
+(ii) a aplicação das sanções do artigo 19 da Lei 12.846/2013 (LAE) em face da pessoa
+jurídica contratada (art. 5º, IV, “a”, da LAE); e
+(iii) a condenação da empresa contratada à proibição de recebimento dos lucros
+ilegítimos, ou ainda, a sua restituição, quando já pagos.
+❖As mesmas penas e medidas podem ser aplicadas em sede de ANPC.
+
+landolfosouza@mpsp.mp.brr
+CONTATO
+@LandolfoAndrade
+Landolfo Andrade
+MUITO OBRIGADO !

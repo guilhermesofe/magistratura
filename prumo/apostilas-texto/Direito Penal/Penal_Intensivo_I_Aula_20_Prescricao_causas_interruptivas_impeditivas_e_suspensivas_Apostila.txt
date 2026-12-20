@@ -1,0 +1,878 @@
+ 
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+CLEBER MASSON 
+DIREITO PENAL 
+AULA 20 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Tema: Prescrição 
+Sumário: 
+9.1.4. Causas interruptivas  
+9.1.4.1. Comunicabilidade das causas interruptivas da PPP 
+9.1.5. Causas impeditivas e suspensivas 
+9.1.5.1. Causas impeditivas e suspensivas previstas fora do Código Penal 
+9.2. Prescrição retroativa 
+9.3. Prescrição intercorrente ou superveniente (subsequente) 
+9.5. Prescrição da pretensão executória ou prescrição da condenação 
+9.6. Prescrição virtual, antecipada, projetada, prognostical ou retroativa em perspectiva 
+10. Prescrição da pena de multa 
+11. Prescrição no concurso de crimes 
+ 
+Bloco 1 
+ 
+9.1.4. Causas interruptivas  
+Nas causas interruptivas, há o recomeço do prazo. O prazo decorrido é zerado. 
+ 
+Neste caso, o professor está trabalhando com a PPP – Prescrição da pretensão punitiva propriamente dita. 
+ 
+“Art. 117 - O curso da prescrição interrompe-se:  
+
+ 
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+ 
+I - pelo recebimento da denúncia ou da queixa;  
+II - pela pronúncia; 
+III - pela decisão confirmatória da pronúncia;   
+IV - pela publicação da sentença ou acórdão condenatórios recorríveis.” 
+ 
+Atenção: existem 6 causas interruptivas no art. 117 do CP, sendo que as causas relativas à PPP estão nos 
+incisos I, II, III e IV. As outras duas causas interruptivas estão nos incisos V e VI e são relacionadas à PPE 
+(prescrição da pretensão executória). 
+ 
+Obs.: O rol de causas interruptivas da prescrição é taxativo, pois se trata de tema prejudicial ao réu e, portanto, 
+elas devem estar expressamente previstas em lei. 
+ 
+a) Recebimento da denúncia ou queixa 
+O que interrompe a prescrição é o recebimento da inicial acusatória pelo Poder Judiciário. O oferecimento da 
+denúncia pelo Ministério Público ou o oferecimento da queixa pelo querelante (ou por seu representante 
+legal) não interrompem a prescrição. 
+ 
+A interrupção da prescrição ocorre com a publicação do despacho que recebe a denúncia ou a queixa.  
+Considera-se publicada quando o juiz devolve os autos nas mãos do escrivão. Em relação ao processo 
+eletrônico, a dinâmica é a mesma, ou seja, considera-se publicada a decisão quando o processo “sai das mãos” 
+do juiz e vai para o escrivão/cartório, pois, a partir desse instante, qualquer pessoa pode ter acesso a ela. 
+A publicação prescinde da publicação na imprensa oficial. 
+ 
+A rejeição da denúncia ou da queixa não interrompe a prescrição. 
+ 
+ 
+Questão: A denúncia (ou a queixa) recebida por juízo incompetente interrompe a prescrição? 
+Resposta: depende de a incompetência do juízo ser absoluta ou relativa: 
+Absoluta: não interrompe a prescrição. 
+Exemplo: imagine que o réu possua foro por prerrogativa de função (prefeito), mas foi denunciado em 
+primeira instância. Neste caso, como a incompetência é absoluta, o recebimento da denúncia não interrompe 
+a prescrição. 
+Relativa: sim, interrompe a prescrição. 
+
+ 
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+ 
+ 
+Atenção: Se o despacho de recebimento da denúncia for posteriormente anulado (pelo juiz ou pelo Tribunal), 
+não haverá a interrupção da prescrição. 
+O que é nulo não produz efeitos jurídicos. 
+ 
+Súmula 709 do STF: “Salvo quando nula a decisão de primeiro grau, o acórdão que provê o recurso contra a 
+rejeição da denúncia vale, desde logo, pelo recebimento dela.” 
+ 
+b) Pronúncia 
+ 
+A pronúncia ocorre exclusivamente no rito relativo aos crimes de competência do Tribunal do Júri. Assim 
+sendo, essa etapa somente existirá em casos de crimes dolosos contra a vida e os que lhe sejam conexos. 
+ 
+A pronúncia é decisão interlocutória mista não terminativa, fundada em indícios de autoria e prova de 
+materialidade, que submete o acusado a julgamento pelo Tribunal do Júri. 
+✓ É decisão interlocutória mista não terminativa porque encerra a primeira fase do rito do júri (e não o 
+processo todo). 
+ 
+A prescrição estará interrompida com a publicação da decisão de pronúncia. 
+ 
+Questão: Quando a decisão de pronúncia se considera publicada?  
+Em regra, a pronúncia é proferida em audiência. Entretanto, se o magistrado não proferir tal decisão em 
+audiência e chamar os autos conclusos, lançando a decisão de pronúncia por escrito, a prescrição será 
+interrompida quando a decisão for entregue em cartório. 
+ 
+No final da primeira fase do rito do Júri, há quatro decisões passíveis de serem prolatadas pelo juiz: pronúncia, 
+impronúncia, desclassificação e absolvição sumária.  
+✓ A impronúncia, a absolvição sumária e a desclassificação não são causas interruptivas da PPP. 
+✓ Apenas a pronúncia interrompe a prescrição.  
+ 
+Situação 1: Imagine que o juiz não pronunciou o réu e optou pela impronúncia. O Ministério Público recorreu 
+e o Tribunal deu provimento ao recurso do MP e pronunciou o réu. Neste caso, a interrupção da prescrição se 
+
+ 
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+ 
+dará na data da sessão de julgamento pelo Tribunal no qual este deu provimento ao recurso do MP e 
+pronunciou o réu. 
+ 
+Situação 2: Imagine que o juiz pronunciou o réu, ou seja, houve a interrupção da prescrição da pretensão 
+punitiva. No julgamento pelo plenário do Tribunal do Júri, os jurados decidem pela desclassificação. Nesse 
+caso, a pronúncia proferida continua sendo causa de interrupção válida para a prescrição? Sim. 
+ 
+Súmula 191 do STJ: “A pronúncia é causa interruptiva da prescrição, ainda que o Tribunal do Júri venha a 
+desclassificar o crime.” 
+ 
+c) Decisão confirmatória da pronúncia 
+Trata-se de outra causa interruptiva exclusiva do rito do Tribunal do Júri. 
+ 
+Questão: Por que nos crimes de competência do Tribunal do Júri temos essas duas causas interruptivas da 
+prescrição?  
+✓ O procedimento dos crimes de competência do Júri é muito amplo e demorado. Assim, existem estas 
+duas causas interruptivas para evitar a impunidade pelo decurso do tempo. 
+✓ A finalidade é evitar que manobras protelatórias da defesa levem à impunidade pela prescrição. 
+ 
+Nesse caso, o juiz pronunciou o réu e a defesa recorreu. O Tribunal negou provimento ao recurso (RESE) da 
+defesa e manteve a pronúncia, confirmando-a. A pronúncia interrompeu a prescrição e a decisão 
+confirmatória da pronúncia interrompe novamente a prescrição. 
+✓ A interrupção ocorrerá na data da sessão de julgamento pelo Tribunal do RESE. 
+ 
+Bloco 2 
+d) Publicação da sentença ou acórdão condenatórios recorríveis 
+ 
+A prescrição estará interrompida com a publicação da sentença condenatória recorrível.  
+Se a sentença for proferida pelo juiz na audiência (regra), que é ato público, a sentença já se considera 
+publicada e a prescrição estará interrompida. 
+De outro lado, se o juiz, ao invés de proferir a sentença verbalmente na audiência, chamou os autos conclusos 
+e lançou a sentença por escrito, esta será publicada quando o magistrado entregar os autos ao cartório. 
+
+ 
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+ 
+ 
+Observações: 
+1ª) Sentença absolutória e sentença de extinção da punibilidade não interrompem a prescrição. 
+ 
+2ª) O acórdão condenatório pode existir: 
+• 
+Quando a sentença foi absolutória, o MP recorreu e o acórdão condenou o réu; e 
+• 
+Nos crimes de competência originária dos Tribunais. 
+ 
+Questão: O acórdão confirmatório da condenação interrompe a prescrição? 
+Ele ocorre nos casos em que o juiz condena em 1ª instância (sentença condenatória) e a defesa, por sua vez, 
+recorre. Por conseguinte, o Tribunal nega provimento ao recurso da defesa e confirma a condenação. 
+➢ Durante muito tempo, houve muita divergência entre o STJ e o STF sobre esse tema.  
+➢ Atualmente, o Plenário do STF entendeu que o acórdão confirmatório da condenação interrompe a 
+prescrição (HC 176.473 – Informativo 965). De acordo com o STF, a prescrição pressupõe a inércia do 
+Estado no exercício do jus puniendi. Se o Tribunal confirmou a condenação, não há inércia estatal e 
+isso afasta a ideia de prescrição. 
+ 
+A sentença ou o acórdão anulado não interrompem a prescrição, já que o que é nulo não produz efeitos 
+jurídicos. 
+ 
+Não basta que o acórdão seja condenatório, pois ele deve ser recorrível. 
+ 
+9.1.4.1. Comunicabilidade das causas interruptivas da PPP 
+ 
+As causas interruptivas da PPP são: recebimento da denúncia ou da queixa, pronúncia, decisão confirmatória 
+da pronúncia e publicação da sentença ou do acórdão recorríveis. 
+ 
+CP, art. 117, § 1º: “Excetuados os casos dos incisos V e VI deste artigo, a interrupção da prescrição produz 
+efeitos relativamente a todos os autores do crime. Nos crimes conexos, que sejam objeto do mesmo processo, 
+estende-se aos demais a interrupção relativa a qualquer deles.” 
+ 
+✓ A parte verde traz a comunicabilidade no concurso de pessoas.  
+
+ 
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+ 
+✓ A parte amarela traz a comunicabilidade no concurso de crimes. 
+ 
+a) Comunicabilidade no concurso de pessoas 
+ 
+Exemplo 1: Suponha a existência de um crime de furto praticado por “A” e “B”. No momento da sentença, “A” 
+foi condenado (sentença condenatória recorrível que interrompe a PPP) e “B” foi absolvido (sentença 
+absolutória que não interrompe a PPP). 
+O MP recorre da absolvição de “B”. 
+Quando o Tribunal for julgar o recurso interposto pelo MP, vai ter que considerar que aquela condenação para 
+“A” interrompeu a prescrição para ele, mas se comunicou para “B”, interrompendo-a em relação a este 
+também. Isso ocorre porque a causa interruptiva de um dos agentes se comunica ao outro (comunicabilidade 
+no concurso de pessoas). 
+ 
+b) Comunicabilidade no concurso de crimes 
+Não basta o concurso de crimes, estes devem ser conexos e objeto do mesmo processo. 
+ 
+Exemplo: “A” foi processado por um furto e por um estelionato. No fim do processo, “A” foi condenado pelo 
+crime de furto e absolvido do crime de estelionato. 
+Em relação ao crime de estelionato, o MP recorre, buscando reverter a absolvição do referido crime.  
+Quando o Tribunal for julgar este recurso, vai considerar que a condenação interrompeu a prescrição no 
+tocante ao furto, mas se comunicou ao crime de estelionato, de modo que também houve a interrupção da 
+prescrição em relação à pena deste crime. 
+ 
+9.1.5. Causas impeditivas e suspensivas 
+✓ Apesar de o art. 116 do CP dispor apenas sobre “causas impeditivas”, as mesmas causas podem ser 
+tanto impeditivas quanto suspensivas, dependendo do momento em que ocorrem. 
+• 
+A causa será impeditiva quando o prazo prescricional ainda não começou a fluir. Ela impede 
+o início do prazo prescricional.  
+• 
+A causa será suspensiva quando o prazo prescricional já se iniciou. Ela suspende seu trâmite. 
+ 
+CP, art. 116: “Antes de passar em julgado a sentença final, a prescrição não corre:  
+
+ 
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+ 
+I - enquanto não resolvida, em outro processo, questão de que dependa o reconhecimento da existência do 
+crime;          
+II - enquanto o agente cumpre pena no estrangeiro.” 
+III - na pendência de embargos de declaração ou de recursos aos Tribunais Superiores, quando inadmissíveis;   
+IV - enquanto não cumprido ou não rescindido o acordo de não persecução penal.  
+ 
+Observações: 
+✓ Os incisos III e IV foram inseridos pelo Pacote Anticrime. 
+✓ As causas impeditivas ou suspensivas da prescrição estão previstas em rol taxativo. 
+ 
+Inc. I: Enquanto não resolvida, em outro processo, questão de que dependa o reconhecimento da existência 
+do crime. 
+ 
+✓ O Inciso I trata das chamadas “questões prejudiciais”, que são aquelas que prejudicam (impedem) a 
+análise do mérito e estão previstas nos artigos 92 e 93 do CPP.  
+✓ O juiz criminal tem competência para resolver todas as questões prejudiciais, salvo as relativas ao 
+estado civil das pessoas. 
+✓ As questões prejudiciais inerentes ao estado civil das pessoas devem ser resolvidas pelo juízo cível, de 
+modo que o juiz da ação penal suspende o processo, bem como a prescrição, até que a questão 
+prejudicial seja resolvida na esfera civil. 
+Exemplo: “A” recebe mandado de citação por bigamia. “A” afirma que não cometeu tal crime porque 
+o primeiro casamento era nulo e até há uma ação cível sobre o fato. Neste caso, o juiz criminal 
+suspende o processo e aguarda a decisão cível. No exemplo dado, suspendendo o trâmite da ação 
+penal, também fica suspensa a prescrição. 
+Se for declarada a nulidade do primeiro casamento, não há crime de bigamia e “A” é absolvido na 
+esfera penal. 
+ 
+Bloco 3 
+ 
+Inc. II – Enquanto o agente cumpre pena no exterior 
+✓ Se o agente está cumprindo pena em outro país, existe uma enorme dificuldade de o Brasil conseguir 
+a sua extradição. Assim sendo, primeiro o agente cumpre a pena no país estrangeiro para, depois, 
+
+ 
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+ 
+cumprir pena no Brasil. O Brasil não tem como obrigar o agente a cumprir pena, motivo pelo qual não 
+há razão para correr a prescrição (não há inércia do Estado). 
+ 
+Os incisos III e IV do art. 116 do CP foram criados pelo Pacote Anticrime (Lei 13.964/2019). 
+ 
+Inc. III - Na pendência de embargos de declaração ou de recursos aos Tribunais Superiores, quando 
+inadmissíveis. 
+✓ Trata-se da situação em que a pessoa já foi condenada, claramente não cabe mais nenhum recurso, 
+mas ela começa a apresentar embargos de declaração reiterados e outros recursos com finalidade 
+meramente protelatória. 
+✓ Para evitar o manejo de recursos protelatórios, o Pacote Anticrime criou esse inciso do art. 116 do CP. 
+ 
+Inc. IV - Enquanto não cumprido ou não rescindido o acordo de não persecução penal.  
+✓ O acordo de não persecução penal está previsto no art. 28-A do CPP (Pacote Anticrime). O acordo de 
+não persecução penal é um instrumento de justiça consensual que evita o oferecimento da denúncia. 
+Neste caso, presentes os requisitos legais, o MP faz uma proposta, o agente a aceita, o defensor 
+concorda e o juiz homologa. 
+✓ Há prazo para cumprir o acordo de não persecução penal e, enquanto ele não for cumprido ou 
+rescindido, não corre a prescrição. 
+Em suma: Há prazo para o cumprimento do acordo de não persecução penal). Durante esse período 
+de prova, a prescrição não corre. Cumprido o acordo, estará extinta a punibilidade do agente. Caso o 
+acordo de não persecução penal não seja cumprido, ele é rescindido, o MP oferece denúncia e a 
+prescrição volta a fluir. 
+ 
+9.1.5.1. Causas impeditivas e suspensivas previstas fora do Código Penal 
+Conforme visto anteriormente, existem causas impeditivas e suspensivas da prescrição previstas fora do 
+Código Penal. 
+ 
+Exemplos: 
+CPP, art. 366: “Se o acusado, citado por edital, não comparecer, nem constituir advogado, ficarão suspensos 
+o processo e o curso do prazo prescricional, podendo o juiz determinar a produção antecipada das provas 
+consideradas urgentes e, se for o caso, decretar prisão preventiva, nos termos do disposto no art. 312.” 
+
+ 
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+ 
+ 
+Lei 9.099/95, art. 89, §6º: “Não correrá a prescrição durante o prazo de suspensão do processo.” 
+ 
+CF, art. 53, §5º: “A sustação do processo suspende a prescrição, enquanto durar o mandato”. 
+9.2. Prescrição retroativa 
+ 
+9.2.1. Conceito 
+ 
+A prescrição retroativa é a espécie da PPP (prescrição da pretensão punitiva), pois não há trânsito em julgado 
+para ambas as partes. 
+É calculada da sentença condenatória para trás. 
+ 
+Cálculo 
+É instituto genuinamente brasileiro, que foi criado e incorporado ao Código Penal. 
+✓ Segundo o professor, a prescrição retroativa é uma busca desesperada pela prescrição e, 
+consequentemente, pela impunidade. 
+✓ A prescrição retroativa surge em 1946, na jurisprudência do STF. Posteriormente, ela foi incluída no 
+CP, na Reforma da Parte Geral de 1984. 
+ 
+O professor destaca que a Lei 12.234/2010, em sua ementa, afirmava que ela acabava com a prescrição 
+retroativa no Brasil, mas isso não ocorreu de forma total. 
+ 
+O professor ressalta que o projeto de lei que originou a Lei 12.234/10 foi alterado em algum momento e não 
+houve discussão específica acerca do tema. 
+✓ O projeto oficial que foi aprovado acabava com a prescrição retroativa no Brasil (de modo geral). 
+Entretanto, em algum momento, houve a alteração do projeto de lei e ele apenas acabou com 
+prescrição retroativa na fase investigatória. 
+ 
+O §1º do art. 110 do CP foi criado pela Lei 12.234/10. 
+✓ O art. 110 possui apenas um parágrafo e, portanto, ele deveria ser “parágrafo único” e não “§1º”. 
+ 
+
+ 
+ 
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+ 
+CP, art. 110, § 1º: “A prescrição, depois da sentença condenatória com trânsito em julgado para a acusação 
+ou depois de improvido seu recurso, regula-se pela pena aplicada, não podendo, em nenhuma hipótese, ter 
+por termo inicial data anterior à da denúncia ou queixa.” 
+ 
+9.2.2. Informações gerais 
+1ª - A prescrição retroativa é a espécie da PPP (prescrição da pretensão punitiva), pois não há trânsito em 
+julgado para ambas as partes. 
+ 
+2ª - A prescrição retroativa tem como pressuposto o trânsito em julgado para a acusação no tocante à pena 
+aplicada.  
+ 
+3ª - Ela é calculada com base na pena aplicada. Isso ocorre pela vedação da reformatio in pejus. 
+Em suma: A prescrição retroativa é calculada com base na pena aplicada. Como há aplicação de uma pena que 
+transitou em julgado para a acusação, não se fala mais em cálculo com base na pena em abstrato. A pena não 
+pode mais aumentar, tendo em vista o princípio da proibição da reformatio in pejus. 
+ 
+4ª - Ela é “retroativa”, porque é contada da publicação da sentença condenatória “para trás”. 
+ 
+Bloco 4 
+ 
+9.2.3. Termo Inicial 
+ 
+O termo inicial é a publicação de sentença condenatória recorrível ou do acórdão condenatório recorrível. 
+ 
+Exemplo: Imagine que foi cometido um furto simples (pena: reclusão de 1 a 4 anos). Veja o esquema abaixo: 
+ 
+ 
+ 
+ 
+ 
+10/01/2020 
+10/04/2020 
+09/04/2024 
+O MP não recorre. 
+Crime 
+Denúncia 
+recebida 
+Sentença condenatória 
+recorrível - Pena aplicada: 
+1 ano 
+
+ 
+ 
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+ 
+Trânsito em 
+julgado para acusação 
+no tocante à pena aplicada. 
+ 
+ 
+No exemplo dado, ao analisar a PPP propriamente dita, verifica-se a pena máxima em abstrato. No crime em 
+questão, como a pena máxima do furto é de 4 anos, ela prescreve em 8 anos.  
+✓ 1ª causa interruptiva - Da data do cometimento do crime até o recebimento da denúncia, não se 
+passaram 8 anos.  
+✓ 2ª causa interruptiva - Da data do recebimento da denúncia até a data da sentença condenatória 
+recorrível, também não se passaram 8 anos. Portanto, não ocorreu a PPP.  
+No exemplo dado, não houve PPP propriamente dita. 
+ 
+✓ Entre o recebimento da denúncia e a sentença, há exatamente 4 anos. 
+✓ No exemplo, houve prescrição, pois, como a prescrição é matéria de direito penal, o prazo será 
+contado de acordo com o direito penal, ou seja, incluindo-se o dia do começo e excluindo-se o dia do 
+final. 
+✓ A prescrição retroativa não pode ser reconhecida pelo juiz na própria sentença condenatória, pois 
+falta o trânsito em julgado para a condenação. 
+ 
+9.2.4. Momento para seu reconhecimento 
+ 
+Questão 1: O juiz pode reconhecer a prescrição retroativa na própria sentença condenatória? 
+O juiz não pode decretar a prescrição retroativa na própria sentença condenatória, pois falta o seu 
+pressuposto: trânsito em julgado para a acusação. 
+ 
+Questão 2: Se já existe trânsito em julgado para a acusação, quem pode declarar a prescrição retroativa? O 
+juiz de primeira instância pode reconhecê-la ou apenas o tribunal? 
+1ª corrente: apenas o tribunal pode reconhecer a prescrição retroativa. Ao proferir a sentença, o juiz de 
+primeira instância esgota sua atividade jurisdicional (posição ultrapassada). 
+ 
+4 anos 
+
+ 
+ 
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+ 
+2ª corrente (posição dominante): tanto o juiz de 1ª instância como o Tribunal não apenas podem, mas devem 
+reconhecer a prescrição retroativa (inclusive de ofício). 
+Fundamentos:  
+• 
+Economia processual; 
+• 
+Celeridade processual;  
+ 
+9.3. Prescrição intercorrente ou superveniente (subsequente) 
+ 
+9.3.1. Conceito 
+A prescrição intercorrente é espécie da PPP que é calculada da publicação da sentença ou acórdão 
+condenatório recorrível para a frente. 
+ 
+A diferença entre a prescrição intercorrente e a prescrição retroativa é que esta é calculada da sentença 
+condenatória “para trás”. A prescrição intercorrente ou superveniente, por sua vez, é calculada da sentença 
+condenatória “para frente”. 
+ 
+9.3.2. Cálculo 
+ 
+A prescrição intercorrente é calculada com base na pena aplicada. 
+ 
+CP, art. 110, § 1º: “A prescrição, depois da sentença condenatória com trânsito em julgado para a acusação 
+ou depois de improvido seu recurso, regula-se pela pena aplicada, não podendo, em nenhuma hipótese, ter 
+por termo inicial data anterior à da denúncia ou queixa.” 
+ 
+9.3.3. Informações gerais 
+1ª – A prescrição intercorrente é espécie da PPP, pois não há trânsito em julgado da condenação para ambas 
+as partes; 
+ 
+2ª – A prescrição intercorrente tem como pressuposto o trânsito em julgado para a acusação no tocante à 
+pena aplicada; 
+ 
+
+ 
+ 
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+ 
+3ª – A prescrição intercorrente é calculada com base na pena aplicada (e não na pena máxima em abstrato). 
+Isso se dá por conta da proibição da non reformatio in pejus; 
+ 
+4ª – É “superveniente” porque é calculada da sentença condenatória “para frente”. 
+ 
+9.3.4. Termo inicial e hipóteses 
+O termo inicial da prescrição intercorrente é a data da publicação da sentença condenatória recorrível. 
+ 
+A prescrição superveniente pode ocorrer em duas hipóteses. 
+ 
+Exemplo: crime de furto simples (pena de reclusão de 1 a 4 anos). 
+ Imagine que a pena aplicada foi de 1 ano (que prescreve em 4 anos) e já haja trânsito em julgado para a 
+acusação. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+A prescrição superveniente pode ocorrer em duas hipóteses:  
+• 
+Quando o réu não é intimado da sentença. 
+• 
+Quando o réu é intimado da sentença, recorre, mas o tribunal não julga seu recurso. 
+✓ Em suma: podem ocorrer 2 situações: passam os 4 anos e o réu não é intimado da sentença; ou o réu 
+é intimado da sentença e recorre, mas o tribunal não aprecia o seu recurso dentro dos 4 anos. Nessa 
+hipótese, preliminarmente, o Tribunal declara a extinção da punibilidade pela prescrição 
+intercorrente. 
+Sentença 
+condenatória 
+recorrível  
+Trânsito em 
+julgado para a 
+acusação 
+Pena aplicada:  
+1 ano 
+ 
+Réu não é intimado da sentença 
+Réu é intimado da sentença, recorre, 
+mas o tribunal não julga o recurso. 
+
+ 
+ 
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+ 
+✓ O professor explica que essa prescrição é superveniente, pois é da sentença condenatória recorrível 
+para a frente. Ela é intercorrente, pois ocorre após a sentença ou acórdão condenatório recorrível, 
+mas antes do trânsito em julgado para a defesa. 
+ 
+Bloco 5 
+ 
+9.5. Prescrição da pretensão executória ou prescrição da condenação 
+ 
+9.5.1. Conceito 
+ 
+A prescrição da pretensão executória é a modalidade de prescrição que depende do trânsito em julgado da 
+condenação para ambas as partes (acusação e defesa). 
+✓ A PPE depende de uma pena definitiva. 
+  
+A prescrição da pretensão executória é a perda do direito e do dever de fazer com que uma pena já aplicada 
+seja efetivamente cumprida, em face da inércia do Estado durante determinado prazo legalmente previsto. 
+ 
+9.5.2. Contagem 
+ 
+A PPE é calculada com base na pena concreta, com trânsito em julgado para a acusação e para a defesa. 
+ 
+Súmula 604 do STF: “A prescrição pela pena em concreto é somente da pretensão executória da pena privativa 
+de liberdade.” 
+ 
+CP, art. 110, “caput”: “A prescrição depois de transitar em julgado a sentença condenatória (para ambas as 
+partes) regula-se pela pena aplicada e verifica-se nos prazos fixados no artigo anterior, os quais se aumentam 
+de um terço, se o condenado é reincidente.” 
+ 
+Atenção: o prazo da PPE é aumentado de 1/3 se o condenado for reincidente. Trata-se da chamada 
+“reincidência prévia”, que é aquela que já existia ao tempo da condenação. 
+ 
+Súmula 220 do STJ: “A reincidência não influi no prazo da prescrição da pretensão punitiva.” 
+
+ 
+ 
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+ 
+ 
+Atenção: A reincidência não interfere no cálculo da PPP em qualquer de suas modalidades. A reincidência 
+somente aumenta de 1/3 o prazo da PPE. 
+ 
+CP, art. 113: “No caso de evadir-se o condenado ou de revogar-se o livramento condicional, a prescrição é 
+regulada pelo tempo que resta da pena.” 
+ 
+Exemplo: imagine que “A” foi condenado a uma pena de 10 anos. O condenado cumpriu 8 anos e fugiu. A PPE 
+não será calculada com base na pena total de 10 anos, mas com base em 2 ano, ou seja, sobre o tempo que 
+resta da pena. 
+✓ Obs.: Este raciocínio se aplica aos casos de fuga do preso e de revogação do livramento condicional. 
+ 
+✓ O art. 113 do Código Penal consagra o princípio segundo o qual “pena cumprida é pena extinta”.  
+ 
+9.5.3. Termo inicial 
+ 
+CP, art. 112: “No caso do art. 110 deste Código, a prescrição começa a correr: 
+I- do dia em que transita em julgado a sentença condenatória, para a acusação, ou a que revoga a suspensão 
+condicional da pena ou o livramento condicional; 
+II - do dia em que se interrompe a execução, salvo quando o tempo da interrupção deva computar-se na 
+pena.” 
+
+ 
+ 
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+ 
+ 
+✓ Pela lógica, se a PPE depende do trânsito em julgado da condenação para ambas as partes, ela só 
+poderia começar a ser contada depois do trânsito em julgado para ambas as partes.  
+✓ O Código Penal, buscando favorecer o réu, dispõe que a PPE só pode ser reconhecida a partir do 
+momento em que existe o trânsito em julgado para a acusação e para a defesa. Entretanto, existindo 
+o trânsito em julgado para ambas as partes, o termo inicial retroage à data do trânsito em julgado 
+para a acusação. 
+✓ O STF, no ARE 848.107 – Informativo 1.101, afirmou que a PPE a partir da data em que há trânsito 
+em julgado da condenação para ambas as partes. 
+ 
+Em relação ao inciso II do art. 112 do CP, o qual preceitua que a prescrição começa a correr do dia em que se 
+interrompe a execução, salvo quando o tempo da interrupção deva computar-se na pena, imagine o seguinte 
+exemplo: o agente foi condenado e, durante a execução da pena, ele foge. A partir da fuga, começa a ser 
+calculada a PPE com base no restante da pena. 
+ 
+9.5.4. Causas interruptivas 
+ 
+CP, art. 117: “O curso da prescrição interrompe-se: (...) 
+V – pelo início ou continuação do cumprimento da pena;  
+VI – pela reincidência.” 
+ 
+
+ 
+ 
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+ 
+Inciso V (primeira causa interruptiva) – início de cumprimento da pena. 
+Exemplo: o réu foi condenado e, posteriormente, fugiu. Começou a correr a PPE. Se o réu for preso, a PPE será 
+interrompida (zerada). 
+ 
+Inciso V (segunda causa interruptiva) - continuação do cumprimento da pena. 
+Exemplo: O réu condenado estava cumprindo pena. Cumpriu alguns anos e fugiu. Quando fugiu, começou a 
+correr a PPE com base nos anos que restavam. Foi recapturado e levado de volta ao estabelecimento prisional. 
+Neste momento, ele volta a cumprir a pena e a PPE é interrompida. 
+ 
+Inciso VI (terceira causa interruptiva): reincidência. 
+Questão: A mesma reincidência que aumenta de 1/3 o prazo da PPE também a interrompe? 
+Não.  São reincidências diversas. 
+✓ A reincidência que aumenta de 1/3 o prazo da PPE é a anterior à condenação (reincidência prévia), ou 
+seja, é aquela que já existia ao tempo da condenação. 
+✓ A reincidência que interrompe a PPE é a posterior à condenação.  
+Exemplo: “A” praticou um homicídio e foi condenado a uma pena de 20 anos no estado de São Paulo. 
+Posteriormente, ele fugiu e estava foragido. Após 19 anos da fluência da PPE, descobre-se que ele 
+praticou um crime de furto em Amazonas nesse período. O crime de furto praticado vai interromper 
+a PPE da condenação de SP. 
+ 
+9.5.4.1. Incomunicabilidade das causas interruptivas da PPE 
+ 
+CP, art. 117, §1º: “Excetuados os casos dos incisos V e VI deste artigo, a interrupção da prescrição produz 
+efeitos relativamente a todos os autores do crime. Nos crimes conexos, que sejam objeto do mesmo processo, 
+estende-se aos demais a interrupção relativa a qualquer deles.” 
+ 
+Atenção: As causas interruptivas da PPE não se comunicam (nem no concurso de pessoas nem no concurso 
+de crimes).  
+Fundamentos: 
+• 
+Há previsão legal expressa. 
+• 
+As causas interruptivas da PPE são incomunicáveis por serem personalíssimas (o condenado iniciou o 
+cumprimento da pena; o condenado continuou o cumprimento da pena; etc.). 
+
+ 
+ 
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+ 
+ 
+9.5.5. Causa impeditiva da PPE 
+ 
+CP, art. 116, §único: “Depois de passada em julgado a sentença condenatória, a prescrição não corre durante 
+o tempo em que o condenado está preso por outro motivo.” 
+ 
+A prescrição está ligada à ideia de desídia do Estado. Nesse caso, entretanto, não há inércia/desídia do Estado 
+em executar a pena. 
+✓ Se o agente está preso por outro motivo, o Estado está impossibilitado de executar a outra pena. 
+Assim, a prescrição não flui para evitar a impunidade. 
+ 
+9.6. Prescrição virtual, antecipada, projetada, prognostical ou retroativa em perspectiva 
+ 
+Terminologias: 
+• 
+Virtual porque ela não tem previsão legal.  
+• 
+Antecipada porque é decretada antes da efetiva ocorrência. 
+• 
+Projetada ou prognostical porque ela é calculada com base na projeção da pena que será aplicada. 
+• 
+Retroativa em perspectiva porque ela é decretada com base na crença de que ocorrerá a prescrição 
+retroativa no caso concreto. 
+ 
+Bloco 6 
+ 
+Exemplo: furto simples - Pena 1 a 4 anos de reclusão. 
+ 
+ 
+ 
+20/01/2018 
+10/01/2019 
+10/06/2025 
+Crime 
+Recebimento 
+da denúncia 
+Audiência de instrução 
+e julgamento 
+Se for aplicada pena de 2 anos, por exemplo, a 
+pena prescreverá em 4 anos. No exemplo, já 
+se passaram 6 anos. 
+
+ 
+ 
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+✓ Exemplo: imagine que o crime ocorreu em janeiro de 2018. O MP avalia o caso e vê que o réu é 
+primário, sem antecedentes e o furto não teve especial gravidade. O promotor percebe que, se o réu 
+for condenado, será aplicada a pena mínima ou algo próximo disso. Aplicando-se a pena de 2 anos, 
+por exemplo, a pena prescreve em quatro. Como já se passaram 6 anos, haverá a prescrição retroativa 
+de qualquer forma. Assim sendo, não teria sentido continuar com o processo, pois há uma prescrição 
+retroativa em perspectiva. 
+ 
+Fundamentos da prescrição virtual: 
+• 
+Economia processual;  
+• 
+Celeridade processual; e 
+• 
+Falta de interesse processual. 
+ 
+Os fundamentos (celeridade e economia) se baseiam na desnecessidade de se gastar dinheiro público e tempo 
+em uma ação penal fadada à prescrição retroativa. 
+ 
+Trata-se de criação doutrinária, posteriormente, acolhida pela jurisprudência. 
+Como houve abuso do uso desse instituto pelo MP e pelo Poder Judiciário, a jurisprudência passou a proibi-
+lo. 
+O professor destaca que, a despeito da posição jurisprudencial, na prática, a prescrição virtual ainda é bastante 
+utilizada nas varas criminais. 
+ 
+Súmula 438, STJ: “É inadmissível a extinção da punibilidade pela prescrição da pretensão punitiva com 
+fundamento em pena hipotética, independentemente da existência ou sorte do processo penal.” 
+ 
+10. Prescrição da pena de multa 
+ 
+CP, art. 114: “A prescrição da pena de multa ocorrerá 
+I - em 2 (dois) anos, quando a multa for a única cominada ou aplicada;   
+
+ 
+ 
+ 
+ 
+20 
+www.g7juridico.com.br 
+ 
+ 
+II - no mesmo prazo estabelecido para prescrição da pena privativa de liberdade, quando a multa for 
+alternativa ou cumulativamente cominada ou cumulativamente aplicada.”  
+ 
+A pena de multa prescreve em 2 anos. Entretanto, quando a pena de multa for aplicada junto com uma pena 
+privativa de liberdade, ela prescreverá no mesmo prazo desta. 
+✓ Obs.: As penas mais leves prescrevem juntamente com as penas mais graves. 
+✓ O art. 114 do CP somente se aplica à PPP da pena de multa. Ele nunca se aplica à PPE da pena de 
+multa, pois, neste último caso, deve ser observado o art. 51 do CP. 
+ 
+a) Prescrição da pretensão punitiva 
+O art. 114, CP, só pode ser aplicado para a prescrição da pretensão punitiva da pena de multa, ou seja, antes 
+do trânsito em julgado da condenação para ambas as partes. 
+ 
+b) Prescrição da pretensão executória: art. 51, CP 
+No caso da PPE, deve-se observar o art. 51 do CP. 
+ 
+CP, art. 51: “Transitada em julgado a sentença condenatória, a multa será executada perante o juiz da 
+execução penal e será considerada dívida de valor, aplicáveis as normas relativas à dívida ativa da Fazenda 
+Pública, inclusive no que concerne às causas interruptivas e suspensivas da prescrição.            (Redação dada 
+pela Lei nº 13.964, de 2019)” 
+ 
+11. Prescrição no concurso de crimes 
+ 
+CP, art. 119: “No caso de concurso de crimes, a extinção da punibilidade incidirá sobre a pena de cada um, 
+isoladamente.” 
+ 
+No concurso de crimes, há dois sistemas de aplicação da pena: 
+ 
+• 
+Sistema do cúmulo material: o juiz aplica a pena de cada um dos crimes separadamente e, 
+posteriormente, soma todas elas. Esse sistema é aplicado no concurso material e no concurso formal 
+impróprio. 
+ 
+
+ 
+ 
+ 
+ 
+21 
+www.g7juridico.com.br 
+ 
+ 
+Trazendo o art. 119 do CP para o sistema do cúmulo material (concurso material e no concurso formal 
+impróprio), há o seguinte: 
+ 
+✓ Nesse exemplo, a pena final é de 11 anos.  
+Nesse caso, a prescrição será calculada sobre cada um dos crimes individualmente (e não sobre a soma 
+total). 
+ 
+• 
+Sistema da exasperação: o juiz aplica somente a pena de um dos crimes (qualquer delas, se idênticas; 
+ou a mais grave, se diversas), aumentada de determinado percentual. Esse sistema é aplicado no 
+concurso formal próprio ou perfeito e para o crime continuado. 
+✓ concurso formal próprio ou perfeito – aumenta-se de 1/6 até a 1/2. 
+✓ crime continuado - aumenta-se de 1/6 até 2/3. 
+ 
+Exemplo: Imagine que o agente praticou dois furtos qualificados em continuidade definitiva. No exemplo, o 
+juiz aplicou a pena de 2 anos e 4 meses.  
+Cálculo da pena: 
+No crime continuado, o juiz aplica somente a pena de um dos crimes, aumentada de 1/6 até 2/3. Esse aumento 
+leva em conta o número de crimes. Se o agente praticou 2 crimes, o aumento foi de 1/6. 
+✓ Se, no exemplo dado, o juiz chegou à pena de 2 anos e 4 meses, ele aplicou a pena mínima (2 anos) e 
+a aumentou de 1/6 (4 meses). 
+Para calcular a prescrição nesse sistema, despreza-se o aumento decorrente da continuidade delitiva. Assim, 
+a prescrição será calculada sobre a pena de 2 anos (prescreve em 4 anos).  
+ 
+Súmula 497, STF: “Quando se tratar de crime continuado, a prescrição regula-se pela pena imposta na 
+sentença, não se computando o acréscimo decorrente da continuação.” 
+
+ 
+ 
+ 
+ 
+22 
+www.g7juridico.com.br 
+ 
+ 
+ 

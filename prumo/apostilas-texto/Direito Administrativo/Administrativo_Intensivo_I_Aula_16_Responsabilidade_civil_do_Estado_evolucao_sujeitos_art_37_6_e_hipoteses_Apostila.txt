@@ -1,0 +1,452 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+BARNEY BICHARA 
+DIREITO ADMINISTRATIVO 
+AULA 16 
+________________________________________________________________________________________
+ROTEIRO DE AULA 
+ 
+ 
+Tema: responsabilidade civil do Estado - continuação 
+ 
+ 
+Sumário 
+RESPONSABILIDADE CIVIL DO ESTADO - CONTINUAÇÃO 
+3. EVOLUÇÃO HISTÓRICA 
+A. 
+Teoria da Irresponsabilidade  
+B. 
+Teoria Civilista  
+C. 
+Teoria Publicista  
+4. SUJEITOS À NORMA CONTIDA NO ART. 37 §6º DA CONSTITUIÇÃO FEDERAL 
+5. SITUAÇÕES QUE ENSEJAM A RESPONSABILIDADE CIVIL DO ESTADO 
+6. A JURISPRUDÊNCIA STF E STJ - SITUAÇÕES ESPECÍFICAS 
+7. REPARAÇÃO DO DANO  
+8. O DIREITO DE REGRESSO 
+ 
+ 
+BLOCO 1 
+ 
+RESPONSABILIDADE CIVIL DO ESTADO - CONTINUAÇÃO 
+ 
+3. EVOLUÇÃO HISTÓRICA 
+ 
+A Idade Média tem início no século V, com a queda do Império Romano do Ocidente, e se estende até o século 
+XV, com a tomada de Constantinopla. Nesse período, não existia a figura do Estado tal como o concebemos 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+hoje; havia apenas monarquias feudais fragmentadas, marcadas pela descentralização política e pela 
+concentração do poder nas mãos da nobreza local. Sem Estado, não há que se falar em responsabilidade civil 
+estatal. 
+ 
+Do século XV ao XVIII, com o advento da Idade Moderna, inicia-se o processo de formação do Estado moderno, 
+culminando na Revolução Francesa. É nesse período que surge a concepção político-jurídica de Estado, 
+estruturado sobre três elementos clássicos: povo, território e poder. O Estado moderno nasce centralizado na 
+figura do rei, que concentra em si todas as funções estatais. Soberano e soberania se confundem. Trata-se do 
+modelo absolutista, em que todo poder deriva da vontade real, legitimada pela teoria do direito divino dos 
+reis. 
+ 
+Nesse contexto, embora exista Estado, não há responsabilidade civil estatal: prevalece a ideia de sujeição 
+absoluta. O rei não responde por seus atos, pois “o poder vem de Deus”. É a chamada teoria da 
+irresponsabilidade do Estado. 
+ 
+A partir do final do século XVIII, o Antigo Regime entra em crise estrutural, enquanto novas ideias iluministas 
+ganham força. Com a Revolução Francesa (1789), simbolizada pela queda da Bastilha, o absolutismo é 
+derrubado. Seguem-se dez anos de profundas transformações (1789–1799). Quando Napoleão Bonaparte 
+assume o poder, inaugura-se a era napoleônica. 
+ 
+Nesse período, consolida-se o Estado de Direito (Aula 1), caracterizado por dois pilares fundamentais: 
+princípio da legalidade – a lei torna-se obrigatória para todos, inclusive para o próprio Estado; controle 
+jurisdicional da administração – esta passa a ser submetida ao controle do Conselho de Estado. 
+ 
+Outro marco relevante dessa fase é a promulgação do Código Civil francês de 1804 (Código Napoleônico), 
+considerado a mais importante codificação jurídica desde o Direito Romano, com forte impacto sobre os 
+ordenamentos ocidentais. 
+ 
+No século XIX, se a lei obriga a todos, inclusive o Estado, surge a conclusão inevitável: o Estado é pessoa 
+jurídica, pois se submete ao ordenamento jurídico. E, sendo pessoa, responde pelos atos que pratica e pelos 
+danos que causa. Daí decorre a primeira formulação de responsabilidade civil do Estado. 
+ 
+Os juristas franceses situaram a responsabilidade estatal no campo da responsabilidade civil pelo Código Civil 
+– teoria civilista. 
+ 
+Assim se desenvolve, historicamente, a responsabilidade civil do Estado: do feudalismo sem Estado, passando 
+pelo absolutismo sem responsabilidade, até o Estado de Direito, onde a submissão ao direito permite afirmar 
+que o Estado pode e deve indenizar os danos que causar. 
+ 
+A. Teoria da Irresponsabilidade – vigora durante a Idade Moderna (século XV a XVIII), sob o Regime 
+Absoluto. Baseia-se na ideia de que soberania significa sujeição sem compensação e, por isso, o 
+Estado não respondia por danos causados a terceiros.  
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+  
+B. Teoria Civilista – surgem a partir do advento do Estado de Direito, após a Revolução Francesa. Baseia-
+se na ideia de que o Estado é sujeito de direitos e, portanto, responsável por seus atos.  
+ 
+Atravessa dois momentos:  
+ 
+1º. Teoria dos atos de império e atos de gestão – segundo essa teoria, a responsabilidade civil do 
+Estado somente ocorreria quando o dano tivesse origem em atos de gestão praticados de forma ilícita. 
+o O ato de império é o ato administrativo típico, regido pelo direito público, praticado com 
+supremacia estatal. 
+ 
+o O ato de gestão, por sua vez, é aquele regido pelo direito privado, em que o Estado atua sem 
+prerrogativas, como se particular fosse, não exercendo poder de autoridade. 
+ 
+Assim, de acordo com essa teoria, o Estado somente responderia civilmente pelos danos decorrentes 
+de atos de gestão (regido pelo direito privado + ato ilícito), não havendo responsabilização quando o 
+prejuízo resultasse de atos de império. 
+  
+2º. Teoria da culpa civil ou da responsabilidade subjetiva – abandonou-se a distinção anterior (atos 
+de império e ato de gestão) e possou-se, simplesmente, a aplicar o Código Civil.  
+ 
+BLOCO 02 
+   
+C. Teoria Publicista – surge a partir do final do século XIX, tendo como marco histórico o caso Blanco 
+(1873), momento em que a responsabilidade civil do Estado passa a ser analisada com base em 
+princípios e regras de direito público. 
+ 
+O Caso Blanco é considerado o marco fundador da responsabilidade civil do Estado no Direito 
+Administrativo moderno. O caso teve origem quando uma criança, Agnès Blanco, foi atropelada por 
+um veículo pertencente a uma fábrica estatal de tabacos (pessoa jurídica de direito privado que 
+prestava serviço público), em Bordeaux.  
+ 
+O pai da criança ajuizou ação indenizatória contra o Estado perante a justiça comum, fundamentando-
+se no Código Civil francês. O magistrado que recebeu a demanda concluiu que a responsabilidade 
+estatal não deveria ser apreciada segundo as regras de Direito Privado, mas sim segundo um regime 
+jurídico próprio de Direito Público, submetido à jurisdição administrativa. 
+ 
+Ocorre que o Conselho de Estado, órgão máximo da jurisdição administrativa, também se declarou 
+incompetente, sob o argumento de que o agente causador do dano era pessoa jurídica de direito 
+privado. Formou-se, então, um conflito de competência entre as duas jurisdições, encaminhado ao 
+Tribunal de Conflitos. 
+ 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+Em sua decisão, o Tribunal de Conflitos reconheceu a competência do Conselho de Estado para julgar 
+o caso, fixando o princípio de que a responsabilidade do Estado deve ser regida por normas autônomas 
+de Direito Público, quando o dano decorrer da prestação de serviço público. 
+ 
+Esse julgamento tornou-se o marco fundador da Teoria Publicista da responsabilidade civil do Estado. 
+ 
+Atravessa dois momentos:  
+ 
+1º. Teoria da culpa administrativa ou culpa do serviço – de acordo com essa teoria, o Estado somente 
+responde civilmente quando houver falha na prestação do serviço público (sentido amplo), isto é, 
+quando o serviço não funcionar, funcionar de forma deficiente ou funcionar tardiamente, causando 
+dano a terceiros. Faut du servisse.  
+ 
+Na teoria da culpa administrativa, a responsabilidade civil do Estado é subjetiva.  
+ 
+Obs.: O Estado, por ser pessoa jurídica, não possui dolo ou culpa em sentido, tais elementos só podem 
+ser atribuídos aos agentes públicos individualmente considerados. Contudo, a pessoa jurídica está 
+sujeita ao princípio da legalidade, de modo que sua conduta pode ser qualificada como lícita ou ilícita. 
+Assim, na responsabilidade subjetiva, o que se analisa não é o elemento volitivo do Estado, mas a 
+ilicitude do comportamento administrativo. Por isso, na teoria da culpa administrativa, a 
+responsabilidade estatal é subjetiva, cabendo à vítima comprovar o dano e o nexo causal com o ato 
+ilícito, caracterizado pela má prestação do serviço (ex.: serviço que não funcionou, funcionou mal ou 
+funcionou tardiamente). 
+ 
+2º. Teoria da responsabilidade objetiva ou teoria do risco – o surgimento da teoria do risco não 
+significou o desaparecimento da teoria da culpa do serviço. O Estado responde por danos causado a 
+terceiros, independentemente de comportamento ilícito (“com grandes poderes, surgem grandes 
+responsabilidades” – Tio Ben, Homem Aranha).  
+ 
+Na teoria do risco, a responsabilidade civil do Estado é objetiva e, portanto, a ilicitude do 
+comportamento é irrelevante. 
+ 
+BLOCO 03 
+ 
+o Teoria do risco administrativo – o Estado responde objetivamente, mas se admite causa 
+excludente de responsabilidade.  
+ 
+Causas excludentes:  
+▪ 
+Caso fortuito ou força maior  
+▪ 
+Culpa exclusiva da vítima  
+▪ 
+Fato exclusivo de terceiro  
+ 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+o Teoria do risco integral – segundo essa teoria, a responsabilidade do Estado é absoluta, não 
+se admitindo causas excludentes de responsabilidade. Caberá à vítima apenas comprovar a 
+ocorrência do dano. A responsabilidade pelo risco integral será aplicada quando assim a 
+norma determinar. 
+ 
+Obs.: Evolução Histórica no Brasil 
+   
+1º. Código Civil de 1916 – Responsabilidade subjetiva das Pessoas Jurídicas de Direito Público. 
+  
+2º. Constituição de 1934 e 1937 – Responsabilidade solidária entre o Estado e o servidor. 
+  
+3º. Constituição de 1946 – Responsabilidade objetiva das Pessoas Jurídicas de Direito Público e direito de 
+regresso em face do servidor na hipótese de culpa. 
+  
+5º. Constituição de 1967 e 1969 – Responsabilidade objetiva das Pessoas Jurídicas de Direito Público e direito 
+de regresso em face do servidor na hipótese de culpa ou dolo. 
+  
+6º. Constituição de 1988 – Responsabilidade objetiva das Pessoas Jurídicas de Direito Público e das Pessoas 
+Jurídicas de Direito Privado Prestadoras de Serviços Públicos e direito de regresso em face do causador do 
+dano na hipótese de dolo ou culpa. 
+  
+7º. Código Civil de 2002 – Responsabilidade objetiva das Pessoas Jurídicas de Direito Público e das Pessoas 
+Jurídicas de Direito Privado Prestadoras de Serviços Públicos e direito de regresso em face do causador do 
+dano na hipótese de dolo ou culpa. 
+  
+Obs.: Teoria do Risco no Brasil 
+ 
+No Brasil, o art. 37, §6º, da CF adota a responsabilidade objetiva do Estado, fundada na teoria do risco 
+administrativo, a qual admite causas excludentes de responsabilidade.  
+  
+RE 136861/Tribunal Pleno 
+ 
+Ementa: RECURSO EXTRAORDINÁRIO COM REPERCUSSÃO GERAL RECONHECIDA. DIREITO CONSTITUCIONAL 
+E ADMINISTRATIVO. RESPONSABILIDADE CIVIL DO ESTADO POR OMISSÃO. ART. 37, § 6º, DA CONSTITUIÇÃO 
+FEDERAL. FISCALIZAÇÃO DO COMÉRCIO DE FOGOS DE ARTIFÍCIO. TEORIA DO RISCO ADMINISTRATIVO. 
+RESPONSABILIDADE OBJETIVA. NECESSIDADE DE VIOLAÇÃO DO DEVER JURÍDICO ESPECÍFICO DE AGIR.  
+ 
+1. A Constituição Federal, no art. 37, § 6º, consagra a responsabilidade civil objetiva das pessoas jurídicas de 
+direito público e das pessoas de direito privado prestadoras de serviços públicos. Aplicação da teoria do risco 
+administrativo. Precedentes da CORTE.  
+ 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+2. Para a caracterização da responsabilidade civil estatal, há a necessidade da observância de requisitos 
+mínimos para aplicação da responsabilidade objetiva, quais sejam: a) existência de um dano; b) ação ou 
+omissão administrativa; c) ocorrência de nexo causal entre o dano e a ação ou omissão administrativa; e d) 
+ausência de causa excludente da responsabilidade estatal.  
+ 
+TEMA 950 
+ 
+1. A imunidade material parlamentar configura excludente da responsabilidade civil objetiva do Estado, 
+afastando qualquer pretensão indenizatória em face do ente público por opiniões, palavras e votos cobertos 
+por essa garantia. 
+ 
+2. Nas hipóteses em que a conduta do parlamentar extrapolar os limites da imunidade material, eventual 
+responsabilização recairá de forma pessoal, direta e exclusiva sobre o próprio parlamentar, sob o regime de 
+responsabilidade civil subjetiva. 
+ 
+Obs.: No Brasil, a responsabilidade civil do Estado baseada na teoria do risco integral somente ocorre quando 
+a própria norma jurídica estabelece que o único requisito para a responsabilização é a existência do dano (art. 
+21, XXIII, da CF – dano nuclear). 
+ 
+BLOCO 04 
+ 
+4. SUJEITOS À NORMA CONTIDA NO ART. 37 §6º DA CONSTITUIÇÃO FEDERAL 
+  
+Art. 37. A administração pública direta e indireta de qualquer dos Poderes da União, dos Estados, do Distrito 
+Federal e dos Municípios obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade e 
+eficiência e, também, ao seguinte:     
+ 
+§ 6º As pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos 
+responderão pelos danos que seus agentes, nessa qualidade, causarem a terceiros, assegurado o direito de 
+regresso contra o responsável nos casos de dolo ou culpa. 
+ 
+A. Pessoas JURÍDICAS de direito público 
+  
+B. Pessoas JURÍDICAS de direito privado prestadoras de serviços públicos 
+ 
+Obs.: as pessoas naturais, ou seja, os agentes públicos, não respondem objetivamente.  
+ 
+Obs.: As pessoas jurídicas contratadas pela Administração Pública por meio da Lei de Licitações não executam 
+serviço público; elas apenas prestam serviços ao Poder Público, em regime contratual, de modo que não 
+respondem de forma objetiva. 
+ 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+STF: A responsabilidade civil das pessoas jurídicas de direito privado prestadoras de serviço público é objetiva 
+relativamente a terceiros usuários e não usuários do serviço, segundo decorre do art. 37, § 6º, da Constituição 
+Federal. RE 591874 (repercussão geral) 
+   
+Obs.: Responsabilidade dos notários e oficiais de registro – Responsabilidade civil objetiva. 
+  
+RE 842846. O Estado responde, objetivamente, pelos atos dos tabeliães e registradores oficiais que, no 
+exercício de suas funções, causem dano a terceiros, assentado o dever de regresso contra o responsável, nos 
+casos de dolo ou culpa, sob pena de improbidade administrativa.  
+ 
+5. SITUAÇÕES QUE ENSEJAM A RESPONSABILIDADE CIVIL DO ESTADO 
+ 
+Diferenciação feita por Celso Antonio Bandeira de Mello. 
+ 
+A. Condutas comissivas - Responsabilidade Objetiva – ação do Estado que causa dano (teoria do risco 
+administrativo – independentemente se a ação é lícita ou ilícita). 
+ 
+B. Condutas omissivas - Responsabilidade Subjetiva – omissão do Estado que provoca um dano (teoria 
+da culpa do serviço – a omissão deve ser ilícita) 
+ 
+C. Situações de risco criadas pelo Estado - Responsabilidade Objetiva – não há uma ação ou omissão, 
+mas sim uma situação criada pelo Estado que gera o dano. Exemplo: quando o Estado assume a guarda 
+de pessoas ou de coisas perigosas, cria-se uma situação de risco a terceiros.  
+ 
+Obs.: Hely Lopes Meirelles e decisões do STF - Responsabilidade objetiva na omissão. 
+ 
+A diferenciação entre ação e omissão só faz sentido para que visualiza consequências diferentes. 
+ 
+RE 841526 - Em caso de inobservância do seu dever específico de proteção previsto no art. 5°, inciso XLIX, da 
+Constituição Federal, o Estado é responsável pela morte de detento.  
+ 
+EMENTA: A responsabilidade civil estatal, segundo a Constituição Federal de 1988, em seu artigo 37, § 6º, 
+subsume-se à teoria do risco administrativo, tanto para as condutas estatais comissivas quanto paras as 
+omissivas, posto rejeitada a teoria do risco integral. 
+ 
+6. A JURISPRUDÊNCIA STF E STJ - SITUAÇÕES ESPECÍFICAS 
+ 
+RE 136861 - Para que fique caracterizada a responsabilidade civil do Estado por danos decorrentes do 
+comércio de fogos de artifício, é necessário que exista a violação de um dever jurídico específico de agir, que 
+ocorrerá quando for concedida a licença para funcionamento sem as cautelas legais ou quando for de 
+conhecimento do poder público eventuais irregularidades praticadas pelo particular. 
+ 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+RE 724347 - Na hipótese de posse em cargo público determinada por decisão judicial, o servidor não faz jus à 
+indenização sob fundamento de que deveria ter sido investido em momento anterior, salvo situação de 
+arbitrariedade flagrante.  
+ 
+RE 580252 - Considerando que é dever do Estado, imposto pelo sistema normativo, manter em seus presídios 
+os padrões mínimos de humanidade previstos no ordenamento jurídico, é de sua responsabilidade, nos termos 
+do art. 37, § 6º, da Constituição, a obrigação de ressarcir os danos, inclusive morais, comprovadamente 
+causados aos detentos em decorrência da falta ou insuficiência das condições legais de encarceramento 
+ 
+RE 1209429 - É objetiva a Responsabilidade Civil do Estado em relação a profissional da imprensa ferido por 
+agentes policiais durante cobertura jornalística, em manifestações em que haja tumulto ou conflitos entre 
+policiais e manifestantes. Cabe a excludente da responsabilidade da culpa exclusiva da vítima, nas hipóteses 
+em que o profissional de imprensa descumprir ostensiva e clara advertência sobre acesso a áreas delimitadas, 
+em que haja grave risco à sua integridade física. 
+ 
+RE 608880 - Nos termos do artigo 37, § 6º, da Constituição Federal, não se caracteriza a responsabilidade civil 
+objetiva do Estado por danos decorrentes de crime praticado por pessoa foragida do sistema prisional, quando 
+não demonstrado o nexo causal direto entre o momento da fuga e a conduta praticada. 
+ 
+ARE 1385315 - (i) O Estado é responsável, na esfera cível, por morte ou ferimento decorrente de operações 
+de segurança pública, nos termos da Teoria do Risco Administrativo; (ii) É ônus probatório do ente federativo 
+demonstrar eventuais excludentes de responsabilidade civil;(iii) A perícia inconclusiva sobre a origem de 
+disparo fatal durante operações policiais e militares não é suficiente, por si só, para afastar a responsabilidade 
+civil do Estado, por constituir elemento indiciário. 
+ 
+STJ - A responsabilidade civil do Estado por condutas omissivas é subjetiva, devendo ser comprovados a 
+negligência na atuação estatal, o dano e o nexo de causalidade. 
+ 
+STJ - Há responsabilidade civil do Estado nas hipóteses em que a omissão de seu dever de fiscalizar for 
+determinante para a concretização ou o agravamento de danos ambientais. 
+ 
+STJ - Não há nexo de causalidade entre o prejuízo sofrido por investidores em decorrência de quebra de 
+instituição financeira e a suposta ausência ou falha na fiscalização realizada pelo Banco Central no mercado 
+de capitais. 
+ 
+STJ - O Estado não responde civilmente por atos ilícitos praticados por foragidos do sistema penitenciário, 
+salvo quando os danos decorrem direta ou imediatamente do ato de fuga. 
+ 
+STJ - A Administração Pública pode responder civilmente pelos danos causados por seus agentes, ainda que 
+estes estejam amparados por causa excludente de ilicitude penal. 
+ 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+STJ - É objetiva a responsabilidade civil do Estado pelas lesões sofridas por vítima baleada em razão de tiroteio 
+ocorrido entre policiais e assaltantes. 
+ 
+STJ - O Estado possui responsabilidade objetiva nos casos de morte de custodiado em unidade prisional. 
+ 
+STJ - O Estado responde objetivamente pelo suicídio de preso ocorrido no interior de estabelecimento 
+prisional. 
+  
+STJ - A existência de lei específica que rege a atividade militar (Lei n. 6.880/1980) não isenta a responsabilidade 
+do Estado pelos danos morais causados em decorrência de acidente sofrido durante as atividades militares. 
+ 
+Súmula 652 STJ - A responsabilidade civil da Administração Pública por danos ao meio ambiente, decorrente 
+de sua omissão no dever de fiscalização, é de caráter solidário, mas de execução subsidiária. 
+ 
+BLOCO 05 
+ 
+7. REPARAÇÃO DO DANO  
+ 
+A. Formas de reparação do dano  
+ 
+1º. Administrativo – acordo (tema mais atual e moderno em Direito Administrativo, com o objetivo 
+de prevenir e evitar litígios) 
+ 
+2º. Judicial – ação judicial  
+  
+B. Réu na Ação de Reparação de Danos 
+ 
+1º. Somente a pessoa jurídica – Helly Lopes Meirelles 
+ 
+2º. Agente causador do dano – Celso Antônio Bandeira de Mello 
+  
+RE 1027633 - A teor do disposto no art. 37, § 6º, da Constituição Federal, a ação por danos causados por 
+agente público deve ser ajuizada contra o Estado ou a pessoa jurídica de direito privado prestadora de serviço 
+público, sendo parte ilegítima para a ação o autor do ato, assegurado o direito de regresso contra o 
+responsável nos casos de dolo ou culpa. 
+ 
+C. Prescrição 
+ 
+1º. Pessoas jurídicas de direito público - Decreto 20.910/1932 
+  
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+Art. 1º As dívidas passivas da União, dos Estados e dos Municípios, bem assim todo e qualquer direito ou ação 
+contra a Fazenda federal, estadual ou municipal, seja qual for a sua natureza, prescrevem em cinco anos 
+contados da data do ato ou fato do qual se originarem. 
+ 
+2º. Pessoas jurídicas de direito privado prestadoras de serviços públicos - Lei 9.494/1997  
+  
+Art. 1º-C.  Prescreverá em cinco anos o direito de obter indenização dos danos causados por agentes de 
+pessoas jurídicas de direito público e de pessoas jurídicas de direito privado prestadoras de serviços públicos.  
+  
+   
+STJ - Súmula n. 647: As ações indenizatórias decorrentes de violação a direitos fundamentais ocorridas 
+durante o regime militar são imprescritíveis, não se aplicando o prazo quinquenal previsto no art. 1º do 
+Decreto n. 20.910/1932. 
+ 
+8. O DIREITO DE REGRESSO 
+  
+A. Fundamento: prática de ato ilícito pelo agente público 
+ 
+B. Formas de exercício do direito de regresso 
+ 
+1º. Amigável – acordo (possibilidade de desconto em folha) 
+ 
+2º. Judicial – ação de regresso 
+ 
+C. Prescrição  
+  
+RE 669069 - É prescritível a ação de reparação de danos à Fazenda Pública decorrente de ilícito civil. 
+ 
+ 
+ 

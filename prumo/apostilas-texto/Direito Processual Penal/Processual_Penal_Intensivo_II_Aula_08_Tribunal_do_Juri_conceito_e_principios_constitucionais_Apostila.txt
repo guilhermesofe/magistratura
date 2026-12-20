@@ -1,0 +1,933 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO II 
+RENATO BRASILEIRO 
+DIREITO PROCESSUAL PENAL 
+AULA 8 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+Sumário 
+TRIBUNAL DO JÚRI 
+- Conceito 
+1. PRINCÍPIOS CONSTITUCIONAIS DO JÚRI 
+1.1. Plenitude de Defesa 
+1.2. Sigilo das Votações 
+1.3. Soberania dos Veredictos 
+1.4. Competência para o Julgamento dos Crimes Dolosos Contra a Vida 
+2. PROCEDIMENTO BIFÁSICO DO TRIBUNAL DO JÚRI 
+3. IMPRONÚNCIA 
+3.1. Natureza Jurídica da Decisão de Impronúncia e Coisa Julgada 
+3.2. Provas Novas e Oferecimento de Outra Peça Acusatória 
+3.3. Infração Conexa 
+3.4. Despronúncia 
+3.5. Recurso Cabível 
+ 
+Bloco 01:  
+TRIBUNAL DO JÚRI 
+- Conceito: o júri é um órgão especial do Poder Judiciário de 1ª instância, pertencente à Justiça Comum 
+(Estadual ou Federal), colegiado e heterogêneo (formado pelo juiz presidente e por 25 jurados), que tem 
+competência mínima para julgar os crimes dolosos contra a vida, temporário (porque constituído para sessões 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+periódicas, sendo depois dissolvido), dotado de soberania quanto às suas decisões, tomadas de maneira 
+sigilosa e inspiradas pela íntima convicção, sem fundamentação, de seus integrantes leigos. 
+ 
+A ausência do Tribunal do Júri no rol do art. 92 da CF não afasta sua condição de órgão do Poder Judiciário. 
+Sua previsão no art. 5º, XXXVIII, fundamenta-se na promoção da soberania popular, permitindo a participação 
+direta do cidadão no Judiciário, cujos membros não são eleitos pelo voto. Ademais, sua inserção entre os 
+direitos e garantias fundamentais o consolida como cláusula pétrea, vedada qualquer tentativa de supressão.. 
+ 
+CF, Art. 92. São órgãos do Poder Judiciário: 
+I - o Supremo Tribunal Federal; 
+I-A o Conselho Nacional de Justiça;        
+II - o Superior Tribunal de Justiça; 
+II-A - o Tribunal Superior do Trabalho;    
+III - os Tribunais Regionais Federais e Juízes Federais; 
+IV - os Tribunais e Juízes do Trabalho; 
+V - os Tribunais e Juízes Eleitorais; 
+VI - os Tribunais e Juízes Militares; 
+VII - os Tribunais e Juízes dos Estados e do Distrito Federal e Territórios.  
+ 
+Obs.: não existe Tribunal do Júri na Justiça Eleitoral e Militar. Ele será federal ou estadual. Contudo, alguns 
+doutrinadores defendem a possibilidade da sua criação no âmbito da Justiça Eleitoral e Militar em razão do 
+trecho “com a organização que lhe der a lei” do art. 5º, XXXVIII. 
+ 
+A competência do tribunal do júri é “mínima” porque pode ser ampliada. Ele também pode julgar crimes 
+conexos e continentes. 
+ 
+As decisões dos jurados são sigilosas em razão do sistema da íntima convicção - pessoa leiga, sem formação 
+jurídica.  
+ 
+1. PRINCÍPIOS CONSTITUCIONAIS DO JÚRI 
+CF/88 – Art. 5º (…)  
+XXXVIII - é reconhecida a instituição do júri, com a organização que lhe der a lei, assegurados: 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+a) a plenitude de defesa; 
+b) o sigilo das votações; 
+c) a soberania dos veredictos; 
+d) a competência para o julgamento dos crimes dolosos contra a vida; 
+ 
+1.1. Plenitude de Defesa 
+- Ampla defesa: aplicada aos acusados em geral, inclusive no tribunal do júri. 
+CF/88, Art. 5º (…)  
+LV - aos litigantes, em processo judicial ou administrativo, e aos acusados em geral são assegurados o 
+contraditório e ampla defesa, com os meios e recursos a ela inerentes. 
+ 
+- Plenitude de defesa: específica do tribunal do júri. 
+ 
+No júri, a defesa não é restrita a argumentos jurídicos - a grande maioria dos argumentos são extrajurídicos. 
+Essa é a principal diferença entre a ampla defesa e a plenitude de defesa. 
+ 
+STF: “(...) Quanto mais grave o crime, deve-se observar, com rigor, as franquias constitucionais e legais, 
+viabilizando-se o direito de defesa em plenitude. PROCESSO PENAL - JÚRI - DEFESA. Constatado que a defesa 
+do acusado não se mostrou efetiva, impõe-se a declaração de nulidade dos atos praticados no processo, 
+proclamando-se insubsistente o veredicto dos jurados. JÚRI - CRIMES CONEXOS. Uma vez afastada a valia do 
+júri realizado, a alcançar os crimes conexos, cumpre a realização de novo julgamento com a abrangência do 
+primeiro”. (STF, 1ª Turma, HC 85.969/SP, Rel. Min. Marco Aurélio, j. 04/09/2007, Dje 18 31/01/2008). 
+ 
+Bloco 02: 
+A plenitude de defesa não tem natureza absoluta  
+ 
+Obs. 1: (In) constitucionalidade da tese de legítima defesa da honra (STF, ADPF 779, Rel. Min. Dias Toffoli, j. 
+15.03.2021) - caso Doca Street, que matou sua mulher e teve a condenação baseada na legítima defesa da 
+honra. Diante disso, surge o movimento “quem ama não mata” - o acusado é submetido a novo julgamento e 
+é condenado a 15 anos de prisão. 
+ 
+A questão volta a ser analisada pelo STF no julgamento da ADPF 779 (vide HC 178.177). 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+i. a tese da “legítima defesa da honra” é inconstitucional, por contrariar os princípios constitucionais da 
+dignidade da pessoa humana, da proteção à vida e da igualdade de gênero; 
+ii. conferir interpretação conforme a Constituição aos arts. 23, II, e 25, caput e parágrafo único, ambos do 
+Código Penal, e ao art. 65 do Código de Processo Penal, de modo a excluir a legítima defesa da honra do âmbito 
+do instituto da legítima defesa e, por consequência, 
+iii. obstar à defesa, à acusação, à autoridade policial e ao juízo que utilizem, direta ou indiretamente, a tese 
+de “legítima defesa da honra” (ou qualquer argumento que induza à tese) nas fases pré-processual ou 
+processual penais, bem como durante o julgamento perante o Tribunal do Júri, sob pena de nulidade do ato e 
+do julgamento; 
+iv. diante da impossibilidade de o acusado beneficiar-se da própria torpeza, fica vedado o reconhecimento da 
+nulidade, na hipótese de a defesa ter-se utilizado da tese com esta finalidade; e 
+v. conferir interpretação conforme a Constituição ao art. 483, III, §2º, do Código de Processo Penal, para 
+entender que não fere a soberania dos vereditos do Tribunal do Júri o provimento de apelação que anule a 
+absolvição fundada em quesito genérico, quando, de algum modo, possa implicar a repristinação da odiosa 
+tese da “legítima defesa da honra”. 
+ 
+MP/SP 2025 - O art. 23, caput, do Código Penal trata das excludentes de ilicitude, dispondo não haver crime 
+quando o agente pratica o fato em estado de necessidade, em legítima defesa e em estrito do cumprimento 
+de dever legal ou no exercício regular de direito. Entre referidas excludentes, qual seja, a da legítima defesa, 
+disseminou-se no sistema de justiça brasileiro, por longos anos, uma forma que ficou conhecida como 
+“legítima defesa da honra”. Recentemente, no entanto, o Supremo Tribunal Federal decidiu sobre o tema em 
+Arguição de Descumprimento de Preceito Fundamental (ADPF 779/DF). Levando-se em consideração os 
+fundamentos e conclusões contidos no Acórdão proferido na referida ADPF 779/DF e resumidos na ementa, 
+analise as seguintes postulações: 
+I. Firmou-se o entendimento de que a tese da legítima defesa da honra é inconstitucional, por contrariar os 
+princípios constitucionais da dignidade da pessoa humana, da proteção à vida e da igualdade de gênero, 
+inscritos respectivamente nos artigos 1o, inciso III, e 5o, caput, inciso I, ambos da Constituição Federal. 
+II. Conferiu-se interpretação conforme à Constituição Federal aos artigos 23, inciso II, e 25, caput e parágrafo 
+único, ambos do Código Penal, bem como ao artigo 65 do Código de Processo Penal para excluir a legítima 
+defesa da honra do âmbito do instituto da legítima defesa. 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+III. Reconheceu-se que a legítima defesa da honra pode ser invocada como argumento inerente à plenitude 
+de defesa própria do Tribunal do Júri. 
+IV. Obstou-se à defesa, à acusação, à autoridade policial e ao juízo que utilizem, direta ou indiretamente, a 
+tese da legítima defesa da honra (ou qualquer argumento que induza à tese) nas fases pré-processual ou 
+processual penais, bem como durante o Tribunal do Júri, sob pena de nulidade do ato e do julgamento. 
+V. Reafirmaram-se entendimentos anteriores de que fere a soberania dos vereditos do Tribunal do Júri o 
+provimento de apelação que anule a absolvição fundada no quesito absolutório genérico (artigo 483, inciso III 
+e § 2o do Código de Processo Penal) mesmo quando, de algum modo, ele possa implicar a repristinação da 
+tese da legítima defesa da honra. 
+Estão entre as fundamentações ou conclusões contidas no Acórdão proferido na referida ADPF 779/DF e 
+resumidos na ementa apenas as postulações referidas nos itens: 
+(A) IV e V. 
+(B) I, II e V. 
+(C) III, IV e V. 
+(D) I, II e IV. 
+(E) III e V. 
+GABARITO: D 
+ 
+1.2. Sigilo das Votações 
+O sentido do voto do jurado é sigiloso, até mesmo para o juiz presidente (os jurados não possuem as mesmas 
+garantias que juízes togados). 
+ 
+Obs.: a votação não é sigilosa, mas sim o voto. 
+ 
+- Sala Especial (ou secreta): possui publicidade restrita - o acusado e o público em geral não podem 
+acompanhar a votação. 
+ 
+Não há qualquer inconstitucionalidade na publicidade restrita - art. 5º, XL e art. 93, IX, da CF. 
+ 
+O acusado pode realizar sua defesa técnica se advogado. Nesse caso, será nomeado um defensor dativo para 
+acompanhar a votação.  
+ 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+CPP. Art. 485. Não havendo dúvida a ser esclarecida, o juiz presidente, os jurados, o Ministério Público, o 
+assistente, o querelante, o defensor do acusado, o escrivão e o oficial de justiça dirigir-se-ão à sala especial a 
+fim de ser procedida a votação. (Redação dada pela Lei nº 11.689, de 2008) 
+(...) 
+CPP, art. 485 (...) § 1o Na falta de sala especial, o juiz presidente determinará que o público se retire, 
+permanecendo somente as pessoas mencionadas no caput deste artigo. (Incluído pela Lei nº 11.689, de 2008) 
+§ 2º O juiz presidente advertirá as partes de que não será permitida qualquer intervenção que possa perturbar 
+a livre manifestação do Conselho e fará retirar da sala quem se portar inconvenientemente. (Incluído pela Lei 
+nº 11.689, de 2008) 
+ 
+- Incomunicabilidade dos Jurados: possui relação direta com o sigilo das votações.  
+ 
+Ela não é absoluta uma vez que os jurados apenas não podem se comunicar entre si nem manifestar opinião 
+sobre o processo. 
+ 
+Uso do celular: o jurado não pode utilizar o celular durante o julgamento (exemplo: ele pode usar o telefone 
+para avisar familiares que foi sorteado). 
+ 
+A incomunicabilidade deve ser preservada até a conclusão do julgamento. 
+ 
+CPP. Art. 466. Antes do sorteio dos membros do Conselho de Sentença, o juiz presidente esclarecerá sobre os 
+impedimentos, a suspeição e as incompatibilidades constantes dos arts. 448 e 449 deste Código. (Redação 
+dada pela Lei nº 11.689, de 2008) 
+(...) 
+§ 1º O juiz presidente também advertirá os jurados de que, uma vez sorteados, não poderão comunicar-se 
+entre si e com outrem, nem manifestar sua opinião sobre o processo, sob pena de exclusão do Conselho e 
+multa, na forma do § 2o do art. 436 deste Código. (Redação dada pela Lei nº 11.689, de 2008) 
+§ 2º A incomunicabilidade será certificada nos autos pelo oficial de justiça. (Redação dada pela Lei nº 11.689, 
+de 2008) 
+ 
+STF: “(...) Não se constitui em quebra da incomunicabilidade dos jurados o fato de que, logo após terem sido 
+escolhidos para o Conselho de Sentença, eles puderam usar telefone celular, na presença de todos, para o fim 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+de comunicar a terceiros que haviam sido sorteados, sem qualquer alusão a dados do processo. Certidão de 
+incomunicabilidade de jurados firmada por oficial de justiça, que goza de presunção de veracidade. 
+Desnecessidade da incomunicabilidade absoluta. Precedentes. Nulidade inexistente. (...)”. (STF, Pleno, AO 
+1.047/RR, Rel. Min. Joaquim Barbosa, j. 28/11/2007, Dje 65 10/04/2008). 
+ 
+STJ: O uso prolongado de aparelho celular por jurado durante os debates orais compromete a imparcialidade 
+e a independência dos julgadores leigos, configurando nulidade do julgamento. (STJ, 5ª Turma, AgRg no AREsp 
+2.704.728-MG, Rel. Min. Messod Azulay Neto, j. 20.05.2025, DJEN 28.05.2025). 
+ 
+- Votação unânime: 
+Antes da Lei n. 11.689/08: todos os votos foram computados, o que prejudicava o sigilo do voto por possibilitar 
+a ciência de que todos os jurados votaram a favor ou contra o quesito; 
+ 
+- Depois da Lei n. 11.689/08: a contagem dos votos deve ser interrompida quando atingida a maioria. 
+ 
+CPP. Art. 483 (…) 
+§ 1º A resposta negativa, de mais de 3 (três) jurados, a qualquer dos quesitos referidos nos incisos I e II do 
+caput deste artigo encerra a votação e implica a absolvição do acusado. (Incluído pela Lei nº 11.689, de 2008) 
+ 
+A doutrina defende que o §1º do art. 483 deve ser aplicado a todos os seus incisos. 
+ 
+Bloco 03: 
+1.3. Soberania dos Veredictos: um tribunal formado por juízes togados não pode modificar, no mérito, a 
+decisão dos jurados. 
+ 
+A soberania dos veredictos protege a decisão dos jurados, ou seja, as decisões em relação aos quesitos do art. 
+483 do CPP - ela não a abarca as decisões do  juiz presidente. 
+ 
+- Cabimento de Apelação contra Sentença do Júri: a apelação é cabível contra as decisões do júri. 
+ 
+CPP, art. 593 (...) 
+III - das decisões do Tribunal do Júri, quando: (Redação dada pela Lei nº 263, de 23.2.1948) 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+(…) 
+a) ocorrer nulidade posterior à pronúncia; (Redação dada pela Lei nº 263, de 23.2.1948) (exemplo: legítima 
+defesa da honra) 
+b) for a sentença do juiz-presidente contrária à lei expressa ou à decisão dos jurados; (Redação dada pela Lei 
+nº 263, de 23.2.1948) (é cabível o juízo rescindente e o rescisório ) 
+c) houver erro ou injustiça no tocante à aplicação da pena ou da medida de segurança; (Redação dada pela Lei 
+nº 263, de 23.2.1948) (é cabível o juízo rescindente e o rescisório) 
+d) for a decisão dos jurados manifestamente contrária à prova dos autos. (Redação dada pela Lei nº 263, de 
+23.2.1948) (é cabível apenas o juízo rescindente) 
+§ 1º Se a sentença do juiz-presidente for contrária à lei expressa ou divergir das respostas dos jurados aos 
+quesitos, o tribunal ad quem fará a devida retificação. (Incluído pela Lei nº 263, de 23.2.1948) 
+§ 2º Interposta a apelação com fundamento no no III, c, deste artigo, o tribunal ad quem, se Ihe der 
+provimento, retificará a aplicação da pena ou da medida de segurança. (Incluído pela Lei nº 263, de 23.2.1948) 
+§ 3º Se a apelação se fundar no no III, d, deste artigo, e o tribunal ad quem se convencer de que a decisão dos 
+jurados é manifestamente contrária à prova dos autos, dar-lhe-á provimento para sujeitar o réu a novo 
+julgamento; não se admite, porém, pelo mesmo motivo, segunda apelação. (Incluído pela Lei nº 263, de 
+23.2.1948) 
+§ 4º Quando cabível a apelação, não poderá ser usado o recurso em sentido estrito, ainda que somente de 
+parte da decisão se recorra. 
+ 
+Súmula n. 713 do STF: “O efeito devolutivo da apelação contra decisões do Júri é adstrito aos fundamentos da 
+sua interposição.” (exemplo: se a apelação possui como fundamento a alínea “a”, o tribunal não pode dar 
+provimento ao recurso com fundamento na alínea “b”) 
+ 
+- Juízo rescindente (de cassação) e juízo rescisório (de reforma). 
+No juízo rescindente, com o conhecimento do recurso interposto há o efeito substitutivo, a decisão impugnada 
+é cassada e será substituída por outra em relação ao objeto do recurso.  
+ 
+No juízo rescisório, o tribunal profere nova decisão em substituição a cassada. 
+ 
+Dessa forma, o tribunal num primeiro momento faz o juízo rescindente, cassando a sentença condenatória de 
+primeiro grau, e depois o juízo rescisório/reforma quando entende ser o caso.  
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+Obs.: por mais que seja possível a interposição da apelação, nem sempre o tribunal poderá realizar o juízo 
+rescisório - ele não pode violar a decisão dos jurados sob pena de violar a soberania dos veredictos.  
+ 
+- Quesitos: 
+CPP. Art. 483. Os quesitos serão formulados na seguinte ordem, indagando sobre: (Redação dada pela Lei nº 
+11.689, de 2008) 
+I – a materialidade do fato; (Incluído pela Lei nº 11.689, de 2008) 
+II – a autoria ou participação; (Incluído pela Lei nº 11.689, de 2008) 
+III – se o acusado deve ser absolvido; (Incluído pela Lei nº 11.689, de 2008) 
+CPP, art. 483 (…) 
+IV – se existe causa de diminuição de pena alegada pela defesa; (Incluído pela Lei nº 11.689, de 2008) 
+V – se existe circunstância qualificadora ou causa de aumento de pena reconhecidas na pronúncia ou em 
+decisões posteriores que julgaram admissível a acusação. (Incluído pela Lei nº 11.689, de 2008) 
+ 
+STF: “(...) A soberania dos veredictos do Tribunal do Júri, não sendo absoluta, está sujeita a controle do juízo 
+ad quem, nos termos do que prevê o artigo 593, inciso III, alínea d, do Código de Processo Penal. Resulta daí 
+que o Tribunal de Justiça do Paraná não violou o disposto no artigo 5º, inciso XXXVIII, alínea c, da Constituição 
+do Brasil ao anular a decisão do Júri sob o fundamento de ter contrariado as provas coligidas nos 
+autos,Precedentes. O Tribunal local proferiu juízo de cassação, não de reforma, reservando ao Tribunal do 
+Júri, juízo natural da causa, novo julgamento. (...) Ordem denegada”. (STF, 2ª Turma, HC 94.052/PR, Rel. Min. 
+Eros Grau, j. 14/04/2009, DJe 152 13/08/2009). 
+ 
+Procurador da República – Março/2017 - Se, em razão de recurso da defesa, o Tribunal de Apelação entender 
+que não existiu a qualificadora reconhecida pelo Conselho de Sentença, deverá necessariamente submeter o 
+acusado a novo julgamento, não podendo, em hipótese alguma, afastar essa qualificadora. 
+GABARITO: CORRETA 
+ 
+- Cabimento de Revisão Criminal Contra Decisão do Júri:  
+Épacifico o entendimento de que a revisão criminal é admitida no júri. 
+ 
+A controvérsia reside na atuação do tribunal: 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+- 1ª corrente: o tribunal pode realizar apenas o juízo rescindente - ao julgar procedente o pedido, o tribunal 
+pode apenas devolver os autos para novo julgamento pelos jurados; 
+ 
+- 2ª corrente:  o tribunal pode realizar o juízo rescindente e rescisório - majoritária. 
+ 
+MPE- PROMOTOR DE JUSTIÇA SUBSTITUTO – MP/SP – 2017) 
+Considerando o princípio da soberania dos veredictos e as particularidades dos procedimentos da 
+competência do Tribunal do Júri, é correto afirmar que 
+(A) a Superior Instância só poderá anular a decisão do Tribunal do Júri em razão de nulidade processual. 
+(B) anulada a decisão pela Superior Instância, a decisão em um segundo julgamento é definitiva, não podendo 
+ser conhecida nova apelação. 
+(C) a apelação só é cabível para a apreciação do montante da pena applied. 
+(D) a Superior Instância, ao avaliar a decisão de mérito dos jurados, verificará apenas se a decisão encontra 
+respaldo na prova dos autos. 
+(E) é incabível revisão criminal das decisões do Tribunal do Júri. 
+Gabarito: D 
+ 
+- Execução provisória de decisão condenatória proferida pelo Tribunal do Júri, independentemente do total 
+da pena aplicada: 
+ 
+Execução provisória = prisão penal que ocorre antes do trânsito em julgado.  
+ 
+Vide: https://www.youtube.com/watch?v=RDoc7qt86qc 
+ 
+CPP Art. 492. Em seguida, o presidente proferirá sentença que: 
+I – no caso de condenação: 
+(...) 
+e) mandará o acusado recolher-se ou recomendá-lo-á à prisão em que se encontra, se presentes os requisitos 
+da prisão preventiva, ou, no caso de condenação a uma pena igual ou superior a 15 (quinze) anos de reclusão, 
+determinará a execução provisória das penas, com expedição do mandado de prisão, se for o caso, sem 
+prejuízo do conhecimento de recursos que vierem a ser interpostos; (Redação dada pela Lei n. 13.964, de 
+2019) 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+(...) 
+ 
+Tese de Repercussão Geral fixada no tema n. 1.068: “A soberania dos veredictos do Tribunal do Júri autoriza 
+a imediata execução de condenação imposta pelo corpo de jurados, independentemente do total da pena 
+aplicada”. (STF, Pleno, RE n. 1.235.340/SC, Rel. Min. Luís Roberto Barroso, j. 12.09.2024). - é a regra, 
+ 
+CPP Art. 492. (...) 
+(...) 
+§ 3º O presidente poderá, excepcionalmente, deixar de autorizar a execução provisória das penas de que trata 
+a alínea e do inciso I do caput deste artigo, se houver questão substancial cuja resolução pelo tribunal ao qual 
+competir o julgamento possa plausivelmente levar à revisão da condenação. 
+§ 4º A apelação interposta contra decisão condenatória do Tribunal do Júri a uma pena igual ou superior a 15 
+(quinze) anos de reclusão não terá efeito suspensivo.   
+(...) 
+(...)§ 5º Excepcionalmente, poderá o tribunal atribuir efeito suspensivo à apelação de que trata o § 4º deste 
+artigo, quando verificado cumulativamente que o recurso:   (obs.: a quantidade da pena deve ser 
+desconsiderada de acordo com a tese acima) 
+I - não tem propósito meramente protelatório; e 
+II - levanta questão substancial e que pode resultar em absolvição, anulação da sentença, novo julgamento ou 
+redução da pena para patamar inferior a 15 (quinze) anos de reclusão. 
+§ 6º O pedido de concessão de efeito suspensivo poderá ser feito incidentemente na apelação ou por meio de 
+petição em separado dirigida diretamente ao relator, instruída com cópias da sentença condenatória, das 
+razões da apelação e de prova da tempestividade, das contrarrazões e das demais peças necessárias à 
+compreensão da controvérsia. 
+ 
+Bloco 04: 
+30º Concurso para Procurador da República (2022) - Assinale a alternativa correta: 
+a. É cabível a prisão preventiva para evitar a reiteração de crimes dolosos graves, especialmente hediondos e 
+equiparados a hediondos com resultado morte, por descumprimento de medida cautelar diversa, para 
+proteger os sujeitos processuais quando ameaçados pelo réu, nos casos de comoção social gerada pela 
+divulgação do fato pela imprensa e para evitar a prescrição do crime ou a fuga do réu; 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+b. Ao conceder habeas corpus e revogar a prisão preventiva, por ausência de periculum libertatis, o Tribunal 
+poderá substituir a prisão por medida cautelar diversa, desde que haja prova da materialidade e indícios 
+suficientes de autoria (fumus comissi delicti); 
+c. No caso de condenação por homicídio doloso qualificado a uma pena igual ou superior a 20 anos de reclusão, 
+o juiz poderá determinar imediatamente a execução provisória das penas, com expedição de mandado de 
+prisão, sem prejuízo do conhecimento dos recursos que vierem a ser interpostos; 
+d. É cabível a prisão temporária para os crimes de homicídio doloso (simples e qualificado), sequestro ou 
+cárcere privado e extorsão mediante sequestro, furto qualificado, estupro, epidemia com resultado de morte, 
+envenenamento de água potável ou substância alimentícia ou medicinal qualificado pela morte, terrorismo e 
+associação criminosa (CP, art. 288). 
+GABARITO: C 
+ 
+1.4. Competência para o Julgamento dos Crimes Dolosos Contra a Vida 
+Por se tratar de competência mínima, não pode ser suprimida nem mesmo por emenda constitucional, muito 
+menos por lei ordinária. 
+ 
+São crimes dolosos contra a vida: 
+- Art. 121, CP: homicídio; 
+- Art. 121-A, CP: feminicídio; 
+- Art. 121-B, CP: vicaricidio; 
+- Art. 122, CP: o artigo em questão, que tratava apenas do crime de participação em suicídio, sofreu alteração 
+e passou a punir a indução ou instigação a pratica de automutlação.  
+Obs.: a indução ou instigação à prática de automutilação não é crime doloso contra a vida, mas sim contra a 
+integridade corporal. 
+- Art. 123, CP: infanticídio; 
+- Arts. 124 a 126 do CP: modalidades de aborto. 
+ 
+A competência do tribunal do júri pode ser ampliada, inclusive por lei ordinária. 
+ 
+O tribunal do júri possui competência para julgar os crimes conexos e continentes aos dolosos contra a vida, 
+salvo se militares ou eleitorais. 
+ 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+CP Feminicídio (Incluído pela Lei n. 14.994, de 2024) 
+Art. 121-A. Matar mulher por razões da condição do sexo feminino:       
+Pena – reclusão, de 20 (vinte) a 40 (quarenta) anos.      
+§1º Considera-se que há razões da condição do sexo feminino quando o crime envolve: 
+I – violência doméstica e familiar;      
+II – menosprezo ou discriminação à condição de mulher.      
+§2º A pena do feminicídio é aumentada de 1/3 (um terço) até a metade se o crime é praticado: 
+I – durante a gestação, nos 3 (três) meses posteriores ao parto ou se a vítima é a mãe ou a responsável por 
+criança, adolescente ou pessoa com deficiência de qualquer idade; 
+II – contra pessoa menor de 14 (catorze) anos, maior de 60 (sessenta) anos, com deficiência ou portadora de 
+doenças degenerativas que acarretem condição limitante ou de vulnerabilidade física ou mental; 
+III – na presença física ou virtual de descendente ou de ascendente da vítima; 
+IV – em descumprimento das medidas protetivas de urgência previstas nos incisos I, II e III do caput do art. 22 
+da Lei Maria da Penha; 
+V – nas circunstâncias previstas nos incisos III, IV e VIII do § 2º do  art. 121 deste Código. 
+Coautoria      
+§3º Comunicam-se ao coautor ou partícipe as circunstâncias pessoais elementares do crime previstas no § 1º 
+deste artigo. 
+ 
+CP Vicaricídio (Incluído pela Lei n. 15.384, de 2026) 
+Art. 121-B. Matar descendente, ascendente, dependente, enteado ou pessoa sob guarda ou responsabilidade 
+direta da mulher, com o fim específico de causar-lhe sofrimento, punição ou controle, no contexto de violência 
+doméstica e familiar.  
+Pena – reclusão, de 20 (vinte) a 40 (quarenta) anos.  
+Parágrafo único. A pena do vicaricídio é aumentada de 1/3 (um terço) até a metade se o crime for praticado: 
+I – na presença da mulher a quem se pretende causar sofrimento, punição ou controle;    
+II – contra criança ou adolescente ou pessoa idosa ou com deficiência;   
+III – em descumprimento de medida protetiva de urgência. 
+ 
+CP Art. 122. Induzir ou instigar alguém a suicidar-se ou a praticar automutilação ou prestar-lhe auxílio material 
+para que o faça: (Redação dada pela Lei n. 13.968/19) 
+Pena – reclusão, de 6 meses a 2 anos. 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+(...) 
+ 
+- Infrações Penais Envolvendo Mortes Dolosas que não são Julgadas pelo Júri. 
+ 
+O crime de latrocínio não é doloso contra a vida, mas sim contra o patrimônio, ainda que resulte na morte 
+dolosa de alguém e, por esse motivo, é julgado pelo juiz singular. O mesmo raciocínio se aplica à extorsão 
+mediante sequestro, ainda que com resultado morte dolosa. 
+  
+Súmula 603 do STF: A competência para o processo e julgamento de latrocínio é do juiz singular e não do 
+tribunal do júri. 
+ 
+Ato infracional: o adolescente, ainda que cometa crime doloso contra a vida, é julgado de acordo com o ECA. 
+ 
+Genocídio: não é crime doloso contra a vida porque tutela grupo nacional, étinico, racial ou religioso 
+ 
+Foro por prerrogativa previsto na CF: se guardar nexo funcional, o crime não é julgado pelo tribunal do júri 
+mas sim pelo tribunal respectivo. 
+ 
+Obs.: o entendimento acima não se aplica ao foro que possui previsão apenas na CE. 
+  
+Súmula vinculante n. 45: A competência constitucional do tribunal do júri prevalece sobre o foro por 
+prerrogativa de função estabelecido exclusivamente pela constituição estadual. 
+ 
+Súmula 721 do STF: A competência constitucional do tribunal do júri prevalece sobre o foro por prerrogativa 
+de função estabelecido exclusivamente pela constituição estadual. 
+ 
+Lei 9.434/1997 Art. 14. Remover tecidos, órgãos ou partes do corpo de pessoa ou cadáver, em desacordo com 
+as disposições desta Lei: Pena - reclusão, de dois a seis anos, e multa, de 100 a 360 dias-multa. (...) § 4º Se o 
+crime é praticado em pessoa viva e resulta morte: Pena - reclusão, de oito a vinte anos, e multa de 200 a 360 
+dias-multa.” 
+ 
+ 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+Remoção ilegal de órgãos:  
+- Na visão da 1ª Turma do STF (RE 1.313.494/MG, Rel. Min. Dias Toffoli, j. 14.09.2021), é do juízo criminal 
+singular a competência para julgar o crime de remoção ilegal de órgãos, praticado em pessoa viva e que resulta 
+morte, previsto no art. 14, §4º, da Lei 9.434/1997 (Lei de Transplantes). O objeto jurídico tutelado pelo tipo 
+penal em questão é a incolumidade pública, a ética e a moralidade, no contexto da doação e do transplante 
+de órgãos e tecidos, e a preservação da integridade física das pessoas e respeito à memória dos mortos. A 
+proteção da vida apresenta-se como objeto de tutela do tipo penal de forma mediata, não se podendo 
+estabelecer que se cuida de crime doloso contra a vida a fixar a competência do Júri, tal como posto no art. 
+5º, XXXVIII, “d”, da Constituição Federal; 
+ 
+Civil contra militar federal em serviço e em lugar sujeito à adm. militar: o crime será de competência da Justiça 
+Militar ainda que doloso contra a vida. 
+ 
+Cometido por militar das Forças Armadas contra civil em um dos contextos do art. 9º, §2º, do CPM: é 
+considerado crime militar. 
+ 
+Obs.: o do art. 9º, §2º, do CPM é objeto de questionamento perante o STF. 
+ 
+ 
+Militar da ativa contra militar da ativa: 
+- Competência para o processo e julgamento de crime de feminicídio praticado por militar em dependência 
+militar; 
+STJ: “1. O feminicídio, por sua natureza de crime doloso contra a vida e núcleo de injusto centrado na violência 
+de gênero, atrai a competência do Tribunal do Júri, mesmo que praticado por militar em dependência militar. 
+2. Os crimes que atingem diretamente bens jurídicos castrenses, como incêndio, dano às instalações militares, 
+furto de arma de serviço e fraude processual, permanecem sob a competência da Justiça Militar da União. 
+3. A separação dos processos entre jurisdição comum e jurisdição militar é obrigatória, conforme legislação 
+processual, não configurando violação ao princípio do "ne bis in idem”. (STJ, 3ª Seção, CC 218.865/DF, Rel. 
+Min. Ribeiro Dantas, j. 08.04.2026). 
+ 
+A questão em discussão consiste em definir (i) se o feminicídio praticado por militar da ativa contra outro 
+militar da ativa, em dependência militar, deve ser submetido à Justiça Militar da União ou ao Tribunal do Júri, 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+considerando a coexistência de competências constitucionais absolutas e (ii) se os demais crimes conexos, que 
+atingem diretamente bens jurídicos castrenses, devem ser julgados pela Justiça Militar da União. A 
+Constituição da República atribui ao Tribunal do Júri a competência para o julgamento dos crimes dolosos 
+contra a vida (art. 5º, XXXVIII, "d") e, simultaneamente, confere à Justiça Militar da União a competência para 
+processar e julgar os crimes militares definidos em lei (art. 124). Essas normas não se encontram em relação 
+de hierarquia, mas de coordenação. A jurisprudência do Supremo Tribunal Federal é firme no sentido de que 
+a competência do Tribunal do Júri, embora de extração constitucional, não é absoluta a ponto de afastar, em 
+toda hipótese, a incidência das Justiças especializadas. Por outro lado, também é assente que a competência 
+da Justiça Militar não pode absorver, sem limites, crimes que se inserem no núcleo essencial do Tribunal do 
+Júri, quando ausente relação funcional direta com a atividade castrense. No caso em exame: a) o delito foi 
+praticado no interior de unidade militar, em dependência funcional da organização castrense; b) a vítima, 
+militar, encontrava-se em situação cotidiana, compondo a rotina da unidade; c) houve incêndio e dano 
+significativo a instalações militares; d) houve subtração de arma de serviço pertencente à corporação; e, por 
+fim, e) há imputação de condutas voltadas à alteração do estado do local e à fraude processual. Esses 
+elementos objetivos afastam a caracterização do fato como mero evento privado ocorrido entre militares 
+"agindo como civis", evidenciando que parte do contexto fático projeta-se sobre a tutela de bens jurídicos 
+próprios da administração militar. Todavia, o reconhecimento da existência de relevantes interesses 
+castrenses atingidos em relação a determinadas condutas não conduz, automaticamente, à submissão integral 
+do caso à Justiça Militar da União. No que se refere ao crime de homicídio, a regra geral extraída do caput e 
+dos incisos do art. 9º do Código Penal Militar (CPM) é a de que o delito será considerado crime militar quando 
+praticado por militar em determinadas condições funcionais, como no exercício da função, em razão dela ou 
+em local sob administração militar, ainda que o tipo penal esteja previsto exclusivamente no Código Penal 
+comum. Esse alargamento, contudo, não se opera de forma absoluta. Embora o § 1º do art. 9º do CPM trate 
+explicitamente da hipótese de homicídio praticado por militar contra civil, sua leitura sistemática projeta 
+efeitos relevantes também para a compreensão da competência nos casos em que o homicídio tem como 
+vítima outro militar. Nessas situações, não incide a ressalva legal que desloca a competência para a Justiça 
+comum, de modo que, presentes as circunstâncias descritas no art. 9º, o homicídio poderá ser qualificado 
+como crime militar, atraindo a competência da Justiça Militar, ainda que se trate de crime doloso contra a 
+vida. Diversa, contudo, é a hipótese de homicídio praticado contra militar quando ausente nexo funcional ou 
+institucional com a atividade castrense. Assim, a competência da Justiça comum para o julgamento de 
+homicídio praticado contra militar não decorre automaticamente da condição da vítima, mas da inexistência 
+dos elementos de conexão funcional, subjetiva ou espacial exigidos pelo art. 9º do CPM. Nesses casos, o militar 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+figura apenas como sujeito passivo de crime comum, incidindo integralmente a disciplina constitucional e legal 
+do Tribunal do Júri. No caso, a própria denúncia afasta qualquer vínculo do homicídio com as atividades 
+militares. Trata-se de imputação de crime de feminicídio que constitui crime doloso contra a vida e cuja ofensa 
+nuclear recai sobre o bem jurídico vida, em contexto marcado por violência de gênero e motivação de ordem 
+pessoal e afetiva, sem relação com missão, ordem, dever funcional ou finalidade institucional das Forças 
+Armadas. O art. 9º do Código Penal Militar não incide na hipótese em exame - feminicídio - porque a 
+Constituição da República estabelece, no art. 5º, inciso XXXVIII, uma reserva de competência do Tribunal do 
+Júri para os crimes dolosos contra a vida, a qual prevalece sobre qualquer regra infraconstitucional de 
+definição de crime militar. Não se trata, portanto, de simples regra de repartição de competência, mas de 
+verdadeira garantia institucional, cujo núcleo essencial não pode ser suprimido, restringido ou esvaziado por 
+legislação infraconstitucional, tampouco por interpretação ampliativa de normas excepcionais, como o art. 9º 
+do Código Penal Militar. Qualquer leitura que conduza à subtração do julgamento pelo corpo de jurados em 
+hipóteses de crimes dolosos contra a vida, quando ausente nexo funcional direto com a atividade castrense, 
+importaria afronta direta à Constituição da República e ao princípio do juiz natural. E ainda que o fato tenha 
+ocorrido em ambiente militar e que seus desdobramentos tenham atingido bens castrenses, a especial 
+gravidade do feminicídio intensifica a razão de ser do Júri, cuja competência não pode ser esvaziada por 
+interpretação extensiva da jurisdição militar. A própria estrutura da denúncia evidencia que o Ministério 
+Público Militar reconheceu a coexistência, no mesmo contexto fático, de infrações penais de natureza diversa, 
+submetidas a regimes jurídicos distintos, tanto que requereu a aplicação do concurso material de crimes, nos 
+termos do art. 79 do Código Penal Militar. Tal circunstância reforça a impossibilidade de submissão integral 
+do feito a uma única jurisdição, sob pena de confusão entre bens jurídicos heterogêneos e de esvaziamento 
+de competências constitucionalmente delimitadas. Além disso, ao imputar o feminicídio com fundamento em 
+menosprezo ou discriminação à condição de mulher, o órgão de acusação reconheceu que a motivação do 
+crime se insere em dinâmica relacional e afetiva de violência de gênero, incompatível com a lógica da função 
+militar e alheia à finalidade institucional das Forças Armadas. Ainda que o fato tenha ocorrido em dependência 
+militar e envolvido agentes da ativa, o núcleo da imputação não se ancora em dever funcional, ordem superior 
+ou interesse castrense, mas na motivação do crime, no caso, na eliminação da vida da vítima enquanto mulher, 
+em contexto de desigualdade e violência estrutural. Esse dado é particularmente relevante para a 
+interpretação do art. 9º do Código Penal Militar. Se, de um lado, o dispositivo admite, após a Lei n. 
+13.491/2017, a ampliação do conceito de crime militar para abarcar delitos previstos na legislação penal 
+comum, de outro, não autoriza que a jurisdição militar absorva crimes dolosos contra a vida quando ausente 
+nexo funcional direto com a atividade castrense, sobretudo quando o próprio órgão acusatório reconhece 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+tratar-se de feminicídio. Assim, a denúncia oferecida pelo Ministério Público Militar, longe de fragilizar a 
+competência do Tribunal do Júri, corrobora a necessidade de cisão do feito, ao evidenciar que o feminicídio 
+constitui crime comum doloso contra a vida, inserido no núcleo de proteção constitucional do Tribunal do Júri, 
+ao passo que os delitos que atingem diretamente o patrimônio, a segurança e a regularidade do 
+funcionamento da organização militar permanecem submetidos à Justiça Militar da União. Dessa forma, 
+diante da coexistência de competências constitucionais absolutas, a legislação processual impõe a separação 
+dos processos. O art. 79, inciso I, do Código de Processo Penal e o art. 102, alínea "a", do Código de Processo 
+Penal Militar vedam o julgamento conjunto quando há concurso entre jurisdição comum e jurisdição militar. 
+A cisão não configura violação ao princípio do ne bis in idem, pois se trata de imputações distintas, com bens 
+jurídicos diversos, conforme reconhecido pela jurisprudência do Supremo Tribunal Federal. 
+ 
+- Força atrativa das varas criminais colegiadas para o julgamento dos homicídios cometidos por membros 
+de organizações criminosas ultraviolentas, grupo paramilitar ou milícia privada, quando conexos aos crimes 
+de domínio social estruturado.  
+A Lei Antifacção retira da competência do tribunal do júri os crimes de homicídios cometidos no contexto do 
+crime de domínio social estruturado.  
+ 
+Lei n. 15.358/26 
+Domínio social estruturado  
+Art. 2º. (...) 
+(...) 
+§8º Os homicídios cometidos por membros de organizações criminosas ultraviolentas, grupo paramilitar ou 
+milícia privada, ou sua tentativa, quando conexos aos crimes a que se refere este artigo, serão julgados pelas 
+Varas Criminais Colegiadas a que se refere o art. 1º-A da Lei n. 12.694, de 24 de julho de 2012. (...) 
+ 
+CPP Art. 78. Na determinação da competência por conexão ou continência, serão observadas as seguintes 
+regras: (Redação dada pela Lei nº 263, de 23.2.1948) 
+I - no concurso entre a competência do júri e a de outro órgão da jurisdição comum, prevalecerá a competência 
+do júri; 
+I – no concurso entre a competência do júri e a de outro órgão da jurisdição comum, prevalecerá a 
+competência do júri, salvo os casos de homicídios cometidos por membros de organizações criminosas 
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+ultraviolentas, grupo paramilitar ou milícia privada, ou sua tentativa, na forma do art. 2º da lei que institui o 
+marco legal do combate ao crime organizado no Brasil; (Redação dada pela Lei n. 15.358, de 2026) 
+(...) 
+ 
+Constituição Federal Art. 5º (...) 
+(...) 
+XXXVIII – é reconhecida a instituição do júri, com a organização que lhe der a lei, assegurados: 
+a. plenitude de defesa; 
+b. o sigilo das votações;  
+c. a soberania dos veredictos; 
+d. a competência para o julgamento dos crimes dolosos contra a vida. 
+ 
+- ADI’s 7.952, 7.956, 7.957 e 7.958: ajuizadas em face dos seguintes dispositivos da Lei Antifacção: o STF vai 
+analisar, entre outras, a constitucionalidade da alteração realizada pela Lei Antifacção que retirou da 
+competência do tribunal do júri os crimes de homicídios cometidos no contexto do crime de domínio social 
+estruturado à luz o art. 5º, XXXVIII, “d”, da CF. 
+ 
+O professor entende que a legislação poderia retirar da competência do tribunal do júri o domínio social 
+estruturado (crime conexo), mas não a competência para julgar os crimes dolosos contra a vida. 
+ 
+- Art. 2º, caput e 3º - Criação de crimes com conceitos vagos e aumento de pena para até 60 anos, no caso de 
+lideranças de organizações criminosas ultraviolentas; 
+- Art. 2º, §§ 1º, I e 4º, III - Vedação de livramento condicional para os condenados por crime de domínio social 
+estruturado; 
+- Art. 2º, § 6º - Abolição de auxílio-reclusão para dependentes de pessoas presas pela prática de crimes de 
+domínio social estruturado; 
+- Art. 2º, § 7º; Art. 86, §3º, LEP; Art. 1º-A, Lei nº 12.694/2012 - Equiparação do preso cautelar ao condenado 
+para fins de estabelecimento prisional; 
+- Art. 2º, § 8º - Julgamento dos crimes de homicídio cometidos por membros de organizações criminosas 
+ultraviolentas pelas Varas Colegiadas (1º-A da Lei 12.694/2012) 
+- Art. 2º, § 9º - Presunção de necessidade de prisão preventiva de pessoas acusadas pela prática de crimes de 
+domínio social estruturado; 
+
+ 
+ 
+20 
+www.g7juridico.com.br 
+- Art. 9º, § 1º - Contraditório diferido “indefinido”; 
+- Art. 9º, § 6º - Imposição ao investigado ou acusado do ônus da apresentação de provas de origem lícita de 
+bens ou valores submetidos a medidas assecuratórias cautelares; 
+- Art. 9º, § 8º - Perdimento extraordinário de bens, direitos ou valores, sem condenação penal; 
+- Art. 9º, §§ 10, 11 e 12 - Regulação do procedimento para o uso provisório e alienação antecipada, até a 
+decretação do perdimento de bens e ativos; 
+- Art. 10, caput e §§ 8º e 9º - Permissão de medidas cautelares que podem inviabilizar economicamente 
+empresas antes de condenação definitiva, com base apenas em indícios genéricos de vínculo com atividades 
+criminosas; 
+- Art. 29, §§ 3º, 4º e 6º - Inclusão no Banco Nacional de Dados de Organizações Criminosas Ultraviolentas, 
+Grupos Paramilitares ou Milícias Privadas e presunção de vínculo da “pessoa à respectiva organização 
+criminosa ultraviolenta, grupo paramilitar ou milícia privada”; 
+- Art. 40 - Cancelamento do alistamento eleitoral e do título de eleitor de pessoas presas por crimes 
+relacionados a facções; 
+- Art. 33 (art. 121,§ 2º-D, do CP) e art. 78, I do CPP – Competência do Tribunal do Júri; 
+- Art. 41-A e 41-B da LEP - Monitoramento e gravação de encontros entre presos provisórios ou condenados 
+vinculados a organizações criminosas ultraviolentas e seus visitantes; monitoramento, nessas hipóteses, de 
+encontro entre clientes e advogados; 
+- Art. 52, § 6º da LEP - Gravação de visitas e isolamento no Regime Disciplinar Diferenciado; 
+- Art. 112, VIII da LEP - Exigência de 85% de cumprimento para progressão para apenados reincidentes em 
+crime hediondo ou equiparado com resultado morte; 
+- Art. 310 e 3º-B do Decreto-Lei nº 3.689, de 3 de outubro de 1941, na redação dada pela Lei Federal nº 15.358, 
+de 24 de março de 2026 - Tornam a audiência de custódia "preferencialmente por videoconferência", e 
+suprimem a finalidade originária do instituto, que é a verificação presencial da integridade física do custodiado 
+para prevenção de tortura. 
+ 
+2. PROCEDIMENTO BIFÁSICO (ou escalonado) DO TRIBUNAL DO JÚRI 
+- 1ª Fase: sumário da culpa (“iudicium accusationis”): funciona como juízo de admissibilidade realizada pelo 
+juiz sumariante que pode decidir pela pronúncia, impronúncia, desclassificação ou absolvição sumária.; 
+  
+- 2ª Fase: juízo da causa (“iudicium causae”). 
+ 
+
+ 
+ 
+21 
+www.g7juridico.com.br 
+ 
+ 
+Exemplo de queixa-crime no tribunal do júri: crime de homicídio conexo com crime de ação penal privada. 
+ 
+A segunda fase do tribunal do júri tem início com a preclusão da pronúncia. 
+ 
+ 
+ 
+
+ 
+ 
+22 
+www.g7juridico.com.br 
+CPP Art. 406. O juiz, ao receber a denúncia ou a queixa, ordenará a citação do acusado para responder a 
+acusação, por escrito, no prazo de 10 (dez) dias.          
+§1o O prazo previsto no caput deste artigo será contado a partir do efetivo cumprimento do mandado ou do 
+comparecimento, em juízo, do acusado ou de defensor constituído, no caso de citação inválida ou por edital. 
+§ 2o A acusação deverá arrolar testemunhas, até o máximo de 8 (oito), na denúncia ou na queixa. 
+§ 3o Na resposta, o acusado poderá argüir preliminares e alegar tudo que interesse a sua defesa, oferecer 
+documentos e justificações, especificar as provas pretendidas e arrolar testemunhas, até o máximo de 8 (oito), 
+qualificando-as e requerendo sua intimação, quando necessário. 
+Art. 407. As exceções serão processadas em apartado, nos termos dos arts. 95 a 112 deste Código.  
+Art. 408. Não apresentada a resposta no prazo legal, o juiz nomeará defensor para oferecê-la em até 10 (dez) 
+dias, concedendo-lhe vista dos autos.          
+Art. 409. Apresentada a defesa, o juiz ouvirá o Ministério Público ou o querelante sobre preliminares e 
+documentos, em 5 (cinco) dias. 
+Art. 410. O juiz determinará a inquirição das testemunhas e a realização das diligências requeridas pelas 
+partes, no prazo máximo de 10 (dez) dias.           
+CPP Art. 411. Na audiência de instrução, proceder-se-á à tomada de declarações do ofendido, se possível, à 
+inquirição das testemunhas arroladas pela acusação e pela defesa, nesta ordem, bem como aos 
+esclarecimentos dos peritos, às acareações e ao reconhecimento de pessoas e coisas, interrogando-se, em 
+seguida, o acusado e procedendo-se o debate.          
+§1o Os esclarecimentos dos peritos dependerão de prévio requerimento e de deferimento pelo juiz. 
+§2o As provas serão produzidas em uma só audiência, podendo o juiz indeferir as consideradas irrelevantes, 
+impertinentes ou protelatórias.         
+§3o Encerrada a instrução probatória, observar-se-á, se for o caso, o disposto no art. 384 deste Código.  
+§4o As alegações serão orais, concedendo-se a palavra, respectivamente, à acusação e à defesa, pelo prazo 
+de 20 (vinte) minutos, prorrogáveis por mais 10 (dez).  
+§5o Havendo mais de 1 (um) acusado, o tempo previsto para a acusação e a defesa de cada um deles será 
+individual. 
+§6o Ao assistente do Ministério Público, após a manifestação deste, serão concedidos 10 (dez) minutos, 
+prorrogando-se por igual período o tempo de manifestação da defesa. 
+§7o Nenhum ato será adiado, salvo quando imprescindível à prova faltante, determinando o juiz a condução 
+coercitiva de quem deva comparecer.  
+
+ 
+ 
+23 
+www.g7juridico.com.br 
+§8o A testemunha que comparecer será inquirida, independentemente da suspensão da audiência, observada 
+em qualquer caso a ordem estabelecida no caput deste artigo. 
+§9o Encerrados os debates, o juiz proferirá a sua decisão, ou o fará em 10 (dez) dias, ordenando que os autos 
+para isso lhe sejam conclusos.          
+Art. 412. O procedimento será concluído no prazo máximo de 90 (noventa) dias.     
+ 
+Obs. 1: (des) necessidade de apresentação de alegações finais da defesa ao final da 1ª fase do procedimento 
+do júri; 
+ 
+A ausência de memoriais da defesa no procedimento comum gera a nulidade absoluta. Na primeira fase do 
+júri, existem dois posicionamentos:  
+- 1ª corrente: não há nulidade. 
+- 2ª corrente: há nulidade. 
+ 
+- No sentido de que o não oferecimento das alegações finais em procedimento da competência do Tribunal 
+do Júri constitui adequada tática da acusação e da defesa de deixarem os argumentos de que dispõem para 
+apresentação no plenário, ocasião em que poderão surtir melhor efeito, por não serem previamente 
+conhecidos pela parte adversária: STJ, 6ª Turma, RHC 103.562/PE, Rel. Ministra Laurita Vaz, Sexta Turma, j. 
+08/11/2018, DJe 23/11/2018; STF, 1ª Turma, HC 103.569/CE, Rel. Min. Dias Toffoli, j. 24/08/2010, DJe 217 
+11/11/2010; STF, 1ª Turma, HC 92.207/AC, Rel. Min. Cármen Lúcia, j. 09/10/2007, DJe 131 25/10/2007. 
+ 
+- Há, todavia, precedente isolado da 6ª Turma do STJ no sentido de que, em processos da competência do Júri, 
+o não oferecimento de alegações finais ao final da fase acusatória não é causa de nulidade não é aplicável na 
+hipótese em que isso não ocorrer por deliberação do acusado. Por isso, em caso concreto em que o advogado 
+constituído, devidamente intimado, não apresentou a referida peça processual, incumbiria ao magistrado 
+intimar pessoalmente o acusado para constituir novo advogado, ou, não tendo eficácia essa providência, 
+encaminhar os autos à Defensoria Pública, de modo que essa passasse a patrocinar a causa, inclusive 
+apresentando as derradeiras alegações antes da decisão de pronúncia, despronúncia etc. Nesse sentido: STJ, 
+6ª Turma, AgRg no HC 710.306-AM, Rel. Min. Olindo Menezes – Desembargador convocado do TRF 1ª Região 
+–, j. 27.09.2022. 
+ 
+Bloco 06: 
+
+ 
+ 
+24 
+www.g7juridico.com.br 
+- Preclusão da Decisão de Pronúncia: a preclusão da decisão pronúncia enseja a preparação do processo para 
+julgamento. 
+ 
+Pergunta: quando a decisão de pronúncia preclui? 
+- 1ª corrente: deve aguardar o julgamento dos recursos extraordinários. 
+- 2ª corrente: não há necessidade de aguardar os julgamentos dos recursos extraordinários porque eles não 
+são dotados de efeito suspensivo - posição majoritária. 
+ 
+CPP Art. 421. Preclusa a decisão de pronúncia, os autos serão encaminhados ao juiz presidente do Tribunal do 
+Júri. (Redação dada pela Lei nº 11.689, de 2008) 
+§ 1º Ainda que preclusa a decisão de pronúncia, havendo circunstância superveniente que altere a 
+classificação do crime, o juiz ordenará a remessa dos autos ao Ministério Público. (Incluído pela Lei nº 11.689, 
+de 2008) 
+§ 2º Em seguida, os autos serão conclusos ao juiz para decisão. (Incluído pela Lei nº 11.689, de 2008) 
+ 
+- Preparação para Julgamento em Plenário. 
+CPP Art. 422. Ao receber os autos, o presidente do Tribunal do Júri determinará a intimação do órgão do 
+Ministério Público ou do querelante, no caso de queixa, e do defensor, para, no prazo de 5 (cinco) dias, 
+apresentarem rol de testemunhas que irão depor em plenário, até o máximo de 5 (cinco), oportunidade em 
+que poderão juntar documentos e requerer diligência. (Redação dada pela Lei nº 11.689, de 2008) 
+ 
+MP/GO 2024 (FGV) José e Mário, patrocinados pela Defensoria Pública, respondem, em juízo, pela suposta 
+prática do crime de homicídio triplamente qualificado. Finda a instrução probatória na primeira fase do 
+procedimento bifásico inerente ao Tribunal do Júri, o juiz concederá a palavra à acusação e, em seguida, à 
+defesa para que apresentem alegações finais orais. Nesse cenário, considerando as disposições do Código de 
+Processo Penal, é correto afirmar que o Ministério Público e a Defensoria Pública terão a palavra pelo prazo 
+de 
+(A) vinte minutos, prorrogáveis por mais quinze minutos, sendo certo que, mesmo havendo mais de um réu, 
+o tempo previsto para a acusação e a defesa de cada um deles será contado globalmente. 
+(B) quinze minutos, prorrogáveis por mais dez minutos, sendo certo que, mesmo havendo mais de um réu, o 
+tempo previsto para a acusação e a defesa de cada um deles será contado globalmente. 
+
+ 
+ 
+25 
+www.g7juridico.com.br 
+(C) trinta minutos, prorrogáveis por mais quinze minutos, sendo certo que, por haver mais de um réu, o tempo 
+previsto para a acusação e a defesa de cada um deles será individual. 
+(D) vinte minutos, prorrogáveis por mais dez minutos, sendo certo que, por haver mais de um réu, o tempo 
+previsto para a acusação e a defesa de cada um deles será individual. 
+(E) quinze minutos, prorrogáveis por mais dez minutos, sendo certo que, por haver mais de um réu, o tempo 
+previsto para a acusação e a defesa de cada um deles será individual. 
+GABARITO: D 
+ 
+3. IMPRONÚNCIA 
+A impronúncia ocorre quando não há indícios de autoria ou prova da materialidade. 
+ 
+CPP Art. 414. Não se convencendo da materialidade do fato ou da existência de indícios suficientes de autoria 
+ou de participação, o juiz, fundamentadamente, impronunciará o acusado. (Redação dada pela Lei nº 11.689, 
+de 2008). 
+ 
+3.1. Natureza Jurídica da Decisão de Impronúncia e Coisa Julgada 
+A decisão de impronúncia é: 
+- Interlocutória: por não apreciar o mérito (se o acusado é culpado ou inocente); 
+- Mista: por encerrar uma fase procedimental; e 
+- Terminativa: por acarretar a extinção do processo antes do final do procedimento. 
+ 
+Depois da Lei 11.689/08, a decisão de impronúncia faz coisa julgada formal. 
+ 
+Antes dessa lei, alguns doutrinadores defendiam a existência de decisão de impronúncia absolutória, que 
+provocava a coisa julgada formal e material. 
+ 
+3.2. Provas Novas e Oferecimento de Outra Peça Acusatória 
+CPP Art. 414. Não se convencendo da materialidade do fato ou da existência de indícios suficientes de autoria 
+ou de participação, o juiz, fundamentadamente, impronunciará o acusado. (Redação dada pela Lei nº 11.689, 
+de 2008) 
+Parágrafo único. Enquanto não ocorrer a extinção da punibilidade, poderá ser formulada nova denúncia ou 
+queixa se houver prova nova. (Incluído pela Lei nº 11.689, de 2008) 
+
+ 
+ 
+26 
+www.g7juridico.com.br 
+ 
+3.3. Infração Conexa 
+A infração conexa não pode ser objeto de apreciação pelo juiz sumariante quando da decisão de impronúncia 
+(ela é interpretada como acessório que segue o crime principal). 
+ 
+Em caso de provimento de eventual recurso de apelação, o crime doloso contra a vida e o conexo são julgados 
+pelo júri. 
+ 
+3.4. Despronúncia 
+A despronúncia é uma decisão de pronúncia que é transformada em impronúncia. Ela decorre de procedência 
+do RESE pelo tribunal ou em caso de retratação do juízo ad quem . 
+ 
+3.5. Recurso Cabível 
+- Antes da Lei 11.689/08: RESE. 
+ 
+Redação antiga do art. 581, IV, do CPP: Art. 581. Caberá recurso, no sentido estrito, da decisão, despacho ou 
+sentença: (…) IV - que pronunciar ou impronunciar o réu; 
+ 
+- Depois da Lei 11.689/08: contra a decisão de impronúncia é cabível apelação. 
+ 
+CPP Art. 416. Contra a sentença de impronúncia ou de absolvição sumária caberá apelação. (Redação dada 
+pela Lei nº 11.689, de 2008) 
+ 
+Obs.: a decisão de impronúncia não é sentença.  
+ 
+TJ/SP 2023 (VUNESP) Nos casos da competência do Tribunal do Júri, julgada improcedente a denúncia e 
+impronunciado o acusado, pois insuficientes ou inexistentes indícios de autoria, o juiz 
+(A) não pode aceitar novo processo, já que a impronúncia é definitiva. 
+(B) deve necessariamente recorrer, de ofício, ao Tribunal. 
+(C) pode aceitar nova denúncia, desde que não extinta a punibilidade. 
+(D) deve determinar diligência para melhor esclarecimentos e eventualmente reconsiderar a decisão. 
+GABARITO: C 

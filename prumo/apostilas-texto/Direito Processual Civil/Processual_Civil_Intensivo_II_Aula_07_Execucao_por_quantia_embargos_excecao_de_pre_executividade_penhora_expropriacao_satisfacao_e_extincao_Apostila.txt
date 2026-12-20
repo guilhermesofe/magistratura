@@ -1,0 +1,1183 @@
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+INTENSIVO II 
+DIREITO PROCESSUAL CIVIL 
+FERNANDO GAJARDONI 
+AULA 7 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+ 
+Tema: execução de título extrajudicial IV 
+ 
+ 
+ 
+SUMÁRIO 
+9. 
+Procedimento executivo por quantia  
+9.1. 
+Petição inicial 
+9.2. 
+Admissibilidade 
+9.3. 
+Citação para pagamento em 3 dias (art. 829 CPC) 
+9.4. 
+Reações do executado 
+9.5. 
+Defesas 
+9.5.1. 
+(Ação incidental de) Embargos à execução (914 a 920 CPC)  
+9.5.2. 
+(Incidente de) Exceção/objeção de (pré)executividade (803, § CPC)  
+9.6. 
+Penhora, depósito e avaliação (art. 854 CPC – on-line) 
+9.7. 
+Formalização (837 a 839) e averbação da penhora (844) 
+9.8. 
+Intimação da penhora  
+9.9. 
+Atos de expropriação (825 CPC) (remição 826) 
+9.10. 
+Satisfação do crédito (904/907 CPC) (concurso -908/909 CPC) 
+9.11. 
+Extinção da execução (924/925 CPC) 
+ 
+ 
+BLOCO 1 
+ 
+9. Procedimento executivo por quantia  
+ 
+9.1. Petição inicial 
+ 
+
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+a) Requisitos (798, I e II, CPC) 
+ 
+Art. 798. Ao propor a execução, incumbe ao exequente: 
+I - instruir a petição inicial com: 
+a) o título executivo extrajudicial; 
+b) o demonstrativo do débito atualizado até a data de propositura da ação, quando se tratar de execução por quantia 
+certa; 
+c) a prova de que se verificou a condição ou ocorreu o termo, se for o caso; 
+d) a prova, se for o caso, de que adimpliu a contraprestação que lhe corresponde ou que lhe assegura o cumprimento, 
+se o executado não for obrigado a satisfazer a sua prestação senão mediante a contraprestação do exequente; 
+II - indicar: 
+a) a espécie de execução de sua preferência, quando por mais de um modo puder ser realizada; 
+b) os nomes completos do exequente e do executado e seus números de inscrição no Cadastro de Pessoas Físicas ou 
+no Cadastro Nacional da Pessoa Jurídica; 
+c) os bens suscetíveis de penhora, sempre que possível. 
+Parágrafo único. O demonstrativo do débito deverá conter: 
+I - o índice de correção monetária adotado; 
+II - a taxa de juros aplicada; 
+III - os termos inicial e final de incidência do índice de correção monetária e da taxa de juros utilizados; 
+IV - a periodicidade da capitalização dos juros, se for o caso; 
+V - a especificação de desconto obrigatório realizado. 
+ 
+b) Causa de pedir 
+ 
+c) Valor da causa (art. 292, I, CPC) 
+ 
+Art. 292. O valor da causa constará da petição inicial ou da reconvenção e será: 
+I - na ação de cobrança de dívida, a soma monetariamente corrigida do principal, dos juros de mora vencidos e de 
+outras penalidades, se houver, até a data de propositura da ação; 
+ 
+9.2. Admissibilidade 
+ 
+a) Indeferimento 
+ 
+b) Emenda (801 CPC) 
+
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+ 
+Art. 801. Verificando que a petição inicial está incompleta ou que não está acompanhada dos documentos 
+indispensáveis à propositura da execução, o juiz determinará que o exequente a corrija, no prazo de 15 (quinze) dias, 
+sob pena de indeferimento. 
+ 
+c) Admissão (honorários – 827 CPC)  
+ 
+02 Efeitos:  
+i) 
+interrupção da prescrição (802 CPC);  
+ii) 
+certidão de averbação (828 - fundamental para os fins do § 4º e 792, II, CPC). 
+ 
+9.3. Citação para pagamento em 3 dias (art. 829 CPC) 
+ 
+Art. 829. O executado será citado para pagar a dívida no prazo de 3 (três) dias, contado da citação. 
+§ 1º Do mandado de citação constarão, também, a ordem de penhora e a avaliação a serem cumpridas pelo oficial de 
+justiça tão logo verificado o não pagamento no prazo assinalado, de tudo lavrando-se auto, com intimação do 
+executado. 
+§ 2º A penhora recairá sobre os bens indicados pelo exequente, salvo se outros forem indicados pelo executado e 
+aceitos pelo juiz, mediante demonstração de que a constrição proposta lhe será menos onerosa e não trará prejuízo 
+ao exequente. 
+ 
+Aqui o devedor será citado para pagar em 3 dias. É opção política do devedor.  
+ 
+Modalidades de citação: 
+ 
+a) por carta ou meio eletrônico? – arts. 246/247 do CPC (Lei 14.195/21) 
+ 
+Regra geral no sistema brasileiro, a citação para pagamento será realizada por meio eletrônico, por e-mail ou por 
+portal, nos casos de devedores devidamente cadastrados na plataforma nacional do poder judiciário.  
+ 
+Art. 246. A citação será feita preferencialmente por meio eletrônico, no prazo de até 2 (dois) dias úteis, contado da 
+decisão que a determinar, por meio dos endereços eletrônicos indicados pelo citando no banco de dados do Poder 
+Judiciário, conforme regulamento do Conselho Nacional de Justiça.     (Redação dada pela Lei nº 14.195, de 2021) 
+I - (revogado);     (Redação dada pela Lei nº 14.195, de 2021) 
+II - (revogado);    (Redação dada pela Lei nº 14.195, de 2021) 
+
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+III - (revogado);   (Redação dada pela Lei nº 14.195, de 2021) 
+IV - (revogado);   (Redação dada pela Lei nº 14.195, de 2021) 
+V - (revogado).    (Redação dada pela Lei nº 14.195, de 2021) 
+§ 1º As empresas públicas e privadas são obrigadas a manter cadastro nos sistemas de processo em autos eletrônicos, 
+para efeito de recebimento de citações e intimações, as quais serão efetuadas preferencialmente por esse meio.    
+(Redação dada pela Lei nº 14.195, de 2021) 
+§ 1º-A A ausência de confirmação, em até 3 (três) dias úteis, contados do recebimento da citação eletrônica, implicará 
+a realização da citação:     (Incluído pela Lei nº 14.195, de 2021) 
+I - pelo correio;    (Incluído pela Lei nº 14.195, de 2021) 
+II - por oficial de justiça;    (Incluído pela Lei nº 14.195, de 2021) 
+III - pelo escrivão ou chefe de secretaria, se o citando comparecer em cartório;     (Incluído pela Lei nº 14.195, de 2021) 
+IV - por edital.     (Incluído pela Lei nº 14.195, de 2021) 
+§ 1º-B Na primeira oportunidade de falar nos autos, o réu citado nas formas previstas nos incisos I, II, III e IV do § 1º-A 
+deste artigo deverá apresentar justa causa para a ausência de confirmação do recebimento da citação enviada 
+eletronicamente.    (Incluído pela Lei nº 14.195, de 2021) 
+§ 1º-C Considera-se ato atentatório à dignidade da justiça, passível de multa de até 5% (cinco por cento) do valor da 
+causa, deixar de confirmar no prazo legal, sem justa causa, o recebimento da citação recebida por meio eletrônico.    
+(Incluído pela Lei nº 14.195, de 2021) 
+§ 2º O disposto no § 1º aplica-se à União, aos Estados, ao Distrito Federal, aos Municípios e às entidades da 
+administração indireta. 
+§ 3º Na ação de usucapião de imóvel, os confinantes serão citados pessoalmente, exceto quando tiver por objeto 
+unidade autônoma de prédio em condomínio, caso em que tal citação é dispensada. 
+§ 4º As citações por correio eletrônico serão acompanhadas das orientações para realização da confirmação de 
+recebimento e de código identificador que permitirá a sua identificação na página eletrônica do órgão judicial citante.     
+(Incluído pela Lei nº 14.195, de 2021) 
+§ 5º As microempresas e as pequenas empresas somente se sujeitam ao disposto no § 1º deste artigo quando não 
+possuírem endereço eletrônico cadastrado no sistema integrado da Rede Nacional para a Simplificação do Registro e 
+da Legalização de Empresas e Negócios (Redesim).    (Incluído pela Lei nº 14.195, de 2021) 
+§ 6º Para os fins do § 5º deste artigo, deverá haver compartilhamento de cadastro com o órgão do Poder Judiciário, 
+incluído o endereço eletrônico constante do sistema integrado da Redesim, nos termos da legislação aplicável ao sigilo 
+fiscal e ao tratamento de dados pessoais.     (Incluído pela Lei nº 14.195, de 2021) 
+ 
+Art. 247. A citação será feita por meio eletrônico ou pelo correio para qualquer comarca do País, exceto:    (Redação 
+dada pela Lei nº 14.195, de 2021) 
+I - nas ações de estado, observado o disposto no art. 695, § 3º; 
+
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+II - quando o citando for incapaz; 
+III - quando o citando for pessoa de direito público; 
+IV - quando o citando residir em local não atendido pela entrega domiciliar de correspondência; 
+V - quando o autor, justificadamente, a requerer de outra forma. 
+ 
+b) Termo inicial do prazo de dias p/ reagir (829 CPC) em dias úteis (219 CPC) 
+ 
+Na execução por quantia certa fundada em título extrajudicial, o executado é citado para pagar a dívida no prazo de 3 
+dias, contado da citação, conforme o art. 829 do CPC. 
+ 
+Art. 829. O executado será citado para pagar a dívida no prazo de 3 (três) dias, contado da citação. 
+§ 1º Do mandado de citação constarão, também, a ordem de penhora e a avaliação a serem cumpridas pelo oficial de 
+justiça tão logo verificado o não pagamento no prazo assinalado, de tudo lavrando-se auto, com intimação do 
+executado. 
+§ 2º A penhora recairá sobre os bens indicados pelo exequente, salvo se outros forem indicados pelo executado e 
+aceitos pelo juiz, mediante demonstração de que a constrição proposta lhe será menos onerosa e não trará prejuízo 
+ao exequente. 
+ 
+Esse prazo possui natureza processual, pois o pagamento é realizado no âmbito da execução e interfere no 
+prosseguimento dos atos executivos. Por isso, embora destinado ao cumprimento da obrigação, deve ser contado em 
+dias úteis, nos termos do art. 219 do CPC. 
+ 
+c) Devedor não encontrado:  
+ 
+Isso somente ocorre nos casos de citação por oficial de justiça, por mandado. Nas hipóteses em que o devedor for 
+citado por oficial de justiça, o último pode ir na casa do devedor e não encontrá-lo. Nesse caso, a legislação brasileira 
+faz duas ponderações:  
+ 
+(i) Bens encontrados: arresto executivo (830 CPC), citação por edital e curador (s. 196/STJ) 
+ 
+Se o oficial de justiça não localizar o executado, mas encontrar bens passíveis de constrição, deverá realizar o arresto 
+executivo de tantos bens quantos bastem para garantir a execução. Essa medida assegura a futura satisfação do 
+crédito, permitindo a constrição patrimonial antes da citação do executado. 
+ 
+
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+Art. 830. Se o oficial de justiça não encontrar o executado, arrestar-lhe-á tantos bens quantos bastem para garantir 
+a execução. 
+§ 1º Nos 10 (dez) dias seguintes à efetivação do arresto, o oficial de justiça procurará o executado 2 (duas) vezes em 
+dias distintos e, havendo suspeita de ocultação, realizará a citação com hora certa, certificando pormenorizadamente 
+o ocorrido. 
+§ 2º Incumbe ao exequente requerer a citação por edital, uma vez frustradas a pessoal e a com hora certa. 
+§ 3º Aperfeiçoada a citação e transcorrido o prazo de pagamento, o arresto converter-se-á em penhora, 
+independentemente de termo. 
+ 
+Se o executado for citado por edital ou por hora certa e permanecer revel, será nomeado curador especial, com 
+legitimidade para apresentar embargos à execução, conforme a Súmula 196 do STJ. Portanto, a nomeação decorre da 
+citação ficta acompanhada da revelia, e não da simples realização do arresto. 
+ 
+Súmula 196 do STJ. Ao executado que, citado por edital ou por hora certa, permanecer revel, será nomeado curador 
+especial, com legitimidade para apresentação de embargos 
+ 
+(ii) 
+Bens não encontrados: suspensão (art. 921, III, CPC) 
+ 
+A não localização do executado ou de bens penhoráveis constitui hipótese de suspensão da execução, conforme o art. 
+921, III, do CPC. Não é necessário que ambas as situações ocorram simultaneamente. 
+ 
+Art. 921. Suspende-se a execução: (...) 
+III - quando não for localizado o executado ou bens penhoráveis; (Redação dada pela Lei nº 14.195, de 2021) (...) 
+§ 1º Na hipótese do inciso III, o juiz suspenderá a execução pelo prazo de 1 (um) ano, durante o qual se suspenderá a 
+prescrição. 
+ 
+Contagem da prescrição intercorrente: o marco inicial é a ciência da primeira tentativa infrutífera de localização do 
+devedor ou de bens penhoráveis. A partir desse marco, a prescrição fica suspensa uma única vez, pelo prazo máximo 
+de 1 ano (§ 4º). Encerrada a suspensão, o prazo prescricional passa a correr, independentemente da efetiva 
+determinação de arquivamento. 
+ 
+Extinção da execução: Consumada a prescrição intercorrente, o juiz poderá reconhecê-la de ofício, após ouvir as partes 
+no prazo de 15 dias, e extinguir a execução, sem ônus para elas (art. 921, § 5º). A hipótese de extinção está prevista 
+no art. 924, V, do CPC, e deve ser declarada por sentença (art. 925). 
+ 
+
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+9.4. Reações do executado 
+ 
+ 
+a) Pagamento (924, II) (redução dos honorários – 827, § 1º, CPC) 
+ 
+O executado pode realizar o pagamento integral da dívida no prazo de 3 dias úteis, contado da citação. Se pagar 
+integralmente nesse prazo, terá direito à redução, pela metade, dos honorários advocatícios fixados no início da 
+execução, conforme o art. 827, § 1º, do CPC. 
+ 
+Trata-se de uma sanção premial, isto é, um benefício concedido para incentivar o cumprimento tempestivo da 
+obrigação. Como os honorários iniciais são fixados em 10%, a redução resulta no percentual de 5%. O benefício exige 
+pagamento integral e dentro do prazo legal. 
+ 
+Satisfeita integralmente a obrigação, a execução será extinta por sentença, nos termos dos arts. 924, II, e 925 do CPC. 
+ 
+Distinção em relação à remição: na remição da execução, o executado paga ou consigna integralmente o valor 
+atualizado da dívida, acrescido de juros, custas e honorários advocatícios, antes da adjudicação ou alienação dos bens. 
+Com isso, satisfaz a obrigação e impede a expropriação dos bens, conforme o art. 826 do CPC. 
+ 
+Art. 826. Antes de adjudicados ou alienados os bens, o executado pode, a todo tempo, remir a execução, pagando ou 
+consignando a importância atualizada da dívida, acrescida de juros, custas e honorários advocatícios. 
+ 
+b) Parcelamento (916)  
+ 
+Na execução fundada em título extrajudicial, o executado pode requerer o parcelamento no prazo de 15 dias úteis 
+para apresentação dos embargos, desde que reconheça o crédito e comprove o depósito de 30% do valor em execução, 
+acrescido de custas e honorários advocatícios. 
+ 
+O saldo poderá ser pago em até 6 parcelas mensais, com correção monetária e juros de 1% ao mês. Trata-se de 
+moratória legal: a própria lei permite o pagamento parcelado, mediante o preenchimento dos requisitos. 
+ 
+Atenção aos encargos: o art. 916 estabelece expressamente correção monetária e juros de 1% ao mês.  
+ 
+O parcelamento depende da concordância do credor, que será ouvido sobre o preenchimento dos requisitos legais, 
+podendo apontar sua ausência; a mera preferência pelo recebimento à vista não basta para impedir o deferimento. 
+ 
+
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+O parcelamento do art. 916 não se aplica ao cumprimento de sentença (§ 7º), embora as partes possam negociar um 
+acordo. 
+ 
+O não pagamento de qualquer parcela acarreta, cumulativamente, o vencimento antecipado das seguintes, a 
+retomada imediata dos atos executivos e multa de 10% sobre as prestações não pagas. 
+ 
+A própria opção pelo parcelamento importa renúncia ao direito de opor embargos à execução (§ 6º). Essa 
+consequência não depende do posterior inadimplemento. 
+ 
+Art. 916. No prazo para embargos, reconhecendo o crédito do exequente e comprovando o depósito de trinta por 
+cento do valor em execução, acrescido de custas e de honorários de advogado, o executado poderá requerer que lhe 
+seja permitido pagar o restante em até 6 (seis) parcelas mensais, acrescidas de correção monetária e de juros de um 
+por cento ao mês. 
+§ 1º O exequente será intimado para manifestar-se sobre o preenchimento dos pressupostos do caput, e o juiz decidirá 
+o requerimento em 5 (cinco) dias. 
+§ 2º Enquanto não apreciado o requerimento, o executado terá de depositar as parcelas vincendas, facultado ao 
+exequente seu levantamento. 
+§ 3º Deferida a proposta, o exequente levantará a quantia depositada, e serão suspensos os atos executivos. 
+§ 4º Indeferida a proposta, seguir-se-ão os atos executivos, mantido o depósito, que será convertido em penhora. 
+§ 5º O não pagamento de qualquer das prestações acarretará cumulativamente: 
+I - o vencimento das prestações subsequentes e o prosseguimento do processo, com o imediato reinício dos atos 
+executivos; 
+II - a imposição ao executado de multa de dez por cento sobre o valor das prestações não pagas. 
+§ 6º A opção pelo parcelamento de que trata este artigo importa renúncia ao direito de opor embargos 
+§ 7º O disposto neste artigo não se aplica ao cumprimento da sentença. 
+ 
+c) Inércia (penhora – art. 831/868) (bens ñ encontrados: suspensão – 921, III – prescr1) 
+ 
+Se o executado não pagar a dívida no prazo legal nem obtiver o parcelamento, a execução prosseguirá com a penhora 
+e a avaliação de bens. A penhora deverá recair sobre tantos bens quantos bastem para cobrir o principal atualizado, 
+os juros, as custas e os honorários advocatícios (arts. 829, § 1º, e 831 do CPC). 
+ 
+Se não forem encontrados bens, o juiz suspenderá a execução pelo prazo de 1 ano, durante o qual também ficará 
+suspensa a prescrição (art. 921, III e § 1º). Encerrado esse período sem a localização de bens, será determinado o 
+arquivamento dos autos (§ 2º). 
+
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+ 
+Consumado o prazo prescricional, o juiz, após ouvir as partes, poderá reconhecer a prescrição intercorrente e extinguir 
+a execução por sentença (arts. 921, § 5º, 924, V, e 925 do CPC). 
+ 
+BLOCO 02 
+ 
+d) Defesas 
+ 
+O executado pode exercer seu direito de defesa na execução. 
+ 
+9.5. Defesas 
+ 
+9.5.1. (Ação incidental de) Embargos à execução (914 a 920 CPC)  
+ 
+Os embargos à execução têm natureza de ação autônoma de conhecimento, incidental ao processo de execução, por 
+meio da qual o executado exerce sua defesa. 
+ 
+a) Competência  
+ 
+Os embargos são distribuídos por dependência ao juízo da execução e autuados em apartado, conforme o art. 914, § 
+1º, do CPC. Assim, embora vinculados à execução, tramitam em autos próprios. 
+ 
+b) Prazo e contagem (915 e §§ 1º e 4º CPC) 
+ 
+Os embargos à execução devem ser apresentados no prazo de 15 dias úteis, contado conforme a modalidade de 
+citação, segundo as regras do art. 231 do CPC. Na citação por oficial de justiça, por exemplo, o marco é a juntada aos 
+autos do mandado cumprido, e não a data em que o executado foi citado. 
+ 
+Atenção à diferença: o prazo de 3 dias úteis para pagamento tem como marco a própria citação (art. 829); o prazo de 
+15 dias úteis para embargos segue os marcos do art. 231. 
+ 
+O prazo é individual, contado da juntada do respectivo comprovante de citação. Se os executados forem cônjuges ou 
+companheiros, conta-se da juntada do último comprovante. 
+ 
+Art. 915. Os embargos serão oferecidos no prazo de 15 (quinze) dias, contado, conforme o caso, na forma do art. 231. 
+
+ 
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+§ 1º Quando houver mais de um executado, o prazo para cada um deles embargar conta-se a partir da juntada do 
+respectivo comprovante da citação, salvo no caso de cônjuges ou de companheiros, quando será contado a partir da 
+juntada do último. 
+§ 2º Nas execuções por carta, o prazo para embargos será contado: 
+I - da juntada, na carta, da certificação da citação, quando versarem unicamente sobre vícios ou defeitos da penhora, 
+da avaliação ou da alienação dos bens; 
+II - da juntada, nos autos de origem, do comunicado de que trata o § 4º deste artigo ou, não havendo este, da juntada 
+da carta devidamente cumprida, quando versarem sobre questões diversas da prevista no inciso I deste parágrafo. 
+§ 3º Em relação ao prazo para oferecimento dos embargos à execução, não se aplica o disposto no art. 229. 
+§ 4º Nos atos de comunicação por carta precatória, rogatória ou de ordem, a realização da citação será imediatamente 
+informada, por meio eletrônico, pelo juiz deprecado ao juiz deprecante. 
+ 
+c) Requisitos formais (garantia e excesso de execução – art. 917, §§ 3º e 4º) 
+ 
+Os embargos à execução constituem ação autônoma de conhecimento, incidental à execução, à qual estão vinculados 
+por dependência. Podem buscar a desconstituição da execução ou de atos executivos, conforme a matéria alegada, 
+sem necessariamente invalidar o próprio título. 
+ 
+Por terem natureza de ação, a petição inicial deve observar os requisitos dos arts. 319 e 320 do CPC, além de ser 
+instruída com cópias das peças processuais relevantes, conforme o art. 914, § 1º. 
+ 
+Dispensa de garantia do juízo: o executado pode apresentar embargos independentemente de penhora, depósito ou 
+caução (art. 914). Essa dispensa não significa isenção de eventuais custas processuais. A garantia do juízo é, em regra, 
+exigida para a concessão de efeito suspensivo, juntamente com os demais requisitos do art. 919, § 1º. 
+ 
+Excesso de execução: quando alegar que o exequente cobra quantia superior à devida, o embargante deverá indicar, 
+na petição inicial, o valor que entende correto e apresentar demonstrativo discriminado e atualizado do cálculo (art. 
+917, § 3º). 
+ 
+Se não indicar o valor correto ou não apresentar o demonstrativo, haverá duas consequências possíveis (§ 4º): 
+● Excesso como único fundamento: os embargos serão rejeitados liminarmente, sem resolução do mérito. 
+● Existência de outros fundamentos: os embargos prosseguirão quanto às demais matérias, mas o juiz não 
+examinará a alegação de excesso. 
+ 
+d) Matérias (art. 917 CPC) (retenção por benfeitorias - §§ 5º e 6º) 
+
+ 
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+ 
+Nos embargos à execução, o executado dispõe de ampla possibilidade de defesa, podendo alegar qualquer matéria 
+que lhe seria lícito deduzir em um processo de conhecimento. O rol do art. 917, portanto, não é taxativo. 
+ 
+Art. 917. Nos embargos à execução, o executado poderá alegar: 
+I - inexequibilidade do título ou inexigibilidade da obrigação; 
+II - penhora incorreta ou avaliação errônea; 
+III - excesso de execução ou cumulação indevida de execuções; 
+IV - retenção por benfeitorias necessárias ou úteis, nos casos de execução para entrega de coisa certa; 
+V - incompetência absoluta ou relativa do juízo da execução; 
+VI - qualquer matéria que lhe seria lícito deduzir como defesa em processo de conhecimento. (...) 
+ 
+Retenção por benfeitorias: na execução para entrega de coisa certa, o executado pode invocar o direito de retenção 
+por benfeitorias necessárias ou úteis, desde que esse direito seja reconhecido pelas normas materiais aplicáveis ao 
+caso. 
+ 
+O exequente poderá requerer a compensação do valor das benfeitorias com o valor dos frutos ou dos danos devidos 
+pelo executado. Para apurar esses valores, o juiz deverá nomear perito, observando as regras da prova pericial (§ 5º). 
+ 
+O exequente poderá, ainda, ser imitido na posse da coisa, a qualquer tempo, mediante caução ou depósito do valor 
+devido pelas benfeitorias ou do saldo resultante da compensação (§ 6º). 
+ 
+Assim, a compensação prevista nesse dispositivo refere-se especificamente às benfeitorias, de um lado, e aos frutos 
+ou danos devidos pelo executado, de outro, e não genericamente a qualquer débito executado. 
+ 
+e) Efeito (art. 919 CPC) 
+ 
+Como regra, os embargos à execução não têm efeito suspensivo. Assim, sua apresentação não impede o 
+prosseguimento da execução, que tramita paralelamente aos embargos. 
+ 
+Excepcionalmente, o juiz poderá atribuir efeito suspensivo aos embargos, desde que estejam presentes quatro 
+requisitos cumulativos: 
+1) Requerimento do embargante; 
+2) Garantia suficiente da execução, por penhora, depósito ou caução — não necessariamente por depósito em 
+dinheiro; 
+
+ 
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+3) Probabilidade do direito, demonstrada pela plausibilidade dos fundamentos dos embargos; 
+4) Perigo de dano ou risco ao resultado útil do processo, decorrente do prosseguimento da execução. 
+ 
+O embargante deverá demonstrar concretamente o risco: a simples apresentação dos embargos ou a alegação 
+genérica de prejuízo não basta. 
+ 
+Art. 919. Os embargos à execução não terão efeito suspensivo. 
+§ 1º O juiz poderá, a requerimento do embargante, atribuir efeito suspensivo aos embargos quando verificados os 
+requisitos para a concessão da tutela provisória e desde que a execução já esteja garantida por penhora, depósito ou 
+caução suficientes. 
+§ 2º Cessando as circunstâncias que a motivaram, a decisão relativa aos efeitos dos embargos poderá, a requerimento 
+da parte, ser modificada ou revogada a qualquer tempo, em decisão fundamentada. 
+§ 3º Quando o efeito suspensivo atribuído aos embargos disser respeito apenas a parte do objeto da execução, esta 
+prosseguirá quanto à parte restante. 
+§ 4º A concessão de efeito suspensivo aos embargos oferecidos por um dos executados não suspenderá a execução 
+contra os que não embargaram quando o respectivo fundamento disser respeito exclusivamente ao embargante. 
+§ 5º A concessão de efeito suspensivo não impedirá a efetivação dos atos de substituição, de reforço ou de redução 
+da penhora e de avaliação dos bens. 
+ 
+9.5.2. (Incidente de) Exceção/objeção de (pré)executividade (803, § CPC)  
+ 
+A exceção de pré-executividade é um incidente de defesa apresentado por simples petição, nos próprios autos da 
+execução, sem necessidade de ajuizar embargos ou garantir o juízo. 
+ 
+De origem doutrinária e jurisprudencial, encontra amparo no art. 803, parágrafo único, do CPC, que autoriza o 
+reconhecimento das nulidades da execução, de ofício ou a requerimento da parte, independentemente de embargos. 
+Esse dispositivo, contudo, não disciplina integralmente o incidente. 
+ 
+Sua finalidade é permitir a apreciação de questões que o juiz pode conhecer de ofício ou resolver com base em prova 
+pré-constituída, sem exigir o ajuizamento de uma ação autônoma. 
+ 
+a) Objeção x exceção  
+ 
+Na distinção doutrinária, a objeção envolve matérias cognoscíveis de ofício pelo juiz; a exceção, matérias cuja 
+apreciação depende de alegação da parte. 
+
+ 
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+ 
+Na prática, a expressão “exceção de pré-executividade” é utilizada amplamente para designar o incidente, inclusive 
+quando a matéria alegada pode ser conhecida de ofício. 
+ 
+b) Requisitos formais e prazo 
+ 
+Por não constituir ação autônoma, o incidente não exige petição inicial nos moldes dos arts. 319 e 320, atribuição de 
+valor da causa ou recolhimento de custas iniciais próprias de uma nova ação. A petição deve, porém, expor os 
+fundamentos da defesa, formular o pedido e apresentar os documentos necessários à sua comprovação. 
+ 
+Não há prazo específico de 15 dias, como nos embargos. O incidente pode ser apresentado enquanto a execução 
+estiver em curso, respeitados os limites da preclusão e da coisa julgada. 
+ 
+c) Matérias 
+ 
+O âmbito da defesa é mais restrito que o dos embargos à execução. Admite-se, principalmente, a alegação de: 
+ 
+● Matérias cognoscíveis de ofício, como ausência de pressupostos processuais, ilegitimidade e falta de certeza, 
+liquidez ou exigibilidade da obrigação; 
+ 
+● Fatos extintivos da obrigação, como o pagamento, desde que demonstrados de plano por prova pré-
+constituída. 
+ 
+O requisito essencial é a desnecessidade de dilação probatória. Se a defesa exigir produção de novas provas, como 
+perícia ou prova testemunhal, deverá ser deduzida pela via adequada, em regra, nos embargos. A complementação 
+de documentos preexistentes, contudo, não configura necessariamente dilação probatória. 
+ 
+d) Efeito 
+ 
+A apresentação da exceção de pré-executividade não suspende automaticamente a execução. 
+ 
+O executado pode, entretanto, requerer tutela provisória para suspender a execução ou determinados atos executivos, 
+demonstrando a probabilidade do direito e o perigo de dano ou risco ao resultado útil do processo. A suspensão 
+depende de decisão judicial fundamentada, segundo as regras gerais da tutela provisória; não decorre da simples 
+apresentação do incidente. 
+
+ 
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+ 
+BLOCO 03 
+ 
+9.6. Penhora, depósito e avaliação (art. 854 CPC – on-line) 
+ 
+O dinheiro ocupa posição preferencial na ordem de penhora. Sua constrição pode ser realizada pelo SISBAJUD, sistema 
+que transmite ordens judiciais às instituições financeiras para localização, bloqueio, desbloqueio e transferência de 
+ativos. As instituições cumprem as ordens e informam os resultados ao juízo. 
+ 
+Art. 854. Para possibilitar a penhora de dinheiro em depósito ou em aplicação financeira, o juiz, a requerimento do 
+exequente, sem dar ciência prévia do ato ao executado, determinará às instituições financeiras, por meio de sistema 
+eletrônico gerido pela autoridade supervisora do sistema financeiro nacional, que torne indisponíveis ativos 
+financeiros existentes em nome do executado, limitando-se a indisponibilidade ao valor indicado na execução. 
+§ 1º No prazo de 24 (vinte e quatro) horas a contar da resposta, de ofício, o juiz determinará o cancelamento de 
+eventual indisponibilidade excessiva, o que deverá ser cumprido pela instituição financeira em igual prazo. 
+§ 2º Tornados indisponíveis os ativos financeiros do executado, este será intimado na pessoa de seu advogado ou, não 
+o tendo, pessoalmente. 
+§ 3º Incumbe ao executado, no prazo de 5 (cinco) dias, comprovar que: 
+I - as quantias tornadas indisponíveis são impenhoráveis; 
+II - ainda remanesce indisponibilidade excessiva de ativos financeiros. 
+§ 4º Acolhida qualquer das arguições dos incisos I e II do § 3º, o juiz determinará o cancelamento de eventual 
+indisponibilidade irregular ou excessiva, a ser cumprido pela instituição financeira em 24 (vinte e quatro) horas. 
+§ 5º Rejeitada ou não apresentada a manifestação do executado, converter-se-á a indisponibilidade em penhora, sem 
+necessidade de lavratura de termo, devendo o juiz da execução determinar à instituição financeira depositária que, no 
+prazo de 24 (vinte e quatro) horas, transfira o montante indisponível para conta vinculada ao juízo da execução. 
+§ 6º Realizado o pagamento da dívida por outro meio, o juiz determinará, imediatamente, por sistema eletrônico 
+gerido pela autoridade supervisora do sistema financeiro nacional, a notificação da instituição financeira para que, em 
+até 24 (vinte e quatro) horas, cancele a indisponibilidade. 
+§ 7º As transmissões das ordens de indisponibilidade, de seu cancelamento e de determinação de penhora previstas 
+neste artigo far-se-ão por meio de sistema eletrônico gerido pela autoridade supervisora do sistema financeiro 
+nacional. 
+§ 8º A instituição financeira será responsável pelos prejuízos causados ao executado em decorrência da 
+indisponibilidade de ativos financeiros em valor superior ao indicado na execução ou pelo juiz, bem como na hipótese 
+de não cancelamento da indisponibilidade no prazo de 24 (vinte e quatro) horas, quando assim determinar o juiz. 
+
+ 
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+§ 9º Quando se tratar de execução contra partido político, o juiz, a requerimento do exequente, determinará às 
+instituições financeiras, por meio de sistema eletrônico gerido por autoridade supervisora do sistema bancário, que 
+tornem indisponíveis ativos financeiros somente em nome do órgão partidário que tenha contraído a dívida executada 
+ou que tenha dado causa à violação de direito ou ao dano, ao qual cabe exclusivamente a responsabilidade pelos atos 
+praticados, na forma da lei. 
+ 
+a) Bens não encontrados 
+ 
+Nesse caso, o juiz pode intimar o devedor a informar a localização dos bens. Se ele não cumprir a determinação, poderá 
+ser multado por ato atentatório à dignidade da justiça, nos termos dos arts. 772, III, e 774, V. 
+ 
+● Eventual aplicação 772, III e 774, V, CPC 
+ 
+O juiz pode determinar que os sujeitos indicados pelo exequente forneçam informações e documentos relacionados à 
+execução, fixando prazo razoável (art. 772, III). 
+ 
+Além disso, o executado pode ser intimado para indicar quais são e onde estão os bens sujeitos à penhora, seus valores 
+e a prova de propriedade, apresentando, quando cabível, certidão negativa de ônus. 
+ 
+A omissão injustificada em cumprir essa determinação pode caracterizar ato atentatório à dignidade da justiça. A multa 
+pode alcançar 20% do valor atualizado do débito, revertendo em benefício do exequente (art. 774, parágrafo único). 
+ 
+Art. 772. O juiz pode, em qualquer momento do processo: 
+III - determinar que sujeitos indicados pelo exequente forneçam informações em geral relacionadas ao objeto da 
+execução, tais como documentos e dados que tenham em seu poder, assinando-lhes prazo razoável. 
+ 
+Art. 774. Considera-se atentatória à dignidade da justiça a conduta comissiva ou omissiva do executado que: 
+V - intimado, não indica ao juiz quais são e onde estão os bens sujeitos à penhora e os respectivos valores, nem exibe 
+prova de sua propriedade e, se for o caso, certidão negativa de ônus. 
+Parágrafo único. Nos casos previstos neste artigo, o juiz fixará multa em montante não superior a vinte por cento do 
+valor atualizado do débito em execução, a qual será revertida em proveito do exequente, exigível nos próprios autos 
+do processo, sem prejuízo de outras sanções de natureza processual ou material. 
+ 
+● Suspensão da execução (art. 921, III, CPC – prescr2) 
+ 
+
+ 
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+A não localização do executado ou de bens penhoráveis autoriza a suspensão da execução. São hipóteses alternativas: 
+não é necessário que ambas ocorram. 
+ 
+O prazo de suspensão é de 1 ano, durante o qual também fica suspensa a prescrição. Encerrado esse período sem 
+resultado, o juiz determinará o arquivamento dos autos. 
+ 
+Art. 921. Suspende-se a execução: 
+III - quando não for localizado o executado ou bens penhoráveis;      
+ 
+Consumada a prescrição intercorrente, o juiz poderá reconhecê-la após ouvir as partes e extinguir a execução por 
+sentença (arts. 921, § 5º, 924, V, e 925). 
+ 
+b) Bens encontrados 
+ 
+● Ordem preferencial (835 CPC) 
+ 
+A penhora observará, preferencialmente, a seguinte ordem: 
+ 
+Art. 835. A penhora observará, preferencialmente, a seguinte ordem: 
+I - dinheiro, em espécie ou em depósito ou aplicação em instituição financeira; 
+II - títulos da dívida pública da União, dos Estados e do Distrito Federal com cotação em mercado; 
+III - títulos e valores mobiliários com cotação em mercado; 
+IV - veículos de via terrestre; 
+V - bens imóveis; 
+VI - bens móveis em geral; 
+VII - semoventes; 
+VIII - navios e aeronaves; 
+IX - ações e quotas de sociedades simples e empresárias; 
+X - percentual do faturamento de empresa devedora; 
+XI - pedras e metais preciosos; 
+XII - direitos aquisitivos derivados de promessa de compra e venda e de alienação fiduciária em garantia; 
+XIII - outros direitos. 
+§ 1º É prioritária a penhora em dinheiro, podendo o juiz, nas demais hipóteses, alterar a ordem prevista no caput de 
+acordo com as circunstâncias do caso concreto. 
+
+ 
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+§ 2º Para fins de substituição da penhora, equiparam-se a dinheiro a fiança bancária e o seguro garantia judicial, desde 
+que em valor não inferior ao do débito constante da inicial, acrescido de trinta por cento. 
+§ 3º Na execução de crédito com garantia real, a penhora recairá sobre a coisa dada em garantia, e, se a coisa pertencer 
+a terceiro garantidor, este também será intimado da penhora. 
+ 
+Essa ordem não é uma simples sugestão, mas também não é absolutamente rígida. O dinheiro é prioritário; nas demais 
+hipóteses, o juiz pode alterar a sequência conforme as circunstâncias do caso concreto, considerando a efetividade da 
+execução e a menor onerosidade para o executado. 
+ 
+Na execução de crédito com garantia real, a penhora recairá sobre o bem dado em garantia. Se pertencer a terceiro 
+garantidor, ele também deverá ser intimado. 
+ 
+● Avaliação por Oficial de Justiça como regra (870 e 872) (dispensa: 871) 
+ 
+A avaliação determina o valor do bem para orientar os atos de expropriação. Como regra, será realizada pelo oficial de 
+justiça. 
+ 
+Se forem necessários conhecimentos especializados e o valor da execução comportar a despesa, o juiz nomeará 
+avaliador, com prazo de até 10 dias para apresentação do laudo. 
+O laudo deverá indicar as características dos bens, seu estado de conservação e seu valor. 
+ 
+Se o imóvel admitir divisão cômoda, poderão ser sugeridos desmembramentos para alienação, considerando o crédito 
+executado. Concluída a avaliação e apresentada eventual proposta de divisão, as partes serão ouvidas em 5 dias úteis. 
+ 
+Art. 870. A avaliação será feita pelo oficial de justiça. 
+Parágrafo único. Se forem necessários conhecimentos especializados e o valor da execução o comportar, o juiz 
+nomeará avaliador, fixando-lhe prazo não superior a 10 (dez) dias para entrega do laudo. 
+ 
+ 
+ Art. 871. Não se procederá à avaliação quando: 
+I - uma das partes aceitar a estimativa feita pela outra; 
+II - se tratar de títulos ou de mercadorias que tenham cotação em bolsa, comprovada por certidão ou publicação no 
+órgão oficial; 
+III - se tratar de títulos da dívida pública, de ações de sociedades e de títulos de crédito negociáveis em bolsa, cujo 
+valor será o da cotação oficial do dia, comprovada por certidão ou publicação no órgão oficial; 
+
+ 
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+IV - se tratar de veículos automotores ou de outros bens cujo preço médio de mercado possa ser conhecido por meio 
+de pesquisas realizadas por órgãos oficiais ou de anúncios de venda divulgados em meios de comunicação, caso em 
+que caberá a quem fizer a nomeação o encargo de comprovar a cotação de mercado. 
+Parágrafo único. Ocorrendo a hipótese do inciso I deste artigo, a avaliação poderá ser realizada quando houver fundada 
+dúvida do juiz quanto ao real valor do bem. 
+  
+Art. 872. A avaliação realizada pelo oficial de justiça constará de vistoria e de laudo anexados ao auto de penhora ou, 
+em caso de perícia realizada por avaliador, de laudo apresentado no prazo fixado pelo juiz, devendo-se, em qualquer 
+hipótese, especificar: 
+I - os bens, com as suas características, e o estado em que se encontram; 
+II - o valor dos bens. 
+§ 1º Quando o imóvel for suscetível de cômoda divisão, a avaliação, tendo em conta o crédito reclamado, será realizada 
+em partes, sugerindo-se, com a apresentação de memorial descritivo, os possíveis desmembramentos para alienação. 
+§ 2º Realizada a avaliação e, sendo o caso, apresentada a proposta de desmembramento, as partes serão ouvidas no 
+prazo de 5 (cinco) dias. 
+ 
+● Eleição do depositário (840 CPC) 
+ 
+O depositário é responsável pela guarda e conservação dos bens penhorados, mantendo-os à disposição do juízo. Sua 
+função é preservar o patrimônio destinado à satisfação do crédito. 
+ 
+Art. 840. Serão preferencialmente depositados: 
+I - as quantias em dinheiro, os papéis de crédito e as pedras e os metais preciosos, no Banco do Brasil, na Caixa 
+Econômica Federal ou em banco do qual o Estado ou o Distrito Federal possua mais da metade do capital social 
+integralizado, ou, na falta desses estabelecimentos, em qualquer instituição de crédito designada pelo juiz;     
+II - os móveis, os semoventes, os imóveis urbanos e os direitos aquisitivos sobre imóveis urbanos, em poder do 
+depositário judicial; 
+III - os imóveis rurais, os direitos aquisitivos sobre imóveis rurais, as máquinas, os utensílios e os instrumentos 
+necessários ou úteis à atividade agrícola, mediante caução idônea, em poder do executado.  
+§ 1º No caso do inciso II do caput, se não houver depositário judicial, os bens ficarão em poder do exequente. 
+§ 2º Os bens poderão ser depositados em poder do executado nos casos de difícil remoção ou quando anuir o 
+exequente. 
+§ 3º As joias, as pedras e os objetos preciosos deverão ser depositados com registro do valor estimado de resgate. 
+ 
+
+ 
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+Os bens também poderão permanecer com o executado quando forem de difícil remoção ou houver concordância do 
+exequente. 
+ 
+A nomeação de depositário não implica necessariamente retirada física do bem ou desocupação do imóvel. A medida 
+deve atender à guarda e conservação, e não funcionar como punição ao devedor. 
+ 
+9.7. Formalização (837 a 839) e averbação da penhora (844) 
+ 
+Como regra, a penhora é documentada por auto ou termo, que deverá conter: 
+● Data e local da realização; 
+● Nomes do exequente e do executado; 
+● Descrição dos bens e de suas características; 
+● Nomeação do depositário. 
+ 
+Nos termos do art. 839, a penhora considera-se realizada mediante a apreensão e o depósito dos bens. Havendo mais 
+de uma penhora, serão lavrados autos individuais. 
+ 
+A avaliação pode acompanhar a diligência, mas constitui ato próprio. Por isso, o valor do bem não se confunde com os 
+elementos obrigatórios do auto de penhora previstos no art. 838. 
+ 
+A penhora de dinheiro e as averbações de penhoras de móveis e imóveis podem ser realizadas eletronicamente. No 
+procedimento do art. 854, a conversão da indisponibilidade em penhora dispensa a lavratura de termo. 
+ 
+Art. 837. Obedecidas as normas de segurança instituídas sob critérios uniformes pelo Conselho Nacional de Justiça, a 
+penhora de dinheiro e as averbações de penhoras de bens imóveis e móveis podem ser realizadas por meio eletrônico. 
+ 
+Art. 838. A penhora será realizada mediante auto ou termo, que conterá: 
+I - a indicação do dia, do mês, do ano e do lugar em que foi feita; 
+II - os nomes do exequente e do executado; 
+III - a descrição dos bens penhorados, com as suas características; 
+IV - a nomeação do depositário dos bens. 
+ 
+Art. 839. Considerar-se-á feita a penhora mediante a apreensão e o depósito dos bens, lavrando-se um só auto se as 
+diligências forem concluídas no mesmo dia. 
+Parágrafo único. Havendo mais de uma penhora, serão lavrados autos individuais. 
+
+ 
+ 
+ 
+20 
+www.g7juridico.com.br 
+ 
+ 
+Averbação e efeitos perante terceiros (art. 844 do CPC) 
+ 
+Cabe ao exequente providenciar a averbação do arresto ou da penhora no registro competente, mediante cópia do 
+auto ou termo, independentemente de mandado judicial. 
+ 
+A averbação estabelece presunção absoluta de conhecimento da constrição por terceiros. 
+ 
+Ela não se confunde com a averbação premonitória do art. 828: esta dá publicidade à existência da execução; a 
+averbação do art. 844 divulga uma constrição já realizada sobre determinado bem. 
+ 
+A alienação ou oneração posterior de bem com constrição averbada pode configurar fraude à execução, conforme o 
+art. 792 do CPC. Reconhecida a fraude, o negócio será ineficaz perante o exequente, permitindo que o bem continue 
+sujeito à execução mesmo em poder do adquirente. 
+ 
+Isso não torna o terceiro devedor da obrigação nem sujeita automaticamente todo o seu patrimônio à execução: a 
+responsabilidade recai sobre o bem adquirido em fraude. 
+ 
+BLOCO 04 
+ 
+9.8. Intimação da penhora (devedor no adv RG – 841 CPC) (cônjuge – 842/3 CPC e súmula 134/STJ) (terceiros - 
+799/804 CPC)   
+ 
+Formalizada a penhora, deverão ser intimados o executado e, conforme o bem atingido, seu cônjuge e os terceiros 
+titulares de direitos sobre o bem. 
+ 
+a) Intimação do executado (art. 841) 
+ 
+Em regra, se o executado estiver presente, será intimado no momento da penhora. Caso esteja ausente, a intimação 
+será dirigida ao seu advogado ou à sociedade de advogados da qual ele faça parte. 
+ 
+A mudança de endereço sem prévia comunicação ao juízo não impede que a intimação seja considerada realizada, 
+observadas as regras dos arts. 841, § 4º, e 274, parágrafo único. 
+ 
+b) Intimação do cônjuge e meios de defesa (art. 842 e Súmula 134 do STJ) 
+
+ 
+ 
+ 
+21 
+www.g7juridico.com.br 
+ 
+ 
+Se a penhora recair sobre bem imóvel ou direito real sobre imóvel, também será intimado o cônjuge do executado, 
+salvo no regime de separação absoluta de bens. 
+ 
+Portanto, a regra não se limita aos regimes de comunhão parcial e universal. Sua finalidade é assegurar ao cônjuge a 
+possibilidade de proteger os direitos patrimoniais atingidos pela constrição, especialmente sua meação. Não depende 
+de o imóvel ser residência da família. 
+ 
+A defesa cabível depende do objeto da impugnação: 
+● Embargos de terceiro: para defender a meação ou bens próprios indevidamente atingidos pela execução. 
+Nessa hipótese, o cônjuge atua como terceiro em relação à obrigação executada 
+● Embargos à execução: admite-se que o cônjuge intimado da penhora de imóvel do casal questione a própria 
+dívida ou o título executivo, defendendo o patrimônio comum. 
+ 
+A intimação não transforma automaticamente o cônjuge em devedor. Ela assegura sua participação e defesa diante 
+da constrição patrimonial. 
+ 
+A Súmula 134 do STJ confirma que a intimação da penhora não impede o cônjuge de utilizar embargos de terceiro para 
+proteger sua meação. As duas vias podem coexistir quando tiverem objetos distintos, observados os respectivos 
+requisitos e prazos. 
+ 
+Quando o bem for indivisível, poderá ser alienado integralmente, ainda que apenas um dos coproprietários seja 
+executado. Nesse caso, a quota-parte do coproprietário ou do cônjuge alheio à execução será reservada no produto 
+da alienação, destinando-se à execução somente a parcela que responde pela dívida. 
+ 
+Há duas garantias: 
+● Preferência na arrematação: o coproprietário ou cônjuge não executado poderá adquirir o bem em igualdade 
+de condições. 
+● Proteção do valor da quota-parte: não será admitida alienação por preço que não assegure sua parcela, 
+calculada sobre o valor da avaliação, e não simplesmente sobre o preço obtido no leilão. 
+ 
+c) Intimação de terceiros interessados (arts. 799 e 804) 
+ 
+Incumbe ao exequente requerer a intimação dos terceiros cujos direitos possam ser atingidos pela penhora ou pela 
+posterior expropriação. Não se trata apenas de credores com preferência no recebimento. 
+
+ 
+ 
+ 
+22 
+www.g7juridico.com.br 
+ 
+ 
+Conforme o bem ou direito penhorado, devem ser intimados: 
+● Credores pignoratícios, hipotecários, anticréticos ou fiduciários; 
+● Titulares de usufruto, uso ou habitação; 
+● Promitentes compradores ou vendedores, nas hipóteses de promessa registrada; 
+● Titulares de direitos de superfície, enfiteuse ou concessão e os respectivos proprietários; 
+● A sociedade, quando penhoradas quotas ou ações de sociedade anônima fechada; 
+● Titulares da construção-base ou de lajes, conforme o direito atingido. 
+ 
+Consequência da falta de intimação: nas hipóteses do art. 804, a alienação será ineficaz em relação ao titular do direito 
+não intimado. Isso não significa necessariamente nulidade de toda a execução, mas preservação dos direitos desse 
+terceiro perante a alienação. 
+ 
+9.9. Atos de expropriação (825 CPC) (remição 826) 
+ 
+A expropriação destina-se à satisfação do crédito mediante a transferência de bens do executado ou a apropriação 
+dos rendimentos que eles produzem. 
+ 
+O art. 825 prevê três modalidades: adjudicação, alienação e apropriação de frutos e rendimentos.  
+ 
+Como a alienação se divide em duas formas, podem ser estudados quatro meios expropriatórios: 
+a) Adjudicação: transferência do bem penhorado ao exequente ou a outro legitimado, para satisfação do crédito. 
+b) Alienação por iniciativa particular: venda do bem por iniciativa do exequente ou por intermédio de corretor 
+ou leiloeiro credenciado, sob controle judicial. 
+c) Alienação em leilão judicial: venda em leilão, preferencialmente eletrônico. 
+d) Usufruto: satisfação do crédito com as receitas produzidas pelo bem, sem transferência de sua propriedade. 
+ 
+Ordem dos meios expropriatórios. A adjudicação tem preferência. Não efetivada, o exequente poderá requerer a 
+alienação por iniciativa particular. Não realizada a adjudicação nem a alienação particular, haverá leilão judicial. 
+ 
+Para o usufruto não depende do esgotamento das anteriores. Pode ser determinada quando for mais eficiente para o 
+recebimento do crédito e menos gravosa ao executado (art. 867). 
+ 
+A figura anteriormente denominado “usufruto judicial” corresponde, no CPC atual, à penhora e apropriação de frutos 
+e rendimentos. O bem permanece pertencendo ao executado, mas suas receitas — como aluguéis — são destinadas 
+
+ 
+ 
+ 
+23 
+www.g7juridico.com.br 
+ 
+ao pagamento da dívida, mediante administração e prestação de contas. Não se trata necessariamente de o credor 
+usar pessoalmente o bem. 
+ 
+Remição da execução. Antes de os bens serem adjudicados ou alienados, o executado pode remir a execução, 
+pagando ou consignando integralmente a dívida atualizada, acrescida de juros, custas e honorários advocatícios (art. 
+826). 
+ 
+A remição permite evitar a expropriação e extinguir a execução pela satisfação da obrigação. Remição significa resgate 
+mediante pagamento, e não perdão da dívida, que se denomina remissão. 
+ 
+a) Adjudicação (876/878) (valor, legitimidade, concorrência e diferença)  
+ 
+A adjudicação é o ato expropriatório pelo qual o bem penhorado é transferido ao exequente ou a outro legitimado. 
+Quando realizada pelo credor, permite que ele receba o bem em satisfação total ou parcial de seu crédito, dispensando 
+sua venda para obtenção de dinheiro. 
+ 
+Valor: a adjudicação somente pode ser feita pelo valor da avaliação.  
+ 
+Legitimidade:  além do exequente, podem requerer a adjudicação, conforme o art. 876, § 5º: 
+● 
+Os sujeitos indicados no art. 889, II a VIII; 
+● 
+Os credores concorrentes que tenham penhorado o mesmo bem; 
+● 
+O cônjuge, o companheiro, os descendentes e os ascendentes do executado. 
+ 
+A possibilidade de adjudicação pelos familiares permite preservar o bem no âmbito da família. Trata-se dos familiares 
+do executado, e não do credor, especificamente aqueles enumerados no dispositivo. 
+ 
+No caso de penhora de quotas sociais ou de ações de sociedade anônima fechada em favor de exequente estranho à 
+sociedade, esta será intimada para informar os sócios, aos quais será assegurada preferência (§ 7º). 
+ 
+Concorrência: se houver mais de um pretendente à adjudicação, será realizada licitação entre eles. Em caso de 
+igualdade de oferta, terão preferência o cônjuge, o companheiro, o descendente e o ascendente, nessa ordem (art. 
+876, § 6º). 
+ 
+Diferença entre o crédito e o valor da adjudicação 
+ 
+
+ 
+ 
+ 
+24 
+www.g7juridico.com.br 
+ 
+Quando o credor adjudicar o bem, poderão ocorrer duas situações: 
+● 
+Crédito inferior ao valor do bem: o credor deverá depositar imediatamente a diferença, que ficará à disposição 
+do executado. 
+● 
+Crédito superior ao valor do bem: o valor da adjudicação será abatido do crédito, e a execução prosseguirá 
+pelo saldo remanescente. 
+ 
+Portanto, o credor recebe o bem pelo preço da adjudicação, e não necessariamente pelo valor total de seu crédito. 
+ 
+b) Alienação particular (879, I e 880) (forma e preço) 
+ 
+A alienação por iniciativa particular consiste na venda do bem penhorado pelo próprio exequente ou por intermédio 
+de terceiro, mediante autorização judicial. 
+ 
+Embora a venda seja realizada fora do leilão judicial, permanece sob controle do juízo. Cabe ao juiz definir o prazo 
+para sua realização, a forma de publicidade, o preço mínimo, as condições de pagamento, as garantias e, quando 
+cabível, a comissão de corretagem. 
+ 
+c) Alienação pública (879, II e 881 e ss.) (forma, legit., intimações 3o, preço e incapaz) 
+ 
+Não efetivada a adjudicação ou a alienação por iniciativa particular, o bem penhorado será vendido em leilão judicial, 
+realizado por leiloeiro público. Ressalvam-se as hipóteses de alienação a cargo de corretores de bolsa de valores. 
+ 
+Forma: presencial ou virtual (art. 882) 
+ 
+Legitimidade: Pode oferecer lance quem estiver na livre administração de seus bens, ressalvadas as seguintes 
+proibições previstas no art. 890 
+ 
+Art. 890. Pode oferecer lance quem estiver na livre administração de seus bens, com exceção: 
+I - dos tutores, dos curadores, dos testamenteiros, dos administradores ou dos liquidantes, quanto aos bens confiados 
+à sua guarda e à sua responsabilidade; 
+II - dos mandatários, quanto aos bens de cuja administração ou alienação estejam encarregados; 
+III - do juiz, do membro do Ministério Público e da Defensoria Pública, do escrivão, do chefe de secretaria e dos demais 
+servidores e auxiliares da justiça, em relação aos bens e direitos objeto de alienação na localidade onde servirem ou a 
+que se estender a sua autoridade; 
+
+ 
+ 
+ 
+25 
+www.g7juridico.com.br 
+ 
+IV - dos servidores públicos em geral, quanto aos bens ou aos direitos da pessoa jurídica a que servirem ou que estejam 
+sob sua administração direta ou indireta; 
+V - dos leiloeiros e seus prepostos, quanto aos bens de cuja venda estejam encarregados; 
+VI - dos advogados de qualquer das partes. 
+ 
+Intimação de terceiros: deverão ser cientificados da alienação judicial, com pelo menos 5 dias de antecedência, as 
+pessoas indicadas no art. 889 
+ 
+Art. 889. Serão cientificados da alienação judicial, com pelo menos 5 (cinco) dias de antecedência: 
+I - o executado, por meio de seu advogado ou, se não tiver procurador constituído nos autos, por carta registrada, 
+mandado, edital ou outro meio idôneo; 
+II - o coproprietário de bem indivisível do qual tenha sido penhorada fração ideal; 
+III - o titular de usufruto, uso, habitação, enfiteuse, direito de superfície, concessão de uso especial para fins de moradia 
+ou concessão de direito real de uso, quando a penhora recair sobre bem gravado com tais direitos reais; 
+IV - o proprietário do terreno submetido ao regime de direito de superfície, enfiteuse, concessão de uso especial para 
+fins de moradia ou concessão de direito real de uso, quando a penhora recair sobre tais direitos reais; 
+V - o credor pignoratício, hipotecário, anticrético, fiduciário ou com penhora anteriormente averbada, quando a 
+penhora recair sobre bens com tais gravames, caso não seja o credor, de qualquer modo, parte na execução; 
+VI - o promitente comprador, quando a penhora recair sobre bem em relação ao qual haja promessa de compra e 
+venda registrada; 
+VII - o promitente vendedor, quando a penhora recair sobre direito aquisitivo derivado de promessa de compra e 
+venda registrada; 
+VIII - a União, o Estado e o Município, no caso de alienação de bem tombado. 
+Parágrafo único. Se o executado for revel e não tiver advogado constituído, não constando dos autos seu endereço 
+atual ou, ainda, não sendo ele encontrado no endereço constante do processo, a intimação considerar-se-á feita por 
+meio do próprio edital de leilão. 
+ 
+Preço vil (art. 891) 
+ 
+Não será admitida a alienação por preço vil, assim considerado: 
+● 
+O valor inferior ao preço mínimo fixado pelo juiz e constante do edital; 
+● 
+Se não houver preço mínimo fixado, o valor inferior a 50% da avaliação. 
+ 
+Imóvel pertencente a incapaz (art. 896) 
+ 
+
+ 
+ 
+ 
+26 
+www.g7juridico.com.br 
+ 
+Há regra específica para a alienação de imóvel de incapaz. Se o lance não alcançar pelo menos 80% do valor da 
+avaliação, o juiz adiará a alienação por prazo não superior a 1 ano, confiando o imóvel à guarda e à administração de 
+depositário idôneo. 
+ 
+d) Usufruto – apropriação dos frutos (825, III e 867 a 869 CPC) 
+ 
+Nessa modalidade de expropriação, a satisfação do crédito ocorre pela apropriação dos frutos e rendimentos 
+produzidos pelo bem, em vez da alienação do próprio bem. As receitas obtidas são destinadas ao pagamento da dívida. 
+ 
+O juiz poderá determinar a penhora de frutos e rendimentos de coisa móvel ou imóvel quando considerar a medida 
+mais eficiente para o recebimento do crédito e menos gravosa ao executado (art. 867). 
+ 
+Art. 825. A expropriação consiste em: 
+III - apropriação de frutos e rendimentos de empresa ou de estabelecimentos e de outros bens. 
+ 
+Art. 867. O juiz pode ordenar a penhora de frutos e rendimentos de coisa móvel ou imóvel quando a considerar mais 
+eficiente para o recebimento do crédito e menos gravosa ao executado. 
+ 
+Art. 869. O juiz poderá nomear administrador-depositário o exequente ou o executado, ouvida a parte contrária, e, 
+não havendo acordo, nomeará profissional qualificado para o desempenho da função. 
+§ 1º O administrador submeterá à aprovação judicial a forma de administração e a de prestar contas periodicamente. 
+§ 2º Havendo discordância entre as partes ou entre essas e o administrador, o juiz decidirá a melhor forma de 
+administração do bem. 
+§ 3º Se o imóvel estiver arrendado, o inquilino pagará o aluguel diretamente ao exequente, salvo se houver 
+administrador. 
+§ 4º O exequente ou o administrador poderá celebrar locação do móvel ou do imóvel, ouvido o executado. 
+§ 5º As quantias recebidas pelo administrador serão entregues ao exequente, a fim de serem imputadas ao pagamento 
+da dívida. 
+§ 6º O exequente dará ao executado, por termo nos autos, quitação das quantias recebidas. 
+ 
+9.10. 
+Satisfação do crédito (904/907 CPC) (concurso -908/909 CPC) 
+ 
+A satisfação do crédito ocorre pela entrega do dinheiro ao exequente ou pela adjudicação dos bens penhorados (art. 
+904). 
+ 
+
+ 
+ 
+ 
+27 
+www.g7juridico.com.br 
+ 
+O juiz autorizará o levantamento do dinheiro depositado ou obtido com a expropriação, até a satisfação integral do 
+crédito, observadas as condições do art. 905 e a existência de outros privilégios ou preferências sobre os bens. 
+ 
+O pagamento pode ser realizado por mandado de levantamento ou por transferência eletrônica para a conta indicada 
+pelo exequente. Ao receber, o exequente dará ao executado, por termo nos autos, quitação da quantia paga (art. 906). 
+ 
+Satisfeitos o principal, os juros, as custas e os honorários, eventual saldo será restituído ao executado (art. 907). 
+ 
+Concurso de preferências ou de prelações 
+ 
+Havendo pluralidade de credores ou exequentes, o dinheiro será distribuído conforme a ordem das respectivas 
+preferências (art. 908). 
+ 
+Antes da entrega dos valores, pode surgir controvérsia sobre quem tem direito a receber primeiro. É o chamado 
+concurso de preferências. A primeira penhora não assegura prioridade absoluta, isso porque um credor com 
+preferência legal pode receber antes daquele que penhorou primeiro. 
+ 
+Imagine a situação em que os valores obtidos na execução estão prestes a ser entregues ao exequente, porém, outro 
+credor aparece reivindicando preferência no recebimento.  
+ 
+Surge, então, uma controvérsia sobre a ordem de pagamento, a ser resolvida pelo juiz conforme os arts. 908 e 909 do 
+CPC. As preferências de direito material, decorrentes de previsão legal, prevalecem sobre a preferência processual 
+decorrente da penhora. Assim, embora a anterioridade da penhora assegure preferência entre credores sem privilégio 
+legal, um credor tributário ou trabalhista pode ter prioridade mesmo sem ter penhorado primeiro, conforme a 
+preferência aplicável ao seu crédito. 
+ 
+Nessas situações, de acordo com o entendimento majoritário, antes da entrega dos valores ao credor preferencial, são 
+deduzidas as custas e despesas suportadas pelo exequente para a expropriação do bem, como os gastos com 
+avaliação, depósito e publicação de edital. Desse modo, o exequente é reembolsado pelas despesas necessárias à 
+obtenção do produto da expropriação, e o saldo é destinado ao pagamento do credor preferencial. 
+ 
+9.11. 
+Extinção da execução (924/925 CPC) 
+ 
+Satisfeita integralmente a obrigação, a execução será extinta.  
+ 
+
+ 
+ 
+ 
+28 
+www.g7juridico.com.br 
+ 
+Art. 924. Extingue-se a execução quando: 
+I - a petição inicial for indeferida; 
+II - a obrigação for satisfeita; 
+III - o executado obtiver, por qualquer outro meio, a extinção total da dívida; 
+IV - o exequente renunciar ao crédito; 
+V - ocorrer a prescrição intercorrente. 
+ 
+Art. 925. A extinção só produz efeito quando declarada por sentença. 
+ 
+Em qualquer dessas hipóteses previstas no art. 924 do CPC, a extinção somente produzirá efeitos quando declarada 
+por sentença. 
+ 

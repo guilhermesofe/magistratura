@@ -1,0 +1,741 @@
+DIREITO PROCESSUAL PENAL – RENATO BRASILEIRO
+Aula 02
+
+www.g7juridico.com.br
+JUIZ DAS GARANTIAS
+(STF, ADI’s 6.298, 6.299, 6.300 e 6.305, 
+Rel. Min. Luiz Fux, 
+j. 24.08.2023, DJe 19.12.2023)
+
+www.g7juridico.com.br
+1. Suspensão da eficácia de dispositivos do 
+Pacote Anticrime e posterior julgamento das 
+ADI’s pelo STF. 
+
+www.g7juridico.com.br
+2. Estrutura acusatória do processo penal. 
+
+www.g7juridico.com.br
+3. Juiz das garantias.
+
+www.g7juridico.com.br
+3.1. Conceito e natureza jurídica. 
+
+www.g7juridico.com.br
+3.2. Fundamento: a necessária preservação da 
+imparcialidade do magistrado.
+
+www.g7juridico.com.br
+3.3. (In) constitucionalidade formal e material do 
+juiz das garantias. 
+
+www.g7juridico.com.br
+3.4. Da posição do juiz das garantias diante da 
+investigação preliminar: atuação como garantidor 
+e não como instrutor; 
+
+www.g7juridico.com.br
+3.5. Competências criminais do juiz das garantias. 
+
+www.g7juridico.com.br
+CPP
+‘Art. 3º-B. O juiz das garantias é responsável pelo controle da 
+legalidade da investigação criminal e pela salvaguarda dos direitos 
+individuais cuja franquia tenha sido reservada à autorização prévia 
+do Poder Judiciário, competindo-lhe especialmente:
+I - receber a comunicação imediata da prisão, nos termos do inciso 
+LXII do caput do art. 5º da Constituição Federal;
+II - receber o auto da prisão em flagrante para o controle da 
+legalidade da prisão, observado o disposto no art. 310 deste Código;
+III - zelar pela observância dos direitos do preso, podendo 
+determinar que este seja conduzido à sua presença, a qualquer 
+tempo;
+IV - ser informado sobre a instauração de qualquer investigação 
+criminal;
+
+www.g7juridico.com.br
+STF (ADI’s 6.298/DF, 6.299/DF, 6.300/DF, 6.305/DF, Rel. Min. Luiz 
+Fux, j. 24.08.2023): IV. por unanimidade, atribuir interpretação 
+conforme aos incisos IV, VIII e IX do art. 3º-B do CPP, para que 
+todos os atos praticados pelo Ministério Público, como condutor 
+de investigação penal, se submetam ao controle judicial (HC 
+89.837/DF) e fixar o prazo de até noventa dias, contados da 
+publicação da ata do julgamento, para os representantes do 
+Parquet encaminharem, sob pena de nulidade, todos os PIC e 
+outros procedimentos de investigação criminal, mesmo que 
+tenham 
+outra 
+denominação, 
+ao 
+respectivo 
+juiz 
+natural, 
+independentemente de o juiz das garantias já ter sido 
+implementado na respectiva jurisdição; 
+
+www.g7juridico.com.br
+V - decidir sobre o requerimento de prisão provisória ou outra 
+medida cautelar, observado o disposto no § 1º deste artigo;
+VI - prorrogar a prisão provisória ou outra medida cautelar, bem 
+como substituí-las ou revogá-las, assegurado, no primeiro caso, o 
+exercício do contraditório em audiência pública e oral, na forma do 
+disposto neste Código ou em legislação especial pertinente;
+VII - decidir sobre o requerimento de produção antecipada de provas 
+consideradas 
+urgentes 
+e 
+não 
+repetíveis, 
+assegurados 
+o 
+contraditório e a ampla defesa em audiência pública e oral;
+
+www.g7juridico.com.br
+STF (ADI’s 6.298/DF, 6.299/DF, 6.300/DF, 6.305/DF, Rel. 
+Min. Luiz Fux, j. 24.08.2023): V. por unanimidade, atribuir 
+interpretação conforme ao inciso VI do art. 3º-B do CPP, 
+para prever que o exercício do contraditório será 
+preferencialmente em audiência pública e oral; 
+
+www.g7juridico.com.br
+STF (ADI’s 6.298/DF, 6.299/DF, 6.300/DF, 6.305/DF, Rel. 
+Min. Luiz Fux, j. 24.08.2023): VI. por unanimidade, atribuir 
+interpretação conforme ao inciso VII do art. 3º-B do CPP, 
+para estabelecer que o juiz pode deixar de realizar a 
+audiência quando houver risco para o processo, ou 
+diferi-la em caso de necessidade; 
+
+www.g7juridico.com.br
+VIII - prorrogar o prazo de duração do inquérito, estando o 
+investigado preso, em vista das razões apresentadas pela 
+autoridade policial e observado o disposto no § 2º deste artigo;
+IX - determinar o trancamento do inquérito policial quando não 
+houver 
+fundamento 
+razoável 
+para 
+sua 
+instauração 
+ou 
+prosseguimento;
+X - requisitar documentos, laudos e informações ao delegado de 
+polícia sobre o andamento da investigação;
+
+www.g7juridico.com.br
+STF (ADI’s 6.298/DF, 6.299/DF, 6.300/DF, 6.305/DF, Rel. Min. Luiz 
+Fux, j. 24.08.2023): IV. por unanimidade, atribuir interpretação 
+conforme aos incisos IV, VIII e IX do art. 3º-B do CPP, para que 
+todos os atos praticados pelo Ministério Público, como condutor 
+de investigação penal, se submetam ao controle judicial (HC 
+89.837/DF) e fixar o prazo de até noventa dias, contados da 
+publicação da ata do julgamento, para os representantes do 
+Parquet encaminharem, sob pena de nulidade, todos os PIC e 
+outros procedimentos de investigação criminal, mesmo que 
+tenham 
+outra 
+denominação, 
+ao 
+respectivo 
+juiz 
+natural, 
+independentemente de o juiz das garantias já ter sido 
+implementado na respectiva jurisdição; 
+
+www.g7juridico.com.br
+XI - decidir sobre os requerimentos de:
+a) interceptação telefônica, do fluxo de comunicações em 
+sistemas de informática e telemática ou de outras formas de 
+comunicação;
+b) afastamento dos sigilos fiscal, bancário, de dados e telefônico;
+c) busca e apreensão domiciliar;
+d) acesso a informações sigilosas;
+e) outros meios de obtenção da prova que restrinjam direitos 
+fundamentais do investigado;
+
+www.g7juridico.com.br
+XII - julgar o habeas corpus impetrado antes do oferecimento da denúncia;
+XIII - determinar a instauração de incidente de insanidade mental;
+XIV - decidir sobre o recebimento da denúncia ou queixa, nos termos do art. 
+399 deste Código;
+XV - assegurar prontamente, quando se fizer necessário, o direito outorgado 
+ao investigado e ao seu defensor de acesso a todos os elementos 
+informativos e provas produzidos no âmbito da investigação criminal, salvo 
+no que concerne, estritamente, às diligências em andamento;
+XVI - deferir pedido de admissão de assistente técnico para acompanhar a 
+produção da perícia;
+XVII - decidir sobre a homologação de acordo de não persecução penal ou 
+os de colaboração premiada, quando formalizados durante a investigação;
+XVIII - outras matérias inerentes às atribuições definidas no caput deste 
+artigo.
+
+www.g7juridico.com.br
+STF (ADI’s 6.298/DF, 6.299/DF, 6.300/DF, 6.305/DF, Rel. 
+Min. Luiz Fux, j. 24.08.2023): VII. por maioria, declarar a 
+inconstitucionalidade do inciso XIV do art. 3º-B do CPP, e 
+atribuir interpretação conforme para assentar que a 
+competência do juiz das garantias cessa com o 
+oferecimento da denúncia; 
+
+www.g7juridico.com.br
+3.5.1. (In) constitucionalidade da vedação à 
+realização 
+da 
+audiência 
+de 
+custódia 
+por 
+videoconferência. 
+
+www.g7juridico.com.br
+CPP
+Art. 3º-B (...)
+(...)
+§1º O preso em flagrante ou por força de mandado de 
+prisão provisória será encaminhado à presença do juiz de 
+garantias no prazo de 24 horas, momento em que se 
+realizará audiência com a presença do Ministério Público e 
+da Defensoria Pública ou de advogado constituído, vedado 
+o emprego de videoconferência.
+(...)
+
+www.g7juridico.com.br
+STF (ADI’s 6.298/DF, 6.299/DF, 6.300/DF, 6.305/DF, Rel. Min. Luiz 
+Fux, j. 24.08.2023): VIII. por unanimidade, atribuir interpretação 
+conforme ao §1º do art. 3º-B do CPP, para estabelecer que o 
+preso em flagrante ou por força de mandado de prisão provisória 
+será encaminhado à presença do juiz das garantias, no prazo de 
+24 horas, salvo impossibilidade fática, momento em que se 
+realizará a audiência com a presença do Ministério Público e da 
+Defensoria Pública ou de advogado constituído, cabendo, 
+excepcionalmente, o emprego de videoconferência, mediante 
+decisão da autoridade judiciária competente, desde que este 
+meio seja apto à verificação da integridade do preso e à garantia 
+de todos os seus direitos; 
+
+www.g7juridico.com.br
+3.5.2. (Im) possibilidade de prorrogação do 
+inquérito 
+envolvendo 
+investigado 
+preso 
+e 
+consequências decorrentes da não conclusão das 
+investigações dentro desse prazo. 
+
+www.g7juridico.com.br
+CPP
+Art. 10. O inquérito deverá terminar no prazo de 10 dias, se o indiciado 
+tiver sido preso em flagrante, ou estiver preso preventivamente, 
+contado o prazo, nesta hipótese, a partir do dia em que executar a 
+ordem de prisão, ou no prazo de 30 dias, quando estiver solto, 
+mediante fiança ou sem ela.
+(...)
+§3º Quando o fato for de difícil elucidação, e o indiciado estiver solto, 
+a autoridade poderá requerer ao juiz a devolução dos autos, para 
+ulteriores diligências, que serão realizadas no prazo marcado pelo juiz.
+
+www.g7juridico.com.br
+CPP
+Art. 3º-B (...)
+(...)
+§2º Se o investigado estiver preso, o juiz das garantias poderá, 
+mediante representação da autoridade policial e ouvido o Ministério 
+Público, prorrogar, uma única vez, a duração do inquérito por até 15 
+(quinze) dias, após o que, se ainda assim a investigação não for 
+concluída, a prisão será imediatamente relaxada.
+
+www.g7juridico.com.br
+STF (ADI’s 6.298/DF, 6.299/DF, 6.300/DF, 6.305/DF, Rel. Min. Luiz 
+Fux, j. 24.08.2023): IV. por unanimidade, atribuir interpretação 
+conforme aos incisos IV, VIII e IX do art. 3º-B do CPP, para que 
+todos os atos praticados pelo Ministério Público, como condutor 
+de investigação penal, se submetam ao controle judicial (HC 
+89.837/DF) e fixar o prazo de até noventa dias, contados da 
+publicação da ata do julgamento, para os representantes do 
+Parquet encaminharem, sob pena de nulidade, todos os PIC e 
+outros procedimentos de investigação criminal, mesmo que 
+tenham 
+outra 
+denominação, 
+ao 
+respectivo 
+juiz 
+natural, 
+independentemente de o juiz das garantias já ter sido 
+implementado na respectiva jurisdição; 
+
+www.g7juridico.com.br
+STF (ADI’s 6.298/DF, 6.299/DF, 6.300/DF, 6.305/DF, Rel. Min. Luiz 
+Fux, j. 24.08.2023): IX. por unanimidade, atribuir interpretação 
+conforme ao §2º do art. 3º-B do CPP, para assentar que: a. o juiz 
+pode 
+decidir 
+de 
+forma 
+fundamentada, 
+reconhecendo 
+a 
+necessidade de novas prorrogações do inquérito, diante de 
+elementos concretos e da complexidade da investigação; b. a 
+inobservância do prazo previsto em lei não implica a revogação 
+automática da prisão preventiva, devendo o juízo competente ser 
+instado a avaliar os motivos que a ensejaram, nos termos da ADI 
+6.581/DF; 
+
+www.g7juridico.com.br
+3.6. Abrangência da competência do Juiz das 
+garantias.
+
+www.g7juridico.com.br
+CPP
+Art. 3º-C. A competência do juiz das garantias abrange 
+todas as infrações penais, exceto as de menor potencial 
+ofensivo, e cessa com o recebimento da denúncia ou 
+queixa na forma do art. 399 deste Código.
+(...)
+
+www.g7juridico.com.br
+STF (ADI’s 6.298/DF, 6.299/DF, 6.300/DF, 6.305/DF, Rel. 
+Min. Luiz Fux, j. 24.08.2023): X. por unanimidade, atribuir 
+interpretação conforme à primeira parte do caput do art. 
+3ºC do CPP, para esclarecer que as normas relativas ao 
+juiz das garantias não se aplicam às seguintes situações: 
+(a) processos de competência originária dos tribunais, os 
+quais são regidos pela Lei 8.038/90; (b) processos de 
+competência do Tribunal do Júri; (c) casos de violência 
+doméstica e familiar; e (d) infrações penais de menor 
+potencial ofensivo. 
+
+www.g7juridico.com.br
+Resolução n. 562, de 3 de junho de 2024,
+do Conselho Nacional de Justiça
+Art. 3º Sem prejuízo da realização das audiências de custódia, as 
+normas relativas ao juiz das garantias não se aplicam aos:
+I – processos de competência originária dos tribunais, regidos pela 
+Lei n. 8.038-90;
+II – processos de competência do Tribunal do Júri;
+III – casos de violência doméstica e familiar, regidos pelas Leis n. 
+11.340/06 e 14.344/22;
+IV – processos da competência dos juizados especiais criminais; e
+V – processos das varas criminais colegiadas, regidos pelo art. 1º-A 
+da Lei n. 12.694/12.
+
+www.g7juridico.com.br
+3.6.1. Não abrangência das infrações de menor 
+potencial ofensivo. 
+
+www.g7juridico.com.br
+3.6.2. (In) existência de juiz das garantias nos 
+Tribunais. 
+
+www.g7juridico.com.br
+3.6.3. (In) existência de juiz das garantias no 
+Tribunal do Júri. 
+
+www.g7juridico.com.br
+3.6.4. (In) existência de juiz das garantias no 
+contexto da violência doméstica e familiar.
+
+www.g7juridico.com.br
+3.6.5. (In) existência de juiz das garantias na 
+Justiça Militar. 
+
+www.g7juridico.com.br
+CPPM
+Art. 3º. Os casos omissos neste Código serão 
+supridos:
+a) pela legislação de processo penal comum, 
+quando aplicável ao caso concreto e sem prejuízo 
+da índole do processo penal militar; 
+(...)
+
+www.g7juridico.com.br
+3.6.6. (In) existência de juiz das garantias na 
+Justiça Eleitoral. 
+
+www.g7juridico.com.br
+Constituição Federal
+Art. 121. Lei Complementar disporá sobre a 
+organização e competência dos Tribunais, dos 
+juízes de direito e das juntas eleitorais.
+
+www.g7juridico.com.br
+3.6.7. (In) existência do Ministério Público das 
+Garantias. 
+
+www.g7juridico.com.br
+MP/GO 2024 (FGV) - Mário, advogado criminalista, passou a estudar, nas nuances, as 
+inovações trazidas à baila pela Lei nº 13.964/2019, em especial a implementação do 
+instituto do juiz das garantias, em razão do potencial impacto no exercício de suas 
+funções. Registre-se que o escritório de Mário atua em quatro diferentes áreas, quais 
+sejam: i. processos de competência do Tribunal do Júri; ii. casos de violência doméstica 
+e familiar; iii. crimes previstos na Lei nº 11.343/2006 (Lei de Drogas); e iv. processos de 
+competência originária dos Tribunais. Nesse cenário, considerando o entendimento do 
+Supremo Tribunal Federal, é correto afirmar que Mário deverá observar as normas 
+relativas ao juiz das garantias na(s) seguinte(s) área(s) de atuação do seu escritório de 
+advocacia:
+(A) processos de competência do Tribunal do Júri; casos de violência doméstica e 
+familiar; e processos de competência originária dos Tribunais.
+(B) casos de violência doméstica e familiar; crimes previstos na Lei nº 11.343/2006 (Lei de 
+Drogas); e processos de competência originária dos Tribunais.
+(C) crimes previstos na Lei nº 11.343/2006 (Lei de Drogas); e processos de competência 
+originária dos Tribunais.
+(D) processos de competência do Tribunal do Júri; e casos de violência doméstica e 
+familiar.
+(E) crimes previstos na Lei nº 11.343/2006 (Lei de Drogas).
+
+www.g7juridico.com.br
+GABARITO: E
+
+www.g7juridico.com.br
+3.7. Cessação da competência do juiz das 
+garantias com o recebimento da peça acusatória. 
+
+www.g7juridico.com.br
+CPP
+Art. 3º-C. A competência do juiz das garantias abrange 
+todas as infrações penais, exceto as de menor potencial 
+ofensivo, e cessa com o recebimento da denúncia ou 
+queixa na forma do art. 399 deste Código.
+(...)
+
+www.g7juridico.com.br
+CPP
+Art. 399. Recebida a denúncia ou queixa, o juiz designará 
+dia e hora para a audiência, ordenando a intimação do 
+acusado, de seu defensor, do Ministério Público e, se for 
+o caso, do querelante e do assistente. 
+
+www.g7juridico.com.br
+CPP
+Art. 396. Nos procedimentos ordinário e sumário, 
+oferecida a denúncia ou queixa, o juiz, se não a rejeitar 
+liminarmente, recebe-la-á e ordenará a citação do 
+acusado para responder à acusação, por escrito, no 
+prazo de 10 (dez) dias.
+Parágrafo único. No caso de citação por edital, o prazo 
+para 
+a 
+defesa 
+começará 
+a 
+fluir 
+a 
+partir 
+do 
+comparecimento pessoal do acusado ou do defensor 
+constituído. 
+
+www.g7juridico.com.br
+STF (ADI’s 6.298/DF, 6.299/DF, 6.300/DF, 6.305/DF, Rel. 
+Min. Luiz Fux, j. 24.08.2023): XI. por maioria, declarar a 
+inconstitucionalidade da expressão “recebimento da 
+denúncia ou queixa na forma do art. 399 deste Código” 
+contida na segunda parte do caput do art. 3º-C do CPP, e 
+atribuir interpretação conforme para assentar que a 
+competência do juiz das garantias cessa com o 
+oferecimento da denúncia; 
+
+www.g7juridico.com.br
+3.8. 
+Oferecimento 
+da 
+peça 
+acusatória 
+e 
+apreciação das questões pendentes pelo juiz da 
+instrução e julgamento. 
+
+www.g7juridico.com.br
+CPP
+Art. 3º-C. A competência do juiz das garantias abrange todas as 
+infrações penais, exceto as de menor potencial ofensivo, e cessa 
+com o recebimento da denúncia ou queixa na forma do art. 399 
+deste Código.
+§ 1º Recebida a denúncia ou queixa, as questões pendentes serão 
+decididas pelo juiz da instrução e julgamento.
+§ 2º As decisões proferidas pelo juiz das garantias não vinculam o 
+juiz da instrução e julgamento, que, após o recebimento da denúncia 
+ou queixa, deverá reexaminar a necessidade das medidas cautelares 
+em curso, no prazo máximo de 10 (dez) dias.
+
+www.g7juridico.com.br
+STF (ADI’s 6.298/DF, 6.299/DF, 6.300/DF, 6.305/DF, Rel. 
+Min. Luiz Fux, j. 24.08.2023): XII. por maioria, declarar a 
+inconstitucionalidade do termo “Recebida” contido no 
+§1º do art. 3º-C do CPP, e atribuir interpretação conforme 
+ao dispositivo para assentar que, oferecida a denúncia 
+ou queixa, as questões pendentes serão decididas pelo 
+juiz da instrução e julgamento; 
+
+www.g7juridico.com.br
+3.9. Desvinculação do juiz da instrução e 
+julgamento em relação às decisões proferidas 
+pelo juiz das garantias e (des) necessidade de 
+reexame das cautelares em curso. 
+
+www.g7juridico.com.br
+CPP
+Art. 3º-C. A competência do juiz das garantias abrange todas as 
+infrações penais, exceto as de menor potencial ofensivo, e cessa 
+com o recebimento da denúncia ou queixa na forma do art. 399 
+deste Código.
+§ 1º Recebida a denúncia ou queixa, as questões pendentes serão 
+decididas pelo juiz da instrução e julgamento.
+§ 2º As decisões proferidas pelo juiz das garantias não vinculam o 
+juiz da instrução e julgamento, que, após o recebimento da denúncia 
+ou queixa, deverá reexaminar a necessidade das medidas cautelares 
+em curso, no prazo máximo de 10 (dez) dias.
+
+www.g7juridico.com.br
+STF (ADI’s 6.298/DF, 6.299/DF, 6.300/DF, 6.305/DF, Rel. 
+Min. Luiz Fux, j. 24.08.2023): XIII. por maioria, declarar a 
+inconstitucionalidade do termo “recebimento” contido no 
+§2º do art. 3º-C do CPP, e atribuir interpretação conforme 
+ao dispositivo para assentar que, após o oferecimento da 
+denúncia ou queixa, o juiz da instrução e julgamento 
+deverá reexaminar a necessidade das medidas cautelares 
+em curso, no prazo máximo de dez dias; 
+
+www.g7juridico.com.br
+3.10. Não apensamento dos autos que compõem 
+as matérias de competência do juiz das garantias 
+aos autos do processo enviados ao juiz da 
+instrução e julgamento. 
+
+www.g7juridico.com.br
+CPP
+Art. 3º-C. A competência do juiz das garantias abrange todas as 
+infrações penais, exceto as de menor potencial ofensivo, e cessa 
+com o recebimento da denúncia ou queixa na forma do art. 399 
+deste Código.
+§ 1º Recebida a denúncia ou queixa, as questões pendentes serão 
+decididas pelo juiz da instrução e julgamento.
+§ 2º As decisões proferidas pelo juiz das garantias não vinculam o 
+juiz da instrução e julgamento, que, após o recebimento da denúncia 
+ou queixa, deverá reexaminar a necessidade das medidas cautelares 
+em curso, no prazo máximo de 10 (dez) dias.
+
+www.g7juridico.com.br
+§ 3º Os autos que compõem as matérias de competência do juiz 
+das garantias ficarão acautelados na secretaria desse juízo, à 
+disposição do Ministério Público e da defesa, e não serão 
+apensados aos autos do processo enviados ao juiz da instrução e 
+julgamento, ressalvados os documentos relativos às provas 
+irrepetíveis, medidas de obtenção de provas ou de antecipação de 
+provas, que deverão ser remetidos para apensamento em apartado.
+§ 4º Fica assegurado às partes o amplo acesso aos autos 
+acautelados na secretaria do juízo das garantias.
+
+www.g7juridico.com.br
+3.10.1. (Des) necessidade de exclusão física dos 
+autos da investigação preliminar dos autos do 
+futuro processo judicial. 
+
+www.g7juridico.com.br
+CPP
+Art. 12.
+O inquérito policial acompanhará a denúncia ou queixa, 
+sempre que servir de base a uma ou outra.
+(...)
+Art. 155. O juiz formará sua convicção pela livre apreciação da 
+prova 
+produzida 
+em 
+contraditório 
+judicial, 
+não 
+podendo 
+fundamentar 
+sua 
+decisão 
+exclusivamente 
+nos 
+elementos 
+informativos colhidos na investigação, ressalvadas as provas 
+cautelares, não repetíveis e antecipadas. (Redação dada pela Lei n. 
+11.690/08).
+Parágrafo único. Somente quanto ao estado das pessoas serão 
+observadas as restrições estabelecidas na lei civil.
+
+www.g7juridico.com.br
+STF (ADI’s 6.298/DF, 6.299/DF, 6.300/DF, 6.305/DF, Rel. 
+Min. Luiz Fux, j. 24.08.2023): XIV. por unanimidade, 
+declarar a inconstitucionalidade, com redução de texto, 
+dos §§3º e 4º do art. 3º-C do CPP, e atribuir interpretação 
+conforme para entender que os autos que compõem as 
+matérias de competência do juiz das garantias serão 
+remetidos ao juiz da instrução e julgamento; 
+
+www.g7juridico.com.br
+3.11. Impedimento para a atuação do juiz das 
+garantias na fase de instrução e julgamento.
+
+www.g7juridico.com.br
+CPP
+Art. 3º-D. O juiz que, na fase de investigação, praticar 
+qualquer ato incluído nas competências dos arts. 4º e 5º 
+deste Código ficará impedido de funcionar no processo.
+(...)
+
+www.g7juridico.com.br
+STF (ADI’s 6.298/DF, 6.299/DF, 6.300/DF, 6.305/DF, Rel. 
+Min. Luiz Fux, j. 24.08.2023): XV. por unanimidade, 
+declarar a inconstitucionalidade do caput do art. 3º-D do 
+CPP; 
+
+www.g7juridico.com.br
+3.11.1. (In) subsistência da prevenção como critério 
+residual de fixação de competência diante da criação do 
+juiz das garantias. 
+
+www.g7juridico.com.br
+CPP
+Art. 83. Verificar-se-á a competência por prevenção toda 
+vez que, concorrendo dois ou mais juízes igualmente 
+competentes ou com jurisdição cumulativa, um deles 
+tiver antecedido aos outros na prática de algum ato do 
+processo ou de medida a este relativa, ainda que anterior 
+ao oferecimento da denúncia ou da queixa (arts. 70, §3º, 
+71, 72, §2º, e 78, II, c). 
+
+www.g7juridico.com.br
+3.12. Criação de um sistema de rodízio de magistrados 
+nas comarcas de vara única de modo a atender à 
+sistemática do juiz das garantias. 
+
+www.g7juridico.com.br
+CPP
+Art. 3º-D. (...)
+Parágrafo único. Nas comarcas em que funcionar apenas 
+um juiz, os tribunais criarão um sistema de rodízio de 
+magistrados, a fim de atender às disposições deste 
+Capítulo.
+
+www.g7juridico.com.br
+STF (ADI’s 6.298/DF, 6.299/DF, 6.300/DF, 6.305/DF, Rel. 
+Min. Luiz Fux, j. 24.08.2023): XVI. por unanimidade, 
+declarar a inconstitucionalidade formal do parágrafo 
+único do art. 3º-D do CPP; 
+
+www.g7juridico.com.br
+Resolução n. 562, de 3 de junho de 2024,
+do Conselho Nacional de Justiça
+Art. 5º No caso de comarca ou subseção judiciária com 
+vara única, o tribunal poderá organizar o instituto do juiz 
+das garantias por meio de:
+I – regionalização, que envolverá duas ou mais comarcas 
+ou subseções judiciárias; e
+II– substituição pré-definida entre comarcas ou subseções 
+contíguas ou próximas com somente uma vara.
+
+www.g7juridico.com.br
+3.13. Investidura do juiz das garantias conforme as 
+normas de Organização Judiciária da União, dos Estados 
+e do Distrito Federal.
+
+www.g7juridico.com.br
+CPP
+Art. 3º-E. O juiz das garantias será designado conforme 
+as normas de organização judiciária da União, dos 
+Estados e do Distrito Federal, observando critérios 
+objetivos a serem periodicamente divulgados pelo 
+respectivo tribunal.
+
+www.g7juridico.com.br
+STF (ADI’s 6.298/DF, 6.299/DF, 6.300/DF, 6.305/DF, Rel. 
+Min. Luiz Fux, j. 24.08.2023): XVII. por unanimidade, 
+atribuir interpretação conforme ao art. 3º-E do CPP, para 
+assentar que o juiz das garantias será investido, e não 
+designado, 
+conforme 
+as 
+normas 
+de 
+organização 
+judiciária da União, dos estados e do Distrito Federal, 
+observando critérios objetivos a serem periodicamente 
+divulgados pelo respectivo tribunal; 
+
+www.g7juridico.com.br
+3.14. Da vedação à exploração da imagem de pessoa 
+submetida à prisão como instrumento de se concretizar o 
+respeito à integridade moral do preso. 
+
+www.g7juridico.com.br
+CPP
+Art. 3º-F. O juiz das garantias deverá assegurar o cumprimento das 
+regras para o tratamento dos presos, impedindo o acordo ou ajuste 
+de qualquer autoridade com órgãos da imprensa para explorar a 
+imagem 
+da 
+pessoa 
+submetida 
+à 
+prisão, 
+sob 
+pena 
+de 
+responsabilidade civil, administrativa e penal.
+Parágrafo único. Por meio de regulamento, as autoridades deverão 
+disciplinar, em 180 (cento e oitenta) dias, o modo pelo qual as 
+informações sobre a realização da prisão e a identidade do preso 
+serão, de modo padronizado e respeitada a programação normativa 
+aludida no caput deste artigo, transmitidas à imprensa, assegurados 
+a efetividade da persecução penal, o direito à informação e a 
+dignidade da pessoa submetida à prisão.
+
+www.g7juridico.com.br
+Lei n. 13.869/19
+Art. 13. Constranger o preso ou o detento, mediante 
+violência, grave ameaça ou redução de sua capacidade 
+de resistência, a: 
+I – exibir-se ou ter seu corpo ou parte dele exibido à 
+curiosidade pública;
+ II 
+– 
+submeter-se 
+à 
+situação 
+vexatória 
+ou 
+a 
+constrangimento não autorizado em lei;
+III – produzir prova contra si mesmo ou contra terceiro;
+Pena – detenção, de 1 (um) a 4 (quatro) anos e multa, 
+sem prejuízo da pena cominada à violência.  
+
+www.g7juridico.com.br
+- Daí, aliás, o surgimento da expressão Perp walk - em 
+inglês, desfile do acusado -, termo que se refere à prática 
+policial de expor, intencionalmente, o acusado preso de 
+forma sensacionalista em local público, de modo que a 
+mídia possa observar, gravar e divulgar o evento. O 
+suspeito geralmente é algemado ou imobilizado de 
+alguma forma, e, muitas vezes, traja uniforme de 
+presidiário. Fazendo uso dessa expressão: STF, Rcl 
+29.303 
+AgR-Extn-RJ, 
+Rel. 
+Min. 
+Edson 
+Fachin, 
+j. 
+14.12.2020.
+
+www.g7juridico.com.br
+3.14.1. (In) constitucionalidade do art. 3º-F, caput, e 
+parágrafo único, do CPP; 
+
+www.g7juridico.com.br
+STF (ADI’s 6.298/DF, 6.299/DF, 6.300/DF, 6.305/DF, Rel. 
+Min. Luiz Fux, j. 24.08.2023): XVIII. Por unanimidade, 
+declarar a constitucionalidade do caput do art. 3º-F do 
+CPP; XIX. Por unanimidade, atribuir interpretação 
+conforme ao parágrafo único do art. 3º-F do CPP, para 
+assentar que a divulgação de informações sobre a 
+realização da prisão e a identidade do preso pelas 
+autoridades policiais, Ministério Público e magistratura 
+deve assegurar a efetividade da persecução penal, o 
+direito à informação e a dignidade da pessoa submetida à 
+prisão”. 

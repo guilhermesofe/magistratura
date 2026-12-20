@@ -1,0 +1,999 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+INTENSIVO II 
+RENATO BRASILEIRO 
+DIREITO PROCESSUAL PENAL 
+AULA 1 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário 
+1. CITAÇÃO 
+1.1. Finalidade da citação 
+1.2. Efeitos da citação válida. 
+1.3. Espécies de citação. 
+1.4. (Im) possibilidade de utilização da citação eletrônica no processo penal. 
+2. Citação pessoal. 
+2.1. Citação por mandado. 
+2.2. Requisitos intrínsecos do mandado. 
+2.3. Requisitos extrínsecos do mandado: são as formalidades que devem ser observadas pelo oficial de justiça. 
+2.4. Restrições à citação. 
+2.5. Citação por carta precatória. 
+2.6. Citação do militar. 
+2.7. Citação de funcionário público. 
+2.8. Citação de acusado preso. 
+2.9. Citação de acusado no estrangeiro. 
+2.10. Citação em legações estrangeiras (Embaixadas/Consulados). 
+2.11. Citação mediante carta de ordem. 
+3. CITAÇÃO POR EDITAL. 
+3.1. Requisitos do edital de citação. 
+3.2. Hipóteses que Autorizam a Citação por Edital. 
+3.3. Aplicação do art. 366 do CPP ao acusado citado por edital. 
+3.3.1. Lei n. 9.271/96 e o direito intertemporal. 
+3.3.2. Pressupostos para aplicação do art. 366 do CPP.  
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+3.3.3. Consequências da Aplicação do art. 366 do CPP 
+3.3.4. Limitação Temporal do Prazo de Suspensão da Prescrição. 
+3.3.5. Produção Antecipada de Provas Urgentes. 
+3.3.6. Decretação da Prisão Preventiva. 
+3.3.7. Aplicação do art. 366 do CPP da Lei de Lavagem de Capitais. 
+3.3.8. Aplicação do art. 366 do CPP na Justiça Militar. 
+3.3.9. (Des) necessidade de decisão judicial determinando a suspensão do processo e da prescrição nos casos do art. 366 do CPP 
+4. CITAÇÃO POR HORA CERTA (CPP, art. 362) 
+4.1. Requisitos para Citação por Hora Certa 
+4.2. Citação por Hora Certa: (in) compatibilidade com a CF/88 e com a CADH. 
+5. Intimação, notificação e contagem de prazos. 
+ 
+Bloco 01:  
+COMUNICAÇÃO DOS ATOS PROCESSUAIS 
+Existem três tipos de atos de comunicação: citação, intimação e notificação. 
+ 
+A citação é o ato que da ciência ao acusado da instauração de um processo. 
+A intimação e a notificação seguem o mesmo regramento da citação, com a diferença de que a primeira diz 
+respeito a ato pretérito e a segunda a ato futuro. 
+  
+Exemplo: as partes são intimadas quanto a sentenças e notificadas quanto à data designada para a audiência. 
+ 
+1. Citação. 
+Conceito: é o ato de comunicação processual por meio do qual o acusado toma ciência do recebimento de 
+uma denúncia ou queixa em face de sua pessoa, ao mesmo tempo em que é chamado para se defender. 
+ 
+Ao tomar ciência da denúncia, o acusado tem o contraditório assegurado; ao ser chamado para se defender 
+ele pode exercer o princípio da ampla defesa por meio da autodefesa e da defesa técnica.  
+ 
+Constituição Federal 
+Art. 5. (...) 
+LV - aos litigantes, em processo judicial ou administrativo, e aos acusados em geral são assegurados o 
+contraditório e a ampla defesa, com os meios e recursos a ela inerentes. 
+ 
+Convenção Americana sobre Direitos Humanos (Dec. 678/92) 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+Art. 8. (...) 
+§2º (...) 
+b: comunicação prévia e pormenorizada ao acusado da acusação formulada” 
+ 
+- Consequências decorrentes da ausência (ou de eventual vício) da citação: nulidade absoluta por violar o 
+contraditório e a ampla defesa. 
+ 
+Circundução = citação contaminada por nulidade. 
+ 
+Obs.: a nulidade absoluta pode ser convalidada pelo comparecimento do acusado - art. 570 do CPP (princípio 
+da instrumentalidade das formas). 
+ 
+CPP 
+Art. 564. A nulidade ocorrerá nos seguintes casos: 
+(...) 
+III – por falta das fórmulas ou dos termos seguintes: 
+(...) 
+e) a citação do réu para ver-se processar, o seu interrogatório, quando presente, e os prazos concedidos à 
+acusação e à defesa; 
+ 
+CPP 
+Art. 570. A falta ou a nulidade da citação, da intimação ou notificação estará sanada, desde que o interessado 
+compareça, antes de o ato consumar-se, embora declare que o faz para o único fim de argui-la. O juiz ordenará, 
+todavia, a suspensão ou o adiamento do ato, quando reconhecer que a irregularidade poderá prejudicar 
+direito da parte. 
+ 
+1.1. Finalidade da citação: 
+- Antes da reforma processual de 2008: comparecimento em juízo para o interrogatório; 
+ 
+- Depois da reforma processual de 2008: apresentação da resposta à acusação - art. 396-A do CPP; 
+ 
+CPP 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+Art. 396. Nos procedimentos ordinário e sumário, oferecida a denúncia ou queixa, o juiz, se não a rejeitar 
+liminarmente, recebê-la-á e ordenará a citação do acusado para responder à acusação, por escrito, no prazo 
+de 10 (dez) dias. 
+ 
+- Atenção para alguns procedimentos especiais em que ainda há “previsão legal” do interrogatório como 
+primeiro ato da instrução processual e a controvérsia jurisprudencial acerca do assunto: 
+STF (Pleno): “(...) O art. 400 do Código de Processo Penal, com a redação dada pela Lei 11.719/2008, fixou o 
+interrogatório do réu como ato derradeiro da instrução penal. Sendo tal prática benéfica à defesa, deve 
+prevalecer nas ações penais originárias perante o Supremo Tribunal Federal, em detrimento do previsto no 
+art. 7º da Lei 8.038/90 nesse aspecto. Exceção apenas quanto às ações nas quais o interrogatório já se ultimou. 
+Interpretação sistemática e teleológica do direito. Agravo regimental a que se nega provimento”. (STF, Pleno, 
+AP 528 AgR/DF, Rel. Min. Ricardo Lewandowski, j. 24/03/2011, Dje 109 07/06/2011). 
+ 
+STF (Pleno): “(...) A exigência de realização do interrogatório ao final da instrução criminal, conforme o art. 
+400 do CPP, é aplicável no âmbito de processo penal militar. (...) O Tribunal entendeu ser mais condizente com 
+o contraditório e a ampla defesa a aplicabilidade da nova redação do art. 400 do CPP ao processo penal militar. 
+(...) Entretanto, o Plenário ponderou ser mais recomendável frisar que a aplicação do art. 400 do CPP no 
+âmbito da justiça castrense não incide para os casos em que já houvera interrogatório. Assim, para evitar 
+possível quadro de instabilidade e revisão de casos julgados conforme regra estabelecida de acordo com o 
+princípio da especialidade, a tese ora fixada deveria ser observada a partir da data de publicação da ata do 
+julgamento. Rel. Min. Dias Toffoli, 3.3.2016. (HC-127.900) 
+ 
+1.2. Efeitos da citação válida. 
+Atenção para as diferenças entre o processo civil e o processo penal: 
+- Efeitos da citação no processo civil: 
+ 
+Novo CPC 
+Art. 240.  A citação válida, ainda quando ordenada por juízo incompetente, induz litispendência, torna litigiosa 
+a coisa e constitui em mora o devedor, ressalvado o disposto nos arts. 397 e 398 do Código Civil.  
+Art. 59.  O registro ou a distribuição da petição inicial torna prevento o juízo. 
+ 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+- Efeito da citação válida no processo penal: estabelecer a angularidade da relação processual, fazendo surgir 
+a instância. 
+ 
+CPP 
+Art. 363. O processo terá completada a sua formação quando realizada a citação do acusado. 
+ 
+- Litispendência no processo penal: ocorre quando houver o recebimento de nova denúncia versando sobre a 
+mesma imputação contra o mesmo acusado constante de outro processo. 
+ 
+- Prevenção do juízo no processo penal: ocorre diante da prática de ato decisória, ainda que anterior ao início 
+do processo (fase investigatória). 
+ 
+- Interrupção da prescrição no processo penal: com o recebimento da peça acusatória - art. 117, I, do CP. Caso 
+a decisão seja proferida por juízo incompetente ela pode ter sua nulidade declarada e, por consequÇencia, 
+não terá ocorrido a interrupção da prescrição. 
+ 
+Bloco 02: 
+1.3. Espécies de citação. 
+a) Real (ou pessoal): é aquela feita na pessoa do acusado - pode ser realizada por mandado, carta precatória, 
+carta de ordem, carta rogatória. Ela é a regra. 
+ 
+b) Ficta ou presumida: pode ser realizada por edital ou por hora certa - trata-se de ficção jurídica; se presume 
+que a pessoa tomou ciência da citação. 
+ 
+A citação por edital ou por hora certa são utilizadas de forma excepcional. 
+ 
+1.4. (Im) possibilidade de utilização da citação eletrônica no processo penal. 
+Não é possível a citação por meio eletrônico. 
+ 
+É possível a utilização de meios eletrônicos no processo penal.O que não se admite é a citação por meios 
+eletrônicos. 
+ 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+Lei n. 11.419/06 
+Art. 1º. O uso de meio eletrônico na tramitação de processos judiciais, comunicação de atos e transmissão de 
+peças processuais será admitido nos termos desta Lei. 
+ 
+Lei n. 11.419/06 
+Art. 6º. Observadas as formas e as cautelas do art. 5º desta Lei, as citações, inclusive da Fazenda Pública, 
+excetuadas as dos Direitos Processuais Criminal e Infracional, poderão ser feitas por meio eletrônico, desde 
+que a íntegra dos autos seja acessível ao citando. 
+ 
+Entretanto, existem julgados do STJ admitindo a citação do acusado por Whatsapp: 
+STJ: “É possível a utilização de Whatsapp para citação de acusado, desde que sejam adotadas medidas 
+suficientes para atestar a autenticidade do número telefônico, bem como a identidade do indivíduo 
+destinatário do ato processual”. (STJ, 5ª Turma, HC 641.877/DF, Rel. Min. Ribeiro Dantas, j. 09.03.2021). 
+ 
+“(...) A tecnologia em questão permite a troca de arquivos de texto e de imagens, o que possibilita ao oficial 
+de justiça, com quase igual precisão da verificação pessoal, aferir a autenticidade da conversa. É possível 
+imaginar-se, por exemplo, a exigência pelo agente público do envio de foto do documento de identificação do 
+acusado, de um termo de ciência do ato citatório assinado de próprio punho, quando o oficial possuir algum 
+documento do citando para poder comparar as assinaturas, ou qualquer outra medida que torne inconteste 
+tratar-se de conversa travada com o verdadeiro denunciado. De outro lado, a mera confirmação escrita da 
+identidade pelo citando não nos parece suficiente. Necessário distinguir, porém, essa situação daquela em 
+que, além da escrita pelo citando, há no aplicativo foto individual dele. Nesse caso, ante a mitigação dos riscos, 
+diante da concorrência de três elementos indutivos da autenticidade do destinatário, número de telefone, 
+confirmação escrita e foto individual, entende-se possível presumir-se que a citação se deu de maneira válida, 
+ressalvado o direito do citando de, posteriormente, comprovar eventual nulidade, seja com registro de 
+ocorrência de furto, roubo ou perda do celular na época da citação, com contrato de permuta, com 
+testemunhas ou qualquer outro meio válido que autorize concluir de forma assertiva não ter havido citação 
+válida. (...)”. 
+ 
+2. Citação pessoal. 
+- Citação imprópria: recai sobre pessoa portadora de doença mental. 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+Exemplo: inimputável - art. 26 do CP; pessoa entubada na UTI - a doutrina entende que nesses casos o art. 
+245 do CPC deve ser aplicado, sendo instaurado um incidente de sanidade mental com a nomeação de um 
+curador especial para receber a citação.  
+ 
+Novo CPC 
+Art. 245.  Não se fará citação quando se verificar que o citando é mentalmente incapaz ou está impossibilitado 
+de recebê-la. 
+§ 1o O oficial de justiça descreverá e certificará minuciosamente a ocorrência. 
+§ 2o Para examinar o citando, o juiz nomeará médico, que apresentará laudo no prazo de 5 (cinco) dias. 
+§ 3o Dispensa-se a nomeação de que trata o § 2o se pessoa da família apresentar declaração do médico do 
+citando que ateste a incapacidade deste. 
+§ 4o Reconhecida a impossibilidade, o juiz nomeará curador ao citando, observando, quanto à sua escolha, a 
+preferência estabelecida em lei e restringindo a nomeação à causa. 
+§ 5o A citação será feita na pessoa do curador, a quem incumbirá a defesa dos interesses do citando. 
+ 
+2.1. Citação por mandado. 
+A citação por mandado é a regra quando o acusado reside na mesma comarca. 
+ 
+CPP 
+Art. 351.  A citação inicial far-se-á por mandado, quando o réu estiver no território sujeito à jurisdição do juiz 
+que a houver ordenado. 
+ 
+2.2. Requisitos intrínsecos do mandado. 
+CPP 
+Art. 352.  O mandado de citação indicará:  
+I - o nome do juiz;  
+II - o nome do querelante nas ações iniciadas por queixa;  
+III - o nome do réu, ou, se for desconhecido, os seus sinais característicos;  
+IV - a residência do réu, se for conhecida;  
+V - o fim para que é feita a citação; (apresentação da resposta à acusação) 
+VI - o juízo e o lugar, o dia e a hora em que o réu deverá comparecer; (o réu atualmente é citado para 
+apresentar resposta à acusação - houve revogação tácita do inciso) 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+VII - a subscrição do escrivão e a rubrica do juiz. 
+ 
+2.3. Requisitos extrínsecos do mandado: são as formalidades que devem ser observadas pelo oficial de justiça. 
+CPP 
+Art. 357. São requisitos da citação por mandado: 
+I - leitura do mandado ao citando pelo oficial e entrega da contrafé (cópia da denúncia), na qual se 
+mencionarão dia e hora da citação; 
+II - declaração do oficial, na certidão, da entrega da contrafé, e sua aceitação ou recusa. 
+ 
+2.4. Restrições à citação. 
+- Atenção para as diferenças entre o processo civil e o processo penal: 
+Novo CPC 
+Art. 244. Não se fará a citação, salvo para evitar o perecimento do direito: 
+I - de quem estiver participando de ato de culto religioso; 
+II - de cônjuge, de companheiro ou de qualquer parente do morto, consanguíneo ou afim, em linha reta ou na 
+linha colateral em segundo grau, no dia do falecimento e nos 7 (sete) dias seguintes; 
+III - de noivos, nos 3 (três) primeiros dias seguintes ao casamento; 
+IV - de doente, enquanto grave o seu estado. 
+ 
+As restrições previstas no CPC não são aplicáveis no processo penal. A única restrição prevista no CPP quanto 
+a citação se refere à inviolabilidade domiciliar. 
+ 
+Bloco 03: 
+2.5. Citação por carta precatória. 
+A carta precatória é expedida quando o acusado é residente em comarca diversa, desde que em local certo e 
+sabido. 
+ 
+CPP 
+Art. 353.  Quando o réu estiver fora do território da jurisdição do juiz processante, será citado mediante 
+precatória. 
+ 
+- Requisitos da precatória: 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+CPP 
+Art. 354.  A precatória indicará: 
+I - o juiz deprecado e o juiz deprecante; 
+II - a sede da jurisdição de um e de outro; 
+Ill - o fim para que é feita a citação, com todas as especificações; 
+IV - o juízo do lugar, o dia e a hora em que o réu deverá comparecer. 
+ 
+- Carta precatória itinerante: 
+CPP 
+Art. 355. (...) 
+§1º. Verificado que o réu se encontra em território sujeito à jurisdição de outro juiz, a este remeterá o juiz 
+deprecado os autos para efetivação da diligência, desde que haja tempo para fazer-se a citação. 
+ 
+- Atenção para o disposto no art. 355, §2, do CPP: esse dispositivo está desatualizado. O art. 362 do CPP 
+tratava da citação por edital do acusado que se ocultava para não ser citado. Ocorre que essa citação deixou 
+de existir - se o réu se ocultar, ele é citado por hora certa, de forma que a carta precatória não precisa mais 
+ser devolvida ao juízo deprecado. 
+ 
+CPP 
+Art. 355. (...) 
+(...) 
+§2º. Certificado pelo oficial de justiça que o réu se oculta para não ser citado, a precatória será imediatamente 
+devolvida, para o fim previsto no art. 362. 
+ 
+2.6. Citação do militar. 
+O militar possui direito a citação pessoal. 
+Ele não deve ser citado na frente da tropa (por questões de hierarquia e disciplina) e, existindo necessidade 
+de comparecimento a determinado local, soluções devem ser adotadas para que não existam prejuízos às 
+funções. 
+ 
+CPP. Art. 358.  A citação do militar far-se-á por intermédio do chefe do respectivo serviço. 
+ 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+CPPM. Art. 280. A citação a militar em situação de atividade ou a assemelhado far-se-á mediante requisição à 
+autoridade sob cujo comando ou chefia estiver, a fim de que o citando se apresente para ouvir a leitura do 
+mandado e receber a contrafé. 
+ 
+2.7. Citação de funcionário público. 
+O funcionário público possui direito à citação pessoal, devendo ser observada a necessidade de continuidade 
+do serviço público caso exista a necessidade de comparecimento em determinado ato (exemplo: AIJ). 
+ 
+CPP 
+Art. 359. O dia designado para funcionário público comparecer em juízo, como acusado, será notificado assim 
+a ele como ao chefe de sua repartição. 
+ 
+2.8. Citação de acusado preso. 
+Antes da Lei 10.792/03 - não era citado pessoalmente. Bastava que fosse requisitado seu comparecimento. 
+ 
+- Redação antiga do art. 360 do CPP: “Se o réu estiver preso, será requisitada a sua apresentação em juízo, no 
+dia e hora designados”. 
+ 
+Após a Lei 10.792/03 - deve ser citado pessoalmente. 
+ 
+- Nova redação do art. 360 do CPP: Se o réu estiver preso, será pessoalmente citado. (Redação dada pela Lei 
+n. 10.792/03). 
+ 
+Se a prisão ocorrer em outra unidade federativa - exemplo: o processo criminal tramita em Curitiba e o 
+acusado está preso no Ceará - nesse caso, a doutrina entende que a citação deve ser pessoal, mas a 
+jurisprudência admite a citação por edital. 
+ 
+Súmula n. 351 do STF: “É nula a citação por edital de réu preso na mesma unidade da Federação em que o 
+juiz exerce a sua jurisdição”. 
+ 
+STJ: “(...) Esta Corte Superior de Justiça possui entendimento uniforme no sentido de que a Súmula 351 da 
+Suprema Corte, que prevê a nulidade da "citação por edital de réu preso na mesma unidade da Federação em 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+que o juiz exerce a sua jurisdição", só tem incidência nos casos de réu segregado no mesmo Estado no qual o 
+Juiz processante atua, não se estendendo às hipóteses em que o acusado se encontra custodiado em 
+localidade diversa daquela em que tramita o processo no qual se deu a citação por edital. (...)”. (STJ, 5ª Turma, 
+HC 162.339/PE, Rel. Min. Jorge Mussi, j. 27/09/2011, Dje 28/10/2011). 
+ 
+Bloco 04: 
+2.9. Citação de acusado no estrangeiro. 
+É realizada por carta rogatória. O acusado deve estar em lugar certo e sabido, em país que mantenha relações 
+diplomáticas com o Brasil. Nesse caso, a prescrição é suspensa. 
+Art. 368. Estando o acusado no estrangeiro, em lugar sabido, será citado mediante carta rogatória, 
+suspendendo-se o curso do prazo de prescrição até o seu cumprimento. 
+ 
+Atenção para o art. 222-A do CPP: ele não se aplica à citação porque se refere a oitiva de testemunhas - foi 
+introduzido pela Lei 11.900/09. 
+Art. 222-A.  As cartas rogatórias só serão expedidas se demonstrada previamente a sua imprescindibilidade, 
+arcando a parte requerente com os custos de envio. 
+ 
+Atenção para a citação por rogatória nos Juizados: não é cabível - os autos são encaminhados para a justiça 
+comum. 
+ 
+2.10. Citação em legações estrangeiras (Embaixadas/Consulados). 
+CPP. Art. 369. As citações que houverem de ser feitas em legações estrangeiras serão efetuadas mediante 
+carta rogatória. 
+ 
+- 1ª corrente: a prescrição deve ser suspensa; 
+- 2ª corrente: analogia a suspensão da prescrição seria analogia in malam partem. 
+ 
+2.11. Citação mediante carta de ordem. 
+A carta de ordem é expedida por órgão jurisdicional superior. 
+ 
+Lei n. 8.038/90 
+Art. 9º  
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+§1º “O relator poderá delegar a realização do interrogatório ou de outro ato da instrução ao juiz ou membro 
+de tribunal com competência territorial no local de cumprimento da carta de ordem”. 
+ 
+3. CITAÇÃO POR EDITAL. 
+A citação por edital é uma espécie de citação ficta. Logo, deve ser usada excepcionalmente. 
+ 
+3.1. Requisitos do edital de citação. 
+CPP, Art. 365. O edital de citação indicará: 
+I - o nome do juiz que a determinar; 
+II - o nome do réu, ou, se não for conhecido, os seus sinais característicos, bem como sua residência e 
+profissão, se constarem do processo; 
+III - o fim para que é feita a citação; 
+IV - o juízo e o dia, a hora e o lugar em que o réu deverá comparecer;  
+V - o prazo, que será contado do dia da publicação do edital na imprensa, se houver, ou da sua afixação. 
+Parágrafo único.  O edital será afixado à porta do edifício onde funcionar o juízo e será publicado pela 
+imprensa, onde houver, devendo a afixação ser certificada pelo oficial que a tiver feito e a publicação provada 
+por exemplar do jornal ou certidão do escrivão, da qual conste a página do jornal com a data da publicação. 
+ 
+O art. 365, V, do CPP trata do prazo de dilação = prazo em que o edital permanece publicado. 
+Exemplo: edital publicado com prazo de dilação de 15 dias; findo o prazo de 15 dias se inicia o prazo de 10 
+dias para apresentação da resposta à acusação.  
+  
+(Des)necessidade de transcrição da denúncia no edital de citação. 
+ 
+Súmula 366 do STF: “Não é nula a citação por edital que indica o dispositivo da lei penal, embora não 
+transcreva a denúncia ou queixa, ou não resuma os fatos em que se baseia”. 
+ 
+- (Im) possibilidade de citação por edital nos Juizados: não é cabível. 
+ 
+Lei n. 9.099/95 
+Art. 66. A citação será pessoal e far-se-á no próprio Juizado, sempre que possível, ou por mandado. 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+Parágrafo único. Não encontrado o acusado para ser citado, o Juiz encaminhará as peças existentes ao Juízo 
+comum para a adoção do procedimento previsto em lei. 
+ 
+Obs.: A doutrina entende não ser cabível a expedição de carta rogatória nos Juizados. 
+ 
+3.2. Hipóteses que Autorizam a Citação por Edital. 
+a) Acusado em local inacessível: exemplo - país que não possui relação diplomática com o Brasil. 
+ 
+Obs.: comunidades dominadas por milícias não são consideradas como locais inacessíveis - é possível citar a 
+pessoa no local de trabalho por exemplo. 
+ 
+Novo CPC 
+Art. 256.  A citação por edital será feita: 
+(...) 
+II - quando ignorado, incerto ou inacessível o lugar em que se encontrar o citando; 
+§ 1o Considera-se inacessível, para efeito de citação por edital, o país que recusar o cumprimento de carta 
+rogatória. 
+§ 2o No caso de ser inacessível o lugar em que se encontrar o réu, a notícia de sua citação será divulgada 
+também pelo rádio, se na comarca houver emissora de radiodifusão. 
+ 
+b) Acusado em local incerto ou não sabido: antes da citação por edital devem ser esgotados os meios de 
+localização do acusado. 
+ 
+Novo CPC 
+Art. 256.  A citação por edital será feita: 
+(...) 
+§ 3o O réu será considerado em local ignorado ou incerto se infrutíferas as tentativas de sua localização, 
+inclusive mediante requisição pelo juízo de informações sobre seu endereço nos cadastros de órgãos públicos 
+ou de concessionárias de serviços públicos. 
+ 
+c) Acusado que se oculta para não ser citado:  
+- Antes da Lei 11.719/08: era citado por edital. 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+- Depois da Lei 11.719/08: passou a ser citado por hora certa (art. 362, CPP). 
+ 
+CPP 
+Art. 362.  Verificando que o réu se oculta para não ser citado, o oficial de justiça certificará a ocorrência e 
+procederá à citação com hora certa, na forma estabelecida nos arts. 227 a 229 da Lei no 5.869, de 11 de janeiro 
+de 1973 - Código de Processo Civil. (Redação dada pela Lei n. 11.719/08). 
+ 
+Bloco 05: 
+3.3. Aplicação do art. 366 do CPP ao acusado citado por edital. 
+CPP 
+Art. 366. Se o acusado, citado por edital, não comparecer, nem constituir advogado, ficarão suspensos o 
+processo e o curso do prazo prescricional, podendo o juiz determinar a produção antecipada das provas 
+consideradas urgentes e, se for o caso, decretar prisão preventiva, nos termos do disposto no art. 312. 
+(Redação dada pela Lei n. 9.271/96).  
+§ 1o  (Revogado pela Lei n. 11.719/08). 
+§ 2o (Revogado pela Lei n. 11.719/08). 
+ 
+A revogação dos parágrafos do artigo 366 do CPP não revogaram seu caput.  
+ 
+3.3.1. Lei n. 9.271/96 e o direito intertemporal. 
+Com a alteração realizada pela Lei 9.271/96 prevaleceu o entendimento de se tratar de norma processual 
+mista/material por prever a suspensão da prescrição - tema prejudicial ao acusado, razão pela qual a 
+irretroatividade da lex gravior é aplicada. 
+  
+ 
+ 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+STF: “(...) Citação por edital e revelia: L. 9.271/96: aplicação no tempo. Firme, na jurisprudência do Tribunal, 
+que a suspensão do processo e a suspensão do curso da prescrição são incindíveis no contexto do novo art. 
+366 CPP (cf. L. 9.271/96), de tal modo que a impossibilidade de aplicar-se retroativamente a relativa à 
+prescrição, por seu caráter penal, impede a aplicação imediata da outra, malgrado o seu caráter processual, 
+aos feitos em curso quando do advento da lei nova. Precedentes. (...)”. (STF, 1ª Turma, HC 83.864/DF, Rel. 
+Min. Sepúlveda Pertence, j. 20/04/2004, DJ 21/05/2004). 
+ 
+3.3.2. Pressupostos para aplicação do art. 366 do CPP.  
+a) Citação do acusado por edital; 
+b) Não apresentação da resposta à acusação. 
+ 
+3.3.3. Consequências da Aplicação do art. 366 do CPP 
+1) Suspensão do processo e da prescrição: 
+A lei não prevê a duração de suspensão do processo e da prescrição. Num primeiro momento o STF entendeu 
+ser possível por prazo indeterminado. Posteriormente, o STJ editou a Súmula 415.  
+ 
+Exemplo: se o crime possui pena de 01 a 04 anos ele prescreve em 08 anos - nesse caso, para o STJ, 08 anos é 
+o prazo máximo de prazo para suspensão da prescrição. Dessa forma, findo esse prazo, o processo retoma seu 
+curso normal. 
+ 
+2) Produção antecipada de provas urgentes: 
+A prova testemunhal por si só pode ser considerada urgente? Para o MP, sim. Contudo, esse não é o 
+entendimento dos tribunais superiores, conforme Súmula 455 do STJ - entretanto, ela vem sendo relativizada 
+nos casos de prisão em flagrante em que há depoimento de policiais. 
+ 
+3) Possibilidade de decretação da prisão preventiva:  
+A decretação da prisão preventiva não é automática; deve ser observado os artigos 312 e 313 do CPP 
+ 
+3.3.4. Limitação Temporal do Prazo de Suspensão da Prescrição. 
+Súmula 415 do STJ: “O período de suspensão do prazo prescricional é regulado pelo máximo da pena 
+cominada”. 
+ 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+Tese de Repercussão Geral fixada no tema n. 438: Em caso de inatividade processual decorrente de citação 
+por edital, ressalvados os crimes previstos na Constituição Federal como imprescritíveis, é constitucional 
+limitar o período de suspensão do prazo prescricional ao tempo de prescrição da pena máxima em abstrato 
+cominada ao crime, a despeito de o processo permanecer suspenso. Paradigma: STF, Pleno, RE 600.851, Rel. 
+Min. Edson Fachin, j. 07.12.2020, DJ 23.02.2021. 
+ 
+3.3.5. Produção Antecipada de Provas Urgentes. 
+CPP 
+Art. 225.  Se qualquer testemunha houver de ausentar-se, ou, por enfermidade ou por velhice, inspirar receio 
+de que ao tempo da instrução criminal já não exista, o juiz poderá, de ofício ou a requerimento de qualquer 
+das partes, tomar-lhe antecipadamente o depoimento. 
+ 
+Súmula 455 do STJ: “A decisão que determina a produção antecipada de provas com base no art. 366 do CPP 
+deve ser concretamente fundamentada, não a justificando unicamente o mero decurso do tempo”. 
+ 
+STJ: “(...) O atuar constante no combate à criminalidade expõe o agente da segurança pública a inúmeras 
+situações conflituosas com o ordenamento jurídico, sendo certo que as peculiaridades de cada uma acabam 
+se perdendo em sua memória, seja pela frequência com que ocorrem, ou pela própria similitude dos fatos, 
+sendo inviável a exigência de qualquer esforço intelectivo que ultrapasse a normalidade para que estes 
+profissionais colaborem com a Justiça apenas quando o acusado se submeta ao contraditório deflagrado na 
+ação penal. Este é o tipo de situação que justifica a produção antecipada da prova testemunhal, pois além da 
+proximidade temporal com a ocorrência dos fatos proporcionar uma maior fidelidade das declarações, 
+possibilita o registro oficial da versão dos fatos vivenciada pelo agente da segurança pública, o qual terá grande 
+relevância para a garantia à ampla defesa do acusado, caso a defesa técnica repute necessária a repetição do 
+seu depoimento por ocasião da retomada do curso da ação penal. Recurso desprovido”. (STJ, 5ª Turma, RHC 
+51.232/DF, Rel. Min. Jorge Mussi, j. 02/10/2014). 
+ 
+(CESPE – PROMOTOR DE JUSTIÇA – MPE/RR -2017). O não cumprimento de procedimento previsto em lei pode 
+gerar múltiplas nulidades, além de ofensas ao devido processo legal. A respeito desse assunto, assinale a 
+opção correta de acordo com o entendimento dos tribunais superiores. 
+(A) A oitiva de policiais de forma antecipada, sob a alegação de que a atuação frequente em situações 
+semelhantes leva ao esquecimento de fatos específicos, não configura constrangimento ilegal. 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+(B) O acesso do MP a recibos e comprovantes de depósitos bancários entregues espontaneamente pela ex 
+companheira do investigado, que tiverem sido voluntariamente deixados sob a guarda dela pelo próprio 
+investigado, é considerado meio de prova nulo. 
+(C) A gravação ambiental realizada por um dos interlocutores, sem o consentimento do outro e sem prévia 
+autorização judicial, é ilícita e, por isso, acarreta nulidade da prova. 
+(D) A técnica de depoimento sem dano nos crimes sexuais contra criança e adolescente configura-se vedada 
+no ordenamento brasileiro, por trazer cerceamento de defesa, devido ao fato de o defensor não poder fazer 
+a inquirição direta da testemunha. 
+Gabarito: A 
+ 
+3.3.6. Decretação da Prisão Preventiva. 
+TRF 3ª Região (2022). Sobre a prisão cautelar, assinale a alternativa correta: 
+a. A citação por edital não constitui fundamento idôneo para a decretação da prisão preventiva, uma vez que 
+a não localização do réu não indica presunção de fuga; 
+b. O princípio da homogeneidade estabelece que a prisão preventiva, por sua natureza cautelar, é legítima 
+nos casos em que a sanção abstratamente prevista ou imposta na sentença condenatória recorrível não 
+resulte em constrição pessoal; 
+c. Nos casos em que os requisitos da cautelaridade estiverem bem caracterizados, o tribunal pode suprir 
+deficiências de fundamentação do decreto prisional em sede de julgamento de habeas corpus; 
+d. A decretação de prisão preventiva deve estar fundamentada em fatos concretos e atuais que a justifiquem, 
+ou na gravidade abstrata do delito, quando se tratar de crime hediondo. 
+Gabarito: A 
+ 
+3.3.7. Aplicação do art. 366 do CPP da Lei de Lavagem de Capitais. 
+O art. 366 do CPP não é aplicado à Lei de Lavagem de Capitais porque ela possui dispositivo expresso em 
+relação à matéria. 
+ 
+Lei 9.613/98 
+Art. 2º. (...) 
+(...) 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+§2º. No processo por crime previsto nesta Lei, não se aplica o disposto no art. 366 do Código de Processo 
+Penal, devendo o acusado que não comparecer nem constituir advogado ser citado por edital, prosseguindo 
+o feito até o julgamento, com a nomeação de defensor dativo. (Redação dada pela Lei n. 12.683/12). 
+ 
+3.3.8. Aplicação do art. 366 do CPP na Justiça Militar. 
+O art. 366 do CPP não é aplicado na Justiça Militar por suspender a prescrição (prejudicial ao acusado). 
+ 
+CPPM 
+Art. 412. Será considerado revel o acusado que, estando solto e tendo sido regularmente citado, não atender 
+ao chamado judicial para o início da instrução criminal, ou que, sem justa causa, se previamente cientificado, 
+deixar de comparecer a ato do processo em que sua presença seja indispensável. 
+ 
+3.3.9. (Des) necessidade de decisão judicial determinando a suspensão do processo e da prescrição nos 
+casos do art. 366 do CPP: deve ter decisão judicial suspendendo e a prescrição do processo. 
+ 
+STJ: A suspensão do processo e do prazo prescricional, na forma do art. 366 do CPP, bem como o 
+restabelecimento da tramitação, não é automática, exigindo decisão judicial. STJ, 5ª Turma, AgRg no HC 
+957.112-PR, Rel. Min. Reynaldo Soares da Fonseca, j. 11.02.2025, DJEN 19.02.2025). 
+ 
+TJ/RJ (2025 – VUNESP) – De acordo com a norma do artigo 366 do CPP, se o acusado, citado por edital, não 
+comparecer nem constituir advogado, decorrem duas consequências legais. O juiz tem, ainda, a prerrogativa 
+de determinar duas providências. Nesse contexto, é correto afirmar que são 
+(A) consequências legais: a produção antecipada de provas e a prisão preventiva do acusado. 
+(B) prerrogativas do juiz: determinar a produção antecipada de provas urgentes e decretar a prisão temporária 
+do acusado. 
+(C) prerrogativas do juiz: determinar a produção antecipada de provas urgentes e decretar a prisão preventiva 
+do acusado. 
+(D) consequências legais: a suspensão do processo e a interrupção do prazo prescricional. 
+(E) prerrogativas do juiz: determinar a suspensão do processo e o curso do prazo prescricional. 
+GABARITO: C 
+ 
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+TJ/MS 2023 (FGV) - Pablo e Juan foram denunciados pelo Ministério Público pela prática do crime de integrar 
+organização criminosa (Art. 2º da Lei nº 12.850/2013). O juiz recebeu a denúncia e determinou a citação dos 
+acusados. Pablo foi localizado no Paraguai, em local sabido, e expedida carta rogatória para a sua citação, e 
+Juan foi citado por edital, não compareceu, mas constituiu advogado nos autos. Relativamente ao curso do 
+processo e do prazo prescricional dos referidos acusados, é correto afirmar que: 
+(A) serão o curso do processo e da prescrição suspensos em relação a Pablo, até o cumprimento da rogatória, 
+e não será suspenso o curso da prescrição em relação a Juan; 
+(B) será o curso da prescrição suspenso em relação a Pablo, até o cumprimento da rogatória, e não serão 
+suspensos o curso do processo e da prescrição em relação a Juan; 
+(C) serão o curso do processo e da prescrição suspensos em relação a Pablo, até o cumprimento da rogatória, 
+e não será interrompido o curso da prescrição em relação a Juan; 
+(D) será o curso da prescrição interrompido em relação a Pablo, independentemente do cumprimento da 
+rogatória, e serão o curso do processo e da prescrição suspensos em relação a Juan; 
+(E) serão o curso da prescrição e do processo interrompidos em relação a Pablo, independentemente do 
+cumprimento da rogatória, e não será suspenso o curso da prescrição em relação a Juan. 
+GABARITO: B 
+ 
+(TRF – 5ª REGIÃO – JUIZ FEDERAL SUBSTITUTO- 2017)   Em razão de não ser localizado para a citação pessoal, 
+o réu foi citado por edital e constituiu advogado nos autos, fazendo o processo transcorrer normalmente. Um 
+mês após ser constituído, o advogado renunciou ao mandado outorgado; o juiz intimou novamente o réu por 
+edital para que comparecesse em juízo e constituísse novo advogado. O acusado permaneceu silente. Nessa 
+situação hipotética, de acordo com o entendimento majoritário do Superior Tribunal de Justiça, o juiz deverá  
+(a) declarar o réu revel e dar continuidade ao processo, nomeando defensor público ou dativo.  
+(b) intimar o acusado por hora certa. 
+(c) suspender o processo e a prescrição penal com efeito retroativo à citação editalícia.  
+(d) suspender o processo e manter o trâmite regular da prescrição.  
+(e) suspender o processo e a prescrição penal a partir do término do prazo transcorrido da nova intimação por 
+edital. 
+Gabarito: A 
+ 
+Bloco 06: 
+4. CITAÇÃO POR HORA CERTA (CPP, art. 362) 
+
+ 
+ 
+20 
+www.g7juridico.com.br 
+A citação por hora certa não precisa de autorização judicial prévia. Ela é realizada pelo oficial de justiça. 
+ 
+CPP 
+Art. 362.  Verificando que o réu se oculta para não ser citado, o oficial de justiça certificará a ocorrência e 
+procederá à citação com hora certa, na forma estabelecida nos arts. 227 a 229 da Lei no 5.869, de 11 de janeiro 
+de 1973 - Código de Processo Civil. (Redação dada pela Lei n. 11.719/08). (atualmente 252 a 254 do CPC) 
+Parágrafo único.  Completada a citação com hora certa, se o acusado não comparecer, ser-lhe-á nomeado 
+defensor dativo. 
+ 
+- art. 362 do CPP como exemplo de norma processual penal em branco: ele cita outros artigos. 
+ 
+Obs.: na citação por hora certa não se aplica o art. 366 do CPP. Caso o acusado não compareça nos autos, 
+haverá a revelia com a nomeação de defensor dativo. 
+ 
+Novo CPC 
+Art. 252.  Quando, por 2 (duas) vezes, o oficial de justiça houver procurado o citando em seu domicílio ou 
+residência sem o encontrar, deverá, havendo suspeita de ocultação, intimar qualquer pessoa da família ou, 
+em sua falta, qualquer vizinho de que, no dia útil imediato, voltará a fim de efetuar a citação, na hora que 
+designar. 
+Parágrafo único.  Nos condomínios edilícios ou nos loteamentos com controle de acesso, será válida a 
+intimação a que se refere o caput feita a funcionário da portaria responsável pelo recebimento de 
+correspondência. 
+ 
+Novo CPC 
+Art. 253.  No dia e na hora designados, o oficial de justiça, independentemente de novo despacho, 
+comparecerá ao domicílio ou à residência do citando a fim de realizar a diligência. 
+§ 1o Se o citando não estiver presente, o oficial de justiça procurará informar-se das razões da ausência, dando 
+por feita a citação, ainda que o citando se tenha ocultado em outra comarca, seção ou subseção judiciárias. 
+§ 2o A citação com hora certa será efetivada mesmo que a pessoa da família ou o vizinho que houver sido 
+intimado esteja ausente, ou se, embora presente, a pessoa da família ou o vizinho se recusar a receber o 
+mandado. 
+
+ 
+ 
+21 
+www.g7juridico.com.br 
+§ 3o Da certidão da ocorrência, o oficial de justiça deixará contrafé com qualquer pessoa da família ou vizinho, 
+conforme o caso, declarando-lhe o nome. 
+§ 4o O oficial de justiça fará constar do mandado a advertência de que será nomeado curador especial se 
+houver revelia. 
+ 
+Novo CPC 
+Art. 254.  Feita a citação com hora certa, o escrivão ou chefe de secretaria enviará ao réu, executado ou 
+interessado, no prazo de 10 (dez) dias, contado da data da juntada do mandado aos autos, carta, telegrama 
+ou correspondência eletrônica, dando-lhe de tudo ciência. 
+ 
+4.1. Requisitos para Citação por Hora Certa 
+- Suspeita de ocultação; 
+- Acusado procurado por duas vezes e não encontrado. 
+ 
+4.3. Citação por Hora Certa: (in) compatibilidade com a CF/88 e com a CADH. 
+Tese de Repercussão Geral fixada no tema n. 613: 1 – É constitucional a citação por hora certa, prevista no 
+art. 362, do Código de Processo Penal; 2 – A ocultação do réu para ser citado infringe cláusulas constitucionais 
+do devido processo legal e viola as garantias constitucionais do acesso à Justiça e da razoável duração do 
+processo. Paradigma: STF, Pleno, RE 635.145/RS, Rel. Min. Luiz Fux, j. 01.08.2016, DJ 13.09.2017. 
+ 
+5. Intimação, notificação e contagem de prazos. 
+- Intimação: é a comunicação feita a alguém no tocante a ato processual já realizado (exemplo: sentença).  
+ 
+- Notificação: é a comunicação feita a alguém no tocante a ato processual a ser realizado (exemplo: designação 
+de audiência). 
+ 
+CPP 
+Art. 798. Todos os prazos correrão em cartório e serão contínuos e peremptórios, não se interrompendo por 
+férias, domingo ou dia feriado. 
+§1º Não se computará no prazo o dia do começo, incluindo-se, porém, o do vencimento. 
+§2º A terminação dos prazos será certificada nos autos pelo escrivão; será, porém, considerado findo o prazo, 
+ainda que omitida aquela formalidade, se feita a prova do dia em que começou a correr. 
+
+ 
+ 
+22 
+www.g7juridico.com.br 
+§3º O prazo que terminar em domingo ou dia feriado considerar-se-á prorrogado até o dia útil imediato. 
+§4º Não correrão os prazos, se houver impedimento do juiz, força maior, ou obstáculo judicial oposto pela 
+parte contrária. 
+§5º Salvo os casos expressos, os prazos correrão: 
+a) da intimação; 
+b) Da audiência ou sessão em que for proferida a decisão, se a ela estiver presente a parte; 
+c) Do dia em que a parte manifestar nos autos ciência inequívoca da sentença ou despacho. 
+ 
+CPP 
+Art. 798-A. Suspende-se o curso do prazo processual nos dias compreendidos entre 20 de dezembro e 20 de 
+janeiro, inclusive, salvo nos seguintes casos: (Incluído pela Lei n. 14.365, de 2022). 
+I - que envolvam réus presos, nos processos vinculados a essas prisões; 
+II - nos procedimentos regidos pela Lei n. 11.340, de 7 de agosto de 2006 (Lei Maria da Penha); 
+III - nas medidas consideradas urgentes, mediante despacho fundamentado do juízo competente. 
+Parágrafo único. Durante o período a que se refere o caput deste artigo, fica vedada a realização de audiências 
+e de sessões de julgamento, salvo nas hipóteses dos incisos I, II e III do caput deste artigo. 
+ 
+Obs. 1: a regra constante do art. 798, caput, do CPP diz respeito ao início do prazo, o que não se confunde 
+com o início da contagem do prazo. O marco inicial do prazo é, em regra, aquele em que ocorre a intimação; 
+a contagem, que é coisa distinta, obedece a regras diversas. Com efeito, quanto à contagem do prazo, há de 
+se lembrar que o dia do começo não é computado, incluindo-se, porém, o do vencimento. Ademais, o prazo 
+que terminar em domingo ou feriado considerar-se-á prorrogado até o dia útil imediato. 
+ 
+Súmula 310 do STF: Quando a intimação tiver lugar na sexta-feira, ou a publicação com efeito de intimação 
+for feita nesse dia, o prazo judicial terá início na segunda-feira imediata, salvo se não houver expediente, caso 
+em que começará no primeiro dia útil que se seguir. 
+ 
+Súmula 710 do STF:  No processo penal, contam-se os prazos da data da intimação, e não da juntada aos autos 
+do mandado ou da carta precatória ou de ordem. 
+ 
+TJ/RJ 2023 (VUNESP) - Em sede de direito processual penal, levando em conta o entendimento sumular dos 
+Tribunais Superiores, aponte a alternativa correta.  
+
+ 
+ 
+23 
+www.g7juridico.com.br 
+(A)  A superveniência da sentença condenatória prejudica o pedido de trancamento da ação penal por falta de 
+justa causa feito em habeas corpus.  
+(B)  A competência para processar e julgar o crime de uso de documento falso é firmada em razão da 
+qualificação do órgão expedidor, pouco importando a entidade ou órgão ao qual foi apresentado.  
+(C)  Para a configuração do delito de violação de direito autoral e a comprovação de sua materialidade, é 
+vedada a perícia realizada por amostragem do produto apreendido, sendo necessária a identificação dos 
+titulares dos direitos autorais violados ou daqueles que os representem.  
+(D)  No mandado de segurança impetrado pelo Ministério Público contra decisão proferida em processo penal, 
+é dispensável a citação do réu como litisconsorte passivo.  
+(E)  No processo penal, contam-se os prazos da juntada aos autos do mandado ou da carta precatória ou de 
+ordem. 
+GABARITO: E 
+ 
+- Contagem dos prazos exclusivamente em dias úteis. 
+Novo CPC 
+Art. 219. Na contagem de prazo em dias, estabelecido por lei ou pelo juiz, computar-se-ão somente os dias 
+úteis. 
+ 
+O art. 219 do CPC não se aplica ao Processo Penal. 
+ 
+- Suspensão dos processos entre os dias 20 de dezembro e 20 de janeiro (Lei n. 14.365 – vigência em data 
+de 3 de junho de 2022); 
+CPC 
+Art. 220. Suspende-se o curso do prazo processual nos dias compreendidos entre 20 de dezembro e 20 de 
+janeiro, inclusive. 
+§ 1º Ressalvadas as férias individuais e os feriados instituídos por lei, os juízes, os membros do Ministério 
+Público, da Defensoria Pública e da Advocacia Pública e os auxiliares da Justiça exercerão suas atribuições 
+durante o período previsto no caput . 
+§ 2º Durante a suspensão do prazo, não se realizarão audiências nem sessões de julgamento. 
+ 
+- Antes da entrada em vigor da Lei n. 14.365/22. 
+CPP 
+
+ 
+ 
+24 
+www.g7juridico.com.br 
+Art. 798. Todos os prazos correrão em cartório e serão contínuos e peremptórios, não se interrompendo por 
+férias, domingo ou dia feriado. 
+§1º Não se computará no prazo o dia do começo, incluindo-se, porém, o do vencimento. 
+§2º A terminação dos prazos será certificada nos autos pelo escrivão; será, porém, considerado findo o prazo, 
+ainda que omitida aquela formalidade, se feita a prova do dia em que começou a correr. 
+(...) 
+ 
+- Depois da entrada em vigor da Lei n. 14.365/22. 
+CPP 
+Art. 798-A. Suspende-se o curso do prazo processual nos dias compreendidos entre 20 de dezembro e 20 de 
+janeiro, inclusive, salvo nos seguintes casos: (Incluído pela Lei n. 14.365/22) 
+I – que envolvam réus presos, nos processos vinculados a essas prisões; 
+II – nos procedimentos regidos pela Lei n. 11.340/06 (Lei Maria da Penha); 
+III – nas medidas consideradas urgentes, mediante despacho fundamentado do juízo competente. 
+Parágrafo único. Durante o período a que se refere o caput deste artigo, fica vedada a realização de audiências 
+e de sessões de julgamento, salvo nas hipóteses dos incisos I, II, e III do caput deste artigo. 
+ 
+Obs. 2: intimação e notificação do Ministério Público; 
+Tese de Recurso Especial Repetitivo fixada no tema n. 959: O termo inicial da contagem do prazo para 
+impugnar decisão judicial é, para o Ministério Público, a data da entrega dos autos na repartição administrativa 
+do órgão, sendo irrelevante que a intimação pessoal tenha se dado em audiência, em cartório ou por 
+mandado. Paradigma: STJ, 3ª Seção, REsp 1.349.935/SE, Rel. Min. Rogerio Schietti Cruz, j. 23.08.2017. 
+ 
+- Havendo requerimento próprio neste sentido, a intimação efetivada por meio eletrônico do Ministério 
+Público não viola sua prerrogativa de ser pessoalmente intimado. Destarte, se o órgão ministerial foi incluído, 
+a requerimento próprio, no Portal de Intimação, por exemplo, do STJ, e, em razão disso, foi intimado, 
+pessoalmente e de forma eletrônica, não há falar em ausência de intimação pessoal ou de violação da 
+prerrogativa do Ministério Público, pois, conforme o disposto no art. 5º, §§ 1º e 3º, da Lei n. 11.419/2006, “a 
+intimação eletrônica considera-se realizada no dia em que efetivada a consulta eletrônica, em até 10 dias, 
+contados da data do seu envio, sob pena de considerar-se realizada automaticamente na data do término do 
+prazo, regras aplicáveis ao Ministério Público, em observância aos princípios da igualdade das partes e do 
+devido processo legal”. Enfim, cumpre lembrar que a tese acima exposta, fixada no julgamento do REsp 
+
+ 
+ 
+25 
+www.g7juridico.com.br 
+1.349.935/SE, não foi construída sob a perspectiva das intimações realizadas nos processos eletrônicos, 
+conforme os regramentos do art. 5º, §§1º e 3º, da Lei n. 11.419/2006”. 
+ 
+Obs. 3: intimação e notificação dos Defensores Públicos: mesmo entendimento aplicado ao MP - entrega dos 
+autos na repartição administrativa, aplicando também o prazo em dobro. 
+ 
+Obs. 4: prazo em dobro; 
+ 
+Obs. 5: intimação e notificação do defensor dativo, do defensor constituído e dos advogados do querelante e 
+do assistente; 
+ 
+CPP 
+Art. 370. Nas intimações dos acusados, das testemunhas e demais pessoas que devam tomar conhecimento 
+de qualquer ato, será observado, no que for aplicável, o disposto no Capítulo anterior. 
+§1º A intimação do defensor constituído, do advogado do querelante e do assistente far-se-á por publicação 
+no órgão incumbido da publicidade dos atos judiciais da comarca, incluindo, sob pena de nulidade, o nome do 
+acusado. 
+§2º Caso não haja órgão de publicação dos atos judiciais na Comarca, a intimação far-se-á diretamente pelo 
+escrivão, por mandado, ou via postal com comprovante de recebimento, ou por qualquer outro meio idôneo. 
+§3º A intimação pessoal, feita pelo escrivão, dispensará a aplicação a que alude o §1º.  
+§4º A intimação do Ministério Público e do defensor nomeado será pessoal. 
+ 
+Obs. 6: intimação e notificação por hora certa: é possível. 
+ 
+CPP 
+Art. 370. Nas intimações dos acusados, das testemunhas e demais pessoas que devam tomar conhecimento 
+de qualquer ato, será observado, no que for aplicável, o disposto no Capítulo anterior. 
+(...) 
+ 
+Obs. 7: intimação e notificação por meios eletrônicos; 
+ 
+Lei n. 11.419/06 
+
+ 
+ 
+26 
+www.g7juridico.com.br 
+Art. 1º. O uso de meio eletrônico na tramitação de processos judiciais, comunicação de atos e transmissão de 
+peças processuais será admitido nos termos desta Lei. 
+ 
+- A Lei do Processo Eletrônico prevê dois tipos de comunicação dos atos processuais: intimação pelo Portal 
+Eletrônico e intimação pelo Diário da Justiça Eletrônico. 
+ 
+- A intimação pelo Diário Eletrônico de Justiça envolve a inserção da informação em diário publicado 
+periodicamente. O servidor insere a informação no jornal eletrônico do Tribunal, o qual é disponibilizado, em 
+regra, ao final do dia. Há regra específica segundo a qual a publicação do ato judicial é considerada no dia 
+seguinte ao da disponibilização, marcando o começo dos prazos processuais. Os prazos são contados com a 
+exclusão do dia do começo e com a inclusão do dia do término. Logo, o primeiro dia do prazo ocorre apenas 
+no dia seguinte ao considerado como data da publicação. 
+ 
+A intimação pelo Portal Eletrônico implica o envio da comunicação por intermédio de um sistema eletrônico 
+de controle de processos, cada vez mais utilizado no âmbito do Poder Judiciário. A comunicação do ato 
+processual ocorre “por dentro” do sistema informatizado. O advogado, devidamente cadastrado, acessa o 
+processo judicial eletrônico e é intimado. Há um prazo de 10 dias para acesso à informação. Após o envio da 
+intimação pelo processo judicial eletrônico, a parte tem 10 dias para consultar o teor da informação. Caso 
+consulte a informação dentro desse lapso temporal, o ato judicial será considerado publicado no dia da 
+consulta, dando-se início ao cômputo do prazo a partir do primeiro dia subsequente. Caso não consulte nos 
+10 dias previstos, a intimação será automática, de maneira que será considerada realizada na data do término 
+desse prazo, independentemente de consulta, iniciando-se, a seguir, a contagem do prazo processual. 
+ 
+- Na visão da Corte Especial do STJ (EAREsp 1.663.952/RJ, Rel. Min. Raul Araújo, j. 19.05.2021), em caso de 
+duplicidade de intimações eletrônicas previstas na Lei n. 11.419/06, o termo inicial de contagem dos prazos 
+processuais dá-se com aquela realizada pelo portal eletrônico, que prevalece sobre a publicação no Diário da 
+Justiça (DJe). 
+ 
+Obs. 8: (Des) necessidade de observância de prazo mínimo entre a publicação da pauta e o julgamento dos 
+recursos (e designação de audiência) e das ações autônomas de impugnação:. 
+ 
+
+ 
+ 
+27 
+www.g7juridico.com.br 
+Súmula n. 431 do STF:  É nulo o julgamento de recurso criminal, na segunda instância, sem prévia intimação, 
+ou publicação da pauta, salvo em habeas corpus. 
+ 
+Súmula 117 do STJ:  A inobservância do prazo de 48 horas, entre a publicação da pauta e o julgamento sem a 
+presença das partes, acarreta nulidade. 
+ 
+REVOGADO CPC 
+Art. 552. (...) 
+§1º Entre a data da publicação da pauta e a sessão de julgamento mediará, pelo menos, o espaço de 48 horas. 
+ 
+NOVO CPC 
+Art. 935. Entre a data de publicação da pauta e a da sessão de julgamento decorrerá, pelo menos, o prazo de 
+5 dias, incluindo-se em nova pauta os processos que não tenham sido julgados, salvo aqueles cujo julgamento 
+tiver sido expressamente adiado para a primeira sessão seguinte. 
+ 
+A doutrina entende que o juiz, para designar audiência, deve observar o prazo de 05 dias previsto no art. 935 
+do CPC. 
+ 
+30º Concurso Procurador da República (2022). Assinale a alternativa correta: 
+a. De acordo com o CPP, suspende-se o curso do prazo processual nos dias compreendidos entre 20 de 
+dezembro e 20 de janeiro, ficando vedada a realização de audiências e de sessões de julgamento, salvo nos 
+casos de réus presos, nos processos vinculados a essas prisões e nos procedimentos regidos pela Lei Maria da 
+Penha; 
+b. De acordo com o CPP, na contagem de prazo em dias, estabelecido por lei ou pelo juiz, computar-se-ão 
+somente os dias úteis. E os prazos para a Defensoria Pública recorrer contam-se em dobro; 
+c. De acordo com o STJ, há necessidade de intimação pessoal do réu preso ou solto da sentença condenatória, 
+não bastando a intimação do seu advogado constituído, visto que no processo penal o acusado tem 
+capacidade postulatória, podendo interpor recursos e impetrar habeas corpus, pessoalmente; 
+D. De acordo com a jurisprudência do STF (ADI’s 3.360 e 4.109), os pressupostos e requisitos da prisão 
+temporária são exatamente os mesmos da prisão preventiva, embora a temporária só possa ser decretada, a 
+princípio, por 5 dias, prazo prorrogável por 10 dias, salvo nos crimes hediondos e equiparados a hediondos; 
+Gabarito: A 
+
+ 
+ 
+28 
+www.g7juridico.com.br 
+ 
+ 
+ 

@@ -1,0 +1,1323 @@
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+INTENSIVO II 
+DIREITO PROCESSUAL CIVIL 
+FERNANDO GAJARDONI 
+AULA 4 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+ 
+Tema: Continuação - Procedimentos Especiais em espécie; Execução de Título Extrajudicial 
+ 
+ 
+Sumário 
+5. 
+Ação monitória 
+5.1. 
+Generalidades de direito material 
+5.2. 
+Natureza da monitória no Brasil 
+5.3. 
+Pressupostos (art. 700, caput, CPC) 
+5.3.1. 
+Prova Escrita 
+5.3.2. 
+Sem eficácia de título executivo (será? – art. 785 CPC) 
+5.3.3. 
+Contra devedor capaz (FP – s. 339 STJ e 700, § 6º, CPC) 
+5.4. 
+Procedimento monitório 
+6. 
+Embargos de terceiros 
+6.1. 
+Conceito e diferenças 
+6.2. 
+Natureza autônoma (676, caput)  
+6.3. 
+Competência (funcional) (676, caput) (s.46/STJ e 676§) (109 I CF) 
+6.4. 
+Prazo (675):  792, § 4º não prejudica (Resp 2082253-PR) 
+6.5. 
+Legitimidade passiva (677, § 4º) 
+6.6. 
+Procedimento (677, §§, 678 e 679) e sentença (natureza) 
+6.7. 
+Súmulas STJ  
+EXECUÇÃO DE TÍTULO EXTRAJUDICIAL 
+1. 
+Princípios da execução (aplicável ao cumprimento – 771 CPC) 
+1.1. 
+Nulla executio sine titulo (783 e 803, I, CPC)  
+1.2. 
+Máxima efetividade (797 CPC) (774, 840, etc) 
+1.3. 
+Menor sacrifício (805 CPC) (891, 916, etc) 
+1.4. 
+Patrimonialidade (art. 789 CPC)  
+1.5. 
+Atipicidade dos meios executivos (139, IV e 536, § 1º, CPC) (REsp 1.929.230; REsp 1.788.950/MT, etc – ADI 5941) (STJ 
+Tema 1137) 
+ 
+ 
+
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+ 
+BLOCO 1 
+ 
+5. Ação monitória 
+ 
+5.1. Generalidades de direito material 
+ 
+A ação monitória é um procedimento especial relacionado a natureza da prova.  
+ 
+O legislador estabelece uma distinção entre aquele que afirma ser credor com fundamento apenas em prova oral, 
+como o depoimento de testemunhas, e aquele que dispõe de prova escrita, como recibo, nota fiscal ou título executivo 
+prescrito. A prova escrita constitui um indício mais consistente da existência da obrigação, embora não possua, por si 
+só, eficácia de título executivo. 
+ 
+Por essa razão, o ordenamento prevê um mecanismo de tutela jurisdicional mais célere e eficiente em favor do credor 
+que possui prova escrita, diante da maior probabilidade de existência do direito alegado. É justamente essa situação 
+que a ação monitória busca tutelar. 
+ 
+5.2. Natureza da monitória no Brasil 
+ 
+Em alguns países, a ação monitória é compreendida como um tipo autônomo de processo, ao lado dos processos de 
+conhecimento, de execução e de urgência. Nessa perspectiva, existiria um quarto modelo processual: o processo 
+monitório. 
+ 
+Essa compreensão, contudo, não se aplica ao direito brasileiro. No sistema processual brasileiro, a ação monitória não 
+constitui um processo autônomo, mas um procedimento especial do processo de conhecimento. Sua finalidade é 
+reconhecer a existência da obrigação demonstrada por prova escrita sem eficácia de título executivo e, assim, permitir 
+a formação de um título executivo judicial. 
+ 
+Portanto, no direito brasileiro, a ação monitória é um procedimento especial do processo de conhecimento, e não uma 
+modalidade autônoma de processo. 
+ 
+5.3. Pressupostos (art. 700, caput, CPC) 
+ 
+
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+De acordo com o art. 700, caput, do CPC, o cabimento da ação monitória depende do preenchimento de três 
+pressupostos. Contudo, embora a literalidade da lei permita identificar três requisitos, parte da doutrina entende que, 
+na realidade, existem apenas dois. 
+ 
+Art. 700. A ação monitória pode ser proposta por aquele que afirmar, com base em prova escrita sem eficácia de título 
+executivo, ter direito de exigir do devedor capaz: 
+I - o pagamento de quantia em dinheiro; 
+II - a entrega de coisa fungível ou infungível ou de bem móvel ou imóvel; 
+III - o adimplemento de obrigação de fazer ou de não fazer. 
+§ 1º A prova escrita pode consistir em prova oral documentada, produzida antecipadamente nos termos do art. 381 . 
+§ 2º Na petição inicial, incumbe ao autor explicitar, conforme o caso: 
+I - a importância devida, instruindo-a com memória de cálculo; 
+II - o valor atual da coisa reclamada; 
+III - o conteúdo patrimonial em discussão ou o proveito econômico perseguido. 
+§ 3º O valor da causa deverá corresponder à importância prevista no § 2º, incisos I a III. 
+§ 4º Além das hipóteses do art. 330 , a petição inicial será indeferida quando não atendido o disposto no § 2º deste 
+artigo. 
+§ 5º Havendo dúvida quanto à idoneidade de prova documental apresentada pelo autor, o juiz intimá-lo-á para, 
+querendo, emendar a petição inicial, adaptando-a ao procedimento comum. 
+§ 6º É admissível ação monitória em face da Fazenda Pública. 
+§ 7º Na ação monitória, admite-se citação por qualquer dos meios permitidos para o procedimento comum. 
+ 
+5.3.1. Prova Escrita 
+ 
+a) Diferente de prova documental 
+ 
+Prova escrita é diferente de prova documental.  
+ 
+A prova escrita é uma espécie de prova documental. Não é toda a prova documental que autoriza a monitória, mas 
+apenas a prova documental escrita.  
+ 
+Prova documental é qualquer suporte material que eventualmente contém uma informação. Ex.: um contrato, uma 
+pintura rupestre, um carro batido, uma fotografia, uma gravação de áudio etc.  
+ 
+
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+Prova documental é escrita é um suporte material que contém elementos gráficos, representativos, da linguagem 
+falada.  
+ 
+A monitória, em regra, só cabe na prova documental escrita. 
+ 
+b) Documentos bilaterais  
+c) Documentos unilaterais do devedor (s. 299 STJ) 
+d) Pluralidade de documentos (s. 247 STJ) 
+e) Documentos emitidos por terceiros  
+f) Documentos unilaterais do credor (s. 384 STJ) 
+g) Cópia de títulos executivos (AREsp 2188893). 
+ 
+Nem toda prova documental escrita é suficiente para fundamentar a ação monitória. Apenas aquela que seja verossímil 
+e capaz de gerar no juiz confiança quanto à existência da obrigação pode viabilizar esse procedimento. 
+ 
+A prova escrita pode consistir em documento bilateral, produzido com a participação do credor e do devedor, ou em 
+documento unilateral emitido pelo próprio devedor. Também pode resultar de uma pluralidade de documentos que, 
+analisados em conjunto, demonstrem a existência da obrigação. 
+ 
+Admite-se, ainda, documento emitido por terceiro ou, em determinadas circunstâncias, pelo próprio credor, bem 
+como a cópia de título executivo (Súmula 384, STJ). Portanto, a autoria, a origem ou a quantidade de documentos não 
+são, isoladamente, determinantes para o cabimento da ação monitória. 
+ 
+O aspecto relevante é a aptidão do conjunto documental para conferir verossimilhança à alegação e formar no juiz um 
+elevado grau de probabilidade quanto à existência do direito afirmado pelo autor. 
+ 
+Súmula 299, STJ. É admissível a ação monitória fundada em cheque prescrito. 
+ 
+Súmula 247, STJ. O contrato de abertura de crédito em conta-corrente, acompanhado do demonstrativo de débito, 
+constitui documento hábil para o ajuizamento da ação monitória. 
+ 
+Súmula 384, STJ. Cabe ação monitória para haver saldo remanescente oriundo de venda extrajudicial de bem alienado 
+fiduciamente em garantia. 
+ 
+
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+Exemplo: Em razão do inadimplemento do contrato de financiamento, o banco retoma o veículo dado em garantia e 
+o vende extrajudicialmente por R$ 5.000,00. Como o saldo devedor era de R$ 7.000,00, permanece uma dívida de R$ 
+2.000,00. Para cobrar esse saldo remanescente por meio de ação monitória, o banco apresenta os documentos 
+relativos à venda extrajudicial do veículo e o demonstrativo da evolução da dívida. Embora esses documentos tenham 
+sido produzidos unilateralmente pelo próprio credor, eles podem constituir prova escrita suficiente para fundamentar 
+a ação monitória, desde que permitam verificar a existência e o valor da obrigação. 
+ 
+h) Documentalização da prova oral (art. 700, § 1º e 381 CPC) 
+ 
+O art. 700, § 1º, do CPC admite que a prova escrita necessária à propositura da ação monitória seja constituída por 
+meio da produção antecipada de prova, prevista no art. 381 do CPC. Trata-se da possibilidade de documentar 
+previamente uma prova oral. 
+ 
+Por exemplo, o credor que dispõe apenas de testemunhas pode ajuizar ação de produção antecipada de prova e 
+requerer que elas sejam ouvidas. Os depoimentos serão reduzidos a termo e passarão a integrar os autos, formando 
+uma prova oral documentada. 
+ 
+Após a conclusão desse procedimento, o credor poderá utilizar os depoimentos documentados como prova escrita 
+para fundamentar a ação monitória, desde que sejam aptos a demonstrar, com suficiente probabilidade, a existência 
+da obrigação.  
+ 
+Art. 700 § 1º A prova escrita pode consistir em prova oral documentada, produzida antecipadamente nos termos 
+do art. 381. 
+ 
+5.3.2. Sem eficácia de título executivo (será? – art. 785 CPC) 
+ 
+S Em princípio, se o documento possui eficácia de título executivo extrajudicial, o credor pode ajuizar diretamente a 
+ação de execução, não havendo necessidade de recorrer à ação monitória. 
+ 
+Entretanto, o art. 785 do CPC estabelece: 
+ 
+Art. 785. A existência de título executivo extrajudicial não impede a parte de optar pelo processo de conhecimento, 
+a fim de obter título executivo judicial. 
+ 
+
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+O dispositivo permite que o credor, mesmo dispondo de título executivo extrajudicial, opte pelo processo de 
+conhecimento para obter um título executivo judicial. Essa escolha pode ser vantajosa porque o cumprimento de 
+sentença apresenta, em determinados aspectos, mecanismos mais efetivos do que a execução fundada em título 
+extrajudicial. 
+ 
+Como o título executivo extrajudicial também constitui prova escrita, o credor pode utilizá-lo para ajuizar ação 
+monitória. Nesse caso, ele deixa de promover a execução direta e emprega o documento como prova escrita da 
+obrigação, buscando a formação de um título executivo judicial. 
+ 
+Assim, a literalidade do art. 700, caput, do CPC indica três requisitos para o cabimento da ação monitória: prova escrita, 
+ausência de eficácia de título executivo e existência de uma das obrigações previstas no dispositivo. 
+ 
+Contudo, à luz do art. 785 do CPC, a ausência de eficácia executiva não pode ser considerada um requisito 
+indispensável. Mesmo que o documento tenha força de título executivo extrajudicial, o credor pode optar pela via 
+cognitiva e utilizá-lo como prova escrita em ação monitória. Portanto, em uma análise sistemática, esse requisito 
+previsto no art. 700 não é absoluto. 
+ 
+5.3.3. Contra devedor capaz (FP – s. 339 STJ e 700, § 6º, CPC) 
+ 
+A ação monitória somente pode ser ajuizada contra devedor capaz, conforme estabelece expressamente o caput do 
+art. 700 do CPC. 
+ 
+Essa restrição decorre de uma opção legislativa destinada a proteger o incapaz. Na ação monitória, se o réu não 
+cumprir o mandado e não apresentar embargos, constitui-se de pleno direito o título executivo judicial, 
+independentemente de qualquer formalidade, conforme o art. 701, § 2º, do CPC. Em outras palavras, a formação do 
+título ocorre por força de lei (ex lege), sem necessidade de sentença. 
+ 
+Como a ausência de defesa pode produzir esse efeito automaticamente, o legislador afastou a utilização do 
+procedimento monitório contra o incapaz. No procedimento comum, por outro lado, a falta de contestação não conduz 
+automaticamente à formação do título: o juiz deverá proferir sentença e examinar, no caso concreto, a incidência e os 
+efeitos da revelia. 
+ 
+Portanto, a capacidade do devedor constitui requisito para o cabimento da ação monitória. 
+ 
+
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+É cabível ação monitória contra a Fazenda Pública? Sim. A Fazenda Pública possui capacidade para ser parte, e o 
+cabimento da ação monitória contra ela está expressamente previsto no CPC: 
+ 
+Art. 700, § 6º. É admissível ação monitória em face da Fazenda Pública. 
+ 
+O entendimento também está consolidado na Súmula 339 do STJ: 
+ 
+Súmula 339, STJ: É cabível ação monitória contra a Fazenda Pública. 
+ 
+Atenção (art. 700, I, II e III, CPC): contempla todas as espécies de prestação (quantia, fazer, não fazer, dar/entregar) e 
+objetos (móveis e imóveis) 
+ 
+Art. 700. A ação monitória pode ser proposta por aquele que afirmar, com base em prova escrita sem eficácia de título 
+executivo, ter direito de exigir do devedor capaz: 
+I - o pagamento de quantia em dinheiro; 
+II - a entrega de coisa fungível ou infungível ou de bem móvel ou imóvel; 
+III - o adimplemento de obrigação de fazer ou de não fazer. 
+ 
+NÃO SE PRESTA A DEBELAR CRISES DE CERTEZA OU DE SITUAÇÃO JURÍDICA, MAS APENAS DE INADIMPLIMENTO 
+ 
+A ação monitória não é cabível para a formulação de pretensões meramente declaratórias, constitutivas ou 
+desconstitutivas. Seu objeto deve ser uma pretensão de natureza condenatória, destinada a exigir do devedor o 
+cumprimento de uma obrigação. Por exemplo, não cabe ação monitória para obter o divórcio. 
+ 
+BLOCO 02 
+ 
+5.4. Procedimento monitório 
+ 
+a) Petição inicial: 319/320 (prova escrita) e 700, §§ 2º e 3º CPC.  
+ 
+A petição inicial da ação monitória deve observar os requisitos gerais previstos nos arts. 319 e 320 do CPC, ser instruída 
+com a prova escrita da obrigação e atender às exigências específicas do art. 700, §§ 2º e 3º: 
+ 
+Art. 700, § 2º Na petição inicial, incumbe ao autor explicitar, conforme o caso: 
+I - a importância devida, instruindo-a com memória de cálculo; 
+
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+II - o valor atual da coisa reclamada; 
+III - o conteúdo patrimonial em discussão ou o proveito econômico perseguido. 
+§ 3º O valor da causa deverá corresponder à importância prevista no § 2º, incisos I a III. 
+ 
+A prova escrita da existência da obrigação é indispensável ao ajuizamento da ação monitória. 
+ 
+Quando a pretensão envolver o pagamento de quantia, o autor deverá indicar o valor devido e apresentar a respectiva 
+memória de cálculo. 
+ 
+A questão da causa de pedir nas cambiais prescritas (Súmula 531, STJ) 
+ 
+Nas monitórias baseadas em cambiais prescritas o credor não precisa indicar a origem da dívida.  
+ 
+Súmula 531, STJ. Em ação monitória fundada em cheque prescrito ajuizada contra o emitente, é dispensável a menção 
+ao negócio jurídico subjacente à emissão da cártula.  
+ 
+Isso não significa, contudo, que a origem da dívida não possa ser discutida no processo. O devedor poderá apresentar 
+defesa e questionar o negócio jurídico subjacente, alegando, por exemplo, que o cheque decorreu de estelionato, que 
+a obrigação foi paga ou que o negócio era inexistente ou inválido. Logo, o credor não tem o ônus inicial de demonstrar 
+a origem da dívida, cabendo ao devedor provocar essa discussão em sua defesa. 
+ 
+b) Juízo de admissibilidade (julgamento para alguns) 
+ 
+Para parte da doutrina, esse é o momento em que se decide a ação monitória, ainda antes da citação do réu. Trata-se, 
+nessa visão, de uma espécie de julgamento antecipado. 
+ 
+Rejeição (art. 330 e 700, § 4º, CPC) 
+ 
+A petição inicial poderá ser indeferida nas hipóteses gerais do art. 330 do CPC: 
+ 
+Art. 330. A petição inicial será indeferida quando: 
+I - for inepta; 
+II - a parte for manifestamente ilegítima; 
+III - o autor carecer de interesse processual; 
+IV - não atendidas as prescrições dos arts. 106 e 321 . 
+
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+ 
+O juiz poderá indeferir a petição inicial, por exemplo, quando a ação monitória for utilizada para formular pretensão 
+meramente declaratória, constitutiva ou desconstitutiva. O procedimento monitório somente é cabível para exigir o 
+pagamento de quantia, a entrega de coisa ou o cumprimento de obrigação de fazer ou de não fazer. 
+ 
+Além das hipóteses previstas no art. 330, a petição inicial será indeferida se o autor não observar as exigências 
+específicas do art. 700, § 2º: 
+ 
+Art. 700, § 4º Além das hipóteses do art. 330, a petição inicial será indeferida quando não atendido o disposto no § 2º 
+deste artigo. 
+ 
+Conversão/Emenda (art. 700, § 5º, CPC) (s. 503 e 504 do STJ)  
+ 
+Se houver dúvida quanto à idoneidade da prova documental apresentada, o juiz deverá intimar o autor para que, se 
+quiser, emende a petição inicial e a adapte ao procedimento comum:  
+ 
+Art. 700, § 5º Havendo dúvida quanto à idoneidade de prova documental apresentada pelo autor, o juiz intimá-lo-á 
+para, querendo, emendar a petição inicial, adaptando-a ao procedimento comum. 
+ 
+O dispositivo prestigia a primazia do julgamento de mérito. Em vez de indeferir imediatamente a petição inicial, o juiz 
+oferece ao autor a possibilidade de abandonar o procedimento especial e prosseguir pelo procedimento comum, no 
+qual poderá produzir outras provas para demonstrar a existência da obrigação. 
+ 
+Súmula 503, STJ. O prazo para ajuizamento de ação monitória em face do emitente de cheque sem força executiva é 
+quinquenal, a contar do dia seguinte à data de emissão estampada na cártula. 
+ 
+Súmula 504, STJ. O prazo para ajuizamento de ação monitória em face do emitente de nota promissória sem força 
+executiva é quinquenal, a contar do dia seguinte ao vencimento do título. 
+ 
+Admissão (fundamentação) (contraditório diferido) (TUTELA DE EVIDÊNCIA FORA DO 311 CPC) (art. 701 CPC) 
+ 
+Se considerar evidente o direito do autor, o juiz admitirá a ação monitória e determinará a expedição do mandado. 
+Essa decisão deve ser fundamentada, com a indicação das razões pelas quais a prova escrita apresentada é idônea e 
+demonstra, com suficiente probabilidade, a existência da obrigação. 
+ 
+
+ 
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+Nesse momento, o contraditório é diferido: o mandado é expedido antes da oitiva do réu, que poderá se manifestar 
+posteriormente, mediante o cumprimento da obrigação ou a apresentação de embargos monitórios. 
+ 
+Essa técnica não viola o contraditório, pois o art. 9º, parágrafo único, III, do CPC admite expressamente a decisão sem 
+prévia oitiva da parte contrária nas hipóteses previstas no art. 701. 
+ 
+c) Expedição de mandado monitório (art. 701 CPC) 
+ 
+Art. 701. Sendo evidente o direito do autor, o juiz deferirá a expedição de mandado de pagamento, de entrega de 
+coisa ou para execução de obrigação de fazer ou de não fazer, concedendo ao réu prazo de 15 (quinze) dias para o 
+cumprimento e o pagamento de honorários advocatícios de cinco por cento do valor atribuído à causa. 
+§ 1º O réu será isento do pagamento de custas processuais se cumprir o mandado no prazo. 
+§ 2º Constituir-se-á de pleno direito o título executivo judicial, independentemente de qualquer formalidade, se não 
+realizado o pagamento e não apresentados os embargos previstos no art. 702, observando-se, no que couber, o Título 
+II do Livro I da Parte Especial. 
+§ 3º É cabível ação rescisória da decisão prevista no caput quando ocorrer a hipótese do § 2º. 
+§ 4º Sendo a ré Fazenda Pública, não apresentados os embargos previstos no art. 702, aplicar-se-á o disposto no art. 
+496, observando-se, a seguir, no que couber, o Título II do Livro I da Parte Especial. 
+§ 5º Aplica-se à ação monitória, no que couber, o art. 916. 
+ 
+O conteúdo do mandado dependerá da natureza da obrigação. Poderá consistir em mandado de pagamento, de 
+entrega de coisa ou de cumprimento de obrigação de fazer ou de não fazer. 
+ 
+Ao admitir a ação monitória, o juiz não cita o réu para comparecer a uma audiência ou apresentar contestação, mas 
+para, no prazo de 15 dias, cumprir a obrigação e pagar honorários advocatícios de 5% do valor atribuído à causa ou 
+apresentar embargos monitórios. 
+ 
+Apesar de conter uma ordem de cumprimento, o mandado monitório não se confunde com o mandado expedido no 
+processo de execução. Nesse momento, ainda não existe título executivo judicial e, por isso, não podem ser praticados 
+atos de expropriação ou de execução forçada. 
+ 
+O título executivo judicial será constituído se o réu permanecer inerte, nos termos do art. 701, § 2º, ou se os embargos 
+monitórios forem rejeitados. 
+ 
+Citação (súmula 282/STJ e 700, § 7º, CPC – necessidade de aplicação da súmula 196 do STJ) 
+
+ 
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+ 
+Na ação monitória, a citação pode ser realizada por qualquer dos meios admitidos no procedimento comum, inclusive 
+por meio eletrônico, correio, oficial de justiça, hora certa ou edital. 
+ 
+Súmula 282, STJ. Cabe a citação por edital em ação monitória 
+ 
+Art. 700, § 7º Na ação monitória, admite-se citação por qualquer dos meios permitidos para o procedimento comum. 
+ 
+Se o réu for citado por edital ou com hora certa e permanecer revel, deverá ser nomeado curador especial, a quem 
+caberá apresentar embargos monitórios. Aplica-se, por analogia, o entendimento da Súmula 196 do STJ:  
+ 
+Súmula 196, STJ. Ao executado que, citado por edital ou por hora certa, permanecer revel, será nomeado curador 
+especial, com legitimidade para apresentação de embargos.  
+ 
+d) Respostas do requerido (15 dias) 
+ 
+● PAGAMENTO: isenção custas, mas não dos honorários (art. 701, § 1º, e 338, parágrafo, CPC) (SANÇÃO 
+PREMIAL) (não cabe contra a FP) 
+ 
+Se cumprir o mandado no prazo de 15 dias, o réu será isento do pagamento das custas processuais. Além disso, pagará 
+honorários advocatícios reduzidos, fixados em 5% do valor atribuído à causa, conforme o caput do art. 701. 
+ 
+Trata-se de uma sanção premial: a lei oferece um benefício ao réu que satisfaz voluntariamente a obrigação no prazo, 
+evitando o prolongamento do processo. 
+ 
+Art. 700, § 1º O réu será isento do pagamento de custas processuais se cumprir o mandado no prazo. 
+ 
+Art. 338. Alegando o réu, na contestação, ser parte ilegítima ou não ser o responsável pelo prejuízo invocado, o juiz 
+facultará ao autor, em 15 (quinze) dias, a alteração da petição inicial para substituição do réu. 
+Parágrafo único. Realizada a substituição, o autor reembolsará as despesas e pagará os honorários ao procurador do 
+réu excluído, que serão fixados entre três e cinco por cento do valor da causa ou, sendo este irrisório, nos termos 
+do art. 85, § 8º. 
+ 
+Esse regime de cumprimento voluntário não se aplica à Fazenda Pública da mesma maneira, pois o pagamento de 
+quantia por ela devida deve observar o sistema constitucional de precatórios e requisições de pequeno valor. 
+
+ 
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+ 
+● PARCELAMENTO (arts. 916 e 701, § 5º, CPC) 
+ 
+O réu poderá reconhecer o crédito e requerer o parcelamento da dívida com fundamento no art. 916, aplicável à ação 
+monitória por expressa previsão do art. 701, § 5º. 
+ 
+No prazo para a apresentação dos embargos, o réu deverá depositar 30% do valor devido, acrescido de custas e 
+honorários advocatícios, e poderá requerer o pagamento do restante em até seis parcelas mensais, acrescidas de 
+correção monetária e juros de 1% ao mês. 
+ 
+Art. 701, § 5º Aplica-se à ação monitória, no que couber, o art. 916. 
+ 
+Art. 916. No prazo para embargos, reconhecendo o crédito do exequente e comprovando o depósito de trinta por 
+cento do valor em execução, acrescido de custas e de honorários de advogado, o executado poderá requerer que lhe 
+seja permitido pagar o restante em até 6 (seis) parcelas mensais, acrescidas de correção monetária e de juros de um 
+por cento ao mês. 
+§ 1º O exequente será intimado para manifestar-se sobre o preenchimento dos pressupostos do caput, e o juiz decidirá 
+o requerimento em 5 (cinco) dias. 
+§ 2º Enquanto não apreciado o requerimento, o executado terá de depositar as parcelas vincendas, facultado ao 
+exequente seu levantamento. 
+§ 3º Deferida a proposta, o exequente levantará a quantia depositada, e serão suspensos os atos executivos. 
+§ 4º Indeferida a proposta, seguir-se-ão os atos executivos, mantido o depósito, que será convertido em penhora. 
+§ 5º O não pagamento de qualquer das prestações acarretará cumulativamente: 
+I - o vencimento das prestações subsequentes e o prosseguimento do processo, com o imediato reinício dos atos 
+executivos; 
+II - a imposição ao executado de multa de dez por cento sobre o valor das prestações não pagas. 
+§ 6º A opção pelo parcelamento de que trata este artigo importa renúncia ao direito de opor embargos 
+§ 7º O disposto neste artigo não se aplica ao cumprimento da sentença. 
+ 
+A isenção de custas prevista no art. 701, § 1º, pressupõe o cumprimento integral do mandado no prazo. Por isso, não 
+se estende automaticamente ao réu que opta pelo parcelamento, o qual deverá depositar a entrada acrescida das 
+custas e dos honorários. 
+ 
+A opção pelo parcelamento importa o reconhecimento do crédito e a renúncia ao direito de apresentar embargos 
+monitórios, conforme o art. 916, § 6º. 
+
+ 
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+ 
+● INÉRCIA: conversão do mandado de pagamento em título judicial (701, § 2º, CPC) (ex vi legis - 
+s/fundamentação) (incidência de honorários) (natureza de sentença – rescisória e reexame necessário – 701, 
+§ 3º e 4º) (limitação da matéria na futura impugnação ao cumprimento – 525?) 
+ 
+O réu ficar inerte, o título executivo judicial será constituído de pleno direito, independentemente de qualquer 
+formalidade, nos termos do art. 701, § 2º, do CPC. 
+ 
+Essa constituição ocorre ex lege, isto é, por força da lei. 
+ 
+Não há propriamente a conversão do mandado de pagamento em outro mandado. O que ocorre é a constituição do 
+título executivo judicial, seguida do prosseguimento do processo na fase de cumprimento de sentença. O devedor 
+será, então, intimado para cumprir a obrigação, observando-se, no que couber, as regras aplicáveis ao cumprimento 
+de sentença. 
+ 
+Como não houve o cumprimento voluntário no prazo do mandado monitório, não se aplicam os benefícios previstos 
+no art. 701, caput e § 1º. Há, portanto, incidência dos honorários advocatícios correspondentes ao prosseguimento do 
+processo, sem prejuízo dos encargos próprios da fase de cumprimento de sentença. 
+ 
+Embora a constituição do título decorra automaticamente da lei e dispense sentença formal, o CPC atribui estabilidade 
+especial a esse resultado. O art. 701, § 3º, admite expressamente o ajuizamento de ação rescisória contra a decisão 
+que determinou a expedição do mandado quando, em razão da inércia do réu, ocorrer a constituição do título 
+executivo judicial. 
+ 
+Se a ré for a Fazenda Pública e não apresentar embargos, haverá remessa necessária nas hipóteses do art. 496 do CPC, 
+conforme determina o art. 701, § 4º. Somente depois será possível prosseguir conforme o regime de cumprimento de 
+sentença contra a Fazenda Pública. 
+  
+Discute-se se o devedor, réu na ação monitória, fica limitado às matérias do art. 525, § 1º, caso venha a apresentar 
+impugnação ao cumprimento de sentença. Em regra, formado um título judicial, o devedor é intimado para pagar e, 
+na fase de cumprimento de sentença, pode se defender por meio de impugnação. Contudo, essa defesa não é ampla: 
+somente são admitidas as matérias previstas no art. 525, § 1º. Se o devedor alegar questão fora desse rol, o juiz não 
+conhecerá da alegação. 
+ 
+
+ 
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+A dificuldade surge porque, na ação monitória, o título executivo judicial pode se formar não por sentença, mas 
+automaticamente, em razão da inércia do devedor e por força da lei. Se ele não apresenta defesa, o título se constitui 
+sem que tenha havido contraditório na fase de conhecimento. Por isso, questiona-se se, no cumprimento desse título 
+judicial formado automaticamente, também se aplicaria a limitação de matérias do art. 525, § 1º. 
+ 
+A questão é controvertida na doutrina. Para o professor, não há diferença relevante entre o título judicial formado por 
+sentença e aquele constituído por efeito legal da inércia do devedor. Assim, na execução do título monitório, a defesa 
+do devedor deve observar o art. 525, § 1º, ficando restrita às matérias ali previstas. Do contrário, o réu poderia 
+simplesmente deixar de se defender na monitória para, depois, discutir livremente qualquer matéria no cumprimento 
+de sentença. Ainda assim, há autores respeitados que defendem posição diversa. 
+ 
+BLOCO 03 
+ 
+● EMBARGOS AO MANDADO MONITÓRIO (702 CPC) 
+ 
+O réu também poderá apresentar embargos monitórios no prazo de 15 dias, independentemente de prévia segurança 
+do juízo. Por meio deles, poderá alegar toda matéria que seria admissível como defesa no procedimento comum, 
+conforme será estudado adiante. 
+ 
+Art. 702. Independentemente de prévia segurança do juízo, o réu poderá opor, nos próprios autos, no prazo previsto 
+no art. 701, embargos à ação monitória. 
+§ 1º Os embargos podem se fundar em matéria passível de alegação como defesa no procedimento comum. 
+§ 2º Quando o réu alegar que o autor pleiteia quantia superior à devida, cumprir-lhe-á declarar de imediato o valor 
+que entende correto, apresentando demonstrativo discriminado e atualizado da dívida. 
+§ 3º Não apontado o valor correto ou não apresentado o demonstrativo, os embargos serão liminarmente rejeitados, 
+se esse for o seu único fundamento, e, se houver outro fundamento, os embargos serão processados, mas o juiz deixará 
+de examinar a alegação de excesso. 
+§ 4º A oposição dos embargos suspende a eficácia da decisão referida no caput do art. 701 até o julgamento em 
+primeiro grau. 
+§ 5º O autor será intimado para responder aos embargos no prazo de 15 (quinze) dias. 
+§ 6º Na ação monitória admite-se a reconvenção, sendo vedado o oferecimento de reconvenção à reconvenção. 
+§ 7º A critério do juiz, os embargos serão autuados em apartado, se parciais, constituindo-se de pleno direito o título 
+executivo judicial em relação à parcela incontroversa. 
+§ 8º Rejeitados os embargos, constituir-se-á de pleno direito o título executivo judicial, prosseguindo-se o processo 
+em observância ao disposto no Título II do Livro I da Parte Especial, no que for cabível. 
+
+ 
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+§ 9º Cabe apelação contra a sentença que acolhe ou rejeita os embargos. 
+§ 10. O juiz condenará o autor de ação monitória proposta indevidamente e de má-fé ao pagamento, em favor do réu, 
+de multa de até dez por cento sobre o valor da causa. 
+§ 11. O juiz condenará o réu que de má-fé opuser embargos à ação monitória ao pagamento de multa de até dez por 
+cento sobre o valor atribuído à causa, em favor do autor. 
+ 
+e) Embargos ao mandado monitórios (702 CPC) 
+ 
+● Natureza jurídica: resposta (reconvenção) § 6º X ação § 8º 
+ 
+Discute-se se os embargos monitórios possuem natureza jurídica de defesa, semelhante à contestação, ou de ação 
+autônoma de natureza desconstitutiva, destinada a impedir ou desconstituir a formação do título executivo judicial. 
+ 
+O CPC apresenta elementos que permitem sustentar as duas posições. 
+ 
+De um lado, o § 6º do art. 702 aproxima os embargos monitórios de uma resposta do réu, pois admite a apresentação 
+de reconvenção: 
+ 
+Art. 702, § 6º. Na ação monitória admite-se a reconvenção, sendo vedado o oferecimento de reconvenção à 
+reconvenção. 
+ 
+No sistema processual brasileiro, a reconvenção é apresentada pelo réu juntamente com a contestação. A 
+possibilidade de reconvir, portanto, reforça a compreensão de que os embargos monitórios possuem natureza de 
+defesa. 
+ 
+De outro lado, o § 8º confere aos embargos tratamento semelhante ao de uma ação autônoma: 
+ 
+Art. 702, § 8º. Rejeitados os embargos, constituir-se-á de pleno direito o título executivo judicial, prosseguindo-se o 
+processo em observância ao disposto no Título II do Livro I da Parte Especial, no que for cabível. 
+ 
+Ao prever uma sentença que acolhe ou rejeita especificamente os embargos, a lei oferece fundamento para a corrente 
+que lhes atribui natureza de ação desconstitutiva.  
+ 
+Não existe consenso doutrinário sobre a natureza jurídica dos embargos monitórios.  
+ 
+
+ 
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+● Processamento nos mesmos autos (caput) – petição nos mesmos autos 
+● Sem garantia do juízo (caput) 
+● Amplitude da matéria (§ 1º) 
+ 
+A ação monitória não possui natureza executiva. Por essa razão, os embargos monitórios possuem cognição ampla. O 
+réu poderá alegar qualquer matéria de defesa que seria admissível no procedimento comum 
+ 
+Art. 702, § 1º Os embargos podem se fundar em matéria passível de alegação como defesa no procedimento comum. 
+ 
+● Alegação de excesso de cobrança (§§ 2º e 3º) 
+ 
+O réu poderá alegar nos embargos monitórios que o autor está cobrando quantia superior à efetivamente devida. 
+ 
+Nesse caso, não basta formular uma alegação genérica, deverá indicar, desde logo, o valor que considera correto e 
+apresentar demonstrativo discriminado e atualizado da dívida  
+ 
+Art. 702, § 2º Quando o réu alegar que o autor pleiteia quantia superior à devida, cumprir-lhe-á declarar de imediato 
+o valor que entende correto, apresentando demonstrativo discriminado e atualizado da dívida. 
+§ 3º Não apontado o valor correto ou não apresentado o demonstrativo, os embargos serão liminarmente rejeitados, 
+se esse for o seu único fundamento, e, se houver outro fundamento, os embargos serão processados, mas o juiz deixará 
+de examinar a alegação de excesso. 
+ 
+Se o réu não indicar o valor correto ou não apresentar a memória de cálculo, haverá duas consequências possíveis: 
+i) 
+Se essa for a única matéria dos embargos, eles serão liminarmente rejeitados;  
+ii) Se houver outros fundamentos, os embargos serão processados, mas o juiz não examinará a alegação de 
+cobrança excessiva. 
+ 
+● Efeito suspensivo só até SENTENÇA desacolhendo em 1º grau (§§ 4º, 8º e 9º) – APELAÇÃO SEM EFEITO 
+SUSPENSIVO  
+ 
+No procedimento comum, a apelação é recebida, em regra, com efeito suspensivo. Isso significa que, enquanto o 
+recurso não for julgado, a sentença não produzirá imediatamente seus efeitos, ressalvadas as hipóteses previstas em 
+lei. 
+ 
+
+ 
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+Na ação monitória, a oposição dos embargos suspende a eficácia do mandado monitório apenas até o julgamento em 
+primeiro grau. Contudo, se s embargos forem rejeitados, constitui-se de pleno direito o título executivo judicial: 
+ 
+Art. 702, § 4º A oposição dos embargos suspende a eficácia da decisão referida no caput do art. 701 até o julgamento 
+em primeiro grau. (...) 
+§ 8º Rejeitados os embargos, constituir-se-á de pleno direito o título executivo judicial, prosseguindo-se o processo 
+em observância ao disposto no Título II do Livro I da Parte Especial, no que for cabível. 
+§ 9º Cabe apelação contra a sentença que acolhe ou rejeita os embargos. 
+ 
+Assim, embora caiba apelação contra a sentença que acolhe ou rejeita os embargos, conforme o § 9º, esse recurso 
+não possui efeito suspensivo automático quando os embargos são rejeitados. Assim, a interposição da apelação não 
+impede o início imediato do cumprimento provisório da sentença. 
+ 
+● Contraditório (15 dias) 
+ 
+O autor da ação monitória será intimado para apresentar resposta ao mandado monitório.  
+ 
+● Litigância de má-fé (§§ 10 e 11) 
+ 
+O art. 702 prevê sanções específicas para o autor que propõe indevidamente a ação monitória de má-fé e para o réu 
+que, também de má-fé, apresenta embargos monitórios: 
+ 
+Art. 702, § 10. O juiz condenará o autor de ação monitória proposta indevidamente e de má-fé ao pagamento, em 
+favor do réu, de multa de até dez por cento sobre o valor da causa. 
+§ 11. O juiz condenará o réu que de má-fé opuser embargos à ação monitória ao pagamento de multa de até dez por 
+cento sobre o valor atribuído à causa, em favor do autor. 
+ 
+A aplicação dessas multas não decorre automaticamente da improcedência da ação monitória ou da rejeição dos 
+embargos. É necessário demonstrar a conduta desleal da parte, enquadrada em alguma das hipóteses de litigância de 
+má-fé previstas no art. 80 do CPC. 
+ 
+As regras específicas do art. 702, §§ 10 e 11, devem ser interpretadas em conjunto com os arts. 80 e 81 do CPC. 
+ 
+● Sucumbência (art. 85 CPC) 
+ 
+
+ 
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+O julgamento dos embargos monitórios submete-se às regras gerais de sucumbência previstas no art. 85 do CPC. 
+ 
+Se os embargos forem acolhidos e a pretensão monitória for julgada improcedente, o autor será condenado ao 
+pagamento de honorários advocatícios em favor do advogado do réu. Em regra, esses honorários serão fixados entre 
+10% e 20% sobre o valor da condenação, do proveito econômico obtido ou, quando não for possível mensurá-lo, sobre 
+o valor atualizado da causa. 
+ 
+Da mesma forma, se os embargos forem rejeitados, o réu será condenado ao pagamento de honorários sucumbenciais 
+em favor do advogado do autor. 
+ 
+6. Embargos de terceiros 
+ 
+6.1. Conceito (674 - exemplos: 674, § 2º e 792, § 4o) e diferenças 
+ 
+No curso de um processo, podem ser determinadas medidas constritivas, como a penhora, o arresto, o sequestro, a 
+busca e apreensão ou a indisponibilidade de bens. Em regra, essas medidas devem recair sobre o patrimônio das partes 
+do processo. 
+ 
+Pode ocorrer, contudo, que a ordem judicial alcance ou ameace alcançar bem pertencente a terceiro, isto é, a pessoa 
+que não integra a relação processual. Nessa situação, os embargos de terceiro constituem o instrumento processual 
+adequado para impedir ou desfazer a constrição indevida. 
+ 
+Art. 674. Quem, não sendo parte no processo, sofrer constrição ou ameaça de constrição sobre bens que possua ou 
+sobre os quais tenha direito incompatível com o ato constritivo, poderá requerer seu desfazimento ou sua inibição por 
+meio de embargos de terceiro. 
+ 
+Exemplos: 
+ 
+Art. 674, § 2º Considera-se terceiro, para ajuizamento dos embargos: 
+I - o cônjuge ou companheiro, quando defende a posse de bens próprios ou de sua meação, ressalvado o disposto 
+no art. 843; 
+II - o adquirente de bens cuja constrição decorreu de decisão que declara a ineficácia da alienação realizada em fraude 
+à execução; 
+III - quem sofre constrição judicial de seus bens por força de desconsideração da personalidade jurídica, de cujo 
+incidente não fez parte; 
+
+ 
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+ 
+Os embargos de terceiro podem, portanto, ter duas finalidades: 
+● Preventiva: impedir a realização de uma constrição judicial iminente; 
+● Repressiva: desfazer uma constrição que já tenha sido efetivada. 
+ 
+Embargos de terceiro X Embargos à execução (art. 914 do CPC)  
+ 
+Legitimidade:  
+● Embargos de terceiro: são opostos por quem não integra o processo, mas sofre ou corre o risco de sofrer 
+constrição sobre bem que possua ou sobre o qual tenha direito incompatível com o ato constritivo.  
+● Embargos à execução: são opostos pelo executado, isto é, por quem integra o processo de execução no polo 
+passivo. 
+ 
+Objeto:  
+● Embargos de terceiro: destinam-se especificamente a impedir ou desfazer a constrição judicial incidente sobre 
+determinado bem.  
+● Embargos à execução: constituem o principal meio de defesa do executado na execução. Por meio deles, o 
+devedor poderá apresentar defesa de conteúdo amplo, conforme o art. 917 do CPC.  
+ 
+Embargos de terceiro X Ações possessórias (reintegração de posse, manutenção de posse e interdito proibitório) 
+ 
+Tanto os embargos de terceiro quanto as ações possessórias podem ser utilizados para proteger a posse. A escolha do 
+instrumento adequado depende, sobretudo, da origem do ato que ameaça ou viola a posse. 
+ 
+Se a turbação, o esbulho ou a ameaça decorrer de uma ordem judicial proferida em processo do qual o possuidor não 
+participa, a medida adequada será a oposição de embargos de terceiro. É o que ocorre, por exemplo, quando o juiz 
+determina a penhora, a indisponibilidade, a arrecadação, o bloqueio ou a apreensão de bem que se encontra na posse 
+de terceiro. 
+ 
+Por outro lado, se a violação ou ameaça à posse decorrer de ato material praticado por um particular, sem origem em 
+ordem judicial, serão cabíveis as ações possessórias 
+ 
+BLOCO 04 
+ 
+6.2. Natureza autônoma (676, caput)  
+
+ 
+ 
+ 
+20 
+www.g7juridico.com.br 
+ 
+ 
+Os embargos de terceiro são uma ação autônoma – processo de conhecimento de rito especial – àquela onde ordenada 
+a constrição.  
+ 
+Art. 676. Os embargos serão distribuídos por dependência ao juízo que ordenou a constrição e autuados em apartado. 
+ 
+6.3. Competência (funcional) (676, caput) (s.46/STJ e 676§) (109 I CF) 
+ 
+Como regra geral, os embargos de terceiro devem ser distribuídos por dependência ao juízo que determinou a 
+constrição e autuados em apartado. Trata-se de hipótese de competência funcional e, portanto, absoluta. Isso ocorre 
+porque o juízo responsável pelo processo principal também deve examinar se a constrição nele determinada poderá 
+ser mantida sobre o bem do terceiro. 
+ 
+Exceções: 
+ 
+● Execução por carta  
+ 
+A execução por carta ocorre quando o juízo responsável pelo processo expede carta precatória para que o juízo do 
+local em que se encontram os bens pratique atos executivos, como a penhora e a expropriação. 
+ 
+Se a constrição atingir bem pertencente a terceiro, este poderá opor embargos de terceiro. Para identificar o juízo 
+competente para julgá-los, é necessário verificar quem indicou o bem constrito e se a carta precatória já foi devolvida: 
+ 
+Art. 676, Parágrafo único. Nos casos de ato de constrição realizado por carta, os embargos serão oferecidos no juízo 
+deprecado, salvo se indicado pelo juízo deprecante o bem constrito ou se já devolvida a carta. 
+ 
+Portanto: 
+o Se o bem tiver sido especificamente indicado pelo juízo deprecante, os embargos serão julgados por ele; 
+o Se o bem tiver sido localizado e escolhido pelo juízo deprecado, os embargos serão julgados por este enquanto 
+a carta permanecer sob sua responsabilidade; 
+o Se a carta já tiver sido devolvida, a competência será do juízo deprecante, ainda que o bem tenha sido 
+escolhido pelo juízo deprecado. 
+ 
+Exemplo 1 — Bem indicado pelo juízo deprecante: o Juízo 1 expede carta precatória ao Juízo 2 e determina 
+especificamente a penhora de determinado imóvel. O Juízo 2 apenas cumpre a ordem e realiza a penhora. 
+
+ 
+ 
+ 
+21 
+www.g7juridico.com.br 
+ 
+Posteriormente, verifica-se que o imóvel pertence a terceiro. Nesse caso, os embargos de terceiro serão julgados pelo 
+Juízo 1, pois o bem constrito foi indicado pelo juízo deprecante. 
+ 
+Exemplo 2 — Bem escolhido pelo juízo deprecado: o Juízo 1 expede carta precatória para que o Juízo 2 pesquise o 
+patrimônio do executado e penhore bens suficientes para satisfazer o crédito, sem indicar um bem específico. O Juízo 
+2 localiza e determina a penhora de um imóvel que pertence a terceiro. Enquanto a carta precatória não tiver sido 
+devolvida, o Juízo 2 será competente para julgar os embargos de terceiro, pois foi ele quem escolheu o bem e 
+determinou concretamente a constrição. Se, contudo, o Juízo 2 realizar a penhora e devolver imediatamente a carta 
+precatória ao Juízo 1, a competência para julgar os embargos passará a ser do juízo deprecante. 
+ 
+Súmula 46, STJ. Na execução por carta, os embargos do devedor serão decididos no juízo deprecante, salvo se 
+versarem unicamente vícios ou defeitos da penhora, avaliação ou alienação dos bens. 
+ 
+● Hipóteses de competência da justiça federal do art. 109, inciso I, CF.  
+ 
+Art. 109. Aos juízes federais compete processar e julgar: 
+I - as causas em que a União, entidade autárquica ou empresa pública federal forem interessadas na condição de 
+autoras, rés, assistentes ou oponentes, exceto as de falência, as de acidentes de trabalho e as sujeitas à Justiça Eleitoral 
+e à Justiça do Trabalho; 
+ 
+Imagine-se uma execução em trâmite perante a Justiça Estadual, na qual seja penhorado um imóvel financiado pela 
+Caixa Econômica Federal. Se a Caixa, empresa pública federal, alegar possuir direito incompatível com a constrição, 
+poderá opor embargos de terceiro perante o juízo estadual que determinou a penhora. O juízo estadual, ao tomar 
+conhecimento dos embargos, deverá suspender os atos expropriatórios relacionados ao bem e remeter os embargos 
+à Justiça Federal, competente para processá-los e julgá-los em razão da presença da empresa pública federal. 
+ 
+6.4. Prazo (675):  792, § 4º não prejudica (Resp 2082253-PR) 
+ 
+O art. 675 do CPC estabelece dois prazos para a oposição dos embargos de terceiro, conforme a constrição tenha 
+ocorrido no processo de conhecimento ou no processo de execução: 
+ 
+Art. 675. Os embargos podem ser opostos a qualquer tempo no processo de conhecimento enquanto não transitada 
+em julgado a sentença e, no cumprimento de sentença ou no processo de execução, até cinco dias depois da 
+adjudicação, da alienação por iniciativa particular ou da arrematação, mas sempre antes da assinatura da respectiva 
+carta.  
+
+ 
+ 
+ 
+22 
+www.g7juridico.com.br 
+ 
+ 
+Se a constrição tiver sido determinada no processo de conhecimento, os embargos de terceiro poderão ser opostos a 
+qualquer tempo enquanto não houver o trânsito em julgado da sentença. 
+ 
+Se a constrição tiver sido determinada no cumprimento de sentença ou no processo de execução, os embargos 
+poderão ser opostos até cinco dias após a expropriação do bem constrito (adjudicação, alienação, arrematação). Os 
+embargos deverão ser apresentados antes da assinatura da respectiva carta. 
+ 
+Depois desse momento, não será mais possível utilizar os embargos de terceiro para desfazer a constrição. O terceiro 
+prejudicado deverá recorrer às vias autônomas cabíveis, inclusive para buscar a reparação das perdas e dos danos 
+sofridos. 
+ 
+Intimação do terceiro adquirente (art. 792, § 4º, do CPC) 
+ 
+Antes de reconhecer a fraude à execução, o juiz deverá intimar o terceiro adquirente, que poderá apresentar embargos 
+de terceiro no prazo de 15 dias: 
+ 
+Art. 792, § 4º Antes de declarar a fraude à execução, o juiz deverá intimar o terceiro adquirente, que, se quiser, poderá 
+opor embargos de terceiro, no prazo de 15 (quinze) dias. 
+ 
+Há controvérsia sobre a relação entre o prazo especial previsto no art. 792, § 4º, e o prazo geral do art. 675 do CPC. 
+ 
+Para o professor, o art. 792, § 4º, estabelece uma exceção ao art. 675. Quando intimado antes do reconhecimento da 
+fraude à execução, o terceiro adquirente dispõe do prazo especial de 15 dias para opor embargos de terceiro. Se não 
+exercer essa faculdade dentro do prazo, não poderá posteriormente invocar o art. 675 para apresentar os embargos, 
+pois terá ocorrido a preclusão. 
+ 
+O STJ, entretanto, em julgamento de Turma e sem caráter vinculante, adotou entendimento diferente. Segundo o 
+Tribunal, o prazo de 15 dias previsto no art. 792, § 4º, destina-se à oposição de embargos de terceiro preventivos, uma 
+vez que, nesse momento, a fraude à execução ainda não foi reconhecida e a constrição ainda não se concretizou. 
+ 
+Se o terceiro não apresentar os embargos preventivos nesse prazo, isso não impede que, após o reconhecimento da 
+fraude e a efetivação da constrição, apresente embargos de terceiro repressivos, observando o prazo previsto no art. 
+675 do CPC. 
+ 
+
+ 
+ 
+ 
+23 
+www.g7juridico.com.br 
+ 
+6.5. Legitimidade passiva (677, § 4º) 
+ 
+Nos embargos de terceiro, será legitimado passivo aquele a quem o ato de constrição aproveita. Em regra, essa posição 
+será ocupada pelo autor ou exequente do processo principal, que se beneficia da medida constritiva. 
+ 
+Art. 677, § 4º Será legitimado passivo o sujeito a quem o ato de constrição aproveita, assim como o será seu adversário 
+no processo principal quando for sua a indicação do bem para a constrição judicial. 
+ 
+O dispositivo também prevê uma situação menos frequente: se o bem atingido tiver sido indicado à constrição pelo 
+adversário daquele que dela se beneficia, ambos deverão integrar o polo passivo dos embargos de terceiro. 
+ 
+Por exemplo, em uma execução, o exequente é o beneficiário da penhora e, por isso, possui legitimidade passiva. Se, 
+contudo, o próprio executado tiver indicado à penhora um bem pertencente a terceiro, também deverá figurar como 
+réu nos embargos. 
+ 
+6.6. Procedimento (677, §§, 678 e 679) e sentença (natureza) 
+ 
+Os embargos de terceiro seguem procedimento especial, disciplinado pelos arts. 677, 678 e 679 do CPC. A 
+especialidade do rito decorre de algumas particularidades. 
+ 
+● Petição inicial e rol de testemunhas 
+ 
+Na petição inicial, o embargante deverá apresentar prova sumária de sua posse ou de seu domínio e de sua qualidade 
+de terceiro, juntando documentos e indicando o rol de testemunhas: 
+ 
+Art. 677. Na petição inicial, o embargante fará a prova sumária de sua posse ou de seu domínio e da qualidade de 
+terceiro, oferecendo documentos e rol de testemunhas. 
+ 
+Nos embargos de terceiro, o rol de testemunhas deverá ser apresentado com a petição inicial. 
+ 
+● Ausência da audiência de conciliação do art. 334 do CPC 
+ 
+No procedimento dos embargos de terceiro, não há audiência de conciliação ou mediação nos moldes do art. 334 do 
+CPC. O embargado será citado diretamente para apresentar contestação no prazo de 15 dias. 
+ 
+
+ 
+ 
+ 
+24 
+www.g7juridico.com.br 
+ 
+● Citação na pessoa do advogado 
+ 
+Se o embargado possuir advogado constituído nos autos do processo principal, a citação será realizada na pessoa desse 
+profissional: 
+ 
+Art. 677, § 3º. A citação será pessoal, se o embargado não tiver procurador constituído nos autos da ação principal. 
+ 
+● Tutela provisória (art. 678 do CPC) 
+ 
+É possível conceder tutela provisória para suspender imediatamente os efeitos da constrição e, conforme o caso, 
+assegurar ao embargante a manutenção ou a restituição provisória da posse do bem: 
+ 
+Art. 678. A decisão que reconhecer suficientemente provado o domínio ou a posse determinará a suspensão das 
+medidas constritivas sobre os bens litigiosos objeto dos embargos, bem como a manutenção ou a reintegração 
+provisória da posse, se o embargante a houver requerido. 
+ 
+Parágrafo único. O juiz poderá condicionar a ordem de manutenção ou de reintegração provisória de posse à prestação 
+de caução pelo requerente, ressalvada a impossibilidade da parte economicamente hipossuficiente. 
+ 
+Essa medida possui natureza de tutela provisória da evidência, pois sua concessão se fundamenta na prova suficiente 
+do domínio ou da posse, sem que o art. 678 exija demonstração de perigo de dano. 
+ 
+● Aplicação subsidiária do procedimento comum 
+ 
+O embargado terá prazo de 15 dias para apresentar contestação. Depois disso, o processo seguirá o procedimento 
+comum: 
+ 
+Art. 679. Os embargos poderão ser contestados no prazo de 15 (quinze) dias, findo o qual se seguirá o procedimento 
+comum. 
+ 
+Assim, após as etapas especiais previstas nos arts. 677 a 679, cessam as particularidades do rito e passam a ser 
+aplicadas as regras gerais do procedimento comum. 
+ 
+● Natureza da sentença 
+ 
+
+ 
+ 
+ 
+25 
+www.g7juridico.com.br 
+ 
+Há divergência na doutrina quanto à natureza da sentença. Alguns defendem que a sentença que acolhe os embargos 
+de terceiro possui natureza desconstitutiva, pois desfaz o ato de constrição judicial que recaiu indevidamente sobre o 
+bem do terceiro. Entretanto, outros sustentam que a sentença tem natureza declaratória. 
+ 
+BLOCO 05 
+ 
+6.7. Súmulas STJ  
+ 
+ 
+a) Súmulas 84 (compromisso particular) e 303 (sucumbência) 
+ 
+Súmula 84, STJ. É admissível a oposição de embargos de terceiro fundados em alegação de posse advinda do 
+compromisso de compra e venda de imóvel, ainda que desprovido do registro. 
+ 
+Súmula 303, STJ. Em embargos de terceiro, quem deu causa à constrição indevida deve arcar com os honorários 
+advocatícios. 
+ 
+b) Súmula 134 do STJ e art. 842 CPC (cônjuge: embargos à execução e de terceiro) (843 CPC) 
+ 
+Súmula 134, STJ. Embora intimado da penhora em imóvel do casal, o cônjuge do executado pode opor embargos de 
+terceiro para defesa de sua meação. 
+ 
+A hipótese diz respeito à penhora de bem imóvel ou de direito real sobre imóvel. 
+ 
+Nos termos do art. 842 do CPC, quando a penhora recair sobre bem imóvel ou direito real sobre imóvel, o cônjuge do 
+executado também deverá ser intimado, salvo se o casamento tiver sido celebrado sob o regime de separação absoluta 
+de bens: 
+ 
+Art. 842. Recaindo a penhora sobre bem imóvel ou direito real sobre imóvel, será intimado também o cônjuge do 
+executado, salvo se forem casados em regime de separação absoluta de bens. 
+ 
+Com a intimação da penhora, o cônjuge passa a ter legitimidade para apresentar embargos à execução. Ao mesmo 
+tempo, como não é o devedor, permanece terceiro em relação à obrigação executada e pode apresentar embargos de 
+terceiro para defender a sua meação. 
+ 
+
+ 
+ 
+ 
+26 
+www.g7juridico.com.br 
+ 
+Assim, o instrumento adequado dependerá da matéria que o cônjuge pretende discutir: se quiser defender 
+exclusivamente a sua meação, poderá opor embargos de terceiro; se quiser discutir a própria execução, alegando, por 
+exemplo, a inexistência, inexigibilidade ou extinção da obrigação, poderá apresentar embargos à execução. 
+ 
+O cônjuge, portanto, pode ter legitimidade para ambas as medidas, embora cada uma possua finalidade distinta. 
+ 
+Art. 843. Tratando-se de penhora de bem indivisível, o equivalente à quota-parte do coproprietário ou do cônjuge 
+alheio à execução recairá sobre o produto da alienação do bem. 
+§ 1º É reservada ao coproprietário ou ao cônjuge não executado a preferência na arrematação do bem em igualdade 
+de condições. 
+§ 2º Não será levada a efeito expropriação por preço inferior ao da avaliação na qual o valor auferido seja incapaz de 
+garantir, ao coproprietário ou ao cônjuge alheio à execução, o correspondente à sua quota-parte calculado sobre o 
+valor da avaliação. 
+ 
+c) Súmula 195 do STJ (reconhecimento de fraude contra credores) 
+ 
+Súmula 195, STJ. Em embargos de terceiro não se anula ato jurídico, por fraude contra credores. 
+ 
+O juízo dos embargos de terceiro pode pronunciar a fraude contra credores, porém, isso não anula o ato, apenas o 
+torna ineficaz. A fraude contra credores não pode ser reconhecida incidentalmente em embargos de terceiro. Para 
+desconstituir o negócio jurídico fraudulento, o credor deve ajuizar ação própria, denominada ação pauliana, na qual 
+deverão ser demonstrados os requisitos da fraude. 
+ 
+EXECUÇÃO DE TÍTULO EXTRAJUDICIAL 
+ 
+ALERTA – Arts. 771 e 513 do CPC 
+ 
+Aplicação integrada, no que for compatível, das regras da execução ao cumprimento de sentença 
+ 
+1. Princípios da execução (aplicável ao cumprimento – 771 CPC) 
+ 
+Art. 771. Este Livro regula o procedimento da execução fundada em título extrajudicial, e suas disposições aplicam-se, 
+também, no que couber, aos procedimentos especiais de execução, aos atos executivos realizados no procedimento 
+de cumprimento de sentença, bem como aos efeitos de atos ou fatos processuais a que a lei atribuir força executiva. 
+Parágrafo único. Aplicam-se subsidiariamente à execução as disposições do Livro I da Parte Especial. 
+
+ 
+ 
+ 
+27 
+www.g7juridico.com.br 
+ 
+ 
+1.1. Nulla executio sine titulo (783 e 803, I, CPC)  
+ 
+Não há execução, seja de título judicial ou extrajudicial, sem que o credor tenha título executivo.  
+ 
+Alguns autores sustentam que o art. 701, § 2º, do CPC, relativo à ação monitória, constituiria uma exceção. O professor, 
+contudo, entende que não há propriamente uma exceção, pois também se trata de hipótese de título executivo, 
+embora ex lege. 
+ 
+Art. 783. A execução para cobrança de crédito fundar-se-á sempre em título de obrigação certa, líquida e exigível. 
+ 
+Art. 803. É nula a execução se: 
+I - o título executivo extrajudicial não corresponder a obrigação certa, líquida e exigível; 
+ 
+1.2. Máxima efetividade (797 CPC) (774, 840, etc) 
+ 
+Art. 797. Ressalvado o caso de insolvência do devedor, em que tem lugar o concurso universal, realiza-se a execução 
+no interesse do exequente que adquire, pela penhora, o direito de preferência sobre os bens penhorados. 
+Parágrafo único. Recaindo mais de uma penhora sobre o mesmo bem, cada exequente conservará o seu título de 
+preferência. 
+ 
+Por força do princípio do resultado, previsto no art. 797 do CPC, a execução realiza-se no interesse do exequente. Com 
+a penhora, o credor adquire preferência sobre o produto obtido com a expropriação do bem, observada a ordem legal 
+de preferência. 
+ 
+Art. 774. Considera-se atentatória à dignidade da justiça a conduta comissiva ou omissiva do executado que: 
+I - frauda a execução; 
+II - se opõe maliciosamente à execução, empregando ardis e meios artificiosos; 
+III - dificulta ou embaraça a realização da penhora; 
+IV - resiste injustificadamente às ordens judiciais; 
+V - intimado, não indica ao juiz quais são e onde estão os bens sujeitos à penhora e os respectivos valores, nem exibe 
+prova de sua propriedade e, se for o caso, certidão negativa de ônus. 
+Parágrafo único. Nos casos previstos neste artigo, o juiz fixará multa em montante não superior a vinte por cento do 
+valor atualizado do débito em execução, a qual será revertida em proveito do exequente, exigível nos próprios autos 
+do processo, sem prejuízo de outras sanções de natureza processual ou material. 
+
+ 
+ 
+ 
+28 
+www.g7juridico.com.br 
+ 
+ 
+Art. 840. Serão preferencialmente depositados: 
+I - as quantias em dinheiro, os papéis de crédito e as pedras e os metais preciosos, no Banco do Brasil, na Caixa 
+Econômica Federal ou em banco do qual o Estado ou o Distrito Federal possua mais da metade do capital social 
+integralizado, ou, na falta desses estabelecimentos, em qualquer instituição de crédito designada pelo juiz 
+II - os móveis, os semoventes, os imóveis urbanos e os direitos aquisitivos sobre imóveis urbanos, em poder do 
+depositário judicial; 
+III - os imóveis rurais, os direitos aquisitivos sobre imóveis rurais, as máquinas, os utensílios e os instrumentos 
+necessários ou úteis à atividade agrícola, mediante caução idônea, em poder do executado. 
+§ 1º No caso do inciso II do caput, se não houver depositário judicial, os bens ficarão em poder do exequente. 
+§ 2º Os bens poderão ser depositados em poder do executado nos casos de difícil remoção ou quando anuir o 
+exequente. 
+§ 3º As joias, as pedras e os objetos preciosos deverão ser depositados com registro do valor estimado de resgate. 
+ 
+1.3. Menor sacrifício (805 CPC) (891, 916, etc) 
+ 
+Art. 805. Quando por vários meios o exequente puder promover a execução, o juiz mandará que se faça pelo modo 
+menos gravoso para o executado. 
+Parágrafo único. Ao executado que alegar ser a medida executiva mais gravosa incumbe indicar outros meios mais 
+eficazes e menos onerosos, sob pena de manutenção dos atos executivos já determinados. 
+ 
+O princípio da menor onerosidade é subordinado ao princípio do resultado, segundo o qual a execução se realiza no 
+interesse do exequente. Assim, havendo mais de um meio executivo igualmente eficaz para a satisfação do crédito, 
+deve-se optar por aquele que cause menor sacrifício ao executado. 
+ 
+A aplicação desse princípio pressupõe, portanto, a existência de meios executivos alternativos que sejam igualmente 
+adequados e eficazes para o credor. 
+ 
+Por outro lado, existem dispositivos que protegem o executado sob a perspectiva do princípio do menor sacrifício. Um 
+deles é o art. 891 do CPC, que proíbe, na alienação judicial do bem penhorado, a aceitação de lance por preço vil:  
+ 
+Art. 891. Não será aceito lance que ofereça preço vil. 
+Parágrafo único. Considera-se vil o preço inferior ao mínimo estipulado pelo juiz e constante do edital, e, não tendo 
+sido fixado preço mínimo, considera-se vil o preço inferior a cinquenta por cento do valor da avaliação. 
+ 
+
+ 
+ 
+ 
+29 
+www.g7juridico.com.br 
+ 
+Assim, será considerado vil o lance inferior ao preço mínimo estabelecido pelo juiz e indicado no edital. Caso não tenha 
+sido fixado um preço mínimo, será vil o lance inferior a 50% do valor de avaliação do bem. 
+ 
+Essa regra evita que o patrimônio do executado seja expropriado por valor excessivamente baixo, sem proporcionar 
+uma satisfação proporcional do crédito. 
+ 
+Outro exemplo é o art. 916 do CPC, que permite ao executado requerer o parcelamento do débito na execução de 
+título extrajudicial:  
+ 
+Art. 916. No prazo para embargos, reconhecendo o crédito do exequente e comprovando o depósito de trinta por 
+cento do valor em execução, acrescido de custas e de honorários de advogado, o executado poderá requerer que lhe 
+seja permitido pagar o restante em até 6 (seis) parcelas mensais, acrescidas de correção monetária e de juros de um 
+por cento ao mês. 
+§ 1º O exequente será intimado para manifestar-se sobre o preenchimento dos pressupostos do caput , e o juiz 
+decidirá o requerimento em 5 (cinco) dias. 
+§ 2º Enquanto não apreciado o requerimento, o executado terá de depositar as parcelas vincendas, facultado ao 
+exequente seu levantamento. 
+§ 3º Deferida a proposta, o exequente levantará a quantia depositada, e serão suspensos os atos executivos. 
+§ 4º Indeferida a proposta, seguir-se-ão os atos executivos, mantido o depósito, que será convertido em penhora. 
+§ 5º O não pagamento de qualquer das prestações acarretará cumulativamente: 
+I - o vencimento das prestações subsequentes e o prosseguimento do processo, com o imediato reinício dos atos 
+executivos; 
+II - a imposição ao executado de multa de dez por cento sobre o valor das prestações não pagas. 
+§ 6º A opção pelo parcelamento de que trata este artigo importa renúncia ao direito de opor embargos 
+§ 7º O disposto neste artigo não se aplica ao cumprimento da sentença. 
+ 
+1.4. Patrimonialidade (art. 789 CPC)  
+ 
+Art. 789. O devedor responde com todos os seus bens presentes e futuros para o cumprimento de suas obrigações, 
+salvo as restrições estabelecidas em lei. 
+ 
+Se o devedor não possuir bens penhoráveis, em regra, não será possível prosseguir com os atos expropriatórios. 
+Atualmente, essa limitação é mitigada pela possibilidade de adoção de medidas executivas atípicas, nos termos do art. 
+139, IV, do CPC, destinadas a induzir o devedor ao cumprimento da obrigação. 
+ 
+
+ 
+ 
+ 
+30 
+www.g7juridico.com.br 
+ 
+Essas medidas não instituem um modelo de responsabilidade pessoal ou corporal. Sua finalidade é pressionar 
+legitimamente o devedor a cumprir a obrigação ou revelar a existência de patrimônio que possa satisfazer o crédito. 
+Por isso, mesmo com a adoção de medidas executivas atípicas, permanece a regra de que a execução civil recai sobre 
+o patrimônio do devedor. 
+ 
+1.5. Atipicidade dos meios executivos (139, IV e 536, § 1º, CPC) (REsp 1.929.230; REsp 1.788.950/MT, etc – ADI 
+5941) (STJ Tema 1137) 
+ 
+A possibilidade de adoção de medidas executivas atípicas está prevista, principalmente, nos seguintes dispositivos: 
+ 
+Art. 139. O juiz dirigirá o processo conforme as disposições deste Código, incumbindo-lhe: 
+IV - determinar todas as medidas indutivas, coercitivas, mandamentais ou sub-rogatórias necessárias para assegurar o 
+cumprimento de ordem judicial, inclusive nas ações que tenham por objeto prestação pecuniária; 
+ 
+Art. 536, §1º Para atender ao disposto no caput, o juiz poderá determinar, entre outras medidas, a imposição de multa, 
+a busca e apreensão, a remoção de pessoas e coisas, o desfazimento de obras e o impedimento de atividade nociva, 
+podendo, caso necessário, requisitar o auxílio de força policial. 
+ 
+O sistema processual prevê diversos meios executivos típicos, isto é, medidas expressamente disciplinadas pela lei, 
+como a penhora, a busca e apreensão, a multa coercitiva (astreintes), a inclusão do nome do devedor em cadastros de 
+inadimplentes e o protesto da decisão judicial. 
+ 
+Além dessas medidas, os arts. 139, IV, e 536, § 1º, do CPC autorizam o juiz a adotar outros mecanismos executivos, 
+ainda que não estejam expressamente previstos na legislação. São as chamadas medidas executivas atípicas, 
+destinadas a induzir ou compelir o devedor ao cumprimento da obrigação. 
+ 
+Entre os exemplos discutidos pela doutrina e pela jurisprudência estão a suspensão da CNH, a apreensão do passaporte 
+e a restrição ao uso de cartões de crédito. A adoção dessas medidas, contudo, não é automática. Também não podem 
+ser utilizadas como simples punição pelo inadimplemento nem restringir direitos sem relação concreta com a 
+satisfação do crédito. 
+ 
+No início da vigência do CPC, houve intensa discussão sobre a constitucionalidade dessas medidas, sobretudo daquelas 
+que interferem em direitos individuais, como a apreensão do passaporte. Essa controvérsia levou ao ajuizamento da 
+ADI 5.941. 
+ 
+
+ 
+ 
+ 
+31 
+www.g7juridico.com.br 
+ 
+O STF julgou constitucional o art. 139, IV, do CPC, reconhecendo a possibilidade de adoção de medidas executivas 
+atípicas. Sua aplicação, entretanto, deve respeitar os direitos fundamentais e as garantias processuais, especialmente 
+a proporcionalidade, a razoabilidade, o contraditório e o dever de fundamentação. 
+ 
+No Tema 1.137, o STJ também reconheceu o cabimento das medidas executivas atípicas nas execuções de obrigações 
+pecuniárias, desde que observados determinados requisitos.  
+ 
+Assim, o simples fato de não terem sido encontrados bens penhoráveis não autoriza, por si só, a imposição de 
+restrições pessoais ao devedor. Deve existir uma relação concreta entre a medida escolhida e a possibilidade de 
+satisfação da obrigação, evitando-se providências meramente punitivas. 
+ 
+Medidas atípicas – CONDIÇÕES 
+ 
+1. Esgotamento das medidas típicas (???) - é preciso primeiro esgotar as medidas típicas, já previstas em lei.  
+ 
+2. Contraditório prévio com o prejudicado - o prejudicado deve ser ouvido. Há medidas atípicas que 
+abstratamente não são inconstitucionais, mas no caso concreto podem ser.  
+ 
+3. Razoabilidade/proporcionalidade (eficácia da medida aplicada para compelir o cumprimento da 
+obrigação/revelação de bens) (temporariedade?) - a medida deve ter razoabilidade e proporcionalidade, ela 
+deve ter a capacidade de compelir o cumprimento da obrigação ou a revelação de bens.  
+ 
+4. Fundamentação - tem que ter fundamentação. O juiz deve explicar o motivo pelo qual adota as medidas 
+atípicas e não as típicas.  
+ 
+5. Limite nas garantias constitucionais (Passaporte – STF, RHC 173.332) - existe um limite natural que é nas 
+garantias constitucionais. Por exemplo, o juiz intimar o devedor a pagar sob pena de prisão (não se tratando 
+de débito de pensão alimentícia).  
+ 

@@ -1,0 +1,2216 @@
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+DIREITO PROCESSUAL CIVIL 
+FERNANDO GAJARDONI 
+AULA 8 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+ 
+ 
+Tema: Intervenção de Terceiros II 
+ 
+ 
+Sumário 
+3. Denunciação à lide (125/129 CPC)  
+3.1. Fundamento, conceito e natureza (2 RJs)  
+3.2. Hipóteses de cabimento (125 CPC)  
+a) transferência da propriedade/posse (evicção – 447/457 CC)  
+b) direito de regresso por contrato (757 e 787 CC – Lei 15.040/2024) (Lei 9.610/1998)  
+c) direito de regresso por lei (932/934 CC) (garantia própria e imprópria?)  
+3.3. Legitimidade (autor/réu) (126 CPC)  
+3.4. Momento e preclusão (126 CPC) (intempestiva: REsp 1.637.108)  
+3.5. Procedimento (variável conforme pelo autor/réu) e formação de litisconsórcio entre denunciante/denunciado na ação (127/128 CPC – 229 CPC: 2x)) 
+3.6. Casuística  
+4. Chamamento ao processo 
+4.1. Conceito e hipóteses de cabimento (130 CPC)  
+4.2. Legitimidade, momento e procedimento (131 CPC)  
+4.3. Formação de título executivo contra e entre todos (132 CPC)  
+4.4. Diferença com a denunciação à lide (inserção/réu/mesma RJ) 
+4.5. Nos casos de saúde (Tema 793/STF) (REsp 1.805.886/SP) 
+5. Incidente de desconsideração personalidade jurídica  
+5.1. Conceito e objetivo: suporte ritual aos arts. 50 CC e 28 CDC (133 e 134, § 4º, CPC), inclusive na forma inversa/expansiva  
+5.2. Dois modelos 
+5.3. Momento e cabimento do incidente (art. 134 e 1.062 CPC)  
+5.4. Legitimação (art. 133 CPC) (NÃO PODE DE OFÍCIO) 
+5.5. Procedimento incidental 
+5.6. Embargos de terceiro quando não instaurado o incidente (art. 674, § 2º CPC)  
+5.7. Responsabilidade tributária 
+O juiz no processo civil I 
+1. Do juiz 
+ 1.1. Deveres/poderes (139 CPC) (COOPERAÇÃO – art. 6º CPC)  
+ 
+BLOCO 1 
+ 
+3. Denunciação à lide (125/129 CPC)  
+
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+ 
+De todas as hipóteses de denunciação de terceiros, a denunciação à lide é a mais cabível, mais usual. Por isso é a que tem 
+mais informações.  
+ 
+Art. 125. É admissível a denunciação da lide, promovida por qualquer das partes: 
+I - ao alienante imediato, no processo relativo à coisa cujo domínio foi transferido ao denunciante, a fim de que possa 
+exercer os direitos que da evicção lhe resultam; 
+II - àquele que estiver obrigado, por lei ou pelo contrato, a indenizar, em ação regressiva, o prejuízo de quem for vencido 
+no processo. 
+§ 1º O direito regressivo será exercido por ação autônoma quando a denunciação da lide for indeferida, deixar de ser 
+promovida ou não for permitida. 
+§ 2º Admite-se uma única denunciação sucessiva, promovida pelo denunciado, contra seu antecessor imediato na cadeia 
+dominial ou quem seja responsável por indenizá-lo, não podendo o denunciado sucessivo promover nova denunciação, 
+hipótese em que eventual direito de regresso será exercido por ação autônoma. 
+ 
+ Art. 126. A citação do denunciado será requerida na petição inicial, se o denunciante for autor, ou na contestação, se o 
+denunciante for réu, devendo ser realizada na forma e nos prazos previstos no art. 131 . 
+   
+Art. 127. Feita a denunciação pelo autor, o denunciado poderá assumir a posição de litisconsorte do denunciante e 
+acrescentar novos argumentos à petição inicial, procedendo-se em seguida à citação do réu. 
+  
+ Art. 128. Feita a denunciação pelo réu: 
+I - se o denunciado contestar o pedido formulado pelo autor, o processo prosseguirá tendo, na ação principal, em 
+litisconsórcio, denunciante e denunciado; 
+II - se o denunciado for revel, o denunciante pode deixar de prosseguir com sua defesa, eventualmente oferecida, e abster-
+se de recorrer, restringindo sua atuação à ação regressiva; 
+III - se o denunciado confessar os fatos alegados pelo autor na ação principal, o denunciante poderá prosseguir com sua 
+defesa ou, aderindo a tal reconhecimento, pedir apenas a procedência da ação de regresso. 
+Parágrafo único. Procedente o pedido da ação principal, pode o autor, se for o caso, requerer o cumprimento da sentença 
+também contra o denunciado, nos limites da condenação deste na ação regressiva. 
+   
+Art. 129. Se o denunciante for vencido na ação principal, o juiz passará ao julgamento da denunciação da lide. 
+Parágrafo único. Se o denunciante for vencedor, a ação de denunciação não terá o seu pedido examinado, sem prejuízo 
+da condenação do denunciante ao pagamento das verbas de sucumbência em favor do denunciado. 
+ 
+3.1. Fundamento, conceito e natureza (2 RJs)  
+ 
+O fundamento da denunciação da lide é a economia processual. Isso porque, quando se tem a admissão de uma 
+denunciação da lide, se pode, por meio de único processo, resolver duas demandas. Toda vez que se tiver uma 
+denunciação da lide se terá no bojo do mesmo processo uma ação regressiva. O denunciante contra o denunciado. Se o 
+demandado ou que demanda contra outrem vier a perder a ação, ele entende que tem direito de regresso contra uma 
+pessoa que acha o responsável. Por isso, ele aproveita o mesmo processo, para o mesmo tempo, em que ele litiga contra 
+o adversário, e já traz para o processo por denunciação da lide aquele que ele entende que pode ser responsabilizado, 
+caso venha se sagrar perdedor na demanda. 
+ 
+Conceito:  a de denunciação à lide é uma ação regressiva exercida por uma das partes do processo dentro dele mesmo. 
+ 
+Natureza: para a maioria, não é pacífica, tem natureza jurídica de ação. É uma intervenção de terceiros por ação (apesar 
+de ser o mesmo processo, há duas ações). É uma ação incidental, no curso de outro processo, porém, é ação. Em razão 
+disso, tem todo tratamento de ação.   
+ 
+3.2. Hipóteses de cabimento (125 CPC)  
+
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+ 
+a) transferência da propriedade/posse (evicção – 447/457 CC)  
+ 
+Para aquele que se sente prejudicado pela perda da propriedade ou da posse possa garantir o direito regressivo que a 
+evicção resulta.  
+ 
+Exemplo: Imagine um comprador e um arrendatário. O comprador comprou um imóvel (há transferência da propriedade), 
+o arrendatário arrendou um imóvel (há transferência da posse). Esse comprador ou arrendatário chega até na 
+propriedade e a última tem um invasor. Ele, então, para garantir a propriedade ou posse, ajuíza uma ação (de reintegração 
+ou de imissão na posse) contra o invasor. Ele Verificando (comprador ou arrendatário, ou seja, quem recebeu a 
+propriedade ou a posse) que pode não ter êxito nessa ação, aproveita o mesmo processo,  para já demandar contra o 
+vendedor ou o arrendante. Isso porque, se porventura, ele não conseguir tirar o invasor da área, vai querer que o 
+vendedor ou o arrendante garanta-lhe os prejuízos da aquisição frustrada ou do arrendamento frustrado.  
+ 
+Tem-se, portanto, aqui, uma denunciação. O interesse é que estamos tudo dentro de um mesmo processo. Por isso que 
+para a maioria da doutrina, temos um único processo com a formação de duas formações jurídicas processuais.  
+ 
+O denunciado, vendedor ou arrendante, tem interesse que o comprador/arrendatário ganhar a ação. Isso porque, se o 
+último vencer a ação e tirar o invasor da área, o vendedor/arrendante não vai indenizar regressivamente. Só há essa 
+indenização se o invasor vencer. 
+ 
+Toda vez que tiver uma denuncia à lide, o denunciado (vendedor/arrendante) será litisconsorte do denunciante. O 
+denunciante vai receber o apoio do denunciado. Há formação de um litisconsórcio ulterior. O processo começa com o 
+autor (comprador/arrendatário) contra o invasor. No curso do processo, em virtude da denunciação da lide, se passa a 
+ter um litisconsórcio ulterior. A partir do momento em que há a denunciação, o denunciado passa a ter interesse que o 
+denunciante na ação, se torne o vencedor para prejudicar o direito de regresso. E, consequentemente, ele passa a ter a 
+oportunidade de ingressar na ação como litisconsorte ulterior do denunciante. 
+ 
+Para que a denunciação seja julgada, o denunciante tem que ser vencido na ação. Se o denunciante for vencedor na ação, 
+a denunciação será extinta sem análise do mérito.  
+ 
+A evicção é uma garantia legal (é um direito estabelecido na lei como direito daquele que eventualmente teve a perda da 
+propriedade e a perda da posse nos casos de transferência). E ela pode ser diminuída contratualmente. É uma garantia 
+legal, não precisa ser combinada, mas por contrato pode ser diminuir a sua extensão. Por isso é importante verificar o 
+contrato de arrendamento ou de compra e venda para saber se lá há alguma limitação.  
+ 
+Arts. 447/457 do CC: 
+ 
+Art. 447. Nos contratos onerosos, o alienante responde pela evicção. Subsiste esta garantia ainda que a aquisição se tenha 
+realizado em hasta pública. 
+Art. 448. Podem as partes, por cláusula expressa, reforçar, diminuir ou excluir a responsabilidade pela evicção. 
+Art. 449. Não obstante a cláusula que exclui a garantia contra a evicção, se esta se der, tem direito o evicto a receber o 
+preço que pagou pela coisa evicta, se não soube do risco da evicção, ou, dele informado, não o assumiu. 
+Art. 450. Salvo estipulação em contrário, tem direito o evicto, além da restituição integral do preço ou das quantias que 
+pagou: 
+I - à indenização dos frutos que tiver sido obrigado a restituir; 
+II - à indenização pelas despesas dos contratos e pelos prejuízos que diretamente resultarem da evicção; 
+III - às custas judiciais e aos honorários do advogado por ele constituído. 
+Parágrafo único. O preço, seja a evicção total ou parcial, será o do valor da coisa, na época em que se evenceu, e 
+proporcional ao desfalque sofrido, no caso de evicção parcial. 
+Art. 451. Subsiste para o alienante esta obrigação, ainda que a coisa alienada esteja deteriorada, exceto havendo dolo do 
+adquirente. 
+
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+Art. 452. Se o adquirente tiver auferido vantagens das deteriorações, e não tiver sido condenado a indenizá-las, o valor 
+das vantagens será deduzido da quantia que lhe houver de dar o alienante. 
+Art. 453. As benfeitorias necessárias ou úteis, não abonadas ao que sofreu a evicção, serão pagas pelo alienante. 
+Art. 454. Se as benfeitorias abonadas ao que sofreu a evicção tiverem sido feitas pelo alienante, o valor delas será levado 
+em conta na restituição devida. 
+Art. 455. Se parcial, mas considerável, for a evicção, poderá o evicto optar entre a rescisão do contrato e a restituição da 
+parte do preço correspondente ao desfalque sofrido. Se não for considerável, caberá somente direito a indenização. 
+Art. 456. (Revogado pela Lei n º 13.105, de 2015) (Vigência) 
+Art. 457. Não pode o adquirente demandar pela evicção, se sabia que a coisa era alheia ou litigiosa. 
+ 
+b) direito de regresso por contrato (757 e 787 CC – Lei 15.040/2024) (Lei 9.610/1998)  
+ 
+Ocorre quando o contrato garante direito de regresso para uma das partes.  
+ 
+Exemplos:  
+ 
+1- Contrato de seguro facultativo 
+ 
+Imagine o caso de uma pessoa que foi vítima de acidente de trânsito. Ela entra com uma ação contra o causador do 
+acidente, o culpado. Mas o último tem seguro. Ele tem um contrato que, com base no art. 757 e 787 do CC, garantem a 
+ele o direito de eventualmente ser coberto pela seguradora. Logo, o causador do dano denuncia a lide a seguradora. Tudo 
+dentro do mesmo processo. Há litisconsórcio ulterior. A seguradora quer que o denunciante ganhe a ação porque, se ele 
+vencer, não terá que indenizar a vítima. Dessa maneira, não haverá direito de regresso.  
+ 
+Art. 757. Pelo contrato de seguro, o segurador se obriga, mediante o pagamento do prêmio, a garantir interesse legítimo 
+do segurado, relativo a pessoa ou a coisa, contra riscos predeterminados.     (Vide Lei nº 15.040, de 2024)    Vigência 
+Parágrafo único. Somente pode ser parte, no contrato de seguro, como segurador, entidade para tal fim legalmente 
+autorizada. 
+ 
+Art. 787. No seguro de responsabilidade civil, o segurador garante o pagamento de perdas e danos devidos pelo segurado 
+a terceiro.     (Vide Lei nº 15.040, de 2024)    Vigência 
+§ 1º Tão logo saiba o segurado das conseqüências de ato seu, suscetível de lhe acarretar a responsabilidade incluída na 
+garantia, comunicará o fato ao segurador. 
+§ 2º É defeso ao segurado reconhecer sua responsabilidade ou confessar a ação, bem como transigir com o terceiro 
+prejudicado, ou indenizá-lo diretamente, sem anuência expressa do segurador. 
+§ 3º Intentada a ação contra o segurado, dará este ciência da lide ao segurador. 
+§ 4º Subsistirá a responsabilidade do segurado perante o terceiro, se o segurador for insolvente. 
+ 
+Cuidado – em 2024 saiu uma normativa que, na verdade, vai ser o regime jurídico do seguro no Brasil (Lei 15.040/2024). 
+Essa lei vai revogar as disposições do código civil sobre seguro. Essa lei está em vacatio e somente entrará em vigor no 
+final de 2025. A nova lei, quanto ao seguro, o fará deixar de ser denunciação da lide e se tornará hipótese de chamamento 
+ao processo.  
+ 
+2- A lei 9.610 trata de direitos autorais. E é muito comum em tema de direitos autorais que a editora, quando topa publicar 
+o livro de alguém, ela faz um contrato de edição com o autor de que, caso se descubra que aquele obra é plagiada e, 
+eventualmente, o titular da obra venha a processar a editora, ela poderá, tendo em vista o contrato, denunciar a lide ao 
+autor.   
+ 
+c) direito de regresso por lei (932/934 CC) (garantia própria e imprópria?)  
+ 
+A lei pode estabelecer o direito de regresso.  
+ 
+
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+Exemplos: 
+ 
+Uma pessoa está em um restaurante, em um hotel, e é vítima de uma agressão física. O art. 932 do CC estabelece 
+hipóteses de responsabilidade civil por atos de terceiros. E prevê que, por exemplo, o dono de restaurante responde por 
+atos praticados por seus hóspedes. A vítima entrará com ação contra o restaurante que, conforme art. 932, é responsável 
+pela segurança do hóspede. E o restaurante poderá denunciar a lide ao causador do dano. Isso no mesmo processo. Isso 
+porque o art. 934 do CC estabelece essa possibilidade.  
+ 
+Art. 932. São também responsáveis pela reparação civil: 
+I - os pais, pelos filhos menores que estiverem sob sua autoridade e em sua companhia; 
+II - o tutor e o curador, pelos pupilos e curatelados, que se acharem nas mesmas condições; 
+III - o empregador ou comitente, por seus empregados, serviçais e prepostos, no exercício do trabalho que lhes competir, 
+ou em razão dele; 
+IV - os donos de hotéis, hospedarias, casas ou estabelecimentos onde se albergue por dinheiro, mesmo para fins de 
+educação, pelos seus hóspedes, moradores e educandos; 
+V - os que gratuitamente houverem participado nos produtos do crime, até a concorrente quantia. 
+ 
+Art. 933. As pessoas indicadas nos incisos I a V do artigo antecedente, ainda que não haja culpa de sua parte, responderão 
+pelos atos praticados pelos terceiros ali referidos. 
+ 
+Art. 934. Aquele que ressarcir o dano causado por outrem pode reaver o que houver pago daquele por quem pagou, salvo 
+se o causador do dano for descendente seu, absoluta ou relativamente incapaz. 
+ 
+Discussão relevante e polêmica, ainda não pacificada: alguns autores fazem diferença entre garantia legal própria e 
+imprópria. A própria ocorre toda vez que a legislação tratar especificadamente do direito de regresso. É o caso do art. 934 
+acima. A garantia imprópria é aquela que advém da regra geral do art. 186 do CC, que fala que todo aquele que causa 
+dano agindo com dolo ou culpa tem o dever de indenizar. Não há uma garantia legal, mas sim um dever de indenização. 
+O art. 186 é genérico.  
+ 
+Art. 186. Aquele que, por ação ou omissão voluntária, negligência ou imprudência, violar direito e causar dano a outrem, 
+ainda que exclusivamente moral, comete ato ilícito. 
+ 
+Há autores que entendem que somente cabe denunciação da lide na garantia própria. Isso porque o objetivo da 
+denunciação da lide é a economia processual. Quando se traz a garantia imprópria, se traz uma discussão paralela a um 
+fato novo, um elemento externo à discussão primitiva da ação. Como o que se objetiva na denunciação da lide é resolver 
+tudo junto, mas dentro do mesmo processo, não cabe denunciação da lide em garantia imprópria. No entanto, há autores 
+que entendem que, pelo mesmo fundamento da economia processual, deve-se admitir a garantia imprópria de ter 
+denunciação a lide.  
+ 
+Exemplo: Uma pessoa dirige seu carro na rua e o condutor do carro ao lado lhe dá uma “fechada”. O primeiro, para não 
+bater no carro, joga o carro na esquerda, batendo em outro que vinha na via no mesmo sentido. Esse terceiro, vítima, 
+processo aquele que bateu no seu carro. Isso porque ele não poderia mudar de faixa sem se acautelar que não vinha 
+veículo por lá. Se infringiu as normas de trânsito. Mas nesse processo, o causador do acidente denuncia a lide o terceiro 
+que o “fechou”, dizendo que, se tiver que pagar a indenização, o terceiro deverá que pagar regressivamente.  
+ 
+Para o professor e a primeira corrente não cabe denunciação da lide. Isso porque a denunciação é fundada em garantia 
+imprópria. Para a segunda corrente, caberia, já que não há diferença se a garantia é própria ou imprópria.  
+ 
+Bloco 2 
+ 
+3.3. Legitimidade (autor/réu) (126 CPC)  
+ 
+
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+É tanto para o autor da ação quanto para o réu. Permite tanto no polo ativo (Exemplo do comprador/arrendatário do 
+imóvel querendo tirar o invasor) quanto passivo (Exemplo: contrato de seguro – a vítima do dano entra com ação contra 
+o causador do dano; e o último, réu na ação, que tem seguro, denuncia a lide a seguradora. A denunciação partiu do réu.).  
+ 
+Art. 126. A citação do denunciado será requerida na petição inicial, se o denunciante for autor, ou na contestação, se o 
+denunciante for réu, devendo ser realizada na forma e nos prazos previstos no art. 131 . 
+ 
+3.4. Momento e preclusão (126 CPC) (intempestiva: REsp 1.637.108)  
+ 
+Art. 126. A citação do denunciado será requerida na petição inicial, se o denunciante for autor, ou na contestação, se o 
+denunciante for réu, devendo ser realizada na forma e nos prazos previstos no art. 131 . 
+ 
+Qual momento adequado para a denunciação da lide? 
+ 
+Se for denunciação da lide do autor, ela será feita na própria petição inicial. A última será bifronte. Apesar de formalmente 
+ser uma petição inicial apenas, em realidade, são duas. Materialmente são duas: petição da ação + petição da 
+denunciação. 
+ 
+Se for denunciação da lide do réu, ela também será bifronte. O réu se defenderá do pedido do autor e, também, vai ajuizar 
+ação contra aquele que tem direito de regresso.  
+ 
+Se a denunciação não for feita nesses momentos, haverá preclusão. É evidente que, em razão disso, a pessoa não perde 
+o direito de agir regressivamente em outra demanda, separadamente. 
+ 
+Há julgado interessante do STJ em que se relativiza as hipóteses de denunciação da lide, para permitir a denunciação da 
+lide processada intempestivamente. No caso, o réu contestou e denunciou a lide à seguradora. Mas ele contestou fora do 
+prazo. Tecnicamente, não caberia nem a contestação e nem a denunciação da lide. O juiz, no caso, tocou a denunciação 
+da lide. Para o STJ, não faz sentido, em razão de alguns dias, não permitir o exercício da ação regressiva. Se negar a 
+possibilidade, o réu vai processar o autor em outra ação autonomamente. Logo, se aproveitou que está sendo tudo 
+discutido por aqui e permitiu a denunciação. Dessa maneira, o STJ relativizou um pouco a preclusão, para admitir a 
+denunciação mesmo de forma intempestiva. 
+ 
+REsp 1.637.108 STJ - Ementa 
+RECURSO ESPECIAL. PROCESSUAL CIVIL. AÇÃO. INDENIZAÇÃO DE DANOS MATERIAIS. COMPENSAÇÃO DE DANOS MORAIS. 
+DENUNCIAÇÃO DA LIDE. SEGURADORA. QUALIDADE DE DENUNCIADA. RECONHECIMENTO. LITISCONSÓRCIO. PRAZOS 
+RECURSAIS 
+EM 
+DOBRO. 
+ART. 
+191 
+DO 
+CPC/73. 
+DENUNCIAÇÃO. 
+EXTEMPORANEIDADE. 
+VÍCIO 
+FORMAL. 
+INSTRUMENTALIDADE 
+DAS 
+FORMAS. 
+NULIDADE. 
+INEXISTÊNCIA. 
+1. O propósito recursal é determinar se: a) na hipótese dos autos, com a denunciação da lide, os prazos recursais devem 
+contados em dobro; e b) o Tribunal de origem poderia ter declarado a extinção da denunciação da lide apresentada 
+intempestivamente 
+pelo 
+recorrente 
+e 
+a 
+nulidade 
+da 
+lide 
+secundária. 
+2. A denunciação da lide, em sua delimitação moderna, tem a função de adicionar ao processo uma nova lide conexa e, 
+assim, atender ao princípio da economia dos atos processuais e evitar sentenças contraditórias. Consiste, por esse motivo, 
+em mero ônus à parte que não a promove, impossibilitando-a de discutir, num mesmo processo, a obrigação do 
+denunciado de ressarcimento dos prejuízos que venha a sofrer na hipótese de ser vencido na demanda principal. 
+3. A falta de denunciação da lide não acarreta a perda do direito de pleitear, em ação autônoma, o direito de regresso. 
+4. Feita a denunciação pelo réu, o denunciado pode aceitar a denunciação e contestar o pedido do autor, situação que o 
+caracterizará como litisconsorte do denunciante, com a aplicação em dobro dos prazos recursais, e que acarretará a 
+resolução do mérito da controvérsia secundária e o resultado prático de sujeitá-lo aos efeitos da sentença da causa 
+principal. 
+5. O processo é instrumento para a realização do direito material, razão pela qual, se o denunciado reconhece sua 
+condição de garantidor do eventual prejuízo, não há razões práticas para que se exija que, em virtude de defeitos 
+meramente formais na articulação da denunciação da lide, o denunciante se veja obrigado a ajuizar uma ação autônoma 
+
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+de 
+regresso 
+em 
+desfavor 
+do 
+denunciado. 
+6. Na presente hipótese, embora a denunciação da lide tenha sido formulada intempestivamente, a recorrida reconheceu, 
+ainda que parcialmente, sua condição de garantidora. Portanto, ao reconhecer esse vício do oferecimento da denunciação 
+da lide e anular todos os atos processuais praticados, o Tribunal de origem agiu em descompasso com os princípios da 
+primazia 
+do 
+julgamento 
+de 
+mérito 
+e 
+da 
+instrumentalidade 
+das 
+formas. 
+7. Recurso especial provido. 
+ 
+3.5. Procedimento (variável conforme pelo autor/réu) e formação de litisconsórcio entre denunciante/denunciado na 
+ação (127/128 CPC – 229 CPC: 2x) 
+ 
+O procedimento é variável, mudando conforme a denunciação pelo autor ou pelo autor. 
+ 
+- Se a denunciação for pelo autor: 
+ 
+Art. 127. Feita a denunciação pelo autor, o denunciado poderá assumir a posição de litisconsorte do denunciante e 
+acrescentar novos argumentos à petição inicial, procedendo-se em seguida à citação do réu. 
+ 
+Aqui o autor faz a petição inicial, a ação contra o réu e, na mesma oportunidade, já faz a denunciação a lide. A citação, 
+primeiramente, deve ser do denunciado, isso porque o denunciado vai virar litisconsorte facultativo do denunciante. Virá 
+para o polo ativo para somar apoio. Ele tem interesse na vitória do autor. De acordo com o art. 127, ele poderá aditar a 
+inicial e acrescentar novos argumentos para colaborar pela vitória do autor.  
+ 
+- Se a denunciação for pelo réu: 
+ 
+Art. 128. Feita a denunciação pelo réu: 
+I - se o denunciado contestar o pedido formulado pelo autor, o processo prosseguirá tendo, na ação principal, em 
+litisconsórcio, denunciante e denunciado; 
+II - se o denunciado for revel, o denunciante pode deixar de prosseguir com sua defesa, eventualmente oferecida, e abster-
+se de recorrer, restringindo sua atuação à ação regressiva; 
+III - se o denunciado confessar os fatos alegados pelo autor na ação principal, o denunciante poderá prosseguir com sua 
+defesa ou, aderindo a tal reconhecimento, pedir apenas a procedência da ação de regresso. 
+Parágrafo único. Procedente o pedido da ação principal, pode o autor, se for o caso, requerer o cumprimento da sentença 
+também contra o denunciado, nos limites da condenação deste na ação regressiva. 
+ 
+Aqui o autor entra com a ação. O réu é citado (primeiro se processa a ação) e, em sua contestação, vai fazer a denunciação 
+da lide. Quando ele faz isso, é citado o denunciado. E, conforme o art. 128, o denunciado:  
+ 
+- primeiro contesta o pedido do autor (réu da ação originária), isso porque, quando se denuncia alguém, ele se torna 
+litisconsorte na ação principal, no caso, o terceiro se tornará corréu aqui. O terceiro vem para o polo passivo, junto com 
+o réu, contra o autor. E, nesse caso, contestará a demanda, buscando defender o réu. Ou seja, ele quer que o denunciante 
+ganhe para resolver a denunciação (inciso I). 
+ 
+- a segunda opção é o denunciado ser revel, não contestando a denunciação ou a ação principal. Nesse caso, o 
+denunciante pode deixar de se defender na ação e atuar no processo apenas para garantir que o juiz, na hora que julgue 
+o processo, mande o denunciado ser responsabilizado no seu lugar (inciso II). 
+ 
+- se o denunciado confessar os fatos alegados pelo autor na ação principal. O denunciante pode não concordar e 
+prosseguir na sua defesa ou assumir a responsabilidade para que o denunciado indenize regressivamente (inciso III). 
+ 
+Sempre haverá litisconsórcio entre denunciante e denunciado na ação.  
+ 
+Se esse processo for físico, na ação, denunciante e denunciado terão prazo em dobro. Isso conforme o art. 229 do CPC: 
+
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+ 
+Art. 229. Os litisconsortes que tiverem diferentes procuradores, de escritórios de advocacia distintos, terão prazos 
+contados em dobro para todas as suas manifestações, em qualquer juízo ou tribunal, independentemente de 
+requerimento. 
+§ 1º Cessa a contagem do prazo em dobro se, havendo apenas 2 (dois) réus, é oferecida defesa por apenas um deles. 
+§ 2º Não se aplica o disposto no caput aos processos em autos eletrônicos. 
+ 
+3.6. Casuística  
+ 
+a) FACULTATIVA (art. 125, § 1º, CPC) (1.072 CPC e revogação art. 456 CC)  
+ 
+A denunciação da lide é facultativa. Não existe no sistema a denunciação da lide obrigatória.   
+ 
+§ 1º O direito regressivo será exercido por ação autônoma quando a denunciação da lide for indeferida, deixar de ser 
+promovida ou não for permitida. 
+ 
+Art. 1.072. Revogam-se: (Vigência) 
+I - o art. 22 do Decreto-Lei nº 25, de 30 de novembro de 1937 ; 
+II - os arts. 227 , caput, 229 , 230 , 456 , 1.482 , 1.483 e 1.768 a 1.773 da Lei nº 10.406, de 10 de janeiro de 2002 (Código 
+Civil) ; 
+ 
+Art. 456. Para poder exercitar o direito que da evicção lhe resulta, o adquirente notificará do litígio o alienante imediato, 
+ou qualquer dos anteriores, quando e como lhe determinarem as leis do processo. (Revogado pela Lei n º 13.105, de 
+2015) (Vigência) 
+Parágrafo único. Não atendendo o alienante à denunciação da lide, e sendo manifesta a procedência da evicção, pode o 
+adquirente deixar de oferecer contestação, ou usar de recursos . (Revogado pela Lei n º 13.105, de 2015) (Vigência) 
+ 
+b) Denunciações sucessivas (uma única vez no CPC – art. 125, § 2º, CPC).  
+ 
+A denunciação à lide somente ocorre uma única vez além da primitiva. 
+ 
+Exemplo: Imagine o comprador de um carro (é o “A”). O “A” foi fazer a vistoria no Detran, quanto ao carro que ele comprou 
+e foi informado que o chassi é adulterado. O Detran se recusa a transferir o veículo. O “A” processo o vendedor do carro 
+querendo a indenização. Acontece que o vendedor do carro “B”, denuncia o “C”, que vendeu o carro para ele. Se “B” 
+eventualmente for condenado perante “A”, quer garantir seu direito que a evicção garante. O “C” decide denunciar a lide 
+a “D”, pois foi quem lhe vendeu o carro. O nosso sistema permite apenas uma única denunciação sucessiva. Houve a ação 
+de “A” contra o “B”, a denunciação de “B” contra o “A”; a denunciação sucessiva do “C” contra o “D”. Parou aqui porque 
+o código permite apenas uma única denunciação sucessiva. Se “D” comprou de “E”, não pode haver denunciação.  
+ 
+Essa opção decorre da lei prestigiar a economia processual.  
+ 
+§ 2º Admite-se uma única denunciação sucessiva, promovida pelo denunciado, contra seu antecessor imediato na cadeia 
+dominial ou quem seja responsável por indenizá-lo, não podendo o denunciado sucessivo promover nova denunciação, 
+hipótese em que eventual direito de regresso será exercido por ação autônoma. 
+ 
+c) Denunciação per saltum (revogação do art. 456 do CC) (impossibilidade – art. 125, I, CPC)  
+ 
+Exemplo: Imagine o comprador de um carro (é o “A”). O “A” foi fazer a vistoria no Detran, quanto ao carro que ele comprou 
+e foi informado que o chassi é adulterado. O Detran se recusa a transferir o veículo. O “A” processo o vendedor do carro 
+querendo a indenização. Acontece que o vendedor do carro “B”, denuncia o “C”, que vendeu o carro para ele. E o “C” fez 
+denunciação sucessiva única para “D”. 
+ 
+
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+Vamos supor que, quando “A” processou “B”, o último olhou os documentos do carro e viu que ele comprou do “C”, que 
+comprou do “D”,  que comprou do “E”, que comprou do “F”, que comprou do “G”. E o “G” é o titular primitivo do bem. O 
+“B”, então, decide denunciar a lide “G”. Ele “pula” e “salta”. É possível?  Na legislação vigente não cabe denunciação per 
+saltum, pois o art. 125, inciso I, fala em denunciação ao alienante imediato (quem transferiu a propriedade ou posse 
+diretamente).   
+ 
+Art. 125. É admissível a denunciação da lide, promovida por qualquer das partes: 
+I - ao alienante imediato, no processo relativo à coisa cujo domínio foi transferido ao denunciante, a fim de que possa 
+exercer os direitos que da evicção lhe resultam; 
+ 
+d) Denunciação à lide no CDC (arts. 13 e 88 do CDC) (STJ: não cabimento amplo - REsp n. 1.165.279/SP; AgInt no AREsp n. 
+2.199.836/SP)  
+ 
+ Art. 13. O comerciante é igualmente responsável, nos termos do artigo anterior, quando: 
+        I - o fabricante, o construtor, o produtor ou o importador não puderem ser identificados; 
+        II - o produto for fornecido sem identificação clara do seu fabricante, produtor, construtor ou importador; 
+        III - não conservar adequadamente os produtos perecíveis. 
+        Parágrafo único. Aquele que efetivar o pagamento ao prejudicado poderá exercer o direito de regresso contra os 
+demais responsáveis, segundo sua participação na causação do evento danoso. 
+ 
+Art. 88. Na hipótese do art. 13, parágrafo único deste código, a ação de regresso poderá ser ajuizada em processo 
+autônomo, facultada a possibilidade de prosseguir-se nos mesmos autos, vedada a denunciação da lide. 
+ 
+Quando o consumidor entra com ação contra o fornecedor, um comerciante, um transportador, um produtor, nossa 
+legislação quer que o consumidor tenha uma pronta satisfação, uma pronta resposta. Tanto que em muitas situações 
+nosso sistema consumerista permite responsabilização solidária de qualquer componente da cadeia produtiva. Então, há 
+na legislação brasileira uma interpretação pró consumidor (art. 13 e 88 do CDC), no sentido da vedação da denunciação 
+da lide no âmbito das relações de consumo. Isso porque o consumidor não tem que ficar esperando definição de 
+responsabilidade regressiva, contra aquele ou em favor daquele que está processando. Se eventualmente o consumidor 
+processa o fabricante por conta de um vício do produto ou por fato do produto ou do serviço, o fabricante pode entender 
+que a responsabilidade não é dele. Se não for dele e for condenado, ele tem direito regressivo contra o outro fabricante, 
+o comerciante, contra o transportador, contra quem ele achar que é adequado. Se permitisse que o fornecedor 
+denunciasse a lide outro componente da cadeira primitiva, se acabaria alargando o trâmite do processo e fazendo com 
+que o consumidor tivesse que ficar, em vez de recebendo a indenização, esperando a definição de quem vai pagar 
+regressivamente para o réu que ele escolheu demandar. Por isso, a legislação consumerista diz que não cabe denunciação 
+a lide no âmbito das relações de consumo, reservado ao fornecedor, que ele depois de perdido, haja regressivamente de 
+maneira autônoma, no âmbito da responsabilização civil. O consumidor não vai ficar esperando o processamento da 
+denunciação da lide.  
+ 
+No CDC temos dois modelos de responsabilização. O primeiro pelo fato do produto ou serviço (arts. 12 e 13) e o segundo  
+Pelo vício do produto ou serviço. Apesar do CDC dizer que não cabe denunciação com relação ao fato do produto ou do 
+serviço, a interpretação é de que isso vale para qualquer relação de consumo. E não interessa se se trata de fato do 
+produto ou serviço ou de vício do produto ou serviço. Apesar do arts. 13 e 88 permitirem essa interpretação, o CDC é 
+interpretado pelo STJ de modo diverso, vedando a denunciação da lide em qualquer hipótese de relação de consumo. 
+ 
+REsp 1165279 / SP 
+RECURSO ESPECIAL. RESPONSABILIDADE CIVIL. INDENIZAÇÃO POR DANOS MORAIS. DEFEITO NA PRESTAÇÃO DO SERVIÇO 
+A CONSUMIDOR. DENUNCIAÇÃO DA LIDE. INTERPRETAÇÃO DO ART. 88 DO CDC. IMPOSSIBILIDADE. 
+1. A vedação à denunciação da lide prevista no art. 88 do CDC não se restringe à responsabilidade de comerciante por 
+fato do produto (art. 13 do CDC), sendo aplicável também nas demais hipóteses de responsabilidade civil por acidentes 
+de 
+consumo 
+(arts. 
+12 
+e 
+14 
+do 
+CDC). 
+
+ 
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+2. 
+Revisão 
+da 
+jurisprudência 
+desta 
+Corte. 
+3. RECURSO ESPECIAL DESPROVIDO. 
+ 
+AgInt no AREsp 2199836 / SP 
+AGRAVO INTERNO NO AGRAVO EM RECURSO ESPECIAL. SÚMULA 182/STJ. NÃO INCIDÊNCIA. RECONSIDERAÇÃO DA 
+DECISÃO DA PRESIDÊNCIA. AGRAVO DE INSTRUMENTO. TRANSPORTE DE PASSAGEIROS. INCIDÊNCIA DO CDC. SÚMULA 
+83/STJ. DENUNCIAÇÃO À LIDE. VEDAÇÃO. SÚMULA 83/STJ. AGRAVO INTERNO PROVIDO. RECURSO ESPECIAL 
+DESPROVIDO. 
+1."A responsabilidade decorrente do contrato de transporte é objetiva, nos termos do art. 37, § 6º, da Constituição da 
+República e dos arts. 14 e 22 do Código de Defesa do Consumidor, sendo atribuído ao transportador o dever reparatório 
+quando demonstrado o nexo causal entre o defeito do serviço e o acidente de consumo, do qual somente é passível de 
+isenção quando houver culpa exclusiva do consumidor ou uma das causas excludentes de responsabilidade genéricas 
+(arts. 734 e 735 do Código Civil)" (REsp 1.354.369/RJ, Relator Ministro Luis Felipe Salomão, Quarta Turma, julgado em 
+5/5/2015, 
+DJe 
+de 
+25/5/2015.) 
+2. "O entendimento desta Corte Superior é de que, em se tratando de relação de consumo, descabe a denunciação da 
+lide, nos termos do art. 88 do Código de Defesa do Consumidor" (AgInt no AREsp 2.026.035/RN, Relator Ministro MARCO 
+AURÉLIO 
+BELLIZZE, 
+TERCEIRA 
+TURMA, 
+julgado 
+em 
+30/5/2022, 
+DJe 
+de 
+2/6/2022). 
+3. Agravo interno provido para conhecer do agravo e negar provimento ao recurso especial. 
+ 
+e) Denunciação à lide e ação regressiva contra servidor público (37, § 6º, CF) (Tema 940/STF – TEORIA DA DUPLA 
+GARANTIA) 
+ 
+Art. 37, §6º, da CF: § 6º As pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos 
+responderão pelos danos que seus agentes, nessa qualidade, causarem a terceiros, assegurado o direito de regresso 
+contra o responsável nos casos de dolo ou culpa. 
+ 
+Se se aplicar o art. 37, §6º, se dirá que é caso de denunciação a lide. Isso com base no art. 125, inciso II, do CPC. Isso 
+porque se tem no art. 37, §6º, hipótese de garantia própria. Se o funcionário público aprontar, o estado pode agir 
+regressivamente para recuperar a indenização.  
+ 
+Mas o STF entendeu (tema 940) que, os funcionários públicos, os agentes do estado de um modo geral, eles têm um 
+modelo de dupla garantia. Significa dizer que é direito do servidor público de quem trabalho em nome do estado, primeiro 
+ver o estado sendo processado e respondendo pelo dano, e depois, superada essa fase, surgiria o dever do estado de 
+aferir, uma vez condenado, se houver hipótese de dolo ou culpa grave por parte do servidor. Em uma outra ação o estado 
+processaria o servidor público. É um sistema de dupla garantia: a primeira garantia é que o servidor não pode ser 
+processado diretamente pelo vitimado; quem deve ser processado primeiramente é o estado, a União, a autarquia onde 
+ele trabalha; se superar essa fase e o estado for condenado, aí surge uma segunda garantia, onde o estado fará uma 
+análise interna e verificar se houve dolo ou culpa grave, porque às vezes, o estado acaba sendo responsabilizado mas o 
+agente público não preenche os requisitos do art. 37, §6º, porque não teve aquele comportamento que a lei exige para 
+garantir direito de regresso. Então, nesse caso, a dupla garantia vem daí, haveria um segundo filtro do próprio estado. Se 
+o estado entender que houve mesmo o dolo ou culpa, aí processa o seu agente regressivamente.  
+ 
+Consequentemente, é vedada a denunciação da lide na esfera do art. 37, §6º. É hipótese de responsabilidade com garantia 
+própria, mas o STF entende que não é possível. 
+ 
+Tema 940 STF: A teor do disposto no artigo 37, parágrafo 6º, da Constituição Federal, a ação por danos causados por 
+agente público deve ser ajuizada contra o Estado ou a pessoa jurídica de direito privado, prestadora de serviço público, 
+sendo parte ilegítima o autor do ato, assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa 
+ 
+Bloco 3 
+ 
+
+ 
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+f) Mau deferimento-indeferimento: inexistência nulidade (125, § 1º, CPC) (REsp 1.713.096/SP) (EXCEÇÃO: o caso do TEMA 
+940/STF)  
+ 
+Isso vem da ideia de que não se decreta nulidade sem prejuízo.  
+ 
+Art. 125, § 1º O direito regressivo será exercido por ação autônoma quando a denunciação da lide for indeferida, deixar 
+de ser promovida ou não for permitida. 
+ 
+A denunciação da lide não é permitida nas ações de consumo. O indivíduo exerce a ação regressiva de modo autônomo. 
+Ela não é permitida nos casos de funcionário público do art. 37, §6º, da CF. Não se pode processar diretamente o 
+funcionário público. Primeiro se processa o estado e, depois, o último que processa o funcionário público, se cabível. Ou 
+mesmo no caso de erro, onde se entra com denunciação da lide e o juiz depois diz que não cabe. Não impede que depois 
+se processe o causador de dano autonomamente.  
+ 
+A ideia do art. 125, §1º, é não tornar um problema a denunciação da lide.  
+ 
+Começou a ocorrer das partes reclamarem que o juiz ter equivocadamente permitido ou não a denunciação da lide e 
+recorrerem e pedirem a anulação do processo. 
+ 
+O STJ, apreciando a questão, apresentou o julgado abaixo: Se eventualmente era um caso de denunciação e o juiz não 
+permitiu, ainda que se reconheça o erro, não anula o processo. Se era um caso em que a denunciação da lide foi mal 
+deferida, também, ainda que se reconheça o erro, não anula o processo.  
+ 
+Esse precedente acaba relativizando a má aplicação das regras de denunciação da lide, dizendo que não vai se decretar 
+nulidade por ausência de prejuízo.  
+ 
+Exceção: não vale nada do que dito aqui quando se trata do tema 940 do STF (discussão do art. 37, §6º, da CF). No caso 
+de ação em que houve denunciação da lide de funcionário público, ou denunciação da lide de agente do estado, se o 
+judiciário julgar, vai ter nulidade. Não aplica a mesma regra porque aqui tem prejuízo. Pelo sistema da dupla garantia, o 
+funcionário público somente pode ser processado depois que o estado, a União, o ente público, for condenado.  
+ 
+REsp 1.713.096/SP  - Ementa 
+RECURSO ESPECIAL AÇÃO DE COBRANÇA. COMPRA E VENDA DE VEÍCULO INTERMEDIADA PELA RECORRIDA. 
+IMPOSSIBILIDADE DE TRANSFERÊNCIA DA PROPRIEDADE PELA ADQUIRENTE. BLOQUEIO JUDICIAL. AÇÃO DE FALÊNCIA. 
+RESOLUÇÃO DO CONTRATO. EVICÇÃO. RESSARCIMENTO. NEGATIVA DE PRESTAÇÃO JURISDICIONAL. INEXISTÊNCIA. 
+VIOLAÇÃO DE DISPOSITIVO CONSTITUCIONAL. DESCABIMENTO. PRÉ-QUESTIONAMENTO. AUSÊNCIA. SÚM. 211/STJ. 
+FUNDAMENTAÇÃO. DEFICIÊNCIA. SÚM. 284/STF. FUNDAMENTO DO ACÓRDÃO NÃO IMPUGNADO. SÚMULA 283/STF. 
+DISSÍDIO 
+JURISPRUDENCIAL 
+NÃO 
+COMPROVADO. 
+1. Ação de cobrança ajuizada em 26/01/2007, de que foi extraído o presente recurso especial, interposto em 19/11/2012 
+e 
+atribuído 
+ao 
+gabinete 
+em 
+05/09/2016. 
+2. O propósito recursal é decidir sobre: (i) a negativa de prestação jurisdicional; (ii) a necessidade de denunciação da lide; 
+(iii) 
+a 
+ocorrência 
+da 
+evicção 
+e 
+(IV) 
+o 
+dever 
+de 
+indenizar. 
+3. Devidamente analisadas e discutidas as questões de mérito, e suficientemente fundamentado o acórdão recorrido, de 
+modo a esgotar a prestação jurisdicional, não há falar em violação do art. 535, I e II, do CPC/73. 
+4. A interposição de recurso especial não é cabível quando ocorre violação de dispositivo constitucional ou de qualquer 
+ato normativo que não se enquadre no conceito de lei federal, conforme disposto no art. 105, III, "a" da CF/88. 5. A 
+ausência de decisão acerca dos dispositivos legais indicados como violados impede o conhecimento do recurso especial. 
+6. A ausência de fundamentação ou a sua deficiência importa no não conhecimento do recurso quanto ao tema. 
+7. A existência de fundamento do acórdão recorrido não impugnado - quando suficiente para a manutenção de suas 
+conclusões 
+- 
+impede 
+a 
+apreciação 
+do 
+recurso 
+especial. 
+8. O deferimento da denunciação da lide não é recomendável quando o processo já se encontra em estado avançado de 
+tramitação. Ademais, o direito que o evicto tem de recobrar o preço que pagou pela coisa evicta independe, para ser 
+
+ 
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+exercido, 
+de 
+ter 
+ele 
+denunciado 
+a 
+lide 
+ao 
+alienante. 
+Precedentes. 
+9. Sendo dever do alienante transmitir ao adquirente o direito sem vícios não consentidos, caracteriza-se a evicção na 
+hipótese de inclusão de gravame capaz de impedir a transferência livre e desembaraçada do bem. 10. Deve ser a 
+intermediadora do negócio jurídico de compra e venda de veículo ressarcida dos prejuízos causados pelo alienante, em 
+virtude 
+da 
+resolução 
+do 
+contrato 
+por 
+conta 
+da 
+ocorrência 
+da 
+evicção. 
+11. O dissídio jurisprudencial deve ser comprovado mediante o cotejo analítico entre acórdãos que versem sobre 
+situações 
+fáticas 
+idênticas. 
+12. Recurso especial conhecido em parte e, nessa extensão, desprovido. 
+ 
+g) Condenação/execução direta do denunciado pelo autor da ação principal, nos limites da apólice (art. 128, parágrafo 
+único, CPC) (súmula 537 do STJ)  
+ 
+Art. 128, Parágrafo único. Procedente o pedido da ação principal, pode o autor, se for o caso, requerer o cumprimento da 
+sentença também contra o denunciado, nos limites da condenação deste na ação regressiva. 
+ 
+Súmula 537 do STJ: Em ação de reparação de danos, a seguradora denunciada, se aceitar a denunciação ou contestar o 
+pedido do autor, pode ser condenada, direta e solidariamente junto com o segurado, ao pagamento da indenização devida 
+à vítima, nos limites contratados na apólice. 
+ 
+Conforme o código civil, o contrato de seguro é aquele em que a seguradora garante interesse legítimo do segurado. Não 
+é meramente contrato de reembolso.  
+ 
+O interesse legítimo do segurado é que a própria seguradora já pague. Para fazer valer o contrato de seguro, contrato que 
+garante o interesse legítimo do segurado, o código vem, à luz da jurisprudência do STJ, e define que o juiz poderá condenar 
+diretamente a pagar indenização para a vítima a seguradora. 
+ 
+Mas isso nos limites da apólice. Pode ocorrer do seguro não cobrir todo dano reclamado. O juiz condenará a seguradora 
+no limite da apólice e, acima disso, condenará o réu. O direito regressivo para no limite do contrato.  
+ 
+h) Extinção sem mérito da denunciação em caso de vitória do denunciante, sem prejuízo da sucumbência (art. 129, 
+parágrafo único, CPC)  
+ 
+Art. 129. Se o denunciante for vencido na ação principal, o juiz passará ao julgamento da denunciação da lide. 
+Parágrafo único. Se o denunciante for vencedor, a ação de denunciação não terá o seu pedido examinado, sem prejuízo 
+da condenação do denunciante ao pagamento das verbas de sucumbência em favor do denunciado. 
+ 
+O denunciado sempre quer que o denunciante ganhe a ação. Se eventualmente o denunciante ganha ação, a denunciação 
+será extinta sem mérito, porque não vai haver direito de regresso. Se em caso contra a seguradora o seguro estiver certo, 
+sendo o “barbeiro” o autor da ação, extingue-se sem mérito a denunciação porque não haverá direito regressivo.  
+ 
+Porém, se a denunciação for extinta sem análise do mérito, o denunciante paga a sucumbência para o denunciado. Na 
+medida que a denunciação da lide é facultativa, ela não poderia ter sido exercida. Se houve a opção da denunciação, é 
+razoável que aquele que deu causa à ação que foi extinta sem mérito, pague os honorários do advogado dos denunciados.   
+ 
+i) Denunciação de quem já é parte no processo: possibilidade (STJ, REsp 1.670.232 – art. 934 do CC) 
+ 
+ Art. 934. Aquele que ressarcir o dano causado por outrem pode reaver o que houver pago daquele por quem pagou, 
+salvo se o causador do dano for descendente seu, absoluta ou relativamente incapaz. 
+ 
+Cabe denunciação da lide daquele que já é parte no processo. No caso do art. 934 do CC (quando o dono de hotel ou 
+restaurante responde pelos atos dos hóspedes), há o exemplo do hóspede processar o hotel ou o restaurante por ato 
+
+ 
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+praticado por outro hóspede. A vítima pode processar o restaurante, que pode denunciar o hóspede. Isso é caso de 
+garantia própria (previsto no art. 934 do CC).  
+ 
+Imagine que a vítima processe em litisconsórcio o restaurante e o hóspede. O restaurante pode denunciar a lide, mesmo 
+sendo réu, o próprio hóspede. 
+ 
+Se o juiz condenar o restaurante a pagar, ainda que em litisconsórcio com o hóspede, havendo denunciação da lide, ele 
+já julga se há direito de regresso do restaurante contra o comensal. Se o restaurante vir a pagar a indenização, já fica com 
+o título executivo para receber a indenização contra o comensal. Logo, não há impedimento de que, mesmo que as partes 
+estiverem no mesmo polo, uma denunciar a outra com o objetivo de garantir direito de regresso. 
+ 
+Veja: 
+ 
+Ementa REsp 1.670.232 
+RECURSO ESPECIAL. PROCESSUAL CIVIL. AÇÃO DE REPARAÇÃO DE DANOS. ACIDENTE DE TRÂNSITO. DENUNCIAÇÃO DA 
+LIDE. LITISCONSORTE PASSIVO JÁ 
+INTEGRANTE DA RELAÇÃO PROCESSUAL. POSSIBILIDADE. 1. Ação ajuizada em 15/04/2016. Recurso Especial interposto 
+em 13/10/2016 e concluso ao gabinete em 24/05/2017. 
+2. O propósito recursal consiste em determinar a possibilidade de denunciação da lide contra corréu, que já compõe a 
+relação jurídica processual. 
+3. Nada obsta a denunciação da lide requerida por um réu contra outro, porque somente assim se instaura entre eles a 
+lide simultânea assecuratória do direito regressivamente postulado. Precedente. 
+4. Recurso especial conhecido e provido. 
+ 
+4. Chamamento ao processo (130/132 CPC)  
+ 
+ 
+ 
+Art. 130. É admissível o chamamento ao processo, requerido pelo réu: 
+I - do afiançado, na ação em que o fiador for réu; 
+II - dos demais fiadores, na ação proposta contra um ou alguns deles; 
+III - dos demais devedores solidários, quando o credor exigir de um ou de alguns o pagamento da dívida comum. 
+ 
+Art. 131. A citação daqueles que devam figurar em litisconsórcio passivo será requerida pelo réu na contestação e deve 
+ser promovida no prazo de 30 (trinta) dias, sob pena de ficar sem efeito o chamamento. 
+Parágrafo único. Se o chamado residir em outra comarca, seção ou subseção judiciárias, ou em lugar incerto, o prazo será 
+de 2 (dois) meses. 
+ 
+Art. 132. A sentença de procedência valerá como título executivo em favor do réu que satisfizer a dívida, a fim de que 
+possa exigi-la, por inteiro, do devedor principal, ou, de cada um dos codevedores, a sua quota, na proporção que lhes 
+tocar. 
+ 
+4.1. Conceito e hipóteses de cabimento (130 CPC)  
+ 
+É modalidade de intervenção de terceiros que permite ao demandado trazer, integrar, no polo passivo da demanda, 
+aqueles que são responsáveis ou corresponsáveis pela obrigação, com o objetivo de assegurar título executivo contra 
+eles, no caso de pagamento.  
+ 
+a) fiador – afiançado (818 CC)  
+ 
+Art. 818. Pelo contrato de fiança, uma pessoa garante satisfazer ao credor uma obrigação assumida pelo devedor, caso 
+este não a cumpra. 
+
+ 
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+ 
+Há aqui um locador de um imóvel que, diante do não pagamento do aluguel, processa o fiador. O chamamento ao 
+processo permite ao fiador chamar ao processo o afiançado. Isso para o último brigar junto no processo contra o locador, 
+já que, se o fiador for condenado a pagar, já ficará com título executivo judicial contra afiançado. 
+ 
+Haverá um litisconsórcio passivo ulterior.  
+ 
+b) fiador – cofiadores (829 CC)  
+ 
+Art. 829. A fiança conjuntamente prestada a um só débito por mais de uma pessoa importa o compromisso de 
+solidariedade entre elas, se declaradamente não se reservarem o benefício de divisão. 
+Parágrafo único. Estipulado este benefício, cada fiador responde unicamente pela parte que, em proporção, lhe couber 
+no pagamento. 
+ 
+Hoje há contrato de locação em que o locador exige mais de um fiador. No entanto, ele escolheu brigar contra apenas um 
+deles, que nos termos do art. 829 do CC, são devedores solidários. Aqui um fiador chama ao processo outro para ajudar 
+a pagar.  
+ 
+Aqui se forma um litisconsórcio passivo ulterior entre os fiadores. Se o fiador 1 pagar toda dívida, terá o direito a cobrar 
+metade do outro (havendo dois fiadores).   
+ 
+c) devedores solidários (275 CC) ATENÇÃO> a hipótese do art. 1.698 do CC não é  
+ 
+Art. 275. O credor tem direito a exigir e receber de um ou de alguns dos devedores, parcial ou totalmente, a dívida comum; 
+se o pagamento tiver sido parcial, todos os demais devedores continuam obrigados solidariamente pelo resto. 
+Parágrafo único. Não importará renúncia da solidariedade a propositura de ação pelo credor contra um ou alguns dos 
+devedores. 
+ 
+O credor pode propor ação contra qualquer credor solidário. A solidariedade garante ao credor exigir a totalidade da 
+obrigação contra todos os devedores ou apenas contra um ou parte deles. 
+ 
+Se entrar contra um, este último pode chamar os demais (por exemplo, chamar os outros três).  
+ 
+Se um deles pagar a totalidade da dívida para o credor (dez mil), ele ganha título executivo contra os demais, outros três, 
+no montante de dois mil e quinhentos contra cada um.  
+ 
+Muitos criticam o chamamento ao processo, pois o que a solidariedade beneficia o credor, o chamamento estraga. Isso 
+porque o chamamento ao processo permite que a opção do credor de somente brigar com quem quer, na verdade, seja 
+sepultada, pois o chamado porque chamar os demais.  
+ 
+A hipótese dos alimentos avoengos do art. 1.698 do CC não é de chamamento ao processo. Isso porque não tem precisão 
+no art. 130 do CPC e nele não existe previsão de direito de regresso. 
+ 
+O problema é que o art. 1.698 usa o termo “chamar ao processo”, só que ali é uma expressão não técnica. Não é no 
+sentido de intervenção de terceiros.  
+ 
+Art. 1.698. Se o parente, que deve alimentos em primeiro lugar, não estiver em condições de suportar totalmente o 
+encargo, serão chamados a concorrer os de grau imediato; sendo várias as pessoas obrigadas a prestar alimentos, todas 
+devem concorrer na proporção dos respectivos recursos, e, intentada ação contra uma delas, poderão as demais ser 
+chamadas a integrar a lide. 
+ 
+O art. 1.698 é uma forma de intervenção de terceiro atípica e não chamamento ao processo.  
+
+ 
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+ 
+Não é chamamento ao processo porque não está no art. 130 e não há direito de regresso. Não há direito de regresso 
+porque cada avô paga por obrigação autônoma. Há solidariedade do dever de sustento, mas não existe solidariedade no 
+sentido de reembolso.  
+ 
+Bloco 4 
+ 
+4.2. Legitimidade, momento e procedimento (131 CPC)  
+ 
+ Art. 131. A citação daqueles que devam figurar em litisconsórcio passivo será requerida pelo réu na contestação e deve 
+ser promovida no prazo de 30 (trinta) dias, sob pena de ficar sem efeito o chamamento. 
+Parágrafo único. Se o chamado residir em outra comarca, seção ou subseção judiciárias, ou em lugar incerto, o prazo será 
+de 2 (dois) meses. 
+ 
+Legitimidade: somente o réu pode fazer chamamento ao processo.  
+ 
+Momento: somente pode ser feito na contestação, sob pena de preclusão.  
+ 
+Não vai ser possível formar título executivo contra o obrigado coobrigado, no caso de pagamento de obrigação por uma 
+das partes. Se, eventualmente, o devedor solidário não chama ao processo os demais devedores solidários, ele vai pagar 
+tudo. E, depois, para cobrar a quota parte de cada um dos demais devedores solidários, ele terá que entrar com ação de 
+conhecimento contra cada um. Agora, se ele chama ao processo os demais devedores solidários, e paga o valor total que 
+todos devem ao credor, automaticamente, ele recebe o título executivo contra os demais. Não vai precisar passar pela 
+fase de conhecimento. Logo, há prejuízo muito grave para quem não chama ao processo.  
+ 
+Procedimento: O autor entre com a ação, o réu, que é o devedor, vai ser citado e chama ao processo o obrigado, o 
+afiançado ou os coobrigados, os cofiadores ou os devedores solidários. Esses réus, que são os chamados, serão citados, e 
+passam a integrar o processo na condição de litisconsortes passivos ulteriores. 
+ 
+4.3. Formação de título executivo contra e entre todos (132 CPC)  
+ 
+Art. 132. A sentença de procedência valerá como título executivo em favor do réu que satisfizer a dívida, a fim de que 
+possa exigi-la, por inteiro, do devedor principal, ou, de cada um dos codevedores, a sua quota, na proporção que lhes 
+tocar. 
+ 
+Imagine que o credor A entrou com ação contra o devedor B, que chamou ao processo C, que chamou ao processo D, que 
+chamou ao processo E. Eles todos serão litisconsortes passivos ulteriores. Quando o juiz julga procedente, ele condena 
+todos a pagar solidariamente. Se o B pagasse os 10000, ganharia título de 2500 contra os demais. Mas não é somente ele 
+que possui esse direito. Se qualquer outro pagar os 10000 para A, ele que ganhará esse título de 2500 contra os demais 
+ 
+Quem é condenado e paga, não apenas o chamante, qualquer devedor que condenado pagar a obrigação, é capaz de ficar 
+com o título executivo contra os demais.  
+ 
+4.4. Diferença com a denunciação à lide (inserção/réu/mesma RJ)  
+ 
+O CDC, por exemplo, nos artigos 13 e 88, fala que no caso das relações de consumo não cabe a denunciação à lide, mas 
+cabe chamamento ao processo da seguradora. Isso pode porque o chamamento ao processo é mais favorável ao 
+consumidor.  
+ 
+1—Diferença quanto a inserção 
+ 
+
+ 
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+Denunciação à lide – é hipótese de intervenção de terceiros por ação. Há uma ação do autor contra o réu e uma segunda 
+relação jurídica do denunciante contra o denunciado. É um processo só.  
+ 
+Chamamento ao processo – aqui o C, o D e o E, afiançado, o devedor e cofiador, são trazidos na mesma relação jurídica. 
+Vai ser corréu do chamante, sem formação de um processo. Não há processo entre chamante e chamado. Não há relação 
+jurídica autônoma entre chamante e chamado. Os chamados estão inseridos dentro da mesma relação jurídica do autor 
+contra o chamante. 
+ 
+2—Diferença quanto ao réu 
+ 
+Denunciação à lide – pode ser feita pelo autor e réu. 
+ 
+Chamamento ao processo – é exclusivo do réu. 
+ 
+3—Diferença quanto a mesma relação jurídica 
+ 
+Denunciação à lide – temos duas relações jurídicas processuais: da ação e da denunciação. 
+ 
+Aqui há a pessoa que vitimei e meu contrato de seguro. São duas relações jurídicas diferentes.  
+ 
+Chamamento ao processo – só há uma relação jurídica processual, que envolve todos.  
+ 
+Aqui o cara que é fiador deve para o credor pelo mesmo contrato, pela mesma relação jurídica, que o afiançado deve para 
+o credor. É uma relação jurídica material só, por isso virou uma relação jurídica processual só.  
+ 
+4.5. Nos casos de saúde (Tema 793/STF) (REsp 1.805.886/SP) 
+ 
+Nos casos de saúde, há solidariedade entre os entes federados pelas prestações relacionadas ao tema. Pelo tema 792, o 
+segurado pode demandar contra qualquer ente que reputar adequado.  
+ 
+Temos o tema 793 e o Tema 1234 (que devem ser lidos em conjunto). Se porventura uma ação for proposta contra o 
+estado e o último entender que é a responsabilidade do município, ou vice-versa, não pode ter chamamento ao processo. 
+Isso porque não se pode falar em direito regressivo um do outro pois o sistema é único de saúde.   
+ 
+Tema 793 STF Tese: 
+Os entes da federação, em decorrência da competência comum, são solidariamente responsáveis nas demandas 
+prestacionais na área da saúde, e diante dos critérios constitucionais de descentralização e hierarquização, compete à 
+autoridade judicial direcionar o cumprimento conforme as regras de repartição de competências e determinar o 
+ressarcimento a quem suportou o ônus financeiro. 
+ 
+Tema 1234 STF (que deve ser lido em conjunto com o Tema acima 793): 
+ 
+Tese de julgamento: I – Competência 1) Para fins de fixação de competência, as demandas relativas a medicamentos não 
+incorporados na política pública do SUS, mas com registro na ANVISA, tramitarão perante a Justiça Federal, nos termos 
+do art. 109, I, da Constituição Federal, quando o valor do tratamento anual específico do fármaco ou do princípio ativo, 
+com base no Preço Máximo de Venda do Governo (PMVG – situado na alíquota zero), divulgado pela Câmara de Regulação 
+do Mercado de Medicamentos (CMED - Lei 10.742/2003), for igual ou superior ao valor de 210 salários mínimos, na forma 
+do art. 292 do CPC. 1.1) Existindo mais de um medicamento do mesmo princípio ativo e não sendo solicitado um fármaco 
+específico, considera-se, para efeito de competência, aquele listado no menor valor na lista CMED (PMVG, situado na 
+alíquota zero). 1.2) No caso de inexistir valor fixado na lista CMED, considera-se o valor do tratamento anual do 
+medicamento solicitado na demanda, podendo o magistrado, em caso de impugnação pela parte requerida, solicitar 
+auxílio à CMED, na forma do art. 7º da Lei 10.742/2003. 1.3) Caso inexista resposta em tempo hábil da CMED, o juiz 
+
+ 
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+analisará de acordo com o orçamento trazido pela parte autora. 1.4) No caso de cumulação de pedidos, para fins de 
+competência, será considerado apenas o valor do(s) medicamento(s) não incorporado(s) que deverá(ão) ser somado(s), 
+independentemente da existência de cumulação alternativa de outros pedidos envolvendo obrigação de fazer, pagar ou 
+de entregar coisa certa. II – Definição de Medicamentos Não Incorporados 2.1) Consideram-se medicamentos não 
+incorporados aqueles que não constam na política pública do SUS; medicamentos previstos nos PCDTs para outras 
+finalidades; medicamentos sem registro na ANVISA; e medicamentos off label sem PCDT ou que não integrem listas do 
+componente básico. 2.1.1) Conforme decidido pelo Supremo Tribunal Federal na tese fixada no tema 500 da sistemática 
+da repercussão geral, é mantida a competência da Justiça Federal em relação às ações que demandem fornecimento de 
+medicamentos sem registro na Anvisa, as quais deverão necessariamente ser propostas em face da União, observadas as 
+especificidades já definidas no aludido tema. III – Custeio 3) As ações de fornecimento de medicamentos incorporados ou 
+não incorporados, que se inserirem na competência da Justiça Federal, serão custeadas integralmente pela União, 
+cabendo, em caso de haver condenação supletiva dos Estados e do Distrito Federal, o ressarcimento integral pela União, 
+via repasses Fundo a Fundo (FNS ao FES), na situação de ocorrer redirecionamento pela impossibilidade de cumprimento 
+por aquela, a ser implementado mediante ato do Ministério da Saúde, previamente pactuado em instância tripartite, no 
+prazo de até 90 dias. 3.1) Figurando somente a União no polo passivo, cabe ao magistrado, se necessário, promover a 
+inclusão do Estado ou Município para possibilitar o cumprimento efetivo da decisão, o que não importará em 
+responsabilidade financeira nem em ônus de sucumbência, devendo ser realizado o ressarcimento pela via acima indicada 
+em caso de eventual custo financeiro ser arcado pelos referidos entes. 3.2) Na determinação judicial de fornecimento do 
+medicamento, o magistrado deverá estabelecer que o valor de venda do medicamento seja limitado ao preço com 
+desconto, proposto no processo de incorporação na Conitec (se for o caso, considerando o venire contra factum 
+proprium/tu quoque e observado o índice de reajuste anual de preço de medicamentos definido pela CMED), ou valor já 
+praticado pelo ente em compra pública, aquele que seja identificado como menor valor, tal como previsto na parte final 
+do art. 9º na Recomendação 146, de 28.11.2023, do CNJ. Sob nenhuma hipótese, poderá haver pagamento judicial às 
+pessoas físicas/jurídicas acima descritas em valor superior ao teto do PMVG, devendo ser operacionalizado pela serventia 
+judicial junto ao fabricante ou distribuidor. 3.3) As ações que permanecerem na Justiça Estadual e cuidarem de 
+medicamentos não incorporados, as quais impuserem condenações aos Estados e Municípios, serão ressarcidas pela 
+União, via repasses Fundo a Fundo (FNS ao FES ou ao FMS). Figurando somente um dos entes no polo passivo, cabe ao 
+magistrado, se necessário, promover a inclusão do outro para possibilitar o cumprimento efetivo da decisão. 3.3.1) O 
+ressarcimento descrito no item 3.3 ocorrerá no percentual de 65% (sessenta e cinco por cento) dos desembolsos 
+decorrentes de condenações oriundas de ações cujo valor da causa seja superior a 7 (sete) e inferior a 210 (duzentos e 
+dez) salários mínimos, a ser implementado mediante ato do Ministério da Saúde, previamente pactuado em instância 
+tripartite, no prazo de até 90 dias. 3.4) Para fins de ressarcimento interfederativo, quanto aos medicamentos para 
+tratamento oncológico, as ações ajuizadas previamente a 10 de junho de 2024 serão ressarcidas pela União na proporção 
+de 80% (oitenta por cento) do valor total pago por Estados e por Municípios, independentemente do trânsito em julgado 
+da decisão, a ser implementado mediante ato do Ministério da Saúde, previamente pactuado em instância tripartite, no 
+prazo de até 90 dias. O ressarcimento para os casos posteriores a 10 de junho de 2024 deverá ser pactuado na CIT, no 
+mesmo prazo. IV – Análise judicial do ato administrativo de indeferimento de medicamento pelo SUS 4) Sob pena de 
+nulidade do ato jurisdicional (art. 489, § 1º, V e VI, c/c art. 927, III, § 1º, ambos do CPC), o Poder Judiciário, ao apreciar 
+pedido de concessão de medicamentos não incorporados, deverá obrigatoriamente analisar o ato administrativo 
+comissivo ou omissivo da não incorporação pela Conitec e da negativa de fornecimento na via administrativa, tal como 
+acordado entre os Entes Federativos em autocomposição no Supremo Tribunal Federal. 4.1) No exercício do controle de 
+legalidade, o Poder Judiciário não pode substituir a vontade do administrador, mas tão somente verificar se o ato 
+administrativo específico daquele caso concreto está em conformidade com as balizas presentes na Constituição Federal, 
+na legislação de regência e na política pública no SUS. 4.2) A análise jurisdicional do ato administrativo que indefere o 
+fornecimento de medicamento não incorporado restringe-se ao exame da regularidade do procedimento e da legalidade 
+do ato de não incorporação e do ato administrativo questionado, à luz do controle de legalidade e da teoria dos motivos 
+determinantes, não sendo possível incursão no mérito administrativo, ressalvada a cognição do ato administrativo 
+discricionário, o qual se vincula à existência, à veracidade e à legitimidade dos motivos apontados como fundamentos 
+para a sua adoção, a sujeitar o ente público aos seus termos. 4.3) Tratando-se de medicamento não incorporado, é do 
+autor da ação o ônus de demonstrar, com fundamento na Medicina Baseada em Evidências, a segurança e a eficácia do 
+fármaco, bem como a inexistência de substituto terapêutico incorporado pelo SUS. 4.4) Conforme decisão da STA 175-
+AgR, não basta a simples alegação de necessidade do medicamento, mesmo que acompanhada de relatório médico, sendo 
+
+ 
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+necessária a demonstração de que a opinião do profissional encontra respaldo em evidências científicas de alto nível, ou 
+seja, unicamente ensaios clínicos randomizados, revisão sistemática ou meta-análise. V – Plataforma Nacional 5) Os Entes 
+Federativos, em governança colaborativa com o Poder Judiciário, implementarão uma plataforma nacional que centralize 
+todas as informações relativas às demandas administrativas e judiciais de acesso a fármaco, de fácil consulta e informação 
+ao cidadão, na qual constarão dados básicos para possibilitar a análise e eventual resolução administrativa, além de 
+posterior controle judicial. 5.1) A porta de ingresso à plataforma será via prescrições eletrônicas, devidamente 
+certificadas, possibilitando o controle ético da prescrição, a posteriori, mediante ofício do Ente Federativo ao respectivo 
+conselho profissional. 5.2) A plataforma nacional visa a orientar todos os atores ligados ao sistema público de saúde, 
+possibilitando a eficiência da análise pelo Poder Público e compartilhamento de informações com o Poder Judiciário, 
+mediante a criação de fluxos de atendimento diferenciado, a depender de a solicitação estar ou não incluída na política 
+pública de assistência farmacêutica do SUS e de acordo com os fluxos administrativos aprovados pelos próprios Entes 
+Federativos em autocomposição. 5.3) A plataforma, entre outras medidas, deverá identificar quem é o responsável pelo 
+custeio e fornecimento administrativo entre os Entes Federativos, com base nas responsabilidades e fluxos definidos em 
+autocomposição entre todos os Entes Federativos, além de possibilitar o monitoramento dos pacientes beneficiários de 
+decisões judiciais, com permissão de consulta virtual dos dados centralizados nacionalmente, pela simples consulta pelo 
+CPF, nome de medicamento, CID, entre outros, com a observância da Lei Geral de Proteção da Dados e demais legislações 
+quanto ao tratamento de dados pessoais sensíveis. 5.4) O serviço de saúde cujo profissional prescrever medicamento não 
+incorporado ao SUS deverá assumir a responsabilidade contínua pelo acompanhamento clínico do paciente, 
+apresentando, periodicamente, relatório atualizado do estado clínico do paciente, com informações detalhadas sobre o 
+progresso do tratamento, incluindo melhorias, estabilizações ou deteriorações no estado de saúde do paciente, assim 
+como qualquer mudança relevante no plano terapêutico. VI – Medicamentos incorporados 6) Em relação aos 
+medicamentos incorporados, conforme conceituação estabelecida no âmbito da Comissão Especial e constante do Anexo 
+I, os Entes concordam em seguir o fluxo administrativo e judicial detalhado no Anexo I, inclusive em relação à competência 
+judicial para apreciação das demandas e forma de ressarcimento entre os Entes, quando devido. 6.1) A(o) magistrada(o) 
+deverá determinar o fornecimento em face de qual ente público deve prestálo (União, estado, Distrito Federal ou 
+Município), nas hipóteses previstas no próprio fluxo acordado pelos Entes Federativos, anexados ao presente acórdão 
+ 
+RESP 1.805.886 STJ:  
+Ementa 
+ADMINISTRATIVO E PROCESSUAL CIVIL. FORNECIMENTO DE MEDICAMENTO. RESPONSABILIDADE SOLIDÁRIA DOS ENTES 
+FEDERATIVOS PELO FUNCIONAMENTO DO SISTEMA ÚNICO DE SAÚDE. DIREITO DE REGRESSO DO MUNICÍPIO CONTRA O 
+ESTADO. 
+OBRIGAÇÃO 
+SOLIDÁRIA. 
+INEXISTÊNCIA. 
+1. Não merece prosperar a tese de violação do art. 1.022 do CPC/2015, porquanto o acórdão recorrido fundamentou, 
+claramente, o posicionamento por ele assumido, de modo a prestar a jurisdição que lhe foi postulada. Sendo assim, não 
+há que se falar em omissão, obscuridade ou contradição do aresto. 2. O Superior Tribunal de Justiça consolidou o 
+entendimento de que o funcionamento do Sistema Único de Saúde é de responsabilidade solidária da União, dos Estados 
+e dos Municípios, de modo que qualquer um desses Entes tem legitimidade ad causam para figurar no polo passivo de 
+lide que objetiva a garantia do acesso a medicamentos para tratamento de problema de saúde. 3. Assim, se qualquer 
+destes entes pode figurar sozinho no polo passivo da ação, não dispondo, inclusive, de direito de regresso contra os 
+demais, bem como da faculdade de se utilizar a figura do chamamento ao processo, caracterizada está a situação de que 
+qualquer um deles pode ser o responsável pelo cumprimento da obrigação, competindo à parte escolher contra quem 
+deseja 
+litigar. 
+4. No caso em tela, não há se afastar a responsabilidade do Município mediante a alegação de divisão interna de 
+competências entre os entes integrantes do SUS. Sendo solidária a obrigação, cabe ao ente demandado judicialmente 
+prover 
+o 
+fornecimento 
+do 
+medicamento, 
+sob 
+pena 
+de 
+ofensa 
+ao 
+direito 
+fundamental 
+à 
+saúde. 
+5. Recurso Especial conhecido parcialmente somente em relação à preliminar de violação do art. 1.022 do CPC/2015 e, 
+nessa parte, não provido 
+ 
+5. Incidente de desconsideração personalidade jurídica  
+ 
+5.1. Conceito e objetivo: suporte ritual aos arts. 50 CC e 28 CDC (133 e 134, § 4º, CPC), inclusive na forma inversa/expansiva  
+ 
+
+ 
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+É um procedimento cujo objetivo é dar suporte procedimental para aplicação do art. 50 do CC e do art. 28 do CDC, 
+integrando a lide, ao processo, o terceiro que será atingido pela responsabilização patrimonial. Ou seja, integrar a lide 
+desconsiderando.  
+ 
+Se tenho uma ação contra a empresa e quero pegar bens dos sócios, considerando que a empresa não tem nada no nome 
+dela, esse procedimento vai permitir que se traga o sócio para se defender na ação da empresa.  
+ 
+Nosso sistema possui dois grandes modelos de responsabilidade patrimonial do desconsiderando.  
+ 
+O art. 50 do CC trata das relações civis empresariais e adota a teoria maior. Exige requisitos mais rigorosos para a 
+desconsideração.  
+ 
+Há outro regime que é o do art. 28 do CDC, que adota a teoria menor. Seus requisitos são mais brandos. É aplicado nas 
+relações de consumo.  
+ 
+A rigor, quando se pensa na tradicional desconsideração da personalidade jurídica, se pensa na desconsideração direta. 
+Se quer afastar a personalidade jurídica para alcançar os bens dos sócios. A teoria da desconsideração foi pensada para 
+essa hipótese. 
+ 
+Hoje é comum a desconsideração inversa. Nela há um devedor pessoa física que usa valores da pessoa jurídica. Logo, se 
+quer, na verdade, pegar os bens da pessoa jurídica do devedor pessoa física.   
+ 
+Há uma terceira hipótese que é a desconsideração expansiva. Aqui pode ter um devedor pessoa física ou jurídica, e se 
+quer pegar bens dos “laranjas”, que são pessoas que esquentam ou seguram o patrimônio da pessoa jurídica ou física. Ex: 
+Pessoa que tudo que ganha coloca no nome da sogra. O credor descobre isso (blinda o patrimônio pela sogra) e pede a 
+desconsideração expansiva para responsabilizar a sogra com os bens do devedor que lá estão. 
+ 
+Art. 50.  Em caso de abuso da personalidade jurídica, caracterizado pelo desvio de finalidade ou pela confusão patrimonial, 
+pode o juiz, a requerimento da parte, ou do Ministério Público quando lhe couber intervir no processo, desconsiderá-la 
+para que os efeitos de certas e determinadas relações de obrigações sejam estendidos aos bens particulares de 
+administradores ou de sócios da pessoa jurídica beneficiados direta ou indiretamente pelo abuso. (Redação dada pela Lei 
+nº 13.874, de 2019) 
+§ 1º  Para os fins do disposto neste artigo, desvio de finalidade é a utilização da pessoa jurídica com o propósito de lesar 
+credores e para a prática de atos ilícitos de qualquer natureza. (Incluído pela Lei nº 13.874, de 2019) 
+§ 2º Entende-se por confusão patrimonial a ausência de separação de fato entre os patrimônios, caracterizada 
+por: (Incluído pela Lei nº 13.874, de 2019) 
+I - cumprimento repetitivo pela sociedade de obrigações do sócio ou do administrador ou vice-versa; (Incluído pela Lei nº 
+13.874, de 2019) 
+II - transferência de ativos ou de passivos sem efetivas contraprestações, exceto os de valor proporcionalmente 
+insignificante; e (Incluído pela Lei nº 13.874, de 2019) 
+III - outros atos de descumprimento da autonomia patrimonial. (Incluído pela Lei nº 13.874, de 2019) 
+§ 3º  O disposto no caput e nos §§ 1º e 2º deste artigo também se aplica à extensão das obrigações de sócios ou de 
+administradores à pessoa jurídica. (Incluído pela Lei nº 13.874, de 2019) 
+§ 4º  A mera existência de grupo econômico sem a presença dos requisitos de que trata o caput deste artigo não autoriza 
+a desconsideração da personalidade da pessoa jurídica. (Incluído pela Lei nº 13.874, de 2019) 
+ 
+§ 5º  Não constitui desvio de finalidade a mera expansão ou a alteração da finalidade original da atividade econômica 
+específica da pessoa jurídica. (Incluído pela Lei nº 13.874, de 2019) 
+ 
+Art. 28. O juiz poderá desconsiderar a personalidade jurídica da sociedade quando, em detrimento do consumidor, houver 
+abuso de direito, excesso de poder, infração da lei, fato ou ato ilícito ou violação dos estatutos ou contrato social. A 
+
+ 
+ 
+ 
+20 
+www.g7juridico.com.br 
+ 
+desconsideração também será efetivada quando houver falência, estado de insolvência, encerramento ou inatividade da 
+pessoa jurídica provocados por má administração. 
+        § 1° (Vetado). 
+        § 2° As sociedades integrantes dos grupos societários e as sociedades controladas, são subsidiariamente responsáveis 
+pelas obrigações decorrentes deste código. 
+        § 3° As sociedades consorciadas são solidariamente responsáveis pelas obrigações decorrentes deste código. 
+        § 4° As sociedades coligadas só responderão por culpa. 
+        § 5° Também poderá ser desconsiderada a pessoa jurídica sempre que sua personalidade for, de alguma forma, 
+obstáculo ao ressarcimento de prejuízos causados aos consumidores. 
+ 
+Art. 133. O incidente de desconsideração da personalidade jurídica será instaurado a pedido da parte ou do Ministério 
+Público, quando lhe couber intervir no processo. 
+§ 1º O pedido de desconsideração da personalidade jurídica observará os pressupostos previstos em lei. 
+§ 2º Aplica-se o disposto neste Capítulo à hipótese de desconsideração inversa da personalidade jurídica. 
+ 
+Art. 134. O incidente de desconsideração é cabível em todas as fases do processo de conhecimento, no cumprimento de 
+sentença e na execução fundada em título executivo extrajudicial. 
+§ 1º A instauração do incidente será imediatamente comunicada ao distribuidor para as anotações devidas. 
+§ 2º Dispensa-se a instauração do incidente se a desconsideração da personalidade jurídica for requerida na petição inicial, 
+hipótese em que será citado o sócio ou a pessoa jurídica. 
+§ 3º A instauração do incidente suspenderá o processo, salvo na hipótese do § 2º. 
+§ 4º O requerimento deve demonstrar o preenchimento dos pressupostos legais específicos para desconsideração da 
+personalidade jurídica. 
+ 
+5.2. Dois modelos de desconsideração da personalidade jurídica:  
+ 
+a) por ação (134, § 2º, CPC) (litisconsórcio passivo eventual) (contestação bifronte do desconsiderando) (recurso: 
+apelação)  
+ 
+Ela funciona pelo próprio ajuizamento da ação ou da execução diretamente, principalmente da ação. Ela ocorre pelo 
+ajuizamento da ação de responsabilização, de conhecimento, de cobrança, contra o devedor e o responsável. Já entra 
+contra a pessoa jurídica e diz que tudo que ela tem de patrimônio está no nome do sócio. Logo já requer a condenação 
+da empresa e do sócio. Ou vice-versa. Se entra com ação contra o sócio dizendo que ele deve, é o responsável, porém 
+seus bens estão com a empresa. Assim se requer que sejam condenados ele e a empresa, desconsiderando a 
+personalidade jurídica.  
+ 
+Nesse caso há um litisconsórcio passivo eventual. Se tem dois réus (pessoa jurídica e pessoa física). E quer que ambos 
+sejam condenados. Mas, se não for possível, que se condene apenas quem deve.  
+ 
+O desconsiderando já integra a relação jurídica desde o começo.  
+ 
+§ 2º Dispensa-se a instauração do incidente se a desconsideração da personalidade jurídica for requerida na petição inicial, 
+hipótese em que será citado o sócio ou a pessoa jurídica. 
+ 
+b) por incidente (c/suspensão do processo – 134, § 3º, CPC) (recurso: RG AI)  
+ 
+Trata-se do incidente. Em qualquer momento do processo de conhecimento ou de execução o credor pode requerer a 
+desconsideração. Nesse caso, haverá a suspensão do processo para esperar o julgamento do incidente.  
+ 
+§ 3º A instauração do incidente suspenderá o processo, salvo na hipótese do § 2º. 
+ 
+5.3. Momento e cabimento do incidente (art. 134 e 1.062 CPC)  
+
+ 
+ 
+ 
+21 
+www.g7juridico.com.br 
+ 
+ 
+Momento: ocorre, nos termos do art. 134, tanto no processo de conhecimento, quanto no de execução.  
+ 
+Art. 134. O incidente de desconsideração é cabível em todas as fases do processo de conhecimento, no cumprimento 
+de sentença e na execução fundada em título executivo extrajudicial. 
+§ 1º A instauração do incidente será imediatamente comunicada ao distribuidor para as anotações devidas. 
+§ 2º Dispensa-se a instauração do incidente se a desconsideração da personalidade jurídica for requerida na petição inicial, 
+hipótese em que será citado o sócio ou a pessoa jurídica. 
+§ 3º A instauração do incidente suspenderá o processo, salvo na hipótese do § 2º. 
+§ 4º O requerimento deve demonstrar o preenchimento dos pressupostos legais específicos para desconsideração da 
+personalidade jurídica. 
+ 
+Enquanto o processo não acabar é possível o incidente. 
+ 
+É cabível também no âmbito dos juizados especiais cíveis. Veja: 
+ 
+Art. 1.062. O incidente de desconsideração da personalidade jurídica aplica-se ao processo de competência dos juizados 
+especiais. 
+ 
+Isso faz com que tenhamos que relativizar o art. 10 da lei 9099: 
+ 
+Art. 10. Não se admitirá, no processo, qualquer forma de intervenção de terceiro nem de assistência. Admitir-se-á o 
+litisconsórcio. 
+ 
+5.4. Legitimação (art. 133 CPC) (NÃO PODE DE OFÍCIO) 
+ 
+Art. 133. O incidente de desconsideração da personalidade jurídica será instaurado a pedido da parte ou do Ministério 
+Público, quando lhe couber intervir no processo. 
+§ 1º O pedido de desconsideração da personalidade jurídica observará os pressupostos previstos em lei. 
+§ 2º Aplica-se o disposto neste Capítulo à hipótese de desconsideração inversa da personalidade jurídica. 
+ 
+Quem vai pedir é o credor, o autor, quem reclama a obrigação e o MP quando atua como custos legis (art. 178 do CPC). 
+ 
+É instaurado por requerimento. O juiz não instaura de ofício o IDPJ, ainda que o juiz perceba que o devedor esconde o 
+patrimônio. 
+ 
+Bloco 5 
+ 
+5.5. Procedimento incidental (134, §§ 1º, 3º e 4º):  
+ 
+§ 1º A instauração do incidente será imediatamente comunicada ao distribuidor para as anotações devidas. 
+§ 3º A instauração do incidente suspenderá o processo, salvo na hipótese do § 2º. 
+§ 4º O requerimento deve demonstrar o preenchimento dos pressupostos legais específicos para desconsideração da 
+personalidade jurídica. 
+ 
+a) requerimento c/ 50 CC ou 28 CDC;  
+ 
+O credor apresenta um requerimento. Não é uma petição inicial. Esse pedido deve trazer a narrativa dos requisitos do 
+art. 50 do CC (se tratar de relação civil ou empresarial) ou do art. 28 do CDC (se tratar de relação de consumo).  
+ 
+b) suspensão automática (na execução segue contra o executado originário – STJ, Resp 1918813-PR);  
+ 
+
+ 
+ 
+ 
+22 
+www.g7juridico.com.br 
+ 
+se o juiz admitir o incidente, admite-se a suspensão automática da ação de conhecimento. Isso porque, se quiser 
+responsabilizar mais alguém na ação de conhecimento, se deve parar antes do juiz decidir para verificar se essa pessoa 
+pode ou não ser responsabilizada. Se concluir que ela deve responder, aí certifica isso no incidente e volta para a ação 
+conhecimento. Quando o juiz for condenar, condena os dois.  
+ 
+Se suspende o processo de conhecimento mas, na execução, se o incidente for nela instaurado, prossegue contra o 
+executado originário. O STJ decidiu isso em 2025/2024. Enquanto se apura se a sociedade deve também, se a empresa e 
+os bens dela vão responder pela dívida do sócio, se continua com a execução atrás do sócio. Isso porque pode encontrar 
+um bem no nome dele escondido.    
+ 
+Resp 1918813-PR Ementa 
+PROCESSUAL CIVIL. RECURSO ESPECIAL. CUMPRIMENTO DE SENTENÇA. INSTAURAÇÃO DE INCIDENTE DE 
+DESCONSIDERAÇÃO DA PERSONALIDADE JURÍDICA. SUSPENSÃO DO FEITO. REGRA LEGAL QUE DEVE SER INTERPRETADA 
+RESTRITIVAMENTE. SUSPENSÃO QUE ALCANÇA APENAS AS QUESTÕES CUJA SOLUÇÃO DEPENDA DA RESOLUÇÃO DO 
+INCIDENTE. POSSIBILIDADE DE PROSSEGUIMENTO DA EXECUÇÃO EM RELAÇÃO AO DEVEDOR PRINCIPAL. 
+1. Discute-se, na hipótese, se a instauração do incidente de desconsideração da personalidade jurídica deve suspender 
+por completo o cumprimento de sentença até a sua definitiva resolução ou se, ao contrário, deve ser permitido o 
+prosseguimento 
+do 
+feito 
+executivo 
+em 
+relação 
+ao 
+devedor 
+principal. 
+2. Nos termos do art. 134 do CPC, caput e § 3º, do CPC, o incidente de desconsideração pode ser instaurado em todas as 
+fases do processo de conhecimento e também na fase de cumprimento de sentença, bem como na execução de títulos 
+executivos 
+extrajudiciais, 
+implicando 
+a 
+suspensão 
+do 
+processo. 
+3. Cumpre lembrar, porém, que a desconsideração da personalidade jurídica tem o escopo de aumentar o rol dos 
+responsáveis pelo cumprimento da obrigação, e não simplesmente substituir quem constou originariamente no título 
+exequendo por outras pessoas. Isso significa que o devedor original/principal não deixará de integrar a lide caso o pedido 
+seja acolhido, de modo que o prosseguimento do feito em relação a ele não pode gerar nenhum prejuízo. 
+4. Tendo em vista, portanto, os princípios da celeridade processual, da eficiência do processo e considerando também 
+que a execução se processa no interesse do credor, deve-se interpretar o art. 134, § 3º, do CPC de forma restritiva a fim 
+de suspender o feito apenas em relação às questões cuja solução dependa do julgamento do incidente. 
+5. A instauração do incidente de desconsideração da personalidade jurídica não suspenderá a tramitação do processo de 
+execução e do cumprimento de sentença em face dos executados originários (Enunciado 110 da II Jornada de Direito 
+Processual 
+Civil). 
+6. Recurso especial provido. 
+ 
+c) citação;  
+ 
+O desconsiderando será citado para se defender. Deve provar que não estão presentes os requisitos.  
+ 
+d) defesa (15 dias);  
+ 
+e) instrução; 
+ 
+Pode ser instrução no incidente.  
+ 
+f) decisão (sucumbência? – Resp 2072206);  
+ 
+O juiz poderá desconsiderar ou não. 
+ 
+Quando o juiz julga essa desconsideração, temos duas situações que poderão ter impacto na sucumbência. 
+ 
+Se o juiz acolhe a desconsideração, não haverá sucumbência (Resp 2072206). Isso porque, quando o autor pede a 
+desconsideração, o advogado dele já será remunerado pela própria ação que ele propõe em nome do credor.  
+ 
+
+ 
+ 
+ 
+23 
+www.g7juridico.com.br 
+ 
+Se o pedido for desacolhido, o juiz não responsabilizará o terceiro. Mas ele teve que contratar advogado que trabalhou 
+para que o desconsiderando se sagre vencedor e não precise pagar a obrigação. Por esse motivo, sendo desacolhido o 
+pedido de desconsideração, o advogado do desconsiderando vai receber honorários a serem pagos pelo autor do pedido.   
+ 
+Resp 2072206 - Ementa 
+RECURSO ESPECIAL. PROCESSUAL CIVIL. DESCONSIDERAÇÃO DA PERSONALIDADE JURÍDICA. NATUREZA JURÍDICA DE 
+DEMANDA INCIDENTAL. LITIGIOSIDADE. EXISTÊNCIA. IMPROCEDÊNCIA DO PEDIDO. HONORÁRIOS ADVOCATÍCIOS DE 
+SUCUMBÊNCIA. 
+FIXAÇÃO. 
+CABIMENTO. 
+JURISPRUDÊNCIA 
+DOMINANTE. 
+SUPERAÇÃO. 
+1. A controvérsia dos autos está em verificar se é possível a fixação de honorários advocatícios na hipótese de rejeição do 
+pedido 
+formulado 
+em 
+incidente 
+de 
+desconsideração 
+da 
+personalidade 
+jurídica. 
+2. Apesar da denominação utilizada pelo legislador, o procedimento de desconsideração da personalidade jurídica tem 
+natureza 
+jurídica 
+de 
+demanda 
+incidental, 
+com 
+partes, 
+causa 
+de 
+pedir 
+e 
+pedido. 
+3. O indeferimento do pedido de desconsideração da personalidade jurídica, tendo como resultado a não inclusão do 
+sócio (ou da empresa) no polo passivo da lide, dá ensejo à fixação de verba honorária em favor do advogado de quem foi 
+indevidamente 
+chamado 
+a 
+litigar 
+em 
+juízo. 
+4. Recurso especial não provido. 
+ 
+g) agravo de instrumento (136 e parágrafo e 1.015, IV, CPC)  
+ 
+Da decisão que aprecia o pedido de desconsideração por incidente, caberá agravo de instrumento.  
+ 
+Art. 136. Concluída a instrução, se necessária, o incidente será resolvido por decisão interlocutória. 
+Parágrafo único. Se a decisão for proferida pelo relator, cabe agravo interno. 
+ 
+Art. 1.015. Cabe agravo de instrumento contra as decisões interlocutórias que versarem sobre: 
+IV - incidente de desconsideração da personalidade jurídica; 
+ 
+5.6. Embargos de terceiro quando não instaurado o incidente (art. 674, § 2º CPC)  
+ 
+Quando se criou esse procedimento de desconsideração da personalidade jurídica por incidente se objetivou em última 
+instância, foi garantir a um terceiro, que vai ter sua responsabilidade patrimonial reconhecida, o direito de se defender 
+antes de ter os bens constritos. 
+ 
+Se o procedimento for feito, o terceiro que será trazido terá se defendido. Será considerado responsável. Quando se for 
+atrás dos bens dele, não pode ele, na fase de execução, propor embargos de terceiro, pois não pode se dizer não devedor, 
+não responsável. O incidente de desconsideração constatou que os bens dele vão responder pelo pagamento da dívida.   
+ 
+De maneira contrária. Pode ocorrer que um juiz, inadvertidamente, pegue bens de terceiro sem fazer o incidente de 
+desconsideração, sem observar o art. 133 e seguintes do CPC. Nesse caso, estabelece o art. 674, §2º, inciso III: 
+ 
+§ 2º Considera-se terceiro, para ajuizamento dos embargos: 
+ 
+I - o cônjuge ou companheiro, quando defende a posse de bens próprios ou de sua meação, ressalvado o disposto no art. 
+843 ; 
+II - o adquirente de bens cuja constrição decorreu de decisão que declara a ineficácia da alienação realizada em fraude à 
+execução; 
+III - quem sofre constrição judicial de seus bens por força de desconsideração da personalidade jurídica, de cujo 
+incidente não fez parte; 
+IV - o credor com garantia real para obstar expropriação judicial do objeto de direito real de garantia, caso não tenha sido 
+intimado, nos termos legais dos atos expropriatórios respectivos. 
+ 
+
+ 
+ 
+ 
+24 
+www.g7juridico.com.br 
+ 
+Se o terceiro tem os bens constritos e não participou do incidente de desconsideração, aí poderá apresentar embargos 
+de terceiro.  
+ 
+5.7. Responsabilidade tributária (arts. 134 e 135 CTN) e IDPJ (STJ, Resp. 1.173.201/SC, AREsp n. 1.700.670/GO; REsp 
+1.963.597/DF): TEMA 1.209/STJ (pendente) 
+ 
+Quando foi pensado o IDPJ, se pensou em integrar previamente o sócio, a sociedade ou o terceiro ao processo para que 
+ele se defenda e então se decide pela sua responsabilidade pela desconsideração. Mas há na legislação outras hipóteses 
+de responsabilidade de terceiros pelo débito alheio. Uma delas são as hipóteses de responsabilidade tributárias dos 
+artigos 134 e 135 do CTN. 
+ 
+Art. 134. Nos casos de impossibilidade de exigência do cumprimento da obrigação principal pelo contribuinte, respondem 
+solidàriamente com êste nos atos em que intervierem ou pelas omissões de que forem responsáveis: 
+        I - os pais, pelos tributos devidos por seus filhos menores; 
+        II - os tutores e curadores, pelos tributos devidos por seus tutelados ou curatelados; 
+        III - os administradores de bens de terceiros, pelos tributos devidos por êstes; 
+        IV - o inventariante, pelos tributos devidos pelo espólio; 
+        V - o síndico e o comissário, pelos tributos devidos pela massa falida ou pelo concordatário; 
+        VI - os tabeliães, escrivães e demais serventuários de ofício, pelos tributos devidos sôbre os atos praticados por êles, 
+ou perante êles, em razão do seu ofício; 
+        VII - os sócios, no caso de liquidação de sociedade de pessoas. 
+        Parágrafo único. O disposto neste artigo só se aplica, em matéria de penalidades, às de caráter moratório. 
+ 
+Art. 135. São pessoalmente responsáveis pelos créditos correspondentes a obrigações tributárias resultantes de atos 
+praticados com excesso de podêres ou infração de lei, contrato social ou estatutos: 
+        I - as pessoas referidas no artigo anterior; 
+        II - os mandatários, prepostos e empregados; 
+        III - os diretores, gerentes ou representantes de pessoas jurídicas de direito privado. 
+ 
+É necessário também fazer o procedimento de desconsideração da personalidade jurídica para os casos de 
+responsabilidade tributária? Com o IDPJ há contraditório prévio.  
+ 
+Prevalece hoje no STJ que o CPC fala em desconsideração da personalidade jurídica e responsabilidade tributária não é 
+desconsideração. É outro instituto, de direito público. Logo, não precisa aplicar o incidente de desconsideração nas 
+hipóteses típicas de responsabilidade tributária previstas na legislação tributária. O fisco já pede a colocação do sócio no 
+polo passivo. Depois, se ele quiser se defender, apresenta embargos à execução.  
+ 
+Mas se o Fisco quiser, por exemplo, estabelecer hipótese de responsabilidade tributária fora dos artigos 134 e 135, aí 
+precisa fazer o incidente. 
+ 
+ARESP 1.173.201: Ementa 
+PROCESSUAL CIVIL E TRIBUTÁRIO. EXECUÇÃO FISCAL. REDIRECIONAMENTO. GRUPO ECONÔMICO. INCIDENTE DE 
+DESCONSIDERAÇÃO DA PERSONALIDADE DA PESSOA JURÍDICA. FUNDAMENTO INVOCADO PARA ATRIBUIÇÃO DA 
+RESPONSABILIDADE E À NATUREZA E À ORIGEM DO DÉBITO COBRADO. EXAME. NECESSIDADE. ACÓRDÃO. CASSAÇÃO. 
+1. "O agravo poderá ser julgado, conforme o caso, conjuntamente com o recurso especial ou extraordinário, assegurada, 
+neste caso, sustentação oral, observando-se, ainda, o disposto no regimento interno do tribunal respectivo" (art. 1.042, 
+§ 
+5º, 
+do 
+CPC/2015). 
+2. A atribuição, por lei, de responsabilidade tributária pessoal a terceiros, como no caso dos sócios-gerentes, autoriza o 
+pedido de redirecionamento de execução fiscal ajuizada contra a sociedade empresária inadimplente, sendo 
+desnecessário o incidente de desconsideração da personalidade jurídica estabelecido pelo art. 134 do CPC/2015. 
+3. Hipótese em que o TRF da 4ª Região decidiu pela desnecessidade do incidente de desconsideração, com menção aos 
+arts. 134 e 135 do CTN, inaplicáveis ao caso, e sem aferir a atribuição de responsabilidade pela legislação invocada pela 
+
+ 
+ 
+ 
+25 
+www.g7juridico.com.br 
+ 
+Fazenda Nacional, que requereu a desconsideração da personalidade da pessoa jurídica para alcançar outra, integrante 
+do 
+mesmo 
+grupo 
+econômico. 
+4. Necessidade de cassação do acórdão recorrido para que o Tribunal Regional Federal julgue novamente o agravo de 
+instrumento, com atenção aos argumentos invocados pela Fazenda Nacional e à natureza e à origem do débito cobrado. 
+5. Agravo conhecido. Recurso especial provido. 
+ 
+AREsp n. 1.700.670 Ementa 
+PROCESSUAL CIVIL E TRIBUTÁRIO. EXECUÇÃO FISCAL. SUCESSÃO EMPRESARIAL. RESPONSABILIDADE.  INCIDENTE DE 
+DESCONSIDERAÇÃO 
+DA 
+PERSONALIDADE 
+JURÍDICA. 
+DESNECESSIDADE. 
+1. O incidente de desconsideração é cabível em todas as fases do processo de conhecimento, no cumprimento de 
+sentença e na execução fundada em título executivo extrajudicial, sendo dispensada a sua instauração se a 
+desconsideração da personalidade for requerida na petição inicial, hipótese em que será citado o sócio ou a pessoa 
+jurídica 
+(art. 
+134, 
+§2°, 
+do 
+CPC/2015). 
+2. Nos processos executivos fiscais, não se aplica o incidente de desconsideração da personalidade jurídica nos casos em 
+que a Fazenda exequente pretende alcançar pessoa jurídica distinta daquela contra a qual originalmente foi ajuizada a 
+execução, mas cujo nome consta na Certidão de Dívida Ativa, após regular procedimento administrativo, ou, mesmo (o 
+nome) não constando (no título executivo), o fisco demonstre a existência de causa autônoma de responsabilidade 
+tributária 
+direta 
+dessa 
+pessoa, 
+nos 
+termos 
+da 
+Lei. 
+3. O responsável tributário por imposição legal ou por sucessão pode ser acionado nas execuções fiscais 
+independentemente de qualquer outra diligência do credor. Inteligência do art. 4º, V e VI, da Lei n. 6.830/1980. 
+4. Hipótese em que, buscando-se a responsabilidade em execução fiscal dos sucessores empresariais do devedor 
+originário com incorporação do patrimônio da sucedida, por expressa previsão legal, é desnecessária a instauração do 
+incidente 
+de 
+desconsideração 
+da 
+personalidade 
+jurídica. 
+5. Agravo conhecido para negar provimento ao recurso especial. 
+ 
+ 
+AgInt no REsp 1963597 Ementa 
+PROCESSUAL CIVIL E TRIBUTÁRIO. AGRAVO INTERNO NO RECURSO ESPECIAL. EXECUÇÃO FISCAL. POLO PASSIVO. GRUPO 
+ECONÔMICO. DESCONSIDERAÇÃO DA PERSONALIDADE DA PESSOA JURÍDICA. INSTAURAÇÃO DE INCIDENTE. 
+NECESSIDADE, A DEPENDER DA MOTIVAÇÃO DO PEDIDO DE REDIRECIONAMENTO E DA PROVA DOS AUTOS. 
+JURISPRUDÊNICA 
+PACÍFICA 
+DA 
+PRIMEIRA 
+TURMA. 
+1. Aos recursos interpostos com fundamento no CPC/2015 (relativos a decisões publicadas a partir de 18 de março de 
+2016) serão exigidos os requisitos de admissibilidade recursal na forma do novo CPC (Enunciado n. 3 do Plenário do STJ). 
+2. A Primeira Turma deste Tribunal Superior tem pacífico entendimento jurisprudencial pela necessidade de instauração 
+do Incidente de Desconsideração da Personalidade da Pessoa Jurídica, na hipótese em que a parte exequente pretenda 
+alcançar pessoa distinta daquela apontada na Certidão de Dívida Ativa e não haja qualquer prova da ocorrência das 
+hipóteses previstas no artigos 134 e 135 do Código Tributário Nacional. E o só fato de estar caracterizado o grupo 
+econômico 
+não 
+enseja 
+a 
+responsabilização 
+tributária 
+das 
+empresas 
+que 
+o 
+compõem. 
+Precedentes. 
+3. No caso dos autos, o acórdão recorrido decidiu que o incidente de desconsideração da personalidade é incompatível 
+com o rito das execuções fiscais e manteve decisão do juízo da execução, pelo redirecionamento da execução; no 
+contexto, o recurso dos particulares é provido para que o TRF da 1ª Região, atento à prova dos autos e às regras de 
+responsabilização do Código Tributário Nacional, julgue novamente o agravo de instrumento interposto. 
+4. Agravo interno não provido. 
+ 
+Existe o tema 1.209 do STJ, que está pendente de julgamento, e nele o STJ vai decidir se o incidente de desconsideração 
+da personalidade jurídica é compatível com a execução fiscal.  
+ 
+O juiz no processo civil I 
+ 
+1. Do juiz  
+ 
+1.1. Deveres/poderes (139 CPC) (COOPERAÇÃO – art. 6º CPC)  
+
+ 
+ 
+ 
+26 
+www.g7juridico.com.br 
+ 
+O art. 139 do CPC trata dos deveres poderes do juiz na condução do processo. Se fala em deveres poderes e não apenas 
+em poderes do juiz, porque o art. 139 estabelece que são deveres do juiz, comportamentos que ele deve ter para conduzir 
+o processo. Os poderes são para o cumprimento dos deveres. Não há poder autônomo sem dever. Na verdade, o juiz só 
+tem poderes para executar os seus deveres. Por isso se fala em deveres poderes. 
+ 
+Art. 139. O juiz dirigirá o processo conforme as disposições deste Código, incumbindo-lhe: 
+ 
+I - assegurar às partes igualdade de tratamento; 
+II - velar pela duração razoável do processo; 
+III - prevenir ou reprimir qualquer ato contrário à dignidade da justiça e indeferir postulações meramente protelatórias; 
+IV - determinar todas as medidas indutivas, coercitivas, mandamentais ou sub-rogatórias necessárias para assegurar o 
+cumprimento de ordem judicial, inclusive nas ações que tenham por objeto prestação pecuniária; 
+V - promover, a qualquer tempo, a autocomposição, preferencialmente com auxílio de conciliadores e mediadores 
+judiciais; 
+VI - dilatar os prazos processuais e alterar a ordem de produção dos meios de prova, adequando-os às necessidades do 
+conflito de modo a conferir maior efetividade à tutela do direito; 
+VII - exercer o poder de polícia, requisitando, quando necessário, força policial, além da segurança interna dos fóruns e 
+tribunais; 
+VIII - determinar, a qualquer tempo, o comparecimento pessoal das partes, para inquiri-las sobre os fatos da causa, 
+hipótese em que não incidirá a pena de confesso; 
+IX - determinar o suprimento de pressupostos processuais e o saneamento de outros vícios processuais; 
+X - quando se deparar com diversas demandas individuais repetitivas, oficiar o Ministério Público, a Defensoria Pública e, 
+na medida do possível, outros legitimados a que se referem o art. 5º da Lei nº 7.347, de 24 de julho de 1985 , e o art. 82 
+da Lei nº 8.078, de 11 de setembro de 1990 , para, se for o caso, promover a propositura da ação coletiva respectiva. 
+Parágrafo único. A dilação de prazos prevista no inciso VI somente pode ser determinada antes de encerrado o prazo 
+regular. 
+ 
+Todo processo civil é hoje inspirado pelo modelo cooperativo do art. 6º do CPC: 
+ 
+Art. 6º Todos os sujeitos do processo devem cooperar entre si para que se obtenha, em tempo razoável, decisão de mérito 
+justa e efetiva. 
+ 
+Significa dizer que existem duas posições no sistema quanto a esses poderes deveres do juiz:  
+ 
+I Vivemos no Brasil um modelo de presidencialismo cooperativo. O juiz continua sendo o “dominus litis”, o presidente do 
+processo, mas essa presidência precisa ser exercida de modo cooperativa à luz do que determina o art. 6º. Nesse aspecto, 
+não houve uma grande mudança de paradigma entre o modelo do CPC de 1973 e o modelo de 2015. O juiz ainda é o 
+“dominus litis”. O juiz é simétrico, com igualdade ao conduzir, mas assimétrico ao decidir.  
+ 
+II Houve mudança de paradigma. A fase que nos encontramos é de cooperativismo. A atuação do juiz deve ser cooperativa, 
+não havendo uma supremacia do juiz, mesmo no momento decisório.  
+ 
+Mesmo quem adota essa última não nega que na hora de decidir alguém tem que mandar.   
+ 
+I) igualdade de tratamento (7º CPC)  
+ 
+Art. 7º É assegurada às partes paridade de tratamento em relação ao exercício de direitos e faculdades processuais, aos 
+meios de defesa, aos ônus, aos deveres e à aplicação de sanções processuais, competindo ao juiz zelar pelo efetivo 
+contraditório. 
+ 
+II) razoável duração do processo (art. 4º CPC) (art. 5º, LXXVIII, CF)  
+ 
+
+ 
+ 
+ 
+27 
+www.g7juridico.com.br 
+ 
+ Art. 4º As partes têm o direito de obter em prazo razoável a solução integral do mérito, incluída a atividade satisfativa. 
+ 
+LXXVIII - a todos, no âmbito judicial e administrativo, são assegurados a razoável duração do processo e os meios que 
+garantam a celeridade de sua tramitação.  
+ 
+III) preservação da probidade processual (5º, 77 a 81, 772, I, 774, CPC)  
+ 
+ Art. 5º Aquele que de qualquer forma participa do processo deve comportar-se de acordo com a boa-fé. 
+ 
+Art. 77. Além de outros previstos neste Código, são deveres das partes, de seus procuradores e de todos aqueles que de 
+qualquer forma participem do processo: 
+I - expor os fatos em juízo conforme a verdade; 
+II - não formular pretensão ou de apresentar defesa quando cientes de que são destituídas de fundamento; 
+III - não produzir provas e não praticar atos inúteis ou desnecessários à declaração ou à defesa do direito; 
+IV - cumprir com exatidão as decisões jurisdicionais, de natureza provisória ou final, e não criar embaraços à sua 
+efetivação; 
+V - declinar, no primeiro momento que lhes couber falar nos autos, o endereço residencial ou profissional onde receberão 
+intimações, atualizando essa informação sempre que ocorrer qualquer modificação temporária ou definitiva; 
+VI - não praticar inovação ilegal no estado de fato de bem ou direito litigioso. 
+VII - informar e manter atualizados seus dados cadastrais perante os órgãos do Poder Judiciário e, no caso do § 6º do art. 
+246 deste Código, da Administração Tributária, para recebimento de citações e intimações.    (Incluído pela Lei nº 14.195, 
+de 2021) 
+§ 1º Nas hipóteses dos incisos IV e VI, o juiz advertirá qualquer das pessoas mencionadas no caput de que sua conduta 
+poderá ser punida como ato atentatório à dignidade da justiça. 
+§ 2º A violação ao disposto nos incisos IV e VI constitui ato atentatório à dignidade da justiça, devendo o juiz, sem prejuízo 
+das sanções criminais, civis e processuais cabíveis, aplicar ao responsável multa de até vinte por cento do valor da causa, 
+de acordo com a gravidade da conduta. 
+§ 3 o Não sendo paga no prazo a ser fixado pelo juiz, a multa prevista no § 2º será inscrita como dívida ativa da União ou 
+do Estado após o trânsito em julgado da decisão que a fixou, e sua execução observará o procedimento da execução fiscal, 
+revertendo-se aos fundos previstos no art. 97 . 
+§ 4º A multa estabelecida no § 2º poderá ser fixada independentemente da incidência das previstas nos arts. 523, § 1º , 
+e 536, § 1º . 
+§ 5º Quando o valor da causa for irrisório ou inestimável, a multa prevista no § 2º poderá ser fixada em até 10 (dez) vezes 
+o valor do salário-mínimo. 
+§ 6º Aos advogados públicos ou privados e aos membros da Defensoria Pública e do Ministério Público não se aplica o 
+disposto nos §§ 2º a 5º, devendo eventual responsabilidade disciplinar ser apurada pelo respectivo órgão de classe ou 
+corregedoria, ao qual o juiz oficiará. 
+§ 7º Reconhecida violação ao disposto no inciso VI, o juiz determinará o restabelecimento do estado anterior, podendo, 
+ainda, proibir a parte de falar nos autos até a purgação do atentado, sem prejuízo da aplicação do § 2º. 
+§ 8º O representante judicial da parte não pode ser compelido a cumprir decisão em seu lugar. 
+  Art. 78. É vedado às partes, a seus procuradores, aos juízes, aos membros do Ministério Público e da Defensoria Pública 
+e a qualquer pessoa que participe do processo empregar expressões ofensivas nos escritos apresentados. 
+§ 1º Quando expressões ou condutas ofensivas forem manifestadas oral ou presencialmente, o juiz advertirá o ofensor 
+de que não as deve usar ou repetir, sob pena de lhe ser cassada a palavra. 
+§ 2º De ofício ou a requerimento do ofendido, o juiz determinará que as expressões ofensivas sejam riscadas e, a 
+requerimento do ofendido, determinará a expedição de certidão com inteiro teor das expressões ofensivas e a colocará 
+à disposição da parte interessada. 
+Art. 79. Responde por perdas e danos aquele que litigar de má-fé como autor, réu ou interveniente. 
+  Art. 80. Considera-se litigante de má-fé aquele que: 
+I - deduzir pretensão ou defesa contra texto expresso de lei ou fato incontroverso; 
+II - alterar a verdade dos fatos; 
+III - usar do processo para conseguir objetivo ilegal; 
+
+ 
+ 
+ 
+28 
+www.g7juridico.com.br 
+ 
+IV - opuser resistência injustificada ao andamento do processo; 
+V - proceder de modo temerário em qualquer incidente ou ato do processo; 
+VI - provocar incidente manifestamente infundado; 
+VII - interpuser recurso com intuito manifestamente protelatório. 
+  Art. 81. De ofício ou a requerimento, o juiz condenará o litigante de má-fé a pagar multa, que deverá ser superior a um 
+por cento e inferior a dez por cento do valor corrigido da causa, a indenizar a parte contrária pelos prejuízos que esta 
+sofreu e a arcar com os honorários advocatícios e com todas as despesas que efetuou. 
+§ 1º Quando forem 2 (dois) ou mais os litigantes de má-fé, o juiz condenará cada um na proporção de seu respectivo 
+interesse na causa ou solidariamente aqueles que se coligaram para lesar a parte contrária. 
+§ 2º Quando o valor da causa for irrisório ou inestimável, a multa poderá ser fixada em até 10 (dez) vezes o valor do 
+salário-mínimo. 
+§ 3º O valor da indenização será fixado pelo juiz ou, caso não seja possível mensurá-lo, liquidado por arbitramento ou 
+pelo procedimento comum, nos próprios autos. 
+ 
+Art. 772. O juiz pode, em qualquer momento do processo: 
+I - ordenar o comparecimento das partes; 
+ 
+Art. 774. Considera-se atentatória à dignidade da justiça a conduta comissiva ou omissiva do executado que: 
+I - frauda a execução; 
+II - se opõe maliciosamente à execução, empregando ardis e meios artificiosos; 
+III - dificulta ou embaraça a realização da penhora; 
+IV - resiste injustificadamente às ordens judiciais; 
+V - intimado, não indica ao juiz quais são e onde estão os bens sujeitos à penhora e os respectivos valores, nem exibe 
+prova de sua propriedade e, se for o caso, certidão negativa de ônus. 
+Parágrafo único. Nos casos previstos neste artigo, o juiz fixará multa em montante não superior a vinte por cento do valor 
+atualizado do débito em execução, a qual será revertida em proveito do exequente, exigível nos próprios autos do 
+processo, sem prejuízo de outras sanções de natureza processual ou material. 
+ 
+IV) dever de efetivação (MEDIDAS ATÍPICAS – STJ, RHC 97.876) (STF ADI 5941) (TEMA 1137)  
+ 
+Compreende o dever de efetivação, que consiste no dever que o juiz tem de que as decisões proferidas sejam cumpridas. 
+Não basta declarar o direito (mundo do dever ser). Quando se quer que o “dever ser” se torne o “ser”, aí se entra com o 
+processo de execução. E o juiz deve ter autoridade e adotar medidas executivas que tenham por objetivo satisfazer e 
+efetivar o direito.  
+ 
+Talvez o principal tópico quanto a esse tema sejam as medidas executivas atípicas.  
+ 
+É com base no art. 139, inciso IV, que o juiz manda prender passaporte, bloquear cartão de crédito, proibir devedor de ir 
+no clube, etc. Isso porque o CPC parte da ideia de que, além das medidas executivas típicas (aquelas que são positivadas, 
+previstas em lei, como a penhora, astreintes, etc), o juiz poderia adotar medidas executivas atípicas a bem do 
+cumprimento. Por exemplo, essas que acabamos de mencionar.  
+ 
+O STF, no julgamento da ADI 5941, estabeleceu que não há inconstitucionalidade na adoção de medidas executivas 
+atípicas. Entendeu-se que, no caso concreto, a medida pode ser inconstitucional (ex: suspender CNH de motorista de 
+aplicativo). Mas suspender a CNH não é inconstitucional. 
+ 
+Apreender passaporte pode ser inconstitucional para um piloto de avião, para um comissário de bordo. Mas é um 
+mecanismo eficiente de se obrigar o devedor cafajeste, que tem condições de viajar para fora do país, mas não paga sua 
+dívida, de ter uma forma de pressionar para efetuar o pagamento.  
+ 
+Para o STF não há inconstitucionalidade.  
+ 
+
+ 
+ 
+ 
+29 
+www.g7juridico.com.br 
+ 
+Existem condicionamentos já determinados pelo STJ no RHC 97.876. 
+ 
+Ainda há um tema pendente de julgamento no STJ, o tema 1137, em que o STJ vai discutir a possibilidade da adoção das 
+medidas atípicas.  
+ 
+STJ, RHC 97.876, Ementa 
+RECURSO ORDINÁRIO EM HABEAS CORPUS. EXECUÇÃO DE TÍTULO EXTRAJUDICIAL. MEDIDAS COERCITIVAS ATÍPICAS. 
+CPC/2015. INTERPRETAÇÃO CONSENTÂNEA COM O ORDENAMENTO CONSTITUCIONAL. SUBSIDIARIEDADE, 
+NECESSIDADE, ADEQUAÇÃO E PROPORCIONALIDADE. RETENÇÃO DE PASSAPORTE. COAÇÃO ILEGAL. CONCESSÃO DA 
+ORDEM. 
+SUSPENSÃO 
+DA 
+CNH. 
+NÃO 
+CONHECIMENTO. 1. O habeas corpus é instrumento de previsão constitucional vocacionado à tutela da liberdade de 
+locomoção, de utilização excepcional, orientado para o enfrentamento das hipóteses em que se vislumbra manifesta 
+ilegalidade 
+ou 
+abuso 
+nas 
+decisões 
+judiciais. 
+2. Nos termos da jurisprudência do STJ, o acautelamento de passaporte é medida que limita a liberdade de locomoção, 
+que pode, no caso concreto, significar constrangimento ilegal e arbitrário, sendo o habeas corpus via processual adequada 
+para 
+essa 
+análise. 
+3. O CPC de 2015, em homenagem ao princípio do resultado na execução, inovou o ordenamento jurídico com a previsão, 
+em seu art. 139, IV, de medidas executivas atípicas, tendentes à satisfação da obrigação exequenda, inclusive as de pagar 
+quantia 
+certa. 
+4. As modernas regras de processo, no entanto, ainda respaldadas pela busca da efetividade jurisdicional, em nenhuma 
+circunstância, poderão se distanciar dos ditames constitucionais, apenas sendo possível a implementação de comandos 
+não 
+discricionários ou 
+que 
+restrinjam 
+direitos 
+individuais 
+de 
+forma 
+razoável. 
+5. Assim, no caso concreto, após esgotados todos os meios típicos de satisfação da dívida, para assegurar o cumprimento 
+de ordem judicial, deve o magistrado eleger medida que seja necessária, lógica e proporcional. Não sendo adequada e 
+necessária, ainda que sob o escudo da busca pela efetivação das decisões judiciais, será contrária à ordem jurídica. 
+6. Nesse sentido, para que o julgador se utilize de meios executivos atípicos, a decisão deve ser fundamentada e sujeita 
+ao contraditório, demonstrando-se a excepcionalidade da medida adotada em razão da ineficácia dos meios executivos 
+típicos, 
+sob 
+pena 
+de 
+configurar-se 
+como 
+sanção 
+processual. 
+7. A adoção de medidas de incursão na esfera de direitos do executado, notadamente direitos fundamentais, carecerá de 
+legitimidade e configurar-se-á coação reprovável, sempre que vazia de respaldo constitucional ou previsão legal e à 
+medida 
+em 
+que 
+não 
+se 
+justificar 
+em 
+defesa 
+de 
+outro 
+direito 
+fundamental. 
+8. A liberdade de locomoção é a primeira de todas as liberdades, sendo condição de quase todas as demais. Consiste em 
+poder o indivíduo deslocar-se de um lugar para outro, ou permanecer cá ou lá, segundo lhe convenha ou bem lhe pareça, 
+compreendendo 
+todas 
+as 
+possíveis 
+manifestações 
+da 
+liberdade 
+de 
+ir 
+e 
+vir. 
+9. Revela-se ilegal e arbitrária a medida coercitiva de suspensão do passaporte proferida no bojo de execução por título 
+extrajudicial (duplicata de prestação de serviço), por restringir direito fundamental de ir e vir de forma desproporcional e 
+não razoável. Não tendo sido demonstrado o esgotamento dos meios tradicionais de satisfação, a medida não se 
+comprova 
+necessária. 
+10. O reconhecimento da ilegalidade da medida consistente na apreensão do passaporte do paciente, na hipótese em 
+apreço, não tem qualquer pretensão em afirmar a impossibilidade dessa providência coercitiva em outros casos e de 
+maneira genérica. A medida poderá eventualmente ser utilizada, desde que obedecido o contraditório e fundamentada 
+e 
+adequada 
+a 
+decisão, 
+verificada 
+também 
+a 
+proporcionalidade 
+da 
+providência. 
+11. A jurisprudência desta Corte Superior é no sentido de que a suspensão da Carteira Nacional de Habilitação não 
+configura ameaça ao direito de ir e vir do titular, sendo, assim, inadequada a utilização do habeas corpus, impedindo seu 
+conhecimento. É fato que a retenção desse documento tem potencial para causar embaraços consideráveis a qualquer 
+pessoa e, a alguns determinados grupos, ainda de forma mais drástica, caso de profissionais, que tem na condução de 
+veículos, a fonte de sustento. É fato também que, se detectada esta condição particular, no entanto, a possibilidade de 
+impugnação da decisão é certa, todavia por via diversa do habeas corpus, porque sua razão não será a coação ilegal ou 
+arbitrária 
+ao 
+direito 
+de 
+locomoção, 
+mas 
+inadequação 
+de 
+outra 
+natureza. 
+12. Recurso ordinário parcialmente conhecido. 
+ 
+ADI 5941 
+
+ 
+ 
+ 
+30 
+www.g7juridico.com.br 
+ 
+Ementa 
+EMENTA: AÇÃO DIRETA DE INCONSTITUCIONALIDADE. OS ARTIGOS 139, IV; 380, PARÁGRAFO ÚNICO; 400, PARÁGRAFO 
+ÚNICO; 403, PARÁGRAFO ÚNICO; 536, CAPUT E §1º E 773, TODOS DO CÓDIGO DE PROCESSO CIVIL. MEDIDAS 
+COERCITIVAS, INDUTIVAS OU SUB-ROGATÓRIAS. ATIPICIDADE DOS MEIOS EXECUTIVOS. PEDIDO DE DECLARAÇÃO DE 
+INCONSTITUCIONALIDADE, SEM REDUÇÃO DE TEXTO, PARA AFASTAR, EM QUALQUER HIPÓTESE, A POSSIBILIDADE DE 
+IMPOSIÇÃO JUDICIAL DE MEDIDAS COERCITIVAS, INDUTIVAS OU SUB-ROGATÓRIAS CONSISTENTES EM SUSPENSÃO DO 
+DIREITO DE DIRIGIR, APREENSÃO DE PASSAPORTE E PROIBIÇÃO DE PARTICIPAÇÃO EM CONCURSOS PÚBLICOS OU EM 
+LICITAÇÕES. AUSÊNCIA DE VIOLAÇÃO À PROPORCIONALIDADE. MEDIDAS QUE VISAM A TUTELAR AS GARANTIAS DE 
+ACESSO À JUSTIÇA E DE EFETIVIDADE E RAZOÁVEL DURAÇÃO DO PROCESSO. INEXISTÊNCIA DE VIOLAÇÃO ABSTRATA E 
+APRIORÍSTICA DA DIGNIDADE DO DEVEDOR. AÇÃO CONHECIDA E JULGADA IMPROCEDENTE. 1. O acesso à justiça reclama 
+tutela judicial tempestiva, específica e efetiva sob o ângulo da sua realização prática. 2. A morosidade e inefetividade das 
+decisões judiciais são lesivas à toda a sociedade, porquanto, para além dos efeitos diretos sobre as partes do processo, 
+são repartidos pela coletividade os custos decorrentes da manutenção da estrutura institucional do Poder Judiciário, da 
+movimentação da sua máquina e da prestação de assistência jurídica integral e gratuita aos que comprovarem 
+insuficiência de recursos. 3. A efetividade e celeridade das decisões judiciais constitui uma das linhas mestras do processo 
+civil contemporâneo, como se infere da inclusão, no texto constitucional, da garantia expressa da razoável duração do 
+processo (artigo 5º, LXXVIII, após a Emenda Constitucional nº 45/2004) e da positivação, pelo Novo Código de Processo 
+Civil, do direito das partes “de obter em prazo razoável a solução integral do mérito, incluída a atividade satisfativa” 
+(grifei). 4. A execução ou satisfação daquilo que devido representa verdadeiro gargalo na prestação jurisdicional brasileira, 
+mercê de os estímulos gerados pela legislação não terem logrado suplantar o cenário prevalente, marcado pela 
+desconformidade geral e pela busca por medidas protelatórias e subterfúgios que permitem ao devedor se evadir de suas 
+obrigações. 5. Os poderes do juiz no processo, por conseguinte, incluem “determinar todas as medidas indutivas, 
+coercitivas, mandamentais ou sub-rogatórias necessárias para assegurar o cumprimento de ordem judicial, inclusive nas 
+ações que tenham por objeto prestação pecuniária” (artigo 139, IV), obedecidos o devido processo legal, a 
+proporcionalidade, a eficiência, e, notadamente, a sistemática positivada no próprio NCPC, cuja leitura deve ser 
+contextualizada e razoável à luz do texto legal. 6. A amplitude semântica das cláusulas gerais permite ao 
+intérprete/aplicador maior liberdade na concretização da fattispecie – o que, evidentemente, não o isenta do dever de 
+motivação e de observar os direitos fundamentais e as demais normas do ordenamento jurídico e, em especial, o princípio 
+da proporcionalidade. 7. A significação de um mandamento normativo é alcançada quando se agrega, à filtragem 
+constitucional, a interpretação sistemática da legislação infraconstitucional – do contrário, de nada aproveitaria a edição 
+de códigos, microssistemas, leis interpretativas, meta-normas e cláusulas gerais. Essa assertiva assume ainda maior 
+relevância diante do Direito codificado: o intérprete não pode permanecer indiferente ao esforço sistematizador inerente 
+à elaboração de um código, mercê de se exigir do Legislador a repetição, ad nauseam, de preceitos normativos já 
+explanados em títulos, capítulos e seções anteriores. 8. A correção da proporcionalidade das medidas executivas impostas 
+pelo Poder Judiciário reside no sistema recursal consagrado pelo NCPC. 9. A flexibilização da tipicidade dos meios 
+executivos visa a dar concreção à dimensão dialética do processo, porquanto o dever de buscar efetividade e razoável 
+duração do processo é imputável não apenas ao Estado-juiz, mas, igualmente, às partes. 10. O Poder Judiciário deve gozar 
+de instrumentos de enforcement e accountability do comportamento esperado das partes, evitando que situações 
+antijurídicas sejam perpetuadas a despeito da existência de ordens judiciais e em razão da violação dos deveres de 
+cooperação e boa-fé das partes – o que não se confunde com a punição a devedores que não detêm meios de adimplir 
+suas obrigações. 11. A variabilidade e dinamicidade dos cenários com os quais as Cortes podem se deparar (e.g. tutelas 
+ao meio ambiente, à probidade administrativa, à dignidade do credor que demanda prestação essencial à sua 
+subsistência, ao erário e patrimônio públicos), torna impossível dizer, a priori, qual o valor jurídico a ter precedência, de 
+modo que se impõe estabelecer o emprego do raciocínio ponderativo para verificar, no caso concreto, o escopo e a 
+proporcionalidade da medida executiva, vis-à-vis a liberdade e autonomia da parte devedora. 12. In casu, o argumento 
+da eventual possibilidade teórica de restrição irrazoável da liberdade do cidadão, por meio da aplicação das medidas de 
+apreensão de carteira nacional de habilitação e/ou suspensão do direito de dirigir, apreensão de passaporte, proibição 
+de participação em concurso público e proibição de participação em licitação pública, é imprestável a sustentar, só por si, 
+a inconstitucionalidade desses meios executivos, máxime porque a sua adequação, necessidade e proporcionalidade em 
+sentido estrito apenas ficará clara à luz das peculiaridades e provas existentes nos autos. 13. A excessiva demora e 
+ineficiência do cumprimento das decisões judiciais, sob a perspectiva da análise econômica do direito, é um dos fatores 
+integrantes do processo decisório de escolha racional realizado pelo agente quando deparado com os incentivos atinentes 
+
+ 
+ 
+ 
+31 
+www.g7juridico.com.br 
+ 
+à propositura de uma ação, à interposição de um recurso, à celebração de um acordo e à resistência a uma execução. 
+Num cenário de inefetividade generalizada das decisões judiciais, é possível que o devedor não tenha incentivos para 
+colaborar na relação processual, mas, ao contrário, seja motivado a adotar medidas protelatórias, contexto em que, longe 
+de apresentar estímulos para a atuação proba, célere e cooperativa das partes no processo, a legislação (e sua respectiva 
+aplicação pelos julgadores) estará promovendo incentivos perversos, com maiores payoffs apontando para o 
+descumprimento das determinações exaradas pelo Poder Judiciário. 14. A efetividade no cumprimento das ordens 
+judiciais, destarte, não serve apenas para beneficiar o credor que logra obter seu pagamento ao fim do processo, mas 
+incentiva, adicionalmente, uma postura cooperativa dos litigantes durante todas as fases processuais, contribuindo, 
+inclusive, para a redução da quantidade e duração dos litígios. 15. In casu, não se pode concluir pela inconstitucionalidade 
+de toda e qualquer hipótese de aplicação dos meios atípicos indicados na inicial, mercê de este entendimento, levado ao 
+extremo, rechaçar quaisquer espaços de discricionariedade judicial e inviabilizar, inclusive, o exercício da jurisdição, 
+enquanto atividade eminentemente criativa que é. Inviável, pois, pretender, apriorística e abstratamente, retirar 
+determinadas medidas do leque de ferramentas disponíveis ao magistrado para fazer valer o provimento jurisdicional. 
+16. Ação direta de inconstitucionalidade conhecida e, no mérito, julgada improcedente. 
+ 
+ 
+V) incentivar a autocomposição (art. 3º, 334 e 695 CPC)  
+ 
+Art. 3º Não se excluirá da apreciação jurisdicional ameaça ou lesão a direito. 
+§ 1º É permitida a arbitragem, na forma da lei. 
+§ 2º O Estado promoverá, sempre que possível, a solução consensual dos conflitos. 
+§ 3º A conciliação, a mediação e outros métodos de solução consensual de conflitos deverão ser estimulados por juízes, 
+advogados, defensores públicos e membros do Ministério Público, inclusive no curso do processo judicial. 
+ 
+Art. 334. Se a petição inicial preencher os requisitos essenciais e não for o caso de improcedência liminar do pedido, o juiz 
+designará audiência de conciliação ou de mediação com antecedência mínima de 30 (trinta) dias, devendo ser citado o 
+réu com pelo menos 20 (vinte) dias de antecedência. 
+§ 1º O conciliador ou mediador, onde houver, atuará necessariamente na audiência de conciliação ou de mediação, 
+observando o disposto neste Código, bem como as disposições da lei de organização judiciária. 
+§ 2º Poderá haver mais de uma sessão destinada à conciliação e à mediação, não podendo exceder a 2 (dois) meses da 
+data de realização da primeira sessão, desde que necessárias à composição das partes. 
+§ 3º A intimação do autor para a audiência será feita na pessoa de seu advogado. 
+§ 4º A audiência não será realizada: 
+I - se ambas as partes manifestarem, expressamente, desinteresse na composição consensual; 
+II - quando não se admitir a autocomposição. 
+§ 5º O autor deverá indicar, na petição inicial, seu desinteresse na autocomposição, e o réu deverá fazê-lo, por petição, 
+apresentada com 10 (dez) dias de antecedência, contados da data da audiência. 
+§ 6º Havendo litisconsórcio, o desinteresse na realização da audiência deve ser manifestado por todos os litisconsortes. 
+§ 7º A audiência de conciliação ou de mediação pode realizar-se por meio eletrônico, nos termos da lei. 
+§ 8º O não comparecimento injustificado do autor ou do réu à audiência de conciliação é considerado ato atentatório à 
+dignidade da justiça e será sancionado com multa de até dois por cento da vantagem econômica pretendida ou do valor 
+da causa, revertida em favor da União ou do Estado. 
+§ 9º As partes devem estar acompanhadas por seus advogados ou defensores públicos. 
+§ 10. A parte poderá constituir representante, por meio de procuração específica, com poderes para negociar e transigir. 
+§ 11. A autocomposição obtida será reduzida a termo e homologada por sentença. 
+§ 12. A pauta das audiências de conciliação ou de mediação será organizada de modo a respeitar o intervalo mínimo de 
+20 (vinte) minutos entre o início de uma e o início da seguinte. 
+ 
+Art. 695. Recebida a petição inicial e, se for o caso, tomadas as providências referentes à tutela provisória, o juiz ordenará 
+a citação do réu para comparecer à audiência de mediação e conciliação, observado o disposto no art. 694. 
+§ 1º O mandado de citação conterá apenas os dados necessários à audiência e deverá estar desacompanhado de cópia 
+da petição inicial, assegurado ao réu o direito de examinar seu conteúdo a qualquer tempo. 
+
+ 
+ 
+ 
+32 
+www.g7juridico.com.br 
+ 
+§ 2º A citação ocorrerá com antecedência mínima de 15 (quinze) dias da data designada para a audiência. 
+§ 3º A citação será feita na pessoa do réu. 
+§ 4º Na audiência, as partes deverão estar acompanhadas de seus advogados ou de defensores públicos. 
+ 
+ 
+VI) flexibilização procedimental legal genérica MITIGADA (437 CPC)  
+ 
+Art. 437. O réu manifestar-se-á na contestação sobre os documentos anexados à inicial, e o autor manifestar-se-á na 
+réplica sobre os documentos anexados à contestação. 
+§ 1º Sempre que uma das partes requerer a juntada de documento aos autos, o juiz ouvirá, a seu respeito, a outra parte, 
+que disporá do prazo de 15 (quinze) dias para adotar qualquer das posturas indicadas no art. 436 . 
+§ 2º Poderá o juiz, a requerimento da parte, dilatar o prazo para manifestação sobre a prova documental produzida, 
+levando em consideração a quantidade e a complexidade da documentação. 
+ 
+VII) poder de polícia (78 e 360 CPC)  
+ 
+ 
+Art. 78. É vedado às partes, a seus procuradores, aos juízes, aos membros do Ministério Público e da Defensoria Pública 
+e a qualquer pessoa que participe do processo empregar expressões ofensivas nos escritos apresentados. 
+§ 1º Quando expressões ou condutas ofensivas forem manifestadas oral ou presencialmente, o juiz advertirá o ofensor 
+de que não as deve usar ou repetir, sob pena de lhe ser cassada a palavra. 
+§ 2º De ofício ou a requerimento do ofendido, o juiz determinará que as expressões ofensivas sejam riscadas e, a 
+requerimento do ofendido, determinará a expedição de certidão com inteiro teor das expressões ofensivas e a colocará 
+à disposição da parte interessada. 
+ 
+Art. 360. O juiz exerce o poder de polícia, incumbindo-lhe: 
+I - manter a ordem e o decoro na audiência; 
+II - ordenar que se retirem da sala de audiência os que se comportarem inconvenientemente; 
+III - requisitar, quando necessário, força policial; 
+IV - tratar com urbanidade as partes, os advogados, os membros do Ministério Público e da Defensoria Pública e qualquer 
+pessoa que participe do processo; 
+V - registrar em ata, com exatidão, todos os requerimentos apresentados em audiência. 
+ 
+VIII) interrogatório judicial (diferente de depoimento pessoal – art. 385 CPC)  
+ 
+Art. 385. Cabe à parte requerer o depoimento pessoal da outra parte, a fim de que esta seja interrogada na audiência de 
+instrução e julgamento, sem prejuízo do poder do juiz de ordená-lo de ofício. 
+§ 1º Se a parte, pessoalmente intimada para prestar depoimento pessoal e advertida da pena de confesso, não 
+comparecer ou, comparecendo, se recusar a depor, o juiz aplicar-lhe-á a pena. 
+§ 2º É vedado a quem ainda não depôs assistir ao interrogatório da outra parte. 
+§ 3º O depoimento pessoal da parte que residir em comarca, seção ou subseção judiciária diversa daquela onde tramita 
+o processo poderá ser colhido por meio de videoconferência ou outro recurso tecnológico de transmissão de sons e 
+imagens em tempo real, o que poderá ocorrer, inclusive, durante a realização da audiência de instrução e julgamento. 
+ 
+IX) interesse jurisdicional no conhecimento do mérito (338/339 e 932 CPC)  
+ 
+IX - determinar o suprimento de pressupostos processuais e o saneamento de outros vícios processuais; 
+ 
+De acordo com o artigo 139, inciso IX, o juiz deve tomar todas as medidas para tentar dar uma resposta pelo mérito às 
+postulações. O juiz tem o dever geral de sanabilidade dos vícios processuais.  
+ 
+O juiz é um eterno combatente contra a extinção do processo sem análise do mérito.  
+
+ 
+ 
+ 
+33 
+www.g7juridico.com.br 
+ 
+ 
+Por isso, os artigos 338 e 339 dizem claramente que diante do fato de constatar que o réu é parte ilegítima e apontou 
+qual é a parte legítima, o juiz deve permitir a operação de sucessão processual, saindo o réu errado e entrando o certo. A 
+ideia é julgar o mérito.  
+ 
+É o princípio jurisdicional no conhecimento do mérito ou da sanabilidade.  
+ 
+Art. 338. Alegando o réu, na contestação, ser parte ilegítima ou não ser o responsável pelo prejuízo invocado, o juiz 
+facultará ao autor, em 15 (quinze) dias, a alteração da petição inicial para substituição do réu. 
+Parágrafo único. Realizada a substituição, o autor reembolsará as despesas e pagará os honorários ao procurador do réu 
+excluído, que serão fixados entre três e cinco por cento do valor da causa ou, sendo este irrisório, nos termos do art. 85, 
+§ 8º . 
+ 
+ Art. 339. Quando alegar sua ilegitimidade, incumbe ao réu indicar o sujeito passivo da relação jurídica discutida sempre 
+que tiver conhecimento, sob pena de arcar com as despesas processuais e de indenizar o autor pelos prejuízos decorrentes 
+da falta de indicação. 
+§ 1º O autor, ao aceitar a indicação, procederá, no prazo de 15 (quinze) dias, à alteração da petição inicial para a 
+substituição do réu, observando-se, ainda, o parágrafo único do art. 338 . 
+§ 2º No prazo de 15 (quinze) dias, o autor pode optar por alterar a petição inicial para incluir, como litisconsorte passivo, 
+o sujeito indicado pelo réu. 
+ 
+Art. 932. Incumbe ao relator: 
+I - dirigir e ordenar o processo no tribunal, inclusive em relação à produção de prova, bem como, quando for o caso, 
+homologar autocomposição das partes; 
+II - apreciar o pedido de tutela provisória nos recursos e nos processos de competência originária do tribunal; 
+III - não conhecer de recurso inadmissível, prejudicado ou que não tenha impugnado especificamente os fundamentos da 
+decisão recorrida; 
+IV - negar provimento a recurso que for contrário a: 
+a) súmula do Supremo Tribunal Federal, do Superior Tribunal de Justiça ou do próprio tribunal; 
+b) acórdão proferido pelo Supremo Tribunal Federal ou pelo Superior Tribunal de Justiça em julgamento de recursos 
+repetitivos; 
+c) entendimento firmado em incidente de resolução de demandas repetitivas ou de assunção de competência; 
+V - depois de facultada a apresentação de contrarrazões, dar provimento ao recurso se a decisão recorrida for contrária 
+a: 
+a) súmula do Supremo Tribunal Federal, do Superior Tribunal de Justiça ou do próprio tribunal; 
+b) acórdão proferido pelo Supremo Tribunal Federal ou pelo Superior Tribunal de Justiça em julgamento de recursos 
+repetitivos; 
+c) entendimento firmado em incidente de resolução de demandas repetitivas ou de assunção de competência; 
+VI - decidir o incidente de desconsideração da personalidade jurídica, quando este for instaurado originariamente perante 
+o tribunal; 
+VII - determinar a intimação do Ministério Público, quando for o caso; 
+VIII - exercer outras atribuições estabelecidas no regimento interno do tribunal. 
+Parágrafo único. Antes de considerar inadmissível o recurso, o relator concederá o prazo de 5 (cinco) dias ao recorrente 
+para que seja sanado vício ou complementada a documentação exigível. 
+ 
+X) Representação para coletivização de demandas (art. 7º da LACP) 
+ 
+Art. 7º Se, no exercício de suas funções, os juízes e tribunais tiverem conhecimento de fatos que possam ensejar a 
+propositura da ação civil, remeterão peças ao Ministério Público para as providências cabíveis. 
+ 
+Medidas atípicas – veremos mais sobre o assunto no estudo da execução. 
+ 

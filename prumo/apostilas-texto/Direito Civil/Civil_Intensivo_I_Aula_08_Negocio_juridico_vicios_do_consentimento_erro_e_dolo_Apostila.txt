@@ -1,0 +1,602 @@
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+DIREITO CIVIL 
+MÔNICA QUEIROZ 
+AULA 8 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Tema: Negócios Jurídicos (continuação) 
+ 
+Sumário 
+ 
+• 
+Vícios do Consentimento x Vícios sociais 
+• 
+Erro   
+• 
+Dolo 
+• 
+Coação 
+• 
+Lesão 
+• 
+Estado de perigo 
+• 
+Vícios sociais 
+• 
+Fraude contra credores 
+ 
+ 
+Bloco 1 
+Relembrando 
+O negócio jurídico pode ser defeituoso de duas formas: por padecer de vício de consentimento ou de vício 
+social. 
+ 
+
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+1) Vícios do Consentimento:  
+São eles: erro, dolo, coação, lesão e estado de perigo. 
+ 
+ 
+Efeito: o negócio que possua defeito será anulável, conforme art. 171, II, do CC, sendo cabível uma ação 
+anulatória, no prazo de 04 anos, nos termos do art. 178, II, do CC.   
+ 
+2) Vícios Sociais 
+São eles: fraude contra credores e simulação. 
+ 
+Efeitos:  
+a) Fraude contra credores: o negócio que possua este defeito será anulável, conforme art. 171, II, do CC, sendo 
+cabível ação pauliana ou revocatória, no prazo de 04 anos, nos termos do art. 178, II, do CC. 
+b) Simulação: a simulação é um vício mais gravoso que os demais, motivo pelo qual o negócio será nulo, 
+conforme art. 167, do CC, sendo cabível a ação declaratória de nulidade, sem previsão de prazo para 
+interposição, nos termos do artigo art. 169, do CC. 
+ 
+Continuação 
+VÍCIOS DO CONSENTIMENTO: 
+1. ERRO (ART. 138/144, CC):  
+Conceito: Erro é a elaboração psíquica decorrente de uma falsa percepção.  
+Erro é o equívoco espontâneo.  
+Exemplo: “A” entra em um shopping e vê na vitrine de uma relojoaria um relógio dourado com preço de R$ 
+100.000,00. “A” entra na loja e o compra. Ao chegar em casa, percebe que o relógio não era de ouro. Nenhum 
+vendedor o enganou, ninguém o ludibriou para que viesse a comprar o relógio. “A” se equivocou 
+espontaneamente. Nesse caso, “A” deve manejar uma ação anulatória, no prazo de 4 anos, alegando o erro 
+como vício de consentimento.  
+ATENÇÃO: O erro que anula o negócio jurídico é o erro substancial ou também chamado de essencial.  
+
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+ERRO SUBSTANCIAL:  
+ 
+ Erro in negotti: trata-se do erro relativo à natureza do negócio. Exemplo: a intenção do agente era 
+realizar um contrato de compra e venda, que, por falta do preço, acabou por transmudar-se em um 
+contrato de doação.  
+ Erro in corpore: trata-se do erro relativo ao objeto principal da declaração. Exemplo: havia  intenção 
+de adquirir um relógio de ouro, porém, adquire-se um relógio inteiramente de latão amarelo. 
+ Erro in substantia: trata-se do erro relativo a alguma das qualidades essenciais do objeto. Exemplo: 
+a pessoa adquire um quadro com determinada gravura somente porque julgava ser de um renomado 
+pintor. Depois vem a descobrir que era de uma pessoa desconhecida. 
+ Erro in persona: trata-se do erro relativo à identidade ou à qualidade essencial da pessoa. Exemplo: 
+erro quanto à pessoa do cônjuge no casamento; contrata-se Roberto Carlos para cantar em uma festa, 
+e depois se descobre que havia negociado com um homônimo. 
+ Erro de direito: trata-se do erro decorrente de equívoco quanto ao direito. Exemplo: a pessoa fez um 
+contrato de importação e, posteriormente, descobre que o ordenamento jurídico não permite aquilo. 
+Obs.: Existem autores que informam que informam que o inciso III do art. 139 do CC é um absurdo. 
+Ressalta-se que, a LINDB, em seu art. 3º, traz o princípio da obrigatoriedade das leis, que determina 
+que uma pessoa não pode alegar o desconhecimento da lei como justificativa para não a cumprir. 
+Nesse sentido, o doutrinador Roberto Senise Lisboa afirma que o art. 139, III, CC, colide com o art. 3º 
+da LINDB. Este entendimento não prevalece no ordenamento jurídico brasileiro. 
+Assim, diante dessa aparente colisão entre os dois dispositivos, é possível harmonizar esses 
+dispositivos, entendendo que o princípio da obrigatoriedade se aplica a todo o ordenamento jurídico; 
+ao passo que, o art. 139, II, CC, seria uma regra específica que se aplica, especificamente, aos negócios 
+jurídicos.  
+
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+ 
+ERRO ACIDENTAL: NÃO anula o negócio jurídico, sendo considerado válido.  
+ 
+ Erro acidental é aquele que diz respeito a elementos ou características secundárias do negócio 
+jurídico. 
+ 
+O Código Civil traz, exemplificativamente, duas hipóteses que não conduzem à anulação do negócio jurídico 
+por serem erros acidentais.  
+ 
+A primeira é a situação do erro de indicação de pessoa ou de coisa a que se referir a declaração de vontade, 
+se, pelo contexto, se puder identificar a coisa ou pessoa cogitada (art. 142).  
+Exemplo: Mônica é amiga de infância de Maria. A amiga Maria tem um filho único chamado João. Mônica faz 
+um testamento e deixa uma casa ao João. Ocorre que Mônica se engana, pois, na verdade, o nome do menino 
+era José. Há um erro de indicação.  
+Pergunta-se: É possível identificar quem era o filho? Sim! Portanto, quando for possível a indicação correta, 
+trata-se de mero erro acidental, passível de ser corrigido, por isso não será anulável. O negócio será válido.  
+CC, art. 142. O erro de indicação da pessoa ou da coisa, a que se referir a declaração de vontade, não viciará 
+o negócio quando, por seu contexto e pelas circunstâncias, se puder identificar a coisa ou pessoa cogitada. 
+A outra situação, que não induz à anulação do negócio jurídico, mas apenas à retificação da declaração de 
+vontade, é o erro de cálculo (art. 143, CC).  
+Exemplo: Em um contrato de compra e venda, o vendedor erra no calculo da mercadoria. Nesse caso, não é 
+anulável o negócio jurídico, basta retificar o cálculo.  
+ 
+CC, art. 143. O erro de cálculo apenas autoriza a retificação da declaração de vontade. 
+ 
+ 
+Princípio da conservação do negócio jurídico:  
+O art. 144 do CC consagra o princípio da conservação do negócio jurídico ao estabelecer que o negócio será 
+válido se a pessoa a quem a vontade se dirige se oferecer para executá-la na conformidade da vontade real 
+do manifestante.  
+
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+É o caso da pessoa que somente adquire aquele relógio por entender que era de ouro, porém, ela leva para 
+casa um relógio de latão amarelo. Se, posteriormente, aquele que vendeu se manifestar no sentido da entrega 
+de um verdadeiro relógio de ouro para o prejudicado, o negócio será mantido, pois houve a conformação da 
+vontade manifestada com a vontade real do declarante. 
+ 
+CC, art. 144. O erro não prejudica a validade do negócio jurídico quando a pessoa, a quem a manifestação de 
+vontade se dirige, se oferecer para executá-la na conformidade da vontade real do manifestante. 
+O princípio da conservação decorre de um princípio maior, que é o princípio da função social do contrato. 
+Desse modo, os NG devem se manter para atingir a função social pelo qual foi programado.  
+ 
+Bloco 2 
+  
+2. DOLO 
+ 
+“Dolo” é o processo malicioso de convencimento, em que uma das partes se utiliza de manobras e ardis para 
+obter da outra parte uma manifestação de vontade.  
+ O dolo se traduz na obtenção da vontade equivocada de alguém por meio do emprego de manobras 
+maliciosas ou ardis.  
+ 
+Exemplo: alguém adquire um relógio, paga elevada quantia, somente porque o vendedor afirma se tratar de 
+um relógio de ouro, sendo que não era. 
+ 
+ No equívoco, o erro é induzido. 
+ 
+Dolo principal e dolo acidental 
+O dolo poderá ser principal ou acidental.  
+ 
+Dolo principal é o dolo que se traduz na causa pela qual se celebrou o negócio jurídico (art. 145, CC). Isto é, o 
+negócio somente foi realizado porque alguém, por meio de um processo malicioso, obteve a vontade 
+equivocada de outrem. Sem o processo malicioso empregado, o negócio não se teria realizado.  
+CC, Art. 145. São os negócios jurídicos anuláveis por dolo, quando este for a sua causa. 
+
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+ 
+Há, ainda, o dolo acidental. Este não é a causa da celebração do negócio. Nessa hipótese, também houve o 
+emprego de manobras, ardis, porém, ainda que não tivesse havido o dolo, o negócio seria celebrado, embora 
+por outro modo.  
+Exemplo: Imagine que uma pessoa, já decidida a comprar determinado automóvel que lhe agradara desde o 
+início, indaga o vendedor sobre qual seria o ano daquele veículo. O vendedor informa que o veículo é ano 
+2021, sendo que, na verdade, tratava-se de veículo com ano de fabricação 2020, modelo 2021. Nesse caso, o 
+vendedor também se utilizou de um ardil, porém, ainda que não tivesse utilizado, o negócio seria realizado. 
+Em se tratando de dolo acidental (art. 146, CC), não caberá anulação do negócio, procedendo tão somente 
+ao direito a perdas e danos. 
+CC, art. 146. O dolo acidental só obriga à satisfação das perdas e danos, e é acidental quando, a seu 
+despeito, o negócio seria realizado, embora por outro modo. 
+ 
+Dolo ativo (dolo positivo) e dolo passivo (dolo negativo) 
+ 
+O dolo ativo decorre de uma atuação positiva por parte de quem age dolosamente. Isto é, o agente fez algo 
+ou disse algo, por exemplo, ao afirmar que o objeto possuía determinada característica que não correspondia 
+à realidade. 
+ 
+Já o dolo passivo decorre de uma atuação negativa do agente, de uma omissão que, se não tivesse ocorrido, 
+o negócio não se teria realizado. 
+ 
+ O dolo passivo também é conhecido por omissão dolosa ou reticência e está previsto no art. 147 do 
+CC. 
+ 
+Exemplo: na hipótese em que alguém, ao realizar um contrato de seguro de vida, omite uma doença 
+preexistente gravíssima. 
+ 
+Art. 147, CC - Nos negócios jurídicos bilaterais, o silêncio intencional de uma das partes a respeito de fato ou 
+qualidade que a outra parte haja ignorado, constitui omissão dolosa, provando-se que sem ela o negócio não 
+se teria celebrado.  
+
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+ 
+Não apenas o dolo ativo induz à anulação do negócio jurídico, mas de igual modo o dolo passivo, se este for 
+principal; se o dolo passivo for acidental, caberá tão somente o direito a perdas e danos. 
+ 
+OBSERVAÇÃO:  
+Súmula 609-STJ: A recusa de cobertura securitária, sob a alegação de doença preexistente, é ilícita se não 
+houve a exigência de exames médicos prévios à contratação ou a demonstração de má-fé do segurado. 
+ 
+Dolus bonus e dolus malus 
+ 
+O dolo bonus – “dolo bom” – é aquele tido, em princípio, como aceitável em nossas relações sociais, haja vista 
+traduzir-se apenas em uma exaltação ou exagero nas qualidades da coisa a ser negociada (por exemplo: 
+quando o vendedor se refere ao veículo que está vendendo como o “melhor da cidade”).  
+ 
+Já o dolus malus – “dolo mau” – é indutor de anulação do negócio jurídico (substancial) ou pode gerar a 
+indenização da parte lesada (acidental), pois se manifesta na utilização de artifícios maliciosos para obter a 
+vontade equivocada de outrem.  
+ 
+Dolo Recíproco/Bilateral/ Enantiomórfico 
+A reciprocidade dolosa verifica-se quando é possível vislumbrar a atuação dolosa de ambas as partes no 
+negócio, o que resultará no dolo recíproco ou dolo enantiomórfico. 
+ 
+Se, em um negócio, ambas as partes utilizaram de malícia indevida, nenhuma delas poderá requerer a 
+anulação, nem pleitear indenização por perdas e danos (art. 150, CC).  
+ 
+CC, Art. 150. Se ambas as partes procederem com dolo, nenhuma pode alegá-lo para anular o negócio, ou 
+reclamar indenização. 
+Dolo de terceiro 
+No dolo de terceiro,  o processo malicioso decorre da atuação de um terceiro.  
+ 
+
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+Exemplo: Imagine que uma pessoa, pretendendo vender uma casa própria, contrata os serviços de um corretor 
+de imóveis para que este promova a divulgação do bem. Imaginemos que, após um tempo, o corretor de 
+imóveis tenha captado um comprador para o imóvel, e este, em verdade, apenas havia se interessado pelo 
+bem em razão do emprego de artifícios maliciosos utilizados pelo corretor. Realizado o negócio, o que temos 
+é um comprador que foi ludibriado, não pela atuação do dono do imóvel (o beneficiário), mas sim pela atuação 
+dolosa do corretor de imóveis (o terceiro).  
+ 
+Quanto à possibilidade de anulação, temos duas hipóteses:  
+a. O negócio será anulado se o beneficiário sabia do dolo do terceiro. Se a parte prejudicada pleitear 
+indenização, ela será devida solidariamente pelo beneficiário e por terceiro. 
+b. Porém, o negócio será mantido se o beneficiário não sabia da atuação dolosa empregada pelo terceiro. 
+Neste caso, não cabe a anulação, mas salvaguarda-se o direito do prejudicado de se voltar contra o 
+terceiro, exigindo a indenização por perdas e danos. 
+Art. 148. Pode também ser anulado o negócio jurídico por dolo de terceiro, se a parte a quem aproveite dele 
+tivesse ou devesse ter conhecimento; em caso contrário, ainda que subsista o negócio jurídico, o terceiro 
+responderá por todas as perdas e danos da parte a quem ludibriou. 
+Art. 149. O dolo do representante legal de uma das partes só obriga o representado a responder civilmente 
+até a importância do proveito que teve; se, porém, o dolo for do representante convencional, o representado 
+responderá solidariamente com ele por perdas e danos. 
+Bloco 3 
+3. COAÇÃO 
+Há duas espécies de coação. A coação física e a coação moral.  
+ 
+a) Coação Física (coação por vis absoluta): não há vontade = negócio inexistente 
+A coação física (vis absoluta) implica violência física, e o que há é a total supressão da possibilidade de escolha 
+da vítima, pois esta não tem opção, agindo apenas como um instrumento para o coator  Não há vontade, 
+portanto, o negócio será inexistente. 
+ 
+
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+Exemplo clássico citado pela doutrina é a situação em que alguém assina um contrato, simplesmente porque 
+o coator segura a mão da vítima, obrigando-a.  
+ 
+b) Coação Moral (coação por vis compulsiva): há vontade, porém, viciada = negócio existente, porém 
+inválido (anulável) 
+ 
+Na coação moral ou psicológica (vis compulsiva), incute-se  o temor de um mal injusto na  vítima. Assim, a 
+vítima chega a ter a possibilidade de escolha, que não lhe é totalmente suprimida. Porém, a escolha da vítima 
+se reduz a um dos dois males. Por exemplo, quando o coator fala à vítima que, se esta não assinar o contrato, 
+terá o filho agredido. 
+ 
+Em  se falando de coação moral, o negócio existe, pois houve a manifestação de vontade, porém, esse negócio 
+será anulável, porque a manifestação da vontade se deu de maneira diversa da vontade real do coagido. 
+ 
+O Código Civil dispõe apenas acerca da coação moral em seu art. 151: 
+ 
+Art. 151, CC -  A coação, para viciar a declaração de vontade, há de ser tal que incuta ao paciente fundado 
+temor de dano iminente e considerável à sua pessoa, à sua família, ou aos seus bens. 
+ 
+ 
+ 
+Desse modo, a ofensa se dirige contra a própria pessoa coagida, contra a sua família ou os seus 
+bens/patrimônio.  
+ 
+No parágrafo único do art. 151, há a possibilidade de se requerer a anulação do negócio se este foi realizado 
+para evitar uma ofensa a um terceiro. 
+
+ 
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+ 
+Art. 151, §único, CC - Parágrafo único. Se disser respeito a pessoa não pertencente à família do paciente, o 
+juiz, com base nas circunstâncias, decidirá se houve coação. 
+ 
+Embora o referido artigo não mencione, tem-se que, se a coação for dirigida contra o próprio coator, por 
+exemplo, na hipótese em que alguém, para obter a vontade de outrem, diz: “se não fizeres isso para mim, vou 
+me matar”, há também a possibilidade de se requerer a anulação do negócio por coação. 
+ 
+CRITÉRIO DO CASO CONCRETO: para apreciar se houve ou não coação, o juiz aplicará o critério do caso 
+concreto, e não o critério do homem médio. Veja: 
+ 
+Art. 152, CC: “No apreciar a coação, ter-se-ão em conta o sexo, a idade, a condição, a saúde, o temperamento 
+do paciente e todas as demais circunstâncias que possam influir na gravidade dela.” 
+ 
+Ameaça do exercício normal de um direito e o temor reverencial 
+O Código Civil, em seu art. 153, deixa claro que não se considera coação a ameaça do exercício normal de um 
+direito e nem o simples temor reverencial.  
+ 
+CC, Art. 153. Não se considera coação a ameaça do exercício normal de um direito, nem o simples temor 
+reverencial. 
+ 
+A ameaça do exercício normal de um direito não configura coação, porque o mal prometido necessariamente 
+deverá ser injusto. 
+Exemplo: quando um credor diz ao seu devedor que, se ele não pagar a dívida até o outro dia, vai requerer 
+sua falência. Esse mal não é injusto. 
+ 
+O simples temor reverencial também não caracteriza coação.  
+O temor reverencial é o respeito, o receio de desagradar à pessoa que naturalmente se respeita.  
+Por exemplo, o respeito que se tem pelos pais, pelos mais velhos, pelo padre, pelo empregador etc.  
+Exemplo: O filho não pode requerer a anulação do contrato, alegando que o assinou apenas movido pelo 
+receio de desagradar o pai.  
+ 
+
+ 
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+Coação de terceiro 
+É possível que o negócio tenha sido celebrado somente porque um terceiro, estranho à relação, tenha 
+ameaçado um dos celebrantes.  
+ 
+ 
+ 
+ 
+Neste caso, há duas possibilidades: 
+1) Se o beneficiário sabia da coação de terceiro, o negócio será anulável. 
+ Além disso, o beneficiário arcará solidariamente com o terceiro pelas perdas e danos 
+ 
+2) Se o beneficiário NÃO sabia da coação de terceiro, o negócio NÃO será anulável 
+O negócio não será anulado, mesmo com  a ameaça perpetrada por terceiro, se o beneficiário não sabia da 
+atuação do terceiro. Ressalvado  ao coagido o direito de pleitear indenização por perdas e danos do terceiro 
+coator (arts. 154 e 155, CC). 
+ 
+CC, Art. 154. Vicia o negócio jurídico a coação exercida por terceiro, se dela tivesse ou devesse ter 
+conhecimento a parte a que aproveite, e esta responderá solidariamente com aquele por perdas e danos. 
+CC, Art. 155. Subsistirá o negócio jurídico, se a coação decorrer de terceiro, sem que a parte a que aproveite 
+dela tivesse ou devesse ter conhecimento; mas o autor da coação responderá por todas as perdas e danos 
+que houver causado ao coacto. 
+Bloco 4 
+LESÃO: 
+Esse instituto está previsto nos seguintes dispositivos: 
+
+ 
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+ Lei nº 1.521/51, art. 4º, alínea b 
+ CDC, art. 39, V 
+ CC, art. 157 
+Art. 157, CC - “Ocorre a lesão quando uma pessoa, sob premente necessidade, ou por inexperiência, se obriga 
+a prestação manifestamente desproporcional ao valor da prestação oposta”.  
+ 
+Do artigo citado, extraímos os dois requisitos para que ocorra a lesão prevista no Código Civil: 
+a) requisito subjetivo: premente necessidade ou inexperiência 
+Exemplo: imagine que Mônica deva ao seu credor R$ 400 mil. A dívida está vencida há 2 meses e o credor 
+ameaça pedir a falência dela. Mônica tem um apartamento de R$ 800 mil e, no desespero, ela o vende por 
+400 mil. O CC/2002 não aceita esse tipo de injustiça. Assim sendo, a parte prejudicada pode pedir a anulação 
+do negócio em 4 anos.  
+ 
+O sujeito deve agir em estado de premente necessidade ou inexperiência da parte lesada. A premente 
+necessidade se traduz na inevitabilidade que incide sobre o contratante. Já a inexperiência deve ser entendida 
+em sentido amplo, não incidente apenas sobre o “matuto” ou aquele que é inculto, mas sobre qualquer 
+pessoa, isto é, trata-se da falta de habilidade opara celebrar negócios jurídicos.  
+ 
+Ainda sobre a inexperiência, vale lembrar o Enunciado nº 410, aprovado na V Jornada de Direito Civil: 
+Enunciado nº 410, CJF: “A inexperiência a que se refere o art. 157 não deve necessariamente significar 
+imaturidade ou desconhecimento em relação à prática de negócios jurídicos em geral, podendo ocorrer 
+também quando o lesado, ainda que estipule contratos costumeiramente, não tenha conhecimento 
+específico sobre o negócio em causa.” 
+b) requisito objetivo: Refere-se à desproporção nas prestações, isto é, a prestação não se justifica de forma 
+razoável. A quantificação da desproporção não foi preestabelecida pela lei, devendo o magistrado, no caso 
+concreto, perquiri-la.  
+CC, Art. 157. Ocorre a lesão quando uma pessoa, sob premente necessidade, ou por inexperiência, se obriga 
+a prestação manifestamente desproporcional ao valor da prestação oposta. 
+
+ 
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+§ 1º Aprecia-se a desproporção das prestações segundo os valores vigentes ao tempo em que foi celebrado 
+o negócio jurídico. 
+§ 2º Não se decretará a anulação do negócio, se for oferecido suplemento suficiente, ou se a parte 
+favorecida concordar com a redução do proveito. 
+ 
+Importa lembrar que a desproporção das prestações será apreciada segundo os valores vigentes ao tempo 
+em que foi celebrado o negócio jurídico (art. 157, § 1º, CC).  
+ 
+Entretanto, caso seja oferecido suplemento suficiente, ou se a parte favorecida concordar com a redução do 
+proveito, não se decretará a anulação do negócio, conforme o princípio da conservação ou preservação dos 
+contratos.  
+ 
+CC, Art. 157, § 2º  Não se decretará a anulação do negócio, se for oferecido suplemento suficiente, ou se a 
+parte favorecida concordar com a redução do proveito 
+ 
+É perfeitamente admissível que o contratante, uma vez citado para ação anulatória, deposite a diferença em 
+juízo e requeira a conservação do contrato.  
+ 
+Enunciado nº 149, CJF: Em atenção ao princípio da conservação dos contratos, a verificação da lesão deverá 
+conduzir, sempre que possível, à revisão judicial do negócio jurídico e não à sua anulação, sendo dever do 
+magistrado incitar os contratantes a seguir as regras do art. 157, § 2º, do Código Civil de 2002. 
+Enunciado nº 291, CJF: Nas hipóteses de lesão previstas no art. 157 do Código Civil, pode o lesionado optar 
+por não pleitear a anulação do negócio jurídico, deduzindo, desde logo, pretensão com vista à revisão 
+judicial do negócio por meio da redução do proveito do lesionador ou do complemento do preço. 
+Em atenção ao princípio da conservação dos contratos, a verificação da lesão deverá conduzir, sempre que 
+possível, à revisão judicial do negócio jurídico e não à sua anulação, sendo dever do magistrado incitar os 
+contratantes a seguir as regras do art. 157, § 2º, do Código Civil de 2002. 
+ 
+5 - ESTADO DE PERIGO 
+
+ 
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+No estado de perigo, a parte assume uma obrigação excessivamente onerosa para salvar uma vida. 
+ 
+O estado de perigo pode ser conceituado como a assunção de uma obrigação excessivamente onerosa por 
+uma razão humanitária, ou seja, para salvar uma vida.  
+Exemplo: Sujeito está se afogando e se obriga da dar seu carro para que “A” o salve.  
+Outro exemplo é o que ocorre com pessoa da família que, em emergência médica, assina contrato e se obriga 
+a pagar 500 mil. Esse contrato é anulável. 
+ 
+Obs.: a doutrina, no geral, entende que a necessidade de deixar cheque caução no hospital, em emergência, 
+é caso de estado de perigo. Entretanto, o professor Flávio Tartuce não entende esse exemplo como estado de 
+perigo, mas sim como cláusula abusiva, envolvendo o CDC (art. 51, CDC – nulidade absoluta). 
+ 
+ 
+ 
+A vida a ser salva poderá ser tanto a da pessoa que se obriga, a de alguém de sua família e, em se tratando de 
+pessoa não pertencente à família do declarante, o juiz decidirá segundo as circunstâncias do caso (art. 156, 
+parágrafo único, CC). 
+ 
+O dolo de aproveitamento 
+Para que se configure o estado de perigo, é imprescindível que a outra parte saiba do desespero e se aproveite 
+disso. 
+ Para que se configure o estado de perigo é imprescindível o dolo de aproveitamento, que se traduz 
+na má-fé da parte que se beneficia do negócio, ao saber da necessidade do declarante em salvar-se 
+ou em salvar outrem. Encontra-se expresso o dolo de aproveitamento no art. 156 do CC (grifado): 
+
+ 
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+CC, art. 156. Configura-se o estado de perigo quando alguém, premido da necessidade de salvar-se, 
+ou a pessoa de sua família, de grave dano conhecido pela outra parte, assume obrigação 
+excessivamente onerosa. 
+Parágrafo único. Tratando-se de pessoa não pertencente à família do declarante, o juiz decidirá 
+segundo as circunstâncias. 
+Bloco 5 
+A professora inicia o bloco dizendo que é possível a manutenção do negócio jurídico também no estado de 
+perigo, desde que haja a revisão da prestação. 
+ 
+Enunciado nº 148, CJF: Ao “estado de perigo” (art. 156) aplica-se, por analogia, o disposto no § 2º do art. 157. 
+ 
+Tanto a lesão quanto o estado de perigo apresentam como base o princípio da justiça contratual.  
+ No estado de perigo é imprescindível o dolo de aproveitamento. 
+ Na lesão não se exige o dolo de aproveitamento. 
+ 
+VÍCIOS SOCIAIS  
+1. FRAUDE CONTRA CREDORES (ART. 158/165, CC):  
+ O princípio da responsabilidade patrimonial 
+O princípio da responsabilidade patrimonial (art. 391, CC) nos orienta no sentido de que o patrimônio do 
+devedor é que será o responsável pela satisfação de suas dívidas.  
+É claro que há reservas a esse princípio, como, por exemplo, o bem de família.  
+Porém, a regra é que a responsabilidade do devedor por suas dívidas não extrapole a esfera patrimonial. Os 
+bens, que porventura possuir, responderão por suas dívidas (art. 391, CC). Assim, em regra, não há 
+responsabilidade pessoal do devedor, apenas patrimonial. 
+ 
+CC, Art. 391. Pelo inadimplemento das obrigações respondem todos os bens do devedor. 
+ 
+Havendo negócio jurídico com base em fraude contra credores, este negócio será anulável.  
+
+ 
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+Conceito de fraude contra credores 
+A fraude contra credores ocorre quando o devedor pratica atos de disposição ou dilapidação patrimonial para 
+frustrar o futuro recebimento de um crédito.  
+O devedor, portanto, ciente de que o seu patrimônio será atingido em razão daquela dívida não satisfeita, 
+promove a sua dilapidação. 
+Hipóteses de fraude contra credores: 
+a) Fraude a título gratuito – imagine que o devedor comece a doar seus bens, de forma a não ter nenhum 
+patrimônio para honrar a dívida. Isso também ocorre quando o devedor é credor de outra dívida e a perdoa. 
+ 
+Art. 158, CC: “Os negócios de transmissão gratuita de bens ou remissão de dívida, se os praticar o devedor já 
+insolvente, ou por eles reduzido à insolvência, ainda quando o ignore, poderão ser anulados pelos credores 
+quirografários, como lesivos dos seus direitos.” 
+ 
+b) Fraude a título oneroso - imagine que o devedor comece a vender seus bens, de forma a não ter nenhum 
+patrimônio para honrar a dívida. 
+ 
+Art. 159. “Serão igualmente anuláveis os contratos onerosos do devedor insolvente, quando a insolvência for 
+notória, ou houver motivo para ser conhecida do outro contratante.” 
+ 
+c) Pagamento de dívida ainda não vencida  
+Ex.: “A” possui três credores: 01, 02 e 03. Contudo, a dívida perante os credores 01 e 02 estão vencidas, mas 
+a dívida existente com o credor 03 não está vencida. Por possuir grande amizade com o credor 03, “A” realiza 
+o pagamento do débito ainda não vencido com o pouco de dinheiro que ainda possui, de modo que os demais 
+credores nada recebem. Neste caso, há fraude contra credores por pagamento de dívida não vencida, motivo 
+pelo qual o devedor 03 terá de devolver os valores recebidos. 
+ 
+Art. 162, CC: “O credor quirografário, que receber do devedor insolvente o pagamento da dívida ainda não 
+vencida, ficará obrigado a repor, em proveito do acervo sobre que se tenha de efetuar o concurso de 
+credores, aquilo que recebeu.” 
+
+ 
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+ 
+d) Concessão de garantias a credor quirografário - Credor quirografário é aquele que não tem preferência 
+no concurso de credores. 
+ 
+Ex.: “A” possui 4 credores quirografários. Contudo, “A” possui uma proximidade maior com o credor 4, motivo 
+pelo qual dá a ele sua fazenda (hipoteca) em garantia, ou seja, oferece privilégio ao credor 4 em relação aos 
+demais. Neste caso, há fraude contra os demais credores em razão da concessão de garantia a um dos credores 
+quirografários. 
+CC, art. 163: “Presumem-se fraudatórias dos direitos dos outros credores as garantias de dívidas que o devedor 
+insolvente tiver dado a algum credor.”  
+Não há configuração de fraude contra credores: 
+Ex.: “A” é dono de um armazém, de forma que seu trabalho é comercializar produtos, não podendo 
+caracterizar fraude contra credores essa disposição de bens. Ainda que venda, por exemplo, uma máquina de 
+cortar frios para pagar a matrícula escolar de seu filho, não haverá fraude. Desta forma, quando o devedor 
+dispõe de seus bens em razão de seu trabalho ou de sua subsistência, não há fraude contra credores. 
+Art. 164, CC: “Presumem-se, porém, de boa-fé e valem os negócios ordinários indispensáveis à manutenção 
+de estabelecimento mercantil, rural, ou industrial, ou à subsistência do devedor e de sua família.” 
+ 
+ 
+ 
+ 
+ 
+ 

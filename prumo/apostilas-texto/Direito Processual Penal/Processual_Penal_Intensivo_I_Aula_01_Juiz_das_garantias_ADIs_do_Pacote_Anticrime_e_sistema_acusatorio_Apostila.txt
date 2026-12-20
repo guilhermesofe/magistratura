@@ -1,0 +1,668 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+INTENSIVO I 
+RENATO BRASILEIRO 
+DIREITO PROCESSUAL PENAL 
+AULA 1 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário: 
+• 
+Juiz das garantias 
+• 
+Suspensão da eficácia de dispositivos do Pacote Anticrime e posterior julgamento das ADI’s pelo STF 
+• 
+Estrutura acusatória do processo penal 
+• 
+Sistemas processuais 
+• 
+Vedação da iniciativa acusatória do juiz das garantias na fase investigatória 
+• 
+Juiz das garantias - Conceito e natureza jurídica 
+• 
+Fundamento: a necessária preservação da imparcialidade do magistrado. 
+• 
+(In) constitucionalidade formal e material do juiz das garantias. 
+• 
+Da posição do juiz das garantias diante da investigação preliminar: atuação como garantidor e não como instrutor.  
+• 
+Competências criminais do juiz das garantias.  
+ 
+Bloco 1 
+O curso Intensivo I é composto por, aproximadamente, 19 aulas, as quais são divididas em 5 (ou 6) blocos de, 
+aproximadamente, 30 minutos.  
+ 
+✓ O professor destaca que os alunos devem ter disciplina, pois nem sempre é fácil seguir um curso com 
+aulas apenas virtuais. 
+✓ Assim sendo, ter uma rotina de estudos é bastante importante. Além disso, é necessário ter um método 
+eficiente, pois o caminho para a aprovação é árduo.  
+ 
+Tema: Juiz das garantias  
+(STF, ADI’s 6.298, 6.299, 6.300 e 6.305,  
+Rel. Min. Luiz Fux,  
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+j. 24.08.2023, DJe 19.12.2023) 
+ 
+ 
+Considerações iniciais: 
+ 
+O juiz das garantias foi introduzido no CPP pelo Pacote Anticrime (Lei n. 13.964/19). Entretanto, o STF, no 
+julgamento das ADI’s 6.298, 6.299, 6.300 e 6.305, alterou muito do que estava em lei. 
+ 
+✓ A Lei n. 13.964/19 entrou em vigor em 23/01/2020. No dia 22/01/2020, o Min. Fux proferiu uma decisão 
+suspendendo a eficácia dos arts. 3º-A a 3º-F. 
+ 
+A Lei n. 13.964/19 é resultado de 3 fatores: 
+• 
+Projeto Moro - O Pacote Anticrime foi idealizado no governo Bolsonaro, pelo então Ministro da Justiça, 
+Sérgio Moro, com a intenção de dar uma punição mais severa aos autores de delitos (endurecimento das 
+leis penais). 
+• 
+Projeto Moraes – o Ministro Alexandre de Moraes, anteriormente, era Ministro da Justiça. E, nessa 
+condição, apresentou um projeto parecido com o proposto por Moro. 
+• 
+Emendas parlamentares - A ideia do juiz das garantias adveio do projeto do novo CPP, que, há muitos 
+anos, estava no Congresso Nacional.  
+A ideia do juiz das garantias, em tese, não se coaduna com a intenção do projeto inicial do Pacote 
+Anticrime e isso ocorreu por conta das negociações e da pressão em aprovar o projeto, sendo que o 
+dispositivo versando sobre o juiz das garantias foi inserido na legislação. 
+  
+ 
+1. Suspensão da eficácia de dispositivos do Pacote Anticrime e posterior julgamento das ADI’s pelo STF 
+A Lei n. 13.964/19 (publicada em 24/12/2019) deveria ter entrado em vigorem 23/01/2020, pois tinha uma vacatio 
+legis de 30 dias. 
+ 
+Inicialmente, houve uma decisão do Min. Toffoli sobre a implantação do juiz das garantias. Posteriormente, essa 
+decisão foi revogada por uma decisão monocrática do Min. Fux (22/01/2020) e o juiz das garantias ficou suspenso 
+até 24/08/2023. Nesta data, o STF decidiu pela constitucionalidade do juiz das garantias, dando um prazo para a 
+implementação dele. 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+  
+ 
+ 
+- Na condição de Relator das ADI’s 6.298, 6.299, 6.300 e 6.305 (j. 22/01/2020), todas ajuizadas em face da Lei n. 
+13.964/19, o Min. Luiz Fux suspendeu sine die a eficácia, ad referendum do Plenário, da implantação do juiz das 
+garantias e de seus consectários (CPP, arts. 3º-A, 3º-B, 3º-C, 3º-D, 3º-E e 3º-F), afirmando, ademais, que a 
+concessão dessa medida cautelar não teria o condão de interferir nem suspender os inquéritos e processos então 
+em andamento, nos termos do art. 10, §2º, da Lei n. 9.868/95. Enfim, em data de 24 de agosto de 2023, o Supremo 
+Tribunal Federal concluiu o julgamento das diversas ADI’s, declarando a constitucionalidade e 
+inconstitucionalidade de diversos dispositivos introduzidos no CPP pelo Pacote Anticrime. 
+ 
+2. Estrutura acusatória do processo penal 
+ 
+CPP, art. 3º-A: “O processo penal terá estrutura acusatória, vedadas a iniciativa do juiz na fase de investigação e 
+a substituição da atuação probatória do órgão de acusação.” 
+ 
+✓ O art. 3º-A, grosso modo, pode ser desdobrado em 3 partes, conforme grifado acima. 
+ 
+2.1. Sistemas processuais 
+a. sistema inquisitório 
+- o caráter prescindível da presença de um acusador distinto do juiz, ou seja, as funções de acusar, defender e 
+julgar encontram-se concentradas em uma única pessoa, que, assim, assume as vestes de um juiz acusador (juiz 
+inquisidor);  
+- o processo é instaurado por acusação, notitia criminis ou de ofício pelo juiz (processo judicialiforme);  
+ 
+- Há a concentração de poderes nas mãos do juiz – No sistema inquisitório, o juiz concentra as funções de acusar 
+(investigar), defender e julgar. 
+• 
+A concentração de funções provoca inúmeras críticas ao sistema inquisitório, pois ela coloca em risco a 
+garantia da imparcialidade do juiz. 
+• 
+A imparcialidade é tida como garantia suprema do processo. 
+ 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+- A concentração de poderes nas mãos do juiz e a iniciativa acusatória dela decorrente é incompatível com a 
+garantia da imparcialidade (CADH, art. 8º, § 1º) e com o princípio do devido processo legal; 
+ 
+No sistema inquisitório, trabalha-se com o princípio da verdade real. 
+ 
+- Como se admite o princípio da verdade real, o acusado não é sujeito de direitos, sendo tratado como mero 
+objeto do processo, daí por que se admite inclusive a tortura como meio de se obter a verdade absoluta; 
+ 
+O acusado/investigado, neste sistema, é mero objeto de prova. Assim sendo, o acusado não é titular de direitos 
+ou garantias.  
+ 
+Bloco 2 
+b. Sistema acusatório.  
+ 
+Sistema adotado pela CF/1988. 
+ 
+2 elementos fixos: 
+- obrigatória separação entre as figuras do acusador e do julgador, que aqui tratamos como a necessidade de um 
+acusador distinto do juiz (princípio acusatório); 
+- particular efeito produzido pelo ajuizamento da acusação, que é determinar a abertura do processo, com 
+subsequente apresentação da defesa e produção de provas. 
+ 
+✓ No sistema acusatório, há a separação das funções de acusar, defender e julgar. Isso vem ao encontro do 
+princípio da imparcialidade. 
+✓ Não se admite o processo judicialiforme. 
+ 
+Constituição Federal 
+Art. 129. São funções institucionais do Ministério Público: 
+I – promover, privativamente, a ação penal pública, na forma da Lei;  
+(...) 
+ 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+✓ Se o constituinte outorgou ao MP a titularidade da ação penal pública, isso significa que o juiz deve ficar 
+imparcial para o julgamento da demanda. 
+ 
+CPP, art. 3º-A: “O processo penal terá estrutura acusatória, vedadas a iniciativa do juiz na fase de investigação e 
+a substituição da atuação probatória do órgão de acusação.” 
+ 
+✓ Caracteriza-se pela presença de partes distintas, contrapondo-se acusação e defesa em igualdade de 
+condições, e a ambas se sobrepondo um juiz, de maneira equidistante e imparcial. Aqui, há uma separação 
+das funções de acusar, defender e julgar. O processo caracteriza-se, assim, como legítimo actum trium 
+personarum; 
+✓ Atenção: O princípio da verdade real é substituído pelo princípio da busca da verdade, devendo a prova 
+ser produzida com fiel observância ao contraditório e à ampla defesa; 
+ 
+• 
+A verdade real é uma utopia, pois não é possível obter 100% da verdade dos fatos. 
+• 
+No processo penal, existe o princípio da busca da verdade. 
+ 
+✓ A separação das funções e a vedação da iniciativa acusatória e probatória do juiz preservam a 
+equidistância que o magistrado deve tomar quanto ao interesse das partes, sendo compatível com a 
+garantia da imparcialidade e com o princípio do devido processo legal; 
+ 
+b.1. Sistema acusatório e os modelos adversarial e inquisitorial de produção de provas.  
+Dentro desse sistema, há 2 modelos: adversarial e inquisitorial de produção de provas. 
+ 
+Adversarial system (processo que se desenvolve por disposição das partes ou modelo de disputa); 
+X 
+ 
+Inquisitorial system (processo de desenvolvimento oficial, regra da inquisitividade, princípio da instrução ou 
+modelo de investigação oficial); 
+ 
+✓ No modelo adversarial, o juiz não pode agir de ofício – Passividade do juiz (fase investigatória e 
+processual). 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+✓ No modelo inquisitorial de produção de provas, na fase investigatória, ao juiz não é permitido agir de 
+ofício (exemplo: lei de prisão temporária). Na fase processual, admite-se uma iniciativa probatória do juiz, 
+a ser exercida de forma residual. Exemplo: art. 212, CPP. 
+Em um sistema acusatório, o juiz não pode assumir nenhum papel de protagonismo em relação à 
+produção das provas. Pois, quando o juiz vai em busca de provas, ele perde a imparcialidade. 
+ 
+CPP, art. 212.  As perguntas serão formuladas pelas partes diretamente à testemunha, não admitindo o juiz 
+aquelas que puderem induzir a resposta, não tiverem relação com a causa ou importarem na repetição de outra 
+já respondida.           (Redação dada pela Lei nº 11.690, de 2008) 
+Parágrafo único.  Sobre os pontos não esclarecidos, o juiz poderá complementar a inquirição.           (Incluído pela 
+Lei nº 11.690, de 2008) 
+ 
+ 
+2.2. Vedação da iniciativa acusatória do juiz das garantias na fase investigatória 
+Questão: Na fase investigatória, o juiz pode atuar de ofício?  Não. 
+ 
+Art. 3º-A. O processo penal terá estrutura acusatória, vedadas a iniciativa do juiz na fase de investigação e a 
+substituição da atuação probatória do órgão de acusação. 
+ 
+✓ Em relação à iniciativa acusatória, sempre se entendeu que ela não é compatível com o sistema 
+acusatório. Exemplo: Lei 7.960/89 (lei da prisão temporária). 
+✓ Exemplo: art. 3º-B do CPP (competências do juiz das garantias). 
+ 
+Art. 3º-B. O juiz das garantias é responsável pelo controle da legalidade da investigação criminal e pela salvaguarda 
+dos direitos individuais cuja franquia tenha sido reservada à autorização prévia do Poder Judiciário, competindo-
+lhe especialmente:     (Incluído pela Lei nº 13.964, de 2019)       (Vigência)    (Vide ADI 6.298)   (Vide ADI 
+6.299)   (Vide ADI 6.300)        (Vide ADI 6.305) 
+I - receber a comunicação imediata da prisão, nos termos do inciso LXII do caput do art. 5º da Constituição 
+Federal;     (Incluído pela Lei nº 13.964, de 2019)       (Vigência) 
+II - receber o auto da prisão em flagrante para o controle da legalidade da prisão, observado o disposto no art. 
+310 deste Código;     (Incluído pela Lei nº 13.964, de 2019)       (Vigência) 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+III - zelar pela observância dos direitos do preso, podendo determinar que este seja conduzido à sua presença, a 
+qualquer tempo;     (Incluído pela Lei nº 13.964, de 2019)       (Vigência) 
+IV - ser informado sobre a instauração de qualquer investigação criminal;     (Incluído pela Lei nº 13.964, de 
+2019)       (Vigência) 
+V - decidir sobre o requerimento de prisão provisória ou outra medida cautelar, observado o disposto no § 1º 
+deste artigo;     (Incluído pela Lei nº 13.964, de 2019)       (Vigência) 
+VI - prorrogar a prisão provisória ou outra medida cautelar, bem como substituí-las ou revogá-las, assegurado, no 
+primeiro caso, o exercício do contraditório em audiência pública e oral, na forma do disposto neste Código ou em 
+legislação especial pertinente;    (Incluído pela Lei nº 13.964, de 2019)       (Vigência) 
+VII - decidir sobre o requerimento de produção antecipada de provas consideradas urgentes e não repetíveis, 
+assegurados o contraditório e a ampla defesa em audiência pública e oral;    (Incluído pela Lei nº 13.964, de 
+2019)       (Vigência) 
+(...) 
+ 
+STF (ADI’s 6.298/DF, 6.299/DF, 6.300/DF, 6.305/DF, Rel. Min. Luiz Fux, j. 24.08.2023, DJe 19.12.2023): “(...) I. por 
+maioria, atribuir interpretação conforme ao art. 3º-A do CPP, para assentar que o juiz, pontualmente, nos limites 
+legalmente autorizados, pode determinar a realização de diligências suplementares, para o fim de dirimir dúvida 
+sobre questão relevante para o julgamento do mérito”;  
+ 
+CPP, art. 156: “A prova da alegação incumbirá a quem a fizer, sendo, porém, facultado ao juiz de ofício: (Redação 
+dada pela Lei n. 11.690/08) 
+I – ordenar, mesmo antes de iniciada a ação penal, a produção antecipada de provas consideradas urgentes e 
+relevantes, observando a necessidade, adequação e proporcionalidade da medida;    
+II – determinar, no curso da instrução, ou antes de proferir sentença, a realização de diligências para dirimir dúvida 
+sobre ponto relevante.” 
+ 
+✓ O STF ainda não se manifestou sobre a constitucionalidade do art. 156. 
+✓ Obs.: Para a maioria da doutrina, o art. 156, I do CPP é manifestamente inconstitucional, à luz do sistema 
+acusatório. 
+✓ O professor destaca que o art. 3º-A causa a revogação tácita do art. 156, I do CPP. 
+ 
+Bloco 3 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+2.3. Vedação da iniciativa probatória do juiz da instrução e julgamento no curso da fase processual.  
+ 
+Fase investigatória 
+Fase processual 
+Juiz das garantias – não pode agir de ofício 
+Juiz da instrução e julgamento – Há controvérsias 
+sobre a iniciativa probatória 
+ 
+ 
+Questão: Durante o curso do processo penal, o juiz pode atuar de ofício?  Esse tema é bastante polêmico e há 
+duas correntes. 
+a. 1ª corrente: vedação à iniciativa probatória residual do magistrado (modelo de disputa ou adversarial); 
+ 
+b. 2ª corrente: iniciativa probatória residual do magistrado no curso do processo penal (modelo de investigação 
+oficial ou inquisitorial);  
+Admite certa iniciativa probatória do juiz na fase processual, a ser exercida de maneira residual.  
+De acordo com essa corrente, o juiz é dotado de iniciativa probatória residual. Isso significa que o juiz não é o 
+protagonista da produção de provas, mas pode fazer isso de maneira complementar. 
+ 
+Exemplo 1:  
+CPP, art. 212, §único: “Sobre os pontos não esclarecidos, o juiz poderá complementar a inquirição.           (Incluído 
+pela Lei nº 11.690, de 2008)” 
+ 
+Exemplo 2: art. 209 (testemunhas do juízo) 
+CPP,  art. 209.  O juiz, quando julgar necessário, poderá ouvir outras testemunhas, além das indicadas pelas 
+partes. 
+ 
+STF (ADI’s 6.298/DF, 6.299/DF, 6.300/DF, 6.305/DF, Rel. Min. Luiz Fux, j. 24.08.2023, DJe 19.12.2023): “(...) I. por 
+maioria, atribuir interpretação conforme ao art. 3º-A do CPP, para assentar que o juiz, pontualmente, nos limites 
+legalmente autorizados, pode determinar a realização de diligências suplementares, para o fim de dirimir dúvida 
+sobre questão relevante para o julgamento do mérito”;  
+ 
+Questões de concurso: 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+TJ/MS 2023 (FGV) - No tocante à atividade do juiz na fase investigatória pré-processual e aos seus poderes 
+instrutórios durante o processo penal, é correto afirmar que poderá o juiz: 
+(A) decretar de ofício a prisão temporária do investigado, sem representação da autoridade policial ou 
+requerimento do Ministério Público; 
+(B) participar das negociações realizadas entre as partes para a formalização do acordo de colaboração premiada, 
+nos casos de organização criminosa; 
+(C) ordenar de ofício, no curso da instrução, ou antes de proferir sentença, a realização de diligências para dirimir 
+dúvida sobre ponto relevante; 
+(D) decretar de ofício a infiltração de agentes de polícia em tarefas de investigação, sem representação da 
+autoridade policial ou requerimento do Ministério Público, nos casos de 
+organização criminosa; 
+(E) oferecer de ofício ao investigado a transação penal e o acordo de não persecução penal, quando não o fizer o 
+Ministério Público. 
+ GABARITO: C 
+ 
+TJ/PR 2023 (FGV) - Átila foi processado pelo Ministério Público em razão da prática do crime de estupro, tendo 
+como vítima Messalina. Ao final do processo, após as alegações finais das partes, e não o tendo requerido o 
+Ministério Público, o juiz determinou de ofício a realização de exame pericial no esperma colhido no corpo da 
+vítima, sob a fundamentação de que ainda havia questão relevante a ser dirimida. Diante do caso exposto, é 
+correto afirmar que o juiz: 
+(A) não pode determinar de ofício a realização do exame na fase da sentença, pois já ocorreu a preclusão em 
+relação à produção dos meios de prova; 
+(B) não pode determinar de ofício a realização do exame, pois se trata de crime de ação de iniciativa privada que 
+exige iniciativa da parte ofendida; 
+(C) pode determinar de ofício a realização do exame, antes de proferir a sentença, pois visa a dirimir dúvida 
+sobre ponto relevante; 
+(D) não pode determinar de ofício a realização do exame, pois competiria ao Ministério Público requerer a sua 
+realização durante a instrução; 
+(E) pode determinar de ofício a realização do exame, desde que com ele concorde previamente a defesa técnica 
+do acusado, pois o exame lhe é prejudicial. 
+GABARITO: C 
+ 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+TJ/PR 2023 (FGV) - No que diz respeito às regras e aos princípios que regem a iniciativa probatória do juiz no 
+processo penal brasileiro, é correto afirmar que: 
+(A) poderá o juiz determinar de ofício, após a prolação da sentença, diligência não requerida pelas partes para 
+dirimir dúvida sobre ponto relevante; 
+(B) não poderá o juiz de ofício determinar o segredo de justiça em relação aos dados e depoimento do ofendido 
+para evitar sua exposição aos meios de comunicação; 
+(C) não poderá o juiz de ofício, sem requerimento da defesa técnica, proceder a novo interrogatório do acusado 
+durante a instrução criminal; 
+(D) não poderá o juiz de ofício determinar a acareação entre testemunha e a pessoa ofendida, quando estas 
+divergirem em suas declarações sobre fatos relevantes; 
+(E) poderá o juiz de ofício, quando julgar necessário, ouvir outras testemunhas, além das indicadas pelas partes, 
+bem como as pessoas a que as testemunhas se referirem. 
+GABARITO: E 
+ 
+TRF 3ª Região 2022 – O STJ alterou sua jurisprudência sobre temas relevantes do processo penal, podendo-se 
+afirmar que, recentemente, o Tribunal estabeleceu que: 
+a. O protagonismo da juíza na inquirição das testemunhas pode levar à declaração de nulidade da ação penal, 
+por malferir o princípio acusatório. 
+b. A busca pessoal ou veicular, sem mandado judicial, motivada apenas pela impressão subjetiva da polícia sobre 
+a aparência ou atitude suspeita do indivíduo é, em regra, ilegal. Contudo, caso seja encontrada droga com o 
+suspeito, há a convalidação da medida, por se tratar de corpo de delito, nos termos do art. 244 do CPP. 
+c. A confissão, ainda que parcial, qualificada ou extrajudicial, deve levar à aplicação de circunstância atenuante 
+do art. 65, III, do CP. Todavia, caso tenha sido retratada, não incide a atenuante. 
+d. A busca pessoal realizada com base isoladamente em denúncia anônima é ilegal, mas a prova amealhada a 
+partir dela não será considerada nula se estiver configurado crime permanente. 
+GABARITO: A 
+ 
+3. Juiz das garantias. 
+ 
+CPP, art. 3º-B: “O juiz das garantias é responsável pelo controle da legalidade da investigação criminal e pela 
+salvaguarda dos direitos individuais cuja franquia tenha sido reservada à autorização prévia do Poder Judiciário, 
+competindo-lhe especialmente: 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+(...)” 
+ 
+Antes da Lei 13.964/2019 ( e desde que seja restaurada a eficácia do juiz das garantias) 
+Persecução penal 
+Fase investigatória  
+Fase processual. 
+Por muito tempo, o juiz competente para a fase 
+investigatória era o mesmo da fase processual.  
+Exemplo: juiz que determinava a busca domiciliar. 
+✓ Este era, inclusive, um dos critérios para a 
+fixação de competência, pois o juiz que 
+praticasse o primeiro ato decisório ficaria 
+prevento para atuar na fase processual. 
+O juiz competente para a fase processual era o mesmo 
+da fase investigatória. 
+ 
+Após a Lei 13.964/2019  
+Persecução penal 
+Fase investigatória (juiz das garantias) 
+Fase processual (juiz da instrução e julgamento) 
+Controle da legalidade da investigação 
+juiz da instrução e julgamento 
+Exercer a tutela dos direitos fundamentais do 
+investigado 
+A competência se inicia a partir do oferecimento da 
+peça acusatória (STF) 
+A competência do juiz das garantias se dá a partir do 
+início da investigação e vai até o oferecimento da peça 
+acusatória (STF) 
+ 
+ 
+ 
+3.1. Conceito e natureza jurídica 
+ 
+Conceito: Consiste na outorga exclusiva, a um determinado órgão jurisdicional, da competência para o exercício 
+da função de garantidor dos direitos fundamentais na fase investigatória da persecução penal, o qual, à luz da 
+redação do art. 3º-D, caput, do CPP, aprovada pelo Congresso Nacional, deveria ficar, na sequência, impedido de 
+funcionar no processo judicial desse mesmo caso penal. Ocorre que, no julgamento das ADI’s do juiz das garantias, 
+referida causa de impedimento foi declarada inconstitucional pelo STF. 
+ 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+Obs.: o STF declarou o art. 3ºD inconstitucional. 
+ 
+Natureza jurídica: Competência funcional por fase da persecução penal. 
+A competência funcional é aquela em que se estabelece a competência do órgão de acordo com as várias funções 
+que serão exercidas no processo.  
+Bloco 4 
+ 
+3.2. Fundamento: a necessária preservação da imparcialidade do magistrado. 
+ 
+ 
+a. Garantia da imparcialidade 
+O juiz de garantias foi criado para manter a imparcialidade do magistrado. 
+✓ O juiz deve conduzir o processo como um terceiro desinteressado em relação às partes. 
+ 
+A garantia da imparcialidade é apontada por muitos como princípio supremo do processo.  
+ 
+A garantia da imparcialidade do magistrado é um dos desdobramentos do devido processo legal.  
+✓ Ela possui previsão no art. 8º, I da CADH. 
+ 
+A imparcialidade pode ser subdividida em: 
+- Imparcialidade subjetiva: é examinada no íntimo da convicção do magistrado, e visa evitar que o processo seja 
+conduzido por alguém que já tenha formado uma convicção pessoal prévia acerca do objeto do julgamento; 
+- Imparcialidade objetiva: não basta ser imparcial. É indispensável que o juiz aparente tal imparcialidade. É o que 
+se denomina de teoria da aparência (“Justice must not only be done; it must also be seen to be done”) 
+ 
+b. Teoria da dissonância cognitiva (Leon Festinger): Essa teoria é muito citada na temática do juiz das garantias, 
+mas ela é oriunda da psicologia. 
+ 
+Tal teoria preconiza que os seres humanos tendem a buscar uma zona de conforto, a qual tem como consequência 
+a busca por um estado de coerência entre as decisões tomadas e as opiniões proferidas. Assim sendo, o ser 
+humano desenvolve (ainda que involuntariamente) a tendência de afastar argumentos e opiniões em sentido 
+contrário à decisão tomada. 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+Em suma: a partir do momento em que o ser humano toma uma decisão, os atos subsequentes tendem a 
+confirmá-la, de modo a evitar o sentimento incômodo da dissonância cognitiva. 
+ 
+Efeitos decorrentes da teoria da dissonância cognitiva: 
+b.1. Desvalorização de elementos cognitivos dissonantes (efeito inércia ou perseverança).  
+✓ A partir da busca dessa zona de conforto, a pessoa passa a desenvolver um processo, voluntário ou 
+involuntário, mas inevitável, de desvalorizar tudo o que venha de encontro à decisão tomada. 
+Exemplo: posição política. 
+ 
+b.2. Busca involuntária por informações consonantes com a cognição pré-existente (ou busca seletiva de 
+informações). 
+✓ A partir do momento em que a pessoa tomou uma decisão, ela tende a refutar argumentos contrários, 
+mas também a buscar informações que validem a opção feita anteriormente. 
+Exemplo: se a pessoa compra o carro do modelo X, ela tende a buscar informações favoráveis àquele 
+modelo (e não contrárias). 
+ 
+b.3. Evitação ativa do aumento de elementos cognitivos dissonantes. 
+✓ Existe uma pressão interna que visa a eliminar ou reduzir a dissonância cognitiva. Desse modo, 
+naturalmente, a pessoa tenta evitar o contato com elementos contrários à opção feita. 
+ 
+Trazendo essa teoria para o processo penal, é importante o aluno perceber que, durante o processo, o juiz é 
+levado a tomar decisões (exemplo: decretação de prisão temporária). Assim sendo, discute-se até que ponto esse 
+magistrado teria imparcialidade para julgar a mesma demanda posteriormente. 
+ 
+- Pesquisa de Bernd Schuneman: 
+a. É muito mais comum a superveniência de decisões condenatórias quando o juiz toma conhecimento prévio dos 
+autos da investigação preliminar; 
+b. O armazenamento correto de informações que contrariam o teor dos elementos investigatórios produzidos em 
+juízo é extremamente precário; 
+c. As perguntas formuladas na audiência de instrução geralmente são feitas apenas para confirmar um 
+conhecimento prévio, baseado no inquérito policial e não para apreender novas informações.  
+ 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+3.3. (In) constitucionalidade formal e material do juiz das garantias.  
+ 
+a. (In) constitucionalidade formal em face de suposto vício de iniciativa relativo à competência legislativa do 
+Poder Judiciário para alterar a organização e a divisão judiciária; 
+ 
+• 
+Há quem entenda que o juiz das garantias seria inconstitucional, pois a Lei n. 13.964/19, oriunda do 
+executivo, versou sobre a organização judiciária. Assim, a criação de órgãos do Poder Judiciário deve ser 
+feita pelos Tribunais. 
+ 
+- STF (ADI’s 6.298/DF, 6.299/DF, 6.300/DF, 6.305/DF, Rel. Min. Luiz Fux, j. 24.08.2023, DJe 19.12.2023): II - por 
+maioria, o Plenário declarou a constitucionalidade do caput do art. 3º-B do CPP, e, por unanimidade, fixou o prazo 
+de 12 meses, a contar da publicação da ata do julgamento, para que sejam adotadas as medidas legislativas e 
+administrativas necessárias à adequação das diferentes leis de organização judiciária, à efetiva implantação e ao 
+efetivo funcionamento do juiz das garantias em todo o País, tudo conforme as diretrizes do CNJ e sob a supervisão 
+dele. Esse prazo poderá ser prorrogado uma única vez, por no máximo 12 meses, devendo a devida justificativa 
+ser apresentada em procedimento realizado junto ao CNJ; (Resolução 652 do CNJ) 
+ 
+b. (In) constitucionalidade material em razão de violação à regra de autonomia financeira e administrativa do 
+Poder Judiciário (ausência de prévia dotação orçamentária para a implementação das alterações 
+organizacionais acarretadas pela Lei - CF, art. 169, §1º - e violação do novo regime fiscal da União instituído pela 
+EC n. 95 - ADCT, arts. 104 e 113; 
+A referida lei seria materialmente inconstitucional por violar a autonomia financeira. Isso porque o juiz das 
+garantias foi criado, mas não houve dotação orçamentária para que o Poder Judiciário pudesse implementá-lo. 
+ 
+• 
+O STF entendeu que é constitucional e basta uma reorganização do Poder Judiciário. 
+ 
+Resolução n. 562, de 3 de junho de 2024, 
+do Conselho Nacional de Justiça 
+Art. 3º Sem prejuízo da realização das audiências de custódia, as normas relativas ao juiz das garantias não se 
+aplicam aos: 
+I – processos de competência originária dos tribunais, regidos pela Lei n. 8.038-90; 
+II – processos de competência do Tribunal do Júri; 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+III – casos de violência doméstica e familiar, regidos pelas Leis n. 11.340/06 e 14.344/22; 
+IV – processos da competência dos juizados especiais criminais; e 
+V – processos das varas criminais colegiadas, regidos pelo art. 1º-A da Lei n. 12.694/12. 
+ 
+Bloco 5 
+c. Início da eficácia do juiz das garantias; 
+ 
+Lei n. 13.964 (DOU de 24.12.2019) 
+Art. 20. Esta Lei entra em vigor após decorridos 30 (trinta) dias de sua publicação oficial. 
+ 
+A Lei n. 13.964 previu uma vacatio legis de 30 dias.  
+  
+- STF (ADI’s 6.298/DF, 6.299/DF, 6.300/DF, 6.305/DF, Rel. Min. Luiz Fux, j. 24.08.2023, DJe 19.12.2023): II - por 
+maioria, o Plenário declarou a constitucionalidade do caput do art. 3º-B do CPP, e, por unanimidade, fixou o prazo 
+de 12 meses, a contar da publicação da ata do julgamento, para que sejam adotadas as medidas legislativas e 
+administrativas necessárias à adequação das diferentes leis de organização judiciária, à efetiva implantação e ao 
+efetivo funcionamento do juiz das garantias em todo o País, tudo conforme as diretrizes do CNJ e sob a supervisão 
+dele. Esse prazo poderá ser prorrogado uma única vez, por no máximo 12 meses, devendo a devida justificativa 
+ser apresentada em procedimento realizado junto ao CNJ 
+ 
+O  STF declarou o art. 20 da Lei 13.964 como sendo inconstitucional. 
+- STF (ADI’s 6.298/DF, 6.299/DF, 6.300/DF, 6.305/DF, Rel. Min. Luiz Fux, j. 24.08.2023): III - por unanimidade, o 
+Plenário declarou a inconstitucionalidade parcial, por arrastamento, do art. 20 da Lei n. 13.964, de 2019, quanto 
+à fixação do prazo de 30 dias para a instalação dos juízes das garantias;  
+ 
+d. Princípio do juiz natural e (im) possibilidade de aplicação imediata da nova sistemática do juiz das garantias 
+às investigações e aos processos em andamento;  
+ 
+- STF (ADI’s 6.298/DF, 6.299/DF, 6.300/DF, 6.305/DF, Rel. Min. Luiz Fux, j. 24.08.2023): XXVI. por unanimidade, 
+fixar a seguinte regra de transição: quanto às ações penais já instauradas no momento da efetiva implementação 
+do juiz das garantias pelos tribunais, a eficácia da lei não acarretará qualquer modificação do juízo competente; 
+(processos criminais em curso) 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+• 
+Quanto às investigações em curso no momento da implementação, a eficácia da lei terá aplicação e 
+consequente modificação do juízo competente. 
+ 
+ 
+3.4. Da posição do juiz das garantias diante da investigação preliminar: atuação como garantidor e não como 
+instrutor.  
+ 
+O juiz das garantias atua exclusivamente na fase investigatória e, portanto, não é dotado de iniciativa acusatória. 
+Isso significa que o fato dele ser voltado à fase investigatória não significa dizer que ele pode atuar de ofício 
+buscando provas. 
+• 
+Não se trata de juizado de instrução! 
+• 
+O juiz das garantias é garantidor e não instrutor. 
+ 
+ 
+3.5. Competências criminais do juiz das garantias.  
+ 
+CPP, art. 3º-B: O juiz das garantias é responsável pelo controle da legalidade da investigação criminal e pela 
+salvaguarda dos direitos individuais cuja franquia tenha sido reservada à autorização prévia do Poder Judiciário, 
+competindo-lhe especialmente: 
+I - receber a comunicação imediata da prisão, nos termos do inciso LXII do caput do art. 5º da Constituição Federal; 
+II - receber o auto da prisão em flagrante para o controle da legalidade da prisão, observado o disposto no art. 
+310 deste Código; 
+III - zelar pela observância dos direitos do preso, podendo determinar que este seja conduzido à sua presença, a 
+qualquer tempo; 
+IV - ser informado sobre a instauração de qualquer investigação criminal; 
+ 
+Observações sobre o art. 3º-B: 
+ 
+1ª) No art. 3º-B, a inserção do advérbio “especialmente” denota que o rol de competências é exemplificativo. 
+ 
+2ª) Em relação ao art. 3º-B, II, compete ao juiz das garantias realizar a audiência de custódia.  
+ 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+3ª) De acordo com o art. 3º-B, IV, CPP, o juiz de garantias deve ser informado sobre a instauração de qualquer 
+investigação criminal, independentemente de qualquer requerimento. 
+✓ Neste caso, a comunicação deve abranger inquéritos policiais e PICs (procedimento investigatório policial) 
+ 
+STF (ADI’s 6.298/DF, 6.299/DF, 6.300/DF, 6.305/DF, Rel. Min. Luiz Fux, j. 24.08.2023): IV. por unanimidade, atribuir 
+interpretação conforme aos incisos IV, VIII e IX do art. 3º-B do CPP, para que todos os atos praticados pelo 
+Ministério Publico, como condutor de investigação penal, se submetam ao controle judicial (HC 89.837/DF) e fixar 
+o prazo de até noventa dias, contados da publicação da ata do julgamento, para os representantes do Parquet 
+encaminharem, sob pena de nulidade, todos os PIC e outros procedimentos de investigação criminal, mesmo que 
+tenham outra denominação, ao respectivo juiz natural, independentemente de o juiz das garantias já ter sido 
+implementado na respectiva jurisdição;  
+ 
+V - decidir sobre o requerimento de prisão provisória ou outra medida cautelar, observado o disposto no § 1º 
+deste artigo; 
+VI - prorrogar a prisão provisória ou outra medida cautelar, bem como substituí-las ou revogá-las, assegurado, no 
+primeiro caso, o exercício do contraditório em audiência pública e oral, na forma do disposto neste Código ou em 
+legislação especial pertinente; 
+VII - decidir sobre o requerimento de produção antecipada de provas consideradas urgentes e não repetíveis, 
+assegurados o contraditório e a ampla defesa em audiência pública e oral; 
+ 
+4ª) O art. 3º-B, VI do CPP cita que, caso o juiz das garantias prorrogue a prisão provisória (ou outra medida 
+cautelar), ele deverá assegurar a realização de contraditório em audiência pública e oral. 
+ 
+✓ O professor afirma que o estabelecido nos incisos VI e VII é inviável. 
+ 
+STF (ADI’s 6.298/DF, 6.299/DF, 6.300/DF, 6.305/DF, Rel. Min. Luiz Fux, j. 24.08.2023): V. por unanimidade, atribuir 
+interpretação conforme ao inciso VI do art. 3º-B do CPP, para prever que o exercício do contraditório será́ 
+preferencialmente em audiência pública e oral;  
+ 
+STF (ADI’s 6.298/DF, 6.299/DF, 6.300/DF, 6.305/DF, Rel. Min. Luiz Fux, j. 24.08.2023): VI. por unanimidade, atribuir 
+interpretação conforme ao inciso VII do art. 3º-B do CPP, para estabelecer que o juiz pode deixar de realizar a 
+audiência quando houver risco para o processo, ou diferi-la em caso de necessidade;  
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+ 

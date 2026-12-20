@@ -1,0 +1,509 @@
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+DIREITO PENAL 
+CLEBER MASSON 
+AULA 9 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+ 
+ 
+Tema: Relação de causalidade 
+ 
+ 
+Sumário 
+RELAÇÃO DE CAUSALIDADE  
+1. Denominação  
+2. Conceito 
+3. Aplicabilidade 
+4. Teorias 
+5. A relevância da omissão 
+6. Concausas 
+ 
+ 
+BLOCO 1 
+ 
+RELAÇÃO DE CAUSALIDADE  
+ 
+1. Denominação  
+ 
+Nexo de causalidade, nexo causal, relação de causalidade. O título aqui é “Relação de causalidade”, apesar de que o que 
+mais se escuta é nexo causal, pois o código penal utiliza essa nomenclatura.   
+ 
+Relação de causalidade (Redação dada pela Lei nº 7.209, de 11.7.1984) 
+Art. 13 - O resultado, de que depende a existência do crime, somente é imputável a quem lhe deu causa. Considera-se 
+causa a ação ou omissão sem a qual o resultado não teria ocorrido. (Redação dada pela Lei nº 7.209, de 11.7.1984) 
+ 
+2. Conceito 
+ 
+É o vínculo que se estabelece entre a conduta e o resultado naturalístico por ela produzido.  
+
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+ 
+Temos uma conduta que produziu um resultado. Se a causa do resultado foi a conduta, temos a relação de causalidade.  
+ 
+Veremos aqui uma relação de causa e efeito. A relação de causalidade é o instituto que avalia se a conduta foi a 
+responsável pela produção do resultado naturalístico.  
+ 
+3. Aplicabilidade 
+ 
+O estudo da relação de causalidade é aplicável para todo e qualquer crime? 
+ 
+Tecnicamente falando, o estudo da relação de causalidade só é aplicável aos crimes materiais ou causais. Crime material 
+é aquele em que o tipo penal contém conduta e resultado naturalístico e exige a produção deste último para fins de 
+consumação. 
+ 
+Todo crime tem resultado jurídico, tem resultado normativo, mas somente os crimes materiais dependem de resultado 
+naturalístico para fins de consumação.  
+ 
+4. Teorias 
+ 
+4.1. A teoria da equivalência dos antecedentes 
+ 
+Essa teoria é a regra geral do Código Penal. Adotada no art. 13, caput.  
+ 
+Basicamente, tal teoria entende que causa é todo e qualquer acontecimento sem o qual o resultado não teria ocorrido, 
+como ocorreu e quando ocorreu. Se concorreu de qualquer modo para a produção do resultado, é causa deste.  
+ 
+Origem dessa teoria: os historiadores do direito penal dizem que quem criou essa teoria foi Glaser. Mas essa teoria surge 
+para valer e começa ser sistematizada nos moldes atuais em 1873, pelos estudos de Van Buri e Stuart Mill.  
+ 
+Essa teoria também recebe o nome de teoria da condição simples, teoria da equivalência das condições, teoria da 
+condição generalizadora, teoria da “conditio sine qua non ” (teoria da condição sem a qual não). 
+ 
+Para essa teoria: 
+ 
+Art. 13, caput, do CP: “O resultado, de que depende a existência do crime, somente é imputável a quem lhe deu causa. 
+Considera-se causa a ação ou omissão sem a qual o resultado não teria ocorrido”.  
+ 
+A expressão “de que depende a existência do crime” mostra que o estudo da relação de causalidade somente é 
+indispensável nos crimes materiais.  
+ 
+O código penal estabelece que é se causa a ação ou omissão sem a qual o resultado não teria ocorrido, como ocorreu e 
+quando ocorreu.  
+ 
+Se contribuiu de qualquer modo para o resultado é causa deste, pouco importando o grau de contribuição (que pode ser 
+maior ou menor). Se contribuiu de qualquer modo que seja, é causa.  
+ 
+Para fins de resultado, não há diferença entre causa, condição ou ocasião. Tudo é causa. Se contribuiu de qualquer modo 
+para o resultado final, é por causa dele.  
+ 
+Como se identifica, no caso concreto, se um acontecimento pode ou não ser compreendido como causa do resultado?  
+ 
+
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+Aqui o direito penal utiliza o chamado método da eliminação hipotética de Thyrén, desenvolvido no ano de 1884. Ele diz 
+que se deve pensar no crime como um filme, com começo, meio e fim. E diz que, depois que o crime foi praticado, se 
+volta no tempo, e hipoteticamente, imaginariamente, se elimina acontecimentos, cenas do crime. Se, ao eliminar um 
+acontecimento, o crime desaparece, é porque aquele acontecimento é causa do crime. Se ao eliminar o delito permanece 
+intacto, é porque aquele acontecimento não era causa do crime.  
+ 
+Exemplo: Imagine um homicídio como acontecimento. Ao voltar no tempo temos: o agente ir à loja e comprar a arma de 
+fogo; colocação de munição na arma de fogo; armação da emboscada; a vítima demora para chegar e o agente pede uma 
+pizza no Ifood; a vítima aparece e o agente efetua disparos de arma de fogo matando a vítima.  
+ 
+Quanto à compra da arma, se tirar a arma de fogo, a vítima não morre no final, do jeito que morreu, como morreu. Logo, 
+a compra da arma de fogo é a causa da morte da vítima. A colocação de munição, também. A emboscada também é causa 
+desse crime. O pedido de pizza, evidentemente, não é causa do crime. Por fim, o disparo de arma de fogo funciona como 
+causa da morte da vítima.  
+ 
+4.2 Causalidade adequada: adotada como exceção. O Código Penal a adota, de maneira excepcional, no art. 13, §1º. 
+ 
+§ 1º - A superveniência de causa relativamente independente exclui a imputação quando, por si só, produziu o resultado; 
+os fatos anteriores, entretanto, imputam-se a quem os praticou. (Incluído pela Lei nº 7.209, de 11.7.1984) 
+ 
+Essa teoria foi idealizada por Von Kries. Para essa teoria, para ser causa, não basta contribuir de qualquer modo para o 
+resultado, é preciso contribuir para o resultado de forma eficaz.  
+ 
+4.3 Imputação objetiva 
+ 
+Deve ser vista no Brasil como uma proposta doutrinária.  
+ 
+Essa teoria é trazida para o direito penal por Roxin. Ele que traz tal teoria, que surge na teoria geral do direito, e traz para 
+o direito penal em 1970.  
+ 
+Essa teoria trabalha com a ideia de risco proibido. É mais protetiva ao réu, já que cria um novo filtro, que é o risco proibido. 
+Não basta contribuir de qualquer modo para o resultado, com dolo ou culpa. É também necessário que se tenha criado 
+ou aumentado um risco proibido ao bem jurídico.  
+ 
+Entre 2005 a 2010 essa teoria ganhou força entre estudiosos no Brasil. 
+ 
+Bloco 2 
+ 
+Crítica a teoria da equivalência dos antecedentes: ela permitiria o chamado “regressus ad infinitum”. A partir do momento 
+em que se diz que o que contribui de qualquer modo para o resultado é causa deste, isso vai ser uma cadeia infinita, não 
+tendo fim.  
+ 
+Ex: Uma pessoa saca uma pistola e mata outra. Se o pai e a mãe do atirador não tivessem se conhecido e namorado no 
+passado, o atirador não teria nascido. Então, o pai e a mãe do atirador também seriam causa da morte da vítima. Inclusive, 
+os avós também. Não teria fim. Logo, tudo seria causa do crime. 
+ 
+Essa teoria afasta essa crítica com o seguinte argumento: para se falar em relação de causalidade, não basta a mera 
+causalidade física (relação de causa e efeito entre conduta e resultado), também se reclamando a causalidade psíquica. 
+Essa última é a presença de dolo ou culpa no acontecimento definido como causa.  
+ 
+Ex1: Uma pessoa decide comprar uma arma de fogo e vai até a loja. Para comprá-la também precisa ir na justiça federal, 
+vai fazer todo procedimento previsto em lei e obter uma autorização para a compra. Conseguindo a autorização, vai à 
+
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+loja, compra a arma, mas não a leva embora, sendo emitida uma nota fiscal. Com esta última, se deve pleitear o registro 
+da arma de fogo, na Polícia Federal, no Sinarm. Com o registro, é emitida uma guia de trânsito e, com ela e os demais 
+documentos, se pega a arma e a leva para casa. Portanto, ao se comprar a arma de fogo se deve cumprir todos esses 
+trâmites legais. No exemplo, após passar por todo esse trâmite, o agente utiliza da arma e mata outra pessoa. O vendedor 
+da loja de armas de fogo, a conduta dele, é causa da morte da vítima?  
+ 
+Temos a causalidade física (se não tivesse vendido a arma, não teria o instrumento para o homicídio). No entanto, nessa 
+conduta do vendedor não há causalidade psíquica.   
+ 
+Ex2: A pessoa chega nessa loja de armas, descobre que a arma custa dez mil reais e que precisa passar por todo o 
+procedimento do exemplo acima para adquiri-la. A pessoa só tem duzentos reais e é foragida da justiça. O vendedor não 
+a vende. No entanto, o comprador informa o vendedor que queria a arma para matar o José. O vendedor, sabendo disso, 
+aceita vender a arma por cem reais, sem qualquer outra formalidade legal. A pessoa mata José com essa arma. A conduta 
+do vendedor de vender essa arma de fogo é a causa da morte de José. Agora esse vendedor também responderá pelo 
+crime. Ele deu causa ao crime, concorreu ao crime. Há causalidade física (sem a arma o atirador não teria matado José) e 
+também há a causalidade psíquica (existe dolo na conduta do vendedor, para a produção do resultado final). 
+ 
+Portanto, a crítica do regresso ao infinito não procede porque a relação de causalidade não se esgota na mera causalidade 
+física. Ela também reclama a causalidade psíquica. Para uma conduta ser classificada como causa, não basta uma mera 
+causalidade física, também se reclamando a causalidade psíquica, a presença de dolo ou de culpa no acontecimento.  
+ 
+5. A relevância da omissão 
+ 
+Quando a omissão interessa ao direito penal? 
+ 
+No que tange ao assunto da teoria sobre a omissão, vimos que o código penal adota uma teoria jurídica normativa. A 
+omissão é o nada e o nada nada produz. A omissão não é simplesmente nada fazer. Omitir-se no direito penal, a omissão 
+penalmente relevante, consiste em não fazer o que a lei determina que seja feito.  
+ 
+Art. 13, § 2º, do CP: “A omissão é penalmente relevante quando o omitente devia e podia agir para evitar o resultado. O 
+dever de agir incumbe a quem...”. 
+ 
+A omissão penalmente relevante está prevista no art. 13, §2º, do CP.  
+ 
+5.1. Aplicabilidade 
+ 
+O art. 13, §2º, somente se aplica aos crimes omissivos impróprios, espúrios ou comissivos por omissão.  
+ 
+Crimes omissivos próprios ou puros são aqueles em que a omissão está descrita no próprio tipo penal. Nele não precisa 
+do art. 13, §2º, já que a omissão está descrita no próprio tipo penal.  
+ 
+Nos crimes omissivos impróprios o tipo penal descreve uma ação, mas a inércia do agente que descumpre o seu deve de 
+agir, leva a produção do resultado naturalístico. O tipo penal descreve uma ação, um fazer, uma conduta positiva. Mas a 
+inércia do agente que descumpre seu dever de agir, leva a produção do resultado naturalístico. São crimes que, 
+normalmente, são praticados por ação, mas quem tem o dever de agir e se omite, também pode praticar esses crimes 
+por omissão.  
+ 
+Esse art. 13, §2º, traz as hipóteses do dever de agir. Logo, esse art. 13, §2º, somente se aplica para os crimes omissivos 
+impróprios. Isso porque nos crimes omissivos próprios o próprio tipo penal já traz uma conduta negativa. Não precisa do 
+art. 13, §2º (norma de extensão da tipicidade).  
+ 
+5.2. Dever de agir: critérios para sua definição  
+
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+ 
+- Critério legal: a lei descreve taxativamente as hipóteses do dever de agir.  
+ 
+- Critério judicial: é papel do juiz, exclusivamente, dizer se o dever de agir existe ou não. A lei nada diz, não indicando as 
+hipóteses do dever de agir.  
+ 
+O Código Penal brasileira adota o critério legal. O legislador que as indica no art. 13, §2º.   
+ 
+5.3. Hipóteses do dever de agir 
+ 
+O legislador os prevê de maneira taxativa:  
+ 
+Art. 13, § 2º, do CP: “§2º - A omissão é penalmente relevante quando o omitente devia e podia agir para evitar o resultado. 
+O dever de agir incumbe a quem: a) tenha por lei obrigação de cuidado, proteção ou vigilância; b) de outra forma, assumiu 
+a responsabilidade de impedir o resultado; c) com seu comportamento anterior, criou o risco da ocorrência do resultado”. 
+ 
+a) tenha por lei obrigação de cuidado, proteção ou vigilância; - temos aqui a figura do dever legal de quem tenha por lei 
+a obrigação de cuidado, proteção ou vigilância.  
+ 
+b) de outra forma, assumiu a responsabilidade de impedir o resultado; - contém aqui a figura do garantidor, daquele que, 
+de outra forma, assumiu a responsabilidade de impedir o resultado.  
+ 
+c) com seu comportamento anterior, criou o risco da ocorrência do resultado. – é a chamada “ingerência no direito penal". 
+O dever de agir incumbe a quem, com seu comportamento anterior, criou o risco da ocorrência do resultado. 
+ 
+a) Dever legal – art. 13, §2º, a. (tenha por lei obrigação de cuidado, proteção ou vigilância) 
+ 
+Dever legal é aquele imposto pela lei para determinadas pessoas. É para aquele que tenha por lei obrigação de cuidado, 
+proteção ou vigilância. Exemplos: Pais em relação aos filhos menores. O policial em relação aos cidadãos.  
+ 
+A palavra “lei” aqui não é apenas no sentido estrito. O Código Penal adota a teoria das fontes. A lei, nessa hipótese, é a 
+ordem jurídica na sua totalidade, inteireza. Exemplo: Um tutor, por decisão judicial, tem dever de cuidado. Essa sentença 
+vale aqui como lei.  
+ 
+ 
+b) Garantidor ou garante – art. 13, §2º, b. (de outra forma, assumiu a responsabilidade de impedir o resultado) 
+ 
+De outra forma aqui significa de qualquer outra forma diversa da lei.  
+ 
+Precisa de um contrato? Pode ter origem contratual, mas esse contrato não é necessário.  
+ 
+Exemplo: Pai e mãe contratam uma babá para cuidar de um bebê. A babá terá a posição de garantidora.  
+ 
+A posição de garantidor também pode se originar de informalidade. Exemplo: Uma pessoa na praia resolve dar uma 
+caminhada na areia e pede para um terceiro “cuidar das suas coisas”. Esse terceiro, informalmente, assumiu essa 
+obrigação e impediu o resultado. Logo, tem o dever de agir para evitar o resultado.  
+ 
+Bloco 3 
+ 
+Quando esse dever de garantidor decorre de um contrato de trabalho, a posição de garantidor subsiste enquanto o 
+garantidor permanece no local de trabalho, ainda que já tenha se encerrado o horário de trabalho.  
+ 
+
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+Exemplo: Filha com 60 anos de idade e mãe com 90 anos. Moravam juntas com a filha cuidando da mãe (que era maluca). 
+A filha cuidava da mãe até a cuidadora profissional da mãe chegar. Depois ia para o trabalho. No final do dia a filha voltava 
+e a cuidadora ia embora. Um dia a filha chegou em casa um pouco mais cedo e informou a cuidadora que estava chovendo 
+forte, havia greve de ônibus e metrô, estando um caos a cidade. Diante disso, oferece a ela para dormir na casa. Portanto, 
+filha e cuidadora estavam em casa. A filha foi tomar banho. A cuidadora, considerando que seu horário de trabalho já 
+terminou, foi ver sua novela. Nesse meio tempo a senhora idosa de 90 anos ficou sozinha, foi a sacada, pulou e morreu. 
+A cuidadora responde pelo crime? Sim. Ela deu causa, sendo negligente. Ela não estava mais no horário de trabalho. No 
+entanto, enquanto a garantidora permanece no local de trabalho subsiste o dever de agir, ainda que o horário de trabalho 
+já tenha se encerrado.  
+ 
+c) Ingerência ou “situação precedente”– art. 13, §2º, c (com seu comportamento anterior, criou o risco da ocorrência 
+do resultado). 
+ 
+A ingerência significa que quem cria uma situação de perigo tem  a obrigação e dever de impedir o resultado. Ex: Se um 
+nadador semi-profissional chama o amigo, iniciante no nado, para atravessar o canal da mancha, se responsabilizando 
+por  cuidar dele em situação de perigo, se responsabiliza pelo resultado. Ou seja, tem a obrigação de impedir o resultado. 
+Responderá pela morte se esse amigo, no exemplo, morrer.  
+ 
+5.4. O poder de agir 
+ 
+Art. 13, § 2º, do CP: “A omissão é penalmente relevante quando o omitente devia e podia agir para evitar o resultado. O 
+dever de agir incumbe a quem...”. 
+ 
+Para que a omissão seja penalmente relevante, exige-se o dever de agir. Mas ele só não basta, devendo se exigir o poder 
+de agir no caso concreto.  
+ 
+Algumas pessoas têm a obrigação de enfrentar situações perigosas, mas isso não significa dizer que o Código Penal exige 
+dessas pessoas atitudes heroicas. O Código Penal não pode obrigar alguém a ser herói.  
+ 
+Ex: Policial de folga, armado, vê dez ladrões armados com fuzis roubando um banco. O policial tem o dever de agir para 
+evitar o resultado mas, no caso concreto, ele não pode agir. O que ele deve fazer é pedir reforço e comunicar a corporação. 
+Aguardar o reforço para enfrentar a situação. 
+ 
+Bloco 4 
+ 
+6. Concausas 
+ 
+6.1. Conceito 
+ 
+Consiste na concorrência de causas. Temos mais de uma causa contribuindo para o resultado final. Temos a conduta do 
+agente e outra causa externa, diferente da conduta do agente, contribuindo para o resultado final. Temos mais de uma 
+causa (a provocada pelo agente e outra concorrendo para o resultado final). 
+ 
+Concausa é a convergência de uma causa externa, estranha a conduta do agente e que contribui para a produção do 
+resultado naturalístico.  
+ 
+6.2. Espécies 
+ 
+Aqui é dependente ou independente da conduta do agente.  
+ 
+✔ Dependentes – é aquela que depende, que precisa da conduta do agente para produzir o resultado. Ela não é 
+capaz de produzir, por si só, o resultado.  
+
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+ 
+Essas concausas dependentes não excluem o nexo causal. O agente responde pelo resultado final . 
+ 
+✔ Independentes – são aquelas capazes de produzir, por si só, o resultado. Essas concausas independentes se 
+subdividem em dois grandes blocos: absolutas e relativas. O que as diferencia é a origem.  
+ 
+Tanto as absolutas quanto as relativas independentes são capazes de produzir, por si só, o resultado.  
+ 
+As absolutas são desvinculadas da conduta do agente. Existem independente da conduta do agente. Já as relativas têm 
+origem na conduta do agente.  
+ 
+6.2.1. Concausas absolutamente independentes 
+ 
+Ela é capaz de, por si só, produzir o resultado. Se é absoluta, é desvinculada da conduta do agente.  
+ 
+Se dividem em três grandes grupos: 
+ 
+I preexistentes (a conduta do agente) – são aquelas que existem/ocorrem antes da conduta do agente.  
+ 
+Exemplo: Uma pessoa saca a pistola e efetua um único disparo para matar outrem. Esse último é levado para o hospital, 
+internado e vem a falecer. No exame necroscópico se constata a morte, os ferimentos por arma de fogo e, principalmente, 
+que morreu envenenado. Morreu porque havia sido previamente envenenado. Uma hora antes do disparo a esposa 
+envenenou a vítima.  
+ 
+Esse veneno é concausa preexistente absolutamente independente. O veneno é preexistente, sendo anterior ao disparo. 
+É concausa independente, já que o veneno, por si só, é capaz de matar. É concausa absolutamente independente porque 
+esse envenenamento não tem relação ou origem com a conduta da pessoa que efetuou o tiro.   
+ 
+II concomitantes (a conduta do agente) – é aquela que ocorre simultaneamente à conduta do agente. É a concausa que 
+se manifesta ao mesmo tempo em que é praticada a conduta do agente.  
+ 
+Exemplo: Uma pessoa efetua um disparo de arma de fogo contra outra. No mesmo instante em que a vítima é atingida 
+pelo projétil, cai um raio na cabeça dele. Ele morre e é eletrocutado. A causa da morte não foram os ferimentos do disparo 
+da arma de fogo, mas sim a descarga elétrica.  
+ 
+O raio é concausa concomitante. No mesmo momento do disparo o raio caiu na vítima. É concausa absoluta, já que o raio 
+não tem qualquer relação com a conduta do atirador.   
+ 
+III supervenientes (a conduta do agente) – é aquela que ocorre posteriormente a conduta do agente.  
+ 
+Exemplo: Uma pessoa faz viagem de cruzeiro e vê um iate próximo. Essa pessoa pega uma arma de fogo e dá um disparo 
+mirando em uma pessoa no iate. Atinge a vítima. Essa última chama o resgate e socorro. No entanto, antes do socorro 
+chegar, vem uma onda gigante, um tsunami, e afunda o iate. O cadáver é encontrado depois e a perícia diz que a causa 
+da morte foi a asfixia decorrente do afogamento. O afogamento é concausa superveniente absolutamente independente. 
+É posterior a conduta do atirador. 
+ 
+Efeito jurídico das concausas absolutamente independentes: elas rompem o nexo causal. Por isso são chamadas de 
+causalidade antecipadora. O agente não responde pelo resultado final. Só responde pelos atos praticados. Nos três 
+exemplos, o atirador vai responder por tentativa de homicídio e não por homicídio consumado.  
+ 
+Resolvemos todas essas hipóteses com a teoria da equivalência dos antecedentes.  
+ 
+
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+Bloco 5 
+ 
+6.2.2. Concausas relativamente independentes 
+ 
+As concausas aqui são independentes. São capazes de produzir, por si só, o resultado final. São relativas pois têm origem, 
+se ligam, na conduta do agente. Elas só se manifestam em razão da conduta do agente.  
+ 
+I preexistentes – são aquelas que existem antes da conduta do agente.  
+ 
+Exemplo: Uma pessoa quer matar a outra e efetua um disparo de arma de fogo que atinge a vítima no braço. Mas a vítima 
+tem hemofilia e o atirador tem conhecimento disso. O disparo, que não iria matar, se somou a hemofilia e a vítima morre.  
+ 
+A hemofilia é uma concausa preexistente relativamente independente (ela por si só mata, é capaz de matar). É relativa 
+porque a hemofilia só se manifestou em razão da conduta do agente.  
+ 
+II concomitantes – são aquelas que ocorrem simultaneamente à conduta do agente.  
+ 
+Exemplo: Uma pessoa quer matar a outra. A vítima sai para correr. O atirador efetua o disparo e acerta o joelho da vítima, 
+que cai ferida. O ferimento no joelho não iria matar. Mas como é uma noite muito fria, com temperatura de -10 graus, e 
+com o joelho ferido, a vítima não consegue andar e nem correr, sem sinal de celular, ficando sem socorro, começa ali um 
+processo de congelamento, vindo a vítima a morrer congelada. A concausa aqui é o frio intenso.  
+ 
+Efeitos das concausas relativamente independentes preexistentes e concomitantes: elas não excluem o nexo causal. 
+Consequentemente, o agente responde pelo resultado. Nos dois exemplos se responde por homicídio consumado. 
+ 
+Nas concausas absolutas antes vistas, se excluída conduta, a vítima morreria. Por isso se responde por tentativa de 
+homicídio, já que não foi o agente que produziu a morte da vítima, mas sim as concausas. 
+ 
+Já aqui, nas relativamente independentes, preexistentes e concomitantes, sem a conduta do agente, a hemofilia ou o frio 
+não matariam. Dessa forma, se responde pelo resultado. Não exclui o nexo causal. Essas duas situações são resolvidas 
+pela teoria da equivalências dos antecedentes.  
+ 
+6.2.2.1. Concausas supervenientes relativamente independentes 
+ 
+Aqui temos dois grupos: 
+ 
+a) as que não produzem, por si sós, o resultado. 
+ 
+2 Exemplos: imperícia médica e a infecção hospitalar. 
+ 
+1º exemplo: Uma pessoa efetua um disparo de arma de fogo na outra visando matá-la. A última é gravemente ferida e 
+levada para o hospital. O médico, nos hospital, comete um erro. É imperito. Vai fazer uma cirurgia, erra na cirurgia e a 
+pessoa morre. 
+ 
+2º exemplo: Uma pessoa efetua um disparo de arma de fogo na outra visando matá-la. A última é gravemente ferida e 
+levada para o hospital. É contaminada, no hospital, por vírus ou bactéria, gerando uma infecção hospitalar que a leva à 
+morte.  
+ 
+Nesses dois exemplos se resolve com a teoria da equivalência dos antecedentes. Se não ocorresse o disparo, a vítima não 
+estaria ferida e não teria que ir para o hospital. Não precisaria passar por cirurgia, no primeiro exemplo, e não seria vítima 
+de erro médico. Ou seja, sem o disparo não teria morrido como morreu. No segundo exemplo, sem o disparo, não teria 
+ficado fragilizado, ido ao hospital e pego infecção hospital.   
+
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+ 
+As concausas supervenientes relativamente independentes, que não produzem, por si sós, o resultado, não excluem o 
+nexo causal. O agente responde pelo resultado final. Nos dois exemplos o agente responde por homicídio consumado 
+(art. 13, caput, do CP).  
+ 
+b) as que produzem, por si sós, o resultado. 
+ 
+2 Exemplos: acidente da ambulância e o incêndio no hospital. 
+ 
+1º Exemplo: Uma pessoa efetua um disparo de arma de fogo na outra visando matá-la. A vítima fica ferida é colocada em 
+uma ambulância, está a caminho do hospital e, no meio do trajeto, uma scanner desgovernada, gigantesca, passa por 
+cima da ambulância. A vítima morre.   
+ 
+2º Exemplo: Uma pessoa efetua um disparo de arma de fogo na outra visando matá-la. A vítima fica ferida, é colocada em 
+uma ambulância e vai para o hospital. Chegando no último, tem um atentado no hospital, um curto circuito, pega fogo no 
+hospital e a vítima morre queimada junto com outras pessoas.  
+ 
+Sem o disparo, a vítima não teria morrido como morreu. No entanto, nesses dois casos, essas concausas supervenientes 
+relativamente independentes, que produzem, por si só, o resultado, elas rompem o nexo causal. Então o agente não 
+responde pelo resultado, mas somente pelos atos praticados.  
+ 
+Nos exemplos o agente, atirador, só responde pelos atos praticados. Aqui se utiliza o art. 13, §1º: 
+ 
+Art. 13, § 1º, do CP: “A superveniência de causa relativamente independente exclui a imputação quando, por si só, 
+produziu o resultado; os fatos anteriores, entretanto, imputam-se a quem os praticou”. 
+ 
+Essa art. 13, §1º, adota a teoria da causalidade adequada. Foi opção do legislador. Essa teoria define que causa é a que 
+concorre de modo eficaz. E como se analisa essa eficácia? Isso é feito de acordo com as máximas da experiência. Esse 
+juízo de previsibilidade é feito de acordo com as máximas da experiência. Em latim “id quod plerumque accidit”, que 
+significa “aquilo que normalmente acontece”. No exemplo da ambulância, o acidente também mata outros que não 
+receberam o disparo. O incêndio no hospital também. Por isso o Código Penal diz que rompe o nexo causal.  
+ 
+O Código Penal apenas adota essa teoria da causalidade adequada para as causas supervenientes relativamente 
+independentes que produzem, por si só, o resultado. Dá para fazer uma analogia in bonam partem aqui de adotar essa 
+teoria também para as concausas preexistentes e concomitantes relativamente independentes que produzem, por si só,  
+resultado.  
+ 
+ 

@@ -1,0 +1,543 @@
+DIREITO CONSTITUCIONAL – MARCELO NOVELINO
+Aula 13
+
+www.g7juridico.com.br
+CONTROLE DAS OMISSÕES INCONSTITUCIONAIS
+I) Finalidade;
+II) Tipo de pretensão deduzida em juízo;
+III) Competência;
+IV) Legitimidade ativa;
+V) Legitimidade passiva;
+VI) Parâmetro;
+VII) Objeto;
+VIII) Liminar;
+IX) Decisão de mérito.
+
+www.g7juridico.com.br
+IV) Legitimidade ativa
+ADO
+- Lei 9.868/99, Art. 12-A. Podem propor a ação 
+direta de inconstitucionalidade por omissão os 
+legitimados à propositura da ação direta de 
+inconstitucionalidade e da ação declaratória de 
+constitucionalidade.
+
+www.g7juridico.com.br
+MI
+- Lei 13.300/2016, Art. 3º. São legitimados para o 
+mandado de injunção, como impetrantes, as 
+pessoas naturais ou jurídicas que se afirmam 
+titulares dos direitos, das liberdades ou das 
+prerrogativas 
+referidos 
+no 
+art. 
+2o
+e, 
+como 
+impetrado, o Poder, o órgão ou a autoridade com 
+atribuição para editar a norma regulamentadora.
+
+www.g7juridico.com.br
+- Lei 13.300/2016, Art. 12. O mandado de injunção 
+coletivo pode ser promovido:
+I - pelo Ministério Público, quando a tutela 
+requerida for especialmente relevante para a defesa 
+da ordem jurídica, do regime democrático ou dos 
+interesses sociais ou individuais indisponíveis;
+II - por partido político com representação no 
+Congresso Nacional, para assegurar o exercício de 
+direitos, 
+liberdades 
+e 
+prerrogativas 
+de 
+seus 
+integrantes ou relacionados com a finalidade 
+partidária;
+
+www.g7juridico.com.br
+III - por organização sindical, entidade de classe 
+ou associação legalmente constituída e em 
+funcionamento há pelo menos 1 (um) ano, para 
+assegurar o exercício de direitos, liberdades e 
+prerrogativas em favor da totalidade ou de parte de 
+seus membros ou associados, na forma de seus 
+estatutos e desde que pertinentes a suas 
+finalidades, dispensada, para tanto, autorização 
+especial;
+
+www.g7juridico.com.br
+IV - pela Defensoria Pública, quando a tutela 
+requerida for especialmente relevante para a 
+promoção dos direitos humanos e a defesa dos 
+direitos individuais e coletivos dos necessitados, 
+na forma do inciso LXXIV do art. 5o da Constituição 
+Federal.
+Parágrafo único. Os direitos, as liberdades e as 
+prerrogativas protegidos por mandado de injunção 
+coletivo são os pertencentes, indistintamente, a uma 
+coletividade 
+indeterminada 
+de 
+pessoas 
+ou 
+determinada por grupo, classe ou categoria.
+
+www.g7juridico.com.br
+V) Legitimidade passiva 
+ADO 
+- Órgão ou autoridade responsável pela omissão 
+inconstitucional;
+MI 
+- Poder, órgão ou autoridade com atribuição para 
+editar a norma regulamentadora (Lei 13.300/2016, 
+Art. 3º).
+
+www.g7juridico.com.br
+VI) Parâmetro
+ADO 
+- Regra: Norma de eficácia limitada (não autoaplicável);
+ 
+- “Proibição de proteção deficiente”.
+Uma norma de eficácia contida poderia servir como 
+parâmetro?
+
+www.g7juridico.com.br
+- CF, Art. 9º É assegurado o direito de greve, 
+competindo aos trabalhadores decidir sobre a 
+oportunidade de exercê-lo e sobre os interesses 
+que devam por meio dele defender.
+§ 1º A lei definirá os serviços ou atividades 
+essenciais e disporá sobre o atendimento das 
+necessidades inadiáveis da comunidade.
+§ 2º Os abusos cometidos sujeitam os responsáveis 
+às penas da lei.
+
+www.g7juridico.com.br
+MI
+ 
+- Regra: Norma de eficácia limitada (ou contida) => 
+relacionada ao “exercício dos direitos e liberdades 
+constitucionais e das prerrogativas inerentes à 
+nacionalidade, à soberania e à cidadania”.
+
+www.g7juridico.com.br
+POSICIONAMENTOS
+Manoel Gonçalves Ferreira Filho 
+- Não alcança os direitos sociais, servindo para 
+garantir 
+apenas 
+os 
+direitos, 
+liberdades 
+e 
+prerrogativas diretamente vinculados ao status de 
+nacional (CF, arts. 5.º e 12) e de cidadão (CF, arts. 
+14 a 17). 
+
+www.g7juridico.com.br
+Celso Bastos 
+- 
+A 
+expressão 
+“direitos 
+e 
+liberdades 
+constitucionais” abrange não somente os direitos 
+e 
+garantias 
+individuais, 
+mas 
+também 
+os 
+coletivos e sociais. 
+
+www.g7juridico.com.br
+José Afonso da Silva 
+- O mandado de injunção visa assegurar o exercício 
+(a) de “qualquer direito constitucional (individual, 
+coletivo, político ou social) não regulamentado;
+(b) de liberdade constitucional não regulamentada 
+[...]; 
+(c) das prerrogativas inerentes à nacionalidade, à 
+soberania e à cidadania, também quando não 
+regulamentadas.”
+
+www.g7juridico.com.br
+Carlos Ari Sundfeld
+- São tuteláveis pela injunção não apenas os 
+direitos, liberdades e prerrogativas do artigo 5º ou 
+do 
+Título 
+II 
+(“Dos 
+Direitos 
+e 
+Garantias 
+Fundamentais”), mas também os “previstos em 
+qualquer dispositivo da Constituição.” 
+
+www.g7juridico.com.br
+STF – Exemplos:
+I) Fixação dos limites dos juros reais em 12% (CRFB/88, 
+Art. 192, § 3º) (MI 361);
+II) Reparação de natureza econômica aos cidadãos 
+impedidos de exercer atividade profissional específica 
+durante o regime militar (ADCT, Art. 8º, § 3º) (MI 284);
+III) Isenção de contribuição para a seguridade social de 
+determinadas entidades beneficentes (CRFB/88, Art. 195, 
+§ 7º) (MI 232).
+
+www.g7juridico.com.br
+VII) Objeto 
+(TJ/DFT 2015)
+- Mora inconstitucional;
+- Mora agendi x mora deliberandi;
+- 
+“Fenômeno 
+da 
+erosão 
+da 
+consciência 
+constitucional” (Karl Loewenstein).
+
+www.g7juridico.com.br
+ADO 
+- Ausência total ou parcial de norma;
+- Lei 9.868/99, Art. 12-B. A petição indicará: I - a 
+omissão inconstitucional total ou parcial quanto 
+ao cumprimento de dever constitucional de legislar 
+ou quanto à adoção de providência de índole 
+administrativa.
+
+www.g7juridico.com.br
+MI 
+- Ausência total ou parcial de norma;
+- Lei 13.300/2016, Art. 2º. Conceder-se-á mandado de 
+injunção sempre que a falta total ou parcial de norma 
+regulamentadora torne inviável o exercício dos direitos 
+e liberdades constitucionais e das prerrogativas 
+inerentes à nacionalidade, à soberania e à cidadania.
+Parágrafo 
+único. 
+Considera-se 
+parcial 
+a 
+regulamentação quando forem insuficientes as normas 
+editadas pelo órgão legislador competente.
+
+www.g7juridico.com.br
+VIII) Liminar 
+ADO 
+- Lei 9.868/99, Art. 12-F. Em caso de excepcional 
+urgência e relevância da matéria, o Tribunal, por 
+decisão da maioria absoluta de seus membros, 
+observado o disposto no art. 22, poderá conceder 
+medida cautelar, após a audiência dos órgãos ou 
+autoridades responsáveis pela omissão inconstitucional, 
+que deverão pronunciar-se no prazo de 5 (cinco) dias.
+
+www.g7juridico.com.br
+§ 1º. A medida cautelar poderá consistir na 
+suspensão da aplicação da lei ou do ato 
+normativo questionado, no caso de omissão 
+parcial, bem como na suspensão de processos 
+judiciais ou de procedimentos administrativos, 
+ou ainda em outra providência a ser fixada pelo 
+Tribunal.
+
+www.g7juridico.com.br
+MI 
+- STF - AC 124 AgR/PR: “Os pronunciamentos da 
+Corte são reiterados sobre a impossibilidade de se 
+implementar liminar em mandado de injunção [...] 
+AÇÃO 
+CAUTELAR
+- 
+LIMINAR.
+Descabe 
+o 
+ajuizamento 
+de 
+ação 
+cautelar 
+para 
+ter-se, 
+relativamente a mandado de injunção, a concessão 
+de medida acauteladora.”
+
+www.g7juridico.com.br
+IX) Decisão de mérito
+ADO
+ 
+- Ciência ao Poder competente (CRFB/88, Art. 
+103, § 2º; Lei 9.868/99, Art.12-H e §1º).
+
+www.g7juridico.com.br
+- 
+Lei 
+9.868/99, 
+Art. 
+12-H. 
+Declarada 
+a 
+inconstitucionalidade por omissão, com observância do 
+disposto no art. 22, será dada ciência ao Poder 
+competente 
+para 
+a 
+adoção 
+das 
+providências 
+necessárias.
+§ 1o Em caso de omissão imputável a órgão 
+administrativo, as providências deverão ser adotadas 
+no prazo de 30 (trinta) dias, ou em prazo razoável a 
+ser estipulado excepcionalmente pelo Tribunal, 
+tendo em vista as circunstâncias específicas do caso e 
+o interesse público envolvido.
+
+www.g7juridico.com.br
+- STF - ADI 3.682/MT: “4. Ação julgada procedente 
+para declarar o estado de mora em que se encontra 
+o Congresso Nacional, a fim de que, em prazo 
+razoável de 18 (dezoito) meses, adote ele todas 
+as providências legislativas necessárias ao 
+cumprimento do dever constitucional imposto 
+pelo art. 18, § 4º, da Constituição, devendo ser 
+contempladas as situações imperfeitas decorrentes 
+do estado de inconstitucionalidade gerado pela 
+omissão...
+
+www.g7juridico.com.br
+... Não se trata de impor um prazo para a atuação 
+legislativa do Congresso Nacional, mas apenas 
+da fixação de um parâmetro temporal razoável, 
+tendo em vista o prazo de 24 meses determinado 
+pelo Tribunal nas ADI n°s 2.240, 3.316, 3.489 e 
+3.689 para que as leis estaduais que criam 
+municípios ou alteram seus limites territoriais 
+continuem vigendo, até que a lei complementar 
+federal seja promulgada contemplando as realidades 
+desses municípios.”
+
+www.g7juridico.com.br
+- STF - ADO 25/DF: “O Tribunal, por unanimidade e 
+nos termos do voto do Relator, julgou procedente a 
+ação para declarar a mora do Congresso Nacional 
+quanto à edição da Lei Complementar prevista no 
+art. 91 do ADCT, fixando o prazo de 12 meses para 
+que seja sanada a omissão, vencido, no ponto, o 
+Ministro Marco Aurélio. Na hipótese de transcorrer in 
+albis o mencionado prazo, o Tribunal, por maioria, 
+deliberou que caberá ao Tribunal de Contas da 
+União:
+
+www.g7juridico.com.br
+a) fixar o valor do montante total a ser transferido 
+aos Estados-membros e ao DF, considerando os 
+critérios dispostos no art. 91 do ADCT para fixação 
+do montante a ser transferido anualmente, [...]; 
+b) calcular o valor das quotas a que cada um deles 
+fará jus, considerando os entendimentos entre os 
+Estados-membros e o Distrito Federal realizados no 
+âmbito do Conselho Nacional de Política Fazendária 
+– CONFAZ;...”
+
+www.g7juridico.com.br
+- STF - ADO 26 e MI 43.733/DF: A maioria entendeu 
+que houve omissão inconstitucional do Congresso 
+Nacional por não editar lei que criminalize atos de 
+homofobia e de transfobia. Reconheceu a mora do 
+Congresso Nacional para incriminar atos atentatórios a 
+direitos fundamentais dos integrantes da comunidade 
+LGBT e votou pelo enquadramento da homofobia e 
+da transfobia como tipo penal definido na Lei do 
+Racismo (Lei 7.716/1989) até que o Congresso 
+Nacional edite lei sobre a matéria. 
+
+www.g7juridico.com.br
+MI 
+ 
+- Correntes:
+ 
+ 
+I) Não concretista;
+ 
+ 
+II) Concretista:
+ 
+ 
+ 
+ 
+II.1) Direta (Geral ou individual);
+ 
+ 
+ 
+ 
+II.2) Intermediária (Geral ou individual);
+
+www.g7juridico.com.br
+Corrente não concretista
+- STF - MI 588/MS: “EMENTA: Mandado de 
+Injunção. Taxa de juros reais. Limite constitucional 
+de 12%. Mandado de injunção parcialmente deferido 
+para que se comunique ao Congresso Nacional a 
+mora em que se encontra na regulamentação do 
+artigo 192, § 3º da Constituição, cabendo-lhe tomar 
+as providências para suprir a omissão.
+
+www.g7juridico.com.br
+Corrente concretista individual
+- STF - MI 721: “...Tratando-se de processo 
+subjetivo, a decisão possui eficácia considerada a 
+relação jurídica nele revelada. [...] Inexistente a 
+disciplina específica da aposentadoria especial do 
+servidor, impõe-se a adoção, via pronunciamento 
+judicial, daquela própria aos trabalhadores em geral - 
+artigo 57, § 1º, da Lei nº 8.213/91.”
+
+www.g7juridico.com.br
+Corrente concretista geral
+- STF - MI 708/DF: “... Mandado de injunção 
+conhecido e, no mérito, deferido para, nos termos 
+acima especificados, determinar a aplicação das 
+Leis nos 7.701/1988 e 7.783/1989 aos conflitos e 
+às ações judiciais que envolvam a interpretação 
+do direito de greve dos servidores públicos 
+civis.”
+
+www.g7juridico.com.br
+Corrente concretista intermediária
+- STF - MI 232/RJ: “Mandado de injunção conhecido, 
+em parte, e, nessa parte, deferido para declarar-se o 
+estado de mora em que se encontra o Congresso 
+Nacional, a fim de que, no prazo de seis meses, 
+adote ele as providencias legislativas que se impõem 
+para o cumprimento da obrigação de legislar 
+decorrente do artigo 195, par. 7., da Constituição, sob 
+pena de, vencido esse prazo sem que essa 
+obrigação se cumpra, passar o requerente a 
+gozar da imunidade requerida.
+
+www.g7juridico.com.br
+I) Quanto ao tipo de injunção
+- Regra: 
+ 
+- 
+Corrente 
+concretista 
+intermediária 
+(Lei 
+13.300/2016, Art. 8º, I e II).
+
+www.g7juridico.com.br
+- Lei 13.300/2016, Art. 8o. Reconhecido o estado de 
+mora legislativa, será deferida a injunção para:
+I - determinar prazo razoável para que o impetrado 
+promova a edição da norma regulamentadora;
+II - estabelecer as condições em que se dará o 
+exercício dos direitos, das liberdades ou das 
+prerrogativas reclamados ou, se for o caso, as 
+condições em que poderá o interessado promover 
+ação própria visando a exercê-los, caso não seja 
+suprida a mora legislativa no prazo determinado.
+
+www.g7juridico.com.br
+- Exceção: 
+ 
+- Corrente concretista direta (Lei 13.300/2016, 
+Art. 8º, parágrafo único).
+- Lei 13.300/2016, Art. 8o, Parágrafo único. Será 
+dispensada a determinação a que se refere o 
+inciso I do caput quando comprovado que o 
+impetrado deixou de atender, em mandado de 
+injunção anterior, ao prazo estabelecido para a 
+edição da norma.
+
+www.g7juridico.com.br
+II) Quanto à eficácia subjetiva:
+(FGV - TJ/PE 2022)
+- Regra: 
+ 
+- “Inter partes” (Corrente concretista individual);
+=> Relator: extensão dos efeitos (TJ/ES 2023).
+
+www.g7juridico.com.br
+- Lei 13.300/2016, Art. 9o. A decisão terá eficácia 
+subjetiva limitada às partes e produzirá efeitos até 
+o advento da norma regulamentadora.
+[...]
+§ 2o. Transitada em julgado a decisão, seus efeitos 
+poderão ser estendidos aos casos análogos por 
+decisão monocrática do relator.
+
+www.g7juridico.com.br
+- Exceção: 
+ 
+- 
+“Ultra 
+partes” 
+(Corrente 
+concretista 
+transindividual);
+ 
+- “erga omnes” (Corrente concretista geral). 
+ 
+
+www.g7juridico.com.br
+- Lei 13.300/2016, Art. 9º, § 1o.
+Poderá ser 
+conferida eficácia ultra partes ou erga omnes à 
+decisão, quando isso for inerente ou indispensável 
+ao exercício do direito, da liberdade ou da 
+prerrogativa objeto da impetração.
+
+www.g7juridico.com.br
+III) Quanto ao aspecto temporal
+- Regra: 
+ 
+- “Pro futuro” (Lei 13.300/2016, Art. 8º, I);
+- Exceção:
+ 
+ 
+- “Ex nunc” (Lei 13.300/2016, Art. 8º, parágrafo 
+único).
+
+www.g7juridico.com.br
+Possibilidade de revisão da decisão
+- Lei 13.300/2016, Art. 10. Sem prejuízo dos efeitos 
+já produzidos, a decisão poderá ser revista, a 
+pedido 
+de 
+qualquer 
+interessado, 
+quando 
+sobrevierem 
+relevantes 
+modificações 
+das 
+circunstâncias de fato ou de direito.
+Parágrafo único. A ação de revisão observará, no 
+que couber, o procedimento estabelecido nesta Lei.
+
+www.g7juridico.com.br
+Efeitos da norma superveniente
+- 
+Lei 
+13.300/2016, 
+Art. 
+11. 
+A 
+norma 
+regulamentadora 
+superveniente 
+produzirá 
+efeitos ex nunc em relação aos beneficiados por 
+decisão transitada em julgado, salvo se a aplicação 
+da norma editada lhes for mais favorável.
+Parágrafo único. Estará prejudicada a impetração 
+se a norma regulamentadora for editada antes da 
+decisão, caso em que o processo será extinto sem 
+resolução de mérito.

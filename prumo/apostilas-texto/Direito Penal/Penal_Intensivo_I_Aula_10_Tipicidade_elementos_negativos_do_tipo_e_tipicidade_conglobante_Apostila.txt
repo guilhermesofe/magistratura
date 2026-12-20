@@ -1,0 +1,497 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+INTENSIVO I 
+CLEBER MASSON 
+DIREITO PENAL 
+AULA 10 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário: 
+Tipicidade  
+Evolução doutrinária 
+Teoria dos elementos negativos do tipo 
+Tipicidade conglobante  
+Adequação típica  
+Tipo Penal  
+Espécies  
+Funções do tipo penal  
+Estrutura do tipo legal  
+Classificação  
+Dolo 
+ 
+ 
+Bloco 1 
+TIPICIDADE  
+ 
+1. Conceito  
+A tipicidade é elemento do fato típico. 
+A tipicidade está presente em todo e qualquer crime.  
+ 
+Modernamente, fala-se em tipicidade penal, a qual é formada pela soma da tipicidade formal com a tipicidade 
+material.  
+ 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+Tipicidade penal = tipicidade formal + tipicidade material. 
+ 
+ 
+ Tipicidade formal é o juízo de adequação/juízo de subsunção entre o fato e a norma. É por meio da 
+tipicidade formal que se apura se o fato praticado na vida real se amolda ao modelo de crime descrito 
+na norma penal.  
+ 
+ Tipicidade material é a lesão ou o perigo de lesão ao bem jurídico. Neste caso, é necessário analisar 
+se o fato praticado pelo agente é capaz de lesar ou se ele lesionou o bem jurídico penalmente tutelado.  
+Exemplo: princípio da insignificância ao furtar garrafa de água. 
+ 
+ 2. Evolução doutrinária  
+No Direito Romano, a tipicidade era tão somente o corpus delicti. 
+O corpus delicti era compreendido como o conjunto de vestígios materiais do crime, deixados pelo agente. 
+Exemplo: “A” matou “B”. O corpo de “B” é o corpo de delito, ou seja, era o crime em si. 
+ 
+Na Alemanha, Ernst Von Beling cria, em 1906, a chamada fase da independência do tipo. Ele foi o primeiro a 
+separar o crime em seus elementos: fato típico, ilicitude, culpabilidade. 
+ 
+Posteriormente, em 1915, Max Ernst Mayer aprimorou a teoria de Beling.  
+Em 1915, Max Ernst Mayer criou a chamada de teoria indiciária ou teoria da ratio cognoscendi.  
+ De acordo com essa teoria, a tipicidade passa a ser encarada como um indício da ilicitude. 
+ Se o fato é típico, presume-se que ele também é ilícito.  
+ A teoria indiciária proporciona uma presunção relativa - iuris tantum -, admitindo prova em sentido 
+contrário (presença de uma excludente de ilicitude).  
+ Essa teoria tem, como grande mérito, a inversão do ônus da prova no tocante às excludentes da 
+ilicitude. À acusação, cabe apenas a prova de que o agente praticou um fato típico, sendo a ilicitude 
+presumida.  
+Ex.: Se A mata B, presume-se que matou de forma ilícita. Desse modo, ao MP cabe a prova de que “A” 
+matou “B”, não sendo necessário provar que “A” não estava em legítima defesa, em estado de 
+necessidade, no exercício regular de direito ou no estrito cumprimento do dever legal. 
+Se a defesa arguir uma excludente da ilicitude, tem o ônus da prova de sua alegação. 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+ Essa teoria ainda é a preferida no mundo todo. 
+ 
+Ainda na Alemanha, no ano de 1931, Edmund Mezger criou a fase da tipicidade como essência da ilicitude. 
+ Essa teoria é também chamada de ratio essendi. 
+ Nesse contexto, surge a chamada “ilicitude tipificada”. Neste caso, tipicidade e ilicitude se unem de 
+forma inseparável. 
+ Nessa fase, há a afirmação de que a tipicidade não pode existir sem a ilicitude, surgindo a figura do 
+injusto penal (fato típico e ilícito). 
+ Em suma: Segundo o autor, a tipicidade e a ilicitude se fundem em um único elemento. Assim, todo 
+fato típico é também ilícito. 
+ 
+3. Teoria dos elementos negativos do tipo  
+Essa teoria foi criada pelo alemão Hellmuth von Weber, o qual cria o chamado tipo total de injusto.  
+ 
+ Para essa teoria, as excludentes da ilicitude integram o tipo penal como seus elementos negativos.  
+ As excludentes da ilicitude estão implicitamente previstas em todos os tipos penais, como elementos 
+negativos. 
+ Se essa teoria fosse adotada pelo CP, o artigo 121 teria a seguinte redação: “Matar alguém, salvo em 
+estado de necessidade, em legítima defesa, no exercício regular de direito ou no estrito cumprimento 
+do dever legal”. 
+ 
+Bloco 2 
+ 
+4. Tipicidade conglobante  
+Essa teoria foi criada pelo argentino Eugenio Raúl Zaffaroni. 
+ 
+A tipicidade conglobante é a junção da tipicidade legal com a antinormatividade.   
+Fórmula:  
+Tipicidade conglobante = tipicidade legal + antinormatividade 
+ 
+ A tipicidade legal é equivalente à tipicidade penal. 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+ Antinormatividade é a contrariedade do fato perante o ordenamento jurídico como um todo. Para se 
+falar em tipicidade conglobante, não basta a violação da norma penal, é necessária a violação do 
+ordenamento jurídico como um todo.  
+ 
+Exemplo: Concedida a ordem de busca e apreensão de um bem pelo juiz, o oficial de justiça comparece à 
+residência do devedor e apreende um bem, com a sua posterior entrega a um depositário. Esse oficial de 
+justiça está praticando um fato típico definido como furto, subtraindo para outrem (credor) uma coisa alheia 
+móvel. Porém, está acobertado por uma excludente da ilicitude: estrito cumprimento do dever legal.  
+ 
+Exemplo 2: imagine que o Brasil adotasse a pena de morte e um carrasco fosse encarregado de aplicar as 
+injeções letais aos condenados. Agindo desse modo, o carrasco está acobertado por uma excludente da 
+ilicitude: estrito cumprimento do dever legal.  
+ 
+Observação: analisando os exemplos acima pela sistemática brasileira, o fato seria típico, porém lícito. 
+Zaffaroni, entretanto, afirma que tal fato não poderia ser típico, pois a tipicidade deve englobar a 
+antinormatividade como um todo. 
+ 
+Zaffaroni, basicamente, antecipa a análise da ilicitude.  
+ 
+5. Adequação típica: conceito e espécies  
+Adequação típica, nada mais é do que a tipicidade formal colocada em prática, isto é, verificar se o fato 
+praticado pelo agente se amolda ao modelo de crime previsto na lei penal.  
+ 
+A adequação típica pode ser imediata ou mediata.  
+ 
+a) adequação típica imediata ou de subordinação imediata. 
+O fato praticado pelo agente se enquadra diretamente na norma penal. Não há necessidade de utilização de 
+nenhuma outra norma.  
+ 
+Ex.: “A” saca um revólver e mata “B”. O fato praticado por “A” se encaixa diretamente no artigo 121 do CP 
+(não é necessária nenhuma outra norma).  
+  
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+b) adequação típica mediata ou de subordinação mediata/ampliada ou por extensão 
+O fato praticado pelo agente não se encaixa diretamente na norma penal, havendo necessidade de utilização 
+de uma outra norma, a qual é chamada de norma de extensão da tipicidade ou norma complementar da 
+tipicidade.   
+ 
+Existem três normas de extensão da tipicidade no Código Penal: 
+  
+i. Tentativa:  
+ 
+CP, art. 14: “Diz-se crime: (...) II- tentado, quando, iniciada a execução, não se consuma por circunstâncias 
+alheias à vontade do agente".  
+ 
+Exemplo: imagine que “A” atira em “B” com a intenção de matá-lo, mas “C” socorre a vítima a tempo de salvá-
+la. Neste caso, “A” iniciou a execução do crime e não o consumou por circunstâncias alheias à sua vontade. 
+ Neste caso, não é possível aplicar diretamente o art. 121 do CP. O tipo penal do homicídio não abrange 
+a conduta de tentar matar alguém.  
+ Tomando por base o crime de homicídio simples, no caso do exemplo, o agente seria denunciado pelo 
+art. 121, caput, c/c o art. 14, II, ambos do Código Penal. 
+ O art. 14, II, CP é uma norma de extensão temporal da tipicidade, pois permite a aplicação da lei penal 
+a um momento anterior ao da consumação. 
+ 
+ii. Art. 29, caput, do Código Penal:  
+ 
+CP, art. 29, caput: "Quem, de qualquer modo, concorre para o crime incide nas penas a este cominadas, na 
+medida de sua culpabilidade".  
+ 
+Essa norma de extensão é utilizada para o concurso de pessoas na modalidade participação. 
+ Autor = é aquele que executa o núcleo do tipo. 
+ Partícipe = é aquele que concorre de qualquer modo para o crime, sem executar o núcleo do tipo. 
+ 
+Exemplo: No crime de homicídio, o partícipe não pratica o núcleo do tipo, ou seja, ela não mata a vítima. O 
+partícipe instiga, induz ou auxilia na prática do crime. 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+Imagine que “A” emprestou uma arma a “B” para matar “C”. “B” mata “C”. Nesse caso, para “B”, a adequação 
+típica é imediata. Para “A” (partícipe), isso não ocorre diretamente.  
+ 
+No exemplo dado, “B” é autor e será denunciado pelo art. 121, caput, CP. 
+Para “A” (partícipe), o art. 121 do CP não se aplica diretamente. Tomando por base o crime de homicídio 
+simples, o agente seria denunciado pelo art. 121, caput, c/c o art. 29, caput, ambos do Código Penal. 
+ 
+O art. 29, caput, CP é norma de extensão pessoal da tipicidade. É dita pessoal porque permite a aplicação da 
+lei penal a pessoas diversas dos autores.  
+ 
+iii. Art. 13 (...) , § 2º, do Código Penal  
+ 
+CP, art. 13, §2º: “A omissão é penalmente relevante quando o omitente devia e podia agir para evitar o 
+resultado. O dever de agir incumbe a quem:  
+a) tenha por lei obrigação de cuidado, proteção ou vigilância;  
+b) de outra forma, assumiu a responsabilidade de impedir o resultado;   
+c) com seu comportamento anterior, criou o risco da ocorrência do resultado. Omissão penalmente relevante 
+é norma de extensão da própria conduta, ou seja, para quem tem o dever de agir, aquela conduta que 
+originariamente só era praticada por ação pode também ser praticada por omissão.” 
+ 
+Normalmente, quem mata, faz isso por ação. Entretanto, quem tem o dever de agir para evitar o resultado 
+também pode matar por omissão. 
+ 
+O art. 13, §2º, CP, é norma de extensão de conduta. Isso significa que aquela conduta que, em um primeiro 
+momento, só poderia ser cometida por ação, para quem tem o dever de agir também pode ser praticada por 
+omissão (extensão da conduta criminosa). 
+ 
+Bloco 3 
+ 
+TIPO PENAL 
+ 
+1. Conceito 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+Tipo penal é o modelo genérico e abstrato, previsto na norma penal e descritivo da conduta criminosa ou da 
+conduta permitida. 
+ 
+ O tipo penal não se confunde com a tipicidade.  
+• 
+O tipo penal é o fruto da imaginação do legislador.  
+• 
+A tipicidade é a análise efetuada pelo aplicador do direito. É a operação pela qual o aplicador 
+verificará se a conduta do agente se enquadra à conduta criada pelo legislador. 
+ 
+2. Espécies 
+ 
+a) Tipo incriminador ou tipo legal: é aquele que descreve uma conduta criminosa. 
+ 
+b) Tipo permissivo ou justificador: é aquele que descreve uma conduta permitida.  
+Exemplo: art. 23 do CP . 
+ 
+3. Funções do tipo legal 
+ 
+a) Garantia 
+Franz von Liszt dizia que “o Código Penal é a magna carta do delinquente”.  
+Muito mais do que incriminar condutas, o tipo incriminador tem a finalidade de proteger as pessoas do arbítrio 
+do Estado. Assim sendo, o Estado somente pode punir alguém se essa pessoa praticar fato previsto em lei 
+como crime ou contravenção penal. Todos os demais comportamentos são livres aos seres humanos. 
+ 
+b) Fundamentadora 
+A existência de um tipo penal fundamenta o direito de punir do Estado. 
+ 
+ O direito de punir do Estado está fundamentado pela prática de conduta prevista em lei como 
+criminosa. 
+ 
+c) Seletiva 
+O tipo penal tem o papel relevante de selecionar as condutas que merecem ser suscetíveis de punição pelo 
+Direito Penal. 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+Dentre todos os comportamentos que o indivíduo pode praticar, o legislador indica quais são os 
+comportamentos que o Direito Penal não tolera (tipo penal). 
+ 
+d) Indiciária da ilicitude  
+O professor dá como exemplo um caso de 2018, que gerou a criação do crime de importunação sexual. 
+ 
+A partir do momento em que o legislador prevê um fato como típico, se o agente pratica aquela conduta, 
+presume-se que o fato típico também é ilícito. 
+ 
+4. Estrutura do tipo legal 
+O tipo penal define o crime e a pena (tipo incriminador). 
+ 
+A criação do tipo legal tem como ponto de partida o núcleo, ou seja, o verbo do tipo penal (exemplo: matar, 
+subtrair, constranger etc.). A esse núcleo, o legislador acrescenta elementos (elementares). 
+ 
+Os elementos/elementares são divididos em: 
+a) Objetivos/descritivos: são aqueles que exprimem um juízo de certeza. Eles não dependem de valoração 
+para serem compreendidos. Esse elemento não envolve a esfera anímica do agente. 
+Exemplo: a palavra “alguém” no crime de homicídio – todos entendem “alguém” é uma pessoa, não sendo 
+necessário realizar valoração. 
+ 
+b) Subjetivos: são aqueles que dizem respeito à esfera anímica do agente – finalidade especial. 
+O elemento subjetivo vai além do dolo e tem relação com o especial fim de agir do indivíduo buscado pelo 
+agente.  
+ 
+O dolo recai sobre o núcleo do tipo e o elemento específico trata da finalidade especial buscada pelo agente. 
+Exemplo: no crime de furto, o dolo é subtrair a coisa e o elemento subjetivo específico é o subtrair para si ou 
+para outrem (animus rem sibi habendi - ânimo de assenhoreamento definitivo). 
+Bloco 4 
+ 
+c) Normativos: são aqueles cuja compreensão reclama juízo de valor por parte do intérprete da lei penal. 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+Os elementos normativos são subdivididos em: 
+c.1. Jurídicos: são aqueles cuja compreensão depende de análise de um conceito fornecido pelo Direito. 
+Exemplo: conceito de “funcionário público”. 
+ 
+c.2. Culturais, morais ou extrajurídicos: são aqueles envolvem conceitos de outras áreas do conhecimento. 
+Exemplo: “ato obsceno”. 
+Se uma pessoa fica nua na praia de nudismo não há ato obsceno, mas pode ser considerado se a praia for de 
+livre acesso de pessoas e crianças – o mesmo ocorre com o fato de urinar em via pública.  
+ 
+d) Modais: essa classificação não é aceita pela maior parte da doutrina porque, na verdade, eles se encaixam 
+nas classificações anteriores. 
+ 
+Os elementos modais são aqueles que dizem respeito ao tempo, local e modo de execução do crime. 
+ 
+Exemplo de crime modal: art. 123, CP – crime de infanticídio - como o crime deve ser praticado “durante o 
+parto ou logo após”, Só há crime se a mãe mata o próprio filho durante o parto ou logo após (condição de 
+tempo). 
+ 
+CP, art. 123: “Matar, sob a influência do estado puerperal, o próprio filho, durante o parto ou logo após: 
+Pena - detenção, de dois a seis anos.” 
+ 
+Observação: 
+Quando o tipo penal possui núcleo e elementos, nós estamos diante do tipo fundamental. Em alguns casos, 
+há as circunstâncias. 
+ 
+As circunstâncias são dados que se agregam ao tipo fundamental para aumentar ou diminuir a pena (exemplo: 
+qualificadoras, privilégios, causas de aumento ou diminuição da pena). 
+ 
+Exemplo: “Matar” é o núcleo. “Alguém” é o elemento. O motivo fútil é uma circunstância. 
+ 
+5. Classificação doutrinária do tipo penal 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+5.1. Tipo normal e tipo anormal 
+- Tipo normal: é aquele que, além do núcleo, contém somente com elementos objetivos.  
+ 
+- Tipo anormal: é aquele que, além do núcleo e elementos objetivos, também tem elementos subjetivos e/ou 
+normativos.  
+ 
+ A doutrina afirma que, no finalismo penal, todo tipo é anormal. Isso porque o dolo e a culpa são 
+elementos subjetivos e estão na conduta.  
+ 
+5.2. Tipo fechado e tipo aberto 
+- Tipo fechado/cerrado: é aquele que contém descrição detalhada/completa/minuciosa da conduta criminosa. 
+Exemplo: furto simples. 
+ 
+- Tipo aberto: é aquele que não contém descrição detalhada/completa da conduta criminosa. 
+Exemplo: ato obsceno 
+O tipo aberto contempla alguns elementos normativos, ou seja, a compreensão do tipo aberto depende de 
+juízo de valor. 
+ 
+Os crimes culposos, em regra, estão contidos em tipos penais abertos. 
+Exemplo: homicídio culposo (análise da existência de imprudência, negligência ou imperícia, se há violação ao 
+dever objetivo de cuidado etc.).  
+ 
+5.3. Tipo simples e tipo misto (alternativo e cumulativo) 
+- Tipo simples: é aquele que contém um único núcleo. 
+Exemplo: homicídio (núcleo: matar), furto (núcleo: subtrair). 
+ 
+- Tipo misto: é aquele que contém dois ou mais núcleos e pode ser: 
+a) alternativo ou crime de ação múltipla ou crime de conteúdo variado: é aquele que contém dois ou mais 
+núcleos e a prática de dois ou mais desses núcleos contra o mesmo objeto material caracteriza um único crime. 
+Exemplo: tráfico de drogas – o art. 33, caput, da Lei 11.343/2016 possui 18 núcleos.  
+ 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+Lei 11.343/2006, art. 33, caput: “Importar, exportar, remeter, preparar, produzir, fabricar, adquirir, vender, 
+expor à venda, oferecer, ter em depósito, transportar, trazer consigo, guardar, prescrever, ministrar, entregar 
+a consumo ou fornecer drogas, ainda que gratuitamente, sem autorização ou em desacordo com 
+determinação legal ou regulamentar:” 
+ 
+Obs.: Se as condutas são praticadas contra objetos materiais diversos, há concurso de crimes. 
+Exemplo: importar cocaína, guardar maconha e vender heroína – nesse caso, são três crimes distintos. 
+ 
+b) cumulativo: contém dois ou mais núcleos e a prática de dois ou mais núcleos caracteriza concurso de 
+crimes. 
+Exemplo: art. 242, CP - se o agente pratica dois ou mais núcleos desse artigo, ele responde por todos eles. 
+ 
+CP, art. 242, caput: “Dar parto alheio como próprio; registrar como seu o filho de outrem; ocultar recém-
+nascido ou substituí-lo, suprimindo ou alterando direito inerente ao estado civil:” 
+ 
+5.4. Tipo congruente e tipo incongruente 
+- Tipo congruente: é aquele em que há perfeita coincidência entre a vontade do agente e o resultado 
+produzido. 
+Exemplo: crime doloso consumado – “matar alguém” – o agente mata a vítima e o crime se consuma. 
+ 
+- Tipo incongruente é aquele em que não há coincidência entre a vontade do agente e o resultado produzido 
+(o resultado que o agente pretendia produzir). 
+Exemplo: crime culposo - o agente queria dirigir o carro em alta velocidade, mas acabou matando alguém; 
+crimes tentados – o agente quer matar alguém, atira e não consegue o resultado protendido).  
+ 
+Bloco 5 
+ 
+5.5. Tipo preventivo 
+O tipo preventivo cria o chamado “crime obstáculo”. 
+ 
+O crime obstáculo é aquele em que o legislador incrimina de forma autônoma um ato que, isoladamente 
+considerado, representaria a mera preparação de outro crime. 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+Exemplo: petrechos para a falsificação de moeda (art. 291, CP), porte ilegal de arma de fogo. 
+ 
+DOLO 
+1. Introdução 
+No Finalismo Penal, o dolo integra a conduta (que, por sua vez, integra o fato típico). A ausência do dolo leva 
+à atipicidade do fato. 
+No Finalismo Penal, o dolo é natural, pois independe da consciência da ilicitude.  
+ 
+No sistema clássico e neoclássico, o dolo está na culpabilidade. Trata-se de dolo normativo, pois traz, em seu 
+interior, a consciência atual da ilicitude. 
+ 
+O dolo é a consciência e vontade de realizar os elementos do tipo penal. 
+ 
+O dolo é o elemento psicológico da conduta. 
+ 
+2. Teorias do dolo 
+Existem três teorias que buscam explicar o que precisa existir para a configuração do dolo. 
+ 
+a) Representação: para a existência do dolo, basta a previsão do resultado. 
+O CP, no tocante ao dolo, não adota esta teoria. Ela é adotada no tocante à culpa consciente. 
+ 
+b) Vontade: para essa teoria, o agente deve prever o resultado e querer produzi-lo resultado. 
+ 
+c) Consentimento/assentimento/anuência: para essa teoria, existe o dolo quando o agente assume o risco 
+de produzir o resultado (essa teoria complementa a teoria da vontade). 
+ 
+O Brasil adota a teoria da vontade, complementada pela teoria do consentimento – art. 18, I, CP. 
+ 
+CP, Art. 18, I. “Diz-se o crime: (Redação dada pela Lei nº 7.209, de 11.7.1984) 
+Crime doloso (Incluído pela Lei nº 7.209, de 11.7.1984) 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+I - doloso, quando o agente quis o resultado ou assumiu o risco de produzi-lo;(Incluído pela Lei nº 7.209, de 
+11.7.1984)” 
+ 
+3. Elementos do dolo 
+O dolo possui 2 elementos: consciência e vontade. 
+ 
+- Elemento cognitivo/intelectual: é o conhecimento da situação fática. A falta do conhecimento caracteriza o 
+erro de tipo, que exclui o dolo. 
+ 
+- Elemento volitivo: é a vontade.  
+O agente sabe o que está fazendo e quer ou assume o risco de produzir o resultado. 
+ 
+4. Espécies de dolo 
+ 
+4.1. Dolo natural (incolor ou avalorado) e dolo normativo (colorido ou valorado) 
+O dolo natural é o dolo finalista, aquele que independe da consciência da ilicitude. Ele também é chamado de 
+dolo incolor, avalorado (Sistema Finalista - dolo sem consciência da ilicitude). 
+  
+O dolo normativo é o dolo do sistema clássico. Ele reclama a consciência da ilicitude do fato e é chamado de 
+colorido ou valorado. 
+ 
+4.2. Dolo direto e dolo indireto  
+O dolo direto também é chamado de determinado, intencional, incondicionado e imediato. Nele, a vontade 
+do agente é dirigida a um resultado determinado.  
+Exemplo: o agente quer matar “A” e dá mais de 40 facadas na vítima. 
+ 
+O dolo indireto também é chamado de indeterminado e se subdivide em: 
+a) dolo alternativo: o agente quer produzir, com igual intensidade, um ou outro resultado. 
+Exemplo:  “A” pega o revólver e atira na vítima que está a 30 metros, com a intenção de matá-la ou ao menos 
+feri-la.  
+  
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+No exemplo acima, se o agente atira e mata a vítima, ele responde pelo crime de homicídio consumado. 
+Contudo, ele responde por tentativa de homicídio se apenas fere a vítima. 
+ 
+Assim, no dolo alternativo, o agente sempre vai responder pelo crime mais grave consumado ou tentado. 
+ 
+b) dolo eventual: o agente não quer o resultado, mas assume o risco de produzi-lo.  
+Quando um crime é doloso, o legislador, via de regra, admite dolo direto e o dolo eventual. Exceção: 
+receptação simples (art. 180, caput). 
+ 

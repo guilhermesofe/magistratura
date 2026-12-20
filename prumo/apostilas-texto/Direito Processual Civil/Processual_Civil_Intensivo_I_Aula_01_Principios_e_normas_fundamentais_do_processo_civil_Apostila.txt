@@ -1,0 +1,1841 @@
+ 
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+ DIREITO PROCESSUAL CIVIL 
+FERNANDO GAJARDONI 
+AULA 1 
+ 
+ 
+ ROTEIRO DE AULA 
+ 
+ 
+Tema: Princípios e Normas Fundamentais 
+ 
+ 
+  
+Sumário 
+ 
+1. Instrumentalismo, cooperativismo, neoprocessualismo, (ultra)garantismo 
+2. Normas jurídicas: normas princípios e normas regras 
+3. Dimensões (das normas) princípios 
+4. Classificação dos princípios processuais 
+5. Princípios gerais/genéricos ou fundamentais no CPC 
+5.1. Demanda/inércia/dispositivo e impulso oficial (2º, CPC) 
+5.2. Princípio da ação/do acesso à justiça/inafastabilidade do controle judicial 
+5.3. Razoabilidade temporal (4º CPC e 5º, LXXVIII, CF) – dupla previsão normativa 
+5.4. Boa-fé (5º CPC) (422 CC) (elevação a princípio) 
+5.5. Cooperação (6º, CPC) 
+5.6. Isonomia (7º, CPC e 5º, caput, e I, CF) 
+5.7. Contraditório (9º e 10, NCPC) 
+5.8. Publicidade e motivação (11, CPC e 5º, LX e 93, IX, CF 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+ 
+Bloco de Abertura 
+ 
+O professor Fernando Gajardoni inicia o bloco se apresentando como professor de Direito 
+Processual Civil do curso Intensivo I no G7 Jurídico. Ele dá as boas-vindas aos alunos e explica que 
+os três objetivos do bloco de abertura são: apresentar o professor, detalhar a estrutura e a carga 
+horária do curso e indicar bibliografias complementares. 
+Fernando Gajardoni é professor de Direito Processual Civil, Processo Coletivo e Prática de Sentença 
+Cível no G7 Jurídico, além de lecionar na Faculdade de Direito Processual Civil de Ribeirão Preto da 
+USP. Atuando como juiz de direito no Estado de São Paulo desde 1998, ele acumula vasta 
+experiência em cursos preparatórios para concursos públicos desde 2004, integrando a equipe do 
+G7 Jurídico desde 2016. 
+O curso Intensivo I possui 45 horas, divididas em 18 aulas, abrangendo desde a Teoria Geral do 
+Processo até a fase de cumprimento de sentença. O conteúdo do Intensivo II, mais extenso, inclui 
+temas como procedimentos especiais, execução de títulos extrajudiciais, recursos e ações, entre 
+outros. 
+Embora as aulas sejam completas, o professor sugere manuais de apoio para aprofundamento, 
+como o “Comentários ao Código de Processo Civil” - Fernando Gajardoni, Luiz Dellore, Andre Roque 
+e Zulmar Oliveira Jr (Grupo Gen), o “Curso Avançado de Processo Civil” - de Luiz Rodrigues Wambier 
+e Eduardo Talamini (Editora Revista dos Tribunais), e o “Manual de Direito Processual Civil” - de 
+Renato Montans de Sá (Editora Saraiva). Os alunos são incentivados a escolher o material que 
+melhor se adeque ao seu perfil. 
+O professor finaliza desejando um curso produtivo e colocando-se à disposição para dúvidas, 
+comentários e sugestões. Ele reforça o compromisso em ajudar os alunos a alcançarem seus 
+objetivos e a aprovação nos concursos. Bons estudos! 
+ 
+
+ 
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+ 
+Bloco 1 
+ 
+1. Instrumentalismo, cooperativismo, neoprocessualismo, (ultra)garantismo – interpretação CPC 
+cf. CF (1º CPC) (arts. 8º CPC, 1º/3º CF e 5º LINDB) 
+No campo do direito processual, destacam-se várias correntes de pensamento, como o 
+instrumentalismo (foco na funcionalidade do processo), cooperativismo (processo como uma 
+relação de colaboração entre as partes e o juiz), neoprocessualismo (reinterpretação das regras 
+processuais à luz dos valores constitucionais) e (ultra)garantismo (proteção ampla dos direitos 
+fundamentais no processo). 
+Embora não seja nosso objetivo analisar cada uma dessas correntes de forma isolada, nesse 
+momento do curso, é essencial destacar um ponto de convergência fundamental entre elas: todas 
+afirmam que o processo civil deve ser interpretado e aplicado com base em uma leitura 
+constitucional. Em outras palavras, o processo civil não existe de forma isolada ou autônoma, mas 
+está intrinsecamente ligado à ordem constitucional, à qual deve respeito e obediência. 
+Essa visão reflete uma abordagem profundamente influenciada pela teoria kelseniana, que reforça 
+a primazia da Constituição como fundamento de validade para todo o ordenamento jurídico, 
+incluindo o processo civil. Assim, compreender os princípios e normas fundamentais do CPC requer 
+essa perspectiva constitucional como ponto de partida. 
+O artigo 1º do CPC expressa claramente essa relação: 
+“O processo civil será ordenado, disciplinado e interpretado conforme os valores e as normas 
+fundamentais estabelecidos na Constituição da República Federativa do Brasil, observando-se as 
+disposições deste Código”. 
+Esse dispositivo reforça que o processo civil deve respeitar e refletir os princípios constitucionais, e 
+qualquer interpretação em desacordo com a CF viola sua essência normativa. 
+ 
+ 
+
+ 
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+ 
+De forma semelhante, o artigo 8º do CPC prevê: 
+"Ao aplicar o ordenamento jurídico, o juiz atenderá aos fins sociais e às exigências do bem comum, 
+resguardando e promovendo a dignidade da pessoa humana e observando a proporcionalidade, a 
+razoabilidade, a legalidade, a publicidade e a eficiência." 
+O artigo 8º do Código de Processo Civil (CPC), inserido entre as normas fundamentais do processo, 
+estabelece uma correspondência clara com os artigos 1º e 3º da Constituição Federal (CF) e o artigo 
+5º da Lei de Introdução às Normas do Direito Brasileiro (LINDB). 
+Essa correspondência ocorre porque o artigo 8º do CPC reforça que o juiz, ao aplicar o ordenamento 
+jurídico, deve atender aos fins sociais e às exigências do bem comum. Além disso, o dispositivo 
+destaca a importância de resguardar e promover a dignidade da pessoa humana, observando os 
+princípios constitucionais da proporcionalidade, razoabilidade, legalidade, publicidade e eficiência. 
+Ao incluir esses valores, o artigo 8º do CPC reafirma os principais objetivos e fundamentos da 
+República Federativa do Brasil, expressos nos artigos 1º e 3º da CF. Ele também reforça a orientação 
+do artigo 5º da LINDB, que exige que o direito seja interpretado e aplicado de forma a atender aos 
+fins sociais e às necessidades do bem comum. 
+ 
+2. Normas jurídicas: normas princípios e normas regras 
+A norma jurídica é o resultado da interpretação do ordenamento jurídico. Enquanto o texto legal 
+consiste nas disposições formais que compõem o ordenamento, a norma jurídica surge como o 
+comando normativo extraído desse texto após sua interpretação. Portanto, texto legal e norma 
+jurídica não são sinônimos; o texto legal serve apenas como ponto de partida para a formulação da 
+norma jurídica. 
+→ Texto Legal: Disposições formais do ordenamento jurídico, base escrita do direito. 
+→ Norma Jurídica: Comando normativo interpretado a partir do texto legal, orientando 
+condutas e direitos. 
+→ Relação: O texto legal é o ponto de partida; a norma jurídica é o resultado da interpretação, 
+não sendo sinônimos. 
+
+ 
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+ 
+NORMAS PRINCÍPIOS X NORMAS REGRAS 
+ 
+NORMAS PRINCÍPIOS 
+Comandos genéricos e abstratos extraídos da interpretação do ordenamento jurídico. Oferecem 
+pautas amplas e orientadoras, adaptáveis conforme o tempo e o local. Exemplo: Princípios da 
+legalidade, moralidade, eficiência, contraditório. 
+A interpretação pode evoluir com a sociedade. Exemplo: O princípio da moralidade, antes 
+interpretado de forma mais permissiva, hoje exclui práticas como nepotismo. No entanto, essa 
+evolução interpretativa pode ter como efeito colateral a geração de insegurança devido à sua 
+amplitude. 
+Geralmente, os princípios são expressamente positivados, embora também possam ser implícitos. 
+Um exemplo disso é o princípio da non reformatio in pejus.  No processo penal, há previsão expressa 
+no CPP, enquanto no processo civil é implícito, derivado da boa-fé. Esse princípio assegura que 
+recorrer não agrave a situação do recorrente, respeitando a previsibilidade e confiança no processo.  
+Quando princípios colidem, busca-se ponderação para equilibrar valores para determinar qual 
+princípio deve prevalecer sem, no entanto, anular completamente os demais. Um exemplo envolve 
+o conflito entre o princípio da intimidade, que protege a privacidade, e o princípio da proteção 
+integral das crianças, que assegura o bem-estar dos menores. Em casos como o uso de provas ilícitas 
+em processos de divórcio, pode-se admitir a prova excepcionalmente para proteger os direitos das 
+crianças, responsabilizando civil e criminalmente quem produziu a prova ilícita. 
+
+ 
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+ 
+Por fim alguns exemplos de normas princípio: o princípio do devido processo legal, o princípio da 
+prova ilícita e o princípio da boa-fé. Vale destacar que esses princípios não estão restritos à 
+Constituição Federal; eles também aparecem em outras legislações, como o Código de Processo 
+Civil, que consagra a boa-fé como norma princípio.  
+NORMAS REGRAS 
+As normas regra têm características específicas que as diferenciam das normas princípio. Enquanto 
+estas últimas são abstratas e genéricas, fornecendo diretrizes amplas, as normas regra possuem 
+caráter concreto e específico, impondo, permitindo ou proibindo algo de maneira clara e direta. Por 
+exemplo, o Código de Processo Civil (CPC) estabelece prazos definidos, como os cinco dias para 
+embargos de declaração.  
+Essa especificidade das normas regra traz vantagens e desvantagens. Por um lado, elas aumentam 
+a segurança jurídica, pois oferecem previsibilidade e reduzem o espaço para interpretações 
+divergentes. Não importa o local — São Paulo, Amazonas ou Rio Grande do Sul —, todos conhecem 
+e aplicam o mesmo prazo estabelecido. Por outro lado, sua rigidez dificulta a adaptação às 
+mudanças sociais e tecnológicas, tornando algumas regras obsoletas com o passar do tempo. 
+Normas regra geralmente são positivadas e conflitos entre elas exigem critérios objetivos para 
+resolução. Por exemplo, em situações de divergência quanto a prazos estabelecidos pelo regimento 
+interno de um tribunal e pelo CPC, em que o regimento interno fixa um prazo de 5 dias e o CPC 
+determina 15 dias (art. 1.070). Nesse caso, há debates sobre a aplicação do art. 489, §2º, do CPC, 
+que menciona a ponderação de normas. Alguns entendem que essa ponderação pode ser aplicada 
+tanto a normas regra quanto a normas princípio. Contudo, a maior parte da doutrina não concorda, 
+afirmando que, em conflitos entre normas regra, não há ponderação, mas exclusão de uma em 
+favor da outra. 
+Para determinar qual norma regra deve prevalecer, utilizam-se os critérios de anterioridade e 
+especialidade estabelecidos na LINDB (art. 2º1): 
+ 
+1 Art. 2º - Não se destinando à vigência temporária, a lei terá vigor até que outra a modifique ou revogue.  
+§ 1º - A lei posterior revoga a anterior quando expressamente o declare, quando seja com ela incompatível ou quando regule inteiramente 
+a matéria de que tratava a lei anterior.  
+§ 2º - A lei nova, que estabeleça disposições gerais ou especiais a par das já existentes, não revoga nem modifica a lei anterior. 
+
+ 
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+ 
+• 
+Norma posterior revoga norma anterior: Em regra, uma norma mais recente prevalece 
+sobre uma mais antiga, desde que ambas tratem do mesmo tema. 
+• 
+Norma especial prevalece sobre norma geral: Mesmo sendo posterior, uma norma geral 
+não revoga uma norma anterior que seja especial e trate de um caso específico. 
+Nesse caso dado, o CPC, por ser uma norma posterior, prevalece e revoga a norma do regimento 
+interno, seguindo o princípio da anterioridade. No entanto, se a norma do regimento interno fosse 
+mais específica, ela poderia prevalecer, mesmo sendo anterior. Esses critérios garantem segurança 
+jurídica e consistência no ordenamento jurídico. 
+Para finalizar, veja alguns exemplos de normas regras: 
+• 
+Art. 5º, LXX, “a”, CF: Estabelece que partidos políticos com representação no Congresso 
+Nacional podem impetrar mandado de segurança coletivo. Esse comando é direto e 
+específico, sem margem para abstrações. 
+• 
+Art. 335 do CPC: Fixa o prazo de 15 dias para contestação. Trata-se de uma norma clara, 
+objetiva e sem ambiguidade, distinta das normas princípio, que demandam interpretação 
+para aplicação prática. 
+Essas normas são essenciais para garantir previsibilidade e segurança jurídica. 
+ 
+3. Dimensões (das normas) princípios 
+As normas princípio, caracterizadas por sua natureza genérica e abstrata, desempenham um papel 
+essencial no ordenamento jurídico, sendo analisadas sob duas perspectivas principais: 
+a) Objetiva 
+i) 
+Vetor legislativo (função orientadora) (art. 5º, LXXVIII, CF x art. 311 CPC) (art. 93, IX, 
+CF x art. 489, §1º, CPC) 
+ii) 
+Vetor interpretativo (função integrativa) (art. 9º CPC x art. 17 da Lei 10.259/2001) 
+b) Subjetiva (função normativa) (posição jurídica de vantagem) 
+ 
+§ 3º - Salvo disposição em contrário, a lei revogada não se restaura por ter a lei revogadora perdido a vigência. 
+
+ 
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+ 
+a) Dimensão Objetiva 
+Na dimensão objetiva, os princípios possuem duas funções centrais que norteiam tanto o legislador 
+quanto o intérprete do direito: função orientadora e função integrativa. 
+i) 
+Vetor legislativo (função orientadora) (art. 5º, LXXVIII, CF x art. 311 CPC) (art. 93, IX, CF x 
+art. 489, §1º, CPC) 
+Os princípios servem como diretrizes fundamentais para a criação de normas regra, garantindo que 
+estas estejam alinhadas aos valores e objetivos do sistema jurídico. Assim, as normas princípios 
+possuem um papel central no ordenamento jurídico, atuando como verdadeiras "vigas estruturais" 
+que sustentam o sistema. Enquanto as normas regra funcionam como "tijolos" que detalham 
+comandos específicos, os princípios fornecem a base e o direcionamento necessários para a criação 
+e aplicação dessas regras. 
+• 
+Exemplo 1 – Razoável duração do processo: 
+O princípio da razoável duração do processo, previsto no art. 5º, LXXVIII, da Constituição 
+Federal, orienta a criação de normas que agilizem a tramitação processual, como o art. 311 
+do CPC, que estabelece a tutela de evidência. Essa norma permite que o juiz, diante de 
+hipóteses evidentes de direito, conceda decisões rápidas, sem a necessidade de prolongar 
+o processo. 
+• 
+Exemplo 2 – Fundamentação das decisões judiciais: 
+O art. 93, IX, da Constituição, que exige a fundamentação de todas as decisões judiciais, 
+orienta o art. 489, §1º, do CPC, que especifica os elementos que compõem uma decisão 
+fundamentada. Essa relação entre o princípio e a norma concreta demonstra como os 
+princípios guiam o legislador na definição de regras claras e objetivas. 
+ii) 
+Vetor interpretativo (função integrativa) (art. 9º CPC x art. 17 da Lei 10.259/2001) 
+Além de orientar o legislador, os princípios permitem ao intérprete preencher lacunas normativas e 
+guiar a aplicação de normas regra de maneira coerente com os valores fundamentais do sistema. 
+
+ 
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+ 
+Mesmo na ausência de dispositivos expressos, o intérprete pode recorrer aos princípios para 
+garantir uma aplicação justa do direito. 
+Por exemplo, o artigo 9º do CPC consagra o princípio do contraditório, enquanto o artigo 17 da Lei 
+dos Juizados Especiais Federais (Lei n.º 10.259/2001) dispõe que, quando o crédito for constituído 
+em favor do particular, inicia-se a fase de cumprimento de sentença, com a expedição do RPV 
+(Requisição de Pequeno Valor) ou precatório. 
+Embora o texto do artigo 17 não mencione a necessidade de contraditório, essa ausência é 
+incompatível com o princípio do contraditório previsto no artigo 9º do CPC e com os preceitos 
+constitucionais. Assim, mesmo que o dispositivo legal não preveja expressamente, o contraditório 
+deve ser respeitado para assegurar a integridade do ordenamento jurídico. 
+b) Subjetiva (função normativa) (posição jurídica de vantagem) 
+Na dimensão subjetiva, os princípios assumem a função afirmativa, conferindo posições jurídicas 
+de vantagem às partes envolvidas. Embora sejam abstratos, os princípios podem se traduzir em 
+direitos concretos no contexto do processo. Um exemplo é o princípio da intimidade, que protege 
+o indivíduo contra violações injustificadas, assegurando-lhe uma posição de vantagem no processo 
+ao garantir que informações pessoais sejam preservadas. Essa dimensão reforça que os princípios 
+não são apenas pautas abstratas, mas também instrumentos que garantem direitos subjetivos às 
+partes. 
+ 
+Bloco 2 
+ 
+4. Classificação dos princípios processuais (02 categorias) 
+a) Princípios informativos ou formativos (axiomas jurídicos) (vetores do próprio direito 
+processual) (sem carga ideológica) 
+Os princípios informativos ou formativos do processo civil são fundamentos estruturais que servem 
+como verdadeiros axiomas jurídicos. Eles atuam como vetores essenciais para a organização e 
+aplicação do direito processual civil moderno, apresentando validade universal, ou seja, são 
+
+ 
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+ 
+amplamente observados pelos sistemas jurídicos de diferentes países, independentemente de suas 
+ideologias políticas. Esses princípios não carregam uma carga ideológica explícita e se destacam pela 
+sua função formativa, garantindo uma base comum para os ordenamentos processuais civis. São 
+eles: 
+i) 
+Princípio Lógico 
+Este princípio estabelece que o processo civil deve seguir um encadeamento lógico de atos, visando 
+uma prestação jurisdicional eficiente. Sua estrutura básica compreende as etapas de ação, reação, 
+provas e decisão, organizando o desenvolvimento do processo de forma sistemática e coerente. 
+Esse padrão é amplamente adotado em diversos sistemas jurídicos, assegurando que as demandas 
+sejam tratadas de maneira racional e previsível. 
+ii) 
+Princípio Econômico 
+O princípio econômico busca maximizar os resultados do processo com o menor custo possível, tanto 
+em termos financeiros quanto em sacrifícios de direitos. Ele orienta que os atos processuais sejam 
+realizados de forma eficiente, promovendo maior efetividade com o menor impacto negativo sobre 
+as partes envolvidas. Assim, prioriza-se a obtenção de resultados eficazes com o mínimo de 
+desperdício ou prejuízo. 
+iii) 
+Princípio Jurídico 
+De acordo com este princípio, o processo civil é regido por normas pré-estabelecidas no 
+ordenamento jurídico. Essas normas podem derivar de leis, costumes, precedentes ou padrões de 
+comportamento consolidados em casos anteriores. O princípio jurídico garante a previsibilidade e a 
+segurança jurídica, assegurando que os procedimentos processuais respeitem regras previamente 
+definidas. 
+iv) 
+Princípio Político 
+O princípio político reconhece o processo como uma ferramenta de afirmação da soberania estatal 
+ou quem lhe faça as vezes. Por meio dele, o Estado reafirma sua autoridade e afirma a vontade das 
+leis, utilizando o processo civil como meio para expressar e implementar a vontade jurídica. Além 
+disso, em contextos de arbitragem, o princípio político demonstra a capacidade de entidades 
+
+ 
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+ 
+autorizadas pelo Estado de exercer funções jurisdicionais, reforçando a relevância do processo na 
+estrutura estatal. 
+MODERNAMENTE ESTES PRINCÍPIOS TEM PERDIDO RELEVÂNCIA (positivação dos princípios gerais 
+e Estados de exceção  
+Historicamente, esses princípios foram fundamentais para a formação dos sistemas processuais 
+civis, especialmente em períodos em que o constitucionalismo ainda não estava amplamente 
+desenvolvido. Eles ofereceram uma base estruturante comum para os países, permitindo a 
+padronização e organização dos sistemas jurídicos. 
+Entretanto, com o avanço das codificações legais e a positivação de muitos desses princípios nos 
+ordenamentos jurídicos, sua relevância prática foi reduzida. Modernamente, os princípios 
+informativos ou formativos do processo civil têm perdido relevância devido a dois fatores principais: 
+a positivação nos ordenamentos jurídicos e a existência de Estados de exceção. 
+O primeiro fator decorre do avanço das codificações legais nos países democráticos, que 
+incorporaram esses princípios diretamente em suas legislações. Conceitos como a lógica processual, 
+a economia processual, a soberania estatal e o respeito às normas jurídicas passaram a ser previstos 
+explicitamente nos ordenamentos, eliminando a necessidade de tratá-los como princípios gerais 
+autônomos. Por exemplo, a estruturação lógica de "ação, reação, provas e decisão" já é amplamente 
+positivada nas legislações processuais, reduzindo a sua abordagem como axiomas jurídicos. 
+O segundo fator está relacionado aos Estados de exceção, nos quais a observância de princípios 
+fundamentais, como o contraditório, a ampla defesa e a publicidade dos atos processuais, é 
+frequentemente negligenciada. Em contextos autoritários ou regimes políticos que desrespeitam o 
+Estado de Direito, o processo civil deixa de cumprir sua função lógica e política. Casos em que 
+indivíduos são condenados sem defesa, sem transparência e sem contraditório ilustram o 
+enfraquecimento desses princípios em tais cenários. 
+Assim, embora esses princípios tenham desempenhado um papel histórico e estrutural na formação 
+dos sistemas processuais, sua relevância prática foi reduzida nas democracias modernas, em virtude 
+de sua positivação, e contestada em regimes que ignoram as bases do Estado de Direito. 
+
+ 
+ 
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+ 
+b) Princípios gerais, genéricos ou fundamentais (explícitos/implícitos) 
+Os princípios gerais, genéricos ou fundamentais do processo civil são dotados de uma carga política 
+e ideológica, refletindo escolhas específicas de cada país. No Brasil, princípios como a vedação à 
+prova ilícita e o contraditório e ampla defesa se destacam por proteger direitos fundamentais e 
+assegurar a justiça em processos judiciais e administrativos. 
+Em contrapartida, alguns países permitem o uso de provas ilícitas em situações específicas ou 
+limitam o contraditório e a ampla defesa exclusivamente ao âmbito judicial, priorizando a 
+autoridade estatal nos processos administrativos. Nessas circunstâncias, o processo administrativo 
+assume uma natureza inquisitorial, caracterizada pelo controle quase absoluto do Estado sobre o 
+procedimento, restando ao servidor a possibilidade de questionar decisões apenas na esfera 
+judicial. Essas distinções resultam de escolhas políticas que refletem as particularidades jurídicas de 
+cada nação. 
+Os princípios gerais do processo civil podem ser tanto explícitos, quando expressamente previstos 
+na Constituição ou no CPC, quanto implícitos, quando decorrem da interpretação sistêmica das 
+normas. Um exemplo de princípio implícito é o princípio da vedação à reformatio in pejus, que, 
+embora não esteja explicitamente previsto, é amplamente reconhecido na doutrina e na 
+jurisprudência como essencial para garantir a proteção da parte recorrente, conforme supracitado. 
+Esses princípios podem ser classificados em duas categorias principais, de acordo com sua origem 
+e inserção no ordenamento jurídico: 
+i) 
+Princípios Constitucionais 
+Os princípios constitucionais são aqueles explicitamente previstos na Constituição Federal. Eles 
+refletem valores fundamentais do ordenamento jurídico brasileiro e delimitam as bases essenciais 
+para a aplicação do processo civil, promovendo a observância de garantias como o juiz natural e a 
+vedação à prova ilícita. Esses princípios serão trabalhados pelo Professor de Direito Constitucional. 
+ii) 
+Princípios Infraconstitucionais (CPC – 1º a 11) (TEMA DA AULA) 
+Os princípios infraconstitucionais – também chamados de normas fundamentais de direito 
+processual civil – estão previstos no Código de Processo Civil (CPC) e complementam os princípios 
+
+ 
+ 
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+ 
+constitucionais, detalhando suas aplicações específicas no âmbito processual. Esses princípios são 
+encontrados, em sua maior parte, nos artigos 1º a 11º do CPC, que tratam das normas fundamentais 
+do processo civil. Serão trabalhados a seguir, pois esse é o tema da aula. 
+Dessa forma, os princípios gerais, genéricos ou fundamentais desempenham papel crucial no 
+sistema processual, unindo valores constitucionais amplos a normas infraconstitucionais específicas 
+para garantir um processo justo, equilibrado e eficiente. 
+ATENÇÃO: 
+1. Nem todas as normas fundamentais do CPC são princípios 
+Um exemplo claro é o artigo 12 do CPC, que estabelece a ordem cronológica de julgamento dos 
+processos. Essa norma determina que os juízes devem preferencialmente julgar os processos mais 
+antigos antes dos mais novos. Contudo, por não apresentar as características de generalidade e 
+abstração típicas de um princípio, ela é mais bem compreendida como uma regra específica, apesar 
+de estar incluída no capítulo das normas fundamentais, provavelmente por conveniência legislativa 
+durante a tramitação do projeto. 
+2. Há normas-princípios fora do capítulo de normas fundamentais (Art. 1º a 11) 
+Há princípios fundamentais que não estão localizados no capítulo inicial do CPC (artigos 1º a 11), 
+mas que possuem natureza fundamental para o processo civil. Entre os exemplos, destacam-se o 
+artigo 489, §1º, que consagra o princípio da fundamentação das decisões judiciais; o artigo 341, que 
+prevê o princípio da impugnação especificada dos fatos, segundo o qual o réu deve impugnar 
+detalhadamente os fatos alegados pelo autor, sendo vedada a impugnação genérica; e o artigo 337, 
+que trata do princípio da eventualidade, exigindo que o réu apresente todas as matérias de defesa, 
+mesmo que incompatíveis entre si, no momento da contestação. Esses dispositivos ilustram que 
+normas-princípios podem ser encontradas fora do capítulo específico de normas fundamentais do 
+CPC. 
+3. Sobreposição normativa: Constituição Federal (CF) e CPC 
+Outro ponto relevante é a sobreposição normativa entre a Constituição Federal e o CPC em relação 
+a certos princípios. Alguns princípios fundamentais previstos na Constituição têm sua disciplina 
+
+ 
+ 
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+ 
+complementada ou especificada no CPC. Por exemplo, o princípio do contraditório, tratado de 
+maneira geral na Constituição, é regulamentado de forma detalhada nos artigos 9º e 10 do CPC, 
+enquanto a publicidade, consagrada no artigo 93 da Constituição, é reforçada no artigo 11 do CPC. 
+Essa interação normativa reflete a coerência e a complementaridade entre os dispositivos 
+constitucionais e infraconstitucionais. 
+ 
+5. Princípios gerais, genéricos ou fundamentais no CPC 
+5.1. Princípio da Demanda, Inércia ou Dispositivo e Impulso Oficial (art. 2º, CPC) (CF) 
+O princípio da demanda, também denominado princípio da inércia ou do dispositivo, é uma norma 
+fundamental do processo civil brasileiro que determina que o processo somente será instaurado 
+por iniciativa das partes, enquanto seu desenvolvimento ocorrerá por impulso oficial, salvo as 
+exceções previstas em lei. Este princípio reflete a inércia do Poder Judiciário, que não pode agir por 
+conta própria, necessitando de provocação externa para atuar. 
+a) Aplicação prática: 141 e 492 CPC (Ex. danos sociais -STJ Recl 12.062) 
+A aplicação prática do princípio da demanda está diretamente relacionada aos artigos 1412 e 4923 
+do CPC, que proíbem o juiz de proferir decisões: 
+• 
+Extra petita: Além do que foi pedido; 
+• 
+Ultra petita: Fora do que foi pedido; 
+• 
+Citra petita: Sem apreciar os pedidos apresentados pelas partes. 
+Um exemplo prático é a Reclamação 12.062 do STJ que tratou da imposição de dano social em 
+processos individuais no Juizado Especial Cível. Nesse caso, os juízes começaram a condenar 
+instituições bancárias a pagar, além de danos morais e materiais, um valor a título de dano social, 
+ 
+2 Art. 141. O juiz decidirá o mérito nos limites propostos pelas partes, sendo-lhe vedado conhecer de questões não suscitadas a cujo 
+respeito a lei exige iniciativa da parte. 
+3 Art. 492. É vedado ao juiz proferir decisão de natureza diversa da pedida, bem como condenar a parte em quantidade superior ou em 
+objeto diverso do que lhe foi demandado. 
+Parágrafo único. A decisão deve ser certa, ainda que resolva relação jurídica condicional. 
+
+ 
+ 
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+ 
+devido à prática reiterada de cobrar anuidades de cartões de crédito sem solicitação ou 
+consentimento adequado. 
+O STJ decidiu que essa prática não era admissível por dois motivos principais: 
+• 
+Legitimidade restrita: A fixação de danos sociais é restrita a processos coletivos, que devem 
+ser promovidos pelos legitimados previstos no artigo 5º da Lei da Ação Civil Pública, como 
+o Ministério Público e associações devidamente qualificadas. 
+• 
+Ausência de pedido: O dano social, por ser uma reparação coletiva, não pode ser fixado de 
+ofício pelo juiz em uma ação individual, pois viola o princípio da demanda (art. 2º do CPC), 
+que determina que o juiz só pode decidir sobre o que foi pedido pelas partes. 
+Com base nisso, o STJ anulou as condenações por dano social em processos individuais, mantendo 
+apenas as condenações por danos materiais e morais quando cabíveis. Essa decisão reforçou o 
+respeito aos princípios processuais e aos limites de atuação do juiz, sob pena de violação ao princípio 
+da demanda. 
+b) Mitigações ao princípio: 
+Embora fundamental, o princípio da demanda sofre algumas mitigações previstas no CPC: 
+1. Interpretação dos pedidos (art. 322, § 2º, CPC4): 
+Os pedidos apresentados pelas partes podem ser interpretados de forma mais ampla, considerando 
+o conjunto da postulação e o princípio da boa-fé. Assim, mesmo que um pedido não esteja 
+explicitamente formulado, pode ser considerado implícito. 
+Exemplo: Um autor que pleiteia indenização por danos morais devido à negativação indevida pode 
+ter a declaração da inexistência do débito reconhecida, ainda que não haja um pedido expresso 
+nesse sentido. 
+ 
+ 
+4 Art. 322. § 2º A interpretação do pedido considerará o conjunto da postulação e observará o princípio da boa-fé. 
+
+ 
+ 
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+ 
+2. Poderes instrutórios do juiz (art. 370, CPC5): 
+De acordo com esse dispositivo, o juiz possui o dever de, diante de eventuais dúvidas sobre o litígio, 
+determinar a produção de provas, mesmo sem provocação das partes, visando a elucidação 
+completa do caso e a descoberta da verdade material. 
+Algumas correntes doutrinárias argumentam que essa atuação poderia contrariar o princípio da 
+ação, da demanda e da inércia, que reserva às partes a iniciativa no processo. Contudo, esse 
+princípio se aplica aos pedidos, ou seja, ao objeto do processo, não abrangendo, de forma estrita, a 
+produção de provas. 
+No campo probatório, observa-se uma flexibilização desse princípio em favor da busca pela verdade. 
+Nesse contexto, há juristas que sustentam que o princípio aplicável seria o inquisitivo, enquanto o 
+princípio da demanda permaneceria restrito à fase de postulação inicial. Assim, ainda que o 
+processo não possa ser iniciado de ofício, o juiz pode determinar, por iniciativa própria, a produção 
+de provas necessárias, independentemente das manifestações das partes. 
+c) Exceções ao princípio: 
+Há situações excepcionais, previstas em lei, que permitem ao juiz agir sem provocação da parte: 
+1. Cumulação legal de pedidos: O juiz pode condenar a juros, correção monetária e honorários 
+advocatícios mesmo que não haja pedido expresso das partes, conforme previsto nos arts. 
+322, § 1º6, e 3237 do CPC. 
+2. Questões que não precisam ser suscitadas pelas partes: Há situações em que o juiz pode 
+reconhecer de ofício determinados aspectos processuais, como:  
+✓ Nulidades absolutas; 
+✓ Pressupostos de validade e regularidade do processo; 
+ 
+5 Art. 370. Caberá ao juiz, de ofício ou a requerimento da parte, determinar as provas necessárias ao julgamento do mérito. 
+Parágrafo único. O juiz indeferirá, em decisão fundamentada, as diligências inúteis ou meramente protelatórias. 
+6 Art. 322. O pedido deve ser certo. 
+§ 1º Compreendem-se no principal os juros legais, a correção monetária e as verbas de sucumbência, inclusive os honorários advocatícios. 
+7 Art. 323. Na ação que tiver por objeto cumprimento de obrigação em prestações sucessivas, essas serão consideradas incluídas no 
+pedido, independentemente de declaração expressa do autor, e serão incluídas na condenação, enquanto durar a obrigação, se o 
+devedor, no curso do processo, deixar de pagá-las ou de consigná-las. 
+
+ 
+ 
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+ 
+✓ Condições da ação, conforme os arts. 278, § único8, 485, § 3º9, e 493 do CPC10. 
+3. Iniciativa oficial autorizada por lei: 
+Em hipóteses específicas, a legislação autoriza o juiz a iniciar procedimentos de ofício, como: 
+✓ Restauração de autos desaparecidos (art. 71211, CPC); 
+✓ Alienação de bens indivisíveis em casos de comunhão (arts. 73012 e 73813, CPC). 
+ 
+Bloco 3 
+5.2. Ação, Acesso à Justiça ou Inafastabilidade do Controle Judicial (Art. 3º do CPC e Art. 5º, XXXV 
+da CF) 
+O princípio da ação, também referido como princípio do acesso à justiça ou da inafastabilidade do 
+controle judicial, é previsto no Art. 3º14 do Código de Processo Civil (CPC) e no Art. 5º, inciso XXXV15, 
+da Constituição Federal (CF).  
+ 
+8 Art. 278. Parágrafo único. Não se aplica o disposto no caput às nulidades que o juiz deva decretar de ofício, nem prevalece a preclusão 
+provando a parte legítimo impedimento. 
+ 
+9 Art. 485. § 3º O juiz conhecerá de ofício da matéria constante dos incisos IV, V, VI e IX, em qualquer tempo e grau de jurisdição, enquanto 
+não ocorrer o trânsito em julgado. 
+ 
+10 Art. 493. Se, depois da propositura da ação, algum fato constitutivo, modificativo ou extintivo do direito influir no julgamento do mérito, 
+caberá ao juiz tomá-lo em consideração, de ofício ou a requerimento da parte, no momento de proferir a decisão. 
+Parágrafo único. Se constatar de ofício o fato novo, o juiz ouvirá as partes sobre ele antes de decidir. 
+ 
+11 Art. 712. Verificado o desaparecimento dos autos, eletrônicos ou não, pode o juiz, de ofício, qualquer das partes ou o Ministério Público, 
+se for o caso, promover-lhes a restauração. 
+Parágrafo único. Havendo autos suplementares, nesses prosseguirá o processo. 
+ 
+12 Art. 730. Nos casos expressos em lei, não havendo acordo entre os interessados sobre o modo como se deve realizar a alienação do 
+bem, o juiz, de ofício ou a requerimento dos interessados ou do depositário, mandará aliená-lo em leilão, observando-se o disposto na 
+Seção I deste Capítulo e, no que couber, o disposto nos arts. 879 a 903 . 
+ 
+13 Art. 738. Nos casos em que a lei considere jacente a herança, o juiz em cuja comarca tiver domicílio o falecido procederá imediatamente 
+à arrecadação dos respectivos bens. 
+ 
+14 Art. 3º Não se excluirá da apreciação jurisdicional ameaça ou lesão a direito. 
+§ 1º É permitida a arbitragem, na forma da lei. 
+§ 2º O Estado promoverá, sempre que possível, a solução consensual dos conflitos. 
+§ 3º A conciliação, a mediação e outros métodos de solução consensual de conflitos deverão ser estimulados por juízes, advogados, 
+defensores públicos e membros do Ministério Público, inclusive no curso do processo judicial. 
+ 
+15 Art. 5º, XXXV - a lei não excluirá da apreciação do Poder Judiciário lesão ou ameaça a direito. 
+
+ 
+ 
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+ 
+A sobreposição normativa entre a Constituição Federal e o CPC evidencia a complementaridade 
+entre as normas. O CPC aprimora a redação genérica da Constituição, destacando que qualquer 
+pessoa tem o direito de buscar o Judiciário para resolver conflitos. 
+Esse princípio estabelece que nenhuma lesão ou ameaça a direito será excluída da apreciação 
+jurisdicional. Em consequência, são inconstitucionais as medidas que afastem a apreciação de lesões 
+ou ameaças a direito pela jurisdição. 
+Historicamente, o princípio enfrentou restrições, como durante o regime militar, quando o Ato 
+Institucional nº 5 (AI-5) afastou a jurisdição sobre determinados temas. Hoje, na ordem 
+constitucional vigente, tais limitações são inconcebíveis, garantindo a plena apreciação judicial de 
+lesões e ameaças a direitos. 
+a) Três Mudanças Práticas na Legislação Infraconstitucional 
+1. Exclusão da expressão "lei" no CPC: Diferentemente da redação constitucional, o Art. 3º do 
+CPC não limita a vedação de exclusão apenas à "lei". Isso amplia a proteção, abarcando 
+qualquer ato normativo, como regulamentos, portarias ou resoluções, que não podem 
+restringir o acesso ao Judiciário. 
+2. Substituição de "Poder Judiciário" por "jurisdição": O CPC reconhece a arbitragem como 
+meio legítimo de resolução de conflitos, conferindo ao árbitro poderes jurisdicionais, o que 
+reforça o papel de mecanismos alternativos para garantir acesso à justiça. 
+3. Inversão na ordem das expressões "lesão" e "ameaça": Enquanto a Constituição 
+estabelece que "a lei não excluirá da apreciação do Poder Judiciário a lesão e ameaça a 
+direito", o CPC altera a ordem das expressões para priorizar a "ameaça" antes da "lesão". 
+Essa inversão, embora simbólica, evidencia a preferência sistêmica pela tutela preventiva, 
+que visa impedir a concretização do dano, em detrimento da tutela repressiva, que atua 
+para remediar um dano já ocorrido. 
+
+ 
+ 
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+ 
+b) Exceções Constitucionais (Art. 142, §2º16 e Art. 217, §1º17 da CF) 
+Embora o princípio da inafastabilidade seja abrangente, a Constituição estabelece hipóteses de 
+exceção: 
+1. Habeas Corpus e atos disciplinares militares: Atos disciplinares aplicados a militares não 
+podem ser revistos via habeas corpus, garantindo a manutenção da hierarquia e disciplina 
+das forças armadas. 
+2. Justiça desportiva: Antes de acessar o Judiciário, litígios relacionados a competições 
+desportivas devem ser resolvidos na justiça desportiva, conforme previsto na CF. Essa 
+exigência visa evitar que disputas menores sobrecarreguem o Judiciário. Caso a questão não 
+seja resolvida administrativamente, é permitido o acesso à jurisdição. Um exemplo disso foi 
+o caso envolvendo o Fluminense e a Portuguesa no Brasileirão. A Portuguesa, ao ser 
+rebaixada, tentou resolver a situação na justiça desportiva. Sem sucesso, o caso foi levado 
+ao Poder Judiciário, que acabou decidindo a favor do Fluminense. Essa situação ilustra a 
+aplicação prática da regra e da exceção no acesso à justiça em competições esportivas. 
+c) Requerimento Administrativo (STF RE 631.240 e STJ REsp 1.349.453) 
+O STF e o STJ vêm interpretando o princípio do interesse de agir de forma a exigir, em determinadas 
+situações, o esgotamento de vias administrativas como pressuposto para o acesso ao Poder 
+Judiciário. Assim, a parte só teria interesse processual (necessidade de tutela judicial) se houvesse 
+negativa prévia pela autoridade administrativa. 
+No julgamento do RE 631.240, o STF estabeleceu que, no caso de benefícios previdenciários, é 
+indispensável que o segurado primeiramente solicite o benefício ao INSS antes de acionar o 
+Judiciário. A ausência desse requerimento prévio pode caracterizar a falta de interesse de agir. Esse 
+entendimento está consolidado no Tema 350 do STF, que define o requerimento administrativo 
+como condição necessária para acessar a via judicial em questões previdenciárias. 
+ 
+16 Art. 142. § 2º Não caberá habeas corpus em relação a punições disciplinares militares. 
+ 
+17 Art. 217. § 1º O Poder Judiciário só admitirá ações relativas à disciplina e às competições desportivas após esgotarem-se as instâncias 
+da justiça desportiva, regulada em lei. 
+
+ 
+ 
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+ 
+O Tema 350 do STF, por sua vez, estabelece algumas exceções ao prévio requerimento 
+administrativo como condição para o acesso à Justiça. Em casos específicos, é permitido ingressar 
+diretamente no Judiciário, sem necessidade de requerimento prévio:  
+1. O interessado requer a revisão do benefício; 
+2. O interessado requereu administrativamente o benefício, mas o INSS não deu uma decisão 
+em um prazo máximo de 45 dias; 
+3. O interessado não requereu administrativamente o benefício, mas é notório que, sobre esse 
+tema, o INSS tem posição contrária ao pedido feito pelo segurado. 
+O STJ, no mesmo sentido, também passou a exigir que, antes de ajuizar ações de exibição de 
+documentos bancários, a parte interessada comprove que tentou previamente obter os 
+documentos diretamente com a instituição financeira, seja por meio de e-mail, telefone ou outro 
+canal, e que houve recusa ou inércia por parte da instituição. Esse entendimento, consolidado no 
+REsp 1.349.453, determina que apenas diante da negativa ou ausência de resposta é configurado o 
+interesse processual para judicializar o pedido (Tema 1000 – STJ). 
+A partir desses dois temas, evidencia-se uma clara tendência de promover uma racionalização do 
+acesso ao Judiciário, preservando o acesso à justiça. Essa abordagem prioriza a resolução 
+administrativa ou extrajudicial de conflitos antes de recorrer ao sistema judicial, buscando evitar a 
+judicialização excessiva de questões que poderiam ser resolvidas previamente. Com isso, almeja-se 
+maior eficiência e celeridade no sistema judiciário. 
+A exigência de tentativas administrativas prévias, como nas ações de exibição de documentos ou no 
+caso do DPVAT, consolidam a ideia do Judiciário como ultima ratio. Esse movimento, no entanto, 
+não compromete o princípio da demanda, mas reflete um esforço para equilibrar o acesso ao 
+Judiciário com a racionalidade processual e a eficiência administrativa. 
+
+ 
+ 
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+ 
+d) Omissão (Legislativa e Probatória): Solução dos Arts. 14018 e 37319 do CPC 
+Nos processos judiciais, a omissão pode ocorrer tanto no plano legislativo quanto no probatório. O 
+Art. 140 do CPC determina que o juiz deve decidir mesmo diante da ausência de norma específica, 
+aplicando os mecanismos de integração da Lei de Introdução às Normas do Direito Brasileiro 
+(LINDB), ou seja, analogia, costumes e os princípios gerais do direito, garantindo que a jurisdição 
+seja exercida integralmente. Em casos de medicamentos sem previsão legal para um tratamento 
+específico, por exemplo, o juiz pode utilizar a analogia, aplicando normas de tratamentos 
+semelhantes, garantindo uma solução justa mesmo na ausência de regulamentação específica. 
+O Art. 373 do CPC regula a distribuição do ônus da prova nos processos judiciais, garantindo que, 
+mesmo diante de insuficiência probatória, o juiz possa decidir com base nas regras de desempate. 
+Essas regras determinam que cabe ao autor provar os fatos constitutivos de seu direito e ao réu os 
+fatos impeditivos, modificativos ou extintivos do direito do autor. 
+Quando ambas as partes não conseguem produzir provas suficientes, o juiz deve aplicar as regras 
+de distribuição do ônus probatório para decidir o caso. Nesse contexto, a decisão será desfavorável 
+à parte que tinha o dever de provar determinado fato e não o fez. Assim, o Art. 373 assegura que o 
+processo avance e uma solução seja alcançada, mesmo em situações de ausência ou insuficiência 
+de provas, mantendo a efetividade do princípio da inafastabilidade da jurisdição. 
+ 
+18 Art. 140. O juiz não se exime de decidir sob a alegação de lacuna ou obscuridade do ordenamento jurídico. 
+Parágrafo único. O juiz só decidirá por equidade nos casos previstos em lei. 
+ 
+19 Art. 373. O ônus da prova incumbe: 
+I - ao autor, quanto ao fato constitutivo de seu direito; 
+II - ao réu, quanto à existência de fato impeditivo, modificativo ou extintivo do direito do autor. 
+§ 1º Nos casos previstos em lei ou diante de peculiaridades da causa relacionadas à impossibilidade ou à excessiva dificuldade de cumprir 
+o encargo nos termos do caput ou à maior facilidade de obtenção da prova do fato contrário, poderá o juiz atribuir o ônus da prova de 
+modo diverso, desde que o faça por decisão fundamentada, caso em que deverá dar à parte a oportunidade de se desincumbir do ônus 
+que lhe foi atribuído. 
+§ 2º A decisão prevista no § 1º deste artigo não pode gerar situação em que a desincumbência do encargo pela parte seja impossível ou 
+excessivamente difícil. 
+§ 3º A distribuição diversa do ônus da prova também pode ocorrer por convenção das partes, salvo quando: 
+I - recair sobre direito indisponível da parte; 
+II - tornar excessivamente difícil a uma parte o exercício do direito. 
+§ 4º A convenção de que trata o § 3º pode ser celebrada antes ou durante o processo. 
+
+ 
+ 
+ 
+ 
+20 
+www.g7juridico.com.br 
+ 
+ 
+e) Liminares e Poder Público (Leis 9.494/97 e 8.437/92; Art. 1.05920 do CPC; ADC 4 e ADI 4296 - 
+art. 7º, § 2º, da Lei 12.016/200921) 
+Existem algumas leis, como as Leis 9.494/97 e 8.437/92, além do art. 1.059 do CPC, e entendimentos 
+jurisprudenciais (a exemplo da ADC 4), que sustentavam a possibilidade de limitar o poder geral de 
+cautela dos juízes. Na prática, essas disposições levavam à vedação ou a restrições mais rígidas para 
+concessão de liminares, medidas provisórias de urgência ou evidência, principalmente em processos 
+contra o Poder Público. 
+A crítica doutrinária era de que essas limitações afrontariam o acesso à justiça e a inafastabilidade 
+do controle judicial. O raciocínio era simples: se a lei proíbe de forma genérica o juiz de conceder 
+liminares contra o Poder Público, acaba por comprometer a prestação jurisdicional efetiva, pois, 
+em muitos casos, o direito somente seria protegido se a decisão provisória fosse concedida 
+rapidamente. 
+O ponto de mudança ocorreu quando o Supremo Tribunal Federal julgou a ADI 4296, na qual se 
+declarou inconstitucional o art. 7º, §2º, da Lei 12.016/2009 (Lei do Mandado de Segurança). Esse 
+dispositivo vedava a concessão de liminares em certos temas — como liberação de mercadorias, 
+compensação de créditos e outros —, o que, para o STF, violava o princípio do acesso à justiça. A 
+partir dessa decisão, entendeu-se que qualquer norma que limite a possibilidade de se conceder 
+liminares contra o Poder Público viola o princípio da ação (acesso à justiça) e da inafastabilidade do 
+controle jurisdicional.  
+Embora a decisão tenha declarado a inconstitucionalidade apenas de um dispositivo específico da 
+Lei do Mandado de Segurança (art. 7º, § 2º, da Lei 12.016/2009), a força dos precedentes faz com 
+que a razão de decidir (ratio decidendi) dessa ADI se estenda a todas as normas ou interpretações 
+semelhantes. 
+Em outras palavras, mesmo que formalmente só aquele artigo tenha sido declarado 
+inconstitucional, a conclusão do Supremo prejudica qualquer restrição genérica à concessão de 
+ 
+20 Art. 1.059. À tutela provisória requerida contra a Fazenda Pública aplica-se o disposto nos arts. 1º a 4º da Lei nº 8.437, de 30 de junho 
+de 1992 , e no art. 7º, § 2º, da Lei nº 12.016, de 7 de agosto de 2009 . 
+ 
+21 Art. 7º, § 2º. Não será concedida medida liminar que tenha por objeto a compensação de créditos tributários, a entrega de mercadorias 
+e bens provenientes do exterior, a reclassificação ou equiparação de servidores públicos e a concessão de aumento ou a extensão de 
+vantagens ou pagamento de qualquer natureza.       (Vide ADIN 4296) 
+
+ 
+ 
+ 
+ 
+21 
+www.g7juridico.com.br 
+ 
+ 
+tutelas de urgência contra a Administração Pública. Assim, atualmente, os juízes podem deferir 
+liminares contra o Poder Público, pois o STF reconheceu que vedações absolutas a essas medidas 
+contrariam o princípio do acesso à justiça. 
+f) Arbitragem (Art. 3º, §1º do CPC22 e Lei 9.307/1996) 
+O art. 3º, §1º, do Código de Processo Civil reconhece formalmente a possibilidade de as partes 
+recorrerem à arbitragem como instrumento de solução de conflitos, sem que isso represente 
+qualquer violação ao princípio do acesso à justiça ou da inafastabilidade do controle judicial, 
+equiparando-a à jurisdição estatal para os fins de produzir uma decisão definitiva. Na arbitragem, o 
+árbitro exerce funções jurisdicionais de forma equivalente ao juiz togado, decidindo com eficácia 
+de coisa julgada, em conformidade com a Lei 9.307/1996. 
+Nesse sentido, a sentença arbitral: 
+1. Tem força executiva semelhante à de um provimento estatal; 
+2. Pode ser anulada judicialmente apenas em hipóteses taxativamente previstas (por 
+exemplo, se ofender princípios fundamentais ou ultrapassar os limites da convenção de 
+arbitragem); 
+3. Não depende de homologação prévia pelo Judiciário para produzir seus efeitos. 
+Importante notar que, mesmo o Poder Público pode figurar em procedimentos arbitrais desde que 
+a controvérsia envolva direitos patrimoniais disponíveis. Assim, a arbitragem não significa renúncia 
+à jurisdição, mas, sim, opção por um caminho de jurisdição privada reconhecida e legitimada pela 
+lei. 
+g) Movimento de Extrajudicialização (Lei 14.711/2023 e Art. 8º-C do DL 911/69) 
+O acesso à justiça, na perspectiva contemporânea, não se limita ao Poder Judiciário, mas abrange 
+também formas extrajudiciais de solução de conflitos, que têm ganhado força no ordenamento 
+jurídico brasileiro em razão da falência do sistema judicial, dos altos custos processuais e da busca 
+por maior celeridade. 
+ 
+22 Art. 3º. § 1º É permitida a arbitragem, na forma da lei. 
+
+ 
+ 
+ 
+ 
+22 
+www.g7juridico.com.br 
+ 
+ 
+Exemplos desse movimento incluem: 
+• 
+Divórcio e inventário extrajudiciais: desde 2007, podem ser realizados diretamente em 
+cartório, quando consensuais e sem interesse de incapazes; 
+• 
+Usucapião extrajudicial: viabiliza a aquisição de propriedade imobiliária em cartório, se não 
+houver litígio; 
+• 
+Busca e apreensão extrajudicial: a Lei 14.711/2023 alterou o Decreto-Lei 911/6923, 
+acrescentando, entre outros, o art. 8º-C, que autoriza a busca e apreensão de veículos 
+alienados fiduciariamente por meio de cartório extrajudicial, sem necessidade de 
+ajuizamento prévio de ação. Nesse procedimento, se o devedor não se opuser ou se 
+manifestar contrariamente, o credor pode retomar o bem de modo mais célere, mantendo-
+ 
+23 Art. 8º-C Consolidada a propriedade, o credor poderá vender o bem na forma do art. 2º deste Decreto-Lei.   (Incluído pela Lei 
+nº 14.711, de 2023) 
+§ 1º Caso o bem não tenha sido entregue ou disponibilizado voluntariamente no prazo legal, o credor poderá requerer ao oficial 
+de registro de títulos e documentos a busca e apreensão extrajudicial, com apresentação do valor atualizado da dívida e da planilha 
+prevista no inciso III do § 13 do art. 8º-B deste Decreto-Lei.     (Incluído pela Lei nº 14.711, de 2023) 
+§ 2º Recebido o requerimento, como forma de viabilizar a busca e apreensão extrajudicial, o oficial adotará as seguintes 
+providências:     (Incluído pela Lei nº 14.711, de 2023) 
+I - lançará, no caso de veículos, restrição de circulação e de transferência do bem no sistema de que trata o § 9º do art. 3º deste 
+Decreto-Lei;    (Incluído pela Lei nº 14.711, de 2023) 
+II – comunicará, se for o caso, aos órgãos registrais competentes para averbação da indisponibilidade do bem e da busca e 
+apreensão extrajudicial;     (Incluído pela Lei nº 14.711, de 2023) 
+III - lançará a busca e apreensão extrajudicial na plataforma eletrônica mantida pelos cartórios de registro de títulos e 
+documentos por meio de suas entidades representativas, com base no art. 37 da Lei nº 11.977, de 7 de julho de 2009; e 
+IV - expedirá certidão de busca e apreensão extrajudicial do bem.    (Incluído pela Lei nº 14.711, de 2023) 
+§ 3º Para facilitar a realização das providências de que tratam os incisos I e II do § 2º deste artigo, os órgãos de trânsito e outros 
+órgãos de registro poderão manter convênios com os cartórios de registro de títulos e documentos, ainda que por meio das suas 
+entidades representativas incumbidas de promover o sistema de registro eletrônico de que trata o art. 37 da Lei nº 11.977, de 7 de julho 
+de 2009.      (Incluído pela Lei nº 14.711, de 2023) 
+§ 4º O credor, por si ou por terceiros mandatários, poderá realizar diligências para a localização dos bens.   (Incluído pela Lei nº 
+14.711, de 2023) 
+§ 5º Os terceiros mandatários de que trata o § 4º deste artigo poderão ser empresas especializadas na localização de 
+bens.    (Incluído pela Lei nº 14.711, de 2023) 
+§ 6º Ato do Poder Executivo poderá definir requisitos mínimos para o funcionamento de empresas especializadas na localização 
+de bens constituídas para os fins deste Decreto-Lei.    (Incluído pela Lei nº 14.711, de 2023) 
+§ 7º Apreendido o bem pelo oficial da serventia extrajudicial, o credor poderá promover a venda de que trata o caput deste 
+artigo e deverá comunicá-la ao oficial de cartório de registro de títulos e documentos, o qual adotará as seguintes providências:    (Incluído 
+pela Lei nº 14.711, de 2023) 
+I - cancelará os lançamentos e as comunicações de que trata o § 2º deste artigo;    (Incluído pela Lei nº 14.711, de 2023) 
+II - averbará no registro pertinente ou, no caso de bens cuja alienação fiduciária tenha sido registrada apenas em outro órgão, 
+comunicará a este para a devida averbação.     (Incluído pela Lei nº 14.711, de 2023) 
+§ 8º O credor fiduciário somente será obrigado por encargos tributários ou administrativos vinculados ao bem a partir da 
+aquisição da posse plena, o que se dará com a apreensão do bem ou com a sua entrega voluntária.  (Incluído pela Lei nº 14.711, de 2023) 
+§ 9º No prazo de 5 (cinco) dias úteis após a apreensão do bem, o devedor fiduciante terá o direito de pagar a integralidade da 
+dívida pendente, segundo os valores apresentados pelo credor fiduciário no seu requerimento, hipótese na qual será cancelada a 
+consolidação da propriedade e restituída a posse plena do bem.     (Incluído pela Lei nº 14.711, de 2023) 
+§ 10. No valor da dívida, o credor poderá incluir os valores com emolumentos e despesas com as providências do procedimento 
+previsto neste artigo e no art. 8º-B deste Decreto-Lei, além dos tributos e demais encargos pactuados no contrato.  (Incluído pela Lei nº 
+14.711, de 2023) 
+§ 11. O procedimento extrajudicial não impedirá o uso do processo judicial pelo devedor fiduciante.    (Incluído pela Lei nº 
+14.711, de 2023) 
+
+ 
+ 
+ 
+ 
+23 
+www.g7juridico.com.br 
+ 
+ 
+se, contudo, a possibilidade de posterior recurso ao Judiciário, caso o devedor se sinta 
+prejudicado. 
+A implementação dessas vias extrajudiciais não elimina o direito de provocar o Poder Judiciário, mas 
+disponibiliza mecanismos mais simples, rápidos e menos onerosos para a resolução de conflitos. 
+Esse fenômeno de “extrajudicialização” reflete a ampliação do conceito de acesso à justiça, que, 
+hoje, pressupõe não apenas o direito de ação, mas a efetividade, a celeridade e a desburocratização 
+dos métodos de solução de litígios. 
+Bloco 4 
+5.3. Razoabilidade temporal (4º CPC24 e 5º, LXXVIII25, CF) 
+Aqui, também há sobreposição normativa entre a Constituição Federal e o CPC. Analisaremos o art. 
+4º do CPC, que trata da razoabilidade temporal. Importante observar que esse dispositivo reflete e 
+aperfeiçoa o que já está previsto no art. 5º, LXXVIII, da Constituição Federal, sobre a “razoável 
+duração do processo”. 
+ 
+a) Distinção com direito à celeridade (garantias processuais) 
+A primeira observação é que nem o CPC nem a CF falam em “celeridade processual” como princípio 
+autônomo; ao contrário, o que se garante é a razoável duração do processo, exigindo que os litígios 
+não enfrentem dilações indevidas. Por outro lado, o processo naturalmente requer um tempo 
+mínimo para assegurar o exercício pleno dos direitos processuais, como a possibilidade de defesa, 
+a produção de provas e até mesmo tentativas de conciliação. 
+Em outras palavras, pensar em “razoável duração” implica equilibrar celeridade e observação das 
+garantias processuais. Uma análise criteriosa demanda certo tempo, e a experiência mundial 
+mostra que a chamada “justiça a jato” simplesmente não existe de modo efetivo. Por isso, o que se 
+ 
+24 Art. 4º As partes têm o direito de obter em prazo razoável a solução integral do mérito, incluída a atividade satisfativa. 
+25 Art. 5º. LXXVIII - a todos, no âmbito judicial e administrativo, são assegurados a razoável duração do processo e os meios que garantam 
+a celeridade de sua tramitação. 
+
+ 
+ 
+ 
+ 
+24 
+www.g7juridico.com.br 
+ 
+ 
+protege é a garantia contra morosidades injustificados, não a velocidade desenfreada que possa 
+colocar em risco a própria qualidade da prestação jurisdicional.  
+b) Aplicações práticas: 31126, 33227, 35628 do CPC 
+Há dispositivos no CPC que possibilitam uma tutela judicial mais célere, sem comprometer as 
+garantias processuais. Exemplos: 
+✓ Art. 311 (Tutela da Evidência) 
+o Possibilita a entrega imediata do bem da vida em hipóteses de abuso do direito de 
+defesa ou propósito protelatório, sem prejudicar o exercício de defesa em si. 
+✓ Art. 332 (Julgamento liminar de improcedência) 
+o Permite ao juiz, diante de pedidos manifestamente contrários a entendimento 
+consolidado, rejeitar a pretensão do autor antes de citar o réu, evitando-lhe ônus e 
+preocupação desnecessários. 
+ 
+26 Art. 311. A tutela da evidência será concedida, independentemente da demonstração de perigo de dano ou de risco ao 
+resultado útil do processo, quando: 
+I - ficar caracterizado o abuso do direito de defesa ou o manifesto propósito protelatório da parte; 
+II - as alegações de fato puderem ser comprovadas apenas documentalmente e houver tese firmada em julgamento de casos 
+repetitivos ou em súmula vinculante; 
+III - se tratar de pedido reipersecutório fundado em prova documental adequada do contrato de depósito, caso em que será 
+decretada a ordem de entrega do objeto custodiado, sob cominação de multa; 
+IV - a petição inicial for instruída com prova documental suficiente dos fatos constitutivos do direito do autor, a que o réu não 
+oponha prova capaz de gerar dúvida razoável. 
+Parágrafo único. Nas hipóteses dos incisos II e III, o juiz poderá decidir liminarmente. 
+ 
+27 Art. 332. Nas causas que dispensem a fase instrutória, o juiz, independentemente da citação do réu, julgará liminarmente 
+improcedente o pedido que contrariar: 
+I - enunciado de súmula do Supremo Tribunal Federal ou do Superior Tribunal de Justiça; 
+II - acórdão proferido pelo Supremo Tribunal Federal ou pelo Superior Tribunal de Justiça em julgamento de recursos repetitivos; 
+III - entendimento firmado em incidente de resolução de demandas repetitivas ou de assunção de competência; 
+IV - enunciado de súmula de tribunal de justiça sobre direito local. 
+§ 1º O juiz também poderá julgar liminarmente improcedente o pedido se verificar, desde logo, a ocorrência de decadência ou 
+de prescrição. 
+§ 2º Não interposta a apelação, o réu será intimado do trânsito em julgado da sentença, nos termos do art. 241 . 
+§ 3º Interposta a apelação, o juiz poderá retratar-se em 5 (cinco) dias. 
+§ 4º Se houver retratação, o juiz determinará o prosseguimento do processo, com a citação do réu, e, se não houver retratação, 
+determinará a citação do réu para apresentar contrarrazões, no prazo de 15 (quinze) dias. 
+ 
+28 Art. 356. O juiz decidirá parcialmente o mérito quando um ou mais dos pedidos formulados ou parcela deles: 
+I - mostrar-se incontroverso; 
+II - estiver em condições de imediato julgamento, nos termos do art. 355 . 
+§ 1º A decisão que julgar parcialmente o mérito poderá reconhecer a existência de obrigação líquida ou ilíquida. 
+§ 2º A parte poderá liquidar ou executar, desde logo, a obrigação reconhecida na decisão que julgar parcialmente o mérito, 
+independentemente de caução, ainda que haja recurso contra essa interposto. 
+§ 3º Na hipótese do § 2º, se houver trânsito em julgado da decisão, a execução será definitiva. 
+§ 4º A liquidação e o cumprimento da decisão que julgar parcialmente o mérito poderão ser processados em autos 
+suplementares, a requerimento da parte ou a critério do juiz. 
+§ 5º A decisão proferida com base neste artigo é impugnável por agravo de instrumento. 
+ 
+
+ 
+ 
+ 
+ 
+25 
+www.g7juridico.com.br 
+ 
+ 
+✓ Art. 356 (Julgamento antecipado parcial de mérito) 
+o Autoriza resolver desde logo parte dos pedidos incontroversos ou reconhecidos, 
+prosseguindo o processo apenas quanto ao que permanece em disputa. 
+ 
+c) Medidas para combate à violação (internas: arts. 233/235 e STJ Resp. 1.383.776/AM) 
+(externas- CIDH: Caso Ximenes Lopes, Garibaldi etc) 
+Ocorrem situações nas quais o processo sofre atrasos injustificados, por exemplo, quando 
+permanece três anos aguardando sentença ou dois anos para designação de audiência de instrução. 
+Diante de violações desse tipo aos arts. 4º do CPC e 5º, LXXVIII, da CF (razoável duração do processo), 
+existem medidas de combate tanto em âmbito interno quanto externo: 
+→ Medidas internas 
+• 
+Representação correcional (arts. 233 a 235 do CPC): a parte pode provocar as 
+corregedorias locais ou nacionais, noticiando o excesso de prazo ou a eventual inércia 
+de juízes e servidores. 
+• 
+Responsabilidade civil do Estado: no REsp 1.383.776/AM, o STJ reconheceu a 
+possibilidade de indenização por dano moral quando a prestação jurisdicional sofre 
+atraso excessivo, prejudicando o jurisdicionado. Nesse caso, considerou-se que o 
+Estado, ao não julgar em tempo razoável, viola o direito fundamental do cidadão. 
+→ Medidas externas (Sistema Interamericano de Direitos Humanos) 
+• 
+O Brasil se submete à Corte Interamericana de Direitos Humanos (Corte IDH). Se a 
+jurisdição interna não oferece solução adequada, é possível buscar reparação 
+diretamente nesse sistema internacional. 
+• 
+Casos como Ximenes Lopes e Garibaldi exemplificam condenações do Brasil pela 
+lentidão na Justiça, muitas vezes envolvendo processos penais, mas também aplicáveis 
+a situações cíveis.  
+o 
+Caso Ximenes Lopes: o indivíduo teria morrido em um hospital psiquiátrico, e 
+sua família, além de não ver apuração adequada dos responsáveis, enfrentou 
+um processo que não terminava. 
+
+ 
+ 
+ 
+ 
+26 
+www.g7juridico.com.br 
+ 
+ 
+ 
+d) Aplicação à fase satisfativa - princípio da efetivação (processo de resultados) (139, IV, 
+CPC) (STF ADI nº 5.941/DF) (Tema 1137/STJ). Limites: REsp nº 1.788.950/MT, REsp nº 
+1.782.418/RJ, REsp nº 1.864.190/SP e HC nº 558.313/SP 
+O art. 4º do CPC ressalta que a solução meritória deve abranger também a fase de satisfação 
+(execução). Não basta declarar o direito; é preciso que ele seja efetivamente cumprido em prazo 
+adequado. 
+• 
+Art. 139, IV, CPC: autoriza medidas atípicas (ex.: suspensão de CNH e apreensão de 
+passaporte) para forçar o cumprimento das obrigações, visando garantir que a execução 
+atinja a finalidade prática. 
+• 
+O STF reconheceu a constitucionalidade dessas medidas atípicas na ADI 5.941/DF, 
+confirmando que o juiz pode lançar mão de providências mais enérgicas para combater 
+devedores recalcitrantes. 
+• 
+Embora o STJ ainda aprecie o Tema 1137 (sobre os limites a tais medidas), a jurisprudência 
+já admite que elas são possíveis, impondo-se, contudo, a necessidade de respeitar 
+princípios como razoabilidade e proporcionalidade, como no REsp nº 1.788.950/MT, REsp 
+nº 1.782.418/RJ, REsp nº 1.864.190/SP e HC nº 558.313/SP, em que se discutem os limites 
+dessa atuação judicial. 
+5.4. Boa-fé (art. 5º do CPC29; art. 42230 do CC) – Elevação a princípio 
+Este princípio não tem correspondente na CF/88. O Código de Processo Civil de 2015 elevou a boa-
+fé ao status de princípio fundamental (art. 5º), ainda que ela já estivesse presente, de forma 
+genérica, tanto no CPC/73 quanto no art. 422 do Código Civil.  
+A redação do dispositivo é propositalmente aberta e, por não oferecer um conceito rigoroso, 
+permite entender a boa-fé como um padrão comportamental sustentado em dois pilares: 
+confiança e previsibilidade. Em consequência, todos os sujeitos do processo (juiz, partes, 
+advogados e terceiros) devem adotar condutas confiáveis e previsíveis. 
+ 
+29 Art. 5º Aquele que de qualquer forma participa do processo deve comportar-se de acordo com a boa-fé. 
+30 Art. 422. Os contratantes são obrigados a guardar, assim na conclusão do contrato, como em sua execução, os princípios de probidade 
+e boa-fé. 
+
+ 
+ 
+ 
+ 
+27 
+www.g7juridico.com.br 
+ 
+ 
+ 
+a) Dispensa do elemento anímico (boa-fé objetiva) (ENUNCIADO 01 CJF: A verificação da 
+violação à boa-fé objetiva dispensa a comprovação do animus do sujeito processual.) 
+A boa-fé processual segue o modelo objetivo, isto é, independe da intenção (animus) de prejudicar. 
+Basta que determinada conduta rompa a previsibilidade e a confiança normalmente esperadas no 
+desenvolvimento processual para que se configure a violação. 
+• 
+Enunciado n.º 01 do CJF: “A verificação da violação à boa-fé objetiva dispensa a 
+comprovação do animus do sujeito processual.” 
+Em outras palavras, não importa se a parte ou o juiz “agiu de má-fé” subjetivamente; é suficiente 
+que o comportamento contrarie a regularidade e a expectativa legítima geradas ao longo do 
+processo. 
+ 
+b) Preservação de 02 valores: previsibilidade/confiança (partes/juiz – exemplos e efeitos 
+da violação) 
+O núcleo do princípio da boa-fé objetiva é garantir que todos ajam de modo previsível e confiável. 
+Sempre que um comportamento surpreende a outra parte ou quebra a confiança criada pelas 
+decisões anteriores, há violação da boa-fé. 
+Exemplos de violação pelo juiz 
+• 
+O magistrado, após ter deferido prova pericial e ordenado sua realização, decide 
+abruptamente sentenciar sem a perícia, sem diálogo prévio ou justificativa adequada. Essa 
+mudança inesperada trai a confiança de que as partes poderiam se preparar e produzir a 
+prova já autorizada. 
+Exemplo de violação pela parte 
+• 
+A parte é intimada reiteradamente no endereço de um advogado diverso daquele que 
+indicou formalmente. Mesmo assim, ela responde a todos os atos processuais. Ao perder a 
+causa, alega nulidade por intimação incorreta. Trata-se de “nulidade de algibeira”, usada de 
+modo oportunista após ter anuído ao longo de todo o processo. 
+
+ 
+ 
+ 
+ 
+28 
+www.g7juridico.com.br 
+ 
+ 
+Em resumo, sempre que a conduta surpreende, confunde ou abusa da expectativa legítima, 
+configura-se quebra de previsibilidade e confiança (boa-fé objetiva). 
+Efeitos da violação 
+• 
+Quando o juiz viola a boa-fé: costuma-se anular o ato judicial (p. ex., sentença) para que se 
+retome o procedimento adequado. 
+• 
+Quando a parte viola: geralmente, perde a alegação processual que formulou de forma 
+contraditória ou tardia (p. ex., não se reconhece a nulidade). 
+ 
+c) Institutos derivados: (venire contra factum proprio) (surrectio/supressio) (duty to 
+mitigate the loss) (comportamentos processualmente contraditórios) (adimplemento 
+substancial). 
+1. Venire contra factum proprium 
+Também descrito como “comportamento processual contraditório”: uma das partes 
+adota uma postura inicial para depois, de modo incoerente, sustentar o oposto, 
+surpreendendo a outra parte. 
+2. Surrectio e supressio 
+Surrectio: surgimento de um direito em razão de confiança gerada por comportamento 
+prolongado de uma das partes. 
+Supressio: perda de um direito, por ter o titular permanecido inerte de forma que o 
+outro confiasse na não exigência da obrigação. 
+3. Duty to mitigate the loss 
+Também chamado “dever de mitigar o próprio prejuízo”: a parte não pode agravar 
+danos artificiosamente para tirar proveito posterior, sob pena de perder o direito ou 
+reduzir drasticamente as indenizações. 
+
+ 
+ 
+ 
+ 
+29 
+www.g7juridico.com.br 
+ 
+ 
+Exemplo: Uma pessoa obtém decisão judicial que obriga o Estado a fornecer 
+determinado medicamento, sob pena de multa diária de mil reais em caso de 
+descumprimento. Passam-se vários meses (oito, dez etc.) sem que o Estado cumpra a 
+ordem, mas o beneficiário permanece inerte, não comunicando ao juiz a falta do 
+remédio nem adotando medidas para fazer valer a decisão. Somente depois desse longo 
+período, a parte retorna ao processo pedindo a execução imediata da condenação e o 
+pagamento de expressiva quantia em multas acumuladas. 
+Acontece que, se o indivíduo realmente necessitava do medicamento com urgência, era 
+de se esperar que ele informasse o juiz assim que observasse o descumprimento inicial, 
+em vez de “deixar o tempo correr” para majorar a multa. Nesse caso, a demora em 
+reclamar indica que a parte não agiu com boa-fé, pois não mitigou o próprio prejuízo 
+(ou seja, não buscou efetivamente obter o medicamento de forma célere). Como 
+resultado, o juiz pode suspender ou reduzir sensivelmente a multa, entendendo que a 
+parte violou o dever de mitigar o dano e, portanto, perdeu o direito a exigir aquela 
+indenização integral. 
+4. Adimplemento substancial 
+Em algumas situações, se a maior parte da obrigação está cumprida, impor as 
+consequências do inadimplemento total pode ferir a confiança criada pela conduta do 
+devedor. 
+5.5. Cooperação (6º, CPC31) 
+O princípio da cooperação, previsto no art. 6º do Código de Processo Civil, estabelece que todos os 
+sujeitos (juiz, partes, advogados, Ministério Público e terceiros) devem atuar de modo colaborativo, 
+buscando uma decisão de mérito que seja, simultaneamente, justa e efetiva, e obtida em tempo 
+razoável. Trata-se de um princípio exclusivo do CPC/2015, sem correspondência direta na 
+Constituição Federal. 
+ 
+31 Art. 6º Todos os sujeitos do processo devem cooperar entre si para que se obtenha, em tempo razoável, decisão de mérito justa e 
+efetiva. 
+
+ 
+ 
+ 
+ 
+30 
+www.g7juridico.com.br 
+ 
+ 
+a) Democratização do processo – processo dialógico (juiz isonômico no conduzir e assimétrico no 
+decidir) 
+→ Processo dialógico 
+O art. 6º sugere uma espécie de “comunidade de trabalho”, na qual o magistrado e as partes 
+dialogam sobre pontos essenciais do procedimento (definição das provas necessárias, prazos para 
+manifestações, quesitos periciais etc.). Essa prática democratiza a condução do processo, pois não 
+se limita à figura de um “juiz príncipe”, concentrando todas as decisões sem ouvir as partes. 
+→ Juiz isonômico no conduzir e assimétrico no decidir 
+✓ Isonômico na condução: o magistrado incentiva e ouve as sugestões das partes, permitindo 
+acordos processuais (por exemplo, calendário de prazos ou saneamento compartilhado), 
+além de orientar, advertir e esclarecer dúvidas para tornar o processo mais transparente. 
+✓ Assimétrico na decisão: ainda que promova a participação de todos na fase de instrução, o 
+juiz não deixa de ser a autoridade que profere a sentença. Se inexiste consenso ou acordo, 
+cabe a ele decidir de forma unilateral, em respeito à sua competência jurisdicional. 
+b) Nova fase do direito processual civil? 
+O Professor Daniel Mitidiero, entre outros, defende que esse caráter cooperativo sinalizaria o 
+ingresso em uma “nova fase metodológica” do processo civil, que seria a fase cooperativista, 
+sucedendo períodos anteriores (instrumentalismo, neoprocessualismo, garantismo). Argumenta-se 
+que a cooperação modificaria substancialmente a forma de conceber o processo, tornando-o mais 
+participativo e dialógico. 
+Entretanto, há quem sustente que, embora importante, o princípio da cooperação não rompe por 
+completo com as bases tradicionais, mas aperfeiçoa as práticas processuais. Ele reforça a 
+necessidade de interação e transparência, sem que isso implique necessariamente uma mudança 
+de paradigma tão profunda a ponto de configurar uma “nova fase” autônoma do direito processual 
+civil. Posição defendida pelo Professor Fernando Gajardoni. 
+c) Aplicação concreta da cooperação:  
+
+ 
+ 
+ 
+ 
+31 
+www.g7juridico.com.br 
+ 
+ 
+A cooperação se manifesta em diferentes deveres e faculdades, tanto do juiz em relação às partes, 
+quanto das partes em relação ao juiz e, por vezes, entre as próprias partes. 
+1. Do juiz com as partes – esclarecimento de dúvidas 
+o 
+Dever de esclarecimento (art. 139, VIII) 
+O magistrado pode — e deve — esclarecer dúvidas sobre pontos obscuros, evitando 
+julgamentos baseados em incompreensão ou confusão sobre fatos e fundamentos 
+jurídicos. 
+o 
+Dever de consulta (art. 10) – oitiva prévia das partes 
+Antes de decidir com base em fundamentos não debatidos anteriormente, o juiz 
+deve oportunizar manifestação prévia, garantindo o contraditório. 
+o 
+Dever de prevenção (arts. 77, §1º, e 139, IX) - advertência 
+Cabe ao magistrado alertar ou advertir as partes sobre condutas que possam 
+atrasar ou inviabilizar o andamento do processo, bem como orientá-las a evitar 
+nulidades. 
+o 
+Dever de auxílio (art. 321) – ajuda na busca do mérito 
+Em vez de extinguir de plano uma petição inicial imperfeita, o juiz deve intimar o 
+autor para suprir lacunas ou ajustar o pedido, promovendo maior chance de 
+correção. 
+2. Das partes com o juiz 
+o 
+Faculdade (arts. 19132 e 357, §2º33) 
+ 
+32 Art. 191. De comum acordo, o juiz e as partes podem fixar calendário para a prática dos atos processuais, quando for o caso. 
+33 Art. 357. § 2º As partes podem apresentar ao juiz, para homologação, delimitação consensual das questões de fato e de direito a que 
+se referem os incisos II e IV, a qual, se homologada, vincula as partes e o juiz. 
+
+ 
+ 
+ 
+ 
+32 
+www.g7juridico.com.br 
+ 
+ 
+As partes podem pactuar calendários para prazos e atos processuais, submetendo-
+nos ao juiz para aprovação. Também podem sugerir saneamento compartilhado 
+(art. 357, §2º), construindo consensualmente a fase de organização do processo. 
+O professor destaca que, em ambos os dispositivos, é utilizada a expressão 
+“podem”, o que indica tratar-se de uma faculdade e não de uma obrigação. Além 
+disso, por não se tratar de um dever, a ausência de cooperação por parte da parte 
+interessada, conforme mencionado, não pode acarretar a aplicação de uma sanção, 
+como a extinção do processo sem julgamento de mérito, uma medida que lhe seria 
+prejudicial. 
+o 
+Dever (art. 40034) 
+Ninguém se exime do dever de colaborar com o Poder Judiciário para o 
+descobrimento da verdade (art. 378, CPC). As partes têm obrigação de colaborar 
+com a instrução probatória, sob pena de sofrerem consequências processuais 
+(tipicidade). O juiz pode determinar que exibam documentos, permitam vistorias 
+ou esclareçam pontos duvidosos, respeitando o devido processo legal. 
+3. De uma parte com a outra parte (arts. 33835/33936 do CPC) 
+o 
+Há situações em que uma parte deve cooperar com a outra, como, por exemplo, 
+quando impugna a própria legitimidade passiva (art. 338/339) e indica quem seria 
+o legítimo réu, evitando uma contenda desnecessária com quem não teria relação 
+jurídica com o objeto do litígio. 
+ 
+34 Art. 400. Ao decidir o pedido, o juiz admitirá como verdadeiros os fatos que, por meio do documento ou da coisa, a parte pretendia 
+provar se: 
+I - o requerido não efetuar a exibição nem fizer nenhuma declaração no prazo do art. 398 ; 
+II - a recusa for havida por ilegítima. 
+Parágrafo único. Sendo necessário, o juiz pode adotar medidas indutivas, coercitivas, mandamentais ou sub-rogatórias para que o 
+documento seja exibido. 
+ 
+35 Art. 338. Alegando o réu, na contestação, ser parte ilegítima ou não ser o responsável pelo prejuízo invocado, o juiz facultará ao autor, 
+em 15 (quinze) dias, a alteração da petição inicial para substituição do réu. 
+Parágrafo único. Realizada a substituição, o autor reembolsará as despesas e pagará os honorários ao procurador do réu excluído, 
+que serão fixados entre três e cinco por cento do valor da causa ou, sendo este irrisório, nos termos do art. 85, § 8º . 
+36 Art. 339. Quando alegar sua ilegitimidade, incumbe ao réu indicar o sujeito passivo da relação jurídica discutida sempre que tiver 
+conhecimento, sob pena de arcar com as despesas processuais e de indenizar o autor pelos prejuízos decorrentes da falta de indicação. 
+§ 1º O autor, ao aceitar a indicação, procederá, no prazo de 15 (quinze) dias, à alteração da petição inicial para a substituição do 
+réu, observando-se, ainda, o parágrafo único do art. 338 . 
+§ 2º No prazo de 15 (quinze) dias, o autor pode optar por alterar a petição inicial para incluir, como litisconsorte passivo, o sujeito 
+indicado pelo réu. 
+
+ 
+ 
+ 
+ 
+33 
+www.g7juridico.com.br 
+ 
+ 
+o 
+Também podem ocorrer acordos pontuais entre as partes sobre questões 
+probatórias ou procedimentos, minimizando disputas meramente protelatórias. 
+o 
+Apontam-se esses dois dispositivos como exemplos de cooperação entre as partes. 
+Contudo, o professor interpreta esses comandos como instrumentos de 
+preservação do interesse próprio da parte, e não como verdadeira cooperação. Isso 
+porque, diante de uma alegação de ilegitimidade, cabe à parte indicar quem seria o 
+legitimado, não com o objetivo de auxiliar a parte contrária, mas sim para se eximir 
+de um processo que lhe foi direcionado indevidamente. 
+o 
+Nesse sentido, o professor considera que a cooperação é um conceito que se 
+sustenta mais no plano filosófico do que na prática do mundo real. 
+Bloco 5 
+5.6. Isonomia (7º37, CPC e 5º, caput, e I, CF38) 
+A isonomia processual é um princípio fundamental do sistema jurídico brasileiro, previsto no artigo 
+7º do Código de Processo Civil (CPC) e no artigo 5º, caput e inciso I, da Constituição Federal. Ou seja, 
+novamente há sobreposição entre a CF e o CPC. Este princípio reflete o compromisso do 
+ordenamento jurídico com a igualdade entre as partes no processo, englobando tanto a igualdade 
+formal quanto a igualdade material. 
+ 
+a) Garantia de Igualdade Formal e Material 
+1. Igualdade Formal 
+o 
+Consiste em tratar todos de modo idêntico, sem qualquer distinção que não 
+encontre justificativa jurídica. 
+o 
+A Constituição (art. 5º, caput e I) reforça que todos são iguais perante a lei. 
+o 
+O próprio art. 7º do CPC aponta que as partes devem ter paridade de tratamento 
+no exercício de direitos, faculdades processuais, garantias de defesa e demais atos 
+do processo. 
+ 
+37 Art. 7º É assegurada às partes paridade de tratamento em relação ao exercício de direitos e faculdades processuais, aos meios de 
+defesa, aos ônus, aos deveres e à aplicação de sanções processuais, competindo ao juiz zelar pelo efetivo contraditório. 
+38 Art. 5º Todos são iguais perante a lei, sem distinção de qualquer natureza, garantindo-se aos brasileiros e aos estrangeiros residentes 
+no País a inviolabilidade do direito à vida, à liberdade, à igualdade, à segurança e à propriedade, nos termos seguintes: 
+I - homens e mulheres são iguais em direitos e obrigações, nos termos desta Constituição; 
+ 
+
+ 
+ 
+ 
+ 
+34 
+www.g7juridico.com.br 
+ 
+ 
+2. Igualdade Material 
+o 
+Vai além de tratar todos da mesma forma, prevendo tratamento diferenciado para 
+quem se encontre em condição de desigualdade. 
+o 
+Como explica o texto, “os desiguais devem ser tratados na medida de suas 
+desigualdades”, cabendo ao juiz e à própria lei identificar situações em que certas 
+partes necessitam de favores ou prerrogativas processuais. 
+o 
+Não há qualquer inconstitucionalidade em dispositivos que reconheçam essas 
+diferenças. Ao contrário, a Constituição e o CPC autorizam medidas que permitam 
+efetivar a isonomia quando há vulnerabilidades específicas. 
+b) Regras em Prol da Igualdade Formal (Arts. 92639 e 92740 do CPC) e Material (Arts. 53, I, 63, § 3º, 
+180, 183, 186, 373, § 1º, 1.048 do CPC) 
+• 
+Igualdade Formal – Arts. 926 e 927 do CPC 
+o 
+Esses dispositivos tratam dos chamados precedentes qualificados: repetitivos, 
+IRDR, repercussão geral, IAC, etc. 
+o 
+Na prática, significam que todos os juízes e tribunais devem observar essas decisões 
+unificadas, conferindo o mesmo tratamento para partes em situações idênticas. 
+ 
+39 Art. 926. Os tribunais devem uniformizar sua jurisprudência e mantê-la estável, íntegra e coerente. 
+§ 1º Na forma estabelecida e segundo os pressupostos fixados no regimento interno, os tribunais editarão enunciados de súmula 
+correspondentes a sua jurisprudência dominante. 
+§ 2º Ao editar enunciados de súmula, os tribunais devem ater-se às circunstâncias fáticas dos precedentes que motivaram sua 
+criação. 
+ 
+40 Art. 927. Os juízes e os tribunais observarão: 
+I - as decisões do Supremo Tribunal Federal em controle concentrado de constitucionalidade; 
+II - os enunciados de súmula vinculante; 
+III - os acórdãos em incidente de assunção de competência ou de resolução de demandas repetitivas e em julgamento de recursos 
+extraordinário e especial repetitivos; 
+IV - os enunciados das súmulas do Supremo Tribunal Federal em matéria constitucional e do Superior Tribunal de Justiça em 
+matéria infraconstitucional; 
+V - a orientação do plenário ou do órgão especial aos quais estiverem vinculados. 
+§ 1º Os juízes e os tribunais observarão o disposto no art. 10 e no art. 489, § 1º , quando decidirem com fundamento neste artigo. 
+§ 2º A alteração de tese jurídica adotada em enunciado de súmula ou em julgamento de casos repetitivos poderá ser precedida 
+de audiências públicas e da participação de pessoas, órgãos ou entidades que possam contribuir para a rediscussão da tese. 
+§ 3º Na hipótese de alteração de jurisprudência dominante do Supremo Tribunal Federal e dos tribunais superiores ou daquela 
+oriunda de julgamento de casos repetitivos, pode haver modulação dos efeitos da alteração no interesse social e no da segurança jurídica. 
+§ 4º A modificação de enunciado de súmula, de jurisprudência pacificada ou de tese adotada em julgamento de casos repetitivos 
+observará a necessidade de fundamentação adequada e específica, considerando os princípios da segurança jurídica, da proteção da 
+confiança e da isonomia. 
+§ 5º Os tribunais darão publicidade a seus precedentes, organizando-os por questão jurídica decidida e divulgando-os, 
+preferencialmente, na rede mundial de computadores. 
+
+ 
+ 
+ 
+ 
+35 
+www.g7juridico.com.br 
+ 
+ 
+• 
+Exemplo: se há entendimento de que determinada empresa não pode usufruir de certo 
+abatimento tributário, todas as outras empresas na mesma situação devem receber 
+julgamento igual, prevenindo desequilíbrios e beneficiando a concorrência justa. 
+• 
+Igualdade Material – Arts. 53, 41I; 63, § 3º42; 18043; 18344; 18645; 373, § 1º46; 1.04847 do CPC 
+ 
+41 Art. 53. É competente o foro:   (Vide ADI nº 7055)     (Vide ADI nº 6792) 
+I - para a ação de divórcio, separação, anulação de casamento e reconhecimento ou dissolução de união estável: 
+a) de domicílio do guardião de filho incapaz; 
+b) do último domicílio do casal, caso não haja filho incapaz; 
+c) de domicílio do réu, se nenhuma das partes residir no antigo domicílio do casal; 
+d) de domicílio da vítima de violência doméstica e familiar, nos termos da Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da 
+Penha);            (Incluída pela Lei nº 13.894, de 2019) 
+ 
+42 Art. 63. § 3º Antes da citação, a cláusula de eleição de foro, se abusiva, pode ser reputada ineficaz de ofício pelo juiz, que 
+determinará a remessa dos autos ao juízo do foro de domicílio do réu. 
+43 Art. 180. O Ministério Público gozará de prazo em dobro para manifestar-se nos autos, que terá início a partir de sua intimação 
+pessoal, nos termos do art. 183, § 1º . 
+§ 1º Findo o prazo para manifestação do Ministério Público sem o oferecimento de parecer, o juiz requisitará os autos e dará 
+andamento ao processo. 
+§ 2º Não se aplica o benefício da contagem em dobro quando a lei estabelecer, de forma expressa, prazo próprio para o Ministério 
+Público. 
+ 
+44 Art. 183. A União, os Estados, o Distrito Federal, os Municípios e suas respectivas autarquias e fundações de direito público 
+gozarão de prazo em dobro para todas as suas manifestações processuais, cuja contagem terá início a partir da intimação pessoal. 
+§ 1º A intimação pessoal far-se-á por carga, remessa ou meio eletrônico. 
+§ 2º Não se aplica o benefício da contagem em dobro quando a lei estabelecer, de forma expressa, prazo próprio para o ente 
+público. 
+ 
+45  Art. 186. A Defensoria Pública gozará de prazo em dobro para todas as suas manifestações processuais. 
+§ 1º O prazo tem início com a intimação pessoal do defensor público, nos termos do art. 183, § 1º . 
+§ 2º A requerimento da Defensoria Pública, o juiz determinará a intimação pessoal da parte patrocinada quando o ato processual 
+depender de providência ou informação que somente por ela possa ser realizada ou prestada. 
+§ 3º O disposto no caput aplica-se aos escritórios de prática jurídica das faculdades de Direito reconhecidas na forma da lei e às 
+entidades que prestam assistência jurídica gratuita em razão de convênios firmados com a Defensoria Pública. 
+§ 4º Não se aplica o benefício da contagem em dobro quando a lei estabelecer, de forma expressa, prazo próprio para a 
+Defensoria Pública. 
+46 Art. 373. § 1º Nos casos previstos em lei ou diante de peculiaridades da causa relacionadas à impossibilidade ou à excessiva 
+dificuldade de cumprir o encargo nos termos do caput ou à maior facilidade de obtenção da prova do fato contrário, poderá o juiz atribuir 
+o ônus da prova de modo diverso, desde que o faça por decisão fundamentada, caso em que deverá dar à parte a oportunidade de se 
+desincumbir do ônus que lhe foi atribuído. 
+47 Art. 1.048. Terão prioridade de tramitação, em qualquer juízo ou tribunal, os procedimentos judiciais: 
+I - em que figure como parte ou interessado pessoa com idade igual ou superior a 60 (sessenta) anos ou portadora de doença 
+grave, assim compreendida qualquer das enumeradas no art. 6º, inciso XIV, da Lei nº 7.713, de 22 de dezembro de 1988 ; 
+II - regulados pela Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente) . 
+III - em que figure como parte a vítima de violência doméstica e familiar, nos termos da Lei nº 11.340, de 7 de agosto de 2006 (Lei 
+Maria da Penha).             (Incluído pela Lei nº 13.894, de 2019) 
+IV - em que se discuta a aplicação do disposto nas normas gerais de licitação e contratação a que se refere o inciso XXVII 
+do caput do art. 22 da Constituição Federal.     (Incluído pela Lei nº 14.133, de 2021) 
+§ 1º A pessoa interessada na obtenção do benefício, juntando prova de sua condição, deverá requerê-lo à autoridade judiciária 
+competente para decidir o feito, que determinará ao cartório do juízo as providências a serem cumpridas. 
+§ 2º Deferida a prioridade, os autos receberão identificação própria que evidencie o regime de tramitação prioritária. 
+§ 3º Concedida a prioridade, essa não cessará com a morte do beneficiado, estendendo-se em favor do cônjuge supérstite ou do 
+companheiro em união estável. 
+§ 4º A tramitação prioritária independe de deferimento pelo órgão jurisdicional e deverá ser imediatamente concedida diante da 
+prova da condição de beneficiário. 
+ 
+
+ 
+ 
+ 
+ 
+36 
+www.g7juridico.com.br 
+ 
+ 
+o 
+Art. 53, I: Permite que a ação de divórcio, quando há filho incapaz envolvido, seja 
+processada no foro de quem detém sua guarda, reconhecendo a dificuldade de 
+deslocamento dessa parte. 
+o 
+Art. 63, § 3º: Possibilita reconhecer de ofício situações em que o foro escolhido 
+contratualmente seja abusivo, beneficiando a parte prejudicada. 
+o 
+Arts. 180, 183 e 186: Preveem favores ou prerrogativas processuais (por exemplo, 
+para o Ministério Público ou para a Fazenda Pública) quando a situação exige tutela 
+do interesse público ou defesa de direitos coletivos. 
+o 
+Art. 373, § 1º: Autoriza a distribuição dinâmica do ônus da prova, de modo que 
+quem tiver melhores condições de provar determinados fatos arque com essa 
+incumbência, equilibrando o processo. 
+o 
+Art. 1.048: Estabelece preferência na tramitação para idosos, pessoas com 
+deficiência, dentre outras hipóteses que demandem tutela mais célere, 
+reconhecendo desigualdades práticas e garantindo agilidade processual. 
+Essas regras exemplificam a forma como o CPC concretiza tanto a igualdade formal quanto a 
+igualdade material. Enquanto os precedentes qualificados (arts. 926 e 927) promovem julgamentos 
+uniformes para casos idênticos, os dispositivos que concedem privilégios ou facilidades processuais 
+(arts. 53, 63, 180, 183, 186, 373, 1.048) equilibram o processo para pessoas em situação de 
+desvantagem ou vulnerabilidade. 
+A isonomia no processo civil, prevista simultaneamente no art. 7º do CPC e no art. 5º, caput e I, da 
+CF, implica garantir a igualdade formal, mas também a material. O CPC contempla dispositivos que 
+protegem a paridade de armas (igualdade formal) e, ao mesmo tempo, permitem favores 
+processuais e ajustes quando há disparidades (igualdade material). Não há qualquer 
+inconstitucionalidade em tais diferenciações, pois a própria Constituição autoriza tratar os desiguais 
+na medida de suas desigualdades, assegurando justiça e efetividade processual. 
+
+ 
+ 
+ 
+ 
+37 
+www.g7juridico.com.br 
+ 
+ 
+5.7. Contraditório (Arts. 9º48 e 1049 do CPC) (Art. 5º, LIV50 e LV51 da CF) 
+O contraditório é um princípio fundamental do processo civil, previsto na Constituição Federal (art. 
+5º, LIV e LV) e regulamentado, de forma mais específica, pelos arts. 9º e 10 do Código de Processo 
+Civil (CPC). Conforme o professor, esse princípio pode ser resumido em um tripé que abrange: 
+conhecimento, participação e influência. A seguir, detalham-se seus aspectos centrais e as regras 
+correlatas do CPC. 
+a) Conceito (tripé):  
+ 
+i) conhecer (236/275 CPC) 
+O primeiro elemento do contraditório é a ciência (ou conhecimento) das partes sobre os 
+atos processuais. Sem acesso aos autos, sem a devida citação ou intimação, não há 
+contraditório, pois a parte não tem condições de saber o que está ocorrendo e, 
+consequentemente, não pode defender-se ou manifestar-se. 
+ii) participar (9º, CPC) (oportunidade – diferente do crime) 
+O segundo componente é a possibilidade de a parte participar efetivamente do processo 
+por meio de manifestações e provas. O art. 9º do CPC prevê que não se proferirá decisão 
+contra uma parte sem que esta tenha sido previamente ouvida, reforçando que, no 
+processo civil, a defesa é facultativa. Se a parte, apesar de citada, opta por não se defender, 
+o contraditório não é anulado por isso; assegura-se apenas a oportunidade de contestar ou 
+produzir provas.  
+No processo penal, porém, se o réu não constitui defensor, o Estado lhe nomeia um 
+advogado de forma obrigatória, o que difere da dinâmica do processo civil. 
+ 
+48   Art. 9º Não se proferirá decisão contra uma das partes sem que ela seja previamente ouvida. 
+Parágrafo único. O disposto no caput não se aplica: 
+I - à tutela provisória de urgência; 
+II - às hipóteses de tutela da evidência previstas no art. 311, incisos II e III ; 
+III - à decisão prevista no art. 701 . 
+49 Art. 10. O juiz não pode decidir, em grau algum de jurisdição, com base em fundamento a respeito do qual não se tenha dado às partes 
+oportunidade de se manifestar, ainda que se trate de matéria sobre a qual deva decidir de ofício. 
+50 LIV - ninguém será privado da liberdade ou de seus bens sem o devido processo legal; 
+51 LV - aos litigantes, em processo judicial ou administrativo, e aos acusados em geral são assegurados o contraditório e ampla defesa, 
+com os meios e recursos a ela inerentes; 
+
+ 
+ 
+ 
+ 
+38 
+www.g7juridico.com.br 
+ 
+ 
+iii) influir (139, VI52, 10 e 489, § 1º53, CPC) 
+O terceiro e fundamental aspecto do contraditório é a possibilidade de influir na formação 
+do convencimento do julgador. Mesmo que a parte saiba do processo (conhecer) e possa 
+se manifestar (participar), o contraditório só se aperfeiçoa se o juiz efetivamente considerar 
+as alegações e as provas apresentadas, refletindo-as em sua fundamentação. 
+Dessa forma, é importante destacar que o contraditório no processo — tanto em nível 
+constitucional quanto infraconstitucional — só se completa se três elementos estiverem presentes: 
+1. Conhecimento (a parte sabe o que está acontecendo); 
+2. Participação (a parte tem a oportunidade de se manifestar, produzir provas e exercer sua 
+defesa); 
+3. Influência (o que foi dito ou provado deve ser levado em conta pelo juiz no momento de 
+decidir). 
+Por isso, há dois dispositivos no Código de Processo Civil que são essenciais para compreender a 
+aplicação efetiva do contraditório à luz da Constituição: 
+• 
+O primeiro é aquele que trata do contraditório-participação, pois prevê que “não se 
+proferirá decisão contra uma das partes sem que ela seja previamente ouvida”, reforçando 
+a necessidade de participação ativa no processo. 
+• 
+O segundo dispositivo completa o entendimento ao vedar o “julgamento surpresa” e exigir 
+que o juiz submeta às partes qualquer fundamento ou questão relevante que possa levar à 
+decisão, assegurando-lhes a oportunidade de influir no convencimento do julgador. 
+ 
+52 Art. 39. VI - dilatar os prazos processuais e alterar a ordem de produção dos meios de prova, adequando-os às necessidades do conflito 
+de modo a conferir maior efetividade à tutela do direito; 
+53 Art. 489. § 1º Não se considera fundamentada qualquer decisão judicial, seja ela interlocutória, sentença ou acórdão, que: 
+I - se limitar à indicação, à reprodução ou à paráfrase de ato normativo, sem explicar sua relação com a causa ou a questão decidida; 
+II - empregar conceitos jurídicos indeterminados, sem explicar o motivo concreto de sua incidência no caso; 
+III - invocar motivos que se prestariam a justificar qualquer outra decisão; 
+IV - não enfrentar todos os argumentos deduzidos no processo capazes de, em tese, infirmar a conclusão adotada pelo julgador; 
+V - se limitar a invocar precedente ou enunciado de súmula, sem identificar seus fundamentos determinantes nem demonstrar que o 
+caso sob julgamento se ajusta àqueles fundamentos; 
+VI - deixar de seguir enunciado de súmula, jurisprudência ou precedente invocado pela parte, sem demonstrar a existência de distinção 
+no caso em julgamento ou a superação do entendimento. 
+ 
+
+ 
+ 
+ 
+ 
+39 
+www.g7juridico.com.br 
+ 
+ 
+b) Exceções (Art. 9º do CPC) – Contraditório Diferido ou Postecipado 
+O próprio art. 9º do CPC traz hipóteses em que o juiz pode decidir antes de ouvir a parte contrária, 
+adiando o contraditório para um momento posterior. Em geral, isso ocorre em situações de: 
+• 
+Urgência (tutelas de urgência): Quando há risco de dano irreparável caso se aguarde a oitiva 
+do réu. 
+• 
+Evidência (tutelas de evidência): Quando o direito do autor é tão evidente que se justifica a 
+decisão antecipada, permitindo depois que o réu se manifeste. 
+Nesses casos, a decisão concedida é provisória. A parte contrária será ouvida em seguida, para não 
+prejudicar a ampla defesa. 
+c) Implicações Práticas do Art. 10 do CPC (Art. 485, § 3º e Art. 332) e Exceção (Art. 487, § Único) 
+• 
+Regra Geral – Art. 10 do CPC: 
+O magistrado não pode decidir com base em fundamento sobre o qual não deu às partes a 
+oportunidade de se manifestar, mesmo em matérias que possa conhecer de ofício (como 
+prescrição ou legitimidade). Isso impede o “julgamento surpresa”. 
+• 
+Art. 485, § 3º: 
+Antes de extinguir o processo sem resolução de mérito (por exemplo, reconhecendo de ofício a 
+ilegitimidade ativa), o juiz deve dar às partes oportunidade de se pronunciar. 
+• 
+Art. 332: 
+Possibilita o julgamento liminar de improcedência em certos casos (como prescrição ou 
+decadência evidentes). Ainda assim, se não for a hipótese do § 1º (ou seja, se o direito não é 
+cristalino), o contraditório pleno deve ser respeitado. 
+• 
+Exceção – Art. 487, Parágrafo Único54: 
+ 
+54 Art. 487. Parágrafo único. Ressalvada a hipótese do § 1º do art. 332 , a prescrição e a decadência não serão reconhecidas 
+sem que antes seja dada às partes oportunidade de manifestar-se. 
+
+ 
+ 
+ 
+ 
+40 
+www.g7juridico.com.br 
+ 
+ 
+Permite o reconhecimento imediato da prescrição ou decadência sem ouvir o autor, caso se 
+trate de situação manifestamente configurada (hipótese do art. 332, § 1º). Embora possa 
+parecer contradizer o art. 10, está previsto como exceção legal, dispensando a oitiva prévia 
+somente quando a evidência do direito é inequívoca. 
+d) Enunciados ENFAM (CPC/2015) 
+Entendimentos da Escola Nacional de Formação e Aperfeiçoamento de Magistrados (ENFAM), 
+aplicados à interpretação do contraditório (art. 10 do CPC): 
+1. Fundamento do art. 10 do CPC 
+“Entende-se por ‘fundamento’ referido no art. 10 do CPC/2015 o substrato fático que 
+orienta o pedido, e não o enquadramento jurídico atribuído pelas partes.” 
+2. Aplicação de princípios 
+“Não ofende a regra do contraditório do art. 10 do CPC/2015, o pronunciamento 
+jurisdicional que invoca princípio, quando a regra jurídica aplicada já debatida no curso do 
+processo é emanação daquele princípio.” 
+3. Desnecessidade de oitiva 
+“É desnecessário ouvir as partes quando a manifestação não puder influenciar na solução 
+da causa.” 
+4. Declaração de incompetência absoluta 
+“Na declaração de incompetência absoluta não se aplica o disposto no art. 10, parte final, 
+do CPC/2015 (STJ, AgInt no RMS 61.732/SP).” 
+5. Decisão com base em elementos de fato documentados 
+“Não viola o art. 10 do CPC/2015 a decisão com base em elementos de fato documentados 
+nos autos sob o contraditório.” 
+
+ 
+ 
+ 
+ 
+41 
+www.g7juridico.com.br 
+ 
+ 
+6. Fundamentos jurídicos diversos 
+“Não constitui julgamento surpresa o lastreado em fundamentos jurídicos, ainda que 
+diversos dos apresentados pelas partes, desde que embasados em provas submetidas ao 
+contraditório.” 
+5.8. Publicidade e motivação (11, CPC55 e 5º, LX56 e 93, IX57, CF) 
+O princípio da publicidade e o dever de motivação das decisões judiciais estão previstos tanto na 
+Constituição Federal (art. 5º, LX e art. 93, IX) quanto no Código de Processo Civil (art. 11). Enquanto 
+a publicidade garante a transparência dos atos processuais, a motivação substancial assegura que 
+as partes compreendam o fundamento real das decisões judiciais, permitindo a efetivação do 
+contraditório e da ampla defesa. 
+a) Exceções à publicidade (189 CPC58) 
+Embora a regra geral seja a publicidade dos processos e das decisões, o próprio CPC (art. 189) prevê 
+hipóteses em que o processo tramitará em segredo de justiça, restringindo o acesso a terceiros. 
+Nessas hipóteses, apenas as partes e seus advogados têm acesso completo ao processo. Terceiros 
+eventualmente interessados precisam demonstrar legitimidade ou obter autorização judicial para 
+consultar os autos. 
+São, em linhas gerais, quatro situações: 
+ 
+55  Art. 11. Todos os julgamentos dos órgãos do Poder Judiciário serão públicos, e fundamentadas todas as decisões, sob pena de nulidade. 
+Parágrafo único. Nos casos de segredo de justiça, pode ser autorizada a presença somente das partes, de seus advogados, de defensores 
+públicos ou do Ministério Público. 
+56 LX - a lei só poderá restringir a publicidade dos atos processuais quando a defesa da intimidade ou o interesse social o exigirem; 
+57 Art. 93. IX todos os julgamentos dos órgãos do Poder Judiciário serão públicos, e fundamentadas todas as decisões, sob pena de 
+nulidade, podendo a lei limitar a presença, em determinados atos, às próprias partes e a seus advogados, ou somente a estes, em casos 
+nos quais a preservação do direito à intimidade do interessado no sigilo não prejudique o interesse público à informação;    
+58 Art. 189. Os atos processuais são públicos, todavia tramitam em segredo de justiça os processos: 
+I - em que o exija o interesse público ou social; 
+II - que versem sobre casamento, separação de corpos, divórcio, separação, união estável, filiação, alimentos e guarda de crianças e 
+adolescentes; 
+III - em que constem dados protegidos pelo direito constitucional à intimidade; 
+IV - que versem sobre arbitragem, inclusive sobre cumprimento de carta arbitral, desde que a confidencialidade estipulada na arbitragem 
+seja comprovada perante o juízo. 
+§ 1º O direito de consultar os autos de processo que tramite em segredo de justiça e de pedir certidões de seus atos é restrito às partes 
+e aos seus procuradores. 
+§ 2º O terceiro que demonstrar interesse jurídico pode requerer ao juiz certidão do dispositivo da sentença, bem como de inventário e 
+de partilha resultantes de divórcio ou separação. 
+ 
+
+ 
+ 
+ 
+ 
+42 
+www.g7juridico.com.br 
+ 
+ 
+1. Interesse público ou social: O juiz pode decretar segredo de justiça quando a divulgação 
+dos atos processuais oferecer risco à coletividade ou a um interesse público relevante. 
+Depende de decisão judicial. 
+2. Processos de família e sucessões: Casos como divórcio, separação de corpos, união estável, 
+filiação, alimentos, guarda de menores, entre outros, tramitam sob sigilo para proteger a 
+intimidade das partes, especialmente quando há menores envolvidos. É automática; não 
+depende de decisão judicial. 
+3. Dados protegidos pelo direito à intimidade: Quando os autos contêm informações 
+sensíveis que afetam a privacidade das partes, o juiz pode determinar o sigilo. Depende de 
+decisão judicial. 
+4. Arbitragem com cláusula de confidencialidade: Se a arbitragem foi pactuada com cláusula 
+de sigilo, eventual discussão judicial relativa à sentença arbitral também corre em segredo 
+de justiça. É automática; se tiver previsão de confidencialidade, na arbitragem, os processos 
+judiciais dela derivados seguem a regra do segredo de justiça automaticamente. Entretanto, 
+o TJSP tem o entendimento de que a arbitragem é sigilosa, mas a partir do momento que 
+se judicializar, o processo será público. 
+b) Exceção às exceções do art. 189 CPC: interesse público no conhecimento da informação (art. 
+93, IX, CF, in fine) 
+A própria Constituição (art. 93, IX) prevê a possibilidade de afastar o sigilo quando houver 
+prevalência do interesse público na divulgação de determinadas informações. Nesses casos, o juiz 
+realiza um juízo de ponderação entre a intimidade das partes e a necessidade de transparência em 
+benefício da coletividade. Se se concluir que o interesse coletivo em conhecer certos fatos supera a 
+proteção à intimidade, o segredo de justiça pode ser relativizado ou levantado. 
+Exemplo: Custos de cartão corporativo de autoridades públicas podem, em princípio, ser sigilosos 
+para preservar a segurança do agente; todavia, se há suspeita de mau uso ou de prática ilícita, o 
+interesse público em averiguar a legalidade dos gastos pode justificar a publicização dos dados. 
+ 
+
+ 
+ 
+ 
+ 
+43 
+www.g7juridico.com.br 
+ 
+ 
+c) Motivação substancial (art. 489, § 1º59, CPC – conceito por negação) 
+Além da publicidade, o art. 11 do CPC exige que as decisões sejam fundamentadas. Contudo, a 
+fundamentação deve ser substancial, não se restringindo a meras formalidades ou repetições de 
+textos legais. O art. 489, § 1º, do CPC apresenta um “conceito por negação”, descrevendo o que 
+não pode ser considerado motivação adequada. Exemplos de inobservância da motivação 
+substancial incluem: 
+• 
+Decisões que apenas repetem a norma jurídica sem relacioná-la ao caso concreto; 
+• 
+Fundamentações genéricas, que não analisam especificamente as provas e argumentos das 
+partes; 
+• 
+Falta de enfrentamento dos pontos que poderiam infirmar a conclusão do julgador (deixar 
+de responder questões levantadas nos autos). 
+Portanto, a motivação exige análise clara e individualizada dos fatos, provas e argumentos, 
+demonstrando o caminho lógico adotado pelo julgador. Essa exigência converge com os princípios 
+constitucionais da ampla defesa e do contraditório, pois possibilita às partes compreenderem a 
+razão do resultado, bem como subsidiar eventual recurso para revisar ou impugnar a decisão. 
+ 
+ 
+ 
+ 
+59 Art. 489. § 1º Não se considera fundamentada qualquer decisão judicial, seja ela interlocutória, sentença ou acórdão, que: 
+I - se limitar à indicação, à reprodução ou à paráfrase de ato normativo, sem explicar sua relação com a causa ou a questão 
+decidida; 
+II - empregar conceitos jurídicos indeterminados, sem explicar o motivo concreto de sua incidência no caso; 
+III - invocar motivos que se prestariam a justificar qualquer outra decisão; 
+IV - não enfrentar todos os argumentos deduzidos no processo capazes de, em tese, infirmar a conclusão adotada pelo julgador; 
+V - se limitar a invocar precedente ou enunciado de súmula, sem identificar seus fundamentos determinantes nem demonstrar 
+que o caso sob julgamento se ajusta àqueles fundamentos; 
+VI - deixar de seguir enunciado de súmula, jurisprudência ou precedente invocado pela parte, sem demonstrar a existência de 
+distinção no caso em julgamento ou a superação do entendimento. 

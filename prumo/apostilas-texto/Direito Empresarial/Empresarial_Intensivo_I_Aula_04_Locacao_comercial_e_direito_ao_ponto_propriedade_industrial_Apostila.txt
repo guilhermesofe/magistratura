@@ -1,0 +1,979 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+ALEXANDRE GIALLUCA 
+DIREITO EMPRESARIAL 
+AULA 4 
+ 
+ 
+ROTEIRO DE AULA  
+ 
+ 
+Sumário 
+ 
+ 
+10) Locação comercial - direito ao Ponto Comercial 
+Na aula passada, o professor trabalhou o tema “estabelecimento comercial”. 
+ 
+✓ O estabelecimento comercial é um conjunto de bens organizados para a exploração de uma atividade 
+empresarial. 
+ 
+CC, art. 1.142. “Considera-se estabelecimento todo complexo de bens organizado, para exercício da empresa, por 
+empresário, ou por sociedade empresária.     (Vide Lei nº 14.195, de 2021) 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+§ 1º  O estabelecimento não se confunde com o local onde se exerce a atividade empresarial, que poderá ser físico 
+ou virtual.       (Incluído Pela  Lei nº 14.382, de 2022) 
+§ 2º  Quando o local onde se exerce a atividade empresarial for virtual, o endereço informado para fins de registro 
+poderá ser, conforme o caso, o endereço do empresário individual ou de um dos sócios da sociedade empresária.  
+(Incluído Pela  Lei nº 14.382, de 2022) 
+§ 3º  Quando o local onde se exerce a atividade empresarial for físico, a fixação do horário de funcionamento 
+competirá ao Município, observada a regra geral prevista no inciso II do caput do art. 3º da Lei nº 13.874, de 20 
+de setembro de 2019.          (Incluído Pela  Lei nº 14.382, de 2022) 
+ 
+Para explorar uma atividade empresarial, é necessário um conjunto de bens organizado, o qual é denominado 
+“estabelecimento empresarial”. 
+ 
+O ponto comercial, um dos elementos do estabelecimento empresarial, é a localização na qual o empresário ou 
+sociedade empresária explora sua  atividade comercial, empresarial ou industrial, por um período de tempo 
+suficiente para torná-la como referência para sua clientela. 
+ 
+Com a massiva concorrência, o local onde são realizadas as atividades comerciais (ponto empresarial) é 
+considerado um dos elementos mais importantes de um estabelecimento, pois repercute diretamente na 
+freguesia e clientela, por vez aumentando o potencial econômico e financeiro de uma empresa. 
+ 
+Questão de concurso: 
+(TJ/PA – 2019 – CESPE – Juiz de Direito Substituto) Assinale a opção que indica a denominação dada ao elemento 
+incorpóreo do estabelecimento empresarial pertencente ao empresário e que concerne à localização do imóvel 
+onde é exercida a mercancia ou atividade industrial, que não se confunde com o imóvel propriamente dito e que 
+muitas vezes assume papel preponderante para o sucesso da empresa, seja pela relação com os clientes, seja pela 
+relação com os fornecedores, e que é protegido pela lei de locações. 
+A) clientela 
+B) aviamento 
+C) trespasse 
+D) fundo mercantil 
+E) ponto empresarial 
+Gabarito: E. 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+O ponto comercial é protegido pela Lei 8.245/91. 
+ 
+10.1 Ação renovatória 
+A ação renovatória está prevista na Lei 8.245/91 (arts. 51 e seguintes). 
+ 
+a) Requisitos  
+Para ajuizar esta ação, são necessários 3 requisitos cumulativos, os quais estão dispostos no art. 51 da Lei 
+8.245/91: 
+ 
+Lei 8.245/91, art. 51: “Nas locações de imóveis destinados ao comércio, o locatário terá direito a renovação do 
+contrato, por igual prazo, desde que, cumulativamente: 
+I - o contrato a renovar tenha sido celebrado por escrito e com prazo determinado; 
+II - o prazo mínimo do contrato a renovar ou a soma dos prazos ininterruptos dos contratos escritos seja de cinco 
+anos; 
+III - o locatário esteja explorando seu comércio, no mesmo ramo, pelo prazo mínimo e ininterrupto de três anos.” 
+ 
+Observações: 
+✓ Não cabe a ação renovatória para contrato verbal ou com prazo indeterminado. 
+✓ Para ser possível renovar o contrato de locação, o prazo mínimo do contrato a renovar ou a soma dos 
+prazos ininterruptos dos contratos escritos deve ser de 5 anos. Veja o esquema a seguir: 
+ 
+ 
+ 
+Atenção: 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+Situação: imagine que a pessoa tenha feito um contrato para 1 ano, depois mais 2 anos e, para a realização do 3º 
+contrato de 2 anos, o proprietário viajou, o contrato se encerrou e, antes de conseguir renová-lo, passou um 
+período de 2 meses. Posteriormente, há uma renovação do contrato por um novo período de tempo. 
+Apesar de o art. 51, II da Lei 8.245/91 afirmar que a soma dos prazos ininterruptos deva ser de 5 anos para que, 
+entre outros requisitos, o locatário tenha direito à renovação do contrato, a jurisprudência tem admitido o acessio 
+temporis, ou seja, um período de interrupção mínima, que não prejudica a contagem desse prazo. 
+ 
+REsp 150183/SP RECURSO ESPECIAL 1997/0069995-1 
+Relator: Ministro Vicente Leal 
+Órgão julgador: T6 – Sexta Turma 
+Data do julgamento: 09/03/1999 
+DJ 05/04/1999 p. 156 RT vol. 767 p. 205 
+Ementa 
+“PROCESSUAL CIVIL. LOCAÇÃO. AÇÃO RENOVATÓRIA. "ACCESSIO TEMPORIS". SOMA DOS PRAZOS CONTRATUAIS. 
+INTERRUPÇÃO MÍNIMA. VIABILIDADE. - Em sede de ação renovatória de locação comercial, se o período de 
+interrupção entre a celebração dos contratos escritos não é significativo, é de se admitir o "accessio temporis" 
+pela soma de seus prazos, a fim de viabilizar a pretensão renovatória pelo perfazimento do qüinqüídio legal 
+exigido.- Precedentes desta Corte. - Recurso conhecido e provido.” 
+ 
+✓ Acessio temporis é, portanto, a possibilidade da soma dos prazos contratuais ainda que haja uma pequena 
+interrupção (até 3 meses). 
+ 
+Questão de concurso: 
+ 
+TJSP/2013 – De acordo com a jurisprudência do Superior Tribunal de Justiça na interpretação da Lei de Locações 
+(Lei n.º 8.245/91), a expressão “accessio temporis” utilizada para viabilizar o perfazimento do prazo mínimo legal 
+exigido para a renovação das locações empresariais significa a possibilidade da soma dos prazos: 
+a) dos contratos escritos de locação do cedente e do cessionário da locação. 
+b) de exploração de ramos diferentes de comércio do locatário. 
+c) dos contratos escritos de locação do antecessor e do sucessor da locação. 
+d) dos contratos celebrados por escrito, entremeados por pequeno lapso temporal de contrato não escrito. 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+Gabarito: D 
+ 
+O terceiro requisito constante no art. 51, III da Lei 8.245/1991 é que o locatário esteja explorando seu comércio, 
+no mesmo ramo, pelo prazo mínimo e ininterrupto de 3 anos. 
+✓ Assim sendo, o locatário deve estar no mesmo ramo de atividade comercial nos últimos 3 anos. 
+✓ A Lei de Locação pretendeu proteger o ponto comercial. 
+✓ Não é possível, exemplificativamente, montar, nos 5 anos, 5 negócios diferentes. 
+ 
+Questão de concurso: 
+ 
+TJ/DFT - 2023 – Juiz de Direito Substituto – CESPE/CEBRASPE  
+Nas locações de imóveis destinados ao comércio, o contrato poderá ser renovado por igual prazo, desde que, 
+cumulativamente, o locatário esteja explorando comércio, no mesmo ramo, pelo prazo mínimo e ininterrupto de  
+  
+a) um ano. 
+b) três anos. 
+c) cinco anos. 
+d) sete anos. 
+e) nove anos. 
+Gabarito: b 
+ 
+O STJ entendeu que é perfeitamente possível o uso de ação renovatória para as instalações de "estação rádio 
+base" (ERB). o julgado abaixo: 
+ 
+Informativo nº 0651 Publicação: 2 de agosto de 2019.  
+TERCEIRA TURMA 
+Processo 
+REsp 1.790.074-SP, Rel. Min. Nancy Andrighi, Terceira Turma, por unanimidade, 
+julgado em 25/06/2019, DJe 28/06/2019 
+Ramo do Direito 
+DIREITO CIVIL, DIREITO EMPRESARIAL 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+Tema 
+Concessionária de serviço de telefonia celular. Imóvel locado para instalação de 
+estação de rádio base. Estrutura essencial ao exercício da atividade. Fundo de 
+comércio. Caracterização. Ação renovatória. Possibilidade. 
+Destaque 
+A "estação rádio base" (ERB) instalada em imóvel locado caracteriza fundo de comércio de empresa de telefonia móvel 
+celular, a conferir-lhe o interesse processual no manejo de ação renovatória fundada no art. 51 da Lei n. 8.245/1991. 
+Informações do Inteiro Teor 
+A Anatel, ao editar a Resolução n. 477, de 07 de agosto de 2007, no art. 3º, XVI, de seu anexo, define a Estação Rádio Base 
+(ERB) como sendo a "estação de radiocomunicações de base do SMP (serviço móvel pessoal), usada para radiocomunicação 
+com Estações Móveis". As ERBs, popularmente conhecidas como antenas, se apresentam como verdadeiros centros de 
+comunicação espalhados por todo o território nacional, cuja estrutura, além de servir à própria operadora, responsável 
+por sua instalação, pode ser compartilhada com outras concessionárias do setor de telecomunicações, segundo prevê o 
+art. 73 da Lei n. 9.472/1997, o que, dentre outras vantagens, evita a instalação de diversas estruturas semelhantes no 
+mesmo local e propicia a redução dos custos do serviço. As ERBs são, portanto, estruturas essenciais ao exercício da 
+atividade de prestação de serviço de telefonia celular, que demandam investimento da operadora, e, como tal, integram 
+o fundo de comércio e se incorporam ao seu patrimônio. Por sua relevância econômica e social para o desenvolvimento 
+da atividade empresarial, e, em consequência, para a expansão do mercado interno, o fundo de comércio mereceu especial 
+proteção do legislador, ao instituir, para os contratos de locação não residencial por prazo determinado, a ação renovatória, 
+como medida tendente a preservar a empresa da retomada injustificada pelo locador do imóvel onde está instalada (art. 
+51 da Lei n. 8.245/1991). No que tange à ação renovatória, seu cabimento não está adstrito ao imóvel para onde converge 
+a clientela, mas se irradia para todos os imóveis locados com o fim de promover o pleno desenvolvimento da atividade 
+empresarial, porque, ao fim e ao cabo, contribuem para a manutenção ou crescimento da clientela. Nessa toada, conclui-
+se que a locação de imóvel por empresa prestadora de serviço de telefonia celular para a instalação das ERBs está sujeita 
+à ação renovatória. 
+ 
+b) Prazo para ajuizamento    
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+✓ A lei preceitua que, quando faltar um ano para o encerramento do contrato de locação, terá início o prazo 
+da ação renovatória. 
+✓ O prazo para o ajuizamento da ação renovatória expira quando faltarem 6 meses para o fim do contrato 
+de locação. 
+ 
+c) Sublocação    
+Questão: Se há sublocação do imóvel, quem pode ajuizar a ação renovatória?  
+Esse direito de renovação somente poderá ser exercido pelo sublocatário. 
+ 
+Veja o que dispõe o art. 51 da Lei 8.245/91: 
+ 
+Lei 8.245/91, art. 51: “(...) 
+§ 1º O direito assegurado neste artigo poderá ser exercido pelos cessionários ou sucessores da locação; no caso 
+de sublocação total do imóvel, o direito a renovação somente poderá ser exercido pelo sublocatário. 
+§ 2º Quando o contrato autorizar que o locatário utilize o imóvel para as atividades de sociedade de que faça 
+parte e que a esta passe a pertencer o fundo de comércio, o direito a renovação poderá ser exercido pelo locatário 
+ou pela sociedade. 
+§ 3º Dissolvida a sociedade comercial por morte de um dos sócios, o sócio sobrevivente fica sub - rogado no direito 
+a renovação, desde que continue no mesmo ramo. 
+§ 4º O direito a renovação do contrato estende - se às locações celebradas por indústrias e sociedades civis com 
+fim lucrativo, regularmente constituídas, desde que ocorrentes os pressupostos previstos neste artigo. 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+§ 5º Do direito a renovação decai aquele que não propuser a ação no interregno de um ano, no máximo, até seis 
+meses, no mínimo, anteriores à data da finalização do prazo do contrato em vigor.” 
+ 
+Situação: imagine que uma franqueadora famosa de chocolates (“A”)  alugue um espaço no shopping center, 
+tornando o imóvel uma referência (ponto estratégico). Posteriormente, a empresa franqueadora estabelece um 
+contrato de franquia com o franqueado (“B”). 
+ “A”, posteriormente, subloca o imóvel do shopping para o franqueado (“B”).  
+Neste caso, somente o sublocatário (franqueado) poderia ajuizar a ação renovatória. Entretanto, muitas vezes, o 
+franqueado quer sair do imóvel e não tem interesse em ajuizar a ação. Diante disso, a Lei de Franquia possibilitou 
+que tanto o franqueador quanto o franqueado terão a legitimidade para propor a ação renovatória (art. 3º, Lei 
+13.966/2019). 
+ 
+Lei 13.966/2019, art. 3º: “Nos casos em que o franqueador subloque ao franqueado o ponto comercial onde se 
+acha instalada a franquia, qualquer uma das partes terá legitimidade para propor a renovação do contrato de 
+locação do imóvel, vedada a exclusão de qualquer uma delas do contrato de locação e de sublocação por ocasião 
+da sua renovação ou prorrogação, salvo nos casos de inadimplência dos respectivos contratos ou do contrato de 
+franquia. 
+Parágrafo único. O valor do aluguel a ser pago pelo franqueado ao franqueador, nas sublocações de que trata 
+o caput, poderá ser superior ao valor que o franqueador paga ao proprietário do imóvel na locação originária do 
+ponto comercial, desde que: 
+I - essa possibilidade esteja expressa e clara na Circular de Oferta de Franquia e no contrato; e 
+II - o valor pago a maior ao franqueador na sublocação não implique excessiva onerosidade ao franqueado, 
+garantida a manutenção do equilíbrio econômico-financeiro da sublocação na vigência do contrato de franquia”  
+ 
+✓ Assim, o contrato de franquia é uma exceção ao disposto no art. 51, §1º da Lei 8.245/91. 
+ 
+Bloco 2 
+ 
+d) Prazo da Renovação   
+O art. 51 da Lei 8.245/91 preceitua que a renovação é por igual prazo. 
+ 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+ 
+✓ Para o STJ, não importa qual é o prazo do último contrato a ser renovado, o prazo da renovatória será de 
+5 anos. 
+ 
+e) Exceção de Retomada  
+ 
+As hipóteses de exceção de retomada estão dispostas no art.  52 c/c o art. 72, ambos da Lei 8.245/91. 
+ 
+Art. 52. O locador não estará obrigado a renovar o contrato se: 
+I - por determinação do Poder Público, tiver que realizar no imóvel obras que importarem na sua radical 
+transformação; ou para fazer modificações de tal natureza que aumente o valor do negócio ou da propriedade; 
+II - o imóvel vier a ser utilizado por ele próprio ou para transferência de fundo de comércio existente há mais de 
+um ano, sendo detentor da maioria do capital o locador, seu cônjuge, ascendente ou descendente. 
+3º O locatário terá direito a indenização para ressarcimento dos prejuízos e dos lucros cessantes que tiver que 
+arcar com mudança, perda do lugar e desvalorização do fundo de comércio, se a renovação não ocorrer em razão 
+de proposta de terceiro, em melhores condições, ou se o locador, no prazo de três meses da entrega do imóvel, 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+não der o destino alegado ou não iniciar as obras determinadas pelo Poder Público ou que declarou pretender 
+realizar. 
+ 
+Art. 72. A contestação do locador, além da defesa de direito que possa caber, ficará adstrita, quanto à matéria de 
+fato, ao      seguinte: 
+I - não preencher o autor os requisitos estabelecidos nesta lei; 
+II - não atender, a proposta do locatário, o valor locativo real do imóvel na época da renovação, excluída a 
+valorização trazida por aquele ao ponto ou lugar; 
+III - ter proposta de terceiro para a locação, em condições melhores; 
+IV - não estar obrigado a renovar a locação (incisos I e II do art. 52). 
+§ 1º No caso do inciso II, o locador deverá apresentar, em contraproposta, as condições de locação que repute 
+compatíveis com o valor locativo real e atual do imóvel. 
+§ 2º No caso do inciso III, o locador deverá juntar prova documental da proposta do terceiro, subscrita por este e 
+por duas testemunhas, com clara indicação do ramo a ser explorado, que não poderá ser o mesmo do locatário. 
+Nessa hipótese, o locatário poderá, em réplica, aceitar tais condições para obter a renovação pretendida. 
+ 
+Ainda que tenha sido ajuizada uma ação renovatória, é possível que o locador apresente exceções (previstas em 
+lei) que permitam a retomada do imóvel. 
+ 
+1ª hipótese: Quando o Poder Público solicitar reforma no imóvel que implique sua radical transformação.  
+2ª hipótese: Quando o locador realizar reforma no imóvel que aumente o valor do negócio ou da propriedade. 
+3ª hipótese: Para uso próprio.  
+4ª hipótese: Para transferência de estabelecimento empresarial existente há mais de 1 ano do locador, seu 
+cônjuge, ascendente ou descendente. 
+5ª hipótese: Proposta insuficiente. 
+✓ Muitas vezes, o autor da ação, exemplificativamente, está pagando o valor de R$ 5 mil a título de aluguel. 
+Entretanto,  ele apresenta um laudo de avaliação constando a redução do valor de locação e, neste caso, 
+ele quer reduzir o valor. Se o locador não aceitar a redução, ele pode não renovar o contrato de locação. 
+6ª hipótese: Proposta melhor de terceiro. 
+ 
+f) Shopping Center 
+Questão: Quando um local é considerado shopping center? 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+“A Abrasce considera shopping center os empreendimentos com Área Bruta Locável (ABL), normalmente, superior 
+a 5 mil m², formados por diversas unidades comerciais, com administração única e centralizada, que pratica 
+aluguel fixo e percentual. Na maioria das vezes, dispõe de lojas âncoras e vagas de estacionamento compatível 
+com a legislação da região onde está instalado.” 
+ 
+ 
+ 
+ 
+✓ O valor do aluguel de um ponto comercial de um shopping center, geralmente, é estabelecido por um 
+valor fixo ou por um percentual variável, conforme o faturamento/lucro do estabelecimento. 
+ 
+“Tenant mix” - É o plano de distribuição de lojas pelo edifício de modo a gerar uma maximização dos lucros 
+(aspecto funcional). 
+✓ Lojas âncoras são as grandes lojas, que são reconhecidas no mercado e atraem muitos consumidores. 
+Lojas satélites são aquelas que se aproveitam da movimentação das lojas âncoras.  
+ 
+ 
+ 
+10.2. Luvas 
+Luvas são as taxas iniciais que são pagas para que a pessoa possa escolher um determinado espaço do shopping 
+center. 
+ 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+“DIREITO CIVIL. RECURSO ESPECIAL. LOCAÇÃO. LUVAS. CONTRATO INICIAL. COBRANÇA. POSSIBILIDADE. 
+PRECEDENTE DO STJ. DISSÍDIO JURISPRUDENCIAL COMPROVADO. RECURSO ESPECIAL CONHECIDO E PROVIDO. 1. 
+Não há ilegalidade na cobrança de luvas em contrato inicial de locação. Inteligência dos arts. 43, I, e 45 da Lei 
+8.245/91. Precedente do STJ. 2. Dissídio jurisprudencial comprovado. 3. Recurso especial conhecido e provido” 
+(REsp 1003581/RJ, Rel. Ministro ARNALDO ESTEVES LIMA, QUINTA TURMA, julgado em 04/12/2008, DJe 
+02/02/2009). 
+ 
+✓ O STJ admite a cobrança de luvas iniciais. Entretanto, não é possível cobrar luvas para a 
+prorrogação/renovação de contrato de locação. 
+ 
+10.3. Locação “built to suit”  
+ 
+✓ Locação sob medida 
+Cada vez mais utilizado, o built to suit é um contrato de locação no qual o locatário encomenda a construção ou 
+a reforma de imóvel para atender às suas necessidades, sendo que cabe ao locador, por si ou por terceiros, 
+construir ou promover a reforma no imóvel que será locado. 
+ 
+O professor explica que muitas atividades empresariais demandam a existência de um imóvel com características 
+muito específicas. Assim sendo, pode ocorrer, por exemplo, de um empresário apresentar a planta do imóvel de 
+que precisa e, se a outra parte (proprietário) estiver disposta, ela construirá o imóvel para alugar para a empresa 
+X. 
+ 
+ 
+ 
+
+ 
+ 
+1 
+www.g7juridico.com.br 
+Vantagens: 
+ 
+ 
+Para o proprietário:  
+1ª) Há rentabilidade para o investimento, pois ele estabelecerá contratos longos.  
+2ª) Trata-se de investimento de baixo risco, pois a lei estabelece multas em caso do não cumprimento do contrato 
+de locação. 
+3ª)Baixo risco de extinção antecipada do contrato. Entretanto, se isso ocorrer, haverá a imposição de multa. 
+ 
+Para o locatário: 
+1ª) Não utiliza o capital da empresa para a construção da sede. 
+2ª) Há adequação do imóvel a ser construído à necessidade da empresa locatária. 
+3ª) Baixo risco de extinção antecipada do contrato. Entretanto, se isso ocorrer, haverá a imposição de multa. 
+ 
+Lei n. 8.245/91, art. 54-A: “Na locação não residencial de imóvel urbano na qual o locador procede à prévia 
+aquisição, construção ou substancial reforma, por si mesmo ou por terceiros, do imóvel então especificado pelo 
+pretendente à locação, a fim de que seja a este locado por prazo determinado, prevalecerão as condições 
+livremente pactuadas no contrato respectivo e as disposições procedimentais previstas nesta Lei”. 
+ 
+✓ De acordo com o art. 54-A da Lei 8.245/91, a locação “sob medida” deve ser não residencial, ou seja, deve 
+ser comercial. O locador deve ser responsável pela construção do imóvel ou por substancial reforma. 
+ 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+Lei n. 8.245/91, art. 54-A, § 1º: “Poderá ser convencionada a renúncia ao direito de revisão do valor dos aluguéis 
+durante o prazo de vigência do contrato de locação”. 
+ 
+✓ O art. 54-A, § 1º da Lei 8.245/91 prevê a possibilidade de convencionar a renúncia ao direito de revisão 
+do valor dos aluguéis.  
+✓ No caso da previsão do art. 54-A, §1º, como houve construção ou reforma, e esse valor é substancial, o 
+investidor (locador) tem que recuperá-lo, não sendo justo o locatário entrar com pedido de revisão do 
+valor. 
+✓ Nesse tipo de contrato, é muito comum acrescentar cláusula prevendo que as partes renunciam à revisão 
+do valor do aluguel durante o prazo de locação.  
+ 
+Lei n. 8.245/91, art. 54-A, § 2º: “Em caso de denúncia antecipada do vínculo locatício pelo locatário, compromete-
+se este a cumprir a multa convencionada, que não excederá, porém, a soma dos valores dos aluguéis a receber 
+até o termo final da locação”. 
+ 
+✓ Em caso de denúncia antecipada (devolução antecipada do imóvel), pode haver a estipulação de multa, 
+conforme art. 54-A, §2º, Lei 8.245/91. 
+✓ O valor da multa não poderá exceder a soma dos valores dos aluguéis a receber até o termo final da 
+locação. 
+ 
+Questão de concurso:  
+TJ-RJ 2016 
+Nos contratos de locação não residencial em que há “construção sob medida", amplamente conhecidos pela 
+expressão inglesa built-to-suit ou build-to-suit, é correto afirmar que 
+a) o contrato deverá ser firmado por escrito e com prazo determinado, não podendo ser inferior a 5 (cinco) anos. 
+b) a vigência da locação, em caso de alienação do imóvel pelo locador, independe de cláusula de vigência e 
+averbação do instrumento contratual na matrícula do imóvel. 
+c) é vedada a estipulação de mais de uma modalidade de garantia em benefício do locador. 
+d) é nula a estipulação de cláusula de renúncia ao direito de revisão do valor dos aluguéis durante o prazo de 
+vigência do contrato de locação. 
+e) a cláusula penal estabelecida por denúncia antecipada do locatário poderá alcançar a soma dos valores dos 
+aluguéis a receber até o termo final da locação. 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+Gabarito: E 
+ 
+Bloco 3 
+ 
+Propriedade industrial (Lei n. 9.279/96) 
+ 
+ 
+ 
+A propriedade industrial é espécie de propriedade intelectual. 
+ 
+1. Finalidade 
+ 
+Previsão constitucional: 
+ 
+CF, art. 5º, XXIX: “a lei assegurará aos autores de inventos industriais privilégio temporário para sua utilização, 
+bem como proteção às criações industriais, à propriedade das marcas, aos nomes de empresas e a outros signos 
+distintivos, tendo em vista o interesse social e o desenvolvimento tecnológico e econômico do País”. 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+Art. 2º A proteção dos direitos relativos à propriedade industrial, considerado o seu interesse social e o 
+desenvolvimento tecnológico e econômico do País, efetua-se mediante: 
+I - concessão de patentes de invenção e de modelo de utilidade; 
+II - concessão de registro de desenho industrial; 
+III - concessão de registro de marca; 
+IV - repressão às falsas indicações geográficas; e 
+V - repressão à concorrência desleal. 
+VI – concessão de registro para jogos eletrônicos.    (Incluído pela Lei nº 14.852, de 2024) 
+ 
+Questão de concurso: 
+ 
+TRF 3ª Região – FGV 2025 – Juiz Federal Substituto  
+Assinale a alternativa correta: 
+A) A ação de nulidade de registro de marca poderá ser proposta pelo INPI ou por qualquer pessoa com legítimo 
+interesse. O juiz poderá, nos autos da ação de nulidade, determinar liminarmente a suspensão dos efeitos do 
+registro e do uso da marca, atendidos os requisitos processuais próprios. A ação de nulidade do registro será 
+ajuizada no foro da justiça federal e o INPI, quando não for autor, intervirá no feito. Prescreve em 5 (cinco) anos 
+a ação para declarar a nulidade do registro, contados da data da sua concessão. 
+B) A proteção dos direitos relativos à propriedade industrial, considerado o seu interesse social e o 
+desenvolvimento tecnológico e econômico do País, efetua-se mediante: (i) concessão de patentes de invenção e 
+de modelo de utilidade; (ii) concessão de registro de desenho industrial; (iii) concessão de registro de marca; (iv) 
+repressão às falsas indicações geográficas; (v) prevenção e repressão às infrações contra a ordem econômica; e 
+(vi) concessão de registro para jogos eletrônicos.  
+C) É patenteável a invenção que atenda aos requisitos de novidade, atividade inventiva e aplicação industrial, bem 
+como é patenteável como modelo de utilidade o objeto de uso prático, ou parte deste, suscetível de aplicação 
+industrial, que apresente nova forma ou disposição, envolvendo ato inventivo, que resulte em melhoria funcional 
+no seu uso ou em sua fabricação. métodos comerciais, contábeis, financeiros, educativos, publicitários, de sorteio 
+e de fiscalização; (ii) programas de computador em si; e (iii) técnicas e métodos operatórios ou cirúrgicos, bem 
+como métodos terapêuticos ou de diagnóstico, para aplicação no corpo humano ou animal. 
+D) Os atos do INPI nos processos administrativos referentes à propriedade industrial só produzem efeitos a partir 
+da sua publicação no respectivo órgão oficial, inclusive as decisões administrativas, quando feita notificação por 
+via postal ou por ciência dada ao interessado no processo. 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+E)São suscetíveis de registro como marca os sinais distintivos visualmente perceptíveis, não compreendidos nas 
+proibições legais. Nos termos da Lei, considera-se: (i) marca de produto ou serviço: aquela usada para distinguir 
+produto ou serviço de outro idêntico, semelhante ou afim, de origem diversa; (ii) marca de certificação: aquela 
+usada para atestar a conformidade de um produto ou serviço com determinadas normas ou especificações 
+técnicas, notadamente quanto à qualidade, natureza, material utilizado e metodologia empregada; e (iii) marca 
+coletiva: aquela usada para identificar produtos ou serviços provindos de membros de uma determinada 
+entidade. À marca registrada no Brasil considerada de alto renome será assegurada proteção especial, em todos 
+os ramos de atividade. A marca notoriamente conhecida em seu ramo de atividade goza de proteção especial, 
+independentemente de estar previamente depositada ou registrada no Brasil, e o INPI poderá indeferir o pedido 
+de registro de marca que reproduza ou imite, no todo ou em parte, marca notoriamente conhecida, apenas 
+mediante iniciativa ou pedido da parte interessada. 
+ 
+2. Bens protegidos  
+ 
+Os bens protegidos pela Lei de Propriedade Industrial (Lei 9.279/96) são a invenção, o modelo de utilidade, o 
+desenho industrial e a marca. 
+ 
+ 
+ 
+Para proteger uma invenção ou um modelo de utilidade, é necessária uma patente. Ao passo que, para proteger 
+o desenho industrial e a marca, é necessário um registro. 
+ 
+✓ Atenção: marca não é patenteada, marca é registrada. 
+ 
+O Instituto Nacional da Propriedade Industrial (INPI) oferece serviços como o registro de marcas, desenhos 
+industriais, indicações geográficas, programas de computador e topografias de circuitos integrados, além da 
+concessão de patentes e da averbação de contratos de franquia e transferência de tecnologia.  
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+É uma autarquia federal criada em 1970 pela Lei nº 5.648, que hoje está vinculada ao Ministério do 
+Desenvolvimento, Indústria, Comércio e Serviços (MDIC). Seu papel é aplicar, em nível nacional, as normas que 
+regulam a propriedade industrial para que esta cumpra seu papel social, econômico, jurídico e técnico. Além disso, 
+cabe ao Instituto se manifestar sobre a conveniência de o Brasil firmar ou revisar acordos internacionais sobre o 
+tema. 
+ 
+Obs.:  
+Art. 5º Consideram-se bens móveis, para os efeitos legais, os direitos de propriedade industrial. 
+ 
+3. Patente 
+ 
+3.1. Conceito de patente 
+É um título de monopólio temporário sobre uma invenção ou modelo de utilidade, outorgado pelo Estado aos 
+inventores ou autores (pessoas físicas ou jurídicas) detentores de direitos sobre a criação para exploração 
+econômica. De outro lado, o inventor se obriga a revelar detalhadamente todo conteúdo técnico da matéria 
+protegida pela patente. 
+ 
+Exemplo: O laboratório “A” criou um determinado remédio. Durante o período de patente, “A” terá exclusividade 
+de uso e comercialização. Em contraprestação, “A” vai detalhar todo o método utilizado para se chegar à fórmula. 
+Isso porque, quando se encerrar o monopólio temporário, a fórmula cairá em domínio público e todos poderão 
+produzi-lo. Assim sendo, “A” está lucrando com a fórmula, mas, ao mesmo tempo, está apoiando o 
+desenvolvimento tecnológico e a pesquisa. 
+ 
+✓ A patente é improrrogável. Assim, ultrapassado o prazo da patente de invenção e da patente de modelo 
+de utilidade, ambas caem em domínio público. 
+ 
+3.2. Segredo industrial 
+Segredo industrial é a invenção não levada à patente, que por não ter seus dados revelados publicamente, terá 
+proteção à informação por tempo indeterminado. 
+Exemplos (Coca-Cola, Johnie Walker, Chanel 5). 
+ 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+Muitas vezes, o criador de algo pode não querer utilizar a proteção da patente. Isso ocorre porque o criador sabe 
+que terá a proteção por prazo determinado e, após esse período, sua fórmula cairá em domínio público. 
+ 
+3.3. Bens patenteáveis 
+a) Invenção: produto da inteligência humana que objetiva criar bens até então desconhecidos para aplicação 
+industrial. 
+ 
+Observação: a invenção, de modo geral, consiste na criação de uma coisa até então inexistente. A descoberta, 
+por sua vez, é a revelação de uma coisa existente na natureza. 
+ 
+b) Modelo de utilidade: “é o objeto de uso prático, ou parte deste, suscetível de aplicação industrial, que 
+apresente nova forma ou disposição, envolvendo ato inventivo, que resulte em melhoria funcional no seu uso ou 
+em sua fabricação”. 
+ 
+✓ O modelo de utilidade traz uma melhoria funcional, ou seja, uma utilidade maior para invento já existente. 
+ 
+Exemplo : o ventilador é uma invenção. Quando este objeto é colocado juntamente com uma lâmpada no teto 
+(ventilador de teto), há uma melhoria funcional do invento. 
+ 
+Questão de concurso: 
+TRF -2ª Região/2018 - Pedro desenvolveu uma cadeira de escritório ergonômica, cuja a nova forma apresenta 
+novidade e atividade inventiva, com excelente melhoria funcional no seu uso. Com a alta procura para 
+industrializarem a cadeira, manifestou interesse em proteger este produto através da propriedade industrial. 
+Considerando o enunciado, podemos afirmar que a melhor proteção jurídica para o produto será: 
+ a) Patente de invenção. 
+b) Patente de modelo de utilidade. 
+c) Desenho industrial. 
+d) Patente de desenho industrial. 
+e) Não é patenteável este produto. 
+Gabarito: B 
+ 
+Bloco 4 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+3.4. Requisitos da patenteabilidade 
+ 
+a) Novidade: a invenção e o modelo de utilidade são considerados novos quando não compreendidos no estado 
+da técnica (Lei n. 9.279/96, art. 11). 
+ 
+b) Atividade inventiva: sempre que, para um técnico no assunto, não decorra de maneira evidente ou óbvia do 
+estado da técnica (Lei n. 9.279/96, arts. 13 e 14). 
+ 
+✓ O estado da técnica é o estágio atual da técnica. Trata-se do que já existe de informações relativas, por 
+exemplo, à automação, à elétrica, à eletrônica, à informática (entre outros) a respeito de um determinado 
+produto. 
+✓ A atividade inventiva pressupõe o avanço, o progresso. 
+ 
+Lei n. 9.279/96, art. 11, §1º: “O estado da técnica é constituído por tudo aquilo tornado acessível ao público antes 
+da data de depósito do pedido de patente, por descrição escrita ou oral, por uso ou qualquer outro meio, no Brasil 
+ou no exterior, ressalvado o disposto nos arts. 12, 16 e 17.” 
+ 
+Questão de concurso:  
+TJ/RS 2018 – 75. De acordo com o artigo 11 da Lei no 9.279/96 (Lei de Propriedade Industrial), a invenção e o 
+modelo de utilidade são considerados novos quando não compreendidos no estado da técnica. Assinale a 
+alternativa que corresponde ao conceito legal de estado da técnica.  
+O estado da técnica é constituído por tudo aquilo tornado acessível ao público antes da data de depósito do 
+pedido de patente, por descrição escrita ou oral, por uso ou qualquer outro meio, no exterior, ressalvado o 
+disposto nos arts. 12, 16 e 17. 
+B) O estado da técnica é constituído por tudo aquilo tornado acessível ao público antes da data de depósito do 
+pedido de patente, por descrição escrita ou oral, no Brasil ou no exterior, ressalvado o disposto nos arts. 12, 16 e 
+17.  
+(C) O estado da técnica é constituído por tudo aquilo tornado acessível ao público antes da data de depósito do 
+pedido de patente, por descrição escrita ou oral, por uso ou qualquer outro meio, no Brasil ou no exterior, 
+ressalvado o disposto nos arts. 12, 16 e 17.  
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+(D) O estado da técnica é constituído por tudo aquilo tornado acessível ao público antes da data de depósito do 
+pedido de patente, por descrição escrita ou oral, por uso ou qualquer outro meio, no Brasil, ressalvado o disposto 
+nos arts. 12, 16 e 17.  
+(E) O estado da técnica é constituído por tudo aquilo tornado acessível ao público após a data de depósito do 
+pedido de patente, por descrição escrita ou oral, por uso ou qualquer outro meio, no Brasil ou no exterior, 
+ressalvado o disposto nos arts. 12, 16 e 17 
+Gabarito: C 
+ 
+Art. 12. Não será considerada como estado da técnica a divulgação de invenção ou modelo de utilidade, quando 
+ocorrida durante os 12 (doze) meses que precederem a data de depósito ou a da prioridade do pedido de patente, 
+se promovida: 
+I - pelo inventor; 
+II - pelo Instituto Nacional da Propriedade Industrial - INPI, através de publicação oficial do pedido de patente 
+depositado sem o consentimento do inventor, baseado em informações deste obtidas ou em decorrência de atos 
+por ele realizados; ou 
+III - por terceiros, com base em informações obtidas direta ou indiretamente do inventor ou em decorrência de 
+atos por este realizados. 
+Parágrafo único. O INPI poderá exigir do inventor declaração relativa à divulgação, acompanhada ou não de 
+provas, nas condições estabelecidas em regulamento. 
+ 
+Questões de concurso: 
+Procurador do Estado/MG 2022 - FGV 
+Sobre a proteção dos direitos relativos à propriedade industrial analise as afirmativas a seguir e assinale (V) para 
+a verdadeira e (F) para a falsa. 
+( ) A invenção é nova quando não compreendida no estado da técnica, porém não será considerada como estado 
+da técnica a divulgação de invenção, quando ocorrida durante os 12 (doze) meses que precederem a data de 
+depósito 
+ou 
+a 
+da 
+prioridade 
+do 
+pedido 
+de 
+patente, 
+se 
+promovida 
+pelo 
+inventor. 
+( ) Consideram-se bens móveis, para os efeitos legais, os direitos de propriedade industrial, exceto o direito à 
+proteção pela indicação geográfica. 
+( ) A extensão da proteção conferida pela patente será determinada pelo teor das reivindicações, interpretado 
+com base no relatório descritivo e nos desenhos. 
+As afirmativas são, na ordem apresentada, respectivamente, 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+a) F – V – F.  
+b) V – V – F.  
+c) V – F – V. 
+d) F – F – F. 
+e) F – F – V.  
+ 
+MP/PA – 2023 – Promotor de Justiça Substituto  
+Assinale a opção correta de acordo com a Lei n.º 9.279/1996. 
+ Uma pessoa ou empresa somente pode requerer patente em nome próprio.  
+a) Os métodos matemáticos se enquadram como modelos de utilidade. 
+b) A vigência máxima da patente de invenção é de quinze anos, a contar da data da publicação do trabalho 
+inventivo. 
+c) A invenção é nova quando compreendida no estado da técnica. 
+d) A ação destinada a reparar dano a direito de propriedade industrial se sujeita ao prazo prescricional de 
+cinco anos. 
+ 
+c) Aplicação industrial: se a invenção não comporta uma industrialização, não pode ser patenteada quando o 
+objeto for passível ou capaz de ser fabricado ou utilizado em qualquer tipo/gênero de indústria, incluindo as 
+indústrias agrícolas, extrativas e de produtos manufaturados ou naturais. 
+ 
+✓ Somente é possível patentear aquilo que poderá ser industrializado. 
+ 
+d) Não ter impedimento legal 
+Os casos de impedimento legal estão todos previstos em lei. 
+ 
+Lei n. 9.279/96, art. 18: “Não são patenteáveis: 
+I - o que for contrário à moral, aos bons costumes e à segurança, à ordem e à saúde públicas; 
+II - as substâncias, matérias, misturas, elementos ou produtos de qualquer espécie, bem como a modificação de 
+suas propriedades físico-químicas e os respectivos processos de obtenção ou modificação, quando resultantes de 
+transformação do núcleo atômico; e 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+III - o todo ou parte dos seres vivos, exceto os microorganismos transgênicos que atendam aos três requisitos de 
+patenteabilidade - novidade, atividade inventiva e aplicação industrial - previstos no art. 8º e que não sejam mera 
+descoberta. 
+Parágrafo único. Para os fins desta Lei, microorganismos transgênicos são organismos, exceto o todo ou parte de 
+plantas ou de animais, que expressem, mediante intervenção humana direta em sua composição genética, uma 
+característica normalmente não alcançável pela espécie em condições naturais.””. 
+ 
+Observações: 
+ 
+✓ Inciso I: não será patenteado o que for contrário a moral, aos bons costumes e à segurança, à ordem e à 
+saúde públicas. 
+✓ Inciso II: tudo o que resultar na transformação do núcleo atômico não pode ser patenteado. Isso ocorre 
+porque não é possível proteger, legalmente, invenções que tragam perigo à ordem e à segurança.  
+✓ Inciso III: conforme o texto legal, seres vivos (no todo ou em parte) não podem ser objeto de patente. 
+Entretanto, a lei prevê uma exceção: micro-organismos transgênicos que atendam aos três requisitos de 
+patenteabilidade - novidade, atividade inventiva e aplicação industrial. 
+ 
+TJ/SP – 2021 – VUNESP – Juiz Substituto  
+Sobre a legislação brasileira de propriedade industrial, é correto afirmar que 
+a) a patente de invenção e a de modelo de utilidade têm prazos de 15 e 20 anos, respectivamente, prorrogáveis 
+por igual período. 
+b) constituem violação do direito do titular da patente quaisquer atos a ela relativos praticados por terceiros não 
+autorizados. 
+c) microorganismos transgênicos não são patenteáveis ainda que preencham os requisitos de novidade, atividade 
+inventiva e aplicação industrial. 
+d) a licença compulsória de patente por interesse público não afasta a remuneração ao seu titular. 
+ 
+3.5. Não se considera: 
+A LPI indicou, no art. 10, aquilo que não é considerado invenção nem modelo de utilidade. 
+ 
+Lei 9.279/96, art. 10: “Não se considera invenção nem modelo de utilidade: 
+I - descobertas, teorias científicas e métodos matemáticos; 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+II - concepções puramente abstratas; 
+III - esquemas, planos, princípios ou métodos comerciais, contábeis, financeiros, educativos, publicitários, de 
+sorteio e de fiscalização; 
+IV - as obras literárias, arquitetônicas, artísticas e científicas ou qualquer criação estética; (direitos autorais) 
+V - programas de computador em si; 
+VI - apresentação de informações; 
+VII - regras de jogo; 
+VIII - técnicas e métodos operatórios ou cirúrgicos, bem como métodos terapêuticos ou de diagnóstico, para 
+aplicação no corpo humano ou animal; e 
+IX - o todo ou parte de seres vivos naturais e materiais biológicos encontrados na natureza, ou ainda que dela 
+isolados, inclusive o genoma ou germoplasma de qualquer ser vivo natural e os processos biológicos naturais”. 
+ 
+Observações: 
+✓ Art. 10, I – O professor destaca que teorias científicas e métodos matemáticos não são considerados 
+invenções nem modelos de utilidade. Eles podem até possuir uma proteção de direito autoral, mas não 
+da Lei de Propriedade Industrial. 
+✓ O art. 10, V, Lei 9.279/96 versa sobre programas de computadores. A princípio, programas de 
+computadores não são protegidos pela LPI. A proteção dada a tais programas é de direito autoral. 
+✓ Art. 10, VIII – Qualquer técnica cirúrgica não é considerada invenção nem modelo de utilidade. 
+ 
+Bloco 5 
+ 
+Questões de concurso:  
+ 
+TRF 4ª Região/2022 – Juiz Federal Substituto  
+Assinale a alternativa INCORRETA.   
+a) Se dois ou mais autores tiverem realizado a mesma invenção ou o mesmo modelo de utilidade, de forma 
+independente, o direito de obter patente será assegurado àquele que provar o depósito mais antigo, 
+independentemente das datas de invenção ou criação.   
+b) A Lei de Propriedade Industrial também se aplica ao pedido de patente ou de registro proveniente do 
+exterior depositado no país, mas apenas por quem tenha proteção assegurada por tratado ou convenção 
+em vigor no Brasil.   
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+c) Os programas de computador em si são considerados invenções, mas não são considerados modelos de 
+utilidade. 
+d) Os direitos de propriedade industrial são considerados bens móveis para os efeitos legais.  
+e) A nulidade da patente produzirá efeitos a partir da data do depósito do pedido.  
+ Letra C 
+ 
+(VUNESP - 2013 - TJ-RJ – Juiz) A respeito da patente, nos moldes em que é regida pela lei, assinale a alternativa 
+correta. 
+a) A invenção é dotada de atividade inventiva sempre que, para um técnico no assunto, não decorra de maneira 
+evidente ou óbvia do estado da técnica. 
+b) Consideram-se invenção os programas de computador em si. 
+c) Consideram-se como modelo de utilidade as descobertas, teorias científicas e métodos matemáticos. 
+d) Será considerada como estado da técnica a divulgação de invenção ou modelo de utilidade, quando ocorrida 
+durante os 12 meses que precederem a data do depósito ou da prioridade do pedido de patente, se promovida 
+pelo inventor. 
+Gabarito: A 
+ 
+MP/PA – 2023 – Promotor de Justiça Substituto  
+Assinale a opção correta de acordo com a Lei n.º 9.279/1996.  
+a) Uma pessoa ou empresa somente pode requerer patente em nome próprio.  
+b) Os métodos matemáticos se enquadram como modelos de utilidade. 
+c) A vigência máxima da patente de invenção é de quinze anos, a contar da data da publicação do trabalho 
+inventivo. 
+d) A invenção é nova quando compreendida no estado da técnica. 
+e) A ação destinada a reparar dano a direito de propriedade industrial se sujeita ao prazo prescricional de 
+cinco anos. 
+ 
+3.6. Titularidade 
+O Brasil adotou o sistema declarativo. Trata-se de uma presunção de que o titular é aquele que fez o depósito 
+primeiro. O titular pode ser pessoa física ou pessoa jurídica.  
+ 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+Lei n. 9.279/96, art. 7º: “Se dois ou mais autores tiverem realizado a mesma invenção ou modelo de utilidade, de 
+forma independente, o direito de obter patente será assegurado àquele que provar o depósito mais antigo, 
+independentemente das datas de invenção ou criação. 
+Parágrafo único. A retirada de depósito anterior sem produção de qualquer efeito dará prioridade ao depósito 
+imediatamente posterior”. 
+ 
+Questões de concurso:  
+ 
+TJ-PR 2017 - Caso dois autores tenham realizado a mesma invenção de forma independente, 
+a) qualquer um deles poderá requerer a patente, mediante nomeação e qualificação do outro. 
+b) aquele que comprovar a data de invenção mais antiga terá direito ao privilégio temporário para a utilização. 
+c) aquele que primeiro obtiver o registro usufruirá do privilégio temporário para a utilização da invenção. 
+d) aquele que provar o depósito mais antigo terá direito a obter a patente 
+ 
+TRF 4ª Região/2022 – Juiz Federal Substituto  
+Assinale a alternativa INCORRETA.   
+a) Se dois ou mais autores tiverem realizado a mesma invenção ou o mesmo modelo de utilidade, de forma 
+independente, o direito de obter patente será assegurado àquele que provar o depósito mais antigo, 
+independentemente das datas de invenção ou criação.   
+b) A Lei de Propriedade Industrial também se aplica ao pedido de patente ou de registro proveniente do 
+exterior depositado no país, mas apenas por quem tenha proteção assegurada por tratado ou convenção 
+em vigor no Brasil.   
+c) Os programas de computador em si são considerados invenções, mas não são considerados modelos de 
+utilidade. 
+d) Os direitos de propriedade industrial são considerados bens móveis para os efeitos legais.  
+e) A nulidade da patente produzirá efeitos a partir da data do depósito do pedido.  
+ Letra C 
+ 
+Do Usuário Anterior 
+Lei n. 9.279/96, art. 45: “À pessoa de boa fé que, antes da data de depósito ou de prioridade de pedido de patente, 
+explorava seu objeto no País, será assegurado o direito de continuar a exploração, sem ônus, na forma e condição 
+anteriores. 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+§ 1º O direito conferido na forma deste artigo só poderá ser cedido juntamente com o negócio ou empresa, ou 
+parte desta que tenha direta relação com a exploração do objeto da patente, por alienação ou arrendamento. 
+§ 2º O direito de que trata este artigo não será assegurado a pessoa que tenha tido conhecimento do objeto da 
+patente através de divulgação na forma do art. 12, desde que o pedido tenha sido depositado no prazo de 1 (um) 
+ano, contado da divulgação.” 
+ 
+Conforme art. 45 da LPI, à pessoa de boa-fé que, antes da data de depósito explorava seu objeto no país, será 
+assegurado o direito de continuar a exploração, sem ônus, na forma e condição anteriores. Assim sendo, se a 
+pessoa já produzia algo a partir de uma determinada invenção ou criação e outra pessoa faz a patente, aquela 
+pessoa que atuava de boa-fé continuará produzindo sem pagar remuneração àquela que patenteou. Entretanto, 
+essa pessoa de boa-fé não poderá fazer a patente da mesma invenção ou criação e nem poderá licenciar o uso 
+para terceiros, pois esses direitos serão todos de quem possui a patente. 
+ 
+Questões de concurso: 
+ 
+TJ/MS 2020 – Juiz Substituto – FCC - Considere as seguintes proposições acerca da propriedade industrial: 
+ I. Não são patenteáveis o todo ou parte dos seres vivos, com exceção dos microrganismos transgênicos que 
+atendam aos requisitos legais de patenteabilidade e que não sejam mera descoberta. 
+II. À pessoa de boa-fé que, antes da data de depósito ou de prioridade de pedido de patente, explorava seu objeto 
+no País, será assegurado o direito de continuar a exploração, sem ônus, na forma e condição anteriores. 
+III. Se dois ou mais autores tiverem realizado a mesma invenção ou modelo de utilidade, de forma independente, 
+o direito de obter patente será assegurado àquele cuja invenção ou criação for mais antiga, independentemente 
+da data do depósito. 
+IV. Quando se tratar de invenção ou de modelo de utilidade realizado conjuntamente por duas ou mais pessoas, 
+a patente somente poderá ser requerida por todas elas, em conjunto, vedado o requerimento individual. 
+V. É patenteável a invenção que atenda aos requisitos de novidade e atividade inventiva, ainda que desprovida de 
+aplicação industrial. 
+De acordo com a atual redação da Lei n° 9.279/1996, está correto o que se afirma APENAS em 
+A I e II. 
+B I e III. 
+C II e IV. 
+D III e V. 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+E IV e V. 
+Gabarito: A 
+ 
+Patente x empregado. 
+ 
+Lei n. 9.279/96, art. 88: “A invenção e o modelo de utilidade pertencem exclusivamente ao empregador quando 
+decorrerem de contrato de trabalho cuja execução ocorra no Brasil e que tenha por objeto a pesquisa ou a 
+atividade inventiva, ou resulte esta da natureza dos serviços para os quais foi o empregado contratado. 
+§ 1º Salvo expressa disposição contratual em contrário, a retribuição pelo trabalho a que se refere este artigo 
+limita-se ao salário ajustado. 
+§ 2º Salvo prova em contrário, consideram-se desenvolvidos na vigência do contrato a invenção ou o modelo de 
+utilidade, cuja patente seja requerida pelo empregado até 1 (um) ano após a extinção do vínculo empregatício.” 
+ 
+➢ Atenção: se a invenção é decorrente do contrato de trabalho e o objeto do contrato é a pesquisa ou a 
+atividade inventiva, a invenção e o modelo de utilidade pertencem exclusivamente ao empregador. 
+ 
+Lei n. 9.279/96, art. 90: “Pertencerá exclusivamente ao empregado a invenção ou o modelo de utilidade por ele 
+desenvolvido, desde que desvinculado do contrato de trabalho e não decorrente da utilização de recursos, meios, 
+dados, materiais, instalações ou equipamentos do empregador”. 
+ 
+➢ Se a invenção não é decorrente do contrato de trabalho e o empregado não utiliza recursos, meios, dados, 
+materiais, instalações ou equipamentos do empregador, a invenção e o modelo de utilidade pertencem 
+exclusivamente ao empregado. 
+ 
+Lei n. 9.279/96, art. 91: “A propriedade de invenção ou de modelo de utilidade será comum, em partes iguais, 
+quando resultar da contribuição pessoal do empregado e de recursos, dados, meios, materiais, instalações ou 
+equipamentos do empregador, ressalvada expressa disposição contratual em contrário”. 
+ 
+➢ Se a invenção não é decorrente do contrato de trabalho, mas o empregado utiliza recursos, meios, dados, 
+materiais, instalações ou equipamentos do empregador, a invenção e o modelo de utilidade serão de 
+titularidade comum, em partes iguais, entre empregador e empregado. 
+ 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+➢ Quadro-resumo: 
+ 
+Contrato de 
+Trabalho 
+Objeto: pesquisa ou 
+atividade inventiva 
+Recursos, instalações, 
+equipamentos, dinheiro, etc 
+Titularidade 
+Sim 
+Sim  
+Sim 
+Exclusiva do 
+empregador 
+Sim 
+Não  
+Não 
+Exclusiva do 
+empregado 
+Sim 
+Não  
+Sim 
+Empregador e 
+empregado (em 
+partes iguais) 
+ 

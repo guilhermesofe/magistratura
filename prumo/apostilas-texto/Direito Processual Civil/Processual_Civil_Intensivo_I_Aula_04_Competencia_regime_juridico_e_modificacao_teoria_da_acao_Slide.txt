@@ -1,0 +1,149 @@
+DIREITO PROCESSUAL CIVIL – FERNANDO GAJARDONI
+Aula 04
+
+Jurisdição e Competência III
+
+www.g7juridico.com.br
+5. Regime jurídico da competência interna
+(QUADRO SINÓTICO)
+
+www.g7juridico.com.br
+ABSOLUTA
+RELATIVA
+CRITÉRIOS
+RG funcional/hierárquico e material
+RG valorativo e territorial
+PREVISÃO LEGAL
+Art. 64 §§ CPC
+Art. 65 CPC (art. 64, §§ 2º a 4º também valem 
+para  a competência relativa)
+INTERESSE PROTEGIDO
+PÚBLICO
+PRIVADO
+CONHECIMENTO PELO 
+JUIZ
+De ofício, em qualquer momento e grau de jurisdição (e o  art. 
+10 do CPC? - STJ, AgInt no RMS 61.732/SP + en 4 ENFAM)
+Só mediante alegação da parte ou MP (súmula 
+33, STJ) (art. 65, pu, CPC).
+DERROGABILIDADE
+NÃO (art. 62 do CPC) (inaplicabilidade do art. 190 CPC - 
+majoritário)
+SIM: foro de eleição (art. 63, CPC) e 
+conexão/continência (arts. 54//60 CPC)
+MOMENTO e MODO 
+PARA ALEGAÇÃO
+Preliminar de contestação (art. 64, CPC - IDEAL) ou a qualquer 
+momento (art. 64, § 1º, CPC)
+Preliminar de contestação, sob pena de 
+prorrogação
+VIOLAÇÃO
+Nulidade dos atos praticados e não ratificados (64, § 3º, CPC).
+Cabe ação rescisória (art. 966 II, CPC)
+Não gera nulidade: prorrogação de 
+competência (art. 65 CPC).  Não cabe rescisória
+
+www.g7juridico.com.br
+5. Regime jurídico da competência interna
+5.1. Critério territorial/absoluto (art. 47, e § 2º, CPC) (art. 2º da Lei 
+7.347/85)
+5.2. Critério valorativo/absoluto (art. 3º, § 3º, da Lei 10.259/2001) (art. 
+2º, § 4º, da Lei 12.153/2009)
+5.3. Foro de eleição
+ 
+a) 04 requisitos (arts. 62 e 63, caput e § 1º e 5º, cf. Lei 14.879/2024)
+ 
+b) eficácia: só para partes subscritoras e sucessores (art. 63, § 2º) (Ex. 1.647 CC)
+ 
+c) abusividade do foro de eleição (63, §§ 3º e 4º) (momento do 
+reconhecimento)
+
+www.g7juridico.com.br
+6. Causas modificativas de competência
+6.1. Perpetuatio jurisdictionis (art. 43, CPC) (registro/distribuição) 
+(súmula 58 STJ – execução fiscal)
+6.2 Causas modificativas legais (exceções ao art. 43 CPC)
+a)
+Supressão do órgão judiciário (43 CPC)
+b)
+Alteração da competência absoluta (43 CPC) (SV 22 STF + 367 STJ)
+c)
+IDC (art. 109-V-A e §5º, da CF)
+d)
+Cumprimento de sentença (516, parágrafo, CPC)
+e)
+Casos da infância/Juventude (147 ECA) (jurisprudencial e controvertido)
+f)
+Conexão (55 CPC) e Continência (56/57 CPC): 58/59 CPC
+
+www.g7juridico.com.br
+6. Causas modificativas de competência
+6.3. Conexão e continência (economia processual + decisões contraditórias)
+a.
+conceitos (arts. 55 e 56/57 CPC)
+b. ambas: causa modificativa só na competência relativa
+c.
+ambas: sem cogência na unificação (55, § 1º, CPC e s. 235 STJ)
+d. conexão: identidade pela causa de pedir remota (fundamentos de fato) e 
+pedido mediato (bem da vida)
+e.
+conexão: critério materialista (55, §§ 2º, CPC) (= relação material)
+f.
+conexão: unificação s/conexão (55, § 3º, CPC) (para multitudinárias: IRDR)
+g.
+continência: caso em que gera litispendência (57 CPC)
+h. ambas: critério de unificação: prevenção (58 e 59 CPC) (s. 489 STJ)
+
+Teoria da ação I
+
+www.g7juridico.com.br
+Ação
+1. Conceito e matiz constitucional do direito de ação (art. 5º, XXXV, 
+CF e art. 3º, CPC - acesso à Justiça)
+2. Ação de direito processual/constitucional x Ação de direito 
+material (art. 1.210, § 1º, CC; 539, § 1º, CPC, 1.467 do CC c.c. 703 
+do CPC, etc). CUIDADO: art. 345 do CP e Lei 13.869/2019)
+3. Atipicidade das ações (nome) (Romanismo) (elementos da ação)
+
+www.g7juridico.com.br
+Ação
+4. Teorias modernas sobre o direito de ação (autonomistas: autônoma à 
+relação jurídica material) (abstratas: s/ relação c/ a titularidade do dir. material)
+a) teoria autonomista/abstrata
+pura (século XX): i) direito ao 
+pronunciamento estatal de qualquer teor; ii) incondicionada- sem CA
+b) teoria (autonomista/abstrata) eclética/instrumental (1930 - Liebman) : 
+i) direito a pronunciamento de mérito (direito constitucional de ação 
+ou de petição ou de acesso X direito processual de ação); ii)
+condicionada – existem CA; iii) a ausência das CAs, a qq momento 
+(cognição sumária ou plena), gera extinção sem análise do direto 
+material
+
+www.g7juridico.com.br
+Ação
+4. Teorias sobre o direito de ação
+c) teoria (autonomista, abstrata e eclética/instrumental) da asserção 
+(teoria della prospetazione) (mix entre as teorias autonomistas pura e
+eclética) (análise das CA conforme alegação autoral inicial – em 
+cognição sumária) (Falhas: art. 5º, § 4º, LACP; art. 1º, parágrafo, LACP; 
+art. 142, § 2º, CF; etc)
+
+www.g7juridico.com.br
+ATENÇÃO. No Brasil doutrina se divide entre a teoria eclética 
+(DINAMARCO) e da asserção (KAZUO, BARBORA MOREIRA, etc), 
+conforme art. 485, VI, CPC. Mas no âmbito do STJ tem prevalecido a 
+teoria da asserção (Tema 939 – Repetitivo) (REsp 818.603-RS, 
+Terceira Turma, DJe 3/9/2008; e REsp 1.395.875-PE, Segunda 
+Turma, DJe 7/3/2014)
+
+www.g7juridico.com.br
+Ação
+5. Direito processual da ação e condições da ação
+5.1. Fundamento: economia processual (Liebman)
+5.2. Espécies (arts. 17 e 485, VI, CPC)
+ 
+i - interesse de agir (ou interesse processual)
+ 
+ii - legitimidade ad causam
+ 
+(iii - e a possibilidade jurídica dos elementos da ação? – 3 POSIÇÕES)

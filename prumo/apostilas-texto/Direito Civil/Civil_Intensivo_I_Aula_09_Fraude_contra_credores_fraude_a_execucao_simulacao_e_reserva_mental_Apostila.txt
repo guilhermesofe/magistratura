@@ -1,0 +1,469 @@
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+INTENSIVO I 
+DIREITO CIVIL 
+MÔNICA QUEIROZ 
+AULA 9 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário 
+Fraude contra credores x Fraude de execução 
+Simulação  
+Hipóteses  
+Reserva mental  
+Invalidade do negócio jurídico  
+Efeitos 
+ 
+Anulabilidade  
+Conversão substancial do nulo 
+ 
+Bloco 1 
+Vícios Sociais 
+ 
+Relembrando 
+A fraude contra credores ocorre quando o devedor pratica atos de disposição ou lapidação patrimonial 
+para frustrar o futuro recebimento de um crédito.  
+ 
+Hipóteses de fraude contra credores: 
+a) Fraude a título gratuito: ela se manifesta quando o devedor passa a doar seus bens a terceiros e também 
+quando perdoa créditos existentes (remissão de crédito). 
+ 
+b) Fraude a título oneroso: ocorre quando o devedor passa a alienar seus bens. 
+c) Pagamento de dívida ainda não vencida:  
+ 
+
+ 
+2 
+www.g7juridico.com.br 
+d) Concessão de garantias a credor quirografário: credor quirografário é aquele que não tem preferência 
+no concurso de credores. 
+ 
+Não há configuração de fraude contra credores: 
+ 
+CC, art. 164: “Presumem-se, porém, de boa-fé e valem os negócios ordinários indispensáveis à 
+manutenção de estabelecimento mercantil, rural, ou industrial, ou à subsistência do devedor e de sua 
+família.” 
+ 
+1) Fraude contra credores (arts. 158/165, CC) - continuação 
+ 
+Requisitos: 
+1º) Insolvência do devedor ou iminência de se tornar insolvente:  
+O devedor é insolvente quando seu passivo é superior a seu ativo. 
+ 
+Ex.1: “A’” é um devedor insolvente, pois possui um único carro de R$ 50.000,00 como patrimônio e uma 
+dívida de R$ 1.000.000,00. Caso “B” doe seu carro, haverá fraude contra credores. 
+ 
+Ex.:2 “B” é um devedor solvente, pois possui um patrimônio de 5 milhões de reais e uma dívida de R$ 
+200.000,00. Caso “B” doe seu carro, não haverá fraude contra credores. 
+ 
+2º) Eventus damni (evento danoso): para que a fraude contra credores seja configurada, o credor deve 
+sofrer um dano. 
+ 
+3º) Consilium fraudis: trata-se do conluio fraudulento, que deverá existir entre o devedor e o terceiro que 
+com ele realiza o negócio. 
+ 
+Obs.: O consilium fraudis é presumido em determinadas situações, como na fraude a título gratuito (art. 
+158 do CC), no pagamento de dívida ainda não vencida (artigo 162 do CC) e na concessão de garantia a 
+credor quirografário (artigo 163 do CC).  
+ 
+⮚ Desta forma, o conluio fraudulento deverá ser provado apenas na fraude a título oneroso. 
+O credor prejudicado deverá manejar uma ação para reaver seus direitos. 
+ 
+
+ 
+3 
+www.g7juridico.com.br 
+Ação Pauliana ou Revocatória – Prazo decadencial de 4 anos (art. 178 do CC). 
+ 
+Legitimidade ativa:  
+Credor quirografário: por não possuir garantias para perseguir. 
+ 
+Obs.: o credor titular de garantia real, em princípio, não terá legitimidade para ajuizar a ação pauliana, 
+pois ele não precisa fazer isso. Neste caso, o credor deverá perseguir o bem que foi dado em garantia 
+(direito de sequela). 
+ 
+Credor titular de garantia (se a garantia se tornar insuficiente – art. 158, §1º, CC): é uma exceção, pois o 
+credor titular de garantia apenas poderá manejar ação pauliana se esta se tornar insuficiente. 
+ 
+Ex.: “A” dá em garantia a “B” sua fazenda, por possuir o mesmo valor da dívida. Contudo, a fazenda é 
+desvalorizada por ser construído uma penitenciária em suas redondezas. Neste caso, “B” poderá manejar 
+ação pauliana ou revocatória. 
+ 
+CC, art. 158. “Os negócios de transmissão gratuita de bens ou remissão de dívida, se os praticar o devedor 
+já insolvente, ou por eles reduzido à insolvência, ainda quando o ignore, poderão ser anulados pelos 
+credores quirografários, como lesivos dos seus direitos. 
+§ 1 o Igual direito assiste aos credores cuja garantia se tornar insuficiente.” 
+ 
+Legitimidade passiva (art. 161, CC) 
+ 
+● Devedor;  
+● A pessoa que com ele celebrou a estipulação considerada fraudulenta; 
+● Terceiro adquirente (má-fé). 
+ 
+CC, art. 161: “A ação, nos casos dos arts. 158 e 159 , poderá ser intentada contra o devedor insolvente, a 
+pessoa que com ele celebrou a estipulação considerada fraudulenta, ou terceiros adquirentes que hajam 
+procedido de má-fé.” 
+ 
+Fraude contra credores x Fraude de execução 
+
+ 
+4 
+www.g7juridico.com.br 
+ 
+O ponto em comum entre os institutos é que, em ambos, há um devedor que não deseja que o credor 
+receba e, para isso, dispõe de seu patrimônio. 
+ 
+Diferenças: 
+● Fraude contra credores é um instituto do direito civil. Fraude de execução é instituto do direito 
+processual civil. 
+● Momento - Há fraude contra credores quando a disposição de bens ocorre antes de uma ação 
+judicial, prevalecendo o entendimento de ser anterior à citação do devedor. Se já houve a citação, 
+temos fraude à execução. 
+ 
+Alguns autores afirmam que o marco temporal para a diferenciação entre ambas deve ser o ajuizamento 
+da ação e não a citação, sob o fundamento de que isso evitaria a disposição do patrimônio anterior à 
+citação quando o devedor já possuir ciência do ajuizamento de ação. Esse entendimento é minoritário. 
+ 
+Bloco 2 
+ 
+ 
+Lembrando que as consequências da fraude contra credores são mais tênues do que as da fraude de 
+execução.  
+ 
+
+ 
+5 
+www.g7juridico.com.br 
+Obs.01: Tradicionalmente, na fraude à execução, exigia-se apenas a comprovação do evento danoso, 
+prescindindo da comprovação do conluio fraudulento. 
+ 
+O conluio fraudulento era presumido na fraude de execução. Este entendimento foi alterado pelo STJ, 
+resultando na edição da súmula abaixo, passando a ser necessário sua comprovação: 
+ 
+Súmula 375, STJ: “O reconhecimento da fraude à execução depende do registro da penhora do bem 
+alienado ou da prova de má-fé do terceiro adquirente.”  
+ 
+2) Simulação (art. 167, CC) 
+A simulação recebeu um novo regime jurídico no CC/2002 em relação ao Código antigo, pois, neste, o ato 
+simulado era apenas anulável. No CC/2002, há uma sanção mais gravosa do que a anulabilidade, pois o 
+Código Civil prevê a nulidade do negócio simulado. 
+ 
+Conceito: a simulação é o intencional desacordo entre a vontade manifestada e o resultado. 
+ 
+No CC/1916, o ato simulado era anulado. No CC/2002, o ato é nulo. 
+ 
+Exemplo: imagine que haja um homem casado que, não podendo doar bens à amante, simula uma compra 
+e venda, pois artigo 550 do CC1 proíbe tal doação.  
+ 
+No exemplo acima, há dois atos: ato real ou dissimulado e o ato simulado:             
+CC, art. 167: “É nulo o negócio jurídico simulado, mas subsistirá o que se dissimulou, se válido for na 
+substância e na forma.” 
+ 
+a) Ato real ou dissimulado: é aquilo que o sujeito esconde.  
+No exemplo acima, o ato dissimulado é a doação feita à amante, que não deve subsistir em razão da 
+proibição prevista no artigo 550 do CC, conforme preceitua a segunda metade do artigo 167 do CC. 
+ 
+ 
+1 CC, art. 550. A doação do cônjuge adúltero ao seu cúmplice pode ser anulada pelo outro cônjuge, ou por 
+seus herdeiros necessários, até dois anos depois de dissolvida a sociedade conjugal. 
+
+ 
+6 
+www.g7juridico.com.br 
+ 
+ 
+b) Ato simulado: é aquilo que o sujeito apresenta para a sociedade.  
+No exemplo citado, o ato simulado é a compra e venda, que será nula em razão do disposto na primeira 
+metade do artigo 167.  
+ 
+ 
+ 
+Obs.01: No exemplo acima, a compra e venda será nula e a doação não subsistirá. 
+ 
+Obs. 02: O negócio só subsistirá se válido na sua substância e na sua forma: 
+ 
+Exemplo: “A” vende o imóvel a “B” por R$ 1.000.000,00, mas, na escritura pública, consta o valor de R$ 
+600.000,00 com fins ao menor pagamento de ITBI. Neste caso, o ato simulado é a declaração de que a 
+venda do imóvel foi de R$ 600.000,00. Esta declaração será nula, mas a compra e venda, por ser válida, 
+subsistirá. 
+ 
+Atenção: O negócio jurídico simulado é nulo. O que pode subsistir ou não é o ato dissimulado. 
+ 
+Hipóteses: artigo 167 do CC - rol meramente exemplificativo. 
+ 
+CC, art. 167, § 1º: “Haverá simulação nos negócios jurídicos quando: 
+I - aparentarem conferir ou transmitir direitos a pessoas diversas daquelas às quais realmente se conferem, 
+ou transmitem; (ex.: o laranja; o tutor que, por não poder adquirir bens do tutelado, vende um bem a 
+alguém que possua confiança). 
+II - contiverem declaração, confissão, condição ou cláusula não verdadeira; (exemplo citado 
+anteriormente, em que se altera o valor da venda para pagar menos ITBI) 
+III - os instrumentos particulares forem antedatados, ou pós-datados. (ex.: contrato com data anterior ou 
+posterior à data de sua assinatura)” 
+ 
+
+ 
+7 
+www.g7juridico.com.br 
+Bloco 3 
+ 
+Classificação da Simulação: realizada pela doutrina. 
+a) Absoluta: é aquela em que não são buscados os efeitos naturais do ato praticado, pois o agente apenas 
+finge praticar o ato. 
+ 
+Ex.: imagine um homem casado que, antevendo o fim de seu casamento, emita notas promissórias a um 
+amigo para que este seja o seu credor e, dessa forma, consiga ficar com os bens. 
+                              
+b) Relativa: é aquela em que são buscados os efeitos do ato praticado, que poderá ser objetiva ou 
+subjetiva. 
+ 
+ 
+ 
+- Objetiva: há a prática de um negócio para encobrir outro.  
+No exemplo do homem casado e da amante, há a prática da compra e venda para encobrir a doação. 
+ 
+- Subjetiva: ocorre por interposição (ex.: laranja). 
+ 
+Obs.: Proteção do terceiro de boa-fé - artigo 167, §2º, do CC. 
+ 
+CC, art. 167, § 2º, CC: “Ressalvam-se os direitos de terceiros de boa-fé em face dos contraentes do negócio 
+jurídico simulado.” 
+ 
+Ex.: Imagine uma amante que recebeu o imóvel por meio de simulação, mas o vende a um terceiro de boa-
+fé.  
+Caso a esposa ingresse com pedido de decretação de nulidade, o bem não poderá ser retirado do terceiro. 
+Neste caso, a esposa poderá requerer o valor do bem (indenização). 
+ 
+Reserva mental 
+Trata-se da manifestação de vontade intencionalmente não querida pelo agente.  
+
+ 
+8 
+www.g7juridico.com.br 
+ 
+Ex.: imagine que um estrangeiro, querendo unicamente regularizar sua situação no Brasil, case-se com 
+alguém que por ele está apaixonado. Este casamento não possui problemas, pois o estrangeiro não 
+manifestou a sua real intenção (reserva mental). Contudo, se o estrangeiro informa a pessoa com quem 
+está se casando que assim o fará apenas para regularizar sua situação, há simulação e o casamento é nulo. 
+ 
+ Se a pessoa passa a ter conhecimento, o ato se torna bilateral e há simulação. 
+ 
+CC, art. 110: “A manifestação de vontade subsiste ainda que o seu autor haja feito a reserva mental de 
+não querer o que manifestou, salvo se dela o destinatário tinha conhecimento.” 
+ 
+INVALIDADE DO NEGÓCIO JURÍDICO 
+ 
+O negócio inválido será submetido a uma sanção, que será a nulidade ou a anulabilidade. 
+ 
+1) Nulidade (Nulidade Absoluta) 
+ 
+- Conceito: nulidade ou nulidade absoluta é a sanção que se impõe ao negócio jurídico por conter um 
+defeito grave. 
+ 
+- Interesse público: a nulidade ofende o interesse público. 
+ 
+- Hipóteses: arts. 166/167, CC 
+ 
+CC, art. 166: “É nulo o negócio jurídico quando: 
+I - celebrado por pessoa absolutamente incapaz; (art. 3º do CC - desde que a pessoa não tenha sido 
+representada). 
+II - for ilícito, impossível ou indeterminável o seu objeto; (ex.: contrato de compra e venda de cocaína ou 
+de lotes na lua) 
+III - o motivo determinante, comum a ambas as partes, for ilícito; (ex.: sequestro com contrato de locação 
+de veículo em que o locador tem ciência do crime - o contrato será nulo em razão do motivo determinante 
+de sua celebração) 
+✔ Obs.: Se o motivo determinante for ilícito, mas não for comum a ambas as partes, não será caso 
+de nulidade. 
+
+ 
+9 
+www.g7juridico.com.br 
+Bloco 4 
+IV - não revestir a forma prescrita em lei; (imóvel sem escritura pública e superior a 30 salários-mínimos) 
+V - for preterida alguma solenidade que a lei considere essencial para a sua validade; (a doutrina afirma 
+que não seria necessária esta previsão por ser a solenidade uma forma - já prevista no inciso IV) 
+VI - tiver por objetivo fraudar lei imperativa; (a doutrina também afirma que não seria necessária esta 
+previsão por já estar prevista no inciso II) 
+VII - a lei taxativamente o declarar nulo, ou proibir-lhe a prática, sem cominar sanção  
+✔ Obs.1: Nulidade taxativa (primeira metade do inciso) – ocorre quando a lei diz expressamente ser 
+o negócio nulo - Ex.: doação universal de todos os bens (art. 548 do CC – doação universal) 
+✔ Obs. 2: Nulidade virtual (segunda metade do inciso) – ocorre nos casos em que a lei não diz 
+expressamente ser nulo o negócio e não impõe sanção, utilizando geralmente as palavras defeso, 
+vedado, proibido.  
+Ex.: é proibida a herança de pessoa viva - embora o art. 426 do CC assim não mencione 
+expressamente, caso ocorra, o negócio será nulo. 
+ 
+Efeitos:  
+ 
+O negócio nulo não produz efeitos, pois a sentença que declara a nulidade possui efeitos ex tunc, ou seja, 
+a partir de sua prolação, e retroage no tempo destruindo tudo o que ficou para trás. 
+ 
+ 
+ 
+- Poderão alegar a nulidade (art. 168): o Interessado, o MP e o juiz (de ofício). 
+ 
+ 
+
+ 
+10 
+www.g7juridico.com.br 
+CC, art. 168: “As nulidades dos artigos antecedentes podem ser alegadas por qualquer interessado, ou 
+pelo Ministério Público, quando lhe couber intervir. 
+Parágrafo único. As nulidades devem ser pronunciadas pelo juiz, quando conhecer do negócio jurídico ou 
+dos seus efeitos e as encontrar provadas, não lhe sendo permitido supri-las, ainda que a requerimento das 
+partes.” 
+ 
+- Possibilidade de confirmação (art. 169, 1ª met.): o negócio nulo não é suscetível de confirmação. 
+ 
+CC, art. 169: “O negócio jurídico nulo não é suscetível de confirmação, nem convalesce pelo decurso do 
+tempo.” 
+ 
+- Prazo: não há prazo (art. 169, 2ª met.) 
+ 
+A segunda metade do art. 169 do CC afirma que o negócio nulo não convalesce pelo decurso do tempo. 
+ 
+✔ Convalescer é se curar. 
+ 
+2) Anulabilidade (Nulidade Relativa) 
+ 
+- Conceito: Anulabilidade é a sanção que se impõe ao negócio jurídico por conter um defeito leve ou menos 
+grave. 
+ 
+- Interesse particular: Neste caso, ocorre uma ofensa a um interesse particular e não ao interesse público. 
+ 
+- Hipóteses: art. 171, I e II, CC - Trata-se de rol meramente exemplificativo. 
+ 
+CC, art. 171: “Além dos casos expressamente declarados na lei, é anulável o negócio jurídico: 
+I - por incapacidade relativa do agente; 
+II - por vício resultante de erro, dolo, coação, estado de perigo, lesão ou fraude contra credores.” 
+ 
+- Efeitos:  
+ 
+Corrente Tradicional: o negócio anulável produz efeitos desde a sua celebração até a sentença que decrete 
+a sua anulação.  
+
+ 
+11 
+www.g7juridico.com.br 
+Esta sentença possui efeitos ex nunc, ou seja, não retroage. 
+ 
+Corrente contemporânea: a sentença que decreta a anulação possui efeitos ex tunc (art. 182), de forma 
+que o negócio nulo ou anulável não produz efeitos.  
+Esta corrente fundamenta o posicionamento na redação do artigo 182 do CC, que propõe o retorno ao 
+status quo ante: 
+ 
+CC, art. 182: “Anulado o negócio jurídico, restituir-se-ão as partes ao estado em que antes dele se achavam, 
+e, não sendo possível restituí-las, serão indenizadas com o equivalente.” 
+ 
+ 
+                                          
+- Quem poderá (art. 177): apenas o interessado pode alegar a anulabilidade. Desta forma, o MP não pode 
+requerer nem o juiz (de ofício) pode declarar a anulabilidade do negócio jurídico. 
+ 
+CC, art. 177: “A anulabilidade não tem efeito antes de julgada por sentença, nem se pronuncia de ofício; 
+só os interessados a podem alegar, e aproveita exclusivamente aos que a alegarem, salvo o caso de 
+solidariedade ou indivisibilidade.” 
+ 
+- Possibilidade de confirmação (art. 172): 
+O negócio jurídico anulável é suscetível de confirmação.  
+ 
+CC, art. 172: “O negócio anulável pode ser confirmado pelas partes, salvo direito de terceiro.” 
+ 
+Bloco 5 
+ 
+- Prazo:  art. 178, CC = 4 anos para as hipóteses dos incs. I e II, art. 171 
+O prazo de 4 anos é específico para as hipóteses do art. 171, I e II do CC2 
+ 
+2 CC, art. 171: “Além dos casos expressamente declarados na lei, é anulável o negócio jurídico: 
+
+ 
+12 
+www.g7juridico.com.br 
+ 
+CC, art. 178: “É de quatro anos o prazo de decadência para pleitear-se a anulação do negócio jurídico, 
+contado: 
+I - no caso de coação, do dia em que ela cessar; 
+II - no de erro, dolo, fraude contra credores, estado de perigo ou lesão, do dia em que se realizou o negócio 
+jurídico; 
+III - no de atos de incapazes, do dia em que cessar a incapacidade.” 
+ 
+Obs.1: No caso de coação, o prazo de quatro anos não começa a correr na data de celebração do negócio 
+jurídico, mas apenas a partir da data quando ela cessar. 
+ 
+✔ Atenção: Em relação ao inciso III do art. 178 do CC, é necessário ter atenção, pois ele se refere tão 
+somente ao relativamente incapaz. Lembrando que os atos de absolutamente incapazes não são 
+anuláveis, mas sim nulos (e não há prazo). 
+ 
+Para as demais hipóteses: 2 anos (art. 179, CC) 
+Atenção: O art. 171 do CC é exemplificativo, ou seja, podem existir outras possibilidades de anulabilidade. 
+Ex.: o art. 496 do CC trata da anulação de compra e venda realizada por pai ao filho sem as autorizações 
+dos demais descendentes e de seu cônjuge.  
+ 
+CC, art. 496: “É anulável a venda de ascendente a descendente, salvo se os outros descendentes e o 
+cônjuge do alienante expressamente houverem consentido. 
+Parágrafo único. Em ambos os casos, dispensa-se o consentimento do cônjuge se o regime de bens for o 
+da separação obrigatória.” 
+ 
+CC, art. 179: “Quando a lei dispuser que determinado ato é anulável, sem estabelecer prazo para pleitear-
+se a anulação, será este de dois anos, a contar da data da conclusão do ato. 
+ 
+O artigo 179 do CC se aplica aos casos em que o legislador menciona a anulabilidade sem fixar prazo. 
+ 
+ 
+I - por incapacidade relativa do agente; 
+II - por vício resultante de erro, dolo, coação, estado de perigo, lesão ou fraude contra credores.” 
+
+ 
+13 
+www.g7juridico.com.br 
+Atenção: O prazo de dois anos, de acordo com o artigo 179 do CC, começa a correr da celebração do 
+contrato. Contudo, há orientação doutrinária no sentido de que o prazo deve ter início após o 
+conhecimento dos interessados.  
+ 
+Veja o enunciado a seguir. 
+ 
+Enunciado nº 538, CJF: “No que diz respeito a terceiros eventualmente prejudicados, o prazo decadencial 
+de que trata o art. 179 do Código Civil não se conta da celebração do negócio jurídico, mas da ciência que 
+dele tiverem.” 
+ 
+CONVERSÃO SUBSTANCIAL DO NULO: esse tema, segundo a professora, tem aparecido em provas 
+recentes. 
+ 
+Conceito: A conversão substancial do nulo se traduz no aproveitamento dos elementos de negócio nulo 
+em outro negócio que seja válido. 
+A conversão substancial do nulo se torna importante e útil uma vez que negócio nulo não pode ser 
+confirmado pelas partes. 
+ 
+ 
+ 
+Exemplo: A e B celebram contrato de compra e venda de um imóvel de valor superior a 30 vezes o salário-
+mínimo por instrumento particular, preterindo a forma prescrita em lei para tal negócio, que é a escritura 
+pública (art. 108, CC). Estamos diante de um negócio nulo (art. 166, IV, CC). Desse modo, as partes não 
+poderão confirmá-lo, porém, há possibilidade de solução. A solução seria a conversão substancial do nulo. 
+É sabido que a promessa de compra e venda não precisa seguir a forma do contrato definitivo (art. 462, 
+CC), podendo ser feita até mesmo por instrumento particular. Daí que a conversão substancial do nulo 
+consistirá em exatamente extrair do negócio nulo (o contrato de compra e venda) elementos que serão 
+aproveitados em um outro negócio válido (a promessa de compra e venda). 
+ 
+
+ 
+14 
+www.g7juridico.com.br 
+A conversão substancial do nulo vem, expressamente, prevista no art. 170, CC, veja:  
+ 
+CC, art. 170. “Se, porém, o negócio jurídico nulo contiver os requisitos de outro, subsistirá este quando o 
+fim a que visavam as partes permitir supor que o teriam querido, se houvessem previsto a nulidade.” 
+ 
+Os princípios que inspiram a conversão são: o princípio da conservação ou preservação do negócio jurídico 
+e o princípio da função social.  
+ 
+Existe a conversão substancial do anulável?  
+NÃO! A conversão substancial do anulável, segundo art. 172, CC, poderá ser confirmado. Portanto, não faz 
+sentido o legislador permitir a sua conversão, se já é permitida a sua confirmação pelas partes.  
+ 

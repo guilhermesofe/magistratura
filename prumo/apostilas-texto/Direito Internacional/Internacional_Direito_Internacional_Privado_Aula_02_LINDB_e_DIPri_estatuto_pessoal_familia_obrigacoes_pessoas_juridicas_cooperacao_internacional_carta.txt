@@ -1,0 +1,1501 @@
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+DISCIPLINAS COMPLEMENTARES 
+DIREITO INTERNACIONAL PRIVADO 
+DIEGO MACHADO 
+AULA 2 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+ 
+ 
+BLOCO 01 
+ 
+LINDB + DIPri 
+ 
+O ponto de partida é o artigo 7.º da LINDB, descrito pelo professor como "fundamental, revolucionário e importante". 
+Esse dispositivo determina que a lei do país em que a pessoa é domiciliada regula: 
+ 
+● o começo e o fim da personalidade; 
+● o nome; 
+● a capacidade; e 
+● os direitos de família. 
+ 
+Estatuto da pessoa e direito de família: 
+ 
+O elemento de conexão adotado no Brasil para o estatuto pessoal é, portanto, o domicílio — a denominada lex 
+domicilii. Esse critério sucedeu o da nacionalidade, abandonado em razão de sua insegurança: uma mesma pessoa 
+pode ter mais de uma nacionalidade ou, ao contrário, ser apátrida. O domicílio, por ser um conceito mais dinâmico, 
+encaixa-se melhor nas situações reais, adaptando-se a pessoas que estabelecem residências em lugares diferentes ao 
+longo da vida. 
+
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+ 
+O professor registra, a título de direito comparado, que na União Europeia — notadamente no Regulamento Sucessório 
+de 2012 — já se fala em "residência habitual", critério ainda mais flexível e moderno do que o domicílio, mas ressalva 
+que no Brasil o domicílio permanece como regra. 
+ 
+Art. 7º A lei do país em que domiciliada a pessoa determina as regras sobre o começo e o fim da personalidade, o 
+nome, a capacidade e os direitos de família (DOMICÍLIO). 
+ 
+§ 1º Realizando-se o casamento no Brasil, será aplicada a lei brasileira quanto aos impedimentos dirimentes e às 
+formalidades da celebração (local da celebração). 
+ 
+§ 2º O casamento de estrangeiros poderá celebrar-se perante autoridades diplomáticas ou consulares do país de 
+ambos os nubentes (atribuições registrais). 
+ 
+§ 3º Tendo os nubentes domicílio diverso, regerá os casos de invalidade do matrimônio a lei do primeiro domicílio 
+conjugal (DOMICÍLIO + CRITÉRIO CRONOLÓGICO = 1°). 
+ 
+§ 4º O regime de bens, legal ou convencional, obedece à lei do país em que tiverem os nubentes domicílio, e, se este 
+for diverso, a do primeiro domicílio conjugal (DOMICÍLIO + CRITÉRIO CRONOLÓGICO). 
+ 
+(...) § 8º Quando a pessoa não tiver domicílio, considerar-se-á domiciliada no lugar de sua residência ou naquele em 
+que se encontre. 
+ 
+DOMICÍLIO (lex domicili): REGRA NO BRASIL, elemento que rege o estatuto pessoal. Em razão da insegurança da 
+nacionalidade, o domicílio tem ganhado importância; 
+ 
+O que é domicílio? 
+ 
+● Convenção Interamericana Sobre o Domicílio das Pessoas Físicas no Direito Internacional Privado, Montevidéu, 
+1979; 
+● Código Bustamente, arts. 22 a 26; e 
+● CC/02, Art. 70. O domicílio da pessoa natural é o lugar onde ela estabelece a sua residência com ânimo 
+definitivo. Art. 71. Se, porém, a pessoa natural tiver diversas residências, onde, alternadamente, viva, 
+considerar-se-á domicílio seu qualquer delas. 
+ 
+
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+CONCEITO DE DOMICÍLIO — Art. 70 do CC/2002 
+● O domicílio da pessoa natural é o lugar onde ela estabelece a sua residência com ânimo definitivo. 
+● Se a pessoa natural tiver diversas residências onde alternativamente viva, qualquer delas será considerada 
+domicílio (art. 71 do CC/2002 e art. 7.º, § 8.º, da LINDB). 
+● Quando a pessoa não tiver domicílio fixo, considera-se domiciliada no lugar de sua residência ou naquele em 
+que se encontrar (§ 8.º do art. 7.º da LINDB). 
+ 
+O artigo 7º, § 8.º, ao estabelecer domicílios subsidiários — residência ou lugar onde a pessoa se encontra — demonstra 
+a flexibilidade e a adaptabilidade do elemento de conexão domiciliar: ele não depende da existência de uma 
+nacionalidade determinada e vincula a pessoa ao local onde se concentram suas principais obrigações e relações. 
+ 
+STJ, Resp 134246: “... Apesar do casamento ter sido realizado no exterior, no caso concreto, o primeiro domicílio do 
+casal foi estabelecido no Brasil, devendo aplicar-se a legislação brasileira quanto ao regime legal de bens, nos termos 
+do art. 7°,§ 4°... já que os cônjuges, antes do matrimônio, tinham domicílios diversos”. 
+ 
+Ainda no art. 7º § 1°: “Realizando-se o casamento no Brasil, será aplicada a lei brasileira quanto aos impedimentos 
+dirimentes e às formalidades da celebração”; 
+ 
+Formalidades do casamento, mesmo com estrangeiros. Qual lei? LOCAL DA CELEBRAÇÃO. Ou seja: arts. 1.533 a 
+1.542/CC, com habilitação perante o RCPN e tudo! 
+ 
+LEX LOCI CELEBRATIONIS (local da celebração); 
+ 
+O § 1.º do art. 7.º estabelece exceção importante: realizando-se o casamento no Brasil, aplica-se a lei brasileira quanto 
+aos impedimentos dirimentes e às formalidades da celebração. O elemento de conexão aqui é o local da celebração 
+(lex loci celebrationis), e não o domicílio. 
+ 
+Solenidade imposta pela lei do local onde se realizou. Núpcias contraídas no Brasil: arts. 1.525 a 1.542 do CC; e Lei 
+6.015/73 (RP), mesmo que nubentes estrangeiros. 
+ 
+Realizando-se o casamento no Brasil, será aplicada a lei brasileira quanto aos impedimentos dirimentes e às 
+formalidades da celebração = LOCAL DA CELEBRAÇÃO! 
+ 
+Isso significa que todo casamento celebrado em território brasileiro — seja entre brasileiros, entre um brasileiro e um 
+estrangeiro, ou entre estrangeiros — deve obrigatoriamente respeitar: 
+
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+● o processo de habilitação no Registro Civil de Pessoas Naturais; 
+● a publicação dos editais de proclama (hoje em meio eletrônico); 
+● a celebração perante a autoridade competente (inclusive por via virtual, após a alteração da Lei 6.015/73); 
+● o registro do casamento no Livro B do Registro Civil de Pessoas Naturais. 
+ 
+DIRIMENTES? Era ANTES/CC/1916: 
+ 
+No que tange aos impedimentos dirimentes mencionados no dispositivo, expressão do Código Civil de 1916, o 
+professor esclarece que, no sistema atual do Código Civil de 2002, eles foram reorganizados em duas categorias: 
+ 
+● Impedimentos dirimentes absolutos = NULIDADE ABSOLUTA. HOJE: causas impeditivas do casamento, art. 
+1.521/CC (NÃO PODEM CASAR); 
+ 
+● Impedimentos dirimentes relativos = NULIDADE RELATIVA. HOJE: causas suspensivas, art. 1.523/CC (NÃO 
+DEVEM CASAR); 
+ 
+Prova do casamento no Brasil. Art. 1.543/CC: “Art. 1.543. O casamento celebrado no Brasil prova-se pela certidão do 
+registro. Parágrafo único. Justificada a falta ou perda do registro civil, é admissível qualquer outra espécie de prova”; 
+ 
+A prova do casamento celebrado no Brasil é feita pela certidão de casamento expedida pelo Registrador Civil de 
+Pessoas Naturais competente (art. 1.543 do CC). A falta ou perda do registro admite qualquer espécie de prova 
+(parágrafo único do mesmo artigo). Atualmente, vias adicionais da certidão podem ser solicitadas eletronicamente 
+pelo sistema CERP. 
+ 
+Casamento consular: 
+ 
+Atenção para CASAMENTO CONSULAR: 
+ 
+“§ 2o O casamento de estrangeiros poderá celebrar-se perante autoridades diplomáticas ou consulares do país de 
+ambos os nubentes’; 
+ 
+Casamento consular de estrangeiro no Brasil: celebrado perante autoridades diplomáticas ou consulares de ambos os 
+nubentes. Exceção à regra de conexão lex loci celebrationis. NESSE CASAMENTO, NO NOSSO TERRITÓRIO, perante 
+consulados, entre estrangeiros, aplica-se o direito pátrio deles! 
+ 
+
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+Brasileiros (nubentes, ambos brasileiros) que casam fora também, em trânsito ou domiciliados no exterior, podem 
+contrair matrimônio válido perante autoridades ou cônsules brasileiros, observadas as regras do direito pátrio 
+(celebração conforme lei brasileira); 
+ 
+O professor chama atenção para um equívoco teórico que não deve ser reproduzido: embaixadas e consulados não 
+são território estrangeiro. A teoria da extraterritorialidade não é mais adotada. Uma embaixada ou consulado de 
+qualquer país em Brasília é, juridicamente, território brasileiro. O que existe é imunidade diplomática e consular para 
+o exercício independente da função, conforme a Convenção de Viena sobre Relações Diplomáticas de 1961 e a 
+Convenção de Viena sobre Relações Consulares de 1963, ambas ratificadas pelo Brasil. A imunidade permite que o 
+casamento consular siga as regras do Estado acreditante, sem que isso implique qualquer mutação territorial. 
+ 
+CONSULADO: registrador civil e tabelião de notas! 
+ 
+DECRETO Nº 61.078, DE 26 DE JULHO DE 1967. Promulga a Convenção de Viena sôbre Relações Consulares. ARTIGO 
+5º Funções Consulares. As funções consulares consistem em: (...) 
+ 
+f) agir na qualidade de notário e oficial de registro civil, exercer funções similares, assim como outras de caráter 
+administrativo, sempre que não contrariem as leis e regulamentos do Estado receptor. 
+ 
+Brasileiros que se encontram no exterior — inclusive em trânsito — podem contrair matrimônio válido perante o 
+consulado ou embaixada brasileira, observadas as regras do direito brasileiro. A mesma lógica inversa beneficia 
+estrangeiros no Brasil, que podem casar perante seu consulado sem sujeição à lei do local da celebração. 
+ 
+Importante: consulados e embaixadas brasileiras têm atribuições de Registro Civil de Pessoas Naturais e de Tabelião 
+de Notas. Por isso, lavram procurações, registram nascimentos e celebram casamentos de brasileiros no exterior. 
+ 
+Prazo de 180 dias para registro do casamento celebrado no exterior (Art. 1.544 do CC) 
+ 
+CC. Atentar = REGISTRO EM 180 DIAS: Art. 1.544/CC: “O casamento de brasileiro, celebrado no estrangeiro, perante 
+as respectivas autoridades ou os cônsules brasileiros, deverá ser registrado em cento e oitenta dias, a contar da volta 
+de um ou de ambos os cônjuges ao Brasil, no cartório do respectivo domicílio, ou, em sua falta, no 1o Ofício da Capital 
+do Estado em que passarem a residir”; 
+ 
+Provimento 149/2023/CNJ/Código Extrajudicial: “Art. 462. O traslado de assentos de nascimento, casamento e óbito 
+de brasileiros em país estrangeiro, tomados por autoridade consular brasileira, nos termos do regulamento consular, 
+
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+ou por autoridade estrangeira competente, a que se refere o caput do art. 32 da Lei n. 6.015, de 31 de dezembro de 
+1973, observará a Resolução n. 155, de 16 de julho de 2012, e o disposto neste Código de Normas”. 
+ 
+Resolução 155/2012/CNJ: “Art. 1º O traslado de assentos de nascimento, casamento e óbito de brasileiros em país 
+estrangeiro, tomados por autoridade consular brasileira, nos termos do regulamento consular, ou por autoridade 
+estrangeira competente, a que se refere o caput do art. 32 da Lei nº6.015/1973, será efetuado no Livro "E"do 1º Ofício 
+de Registro Civil de Pessoas Naturais da Comarca do domicílio do interessado ou do 1º Ofício de Registro Civil de 
+Pessoas Naturais do Distrito Federal, sem a necessidade de autorização judicial”. 
+ 
+O professor também destaca o Provimento 149/2023 do CNJ (art. 462) e a Resolução 155/2012 do CNJ como normas 
+que disciplinam o registro de nascimentos, casamentos e óbitos de brasileiros ocorridos no exterior, determinando 
+que esses registros serão feitos no Livro E do Registro Civil de Pessoas Naturais. 
+ 
+Bens: 
+ 
+O art. 8.º da LINDB consagra, para a qualificação dos bens — móveis e imóveis — e para a regulação das relações a 
+eles concernentes, o elemento de conexão territorial: a lei do país em que estiverem situados. Essa regra é conhecida 
+pela denominação latina lex rei sitae, lex situs ou lex reciti, expressões sinônimas. 
+ 
+Trata-se de tendência mundial. A mesma solução é adotada nas principais convenções internacionais e na quase 
+totalidade dos Estados. A territorialidade, no Brasil, tem tal peso que chega a fundamentar, inclusive, o critério de 
+aquisição da nacionalidade: nasceu em território brasileiro, é brasileiro (jus soli). 
+ 
+Em termos práticos, a qualificação de um bem como móvel ou imóvel, tangível ou intangível, objeto de propriedade 
+pública ou privada, é determinada pela lei vigente no local onde o bem se encontra situado. 
+ 
+Art.8º Para qualificar os bens e regular as relações a eles concernentes, aplicar-se-á a lei do país em que estiverem 
+situados (lex rei sitae - lex situs). 
+ 
+§ 1º Aplicar-se-á a lei do país em que for domiciliado o proprietário, quanto aos bens moveis que ele trouxer ou se 
+destinarem a transporte para outros lugares (mobilia sequuntur personam). 
+ 
+§ 2º O penhor regula-se pela lei do domicílio que tiver a pessoa, em cuja posse se encontre a coisa apenhada 
+(domicílio). 
+ 
+
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+O § 1.º do art. 8.º prevê que, quando se tratar de bens móveis que o proprietário trouxer consigo ou destinados a 
+transporte para outros lugares, aplica-se a lei do domicílio do proprietário, e não a lex rei sitae. 
+ 
+Para o penhor, o § 2.º adota o critério do domicílio da pessoa em cuja posse se encontre a coisa empenhada. Mais 
+uma vez, o elemento de conexão é o domicílio, desta vez não do proprietário, mas do possuidor do bem gravado. 
+ 
+● TERRITORIALIDADE: elemento de conexão real; 
+● Para bens móveis e imóveis; 
+● Salvo mobilia sequuntur personam; 
+ 
+Fixa também a nacionalidade (art. 12, I, “a”, CF - jus solis). Território? Brasil exerce soberania; 
+ 
+A territorialidade que gera o elemento de conexão do LUGAR DE SITUAÇÃO DA COISA (lex rei sitae - lex situs). 
+LINDB/Art. 8º; 
+ 
+ATENÇÃO. Exceções: 
+ 
+A) art. 8° é para bens uti singuli. Os uti universitas (espólio) tem exceção: domicílio do falecido; 
+ 
+A doutrina observa que o art. 8.º se aplica a bens individualmente considerados (ut singuli). As universalidades de bens 
+são regidas por elementos de conexão próprios. O exemplo mais relevante é o espólio: como universalidade, não se 
+sujeita à lex rei sitae, mas à lei do domicílio do falecido, conforme o art. 10 da LINDB (tratado adiante). 
+ 
+B) Navios, aeronaves e embarcações: 
+ 
+A LINDB não traz previsão expressa sobre navios, aeronaves e embarcações. Para essas classes específicas de bens, 
+doutrina, convenções e jurisprudência convergem no sentido de adotar a lei do pavilhão — também denominada lei 
+da matrícula, lei do abandeiramento, lei da bandeira ou lei do local de registro dos direitos de propriedade sobre a 
+coisa (expressões sinônimas). 
+Assim, a qualificação desses bens, as relações de propriedade sobre eles, as formas de aquisição e transferência, e o 
+exercício de sua exploração comercial são regidos pela lei do Estado em que foram matriculados ou registrados. Essa 
+regra está expressa nos artigos 274 e 284 do Código Bustamante. 
+ 
+Sem previsão na LINDB. É a lei do pavilhão = matrícula = lei do abandeiramento = local da sua bandeira mesmo = local 
+do registro dos direitos de propriedade sobre a coisa = qualificação as relações de propriedade sobre esses bens, em 
+
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+especial quanto às formas de aquisição, exploração comercial e transferência de direitos no registro. Prevista no 
+Código Bustamente, arts. 274 e 284; 
+ 
+Decisão importante do STJ, citada em outros momentos. Aqui relevante. Informativo 563/2015. Resp. 1362400: “Ainda 
+que o domicílio do autor da herança seja o Brasil, aplica-se a lei estrangeira da situação da coisa -e não a lei brasileira 
+-na sucessão de bem imóvel situado no exterior (...)”. 
+ 
+Obrigações: 
+ 
+Para qualificar e reger as obrigações, o art. 9.º da LINDB determina a aplicação da lei do país em que se constituírem. 
+Trata-se da regra do local da constituição da obrigação. 
+ 
+Art. 9º Para qualificar e reger as obrigações, aplicar-se-á a lei do país em que se constituirem. 
+ 
+§ 1º Destinando-se a obrigação a ser executada no Brasil e dependendo de forma essencial, será esta observada, 
+admitidas as peculiaridades da lei estrangeira quanto aos requisitos extrínsecos do ato. 
+ 
+§ 2º A obrigação resultante do contrato reputa-se constituida no lugar em que residir o proponente. 
+ 
+Exceção: No âmbito dos contratos de trabalho com elementos de internacionalidade, como a prestação de serviços no 
+exterior, a CLT prevê a aplicação da norma trabalhista mais favorável ao trabalhador, critério hoje pacificado no âmbito 
+do TST. O professor registra que houve enunciado anterior do TST que adotava a lei do local da execução dos serviços 
+(lex loci executionis), mas tal entendimento foi cancelado, prevalecendo atualmente o princípio da norma mais 
+favorável. 
+ 
+AUTONOMIA DA VONTADE (lex voluntatis): dinâmico e MODERNO. Para obrigações e contratos. 
+ 
+Adotado pela Convenção Interamericana sobre Direito Aplicável aos Contratos Internacionais, OEA, 1994 (Brasil só 
+assinou); e Convenção de Roma sobre lei aplicável às obrigações e contratos, 1980; 
+ 
+E o Brasil, adota? 
+ 
+Conforme Resp 970099/STJ (mudança recente!); 
+ 
+Doutrina minoritária (concordo) aceita e reinterpreta o art. 9°/LINDB; 
+
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+ 
+Tendência da lex mercatoria. 
+ 
+STJ, RESP 1.628.974: A cobrança de dívida de jogo contraída por brasileiro em cassino que funciona legalmente no 
+exterior é juridicamente possível e não ofende a ordem pública, os bons costumes e a soberania nacional (Inf. 610); 
+ 
+Obrigações ex delicto = lex loci delicti commissi. 
+ 
+Autonomia da vontade. Projeto da LGDPri: 
+ 
+Resolução de Basileia (1991)/Institut de Droit International sobre “autonomia da vontade das partes nos contratos 
+internacionais entre pessoas privadas”; 
+ 
+Importante para comércio (lex mercatia) e demais contratos internacionais; 
+ 
+O anteprojeto de Lei Geral de DIPri modifica o art. 9º/LINDB. Valorizar a liberdade das partes na escolha do direito 
+aplicável aos contratos; 
+ 
+Art. 29 do projeto: "exceto se houver abuso, as obrigações decorrentes de contratos internacionais serão regidas pelo 
+direito escolhido pelas partes”; 
+ 
+Mas não é novidade no Brasil. Emerge cada vez a autonomia das partes em sede contratual. Vide Lei de Liberdade 
+Econômica (Lei 13.874/2019, "Art. 3º São direitos de toda pessoa, natural ou jurídica, essenciais para o 
+desenvolvimento e o crescimento econômicos do País, observado o disposto no parágrafo único do art. 170 da 
+Constituição Federal: (...) V - gozar de presunção de boa-fé nos atos praticados no exercício da atividade econômica, 
+para os quais as dúvidas de interpretação do direito civil, empresarial, econômico e urbanístico serão resolvidas de 
+forma a preservar a autonomia privada, exceto se houver expressa disposição legal em contrário; (...) Art. 7º A Lei nº 
+10.406, de 10 de janeiro de 2002 (Código Civil), passa a vigorar com as seguintes alterações: “Art. 49-A. A pessoa 
+jurídica não se confunde com os seus sócios, associados, instituidores ou administradores. Parágrafo único. A 
+autonomia patrimonial das pessoas jurídicas é um instrumento lícito de alocação e segregação de riscos, estabelecido 
+pela lei com a finalidade de estimular empreendimentos, para a geração de empregos, tributo, renda e inovação em 
+benefício de todos”; 
+ 
+
+ 
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+Autonomia da vontade = pressuposto da liberdade contratual do art. 421/CC: “a liberdade contratual será exercida 
+nos limites da função social do contrato” (em conjunto com o art. 5º, II/CF: “ninguém será obrigado a fazer ou deixar 
+de fazer alguma coisa senão em virtude de lei”); 
+ 
+Lei de Arbitragem/Lei nº 9.307/96: “(...) poderão as partes escolher, livremente, as regras de direito que serão 
+aplicadas na arbitragem, desde que não haja violação aos bons costumes e à ordem pública” (art. 2º, § 1º); 
+ 
+STJ/REsp 1.343.290 (2019): “(...) autonomia da vontade possui especial proteção nas relações contratuais 
+internacionais de natureza patrimonial, ressalvada afronta à soberania nacional, ordem pública e bons costumes”; 
+ 
+STJ/REsp 1.280.218 (2026): “ (...) em contratos internacionais, é admitida a eleição de legislação aplicável”. Lex 
+mercatoria/contratos internacionais; 
+ 
+Decisão extra do STJ/Resp 2054411/2023. Valorização da autonomia. CC/contratos. STJ decidiu pela eficácia das 
+disposições do contrato definitivo em detrimento do contrato preliminar como decorrência da aplicação do Princípio 
+da Autonomia da Vontade: 
+ 
+DIREITO CIVIL. RECURSO ESPECIAL. EXECUÇÃO DE TÍTULO EXECUTIVO EXTRAJUDICIAL. CONTRATO CELEBRADO COM 
+DISPOSIÇÃO CONTRÁRIA AO QUE ESTIPULADO EM AJUSTE PRÉVIO. AUTONOMIA DA VONTADE DAS PARTES. 
+DERROGAÇÃO/REVOGAÇÃO DO ACORDO ANTERIOR. 1. O contrato preliminar confere, em benefício de qualquer das 
+partes, a prerrogativa de exigir da outra a celebração do negócio definitivo com observância do que inicialmente 
+pactuado. 2. Nada obsta, porém, que, na oportunidade da celebração do contrato definitivo, as partes estabeleçam, 
+de comum acordo, deveres e obrigações diversos e até mesmo contrários àqueles previstos no pacto inicial.3. A 
+liberdade contratual confere aos negociantes amplos poderes para revogar, modificar ou substituir ajustes anteriores. 
+Não importa se esses ajustes foram incorporados em contratopreliminar ou definitivo, a autonomia da vontade da 
+partes pode, em qualquer caso, desconstituir obrigações anteriormente assumidas. 4. Impossível, dessa forma, 
+conferir maior eficácia jurídica ao contrato preliminar que ao definitivo, sobretudo quando as partes, nessa nova 
+avença, pactuaram obrigações diametralmente opostas e desautorizam, expressamente, os termos da proposta 
+original. 5. Recurso especial não provido. 
+ 
+Sucessão por morte/ausência: 
+ 
+O art. 10 da LINDB determina que a sucessão por morte ou por ausência — em sentido amplo, abrangendo tanto a 
+sucessão legítima quanto a testamentária — obedece à lei do país em que domiciliado o defunto ou o desaparecido, 
+qualquer que seja a natureza e a situação dos bens. 
+
+ 
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+ 
+O dispositivo consagra a unicidade ou unitariedade sucessória: um único elemento de conexão (domicílio do falecido) 
+rege a totalidade da sucessão, independentemente de onde os bens estejam localizados. Trata-se de posição 
+doutrinariamente sofisticada, que alguns autores, todavia, classificam como "instituto odioso" por considerarem sua 
+aplicação prática inviável. O professor discorda categoricamente dessa visão, como se verá adiante. 
+ 
+Art. 10. A sucessão por morte ou por ausência obedece à lei do país em que domiciliado o defunto ou o desaparecido, 
+qualquer que seja a natureza e a situação dos bens. 
+ 
+§ 1º A sucessão de bens de estrangeiros, situados no País, será regulada pela lei brasileira em benefício do cônjuge ou 
+dos filhos brasileiros, ou de quem os represente, sempre que não lhes seja mais favorável a lei pessoal do de cujus 
+(ATENÇÃO: EXCEÇÃO AO DOMICÍLIO, conforme art. 5°, XXXI, da CF, e § 1° do art. 10 da LINDB); 
+ 
+§ 2º A lei do domicílio do herdeiro ou legatário regula a capacidade para suceder. 
+ 
+Sucessão por morte/ausência/BRASIL: 
+ 
+Decisão do STJ, Resp Resp 1362400, STJ: 
+ 
+Concorrência de elementos de conexão. Interpretação sistemática; 
+ 
+LEI DO DOMICÍLIO NÃO É ABSOLUTA! EMBORA A REGA! 
+ 
+“Especificamente à lei regente da sucessão, pode-se assentar, de igual modo, que o art. 10 da LINDB, ao estabelecer a 
+lei do domicílio do autor da herança para regê-la, não assume caráter absoluto. A conformação do direito internacional 
+privado exige a ponderação de outros elementos de conectividade que deverão, a depender da situação, prevalecer 
+sobre a lei de domicílio do de cujus. Na espécie, destacam-se a situação da coisa e a própria vontade da autora da 
+herança ao outorgar testamento, elegendo, quanto ao bem sito no exterior, reflexamente a lei de regência”; 
+ 
+“A existência de imóvel situado na Alemanha, bem como a realização de testamento nesse país são circunstâncias 
+prevalentes a definir a lex rei sitae como a regente da sucessão relativa ao aludido bem (e somente a ele, ressalta-se), 
+afastando-se, assim, a lei brasileira, de domicílio da autora da herança. Será, portanto, herdeiro do aludido imóvel 
+quem a lei alemã disser que o é. E, segundo a decisão exarada pela Justiça alemã, em que se reconheceu a validade e 
+eficácia do testamento efetuado pelo casal em 1943 (...)”; 
+ 
+
+ 
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+Veja-se que essa unidade de sucessão se aplica apenas aos imóveis no Brasil! 
+ 
+STJ entendeu que o testamento é válido, não podendo ser anulado, sendo que houve pluralidade do juízo sucessório! 
+ 
+STJ. 2024. Sucessão por morte/ausência. Resp. 2080842: “(...) 3. É de competência exclusiva da autoridade brasileira, 
+com exclusão de qualquer outra, em matéria de sucessão hereditária, proceder ao inventário de bens situados no 
+Brasil, ainda que o autor da herança seja de nacionalidade estrangeira ou tenha domicílio fora do território nacional 
+(art. 23, II, do CPC/2015). 4. A lei de Introdução às Normas de Direito Brasileiro (LINDB) elegeu o domicílio como 
+relevante regra de conexão para solver conflitos decorrentes de situações jurídicas relacionadas a mais de um sistema 
+legal (conflitos de leis interespaciais), porquanto consistente na própria sede jurídica do indivíduo. Em que pese a 
+prevalência da lei do domicílio do indivíduo para regular as suas relações jurídicas pessoais, conforme preceitua a 
+LINDB, esta regra de conexão não é absoluta. 5. Especificamente à lei regente da sucessão, pode-se assentar, de igual 
+modo, que o art. 10 da LINDB, ao estabelecer a lei do domicílio do autor da herança para regê-la, não assume caráter 
+absoluto. A conformação do direito internacional privado exige a ponderação de outros elementos de conectividade 
+que deverão, a depender da situação, prevalecer sobre a lei de domicílio do de cujus. 6. O entendimento que tem 
+prevalecido nesta Corte Superior é o de que a lei brasileira não tem aplicação em relação à sucessão dos bens no 
+exterior, inclusive para fins de eventual compensação de legítimas. Precedentes. 7. A justiça brasileira não é 
+competente para apreciar questões relativas aos bens situados no exterior, consistentes, na espécie, em participações 
+societárias do de cujus em duas offshores sediadas nas Ilhas Virgens Britânicas, nem sequer para se computar para 
+efeitos de equalização das legítimas, pois a sucessão de bens localizados no exterior deve observar as leis locais. 8. 
+Antecipação da meação. (....) Recurso especial parcialmente conhecido e, nessa extensão, desprovido”. 
+ 
+UNICIDADE v. PLURALIDADE/FRAGMENTAÇÃO: 
+ 
+Embora o art. 10 da LINDB adote a unicidade sucessória, o STJ consolidou entendimento diverso, fundado na ideia de 
+competência absoluta fixada no Código de Processo Civil: cada Estado inventaria e partilha os bens situados em seu 
+território. Os bens no exterior não são incorporados ao inventário processado no Brasil — nem mesmo por 
+compensação ou equalização de valores. 
+ 
+O professor critica severamente essa posição do STJ, por confundir qualificação sucessória, lei da situação e 
+competência territorial. Ressalva, contudo, que esse é o entendimento vigente e que o candidato deve defendê-lo em 
+prova. 
+ 
+Sucessão. Modelo comunitário/UE: 
+ 
+
+ 
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+● Do acervo comunitário da União Europeia (acquis communitaire); 
+● Ambiente transnacional; 
+ 
+Regulamento nº 650/2012 (do Parlamento e do Conselho da UE): 
+ 
+O Regulamento 650/2012 do Parlamento Europeu e do Conselho da União Europeia — o instrumento mais moderno 
+em matéria de sucessão transnacional em âmbito internacional, envolvendo 27 Estados-membros — adota 
+exatamente a unicidade como regra. 
+ 
+Versa sobre: 
+● Competência; 
+● Lei aplicável; 
+● Reconhecimento e execução de decisões e aceitação e execução de atos autênticos, tudo em matéria de 
+sucessões; 
+ 
+Considerando 9: “todas as formas de transferência de bens, direitos e obrigações por morte, independentemente de 
+se tratar de um ato voluntário de transferência (...) ou de uma transferência por sucessão ab intestato”. 
+ 
+O Considerando 9 esclarece que o regulamento abrange todas as formas de transferência de bens, direitos e 
+obrigações por morte, independentemente de se tratar de ato voluntário (testamento) ou de sucessão ab intestato. O 
+critério da residência habitual do falecido é, em substância, muito próximo ao do domicílio adotado no art. 10 da 
+LINDB. O STJ, ao adotar a fragmentação, vai na contramão do que há de mais moderno no direito comparado 
+ 
+Aplicável às sucessões por morte. Não é aplicável às matérias fiscais, aduaneiras e administrativas. 
+ 
+Modelo de UNICIDADE, o comunitário: 
+ 
+Pontos positivos do Regulamento de 2012: 
+● Lex situs dos bens compatibilizada com as sucessões transnacionais; 
+● Elemento de conexão padrão: residência habitual; 
+ 
+Artigo 21: Regra geral 1. Salvo disposição em contrário do presente regulamento, a lei aplicável ao conjunto da 
+sucessão é a lei do Estado onde o falecido tinha residência habitual no momento do óbito. 
+ 
+
+ 
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+A fim de determinar a residência habitual, a autoridade que trata da sucessão deverá proceder a uma avaliação global 
+das circunstâncias da vida do falecido durante os anos anteriores ao óbito e no momento do óbito, tendo em conta 
+todos os elementos factuais pertinentes, em particular a duração e a regularidade da permanência do falecido no 
+Estado em causa, bem como as condições e as razões dessa permanência. A residência habitual assim determinada 
+deverá revelar uma relação estreita e estável com o Estado em causa tendo em conta os objetivos específicos do 
+Regulamento. 
+ 
+BLOCO 03 
+ 
+Pessoas jurídicas: 
+ 
+O art. 11 da LINDB determina que as pessoas jurídicas de direito privado, incluídas as organizações voltadas a fins de 
+interesse coletivo, como as sociedades e as fundações, obedecem à lei do Estado em que foram registradas, ou seja, 
+em que foram constituídas. O local de constituição é, portanto, o elemento de conexão principal para as pessoas 
+jurídicas. 
+ 
+Essa regra é adotada nas convenções internacionais e considerada intuitiva: é no local de constituição que se definem 
+as condições de existência ou de reconhecimento da personalidade jurídica 
+ 
+Art. 11. As organizações destinadas a fins de interesse coletivo, como as sociedades e as fundações, obedecem à lei do 
+Estado em que se constituirem. 
+ 
+§ 1º Não poderão, entretanto ter no Brasil filiais, agências ou estabelecimentos antes de serem os atos constitutivos 
+aprovados pelo Governo brasileiro, ficando sujeitas à lei brasileira. 
+ 
+§ 2º Os Governos estrangeiros, bem como as organizações de qualquer natureza, que eles tenham constituído, dirijam 
+ou hajam investido de funções públicas, não poderão adquirir no Brasil bens imóveis ou susceptiveis de 
+desapropriação. 
+ 
+§ 3º Os Governos estrangeiros podem adquirir a propriedade dos prédios necessários à sede dos representantes 
+diplomáticos ou dos agentes consulares. 
+ 
+O § 1.º do art. 11 determina que pessoas jurídicas estrangeiras não poderão ter filiais, agências ou estabelecimentos 
+no Brasil antes de seus atos constitutivos serem aprovados pelo governo brasileiro (Poder Executivo Federal), ficando 
+sujeitas à lei brasileira. 
+
+ 
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+ 
+Os §§ 2.º e 3.º tratam da capacidade dos governos estrangeiros para aquisição de imóveis: governos estrangeiros e 
+organizações por eles constituídas, dirigidas ou investidas de funções públicas não podem adquirir imóveis no Brasil 
+suscetíveis de desapropriação. É assegurado, porém, o direito de aquisição de imóveis necessários à representação 
+diplomática ou consular. 
+ 
+LOCAL DE CONSTITUIÇÃO DE PESSOAS JURÍDICAS: pessoas jurídicas de direito privado; 
+ 
+Determinará as condições de existência ou do reconhecimento de sua personalidade; 
+ 
+É local competente para versar sobre sua criação, funcionamento e dissolução, pouco importando o lugar onde se dá 
+o exercício de sua atividade; 
+ 
+LOCAL DE CONSTITUIÇÃO DE PESSOAS JURÍDICAS: 
+ 
+Condições de existência ou do reconhecimento de sua personalidade = RCPJ + JUNTA Comercial, 6.015/73 (nova Lei 
+14.382/2022/SERP), 8.934/94 e 8.935/94. Art. 45/CC; 
+ 
+Vide: Convenção Interamericana sobre Personalidade e Capacidade de Pessoas Jurídicas no Direito Internacional 
+Privado, La Paz, 1984, adotada pelo Brasil (Decreto n° 2.427), art. 2° = LINDB. 
+ 
+Cooperação internacional: 
+ 
+A cooperação internacional é componente essencial das relações entre os Estados e integra a agenda de longo prazo 
+da política externa de qualquer país. O professor cita a concepção geral de que a cooperação pode ocorrer de forma 
+tácita, podendo se expressar tanto por meio de tratados como por vias diplomáticas casuísticas. 
+ 
+No plano sociológico e jurídico, o professor descreve a sociedade internacional contemporânea como "paritária, 
+aberta, descentralizada e universal" —PADU. O caráter descentralizado e horizontal da sociedade internacional faz 
+com que a cooperação entre os Estados dependa da boa vontade recíproca, exigindo instrumentos formais que a 
+viabilizem. 
+ 
+● É componente essencial das relações internacionais; 
+● Cooperação inserta na agenda internacional; 
+● Uma dimensão de longo prazo da política externa; 
+
+ 
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+ 
+Stein: “a barganha (isso é, a cooperação) pode ocorrer de forma tácita até mesmo entre inimigos no meio de uma 
+guerra”; 
+ 
+Estamos falando de uma cooperação técnica internacional; 
+ 
+Brasil possui uma destacada história de cooperação; 
+ 
+Conforme CF/88: 
+ 
+● Competência da União para "manter relações com estados estrangeiros" (artigo21, I); 
+ 
+Em regra, exercida pelo presidente da República (artigo 84, VII), "auxiliado pelos ministros de Estado" (artigo 76); 
+ 
+Quanto ao PJ, sua participação se dá: na extradição, na execução de sentenças e cartas rogatórias estrangeiras (art. 
+102, I, "g“/STF, art. 105, I, "i“/STJ e art. 109, X). 
+ 
+A Constituição Federal atribui à União a competência material de manter relações com Estados estrangeiros (art. 21, 
+inciso I). Em regra, a cooperação internacional é exercida pelo Presidente da República, auxiliado pelos ministros de 
+Estado. No plano judiciário, os instrumentos clássicos de cooperação são: 
+ 
+● extradição — competência do STF; 
+● homologação de sentença estrangeira — competência do STJ; 
+● carta rogatória — competência do STJ para concessão do exequatur. 
+ 
+Novo CPC, CAPÍTULO II, sobre COOPERAÇÃO INTERNACIONAL; 
+● Do art. 26 ao 27: Disposições Gerais; 
+● Do art. 28 ao 34: Auxílio direto; 
+● Do art. 35 ao 36: Carta Rogatória; 
+● Do art. 37 ao 41: Disposições Comuns; 
+ 
+CPC disciplina regras gerais sobre COOPERAÇÃO INTERNAICONAL. Não a regula materialmente; 
+ 
+Em regra, a cooperação vem prevista no tratado multilateral ou bilateral! 
+ 
+
+ 
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+CPC sistematizou e até inovou sobre o assunto. Busca-se uma TUTELA TRANSNACIONAL MAIS EFETIVA; 
+ 
+Base para a cooperação? Qual? 
+ 
+● TRATATO E PROMESSA DE RECIPROCIDADE: a cooperação jurídica internacional será regida por tratado de que 
+o Brasil faz parte (pacta sunt servanda); 
+● Tratado internacional: fonte principal, primária, prioritária para a cooperação internacional no Brasil; 
+● Sem tratado, recorre-se à promessa de reciprocidade, pela via diplomática! 
+ 
+Promessa de reciprocidade: 
+ 
+A promessa de reciprocidade somente pode ser formulada por quem possua a capacidade de vincular 
+internacionalmente o Estado estrangeiro, o representante do Estado estrangeiro; 
+ 
+Pode, por exemplo, o Procurador-Geral do Estado, Ministro de Supremo, Ministro da Defesa pedir? Não. Francisco 
+Rezek: quem pode solicitar reciprocidade são Chefe de Estado, Chefe de Governo, MRE ou até o embaixador 
+permanente creditado! 
+ 
+STF, Ext. 1206: a concessão de extradição por promessa de reciprocidade consiste em ato de soberania do Estado que 
+a concede e não mero ato jurisdicional. Só o Poder Executivo, a quem compete a orientação dos negócios 
+internacionais, é o árbitro do encaminhamento da solicitação de outro Estado à Justiça, levando em conta as relações 
+entre ambas as nações; 
+ 
+REGRAS GERAIS SOBRE COOPERAÇÃO, mínimas. Não é um rol taxativo. Princípios: 
+ 
+● Respeito ao devido processo legal no Estado requerente; 
+● Igualdade entre nacionais e estrangeiros, residentes ou não no Brasil, em relação ao acesso à justiça e à 
+tramitação dos processos, assegurando-se assistência judiciária aos necessitados; 
+● Publicidade processual, exceto nas hipóteses de sigilo previstas na legislação brasileira ou na do Estado 
+requerente; 
+● A espontaneidade na transmissão de informações a autoridades estrangeiras; 
+ 
+Há limites à cooperação? Sim, como a LINDB (art. 17), e CPC: “não será admitida a prática de atos que contrariem ou 
+que produzam resultados incompatíveis com as normas fundamentais que regem o Estado brasileiro”; 
+ 
+
+ 
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+A cooperação tem limites claros. Não será admitida a prática de atos que contrariem ou que produzam resultados 
+incompatíveis com as normas fundamentais que regem o Estado brasileiro (art. 17 da LINDB e disposição semelhante 
+no CPC). Não é qualquer decisão interlocutória, sentença estrangeira ou sentença internacional que será executada 
+no Brasil: o filtro da ordem pública é sempre aplicável. 
+ 
+Qual o objeto da cooperação? Art. 27 do novo CPC, rol exemplificativo: 
+● citação, intimação e notificação judicial e extrajudicial; 
+● colheita de provas e obtenção de informações; 
+● homologação e cumprimento de decisão; 
+● concessão de medida judicial de urgência; 
+● assistência jurídica internacional; 
+● qualquer outra medida judicial ou extrajudicial não proibida pela lei brasileira. 
+ 
+Autoridades centrais: 
+ 
+As autoridades centrais são órgãos técnicos e especializados cuja constituição, em regra, decorre do próprio tratado 
+internacional que o Brasil ratificou. Para cumprir cada tratado, o Estado brasileiro designa internamente uma 
+autoridade central responsável por concentrar as atribuições daquele instrumento convencional. 
+ 
+A importância das autoridades centrais cresce em razão da expansão do auxílio direto: elas viabilizam uma cooperação 
+mais ágil, eficiente e desburocratizada, sem a passagem pelo STJ ou pelo STF. 
+ 
+O professor atribui à Convenção de Haia de 1965 a inauguração do sistema de autoridades centrais, a partir do qual 
+esse mecanismo se difundiu amplamente. 
+ 
+Atribuições: recebimento e transmissão de pedidos de cooperação; análise e adequação das solicitações; coordenação 
+e acompanhamento da execução dos pedidos; evita falhas na comunicação internacional e evita adoção de 
+mecanismos inadequados; 
+ 
+HÁ PRÉVIO JUÍZO DE ADMISSIBILIDADE ADMINISTRATIVO: se não cumprir requisitos, como tradução errada, dados 
+equivocados e outros, sugere a correção das informações, para em último caso: DEVOLVER; 
+ 
+Um efeito prático relevante das autoridades centrais é que muitos tratados, visando facilitar e acelerar a tramitação, 
+dispensam a legalização consular, o apostilamento e até mesmo a tradução dos documentos. 
+ 
+
+ 
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+Ao DRCI compete: 
+● estruturar, implementar e monitorar ações de Governo e promover a articulação entre os órgãos nas seguintes 
+áreas: 
+o cooperação jurídica internacional em matéria penal, inclusive em assuntos relacionados à: 
+▪ 
+extradição; 
+▪ 
+transferência de pessoas condenadas; 
+▪ 
+transferência da execução da pena; 
+▪ 
+transferência de processo criminal; 
+▪ 
+crimes cibernéticos (novidade); 
+▪ 
+recuperação de ativos; 
+● exercer função de autoridade central federal em matéria de adoção internacional de crianças, nos termos do 
+disposto no ECA; 
+● atuar na negociação de tratados relacionados à cooperação jurídica internacional e recuperação de ativos; 
+● realizar o acompanhamento técnico dos foros e dos organismos internacionais; 
+● atuar em ação de indisponibilidade de bens, de direitos ou de valores em decorrência de resolução CS da ONU 
+(...); 
+ 
+Procuradoria-Geral da República (PGR), pela Secretaria de Cooperação Internacional (SCI), é Autoridade Central para 
+intermediar demandas relacionadas à cooperação jurídica internacional nas seguintes matérias: 
+ 
+● Para a prestação de alimentos - no âmbito da Convenção de Nova Iorque sobre Prestação de Alimentos no 
+Estrangeiro. Desde 1965 (ano em que o tratado foi promulgado no Brasil); 
+ 
+● Para auxílio mútuo em matéria penal, nos termos da Convenção de Auxílio Judiciário em Matéria Penal entre 
+os Estados Membros da Comunidade dos Países de Língua Portuguesa. A PGR/SCI é autoridade central para 
+pedidos ativos e passivos advindos do Ministério Público brasileiro e estrangeiro; e 
+ 
+● Para auxílio mútuo em matéria penal, nos termos do Acordo de Assistência Mútua em Matéria Penal, 
+celebrado entre Brasil e Canadá; 
+ 
+BLOCO 04 
+ 
+ATENÇÃO: Ministério da Justiça exercerá as funções de autoridade central na ausência de designação específica” (art. 
+26, § para pedidos de auxílio direto a outros países, este papel é exercido no Brasil, em regra, pelo MJ, conforme CPC); 
+ 
+
+ 
+ 
+ 
+20 
+www.g7juridico.com.br 
+ 
+O Ministério da Justiça, por meio do Departamento de Recuperação de Ativos e Cooperação Jurídica Internacional 
+(DRCI), exerce as funções de autoridade central na ausência de designação específica em tratado. 
+ 
+OBS.: no Brasil a cooperação, historicamente, era feita de forma concentrada (STF até 2004 e STJ a partir da EC 
+45/2004). O auxílio direto e as autoridades centrais tendem a desconcentrar! 
+ 
+A cooperação internacional no Brasil sempre foi feita de forma concentrada — extradição no STF, exequatur e 
+homologação no STJ. O auxílio direto representa um movimento de desconcentração dessa cooperação, permitindo 
+que ela flua entre autoridades centrais sem necessidade de provocar o Poder Judiciário em todo e qualquer caso. 
+ 
+Auxílio direto: 
+ 
+Visão geral. Maria Rosa Guimarães Loula: "(…) é um novo mecanismo de cooperação jurídica internacional que não se 
+confunde com a carta rogatória e nem com a homologação de sentença estrangeira. Trata-se de um procedimento 
+inteiramente nacional, que começa com uma solicitação de ente estrangeiro para que um juiz nacional conheça de seu 
+pedido como se o procedimento fosse interno. Ou seja, a autoridade ou parte estrangeira fornece os elementos de 
+prova para a autoridade central que encaminha o caso para o MPF (penal) ou AGU (civil) propor a demanda desde o 
+início. Por isso a assistência direta difere da carta rogatória. Na carta rogatória passiva há uma ação no estrangeiro e o 
+juiz estrangeiro solicita que juiz nacional pratique certo ato (e já diz qual é o ato)”. 
+ 
+O auxílio direto, também denominado assistência direta, é um mecanismo de cooperação jurídica internacional que 
+não decorre diretamente de decisão jurisdicional estrangeira. Por isso, distingue-se tanto da carta rogatória quanto da 
+homologação de sentença estrangeira, com os quais coexiste no ordenamento jurídico brasileiro. 
+ 
+Sua essência é a de um pedido de ajuda ou de assistência: um Estado estrangeiro (ou parte estrangeira) solicita a um 
+Estado receptor que este preste informações, pratique determinado ato extrajudicial ou, quando necessário, provoque 
+a Justiça Federal para que ela adote internamente a providência requerida. Não há, em nenhuma dessas hipóteses, 
+uma ordem jurisdicional estrangeira para ser cumprida. 
+ 
+O auxílio direto não tem conteúdo jurisdicional. Aproxima-se de um pedido de cooperação entre autoridades de países 
+diferentes, tramitado diretamente entre as autoridades centrais, sem que o STJ precise exercer qualquer juízo 
+delibatório. 
+ 
+Auxílio direto ou assistência direta: 
+ 
+
+ 
+ 
+ 
+21 
+www.g7juridico.com.br 
+ 
+● Cabível quando NÃO DECORRE DIRETAMENTE DE DECISÃO JURISDICIONAL/NÃO NECESSITE DE DELIBAÇÃO! 
+● É um “pedido de ajuda”, sem conteúdo jurisdicional; 
+● Cooperação simples, DIRETA, entre autoridades centrais. Sem STJ (sem DELIBAÇÃO); 
+ 
+Distinção: cooperação para ATOS JUDICIAIS e para prática de atos EXTRAJUDICIAIS. Desde que não sejam atos 
+decisórios/jurisdicionais (por HDE ou CR). Se extrajudiciais, a autoridade central deve atender o quanto antes (ex.: 
+processo administrativo em trâmite); 
+ 
+E se precisar pedir algo judicialmente (ato judicial): requer ao juiz federal do lugar em que deva ser executada a medida. 
+ 
+Distinção entre CR e AD. CR/STJ 11165/2017: “(...) Na carta rogatória passiva, há decisão judicial oriunda da Justiça 
+rogante que precisa ser executada e cumprida no Estado rogado, cabendo ao Superior Tribunal de Justiça o juízo de 
+delibação, sem, contudo, adentrar-se no mérito da decisão oriunda do País estrangeiro. (...) No auxílio direto passivo, 
+há um pedido de assistência do Estado alienígena diretamente ao Estado rogado, para que este preste as informações 
+solicitadas ou provoque a Justiça Federal para julgar a providência requerida (medida acautelatória), conforme o caso 
+concreto. Tudo isso, baseado em Acordo ou Tratado Internacional de cooperação”. 
+ 
+CR = utilizada para dar cumprimento (exequatur) no Brasil a um ato judicial (ordem) estrangeiro, cabendo ao STJ 
+exercer o chamado juízo de delibação (prisma da legalidade; delibação; contenciosidade limitada; sem mérito). 
+ 
+AD: "pedido de ajuda" para que autoridade brasileira preste informações, sem conteúdo jurisdicional. Nem sempre 
+tem origem em processo judicial. É um instrumento de intercâmbio entre autoridades de países diferentes. 
+ 
+O professor destaca que a distinção entre auxílio direto e carta rogatória é, na prática, extremamente difícil. O STJ 
+seguidamente se vê diante de situações em que uma das partes questiona se determinado pedido deveria ter 
+tramitado por carta rogatória (com exequatur do STJ) em vez de por auxílio direto. Há casos em que o auxílio direto é 
+anulado porque, em análise posterior, concluiu-se que o pedido tinha conteúdo jurisdicional e deveria ter passado 
+pelo juízo delibatório do STJ. 
+ 
+Distinção entre CR e AD. RHC/STJ 102.322/2020: “(...) cooperação jurídica formulada pela autoridade francesa, 
+lastreada no Acordo de Assistência Judiciária em Matéria Penal entre o Governo da República Federativa do Brasil e o 
+Governo da França, qual seja, o Decreto n. 3.324/1999 (...). As diligências foram cumpridas. Contra essa decisão, foi 
+impetrado o writ, buscando a declaração de nulidade dos atos praticados pelo referido Juízo, oriundos do pedido de 
+auxílio direto requerido pela Justiça francesa, em razão da ausência de exequatur pelo Superior Tribunal de Justiça no 
+pedido de cooperação jurídica internacional. Nesse cenário, é necessário considerar a natureza do pedido de 
+
+ 
+ 
+ 
+22 
+www.g7juridico.com.br 
+ 
+cooperação internacional para o deslinde da questão, uma vez que a carta rogatória e o auxílio direto, embora 
+convivam no ordenamento jurídico como sistemas de cooperação internacional em matéria penal, são institutos com 
+ritos e procedimentos diversos, principalmente em razão das normas aplicáveis e da origem da decisão que ensejou o 
+pedido estrangeiro. Na carta rogatória passiva, há decisão judicial oriunda da Justiça rogante que precisa ser executada 
+e cumprida no Estado rogado, cabendo ao Superior Tribunal de Justiça o juízo de delibação, sem, contudo, adentrar 
+no mérito da decisão oriunda do país estrangeiro. No auxílio direto passivo, há um pedido de assistência do Estado 
+estrangeiro diretamente ao Estado rogado, para que este preste as informações solicitadas ou provoque a Justiça 
+Federal para julgar a providência requerida, conforme o caso concreto. Tudo isso é baseado em acordo ou tratado 
+internacional de cooperação. In casu, o Promotor da República de Paris denunciou e solicitou investigação, e o juiz de 
+instrução julgou necessárias as providências “para a manifestação da verdade”. O juízo estrangeiro, ao deferir a 
+produção da prova requerida pelo Ministério Público, emitiu pronunciamento jurisdicional. Quer dizer, houve um juízo 
+de valor realizado pelo juízo estrangeiro sobre a necessidade e a adequação da colheita de prova. Assim, a decisão 
+judicial estrangeira deve ser submetida ao juízo delibatório do Superior Tribunal de Justiça, assegurando-se às partes 
+as garantias do devido processo legal, sem, contudo, adentrar no mérito da decisão proveniente do país rogante. É 
+importante frisar que não se trata de mero ato judicial formal de encaminhamento de pedido de cooperação, mas de 
+ato com caráter decisório proferido pelo Poder Judiciário francês no exercício típico da função jurisdicional. Portanto, 
+a concessão do exequatur é imprescindível na hipótese, pois, havendo decisão judicial estrangeira a ser submetida ao 
+crivo desta Corte, o caso concreto amolda-se à definição de carta rogatória, sendo de rigor a anulação dos 
+procedimentos já realizados. (...) Essa é a melhor interpretação a ser dada aos dispositivos do Acordo de Cooperação 
+Judiciária em Matéria Penal entre o Brasil e a França (Decreto n. 3.324/1999), os quais demonstram nítida preocupação 
+com os limites dos atos de cooperação ali previstos, em benefício da preservação da soberania dos Estados requerente 
+e requerido. Em termos simples: o ato de delegação, expressa ou tácita, da condução e direção da produção de prova 
+oral à autoridade estrangeira, a fim de que esta proceda diretamente à inquirição da testemunha ou do investigado, 
+não encontra respaldo constitucional, legal ou jurisprudencial. Assim, à luz do explicitado, houve decisão judicial 
+estrangeira que deve ser submetida ao juízo delibatório do Superior Tribunal de Justiça, assegurando-se às partes as 
+garantias do devido processo legal, sem, contudo, adentrar no mérito da decisão proveniente do país rogante. Por fim, 
+é imperativo reconhecer a nulidade da oitiva do recorrente, porque todas as perguntas teriam sido formuladas direta 
+e exclusivamente pela autoridade judiciária francesa que acompanhava o membro do Ministério Público Federal 
+nomeado para realizar as diligências. A nulidade decorrente do reconhecimento da necessidade de exequatur abrange 
+também a realização do referido ato”. 
+ 
+RESUMO DA COOPERAÇÃO PASSIVA PARA ATOS JUDICIAIS: 
+● autoridade central cumpre logo; 
+● se não conseguir, acionará órgão de assessoria jurídica, que postula em juízo; 
+● e este é a AGU, que pede ao juiz federal onde deva ser cumprida a medida. 
+
+ 
+ 
+ 
+23 
+www.g7juridico.com.br 
+ 
+ 
+CUIDADO: se o MP for autoridade central (PGR: Convenção sobre a Prestação de Alimentos), ele mesmo pede e 
+dispensa AGU! 
+ 
+Qual o objeto deste tipo de cooperação direto, auxílio direto? É direto e simples; pedidos de menor envergadura, não 
+são homologados pelo STJ. Exemplos: 
+ 
+● Prestação de informações sobre o ordenamento jurídico e sobre processos administrativos ou jurisdicionais; 
+● Colheita de provas, desde que não seja adotada em processo que exija a autoridade judiciária brasileira; 
+● Qualquer outra medida judicial ou extrajudicial não proibida pela lei brasileira; 
+ 
+Regimento Interno do STJ: “Os pedidos de cooperação jurídica internacional que tiverem por objeto atos que não 
+ensejem juízo delibatório pelo Superior Tribunal de Justiça, ainda que denominados de carta rogatória, serão 
+encaminhados ou devolvidos ao Ministério da Justiça para as providências necessárias ao cumprimento por auxílio 
+direto”. O que importa é o conteúdo e não a forma, por isso a autoridade central é fundamental, ela depura o pedido, 
+ela evita gastos desnecessários! 
+ 
+O STJ incluiu em seu Regimento Interno uma regra pragmática: pedidos de cooperação que não ensejem juízo 
+delibatório — ainda que formalmente denominados carta rogatória — serão encaminhados ou devolvidos ao 
+Ministério da Justiça para cumprimento por auxílio direto. O conteúdo prevalece sobre o título 
+ 
+POLÊMICA: parcela doutrinária sustenta a inconstitucionalidade do auxílio direto, pois estaria afrontando o art. 105, I, 
+i, da CF. 
+ 
+Parcela da doutrina sustentou que o auxílio direto seria inconstitucional, por não ter previsão expressa na Constituição 
+Federal, que menciona apenas extradição, homologação de sentença estrangeira e carta rogatória. O argumento não 
+prosperou. O auxílio direto é plenamente constitucional, plenamente aplicado e amplamente adotado na prática 
+brasileira. Sua constitucionalidade decorre da competência geral da União para manter relações com Estados 
+estrangeiros e da liberdade de criação de instrumentos de cooperação que não contrariem a Constituição. 
+ 
+Carta rogatória: 
+ 
+A carta rogatória tem base constitucional expressa. O artigo 105, inciso I, alínea i, da Constituição Federal atribui ao 
+STJ competência para processar e julgar originariamente a homologação de sentenças estrangeiras e a concessão de 
+
+ 
+ 
+ 
+24 
+www.g7juridico.com.br 
+ 
+exequatur às cartas rogatórias. Após o exequatur, o cumprimento da carta rogatória compete ao juízo federal 
+competente, nos termos do artigo 109, inciso X, da Constituição. 
+ 
+CF: “Art. 105. Compete ao Superior Tribunal de Justiça: I - processar e julgar, originariamente (pela primeira vez): i) a 
+homologação de sentenças estrangeiras e a concessão de exequatur às cartas rogatórias; ... Art. 109. Aos juízes federais 
+compete processar e julgar: ... X - os crimes de ingresso ou permanência irregular de estrangeiro, a execução de carta 
+rogatória, após o "exequatur", e de sentença estrangeira, após a homologação, as causas referentes à nacionalidade, 
+inclusive a respectiva opção, e à naturalização”; 
+STJ, Ag CR 4893: dispensou remessa ao JF, depois do exequatur, em razão de comparecimento aos autos; 
+ 
+JUÍZO DE DELIBAÇÃO/FORMAL/DELIBATÓRIO/NÃO MÉRITO, pelo STJ: para homologação de decisão e exequatur da 
+carta rogatória. Com contenciosidade limitada: cognição do STJ limitada ao juízo (concessão ou denegação) de 
+exequatur. Interessado não pode impugnar o mérito, salvo quando fundado em pontos específicos: afete ordem 
+pública, falta de autenticidade dos documentos ou inobservância de formalidades legais; 
+ 
+Trata-se de atividade jurisdicional de contenciosidade limitada — não é jurisdição voluntária, mas jurisdição 
+contenciosa com cognição restrita. A parte requerida não pode impugnar o mérito da decisão estrangeira; pode apenas 
+alegar as três matérias acima. 
+ 
+ATENÇÃO. JULGADO: 
+ 
+STJ, em julho de 2020 (processo sigiloso), anulou medidas de busca e apreensão e de condução coercitiva, sem 
+exequatur. Foi aplicado auxílio direto, com base no Acordo de Cooperação Judiciária em matéria penal entre o Brasil 
+e a França e na Convenção das Nações Unidas contra a Criminalidade Organizada Transnacional; 
+ 
+Por falta de exequatur do Superior Tribunal de Justiça (STJ), a Sexta Turma acolheu o pedido de um investigado e 
+declarou a nulidade de medidas de busca e apreensão e de condução coercitiva contra ele, executadas em cooperação 
+jurídica com a França. O exequatur é uma autorização concedida pelo STJ para o cumprimento de cartas rogatórias no 
+Brasil, como prevê o artigo 105, I, "i", da Constituição Federal. 
+ 
+O exequatur (e a homologação) deve atender ao devido processo legal; 
+ 
+Tipos de cartas rogatórias (doutrina): rogatória citatória; rogatória probatória; e rogatória executória. 
+ 
+Requisitos das cartas rogatórias. As cartas rogatórias deverão incluir. 
+
+ 
+ 
+ 
+25 
+www.g7juridico.com.br 
+ 
+● Indicação dos juízos rogante e rogado; 
+● Endereço do juízo rogante; 
+● Descrição detalhada da medida solicitada; 
+● Finalidade a ser alcançada com a medida solicitada; 
+● Nome e endereço completos da pessoa a ser citada, notificada, intimada ou inquirida, e, se possível, sua 
+qualificação; 
+● Encerramento, com a assinatura do juiz; e 
+● Qualquer outra informação que possa a ser de utilidade ao juízo rogado para os efeitos de facilitar o 
+cumprimento; 
+ 
+As cartas rogatórias deverão vir acompanhadas dos seguintes documentos: 
+● Petição inicial, denúncia ou queixa, a depender da natureza da matéria; 
+● Documentos instrutórios; 
+● Despacho judicial ordenando a sua expedição; 
+● Original da tradução oficial ou juramentada da carta rogatória e dos documentos que os acompanham; 
+● Duas cópias dos originais da carta rogatória, da tradução e dos documentos que os acompanham; e 
+● Outros documentos ou peças processuais considerados indispensáveis pelo juízo rogante, conforme a 
+natureza da ação; 
+ 
+Etapas do EXEQUATUR NO STJ (carta rogatória passiva; recebida pelo Brasil): 
+ 
+1) Cabe ao Presidente do STJ conceder exequatur (execute-se; cumpra-se). Se impugnado, vai para Corte Especial; 
+● Exequatur para atos processuais; 
+● Doutrina: natureza de incidente processual; 
+ 
+2) A parte requerida será intimada para, no prazo de quinze dias, impugnar o pedido de concessão; 
+● A medida poderá ser realizada sem ouvir previamente a parte requerida, se ineficiente para a cooperação; 
+● A defesa somente sobre autenticidade dos documentos, inteligência da decisão e observância dos requisitos 
+formais (contenciosidade limitada).  
+ 
+DICA da jurisprudência do STJ: documentos encaminhados pela autoridade central competente ou por meios 
+diplomáticos são considerados autênticos (presunção), assim, dispensam tradução, legalização/chancela 
+consular/autenticação (AgInt na CR 14.548, 16/04/2020); 
+ 
+● Revel ou incapaz a parte requerida, dar-se-lhe-á curador especial; 
+
+ 
+ 
+ 
+26 
+www.g7juridico.com.br 
+ 
+ 
+3) Ministério Público terá vista dos autos nas cartas rogatórias pelo prazo de quinze dias, podendo impugnar; 
+ 
+4) RECURSOS: das decisões do Presidente ou do relator caberá agravo; 
+ 
+5) Após a concessão do exequatur, a carta rogatória será remetida ao juiz federal (JF) competente para cumprimento; 
+ 
+6) Da decisão que julgar os embargos cabe agravo. 
+ 
+Ler em casa. Decisões importantes sobre cartas rogatórias: 
+ 
+SIGILO BANCÁRIO. TEMA POLÊMICO: 
+CR 998, STJ, caso PARMALAT e sigilo bancário: “... CARTA ROGATÓRIA. COOPERAÇÃO JURÍDICA. BRASIL. ITÁLIA. 
+DILIGÊNCIAS. ... QUEBRA SIGILO BANCÁRIO. SOBERANIA. ORDEM PÚBLICA. PARCIAL PROVIMENTO. No Direito italiano 
+a Magistratura e o Ministério Público convivem em uma só estrutura administrativa. A Procuradoria da República junto 
+ao Tribunal de Parma tem legitimidade para solicitar cooperação brasileira em investigações. O Ministério Público 
+Italiano não tem competência para determinar a quebra de sigilo bancário ou sequestro de valores, tanto na Itália, 
+como no Brasil: tal atribuição é privativa de juiz. O sequestro de valores depositados em contas correntes no Brasil 
+depende de sentença, previamente homologada pela Justiça brasileira, que o decrete”; 
+ 
+CR 10.424, do STF: “As diligências de sequestro de bens e quebra de sigilo de dados, além de atentar contra a ordem 
+pública, possuem caráter executório, o que inviabiliza a concessão do exequatuf’;Embora com divergências, a 
+tendência do STJ é aceitar a quebra de sigilo bancário (inclusive fiscal e telefônico): 
+ 
+CR 438. Vários argumentos a favor da quebra, tais como: em prol da cooperação no mundo do crime globalizado; a 
+Res. 09/2005 (revogada); e a Convenção da ONU sobre o crime transnacional; 
+ 
+CR 570. Caso “propinoduto”; 
+ 
+CR 1457. Argumentos interessantes: desnecessária homologação de sentença; cartas rogatórias sobre atos decisórios 
+ou não decisórios (novo Regimento do STJ); 
+ 
+STF, HC 97511; 
+ 
+
+ 
+ 
+ 
+27 
+www.g7juridico.com.br 
+ 
+CR 1621. Caso Portugal, intimação diferida. Pedido cuja intimação prévia frustraria a medida. Deferido o exequatur 
+sem intimação do interessado; 
+ 
+OUTRA POLÊMICA: carta rogatória pode ser passiva (recebemos) ou ativa (solicitamos); envolve autoridades rogante 
+e rogada. E autoridade rogante/solicitante/remetente, pode ser o MP? Eu entendo que pode conceder o exequatur, 
+mas não é pacífico. O STF já teve decisão favorável e o STJ tem decisões diferentes: CR's 998, 570 e 733. O principal 
+problema é quando envolve quebra de sigilo. Ademais, quando há tratado de cooperação e a autoridade rogante é 
+“AUTORIDADE COMPETENTE” (e não apenas judiciária) facilita o exequatur, como na CR 1457, STJ, deferida. 
+ 
+Outras decisões do STJ sobre CR (áreas cível e penal): 
+ 
+“CARTA ROGATÓRIA. AGRAVO REGIMENTAL. INTIMAÇÃO PRÉVIA FEITA VIA POSTAL COM AVISO DE RECEBIMENTO 
+ASSINADO PELO PRÓPRIO INTERESSADO. DEVOLUÇÃO DOS AUTOS À JUSTIÇA ROGANTE ANTE O CUMPRIMENTO DA 
+DILIGÊNCIA. I - Na fase de intimação prévia, é enviada ao interessado cópia integral da comissão rogatória. II - No caso, 
+o Aviso de Recebimento foi assinado pelo próprio interessado, o que leva à conclusão de que ele tomou conhecimento 
+de todos os termos da rogatória em questão. III - Assim, tendo o interessado tomado conhecimento do processo em 
+trâmite no juízo rogante, foi consumado o objeto da diligência, não havendo, portanto, necessidade de envio dos autos 
+à Justiça Federal. Agravo regimental desprovido." (AgRg na CR 9.599, CE, 12/6/2015). 
+ 
+STJ: “Questões de mérito não comportam apreciação em sede de carta rogatória, ficando o exame a cargo da Justiça 
+rogante”, AgRg na CR 733; 
+ 
+AgRg na CR 4215, STJ: “O pedido formulado nesta comissão não atenta contra a soberania nacional ou contra a ordem 
+pública, pois objetiva a realização de atos de comunicação e instrução processual, plenamente admissíveis no 
+instrumento. A alegação de prescrição deve ser deduzida na Justiça estrangeira, pois, diversamente do que ocorre com 
+os pedidos de extradição, na carta rogatória não se examina a ocorrência de prescrição segundo a legislação brasileira”; 
+ 
+Resp 1882330, STJ, 2021: no processo penal, suspensão do prazo de prescrição termina com efetiva citação do réu por 
+carta rogatória: “... 3. O art. 368, do CPP, embora seja claro ao estabelecer a suspensão do prazo prescricional pela 
+expedição de carta rogatória para citação do acusado no exterior, não é preciso quanto ao termo final da referida 
+suspensão, devendo ser interpretado de forma sistemática, com o art. 798, § 5°, “a”, do CPP, bem como com a Súmula 
+710, do STF, voltando a correr o lapso prescricional da data da efetivação da comunicação processual no estrangeiro, 
+ainda que haja demora para a juntada da carta rogatória cumprida aos autos. 4. Prescrição retroativa. Extinção da 
+punibilidade. 5. Recurso especial provido, restabelecendo a decisão de 1a instância que declarou a extinção da 
+punibilidade pelo reconhecimento da prescrição da retroativa”. 
+
+ 
+ 
+ 
+28 
+www.g7juridico.com.br 
+ 
+ 
+STJ, caso Mariana, Samarco/Vale/desastre ambiental. Vale opera no mercado acionário dos EUA (precisa prestar 
+contas lá para a Securities and Exchange Commission). Nos EUA a Vale sofreu ações coletivas (no Distrito Sul de Nova 
+Iorque). Pleitearam indenização por informações falsas da Vale sobre o uso da barragem. Justiça americana emitiu 
+carta rogatória (ativa) ao Brasil (passiva) para a empresa comparecer em juízo e esclarecer os fatos (pre-trial Discovery). 
+As partes protocolaram pedido diretamente no STJ, devidamente apostilado/Haia. O Presidente do STJ, 
+monocraticamente, acolheu o pedido e concedeu o exequatur. A ré apresentou agravo interno. A Corte Especial negou 
+o recurso e manteve o exequatur. Cumpra-se para a Justiça Federal de Belo Horizonte. 
+ 
+STJ/2024. REsp 2.145.294. CR ativa: “RECURSO ESPECIAL. AÇÃO DECLARATÓRIA DE NULIDADE. QUERELA NULLITATIS. 
+AUSÊNCIA DE CITAÇÃO. CARTA ROGATÓRIA. CITAÇÃO POR EDITAL. RÉU RESIDENTE NO EXTERIOR. ENDEREÇO 
+INCERTO. (...) 4. A negativa da carta rogatória não é pré-requisito para o deferimento de citação por edital quando o 
+citando reside no exterior, pois a ocorrência de quaisquer das outras hipóteses elencadas no art. 256 do CPC já autoriza 
+essa modalidade citatória. 5. Se for incerto o endereço do citando no país estrangeiro, a previsão do art. 256, II, do 
+CPC admite a citação editalícia, sendo dispensada a carta rogatória. (...) 9. Recurso especial conhecido e desprovido, 
+com majoração de honorários”. 
+ 
+STJ/2026 (processo em sigilo). Tema: Cooperação jurídica internacional. Carta rogatória e auxílio direto. Definição. 
+Existência de decisão judicial estrangeira. Produção de provas. Imprescindibilidade do exequatur. A medida de 
+produção de prova, quando decorrente de decisão judicial estrangeira, deve ser submetida ao juízo delibatório do 
+Superior Tribunal de Justiça, assegurando-se às partes as garantias do devido processo legal, uma vez que tal 
+determinação constitui ato típico de função jurisdicional e se submete, portanto, ao rito das cartas rogatórias. “(...) A 
+carta rogatória e o auxílio direto convivem no ordenamento jurídico como sistemas de cooperação internacional em 
+matéria civil e penal. Entretanto, são institutos com ritos e procedimentos diversos, em virtude das normas aplicáveis 
+e da origem da decisão que motivou o pedido estrangeiro. A carta rogatória passiva diz respeito a decisões judiciais 
+oriundas de juízos ou tribunais estrangeiros que, para serem executadas em território nacional, precisam do juízo de 
+delibação do STJ, sem, contudo, adentrar no mérito da decisão proveniente do país alienígena. No auxílio direto, por 
+sua vez, há um pedido de assistência do Estado estrangeiro diretamente ao Estado rogado, para que este adote as 
+medidas internas mais adequadas para fazer cumprir o pedido. Essa assistência direta decorre de acordo ou tratado 
+internacional de cooperação do qual o Brasil seja, necessariamente, signatário ou, na ausência de tratado, ocorre 
+quando há reciprocidade”. 
+ 
+Homologação de decisão estrangeira:  
+ 
+
+ 
+ 
+ 
+29 
+www.g7juridico.com.br 
+ 
+A homologação de sentença estrangeira era, até 2004, competência do Supremo Tribunal Federal. Com a Emenda 
+Constitucional n.º 45/2004, foi transferida para o Superior Tribunal de Justiça, com fundamento no artigo 105, inciso 
+I, alínea i, da Constituição Federal. Após a homologação pelo STJ, o cumprimento da sentença estrangeira é feito 
+perante o juízo federal competente, por carta de sentença. 
+ 
+Muito do que foi dito sobre carta rogatória aplica-se aqui, em especial os estudos sobre juízo delibatório (não implica 
+censura de meritis à sentença estrangeira); 
+ 
+ATENÇÃO, relembrando ... 
+ 
+CARTA ROGATÓRIA (ativa ou passiva), conforme antes estudado: para execução de decisão interlocutória estrangeira, 
+como a concessiva de medida de urgência. Esta pode ser concedida sem audiência do réu, mas com contraditório 
+posterior. O juízo sobre a urgência da medida compete exclusivamente à autoridade jurisdicional estrangeira (mérito). 
+ 
+BLOCO 05 
+ 
+Homologação de decisão estrangeira: 
+ 
+Cartas rogatórias e homologações = fenômeno da circulação da produção jurisprudencial! 
+ 
+A HDE, dentro do CPC consta DOS PROCESSOS NOS TRIBUNAIS, de competência originária. No Cap. VI HOMOLOGAÇÃO 
+DE DECISÃO ESTRANGEIRA E EXEQUATUR À CARTA ROGATÓRIA; 
+ 
+De natureza jurisdicional, provoca ação de rito especial, contenciosa! 
+ 
+Principais fontes: 
+● CF (art. 105,1, i); 
+● LINDB (arts. 15 e 17); 
+● Tratados internacionais (lei e tratado podem dispensar; vide fenômeno de cumprimento automático e direto); 
+● CPC; 
+● Regimento interno do STJ (arts. 216-A a 216-X, incluídos pela Emenda Regimental n° 18); e 
+● Costume jurisprudencial (art. 4°/LINDB); 
+ 
+Resolução 09/2005 do STJ: REVOGADA! 
+ 
+A aplicação do direito estrangeiro pode apresentar-se de duas maneiras: 
+
+ 
+ 
+ 
+30 
+www.g7juridico.com.br 
+ 
+- Emprego pelo juiz do foro, na composição da lide, de lei de outro país (aplicação direta); ou 
+- Execução de sentença proferida pela justiça estrangeira (aplicação indireta); 
+ 
+VALORES ainda relevantes: territorialidade e soberania - depende de homologação/reconhecimento do Estado; 
+ 
+Fundamentos: ideal de justiça e o espírito de solidariedade. STJ, CR 438: “Lastreia-se ... no princípio da reciprocidade, 
+denominado pela doutrina de ‘Teoria da Cortesia Internacional’”; 
+ 
+Vicente Greco Filho. Fundamento filosófico: proteção da pessoa humana; 
+ 
+Conceito BÁSICO de homologação: ato que torna sentença/decisão estrangeira exequível na ordem jurídica interna; e 
+nacionalização da sentença estrangeira; 
+ 
+Objetivos da homologação: duplo objetivo no âmbito interno: atribuir força executiva à sentença estrangeira e 
+assegurar-lhe a autoridade de coisa julgada; 
+ 
+A decisão estrangeira passa pela delibação do STJ (homologação ou exequatur) para ter eficácia no Brasil. Manifesta-
+se sua exequibilidade no território do Estado “importador”. Não adentra no mérito, salvo no caso de afrontar ordem 
+pública, como dignidade humana e fraude à lei; 
+ 
+Alegações como falsidade das assinaturas no contrato de origem, objeto do processo no estrangeiro, consiste em 
+mérito, não aferível pelo STJ (SEC 15273); 
+ 
+O conteúdo ou matéria subordina-se à lei do país estrangeiro e o procedimento à lei do país receptor! 
+ 
+Aplica-se às sentenças arbitrais (CPC é aplicado subsidiariamente: art. 960, §§ 2° e 3°; e HDE 1940). 
+ 
+A homologação de decisão definitiva, em seu sentido MATERIAL, tem que ter natureza jurisdicional, ainda que não 
+emane do Judiciário estrangeiro; 
+ 
+A simplicidade das sentenças estrangeiras, a exemplo das proferidas nos Estados Unidos, não inibe a homologação 
+cabível, quando presentes os seus requisitos, conforme o próprio STJ (SEC 868); 
+ 
+NOVO CPC: “É passível de homologação a decisão judicial definitiva, bem como a decisão não judicial que, pela lei 
+brasileira, teria natureza jurisdicional”; 
+
+ 
+ 
+ 
+31 
+www.g7juridico.com.br 
+ 
+ 
+Teresa Arruda Alvim: “São homologáveis sentenças ou decisões estrangeiras ... pouco importa se o provimento 
+homologável tem natureza judicial ou administrativa. Interessa saber se o conteúdo trazido pela decisão estrangeira 
+... bem como se o ato estrangeiro tem a eficácia ...”; 
+ 
+A homologação pode ser parcial. STJ, HDE: “... Apenas no que diz respeito aos bens imóveis situados no Brasil, inviável 
+a homologação da partilha efetuada pela autoridade estrangeira ... a partilha dos bens imóveis situados no Brasil 
+apenas pode ser feita pela autoridade judiciária brasileira, com a exclusão de qualquer outra. 7. Sentença estrangeira 
+parcialmente homologada”; 
+ 
+HOJE PACÍFICO: podem ser deferidas tutelas de urgências durante o processo de homologação; 
+ 
+LIMITES À HOMOLOGAÇÃO (e EXEQUATUR): 
+ 
+Relembrar o que estudamos sobre LIMITAÇÃO À APLICAÇÃO DO DIREITO ESTRANGEIRO (art. 17 da LINDB). E mais, 
+atentar também para as matérias de nossa competência absoluta, que também impedem homologação/exequatur; 
+ 
+CPC, nossa competência absoluta (art. 23): ações relativas a imóveis situados no Brasil; matéria de sucessão 
+hereditária, confirmação de testamento particular e inventário e à partilha de bens situados no Brasil, ainda que o 
+falecido tenha outra nacionalidade ou outro domicílio (!!); e divórcio, separação ou dissolução de união estável, quanto 
+à partilha de bens situados no Brasil, ainda que o titular tenha outra nacionalidade outro domicílio”; 
+ 
+Vamos trabalhar sobre PONTOS DO processo contencioso de homologação/reconhecimento (contenciosidade 
+limitada): 
+ 
+Inicia-se com requerimento de ação de homologação (inércia da jurisdição); 
+ 
+Se homologada, o cumprimento da decisão se dá perante o JUIZ FEDERAL competente (por carta de sentença), a 
+requerimento da parte interessada. 
+ 
+A petição deve atender a requisitos INDISPENSÁVEIS, aferidos dentro do JUÍZO FORMAL DELIBATÓRIO: 
+ 
+Ser proferida por autoridade competente; 
+Ser precedida de citação regular, ainda que verificada a revelia; 
+Revelia legalmente verificada; no processo estrangeiro/alienígena; 
+
+ 
+ 
+ 
+32 
+www.g7juridico.com.br 
+ 
+Ser eficaz no país em que foi proferida; 
+ 
+E o trânsito em julgado? STJ vem entendendo que não precisa, conforme, e.g, HDE 1940. Eficaz é a decisão que pode 
+ser executada, ainda que provisoriamente, ou com efeitos imediatos não obstante o trânsito em julgado. STJ, SEC 
+14812: "Com a entrada em vigor do CPC/2015, tornou-se necessário que a sentença estrangeira esteja eficaz no país 
+de origem para sua homologação no Brasil”; 
+ 
+Não ofender a coisa julgada brasileira; 
+ 
+Estar acompanhada de tradução oficial, salvo disposição que a dispense prevista em tratado; 
+ 
+Não conter manifesta ofensa à ordem pública; 
+ 
+Homologação de decisão estrangeira: 
+ 
+Questão do trânsito em julgado, entendimento do STJ: 
+ 
+HDE 2565, 2021: “TRÂNSITO EM JULGADO NA ORIGEM. REQUISITO INEXISTENTE NO CPC/15. NECESSIDADE DE QUE A 
+DECISÃO APENAS SEJA EFICAZ EM SEU PAÍS. SENTENÇA ESTRANGEIRA HOMOLOGADA ... 5. O art. 963 do CPC/2015 
+passou a exigir não mais o trânsito em julgado, mas, sim (inc. III), que a decisão seja "eficaz no país em que foi 
+proferida". Por isso a Corte Especial do Superior Tribunal de Justiça já assentou que não é mais exigível, para a 
+homologação de decisão judicial estrangeira, que ela seja definitiva, bastando, atualmente, que a decisão 
+homologanda tenha exequibilidade, ou seja, possa ter seu cumprimento exigido no país de origem. Precedentes: SEC 
+14.812/EX, Relatora Ministra Nancy Andrighi, Corte Especial, Dje 23/5/2018; e HDE 818/EX, Relator Ministro Benedito 
+Gonçalves, Corte Especial, DJe 10/9/2019”; 
+ 
+Mesmo que a tendência seja a posição acima (sem trânsito em julgado), há julgados que ainda mencionam em seu 
+corpo o trânsito em julgado. Vide HDE 2624, 2020, STJ: “requisitos indispensáveis à homologação de sentença 
+estrangeira: haver sido proferida por autoridade competente; terem as partes sido citadas ou haver-se legalmente 
+verificado a revelia; ter transitado em julgado; estar autenticada pelo cônsul brasileiro e acompanhada de tradução 
+por tradutor oficial ou juramentado no Brasil; não ofender a soberania ou ordem pública”; 
+ 
+Etapas do processo de homologação perante o STJ (Brasil adota sistema centralizado/STJ): 
+● É o Presidente do STJ que homologa. Salvo se contestada: Corte Especial (Relator conduz); 
+● Relator pode decidir monocraticamente = jurisprudência consolidada da Corte Especial; 
+
+ 
+ 
+ 
+33 
+www.g7juridico.com.br 
+ 
+● Exige o pagamento de custas; 
+● Petição inicial (endereçada ao Presidente do STJ) da parte requerente deve ter os requisitos do slide anterior; 
+ 
+Petição inicial: 
+ 
+ATENÇÃO: instruir com original ou cópia autenticada da decisão homologanda e demais documentos. Tradução por 
+tradutor oficial (ou juramentado) e chancelados ou apostilados (Haia). Pode haver dispensa da chancela/apostila. Ex.: 
+Acordo de Cooperação em Matéria Civil, Brasil e França (Decreto 3.598/2000); 
+ 
+ATENÇÃO:STJ entende que o carimbo “FILED” certifica o trânsito em julgado dos títulos judiciais da justiça norte- 
+americana! O trânsito em julgado pode ser demonstrado por qualquer meio hábil; 
+ 
+ATENÇÃO: todavia, conforme recentes decisões do STJ (HDE 818), doutrina e art. 963 do CPC não mais exige trânsito 
+em julgado para homologar, mas apenas que seja eficaz; 
+ 
+Pode fixar prazo razoável para que o requerente emende ou complete a inicial, sob pena de arquivamento; 
+ 
+Admite-se tutela provisória nos procedimentos de HDE (art. 300/CPC; e HDE, 2021, do STJ); 
+ 
+A parte interessada será citada (inclusive por edital - SEC 12637/STJ) para, no prazo de quinze dias, contestar o pedido. 
+CONTENCIOSIDADE LIMITADA! 
+ 
+Se contestada, cabe réplica e tréplica em 5 dias; 
+ 
+Imprescindível a ciência do requerido/contraditório (HDE, 2021, do STJ); 
+ 
+É facultado ao autor do pedido apresentar a anuência da outra parte, o que dispensa a citação. 
+ 
+Caso contrário, o Presidente do STJ mandará citar a parte contrária, por carta rogatória (se a parte a ser citada reside 
+no exterior) ou por carta de ordem (se reside no Brasil) para responder; 
+ 
+Possível curador especial (DPU), para: requerido revel ou incapaz; 
+ 
+Ministério Público tem vista dos autos pelo prazo de 15 dias, podendo impugnar o pedido mediante parecer; 
+ 
+
+ 
+ 
+ 
+34 
+www.g7juridico.com.br 
+ 
+Das decisões do Presidente ou do relator caberá agravo! 
+ 
+Tendência moderna ao reconhecimento automático: 
+ 
+● O reconhecimento independe de procedimento judicial; 
+● Relativizam-se regras/requisitos; 
+● Adotado no direito uniforme europeu (União Europeia), de acordo com requisitos mais flexíveis; 
+● Tal tendência vem prevista em tratados internacionais, para tornar a cooperação mais eficiente; 
+● É uma tendência, mas ainda não consolidada no Brasil. Brasil ainda centralizado e rígido, com algumas 
+exceções previstas em tratados, conforme próximos tópicos de estudo. 
+ 
+ATENÇÃO: a homologação e o exequatur podem ser dispensados ou flexibilizados pela lei ou por tratado! 
+ 
+TRATADO: Protocolo de Las Lenas, de Cooperação e Assistência Jurisdicional em Matéria Civil, Comercial, Trabalhista 
+e Administrativa, 1992 (MERCOSUL), promulgado pelo Brasil (Decreto 2.067 de 1996): procedimento simplificado entre 
+países do MERCOSUL, podendo se utilizar das cartas rogatórias (possibilidade de exequatur independente de citação 
+do requerido), mas possui juízo delibatório, ainda assim passa pelo STJ (CR 7618). 
+ 
+O Protocolo: 
+ 
+“Artigo 18 - As disposições do presente Capítulo serão aplicáveis ao reconhecimento e à execução das sentenças e dos 
+laudos arbitrais pronunciados nas jurisdições dos Estados partes em matéria civil, comercial, trabalhista e 
+administrativa, e serão igualmente aplicáveis às sentenças em matéria de reparação de danos e restituição de bens 
+pronunciadas na esfera penal. 
+ 
+Artigo 19 - O pedido de reconhecido e execução de sentença e de laudos arbitrais por parte das autoridades 
+jurisdicional será tramitado por via de cartas rogatórias e por intermédios da Autoridade Central (No Brasil: DRCI do 
+MJ). 
+ 
+Divórcio direto/simples/puro: 
+ 
+Art. 961. A decisão estrangeira somente terá eficácia no Brasil após a homologação de sentença estrangeira ou a 
+concessão doexequaturàs cartas rogatórias, salvo disposição em sentido contrário de lei ou tratado. 
+ 
+
+ 
+ 
+ 
+35 
+www.g7juridico.com.br 
+ 
+§ 1º É passível de homologação a decisão judicial definitiva, bem como a decisão não judicial que, pela lei brasileira, 
+teria natureza jurisdicional. 
+ 
+§ 2º A decisão estrangeira poderá ser homologada parcialmente. 
+ 
+§ 3º A autoridade judiciária brasileira poderá deferir pedidos de urgência e realizar atos de execução provisória no 
+processo de homologação de decisão estrangeira. 
+ 
+§ 4º Haverá homologação de decisão estrangeira para fins de execução fiscal quando prevista em tratado ou em 
+promessa de reciprocidade apresentada à autoridade brasileira. 
+ 
+§ 5º A sentença estrangeira de divórcio consensual produz efeitos no Brasil, independentemente de homologação pelo 
+Superior Tribunal de Justiça. 
+ 
+§ 6º Na hipótese do § 5º, competirá a qualquer juiz examinar a validade da decisão, em caráter principal ou incidental, 
+quando essa questão for suscitada em processo de sua competência. 
+ 
+Divórcio direto/simples/puro. CNJ/Prov. 149/2023: 
+ 
+Art. 463. Os cartórios de registros civis de pessoas naturais são autorizados a promover a averbação de Carta de 
+Sentença de Divórcio ou Separação Judicial, oriunda de homologação de sentença estrangeira pelo Superior Tribunal 
+de Justiça, independentemente de seu cumprimento ou execução em Juízo Federal. 
+ 
+Art. 464. A averbação direta no assento de casamento da sentença estrangeira de divórcio consensual simples ou puro, 
+bem como da decisão não judicial de divórcio, que pela lei brasileira tem natureza jurisdicional, deverá ser realizada 
+perante o oficial de registro civil das pessoas naturais a partir de 18 de março de 2016. 
+ 
+§ 1.º A averbação direta de que trata o caput desse artigo independe de prévia homologação da sentença estrangeira 
+pelo Superior Tribunal de Justiça e/ ou de prévia manifestação de qualquer outra autoridade judicial brasileira. 
+ 
+§ 2.º A averbação direta dispensa a assistência de advogado ou defensor público. 
+ 
+§3.º A averbação da sentença estrangeira de divórcio consensual, que, além da dissolução do matrimônio, envolva 
+disposição sobre guarda de filhos, alimentose/oupartilhadebens—aquidenominadodivórcioconsensualqualificado-
+dependerádepréviahomologaçãopeloSuperiorTribunaldeJustiça. 
+
+ 
+ 
+ 
+36 
+www.g7juridico.com.br 
+ 
+ 
+Art. 467. Serão arquivados pelo oficial de registro civil de pessoas naturais, em meio físico ou mídia digital segura, os 
+documentos apresentados para a averbação da sentença estrangeira de divórcio, com referência do arquivamento à 
+margem do respectivo assento. 
+ 
+Divórcio direto/simples/puro: 
+ 
+Provimento 53/2016 do CNJ; e STJ (SEC 16.080). E NSCGJ/SP (Normas extrajudiciais de SP): 
+ 
+136.2. A averbação direta no assento de casamento da sentença estrangeira de divórcio consensual simples ou puro, 
+bem como da decisão extrajudicial de divórcio, que pela lei brasileira tem natureza jurisdicional, deverá ser realizada 
+perante o Oficial de Registro Civil das Pessoas Naturais (...). 
+ 
+A averbação direta de que trata o item acima independe de prévia homologação da sentença estrangeira pelo STJ e/ou 
+de prévia manifestação de qualquer outra autoridade judicial brasileira; 
+ 
+A averbação direta dispensa a assistência de advogado ou defensor público. 
+ 
+A averbação da sentença estrangeira de divórcio consensual, que, além da dissolução do matrimônio, envolva 
+disposição sobre guarda de filhos, alimentos e/ou partilha de bens -aquidenominadodivórcioconsensualqualificado-
+dependerádepréviahomologaçãopeloSuperiorTribunaldeJustiça. 
+ 
+A sentença estrangeira de divórcio que não disponha sobre alimentos entre cônjuges ou partilha de bens, embora 
+regulamente guarda ou alimentos devidos aos filhos apenas enquanto menores, poderá ser averbada diretamente no 
+registro de casamento, independentemente de prévia homologação, se, no momento de sua apresentação em 
+cartório, todos os filhos já forem capazes 

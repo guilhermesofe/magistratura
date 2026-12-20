@@ -1,0 +1,665 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+DISCIPLINAS COMPLEMENTARES 
+DIREITO PENAL MILITAR 
+CÍCERO ROBSON COIMBRA NEVES 
+AULA 4 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário  
+CONCURSO DE PESSOAS/AGENTES 
+PENAS 
+ 
+● 
+CONCURSO DE PESSOAS/AGENTES 
+ 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+⮚ 
+Observações gerais: 
+o CPM segue a mesma lógica de que se deve analisar que alguns crimes são plurissubjetivos (exige duas ou mais 
+pessoas) outros monossubjetivos  
+o Requisitos para reconhecer o concurso de pessoas (são os mesmos do CP): pluralidade de condutas; relevância 
+causal das condutas; identidade do fato; liame subjetivo entre os consortes (formada antes ou durante a ação, nunca 
+depois) – PRIL como mnemônico  
+o Ex. dois soldados combinam de tentar matar um capitão atirando ao mesmo tempo – isso é concurso de pessoas; 
+agora, se esses soldados nunca se falaram e acabam por atirar no capitão ao mesmo tempo, sem combinar nada, 
+trata-se de autoria colateral que tem outras consequências jurídicas  
+ 
+⮚ 
+Teoria de autoria 
+o Igual ao do art. 29 do CP, com mitigação no ponto de participação de menor importância  
+o A regra do art. 30 do CP está na segunda parte do §1º do art. 53 
+o A pena é atenuada com relação ao agente com participação de menor importância  
+o Autoria segue um conceito extensivo (teoria extensiva) 
+▪ autor como aquele que pratica o verbo nuclear 
+▪ partícipe é aquele que colabora de qualquer outra forma que não a prática do verbo nuclear 
+▪ Essa teoria pode levar a algumas injustiças, como no caso do agente de menor importância  
+▪ Por essa razão surge a mitigação prevista no §3º 
+ 
+o As circunstâncias não se comunicam como regra, salvo se forem elementares do crime (mesmo caso do CP) 
+▪ as condições de caráter pessoal, em regra, não se comunicam com o coautor (salvo se forem elementares) 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+▪ Ex. crime de motim; inativo não pratica esse crime, mas se estiver junto com os militares da ativa e ocupar um 
+quartel em sinal de protesto; (inciso IV), por exemplo, cometerá o crime também, visto que a condição de militar é 
+elementar do crime e se comunica com coautores e partícipes  
+ 
+⮚ 
+§2º prevê agravantes especiais para o concurso de pessoas 
+ 
+ 
+o No CPM não há agravante para aquele que induz (interpretação restritiva: somente o que coage é que terá a pena 
+agravada) – caso contrário estaria fazendo uma analogia em “malam partem”, visto que essa agravante, da indução, 
+somente existe no CP 
+ 
+ 
+ 
+ 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+ 
+⮚ 
+Crimes de concurso necessário ou plurissubjetivos  
+ 
+o Há uma consequência mais grave para o cabeça (sujeito diferenciado nos crimes plurissubjetivos – conceito nos 
+§§ 4º e 5º) 
+o Não pode dizer que é cabeça e ao mesmo tempo aplicar as agravantes do §2º, sob pena de “bis in idem” 
+o §4º prevê o conceito: dirigem, provocam, instigam ou excitam a ação (lidera a ação) 
+o O §5º também traz uma previsão para os casos que envolvem oficiais e inferiores  
+▪ não é por ser oficial que também é considerado cabeça 
+▪ é preciso que participe do crime com militares que lhe sejam inferiores hierárquicos ou funcionais  
+▪ ex. 1º tenente que participa de motim com soldados  
+▪ praça ou inferior que exerça função de oficial, também entra nessa regra  
+▪ ex. subtenente que atua como oficial de dia;  
+▪ obs. há parte da doutrina que entende que esse parágrafo é resquício de responsabilidade penal objetiva 
+ 
+o As consequências variam conforme o tipo penal: pode ser qualificadora (ex. art. 142); pode ser causa especial de 
+aumento de pena (art. 149);  
+▪ “Art. 142. Tentar: 
+I - submeter o território nacional, ou parte dêle, à soberania de país estrangeiro; 
+II - desmembrar, por meio de movimento armado ou tumultos planejados, o território nacional, desde que o fato 
+atente contra a segurança externa do Brasil ou a sua soberania; 
+III - internacionalizar, por qualquer meio, região ou parte do território nacional: 
+Pena - reclusão, de quinze a trinta anos, para os cabeças; de dez a vinte anos, para os demais agentes.” 
+▪ “ Art. 149. Reunirem-se militares ou assemelhados: 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+I- agindo contra a ordem recebida de superior, ou negando-se a cumpri-la; 
+II - recusando obediência a superior, quando estejam agindo sem ordem ou praticando violência; 
+III - assentindo em recusa conjunta de obediência, ou em resistência ou violência, em comum, contra superior;” 
+ 
+o Ex. art. 182; art. 368 
+▪ “Art. 182. Amotinarem-se presos, ou internados, perturbando a disciplina do recinto de prisão militar:” 
+Pena - reclusão, até três anos, aos cabeças; aos demais, detenção de um a dois anos 
+▪ “Art. 368. Praticar qualquer dos crimes definidos nos arts. 149 e seu parágrafo único, e 152: 
+Pena - aos cabeças, morte, grau máximo; reclusão, de quinze anos, grau mínimo. Aos co-autores, reclusão, de dez 
+a trinta anos.” 
+ 
+⮚ 
+QUESTÃO 
+o Relativamente ao concurso de agentes, assinale a alternativa correta (Questão 23 - 10º Concurso MPM – 2010): 
+A A regra do artigo 53 do CPM (“Quem, de qualquer modo, concorre para o crime incide nas penas a este cominadas”) 
+é dispensável para a punibilidade do partícipe. 
+B Para a Teoria do Domínio do Fato, coautor é aquele que, de acordo com um plano delitivo, presta contribuição 
+independente, essencial à prática do crime, obrigatoriamente em sua execução. 
+C Autor colateral é aquele que realiza a ação típica, servindo-se de terceiro, que atua como instrumento, sem 
+culpabilidade. 
+D No concurso de pessoas são incomunicáveis as circunstâncias e as condições de caráter pessoal dos agentes, mas, 
+quando elementares do crime, comunicam-se aos participantes, desde que delas tenham tido conhecimento. 
+ 
+Resposta: D. 
+ 
+Bloco 2 
+ 
+● 
+PENAS 
+⮚ 
+Crimes extravagantes (não previstos para o CPM) 
+o Eventualmente, esses crimes possuem penas que não constam no CPM  
+o Ex. pena de multa; restritivas de direito substitutivas 
+o Na prática, alguns juízes entendem que, no caso concreto, por questão de justiça, em respeito a culpabilidade e 
+à proporcionalidade, haja a substituição por pena restritiva de direito  
+o obs. existe pena substitutiva no CPM, mas em situações bem específicas –suspensão do exercício do posto, 
+graduação, cargo ou função e reforma - (não são iguais as situações do CP, mas sim de um caso bem peculiar do CPM) 
+o Parte da doutrina entende que não pode trazer essas penas não previstas para o CPM 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+o O professor entende que deve vir com essas penas, pois é impossível fracionar o tipo penal no preceito primário 
+e no preceito secundário (caso de aplicação obrigatória da multa) 
+o é possível a aplicação de multa na justiça militar: nos crimes militares extravagantes 
+ 
+⮚ 
+Penas principais e acessórias 
+ 
+ 
+⮚ 
+Penas principais - morte 
+ 
+o veja que há pena de morte no Brasil 
+o a CF/88 não falam crime militar, mas em caso de guerra declarada 
+o é possível a pena de morte por crime comum, conforme a CF/88 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+o obs. atenção para o efeito “clicket”: em matéria de direitos humanos (a não pena de morte é um direito humano) 
+não pode haver retrocesso (na concepção do professor, somente pode haver pena de morte em caso de guerra 
+declarada e em crime militar, mesmo que surja nova legislação penal) 
+o Em prova: 
+▪ pena de morte:  vedada 
+▪ exceção: guerra declarada  
+▪ não fala em crime militar na CF  
+ 
+o Trata-se da execução do condenado 
+o Somente pode ser executado por fuzilamento 
+o Essa pena somente pode ser aplicada em guerra declarada  
+o Declaração de guerra é diferente de tempo de guerra 
+▪ Em tempo de guerra, entre em vigor a lei penal excepcional de guerra 
+▪ A pena de morte é limitada à guerra nos termos do art. 84, XIX (guerra de reação) – guerra declarada 
+ 
+o Deve ser comunicada ao Presidente, após a condenação, devendo aguardar 7 dias dessa comunicação para 
+executar a pena  
+▪ Salvo no caso do parágrafo único do art. 57 (execução imediata) 
+▪ Alguns dizem que essa execução imediata viola direitos humanos, visto que o presidente pode indultar 
+▪ Por isso, considera-se que mesmo a “imediata”, será após a comunicação do Presidente 
+ 
+⮚ 
+Penas principais – reclusão e detenção 
+ 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+ 
+  
+o Se um tipo penal não constar de pena mínima, aplica-se o art. 58 
+▪ Reclusão: mínimo de 1 ano e máximo de 30 anos 
+- lembre-se que a reclusão é mais severa 
+- pode iniciar em fechado, semi-aberto ou aberto 
+ 
+▪ Detenção: mínimo de 30 dias e máximo de 10 anos 
+- Iniciada em semi-aberto ou aberto, podendo haver regressão para o fechado  
+ 
+▪ Mínimos e máximos genéricos (fixação da pena base) 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+o Cumprimento da pena: 
+▪ Assemelhado é figura extinta  
+▪ Hoje há o rigor de entender que aquele que não for militar cumpre pena em presídio comum, mesmo por crime 
+militar, ficando sujeito às regras da execução penal  
+▪ Pena imposta ao militar: 
+- Mais de 2 anos 
+❖ Configuram patamar já que: se até dois anos pode-se substituir por prisão;  
+❖ Alguns entendem que havendo essa possibilidade de mais de 2 anos, irá cumprir em penitenciária militar se 
+houver; se não houver, vai para a penitenciária comum 
+❖ obs. penitenciária comum: aplica-se a LEP totalmente 
+❖ obs.2 penitenciária militar: LEP parcial, pois há institutos que não se aplicam (como a visita íntima) e há os 
+que se aplicam (progressão de regime - na visão do STF) 
+ 
+- Penitenciária militar – algumas polícias militares no Brasil possuem presídio militar 
+❖ Em âmbito federal não existem presídios militar como regra (somente na Marinha ainda existe) 
+❖ Unidades militares podem ser tratadas como penitenciária militar para fins de cumprimento de pena  
+ 
+- Somente haveria direito aos benefícios da lei penal comum, aqueles que estão em presídio comum por não haver 
+presídio militar  
+❖ HC 104174 STF reconheceu o direito de progressão de regime mesmo não havendo previsão no sistema de 
+execução de pena no direito penal militar (progressão na execução da pena mesmo em presídio militar) 
+❖  Cesar Dario Mariano entende que é constitucional a manutenção do regime fechado integral para a pena 
+(não deve existir a progressão), visto ser exceção da especialidade do direito penal militar; não entende que 
+fere o princípio da individualização da pena, diante da previsão especial para isso  
+❖ Em prova, procurar adotar a posição do CPM – há os benefícios quando em cumprimento de pena em presídio 
+comum (atento, ainda, para a visão do STF) – veja se na questão é letra de lei ou não  
+❖ lembre-se que no âmbito estadual, geralmente, aplica-se a LEP (em razão do art. 6º do CPPM) 
+❖ Lei de crimes hediondos não abarca os crimes militares, portanto não pode ter a progressão específica da lei 
+de crimes hediondos em um crime militar, ainda que se assemelhe a um crime hediondo 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+❖ HC 104174 STF, EMENTA: 
+ 
+ 
+▪ Pena imposta ao civil: 
+ 
+- Lembre-se que a JMU que irá julgar civis (civil praticando crime militar) 
+- Cumpre em estabelecimento civil e sob a regra do direito penal comum 
+- Crime militar praticado em tempo de guerra poderá cumprir em penitenciária militar (Atento para essa exceção) 
+ 
+⮚ 
+Penas principais – prisão  
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+o Não se confunde com a prisão simples da LCP 
+o Até 2 anos 
+o Apenas para militar 
+o Convertida (portanto, primeiro aplica a pena privativa de liberdade detenção ou reclusão) 
+o Cabível quando não for aplicável a suspensão condicional da execução da pena  
+o Pelo oficial é cumprida em quartel (não é estabelecimento penal militar, como no caso da praça) 
+o No direito penal militar não existe como preceito secundário de crime 
+o Portanto, existe somente na conversão de detenção ou reclusão de até dois anos  
+o Atenção: a mudança que houve, de que não pode aplicar sanção/punição disciplinar privativa de liberdade ou 
+restritiva de liberdade (alteração do decreto lei 667/69), não alcançou as forças armadas 
+o Lembre-se que não há contravenção penal militar (por isso não se fala na prisão simples)  
+ 
+Bloco 3 
+ 
+⮚ 
+Penas principais – impedimento  
+ 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+o Insubmissão: o jovem de 18 anos, ao se alistar, passar pela seleção, sendo “pego”, existindo o carimbo no 
+certificado de alistamento militar para convocação, se não comparecer nessa convocação para prestar o serviço 
+militar será insubmisso (comete o crime de insubmissão); ou comparece para incorporação, mas se ausenta antes 
+dessa incorporação  
+▪   “Art. 183. Deixar de apresentar-se o convocado à incorporação, dentro do prazo que lhe foi marcado, ou, 
+apresentando-se, ausentar-se antes do ato oficial de incorporação:” 
+ 
+o Menagem: medida preventiva assecuratória (art. 264 do CPPM) - espécie de prisão provisória (restrição de 
+liberdade); continua participando da instrução do quartel; (até 4 anos cabe menagem, não sendo apenas para 
+insubmissão); com a condenação cessa a menagem (pode ocorrer até a condenação) 
+▪ “Art. 264. A menagem a militar poderá efetuar-se no lugar em que residia quando ocorreu o crime ou seja sede 
+do juízo que o estiver apurando, ou, atendido o seu pôsto ou graduação, em quartel, navio, acampamento, ou em 
+estabelecimento ou sede de órgão militar. A menagem a civil será no lugar da sede do juízo, ou em lugar sujeito à 
+administração militar, se assim o entender necessário a autoridade que a conceder.” 
+▪ “Art. 266. O insubmisso terá o quartel por menagem, independentemente de decisão judicial, podendo, 
+entretanto, ser cassada pela autoridade militar, por conveniência de disciplina.” 
+ 
+⮚ 
+Penas principais – suspensão do exercício do posto, graduação, cargo ou função 
+ 
+ 
+⮚ 
+Penas principais – reforma  
+ 
+ 
+⮚ 
+Penas acessórias – perda de posto e patente, indignidade e incompatibilidade para o oficialato 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+o Posto e patente: oficial que possui 
+o Posto é o cargo do oficial 
+o Patente são todas as prerrogativas que são decorrentes do posto 
+o art. 142 da CF, VI e VII do §3º - se aplica para âmbito federal e estadual 
+▪ art.142 § 3º “Os membros das Forças Armadas são denominados militares, aplicando-se-lhes, além das que 
+vierem a ser fixadas em lei, as seguintes disposições:      
+VI - o oficial só perderá o posto e a patente se for julgado indigno do oficialato ou com ele incompatível, por decisão 
+de tribunal militar de caráter permanente, em tempo de paz, ou de tribunal especial, em tempo de guerra;         
+(Incluído pela Emenda Constitucional nº 18, de 1998) 
+VII - o oficial condenado na justiça comum ou militar a pena privativa de liberdade superior a dois anos, por sentença 
+transitada em julgado, será submetido ao julgamento previsto no inciso anterior;         (Incluído pela Emenda 
+Constitucional nº 18, de 1998)” 
+ 
+Art. 42 Os membros das Polícias Militares e Corpos de Bombeiros Militares, instituições organizadas com base na 
+hierarquia e disciplina, são militares dos Estados, do Distrito Federal e dos Territórios. 
+§ 1º Aplicam-se aos militares dos Estados, do Distrito Federal e dos Territórios, além do que vier a ser fixado em 
+lei, as disposições do art. 14, § 8º; do art. 40, § 9º; e do art. 142, §§ 2º e 3º, cabendo a lei estadual específica 
+dispor sobre as matérias do art. 142, § 3º, inciso X, sendo as patentes dos oficiais conferidas pelos respectivos 
+governadores. 
+ 
+o Indignidade: algo que conspurca a carreira do oficial; fere o pundonor militar; denotam a má índole do oficial  
+o Incompatibilidade: mera inconformidade com a vida de caserna  
+o O CPM traz um parâmetro dos crimes que geram indignidade ou incompatibilidade (rol exemplificativo – art. 142, 
+§3º, VII da CF/88) 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+o Condenação em mais de 2 anos: leva ao tribunal competente (STM no caso das forças armadas) para ser julgado 
+nos termos do inciso VI para ver se a condenação traz a indignidade ou incompatibilidade, para então retirar o posto 
+ou patente. Isso chega o tribunal superior através de uma peça provocativa do procurador geral da justiça militar ou 
+procurador geral de justiça (representação por indignidade/incompatibilidade para com oficialato) 
+o Repito: essas penas não são mais aplicadas como penas acessórias; não se aplicam em primeira instância; são 
+efeitos de condenação 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+⮚ 
+Penas acessórias – exclusão das formas armadas  
+ 
+o Atente-se que, aqui, difere do artigo anterior: pode ser aplicado pela primeira instância  
+o A pena não envolve forças auxiliares; praças de polícia militar, quando há condenação na justiça militar, a perda 
+de graduação decorrente dessa condenação, somente pode ser pelo Tribunal  
+o O art. 102 ainda é pena acessória no âmbito da JMU 
+o Já no âmbito estadual não é cabível: art. 125, §4º da CF 
+▪ No âmbito estadual fica parecido com a questão do oficial 
+▪ Praça condenado a mais de 2 anos: ou se instaura processo administrativo, chamado conselho de disciplina; ou 
+então vai para o Tribunal  
+▪ art.125, § 4º “Compete à Justiça Militar estadual processar e julgar os militares dos Estados, nos crimes militares 
+definidos em lei e as ações judiciais contra atos disciplinares militares, ressalvada a competência do júri quando a 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+vítima for civil, cabendo ao tribunal competente decidir sobre a perda do posto e da patente dos oficiais e da 
+graduação das praças.” 
+ 
+ 
+ 
+ 
+ 
+⮚ 
+Penas acessórias – perda da função pública  
+ 
+o Crime cometido com abuso de poder ou violação do dever inerente à função pública: qualquer que seja a pena 
+o Qualquer outro crime: desde que pena superior à dois anos (critério é o quantum da pena) 
+o “Art. 107. Salvo os casos dos arts. 99, 103, nº II, e 106, a imposição da pena acessória deve constar expressamente 
+da sentença.” 
+ 
+⮚ 
+Penas acessórias - Inabilitação para o exercício de função pública  
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+o Note que não é perda (para o passado), mas sim inabilitação (para o futuro – prospectiva) 
+o “Art. 108. Computa-se no prazo das inabilitações temporárias o tempo de liberdade resultante da suspensão 
+condicional da pena ou do livramento condicional, se não sobrevém revogação.” 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Bloco 4  
+ 
+⮚ 
+Penas acessórias – suspensão do pátrio poder, tutela ou curatela  
+ 
+ 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+⮚ 
+Penas acessórias – suspensão de direitos políticos  
+ 
+ 
+ 
+⮚ QUESTÃO: 
+o Julgue os itens que se seguem acerca do direito penal militar e do direito processual penal militar. O CPM dispõe 
+sobre hipóteses de crimes militares, próprios e impróprios, e sobre infrações disciplinares militares. Entre as sanções 
+penais, está expressa a possibilidade de se aplicar a pena de multa nos casos de delitos de natureza patrimonial ou 
+de infração penal que cause prejuízos financeiros à administração militar (Questão 94 - Concurso DPU/CESPE - 2010). 
+ 
+Resposta: incorreta. 
+ 
+o Ainda com relação ao direito penal militar, julgue os itens que se seguem. Se um oficial das Forças Armadas 
+cometer crime de furto simples, ele ficará sujeito à declaração de indignidade para o oficialato, qualquer que seja a 
+sua pena (Questão 85 - Concurso DPU/CESPE – 2015).  
+ 
+Resposta: Correta. 
+ 
+⮚ 
+APLICAÇÃO DA PENA PRIVATIVA DE LIBERDADE 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+o Muito próximo ao direito penal comum  
+o Critério trifásico de aplicação da pena  
+o estabelece a pena base, depois afere as agravantes (art. 70 e 53, §2º) e as atenuantes  (art. 72); depois verifica na 
+partes especial se há alguma causa diferenciada de aumento ou diminuição de pena 
+o na primeira e segunda fase sempre fica adstrito ao limite mínimo e máximo  
+o na terceira fase pode extrapolar esses limites 
+o Primeira fase (pena base): circunstâncias judiciais do art. 69; respeitam-se pena mínima e máxima no preceito 
+secundário do tipo (expressamente, pelo art. 77do CPM).  
+o Segunda fase (pena alterada): circunstâncias agravantes (arts. 70 e 53, § 2º) e atenuantes (art. 72); respeitam-se 
+pena mínima e máxima no preceito secundário do tipo (expressamente, pelo art. 77do CPM, sem carecer da súmula 
+231 do STJ). 
+o Terceira fase (pena final): causas genéricas (da Parte Geral) ou especiais (da Parte Especial) de aumento (Ex.: art. 
+79 – concurso de crimes – e art. 157, § 2º - violência contra superior com emprego de arma)  ou diminuição (Ex.: art. 
+30, p.u. – tentativa – e art. 240, § 2º - furto atenuado) de pena; pode ficar aquém ou além da pena mínima e máxima 
+no preceito secundário do tipo. 
+o Qualificadoras: primeira fase, pois estabelecem outros patamares mínimo e máximo (Ex.: revolta do p.u. do art. 
+149, que é motim qualificado). 
+ 
+o Circunstâncias judiciais (primeira fase da pena base) – art. 69 
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+ 
+ 
+
+ 
+ 
+20 
+www.g7juridico.com.br 
+ 
+▪ Muito próximo ao CP (mas não igual; exemplo: o CP fala em culpabilidade e comportamento da vítima, que não 
+são mencionados no CPM) 
+▪ Há tendência, na prática, de a pena base ser a pena mínima (mas não precisa ser dessa forma) 
+ 
+Jurisprudência: 
+[...]. 
+Nesse sentido, Cícero Robson Coimbra Neves e Marcello Streifinger destacam que o art. 69 do Código Penal Militar "não 
+grava a conduta social expressamente. Assim, ao comandar a avaliação dos antecedentes do acusado, o Código Penal 
+Castrense impõe a avaliação não só da vida pregressa criminal do réu, mas também da sua conduta social". E 
+complementam, ao afirmar que "uma folha de punições muito extensa importa na detecção de uma personalidade de 
+indisciplina, elevando a fixação da pena-base" (NEVES, Cícero Robson Coimbra. STREIFINGER, Marcello. Manual de Direito 
+Penal Militar. 4. ed. São Paulo: Saraiva, 2014, p. 515).  
+Deve, portanto, ser mantida a exasperação da pena-base, uma vez que as instâncias antecedentes ressaltaram o registros 
+de punições disciplinares pretéritas em desfavor do acusado. 
+[..]. (STJ, AGRAVO EM RECURSO ESPECIAL Nº 1.067.804 – AM, rel. Min. ROGERIO SCHIETTI CRUZ, j. 07/11/2017) 
+ 
+ 
+
+ 
+ 
+21 
+www.g7juridico.com.br 
+ 
+Bloco 5 
+ 
+o Agravantes (segunda fase –pena alterada)  – art. 70 
+ 
+ 
+
+ 
+ 
+22 
+www.g7juridico.com.br 
+ 
+ 
+ 
+
+ 
+ 
+23 
+www.g7juridico.com.br 
+ 
+▪ O conceito de reincidência no CPM é diferente do CP (no CPM, por exemplo, os crimes anistiados não são 
+contados; no CP, além dos crimes anistiados, há também a não contagem do crime propriamente militar) 
+▪ Lembre-se que a embriaguez voluntária agrava a pena para o militar; para o civil somente se for preordenada  
+▪ Atente-se para diferença da letra ”f” : as agravantes expostas nessa alínea, no CP, não existem no COM (não 
+podem ser aplicadas no CPM, pois seria analogia “in malam partem” – é diferente de transportar um crime) 
+▪ Letras l, m e o, somente agravam a pena para o militar  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+24 
+www.g7juridico.com.br 
+ 
+o Atenuantes (segunda fase) – art. 72 do CPM 
+ 
+Obs. as agravantes não podem ser puxadas do direito penal comum (analogia in malam partem), mas as atenuantes 
+sim (analogia in bonam partem) 
+ 
+
+ 
+ 
+25 
+www.g7juridico.com.br 
+ 
+ 
+▪ No CPM, como o código não diz quando o agente deve ter determinada idade para atenuar, utiliza-se o lado mais 
+benéfico para o acusado: para o menor de 21 utiliza a data do fato; para o maior de 70 utiliza a data da sentença 
+▪ obs. o art. 66 do CP não tem equivalente no CPM: na prática há a aplicação de circunstâncias atenuantes não 
+previstas no CPM (atenuantes inominadas) 
+▪ Não há no CPM um limite para a execução da pena: utiliza-se o art. 75 do CP (40 anos); atento para o art. 81 do 
+CPM, que fala, por exemplo, que a pena unificada não pode ultrapassar 30 anos 
+ 
+o Concursos de atenuantes e agravantes  
+▪ Observar a preponderância  
+▪ Art. 74 e 75 
+- “Art. 74. Quando ocorre mais de uma agravante ou mais de uma atenuante, o juiz poderá limitar-se a uma só 
+agravação ou a uma só atenuação.” 
+
+ 
+ 
+26 
+www.g7juridico.com.br 
+- “Art. 75. No concurso de agravantes e atenuantes, a pena deve aproximar-se do limite indicado pelas 
+circunstâncias preponderantes, entendendo-se como tais as que resultam dos motivos determinantes do crime, 
+da personalidade do agente, e da reincidência. Se há equivalência entre umas e outras, é como se não tivessem 
+ocorrido.” 
+ 
+o Terceira fase, exemplos: 
+ 
+Obs. veja que nas primeiras duas fases não se pode ir além do máximo ou aquém do mínimo. Contudo, na terceira fase 
+pode  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+27 
+www.g7juridico.com.br 
+o Concurso de crimes  
+ 
+ 
+EXEMPLO DE CONCURSO MATERIAL MAIS BENÉFICO: 
+Um agente decide matar alguém atropelado, no interior do quartel, e conduz seu veículo em alta velocidade em 
+direção da vítima, atingindo-a fatalmente; após o atropelamento, no entanto, o agente perde o controle do carro 
+chocando-se com uma motocicleta cujo ocupante sofre lesão corporal leve; aplicando-se a exasperação e 
+considerando o homicídio qualificado, por ter dificultado a defesa do ofendido (art. 205, § 2º, IV, do CPM), ainda que 
+o juiz aplique a pena mínima, a condenação por esse delito será de doze anos; como houve apenas uma vítima e 
+aceitando-se as circunstâncias favoráveis ao réu, seria natural o juiz utilizar o percentual mínimo de majoração de 
+um sexto, o que elevaria a pena para quatorze anos de reclusão, pelo sistema da exasperação; ora, o art. 303 do 
+
+ 
+ 
+28 
+www.g7juridico.com.br 
+Código de Trânsito Brasileiro prevê como pena para a lesão corporal culposa na condução de veículo automotor a 
+detenção, de seis meses a dois anos e suspensão ou proibição de obter a permissão ou a habilitação para dirigir 
+veículo automotor, e, se considerarmos a aplicação da pena mínima pelo crime de lesão corporal, tomando em conta 
+as favoráveis condições do agente, ao aplicar o cúmulo material a condenação total de pena privativa de liberdade 
+seria de doze anos e seis meses  (12 anos de reclusão e 6 de detenção, cumprindo-se primeiro a reclusão); deve 
+prevalecer no exemplo citado, portanto, o critério de soma simples das penas (cúmulo material), porquanto mais 
+benéfico. 
+ 
+ 
+ 
+
+ 
+ 
+29 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+30 
+www.g7juridico.com.br 
+o Sursis – suspensão condicional da execução da pena 
+ 
+ 

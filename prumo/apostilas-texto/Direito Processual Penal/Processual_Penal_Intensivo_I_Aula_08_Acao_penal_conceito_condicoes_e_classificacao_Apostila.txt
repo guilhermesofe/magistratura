@@ -1,0 +1,1174 @@
+ 
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+DIREITO PROCESSUAL PENAL 
+RENATO BRASILEIRO 
+AULA 8 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Temas:  
+- Conceito e Fundamento do Direito de Ação Penal 
+- Condições da Ação Penal 
+- Classificação das Ações Penais 
+- Princípios da Ação Penal 
+Bloco 01 
+ 
+1. Conceito de Direito de Ação Penal 
+2. Condições da Ação Penal 
+3. Teoria da Asserção 
+4. Discussão sobre o Novo CPC 
+5. Espécies de Condições da Ação Penal   
+ 
+Bloco 02 
+ 
+1. Consequências da Ausência de Condições 
+2. Corrente da Nulidade 
+3. Corrente da Extinção sem Mérito 
+4. Corrente da Rejeição Tardia 
+5. Possibilidade Jurídica do Pedido 
+6. Legitimidade para Agir (Polo Ativo) 
+ 
+
+ 
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+Bloco 03 
+ 
+1. Legitimidade Ad Causam Passiva 
+2. Teoria da Asserção na Legitimidade 
+3. Legitimidade da Pessoa Jurídica (Polo Ativo) 
+4. Legitimidade da Pessoa Jurídica (Polo Passivo) 
+5. Teoria da Dupla Imputação 
+6. Interesse de Agir 
+ 
+Bloco 04 
+ 
+1. Justa Causa 
+2. Natureza Jurídica da Justa Causa 
+3. Justa Causa Duplicada 
+4. Condição de Prosseguibilidade 
+5. Estelionato Pós-Pacote Anticrime 
+ 
+Bloco 05 
+ 
+1. Classificação das Ações Penais Condenatórias 
+2. Ação Penal Pública Incondicionada 
+3. Ação Penal Pública Condicionada 
+4. Ação Penal Pública Subsidiária 
+5. Ação Penal Privada Personalíssima 
+6. Ação Penal Privada Exclusivamente Privada 
+7. Ação Penal Privada Subsidiária 
+ 
+Bloco 06 
+ 
+1. Princípios da Ação Penal 
+2. Princípio da Inércia da Jurisdição 
+3. Exceções à Inércia 
+4. Princípio do Ne Bis In Idem Processual 
+5. Aplicação do Ne Bis In Idem 
+6. Princípio da Intranscendência 
+ 
+ 
+ 
+ 
+Bloco 01 
+Inicia-se mais uma aula do curso de Processo Penal do G7 Jurídico, ministrada pelo professor Renato 
+Brasileiro. Após três aulas dedicadas à investigação preliminar, cada uma composta por seis blocos, 
+aborda-se um novo tema: ação penal. Planejam-se três aulas sobre o assunto, divididas em “Ação 
+
+ 
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+Penal 1: O Começo”, “Ação Penal 2: Vai Piorar” e “Ação Penal 3: Tem que Terminar”, possivelmente 
+com mais de cinco blocos por aula. 
+Destaca-se que o tema ação penal aproxima-se do processo civil, especialmente da Teoria Geral do 
+Processo (TGP), disciplina presente em algumas faculdades e influenciada por autores como Ada 
+Pellegrini Grinover. Introduzem-se conceitos como direito de ação e condições da ação, com teorias 
+que serão detalhadas em aulas de processo civil pelo professor Fernando da Fonseca Gajardoni, 
+evitando-se repetições desnecessárias. 
+Enfatiza-se que o foco recairá sobre especificidades do processo penal, deixando aspectos gerais do 
+direito de ação para o curso de processo civil. 
+CONCEITO DE DIREITO DE AÇÃO PENAL 
+Define-se o direito de ação penal a partir de seu fundamento histórico e constitucional. Estabelece-
+se que o Estado assumiu a função jurisdicional, vedando, em regra, a autotutela sob pena de 
+responsabilização criminal. Surge, assim, o direito de ação como contrapartida, garantindo o acesso 
+à jurisdição. 
+Conceitua-se o direito de ação como o direito de exigir do Estado-juiz a aplicação do Direito Penal 
+Objetivo a um caso concreto, por meio do devido processo legal. Atribui-se tal direito à parte 
+acusadora, seja o Ministério Público, seja o ofendido, dependendo da espécie de ação penal. 
+Fundamenta-se no artigo 5º, inciso XXXV, da Constituição Federal, que consagra o princípio da 
+inafastabilidade do controle judicial, assegurando que nenhuma lesão ou ameaça a direito seja 
+excluída da apreciação do Judiciário. 
+ 
+Art. 5º (...) 
+(...) 
+XXXV - a lei não excluirá da apreciação do Poder Judiciário lesão ou ameaça a 
+direito; 
+ 
+CONDIÇÕES DA AÇÃO PENAL 
+Explicam-se as condições da ação como uma categoria autônoma, criada pela Teoria Geral do 
+Processo, a ser analisada pelo juiz antes do mérito. Diferenciam-se dos pressupostos processuais 
+
+ 
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+(existência e validade), situando-se como questões intermediárias entre admissibilidade e mérito. 
+Relacionam-se aos elementos da ação: partes (legitimidade), pedido (possibilidade jurídica) e causa 
+de pedir (interesse de agir). 
+Adota-se a teoria da asserção, que orienta o juiz a verificar as condições da ação em cognição 
+sumária, tomando os fatos da inicial como verdadeiros. Evita-se a análise probatória, reservada ao 
+mérito. Exemplifica-se com uma denúncia do Ministério Público por injúria (artigo 140 do Código 
+Penal), crime de ação penal privada. Reconhece-se a ilegitimidade do Ministério Público, rejeitando-
+se a peça sem instrução, conforme a teoria da asserção. 
+DISCUSSÃO SOBRE O NOVO CPC 
+Questiona-se a vigência das condições da ação após o Código de Processo Civil (CPC) de 2015. 
+Apresentam-se duas correntes doutrinárias do processo civil: 
+1. Primeira corrente: Sustenta-se o fim da categoria, pois o novo CPC (artigos 17 e 337, inciso 
+XI) menciona apenas legitimidade e interesse, excluindo a possibilidade jurídica do pedido 
+como condição autônoma, distinta do mérito. 
+Art. 17. Para postular em juízo é necessário ter interesse e legitimidade.  
+ 
+ 
+Art. 337. Incumbe ao réu, antes de discutir o mérito, alegar:  
+(...) 
+XI – ausência de legitimidade ou de interesse processual; 
+ 
+2. Segunda corrente: Defende-se a permanência da categoria, com a exclusão apenas da 
+possibilidade jurídica do pedido, que se confunde com o mérito, mantendo-se legitimidade 
+e interesse como condições. 
+Opta-se, para o processo penal, pela segunda corrente, considerando irrelevante a controvérsia do 
+CPC. Justifica-se com o artigo 395, inciso II, do Código de Processo Penal (CPP), que prevê a rejeição 
+da denúncia ou queixa por falta de condição para o exercício da ação penal, evidenciando a 
+continuidade da categoria no âmbito penal. 
+Art. 395.  A denúncia ou queixa será rejeitada quando: 
+(...) 
+
+ 
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+II - faltar pressuposto processual ou condição para o exercício da ação penal; ou  
+(Incluído 
+pela 
+Lei 
+nº 
+11.719, 
+de 
+2008). 
+ 
+ESPÉCIES DE CONDIÇÕES DA AÇÃO PENAL 
+Classificam-se as condições da ação penal em duas espécies: 
+1. Condições genéricas: Exigem-se em toda ação penal, independentemente do crime, autor 
+ou procedimento. Incluem-se legitimidade para agir e interesse de agir. Exclui-se a 
+possibilidade jurídica do pedido, tratada como questão de mérito, gerando coisa julgada 
+formal e material. 
+2. Condições específicas (ou de procedibilidade): Demandam-se conforme o delito, o autor 
+ou o procedimento. Exemplificam-se: 
+○ 
+Representação da vítima: Requer-se em crimes como estelionato (artigo 171, §5º, 
+CP, em regra) e ameaça (artigo 147, §§1º e 2º, CP, salvo violência contra mulher). 
+○ 
+Requisição do Ministro da Justiça: Exige-se em crimes contra a honra do Presidente 
+da República ou chefe de governo estrangeiro. 
+○ 
+Autorização da Câmara dos Deputados: Necessita-se, por dois terços dos 
+membros, para processar o Presidente ou Vice-Presidente. 
+○ 
+Exame pericial: Impõe-se em crimes com vestígios, como nos crimes contra a 
+propriedade imaterial (artigo 525, CPP). 
+CONSEQUÊNCIAS DA AUSÊNCIA DE CONDIÇÃO DA AÇÃO 
+Analisa-se a ausência de condição da ação no juízo de admissibilidade. Conclui-se que, verificada 
+nessa fase, rejeita-se a peça acusatória com base no artigo 395, inciso II, do CPP. Exemplifica-se com 
+a denúncia por injúria rejeitada por ilegitimidade do Ministério Público. 
+Questiona-se a consequência caso a ausência seja constatada durante o processo, adiando-se a 
+resposta para o bloco seguinte após o intervalo. 
+Finaliza-se o primeiro bloco, destacando-se a relevância prática do tema para provas de segunda 
+fase, onde casos concretos exigem identificação da ausência de condições e suas consequências. 
+Prepara-se a transição para o próximo bloco. 
+
+ 
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+Bloco 02 
+Retoma-se a aula de Processo Penal do G7 Jurídico, ministrada pelo professor Renato Brasileiro, no 
+segundo bloco sobre ação penal. Prossegue-se a análise iniciada no bloco anterior, enfocando as 
+consequências da ausência de condições da ação e o exame detalhado de cada uma delas. 
+CONSEQUÊNCIAS DA AUSÊNCIA DE CONDIÇÕES DA AÇÃO DURANTE O PROCESSO 
+Analisa-se a ausência de condições da ação constatada durante o curso do processo, após o juízo de 
+admissibilidade. Reconhece-se a falta de consenso na doutrina processual penal, apresentando-se 
+três correntes: 
+1. Primeira corrente: Declara-se a nulidade ab initio do processo, com base no artigo 564, 
+inciso II, do Código de Processo Penal (CPP), que prevê nulidade por ilegitimidade. Estende-
+se, por analogia, às demais condições, como interesse de agir. Exemplifica-se com uma 
+denúncia do Ministério Público por crime de ação penal privada, reconhecendo-se a 
+nulidade desde o início. 
+ 
+Art. 564.  A nulidade ocorrerá nos seguintes casos: 
+(...) 
+II - por ilegitimidade de parte; 
+ 
+ 
+2. 
+Segunda corrente: Admite-se a extinção do processo sem julgamento de mérito, 
+inspirando-se no Código de Processo Civil (CPC). Cita-se o artigo 267, inciso VI, do CPC de 
+1973, e o artigo 485, inciso VI, do CPC de 2015, que permitem tal extinção por ausência de 
+legitimidade ou interesse, sendo matéria cognoscível de ofício em qualquer tempo, antes 
+do trânsito em julgado. 
+ 
+ 
+Art. 267. Extingue-se o processo, sem resolução de mérito: 
+(...) 
+Vl - quando não concorrer qualquer das condições da ação, como a possibilidade 
+jurídica, 
+a 
+legitimidade 
+das 
+partes 
+e 
+o 
+interesse 
+processual; 
+ 
+ 
+Art. 485. O juiz não resolverá o mérito quando:  
+(...) 
+VI – verificar ausência de legitimidade ou de interesse processual;  
+(...) 
+
+ 
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+§ 3º O juiz conhecerá de ofício da matéria constante dos incisos IV, V, VI e IX, em 
+qualquer tempo e grau de jurisdição, enquanto não ocorrer o trânsito em julgado. 
+ 
+3. Terceira corrente: Sustenta-se a possibilidade de rejeição tardia da peça acusatória, mesmo 
+após o recebimento. Rejeita-se a preclusão pro judicato, tradicionalmente defendida, 
+conforme entendimento moderno do Superior Tribunal de Justiça (STJ). Consideram-se as 
+causas de rejeição do artigo 395 do CPP como matéria de ordem pública, imunes à 
+preclusão. Cita-se o Recurso Especial nº 1.318.180 (2013), que autoriza o juiz a reconsiderar 
+o recebimento e rejeitar a denúncia ao constatar causas do artigo 395, como ausência de 
+condições da ação. 
+STJ: “(...) O fato de a denúncia já ter sido recebida não impede o Juízo de primeiro 
+grau de, logo após o oferecimento da resposta do acusado, prevista nos arts. 396 
+e 396-A do Código de Processo Penal, reconsiderar a anterior decisão e rejeitar a 
+peça acusatória, ao constatar a presença de uma das hipóteses elencadas nos 
+incisos do art. 395 do Código de Processo Penal, suscitada pela defesa. As 
+matérias numeradas no art. 395 do Código de Processo Penal dizem respeito a 
+condições da ação e pressupostos processuais, cuja aferição não está sujeita à 
+preclusão (art. 267, § 3º, do CPC, c/c o art. 3º do CPP). (...) Hipótese concreta em 
+que, após o recebimento da denúncia, o Juízo de primeiro grau, ao analisar a 
+resposta preliminar do acusado, reconheceu a ausência de justa causa para a ação 
+penal, em razão da ilicitude da prova que lhe dera suporte. (...) Recurso especial 
+parcialmente conhecido e, nessa parte, improvido”. (STJ, 6ª Turma, Resp 
+1.318.180/DF, Rel. Min. Sebastião Reis Júnior, j. 16/05/2013, Dje 29/05/2013). 
+ 
+ 
+ 
+POSSIBILIDADE JURÍDICA DO PEDIDO 
+Examina-se a possibilidade jurídica do pedido, inicialmente concebida pela Teoria Geral do Processo 
+como uma condição da ação. Define-se como a admissibilidade, em abstrato, do pedido pelo 
+ordenamento jurídico. Exemplifica-se com uma ação de cobrança de dívida de jogo, vedada pelo 
+artigo 814 do Código Civil, ou de usucapião de bem público, ambas rejeitadas por impossibilidade 
+jurídica. 
+ 
+Art. 814. As dívidas de jogo ou de aposta não obrigam a pagamento; mas não se 
+pode recobrar a quantia, que voluntariamente se pagou, salvo se foi ganha por 
+dolo, ou se o perdente é menor ou interdito. 
+ 
+
+ 
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+No processo penal, traduz-se como a imputação de fato típico, antijurídico e culpável, com 
+punibilidade não extinta. Ilustra-se com uma denúncia por furto de uma caneta (princípio da 
+insignificância), rejeitada por atipicidade em cognição sumária. 
+Ressalta-se que, historicamente, a doutrina já questionava sua autonomia como condição, 
+considerando-a questão de mérito. Confirma-se, com o CPC de 2015, sua exclusão como condição 
+autônoma, passando ao mérito. No processo civil, utiliza-se a improcedência liminar do pedido 
+(artigo 332 do CPC) para rejeitar pedidos manifestamente inadmissíveis, como prescrição ou 
+decadência, sem instrução. 
+ 
+ 
+Art. 332.  Nas causas que dispensem a fase instrutória, o juiz, independentemente 
+da citação do réu, julgará liminarmente improcedente o pedido que contrariar: 
+I - enunciado de súmula do Supremo Tribunal Federal ou do Superior Tribunal de 
+Justiça; 
+II - acórdão proferido pelo Supremo Tribunal Federal ou pelo Superior Tribunal de 
+Justiça em julgamento de recursos repetitivos; 
+III - entendimento firmado em incidente de resolução de demandas repetitivas ou 
+de assunção de competência; 
+IV - enunciado de súmula de tribunal de justiça sobre direito local. 
+§ 1o O juiz também poderá julgar liminarmente improcedente o pedido se 
+verificar, desde logo, a ocorrência de decadência ou de prescrição. 
+ 
+No processo penal, combina-se o artigo 397 do CPP (absolvição sumária) com o artigo 332 do CPC, 
+permitindo a absolvição sumária antes da citação, quando o fato narrado não constitui crime. 
+Justifica-se pela desnecessidade de movimentar o processo em casos evidentes, como o furto 
+insignificante, produzindo decisão de mérito com coisa julgada formal e material. 
+Art. 397.  Após o cumprimento do disposto no art. 396-A, e parágrafos, deste 
+Código, o juiz deverá absolver sumariamente o acusado quando verificar: 
+(Redação dada pela Lei nº 11.719, de 2008). 
+I - a existência manifesta de causa excludente da ilicitude do fato; (Incluído pela 
+Lei nº 11.719, de 2008). 
+II - a existência manifesta de causa excludente da culpabilidade do agente, salvo 
+inimputabilidade; (Incluído pela Lei nº 11.719, de 2008). 
+III - que o fato narrado evidentemente não constitui crime; ou (Incluído pela Lei 
+nº 11.719, de 2008). 
+IV - extinta a punibilidade do agente. (Incluído pela Lei nº 11.719, de 2008). 
+ 
+LEGITIMIDADE PARA AGIR 
+
+ 
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+Aborda-se a legitimidade para agir, ou legitimatio ad causam, como a pertinência subjetiva da ação. 
+Determina-se quem pode propor a ação (polo ativo) e contra quem ela deve ser dirigida (polo 
+passivo). 
+No polo ativo, identifica-se: 
+● Ação penal pública: Titulariza-se pelo Ministério Público, conforme artigo 129, inciso I, da 
+Constituição Federal. Ressalva-se a ação penal privada subsidiária da pública, cabível ao 
+ofendido ou seu representante legal, caso o Ministério Público permaneça inerte no prazo 
+legal, oferecendo-se queixa subsidiária. 
+ 
+Art. 129. São funções institucionais do Ministério Público: 
+I - promover, privativamente, a ação penal pública, na forma da lei; 
+ 
+● Ação penal privada: Legitima-se o ofendido ou seu representante legal, denominado 
+querelante após o oferecimento da queixa. Exemplifica-se com crimes contra a honra, como 
+injúria, em que o Ministério Público carece de legitimidade. 
+Ilustra-se com um caso de ilegitimidade ativa em prova de segunda fase do Ministério Público 
+Federal (MPF). Descreve-se uma queixa-crime por calúnia praticada durante propaganda eleitoral, 
+prevista no artigo 324 do Código Eleitoral.  
+ 
+Art. 324. Caluniar alguém, na propaganda eleitoral, ou visando fins de 
+propaganda, imputando-lhe falsamente fato definido como crime: 
+ 
+Pena - detenção de seis meses a dois anos, e pagamento de 10 a 40 dias-multa. 
+§ 1° Nas mesmas penas incorre quem, sabendo falsa a imputação, a propala ou 
+divulga. 
+ 
+Esclarece-se que, diferentemente da calúnia do Código Penal (ação privada), a calúnia eleitoral é de 
+ação penal pública, sendo ilegítima a queixa oferecida pelo ofendido. Conclui-se pela rejeição da 
+peça, nos termos do artigo 395, inciso II, do CPP, por ilegitimidade ativa. 
+Finaliza-se o segundo bloco, enfatizando-se a relevância prática da identificação da legitimidade em 
+provas. Destaca-se que os examinadores utilizam casos concretos para testar o reconhecimento de 
+
+ 
+ 
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+condições da ação, exigindo análise automática. Anuncia-se um breve intervalo antes da 
+continuidade. 
+Bloco 03 
+Inicia-se o terceiro bloco da aula de Processo Penal do G7 Jurídico, ministrada pelo professor Renato 
+Brasileiro. Retoma-se a análise da legitimidade para agir, abordada no bloco anterior, e avança-se 
+para a legitimidade passiva e o interesse de agir, como condições da ação penal. 
+LEGITIMIDADE AD CAUSAM PASSIVA 
+Define-se a legitimidade ad causam passiva como a pertinência subjetiva do polo passivo da ação 
+penal. Recai sobre o suposto autor do fato delituoso, com 18 anos completos ou mais. Utiliza-se o 
+termo “suposto” devido à presunção de inocência (Constituição Federal), que exige trânsito em 
+julgado de sentença condenatória para certeza da autoria. 
+Excluem-se os menores de 18 anos, considerados inimputáveis (Constituição Federal), sujeitando-
+se às medidas socioeducativas do Estatuto da Criança e do Adolescente (ECA), e não ao processo 
+penal comum. 
+Questiona-se a possível confusão com o mérito, dado que a negativa de autoria é defesa frequente. 
+Esclarece-se, com base na teoria da asserção, que as condições da ação avaliam-se em cognição 
+sumária, tomando os fatos da inicial como verdadeiros. Diferencia-se: 
+● Ilegitimidade evidente: Exemplifica-se com homônimos ou identidade falsa. Identifica-se a 
+ilegitimidade por meios como identificação criminal ou fotográfica, rejeitando-se a peça 
+acusatória sem instrução probatória. 
+● Autoria controvertida: Exige-se análise de provas (ex.: testemunhas), configurando 
+julgamento de mérito, com absolvição do acusado. 
+Cita-se julgado do Supremo Tribunal Federal (STF) sobre discrepância de impressões digitais entre 
+o boletim de identificação e o acusado, reconhecendo-se a ilegitimidade passiva e declarando-se 
+nulidade ab initio, sem necessidade de instrução. 
+STF: “(...) AÇÃO PENAL - LEGITIMIDADE PASSIVA - IDENTIFICAÇÃO DATILOSCOPICA 
+- IMPRESSÕES DIGITAIS DISCREPANTES. Exsurgindo descompasso entre as 
+
+ 
+ 
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+impressões digitais constantes do boletim de identificação criminal alusivo ao 
+delito e as do acusado via denuncia, impõe-se a conclusão sobre a ilegitimidade 
+passiva, declarando-se nulo o processo a partir, inclusive, da peca primeira, ou 
+seja, da denuncia”. (STF, 2ª Turma, HC 72.451/SP, Rel. Min. Marco Aurélio, j. 
+27/02/1996, DJ 19/04/1996). 
+ 
+LEGITIMIDADE DA PESSOA JURÍDICA 
+Analisa-se a legitimidade da pessoa jurídica nos polos ativo e passivo da ação penal: 
+● Polo ativo: Admite-se que a pessoa jurídica proponha ação penal privada como vítima (ex.: 
+difamação, artigo 139 do Código Penal) ou ação penal privada subsidiária da pública, em 
+caso de inércia do Ministério Público (ex.: furto de equipamentos, com queixa-crime 
+oferecida pela empresa vítima). 
+● Polo passivo: Reconhece-se a legitimidade passiva da pessoa jurídica exclusivamente em 
+crimes ambientais, conforme artigo 225, §3º, da Constituição Federal e legislação 
+infraconstitucional (Lei nº 9.605/1998). 
+ 
+Art. 225. Todos têm direito ao meio ambiente ecologicamente equilibrado, bem 
+de uso comum do povo e essencial à sadia qualidade de vida, impondo-se ao 
+Poder Público e à coletividade o dever de defendê-lo e preservá-lo para as 
+presentes e futuras gerações (...) 
+§ 3º - As condutas e atividades consideradas lesivas ao meio ambiente sujeitarão 
+os infratores, pessoas físicas ou jurídicas, a sanções penais e administrativas, 
+independentemente 
+da 
+obrigação 
+de 
+reparar 
+os 
+danos 
+causados. 
+ 
+ 
+TEORIA DA DUPLA IMPUTAÇÃO 
+Explica-se a teoria da dupla imputação, inicialmente adotada pelos tribunais superiores para crimes 
+ambientais. Exigia-se a denúncia simultânea da pessoa jurídica e da pessoa física que atuou em seu 
+nome ou benefício. Cita-se julgado do STJ de 2006, que condicionava a responsabilização penal da 
+pessoa jurídica à imputação concomitante. 
+ 
+STJ: “(...) Admite-se a responsabilidade penal da pessoa jurídica em crimes 
+ambientais desde que haja a imputação simultânea do ente moral e da pessoa 
+física que atua em seu nome ou em seu benefício, uma vez que "não se pode 
+compreender a responsabilização do ente moral dissociada da atuação de uma 
+pessoa física, que age com elemento subjetivo próprio" cf. Resp nº 564960/SC, 5ª 
+
+ 
+ 
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+Turma, Rel. Ministro Gilson Dipp, DJ de 13/06/2005 (Precedentes). No caso em 
+tela, o delito foi imputado tão-somente à pessoa jurídica, não descrevendo a 
+denúncia a participação de pessoa física que teria atuado em seu nome ou 
+proveito, inviabilizando, assim, a instauração da persecutio criminis in iudicio 
+(Precedentes)”. (STJ, 5ª Turma, RMS 20.601/SP, Rel. Min. Felix Fischer, DJU 
+14/08/2006). 
+ 
+Registra-se a mudança de entendimento a partir de 2013, com julgado da Primeira Turma do STF 
+(Leading Case), abandonando-se a teoria da dupla imputação. Conclui-se que a Constituição não 
+exige responsabilização simultânea, permitindo a denúncia e condenação apenas da pessoa jurídica, 
+a depender do caso concreto.  
+STF: a 1ª Turma concluiu ser perfeitamente possível a condenação de pessoa 
+jurídica pela prática de crime ambiental, ainda que absolvidas as pessoas físicas 
+ocupantess de cargo de presidência ou de direção do órgão responsável pela 
+prática criminosa (1ª Turma, RE 548.181/PR, Rel. Min. Rosa Weber, j. 
+06/08/2013). 
+ 
+Reforça-se essa orientação com julgado do STJ de 2015 (RE 548-181), destacando que o artigo 225, 
+§3º, não impõe tal requisito. 
+STJ: “(...) Conforme orientação da 1ª Turma do STF, ‘O art. 225, § 3º, da 
+Constituição Federal não condiciona a responsabilização penal da pessoa jurídica 
+por crimes ambientais à simultânea persecução penal da pessoa física em tese 
+responsável no âmbito da empresa. A norma constitucional não impõe a 
+necessária dupla imputação.’ (RE 548181).  Tem-se, assim, que é possível a 
+responsabilização 
+penal 
+da 
+pessoa 
+jurídica 
+por 
+delitos 
+ambientais 
+independentemente da responsabilização concomitante da pessoa física que agia 
+em seu nome. Precedentes desta Corte. 3. A personalidade fictícia atribuída à 
+pessoa jurídica não pode servir de artifício para a prática de condutas espúrias por 
+parte das pessoas naturais responsáveis pela sua condução. 4. Recurso ordinário 
+a que se nega provimento”. (STJ, 5ª Turma, RMS 39.173/BA, Rel. Min. Reynaldo 
+Soares 
+da 
+Fonseca, 
+j. 
+06/08/2015, 
+Dje 
+13/08/2015). 
+ 
+Destaca-se a relevância do tema em concursos, como prova de 2023 para promotor de justiça no 
+Rio Grande do Sul, que abordou a responsabilização independente da pessoa jurídica: 
+ 
+MP/RS 2023 - Assinale a alternativa correta.  
+
+ 
+ 
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+Nas infrações penais em que a pena mínima cominada for inferior a 4 (quatro) anos, praticadas sem 
+violência ou grave ameaça, deverá o Ministério Público propor acordo de não persecução penal, 
+salvo quando ausente confissão do investigado na fase policial. 
+(B) Considera-se perempta a ação penal quando o Ministério Público deixa de formular pedido de 
+condenação em sua manifestação final.  
+(C) Nos casos de ação penal originariamente privada, movida contra vários querelados, o perdão 
+concedido a um deles a todos aproveitará, desde que aceito por aquele expressamente perdoado. 
+(D) Conforme o art. 366 do diploma processual, a ausência de citação pessoal do réu determina a 
+suspensão do processo e da prescrição pelo prazo máximo em abstrato previsto para o delito no art. 
+109 do Código Penal.  
+(E) De acordo com entendimento dos Tribunais Superiores, a responsabilização penal de pessoa 
+jurídica independe da concomitante responsabilização da pessoa física que agia em seu nome. 
+ 
+GABARITO: ALTERNATIVA E 
+ 
+INTERESSE DE AGIR 
+Aborda-se o interesse de agir como condição da ação penal, caracterizado por três elementos: 
+necessidade, adequação e utilidade. Opta-se por tratá-lo como trinômio, abrangendo todas as 
+perspectivas doutrinárias. 
+1. Necessidade: Presume-se no processo penal, pois não há pena sem devido processo legal 
+(“nullum crimen, nulla poena sine iudice”). Diferencia-se do processo civil, onde se exige 
+demonstração de tentativa extrajudicial. Justifica-se pela ausência de entrega voluntária ao 
+sistema penal, mesmo em casos de confissão. 
+2. Adequação: Define-se como o ajustamento da providência requerida ao conflito. 
+Exemplifica-se com o habeas corpus, previsto no artigo 5º, inciso LXVIII, da Constituição 
+Federal, restrito a ameaças ou prejuízos à liberdade de locomoção. Rejeita-se seu uso em 
+
+ 
+ 
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+crimes com pena de multa (ex.: intimidação sistemática, artigo 146-A, caput, do Código 
+Penal), conforme Súmula 693 do STF. 
+Súmula 693 do STF: não cabe "habeas corpus" contra decisão condenatória a pena 
+de multa, ou relativo a processo em curso por infração penal a que a pena 
+pecuniária seja a única cominada. 
+ 
+3. Utilidade: Consiste na eficácia da atividade jurisdicional para satisfazer o pleito do autor. 
+Introduz-se a prescrição em perspectiva (ou virtual/hipotética), como reconhecimento 
+antecipado da prescrição da pretensão punitiva retroativa, tornando inútil o processo. 
+PRESCRIÇÃO EM PERSPECTIVA 
+Ilustra-se a prescrição em perspectiva com exemplo anterior à Lei nº 12.234/2010: furto simples 
+(pena de 1 a 4 anos), cometido em 25/10/2005 por menor de 21 anos, com vista ao Ministério 
+Público em 12/05/2008. Calcula-se: 
+● Pena máxima (4 anos): prescreve em 8 anos (artigo 109, inciso IV, do Código Penal). 
+Menor de 21 anos: reduz-se à metade (4 anos). 
+● Tempo decorrido (25/10/2005 a 12/05/2008): inferior a 4 anos, sem prescrição abstrata. 
+Considera-se, porém, a pena mínima (1 ano) para primário com bons antecedentes, prescrita em 4 
+anos (artigo 109, inciso V), ou 2 anos para menor de 21 anos. Entre o fato e o recebimento da 
+denúncia, ocorreria prescrição retroativa, evidenciando inutilidade. 
+Rejeita-se a prescrição em perspectiva pelos tribunais superiores (Súmula 438 do STJ e Tema 239 de 
+Repercussão Geral do STF), por falta de previsão legal e violação da presunção de inocência. Sugere-
+se, doutrinariamente, o arquivamento por ausência de interesse de agir, mas reconhece-se a 
+vedação judicial. 
+Súmula 438 do STJ: é inadmissível a extinção da punibilidade pela prescrição da 
+pretensão punitiva com fundamento em pena hipotética, independentemente da 
+existência ou sorte do processo penal. 
+ 
+Tese de Repercussão Geral fixada no tema n. 239: É inadmissível a extinção da 
+punibilidade em virtude de prescrição da pretensão punitiva com base em 
+previsão da pena que hipoteticamente seria aplicada, independentemente da 
+existência ou sorte do processo criminal. 
+ 
+
+ 
+ 
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+Conclui-se o terceiro bloco, destacando-se a importância prática do interesse de agir em provas. 
+Anuncia-se um breve intervalo antes da continuação. 
+Bloco 04 
+Retoma-se a aula de Processo Penal do G7 Jurídico, ministrada pelo professor Renato Brasileiro, no 
+quarto bloco sobre ação penal. Após um intervalo prolongado, inicia-se a análise da justa causa e 
+das condições de prosseguibilidade, temas relevantes para a compreensão das condições da ação 
+penal. 
+JUSTA CAUSA 
+Aborda-se a justa causa, introduzida expressamente no artigo 395, inciso III, do Código de Processo 
+Penal (CPP), pela Lei nº 11.719/2008, como causa de rejeição da peça acusatória. Define-se, 
+tradicionalmente, como o lastro probatório mínimo indispensável à instauração de um processo 
+penal condenatório. 
+ 
+Art. 395.  A denúncia ou queixa será rejeitada quando:   
+I - for manifestamente inepta;  
+II - faltar pressuposto processual ou condição para o exercício da ação penal; ou   
+III 
+- 
+faltar 
+justa 
+causa 
+para 
+o 
+exercício 
+da 
+ação 
+penal. 
+ 
+Explica-se que tal exigência visa evitar acusações levianas, considerando o impacto de um processo 
+penal na vida do acusado, especialmente para pessoas sem antecedentes. Ressalta-se que esse 
+lastro probatório é geralmente obtido pelo inquérito policial, cuja função preservadora permite 
+investigar antes de acusar. 
+Destaca-se uma decisão da Primeira Turma do Supremo Tribunal Federal (STF), relatada pelo 
+ministro Alexandre de Moraes, que amplia o conceito de justa causa. Propõe-se sua composição por 
+três elementos: 
+1. Tipicidade: Adequação da conduta a um tipo penal. 
+2. Punibilidade: 
+Ausência 
+de 
+causas 
+extintivas 
+da 
+punibilidade. 
+ 
+3. Viabilidade: Fundados indícios, equivalentes ao lastro probatório mínimo. 
+
+ 
+ 
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+ 
+STF: “(...) A justa causa é exigência legal para o recebimento da denúncia, 
+instauração e processamento da ação penal, nos termos do artigo 395, III, do 
+Código de Processo Penal, e consubstancia-se pela somatória de três 
+componentes essenciais: (a) TIPICIDADE (adequação de uma conduta fática a um 
+tipo penal); (b) PUNIBILIDADE (além de típica, a conduta precisa ser punível, ou 
+seja, não existir quaisquer das causas extintivas da punibilidade); e (c) 
+VIABILIDADE (existência de fundados indícios de autoria). 3 . Esses três 
+componentes estão presentes na denúncia ofertada pelo Ministério Público, que, 
+nos termos do artigo 41 do CPP, apontou a exposição do fato criminoso, com 
+todas as suas circunstâncias, a qualificação do acusado e a classificação do crime. 
+4. Habeas corpus denegado”. (STF, 1ª Turma, HC 129.678/SP, Rel. Min. Alexandre 
+de Moraes, j. 13/06/2017, DJe 182 17/08/2017). 
+ 
+Critica-se essa interpretação, com a ressalva de que tipicidade e punibilidade pertencem ao mérito, 
+enquanto a justa causa, no artigo 395, inciso III, limita-se a questões processuais. Argumenta-se que 
+a reforma de 2008 separou tais conceitos, reservando a absolvição sumária (artigo 397, incisos III e 
+IV, do CPP) para atipicidade e extinção da punibilidade. 
+NATUREZA JURÍDICA DA JUSTA CAUSA 
+Questiona-se a natureza jurídica da justa causa. Apresentam-se duas posições doutrinárias: 
+● Primeira corrente: Considera-se a justa causa uma condição da ação, ao lado de 
+legitimidade e interesse de agir. Cita-se Afrânio Silva Jardim como defensor dessa tese. 
+ 
+● Posição dominante: Rejeita-se sua classificação como condição da ação, por não 
+corresponder aos elementos da ação (partes, pedido, causa de pedir). Enquadra-se como 
+especificidade do processo penal, sem categoria definida. Reforça-se essa interpretação 
+pela estrutura do artigo 395 do CPP, que distingue condições da ação (inciso II) da justa 
+causa (inciso III). 
+Conclui-se que, à luz da reforma de 2008, prevalece a segunda posição, destacando-se a separação 
+legislativa entre os incisos. 
+JUSTA CAUSA DUPLICADA 
+
+ 
+ 
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+Introduz-se o conceito de justa causa duplicada, cunhado por Luiz Flávio Gomes, associado ao crime 
+de lavagem de capitais (Lei nº 9.613/1998). Define-se lavagem de capitais como a ocultação ou 
+dissimulação da origem ilícita de recursos. 
+Exemplifica-se com o tráfico de drogas gerando R$ 500 mil mensais, inseridos como lucro de uma 
+academia. Exige-se, para a denúncia por lavagem, justa causa dupla: indícios suficientes da infração 
+antecedente (tráfico) e do próprio crime de lavagem. Estabelece-se essa exigência no artigo 2º, §1º, 
+da Lei nº 9.613/1998, permitindo a persecução mesmo com autor desconhecido ou punibilidade 
+extinta da infração antecedente. 
+Art. 2º (...) 
+§1º A denúncia será instruída com indícios suficientes da existência da infração 
+penal antecedente, sendo puníveis os fatos previstos nesta Lei, ainda que 
+desconhecido ou isento de pena o autor, ou extinta a punibilidade da infração 
+penal antecedente. 
+ 
+Ressalta-se a complexidade dos processos de lavagem, devido à necessidade de lastro probatório 
+para ambos os crimes. 
+CONDIÇÃO DE PROSSEGUIBILIDADE 
+Diferencia-se a condição de prosseguibilidade (ou superveniente da ação) da condição de 
+procedibilidade. Define-se: 
+● Condição de procedibilidade: Necessária para o início do processo penal. Exemplifica-se 
+com a representação no estelionato (artigo 171, §5º, do Código Penal), indispensável à 
+instauração 
+do 
+inquérito 
+em 
+ações 
+públicas 
+condicionadas 
+ou 
+privadas. 
+ 
+● Condição de prosseguibilidade: Requerida para a continuidade de um processo já em 
+andamento. Surge como exigência superveniente, sem a qual o processo não prossegue. 
+Ilustra-se com a Lei nº 9.099/1995 (Juizados Especiais Criminais): 
+● Artigo 88: Estabelece-se a representação como condição de procedibilidade para lesão leve 
+e culposa, antes de ação penal pública incondicionada, aplicável a crimes posteriores à lei. 
+ 
+
+ 
+ 
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+● Artigo 91: Impõe-se a representação como condição de prosseguibilidade para processos 
+em andamento, com intimação da vítima em 30 dias, sob pena de decadência. 
+ 
+Art. 88. Além das hipóteses do Código Penal e da legislação especial, dependerá 
+de representação a ação penal relativa aos crimes de lesões corporais leves e 
+lesões 
+culposas. 
+ 
+Art. 91. Nos casos em que esta Lei passa a exigir representação para a propositura 
+da ação penal pública, o ofendido ou seu representante legal será intimado para 
+oferecê-la 
+no 
+prazo 
+de 
+trinta 
+dias, 
+sob 
+pena 
+de 
+decadência. 
+ 
+ 
+ 
+ESTELIONATO E O PACOTE ANTICRIME 
+Analisa-se o estelionato antes e após a Lei nº 13.964/2019 (Pacote Anticrime), em vigor desde 
+23/01/2020: 
+● Antes: Ação penal pública incondicionada, com denúncia independentemente da vontade 
+da vítima. 
+● Após: Ação penal pública condicionada à representação (artigo 171, §5º, do CP), em regra. 
+Para crimes cometidos após 23/01/2020, a representação configura-se como condição de 
+procedibilidade, essencial ao inquérito e à denúncia. Questiona-se sua aplicação a processos em 
+andamento em 2020, gerando controvérsia sob o direito intertemporal: 
+1. Primeira corrente: Dispensa-se a representação para processos iniciados antes do Pacote, 
+por se tratar de ato jurídico perfeito, válido sob a lei vigente à época da denúncia. 
+ 
+2. Segunda corrente: Exige-se a representação como condição de prosseguibilidade, mesmo 
+para processos em andamento, sob o princípio da retroatividade da lei penal mais benéfica 
+(lex mitior). A ausência implica decadência e extinção da punibilidade. 
+Pacificou-se a questão pelo Plenário do STF, no julgamento do Agravo Regimental no Habeas Corpus 
+nº 208.817. Concluiu-se: 
+
+ 
+ 
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+● Retroatividade do artigo 171, §5º, do CP, como norma híbrida (penal e processual). 
+ 
+● Necessidade de intimação da vítima em 30 dias para oferecer representação, como 
+condição de prosseguibilidade. 
+ 
+● Decadência e trancamento do processo em caso de omissão, maximizando direitos 
+fundamentais. 
+Corrige-se 
+o 
+julgado, 
+que 
+menciona 
+“procedibilidade” 
+erroneamente, 
+devendo 
+ser 
+“prosseguibilidade”, conforme o contexto de prosseguimento. 
+Finaliza-se o quarto bloco, destacando-se a relevância prática da distinção entre condições de 
+procedibilidade e prosseguibilidade em provas. Anuncia-se um breve intervalo antes da 
+continuação. 
+Bloco 05  
+Retoma-se a aula de Processo Penal do G7 Jurídico, ministrada pelo professor Renato Brasileiro, no 
+quinto bloco. Inicia-se a classificação das ações penais condenatórias, tema central deste segmento, 
+após um intervalo. 
+CLASSIFICAÇÃO DAS AÇÕES PENAIS CONDENATÓRIAS 
+Classificam-se as ações penais condenatórias em dois grandes grupos: ação penal pública e ação 
+penal privada. Atribui-se, em regra, a titularidade da ação pública ao Ministério Público e da ação 
+privada ao ofendido ou seu representante legal. Ressalva-se a análise posterior de casos de sucessão 
+processual, como morte, ausência ou incapacidade. 
+Destaca-se que ambas as categorias possuem subdivisões, detalhadas a seguir. 
+AÇÃO PENAL PÚBLICA 
+Subdivide-se a ação penal pública em três espécies: 
+1. Ação penal pública incondicionada: Caracteriza-se pela irrelevância da vontade da vítima. 
+Exemplifica-se com crimes de violência doméstica, como ameaça (artigo 147 do Código 
+
+ 
+ 
+ 
+ 
+20 
+www.g7juridico.com.br 
+ 
+Penal), que, fora do contexto da Lei Maria da Penha, seria condicionada, mas, nesse âmbito, 
+é 
+incondicionada. 
+Ressalta-se 
+que 
+o 
+Ministério 
+Público 
+oferece 
+denúncia 
+independentemente da reconciliação do casal. Define-se como regra: na ausência de 
+menção legal, presume-se a natureza incondicionada. Observa-se que a espécie de ação 
+penal nem sempre consta do artigo do crime, podendo estar em disposições gerais (ex.: 
+artigo 167 para crimes de dano e artigo 182 para crimes patrimoniais, ambos do Código 
+Penal). 
+ 
+2. Ação penal pública condicionada: Depende de uma condição para a atuação do Ministério 
+Público. Divide-se em: 
+○ 
+Representação do ofendido: Exige-se para crimes como estelionato (artigo 171, 
+§5º, do CP) e ameaça (salvo em violência doméstica). 
+○ 
+Requisição do Ministro da Justiça: Requer-se em casos específicos, como crimes 
+contra a honra do Presidente da República. Especifica-se que a condição varia 
+conforme o delito. 
+ 
+3. Ação penal pública subsidiária da pública: Diferencia-se da ação penal privada subsidiária 
+da pública. Surge diante da inércia de um órgão público, conferindo legitimidade a outro 
+órgão público. Apresentam-se três hipóteses: 
+ 
+○ 
+Decreto-Lei nº 201/1967, artigo 2º, §2º: Prevê que, na inércia do Ministério Público 
+Estadual em crimes de responsabilidade de prefeitos, o Procurador-Geral da 
+República pode atuar. Questiona-se sua recepção pela Constituição Federal, por 
+violar a autonomia dos MPs estaduais e a competência da Justiça Estadual. 
+ 
+Art. 2º O processo dos crimes definidos no artigo anterior é o comum do juízo 
+singular, estabelecido pelo Código de Processo Penal, com as seguintes 
+modificações: 
+(...) § 2º Se as previdências para a abertura do inquérito policial ou instauração da 
+ação penal não forem atendidas pela autoridade policial ou pelo Ministério 
+Público estadual, poderão ser requeridas ao Procurador-Geral da República. 
+ 
+ 
+
+ 
+ 
+ 
+ 
+21 
+www.g7juridico.com.br 
+ 
+○ 
+Código Eleitoral, artigo 357, §4º: Estabelece que, na inércia do promotor eleitoral 
+(MP Estadual por delegação), o Procurador Regional designa outro promotor para 
+oferecer denúncia. Classifica-se como pública subsidiária da pública por envolver 
+substituição entre órgãos públicos. 
+Art. 357. Verificada a infração penal, o Ministério Público oferecerá a denúncia 
+dentro do prazo de 10 (dez) dias. 
+(...) 
+§ 3º Se o órgão do Ministério Público não oferecer a denúncia no prazo legal 
+representará contra êle a autoridade judiciária, sem prejuízo da apuração da 
+responsabilidade penal. 
+§ 4º Ocorrendo a hipótese prevista no parágrafo anterior o juiz solicitará ao 
+Procurador Regional a designação de outro promotor, que, no mesmo prazo, 
+oferecerá a denúncia. 
+ 
+○ 
+Incidente de Deslocamento de Competência (IDC): Previsto no artigo 109, §5º, da 
+Constituição Federal (Emenda Constitucional nº 45/2004), permite deslocar crimes 
+de grave violação aos direitos humanos da Justiça Estadual para a Federal, com 
+atuação do Ministério Público Federal, em caso de inércia do MP Estadual. 
+Considera-se o exemplo mais consistente, por previsão constitucional e validação 
+pelo STF. 
+Art. 109. Aos juízes federais compete processar e julgar: 
+(...) 
+V-A as causas relativas a direitos humanos a que se refere o § 5º deste 
+artigo;(Incluído pela Emenda Constitucional nº 45, de 2004) 
+(...) 
+§ 5º Nas hipóteses de grave violação de direitos humanos, o Procurador-Geral da 
+República, com a finalidade de assegurar o cumprimento de obrigações 
+decorrentes de tratados internacionais de direitos humanos dos quais o Brasil seja 
+parte, poderá suscitar, perante o Superior Tribunal de Justiça, em qualquer fase 
+do inquérito ou processo, incidente de deslocamento de competência para a 
+Justiça Federal. (Incluído pela Emenda Constitucional nº 45, de 2004) 
+ 
+AÇÃO PENAL PRIVADA 
+Define-se a ação penal privada como iniciada por queixa-crime, distinta da denúncia da ação pública. 
+Legitima-se, em regra, o ofendido ou seu representante legal, conforme o Código de Processo Penal. 
+Subdivide-se em três espécies: 
+
+ 
+ 
+ 
+ 
+22 
+www.g7juridico.com.br 
+ 
+1. Ação penal privada personalíssima: Restringe-se à propositura pela vítima, vedando 
+sucessão processual. Exemplifica-se com o adultério (revogado) e o crime de induzimento a 
+erro essencial ou ocultação de impedimento (artigo 236 do Código Penal). No último, exige-
+se queixa do contraente enganado, com trânsito em julgado da anulação do casamento por 
+erro ou impedimento. Conclui-se que a morte da vítima extingue a punibilidade, por 
+ausência de sucessores, como já abordado em provas orais. 
+ 
+Art. 236 - Contrair casamento, induzindo em erro essencial o outro contraente, 
+ou ocultando-lhe impedimento que não seja casamento anterior: 
+Pena - detenção, de seis meses a dois anos. 
+Parágrafo único - A ação penal depende de queixa do contraente enganado e não 
+pode ser intentada senão depois de transitar em julgado a sentença que, por 
+motivo de erro ou impedimento, anule o casamento. 
+ 
+2. Ação penal privada exclusivamente privada: Constitui a regra da ação penal privada, 
+permitindo sucessão processual. Prevê-se no artigo 31 do CPP que, em caso de morte ou 
+ausência judicialmente declarada do ofendido, o direito de oferecer queixa ou prosseguir 
+no processo transmite-se ao cônjuge, ascendente, descendente ou irmão (rol CAD). 
+Questiona-se a inclusão do companheiro, equiparável ao cônjuge pela Constituição. Rejeita-
+se tal extensão, por configurar analogia em prejuízo do acusado (in malam partem), 
+violando a legalidade, salvo alteração legislativa. 
+ 
+Art. 31.  No caso de morte do ofendido ou quando declarado ausente por decisão 
+judicial, o direito de oferecer queixa ou prosseguir na ação passará ao cônjuge, 
+ascendente, descendente ou irmão. 
+ 
+3. Ação penal privada subsidiária da pública: Surge da inércia dos órgãos persecutórios 
+(Ministério Público ou polícia) em crimes de ação penal pública. Fundamenta-se no artigo 
+29 do CPP e no sistema de freios e contrapesos da Constituição, que relativiza a titularidade 
+exclusiva do MP. Permite-se ao ofendido ingressar com queixa-crime, apesar da natureza 
+pública do delito. Adia-se sua análise detalhada para a próxima aula. 
+ 
+Art. 29.  Será admitida ação privada nos crimes de ação pública, se esta não for 
+intentada no prazo legal, cabendo ao Ministério Público aditar a queixa, repudiá-
+la e oferecer denúncia substitutiva, intervir em todos os termos do processo, 
+
+ 
+ 
+ 
+ 
+23 
+www.g7juridico.com.br 
+ 
+fornecer elementos de prova, interpor recurso e, a todo tempo, no caso de 
+negligência do querelante, retomar a ação como parte principal. 
+ 
+Conclui-se o quinto bloco com a classificação das ações penais condenatórias: pública 
+(incondicionada, condicionada e subsidiária da pública) e privada (personalíssima, exclusivamente 
+privada e subsidiária da pública). Anuncia-se a transição para o sexto bloco após breve intervalo. 
+Bloco 06 
+Inicia-se o sexto bloco da aula de Processo Penal do G7 Jurídico, ministrada pelo professor Renato 
+Brasileiro. Após um intervalo, aborda-se os princípios da ação penal, tema relevante para provas, 
+especialmente do Ministério Público. Ressalta-se a extensão da aula, com seis blocos, justificando-
+se pela necessidade de cobrir o conteúdo sem comprometer as últimas aulas do módulo. 
+PRINCÍPIOS DA AÇÃO PENAL 
+Classificam-se os princípios da ação penal em duas categorias: comuns, aplicáveis tanto à ação penal 
+pública quanto à privada, e específicos, exclusivos de cada tipo. Identificam-se os princípios comuns: 
+ 
+ 
+1. Princípio do ne procedat iudex ex officio (inércia da jurisdição). 
+ 
+2. Princípio do ne bis in idem processual. 
+
+ 
+ 
+ 
+ 
+24 
+www.g7juridico.com.br 
+ 
+ 
+3. Princípio da intranscendência. 
+Enumeram-se os princípios específicos: 
+ 
+ 
+● Ação penal pública: Obrigatoriedade, indisponibilidade e divisibilidade (posição majoritária, 
+com controvérsia minoritária). 
+ 
+● Ação penal privada: Oportunidade, disponibilidade e indivisibilidade. 
+Propõe-se analisar cada princípio, conceituando-os, indicando exceções e destacando sua aplicação 
+prática. 
+PRINCÍPIOS COMUNS 
+PRINCÍPIO DA INÉRCIA DA JURISDIÇÃO (NE PROCEDAT IUDEX EX OFFICIO) 
+Define-se o princípio da inércia da jurisdição como a vedação ao juiz de iniciar processo penal 
+condenatório de ofício. Fundamenta-se na garantia de imparcialidade, prevista no artigo 129, inciso 
+I, da Constituição Federal, que atribui a titularidade da ação penal ao Ministério Público ou ao 
+ofendido, conforme o caso. 
+
+ 
+ 
+ 
+ 
+25 
+www.g7juridico.com.br 
+ 
+Esclarece-se que o processo penal condenatório iniciado pelo juiz, denominado processo 
+judicialiforme ou ação penal de ofício, encontra exemplo no artigo 26 do Código de Processo Penal 
+(CPP), de 1942. Permite-se a instauração de ações por contravenções mediante portaria judicial ou 
+policial. Considera-se tal dispositivo não recepcionado pela Constituição, por violar a imparcialidade. 
+ 
+Art. 26.  A ação penal, nas contravenções, será iniciada com o auto de prisão em 
+flagrante ou por meio de portaria expedida pela autoridade judiciária ou policial. 
+ 
+ 
+Ressalva-se que a inércia se aplica apenas a processos condenatórios. Admite-se a atuação de ofício 
+em processos não condenatórios, como o habeas corpus. Cita-se o artigo 654, §2º, do CPP e o artigo 
+647-A, incluído pela Lei nº 14.836/2024, que autorizam juízes e tribunais a expedir habeas corpus 
+de ofício, individual ou coletivo, em caso de coação ilegal à liberdade de locomoção, desde que 
+dentro de sua competência jurisdicional. Exemplifica-se que um juiz de Sorocaba não pode concedê-
+lo durante férias em Fortaleza. 
+ 
+Art. 647-A. No âmbito de sua competência jurisdicional, qualquer autoridade 
+judicial poderá expedir de ofício ordem de habeas corpus, individual ou coletivo, 
+quando, no curso de qualquer processo judicial, verificar que, por violação ao 
+ordenamento jurídico, alguém sofre ou se acha ameaçado de sofrer violência ou 
+coação em sua liberdade de locomoção. (Incluído pela Lei n. 14.836, de 2024) 
+ 
+Parágrafo único. A ordem de habeas corpus poderá ser concedida de ofício pelo 
+juiz ou pelo tribunal em processo de competência originária ou recursal, ainda 
+que não conhecidos a ação ou o recurso em que veiculado o pedido de cessação 
+de 
+coação 
+ilegal. 
+(Incluído 
+pela 
+Lei 
+n. 
+14.836, 
+de 
+2024) 
+ 
+ 
+Art. 654.  O habeas corpus poderá ser impetrado por qualquer pessoa, em seu 
+favor 
+ou 
+de 
+outrem, 
+bem 
+como 
+pelo 
+Ministério 
+Público. 
+ 
+(...) 
+ 
+§ 2º  Os juízes e os tribunais têm competência para expedir de ofício ordem de 
+habeas corpus, quando no curso de processo verificarem que alguém sofre ou 
+está 
+na 
+iminência 
+de 
+sofrer 
+coação 
+ilegal. 
+ 
+ 
+Questiona-se a prática do STF de conceder habeas corpus per saltum em processos de primeira 
+instância, antes de sua competência recursal, destacando-se a ausência de consenso doutrinário. 
+
+ 
+ 
+ 
+ 
+26 
+www.g7juridico.com.br 
+ 
+PRINCÍPIO DO NE BIS IN IDEM PROCESSUAL 
+Caracteriza-se o ne bis in idem processual como a proibição de processar alguém duas ou mais vezes 
+pela mesma imputação. Relaciona-se à segurança jurídica, garantindo estabilidade nas relações 
+sociais. Prevê-se no artigo 8º, inciso 4, da Convenção Americana sobre Direitos Humanos (Pacto de 
+São José da Costa Rica), vedando novo processo após absolvição transitada em julgado pelos 
+mesmos fatos. 
+ 
+Artigo 8º - Garantias judiciais 
+(...) 
+4. O acusado absolvido por sentença transitada em julgado não poderá ser 
+submetido a novo processo pelos mesmos fatos. 
+ 
+Diferencia-se a imputação idêntica de fatos diversos. Permite-se novo processo por imputações 
+distintas, como autoria e participação em homicídio, conforme precedentes judiciais. Ilustra-se com 
+exemplos cinematográficos, como Risco Duplo, rejeitando-se a ideia de que absolvição errônea 
+autorize novo crime sem persecução. 
+Analisa-se a aplicação em casos de incompetência absoluta. Conclui-se que uma decisão absolutória 
+ou extintiva da punibilidade, mesmo de juízo absolutamente incompetente, transitada em julgado, 
+impede nova persecução pela mesma imputação, gerando coisa julgada material. 
+PRINCÍPIO DA INTRANSCENDÊNCIA 
+Associa-se o princípio da intranscendência ao da pessoalidade da pena (artigo 5º, inciso XLV, da 
+Constituição Federal), que limita a pena ao condenado. Aplica-se ao processo penal, restringindo a 
+denúncia ou queixa ao suposto autor do delito, excluindo terceiros não envolvidos, como familiares. 
+ 
+Art. 5º (...) 
+XLV – Nenhuma pena passará da pessoa do condenado, podendo a obrigação de 
+reparar o dano e a decretação do perdimento de bens ser, nos termos da lei, 
+estendidas aos sucessores e contra eles executadas, até o limite do valor do 
+patrimônio transferido. 
+ 
+Exemplifica-se com processos de lavagem de capitais. No caso do juiz Nicolau dos Santos Neto (TRT-
+SP), rejeita-se a denúncia contra sua esposa por mero usufruto de recursos ilícitos, sem prática de 
+
+ 
+ 
+ 
+ 
+27 
+www.g7juridico.com.br 
+ 
+conduta criminosa. Contrasta-se com Adriana Ancelmo, processada por atos próprios de ocultação, 
+como compra de joias em dinheiro, justificando sua persecução. 
+PRINCÍPIOS ESPECÍFICOS DA AÇÃO PENAL PÚBLICA 
+Introduzem-se os princípios específicos da ação penal pública: obrigatoriedade, indisponibilidade e 
+divisibilidade. Adia-se a análise detalhada da obrigatoriedade para a próxima aula, devido à sua 
+relevância, encerrando-se o sexto bloco com os princípios comuns. 
+Finaliza-se o sexto bloco com a análise dos princípios comuns da ação penal: inércia da jurisdição, 
+ne bis in idem processual e intranscendência. Recomenda-se a leitura do manual, edição 2025, do 
+título 4 (“Ação Penal e Ação Civil ex Delicto”), páginas 309 a 334 (itens 1 a 6.3), ou itens equivalentes 
+em edições anteriores. Agradece-se a colaboração da equipe e a paciência dos alunos, encerrando-
+se com votos de um próximo encontro produtivo. 
+ 
+ 

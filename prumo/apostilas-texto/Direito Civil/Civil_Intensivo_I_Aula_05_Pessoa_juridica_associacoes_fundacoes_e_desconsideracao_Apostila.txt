@@ -1,0 +1,573 @@
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+MÔNICA QUEIROZ 
+DIREITO CIVIL  
+AULA 5 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Sumário 
+● 
+Pessoas jurídicas de direito privado 
+● 
+Empreendimentos de economia solidária 
+● 
+Associações e sociedades  
+● 
+Fundações 
+● 
+Desconsideração da personalidade jurídica 
+● 
+Teoria maior e menor 
+● 
+Desconsideração inversa 
+● 
+Desconsideração POSITIVA da personalidade da pessoa jurídica 
+● 
+Domicílio da pessoa jurídica 
+ 
+Pessoa Jurídica 
+Continuando... 
+ 
+Enunciado 144, CJF: “A relação das pessoas jurídicas de direito privado constante do art. 44, incs. I a V, do Código Civil 
+não é exaustiva.” 
+
+ 
+2 
+www.g7juridico.com.br 
+ 
+ 
+Empreendimentos de economia solidária 
+Lei 15.068/2024 (Lei Paul Singer) 
+ 
+✔ A Lei 15.068/2024 é de dezembro/2024. 
+✔ Paul Singer foi um economista da USP que se dedicou ao tema. 
+ 
+O que é economia solidária? 
+Art. 2º, Lei 15.068/2024. A economia solidária compreende as atividades de organização da produção e da 
+comercialização de bens e de serviços, da distribuição, do consumo e do crédito, observados os princípios da 
+autogestão, do comércio justo e solidário, da cooperação e da solidariedade, a gestão democrática e participativa, a 
+distribuição equitativa das riquezas produzidas coletivamente, o desenvolvimento local, regional e territorial integrado 
+e sustentável, o respeito aos ecossistemas, a preservação do meio ambiente e a valorização do ser humano, do 
+trabalho e da cultura. 
+ 
+A economia solidária se pauta na autogestão (que se opõe à heterogestão). 
+✔ A heterogestão caracteriza o sistema capitalista. 
+✔ A autogestão é característica da economia solidária. 
+✔ Na heterogestão, há uma gestão e direcionamentos que vêm de fora para dentro – Trata-se de sistema 
+verticalizado de tomada de decisões. 
+✔ Na autogestão, as decisões são horizontalizadas. Os membros que trabalham tomam as decisões. 
+ 
+ 
+
+ 
+3 
+www.g7juridico.com.br 
+ 
+Como se caracteriza o empreendimento de economia solidária? 
+Art. 4º São empreendimentos de economia solidária e beneficiários da Política Nacional de Economia Solidária os que 
+apresentem as seguintes características: 
+I - sejam organizações autogestionárias cujos membros exerçam coletivamente a gestão das atividades econômicas e 
+a decisão sobre a partilha dos seus resultados, por meio da administração transparente e democrática, da soberania 
+assemblear e da singularidade de voto dos associados; (tudo é decidido por meio de assembleias, sendo que cada 
+pessoa tem direito a um voto) 
+II - tenham seus membros diretamente envolvidos na consecução de seu objetivo social; 
+III - pratiquem o comércio de bens ou prestação de serviços de forma justa e solidária; 
+IV - distribuam os resultados financeiros da atividade econômica de acordo com a deliberação de seus membros, 
+considerada a proporcionalidade das operações e atividades econômicas realizadas individual e coletivamente; 
+V - destinem o resultado operacional líquido, quando houver, à consecução de suas finalidades, bem como ao auxílio 
+a outros empreendimentos equivalentes que estejam em situação precária de constituição ou consolidação, e ao 
+desenvolvimento comunitário ou à qualificação profissional e social de seus integrantes. (uma parte dos rendimentos 
+auferidos será destinada à própria atividade; outra parte será distribuída entre os membros. Além disso, outra parte 
+se destinará a outros empreendimentos equivalentes que estejam em situação precária de constituição ou 
+consolidação). 
+ 
+Exemplo: empreendimentos de reciclagem de lixo. 
+ 
+O empreendimento de economia solidária é uma nova pessoa jurídica? 
+✔ É possível visualizar empreendimento de economia solidária em forma de cooperativa, em forma de 
+associação e até em sociedade limitada. 
+✔ A professora destaca que dizer que se trata de nova pessoa jurídica, em verdade, é uma atecnia do legislador. 
+Trata-se, na verdade, deum novo enquadramento da PJ. 
+ 
+§ 1º O enquadramento do empreendimento como beneficiário da Política Nacional de Economia Solidária independe 
+de sua forma societária. 
+§ 2º Os empreendimentos econômicos solidários formalizados juridicamente serão classificados como pessoas 
+jurídicas de fins econômicos sem finalidade lucrativa. 
+ 
+O que significa pessoas jurídicas de fins econômicos sem finalidade lucrativa? 
+A professora destaca que dizer que os empreendimentos econômicos solidários são pessoas jurídicas de fins 
+econômicos sem finalidade lucrativa significa que eles não têm finalidade lucrativa própria do sistema capitalista. 
+Como visto, uma parte dos rendimentos auferidos será destinada à própria atividade; outra parte será distribuída 
+
+ 
+4 
+www.g7juridico.com.br 
+entre os membros. Além disso, outra parte se destinará a outros empreendimentos equivalentes que estejam em 
+situação precária de constituição ou consolidação. 
+ 
+Os lucros obtidos serão distribuídos entre os seus membros, serão destinados a custear a estrutura e até mesmo 
+servirão de auxílio a outro EES. 
+ 
+Art. 44, § 2º, CC. As disposições concernentes às associações aplicam-se subsidiariamente aos empreendimentos de 
+economia solidária e às sociedades que são objeto do Livro II da Parte Especial deste Código.  
+ 
+Se a Lei 15.068/2024 for omissa em algum ponto, aplicar-se-á a regra das associações. 
+ 
+ 
+Bloco 2 
+ 
+Inicialmente, a professora destaca que a atecnia feita pelo legislador no inciso VII do art. 44 já havia ocorrido quando 
+ele inseriu as organizações religiosas e os partidos políticos. Isso porque estes apresentam natureza associativa. 
+ 
+ 
+ 
+● As sociedades e associações nascem do mesmo modo, ou seja, elas nascem do agrupamento de pessoas. Já 
+as Fundações são uma personificação de um patrimônio. 
+● As Associações e Sociedades podem ter ou não finalidade econômica; ao passo que as Fundações não possuem 
+finalidade econômica. 
+● As Associações e Sociedades têm seu ato constitutivo realizado por instrumento público/escritura pública (em 
+cartório) ou particular. O ato constitutivo da Fundação é realizado por instrumento público/escritura pública 
+ou por testamento, conforme o art. 62 do CC.  
+ 
+Atenção: A fundação pode ser constituída por ato inter vivos e causa mortis. 
+ 
+
+ 
+5 
+www.g7juridico.com.br 
+Atenção: Apesar de reunir Associações e Sociedades no quadro comparativo, ambas apresentam diferenciações entre 
+si, vejamos: 
+ 
+- A sociedade surge de um agrupamento de pessoas com finalidade econômica (significa possibilidade de partilhar 
+lucros). Ao passo que as associações são um agrupamento de pessoas sem finalidade econômica; assim, não há, 
+partilha de lucros.  
+ 
+- O ato constitutivo de ambas pode ser realizado por escritura pública ou por instrumento particular; todavia, o ato 
+constitutivo da sociedade é o contrato social, ao passo que o ato constitutivo da associação é o estatuto.  
+ 
+- Após a confecção do contrato social, há entre os sócios direitos e obrigações recíprocos.  
+ Na associação, não há direitos e obrigações recíprocos - conforme o art. 53, parágrafo único do CC.  
+ 
+ASSOCIAÇÕES: (arts. 53 a 61) 
+ 
+Algumas informações importantes: 
+• Os associados devem ter iguais direitos, mas o estatuto poderá instituir categorias com vantagens especiais. 
+• A qualidade de associado é intransmissível, se o estatuto não dispuser o contrário. 
+• A exclusão do associado só é admissível havendo justa causa, assim reconhecida em procedimento que assegure 
+direito de defesa e de recurso, nos termos previstos no estatuto.  
+ 
+✔ Para a exclusão do associado, é necessário haver justa causa e é necessário que seja assegurado um 
+procedimento que dê direito de defesa/recurso do associado (horizontalização dos direitos fundamentais – 
+eficácia horizontal dos direitos fundamentais). 
+ 
+
+ 
+6 
+www.g7juridico.com.br 
+FUNDAÇÕES (art. 62 a 69) – Fases de formação: 
+  
+1ª) Dotação de bens livres 
+A Fundação se inicia com a separação dos bens pelo instituidor, por meio de uma escritura pública ou testamento (ato 
+constitutivo). 
+ 
+✔ A fundação pode ser constituída por ato inter vivos e causa mortis. 
+✔ O ato constitutivo da fundação é a própria escritura pública ou o próprio testamento. 
+ 
+ A fundação possui sua finalidade prevista no parágrafo único do art. 62 do CC, como: educação, saúde etc.  
+ 
+CC, art. 62: “Para criar uma fundação, o seu instituidor fará, por escritura pública ou testamento, dotação especial de 
+bens livres, especificando o fim a que se destina, e declarando, se quiser, a maneira de administrá-la. 
+Parágrafo único. A fundação somente poderá constituir-se para fins de: (Redação dada pela Lei nº 13.151, de 2015) 
+I – assistência social; (Incluído pela Lei nº 13.151, de 2015) 
+II – cultura, defesa e conservação do patrimônio histórico e artístico; (Incluído pela Lei nº 13.151, de 2015) 
+III – educação; (Incluído pela Lei nº 13.151, de 2015) 
+IV – saúde; (Incluído pela Lei nº 13.151, de 2015) 
+V – segurança alimentar e nutricional; (Incluído pela Lei nº 13.151, de 2015) 
+VI – defesa, preservação e conservação do meio ambiente e promoção do desenvolvimento sustentável; (Incluído pela 
+Lei nº 13.151, de 2015) 
+VII – pesquisa científica, desenvolvimento de tecnologias alternativas, modernização de sistemas de gestão, produção 
+e divulgação de informações e conhecimentos técnicos e científicos; (Incluído pela Lei nº 13.151, de 2015) 
+VIII – promoção da ética, da cidadania, da democracia e dos direitos humanos; (Incluído pela Lei nº 13.151, de 2015) 
+IX – atividades religiosas; e (Incluído pela Lei nº 13.151, de 2015) 
+X – (VETADO). (Incluído pela Lei nº 13.151, de 2015)” 
+ 
+
+ 
+7 
+www.g7juridico.com.br 
+- Em caso de insuficiência de bens, aplica-se o art. 63 do CC, sendo os bens destinados a outra Fundação preexistente 
+com finalidade igual ou semelhante àquela que se pretendia criar.  
+ 
+CC, art. 63: “Quando insuficientes para constituir a fundação, os bens a ela destinados serão, se de outro modo não 
+dispuser o instituidor, incorporados em outra fundação que se proponha a fim igual ou semelhante.” 
+ 
+Bloco 3 
+ 
+2ª) Elaboração do(s) estatuto(s) 
+ 
+ 
+Obs.: é possível que uma fundação possua um ou mais estatutos (contudo, este não se confunde com ato constitutivo), 
+contendo nestes as regras gerais de organização e de funcionamento da fundação. 
+ 
+- Elaboração Direta: Ocorre quando o próprio instituidor se reserva a tarefa de elaborar o estatuto. 
+ 
+- Elaboração Indireta (fiduciária): Ocorre quando cabe a um terceiro a elaboração do estatuto. 
+ 
+3ª Aprovação do estatuto pela autoridade competente - MP 
+Os estatutos elaborados devem ser aprovados pelo Ministério Público Estadual, nos termos do art. 66 do CC, uma vez 
+que cabe ao MP a veladura das fundações. 
+ 
+CC, art. 66. Velará pelas fundações o Ministério Público do Estado onde situadas. 
+§ 1 º Se funcionarem no Distrito Federal ou em Território, caberá o encargo ao Ministério Público do Distrito Federal 
+e Territórios. (Redação dada pela Lei nº 13.151, de 2015) 
+§ 2º Se estenderem a atividade por mais de um Estado, caberá o encargo, em cada um deles, ao respectivo Ministério 
+Público. 
+ 
+A professora ressalta que a antiga redação do parágrafo 1º do art. 66 do CC estabelecia que, se a fundação funcionasse 
+no DF ou em Território, seria velada pelo Ministério Público Federal. Todavia, o STF declarou o dispositivo 
+
+ 
+8 
+www.g7juridico.com.br 
+inconstitucional, alegando, para tanto, usurpação de competência, e atribuiu a sua veladura ao Ministério Público do 
+DF e Territórios, sendo este artigo corrigido pela Lei nº 13.151/15. 
+ 
+- Se a fundação exercer atividade em mais de um estado, caberá o encargo de cada um deles ao respectivo MP. 
+ 
+4ª) Registro do ato constitutivo 
+Nessa fase, deve-se efetuar o registro da escritura pública ou testamento perante a autoridade competente. 
+ 
+Alteração do estatuto da fundação: 
+O estatuto pode ser alterado seguindo as orientações do art. 67 do CC, vejamos: 
+ 
+CC, art. 67: “ Para que se possa alterar o estatuto da fundação é mister que a reforma: 
+I - seja deliberada por dois terços dos competentes (2/3) para gerir e representar a fundação; 
+II - não contrarie ou desvirtue o fim desta*; (*pode ser alterado o estatuto, contudo não poderá ser alterada a sua 
+finalidade.) 
+III – seja aprovada pelo órgão do Ministério Público no prazo máximo de 45 (quarenta e cinco) dias, findo o qual ou 
+no caso de o Ministério Público a denegar, poderá o juiz supri-la, a requerimento do interessado. (Lei 13.151/15).” 
+ 
+Extinção da fundação: 
+ 
+CC, art. 69: “Tornando-se ilícita, impossível ou inútil a finalidade a que visa a fundação, ou vencido o prazo de sua 
+existência, o órgão do Ministério Público, ou qualquer interessado, lhe promoverá a extinção, incorporando-se o seu 
+patrimônio, salvo disposição em contrário no ato constitutivo, ou no estatuto, em outra fundação, designada pelo juiz, 
+que se proponha a fim igual ou semelhante.” 
+ 
+Com a extinção da fundação, os bens serão incorporados à outra fundação igual ou com finalidade semelhante. 
+Todavia, se houver disposição em contrário no ato constitutivo ou em seu estatuto, o juiz a atenderá. 
+ 
+INÍCIO DA PERSONALIDADE DA PESSOA JURÍDICA: 
+ 
+ 
+
+ 
+9 
+www.g7juridico.com.br 
+ 
+- Sendo Pessoa Jurídica de Direito Público, seu início se dará com a lei que a criou. 
+ 
+- Sendo Pessoa Jurídica de Direito Privado, seu início se dará com o registro de seu ato constitutivo no repartição 
+competente, nos termos do art. 45 do CC.  
+ 
+CC, art. 45. Começa a existência legal das pessoas jurídicas de direito privado com a inscrição do ato constitutivo no 
+respectivo registro, precedida, quando necessário, de autorização ou aprovação do Poder Executivo, averbando-se no 
+registro todas as alterações por que passar o ato constitutivo. 
+ 
+Obs.: Enquanto o registro da pessoa natural é meramente declaratório, o registro da pessoa jurídica é constitutivo. 
+ 
+Prazo para anular a constituição das pessoas jurídicas de direito privado 
+Art. 45, p.ú., CC: “Decai em três anos o direito de anular a constituição das pessoas jurídicas de direito privado, por 
+defeito do ato respectivo, contado o prazo da publicação de sua inscrição no registro.” 
+ 
+Observações: 
+ 
+1) Entes despersonalizados: são aqueles que não apresentam personalidade jurídica.  
+Exemplos: herança jacente, sociedade de fato, sociedade irregular, espólio, massa falida. 
+ 
+Bloco 4 
+✔ Sociedade de fato é aquela em que há reunião de pessoas, que estão trabalhando, mas não fizeram um ato 
+constitutivo. 
+✔ Sociedade irregular é aquela em que há reunião de pessoas, que estão trabalhando, fizeram um ato 
+constitutivo, mas não o levaram a registro. 
+ 
+2) Condomínio:  
+- A doutrina clássica menciona o condomínio como ente despersonalizado.  
+- Contudo, há uma parcela da doutrina que atribui a ele personalidade jurídica, sendo, portanto, pessoa jurídica de 
+direito privado, conforme os Enunciados abaixo: 
+ 
+Enunciado 90, CJF: "Deve ser reconhecida personalidade jurídica ao condomínio edilício nas relações jurídicas 
+inerentes às atividades de seu peculiar interesse". 
+ 
+
+ 
+10 
+www.g7juridico.com.br 
+Enunciado 246, CJF: " Fica alterado o Enunciado n. 90, com supressão da parte final: "nas relações jurídicas inerentes 
+às atividades de seu peculiar interesse". Prevalece o texto: "Deve ser reconhecida personalidade jurídica ao 
+condomínio edilício".  
+ 
+✔ Em um condomínio edilício, há partes exclusivas do condômino e há partes em comum. 
+✔ A professora ressalta que o argumento dos doutrinadores que defendem a posição acima tem base na 
+consideração de ser o art. 44 do CC meramente exemplificativo, ocasião que permite ser o condomínio 
+considerado pessoa jurídica, inclusive com inscrição no CNPJ (Cadastro Nacional de Pessoas Jurídicas). 
+ 
+Acerca da natureza jurídica do condomínio, aduz o STJ: 
+ 
+“Os condomínios são entes despersonalizados, pois não são titulares das unidades autônomas, tampouco das partes 
+comuns, além de não haver, entre os condôminos, a affectio societatis, tendo em vista a ausência de intenção dos 
+condôminos de estabelecerem, entre si, uma relação jurídica, sendo o vínculo entre eles decorrente do direito 
+exercido sobre a coisa e que é necessário à administração da propriedade comum. Com efeito, caracterizado o 
+condomínio como uma massa patrimonial, não há como reconhecer que seja ele próprio dotado de honra objetiva, 
+senão admitir que qualquer ofensa ao conceito que possui perante a comunidade representa, em verdade, uma ofensa 
+individualmente dirigida a cada um dos condôminos, pois quem goza de reputação são os condôminos e não o 
+condomínio, ainda que o ato lesivo seja a este endereçado.” (AgInt no RECURSO ESPECIAL Nº 1837212 - RJ Inf. 665, 
+STJ).  
+ 
+DESCONSIDERAÇÃO DA PERSONALIDADE DA PESSOA JURÍDICA 
+• Lei nº 9.605/98 (art. 4º)  
+• Lei nº 8.078/90 (art. 28) 
+• Lei nº 12.529/11 (art. 34) 
+• Lei nº 12.846/13 (art. 14)  
+• Código Civil (art. 50) 
+ 
+- A modificação trazida pelo art. 50 do CC não revoga as leis que versam sobre o tema, ou seja, elas coexistem, 
+conforme o enunciado abaixo: 
+ 
+Enunciado 51, CJF: “A teoria da desconsideração da personalidade jurídica - disregard doctrine - fica positivada no 
+novo Código Civil, mantidos os parâmetros existentes nos microssistemas legais e na construção jurídica sobre o 
+tema.”  
+ 
+Atenção: 
+
+ 
+11 
+www.g7juridico.com.br 
+A Lei nº 13.874, de 2019 inseriu o art. 49-A no CC.  
+✔ O patrimônio do sócio (pessoa natural) não se confunde com o patrimônio da pessoa jurídica e suas 
+personalidades são distintas - ideia corroborada pela lei de liberdade econômica (Lei nº 13.874, de 2019). 
+ 
+CC, art. 49-A: “A pessoa jurídica não se confunde com os seus sócios, associados, instituidores ou 
+administradores. (Incluído pela Lei nº 13.874, de 2019)  
+Parágrafo único. A autonomia patrimonial das pessoas jurídicas é um instrumento lícito de alocação e segregação de 
+riscos, estabelecido pela lei com a finalidade de estimular empreendimentos, para a geração de empregos, tributo, 
+renda e inovação em benefício de todos. (Incluído pela Lei nº 13.874, de 2019)” 
+ 
+✔ O dispositivo ressalta que o patrimônio da pessoa natural não se confunde com o patrimônio da pessoa jurídica 
+e reafirma a distinção de suas personalidades, além de demonstrar a importância da pessoa jurídica para a 
+sociedade.  
+✔ A regra é que o patrimônio da pessoa jurídica e seu patrimônio não se confundem com a personalidade e o 
+patrimônio das pessoas naturais que a compõem (art. 49, CC). Porém, excepcionalmente, será possível ocorrer 
+a desconsideração/desprezo temporário da personalidade da pessoa jurídica, de forma que seja 
+responsabilizado o membro que abusou da personalidade jurídica. 
+ 
+ Abuso da Personalidade 
+De acordo com o Código Civil, para que ocorra a desconsideração da pessoa jurídica, há necessidade de cometimento 
+de abuso de personalidade. Haverá abuso diante do desvio de finalidade ou confusão patrimonial. 
+ 
+ 
+ 
+Enunciado nº 7, CJF: “Só se aplica a desconsideração da personalidade jurídica quando houver a prática de ato irregular 
+e, limitadamente, aos administradores ou sócios que nela hajam incorrido.” 
+ 
+Além disso, consta da redação atual do art. 50 do CC: 
+ 
+
+ 
+12 
+www.g7juridico.com.br 
+CC, art. 50: “Em caso de abuso da personalidade jurídica, caracterizado pelo desvio de finalidade ou pela confusão 
+patrimonial, pode o juiz, a requerimento da parte, ou do Ministério Público quando lhe couber intervir no processo, 
+desconsiderá-la para que os efeitos de certas e determinadas relações de obrigações sejam estendidos aos bens 
+particulares de administradores ou de sócios da pessoa jurídica beneficiados direta ou indiretamente pelo 
+abuso. (Redação alterada pela Lei nº 13.874, de 2019)  
+ 
+Comprovado o desvio de finalidade ou a confusão patrimonial, o juiz irá afastar temporariamente a personalidade 
+jurídica para responsabilizar o sócio que atuou direta ou indiretamente no abuso de personalidade. Assim sendo, a 
+desconsideração da personalidade jurídica não implica a extinção da pessoa jurídica. 
+ 
+- O que é desvio de finalidade? 
+CC, art. 50 § 1º: “Para os fins do disposto neste artigo, desvio de finalidade é a utilização da pessoa jurídica com o 
+propósito de lesar credores e para a prática de atos ilícitos de qualquer natureza.” 
+ 
+O parágrafo 5º complementa o parágrafo 1º: 
+CC, art. 50 § 5º: “Não constitui desvio de finalidade a mera expansão ou a alteração da finalidade original da atividade 
+econômica específica da pessoa jurídica.” 
+ 
+O que é confusão patrimonial? 
+CC, art. 50 § 2º: “Entende-se por confusão patrimonial a ausência de separação de fato entre os patrimônios, 
+caracterizada por:  
+I - cumprimento repetitivo pela sociedade de obrigações do sócio ou do administrador ou vice-versa; (exemplo: a 
+sociedade, reiteradamente, paga conta pessoal do sócio). 
+II - transferência de ativos ou de passivos sem efetivas contraprestações, exceto os de valor proporcionalmente 
+insignificante; e  (exemplo: transferências de dinheiro entre sócios e sociedade) 
+III - outros atos de descumprimento da autonomia patrimonial.” 
+ 
+Quando se fala em desconsideração da personalidade jurídica, há o desprezo temporário da personalidade da pessoa 
+jurídica para que a pessoa natural responda pelas obrigações contraídas. 
+Detalhes importantes: 
+• 
+Não extingue a personalidade da pessoa jurídica; 
+• 
+Não pode ser decretada de ofício (CC). 
+ 
+Bloco 5 
+ 
+Manifestações da desconsideração da personalidade da pessoa jurídica: 
+
+ 
+13 
+www.g7juridico.com.br 
+ 
+1) Teoria Maior: abuso da personalidade. 
+Por essa teoria, para que ocorra a desconsideração da  personalidade da pessoa jurídica, é necessário que haja um 
+abuso da personalidade da pessoa jurídica. 
+✔ O abuso da personalidade da pessoa jurídica ocorre quando há um desvio de finalidade ou a confusão 
+patrimonial. 
+ 
+É a teoria adotada pelo Código Civil no art. 50.  
+ 
+CC, art. 50: “Em caso de abuso da personalidade jurídica, caracterizado pelo desvio de finalidade ou pela confusão 
+patrimonial, pode o juiz, a requerimento da parte, ou do Ministério Público quando lhe couber intervir no processo, 
+desconsiderá-la para que os efeitos de certas e determinadas relações de obrigações sejam estendidos aos bens 
+particulares de administradores ou de sócios da pessoa jurídica beneficiados direta ou indiretamente pelo 
+abuso. (Redação dada pela Lei nº 13.874, de 2019) 
+§ 1º  Para os fins do disposto neste artigo, desvio de finalidade é a utilização da pessoa jurídica com o propósito de 
+lesar credores e para a prática de atos ilícitos de qualquer natureza. (Incluído pela Lei nº 13.874, de 2019) 
+§ 2º Entende-se por confusão patrimonial a ausência de separação de fato entre os patrimônios, caracterizada 
+por: (Incluído pela Lei nº 13.874, de 2019) 
+I - cumprimento repetitivo pela sociedade de obrigações do sócio ou do administrador ou vice-versa; (Incluído pela Lei 
+nº 13.874, de 2019) 
+II - transferência de ativos ou de passivos sem efetivas contraprestações, exceto os de valor proporcionalmente 
+insignificante; e (Incluído pela Lei nº 13.874, de 2019) 
+III - outros atos de descumprimento da autonomia patrimonial. (Incluído pela Lei nº 13.874, de 2019) 
+§ 3º  O disposto no caput e nos §§ 1º e 2º deste artigo também se aplica à extensão das obrigações de sócios ou de 
+administradores à pessoa jurídica. (Incluído pela Lei nº 13.874, de 2019) 
+§ 4º  A mera existência de grupo econômico sem a presença dos requisitos de que trata o caput deste artigo não 
+autoriza a desconsideração da personalidade da pessoa jurídica. (Incluído pela Lei nº 13.874, de 2019) 
+§ 5º  Não constitui desvio de finalidade a mera expansão ou a alteração da finalidade original da atividade econômica 
+específica da pessoa jurídica. (Incluído pela Lei nº 13.874, de 2019)” 
+ 
+2) Teoria Menor: insolvência. 
+Para essa teoria, para que ocorra a desconsideração da  personalidade da pessoa jurídica, basta a insolvência da pessoa 
+jurídica, isto é, basta constatar que a pessoa jurídica não terá condições de arcar com as suas obrigações.  
+ 
+É teoria adotada pelo Código de Defesa do Consumidor (art. 28, §5º). 
+ 
+
+ 
+14 
+www.g7juridico.com.br 
+CDC, art. 28, §5º: “Também poderá ser desconsiderada a pessoa jurídica sempre que sua personalidade for, de alguma 
+forma, obstáculo ao ressarcimento de prejuízos causados aos consumidores.” 
+ 
+STJ: fixou o entendimento de que a aplicação da teoria menor prevista no CDC não atinge o administrador não sócio 
+da empresa. 
+ 
+RECURSO ESPECIAL. PROCESSUAL CIVIL. PERSONALIDADE JURÍDICA. DESCONSIDERAÇÃO. INCIDENTE. RELAÇÃO DE 
+CONSUMO. ART. 28, § 5º, DO CDC. TEORIA MENOR. ADMINISTRADOR NÃO SÓCIO. INAPLICABILIDADE. CUMPRIMENTO 
+DE SENTENÇA. POLO PASSIVO. EXCLUSÃO. 1. Recurso especial interposto contra acórdão publicado na vigência do 
+Código de Processo Civil de 2015 (Enunciados Administrativos nºs 2 e 3/STJ). 2. Para fins de aplicação da Teoria Menor 
+da desconsideração da personalidade jurídica (art. 28, § 5º, do CDC), basta que o consumidor demonstre o estado de 
+insolvência do fornecedor ou o fato de a personalidade jurídica representar um obstáculo ao ressarcimento dos 
+prejuízos causados. 3. A despeito de não exigir prova de abuso ou fraude para fins de aplicação da Teoria Menor da 
+desconsideração da personalidade jurídica, tampouco de confusão patrimonial, o § 5º do art. 28 do CDC não dá 
+margem para admitir a responsabilização pessoal de quem não integra o quadro societário da empresa, ainda que 
+nela atue como gestor. Precedente. 4. Recurso especial provido. (STJ. REsp 1.862.557. Rel. Min. Ricardo Villas Bôas 
+Cueva. 3ª Turma. j. 15.06.2021. DJe. 21.06.2021) 
+ 
+DESCONSIDERAÇÃO INVERSA 
+ 
+Exemplo: O marido, sócio de uma PJ, decide se divorciar de sua esposa e, antes do divórcio, começa a transferir a 
+titularidade dos bens à pessoa jurídica, visando isentar-se da partilha dos bens. Neste caso, haverá desconsideração 
+inversa da pessoa jurídica, uma vez que os bens estão ocultados nela.  
+ 
+✔ A desconsideração inversa terá cabimento quando a pessoa natural se valer da pessoa jurídica para 
+ocultar/desviar bens, prejudicando terceiros. 
+✔ Trata-se de desconsideração inversa porque se desconsidera a pessoa natural para “atacar” o patrimônio da 
+pessoa jurídica (esse procedimento é o oposto à desconsideração da personalidade jurídica convencional). 
+ 
+Enunciado nº 283, CJF: “É cabível a desconsideração da personalidade jurídica denominada ‘inversa’ para alcançar 
+bens de sócio que se valeu da pessoa jurídica para ocultar ou desviar bens pessoais, com prejuízo a terceiros.” 
+ 
+O Código Civil de 2002, em sua redação original, não fez menção à desconsideração inversa. Entretanto, a doutrina já 
+reconhecia tal instituto (Enunciado 283 do CJF). 
+ 
+
+ 
+15 
+www.g7juridico.com.br 
+Enunciado nº 283, CJF: “É cabível a desconsideração da personalidade jurídica denominada ‘inversa’ para alcançar 
+bens de sócio que se valeu da pessoa jurídica para ocultar ou desviar bens pessoais, com prejuízo a terceiros.” 
+ 
+✔ Anteriormente a este enunciado, o STJ já reconhecia a aplicação da desconsideração inversa: STJ: REsp 
+948.117-MS, decisão de 2010.  
+✔ O CPC/2015 reconheceu a existência da desconsideração inversa. 
+ 
+CPC, art. 133, § 2º: “Aplica-se o disposto neste Capítulo à hipótese de desconsideração inversa da personalidade 
+jurídica.” 
+ 
+✔ Posteriormente, o parágrafo 3º do art. 50 do CC, inserido em 2019 (Lei da Liberdade Econômica), apontou 
+também a desconsideração inversa: 
+ 
+CC, art. 50, § 3º: “O disposto no caput e nos §§ 1º e 2º deste artigo também se aplica à extensão das obrigações de 
+sócios ou de administradores à pessoa jurídica.”  
+ 
+Desconsideração POSITIVA 
+da personalidade da pessoa jurídica 
+ 
+Não se trata de algo positivado em lei, mas apenas trabalhado na doutrina. 
+ 
+Exemplo: imagine que a pessoa jurídica é proprietária de um imóvel, o qual é destinado à moradia dos sócios. Essa 
+pessoa jurídica é devedora e possui credores, sendo que estes querem a penhora do bem imóvel. Isso seria possível? 
+De acordo com o STJ, aplica-se a desconsideração positiva, ou seja, há a proteção conferida pela Lei 8.009/90 à imóvel 
+pertencente à pessoa jurídica no qual residam os sócios. 
+ 
+✔ Expressão cunhada pela doutrina; 
+✔ Justifica a proteção conferida pela Lei 8.009/90 à imóvel pertencente à pessoa jurídica no qual residam os 
+sócios. 
+✔ Desconsidera-se para a proteção do bem de família. 
+ 
+CIVIL. PENHORA DAS QUOTAS DE SOCIEDADE LIMITADA. EMPRESA FAMILIAR. IMÓVEL PERTENCENTE À PESSOA 
+JURÍDICA ONDE SE ALEGA RESIDIREM OS ÚNICOS SÓCIOS. PRINCÍPIOS DA AUTONOMIA PATRIMONIAL E DA 
+INTEGRIDADE DO CAPITAL SOCIAL. ART. 789 DO CPC. ARTS. 49-A, 1.024, 1055 E 1059 DO CÓDIGO CIVIL. CONFUSÃO 
+PATRIMONIAL. DESCONSIDERAÇÃO POSITIVA DA PERSONALIDADE JURÍDICA PARA PROTEÇÃO DE BEM DE FAMÍLIA. LEI 
+N. 8.009/90. (REsp 1.514.567 – SP, Quarta Turma, Rel. Min. Isabel Gallotti, J. 14/03/2023) 
+
+ 
+16 
+www.g7juridico.com.br 
+ 
+CC, art. 50, §4º: “A mera existência de grupo econômico sem a presença dos requisitos de que trata o caput deste 
+artigo não autoriza a desconsideração da personalidade da pessoa jurídica. (Incluído pela Lei nº 13.874, de 2019)” 
+ 
+Domicílio da pessoa jurídica: 
+ 
+Ao estudar a pessoa natural, a professora ensinou que o seu domicílio é caracterizado pelo local onde ela reside com 
+ânimo de permanecer. No caso de domicílio da pessoa jurídica, há previsão legal específica.  
+ 
+✔ Obs.: O art. 75 do CC deve ser memorizado.  
+ 
+CC, art. 75: “Quanto às pessoas jurídicas, o domicílio é: 
+I - da União, o Distrito Federal; 
+II - dos Estados e Territórios, as respectivas capitais; 
+III - do Município, o lugar onde funcione a administração municipal; 
+IV - das demais pessoas jurídicas, o lugar onde funcionarem as respectivas diretorias e administrações, ou onde 
+elegerem domicílio especial no seu estatuto ou atos constitutivos. 
+§ 1 o Tendo a pessoa jurídica diversos estabelecimentos em lugares diferentes, cada um deles será considerado 
+domicílio para os atos nele praticados. 
+§ 2 o Se a administração, ou diretoria, tiver a sede no estrangeiro, haver-se-á por domicílio da pessoa jurídica, no 
+tocante às obrigações contraídas por cada uma das suas agências, o lugar do estabelecimento, sito no Brasil, a que ela 
+corresponder.” 
+ 
+ 
+ 

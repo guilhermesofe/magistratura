@@ -1,0 +1,1317 @@
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+DIREITO TRIBUTÁRIO 
+RENATO DE PRETTO 
+AULA 7 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+ 
+ 
+Tema: IMUNIDADES TRIBUTÁRIAS 
+ 
+ 
+ 
+Sumário 
+IMUNIDADES TRIBUTÁRIAS 
+IMUNIDADE TRIBUTÁRIA RECÍPROCA 
+IMUNIDADE DOS TEMPLOS DE QUALQUER CULTO 
+IMUNIDADE TRIBUTÁRIA SUBJETIVA 
+IMUNIDADE DOS PARTIDOS POLÍTICOS, SINDICATOS DE TRABALHADORES E INSTITUIÇÕES DE EDUCAÇÃO E ASSISTÊNCIA SOCIAL 
+IMUNIDADE CULTURAL 
+ 
+Bloco 1 
+ 
+IMUNIDADES TRIBUTÁRIAS 
+ 
+As principais imunidades constantes no texto da Constituição de 1988 aparecem no art. 150, inciso VI. Veremos suas 
+cinco alíneas. 
+ 
+(...) Considerações Gerais: 
+ 
+(iii) no art. 150, VI, da CF - imunidade só para impostos. Mas com a EC 132/23, também foram estendidas tais 
+imunidades para a CBS – norma primordial de imunidade tributária. As imunidades do art. 150, VI, da CF, só 
+compreendem os impostos e a contribuição sobre bens e serviços; 
+
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+ 
+- entretanto, ao longo da CF, a imunidade poderá abranger outros tributos - exemplos - arts. 5º, XXXIV (taxa), 149, § 
+2º, I (contribuições sociais e de intervenção no domínio econômico) e 195, § 7º, CF (contribuição de seguridade social). 
+ 
+Art. 5º, XXXIV - são a todos assegurados, independentemente do pagamento de taxas: 
+a) o direito de petição aos Poderes Públicos em defesa de direitos ou contra ilegalidade ou abuso de poder; 
+b) a obtenção de certidões em repartições públicas, para defesa de direitos e esclarecimento de situações de interesse 
+pessoal; 
+ 
+Art. 149, § 2º, inciso I -  As contribuições sociais e de intervenção no domínio econômico de que trata o caput deste 
+artigo:         (Incluído pela Emenda Constitucional nº 33, de 2001) 
+I - não incidirão sobre as receitas decorrentes de exportação;         (Incluído pela Emenda Constitucional nº 33, de 2001) 
+ 
+Art. 195, §7º - § 7º São isentas de contribuição para a seguridade social as entidades beneficentes de assistência social 
+que atendam às exigências estabelecidas em lei. 
+ 
+A Constituição não foi técnica quanto às imunidades tributárias. Ela não tem nenhum dispositivo pertinente à 
+imunidade tributária declarando que “são imunes”, ou “há imunidades”. Muitas vezes a Constituição diz que “não 
+haverá pagamento”, “não haverá incidência!, são “isentas”. Por isso, tome cuidado. Quando ele diz que “são isentas”, 
+se essa não incidência está catalogada dentro da CF, isso tecnicamente equivale a uma imunidade, não a uma isenção. 
+Dessa maneira, temos que tomar cautela quanto a falsas isenções que compreendem imunidades tributárias no texto 
+constitucional. 
+ 
+- “Falsas” isenções: 
+ 
+Art. 184, § 5º, CF. São isentas de impostos federais, estaduais e municipais as operações de transferência de imóveis 
+desapropriados para fins de reforma agrária.  
+ 
+Tecnicamente estamos diante de uma imunidade.  
+ 
+Art. 195, § 7º, CF. São isentas de contribuição para a seguridade social as entidades beneficentes de assistência social 
+que atendam às exigências estabelecidas em lei. 
+ 
+Da mesma maneira, são imunidades.  
+ 
+
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+IMUNIDADE TRIBUTÁRIA RECÍPROCA 
+ 
+IMUNIDADE RECÍPROCA – art. 150, VI, a, CF 
+ 
+- “imunidade intergovernamental” - a imunidade tributária recíproca também é denominada na doutrina de imunidade 
+intergovernamental. Significa que um ente federado não pode exigir do outro imposto e, por força da reforma 
+tributária, também não pode exigir do outro CBS (contribuição de bens e serviços).  
+ 
+- abrange, como regra, impostos; 
+ 
+- ampliação das imunidades do art. 150, VI, CF também para a CBS 
+ 
+(i) previsão: 
+ 
+Art. 150, CF. Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao Distrito 
+Federal e aos Municípios: 
+(...) VI - instituir impostos (+ CBS) sobre: 
+(...) a) patrimônio, renda ou serviços, uns dos outros; 
+ 
+Se na prova o examinador colocar a expressão tributos no lugar de impostos, a alternativa estará errada. Isso porque 
+o tributo é gênero com cinco espécies. E o art. 150, inciso VI, somente prevê impostos, acrescido agora da CBS.  
+ 
+Porque a CBS foi inserida? 
+ 
+- Art. 149-B, CF. Os tributos previstos nos arts. 156-A e 195, V, observarão as mesmas regras em relação a: 
+(...) Parágrafo único. Os tributos de que trata o caput observarão as imunidades previstas no art. 150, VI, não se 
+aplicando a ambos os tributos o disposto no art. 195, § 7º. 
+ 
+As imunidades do art. 150, inciso VI, abrange os dois tributos do caput: IBS e a CBS (Não é imposto, sendo contribuição 
+da seguridade social. E ela está abrangida pelas imunidades do art. 150, inciso VI.). Não se aplica a ambos os tributos 
+a imunidade do art. 195, §7º.  
+ 
+A lei complementar 214/2025, que instituiu o IBS e a CBS, já modificou o CTN. Vejamos: 
+ 
+
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+Lei Complementar nº 214/25, art. 496. A Lei nº 5.172, de 25 de outubro de 1966 - Código Tributário Nacional, passa a 
+vigorar com as seguintes alterações:  
+“Art. 9º ..................................................................................... 
+(...) IV - cobrar impostos e a contribuição de que trata o inciso V do art. 195 da Constituição Federal sobre: 
+(...) b) entidades religiosas e templos de qualquer culto, inclusive suas organizações assistenciais e beneficentes; 
+ 
+Na atualidade, quando se lê o art. 150, inciso VI, da CF, ele hoje tem significado maior, com interpretação extensiva, 
+para incluir, além dos impostos e a CBS.   
+ 
+- Compreende impostos sobre patrimônio (IPVA, ITR, IPTU etc.), renda (IR) e serviços (ISS); 
+ 
+- Interpretação extensiva, inclusive abrangendo o II e o IOF (STF); 
+ 
+Essas imunidades têm recebido do STF uma interpretação extensiva. Pela leitura do art. 150, inciso VI, da CF, lá diz que 
+não haverá incidência de imposto, não haverá incidência de CBS, sobre patrimônio, renda ou serviços, um dos outros, 
+entre os entes federados.  
+ 
+Ex: União é proprietária de uma imóvel urbano. O município não poderá cobrar sobre ela o IPTU.  
+ 
+Ex2: O estado não pode tributar, a título de IPVA, um carro de propriedade do município.  
+ 
+Ex3: Imposto de renda não pode incidir sobre a renda dos estados ou municípios.  
+ 
+O STF tem emprestado interpretação extensiva a esta imunidade recíproca. Isso porque o STF já declarou que ela 
+abrange, inclusive, o imposto de importação (II)  e o imposto sobre operações financeiras (IOF).  
+ 
+Não pode haver a exigência de obrigação tributária principal, que pelo §1º, é obrigação de pagamento (de tributo ou 
+multa tributária).  
+ 
+Art. 113, § 1º A obrigação principal surge com a ocorrência do fato gerador, tem por objeto o pagamento de tributo ou 
+penalidade pecuniária e extingue-se juntamente com o crédito dela decorrente. 
+ 
+A imunidade tributária que estudamos abrange a obrigação tributária principal quanto a pagamentos de impostos e a 
+CBS. Nada impede, todavia, que um ente tributário cobre do outro obrigações acessórias. Na última, não há problema 
+quanto a sua exigência. No texto da CF só consta a impossibilidade de cobrança.  
+
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+ 
+(ii) Estados-membros, mesmo gozando de imunidade tributária recíproca, devem cumprir as obrigações tributárias 
+acessórias: 
+ 
+A imunidade tributária recíproca (art. 150, VI, “a”, da Constituição) impede que os entes públicos criem uns para os 
+outros obrigações relacionadas à cobrança de impostos, mas não veda a imposição de obrigações acessórias. 
+(STF, Plenário, ACO 1098, Rel. Roberto Barroso, julgado em 11/05/2020, Informativo 980). 
+ 
+(...) 4. O art. 9º, § 1º, do Código Tributário Nacional institui reserva legal para a definição das hipóteses de 
+responsabilidade tributária e dos atos que os entes públicos deverão praticar na qualidade de responsáveis tributários. 
+O dispositivo não afasta a possibilidade de obrigações acessórias serem impostas por atos normativos infralegais. 5. 
+Não ofende o princípio da isonomia ou abala o pacto federativo norma que impõe a obrigação de apresentação de 
+declaração de débitos e créditos de tributos federais aos Estados, aos Municípios e ao Distrito Federal, mas não a 
+estende aos órgãos da própria União.  
+(STF, ACO 1098, Órgão julgador: Tribunal Pleno, Relator(a): Min. ROBERTO BARROSO, Julgamento: 11/05/2020, 
+Publicação: 01/06/2020). 
+ 
+(iii) Cláusula pétrea (STF, ADI 939) – esse dispositivo do art. 150, inciso VI, alínea “a”, da CF, é cláusula pétrea, sendo 
+núcleo imodificável da CF. Esse conteúdo imodificável da CF aparece de forma explícita no art. 60, em seus quatro 
+incisos. E essa imunidade recíproca se relaciona com o primeiro núcleo imodificável do §4º do art. 60, ou seja, com a 
+primeira cláusula pétrea. A forma federativa do estado se caracteriza fundamentalmente pela autonomia dos entes 
+federados, pela isonomia entre os entes federados. Logo, essa imunidade tributária recíproca prestigia, fortalece a 
+forma federativa de estado. Por isso, o STF, analisando a situação concreta, visualizando a criação pela União do IPMF, 
+por meio da EC 03/93, que  permitiu que a União criar o IPMF. E, além disso, a EC 03/93 permitiu a União criar IPMF 
+também dos outros entes federados, dos estados, do DF e dos Municípios. O IPMF é imposto. Por isso, o STF disse que 
+essa cobrança dos demais entes federados é inconstitucional, pois viola o art. 150, inciso VI, alínea “a”, da CF.  
+ 
+A EC 3, de 17-3-1993, que, no art. 2º, autorizou a União a instituir o IPMF, incidiu em vício de inconstitucionalidade, ao 
+dispor, no § 2º desse dispositivo, que, quanto a tal tributo, não se aplica o art. 150, III, b, e VI, da Constituição, porque, 
+desse modo, violou os seguintes princípios e normas imutáveis (somente eles, não outros): (...). O princípio da 
+imunidade tributária recíproca (que veda à União, aos Estados, ao Distrito Federal e aos Municípios a instituição de 
+impostos sobre o patrimônio, rendas ou serviços uns "dos outros) e que é garantia da Federação (art. 60, § 4º, I e 
+art. 150, VI, a, da CF).  
+[STF, ADI 939, rel. min. Sydney Sanches, j. 15-12-1993, P, DJ de 18-3-1994.] 
+ 
+
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+ 
+- Incide a imunidade tributária recíproca (art. 150, VI, “a”, CF) ao IPVA se aquisição do veículo se der com alienação 
+fiduciária. 
+ 
+Imagine que o município adquire um carro mediante financiamento, que se dá por contrato com cláusula de alienação 
+fiduciária em garantia. Essa última significa que, a partir do momento em que há aquisição de automóvel, como ele 
+será pago em parcelas, a propriedade resolúvel é do banco. Se deixar de pagar parcelas, o banco pode retomar a 
+propriedade desse automóvel. Nesse caminho, o STF foi questionado se, nesse caso, pela propriedade resolúvel ser 
+resguardada pelo banco, se haveria a possibilidade de cobrança naturalmente do banco, quanto ao IPVA. E a resposta 
+do STF foi não. Isso porque a propriedade do banco é residual. Nesse caminho, não incide IPVA na situação de compra 
+de automóvel mediante financiamento com cláusula de alienação fiduciária em garantia.   
+ 
+JURISPRUDÊNCIA - STF 
+Tema 685 - Extensão da imunidade tributária recíproca ao IPVA de veículos adquiridos por município no regime da 
+alienação fiduciária. 
+Foi fixada a seguinte tese:  
+Não incide IPVA sobre veículo automotor adquirido, mediante alienação fiduciária, por pessoa jurídica de direito 
+público.  
+(STF, Plenário, Sessão Virtual de 12.6.2020 a 19.6.2020. (RE 727.851, Relator Ministro Marco Aurélio). 
+ 
+- Notários e registradores (titulares de cartórios extrajudiciais): não gozam da imunidade recíproca (STF, ADI nº 3089). 
+ 
+Em 2003, quando surge a lei do ISS, imposto de competência dos municípios e do DF, na lista anexa à LC 116 de 2003, 
+um dos serviços tributados passa a ser o serviço prestado pelos notários e registradores. Vem a ANOREG (Associação 
+de nacional de notários e registradores) e ajuíza uma ADI no STF sustentando a impossibilidade de cobrança do ISS dos 
+notários e registradores, pois de acordo com o art. 236 da CF, tal dispositivo diz que as atividades e serviços prestados 
+pelos registrados são serviços públicos, porém, exercidos em caráter privado. Se são serviços públicos, não podem ser 
+tributados diante  da imunidade tributária recíproca. O STF rejeita essa tese.   
+ 
+Destaca-se dois argumentos do STF quanto ao ponto:  
+ 
+I Princípio da capacidade contributiva – os titulares de cartório possuem capacidade contributiva, capacidade 
+econômica para pagamento de tributo. 
+ 
+II Intuito lucrativo – como há esse intuito, notários e registradores ficam obrigados ao pagamento do ISS. 
+
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+ 
+EMENTA: AÇÃO DIRETA DE INCONSTITUCIONALIDADE. CONSTITUCIONAL. TRIBUTÁRIO. ITENS 21 E 21.1. DA LISTA 
+ANEXA À LEI COMPLEMENTAR 116/2003. INCIDÊNCIA DO IMPOSTO SOBRE SERVIÇOS DE QUALQUER NATUREZA - 
+ISSQN SOBRE SERVIÇOS DE REGISTROS PÚBLICOS, CARTORÁRIOS E NOTARIAIS. CONSTITUCIONALIDADE. Ação Direta 
+de Inconstitucionalidade ajuizada contra os itens 21 e 21.1 da Lista Anexa à Lei Complementar 116/2003, que permitem 
+a tributação dos serviços de registros públicos, cartorários e notariais pelo Imposto sobre Serviços de Qualquer 
+Natureza - ISSQN. Alegada violação dos arts. 145, II, 156, III, e 236, caput, da Constituição, porquanto a matriz 
+constitucional do Imposto sobre Serviços de Qualquer Natureza permitiria a incidência do tributo tão-somente sobre 
+a prestação de serviços de índole privada. Ademais, a tributação da prestação dos serviços notariais também ofenderia 
+o art. 150, VI, a e §§ 2º e 3º da Constituição, na medida em que tais serviços públicos são imunes à tributação recíproca 
+pelos entes federados. As pessoas que exercem atividade notarial não são imunes à tributação, porquanto a 
+circunstância de desenvolverem os respectivos serviços com intuito lucrativo invoca a exceção prevista no art. 150, § 
+3º da Constituição. O recebimento de remuneração pela prestação dos serviços confirma, ainda, capacidade 
+contributiva. A imunidade recíproca é uma garantia ou prerrogativa imediata de entidades políticas federativas, e não 
+de particulares que executem, com inequívoco intuito lucrativo, serviços públicos mediante concessão ou delegação, 
+devidamente remunerados. Não há diferenciação que justifique a tributação dos serviços públicos concedidos e a não-
+tributação das atividades delegadas. Ação Direta de Inconstitucionalidade conhecida, mas julgada improcedente. (STF, 
+ADI 3089, Relator(a):  Min. CARLOS BRITTO, Relator(a) p/ Acórdão:  Min. JOAQUIM BARBOSA, Tribunal Pleno, julgado 
+em 13/02/2008, DJe-142 DIVULG 31-07-2008 PUBLIC 01-08-2008 EMENT VOL-02326-02 PP-00265 RTJ VOL-00209-01 
+PP-00069 LEXSTF v. 30, n. 357, 2008, p. 25-58). 
+ 
+- União sucederá a extinta RFFSA 
+ 
+Imagine uma situação de pessoa jurídica de direito privado que paga, ou deveria pagar, imposto. Caso da Rede 
+Rodoviária Federal, uma sociedade de economia mista, sem imunidade tributária. A RFFSA tinha inúmeros imóveis 
+urbanos em seu nome. Ela era, portanto, contribuinte do IPTU. Ela ficou devendo várias parcelas de IPTU para alguns 
+municípios. Em determinado momento ele foi sucedido pela União. Diante disso, essa sucessão apaga a dívida 
+pretérita? 
+ 
+Bloco 2 
+ 
+A partir da sucessão para frente não poderá mais ser exigido o IPTU, pois a proprietária atual se tornou a União. Há 
+aplicação da imunidade tributária recíproca. 
+ 
+Mas e antes? E o período pretérito? A dívida se apaga? 
+
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+ 
+Para o STF, a imunidade tributária recíproca se aplica da sucessão para frente, mas não extingue a dívida pretérita.  
+ 
+CONSTITUCIONAL. TRIBUTÁRIO. IMUNIDADE TRIBUTÁRIA RECÍPROCA. INAPLICABILIDADE À RESPONSABILIDADE 
+TRIBUTÁRIA POR SUCESSÃO. ART. 150, VI, A DA CONSTITUIÇÃO. A imunidade tributária recíproca não exonera o 
+sucessor das obrigações tributárias relativas aos fatos jurídicos tributários ocorridos antes da sucessão (aplicação 
+“retroativa” da imunidade tributária). Recurso Extraordinário ao qual se dá provimento. 
+(STF, RE 599176, Relator(a): JOAQUIM BARBOSA, Tribunal Pleno, julgado em 05/06/2014, ACÓRDÃO ELETRÔNICO 
+REPERCUSSÃO GERAL - MÉRITO DJe-213  DIVULG 29-10-2014  PUBLIC 30-10-2014 RTJ VOL-00231-01 PP-00320). 
+ 
+ 
+(2024/FGV/ENAM/1º Exame Nacional de Magistratura - Reaplicação) A sociedade de economia mista federal XX 
+explorava atividade econômica em sentido estrito, passível de ser exercida por particular mediante concessão, 
+permissão ou autorização. Por essa razão, o Município Alfa, ao identificar a ocorrência dos fatos geradores de dois 
+impostos abrangidos por sua competência tributária, após as medidas administrativas necessárias, promoveu a 
+respectiva cobrança.  No curso do processo judicial, no qual a sociedade XX se opunha à cobrança, esse ente da 
+Administração Pública indireta veio a ser liquidado e sucedido pela União.  À luz dessa narrativa, assinale a afirmativa 
+correta. 
+A) Como a sociedade XX é ente da Administração Pública indireta, é possível a cobrança de imposto sobre a sua 
+atividade econômica, mas não sobre o seu patrimônio. 
+B) A obrigação tributária, conforme descrito no caso concreto, não é afastada pela sucessão, do sujeito passivo da 
+obrigação tributária por ente beneficiado pela imunidade tributária recíproca. 
+C) A imunidade tributária recíproca alcança os entes da Administração Pública direta e indireta, logo, qualquer que 
+seja o aspecto econômico do fato gerador dos impostos, a cobrança é indevida. 
+D) Ainda que a cobrança dos impostos seja devida, a liquidação de XX e sua sucessão pela União caracterizam a 
+imunidade tributária recíproca superveniente, já que esse ente federativo não pode se tornar responsável tributário. 
+E) A cessação da descentralização administrativa restabelece a unidade do ente federativo, fazendo incidir, no caso 
+concreto, a imunidade tributária recíproca sobre o seu patrimônio, não sobre serviços eventualmente prestados. 
+ 
+GABARITO: B. 
+ 
+(iv) Autarquias e fundações (ex.: INSS, INCRA, Conselhos de Fiscalização Profissional) – “imunidade tributária recíproca 
+extensiva” (art. 150, § 2º, CF) – menor amplitude (*); 
+ 
+
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+As autarquias, fundações, empresas públicas, sociedades de economia mista, no Âmbito da administração indireta têm 
+imunidade tributária recíproca? 
+ 
+Depende. Primeiro devemos analisar as autarquias e fundações instituídas e mantidas pelo poder público. No caso 
+deles, de regra, são dotadas de imunidade tributária recíproca. Quem trata do assunto é o art. 150, §2º, do texto 
+constitucional: 
+ 
+Art. 150, § 2º, CF. A vedação do inciso VI, "a", é extensiva às autarquias e às fundações instituídas e mantidas pelo 
+poder público e à empresa pública prestadora de serviço postal, no que se refere ao patrimônio, à renda e aos serviços 
+vinculados a suas finalidades essenciais ou às delas decorrentes. – EC 132/23.  
+ 
+A imunidade tributária recíproca entre os entes federados não tem condicionante. O art. 150, inciso VI, “a”, fala que 
+não haverá possibilidade de cobrança de impostos e CBS, entre os entes federados, em relação a patrimônio, renda e 
+serviços.  
+ 
+E a imunidade das autarquias e fundações, chamada de imunidade tributária extensiva, tem dispositivo próprio, §2º, 
+do art. 150, da CF, que estabelece que gozam da imunidade tributária recíproca desde que haja relação do patrimônio, 
+renda e serviços com suas finalidades essenciais.   
+ 
+Além disso, esse §2º passou por modificação com a reforma tributária. A jurisprudência do STF, que reconhecia para 
+a ECT imunidade tributária recíproca, hoje consta textualmente no §2º do art. 150. 
+ 
+- Consagração expressa da imunidade tributária de impostos (e da CBS) para a ECT: 
+ 
+Art. 150, § 2º, CF. A vedação do inciso VI, "a", é extensiva às autarquias e às fundações instituídas e mantidas pelo 
+poder público e à empresa pública prestadora de serviço postal, no que se refere ao patrimônio, à renda e aos serviços 
+vinculados a suas finalidades essenciais ou às delas decorrentes. – EC 132/23.  
+ 
+Nesse cenário, para autarquias e fundações, deixando por hora, de lado, o correio, porque o último, tratando-se de 
+empresa pública federal, deve ser analisado como empresa estatal, que será visto mais a frente. Quanto à autarquia e 
+fundação, de regra, gozam da imunidade tributária recíproca, envolvendo impostos e a CBS.  
+ 
+A jurisprudência do STF estabelece pontos importantes aqui. 
+ 
+
+ 
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+OAB: O STJ dizia que a OAB é uma autarquia especial sui generis, especial. A questão chegou ao STF, na ADI 3026, que 
+decidiu que a OAB é um serviço público ímpar no ordenamento jurídico, com deveres inerentes ao art. 133 da CF. Não 
+é uma autarquia especial sui generis.  
+ 
+E o STF também reconheceu que a OAB possui imunidade tributária recíproca do art. 150, VI, “a”, da CF. 
+ 
+A imunidade tributária usufruída pela Ordem dos Advogados do Brasil é da espécie recíproca (art. 150, VI, “a” da 
+CF/88), na medida em que a OAB desempenha atividade própria de Estado (defesa da Constituição, da ordem jurídica 
+do Estado democrático de direito, dos direitos humanos, da justiça social, bem como a seleção e controle disciplinar 
+dos advogados). 
+ 
+- STF. Plenário. RE 259976 AgR, Rel. Min. Joaquim Barbosa, julgado em 23/03/2010. 
+- STF. Plenário. RE 405267, Rel. Min. Edson Fachin, julgado em 06/09/2018. 
+ 
+- Caixa de Assistência de Advogados e imunidade de impostos. Ela também tem essa imunidade recíproca?  
+ 
+Sim.  
+ 
+As Caixas de Assistência de Advogados encontram-se tuteladas pela imunidade recíproca prevista no art. 150, VI, 
+“a”, da Constituição Federal. A Caixa de Assistência dos Advogados é um “órgão” integrante da estrutura da OAB, mas 
+que possui personalidade jurídica própria. Sua finalidade principal é prestar assistência aos inscritos no respectivo 
+Conselho Seccional (art. 62 da Lei nº 8.906/94). As Caixas de Assistências prestam serviço público delegado e possuem 
+status jurídico de ente público. Vale ressaltar ainda que elas não exploram atividades econômicas em sentido estrito 
+com intuito lucrativo. Diante disso, devem gozar da imunidade recíproca, tendo em vista a impossibilidade de se 
+conceder tratamento tributário diferenciado a órgãos integrantes da estrutura da OAB. 
+(STF, Plenário, RE 405267/MG, Rel. Min. Edson Fachin, julgado em 6/9/2018, Info 914). 
+ 
+Com relação às autarquias e fundações instituídas e mantidas pelo poder público, o §2º, do art. 150 da CF, estabelece 
+que essa imunidade tributária tem menor amplitude que a do art. 150, inciso VI, “a”. Nós vimos a necessidade que o 
+patrimônio, renda ou serviço, guarde relação com a finalidade essencial dessas entidades. E de quem é a prova em 
+relação a essa relação?  
+ 
+A jurisprudência do STF e do STJ estabelece que essa imunidade tributária enseja presunção relativa quanto a essa 
+relação. Assim, a regra é a aplicação da imunidade de impostos da CBS para fundações e autarquias. Essa presunção é 
+
+ 
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+relativa, podendo ser infirmada. E o ônus da prova de demonstrar que que o patrimônio, renda ou serviço não se 
+encontra afetado a finalidade essencial é do Fisco.  
+ 
+INSS (autarquia federal) – regra – goza dessa imunidade tributária. Mas essa imunidade pode ser infirmada, desde que 
+o patrimônio não esteja afetado as finalidades essenciais. Ex: Imóvel urbano de propriedade do INSS. Ele está sendo 
+utilizado para atendimento dos segurados. Esse prédio do INSS não poderá ser tributado a título de IPTU, de imposto. 
+Isso porque esse prédio do INSS estará afetado a finalidade essencial desta autarquia federal.  
+ 
+Ex2: Temos um imóvel urbano, de propriedade do INSS, onde se localiza um campo de golfe. Não há relação com as 
+finalidades essenciais do INSS. Nesse caso, a tributação pelo IPTU seria plenamente legítima, porque não haveria 
+relação exigida por força do §2º, do art. 150, da CF.  
+ 
+- finalidade essencial presumida e ônus da prova do fisco para infirmá-la: 
+ 
+DIREITO TRIBUTÁRIO E PROCESSUAL CIVIL. ÔNUS DA PROVA RELACIONADO AO AFASTAMENTO DA IMUNIDADE 
+TRIBUTÁRIA PREVISTA NO § 2º DO ART. 150 DA CF. O ônus de provar que o imóvel não está afetado à destinação 
+compatível com os objetivos e finalidades institucionais de entidade autárquica recai sobre o ente tributante que 
+pretenda, mediante afastamento da imunidade tributária prevista no § 2º do art. 150 da CF, cobrar IPTU sobre o 
+referido imóvel. Isso porque, conforme orientação jurisprudencial predominante no STJ, presume-se que o imóvel de 
+entidade autárquica está afetado à destinação compatível com seus objetivos e finalidades institucionais  
+(STJ, AgRg no AREsp 304.126-RJ, Rel. Min. Benedito Gonçalves, julgado em 13/8/2013 - Informativo nº 0527). 
+ 
+(v) Empresas públicas e sociedades de economia mista:  
+ 
+Depende de sua natureza jurídica.  
+ 
+- 
+se exploradoras de atividade econômica, não gozam da imunidade tributária de impostos (art. 173, § 2º, CF); 
+Ex: Petrobrás – negocia ações em bolsa de valores. Logo, não goza de imunidade tributária recíproca. Caso contrário, 
+o estado violaria o princípio da livre concorrência.  
+ 
+Art. 170, CF. A ordem econômica, fundada na valorização do trabalho humano e na livre iniciativa, tem por fim 
+assegurar a todos existência digna, conforme os ditames da justiça social, observados os seguintes princípios: 
+(...) IV - livre concorrência; 
+ 
+ 
+
+ 
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+- 
+prestadoras de serviço público típico em regime de monopólio (ECT, INFRAERO) ou em caráter gratuito, sem 
+concorrência com o setor privado, gozam da imunidade em apreço. 
+ 
+v.1) exploradora de atividade econômica (instrumento de participação do Estado na economia): não há imunidade 
+(art. 173, § 2º, CF). 
+ 
+Art. 173, § 2º, CF. As empresas públicas e as sociedades de economia mista não poderão gozar de privilégios fiscais não 
+extensivos às do setor privado. 
+ 
+Há vedação de benefícios fiscais não extensivos ao setor privado.  
+ 
+JURISPRUDÊNCIA 
+ 
+“As características determinantes para afastamento da proteção constitucional são (a) o intuito lucrativo da operação 
+(distribuição de lucros, ainda que ao Estado) e (b) a lesão à livre iniciativa e à concorrência, desequilibradas 
+artificialmente pelo benefício” (STF, ACO 2179 TA/DF). 
+ 
+- imunidade tributária e inaplicabilidade à Petrobrás: 
+ 
+Conforme orientação do STF, “a imunidade tributária recíproca não se aplica à Petrobrás, pois: 3.1. Trata-se de 
+sociedade de economia mista destinada à exploração econômica em benefício de seus acionistas, pessoas de direito 
+público e privado, e a salvaguarda não se presta a proteger aumento patrimonial dissociado de interesse público 
+primário; 3.2. A Petrobrás visa à distribuição de lucros, e, portanto, tem capacidade contributiva para participar do 
+apoio econômico aos entes federados; 3.3. A tributação de atividade econômica lucrativa não implica risco ao pacto 
+federativo" (STF; RE-AgR 246.796; SP; Segunda Turma; Rel. Min. Joaquim Barbosa; Julg. 20/04/2010; DJE 28/05/2010; 
+Pág. 75) . 
+ 
+- STF, Tema 508 - Imunidade tributária recíproca para sociedade de economia mista com participação acionária 
+negociada em bolsa de valores: 
+ 
+ 
+- Caso envolvendo a SABESP, que presta serviço de abastecimento de água a diversos municípios do Estado de São 
+Paulo: 
+ 
+No julgamento do Tema 508, o STF fixou a seguinte Tese (não tem imunidade recíproca pois tem intuito lucrativo, 
+negociando suas ações na bolsa de valores): 
+
+ 
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+ 
+“Sociedade de economia mista, cuja participação acionária é negociada em Bolsas de Valores, e que, 
+inequivocamente, está voltada à remuneração do capital de seus controladores ou acionistas, não está abrangida 
+pela regra de imunidade tributária prevista no artigo 150, inciso VI, alínea “a”, da Constituição, unicamente em razão 
+das atividades desempenhadas”. 
+(STF, Plenário, RE 600867, Sessão Virtual de 14.8.2020 a 21.8.2020). 
+ 
+v.2) prestadoras de serviço público típico em regime de monopólio ou em caráter gratuito, sem concorrência com o 
+setor privado, gozam da imunidade em apreço: há imunidade portanto. 
+ 
+- Grandes exemplos: ECT, INFRAERO. 
+ 
+Art. 21, CF. Compete à União: 
+(...) X - manter o serviço postal e o correio aéreo nacional; 
+(...) XII - explorar, diretamente ou mediante autorização, concessão ou permissão: 
+(...) c) a navegação aérea, aeroespacial e a infraestrutura aeroportuária; 
+ 
+Bloco 3 
+ 
+ECT: 
+ 
+A imunidade tributária recíproca, reconhecida pelo STF, para  o Correio, tem sido abrangente. O Correio presta serviços 
+postais (monopólio da União) e outros serviços. Quanto aos últimos, que concorrem com a iniciativa privada (ex: 
+recebimento de contas pelos correios), o STF tem externado também imunidade tributária. Ou seja, a imunidade 
+tributária para os Correios é ampla. Até mesmo pelo déficit dos Correios, que são obrigados a prestar esse serviço nos 
+lugares mais longínquos do país. Diante disso, a imunidade tributária é estendida ao correio de maneira ampla.  
+ 
+ECT: ISS e imunidade tributária recíproca mesmo para serviços não tipicamente postais: 
+Os serviços prestados pela Empresa Brasileira de Correios e Telégrafos - ECT estão abrangidos pela imunidade recíproca 
+(CF, art. 150, VI, a, e §§ 2º e 3º).  
+(STF, RE 601392/PR, rel. orig. Min. Joaquim Barbosa, red. p/ o acórdão Min. Gilmar Mendes, 28.2.2013). (Informativo 
+696, Plenário, Repercussão Geral). 
+ 
+INFRAERO 
+(...) a Infraero faz jus à imunidade recíproca prevista no art. 150, VI, a, da CF. 
+
+ 
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+[STF, ARE 638.315 RG, voto do rel. min. Cezar Peluso, j. 9-6-2011, P, DJE de 31-8-2011, Tema 412.] 
+ 
+Outros casos chegaram ao STF envolvendo serviço público que não era típico, serviço público gratuito.  
+ 
+- CAERD (Cia. Águas e Esgotos de Rondônia – sociedade de economia mista) – há prestação de serviço público  - não 
+é gratuito, no entanto, não há intuito lucrativo: STF, Ação Cautelar 1550 – também tem a imunidade de impostos; 
+ 
+- QUATRO HOSPITAIS GAÚCHOS – Nossa Senhora da Conceição, Cristo Redentor, Fêmina e Conceição: sociedades de 
+economia mista prestadoras de ações e serviços de saúde, cujo capital é majoritariamente estatal): têm igualmente 
+imunidade a impostos (STF, RE 580.264)*; 
+ 
+As sociedades de economia mista prestadoras de ações e serviços de saúde, cujo capital social seja majoritariamente 
+estatal, gozam da imunidade tributária prevista na alínea a do inciso VI do art. 150 da CF. 
+[RE 580.264, rel. p/ o ac. min. Ayres Britto, j. 16-12-2010, P, DJE de 6-10-2011, Tema 115.] 
+ 
+JURISPRUDÊNCIA – STF 
+ 
+Imunidade tributária recíproca (art. 150, VI, “a”, CF) - Tema 1140 (RE 1320054) – Tese firmada: 
+“As empresas públicas e as sociedades de economia mista delegatárias de serviços públicos essenciais, que não 
+distribuam lucros a acionistas privados nem ofereçam risco ao equilíbrio concorrencial, são beneficiárias da imunidade 
+tributária recíproca prevista no artigo 150, VI, ‘a’, da Constituição Federal, independentemente de cobrança de tarifa 
+como contraprestação do serviço”. 
+ 
+Empresas públicas e sociedades de economia mista – não haverá imunidade no caso de exploração de atividade 
+econômica, quando houver intuito lucrativo, quando houver risco à livre concorrência. O STF apontou a imunidade se 
+não há distribuição de lucro, se não há intuito lucrativo. E, ainda, se não há risco ao equilíbrio concorrencial.  
+ 
+- Precedentes importantes de imunidade recíproca afetas ao IPTU: 
+ 
+(i) STF, RE 601.720 (INFRAERO/CONCESSIONÁRIA DE VEÍCULOS X MUNICÍPIO DO RIO DE JANEIRO) 
+(ii) STF, RE 594.015 (UNIÃO/PETROBRÁS X MUNICÍPIO DE SANTOS) 
+ 
+- Se o imóvel é público (imune), mas nele se encontra entidade não imune, que visa ao lucro, a tributação do IPTU é 
+regular. Veja: 
+ 
+
+ 
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+IPTU – BEM PÚBLICO – CESSÃO – PESSOA JURÍDICA DE DIREITO PRIVADO. Incide o imposto Predial e Territorial Urbano 
+considerado bem público cedido a pessoa jurídica de direito privado, sendo esta a devedora. 
+(RE 601720, Relator(a): EDSON FACHIN, Relator(a) p/ Acórdão: MARCO AURÉLIO, Tribunal Pleno, julgado em 
+19/04/2017, PROCESSO ELETRÔNICO REPERCUSSÃO GERAL - MÉRITO DJe-200  DIVULG 04-09-2017  PUBLIC 05-09-
+2017) 
+ 
+Outra situação: quem estava usando do imóvel era a Petrobrás. Só que o imóvel era de propriedade de uma entidade 
+imune. Todavia, a última não estava utilizando diretamente o imóvel. Quem estava o utilizando era a Petrobrás.  O 
+município de Santos cobrou IPTU da Petrobrás. A jurisprudência do STF permitiu a cobrança.  
+ 
+IMUNIDADE – SOCIEDADE DE ECONOMIA MISTA ARRENDATÁRIA DE BEM DA UNIÃO – IPTU. Não se beneficia da 
+imunidade tributária recíproca prevista no artigo 150, inciso VI, alínea “a”, da Constituição Federal a sociedade de 
+economia mista ocupante de bem público. 
+(RE 594015, Relator(a): MARCO AURÉLIO, Tribunal Pleno, julgado em 06/04/2017, ACÓRDÃO ELETRÔNICO 
+REPERCUSSÃO GERAL - MÉRITO DJe-188  DIVULG 24-08-2017  PUBLIC 25-08-2017). 
+ 
+(2024/VUNESP/PGE-SP/Procurador do Estado) A Constituição Federal, no artigo 150, inciso VI, alínea “a”, proíbe os 
+entes federados de instituírem impostos sobre o patrimônio, a renda e os serviços uns dos outros. Trata-se da chamada 
+imunidade recíproca. Os parágrafos 2o e 3o do mesmo dispositivo constitucional ampliam a aplicação dessa imunidade 
+a entes componentes da administração indireta. Diante disso, considerando o decidido pelo E. Supremo Tribunal 
+Federal nos leading cases dos temas 1.140 e 508 da Repercussão Geral, assinale a alternativa correta. 
+ 
+A) A imunidade recíproca estende-se apenas às autarquias e fundações instituídas e mantidas pelo poder público 
+prestadoras de serviços públicos essenciais, desde que não cobrem tarifas como contraprestação dos serviços 
+prestados. 
+B) Sociedade de economia mista com ações negociadas em bolsa e inequivocamente voltada à remuneração do capital 
+de seus investidores públicos e privados têm direito à imunidade recíproca se prestar serviço público essencial. 
+C) Sociedade de economia mista delegatária de serviço público essencial, desde que não distribua lucros a acionistas 
+privados, tem direito ao gozo da imunidade recíproca, contanto que isso não implique risco ao equilíbrio concorrencial, 
+ainda que haja cobrança de tarifas como contraprestação dos serviços. 
+D) A imunidade recíproca estende-se apenas às autarquias e fundações instituídas e mantidas pelo poder público 
+prestadoras de serviços públicos essenciais, ainda que cobrem tarifas como contraprestação dos serviços. 
+E) As empresas públicas têm direito ao gozo de imunidade recíproca, ainda que não se dediquem à prestação de 
+serviços públicos essenciais e cobrem tarifas dos usuários 
+ 
+
+ 
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+GABARITO: C. 
+ 
+(vi) Não há imunidade ao promitente comprador quanto à obrigação de pagar imposto relativamente ao bem imóvel 
+– art. 150, § 3º, parte final, CF (*). 
+ 
+Art. 150, § 3º, CF. As vedações do inciso VI, a, e do parágrafo anterior não se aplicam ao patrimônio, à renda e aos 
+serviços, relacionados com exploração de atividades econômicas regidas pelas normas aplicáveis a empreendimentos 
+privados, ou em que haja contraprestação ou pagamento de preços ou tarifas pelo usuário, nem exonera o promitente 
+comprador da obrigação de pagar imposto relativamente ao bem imóvel. 
+ 
+Imagine que uma entidade imune tenha um imóvel e o venda para um terceiro. A venda se deu por compromisso de 
+compra e venda. O promitente comprador pode ter contra si cobrança, por exemplo, de imposto sobre o imóvel? Sim.  
+Quem sofrerá a cobrança é o terceiro. 
+ 
+Súmula nº 583, STF. Promitente-comprador de imóvel residencial transcrito em nome de autarquia é contribuinte do 
+imposto predial e territorial urbano. 
+ 
+(CESPE / CEBRASPE - 2023 / MPE-PA / Promotor de Justiça) À luz da Constituição Federal de 1988 (CF) e da 
+jurisprudência do Supremo Tribunal Federal (STF), julgue os itens a seguir, acerca das imunidades tributárias 
+recíprocas. 
+ 
+I A imunidade tributária recíproca não afasta a responsabilidade tributária por sucessão na hipótese em que o sujeito 
+passivo, diferentemente do sucessor, era contribuinte regular do tributo devido. 
+II A empresa pública delegatária de serviço público essencial fará jus à imunidade tributária recíproca, desde que não 
+distribua lucro a seus acionistas, não atue em regime concorrencial e não promova a cobrança de tarifa como 
+contraprestação pelos serviços prestados. 
+III A imunidade tributária recíproca prevista na CF alcança as contribuições previdenciárias incidentes sobre os 
+vencimentos pagos aos servidores estaduais ocupantes de cargo em comissão. 
+ 
+Assinale a opção correta.  
+A) Apenas o item I está certo. 
+B) Apenas o item II está certo. 
+C) Apenas os itens I e III estão certos. 
+D) Apenas os itens II e III estão certos.  
+E) Todos os itens estão certos. 
+
+ 
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+ 
+GABARITO: A 
+ 
+IMUNIDADE DOS TEMPLOS DE QUALQUER CULTO 
+ 
+IMUNIDADE DOS TEMPLOS DE QUALQUER CULTO 
+ 
+- “imunidade religiosa” (art. 150, VI, “b”, CF); 
+ 
+- ampliação da imunidade tributária religiosa pela EC nº 132/23 (Reforma Tributária). 
+ 
+Art. 150, CF. Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao Distrito 
+Federal e aos Municípios: 
+(...) VI - instituir impostos sobre: (Não é tributo. E inclui também CBS) 
+(...) b) entidades religiosas e templos de qualquer culto, inclusive suas organizações assistenciais e beneficentes - EC 
+132/23.  
+(...) § 4º. As vedações expressas no inciso VI, alíneas b e c, compreendem somente o patrimônio, a renda e os serviços, 
+relacionados com as finalidades essenciais das entidades nelas mencionadas. 
+ 
+Essa expressão grifada significa que o patrimônio, a renda e os serviços das entidades religiosas são imunes desde que 
+estejam a serviço de suas finalidades essenciais, relacionados à atividade fim da entidade religiosa.  
+ 
+No início de 2025, a lei complementar 214 de 2025, que instituiu o IBS, a CBS e o imposto seletivo, já adaptou o CTN a 
+esse ponto da reforma tributária.  
+ 
+- Art. 149-B, CF. Os tributos previstos nos arts. 156-A e 195, V, observarão as mesmas regras em relação a: 
+(...) Parágrafo único. Os tributos de que trata o caput observarão as imunidades previstas no art. 150, VI, não se 
+aplicando a ambos os tributos o disposto no art. 195, § 7º. 
+ 
+Lei Complementar nº 214/25, art. 496. A Lei nº 5.172, de 25 de outubro de 1966 - Código Tributário Nacional, passa a 
+vigorar com as seguintes alterações:  
+“Art. 9º ..................................................................................... 
+(...) IV - cobrar impostos e a contribuição de que trata o inciso V do art. 195 da Constituição Federal sobre: 
+(...) b) entidades religiosas e templos de qualquer culto, inclusive suas organizações assistenciais e beneficentes; 
+ 
+
+ 
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+ 
+JURISPRUDÊNCIA 
+ 
+- Imóveis locados, lotes vagos e prédios comerciais: também são imunes desde que existente vínculo com as finalidades 
+essenciais (*): 
+ 
+Imagine um imóvel locado, de propriedade da igreja. Mas esse imóvel não está por ela utilizado, mas sim locado para 
+terceiro. Existe possibilidade de cobrança de ?IPTU sobre a igreja? De regra, não. Nós temos uma presunção de 
+imunidade desse patrimônio imobiliário. Essa presunção é relativa, podendo ser infirmada pelo fisco (ônus da prova 
+dele). Dessa maneira, não pode incidir IPTU em relação a igreja, nem imposto de renda sobre o valor recebido pela 
+igreja a título de aluguel (há presunção que ele será empregado no desenvolvimento das atividades essenciais da 
+igreja).  
+ 
+O mesmo para o lote vago. Por exemplo, vizinho ao templo. É utilizado para fins de estacionamento dos fiéis nos dias 
+de culto e de missa. Esse lote vago será tutelado igualmente pela imunidade. Não incidirá impostos, nem CBS. 
+ 
+Por fim, prédio comercial, utilizado pela igreja, mas nele não se celebram cultos e missas. Há venda de objetos 
+religiosos, por exemplo. Há imunidade porque se presume que com a venda daqueles objetos o valor obtido será 
+empregue pela entidade religiosa em suas finalidades essenciais ( 4º - As vedações expressas no inciso VI, alíneas "b" 
+e "c", compreendem somente o patrimônio, a renda e os serviços, relacionados com as finalidades essenciais das 
+entidades nelas mencionadas.). 
+ 
+Instituição religiosa. IPTU sobre imóveis de sua propriedade que se encontram alugados. A imunidade prevista no 
+art. 150, VI, b, da CF deve abranger não somente os prédios destinados ao culto, mas, também, o patrimônio, a 
+renda e os serviços "relacionados com as finalidades essenciais das entidades nelas mencionadas". O § 4º do 
+dispositivo constitucional serve de vetor interpretativo das alíneas b e c do inciso VI do art. 150 da CF. Equiparação 
+entre as hipóteses das alíneas referidas.  
+[RE 325.822, rel. p/ o ac. min. Gilmar Mendes, j. 18-12-2002, P, DJ de 14-5-2004.] = ARE 658.080 AgR, rel. min. Luiz Fux, 
+j. 13-12-2011, 1ª T, DJE de 15-2-2012  = AI 690.712 AgR, rel. min. Ricardo Lewandowski, j. 23-6-2009, 1ª T, DJE de 14-
+8-2009 = AI 651.138 AgR, rel. min. Eros Grau, j. 26-6-2007, 2ª T, DJ de 17-8-2007. 
+ 
+JURISPRUDÊNCIA 
+ 
+Bloco 4 
+ 
+
+ 
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+- cemitérios como extensões de entidades de cunho religioso: imunidade aplicável: 
+ 
+Recurso extraordinário. Constitucional. Imunidade tributária. IPTU. Art. 150, VI, b, CF/1988. Cemitério. Extensão de 
+entidade de cunho religioso. Os cemitérios que consubstanciam extensões de entidades de cunho religioso estão 
+abrangidos pela garantia contemplada no art. 150 da Constituição do Brasil. Impossibilidade da incidência de IPTU 
+em relação a eles. A imunidade aos tributos de que gozam os templos de qualquer culto é projetada a partir da 
+interpretação da totalidade que o texto da Constituição é, sobretudo do disposto nos arts. 5º, VI; 19, I; e 150, VI, b. As 
+áreas da incidência e da imunidade tributária são antípodas. [STF, RE 578.562, rel. min. Eros Grau, j. 21-5-2008, P, DJE 
+de 12-9-2008.] 
+ 
+Para o STF, o cemitério pertence a entidades religiosas, que vende jazigos naquele cemitério, que cuida da manutenção 
+daqueles jazigos, não há possibilidade de incidência de imposto sobre essas vendas ou serviços prestados. Se presume 
+que com os últimos haverá, com o valor ganho, a aplicação dos mesmos nas finalidades essenciais da entidade 
+religiosa. Ou seja, há uma presunção da relação do patrimônio com as finalidades essenciais da entidade religiosa. 
+ 
+A imunidade abarca apenas cemitérios que sejam de propriedade de entidades religiosas, porque aí incidirá a 
+imunidade constitucional. 
+ 
+JURISPRUDÊNCIA 
+ 
+- Templo maçônico: não é imune (maçonaria seria ideologia de vida e não uma religião). 
+ 
+A imunidade tributária conferida pelo art. 150, VI, b, é restrita aos templos de qualquer culto religioso, não se aplicando 
+à maçonaria, em cujas lojas não se professa qualquer religião. 
+[RE 562.351, rel. min. Ricardo Lewandowski, j. 4-9-2012, 1ª T, DJE de 14-12-2012. 
+ 
+O Templo maçônico precisa pagar IPTU e precisa pagar impostos sobre serviços. 
+ 
+JURISPRUDÊNCIA 
+ 
+- Prova da existência da finalidade institucional é do fisco ou da entidade, em tese, imune?  
+ 
+Do fisco! 
+ 
+ 
+- presunção (relativa) de vinculação às finalidades essenciais 
+
+ 
+ 
+ 
+20 
+www.g7juridico.com.br 
+ 
+ 
+O STF consolidou o entendimento de que não cabe à entidade religiosa demonstrar que utiliza o bem de acordo com 
+suas finalidades institucionais. Ao contrário, compete à administração tributária demonstrar a eventual tredestinação 
+do bem gravado pela imunidade. 
+[ARE 800.395 AgR, rel. min. Roberto Barroso, j. 28-10-2014, 1ª T, DJE de 14-11-2014.] 
+ 
+Caberá ao Fisco demonstrar que aquele patrimônio não está afeto às finalidades essenciais da entidade religiosa.  
+ 
+* Nova imunidade de IPTU introduzida pela EC nº 116, de 17 de fevereiro de 2022: 
+ 
+Art. 156, § 1º-A, CF. O imposto previsto no inciso I do caput deste artigo não incide sobre templos de qualquer culto, 
+ainda que as entidades abrangidas pela imunidade de que trata a alínea "b" do inciso VI do caput do art. 150 desta 
+Constituição sejam apenas locatárias do bem imóvel. 
+ 
+Se a entidade religiosa é simplesmente locatária, estará imune ao IPTU. Há novidade porque agora abrange não apenas 
+a proprietária, mas também imunidades de entidades religiosas como locatárias.  
+ 
+Ou seja, esse dispositivo estabelece que, mesmo como inquilina ou locatária, não haverá possibilidade de cobrança de 
+IPTU. Isso fortalece o direito fundamental à liberdade religiosa.  
+ 
+IMUNIDADE TRIBUTÁRIA SUBJETIVA (ART. 150, VI, “C”, CF)  
+ 
+Se refere a vários sujeitos abrangidos pelas imunidades.  
+ 
+IMUNIDADE DOS PARTIDOS POLÍTICOS, SINDICATOS DE TRABALHADORES E INSTITUIÇÕES DE EDUCAÇÃO E 
+ASSISTÊNCIA SOCIAL 
+ 
+(i) 
+previsão: art. 150, VI, “c”, da CF; 
+ 
+Art. 150, CF. Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao Distrito 
+Federal e aos Municípios: 
+(...) VI - instituir impostos sobre: 
+ 
+(...) c) patrimônio, renda ou serviços dos partidos políticos, inclusive suas fundações, das entidades sindicais dos 
+trabalhadores, das instituições de educação e de assistência social, sem fins lucrativos, atendidos os requisitos da lei; 
+
+ 
+ 
+ 
+21 
+www.g7juridico.com.br 
+ 
+ 
+(...) § 4º. As vedações expressas no inciso VI, alíneas b e c, compreendem somente o patrimônio, a renda e os serviços, 
+relacionados com as finalidades essenciais das entidades nelas mencionadas. 
+ 
+- Quatro (4) pessoas jurídicas protegidas: 
+ 
+1. partidos políticos (e suas fundações) – liberdade e pluralismo político (art. 1º, V, CF); 
+ 
+Temos aqui a concretização da proteção do princípio fundamental do pluralismo político (art. 1º, inciso V, da CF) e da 
+liberdade partidária.  
+ 
+Art. 1º A República Federativa do Brasil, formada pela união indissolúvel dos Estados e Municípios e do Distrito Federal, 
+constitui-se em Estado Democrático de Direito e tem como fundamentos: 
+V - o pluralismo político. 
+ 
+2. sindicatos dos trabalhadores (e não patronal) (art. 8º, CF – liberdade sindical); 
+ 
+Essa imunidade não abarca a entidade sindical dos empregadores ou patronal. Temos por meio dessa imunidade um 
+reforço à associação sindical, da liberdade sindical.  
+ 
+Art. 8º É livre a associação profissional ou sindical, observado o seguinte: 
+ 
+3. instituições de educação (incentivo à educação – arts. 205 e 208, CF); e 
+ 
+Por meio dela há o fortalecimento do direito social à educação.  
+ 
+Art. 205. A educação, direito de todos e dever do Estado e da família, será promovida e incentivada com a colaboração 
+da sociedade, visando ao pleno desenvolvimento da pessoa, seu preparo para o exercício da cidadania e sua 
+qualificação para o trabalho. 
+ 
+Art. 208. O dever do Estado com a educação será efetivado mediante a garantia de: 
+ 
+4. entidades de assistência social, sem fins lucrativos (entidades filantrópicas/beneficentes – arts. 203/204, CF) 
+ 
+
+ 
+ 
+ 
+22 
+www.g7juridico.com.br 
+ 
+Não confundir a assistência social com a previdência social. Na assistência social temos um regime não contributivo. O 
+benefício assistencial é pago para quem não tem garantido o mínimo vital, o mínimo existencial.  
+ 
+O regime não contributivo da assistência social pode ser extraído da leitura dos artigos 304/204 da CF. 
+ 
+O regime previdenciário, ao contrário, é contributivo, totalmente diferente do regime assistencial.  
+ 
+A imunidade que estudamos se refere apenas a entidades de assistência social, sem fins lucrativos, atendidos os 
+requisitos estabelecidos em lei.  
+ 
+JURISPRUDÊNCIA – STF 
+ 
+O STF tem emprestado interpretação ampliativa para esta imunidade. 
+ 
+Essa imunidade abrange operações financeiras dessas entidades de direito privado? 
+ 
+Para o STF, sim. 
+ 
+Imunidade tributária de partidos, sindicatos e instituições educacionais sem fins lucrativos (art. 150, VI, c, CF) alcança 
+IOF 
+A tese de repercussão geral fixada para o Tema 328 foi a seguinte:  
+“A imunidade assegurada pelo artigo 150, inciso VI, alínea ‘c’, da Constituição da República aos partidos políticos, 
+inclusive suas fundações, às entidades sindicais dos trabalhadores e às instituições de educação e de assistência social, 
+sem fins lucrativos, que atendam aos requisitos da lei, alcança o IOF, inclusive o incidente sobre aplicações 
+financeiras”. 
+(STF, Plenário, RE 611510, Rel. Min. Rosa Weber, Sessão Virtual de 2.4.2021 a 12.4.2021). 
+ 
+Recentemente, o STJ se deparou com a possibilidade ou não, de uma fundação de direito privado, sem fins lucrativos, 
+ter regime de recuperação judicial. Ela disse que estava em situação financeira de crise e pediu a recuperação judicial. 
+A lei 11.101 não traz essa possibilidade expressa. O STJ decidiu pela negativa. Isso porque, se tivesse esse direito, teria 
+uma dupla proteção às custas da sociedade brasileira. Uma primeira proteção já ocorre pela imunidade tributária que 
+estudamos aqui. Se houvesse a possibilidade de recuperação judicial, mais um custo seria imposto à sociedade 
+brasileira, assim se pautou o STJ.   
+ 
+(Interdisciplinaridade com o Direito Tributário) 
+
+ 
+ 
+ 
+23 
+www.g7juridico.com.br 
+ 
+ 
+Pedido de recuperação judicial. Associações e fundações. Objetivo de promoção de uma causa ou prestação de um 
+serviço. Campo social e educacional. Serviços de utilidade pública. Concessão de benefícios fiscais pelo Estado. 
+Possibilidade. Pedido recuperacional. Fundações de direito privado. Ilegitimidade. 
+Destaque 
+As fundações de direito privado não possuem legitimidade para o ajuizamento de pedido de recuperação judicial. (STJ, 
+REsp 2.026.250-MG, Rel. Ministro Ricardo Villas Bôas Cueva, Terceira Turma, por maioria, julgado em 1º/10/2024, DJe 
+4/10/2024). 
+ 
+Informações do Inteiro Teor 
+Assim, a concessão de recuperação judicial a entidades sem fins lucrativos que já usufruem de imunidade tributária 
+equivaleria a exigir uma nova contraprestação da sociedade brasileira, sem estudos acerca do impacto concorrencial 
+e econômico que a medida poderia gerar, além de impactar na alocação de riscos dos agentes do mercado, em 
+desatendimento à segurança jurídica. 
+Por fim, o art. 1º da Lei n. 11.101/2005 afirma que a recuperação judicial é do empresário e da sociedade empresária, 
+não incluindo as fundações de direito privado entre os legitimados para o pedido de recuperação judicial, dispositivo 
+legal que não foi alterado com as recentes modificações trazidas pela Lei n. 14.112/2020. 
+ 
+Informações do Inteiro Teor 
+A questão controvertida resume-se a definir se as fundações de direito privado têm legitimidade para ajuizar pedido 
+de recuperação judicial. 
+A recuperação judicial é um incentivo ao empreendedor que decide utilizar seu patrimônio para a geração de riquezas, 
+garantindo-se que eventual crise financeira possa ser superada com a cooperação das partes interessadas. Em 
+contrapartida aos benefícios trazidos pela atividade empresarial, entendeu-se ser possível a exigência de determinados 
+sacrifícios à sociedade como um todo e, particularmente, aos empregados e fornecedores da sociedade empresária 
+em crise. Ademais, a manutenção das atividades garante, a princípio, a permanência de empregos e a geração de 
+riquezas. 
+Em relação às associações e fundações, essa lógica não pode ser aplicada. As entidades sem fins lucrativos são criadas 
+com o objetivo de promover uma causa ou prestar um serviço. Qualquer excedente das receitas em relação às 
+despesas deve ser reinvestido com o intuito de alcance de seus objetivos sociais. A finalidade social não impede que 
+as entidades cobrem pela prestação dos serviços oferecidos, como nos casos em que são cobradas mensalidades dos 
+alunos. 
+Como, em regra, os objetivos se situam no campo social e educacional, prestando serviços de utilidade pública, a 
+sociedade é chamada a dar contrapartida a essas ações mediante a concessão de benefícios fiscais pelo Estado. 
+
+ 
+ 
+ 
+24 
+www.g7juridico.com.br 
+ 
+Assim, a concessão de recuperação judicial a entidades sem fins lucrativos que já usufruem de imunidade tributária 
+equivaleria a exigir uma nova contraprestação da sociedade brasileira, sem estudos acerca do impacto concorrencial 
+e econômico que a medida poderia gerar, além de impactar na alocação de riscos dos agentes do mercado, em 
+desatendimento à segurança jurídica. 
+Por fim, o art. 1º da Lei n. 11.101/2005 afirma que a recuperação judicial é do empresário e da sociedade empresária, 
+não incluindo as fundações de direito privado entre os legitimados para o pedido de recuperação judicial, dispositivo 
+legal que não foi alterado com as recentes modificações trazidas pela Lei n. 14.112/2020. 
+ 
+(ii) Imunidade não autoaplicável: necessidade de regulação por lei complementar 
+ 
+Esta imunidade do art. 150, inciso VI, “c”, termina assim “atendidos os requisitos da lei”. Significa que esta imunidade 
+é não autoaplicável. Isso porque há necessidade da lei estabelecer os requisitos para tais pessoas jurídicas de direito 
+privado gozarem dessa imunidade tributária.  
+ 
+Ela não é autoaplicável pois depende de regulação por lei. E que tipo de lei? 
+ 
+Conforme o art. 146, inciso II, da CF, há necessidade de lei complementar: 
+ 
+Art. 146, CF. Cabe à lei complementar: 
+(...) II - regular as limitações constitucionais ao poder de tributar; 
+ 
+* Finalidade lucrativa – espécie de lei (Lei Ordinária ou Lei Complementar?)  
+ 
+- Lei nº 9.532/97, art. 12 – normas de organização e funcionamento (Lei Ordinária – ex.: ostentação de certificado) x 
+lindes da imunidade (Lei Complementar; art. 14, CTN – ADI 1802);  
+ 
+Em 1997 tivemos a edição da lei ordinária 9.532. Se fosse lei complementar, teria o termo “complementar” no nome. 
+O caso, portanto, era de lei ordinária. Tal lei, em seu art. 12, tentou conceituar a questão de entidades imunes, nos 
+moldes do art. 150, inciso VI, “c”, da CF. A questão foi levada ao STF, diante da falta de lei complementar, considerando 
+a exigência do art. 146, inciso II, da CF. O STF decidiu a questão e entendeu que, quanto às questões procedimentais 
+que ela regula, não há exigência de lei federal, sendo regularmente dispostas na lei 9.532/97; no entanto, com relação 
+ao conteúdo de lindes e contornos referentes às imunidades tributárias, nesse ponto, a lei 9.532/97 é 
+inconstitucional.  
+ 
+
+ 
+ 
+ 
+25 
+www.g7juridico.com.br 
+ 
+- Aspectos meramente procedimentais (certificação, fiscalização, controle administrativo) – lei ordinária (STF, ADI 
+2028, ADI 2036, ADI 2621, ADI 2228). 
+ 
+- Lindes da imunidade: lei complementar. 
+ 
+DEFINIÇÃO DE ENTIDADE BENEFICENTE DE ASSISTÊNCIA SOCIAL 
+ 
+Em 23/02/2017, o STF (RE 566622 e ADIs 2028, 2036, 2228 e 2621) fixou a seguinte tese para fim de repercussão geral, 
+levando em conta a parte final da alínea “c” do inciso VI do art. 150 da CF: “Os requisitos para o gozo de imunidade 
+hão de estar previstos em lei complementar”.  A propósito, veja ainda o disposto no art. 146, II, CF. 
+ 
+Art. 146, CF. Cabe à lei complementar: 
+(...) II - regular as limitações constitucionais ao poder de tributar; 
+ 
+Se a lei 9.532/97 não tinha essa possibilidade de veicular os lindes, os contornos da imunidade do art. 150, VI, “c”; se 
+essa imunidade não é autoaplicável; se ela exige regulamentação fora da CF; será que temos a regulamentação? 
+ 
+Sim, temos. Está no art. 14 do CTN (que traz 3 requisitos cumulativos para que as quatro pessoas jurídicas de direito 
+privado, enumeradas no art. 150, VI, “c”, da CF, possam gozar do benefício de impostos e de contribuição, sobre bens 
+e serviços). Os requisitos são: 
+ 
+Art. 14, CTN. O disposto na alínea c do inciso IV do artigo 9º é subordinado à observância dos seguintes requisitos pelas 
+entidades nele referidas:  
+I - não distribuírem qualquer parcela de seu patrimônio ou de suas rendas, a qualquer título; 
+II - aplicarem integralmente, no País, os seus recursos na manutenção dos seus objetivos institucionais; 
+III - manterem escrituração de suas receitas e despesas em livros revestidos de formalidades capazes de assegurar sua 
+exatidão. 
+ 
+São requisitos cumulativos. 
+ 
+I – proibição apenas do “animus distribuendi” e não do “animus lucrandi”; 
+ 
+ 
+- havendo lucro, ele deve ser reinvestido. Portanto, pode haver lucro, mas não pode ser distribuída, devendo 
+ser reinvestido na própria entidade.  
+ 
+
+ 
+ 
+ 
+26 
+www.g7juridico.com.br 
+ 
+II – resultado positivo no Brasil – o reinvestimento deve ser sempre no Brasil.  
+ 
+III- regularidade da obrigação acessória – tem que existir regularidade na escrituração fiscal.  
+ 
+Bloco 5 
+ 
+(2025/FGV/TRF - 3ª REGIÃO/Juiz Federal Substituto) Sobre as imunidades tributárias, nos termos da Constituição da 
+República, do CTN e da jurisprudência do STF, assinale a alternativa correta: 
+ 
+A) Estão previstas na Constituição Federal, mutilando a competência tributária em relação à instituição apenas de 
+impostos e taxas. 
+B) A lei complementar, ao dispor sobre a limitações ao poder de tributar, por ser lei nacional, pode criar novas 
+hipóteses de imunidades tributárias, desde que não restrinja as já previstas na Constituição Federal. 
+C) As entidades beneficentes de assistência social estão imunes em relação às contribuições para seguridade social, 
+mesmo que, na literalidade do art. 195, §7º, da Constituição da República, conste a palavra isenção, razão pela qual 
+somente a lei complementar pode estabelecer requisitos. 
+D) A imunidade recíproca não se aplica às empresas públicas e sociedades de economia mista delegatárias de serviços 
+públicos, porque elas estão submetidas ao regime jurídico de privado. 
+E) Os cemitérios privados, por serem extensão de templo de qualquer culto, estão imunes aos impostos. 
+ 
+GABARITO: C - § 7º São isentas de contribuição para a seguridade social as entidades beneficentes de assistência social 
+que atendam às exigências estabelecidas em lei. 
+ 
+- Imunidade e cumprimento de obrigações acessórias: 
+ 
+É indispensável, conforme o último inciso, do art. 14, do CTN, que tais entidades imunes, do art 150, inciso VI, “c”, da 
+CF, tenham regularidade fiscal, na escrituração fiscal, que significa o cumprimento da obrigações acessórias, 
+manutenção dos livros comerciais. É obrigação de fazer e não de pagar.  
+ 
+Mesmo diante de uma imunidade tributária, nada impede que se imponha a entidade imune o cumprimento de 
+obrigação tributária acessória. A entidade imune fica livre da obrigação tributária principal. Não fica livre das 
+obrigações tributárias acessórias.   
+ 
+Isso se reflete na jurisprudência do STF: 
+ 
+
+ 
+ 
+ 
+27 
+www.g7juridico.com.br 
+ 
+(...) Diante disso, o cumprimento de obrigações acessórias representa instrumento indispensável para averiguar se 
+as atividades desempenhadas pelas entidades imunes enquadram-se ou não nos limites de suas finalidades 
+essenciais. Mais especificamente, a escrituração de livros fiscais de ISS e emissão de notas fiscais pelos serviços 
+prestados constituem instrumentos idôneos e necessários para que a administração tributária municipal possa aferir 
+se os serviços concretamente prestados pelo Senac [Serviço Nacional de Aprendizagem Comercial] estão ou não 
+cobertos pela norma imunizante.  
+[STF, RE 250.844, rel. min. Marco Aurélio, voto do min. Luiz Fux, j. 29-5-2012, 1ª T, DJE de 19-10-2012.] = RE 702.604 
+AgR, rel. min. Joaquim Barbosa, j. 25-9-2012, 1ª T, DJE de 25-10-2012. 
+ 
+(iii) entidades educacionais e assistenciais: 
+ 
+O que importa é ser uma instituição de educação, sem fins lucrativos, que atendam os três requisitos dispostos no art. 
+14 do CTN.  
+ 
+Escola de inglês: 
+ 
+O ensino de línguas estrangeiras caracteriza-se como atividade educacional para aplicação da imunidade tributária 
+(art. 150, VI, c, da Constituição). A distinção relevante para fins de aplicação da imunidade tributária é o conceito de 
+"atividade assistencial", isto é, a intensidade e a abrangência da prestação gratuita ou altamente subsidiada do ensino 
+da língua inglesa a quem necessitar. 
+[STF, RMS 24.283 AgR-segundo, rel. min. Joaquim Barbosa, j. 21-9-2010, 2ª T, DJE de 8-10-2010.] 
+ 
+(iv) entidades fechadas de previdência social privada: 
+ 
+A previdência possui regime contributivo e, aqui, só a instituição de assistência social, cujo regime não é contributivo, 
+é que se encontra acobertado por essa imunidade. Em regra, entidades fechadas de previdência social privada não 
+têm essa imunidade de impostos da CBS. Isso porque tal entidade cobra dos beneficiários a contribuição. Ex: Previ – 
+instituição de previdência privada do Banco do Brasil. Os componentes, os beneficiários, têm que contribuir. Logo, 
+devem pagar normalmente os impostos e a CBS. Todavia, uma situação que o STF se deparou foi a seguinte:  ainda que 
+seja entidades fechadas de previdência social privada, se ela, excepcionalmente, não cobrar contribuição de seus 
+beneficiários, nesse caso, ela se assemelha a uma instituição de assistência social. Ex: Fundo de pensão da COMSHELL 
+– veja: 
+ 
+ 
+- “fundos de pensão” (ex.: COMSHELL): assistência social detém caráter não contributivo – art. 203, CF: 
+imunidade de impostos e da CBS 
+
+ 
+ 
+ 
+28 
+www.g7juridico.com.br 
+ 
+ 
+Assim se visualiza a súmula 730 do STF: 
+Súmula nº 730, STF. A imunidade tributária conferida a instituições de assistência social sem fins lucrativos pelo art. 
+150, VI, c, da Constituição, somente alcança as entidades fechadas de previdência social privada se não houver 
+contribuição dos beneficiários. 
+ 
+A cobrança do IRRF e da CSLL de entidades fechadas de previdência complementar, não abrangidas por imunidades 
+tributárias, é compatível com a Constituição Federal:  
+ 
+É constitucional a cobrança, em face das entidades fechadas de previdência complementar não imunes, do imposto 
+de renda retido na fonte (IRRF) e da contribuição social sobre o lucro líquido (CSLL).  
+[STF. Plenário. RE 612686/SC, Rel. Min. Dias Toffoli, julgado em 28/10/2022 (Repercussão Geral – Tema 699) 
+(Informativo nº 1074)].  
+ 
+(v) Vínculo com art. 150, § 4º, CF: 
+ 
+Art. 150, § 4º, CF. As vedações expressas no inciso VI, alíneas b e c, compreendem somente o patrimônio, a renda e os 
+serviços, relacionados com as finalidades essenciais das entidades nelas mencionadas. 
+ 
+A imunidade do art. 150, inciso VI, “c”, da CF, deve ser correlacionado com o §4º do art. 150.  
+ 
+Temos aqui uma presunção dessa afetação do patrimônio, renda e serviços dessas entidades, desses sujeitos, com a 
+imunidade. Nós temos essa relação com as finalidades essenciais desses sujeitos elencados no art. 150, inciso VI, “c”, 
+da CF.  
+ 
+A presunção existe, mas é relativa. Pode ser infirmada, mas tal ônus da prova é do Fisco.  
+ 
+- Presunção de afetação à imunidade: 
+ 
+A vedação à instituição de impostos sobre o patrimônio e a renda das entidades reconhecidamente de assistência 
+social que estejam vinculados às suas finalidades essenciais é uma garantia constitucional. Por seu turno, existe a 
+presunção de que o imóvel da entidade assistencial esteja afetado a destinação compatível com seus objetivos e 
+finalidades institucionais. O afastamento da imunidade só pode ocorrer mediante a constituição de prova em contrário 
+produzida pela administração tributária. 
+
+ 
+ 
+ 
+29 
+www.g7juridico.com.br 
+ 
+[AI 746.263 AgR-ED, rel. min. Dias Toffoli, j. 12-11-2013, 1ª T, DJE de 16-12-2013.] Vide AI 579.096 AgR, rel. min. 
+Joaquim Barbosa, j. 17-5-2011, 2ª T, DJE de 3-6-2011 
+ 
+Imóvel ocioso ou vago – por exemplo, do SESI, SEST, SENAI - nessas hipóteses pode haver incidência de IPTU?  
+ 
+A presunção permanece, pois a qualquer momento em que a entidade que já tenha a imunidade conferida, ela poderá 
+empregar esses bens para o desenvolvimento de suas finalidades essenciais. Nesse sentido, os julgados abaixo: 
+ 
+- Imunidade e valor dos aluguéis 
+ 
+Súmula nº 724, STF. Ainda quando alugado a terceiros, permanece imune ao IPTU o imóvel pertencente a qualquer 
+das entidades referidas pelo art. 150, VI, c, da Constituição, desde que o valor dos aluguéis seja aplicado nas atividades 
+essenciais de tais entidades. 
+ 
+CONVOLAÇÃO NA 
+ 
+Súmula Vinculante nº 52, STF. Ainda quando alugado a terceiros, permanece imune ao IPTU o imóvel pertencente a 
+qualquer das entidades referidas pelo art. 150, VI, "c", da Constituição Federal, desde que o valor dos aluguéis seja 
+aplicado nas atividades para as quais tais entidades foram constituídas. 
+ 
+- Imunidade e imóvel temporariamente ocioso: 
+ 
+A imunidade tributária, prevista no art. 150, VI, c, da CF/1988, aplica-se aos bens imóveis, temporariamente ociosos, 
+de propriedade das instituições de educação e de assistência social sem fins lucrativos que atendam aos requisitos 
+legais. 
+[RE 767.332 RG, rel. min. Gilmar Mendes, j. 31-10-2013, P, DJE de 22-11-2013, Tema 693.] 
+ 
+A 1ª Turma, por maioria, negou provimento a recurso extraordinário em que discutido se imóvel não edificado 
+pertencente ao Serviço Social da Indústria - SESI estaria alcançado pela imunidade tributária. (...) Ponderou-se que, 
+caso já tivesse sido deferido o status de imune ao contribuinte, o afastamento dessa imunidade somente poderia 
+ocorrer mediante prova em contrário produzida pela administração tributária. Asseverou-se não ser possível 
+considerar que determinado imóvel destinar-se-ia a finalidade diversa da exigida pelo interesse público apenas pelo 
+fato de, momentaneamente, estar sem edificação ou ocupação. Assinalou-se que a qualquer momento poderia deixar 
+sua condição de imóvel vago.  
+(STF, RE 385091/DF, rel. Min. Dias Toffoli, 6.8.2013). 
+
+ 
+ 
+ 
+30 
+www.g7juridico.com.br 
+ 
+ 
+(FAURGS - 2022 / TJ-RS / Juiz de Direito) O estatuto social de uma instituição de educação sem fins lucrativos prevê 
+que ela poderá auferir receita decorrente da locação de imóveis. Para fins de aplicação da imunidade tributária das 
+instituições de educação e de assistência social sem fins lucrativos, prevista pelo art. 150, VI, ‘c’, da Constituição da 
+República Federativa do Brasil, de 5 de outubro de 1988 (CRFB/1988), é correto afirmar que o imóvel 
+ 
+A) é imune ao imposto sobre a propriedade predial e territorial urbana, desde que a instituição de educação sem fins 
+lucrativos não distribua qualquer parcela de seu patrimônio ou de sua renda, a qualquer título; desde que aplique 
+integralmente, no país, os seus recursos na manutenção dos seus objetivos sociais; e mantenha escrituração de suas 
+receitas e despesas em livros revestidos de formalidades capazes de assegurar sua exatidão. 
+B) não é imune ao imposto sobre a propriedade predial e territorial urbana, porque o art. 150, § 7º, da Constituição 
+da República Federativa do Brasil, de 5 de outubro de 1988 (CRFB/1988), e o art. 14, § 2º, do Código Tributário Nacional 
+(CTN) dispõem que a imunidade tributária das instituições de educação e de assistência social sem fins lucrativos 
+compreende somente o patrimônio relacionado com as suas finalidades essenciais. 
+C) é imune ao imposto sobre a propriedade predial e territorial urbana, desde que a instituição de educação sem fins 
+lucrativos não remunere seus dirigentes; desde que aplique integralmente, no país, os seus recursos na manutenção 
+dos seus objetivos sociais; e mantenha escrituração de suas receitas e despesas em livros revestidos de formalidades 
+capazes de assegurar sua exatidão. 
+D) é imune ao imposto sobre a propriedade predial e territorial urbana, desde que a instituição de educação sem fins 
+lucrativos não distribua qualquer parcela de seu patrimônio ou de sua renda, a qualquer título; e desde que aplique 
+integralmente, no país, os seus recursos na manutenção dos seus objetivos sociais. 
+E) não é imune ao imposto sobre a propriedade predial e territorial urbana, porque o fato de auferir receita de locação 
+significa que ela não pode ser qualificada no conceito de instituição de educação sem fins lucrativos. 
+ 
+GABARITO: A 
+ 
+- Imunidade em questão só para contribuinte de direito (e não para o contribuinte de fato): 
+ 
+Essa imunidade tributária somente se aplica quanto os quatro sujeitos do art. 150, inciso VI, “c”, da CF, apareçam na 
+relação jurídico tributária como contribuintes de direito. Esse último é o sujeito passivo da obrigação tributária. Se 
+aquelas quatro pessoas jurídicas de direito privado não aparecerem como contribuintes de direito, mas sim, 
+contribuintes de fato, não haverá imunidade.  
+ 
+Contribuinte de fato: é quem arca efetivamente com a carga tributária. Ex: Compro um carro – no preço final há 
+acréscimo de IPI e ICMS. A concessionária é a devedora dos tributos, o contribuinte de direito, mas repassa para o 
+
+ 
+ 
+ 
+31 
+www.g7juridico.com.br 
+ 
+consumidor tais valores, que será o contribuinte de fato. Nessas circunstâncias, se as pessoas jurídicas de direito 
+privado do art. 150, inciso VI, “c”, não figurarem como contribuintes de direito, mas como contribuintes de fato, não 
+haverá imunidade.   
+ 
+Imunidade do art. 150, VI, c, CF. Entidade beneficente de assistência social. ICMS. Aquisição de insumos e produtos no 
+mercado interno na qualidade de contribuinte de fato. Beneplácito reconhecido ao contribuinte de direito. 
+Repercussão econômica. Irrelevância. (...) "A imunidade tributária subjetiva aplica-se a seus beneficiários na posição 
+de contribuinte de direito, mas não na de simples contribuinte de fato, sendo irrelevante para a verificação da 
+existência do beneplácito constitucional a repercussão econômica do tributo envolvido." 
+[STF, RE 608.872, rel. min. Dias Toffoli, j. 23-2-2017, P, DJE de 27-9-2017, Tema 342.] 
+ 
+Cuidado, em suma: 
+ 
+* entidade contribuinte de direito: há imunidade; 
+* entidade contribuinte de fato (não figura na relação jurídico-tributária, mas arca com a carga tributária): não há 
+imunidade.  
+ 
+IMUNIDADE CULTURAL 
+ 
+LIVROS, JORNAIS E PERIÓDICOS E PAPEL DE IMPRESSÃO 
+ 
+- 
+também chamada pela doutrina de “imunidade cultural ou de imprensa”  
+ 
+- 
+Trata-se de uma imunidade objetiva ou real (incide sobre a coisa e não sobre a pessoa), ao contrário das 
+imunidades das três alíneas anteriores (que são pessoais ou subjetivas – onde o sujeito importa). Ex: o livro é 
+imune, mas não a editora; o jornal é imune, mas não o autor.  
+ 
+(i) Previsão: 
+ 
+Art. 150, CF. Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao Distrito 
+Federal e aos Municípios: 
+(...) VI - instituir impostos sobre: 
+(...) d) livros, jornais, periódicos e o papel destinado a sua impressão. 
+ 
+
+ 
+ 
+ 
+32 
+www.g7juridico.com.br 
+ 
+- Bibliografia básica às matérias ministradas na aula 7: Direito Tributário, Ricardo Alexandre, 18ª ed., Salvador: Ed. 
+JusPodivm, 2025, páginas 255-290. 
+ 
+ 

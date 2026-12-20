@@ -1,0 +1,898 @@
+DIREITO FINANCEIRO
+ROBERTO BALDACCI
+Aula 02
+
+DIREITO FINANCEIRO
+DESPESA PÚBLICA
+ROBERTO BALDACCI
+Para carreiras jurídicas
+
+DESPESA PÚBLICA — CONCEITO E DELIMITAÇÃO
+• Conceito amplo
+Toda saída de numerário do Estado: pagamentos orçamentários, restituições, depósitos, consignações e 
+demais fluxos financeiros.
+• Conceito técnico-orçamentário
+Despesa pública é a aplicação de recursos autorizada na LOA ou em créditos adicionais, destinada à 
+execução de ações governamentais.
+• Distinção indispensável
+Despesa orçamentária ≠ toda saída de caixa.
+Ingressos e saídas extraorçamentárias podem transitar pelo caixa sem integrar o orçamento.
+Base normativa
+Lei nº 4.320/1964: art. 3º; arts. 12 e 13; arts. 58 a 65.
+Ponto de prova
+despesa pública, em sentido estrito, exige autorização orçamentária
+dispêndio público é categoria financeira mais ampla
+WWW.G7JURIDICO.COM.BR
+
+2. DISPÊNDIO PÚBLICO: CATEGORIA MAIS AMPLA
+O conceito de dispêndio público é mais abrangente que o de despesa pública, englobando toda 
+saída de numerário do Estado.
+• Classificação dos dispêndios
+2.1 Dispêndio efetivo → implica redução do patrimônio líquido estatal
+Ex: pagamento de pessoal, aquisição de bens de consumo
+2.2 Dispêndio não efetivo (compensatório) → não altera o patrimônio líquido
+Ex: devolução de depósitos, pagamento de consignações
+CONSEQUÊNCIA TÉCNICA
+1) despesa orçamentária → em regra, dispêndio efetivo
+2) despesa extraorçamentária → tipicamente dispêndio compensatório
+WWW.G7JURIDICO.COM.BR
+
+3. DESPESAS ORÇAMENTÁRIAS E EXTRAORÇAMENTÁRIAS
+• 3.1 Despesa Orçamentária - É aquela que:
+integra a LOA ou créditos adicionais
+depende de autorização legislativa (CF, art. 167, I)
+segue os estágios legais de execução
+• 3.2 Despesa Extraorçamentária: Refere-se a saídas financeiras que:
+não constam da LOA
+não dependem de autorização legislativa
+decorrem de obrigações de restituição ou repasse
+• Principais despesas extraorçamentárias (alta incidência em prova)
+Devolução de cauções e garantias
+Restituição de depósitos judiciais
+Pagamento de consignações (ex: INSS retido)
+Devolução de saldos de convênios
+Restituição de receitas arrecadadas indevidamente
+Movimentações de fundos de terceiros
+Repasses vinculados a terceiros sem integração patrimonial
+WWW.G7JURIDICO.COM.BR
+
+4. CLASSIFICAÇÃO ECONÔMICA DA DESPESA
+Base: Lei nº 4.320/1964, arts. 12 e 13; MCASP 11ª edição
+4.1 DESPESAS CORRENTES
+São despesas destinadas à manutenção da máquina estatal, ao funcionamento dos serviços públicos e a 
+transferências sem formação direta de capital.
+Subcategorias da Lei 4.320/1964
+despesas de custeio: pessoal, material de consumo, serviços, manutenção administrativa
+transferências correntes: subvenções, benefícios, repasses correntes, previdência e assistência
+Leitura atual pelo MCASP
+Categoria econômica 3 — despesas correntes.
+Grupos: pessoal e encargos; juros e encargos; outras despesas correntes.
+Ponto de prova
+Despesa corrente não forma capital, mas pode ter impacto patrimonial e fiscal relevante.
+WWW.G7JURIDICO.COM.BR
+
+4.2 DESPESAS DE CAPITAL
+São despesas que contribuem para formação ou aquisição de bens de capital, aumento patrimonial, 
+redução de passivos ou transferências destinadas a investimento.
+Subcategorias da Lei 4.320/1964
+A) Investimentos
+obras públicas
+instalações e equipamentos
+material permanente
+constituição ou aumento de capital de empresas que não sejam comerciais ou financeiras
+B) Inversões financeiras
+aquisição de imóveis já em utilização
+aquisição de títulos representativos de capital de empresas em funcionamento
+constituição ou aumento de capital de empresas comerciais ou financeiras
+C) Transferências de capital
+repasses para investimento ou inversão financeira de outros entes ou entidades
+Ponto de prova
+Despesa de capital é central para a regra de ouro: CF, art. 167, III.
+WWW.G7JURIDICO.COM.BR
+
+5. CLASSIFICAÇÃO QUANTO À OBRIGATORIEDADE
+5.1 DESPESAS OBRIGATÓRIAS
+São despesas cuja execução decorre da Constituição, de lei ou de obrigação jurídica previamente 
+constituída.
+Exemplos de alta incidência
+pessoal ativo e inativo
+benefícios previdenciários e assistenciais
+serviço da dívida
+transferências constitucionais
+mínimos de saúde e educação
+precatórios e RPVs
+despesas obrigatórias de caráter continuado — LRF, art. 17
+Atualizações 2025/2026
+EC nº 136/2025 alterou o regime constitucional dos precatórios.
+LC nº 226/2026 pode gerar impactos em despesa de pessoal por contagem retroativa de tempo de 
+serviço.
+Ponto avançado
+Obrigatoriedade não elimina controle de legalidade, programação financeira, ordem de pagamento e 
+compatibilidade fiscal.
+WWW.G7JURIDICO.COM.BR
+
+5.2 DESPESAS DISCRICIONÁRIAS
+São despesas cuja execução depende de escolha administrativa, conforme conveniência, 
+oportunidade, planejamento, prioridades e disponibilidade fiscal.
+Características
+flexibilidade maior
+sujeição ordinária ao contingenciamento — LRF, art. 9º
+execução condicionada à programação financeira — LRF, art. 8º
+vinculadas à implementação de políticas públicas
+Exemplos
+investimentos novos, custeio administrativo reprogramável, convênios, projetos não iniciados, 
+obras com cronograma flexível.
+Ponto de prova
+Discricionariedade orçamentária não é liberdade absoluta: deve observar PPA, LDO, LOA, metas 
+fiscais, motivação e controle.
+WWW.G7JURIDICO.COM.BR
+
+LEITURA OBRIGATÓRIA — CONCEITO E CLASSIFICAÇÃO DA DESPESA
+BASE CONSTITUCIONAL E LEGAL
+• CF, arts. 165, §5º; 167, I e II; 169.
+• Lei nº 4.320/1964, arts. 3º, 4º, 12, 13 e 15.
+• Lei nº 4.320/1964, arts. 58 a 65: ciclo da despesa.
+• LRF, arts. 15 a 17: geração de despesa e despesa 
+obrigatória continuada.
+• LRF, arts. 19 a 23: limites de despesa com pessoal.
+• CF, arts. 198, §2º; 212; 212-A: mínimos constitucionais 
+vinculados.
+JURISPRUDÊNCIA / SÚMULAS
+• ADI 2.238/STF — estrutura constitucional da LRF e 
+limites fiscais nacionais.
+• ADI 4.167/STF — piso nacional do magistério e reflexo 
+em despesa obrigatória.
+• SV 37/STF — Judiciário não aumenta vencimentos de 
+servidores com fundamento em isonomia.
+• Tema 1.218/STF — observância do piso nacional do 
+magistério por Estados, DF e Municípios.
+WWW.G7JURIDICO.COM.BR
+
+6. ESTÁGIOS DA DESPESA ORÇAMENTÁRIA (BASE NORMATIVA CENTRAL: LEI Nº 4.320/1964, ARTS. 58 A 64)
+6.1 EMPENHO
+• 6.1.1 Conceito técnico aprofundado: Empenho é o ato 
+administrativo vinculado que reserva parcela da dotação 
+orçamentária e constitui obrigação potencial de 
+pagamento para o Estado, condicionada ao implemento 
+de requisitos fáticos e jurídicos posteriores (liquidação).
+Nos termos do art. 58 da Lei 4.320/64, o empenho:
+1º)  cria obrigação “pendente ou não de implemento de 
+condição”;
+2º) Torna a dotação indisponível.
+• 6.1.2 Natureza jurídica
+ato administrativo vinculado (não há discricionariedade 
+quanto à sua necessidade)
+ato constitutivo-condicionado (constitui obrigação 
+condicionada)
+ato contábil-jurídico híbrido (efeitos simultaneamente 
+jurídicos e orçamentários)
+• 6.1.3 Finalidades estruturais:
+Garantia de disciplina orçamentária → impede assunção 
+de obrigações sem cobertura financeira
+Reserva de dotação → evita dupla utilização do mesmo 
+crédito
+Instrumento de controle → permite rastreabilidade da 
+despesa pública
+WWW.G7JURIDICO.COM.BR
+
+6.1.4 EFEITOS JURÍDICOS DO EMPENHO
+O empenho produz efeitos relevantes:
+reserva parcela da dotação orçamentária
+impede sua utilização para outra finalidade
+formaliza a obrigação orçamentária
+gera expectativa juridicamente protegida ao credor
+permite controle contábil, fiscal e externo
+antecede liquidação e pagamento
+Correção técnica
+O empenho não gera, por si só, direito líquido ao pagamento.
+O direito exigível depende da liquidação regular da despesa.
+Ponto de prova
+Empenho = obrigação orçamentária potencial.
+Liquidação = verificação do direito do credor.
+Pagamento = saída financeira regular.
+WWW.G7JURIDICO.COM.BR
+
+6.1.5 OBRIGATORIEDADE DO EMPENHO
+Regra estrutural
+É vedada a realização de despesa sem prévio empenho.
+Fundamento: Lei nº 4.320/1964, art. 60.
+Função do empenho
+evita despesa sem dotação
+controla o saldo orçamentário
+vincula a despesa ao exercício
+permite controle interno, externo e contábil
+Integração com a LRF
+A despesa também deve observar:
+estimativa de impacto — arts. 16 e 17, quando exigida
+compatibilidade com PPA, LDO e LOA
+programação financeira e limitação de empenho — arts. 8º e 9º
+disponibilidade de caixa no final de mandato — art. 42
+Ponto crítico
+Sem empenho válido, não há despesa orçamentária regular.
+WWW.G7JURIDICO.COM.BR
+
+6.1.6 ORDENADOR DE DESPESA
+O empenho é praticado por autoridade competente denominada ordenador de 
+despesa.
+• Conceito
+Ordenador de despesa é o agente público que possui competência legal para:
+autorizar a despesa
+determinar o empenho
+ordenar o pagamento
+• Responsabilidade
+1) responde administrativamente, civilmente e penalmente
+2) sujeita-se ao controle dos Tribunais de Contas (CF, art. 71)
+WWW.G7JURIDICO.COM.BR
+
+6.1.7 DESFAZIMENTO DO EMPENHO: O EMPENHO PODE SER DESCONSTITUÍDO:
+a) Anulação → quando há ilegalidade
+Ex: despesa sem base contratual válida
+b) Cancelamento → quando desaparece o motivo da despesa
+Ex: contrato rescindido
+c) Redução (estorno parcial) → ajuste do valor empenhado
+• 6.1.8 Controle judicial do empenho - O Poder Judiciário pode exercer controle sobre o empenho, 
+especialmente quanto à: legalidade, finalidade, compatibilidade com devido processo 
+orçamentário.
+• Jurisprudência relevante
+O STF admite controle judicial de atos em matéria financeira, afirmando que atos orçamentários 
+não são imunes ao controle jurisdicional, embora haja deferência institucional ao Executivo.
+WWW.G7JURIDICO.COM.BR
+
+6.1.9 TIPOS DE EMPENHO (COM ANÁLISE FUNCIONAL)
+• a) Empenho ordinário
+→ valor previamente determinado
+→ execução imediata
+Exemplo: compra de equipamento com preço fixo
+• b) Empenho global
+→ cobre despesas contratuais de execução continuada
+Exemplo:
+I - contrato de limpeza por 12 meses
+II – Locação de imóvel por 2 anos
+III – Grandes Obras
+• c) Empenho por estimativa
+→ valor não previamente determinável
+Exemplo:
+I - contas de energia elétrica
+II - consumo de água
+WWW.G7JURIDICO.COM.BR
+
+LEITURA OBRIGATÓRIA — EMPENHO E ORDENADOR DE DESPESA
+BASE CONSTITUCIONAL E LEGAL
+• Lei nº 4.320/1964, arts. 58, 59, 60 e 61.
+• Lei nº 4.320/1964, arts. 62 a 65: liquidação e pagamento 
+como etapas posteriores.
+• CF, art. 167, I e II: vedação de despesa sem autorização 
+orçamentária.
+• LRF, arts. 8º e 9º: programação financeira e limitação de 
+empenho.
+• LRF, arts. 15, 16, 17 e 42: assunção de obrigação e final de 
+mandato.
+• CF, arts. 70 e 71: controle externo e responsabilidade do 
+gestor.
+JURISPRUDÊNCIA / SÚMULAS
+• ADI 2.238/STF — responsabilidade fiscal e conformação 
+constitucional da LRF.
+• ADI 4.048/STF — atos orçamentários e financeiros não 
+são imunes ao controle judicial.
+• Tema 899/STF — prescritibilidade do ressarcimento ao 
+erário fundado em decisão de Tribunal de Contas.
+• Súmula 347/STF — Tribunal de Contas pode apreciar 
+constitucionalidade no exercício de suas atribuições.
+WWW.G7JURIDICO.COM.BR
+
+6.2 SUPRIMENTO DE FUNDOS (REGIME ESPECIAL/ADIANTAMENTOS)
+• 6.2.1 Conceito técnico: Suprimento de fundos é o regime excepcional de execução de despesa 
+pública mediante entrega de numerário a servidor, para realização de despesas que não possam 
+seguir o procedimento ordinário.
+• 6.2.2 Explicação em linguagem simples
+É uma espécie de “adiantamento controlado”:
+→ o Estado entrega dinheiro a um servidor
+→ ele realiza pequenas despesas de execução imediata
+→ depois presta contas
+• 6.2.3 Base normativa: Lei 4.320/64, art. 68 e regulamentos administrativos (ex: D. 93.872/86)
+• 6.2.4 Finalidade
+Permitir a realização de despesas:
+de execução imediata;
+de pequeno valor;
+de difícil planejamento prévio.
+WWW.G7JURIDICO.COM.BR
+
+6.2.5 GESTÃO DO SUPRIMENTO DE FUNDOS
+O suprimento é:
+concedido por autoridade competente
+gerido por servidor responsável
+limitado a hipóteses excepcionais
+submetido à prestação de contas obrigatória
+Agente suprido
+O servidor que recebe o suprimento executa a despesa, conserva os comprovantes e presta 
+contas no prazo regulamentar.
+Cartão de pagamento
+O chamado “cartão corporativo” é instrumento de pagamento utilizado em regime de 
+suprimento de fundos, não verba livre do agente.
+Ponto de controle
+O cartão não afasta empenho, finalidade pública, limite de valor, documentação, transparência e 
+prestação de contas.
+WWW.G7JURIDICO.COM.BR
+
+6.2.7 LIMITES, RESTRIÇÕES E RESPONSABILIDADE
+O suprimento de fundos:
+possui limite de valor definido em regulamento
+é restrito a despesas específicas
+exige urgência, pequeno valor ou inviabilidade do procedimento ordinário
+não substitui licitação nem contratação regular
+É vedado para:
+despesas previsíveis de grande valor
+serviços permanentes
+fracionamento indevido de despesa
+burla ao processo normal de execução
+Uso indevido pode gerar:
+glosa
+dever de ressarcimento
+sanção administrativa
+responsabilização perante o Tribunal de Contas
+improbidade apenas se presentes os requisitos legais, especialmente dolo após a Lei 
+14.230/2021
+WWW.G7JURIDICO.COM.BR
+
+LEITURA OBRIGATÓRIA — SUPRIMENTO DE FUNDOS
+BASE CONSTITUCIONAL E LEGAL
+• Lei nº 4.320/1964, art. 68: regime de adiantamento.
+• Lei nº 4.320/1964, arts. 60 a 63: empenho e liquidação 
+também informam o regime especial.
+• CF, arts. 37, caput; 70; 71, II e VIII: legalidade, prestação 
+de contas e sanções.
+• LRF, art. 1º, §1º: ação planejada, transparente e 
+responsável.
+• Lei nº 14.133/2021, arts. 72 e 75: contratação direta e 
+vedação de burla ao procedimento regular.
+• Lei nº 8.429/1992, arts. 9º, 10 e 11, com redação da Lei nº 
+14.230/2021.
+JURISPRUDÊNCIA / SÚMULAS
+• Tema 899/STF — pretensão de ressarcimento fundada 
+em decisão de Tribunal de Contas é prescritível.
+• Tema 1.199/STF — Lei nº 14.230/2021 e exigência de dolo 
+para improbidade administrativa.
+• Súmula 347/STF — controle de constitucionalidade 
+incidental pelos Tribunais de Contas.
+• Sem súmula específica do STF/STJ exclusivamente 
+sobre suprimento de fundos.
+WWW.G7JURIDICO.COM.BR
+
+LIQUIDAÇÃO DA DESPESA PÚBLICA – 2º ESTÁGIO DO CICLO DA DESPESA
+(Base normativa: Lei nº 4.320/1964, art. 63)
+1. CONCEITO E FUNÇÃO SISTÊMICA
+A liquidação da despesa é a fase da execução orçamentária destinada a verificar o direito 
+adquirido pelo credor, tendo por base:
+o título jurídico que originou a obrigação
+a comprovação da prestação (bem entregue ou serviço executado)
+a apuração do valor devido
+Nos termos do art. 63 da Lei 4.320/64, a liquidação consiste na verificação do direito do credor, 
+com base nos títulos e documentos comprobatórios.
+Natureza jurídica:
+ato administrativo vinculado
+fase de controle material da despesa
+etapa que transforma a obrigação potencial (empenho) em obrigação certa, líquida e exigível
+WWW.G7JURIDICO.COM.BR
+
+2. QUEM REALIZA A LIQUIDAÇÃO
+A liquidação é realizada pela Administração Pública, por meio de agentes competentes 
+vinculados à unidade gestora da despesa.
+• Sujeitos envolvidos:
+1º) Servidor responsável pela conferência
+verifica execução contratual
+2º) Fiscal do contrato
+atesta a prestação (Lei 14.133/2021, art. 117 – referência complementar)
+3º) Setor contábil/financeiro
+formaliza a liquidação
+4º) Ordenador de despesa
+autoridade máxima responsável pela validação final
+• RESPONSABILIDADE
+A liquidação envolve responsabilidade:
+I - técnica (quem atesta)
+II - administrativa (ordenador)
+III - contábil (registro)
+WWW.G7JURIDICO.COM.BR
+
+3. COMO É FEITA A LIQUIDAÇÃO
+• Procedimento técnico: A liquidação exige a verificação cumulativa de três elementos:
+1. Origem da obrigação
+contrato
+empenho
+instrumento equivalente
+2. Cumprimento da prestação
+entrega do bem
+execução do serviço
+3. Exatidão do valor devido
+cálculo
+conferência de preços
+adequação ao contrato
+WWW.G7JURIDICO.COM.BR
+
+4. OBJETIVOS DA LIQUIDAÇÃO
+A liquidação cumpre funções estruturais essenciais:
+• a) Controle da legalidade material
+Verifica se a despesa:
+corresponde ao contrato
+respeita a lei
+• b) Proteção do erário
+Evita:
+pagamentos indevidos
+superfaturamento
+duplicidade
+• c) Garantia do equilíbrio fiscal
+Assegura que apenas obrigações legítimas avancem para pagamento.
+WWW.G7JURIDICO.COM.BR
+
+5. EFEITOS JURÍDICOS DA LIQUIDAÇÃO
+Quando concluída positivamente, a liquidação:
+verifica o direito do credor
+transforma a obrigação potencial em obrigação certa
+apura o valor devido
+habilita a despesa para pagamento
+permite classificar o gasto como processado
+Consequência prática
+Após a liquidação, o credor passa a ter crédito reconhecido pela Administração, respeitados:
+ordem administrativa, ordem cronológica quando aplicável, disponibilidade financeira e regras 
+legais de pagamento.
+Efeitos negativos
+Irregularidade, pendência documental, inexecução ou divergência de valor podem impedir a 
+liquidação total ou parcial.
+WWW.G7JURIDICO.COM.BR
+
+6. RELAÇÃO COM EMPENHO PROCESSADO E NÃO PROCESSADO
+• Empenho não processado → ainda não houve liquidação.
+I - obrigação não verificada
+II - alto risco de inconsistência
+• Empenho processado → já passou pela liquidação.
+I - obrigação reconhecida
+II - base para pagamento imediato
+WWW.G7JURIDICO.COM.BR
+
+7. GLOSAS NA LIQUIDAÇÃO
+7.1 CONCEITO: Glosa é o ato de rejeição total ou parcial de valores apresentados pelo credor, quando 
+identificada irregularidade, inconsistência ou descumprimento contratual.
+7.2 NATUREZA JURÍDICA: ato administrativo vinculado ao controle da despesa.
+7.3 QUEM REALIZA A GLOSA
+A glosa pode ser realizada por:
+fiscal do contrato
+comissão de medição
+setor técnico competente
+ordenador de despesa (validação final)
+7.4 HIPÓTESES MAIS COMUNS DE GLOSA
+Inexecução parcial do contrato
+Serviço prestado em desacordo com especificações
+Erro de medição (especialmente em obras)
+Cobrança indevida ou superfaturamento
+Ausência de documentação comprobatória
+Descumprimento de cláusulas contratuais
+WWW.G7JURIDICO.COM.BR
+
+7.6 EFEITOS DA GLOSA
+redução do valor a ser pago
+impedimento da liquidação integral
+eventual necessidade de correção pelo contratado
+CONSEQUÊNCIA PRÁTICA
+A despesa pode:
+ser parcialmente liquidada
+permanecer pendente
+ser rejeitada integralmente
+WWW.G7JURIDICO.COM.BR
+
+7.7 GLOSA E CANCELAMENTO DE EMPENHO
+• Situação parcial
+→ glosa parcial
+→ liquidação parcial do empenho
+• Situação total
+→ glosa total
+→ pode levar a:
+não liquidação
+cancelamento do empenho
+• FUNDAMENTO
+Se não há direito do credor:
+→ não há liquidação
+→ não há razão para manutenção do empenho
+WWW.G7JURIDICO.COM.BR
+
+8. PAGAMENTO
+É o 3º estágio da despesa pública.
+Consiste na entrega de numerário ao credor, após empenho e liquidação regulares.
+Requisitos básicos
+empenho válido
+liquidação regular
+ordem de pagamento
+disponibilidade financeira
+observância das regras de execução
+Correção técnica
+O pagamento não precisa ocorrer até 31 de dezembro.
+Se a despesa foi empenhada e não paga até o encerramento do exercício, poderá ser inscrita em 
+restos a pagar, desde que preenchidos os requisitos legais.
+Ponto de prova
+Pagamento sem liquidação regular gera risco de dano ao erário e responsabilização.
+WWW.G7JURIDICO.COM.BR
+
+LEITURA OBRIGATÓRIA — LIQUIDAÇÃO, GLOSA E PAGAMENTO
+BASE CONSTITUCIONAL E LEGAL
+• Lei nº 4.320/1964, arts. 62, 63, 64 e 65.
+• Lei nº 14.133/2021, arts. 117, 140 e 141: fiscalização, 
+recebimento e ordem cronológica.
+• CF, arts. 37, caput; 70; 71: legalidade, economicidade e 
+controle.
+• LRF, arts. 16, 17 e 42: regularidade fiscal da obrigação.
+• Lei nº 4.320/1964, art. 36: vínculo com restos a pagar 
+processados.
+• CF, art. 100: pagamento de débitos judiciais por 
+precatório ou RPV, quando aplicável.
+JURISPRUDÊNCIA / SÚMULAS
+• RE 870.947/STF — Tema 810: atualização de 
+condenações contra a Fazenda Pública.
+• REsp 1.495.146/STJ — Tema 905: índices de correção e 
+juros em condenações contra a Fazenda.
+• SV 17/STF — juros de mora no período constitucional de 
+pagamento de precatório.
+• Tema 899/STF — efeitos de decisões de Tribunais de 
+Contas e ressarcimento ao erário.
+WWW.G7JURIDICO.COM.BR
+
+RESTOS A PAGAR – VERSÃO AVANÇADA (NÍVEL MAGISTRATURA)
+(Base normativa central: Lei nº 4.320/1964, art. 36; e Lei de Responsabilidade Fiscal)
+1 CONCEITO E NATUREZA JURÍDICA
+Restos a pagar são as despesas orçamentárias empenhadas e não pagas até o encerramento do 
+exercício financeiro (31 de dezembro).
+→ Constituem mecanismo de continuidade da execução orçamentária, permitindo que 
+obrigações validamente assumidas ultrapassem o exercício financeiro.
+• Natureza jurídica
+prolongamento da execução orçamentária
+obrigação já constituída (ao menos em nível de empenho)
+não configuram nova despesa
+não violam o princípio da anualidade
+WWW.G7JURIDICO.COM.BR
+
+2 CLASSIFICAÇÃO DOS RESTOS A PAGAR
+• a) Restos a pagar processados
+→ despesas empenhadas e liquidadas, mas não pagas
+a. obrigação certa, líquida e exigível
+b. credor já cumpriu sua parte
+• b) Restos a pagar não processados
+→ despesas empenhadas, mas não liquidadas
+a. obrigação ainda não verificada
+b. depende da execução do contrato ou entrega
+WWW.G7JURIDICO.COM.BR
+
+3. REGRAS DE INSCRIÇÃO EM RESTOS A PAGAR
+Pressuposto básico
+Existência de empenho válido até 31/12.
+Requisitos materiais
+despesa regularmente empenhada
+obrigação juridicamente existente
+classificação correta: processado ou não processado
+observância das regras fiscais e da disponibilidade de caixa
+Restrição fundamental — LRF, art. 42
+Nos dois últimos quadrimestres do mandato, é vedado contrair obrigação de despesa que não 
+possa ser paga no exercício ou que não tenha disponibilidade de caixa.
+Consequência
+Inscrição irregular pode gerar infração fiscal, rejeição de contas, sanção administrativa e 
+responsabilização. Improbidade exige análise dos requisitos da Lei nº 8.429/1992, especialmente 
+dolo.
+WWW.G7JURIDICO.COM.BR
+
+4. INSCRIÇÃO E PAGAMENTO DOS RESTOS A PAGAR
+Competência
+A inscrição é realizada pela unidade responsável pela execução orçamentária, sob 
+responsabilidade do ordenador de despesa e dos setores contábil-financeiros.
+Procedimento
+1º verificar empenhos não pagos em 31/12
+2º classificar como processados ou não processados
+3º registrar contabilmente no encerramento do exercício
+4º controlar disponibilidade de caixa e vinculações
+Pagamento
+Ocorre no exercício seguinte, com base no empenho original, disponibilidade financeira, ordem 
+administrativa e regularidade da obrigação.
+Reempenho?
+Regra geral: não há novo empenho. O empenho original permanece como suporte do resto a 
+pagar.
+WWW.G7JURIDICO.COM.BR
+
+RESTOS A PAGAR – PROIBIÇÕES, RESTRIÇÕES E EXCEÇÕES (VERSÃO AVANÇADA)
+(Base: Lei nº 4.320/1964, art. 36; Lei de Responsabilidade Fiscal, especialmente art. 42)
+1. REGRA GERAL DE ADMISSIBILIDADE
+A inscrição em restos a pagar é admitida quando houver:
+I - despesa regularmente empenhada até 31/12
+II - obrigação juridicamente existente
+III - observância das regras fiscais (especialmente disponibilidade de caixa)
+2. PROIBIÇÕES ABSOLUTAS (NÚCLEO DURO)
+2.1 DESPESA SEM EMPENHO → VEDADO EM QUALQUER HIPÓTESE
+Fundamento: Lei 4.320, art. 60
+não há restos a pagar sem empenho
+inscrição sem empenho = nulidade
+WWW.G7JURIDICO.COM.BR
+
+3. INSCRIÇÃO SEM DISPONIBILIDADE DE CAIXA
+Fundamento central
+LRF, art. 42.
+Vedação
+Nos últimos dois quadrimestres do mandato, é proibido contrair obrigação que:
+I — não possa ser paga no exercício; ou
+II — não tenha disponibilidade de caixa suficiente.
+Interpretação avançada
+A vedação alcança:
+empenho irregular
+inscrição indevida em restos a pagar
+postergação artificial de despesas
+transferência irresponsável de obrigações ao sucessor
+Sujeito ativo
+Aplica-se ao titular do Poder ou órgão autônomo e aos ordenadores responsáveis pela assunção da 
+obrigação.
+Ponto de prova
+O problema não é o resto a pagar em si, mas a obrigação sem lastro financeiro.
+WWW.G7JURIDICO.COM.BR
+
+RESTOS A PAGAR EM FINAL DE MANDATO
+Regra
+São admissíveis, desde que:
+haja empenho regular
+exista obrigação válida
+haja disponibilidade de caixa, quando exigida
+seja respeitado o art. 42 da LRF
+Ponto crítico
+O final de mandato não proíbe automaticamente restos a pagar.
+A vedação recai sobre obrigação sem capacidade de pagamento ou sem disponibilidade de caixa.
+Não se deve inscrever
+despesa extraorçamentária
+despesa sem empenho
+obrigação inexistente, prescrita ou extinta
+empenho cancelado
+despesa sem execução mínima
+Atualização
+LC nº 212/2025 criou o art. 41-A da LRF, com reação fiscal contra insuficiência de caixa a partir de 2027.
+WWW.G7JURIDICO.COM.BR
+
+REGIME ORÇAMENTÁRIO DA DESPESA
+Competência orçamentária × caixa financeiro
+Regra da Lei nº 4.320/1964
+Pertencem ao exercício financeiro as despesas nele legalmente empenhadas — art. 35, II.
+Sentido técnico
+A despesa orçamentária é apropriada no exercício do empenho, ainda que a liquidação ou o 
+pagamento ocorram posteriormente.
+Não confundir
+regime orçamentário da despesa: critério do empenho
+regime financeiro de caixa: saída efetiva de numerário
+regime contábil patrimonial: reconhecimento conforme normas contábeis aplicáveis
+Ponto de prova
+Restos a pagar existem justamente porque a despesa pertence ao exercício do empenho, mas o 
+pagamento pode ocorrer em exercício posterior.
+WWW.G7JURIDICO.COM.BR
+
+DESPESAS DE EXERCÍCIOS ANTERIORES — DEA
+Conceito
+Despesas relativas a exercícios encerrados que não foram pagas nem regularmente mantidas como 
+restos a pagar.
+Base normativa
+Lei nº 4.320/1964, art. 37.
+Hipóteses clássicas
+despesa cujo crédito existia, mas não foi processada na época própria
+restos a pagar cancelados, com direito do credor ainda vigente
+compromissos reconhecidos após o encerramento do exercício
+Regime
+exigem dotação própria no orçamento atual
+dependem de reconhecimento administrativo
+exigem novo empenho no exercício em que serão pagas
+não podem servir para mascarar falhas deliberadas de execução
+Ponto de prova
+DEA não é sinônimo de resto a pagar.
+WWW.G7JURIDICO.COM.BR
+
+LEITURA OBRIGATÓRIA — RESTOS A PAGAR E EXERCÍCIOS ANTERIORES
+BASE CONSTITUCIONAL E LEGAL
+• Lei nº 4.320/1964, arts. 35, II; 36; 37; 38.
+• Lei nº 4.320/1964, arts. 58 a 65: empenho, liquidação e 
+pagamento.
+• LRF, arts. 8º, 9º e 42: programação, limitação e 
+disponibilidade de caixa.
+• LRF, art. 41-A: reação fiscal a insuficiência de caixa 
+persistente.
+• CF, art. 100: precatórios e RPVs.
+• CF, arts. 165 a 169: sistema orçamentário e limites.
+JURISPRUDÊNCIA / SÚMULAS
+• ADI 2.238/STF — validade estrutural da LRF e limites à 
+gestão fiscal irresponsável.
+• ADI 6.357/STF — flexibilização fiscal excepcional em 
+situação extraordinária.
+• RE 870.947/STF — Tema 810: reflexos financeiros em 
+condenações da Fazenda.
+• STJ, Tema 905 — atualização monetária e juros contra a 
+Fazenda Pública.
+WWW.G7JURIDICO.COM.BR
+
+CODIFICAÇÃO DA DESPESA — NATUREZA DA DESPESA
+Base técnica: MCASP 11ª edição e Portarias STN/SOF
+Finalidade
+A codificação da despesa pública permite:
+padronizar a identificação do gasto
+consolidar contas públicas nacionais
+controlar execução orçamentária e fiscal
+comparar dados entre entes federativos
+alimentar RREO, RGF, Siconfi e demonstrativos fiscais
+Estrutura mínima da natureza da despesa
+Categoria econômica + grupo de natureza + modalidade de aplicação + elemento de despesa.
+Formato usual
+C.G.MM.EE
+Exemplo: 3.3.90.30
+3 = corrente | 3 = outras correntes | 90 = aplicação direta | 30 = material de consumo
+Ponto de prova
+A codificação é operacional, mas tem função jurídica de controle e transparência.
+WWW.G7JURIDICO.COM.BR
+
+CODIFICAÇÃO — LEITURA PRÁTICA
+Estrutura mínima — 6 dígitos
+C.G.MM.EE
+C — categoria econômica
+3: despesas correntes
+4: despesas de capital
+G — grupo de natureza da despesa
+1 pessoal e encargos
+2 juros e encargos da dívida
+3 outras despesas correntes
+4 investimentos
+5 inversões financeiras
+6 amortização da dívida
+MM — modalidade de aplicação
+Indica se a aplicação é direta, transferência a outro 
+ente, consórcio, entidade privada etc.
+EE — elemento de despesa
+Identifica o objeto do gasto: material, serviço, obras, 
+equipamentos, pessoal, indenizações.
+Desdobramento facultativo
+7º e 8º dígitos podem detalhar subelemento.
+WWW.G7JURIDICO.COM.BR
+
+LEITURA OBRIGATÓRIA — CODIFICAÇÃO E NATUREZA DA DESPESA
+BASE CONSTITUCIONAL E LEGAL
+• Lei nº 4.320/1964, arts. 12 e 13: classificação econômica.
+• Lei nº 4.320/1964, arts. 85 a 89: contabilidade pública e 
+evidenciação.
+• LRF, arts. 48 e 48-A: transparência da gestão fiscal.
+• LRF, arts. 52 a 55: RREO e RGF.
+• CF, art. 70: fiscalização contábil, financeira, 
+orçamentária, operacional e patrimonial.
+• Normas STN/SOF: MCASP, MDF e classificação por 
+natureza da despesa.
+JURISPRUDÊNCIA / SÚMULAS
+• ADPF 854/STF — transparência material, 
+rastreabilidade e controle democrático da despesa.
+• ADI 2.238/STF — responsabilidade fiscal e 
+demonstrativos de controle.
+• Súmula 347/STF — função de controle pelos Tribunais 
+de Contas.
+• Sem súmula específica do STF/STJ sobre codificação 
+contábil da despesa.
+WWW.G7JURIDICO.COM.BR
+
+CONTINGENCIAMENTO — ESTUDO AVANÇADO
+Base: LRF, arts. 8º e 9º; CF, arts. 165 e 167; LC 200/2023
+Conceito
+Contingenciamento é a limitação de empenho e de movimentação financeira usada para adequar a 
+execução da despesa às metas fiscais quando houver risco de frustração de receita ou descumprimento 
+de resultado.
+Duas dimensões
+I — limitação de empenho: impede assunção de novas obrigações.
+II — limitação financeira: restringe desembolso e pagamento.
+Atualização
+No regime fiscal sustentável, a execução deve ser lida em conjunto com metas fiscais, limites de despesa 
+primária, programação financeira e avaliações bimestrais.
+Ponto de prova
+Contingenciamento não é corte definitivo de dotação; é instrumento de gestão da execução.
+WWW.G7JURIDICO.COM.BR
+
+2. FUNDAMENTOS NORMATIVOS DO CONTINGENCIAMENTO
+1. LRF, art. 8º
+Exige programação financeira e cronograma mensal de desembolso.
+2. LRF, art. 9º
+Diante de frustração de receita ou risco de descumprimento das metas, os Poderes e órgãos 
+autônomos devem promover limitação de empenho e movimentação financeira.
+3. LDO
+Define critérios, prioridades, despesas ressalvadas e metodologia de limitação.
+4. LC 200/2023
+Integra o contingenciamento ao regime fiscal sustentável, especialmente metas de resultado 
+primário e limite de crescimento da despesa primária.
+5. CF, arts. 165 e 167
+Fornecem a estrutura do sistema orçamentário e suas vedações.
+Ponto crítico
+O contingenciamento deve ser motivado, proporcional e transparente.
+WWW.G7JURIDICO.COM.BR
+
+QUANDO SE APLICA E SOBRE QUAIS DESPESAS INCIDE
+Pressupostos
+1º frustração de receita ou risco fiscal aferido periodicamente.
+2º risco de descumprimento das metas fiscais da LDO.
+3º necessidade de compatibilizar execução orçamentária e financeira.
+Incidência ordinária
+Prioritariamente sobre despesas discricionárias.
+Despesas tipicamente alcançadas
+custeio administrativo reprogramável
+contratos passíveis de ajuste de cronograma
+investimentos não iniciados
+obras e equipamentos com execução flexível
+convênios e transferências discricionárias
+Ponto de prova
+Limitação de empenho não pode ser usada para descumprir obrigações constitucionais ou 
+legais indisponíveis.
+WWW.G7JURIDICO.COM.BR
+
+DESPESAS NÃO ALCANÇADAS OU COM PROTEÇÃO
+A LRF, a Constituição e a LDO protegem determinados gastos contra contingenciamento amplo.
+Núcleo duro
+pessoal e encargos sociais
+benefícios previdenciários e assistenciais
+serviço da dívida
+transferências constitucionais
+precatórios e RPVs
+mínimos constitucionais de saúde e educação
+Atenção
+A proteção não significa ausência de gestão. Pode haver reprogramação administrativa, controle de 
+legalidade e ajuste de cronograma, sem supressão do piso ou da obrigação.
+Atualizações relevantes
+EC nº 136/2025 alterou o regime dos precatórios.
+Leis complementares recentes criaram hipóteses específicas de tratamento fiscal excepcional para certas 
+despesas.
+Ponto de prova
+Obrigatória não significa ilimitada; discricionária não significa imune a direitos fundamentais.
+WWW.G7JURIDICO.COM.BR
+
+JUDICIALIZAÇÃO E DESPESA PÚBLICA
+Premissa estrutural
+O Judiciário não elabora o orçamento nem substitui a Administração na formulação ordinária de políticas 
+públicas.
+Mas pode intervir quando houver:
+omissão estatal grave
+deficiência relevante de serviço público
+violação de direito fundamental
+proteção do mínimo existencial
+ilegalidade orçamentária ou administrativa
+Tema 698/STF — tese de referência
+A intervenção judicial em políticas públicas de direitos fundamentais, quando há ausência ou deficiência 
+grave do serviço, não viola a separação de poderes.
+Diretriz atual
+Em regra, o Judiciário deve indicar a finalidade a ser alcançada e exigir plano ou meios adequados, 
+evitando substituir integralmente a Administração.
+WWW.G7JURIDICO.COM.BR
+
+RESERVA DO POSSÍVEL × MÍNIMO EXISTENCIAL
+Teses essenciais para concursos
+I — reserva do possível não pode ser alegada genericamente.
+II — o Estado deve demonstrar impossibilidade concreta, com dados orçamentários e financeiros.
+III — mínimo existencial possui proteção reforçada.
+IV — a decisão judicial deve considerar efeitos sistêmicos, igualdade, planejamento e impacto 
+orçamentário.
+Jurisprudência estrutural
+RE 592581/STF: possibilidade de intervenção judicial para assegurar condições mínimas em 
+estabelecimentos prisionais.
+Tema 698/STF: preferência por decisões estruturais, planos de ação e meios adequados de 
+implementação.
+Ponto de prova
+Controle judicial da despesa pública é possível, mas deve ser tecnicamente responsável e 
+institucionalmente deferente.
+WWW.G7JURIDICO.COM.BR
+
+LEITURA OBRIGATÓRIA — CONTINGENCIAMENTO E JUDICIALIZAÇÃO
+BASE CONSTITUCIONAL E LEGAL
+• CF, arts. 2º, 5º, XXXV; 37; 165; 167; 196; 205.
+• LRF, arts. 8º e 9º: programação financeira e limitação de 
+empenho.
+• LRF, arts. 4º, 48 e 48-A: metas, riscos fiscais e 
+transparência.
+• LC nº 200/2023: regime fiscal sustentável e metas 
+fiscais.
+• CF, arts. 198, §2º; 212; 212-A: pisos e vinculações imunes a 
+supressão ordinária.
+• Lei nº 12.527/2011: transparência fiscal e controle social.
+JURISPRUDÊNCIA / SÚMULAS
+• Tema 698/STF — intervenção judicial em políticas 
+públicas quando há ausência ou deficiência grave de 
+serviço.
+• RE 592.581/STF — Tema 220: obras em presídios para 
+assegurar direitos fundamentais.
+• ADPF 854/STF — orçamento, transparência e 
+rastreabilidade da despesa pública.
+• SV 37/STF — limite institucional do Judiciário em 
+matéria de despesa com pessoal.
+WWW.G7JURIDICO.COM.BR

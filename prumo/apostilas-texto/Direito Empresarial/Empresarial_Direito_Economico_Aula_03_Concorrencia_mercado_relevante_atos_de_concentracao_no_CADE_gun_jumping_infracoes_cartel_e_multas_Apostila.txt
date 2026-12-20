@@ -1,0 +1,1218 @@
+ 
+ 
+ 
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+DISCIPLINAS COMPLEMENTARES 
+DIREITO ECONÔMICO 
+FERNANDO OLIVEIRA  
+AULA 3 
+________________________________________________________________________________ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+Tema: Direito de Concorrência  
+ 
+Sumário 
+Mercado relevante 
+Quais as possíveis decisões do CADE e como essa decisão é tomada? 
+Gun Jumping 
+Ato de concentração e instituições financeiras (mercados regulados) 
+Síntese do procedimento 
+Controle de Condutas 
+Tipos de processos 
+Âmbito de aplicação subjetivo 
+Responsabilidade solidária empresa/dirigente 
+Grupo econômico 
+Desconsideração da personalidade jurídica 
+Responsabilidade por outros ilícitos 
+Responsabilidade objetiva 
+Caracterização da infração à ordem econômica 
+Regra da razão x regra per se 
+Por objeto x Por efeitos 
+Condutas colusivas ou coordenadas (cartel) 
+Condutas unilaterais 
+Multas 
+Penas complementares 
+Prescrição 
+ARDC e Lei 14.470/2022 
+Medida preventiva 
+Acordos administrativos do antitruste 
+Leniência 
+Termo de Compromisso de Cessação (TCC) 
+Acordo em Controle de Concentração (ACC) 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+BLOCO 01 
+ 
+Índice do bloco  
+ 
+• 
+Mercado relevante 
+• 
+Quais as possíveis decisões do CADE e como essa decisão é tomada? 
+• 
+Gun Jumping 
+• 
+Ato de concentração e instituições financeiras (mercados regulados) 
+• 
+Síntese do procedimento 
+ 
+Mercado relevante 
+ 
+A definição de mercado relevante é fundamental para a atuação do CADE, tanto no controle de 
+estruturas quanto no controle de condutas. Essa definição possui duas dimensões essenciais: a 
+dimensão do produto, que consiste em identificar qual bem ou serviço está em análise; e a dimensão 
+geográfica, que delimita o espaço em que consumidores e fornecedores interagem para a oferta e 
+a aquisição desse produto ou serviço. 
+ 
+“A delimitação do Mercado Relevante é o processo de identificação do conjunto de agentes 
+econômicos (consumidores e produtores) que efetivamente reagem e limitam as decisões 
+referentes a estratégias de preços, quantidades, qualidade (entre outras) da empresa resultante da 
+operação. (...) Na definição do Mercado Relevante, serão consideradas as dimensões produto e 
+geográfica” (Guia do CADE de concentração horizontal). 
+ 
+Dimensão produto: Sob a ótica da demanda, a dimensão do produto do Mercado Relevante 
+compreende bens e serviços considerados, pelo consumidor, substituíveis entre si devido a suas 
+características, preços e utilização. Para auferir essa substitutibilidade, examina-se a possibilidade 
+de os consumidores desviarem sua demanda para outros produtos. 
+ 
+Dimensão geográfica: A dimensão geográfica refere-se à área em que as empresas ofertam seus 
+produtos ou que os consumidores buscam mercadorias (bens ou serviços) dentro da qual um 
+
+ 
+ 
+ 
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+monopolista conseguirá, lucrativamente, impor elevações de preços significativas. Local, regional, 
+nacional e internacional. 
+ 
+Quais as possíveis decisões do CADE e como essa decisão é tomada? 
+ 
+As operações podem ser  
+(i) 
+Aprovadas sem restrições,  
+(ii) 
+Aprovadas com restrições (remédios)  
+o Remédios comportamentais – determinam condutas aos agentes econômicos 
+(difícil monitoramento) 
+o Remédios estruturais – determinam uma operação para mudança de estrutura 
+(fácil monitoramento) 
+(iii) 
+Reprovadas. Pode ainda ser firmado um ACC (Vide art. 124 do RI-CADE - Acordo de 
+Controle de Concentrações). 
+ 
+No regime da Lei 12.529/2011, quando a SG entende pela aprovação do AC sem restrições, o 
+superintendente decide singularmente (o TADE atua se houver recurso ou avocação). Quando a SG 
+entende pela reprovação ou aprovação com restrições do AC, o superintendente faz uma 
+impugnação e submete o caso ao TADE para julgamento. 
+ 
+Art. 57.  Concluídas as instruções complementares de que tratam o inciso II do art. 54 e o art. 56 
+desta Lei, a Superintendência-Geral:  
+I - proferirá decisão aprovando o ato sem restrições;   
+II - oferecerá impugnação perante o Tribunal, caso entenda que o ato deva ser rejeitado, aprovado 
+com restrições ou que não existam elementos conclusivos quanto aos seus efeitos no mercado.   
+ 
+Art. 65.  No prazo de 15 (quinze) dias contado a partir da publicação da decisão da Superintendência-
+Geral que aprovar o ato de concentração, na forma do inciso I do caput do art. 54 e do inciso I 
+do caput do art. 57 desta Lei:  
+I - caberá recurso da decisão ao Tribunal, que poderá ser interposto por terceiros interessados ou, 
+em se tratando de mercado regulado, pela respectiva agência reguladora;  
+
+ 
+ 
+ 
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+II - o Tribunal poderá, mediante provocação de um de seus Conselheiros e em decisão 
+fundamentada, avocar o processo para julgamento ficando prevento o Conselheiro que 
+encaminhou a provocação. 
+ 
+Gun Jumping 
+ 
+O termo “gun jumping” tem origem na expressão “queima de largada”. 
+ 
+No sistema brasileiro de defesa da concorrência, adota-se o modelo de análise prévia, segundo o 
+qual as empresas devem notificar o CADE antes de consumar determinada operação, que somente 
+poderá ser implementada após sua aprovação. 
+ 
+Quando os agentes econômicos realizam, total ou parcialmente, a operação antes da apreciação e 
+decisão do CADE, configura-se a prática ilícita conhecida como gun jumping. 
+ 
+Como consequência, o ato será considerado nulo. Todo ato de concentração sujeito à notificação 
+obrigatória que venha a ser consumado sem a análise prévia do CADE é nulo de pleno direito, nos 
+termos da lei. Nessa hipótese, o CADE poderá, a qualquer tempo, reexaminar a operação e aplicar 
+as penalidades cabíveis 
+ 
+Art. 88 (...). 
+§ 3o. Os atos que se subsumirem ao disposto no caput deste artigo não podem ser consumados 
+antes de apreciados, nos termos deste artigo e do procedimento previsto no Capítulo II do Título VI 
+desta Lei, sob pena de nulidade, sendo ainda imposta multa pecuniária, de valor não inferior a R$ 
+60.000,00 (sessenta mil reais) nem superior a R$ 60.000.000,00 (sessenta milhões de reais), a ser 
+aplicada nos termos da regulamentação, sem prejuízo da abertura de processo administrativo, nos 
+termos do art. 69 desta Lei. 
+ 
+“Esta seção busca estabelecer diretrizes sucintas em relação a tipos de atividades empresariais 
+relacionadas a concentrações econômicas que gerem preocupações envolvendo gun jumping. Essas 
+atividades podem ser separadas em três grandes grupos: (i) trocas de informações entre os agentes 
+econômicos envolvidos em um determinado ato de concentração (ex.: estratégias de marketing, 
+
+ 
+ 
+ 
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+planos de aquisições futuras etc.); (ii) definição de cláusulas contratuais que regem a relação entre 
+agentes econômicos (ex.: cláusulas que permitam a ingerência direta de uma parte sobre aspectos 
+estratégicos dos negócios da outra); e (iii) atividades das partes antes e durante a implementação 
+do ato de concentração (ex.: desenvolvimento de estratégicas conjuntas de vendas ou marketing 
+de produtos que configurem unificação da gestão, desenvolvimento conjunto de produtos, 
+indicação de membros em órgão de deliberação etc.)”. 
+Fonte: guia do CADE 
+ 
+Ato de concentração e instituições financeiras 
+ 
+Este ponto específico tem por objetivo relembrar um quiproquó que existiu entre CADE e BACEN 
+sobre a análise de atos de concentração envolvendo instituições financeiras. A confusão remonta 
+ao início dos anos 2000 e apenas em 2018 teve uma solução, digamos, mais robusta. É importante 
+ficar por dentro do assunto. 
+ 
+No início dos anos 2000, o CADE, ao analisar o Ato de Concentração 08012.002381/2001-23, 
+verificou, nos documentos ali acostados, que havia ocorrido uma operação não notificada, que seria 
+a aquisição do controle do Banco de Crédito Nacional S.A. - BCN pelo Banco Bradesco, e determinou 
+que o ato de concentração fosse apresentado. As instituições financeiras se insurgiram contra essa 
+determinação, ao argumento central de que atos de concentração envolvendo instituições 
+financeiras deveriam apenas ser notificados ao BACEN, não ao CADE. Alegavam em defesa desta 
+tese o art. 192 da Constituição Federal, as disposições da Lei 4.595/64 e o Parecer GM-20 da AGU, 
+aprovado pelo Presidente da República, portanto vinculativo, em tese, para a Administração Pública 
+Federal. 
+ 
+Esse parecer data de 2001 e concluiu, analisando a querela entre CADE e BACEN, “pela competência 
+privativa do Banco Central do Brasil para analisar e aprovar os atos de concentração de instituições 
+integrantes do sistema financeiro nacional, bem como para regular as condições de concorrência 
+entre instituições financeiras e aplicar-lhes as penalidades cabíveis”. 
+ 
+Segundo CADE, nos termos da então Lei de defesa da concorrência (8.884/1994, mas o raciocínio se 
+aplica para a atual), a autarquia detinha a última palavra, no âmbito do Poder Executivo para decidir 
+
+ 
+ 
+ 
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+sobre questões concorrenciais, bem como que não havia qualquer exceção, para as instituições 
+financeiras, de apresentação de atos de concentração à autoridade de defesa da concorrência, que 
+ficaria responsável pelos aspectos concorrenciais da operação, restando ao BACEN deliberar sobre 
+os aspectos regulatórios próprios do setor financeiro. Portanto, deveria haver uma 
+complementaridade de atribuições. 
+ 
+Essa discussão chegou ao Judiciário em 2002, no caso BCN-BRADESCO aqui mencionado, e o TRF1, 
+por maioria, deu razão ao CADE. Em 2010, desta vez no STJ (REsp 1094218/DF, Rel. Ministra ELIANA 
+CALMON), por maioria, as instituições financeiras ganham o Recurso Especial. Em síntese, segundo 
+o tribunal, em havendo conflito de atribuições entre CADE e BACEN, solução deveria ocorrer pelo 
+princípio da especialidade. 
+ 
+Dessa decisão, houve a interposição de Recurso Extraordinário para o STF (nº 664189), ainda 
+pendente de julgamento, sob a relatoria atualmente do Ministro Nunes Marques. 
+ 
+No final de 2018, CADE e BACEN assinam ato normativo conjunto para tentar por fim ao problema 
+(Ato Normativo Conjunto nº 01, de 10 de dezembro de 2018), adotando a tese da 
+complementaridade. Em síntese, os atos de concentração econômica de instituições financeiras 
+deverão ser submetidos tanto ao BACEN quanto ao CADE, que os examinarão de forma 
+independente, em processos próprios, observados os prazos e condições previstos na legislação que 
+disciplina a atuação de cada uma das autarquias (vide art. 2º). E existe uma possibilidade 
+excepcional de o BACEN aprovar unilateralmente os atos de concentração quando “aspectos de 
+natureza prudencial indiquem haver riscos relevantes e iminentes à solidez e à estabilidade do 
+Sistema Financeiro Nacional” (vide art. 6º). 
+ 
+Assim, hoje, de certa maneira está sedimentado o entendimento de que as instituições financeiras 
+devem apresentar seus atos de concentração tanto ao BACEN, quanto ao CADE que, dentre de suas 
+esferas de atribuição, irão analisar as operações. O BACEN, questões regulatórias atinentes ao 
+sistema financeiro, enquanto o CADE avaliará aspectos concorrenciais.  
+ 
+Aliás, a regra geral para todos os mercados regulados é que o CADE analise os atos de concentração, 
+conforme disposto no art. 26, §1º, da Lei 13.848/2019 (Lei da Agências Reguladoras Federais). 
+
+ 
+ 
+ 
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+ 
+Síntese do Procedimento 
+ 
+ 
+ 
+BLOCO 02 
+ 
+Índice do bloco  
+ 
+• 
+Controle de Condutas 
+• 
+Tipos de processos 
+• 
+Âmbito de aplicação subjetivo 
+• 
+Responsabilidade solidária empresa/dirigente 
+• 
+Grupo econômico 
+• 
+Desconsideração da personalidade jurídica 
+• 
+Responsabilidade por outros ilícitos 
+• 
+Responsabilidade objetiva 
+• 
+Caracterização da infração à ordem econômica 
+ 
+Controle de Condutas 
+ 
+O controle de condutas é um dos três papéis importantes realizados pelo SBDC (condutas, 
+estruturas e advocacia da concorrência).  
+
+ 
+ 
+ 
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+ 
+De maneira geral, as condutas são divididas em dois grandes grupos: unilaterais (abuso de posição 
+dominante) e coordenadas (colusivas). 
+ 
+O cartel é a principal conduta coordenada, mas não a única. 
+ 
+A responsabilidade aqui estudada se refere à da esfera administrativa, em que a principal sanção 
+é a multa (existem outras). 
+ 
+Podem ser punidas pessoas físicas e pessoas jurídicas. 
+ 
+Tipos de processos 
+ 
+Art. 48. Esta Lei regula os seguintes procedimentos administrativos instaurados para prevenção, 
+apuração e repressão de infrações à ordem econômica: 
+I - procedimento preparatório de inquérito administrativo para apuração de infrações à ordem 
+econômica; 
+II - inquérito administrativo para apuração de infrações à ordem econômica; 
+III - processo administrativo para imposição de sanções administrativas por infrações à ordem 
+econômica; 
+IV - processo administrativo para análise de ato de concentração econômica; 
+V - procedimento administrativo para apuração de ato de concentração econômica; e 
+VI - processo administrativo para imposição de sanções processuais incidentais (vide arts. 39 a 44 
+da Lei 12.529/2011). 
+ 
+Os dois primeiros incisos (I e II) tratam de processos inquisitorial, de arrecadação probatória e sem 
+contraditório estabelecido.  
+ 
+Âmbito de aplicação subjetivo  
+ 
+Art. 31.  Esta Lei aplica-se às pessoas físicas ou jurídicas de direito público ou privado, bem como a 
+quaisquer associações de entidades ou pessoas, constituídas de fato ou de direito, ainda que 
+
+ 
+ 
+ 
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+temporariamente, com ou sem personalidade jurídica, mesmo que exerçam atividade sob regime 
+de monopólio legal.  
+ 
+A intenção do legislador foi ampliar ao máximo o âmbito de aplicação subjetivo das sanções de 
+direito da concorrência. 
+ 
+Responsabilidade solidária empresa/dirigente 
+ 
+Art. 32, “as diversas formas de infração da ordem econômica implicam a responsabilidade da 
+empresa e a responsabilidade individual de seus dirigentes ou administradores, solidariamente”. 
+ 
+Responsabilidade solidária grupo econômico 
+ 
+O art. 33 prevê que “serão solidariamente responsáveis as empresas ou entidades integrantes de 
+grupo econômico, de fato ou de direito, quando pelo menos uma delas praticar infração à ordem 
+econômica”. 
+ 
+O intuito do legislador foi o de conferir maior efetividade na apuração de infração à ordem 
+econômica, tendo-se em vista o suposto benefício auferido pelas demais empresas do grupo 
+econômico. 
+ 
+Desconsideração da personalidade jurídica 
+ 
+O art. 34 prevê que “a personalidade jurídica do responsável por infração da ordem econômica 
+poderá ser desconsiderada quando houver da parte deste abuso de direito, excesso de poder, 
+infração da lei, fato ou ato ilícito ou violação dos estatutos ou contrato social”. O parágrafo único 
+complementa: “a desconsideração também será efetivada quando houver falência, estado de 
+insolvência, encerramento ou inatividade da pessoa jurídica provocados por má administração”. 
+ 
+Aplica-se a teoria menor para a desconsideração da personalidade jurídica, semelhante ao que 
+dispõe o CDC.  
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+Responsabilidade por outros ilícitos 
+ 
+Segundo o art. 35, “a repressão das infrações da ordem econômica não exclui a punição de outros 
+ilícitos previstos em lei”. 
+ 
+Assim, se a conduta também for tipificada como crime, como aqueles disciplinados na Lei 8.137/90 
+(crimes contra a ordem tributária, econômica e contra as relações de consumo) e no antigo art. 90 
+da Lei 8.666/93 (cartel em licitações, revogado pelo atual art. 337-F do Código Penal, inserido pela 
+Lei 14.133/2021), o agente responderá penalmente também, sem que isso configure bis in idem. 
+ 
+Há debate doutrinário sobre o tema. Parte da doutrina sustenta que, quando a pessoa física é 
+punida pelo CADE e, posteriormente, pelo Poder Judiciário, na esfera penal, pelo crime de cartel, 
+ocorreria hipótese de bis in idem. Contudo, esse não é o entendimento consagrado na legislação, 
+que expressamente autoriza a responsabilização tanto na esfera administrativa quanto na penal. 
+ 
+Responsabilidade objetiva 
+ 
+O caput do art. 36 começa assim: “constituem infração da ordem econômica, independentemente 
+de culpa (...)”. Impõe-se, portanto, a responsabilidade objetiva da pessoa que comete infração à 
+ordem econômica, sendo dispensável a análise da sua culpabilidade, salvo para aplicação de 
+penalidade ao dirigente ou administrador de pessoa jurídica infratora (art. 37, inciso III). 
+ 
+A aplicação de penalidades contra “administrador, direta ou indiretamente responsável pela 
+infração cometida”, só pode ser determinada “quando comprovada sua culpa ou dolo” (art. 37, 
+inciso III). Por isso se diz que a responsabilidade da empresa é objetiva, mas a responsabilidade da 
+pessoa física ocupante de cargo de direção é subjetiva. 
+ 
+Caracterização da infração à ordem econômica 
+ 
+Art. 36. Constituem infração da ordem econômica, independentemente de culpa, os atos sob 
+qualquer forma manifestados, que tenham por objeto ou possam produzir os seguintes efeitos, 
+ainda que não sejam alcançados:  
+
+ 
+ 
+ 
+ 
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+I - limitar, falsear ou de qualquer forma prejudicar a livre concorrência ou a livre iniciativa;  
+II - dominar mercado relevante de bens ou serviços;  
+III - aumentar arbitrariamente os lucros; e  
+IV - exercer de forma abusiva posição dominante.  
+ 
+Assim, embora a lei descreva uma série de condutas anticoncorrenciais (art. 36, § 3º), a simples 
+prática delas não é suficiente para a caracterização da infração, sendo imprescindível que a conduta 
+produza ou possa produzir os efeitos mencionados ou, ainda, tenha por objeto. Vale ressaltar ainda 
+que a lei não exige a produção de efeitos concretos, bastando que a conduta tenha por objeto ou 
+possa produzir os efeitos listados. 
+ 
+Lembrar: quanto ao inciso II (‘dominar mercado relevante de bens ou serviços’), o § 1º diz que “a 
+conquista de mercado resultante de processo natural fundado na maior eficiência de agente 
+econômico em relação a seus competidores não caracteriza o ilícito previsto no inciso II do caput 
+deste artigo”. 
+ 
+Caracterização da infração à ordem econômica (Poder Econômico, Poder de Mercado e Posição 
+Dominante). 
+ 
+A potencialidade de efeitos está relacionada à existência de poder econômico (do inglês, market 
+power, daí também denominado em português de “poder de mercado”). Tanto a doutrina, quando 
+a jurisprudência do CADE se consolidou no sentido de que o poder econômico é condição 
+necessária para caracterização das infrações à ordem econômica.  
+ 
+Eduardo Gaban e Juliana Domingues, após conceituar poder econômico, com base na definição da 
+Comunidade Europeia, como “o poder que permite ao agente agir de forma independente e com 
+indiferença com relação aos comportamentos dos demais agentes, em razão da ausência de 
+concorrência”, afirmam: “A questão a ser refletida é quando o poder de mercado de um agente 
+econômico passa a ser suficientemente grande a ponto de configurar uma posição dominante, ou 
+um suposto ‘poder de monopólio’. Veja-se que ‘posição dominante’ é uma construção jurídica que 
+vai indicar a linha tênue que separa um poder de mercado aceitável daquele que pode prejudicar a 
+concorrência”. 
+
+ 
+ 
+ 
+ 
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+ 
+Parte da doutrina defende que há uma gradação entre poder de mercado e posição dominante. 
+Nessa perspectiva, a posição dominante representaria um plus, isto é, um grau mais elevado de 
+poder econômico, suficiente para caracterizar infração à ordem econômica. Por outro lado, há 
+corrente doutrinária que não estabelece distinção entre os dois conceitos, tratando-os como 
+equivalentes 
+ 
+Hoje prevê o §2º do art. 36 da Lei 12.529/2011: “presume-se posição dominante sempre que uma 
+empresa ou grupo de empresas for capaz de alterar unilateral ou coordenadamente as condições 
+de mercado ou quando controlar 20% (vinte por cento) ou mais do mercado relevante, podendo 
+este percentual ser alterado pelo Cade para setores específicos da economia”. 
+ 
+Considerando a legislação, porém, é possível considerar poder de mercado e posição dominante 
+expressões sinônimas.  
+ 
+BLOCO 03 
+ 
+Índice do bloco  
+ 
+• 
+Regra da razão x regra per se 
+• 
+Por objeto x Por efeitos 
+• 
+Condutas colusivas ou coordenadas (cartel) 
+• 
+Condutas unilaterais 
+• 
+Multas 
+ 
+Ilicitude: regra da razão x regra per se 
+ 
+São regras de instrução probatória. 
+ 
+Quanto à caracterização da ilicitude da conduta, predomina no Brasil a regra da razão em 
+detrimento da regra per se. Assim, a mera prática da conduta prevista em lei não é suficiente para 
+condenação por infração à ordem econômica. É preciso avaliar racionalmente os benefícios e 
+
+ 
+ 
+ 
+ 
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+prejuízos da conduta no mercado, os seus efeitos anticoncorrenciais e seus efeitos em prol da 
+eficiência e produtividade.  
+ 
+Influência da experiência norte-americana. 
+ 
+“(...) esses critérios (...) não são a rigor antagônicos, mas complementares; (...) o critério de 
+avaliação pela ‘rule of reason’ é, na verdade, o critério geral por excelência, já que consiste em 
+ponderar os reais ou potenciais efeitos anticompetitivos, e, portanto, anti-eficiência, de um ato ou 
+conduta, com seus possíveis efeitos pró-eficiência – que em princípio sempre podem existir –, tendo 
+em vista determinar seus efeitos líquidos em termos de eficiência. Por sua vez, o critério per se a 
+rigor não elimina a análise de efeitos pró-eficiência compensatórios, apenas a considera 
+desnecessária em face da evidência teórica, estatística e jurisprudencial de que determinadas 
+situações de mercado – certas condutas restritivas, como o cartel em particular – não geram 
+normalmente benefícios relevantes, de forma que sua condenação per se não ocasionará injustiças 
+senão excepcionalmente, permitindo em contrapartida uma substancial economia de meios 
+materiais, intelectuais e processuais de levar a análise e o julgamento desses casos até o fim” (João 
+Luiz Pondé, Jorge Fagundes e Mario Luiz Possas em Política de Defesa da Concorrência e Práticas 
+Restritivas Verticais). 
+ 
+Ilicitude: por objeto x por efeitos 
+ 
+Experiência Europeia (Tratado sobre funcionamento da União Europeia, arts. 101 e 102), que tem 
+dispositivos distintos para tratar dos acordos ilícitos e das condutas unilaterais. Nesse sentido, nos 
+ilícitos por objeto, a ilicitude deriva do próprio objeto do acordo, que será considerado ilegal, 
+mesmo que não gere efeitos negativos no mercado (os efeitos não são necessários para configurar 
+o ilícito). Nos ilícitos por efeitos, por outro lado, examina-se os efeitos da conduta no mercado. 
+ 
+Em síntese, a regra da razão e a regra per se para a caracterização do ilícito antitruste têm base na 
+experiência norte-americana e, embora se assemelhem ao ilícito por efeitos e por objeto, 
+respectivamente, da experiência europeia, tem uma ligeira diferença: no ilícito por objeto, a 
+conduta é punida pela sua simples existência, independentemente da produção de efeitos (não são 
+
+ 
+ 
+ 
+ 
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+exigidos), enquanto no ilícito per se presume-se que esses efeitos existam (são exigidos), mas eles 
+não precisam ser demonstrados pela autoridade.  
+ 
+Apesar de muita discussão doutrinária sobre o enquadramento dessas classificações no Brasil, o 
+CADE tem aplicado a regra per se (ou por objeto) para condenações de cartel (sobretudo cartéis de 
+preço e em licitação). 
+ 
+Atenção. STJ anula multa aplicada à Gerdau no caso Cartel dos Vergalhões em 2022 (REsp 
+1.979.138). 
+ 
+Condutas colusivas ou coordenadas - cartel 
+ 
+Art. 36, § 3º. As seguintes condutas, além de outras, na medida em que configurem hipótese 
+prevista no caput deste artigo e seus incisos, caracterizam infração da ordem econômica:  
+I - acordar, combinar, manipular ou ajustar com concorrente, sob qualquer forma:  
+a) os preços de bens ou serviços ofertados individualmente;  
+b) a produção ou a comercialização de uma quantidade restrita ou limitada de bens ou a prestação 
+de um número, volume ou frequência restrita ou limitada de serviços;  
+c) a divisão de partes ou segmentos de um mercado atual ou potencial de bens ou serviços, 
+mediante, dentre outros, a distribuição de clientes, fornecedores, regiões ou períodos;  
+d) preços, condições, vantagens ou abstenção em licitação pública;  
+II - promover, obter ou influenciar a adoção de conduta comercial uniforme ou concertada entre 
+concorrentes; (...) 
+ 
+O rol do dispositivo é exemplificativo.  
+ 
+Algumas classificações de cartéis: 
+ 
+(i) Cartéis hard-core/clássicos, nos quais há institucionalização e perenidade; 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+(ii) Cartéis soft-core/difusos, nos quais há coordenação com objetivo similar ao do cartel 
+clássico, mas realizada de forma eventual e/ou reativa a um acontecimento externo ou 
+oportunidade que afeta os membros do cartel; 
+ 
+(iii) Cartéis em licitação, quando os agentes econômicos combinam uma oferta no processo 
+licitatório, mitigando a concorrência;  
+ 
+(iv) Cartéis hub-and-spoke, nos quais um agente centraliza informações e organiza o conluio, 
+sem que as demais partes se comuniquem diretamente. Agentes integrados verticalmente. 
+Amanda Athayde: “Cartéis hub-and-spoke, também chamados de "coordenação de A, B e 
+C", dizem respeito à situação em que informações sobre preços são passadas entre duas ou 
+mais empresas que operam no mesmo nível da cadeia de produção/distribuição (entre B e 
+C) por meio de um parceiro contratual comum operando a um nível diferente da 
+produção/distribuição (A). Nesta configuração, passam a existir acordos horizontais entre 
+os que operam no mesmo nível, facilitado pela empresa atuante no outro nível da cadeia.  
+ 
+Cartel de compra (mimetiza um monopsônio) e cartel de venda (monopólio) – os dois tipos de cartel 
+são ilícitos. 
+ 
+Condutas colusivas ou coordenadas - cartel 
+ 
+Cartel clássico (Segundo a OCDE, Recomendação de 01/07/2019, que reitera o conceito 
+estabelecido desde 1998) 
+ 
+Hard core cartels refers to anticompetitive agreements, concerted practices or arrangements by 
+actual or potential competitors to agree on prices, make rigged bids (collusive tenders), establish 
+output restrictions or quotas, or share or divide markets by, for example, allocating customers, 
+suppliers, territories, or lines of commerce. (...) 
+ 
+RECOMMENDS that Adherents make hard core cartels illegal regardless of the existence of proof of 
+actual adverse effects on markets, and design their anti-cartel laws, policies and enforcement 
+practices with a view to ensuring that they halt and deter hard core cartels and provide effective 
+
+ 
+ 
+ 
+ 
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+compensation for cartel victims, in accordance with their legal frameworks, institutional set up and 
+procedural safeguards. 
+ 
+Condutas unilaterais 
+  
+Art. 36, § 3º. As seguintes condutas, além de outras, na medida em que configurem hipótese 
+prevista no caput deste artigo e seus incisos, caracterizam infração da ordem econômica: (...) 
+IX - impor, no comércio de bens ou serviços, a distribuidores, varejistas e representantes preços de 
+revenda, descontos, condições de pagamento, quantidades mínimas ou máximas, margem de lucro 
+ou quaisquer outras condições de comercialização relativos a negócios destes com terceiros;  
+X - discriminar adquirentes ou fornecedores de bens ou serviços por meio da fixação diferenciada 
+de preços, ou de condições operacionais de venda ou prestação de serviços;  
+XI - recusar a venda de bens ou a prestação de serviços, dentro das condições de pagamento normais 
+aos usos e costumes comerciais; (...) 
+XIII - destruir, inutilizar ou açambarcar matérias-primas, produtos intermediários ou acabados, 
+assim como destruir, inutilizar ou dificultar a operação de equipamentos destinados a produzi-los, 
+distribuí-los ou transportá-los; (...) 
+XV - vender mercadoria ou prestar serviços injustificadamente abaixo do preço de custo; (...) 
+XVIII - subordinar a venda de um bem à aquisição de outro ou à utilização de um serviço, ou 
+subordinar a prestação de um serviço à utilização de outro ou à aquisição de um bem; e  
+XIX - exercer ou explorar abusivamente direitos de propriedade industrial, intelectual, tecnologia ou 
+marca. 
+ 
+O dumping, no âmbito do comércio internacional, ocorre quando um país exporta determinado 
+produto para o Brasil a um preço inferior ao praticado em seu próprio mercado interno. Esse tipo 
+de prática não é analisado pelo CADE, mas sim pelos órgãos de defesa comercial. O CADE, por sua 
+vez, examina condutas de preço predatório, que constituem prática distinta: trata-se da venda de 
+produtos abaixo do custo, com a finalidade de eliminar concorrentes e, posteriormente, elevar os 
+preços de forma anticompetitiva. 
+ 
+Multas 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+O art. 37, I, estabelece a pena aplicável às empresas.  
+ 
+Duas mudanças se destacam em comparação com a lei anterior: o percentual da multa e a base de 
+cálculo. Antes a multa era de 1% a 30% do faturamento total, e agora a multa é de 0,1% a 20% do 
+faturamento bruto obtido no ramo da atividade empresarial em que ocorreu a infração.  
+ 
+Além disso, o texto ressalta que a multa nunca será inferior à vantagem auferida, quando for 
+possível sua estimação. 
+ 
+O inciso II do art. 37 estabelece pena para quem não exerce atividade empresarial. O inciso abrange, 
+por exemplo, pessoas físicas que não exercem função de administrador (como prepostos e 
+empregados) e pessoas jurídicas que não tem faturamento (como associações e entidades de 
+classe). Não sendo possível utilizar o critério do faturamento bruto, a lei prevê um montante variável 
+em dinheiro (entre R$ 50.000,00 a R$ 2.000.000.000,00). 
+ 
+BLOCO 04 
+ 
+Índice do bloco  
+ 
+• 
+Penas complementares 
+• 
+Prescrição 
+• 
+ARDC e Lei 14.470/2022. 
+• 
+Medida preventiva 
+ 
+Penas complementares 
+ 
+Art. 38. Sem prejuízo das penas cominadas no art. 37 desta Lei, quando assim exigir a gravidade dos 
+fatos ou o interesse público geral, poderão ser impostas as seguintes penas, isolada ou 
+cumulativamente: 
+I - a publicação, em meia página e a expensas do infrator, em jornal indicado na decisão, de extrato 
+da decisão condenatória, por 2 (dois) dias seguidos, de 1 (uma) a 3 (três) semanas consecutivas; 
+
+ 
+ 
+ 
+ 
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+II - a proibição de contratar com instituições financeiras oficiais e participar de licitação tendo por 
+objeto aquisições, alienações, realização de obras e serviços, concessão de serviços públicos, na 
+administração pública federal, estadual, municipal e do Distrito Federal, bem como em entidades 
+da administração indireta, por prazo não inferior a 5 (cinco) anos; 
+III - a inscrição do infrator no Cadastro Nacional de Defesa do Consumidor; (...) 
+IV - a recomendação aos órgãos públicos competentes para que: 
+a) seja concedida licença compulsória de direito de propriedade intelectual de titularidade do 
+infrator, quando a infração estiver relacionada ao uso desse direito; 
+b) não seja concedido ao infrator parcelamento de tributos federais por ele devidos ou para que 
+sejam cancelados, no todo ou em parte, incentivos fiscais ou subsídios públicos; 
+V - a cisão de sociedade, transferência de controle societário, venda de ativos ou cessação parcial 
+de atividade; 
+VI - a proibição de exercer o comércio em nome próprio ou como representante de pessoa jurídica, 
+pelo prazo de até 5 (cinco) anos; e 
+VII - qualquer outro ato ou providência necessários para a eliminação dos efeitos nocivos à ordem 
+econômica. 
+ 
+Ressalta-se a possibilidade de questionamento quanto à constitucionalidade do inciso VII, uma vez 
+que ele admite a aplicação de atos ou providências não expressamente previstos em lei, 
+configurando hipótese de sanção em aberto. Apesar dessa controvérsia, o CADE tem aplicado o 
+referido dispositivo. 
+ 
+Prescrição 
+ 
+Prescrição da pretensão punitiva (Lei 9.873/1999, art. 1º, §2º, e Lei 12.529/2011, art. 46 e §§): 
+Prescreve em 05 anos, contados da data da prática do ilícito (ou cessada a prática). Nos casos de 
+cartel, a prescrição reger-se-á pelo prazo previsto na lei penal (12 anos). 
+ 
+Prescrição intercorrente (Lei 9.873/1999, art. 1º, §1º e art. 2º, inciso II; Lei 12.529/2011, art. 46, 
+§3º): Processo administrativo paralisado por mais de 03 anos, podendo ser interrompida por 
+“qualquer ato inequívoco que importe apuração dos fatos”. 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+Art. 46.  Prescrevem em 5 (cinco) anos as ações punitivas da administração pública federal, direta e 
+indireta, objetivando apurar infrações da ordem econômica, contados da data da prática do ilícito 
+ou, no caso de infração permanente ou continuada, do dia em que tiver cessada a prática do ilícito. 
+§ 1º Interrompe a prescrição qualquer ato administrativo ou judicial que tenha por objeto a 
+apuração da infração contra a ordem econômica mencionada no caput deste artigo, bem como a 
+notificação ou a intimação da investigada.  
+§ 2º Suspende-se a prescrição durante a vigência do compromisso de cessação ou do acordo em 
+controle de concentrações.  
+§ 3º Incide a prescrição no procedimento administrativo paralisado por mais de 3 (três)anos, 
+pendente de julgamento ou despacho, cujos autos serão arquivados de ofício ou mediante 
+requerimento da parte interessada, sem prejuízo da apuração da responsabilidade funcional 
+decorrente da paralisação, se for o caso.  
+ 
+Da ação civil de reparação de danos concorrenciais (“ARDCs” – mudanças da Lei 14.470/2022) 
+ 
+Em 2017, um trabalho, premiado pelo IBRAC-TIM 2017, constatou que, em um período de 22 anos 
+(1995 a 31 de agosto de 2017), foram identificadas apenas 69 ações com pedido de reparação por 
+dano moral e/ou material causado por cartel. 
+ 
+Baixo volume de ações possivelmente em decorrência da: (i) ausência de cultura de reivindicação 
+de danos por consumidores, (ii) incerteza quanto ao prazo prescricional e (iii) dificuldade de 
+comprovação e mensuração do dano no ilícito concorrencial. 
+ 
+Prazo do CC art. 206, §, inciso V (Art. 206. Prescreve: [...] § 3 o Em três anos: [...] V – a pretensão de 
+reparação civil); ou do CDC (Art. 27. Prescreve em cinco anos a pretensão à reparação pelos danos 
+causados por fato do produto ou do serviço prevista na Seção II deste Capítulo, iniciando-se a 
+contagem do prazo a partir do conhecimento do dano e de sua autoria)?? 
+ 
+Foram inseridos parágrafos no art. 47 (o qual trata da ação individual ou coletiva para cessação da 
+prática e reparação dos danos sofridos) que, na ordem, preveem: o “double damage”, possibilidade 
+de ressarcimento em dobro; que os signatários de leniência e TCC apenas respondem pelos danos 
+
+ 
+ 
+ 
+ 
+ 
+ 
+20 
+www.g7juridico.com.br 
+ 
+diretamente causados; a necessidade de se demonstrar o repasse do sobrepreço, o qual não pode 
+ser presumido, para fins de ressarcimento.  
+ 
+O art. 46-A, inserido na Lei 12.529/2011, parece ser o mais importante, para fins de segurança 
+jurídica. Ele estabelece que não correrá prescrição durante inquérito ou processo administrativo no 
+âmbito do CADE, bem como a pretensão prescreve em 5 (cinco) anos, contados da ciência 
+inequívoca do ilícito, assim considerada a publicação do julgamento final pelo CADE. Ainda, foi 
+inserido o art. 47-A, o qual prevê expressamente que a decisão do CADE pode ser considerada para 
+fins de concessão de tutela de evidência. 
+ 
+Ações follow on e stand alone. 
+ 
+As ações follow on são aquelas que se valem da instrução probatória já realizada pela autoridade 
+concorrencial competente, aproveitando-se de suas conclusões para buscar a reparação de danos. 
+Já as ações stand alone são propostas de forma independente, com produção probatória própria, 
+ainda que a autoridade não tenha investigado ou decidido sobre o caso. 
+ 
+No tocante à prescrição, quando inexistente investigação administrativa, a discussão permanece, 
+mas atualmente com contornos mais claros, considerando o prazo de cinco anos, contado a partir 
+da prática do ilícito. 
+ 
+Art. 46-A. Quando a ação de indenização por perdas e danos originar-se do direito previsto no art. 
+47 desta Lei, não correrá a prescrição durante o curso do inquérito ou do processo administrativo 
+no âmbito do Cade.   (Incluído pela Lei nº 14.470, de 2022) 
+§ 1º Prescreve em 5 (cinco) anos a pretensão à reparação pelos danos causados pelas infrações à 
+ordem econômica previstas no art. 36 desta Lei, iniciando-se sua contagem a partir da ciência 
+inequívoca do ilícito.   (Incluído pela Lei nº 14.470, de 2022) 
+§ 2º Considera-se ocorrida a ciência inequívoca do ilícito por ocasião da publicação do julgamento 
+final do processo administrativo pelo Cade.   (Incluído pela Lei nº 14.470, de 2022) 
+ 
+Art. 47.  Os prejudicados, por si ou pelos legitimados referidos no art. 82 da Lei no 8.078, de 11 de 
+setembro de 1990, poderão ingressar em juízo para, em defesa de seus interesses individuais ou 
+
+ 
+ 
+ 
+ 
+ 
+ 
+21 
+www.g7juridico.com.br 
+ 
+individuais homogêneos, obter a cessação de práticas que constituam infração da ordem 
+econômica, bem como o recebimento de indenização por perdas e danos sofridos, 
+independentemente do inquérito ou processo administrativo, que não será suspenso em virtude do 
+ajuizamento de ação.  
+§ 1º Os prejudicados terão direito a ressarcimento em dobro pelos prejuízos sofridos em razão de 
+infrações à ordem econômica previstas nos incisos I e II do § 3º do art. 36 desta Lei, sem prejuízo 
+das sanções aplicadas nas esferas administrativa e penal.   (Incluído pela Lei nº 14.470, de 2022) 
+§ 2º Não se aplica o disposto no § 1º deste artigo aos coautores de infração à ordem econômica que 
+tenham celebrado acordo de leniência ou termo de compromisso de cessação de prática cujo 
+cumprimento tenha sido declarado pelo Cade, os quais responderão somente pelos prejuízos 
+causados aos prejudicados. (Incluído pela Lei nº 14.470, de 2022) 
+§ 3º Os signatários do acordo de leniência e do termo de compromisso de cessação de prática são 
+responsáveis apenas pelo dano que causaram aos prejudicados, não incidindo sobre eles 
+responsabilidade solidária pelos danos causados pelos demais autores da infração à ordem 
+econômica.   (Incluído pela Lei nº 14.470, de 2022) 
+§ 4º Não se presume o repasse de sobrepreço nos casos das infrações à ordem econômica previstas 
+nos incisos I e II do § 3º do art. 36 desta Lei, cabendo a prova ao réu que o alegar.   (Incluído pela Lei 
+nº 14.470, de 2022) 
+ 
+Art. 47-A. A decisão do Plenário do Tribunal referida no art. 93 desta Lei é apta a fundamentar a 
+concessão de tutela da evidência, permitindo ao juiz decidir liminarmente nas ações previstas no 
+art. 47 desta Lei. (Incluído pela Lei nº 14.470, de 2022) 
+ 
+Da medida preventiva (liminar do controle de conduta) 
+ 
+Art. 84. Em qualquer fase do inquérito administrativo para apuração de infrações ou do processo 
+administrativo para imposição de sanções por infrações à ordem econômica, poderá o Conselheiro-
+Relator ou o Superintendente-Geral, por iniciativa própria ou mediante provocação do Procurador-
+Chefe do Cade, adotar medida preventiva, quando houver indício ou fundado receio de que o 
+representado, direta ou indiretamente, cause ou possa causar ao mercado lesão irreparável ou de 
+difícil reparação, ou torne ineficaz o resultado final do processo. 
+
+ 
+ 
+ 
+ 
+ 
+ 
+22 
+www.g7juridico.com.br 
+ 
+§ 1º Na medida preventiva, determinar-se-á a imediata cessação da prática e será ordenada, quando 
+materialmente possível, a reversão à situação anterior, fixando multa diária nos termos do art. 39 
+desta Lei. 
+§ 2º Da decisão que adotar medida preventiva caberá recurso voluntário ao Plenário do Tribunal, 
+em 5 (cinco) dias, sem efeito suspensivo. 
+ 
+Obs. Há também “liminar” no processo de análise de ato de concentração, vide §1º do art. 59: “O 
+Conselheiro-Relator poderá autorizar, conforme o caso, precária e liminarmente, a realização do ato 
+de concentração econômica, impondo as condições que visem à preservação da reversibilidade da 
+operação, quando assim recomendarem as condições do caso concreto”. 
+ 
+BLOCO 05 
+ 
+Índice do bloco  
+ 
+• 
+Acordos administrativos do antitruste 
+• 
+Leniência 
+• 
+Termo de Compromisso de Cessação (TCC) 
+• 
+Acordo em Controle de Concentração (ACC) 
+ 
+Acordos administrativos do antitruste 
+ 
+Característica do direito administrativo é a ampla consensualidade, o que não afasta a necessidade 
+de estabelecimento de limites à atividade consensual da Administração Pública. Dessa forma, a 
+ordem mais adequada para trabalhar a viabilidade de a Administração transacionar não é 
+propriamente a identificação do objeto da consensualidade, mas, sim, o que não pode ser 
+transacionado pela Administração. A princípio, não há objeto que não possa ser transacionado no 
+âmbito do direito administrativo, ressalvados os casos em que, por expressa previsão normativa 
+seja defeso à Administração negociar sobre determinado direito, como no exemplo já mencionado 
+da lei de improbidade administrativa (trabalho escrito em 2010, antes das mudanças que permitem 
+a negociação em improbidade). Mesmo as prerrogativas públicas, em especial a prerrogativa 
+imperativa, podem ser negociadas pela Administração com os administrados diretamente 
+
+ 
+ 
+ 
+ 
+ 
+ 
+23 
+www.g7juridico.com.br 
+ 
+interessados no provimento final, dado o correspondente caráter instrumental (...) Direitos 
+pecuniários, potestade sancionadora e atos autorizativos são, portanto, exemplos de objetos 
+plenamente transacionáveis pelo Poder Público - Juliana Bonacorsi de Palma. 
+ 
+Quanto à supremacia do interesse público, o ato consensual pode, ele próprio, ser considerado o 
+interesse público perseguido pelo Estado. A funcionalidade do princípio da supremacia corresponde 
+à legitimação da limitação a direitos individuais, bem como à conferência de prerrogativas 
+exorbitantes ao Estado, de forma que essa função não impede a celebração de acordos pela 
+Administração, em uma representação da célebre expressão “quem pode o mais, pode o menos”. 
+ 
+Em relação à indisponibilidade do interesse público, para facilitar a análise, convém realizar aqui 
+uma divisão quanto ao objeto da indisponibilidade: (i) da finalidade legal; (ii) do dever de agir da 
+Administração; (iii) das competências administrativas, dentre elas as prerrogativas públicas. 
+ 
+Quanto à (i) indisponibilidade da finalidade legal, competiria ao administrador tão somente 
+conformar a sua atividade funcional à satisfação do interesse público depreendido do comando 
+legal. Ocorre que, nos casos dos acordos aqui debatidos, é o próprio legislador que expressamente 
+faculta a possibilidade de firmá-los, indicando que ali está presente o interesse público legal. 
+ 
+Quanto ao (ii) dever de agir, exige-se que a autoridade adote medidas para a satisfação do interesse 
+público, de forma que a sua inação ou sua ação extemporânea violam o princípio. Novamente, não 
+se verifica confronto aqui entre a consensualidade e a indisponibilidade do interesse público, 
+porquanto a celebração de acordos implica uma atitude comissiva da Administração, e não omissiva. 
+Não há que se falar em inércia ou demora em agir na defesa do interesse público. 
+ 
+Por fim, no que atine à (iii) indisponibilidade das prerrogativas públicas, que impediria a renúncia 
+total ou parcial da Administração de seus poderes, também não parece que haja empecilho para 
+adoção dos instrumentos consensuais. O poder-dever de sancionar do Estado é meramente 
+instrumental às finalidades públicas. Essas finalidades, onde não está compreendida a suposta 
+finalidade repressora do Estado, podem ser satisfeitas de diversas maneiras, seja por meio de 
+mecanismos notadamente imperativos, seja por mecanismos consensuais, sobretudo quando 
+previstos em lei. 
+
+ 
+ 
+ 
+ 
+ 
+ 
+24 
+www.g7juridico.com.br 
+ 
+ 
+Acordo de Leniência 
+ 
+No âmbito do controle de condutas, o acordo de leniência é celebrado entre o CADE e a pessoa 
+física ou jurídica que tenha participado de ilícito concorrencial. Por meio dele, o participante 
+compromete-se a cessar a prática ilícita, colaborar com as investigações, identificar outros 
+envolvidos e apresentar provas relevantes. 
+ 
+Em contrapartida, pode obter benefícios como a redução significativa da penalidade ou, em certos 
+casos, a extinção da punibilidade, a depender do grau de colaboração e do momento em que o 
+acordo é firmado. 
+ 
+Art. 86. O Cade, por intermédio da Superintendência-Geral, poderá celebrar acordo de leniência, 
+com a extinção da ação punitiva da administração pública ou a redução de 1 (um) a 2/3 (dois terços) 
+da penalidade aplicável, nos termos deste artigo, com pessoas físicas e jurídicas que forem autoras 
+de infração à ordem econômica, desde que colaborem efetivamente com as investigações e o 
+processo administrativo e que dessa colaboração resulte: 
+I - a identificação dos demais envolvidos na infração; (infrações plurissubjetivas) e 
+II - a obtenção de informações e documentos que comprovem a infração noticiada ou sob 
+investigação.  
+§ 1º O acordo de que trata o caput deste artigo somente poderá ser celebrado se preenchidos, 
+cumulativamente, os seguintes requisitos: 
+I - a empresa seja a primeira a se qualificar com respeito à infração noticiada ou sob investigação; 
+II - a empresa cesse completamente seu envolvimento na infração noticiada ou sob investigação a 
+partir da data de propositura do acordo; 
+III - a Superintendência-Geral não disponha de provas suficientes para assegurar a condenação da 
+empresa ou pessoa física por ocasião da propositura do acordo; e 
+IV - a empresa confesse sua participação no ilícito e coopere plena e permanentemente com as 
+investigações e o processo administrativo, comparecendo, sob suas expensas, sempre que 
+solicitada, a todos os atos processuais, até seu encerramento. 
+§ 2º Com relação às pessoas físicas, elas poderão celebrar acordos de leniência desde que cumpridos 
+os requisitos II, III e IV do § 1º deste artigo. 
+
+ 
+ 
+ 
+ 
+ 
+ 
+25 
+www.g7juridico.com.br 
+ 
+§ 3º O acordo de leniência firmado com o Cade, por intermédio da Superintendência-Geral, 
+estipulará as condições necessárias para assegurar a efetividade da colaboração e o resultado útil 
+do processo. 
+§ 4º Compete ao Tribunal, por ocasião do julgamento do processo administrativo, verificado o 
+cumprimento do acordo: 
+I - decretar a extinção da ação punitiva da administração pública em favor do infrator, nas hipóteses 
+em que a proposta de acordo tiver sido apresentada à Superintendência-Geral sem que essa tivesse 
+conhecimento prévio da infração noticiada; ou 
+II - nas demais hipóteses, reduzir de 1 (um) a 2/3 (dois terços) as penas aplicáveis, observado o 
+disposto no art. 45 desta Lei, devendo ainda considerar na gradação da pena a efetividade da 
+colaboração prestada e a boa-fé do infrator no cumprimento do acordo de leniência. 
+§ 5º Na hipótese do inciso II do § 4º deste artigo, a pena sobre a qual incidirá o fator redutor não 
+será superior à menor das penas aplicadas aos demais coautores da infração, relativamente aos 
+percentuais fixados para a aplicação das multas de que trata o inciso I do art. 37 desta Lei. 
+§ 6º Serão estendidos às empresas do mesmo grupo, de fato ou de direito, e aos seus dirigentes, 
+administradores e empregados envolvidos na infração os efeitos do acordo de leniência, desde que 
+o firmem em conjunto, respeitadas as condições impostas. 
+§ 7º A empresa ou pessoa física que não obtiver, no curso de inquérito ou processo administrativo, 
+habilitação para a celebração do acordo de que trata este artigo, poderá celebrar com a 
+Superintendência-Geral, até a remessa do processo para julgamento, acordo de leniência 
+relacionado a uma outra infração, da qual o Cade não tenha qualquer conhecimento prévio. 
+§ 8º Na hipótese do § 7º deste artigo, o infrator se beneficiará da redução de 1/3 (um terço) da 
+pena que lhe for aplicável naquele processo, sem prejuízo da obtenção dos benefícios de que trata 
+o inciso I do § 4º deste artigo em relação à nova infração denunciada. 
+§ 9º Considera-se sigilosa a proposta de acordo de que trata este artigo, salvo no interesse das 
+investigações e do processo administrativo. 
+§ 10. Não importará em confissão quanto à matéria de fato, nem reconhecimento de ilicitude da 
+conduta analisada, a proposta de acordo de leniência rejeitada, da qual não se fará qualquer 
+divulgação. 
+§ 11. A aplicação do disposto neste artigo observará as normas a serem editadas pelo Tribunal. 
+§ 12. Em caso de descumprimento do acordo de leniência, o beneficiário ficará impedido de celebrar 
+novo acordo de leniência pelo prazo de 3 (três) anos, contado da data de seu julgamento. 
+
+ 
+ 
+ 
+ 
+ 
+ 
+26 
+www.g7juridico.com.br 
+ 
+ 
+"A respeito do § 7º e 8º, imagine-se a seguinte hipótese: um agente econômico procura o CADE para 
+noticiar a prática de cartel, mas, por ter sido o segundo a se manifestar, não consegue firmar acordo 
+de leniência em relação a esse ilícito. No entanto, esse mesmo agente havia praticado outro ilícito 
+concorrencial até então desconhecido pelo CADE. Em relação a esse novo fato, ele pode firmar 
+acordo de leniência, obtendo a extinção da punibilidade. Além disso, em relação ao primeiro caso 
+(o cartel já noticiado por outro agente), ainda poderá se beneficiar com a redução da penalidade, 
+em razão da colaboração prestada 
+ 
+Acordo de Leniência – efeitos na esfera penal 
+ 
+Art. 87 da Lei 12.529/2011: nos crimes contra a ordem econômica, tipificados na Lei 8.137/1990 [Lei 
+de Crimes contra a ordem econômica], e nos demais crimes diretamente relacionados à prática de 
+cartel, tais como os tipificados na Lei 8.666/1993 [Lei de Licitações], e os tipificados no art. 288 do 
+Decreto-Lei 2.848/1940 [Associação Criminosa], a celebração de acordo de leniência, nos termos 
+desta Lei, determina a suspensão do curso do prazo prescricional e impede o oferecimento da 
+denúncia com relação ao agente beneficiário da leniência. Parágrafo único.  Cumprido o acordo de 
+leniência pelo agente, extingue-se automaticamente a punibilidade dos crimes a que se refere 
+o caput deste artigo. 
+ 
+Desde a celebração do primeiro acordo de leniência, o CADE adotou a prática de chamar o 
+Ministério Público para assinar o acordo como terceiro interveniente anuente, com o objetivo de 
+conferir maior segurança jurídica, ainda que a legislação não preveja expressamente a participação 
+do Ministério Público. 
+ 
+Termo de Compromisso de Cessação - TCC 
+ 
+É interessante falar do TCC a partir das suas principais diferenças para Leniência, com destaque para 
+as seguintes.  
+ 
+Primeiro, o TCC pode ser firmado em casos de infrações colusivas, como os cartéis, ou unilaterais, 
+como os de abuso de posição dominante.  
+
+ 
+ 
+ 
+ 
+ 
+ 
+27 
+www.g7juridico.com.br 
+ 
+ 
+Segundo, não se aplica o requisito da primazia, ou seja, pode haver mais de um TCC para um mesmo 
+processo.  
+ 
+Terceiro, não há previsão de extensão de efeitos para a esfera penal.   
+ 
+Ainda, quanto aos procedimentos, vale frisar que a leniência é assinada pela SG, sem necessidade 
+de homologação pelo Tribunal (quando do julgamento do processo, o TADE verifica se a leniência 
+foi cumprida ou não, aplicando seus benefícios), enquanto o TCC pode ser firmado pela SG ou pelo 
+conselheiro-relator e deve ser homologado pelo TADE.  
+ 
+Art. 85 da Lei 12.529/2011: nos procedimentos administrativos mencionados nos incisos I, II e III do 
+art. 48 desta Lei, o CADE poderá tomar do representado compromisso de cessação da prática sob 
+investigação ou dos seus efeitos lesivos, sempre que, em juízo de conveniência e oportunidade, 
+devidamente fundamentado, entender que atende aos interesses protegidos por lei.  
+§ 1º. Do termo de compromisso deverão constar os seguintes elementos: I - a especificação das 
+obrigações do representado no sentido de não praticar a conduta investigada ou seus efeitos 
+lesivos, bem como obrigações que julgar cabíveis; II - a fixação do valor da multa para o caso de 
+descumprimento, total ou parcial, das obrigações compromissadas; III - a fixação do valor da 
+contribuição pecuniária ao Fundo de Defesa de Direitos Difusos quando cabível.  
+§ 2º. Tratando-se da investigação da prática de infração relacionada ou decorrente das condutas 
+previstas nos incisos I e II do § 3o do art. 36 desta Lei, entre as obrigações a que se refere o inciso 
+I do § 1o deste artigo figurará, necessariamente, a obrigação de recolher ao Fundo de Defesa de 
+Direitos Difusos um valor pecuniário que não poderá ser inferior ao mínimo previsto no art. 37 
+desta Lei. 
+ 
+Acordo em Controle de Concentração - ACC 
+ 
+Art. 9º Compete ao Plenário do Tribunal, dentre outras atribuições previstas nesta Lei: [...] V - 
+aprovar os termos do compromisso de cessação de prática e do acordo em controle de 
+concentrações, bem como determinar à Superintendência-Geral que fiscalize seu cumprimento; 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+28 
+www.g7juridico.com.br 
+ 
+Art. 13. Compete à Superintendência-Geral: [...] X - sugerir ao Tribunal condições para a celebração 
+de acordo em controle de concentrações e fiscalizar o seu cumprimento;  
+ 
+Prescrição Art. 46, § 2º Suspende-se a prescrição durante a vigência do compromisso de cessação 
+ou do acordo em controle de concentrações. 
+ 
+CAPÍTULO II / DO ACORDO EM CONTROLE DE CONCENTRAÇÕES / Art. 92. (VETADO). 
+ 
+Regimento Interno do CADE 
+Art. 125. O Cade poderá receber propostas de Acordo em Controle de Concentrações – ACC desde 
+o momento da notificação até 30 (trinta) dias após a distribuição do Ato de Concentração ao 
+Conselheiro-Relator. 
+§ 1º O ACC será autuado em apartado e apensado ao processo administrativo para análise de ato 
+de concentração econômica. 
+§ 2º Após o prazo previsto no caput o Conselheiro-Relator poderá abrir prazo para apresentação de 
+proposta de ACC. 
+§ 3º As propostas de ACC serão submetidas à aprovação pelo Tribunal. 
+§ 4º O ACC negociado na Superintendência-Geral deverá ser encaminhado ao Tribunal, para 
+homologação, juntamente com a impugnação do referido ato de concentração. 
+§ 5º Em caso de falta de informações suficientes nos autos, para a análise da adequabilidade da 
+proposta, ou em seu juízo de conveniência e oportunidade, o Cade poderá rejeitar o ACC. 
+§ 6º Na elaboração, negociação e celebração do ACC, a Superintendência-Geral e o Conselheiro-
+Relator poderão solicitar a assistência de quaisquer órgãos que compõem o Cade. 
+§ 7º O Cade, a seu juízo de conveniência e oportunidade, poderá determinar que atividades 
+relacionadas ao cumprimento do ACC sejam realizadas por empresas de consultoria ou de auditoria, 
+ou outra instituição independente, às expensas da(s) compromissária(s). 
+§ 8º Aprovada a versão final do ACC pelo Plenário do Tribunal, será a compromissária intimada a 
+comparecer ao Tribunal do Cade, perante o Presidente, para proceder à sua assinatura. 
+§ 9º A proposta final do Acordo em Controle de Concentrações deverá ser protocolada pelas partes 
+até 108 (cento e oito) horas antes da sessão de julgamento. 
+§ 10 O ACC será assinado em uma via original destinada a cada compromissária e outra para os 
+autos. 
+
+ 
+ 
+ 
+ 
+ 
+ 
+29 
+www.g7juridico.com.br 
+ 
+§ 11 No prazo de 5 (cinco) dias de sua celebração, versão pública do ACC será disponibilizada no 
+sítio do Cade (www.cade.gov.br) durante o período de sua vigência. 
+ 
+ 

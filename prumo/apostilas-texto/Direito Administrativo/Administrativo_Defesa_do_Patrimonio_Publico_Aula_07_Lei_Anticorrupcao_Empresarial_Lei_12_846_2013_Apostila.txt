@@ -1,0 +1,962 @@
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+ 
+DISCIPLINAS COMPLEMENTARES 
+DEFESA DO PATRIMÔNIO PÚBLICO  
+LANDOLFO ANDRADE 
+AULA 7 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+ 
+Tema: Lei Anticorrupção Empresarial 
+ 
+Sumário 
+LEI ANTICORRUPÇÃO EMPRESARIAL - LEI Nº 12.846/2013 
+Panorama Internacional 
+Panorama Nacional - Lei nº 12.846/2013 
+Aplicação da LAE no espaço 
+Bens jurídicos tutelados 
+Sujeitos do ato lesivo à Administração Pública 
+Responsabilização da pessoa jurídica 
+Responsabilização das pessoas naturais 
+Dos atos lesivos 
+Responsabilização administrativa 
+Sanções administrativas (art. 6º) 
+Programas de integridade (compliance) 
+Reparação integral do dano causado 
+Processo administrativo de responsabilização  
+Desconsideração da personalidade jurídica 
+Acordo de Leniência 
+Responsabilização judicial 
+ 
+BLOCO 01 
+ 
+LEI ANTICORRUPÇÃO EMPRESARIAL - LEI Nº 12.846/2013 
+ 
+Panorama Internacional 
+ 
+Caso das Ilhas Seychelles 
+
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+ 
+Economic Development Act (1995): em contrapartida ao investimento mínimo de US$ 10 milhões, o investidor estrangeiro 
+passaria a usufruir de imunidade penal, além de proteção contra extradição.  
+ 
+A medida foi amplamente criticada pela comunidade internacional, por criar um ambiente propício à lavagem de dinheiro 
+e à blindagem de ativos de origem ilícita - Forte reação da comunidade internacional. 
+ 
+OCDE, EUA, Grâ-Bretanha e França: rastreamento e investigação de todas as operações financeiras originárias das Ilhas 
+Seychelles e ameaça de graves sanções econômicas e comerciais. 
+ 
+Diante da intensa pressão internacional e do risco de isolamento econômico, o governo das Seychelles acabou por revogar 
+a referida legislação no ano de 2000. 
+ 
+Construção e consolidação de um ambiente normativo global de combate à corrupção empresarial 
+ 
+Foreign Corrupt Practice Act (FCPA - 1977): EUA 
+ 
+● Primeiro estatuto legal a criminalizar a conduta de subornar ou corromper agentes públicos estrangeiros 
+(extraterritorialidade). 
+ 
+● Escândalo Watergate: várias grandes empresas norte-americanas pagaram propinas a funcionários públicos 
+estrangeiros. Só a Lockheed, por exemplo, no período da Guerra Fria, repassou mais de 20 milhões de dólares a 
+título de propina para agentes públicos estrangeiros viabilizarem a compra de aeronaves e armamentos. 
+ 
+● Forte reação da opinião pública e dos órgãos de imprensa. 
+ 
+● Efeito colateral: perda de competitividade das empresas dos EUA. 
+ 
+● Pressão dos EUA sobre a comunidade internacional e outros países para a internacionalização de padrões 
+anticorrupção, especialmente no âmbito da Organização para a Cooperação e Desenvolvimento Econômico - 
+OCDE. O objetivo era induzir os Estados-membros à adoção de legislações internas equivalentes, de modo a: coibir 
+a corrupção transnacional; e evitar distorções concorrenciais decorrentes de práticas ilícitas toleradas em outros 
+ordenamentos. 
+ 
+● Atualizado em 1998. 
+ 
+Convenção sobre o Combate à Corrupção de Funcionários Públicos Estrangeiros em Transações Comerciais Internacionais 
+(OCDE – 1997)    
+ 
+● Criminalização da conduta de corromper funcionários públicos estrangeiros. 
+ 
+● Responsabilização das pessoas jurídicas nos planos civil, administrativo e criminal. 
+ 
+● Ratificada pelo Brasil em 2000. 
+ 
+● Principal influência para a Lei 12.846/2013 (Lei Anticorrupção Empresarial). 
+
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+ 
+Panorama Nacional - Lei nº 12.846/2013 
+ 
+Outras nomenclaturas: 
+● Lei Anticorrupção Empresarial (LAE) 
+● Lei da Empresa Limpa 
+● Brazilian Clean Companies Act (BCCA) 
+● Lei da Probidade Empresarial 
+● Lei de Integridade das Pessoas Jurídicas 
+ 
+Art. 2º As pessoas jurídicas serão responsabilizadas objetivamente, nos âmbitos administrativo e civil, pelos atos lesivos 
+previstos nesta Lei praticados em seu interesse ou benefício, exclusivo ou não. 
+ 
+Aplicação da LAE no espaço 
+ 
+Regra: territorialidade (igualdade soberana – art. 2º, § 1º, Carta da ONU e art. 4º da Convenção de Mérida). 
+Exceção: extraterritorialidade (“ainda que cometido no exterior”).  
+ 
+Art. 28. Esta Lei aplica-se aos atos lesivos praticados por pessoa jurídica brasileira contra a administração pública 
+estrangeira, ainda que cometido no exterior. 
+ 
+Critério que viabiliza a punição de pessoas jurídicas por atos praticados fora do Brasil: critério da nacionalidade ativa. 
+ 
+Bens jurídicos tutelados 
+ 
+● Patrimônio Público nacional ou estrangeiro 
+ 
+● Princípios da Administração Pública 
+o Eficácia exógena ao princípio da moralidade administrativa 
+ 
+O princípio da moralidade administrativa deve orientar a atuação dos agentes públicos, funcionando como parâmetro de 
+conduta pautado em padrões éticos de probidade e boa-fé. A Lei nº 12.846/2013, ao estabelecer que protege não apenas 
+o patrimônio público, mas também os princípios da Administração Pública, atribui ao princípio da moralidade 
+administrativa uma eficácia exógena, isto é, projeta seus efeitos para além da esfera interna da Administração, alcançando 
+também os particulares que com ela se relacionam. 
+ 
+● Compromissos Internacionais assumidos pelo Brasil 
+ 
+Noção de patrimônio público: parcela econômica e não econômica: art. 1º, § 1º LAP 
+ 
+LAP, art. 1º, §1º. Consideram-se patrimônio público para os fins referidos neste artigo, os bens e direitos de valor 
+econômico, artístico, estético, histórico ou turístico.  
+ 
+● Natureza transindividual de tais bens 
+ 
+
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+Sujeitos do ato lesivo à Administração Pública 
+ 
+I. 
+Sujeito Passivo 
+ 
+Administração Pública 
+● Nacional  
+● Estrangeira 
+ 
+Tanto a Administração Pública nacional quanto a estrangeira podem figurar como sujeito passivo de atos de corrupção 
+empresarial. 
+Art. 5º (...) § 1º Considera-se administração pública estrangeira os órgãos e entidades estatais ou representações 
+diplomáticas de país estrangeiro, de qualquer nível ou esfera de governo, bem como as pessoas jurídicas controladas, 
+direta ou indiretamente, pelo poder público de país estrangeiro. 
+ 
+§ 2º Para os efeitos desta Lei, equiparam-se à administração pública estrangeira as organizações públicas internacionais. 
+ 
+II. 
+Sujeito Ativo 
+ 
+O sujeito ativo dos atos de corrupção empresarial, no âmbito da Lei nº 12.846/2013, é a pessoa jurídica de direito privado, 
+destinatária do regime de responsabilização objetiva previsto na norma. 
+ 
+Pessoas jurídicas de direitos privado na LAE: 
+ 
+Art. 1º, Parágrafo único. Aplica-se o disposto nesta Lei às sociedades empresárias e às sociedades simples, personificadas 
+ou não, independentemente da forma de organização ou modelo societário adotado, bem como a quaisquer fundações, 
+associações de entidades ou pessoas, ou sociedades estrangeiras, que tenham sede, filial ou representação no território 
+brasileiro, constituídas de fato ou de direito, ainda que temporariamente. 
+ 
+ 
+Esse rol é exemplificativo ou taxativo?  
+ 
+A enumeração prevista no dispositivo não possui caráter taxativo, mas meramente exemplificativo. Outras pessoas 
+jurídicas não expressamente mencionadas no art. 1º também podem figurar como sujeito ativo de atos lesivos, desde que 
+se enquadrem como entes privados capazes de praticar condutas em seu benefício ou interesse. 
+ 
+Diálogo entre a LAE (art. 1º, p. único) e o CC (art. 44) 
+ 
+CC, Art. 44. São pessoas jurídicas de direito privado: 
+I - as associações; 
+II - as sociedades; 
+III - as fundações. 
+IV - as organizações religiosas.       
+V - os partidos políticos. 
+VI – os empreendimentos de economia solidária.            
+  
+Entidades do terceiro setor? Sim 
+
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+ 
+Sociedades empresárias estatais? Sim 
+ 
+Lei 13.303/2016 (Estatuto das Estatais)  
+Art. 94. Aplicam-se à empresa pública, à sociedade de economia mista e às suas subsidiárias as sanções previstas na Lei 
+nº 12.846, de 1º de agosto de 2013, salvo as previstas nos incisos II, III e IV do caput do art. 19 da referida Lei. 
+ 
+LAE, Art. 19 (...)  
+I - perdimento dos bens, direitos ou valores que representem vantagem ou proveito direta ou indiretamente obtidos 
+da infração, ressalvado o direito do lesado ou de terceiro de boa-fé; 
+II - suspensão ou interdição parcial de suas atividades; 
+III - dissolução compulsória da pessoa jurídica; 
+IV - proibição de receber incentivos, subsídios, subvenções, doações ou empréstimos de órgãos ou entidades públicas e 
+de instituições financeiras públicas ou controladas pelo poder público, pelo prazo mínimo de 1 (um) e máximo de 5 (cinco) 
+anos. 
+ 
+No caso das empresas estatais, não se aplicam as sanções dos incisos II, III e IV. Assim, no âmbito judicial, resta aplicável 
+às estatais apenas a sanção prevista no inciso I, qual seja, o perdimento dos bens, direitos ou valores que representem 
+vantagem ou proveito obtido com a infração. 
+ 
+E as sanções administrativas do art. 6º? Podem ser aplicadas às estatais.  
+ 
+Leitura Complementar  
+ 
+Vol.2 de difusos – Cap. 6; ou 
+Improbidade Administrativa e Empresarial – parte II 
+Alterações contratuais e operações societárias  
+Responsabilidade solidária entre sociedades controladoras, controladas, coligadas e consorciadas  
+ 
+BLOCO 02 
+ 
+Responsabilização da pessoa jurídica 
+ 
+Art. 1º Esta Lei dispõe sobre a responsabilização objetiva administrativa e civil de pessoas jurídicas pela prática de atos 
+contra a administração pública, nacional ou estrangeira. 
+ 
+Art. 2º As pessoas jurídicas serão responsabilizadas objetivamente, nos âmbitos administrativo e civil, pelos atos lesivos 
+previstos nesta Lei praticados em seu interesse ou benefício, exclusivo ou não. 
+ 
+● Responsabilidade objetiva nas esferas administrativa e civil.  
+● Atos lesivos praticados em seu interesse ou benefício, exclusivo ou não. 
+ 
+A Lei nº 12.846/2013 insere-se no âmbito do direito sancionador extrapenal. Nesse campo, vigora, como regra, o princípio 
+da responsabilidade subjetiva, segundo o qual a imposição de sanções depende da verificação de dolo ou culpa na prática 
+do ilícito. A responsabilização objetiva, por sua vez, constitui exceção e exige previsão legal expressa. 
+
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+ 
+É justamente o que ocorre na LAE, que estabelece, de forma inequívoca, a responsabilidade objetiva das pessoas pela 
+prática de atos lesivos à Administração Pública, independentemente da comprovação de dolo ou culpa. 
+ 
+Responsabilização das pessoas naturais 
+ 
+Art. 3º A responsabilização da pessoa jurídica não exclui a responsabilidade individual de seus dirigentes ou 
+administradores ou de qualquer pessoa natural, autora, coautora ou partícipe do ato ilícito. 
+ 
+§ 1º A pessoa jurídica será responsabilizada independentemente da responsabilização individual das pessoas naturais 
+referidas no caput. 
+ 
+§ 2º Os dirigentes ou administradores somente serão responsabilizados por atos ilícitos na medida da sua culpabilidade. 
+ 
+● A responsabilidade das pessoas naturais é subjetiva. 
+● Responsabilidade das pessoas naturais: dimensão ressarcitória (regra). 
+ 
+A Lei Anticorrupção possui dupla finalidade: (i) sancionatória, consistente na responsabilização objetiva da pessoa jurídica 
+de direito privado pela prática de atos lesivos à Administração Pública; e (ii) reparatória, voltada à recomposição integral 
+do patrimônio público lesado. 
+ 
+Como regra, uma pessoa natural só poderá ser responsabilizada no domínio da LAE em seu viés ressarcitório. 
+ 
+Apenas os dirigentes ou administradores respondem? E os sócios ou prepostos? Sim, o sócio ou preposto podem ser 
+responsabilizados, bastando que concorra para a prática do ilícito (“qualquer pessoa natural, autora, coautora ou partícipe 
+do ato ilícito” – caput do art. 3º). 
+ 
+Dos atos lesivos 
+ 
+Art. 5º Constituem atos lesivos à administração pública, nacional ou estrangeira, para os fins desta Lei, todos aqueles 
+praticados pelas pessoas jurídicas mencionadas no parágrafo único do art. 1º, que atentem contra o patrimônio público 
+nacional ou estrangeiro, contra princípios da administração pública ou contra os compromissos internacionais 
+assumidos pelo Brasil, assim definidos: 
+ 
+● São 11 tipos legais de atos lesivos – previstos em 5 incisos; 
+● Rol taxativo ou exemplificativo? O rol é considerado taxativo; 
+● Elemento subjetivo da conduta? Exige-se conduta dolosa nas hipóteses tipificadas. 
+ 
+Hipóteses tipificadas no rol taxativo do art. 5º   
+ 
+I - prometer, oferecer ou dar, direta ou indiretamente, vantagem indevida a agente público, ou a terceira pessoa a ele 
+relacionada; 
+ 
+● Inspiração: crimes de corrupção ativa (art. 333 do CP) e corrupção ativa em transação comercial internacional 
+(art. 337-B do CP) 
+
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+ 
+● Agentes públicos?  
+ 
+Agente público estrangeiro: conceito legal 
+ 
+Art. 5º (...) § 3º Considera-se agente público estrangeiro, para os fins desta Lei, quem, ainda que transitoriamente ou sem 
+remuneração, exerça cargo, emprego ou função pública em órgãos, entidades estatais ou em representações diplomáticas 
+de país estrangeiro, assim como em pessoas jurídicas controladas, direta ou indiretamente, pelo poder público de país 
+estrangeiro ou em organizações públicas internacionais. 
+ 
+E se o agente público receber a vantagem indevida? (art. 333 do CP + art. 9º da LIA) 
+ 
+Conduta dolosa.  
+ 
+II - comprovadamente, financiar, custear, patrocinar ou de qualquer modo subvencionar a prática dos atos ilícitos 
+previstos nesta Lei; 
+ 
+● Finalidade: prevenir a ingerência indevida de interesses privados no âmbito da AP. 
+ 
+● Só se configura quando o administrador, empregado ou preposto da pessoa jurídica financiadora tem ciência da 
+destinação do recurso utilizado. 
+ 
+Conduta dolosa.  
+ 
+III - comprovadamente, utilizar-se de interposta pessoa física ou jurídica para ocultar ou dissimular seus reais interesses 
+ou a identidade dos beneficiários dos atos praticados; 
+ 
+● Autoriza a aplicação da mais severa das sanções previstas na LAE: dissolução compulsória da pessoa jurídica (art. 
+19, § 1º, II) 
+ 
+ Conduta dolosa. 
+ 
+V - dificultar atividade de investigação ou fiscalização de órgãos, entidades ou agentes públicos, ou intervir em sua 
+atuação, inclusive no âmbito das agências reguladoras e dos órgãos de fiscalização do sistema financeiro nacional. 
+ 
+IV - no tocante a licitações e contratos:  
+ 
+a) frustrar ou fraudar, mediante ajuste, combinação ou qualquer outro expediente, o caráter competitivo de 
+procedimento licitatório público;  
+ 
+b) impedir, perturbar ou fraudar a realização de qualquer ato de procedimento licitatório público;  
+ 
+c) afastar ou procurar afastar licitante, por meio de fraude ou oferecimento de vantagem de qualquer tipo;  
+ 
+d) fraudar licitação pública ou contrato dela decorrente;  
+
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+ 
+e) criar, de modo fraudulento ou irregular, pessoa jurídica para participar de licitação pública ou celebrar contrato 
+administrativo;  
+ 
+f) obter vantagem ou benefício indevido, de modo fraudulento, de modificações ou prorrogações de contratos 
+celebrados com a administração pública, sem autorização em lei, no ato convocatório da licitação pública ou nos 
+respectivos instrumentos contratuais; 
+ 
+g) manipular ou fraudar o equilíbrio econômico-financeiro dos contratos celebrados com a administração pública; 
+ 
+ 
+ Condutas dolosas. 
+ 
+Há punição pela tentativa? 
+ 
+Art. 7º Serão levados em consideração na aplicação das sanções: (...)  
+III - a consumação ou não da infração; 
+ 
+Autoriza-se a forma tentada (“ou não da infração”) 
+ 
+Análise crítica dos tipos do artigo 5º da LAE: 
+ 
+● Todas as condutas tipificadas exigem uma ação ou omissão humana, voluntária e consciente: dolo. 
+● Todas as condutas tipificadas podem ser praticadas sem a participação de agente público. 
+● A responsabilização da pessoa jurídica está condicionada à demonstração:  
+o da prática de um ato ilício por pessoa natural; e  
+o da existência de algum vínculo entre o autor do ilícito e a pessoa jurídica beneficiada.   
+ 
+Como conciliar a responsabilidade objetiva da pessoa jurídica com os tipos de atos lesivos descritos no artigo 5º da LAE, 
+que reclamam condutas humanas dolosas?  
+ 
+Responsabilidade objetiva indireta ou impura (ex.: CC, art. 932, III e 933) 
+ 
+Art. 932. São também responsáveis pela reparação civil: (...)  
+III - o empregador ou comitente, por seus empregados, serviçais e prepostos, no exercício do trabalho que lhes competir, 
+ou em razão dele; 
+ 
+Art. 933. As pessoas indicadas nos incisos I a V do artigo antecedente, ainda que não haja culpa de sua parte, responderão 
+pelos atos praticados pelos terceiros ali referidos. 
+ 
+Teoria do risco-proveito   Quem aufere os benefícios da atividade econômica deve suportar os riscos a ela inerentes. 
+Assim, se a pessoa jurídica se beneficia (ou potencialmente se beneficia) da atuação de seus agentes, deve também 
+responder pelos atos ilícitos por eles praticados no exercício de suas funções.  
+ 
+Pressupostos para a responsabilização da pessoa jurídica 
+
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+ 
+1) Subsunção da conduta na tipologia do art. 5º da LAE; 
+ 
+2) Conduta praticada no interesse ou em benefício da pessoa jurídica*, exclusivo ou não (art. 2º, caput); 
+ 
+*Lei 9.605/1993, art. 3º “As pessoas jurídicas serão responsabilizadas administrativa, civil e penalmente conforme o 
+disposto nesta Lei, nos casos em que a infração seja cometida por decisão de seu representante legal ou contratual, ou 
+de seu órgão colegiado, no interesse ou benefício da sua entidade”. 
+ 
+3) Existência de algum vínculo entre o autor do ato lesivo e a pessoa jurídica beneficiada.  
+ 
+Para os fins da LAE, se a pessoa natural se comporta como representante da pessoa jurídica ou atua para satisfazer seus 
+interesses, sem oposição desta, perante a Administração Pública e terceiros, haverá relação apta a gerar a 
+responsabilização civil e administrativa, independentemente da existência de vínculo formal entre o agente infrator e a 
+empresa.  
+ 
+Essa também é a solução adotada pelo UK Bribery Act. De acordo com a Lei Anticorrupção do Reino Unido, o que diz se a 
+pessoa atua para ou em nome da pessoa jurídica são as circunstâncias relevantes do caso concreto, não importando o 
+vínculo formal entre agente e empresa (artigo 8º). 
+ 
+Leitura complementar  
+ 
+Vol.2 de difusos – Cap. 6; ou 
+Improbidade Administrativa e Empresarial (Parte I) 
+Aplicação da LAE no tempo  
+Responsabilidade da pessoa jurídica diante dos atos de seus dirigentes, administradores, empregados ou prepostos 
+Responsabilidade da pessoa jurídica diante dos atos de agente de empresa terceirizada 
+Possibilidade de responsabilização da empresa em caso de não identificação da pessoa natural infratora a ela vinculada 
+ 
+BLOCO 03 
+ 
+Responsabilização administrativa 
+ 
+Art. 18. Na esfera administrativa, a responsabilidade da pessoa jurídica não afasta a possibilidade de sua responsabilização 
+na esfera judicial. 
+ 
+● Independência entre as instâncias. 
+o Mitigação: absolvição na instância penal com fundamento na inexistência do fato ou na negativa de 
+autoria. 
+ 
+Em caso de absolvição criminal por negativa de autoria, a sentença penal só vincula a responsabilização da esfera da LAE 
+em relação à mesma pessoa natural.    
+ 
+Sanções administrativas (art. 6º) 
+ 
+
+ 
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+1) Multa: no valor de 0,1% (um décimo por cento) a 20% (vinte por cento) do faturamento bruto do último exercício 
+anterior ao da instauração do processo administrativo, excluídos os tributos, a qual nunca será inferior à 
+vantagem auferida, quando for possível sua estimação (LAE, art. 6º, I); 
+ 
+Critério subsidiário: art. 6.º, § 4º. Caso não seja possível utilizar o critério do valor do faturamento bruto da pessoa 
+jurídica, a multa será de R$ 6.000,00 a R$ 60.000.000,00  
+ 
+Independentemente do critério, a multa nunca poderá ser inferior à vantagem auferida. 
+ 
+● Natureza jurídica: pecuniária 
+● Finalidade: impor impacto financeiro negativo (repercutir negativamente no patrimônio da pessoa jurídica 
+infratora) 
+● Acordo leniência: redução em até 2/3 do valor da multa aplicável (16, § 2º, da LAE) 
+ 
+ 
+● Destinatário: preferencialmente, o ente lesado 
+ 
+Art. 24.  A multa e o perdimento de bens, direitos ou valores aplicados com fundamento nesta Lei serão destinados 
+preferencialmente aos órgãos ou entidades públicas lesadas. 
+ 
+2) Publicação “extraordinária” da decisão condenatória (LAE, art. 6º, II)  
+ 
+● Finalidade: imprimir ao infrator um dano a sua imagem, especialmente no meio em que ele desenvolve a sua 
+atividade econômica  
+ 
+● Forma: extrato de sentença, a expensas da pessoa jurídica, por três vias distintas: 
+o em meios de comunicação de grande circulação na área da prática da infração e de atuação da pessoa 
+jurídica ou, na sua falta, em publicação de circulação nacional; 
+o por meio de afixação de edital, pelo prazo mínimo de 30 (trinta) dias, no próprio estabelecimento ou no 
+local de exercício da atividade, de modo visível ao público; e 
+o no sítio eletrônico na rede mundial de computadores (§ 5.º). 
+ 
+● Acordo de leniência: isenção (art. 16, § 2º). 
+ 
+ 
+Critérios para a aplicação das sanções 
+ 
+Art.6º, §1º As sanções serão aplicadas fundamentadamente, isolada ou cumulativamente, de acordo com as 
+peculiaridades do caso concreto e com a gravidade e natureza das infrações. 
+ 
+Art. 7º Serão levados em consideração na aplicação das sanções: 
+I - a gravidade da infração; 
+II - a vantagem auferida ou pretendida pelo infrator; 
+III - a consumação ou não da infração; 
+IV - o grau de lesão ou perigo de lesão; 
+V - o efeito negativo produzido pela infração; 
+VI - a situação econômica do infrator; 
+VII - a cooperação da pessoa jurídica para a apuração das infrações; 
+
+ 
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+VIII - a existência de mecanismos e procedimentos internos de integridade, auditoria e incentivo à denúncia de 
+irregularidades e a aplicação efetiva de códigos de ética e de conduta no âmbito da pessoa jurídica (programas de 
+compliance); 
+IX - o valor dos contratos mantidos pela pessoa jurídica com o órgão ou entidade pública lesados; 
+Parágrafo único.  Os parâmetros de avaliação de mecanismos e procedimentos previstos no inciso VIII do caput serão 
+estabelecidos em regulamento do Poder Executivo federal. 
+ 
+Com relação ao inciso VIII, destaca-se que um dos critérios para a definição das sanções aplicáveis — bem como de sua 
+dosimetria — é a existência, ou não, de programa de integridade pela pessoa jurídica infratora. O problema reside no fato 
+de que a lei delegou à regulamentação infralegal a definição dos parâmetros desse programa, inclusive quanto ao seu 
+conteúdo e aos benefícios decorrentes de sua adoção. 
+ 
+Influências do FCPA e do UK Bribery Act. 
+ 
+Programas de integridade (compliance) 
+ 
+Decreto n. 11.129/2022: regulamenta a LAE no âmbito federal e estabelece os parâmetros de avaliação de mecanismos e 
+procedimentos de integridade  
+ 
+Conceito de programa de integridade  
+ 
+Art. 56.  Para fins do disposto neste Decreto, programa de integridade consiste, no âmbito de uma pessoa jurídica, no 
+conjunto de mecanismos e procedimentos internos de integridade, auditoria e incentivo à denúncia de irregularidades e 
+na aplicação efetiva de códigos de ética e de conduta, políticas e diretrizes, com objetivo de: 
+I - prevenir, detectar e sanar desvios, fraudes, irregularidades e atos ilícitos praticados contra a administração pública, 
+nacional ou estrangeira; e 
+II - fomentar e manter uma cultura de integridade no ambiente organizacional. 
+Parágrafo único.  O programa de integridade deve ser estruturado, aplicado e atualizado de acordo com as características 
+e os riscos atuais das atividades de cada pessoa jurídica, a qual, por sua vez, deve garantir o constante aprimoramento e 
+a adaptação do referido programa, visando garantir sua efetividade. 
+ 
+Tripé de um programa de integridade: (1) prevenção, (2) detecção e (3) punição. 
+ 
+As ondas de integridade no Brasil 
+ 
+1ª Onda: Edição da Lei Anticorrupção   integridade corporativa  
+2ª Onda: Edição da Lei das Estatais   integridade nas estatais  
+3ª Onda: Integridade Pública   várias Administrações Públicas editaram leis ou decretos instituindo programas de 
+integridade. 
+ 
+Reparação integral do dano causado 
+ 
+Art. 6º (...) § 3º A aplicação das sanções previstas neste artigo não exclui, em qualquer hipótese, a obrigação da reparação 
+integral do dano causado. 
+ 
+
+ 
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+● Reparação dos danos patrimoniais e extrapatrimoniais. 
+● Natureza não sancionatória da obrigação de reparar o dano: 
+o possibilidade de transferência, aos sucessores do condenado, da responsabilidade patrimonial pela 
+obrigação de reparar os danos causados, até o limite do valor patrimonial transferido, na forma 
+expressamente autorizada pela CF (art. 5º, XLV) 
+o impossibilidade de decisão condenatória, seja na esfera administrativa, seja na esfera judicial, que fixe 
+apenas a obrigação de ressarcimento integral do dano, sem imputar ao réu alguma das sanções previstas, 
+respectivamente, nos arts. 6º e 19 da LAE.   
+ 
+Processo administrativo de responsabilização  
+ 
+Base normativa 
+● CF, art. 5º, LV 
+● LAE (arts. 8º a 15) 
+● Decreto Federal 11.129/2022                                                
+ 
+Omissão?  
+1º) Lei 9.784/1999 (art. 69);  
+2º) CPC (art. 15)  
+ 
+Competência dos demais entes para legislar sobre a matéria “processo administrativo” 
+ 
+Em caso de omissão, os Estados e Municípios podem aplicar as regras processuais da LAE  
+ 
+BLOCO 04 
+ 
+Competência para instauração e julgamento 
+ 
+Autoridade máxima de cada órgão ou entidade dos Poderes Executivo, Legislativo e Judiciário (art. 8º) 
+  
+● Ex. 1: administração direta federal – Ministros de Estado (art. 3.º do Decreto 8.420/2015) 
+● Ex. 2: administração indireta – Presidente da Petrobrás; 
+ 
+Delegação de competência 
+ 
+Art. 8º, § 1º A competência para a instauração e o julgamento do processo administrativo de apuração de 
+responsabilidade da pessoa jurídica poderá ser delegada, vedada a subdelegação. 
+ 
+● Ex.: Município de SP - Controladoria Geral do Município (Dec. 55.107/14) 
+ 
+Condução do processo - comissão processante 
+ 
+Art. 10.  O processo administrativo para apuração da responsabilidade de pessoa jurídica será conduzido por comissão 
+designada pela autoridade instauradora e composta por 2 (dois) ou mais servidores estáveis. 
+ 
+
+ 
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+Defesa: prazo de 30 dias (art. 11) 
+ 
+Conclusão do processo: 180 dias, contados da publicação do ato de constituição da comissão (art. 10, § 3º); prorrogável, 
+por igual período, mediante despacho fundamentado da autoridade instauradora (art. 10, § 4º).   
+ 
+Relatório da Comissão Processante 
+ 
+Manifestação jurídica da advocacia pública (art. 6º, § 2º) 
+ 
+Julgamento 
+ 
+Desconsideração da personalidade jurídica 
+ 
+Art. 14.  A personalidade jurídica poderá ser desconsiderada sempre que utilizada com abuso do direito para facilitar, 
+encobrir ou dissimular a prática dos atos ilícitos previstos nesta Lei ou para provocar confusão patrimonial, sendo 
+estendidos todos os efeitos das sanções aplicadas à pessoa jurídica aos seus administradores e sócios com poderes de 
+administração, observados o contraditório e a ampla defesa. 
+ 
+a) desvio de finalidade: utilização da personalidade jurídica para facilitar, encobrir ou dissimular a prática dos atos 
+lesivos à administração pública; ou 
+ 
+b) confusão patrimonial: utilização da personalidade jurídica para confundir os negócios pessoais dos sócios com os 
+da sociedade. 
+ 
+● Prescinde da prova da insolvência da pessoa jurídica infratora. 
+● Finalidade principal: punitiva - possibilidade de extensão dos efeitos das sanções aos administradores e sócios 
+com poderes de administração. 
+ 
+Para fins reparatórios, a desconsideração poderá alcançar o patrimônio de todos os sócios da pessoa jurídica infratora, a 
+exemplo do que autoriza o art. 50 do CC.  
+ 
+Apenas as sanções administrativas podem ser aplicadas aos administradores e sócios com poderes de administração. Das 
+duas previstas no art. 6º, apenas a pena de multa pode ser aplicada às pessoas naturais, dada a incompatibilidade 
+ontológica da outra sanção.   
+ 
+Na esfera judicial, a personalidade jurídica só poderá ser desconsiderada para fins reparatórios. 
+ 
+DESCONSIDERAÇÃO DA PERSONALIDADE JURÍDICA NA LAE (art. 14)
+Competência
+Autoridade instauradora do PAR
+Hipóteses 
+autorizadoras 
+Desvio de finalidade: utilização da personalidade jurídica com o objetivo de facilitar, 
+encobrir ou dissimular a prática dos atos lesivos à Administração Pública; 
+Confusão patrimonial: utilização da personalidade jurídica com o objetivo de confundir 
+os negócios pessoais dos sócios com os da sociedade. 
+
+ 
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+Alcance subjetivo 
+Pretensão punitiva: a extensão dos efeitos das sanções aplicadas à pessoa jurídica 
+alcança apenas os administradores e sócios com poderes de administração; 
+Pretensão reparatória: a vinculação de bens particulares pode alcançar o patrimônio 
+pessoal de todos os sócios. 
+Alcance objetivo 
+Pretensão punitiva: possibilidade de extensão dos efeitos da pena de multa.
+Pretensão reparatória: possibilidade de vinculação do patrimônio pessoal de todos os 
+sócios. 
+ 
+Acordo de Leniência 
+ 
+Natureza jurídica: instituto premial  
+ 
+Competência:  
+● A autoridade máxima de cada órgão ou entidade pública (art. 16, caput) 
+o Poder Executivo Federal e atos lesivos contra AP estrangeira: CGU (art. 16, § 10) 
+o Poder Executivo do Município de SP: Controladoria-Geral do Município (Decreto 55.107/2014) 
+Requisitos: 
+● Ser a primeira a se manifestar sobre seu interesse em cooperar para a apuração do ato ilícito; 
+● Cessar completamente seu envolvimento na infração investigada, a partir da data de propositura do acordo; 
+● Admitir sua participação no ilícito; e 
+● Cooperar plena e permanentemente com as investigações e o processo administrativo, comparecendo, sob suas 
+expensas, sempre que solicitada, a todos os atos processuais, até seu encerramento 
+ 
+Condições para o prêmio (art. 16, I e II) 
+1) Identificação dos demais envolvidos na infração, quando couber; 
+2) Obtenção célere de informações e documentos que comprovem o ilícito sob apuração.   
+ 
+⮚ Obrigações de resultado: a colaboração deve ser efetiva, deve assegurar o resultado útil do processo. 
+ 
+Efeitos da celebração do acordo 
+ 
+1) Concessão de benefícios à pessoa jurídica infratora (art. 16, § 2º): 
+ 
+● Isenção das sanções previstas no inciso II do art. 6º (publicação extraordinária da decisão condenatória) e no 
+inciso IV do art. 19 (proibição de receber incentivos, subsídios, subvenções, doações ou empréstimos de órgãos 
+ou entidades públicas e de instituições financeiras públicas ou controladas pelo poder público, pelo prazo de 1 a 
+5 anos); 
+ 
+● Redução do valor da multa aplicável em até 2/3 (dois terços).  
+ 
+2) Interrupção do prazo prescricional (art. 16, § 9º) 
+ 
+● A simples proposta interrompe? Não, o que interrompe o prazo prescricional é a efetiva celebração (assinatura) 
+do acordo de leniência.  
+
+ 
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+ 
+3) Divulgação do acordo (art. 16, § 6º) 
+ 
+Art. 16, § 6º A proposta de acordo de leniência somente se tornará pública após a efetivação do respectivo acordo, salvo 
+no interesse das investigações e do processo administrativo. 
+ 
+Extensão ao grupo econômico: desde que firmem o acordo em conjunto (art. 16, § 5º)  
+ 
+4) Rejeição da proposta 
+ 
+● Não importará em reconhecimento da prática do ato ilícito investigado (art. 16, § 7º). 
+ 
+5) Descumprimento do acordo 
+ 
+● Impossibilidade de novo acordo por 3 anos (art. 16, § 8º). 
+● Perda dos benefícios. 
+ 
+Críticas ao modelo adotado 
+ 
+● Não contemplou a participação do Ministério Público. 
+● Não prevê a possibilidade de isenção total. 
+● Não traz benefícios na esfera penal para as pessoas físicas. 
+ 
+Responsabilização judicial 
+ 
+Um mesmo ato lesivo pode ser punido na esfera administrativa e, concomitantemente, na esfera judicial. 
+ 
+Art. 18.  Na esfera administrativa, a responsabilidade da pessoa jurídica não afasta a possibilidade de sua 
+responsabilização na esfera judicial. 
+ 
+Possibilidade de dupla responsabilização. 
+ 
+Instrumento? Ação civil pública 
+ 
+Art. 21.  Nas ações de responsabilização judicial, será adotado o rito previsto na Lei no 7.347, de 24 de julho de 1985. 
+ 
+   
+Disciplina processual aplicável: 
+● Normas processuais da LAE; 
+● Normas do microssistema de processo coletivo; 
+● Normas do Código de Processo Civil. 
+ 
+Legitimação ativa (art. 19) 
+● União; 
+● Estados;  
+● Distrito federal; 
+
+ 
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+● Municípios; 
+● Ministério Público 
+ 
+BLOCO 05 
+ 
+Administração indireta?  
+ 
+Há divergência doutrinária quanto à legitimação ativa da Administração indireta. Parte da doutrina a rejeita; outra a 
+admite. 
+ 
+Prevalece, contudo, o entendimento de que a legitimação deve ser interpretada de forma extensiva, de modo a abranger 
+as entidades da Administração indireta. 
+ 
+Legitimidade concorrente e disjuntiva. 
+ 
+Quando não for o autor, o MP atuará como fiscal da ordem jurídica (art. 5º, § 1º, LACP). 
+ 
+Indisponibilidade de bens na LAE (art. 19, § 4º) 
+ 
+Art. 19, § 4º O Ministério Público ou a Advocacia Pública ou órgão de representação judicial, ou equivalente, do ente 
+público poderá requerer a indisponibilidade de bens, direitos ou valores necessários à garantia do pagamento da multa 
+ou da reparação integral do dano causado, conforme previsto no art. 7º, ressalvado o direito do terceiro de boa-fé. 
+ 
+● Finalidade: assegurar o futuro pagamento da multa e reparação dos danos causados  
+● Pressupostos: STJ, Resp 2.177.993/PR, 1ª Turma, j. 27.06.2025 
+● Não exige o requisito do perigo de dano, que é presumido, bastando a prova do ato lesivo. 
+ 
+Legitimação ativa exclusiva do Ministério Público (art. 20) 
+ 
+Art. 20.  Nas ações ajuizadas pelo Ministério Público, poderão ser aplicadas as sanções previstas no art. 6º, sem prejuízo 
+daquelas previstas neste Capítulo, desde que constatada a omissão das autoridades competentes para promover a 
+responsabilização administrativa. 
+ 
+Condições para aplicação de sanção administrativa numa ação civil pública: 
+i. 
+que a ação tenha sido proposta pelo Ministério Público; e  
+ii. 
+omissão das autoridades competentes para promover a responsabilização administrativa.    
+ 
+Omissão:  
+● não instauração do PAR;  
+● demora exagerada e injustificada na tramitação do PAR; e  
+● manifestação inequívoca tendente à impunidade.  
+ 
+Legitimação passiva: 
+● Pessoa jurídica de direito privado; 
+● Pessoa natural autora, coautora ou partícipe do ato lesivo; 
+
+ 
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+ 
+Atenção:  
+a) a responsabilidade das pessoas naturais é subjetiva;  
+b) na esfera judicial, a responsabilidade das pessoas naturais fica limitada à dimensão ressarcitória. 
+ 
+É caso de litisconsórcio passivo necessário (ar. 114, CPC)? 
+ 
+Art. 3º, § 1º A pessoa jurídica será responsabilizada independentemente da responsabilização individual das pessoas 
+naturais referidas no caput. 
+ 
+Sanções (art. 19) 
+ 
+I - perdimento dos bens, direitos ou valores que representem vantagem ou proveito direta ou indiretamente obtidos da 
+infração, ressalvado o direito do lesado ou de terceiro de boa-fé; 
+ 
+II - suspensão ou interdição parcial de suas atividades; 
+ 
+III - dissolução compulsória da pessoa jurídica; 
+ 
+IV - proibição de receber incentivos, subsídios, subvenções, doações ou empréstimos de órgãos ou entidades públicas e 
+de instituições financeiras públicas ou controladas pelo poder público, pelo prazo mínimo de 1 (um) e máximo de 5 (cinco) 
+anos. 
+ 
+⮚ Pode ser excluída pelo acordo de leniência. 
+ 
+Dissolução compulsória: 
+ 
+§ 1º A dissolução compulsória da pessoa jurídica será determinada quando comprovado: 
+ 
+I - ter sido a personalidade jurídica utilizada de forma habitual para facilitar ou promover a prática de atos ilícitos; ou 
+ 
+II - ter sido constituída para ocultar ou dissimular interesses ilícitos ou a identidade dos beneficiários dos atos praticados. 
+ 
+Prescrição 
+ 
+Art. 25.  Prescrevem em 5 (cinco) anos as infrações previstas nesta Lei, contados da data da ciência da infração ou, no 
+caso de infração permanente ou continuada, do dia em que tiver cessado. 
+ 
+Termo de início:  
+● ciência da infração (regra);  
+● em caso de infração permanente ou continuada, do dia em que tiver cessado. 
+ 
+Hipóteses de interrupção: 
+● instauração do PAR (LAE, art. 25, parágrafo único)  
+● a celebração do acordo de leniência (LAE, art. 16, § 9º) 
+
+ 
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+ 
+E a pretensão de ressarcimento de dano ao erário? Não há, até o momento, uma posição consolidada dos tribunais. Por 
+razões de coerência e racionalidade sistêmica, contudo, pode-se sustentar que, dada a proximidade entre o ato lesivo à 
+Administração Pública e o ato de improbidade administrativa — ambos marcados, em regra, por condutas dolosas e pela 
+lesão ao patrimônio público —, a disciplina da pretensão reparatória deve seguir a mesma orientação. Nessa linha, à luz 
+da jurisprudência do Supremo Tribunal Federal no âmbito da LIA, a pretensão de ressarcimento deve ser considerada 
+imprescritível. 
+ 
+Diálogo entre a Lei 8.429/92 e a Lei 12.846/2013 
+ 
+Requisitos para a aplicação simultânea dos dois diplomas legais: 
+● Subsunção da conduta ilícita na tipologia das duas leis. 
+● Envolvimento de agente público. 
+ 
+Pós-reforma da LIA: 
+ 
+LIA, Art. 3º (...) § 2º As sanções desta Lei não se aplicarão à pessoa jurídica, caso o ato de improbidade administrativa seja 
+também sancionado como ato lesivo à administração pública de que trata a Lei nº 12.846, de 1º de agosto de 2013. 
+ 
+● Necessidade de releitura do artigo 30, I, da LAE 
+ 
+Art. 30. A aplicação das sanções previstas nesta Lei não afeta os processos de responsabilização e aplicação de penalidades 
+decorrentes de: 
+ 
+I - ato de improbidade administrativa nos termos da Lei nº 8.429, de 2 de junho de 1992 ; e 
+ 
+Conclusão: aplicação subsidiária da LIA às pessoas jurídicas de direito privado infratoras 
+ 
+PROCESSUAL CIVIL E ADMINISTRATIVO. NEGATIVA DE PRESTAÇÃO JURISDICIONAL. INEXISTÊNCIA. LEI DE IMPROBIDADE 
+ADMINISTRATIVA E LEI ANTICORRUPÇÃO. UTILIZAÇÃO CONJUNTA. POSSIBILIDADE. PRINCÍPIO DO NON BIS IN IDEM . 
+VIOLAÇÃO. NÃO OCORRÊNCIA.  
+1. Não há violação ao art. 1.022 do CPC quando o órgão julgador, de forma clara e coerente, fundamenta adequadamente 
+sua decisão, enfrentando as questões essenciais ao deslinde da causa, sendo certo que o mero descontentamento da 
+parte com o julgamento desfavorável não caracteriza ausência de prestação jurisdicional. 2. A utilização conjunta das Leis 
+n. 8.429/1992 (Lei de Improbidade Administrativa) e n. 12.846/2013 (Lei Anticorrupção) para fundamentar uma mesma 
+ação civil não configura, por si só, violação ao princípio do non bis in idem. 3. É possível que as duas legislações sejam 
+empregadas concomitantemente para fundamentar uma mesma ação ou diferentes processos, pois o que não é 
+admissível é a imposição de sanções idênticas com base no mesmo fundamento e pelos mesmos fatos. Caso, ao final da 
+demanda, sejam aplicadas as penalidades previstas na Lei Anticorrupção, aí, sim, é que deverá ficar prejudicada a 
+imposição de sanções idênticas estabelecidas na Lei de Improbidade relativas ao mesmo ilícito. 4. A preocupação com a 
+não sobreposição de penalidades deve ser devidamente examinada no momento da sentença, quando se analisará o 
+mérito e a natureza das infrações, e não na fase preliminar da ação. 5. O art. 30, inciso I, da Lei n. 12.846/2013 reforça a 
+Documento eletrônico VDA45717672 assinado eletronicamente nos termos do Art.1º §2º inciso III da Lei 11.419/2006 
+Signatário(a): LUIZ ALBERTO GURGEL DE FARIA Assinado em: 19/02/2025 18:42:21 Publicação no DJEN/CNJ de 
+24/02/2025. Código de Controle do Documento: 4ee73271-f541-42bd-b183-214f0d536e0a compatibilidade entre os 
+
+ 
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+diplomas, determinando que as sanções da Lei Anticorrupção não excluem aquelas previstas na Lei de Improbidade. 6. 
+Recurso Especial desprovido. (STJ, 1ª Turma, Rel. Min. Gurgel de Faria, j. 19.02.2025).  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 

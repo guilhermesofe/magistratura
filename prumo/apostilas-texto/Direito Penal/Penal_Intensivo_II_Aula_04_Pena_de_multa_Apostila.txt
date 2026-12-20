@@ -1,0 +1,603 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO II 
+CLEBER MASSON 
+DIREITO PENAL 
+AULA 4 
+ 
+ 
+ROTEIRO DE AULA  
+ 
+ 
+Sumário 
+PENA DE MULTA 
+1. Conceito 
+2. Fundo Penitenciário 
+3. Critério Adotado para a Pena de Multa 
+4. Aplicação da Pena de Multa (Sistema Bifásico) 
+5. Multa Ineficaz 
+5.1. Multa Ineficaz e Legislação Penal Especial 
+5.2. Multa Irrisória 
+6. Multa Excessiva 
+a) Lei 9.099/1995 
+b) Crimes contra a propriedade industrial – Lei 9.279/1996 
+7. Pagamento Voluntário da Pena de Multa 
+8. Execução da Pena de Multa 
+8.1. Legitimidade para Execução da Pena de Multa 
+9. Pena de Multa e Habeas Corpus 
+PARTE II: CONCURSO DE CRIMES 
+1. Conceito 
+2. Espécies 
+3. Sistemas de Aplicação da Pena no Concurso de Crimes 
+4. Concurso Material 
+4.1. Dispositivo legal e conceito (CP, art. 69, caput, 1ª parte) 
+4.2. Espécies de Concurso Material 
+4.3. Momento para a soma das penas: Na sentença ou na execução penal. 
+4.4. Imposição cumulativa de penas de reclusão e detenção 
+4.5. Cumulação de pena privativa de liberdade com restritiva de direitos (CP, art. 69, § 1º) 
+4.6. Cumprimento sucessivo ou simultâneo de penas restritivas de direitos (CP, art. 69, § 2º) 
+5. Concurso Formal 
+5.1. Dispositivo legal e conceito (CP, art. 70) 
+5.2. Espécies e aplicação da pena 
+5.3. Teorias sobre o concurso formal: Subjetiva vs. Objetiva. 
+5.4. Concurso material benéfico (CP, art. 70, parágrafo único) 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+6. Crime Continuado 
+6.1. Dispositivo legal e conceito (CP, art. 71) 
+6.2. Origem Histórica 
+6.3. Natureza Jurídica 
+6.4. Requisitos do Crime Continuado 
+6.5. Espécies de Crime Continuado e Dosimetria da Pena 
+6.6. Crime Continuado e Concurso Material Benéfico 
+6.7. Crime Continuado vs. Crime Habitual 
+7. Concurso de Crimes e Suspensão Condicional do Processo 
+ 
+ 
+Bloco 01: 
+PENA DE MULTA 
+1. Conceito 
+A pena de multa é uma espécie de sanção penal de natureza patrimonial - consistente no pagamento 
+de quantia em dinheiro ao Fundo Penitenciário.  
+ 
+2. Fundo Penitenciário 
+- Lei Complementar 79/1994: Dispõe sobre o Fundo Penitenciário Nacional (FUNPEN). 
+ 
+O Fundo Penitenciário Nacional foi criado pela LC 79/94, é gerido pelo Departamento Penitenciário 
+Nacional (DEPEN) e está alocado no âmbito do Ministério da Justiça e da Segurança Pública (MJSP). 
+ 
+- Existem Fundos Penitenciários Estaduais?  
+Os Estados podem criar fundos penitenciários porque possuem competência concorrente em matéria 
+penitenciária.  
+ 
+CF, art. 24: “Compete à União, aos Estados e ao Distrito Federal legislar concorrentemente sobre:  
+I - direito tributário, financeiro, penitenciário, econômico e urbanístico.” 
+ 
+Exemplo: a Lei 9.171/95 trata do Fundo Penitenciário do Estado de São Paulo. 
+ 
+3. Critério Adotado para a Pena de Multa 
+- Dia-multa: os tipos penais se limitam a prever a pena de multa, sem indicar o respectivo valor, sendo 
+que a parte geral fornece ao juiz ferramentas para calcular a pena de multa. 
+ 
+A Lei 8.666/82 já foi revogada, mas ela possuía previsão sobre a pena de multa e a calculava que de 
+forma diferente do CP. 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+ 
+Art. 99, caput, da Lei 8.666/1993: “A pena de multa cominada nos arts. 89 a 98 desta Lei consiste no 
+pagamento de quantia fixada na sentença e calculada em índices percentuais, cuja base 
+corresponderá ao valor da vantagem efetivamente obtida ou potencialmente auferível pelo agente.” 
+ 
+4. Aplicação da Pena de Multa (Sistema Bifásico) 
+-   Sistema bifásico: CP, art. 49, caput, e § 1º. 
+ 
+O Código Penal adota a sistemática bifásico para o cálculo da pena de multa.  
+ 
+“Art. 49 - A pena de multa consiste no pagamento ao fundo penitenciário da quantia fixada na 
+sentença e calculada em dias-multa. Será, no mínimo, de 10 (dez) e, no máximo, de 360 (trezentos e 
+sessenta) dias-multa. 
+§ 1º - O valor do dia-multa será fixado pelo juiz não podendo  ser  inferior  a  um  trigésimo  do  maior  
+salário mínimo mensal vigente ao tempo do fato, nem superior a 5 (cinco) vezes esse salário.” 
+Fase 
+Regras e Limites (CP, art. 49) 
+ 
+- 1ª Fase: o juiz calcula o número de dias-multa. 
+Mínimo: 10 dias-multa. 
+Máximo: 360 dias-multa. 
+Nessa fase o juiz utiliza os mesmos critérios adotados para calcular a pena privativa de liberdade 
+(circunstâncias judiciais favoráveis/desfavoráveis, atenuantes e agravantes, causas de aumento e 
+diminuição). 
+ 
+- 2ª Fase: o juiz calcula o valor do dia-multa 
+ 
+Mínimo: 1/30 do salário mínimo; 
+Máximo: 5 salários mínimos. 
+Para calcular o valor do dia-multa, o juiz se baseia unicamente na situação econômica do réu. 
+ 
+Exemplo 01: 10 dias-multa x 01 salário mínimo = 10 salários mínimos. 
+ 
+O sistema bifásico da pena de multa atende ao princípio constitucional da individualização da pena. 
+ 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+Exemplo 02: condenado pobre e reincidente condenado ao pagamento de 100 dias-multas no valor 
+de 1/30 do salário-mínimo cada. 
+ 
+Exemplo 03: condenado rico e primário condenado a 10 dias-multas no valor de 05 salários mínimos 
+cada. 
+ 
+5. Multa Ineficaz 
+“Art. 60 - Na fixação da pena de multa o juiz deve atender, principalmente, à situação econômica do 
+réu. 
+§ 1º - A multa pode ser aumentada até o triplo, se o juiz considerar que, em virtude da situação 
+econômica do réu, é ineficaz, embora aplicada no máximo.” 
+ 
+5.1. Multa Ineficaz e Legislação Penal Especial 
+O aumento máximo admitido pelo CP é o triplo, mas existem exceções na legislação penal especial. 
+ 
+a) Lei de Drogas: 
+“Art. 43.  Na fixação da multa a que se referem os arts. 33 a 39 desta Lei, o juiz, atendendo ao que 
+dispõe o art. 42 desta Lei, determinará o número de dias-multa, atribuindo   a   cada   um,   segundo   
+as   condições econômicas dos acusados, valor não inferior a um trinta avos  nem  superior  a  5  (cinco)  
+vezes  o  maior  salário- mínimo. 
+Parágrafo único. As multas, que em caso de concurso de crimes serão impostas sempre 
+cumulativamente, podem ser aumentadas até o décuplo se, em virtude da situação econômica do 
+acusado, considerá-las o juiz ineficazes, ainda que aplicadas no máximo. 
+ 
+Bloco 02: 
+b) Crimes contra a propriedade industrial - Lei 9.279/199: 
+“Art. 197. As penas de multa previstas neste Título serão fixadas, 
+ no mínimo, em 10 (dez) e, 
+no máximo, em 360 (trezentos e sessenta) dias-multa, de acordo com a sistemática do Código Penal.  
+Parágrafo único. A multa poderá ser aumentada ou reduzida, em até 10 (dez) vezes, em face das 
+condições pessoais do agente e da magnitude da vantagem auferida, independentemente  da  norma  
+estabelecida  no  artigo anterior.” 
+ 
+ 
+ 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+c) Crimes contra o Sistema Financeiro Nacional - Lei 7.492/1986: 
+“Art.  33.  Na  fixação  da  pena  de  multa  relativa  aos crimes previstos nesta lei, o limite a que se 
+refere o § 1º do art. 49 do Código Penal, aprovado pelo Decreto-lei nº 2.848, de 7 de dezembro 
+de.1940, pode ser estendido até o décuplo, se verificada a situação nele cogitada.” 
+ 
+5.2. Multa Irrisória 
+A multa irrisória é aquela de valor extremamente reduzido. 
+ 
+Ela deve ser cobrada em caso de inadimplência do acusado? 
+- 1ª corrente: não - o Estado gastaria mais com a cobrança quando comparado ao valor a ser 
+arrecadado.  
+ 
+- 2ª corrente: sim - a finalidade da multa enquanto pena não é a arrecadação, mas sim a retribuição e 
+a prevenção geral ou especial; além disso, é imperativa (o Estado não pode abrir mão). 
+ 
+6. Multa excessiva 
+O CP não trata da matéria, mas algumas leis sim. 
+ 
+a) Lei 9.099/1995 
+Art. 76, § 1º: “Nas hipóteses de ser a pena de multa a única aplicável, o Juiz poderá reduzi-la até a 
+metade.” 
+ 
+b) Crimes contra a propriedade industrial – Lei 9.279/1996 
+“Art. 
+197. As penas de multa previstas neste Título serão fixadas, 
+no mínimo, em 10 (dez) e, no 
+máximo, em 360 (trezentos 
+e sessenta) dias-multa, de acordo com a sistemática do Código Penal.  
+Parágrafo único. A multa poderá ser aumentada ou reduzida, em até 10 (dez) vezes, em face das 
+condições pessoais do agente e da magnitude da vantagem auferida, independentemente  da  norma  
+estabelecida  no  artigo anterior.” 
+ 
+7. Pagamento Voluntário da Pena de Multa 
+CP, art. 50: CP, art. 50: “A multa deve ser paga dentro de 10 (dez) dias depois de transitada em julgado 
+a sentença. A requerimento do condenado e conforme as circunstâncias, o juiz pode permitir que o 
+pagamento se realize em parcelas mensais.” 
+ 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+Obs.: o CP e a LEP não fixam o número de parcelas. 
+ 
+A LEP possui previsão que autoriza o desconto em folha de pagamento. 
+LEP, Art. 168. O Juiz poderá determinar que a cobrança da multa se efetue mediante desconto no 
+vencimento ou salário do condenado, nas hipóteses do artigo 50, § 1º, do Código Penal, observando-
+se o seguinte: 
+I - o limite máximo do desconto mensal será o da quarta parte da remuneração e o mínimo o de um 
+décimo; 
+II - o desconto será feito mediante ordem do Juiz a quem de direito; 
+III - o responsável pelo desconto será intimado a recolher mensalmente, até o dia fixado pelo Juiz, a 
+importância determinada. 
+ 
+8. Execução da Pena de Multa 
+- Análise histórica: 
+Até 1996 a ausência do pagamento autorizava a conversão da pena de multa em prisão.  
+Com a Lei 9.268/96, a pena de multa não paga passa a ser cobrada como dívida de valor e não pode 
+mais ser convertida em prisão - exceção: pena privativa de liberdade convertida em pena de multa 
+ 
+Art. 51 do CP: “Transitada em julgado a sentença condenatória, a multa será executada perante o juiz 
+da execução  penal  e  será  considerada  dívida  de  valor, aplicáveis as normas relativas à dívida ativa 
+da Fazenda Pública,   inclusive   no   que   concerne   às   causas interruptivas e suspensivas da 
+prescrição.” 
+ 
+8.1. Legitimidade para Execução da Pena de Multa  
+Atualmente, a pena de multa é cobrada pelo MP perante a Vara de Execução Penal. 
+ 
+Obs.: embora cobrada como dívida de valor, a pena de multa possui natureza jurídica de pena - STF: 
+ADI 3.150. 
+ 
+A natureza jurídica da pena de multa é estabelecida pela CF. 
+ 
+Súmula 521 do STJ (perdeu a eficácia): “A legitimidade para a execução fiscal da pena de multa 
+pendente de pagamento imposta em sentença condenatória é exclusiva da Procuradoria da Fazenda 
+Pública.”   
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+ 
+9. Pena de Multa e “Habeas Corpus” 
+O HC não pode ser utilizado para discutir exclusivamente a pena de multa porque ele só pode ser 
+utilizado quando existe risco ou ofensa, atual e iminente, à liberdade de locomoção. 
+ 
+Súmula 693/STF: Súmula 693 do STF: “Não cabe habeas corpus contra decisão condenatória a pena 
+de multa, ou relativo a processo em curso por infração penal a que a pena pecuniária seja a única 
+cominada.” 
+ 
+Bloco 03: 
+CONCURSO DE CRIMES 
+1. Conceito  
+O concurso de crimes é o instituto que se verifica quando o agente, mediante uma ou mais condutas, 
+pratica dois ou mais crimes. 
+  
+No concurso de crimes há unidade ou pluralidade de condutas, mas sempre pluralidade de crimes. 
+ 
+2. Espécies 
+- Art. 69 do CP: concurso material - é a regra geral; 
+- Art. 70 do CP: concurso formal - exceção; 
+- Art. 71 do CP: crime continuado - exceção. 
+ 
+3. Sistemas de Aplicação da Pena no Concurso de Crimes 
+a) Cúmulo Material: soma da pena de todos os crimes praticados pelo réu. 
+ 
+O sistema do cúmulo material foi adotado pelo CP para o concurso material e para o concurso formal 
+impróprio ou imperfeito. 
+ 
+b) Exasperação: aplica-se apenas uma das penas aumentada de determinado percentual. 
+ 
+O sistema da exasperação é adotado para o concurso formal próprio ou perfeito e no crime 
+continuado. 
+ 
+c) Absorção: aplica-se a pena do crime mais grave que absorve todas as demais. 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+ 
+O sistema da absorção surge nos crimes falimentares do revogado DL 7.661/45. Com a Lei 11.101/05, 
+o STJ tem decidido por sua manutenção - STJ: Resp. 1.617.129. 
+ 
+4. Concurso material ou real 
+4.1. Dispositivo legal e conceito (CP, art. 69, caput, 1ª parte): 
+O concurso material ou real é a espécie de concurso de crimes disciplinado no art. 69 do CP, que se 
+verifica quando o agente, mediante mais de uma ação ou omissão, pratica dois ou mais crimes, 
+idênticos ou não. 
+ 
+No concurso material há pluralidade de condutas e de crimes. 
+ 
+Art. 69, caput: “Quando o agente, mediante mais de uma ação ou omissão, pratica dois ou mais crimes, 
+idênticos ou não, aplicam-se cumulativamente as penas privativas de liberdade em que haja 
+incorrido.” 
+ 
+4.2. Espécies de Concurso Material: 
+a) Homogêneo: o agente pratica dois ou mais crimes idênticos - contidos no mesmo tipo penal 
+(exemplo: dois furtos, dois roubos, dois homicídios). 
+ 
+b) Heterogêneo: o agente pratica dois ou mais crimes diversos - contidos em tipos penais diversos. 
+ 
+O CP adota o sistema do cúmulo material no concurso material = soma das penas de todos os crimes 
+cometidos pelo réu. 
+ 
+4.3. Momento para a soma das penas: Na sentença ou na execução penal. 
+- Crimes conexos: como os crimes são objetos da mesma ação penal, a soma das penas é realizada na 
+sentença ou acórdão condenatório. 
+ 
+- Ações penais diversas: a soma das penas é realizada na execução penal. 
+ 
+4.4. Imposição cumulativa de penas de reclusão e detenção  
+As penas mais graves são executadas primeiro -as penas mais brandas são executadas depois. 
+ 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+Art. 69, “caput”, parte final: “No caso de aplicação cumulativa de penas de reclusão e de detenção, 
+executa- se primeiro aquela.” 
+ 
+4.5. Cumulação de pena privativa de liberdade com restritiva de direitos  
+Art. 69, § 1º: “Na hipótese deste artigo, quando ao agente tiver sido aplicada pena privativa de 
+liberdade, não suspensa, por um dos crimes, para os demais será incabível a substituição de que trata 
+o art. 44 deste Código.” 
+ 
+Atualmente é possível que a pena restritiva de direitos pode ser cumprida junto com a pena privativa 
+de direitos desde que compatíveis entre si. Dessa forma,esse dispositivo deve ser interpretado com 
+cautela e a nova sistemática da pena restritiva de direitos . 
+ 
+4.6. Cumprimento sucessivo ou simultâneo de penas restritivas de direitos (CP, art. 69, § 2º): 
+Art. 69, § 2º: “Quando forem aplicadas penas restritivas de direitos, o condenado cumprirá 
+simultaneamente as que forem compatíveis entre si e sucessivamente as demais.” 
+ 
+5. Concurso formal ou ideal 
+5.1. Dispositivo legal e conceito (CP, art. 70) 
+É a espécie de concurso de crimes prevista no art. 70 do CP, que ocorre quando o agente, mediante 
+uma só ação ou omissão, pratica dois ou mais crimes, idênticos ou não. 
+ 
+Concurso formal = unidade de conduta + pluralidade de crimes. 
+ 
+Art. 70: “Quando o agente, mediante uma só ação ou omissão, pratica dois ou mais crimes, idênticos 
+ou não, aplica-se-lhe a mais grave das penas cabíveis ou, se iguais, somente uma delas, mas 
+aumentada, em qualquer caso, de um sexto até metade. As penas aplicam-se, entretanto, 
+cumulativamente, se a ação ou omissão é dolosa e os crimes concorrentes resultam de desígnios 
+autônomos, consoante o disposto no artigo anterior.” 
+ 
+5.2. Espécies e aplicação da pena: 
+a) Homogêneo: crimes idênticos - previstos no mesmo tipo penal. 
+ 
+b) Heterogêneo: crimes diversos - previsto em tipos penais diferentes. 
+ 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+Bloco 04: 
+c) Perfeito ou próprio: aquele em que pluralidade de resultados não emana de desígnios autônomos. 
+ 
+Desígnios autônomos = dolos autônomos. 
+ 
+O concurso formal próprio ou perfeito ocorre entre um crime doloso e crime culposo ou entre crimes 
+culposos. 
+ 
+Concurso formal próprio ou perfeito o CP adota o sistema da exasperação - o juiz aplica a pena de um 
+dos crimes, qualquer delas se idênticas ou a mais grave se diversas, aumentada de 1/6 a 1/2. 
+ 
+STF/STJ: o critério utilizado pelo juiz para aumentar a pena é o número de crimes praticados pelo réu. 
+- 2 crimes: aumento de 1/6; 
+- 3 crimes: aumento de 1/5; 
+- 4 crimes: aumento de 1/4; 
+- 5 crimes: aumento de 1/3; 
+- 6 ou mais crimes: aumento de 1/2. 
+ 
+A tabela acima não viola a proporcionalidade e a individualização da pena: se o réu comete mais de 
+sete crimes, seis deles são utilizados para aplicação do aumento máximo (1/2) e os demais são 
+utilizados na primeira fase como circunstância judicial desfavorável. 
+ 
+d) Imperfeito ou impróprio: aquele em que pluralidade de resultados emana de desígnios autônomos. 
+ 
+O concurso formal impróprio ou imperfeito é o concurso formal entre crimes dolosos.  
+ 
+O CP adota do sistema do cúmulo material = as penas de todos os crimes são somadas. 
+ 
+5.3. Teorias sobre o concurso formal: Subjetiva vs. Objetiva. 
+a) Subjetiva: o concurso formal exige unidade de desígnios (dolo). 
+ 
+ 
+b) Objetiva: o concurso formal não exige unidade de desígnios (dolo) - é a teoria adotada pelo CP. 
+ 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+5.4. Concurso material benéfico ou favorável 
+Art. 70, Parágrafo Único: “Não poderá a pena exceder a que seria cabível pela regra do art. 69 deste 
+Código.”  
+ 
+A regra do parágrafo único do art. 70 é aplicada apenas ao concurso formal próprio ou perfeito = se a 
+aplicação do sistema da exasperação prejudicar o réu, o juiz deve desprezá-lo. 
+ 
+Se o sistema da exasperação resultar em pena maior do que a simples soma das penas, aplica-se a 
+soma (concurso material). 
+ 
+Exemplo: condenação de 12 anos por homicídio qualificado por motivo torpe e 03 meses pelo crime 
+de lesão corporal culposa - nesse caso, ao aplicar o sistema da exasperação, pelo concurso formal 
+próprio ou perfeito, a pena final seria de 14 anos (12 anos + 1/6) ; por esse motivo deve ser aplicado 
+o concurso material: as penas somadas resultam em 12 anos e 03 meses. 
+ 
+6. Crime continuado ou continuidade delitiva 
+6.1. Dispositivo legal e conceito (CP, art. 71): 
+O crime continuado ou continuidade delitiva é a espécie de concurso de crimes disciplinada no art. 71 
+do CP, que se verifica quando o agente, mediante mais de uma ação ou omissão, pratica dois ou mais 
+crimes da mesma espécie e, pelas condições de tempo, lugar, maneira de execução e outras 
+semelhantes, devem os subsequentes ser havidos como continuação do primeiro.  
+ 
+Art. 71, caput: “Quando o agente, mediante mais de uma ação ou omissão, pratica dois ou mais crimes 
+da mesma espécie e, pelas condições de tempo, lugar, maneira de execução e outras semelhantes, 
+devem os subseqüentes ser havidos como continuação do primeiro, aplica-se-lhe a pena de um só dos 
+crimes, se idênticas, ou a mais grave, se diversas, aumentada, em qualquer caso, de um sexto a dois 
+terços.” 
+ 
+Crime continuado ou continuidade delitiva = pluralidade de condutas + pluralidade de crimes + 
+requisitos específicos. 
+ 
+Dessa forma, o crime continuado ou continuidade delitiva é um concurso material dotado de algumas 
+peculiaridades.  
+ 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+6.2. Origem Histórica 
+- Século XIV: Glosadores italianos (Bartolo de Sassoferrato e Baldo de Ubaldi). 
+- Séculos XV e XVI: Práticos italianos (Julio Claro e Próspero Farináceo). 
+- Lei Carolina: “Se ficar devidamente provado que o ladrão atual se encontra na prática do seu terceiro 
+furto, ver-se-á considerado como 'ladrão famoso', não menos culpado do que os ladrões violentos, e 
+deverá ser condenado à morte.” - Teoria da ficção jurídica. 
+ 
+6.3. Natureza Jurídica 
+O crime continuado decorre de uma ficção jurídica. 
+ 
+O crime continuado é composto por vários crimes independentes (crimes parcelares) que, para fins 
+de aplicação da pena, a lei considera como crime único. 
+ 
+A teoria da ficção jurídica só vale para fins de aplicação da pena.  
+ 
+6.4. Requisitos do Crime Continuado 
+a) Pluralidade de condutas: mais de uma ação ou omissão. 
+ 
+b) Pluralidade de crimes da mesma espécie:  
+- 1ª posição: os crimes da mesma espécie apresentam características comuns (exemplo: furto 
+mediante fraude e estelionato, roubo e  extorsão). 
+ 
+- 2ª posição: crimes da mesma espécie são aqueles previstos no mesmo tipo penal e apresentam a 
+mesma estrutura jurídica (ofensa ao mesmo bem jurídico) - STF e STJ. 
+ 
+Bloco 05: 
+c) Conexão temporal: entre um crime parcelar e outro não pode haver intervalo superior a 30 dias 
+(critério fixado pela jurisprudência). 
+ 
+Exemplo: crime 01, crime 02, crime 03, crime 04, crime 05, crime 06 -nesse caso: 
+- entre o crime 01 e o crime 02 não pode ter intervalo superior a 30 dias; 
+- entre o crime 02 e o crime 03 não pode ter intervalo superior a 30 dias;  
+- entre o crime 03 e o crime 04 não pode ter intervalo superior a 30 dias;  
+- entre o crime 04 e o crime 05 não pode ter intervalo superior a 30 dias;  
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+- entre o crime 05 e o crime 06 não pode ter intervalo superior a 30 dias;  
+ 
+Obs.: a depender do número de crimes e da complexidade, o STF e o STJ admitem prazos maiores. 
+ 
+d) Conexão espacial: são as conexões de lugar - os crimes parcelares devem ser praticados na mesma 
+cidade ou em cidades contíguas. 
+ 
+e) Conexão modal: diz respeito a maneira de execução - os crimes parcelares devem apresentar modo 
+de execução semelhante (não necessariamente idênticos). 
+ 
+f) Outras condições semelhantes: conexão ocasional  
+Na conexão ocasional o crime posterior é praticado em razão da facilidade proporcionada pelo crime 
+anterior. 
+ 
+f) Exige-se unidade de desígnio? 
+- Teoria objetiva pura: não, a configuração do crime continuado depende apenas dos requisitos 
+objetivos do art. 71 do CP - se a lei não exigiu unidade de desígnio, ela não pode ser exigido no caso 
+concreto 
+ 
+- Teoria mista ou objetivo-subjetiva: além dos requisitos objetivos previstos no art. 71 do CP, o crime 
+continuado depende do requisito subjetivo, a unidade de desígnio. Dessa forma, o crime continuado 
+deve ser fruto de um projeto previamente elaborado pelo agente. 
+ 
+Exemplo: pegar 500,00 de uma vez chama muita atenção - por esse motivo, a empregada doméstica 
+pega 100,00 por semana. 
+ 
+A teoria mista ou objetivo-subjetiva é adotada pelo STF e STJ para diferenciar o crime continuado da 
+habitualidade criminosa. 
+ 
+Exemplo: “A” furta 52 carros, um por semana - se trata de crime habitual 
+ 
+6.5. Espécies de crime continuado e dosimetria da pena 
+a) Simples (art. 71, caput): as penas são iguais - o juiz aplica qualquer delas aumentadas de 1/6 a 2/3 
+observando o número de crimes. 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+ 
+b) Qualificado (art. 71, caput): as penas são diversas - o juiz aplica a pena mais grave aumentada de 
+1/6 a 2/3 observando o número de crimes. 
+ 
+- 2 crimes: aumento de 1/6; 
+- 3 crimes: aumento de 1/5; 
+- 4 crimes: aumento de 1/4; 
+- 5 crimes: aumento de 1/3; 
+- 6 crimes: aumento de 1/2; 
+- 7 ou mais crimes: aumento de 2/3. 
+ 
+Se o réu comete mais de sete crimes, sete deles são utilizados para aplicação do aumento máximo 
+(2/3) e os demais são utilizados na primeira fase como circunstância judicial desfavorável. 
+ 
+Súmula 659 do STJ: “A fração de aumento em razão da prática de crime continuado deve ser fixada de 
+acordo com o número de delitos cometidos, aplicando-se 1/6 pela prática de duas infrações, 1/5 para 
+três, 1/4 para quatro, 1/3 para cinco, 1/2 para seis e 2/3 para sete ou mais infrações.” 
+ 
+c) Específico (art. 71, parágrafo único):  
+Art. 71, parágrafo único: “Nos crimes dolosos, contra vítimas diferentes, cometidos com violência ou 
+grave ameaça à pessoa, poderá o juiz, considerando a culpabilidade, os antecedentes, a conduta social 
+e a personalidade do agente, bem como os motivos e as circunstâncias, aumentar a pena de um só 
+dos crimes, se idênticas, ou a mais grave, se diversas, até o triplo, observadas as regras do parágrafo 
+único do art. 70 e do art. 75 deste Código.” 
+ 
+O STF entende que o termo “até o triplo” significa “de 1/6 até o triplo". 
+ 
+O concurso material benéfico é aplicado. 
+ 
+6.6. Crime Continuado e Concurso Material Benéfico 
+Ao aplicar o sistema da exasperação, a pena não pode superar o valor que seria atingido se somadas. 
+ 
+6.7. Crime Continuado vs. Crime Habitual 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+No crime habitual, um único ato isoladamente considerado é penalmente irrelevante - cada ato 
+individualmente considerado é  
+ 
+No crime continuado, cada ato isoladamente considerado é um crime autônomo - eles são unificados 
+por ficção legal. 
+ 
+7. Concurso de crimes e suspensão condicional do processo 
+A suspensão condicional do processo é aplicada nos crimes de médio potencial ofensivo que possuem 
+pena mínima de 01 ano, pouco importando a pena máxima. 
+ 
+Súmula 723 do STF: “Não se admite a suspensão condicional do processo por crime continuado, se a 
+soma da pena mínima da infração mais grave com o aumento mínimo de 1/6 (um sexto) for superior 
+a 1 (um) ano.” 
+ 
+ 
+ 
+ 
+ 
+ 
+ 

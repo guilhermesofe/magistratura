@@ -1,0 +1,883 @@
+ 
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+DIREITO EMPRESARIAL 
+ALEXANDRE GIALLUCA 
+AULA 3 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+ 
+ 
+ 
+Tema: Nome Empresarial (continuação) e Estabelecimento Comercial  
+ 
+ 
+SUMÁRIO 
+ 
+8.9. DIFERENÇA ENTRE NOME EMPRESARIAL E MARCA ...................................................................................................................................................................1 
+8.10. DIFERENÇA ENTRE NOME EMPRESARIAL E TÍTULO DE ESTABELECIMENTO ...............................................................................................................................3 
+8.11. NOME EMPRESARIAL X DOMÍNIO DE INTERNET ......................................................................................................................................................................4 
+9. ESTABELECIMENTO EMPRESARIAL ...............................................................................................................................................................................................5 
+9.1. CONCEITO. ...........................................................................................................................................................................................................................5 
+9.2. ESTABELECIMENTO É DIFERENTE DE PATRIMÔNIO ...............................................................................................................................................................8 
+9.3. NATUREZA JUÍRIDCA DO ESTABECIMENTO ...........................................................................................................................................................................8 
+9.4. TRESPASSE ...........................................................................................................................................................................................................................9 
+9.5. AVIAMENTO OU GOODWILL OF TRADE .............................................................................................................................................................................. 21 
+ 
+ 
+BLOCO 1 
+ 
+8.9. DIFERENÇA ENTRE NOME EMPRESARIAL E MARCA 
+ 
+NOME EMPRESARIAL 
+MARCA 
+Serve para identificar o sujeito, que pode ser tanto 
+pessoa física, quanto pessoa jurídica. Exemplo: 
+Alpargatas S/A;  
+Não identifica pessoa, mas sim um produto ou serviço. 
+Exemplo: marcas da sociedade Alpargatas S/A – havaianas, 
+mizuno, etc.  
+
+ 
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+Para ter proteção é necessário registro na Junta 
+Comercial.  
+Ao passo que, a marca deve ser registrada no INPI.  
+A proteção é de âmbito estadual.  
+A proteção da marca é de âmbito federal.  
+ 
+ 
+TJ/PR 2019 – Juiz Substituto – CESPE  -  O nome empresarial identifica o sujeito de direito; a marca identifica, direta ou 
+indiretamente, produtos ou serviços. A respeito desses dois institutos — nome empresarial e marca —, assinale a opção 
+correta. 
+ 
+a) O registro da marca no Instituto Nacional da Propriedade Industrial (INPI) garante, consequentemente, a proteção do 
+nome empresarial, independentemente do registro deste nas juntas comerciais. 
+ 
+b) A proteção conferida ao nome empresarial se exaure nos limites do estado federado onde fica a junta comercial na 
+qual se fez seu registro, sendo sua proteção nos demais estados condicionada ao seu registro nas respectivas juntas 
+comerciais. 
+ 
+c) Devido ao princípio da especificidade, a proteção da marca de alto renome e do nome empresarial se restringe aos 
+segmentos dos produtos ou serviços passíveis de dúvidas. 
+ 
+d) O direito de utilização exclusiva de marca se extingue em vinte anos, podendo ser prorrogado, ao passo que o do nome 
+empresarial vigora por prazo indeterminado. 
+ 
+ 
+Exemplo:  
+ 
+                            NOME EMPRESARIAL                                MARCA 
+ 
+ 
+ 
+ 
+ 
+ 
+GABARITO: B 
+
+ 
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+ 
+8.10. DIFERENÇA ENTRE NOME EMPRESARIAL E TÍTULO DE ESTABELECIMENTO 
+ 
+Nome Fantasia: também conhecido como Nome de Fachada, é o nome popular de um estabelecimento, o apelido 
+comercial dado que pode ser ou não ser igual à sua marca. Geralmente, é o nome que serve para a divulgação de 
+determinado estabelecimento, visando o maior aproveitamento da sua marca e da estratégia de marketing e vendas. 
+ 
+Exemplo: Vários Supermercados com o nome empresarial de Cia Brasileira de Distribuição. Um nome desse não atrai 
+clientes. Por isso, coloca-se o nome empresarial “Pão de Açúcar” – que um título de estabelecimento, é um nome fantasia.  
+ 
+O mesmo se dá com o Mcdonalds que é o nome fantasia, ou seja, o título de estabelecimento  No CNPJ é possível 
+identificar o nome empresarial, que pode ser, por exemplo: Marcos Dourados Comércio de Alimentos LTDA.  
+ 
+Veja:  
+ 
+
+ 
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+ 
+ATENÇÃO:  Não há órgão para se fazer o registro de título de estabelecimento. O que temos é a Lei 9279/96 que prevê 
+como crime de concorrência desleal – utilizar o titulo de estabelecimento de outrem. Assim, na prática acaba-se 
+registrando o título de estabelecimento como marca, para ter proteção federal e registro no INPI.  
+ 
+Exemplo:  
+ 
+Nome empresarial 
+Francisco Barros e Renata Franco Sorveteria LTDA.  
+Título de Estabelecimento Beijo Gelado 
+Marca 
+Panegel (panetone com sorvete) 
+ 
+Geralmente, a confusão entre esses termos, pois há empresas que utilizam o mesmo termo para designar os três 
+elementos acima. Por exemplo: Itaú, Bradesco.  
+ 
+8.11. NOME EMPRESARIAL X DOMÍNIO DE INTERNET 
+ 
+O professor inicia o tópico, utilizando o exemplo: Suponha que exista uma empresa com o nome empresarial Empresa 
+Decolar, que foi devidamente registrado. Suponha que uma outra empresa registre como nome de domínio de internet 
+“Decolar.com.br”.  
+ 
+No Brasil, o registro de nomes de domínio na internet é regido pelo princípio "First Come, First Served", segundo o qual 
+é concedido o domínio ao primeiro requerente que satisfizer as exigências para o registro. 
+ 
+Como seria resolvida a situação acima? O STJ enfrentou o tema:  
+ 
+REsp 594404 / DF - RECURSO ESPECIAL 2003/0168857-8 – RELATOR Ministro RICARDO VILLAS BÔAS CUEVA (1147) 
+ÓRGÃO JULGADOR- T3 - TERCEIRA TURMA- DATA DO JULGAMENTO 05/09/2013 -n DATA DA PUBLICAÇÃO/FONTE 
+DJe 11/09/2013- RSTJ vol. 232 p. 202 – EMENTA: RECURSO ESPECIAL. AÇÃO DE ABSTENÇÃO DE USO. NOME 
+EMPRESARIAL. NOME DE DOMÍNIO NA INTERNET. REGISTRO. LEGITIMIDADE. CONTESTAÇÃO. AUSÊNCIA DE MÁ-FÉ. 
+DIVERGÊNCIA AUSÊNCIA NÃO DEMONSTRADA. DE SIMILITUDE FÁTICA. 1. A anterioridade do registro no nome 
+empresarial no órgão competente não assegura, por si só, ao seu titular o direito de exigir a abstenção de uso do nome 
+de domínio na rede mundial de computadores (internet) registrado por estabelecimento empresarial que também 
+ostenta direitos acerca do mesmo signo distintivo. 2. No Brasil, o registro de nomes de domínio na internet é regido 
+pelo princípio "First Come, First Served", segundo o qual é concedido o domínio ao primeiro requerente que satisfizer 
+as exigências para o registro. 3. A legitimidade do registro do nome do domínio obtido pelo primeiro requerente pode 
+
+ 
+ 
+ 
+5 
+www.g7juridico.com.br 
+ 
+ser contestada pelo titular de signo distintivo similar ou idêntico anteriormente registrado - seja nome empresarial, 
+seja marca. 4. Tal pleito, contudo, não pode prescindir da demonstração de má-fé, a ser aferida caso a caso, 
+podendo, se configurada, ensejar inclusive o cancelamento ou a transferência do domínio e a responsabilidade por 
+eventuais prejuízos. 
+ 
+O registro anterior de nome empresarial, por si só não é suficiente para fazer com que outra empresa se abstenha de 
+utilizar nome de domínio de internet semelhante. Para tanto será necessário comprovação de má-fé para desvio de 
+clientela. Isso porque, no Brasil quanto ao domínio de internet vale o princípio “First Come, First Served", segundo o qual 
+é concedido o domínio ao primeiro requerente que satisfizer as exigências para o registro. 
+ 
+TJ/PE - Cartório - 2024 – Provimento - Em relação aos bens imateriais envolvidos na atividade empresarial, julgue os itens 
+que se seguem, conforme a legislação de regência e a jurisprudência dos tribunais superiores. 
+ 
+I - A anterioridade do registro do nome empresarial no órgão competente confere a seu titular o direito a exigir abstenção, 
+em face de outras empresas, do uso do nome de domínio na rede mundial de computadores, uma vez que o nome de 
+domínio integra o estabelecimento empresarial para todos os fins → ERRADA 
+ 
+II - O contrato de trespasse somente produz efeito perante terceiros após o registro na junta comercial e a publicação na 
+imprensa oficial. 
+ 
+III - Os perfis em redes sociais explorados com finalidade empresarial podem ser caracterizados como estabelecimentos 
+virtuais. 
+ 
+Assinale a opção correta. 
+a) Apenas o item I está certo. 
+b) Apenas o item II está certo. 
+c) Apenas os itens I e III estão certos. 
+d) Apenas os itens II e III estão certos. 
+e) Todos os itens estão certos. 
+  
+9. ESTABELECIMENTO EMPRESARIAL 
+ 
+9.1. Conceito: É o complexo de bens organizado para o exercício de uma atividade empresarial.   
+ 
+ 
+
+ 
+ 
+ 
+6 
+www.g7juridico.com.br 
+ 
+Art. 1.142. Considera-se estabelecimento todo complexo de bens organizado, para exercício 
+da empresa, por empresário, ou por sociedade empresária. (Vide Lei nº 14.195, de 2021) 
+ 
+§ 1º O estabelecimento não se confunde com o local onde se exerce a atividade empresarial, 
+que poderá ser físico ou virtual. (Incluído pela Lei nº 14.382, de 2022) 
+ 
+§ 2º Quando o local onde se exerce a atividade empresarial for virtual, o endereço informado 
+para fins de registro poderá ser, conforme o caso, o endereço do empresário individual ou o de 
+um dos sócios da sociedade empresária. (Incluído pela Lei nº 14.382, de 2022) 
+ 
+§ 3º Quando o local onde se exerce a atividade empresarial for físico, a fixação do horário de 
+funcionamento competirá ao Município, observada a regra geral prevista no inciso II do caput 
+do art. 3º da Lei nº 13.874, de 20 de setembro de 2019. (Incluído pela Lei nº 14.382, de 2022) 
+ 
+ 
+A expressão estabelecimento empresarial parece se referir, numa primeira leitura, ao local em que o empresário exerce 
+sua atividade empresarial, ou seja, o “imóvel”.  Porém, isso trata-se de uma visão equivocada. 
+ 
+O estabelecimento comercial pode ser conceituado como “o complexo de bens, corpóreos e incorpóreos, que constituem 
+o instrumento utilizado pelo empresário para a exploração de determinada empresa”.  
+ 
+ Trata-se, em suma, de todo o conjunto de bens, corpóreos ou incorpóreos, que o empresário utiliza no exercício da 
+sua atividade. 
+ 
+Os bens corpóreos podem ser: mercadorias, móveis, equipamentos, maquinários, imóvel.  
+ 
+Já, os bens incorpóreos, podem ser: o ponto comercial, marca, patente, redes sociais.  
+ 
+ESTABELECIMENTO 
+EMPRESARIAL 
+BENS CORPÓREOS
+-Mercadorias; 
+-Instalações;
+- Equipamentos; 
+Veículos.
+BENS INCORPÓREOS
+Marcas; 
+Patentes;
+Direitos;
+Ponto. 
+
+ 
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+ 
+Exemplo: Um supermercado é um estabelecimento comercial, uma vez que é composto por bens corpóreos e incorpóreos, 
+que são utilizados para o exercício da atividade empresarial. Outro exemplo, seria uma farmácia.  
+ 
+Portanto, é possível constatar que o art. 1142, §1º, CC prevê que o estabelecimento NÃO se confunde com o local onde 
+se exerce a atividade empresarial. O local em que o empresário exerce suas atividades – ponto de negócio – é apenas um 
+dos elementos que compõem o estabelecimento empresarial, o qual, como visto, é composto também de outros bens 
+corpóreos (equipamentos, máquinas etc.) e até mesmo bens incorpóreos (marca, patente de invenção etc.). 
+ 
+Nesse sentido, temos o enunciado 7 da 1ª jornada de direito comercial:  
+ 
+“O nome de domínio integra o estabelecimento empresarial como bem incorpóreo para 
+todos os fins de direito.” 
+ 
+Há, ainda, o ENUNCIADO 95 da III Jornada de Direito Comercial: 
+ 
+ “Os perfis em redes sociais, quando explorados com finalidade empresarial, podem se 
+caracterizar como elemento imaterial do estabelecimento empresarial.” 
+ 
+Perceba que, é um complexo de bens com organização empresarial.  
+ 
+Para se proceder o registro é necessária a indicação de um endereço de onde se exerce a atividade empresarial.  
+ 
+Na hipótese em que o local onde o empresário exerce a atividade, for o meio virtual, ao proceder o registro é possível 
+indicar o endereço do empresário individual (sua residência) ou de um dos sócios, conforme art. 1142, §2º, CC.  
+ 
+Por fim, o §3º, preceitua que o horário de funcionamento do estabelecimento físico é definido pelo Município. Trata-se 
+de competência municipal.  
+ 
+PGE/GO - 2024 - Procurador do Estado – FCC - No Direito Empresarial, considera-se estabelecimento 
+ 
+A) apenas o local físico onde se exerce a atividade empresarial. 
+B) o complexo de bens agregado para exercício da empresa, nele compreendidos, entre os 
+corpóreos, as mercadorias, e entre os incorpóreos, o ponto comercial. 
+C) o complexo de bens corpóreos para o exercício da empresa, excluindo-se o ponto 
+
+ 
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+comercial, salvo se o imóvel pertencer ao mesmo empresário. 
+D) a pessoa jurídica constituída de apenas um titular. 
+E) o local eleito para domicílio da pessoa jurídica. 
+ 
+Gabarito: B 
+ 
+9.2. ESTABELECIMENTO É DIFERENTE DE PATRIMÔNIO 
+ 
+Vamos trabalhar com o seguinte exemplo: Imagine uma padaria com o nome empresarial ^~Ki Pão Panificadora LTDA”. 
+Suponha que a padaria tenha 2 imóveis. No Imóvel 1 se dá a sede da Padaria. O imóvel 2, por sua vez, está alugado e o 
+valor do aluguel é utilizado para comprar mercadorias para produção. Pergunta-se: O imóvel 2 integra o conceito de 
+estabelecimento? Não! Pois, somente íntegra o conceito de estabelecimento o complexo de bens que estão diretamente 
+relacionados a atividade empresarial. Integra o conceito de patrimônio, mas não o conceito de estabelecimento 
+empresarial.                         
+                  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+9.3. NATUREZA JUÍRIDCA DO ESTABECIMENTO 
+ 
+O estabelecimento é um objeto unitário. Mas, também é uma universalidade de bens. Trata-se de universalidade de fato 
+ou de direito?  
+ 
+O estabelecimento empresarial pode ser considerado universalidade de fato, ou seja, pode ser tratado como objeto 
+unitário de direito. Isso porque, essa universalidade não decorre da lei, mas im da vontade dos empresários.   
+ 
+Estabelecimento empresarial 
+ 
+Imóvel 1 – 
+Onde 
+funciona 
+a Padaria 
+Imóvel 2 – 
+com o 
+aluguel 
+compra-
+se 
+produtos  
+ 
+Patrimônio  
+Ações; 
+Outro; 
+Criptomoedas 
+Mais imóveis  
+ 
+
+ 
+ 
+ 
+9 
+www.g7juridico.com.br 
+ 
+O conceito de universalidade de fato e de direito estão previstas no Código Civil. Quando os bens estão reunidos por força 
+da vontade humana – universalidade de fato. Nesse sentido “Art. 90 Constitui universalidade de fato a pluralidade de 
+bens singulares que, pertinentes à mesma pessoa, tenham destinação unitária”. 
+ 
+Já quando os bens são reunidos por força de lei - universalidade de direito, conforme disposto no “Art. 91 Constitui 
+universalidade de direito o complexo de relações jurídicas, de uma pessoa, dotadas de valor econômico.  
+ 
+Em suma:  estabelecimento empresarial tem natureza jurídica de Universalidade de fato (já que os bens são reunidos por 
+vontade humana, no caso, pelo empresário, sociedade empresária). 
+ 
+ 
+Art. 1.143. Pode o estabelecimento ser objeto unitário de direitos e de negócios jurídicos, 
+translativos ou constitutivos, que sejam compatíveis com a sua natureza. 
+BLOCO 3 
+ 
+9.4. TRESPASSE 
+ 
+“Trespasse” é o nome que se dá para o contrato de compra e venda do estabelecimento empresarial.  
+ 
+a. Formalidade:  
+ 
+O contrato de trespasse produzirá efeitos entre as partes contraentes, ou seja, entre alienante e adquirente.  
+ 
+Entretanto, para que o contrato de trespasse produza efeitos perante terceiros, é preciso a observância de 2 formalidades, 
+de acordo  como o art. 1144, CC, são elas: 
+ 
+1. Averbação do contrato na Junta comercial. 
+2. Publicação na imprensa oficial.  
+ 
+Art. 1.144, CC. O contrato que tenha por objeto a alienação, o usufruto ou arrendamento do 
+estabelecimento, só produzirá efeitos quanto a terceiros depois de averbado à margem da 
+inscrição do empresário, ou da sociedade empresária, no Registro Público de Empresas 
+Mercantis, e de publicado na imprensa oficial. 
+ 
+ 
+ 
+
+ 
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+b. Trespasse é diferente de Cessão de Cotas: 
+ 
+ 
+Suponha que a Padaria “Ki Pão Panificadora LTDA” tenha dois sócios: João com 60% e Maria com 40%. Essa Padaria tem 
+2 estabelecimentos. Suponha que tenha uma outra empresa chamada “Forno Quente Panificadora LTDA”, que quer 
+comprar a loja 2 da Padaria “Ki Pão” A Padaria “Ki Pão” faz um contrato de trespasse estabelecendo o valor  e venda do 
+estabelecimento 2. Antes do trespasse, o titular da unidade 2 é a Padra “Ki Pão”, depois do trepasse, o titular será a 
+Padaria “Forno quente”. Portanto, com o trespasse se dá a transferência da titularidade do estabelecimento. O titular 
+passa ser “Forno Quente LTDA”.  
+ 
+Outra situação: “Forno Quente” fica sabendo que João está vendendo 60% das cotas da “Ki pão” e faz uma oferta: pago 
+F$ 1.200.000,00. Nesse caso, João faz com a Forno Quente um contrato de cessão de cotas. João deixa de ser sócio de 
+Maria, e a Forno Quente passa a ser sócio de Maria em seu lugar. O titular da unidade 2, antes da operação de cessão de 
+cotas, era a Ki Pão, após a mudança de sócio, o titular da unidade 2, continua sendo a Ki Pão, porque na cessão de cotas 
+NÃO ocorre transferência de titularidade do estabelecimento, mas sim a modificação do quadro social. Isso porque, 
+João deixou de ser sócio, e a “Forno Quente”- passou a ser sócio em seu lugar.  
+ 
+Em suma: O Trespasse envolve a transferência de um estabelecimento empresarial, enquanto a Cessão de Quotas refere-
+se à transferência de quotas de uma sociedade. Portanto, a aquisição do CNPJ (parcial ou inteiro) se dá por meio de cessão 
+cotas, ao passo que, a aquisição se conjunto de bens, se dá pelo trespasse.  
+ 
+TJ/SP - 2024 - Juiz Substituto – VUNESP - A respeito de estabelecimento empresarial (comercial) e ponto, é correto 
+afirmar: a)o trespasse não se confunde com a alienação de quotas ou ações da sociedade empresária, mas se dá com a 
+transferência do complexo de bens corpóreos ou incorpóreos, materiais ou imateriais, destinados ao desenvolvimento da 
+atividade empresarial, incluindo-se as marcas, as patentes e o ponto empresarial (comercial). 
+b) o estabelecimento, físico ou virtual, é o local onde se exerce a atividade empresarial e pode ser objeto de cessão ou 
+trepasse. 
+c) no trespasse, o alienante pode se restabelecer na mesma atividade e fazer concorrência ao adquirente, salvo cláusula 
+em contrário. 
+d) a ação renovatória de locação destina-se à proteção do ponto empresarial e pode ser proposta pelo locatário-
+empresário que exerça atividade no mesmo local por pelo menos cinco anos, mediante contrato de locação escrito, por 
+prazo determinado ou indeterminado, admitindo-se a soma de prazos menores 
+ 
+ 
+c. Eficácia do trespasse:  
+ 
+ 
+
+ 
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+Vamos partir do exemplo: Imagine uma Padaria chamada “Real LTDA”. Há dois estabelecimentos. O Estabelecimento 1 
+está avaliado em R$ 1.000,000,00 e o estabelecimento 2 está avaliado em R$ 3.000.000,00. Suponha que a padaria tenha 
+uma divida de R$ 2.000.000,00.  
+ 
+Pergunta-se: Caso se pretenda vender o estabelecimento  1, será necessária a autorização dos credores da sorveteria? 
+Não! Primeiro, é preciso observar que a garantia para os credores é o estabelecimento total. Tanto que temos, inclusive, 
+a Súmula 451, STJ autoriza a penhora da sede do estabelecimento comercial. No exemplo, o estabelecimento 2, que 
+permanecerá com o empresário, é suficiente para pagar as dívidas.  
+ 
+ Súmula 451 -   É legítima a penhora da sede do estabelecimento comercial. 
+ 
+Vimos que, na situação hipotética, o estabelecimento 2, que permanecerá com o empresário, é suficiente para pagar as 
+dívidas. Porém, caso no exemplo, a venda fosse do estabelecimento 1 - o estabelecimento que ficará com o empresário 
+não suficiente para saldar as dívidas - nesse caso, o contrato de trespasse somente terá eficácia se observar a regra do 
+art. 1145, CC:  
+ 
+Art. 1.145. Se ao alienante não restarem bens suficientes para solver o seu passivo, a eficácia 
+da alienação do estabelecimento depende do pagamento de todos os credores, ou do 
+consentimento destes, de modo expresso ou tácito, em trinta dias a partir de sua notificação. 
+ 
+ 
+O Código Civil dispõe, no seu art. 1.145, que “se ao alienante não restarem bens suficientes para solver o seu passivo, a 
+eficácia da alienação do estabelecimento depende do pagamento de todos os credores, ou do consentimento destes, de 
+modo expresso ou tácito, em trinta dias a partir de sua notificação”.  
+ 
+Sendo assim, o empresário que quer vender o estabelecimento empresarial deve ter uma cautela importante:  
+ 
+ Ou conserva bens suficientes para pagar todas as suas dívidas perante seus credores; 
+ Ou deverá obter o consentimento destes, o qual poderá ser expresso ou tácito. 
+ 
+Caso não guarde em seu patrimônio bens suficientes para saldar suas dívidas, o empresário deverá notificar seus 
+credores para que se manifestem em 30 dias acerca da sua intenção de alienar o estabelecimento. Essa notificação 
+deve ser feita via cartório de Registro de Títulos e Documentos.  
+ 
+Uma vez transcorrido tal prazo in albis, o consentimento dos credores será tácito, e a venda poderá ser realizada. 
+
+ 
+ 
+ 
+12 
+www.g7juridico.com.br 
+ 
+ 
+A venda em desrespeito ao que prevê o art. 1145, CC configura um ato de falência, conforme art. 94, III, “c”, Lei 
+11101/2005, veja:  
+ 
+ Art. 94. Será decretada a falência do devedor que: 
+III – pratica qualquer dos seguintes atos, exceto se fizer parte de plano de recuperação judicial: 
+c) transfere estabelecimento a terceiro, credor ou não, sem o consentimento de todos os 
+credores e sem ficar com bens suficientes para solver seu passivo; 
+ 
+Ou seja, os credores poderão pedir a falência.  
+ 
+TJ/SP – 2021 – Juiz Substituto – VUNESP - Sobre o estabelecimento, é correto afirmar que: 
+ 
+a) sua alienação será ineficaz se não restarem ao alienante bens suficientes para solver seu passivo, 
+independentemente do consentimento dos credores. 
+b) salvo disposição expressa em contrário, é vedado ao titular do estabelecimento fazer concorrência ao 
+arrendatário ou usufrutuário durante o prazo do contrato. 
+c) no caso de sua alienação, em regra, o alienante não poderá fazer concorrência ao adquirente por 3 anos. 
+d) no caso de sua alienação, o alienante permanece solidariamente obrigado pelo prazo de dois anos, a partir, 
+quanto aos créditos vencidos, da publicação, e, quanto aos outros, da data do vencimento.  
+ 
+MP/SP – 2022 – Promotor de Justiça Substituto - Estabelecimento é todo complexo de bens organizado, para exercício 
+da empresa, por empresário, ou sociedade empresária, não se confundindo com o local onde se exerce a atividade 
+empresarial, que poderá ser físico ou virtual, e pode ser formado por bens corpóreos ou incorpóreos. O estabelecimento 
+não se confunde com a pessoa do empresário e poderá ser objeto unitário de negócios jurídicos, translativos ou 
+constitutivos, que sejam compatíveis com sua natureza (venda, usufruto e arrendamento). A alienação do 
+estabelecimento se procede pelo contrato de trespasse, firmado entre alienante e adquirente, que se sujeita a condições 
+de eficácia para proteção dos credores do empresário, sendo correto afirmar que:  
+ 
+a) é condição de eficácia perante terceiros o registro no Registro Público de Empresas Mercantis e a publicação na 
+imprensa oficial, além da solvência do alienante ou o pagamento de todos os credores a seu tempo existentes ou, 
+ainda, a anuência expressa ou tácita destes em relação ao trespasse, após notificados, judicialmente ou pelo 
+oficial do registro de títulos e documentos, para se manifestarem em 30 (trinta) dias, constituindo ato de falência 
+do alienante o trespasse sem o consentimento dos credores e sem a existência de bens suficientes para solver o 
+passivo do alienante, em prejuízo do adquirente por força da ineficácia objetiva do negócio frente à massa falida. 
+
+ 
+ 
+ 
+13 
+www.g7juridico.com.br 
+ 
+ 
+b) é condição de eficácia perante terceiros o registro no Registro Público de Empresas Mercantis e a publicação na 
+imprensa oficial, além da solvência do alienante ou o pagamento de todos os credores a qualquer tempo 
+existentes ou, ainda, a anuência expressa ou tácita destes em relação ao trespasse, após notificados, 
+judicialmente ou pelo oficial do registro de títulos e documentos, para se manifestarem em 30 (trinta) dias, 
+constituindo ato de falência do alienante o trespasse sem o consentimento dos credores e sem a existência de 
+bens suficientes para solver o passivo do alienante, em prejuízo do adquirente por força da ineficácia objetiva do 
+negócio frente à massa falida. 
+ 
+c) é condição de eficácia perante terceiros o registro no Registro Público de Empresas Mercantis e a publicação na 
+imprensa oficial, além da solvência do alienante ou o pagamento de todos os credores a seu tempo existentes ou, 
+ainda, a anuência expressa ou tácita destes em relação ao trespasse, após notificados, judicialmente ou pelo 
+oficial do registro de títulos e documentos, para se manifestarem em 30 (trinta) dias, constituindo execução 
+frustrada pelo alienante o trespasse sem o consentimento dos credores e sem a existência de bens suficientes 
+para solver o passivo do alienante, em prejuízo do adquirente por força da ineficácia subjetiva do negócio frente 
+à massa falida. 
+ 
+d) é condição de eficácia perante terceiros o registro no Registro Público de Empresas Mercantis e a publicação na 
+imprensa oficial, além da solvência do alienante ou o pagamento de todos os credores a seu tempo existentes ou, 
+ainda, a anuência expressa ou tácita destes em relação ao trespasse, após notificados, judicialmente ou pelo 
+oficial do registro de títulos e documentos, para se manifestarem em 30 (trinta) dias, constituindo execução 
+frustrada pelo alienante o trespasse sem o consentimento dos credores e sem a existência de bens suficientes 
+para solver o passivo do alienante, em prejuízo do adquirente por força da ineficácia objetiva do negócio frente à 
+massa falida. 
+ 
+ 
+BLOCO 4 
+ 
+d. Responsabilidade por dívidas anteriores 
+ 
+ 
+ 
+Art. 1.146. O adquirente do estabelecimento responde pelo pagamento dos débitos anteriores 
+à transferência, desde que regularmente contabilizados, continuando o devedor primitivo 
+solidariamente obrigado pelo prazo de um ano, a partir, quanto aos créditos vencidos, da 
+publicação, e, quanto aos outros, da data do vencimento. 
+ 
+GABARITO: A 
+
+ 
+ 
+ 
+14 
+www.g7juridico.com.br 
+ 
+O art. 1.146 do Código Civil trata da chamada sucessão empresarial, estabelecendo que “o adquirente do estabelecimento 
+responde pelo pagamento dos débitos anteriores à transferência, desde que regularmente contabilizados, continuando 
+o devedor primitivo solidariamente obrigado pelo prazo de um ano, a partir, quanto aos créditos vencidos, da publicação, 
+e, quanto aos outros, da data do vencimento”. 
+ 
+Pode-se concluir, portanto, que o adquirente do estabelecimento empresarial responde pelas dívidas existentes – 
+contraídas pelo alienante – desde que regularmente contabilizadas -  isto é, constantes da escrituração regular do 
+alienante, pois foram essas as dívidas de que o adquirente teve conhecimento quando da efetivação do negócio. 
+ 
+O adquirente, portanto, responde pelas dívidas, desde que regularmente contabilizadas. O devedor primitivo, por sua 
+vez, continua solidariamente obrigado pelo prazo de 1 ano. 
+ 
+Embora o adquirente assuma essas dívidas contabilizadas, o alienante fica solidariamente responsável por elas durante 
+o prazo de um ano. Tal prazo, todavia, será contado de maneiras distintas a depender do vencimento da dívida em 
+questão:  
+ 
+ Tratando-se de dívida já vencida, o prazo é contado a partir da publicação do contrato de trespasse (vide art. 
+1.144 do Código Civil);  
+ 
+ Tratando-se, em contrapartida, de dívida vincenda, o prazo é contado do dia de seu vencimento. 
+ 
+ 
+TJ/MG – 2022 – Juiz de Direito Substituto - Com relação ao estabelecimento e os institutos complementares da atividade 
+empresarial, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa. 
+ 
+( ) O adquirente do estabelecimento responde pelo pagamento dos débitos anteriores à transferência, desde que 
+regularmente contabilizados, continuando o devedor primitivo solidariamente obrigado pelo prazo de 2 (dois) anos, a 
+partir, quanto aos créditos vencidos, da publicação, e, quanto aos outros, da data do vencimento. 
+ 
+( ) O estabelecimento não se confunde com o local onde se exerce a atividade empresarial, que poderá ser físico ou virtual. 
+ 
+( ) O nome empresarial não pode ser objeto de alienação. O adquirente de estabelecimento, por ato entre vivos, pode, se 
+o contrato o permitir, usar o nome do alienante, precedido do seu próprio, com a qualificação de sucessor. 
+ 
+As afirmativas são, na ordem apresentada, respectivamente:  
+
+ 
+ 
+ 
+15 
+www.g7juridico.com.br 
+ 
+ 
+a) F – V – F 
+b) F – V – V 
+c) V – F – F 
+d) F – F – V. 
+ 
+ 
+(VUNESP - 2015 - TJ-SP - Juiz Substituto) Sobre alienação dos estabelecimentos empresariais, é correto afirmar: 
+ 
+a) exige que o alienante ceda, separada e individualmente, ao adquirente cada um dos contratos estipulados para a 
+exploração do estabelecimento. 
+b) permite que o alienante se restabeleça de imediato se assim desejar, continuando a exploração da mesma atividade, 
+caso não haja expressa vedação contratual no contrato de trespasse. 
+c) o contrato de alienação de estabelecimento produzirá efeitos imediatos entre as partes e perante terceiros, salvo se 
+alienante e adquirente exercerem o mesmo ramo de atividades, quando a operação ficará na dependência da aprovação 
+da autoridade de defesa da concorrência. 
+d) a alienação implica a responsabilidade do adquirente pelos débitos anteriores à transferência, desde que regularmente 
+contabilizados, sem prejuízo da obrigação solidária do devedor primitivo na forma da lei. 
+ 
+ 
+Há exceções??? 
+ 
+Há duas exceções: 
+ 
+1. Lei de Falência (Lei 11.101/2005 – Art. 141, II:  
+ 
+Art. 141. Na alienação conjunta ou separada de ativos, inclusive da empresa ou de suas filiais, 
+promovida sob qualquer das modalidades de que trata o art. 142:     (Redação dada pela Lei nº 
+14.112, de 2020)    (Vigência) 
+I – todos os credores, observada a ordem de preferência definida no art. 83 desta Lei, sub-
+rogam-se no produto da realização do ativo; 
+II – o objeto da alienação estará livre de qualquer ônus e não haverá sucessão do arrematante 
+nas obrigações do devedor, inclusive as de natureza tributária, as derivadas da legislação do 
+trabalho e as decorrentes de acidentes de trabalho. 
+ 
+GABARITO: B 
+GABARITO: D 
+
+ 
+ 
+ 
+16 
+www.g7juridico.com.br 
+ 
+ 
+2. Recuperação Judicial – Art. 60:  
+ 
+Art. 60, § único.  O objeto da alienação estará livre de qualquer ônus e não haverá sucessão do 
+arrematante nas obrigações do devedor de qualquer natureza, incluídas, mas não 
+exclusivamente, as de natureza ambiental, regulatória, administrativa, penal, anticorrupção, 
+tributária e trabalhista, observado o disposto no § 1º do art. 141 desta Lei.       (Redação dada 
+pela Lei nº 14.112, de 2020)     (Vigência) 
+ 
+Em suma, não há responsabilidade pelas dívidas, se a compra do estabelecimento empresarial se deu através de 
+arrematação no caso de: 
+ 
+a. Falência; 
+b. Recuperação judicial.  
+ 
+e. Concorrência:  
+ 
+Vamos partir dos exemplos:  
+ 
+Caso 1 - Imagine que “A” vende sua concessionária de veículos para “B”;  
+Caso 2 – “A” tem uma loja de produtos para noivas em uma Rua de São Paulo, conhecida por ter várias lojas nesse 
+seguimento.  E vem a vede-la para “B”.  
+ 
+Nos dois casos, é possível que “A”, após vender a concessionária e/ou loja, venha a colocar outra loja explorando a mesma 
+atividade em frente daquela que vendeu para “B”?  
+ 
+Quem definirá se poderá ou não ter concorrência, em tais casos, é o contrato de trespasse.  
+ 
+Entretanto, em sendo o contrato de trespasse omisso quanto a possibilidade ou não de concorrência, aplica-se o art. 
+1147, CC, veja:  
+ 
+Art. 1.147. Não havendo autorização expressa, o alienante do estabelecimento não pode fazer 
+concorrência ao adquirente, nos cinco anos subsequentes à transferência. 
+ 
+
+ 
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+Parágrafo único. No caso de arrendamento ou usufruto do estabelecimento, a proibição prevista 
+neste artigo persistirá durante o prazo do contrato. 
+ 
+ 
+Desse modo, em sendo o contrato de trespasse omisso, não poderá haver concorrência pelo prazo de 5 anos 
+subsequentes à transferência.  
+ 
+OBS.: A previsão do art. 1.147 do CC todavia, não reflete limitação á liberdade de concorrência, mas, pelo contrário, 
+expressão de um dever de concorrência leal. 
+ 
+AGU – Advogado da União 2023 – CESPE/CEBRASPE - A luz do que dispõe o Código Civil e considerando a jurisprudência 
+do Superior Tribunal de Justiça (STJ), no que se refere a estabelecimento empresarial e sucessão empresarial, assinale a 
+opção correta.  
+  
+a) O estabelecimento consiste no local onde se exerce a atividade empresarial, que poderá ser físico ou virtual e, no 
+segundo caso, o endereço informado para fins de registro poderá ser o endereço do empresário individual ou o de um 
+dos sócios da sociedade empresária. 
+ 
+b) Os efeitos do contrato que tenha por objeto a alienação, o usufruto ou o arrendamento do estabelecimento somente 
+produzirão efeitos, em relação a terceiros, após a necessária averbação à margem da inscrição do empresário ou da 
+sociedade empresária, no Registro Público de Empresas Mercantis, sendo dispensada a publicação na imprensa oficial. 
+ 
+c) Na hipótese de sucessão empresarial, a responsabilidade da sucessora inclui os tributos devidos pela empresa sucedida 
+e as respectivas multas referentes a fatos geradores ocorridos até o fim do exercício financeiro anterior à sucessão. 
+ 
+d) A sucessão empresarial pode ser presumida nos casos em que houve o prosseguimento na exploração da mesma 
+atividade económica, no mesmo endereço e com o mesmo objeto social, dispensando a comprovação da transferência 
+formal de bens e direitos à nova sociedade. 
+ 
+e) Havendo autorização expressa, o alienante do estabelecimento poderá fazer concorrência ao adquirente antes de 
+decorridos cinco anos subsequentes à transferência. 
+ 
+ 
+ 
+ 
+GABARITO: E 
+
+ 
+ 
+ 
+18 
+www.g7juridico.com.br 
+ 
+ 
+TJ/SP – 2021 – Juiz Substituto – Vunesp  Sobre o estabelecimento, é correto afirmar que: 
+  
+A) sua alienação será ineficaz se não restarem ao alienante bens suficientes para solver seu passivo, 
+independentemente do consentimento dos credores. 
+B) salvo disposição expressa em contrário, é vedado ao titular do estabelecimento fazer concorrência ao 
+arrendatário ou usufrutuário durante o prazo do contrato. 
+C) no caso de sua alienação, em regra, o alienante não poderá fazer concorrência ao adquirente por 3 anos. 
+D) no caso de sua alienação, o alienante permanece solidariamente obrigado pelo prazo de dois anos, a partir, 
+quanto aos créditos vencidos, da publicação, e, quanto aos outros, da data do vencimento.  
+ 
+ 
+ 
+BLOCO 5 
+ 
+f. Sub-rogação nos contratos de exploração 
+ 
+ 
+Suponha que “A” tem uma Pizzaria, que é um sucesso pela venda de Shop gelado e um tempero especial da pizza. O Shop 
+é barato, porque “A” fez uma negociação com a empresa que fornece o shop, o mesmo se deu com as especiarias. “A” 
+vende a pizzaria para “B”. Se “B” não conseguir manter a qualidade e o valor de tais produtos, não conseguirá manter a 
+clientela. Portanto, é importante que “B” mantenha esses contratos com os respectivos fornecedores de produtos. Nesse 
+sentido, temos o art. 1148, CC, veja:  
+ 
+Art. 1.148. Salvo disposição em contrário, a transferência importa a sub-rogação do adquirente 
+nos contratos estipulados para exploração do estabelecimento, se não tiverem caráter pessoal, 
+podendo os terceiros rescindir o contrato em noventa dias a contar da publicação da 
+transferência, se ocorrer justa causa, ressalvada, neste caso, a responsabilidade do alienante. 
+ 
+Portanto, há a sub-rogação dos contratos de exploração do estabelecimento, salvo se tiverem caráter personalíssimo. 
+ 
+ 
+Poderá haver rescisão de tais contratos na hipótese de justa causa. Por exemplo, “B” não paga a empresa de shop.   
+ 
+DPE/TO – 2022 – Defensor Público Substituto – CESPE/CEBRASPE - Em relação ao estabelecimento empresarial, assinale 
+a opção correta. 
+   
+A) Esse estabelecimento é o local onde o empresário desempenha a sua empresa. 
+GABARITO: B 
+
+ 
+ 
+ 
+19 
+www.g7juridico.com.br 
+ 
+B) Salvo disposição em contrário, a transferência do estabelecimento importa a sub-rogação do adquirente nos 
+contratos estipulados para sua exploração, a não ser que tenham caráter pessoal.  
+C) A natureza do estabelecimento empresarial é necessariamente física, de modo que ambientes virtuais não 
+recebem a proteção conferida. 
+D) Esse estabelecimento pode ser sujeito ou objeto unitário de direitos e de negócios jurídicos, translativos ou 
+constitutivos, que sejam compatíveis com a sua natureza. 
+E) O estabelecimento empresarial pode ser alienado mediante contrato oneroso, denominado trespasse, hipótese 
+em que o alienante não poderá fazer concorrência ao adquirente nos 10 anos seguintes ao negócio. 
+ 
+ 
+ 
+ 
+g. Cessão de crédito: 
+ 
+Art. 1.149. A cessão dos créditos referentes ao estabelecimento transferido produzirá efeito em 
+relação aos respectivos devedores, desde o momento da publicação da transferência, mas o 
+devedor ficará exonerado se de boa-fé pagar ao cedente. 
+ 
+Por esse dispositivo, temos que ao se adquirir o “estabelecimento empresarial”, se adquire também os seus créditos. 
+ 
+Exemplo: Imagine que, “A” compre  uma clínica estética. “A” ao comprar o estabelecimento empresarial, adquirirá junto 
+as dívidas deste estabelecimento, e, também, com os respectivos créditos. Ou seja, teremos a transferência dos créditos 
+para o adquirente do estabelecimento empresarial. Se, nesse caso, a clinica já tinha vendido pacotes de depilação, por 
+exemplo, em que o consumidor ficou de pagar em 3 parcelas,  tais parcelas pendentes de recebimento, no momento da 
+aquisição do estabelecimento, passa a pertencer ao adquirente. O devedor do pacote, em tese, deve pagar ao adquirente 
+(cessionário). Isso porque, com a venda do estabelecimento empresarial, os créditos são cedidos ao adquirente.  
+ 
+Assim, teremos:  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+GABARITO: B 
+
+ 
+ 
+ 
+20 
+www.g7juridico.com.br 
+ 
+ 
+ 
+Nessa representação gráfica, temos o alienante vendendo o estabelecimento empresarial ao adquirente, que juntamente 
+com o estabelecimento empresarial adquire também os créditos deste estabelecimento. Ou seja, o alienante “cede” os 
+créditos ao adquirente, por isso passam a ser chamados de cedente e cessionário, respectivamente.  
+A parte final do art. 1149, preconiza que se o credor pagar ao cedente, de boa-fé, em vez de pagar ao cessionário, ficará 
+exonerado do pagamento.  
+ 
+(CESPE - 2019 - TJ-SC - Juiz Substituto) - Um juiz de direito substituto que considerar as normas previstas no Código Civil 
+e no Código de Processo Civil acerca de estabelecimento comercial procederá corretamente se 
+Alternativas 
+A. 
+decidir pela eficácia da alienação do estabelecimento, ocorrida sem anuência ou ciência dos credores, e 
+determinar a divisão do valor, mesmo que insuficiente para solver o passivo do estabelecimento. 
+B. 
+indeferir pedido da defesa para nomeação de um administrador-depositário, determinando-lhe que apresente 
+plano de administração sobre a penhora de um estabelecimento comercial. 
+C. 
+decidir que, após doze meses contados da data do negócio, o alienante poderá fazer concorrência ao adquirente 
+de um estabelecimento comercial caso não exista disposição sobre esse ponto no contrato. 
+D. 
+reconhecer efeito da cessão dos créditos referentes ao estabelecimento transferido aos devedores, desde a 
+publicação da transferência, porém o devedor será exonerado da obrigação se, de boa-fé, pagar ao cedente. 
+E. 
+Indeferir o pedido de ineficácia dos efeitos do arrendamento do estabelecimento comercial quanto a terceiros, 
+ainda que comprovado o fundamento do pedido sobre a falta de publicidade e do devido registro do ato de arrendamento. 
+ 
+ 
+ 
+
+ 
+ 
+ 
+21 
+www.g7juridico.com.br 
+ 
+ 
+9.5. AVIAMENTO OU GOODWILL OF TRADE 
+ 
+ 
+ 
+É o potencial de lucratividade do estabelecimento. A articulação dos bens que compõem o estabelecimento na 
+exploração de uma atividade econômica agregou-lhes um valor, que o mercado reconhece.  
+ 
+Exemplo: Um restaurante premiado, com número grande de seguidores são fatores que agregam valor ao 
+estabelecimento empresarial, que confere expectativa de lucratividade. Desse modo, um estabelecimento vendido por 3 
+milhões, cujo bens somados individualmente dão 800 mil, temos uma diferença de 2 milhões e 200 mil que corresponde 
+ao aviamento.  
+ 
+ATENÇÃO: O aviamento é um atributo do estabelecimento e não um elemento do mesmo. Assim, como a saúde é um 
+atributo do corpo humano. Quanto maior aviamento o estabelecimento possui, maior lucratividade poderá agregar.  
+ 
+ 

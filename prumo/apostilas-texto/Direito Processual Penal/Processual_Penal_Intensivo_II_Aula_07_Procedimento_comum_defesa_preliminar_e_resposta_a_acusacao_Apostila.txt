@@ -1,0 +1,919 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO II 
+RENATO BRASILEIRO 
+DIREITO PROCESSUAL PENAL 
+AULA 7 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+Sumário 
+PROCEDIMENTO COMUM II 
+12. Reação Defensiva à Peça Acusatória. 
+12.1. Defesa Preliminar. 
+12.2. Resposta à Acusação. 
+13. Revelia. 
+14. Possível oitiva do MP ou do Querelante. 
+15. Possível Absolvição Sumária. 
+16. Possível Proposta de Suspensão Condicional do Processo. 
+17. Designação de Audiência 
+17.1. Prazo para a designação da audiência. 
+18. Princípio da Identidade Física do Juiz. 
+19. AUDIÊNCIA UNA DE INSTRUÇÃO E JULGAMENTO (LEI 11.719/08). 
+19.1. Indeferimento de Provas pelo Juiz. 
+19.2. Dever processual de tutela da integridade física e psicológica da vítima (e das testemunhas) pelas partes e pelos demais sujeitos processuais (Lei 
+Mariana Ferrer). 
+19.3. Fase de Diligências. 
+20. Sentença. 
+21. Diferenças entre os Procedimentos Ordinário e Sumário. 
+ 
+ 
+ 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+Bloco 01:  
+PROCEDIMENTO COMUM II  
+12. Reação Defensiva à Peça Acusatória. 
+12.1. Defesa Preliminar. 
+A defesa preliminar não está prevista no procedimento comum, mas apenas em alguns procedimentos 
+especiais. Ela também é chamada de resposta preliminar. 
+ 
+É apresentada antes do juízo de admissibilidade da peça acusatória (rejeição ou recebimento). O acusado é 
+notificado para que apresente a defesa preliminar. 
+ 
+- Objetivo precípuo: convencer o juiz acerca da rejeição da peça acusatória - art. 395 do CPP.  
+ 
+Ela só pode ser apresentada por advogado. 
+ 
+Obs. 1: (im) possibilidade de fase instrutória prévia ao recebimento da denúncia: não é possível - na defesa 
+preliminar a prova é, em tese, pré-constituída. 
+ 
+STJ: “(...) A Lei 8.038/1990 não institui uma fase instrutória prévia ao recebimento da inicial, tampouco 
+assegura à defesa o direito a requerer a produção de provas nesse momento processual, já que não há sequer 
+processo criminal instaurado contra o acusado, mas apenas o oferecimento de uma denúncia cuja 
+admissibilidade ainda será objeto de apreciação pelo Tribunal. 2. No caso dos autos, a defesa pretende, em 
+momento em que se analisa pura e simplesmente a aptidão da inicial acusatória e a existência de justa causa 
+para o início da persecução penal, antecipar fase procedimental na qual se examina o próprio mérito da 
+acusação, buscando elucidar detalhes do ilícito que não guardam relação com o mero juízo de recebimento 
+ou rejeição da inicial acusatória. 3. Ademais, ainda que se pudesse considerar pertinente o pedido formulado 
+pela defesa, o certo é que esta Corte Superior de Justiça possui entendimento consolidado no sentido de que 
+ao magistrado é facultado o indeferimento, de forma fundamentada, da produção de provas que julgar 
+protelatórias, irrelevantes ou impertinentes, tal como ocorreu na hipótese em apreço. Precedentes. 4. Ordem 
+denegada”. (STJ, 5ª Turma, HC 198.419/PA, Rel. Min. Jorge Mussi, j. 27/09/2011) 
+ 
+Obs. 2: procedimentos especiais em que há previsão legal de defesa preliminar: 
+ 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+Lei 11.343/06 (Lei de Drogas). 
+Art. 55. Oferecida a denúncia, o juiz ordenará a notificação do acusado para oferecer defesa prévia, por escrito, 
+no prazo de 10 (dez) dias. 
+§ 1º Na resposta, consistente em defesa preliminar e exceções, o acusado poderá arguir preliminares e invocar 
+todas as razões de defesa, oferecer documentos e justificações, especificar as provas que pretende produzir 
+e, até o número de 5 (cinco), arrolar testemunhas. 
+(...) 
+ 
+Lei 8.038/90 (Procedimento Originário dos Tribunais). 
+Art. 4º - Apresentada a denúncia ou a queixa ao Tribunal, far-se-á a notificação do acusado para oferecer 
+resposta no prazo de quinze dias. (Vide Lei nº 8.658, de 1993) 
+ 
+Lei 9.099/95 (JECRIM). 
+Art. 81. Aberta a audiência, será dada a palavra ao defensor para responder à acusação, após o que o Juiz 
+receberá, ou não, a denúncia ou queixa; havendo recebimento, serão ouvidas a vítima e as testemunhas de 
+acusação e defesa, interrogando-se a seguir o acusado, se presente, passando-se imediatamente aos debates 
+orais e à prolação da sentença. 
+ 
+Decreto-Lei 201/67 (“Crimes de Responsabilidade” dos Prefeitos). 
+Art. 2º O processo dos crimes definidos no artigo anterior é o comum do juízo singular, estabelecido pelo 
+Código de Processo Penal, com as seguintes modificações: 
+I - Antes de receber a denúncia, o Juiz ordenará a notificação do acusado para apresentar defesa prévia, no 
+prazo de cinco dias. Se o acusado não for encontrado para a notificação, ser-lhe-á nomeado defensor, a quem 
+caberá apresentar a defesa, dentro no mesmo prazo. (...) 
+ 
+Lei 8.429/92 (Lei de Improbidade Administrativa – art. 17, §§ 7º e 8º). 
+Art. 17. (...) 
+§ 7º Estando a inicial em devida forma, o juiz mandará autuá-la e ordenará a notificação do requerido, para 
+oferecer manifestação por escrito, que poderá ser instruída com documentos e justificações, dentro do prazo 
+de quinze dias. (Incluído pela Medida Provisória nº 2.225-45, de 2001) 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+§ 8º Recebida a manifestação, o juiz, no prazo de trinta dias, em decisão fundamentada, rejeitará a ação, se 
+convencido da inexistência do ato de improbidade, da improcedência da ação ou da inadequação da via eleita. 
+(Incluído pela Medida Provisória nº 2.225-45, de 2001) 
+ 
+O art. 514 do CPP está inserido no capítulo que trata dos crimes de responsabilidade dos funcionários públicos 
+- art. 513 a 518 do CPP. 
+ 
+Os crimes funcionais estão previstos nos arts. 312 a 327 do CP. 
+ 
+Obs.: o abuso de autoridade, a depender do caso concreto, também é abrangido pelo art. 514 do CPP. 
+ 
+Com a Lei 12.403/11 a restrição à fiança deixou de existir, de forma que todos os crimes funcionais são 
+afiançáveis. 
+ 
+CPP 
+Art. 514. Nos crimes afiançáveis, estando a denúncia ou queixa em devida forma, o juiz mandará autuá-la e 
+ordenará a notificação do acusado, para responder por escrito, dentro do prazo de quinze dias. 
+Parágrafo único. Se não for conhecida a residência do acusado, ou este se achar fora da jurisdição do juiz, ser-
+lhe-á nomeado defensor, a quem caberá apresentar a resposta preliminar. 
+ 
+Obs: O art. 514 do CPP não se aplica ao particular. 
+ 
+STJ: “(...) O procedimento especial previsto nos artigos 513 a 518 do Código de Processo Penal só se aplica aos 
+delitos funcionais típicos, descritos nos artigos 312 a 326 do Código Penal. Precedentes. 2. No caso dos autos, 
+o recorrente, na qualidade de funcionário público, teria concorrido para a prática de crime fiscal, consistente 
+em fraudar a fiscalização tributária, inserindo elementos inexatos, ou omitindo operação de qualquer 
+natureza, em documento ou livro exigido pela lei fiscal. 3. Hipótese que não se enquadra no conceito de 
+'crimes de responsabilidade dos funcionários públicos', para fins de notificação para apresentação de resposta 
+preliminar, nos termos do artigo 514 da Lei Processual Penal. 4. Recurso improvido”. (STJ, 5ª RHC 22.118/MT, 
+Rel. Min. Jorge Mussi, Dje 09/08/2010) 
+ 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+STJ: “(...) Não enseja a defesa preliminar prevista no art. 514 do Código de Processo Penal se a denúncia imputa 
+ao agente público crime funcional e crime não-funcional. Precedentes. 2. 'A defesa preliminar é applied nos 
+casos de crimes funcionais, praticados por funcionário público no exercício de suas funções ou em razão 
+destas, mas apenas nos casos dos delitos descritos nos art. 312 a art. 326, do Código Penal, que tratam dos 
+crimes funcionais próprios' (RHC 18.336/MS, 5.ª Turma, Rel. Min. GILSON DIPP, DJ de 08/05/2006). 3. Mesmo 
+se o caso ensejasse a defesa preliminar, esta diz respeito apenas ao servidor público, não ao co-réu particular. 
+4. Ordem denegada. Pedido de reconsideração prejudicado.” (STJ, 5ª Turma, RHC 79.220/DF, Rel. Min. Laurita 
+Vaz, DJ 13/08/2007) 
+ 
+STJ: “(...) O procedimento inscrito no artigo 514, do CPP, somente assegura o direito à defesa preliminar ao 
+denunciado nos crimes funcionais, não se aplicando na hipótese em que o réu não mais exerce cargo público, 
+por força de exoneração.” (STJ, 6ª Turma, RHC 7.944/GO, Rel. Min. Vicente Leal, j. 29/10/1998) 
+ 
+Enunciado n. 24 do Conselho Nacional de Procuradores-Gerais dos Ministérios Públicos dos Estados e da União 
+(CNPG) e do Grupo Nacional de Coordenadores de Centro de Apoio Criminal (GNCCRIM): “Os crimes de abuso 
+de autoridade com pena máxima superior a dois anos, salvo no caso de foro por prerrogativa de função, são 
+processados pelo rito dos crimes funcionais, observando-se a defesa preliminar do art. 514 do CPP”. 
+ 
+Obs. 3: (Des) necessidade de observância da defesa preliminar nas hipóteses em que a denúncia estiver 
+instruída por inquérito policial: se a denúncia é instruída por inquérito policial, o STJ entende que o funcionário 
+público já teve a oportunidade de se manifestar e ser ouvido, de forma que o contraditório prévio foi realizado. 
+ 
+A súmula 330 do STJ é alvo de críticas pela doutrina porque a defesa preliminar possui previsão legal. 
+ 
+Súmula n. 330 do STJ: “É desnecessária a resposta preliminar de que trata o artigo 514 do Código de Processo 
+Penal, na ação penal instruída por inquérito policial”. 
+ 
+O STF não concorda com o entendimento do STJ. 
+STF: “(...) A partir do julgamento do HC 85.779/RJ, passou-se a entender, nesta Corte, que é indispensável a 
+defesa preliminar nas hipóteses do art. 514 do Código de Processo Penal, mesmo quando a denúncia é 
+lastreada em inquérito policial (Informativo 457/STF). O procedimento previsto no referido dispositivo da lei 
+adjetiva penal cinge-se às hipóteses em que a denúncia veicula crimes funcionais típicos, o que não ocorre na 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+espécie. Precedentes. Habeas corpus denegado”. (STF, 1ª Turma, HC 95.969/SP, Rel. Min. Ricardo 
+Lewandowski, Dje 108 10/06/2009) 
+ 
+Obs. 4: Espécie de nulidade decorrente da inobservância da defesa preliminar: nulidade relativa - deve ser 
+arguida no momento oportuno, sob pena de preclusão, e o prejuízo deve ser comprovado. 
+ 
+STJ: “(...) Eventual nulidade decorrente de não aplicação do disposto no artigo 514 do Código de Processo 
+Penal é relativa e, como tal, só pode ser reconhecida mediante demonstração de prejuízo, o que não ocorreu 
+na espécie. 3. Ordem denegada”. (STJ, 6ª Turma, HC 173.384/SC, Rel. Min. Celso Limongi, Dje 21/03/2011) 
+ 
+Obs. 5: defesa preliminar e (des) necessidade de apresentação concomitante da resposta à acusação: não há 
+necessidade 
+ 
+Denúncia => Notificação do acusado => art. 514 do CPP => apresentação da defesa preliminar => juízo de 
+admissibilidade => recebimento => citação. 
+ 
+Se o procedimento especial prevê a apresentação de defesa preliminar não há necessidade da apresentação 
+da resposta à acusação - o princípio da eventualidade deve ser observado, de forma que a defesa preliminar 
+deve abranger o conteúdo da resposta à acusação. 
+ 
+CPP Art. 394. (...) §4º As disposições dos arts. 395 a 398 deste Código aplicam-se a todos os procedimentos 
+penais de primeiro grau, ainda que não regulados neste Código. 
+ 
+CPP Art. 396. Nos procedimentos ordinário e sumário, oferecida a denúncia ou queixa, o juiz, se não a rejeitar 
+liminarmente, recebê-la-á e ordenará a citação do acusado para responder à acusação, por escrito, no prazo 
+de 10 (dez) dias. 
+ 
+STJ: “(...) AÇÃO PENAL ORIGINÁRIA. PROCEDIMENTO ESPECIAL DISCIPLINADO NA LEI 8.038/90. AGREGAÇÃO 
+DAS PROVIDÊNCIAS PREVISTAS NOS ARTS. 395 A 397 DO CPP, PRÓPRIAS DO PROCEDIMENTO COMUM E 
+SUMÁRIO. DESCABIMENTO, POR SE TRATAR DE PROVIDÊNCIAS COM FINALIDADES SEMELHANTES ÀS JÁ 
+ADOTADAS PELOS ARTS. 4º E 6º DA LEI 8.038/90. AGRAVO REGIMENTAL IMPROVIDO.” (STJ, Corte Especial, 
+AgRg na Apn 697/RJ, Rel. Min. Teori Albino Zavascki, j. 03/10/2012) 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+ 
+STF: Por ocasião do recebimento da denúncia oferecida em face do então Senador A. N. pela prática dos crimes 
+de corrupção passiva (CP, art. 317) e tentativa de obstrução à justiça (Lei n. 12.850/13, art. 2º, §1º, c/c art. 14, 
+II, do CP), concluiu a 1ª Turma que, viabilizada a apresentação da defesa preliminar, caberia ao denunciado, 
+com base no princípio da eventualidade, trazer, nesse momento procedimental, todos os argumentos e 
+documentos de que dispunha de modo a se opor à imputação. Por isso, negou provimento a agravo regimental 
+interposto de decisão que teria indeferido pedido de devolução do prazo de resposta para juntada de 
+documentos complementares pela defesa. (STF, 1ª Turma, Inq. 4.506/DF, Rel. Min. Roberto Barroso, j. 
+17/04/2018) 
+ 
+(FMP – PROMOTOR DE JUSTIÇA SUBSTITUTO – MPE/RO - 2017) No que diz respeito ao tema “procedimentos”, 
+é CORRETO afirmar: 
+(A) De acordo com o Código de Processo Penal, a denúncia ou queixa será rejeitada quando a ação penal 
+ajuizada for manifestamente inepta, quando faltar pressuposto processual ou condição para o exercício da 
+ação penal, quando faltar justa causa para o seu exercício e quando se verificar a existência de causa 
+excludente da ilicitude do fato. 
+(B) Não se convencendo da materialidade do fato ou da existência de indícios suficientes de autoria ou de 
+participação, o juiz, fundamentadamente, impronunciará o acusado, decisão que, em razão do seu conteúdo, 
+produzirá coisa julgada material, impedindo a formulação de nova acusação, ainda que se obtenha prova nova. 
+(C) Dentre as atribuições do juiz presidente do Tribunal do Júri, está a de decidir, de ofício e “inaudita altera 
+parte”, sobre a extinção da punibilidade do agente, abrindo vista, posteriormente, ao Ministério Público e à 
+defesa para os requerimentos que julgarem pertinentes. 
+(D) Todos os procedimentos penais de primeiro grau, ainda que não regulados pelo Código de Processo Penal, 
+estarão sujeitos à análise de rejeição da acusação e de absolvição sumária. 
+(E) Nos casos em que o representante do Ministério Público se recusar a propor a suspensão condicional da 
+pena, o juiz, dissentindo, remeterá a questão ao seu Procurador-Geral, aplicando-se, por analogia, o art. 28 
+do Código de Processo Penal. 
+Gabarito: D 
+ 
+Bloco 02: 
+12.2. Resposta à Acusação. 
+- Previsão legal: está prevista no procedimento comum ordinário e sumário. 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+CPP, art. 396-A. Na resposta, o acusado poderá argüir preliminares e alegar tudo o que interesse à sua defesa, 
+oferecer documentos e justificações, especificar as provas pretendidas e arrolar testemunhas, qualificando-as 
+e requerendo sua intimação, quando necessário. (Incluído pela Lei nº 11.719, de 2008). 
+§ 1º A exceção será processada em apartado, nos termos dos arts. 95 a 112 deste Código. (Incluído pela Lei nº 
+11.719, de 2008).   
+§ 2º Não apresentada a resposta no prazo legal, ou se o acusado, citado, não constituir defensor, o juiz 
+nomeará defensor para oferecê-la, concedendo-lhe vista dos autos por 10 (dez) dias. (Incluído pela Lei nº 
+11.719, de 2008). 
+ 
+Embora o art. 396-A do CPP faça menção ao “acusado”, a resposta à acusação deve ser apresentada por 
+defensor. 
+ 
+- Momento: deve ser apresentada após a citação do acusado. 
+ 
+Denúncia => recebimento => citação => apresentação da resposta à acusação. 
+ 
+- Objetivo precípuo: convencer o juiz quanto a absolvição sumária do acusado - art. 397 do CPP.  
+ 
+- Grau de aprofundamento: depende do caso concreto por envolver a estratégia de defesa. O professor explica 
+que são raras as possibilidades concessão da absolvição sumária (exemplo: princípio da insignificância x 
+legítima defesa). 
+ 
+Obs.: o princípio da eventualidade deve ser observado na apresentação da resposta à acusação, inclusive 
+arrolando testemunhas 
+ 
+- (Des) necessidade de a defesa justificar a intimação judicial das testemunhas por ela arroladas: a defesa não 
+precisa justificar a necessidade da intimação das testemunhas por ela arrolada. 
+ 
+CPP, art. 396-A. Na resposta, o acusado poderá argüir preliminares e alegar tudo o que interesse à sua defesa, 
+oferecer documentos e justificações, especificar as provas pretendidas e arrolar testemunhas, qualificando-as 
+e requerendo sua intimação, quando necessário. (Incluído pela Lei nº 11.719, de 2008). 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+§ 1º A exceção será processada em apartado, nos termos dos arts. 95 a 112 deste Código. (Incluído pela Lei nº 
+11.719, de 2008). 
+§ 2º Não apresentada a resposta no prazo legal, ou se o acusado, citado, não constituir defensor, o juiz 
+nomeará defensor para oferecê-la, concedendo-lhe vista dos autos por 10 (dez) dias. (Incluído pela Lei nº 
+11.719, de 2008). 
+ 
+5ª Turma do STJ: “i. É vedado ao juízo recusar a intimação judicial das testemunhas de defesa, nos termos do 
+art. 396-A do CPP, por falta de justificação do pedido, substituindo a intimação por declarações escritas das 
+testemunhas consideradas pelo juízo como meramente abonatórias configurando violação do princípio da 
+paridade de armas e do direito de ampla defesa; ii. O indeferimento do pedido da intimação de testemunhas 
+de defesa pelo juízo criminal baseada unicamente na ausência de justificativa para a intimação pessoal, 
+previsto no art. 396-A do CPP, configura cerceamento de defesa e infringe os princípios do contraditório e da 
+ampla defesa”. (STJ, 5ª Turma, REsp 2.098.923/PR, Rel. Min. Ribeiro Dantas, j. 21.05.2024) 
+ 
+- (In) dispensabilidade da resposta à acusação (CPP, art. 396-A, §2º): se trata de peça de apresentação 
+obrigatória. 
+ 
+Alguns doutrinadores defendem a existência de nulidade absoluta quando ela não é apresentada. 
+ 
+REAÇÃO DEFENSIVA (DISTINÇÕES) 
+ 
+ 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+ 
+ 
+13. Revelia. 
+Existe revelia no processo penal: 
+- Acusado citado pessoalmente e não se manifesta; 
+- Acusado citado por hora certa. 
+ 
+Nesses casos, o juiz decreta a revelia e o processo segue com a nomeação de defensor dativo. 
+ 
+Obs.: não há falar em presunção da veracidade nos fatos narrados na inicial acusatória. 
+ 
+No processo penal, o efeito da revelia é a desnecessidade de intimação do acusado para os demais atos 
+processuais, salvo no caso de sentença condenatória ou absolutória imprópria (medida de segurança). 
+ 
+CPP  
+Art. 367. O processo seguirá sem a presença do acusado que, citado ou intimado pessoalmente para qualquer 
+ato, deixar de comparecer sem motivo justificado, ou, no caso de mudança de residência, não comunicar o 
+novo endereço ao juízo. 
+ 
+CPP 
+Art. 362. Verificando que o réu se oculta para não ser citado, o oficial de justiça certificará a ocorrência e 
+procederá à citação com hora certa, na forma estabelecida nos arts. 227 a 229 do Código de Processo Civil. 
+Parágrafo único. Completada a citação com hora certa, se o acusado não comparecer, ser-lhe-á nomeado 
+defensor dativo. 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+ 
+14. Possível oitiva do MP ou do Querelante. 
+A oitiva da acusação não está prevista no procedimento comum.  
+ 
+Entretanto, parte da doutrina sugere a aplicação, por analogia, da primeira fase do procedimento do Tribunal 
+do Júri em razão do princípio do contraditório - art. 409 do CPP.  
+ 
+CPP, Art. 409.  Apresentada a defesa, o juiz ouvirá o Ministério Público ou o querelante sobre preliminares e 
+documentos, em 5 (cinco) dias.           (Redação dada pela Lei nº 11.689, de 2008) 
+ 
+Bloco 03:  
+15. Possível Absolvição Sumária. 
+A absolvição sumária é chamada por alguns doutrinadores de julgamento antecipado da lide. 
+ 
+- Antes de 2008: o julgamento antecipado da lide possuía previsão apenas em alguns procedimentos especiais 
+- art. 6 da Lei 8.038/90 e art. 516 do CPP. 
+ 
+- Depois de 2008: a absolvição sumária passa a ser a regra no procedimento comum com a previsão do art. 
+397 do CPP. 
+ 
+Além disso, de acordo com o art. 394, 4, do CPP, a absolvição sumária a todos os procedimentos penais de 
+primeiro grau ainda que não previstos no CPP - exemplo: ela é aplicada nos juizados especiais. 
+ 
+CPP. Art. 397. Após o cumprimento do disposto no art. 396-A, e parágrafos, deste Código, o juiz deverá 
+absolver sumariamente o acusado quando verificar: (Redação dada pela Lei nº 11.719, de 2008). 
+I - a existência manifesta de causa excludente da ilicitude do fato; 
+II - a existência manifesta de causa excludente da culpabilidade do agente, salvo inimputabilidade; (não é 
+cabível a absolvição sumária imprópria, aquela aplicada ao inimputável) 
+III - que o fato narrado evidentemente não constitui crime; ou (atipicidade formal/material) 
+IV - extinta a punibilidade do agente. (de acordo com a Súmula 18 do STJ, a decisão que declara a extinção da 
+punibilidade é declaratória da extinção da punibilidade do agente) 
+ 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+O recurso adequado aos incisos I, II e III do art. 397 é a apelação (art. 593,I, do CPP), ao passo que, na hipótese 
+do inciso IV, o recurso adequado é o RESE (art. 581, VIII, do CPP). 
+ 
+O professor afirma que o inciso IV do art. 397 é desnecessário em razão do disposto no art. 61 do CPP. 
+ 
+CPP, Art. 61.  Em qualquer fase do processo, o juiz, se reconhecer extinta a punibilidade, deverá declará-lo de 
+ofício. 
+Parágrafo único.  No caso de requerimento do Ministério Público, do querelante ou do réu, o juiz mandará 
+autuá-lo em apartado, ouvirá a parte contrária e, se o julgar conveniente, concederá o prazo de cinco dias 
+para a prova, proferindo a decisão dentro de cinco dias ou reservando-se para apreciar a matéria na sentença 
+final. 
+ 
+- Standard probatório: há a necessidade de juízo de certeza para que a absolvição sumária seja concedida - 
+nessa fase não vigora o princípio do in dubio pro reo. 
+ 
+15.1. Distinção entre a absolvição sumária do procedimento comum e a absolvição sumária do 
+procedimento do júri. 
+ 
+CPP Art. 415. O juiz, fundamentadamente, absolverá desde logo o acusado, quando: (Redação dada pela Lei 
+nº 11.689, de 2008) 
+I – provada a inexistência do fato; 
+II – provado não ser ele autor ou partícipe do fato; 
+III – o fato não constituir infração penal; (atipicidade - art. 397, III, do CPP) 
+IV – demonstrada causa de isenção de pena ou de exclusão do crime. (art. 397, I e II, do CPP) 
+Parágrafo único. Não se aplica o disposto no inciso IV do caput deste artigo ao caso de inimputabilidade 
+prevista no caput do art. 26 do Decreto-Lei no 2.848, de 7 de dezembro de 1940 – Código Penal, salvo quando 
+esta for a única tese defensiva. 
+ 
+Diferenças: 
+- Quanto aos fundamentos: eles são distintos; 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+-  Quanto ao momento procedimental adequado: no procedimento comum a absolvição sumária é realizada 
+após a citação e apresentação de resposta à acusação, ao passo que no procedimento do Tribunal do Júri ela 
+é realizada ao final da primeira fase (instrução do processo). 
+- Quanto ao cabimento da absolvição sumária imprópria: ela não é cabível no procedimento comum, mas pode 
+ser concedida no procedimento do Tribunal do Júri conforme o parágrafo único do art. 415 do CPP.  
+ 
+Obs. 1: (Des) necessidade de motivação complexa da decisão que afastar a absolvição sumária do art. 397 do 
+CPP - não há necessidade (evita o pré-julgamento pelo magistrado). 
+ 
+STJ: “(...) Esta Corte Superior de Justiça firmou o entendimento de que a motivação acerca das teses defensivas 
+apresentadas por ocasião da resposta escrita deve ser sucinta, limitando-se à admissibilidade da acusação 
+formulada pelo órgão ministerial, evitando-se, assim, o prejulgamento da demanda. Precedentes”. (STJ, 5ª 
+Turma, RHC 55.468/SP, Rel. Min. Jorge Mussi, j. 03/03/2015, Dje 11/03/2015) 
+ 
+Obs. 2: Para a 6ª Turma do STJ (AgRg no AREsp 1.673.326/SC, Rel. p. Acórdão Min. Rogerio Schietti Cruz, j. 
+22.09.2020, DJe 29.09.2020), o fato de ser prevista a possibilidade de absolvição sumária logo após a resposta 
+à acusação, tal como preceitua o art. 396 do CPP, não impede que haja nova avaliação a posteriori, pelo juiz, 
+sobre essa possibilidade, sobretudo se efetivada antes do início da instrução criminal. Não há falar, portanto, 
+em preclusão pro judicato. Conquanto o princípio do devido processo legal compreenda a garantia ao 
+procedimento tipificado em lei, não se admitindo a inversão da ordem processual ou a adoção de um rito por 
+outro, não se pode olvidar que as regras procedimentais não possuem vida própria, servindo ao regular 
+desenvolvimento do processo, possibilitando a aplicação do direito ao caso concreto. 
+ 
+TJ/SP 2023 (VUNESP) - A chamada absolvição imprópría acontece quando: 
+(A) o juiz impronuncia o acusado. 
+(B) o juiz absolve o acusado, acolhendo os argumentos da defesa preliminar. 
+(C) o juiz absolve o acusado, mas impõe a ele medida de segurança. 
+(D) o juiz declara extinta a punibilidade pela prescrição. 
+GABARITO: C 
+ 
+(CESPE- JUIZ SUBSTITUTO - TJ/AM-2016) - Em se tratando de procedimento comum ordinário, o juiz deverá 
+absolver sumariamente o acusado quando verificar que 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+(A) a punibilidade está extinta em razão da ocorrência da prescrição da pretensão punitiva em perspectiva. 
+(B) o fato foi cometido em situação de manifesta inexigibilidade de conduta diversa. 
+(C) estão ausentes indícios mínimos de autoria e materialidade do fato supostamente praticado. 
+(D) o acusado é portador de doença mental, atestada por laudo médico oficial, e inteiramente incapaz de 
+entender o caráter ilícito do fato. 
+(E) o fato foi cometido em estrita obediência a ordem manifestamente ilegal. 
+Gabarito: B 
+ 
+(VUNESP – JUIZ SUBSTITUTO - TJ/SP- 2017). No procedimento comum, após o oferecimento da resposta pelo 
+acusado, o juiz deverá absolvê-lo sumariamente quando 
+(A) faltar justa causa para o exercício da ação penal ou verificar a existência manifesta de qualquer causa 
+excludente da culpabilidade. 
+(B) verificar a existência manifesta de qualquer causa excludente da ilicitude do fato ou que o fato narrado 
+evidentemente não constitui crime. 
+(C) a denúncia ou a queixa for manifestamente inepta ou não se convencer da existência de indícios suficientes 
+de autoria ou de participação. 
+(D) faltar pressuposto processual ou condição para o exercício da ação penal ou verificar que extinta a 
+punibilidade do agente. 
+Gabarito: B 
+ 
+(PGR –PROCURADOR DA REPÚBLICA – 2013) ASSINALE A ALTERNATIVA INCORRETA: 
+(a) Segundo artigo 366 do Código de Processo Penal, o processo será suspenso se o acusado citado por edital 
+não comparecer ou constituir defensor. Suspender-se-á, também, o prazo prescricional; 
+(b) Segundo artigo 397 do Código de Processo Penal, depois de resposta à acusação, o juiz pode absolver 
+sumariamente o acusado. Da decisão cabe recurso em sentido escrito; 
+(c) Após a Lei n. 11.719/08, o interrogatório deve acontecer depois de ouvidas as testemunhas. Depois, ainda 
+em audiência, Ministério Público e acusados apresentam alegações orais, por 20 minutos, prorrogáveis por 
+mais 10 minutos. Depois, deve ser proferida sentença. Vige, atualmente, a identidade física do juiz; 
+(d) O recurso cabível da decisão que não recebe a denúncia ou a queixa é o recurso em sentido estrito. No rito 
+da Lei n. 9.099/95, o recurso cabível para a decisão que não recebe a denúncia ou a queixa é apelação. 
+Gabarito: B 
+ 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+Bloco 04: 
+16. Possível Proposta de Suspensão Condicional do Processo. 
+- 1ª corrente: a possibilidade de suspensão condicional do processo deve ser apreciada antes da absolvição 
+sumária; 
+ 
+- 2ª corrente: a suspensão condicional do processo deve ser negociada apenas quando rejeitada a absolvição 
+sumária. 
+ 
+Lei 9.099/95. 
+Art. 89. Nos crimes em que a pena mínima cominada for igual ou inferior a um ano, abrangidas ou não por 
+esta Lei, o Ministério Público, ao oferecer a denúncia, poderá propor a suspensão do processo, por dois a 
+quatro anos, desde que o acusado não esteja sendo processado ou não tenha sido condenado por outro crime, 
+presentes os demais requisitos que autorizariam a suspensão condicional da pena (art. 77 do Código Penal). 
+(...) 
+ 
+17. Designação de Audiência 
+Caso o acusado não seja absolvido sumariamente, a audiência una de instrução e julgamento é designada pelo 
+juiz. 
+ 
+CPP. Art. 399. Recebida a denúncia ou queixa, o juiz designará dia e hora para a audiência, ordenando a 
+intimação do acusado, de seu defensor, do Ministério Público e, se for o caso, do querelante e do assistente. 
+(Redação dada pela Lei nº 11.719, de 2008). (...) 
+ 
+17.1. Prazo para a designação da audiência. 
+- Procedimento Ordinário: prazo máximo de 60 dias. 
+ 
+Esse prazo, em tese, deve ser aplicado ao acusado preso (prazo próprio) ou solto (prazo impróprio). Contudo, 
+pode acarretar o relaxamento da prisão caso ele não seja observado corretamente em relação ao acusado 
+preso. 
+CPP Art. 400. Na audiência de instrução e julgamento, a ser realizada no prazo máximo de 60 (sessenta) dias, 
+proceder-se-á à tomada de declarações do ofendido, à inquirição das testemunhas arroladas pela acusação e 
+pela defesa, nesta ordem, ressalvado o disposto no art. 222 deste Código, bem como aos esclarecimentos dos 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+peritos, às acareações e ao reconhecimento de pessoas e coisas, interrogando-se, em seguida, o acusado. 
+(Redação dada pela Lei nº 11.719, de 2008). 
+ 
+- Procedimento Sumário: prazo máximo de 30 dias. 
+ 
+CPP Art. 531. Na audiência de instrução e julgamento, a ser realizada no prazo máximo de 30 (trinta) dias, 
+proceder-se-á à tomada de declarações do ofendido, se possível, à inquirição das testemunhas arroladas pela 
+acusação e pela defesa, nesta ordem, ressalvado o disposto no art. 222 deste Código, bem como aos 
+esclarecimentos dos peritos, às acareações e ao reconhecimento de pessoas e coisas, interrogando-se, em 
+seguida, o acusado e procedendo-se, finalmente, ao debate. (Redação dada pela Lei nº 11.719, de 2008). 
+ 
+- Prazo mínimo: deve ser observado o art. 935 do CPP - o juiz deve observar o prazo mínimo de 05 dias entre 
+a designação e a realização da audiência. 
+ 
+Novo CPC Art. 935. Entre a data de publicação da pauta e a da sessão de julgamento decorrerá, pelo menos, 
+o prazo de 5 dias, incluindo-se em nova pauta os processos que não tenham sido julgados, salvo aqueles cujo 
+julgamento tiver sido expressamente adiado para a primeira sessão seguinte. 
+ 
+18. Princípio da Identidade Física do Juiz. 
+- Antes de 20028: exclusividade do JECRIM (princípio da oralidade) e no Plenário do Tribunal do Júri. 
+ 
+- Depois de 2008: o princípio da identidade física do juiz passa a ser previsto no procedimento comum em 
+razão da audiência una de instrução e julgamento - com ela, o procedimento comum passa contemplar o 
+princípio da oralidade que possui a identidade física do juiz como um de seus desdobramentos. 
+ 
+CPP  
+Art. 399. Recebida a denúncia ou queixa, o juiz designará dia e hora para a audiência, ordenando a intimação 
+do acusado, de seu defensor, do Ministério Público e, se for o caso, do querelante e do assistente. (...) 
+§ 2º O juiz que presidiu a instrução deverá proferir a sentença. (Incluído pela Lei nº 11.719, de 2008). 
+ 
+- Exceções ao princípio da identidade física do juiz: no antigo CPC, esse princípio era aplicado ao processo 
+penal. Com a entrada em vigor do NCPC, esse princípio deixa de possuir previsão legal. 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+ 
+Revogado CPC  
+Art. 132. O juiz, titular ou substituto, que concluir a audiência julgará a lide, salvo se estiver convocado, 
+licenciado, afastado por qualquer motivo, promovido ou aposentado, casos em que passará os autos ao seu 
+sucessor. (Redação dada pela Lei nº 8.637, de 31.3.1993) 
+ 
+Novo CPC - Não há previsão legal do princípio da identidade física do juiz;  
+ 
+Possíveis soluções: 
+- Reconhecer a ultratividade do art. 132 do revogado CPC; 
+ 
+- Se o juiz está afastado por qualquer motivo, deixa de ter competência para o julgamento dos feitos por ele 
+instruídos; 
+ 
+- Princípio da identidade física do juiz e expedição de carta precatória para realização de atos processuais e 
+utilização da videoconferência: não há qualquer incompatibilidade. 
+ 
+- Magistrados Instrutores: é mais uma exceção ao princípio da identidade física do juiz. 
+ 
+O princípio da identidade física do juiz não possui previsão na CF - ele possui status de lei ordinária por ter 
+previsão no CPP  inexiste incompatibilidade. 
+ 
+Lei 8.038/90. 
+Art. 3º - Compete ao relator: (Vide Lei nº 8.658, de 1993) (...) 
+III – convocar desembargadores de Turmas Criminais dos Tribunais de Justiça ou dos Tribunais Regionais 
+Federais, bem como juízes de varas criminais da Justiça dos Estados e da Justiça Federal, pelo prazo de 6 (seis) 
+meses, prorrogável por igual período, até o máximo de 2 (dois) anos, para a realização do interrogatório e de 
+outros atos da instrução, na sede do tribunal ou no local onde se deva produzir o ato. (Incluído pela Lei nº 
+12.019, de 2009) 
+ 
+19. AUDIÊNCIA UNA DE INSTRUÇÃO E JULGAMENTO (LEI 11.719/08). 
+ 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+CPP  
+Art. 400. Na audiência de instrução e julgamento, a ser realizada no prazo máximo de 60 (sessenta) dias, 
+proceder-se-á à tomada de declarações do ofendido, à inquirição das testemunhas arroladas pela acusação e 
+pela defesa, nesta ordem, ressalvado o disposto no art. 222 deste Código, bem como aos esclarecimentos dos 
+peritos, às acareações e ao reconhecimento de pessoas e coisas, interrogando-se, em seguida, o acusado. 
+(Redação dada pela Lei nº 11.719, de 2008). 
+ 
+19.1. Indeferimento de Provas pelo Juiz. 
+CPP  
+Art. 400. (…) § 1º As provas serão produzidas numa só audiência, podendo o juiz indeferir as consideradas 
+irrelevantes, impertinentes ou protelatórias. (Incluído pela Lei nº 11.719, de 2008). 
+ 
+Exemplo: pedir a oitiva de quatrocentas pessoas ou de todos os sobreviventes de um acidente da Boate Kiss. 
+ 
+- Prova irrelevante: aquela que, apesar de tratar do objeto da demanda, não possui aptidão de influenciar no 
+julgamento da causa. 
+ 
+- Prova impertinente: aquela que não diz respeito ao objeto da causa. 
+ 
+- Prova protelatória: aquela que visa apenas ao retardamento do processo. 
+ 
+CPP  
+Art. 184. Salvo o caso de exame de corpo de delito, o juiz ou a autoridade policial negará a perícia requerida 
+pelas partes, quando não for necessária ao esclarecimento da verdade. 
+ 
+CPP 
+Art. 212. As perguntas serão formuladas pelas partes diretamente à testemunha, não admitindo o juiz aquelas 
+que puderem induzir a resposta, não tiverem relação com a causa ou importarem na repetição de outra já 
+respondida. (Redação dada pela Lei nº 11.690, de 2008) 
+ 
+STF: “(...) Prova. Pedido de diligências. Oitiva de testemunha. Indeferimento fundamentado. Diligência 
+irrelevante. Pedido de caráter evidentemente protelatório. Nulidade. Inocorrência. Precedentes. Não se 
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+caracteriza cerceamento de defesa no indeferimento de prova irrelevante ou desnecessária. (...)”. (STF, 2ª 
+Turma, RHC 83.987/SP, Rel. Min. Cezar Peluso, j. 02/02/2010, Dje 55 25/03/2010) 
+ 
+Bloco 05: 
+19.2. Dever processual de tutela da integridade física e psicológica da vítima (e das testemunhas) pelas 
+partes e pelos demais sujeitos processuais (Lei Mariana Ferrer). 
+ 
+Uma das circunstâncias judiciais é o comportamento da vítima - art. 59 do CP. Em diversos tipos de crime, mas 
+principalmente nos crimes sexuais, a vida pregressa da vítima é utilizada para descredibilizar suas alegações, 
+uma vez que a acusação é embasada naquilo que a vítima conta - crimes sexuais são praticados às escondidas, 
+muitas vezes sem testemunhas.  
+ 
+Exemplos: a vítima utilizada saia curta; aceitou sair com o acusado. 
+ 
+No caso da influenciadora Mariana Ferrer, o tratamento dispensado à vítima em sede de audiência causou 
+perplexidade diante das falas do advogado de defesa do acusado. Nesse contexto, nasce a Lei Mariana Ferrer, 
+que busca evitar a revitimização (vitimização secundária). 
+ 
+A vitimização pode ser:  
+- Primária: aquela que decorre do delito, todo o resultado que recai sobre a vítima em consequência direta e 
+mediata do delito; 
+- Secundária/revitimização: é o dano psicológico causado à vítima por agentes estatais no procedimento de 
+apuração e julgamento do delito; 
+- Terciária: são as possíveis violação de direito decorrentes da estigmatização social derivadas da prática 
+delituosa - é a recriminação realizada à vítima pela família ou pela sociedade. 
+ 
+CPP  
+Art. 400-A. Na audiência de instrução e julgamento, e, em especial, nas que apurem crimes contra a dignidade 
+sexual, todas as partes e demais sujeitos processuais presentes no ato deverão zelar pela integridade física e 
+psicológica da vítima, sob pena de responsabilização civil, penal e administrativa, cabendo ao juiz garantir o 
+cumprimento do disposto neste artigo, vedadas: (Incluído pela Lei n. 14.245, de 2021) 
+I - a manifestação sobre circunstâncias ou elementos alheios aos fatos objeto de apuração nos autos; 
+
+ 
+ 
+20 
+www.g7juridico.com.br 
+II - a utilização de linguagem, de informações ou de material que ofendam a dignidade da vítima ou de 
+testemunhas. 
+ 
+O professor entende que a disposição do caput do art. 400-A do CPP se aplica às vítimas e às testemunhas. 
+ 
+CPP  
+Art. 474-A. Durante a instrução em plenário, todas as partes e demais sujeitos processuais presentes no ato 
+deverão respeitar a dignidade da vítima, sob pena de responsabilização civil, penal e administrativa, cabendo 
+ao juiz presidente garantir o cumprimento do disposto neste artigo, vedadas: 
+I - a manifestação sobre circunstâncias ou elementos alheios aos fatos objeto de apuração nos autos; 
+II - a utilização de linguagem, de informações ou de material que ofendam a dignidade da vítima ou de 
+testemunhas. 
+ 
+Lei n. 9.099/95  
+Art. 81. (...) §1º-A. Durante a audiência, todas as partes e demais sujeitos processuais presentes no ato deverão 
+respeitar a dignidade da vítima, sob pena de responsabilização civil, penal e administrativa, cabendo ao juiz 
+garantir o cumprimento do disposto neste artigo, vedadas: 
+I - a manifestação sobre circunstâncias ou elementos alheios aos fatos objeto de apuração nos autos; 
+II - a utilização de linguagem, de informações ou de material que ofendam a dignidade da vítima ou de 
+testemunhas. 
+ 
+Lei n. 13.869/19  
+Art. 15-A. Submeter a vítima de infração penal ou a testemunha de crimes violentos a procedimentos 
+desnecessários, repetitivos ou invasivos, que a leve a reviver, sem estrita necessidade: (Incluído pela Lei n. 
+14.321, de 2022) 
+I - a situação de violência; ou 
+II - outras situações potencialmente geradoras de sofrimento ou estigmatização: 
+Pena - detenção, de 3 (três) meses a 1 (um) ano, e multa. 
+§ 1º Se o agente público permitir que terceiro intimide a vítima de crimes violentos, gerando indevida 
+revitimização, aplica-se a pena aumentada de 2/3 (dois terços). 
+§ 2º Se o agente público intimidar a vítima de crimes violentos, gerando indevida revitimização, aplica-se a 
+pena em dobro. 
+
+ 
+ 
+21 
+www.g7juridico.com.br 
+ 
+STF: “(…) Arguição julgada procedente para i) conferir interpretação conforme à Constituição à expressão 
+“elementos alheios aos fatos objeto de apuração” posta no art. 400-A do Código de Processo Penal, para 
+excluir a possibilidade de invocação, pelas partes ou procuradores, de elementos referentes à vivência sexual 
+pregressa da vítima ou ao seu modo de vida em audiência de instrução e julgamento de crimes contra a 
+dignidade sexual e de violência contra a mulher, sob pena de nulidade do ato ou do julgamento, nos termos 
+dos arts. 563 a 573 do Código de Processo Penal; ii) fica vedado o reconhecimento da nulidade referida no 
+item anterior na hipótese de a defesa invocar o modo de vida da vítima ou a questionar quanto a vivência 
+sexual pregressa com essa finalidade, considerando a impossibilidade do acusado se beneficiar da própria 
+torpeza; iii) conferir interpretação conforme ao art. 59 do Código Penal, para assentar ser vedado ao 
+magistrado, na fixação da pena em crimes sexuais, valorar a vida sexual pregressa da vítima ou seu modo de 
+vida e iv) assentar ser dever do magistrado julgador atuar no sentido de impedir essa prática inconstitucional, 
+sob pena de responsabilização civil, administrativa e penal”. (STF, Pleno, ADPF 1.107/DF, Rel. Min. Cármen 
+Lúcia, j. 23.05.2024) 
+ 
+- Nulidade das provas obtidas em processos por crimes sexuais em desrespeito aos direitos fundamentais da 
+vítima: a tese de Repercussão Geral abaixo foi fixada pelo STF com o julgamento do caso Mariana Ferrer. 
+ 
+Teses de Repercussão Geral fixadas no tema n. 1.451:1. São nulas as provas obtidas durante toda a persecução 
+penal em processos por crimes sexuais em desrespeito aos direitos fundamentais da vítima, notadamente sua 
+dignidade, honra, intimidade e integridade psicológica, por condutas comissivas ou omissivas do Magistrado 
+e demais atores processuais, bem como todas as demais provas ou atos processuais que delas diretamente 
+derivarem, nos termos do artigo 5º, inciso LVI, da Constituição Federal; 2. Na hipótese do item 1, a nulidade 
+poderá ser decretada de ofício ou arguida pelo Ministério Público ou pela vítima, conforme o art. 565 do 
+Código de Processo Penal; 3. A sentença absolutória que seja amparada em provas bastantes e independentes 
+ao depoimento da vítima não será anulada; 4. Obrigatoriamente, deverão ser apuradas as responsabilidades 
+disciplinares, civis e criminais em relação àqueles que desrespeitarem as disposições do art. 400-A do Código 
+de Processo Penal; 5. As audiências instrutórias nos casos de crimes sexuais, mediante concordância da vítima, 
+deverão ser gravadas e juntadas aos autos, resguardado o necessário sigilo. Paradigma: STF, Pleno, ARE 
+1.541.125/SC, Rel. Min. Alexandre de Moraes, j. 18.06.2026. 
+ 
+ 
+
+ 
+ 
+22 
+www.g7juridico.com.br 
+19.3. Fase de Diligências. 
+A fase de diligências ocorre após o interrogatório do acusado. Em regra, o pedido de diligências deve ser 
+realizado na própria audiência una de instrução e julgamento (antes da Lei 11.719/08 ele era realizado por 
+escrito). 
+ 
+ 
+ 
+Redação do revogado art. 499 do CPP: 
+Art. 499. Terminada a inquirição das testemunhas, as partes - primeiramente o Ministério Público ou o 
+querelante, dentro de 24 horas, e depois, sem interrupção, dentro de igual prazo, o réu ou réus - poderão 
+requerer as diligências, cuja necessidade ou conveniência se origine de circunstâncias ou de fatos apurados 
+na instrução, subindo logo os autos conclusos, para o juiz tomar conhecimento do que tiver sido requerido 
+pelas partes. 
+ 
+Esta fase foi deslocada para o art. 402 do CPP: 
+CPP. Art. 402.  
+Produzidas as provas, ao final da audiência, o Ministério Público, o querelante e o assistente e, a seguir, o 
+acusado poderão requerer diligências cuja necessidade se origine de circunstâncias ou fatos apurados na 
+instrução. (Redação dada pela Lei nº 11.719, de 2008). 
+ 
+19.4. Alegações Orais (ou memoriais). 
+“Consistem em ato postulatório das partes que precede a sentença final, no qual o Ministério Público, o 
+querelante, o advogado do assistente e o defensor devem realizar minuciosa análise dos elementos 
+probatórios constantes dos autos (...) com o objetivo de influenciar o convencimento do juiz no sentido da 
+procedência ou improcedência de eventual pedido de condenação do acusado, fornecendo-lhe subsídios para 
+a sua decisão” – Manual de Processo Penal. 
+ 
+
+ 
+ 
+23 
+www.g7juridico.com.br 
+Antes da Lei 11.719/08 as alegações eram apresentadas por escrito. Atualmente, são apresentadas oralmente.  
+ 
+ 
+ 
+Redação do revogado art. 500 do CPP: 
+Art. 500. Esgotados aqueles prazos, sem requerimento de qualquer das partes, ou concluídas as diligências 
+requeridas e ordenadas, será aberta vista dos autos, para alegações, sucessivamente, por três dias: (Revogado 
+pela Lei nº 11.719, de 2008). 
+ 
+CPP.  
+Art. 403. Não havendo requerimento de diligências, ou sendo indeferido, serão oferecidas alegações finais 
+orais por 20 (vinte) minutos, respectivamente, pela acusação e pela defesa, prorrogáveis por mais 10 (dez), 
+proferindo o juiz, a seguir, sentença. (Redação dada pela Lei nº 11.719, de 2008). 
+§ 1º Havendo mais de um acusado, o tempo previsto para a defesa de cada um será individual. (Incluído pela 
+Lei nº 11.719, de 2008). 
+§ 2º Ao assistente do Ministério Público, após a manifestação desse, serão concedidos 10 (dez) minutos, 
+prorrogando-se por igual período o tempo de manifestação da defesa. (Incluído pela Lei nº 11.719, de 2008). 
+ 
+O professor entende que o § 1º do art. 403 deve ser interpretado extensivamente em caso de pluralidade de 
+acusados, de forma que cada um deles possui 20 minutos prorrogáveis por mais 10 para apresentação das 
+alegações finais orais. 
+ 
+Bloco 06: 
+O professor destaca que as alegações finais orais não são um ditado realizado pelas partes até mesmo porque 
+a audiência é gravada ou a apresentação via pen drive. 
+ 
+- Substituição das Alegações por Memoriais Escritos:  
+CPP, art. 403 (...)  
+
+ 
+ 
+24 
+www.g7juridico.com.br 
+§ 3º O juiz poderá, considerada a complexidade do caso ou o número de acusados, conceder às partes o prazo 
+de 5 (cinco) dias sucessivamente para a apresentação de memoriais. Nesse caso, terá o prazo de 10 (dez) dias 
+para proferir a sentença. (Incluído pela Lei nº 11.719, de 2008). 
+ 
+O professor destaca que o pedido de diligências também é uma das possibilidades de conversão das alegações 
+finais orais por memoriais escritos. 
+ 
+- Ordem de apresentação dos memoriais nos casos de colaboração premiada: o delator deve se manifestar 
+antes do delatado - inexiste prazo comum para a apresentação de memoriais. 
+ 
+STF: Na eventualidade de o processo envolver vários acusados, dentre eles alguns que tenham firmado acordo 
+de colaboração premiada e outros que tenham sido por eles delatados, não se revelaria possível a 
+apresentação, em prazo comum, dos memoriais de todos os acusados, sob pena de violação à ampla defesa e 
+ao contraditório. Na visão daquele colegiado, a despeito de não haver previsão legal nesse sentido à época, a 
+peça defensiva do delatado obrigatoriamente deveria ser apresentada tão somente após a apresentação dos 
+memoriais da acusação, pouco importando a qualificação jurídica do agente acusador: Ministério Público ou 
+corréu colaborador. Permitir, pois, o oferecimento de memoriais escritos de réus colaboradores, de forma 
+simultânea ou depois da defesa — sobretudo no caso de utilização desse meio de prova para prolação de édito 
+condenatório — comprometeria o pleno exercício do contraditório, que pressupõe o direito de a defesa falar 
+por último, a fim de poder reagir às manifestações acusatórias. (STF, 2ª Turma, HC 157.627 AgR/PR, Rel. Min. 
+Ricardo Lewandowski, j. 27/08/2019) 
+ 
+- Como o STF não estabeleceu os critérios, inclusive temporais e circunstanciais, para a aplicação da conclusão 
+alcançada nos julgamentos acima citados, não se revela possível aplicá-la de maneira geral, irrestrita e 
+indiscriminada se a objetivação da tese, que eventualmente lhe poderá outorgar efeito erga omnes, ainda não 
+ocorreu. Evidencia-se substancial distinção (distinguishing) entre os fundamentos que determinaram a tese 
+jurídica formulada nos precedentes citados e as hipóteses em que, em nenhum momento procedimental, seja 
+antes das alegações finais, seja nas razões do recurso de apelação, a defesa do acusado delatado tenha 
+postulado a concessão de prazo ou suscitado a nulidade processual em debate por haver sido franqueado 
+prazo simultâneo. Nesse sentido: STJ, 5ª Turma, AgRg no HC 549.850/PR, Rel. Min. Felix Fischer, j. 08.09.2020, 
+DJe 15.09.2020. Em sentido diverso, declarando a nulidade do feito, porquanto requerido pela defesa, desde 
+o início do feito, o direito de o acusado delatado apresentar as alegações finais após a manifestação dos 
+
+ 
+ 
+25 
+www.g7juridico.com.br 
+corréus colaboradores: STJ, 5ª Turma, AgRg no RHC 119.520/SP, Rel. Min. Reynaldo Soares da Fonseca, j. 
+25.08.2020, DJe 31.08.2020. 
+ 
+O entendimento acima foi positivado pela Lei 12.850/13. 
+Lei n. 12.850/13  
+Art. 4º (...)  
+§10-A. Em todas as fases do processo, deve-se garantir ao réu delatado a oportunidade de manifestar-se após 
+o decurso do prazo concedido ao réu que o delatou. (Incluído pela Lei n. 13.964/19) 
+ 
+TRF 3ª Região (2022). Assinale a alternativa correta: 
+a. No caso de mora no atendimento a requisições judiciais de dados telemáticos, a falta de previsão no CPP 
+inviabiliza a fixação de astreintes; 
+b. O colaborador deve apresentar seus memoriais finais antes dos corréus delatados; 
+c. Se o juiz decreta a interceptação telefônica, com base em denúncia anônima rica em detalhes, a cognição 
+judicial supre a falta de diligências preliminares por parte da Polícia; 
+d. Não se pode falar em distribuição do ônus da prova entre as partes no processo penal liberal. 
+GABARITO: B 
+ 
+- Não apresentação dos Memoriais: Consequências. 
+- Assistente: não possui consequências; 
+- Querelante assistente da ação penal exclusivamente privada: causa de perempção porque o advogado não 
+realiza o pedido de condenação do acusado;  
+- Querelante assistente da ação penal privada subsidiária da pública: não há perempção porque em caso de 
+desídia ou inércia da parte o MP reassume o processo como parte principal; 
+- MP: a doutrina entende que o art. 28 do CP deve ser aplicado, de forma que é designado outro promotor 
+para oferecer as alegações finais; 
+- Defensor: o acusado deve ser intimado porque nesse caso a ausência de alegações finais gera nulidade. 
+ 
+CPP.  
+Art. 60. Nos casos em que somente se procede mediante queixa, considerar-se-á perempta a ação penal: (…) 
+III - quando o querelante deixar de comparecer, sem motivo justificado, a qualquer ato do processo a que deva 
+estar presente, ou deixar de formular o pedido de condenação nas alegações finais; 
+
+ 
+ 
+26 
+www.g7juridico.com.br 
+ 
+Súmula 523 do STF: no processo penal, a falta da defesa constitui nulidade absoluta, mas a sua deficiência só 
+o anulará se houver prova de prejuízo para o réu. 
+ 
+CPP  
+Art. 265. O defensor não poderá abandonar o processo sem justo motivo, previamente comunicado ao juiz, 
+sob pena de responder por infração disciplinar perante o órgão correicional competente. (Redação dada pela 
+Lei n. 14.752, de 2023). 
+ 
+STJ: “(...) A falta das alegações finais defensivas torna nula a sentença proferida ante ausência de defesa, 
+conforme preceituam os princípios da ampla defesa e do contraditório. Precedentes (...)”. 
+ 
+(STJ, 6ª Turma, HC 120.231/RJ, Rel. Min. Maria Thereza de Assis Moura, j. 16/04/2009, Dje 04/05/2009) 
+ 
+20. Sentença: esse tema será objeto de aula específica. 
+ 
+21. Diferenças entre os Procedimentos Ordinário e Sumário. 
+ 
+ 
+ 

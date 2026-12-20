@@ -1,0 +1,1002 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+INTENSIVO I 
+FERNANDO GAJARDONI 
+DIREITO CONSTITUCIONAL 
+AULA 6 
+ 
+ 
+ROTEIRO DE AULA 
+ 
+Tema: Pressupostos processuais  
+ 
+Sumário 
+• 
+6. Pressupostos processuais (premissas e conceito) (objetivos/subjetivos) 
+• 
+6.1. Crítica à classificação AMPLA dos pressupostos: 
+• 
+6.2. Relevância prática da distinção entre os pressupostos de existência e validade (positivos e negativos): rescindibilidade (ação rescisória) 
+ou querella nullitatis insanabilis 
+• 
+6.3. Regime Jurídico dos Pressupostos Processuais: 
+• 
+Partes 
+• 
+Colocação do tema dentro dos elementos da ação 
+• 
+Conceito de parte 
+• 
+Distinções 
+• 
+Representação (presentação) e assistência  
+• 
+Personalidade judiciária – capacidade formal (art. 75, V, VI, VII e +):  
+• 
+Tratamento do cônjuge no processo civil 
+• 
+União estável (art. 73, §3º, CPC) – boa-fé:  
+• 
+Regularização da representação  processual e consequências da não regularização (art. 76 e 139, IX, CPC):  
+• 
+2. Litisconsórcio 
+• 
+2.1. Aspectos conceituais 
+• 
+2.2. Classificação  
+• 
+Quanto aos sujeitos 
+• 
+Quanto ao momento 
+• 
+2.2.3.  Quanto aos efeitos 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+ 
+Bloco 1 
+O professor relembra que, do ponto de vista constitucional, a ação não possui requisitos. Entretanto, do ponto 
+de vista processual, ela possui algumas condicionantes para ser apreciada (legitimidade e interesse). 
+ 
+✓ O professor cita que os processos também tem condições para ser apreciado, pois é instrumento 
+técnico e precisa ter um resultado adequado. 
+ 
+6. Pressupostos processuais (premissas e conceito) (objetivos/subjetivos) 
+O processo é o instrumento que culmina em uma decisão judicial. E, durante o seu trâmite, é preciso que 
+sejam respeitados direitos, deveres, condições, a todas as partes, sob pena da decisão final não ser válida. Ou 
+seja, o juízo deve ser competente e imparcial, as partes devem ter tido oportunidades de se manifestar etc. – 
+só assim teremos uma prestação jurisdicional adequada. Isso significa que o processo deve observar os 
+pressupostos processuais.  
+ 
+Conceito: Pressupostos processuais são os requisitos indispensáveis de modo válido e regular, para que, ao 
+final, haja um resultado adequado. 
+✓ Se, eventualmente, o processo for conduzido sem a observância desses pressupostos processuais, o 
+resultado final pode ser viciado e, diante disso, não haverá a tutela jurisdicional adequada. 
+ 
+VISÃO AMPLIATIVA 
+Existem 2 formas de estudar os pressupostos processuais: 
+1) Classificar os pressupostos processuais em objetivos e subjetivos; 
+Objetivos – verificam os requisitos à luz do objeto do processo. Exemplo: petição inicial. 
+Subjetivos - verificam os requisitos à luz das partes e do órgão julgador. Exemplo: competência e 
+imparcialidade 
+2) Classificar os pressupostos processuais em 3 vertentes: existência, validade positivos e validade 
+negativos. 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+ 
+ 
+Requisitos da existência 
+Os pressupostos processuais de existência são aqueles para a constituição da relação jurídica processual. 
+ 
+Observações: 
+• 
+Pedido: Para que o processo exista, é necessário que o autor peça algo, demande.  
+• 
+Jurisdição: A demanda, isto é, o pedido deve ser submetido a um órgão detentor de jurisdição.  
+• 
+Citação (Réu): Para que exista o processo, necessariamente, é preciso que se tenha um réu (contra 
+quem se faz pedido). A citação é impositiva. 
+• 
+Capacidade de ser parte: Segundo o art. 2º, CC, somente são sujeitos de direitos e obrigações, no 
+sistema jurídico brasileiro, seres humanos. Na doutrina, há uma enorme discussão sobre a 
+possibilidade de animais serem autores de ações (especialmente pets). 
+Ver https://x.gd/aozxq 
+• 
+Capacidade postulatória (art. 104, §2º, CPC): O autor precisa de um advogado para postular em juízo.  
+ 
+Se o indivíduo não preenche os 5 requisitos citados, o processo é inexistente. 
+ 
+Requisitos da validade 
+✓ Há requisitos de validade positivos (devem estar presentes) e negativos (devem estar ausentes). 
+ 
+VALIDADE POSITIVOS:  
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+Nesse caso, o pressuposto processual deve estar presente.  
+ 
+• 
+Para que o processo seja válido é necessário que a demanda seja apta. Uma demanda apta é aquela 
+que preenche os requisitos do art. 319/320, CPC.  
+• 
+Também é pressuposto processual de validade a jurisdição competente e imparcial. Nesse aspecto, 
+temos que é necessário que o pedido deve ser encaminhado a um juízo competente (absolutamente) 
+e imparcial, ou seja, o juiz não poderá estar impedido. A decisão judicial preferida por um juiz 
+incompetente ou imparcial existe, mas é inválida.  
+• 
+Para que o processo exista, vimos que basta a citação. Porém, para que seja válido é preciso que a 
+citação seja válida. Ou seja, essa citação deve observar o regramento processual. Temos, 
+basicamente, 5 formas de citação. São elas:  
+o 
+Citação eletrônica;  
+o 
+Citação por carta; 
+o 
+Citação por mandado (oficial de justiça) 
+o 
+Citação por hora certa; 
+o 
+Citação por edital.  
+• 
+Outro pressuposto processual de validade é a capacidade ad processum (capacidade de estar em 
+juízo). A capacidade de estar em juízo è equivalente à capacidade civil. Assim, tem capacidade de 
+estar em juízo os civilmente capazes: maiores de 18 anos, conforme art. 3º e 4º, CC. Em princípio, 
+qualquer ser humano  pode ser parte, mas não podemos esquecer os institutos da representação e 
+assistência (Art. 70/71, CPC).  
+Obs.: a capacidade (legitimidade) ad causam tem relação comas condições da ação e não com o 
+processo. 
+• 
+Ainda há a caução – em alguns processos.  
+ 
+CPC, Art. 83. O autor, brasileiro ou estrangeiro, que residir fora do Brasil ou deixar de residir no país ao longo 
+da tramitação de processo prestará caução suficiente ao pagamento das custas e dos honorários de advogado 
+da parte contrária nas ações que propuser, se não tiver no Brasil bens imóveis que lhes assegurem o 
+pagamento. 
+§ 1º Não se exigirá a caução de que trata o caput : 
+I - quando houver dispensa prevista em acordo ou tratado internacional de que o Brasil faz parte; 
+ 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+II - na execução fundada em título extrajudicial e no cumprimento de sentença; 
+III - na reconvenção. 
+§ 2º Verificando-se no trâmite do processo que se desfalcou a garantia, poderá o interessado exigir reforço da 
+caução, justificando seu pedido com a indicação da depreciação do bem dado em garantia e a importância do 
+reforço que pretende obter.” 
+ 
+CPC, Art. 73. O cônjuge necessitará do consentimento do outro para propor ação que verse sobre direito real 
+imobiliário, salvo quando casados sob o regime de separação absoluta de bens. 
+§ 1º Ambos os cônjuges serão necessariamente citados para a ação: 
+I - que verse sobre direito real imobiliário, salvo quando casados sob o regime de separação absoluta de bens; 
+II - resultante de fato que diga respeito a ambos os cônjuges ou de ato praticado por eles; 
+III - fundada em dívida contraída por um dos cônjuges a bem da família; 
+IV - que tenha por objeto o reconhecimento, a constituição ou a extinção de ônus sobre imóvel de um ou de 
+ambos os cônjuges. 
+§ 2º Nas ações possessórias, a participação do cônjuge do autor ou do réu somente é indispensável nas 
+hipóteses de composse ou de ato por ambos praticado. 
+§ 3º Aplica-se o disposto neste artigo à união estável comprovada nos autos. 
+ 
+Bloco 2 
+ 
+VALIDADE NEGATIVO  
+ 
+Os 4 pressupostos processuais negativos de validade não podem estar presentes para que a prestação 
+jurisdicional seja válida.  
+ 
+• 
+O primeiro deles é a litispendência, que é a reprodução concomitante de demandas idênticas. Para 
+se identificar a identidade entre demandas, utiliza-se os elementos da ação: partes, pedido e causa de 
+pedir.  
+• 
+O segundo pressuposto é a coisa julgada material. Trata-se de um fenômeno parecido com a 
+litispendência, pois, em ambos, temos  demandas idênticas sendo reproduzidas. Ocorre que, na coisa 
+julgada, uma das demandas já foi julgada, já fez coisa julgada. Portanto, as demandas idênticas não 
+são concomitantes, já que uma delas já foi julgada.  
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+• 
+O terceiro pressuposto é a perempção.  
+A sanção na perempção é a perda de uma faculdade. Imagine que o autor ingresse com 3 ações iguais 
+e as abandona, ou seja, não promove atos e diligências. O CPC prevê que, se o autor vier a proceder 
+dessa forma pela 4ª vez, o juiz poderá extinguir o processo sem análise do mérito. Há a perda da 
+faculdade de demandar.  
+CPC, art. 486 
+§ 3º Se o autor der causa, por 3 (três) vezes, a sentença fundada em abandono da causa, não poderá 
+propor nova ação contra o réu com o mesmo objeto, ficando-lhe ressalvada, entretanto, a 
+possibilidade de alegar em defesa o seu direito. 
+• 
+Por fim, o 4ª pressuposto é a convenção de arbitragem. Uma vez que as partes optem pela convenção 
+de arbitragem para dirimir o conflito entre elas, esta deverá prevalecer, e eventual processo judicial  
+deve ser extinto sem análise de mérito.  
+ 
+6.1. Críticas à classificação AMPLA dos pressupostos 
+ 
+a) de existência: de existência: demanda (extra petita), citação (art. 332 CPC), capacidade postulatória 
+(ineficácia/art. 104, § 2º – JEC/JEF/JEFAZ, ADPF 591, HC, etc) e capacidade de ser parte 
+ 
+Para parte da doutrina, a “demanda” não é pressuposto de existência porque é possível dizer que, mesmo 
+sem pedido, o processo existe, só que não é válido.  
+Exemplo: “A” ingressa com uma ação pedindo rescisão de contrato. O juiz condena “B” ao pagamento  de 
+danos morais, reintegração de posse e rescisão de contrato (decisão extra petita). Neste caso, o processo 
+existe, ainda que não tenha havido pedido de danos morais e reintegração de posse. Neste caso, o título 
+judicial vai existir e será executado. En 
+• 
+Em suma: demanda não pode ser pressuposto de existência, pois, se o juiz proferir, por exemplo, uma 
+sentença extra petita, o processo continuará existindo. Demanda é pressuposto de validade, não de 
+existência. 
+ 
+Para parte da doutrina, a citação não é pressuposto processual, pois existe processo sem haver a citação. 
+Há casos em que uma pessoa pode ser condenada sem haver a citação. Trata-se de vício de validade (não de 
+existência). 
+ 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+Para os críticos, a capacidade postulatória não seria um pressuposto de existência ou de validade do processo 
+(mas sim de eficácia). 
+A falta de advogado não se encontra no plano da existência ou da validade, mas no plano da eficácia (art. 
+104,§2º do CPC). 
+ 
+CPC, art. 104, §2º: “O ato não ratificado será considerado ineficaz relativamente àquele em cujo nome foi 
+praticado, respondendo o advogado pelas despesas e por perdas e danos.” 
+ 
+No caso dos juizados especiais cíveis (até 20 salários-mínimos), não é necessária a presença de advogado. 
+ 
+➢ Ver ADPF 591 
+ 
+Por fim, a capacidade de ser parte não seria pressuposto processual de existência, mas de validade. O processo 
+deve ser intentado por um ser humano. 
+ 
+Obs.: como visto, há uma teoria em construção que defende que os animais, por serem seres sencientes, 
+teriam a capacidade de ser parte. Trata-se, entretanto, de teoria em construção. 
+Exemplo: imagine que o juiz julgue um processo proposto por um macaco. Neste caso, o processo existe, mas 
+é inválido. 
+ 
+b) de validade negativos: de validade negativos: convenção de arbitragem (depende de arguição – art. 337, § 
+6º, CPC) e perempção (não alcança réu - ?) 
+Alguns autores afirmam que nem a perempção nem a convenção de arbitragem são pressupostos processuais. 
+• 
+A convenção de arbitragem não seria, nessa visão, pressuposto processual porque depende de 
+arguição.  
+O juiz não pode, de ofício, alegar a convenção de arbitragem (art. 337, § 6º do CPC). Assim sendo, a 
+convenção de arbitragem não seria um pressuposto de validade negativo da ação. 
+• 
+A perempção não seria um pressuposto de validade negativo porque somente se aplica ao autor e não 
+alcança o réu. Tratar-se-ia de sanção processual apenas.  
+ 
+VISÃO RESTRITIVA (após as críticas):  
+ 
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+ 
+Comentários sobre a tabela (visão restritiva): 
+Trata-se de visão mais restritiva sobre os pressupostos processuais. 
+✓ O único requisito de existência é a presença de jurisdição. 
+✓ No âmbito de validade positivo, são necessários os seguintes requisitos: 
+• 
+Demanda e apta; 
+• 
+Jurisdição absolutamente competente e imparcial; 
+• 
+Citação válida; 
+• 
+Capacidade de ser parte e capacidade para o processo; 
+• 
+Devem ser obedecidos os requisitos específicos para a ação (caso existam). 
+✓ No âmbito de validade negativo, não podem estar presentes apenas a litispendência e a coisa julgada. 
+ 
+6.2. Relevância prática da distinção entre os pressupostos de existência e validade (positivos e negativos): 
+rescindibilidade (ação rescisória) ou querela nullitatis insanabilis. 
+ 
+Se o vício for de validade, o problema deve ser resolvido por ação rescisória (prazo decadencial – art. 975, CPC 
+– 2 anos). 
+ 
+Se houver um processo inexistente, o vício é insanável e não faz coisa julgada. Neste caso, é possível atacar o 
+processo inexistente por meio da “querela nullitatis insanabilis” (ação declaratória de inexistência).  
+ 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+Se o vício for de existência, a ação declaratória de inexistência é imprescritível e, portanto, pode ser ajuizada 
+a qualquer tempo, sendo proposta em 1º grau, perante o juiz do processo tido por inexistente. 
+ 
+✓ Em suma: A adoção da tabela ampla ou restritiva altera as possibilidades de uso da querela nullitatis 
+insanabilis e da ação rescisória. Se se adotar a tabela ampla, há muito mais hipóteses de uso da querela 
+nullitatis insanabilis. 
+✓ A querela nullitatis insanabilis não é uma ação. Trata-se de uma mera petição feita nos próprios autos 
+em que houve a prolação da sentença. 
+✓ Há uma tendência atual de ampliar o uso da querela nullitatis insanabilis. 
+CPC, art. 525, §1º, I: “Na impugnação, o executado poderá alegar: 
+I - falta ou nulidade da citação se, na fase de conhecimento, o processo correu à revelia;” 
+ 
+Bloco 3 
+ 
+6.3. Regime jurídico dos pressupostos processuais 
+Trata-se de modelo de pressupostos jurídicos processuais semelhante ao das condições da ação. 
+✓ Quando o juiz analisa as condições da ação, ele faz isso olhando para o mérito. Ao analisar os 
+pressupostos processuais, não é necessário olhar para o direito material (exemplo: verificar 
+competência do juiz, capacidade postulatória etc.), mas apenas para a relação jurídica-processual. 
+ 
+a) Não havendo correção do vício na forma do art. 139, IX, CPC (alguns são possíveis, outros não), violação 
+acarreta a extinção sem mérito (art. 485, I, IV, V, CPC, etc.) ou remessa 
+(incompetência/impedimento/suspeição) 
+Caso se verifique algum vício no desenvolvimento válido e regular do processo, o juiz determinará, caso seja 
+possível, a correção do vício, nos termos do art. 139, IX, CPC. 
+Exemplo: O juiz verifica que a petição processual é inepta e, neste caso, ele mandará a parte corrigi-la. 
+ 
+Entretanto, se não for possível a correção, haverá a extinção do processo sem julgamento do mérito (art. 485, 
+I, IV, V, CPC) ou haverá a remessa dos autos ao juízo competente. 
+ 
+b) Questão de ordem pública (arts. 337, § 5º e 486, § 3º, CPC): de ofício e sem preclusão (RG aplicando-se 
+o art. 10 CPC) 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+Os pressupostos processuais são considerados  questões de ordem pública. Assim sendo, o juiz pode, de ofício, 
+reconhecer a violação dos pressupostos processuais (de existência ou de validade). 
+Exemplo: um juiz estadual, no curso de um processo, verifica que o caso não é de competência da justiça 
+estadual e sim da federal. Nesta situação, ele, de ofício, pode determinar o encaminhamento do processo à 
+justiça federal. Trata-se de matéria que não preclui e pode ser alegada, inclusive, em grau de recurso. 
+ 
+ATENÇÃO: Exatamente em vista da semelhança (não igualdade) com o regime jurídico das condições da ação, 
+vários autores defendem uma categoria englobante sob a insígnia de pressupostos de admissibilidade do 
+julgamento de mérito (ou da tutela jurisdicional) (TRINÔMIO x BINÔMIO) 
+ 
+✓ Quando o juiz analisa os pressupostos processuais, ele não se preocupa com o mérito/direito material. 
+Quando o juiz analisa as condições da ação, ele precisa se preocupar com o mérito/direito material 
+(exemplo: legitimidade). 
+✓ Conforme já estudado, pressupostos processuais não se confundem com as condições da ação. 
+Entretanto, como a ausência de ambos gera a extinção do processo sem a análise do mérito, parte da 
+doutrina prefere englobá-los em uma categoria maior, qual seja, a categoria de pressupostos de 
+admissibilidade do julgamento de mérito  (ou da tutela jurisdicional). 
+✓ Tem-se: pressupostos processuais + condições da ação + mérito (procedente, improcedente ou 
+parcialmente procedente). 
+Obs.: primeiro se verifica a ferramenta (pressupostos processuais). Posteriormente, analisam-se as 
+condições da ação (interesse e legitimidade). Somente se presentes os pressupostos da ação e as 
+condições da ação, analisa-se o mérito. 
+ 
+ 
+Tema: Partes e litisconsórcio I 
+ 
+1. Partes 
+ 
+1.1. Colocação do tema dentro dos elementos da ação 
+Não é possível estudar as “partes” sem relacioná-las com os elementos da ação, pois tais elementos são os 
+identificadores da demanda.  
+ 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+1.2. Conceito de parte 
+Na doutrina mundial, entretanto, há duas grandes teorias sobre o conceito da parte: 
+a) Restritivo (Chiovenda) (parte na demanda – relação material): para Chiovenda, somente é parte aquele 
+que faz o pedido e contra quem se faz o pedido na demanda. Todos os demais sujeitos do processo são 
+terceiros.  
+✓ Em suma: o conceito de Chiovenda é muito mais restritivo e está relacionado ao próprio direito 
+material. Esse conceito tira da demanda o amicus curiae, o assistente, o MP e o juiz. 
+ 
+b) Ampliativo (Liebman) (parte no processo – relação processual) 
+Para Liebman, parte é todo aquele que participa em contraditório da relação jurídico-processual, 
+independente de fazer pedidos ou ter pedidos formulados contra si.  
+Ele não relaciona o conceito de parte com as pessoas que pedem ou contra quem se pede algo no processo, 
+ou seja, ele não associa as partes ao direito material, mas tão somente à relação jurídica processual. Exemplo: 
+para ele, são partes o amicus curiae, o assistente. 
+✓ O juiz não entra nesse conceito! 
+Para Liebman, não importa a demanda (quem pede e contra quem se pede), só importando as partes do 
+processo, ainda que elas não tenham vínculo com a relação jurídica material. 
+ 
+1.3. Distinções: capacidade de ser parte (1º e 2º do CC – 542 CC) x capacidade estar em juízo (capacidade 
+ad processum – 70 CPC) x capacidade ad causam (17/18 CPC) (ordinária) (extraordinária: cisão em parte 
+processual e parte material) 
+ 
+Capacidade (legitimidade) de ser parte:  a capacidade de ser parte é um pressuposto processual, pois se trata 
+da capacidade de ser sujeito de direitos e de obrigações. 
+ 
+De acordo com o art. 1º do CC, só o ser humano é sujeito de direitos e de obrigações. Regra geral, não se 
+reconhece a titularidade de direitos e obrigações em face de animais. 
+A personalidade se inicia com o nascimento com vida (art. 2º, CC) e, consequentemente, somente é parte de 
+qualquer relação jurídica o ser humano vivo. 
+✓ Obs.: O nascituro é uma exceção ao disposto no art. 1º do CC. Isso porque, em caráter excepcional, 
+conforme disposto no art. 2º, CC, in fine, a lei pode colocar a salvo, desde a concepção, os direitos do 
+nascituro. 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+A capacidade do nascituro não é genérica, mas específica, porque é necessária autorização legal para 
+que o nascituro seja sujeito de direitos e obrigações. 
+ 
+Capacidade de ser parte 
+pressuposto processual de (existência) validade 
+Capacidade estar em juízo (capacidade ad processum) 
+pressuposto processual de validade 
+Capacidade (legitimidade) ad causam 
+condição da ação (majoritamente) 
+ 
+Capacidade de estar em juízo (capacidade “ad processum” / legitimidade “ad processum”): Essa capacidade 
+é atribuída àquele que tem capacidade civil (art. 70, CPC) – Capacidade ad processum (que é pressuposto 
+processual e não condição da ação). 
+ 
+Capacidade ad causam: a capacidade ad causam não tem relação com uma capacidade abstrata e genérica. 
+Trata-se de capacidade específica e exclusiva para a ação que está sendo ajuizada.  
+Essa capacidade é atrelada à titularidade do direito material.  
+ 
+A legitimidade ad causam (ou capacidade ad causam) é a existência de relação entre quem pede, o que pede 
+e contra quem pede. 
+• 
+Na legitimidade ad causam ordinária, há identidade entre a parte processual e material, ou seja, a 
+pessoa age em nome próprio pleiteando direito próprio. Essa é a regra geral do sistema. 
+• 
+Na legitimidade ad causam extraordinária, há uma pessoa que age em nome próprio, mas defende 
+direito alheio. Nesta situação, é preciso haver autorização legal. 
+Exemplo de legitimidade extraordinária: Alienação de coisa litigiosa. 
+ 
+ Atenção: quando houver legitimação extraordinária, é possível cindir a parte processual da parte material do 
+processo.  
+ 
+ 
+Bloco 4 
+1.4. Representação (presentação) e assistência 
+ 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+a) Pessoa física:  
+i) capaz (art. 70) - Regra geral: desnecessária representação  
+A pessoa física capaz possui capacidade ad processum. Em regra, a pessoa física capaz não precisa ser 
+representada ou assistida.  
+✓ Entretanto, se ela quiser conceder poderes a alguém, pode fazer isso por meio de um contrato de 
+mandato (procuração).  
+ 
+ii) Incapaz: representação x assistência (artigos 71 e 3º e 4º do CC) (NADA) 
+Conforme visto anteriormente, o incapaz tem capacidade de ser parte (pois é ser humano). Entretanto, o 
+incapaz não tem capacidade de estar em juízo (capacidade “ad processum”), pois ele não é civilmente capaz.  
+✓ Se a pessoa for incapaz, ela precisa ser representada ou assistida (art. 71, CPC). Trata-se de uma ficção 
+jurídica criada para sanar o problema de incapacidade processual. 
+Obs.: o CPC faz uma diferenciação entre representação e assistência: a representação é para os 
+absolutamente incapazes (apenas menores de 16 anos). A assistência é para os relativamente 
+incapazes (art. 4º do CC). 
+ 
+CC, art. 3º e art. 4º: “Art. 3º São absolutamente incapazes de exercer pessoalmente os atos da vida civil os 
+menores de 16 (dezesseis) anos. (Redação dada pela Lei nº 13.146, de 2015) (Vigência) 
+I - (Revogado) ; (Redação dada pela Lei nº 13.146, de 2015) (Vigência) 
+II - (Revogado) ; (Redação dada pela Lei nº 13.146, de 2015) (Vigência) 
+III - (Revogado) . (Redação dada pela Lei nº 13.146, de 2015) (Vigência) 
+Art. 4º São incapazes, relativamente a certos atos ou à maneira de os exercer: (Redação dada pela Lei nº 
+13.146, de 2015) (Vigência) 
+I - os maiores de dezesseis e menores de dezoito anos; 
+II - os ébrios habituais e os viciados em tóxico; (Redação dada pela Lei nº 13.146, de 2015) (Vigência) 
+III - aqueles que, por causa transitória ou permanente, não puderem exprimir sua vontade; (Redação dada 
+pela Lei nº 13.146, de 2015) (Vigência) 
+IV - os pródigos. 
+Parágrafo único.  A capacidade dos indígenas será regulada por legislação especial. (Redação dada pela Lei nº 
+13.146, de 2015) (Vigência)” 
+ 
+ 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+Quando há o fenômeno da representação ou da assistência, o incapaz (absolutamente ou relativamente) é o 
+titular do direito material, mas toma emprestada a capacidade “ad processum” do representante ou 
+assistente. 
+ 
+Obs.: De acordo com o Código Civil, somente o menor de 16 anos é absolutamente incapaz. 
+ 
+iii) Deficiente: capacidade (Lei 13.146/2015 – art. 1.783-A do CC) ou incapacidade (art. 1.767 do CC) 
+De acordo com o Estatuto da Pessoa com Deficiência, a regra é que o deficiente seja pessoa capaz. Apenas 
+excepcionalmente há a tomada de decisão apoiada (o deficiente pode nomear 2 apoiadores para ajudá-lo a 
+tomar decisões) ou pode haver a curatela. 
+ 
+✓ Obs.: Excepcionalmente, há a curatela. Esta situação ocorre quando o deficiente não possui condições 
+de praticar nenhum ato jurídico e, nesse caso, pode ser necessária a representação (nos termos do 
+art. 2º do CC). 
+✓ Em casos de deficiência moderada, entende-se que é possível adotar a tomada de decisão apoiada (o 
+deficiente é pessoa capaz, mas é apoiado por duas pessoas). 
+ 
+CC, art. 1.783-A: “A tomada de decisão apoiada é o processo pelo qual a pessoa com deficiência elege pelo 
+menos 2 (duas) pessoas idôneas, com as quais mantenha vínculos e que gozem de sua confiança, para prestar-
+lhe apoio na tomada de decisão sobre atos da vida civil, fornecendo-lhes os elementos e informações 
+necessários para que possa exercer sua capacidade. (Incluído pela Lei nº 13.146, de 2015) (Vigência) (...)” 
+ 
+CC, art. 1767: “Estão sujeitos a curatela: 
+I - aqueles que, por causa transitória ou permanente, não puderem exprimir sua vontade; (Redação dada pela 
+Lei nº 13.146, de 2015) (Vigência) 
+II - (Revogado) ; (Redação dada pela Lei nº 13.146, de 2015) (Vigência) 
+III - os ébrios habituais e os viciados em tóxico; (Redação dada pela Lei nº 13.146, de 2015) (Vigência) 
+IV - (Revogado) ; (Redação dada pela Lei nº 13.146, de 2015) (Vigência) 
+V - os pródigos.” 
+ 
+Obs.: Há uma diferença prática entre representação e assistência: 
+
+ 
+ 
+15 
+www.g7juridico.com.br 
+• 
+O representante atua integralmente no processo em nome do representado. Na 
+representação, todos os atos são feitos mediante citação, intimação ou notificação do 
+representante. Todas as decisões são tomadas pelo representante. Assim, o ato processual é 
+praticado exclusivamente pelo representante em nome do incapaz. 
+• 
+Na assistência, a rigor, o ato processual é praticado em conjunto.  
+ 
+b) PJ: presentação (75 I, II e § 4º, III e § 5o, IV e VIII) (X e §3º/estrangeira-STJ HDE 410/EX–CE) 
+O art. 75, CPC, fala sobre a representação da pessoa jurídica. Entretanto, a pessoa jurídica é presentada, ou 
+seja, é a própria pessoa jurídica que fala, mas por intermédio de uma pessoa física. Trata-se de uma ficção 
+jurídica. 
+ 
+As pessoas jurídicas nacionais podem ser de direito público ou de direito privado. 
+As pessoas jurídicas de direito privado são presentadas por quem os estatutos sociais/contratos sociais 
+designarem. Não havendo tal disposição, a presentação se dará pelos diretores (sócio-administrador). 
+ 
+As pessoas jurídicas de direito público são presentadas nos termos dos incisos I a IV do art. 75 do CPC. 
+ 
+CPC, art. 75: “Serão representados em juízo, ativa e passivamente: 
+I - a União, pela Advocacia-Geral da União, diretamente ou mediante órgão vinculado; 
+II - o Estado e o Distrito Federal, por seus procuradores; 
+III - o Município, por seu prefeito, procurador ou Associação de Representação de Municípios, quando 
+expressamente autorizada;   (Redação dada pela Lei nº 14.341, de 2022) 
+IV - a autarquia e a fundação de direito público, por quem a lei do ente federado designar; 
+V - a massa falida, pelo administrador judicial; 
+VI - a herança jacente ou vacante, por seu curador; 
+VII - o espólio, pelo inventariante; 
+VIII - a pessoa jurídica, por quem os respectivos atos constitutivos designarem ou, não havendo essa 
+designação, por seus diretores; 
+IX - a sociedade e a associação irregulares e outros entes organizados sem personalidade jurídica, pela pessoa 
+a quem couber a administração de seus bens; 
+X - a pessoa jurídica estrangeira, pelo gerente, representante ou administrador de sua filial, agência ou 
+sucursal aberta ou instalada no Brasil; 
+
+ 
+ 
+16 
+www.g7juridico.com.br 
+XI - o condomínio, pelo administrador ou síndico. 
+§ 1º Quando o inventariante for dativo, os sucessores do falecido serão intimados no processo no qual o 
+espólio seja parte. 
+§ 2º A sociedade ou associação sem personalidade jurídica não poderá opor a irregularidade de sua 
+constituição quando demandada. 
+§ 3º O gerente de filial ou agência presume-se autorizado pela pessoa jurídica estrangeira a receber citação 
+para qualquer processo. 
+§ 4º Os Estados e o Distrito Federal poderão ajustar compromisso recíproco para prática de ato processual por 
+seus procuradores em favor de outro ente federado, mediante convênio firmado pelas respectivas 
+procuradorias. 
+§ 5º A representação judicial do Município pela Associação de Representação de Municípios somente poderá 
+ocorrer em questões de interesse comum dos Municípios associados e dependerá de autorização do 
+respectivo chefe do Poder Executivo municipal, com indicação específica do direito ou da obrigação a ser 
+objeto das medidas judiciais.   (Incluído pela Lei nº 14.341, de 2022)”  
+ 
+✓ Em relação ao art. 75, IV, a atuação da associação de representação de municípios somente ocorre 
+quando houver interesses comuns. 
+ 
+O art. 75, X, CPC afirma que a pessoa jurídica estrangeira é presentada pelo gerente, representante ou 
+administrador de sua filial, agência ou sucursal aberta ou instalada no Brasil. 
+ 
+Sobre a questão da pessoa jurídica estrangeira (art. 75, X, CPC), a Corte Especial do STJ, em julgamento da 
+Homologação de Decisão Estrangeira 410, estabeleceu que, ainda que formalmente a pessoa jurídica 
+estrangeira não tenha uma agência, um representante ou uma filial/sucursal instalada no Brasil, se houver 
+alguém que, de fato, faça o papel da pessoa jurídica estrangeira, esta pessoa poderá ser citada/intimada no 
+território brasileiro.  
+ 
+c) Das empresas irregulares: presentação (75, IX e §2º)  
+Empresa irregular é aquela pessoa que não depositou o seu estatuto social no registro civil de pessoas 
+jurídicas. 
+ 
+
+ 
+ 
+17 
+www.g7juridico.com.br 
+Exemplo: “A” comprou um bombom X. No produto, havia uma etiqueta fazendo remissão a uma determinada 
+fábrica Y. Neste caso, se necessário, “A” deve processar a fábrica Y (pj irregular), presentada por XXX. 
+ 
+CPC, art. 75, IX: “a sociedade e a associação irregulares e outros entes organizados sem personalidade jurídica, 
+pela pessoa a quem couber a administração de seus bens” 
+ 
+CPC, art. 75, §2º: “A sociedade ou associação sem personalidade jurídica não poderá opor a irregularidade de 
+sua constituição quando demandada.” 
+ 
+A irregularidade da constituição da pessoa jurídica não pode impedir que ela seja autora ou ré (art. 75, §2º, 
+CPC), pois, do contrário, várias delas ficariam na clandestinidade para não serem demandadas. Assim sendo, 
+nestes casos, a presentação é feita pela pessoa a quem couber a administração de seus bens. 
+ 
+1.5. Personalidade judiciária – capacidade formal (75, V, VI, VII e XI e +); universalidades de fato e de direito 
+e órgãos/poderes com prerrogativas próprias. 
+Em caráter excepcional, o sistema brasileiro permite que pessoas que são universalidades de fato e de direito 
+ou que são órgãos/poderes com prerrogativas próprias possam propor ações. Exemplos: massa falida, espólio, 
+condomínio etc. 
+ 
+Essas entidades existentes apenas no plano jurídico possuem personalidade judiciária, isto é, podem ser parte 
+em um processo sem possuir personalidade jurídica.  
+Diante disso, criou-se uma ficção jurídica chamada de “capacidade formal” e que reconhece a possibilidade 
+dessas universalidades de fato e de direito ou órgãos poderem ser parte no processo. 
+Algumas dessas entidades são mencionadas no art. 75, sem que este seja um rol exaustivo.  
+ 
+CPC, art. 75. (...) 
+V - a massa falida, pelo administrador judicial;  
+VI - a herança jacente ou vacante, por seu curador;  
+VII - o espólio, pelo inventariante;  
+XI – o condomínio, pelo administrador ou síndico.”  
+  
+1.6. O tratamento do cônjuge 
+
+ 
+ 
+18 
+www.g7juridico.com.br 
+a) No polo ativo (73, caput) (não é litisconsórcio ativo) (suprimento: art. 74 CPC). 
+No caso de ação de direito real imobiliário, é necessária a outorga uxória. 
+Exceção: casamento sob o regime de separação absoluta de bens.  
+✓ Assim, o cônjuge necessitará do consentimento do outro para propor ação que verse sobre direito 
+real imobiliário, exceto quando casados sob o regime de separação absoluta de bens. Exemplo: se a 
+pessoa é casada e quer propor uma ação que verse sobre direito real imobiliário, ela precisa de vênia 
+conjugal, exceto em casos de casamento sob o regime de separação absoluta de bens. 
+ 
+Observação 1: não se trata de litisconsórcio ativo e somente ocorre diante de direito real imobiliário. 
+ 
+Observação 2:  atenção para o fato de que, em casos de casamento sob o regime de separação absoluta de 
+bens, não é necessária a outorga uxória. 
+ 
+Observação 3: o art. 74 (caput e §único, CPC) afirma que, se o cônjuge não conceder, sem justo motivo, a 
+autorização necessária, esta pode ser judicialmente suprida (ação de jurisdição voluntária).  
+ 
+CPC, art. 73: “O cônjuge necessitará do consentimento do outro para propor ação que verse sobre direito real 
+imobiliário, salvo quando casados sob o regime de separação absoluta de bens.” 
+ 
+CPC, art. 74: “O consentimento previsto no art. 73 pode ser suprido judicialmente quando for negado por um 
+dos cônjuges sem justo motivo, ou quando lhe seja impossível concedê-lo.  
+Parágrafo único. A falta de consentimento, quando necessário e não suprido pelo juiz, invalida o processo.” 
+ 
+b) No polo passivo (RG: 73, §§ 1º CPC) (litisconsórcio passivo necessário) 
+Diferentemente do caso anterior, este tópico trata de hipótese expressa de litisconsórcio passivo necessário. 
+Há quatro hipóteses narradas no art. 73, §1º, CPC, em que há necessidade de litisconsórcio passivo necessário, 
+ou seja, marido e mulher serão réus na demanda: 
+• 1º) O inciso I do art. 73 dispõe que, nas ações que versem sobre direito real imobiliário, marido e mulher 
+serão réus no processo (salvo quando casados sob o regime de separação absoluta de bens); 
+ 
+• 2º) O inciso II aponta caso em que ambos os cônjuges contraíram a obrigação;  
+ 
+
+ 
+ 
+19 
+www.g7juridico.com.br 
+• 3º) Na hipótese do inciso III, apenas um dos cônjuges contraiu a obrigação, mas ambos foram beneficiados 
+(dívida em benefício da família); e 
+ 
+• 4º) O inciso IV aponta a ação que tenha por objeto o reconhecimento, a constituição ou a extinção de ônus 
+sobre imóvel de um ou de ambos os cônjuges.  
+ 
+CPC, art. 73, §1º: “Ambos os cônjuges serão necessariamente citados para a ação: 
+I - que verse sobre direito real imobiliário, salvo quando casados sob o regime de separação absoluta de bens; 
+II - resultante de fato que diga respeito a ambos os cônjuges ou de ato praticado por eles; 
+III - fundada em dívida contraída por um dos cônjuges a bem da família; 
+IV - que tenha por objeto o reconhecimento, a constituição ou a extinção de ônus sobre imóvel de um ou de 
+ambos os cônjuges.” 
+ 
+c) Possessória (art. 73, §2º, CPC) 
+Atenção: Conforme o art. 73, §2º, CPC, quando se tratar de questão possessória, somente é indispensável a 
+participação do cônjuge nos casos de composse ou de ato praticado por ambos.  
+ 
+CPC, art. 73, §2º: “Nas ações possessórias, a participação do cônjuge do autor ou do réu somente é 
+indispensável nas hipóteses de composse ou de ato por ambos praticado.” 
+ 
+1.7. O tratamento da união estável (73, § 3º, CPC) (boa-fé) 
+O CPC/2015 dispõe, no art. 73, §3º, que o mesmo regime aplicado ao casamento será aplicado à união estável, 
+desde que documentalmente esteja comprovada nos autos. 
+ 
+CPC, art. 73, §3º: “Aplica-se o disposto neste artigo à união estável comprovada nos autos.” 
+ 
+Obs.: A questão da união estável deve ser interpretada à luz do princípio da boa-fé do art. 5º, CPC. O indivíduo 
+não pode se valer da condição de convivente para, posteriormente, alegar a nulidade da ação (“nulidade de 
+algibeira”). 
+Exemplo: a parte se define como solteira durante todo o trâmite processual. Ela perde a ação e, em sede de 
+apelação, ela alega a nulidade da ação por viver em união estável e por não ter havido a citação do seu 
+companheiro. Isso não é admitido. 
+
+ 
+ 
+20 
+www.g7juridico.com.br 
+ 
+CPC, art. 5º: “Aquele que de qualquer forma participa do processo deve comportar-se de acordo com a boa-
+fé.” 
+ 
+1.8. Regularização da representação e consequências da não regularização (76 e 139, IX, CPC) 
+a) Em 1º grau (art. 76, § 1º, CPC) 
+b) Em sede recursal (art. 76, § 2º, CPC) 
+ 
+É dever permanente do juiz determinar o suprimento de vícios processuais. 
+ 
+O art. 76, CPC, em consonância com o art. 139, IX, CPC, estabelece que é dever do juiz manter a regularidade 
+da representação da parte e do advogado durante todo o curso do processo. 
+ 
+Atenção: Se as partes não regularizarem os vícios do processo, haverá consequências diferentes se o processo 
+estiver em primeiro ou em segundo grau de jurisdição. Veja o disposto nos §§ 1º e 2º o CPC: 
+ 
+CPC, art. 76: “Verificada a incapacidade processual ou a irregularidade da representação da parte, o juiz 
+suspenderá o processo e designará prazo razoável para que seja sanado o vício. 
+§ 1o Descumprida a determinação, caso o processo esteja na instância originária: 
+I - o processo será extinto, se a providência couber ao autor; 
+II - o réu será considerado revel, se a providência lhe couber; 
+III - o terceiro será considerado revel ou excluído do processo, dependendo do polo em que se encontre. 
+§ 2o Descumprida a determinação em fase recursal perante tribunal de justiça, tribunal regional federal ou 
+tribunal superior, o relator: 
+I - não conhecerá do recurso, se a providência couber ao recorrente; 
+II - determinará o desentranhamento das contrarrazões, se a providência couber ao recorrido.” 
+ 
+CPC, art. 139, IX: “O juiz dirigirá o processo conforme as disposições deste Código, incumbindo-lhe: 
+(...) 
+IX - determinar o suprimento de pressupostos processuais e o saneamento de outros vícios processuais;” 
+ 
+Bloco 5 
+
+ 
+ 
+21 
+www.g7juridico.com.br 
+ 
+2. Litisconsórcio 
+ 
+2.1. Aspectos conceituais (cumulação objetiva/subjetiva)  
+O professor explica que o litisconsórcio é um fenômeno de pluralidade de partes. 
+ 
+O “cúmulo objetivo de demandas” se refere à cumulação de pedidos (art. 327 do CPC). 
+ 
+Litisconsórcio é sinônimo de “cúmulo subjetivo de demandas”, ou seja, demanda em que há mais de um autor 
+e/ou mais de um réu. 
+ 
+O cúmulo subjetivo de demandas ocorre quando a ação é ajuizada por mais de uma pessoa ou contra mais de 
+uma pessoa. É também chamada de litisconsórcio. 
+ 
+2.2. Classificação 
+As classificações mais relevantes são: 
+ 
+2.2.1. Quanto aos sujeitos 
+a) Ativo: mais de um autor. 
+b) Passivo: mais de um réu. 
+c) Misto: mais de um autor e mais de um réu. 
+ 
+2.2.2 Quanto ao momento de formação 
+a) inicial (regra geral do sistema): o litisconsórcio será inicial toda a vez que sua formação ocorrer na própria 
+propositura da ação.  
+ 
+b) ulterior (exceção – depende de lei):  em hipóteses excepcionais, o litisconsórcio ulterior é permitido. Essas 
+hipóteses estão estabelecidas em lei. 
+ 
+✓ Obs.: O litisconsórcio inicial é a regra geral do sistema, ou seja, toda a vez que não houver disposição 
+legal em contrário, o litisconsórcio será inicial. Isso ocorre para preservar o princípio do juiz natural 
+
+ 
+ 
+22 
+www.g7juridico.com.br 
+(predefinição do juiz competente), isto é, para não dar às partes a oportunidade de escolher o juiz da 
+causa. 
+ 
+Exemplos: 
+i. conexão (55 e 58 CPC): 
+A conexão ocorre quando houver identidade de pedido ou causa de pedir entre duas ou mais ações.  
+Exemplo: imagine um acidente de trânsito que envolva 3 veículos e que dê ensejo a 3 ações diferentes. Neste 
+exemplo, a causa de pedir é a mesma em todas as ações e, portanto, há conexão. Tais ações serão reunidas 
+para julgamento conjunto no juízo prevento. Neste caso, há formação de litisconsórcio ulterior por conexão. 
+ 
+✓ Por questão de economia processual e para evitar decisões contraditórias, o CPC determina que, se 
+possível, as ações conexas serão reunidas para julgamento conjunto e isso ocorrerá no juízo prevento 
+(art. 58, CPC). 
+ 
+CPC, art. 55: “Reputam-se conexas 2 (duas) ou mais ações quando lhes for comum o pedido ou a causa de 
+pedir.” 
+ 
+ii. Intervenção iussu iudicis (art. 115, parágrafo, CPC) 
+Se o juiz, no curso do processo, perceber que a demanda deveria abranger litisconsortes passivos necessários, 
+determinará a inclusão dos litisconsortes. 
+Exemplo: “A” processa “B” em uma ação de direito real imobiliário. “B” alega que é casado em regime de 
+comunhão parcial de bens. Neste caso, o juiz determina a inclusão do cônjuge de “B”. 
+ 
+CPC, art. 115, § único: “Nos casos de litisconsórcio passivo necessário, o juiz determinará ao autor que requeira 
+a citação de todos que devam ser litisconsortes, dentro do prazo que assinar, sob pena de extinção do 
+processo.” 
+ 
+iii. intervenção de terceiros (127, 130, CPC): 
+Há circunstâncias em que a lei permite a junção de um litisconsorte no processo que já está em andamento.  
+Exemplo: chamamento ao processo (art. 130, CPC) e denunciação à lide (art. 127, CPC). 
+ 
+
+ 
+ 
+23 
+www.g7juridico.com.br 
+CPC, art. 127: “Feita a denunciação pelo autor, o denunciado poderá assumir a posição de litisconsorte do 
+denunciante e acrescentar novos argumentos à petição inicial, procedendo-se em seguida à citação do réu.” 
+ 
+CPC, art. 130: “É admissível o chamamento ao processo, requerido pelo réu:  
+I - do afiançado, na ação em que o fiador for réu; 
+II - dos demais fiadores, na ação proposta contra um ou alguns deles;  
+III - dos demais devedores solidários, quando o credor exigir de um ou de alguns o pagamento da dívida 
+comum.” 
+ 
+iv. art. 1.698 do CC (alimentos avoengos – Súmula 596 do STJ) (pelo autor ou réu – enunciado 523, V Jornada 
+Direito Civil-CJF) 
+O artigo 1.698, CC, cita que, quando aquele que tem a obrigação de pagar alimentos não tiver condição de 
+fazê-lo, poderão ser chamados os parentes de grau imediato para suportar os ônus. 
+Exemplo: A criança ingressa com a ação em face do avó materna. Este contesta a ação e pede para a avó e o 
+avô paternos integrarem o processo. 
+ 
+CC, art. 1.698: “Se o parente, que deve alimentos em primeiro lugar, não estiver em condições de suportar 
+totalmente o encargo, serão chamados a concorrer os de grau imediato; sendo várias as pessoas obrigadas a 
+prestar alimentos, todas devem concorrer na proporção dos respectivos recursos, e, intentada ação contra 
+uma delas, poderão as demais ser chamadas a integrar a lide.” 
+ 
+Súmula 596-STJ: “A obrigação alimentar dos avós tem natureza complementar e subsidiária, somente se 
+configurando no caso de impossibilidade total ou parcial de seu cumprimento pelos pais.” 
+ 
+Enunciado 523, V JDC: “O chamamento dos codevedores para integrar a lide, na forma do art. 1.698 do Código 
+Civil, pode ser requerido por qualquer das partes, bem como pelo Ministério Público, quando legitimado.” 
+ 
+✓ Atenção: a hipótese do art. 110 do CPC (sucessão causa mortis) não constitui litisconsórcio ulterior. 
+Segundo o professor, não se trata de litisconsórcio ulterior, pois, neste caso, os sucessores estão na 
+demanda presentando o espólio. Nesta situação, não são ampliadas as partes do processo, mas 
+somente os representantes de uma das partes. 
+ 
+
+ 
+ 
+24 
+www.g7juridico.com.br 
+CPC, art. 110: “Ocorrendo a morte de qualquer das partes, dar-se-á a sucessão pelo seu espólio ou pelos seus 
+sucessores, observado o disposto no art. 313, §§ 1º e 2º .” 
+ 
+2.2.3. Quanto aos efeitos (definição a partir do direito material) 
+O que define se o litisconsórcio será simples ou unitário é o direito material em debate.  
+Quanto aos efeitos, o litisconsórcio pode ser simples ou unitário.  
+ 
+a) Simples: cindibilidade (exemplos - art. 1.698 do CC, etc.): litisconsórcio simples é aquele cujos efeitos da 
+decisão, a partir do direito material, podem ser iguais ou diferentes para os litisconsortes.  
+Assim, toda vez que o juiz puder decidir de modo diferente para os litisconsortes, ele será simples. Perceba 
+que, nesse caso, o direito material é cindível. 
+Exemplo: obrigação alimentar (art. 1.698, CC) – como a obrigação é divisível, o resultado pode ser diferente 
+para cada litisconsorte. Neste caso, por exemplo, podem ser chamados os quatro avós e a quantia a ser 
+arbitrada a cada um pode tanto ser igual (1/4 para cada) ou pode ser diferente, a depender da condição 
+financeira de cada um deles. 
+ 
+b) unitário (art. 116 CPC): incindibilidade (exemplos – art. 158 do CC, 1.571, II, CC, 103 CF, etc.)  neste caso, 
+o efeito da decisão deve ser o mesmo para todos os litisconsortes. É impossível que os efeitos da decisão 
+sejam diferentes entre os litisconsortes do mesmo polo. 
+Exemplos: ação pauliana (art. 158, CC) e ação anulatória de casamento (art. 1571, II, CC). Perceba que é 
+impossível, em uma ação pauliana ou em um casamento, anular o negócio jurídico ou o casamento 
+(respectivamente) para apenas uma das partes. 
+ 
+CPC, art. 116: “O litisconsórcio será unitário quando, pela natureza da relação jurídica, o juiz tiver de decidir o 
+mérito de modo uniforme para todos os litisconsortes.” 
+ 
+CC, art. 158: “Os negócios de transmissão gratuita de bens ou remissão de dívida, se os praticar o devedor já 
+insolvente, ou por eles reduzido à insolvência, ainda quando o ignore, poderão ser anulados pelos credores 
+quirografários, como lesivos dos seus direitos. 
+§ 1 o Igual direito assiste aos credores cuja garantia se tornar insuficiente. 
+§ 2 o Só os credores que já o eram ao tempo daqueles atos podem pleitear a anulação deles.” 
+ 
+
+ 
+ 
+25 
+www.g7juridico.com.br 
+CC, art. 1571, II: “A sociedade conjugal termina: (...) 
+II - pela nulidade ou anulação do casamento;” 
+ 
+✓ O art. 103 da CF versa sobre as ações de controle abstrato de constitucionalidade. 
+ 
+2.2.4. Quanto à obrigatoriedade 
+a) facultativo (113, CPC) (opção puramente autoral): é aquele opcional, ou seja, caso haja ausência de 
+formação desse litisconsórcio, não há vícios ao processo. É critério exclusivo do autor. 
+ 
+CPC, art. 113: “Duas ou mais pessoas podem litigar, no mesmo processo, em conjunto, ativa ou passivamente, 
+quando:  
+I - entre elas houver comunhão de direitos ou de obrigações relativamente à lide;  
+II - entre as causas houver conexão pelo pedido ou pela causa de pedir;  
+III - ocorrer afinidade de questões por ponto comum de fato ou de direito.” 
+ 
+i. comunhão (art. 264, CC): ocorre quando os direitos ou obrigações dos litisconsortes são os mesmos.  
+Exemplo: solidariedade (art. 264 do CC). “A” e “B” são credores solidários de “C”. Neste caso, “A” e “B” podem 
+cobrar a dívida conjuntamente ou separadamente. 
+✓ A intensidade do vínculo entre as partes é maior no litisconsórcio facultativo por comunhão. 
+ 
+ii. conexão (art. 55 do CPC) – Quando as partes têm identidade de pedidos ou de causas de pedir, é possível 
+a formação de litisconsórcio. 
+ 
+Exemplo: acidente de trânsito que envolva 3 veículos. Neste caso, cada um dos envolvidos pode propor a ação 
+separadamente ou em conjunto. 
+✓ A intensidade do vínculo entre as partes é intermediária no litisconsórcio facultativo por conexão. 
+ 
+iii. afinidade (litisconsórcio impróprio): nesse caso, não há identidade entre pedidos ou causas de pedir, mas 
+as questões de fato ou de direito no processo são comuns (afins).  Neste caso, por razões de economia 
+processual, o processo pode ser proposto conjuntamente. 
+Exemplo: ações relativas a direitos de servidores públicos podem ser propostas individualmente ou 
+conjuntamente. 
+
+ 
+ 
+26 
+www.g7juridico.com.br 
+ 
+b) necessário (art. 114, CPC) (legitimidade ad causam plúrima ou pressuposto processual de validade?)  
+Nesse caso, o litisconsórcio é obrigatório, sob pena de invalidade . Neste caso, não há opção autoral. 
+ 
+CPC, art. 114: “O litisconsórcio será necessário por disposição de lei ou quando, pela natureza da relação 
+jurídica controvertida, a eficácia da sentença depender da citação de todos que devam ser litisconsortes.” 
+ 
+São duas as hipóteses de litisconsórcio necessário: 
+i. por força da lei (Exs. 73, § 1º; 683, parágrafo único, CPC): ocorre quando há determinação legal. 
+Exemplo 1: litisconsórcio necessário entre os cônjuges, como, por exemplo, nas ações de direito real 
+imobiliário (art. 73, §1º, CPC). 
+Exemplo 2: oposição (art. 683, §único, CPC) – Imagine que “A” e “B” brigam por uma moto. Neste caso, “C” 
+ingressa em juízo e afirma que o bem, na verdade, é dele. Neste caso, a oposição deve ter, como réus, os 
+autores da ação original. 
+ 
+CPC, art. 73: “§ 1o Ambos os cônjuges serão necessariamente citados para a ação: 
+I - que verse sobre direito real imobiliário, salvo quando casados sob o regime de separação absoluta de bens; 
+II - resultante de fato que diga respeito a ambos os cônjuges ou de ato praticado por eles; 
+III - fundada em dívida contraída por um dos cônjuges a bem da família; 
+IV - que tenha por objeto o reconhecimento, a constituição ou a extinção de ônus sobre imóvel de um ou de 
+ambos os cônjuges.” 
+ 
+CPC, art. 683: “O opoente deduzirá o pedido em observação aos requisitos exigidos para propositura da ação. 
+Parágrafo único.  Distribuída a oposição por dependência, serão os opostos citados, na pessoa de seus 
+respectivos advogados, para contestar o pedido no prazo comum de 15 (quinze) dias.” 
+ 
+ii. por força da unitariedade (incindibilidade):  
+Se, eventualmente, a relação jurídica material for incindível, necessariamente, todos os que serão atingidos 
+pela decisão serão partes no processo. 
+✓ Como regra geral, a mesma razão que impõe o litisconsórcio unitário, impõe o litisconsórcio 
+necessário, ou seja, a incindibilidade do direito material em debate. 
+Exemplos: ação pauliana; ação anulatória de casamento. 
+
+ 
+ 
+27 
+www.g7juridico.com.br 
+ 
+Combinação das figuras e nota geral 
+O professor destaca que, como regra, é possível a combinação de todas as classificações feitas anteriormente 
+(quanto aos sujeitos, ao momento, aos efeitos e à obrigatoriedade).  
+Exemplo: É possível ter um litisconsórcio ativo, inicial, simples e facultativo. 
+ 
+O litisconsórcio por força da incindibilidade da relação jurídica será unitário e necessário, salvo quando a lei 
+expressamente admitir a legitimação concorrente (Exemplos: arts. 103 da CF, 5º da LACP, 1.314 do CC, etc.), 
+caso em que será facultativo e unitário. 
+✓ Nestes casos, ainda que a relação jurídica seja incindível, o litisconsórcio será facultativo e unitário. 
+ 

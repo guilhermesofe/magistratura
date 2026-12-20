@@ -1,0 +1,763 @@
+DIREITO FINANCEIRO
+ROBERTO BALDACCI
+Aula 05
+
+DIREITO FINANCEIRO
+LEIS ORÇAMENTÁRIAS — PPA, LDO E LOA
+ROBERTO BALDACCI
+Para carreiras jurídicas
+
+LEIS ORÇAMENTÁRIAS — PPA, LDO E LOA
+1. SISTEMA CONSTITUCIONAL ORÇAMENTÁRIO
+Base constitucional
+• Constituição Federal, arts. 165 a 169.
+• Lei nº 4.320/1964.
+• LRF — LC nº 101/2000.
+• LC nº 200/2023 — Regime Fiscal Sustentável.
+Estrutura do sistema
+A Constituição organiza um sistema integrado de planejamento, orçamento, execução, 
+transparência e controle.
+Instrumentos centrais
+• PPA — planejamento de médio prazo.
+• LDO — conexão entre planejamento e orçamento anual.
+• LOA — autorização anual da receita e da despesa.
+Atualização 2025/2026
+LDO 2026: Lei nº 15.321/2025.
+LOA 2026: Lei nº 15.346/2026.
+WWW.G7JURIDICO.COM.BR
+
+1.2 ESTRUTURA LÓGICA DO SISTEMA
+Instrumento
+Função
+PPA
+planejamento estratégico
+LDO
+orientação e conexão
+LOA
+execução anual
+WWW.G7JURIDICO.COM.BR
+
+1.3 MODELOS DE ORÇAMENTO
+A evolução dos modelos orçamentários acompanha a transformação das funções do Estado.
+Modelo clássico
+• função predominantemente política, contábil e autorizativa;
+• foco no controle do Executivo;
+• centralidade na legalidade formal do gasto.
+Modelos contemporâneos
+O orçamento passou a incorporar:
+• planejamento;
+• gestão por programas;
+• avaliação de resultados;
+• indicadores;
+• transparência;
+• sustentabilidade fiscal.
+Ponto de prova
+O orçamento moderno não é mera autorização contábil. É instrumento jurídico, fiscal, econômico 
+e democrático de direção das políticas públicas.
+WWW.G7JURIDICO.COM.BR
+
+1.3.2 ORÇAMENTO TRADICIONAL OU CLÁSSICO
+Características centrais
+Modelo liberal clássico, voltado ao controle político do Poder Executivo.
+Ênfase
+• objeto do gasto;
+• legalidade formal;
+• autorização legislativa;
+• contenção de abusos do Executivo.
+Características técnicas
+• preocupação contábil;
+• ausência de planejamento integrado;
+• ausência de metas e indicadores;
+• baixa conexão entre gasto e resultado.
+Deficiência principal
+Não permite avaliar eficiência, efetividade ou impacto das políticas públicas.
+WWW.G7JURIDICO.COM.BR
+
+ORÇAMENTO TRADICIONAL — ESTRUTURA E LIMITES
+Estrutura típica
+O orçamento era organizado principalmente por:
+• órgãos;
+• unidades administrativas;
+• natureza do gasto.
+Finalidade histórica
+Impedir abusos do Executivo em contexto de liberalismo clássico e separação rígida de poderes.
+Limitações
+• não mede eficiência;
+• não mede resultados;
+• não identifica impacto social;
+• não vincula orçamento a metas programáticas.
+Conclusão
+É modelo insuficiente para o Estado Social, que exige planejamento, políticas públicas e controle 
+por resultados.
+WWW.G7JURIDICO.COM.BR
+
+1.3.4 ORÇAMENTO-PROGRAMA
+Modelo vigente no Brasil
+Adotado pela Constituição de 1988, pela Lei nº 4.320/1964 e pela lógica contemporânea do 
+planejamento público.
+Características centrais
+Integra:
+• planejamento;
+• orçamento;
+• execução;
+• avaliação;
+• controle.
+Estrutura lógica
+O orçamento passa a ser organizado por:
+• programas;
+• ações;
+• objetivos;
+• metas;
+• indicadores.
+WWW.G7JURIDICO.COM.BR
+
+ELEMENTOS ESSENCIAIS
+Elemento
+Função
+programa
+instrumento de organização
+ação
+operacionalização
+meta
+resultado esperado
+indicador
+aferição do resultado
+WWW.G7JURIDICO.COM.BR
+
+1.3.5 ORÇAMENTO BASE ZERO — OBZ
+Conceito
+Modelo segundo o qual cada despesa deve ser justificada a cada 
+ciclo orçamentário, sem presunção automática de continuidade.
+Característica central
+Não parte da ideia de que o gasto anterior deve ser preservado.
+Finalidades
+• revisão estrutural de gastos;
+• eliminação de despesas ineficientes;
+• racionalização fiscal;
+• priorização de políticas com maior valor público.
+Diferença essencial
+• orçamento incremental: usa a base anterior e aplica ajustes 
+marginais;
+• orçamento base zero: reavalia a necessidade da despesa desde o 
+início.
+Modelo
+Lógica
+Incremental
+mantém base 
+anterior
+Base Zero
+reavalia tudo
+WWW.G7JURIDICO.COM.BR
+
+1.3.6 ORÇAMENTO INCREMENTAL
+Conceito
+Modelo em que o orçamento do exercício anterior serve como base para o orçamento seguinte, 
+com acréscimos ou reduções marginais.
+Vantagens
+• simplicidade operacional;
+• previsibilidade administrativa;
+• menor custo técnico de elaboração.
+Problema central
+Pode perpetuar ineficiências históricas e despesas sem avaliação real de necessidade.
+Ponto de prova
+É o modelo mais comum na prática administrativa, mas não é o modelo ideal sob a lógica de 
+avaliação de desempenho.
+WWW.G7JURIDICO.COM.BR
+
+1.3.7 ORÇAMENTO PARTICIPATIVO
+Conceito
+Modelo político-administrativo baseado na participação popular na definição de prioridades 
+orçamentárias.
+Finalidades
+• democratização da gestão;
+• ampliação do controle social;
+• legitimação das escolhas públicas;
+• aproximação entre orçamento e demandas locais.
+Natureza jurídica
+Não substitui o processo constitucional orçamentário.
+Conclusão
+A participação popular pode influenciar prioridades, mas PPA, LDO e LOA continuam submetidos 
+ao procedimento constitucional próprio.
+WWW.G7JURIDICO.COM.BR
+
+1.3.8 ORÇAMENTO IMPOSITIVO
+Conceito
+Modelo em que determinadas programações possuem execução obrigatória, observados limites 
+constitucionais, impedimentos técnicos e disponibilidade fiscal.
+Evolução constitucional
+• EC nº 86/2015 — emendas individuais impositivas.
+• EC nº 100/2019 — emendas de bancada estadual.
+• EC nº 105/2019 — transferências especiais, chamadas emendas PIX.
+Situação atual
+O Brasil possui modelo parcialmente impositivo.
+Atualização indispensável
+A execução das emendas deve observar LC nº 210/2024, Resoluções CN nº 1 e 2/2025 e decisões do 
+STF na ADPF 854, com transparência, rastreabilidade e prestação de contas.
+WWW.G7JURIDICO.COM.BR
+
+QUADRO COMPARATIVO DOS MODELOS
+Modelo
+Foco
+Tradicional
+controle contábil
+Desempenho
+eficiência
+Programa
+planejamento e resultados
+Base Zero
+revisão integral
+Incremental
+continuidade
+Participativo
+participação popular
+Impositivo
+execução obrigatória
+WWW.G7JURIDICO.COM.BR
+
+LEITURA OBRIGATÓRIA — SISTEMA ORÇAMENTÁRIO E MODELOS DE 
+ORÇAMENTO
+BASE CONSTITUCIONAL E LEGAL
+JURISPRUDÊNCIA / SÚMULAS
+• CF, art. 165, caput e §§ 1º, 2º, 5º, 8º e 10: PPA, LDO, LOA e 
+dever de execução das programações.
+• CF, arts. 166 e 167: processo legislativo, emendas e 
+vedações orçamentárias.
+• Lei nº 4.320/1964, arts. 2º, 4º, 22 e 23: conteúdo da LOA e 
+planejamento de capital.
+• LRF, arts. 1º, §1º, 4º, 5º e 48: planejamento, metas, 
+orçamento e transparência fiscal.
+• LC nº 210/2024: transparência, rastreabilidade e 
+execução das emendas parlamentares.
+• Lei nº 14.802/2024, arts. 1º, 2º, 7º e 13 a 16: PPA 2024–
+2027, integração e governança.
+• ADI 2.925/STF — admite controle concentrado de 
+norma orçamentária com densidade normativa.
+• ADI 4.048/STF — controle judicial dos requisitos 
+constitucionais de crédito extraordinário.
+• ADI 2.238/STF — validade de núcleos estruturantes da 
+LRF e responsabilidade fiscal nacional.
+• ADPF 854/STF — transparência, rastreabilidade e 
+controle das emendas parlamentares.
+• Não há súmula específica do STF ou STJ sobre os 
+modelos doutrinários de orçamento.
+WWW.G7JURIDICO.COM.BR
+
+2. PPA — PLANO PLURIANUAL
+Estrutura constitucional
+O art. 165, §1º, da CF estabelece que o PPA deve fixar, de forma regionalizada:
+• diretrizes;
+• objetivos;
+• metas.
+Abrangência
+Relaciona-se especialmente:
+• às despesas de capital;
+• às despesas delas decorrentes;
+• aos programas de duração continuada.
+Diretrizes
+Orientações gerais de atuação governamental, com natureza estratégica e plurianual.
+Exemplos
+• expansão de infraestrutura;
+• redução de desigualdade regional;
+• universalização de política pública estruturante.
+WWW.G7JURIDICO.COM.BR
+
+PPA × LDO — DIFERENÇA ENTRE DIRETRIZES
+Diretrizes do PPA
+• estratégicas;
+• plurianuais;
+• estruturais;
+• voltadas ao médio prazo;
+• orientam programas de duração continuada.
+Diretrizes da LDO
+• anuais;
+• operacionais;
+• voltadas à elaboração da LOA;
+• conectadas às metas fiscais e prioridades do exercício seguinte.
+Ponto de prova
+O PPA define o rumo plurianual. A LDO seleciona, para o exercício seguinte, as prioridades e 
+regras de elaboração e execução da LOA.
+WWW.G7JURIDICO.COM.BR
+
+2.3 OBJETIVOS NO PPA
+Conceito
+Objetivos representam os resultados institucionais pretendidos pelo Estado.
+Função
+Transformam diretrizes amplas em finalidades concretas de governo.
+Características
+• conteúdo mais específico que as diretrizes;
+• natureza finalística;
+• conexão com políticas públicas;
+• possibilidade de avaliação por metas e indicadores.
+Exemplos
+• reduzir evasão escolar;
+• ampliar cobertura vacinal;
+• aumentar saneamento básico.
+Diferença para prioridades da LDO
+Objetivos do PPA são estruturais e de médio prazo; prioridades da LDO são escolhas anuais para 
+orientar a LOA.
+WWW.G7JURIDICO.COM.BR
+
+2.4 METAS NO PPA
+Conceito
+Metas são a quantificação dos objetivos governamentais.
+Características
+• mensuráveis;
+• verificáveis;
+• objetivamente aferíveis;
+• relacionadas a resultados programáticos.
+Exemplos
+• construir 500 escolas;
+• ampliar em 20% a cobertura vacinal;
+• reduzir déficit habitacional em 15%.
+Diferença essencial
+Metas do PPA: programáticas, ligadas a políticas públicas.
+Metas fiscais da LDO: resultado primário, resultado nominal, dívida e equilíbrio fiscal.
+Ponto de prova
+Não confundir meta programática com meta fiscal.
+WWW.G7JURIDICO.COM.BR
+
+LEITURA OBRIGATÓRIA — PLANO PLURIANUAL (PPA)
+BASE CONSTITUCIONAL E LEGAL
+JURISPRUDÊNCIA / SÚMULAS
+• CF, art. 165, §1º: diretrizes, objetivos e metas 
+regionalizadas do PPA.
+• CF, art. 166, §§ 3º, I, e 4º: compatibilidade das emendas 
+com PPA e LDO.
+• CF, art. 167, §1º: investimento plurianual depende de 
+previsão no PPA ou lei autorizativa.
+• Lei nº 14.802/2024, arts. 1º a 3º: estrutura e prioridades 
+do PPA 2024–2027.
+• Lei nº 14.802/2024, arts. 7º, 11 e 12: integração com LDO, 
+LOA e investimentos plurianuais.
+• Lei nº 14.802/2024, arts. 13 a 16: governança, 
+monitoramento e avaliação do PPA.
+• ADI 2.925/STF — controle de constitucionalidade de 
+norma orçamentária quando presente abstração 
+normativa.
+• ADI 4.048/STF — respeito ao sistema constitucional de 
+planejamento e orçamento.
+• ADPF 854/STF — execução orçamentária deve ser 
+transparente, rastreável e compatível com 
+planejamento.
+• Não há súmula vinculante ou repetitiva específica 
+sobre diretrizes, objetivos e metas do PPA.
+WWW.G7JURIDICO.COM.BR
+
+3. LDO — CONTEÚDO CONSTITUCIONAL E FISCAL
+Natureza
+A LDO é a lei de conexão entre planejamento plurianual e execução 
+anual.
+Funções centrais
+• orientar a elaboração da LOA;
+• selecionar prioridades e metas da Administração;
+• dispor sobre alterações na legislação tributária;
+• estabelecer política de aplicação das agências financeiras oficiais 
+de fomento;
+• disciplinar equilíbrio entre receitas e despesas;
+• definir critérios de limitação de empenho.
+Atualização relevante
+A LC nº 200/2023 incluiu na LRF regra segundo a qual a LDO não 
+pode excluir despesas primárias da apuração da meta de resultado 
+primário dos orçamentos fiscal e da seguridade social.
+Função
+Conteúdo
+conexão
+liga PPA e LOA
+orientação
+dirige elaboração da 
+LOA
+seleção
+fixa prioridades anuais
+equilíbrio fiscal
+implementa metas 
+fiscais
+disciplina
+estabelece regras de 
+execução
+WWW.G7JURIDICO.COM.BR
+
+3.1 ORIENTAÇÃO DA ELABORAÇÃO DA LOA
+A LDO estabelece parâmetros para a elaboração do orçamento anual.
+Conteúdos típicos
+• critérios técnicos;
+• limites;
+• prioridades;
+• regras de execução;
+• política de pessoal;
+• critérios de contingenciamento;
+• parâmetros de transferências;
+• compatibilidade com metas fiscais.
+Ponto de prova
+A LDO não substitui a LOA nem executa diretamente a despesa. Sua função é orientar e 
+disciplinar a elaboração e a execução do orçamento anual.
+WWW.G7JURIDICO.COM.BR
+
+3.2 LDO, TRIBUTAÇÃO, FOMENTO E CONTINGENCIAMENTO
+Alterações na legislação tributária
+A LDO deve considerar o impacto de reformas, incentivos, benefícios e alterações arrecadatórias.
+Atualização 2025/2026
+Benefícios tributários, financeiros e creditícios devem ser lidos com:
+• art. 113 do ADCT;
+• arts. 14 e 14-A da LRF;
+• LC nº 224/2025;
+• ADI 7.633/STF.
+Agências financeiras oficiais
+A LDO disciplina a política de aplicação de instituições como BNDES, Banco do Brasil, Caixa e 
+bancos regionais públicos.
+Limitação de empenho
+A LDO deve fixar critérios, metodologia e prioridades preservadas para contingenciamento.
+WWW.G7JURIDICO.COM.BR
+
+3.3 EQUILÍBRIO ENTRE RECEITAS E DESPESAS
+A LDO é o núcleo operacional da responsabilidade fiscal anual.
+Instrumentos
+• metas fiscais;
+• limitação de empenho;
+• controle da expansão do gasto;
+• avaliação de riscos fiscais;
+• compatibilidade com o Regime Fiscal Sustentável.
+Leitura atual
+Equilíbrio não significa apenas igualdade aritmética entre receita e despesa.
+Significa:
+• sustentabilidade fiscal;
+• trajetória responsável da dívida;
+• aderência às metas;
+• transparência;
+• controle intertemporal da despesa pública.
+WWW.G7JURIDICO.COM.BR
+
+3.4 ANEXO DE METAS FISCAIS — AMF
+Previsão
+LRF, art. 4º, §1º.
+Finalidade
+Garantir planejamento fiscal responsável.
+Conteúdo
+Metas anuais relativas a:
+• receitas;
+• despesas;
+• resultado primário;
+• resultado nominal;
+• dívida pública;
+• dívida consolidada.
+Horizonte temporal
+Exercício a que se referirem e os dois seguintes.
+Correção técnica
+Resultado primário: diferença entre receitas primárias e despesas primárias.
+Resultado nominal: mede a variação da dívida fiscal líquida, captando efeitos primários e financeiros.
+WWW.G7JURIDICO.COM.BR
+
+3.5 ANEXO DE RISCOS FISCAIS — ARF
+Previsão
+LRF, art. 4º, §3º.
+Finalidade
+Identificar riscos capazes de comprometer o equilíbrio fiscal.
+Deve avaliar, entre outros:
+• passivos contingentes;
+• demandas judiciais relevantes;
+• garantias prestadas;
+• riscos macroeconômicos;
+• frustração de receitas;
+• eventos fiscais imprevistos.
+Passivo contingente
+Obrigação possível, incerta e dependente de evento futuro.
+Atualização
+Após a EC nº 136/2025, precatórios, passivos judiciais e regimes especiais de pagamento merecem 
+tratamento destacado na avaliação de riscos fiscais.
+WWW.G7JURIDICO.COM.BR
+
+LEITURA OBRIGATÓRIA — LEI DE DIRETRIZES ORÇAMENTÁRIAS (LDO)
+BASE CONSTITUCIONAL E LEGAL
+JURISPRUDÊNCIA / SÚMULAS
+• CF, art. 165, §2º: conteúdo constitucional da LDO.
+• LRF, art. 4º, caput e §§ 1º a 3º: equilíbrio, metas fiscais e 
+riscos fiscais.
+• LRF, arts. 8º e 9º: programação financeira e limitação 
+de empenho.
+• LRF, arts. 14 e 14-A: renúncia de receita e benefícios 
+tributários, financeiros ou creditícios.
+• ADCT, art. 113: estimativa do impacto de despesa 
+obrigatória ou renúncia de receita.
+• Lei nº 15.321/2025: LDO da União para 2026.
+• ADI 7.633/STF — impacto fiscal e medidas 
+compensatórias devem acompanhar o processo 
+legislativo.
+• ADI 6.357/STF — flexibilização fiscal é excepcional e 
+sujeita a fundamento e controle.
+• ADI 2.238/STF — parâmetros constitucionais da LRF, 
+metas e responsabilidade fiscal.
+• ADPF 854/STF — transparência e rastreabilidade 
+também vinculam a execução orientada pela LDO.
+• Não há súmula específica do STF ou STJ sobre o Anexo 
+de Metas ou o Anexo de Riscos Fiscais.
+WWW.G7JURIDICO.COM.BR
+
+4. LOA — LEI ORÇAMENTÁRIA ANUAL
+Conceito técnico
+A LOA operacionaliza concretamente o orçamento público.
+Função central
+• estimar receitas;
+• fixar despesas;
+• autorizar a execução orçamentária para o exercício financeiro.
+Natureza jurídica
+• formalmente: lei;
+• materialmente: lei de efeitos concretos, autorizativa e programática, com crescente densidade 
+normativa.
+Atualização jurisprudencial
+O STF admite controle concentrado de constitucionalidade de normas orçamentárias quando houver 
+densidade normativa suficiente.
+Ponto de prova
+A LOA não é mero ato administrativo. É lei submetida à Constituição, à LRF, à LDO e ao controle 
+jurisdicional e externo.
+WWW.G7JURIDICO.COM.BR
+
+4.3 ESTRUTURA CONSTITUCIONAL DA LOA
+A LOA é composta por três orçamentos:
+Orçamento
+Abrangência
+Fiscal
+Poderes, fundos, órgãos e entidades
+Investimento
+empresas estatais
+Seguridade social
+saúde, previdência e assistência
+WWW.G7JURIDICO.COM.BR
+
+4.4 ORÇAMENTO FISCAL
+Abrangência — CF, art. 165, §5º, I
+Compreende os Poderes da União, seus fundos, órgãos e entidades da administração direta e 
+indireta, inclusive fundações instituídas e mantidas pelo Poder Público.
+Inclui, conforme o ente:
+• Executivo;
+• Legislativo;
+• Judiciário;
+• Ministério Público;
+• Defensoria Pública;
+• fundos;
+• autarquias;
+• fundações;
+• demais entidades dependentes.
+Finalidade
+Retratar a atuação fiscal geral do Estado.
+Correção técnica
+Empresas estatais não dependentes não integram o orçamento fiscal; seus investimentos 
+WWW.G7JURIDICO.COM.BR
+
+4.5 ORÇAMENTO DE INVESTIMENTO
+Abrangência — CF, art. 165, §5º, II
+Compreende o orçamento de investimento das empresas em que a União, direta ou 
+indiretamente, detenha a maioria do capital social com direito a voto.
+Objeto
+Investimentos das empresas estatais federais não dependentes.
+Correção importante
+Não entram aqui todos os investimentos públicos em infraestrutura.
+Obras públicas executadas por órgãos, autarquias ou fundações integram o orçamento fiscal ou 
+da seguridade, conforme a função.
+Ponto de prova
+Orçamento de investimento = investimento das estatais controladas, não “todo investimento 
+público”.
+WWW.G7JURIDICO.COM.BR
+
+4.6 ORÇAMENTO DA SEGURIDADE SOCIAL
+Abrangência — CF, art. 165, §5º, III
+Compreende todas as entidades e órgãos vinculados à seguridade social, da 
+administração direta ou indireta, bem como fundos e fundações instituídos e 
+mantidos pelo Poder Público.
+Áreas constitucionais
+• saúde;
+• previdência social;
+• assistência social.
+Finalidade
+Financiar a proteção social constitucional.
+Compatibilidade sistêmica
+A LOA deve ser compatível com:
+• PPA;
+• LDO;
+• LRF;
+• Constituição.
+Ponto de prova
+A seguridade social não se confunde apenas com previdência.
+Instrumento
+Função
+PPA
+planejamento 
+estratégico
+LDO
+direcionamento 
+anual
+LOA
+execução 
+financeira
+WWW.G7JURIDICO.COM.BR
+
+LEITURA OBRIGATÓRIA — LEI ORÇAMENTÁRIA ANUAL (LOA)
+BASE CONSTITUCIONAL E LEGAL
+JURISPRUDÊNCIA / SÚMULAS
+• CF, art. 165, §§ 5º a 8º: composição, funções e princípio 
+da exclusividade da LOA.
+• CF, art. 166: tramitação, emendas e apreciação 
+legislativa do orçamento.
+• CF, art. 167, I, II, V e VI: vedações à execução, créditos e 
+transposição de recursos.
+• Lei nº 4.320/1964, arts. 2º a 7º e 22 a 33: conteúdo, 
+estrutura e elaboração da proposta orçamentária.
+• LRF, arts. 5º a 7º: compatibilidade, reserva de 
+contingência e tratamento da dívida na LOA.
+• Lei nº 15.346/2026: LOA da União para o exercício 
+financeiro de 2026.
+• ADI 2.925/STF — controle concentrado de dispositivos 
+de lei orçamentária com densidade normativa.
+• ADI 4.048/STF — controle dos pressupostos para 
+abertura de crédito extraordinário.
+• ADPF 854/STF — orçamento secreto é incompatível 
+com publicidade, impessoalidade e republicanismo.
+• ADI 2.238/STF — compatibilidade da LOA com a 
+disciplina nacional de responsabilidade fiscal.
+• Não há súmula específica do STF ou STJ sobre a 
+estrutura tripartida da LOA.
+WWW.G7JURIDICO.COM.BR
+
+PRINCÍPIOS ORÇAMENTÁRIOS
+Os princípios orçamentários estruturam a elaboração, aprovação, execução e controle do orçamento 
+público.
+Funções
+• racionalidade financeira;
+• transparência;
+• controle democrático;
+• previsibilidade fiscal;
+• limitação do poder financeiro;
+• preservação da responsabilidade fiscal.
+Fontes
+Parte dos princípios está expressa na Constituição e na Lei nº 4.320/1964. Outros derivam da doutrina, 
+da tradição orçamentária e da interpretação sistemática do Direito Financeiro.
+Atualização didática
+Hoje, os princípios clássicos devem ser lidos em conjunto com transparência, sustentabilidade fiscal, 
+rastreabilidade das emendas e controle de resultados.
+WWW.G7JURIDICO.COM.BR
+
+1. PRINCÍPIO DA UNIDADE
+Conceito
+Cada ente federativo deve possuir orçamento integrado e consolidado, permitindo visão global 
+das finanças públicas.
+Fundamento
+Art. 165, §5º, da Constituição: a LOA compreende orçamento fiscal, de investimento e da 
+seguridade social.
+Correção técnica
+A existência de três orçamentos dentro da LOA não viola a unidade, pois eles integram uma só lei 
+orçamentária.
+Atenção
+Créditos adicionais, fundos especiais e operações específicas não afastam a necessidade de 
+consolidação e controle global.
+Ponto de prova
+Unidade não significa orçamento simples; significa orçamento integrado.
+WWW.G7JURIDICO.COM.BR
+
+2. UNIVERSALIDADE E 3. ANUALIDADE
+Universalidade
+Toda receita e toda despesa orçamentária devem constar da lei orçamentária.
+Finalidade
+Impedir receitas ocultas, despesas paralelas e execução sem controle legislativo.
+Anualidade ou periodicidade
+A LOA é elaborada para um exercício financeiro, que no Brasil coincide com o ano civil.
+Distinção importante
+Programas podem ser plurianuais, mas os créditos orçamentários são anuais.
+Exceção constitucional
+Créditos especiais e extraordinários autorizados nos últimos quatro meses do exercício podem 
+ser reabertos no exercício seguinte, nos limites de seus saldos — CF, art. 167, §2º.
+WWW.G7JURIDICO.COM.BR
+
+4. EXCLUSIVIDADE E 5. ESPECIFICAÇÃO
+Exclusividade
+A LOA não pode conter matéria estranha à previsão da receita e à fixação da despesa.
+Exceções constitucionais expressas
+• autorização para abertura de créditos suplementares;
+• autorização para contratação de operações de crédito, inclusive ARO.
+Especificação ou especialização
+Receitas e despesas devem ser discriminadas, permitindo controle legislativo, administrativo, 
+jurisdicional e social.
+Relativização legítima
+A reserva de contingência admite dotação global para passivos contingentes e riscos fiscais.
+Ponto de prova
+A exceção deve estar na Constituição ou na legislação financeira compatível com ela; conveniência 
+administrativa não autoriza orçamento genérico.
+WWW.G7JURIDICO.COM.BR
+
+6. EQUILÍBRIO E 7. PUBLICIDADE
+Equilíbrio
+As despesas autorizadas devem guardar compatibilidade com receitas, metas fiscais, endividamento e 
+sustentabilidade intertemporal.
+Leitura contemporânea
+O equilíbrio não exige déficit zero em qualquer contexto, mas exige responsabilidade fiscal, 
+transparência e trajetória sustentável da dívida.
+Publicidade
+O orçamento deve ser público, transparente e acessível.
+Atualização
+Em matéria de emendas parlamentares, o STF reforçou transparência, rastreabilidade, identificação do 
+beneficiário, plano de trabalho e prestação de contas na ADPF 854.
+Ponto de prova
+Publicidade orçamentária é condição de controle social e externo.
+WWW.G7JURIDICO.COM.BR
+
+8. NÃO AFETAÇÃO OU NÃO VINCULAÇÃO DAS RECEITAS
+Conceito
+Regra geral: é vedada a vinculação da receita de impostos a órgão, fundo ou despesa.
+Base constitucional
+CF, art. 167, IV.
+Principais exceções constitucionais
+• repartição tributária;
+• saúde;
+• educação;
+• Fundeb;
+• administração tributária;
+• garantias às AROs;
+• prestação de garantias ou contragarantias à União;
+• pagamento de débitos com a União.
+Atualização
+A EC nº 135/2024 prorrogou mecanismos de desvinculação e criou disciplina fiscal relevante sobre 
+vinculações de receitas, com efeitos centrais a partir de 2025.
+WWW.G7JURIDICO.COM.BR
+
+9. ORÇAMENTO BRUTO E 10. LEGALIDADE ORÇAMENTÁRIA
+Orçamento bruto
+Receitas e despesas devem constar pelos valores totais, vedadas deduções indevidas.
+Finalidade
+Garantir transparência e impedir compensações ocultas.
+Legalidade orçamentária
+Nenhuma despesa pública pode ser executada sem autorização legislativa e sem observância das 
+regras de execução.
+Bases
+• CF, arts. 165 a 167;
+• Lei nº 4.320/1964;
+• LRF;
+• LDO aplicável.
+Atualização indispensável
+Criação ou ampliação de despesa obrigatória e concessão, ampliação ou prorrogação de 
+benefício fiscal exigem estimativa de impacto, adequação orçamentária e respeito ao art. 113 do 
+ADCT, à LRF e à ADI 7.633/STF.
+WWW.G7JURIDICO.COM.BR
+
+LEITURA OBRIGATÓRIA — PRINCÍPIOS ORÇAMENTÁRIOS
+BASE CONSTITUCIONAL E LEGAL
+JURISPRUDÊNCIA / SÚMULAS
+• CF, art. 37, caput: legalidade, impessoalidade, 
+moralidade, publicidade e eficiência.
+• CF, art. 165, §5º, e art. 167, §2º: unidade e anualidade 
+orçamentárias.
+• CF, art. 165, §8º: exclusividade da LOA e exceções 
+constitucionais.
+• CF, art. 167, IV: não vinculação da receita de impostos e 
+exceções.
+• Lei nº 4.320/1964, arts. 2º, 3º, 4º e 6º: unidade, 
+universalidade e orçamento bruto.
+• LRF, arts. 48 e 49, e ADCT, art. 113: transparência, 
+publicidade e impacto fiscal.
+• ADPF 854/STF — transparência e rastreabilidade são 
+requisitos materiais da execução orçamentária.
+• ADI 7.633/STF — responsabilidade fiscal e impacto 
+orçamentário no processo legislativo.
+• ADI 2.925/STF — controle de constitucionalidade de 
+normas orçamentárias.
+• ADI 4.048/STF — legalidade orçamentária e controle 
+de créditos extraordinários.
+• Não há súmula geral do STF ou STJ que consolide 
+todos os princípios orçamentários.
+WWW.G7JURIDICO.COM.BR

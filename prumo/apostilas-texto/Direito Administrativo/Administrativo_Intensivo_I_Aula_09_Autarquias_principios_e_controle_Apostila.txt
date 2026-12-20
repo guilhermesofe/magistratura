@@ -1,0 +1,551 @@
+ 
+ 
+1 
+www.g7juridico.com.br 
+ 
+ 
+ 
+ 
+INTENSIVO I 
+BARNEY BICHARA 
+DIREITO ADMINISTRATIVO 
+AULA 9 
+________________________________________________________________________________________
+ROTEIRO DE AULA 
+ 
+ 
+ 
+Tema: Organização Administrativa (continuação) 
+ 
+ 
+Sumário 
+C.  
+Princípios 
+1º Princípio da Reserva Legal 
+2º Princípio da Independência  
+3º Princípio da Especialidade 
+4º Princípio da Tutela  
+7. 
+AUTARQUIAS 
+A. 
+Conceito 
+B. 
+Criação e Extinção 
+C. 
+Patrimônio 
+D. 
+Pessoal 
+E. 
+Atos e Contratos 
+F. 
+Responsabilidade Civil 
+G. 
+Prescrição 
+H. 
+ Prerrogativas Tributárias 
+I. 
+Prerrogativas Processuais 
+J. 
+Controle 
+K. 
+Conselhos Profissionais 
+L. 
+Agencias Executivas 
+ 
+ 
+
+ 
+ 
+2 
+www.g7juridico.com.br 
+BLOCO 1 
+ 
+Recapitulando o conteúdo do item 6 trabalhado anteriormente - Administração Pública Indireta 
+ 
+Conceito: a Administração Pública Indireta é formada por entidades que o Estado cria por lei para exercer, de 
+forma descentralizada, funções administrativas ou, em situações excepcionais, explorar atividade econômica. 
+ 
+Categorias jurídicas da Administração Indireta: 
+• 
+Autarquias 
+• 
+Fundações públicas 
+• 
+Empresas públicas 
+• 
+Sociedades de economia mista 
+ 
+Empresas público-privadas e empresas subsidiárias não integram a Administração Indireta. 
+ 
+C.  
+Princípios 
+ 
+Falar em princípios ou características da Administração Pública Indireta significa tratar dos elementos que são 
+comuns a todas as entidades (categorias) que a compõem. Embora cada uma das categorias jurídicas da 
+Administração Pública Indireta possua peculiaridades próprias e se diferencie das demais, existem traços 
+gerais que as aproximam e permitem estudá-las em conjunto. 
+ 
+1º Princípio da Reserva Legal 
+ 
+A criação de cada entidade integrante da Administração Pública Indireta depende de lei específica, observando 
+sempre a simetria (paralelismo das formas). 
+ 
+A lei específica cria ou apenas autoriza a criação da pessoa jurídica? 
+ 
+O Código Civil estabelece a regra: 
+ 
+
+ 
+ 
+3 
+www.g7juridico.com.br 
+• 
+As pessoas jurídicas de direito público adquirem personalidade jurídica com a vigência da lei específica 
+que as cria. 
+• 
+As pessoas jurídicas de direito privado adquirem personalidade jurídica com o registro de seus atos 
+constitutivos no órgão competente. 
+ 
+Portanto, distingue-se: 
+ 
+• 
+Se a lei cria uma pessoa de direito público, ela própria é suficiente para instituí-la, pois tem força 
+constitutiva, conforme prevê o Código Civil. 
+• 
+Se a lei trata de pessoa de direito privado, ela não cria diretamente, mas autoriza sua constituição, 
+uma vez que a efetiva aquisição da personalidade jurídica depende do registro. 
+ 
+CONSTITUIÇÃO 1988 
+Art. 37, XIX – somente por lei específica poderá ser criada autarquia e autorizada a instituição de empresa 
+pública, de sociedade de economia mista e de fundação, cabendo à lei complementar, neste último caso, 
+definir as áreas de sua atuação;   
+ 
+Para fins do princípio da reserva legal, o que importa é a existência de lei específica. Se a lei vai criar 
+diretamente a pessoa jurídica (quando de direito público) ou apenas autorizar a sua constituição (quando de 
+direito privado) é questão de natureza civil, pois depende da forma de aquisição da personalidade jurídica 
+prevista no Código Civil. 
+ 
+No contexto do PROPAG, quando não houver lei específica da União transformando as pessoas jurídicas 
+estatais, tais entidades poderão até ser controladas pela União. Contudo, diante da ausência de lei específica 
+(exigência imposta pelo princípio da reserva legal), elas não se qualificam como sociedades de economia mista. 
+Nessa hipótese, devem ser compreendidas apenas como entidades controladas, direta ou indiretamente, pelo 
+ente público, mas não como integrantes da categoria das sociedades de economia mista. 
+ 
+2º Princípio da Independência  
+ 
+As pessoas jurídicas da administração pública indireta possuem autonomia administrativa, financeira, técnica 
+e operacional. 
+
+ 
+ 
+4 
+www.g7juridico.com.br 
+ 
+Por serem pessoas jurídicas, essas entidades: 
+• 
+Têm patrimônio próprio; 
+• 
+Contam com servidores próprios; 
+• 
+Possuem orçamento próprio; 
+• 
+Detêm bens distintos daqueles do ente federado que as criou. 
+ 
+Não há hierarquia ou subordinação entre a entidade da administração indireta e o ente federado. 
+ 
+3º Princípio da Especialidade 
+ 
+A lei específica é quem cria a entidade da administração indireta e atribui a ela uma função determinada. 
+ 
+A pessoa jurídica da administração indireta é independente apenas para desempenhar a atividade prevista na 
+lei que a instituiu. 
+ 
+LEI 6.404/1976 
+Art. 237. A companhia de economia mista somente poderá explorar os empreendimentos ou exercer as 
+atividades previstas na lei que autorizou a sua constituição. 
+ 
+BLOCO 02 
+ 
+4º Princípio da Tutela (controle ou supervisão ministerial) 
+ 
+Tutela é o controle que o Estado, através da administração direta, exerce sobre as entidades da administração 
+indireta.  
+ 
+No nível federal, o DL 200/1967 chamou o princípio da tutela em supervisão ministerial.  
+ 
+DL 200/1967 
+Art. 4° A Administração Federal compreende: (...) 
+
+ 
+ 
+5 
+www.g7juridico.com.br 
+Parágrafo único. As entidades compreendidas na Administração Indireta vinculam-se ao Ministério em cuja 
+área de competência estiver enquadrada sua principal atividade.    
+ 
+É o chamado “ministério guarda-chuva”.  
+ 
+7. 
+AUTARQUIAS 
+ 
+A. 
+Conceito 
+ 
+DL 200/1967 
+Art. 5º Para os fins desta lei, considera-se: 
+I - Autarquia - o serviço autônomo, criado por lei, com personalidade jurídica, patrimônio e receita próprios, 
+para executar atividades típicas da Administração Pública, que requeiram, para seu melhor funcionamento, 
+gestão administrativa e financeira descentralizada. 
+ 
+Embora essa definição seja legal, a linguagem já é antiga. O ponto central é que a autarquia é um serviço 
+autônomo com personalidade jurídica própria. 
+ 
+Como qualquer entidade com personalidade jurídica é uma pessoa jurídica, pode-se atualizar o conceito: 
+ 
+Autarquia: pessoa jurídica de direito público, criada por lei específica (Constituição ou legislação 
+infraconstitucional), para desempenhar atividades típicas da Administração Pública que exijam para o melhor 
+funcionamento uma gestão descentralizada. 
+ 
+As atividades típicas da Administração Pública são aquelas que exigem poderes e prerrogativas próprias do 
+Estado para serem exercidas. 
+ 
+Atenção! A expressão “serviço autônomo” pode remeter às entidades do Sistema S, que são serviços sociais 
+autônomos. Apesar da semelhança no termo, as entidades do Sistema S não integram o Estado nem a 
+administração indireta. Portanto, não devem ser confundidas com autarquias ou outras entidades públicas da 
+administração indireta. 
+ 
+
+ 
+ 
+6 
+www.g7juridico.com.br 
+B. 
+Criação e Extinção 
+ 
+Autarquia é criada e extinta por lei específica – princípio da reserva legal. 
+ 
+CONSTITUIÇÃO 1988 
+Art. 37, XIX – somente por lei específica poderá ser criada autarquia e autorizada a instituição de empresa 
+pública, de sociedade de economia mista e de fundação, cabendo à lei complementar, neste último caso, 
+definir as áreas de sua atuação;   
+ 
+C. 
+Patrimônio 
+ 
+A autarquia tem patrimônio próprio, porque é pessoa jurídica de direito público e os seus bens são bens 
+públicos.  
+ 
+CÓDIGO CIVIL/2002 
+Art. 98. São públicos os bens do domínio nacional pertencentes às pessoas jurídicas de direito público interno; 
+todos os outros são particulares, seja qual for a pessoa a que pertencerem. 
+ 
+D. 
+Pessoal 
+ 
+Regime jurídico de recursos humanos 
+ 
+O estudo do regime jurídico de recursos humanos trata das regras que disciplinam a contratação, 
+remuneração e estabilidade dos servidores públicos. 
+ 
+Principais regras: 
+• 
+Ingresso: mediante concurso público (provas ou provas e títulos), excetuando-se os cargos em 
+comissão, que são de livre nomeação e exoneração. 
+• 
+Teto remuneratório. 
+• 
+Seguem-se as regras de acumulação remunerada. 
+• 
+Estabilidade. 
+ 
+
+ 
+ 
+7 
+www.g7juridico.com.br 
+CONSTITUIÇÃO 1988 
+Art. 39. A União, os Estados, o Distrito Federal e os Municípios instituirão, no âmbito de sua competência, 
+regime jurídico único e planos de carreira para os servidores da administração pública direta, das autarquias 
+e das fundações públicas.  (Vide ADIN nº 2.135-4) 
+ 
+O art. 39 da CF originalmente previa que cada ente da federação deveria instituir um regime jurídico único 
+para seus servidores públicos. Com a Emenda Constitucional nº 19, de 1998, a obrigatoriedade do regime 
+jurídico único foi extinta. Em 2007, na ADI nº 2.135-4, o Plenário do STF havia suspendido a vigência dessa 
+alteração, mantendo temporariamente o texto original válido. Posteriormente, em novembro de 2024, o STF 
+julgou o mérito da ADI nº 2.135-4 para declarar a constitucionalidade, reafirmando que o regime jurídico único 
+deixou de ser obrigatório. O tema será aprofundado posteriormente no estudo sobre agentes públicos. 
+ 
+As autarquias foram abrangidas pelo regime jurídico único.  
+ 
+BLOCO 03 
+ 
+E. 
+Atos e Contratos 
+ 
+As autarquias se sujeitam à lei geral de contratações públicas (Lei 14.133/2021 – Lei de Licitações e Contratos 
+Administrativos) e, na qualidade de pessoa jurídica de direito público, os atos praticados pelas autarquias são 
+atos administrativos.  
+ 
+CONSTITUIÇÃO 1988 
+Art. 37, XXI - ressalvados os casos especificados na legislação, as obras, serviços, compras e alienações serão 
+contratados mediante processo de licitação pública que assegure igualdade de condições a todos os 
+concorrentes, com cláusulas que estabeleçam obrigações de pagamento, mantidas as condições efetivas da 
+proposta, nos termos da lei, o qual somente permitirá as exigências de qualificação técnica e econômica 
+indispensáveis à garantia do cumprimento das obrigações. 
+ 
+F. 
+Responsabilidade Civil 
+ 
+Responsabilidade civil é o dever de reparar um dano.  
+
+ 
+ 
+8 
+www.g7juridico.com.br 
+ 
+A autarquia é uma pessoa jurídica de direito público e, portanto, responde pelos danos que causar a terceiros. 
+A sua responsabilidade civil é objetiva, fundamentada na teoria do risco administrativo, ou seja, independe da 
+existência de culpa. Entretanto, se houver causa excludente de responsabilidade, a autarquia não será 
+responsabilizada pelo dano. 
+ 
+CONSTITUIÇÃO 1988 
+ Art. 37, § 6º As pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos 
+responderão pelos danos que seus agentes, nessa qualidade, causarem a terceiros, assegurado o direito de 
+regresso contra o responsável nos casos de dolo ou culpa. 
+ 
+G. 
+Prescrição 
+ 
+Aplica-se a prescrição quinquenal do Decreto 20.910/1932. 
+ 
+DECRETO 20.910/1932 
+Art. 1º As dívidas passivas da União, dos Estados e dos Municípios, bem assim todo e qualquer direito ou ação 
+contra a Fazenda federal, estadual ou municipal, seja qual for a sua natureza, prescrevem em cinco anos 
+contados da data do ato ou fato do qual se originarem. 
+ 
+RE 669069 - É prescritível a ação de reparação de danos à Fazenda Pública decorrente de ilícito civil. 
+ 
+H. 
+ Prerrogativas Tributárias 
+ 
+São vantagens fiscais – vantagens normativas, legítimas – criadas em favor das autarquias.  
+ 
+A prerrogativas tributárias podem ser de duas espécies: (a) imunidades e (b) isenções.  
+ 
+As imunidades são limitações constitucionais ao poder de tributar. Enquanto as isenções são limitações legais.  
+ 
+Acerca das imunidades de impostos:  
+ 
+
+ 
+ 
+9 
+www.g7juridico.com.br 
+CONSTITUIÇÃO 1988 
+ Art. 150, § 2º A vedação do inciso VI, "a", é extensiva às autarquias e às fundações instituídas e mantidas pelo 
+Poder Público, no que se refere ao patrimônio, à renda e aos serviços, vinculados a suas finalidades essenciais 
+ou às delas decorrentes. 
+ 
+A imunidade prevista no art. 150 da Constituição Federal é recíproca e absoluta, aplicando-se entre os entes 
+federativos. Já a imunidade das autarquias, prevista no §2º do mesmo dispositivo, também é recíproca, mas 
+está vinculada às suas finalidades essenciais ou às atividades delas decorrentes, não se estendendo. 
+ 
+I. 
+Prerrogativas Processuais 
+ 
+As prerrogativas processuais são as mesmas dos entes federados, porque são dadas às pessoas jurídicas de 
+direito público.  
+ 
+Prerrogativas:  
+• 
+Intimação pessoal  
+• 
+Duplo grau de jurisdição (reexame necessário) 
+• 
+Prazos processuais dilatados 
+• 
+Regime especial para executar condenações judiciais que imponham obrigação de pagar quantia certa 
+(art. 100 da CF – precatórios)  
+ 
+CÓDIGO DE PROCESSO CIVIL 
+Art. 183. A União, os Estados, o Distrito Federal, os Municípios e suas respectivas autarquias e fundações de 
+direito público gozarão de prazo em dobro para todas as suas manifestações processuais, cuja contagem terá 
+início a partir da intimação pessoal. 
+§ 1º A intimação pessoal far-se-á por carga, remessa ou meio eletrônico. 
+§ 2º Não se aplica o benefício da contagem em dobro quando a lei estabelecer, de forma expressa, prazo 
+próprio para o ente público. 
+ 
+Art. 496.  Está sujeita ao duplo grau de jurisdição, não produzindo efeito senão depois de confirmada pelo 
+tribunal, a sentença: 
+
+ 
+ 
+10 
+www.g7juridico.com.br 
+I - proferida contra a União, os Estados, o Distrito Federal, os Municípios e suas respectivas autarquias e 
+fundações de direito público; 
+II - que julgar procedentes, no todo ou em parte, os embargos à execução fiscal. (...) 
+ 
+ARE 648629 
+A prerrogativa processual da Fazenda Pública Federal de receber intimações pessoais, nos termos do art. 17 
+da Lei 10.910/2004, não tem aplicação no âmbito do procedimento dos Juizados Especiais Federais. 
+ 
+J. 
+Controle 
+ 
+1. Administrativo  
+ 
+A tutela é o controle que o Estado exerce sobre a autarquia 
+ 
+2. Legislativo 
+ 
+É o controle que o poder Legislativo, auxiliado pelo Tribunal de Contas, exercer sobre a autarquia  
+ 
+3. Judicial  
+ 
+Controle que o poder Judiciário exerce sobre os atos da autarquia – sistema inglês (unidade de jurisdição). 
+ 
+BLOCO 04 
+ 
+K. 
+Conselhos Profissionais 
+ 
+As pessoas jurídicas podem ser de direito público ou de direito privado. Entre as pessoas jurídicas de direito 
+público estão a União, os Estados, os Municípios, os Territórios e as autarquias.  
+ 
+A partir da norma civil, podemos concluir que as pessoas jurídicas de direito público se dividem em duas 
+categorias: de um lado, os entes federados; de outro, os Territórios e as autarquias.  
+ 
+
+ 
+ 
+11 
+www.g7juridico.com.br 
+Essa divisão se justifica porque, embora todos sejam pessoas jurídicas de direito público, os entes federados 
+são entidades políticas, enquanto a criação de um Território está sujeita a regras constitucionais específicas.  
+ 
+Assim, quando a lei cria uma pessoa jurídica de direito público, ela somente poderá criar autarquia, pois a lei 
+não tem competência para criar ente federado nem Território.  
+ 
+A conclusão é que toda pessoa jurídica de direito público criada por lei possui natureza jurídica de autarquia. 
+ 
+Os conselhos profissionais, assim como as fundações públicas, agências reguladoras e consórcios públicos, são 
+autarquias (espécie jurídica). Dessa forma, todas essas entidades estão submetidas ao regime jurídico próprio 
+das autarquias, incluindo sua criação, organização, autonomia e responsabilidade. 
+ 
+Portanto, os conselhos profissionais são pessoas jurídicas de direito público, sujeitando-se ao regime jurídico 
+de direito público.  
+ 
+EMENTA: DIREITO CONSTITUCIONAL E ADMINISTRATIVO. AÇÃO DIRETA DE INCONSTITUCIONALIDADE DO 
+ART. 58 E SEUS PARÁGRAFOS DA LEI FEDERAL Nº 9.649, DE 27.05.1998, QUE TRATAM DOS SERVIÇOS DE 
+FISCALIZAÇÃO DE PROFISSÕES REGULAMENTADAS. (...) 
+2. Isso porque a interpretação conjugada dos artigos 5°, XIII, 22, XVI, 21, XXIV, 70, parágrafo único, 149 e 175 
+da Constituição Federal, leva à conclusão, no sentido da indelegabilidade, a uma entidade privada, de 
+atividade típica de Estado, que abrange até poder de polícia, de tributar e de punir, no que concerne ao 
+exercício de atividades profissionais regulamentadas, como ocorre com os dispositivos impugnados. 3. Decisão 
+unânime. ADI 1717 
+ 
+A Ordem dos Advogados do Brasil (OAB) não é considerada autarquia nem integra a administração indireta, 
+diferentemente dos demais conselhos profissionais. 
+ 
+Ação Direta de Inconstitucionalidade. §1º do artigo 79 da Lei nº. 8906/9, 2ª Parte. "Servidores" da Ordem dos 
+Advogados do Brasil. Preceito que possibilita a opção pelo regime celestista. Compensação pela escolha do 
+regime jurídico no momento da aposentadoria. Indenização. Imposição dos ditames inerentes à Administração 
+Pública Direta e Indireta. Concurso público (Art. 37, II da Constituição do Brasil). Inexigência de concurso 
+público para a admissão dos contratados pela OAB. Autarquias especiais e agências. Caráter jurídico da OAB. 
+
+ 
+ 
+12 
+www.g7juridico.com.br 
+Entidade prestadora de serviço público independente. Categoria ímpar no elenco das personalidades jurídicas 
+existentes no direito brasileiro. Autonomia e independência da entidade. Princípio da moralidade. Violação do 
+artigo 37, caput, da Constituição do Brasil. Não ocorrência. ADI 3026 
+ 
+O STJ consolidou uma série de jurisprudências em teses sobre conselho profissional. 
+➢ https://scon.stj.jus.br/SCON/jt/doc.jsp?tipo=JT&materia=%22DIREITO+ADMINISTRATIVO%22.MAT.&
+b=TEMA&p=true&thesaurus=JURIDICO&l=20&i=30&operador=E&ordenacao=MAT,@NUM 
+➢ https://scon.stj.jus.br/SCON/jt/doc.jsp?tipo=JT&materia=%22DIREITO+ADMINISTRATIVO%22.MAT.&
+b=TEMA&p=true&thesaurus=JURIDICO&l=20&i=31&operador=E&ordenacao=MAT,@NUM 
+ 
+BLOCO 05 
+ 
+L. 
+Agencias Executivas  
+ 
+A Reforma do Estado teve como principais diretrizes três planos: 
+ 
+• 
+O Plano Nacional de Desestatização, que previa a privatização das grandes empresas estatais. 
+ 
+• 
+O rompimento dos monopólios estatais, até então existentes sobre setores como petróleo, energia 
+e telecomunicações. Com a abertura desses mercados à iniciativa privada, criou-se espaço para as 
+grandes concessões. 
+ 
+• 
+O Plano Nacional de Publicização, previsto na Lei nº 9.637/1998 (Lei das Organizações Sociais), que 
+consistia na extinção de órgãos e entidades estatais e na transferência de seu espólio a entidades 
+privadas sem fins lucrativos. 
+ 
+Nesse contexto, surgiram novas estruturas administrativas, como as agências executivas, as agências 
+reguladoras, as organizações sociais (OS) e as organizações da sociedade civil de interesse público (OSCIP). 
+Ressalta-se que as OS e as OSCIP são entidades privadas sem fins lucrativos e, portanto, não integram a 
+Administração Pública. 
+ 
+
+ 
+ 
+13 
+www.g7juridico.com.br 
+Já as agências executivas e as agências reguladoras são classificadas como autarquias e, por isso, submetem-
+se ao regime jurídico próprio das autarquias. A diferença é que foram concebidas com estrutura diferenciada, 
+destinada a atender novas demandas administrativas decorrentes das mudanças implementadas pela 
+Reforma do Estado. 
+ 
+LEI Nº 9.649/1998 (formato para as agências da União) 
+Art. 51. O Poder Executivo poderá qualificar como Agência Executiva a autarquia ou fundação que tenha 
+cumprido os seguintes requisitos: 
+I - ter um plano estratégico de reestruturação e de desenvolvimento institucional em andamento; 
+II - ter celebrado Contrato de Gestão com o respectivo Ministério supervisor. 
+§ 1º A qualificação como Agência Executiva será feita em ato do Presidente da República. 
+ 
+Agência executiva é uma qualificação jurídica que a União dá a uma autarquia ou fundação pública que 
+preencham os requisitos da lei.  
+ 
+Nenhuma entidade nasce como agência executiva. Por lei, ela é criada como autarquia ou fundação pública.  
+ 
+A qualificação de agência executiva não altera a natureza jurídica da entidade, que continua sendo uma 
+autarquia ou fundação pública criada por lei. Essa qualificação é concedida por decreto do Poder Executivo, o 
+qual não tem força para modificar a natureza jurídica da entidade (criada por lei), mas apenas confere 
+vantagens administrativas. 
+ 
+Para que uma autarquia ou fundação seja qualificada como agência executiva, é necessário o cumprimento 
+cumulativo de dois requisitos: 
+• 
+Estar em andamento um plano estratégico de reestruturação e de desenvolvimento institucional; 
+• 
+Ter sido celebrado um Contrato de Gestão com o respectivo Ministério supervisor 
+ 
+Art. 52. Os planos estratégicos de reestruturação e de desenvolvimento institucional definirão diretrizes, 
+políticas e medidas voltadas para a racionalização de estruturas e do quadro de servidores, a revisão dos 
+processos de trabalho, o desenvolvimento dos recursos humanos e o fortalecimento da identidade 
+institucional da Agência Executiva. 
+
+ 
+ 
+14 
+www.g7juridico.com.br 
+§ 1º Os Contratos de Gestão das Agências Executivas serão celebrados com periodicidade mínima de um ano 
+e estabelecerão os objetivos, metas e respectivos indicadores de desempenho da entidade, bem como os 
+recursos necessários e os critérios e instrumentos para a avaliação do seu cumprimento. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
