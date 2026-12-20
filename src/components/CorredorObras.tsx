@@ -142,9 +142,8 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
         const g = aoLongo ? new THREE.BoxGeometry(E, h, comp) : new THREE.BoxGeometry(comp, h, E);
         const m = new THREE.Mesh(g, mat); m.position.set(x, h / 2, z); m.receiveShadow = true; mundo.add(m);
       };
-      for (const lado of [-1, 1]) placa(C + 2 * E, lado * (meia + E / 2), -C / 2, true);
-      const ladoPorta = (meia + E - VAO / 2) ; // de cada lado da porta, nas duas pontas
-      for (const zp of [E / 2, -C - E / 2]) for (const lado of [-1, 1]) placa(ladoPorta, lado * (VAO / 2 + ladoPorta / 2), zp, false);
+      // as quatro paredes são blocos maciços (revestirDentro); aqui só as passagens das pontas
+      void meia; void C;
       // passagens das pontas: também lisas, no mesmo revestimento
       for (const zc of [PASSAGEM / 2 + E, -C - PASSAGEM / 2 - E]) for (const lado of [-1, 1]) placa(PASSAGEM, lado * (VAO / 2 + E / 2), zc, true);
     };
@@ -184,10 +183,19 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
         mat.customProgramCacheKey = () => cod; mat.needsUpdate = true;
       };
       modeloSala.traverse((o) => { const ms = o as THREE.Mesh; if (ms.isMesh) ([] as THREE.Material[]).concat(ms.material).forEach(furo); });
-      const comp = zn - zf;
-      placa(comp, xd, (zn + zf) / 2, true); placa(comp, xe, (zn + zf) / 2, true);
-      const lado = (xd - xe - VAO) / 2; // das paredes das pontas, de cada lado da porta
-      for (const z of [zf, zn]) { placa(lado, xe + lado / 2, z, false); placa(lado, xd - lado / 2, z, false); }
+      // paredes MACIÇAS: cada parede é um bloco só de mármore preto, da face de dentro até a de fora (12 cm além da sala), topo fechado
+      void placa;
+      const F = 0.12, meia = s0.largura / 2;
+      const bloco = (x0: number, x1: number, z0: number, z1: number) => {
+        const lx = Math.abs(x1 - x0), lz = Math.abs(z1 - z0); if (lx < 0.01 || lz < 0.01) return;
+        const t = marmorePreto.clone(); t.repeat.set(Math.max(lx, lz) / LADO_TEXTURA, h / LADO_TEXTURA); t.needsUpdate = true;
+        const b = new THREE.Mesh(new THREE.BoxGeometry(lx, h, lz), new THREE.MeshStandardMaterial({ map: t, roughness: 0.3, metalness: 0.05 }));
+        b.position.set((x0 + x1) / 2, h / 2, (z0 + z1) / 2); b.castShadow = b.receiveShadow = true; mundo.add(b);
+      };
+      const xi = xd + E / 2, xo = meia + F, xie = xe - E / 2, zfi = zf - E / 2, zni = zn + E / 2, zfo = -C - F, zno = F;
+      interior = { xe: xie, xd: xi, zf: zfi, zn: zni };
+      bloco(xi, xo, zno, zfo); bloco(-xo, xie, zno, zfo); // lados, de ponta a ponta
+      for (const [z0, z1] of [[zfi, zfo], [zni, zno]]) { bloco(xie, -VAO / 2, z0, z1); bloco(VAO / 2, xi, z0, z1); } // pontas, com a porta aberta
     };
     const montarCorredor = (L: number) => {
       mundo.clear(); fantasma.clear(); comprimento = L;
@@ -221,6 +229,7 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
     // (parede da ponta, muro, passagem) é desenhado como vidro; o resto, normal. Assim as obras ficam sempre à vista.
     const frente = new THREE.Plane(), vidro = new THREE.Plane();
     const fantasma = new THREE.Group(); cena.add(fantasma);
+    let interior: { xe: number; xd: number; zf: number; zn: number } | null = null; // faces de dentro das paredes (medidas)
     const marcarParedes = () => {
       fantasma.clear(); mundo.updateMatrixWorld(true);
       const copias: THREE.Mesh[] = [];
@@ -236,9 +245,11 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
       for (const c of copias) fantasma.add(c);
     };
     const transparencia = (L: number, meia: number) => {
-      const d = new THREE.Vector3(cam.position.x, 0, cam.position.z + L / 2); if (d.lengthSq() < 1e-6) return; d.normalize();
-      const metade = Math.abs(d.x) * meia + Math.abs(d.z) * (L / 2);
-      const corte = metade - CORTE_FRENTE[sala % CORTE_FRENTE.length] - d.z * (L / 2); // um pouco para dentro da parede da frente (d·centro = −d.z·L/2)
+      // o vidro começa na face de DENTRO da parede que está na frente da câmera (medida); sem medida, perto da ponta
+      const cx = interior ? (interior.xe + interior.xd) / 2 : 0, cz = interior ? (interior.zf + interior.zn) / 2 : -L / 2;
+      const d = new THREE.Vector3(cam.position.x - cx, 0, cam.position.z - cz); if (d.lengthSq() < 1e-6) return; d.normalize();
+      const ax = interior ? (interior.xd - interior.xe) / 2 : meia, az = interior ? (interior.zn - interior.zf) / 2 : L / 2 - CORTE_FRENTE[sala % CORTE_FRENTE.length];
+      const corte = Math.abs(d.x) * ax + Math.abs(d.z) * az - 0.03 + d.x * cx + d.z * cz;
       frente.set(d.clone().negate(), corte); vidro.set(d, -corte);
     };
     const pecas = new Map<string, { grupo: THREE.Group; altura: number; lado: number; tx: number; plana: boolean; spot: THREE.SpotLight }>();

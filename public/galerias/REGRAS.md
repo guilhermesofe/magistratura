@@ -187,3 +187,4 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Galeria 1 (Louvre): paredes de DENTRO também revestidas de mármore preto liso, cobrindo os nichos dos quadros tirados; nenhuma parede com nicho (20/12, pedido do usuário; `revestirDentro`).
 - Galerias 2 e 4 também revestidas de mármore preto liso por dentro e por fora (20/12). Nas pontas, a porta é SÓ ABERTURA: o que o modelo tem ali (portas, batentes, parede) some, fica o piso.
 - Maquete (20/12): depois de girar com o mouse, volta sozinha para a vista padrão (deitada e de frente) em ~1,5 s; duplo clique volta na hora.
+- Paredes das galerias MACIÇAS: cada parede é um bloco só de mármore preto, da face de dentro até a de fora, com o topo fechado (sem vão nem fenda). O vidro da frente começa na face de dentro da parede da frente (20/12, pedido do usuário).

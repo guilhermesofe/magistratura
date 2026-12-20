@@ -420,3 +420,4 @@ Uso pessoal de estudo.
 - Galeria 1 (20/12): `revestirDentro` mede as paredes com raios a 1,2 m (só peças com mais de 1,8 m de altura; 15% mais saliente) e põe placas de mármore preto por dentro, com a abertura da porta nas pontas. Conferido em print.
 - 20/12: `REVESTIR` = todas; porta das pontas aberta por shader (discard na faixa da porta, `furo` em revestirDentro). Conferido em print nas 3 galerias.
 - 20/12: maquete volta sozinha à vista padrão após arrastar (`soltouEm`, `duplo`). Print do usuário mostrava a maquete vista de cima e torta.
+- 20/12: paredes viraram blocos maciços (`bloco` em revestirDentro); vidro da frente pela face de dentro medida (`interior`). Conferido em print nas 3 galerias + retorno após giro.
