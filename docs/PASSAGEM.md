@@ -442,3 +442,4 @@ Uso pessoal de estudo.
 - 2026-12-20: GaleriaPorDentro com 3 salas ligadas por vãos do chão ao teto (sanca → claraboia → lisa); obras só na sala 1.
 - 2026-12-20: Galeria: cada sala = uma aula do curso (aulasDoCurso no db.ts), entrada sempre à esquerda no fundo; formatos alternam sanca/claraboia/lisa.
 - 2026-12-20: Galeria: 4º formato de sala, 'pilares' (pilares finos + fitas de luz).
+- 2026-12-20: Galeria: 5º formato de sala, 'divisoria' (parede no meio com vão central).

@@ -214,3 +214,5 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Sala "pilares" FEITA (4º formato): salão largo, duas fileiras de pilares finos entre as obras, fitas de luz no teto branco.
 - Nas imagens de referência, a parte da sala que não aparece é só parede lisa, toda fechada (nada de aberturas a mais).
 - Ideia guardada: sala com parede divisória no meio e um vão grande no centro mostrando a sala seguinte.
+- Sala "divisoria" FEITA (5º formato): parede no meio da sala, de lado a lado, com vão grande no centro (só um buraco, do chão ao teto); teto liso com fitas de luz.
+- Ideia guardada: sala com pé-direito alto, janela alta e trilhos de spots, paredes baixas mais à frente formando um "U".
