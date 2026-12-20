@@ -439,3 +439,4 @@ Uso pessoal de estudo.
 - Nova GaleriaPorDentro.tsx (1ª pessoa) no lugar da maquete no Leitor; painel 46%/52% da largura. Teste: fundos-teste.html?dentro=1&obras=1.
 - CorredorObras.tsx removido; GaleriaPorDentro com sanca (RectAreaLight + fita), Reflector no piso. Teste: fundos-teste.html?obras=1.
 - Galeria por dentro: luz neutra, spots mirando a parede com penumbra total, Reflector em baixa resolução (esfumado).
+- 2026-12-20: GaleriaPorDentro com 3 salas ligadas por vãos do chão ao teto (sanca → claraboia → lisa); obras só na sala 1.
