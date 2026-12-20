@@ -257,9 +257,15 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
         const rep = (t: THREE.Texture) => { const c = t.clone(); c.repeat.set(lx / LADO_TABUAS, lz / LADO_TABUAS); c.needsUpdate = true; return c; };
         return new THREE.MeshStandardMaterial({ map: rep(tab.cor), roughnessMap: rep(tab.orm), aoMap: rep(tab.orm), normalMap: rep(tab.normal), roughness: 1, metalness: 0 });
       };
-      if (pisoM) { // piso da sala em mármore, por cima do piso do modelo
+      if (pisoM) { // piso de tábuas da sala, por cima do piso do modelo (acha a altura do piso dele e fica 1 cm acima)
         const lx = xi - xie, lz = zni - zfi;
-        const pi = new THREE.Mesh(new THREE.BoxGeometry(lx, 0.02, lz), matPiso(lx, lz)); pi.position.set((xi + xie) / 2, 0.012, (zni + zfi) / 2); pi.receiveShadow = true; mundo.add(pi);
+        modeloSala.updateMatrixWorld(true);
+        const rc = new THREE.Raycaster(); let topo = 0;
+        for (const fx of [0.25, 0.75]) for (const fz of [0.3, 0.7]) {
+          rc.set(new THREE.Vector3(xie + lx * fx, 1.5, zfi + lz * fz), new THREE.Vector3(0, -1, 0));
+          for (const h of rc.intersectObject(modeloSala, true)) if (h.point.y < 0.5) { topo = Math.max(topo, h.point.y); break; }
+        }
+        const pi = new THREE.Mesh(new THREE.BoxGeometry(lx, 0.02, lz), matPiso(lx, lz)); pi.position.set((xi + xie) / 2, topo + 0.02, (zni + zfi) / 2); pi.receiveShadow = true; mundo.add(pi);
       }
       for (const [z0, z1] of (portal ? [[zni, zno], [zfi, zfo - PASSAGEM]] : [[zni, zno + PASSAGEM], [zfi, zfo - PASSAGEM]])) { // piso da porta e da passagem
         const pz = new THREE.Mesh(new THREE.BoxGeometry(VAO, 0.1, Math.abs(z1 - z0)), matPiso(VAO, Math.abs(z1 - z0))); pz.position.set(0, -0.05, (z0 + z1) / 2); pz.receiveShadow = true; mundo.add(pz); }
