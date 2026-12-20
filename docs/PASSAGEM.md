@@ -392,3 +392,4 @@ Uso pessoal de estudo.
 - Rotina sem o Palácio (40d18a1) passou para a `main` com o OK do usuário.
 - Ele pediu para apagar as branches antigas (ccr-b5a87aa4-n1fyc3, ccr-b5a87aa4-n1fyc3-vpz323, claude/charming-dijkstra-beg6xn, claude/jolly-mccarthy-vu9ycf), todas sem nada fora da `main`. A nuvem não conseguiu apagar (o GitHub recusou, 403); ficou para ele apagar no GitHub.
 - Docs que citavam a branch antiga agora dizem `main`.
+- Usuário (20/12): "mande direto ao main". CLAUDE.md agora manda commit e push direto na `main`.

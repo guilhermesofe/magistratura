@@ -1,7 +1,7 @@
 # CLAUDE.md — Prumo (repositório magistratura)
 
 Fale com o usuário sempre em português, frases curtas e simples (TDAH). Teste antes de commitar,
-atualize docs/PASSAGEM.md, commit e push na branch de trabalho (nunca em main, sem force push).
+atualize docs/PASSAGEM.md, commit e push direto na `main` (o ao-vivo do PC puxa dela; sem force push).
 Não mude o identificador `br.verlex.app` nem o banco `verlex.db`.
 
 ## REGRA AUTOMÁTICA: página de doutrina enviada por foto
