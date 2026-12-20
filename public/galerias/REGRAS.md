@@ -186,3 +186,4 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Galeria 1 (Louvre): o muro de fora é um REVESTIMENTO liso de MÁRMORE PRETO (`public/modelos/superfícies/marmores/marmore-preto-4k.jpg`, polido, 1,6 m por repetição), colado nas quatro paredes externas, na altura delas e em toda a extensão, com abertura da porta nas pontas; passagens também lisas (20/12, pedido do usuário; `REVESTIR` em CorredorObras.tsx).
 - Galeria 1 (Louvre): paredes de DENTRO também revestidas de mármore preto liso, cobrindo os nichos dos quadros tirados; nenhuma parede com nicho (20/12, pedido do usuário; `revestirDentro`).
 - Galerias 2 e 4 também revestidas de mármore preto liso por dentro e por fora (20/12). Nas pontas, a porta é SÓ ABERTURA: o que o modelo tem ali (portas, batentes, parede) some, fica o piso.
+- Maquete (20/12): depois de girar com o mouse, volta sozinha para a vista padrão (deitada e de frente) em ~1,5 s; duplo clique volta na hora.

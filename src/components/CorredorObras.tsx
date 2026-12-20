@@ -286,7 +286,9 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
       vista.incl = Math.min(1.35, Math.max(0.05, vista.incl - (e.clientY - arraste.y) * 0.006)); // nunca abaixo do piso nem de cabeça para baixo
       arraste = { x: e.clientX, y: e.clientY };
     };
-    const soltar = () => { arraste = null; };
+    let soltouEm = 0;
+    const soltar = () => { if (arraste) soltouEm = performance.now(); arraste = null; };
+    const duplo = () => { vista.az = 0; vista.incl = INCL; };
     const cima = (e: PointerEvent) => {
       soltar();
       if (!ini || Math.hypot(e.clientX - ini.x, e.clientY - ini.y) > 5) return;
@@ -298,11 +300,15 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
       if (o) setAberta(o);
     };
     r.domElement.addEventListener("pointerdown", baixo); r.domElement.addEventListener("pointerup", cima);
-    r.domElement.addEventListener("pointermove", mover); r.domElement.addEventListener("pointercancel", soltar);
+    r.domElement.addEventListener("pointermove", mover); r.domElement.addEventListener("dblclick", duplo); r.domElement.addEventListener("pointercancel", soltar);
 
     const v = new THREE.Vector3();
     const passo = () => {
       quadro = requestAnimationFrame(passo);
+      // depois de girar, a maquete volta sozinha (devagar) para a vista padrão: deitada e de frente
+      if (!arraste && performance.now() - soltouEm > 1500) {
+        vista.az = Math.atan2(Math.sin(vista.az), Math.cos(vista.az)) * 0.92; vista.incl += (INCL - vista.incl) * 0.08;
+      }
       const conteudo = raiz.current, rol = rolagem.current; if (!conteudo || !rol) return;
       // o painel tem a altura da área de leitura (abaixo das barras do Leitor), para a maquete não ser cortada embaixo
       if (rol.clientHeight && el.style.height !== `${rol.clientHeight}px`) el.style.height = `${rol.clientHeight}px`;
@@ -377,7 +383,7 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
     };
     passo();
     return () => { vivo = false; cancelAnimationFrame(quadro); r.domElement.removeEventListener("pointerdown", baixo); r.domElement.removeEventListener("pointerup", cima);
-      r.domElement.removeEventListener("pointermove", mover); r.domElement.removeEventListener("pointercancel", soltar); r.dispose(); r.domElement.remove(); };
+      r.domElement.removeEventListener("pointermove", mover); r.domElement.removeEventListener("dblclick", duplo); r.domElement.removeEventListener("pointercancel", soltar); r.dispose(); r.domElement.remove(); };
   }, [chaves, raiz, rolagem, muro, sala]);
 
   return (
