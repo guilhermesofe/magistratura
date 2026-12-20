@@ -32,6 +32,11 @@ const MARMORE = ["marmore-branco-4k", "marmore-branco-4k", "marmore-preto-4k"]; 
 // Piso próprio por galeria (por cima do piso do modelo): Louvre = tábuas de madeira (public/modelos/superfícies/madeiras, enviadas pelo usuário em 20/12).
 // null = piso do próprio modelo. As tábuas ficam guardadas como opção para outras galerias.
 const PISO: ("tabuas" | null)[] = ["tabuas", null, null];
+// obras cuja frente o .glb da galeria marca errado (a placa está do lado da frente): gira para encarar a linha do meio
+const GIRO_EXTRA: Record<string, number> = { "100": Math.PI + Math.PI / 2 }; // 100 = Moisés (+90° anti-horário, pedido do usuário)
+// obras pequenas que vão deitadas dentro de uma vitrine de vidro (modelos/vitrines)
+const NA_VITRINE = ["700", "900"];
+const VITRINE = "modelos/vitrines/alternative_display_case";
 const LADO_TABUAS = 5.0; // metros de piso por repetição da textura
 // Portal na entrada (frente da sala, onde a apostila começa), por galeria. Galeria 1 (Louvre): portal de Drapers' Hall (Londres),
 // escaneado por artfletch (Sketchfab, CC-BY 4.0), cópia leve em public/galerias/salas/portal-louvre.glb.
@@ -344,22 +349,38 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
     const ordem = [...lista.current].sort((a, b) => a.pagina - b.pagina || a.y - b.y);
     ordem.forEach((o, idx) => {
       const lado = idx % 2 ? 1 : -1;
-      carregar(o.galeria).then((g) => {
+      const naVitrine = NA_VITRINE.includes(o.obra);
+      Promise.all([carregar(o.galeria), naVitrine ? carregar(VITRINE).catch(() => null) : null]).then(([g, vit]) => {
         if (!vivo) return;
         const { grupo, vazio, giro } = pecasDaObra(g, o.obra);
         if (vazio) return;
         const bb = new THREE.Box3().setFromObject(grupo), c = bb.getCenter(new THREE.Vector3());
         grupo.position.set(-c.x, -bb.min.y, -c.z);
         const pivo = new THREE.Group(); pivo.add(grupo);
-        pivo.rotation.y = lado * -Math.PI / 2 - giro; // frente para o centro do corredor
+        pivo.rotation.y = lado * -Math.PI / 2 - giro; // + acerto da obra cuja frente o .glb marca ao contrário
+        pivo.rotation.y += GIRO_EXTRA[o.obra] ?? 0; // frente para o centro do corredor
         let tam = new THREE.Box3().setFromObject(pivo).getSize(new THREE.Vector3());
         // peça plana (quadro, relevo) com a espessura no eixo errado: gira 90° para ficar DEITADA na parede, nunca de quina
         if (Math.min(tam.x, tam.z) < 0.2 * Math.max(tam.y, tam.x, tam.z) && tam.z < tam.x) {
           pivo.rotation.y += -lado * Math.PI / 2; tam = new THREE.Box3().setFromObject(pivo).getSize(new THREE.Vector3());
         }
         const suporte = new THREE.Group(); suporte.add(pivo);
+        // peça pequena: deitada dentro de uma vitrine de vidro, no chão, encostada na parede
+        if (vit) {
+          const caixa = vit.scene.clone(true);
+          let bv = new THREE.Box3().setFromObject(caixa), sv = bv.getSize(new THREE.Vector3());
+          if (sv.x > sv.z) { caixa.rotation.y = Math.PI / 2; bv = new THREE.Box3().setFromObject(caixa); sv = bv.getSize(new THREE.Vector3()); } // comprida ao longo da parede
+          const k = Math.max(1.2, Math.max(tam.y, tam.z) * 1.8) / sv.z; caixa.scale.multiplyScalar(k);
+          bv = new THREE.Box3().setFromObject(caixa); const cv = bv.getCenter(new THREE.Vector3());
+          caixa.position.sub(new THREE.Vector3(cv.x, bv.min.y, cv.z)); suporte.add(caixa);
+          const hv = bv.max.y - bv.min.y;
+          // a peça (plana, de pé) vira e deita de face para cima, logo abaixo do vidro
+          pivo.rotation.z = lado * Math.PI / 2; pivo.position.y = hv - 0.12;
+          const bp = new THREE.Box3().setFromObject(pivo); pivo.position.y += (hv - 0.12) - bp.max.y; pivo.position.x -= (bp.min.x + bp.max.x) / 2;
+          tam = new THREE.Box3().setFromObject(suporte).getSize(new THREE.Vector3());
+        }
         // pintura (fina em relação ao tamanho, ou nós .tela/.moldura): pendurada na parede, centro na altura dos olhos (1,60 m)
-        const plana = tam.x < 0.2 * Math.max(tam.y, tam.z) || /tela|moldura/i.test(grupo.children.map((c) => c.name).join(' '));
+        const plana = !vit && (tam.x < 0.2 * Math.max(tam.y, tam.z) || /tela|moldura/i.test(grupo.children.map((c) => c.name).join(' ')));
         suporte.position.x = lado * (LARG / 2 - tam.x / 2 - (plana ? 0.02 : 0.35));
         if (plana) suporte.position.y = Math.max(0.3, 1.6 - tam.y / 2);
         suporte.traverse((m) => { const ms = m as THREE.Mesh; if (ms.isMesh) { ms.castShadow = true; ms.receiveShadow = true; ms.userData.chave = `${o.galeria}#${o.obra}`; } });
@@ -434,11 +455,13 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
         const meiaUtil = interior ? (interior.xd - interior.xe) / 2 : larg / 2, cxs = interior ? (interior.xd + interior.xe) / 2 : 0;
         if (!pc.plana) pc.grupo.position.y = pisoY;
         pc.grupo.position.x = cxs + pc.lado * (meiaUtil - pc.tx / 2 - (pc.plana ? 0.02 : 0.35));
-        // esculturas: sempre viradas para o centro (epicentro) da galeria; quadros seguem rentes à parede
+        // esculturas: olham reto para a linha imaginária no meio da galeria (perpendicular à parede); quadros rentes à parede
+        // ...mas a obra numa QUINA (perto da parede da ponta) olha para o epicentro da sala
         if (!pc.plana) {
-          const ccx = interior ? (interior.xe + interior.xd) / 2 : 0, ccz = interior ? (interior.zf + interior.zn) / 2 : -L / 2;
-          const dx = ccx - pc.grupo.position.x, dz = ccz - pc.grupo.position.z;
-          pc.grupo.rotation.y = Math.atan2(dx, dz) - Math.atan2(-pc.lado, 0);
+          const z0 = interior ? interior.zf : -L, z1 = interior ? interior.zn : 0;
+          const naQuina = Math.min(pc.grupo.position.z - z0, z1 - pc.grupo.position.z) < 2.0;
+          const ccx = interior ? (interior.xe + interior.xd) / 2 : 0, ccz = (z0 + z1) / 2;
+          pc.grupo.rotation.y = naQuina ? Math.atan2(ccx - pc.grupo.position.x, ccz - pc.grupo.position.z) - Math.atan2(-pc.lado, 0) : 0;
         }
       }
       // câmera deitada (INCL a partir da vertical), olhando para a frente: vê as paredes dos dois lados.
