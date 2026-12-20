@@ -8,7 +8,7 @@ import { diasAte, duracao, inicioDaSemana, interpretar, minutos, passosPara, rea
 import {
   anotarEntrada, compromissosDe, concluirTarefa, contasAbertas, estadosDosDias, excluirTarefa, lerHoraParar, lerMetaFoco, listarEntrada,
   marcarCompromisso, marcarRotina, pagarConta, passarTarefasParaAmanha, rotinaDoDia, salvarCompromisso, salvarConta, salvarItemRotina,
-  salvarTarefa, tarefasAbertas, tarefasFeitasHoje, triarEntrada, removerItemRotina,
+  salvarTarefa, tarefasAbertas, encerrarDia, tarefasFeitasHoje, triarEntrada, removerItemRotina,
   type Compromisso, type Conta, type Entrada, type ItemRotina, type Tarefa,
 } from "../vidaDb";
 
@@ -95,7 +95,7 @@ export default function DiaADia({ onErro }: { onErro: (e: string) => void }) {
           {deHoje.map((t) => <ItemTarefa key={t.id} t={t} hoje={hoje} fazer={fazer} />)}
           {feitas.map((t) => <Linha key={t.id} feito onMarcar={() => fazer(concluirTarefa(t.id, false))}>{t.titulo}</Linha>)}
           {deHoje.length > 0 && (
-            <button onClick={() => fazer(passarTarefasParaAmanha())} className="mt-2 text-[12.5px] text-ink-3 underline hover:text-ink">Encerrar o dia: passar o que sobrou para amanhã</button>
+            <button onClick={() => fazer(passarTarefasParaAmanha().then(() => encerrarDia()))} className="mt-2 text-[12.5px] text-ink-3 underline hover:text-ink">Encerrar o dia: passar o que sobrou para amanhã</button>
           )}
         </Bloco>
 

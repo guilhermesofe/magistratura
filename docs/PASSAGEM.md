@@ -407,3 +407,9 @@ Uso pessoal de estudo.
 - 20/12: arrastar gira a maquete (azimute livre; inclinação 0,05–1,35 rad a partir da vertical). A distância se ajusta para a sala inteira caber. Roda continua rolando a apostila; clique sem arrastar (até 5 px) abre a obra.
 - 20/12: galeria 1 sem buracos: no lugar de cada quadro tirado entra um painel liso (caixa do tamanho do quadro + 3% de folga, cor 0xa0987d, média da textura da parede), escurecido junto com a sala. Galeria 2 não recebe painel (a peça tirada lá era a caixa de céu).
 - 20/12: meia luz das galerias ~30% mais clara: HemisphereLight 0,45→0,6; DirectionalLight 0,35→0,45; cor dos materiais ×0,55→×0,7; emissivo ×0,25→×0,33. Holofotes iguais (90 na obra do trecho visível, 25 nas outras).
+
+## 20/12 (nuvem): tela Vida
+- Nova aba **Vida** (`src/components/Vida.tsx`, logo abaixo de "Dia a dia"): todas as contas (nova, editar, excluir, paguei, pagas em 45 dias com "desfazer"), agenda de 30 dias (novo, editar, excluir), "Hoje é folga", "Encerrar o dia", calendário de constância (4 semanas) e horários (meta de foco, hora de parar, trabalho e dias).
+- `vidaDb.ts`: `salvarTrabalho`, `salvarHoraParar`, `salvarMetaFoco`. "Encerrar o dia" do Dia a dia agora também grava `encerrarDia`.
+- Ainda sem tela: `PreTeste`, `TempoDeTela`, `PalacioDoDia`, `VideoaulaG7`, `jogos/cena3d.ts`; comando Rust `preparar_backup` não é chamado. Faltam modo foco e Ctrl+Espaço.
+- Não testado no app real: conferir no PC com `npm run tauri dev`.

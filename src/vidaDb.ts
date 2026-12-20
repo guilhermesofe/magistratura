@@ -1,5 +1,5 @@
 // Prumo — acesso ao banco local para a parte da vida (tabelas da migração 138).
-import { db, lerPreferencia } from "./db";
+import { db, lerPreferencia, salvarPreferencia } from "./db";
 import { dataLocal } from "./sm2";
 import { estadoDoDia, proximoVencimento, somarDias, type EstadoDia, type Repete } from "./vida";
 
@@ -177,4 +177,14 @@ export async function lerHoraParar(): Promise<string> {
 }
 export async function lerMetaFoco(): Promise<number> {
   return Number((await lerPreferencia("vida.meta_foco")) ?? 120) || 120;
+}
+
+export async function salvarTrabalho(t: Trabalho | null) {
+  await salvarPreferencia("vida.trabalho", t ? JSON.stringify(t) : null);
+}
+export async function salvarHoraParar(h: string) {
+  await salvarPreferencia("vida.parar", h);
+}
+export async function salvarMetaFoco(min: number) {
+  await salvarPreferencia("vida.meta_foco", String(Math.max(5, Math.round(min))));
 }

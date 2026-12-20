@@ -5,7 +5,7 @@ import SyncCelular from "./components/SyncCelular";
 import EscolhaTema from "./components/EscolhaTema";
 import { backupNoDrive, sincronizar } from "./syncDb";
 import { AvisoSessao } from "./components/AvisoSessao";
-import { BookMarked, CircleCheck, Globe, LayoutDashboard, Library, Lightbulb, ListChecks, Target, Map as MapaIcone, PlusCircle, Scale, X, Sun, Landmark } from "lucide-react";
+import { BookMarked, CircleCheck, Globe, LayoutDashboard, Library, Lightbulb, ListChecks, Target, Map as MapaIcone, PlusCircle, Scale, X, Sun, Landmark, HeartPulse } from "lucide-react";
 import { invoke } from "@tauri-apps/api/core";
 import { Logotipo } from "./components/Marca";
 import RelogioTimer from "./components/RelogioTimer";
@@ -31,6 +31,7 @@ import { openUrl } from "@tauri-apps/plugin-opener";
 import RitmoG7 from "./components/RitmoG7";
 import CadernoErros from "./components/CadernoErros";
 import DiaADia from "./components/DiaADia";
+import Vida from "./components/Vida";
 import { sincronizarApostilas } from "./apostilasAuto";
 import GaleriaDoDia from "./components/GaleriaDoDia";
 import BlocosAula from "./components/BlocosAula";
@@ -45,9 +46,10 @@ import CicloIntensivoI from "./components/CicloIntensivoI";
 import Jurisprudencia from "./components/Jurisprudencia";
 import type { PedidoQuestoes } from "./components/AgendaDia";
 
-type Aba = "dia" | "desafio" | "hoje" | "biblioteca" | "cadastro" | "materias" | "sites" | "curiosidades" | "questoes" | "edital" | "treino" | "jurisprudencia" | "jogos";
+type Aba = "dia" | "vida" | "desafio" | "hoje" | "biblioteca" | "cadastro" | "materias" | "sites" | "curiosidades" | "questoes" | "edital" | "treino" | "jurisprudencia" | "jogos";
 const ABAS = [
   { id: "dia", rotulo: "Dia a dia", Icone: Sun },
+  { id: "vida", rotulo: "Vida", Icone: HeartPulse },
   { id: "hoje", rotulo: "Revisões de hoje", Icone: LayoutDashboard },
   { id: "desafio", rotulo: "Meta do Dia", Icone: Target },
   { id: "biblioteca", rotulo: "Biblioteca", Icone: Library },
@@ -243,6 +245,7 @@ export default function App() {
           )}
           <div key={aba} className="surgir">
             {aba === "dia" && <DiaADia onErro={setErro} />}
+            {aba === "vida" && <Vida onErro={setErro} />}
             {/* Aula nova conforme pref aula.semana (seg/sex Intensivo II, qua/dom Complementares) */}
             {aba === "hoje" && (() => {
               const ciclo = <CicloIntensivoI onErro={setErro} />;
