@@ -1,5 +1,5 @@
 /** O que fazer agora: o Prumo decide pela hora e pelo dia da semana (menos escolhas). */
-export type Foco = "manha" | "aula" | "ciclo" | "ideias" | "trabalho" | "livre" | "simulado" | "prova" | "revisoes" | "palacio" | "casa" | "obra" | "folga" | "telas" | "dormir";
+export type Foco = "manha" | "aula" | "ciclo" | "ideias" | "trabalho" | "livre" | "simulado" | "prova" | "revisoes" | "galeria" | "casa" | "folga" | "telas" | "dormir";
 
 export interface Ordem { foco: Foco; ordem: string; detalhe: string; ate: string }
 
@@ -33,7 +33,7 @@ export function ordemDoMomento(min: number, dia: number, temAula: boolean): Orde
     if (min < h(20)) return { foco: "revisoes", ordem: "Faça as revisões do dia.", detalhe: "10 min de jogo com o conteúdo do dia, as aulas do ciclo e o Caderno de erros.", ate: "20h00" };
   }
   if (min < h(20, 45)) return { foco: "casa", ordem: "Cuide do Jimmy e da casa.", detalhe: "A tarefa de hoje está no Dia a dia.", ate: "20h45" };
-  if (min < h(22, 15)) return { foco: "palacio", ordem: "Palácio da memória: percorrer e construir.", detalhe: "10 min percorrendo a galeria de ontem e as da revisão; depois construa a próxima aula.", ate: "22h15" };
+  if (min < h(22, 15)) return { foco: "galeria", ordem: "Reveja as apostilas da revisão.", detalhe: "No Leitor, com as notas e a galeria de obras ao lado do texto.", ate: "22h15" };
   if (min < h(22, 30)) return { foco: "folga", ordem: "Descanse.", detalhe: "Às 22h30, desligue as telas.", ate: "22h30" };
   return { foco: "telas", ordem: "Desligue as telas.", detalhe: "Meia-noite: dormir.", ate: "00h00" };
 }

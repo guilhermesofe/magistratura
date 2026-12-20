@@ -32,11 +32,10 @@ import RitmoG7 from "./components/RitmoG7";
 import CadernoErros from "./components/CadernoErros";
 import DiaADia from "./components/DiaADia";
 import { sincronizarApostilas } from "./apostilasAuto";
-import PalacioDoDia from "./components/PalacioDoDia";
+import GaleriaDoDia from "./components/GaleriaDoDia";
 import BlocosAula from "./components/BlocosAula";
 import { VideoFlutuante } from "./components/TelaDividida";
 import MapaPalacio from "./components/MapaPalacio";
-import ObraDaNoite from "./components/ObraDaNoite";
 import ProvaDoDia from "./components/ProvaDoDia";
 import JogoDoDia from "./components/JogoDoDia";
 import AgoraFaca from "./components/AgoraFaca";
@@ -246,26 +245,23 @@ export default function App() {
             {aba === "dia" && <DiaADia onErro={setErro} />}
             {/* Aula nova conforme pref aula.semana (seg/sex Intensivo II, qua/dom Complementares) */}
             {aba === "hoje" && (() => {
-              const abrirPal = (ids: number[]) => { setPalacioIds(ids); setAba("jogos"); };
-              const ciclo = <CicloIntensivoI onErro={setErro} onPalacio={(id) => abrirPal([id])} />;
+              const ciclo = <CicloIntensivoI onErro={setErro} />;
               return (
                 <AgoraFaca
                   passos={{
                     aula: [() => <BlocosAula onErro={setErro} />],
-                    ciclo: [(prox) => <CicloIntensivoI auto onVazio={prox} onErro={setErro} onPalacio={(id) => abrirPal([id])} />],
+                    ciclo: [(prox) => <CicloIntensivoI auto onVazio={prox} onErro={setErro} />],
                     prova: [() => <ProvaDoDia direto />],
-                    revisoes: [(prox) => <JogoDoDia onFim={prox} />, (prox) => <CicloIntensivoI auto onVazio={prox} onErro={setErro} onPalacio={(id) => abrirPal([id])} />, () => <CadernoErros onErro={setErro} />],
-                    palacio: [() => <><PalacioDoDia fila={painel.fila} onAbrir={abrirPal} /><ObraDaNoite /></>],
+                    revisoes: [(prox) => <JogoDoDia onFim={prox} />, (prox) => <CicloIntensivoI auto onVazio={prox} onErro={setErro} />, () => <CadernoErros onErro={setErro} />],
+                    galeria: [() => <GaleriaDoDia onErro={setErro} />],
                     casa: [() => <section className="mb-8 rounded-lg border border-line bg-surface p-5"><CasaHoje hoje={dataLocal()} onErro={setErro} /></section>],
-                    obra: [() => <ObraDaNoite />],
                   }}
                   todos={<>
                     <BlocosAula onErro={setErro} />
                     <ProvaDoDia />
                     {ciclo}
                     <RitmoG7 onErro={setErro} />
-                    <PalacioDoDia fila={painel.fila} onAbrir={abrirPal} />
-                    <ObraDaNoite />
+                    <GaleriaDoDia onErro={setErro} />
                     <CadernoErros onErro={setErro} />
                     <MetaDoDia painel={painel} materias={materias} onIniciar={setItem} onMeta={(ids) => setMetaHoje(ids.length)} onAtualizar={recarregar}
                       onQuestoes={(p) => { setPedidoQuestoes(p); setAba("questoes"); }} onAviso={setAviso} />

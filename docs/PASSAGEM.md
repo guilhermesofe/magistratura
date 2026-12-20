@@ -380,3 +380,10 @@ Uso pessoal de estudo.
 - Os 446 .txt do repositório `guilhermesofe/apostilas` (texto tirado dos PDFs, com o OCR de 3 apostilas escaneadas) foram copiados para `prumo/apostilas-texto/`, mesmas pastas e nomes. Conferido por sha256: os 446 iguais.
 - Separados de `prumo/apostilas/` (só PDFs, lida pelo app) para não misturar. O app não usa esses .txt; servem para o Claude achar a aula certa (regra das fotos de doutrina no CLAUDE.md, já apontando para a pasta nova).
 - O usuário vai apagar o repositório `apostilas` no GitHub.
+
+## 20/12/2026 — rotina do dia sem o Palácio antigo
+- 20h45–22h15 deixou de ser "Palácio da memória: percorrer e construir". Agora o foco é `galeria` (ordens.ts): "Reveja as apostilas da revisão", no Leitor, com as notas e a galeria de obras ao lado do texto.
+- Cartão novo `src/components/GaleriaDoDia.tsx`: lista as aulas da revisão de hoje (cicloDeHoje) e abre cada apostila no Leitor. Substitui PalacioDoDia e ObraDaNoite no "Agora" e no "Ver o dia inteiro" (os arquivos continuam no repositório, sem uso).
+- Ciclo do Intensivo I (RevisaoGuiada): etapas 3+ eram "Percorrer o palácio + prova"; agora "Apostila com a galeria" (10 min) e "Passada rápida na apostila" (5 min), com botão que abre a apostila no Leitor do Prumo. Tirado o `onPalacio` (levava à aba de jogos).
+- Celular: sai o bloco "Palácio da memória · 20h45"; o PC não envia mais `palacio` no resumo (campo continua opcional no tipo); aviso das 20h45 virou "Rever as apostilas da revisão no Leitor".
+- Não testado no app real (a nuvem não roda o Tauri).

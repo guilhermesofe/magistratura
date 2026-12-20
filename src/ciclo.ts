@@ -15,8 +15,8 @@ export function aposRevisao(etapa: number, lembrouBem: boolean, hoje: string): {
 export function tipoDeRevisao(etapa: number): { nome: string; minutos: number; folha: boolean } {
   if (etapa === 0) return { nome: "1ª revisão: apostila + folha em branco", minutos: 30, folha: true };
   if (etapa === 1) return { nome: "Folha em branco e conferir", minutos: 15, folha: true };
-  if (etapa === 2) return { nome: "Percorrer o palácio + prova", minutos: 10, folha: false };
-  return { nome: "Só a prova do palácio", minutos: 5, folha: false };
+  if (etapa === 2) return { nome: "Apostila com a galeria", minutos: 10, folha: false };
+  return { nome: "Passada rápida na apostila", minutos: 5, folha: false };
 }
 
 /** Quantas aulas novas puxar da fila neste dia (cota por dia da semana; 0 = domingo). */

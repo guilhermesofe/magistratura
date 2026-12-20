@@ -213,17 +213,6 @@ function casaHtml(pc: sync.ResumoPc) {
       ${t.feito ? "" : `<button class="nao-fiz" data-casa="${t.id}" data-op="adiar">Não fiz</button>`}</li>`).join("")}</ul>`;
   }).join("")}</section>`;
 }
-function palacioHtml(pc: sync.ResumoPc) {
-  const p = pc.palacio;
-  if (!p || (!p.percorrer.length && !p.construir)) return "";
-  return `<section class="periodo"><h2>Palácio da memória · 20h45</h2><section class="cartao">
-    ${p.percorrer.length ? p.percorrer.map((g) => `<div class="rot">Galeria do dia${g.emObra ? " · em obra" : ""}</div>
-      <div class="tit">${esc(g.nome)}</div>
-      <ol class="pavs">${g.pavilhoes.map((v) => `<li>${esc(v)}</li>`).join("")}</ol>`).join("")
-      : `<div class="rot">Galeria do dia</div><div class="sub">Nenhuma aula da revisão tem galeria. Percorra a de ontem.</div>`}
-    ${p.construir ? `<div class="construir">Construir: ${esc(p.construir)}</div>` : ""}
-  </section></section>`;
-}
 const textoRev = (r: { id: number; texto: string } | string) => (typeof r === "string" ? r : r.texto);
 function painelPc(aulaNoTopo: boolean) {
   const pc = sync.resumo(), feitas = new Set(sync.feitas()), fila = sync.pendentes();
@@ -240,7 +229,6 @@ function painelPc(aulaNoTopo: boolean) {
     ${revs.length ? `<section class="periodo"><h2>Revisões de hoje · ${revs.length}</h2><ul>${revs.map((r) => `<li class="item"><div class="corpo"><div class="nome">${esc(textoRev(r))}</div>
       ${typeof r === "string" ? "" : `<div class="rev-bts"><button class="rev ok" data-r="${r.id}" data-l="1">Lembrei</button><button class="rev" data-r="${r.id}" data-l="0">Esqueci</button></div>`}</div></li>`).join("")}</ul></section>` : ""}
     ${casaHtml(pc)}
-    ${palacioHtml(pc)}
     ${tarefas.length ? `<section class="periodo"><h2>Tarefas</h2><ul>${tarefas.map((t) => `<li class="item"><button class="marcar" data-t="${t.id}" aria-label="Feita"></button><div class="corpo"><div class="nome">${esc(t.titulo)}</div><div class="extra">${t.minutos} min${t.data ? ` · ${DATA_CURTA(t.data)}` : ""}</div></div></li>`).join("")}</ul></section>` : ""}
     ${pc.compromissos.length || pc.contas?.length ? `<section class="periodo"><h2>Próximos dias</h2><ul>
       ${pc.compromissos.filter((c) => !SESSAO.test(c.titulo)).slice(0, 4).map((c) => `<li class="item"><div class="hora">${DATA_CURTA(c.data)}</div><div class="corpo"><div class="nome">${esc(c.titulo)}</div>${c.hora || c.local ? `<div class="extra">${[c.hora, c.local].filter(Boolean).map((x) => esc(x!)).join(" · ")}</div>` : ""}</div></li>`).join("")}

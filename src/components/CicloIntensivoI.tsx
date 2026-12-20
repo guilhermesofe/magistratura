@@ -5,7 +5,7 @@ import { cicloDeHoje, type AulaCiclo } from "../cicloDb";
 import RevisaoGuiada from "./RevisaoGuiada";
 
 /** Revisões de hoje: as aulas do Intensivo I do dia (fila em rodízio + ciclo 7/30/60/90/180), com revisão guiada. */
-export default function CicloIntensivoI({ onErro, onPalacio, auto, onVazio }: { onErro: (e: string) => void; onPalacio: (itemId: number) => void; auto?: boolean; onVazio?: () => void }) {
+export default function CicloIntensivoI({ onErro, auto, onVazio }: { onErro: (e: string) => void; auto?: boolean; onVazio?: () => void }) {
   const [dados, setDados] = useState<Awaited<ReturnType<typeof cicloDeHoje>> | null>(null);
   const [aberta, setAberta] = useState<AulaCiclo | null>(null);
   const [pausado, setPausado] = useState(false); // fechou no X: não reabre sozinho
@@ -56,7 +56,7 @@ export default function CicloIntensivoI({ onErro, onPalacio, auto, onVazio }: { 
           })}
         </ol>
       )}
-      {aberta && <RevisaoGuiada aula={aberta} onErro={onErro} onPalacio={(id) => { setAberta(null); onPalacio(id); }}
+      {aberta && <RevisaoGuiada aula={aberta} onErro={onErro}
         onFechar={(feito) => { if (!feito) setPausado(true); setAberta(null); carregar(); }} />}
     </section>
   );
