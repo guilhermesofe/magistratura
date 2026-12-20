@@ -81,9 +81,12 @@ function prepararSala(g: THREE.Object3D, alturaCorte = 0.72, tirar: (nomeDoMater
   return { modelo: raizSala, comprimento: t.z, largura: t.x };
 }
 
-export default function CorredorObras({ raiz, rolagem, obras, sala = 0, onNovoNumero }: {
+// Fundo atrás da maquete (imagem em public/galerias/fundos), igual em todas as galerias.
+export const FUNDO = 3;
+
+export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = FUNDO, onNovoNumero }: {
   raiz: React.RefObject<HTMLDivElement | null>; rolagem: React.RefObject<HTMLDivElement | null>;
-  obras: ObraNoCorredor[]; sala?: number; onNovoNumero: (chave: string, p: [number, number, number]) => void;
+  obras: ObraNoCorredor[]; sala?: number; fundo?: number; onNovoNumero: (chave: string, p: [number, number, number]) => void;
 }) {
   const muro = MURO_DA_SALA[sala % MURO_DA_SALA.length];
   const caixa = useRef<HTMLDivElement>(null);
@@ -288,7 +291,8 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, onNovoNu
 
   return (
     <div className="pointer-events-none absolute right-0 top-0 hidden h-full w-[380px] lg:block xl:w-[540px]">
-      <div ref={caixa} className="pointer-events-auto sticky top-0 h-[calc(100vh-120px)] w-full cursor-grab active:cursor-grabbing" title="Clique numa obra para abri-la">
+      <div ref={caixa} className="pointer-events-auto sticky top-0 h-[calc(100vh-120px)] w-full cursor-grab overflow-hidden rounded-lg bg-cover bg-center active:cursor-grabbing" title="Clique numa obra para abri-la"
+        style={{ backgroundImage: `url(${import.meta.env.BASE_URL}galerias/fundos/fundo-${fundo}.jpg)` }}>
         {obras.flatMap((o) => o.numeros.map((nn) => (
           <div key={`${o.chave}|${nn.n}`} ref={(d) => { rotulos.current[`${o.chave}|${nn.n}`] = d; }} data-fio-num={`${o.chave}|${nn.n}`}
             className="pointer-events-none absolute left-0 top-0 z-10 h-[18px] w-[18px] place-items-center rounded-full border border-white/80 text-[10.5px] font-bold text-white shadow"

@@ -413,3 +413,4 @@ Uso pessoal de estudo.
 - `vidaDb.ts`: `salvarTrabalho`, `salvarHoraParar`, `salvarMetaFoco`. "Encerrar o dia" do Dia a dia agora também grava `encerrarDia`.
 - Ainda sem tela: `PreTeste`, `TempoDeTela`, `PalacioDoDia`, `VideoaulaG7`, `jogos/cena3d.ts`; comando Rust `preparar_backup` não é chamado. Faltam modo foco e Ctrl+Espaço.
 - Não testado no app real: conferir no PC com `npm run tauri dev`.
+- Fundo atrás da maquete da galeria (20/12): 4 imagens feitas no Gemini em `public/galerias/fundos/fundo-1..4.jpg`; `FUNDO` em CorredorObras.tsx (provisório = 3, penumbra) até o usuário escolher. Comparar: `fundos-teste.html?sala=0&fundo=3` (`src/testeFundos.tsx`). A torre do Sketchfab não foi usada (o fundo era do site, não vinha no arquivo).
