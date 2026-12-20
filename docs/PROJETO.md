@@ -8,7 +8,7 @@ Documento para quem continuar o trabalho (outra conversa / outro assistente). Le
 **Prumo** ("Vertex + Lex") é um aplicativo de estudo para concursos da **Magistratura**, feito pelo próprio usuário
 (advogado, estudando para juiz). Roda **100% off-line** no computador (Windows), como aplicativo instalado.
 
-- **Repositório:** `guilhermesofe/magistratura` (GitHub). Branch de trabalho: `ccr-b5a87aa4-n1fyc3`; `main` recebe por PR.
+- **Repositório:** `guilhermesofe/magistratura` (GitHub). Branch: `main` (o ao-vivo do PC puxa dela).
 - **Stack:** Tauri 2 · React 18 · TypeScript · Vite · Tailwind 4 · SQLite (`tauri-plugin-sql`) · three.js (3D).
 - **Comandos:** `npm install`, `npm run tauri dev`, `npm run tauri build`, `npm test` (vitest).
 - Dados do usuário: `verlex.db` + `pdfs/` na pasta de dados do app (`%APPDATA%\br.verlex.app\`), com botão de backup.

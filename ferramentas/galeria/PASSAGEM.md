@@ -54,7 +54,7 @@ Atenção: mudar a malha de um objeto assado exige assá-lo de novo (incluir no 
 - Máxima qualidade gráfica; nunca reduzir modelos/texturas originais sem avisar.
 - Não jogar trabalho fora: melhorar em cima do que existe e guardar versões boas.
 - Fontes confiáveis; não afirmar fatos jurídicos/históricos sem base. Não escrever "para a apostila" nos textos.
-- Salvar no GitHub (branch `ccr-b5a87aa4-n1fyc3`) só versões conferidas.
+- Salvar no GitHub (branch `main`) só versões conferidas.
 
 
 ## 27/11 — Pavilhão II remontado no PC do usuário (sessão local)

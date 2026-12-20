@@ -23,7 +23,7 @@
 - **Mensagem para o Claude do PC (01/12):** `docs/PARA-O-CLAUDE-DO-PC.md` — teto do bake provavelmente anterior às correções de furos; refletores nos lugares dos originais (`refletores_originais.py`); cornija no tom do dourado do teto; Liberdade de volta.
 
 ## Como trabalhamos
-- Revezamento conforme os créditos: **um Claude por vez**, na mesma branch `ccr-b5a87aa4-n1fyc3` (não na `main`). Isto substitui a ideia de branches separadas.
+- Revezamento conforme os créditos: **um Claude por vez**, na `main` (desde 18/12; o ao-vivo puxa da `main`).
 - Ao começar: conferir se não há trabalho local pendente, buscar a versão mais recente e ler `docs/PROJETO.md` e este arquivo.
 - A cada etapa: atualizar este arquivo, commit e push, sem force push. Não esperar o crédito acabar.
 - **Na nuvem:** código, textos, questões e jogos.
@@ -228,7 +228,7 @@ Uso pessoal de estudo.
 - Ícone do app trocado pelo símbolo do Prumo (dourado em fundo escuro, `npx tauri icon`). Títulos de janela, mensagens e pasta de backup dizem Prumo (cofre de senhas segue "Prumo" para não perder logins).
 - Prumo Celular (`celular/`): app Android (Tauri) com avisos da rotina agendados no sistema; APK gerado pelo GitHub Actions (`celular-android.yml`) e publicado na versão "celular". Etapa 2: sincronizar pelo Google Drive.
 - Prumo Celular redesenhado (Newsreader + Instrument Sans, linha do tempo manhã/tarde/noite, modo Editar, tema escuro). CI do APK usa o Android SDK da máquina (setup-android travava nas licenças).
-- Regra: sempre enviar também para a branch do ao-vivo (`ccr-b5a87aa4-n1fyc3-vpz323`).
+- (Substituído em 18/12: o ao-vivo puxa da `main`.)
 
 - Rotina: remédio 9h, trabalho 13h–18h (decisão do usuário, 07/12). Aula 9h30–12h, estudo da noite a partir das 18h.
 
@@ -387,3 +387,8 @@ Uso pessoal de estudo.
 - Ciclo do Intensivo I (RevisaoGuiada): etapas 3+ eram "Percorrer o palácio + prova"; agora "Apostila com a galeria" (10 min) e "Passada rápida na apostila" (5 min), com botão que abre a apostila no Leitor do Prumo. Tirado o `onPalacio` (levava à aba de jogos).
 - Celular: sai o bloco "Palácio da memória · 20h45"; o PC não envia mais `palacio` no resumo (campo continua opcional no tipo); aviso das 20h45 virou "Rever as apostilas da revisão no Leitor".
 - Não testado no app real (a nuvem não roda o Tauri).
+
+## 20/12/2026 — branches
+- Rotina sem o Palácio (40d18a1) passou para a `main` com o OK do usuário.
+- Ele pediu para apagar as branches antigas (ccr-b5a87aa4-n1fyc3, ccr-b5a87aa4-n1fyc3-vpz323, claude/charming-dijkstra-beg6xn, claude/jolly-mccarthy-vu9ycf), todas sem nada fora da `main`. A nuvem não conseguiu apagar (o GitHub recusou, 403); ficou para ele apagar no GitHub.
+- Docs que citavam a branch antiga agora dizem `main`.

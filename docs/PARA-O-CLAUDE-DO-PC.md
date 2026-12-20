@@ -1,6 +1,6 @@
 # Para o Claude do PC: Pavilhão II (01/12, sessão na nuvem)
 
-Leia antes `docs/PASSAGEM.md` e `ferramentas/galeria/PROXIMO-GLB.md`. Branch `ccr-b5a87aa4-n1fyc3`. Faça `git pull` e `git lfs pull`.
+Leia antes `docs/PASSAGEM.md` e `ferramentas/galeria/PROXIMO-GLB.md`. Branch `main`. Faça `git pull` e `git lfs pull`.
 
 ## 0. Primeiro passo (antes de tudo)
 Rode na pasta magistratura e mostre o relatório ao usuário:

@@ -43,7 +43,7 @@ split -b 12000000 -d -a 2 --additional-suffix=.txt all.b64 constitucional-1-part
 Atualizar a lista `arquivo: [...]` em `galerias.html` com o número de partes.
 
 ## Enviar ao GitHub
-`public/galerias/constitucional-1.glb` usa Git LFS. Branch de trabalho: `ccr-b5a87aa4-n1fyc3` (outro Claude na nuvem
+`public/galerias/constitucional-1.glb` usa Git LFS. Branch de trabalho: `main` (outro Claude na nuvem
 também usa esse branch: fazer `git pull --rebase` antes do `git push`).
 
 ## Pendências do Pavilhão II (depois do .glb)
