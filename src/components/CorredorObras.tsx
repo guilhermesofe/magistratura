@@ -352,7 +352,11 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
         grupo.position.set(-c.x, -bb.min.y, -c.z);
         const pivo = new THREE.Group(); pivo.add(grupo);
         pivo.rotation.y = lado * -Math.PI / 2 - giro; // frente para o centro do corredor
-        const tam = new THREE.Box3().setFromObject(pivo).getSize(new THREE.Vector3());
+        let tam = new THREE.Box3().setFromObject(pivo).getSize(new THREE.Vector3());
+        // peça plana (quadro, relevo) com a espessura no eixo errado: gira 90° para ficar DEITADA na parede, nunca de quina
+        if (Math.min(tam.x, tam.z) < 0.2 * Math.max(tam.y, tam.x, tam.z) && tam.z < tam.x) {
+          pivo.rotation.y += -lado * Math.PI / 2; tam = new THREE.Box3().setFromObject(pivo).getSize(new THREE.Vector3());
+        }
         const suporte = new THREE.Group(); suporte.add(pivo);
         // pintura (fina em relação ao tamanho, ou nós .tela/.moldura): pendurada na parede, centro na altura dos olhos (1,60 m)
         const plana = tam.x < 0.2 * Math.max(tam.y, tam.z) || /tela|moldura/i.test(grupo.children.map((c) => c.name).join(' '));

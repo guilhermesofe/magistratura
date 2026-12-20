@@ -429,3 +429,4 @@ Uso pessoal de estudo.
 - Obras de Constitucional dentro do Louvre: posição limitada ao interior revestido (não entram no bloco). Teste: fundos-teste.html?sala=0&obras=1.
 - Corrigido: o piso de tábuas ficava escondido sob o parquet do modelo do Louvre; agora mede a altura do piso do modelo e fica por cima.
 - Louvre: mármore branco mais claro (emissive), tábuas a cada ~5 m em peças inteiras, parquet do modelo removido, esculturas viradas para o centro da galeria e apoiadas no piso novo.
+- Peças planas giradas 90° (Liberdade, obras 600/700) agora ficam deitadas na parede, frente para o centro. Vale para todas as galerias.
