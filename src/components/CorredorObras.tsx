@@ -408,10 +408,12 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
         const pc = pecas.get(`${o.galeria}#${o.obra}`), pg = conteudo.querySelector<HTMLElement>(`[data-pagina="${o.pagina}"]`);
         if (!pc || !pg) continue;
         const yDoc = pg.getBoundingClientRect().top - topoDoc + o.y * pg.clientHeight;
-        pc.grupo.position.z = naSala(yDoc);
+        // galeria revestida: a obra fica dentro do mármore (nunca no bloco nem fora da sala)
+        pc.grupo.position.z = interior ? Math.min(interior.zn - 0.8, Math.max(interior.zf + 0.8, naSala(yDoc))) : naSala(yDoc);
         // com a sala inteira à vista, a obra do trecho que está na tela fica com o holofote forte; as outras em meia luz
         pc.spot.intensity = !salasProntas || (yDoc >= visIni && yDoc <= visFim) ? 90 : 25;
-        pc.grupo.position.x = pc.lado * (larg / 2 - pc.tx / 2 - (pc.plana ? 0.02 : 0.35));
+        const meiaUtil = interior ? (interior.xd - interior.xe) / 2 : larg / 2, cxs = interior ? (interior.xd + interior.xe) / 2 : 0;
+        pc.grupo.position.x = cxs + pc.lado * (meiaUtil - pc.tx / 2 - (pc.plana ? 0.02 : 0.35));
       }
       // câmera deitada (INCL a partir da vertical), olhando para a frente: vê as paredes dos dois lados.
       cam.aspect = w / h;

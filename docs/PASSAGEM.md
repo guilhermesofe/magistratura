@@ -426,3 +426,4 @@ Uso pessoal de estudo.
 - 20/12: mármore das paredes trocado de preto para branco (`marmore` em CorredorObras.tsx). Portal do Louvre enviado (lfs.github.com liberado de novo no ambiente Default).
 - 20/12: mármore por galeria (`MARMORE`): 1 Carrara, 2 branco, 4 preto. Conferido em print.
 - Louvre: mármore branco, moldura escura do portal recolorida em branco, piso de tábuas (só no Louvre; texturas guardadas em public/modelos/superfícies/madeiras). Constitucional = Louvre, só ela; demais matérias giram nas galerias 2 e 4.
+- Obras de Constitucional dentro do Louvre: posição limitada ao interior revestido (não entram no bloco). Teste: fundos-teste.html?sala=0&obras=1.
