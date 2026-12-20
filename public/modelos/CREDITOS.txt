@@ -10,3 +10,4 @@ Créditos dos modelos 3D
 - `Moisés de Michelangelo.glb` (original, 70 MB, do Sketchfab): na galeria de Constitucional, 1º andar, no fim do corredor de entrada, virado para quem entra. Entrou reduzido (250 mil triângulos, texturas 2048 px) e com 2,35 m de altura, como o original.
 - `superfícies/madeiras/painel-*.jpg`: "Victorian Wood Paneling Material", chrisg4919 — Sketchfab, CC-BY 4.0 (texturas reduzidas de 4096 para 2048 px). Em teste nas faces internas das paredes do Louvre.
 - `pedestais/poste-cordao-veludo.glb`: "Grand entrance, a pole with a sign. Gold, velour", Rylae Shylna (risteralline) — Sketchfab, CC-BY 4.0. Guardado como opção (poste com placa e cordão de veludo).
+- `galerias/salas/fundacao-louvre.glb`: "Old Basement Foundation", Air Digital Photogrammetry — Sketchfab, CC-BY 4.0.

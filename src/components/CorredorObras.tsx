@@ -39,6 +39,11 @@ const NA_VITRINE = ["700", "900"];
 const VITRINE = "modelos/vitrines/alternative_display_case";
 // painel de madeira vitoriano nas faces de DENTRO das paredes (teste no Louvre)
 const PAINEL = [true, false, false];
+// fundação (ruína de alicerce) embaixo da galeria
+const FUNDACAO: (string | null)[] = ["galerias/salas/fundacao-louvre", null, null];
+// obras de pé sobre um pedestal de mármore
+const NO_PEDESTAL = ["400"];
+const PEDESTAL = "modelos/pedestais/pedestal-marmore-004";
 const LADO_TABUAS = 5.0; // metros de piso por repetição da textura
 // Portal na entrada (frente da sala, onde a apostila começa), por galeria. Galeria 1 (Louvre): portal de Drapers' Hall (Londres),
 // escaneado por artfletch (Sketchfab, CC-BY 4.0), cópia leve em public/galerias/salas/portal-louvre.glb.
@@ -149,6 +154,9 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
     let mu: ReturnType<typeof prepararMuro> | null = null;
     let portal: THREE.Object3D | null = null;
     const qualPortal = PORTAL[sala % PORTAL.length];
+    let fundacao: THREE.Object3D | null = null;
+    const qualFund = FUNDACAO[sala % FUNDACAO.length];
+    if (qualFund) carregar(qualFund).then((g) => { if (!vivo) return; fundacao = g.scene; comprimento = 0; }).catch(() => {});
     if (qualPortal) carregar(qualPortal).then((g) => { if (!vivo) return; portal = g.scene; comprimento = 0; }).catch(() => {});
     carregar(MUROS[muro % MUROS.length]).then((g) => { if (!vivo) return; mu = prepararMuro(g.scene.clone(true)); comprimento = 0; }).catch(() => {});
     Promise.all([SALAS[sala % SALAS.length]].map((s) => carregar(s).then((g) => prepararSala(g.scene.clone(true), ALTURA_CORTE[sala % ALTURA_CORTE.length], TIRAR[sala % TIRAR.length], TAMPAR[sala % TAMPAR.length], COR_PAREDE[sala % COR_PAREDE.length])).catch(() => null))).then((rs) => {
@@ -255,6 +263,25 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
       const T = xo - xi; // espessura de TODAS as paredes = a dos lados (as pontas não engrossam por cima do hall do modelo)
       const zfo = zfi - T, zno = zni + T;
       interior = { xe: xie, xd: xi, zf: zfi, zn: zni }; caixaFora = { meia: xo, z0: zno + PASSAGEM, z1: zfo - PASSAGEM };
+      // a galeria fica EM CIMA do alicerce de pedra da fundação (foto 3D de um terreno inteiro, em volta)
+      // (centro x -0,84 z -7,13, 10,1 × 9,3 m, girado 18,4°), alinha, estica até o tamanho da galeria e põe o topo das paredes no nível do piso
+      if (fundacao) {
+        const f = fundacao.clone(true); f.position.set(-0.17, 0, 6.93); // centro do fundo do alicerce
+        const gira = new THREE.Group(); gira.add(f); gira.rotation.y = 18.4 * Math.PI / 180;
+        const zA = zno + 0.3, zB = zfo - 0.3, W = xo + 0.3; // o alicerce passa 30 cm da galeria de cada lado
+        const kx = (2 * W) / 10.1, kz = (zA - zB) / 9.3; // o alicerce do tamanho da galeria
+        const estica = new THREE.Group(); estica.add(gira); estica.scale.set(kx, kx, kz); // alicerce exatamente sob as paredes da galeria (estica só no comprimento) estica.position.z = (zA + zB) / 2;
+        estica.updateMatrixWorld(true);
+        // topo do alicerce: o ponto mais alto dentro do retângulo, junto da borda (as paredes de pedra)
+        let topo = -Infinity; const v = new THREE.Vector3();
+        f.traverse((o) => { const m = o as THREE.Mesh; if (!m.isMesh) return; const pos = m.geometry.getAttribute("position");
+          for (let n = 0; n < pos.count; n += 3) { v.fromBufferAttribute(pos, n).applyMatrix4(m.matrixWorld);
+            if (Math.abs(v.x) < W && v.z < zA && v.z > zB && (Math.abs(v.x) > W - 1.2 || v.z > zA - 1.2 || v.z < zB + 1.2)) topo = Math.max(topo, v.y); } });
+        if (!isFinite(topo)) topo = 0;
+        estica.position.y = -topo - 0.01;
+        f.traverse((o) => { const m = o as THREE.Mesh; if (m.isMesh) { m.receiveShadow = true; m.userData.semCorte = true; } });
+        mundo.add(estica);
+      }
       bloco(xi, xo, zno, zfo); bloco(-xo, xie, zno, zfo); // lados, de ponta a ponta
       for (const [z0, z1] of [[zfi, zfo], [zni, zno]]) { bloco(xie, -VAO / 2, z0, z1); bloco(VAO / 2, xi, z0, z1); } // pontas, com a porta aberta
       // portal da entrada: encostado por fora da parede da frente, no meio, na altura das paredes; ele é a entrada (no lugar da passagem da frente)
@@ -341,7 +368,7 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
       fantasma.clear(); mundo.updateMatrixWorld(true);
       const copias: THREE.Mesh[] = [];
       mundo.traverse((o) => {
-        const ms = o as THREE.Mesh; if (!ms.isMesh) return;
+        const ms = o as THREE.Mesh; if (!ms.isMesh || ms.userData.semCorte) return; // terreno da fundação: nunca vira vidro
         const mats = ([] as THREE.Material[]).concat(ms.material);
         for (const m of mats) if (!(m.clippingPlanes ?? []).includes(frente)) { m.clippingPlanes = [...(m.clippingPlanes ?? []), frente]; m.needsUpdate = true; }
         const vid = mats.map((m) => { const c = m.clone(); c.onBeforeCompile = m.onBeforeCompile; c.customProgramCacheKey = m.customProgramCacheKey; c.clippingPlanes = (m.clippingPlanes ?? []).filter((x) => x !== frente).concat(vidro);
@@ -368,7 +395,8 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
     ordem.forEach((o, idx) => {
       const lado = idx % 2 ? 1 : -1;
       const naVitrine = NA_VITRINE.includes(o.obra);
-      Promise.all([carregar(o.galeria), naVitrine ? carregar(VITRINE).catch(() => null) : null]).then(([g, vit]) => {
+      const noPed = NO_PEDESTAL.includes(o.obra);
+      Promise.all([carregar(o.galeria), naVitrine ? carregar(VITRINE).catch(() => null) : null, noPed ? carregar(PEDESTAL).catch(() => null) : null]).then(([g, vit, ped]) => {
         if (!vivo) return;
         const { grupo, vazio, giro } = pecasDaObra(g, o.obra);
         if (vazio) return;
@@ -397,8 +425,20 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
           const bp = new THREE.Box3().setFromObject(pivo); pivo.position.y += (hv - 0.12) - bp.max.y; pivo.position.x -= (bp.min.x + bp.max.x) / 2;
           tam = new THREE.Box3().setFromObject(suporte).getSize(new THREE.Vector3());
         }
+        // relevo sobre pedestal de mármore: o pedestal no chão, a obra de pé em cima, de frente para a linha do meio
+        if (ped) {
+          const pd = ped.scene.clone(true); let bp = new THREE.Box3().setFromObject(pd), sp = bp.getSize(new THREE.Vector3());
+          const altP = 1.0, kp = altP / sp.y; pd.scale.multiplyScalar(kp);
+          const lar = Math.max(tam.x, tam.z) * 0.35, kk = lar / Math.max(sp.x * kp, sp.z * kp); if (kk > 1) { pd.scale.x *= kk; pd.scale.z *= kk; }
+          bp = new THREE.Box3().setFromObject(pd); const cp = bp.getCenter(new THREE.Vector3());
+          pd.position.sub(new THREE.Vector3(cp.x, bp.min.y, cp.z)); suporte.add(pd);
+          pivo.position.y = bp.max.y - bp.min.y;
+          // relevo grande demais: reduz para caber de pé (até 1,8 m acima do pedestal)
+          if (tam.y > 1.8) { const r = 1.8 / tam.y; pivo.scale.multiplyScalar(r); }
+          tam = new THREE.Box3().setFromObject(suporte).getSize(new THREE.Vector3());
+        }
         // pintura (fina em relação ao tamanho, ou nós .tela/.moldura): pendurada na parede, centro na altura dos olhos (1,60 m)
-        const plana = !vit && (tam.x < 0.2 * Math.max(tam.y, tam.z) || /tela|moldura/i.test(grupo.children.map((c) => c.name).join(' ')));
+        const plana = !vit && !ped && (tam.x < 0.2 * Math.max(tam.y, tam.z) || /tela|moldura/i.test(grupo.children.map((c) => c.name).join(' ')));
         suporte.position.x = lado * (LARG / 2 - tam.x / 2 - (plana ? 0.02 : 0.35));
         if (plana) suporte.position.y = Math.max(0.3, 1.6 - tam.y / 2);
         suporte.traverse((m) => { const ms = m as THREE.Mesh; if (ms.isMesh) { ms.castShadow = true; ms.receiveShadow = true; ms.userData.chave = `${o.galeria}#${o.obra}`; } });

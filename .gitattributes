@@ -27,3 +27,4 @@ src-tauri/dic/* -text
 prumo/apostilas/** filter=lfs diff=lfs merge=lfs -text
 ferramentas/galeria/**/*.glb filter=lfs diff=lfs merge=lfs -text
 public/galerias/salas/portal-*.glb filter=lfs diff=lfs merge=lfs -text
+public/galerias/salas/fundacao-*.glb filter=lfs diff=lfs merge=lfs -text
