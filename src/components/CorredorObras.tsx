@@ -24,6 +24,8 @@ const TAMPAR = [true, false, false];
 const COR_PAREDE = [0xa0987d, 0xffffff, 0xffffff];
 // Câmera deitada: inclinação a partir da vertical (0 = olhando reto para baixo), olhando para a frente da galeria.
 // Quanto para dentro da ponta da sala fica o corte do vidro (a parede da frente de cada galeria; a 2 tem o hall de entrada na frente).
+// Galerias em que o muro vira revestimento liso: colado nas paredes de fora, reto, na altura delas e em toda a volta (galeria 1, Louvre).
+const REVESTIR = [true, false, false];
 const CORTE_FRENTE = [0.6, 2.4, 0.6];
 const INCL = 1.12; // mais deitada (20/12, pedido do usuário)
 // Uma galeria para cada disciplina, nesta ordem (quando chegarem mais modelos, cada disciplina ganha a sua; até lá, repete).
@@ -80,7 +82,7 @@ function prepararSala(g: THREE.Object3D, alturaCorte = 0.72, tirar: (nomeDoMater
     for (const mt of ([] as THREE.Material[]).concat(ms.material)) { mt.clippingPlanes = [corte]; mt.side = THREE.DoubleSide;
       // meia luz: a sala escurece (inclusive a luz que vem gravada na textura)
       const mm = mt as THREE.MeshStandardMaterial; if (mm.emissive) mm.emissiveIntensity = (mm.emissiveIntensity ?? 1) * 0.33; if (mm.color) mm.color.multiplyScalar(0.7); } });
-  return { modelo: raizSala, comprimento: t.z, largura: t.x };
+  return { modelo: raizSala, comprimento: t.z, largura: t.x, altura: Math.min(t.y * alturaCorte, PAREDE) };
 }
 
 // Fundo atrás da maquete (imagem em public/galerias/fundos), igual em todas as galerias.
@@ -118,7 +120,7 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
     const chao = new THREE.MeshStandardMaterial({ color: 0xb98a5a, roughness: 0.75 });
     const rodape = new THREE.MeshStandardMaterial({ color: 0x2f3a34, roughness: 0.5 });
     let comprimento = 0;
-    const salas: { modelo: THREE.Group; comprimento: number; largura: number }[] = [];
+    const salas: { modelo: THREE.Group; comprimento: number; largura: number; altura: number }[] = [];
     let larg = LARG; // largura útil da galeria desta apostila
     let salasProntas = false;
     let mu: ReturnType<typeof prepararMuro> | null = null;
@@ -127,6 +129,25 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
       if (!vivo) return; for (const x of rs) if (x) salas.push(x);
       if (salas.length) { salasProntas = true; comprimento = 0; larg = Math.max(2.5, salas[0].largura * 0.85); }
     });
+    // Revestimento: placas lisas com a foto do muro, coladas por fora das quatro paredes, na altura delas; nas pontas, a abertura da porta.
+    const revestir = (muroModelo: THREE.Object3D, s0: { comprimento: number; largura: number; altura: number }) => {
+      let foto: THREE.Texture | null = null;
+      muroModelo.traverse((o) => { const m = (o as THREE.Mesh).material as THREE.MeshStandardMaterial | undefined; if (!foto && m?.map) foto = m.map; });
+      if (!foto) return;
+      const E = 0.12, h = s0.altura, meia = s0.largura / 2, C = s0.comprimento;
+      const placa = (comp: number, x: number, z: number, aoLongo: boolean) => {
+        const t = (foto as THREE.Texture).clone(); t.wrapS = THREE.MirroredRepeatWrapping; t.wrapT = THREE.ClampToEdgeWrapping;
+        t.repeat.set(Math.max(1, comp / (ALT_MURO * 1.6)), 0.92); t.needsUpdate = true; // a faixa de baixo da foto (chão) fica de fora
+        const mat = new THREE.MeshStandardMaterial({ map: t, roughness: 0.95, color: new THREE.Color(1.15, 1.1, 1.05) });
+        const g = aoLongo ? new THREE.BoxGeometry(E, h, comp) : new THREE.BoxGeometry(comp, h, E);
+        const m = new THREE.Mesh(g, mat); m.position.set(x, h / 2, z); m.receiveShadow = true; mundo.add(m);
+      };
+      for (const lado of [-1, 1]) placa(C + 2 * E, lado * (meia + E / 2), -C / 2, true);
+      const ladoPorta = (meia + E - VAO / 2) ; // de cada lado da porta, nas duas pontas
+      for (const zp of [E / 2, -C - E / 2]) for (const lado of [-1, 1]) placa(ladoPorta, lado * (VAO / 2 + ladoPorta / 2), zp, false);
+      // passagens das pontas: também lisas, no mesmo revestimento
+      for (const zc of [PASSAGEM / 2 + E, -C - PASSAGEM / 2 - E]) for (const lado of [-1, 1]) placa(PASSAGEM, lado * (VAO / 2 + E / 2), zc, true);
+    };
     const montarCorredor = (L: number) => {
       mundo.clear(); fantasma.clear(); comprimento = L;
       if (salasProntas) { // uma sala só, com as passagens de muro nas duas pontas
@@ -135,7 +156,7 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
         const muroAtual = mu as ReturnType<typeof prepararMuro> | null;
         const passagem = (z: number) => {
           if (!muroAtual) return;
-          for (const lado of [-1, 1]) { const w = muroAtual.modelo.clone(true); w.scale.z = PASSAGEM / muroAtual.comprimento; w.position.set(lado * (VAO / 2 + muroAtual.espessura / 2), 0, -z); mundo.add(w); }
+          if (!REVESTIR[sala % REVESTIR.length]) for (const lado of [-1, 1]) { const w = muroAtual.modelo.clone(true); w.scale.z = PASSAGEM / muroAtual.comprimento; w.position.set(lado * (VAO / 2 + muroAtual.espessura / 2), 0, -z); mundo.add(w); }
           const piso = new THREE.Mesh(new THREE.BoxGeometry(VAO, 0.1, PASSAGEM), chao); piso.position.set(0, -0.05, -z - PASSAGEM / 2); mundo.add(piso);
         };
         passagem(PASSAGEM * -1);
@@ -143,7 +164,8 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
         const m = s0.modelo.clone(true); m.position.z = 0; mundo.add(m);
         const z = s0.comprimento;
         passagem(z);
-        if (muroAtual) for (const lado of [-1, 1]) for (let zz = 0; zz < z; zz += muroAtual.comprimento) { // muro colado por fora das paredes externas
+        if (muroAtual && REVESTIR[sala % REVESTIR.length]) revestir(muroAtual.modelo, s0);
+        else if (muroAtual) for (const lado of [-1, 1]) for (let zz = 0; zz < z; zz += muroAtual.comprimento) { // muro colado por fora das paredes externas
           const w = muroAtual.modelo.clone(true); w.position.set(lado * (s0.largura / 2 + muroAtual.espessura / 2), 0, -zz); mundo.add(w); }
         marcarParedes();
         return;
