@@ -193,6 +193,7 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
     window.addEventListener("keydown", esc); return () => window.removeEventListener("keydown", esc);
   }, [ligando]);
   const conteudo = useRef<HTMLDivElement>(null);
+  const area = useRef<HTMLDivElement>(null); // apostila + galeria (os fios ligam as duas)
   // Obras desta apostila no corredor ao lado (a nota "🖼" guarda onde cada obra fica)
   const corredor = notas.flatMap((n) => {
     const o = obras3d[cabecalho(n.texto)]; if (!o) return [];
@@ -345,6 +346,19 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
     return () => window.removeEventListener("keydown", tecla);
   }, [onFechar]);
 
+  useEffect(() => {
+    const el = rolagem.current; if (!el) return;
+    let ultimo = 0;
+    const roda = (ev: WheelEvent) => {
+      if (!ev.ctrlKey && !ev.metaKey) return;
+      ev.preventDefault();
+      if (Date.now() - ultimo < 120) return; ultimo = Date.now();
+      setNivel((n) => Math.min(ZOOM.length - 1, Math.max(0, n + (ev.deltaY < 0 ? 1 : -1))));
+    };
+    el.addEventListener("wheel", roda, { passive: false });
+    return () => el.removeEventListener("wheel", roda);
+  }, []);
+
   const escala = ZOOM[nivel];
 
   return createPortal(
@@ -492,13 +506,12 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
           <button onClick={() => setLigando(null)} className="ml-auto text-ink-3 hover:text-ink">Cancelar (Esc)</button>
         </div>
       )}
-      <div ref={rolagem} className="flex-1 overflow-auto">
+      <div ref={area} className="relative flex min-h-0 flex-1 overflow-hidden">
+      <div ref={rolagem} className="min-w-0 flex-1 overflow-auto">
         {erro && <p className="p-8 text-center text-[13px] text-q1">Não foi possível abrir o PDF: {erro}</p>}
         {!doc && !erro && <p className="p-8 text-center text-[13px] text-ink-3">Abrindo…</p>}
         {doc && (
-          <div ref={conteudo} className="relative mx-auto flex w-max flex-col items-center gap-4 py-6 pl-4 pr-4 lg:pr-[460px] xl:pr-[640px]">
-            <Fios raiz={conteudo} fios={fios} arquivo={arquivo.arquivo} />
-            {<CorredorObras sala={sala} raiz={conteudo} rolagem={rolagem} obras={corredor} onNovoNumero={(chave, p) => setLigando({ chave, n: proximoNumero(fios[chave]), p })} />}
+          <div ref={conteudo} className="relative mx-auto flex w-max flex-col items-center gap-4 px-4 py-6">
             {Array.from({ length: doc.numPages }, (_, i) => (
               <Pagina key={i} doc={doc} numero={i + 1} escala={escala} raiz={rolagem} onVisivel={setPagina}
                 marcas={marcas.filter((m) => m.pagina === i + 1)} ferramenta={ferramenta} onMarcar={marcar} onApagar={apagar}
@@ -509,6 +522,12 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
             ))}
           </div>
         )}
+      </div>
+      {/* A galeria fica fora da rolagem: o zoom aumenta só a apostila, e a maquete continua do mesmo tamanho, sempre à vista. */}
+      {doc && <div className="relative hidden w-[400px] shrink-0 lg:block xl:w-[560px]">
+        <CorredorObras sala={sala} raiz={conteudo} rolagem={rolagem} obras={corredor} onNovoNumero={(chave, p) => setLigando({ chave, n: proximoNumero(fios[chave]), p })} />
+      </div>}
+      {doc && <Fios raiz={area} fios={fios} arquivo={arquivo.arquivo} />}
       </div>
       </div>
       {paineis.map((p) => <Quadro key={p} id={p} itemId={arquivo.item_id} onFechar={() => alternarPainel(p)} />)}
