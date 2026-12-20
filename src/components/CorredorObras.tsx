@@ -26,6 +26,9 @@ const COR_PAREDE = [0xa0987d, 0xffffff, 0xffffff];
 // Quanto para dentro da ponta da sala fica o corte do vidro (a parede da frente de cada galeria; a 2 tem o hall de entrada na frente).
 // Galerias revestidas de mármore preto liso por fora (no lugar do muro) e por dentro: reto, na altura das paredes e em toda a volta (todas, 20/12).
 const REVESTIR = [true, true, true];
+// Portal na entrada (frente da sala, onde a apostila começa), por galeria. Galeria 1 (Louvre): portal de Drapers' Hall (Londres),
+// escaneado por artfletch (Sketchfab, CC-BY 4.0), cópia leve em public/galerias/salas/portal-louvre.glb.
+const PORTAL: (string | null)[] = ["galerias/salas/portal-louvre", null, null];
 const CORTE_FRENTE = [0.6, 2.4, 0.6];
 const INCL = 1.12; // mais deitada (20/12, pedido do usuário)
 // Uma galeria para cada disciplina, nesta ordem (quando chegarem mais modelos, cada disciplina ganha a sua; até lá, repete).
@@ -124,6 +127,9 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
     let larg = LARG; // largura útil da galeria desta apostila
     let salasProntas = false;
     let mu: ReturnType<typeof prepararMuro> | null = null;
+    let portal: THREE.Object3D | null = null;
+    const qualPortal = PORTAL[sala % PORTAL.length];
+    if (qualPortal) carregar(qualPortal).then((g) => { if (!vivo) return; portal = g.scene; comprimento = 0; }).catch(() => {});
     carregar(MUROS[muro % MUROS.length]).then((g) => { if (!vivo) return; mu = prepararMuro(g.scene.clone(true)); comprimento = 0; }).catch(() => {});
     Promise.all([SALAS[sala % SALAS.length]].map((s) => carregar(s).then((g) => prepararSala(g.scene.clone(true), ALTURA_CORTE[sala % ALTURA_CORTE.length], TIRAR[sala % TIRAR.length], TAMPAR[sala % TAMPAR.length], COR_PAREDE[sala % COR_PAREDE.length])).catch(() => null))).then((rs) => {
       if (!vivo) return; for (const x of rs) if (x) salas.push(x);
@@ -201,10 +207,19 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
       interior = { xe: xie, xd: xi, zf: zfi, zn: zni }; caixaFora = { meia: xo, z0: zno + PASSAGEM, z1: zfo - PASSAGEM };
       bloco(xi, xo, zno, zfo); bloco(-xo, xie, zno, zfo); // lados, de ponta a ponta
       for (const [z0, z1] of [[zfi, zfo], [zni, zno]]) { bloco(xie, -VAO / 2, z0, z1); bloco(VAO / 2, xi, z0, z1); } // pontas, com a porta aberta
+      // portal da entrada: encostado por fora da parede da frente, no meio, na altura das paredes; ele é a entrada (no lugar da passagem da frente)
+      if (portal) {
+        const pg = new THREE.Group(), pm = (portal as THREE.Object3D).clone(true); pg.add(pm);
+        let bb = new THREE.Box3().setFromObject(pm); const t = bb.getSize(new THREE.Vector3());
+        pm.scale.setScalar(h / t.y); bb = new THREE.Box3().setFromObject(pm); const c = bb.getCenter(new THREE.Vector3()); // na altura das paredes (escolha do usuário, 20/12)
+        pm.position.set(-c.x, -bb.min.y, -bb.min.z); pg.position.z = zno;
+        pg.traverse((o) => { const ms = o as THREE.Mesh; if (ms.isMesh) { ms.castShadow = ms.receiveShadow = true; } });
+        mundo.add(pg);
+      }
       // passagens: blocos maciços encostados na parede da ponta, dos dois lados da porta (sem fresta nas quinas)
-      for (const [z0, z1] of [[zni, zno + PASSAGEM], [zfi, zfo - PASSAGEM]]) { // piso da porta e da passagem
+      for (const [z0, z1] of (portal ? [[zni, zno], [zfi, zfo - PASSAGEM]] : [[zni, zno + PASSAGEM], [zfi, zfo - PASSAGEM]])) { // piso da porta e da passagem
         const pz = new THREE.Mesh(new THREE.BoxGeometry(VAO, 0.1, Math.abs(z1 - z0)), chao); pz.position.set(0, -0.05, (z0 + z1) / 2); pz.receiveShadow = true; mundo.add(pz); }
-      for (const [z0, z1] of [[zno, zno + PASSAGEM], [zfo, zfo - PASSAGEM]]) { bloco(-VAO / 2 - 0.3, -VAO / 2, z0, z1); bloco(VAO / 2, VAO / 2 + 0.3, z0, z1); }
+      for (const [z0, z1] of (portal ? [[zfo, zfo - PASSAGEM]] : [[zno, zno + PASSAGEM], [zfo, zfo - PASSAGEM]])) { bloco(-VAO / 2 - 0.3, -VAO / 2, z0, z1); bloco(VAO / 2, VAO / 2 + 0.3, z0, z1); }
     };
     const montarCorredor = (L: number) => {
       mundo.clear(); fantasma.clear(); interior = null; caixaFora = null; comprimento = L;
