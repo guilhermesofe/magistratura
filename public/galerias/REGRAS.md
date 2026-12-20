@@ -201,3 +201,4 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - (20/12) Peça pequena (placa, documento) nunca voando na parede: vai deitada numa vitrine de vidro no chão (NA_VITRINE: obras 700 e 900; modelo modelos/vitrines/alternative_display_case).
 - (20/12) O Louvre fica EM CIMA da fundação (alicerce de pedra), em qualidade máxima (conjunto todo). Marbury em pedestal.
 - (20/12) Louvre: galeria cobre o alicerce inteiro (desenho do usuário), alicerce preenchido de concreto, piso SEMPRE na altura do solo (mediana do terreno em volta). Mato e árvores não entram na planta da galeria.
+- (20/12) A galeria ao lado da apostila agora é POR DENTRO (GaleriaPorDentro.tsx): sem maquete nem plataforma, anda-se nela (arrastar = olhar, WASD/setas = andar, clique = abrir). Visual das imagens de referência (sala cinza clara, spots no teto, piso claro com reflexo). Galeria ocupa ~metade da tela (apostila menor). A maquete CorredorObras fica guardada como opção.

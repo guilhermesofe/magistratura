@@ -436,3 +436,4 @@ Uso pessoal de estudo.
 - Louvre sobre a fundação (old_basement_foundation, Air Digital Photogrammetry, CC-BY 4.0): public/galerias/salas/fundacao-louvre.glb, sem redução (6,4 mi triângulos, textura 4096). Alicerce centrado e esticado no comprimento sob a galeria; terreno não vira vidro. Marbury (400) em pedestal de mármore.
 - Fundação: escala igual (terreno sem deformar), alicerce centrado sob a galeria inteira (bug: a linha que centralizava estava dentro de um comentário).
 - Fundação: escala min(kx,kz)*0,9; laje de concreto enchendo o alicerce; nível = mediana do solo em volta; terreno cortado acima do piso dentro da planta.
+- Nova GaleriaPorDentro.tsx (1ª pessoa) no lugar da maquete no Leitor; painel 46%/52% da largura. Teste: fundos-teste.html?dentro=1&obras=1.

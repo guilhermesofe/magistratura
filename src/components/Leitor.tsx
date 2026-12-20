@@ -9,7 +9,8 @@ import type { Arquivo, Marcacao, NotaPdf } from "../db";
 import { anotacoesDoItem, citacoesDe, registrarJurisNaApostila, excluirMarcacao, excluirNotaPdf, extrasDoItem, lerArquivo, listarMarcacoes, listarNotasPdf, listarPdfsDaBiblioteca, pdfPorId, salvarMarcacao, salvarNotaPdf, type PdfDaBiblioteca } from "../db";
 import InfoInstrumento from "./InfoInstrumento";
 import { itemFilaPorId, lerPreferencia, salvarPreferencia } from "../db";
-import CorredorObras, { salaDaMateria } from "./CorredorObras";
+import { salaDaMateria } from "./CorredorObras";
+import GaleriaPorDentro from "./GaleriaPorDentro";
 import { CHAVE_FIOS, caminhoDoFio, chaveObra, corDaObra, proximoNumero, type FioObra, type FiosPorObra, cabecalho, cartoesDasObras, pavilhoesDaAula, type NumeroObra, type PavilhaoNaApostila } from "../obrasApostila";
 import { ROTULO_SITUACAO, ROTULO_TIPO, superada } from "../juris";
 import { citacao, partesDaNota, textoSimples, type Citacao } from "../citacao";
@@ -175,7 +176,7 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
   const [ligando, setLigando] = useState<{ chave: string; n: number; p: [number, number, number] } | null>(null);
   useEffect(() => { lerPreferencia(CHAVE_FIOS).then((v) => setFios(JSON.parse(v ?? "{}"))).catch(() => {}); }, []);
   // galeria desta apostila: uma por disciplina (fixa); o muro vem junto com a galeria (MURO_DA_SALA em CorredorObras)
-  const [sala, setSala] = useState(0);
+  const [, setSala] = useState(0);
   useEffect(() => {
     itemFilaPorId(arquivo.item_id).catch(() => null).then((item) => setSala(salaDaMateria(item?.materia ?? "")));
   }, [arquivo.item_id]);
@@ -524,8 +525,9 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
         )}
       </div>
       {/* A galeria fica fora da rolagem: o zoom aumenta só a apostila, e a maquete continua do mesmo tamanho, sempre à vista. */}
-      {doc && <div className="relative hidden w-[480px] shrink-0 lg:block xl:w-[720px]">
-        <CorredorObras sala={sala} raiz={conteudo} rolagem={rolagem} obras={corredor} onNovoNumero={(chave, p) => setLigando({ chave, n: proximoNumero(fios[chave]), p })} />
+      {doc && <div className="relative hidden w-[46%] shrink-0 lg:block xl:w-[52%]">
+        {/* a galeria por dentro (anda-se nela); a maquete CorredorObras fica guardada como opção */}
+        <GaleriaPorDentro obras={corredor} onNovoNumero={(chave, p) => setLigando({ chave, n: proximoNumero(fios[chave]), p })} />
       </div>}
       {doc && <Fios raiz={area} fios={fios} arquivo={arquivo.arquivo} />}
       </div>
