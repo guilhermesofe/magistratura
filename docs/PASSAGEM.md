@@ -423,3 +423,4 @@ Uso pessoal de estudo.
 - 20/12: paredes viraram blocos maciços (`bloco` em revestirDentro); vidro da frente pela face de dentro medida (`interior`). Conferido em print nas 3 galerias + retorno após giro.
 - 20/12: espessura única `T` nas pontas, shader apaga o modelo fora do interior e fora da caixa externa, piso da porta/passagem próprio, enquadramento por `caixaFora`. Conferido em print (frente e girada) nas 3 galerias.
 - 20/12: portal da entrada do Louvre (`PORTAL` em CorredorObras.tsx). Original de 53 MB / 997 mil triângulos ficou só no upload da nuvem: guardar o original em acervo/ no PC (drapers_hall_doorway.glb, Sketchfab artfletch). Cópia: leve.mjs com LIMITE=45000, lockBorder true, error 0.01 (com lockBorder false apareciam buracos pretos).
+- 20/12: mármore das paredes trocado de preto para branco (`marmore` em CorredorObras.tsx). Portal do Louvre enviado (lfs.github.com liberado de novo no ambiente Default).

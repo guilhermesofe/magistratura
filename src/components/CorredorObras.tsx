@@ -24,7 +24,7 @@ const TAMPAR = [true, false, false];
 const COR_PAREDE = [0xa0987d, 0xffffff, 0xffffff];
 // Câmera deitada: inclinação a partir da vertical (0 = olhando reto para baixo), olhando para a frente da galeria.
 // Quanto para dentro da ponta da sala fica o corte do vidro (a parede da frente de cada galeria; a 2 tem o hall de entrada na frente).
-// Galerias revestidas de mármore preto liso por fora (no lugar do muro) e por dentro: reto, na altura das paredes e em toda a volta (todas, 20/12).
+// Galerias revestidas de mármore branco liso por fora (no lugar do muro) e por dentro: reto, na altura das paredes e em toda a volta (todas, 20/12).
 const REVESTIR = [true, true, true];
 // Portal na entrada (frente da sala, onde a apostila começa), por galeria. Galeria 1 (Louvre): portal de Drapers' Hall (Londres),
 // escaneado por artfletch (Sketchfab, CC-BY 4.0), cópia leve em public/galerias/salas/portal-louvre.glb.
@@ -135,15 +135,15 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
       if (!vivo) return; for (const x of rs) if (x) salas.push(x);
       if (salas.length) { salasProntas = true; comprimento = 0; larg = Math.max(2.5, salas[0].largura * 0.85); }
     });
-    // Revestimento: placas lisas de mármore preto (o do projeto, tileable), coladas por fora das quatro paredes, na altura delas;
+    // Revestimento: placas lisas de mármore branco (o do projeto, tileable), coladas por fora das quatro paredes, na altura delas;
     // nas pontas, a abertura da porta; as passagens também.
-    const marmorePreto = new THREE.TextureLoader().load(`${import.meta.env.BASE_URL}${encodeURI("modelos/superfícies/marmores/marmore-preto-4k.jpg")}`);
-    marmorePreto.colorSpace = THREE.SRGBColorSpace; marmorePreto.wrapS = marmorePreto.wrapT = THREE.RepeatWrapping; marmorePreto.anisotropy = 8;
+    const marmore = new THREE.TextureLoader().load(`${import.meta.env.BASE_URL}${encodeURI("modelos/superfícies/marmores/marmore-branco-4k.jpg")}`);
+    marmore.colorSpace = THREE.SRGBColorSpace; marmore.wrapS = marmore.wrapT = THREE.RepeatWrapping; marmore.anisotropy = 8;
     const LADO_TEXTURA = 1.6; // metros de parede por repetição da textura
     const revestir = (s0: { comprimento: number; largura: number; altura: number }) => {
       const E = 0.12, h = s0.altura, meia = s0.largura / 2, C = s0.comprimento;
       const placa = (comp: number, x: number, z: number, aoLongo: boolean) => {
-        const t = marmorePreto.clone(); t.repeat.set(comp / LADO_TEXTURA, h / LADO_TEXTURA); t.needsUpdate = true;
+        const t = marmore.clone(); t.repeat.set(comp / LADO_TEXTURA, h / LADO_TEXTURA); t.needsUpdate = true;
         const mat = new THREE.MeshStandardMaterial({ map: t, roughness: 0.3, metalness: 0.05 }); // mármore polido
         const g = aoLongo ? new THREE.BoxGeometry(E, h, comp) : new THREE.BoxGeometry(comp, h, E);
         const m = new THREE.Mesh(g, mat); m.position.set(x, h / 2, z); m.receiveShadow = true; mundo.add(m);
@@ -153,7 +153,7 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
       // passagens das pontas: também lisas, no mesmo revestimento
       void placa; // as passagens também são blocos maciços (revestirDentro)
     };
-    // Por dentro: placas lisas de mármore preto na frente de cada parede, na parte mais saliente dela (cobre os nichos dos quadros tirados).
+    // Por dentro: placas lisas de mármore branco na frente de cada parede, na parte mais saliente dela (cobre os nichos dos quadros tirados).
     // A posição de cada parede é medida com raios do meio da sala até ela, a 1,2 m do piso (acima dos bancos).
     const revestirDentro = (modeloSala: THREE.Object3D, s0: { comprimento: number; largura: number; altura: number }) => {
       modeloSala.updateMatrixWorld(true);
@@ -173,7 +173,7 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
       const zf = zs.fundo != null ? -C / 2 - zs.fundo + E / 2 + 0.01 : -C + 0.3, zn = zs.frente != null ? -C / 2 + zs.frente - E / 2 - 0.01 : -0.3;
       const placa = (larg: number, x: number, z: number, aoLongo: boolean) => {
         if (larg <= 0.01) return;
-        const t = marmorePreto.clone(); t.repeat.set(larg / LADO_TEXTURA, h / LADO_TEXTURA); t.needsUpdate = true;
+        const t = marmore.clone(); t.repeat.set(larg / LADO_TEXTURA, h / LADO_TEXTURA); t.needsUpdate = true;
         const g = aoLongo ? new THREE.BoxGeometry(E, h, larg) : new THREE.BoxGeometry(larg, h, E);
         const pm = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ map: t, roughness: 0.3, metalness: 0.05 })); pm.position.set(x, h / 2, z); pm.receiveShadow = true; mundo.add(pm);
       };
@@ -193,11 +193,11 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
         mat.customProgramCacheKey = () => cod; mat.needsUpdate = true;
       };
       modeloSala.traverse((o) => { const ms = o as THREE.Mesh; if (ms.isMesh) ([] as THREE.Material[]).concat(ms.material).forEach(furo); });
-      // paredes MACIÇAS: cada parede é um bloco só de mármore preto, da face de dentro até a de fora (12 cm além da sala), topo fechado
+      // paredes MACIÇAS: cada parede é um bloco só de mármore branco, da face de dentro até a de fora (12 cm além da sala), topo fechado
       void placa;
       const bloco = (x0: number, x1: number, z0: number, z1: number) => {
         const lx = Math.abs(x1 - x0), lz = Math.abs(z1 - z0); if (lx < 0.01 || lz < 0.01) return;
-        const t = marmorePreto.clone(); t.repeat.set(Math.max(lx, lz) / LADO_TEXTURA, h / LADO_TEXTURA); t.needsUpdate = true;
+        const t = marmore.clone(); t.repeat.set(Math.max(lx, lz) / LADO_TEXTURA, h / LADO_TEXTURA); t.needsUpdate = true;
         const b = new THREE.Mesh(new THREE.BoxGeometry(lx, h, lz), new THREE.MeshStandardMaterial({ map: t, roughness: 0.3, metalness: 0.05 }));
         b.position.set((x0 + x1) / 2, h / 2, (z0 + z1) / 2); b.castShadow = b.receiveShadow = true; mundo.add(b);
       };
