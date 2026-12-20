@@ -428,3 +428,4 @@ Uso pessoal de estudo.
 - Louvre: mármore branco, moldura escura do portal recolorida em branco, piso de tábuas (só no Louvre; texturas guardadas em public/modelos/superfícies/madeiras). Constitucional = Louvre, só ela; demais matérias giram nas galerias 2 e 4.
 - Obras de Constitucional dentro do Louvre: posição limitada ao interior revestido (não entram no bloco). Teste: fundos-teste.html?sala=0&obras=1.
 - Corrigido: o piso de tábuas ficava escondido sob o parquet do modelo do Louvre; agora mede a altura do piso do modelo e fica por cima.
+- Louvre: mármore branco mais claro (emissive), tábuas a cada ~5 m em peças inteiras, parquet do modelo removido, esculturas viradas para o centro da galeria e apoiadas no piso novo.

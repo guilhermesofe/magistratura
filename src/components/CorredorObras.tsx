@@ -32,7 +32,7 @@ const MARMORE = ["marmore-branco-4k", "marmore-branco-4k", "marmore-preto-4k"]; 
 // Piso próprio por galeria (por cima do piso do modelo): Louvre = tábuas de madeira (public/modelos/superfícies/madeiras, enviadas pelo usuário em 20/12).
 // null = piso do próprio modelo. As tábuas ficam guardadas como opção para outras galerias.
 const PISO: ("tabuas" | null)[] = ["tabuas", null, null];
-const LADO_TABUAS = 2.0; // metros de piso por repetição da textura
+const LADO_TABUAS = 5.0; // metros de piso por repetição da textura
 // Portal na entrada (frente da sala, onde a apostila começa), por galeria. Galeria 1 (Louvre): portal de Drapers' Hall (Londres),
 // escaneado por artfletch (Sketchfab, CC-BY 4.0), cópia leve em public/galerias/salas/portal-louvre.glb.
 const PORTAL: (string | null)[] = ["galerias/salas/portal-louvre", null, null];
@@ -151,13 +151,16 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
     // Revestimento: placas lisas de mármore branco (o do projeto, tileable), coladas por fora das quatro paredes, na altura delas;
     // nas pontas, a abertura da porta; as passagens também.
     const marmore = new THREE.TextureLoader().load(`${import.meta.env.BASE_URL}${encodeURI(`modelos/superfícies/marmores/${MARMORE[sala % MARMORE.length]}.jpg`)}`);
+    // mármore branco: brilho próprio (a textura no emissive) para ficar BRANCO, não cinza, com a luz fraca da maquete
+    const branco = MARMORE[sala % MARMORE.length].includes("branco");
+    const matMarmore = (t: THREE.Texture) => new THREE.MeshStandardMaterial({ map: t, roughness: 0.3, metalness: 0.05, ...(branco ? { emissive: 0xffffff, emissiveMap: t, emissiveIntensity: 0.55 } : {}) });
     marmore.colorSpace = THREE.SRGBColorSpace; marmore.wrapS = marmore.wrapT = THREE.RepeatWrapping; marmore.anisotropy = 8;
     const LADO_TEXTURA = 1.6; // metros de parede por repetição da textura
     const revestir = (s0: { comprimento: number; largura: number; altura: number }) => {
       const E = 0.12, h = s0.altura, meia = s0.largura / 2, C = s0.comprimento;
       const placa = (comp: number, x: number, z: number, aoLongo: boolean) => {
         const t = marmore.clone(); t.repeat.set(comp / LADO_TEXTURA, h / LADO_TEXTURA); t.needsUpdate = true;
-        const mat = new THREE.MeshStandardMaterial({ map: t, roughness: 0.3, metalness: 0.05 }); // mármore polido
+        const mat = matMarmore(t); // mármore polido
         const g = aoLongo ? new THREE.BoxGeometry(E, h, comp) : new THREE.BoxGeometry(comp, h, E);
         const m = new THREE.Mesh(g, mat); m.position.set(x, h / 2, z); m.receiveShadow = true; mundo.add(m);
       };
@@ -188,15 +191,26 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
         if (larg <= 0.01) return;
         const t = marmore.clone(); t.repeat.set(larg / LADO_TEXTURA, h / LADO_TEXTURA); t.needsUpdate = true;
         const g = aoLongo ? new THREE.BoxGeometry(E, h, larg) : new THREE.BoxGeometry(larg, h, E);
-        const pm = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ map: t, roughness: 0.3, metalness: 0.05 })); pm.position.set(x, h / 2, z); pm.receiveShadow = true; mundo.add(pm);
+        const pm = new THREE.Mesh(g, matMarmore(t)); pm.position.set(x, h / 2, z); pm.receiveShadow = true; mundo.add(pm);
       };
       const F = 0.12, meia = s0.largura / 2;
       // as paredes agora são os blocos de mármore: do modelo fica só o que está DENTRO da sala (piso, bancos...);
       // as paredes antigas e as portas das pontas somem (a porta é só abertura). O piso fica.
       const ix0 = xe - E / 2 + 0.005, ix1 = xd + E / 2 - 0.005, iz0 = zf - E / 2 + 0.005, iz1 = zn + E / 2 - 0.005;
       const ox = Math.max(meia + F, xd + E / 2 + 0.2), T0 = ox - (xd + E / 2), oz0 = zf - E / 2 - T0, oz1 = zn + E / 2 + T0;
+      // galeria com piso próprio (tábuas): o piso do modelo (parquet) SAI; só o novo fica
+      let topo = 0;
+      if (PISO[sala % PISO.length]) {
+        modeloSala.updateMatrixWorld(true);
+        const rc = new THREE.Raycaster();
+        for (const fx of [0.25, 0.75]) for (const fz of [0.3, 0.7]) {
+          rc.set(new THREE.Vector3(xe + (xd - xe) * fx, 1.5, zf + (zn - zf) * fz), new THREE.Vector3(0, -1, 0));
+          for (const h of rc.intersectObject(modeloSala, true)) if (h.point.y < 0.5) { topo = Math.max(topo, h.point.y); break; }
+        }
+      }
+      const semPiso = PISO[sala % PISO.length] ? `if (vMundo.y < ${(topo + 0.01).toFixed(3)}) discard; ` : "";
       const furo = (mat: THREE.Material) => {
-        const cod = `if (abs(vMundo.x) > ${ox.toFixed(3)} || vMundo.z < ${oz0.toFixed(3)} || vMundo.z > ${oz1.toFixed(3)}) discard; if (vMundo.y > 0.05 && (vMundo.x < ${ix0.toFixed(3)} || vMundo.x > ${ix1.toFixed(3)} || vMundo.z < ${iz0.toFixed(3)} || vMundo.z > ${iz1.toFixed(3)})) discard;`;
+        const cod = semPiso + `if (abs(vMundo.x) > ${ox.toFixed(3)} || vMundo.z < ${oz0.toFixed(3)} || vMundo.z > ${oz1.toFixed(3)}) discard; if (vMundo.y > 0.05 && (vMundo.x < ${ix0.toFixed(3)} || vMundo.x > ${ix1.toFixed(3)} || vMundo.z < ${iz0.toFixed(3)} || vMundo.z > ${iz1.toFixed(3)})) discard;`;
         mat.onBeforeCompile = (sh) => {
           sh.vertexShader = sh.vertexShader.replace("#include <common>", "#include <common>\nvarying vec3 vMundo;")
             .replace("#include <project_vertex>", "#include <project_vertex>\nvMundo = (modelMatrix * vec4(transformed, 1.0)).xyz;");
@@ -211,7 +225,7 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
       const bloco = (x0: number, x1: number, z0: number, z1: number) => {
         const lx = Math.abs(x1 - x0), lz = Math.abs(z1 - z0); if (lx < 0.01 || lz < 0.01) return;
         const t = marmore.clone(); t.repeat.set(Math.max(lx, lz) / LADO_TEXTURA, h / LADO_TEXTURA); t.needsUpdate = true;
-        const b = new THREE.Mesh(new THREE.BoxGeometry(lx, h, lz), new THREE.MeshStandardMaterial({ map: t, roughness: 0.3, metalness: 0.05 }));
+        const b = new THREE.Mesh(new THREE.BoxGeometry(lx, h, lz), matMarmore(t));
         b.position.set((x0 + x1) / 2, h / 2, (z0 + z1) / 2); b.castShadow = b.receiveShadow = true; mundo.add(b);
       };
       const xi = xd + E / 2, xo = Math.max(meia + F, xi + 0.2), xie = xe - E / 2, zfi = zf - E / 2, zni = zn + E / 2;
@@ -229,7 +243,7 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
         // as laterais e o fundo escuros do escaneamento ficam dentro de um bloco do mesmo mármore das paredes; a fachada fica à mostra
         { const bb2 = new THREE.Box3().setFromObject(pm), t2 = bb2.getSize(new THREE.Vector3()), prof = t2.z * 0.3, lx = t2.x + 0.04;
           const tx = marmore.clone(); tx.repeat.set(lx / LADO_TEXTURA, h / LADO_TEXTURA); tx.needsUpdate = true;
-          const caixa = new THREE.Mesh(new THREE.BoxGeometry(lx, h, prof), new THREE.MeshStandardMaterial({ map: tx, roughness: 0.3, metalness: 0.05 }));
+          const caixa = new THREE.Mesh(new THREE.BoxGeometry(lx, h, prof), matMarmore(tx));
           caixa.position.set(0, h / 2, prof / 2); caixa.castShadow = caixa.receiveShadow = true; pg.add(caixa); }
         // a moldura escura do escaneamento (pilares marrons dos lados e base preta) fica no tom do mármore branco; a porta e a grade (no meio) não mudam
         const bbP = new THREE.Box3().setFromObject(pm), meiaP = (bbP.max.x - bbP.min.x) / 2;
@@ -250,29 +264,23 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
       // passagens: blocos maciços encostados na parede da ponta, dos dois lados da porta (sem fresta nas quinas)
       const pisoM = PISO[sala % PISO.length];
       const carregaT = (arq: string, cor = false) => { const t = new THREE.TextureLoader().load(`${import.meta.env.BASE_URL}${encodeURI(`modelos/superfícies/madeiras/${arq}`)}`);
-        t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = 8; if (cor) t.colorSpace = THREE.SRGBColorSpace; return t; };
+        t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = 16; if (cor) t.colorSpace = THREE.SRGBColorSpace; return t; };
       const tab = pisoM ? { cor: carregaT("tabuas-cor.jpg", true), orm: carregaT("tabuas-orm.jpg"), normal: carregaT("tabuas-normal.png") } : null;
       const matPiso = (lx: number, lz: number) => {
         if (!tab) return chao;
-        const rep = (t: THREE.Texture) => { const c = t.clone(); c.repeat.set(lx / LADO_TABUAS, lz / LADO_TABUAS); c.needsUpdate = true; return c; };
+        const rep = (t: THREE.Texture) => { const c = t.clone(); c.repeat.set(Math.max(1, Math.round(lx / LADO_TABUAS)), Math.max(1, Math.round(lz / LADO_TABUAS))); c.needsUpdate = true; return c; };
         return new THREE.MeshStandardMaterial({ map: rep(tab.cor), roughnessMap: rep(tab.orm), aoMap: rep(tab.orm), normalMap: rep(tab.normal), roughness: 1, metalness: 0 });
       };
       if (pisoM) { // piso de tábuas da sala, por cima do piso do modelo (acha a altura do piso dele e fica 1 cm acima)
         const lx = xi - xie, lz = zni - zfi;
-        modeloSala.updateMatrixWorld(true);
-        const rc = new THREE.Raycaster(); let topo = 0;
-        for (const fx of [0.25, 0.75]) for (const fz of [0.3, 0.7]) {
-          rc.set(new THREE.Vector3(xie + lx * fx, 1.5, zfi + lz * fz), new THREE.Vector3(0, -1, 0));
-          for (const h of rc.intersectObject(modeloSala, true)) if (h.point.y < 0.5) { topo = Math.max(topo, h.point.y); break; }
-        }
-        const pi = new THREE.Mesh(new THREE.BoxGeometry(lx, 0.02, lz), matPiso(lx, lz)); pi.position.set((xi + xie) / 2, topo + 0.02, (zni + zfi) / 2); pi.receiveShadow = true; mundo.add(pi);
+        const pi = new THREE.Mesh(new THREE.BoxGeometry(lx, 0.02, lz), matPiso(lx, lz)); pi.position.set((xi + xie) / 2, topo + 0.02, (zni + zfi) / 2); pisoY = topo + 0.03; pi.receiveShadow = true; mundo.add(pi);
       }
       for (const [z0, z1] of (portal ? [[zni, zno], [zfi, zfo - PASSAGEM]] : [[zni, zno + PASSAGEM], [zfi, zfo - PASSAGEM]])) { // piso da porta e da passagem
         const pz = new THREE.Mesh(new THREE.BoxGeometry(VAO, 0.1, Math.abs(z1 - z0)), matPiso(VAO, Math.abs(z1 - z0))); pz.position.set(0, -0.05, (z0 + z1) / 2); pz.receiveShadow = true; mundo.add(pz); }
       for (const [z0, z1] of (portal ? [[zfo, zfo - PASSAGEM]] : [[zno, zno + PASSAGEM], [zfo, zfo - PASSAGEM]])) { bloco(-VAO / 2 - 0.3, -VAO / 2, z0, z1); bloco(VAO / 2, VAO / 2 + 0.3, z0, z1); }
     };
     const montarCorredor = (L: number) => {
-      mundo.clear(); fantasma.clear(); interior = null; caixaFora = null; comprimento = L;
+      mundo.clear(); fantasma.clear(); pisoY = 0; interior = null; caixaFora = null; comprimento = L;
       if (salasProntas) { // uma sala só, com as passagens de muro nas duas pontas
         // uma galeria por apostila: o mesmo modelo segue do início ao fim; o muro da apostila fica nas duas pontas (ligação com a anterior e a próxima)
         const s0 = salas[0];
@@ -303,6 +311,7 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
     // (parede da ponta, muro, passagem) é desenhado como vidro; o resto, normal. Assim as obras ficam sempre à vista.
     const frente = new THREE.Plane(), vidro = new THREE.Plane();
     const fantasma = new THREE.Group(); cena.add(fantasma);
+    let pisoY = 0; // altura do piso de tábuas (as obras ficam apoiadas nele)
     let interior: { xe: number; xd: number; zf: number; zn: number } | null = null;
     let caixaFora: { meia: number; z0: number; z1: number } | null = null; // a sala revestida inteira, com as passagens (enquadramento) // faces de dentro das paredes (medidas)
     const marcarParedes = () => {
@@ -419,7 +428,14 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
         // com a sala inteira à vista, a obra do trecho que está na tela fica com o holofote forte; as outras em meia luz
         pc.spot.intensity = !salasProntas || (yDoc >= visIni && yDoc <= visFim) ? 90 : 25;
         const meiaUtil = interior ? (interior.xd - interior.xe) / 2 : larg / 2, cxs = interior ? (interior.xd + interior.xe) / 2 : 0;
+        if (!pc.plana) pc.grupo.position.y = pisoY;
         pc.grupo.position.x = cxs + pc.lado * (meiaUtil - pc.tx / 2 - (pc.plana ? 0.02 : 0.35));
+        // esculturas: sempre viradas para o centro (epicentro) da galeria; quadros seguem rentes à parede
+        if (!pc.plana) {
+          const ccx = interior ? (interior.xe + interior.xd) / 2 : 0, ccz = interior ? (interior.zf + interior.zn) / 2 : -L / 2;
+          const dx = ccx - pc.grupo.position.x, dz = ccz - pc.grupo.position.z;
+          pc.grupo.rotation.y = Math.atan2(dx, dz) - Math.atan2(-pc.lado, 0);
+        }
       }
       // câmera deitada (INCL a partir da vertical), olhando para a frente: vê as paredes dos dois lados.
       cam.aspect = w / h;
