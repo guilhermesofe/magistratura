@@ -180,3 +180,4 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Arrastar sobre a maquete gira a vista em volta da sala (sem passar abaixo do piso nem virar de cabeça para baixo). A roda do mouse continua rolando a apostila. Clique sem arrastar abre a obra.
 - Sem buracos onde estavam os quadros tirados (20/12): cada lugar ganha um painel liso no tom da parede (`TAMPAR`/`COR_PAREDE` em CorredorObras.tsx). Vale para qualquer galeria de onde se tirem peças da parede.
 - Meia luz um pouco mais clara (20/12): luz ambiente 0,6, luz geral 0,45, cor dos materiais da sala ×0,7 e luz gravada ×0,33. O holofote da obra do trecho visível (90) continua bem mais forte que o das outras (25).
+- Fundo atrás da maquete (20/12, escolha do usuário): penumbra de museu (`public/galerias/fundos/fundo-3.jpg`, `FUNDO = 3` em CorredorObras.tsx), igual em todas as galerias.
