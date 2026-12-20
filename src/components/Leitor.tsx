@@ -524,7 +524,7 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
         )}
       </div>
       {/* A galeria fica fora da rolagem: o zoom aumenta só a apostila, e a maquete continua do mesmo tamanho, sempre à vista. */}
-      {doc && <div className="relative hidden w-[400px] shrink-0 lg:block xl:w-[560px]">
+      {doc && <div className="relative hidden w-[480px] shrink-0 lg:block xl:w-[720px]">
         <CorredorObras sala={sala} raiz={conteudo} rolagem={rolagem} obras={corredor} onNovoNumero={(chave, p) => setLigando({ chave, n: proximoNumero(fios[chave]), p })} />
       </div>}
       {doc && <Fios raiz={area} fios={fios} arquivo={arquivo.arquivo} />}

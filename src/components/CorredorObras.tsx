@@ -425,7 +425,7 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
   }, [chaves, raiz, rolagem, muro, sala]);
 
   return (
-    <div className="pointer-events-none absolute right-0 top-0 hidden h-full w-[380px] lg:block xl:w-[540px]">
+    <div className="pointer-events-none absolute right-0 top-0 hidden h-full w-[460px] lg:block xl:w-[700px]">
       <div ref={caixa} className="pointer-events-auto sticky top-0 h-[calc(100vh-120px)] w-full cursor-grab overflow-hidden rounded-lg bg-cover bg-center active:cursor-grabbing" title="Clique numa obra para abri-la"
         style={{ backgroundImage: `url(${import.meta.env.BASE_URL}galerias/fundos/fundo-${fundo}.jpg)` }}>
         {obras.flatMap((o) => o.numeros.map((nn) => (
