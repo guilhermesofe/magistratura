@@ -437,3 +437,4 @@ Uso pessoal de estudo.
 - Fundação: escala igual (terreno sem deformar), alicerce centrado sob a galeria inteira (bug: a linha que centralizava estava dentro de um comentário).
 - Fundação: escala min(kx,kz)*0,9; laje de concreto enchendo o alicerce; nível = mediana do solo em volta; terreno cortado acima do piso dentro da planta.
 - Nova GaleriaPorDentro.tsx (1ª pessoa) no lugar da maquete no Leitor; painel 46%/52% da largura. Teste: fundos-teste.html?dentro=1&obras=1.
+- CorredorObras.tsx removido; GaleriaPorDentro com sanca (RectAreaLight + fita), Reflector no piso. Teste: fundos-teste.html?obras=1.
