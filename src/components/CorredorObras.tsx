@@ -23,7 +23,9 @@ const TIRAR: ((nomeDoMaterial: string) => boolean)[] = [
 const TAMPAR = [true, false, false];
 const COR_PAREDE = [0xa0987d, 0xffffff, 0xffffff];
 // Câmera deitada: inclinação a partir da vertical (0 = olhando reto para baixo), olhando para a frente da galeria.
-const INCL = 0.95;
+// Quanto para dentro da ponta da sala fica o corte do vidro (a parede da frente de cada galeria; a 2 tem o hall de entrada na frente).
+const CORTE_FRENTE = [0.6, 2.4, 0.6];
+const INCL = 1.12; // mais deitada (20/12, pedido do usuário)
 // Uma galeria para cada disciplina, nesta ordem (quando chegarem mais modelos, cada disciplina ganha a sua; até lá, repete).
 export const MATERIAS = ["Direito Constitucional", "Direito Civil", "Direito Processual Penal", "Direito Penal", "Direito Processual Civil", "Direito Administrativo",
   "Direito Tributário", "Direito Empresarial", "Direito Financeiro", "Direito Ambiental", "Direito Econômico", "Direito Internacional", "Direito Previdenciário"];
@@ -126,7 +128,7 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
       if (salas.length) { salasProntas = true; comprimento = 0; larg = Math.max(2.5, salas[0].largura * 0.85); }
     });
     const montarCorredor = (L: number) => {
-      mundo.clear(); comprimento = L;
+      mundo.clear(); fantasma.clear(); comprimento = L;
       if (salasProntas) { // uma sala só, com as passagens de muro nas duas pontas
         // uma galeria por apostila: o mesmo modelo segue do início ao fim; o muro da apostila fica nas duas pontas (ligação com a anterior e a próxima)
         const s0 = salas[0];
@@ -143,6 +145,7 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
         passagem(z);
         if (muroAtual) for (const lado of [-1, 1]) for (let zz = 0; zz < z; zz += muroAtual.comprimento) { // muro colado por fora das paredes externas
           const w = muroAtual.modelo.clone(true); w.position.set(lado * (s0.largura / 2 + muroAtual.espessura / 2), 0, -zz); mundo.add(w); }
+        marcarParedes();
         return;
       }
       const piso = new THREE.Mesh(new THREE.BoxGeometry(LARG, 0.12, L), chao); piso.position.set(0, -0.06, -L / 2); piso.receiveShadow = true; mundo.add(piso);
@@ -150,6 +153,30 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
         const p = new THREE.Mesh(new THREE.BoxGeometry(0.24, PAREDE, L), parede); p.position.set(x, PAREDE / 2, -L / 2); p.castShadow = p.receiveShadow = true; mundo.add(p);
         const rd = new THREE.Mesh(new THREE.BoxGeometry(0.05, 0.18, L), rodape); rd.position.set(x + (x < 0 ? 0.145 : -0.145), 0.09, -L / 2); mundo.add(rd);
       }
+    };
+    // Parede na frente da câmera: um plano vertical, virado para a câmera, separa a frente da sala. O que fica entre a câmera e a sala
+    // (parede da ponta, muro, passagem) é desenhado como vidro; o resto, normal. Assim as obras ficam sempre à vista.
+    const frente = new THREE.Plane(), vidro = new THREE.Plane();
+    const fantasma = new THREE.Group(); cena.add(fantasma);
+    const marcarParedes = () => {
+      fantasma.clear(); mundo.updateMatrixWorld(true);
+      const copias: THREE.Mesh[] = [];
+      mundo.traverse((o) => {
+        const ms = o as THREE.Mesh; if (!ms.isMesh) return;
+        const mats = ([] as THREE.Material[]).concat(ms.material);
+        for (const m of mats) if (!(m.clippingPlanes ?? []).includes(frente)) { m.clippingPlanes = [...(m.clippingPlanes ?? []), frente]; m.needsUpdate = true; }
+        const vid = mats.map((m) => { const c = m.clone(); c.clippingPlanes = (m.clippingPlanes ?? []).filter((x) => x !== frente).concat(vidro);
+          Object.assign(c, { transparent: true, opacity: 0.14, depthWrite: false }); return c; });
+        const c = new THREE.Mesh(ms.geometry, vid.length === 1 ? vid[0] : vid); c.matrixAutoUpdate = false; c.matrix.copy(ms.matrixWorld); c.renderOrder = 2;
+        copias.push(c);
+      });
+      for (const c of copias) fantasma.add(c);
+    };
+    const transparencia = (L: number, meia: number) => {
+      const d = new THREE.Vector3(cam.position.x, 0, cam.position.z + L / 2); if (d.lengthSq() < 1e-6) return; d.normalize();
+      const metade = Math.abs(d.x) * meia + Math.abs(d.z) * (L / 2);
+      const corte = metade - CORTE_FRENTE[sala % CORTE_FRENTE.length] - d.z * (L / 2); // um pouco para dentro da parede da frente (d·centro = −d.z·L/2)
+      frente.set(d.clone().negate(), corte); vidro.set(d, -corte);
     };
     const pecas = new Map<string, { grupo: THREE.Group; altura: number; lado: number; tx: number; plana: boolean; spot: THREE.SpotLight }>();
     const alvos: THREE.Object3D[] = [];
@@ -259,6 +286,7 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
         // centraliza a sala no painel (a ponta de perto fica maior que a de longe): desloca o quadro, sem mexer na câmera
         let y0 = 1, y1 = -1; for (const c of cantos) { v.copy(c).project(cam); y0 = Math.min(y0, v.y); y1 = Math.max(y1, v.y); }
         cam.setViewOffset(w, h, 0, (-(y0 + y1) / 2) * h / 2, w, h);
+        transparencia(L, salas[0].largura / 2);
       } else {
         // antes da sala carregar: corredor simples que segue o meio da tela (1 px = 1 px de apostila no meio)
         cam.clearViewOffset();

@@ -182,3 +182,4 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Meia luz um pouco mais clara (20/12): luz ambiente 0,6, luz geral 0,45, cor dos materiais da sala ×0,7 e luz gravada ×0,33. O holofote da obra do trecho visível (90) continua bem mais forte que o das outras (25).
 - Fundo atrás da maquete (20/12, escolha do usuário): penumbra de museu (`public/galerias/fundos/fundo-3.jpg`, `FUNDO = 3` em CorredorObras.tsx), igual em todas as galerias.
 - Zoom do PDF aumenta só a apostila; a galeria ao lado fica sempre do mesmo tamanho e à vista (20/12, pedido do usuário).
+- Câmera da maquete mais deitada (INCL 1,12) e a parede na frente da câmera (ponta da sala, muro, passagem) sempre em vidro, para mostrar melhor as obras (20/12, pedido do usuário). Corte por galeria em `CORTE_FRENTE`; acompanha o giro da maquete.
