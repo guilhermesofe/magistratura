@@ -26,6 +26,8 @@ const COR_PAREDE = [0xa0987d, 0xffffff, 0xffffff];
 // Quanto para dentro da ponta da sala fica o corte do vidro (a parede da frente de cada galeria; a 2 tem o hall de entrada na frente).
 // Galerias revestidas de mármore branco liso por fora (no lugar do muro) e por dentro: reto, na altura das paredes e em toda a volta (todas, 20/12).
 const REVESTIR = [true, true, true];
+// Mármore das paredes por galeria (escolha do usuário, 20/12): 1 Louvre = cinza Carrara; 2 branca moderna = branco; 4 tijolo e madeira = preto.
+const MARMORE = ["marmore-cinza-2k", "marmore-branco-4k", "marmore-preto-4k"];
 // Portal na entrada (frente da sala, onde a apostila começa), por galeria. Galeria 1 (Louvre): portal de Drapers' Hall (Londres),
 // escaneado por artfletch (Sketchfab, CC-BY 4.0), cópia leve em public/galerias/salas/portal-louvre.glb.
 const PORTAL: (string | null)[] = ["galerias/salas/portal-louvre", null, null];
@@ -137,7 +139,7 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
     });
     // Revestimento: placas lisas de mármore branco (o do projeto, tileable), coladas por fora das quatro paredes, na altura delas;
     // nas pontas, a abertura da porta; as passagens também.
-    const marmore = new THREE.TextureLoader().load(`${import.meta.env.BASE_URL}${encodeURI("modelos/superfícies/marmores/marmore-branco-4k.jpg")}`);
+    const marmore = new THREE.TextureLoader().load(`${import.meta.env.BASE_URL}${encodeURI(`modelos/superfícies/marmores/${MARMORE[sala % MARMORE.length]}.jpg`)}`);
     marmore.colorSpace = THREE.SRGBColorSpace; marmore.wrapS = marmore.wrapT = THREE.RepeatWrapping; marmore.anisotropy = 8;
     const LADO_TEXTURA = 1.6; // metros de parede por repetição da textura
     const revestir = (s0: { comprimento: number; largura: number; altura: number }) => {
