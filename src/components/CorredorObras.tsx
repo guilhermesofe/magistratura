@@ -266,17 +266,18 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
       // a galeria fica EM CIMA do alicerce de pedra da fundação (foto 3D de um terreno inteiro, em volta)
       // (centro x -0,84 z -7,13, 10,1 × 9,3 m, girado 18,4°), alinha, estica até o tamanho da galeria e põe o topo das paredes no nível do piso
       if (fundacao) {
-        const f = fundacao.clone(true); f.position.set(-0.17, 0, 6.93); // centro do fundo do alicerce
+        const f = fundacao.clone(true); f.position.set(0.5, 0, 7.0); // centro do fundo do alicerce (mapa de alturas)
         const gira = new THREE.Group(); gira.add(f); gira.rotation.y = 18.4 * Math.PI / 180;
         const zA = zno + 0.3, zB = zfo - 0.3, W = xo + 0.3; // o alicerce passa 30 cm da galeria de cada lado
         const kx = (2 * W) / 10.1, kz = (zA - zB) / 9.3; // o alicerce do tamanho da galeria
-        const estica = new THREE.Group(); estica.add(gira); estica.scale.set(kx, kx, kz); // alicerce exatamente sob as paredes da galeria (estica só no comprimento) estica.position.z = (zA + zB) / 2;
+        const estica = new THREE.Group(); estica.add(gira); estica.scale.setScalar(Math.max(kx, kz)); // escala igual: o terreno não deforma; o alicerce cobre a galeria inteira
+        estica.position.set((xi + xie) / 2, 0, (zA + zB) / 2); // centro da galeria (nem sempre em x = 0)
         estica.updateMatrixWorld(true);
         // topo do alicerce: o ponto mais alto dentro do retângulo, junto da borda (as paredes de pedra)
         let topo = -Infinity; const v = new THREE.Vector3();
         f.traverse((o) => { const m = o as THREE.Mesh; if (!m.isMesh) return; const pos = m.geometry.getAttribute("position");
           for (let n = 0; n < pos.count; n += 3) { v.fromBufferAttribute(pos, n).applyMatrix4(m.matrixWorld);
-            if (Math.abs(v.x) < W && v.z < zA && v.z > zB && (Math.abs(v.x) > W - 1.2 || v.z > zA - 1.2 || v.z < zB + 1.2)) topo = Math.max(topo, v.y); } });
+            if (Math.abs(v.x - (xi + xie) / 2) < W && v.z < zA && v.z > zB && (Math.abs(v.x - (xi + xie) / 2) > W - 1.2 || v.z > zA - 1.2 || v.z < zB + 1.2)) topo = Math.max(topo, v.y); } });
         if (!isFinite(topo)) topo = 0;
         estica.position.y = -topo - 0.01;
         f.traverse((o) => { const m = o as THREE.Mesh; if (m.isMesh) { m.receiveShadow = true; m.userData.semCorte = true; } });

@@ -434,3 +434,4 @@ Uso pessoal de estudo.
 - Teste: painel de madeira vitoriano nas faces internas das paredes do Louvre (PAINEL). Poste com cordão de veludo guardado em public/modelos/pedestais/poste-cordao-veludo.glb (opção).
 - Menu: Biblioteca voltou (saiu de NO_G7). Louvre com painel: modelo acima de 0,9 m escondido. A faixa branca na parede direita é a obra 400 (relevo Marbury), não falha.
 - Louvre sobre a fundação (old_basement_foundation, Air Digital Photogrammetry, CC-BY 4.0): public/galerias/salas/fundacao-louvre.glb, sem redução (6,4 mi triângulos, textura 4096). Alicerce centrado e esticado no comprimento sob a galeria; terreno não vira vidro. Marbury (400) em pedestal de mármore.
+- Fundação: escala igual (terreno sem deformar), alicerce centrado sob a galeria inteira (bug: a linha que centralizava estava dentro de um comentário).
