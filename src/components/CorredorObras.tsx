@@ -12,6 +12,15 @@ const M_POR_PX = 0.034;   // 1 px da apostila = 3,4 cm de corredor (o corredor c
 // Cada apostila é uma galeria: um modelo (public/galerias/salas) do início ao fim da apostila.
 const NUM_SALAS = [1, 2, 4];
 const ALTURA_CORTE = [0.72, 0.72, 0.45]; // altura do corte do teto (fração da altura), por galeria; a 4 corta abaixo das luminárias
+// Peças do modelo que saem, por galeria. Galeria 1 (Louvre): sem os quadros das paredes (materiais aiStandardSurface4SG a 28SG;
+// 1–3 são piso, paredes e teto; os bancos ficam). Galeria 2: sem a caixa azul de céu em volta (Emission_Env), que aparecia como faixa azul.
+const TIRAR: ((nomeDoMaterial: string) => boolean)[] = [
+  (n) => { const m = /^aiStandardSurface(\d+)SG$/.exec(n); return !!m && Number(m[1]) >= 4; },
+  (n) => /emission_env/i.test(n),
+  () => false,
+];
+// Câmera deitada: inclinação a partir da vertical (0 = olhando reto para baixo), olhando para a frente da galeria.
+const INCL = 0.95;
 // Uma galeria para cada disciplina, nesta ordem (quando chegarem mais modelos, cada disciplina ganha a sua; até lá, repete).
 export const MATERIAS = ["Direito Constitucional", "Direito Civil", "Direito Processual Penal", "Direito Penal", "Direito Processual Civil", "Direito Administrativo",
   "Direito Tributário", "Direito Empresarial", "Direito Financeiro", "Direito Ambiental", "Direito Econômico", "Direito Internacional", "Direito Previdenciário"];
@@ -35,7 +44,11 @@ function prepararMuro(g: THREE.Object3D) {
 }
 
 // Deixa a sala com o lado comprido ao longo do corredor, na largura do corredor, piso em y=0 e começando em z=0 (indo para −z).
-function prepararSala(g: THREE.Object3D, alturaCorte = 0.72) {
+function prepararSala(g: THREE.Object3D, alturaCorte = 0.72, tirar: (nomeDoMaterial: string) => boolean = () => false) {
+  // tira as peças marcadas antes de medir (a caixa de céu da galeria 2 aumentava a medida da sala)
+  const fora: THREE.Object3D[] = [];
+  g.traverse((m) => { const ms = m as THREE.Mesh; if (ms.isMesh && ([] as THREE.Material[]).concat(ms.material).some((mt) => tirar(mt.name))) fora.push(ms); });
+  for (const m of fora) m.removeFromParent();
   const raizSala = new THREE.Group(), giro = new THREE.Group(); giro.add(g); raizSala.add(giro);
   let bb = new THREE.Box3().setFromObject(giro); let t = bb.getSize(new THREE.Vector3());
   if (t.x > t.z) { giro.rotation.y = Math.PI / 2; bb = new THREE.Box3().setFromObject(giro); t = bb.getSize(new THREE.Vector3()); }
@@ -87,7 +100,7 @@ export default function CorredorObras({ raiz, rolagem, obras, muro = 0, sala = 0
     let salasProntas = false;
     let mu: ReturnType<typeof prepararMuro> | null = null;
     carregar(MUROS[muro % MUROS.length]).then((g) => { if (!vivo) return; mu = prepararMuro(g.scene.clone(true)); comprimento = 0; }).catch(() => {});
-    Promise.all([SALAS[sala % SALAS.length]].map((s) => carregar(s).then((g) => prepararSala(g.scene.clone(true), ALTURA_CORTE[sala % ALTURA_CORTE.length])).catch(() => null))).then((rs) => {
+    Promise.all([SALAS[sala % SALAS.length]].map((s) => carregar(s).then((g) => prepararSala(g.scene.clone(true), ALTURA_CORTE[sala % ALTURA_CORTE.length], TIRAR[sala % TIRAR.length])).catch(() => null))).then((rs) => {
       if (!vivo) return; for (const x of rs) if (x) salas.push(x);
       if (salas.length) { salasProntas = true; comprimento = 0; larg = Math.max(2.5, salas[0].largura * 0.85); }
     });
@@ -188,12 +201,12 @@ export default function CorredorObras({ raiz, rolagem, obras, muro = 0, sala = 0
       // câmera: o meio da faixa visível mostra o trecho que está no meio da tela
       const meioDoc = el.getBoundingClientRect().top + h / 2 - topoDoc;
       const zMeio = -meioDoc * M_POR_PX;
-      // câmera no meio da galeria, por cima, olhando para baixo: vê as paredes dos dois lados.
-      // O piso fica paralelo à tela, então 1 px na tela = 1 px de apostila ao longo da galeria (no nível do piso).
-      const ALT_CAM = 14;
-      cam.aspect = w / h; cam.fov = (2 * Math.atan((h * M_POR_PX / 2) / ALT_CAM) * 180) / Math.PI; cam.updateProjectionMatrix();
+      // câmera no meio da galeria, deitada (INCL a partir da vertical), olhando para a frente: vê as paredes dos dois lados.
+      // No meio da tela, 1 px = 1 px de apostila ao longo da galeria (o piso inclinado encurta por cos(INCL)).
+      const DIST = 14;
+      cam.aspect = w / h; cam.fov = (2 * Math.atan((h * M_POR_PX * Math.cos(INCL) / 2) / DIST) * 180) / Math.PI; cam.updateProjectionMatrix();
       const alvo = new THREE.Vector3(0, 0, zMeio);
-      cam.position.set(0, ALT_CAM, zMeio); cam.up.set(0, 0, -1); cam.lookAt(alvo);
+      cam.position.set(0, DIST * Math.cos(INCL), zMeio + DIST * Math.sin(INCL)); cam.up.set(0, 1, 0); cam.lookAt(alvo);
       sol.position.set(alvo.x + 6, 14, alvo.z + 4); sol.target.position.copy(alvo);
       r.render(cena, cam);
       // números presos nas obras

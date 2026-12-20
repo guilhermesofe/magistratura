@@ -393,3 +393,10 @@ Uso pessoal de estudo.
 - Ele pediu para apagar as branches antigas (ccr-b5a87aa4-n1fyc3, ccr-b5a87aa4-n1fyc3-vpz323, claude/charming-dijkstra-beg6xn, claude/jolly-mccarthy-vu9ycf), todas sem nada fora da `main`. A nuvem não conseguiu apagar (o GitHub recusou, 403); ficou para ele apagar no GitHub.
 - Docs que citavam a branch antiga agora dizem `main`.
 - Usuário (20/12): "mande direto ao main". CLAUDE.md agora manda commit e push direto na `main`.
+
+## 20/12/2026 — galeria ao lado da apostila: câmera deitada, galeria 2 e galeria 1 sem quadros
+- Câmera deitada: `INCL = 0.95` rad (~54° a partir da vertical), olhando para a frente da galeria; fov ajustado por cos(INCL) para manter 1 px = 1 px de apostila no meio da tela.
+- Galeria 2 (sala-2, vr_art_gallery_01): a faixa azul era a caixa de céu do modelo (material Emission_Env, 12 triângulos em volta da sala). Agora sai antes de medir a sala (a sala fica com a largura certa e o piso em y=0).
+- Galeria 1 (sala-1, Louvre): sem os 24 quadros do modelo (materiais aiStandardSurface4SG a 28SG); ficam piso, paredes, teto cortado e bancos. Lista por galeria em `TIRAR`.
+- A correção antiga da faixa azul (sessão de 19/12) não tinha chegado ao git.
+- Sem prints: a nuvem desta sessão não tem navegador (download do Chromium bloqueado). Não testado no app real.
