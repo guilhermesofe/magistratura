@@ -435,3 +435,4 @@ Uso pessoal de estudo.
 - Menu: Biblioteca voltou (saiu de NO_G7). Louvre com painel: modelo acima de 0,9 m escondido. A faixa branca na parede direita é a obra 400 (relevo Marbury), não falha.
 - Louvre sobre a fundação (old_basement_foundation, Air Digital Photogrammetry, CC-BY 4.0): public/galerias/salas/fundacao-louvre.glb, sem redução (6,4 mi triângulos, textura 4096). Alicerce centrado e esticado no comprimento sob a galeria; terreno não vira vidro. Marbury (400) em pedestal de mármore.
 - Fundação: escala igual (terreno sem deformar), alicerce centrado sob a galeria inteira (bug: a linha que centralizava estava dentro de um comentário).
+- Fundação: escala min(kx,kz)*0,9; laje de concreto enchendo o alicerce; nível = mediana do solo em volta; terreno cortado acima do piso dentro da planta.

@@ -200,3 +200,4 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - (20/12) Obra numa QUINA da sala (perto da parede da ponta) fica voltada para o EPICENTRO da sala; as demais, para a linha imaginária do meio. Moisés (obra 100): o .glb marca a frente ao contrário; acerto em GIRO_EXTRA.
 - (20/12) Peça pequena (placa, documento) nunca voando na parede: vai deitada numa vitrine de vidro no chão (NA_VITRINE: obras 700 e 900; modelo modelos/vitrines/alternative_display_case).
 - (20/12) O Louvre fica EM CIMA da fundação (alicerce de pedra), em qualidade máxima (conjunto todo). Marbury em pedestal.
+- (20/12) Louvre: galeria cobre o alicerce inteiro (desenho do usuário), alicerce preenchido de concreto, piso SEMPRE na altura do solo (mediana do terreno em volta). Mato e árvores não entram na planta da galeria.

@@ -270,17 +270,30 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
         const gira = new THREE.Group(); gira.add(f); gira.rotation.y = 18.4 * Math.PI / 180;
         const zA = zno + 0.3, zB = zfo - 0.3, W = xo + 0.3; // o alicerce passa 30 cm da galeria de cada lado
         const kx = (2 * W) / 10.1, kz = (zA - zB) / 9.3; // o alicerce do tamanho da galeria
-        const estica = new THREE.Group(); estica.add(gira); estica.scale.setScalar(Math.max(kx, kz)); // escala igual: o terreno não deforma; o alicerce cobre a galeria inteira
+        const estica = new THREE.Group(); estica.add(gira); estica.scale.setScalar(Math.min(kx, kz) * 0.9); // escala igual: o terreno não deforma; a galeria cobre o alicerce inteiro, com sobra em volta (desenho do usuário)
         estica.position.set((xi + xie) / 2, 0, (zA + zB) / 2); // centro da galeria (nem sempre em x = 0)
         estica.updateMatrixWorld(true);
         // topo do alicerce: o ponto mais alto dentro do retângulo, junto da borda (as paredes de pedra)
-        let topo = -Infinity; const v = new THREE.Vector3();
+        // nível do SOLO: mediana das alturas numa faixa de 0,5 a 2,5 m em volta do alicerce (a galeria fica na altura do solo)
+        const ys: number[] = [], v = new THREE.Vector3(), kk = estica.scale.x, hx = 10.1 * kk / 2, hz = 9.3 * kk / 2, ex = estica.position.x, ez = estica.position.z;
         f.traverse((o) => { const m = o as THREE.Mesh; if (!m.isMesh) return; const pos = m.geometry.getAttribute("position");
-          for (let n = 0; n < pos.count; n += 3) { v.fromBufferAttribute(pos, n).applyMatrix4(m.matrixWorld);
-            if (Math.abs(v.x - (xi + xie) / 2) < W && v.z < zA && v.z > zB && (Math.abs(v.x - (xi + xie) / 2) > W - 1.2 || v.z > zA - 1.2 || v.z < zB + 1.2)) topo = Math.max(topo, v.y); } });
+          for (let n = 0; n < pos.count; n += 7) { v.fromBufferAttribute(pos, n).applyMatrix4(m.matrixWorld); const dx = Math.abs(v.x - ex), dz = Math.abs(v.z - ez);
+            if (dx < hx + 2.5 && dz < hz + 2.5 && !(dx < hx + 0.5 && dz < hz + 0.5)) ys.push(v.y); } });
+        ys.sort((a, b) => a - b); let topo = ys.length ? ys[Math.floor(ys.length / 2)] : 0;
         if (!isFinite(topo)) topo = 0;
         estica.position.y = -topo - 0.01;
-        f.traverse((o) => { const m = o as THREE.Mesh; if (m.isMesh) { m.receiveShadow = true; m.userData.semCorte = true; } });
+        // o alicerce é PREENCHIDO de concreto até o topo das paredes de pedra (pedido do usuário): laje lisa onde a galeria apoia
+        { const k = estica.scale.x, lx = 10.1 * k * 0.97, lz = 9.3 * k * 0.97, alt = 2.5 * k;
+          const laje = new THREE.Mesh(new THREE.BoxGeometry(lx, alt, lz), new THREE.MeshStandardMaterial({ color: 0x9c9a94, roughness: 0.92 }));
+          laje.position.set(estica.position.x, -alt / 2 - 0.005, estica.position.z); laje.receiveShadow = true; laje.userData.semCorte = true; mundo.add(laje); }
+        // dentro da planta da galeria (com a passagem da porta), nada do terreno passa acima do piso: mato e árvores não entram
+        const gx = (xi + xie) / 2, cod = `if (vMundoF.y > -0.02 && abs(vMundoF.x - ${gx.toFixed(3)}) < ${(xo + 0.05).toFixed(3)} && vMundoF.z < ${(zno + PASSAGEM + 0.05).toFixed(3)} && vMundoF.z > ${(zfo - PASSAGEM - 0.05).toFixed(3)}) discard;`;
+        f.traverse((o) => { const m = o as THREE.Mesh; if (!m.isMesh) return; m.receiveShadow = true; m.userData.semCorte = true;
+          const novos = ([] as THREE.Material[]).concat(m.material).map((mt) => { const c = mt.clone(); c.onBeforeCompile = (sh) => {
+            sh.vertexShader = sh.vertexShader.replace("#include <common>", "#include <common>\nvarying vec3 vMundoF;").replace("#include <project_vertex>", "#include <project_vertex>\nvMundoF = (modelMatrix * vec4(transformed, 1.0)).xyz;");
+            sh.fragmentShader = sh.fragmentShader.replace("#include <common>", "#include <common>\nvarying vec3 vMundoF;").replace("void main() {", "void main() {\n" + cod); };
+            c.customProgramCacheKey = () => "fund" + cod; return c; });
+          m.material = Array.isArray(m.material) ? novos : novos[0]; });
         mundo.add(estica);
       }
       bloco(xi, xo, zno, zfo); bloco(-xo, xie, zno, zfo); // lados, de ponta a ponta
