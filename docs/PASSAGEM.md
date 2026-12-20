@@ -400,3 +400,4 @@ Uso pessoal de estudo.
 - Galeria 1 (sala-1, Louvre): sem os 24 quadros do modelo (materiais aiStandardSurface4SG a 28SG); ficam piso, paredes, teto cortado e bancos. Lista por galeria em `TIRAR`.
 - A correção antiga da faixa azul (sessão de 19/12) não tinha chegado ao git.
 - Sem prints: a nuvem desta sessão não tem navegador (download do Chromium bloqueado). Não testado no app real.
+- 20/12: UMA SALA SÓ POR APOSTILA (pedido do usuário). Antes a sala era repetida em fila até o fim da apostila; agora há uma sala só, no tamanho do modelo, e a apostila inteira (topo ao fim) é mapeada no comprimento dela: obra na posição proporcional ao trecho (k = comprimento da sala / altura da apostila), câmera anda junto. Muro por fora e passagens nas duas pontas continuam. Sem teste no app real.

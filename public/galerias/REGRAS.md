@@ -159,7 +159,8 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 
 ## Galeria ao lado da apostila (decidido pelo usuário em 19/12/2026 — SEMPRE)
 - Cada apostila é UMA galeria, com o seu modelo (`public/galerias/salas`). Mais de uma só quando o usuário pedir.
-- O comprimento acompanha a apostila: o modelo é DUPLICADO até o fim, nunca esticado.
+- (substituído em 20/12) O modelo era duplicado até o fim da apostila.
+- UMA SALA SÓ POR APOSTILA (20/12, usuário): sem cópias e sem esticar. A apostila inteira cabe no comprimento da sala; cada obra fica na posição proporcional ao seu trecho, e a câmera anda pela sala conforme a leitura.
 - Cada galeria mantém a sua forma (pode ser mais estreita ou maior que as outras).
 - Cada apostila tem o seu muro (`muro-1` ou `muro-2`), NUNCA os dois.
 - O muro fica SEMPRE colado por fora das paredes externas e forma a passagem de ligação nas pontas (modelo de ligação entre galerias).
@@ -169,7 +170,7 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Uma galeria por DISCIPLINA (não por apostila): ordem em `MATERIAS` (CorredorObras.tsx). Enquanto houver menos modelos que disciplinas, repete. O usuário vai mandar mais modelos até cada disciplina ter a sua.
 - (substituído em 20/12) Câmera no meio da galeria, por cima, olhando para baixo.
 - Câmera DEITADA (20/12): no meio da galeria, inclinada (`INCL` em CorredorObras.tsx, a partir da vertical), olhando para a frente; vê as paredes dos dois lados.
-- As cópias da galeria são espelhadas para as portas se encontrarem (não cortar paredes).
+- (substituído em 20/12: não há mais cópias) As cópias da galeria eram espelhadas para as portas se encontrarem.
 - Galeria em meia luz; cada obra com holofote virado para ela.
 - Galeria 1 (Louvre) SEM os quadros que vêm no modelo (20/12, pedido do usuário); bancos, paredes e as obras das apostilas ficam. Peças tiradas por galeria: `TIRAR` em CorredorObras.tsx.
 - Galeria 2 sem a caixa azul de céu do modelo (faixa azul em volta da sala).

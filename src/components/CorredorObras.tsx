@@ -106,7 +106,7 @@ export default function CorredorObras({ raiz, rolagem, obras, muro = 0, sala = 0
     });
     const montarCorredor = (L: number) => {
       mundo.clear(); comprimento = L;
-      if (salasProntas) { // fila de salas, uma ligada à outra
+      if (salasProntas) { // uma sala só, com as passagens de muro nas duas pontas
         // uma galeria por apostila: o mesmo modelo segue do início ao fim; o muro da apostila fica nas duas pontas (ligação com a anterior e a próxima)
         const s0 = salas[0];
         const muroAtual = mu as ReturnType<typeof prepararMuro> | null;
@@ -116,13 +116,9 @@ export default function CorredorObras({ raiz, rolagem, obras, muro = 0, sala = 0
           const piso = new THREE.Mesh(new THREE.BoxGeometry(VAO, 0.1, PASSAGEM), chao); piso.position.set(0, -0.05, -z - PASSAGEM / 2); mundo.add(piso);
         };
         passagem(PASSAGEM * -1);
-        // a mesma galeria segue até o fim, sem esticar; as cópias se alternam espelhadas, para que as portas de uma encontrem as portas da outra
-        let z = 0;
-        for (let i = 0; z < L; i++, z += s0.comprimento) {
-          const m = s0.modelo.clone(true);
-          if (i % 2) { m.scale.z = -1; m.position.z = -z - s0.comprimento; } else m.position.z = -z;
-          mundo.add(m);
-        }
+        // uma sala só por apostila, no tamanho dela (sem cópias e sem esticar): a apostila inteira cabe nela
+        const m = s0.modelo.clone(true); m.position.z = 0; mundo.add(m);
+        const z = s0.comprimento;
         passagem(z);
         if (muroAtual) for (const lado of [-1, 1]) for (let zz = 0; zz < z; zz += muroAtual.comprimento) { // muro colado por fora das paredes externas
           const w = muroAtual.modelo.clone(true); w.position.set(lado * (s0.largura / 2 + muroAtual.espessura / 2), 0, -zz); mundo.add(w); }
@@ -188,19 +184,24 @@ export default function CorredorObras({ raiz, rolagem, obras, muro = 0, sala = 0
       const w = el.clientWidth, h = el.clientHeight; if (!w || !h) return;
       if (r.domElement.width !== Math.round(w * r.getPixelRatio()) || r.domElement.height !== Math.round(h * r.getPixelRatio())) r.setSize(w, h, false);
       const total = conteudo.scrollHeight;
-      if (Math.abs(total * M_POR_PX - comprimento) > 0.5) montarCorredor(total * M_POR_PX + 4);
+      // com a sala pronta, a apostila inteira (do topo ao fim) cabe no comprimento dela; antes disso, corredor simples
+      const L = salasProntas ? salas[0].comprimento : total * M_POR_PX + 4;
+      if (Math.abs(L - comprimento) > 0.01) montarCorredor(L);
+      const k = salasProntas ? salas[0].comprimento / Math.max(1, total) : M_POR_PX; // metros de sala por px de apostila
+      const margem = salasProntas ? Math.min(1, salas[0].comprimento * 0.06) : 0;
+      const naSala = (yDoc: number) => -Math.min(Math.max(yDoc * k, margem), Math.max(margem, L - margem));
       // posição de cada obra: a altura do seu trecho na apostila, em metros de corredor
       const topoDoc = conteudo.getBoundingClientRect().top;
       for (const o of lista.current) {
         const pc = pecas.get(`${o.galeria}#${o.obra}`), pg = conteudo.querySelector<HTMLElement>(`[data-pagina="${o.pagina}"]`);
         if (!pc || !pg) continue;
         const yDoc = pg.getBoundingClientRect().top - topoDoc + o.y * pg.clientHeight;
-        pc.grupo.position.z = -yDoc * M_POR_PX;
+        pc.grupo.position.z = naSala(yDoc);
         pc.grupo.position.x = pc.lado * (larg / 2 - pc.tx / 2 - (pc.plana ? 0.02 : 0.35));
       }
       // câmera: o meio da faixa visível mostra o trecho que está no meio da tela
       const meioDoc = el.getBoundingClientRect().top + h / 2 - topoDoc;
-      const zMeio = -meioDoc * M_POR_PX;
+      const zMeio = naSala(meioDoc);
       // câmera no meio da galeria, deitada (INCL a partir da vertical), olhando para a frente: vê as paredes dos dois lados.
       // No meio da tela, 1 px = 1 px de apostila ao longo da galeria (o piso inclinado encurta por cos(INCL)).
       const DIST = 14;
