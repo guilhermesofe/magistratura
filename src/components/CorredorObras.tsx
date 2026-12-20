@@ -27,7 +27,12 @@ const COR_PAREDE = [0xa0987d, 0xffffff, 0xffffff];
 // Galerias revestidas de mármore branco liso por fora (no lugar do muro) e por dentro: reto, na altura das paredes e em toda a volta (todas, 20/12).
 const REVESTIR = [true, true, true];
 // Mármore das paredes por galeria (escolha do usuário, 20/12): 1 Louvre = cinza Carrara; 2 branca moderna = branco; 4 tijolo e madeira = preto.
-const MARMORE = ["marmore-cinza-2k", "marmore-branco-4k", "marmore-preto-4k"];
+const MARMORE = ["marmore-branco-4k", "marmore-branco-4k", "marmore-preto-4k"]; // Louvre: branco, combinando com o portal da entrada (20/12)
+// Galerias com o piso também no mármore das paredes (no lugar do piso marrom do modelo): Louvre (20/12).
+// Piso próprio por galeria (por cima do piso do modelo): Louvre = tábuas de madeira (public/modelos/superfícies/madeiras, enviadas pelo usuário em 20/12).
+// null = piso do próprio modelo. As tábuas ficam guardadas como opção para outras galerias.
+const PISO: ("tabuas" | null)[] = ["tabuas", null, null];
+const LADO_TABUAS = 2.0; // metros de piso por repetição da textura
 // Portal na entrada (frente da sala, onde a apostila começa), por galeria. Galeria 1 (Louvre): portal de Drapers' Hall (Londres),
 // escaneado por artfletch (Sketchfab, CC-BY 4.0), cópia leve em public/galerias/salas/portal-louvre.glb.
 const PORTAL: (string | null)[] = ["galerias/salas/portal-louvre", null, null];
@@ -36,7 +41,13 @@ const INCL = 1.12; // mais deitada (20/12, pedido do usuário)
 // Uma galeria para cada disciplina, nesta ordem (quando chegarem mais modelos, cada disciplina ganha a sua; até lá, repete).
 export const MATERIAS = ["Direito Constitucional", "Direito Civil", "Direito Processual Penal", "Direito Penal", "Direito Processual Civil", "Direito Administrativo",
   "Direito Tributário", "Direito Empresarial", "Direito Financeiro", "Direito Ambiental", "Direito Econômico", "Direito Internacional", "Direito Previdenciário"];
-export const salaDaMateria = (materia: string) => { const i = MATERIAS.indexOf(materia); return i < 0 ? 0 : i % NUM_SALAS.length; };
+// Galeria do Louvre (1) só para Direito Constitucional (decisão do usuário, 20/12). As outras matérias usam as outras galerias;
+// enquanto houver menos modelos que matérias, elas se repetem entre si (nunca no Louvre). Matéria fora da lista: galeria 2.
+export const salaDaMateria = (materia: string) => {
+  const i = MATERIAS.indexOf(materia);
+  if (i === 0) return 0;
+  return i < 0 ? 1 : 1 + ((i - 1) % (NUM_SALAS.length - 1));
+};
 export const SALAS = NUM_SALAS.map((n) => `galerias/salas/sala-${n}`); // só as galerias escolhidas pelo usuário
 
 // Muros de tijolo: fazem a passagem que liga uma sala à próxima. Cada apostila tem o seu muro (nunca os dois juntos).
@@ -215,12 +226,43 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
         let bb = new THREE.Box3().setFromObject(pm); const t = bb.getSize(new THREE.Vector3());
         pm.scale.setScalar(h / t.y); bb = new THREE.Box3().setFromObject(pm); const c = bb.getCenter(new THREE.Vector3()); // na altura das paredes (escolha do usuário, 20/12)
         pm.position.set(-c.x, -bb.min.y, -bb.min.z); pg.position.z = zno;
-        pg.traverse((o) => { const ms = o as THREE.Mesh; if (ms.isMesh) { ms.castShadow = ms.receiveShadow = true; } });
+        // as laterais e o fundo escuros do escaneamento ficam dentro de um bloco do mesmo mármore das paredes; a fachada fica à mostra
+        { const bb2 = new THREE.Box3().setFromObject(pm), t2 = bb2.getSize(new THREE.Vector3()), prof = t2.z * 0.3, lx = t2.x + 0.04;
+          const tx = marmore.clone(); tx.repeat.set(lx / LADO_TEXTURA, h / LADO_TEXTURA); tx.needsUpdate = true;
+          const caixa = new THREE.Mesh(new THREE.BoxGeometry(lx, h, prof), new THREE.MeshStandardMaterial({ map: tx, roughness: 0.3, metalness: 0.05 }));
+          caixa.position.set(0, h / 2, prof / 2); caixa.castShadow = caixa.receiveShadow = true; pg.add(caixa); }
+        // a moldura escura do escaneamento (pilares marrons dos lados e base preta) fica no tom do mármore branco; a porta e a grade (no meio) não mudam
+        const bbP = new THREE.Box3().setFromObject(pm), meiaP = (bbP.max.x - bbP.min.x) / 2;
+        const cod = `{ float lum = dot(diffuseColor.rgb, vec3(0.299, 0.587, 0.114));
+          if (lum < 0.3 && (abs(vMundo.x) > ${(meiaP * 0.8).toFixed(3)} || vMundo.y < ${(h * 0.07).toFixed(3)})) diffuseColor.rgb = vec3(0.80, 0.79, 0.77); }`;
+        pg.traverse((o) => { const ms = o as THREE.Mesh; if (!ms.isMesh) return; ms.castShadow = ms.receiveShadow = true;
+          ms.material = ([] as THREE.Material[]).concat(ms.material).map((m0) => { const m = m0.clone();
+            m.onBeforeCompile = (sh) => {
+              sh.vertexShader = sh.vertexShader.replace("#include <common>", "#include <common>\nvarying vec3 vMundo;")
+                .replace("#include <project_vertex>", "#include <project_vertex>\nvMundo = (modelMatrix * vec4(transformed, 1.0)).xyz;");
+              sh.fragmentShader = sh.fragmentShader.replace("#include <common>", "#include <common>\nvarying vec3 vMundo;")
+                .replace("#include <map_fragment>", "#include <map_fragment>\n" + cod);
+            };
+            m.customProgramCacheKey = () => "portal" + cod; return m; }) as unknown as THREE.Material;
+          if ((ms.material as unknown as THREE.Material[]).length === 1) ms.material = (ms.material as unknown as THREE.Material[])[0]; });
         mundo.add(pg);
       }
       // passagens: blocos maciços encostados na parede da ponta, dos dois lados da porta (sem fresta nas quinas)
+      const pisoM = PISO[sala % PISO.length];
+      const carregaT = (arq: string, cor = false) => { const t = new THREE.TextureLoader().load(`${import.meta.env.BASE_URL}${encodeURI(`modelos/superfícies/madeiras/${arq}`)}`);
+        t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = 8; if (cor) t.colorSpace = THREE.SRGBColorSpace; return t; };
+      const tab = pisoM ? { cor: carregaT("tabuas-cor.jpg", true), orm: carregaT("tabuas-orm.jpg"), normal: carregaT("tabuas-normal.png") } : null;
+      const matPiso = (lx: number, lz: number) => {
+        if (!tab) return chao;
+        const rep = (t: THREE.Texture) => { const c = t.clone(); c.repeat.set(lx / LADO_TABUAS, lz / LADO_TABUAS); c.needsUpdate = true; return c; };
+        return new THREE.MeshStandardMaterial({ map: rep(tab.cor), roughnessMap: rep(tab.orm), aoMap: rep(tab.orm), normalMap: rep(tab.normal), roughness: 1, metalness: 0 });
+      };
+      if (pisoM) { // piso da sala em mármore, por cima do piso do modelo
+        const lx = xi - xie, lz = zni - zfi;
+        const pi = new THREE.Mesh(new THREE.BoxGeometry(lx, 0.02, lz), matPiso(lx, lz)); pi.position.set((xi + xie) / 2, 0.012, (zni + zfi) / 2); pi.receiveShadow = true; mundo.add(pi);
+      }
       for (const [z0, z1] of (portal ? [[zni, zno], [zfi, zfo - PASSAGEM]] : [[zni, zno + PASSAGEM], [zfi, zfo - PASSAGEM]])) { // piso da porta e da passagem
-        const pz = new THREE.Mesh(new THREE.BoxGeometry(VAO, 0.1, Math.abs(z1 - z0)), chao); pz.position.set(0, -0.05, (z0 + z1) / 2); pz.receiveShadow = true; mundo.add(pz); }
+        const pz = new THREE.Mesh(new THREE.BoxGeometry(VAO, 0.1, Math.abs(z1 - z0)), matPiso(VAO, Math.abs(z1 - z0))); pz.position.set(0, -0.05, (z0 + z1) / 2); pz.receiveShadow = true; mundo.add(pz); }
       for (const [z0, z1] of (portal ? [[zfo, zfo - PASSAGEM]] : [[zno, zno + PASSAGEM], [zfo, zfo - PASSAGEM]])) { bloco(-VAO / 2 - 0.3, -VAO / 2, z0, z1); bloco(VAO / 2, VAO / 2 + 0.3, z0, z1); }
     };
     const montarCorredor = (L: number) => {
