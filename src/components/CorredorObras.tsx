@@ -19,6 +19,9 @@ const TIRAR: ((nomeDoMaterial: string) => boolean)[] = [
   (n) => /emission_env/i.test(n),
   () => false,
 ];
+// Onde a peça tirada deixa um vão na parede (os quadros da galeria 1), um painel liso no tom da parede tampa o lugar.
+const TAMPAR = [true, false, false];
+const COR_PAREDE = [0xa0987d, 0xffffff, 0xffffff];
 // Câmera deitada: inclinação a partir da vertical (0 = olhando reto para baixo), olhando para a frente da galeria.
 const INCL = 0.95;
 // Uma galeria para cada disciplina, nesta ordem (quando chegarem mais modelos, cada disciplina ganha a sua; até lá, repete).
@@ -46,11 +49,23 @@ function prepararMuro(g: THREE.Object3D) {
 }
 
 // Deixa a sala com o lado comprido ao longo do corredor, na largura do corredor, piso em y=0 e começando em z=0 (indo para −z).
-function prepararSala(g: THREE.Object3D, alturaCorte = 0.72, tirar: (nomeDoMaterial: string) => boolean = () => false) {
+function prepararSala(g: THREE.Object3D, alturaCorte = 0.72, tirar: (nomeDoMaterial: string) => boolean = () => false, tampar = false, corParede = 0xa0987d) {
   // tira as peças marcadas antes de medir (a caixa de céu da galeria 2 aumentava a medida da sala)
   const fora: THREE.Object3D[] = [];
   g.traverse((m) => { const ms = m as THREE.Mesh; if (ms.isMesh && ([] as THREE.Material[]).concat(ms.material).some((mt) => tirar(mt.name))) fora.push(ms); });
+  g.updateMatrixWorld(true);
+  const tampas = tampar ? fora.map((m) => new THREE.Box3().setFromObject(m)) : [];
   for (const m of fora) m.removeFromParent();
+  if (tampas.length) { // painel liso no lugar de cada quadro tirado (sem buraco nem moldura vazia na parede)
+    const matTampa = new THREE.MeshStandardMaterial({ color: corParede, roughness: 0.9, name: "tampa_da_parede" });
+    for (const bb of tampas) {
+      const t = bb.getSize(new THREE.Vector3()), c = bb.getCenter(new THREE.Vector3());
+      const fina = t.x <= t.y && t.x <= t.z ? "x" : t.z <= t.y ? "z" : "y"; // a medida fina é a espessura (para dentro da parede)
+      const folga = Math.max(t.x, t.y, t.z) * 0.03;
+      const tam = new THREE.Vector3(t.x + folga * 2, t.y + folga * 2, t.z + folga * 2); tam[fina] = t[fina] + folga;
+      const painel = new THREE.Mesh(new THREE.BoxGeometry(tam.x, tam.y, tam.z), matTampa); painel.position.copy(c); g.add(painel);
+    }
+  }
   const raizSala = new THREE.Group(), giro = new THREE.Group(); giro.add(g); raizSala.add(giro);
   let bb = new THREE.Box3().setFromObject(giro); let t = bb.getSize(new THREE.Vector3());
   if (t.x > t.z) { giro.rotation.y = Math.PI / 2; bb = new THREE.Box3().setFromObject(giro); t = bb.getSize(new THREE.Vector3()); }
@@ -103,7 +118,7 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, onNovoNu
     let salasProntas = false;
     let mu: ReturnType<typeof prepararMuro> | null = null;
     carregar(MUROS[muro % MUROS.length]).then((g) => { if (!vivo) return; mu = prepararMuro(g.scene.clone(true)); comprimento = 0; }).catch(() => {});
-    Promise.all([SALAS[sala % SALAS.length]].map((s) => carregar(s).then((g) => prepararSala(g.scene.clone(true), ALTURA_CORTE[sala % ALTURA_CORTE.length], TIRAR[sala % TIRAR.length])).catch(() => null))).then((rs) => {
+    Promise.all([SALAS[sala % SALAS.length]].map((s) => carregar(s).then((g) => prepararSala(g.scene.clone(true), ALTURA_CORTE[sala % ALTURA_CORTE.length], TIRAR[sala % TIRAR.length], TAMPAR[sala % TAMPAR.length], COR_PAREDE[sala % COR_PAREDE.length])).catch(() => null))).then((rs) => {
       if (!vivo) return; for (const x of rs) if (x) salas.push(x);
       if (salas.length) { salasProntas = true; comprimento = 0; larg = Math.max(2.5, salas[0].largura * 0.85); }
     });
