@@ -24,7 +24,7 @@ const TAMPAR = [true, false, false];
 const COR_PAREDE = [0xa0987d, 0xffffff, 0xffffff];
 // Câmera deitada: inclinação a partir da vertical (0 = olhando reto para baixo), olhando para a frente da galeria.
 // Quanto para dentro da ponta da sala fica o corte do vidro (a parede da frente de cada galeria; a 2 tem o hall de entrada na frente).
-// Galerias em que o muro vira revestimento liso: colado nas paredes de fora, reto, na altura delas e em toda a volta (galeria 1, Louvre).
+// Galerias revestidas de mármore preto liso por fora (no lugar do muro): reto, na altura das paredes e em toda a volta (galeria 1, Louvre).
 const REVESTIR = [true, false, false];
 const CORTE_FRENTE = [0.6, 2.4, 0.6];
 const INCL = 1.12; // mais deitada (20/12, pedido do usuário)
@@ -129,16 +129,16 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
       if (!vivo) return; for (const x of rs) if (x) salas.push(x);
       if (salas.length) { salasProntas = true; comprimento = 0; larg = Math.max(2.5, salas[0].largura * 0.85); }
     });
-    // Revestimento: placas lisas com a foto do muro, coladas por fora das quatro paredes, na altura delas; nas pontas, a abertura da porta.
-    const revestir = (muroModelo: THREE.Object3D, s0: { comprimento: number; largura: number; altura: number }) => {
-      let foto: THREE.Texture | null = null;
-      muroModelo.traverse((o) => { const m = (o as THREE.Mesh).material as THREE.MeshStandardMaterial | undefined; if (!foto && m?.map) foto = m.map; });
-      if (!foto) return;
+    // Revestimento: placas lisas de mármore preto (o do projeto, tileable), coladas por fora das quatro paredes, na altura delas;
+    // nas pontas, a abertura da porta; as passagens também.
+    const marmorePreto = new THREE.TextureLoader().load(`${import.meta.env.BASE_URL}${encodeURI("modelos/superfícies/marmores/marmore-preto-4k.jpg")}`);
+    marmorePreto.colorSpace = THREE.SRGBColorSpace; marmorePreto.wrapS = marmorePreto.wrapT = THREE.RepeatWrapping; marmorePreto.anisotropy = 8;
+    const LADO_TEXTURA = 1.6; // metros de parede por repetição da textura
+    const revestir = (s0: { comprimento: number; largura: number; altura: number }) => {
       const E = 0.12, h = s0.altura, meia = s0.largura / 2, C = s0.comprimento;
       const placa = (comp: number, x: number, z: number, aoLongo: boolean) => {
-        const t = (foto as THREE.Texture).clone(); t.wrapS = THREE.MirroredRepeatWrapping; t.wrapT = THREE.ClampToEdgeWrapping;
-        t.repeat.set(Math.max(1, comp / (ALT_MURO * 1.6)), 0.92); t.needsUpdate = true; // a faixa de baixo da foto (chão) fica de fora
-        const mat = new THREE.MeshStandardMaterial({ map: t, roughness: 0.95, color: new THREE.Color(1.15, 1.1, 1.05) });
+        const t = marmorePreto.clone(); t.repeat.set(comp / LADO_TEXTURA, h / LADO_TEXTURA); t.needsUpdate = true;
+        const mat = new THREE.MeshStandardMaterial({ map: t, roughness: 0.3, metalness: 0.05 }); // mármore polido
         const g = aoLongo ? new THREE.BoxGeometry(E, h, comp) : new THREE.BoxGeometry(comp, h, E);
         const m = new THREE.Mesh(g, mat); m.position.set(x, h / 2, z); m.receiveShadow = true; mundo.add(m);
       };
@@ -164,7 +164,7 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
         const m = s0.modelo.clone(true); m.position.z = 0; mundo.add(m);
         const z = s0.comprimento;
         passagem(z);
-        if (muroAtual && REVESTIR[sala % REVESTIR.length]) revestir(muroAtual.modelo, s0);
+        if (REVESTIR[sala % REVESTIR.length]) revestir(s0);
         else if (muroAtual) for (const lado of [-1, 1]) for (let zz = 0; zz < z; zz += muroAtual.comprimento) { // muro colado por fora das paredes externas
           const w = muroAtual.modelo.clone(true); w.position.set(lado * (s0.largura / 2 + muroAtual.espessura / 2), 0, -zz); mundo.add(w); }
         marcarParedes();

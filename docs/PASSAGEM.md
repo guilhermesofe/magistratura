@@ -416,4 +416,4 @@ Uso pessoal de estudo.
 - Fundo atrás da maquete da galeria (20/12): 4 imagens feitas no Gemini em `public/galerias/fundos/fundo-1..4.jpg`; `FUNDO` em CorredorObras.tsx = 3 (penumbra), escolhido pelo usuário. Comparar: `fundos-teste.html?sala=0&fundo=3` (`src/testeFundos.tsx`). A torre do Sketchfab não foi usada (o fundo era do site, não vinha no arquivo).
 - Zoom da apostila (20/12): a galeria saiu de dentro da rolagem (painel fixo à direita, 400/560 px); o zoom (botões, Ctrl +/−, Ctrl + roda ou pinça) aumenta só o PDF. Fios desenhados na área que junta as duas (`area` no Leitor).
 - Maquete (20/12): INCL 0,95 → 1,12; parede da frente em vidro por plano de corte que segue a câmera (`frente`/`vidro`/`fantasma` em CorredorObras.tsx, `CORTE_FRENTE` = [0,6; 2,4; 0,6] m). Conferido em print nas galerias 1, 2 e 4 (página de teste).
-- Galeria 1 (20/12): muro trocado por revestimento liso (`REVESTIR`, função `revestir`), conferido em print.
+- Galeria 1 (20/12): muro trocado por revestimento liso de mármore preto (`REVESTIR`, função `revestir`, textura marmore-preto-4k.jpg), conferido em print.
