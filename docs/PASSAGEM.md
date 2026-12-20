@@ -421,3 +421,4 @@ Uso pessoal de estudo.
 - 20/12: `REVESTIR` = todas; porta das pontas aberta por shader (discard na faixa da porta, `furo` em revestirDentro). Conferido em print nas 3 galerias.
 - 20/12: maquete volta sozinha à vista padrão após arrastar (`soltouEm`, `duplo`). Print do usuário mostrava a maquete vista de cima e torta.
 - 20/12: paredes viraram blocos maciços (`bloco` em revestirDentro); vidro da frente pela face de dentro medida (`interior`). Conferido em print nas 3 galerias + retorno após giro.
+- 20/12: espessura única `T` nas pontas, shader apaga o modelo fora do interior e fora da caixa externa, piso da porta/passagem próprio, enquadramento por `caixaFora`. Conferido em print (frente e girada) nas 3 galerias.

@@ -145,7 +145,7 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
       // as quatro paredes são blocos maciços (revestirDentro); aqui só as passagens das pontas
       void meia; void C;
       // passagens das pontas: também lisas, no mesmo revestimento
-      for (const zc of [PASSAGEM / 2 + E, -C - PASSAGEM / 2 - E]) for (const lado of [-1, 1]) placa(PASSAGEM, lado * (VAO / 2 + E / 2), zc, true);
+      void placa; // as passagens também são blocos maciços (revestirDentro)
     };
     // Por dentro: placas lisas de mármore preto na frente de cada parede, na parte mais saliente dela (cobre os nichos dos quadros tirados).
     // A posição de cada parede é medida com raios do meio da sala até ela, a 1,2 m do piso (acima dos bancos).
@@ -171,9 +171,13 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
         const g = aoLongo ? new THREE.BoxGeometry(E, h, larg) : new THREE.BoxGeometry(larg, h, E);
         const pm = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ map: t, roughness: 0.3, metalness: 0.05 })); pm.position.set(x, h / 2, z); pm.receiveShadow = true; mundo.add(pm);
       };
-      // a porta das pontas é só abertura: o que o modelo tem ali (portas, batentes, parede) some; o piso fica
+      const F = 0.12, meia = s0.largura / 2;
+      // as paredes agora são os blocos de mármore: do modelo fica só o que está DENTRO da sala (piso, bancos...);
+      // as paredes antigas e as portas das pontas somem (a porta é só abertura). O piso fica.
+      const ix0 = xe - E / 2 + 0.005, ix1 = xd + E / 2 - 0.005, iz0 = zf - E / 2 + 0.005, iz1 = zn + E / 2 - 0.005;
+      const ox = Math.max(meia + F, xd + E / 2 + 0.2), T0 = ox - (xd + E / 2), oz0 = zf - E / 2 - T0, oz1 = zn + E / 2 + T0;
       const furo = (mat: THREE.Material) => {
-        const cod = `if (vMundo.y > 0.05 && abs(vMundo.x) < ${(VAO / 2).toFixed(3)} && (vMundo.z < ${(zf + 0.05).toFixed(3)} || vMundo.z > ${(zn - 0.05).toFixed(3)})) discard;`;
+        const cod = `if (abs(vMundo.x) > ${ox.toFixed(3)} || vMundo.z < ${oz0.toFixed(3)} || vMundo.z > ${oz1.toFixed(3)}) discard; if (vMundo.y > 0.05 && (vMundo.x < ${ix0.toFixed(3)} || vMundo.x > ${ix1.toFixed(3)} || vMundo.z < ${iz0.toFixed(3)} || vMundo.z > ${iz1.toFixed(3)})) discard;`;
         mat.onBeforeCompile = (sh) => {
           sh.vertexShader = sh.vertexShader.replace("#include <common>", "#include <common>\nvarying vec3 vMundo;")
             .replace("#include <project_vertex>", "#include <project_vertex>\nvMundo = (modelMatrix * vec4(transformed, 1.0)).xyz;");
@@ -185,20 +189,25 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
       modeloSala.traverse((o) => { const ms = o as THREE.Mesh; if (ms.isMesh) ([] as THREE.Material[]).concat(ms.material).forEach(furo); });
       // paredes MACIÇAS: cada parede é um bloco só de mármore preto, da face de dentro até a de fora (12 cm além da sala), topo fechado
       void placa;
-      const F = 0.12, meia = s0.largura / 2;
       const bloco = (x0: number, x1: number, z0: number, z1: number) => {
         const lx = Math.abs(x1 - x0), lz = Math.abs(z1 - z0); if (lx < 0.01 || lz < 0.01) return;
         const t = marmorePreto.clone(); t.repeat.set(Math.max(lx, lz) / LADO_TEXTURA, h / LADO_TEXTURA); t.needsUpdate = true;
         const b = new THREE.Mesh(new THREE.BoxGeometry(lx, h, lz), new THREE.MeshStandardMaterial({ map: t, roughness: 0.3, metalness: 0.05 }));
         b.position.set((x0 + x1) / 2, h / 2, (z0 + z1) / 2); b.castShadow = b.receiveShadow = true; mundo.add(b);
       };
-      const xi = xd + E / 2, xo = meia + F, xie = xe - E / 2, zfi = zf - E / 2, zni = zn + E / 2, zfo = -C - F, zno = F;
-      interior = { xe: xie, xd: xi, zf: zfi, zn: zni };
+      const xi = xd + E / 2, xo = Math.max(meia + F, xi + 0.2), xie = xe - E / 2, zfi = zf - E / 2, zni = zn + E / 2;
+      const T = xo - xi; // espessura de TODAS as paredes = a dos lados (as pontas não engrossam por cima do hall do modelo)
+      const zfo = zfi - T, zno = zni + T;
+      interior = { xe: xie, xd: xi, zf: zfi, zn: zni }; caixaFora = { meia: xo, z0: zno + PASSAGEM, z1: zfo - PASSAGEM };
       bloco(xi, xo, zno, zfo); bloco(-xo, xie, zno, zfo); // lados, de ponta a ponta
       for (const [z0, z1] of [[zfi, zfo], [zni, zno]]) { bloco(xie, -VAO / 2, z0, z1); bloco(VAO / 2, xi, z0, z1); } // pontas, com a porta aberta
+      // passagens: blocos maciços encostados na parede da ponta, dos dois lados da porta (sem fresta nas quinas)
+      for (const [z0, z1] of [[zni, zno + PASSAGEM], [zfi, zfo - PASSAGEM]]) { // piso da porta e da passagem
+        const pz = new THREE.Mesh(new THREE.BoxGeometry(VAO, 0.1, Math.abs(z1 - z0)), chao); pz.position.set(0, -0.05, (z0 + z1) / 2); pz.receiveShadow = true; mundo.add(pz); }
+      for (const [z0, z1] of [[zno, zno + PASSAGEM], [zfo, zfo - PASSAGEM]]) { bloco(-VAO / 2 - 0.3, -VAO / 2, z0, z1); bloco(VAO / 2, VAO / 2 + 0.3, z0, z1); }
     };
     const montarCorredor = (L: number) => {
-      mundo.clear(); fantasma.clear(); comprimento = L;
+      mundo.clear(); fantasma.clear(); interior = null; caixaFora = null; comprimento = L;
       if (salasProntas) { // uma sala só, com as passagens de muro nas duas pontas
         // uma galeria por apostila: o mesmo modelo segue do início ao fim; o muro da apostila fica nas duas pontas (ligação com a anterior e a próxima)
         const s0 = salas[0];
@@ -206,7 +215,7 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
         const passagem = (z: number) => {
           if (!muroAtual) return;
           if (!REVESTIR[sala % REVESTIR.length]) for (const lado of [-1, 1]) { const w = muroAtual.modelo.clone(true); w.scale.z = PASSAGEM / muroAtual.comprimento; w.position.set(lado * (VAO / 2 + muroAtual.espessura / 2), 0, -z); mundo.add(w); }
-          const piso = new THREE.Mesh(new THREE.BoxGeometry(VAO, 0.1, PASSAGEM), chao); piso.position.set(0, -0.05, -z - PASSAGEM / 2); mundo.add(piso);
+          if (!REVESTIR[sala % REVESTIR.length]) { const piso = new THREE.Mesh(new THREE.BoxGeometry(VAO, 0.1, PASSAGEM), chao); piso.position.set(0, -0.05, -z - PASSAGEM / 2); mundo.add(piso); }
         };
         passagem(PASSAGEM * -1);
         // uma sala só por apostila, no tamanho dela (sem cópias e sem esticar): a apostila inteira cabe nela
@@ -229,7 +238,8 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
     // (parede da ponta, muro, passagem) é desenhado como vidro; o resto, normal. Assim as obras ficam sempre à vista.
     const frente = new THREE.Plane(), vidro = new THREE.Plane();
     const fantasma = new THREE.Group(); cena.add(fantasma);
-    let interior: { xe: number; xd: number; zf: number; zn: number } | null = null; // faces de dentro das paredes (medidas)
+    let interior: { xe: number; xd: number; zf: number; zn: number } | null = null;
+    let caixaFora: { meia: number; z0: number; z1: number } | null = null; // a sala revestida inteira, com as passagens (enquadramento) // faces de dentro das paredes (medidas)
     const marcarParedes = () => {
       fantasma.clear(); mundo.updateMatrixWorld(true);
       const copias: THREE.Mesh[] = [];
@@ -349,9 +359,9 @@ export default function CorredorObras({ raiz, rolagem, obras, sala = 0, fundo = 
       let alvo: THREE.Vector3;
       if (salasProntas) {
         // uma sala só: a maquete inteira à vista, parada (a distância é a menor em que a sala toda cabe no quadro)
-        alvo = new THREE.Vector3(0, 0, -L / 2);
+        alvo = new THREE.Vector3(0, 0, caixaFora ? (caixaFora.z0 + caixaFora.z1) / 2 : -L / 2);
         cam.fov = 35; cam.updateProjectionMatrix();
-        const meia = salas[0].largura / 2, alto = PAREDE, z0 = PASSAGEM, z1 = -L - PASSAGEM;
+        const meia = caixaFora?.meia ?? salas[0].largura / 2, alto = PAREDE, z0 = caixaFora?.z0 ?? PASSAGEM, z1 = caixaFora?.z1 ?? -L - PASSAGEM;
         const cantos = [-meia, meia].flatMap((x) => [0, alto].flatMap((y) => [z0, z1].map((z) => new THREE.Vector3(x, y, z))));
         cam.clearViewOffset();
         const cabe = (d: number) => {
