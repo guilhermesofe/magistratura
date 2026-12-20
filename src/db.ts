@@ -165,6 +165,14 @@ export async function pularParaOProximoCiclo(ids: number[]) {
   }
 }
 
+/** As aulas do mesmo curso (mesma matéria e curso), na ordem: cada uma vira uma sala da galeria. */
+export async function aulasDoCurso(itemId: number): Promise<ItemFila[]> {
+  return (await db()).select<ItemFila[]>(
+    `${SELECT_ITENS} WHERE i.materia_id = (SELECT materia_id FROM itens WHERE id = $1)
+       AND COALESCE(i.curso, '') = COALESCE((SELECT curso FROM itens WHERE id = $1), '') AND i.aula IS NOT NULL
+     ORDER BY i.aula, i.id`, [itemId]);
+}
+
 /** Uma aula qualquer, para estudá-la fora da programação (pela Biblioteca). */
 export async function itemFilaPorId(id: number): Promise<ItemFila | null> {
   const r = await (await db()).select<ItemFila[]>(`${SELECT_ITENS} WHERE i.id = $1`, [id]);

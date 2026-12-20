@@ -8,8 +8,9 @@ import { Scale, ArrowLeft, BookA, Eraser, Eye, EyeOff, Library, Link2, PanelRigh
 import type { Arquivo, Marcacao, NotaPdf } from "../db";
 import { anotacoesDoItem, citacoesDe, registrarJurisNaApostila, excluirMarcacao, excluirNotaPdf, extrasDoItem, lerArquivo, listarMarcacoes, listarNotasPdf, listarPdfsDaBiblioteca, pdfPorId, salvarMarcacao, salvarNotaPdf, type PdfDaBiblioteca } from "../db";
 import InfoInstrumento from "./InfoInstrumento";
-import { itemFilaPorId, lerPreferencia, salvarPreferencia } from "../db";
-import GaleriaPorDentro from "./GaleriaPorDentro";
+import { aulasDoCurso, itemFilaPorId, lerPreferencia, salvarPreferencia } from "../db";
+import GaleriaPorDentro, { type ObraNoCorredor } from "./GaleriaPorDentro";
+import type { NumeroNaObra } from "./ObraEm3D";
 import { CHAVE_FIOS, caminhoDoFio, chaveObra, corDaObra, proximoNumero, type FioObra, type FiosPorObra, cabecalho, cartoesDasObras, pavilhoesDaAula, type NumeroObra, type PavilhaoNaApostila } from "../obrasApostila";
 import { ROTULO_SITUACAO, ROTULO_TIPO, superada } from "../juris";
 import { citacao, partesDaNota, textoSimples, type Citacao } from "../citacao";
@@ -106,6 +107,20 @@ export default function Leitor({ arquivo, titulo, carregar, onAbrirFora, onFecha
 
 const tituloDoPdf = (a: PdfDaBiblioteca) => [a.materia, a.curso, a.aula != null ? `Aula ${a.aula}` : null, a.titulo].filter(Boolean).join(" · ");
 
+/** Obras do palácio de uma aula (um cartão por obra, ao lado do trecho do seu tema). */
+async function obrasDaAula(item: { materia: string; curso?: string | null; aula?: number | null }) {
+  const mapa = await fetch("/galerias/obras-apostila.json").then((r) => r.json() as Promise<PavilhaoNaApostila[]>).catch(() => []);
+  const pavs = pavilhoesDaAula(mapa, { materia: item.materia, curso: item.curso ?? null, aula: item.aula ?? null });
+  const out: { texto: string; trecho: string; galeria: string; obra: string }[] = [];
+  for (const g of [...new Set(pavs.map((p) => p.galeria))]) {
+    const [base, ed] = await Promise.all([fetch(`/${g}.obras.json`).then((r) => r.json() as Promise<NumeroObra[]>).catch(() => []), lerPreferencia(`galeria.conceitos.v2.${g}`).catch(() => null)]);
+    const meus = JSON.parse(ed ?? "{}") as Record<string, NumeroObra[]>;
+    const numeros = [...base.filter((o) => !meus[o.id.split("-")[0]]), ...Object.values(meus).flat()];
+    for (const p of pavs.filter((x) => x.galeria === g)) out.push(...cartoesDasObras(numeros, p));
+  }
+  return out;
+}
+
 function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, onAbrirFora, onFechar, onAbrir, voltarPara, onVoltar }: {
   arquivo: Arquivo;
   titulo: string;
@@ -169,6 +184,7 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
   }
   const [notas, setNotas] = useState<NotaPdf[]>([]);
   const [ancoras, setAncoras] = useState<Ancora[]>([]);
+  const [salasCurso, setSalasCurso] = useState<{ id: number; titulo: string; obras: ObraNoCorredor[] | null }[]>([]);
   const [obras3d, setObras3d] = useState<Record<string, { galeria: string; obra: string }>>({});
   // Números das obras ligados por fio a trechos da apostila
   const [fios, setFios] = useState<FiosPorObra>({});
@@ -216,20 +232,17 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
       const extras = await extrasDoItem(arquivo.item_id);
       const doutrina = (await anotacoesDoItem(arquivo.item_id).catch(() => [])).filter((a) => a.texto.startsWith("📖") && a.texto.includes("🔎"));
       // Obras do palácio desta aula: cada uma vira cartão na margem, ao lado do trecho do seu tema
-      const obras = await (async () => {
-        const item = await itemFilaPorId(arquivo.item_id).catch(() => null);
-        if (!item) return [];
-        const mapa = await fetch("/galerias/obras-apostila.json").then((r) => r.json() as Promise<PavilhaoNaApostila[]>).catch(() => []);
-        const pavs = pavilhoesDaAula(mapa, { materia: item.materia, curso: item.curso ?? null, aula: item.aula ?? null });
-        const out: { texto: string; trecho: string; galeria: string; obra: string }[] = [];
-        for (const g of [...new Set(pavs.map((p) => p.galeria))]) {
-          const [base, ed] = await Promise.all([fetch(`/${g}.obras.json`).then((r) => r.json() as Promise<NumeroObra[]>).catch(() => []), lerPreferencia(`galeria.conceitos.v2.${g}`).catch(() => null)]);
-          const meus = JSON.parse(ed ?? "{}") as Record<string, NumeroObra[]>;
-          const numeros = [...base.filter((o) => !meus[o.id.split("-")[0]]), ...Object.values(meus).flat()];
-          for (const p of pavs.filter((x) => x.galeria === g)) out.push(...cartoesDasObras(numeros, p));
-        }
-        return out;
-      })().catch(() => []);
+      const item = await itemFilaPorId(arquivo.item_id).catch(() => null);
+      const obras = item ? await obrasDaAula(item).catch(() => []) : [];
+      // galeria: cada aula do curso é uma sala, na ordem (a desta apostila usa as posições das notas)
+      if (item) aulasDoCurso(item.id).then(async (aulas) => {
+        const salas = await Promise.all(aulas.map(async (a) => ({ id: a.id, titulo: a.titulo,
+          obras: a.id === item.id ? null : (await obrasDaAula(a).catch(() => [])).map((o, i) => {
+            const chave = chaveObra(o.galeria, o.obra);
+            return { chave, galeria: o.galeria, obra: o.obra, pagina: 0, y: i, texto: o.texto, cor: corDaObra(chave), numeros: [] as NumeroNaObra[] };
+          }) })));
+        if (vivo) setSalasCurso(salas);
+      }).catch(() => {});
       if (vivo) setObras3d(Object.fromEntries(obras.map((o) => [cabecalho(o.texto), { galeria: o.galeria, obra: o.obra }])));
       if (!extras.length && !doutrina.length && !obras.length) return;
       const paginas: PaginaTexto[] = [];
@@ -521,7 +534,7 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
       {/* A galeria fica fora da rolagem: o zoom aumenta só a apostila, e a maquete continua do mesmo tamanho, sempre à vista. */}
       {doc && <div className="relative hidden w-[46%] shrink-0 lg:block xl:w-[52%]">
         {/* a galeria por dentro: anda-se nela (a maquete antiga foi retirada) */}
-        <GaleriaPorDentro obras={corredor} onNovoNumero={(chave, p) => setLigando({ chave, n: proximoNumero(fios[chave]), p })} />
+        <GaleriaPorDentro salas={salasCurso.length ? salasCurso.map((x) => ({ titulo: x.titulo, obras: x.obras ? x.obras.map((o) => ({ ...o, numeros: fios[o.chave] ?? [] })) : corredor, atual: x.id === arquivo.item_id })) : [{ titulo: titulo, obras: corredor, atual: true }]} onNovoNumero={(chave, p) => setLigando({ chave, n: proximoNumero(fios[chave]), p })} />
       </div>}
       {doc && <Fios raiz={area} fios={fios} arquivo={arquivo.arquivo} />}
       </div>

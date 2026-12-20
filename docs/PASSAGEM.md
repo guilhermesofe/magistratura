@@ -440,3 +440,4 @@ Uso pessoal de estudo.
 - CorredorObras.tsx removido; GaleriaPorDentro com sanca (RectAreaLight + fita), Reflector no piso. Teste: fundos-teste.html?obras=1.
 - Galeria por dentro: luz neutra, spots mirando a parede com penumbra total, Reflector em baixa resolução (esfumado).
 - 2026-12-20: GaleriaPorDentro com 3 salas ligadas por vãos do chão ao teto (sanca → claraboia → lisa); obras só na sala 1.
+- 2026-12-20: Galeria: cada sala = uma aula do curso (aulasDoCurso no db.ts), entrada sempre à esquerda no fundo; formatos alternam sanca/claraboia/lisa.
