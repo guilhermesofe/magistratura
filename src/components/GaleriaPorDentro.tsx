@@ -39,7 +39,7 @@ export default function GaleriaPorDentro({ obras, onNovoNumero }: {
     const COMP = porLado * VAO + 4; // comprimento da sala: cabe tudo, com folga nas pontas
     const cena = new THREE.Scene();
     cena.background = new THREE.Color(0xc9cbcd);
-    cena.add(new THREE.HemisphereLight(0xffffff, 0xa8a8a8, 1.15));
+    cena.add(new THREE.HemisphereLight(0xf2f5fa, 0xa0a2a6, 1.0));
 
     // sala: paredes cinza claras, teto, piso claro e brilhante (reflexo suave)
     const parede = new THREE.MeshStandardMaterial({ color: 0xb4b6b8, roughness: 0.9 });
@@ -47,9 +47,9 @@ export default function GaleriaPorDentro({ obras, onNovoNumero }: {
     const caixaSala = (w: number, h: number, d: number, x: number, y: number, z: number, m: THREE.Material) => {
       const b = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), m); b.position.set(x, y, z); b.receiveShadow = true; sala.add(b); return b; };
     // piso com reflexo de verdade (espelho embaixo) e uma camada clara semitransparente por cima: reflexo suave, como na referência
-    const espelho = new Reflector(new THREE.PlaneGeometry(LARG, COMP), { textureWidth: 1024, textureHeight: 1024, color: 0x8a8b8c });
+    const espelho = new Reflector(new THREE.PlaneGeometry(LARG, COMP), { textureWidth: 192, textureHeight: 384, color: 0x8a8b8c } /* baixa resolução = reflexo esfumado, como na imagem */);
     espelho.rotation.x = -Math.PI / 2; espelho.position.set(0, 0, -COMP / 2); sala.add(espelho);
-    const veu = new THREE.Mesh(new THREE.PlaneGeometry(LARG, COMP), new THREE.MeshStandardMaterial({ color: 0xd4d5d6, roughness: 0.35, transparent: true, opacity: 0.86 }));
+    const veu = new THREE.Mesh(new THREE.PlaneGeometry(LARG, COMP), new THREE.MeshStandardMaterial({ color: 0xd4d5d6, roughness: 0.35, transparent: true, opacity: 0.9 }));
     veu.rotation.x = -Math.PI / 2; veu.position.set(0, 0.003, -COMP / 2); veu.receiveShadow = true; sala.add(veu);
     // teto rebaixado no meio e SANCA de luz de ponta a ponta junto de cada parede: um rasgo entre o teto e a parede de onde desce a luz
     const tetoM = new THREE.MeshStandardMaterial({ color: 0xb9bbbd, roughness: 0.95, emissive: 0x6c6e70 }); // teto cinza médio, como na referência
@@ -60,9 +60,9 @@ export default function GaleriaPorDentro({ obras, onNovoNumero }: {
     RectAreaLightUniformsLib.init();
     for (const lado of [-1, 1]) {
       // fita de luz escondida no rasgo + luz de área que lava a parede de cima para baixo
-      const fita = new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.03, COMP), new THREE.MeshBasicMaterial({ color: 0xfffaf0 }));
+      const fita = new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.03, COMP), new THREE.MeshBasicMaterial({ color: 0xf7f9ff }));
       fita.position.set(lado * (LARG / 2 - SANCA * 0.7), ALT + SANCA_ALT - 0.02, -COMP / 2); sala.add(fita);
-      const ra = new THREE.RectAreaLight(0xfff6ea, 6, COMP, SANCA * 0.8);
+      const ra = new THREE.RectAreaLight(0xf4f7ff, 6, COMP, SANCA * 0.8);
       ra.position.set(lado * (LARG / 2 - SANCA / 2), ALT + SANCA_ALT - 0.05, -COMP / 2); ra.lookAt(lado * (LARG / 2 - SANCA / 2), 0, -COMP / 2);
       ra.rotateZ(Math.PI / 2); cena.add(ra);
     }
@@ -73,7 +73,7 @@ export default function GaleriaPorDentro({ obras, onNovoNumero }: {
     const spot = (x: number, z: number, alvo: THREE.Vector3) => {
       const a = new THREE.Mesh(new THREE.CylinderGeometry(0.09, 0.09, 0.02, 24), aro); a.position.set(x, ALT + SANCA_ALT - 0.005, z); sala.add(a);
       const l = new THREE.Mesh(new THREE.CircleGeometry(0.06, 24), luz); l.rotation.x = Math.PI / 2; l.position.set(x, ALT + SANCA_ALT - 0.02, z); sala.add(l);
-      const s = new THREE.SpotLight(0xfff6ec, 55, 9, Math.PI / 5, 0.65, 1.3); s.position.set(x, ALT + SANCA_ALT - 0.05, z); s.target.position.copy(alvo);
+      const s = new THREE.SpotLight(0xf6f8ff, 100, 10, Math.PI / 4.2, 1.0, 1.6); /* branco neutro; penumbra total: arco suave na parede, sem borda */ s.position.set(x, ALT + SANCA_ALT - 0.05, z); s.target.position.copy(alvo);
       s.castShadow = true; s.shadow.mapSize.set(1024, 1024); s.shadow.bias = -0.0006; s.shadow.normalBias = 0.03; cena.add(s, s.target);
     };
 
@@ -113,7 +113,7 @@ export default function GaleriaPorDentro({ obras, onNovoNumero }: {
         if (!plana && quina && ordem.length > 2) suporte.rotation.y = Math.atan2(0 - x, -COMP / 2 - z) - Math.atan2(-lado, 0);
         suporte.traverse((m) => { const ms = m as THREE.Mesh; if (ms.isMesh) { ms.castShadow = true; ms.receiveShadow = true; ms.userData.chave = `${o.galeria}#${o.obra}`; } });
         sala.add(suporte); alvos.push(suporte);
-        spot(lado * (LARG / 2 - SANCA * 0.45), z, new THREE.Vector3(x, Math.min(tam.y, ALT) * 0.6, z));
+        spot(lado * (LARG / 2 - SANCA * 0.45), z, new THREE.Vector3(lado * LARG / 2, 1.4, z) /* mira a parede: o arco de luz nasce no alto e desce, como na imagem */);
       }).catch(() => {});
     });
 
