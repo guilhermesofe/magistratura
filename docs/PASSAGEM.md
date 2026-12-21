@@ -459,4 +459,4 @@ Uso pessoal de estudo.
 - Toda ligação entre salas tem corredor, inclusive da sala 1 para a 2 (sem virada direta).
 - Formatos de sala NUNCA se repetem: só há tantas salas quantos formatos (hoje 7); aulas além disso esperam novos modelos do usuário.
 - Sala janelas: paisagem 240 m + chão de folhas lá fora: de perto e de lado não sobra branco.
-- Paisagem 360 de outono (paisagem-360-outono.jpg, já desvirada) guardada para uma sala nova e MAIOR com janelas; a sala de janelas atual fica com a floresta vermelha.
+- Sala de janelas: paisagem 360 de outono (paisagem-360-outono.jpg) em volta da sala. A floresta vermelha (paisagem-janelas.jpg) fica guardada.

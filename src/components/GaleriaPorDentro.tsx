@@ -64,7 +64,7 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
      *  teto rebaixado ou CLARABOIA, paredes. portaEsqZ: vão na parede esquerda (z do centro); portaFrente: vão no meio da parede da entrada. */
     // lateral de vidro do chão ao teto, com pilares de concreto, e a paisagem lá fora (panorâmica 4:1 do bosque no outono, 16384 × 4096)
     const paisagem = new THREE.TextureLoader().load("/galerias/salas/paisagem-outono.jpg", (t) => { t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; });
-    const paisagemJanelas = new THREE.TextureLoader().load("/galerias/salas/paisagem-janelas.jpg", (t) => { t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; });
+    const paisagem360 = new THREE.TextureLoader().load("/galerias/salas/paisagem-360-outono.jpg", (t) => { t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; });
     const vidraca = (g: THREE.Group, L: number, C: number, H: number) => {
       const concreto = new THREE.MeshStandardMaterial({ color: 0xcfcac2, roughness: 0.95 });
       const caixilho = new THREE.MeshStandardMaterial({ color: 0x55585c, roughness: 0.5, metalness: 0.5 });
@@ -143,13 +143,9 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
         for (let k = 0; k <= 6; k++) bx(0.06, H - 1.15, 0.12, -L / 2 + (k * L) / 6, 0.9 + (H - 1.15) / 2, -C - 0.05, caixilho);
         bx(L, 0.05, 0.12, 0, 2.2, -C - 0.05, caixilho);
         // lá fora: o bosque vermelho de outono (panorâmica 8192 × 2048), grande o bastante para encher a janela de qualquer ângulo
-        const lfJ = 240, alJ = lfJ / 4; // bem grande e longe: enche a janela de qualquer ângulo, sem sobra branca
-        const ceuJ = new THREE.Mesh(new THREE.PlaneGeometry(lfJ, alJ), new THREE.MeshBasicMaterial({ map: paisagemJanelas, fog: false }));
-        ceuJ.position.set(0, alJ / 2 - alJ * 0.22, -C - 30); g.add(ceuJ);
-        // chão de folhas lá fora (a faixa de baixo da paisagem): de perto e de lado não sobra branco sob a vista
-        const folhas = paisagemJanelas.clone(); folhas.wrapS = folhas.wrapT = THREE.MirroredRepeatWrapping; folhas.repeat.set(6, 0.2); folhas.needsUpdate = true;
-        const chaoJ = new THREE.Mesh(new THREE.PlaneGeometry(lfJ, 30), new THREE.MeshBasicMaterial({ map: folhas, fog: false }));
-        chaoJ.rotation.x = -Math.PI / 2; chaoJ.position.set(0, 0, -C - 15); g.add(chaoJ);
+        // paisagem 360 de outono em volta da sala: de qualquer ângulo, sem sobra, com chão de verdade lá fora
+        const esf = new THREE.Mesh(new THREE.SphereGeometry(60, 64, 32), new THREE.MeshBasicMaterial({ map: paisagem360, side: THREE.BackSide, fog: false }));
+        esf.scale.x = -1; esf.position.set(0, 1.6, -C / 2); g.add(esf);
         // arandelas redondas nas paredes, entre as obras
         const ar = new THREE.MeshBasicMaterial({ color: 0xffffff }); /* arandela acesa */
         for (const sx of [-1, 1]) for (let zz = -2; zz > -C + 1; zz -= 4.5) {
