@@ -231,3 +231,4 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Toda ligação entre salas tem corredor, inclusive da sala 1 para a 2 (sem virada direta).
 - Formatos de sala NUNCA se repetem: só há tantas salas quantos formatos (hoje 7); aulas além disso esperam novos modelos do usuário.
 - Sala de VIDRO: paisagem 360 de outono (paisagem-360-outono.jpg) em volta da sala. Sala de JANELAS: paisagem 360 do bosque das fadas (paisagem-360-fadas.jpg); floresta vermelha (paisagem-janelas.jpg) guardada. paisagem-outono.jpg fica guardada.
+- Sala de janelas: os redondos brancos das paredes viraram claraboias redondas (buracos reais, com aro), que mostram a mesma paisagem 360 de ângulos diferentes ao andar.

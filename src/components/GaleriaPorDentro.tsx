@@ -127,11 +127,25 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
       // parede direita inteira; esquerda com vão (se houver)
       for (const [lado, pz] of [[-1, portaEsqZ], [1, portaDirZ]] as [number, number | null][]) {
         const xp = lado * (L / 2 + 0.05);
+        // janelas: as paredes laterais têm claraboias redondas (buracos para fora, a paisagem 360 aparece por eles)
+        const furos = est !== "janelas" ? [] : (() => { const f: number[] = []; for (let zz = -2; zz > -C + 1; zz -= 4.5)
+          if (!(lado < 0 && pz !== null && Math.abs(zz - pz) < PORTA_L / 2 + 0.6)) f.push(zz); return f; })();
+        const bxp = (w: number, h: number, d: number, x: number, y: number, z: number, m: THREE.Material) => {
+          const za = z + d / 2, zb = z - d / 2, dentro = furos.filter((f) => f < za - 0.5 && f > zb + 0.5);
+          if (!dentro.length) return bx(w, h, d, x, y, z, m);
+          const sh = new THREE.Shape(); sh.moveTo(zb, 0); sh.lineTo(za, 0); sh.lineTo(za, h); sh.lineTo(zb, h); sh.closePath();
+          for (const f of dentro) { const c = new THREE.Path(); c.absarc(f, 2.6, 0.4, 0, Math.PI * 2, true); sh.holes.push(c); }
+          const geo = new THREE.ExtrudeGeometry(sh, { depth: w, bevelEnabled: false, curveSegments: 40 });
+          const me = new THREE.Mesh(geo, m); me.rotation.y = -Math.PI / 2; me.position.set(x + w / 2, 0, 0); me.receiveShadow = true; g.add(me);
+          for (const f of dentro) { // aro escuro em volta de cada claraboia
+            const aro = new THREE.Mesh(new THREE.TorusGeometry(0.42, 0.03, 10, 48), new THREE.MeshStandardMaterial({ color: 0x55585c, roughness: 0.5, metalness: 0.4 }));
+            aro.rotation.y = Math.PI / 2; aro.position.set(x - Math.sign(x) * 0.06, 2.6, f); g.add(aro); }
+        };
         if (est === "vidro" && lado > 0) { vidraca(g, L, C, H); continue; } // vidro na lateral direita (à esquerda ficam a porta e as obras)
-        if (pz === null) { bx(0.1, H, C, xp, H / 2, -C / 2, parede); continue; }
+        if (pz === null) { bxp(0.1, H, C, xp, H / 2, -C / 2, parede); continue; }
         const z1 = pz + PORTA_L / 2, z2 = pz - PORTA_L / 2;
-        bx(0.1, H, -z1, xp, H / 2, z1 / 2, parede); // da entrada até a porta (só um vão, do chão ao teto)
-        bx(0.1, H, z2 + C, xp, H / 2, (z2 - C) / 2, parede); // da porta até o fundo
+        bxp(0.1, H, -z1, xp, H / 2, z1 / 2, parede); // da entrada até a porta (só um vão, do chão ao teto)
+        bxp(0.1, H, z2 + C, xp, H / 2, (z2 - C) / 2, parede); // da porta até o fundo
       }
       if (est !== "janelas") bx(L, H, 0.1, 0, H / 2, -C - 0.05, parede); // parede do fundo
       else {
@@ -141,16 +155,9 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
         const caixilho = new THREE.MeshStandardMaterial({ color: 0x9a9da0, roughness: 0.5, metalness: 0.4 });
         for (let k = 0; k <= 6; k++) bx(0.06, H - 1.15, 0.12, -L / 2 + (k * L) / 6, 0.9 + (H - 1.15) / 2, -C - 0.05, caixilho);
         bx(L, 0.05, 0.12, 0, 2.2, -C - 0.05, caixilho);
-        // lá fora: o bosque vermelho de outono (panorâmica 8192 × 2048), grande o bastante para encher a janela de qualquer ângulo
         // paisagem 360 (bosque das fadas) em volta da sala: de qualquer ângulo, sem sobra, com chão de verdade lá fora
         const esf = new THREE.Mesh(new THREE.SphereGeometry(60, 64, 32), new THREE.MeshBasicMaterial({ map: paisagemJanelas, side: THREE.BackSide, fog: false }));
         esf.scale.x = -1; esf.position.set(0, 1.6, -C / 2); g.add(esf);
-        // arandelas redondas nas paredes, entre as obras
-        const ar = new THREE.MeshBasicMaterial({ color: 0xffffff }); /* arandela acesa */
-        for (const sx of [-1, 1]) for (let zz = -2; zz > -C + 1; zz -= 4.5) {
-          if (sx < 0 && portaEsqZ !== null && Math.abs(zz - portaEsqZ) < PORTA_L / 2 + 0.6) continue; // nunca no vão da porta
-          const a = new THREE.Mesh(new THREE.CylinderGeometry(0.28, 0.28, 0.06, 32), ar); a.rotation.z = Math.PI / 2; a.position.set(sx * (L / 2 - 0.03), 2.6, zz); g.add(a);
-        }
       }
       if (!portaFrente) bx(L, H, 0.1, 0, H / 2, 0.05, parede);
       else {
