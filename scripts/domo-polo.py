@@ -9,8 +9,9 @@ out = a.copy()
 for y in range(H):
     e = np.radians(90.0 * (y + 0.5) / H)          # 0 em cima (horizonte) a 90° embaixo (zênite)
     c = max(np.cos(e), 1e-4)
-    r = int(W * (5.0 / 360.0) / c / 2)            # meia largura do borrão, em px (5° de céu)
-    if e < np.radians(60) or r < 2: continue
+    t = min(1.0, max(0.0, (np.degrees(e) - 66.0) / 18.0)); t = t * t * (3 - 2 * t)  # entra aos poucos de 66° a 84° (sem anéis)
+    r = int(W * (12.0 / 360.0) / c / 2 * t)        # meia largura do borrão, em px (até 12° de céu)
+    if r < 2: continue
     if r >= W // 2: out[y] = a[y].mean(axis=0); continue
     row = np.concatenate([a[y, -r:], a[y], a[y, :r + 1]])
     cs = np.cumsum(np.vstack([np.zeros((1, 3)), row]), axis=0)

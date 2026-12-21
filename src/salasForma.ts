@@ -295,18 +295,7 @@ function patio(g: THREE.Group, cx: number, cz: number, R: number, cor: number, R
   muro.position.set(cx, 4, cz); g.add(muro);
   // chão do pátio só FORA da sala (um anel): não tampa a escada nem o piso
   const chao = new THREE.Mesh(new THREE.RingGeometry(Rsala + 0.05, R, 64), new THREE.MeshStandardMaterial({ color: 0xbdbcb6, roughness: 1 })); chao.rotation.x = -Math.PI / 2; chao.position.set(cx, 0.001, cz); g.add(chao);
-  // canteiros e árvores leves (tronco fino + copa de folhas soltas)
-  const folha = new THREE.MeshStandardMaterial({ color: 0x7c9a52, roughness: 0.9 }), tronco = new THREE.MeshStandardMaterial({ color: 0x6b5b4b, roughness: 0.9 });
-  const verde = new THREE.MeshStandardMaterial({ color: 0x5e7a3c, roughness: 1 });
-  for (const a of [0.15, Math.PI - 0.15, Math.PI + 0.35, -0.35]) {
-    const x = cx + Math.cos(a) * (R - 1.3), z = cz + Math.sin(a) * (R - 1.3);
-    const tr = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.09, 4.5, 8), tronco); tr.position.set(x, 2.25, z); g.add(tr);
-    const copa = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(0.16, 0), folha, 260), mm = new THREE.Matrix4();
-    for (let k = 0; k < 260; k++) { const h = 2.2 + Math.random() * 3.6, r = (1 - (h - 2.2) / 4.2) * 1.3 * Math.random();
-      const q = Math.random() * Math.PI * 2; mm.makeTranslation(x + r * Math.cos(q), h, z + r * Math.sin(q)); copa.setMatrixAt(k, mm); }
-    g.add(copa);
-    const moita = new THREE.Mesh(new THREE.CylinderGeometry(0.9, 1.0, 0.25, 24), verde); moita.position.set(x, 0.12, z); g.add(moita);
-  }
+  // (21/12) sem árvores nem canteiros: em Empresarial lá fora é só o céu da redoma (pedido do usuário)
 }
 
 /** Monta a sala inteira (menos o piso e as escadas, que a galeria faz). */
