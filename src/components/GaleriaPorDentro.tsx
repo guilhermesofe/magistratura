@@ -398,6 +398,9 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         for (const bd of bordas) g.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(bd.map((p) => new THREE.Vector3(p.x - p.nx * 0.03, H + POCO - 0.04, p.z - p.nz * 0.03))), N, 0.03, 6), alu));
         for (let k = 5; k < N - 3; k += 7) { const u = k / N, m = new THREE.Mesh(new THREE.BoxGeometry(larg(u), 0.05, 0.04), alu);
           m.position.set(cx(u), H + POCO - 0.04, zU(u)); m.rotation.y = Math.atan(dcx(u)); g.add(m); }
+        // (22/12) luz de REBOTE suave sob a aba esquerda do forro (tira a sombra escura e mostra a curva contínua do S)
+        for (const u of [0.2, 0.5, 0.8]) { const xl = (cx(u) - larg(u) / 2 - RF - L / 2) / 2; if (xl > -1.2) continue;
+          const lr = new THREE.PointLight(0xfff1e2, 2.2, 5.5, 1.8); lr.position.set(xl, H - 0.9, zU(u)); g.add(lr); }
         // luz do dia que desce pelo rasgo: mancha suave no piso, seguindo o S
         const dia = luzPintada("disco"); (dia as THREE.MeshBasicMaterial).opacity = 0.16;
         for (let k = 10; k < N; k += 14) { const u = k / N; const d = new THREE.Mesh(new THREE.PlaneGeometry(larg(u) * 1.6, 1.6), dia);
@@ -547,6 +550,14 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       const veu = new THREE.Mesh(geoPiso(), new THREE.MeshStandardMaterial({ color: est === "noturna" ? 0x0c0d0f : onda ? 0xffffff : 0xd4d5d6, map: onda ? (contorno ? graniliteM : granilite) : null, roughness: 0.35, transparent: true, opacity: est === "noturna" ? 0.6 : brilho ? 0.6 : onda ? 0.72 : 0.9, emissive: brilho ? 0x5a5c5f : 0x000000 }));
       veu.rotation.x = -Math.PI / 2; veu.position.set(0, 0.003, contorno ? 0 : -C / 2); veu.receiveShadow = true; g.add(veu);
       if (esc) construirEscadas(g, C, esc);
+      if (esc) { // (22/12) ORIENTAÇÃO 360°: filete de latão no piso logo depois da entrada, de parede a parede, e um curto no eixo apontando o fundo
+        const z0 = esc.frente ? -ESCADA.RUN - 0.25 : -0.35, latao = new THREE.MeshStandardMaterial({ color: 0xb8975e, roughness: 0.3, metalness: 0.85, emissive: 0x2a2010 });
+        let x0 = -L / 2 + 0.2, x1 = L / 2 - 0.2;
+        if (forma) { const pl = planta(forma), xs: number[] = []; pl.forEach((a, i) => { const b = pl[(i + 1) % pl.length]; if ((a[1] - z0) * (b[1] - z0) < 0) xs.push(a[0] + ((z0 - a[1]) / (b[1] - a[1])) * (b[0] - a[0])); });
+          if (xs.length >= 2) { x0 = Math.min(...xs) + 0.2; x1 = Math.max(...xs) - 0.2; } }
+        bx(x1 - x0, 0.004, 0.025, (x0 + x1) / 2, 0.007, z0, latao);
+        bx(0.018, 0.004, 1.4, 0, 0.007, z0 - 0.7, latao);
+      }
       if (est === "vidro") {
         // teto de concreto com trilhos escuros de spots, ao comprido
         // aletas transversais curtas: marcam o ritmo da caminhada
@@ -927,8 +938,9 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       const h = alturaDaEscada(tmp.x, tmp.z, sa.C, sa.esc.frente, sa.esc.fundo); if (h) return h; } return 0; };
     { // começa na entrada da sala da apostila aberta, olhando para o fundo dela
       const sa = salas.find((x) => x.atual) ?? salas[0];
-      if (sa) { pos.copy(sa.g.localToWorld(new THREE.Vector3(0, OLHO, sa.esc?.frente ? -ESCADA.RUN - 0.8 : -1))); // com escada na entrada: já em cima, no piso da sala
-        const q = sa.g.getWorldQuaternion(new THREE.Quaternion()); yaw = new THREE.Euler().setFromQuaternion(q, "YXZ").y; }
+      if (sa) { pos.copy(sa.g.localToWorld(new THREE.Vector3(sa.est === "bloco" ? 1.6 : 0, OLHO, sa.esc?.frente ? -ESCADA.RUN - (sa.est === "bloco" ? 0.4 : 0.8) : -1))); // com escada na entrada: já em cima, no piso da sala
+        const q = sa.g.getWorldQuaternion(new THREE.Quaternion()); yaw = new THREE.Euler().setFromQuaternion(q, "YXZ").y;
+        if (sa.est === "bloco") yaw += 0.7; } // (22/12) bloco: recuado e ~40° para a esquerda, vendo os corredores em L e o bloco em perspectiva
     }
     (window as unknown as { __irPara?: (x: number, z: number, y: number, h?: number, p?: number) => void }).__irPara = (x, z, y, h = OLHO, p = 0) => { pos.set(x, h, z); olho = h; yaw = y; pitch = p; }; /* só para testes */
     (window as unknown as { __mapa?: () => unknown }).__mapa = () => ({ salas: salas.map((s) => { const b = caixaDe(s.g, s.L, s.C); return { est: s.est, x0: b.min.x, x1: b.max.x, z0: b.min.z, z1: b.max.z }; }), corr: corredores.map((c) => { const b = caixaDe(c.g, PORTA_L, c.len); return { x0: b.min.x, x1: b.max.x, z0: b.min.z, z1: b.max.z }; }) }); /* só para testes */

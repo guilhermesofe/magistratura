@@ -251,9 +251,15 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - (21/12) Ao abrir cada apostila, a galeria vai DIRETO para a sala daquela aula.
 - (21/12) Sala dos recortes (Empresarial, Int. I aula 3): janela do chão ao teto no fundo do nicho, com céu de nuvens claro atrás.
 - (21/12) REGRA: a apostila ao lado ACOMPANHA a sala. Abriu uma apostila → vai direto à sala dela. Andou para outra sala (já no piso dela, fora da escada) → a apostila ao lado troca para a aula daquela sala (sem empilhar; "Voltar" leva à primeira). Vale para todas as galerias.
-- (21/12) Domo da claraboia tem que SE VER: nada de céu quase branco (o "nublado-claro" ficou só para o vidro do fundo do nicho da sala recortes). Cada sala com céu azul e nuvens, sem repetir o da sala vizinha.
+- (21/12) Domo da claraboia tem que SE VER: nada de céu quase branco. (22/12: substituído pelo CÉU ÚNICO abaixo.)
 - (21/12) Janela em parede curva: montantes a cada ~1,1 m (não um por vértice), e um em cada ponta.
 - (21/12) REGRA: redoma da claraboia NUNCA esticada. Se o alto da claraboia cair no polo da foto do céu, desloca a redoma um pouco para o lado (DOMO_DESVIO = 15 m). A redoma é desenhada primeiro e sem profundidade: não pode aparecer em janela nem cortar a paisagem.
 - (21/12) REGRA: EMPRESARIAL sem bosque. Pela janela vê-se o mesmo céu da redoma da sala. CONSTITUCIONAL continua com os bosques.
 - (21/12) Fotos de céu dos domos: o zênite (fim de baixo da foto) é SUAVIZADO por scripts/domo-polo.py (originais em public/galerias/salas/domos/originais/). Domo novo: passar pelo script antes de usar. Na janela, nunca usar a 1ª faixa da foto (tem chão).
 - (21/12) Rotunda e octógono SEM pátio: sem árvores, sem muro e sem piso lá fora. Pela janela, só o céu da redoma (abaixo do horizonte, o céu espelhado).
+- (22/12) CÉU ÚNICO em Empresarial: o mesmo céu azul-claro com nuvens suaves (domo "azul-sol-nuvens", CEU_UNICO em salasForma.ts) em todas as claraboias, janelas e no fundo do nicho.
+- (22/12) Pé das paredes: SHADOW GAP de 4 cm (recuo escuro) + sombra de contato suave no piso. A parede nunca "flutua".
+- (22/12) Janelas com a ESPESSURA da parede: vidro 18 cm para fora, com peitoril, verga e ombreiras.
+- (22/12) Orientação 360°: filete de latão no piso logo depois da entrada (de parede a parede) e um curto no eixo apontando o fundo.
+- (22/12) Empresarial: SEM pedestais vazios (pedestal só na medida de uma obra; lá só existe Os Síndicos, na parede da onda). Salas maiores têm um banco baixo de pedra clara (elipse, recortes, espiral, bloco, triângulo), que bloqueia a passagem.
+- (22/12) Ajustes por sala: rotunda com 2 janelas esguias piso-teto SÓ do lado direito; recortes com vidro piso-teto nas pontas das duas alas; octógono com frisos de sombra nas 8 quinas e janelas piso-teto em 2 faces opostas; espiral SEM coluna (laje em balanço); crescente com menos brilho, degradê de curvatura na abóbada e filete de luz contínuo no rodapé; bloco começa recuado e girado ~40° à esquerda; trevo com pétalas fundas (3 alcovas); onda com luz de rebote sob a aba esquerda do forro; triângulo com janelas esguias perto dos dois vértices da frente.
