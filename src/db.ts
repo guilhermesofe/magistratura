@@ -258,7 +258,7 @@ export async function fazerBackup(link: string): Promise<void> {
 
 export async function listarArquivos(itemId: number): Promise<Arquivo[]> {
   return (await db()).select(
-    `SELECT * FROM arquivos WHERE item_id = $1
+    `SELECT * FROM arquivos WHERE item_id = $1 AND id IN (SELECT MIN(id) FROM arquivos GROUP BY item_id, nome_original)
      ORDER BY CASE tipo WHEN 'apostila' THEN 0 WHEN 'slide' THEN 1 WHEN 'resumo' THEN 2 WHEN 'mapa_mental' THEN 3
                         WHEN 'conto' THEN 4 WHEN 'imagem' THEN 5 WHEN 'musica' THEN 6 ELSE 7 END, id`,
     [itemId],
@@ -283,8 +283,11 @@ export async function anexarArquivo(itemId: number, origem: string, tipo?: TipoA
  *  Só lê os arquivos das aulas que têm mais de um do mesmo tipo. Devolve quantos apagou. */
 export async function apagarArquivosIdenticos(): Promise<number> {
   const d = await db();
+  // 1º: mesma aula + mesmo nome → fica só o primeiro (o mesmo que a migration 182 faz, aqui também, por garantia)
+  const mesmos = await d.select<Arquivo[]>("SELECT * FROM arquivos WHERE id NOT IN (SELECT MIN(id) FROM arquivos GROUP BY item_id, nome_original)");
+  for (const a of mesmos) await removerArquivo(a).catch(() => {});
+  let apagados = mesmos.length;
   const grupos = await d.select<{ item_id: number; tipo: string }[]>("SELECT item_id, tipo FROM arquivos GROUP BY item_id, tipo HAVING COUNT(*) > 1");
-  let apagados = 0;
   for (const g of grupos) {
     const lista = await d.select<Arquivo[]>("SELECT * FROM arquivos WHERE item_id = $1 AND tipo = $2 ORDER BY id", [g.item_id, g.tipo]);
     const vistos = new Set<string>();
@@ -299,8 +302,11 @@ export async function apagarArquivosIdenticos(): Promise<number> {
 }
 
 export async function removerArquivo(a: Arquivo) {
-  await (await db()).execute("DELETE FROM arquivos WHERE id = $1", [a.id]);
-  await invoke("excluir_pdf", { nome: a.arquivo });
+  const d = await db();
+  await d.execute("DELETE FROM arquivos WHERE id = $1", [a.id]);
+  // o arquivo físico só sai se nenhuma outra linha usa o mesmo (cópias repetidas podem apontar para ele)
+  const [{ n }] = await d.select<{ n: number }[]>("SELECT COUNT(*) AS n FROM arquivos WHERE arquivo = $1", [a.arquivo]);
+  if (n === 0) await invoke("excluir_pdf", { nome: a.arquivo });
 }
 
 export async function lerArquivo(a: Pick<Arquivo, "arquivo">): Promise<ArrayBuffer> {
@@ -1167,7 +1173,8 @@ export async function listarPdfsDaBiblioteca(): Promise<PdfDaBiblioteca[]> {
   return (await db()).select(
     `SELECT a.*, m.nome AS materia, i.curso, i.aula, i.titulo FROM arquivos a
      JOIN itens i ON i.id = a.item_id JOIN materias m ON m.id = i.materia_id
-     WHERE lower(a.arquivo) LIKE '%.pdf' ORDER BY m.nome, i.curso, i.aula, a.tipo, a.id`);
+     WHERE lower(a.arquivo) LIKE '%.pdf' AND a.id IN (SELECT MIN(id) FROM arquivos GROUP BY item_id, nome_original)
+     ORDER BY m.nome, i.curso, i.aula, a.tipo, a.id`);
 }
 
 /** Anotações de outras apostilas que citam esta (o vínculo de volta). */

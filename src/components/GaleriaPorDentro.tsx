@@ -63,6 +63,7 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
      *  teto rebaixado ou CLARABOIA, paredes. portaEsqZ: vão na parede esquerda (z do centro); portaFrente: vão no meio da parede da entrada. */
     // lateral de vidro do chão ao teto, com pilares de concreto, e a paisagem lá fora (panorâmica 4:1 do bosque no outono, 16384 × 4096)
     const paisagem = new THREE.TextureLoader().load("/galerias/salas/paisagem-outono.jpg", (t) => { t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; });
+    const paisagemJanelas = new THREE.TextureLoader().load("/galerias/salas/paisagem-janelas.jpg", (t) => { t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; });
     const vidraca = (g: THREE.Group, L: number, C: number, H: number) => {
       const concreto = new THREE.MeshStandardMaterial({ color: 0xcfcac2, roughness: 0.95 });
       const caixilho = new THREE.MeshStandardMaterial({ color: 0x55585c, roughness: 0.5, metalness: 0.5 });
@@ -140,7 +141,10 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
         const caixilho = new THREE.MeshStandardMaterial({ color: 0x9a9da0, roughness: 0.5, metalness: 0.4 });
         for (let k = 0; k <= 6; k++) bx(0.06, H - 1.15, 0.12, -L / 2 + (k * L) / 6, 0.9 + (H - 1.15) / 2, -C - 0.05, caixilho);
         bx(L, 0.05, 0.12, 0, 2.2, -C - 0.05, caixilho);
-        const ceuJ = new THREE.Mesh(new THREE.PlaneGeometry(L + 6, H + 4), new THREE.MeshBasicMaterial({ color: 0xf6f9fc })); ceuJ.position.set(0, H / 2, -C - 1.5); g.add(ceuJ);
+        // lá fora: o bosque vermelho de outono (panorâmica 8192 × 2048), grande o bastante para encher a janela de qualquer ângulo
+        const lfJ = 30, alJ = lfJ / 4;
+        const ceuJ = new THREE.Mesh(new THREE.PlaneGeometry(lfJ, alJ), new THREE.MeshBasicMaterial({ map: paisagemJanelas, fog: false }));
+        ceuJ.position.set(0, alJ / 2 - alJ * 0.2, -C - 6); g.add(ceuJ);
         // arandelas redondas nas paredes, entre as obras
         const ar = new THREE.MeshBasicMaterial({ color: 0xffffff }); /* arandela acesa */
         for (const sx of [-1, 1]) for (let zz = -2; zz > -C + 1; zz -= 4.5) {

@@ -235,7 +235,11 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
       const item = await itemFilaPorId(arquivo.item_id).catch(() => null);
       const obras = item ? await obrasDaAula(item).catch(() => []) : [];
       // galeria: cada aula do curso é uma sala, na ordem (a desta apostila usa as posições das notas)
-      if (item) aulasDoCurso(item.id).then(async (aulas) => {
+      if (item) aulasDoCurso(item.id).then(async (todas) => {
+        // uma sala por NÚMERO de aula (se a aula estiver repetida no banco, vale a desta apostila ou a primeira)
+        const porNumero = new Map<number, (typeof todas)[number]>();
+        for (const a of todas) { const n = a.aula ?? -1; if (!porNumero.has(n) || a.id === item.id) porNumero.set(n, a); }
+        const aulas = [...porNumero.values()].sort((a, b) => (a.aula ?? 0) - (b.aula ?? 0));
         const salas = await Promise.all(aulas.map(async (a, k) => ({ id: a.id, titulo: a.titulo,
           arvore: /constitucional/i.test(a.materia) ? ARVORES_CONSTITUCIONAL[k] : undefined, // uma árvore diferente no meio de cada sala
           obras: a.id === item.id ? null : (await obrasDaAula(a).catch(() => [])).map((o, i) => {

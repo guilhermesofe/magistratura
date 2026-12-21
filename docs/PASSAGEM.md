@@ -452,3 +452,4 @@ Uso pessoal de estudo.
 - 2026-12-21: Árvore no meio da sala 1 de Constitucional (arvore-1.glb, ferramentas/galeria/gt/arvore.mjs reduz nuvem de pontos).
 - 2026-12-21: migration 182 apaga arquivos repetidos (mesma aula + mesmo nome); anexarArquivo não duplica mais.
 - 2026-12-21: Penumbra de corredor mal iluminado no vão de saída desde o início; apagarArquivosIdenticos (SHA-256) ao abrir o app apaga apostilas/slides idênticos repetidos na mesma aula.
+- 2026-12-21: Repetidos: listas da Biblioteca/Abrir outra apostila mostram 1 por aula+nome; limpeza ao abrir apaga repetidos por nome e por conteúdo; arquivo físico só é apagado se nenhuma linha usa; galeria conta cada número de aula 1 vez; janela da sala 'janelas' com bosque vermelho 8192x2048.
