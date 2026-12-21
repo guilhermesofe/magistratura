@@ -20,7 +20,15 @@ export const DOMO: Record<FormaSala | "onda", string> = {
 };
 
 type P = [number, number]; // (x, z)
-const rTrevo = (t: number) => 6.2 * (1 + 0.27 * Math.cos(3 * (t + Math.PI / 2))); // pétalas fundas: 3 alcovas bem marcadas (22/12)
+// Três pétalas REDONDAS (círculos) que se cruzam (22/12): os dois encontros do fundo viram "narizes" que entram na sala e separam
+// 3 alcovas (esquerda, fundo, direita). Na frente, parede reta tangente às pétalas dos lados, para a escada da entrada caber.
+const TREVO = { d: 4.3, r: 3.9, p: 7 }; // distância do centro ao meio da pétala, raio da pétala, arredondamento do nariz (maior = mais vivo)
+const rTrevo = (t: number) => {
+  const { d, r, p } = TREVO, frente = d / 2 + r, s = Math.sin(t);
+  const petalas = [0, 1, 2].map((k) => { const a = t + Math.PI / 2 + (k * 2 * Math.PI) / 3, q = r * r - (d * Math.sin(a)) ** 2; return Math.cos(a) > 0 && q > 0 ? d * Math.cos(a) + Math.sqrt(q) : 0; });
+  const rr = Math.pow(petalas.reduce((x, y) => x + Math.pow(y, p), 0), 1 / p);
+  return s > 0 && Math.abs((frente * Math.cos(t)) / s) <= d * Math.cos(Math.PI / 6) ? frente / s : rr;
+};
 const TREVO_FRENTE = Math.max(...Array.from({ length: 720 }, (_, k) => { const t = (k / 720) * Math.PI * 2; return rTrevo(t) * Math.sin(t); })); // ponta da frente
 const TREVO_FUNDO = Math.max(...Array.from({ length: 720 }, (_, k) => { const t = (k / 720) * Math.PI * 2; return -rTrevo(t) * Math.sin(t); }));
 const TREVO_LARG = 2 * Math.max(...Array.from({ length: 720 }, (_, k) => { const t = (k / 720) * Math.PI * 2; return rTrevo(t) * Math.cos(t); }));
@@ -60,7 +68,7 @@ export function planta(f: FormaSala): P[] {
     case "octogono": { const a = C / 2; return densa(polar(8, () => a / Math.cos(Math.PI / 8), C, -C / 2).map(([x, z]) => {
       const t = Math.atan2(z + C / 2, x) + Math.PI / 8; const r = a / Math.cos(Math.PI / 8); return [r * Math.cos(t), -C / 2 + r * Math.sin(t)] as P; }), 1.0); }
     case "espiral": return polar(120, (t) => { const c = Math.abs(Math.cos(t)), s = Math.abs(Math.sin(t)); return 1 / Math.pow(Math.pow(c / (L / 2), 4) + Math.pow(s / (C / 2), 4), 0.25); }, C);
-    case "trevo": return polar(150, rTrevo, C, -TREVO_FRENTE);
+    case "trevo": return polar(240, rTrevo, C, -TREVO_FRENTE);
     case "crescente": case "bloco": return densa([[-L / 2, 0], [L / 2, 0], [L / 2, -C], [-L / 2, -C]], 1.0);
     case "recortes": return simetrica([...linha([0, 0], [L / 2, 0]), ...linha([L / 2, 0], [L / 2, -5]), ...curva([L / 2, -5], [L / 2, -6.9], [L / 2 - 2.2, -6.9]),
       ...linha([L / 2 - 2.2, -6.9], [L / 2 - 2.2, -C + 4.6]), ...curva([L / 2 - 2.2, -C + 4.6], [L / 2 - 2.2, -C + 3.9], [L / 2 - 3.2, -C + 3.9]),

@@ -666,6 +666,9 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
           const fita = new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.03, C), new THREE.MeshBasicMaterial({ color: 0xf7f9ff }));
           fita.position.set(lado * (L / 2 - SANCA * 0.7), H - 0.02, -C / 2); g.add(fita);
         }
+        if (est === "trevo") { // parede curva: a luz comprida encostada na lateral cortava a alcova com uma linha reta; aqui ela fica no meio de cada pétala
+          const lt = new THREE.RectAreaLight(0xf4f7ff, 5, 2, 2); lt.position.set(lado * (L / 2 - 3.9), H - 0.05, -3.9); lt.lookAt(lado * (L / 2 - 3.9), 0, -3.9); g.add(lt); continue;
+        }
         const ra = new THREE.RectAreaLight(est === "onda" ? 0xffe6c8 : 0xf4f7ff, 6, C, SANCA * 0.8); // onda: luz quente da sanca
         ra.position.set(lado * (L / 2 - SANCA / 2), H - 0.05, -C / 2); ra.lookAt(lado * (L / 2 - SANCA / 2), 0, -C / 2);
         ra.rotateZ(Math.PI / 2); g.add(ra);
