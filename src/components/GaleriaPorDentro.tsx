@@ -9,9 +9,18 @@ import { RectAreaLightUniformsLib } from "three/examples/jsm/lights/RectAreaLigh
 import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
 import { MeshoptDecoder } from "three/examples/jsm/libs/meshopt_decoder.module.js";
 import { carregar, ObraTelaCheia, pecasDaObra, type NumeroNaObra } from "./ObraEm3D";
-import { QuadroDoNumero } from "./QuadroDoNumero";
+import { posicionarQuadro, QuadroDoNumero } from "./QuadroDoNumero";
+import { Destaque } from "./Destaque";
+import { pintarDestaque } from "../contorno";
+import { cartelaDoTitulo, descartarCartela } from "./TituloDaObra";
 import { vestirQuadro } from "../molduras";
-import { alturaDaEscada, construirForma, dentroDaPlanta, DOMO, domoDeCeu, ehForma, ESCADA, FORMAS, MEDIDAS_FORMA, pisoComEscadas, planta, type FormaSala } from "../salasForma";
+import { alturaDaEscada, construirForma, dentroDaPlanta, DOMO, domoDeCeu, ehForma, ESCADA, FORMAS, MEDIDAS_FORMA, esculturaNoLugar, luzNoTeto, pisoComEscadas, planta, quadroNaParede, type FormaSala } from "../salasForma";
+
+/** Os comandos vão para o lado onde o MOUSE está (galeria ou apostila), menos quando se está escrevendo num campo. */
+export const escrevendo = () => { const a = document.activeElement as HTMLElement | null; return !!a && (/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName) || a.isContentEditable); };
+// ao mudar de sala o leitor é refeito (apostila nova): lembra que o mouse estava na galeria, para as setas não caírem na apostila
+let mouseNaGaleria = false, saiuEm = 0;
+export const mouseNaApostila = () => { mouseNaGaleria = false; };
 
 export interface ObraNoCorredor { chave: string; galeria: string; obra: string; pagina: number; y: number; texto: string; cor: string; numeros: NumeroNaObra[] }
 
@@ -59,36 +68,44 @@ const DIV_VAO = 4; // divisória no meio da sala: largura do vão central (só u
 const PILAR = 0.35, PILAR_DA_PAREDE = 2.2; // pilares finos (m) e distância deles até a parede
 
 /** A galeria da matéria por dentro: cada sala é uma apostila do curso, na ordem; uma porta (só um vão) no fim de cada sala leva à seguinte. */
-export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfixar, onMudarNumero, onTirarNumero, onMoverNumero, focar, onEntrarSala }: {
+export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfixar, onMudarNumero, onTirarNumero, onMoverNumero, focar, onEntrarSala, titulos, onTitulo }: {
   salas: SalaDaGaleria[];
   /** entrou (andando) na sala de outra aula: a apostila ao lado troca junto */
   onEntrarSala?: (sala: SalaDaGaleria) => void;
   /** modo "número": o próximo clique numa obra prende o número naquele ponto da peça (na hora, sem abrir a obra) */
   afixar?: boolean; onAfixar?: (chave: string, p: [number, number, number]) => void;
   /** texto (com marca-texto) e tamanho da letra do quadro do número */
-  onMudarNumero?: (chave: string, n: number, muda: { texto?: string; tam?: number }) => void; onTirarNumero?: (chave: string, n: number) => void;
+  onMudarNumero?: (chave: string, n: number, muda: { texto?: string; tam?: number; contorno?: [number, number, number][] }) => void; onTirarNumero?: (chave: string, n: number) => void;
   onMoverNumero?: (chave: string, n: number, p: [number, number, number]) => void;
   /** número recém-criado ("chave|n"): o quadro dele já abre pronto para escrever */
   focar?: string | null;
+  /** títulos que o usuário escreveu ("galeria#obra" → título): viram cartela ao lado da obra */
+  titulos?: Record<string, string>; onTitulo?: (chave: string, titulo: string) => void;
 }) {
   const caixa = useRef<HTMLDivElement>(null);
   // uma sala por formato, sem repetir: aulas além dos formatos existentes esperam novos modelos de sala
   const lista = useRef(salasIn); lista.current = salasIn.slice(0, ESTILOS.length);
   const [aberta, setAberta] = useState<ObraNoCorredor | null>(null);
+  const pausada = useRef(false); pausada.current = !!aberta; // com a obra aberta em tela cheia, a galeria atrás não é redesenhada (mais leve)
   const [, setCarregando] = useState<Record<number, { t: number; f: number }>>({}); // sala → obras: total e já chegadas
   const chaves = salasIn.map((sa) => (sa.atual ? "*" : "") + sa.obras.map((o) => `${o.galeria}#${o.obra}`).join("|")).join("||");
   // números presos nas obras: cada um com o seu quadro ao lado (posição atualizada a cada quadro do desenho)
   const numeros = [...new Map(lista.current.flatMap((sa) => sa.obras.flatMap((o) => o.numeros.map((nn) => {
     const id = `${o.chave}|${nn.n}`;
-    return [id, { id, chave: o.chave, n: nn.n, p: nn.p, texto: nn.texto ?? "", tam: nn.tam ?? 14.5, cor: o.cor }] as const;
+    return [id, { id, chave: o.chave, n: nn.n, p: nn.p, contorno: nn.contorno, texto: nn.texto ?? "", tam: nn.tam ?? 14.5, cor: o.cor }] as const;
   })))).values()];
   const nums = useRef(numeros); nums.current = numeros;
   const rotulos = useRef(new Map<string, HTMLDivElement>());
+  const svg = useRef<SVGSVGElement>(null), ativo = useRef<string | null>(null); // número sob o mouse: destaca a parte contornada dele
   const afixarRef = useRef(afixar); afixarRef.current = afixar;
   const afixarCb = useRef(onAfixar); afixarCb.current = onAfixar;
   // arrastar um número para outro ponto da obra (salva sozinho ao soltar)
   const arrasta = useRef<{ id: string; chave: string; n: number } | null>(null);
   const moverCb = useRef(onMoverNumero); moverCb.current = onMoverNumero;
+  // cartelas com o título de cada obra: trocam na hora, sem refazer a galeria
+  const titulosRef = useRef(titulos); titulosRef.current = titulos;
+  const cartelas = useRef(new Map<string, () => void>());
+  useEffect(() => { cartelas.current.forEach((f) => f()); }, [titulos]);
   const entrarCb = useRef(onEntrarSala); entrarCb.current = onEntrarSala;
   useEffect(() => {
     if (!focar) return;
@@ -112,6 +129,11 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     el.prepend(r.domElement);
     Object.assign(r.domElement.style, { position: "absolute", inset: "0", width: "100%", height: "100%", outline: "none" });
     r.domElement.tabIndex = 0;
+    r.domElement.style.touchAction = "none"; // arrastar com o dedo vira a cabeça, não rola a página
+    const pegaTeclado = () => { mouseNaGaleria = true; if (!escrevendo()) r.domElement.focus({ preventScroll: true }); };
+    r.domElement.addEventListener("pointerenter", pegaTeclado);
+    r.domElement.addEventListener("wheel", (e) => e.preventDefault(), { passive: false }); // a roda aqui não mexe na apostila nem no zoom
+    if (mouseNaGaleria && Date.now() - saiuEm < 20_000) pegaTeclado(); // refeita ao mudar de sala: continua com o teclado
 
     const cena = new THREE.Scene();
     cena.background = new THREE.Color(0xc9cbcd);
@@ -838,10 +860,10 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     // spot embutido no teto (aro de metal + luz) para cada obra
     const aro = new THREE.MeshStandardMaterial({ color: 0x8c8f92, metalness: 0.8, roughness: 0.3 });
     const luz = new THREE.MeshBasicMaterial({ color: 0xffffff });
-    const spot = (sala: THREE.Group, x: number, z: number, alvo: THREE.Vector3, sombra: boolean) => {
-      const a = new THREE.Mesh(new THREE.CylinderGeometry(0.09, 0.09, 0.02, 24), aro); a.position.set(x, ALT + SANCA_ALT - 0.005, z); sala.add(a);
-      const l = new THREE.Mesh(new THREE.CircleGeometry(0.06, 24), luz); l.rotation.x = Math.PI / 2; l.position.set(x, ALT + SANCA_ALT - 0.02, z); sala.add(l);
-      const s = new THREE.SpotLight(0xf6f8ff, 100, 10, Math.PI / 4.2, 1.0, 1.6); /* branco neutro; penumbra total: arco suave na parede, sem borda */ s.position.set(x, ALT + SANCA_ALT - 0.05, z); s.target.position.copy(alvo);
+    const spot = (sala: THREE.Group, x: number, z: number, alvo: THREE.Vector3, sombra: boolean, teto = ALT + SANCA_ALT) => {
+      const a = new THREE.Mesh(new THREE.CylinderGeometry(0.09, 0.09, 0.02, 24), aro); a.position.set(x, teto - 0.005, z); sala.add(a);
+      const l = new THREE.Mesh(new THREE.CircleGeometry(0.06, 24), luz); l.rotation.x = Math.PI / 2; l.position.set(x, teto - 0.02, z); sala.add(l);
+      const s = new THREE.SpotLight(0xf6f8ff, 100, 10, Math.PI / 4.2, 1.0, 1.6); /* branco neutro; penumbra total: arco suave na parede, sem borda */ s.position.set(x, teto - 0.05, z); s.target.position.copy(alvo);
       s.castShadow = sombra; s.shadow.mapSize.set(1024, 1024); s.shadow.bias = -0.0006; s.shadow.normalBias = 0.03; sala.add(s, s.target);
     };
 
@@ -899,7 +921,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
           pivo.position.set(-(bp.min.x + bp.max.x) / 2, 0.97 - bp.min.y, 0);
           tam = new THREE.Vector3(0.7, 1.3, 1);
         }
-        const marmore = NO_MARMORE.includes(`${o.galeria}#${o.obra}`) && plana && !pequena;
+        const marmore = NO_MARMORE.includes(`${o.galeria}#${o.obra}`) && plana && !pequena && !ehForma(est);
         const x = lado * (LARG / 2 - tam.x / 2 - (plana && !pequena ? 0.03 : 0.6) - (marmore ? 0.05 : 0));
         if (marmore) { // faixa de mármore branco polido, do chão ao teto, mais larga que a obra
           const tex = marmoreBranco.clone(); tex.needsUpdate = true; const fw = tam.z + 1.0, fh = ALT + SANCA_ALT;
@@ -909,8 +931,22 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         }
         suporte.position.set(x, plana && !pequena ? Math.max(0.3, OLHO - tam.y / 2) : 0, z);
         // nas quinas (primeira e última obra de cada parede): voltada para o centro da sala
+        let luzForma: { l: { x: number; y: number; z: number }; alvo: THREE.Vector3 } | null = null;
         const quina = idx < 2 || idx >= ordem.length - 2;
-        if (!plana && quina && ordem.length > 2) suporte.rotation.y = Math.atan2(0 - x, -COMP / 2 - z) - Math.atan2(-lado, 0);
+        if (ehForma(est)) { // salas de Empresarial: posições próprias de cada planta (LUGARES em salasForma.ts)
+          const gira = (dx: number, dz: number) => { suporte.rotation.y = Math.atan2(dx, dz) - Math.atan2(-lado, 0); };
+          const topo = ALT + SANCA_ALT;
+          if (plana && !pequena) {
+            const y = Math.max(0.3, OLHO - tam.y / 2), q = quadroNaParede(est, idx, tam.z, y + tam.y), d = tam.x / 2 + 0.03;
+            suporte.position.set(q.x + q.nx * d, y, q.z + q.nz * d); gira(q.nx, q.nz);
+            const l = luzNoTeto(est, q.x, q.z, q.nx, q.nz, topo); luzForma = { l, alvo: new THREE.Vector3(q.x, 1.4, q.z) };
+          } else {
+            const raio = Math.max(tam.x, tam.z) / 2, e = esculturaNoLugar(est, idx, raio);
+            suporte.position.set(e.x, 0, e.z); gira(e.dx, e.dz);
+            blocos.get(sala)?.push([e.x, e.z, raio, raio]); // não se atravessa a escultura
+            const l = luzNoTeto(est, e.x, e.z, e.dx, e.dz, topo); luzForma = { l, alvo: new THREE.Vector3(e.x, 1.2, e.z) };
+          }
+        } else if (!plana && quina && ordem.length > 2) suporte.rotation.y = Math.atan2(0 - x, -COMP / 2 - z) - Math.atan2(-lado, 0);
         // luz própria da obra: a textura brilha um pouco, para a sombra da moldura (ou da própria peça) não escurecer a obra
         // só nas obras que escurecem (quadro com moldura que faz sombra); esculturas não ganham brilho (pedido do usuário)
         const brilho = plana ? 0.45 : 0;
@@ -920,7 +956,22 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
           ms.material = Array.isArray(ms.material) ? novos : novos[0]; });
         suporte.traverse((m) => { const ms = m as THREE.Mesh; if (ms.isMesh) { ms.castShadow = true; ms.receiveShadow = true; ms.userData.chave = `${o.galeria}#${o.obra}`; } });
         sala.add(suporte); alvos.push(suporte);
-        spot(sala, lado * (LARG / 2 - SANCA * 0.45), z, new THREE.Vector3(lado * LARG / 2, 1.4, z) /* mira a parede: o arco de luz nasce no alto e desce, como na imagem */, atual /* sombra só na sala da apostila aberta (mais leve) */);
+        // cartela do título: no quadro, na parede logo abaixo dele; na escultura ou vitrine, inclinada no chão, à frente da peça
+        let cartela: THREE.Mesh | null = null, escrito = "";
+        const chaveT = `${o.galeria}#${o.obra}`, naParede = plana && !pequena;
+        const porTitulo = () => {
+          const t = titulosRef.current?.[chaveT] ?? ""; if (!vivo || t === escrito) return; escrito = t;
+          if (cartela) { descartarCartela(cartela); cartela = null; }
+          const c = cartelaDoTitulo(t); if (!c) return; cartela = c.malha;
+          const eixo = new THREE.Euler(naParede ? 0 : -0.9, -lado * Math.PI / 2, 0, "YXZ"); cartela.rotation.copy(eixo);
+          if (naParede) cartela.position.set(lado * (tam.x / 2 + 0.02), Math.max(c.alt / 2 + 0.06 - suporte.position.y, -0.08 - c.alt / 2), 0);
+          else cartela.position.set(-lado * (tam.x / 2 + 0.12 + c.alt * 0.4), (c.alt / 2) * Math.cos(0.9) + 0.012, 0);
+          cartela.userData.chave = chaveT; suporte.add(cartela);
+        };
+        cartelas.current.set(chaveT, porTitulo);
+        document.fonts.load('500 40px "Newsreader Variable"').catch(() => {}).then(porTitulo);
+        if (luzForma) { const { l, alvo } = luzForma as { l: { x: number; y: number; z: number }; alvo: THREE.Vector3 }; spot(sala, l.x, l.z, alvo, atual, l.y); }
+        else spot(sala, lado * (LARG / 2 - SANCA * 0.45), z, new THREE.Vector3(lado * LARG / 2, 1.4, z) /* mira a parede: o arco de luz nasce no alto e desce, como na imagem */, atual /* sombra só na sala da apostila aberta (mais leve) */);
       }).catch(() => {}).finally(() => {
         if (!vivo) return;
         feitas++; if (feitas === ordem.length) mostrar();
@@ -960,7 +1011,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     let arr: { x: number; y: number } | null = null, ini: { x: number; y: number } | null = null;
     const arrastando = () => arr !== null;
     const ray = new THREE.Raycaster();
-    const pdown = (e: PointerEvent) => { r.domElement.focus(); arr = ini = { x: e.clientX, y: e.clientY }; r.domElement.setPointerCapture(e.pointerId); };
+    const pdown = (e: PointerEvent) => { e.preventDefault() /* não começa a selecionar texto da apostila */; r.domElement.focus({ preventScroll: true }); arr = ini = { x: e.clientX, y: e.clientY }; r.domElement.setPointerCapture(e.pointerId); };
     const pmove = (e: PointerEvent) => { if (!arr) return; yaw -= (e.clientX - arr.x) * 0.005; pitch = Math.max(-1.2, Math.min(1.2, pitch - (e.clientY - arr.y) * 0.005)); arr = { x: e.clientX, y: e.clientY }; };
     const pup = (e: PointerEvent) => {
       arr = null; if (!ini || Math.hypot(e.clientX - ini.x, e.clientY - ini.y) > 5) return;
@@ -979,6 +1030,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       if (o) setAberta(o);
     };
     r.domElement.addEventListener("pointerdown", pdown); r.domElement.addEventListener("pointermove", pmove); r.domElement.addEventListener("pointerup", pup);
+    r.domElement.addEventListener("pointercancel", () => { arr = ini = null; });
     let solto: [number, number, number] | null = null;
     const narrasta = (e: PointerEvent) => {
       const a = arrasta.current; if (!a) return;
@@ -998,6 +1050,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     const pv = new THREE.Vector3();
     const passo = () => {
       quadro = requestAnimationFrame(passo);
+      if (pausada.current) { antes = performance.now(); return; }
       const agora = performance.now(), dt = Math.min(0.05, (agora - antes) / 1000); antes = agora;
       const f = (teclas.has("w") || teclas.has("arrowup") ? 1 : 0) - (teclas.has("s") || teclas.has("arrowdown") ? 1 : 0);
       const l = (teclas.has("d") ? 1 : 0) - (teclas.has("a") ? 1 : 0);
@@ -1036,6 +1089,8 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       // números presos nas obras (só os da sala onde você está e perto): o número no ponto da peça, o quadro ao lado
       cam.updateMatrixWorld();
       const w = el.clientWidth, hh = el.clientHeight;
+      const na = nums.current.find((x) => x.id === ativo.current), da = na && rotulos.current.get(na.id);
+      pintarDestaque(svg.current, da?.style.display === "block" ? na?.contorno : undefined, (na && grupos.get(na.chave)?.grupo) ?? null, cam, w, hh, na?.cor ?? "#fff");
       for (const nn of nums.current) {
         const d = rotulos.current.get(nn.id); if (!d) continue;
         const gi = grupos.get(nn.chave);
@@ -1050,7 +1105,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
             const x = (pv.x * 0.5 + 0.5) * w, y = (-pv.y * 0.5 + 0.5) * hh;
             d.style.transform = `translate(${x}px, ${y}px)`;
             const c = d.lastElementChild as HTMLElement | null; // o quadro: à direita do número, ou à esquerda perto da borda
-            if (c) { const dir = x < w - 420; c.style.left = dir ? "14px" : ""; c.style.right = dir ? "" : "14px"; c.style.top = `${Math.min(-12, hh - y - c.offsetHeight - 8)}px`; }
+            if (c) posicionarQuadro(c, x, y, w, hh);
           }
         }
         d.style.display = ver ? "block" : "none";
@@ -1058,7 +1113,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     };
     pronto = true;
     passo();
-    return () => { vivo = false; cancelAnimationFrame(quadro); ro.disconnect(); r.dispose(); r.domElement.remove(); window.removeEventListener("pointermove", narrasta); window.removeEventListener("pointerup", nsolta); };
+    return () => { vivo = false; cartelas.current.clear(); saiuEm = Date.now(); cancelAnimationFrame(quadro); ro.disconnect(); r.dispose(); r.domElement.remove(); window.removeEventListener("pointermove", narrasta); window.removeEventListener("pointerup", nsolta); };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [chaves]);
 
@@ -1068,9 +1123,12 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         <div className="pointer-events-none absolute bottom-2 left-2 z-10 rounded bg-black/45 px-2 py-1 text-[11.5px] text-white/90">
           {afixar ? "Clique no ponto da obra onde o número fica" : "Clique e arraste para olhar · W A S D ou setas para andar · clique numa obra para abrir"}
         </div>
+        <Destaque ref={svg} />
         <div className="pointer-events-none absolute inset-0 z-20 overflow-hidden">
           {numeros.map((nn) => (
-            <div key={nn.id} ref={(d) => { if (d) rotulos.current.set(nn.id, d); else rotulos.current.delete(nn.id); }} className="group absolute left-0 top-0" style={{ display: "none" }}>
+            <div key={nn.id} ref={(d) => { if (d) rotulos.current.set(nn.id, d); else rotulos.current.delete(nn.id); }} className="group absolute left-0 top-0" style={{ display: "none" }}
+              onPointerEnter={() => { ativo.current = nn.id; }} onPointerLeave={(e) => { if (ativo.current === nn.id && !e.currentTarget.contains(document.activeElement)) ativo.current = null; }}
+              onFocus={() => { ativo.current = nn.id; }} onBlur={() => { if (ativo.current === nn.id) ativo.current = null; }}>
               <div data-fio-num={nn.id} title="Arraste para mudar o número de lugar na obra" onPointerDown={(e) => { e.stopPropagation(); e.preventDefault(); arrasta.current = { id: nn.id, chave: nn.chave, n: nn.n }; }}
                 className="pointer-events-auto absolute -left-[9px] -top-[9px] grid h-[18px] w-[18px] cursor-grab touch-none place-items-center rounded-full border border-white/90 text-[10.5px] font-bold text-white shadow active:cursor-grabbing" style={{ background: nn.cor }}>{nn.n}</div>
               <QuadroDoNumero n={nn.n} cor={nn.cor} texto={nn.texto} tam={nn.tam}
@@ -1081,6 +1139,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       </div>
       {aberta && <div className="pointer-events-auto"><ObraTelaCheia galeria={aberta.galeria} obra={aberta.obra} texto={aberta.texto.includes("\n") ? aberta.texto : undefined /* só o nome: sem painel */} cor={aberta.cor}
         numeros={lista.current.flatMap((sa) => sa.obras).find((o) => o.chave === aberta.chave)?.numeros ?? aberta.numeros /* sempre os atuais */} chave={aberta.chave}
+        titulo={titulos?.[aberta.chave]} onTitulo={onTitulo && ((t) => onTitulo(aberta.chave, t))}
         onMudarNumero={onMudarNumero && ((n, muda) => onMudarNumero(aberta.chave, n, muda))} onTirarNumero={onTirarNumero && ((n) => onTirarNumero(aberta.chave, n))}
         onMoverNumero={onMoverNumero && ((n, p) => onMoverNumero(aberta.chave, n, p))}
         onFechar={() => setAberta(null)} /></div>}

@@ -348,6 +348,102 @@ function bancos(g: THREE.Group, f: FormaSala, ctx: CtxForma) {
     ctx.bl.push([x, z, cx / 2, cz / 2]); }
 }
 
+/** Janelas de cada sala: altura [de, até] do vidro naquele ponto da parede, ou null onde a parede é cheia. */
+function janelaDe(f: FormaSala, H: number) {
+  const { L, C } = MEDIDAS_FORMA[f];
+  let janela: (x: number, z: number) => [number, number] | null = () => null;
+  if (f === "elipse") janela = (x, z) => Math.abs(x) > 3.2 && z < -2.6 && z > -C + 2.8 ? [1.45, 1.95] : null;
+  // (22/12) rotunda: duas janelas esguias do piso ao teto, SÓ do lado direito (eixo visual claro; a sala deixa de ser igual para todo lado)
+  else if (f === "rotunda") janela = (x, z) => x > 5 && (Math.abs(z + C / 2 - 1.1) < 0.4 || Math.abs(z + C / 2 + 1.1) < 0.4) ? [0, H] : null;
+  else if (f === "octogono") janela = (x, z) => Math.abs(z + C / 2) < 2.7 && Math.abs(x) > 6.5 ? [0, H] : null; // duas faces opostas, piso ao teto
+  // recortes: as pontas das alas (esquerda e direita) com o mesmo vidro do piso ao teto do fundo do nicho
+  else if (f === "recortes") janela = (x, z) => (Math.abs(x) > L / 2 - 0.1 && z < -1.0 && z > -4.3) ? [0, H] : (Math.abs(x) < 1.7 && z < -C + 0.05) ? [0, H] : null; // fundo do nicho: vidro do chão ao teto para o céu (o usuário gostou, 21/12)
+  else if (f === "triangulo") janela = (x, z) => (Math.abs(x) > L / 2 - 0.1 && ((z < -1.4 && z > -2.0) || (z < -6.0 && z > -6.6))) ? [0, H - 0.15]
+    : (z > -0.05 && Math.abs(x) > 4.5 && Math.abs(x) < 5.0) ? [0, H] : null; // (22/12) janelas esguias perto dos dois vértices da frente
+  return janela;
+}
+
+/* ---------- POSIÇÕES INVISÍVEIS das obras (22/12) ----------
+ * Só dizem ONDE a obra entra quando for vinculada à aula; nada aparece na sala vazia (regra: sem pedestal vazio).
+ * A i-ésima obra da aula vai sempre para a i-ésima posição: juntar obras novas não muda as antigas de lugar. */
+const LUGARES: Record<FormaSala, P[]> = {
+  elipse: [[-4.2, -5.8], [3.9, -7.4], [-3.9, -10.6], [3.2, -12.6]],
+  rotunda: [[-5.1, -5.2], [3.8, -3.3], [-3.7, -10.9], [4.6, -9.9]],
+  recortes: [[-5.2, -3.4], [5.4, -4.2], [-3.4, -9.2], [3.3, -11.4]],
+  octogono: [[-4.6, -3.6], [4.9, -5.6], [-4.9, -9.2], [3.8, -10.8]],
+  espiral: [[-4.9, -4.4], [-5.0, -8.0], [-4.5, -11.8], [4.4, -6.2]], // ao longo da parede esquerda
+  crescente: [[-3.5, -5.6], [3.4, -7.8], [-3.4, -10.2], [3.5, -3.2]],
+  bloco: [[-5.5, -4.6], [4.6, -3.2], [-5.4, -11.8], [3.6, -14.6]],
+  trevo: [[-5.3, -4.3], [2.5, -11.0], [5.1, -3.4]], // uma por alcova: esquerda, fundo (ao lado da escada) e direita
+  triangulo: [[-4.3, -4.2], [4.2, -7.6], [-4.0, -11.0], [3.1, -11.8]],
+};
+/** Bancos e o bloco central: [x, z, meia largura, meio comprimento]. */
+export function obstaculos(f: FormaSala): [number, number, number, number][] {
+  const b = (BANCOS[f] ?? []).map(([x, z, e]) => [x, z, e === "x" ? 0.9 : 0.23, e === "x" ? 0.23 : 0.9] as [number, number, number, number]);
+  if (f === "bloco") b.push([1.7, -8.5, 2.7, 2.9]);
+  return b;
+}
+/** Cabe uma peça de raio r em (x, z)? Longe das paredes, das duas escadas, dos bancos e do bloco. */
+export function cabeNoLugar(f: FormaSala, x: number, z: number, r: number, pl = planta(f)) {
+  const { C } = MEDIDAS_FORMA[f], { W, RUN } = ESCADA;
+  const perto = (cx: number, cz: number, hx: number, hz: number) => Math.hypot(Math.max(0, Math.abs(x - cx) - hx), Math.max(0, Math.abs(z - cz) - hz)) < r;
+  return dentroDaPlanta(pl, x, z, r) && !perto(0, -RUN / 2, W / 2, RUN / 2) && !perto(0, -C + RUN / 2, W / 2, RUN / 2) && !obstaculos(f).some((o) => perto(...o));
+}
+/** Posição da obra i. Depois das escolhidas à mão, continua sozinho: o ponto junto à parede mais longe das que já existem. */
+export function lugarDaObra(f: FormaSala, i: number): P {
+  const lista = LUGARES[f].slice(), { L, C } = MEDIDAS_FORMA[f], pl = planta(f);
+  while (lista.length <= i) {
+    let melhor: P = lista[lista.length - 1], nota = -1;
+    for (let x = -L / 2 + 1; x < L / 2; x += 0.4) for (let z = -1; z > -C; z -= 0.4) {
+      if (!cabeNoLugar(f, x, z, 1.0, pl) || dentroDaPlanta(pl, x, z, 1.9)) continue; // perto da parede, sem encostar
+      const d = Math.min(...lista.map((q) => Math.hypot(q[0] - x, q[1] - z))); if (d > nota) { nota = d; melhor = [x, z]; }
+    }
+    lista.push(melhor);
+  }
+  return lista[i];
+}
+/** Escultura na posição i: ponto (afastado o bastante para o raio r da peça) e direção para onde ela olha (quem vem da entrada). */
+export function esculturaNoLugar(f: FormaSala, i: number, r: number): { x: number; z: number; dx: number; dz: number } {
+  const [x0, z0] = lugarDaObra(f, i), { C } = MEDIDAS_FORMA[f], pl = planta(f);
+  let x = x0, z = z0;
+  if (!cabeNoLugar(f, x, z, r + 0.1, pl)) { // peça grande: o ponto livre mais próximo
+    let perto = Infinity;
+    for (let a = -3; a <= 3; a += 0.2) for (let b = -3; b <= 3; b += 0.2) { const d = Math.hypot(a, b); if (d < perto && cabeNoLugar(f, x0 + a, z0 + b, r + 0.1, pl)) { perto = d; x = x0 + a; z = z0 + b; } }
+  }
+  const fx = -x, fz = Math.max(-C / 2, z + 2.5) - z, l = Math.hypot(fx, fz) || 1; // olha para o eixo da sala, um pouco para a entrada
+  return { x, z, dx: fx / l, dz: fz / l };
+}
+/** Quadro na posição i: a parede cheia (sem janela nem quina) mais perto do lugar i, sem repetir a das obras anteriores.
+ *  Devolve o ponto já afastado da curva da parede, para as pontas do quadro (largura larg) não entrarem nela. */
+export function quadroNaParede(f: FormaSala, i: number, larg: number, topoDoQuadro: number): { x: number; z: number; nx: number; nz: number } {
+  const pl = planta(f), ns = normaisDentro(pl), { L, C } = MEDIDAS_FORMA[f], H = 4.55, jan = janelaDe(f, H);
+  const pts: { p: P; n: P }[] = [];
+  pl.forEach((a, k) => { const b = pl[(k + 1) % pl.length], d = Math.hypot(b[0] - a[0], b[1] - a[1]), m = Math.max(1, Math.ceil(d / 0.15)); if (d < 1e-6) return;
+    let n: P = [-(b[1] - a[1]) / d, (b[0] - a[0]) / d]; if (n[0] * ns[k][0] + n[1] * ns[k][1] < 0) n = [-n[0], -n[1]];
+    for (let q = 0; q < m; q++) { const t = (q + 0.5) / m; pts.push({ p: [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t], n }); } });
+  const vizinhos = (c: { p: P; n: P }, meia: number) => pts.filter((q) => { const dx = q.p[0] - c.p[0], dz = q.p[1] - c.p[1]; return Math.abs(dx * -c.n[1] + dz * c.n[0]) < meia && Math.hypot(dx, dz) < meia * 1.5; });
+  const vidro = (q: P) => !!jan(q[0], q[1]) || (f === "crescente" && q[1] < -C + 0.1); // no crescente, o fundo tem o rasgo de luz
+  const livre = (c: { p: P; n: P }, meia: number) => { const v = vizinhos(c, meia); const lados = v.map((q) => (q.p[0] - c.p[0]) * -c.n[1] + (q.p[1] - c.p[1]) * c.n[0]);
+    return Math.max(...lados) > meia - 0.25 && Math.min(...lados) < -meia + 0.25 && v.every((q) => !vidro(q.p) && q.n[0] * c.n[0] + q.n[1] * c.n[1] > 0.8); };
+  const bons = pts.filter((c) => livre(c, 1.3)), usados: { p: P; n: P }[] = [];
+  for (let k = 0; k <= i; k++) { const [x, z] = lugarDaObra(f, k); // sempre na mesma ordem: a obra não troca de parede
+    const nota = (c: { p: P }) => Math.hypot(c.p[0] - x, c.p[1] - z), cand = bons.filter((c) => usados.every((u) => Math.hypot(u.p[0] - c.p[0], u.p[1] - c.p[1]) > 2.9));
+    usados.push((cand.length ? cand : bons).reduce((a, b) => (nota(b) < nota(a) ? b : a))); }
+  const c = usados[i], fora = Math.max(0, ...vizinhos(c, larg / 2).map((q) => (q.p[0] - c.p[0]) * c.n[0] + (q.p[1] - c.p[1]) * c.n[1]));
+  const abob = f === "crescente" && Math.abs(c.n[0]) > 0.5 ? L / 2 - meiaLarguraDaAbobada(topoDoQuadro) : 0; // na abóbada, quem encosta é o alto do quadro
+  const d = fora + abob; return { x: c.p[0] + c.n[0] * d, z: c.p[1] + c.n[1] * d, nx: c.n[0], nz: c.n[1] };
+}
+const meiaLarguraDaAbobada = (y: number) => (MEDIDAS_FORMA.crescente.L / 2) * Math.sqrt(Math.max(0, 1 - (Math.max(0, y - 0.9) / 4.7) ** 2));
+/** Luz da obra: ponto no teto cheio (nunca no vão da claraboia), a até 1,4 m da obra, na direção (dx, dz). */
+export function luzNoTeto(f: FormaSala, x: number, z: number, dx: number, dz: number, H: number): { x: number; y: number; z: number } {
+  const furo = f === "crescente" ? [] : claraboia(f).furo, pl = planta(f);
+  for (const d of [1.4, 1.1, 0.8, 0.5, 0.2, 0]) { const px = x + dx * d, pz = z + dz * d;
+    if (!dentroDaPlanta(pl, px, pz, 0.2)) continue;
+    if (furo.length && (dentroDaPlanta(furo, px, pz, 0) || furo.some((q) => Math.hypot(q[0] - px, q[1] - pz) < 0.5))) continue;
+    return { x: px, y: f === "crescente" ? 0.9 + 4.7 * Math.sqrt(1 - (px / (MEDIDAS_FORMA.crescente.L / 2)) ** 2) - 0.03 : H, z: pz }; }
+  return { x, y: H, z };
+}
+
 /** Monta a sala inteira (menos o piso e as escadas, que a galeria faz). */
 export function construirForma(g: THREE.Group, f: FormaSala, ctx: CtxForma) {
   const { L, C } = MEDIDAS_FORMA[f], H = ctx.H, pl = planta(f);
@@ -360,15 +456,7 @@ export function construirForma(g: THREE.Group, f: FormaSala, ctx: CtxForma) {
   const dia = ctx.luzDia(); dia.opacity = 0.18;
   const bb = new THREE.Box3().setFromPoints(cl.furo.map(([x, z]) => new THREE.Vector3(x, 0, z))), tam = bb.getSize(new THREE.Vector3());
   const d = new THREE.Mesh(new THREE.PlaneGeometry(tam.x * 1.5, tam.z * 1.5), dia); d.rotation.x = -Math.PI / 2; d.position.set(cx, 0.012, cz); d.renderOrder = 1; g.add(d);
-  let janela: (x: number, z: number) => [number, number] | null = () => null;
-  if (f === "elipse") janela = (x, z) => Math.abs(x) > 3.2 && z < -2.6 && z > -C + 2.8 ? [1.45, 1.95] : null;
-  // (22/12) rotunda: duas janelas esguias do piso ao teto, SÓ do lado direito (eixo visual claro; a sala deixa de ser igual para todo lado)
-  else if (f === "rotunda") janela = (x, z) => x > 5 && (Math.abs(z + C / 2 - 1.1) < 0.4 || Math.abs(z + C / 2 + 1.1) < 0.4) ? [0, H] : null;
-  else if (f === "octogono") janela = (x, z) => Math.abs(z + C / 2) < 2.7 && Math.abs(x) > 6.5 ? [0, H] : null; // duas faces opostas, piso ao teto
-  // recortes: as pontas das alas (esquerda e direita) com o mesmo vidro do piso ao teto do fundo do nicho
-  else if (f === "recortes") janela = (x, z) => (Math.abs(x) > L / 2 - 0.1 && z < -1.0 && z > -4.3) ? [0, H] : (Math.abs(x) < 1.7 && z < -C + 0.05) ? [0, H] : null; // fundo do nicho: vidro do chão ao teto para o céu (o usuário gostou, 21/12)
-  else if (f === "triangulo") janela = (x, z) => (Math.abs(x) > L / 2 - 0.1 && ((z < -1.4 && z > -2.0) || (z < -6.0 && z > -6.6))) ? [0, H - 0.15]
-    : (z > -0.05 && Math.abs(x) > 4.5 && Math.abs(x) < 5.0) ? [0, H] : null; // (22/12) janelas esguias perto dos dois vértices da frente
+  const janela = janelaDe(f, H);
   paredes(g, pl, ctx, janela, DOMO[f]);
   if (f === "recortes") ceuNoNicho(g, C, H);
   if (f === "rotunda") { // linhas douradas no piso: anel e raios, como no render

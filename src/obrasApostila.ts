@@ -39,9 +39,11 @@ export function cartoesDasObras(numeros: NumeroObra[], pav: PavilhaoNaApostila):
 export const cabecalho = (texto: string) => texto.split("\n")[0];
 
 /** Número posto na obra (ponto 3D na peça) ligado por um fio a um trecho da apostila. */
-export interface FioObra { n: number; p: [number, number, number]; arquivo: string; pagina: number; x: number; y: number; texto?: string; tam?: number }
+export interface FioObra { n: number; p: [number, number, number]; arquivo: string; pagina: number; x: number; y: number; texto?: string; tam?: number; contorno?: [number, number, number][] }
 export type FiosPorObra = Record<string, FioObra[]>;
 export const CHAVE_FIOS = "obra.fios";
+/** Títulos que o usuário escreve nas obras: { "galeria#obra": "título" }. */
+export const CHAVE_TITULOS = "obra.titulos";
 export const chaveObra = (galeria: string, obra: string) => `${galeria}#${obra}`;
 
 const CORES_FIO = ["#c0392b", "#2e86c1", "#27ae60", "#8e44ad", "#d35400", "#16a085", "#b7950b", "#c2185b", "#1f3a93", "#6d4c41", "#00838f", "#7cb342"];
@@ -66,7 +68,7 @@ export function caminhoDoFio(a: { x: number; y: number }, b: { x: number; y: num
 
 /** Cores do marca-texto do quadro de cada número. */
 export const CORES_MARCA: Record<string, string> = { amarelo: "#fde68a", verde: "#bbf7d0", rosa: "#fbcfe8", azul: "#bfdbfe" };
-function corDaMarca(css: string): string | null {
+export function corDaMarca(css: string): string | null {
   const t = css.trim().toLowerCase();
   if (!t || t === "transparent" || t === "initial" || t === "inherit" || t === "none") return null;
   let rgb: number[] | null = null;

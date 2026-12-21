@@ -8,9 +8,9 @@ import { ArrowLeft, Eraser, Eye, EyeOff, Library, Link2, Search, MoveUpRight, Ex
 import type { Arquivo, Marcacao, NotaPdf } from "../db";
 import { anotacoesDoItem, citacoesDe, registrarJurisNaApostila, excluirMarcacao, excluirNotaPdf, extrasDoItem, lerArquivo, listarMarcacoes, listarNotasPdf, listarPdfsDaBiblioteca, pdfPorId, salvarMarcacao, salvarNotaPdf, type PdfDaBiblioteca } from "../db";
 import { apostilaDaAula, aulasDoCurso, aulasEmpresarial, itemFilaPorId, lerPreferencia, salvarPreferencia } from "../db";
-import GaleriaPorDentro, { ARVORES_CONSTITUCIONAL, salaEmpresarial, temGaleria, type EstiloSala, type ObraNoCorredor } from "./GaleriaPorDentro";
+import GaleriaPorDentro, { ARVORES_CONSTITUCIONAL, escrevendo, mouseNaApostila, salaEmpresarial, temGaleria, type EstiloSala, type ObraNoCorredor } from "./GaleriaPorDentro";
 import type { NumeroNaObra } from "./ObraEm3D";
-import { CHAVE_FIOS, limparTextoNumero, caminhoDoFio, chaveObra, corDaObra, proximoNumero, type FiosPorObra, cabecalho, cartoesDasObras, pavilhoesDaAula, type NumeroObra, type PavilhaoNaApostila } from "../obrasApostila";
+import { CHAVE_FIOS, CHAVE_TITULOS, limparTextoNumero, caminhoDoFio, chaveObra, corDaObra, proximoNumero, type FiosPorObra, cabecalho, cartoesDasObras, pavilhoesDaAula, type NumeroObra, type PavilhaoNaApostila } from "../obrasApostila";
 import { citacao, partesDaNota, textoSimples, type Citacao } from "../citacao";
 import { ancorar, type PaginaTexto } from "../ancoras";
 import { MATERIAL } from "../materiais";
@@ -189,6 +189,14 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
       setFios(f);
     }).catch(() => {});
   }, []);
+  // títulos escritos pelo usuário nas obras (null até ler do banco: não grava por cima do que ainda não leu)
+  const [titulos, setTitulos] = useState<Record<string, string> | null>(null);
+  useEffect(() => { let vivo = true; lerPreferencia(CHAVE_TITULOS).then((v) => { if (vivo) setTitulos(v ? JSON.parse(v) : {}); }).catch(() => {}); return () => { vivo = false; }; }, []);
+  const mudarTitulo = (chave: string, t: string) => { // relê antes de gravar: a tela pode já ter sido trocada
+    setTitulos((m) => ({ ...m, [chave]: t }));
+    lerPreferencia(CHAVE_TITULOS).then((v) => { const m = { ...(v ? JSON.parse(v) : {}), [chave]: t.trim() }; if (!t.trim()) delete m[chave]; return salvarPreferencia(CHAVE_TITULOS, JSON.stringify(m)); })
+      .catch((e) => window.alert(`O título não foi salvo: ${e}`));
+  };
   const guardarFios = (f: FiosPorObra) => { setFios(f); salvarPreferencia(CHAVE_FIOS, JSON.stringify(f)).catch(() => {}); };
   // números mudados de lugar (na apostila: página/x/y; na obra: o ponto p) — salvam sozinhos
   const moverFio = (chave: string, n: number, x: number, y: number) => mudarFios((f) => ({ ...f, [chave]: (f[chave] ?? []).map((v) => (v.n === n ? { ...v, x, y } : v)) }));
@@ -204,7 +212,7 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
     mudarFios((f) => ({ ...f, [chave]: [...(f[chave] ?? []), { n, p, arquivo: arquivo.arquivo, pagina: afixando.pagina, x: afixando.x, y: afixando.y, texto: "" }] }));
     setAfixando(null); setFocarNumero(`${chave}|${n}`);
   };
-  const mudarNumero = (chave: string, n: number, muda: { texto?: string; tam?: number }) =>
+  const mudarNumero = (chave: string, n: number, muda: { texto?: string; tam?: number; contorno?: [number, number, number][] }) =>
     mudarFios((f) => ({ ...f, [chave]: (f[chave] ?? []).map((x) => (x.n === n ? { ...x, ...muda, ...(muda.texto !== undefined ? { texto: limparTextoNumero(muda.texto) } : {}) } : x)) }));
   const modoNumero = useRef(false); modoNumero.current = ferramenta.tipo === "numero";
   const conteudo = useRef<HTMLDivElement>(null);
@@ -512,7 +520,8 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
         </div>
       )}
       <div ref={area} className="relative flex min-h-0 flex-1 overflow-hidden">
-      <div ref={rolagem} className="min-w-0 flex-1 overflow-auto">
+      <div ref={rolagem} tabIndex={-1} className="min-w-0 flex-1 overflow-auto outline-none"
+        onPointerEnter={(e) => { if (e.buttons) return; /* arrastando a partir da galeria */ mouseNaApostila(); if (!escrevendo()) e.currentTarget.focus({ preventScroll: true }); }}>
         {erro && <p className="p-8 text-center text-[13px] text-q1">Não foi possível abrir o PDF: {erro}</p>}
         {!doc && !erro && <p className="p-8 text-center text-[13px] text-ink-3">Abrindo…</p>}
         {doc && (
@@ -532,7 +541,7 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
       {doc && temGaleria(materia, curso) && <div className="relative hidden w-[46%] shrink-0 lg:block xl:w-[52%]">
         {/* a galeria por dentro: anda-se nela (a maquete antiga foi retirada) */}
         <GaleriaPorDentro salas={salasCurso.length ? salasCurso.map((x) => ({ id: x.id, titulo: x.titulo, obras: x.obras ? x.obras.map((o) => ({ ...o, numeros: fios[o.chave] ?? [] })) : corredor, atual: x.id === arquivo.item_id, arvore: x.arvore, estilo: x.estilo })) : [{ titulo: titulo, obras: corredor, atual: true, estilo: /empresarial/i.test(materia ?? "") ? salaEmpresarial(curso, aulaAtual) : undefined }]}
-          afixar={ferramenta.tipo === "numero" && !!afixando} onAfixar={afixar} onMudarNumero={mudarNumero} onTirarNumero={tirarFio} onMoverNumero={moverNumero} focar={focarNumero}
+          afixar={ferramenta.tipo === "numero" && !!afixando} onAfixar={afixar} onMudarNumero={mudarNumero} onTirarNumero={tirarFio} onMoverNumero={moverNumero} focar={focarNumero} titulos={titulos ?? undefined} onTitulo={titulos ? mudarTitulo : undefined}
           onEntrarSala={(sa) => { if (sa.id != null) apostilaDaAula(sa.id).then((id) => { if (id != null) onTrocar(id); }).catch(() => {}); }} />
       </div>}
       {doc && <Fios raiz={area} fios={fios} arquivo={arquivo.arquivo} />}

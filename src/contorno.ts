@@ -1,0 +1,45 @@
+// Contorno que o usuário desenha em volta da parte da obra que um número explica. É só desenho por cima da imagem (SVG): não mexe
+// na peça 3D. Os raios na peça (parte cara) são só 4, ao SOLTAR o mouse; durante o traço não se calcula nada.
+import * as THREE from "three";
+export type P2 = [number, number]; export type P3 = [number, number, number];
+
+/** Até max pontos, igualmente espaçados ao longo do traço (fechado). */
+export function resumirTraco(pts: P2[], max = 48): P2[] {
+  if (pts.length <= max) return pts;
+  const ac = [0]; for (let i = 1; i <= pts.length; i++) { const a = pts[i - 1], b = pts[i % pts.length]; ac.push(ac[i - 1] + Math.hypot(b[0] - a[0], b[1] - a[1])); }
+  const out: P2[] = []; let j = 0;
+  for (let k = 0; k < max; k++) { const d = (ac[pts.length] * k) / max; while (ac[j + 1] < d) j++;
+    const a = pts[j], b = pts[(j + 1) % pts.length], t = (d - ac[j]) / (ac[j + 1] - ac[j] || 1); out.push([a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t]); }
+  return out;
+}
+/** Traço grande o bastante para ser um contorno (e não um clique). */
+export const tracoValido = (pts: P2[]) => { const xs = pts.map((p) => p[0]), ys = pts.map((p) => p[1]); return pts.length > 4 && Math.max(...xs) - Math.min(...xs) > 10 && Math.max(...ys) - Math.min(...ys) > 10; };
+
+/** Curva fechada e suave pelos pontos. */
+export function caminhoFechado(p: P2[]): string {
+  const m = (a: P2, b: P2) => `${((a[0] + b[0]) / 2).toFixed(1)} ${((a[1] + b[1]) / 2).toFixed(1)}`;
+  return `M ${m(p[p.length - 1], p[0])} ` + p.map((a, i) => `Q ${a[0].toFixed(1)} ${a[1].toFixed(1)} ${m(a, p[(i + 1) % p.length])}`).join(" ") + " Z";
+}
+/** Traço da tela → pontos presos à obra: num plano que encosta na peça (o do quadro, ou de frente para quem olha). */
+export function prenderNaObra(pts: P2[], w: number, h: number, cam: THREE.PerspectiveCamera, obra: THREE.Object3D): P3[] | null {
+  const ray = new THREE.Raycaster(), ndc = (p: P2) => new THREE.Vector2((p[0] / w) * 2 - 1, -(p[1] / h) * 2 + 1);
+  const bate = (p: P2) => { ray.setFromCamera(ndc(p), cam); return ray.intersectObject(obra, true)[0]?.point.clone() ?? null; };
+  const meio: P2 = [pts.reduce((s, p) => s + p[0], 0) / pts.length, pts.reduce((s, p) => s + p[1], 0) / pts.length];
+  const hits = [meio, ...[0, 1, 2].map((k) => { const q = pts[Math.floor((k * pts.length) / 3)]; return [meio[0] + (q[0] - meio[0]) * 0.8, meio[1] + (q[1] - meio[1]) * 0.8] as P2; })].map(bate).filter((x): x is THREE.Vector3 => !!x);
+  if (!hits.length) return null;
+  const frente = cam.getWorldDirection(new THREE.Vector3()).negate(); let plano = new THREE.Plane().setFromNormalAndCoplanarPoint(frente, hits[0]);
+  if (hits.length >= 3) { const l = hits.slice(-3), p = new THREE.Plane().setFromCoplanarPoints(l[0], l[1], l[2]); if (p.normal.lengthSq() > 0.5 && Math.abs(p.normal.dot(frente)) > 0.7) plano = p; }
+  const inv = obra.matrixWorld.clone().invert(), out: P3[] = [];
+  for (const p of pts) { ray.setFromCamera(ndc(p), cam); const q = ray.ray.intersectPlane(plano, new THREE.Vector3()); if (!q) return null; q.applyMatrix4(inv); out.push([+q.x.toFixed(4), +q.y.toFixed(4), +q.z.toFixed(4)]); }
+  return out;
+}
+const v = new THREE.Vector3();
+/** Destaque: escurece o resto e deixa clara a parte contornada, com uma linha na cor da obra. Sem contorno: some. */
+export function pintarDestaque(svg: SVGSVGElement | null, contorno: P3[] | undefined, obra: THREE.Object3D | null, cam: THREE.Camera, w: number, h: number, cor: string) {
+  if (!svg) return;
+  let d = "";
+  if (contorno?.length && obra) { const p: P2[] = []; for (const c of contorno) { v.set(...c); obra.localToWorld(v); v.project(cam); if (v.z >= 1) { p.length = 0; break; } p.push([(v.x * 0.5 + 0.5) * w, (-v.y * 0.5 + 0.5) * h]); } if (p.length) d = caminhoFechado(p); }
+  svg.style.opacity = d ? "1" : "0"; if (!d) return;
+  const [fundo, linha] = svg.children as unknown as SVGPathElement[];
+  fundo.setAttribute("d", `M 0 0 H ${w} V ${h} H 0 Z ${d}`); linha.setAttribute("d", d); linha.setAttribute("stroke", cor);
+}

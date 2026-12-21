@@ -8,13 +8,18 @@ import { MeshoptDecoder } from "three/examples/jsm/libs/meshopt_decoder.module.j
 import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
 import { Maximize2, Minimize2 } from "lucide-react";
 import { montarCavalete, vestirQuadro } from "../molduras";
-import { QuadroDoNumero } from "./QuadroDoNumero";
+import { posicionarQuadro, QuadroDoNumero } from "./QuadroDoNumero";
+import { Destaque } from "./Destaque";
+import { pintarDestaque, prenderNaObra, resumirTraco, tracoValido, type P2, type P3 } from "../contorno";
+import { CampoTitulo } from "./TituloDaObra";
 
-export interface NumeroNaObra { n: number; p: [number, number, number]; texto?: string; tam?: number }
+export interface NumeroNaObra { n: number; p: [number, number, number]; texto?: string; tam?: number; contorno?: [number, number, number][] }
 interface Extras {
   numeros?: NumeroNaObra[]; cor?: string; chave?: string;
+  /** título que o usuário escreve (salva sozinho) */
+  titulo?: string; onTitulo?: (t: string) => void;
   /** na obra aberta: mudar texto/tamanho, tirar e arrastar um número (tudo salva sozinho) */
-  onMudarNumero?: (n: number, muda: { texto?: string; tam?: number }) => void; onTirarNumero?: (n: number) => void; onMoverNumero?: (n: number, p: [number, number, number]) => void;
+  onMudarNumero?: (n: number, muda: { texto?: string; tam?: number; contorno?: [number, number, number][] }) => void; onTirarNumero?: (n: number) => void; onMoverNumero?: (n: number, p: [number, number, number]) => void;
 }
 
 const cache = new Map<string, Promise<GLTF>>();
@@ -23,12 +28,17 @@ export const carregar = (galeria: string) => {
   return cache.get(galeria)!;
 };
 
-function Cena({ galeria, obra, style, onAmpliar, grande, numeros = [], cor = "#c0392b", chave, onMudarNumero, onTirarNumero, onMoverNumero }: { galeria: string; obra: string; style: React.CSSProperties; onAmpliar: () => void; grande: boolean } & Extras) {
+function Cena({ galeria, obra, style, onAmpliar, grande, numeros = [], cor = "#c0392b", chave, onMudarNumero, onTirarNumero, onMoverNumero, titulo, onTitulo }: { galeria: string; obra: string; style: React.CSSProperties; onAmpliar: () => void; grande: boolean } & Extras) {
   const caixa = useRef<HTMLDivElement>(null);
   const rotulos = useRef<(HTMLDivElement | null)[]>([]);
   const nums = useRef(numeros); nums.current = numeros;
   const arrasta = useRef<number | null>(null); // número sendo arrastado para outro ponto da obra
   const moverCb = useRef(onMoverNumero); moverCb.current = onMoverNumero;
+  // destaque: o número sob o mouse (ou sendo escrito) clareia a parte contornada dele
+  const svg = useRef<SVGSVGElement>(null), ativo = useRef<number | null>(null), corRef = useRef(cor); corRef.current = cor;
+  const [tracando, setTracando] = useState<number | null>(null); // nº cujo contorno está sendo desenhado
+  const parado = useRef(false); parado.current = tracando !== null; // durante o traço a imagem fica parada (nada de 3D por trás)
+  const prender = useRef<(pts: P2[]) => P3[] | null>(() => null);
   const [estado, setEstado] = useState<"carregando" | "pronto" | "sem">("carregando");
   useEffect(() => {
     const el = caixa.current!;
@@ -114,11 +124,13 @@ function Cena({ galeria, obra, style, onAmpliar, grande, numeros = [], cor = "#c
     };
     const nsolta = () => { const i = arrasta.current; if (i === null) return; arrasta.current = null; ctl.enabled = grande; const nn = nums.current[i]; if (solto && nn) moverCb.current?.(nn.n, solto); solto = null; };
     window.addEventListener("pointermove", narrasta); window.addEventListener("pointerup", nsolta);
+    prender.current = (pts) => (obraGrupo ? prenderNaObra(pts, el.clientWidth, el.clientHeight, cam, obraGrupo) : null);
     const v = new THREE.Vector3();
     const girar = () => {
-      quadro = requestAnimationFrame(girar); ctl.update(); r.render(cena, cam);
+      quadro = requestAnimationFrame(girar); if (parado.current) return; ctl.update(); r.render(cena, cam);
       // números presos na peça: acompanham a câmera; o quadro (caixa) de cada um ao lado (só na obra aberta)
       const w = el.clientWidth, hh = el.clientHeight;
+      if (grande) pintarDestaque(svg.current, nums.current.find((x) => x.n === ativo.current)?.contorno, obraGrupo, cam, w, hh, corRef.current);
       nums.current.forEach((nn, i) => {
         const d = rotulos.current[i]; if (!d) return;
         if (!obraGrupo) { d.style.display = "none"; return; }
@@ -127,7 +139,7 @@ function Cena({ galeria, obra, style, onAmpliar, grande, numeros = [], cor = "#c
         const x = (v.x * 0.5 + 0.5) * w, y = (-v.y * 0.5 + 0.5) * hh;
         d.style.transform = `translate(${x}px, ${y}px)`;
         const c = d.lastElementChild as HTMLElement | null;
-        if (grande && c && c !== d.firstElementChild) { const dir = x < w - 420; c.style.left = dir ? "14px" : ""; c.style.right = dir ? "" : "14px"; c.style.top = `${Math.min(-12, hh - y - c.offsetHeight - 8)}px`; }
+        if (grande && c && c !== d.firstElementChild) posicionarQuadro(c, x, y, w, hh);
       });
     };
     girar();
@@ -143,20 +155,50 @@ function Cena({ galeria, obra, style, onAmpliar, grande, numeros = [], cor = "#c
           {estado === "carregando" ? "Carregando a obra…" : "Obra em 3D indisponível"}
         </div>
       )}
+      {grande && <Destaque ref={svg} />}
       {numeros.map((nn, i) => (
-        <div key={nn.n} ref={(d) => { rotulos.current[i] = d; }} className="group absolute left-0 top-0 z-10" style={{ display: "none" }}>
+        <div key={nn.n} ref={(d) => { rotulos.current[i] = d; }} className={`group absolute left-0 top-0 z-10 ${tracando !== null ? "invisible" : ""}`} style={{ display: "none" }}
+          onPointerEnter={() => { ativo.current = nn.n; }} onPointerLeave={(e) => { if (ativo.current === nn.n && !e.currentTarget.contains(document.activeElement)) ativo.current = null; }}
+          onFocus={() => { ativo.current = nn.n; }} onBlur={() => { if (ativo.current === nn.n) ativo.current = null; }}>
           <div data-fio-num={!grande && chave ? `${chave}|${nn.n}` : undefined} title={grande ? "Arraste para mudar o número de lugar na obra" : undefined}
             onPointerDown={grande ? (e) => { e.stopPropagation(); e.preventDefault(); arrasta.current = i; } : undefined}
             className={`absolute -left-[9px] -top-[9px] grid h-[18px] w-[18px] place-items-center rounded-full border border-white/80 text-[10.5px] font-bold text-white shadow ${grande ? "cursor-grab touch-none active:cursor-grabbing" : "pointer-events-none"}`}
             style={{ background: cor }}>{nn.n}</div>
           {grande && <QuadroDoNumero n={nn.n} cor={cor} texto={nn.texto ?? ""} tam={nn.tam ?? 14.5}
             onSalvar={(t) => onMudarNumero?.(nn.n, { texto: t })} onTam={(t) => onMudarNumero?.(nn.n, { tam: t })}
+            onContornar={onMudarNumero && (() => { ativo.current = null; setTracando(nn.n); })} onTirarContorno={onMudarNumero && nn.contorno ? () => onMudarNumero(nn.n, { contorno: undefined }) : undefined}
             onTirar={onTirarNumero && (() => { if (confirm(`Tirar o número ${nn.n} desta obra?`)) onTirarNumero(nn.n); })} />}
         </div>
       ))}
+      {tracando !== null && <Tracar n={tracando} cor={cor} onFim={(pts) => {
+        const c = pts && prender.current(pts); if (c) { onMudarNumero?.(tracando, { contorno: c }); ativo.current = tracando; } setTracando(null); }} />}
+      {grande && tracando === null && onTitulo && <CampoTitulo titulo={titulo ?? ""} onTitulo={onTitulo} />}
       <button onClick={(e) => { e.stopPropagation(); onAmpliar(); }} title={grande ? "Fechar" : "Ampliar"} className="absolute right-1.5 top-1.5 z-10 rounded bg-black/50 p-1 text-white/80 hover:text-white">
         {grande ? <Minimize2 size={14} /> : <Maximize2 size={14} />}
       </button>
+    </div>
+  );
+}
+
+/** Desenhar o contorno: arrasta-se uma vez em volta da parte e solta. Só risca a linha na tela (leve); a conta é feita ao soltar. */
+function Tracar({ n, cor, onFim }: { n: number; cor: string; onFim: (pts: P2[] | null) => void }) {
+  const pts = useRef<P2[]>([]), linha = useRef<SVGPolylineElement>(null), fim = useRef(onFim); fim.current = onFim;
+  useEffect(() => { // Esc cancela só o contorno (não fecha a obra nem a apostila)
+    const t = (e: KeyboardEvent) => { if (e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation(); fim.current(null); } };
+    window.addEventListener("keydown", t, true); return () => window.removeEventListener("keydown", t, true);
+  }, []);
+  const junta = (e: React.PointerEvent<HTMLDivElement>) => {
+    const b = e.currentTarget.getBoundingClientRect(), p: P2 = [e.clientX - b.left, e.clientY - b.top], u = pts.current[pts.current.length - 1];
+    if (u && Math.hypot(p[0] - u[0], p[1] - u[1]) < 3) return;
+    pts.current.push(p); const s = linha.current; if (s?.ownerSVGElement) { const q = s.ownerSVGElement.createSVGPoint(); q.x = p[0]; q.y = p[1]; s.points.appendItem(q); }
+  };
+  return (
+    <div data-tracar className="absolute inset-0 z-30 cursor-crosshair touch-none select-none"
+      onPointerDown={(e) => { e.stopPropagation(); e.preventDefault(); e.currentTarget.setPointerCapture(e.pointerId); pts.current = []; linha.current?.points.clear(); junta(e); }}
+      onPointerMove={(e) => { if (pts.current.length) junta(e); }} onPointerCancel={() => onFim(null)}
+      onPointerUp={() => { const p = pts.current; if (tracoValido(p)) onFim(resumirTraco(p)); else { pts.current = []; linha.current?.points.clear(); } }}>
+      <svg className="absolute inset-0 h-full w-full"><polyline ref={linha} fill="rgba(255,255,255,0.12)" stroke={cor} strokeWidth={2.5} strokeLinejoin="round" strokeLinecap="round" /></svg>
+      <div className="absolute left-1/2 top-4 -translate-x-1/2 rounded bg-black/70 px-3 py-1.5 text-[13px] text-white">Arraste em volta da parte que o nº {n} explica e solte · Esc cancela</div>
     </div>
   );
 }
