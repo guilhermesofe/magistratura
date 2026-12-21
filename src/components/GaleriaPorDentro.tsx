@@ -24,6 +24,9 @@ const PORTA_FOLGA = 3; // trecho livre no fim da sala 1, onde fica a porta (só 
 const NA_VITRINE = ["700", "900"];
 
 export interface SalaDaGaleria { titulo: string; obras: ObraNoCorredor[]; atual?: boolean; estilo?: EstiloSala; arvore?: string }
+/** Disciplinas com galeria ao lado da apostila. Esta galeria é SÓ de Direito Constitucional; cada disciplina ganha a sua,
+ *  personalizada, quando o usuário mandar (Empresarial é a próxima). As outras ficam sem galeria por enquanto. */
+export const temGaleria = (materia: string | null | undefined) => /constitucional/i.test(materia ?? "");
 /** Constitucional: cada sala tem, bem no meio, uma árvore diferente (na ordem das aulas). */
 export const ARVORES_CONSTITUCIONAL = ["/galerias/salas/arvore-1.glb"];
 /** Medidas de cada formato de sala: largura e espaço por obra em cada parede. */

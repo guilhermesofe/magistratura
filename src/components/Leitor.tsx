@@ -9,7 +9,7 @@ import type { Arquivo, Marcacao, NotaPdf } from "../db";
 import { anotacoesDoItem, citacoesDe, registrarJurisNaApostila, excluirMarcacao, excluirNotaPdf, extrasDoItem, lerArquivo, listarMarcacoes, listarNotasPdf, listarPdfsDaBiblioteca, pdfPorId, salvarMarcacao, salvarNotaPdf, type PdfDaBiblioteca } from "../db";
 import InfoInstrumento from "./InfoInstrumento";
 import { aulasDoCurso, itemFilaPorId, lerPreferencia, salvarPreferencia } from "../db";
-import GaleriaPorDentro, { ARVORES_CONSTITUCIONAL, type ObraNoCorredor } from "./GaleriaPorDentro";
+import GaleriaPorDentro, { ARVORES_CONSTITUCIONAL, temGaleria, type ObraNoCorredor } from "./GaleriaPorDentro";
 import type { NumeroNaObra } from "./ObraEm3D";
 import { CHAVE_FIOS, limparTextoNumero, caminhoDoFio, chaveObra, corDaObra, proximoNumero, type FioObra, type FiosPorObra, cabecalho, cartoesDasObras, pavilhoesDaAula, type NumeroObra, type PavilhaoNaApostila } from "../obrasApostila";
 import { ROTULO_SITUACAO, ROTULO_TIPO, superada } from "../juris";
@@ -184,6 +184,7 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
   }
   const [notas, setNotas] = useState<NotaPdf[]>([]);
   const [ancoras, setAncoras] = useState<Ancora[]>([]);
+  const [materia, setMateria] = useState<string | null>(null); // a galeria ao lado só aparece nas disciplinas que têm a sua
   const [salasCurso, setSalasCurso] = useState<{ id: number; titulo: string; arvore?: string; obras: ObraNoCorredor[] | null }[]>([]);
   const [obras3d, setObras3d] = useState<Record<string, { galeria: string; obra: string }>>({});
   // Números das obras ligados por fio a trechos da apostila
@@ -246,6 +247,7 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
       const doutrina = (await anotacoesDoItem(arquivo.item_id).catch(() => [])).filter((a) => a.texto.startsWith("📖") && a.texto.includes("🔎"));
       // Obras do palácio desta aula: cada uma vira cartão na margem, ao lado do trecho do seu tema
       const item = await itemFilaPorId(arquivo.item_id).catch(() => null);
+      if (vivo) setMateria(item?.materia ?? null);
       const obras = item ? await obrasDaAula(item).catch(() => []) : [];
       // galeria: cada aula do curso é uma sala, na ordem (a desta apostila usa as posições das notas)
       if (item) aulasDoCurso(item.id).then(async (todas) => {
@@ -448,11 +450,11 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
             className={`grid h-6 w-6 place-items-center rounded ${ferramenta.tipo === "nota" ? "bg-ink text-paper" : "text-ink-3 hover:text-ink"}`}>
             <StickyNote size={13} />
           </button>
-          <button onClick={() => { setAfixando(null); setFerramenta(ferramenta.tipo === "numero" ? { tipo: "nenhuma" } : { tipo: "numero" }); }}
+          {temGaleria(materia) && <button onClick={() => { setAfixando(null); setFerramenta(ferramenta.tipo === "numero" ? { tipo: "nenhuma" } : { tipo: "numero" }); }}
             aria-label="Número na obra" title="Número na obra: clique no trecho da apostila e depois no ponto da obra, na galeria ao lado"
             className={`grid h-6 w-6 place-items-center rounded ${ferramenta.tipo === "numero" ? "bg-ink text-paper" : "text-ink-3 hover:text-ink"}`}>
             <span className="grid h-[15px] w-[15px] place-items-center rounded-full border border-current text-[9px] font-bold leading-none">1</span>
-          </button>
+          </button>}
           <button onClick={() => setNotasVisiveis((v) => { gravarLocal("leitor.notasVisiveis", !v); return !v; })}
             aria-label={notasVisiveis ? "Mostrar só o ícone das anotações" : "Deixar as anotações abertas na página"}
             title={notasVisiveis ? "Anotações abertas na página (clique para mostrar só o ícone)" : "Anotações só no ícone (clique para deixá-las abertas na página)"}
@@ -563,7 +565,7 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
         )}
       </div>
       {/* A galeria fica fora da rolagem: o zoom aumenta só a apostila, e a maquete continua do mesmo tamanho, sempre à vista. */}
-      {doc && <div className="relative hidden w-[46%] shrink-0 lg:block xl:w-[52%]">
+      {doc && temGaleria(materia) && <div className="relative hidden w-[46%] shrink-0 lg:block xl:w-[52%]">
         {/* a galeria por dentro: anda-se nela (a maquete antiga foi retirada) */}
         <GaleriaPorDentro salas={salasCurso.length ? salasCurso.map((x) => ({ titulo: x.titulo, obras: x.obras ? x.obras.map((o) => ({ ...o, numeros: fios[o.chave] ?? [] })) : corredor, atual: x.id === arquivo.item_id, arvore: x.arvore })) : [{ titulo: titulo, obras: corredor, atual: true }]} onNovoNumero={(chave, p) => setLigando({ chave, n: proximoNumero(fios[chave]), p })}
           afixar={ferramenta.tipo === "numero" && !!afixando} onAfixar={afixar} onTextoNumero={textoDoNumero} onTirarNumero={tirarFio} focar={focarNumero} />
