@@ -10,7 +10,9 @@ function Teste() {
   // &afixar=1: o clique numa obra prende um número ali (com o quadro), como no Leitor
   const [nums, setNums] = useState<Record<string, { n: number; p: [number, number, number]; texto?: string; tam?: number }[]>>({});
   const [focar, setFocar] = useState<string | null>(null);
-  const obras = q.get("obras") ? OBRAS.map((obra, i) => { const chave = `galerias/constitucional-1#${obra}`; return { chave, galeria: "galerias/constitucional-1", obra, pagina: 1, y: i * 0.1, texto: "", cor: "#c0392b", numeros: nums[chave] ?? [] }; }) : [];
+  // &galeria=empresarial-2: as obras dessa galeria (ex.: o quadro de Empresarial)
+  const gal = `galerias/${q.get("galeria") ?? "constitucional-1"}`, lista = q.get("galeria") ? ["100"] : OBRAS;
+  const obras = q.get("obras") ? lista.map((obra, i) => { const chave = `${gal}#${obra}`; return { chave, galeria: gal, obra, pagina: 1, y: i * 0.1, texto: "", cor: "#c0392b", numeros: nums[chave] ?? [] }; }) : [];
   return <div style={{ position: "fixed", right: 0, top: 0, width: 760, height: 900 }}><GaleriaPorDentro
     afixar={!!q.get("afixar")} focar={focar}
     onAfixar={(chave, p) => { const n = (nums[chave]?.length ?? 0) + 1; setNums({ ...nums, [chave]: [...(nums[chave] ?? []), { n, p, texto: "" }] }); setFocar(`${chave}|${n}`); }}

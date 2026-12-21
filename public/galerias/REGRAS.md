@@ -237,3 +237,7 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Céu pelos vidros: nunca usar o alto da imagem 360 (estica). Mostrar o céu mais de lado (nuvens perto do horizonte), em azul-claro. Na shed, cada faixa de sol sai do seu vidro.
 - (21/12) Números acrescentados durante a leitura: trecho da apostila → ponto da obra, preso na hora. Todo número sai SEMPRE com o seu quadro ao lado (um pouco transparente, letra bonita, com marca-texto nas palavras). O texto é do usuário.
 - (21/12) Cada disciplina terá a SUA galeria personalizada (o usuário manda). A galeria de salas atual é só de Direito Constitucional; as outras ficam sem galeria por enquanto. Empresarial: a próxima, com a galeria que o usuário vai enviar.
+- (21/12) TODA obra fica de frente para o centro da sala (quadro nunca de costas, escultura nunca virada para a parede). Se o .glb não marca a frente, acertar em GIRO_FRENTE, sempre pela chave "galeria#obra".
+- (21/12) Marbury fica sobre uma faixa de mármore branco bonito, com textura (veios), do chão ao teto.
+- (21/12) Árvore das salas de Constitucional: plantada num canteiro (base-arvore-1). As duas bases ficam guardadas para usar quando precisar.
+- (21/12) EMPRESARIAL tem galeria própria (Intensivo II). Sala da aula 1 = "onda" (render do usuário: curvas brancas, claraboia em S, luz quente, granilite escuro). Obra 1 = Os Síndicos (Rembrandt), em moldura, na parede. Quadro novo: scripts/quadro-glb.py.
