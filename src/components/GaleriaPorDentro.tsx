@@ -232,21 +232,22 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
         const w = new THREE.Mesh(new THREE.PlaneGeometry(L, A), agua); w.rotation.x = -Math.PI / 2; w.position.set(0, 0.03, -C + A / 2); g.add(w);
       } else if (est === "shed") {
         // 25: dentes de serra ao comprido: plano inclinado branco + faixa de vidro em pé com caixilhos; luz do dia em diagonal
-        const n = 3, passo = (L - 2 * SANCA) / n, h = 1.5, larg = Math.hypot(passo, h), ang = Math.atan2(h, passo);
+        const n = 3, passo = (L - 2 * SANCA) / n, h = 1.5;
         ceu360(g, ceuMar, C);
-        const pin = new THREE.MeshStandardMaterial({ color: 0xe8eaec, roughness: 0.9, emissive: 0x55575a, side: THREE.DoubleSide });
+        const pin = new THREE.MeshBasicMaterial({ color: 0xe9ebee, side: THREE.DoubleSide }); // branco iluminado pelo dia, como no render
         for (let k = 0; k < n; k++) {
           const x0 = -L / 2 + SANCA + k * passo, x1 = x0 + passo;
-          const inc = new THREE.Mesh(new THREE.PlaneGeometry(larg, C), pin); inc.rotation.set(Math.PI / 2, -ang, 0); inc.rotation.order = "YXZ";
-          inc.rotation.set(Math.PI / 2, 0, 0); inc.rotateOnWorldAxis(new THREE.Vector3(0, 0, 1), ang); inc.position.set((x0 + x1) / 2, H + h / 2, -C / 2); g.add(inc);
-          const vid = new THREE.Mesh(new THREE.PlaneGeometry(C, h), vistaCeu); vid.rotation.y = Math.PI / 2; vid.position.set(x1, H + h / 2, -C / 2); g.add(vid);
-          for (let z = -0.3; z > -C; z -= 0.55) bx(0.05, h, 0.04, x1, H + h / 2, z, grafite);
-          bx(0.06, 0.06, C, x1, H + 0.03, -C / 2, grafite); bx(0.06, 0.06, C, x1, H + h - 0.03, -C / 2, grafite);
-          for (const zf of [0.05, -C - 0.05]) { const tri = new THREE.Shape(); tri.moveTo(x0, H); tri.lineTo(x1, H); tri.lineTo(x1, H + h); tri.closePath();
+          // plano inclinado: alto junto ao vidro (x0), desce até o forro em x1 — feito pelos 4 cantos
+          const gi = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(x0, H + h, 0), new THREE.Vector3(x1, H, 0), new THREE.Vector3(x1, H, -C), new THREE.Vector3(x0, H + h, -C)]);
+          gi.setIndex([0, 1, 2, 0, 2, 3]); gi.computeVertexNormals(); g.add(new THREE.Mesh(gi, pin));
+          const vid = new THREE.Mesh(new THREE.PlaneGeometry(C, h), vistaCeu); vid.rotation.y = Math.PI / 2; vid.position.set(x0, H + h / 2, -C / 2); g.add(vid);
+          for (let z = -0.3; z > -C; z -= 0.55) bx(0.05, h, 0.04, x0, H + h / 2, z, grafite);
+          bx(0.06, 0.06, C, x0, H + 0.03, -C / 2, grafite); bx(0.06, 0.06, C, x0, H + h - 0.03, -C / 2, grafite);
+          for (const zf of [0.05, -C - 0.05]) { const tri = new THREE.Shape(); tri.moveTo(x0, H); tri.lineTo(x1, H); tri.lineTo(x0, H + h); tri.closePath();
             const t = new THREE.Mesh(new THREE.ShapeGeometry(tri), pin); t.position.z = zf; g.add(t); }
-          // a luz que entra: faixas listradas (sombra dos caixilhos) no piso e na parede do fundo, em diagonal
-          const piso = new THREE.Mesh(new THREE.PlaneGeometry(1.3, C * 0.75), luzPintada("listras")); piso.rotation.x = -Math.PI / 2; piso.position.set(x1 - 1.6, 0.009, -C * 0.55); g.add(piso);
-          const par = new THREE.Mesh(new THREE.PlaneGeometry(1.1, H * 1.5), luzPintada("listras")); par.rotation.z = 0.75; par.position.set(x1 - 1.2, H / 2, -C + 0.02); g.add(par);
+          // a luz entra pelo vidro da esquerda e desce para a direita: faixas listradas (sombra dos caixilhos) no piso e na parede do fundo, em diagonal
+          const piso = new THREE.Mesh(new THREE.PlaneGeometry(1.3, C * 0.75), luzPintada("listras")); piso.rotation.x = -Math.PI / 2; piso.position.set(x0 + 1.6, 0.009, -C * 0.55); g.add(piso);
+          const par = new THREE.Mesh(new THREE.PlaneGeometry(1.1, H * 1.5), luzPintada("listras")); par.rotation.z = 0.75; par.position.set(x0 + 1.6, H / 2, -C + 0.02); g.add(par);
         }
       } else if (est === "noturna") {
         // 27: encerramento: paredes cinza-chumbo, piso escuro espelhado, teto de vidro em grelha para o céu de nebulosas

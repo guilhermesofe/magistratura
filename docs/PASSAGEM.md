@@ -470,3 +470,4 @@ Uso pessoal de estudo.
   23 espelho d'água, 24 fenda (montanhas 360), 25 shed (dentes de serra + luz listrada), 26 oceano (vidro do chão ao teto, céu 360), 27 noturna (nebulosa 360).
   Faltam: 13 mezanino, 14 dois patamares, 18 octogonal, 19 cilíndrica, 21 cruz grega, 22 jardim zen (planta não retangular / níveis / modelos).
   Céus 360 em public/galerias/salas/paisagem-360-*.jpg (já desvirados). Claraboias mostram o céu por envMap de refração (vistaCeu).
+- Sala shed (25): vidro do lado esquerdo de cada dente; a luz desce em diagonal para a direita (como no render), planos inclinados brancos.
