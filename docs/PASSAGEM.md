@@ -2,7 +2,7 @@
 - Feito: molduras automáticas (`src/molduras.ts`, 11 modelos em `public/galerias/molduras/`), fundo na cor da moldura, cavalete na tela cheia com a trava encostando no topo (`public/galerias/cavaletes/`), números e caixas na tela cheia, arrastar números (obra e apostila, salva sozinho), cor por obra (12 cores), caixa do número 400 px, botão "Tags" removido do Leitor. Prévia: `docs/previa/cavalete-moldura.jpg`.
 - Feito: 9 salas novas de Empresarial (`src/salasForma.ts`), na ordem dos renders: elipse, rotunda, recortes (imagens 3 e 7 eram a mesma sala), octógono, espiral, crescente, bloco, trevo, triângulo. `SALAS_EMPRESARIAL` = onda + essas 9. Cada sala: planta própria, claraboia no formato do render com DOMO de céu (`public/galerias/salas/domos/`, a parte de baixo da imagem é o zênite), sanca quente, janelas/pátios onde o render tem.
 - Feito: ESCADA no chão no fim de cada sala de Empresarial → corredor curto por baixo → escada que sobe na sala seguinte (em linha reta). A câmera desce e sobe (`alturaDaEscada`). Domo também na claraboia em S da onda. Prévia: `docs/previa/salas-empresarial.jpg`. Teste: `fundos-teste.html?salas=2&empresarial=1&de=K`.
-- A fazer: obras nas salas de planta curva (hoje as obras vão nas paredes retas; nessas salas devem ir nos pedestais do meio, como nos renders).
+- Essas salas são SÓ de Empresarial. Empresarial hoje tem uma obra só (Os Síndicos), na parede da sala "onda" (paredes retas): nada a mudar. Só quando vierem obras para as salas curvas, decidir com o usuário onde ficam.
 
 # Passagem — Pavilhão II (30/11)
 
