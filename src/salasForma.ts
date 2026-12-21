@@ -13,8 +13,9 @@ export const ESCADA = { W: 2.2, RUN: 4.6, D: 2.75, LC: 3.2, DEGRAUS: 16 };
 
 /** Domos de céu (public/galerias/salas/domos): a parte de BAIXO da imagem é o alto do céu; a de cima, o horizonte. */
 export const DOMO: Record<FormaSala | "onda", string> = {
-  onda: "nublado-claro", elipse: "nublado-claro", rotunda: "azul-nuvens", recortes: "nublado-claro", octogono: "azul-sol-nuvens",
-  espiral: "azul-nuvens-sol-alto", crescente: "nublado-claro", bloco: "azul-sol", trevo: "nuvens-cheias", triangulo: "nublado-claro",
+  // (21/12) o "nublado-claro" é quase todo branco: pela claraboia não se via o céu; agora só céus com azul e nuvens, sem repetir na sala vizinha
+  onda: "azul-nuvens", elipse: "nuvens-cheias", rotunda: "azul-nuvens", recortes: "azul-sol", octogono: "azul-sol-nuvens",
+  espiral: "azul-nuvens-sol-alto", crescente: "azul-nuvens", bloco: "azul-sol", trevo: "nuvens-cheias", triangulo: "azul-sol-nuvens",
 };
 
 type P = [number, number]; // (x, z)
@@ -221,7 +222,7 @@ function paredes(g: THREE.Group, p: P[], ctx: CtxForma, janela: (x: number, z: n
     for (const nn of [na, nb, nb, na, nb, na]) nar.push(nn[0], 0, nn[1]); };
   const vid: number[] = [], vidN: number[] = [];
   const caixilho = new THREE.MeshStandardMaterial({ color: 0x55585c, roughness: 0.5, metalness: 0.5 });
-  let temJanela = false;
+  let temJanela = false, desdeMontante = 99; // montantes a cada ~1,1 m (parede curva tem vértices a cada palmo: virava "filme")
   for (let i = 0; i < N; i++) {
     const a = p[i], b = p[(i + 1) % N], j = janela((a[0] + b[0]) / 2, (a[1] + b[1]) / 2);
     if (!j) { quad(a, b, ns[i], ns[(i + 1) % N], 0, H); continue; }
@@ -229,8 +230,13 @@ function paredes(g: THREE.Group, p: P[], ctx: CtxForma, janela: (x: number, z: n
     if (j[0] > 0) quad(a, b, ns[i], ns[(i + 1) % N], 0, j[0]);
     quad(a, b, ns[i], ns[(i + 1) % N], j[1], H);
     quad(a, b, ns[i], ns[(i + 1) % N], j[0], j[1], -0.02, vid, vidN);
-    const mont = new THREE.Mesh(new THREE.BoxGeometry(0.06, j[1] - j[0], 0.08), caixilho); mont.position.set(a[0], (j[0] + j[1]) / 2, a[1]); mont.rotation.y = -Math.atan2(b[1] - a[1], b[0] - a[0]); g.add(mont);
     const l = Math.hypot(b[0] - a[0], b[1] - a[1]);
+    const antes = janela((p[(i - 1 + N) % N][0] + a[0]) / 2, (p[(i - 1 + N) % N][1] + a[1]) / 2);
+    if (!antes || desdeMontante >= 1.1) { desdeMontante = 0;
+      const mont = new THREE.Mesh(new THREE.BoxGeometry(0.06, j[1] - j[0], 0.08), caixilho); mont.position.set(a[0], (j[0] + j[1]) / 2, a[1]); mont.rotation.y = -Math.atan2(b[1] - a[1], b[0] - a[0]); g.add(mont); }
+    desdeMontante += l;
+    const depois = janela((b[0] + p[(i + 2) % N][0]) / 2, (b[1] + p[(i + 2) % N][1]) / 2);
+    if (!depois) { const mont = new THREE.Mesh(new THREE.BoxGeometry(0.06, j[1] - j[0], 0.08), caixilho); mont.position.set(b[0], (j[0] + j[1]) / 2, b[1]); mont.rotation.y = -Math.atan2(b[1] - a[1], b[0] - a[0]); g.add(mont); }
     for (const y of [j[0], j[1]]) { const t = new THREE.Mesh(new THREE.BoxGeometry(l + 0.02, 0.05, 0.1), caixilho); t.position.set((a[0] + b[0]) / 2, y, (a[1] + b[1]) / 2); t.rotation.y = -Math.atan2(b[1] - a[1], b[0] - a[0]); g.add(t); }
   }
   const geo = new THREE.BufferGeometry(); geo.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3)); geo.setAttribute("normal", new THREE.Float32BufferAttribute(nor, 3));

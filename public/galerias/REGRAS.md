@@ -251,3 +251,5 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - (21/12) Ao abrir cada apostila, a galeria vai DIRETO para a sala daquela aula.
 - (21/12) Sala dos recortes (Empresarial, Int. I aula 3): janela do chão ao teto no fundo do nicho, com céu de nuvens claro atrás.
 - (21/12) REGRA: a apostila ao lado ACOMPANHA a sala. Abriu uma apostila → vai direto à sala dela. Andou para outra sala (já no piso dela, fora da escada) → a apostila ao lado troca para a aula daquela sala (sem empilhar; "Voltar" leva à primeira). Vale para todas as galerias.
+- (21/12) Domo da claraboia tem que SE VER: nada de céu quase branco (o "nublado-claro" ficou só para o vidro do fundo do nicho da sala recortes). Cada sala com céu azul e nuvens, sem repetir o da sala vizinha.
+- (21/12) Janela em parede curva: montantes a cada ~1,1 m (não um por vértice), e um em cada ponta.
