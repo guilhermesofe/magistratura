@@ -251,9 +251,9 @@ function paredes(g: THREE.Group, p: P[], ctx: CtxForma, janela: (x: number, z: n
   if (temJanela) { // lá fora: paisagem 360 em volta da sala
     const c = p.reduce((s, q) => [s[0] + q[0] / N, s[1] + q[1] / N], [0, 0]);
     // EMPRESARIAL (21/12): sem bosque lá fora; pela janela vê-se o MESMO céu da redoma da claraboia, em volta da sala.
-    // Só até 30° acima do horizonte e desenhado depois da redoma (a redoma não corta a janela); abaixo do horizonte, a faixa logo acima dele (a 1ª faixa da foto tem chão).
+    // Só até 30° acima do horizonte e desenhado depois da redoma (a redoma não corta a janela); abaixo do horizonte, o céu espelhado (repetir uma faixa fazia listras); nunca a 1ª faixa da foto (tem chão).
     const geoP = new THREE.SphereGeometry(60, 64, 32, 0, Math.PI * 2, Math.PI / 3, Math.PI * 2 / 3), pa = geoP.getAttribute("position"), uvP = geoP.getAttribute("uv");
-    for (let k = 0; k < pa.count; k++) uvP.setY(k, Math.max(0.04, Math.asin(Math.max(-1, Math.min(1, pa.getY(k) / 60))) / (Math.PI / 2))); // foto do domo: em cima o horizonte, embaixo o zênite
+    for (let k = 0; k < pa.count; k++) uvP.setY(k, Math.min(1, 0.04 + Math.abs(Math.asin(Math.max(-1, Math.min(1, pa.getY(k) / 60)))) / (Math.PI / 2))); // foto do domo: em cima o horizonte, embaixo o zênite
     const esf = new THREE.Mesh(geoP, new THREE.MeshBasicMaterial({ map: texturaDoDomo(ceu), side: THREE.BackSide, fog: false }));
     esf.scale.x = -1; esf.position.set(c[0], 1.6, c[1]); g.add(esf);
   }
@@ -283,20 +283,6 @@ function ceuNoNicho(g: THREE.Group, C: number, H: number) {
     w.rotation.y = Math.PI / 2; w.position.set(sx * 1.75, (H + 0.4) / 2, -C - P / 2); g.add(w); }
 }
 
-/** Pátio de concreto com árvores atrás dos vidros grandes (octógono e rotunda, como nos renders). */
-function patio(g: THREE.Group, cx: number, cz: number, R: number, cor: number, Rsala: number) {
-  const cv = document.createElement("canvas"); cv.width = 512; cv.height = 256; const c = cv.getContext("2d")!;
-  c.fillStyle = cor === 0xc8c8c6 ? "#c9c9c7" : "#e9e6df"; c.fillRect(0, 0, 512, 256);
-  for (let k = 0; k < 3000; k++) { c.fillStyle = `rgba(0,0,0,${Math.random() * 0.04})`; c.fillRect(Math.random() * 512, Math.random() * 256, 2 + Math.random() * 6, 2 + Math.random() * 6); }
-  if (cor === 0xc8c8c6) { c.fillStyle = "rgba(60,60,60,0.35)"; for (let x = 32; x < 512; x += 64) for (let y = 32; y < 256; y += 64) { c.beginPath(); c.arc(x, y, 3, 0, 7); c.fill(); }
-    c.fillStyle = "rgba(0,0,0,0.08)"; for (let x = 0; x < 512; x += 128) c.fillRect(x, 0, 1, 256); }
-  const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; t.wrapS = THREE.RepeatWrapping; t.repeat.set(8, 1);
-  const muro = new THREE.Mesh(new THREE.CylinderGeometry(R, R, 8, 64, 1, true), new THREE.MeshStandardMaterial({ map: t, side: THREE.BackSide, roughness: 0.95, emissive: 0x555555, emissiveMap: t }));
-  muro.position.set(cx, 4, cz); g.add(muro);
-  // chão do pátio só FORA da sala (um anel): não tampa a escada nem o piso
-  const chao = new THREE.Mesh(new THREE.RingGeometry(Rsala + 0.05, R, 64), new THREE.MeshStandardMaterial({ color: 0xbdbcb6, roughness: 1 })); chao.rotation.x = -Math.PI / 2; chao.position.set(cx, 0.001, cz); g.add(chao);
-  // (21/12) sem árvores nem canteiros: em Empresarial lá fora é só o céu da redoma (pedido do usuário)
-}
 
 /** Monta a sala inteira (menos o piso e as escadas, que a galeria faz). */
 export function construirForma(g: THREE.Group, f: FormaSala, ctx: CtxForma) {
@@ -318,7 +304,6 @@ export function construirForma(g: THREE.Group, f: FormaSala, ctx: CtxForma) {
   else if (f === "triangulo") janela = (x, z) => Math.abs(x) > L / 2 - 0.1 && ((z < -1.4 && z > -2.0) || (z < -6.0 && z > -6.6)) ? [0, H - 0.15] : null;
   paredes(g, pl, ctx, janela, DOMO[f]);
   if (f === "recortes") ceuNoNicho(g, C, H);
-  if (f === "rotunda" || f === "octogono") patio(g, 0, -C / 2, C / 2 + 2.6, f === "octogono" ? 0xc8c8c6 : 0xe9e6df, f === "octogono" ? (C / 2) / Math.cos(Math.PI / 8) : C / 2);
   if (f === "rotunda") { // linhas douradas no piso: anel e raios, como no render
     const ouro = new THREE.MeshBasicMaterial({ color: 0xb8975e });
     const anel = new THREE.Mesh(new THREE.RingGeometry(4.2, 4.235, 128), ouro); anel.rotation.x = -Math.PI / 2; anel.position.set(0, 0.006, -C / 2); g.add(anel);
