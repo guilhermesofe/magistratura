@@ -7,6 +7,7 @@ import App from "./App";
 import VadeMecum from "./components/VadeMecum";
 import GrafoJuris from "./components/GrafoJuris";
 import "./index.css";
+import ErroNaTela from "./components/ErroNaTela";
 import { iniciarTema } from "./visual";
 import { esconderAtualizacao, mostrarAtualizacao } from "./lembrar";
 
@@ -19,7 +20,9 @@ if (import.meta.hot) import.meta.hot.on("vite:beforeFullReload", () => { session
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
-    {window.location.hash === "#vademecum" ? <VadeMecum /> : window.location.hash === "#mapajuris" ? <GrafoJuris janela /> : <App />}
+    <ErroNaTela>
+      {window.location.hash === "#vademecum" ? <VadeMecum /> : window.location.hash === "#mapajuris" ? <GrafoJuris janela /> : <App />}
+    </ErroNaTela>
   </StrictMode>,
 );
 

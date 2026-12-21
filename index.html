@@ -7,6 +7,22 @@
   </head>
   <body>
     <div id="root"></div>
+    <script>
+      // Se o programa nem chegar a desenhar (erro ao carregar), mostra o erro em vez da janela branca.
+      (function () {
+        var erros = [];
+        function mostrar() {
+          var r = document.getElementById("root");
+          if (!r || r.childElementCount) return;
+          r.innerHTML = '<div style="padding:32px;font-family:system-ui,sans-serif;color:#1b1e24"><h1 style="font-size:22px">O Prumo não conseguiu abrir.</h1>' +
+            '<p style="font-size:14px">Tire um print desta tela e mande para o Claude.</p><pre id="prumo-erros" style="white-space:pre-wrap;background:#f3f1ec;padding:16px;border-radius:8px;font-size:12.5px"></pre></div>';
+          document.getElementById("prumo-erros").textContent = erros.join("\n\n") || "(nenhuma mensagem de erro; a tela ficou vazia)";
+        }
+        window.addEventListener("error", function (e) { erros.push((e.message || "erro") + (e.filename ? "\n" + e.filename + ":" + e.lineno : "") + (e.error && e.error.stack ? "\n" + e.error.stack : "")); setTimeout(mostrar, 0); }, true);
+        window.addEventListener("unhandledrejection", function (e) { erros.push("Promessa: " + String((e.reason && (e.reason.stack || e.reason.message)) || e.reason)); });
+        setTimeout(mostrar, 25000); // 25 s e nada desenhado: mostra o que houver
+      })();
+    </script>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
