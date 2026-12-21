@@ -5,7 +5,7 @@ import SyncCelular from "./components/SyncCelular";
 import EscolhaTema from "./components/EscolhaTema";
 import { backupNoDrive, sincronizar } from "./syncDb";
 import { AvisoSessao } from "./components/AvisoSessao";
-import { BookMarked, CircleCheck, Globe, LayoutDashboard, Library, Lightbulb, ListChecks, Target, Map as MapaIcone, PlusCircle, Scale, X, Sun, Landmark, HeartPulse } from "lucide-react";
+import { CircleCheck, Globe, LayoutDashboard, Library, ListChecks, Scale, X, Sun, HeartPulse } from "lucide-react";
 import { invoke } from "@tauri-apps/api/core";
 import { Logotipo } from "./components/Marca";
 import RelogioTimer from "./components/RelogioTimer";
@@ -17,17 +17,9 @@ import {
 import MetaDoDia from "./components/MetaDoDia";
 import ModalOlfativo from "./components/ModalOlfativo";
 import SessaoEstudo from "./components/SessaoEstudo";
-import Arena from "./components/jogos/Arena";
-import Cadastro from "./components/Cadastro";
-import Materias from "./components/Materias";
 import Biblioteca from "./components/Biblioteca";
 import SitesContas from "./components/SitesContas";
-import Curiosidades from "./components/Curiosidades";
 import Questoes from "./components/Questoes";
-import Edital from "./components/Edital";
-import Treino from "./components/Treino";
-import PraticaSentenca from "./components/PraticaSentenca";
-import DesafioDoDia from "./components/DesafioDoDia";
 import { openUrl } from "@tauri-apps/plugin-opener";
 import RitmoG7 from "./components/RitmoG7";
 import CadernoErros from "./components/CadernoErros";
@@ -37,34 +29,25 @@ import { sincronizarApostilas } from "./apostilasAuto";
 import GaleriaDoDia from "./components/GaleriaDoDia";
 import BlocosAula from "./components/BlocosAula";
 import { VideoFlutuante } from "./components/TelaDividida";
-import MapaPalacio from "./components/MapaPalacio";
 import ProvaDoDia from "./components/ProvaDoDia";
 import JogoDoDia from "./components/JogoDoDia";
 import AgoraFaca from "./components/AgoraFaca";
 import { CasaHoje } from "./components/DiaADia";
 import { dataLocal } from "./sm2";
 import CicloIntensivoI from "./components/CicloIntensivoI";
-import Jurisprudencia from "./components/Jurisprudencia";
 import type { PedidoQuestoes } from "./components/AgendaDia";
 
-type Aba = "dia" | "vida" | "desafio" | "hoje" | "biblioteca" | "cadastro" | "materias" | "sites" | "curiosidades" | "questoes" | "edital" | "treino" | "jurisprudencia" | "jogos";
+type Aba = "dia" | "vida" | "hoje" | "biblioteca" | "sites" | "questoes";
 const ABAS = [
   { id: "dia", rotulo: "Dia a dia", Icone: Sun },
   { id: "vida", rotulo: "Vida", Icone: HeartPulse },
   { id: "hoje", rotulo: "Revisões de hoje", Icone: LayoutDashboard },
-  { id: "desafio", rotulo: "Meta do Dia", Icone: Target },
   { id: "biblioteca", rotulo: "Biblioteca", Icone: Library },
-  { id: "edital", rotulo: "Editais TJMG e TJBA", Icone: MapaIcone },
   { id: "questoes", rotulo: "Questões comentadas", Icone: ListChecks },
-  { id: "jurisprudencia", rotulo: "Jurisprudência STF/STJ", Icone: Scale },
-  { id: "curiosidades", rotulo: "Curiosidades", Icone: Lightbulb },
-  { id: "cadastro", rotulo: "Cadastrar", Icone: PlusCircle },
-  { id: "materias", rotulo: "Matérias e gatilhos", Icone: BookMarked },
   { id: "sites", rotulo: "Configurações (logins)", Icone: Globe },
 ] as const;
-// O G7 já tem questões, simulados, informativos e o roteiro: essas abas ficam escondidas (nada é apagado).
-// O Prumo fica focado em revisões. "Mostrar mais" no fim do menu traz as abas de volta.
-const NO_G7 = new Set<string>(["questoes", "jurisprudencia", "edital", "curiosidades", "desafio", "cadastro", "materias"]);
+// Questões (G7) não fica no menu: abre pelo botão "Ir" da Meta do Dia.
+const NO_G7 = new Set<string>(["questoes"]);
 
 export interface Painel {
   fila: ItemFila[];
@@ -74,9 +57,10 @@ export interface Painel {
 }
 
 export default function App() {
-  const [aba, setAba] = useLembrado<Aba>("aba", "hoje");
+  const [abaGuardada, setAba] = useLembrado<Aba>("aba", "hoje");
+  // aba lembrada de uma tela que não existe mais: volta para o agora
+  const aba: Aba = (["dia", "vida", "hoje", "biblioteca", "sites", "questoes"] as string[]).includes(abaGuardada) ? abaGuardada : "hoje";
   const [menu, setMenu] = useState(false); // modo guiado: o menu fica escondido
-  const [palacioIds, setPalacioIds] = useState<number[] | null>(null);
   const abas = ABAS.filter(({ id }) => !NO_G7.has(id));
   const [painel, setPainel] = useState<Painel>({ fila: [], agendadas: 0, concluidos: 0, carga: [] });
   const [materias, setMaterias] = useState<Materia[]>([]);
@@ -164,7 +148,7 @@ export default function App() {
           {abas.map(({ id, rotulo, Icone }) => (
             <button
               key={id}
-              onClick={() => { setAba(id); setPedidoQuestoes(null); setPalacioIds(null); setMenu(false); }}
+              onClick={() => { setAba(id); setPedidoQuestoes(null); setMenu(false); }}
               className={`flex items-center gap-2.5 rounded-md px-2.5 py-2 text-left text-[13.5px] font-medium transition-colors ${
                 aba === id ? "bg-sunken text-ink" : "text-ink-2 hover:bg-sunken/60 hover:text-ink"
               }`}
@@ -206,7 +190,7 @@ export default function App() {
           <div className="mx-auto flex max-w-5xl items-center gap-4 px-8 py-4">
             <div className="flex min-w-0 flex-1 items-center gap-3">
               <button onClick={() => setMenu(!menu)} className="rounded-md border border-line px-2.5 py-1 text-[12.5px] text-ink-3 hover:text-ink">{menu ? "Fechar menu" : "Menu"}</button>
-              {aba !== "hoje" && <button onClick={() => { setAba("hoje"); setPalacioIds(null); setMenu(false); }} className="rounded-md bg-ink px-3 py-1 text-[12.5px] font-semibold text-paper">← Voltar para o agora</button>}
+              {aba !== "hoje" && <button onClick={() => { setAba("hoje"); setMenu(false); }} className="rounded-md bg-ink px-3 py-1 text-[12.5px] font-semibold text-paper">← Voltar para o agora</button>}
             </div>
             <div className="hidden text-right sm:block">
               <div className="text-[13px] font-medium text-ink-2 first-letter:uppercase">
@@ -226,7 +210,7 @@ export default function App() {
             {abas.map(({ id, rotulo }) => (
               <button
                 key={id}
-                onClick={() => { setAba(id); setPedidoQuestoes(null); setPalacioIds(null); setMenu(false); }}
+                onClick={() => { setAba(id); setPedidoQuestoes(null); setMenu(false); }}
                 className={`rounded-md px-2.5 py-1 text-[13px] font-medium ${aba === id ? "bg-sunken text-ink" : "text-ink-3"}`}
               >
                 {rotulo}
@@ -274,25 +258,9 @@ export default function App() {
                   </>} />
               );
             })()}
-            {aba === "desafio" && <DesafioDoDia onErro={setErro} />}
             {aba === "biblioteca" && <Biblioteca materias={materias} onSalvo={salvo} onErro={setErro} onIniciar={setItem} />}
-            {aba === "cadastro" && <Cadastro materias={materias} onSalvo={salvo} onErro={setErro} />}
-            {aba === "edital" && <Edital onErro={setErro} />}
             {aba === "questoes" && <Questoes onErro={setErro} pedido={pedidoQuestoes} />}
-            {aba === "jurisprudencia" && <Jurisprudencia />}
-            {aba === "jogos" && !palacioIds && (
-              <button onClick={() => setPalacioIds([])}
-                className="mb-5 flex w-full items-center gap-3 rounded-xl border border-brass/50 bg-surface px-5 py-4 text-left transition hover:border-brass">
-                <Landmark size={26} className="text-brass" />
-                <span><span className="block font-display text-[20px]">Entrar no museu</span>
-                  <span className="text-[12.5px] text-ink-3">Todas as galerias e pavilhões já construídos</span></span>
-              </button>
-            )}
-            {aba === "jogos" && !palacioIds && <MapaPalacio />}
-            {aba === "jogos" && (palacioIds ? <Arena key="palacio-hoje" itemIds={palacioIds.length ? palacioIds : undefined} inicial="cidade" onFim={() => setPalacioIds(null)} /> : <Arena key="todos" />)}
-            {aba === "curiosidades" && <Curiosidades onErro={setErro} />}
             {aba === "sites" && <SitesContas materias={materias} onSalvo={salvo} onErro={setErro} />}
-            {aba === "materias" && <Materias materias={materias} onSalvo={salvo} onErro={setErro} />}
           </div>
         </main>
       </div>
@@ -307,21 +275,6 @@ export default function App() {
           <CircleCheck size={16} className="text-brass" /> {aviso}
         </div>
       )}
-    </div>
-  );
-}
-
-/** Aba de treino: escrita e oral do dia, e a prática de sentença com provas anteriores. */
-export function TreinoComSentenca({ onErro }: { onErro: (e: string) => void }) {
-  const fds = [0, 6].includes(new Date().getDay());
-  const [parte, setParte] = useState<"dia" | "sentenca">(fds ? "sentenca" : "dia");
-  const botao = (id: typeof parte, rotulo: string) => (
-    <button onClick={() => setParte(id)} className={`rounded-md px-3 py-1.5 text-[13px] ${parte === id ? "bg-ink text-paper" : "text-ink-2 hover:bg-sunken"}`}>{rotulo}</button>
-  );
-  return (
-    <div className="space-y-3">
-      <div className="flex items-center gap-1">{botao("dia", "Escrita e oral do dia")}{botao("sentenca", "Prática de sentença")}</div>
-      {parte === "dia" ? <Treino onErro={onErro} /> : <PraticaSentenca onErro={onErro} />}
     </div>
   );
 }

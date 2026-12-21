@@ -27,9 +27,6 @@ export default function ModalOlfativo({ item, onConfirmar, onCancelar }: {
         <div className="mt-3 font-display text-[34px] font-normal italic leading-tight tracking-tight">
           {item.gatilho_olfativo ?? "—"}
         </div>
-        {!item.gatilho_olfativo && (
-          <p className="mt-2 text-[12px] text-q2">Defina a fragrância desta matéria em “Matérias e gatilhos”.</p>
-        )}
 
         <div className="mx-auto my-7 h-px w-12 bg-brass/50" />
         <p className="text-[12.5px] leading-relaxed text-ink-3">
