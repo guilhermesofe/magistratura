@@ -10,13 +10,14 @@ function Teste() {
   // &afixar=1: o clique numa obra prende um número ali (com o quadro), como no Leitor
   const [nums, setNums] = useState<Record<string, { n: number; p: [number, number, number]; texto?: string; tam?: number }[]>>({});
   const [titulos, setTitulos] = useState<Record<string, string>>(JSON.parse(q.get("titulos") ?? "{}")); // &titulos={"galerias/…#100":"…"}
+  const [adesivos, setAdesivos] = useState<Record<string, never[]>>({}); (window as unknown as { __adesivos?: unknown }).__adesivos = adesivos;
   const [afixando, setAfixando] = useState(!!q.get("afixar")); (window as unknown as { __afixar?: (v: boolean) => void }).__afixar = setAfixando;
   const [focar, setFocar] = useState<string | null>(null);
   // &galeria=empresarial-2: as obras dessa galeria (ex.: o quadro de Empresarial)
   const gal = `galerias/${q.get("galeria") ?? "constitucional-1"}`, lista = q.get("lista") ? q.get("lista")!.split(",") /* &lista=100,200: só estas obras */ : q.get("galeria") ? ["100"] : OBRAS;
   const obras = q.get("obras") ? lista.map((obra, i) => { const chave = `${gal}#${obra}`; return { chave, galeria: gal, obra, pagina: 1, y: i * 0.1, texto: "", cor: "#c0392b", numeros: nums[chave] ?? [] }; }) : [];
   return <div style={{ position: "fixed", right: 0, top: 0, width: 760, height: 900 }}><GaleriaPorDentro
-    afixar={afixando} focar={focar} titulos={titulos} onTitulo={(c, t) => setTitulos((m) => ({ ...m, [c]: t }))}
+    afixar={afixando} focar={focar} adesivos={adesivos} onAdesivos={(c, l) => setAdesivos((m) => ({ ...m, [c]: l as never[] }))} titulos={titulos} onTitulo={(c, t) => setTitulos((m) => ({ ...m, [c]: t }))}
     onAfixar={(chave, p) => { const n = (nums[chave]?.length ?? 0) + 1; setNums({ ...nums, [chave]: [...(nums[chave] ?? []), { n, p, texto: "" }] }); setFocar(`${chave}|${n}`); }}
     onMudarNumero={(chave, n, muda) => setNums((m) => ({ ...m, [chave]: (m[chave] ?? []).map((x) => (x.n === n ? { ...x, ...muda } : x)) }))}
     onTirarNumero={(chave, n) => setNums((m) => ({ ...m, [chave]: (m[chave] ?? []).filter((x) => x.n !== n) }))}

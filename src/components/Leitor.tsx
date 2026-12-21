@@ -10,11 +10,13 @@ import { anotacoesDoItem, citacoesDe, registrarJurisNaApostila, excluirMarcacao,
 import { apostilaDaAula, aulasDoCurso, aulasEmpresarial, itemFilaPorId, lerPreferencia, salvarPreferencia } from "../db";
 import GaleriaPorDentro, { ARVORES_CONSTITUCIONAL, escrevendo, mouseNaApostila, salaEmpresarial, temGaleria, type EstiloSala, type ObraNoCorredor } from "./GaleriaPorDentro";
 import type { NumeroNaObra } from "./ObraEm3D";
-import { CHAVE_FIOS, CHAVE_TITULOS, limparTextoNumero, caminhoDoFio, chaveObra, corDaObra, proximoNumero, type FiosPorObra, cabecalho, cartoesDasObras, pavilhoesDaAula, type NumeroObra, type PavilhaoNaApostila } from "../obrasApostila";
+import { CHAVE_ADESIVOS, CHAVE_FIOS, CHAVE_TITULOS, limparTextoNumero, caminhoDoFio, chaveObra, corDaObra, proximoNumero, type FiosPorObra, cabecalho, cartoesDasObras, pavilhoesDaAula, type NumeroObra, type PavilhaoNaApostila } from "../obrasApostila";
+import type { Adesivo, AdesivosPorObra } from "../adesivos";
 import { citacao, partesDaNota, textoSimples, type Citacao } from "../citacao";
 import { ancorar, type PaginaTexto } from "../ancoras";
 import { MATERIAL } from "../materiais";
 
+let filaAdesivos: Promise<unknown> = Promise.resolve();
 pdfjs.GlobalWorkerOptions.workerSrc = workerUrl;
 
 const ZOOM = [0.6, 0.8, 1, 1.25, 1.5, 2];
@@ -196,6 +198,14 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
     setTitulos((m) => ({ ...m, [chave]: t }));
     lerPreferencia(CHAVE_TITULOS).then((v) => { const m = { ...(v ? JSON.parse(v) : {}), [chave]: t.trim() }; if (!t.trim()) delete m[chave]; return salvarPreferencia(CHAVE_TITULOS, JSON.stringify(m)); })
       .catch((e) => window.alert(`O título não foi salvo: ${e}`));
+  };
+  // adesivos colados nas obras: grava um de cada vez, na ordem (cliques rápidos não se atropelam)
+  const [adesivos, setAdesivos] = useState<AdesivosPorObra | null>(null);
+  useEffect(() => { let vivo = true; filaAdesivos.then(() => lerPreferencia(CHAVE_ADESIVOS)).then((v) => { if (vivo) setAdesivos(v ? JSON.parse(v) : {}); }).catch(() => {}); return () => { vivo = false; }; }, []);
+  const mudarAdesivos = (chave: string, l: Adesivo[]) => {
+    setAdesivos((m) => ({ ...m, [chave]: l }));
+    filaAdesivos = filaAdesivos.then(async () => { const v = await lerPreferencia(CHAVE_ADESIVOS), m = { ...(v ? JSON.parse(v) : {}), [chave]: l }; if (!l.length) delete m[chave]; await salvarPreferencia(CHAVE_ADESIVOS, JSON.stringify(m)); })
+      .catch((e) => { window.alert(`O adesivo não foi salvo: ${e}`); });
   };
   const guardarFios = (f: FiosPorObra) => { setFios(f); salvarPreferencia(CHAVE_FIOS, JSON.stringify(f)).catch(() => {}); };
   // números mudados de lugar (na apostila: página/x/y; na obra: o ponto p) — salvam sozinhos
@@ -541,7 +551,7 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
       {doc && temGaleria(materia, curso) && <div className="relative hidden w-[46%] shrink-0 lg:block xl:w-[52%]">
         {/* a galeria por dentro: anda-se nela (a maquete antiga foi retirada) */}
         <GaleriaPorDentro salas={salasCurso.length ? salasCurso.map((x) => ({ id: x.id, titulo: x.titulo, obras: x.obras ? x.obras.map((o) => ({ ...o, numeros: fios[o.chave] ?? [] })) : corredor, atual: x.id === arquivo.item_id, arvore: x.arvore, estilo: x.estilo })) : [{ titulo: titulo, obras: corredor, atual: true, estilo: /empresarial/i.test(materia ?? "") ? salaEmpresarial(curso, aulaAtual) : undefined }]}
-          afixar={ferramenta.tipo === "numero" && !!afixando} onAfixar={afixar} onMudarNumero={mudarNumero} onTirarNumero={tirarFio} onMoverNumero={moverNumero} focar={focarNumero} titulos={titulos ?? undefined} onTitulo={titulos ? mudarTitulo : undefined}
+          afixar={ferramenta.tipo === "numero" && !!afixando} onAfixar={afixar} onMudarNumero={mudarNumero} onTirarNumero={tirarFio} onMoverNumero={moverNumero} focar={focarNumero} adesivos={adesivos ?? undefined} onAdesivos={adesivos ? mudarAdesivos : undefined} titulos={titulos ?? undefined} onTitulo={titulos ? mudarTitulo : undefined}
           onEntrarSala={(sa) => { if (sa.id != null) apostilaDaAula(sa.id).then((id) => { if (id != null) onTrocar(id); }).catch(() => {}); }} />
       </div>}
       {doc && <Fios raiz={area} fios={fios} arquivo={arquivo.arquivo} />}

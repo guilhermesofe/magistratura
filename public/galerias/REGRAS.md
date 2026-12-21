@@ -271,3 +271,5 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - (22/12) Setas ← → SEMPRE viram a cabeça na galeria (nunca trocam a página da apostila), esteja o mouse onde estiver. Os outros comandos vão para o lado onde o MOUSE está: na galeria, andar; na apostila, rolar com ↑ ↓ e a roda.
 - (22/12) Cada galeria é de UMA matéria e cada sala é UMA apostila: obra de uma matéria nunca entra na galeria de outra (nem como exemplo).
 - (22/12) Quadro do número BEM transparente (15%) sem o mouse; fica cheio com o mouse no número ou no quadro, e enquanto se escreve nele.
+- ADESIVOS NA OBRA (21/12): quem cola é o usuário (não colar por ele). Na obra aberta, botão "Adesivos": busca em português, assuntos (Dinheiro, Direito, Empresa, Palavras…); clicar ou arrastar até a obra. Dá para mover, aumentar, diminuir, girar e tirar; salva sozinho e aparece também na galeria. O banco fica no próprio app (`public/adesivos/`, licença livre), sem internet. O adesivo nunca entra na moldura nem na peça. Manter simples e leve.
+- O quadro de número em uso fica sempre na frente dos outros quadros (a barra de ferramentas nunca fica coberta por outro número).

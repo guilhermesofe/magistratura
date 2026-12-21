@@ -1,0 +1,81 @@
+// Adesivos (stickers) colados na obra. O banco fica em public/adesivos/adesivos.json (montado por scripts/adesivos.py) e só é lido quando
+// há adesivo colado ou o painel abre. Cada adesivo é um plano leve preso à peça: aparece na obra aberta e na galeria, no mesmo lugar.
+import * as THREE from "three";
+import type { P3 } from "./contorno";
+
+export interface ItemAdesivo { i: string; n: string; k: string; c: string; b: string; w?: number; h?: number }
+/** s: figura; p: ponto na peça; n: para onde olha; t: altura (m); g: giro (radianos). */
+export interface Adesivo { id: string; s: string; p: P3; n: P3; t: number; g: number }
+export type AdesivosPorObra = Record<string, Adesivo[]>;
+
+let banco: Promise<ItemAdesivo[]> | null = null;
+export const bancoDeAdesivos = () => (banco ??= fetch("/adesivos/adesivos.json").then((r) => { if (!r.ok) throw new Error(`banco de adesivos: ${r.status}`); return r.json() as Promise<ItemAdesivo[]>; }).catch((e) => { banco = null; throw e; }));
+
+export const figura = (x: ItemAdesivo, alt = 256) => { const w = x.w ?? 32, h = x.h ?? 32;
+  return `data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="${(alt * w) / h}" height="${alt}" viewBox="0 0 ${w} ${h}">${x.b}</svg>`)}`; };
+
+/** Largura ÷ altura do adesivo pronto (com a borda branca). */
+export const propDoAdesivo = (x: ItemAdesivo) => (((x.w ?? 32) / (x.h ?? 32)) * 224 + 32) / 256;
+
+const semAcento = (t: string) => t.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+/** Busca por nome ou assunto, sem ligar para acento; quem tem a palavra no nome vem primeiro. */
+export function buscarAdesivos(l: ItemAdesivo[], busca: string, categoria: string | null): ItemAdesivo[] {
+  const ps = semAcento(busca).split(/\s+/).filter(Boolean);
+  if (!ps.length) return categoria ? l.filter((x) => x.c === categoria) : l;
+  const nota = (x: ItemAdesivo) => { const n = ` ${semAcento(x.n)}`, k = ` ${semAcento(x.k)}`; let s = 0; for (const p of ps) { if (n.includes(` ${p}`)) s += 2; else if (k.includes(` ${p}`)) s += 1; else return 0; } return s; };
+  return l.map((x) => [x, nota(x)] as const).filter(([, s]) => s > 0).sort((a, b) => b[1] - a[1]).map(([x]) => x);
+}
+
+const texturas = new Map<string, Promise<{ tex: THREE.Texture; prop: number }>>();
+/** Figura com a borda branca de adesivo recortado. */
+function textura(s: string) {
+  if (!texturas.has(s)) texturas.set(s, (async () => {
+    const x = (await bancoDeAdesivos()).find((q) => q.i === s); if (!x) throw new Error(`adesivo desconhecido: ${s}`);
+    const img = new Image(); img.src = figura(x, 224); await img.decode();
+    const m = 16, c = document.createElement("canvas"), b = document.createElement("canvas"); c.width = b.width = img.width + 2 * m; c.height = b.height = img.height + 2 * m;
+    const bx = b.getContext("2d")!; bx.drawImage(img, m, m); bx.globalCompositeOperation = "source-in"; bx.fillStyle = "#fff"; bx.fillRect(0, 0, b.width, b.height);
+    const cx = c.getContext("2d")!; for (let k = 0; k < 24; k++) cx.drawImage(b, 10 * Math.cos((k / 12) * Math.PI), 10 * Math.sin((k / 12) * Math.PI)); cx.drawImage(img, m, m);
+    const tex = new THREE.CanvasTexture(c); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 8;
+    return { tex, prop: c.width / c.height };
+  })().catch((e) => { texturas.delete(s); throw e; }));
+  return texturas.get(s)!;
+}
+
+const plano = new THREE.PlaneGeometry(1, 1);
+function ajeitar(m: THREE.Object3D, a: Adesivo) {
+  const n = new THREE.Vector3(...a.n).normalize(), cima = Math.abs(n.y) > 0.95 ? new THREE.Vector3(0, 0, -1) : new THREE.Vector3(0, 1, 0);
+  const x = cima.clone().cross(n).normalize(), y = n.clone().cross(x);
+  m.quaternion.setFromRotationMatrix(new THREE.Matrix4().makeBasis(x, y, n)).multiply(new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, 0, 1), a.g));
+  m.position.set(...a.p); m.scale.set(a.t * ((m.userData.prop as number) || 1), a.t, 1);
+}
+/** Deixa a peça com exatamente estes adesivos (põe, muda e tira só o que mudou). */
+export function colarNaPeca(peca: THREE.Object3D, lista: Adesivo[], chave?: string) {
+  const ja = (peca.userData.adesivos ??= new Map<string, THREE.Mesh>()) as Map<string, THREE.Mesh>;
+  for (const [id, m] of ja) if (!lista.some((a) => a.id === id)) { m.removeFromParent(); (m.material as THREE.Material).dispose(); ja.delete(id); }
+  for (const a of lista) {
+    let m = ja.get(a.id);
+    if (!m) {
+      m = new THREE.Mesh(plano, new THREE.MeshBasicMaterial({ transparent: true, toneMapped: false, fog: false, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -4, polygonOffsetUnits: -4 }));
+      m.visible = false; m.renderOrder = 3; m.userData.adesivo = a.id; if (chave) m.userData.chave = chave; ja.set(a.id, m); peca.add(m);
+      const novo = m; textura(a.s).then(({ tex, prop }) => { if (ja.get(a.id) !== novo) return; const mt = novo.material as THREE.MeshBasicMaterial; mt.map = tex; mt.needsUpdate = true;
+        novo.userData.prop = prop; novo.scale.x = novo.scale.y * prop; novo.visible = true; }).catch((e) => console.error(e));
+    }
+    ajeitar(m, a);
+  }
+}
+
+/** Onde o adesivo cola: no ponto sob o mouse, deitado na superfície e para fora dela o bastante para não afundar. 9 raios, só ao soltar. */
+export function lugarDoAdesivo(ndc: THREE.Vector2, cam: THREE.Camera, peca: THREE.Object3D, t: number, prop = 1): { p: P3; n: P3 } | null {
+  const ray = new THREE.Raycaster();
+  const bate = (o?: THREE.Vector3) => { if (o) ray.set(cam.getWorldPosition(new THREE.Vector3()), o.clone().sub(cam.getWorldPosition(new THREE.Vector3())).normalize()); else ray.setFromCamera(ndc, cam);
+    const h = ray.intersectObject(peca, true).find((q) => !q.object.userData.adesivo); if (!h) return null;
+    const n = h.face ? h.face.normal.clone().applyNormalMatrix(new THREE.Matrix3().getNormalMatrix(h.object.matrixWorld)) : ray.ray.direction.clone().negate(); if (n.dot(ray.ray.direction) > 0) n.negate(); return { p: h.point.clone(), n }; };
+  peca.updateMatrixWorld(true); const c = bate(); if (!c) return null;
+  const olho = cam.getWorldPosition(new THREE.Vector3()).sub(c.p).normalize(), lx = new THREE.Vector3(1, 0, 0).applyQuaternion(cam.getWorldQuaternion(new THREE.Quaternion())), ly = new THREE.Vector3(0, 1, 0).applyQuaternion(cam.getWorldQuaternion(new THREE.Quaternion()));
+  const viz = Array.from({ length: 8 }, (_, k) => { const a = (k * Math.PI) / 4; return bate(c.p.clone().addScaledVector(lx, Math.cos(a) * t * prop * 0.48).addScaledVector(ly, Math.sin(a) * t * 0.48)); })
+    .filter((h): h is NonNullable<typeof h> => !!h && h.p.distanceTo(c.p) < t * Math.max(1, prop) * 1.2);
+  const n = [c, ...viz].reduce((s, h) => s.add(h.n), new THREE.Vector3()).normalize(); if (!(n.dot(olho) > 0.35)) n.copy(olho);
+  const fora = Math.min(t * 0.5, Math.max(0, ...viz.map((h) => h.p.clone().sub(c.p).dot(n)))) + 0.004;
+  const inv = peca.matrixWorld.clone().invert(), p = c.p.addScaledVector(n, fora).applyMatrix4(inv), nl = n.transformDirection(inv), r = (v: THREE.Vector3) => v.toArray().map((q) => +q.toFixed(4)) as P3;
+  return { p: r(p), n: r(nl) };
+}

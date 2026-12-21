@@ -11,6 +11,8 @@ import { montarCavalete, vestirQuadro } from "../molduras";
 import { posicionarQuadro, QuadroDoNumero } from "./QuadroDoNumero";
 import { Destaque } from "./Destaque";
 import { pintarDestaque, prenderNaObra, resumirTraco, tracoValido, type P2, type P3 } from "../contorno";
+import { AdesivosNaObra, type CenaAdesivos } from "./AdesivosNaObra";
+import { colarNaPeca, lugarDoAdesivo, type Adesivo } from "../adesivos";
 import { CampoTitulo } from "./TituloDaObra";
 
 export interface NumeroNaObra { n: number; p: [number, number, number]; texto?: string; tam?: number; contorno?: [number, number, number][] }
@@ -18,6 +20,8 @@ interface Extras {
   numeros?: NumeroNaObra[]; cor?: string; chave?: string;
   /** título que o usuário escreve (salva sozinho) */
   titulo?: string; onTitulo?: (t: string) => void;
+  /** adesivos colados na obra (salvam sozinhos) */
+  adesivos?: Adesivo[]; onAdesivos?: (l: Adesivo[]) => void;
   /** na obra aberta: mudar texto/tamanho, tirar e arrastar um número (tudo salva sozinho) */
   onMudarNumero?: (n: number, muda: { texto?: string; tam?: number; contorno?: [number, number, number][] }) => void; onTirarNumero?: (n: number) => void; onMoverNumero?: (n: number, p: [number, number, number]) => void;
 }
@@ -28,7 +32,7 @@ export const carregar = (galeria: string) => {
   return cache.get(galeria)!;
 };
 
-function Cena({ galeria, obra, style, onAmpliar, grande, numeros = [], cor = "#c0392b", chave, onMudarNumero, onTirarNumero, onMoverNumero, titulo, onTitulo }: { galeria: string; obra: string; style: React.CSSProperties; onAmpliar: () => void; grande: boolean } & Extras) {
+function Cena({ galeria, obra, style, onAmpliar, grande, numeros = [], cor = "#c0392b", chave, onMudarNumero, onTirarNumero, onMoverNumero, titulo, onTitulo, adesivos, onAdesivos }: { galeria: string; obra: string; style: React.CSSProperties; onAmpliar: () => void; grande: boolean } & Extras) {
   const caixa = useRef<HTMLDivElement>(null);
   const rotulos = useRef<(HTMLDivElement | null)[]>([]);
   const nums = useRef(numeros); nums.current = numeros;
@@ -39,6 +43,7 @@ function Cena({ galeria, obra, style, onAmpliar, grande, numeros = [], cor = "#c
   const [tracando, setTracando] = useState<number | null>(null); // nº cujo contorno está sendo desenhado
   const parado = useRef(false); parado.current = tracando !== null; // durante o traço a imagem fica parada (nada de 3D por trás)
   const prender = useRef<(pts: P2[]) => P3[] | null>(() => null);
+  const peca = useRef<THREE.Object3D | null>(null), cenaAd = useRef<CenaAdesivos | null>(null);
   const [estado, setEstado] = useState<"carregando" | "pronto" | "sem">("carregando");
   useEffect(() => {
     const el = caixa.current!;
@@ -107,6 +112,7 @@ function Cena({ galeria, obra, style, onAmpliar, grande, numeros = [], cor = "#c
       cam.position.set(foco.x + Math.sin(giro + ang) * raioObra * 2.2, q ? foco.y : h * 0.65, foco.z + Math.cos(giro + ang) * raioObra * 2.2);
       ctl.minDistance = raio * 0.05; ctl.maxDistance = raio * 12;
       ctl.update();
+      peca.current = grupo; // os adesivos entram depois das medidas: não mudam o enquadramento
       setEstado("pronto");
     }).catch(() => setEstado("sem"));
 
@@ -124,6 +130,18 @@ function Cena({ galeria, obra, style, onAmpliar, grande, numeros = [], cor = "#c
     };
     const nsolta = () => { const i = arrasta.current; if (i === null) return; arrasta.current = null; ctl.enabled = grande; const nn = nums.current[i]; if (solto && nn) moverCb.current?.(nn.n, solto); solto = null; };
     window.addEventListener("pointermove", narrasta); window.addEventListener("pointerup", nsolta);
+    const alturaPeca = () => new THREE.Box3().setFromObject(obraGrupo!).getSize(new THREE.Vector3());
+    const naTela = (x: number, y: number) => { const b = r.domElement.getBoundingClientRect(); return new THREE.Vector2(((x - b.left) / b.width) * 2 - 1, -((y - b.top) / b.height) * 2 + 1); };
+    cenaAd.current = {
+      colar: (x, y, t, prop) => { if (!obraGrupo) return null; let k = t; if (k === null) { const m = alturaPeca(); k = (prop > 1.5 ? 0.09 : 0.14) * Math.min(m.y, Math.max(m.x, m.z)); } const l = lugarDoAdesivo(naTela(x, y), cam, obraGrupo, k, prop); return l && { ...l, t: +k.toFixed(4) }; },
+      meio: (id) => { const m = (obraGrupo?.userData.adesivos as Map<string, THREE.Mesh> | undefined)?.get(id); if (!m) return null; const c = m.getWorldPosition(new THREE.Vector3()).project(cam), b = r.domElement.getBoundingClientRect();
+        return { x: b.left + (c.x * 0.5 + 0.5) * b.width, y: b.top + (-c.y * 0.5 + 0.5) * b.height, prop: (m.userData.prop as number) || 1 }; },
+      achar: (x, y) => { if (!obraGrupo) return null; const q = new THREE.Raycaster(); q.setFromCamera(naTela(x, y), cam); // só vale se nada da peça estiver na frente
+        const ms = [...((obraGrupo.userData.adesivos as Map<string, THREE.Mesh> | undefined)?.values() ?? [])].filter((m) => m.visible), h = q.intersectObjects(ms, false)[0]; if (!h) return null;
+        const f = q.intersectObject(obraGrupo, true).find((z) => !z.object.userData.adesivo); return f && f.distance < h.distance - 0.03 ? null : (h.object.userData.adesivo as string); },
+      tela: (id) => { const m = (obraGrupo?.userData.adesivos as Map<string, THREE.Mesh> | undefined)?.get(id); if (!m) return null; const c = m.getWorldPosition(new THREE.Vector3()), h = m.getWorldScale(new THREE.Vector3()), w = h.y / 2;
+        const b = c.clone().addScaledVector(new THREE.Vector3(0, 1, 0).applyQuaternion(cam.quaternion), -w).project(cam); return b.z < 1 ? { x: (b.x * 0.5 + 0.5) * el.clientWidth, y: (-b.y * 0.5 + 0.5) * el.clientHeight } : null; },
+    };
     prender.current = (pts) => (obraGrupo ? prenderNaObra(pts, el.clientWidth, el.clientHeight, cam, obraGrupo) : null);
     const v = new THREE.Vector3();
     const girar = () => {
@@ -145,6 +163,7 @@ function Cena({ galeria, obra, style, onAmpliar, grande, numeros = [], cor = "#c
     girar();
     return () => { vivo = false; cancelAnimationFrame(quadro); ro.disconnect(); ctl.dispose(); r.dispose(); r.domElement.remove(); window.removeEventListener("pointermove", narrasta); window.removeEventListener("pointerup", nsolta); };
   }, [galeria, obra, grande]);
+  useEffect(() => { if (estado === "pronto" && peca.current) colarNaPeca(peca.current, adesivos ?? []); }, [estado, adesivos]);
 
   return (
     <div ref={caixa} className={`relative w-full overflow-hidden rounded-md bg-[#0d0c0b] ${grande ? "" : "cursor-zoom-in"}`} style={style}
@@ -157,7 +176,7 @@ function Cena({ galeria, obra, style, onAmpliar, grande, numeros = [], cor = "#c
       )}
       {grande && <Destaque ref={svg} />}
       {numeros.map((nn, i) => (
-        <div key={nn.n} ref={(d) => { rotulos.current[i] = d; }} className={`group absolute left-0 top-0 z-10 ${tracando !== null ? "invisible" : ""}`} style={{ display: "none" }}
+        <div key={nn.n} ref={(d) => { rotulos.current[i] = d; }} className={`group absolute left-0 top-0 z-10 hover:z-20 focus-within:z-20 ${tracando !== null ? "invisible" : ""}`} style={{ display: "none" }}
           onPointerEnter={() => { ativo.current = nn.n; }} onPointerLeave={(e) => { if (ativo.current === nn.n && !e.currentTarget.contains(document.activeElement)) ativo.current = null; }}
           onFocus={() => { ativo.current = nn.n; }} onBlur={() => { if (ativo.current === nn.n) ativo.current = null; }}>
           <div data-fio-num={!grande && chave ? `${chave}|${nn.n}` : undefined} title={grande ? "Arraste para mudar o número de lugar na obra" : undefined}
@@ -172,6 +191,7 @@ function Cena({ galeria, obra, style, onAmpliar, grande, numeros = [], cor = "#c
       ))}
       {tracando !== null && <Tracar n={tracando} cor={cor} onFim={(pts) => {
         const c = pts && prender.current(pts); if (c) { onMudarNumero?.(tracando, { contorno: c }); ativo.current = tracando; } setTracando(null); }} />}
+      {grande && tracando === null && onAdesivos && estado === "pronto" && <AdesivosNaObra caixa={caixa} cena={cenaAd} lista={adesivos ?? []} onMudar={onAdesivos} />}
       {grande && tracando === null && onTitulo && <CampoTitulo titulo={titulo ?? ""} onTitulo={onTitulo} />}
       <button onClick={(e) => { e.stopPropagation(); onAmpliar(); }} title={grande ? "Fechar" : "Ampliar"} className="absolute right-1.5 top-1.5 z-10 rounded bg-black/50 p-1 text-white/80 hover:text-white">
         {grande ? <Minimize2 size={14} /> : <Maximize2 size={14} />}

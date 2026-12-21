@@ -12,6 +12,7 @@ import { carregar, ObraTelaCheia, pecasDaObra, type NumeroNaObra } from "./ObraE
 import { posicionarQuadro, QuadroDoNumero } from "./QuadroDoNumero";
 import { Destaque } from "./Destaque";
 import { pintarDestaque } from "../contorno";
+import { colarNaPeca, type Adesivo, type AdesivosPorObra } from "../adesivos";
 import { cartelaDoTitulo, descartarCartela } from "./TituloDaObra";
 import { vestirQuadro } from "../molduras";
 import { alturaDaEscada, construirForma, dentroDaPlanta, DOMO, domoDeCeu, ehForma, ESCADA, FORMAS, MEDIDAS_FORMA, esculturaNoLugar, luzNoTeto, pisoComEscadas, planta, quadroNaParede, type FormaSala } from "../salasForma";
@@ -68,7 +69,7 @@ const DIV_VAO = 4; // divisória no meio da sala: largura do vão central (só u
 const PILAR = 0.35, PILAR_DA_PAREDE = 2.2; // pilares finos (m) e distância deles até a parede
 
 /** A galeria da matéria por dentro: cada sala é uma apostila do curso, na ordem; uma porta (só um vão) no fim de cada sala leva à seguinte. */
-export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfixar, onMudarNumero, onTirarNumero, onMoverNumero, focar, onEntrarSala, titulos, onTitulo }: {
+export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfixar, onMudarNumero, onTirarNumero, onMoverNumero, focar, onEntrarSala, titulos, onTitulo, adesivos, onAdesivos }: {
   salas: SalaDaGaleria[];
   /** entrou (andando) na sala de outra aula: a apostila ao lado troca junto */
   onEntrarSala?: (sala: SalaDaGaleria) => void;
@@ -81,6 +82,8 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
   focar?: string | null;
   /** títulos que o usuário escreveu ("galeria#obra" → título): viram cartela ao lado da obra */
   titulos?: Record<string, string>; onTitulo?: (chave: string, titulo: string) => void;
+  /** adesivos colados pelo usuário em cada obra ("galeria#obra" → lista) */
+  adesivos?: AdesivosPorObra; onAdesivos?: (chave: string, l: Adesivo[]) => void;
 }) {
   const caixa = useRef<HTMLDivElement>(null);
   // uma sala por formato, sem repetir: aulas além dos formatos existentes esperam novos modelos de sala
@@ -105,6 +108,9 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
   // cartelas com o título de cada obra: trocam na hora, sem refazer a galeria
   const titulosRef = useRef(titulos); titulosRef.current = titulos;
   const cartelas = useRef(new Map<string, () => void>());
+  const adesivosRef = useRef(adesivos); adesivosRef.current = adesivos;
+  const colagens = useRef(new Map<string, () => void>());
+  useEffect(() => { colagens.current.forEach((f) => f()); }, [adesivos]);
   useEffect(() => { cartelas.current.forEach((f) => f()); }, [titulos]);
   const entrarCb = useRef(onEntrarSala); entrarCb.current = onEntrarSala;
   useEffect(() => {
@@ -957,6 +963,8 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
           ms.material = Array.isArray(ms.material) ? novos : novos[0]; });
         suporte.traverse((m) => { const ms = m as THREE.Mesh; if (ms.isMesh) { ms.castShadow = true; ms.receiveShadow = true; ms.userData.chave = `${o.galeria}#${o.obra}`; } });
         sala.add(suporte); alvos.push(suporte);
+        const cola = () => { if (vivo) colarNaPeca(grupo, adesivosRef.current?.[`${o.galeria}#${o.obra}`] ?? [], `${o.galeria}#${o.obra}`); };
+        colagens.current.set(`${o.galeria}#${o.obra}`, cola); cola();
         // cartela do título: no quadro, na parede logo abaixo dele; na escultura ou vitrine, inclinada no chão, à frente da peça
         let cartela: THREE.Mesh | null = null, escrito = "";
         const chaveT = `${o.galeria}#${o.obra}`, naParede = plana && !pequena;
@@ -1129,7 +1137,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     };
     pronto = true;
     passo();
-    return () => { window.removeEventListener("keydown", lados, true); window.removeEventListener("keyup", solta); window.removeEventListener("blur", soltou); vivo = false; cartelas.current.clear(); saiuEm = Date.now(); cancelAnimationFrame(quadro); ro.disconnect(); r.dispose(); r.domElement.remove(); window.removeEventListener("pointermove", narrasta); window.removeEventListener("pointerup", nsolta); };
+    return () => { window.removeEventListener("keydown", lados, true); window.removeEventListener("keyup", solta); window.removeEventListener("blur", soltou); vivo = false; cartelas.current.clear(); colagens.current.clear(); saiuEm = Date.now(); cancelAnimationFrame(quadro); ro.disconnect(); r.dispose(); r.domElement.remove(); window.removeEventListener("pointermove", narrasta); window.removeEventListener("pointerup", nsolta); };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [chaves]);
 
@@ -1142,7 +1150,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         <Destaque ref={svg} />
         <div className="pointer-events-none absolute inset-0 z-20 overflow-hidden">
           {numeros.map((nn) => (
-            <div key={nn.id} ref={(d) => { if (d) rotulos.current.set(nn.id, d); else rotulos.current.delete(nn.id); }} className="group absolute left-0 top-0" style={{ display: "none" }}
+            <div key={nn.id} ref={(d) => { if (d) rotulos.current.set(nn.id, d); else rotulos.current.delete(nn.id); }} className="group absolute left-0 top-0 hover:z-30 focus-within:z-30" style={{ display: "none" }}
               onPointerEnter={() => { ativo.current = nn.id; }} onPointerLeave={(e) => { if (ativo.current === nn.id && !e.currentTarget.contains(document.activeElement)) ativo.current = null; }}
               onFocus={() => { ativo.current = nn.id; }} onBlur={() => { if (ativo.current === nn.id) ativo.current = null; }}>
               <div data-fio-num={nn.id} title="Arraste para mudar o número de lugar na obra" onPointerDown={(e) => { e.stopPropagation(); e.preventDefault(); arrasta.current = { id: nn.id, chave: nn.chave, n: nn.n }; }}
@@ -1155,6 +1163,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       </div>
       {aberta && <div className="pointer-events-auto"><ObraTelaCheia galeria={aberta.galeria} obra={aberta.obra} texto={aberta.texto.includes("\n") ? aberta.texto : undefined /* só o nome: sem painel */} cor={aberta.cor}
         numeros={lista.current.flatMap((sa) => sa.obras).find((o) => o.chave === aberta.chave)?.numeros ?? aberta.numeros /* sempre os atuais */} chave={aberta.chave}
+        adesivos={adesivos?.[aberta.chave]} onAdesivos={onAdesivos && ((l) => onAdesivos(aberta.chave, l))}
         titulo={titulos?.[aberta.chave]} onTitulo={onTitulo && ((t) => onTitulo(aberta.chave, t))}
         onMudarNumero={onMudarNumero && ((n, muda) => onMudarNumero(aberta.chave, n, muda))} onTirarNumero={onTirarNumero && ((n) => onTirarNumero(aberta.chave, n))}
         onMoverNumero={onMoverNumero && ((n, p) => onMoverNumero(aberta.chave, n, p))}

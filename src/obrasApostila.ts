@@ -44,6 +44,8 @@ export type FiosPorObra = Record<string, FioObra[]>;
 export const CHAVE_FIOS = "obra.fios";
 /** Títulos que o usuário escreve nas obras: { "galeria#obra": "título" }. */
 export const CHAVE_TITULOS = "obra.titulos";
+/** Adesivos colados nas obras: { "galeria#obra": Adesivo[] } (ver adesivos.ts). */
+export const CHAVE_ADESIVOS = "obra.adesivos";
 export const chaveObra = (galeria: string, obra: string) => `${galeria}#${obra}`;
 
 const CORES_FIO = ["#c0392b", "#2e86c1", "#27ae60", "#8e44ad", "#d35400", "#16a085", "#b7950b", "#c2185b", "#1f3a93", "#6d4c41", "#00838f", "#7cb342"];
