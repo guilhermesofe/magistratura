@@ -810,7 +810,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
           ))}
         </div>
       </div>
-      {aberta && <div className="pointer-events-auto"><ObraTelaCheia galeria={aberta.galeria} obra={aberta.obra} texto={aberta.texto} cor={aberta.cor} numeros={aberta.numeros}
+      {aberta && <div className="pointer-events-auto"><ObraTelaCheia galeria={aberta.galeria} obra={aberta.obra} texto={aberta.texto.includes("\n") ? aberta.texto : undefined /* só o nome: sem painel */} cor={aberta.cor} numeros={aberta.numeros}
         onFechar={() => setAberta(null)} /></div>}
     </div>
   );

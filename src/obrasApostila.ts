@@ -13,7 +13,8 @@ export function pavilhoesDaAula(mapa: PavilhaoNaApostila[], aula: { materia: str
   return mapa.filter((p) => p.materia === aula.materia && p.curso === aula.curso && p.aula === aula.aula);
 }
 
-/** Junta os números de cada obra num cartão: título, porquê e os números em ordem. Obra sem conteúdo não entra. */
+/** Junta os números de cada obra num cartão: título, porquê e os números em ordem. Obra ainda sem texto entra também
+ *  (ela já está na galeria; os números o usuário põe durante a leitura). */
 export function cartoesDasObras(numeros: NumeroObra[], pav: PavilhaoNaApostila): ObraNaMargem[] {
   const porObra = new Map<string, NumeroObra[]>();
   for (const n of numeros.filter((x) => x.pavilhao === pav.pavilhao)) {
@@ -26,7 +27,6 @@ export function cartoesDasObras(numeros: NumeroObra[], pav: PavilhaoNaApostila):
     const capa = l.find((x) => x.numero === 0);
     const resto = l.filter((x) => x.numero > 0 && (x.nota || x.titulo));
     const titulo = (capa?.titulo || "").replace(/^A obra:\s*/i, "").trim();
-    if (!titulo && !capa?.nota && !resto.length) continue;
     const linhas = [`${MARCA_OBRA} ${titulo || `Obra ${obra}`} · ${pav.pavilhao}`];
     if (capa?.nota) linhas.push(capa.nota.trim());
     for (const n of resto) linhas.push(`${n.numero}. ${[n.titulo, n.nota].filter(Boolean).join(" — ").trim()}`);

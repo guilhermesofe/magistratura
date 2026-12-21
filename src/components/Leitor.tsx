@@ -97,7 +97,8 @@ async function obrasDaAula(item: { materia: string; curso?: string | null; aula?
   for (const g of [...new Set(pavs.map((p) => p.galeria))]) {
     const [base, ed] = await Promise.all([fetch(`/${g}.obras.json`).then((r) => r.json() as Promise<NumeroObra[]>).catch(() => []), lerPreferencia(`galeria.conceitos.v2.${g}`).catch(() => null)]);
     const meus = JSON.parse(ed ?? "{}") as Record<string, NumeroObra[]>;
-    const numeros = [...base.filter((o) => !meus[o.id.split("-")[0]]), ...Object.values(meus).flat()];
+    // só a obra (nº 0): os conceitos numerados antigos não aparecem mais; os números agora são postos na leitura
+    const numeros = [...base.filter((o) => !meus[o.id.split("-")[0]]), ...Object.values(meus).flat()].filter((o) => o.numero === 0);
     for (const p of pavs.filter((x) => x.galeria === g)) out.push(...cartoesDasObras(numeros, p));
   }
   return out;
@@ -166,7 +167,19 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
   const [obras3d, setObras3d] = useState<Record<string, { galeria: string; obra: string }>>({});
   // Números das obras ligados por fio a trechos da apostila
   const [fios, setFios] = useState<FiosPorObra>({});
-  useEffect(() => { lerPreferencia(CHAVE_FIOS).then((v) => setFios(JSON.parse(v ?? "{}"))).catch(() => {}); }, []);
+  useEffect(() => {
+    lerPreferencia(CHAVE_FIOS).then(async (v) => {
+      let f = JSON.parse(v ?? "{}") as FiosPorObra;
+      // uma vez só (pedido do usuário, 21/12): as obras de Constitucional ficam sem os números antigos (os do jeito antigo
+      // não têm quadro de texto); os números novos, feitos na leitura com o quadro, ficam
+      if (!(await lerPreferencia("obra.fios.limpos.v1").catch(() => null))) {
+        f = Object.fromEntries(Object.entries(f).map(([ch, l]) => [ch, ch.startsWith("galerias/constitucional-1#") ? l.filter((x) => "texto" in x) : l]));
+        await salvarPreferencia(CHAVE_FIOS, JSON.stringify(f)).catch(() => {});
+        await salvarPreferencia("obra.fios.limpos.v1", "1").catch(() => {});
+      }
+      setFios(f);
+    }).catch(() => {});
+  }, []);
   const guardarFios = (f: FiosPorObra) => { setFios(f); salvarPreferencia(CHAVE_FIOS, JSON.stringify(f)).catch(() => {}); };
   const tirarFio = (chave: string, n: number) => guardarFios({ ...fios, [chave]: (fios[chave] ?? []).filter((f) => f.n !== n) });
   // Número durante a leitura: clique no trecho da apostila e depois no ponto da obra, na galeria ao lado (fica preso na hora)
