@@ -2,7 +2,7 @@
 import { useState } from "react";
 import { createRoot } from "react-dom/client";
 import "./index.css";
-import GaleriaPorDentro, { type EstiloSala } from "./components/GaleriaPorDentro";
+import GaleriaPorDentro, { SALAS_EMPRESARIAL, type EstiloSala } from "./components/GaleriaPorDentro";
 
 const q = new URLSearchParams(location.search);
 const OBRAS = ["100", "200", "300", "400", "500", "600", "700", "820", "900"];
@@ -18,6 +18,6 @@ function Teste() {
     onAfixar={(chave, p) => { const n = (nums[chave]?.length ?? 0) + 1; setNums({ ...nums, [chave]: [...(nums[chave] ?? []), { n, p, texto: "" }] }); setFocar(`${chave}|${n}`); }}
     onMudarNumero={(chave, n, muda) => setNums((m) => ({ ...m, [chave]: (m[chave] ?? []).map((x) => (x.n === n ? { ...x, ...muda } : x)) }))}
     onTirarNumero={(chave, n) => setNums((m) => ({ ...m, [chave]: (m[chave] ?? []).filter((x) => x.n !== n) }))}
-    salas={Array.from({ length: Number(q.get("salas") ?? 4) }, (_, i) => ({ titulo: `Aula ${i + 1}`, obras: i ? [] : obras, atual: i === Number(q.get("atual") ?? 0), estilo: i ? undefined : (q.get("estilo") as EstiloSala | null) ?? undefined, arvore: !i && q.get("arvore") ? "/galerias/salas/arvore-1.glb" : undefined }))} /></div>;
+    salas={Array.from({ length: Number(q.get("salas") ?? 4) }, (_, i) => ({ titulo: `Aula ${i + 1}`, obras: i ? [] : obras, atual: i === Number(q.get("atual") ?? 0), estilo: q.get("empresarial") ? SALAS_EMPRESARIAL[(Number(q.get("de") ?? 0) + i) % SALAS_EMPRESARIAL.length] /* &empresarial=1&de=k: salas de Empresarial a partir da k */ : i ? undefined : (q.get("estilo") as EstiloSala | null) ?? undefined, arvore: !i && q.get("arvore") ? "/galerias/salas/arvore-1.glb" : undefined }))} /></div>;
 }
 createRoot(document.getElementById("raiz")!).render(<Teste />);
