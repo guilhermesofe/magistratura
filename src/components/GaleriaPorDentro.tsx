@@ -32,6 +32,7 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
   const caixa = useRef<HTMLDivElement>(null);
   const lista = useRef(salasIn); lista.current = salasIn;
   const [aberta, setAberta] = useState<ObraNoCorredor | null>(null);
+  const [carregando, setCarregando] = useState<Record<number, number>>({}); // sala → obras ainda chegando
   const chaves = salasIn.map((sa) => (sa.atual ? "*" : "") + sa.obras.map((o) => `${o.galeria}#${o.obra}`).join("|")).join("||");
 
   useEffect(() => {
@@ -61,7 +62,7 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
         const b = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), m); b.position.set(x, y, z); b.receiveShadow = true; g.add(b); return b; };
       const espelho = new Reflector(new THREE.PlaneGeometry(L, C), { textureWidth: 192, textureHeight: 384, color: 0x8a8b8c } /* baixa resolução = reflexo esfumado */);
       espelho.rotation.x = -Math.PI / 2; espelho.position.set(0, 0, -C / 2); g.add(espelho);
-      const veu = new THREE.Mesh(new THREE.PlaneGeometry(L, C), new THREE.MeshStandardMaterial({ color: est === "janelas" ? 0x8e8f90 : 0xd4d5d6, roughness: 0.35, transparent: true, opacity: 0.9 }));
+      const veu = new THREE.Mesh(new THREE.PlaneGeometry(L, C), new THREE.MeshStandardMaterial({ color: 0xd4d5d6, roughness: 0.35, transparent: true, opacity: 0.9 }));
       veu.rotation.x = -Math.PI / 2; veu.position.set(0, 0.003, -C / 2); veu.receiveShadow = true; g.add(veu);
       if (est === "divisoria") {
         // parede no meio da sala, de lado a lado, com um vão grande no centro; teto liso com fitas de luz
@@ -69,14 +70,12 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
         for (const sx of [-1, 1]) { const d = bx(w, Hh, 0.3, sx * (DIV_VAO / 2 + w / 2), Hh / 2, -C / 2, parede); d.castShadow = true; }
         const fitaM = new THREE.MeshBasicMaterial({ color: 0xfbfdff });
         for (const fx of [-L / 3, L / 3]) { const f = new THREE.Mesh(new THREE.BoxGeometry(0.1, 0.03, C - 1.5), fitaM); f.position.set(fx, Hh - 0.02, -C / 2); g.add(f); }
-        const geral = new THREE.RectAreaLight(0xf4f7ff, 3, L - 1, C - 1); geral.position.set(0, Hh - 0.03, -C / 2); geral.lookAt(0, 0, -C / 2); g.add(geral);
       } else if (est === "pilares") {
         // teto liso branco com fitas de luz compridas; duas fileiras de pilares finos, entre as obras
         const fitaM = new THREE.MeshBasicMaterial({ color: 0xfbfdff });
         for (const fx of [-L / 2 + 1.2, -L / 6, L / 6, L / 2 - 1.2]) {
           const f = new THREE.Mesh(new THREE.BoxGeometry(0.12, 0.03, C - 1.5), fitaM); f.position.set(fx, ALT + SANCA_ALT - 0.02, -C / 2); g.add(f);
         }
-        const geral = new THREE.RectAreaLight(0xf4f7ff, 3, L - 1, C - 1); geral.position.set(0, ALT + SANCA_ALT - 0.03, -C / 2); geral.lookAt(0, 0, -C / 2); g.add(geral);
         const pm = new THREE.MeshStandardMaterial({ color: 0xeceef0, roughness: 0.8 });
         for (const px of [-L / 2 + PILAR_DA_PAREDE, L / 2 - PILAR_DA_PAREDE]) for (let pz = -2; pz > -C + 1; pz -= 4) {
           const pi = bx(PILAR, ALT + SANCA_ALT, PILAR, px, (ALT + SANCA_ALT) / 2, pz, pm); pi.castShadow = true;
@@ -87,7 +86,6 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
         for (const sx of [-L / 4, L / 4]) for (let zz = -1.5; zz > -C + 0.5; zz -= 2.5) {
           const d = new THREE.Mesh(new THREE.CircleGeometry(0.07, 20), dl); d.rotation.x = Math.PI / 2; d.position.set(sx, ALT + SANCA_ALT - 0.01, zz); g.add(d);
         }
-        const geral = new THREE.RectAreaLight(0xf4f7ff, 2.5, L - 1, C - 1); geral.position.set(0, ALT + SANCA_ALT - 0.03, -C / 2); geral.lookAt(0, 0, -C / 2); g.add(geral);
       } else if (est === "sanca") bx(L - 2 * SANCA, 0.3, C, 0, ALT + 0.15, -C / 2, tetoM); // teto rebaixado (as laterais dele fecham a sanca)
       else if (est === "claraboia") {
         // CLARABOIA no meio do teto, de ponta a ponta: poço de luz do dia + trilhos de spots nas bordas
@@ -99,7 +97,6 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
         }
         const ceu = new THREE.Mesh(new THREE.PlaneGeometry(CL, C), new THREE.MeshBasicMaterial({ color: 0xeef6ff }));
         ceu.rotation.x = Math.PI / 2; ceu.position.set(0, ALT + PO, -C / 2); g.add(ceu);
-        const dia = new THREE.RectAreaLight(0xf2f7ff, 5, CL, C); dia.position.set(0, ALT + PO - 0.02, -C / 2); dia.lookAt(0, 0, -C / 2); g.add(dia);
       }
       bx(L, 0.1, C, 0, ALT + SANCA_ALT + 0.05, -C / 2, est === "lisa" || est === "pilares" || est === "divisoria" || est === "janelas" ? new THREE.MeshStandardMaterial({ color: 0xe4e6e8, emissive: 0x9a9c9e, roughness: 0.9 }) : tetoM); // fundo da sanca (na lisa: teto branco)
       const H = ALT + SANCA_ALT;
@@ -120,56 +117,115 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
         for (let k = 0; k <= 6; k++) bx(0.06, H - 1.15, 0.12, -L / 2 + (k * L) / 6, 0.9 + (H - 1.15) / 2, -C - 0.05, caixilho);
         bx(L, 0.05, 0.12, 0, 2.2, -C - 0.05, caixilho);
         const ceuJ = new THREE.Mesh(new THREE.PlaneGeometry(L + 6, H + 4), new THREE.MeshBasicMaterial({ color: 0xf6f9fc })); ceuJ.position.set(0, H / 2, -C - 1.5); g.add(ceuJ);
-        const dia = new THREE.RectAreaLight(0xf4f8ff, 3, L, H - 1.15); dia.position.set(0, 0.9 + (H - 1.15) / 2, -C - 0.1); dia.lookAt(0, 0.9 + (H - 1.15) / 2, 0); g.add(dia);
         // arandelas redondas nas paredes, entre as obras
         const ar = new THREE.MeshBasicMaterial({ color: 0xffffff }); /* arandela acesa */
         for (const sx of [-1, 1]) for (let zz = -2; zz > -C + 1; zz -= 4.5) {
+          if (sx < 0 && portaEsqZ !== null && Math.abs(zz - portaEsqZ) < PORTA_L / 2 + 0.6) continue; // nunca no vão da porta
           const a = new THREE.Mesh(new THREE.CylinderGeometry(0.28, 0.28, 0.06, 32), ar); a.rotation.z = Math.PI / 2; a.position.set(sx * (L / 2 - 0.03), 2.6, zz); g.add(a);
-          const halo = new THREE.PointLight(0xfff6e8, 1.2, 2.5); halo.position.set(sx * (L / 2 - 0.3), 2.6, zz); g.add(halo);
         }
-        const geral = new THREE.RectAreaLight(0xf4f7ff, 2.5, L - 1, C - 1); geral.position.set(0, H - 0.03, -C / 2); geral.lookAt(0, 0, -C / 2); g.add(geral);
       }
       if (!portaFrente) bx(L, H, 0.1, 0, H / 2, 0.05, parede);
       else {
         const w = (L - PORTA_L) / 2;
         for (const sx of [-1, 1]) bx(w, H, 0.1, sx * (PORTA_L / 2 + w / 2), H / 2, 0.05, parede);
       }
-      if (est === "sanca" || est === "claraboia") for (const lado of [-1, 1]) {
-        // fita de luz escondida no rasgo + luz de área que lava a parede de cima para baixo
-        const fita = new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.03, C), new THREE.MeshBasicMaterial({ color: 0xf7f9ff }));
-        fita.position.set(lado * (L / 2 - SANCA * 0.7), H - 0.02, -C / 2); g.add(fita);
+      // LUZ PADRÃO (igual em todas as salas e corredores): luz de área que lava cada parede de cima para baixo
+      for (const lado of [-1, 1]) {
+        if (est === "sanca" || est === "claraboia") { // fita de luz escondida no rasgo da sanca
+          const fita = new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.03, C), new THREE.MeshBasicMaterial({ color: 0xf7f9ff }));
+          fita.position.set(lado * (L / 2 - SANCA * 0.7), H - 0.02, -C / 2); g.add(fita);
+        }
         const ra = new THREE.RectAreaLight(0xf4f7ff, 6, C, SANCA * 0.8);
         ra.position.set(lado * (L / 2 - SANCA / 2), H - 0.05, -C / 2); ra.lookAt(lado * (L / 2 - SANCA / 2), 0, -C / 2);
         ra.rotateZ(Math.PI / 2); g.add(ra);
       }
+      return espelho;
     };
-    // salas em sequência: a 1ª na origem; no fim de cada uma, SEMPRE uma entrada à esquerda (só um vão) leva à seguinte,
-    // que fica ao lado, na mesma direção: entra-se pela lateral direita dela, perto do começo (as salas nunca se encostam)
-    type Sala = { g: THREE.Group; est: EstiloSala; L: number; VAO: number; C: number; pe: number | null; pd: number | null; ordem: ObraNoCorredor[]; atual: boolean };
+    // salas em sequência: a 1ª na origem; no fundo de cada uma, SEMPRE uma saída à esquerda (só um vão), que dá no
+    // VÃO DO CENTRO da parede de entrada da sala seguinte (ela vira à esquerda). Se a sala seguinte fosse bater numa
+    // sala já feita, um corredor liso (com uma curva) afasta as duas.
+    type Sala = { espelho: Reflector; g: THREE.Group; est: EstiloSala; L: number; VAO: number; C: number; pe: number | null; pd: number | null; frente: boolean; ordem: ObraNoCorredor[]; atual: boolean };
     const salas: Sala[] = [];
-    const DOOR_IN = -(PORTA_L / 2 + 0.8);
-    lista.current.forEach((sa, i) => {
+    const corredores: { g: THREE.Group; len: number }[] = [];
+    const caixaDe = (g: THREE.Group, L: number, C: number) => {
+      g.updateWorldMatrix(true, false); const bb = new THREE.Box3();
+      for (const [x, z] of [[-L / 2 - 0.1, 0.1], [L / 2 + 0.1, 0.1], [-L / 2 - 0.1, -C - 0.1], [L / 2 + 0.1, -C - 0.1]]) bb.expandByPoint(g.localToWorld(new THREE.Vector3(x, 0, z)));
+      return bb.expandByVector(new THREE.Vector3(-0.15, 0, -0.15)); // só no chão (x, z)
+    };
+    const ocupadas: THREE.Box3[] = [];
+    let viradas = 0; // só uma virada direta: depois, corredor em "S" (as salas nunca dão a volta e se fecham)
+    const construirCorredor = (g: THREE.Group, len: number) => {
+      // corredor: entra em z = 0, segue até -len; a saída fica na lateral direita, no fim
+      const W = PORTA_L, H = ALT + SANCA_ALT;
+      const bx = (w: number, h: number, d: number, x: number, y: number, z: number, m: THREE.Material) => {
+        const b = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), m); b.position.set(x, y, z); b.receiveShadow = true; g.add(b); };
+      // mesmíssima arquitetura das salas: piso com reflexo esfumado + véu, mesmas paredes e teto; sem holofotes
+      const espelho = new Reflector(new THREE.PlaneGeometry(W + 0.2, len), { textureWidth: 192, textureHeight: 384, color: 0x8a8b8c } /* piso padrão */);
+      espelho.rotation.x = -Math.PI / 2; espelho.position.set(0, 0, -len / 2); g.add(espelho);
+      const veu = new THREE.Mesh(new THREE.PlaneGeometry(W + 0.2, len), new THREE.MeshStandardMaterial({ color: 0xd4d5d6, roughness: 0.35, transparent: true, opacity: 0.9 }));
+      veu.rotation.x = -Math.PI / 2; veu.position.set(0, 0.003, -len / 2); g.add(veu);
+      bx(W + 0.2, 0.1, len, 0, H + 0.05, -len / 2, tetoM); // fundo da sanca
+      bx(W + 0.2 - 2 * SANCA, 0.3, len, 0, ALT + 0.15, -len / 2, tetoM); // teto rebaixado: as laterais formam a sanca
+      for (const lado of [-1, 1]) { // fita de luz escondida na sanca, de ponta a ponta, lavando a parede
+        const fita = new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.03, len), new THREE.MeshBasicMaterial({ color: 0xf7f9ff }));
+        fita.position.set(lado * (W / 2 - SANCA * 0.7), H - 0.02, -len / 2); g.add(fita);
+        const ra = new THREE.RectAreaLight(0xf4f7ff, 6, len, SANCA * 0.8);
+        ra.position.set(lado * (W / 2 - SANCA / 2), H - 0.05, -len / 2); ra.lookAt(lado * (W / 2 - SANCA / 2), 0, -len / 2); ra.rotateZ(Math.PI / 2); g.add(ra);
+      }
+      bx(0.1, H, len, -W / 2 - 0.05, H / 2, -len / 2, parede);
+      bx(0.1, H, len - W, W / 2 + 0.05, H / 2, -(len - W) / 2, parede);
+      bx(W + 0.2, H, 0.1, 0, H / 2, -len - 0.05, parede);
+    };
+    const abrirSala = (i: number) => {
+      const sa = lista.current[i];
       const est = ESTILOS[i % ESTILOS.length], { L, VAO } = MEDIDAS[est];
       const ordem = [...sa.obras].sort((a, b) => a.pagina - b.pagina || a.y - b.y);
       const C = Math.max(2, Math.ceil(ordem.length / 2)) * VAO + 4 + PORTA_FOLGA;
       const ultima = i === lista.current.length - 1, ant = salas[i - 1];
-      const g = new THREE.Group(); cena.add(g);
-      if (ant) g.position.set(ant.g.position.x - ant.L / 2 - 0.2 - L / 2, 0, ant.g.position.z + ant.pe! - DOOR_IN);
-      const pe = ultima ? null : -C + PORTA_L / 2 + 0.8, pd = ant ? DOOR_IN : null;
-      construirSala(g, est, L, C, pe, pd, false);
-      salas.push({ g, est, L, VAO, C, pe, pd, ordem, atual: !!sa.atual });
-    });
-    cena.updateMatrixWorld(true);
+      const g = new THREE.Group();
+      if (!ant) cena.add(g);
+      else {
+        // direto: a sala vira à esquerda, com o vão do centro encostado na saída da anterior
+        const direto = new THREE.Group(); direto.position.set(-ant.L / 2 - 0.1, 0, ant.pe!); direto.rotation.y = Math.PI / 2; ant.g.add(direto);
+        const bb = caixaDe(direto, L, C);
+        if (!viradas && !ocupadas.some((o) => o.intersectsBox(bb))) { viradas++; ant.g.remove(direto); g.position.copy(direto.position); g.rotation.y = direto.rotation.y; ant.g.add(g); }
+        else {
+          ant.g.remove(direto);
+          // corredor: sai à esquerda, anda até afastar e vira à direita; a sala segue na direção da anterior
+          // (vai alongando o corredor até nem ele nem a sala baterem em nada)
+          let len = L / 2 + PORTA_L / 2 + 0.15; // o mais curto possível
+          const cg = new THREE.Group(); cg.position.set(-ant.L / 2 - 0.1, 0, ant.pe!); cg.rotation.y = Math.PI / 2; ant.g.add(cg);
+          for (let t = 0; t < 40; t++, len += 1.5) {
+            g.position.set(PORTA_L / 2 + 0.1, 0, -len + PORTA_L / 2); g.rotation.y = -Math.PI / 2; cg.add(g);
+            const bs = [caixaDe(g, L, C), caixaDe(cg, PORTA_L, len)];
+            cg.remove(g);
+            if (!ocupadas.some((o) => bs.some((b) => o.intersectsBox(b)))) break;
+          }
+          construirCorredor(cg, len); corredores.push({ g: cg, len }); ocupadas.push(caixaDe(cg, PORTA_L, len));
+          cg.add(g);
+        }
+      }
+      const pe = ultima ? null : -C + PORTA_L / 2 + 0.8;
+      const espelho = construirSala(g, est, L, C, pe, null, !!ant);
+      ocupadas.push(caixaDe(g, L, C));
+      const nova: Sala = { espelho, g, est, L, VAO, C, pe, pd: null, frente: !!ant, ordem, atual: !!sa.atual };
+      salas.push(nova); g.updateWorldMatrix(true, true);
+      carregarObras(nova, i);
+    };
     /** Onde se pode andar: dentro de uma das salas ou no vão de uma porta (contas no sistema de cada sala). */
     const tmp = new THREE.Vector3();
-    const pode = (x: number, z: number) => salas.some(({ g, L, C, pe, pd, est }) => {
+    const pode = (x: number, z: number) => salas.some(({ g, L, C, pe, pd, est, frente }) => {
       const m = 0.4;
       tmp.set(x, 0, z); g.worldToLocal(tmp);
       if (est === "pilares" && Math.abs(Math.abs(tmp.x) - (L / 2 - PILAR_DA_PAREDE)) < 0.35 && tmp.z < -1.6 && ((-tmp.z - 2 + 0.35) % 4) < 0.7) return false; // não atravessa pilar
       if (est === "divisoria" && Math.abs(tmp.z + C / 2) < 0.5 && Math.abs(tmp.x) > DIV_VAO / 2 - 0.35) return false; // só passa pelo vão
       if (Math.abs(tmp.x) < L / 2 - m && tmp.z < -m && tmp.z > -C + m) return true;
       const noVao = (pz: number | null, lado: number) => pz !== null && Math.abs(tmp.z - pz) < PORTA_L / 2 - m && tmp.x * lado >= L / 2 - 0.5 && tmp.x * lado <= L / 2 + 0.3;
-      return noVao(pe, -1) || noVao(pd, 1);
+      return noVao(pe, -1) || noVao(pd, 1) || (frente && Math.abs(tmp.x) < PORTA_L / 2 - m && tmp.z > -0.6 && tmp.z < 0.4);
+    }) || corredores.some(({ g, len }) => {
+      tmp.set(x, 0, z); g.worldToLocal(tmp);
+      if (Math.abs(tmp.x) < PORTA_L / 2 - 0.35 && tmp.z < 0.4 && tmp.z > -len + 0.35) return true;
+      return tmp.x >= 0 && tmp.x <= PORTA_L / 2 + 0.6 && tmp.z < -len + PORTA_L - 0.4 && tmp.z > -len + 0.4;
     });
 
     // spot embutido no teto (aro de metal + luz) para cada obra
@@ -185,7 +241,9 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
     // obras: alternando as paredes, na ordem da apostila
     const alvos: THREE.Object3D[] = [];
     let vivo = true;
-    for (const { g: sala, L: LARG, VAO, C: COMP, ordem, atual } of salas) ordem.forEach((o, idx) => {
+    function carregarObras({ g: sala, L: LARG, VAO, C: COMP, ordem, atual }: Sala, i: number) {
+    if (ordem.length) setCarregando((c) => ({ ...c, [i]: ordem.length }));
+    ordem.forEach((o, idx) => {
       const lado = idx % 2 ? 1 : -1, z = -2 - VAO / 2 - Math.floor(idx / 2) * VAO;
       carregar(o.galeria).then((g) => {
         if (!vivo) return;
@@ -226,8 +284,12 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
         suporte.traverse((m) => { const ms = m as THREE.Mesh; if (ms.isMesh) { ms.castShadow = true; ms.receiveShadow = true; ms.userData.chave = `${o.galeria}#${o.obra}`; } });
         sala.add(suporte); alvos.push(suporte);
         spot(sala, lado * (LARG / 2 - SANCA * 0.45), z, new THREE.Vector3(lado * LARG / 2, 1.4, z) /* mira a parede: o arco de luz nasce no alto e desce, como na imagem */, atual /* sombra só na sala da apostila aberta (mais leve) */);
-      }).catch(() => {});
+      }).catch(() => {}).finally(() => { if (vivo) setCarregando((c) => { const n = (c[i] ?? 1) - 1; const r = { ...c }; if (n > 0) r[i] = n; else delete r[i]; return r; }); });
     });
+    }
+    // abre as salas até a da apostila aberta; as seguintes só abrem quando você chega na saída da última aberta
+    const ate = Math.max(0, lista.current.findIndex((x) => x.atual));
+    for (let i = 0; i <= ate; i++) abrirSala(i);
 
     // câmera em 1ª pessoa na entrada, olhando para o fundo da sala
     const cam = new THREE.PerspectiveCamera(62, 1, 0.05, 200);
@@ -238,7 +300,7 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
       if (sa) { pos.copy(sa.g.localToWorld(new THREE.Vector3(0, OLHO, -1)));
         const q = sa.g.getWorldQuaternion(new THREE.Quaternion()); yaw = new THREE.Euler().setFromQuaternion(q, "YXZ").y; }
     }
-    (window as unknown as { __irPara?: (x: number, z: number, y: number) => void }).__irPara = (x, z, y) => { pos.set(x, OLHO, z); yaw = y; }; /* só para testes */
+    (window as unknown as { __irPara?: (x: number, z: number, y: number, h?: number, p?: number) => void }).__irPara = (x, z, y, h = OLHO, p = 0) => { pos.set(x, h, z); yaw = y; pitch = p; }; /* só para testes */
     const teclas = new Set<string>();
     const baixa = (e: KeyboardEvent) => { if (["w", "a", "s", "d", "arrowup", "arrowdown", "arrowleft", "arrowright"].includes(e.key.toLowerCase())) { teclas.add(e.key.toLowerCase()); e.preventDefault(); e.stopPropagation(); } };
     const solta = (e: KeyboardEvent) => teclas.delete(e.key.toLowerCase());
@@ -276,6 +338,15 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
       const v = 2.2 * dt;
       const nx = pos.x + (-Math.sin(yaw) * f + Math.cos(yaw) * l) * v, nz = pos.z + (-Math.cos(yaw) * f - Math.sin(yaw) * l) * v;
       if (pode(nx, pos.z)) pos.x = nx; if (pode(pos.x, nz)) pos.z = nz; // não atravessa parede; passa pela porta
+      // chegou perto da saída da última sala aberta: abre a seguinte (o aviso "carregando" aparece até as obras chegarem)
+      const ult = salas[salas.length - 1];
+      if (ult && ult.pe !== null && salas.length < lista.current.length) {
+        tmp.set(pos.x, 0, pos.z); ult.g.worldToLocal(tmp);
+        if (tmp.z < ult.pe + 5 && Math.abs(tmp.x) < ult.L / 2 + 1) abrirSala(salas.length);
+      }
+      // piso que reflete: só na sala onde você está e nas vizinhas (as outras não redesenham a cena à toa)
+      const aqui = salas.findIndex(({ g, L, C }) => { tmp.set(pos.x, 0, pos.z); g.worldToLocal(tmp); return Math.abs(tmp.x) < L / 2 + 0.5 && tmp.z < 0.5 && tmp.z > -C - 0.5; });
+      if (aqui >= 0) salas.forEach((sa, j) => { sa.espelho.visible = Math.abs(j - aqui) <= 1; });
       cam.position.copy(pos); cam.rotation.set(pitch, yaw, 0, "YXZ");
       r.render(cena, cam);
     };
@@ -290,6 +361,11 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
         <div className="pointer-events-none absolute bottom-2 left-2 z-10 rounded bg-black/45 px-2 py-1 text-[11.5px] text-white/90">
           Clique e arraste para olhar · W A S D ou setas para andar · clique numa obra para abrir
         </div>
+        {Object.keys(carregando).length > 0 && (
+          <div className="pointer-events-none absolute left-1/2 top-3 z-10 -translate-x-1/2 rounded bg-black/55 px-3 py-1 text-[12px] text-white">
+            Carregando sala {Number(Object.keys(carregando)[0]) + 1}…
+          </div>
+        )}
       </div>
       {aberta && <div className="pointer-events-auto"><ObraTelaCheia galeria={aberta.galeria} obra={aberta.obra} texto={aberta.texto} cor={aberta.cor} numeros={aberta.numeros}
         onNovoNumero={(p) => { const o = aberta; setAberta(null); onNovoNumero(o.chave, p); }} onFechar={() => setAberta(null)} /></div>}

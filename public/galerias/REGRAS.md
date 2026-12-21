@@ -218,3 +218,8 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Ideia guardada: sala com pé-direito alto, janela alta e trilhos de spots, paredes baixas mais à frente formando um "U".
 - Ideia guardada: sala comprida com janelas grandes no fundo (fita de vidro), arandelas redondas na parede e piso de concreto polido.
 - Sala "janelas" FEITA (6º formato): fundo com mureta e faixa de vidro de lado a lado, arandelas redondas acesas nas paredes, teto branco liso, piso de concreto polido mais escuro.
+- Saída à esquerda, no fundo, dá no VÃO DO CENTRO da parede de entrada da sala seguinte. A 1ª ligação vira direto; depois, um corredor curto em "S" (para as salas nunca darem a volta e se baterem).
+- Corredor: o mais curto possível, na mesmíssima arquitetura das salas (paredes, teto, sanca com fita de luz, piso com reflexo), sem holofotes.
+- Luzes e piso padronizados: toda sala e corredor tem a mesma luz de parede (luz de área de cima para baixo) e o mesmo piso com reflexo. Holofotes só nas obras.
+- Cada sala só carrega quando você chega na saída da anterior; aparece "Carregando sala N…" até as obras chegarem.
+- Luminária nunca no vão de uma porta.
