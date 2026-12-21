@@ -33,12 +33,20 @@ const retangulo = (L: number, C: number): [number, number][] => { const p: [numb
   for (let k = 0; k < n; k++) p.push([L / 2 - (L * k) / n, -C]); for (let k = 0; k < m; k++) p.push([-L / 2, -C + (C * k) / m]); return p; };
 export interface SalaDaGaleria { titulo: string; obras: ObraNoCorredor[]; atual?: boolean; estilo?: EstiloSala; arvore?: string }
 /** Disciplinas com galeria ao lado da apostila. Cada disciplina tem a sua, personalizada, quando o usuário mandar:
- *  Constitucional (todas as aulas) e Empresarial (por enquanto só o Intensivo II, sala "onda"). As outras ficam sem galeria. */
+ *  Constitucional (todas as aulas) e Empresarial (Intensivo I e II, uma sala por aula, na ordem). As outras ficam sem galeria. */
 export const temGaleria = (materia: string | null | undefined, curso?: string | null) =>
-  /constitucional/i.test(materia ?? "") || (/empresarial/i.test(materia ?? "") && /intensivo ii\b/i.test(curso ?? ""));
-/** Empresarial: o formato de cada sala, na ordem das aulas (aula sem formato aqui ainda não tem sala). */
-export const SALAS_EMPRESARIAL: EstiloSala[] = ["onda", ...FORMAS]; // renders do usuário, na ordem em que vieram (21/12)
-/** Salas ligadas por ESCADA no chão (no fim da sala) e um corredor curto por baixo até a seguinte. */
+  /constitucional/i.test(materia ?? "") || (/empresarial/i.test(materia ?? "") && /^intensivo i{1,2}$/i.test((curso ?? "").trim()));
+/** Empresarial: o formato de cada sala, NA ORDEM DO CURSO: Intensivo I (aulas 1 a 8) e depois Intensivo II.
+ *  A "onda" (a 1ª sala feita, com Os Síndicos) é a do Intensivo II, aula 1. Aula sem formato aqui ainda não tem sala. */
+export const SALAS_EMPRESARIAL: EstiloSala[] = ["elipse", "rotunda", "recortes", "octogono", "espiral", "crescente", "bloco", "trevo", "onda", "triangulo"];
+export const AULAS_INTENSIVO_I_EMPRESARIAL = 8;
+/** Sala de uma aula de Empresarial (Intensivo I ou II). */
+export const salaEmpresarial = (curso: string | null | undefined, aula: number | null | undefined): EstiloSala | undefined => {
+  if (!aula) return undefined;
+  const c = (curso ?? "").trim().toLowerCase();
+  const k = c === "intensivo i" ? aula - 1 : c === "intensivo ii" ? AULAS_INTENSIVO_I_EMPRESARIAL + aula - 1 : -1;
+  return k >= 0 ? SALAS_EMPRESARIAL[k] : undefined;
+};
 const COM_ESCADA = new Set<EstiloSala>(SALAS_EMPRESARIAL);
 /** Constitucional: cada sala tem, bem no meio, uma árvore diferente (na ordem das aulas). */
 export const ARVORES_CONSTITUCIONAL = ["/galerias/salas/arvore-1.glb"];

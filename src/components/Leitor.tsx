@@ -7,8 +7,8 @@ import workerUrl from "pdfjs-dist/build/pdf.worker.min.mjs?url";
 import { ArrowLeft, Eraser, Eye, EyeOff, Library, Link2, Search, MoveUpRight, ExternalLink, Highlighter, Minus, Plus, StickyNote, Trash2, X } from "lucide-react";
 import type { Arquivo, Marcacao, NotaPdf } from "../db";
 import { anotacoesDoItem, citacoesDe, registrarJurisNaApostila, excluirMarcacao, excluirNotaPdf, extrasDoItem, lerArquivo, listarMarcacoes, listarNotasPdf, listarPdfsDaBiblioteca, pdfPorId, salvarMarcacao, salvarNotaPdf, type PdfDaBiblioteca } from "../db";
-import { aulasDoCurso, itemFilaPorId, lerPreferencia, salvarPreferencia } from "../db";
-import GaleriaPorDentro, { ARVORES_CONSTITUCIONAL, SALAS_EMPRESARIAL, temGaleria, type EstiloSala, type ObraNoCorredor } from "./GaleriaPorDentro";
+import { aulasDoCurso, aulasEmpresarial, itemFilaPorId, lerPreferencia, salvarPreferencia } from "../db";
+import GaleriaPorDentro, { ARVORES_CONSTITUCIONAL, salaEmpresarial, temGaleria, type EstiloSala, type ObraNoCorredor } from "./GaleriaPorDentro";
 import type { NumeroNaObra } from "./ObraEm3D";
 import { CHAVE_FIOS, limparTextoNumero, caminhoDoFio, chaveObra, corDaObra, proximoNumero, type FiosPorObra, cabecalho, cartoesDasObras, pavilhoesDaAula, type NumeroObra, type PavilhaoNaApostila } from "../obrasApostila";
 import { citacao, partesDaNota, textoSimples, type Citacao } from "../citacao";
@@ -162,6 +162,7 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
   }
   const [notas, setNotas] = useState<NotaPdf[]>([]);
   const [materia, setMateria] = useState<string | null>(null);
+  const [aulaAtual, setAulaAtual] = useState<number | null>(null); // número da aula (a sala de Empresarial depende dele)
   const [curso, setCurso] = useState<string | null>(null); // a galeria ao lado só aparece nas disciplinas que têm a sua
   const [salasCurso, setSalasCurso] = useState<{ id: number; titulo: string; arvore?: string; estilo?: EstiloSala; obras: ObraNoCorredor[] | null }[]>([]);
   const [obras3d, setObras3d] = useState<Record<string, { galeria: string; obra: string }>>({});
@@ -228,17 +229,20 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
       const doutrina = (await anotacoesDoItem(arquivo.item_id).catch(() => [])).filter((a) => a.texto.startsWith("📖") && a.texto.includes("🔎"));
       // Obras do palácio desta aula: cada uma vira cartão na margem, ao lado do trecho do seu tema
       const item = await itemFilaPorId(arquivo.item_id).catch(() => null);
-      if (vivo) { setMateria(item?.materia ?? null); setCurso(item?.curso ?? null); }
+      if (vivo) { setMateria(item?.materia ?? null); setCurso(item?.curso ?? null); setAulaAtual(item?.aula ?? null); }
       const obras = item ? await obrasDaAula(item).catch(() => []) : [];
       // galeria: cada aula do curso é uma sala, na ordem (a desta apostila usa as posições das notas)
-      if (item) aulasDoCurso(item.id).then(async (todas) => {
-        // uma sala por NÚMERO de aula (se a aula estiver repetida no banco, vale a desta apostila ou a primeira)
-        const porNumero = new Map<number, (typeof todas)[number]>();
-        for (const a of todas) { const n = a.aula ?? -1; if (!porNumero.has(n) || a.id === item.id) porNumero.set(n, a); }
-        const aulas = [...porNumero.values()].sort((a, b) => (a.aula ?? 0) - (b.aula ?? 0));
+      // Empresarial: Intensivo I (1 a 8) e depois Intensivo II, numa galeria só
+      const empresarial = !!item && /empresarial/i.test(item.materia);
+      if (item) (empresarial ? aulasEmpresarial(item.id) : aulasDoCurso(item.id)).then(async (todas) => {
+        // uma sala por NÚMERO de aula de cada curso (se a aula estiver repetida no banco, vale a desta apostila ou a primeira)
+        const chaveAula = (a: (typeof todas)[number]) => `${(a.curso ?? "").trim().toLowerCase()}#${a.aula ?? -1}`;
+        const porNumero = new Map<string, (typeof todas)[number]>();
+        for (const a of todas) { const n = chaveAula(a); if (!porNumero.has(n) || a.id === item.id) porNumero.set(n, a); }
+        const aulas = [...porNumero.values()].sort((a, b) => (a.curso ?? "").trim().toLowerCase().localeCompare((b.curso ?? "").trim().toLowerCase()) || (a.aula ?? 0) - (b.aula ?? 0));
         const salas = await Promise.all(aulas.map(async (a, k) => ({ id: a.id, titulo: a.titulo,
           arvore: /constitucional/i.test(a.materia) ? ARVORES_CONSTITUCIONAL[k] : undefined, // uma árvore diferente no meio de cada sala
-          estilo: /empresarial/i.test(a.materia) ? SALAS_EMPRESARIAL[k] : undefined, // Empresarial: salas próprias
+          estilo: /empresarial/i.test(a.materia) ? salaEmpresarial(a.curso, a.aula) : undefined, // Empresarial: a sala de cada aula, na ordem do curso
           obras: a.id === item.id ? null : (await obrasDaAula(a).catch(() => [])).map((o, i) => {
             const chave = chaveObra(o.galeria, o.obra);
             return { chave, galeria: o.galeria, obra: o.obra, pagina: 0, y: i, texto: o.texto, cor: corDaObra(chave), numeros: [] as NumeroNaObra[] };
@@ -519,7 +523,7 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
       {/* A galeria fica fora da rolagem: o zoom aumenta só a apostila, e a maquete continua do mesmo tamanho, sempre à vista. */}
       {doc && temGaleria(materia, curso) && <div className="relative hidden w-[46%] shrink-0 lg:block xl:w-[52%]">
         {/* a galeria por dentro: anda-se nela (a maquete antiga foi retirada) */}
-        <GaleriaPorDentro salas={salasCurso.length ? salasCurso.map((x) => ({ titulo: x.titulo, obras: x.obras ? x.obras.map((o) => ({ ...o, numeros: fios[o.chave] ?? [] })) : corredor, atual: x.id === arquivo.item_id, arvore: x.arvore, estilo: x.estilo })) : [{ titulo: titulo, obras: corredor, atual: true, estilo: /empresarial/i.test(materia ?? "") ? SALAS_EMPRESARIAL[0] : undefined }]}
+        <GaleriaPorDentro salas={salasCurso.length ? salasCurso.map((x) => ({ titulo: x.titulo, obras: x.obras ? x.obras.map((o) => ({ ...o, numeros: fios[o.chave] ?? [] })) : corredor, atual: x.id === arquivo.item_id, arvore: x.arvore, estilo: x.estilo })) : [{ titulo: titulo, obras: corredor, atual: true, estilo: /empresarial/i.test(materia ?? "") ? salaEmpresarial(curso, aulaAtual) : undefined }]}
           afixar={ferramenta.tipo === "numero" && !!afixando} onAfixar={afixar} onMudarNumero={mudarNumero} onTirarNumero={tirarFio} onMoverNumero={moverNumero} focar={focarNumero} />
       </div>}
       {doc && <Fios raiz={area} fios={fios} arquivo={arquivo.arquivo} />}
