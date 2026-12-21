@@ -6,6 +6,8 @@ import { useEffect, useRef, useState } from "react";
 import * as THREE from "three";
 import { Reflector } from "three/examples/jsm/objects/Reflector.js";
 import { RectAreaLightUniformsLib } from "three/examples/jsm/lights/RectAreaLightUniformsLib.js";
+import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
+import { MeshoptDecoder } from "three/examples/jsm/libs/meshopt_decoder.module.js";
 import { carregar, ObraTelaCheia, pecasDaObra, type NumeroNaObra } from "./ObraEm3D";
 
 export interface ObraNoCorredor { chave: string; galeria: string; obra: string; pagina: number; y: number; texto: string; cor: string; numeros: NumeroNaObra[] }
@@ -19,7 +21,9 @@ export const ESTILOS: EstiloSala[] = ["sanca", "claraboia", "lisa", "pilares", "
 const PORTA_FOLGA = 3; // trecho livre no fim da sala 1, onde fica a porta (só um vão na parede)
 const NA_VITRINE = ["700", "900"];
 
-export interface SalaDaGaleria { titulo: string; obras: ObraNoCorredor[]; atual?: boolean; estilo?: EstiloSala }
+export interface SalaDaGaleria { titulo: string; obras: ObraNoCorredor[]; atual?: boolean; estilo?: EstiloSala; arvore?: string }
+/** Constitucional: cada sala tem, bem no meio, uma árvore diferente (na ordem das aulas). */
+export const ARVORES_CONSTITUCIONAL = ["/galerias/salas/arvore-1.glb"];
 /** Medidas de cada formato de sala: largura e espaço por obra em cada parede. */
 const MEDIDAS: Record<EstiloSala, { L: number; VAO: number }> = { sanca: { L: LARG_SANCA, VAO: VAO_SANCA }, claraboia: { L: 10, VAO: 3.6 }, lisa: { L: 9, VAO: 4 }, pilares: { L: 12, VAO: 4 }, divisoria: { L: 10, VAO: 4 }, janelas: { L: 9, VAO: 4.5 }, vidro: { L: 7, VAO: 4 } };
 const DIV_VAO = 4; // divisória no meio da sala: largura do vão central (só um buraco, do chão ao teto)
@@ -164,7 +168,7 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
     // salas em sequência: a 1ª na origem; no fundo de cada uma, SEMPRE uma saída à esquerda (só um vão), que dá no
     // VÃO DO CENTRO da parede de entrada da sala seguinte (ela vira à esquerda). Se a sala seguinte fosse bater numa
     // sala já feita, um corredor liso (com uma curva) afasta as duas.
-    type Sala = { espelho: Reflector; g: THREE.Group; est: EstiloSala; L: number; VAO: number; C: number; pe: number | null; pd: number | null; frente: boolean; ordem: ObraNoCorredor[]; atual: boolean };
+    type Sala = { tronco?: THREE.Vector2; espelho: Reflector; g: THREE.Group; est: EstiloSala; L: number; VAO: number; C: number; pe: number | null; pd: number | null; frente: boolean; ordem: ObraNoCorredor[]; atual: boolean };
     const salas: Sala[] = [];
     const corredores: { g: THREE.Group; len: number }[] = [];
     const caixaDe = (g: THREE.Group, L: number, C: number) => {
@@ -195,6 +199,26 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
       bx(0.1, H, len, -W / 2 - 0.05, H / 2, -len / 2, parede);
       bx(0.1, H, len - W, W / 2 + 0.05, H / 2, -(len - W) / 2, parede);
       bx(W + 0.2, H, 0.1, 0, H / 2, -len - 0.05, parede);
+    };
+    /** Árvore bem no meio da sala: tão alta que quase encosta no teto (nuvem de pontos, cor por ponto). */
+    const plantarArvore = (sa: Sala, url: string) => {
+      const teto = (sa.est === "sanca" ? ALT : ALT + SANCA_ALT) - 0.12; // sob o teto rebaixado, quando houver
+      new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).loadAsync(url).then((gl) => {
+        if (!vivo) return;
+        const arv = gl.scene, bb = new THREE.Box3().setFromObject(arv), tam = bb.getSize(new THREE.Vector3());
+        const k = teto / tam.y;
+        // tronco: o meio dos pontos mais baixos
+        const base = new THREE.Vector3(); let n = 0; const v = new THREE.Vector3();
+        arv.updateMatrixWorld(true);
+        arv.traverse((o) => { const pts = o as THREE.Points; if (!pts.isPoints) return;
+          const a = pts.geometry.getAttribute("position");
+          for (let j = 0; j < a.count; j += 7) { v.fromBufferAttribute(a, j).applyMatrix4(pts.matrixWorld); if (v.y < bb.min.y + tam.y * 0.04) { base.add(v); n++; } }
+          const m = pts.material as THREE.PointsMaterial; m.size = 0.018; m.sizeAttenuation = true; });
+        if (n) base.divideScalar(n); else bb.getCenter(base);
+        const g = new THREE.Group(); g.add(arv); arv.position.set(-base.x, -bb.min.y, -base.z); g.scale.setScalar(k);
+        g.position.set(0, 0, -sa.C / 2); sa.g.add(g);
+        sa.tronco = new THREE.Vector2(0, -sa.C / 2);
+      }).catch(() => {});
     };
     const abrirSala = (i: number) => {
       const sa = lista.current[i];
@@ -238,14 +262,16 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
       ocupadas.push(caixaDe(g, L, C));
       const nova: Sala = { espelho, g, est, L, VAO, C, pe, pd: null, frente: !!ant, ordem, atual: !!sa.atual };
       salas.push(nova); g.updateWorldMatrix(true, true);
+      if (sa.arvore) plantarArvore(nova, sa.arvore);
       carregarObras(nova, i);
     };
     /** Onde se pode andar: dentro de uma das salas ou no vão de uma porta (contas no sistema de cada sala). */
     const tmp = new THREE.Vector3();
-    const pode = (x: number, z: number) => salas.some(({ g, L, C, pe, pd, est, frente }) => {
+    const pode = (x: number, z: number) => salas.some(({ g, L, C, pe, pd, est, frente, tronco }) => {
       if (!g.visible) return false; // sala ainda carregando: não entra
       const m = 0.4;
       tmp.set(x, 0, z); g.worldToLocal(tmp);
+      if (tronco && Math.hypot(tmp.x - tronco.x, tmp.z - tronco.y) < 0.6) return false; // não atravessa o tronco
       if (est === "pilares" && Math.abs(Math.abs(tmp.x) - (L / 2 - PILAR_DA_PAREDE)) < 0.35 && tmp.z < -1.6 && ((-tmp.z - 2 + 0.35) % 4) < 0.7) return false; // não atravessa pilar
       if (est === "divisoria" && Math.abs(tmp.z + C / 2) < 0.5 && Math.abs(tmp.x) > DIV_VAO / 2 - 0.35) return false; // só passa pelo vão
       if (Math.abs(tmp.x) < L / 2 - m && tmp.z < -m && tmp.z > -C + m) return true;

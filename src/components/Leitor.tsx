@@ -9,7 +9,7 @@ import type { Arquivo, Marcacao, NotaPdf } from "../db";
 import { anotacoesDoItem, citacoesDe, registrarJurisNaApostila, excluirMarcacao, excluirNotaPdf, extrasDoItem, lerArquivo, listarMarcacoes, listarNotasPdf, listarPdfsDaBiblioteca, pdfPorId, salvarMarcacao, salvarNotaPdf, type PdfDaBiblioteca } from "../db";
 import InfoInstrumento from "./InfoInstrumento";
 import { aulasDoCurso, itemFilaPorId, lerPreferencia, salvarPreferencia } from "../db";
-import GaleriaPorDentro, { type ObraNoCorredor } from "./GaleriaPorDentro";
+import GaleriaPorDentro, { ARVORES_CONSTITUCIONAL, type ObraNoCorredor } from "./GaleriaPorDentro";
 import type { NumeroNaObra } from "./ObraEm3D";
 import { CHAVE_FIOS, caminhoDoFio, chaveObra, corDaObra, proximoNumero, type FioObra, type FiosPorObra, cabecalho, cartoesDasObras, pavilhoesDaAula, type NumeroObra, type PavilhaoNaApostila } from "../obrasApostila";
 import { ROTULO_SITUACAO, ROTULO_TIPO, superada } from "../juris";
@@ -184,7 +184,7 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
   }
   const [notas, setNotas] = useState<NotaPdf[]>([]);
   const [ancoras, setAncoras] = useState<Ancora[]>([]);
-  const [salasCurso, setSalasCurso] = useState<{ id: number; titulo: string; obras: ObraNoCorredor[] | null }[]>([]);
+  const [salasCurso, setSalasCurso] = useState<{ id: number; titulo: string; arvore?: string; obras: ObraNoCorredor[] | null }[]>([]);
   const [obras3d, setObras3d] = useState<Record<string, { galeria: string; obra: string }>>({});
   // Números das obras ligados por fio a trechos da apostila
   const [fios, setFios] = useState<FiosPorObra>({});
@@ -236,7 +236,8 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
       const obras = item ? await obrasDaAula(item).catch(() => []) : [];
       // galeria: cada aula do curso é uma sala, na ordem (a desta apostila usa as posições das notas)
       if (item) aulasDoCurso(item.id).then(async (aulas) => {
-        const salas = await Promise.all(aulas.map(async (a) => ({ id: a.id, titulo: a.titulo,
+        const salas = await Promise.all(aulas.map(async (a, k) => ({ id: a.id, titulo: a.titulo,
+          arvore: /constitucional/i.test(a.materia) ? ARVORES_CONSTITUCIONAL[k] : undefined, // uma árvore diferente no meio de cada sala
           obras: a.id === item.id ? null : (await obrasDaAula(a).catch(() => [])).map((o, i) => {
             const chave = chaveObra(o.galeria, o.obra);
             return { chave, galeria: o.galeria, obra: o.obra, pagina: 0, y: i, texto: o.texto, cor: corDaObra(chave), numeros: [] as NumeroNaObra[] };
@@ -534,7 +535,7 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
       {/* A galeria fica fora da rolagem: o zoom aumenta só a apostila, e a maquete continua do mesmo tamanho, sempre à vista. */}
       {doc && <div className="relative hidden w-[46%] shrink-0 lg:block xl:w-[52%]">
         {/* a galeria por dentro: anda-se nela (a maquete antiga foi retirada) */}
-        <GaleriaPorDentro salas={salasCurso.length ? salasCurso.map((x) => ({ titulo: x.titulo, obras: x.obras ? x.obras.map((o) => ({ ...o, numeros: fios[o.chave] ?? [] })) : corredor, atual: x.id === arquivo.item_id })) : [{ titulo: titulo, obras: corredor, atual: true }]} onNovoNumero={(chave, p) => setLigando({ chave, n: proximoNumero(fios[chave]), p })} />
+        <GaleriaPorDentro salas={salasCurso.length ? salasCurso.map((x) => ({ titulo: x.titulo, obras: x.obras ? x.obras.map((o) => ({ ...o, numeros: fios[o.chave] ?? [] })) : corredor, atual: x.id === arquivo.item_id, arvore: x.arvore })) : [{ titulo: titulo, obras: corredor, atual: true }]} onNovoNumero={(chave, p) => setLigando({ chave, n: proximoNumero(fios[chave]), p })} />
       </div>}
       {doc && <Fios raiz={area} fios={fios} arquivo={arquivo.arquivo} />}
       </div>

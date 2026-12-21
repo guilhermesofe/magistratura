@@ -449,3 +449,4 @@ Uso pessoal de estudo.
 - 2026-12-21: Galeria: 7º formato 'vidro' com paisagem lá fora.
 - 2026-12-21: Sala de vidro com paisagem de outono 16384x4096; carregamento da sala seguinte só no vão da saída, com barra de progresso e preparo em segundo plano (compileAsync) para não travar.
 - 2026-12-21: Carregamento da sala seguinte: vão escuro natural (sem barra), escuro se desfaz quando sala+corredor estão prontos.
+- 2026-12-21: Árvore no meio da sala 1 de Constitucional (arvore-1.glb, ferramentas/galeria/gt/arvore.mjs reduz nuvem de pontos).
