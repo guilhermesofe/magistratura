@@ -85,8 +85,7 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
     const vistaCeu = new THREE.MeshBasicMaterial({ envMap: ceuEnv, refractionRatio: 1, side: THREE.DoubleSide });
     // céu "anime" (azul com nuvens e sol) para o vidro inclinado da sala shed
     const ceuAnime = tex360("/galerias/salas/paisagem-360-anime.jpg");
-    const vistaAnime = new THREE.MeshBasicMaterial({ side: THREE.DoubleSide, refractionRatio: 1,
-      envMap: new THREE.TextureLoader().load("/galerias/salas/paisagem-360-anime.jpg", (t) => { t.colorSpace = THREE.SRGBColorSpace; t.mapping = THREE.EquirectangularRefractionMapping; }) });
+    const ceuAnimeLado = tex360("/galerias/salas/ceu-anime-alto.jpg"); // o mesmo céu, visto de lado e sem esticar (nuvens perto do horizonte)
     /** Paisagem 360 em volta da sala (aparece por toda abertura: janela, vidro, claraboia). */
     const ceu360 = (g: THREE.Group, t: THREE.Texture, C: number, desce = 0) => {
       const esf = new THREE.Mesh(new THREE.SphereGeometry(Math.max(60, C), 64, 32), new THREE.MeshBasicMaterial({ map: t, side: THREE.BackSide, fog: false }));
@@ -239,49 +238,64 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
       } else if (est === "shed") {
         // 25 (fiel ao render): dentes de serra ao comprido. Cada dente: vidro INCLINADO à esquerda (com caixilhos
         // atravessados) + plano branco que desce para a direita. A luz entra pelo vidro e cai em diagonal para a direita.
-        const n = 2, passo = (L - 2 * SANCA) / n, h = 1.5, gx = 0.9; // gx: largura do vidro vista de baixo
+        // posição dos vidros como no render: vidro 1 perto da parede esquerda, viga branca estreita, vidro 2 no meio, plano largo até a direita
+        const h = 1.5, gx = 0.12 * L, xs = [-0.42 * L, -0.08 * L], fim = [xs[1], L / 2 - SANCA];
         ceu360(g, ceuAnime, C);
+        // céu de lado: um forro de nuvens bem alto, visto pelos vidros (sem esticar); a parte de baixo da foto (horizonte) fica à esquerda
+        const cvA = document.createElement("canvas"); cvA.width = cvA.height = 256; const ca = cvA.getContext("2d")!;
+        const gr = ca.createRadialGradient(128, 128, 0, 128, 128, 128); gr.addColorStop(0.7, "#fff"); gr.addColorStop(0.95, "#000"); ca.fillStyle = gr; ca.fillRect(0, 0, 256, 256);
+        const forroCeu = new THREE.Mesh(new THREE.PlaneGeometry(100, 100), new THREE.MeshBasicMaterial({ map: ceuAnimeLado, alphaMap: new THREE.CanvasTexture(cvA), transparent: true, depthWrite: false, fog: false }));
+        forroCeu.quaternion.setFromRotationMatrix(new THREE.Matrix4().makeBasis(new THREE.Vector3(0, 0, -1), new THREE.Vector3(1, 0, 0), new THREE.Vector3(0, -1, 0)));
+        forroCeu.position.set(0, 1.6 + 25, -C / 2); forroCeu.renderOrder = -1; g.add(forroCeu);
         const pin = new THREE.MeshBasicMaterial({ color: 0xe9ebee, side: THREE.DoubleSide }); // branco iluminado pelo dia
         const pinG = new THREE.MeshBasicMaterial({ vertexColors: true, side: THREE.DoubleSide });
-        const vidroAzul = vistaAnime;                                                                   // céu azul com nuvens pelo vidro
+        const vidro = new THREE.MeshBasicMaterial({ color: 0xdfe8f2, transparent: true, opacity: 0.12, side: THREE.DoubleSide, depthWrite: false });
         const perfil = new THREE.MeshBasicMaterial({ color: 0x5c6066 });                                  // perfis finos cinza-escuro
+        const oitao = parede.clone(); oitao.side = THREE.DoubleSide;                                     // triângulo do alto = parede
         const quad = (p: THREE.Vector3[], m: THREE.Material, uv?: number[]) => { const q = new THREE.BufferGeometry().setFromPoints(p);
           q.setIndex([0, 1, 2, 0, 2, 3]); if (uv) q.setAttribute("uv", new THREE.Float32BufferAttribute(uv, 2)); q.computeVertexNormals(); const me = new THREE.Mesh(q, m); g.add(me); return me; };
         const cvB = document.createElement("canvas"); cvB.width = cvB.height = 64; const cb = cvB.getContext("2d")!; cb.fillStyle = "#4a4e54"; cb.fillRect(0, 0, 64, 4);
         const barras = new THREE.CanvasTexture(cvB); barras.wrapS = barras.wrapT = THREE.RepeatWrapping;
         const caixilhos = new THREE.MeshBasicMaterial({ map: barras, transparent: true, alphaTest: 0.5, side: THREE.DoubleSide });
         const V = (x: number, y: number, z: number) => new THREE.Vector3(x, y, z), R = C / 0.55;
-        for (let k = 0; k < n; k++) {
-          const x0 = -L / 2 + SANCA + k * passo, x1 = x0 + passo, xt = x0 + gx;
-          quad([V(x0, H, -C), V(xt, H + h, -C), V(xt, H + h, 0), V(x0, H, 0)], vidroAzul); // face para dentro (senão vira espelho)                              // vidro inclinado
-          quad([V(x0, H - 0.005, 0), V(xt, H + h - 0.005, 0), V(xt, H + h - 0.005, -C), V(x0, H - 0.005, -C)], caixilhos, [0, 0, 1, 0, 1, R, 0, R]);
-          const pl = quad([V(xt, H + h, 0), V(x1, H, 0), V(x1, H, -C), V(xt, H + h, -C)], pinG);                         // plano branco
+        quad([V(-L / 2 + SANCA, H, 0), V(xs[0], H, 0), V(xs[0], H, -C), V(-L / 2 + SANCA, H, -C)], pin);                 // faixa lisa até o 1º vidro
+        for (let k = 0; k < 2; k++) {
+          const x0 = xs[k], x1 = fim[k], xt = x0 + gx;
+          const z0 = 0.05, z1 = -C - 0.05;                                                                      // até os triângulos das pontas (sem fresta)
+          quad([V(x0, H, z1), V(xt, H + h, z1), V(xt, H + h, z0), V(x0, H, z0)], vidro);                                     // vidro inclinado
+          quad([V(x0, H - 0.005, z0), V(xt, H + h - 0.005, z0), V(xt, H + h - 0.005, z1), V(x0, H - 0.005, z1)], caixilhos, [0, 0, 1, 0, 1, R, 0, R]);
+          const pl = quad([V(xt, H + h, z0), V(x1, H, z0), V(x1, H, z1), V(xt, H + h, z1)], pinG);                         // plano branco
           pl.geometry.setAttribute("color", new THREE.Float32BufferAttribute([0.96, 0.96, 0.97, 0.5, 0.51, 0.53, 0.5, 0.51, 0.53, 0.96, 0.96, 0.97], 3)); // claro no alto, sombra embaixo
           bx(0.035, 0.035, C, x0, H, -C / 2, perfil); bx(0.035, 0.035, C, xt, H + h, -C / 2, perfil);
-          for (const zf of [0.05, -C - 0.05]) { const tri = new THREE.Shape(); tri.moveTo(x0, H); tri.lineTo(x1, H); tri.lineTo(xt, H + h); tri.closePath();
-            const t = new THREE.Mesh(new THREE.ShapeGeometry(tri), pin); t.position.z = zf; g.add(t); }
+          for (const zf of [z0, z1]) { const tri = new THREE.Shape(); tri.moveTo(x0, H); tri.lineTo(x1, H); tri.lineTo(xt, H + h); tri.closePath();
+            const t = new THREE.Mesh(new THREE.ShapeGeometry(tri), oitao); t.position.z = zf; g.add(t); }      // triângulo = a própria parede subindo
         }
         // a luz do dia pintada na parede do fundo e no piso (um quadro do tamanho de cada superfície, somado à luz da sala)
         const pinta = (w: number, hh: number, desenha: (cx: CanvasRenderingContext2D, W: number, HH: number) => void, borra = 3) => {
           const cv = document.createElement("canvas"); cv.width = 512; cv.height = Math.round(512 * hh / w); const cx = cv.getContext("2d")!;
           cx.filter = `blur(${borra}px)`; desenha(cx, cv.width, cv.height); const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace;
           return new THREE.MeshBasicMaterial({ map: t, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false }); };
-        // parede: duas faixas largas que nascem no alto, um pouco à esquerda do meio, e descem até o canto direito
-        const luzParede = new THREE.Mesh(new THREE.PlaneGeometry(L, H), pinta(L, H, (cx, W, HH) => {
-          const px = (x: number) => ((x + L / 2) / L) * W, dx = 0.42 * L, wb = 0.16 * L, inc = 0.05 * HH;
-          for (const t0 of [-0.36 * L, -0.15 * L]) {
-            cx.fillStyle = "rgba(255,251,242,0.14)"; cx.beginPath();                                    // faixa inteira, fraca
-            cx.moveTo(px(t0), 0); cx.lineTo(px(t0 + wb), 0); cx.lineTo(px(t0 + dx + wb), HH); cx.lineTo(px(t0 + dx), HH); cx.fill();
-            for (let s0 = 0; s0 < 1; s0 += 0.085) {                                                    // listras dos caixilhos, inclinadas
-              const s1 = Math.min(1, s0 + 0.06), y0 = s0 * HH, y1 = s1 * HH; cx.fillStyle = "rgba(255,251,242,0.72)"; cx.beginPath();
-              cx.moveTo(px(t0 + dx * s0), y0); cx.lineTo(px(t0 + dx * s0 + wb), y0 + inc); cx.lineTo(px(t0 + dx * s1 + wb), y1 + inc); cx.lineTo(px(t0 + dx * s1), y1); cx.fill(); }
+        // parede: cada faixa nasce logo abaixo do seu vidro (já no triângulo do alto da parede) e desce para a direita
+        const Ht = H + h;
+        const luzParede = new THREE.Mesh(new THREE.PlaneGeometry(L, Ht), pinta(L, Ht, (cx, W, HH) => {
+          const px = (x: number) => ((x + L / 2) / L) * W, py = (y: number) => ((Ht - y) / Ht) * HH, dx = 0.43 * L / H, wb = 0.22 * L;
+          cx.beginPath(); cx.rect(0, py(H), W, HH);                                                       // só na parede e nos triângulos
+          for (let k = 0; k < 2; k++) { cx.moveTo(px(xs[k]), py(H)); cx.lineTo(px(xs[k] + gx), py(H + h)); cx.lineTo(px(fim[k]), py(H)); cx.closePath(); }
+          cx.clip();
+          for (const x0 of xs) {
+            const a0 = x0 + 0.03 * L, borda = (y: number) => px(a0 + dx * (H - y));                       // borda esquerda da faixa na altura y
+            cx.fillStyle = "rgba(255,251,242,0.14)"; cx.beginPath();                                       // faixa inteira, fraca
+            cx.moveTo(borda(Ht), py(Ht)); cx.lineTo(borda(Ht) + px(wb) - px(0), py(Ht)); cx.lineTo(borda(0) + px(wb) - px(0), py(0)); cx.lineTo(borda(0), py(0)); cx.fill();
+            for (let y1 = Ht; y1 > 0; y1 -= 0.36) {                                                        // listras dos caixilhos, inclinadas
+              const y2 = Math.max(0, y1 - 0.25), inc = 0.05 * HH, w = px(wb) - px(0); cx.fillStyle = "rgba(255,251,242,0.72)"; cx.beginPath();
+              cx.moveTo(borda(y1), py(y1)); cx.lineTo(borda(y1) + w, py(y1) + inc); cx.lineTo(borda(y2) + w, py(y2) + inc); cx.lineTo(borda(y2), py(y2)); cx.fill(); }
           }
         }, 7));
-        luzParede.position.set(0, H / 2, -C + 0.012); g.add(luzParede);
+        luzParede.position.set(0, Ht / 2, -C + 0.012); g.add(luzParede);
         // piso: mancha clara do lado direito, saindo da parede do fundo para a frente, com as listras dos caixilhos atravessadas
         const chao = new THREE.Mesh(new THREE.PlaneGeometry(L, C), pinta(L, C, (cx, W, HH) => {
           const px = (x: number) => ((x + L / 2) / L) * W, pz = (d: number) => (d / C) * HH; // d: distância da parede do fundo
-          for (const [xa, xb, ate, a] of [[0.05 * L, 0.48 * L, 0.8 * C, 0.6], [-0.17 * L, 0.0 * L, 0.45 * C, 0.25]] as const)
+          for (const [xa, xb, ate, a] of [[0.03 * L, 0.48 * L, Math.min(0.45 * C, 5), 0.6], [-0.17 * L, 0.0 * L, Math.min(0.28 * C, 3), 0.22]] as const)
             for (let d = 0.08; d < ate; d += 0.52) { const f = 1 - d / ate, sx = 0;
               cx.fillStyle = `rgba(255,251,242,${a * (0.35 + 0.65 * f)})`; cx.fillRect(px(xa + sx), pz(d), px(xb) - px(xa), pz(0.32)); }
         }, 2));
