@@ -142,9 +142,9 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
         for (let k = 0; k <= 6; k++) bx(0.06, H - 1.15, 0.12, -L / 2 + (k * L) / 6, 0.9 + (H - 1.15) / 2, -C - 0.05, caixilho);
         bx(L, 0.05, 0.12, 0, 2.2, -C - 0.05, caixilho);
         // lá fora: o bosque vermelho de outono (panorâmica 8192 × 2048), grande o bastante para encher a janela de qualquer ângulo
-        const lfJ = 30, alJ = lfJ / 4;
+        const lfJ = 140, alJ = lfJ / 4; // bem grande e longe: enche a janela de qualquer ângulo, sem sobra branca
         const ceuJ = new THREE.Mesh(new THREE.PlaneGeometry(lfJ, alJ), new THREE.MeshBasicMaterial({ map: paisagemJanelas, fog: false }));
-        ceuJ.position.set(0, alJ / 2 - alJ * 0.2, -C - 6); g.add(ceuJ);
+        ceuJ.position.set(0, alJ / 2 - alJ * 0.22, -C - 30); g.add(ceuJ);
         // arandelas redondas nas paredes, entre as obras
         const ar = new THREE.MeshBasicMaterial({ color: 0xffffff }); /* arandela acesa */
         for (const sx of [-1, 1]) for (let zz = -2; zz > -C + 1; zz -= 4.5) {
