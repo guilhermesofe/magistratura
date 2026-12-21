@@ -1097,6 +1097,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/181_recomeco_contagem.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 182,
+            description: "arquivos sem repetidos",
+            sql: include_str!("../migrations/182_arquivos_sem_repetidos.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 

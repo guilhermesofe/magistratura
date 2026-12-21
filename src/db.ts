@@ -268,8 +268,12 @@ export async function listarArquivos(itemId: number): Promise<Arquivo[]> {
 /** Copia o arquivo para a biblioteca do app e o liga ao item. */
 export async function anexarArquivo(itemId: number, origem: string, tipo?: TipoArquivo) {
   const nomeOriginal = nomeDoCaminho(origem);
+  const d = await db();
+  // o mesmo arquivo na mesma aula não entra de novo (antes a apostila aparecia repetida)
+  const [{ n }] = await d.select<{ n: number }[]>("SELECT COUNT(*) AS n FROM arquivos WHERE item_id = $1 AND nome_original = $2", [itemId, nomeOriginal]);
+  if (n > 0) return;
   const arquivo = await invoke<string>("importar_pdf", { origem });
-  await (await db()).execute(
+  await d.execute(
     "INSERT INTO arquivos (item_id, tipo, nome_original, arquivo) VALUES ($1, $2, $3, $4)",
     [itemId, tipo ?? tipoPeloNome(nomeOriginal), nomeOriginal, arquivo],
   );
