@@ -924,7 +924,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       const h = alturaDaEscada(tmp.x, tmp.z, sa.C, sa.esc.frente, sa.esc.fundo); if (h) return h; } return 0; };
     { // começa na entrada da sala da apostila aberta, olhando para o fundo dela
       const sa = salas.find((x) => x.atual) ?? salas[0];
-      if (sa) { pos.copy(sa.g.localToWorld(new THREE.Vector3(0, OLHO, -1)));
+      if (sa) { pos.copy(sa.g.localToWorld(new THREE.Vector3(0, OLHO, sa.esc?.frente ? -ESCADA.RUN - 0.8 : -1))); // com escada na entrada: já em cima, no piso da sala
         const q = sa.g.getWorldQuaternion(new THREE.Quaternion()); yaw = new THREE.Euler().setFromQuaternion(q, "YXZ").y; }
     }
     (window as unknown as { __irPara?: (x: number, z: number, y: number, h?: number, p?: number) => void }).__irPara = (x, z, y, h = OLHO, p = 0) => { pos.set(x, h, z); olho = h; yaw = y; pitch = p; }; /* só para testes */

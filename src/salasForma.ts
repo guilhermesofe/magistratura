@@ -174,8 +174,9 @@ export function texturaDoDomo(nome: string) {
 }
 /** Domo de céu sobre a claraboia: meia esfera grande, horizonte na borda de baixo. */
 export function domoDeCeu(nome: string, x: number, y: number, z: number) {
-  const m = new THREE.Mesh(new THREE.SphereGeometry(45, 64, 24, 0, Math.PI * 2, 0, Math.PI * 0.53), new THREE.MeshBasicMaterial({ map: texturaDoDomo(nome), side: THREE.BackSide, fog: false }));
-  m.position.set(x, y - 3, z); return m;
+  // só ACIMA do alto do poço (meia esfera): não atravessa nenhuma sala, nem as vizinhas
+  const m = new THREE.Mesh(new THREE.SphereGeometry(30, 64, 20, 0, Math.PI * 2, 0, Math.PI / 2), new THREE.MeshBasicMaterial({ map: texturaDoDomo(nome), side: THREE.BackSide, fog: false }));
+  m.position.set(x, y, z); return m;
 }
 
 /** Poço da claraboia (borda curva + parede do poço, com o degradê da luz do dia) e montantes lá em cima. */
@@ -256,8 +257,20 @@ function paredes(g: THREE.Group, p: P[], ctx: CtxForma, janela: (x: number, z: n
   const gr = new THREE.BufferGeometry(); gr.setAttribute("position", new THREE.Float32BufferAttribute(rp, 3)); g.add(new THREE.Mesh(gr, ctx.grafite));
 }
 
+/** Fundo do nicho (recortes): um pátio estreito atrás do vidro, com o céu de nuvens de frente (o domo, perto do horizonte). */
+function ceuNoNicho(g: THREE.Group, C: number, H: number) {
+  const P = 1.4, W = 7, A = 9; // profundidade do pátio, largura e altura do céu
+  const geo = new THREE.PlaneGeometry(W, A), uv = geo.getAttribute("uv") as THREE.BufferAttribute;
+  for (let i = 0; i < uv.count; i++) uv.setXY(i, 0.1 + uv.getX(i) * 0.3, uv.getY(i) * 0.26); // embaixo o horizonte (alto da imagem), em cima mais céu
+  const ceu = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ map: texturaDoDomo("nublado-claro"), fog: false })); ceu.position.set(0, A / 2 - 0.4, -C - P); g.add(ceu);
+  const branco = new THREE.MeshBasicMaterial({ color: 0xe9eaec });
+  const chao = new THREE.Mesh(new THREE.PlaneGeometry(W, P), branco); chao.rotation.x = -Math.PI / 2; chao.position.set(0, 0.002, -C - P / 2); g.add(chao);
+  for (const sx of [-1, 1]) { const w = new THREE.Mesh(new THREE.PlaneGeometry(P, H + 0.4), new THREE.MeshStandardMaterial({ color: 0xeeeeee, roughness: 0.9, emissive: 0x8a8a8a, side: THREE.DoubleSide }));
+    w.rotation.y = Math.PI / 2; w.position.set(sx * 1.75, (H + 0.4) / 2, -C - P / 2); g.add(w); }
+}
+
 /** Pátio de concreto com árvores atrás dos vidros grandes (octógono e rotunda, como nos renders). */
-function patio(g: THREE.Group, cx: number, cz: number, R: number, cor: number) {
+function patio(g: THREE.Group, cx: number, cz: number, R: number, cor: number, Rsala: number) {
   const cv = document.createElement("canvas"); cv.width = 512; cv.height = 256; const c = cv.getContext("2d")!;
   c.fillStyle = cor === 0xc8c8c6 ? "#c9c9c7" : "#e9e6df"; c.fillRect(0, 0, 512, 256);
   for (let k = 0; k < 3000; k++) { c.fillStyle = `rgba(0,0,0,${Math.random() * 0.04})`; c.fillRect(Math.random() * 512, Math.random() * 256, 2 + Math.random() * 6, 2 + Math.random() * 6); }
@@ -266,18 +279,19 @@ function patio(g: THREE.Group, cx: number, cz: number, R: number, cor: number) {
   const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; t.wrapS = THREE.RepeatWrapping; t.repeat.set(8, 1);
   const muro = new THREE.Mesh(new THREE.CylinderGeometry(R, R, 8, 64, 1, true), new THREE.MeshStandardMaterial({ map: t, side: THREE.BackSide, roughness: 0.95, emissive: 0x555555, emissiveMap: t }));
   muro.position.set(cx, 4, cz); g.add(muro);
-  const chao = new THREE.Mesh(new THREE.CircleGeometry(R, 64), new THREE.MeshStandardMaterial({ color: 0xbdbcb6, roughness: 1 })); chao.rotation.x = -Math.PI / 2; chao.position.set(cx, -0.01, cz); g.add(chao);
+  // chão do pátio só FORA da sala (um anel): não tampa a escada nem o piso
+  const chao = new THREE.Mesh(new THREE.RingGeometry(Rsala + 0.05, R, 64), new THREE.MeshStandardMaterial({ color: 0xbdbcb6, roughness: 1 })); chao.rotation.x = -Math.PI / 2; chao.position.set(cx, 0.001, cz); g.add(chao);
   // canteiros e árvores leves (tronco fino + copa de folhas soltas)
   const folha = new THREE.MeshStandardMaterial({ color: 0x7c9a52, roughness: 0.9 }), tronco = new THREE.MeshStandardMaterial({ color: 0x6b5b4b, roughness: 0.9 });
   const verde = new THREE.MeshStandardMaterial({ color: 0x5e7a3c, roughness: 1 });
   for (const a of [0.15, Math.PI - 0.15, Math.PI + 0.35, -0.35]) {
-    const x = cx + Math.cos(a) * (R - 2.2), z = cz + Math.sin(a) * (R - 2.2);
+    const x = cx + Math.cos(a) * (R - 1.3), z = cz + Math.sin(a) * (R - 1.3);
     const tr = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.09, 4.5, 8), tronco); tr.position.set(x, 2.25, z); g.add(tr);
     const copa = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(0.16, 0), folha, 260), mm = new THREE.Matrix4();
     for (let k = 0; k < 260; k++) { const h = 2.2 + Math.random() * 3.6, r = (1 - (h - 2.2) / 4.2) * 1.3 * Math.random();
       const q = Math.random() * Math.PI * 2; mm.makeTranslation(x + r * Math.cos(q), h, z + r * Math.sin(q)); copa.setMatrixAt(k, mm); }
     g.add(copa);
-    const moita = new THREE.Mesh(new THREE.CylinderGeometry(1.4, 1.5, 0.25, 24), verde); moita.position.set(x, 0.12, z); g.add(moita);
+    const moita = new THREE.Mesh(new THREE.CylinderGeometry(0.9, 1.0, 0.25, 24), verde); moita.position.set(x, 0.12, z); g.add(moita);
   }
 }
 
@@ -297,10 +311,11 @@ export function construirForma(g: THREE.Group, f: FormaSala, ctx: CtxForma) {
   if (f === "elipse") janela = (x, z) => Math.abs(x) > 3.2 && z < -2.6 && z > -C + 2.8 ? [1.45, 1.95] : null;
   else if (f === "rotunda") janela = (x, z) => Math.abs(z + C / 2) < 1.4 && Math.abs(x) > 5 ? [0, 3.7] : null;
   else if (f === "octogono") janela = (x, z) => Math.abs(z + C / 2) < 2.7 && Math.abs(x) > 6.5 ? [0, H - 0.55] : null;
-  else if (f === "recortes") janela = (x, z) => Math.abs(x) > L / 2 - 0.1 && z < -0.6 && z > -4.6 ? [0, H - 0.45] : null;
+  else if (f === "recortes") janela = (x, z) => (Math.abs(x) > L / 2 - 0.1 && z < -0.6 && z > -4.6) ? [0, H - 0.45] : (Math.abs(x) < 1.7 && z < -C + 0.05) ? [0, H] : null; // fundo do nicho: vidro do chão ao teto para o céu (o usuário gostou, 21/12)
   else if (f === "triangulo") janela = (x, z) => Math.abs(x) > L / 2 - 0.1 && ((z < -1.4 && z > -2.0) || (z < -6.0 && z > -6.6)) ? [0, H - 0.15] : null;
   paredes(g, pl, ctx, janela);
-  if (f === "rotunda" || f === "octogono") patio(g, 0, -C / 2, C / 2 + 4.5, f === "octogono" ? 0xc8c8c6 : 0xe9e6df);
+  if (f === "recortes") ceuNoNicho(g, C, H);
+  if (f === "rotunda" || f === "octogono") patio(g, 0, -C / 2, C / 2 + 2.6, f === "octogono" ? 0xc8c8c6 : 0xe9e6df, f === "octogono" ? (C / 2) / Math.cos(Math.PI / 8) : C / 2);
   if (f === "rotunda") { // linhas douradas no piso: anel e raios, como no render
     const ouro = new THREE.MeshBasicMaterial({ color: 0xb8975e });
     const anel = new THREE.Mesh(new THREE.RingGeometry(4.2, 4.235, 128), ouro); anel.rotation.x = -Math.PI / 2; anel.position.set(0, 0.006, -C / 2); g.add(anel);
