@@ -14,14 +14,14 @@ const SANCA = 0.45, SANCA_ALT = 0.35; // rasgo da sanca: largura e altura (m)
 const LARG_SANCA = 8, ALT = 4.2, OLHO = 1.6, VAO_SANCA = 4.5; // largura e pé-direito (m), altura dos olhos, espaço por obra em cada parede
 const GIRO_FRENTE: Record<string, number> = { "100": Math.PI }; // Moisés: o .glb marca a frente ao contrário
 // estilos de sala (uma galeria diferente para cada matéria): sanca (Constitucional) e claraboia (formato mais largo e curto)
-export type EstiloSala = "sanca" | "claraboia" | "lisa" | "pilares" | "divisoria" | "janelas";
-export const ESTILOS: EstiloSala[] = ["sanca", "claraboia", "lisa", "pilares", "divisoria", "janelas"]; // pilares: salão largo, duas fileiras de pilares finos, fitas de luz no teto // lisa: caixa branca, teto liso com spots pequenos
+export type EstiloSala = "sanca" | "claraboia" | "lisa" | "pilares" | "divisoria" | "janelas" | "vidro";
+export const ESTILOS: EstiloSala[] = ["sanca", "claraboia", "lisa", "pilares", "divisoria", "janelas", "vidro"]; // vidro: uma lateral toda de vidro (do chão ao teto) com pilares de concreto; obras só na parede branca // pilares: salão largo, duas fileiras de pilares finos, fitas de luz no teto // lisa: caixa branca, teto liso com spots pequenos
 const PORTA_FOLGA = 3; // trecho livre no fim da sala 1, onde fica a porta (só um vão na parede)
 const NA_VITRINE = ["700", "900"];
 
-export interface SalaDaGaleria { titulo: string; obras: ObraNoCorredor[]; atual?: boolean }
+export interface SalaDaGaleria { titulo: string; obras: ObraNoCorredor[]; atual?: boolean; estilo?: EstiloSala }
 /** Medidas de cada formato de sala: largura e espaço por obra em cada parede. */
-const MEDIDAS: Record<EstiloSala, { L: number; VAO: number }> = { sanca: { L: LARG_SANCA, VAO: VAO_SANCA }, claraboia: { L: 10, VAO: 3.6 }, lisa: { L: 9, VAO: 4 }, pilares: { L: 12, VAO: 4 }, divisoria: { L: 10, VAO: 4 }, janelas: { L: 9, VAO: 4.5 } };
+const MEDIDAS: Record<EstiloSala, { L: number; VAO: number }> = { sanca: { L: LARG_SANCA, VAO: VAO_SANCA }, claraboia: { L: 10, VAO: 3.6 }, lisa: { L: 9, VAO: 4 }, pilares: { L: 12, VAO: 4 }, divisoria: { L: 10, VAO: 4 }, janelas: { L: 9, VAO: 4.5 }, vidro: { L: 7, VAO: 4 } };
 const DIV_VAO = 4; // divisória no meio da sala: largura do vão central (só um buraco, do chão ao teto)
 const PILAR = 0.22, PILAR_DA_PAREDE = 2.2; // pilares finos (m) e distância deles até a parede
 
@@ -57,6 +57,23 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
     const PORTA_L = 2.4; // vão de passagem entre as salas: só um buraco, DO CHÃO AO TETO (sem verga, batente ou folha)
     /** Monta uma sala no grupo g (eixo ao longo de -z, entrada em z = 0): piso com reflexo, sanca de ponta a ponta,
      *  teto rebaixado ou CLARABOIA, paredes. portaEsqZ: vão na parede esquerda (z do centro); portaFrente: vão no meio da parede da entrada. */
+    // lateral de vidro do chão ao teto, com pilares de concreto, e a paisagem lá fora (foto da floresta na névoa)
+    const paisagem = new THREE.TextureLoader().load("/galerias/salas/paisagem-floresta.jpg", (t) => { t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; });
+    const vidraca = (g: THREE.Group, L: number, C: number, H: number) => {
+      const concreto = new THREE.MeshStandardMaterial({ color: 0xcfcac2, roughness: 0.95 });
+      const caixilho = new THREE.MeshStandardMaterial({ color: 0x55585c, roughness: 0.5, metalness: 0.5 });
+      const vidro = new THREE.MeshBasicMaterial({ color: 0xdfe8ee, transparent: true, opacity: 0.08, depthWrite: false });
+      const x = L / 2 + 0.05;
+      for (let z = 0; z >= -C; z -= 4) { const p = new THREE.Mesh(new THREE.BoxGeometry(0.5, H, 0.5), concreto); p.position.set(x - 0.15, H / 2, Math.max(-C + 0.25, Math.min(-0.25, z))); g.add(p); }
+      for (let z = -1; z > -C; z -= 1) { const m = new THREE.Mesh(new THREE.BoxGeometry(0.05, H, 0.05), caixilho); m.position.set(x, H / 2, z); g.add(m); }
+      const v = new THREE.Mesh(new THREE.PlaneGeometry(C, H), vidro); v.rotation.y = -Math.PI / 2; v.position.set(x, H / 2, -C / 2); g.add(v);
+      // lá fora: terraço e a paisagem bem grande, longe (parece infinita)
+      const terraco = new THREE.Mesh(new THREE.PlaneGeometry(8, C + 20), new THREE.MeshStandardMaterial({ color: 0x9c968c, roughness: 0.9 }));
+      terraco.rotation.x = -Math.PI / 2; terraco.position.set(x + 4, -0.05, -C / 2); g.add(terraco);
+      const larg = Math.max(60, C * 2.2), alt = larg * (1014 / 2000);
+      const fundo = new THREE.Mesh(new THREE.PlaneGeometry(larg, alt), new THREE.MeshBasicMaterial({ map: paisagem, fog: false }));
+      fundo.rotation.y = -Math.PI / 2; fundo.position.set(x + 30, alt * 0.32, -C / 2); g.add(fundo);
+    };
     const construirSala = (g: THREE.Group, est: EstiloSala, L: number, C: number, portaEsqZ: number | null, portaDirZ: number | null, portaFrente: boolean) => {
       const bx = (w: number, h: number, d: number, x: number, y: number, z: number, m: THREE.Material) => {
         const b = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), m); b.position.set(x, y, z); b.receiveShadow = true; g.add(b); return b; };
@@ -64,7 +81,11 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
       espelho.rotation.x = -Math.PI / 2; espelho.position.set(0, 0, -C / 2); g.add(espelho);
       const veu = new THREE.Mesh(new THREE.PlaneGeometry(L, C), new THREE.MeshStandardMaterial({ color: 0xd4d5d6, roughness: 0.35, transparent: true, opacity: 0.9 }));
       veu.rotation.x = -Math.PI / 2; veu.position.set(0, 0.003, -C / 2); veu.receiveShadow = true; g.add(veu);
-      if (est === "divisoria") {
+      if (est === "vidro") {
+        // teto de concreto com trilhos escuros de spots, ao comprido
+        const trilho = new THREE.MeshStandardMaterial({ color: 0x2a2b2d, roughness: 0.5 });
+        for (const tx of [-L / 6, L / 6]) bx(0.05, 0.05, C - 0.6, tx, ALT + SANCA_ALT - 0.15, -C / 2, trilho);
+      } else if (est === "divisoria") {
         // parede no meio da sala, de lado a lado, com um vão grande no centro; teto liso com fitas de luz
         const w = (L - DIV_VAO) / 2, Hh = ALT + SANCA_ALT;
         for (const sx of [-1, 1]) { const d = bx(w, Hh, 0.3, sx * (DIV_VAO / 2 + w / 2), Hh / 2, -C / 2, parede); d.castShadow = true; }
@@ -98,11 +119,12 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
         const ceu = new THREE.Mesh(new THREE.PlaneGeometry(CL, C), new THREE.MeshBasicMaterial({ color: 0xeef6ff }));
         ceu.rotation.x = Math.PI / 2; ceu.position.set(0, ALT + PO, -C / 2); g.add(ceu);
       }
-      bx(L, 0.1, C, 0, ALT + SANCA_ALT + 0.05, -C / 2, est === "lisa" || est === "pilares" || est === "divisoria" || est === "janelas" ? new THREE.MeshStandardMaterial({ color: 0xe4e6e8, emissive: 0x9a9c9e, roughness: 0.9 }) : tetoM); // fundo da sanca (na lisa: teto branco)
+      bx(L, 0.1, C, 0, ALT + SANCA_ALT + 0.05, -C / 2, est === "vidro" ? new THREE.MeshStandardMaterial({ color: 0xa8a39b, roughness: 0.95, emissive: 0x504c46 }) : est === "lisa" || est === "pilares" || est === "divisoria" || est === "janelas" ? new THREE.MeshStandardMaterial({ color: 0xe4e6e8, emissive: 0x9a9c9e, roughness: 0.9 }) : tetoM); // fundo da sanca (na lisa: teto branco)
       const H = ALT + SANCA_ALT;
       // parede direita inteira; esquerda com vão (se houver)
       for (const [lado, pz] of [[-1, portaEsqZ], [1, portaDirZ]] as [number, number | null][]) {
         const xp = lado * (L / 2 + 0.05);
+        if (est === "vidro" && lado > 0) { vidraca(g, L, C, H); continue; } // vidro na lateral direita (à esquerda ficam a porta e as obras)
         if (pz === null) { bx(0.1, H, C, xp, H / 2, -C / 2, parede); continue; }
         const z1 = pz + PORTA_L / 2, z2 = pz - PORTA_L / 2;
         bx(0.1, H, -z1, xp, H / 2, z1 / 2, parede); // da entrada até a porta (só um vão, do chão ao teto)
@@ -178,9 +200,9 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
     };
     const abrirSala = (i: number) => {
       const sa = lista.current[i];
-      const est = ESTILOS[i % ESTILOS.length], { L, VAO } = MEDIDAS[est];
+      const est = sa.estilo ?? ESTILOS[i % ESTILOS.length], { L, VAO } = MEDIDAS[est];
       const ordem = [...sa.obras].sort((a, b) => a.pagina - b.pagina || a.y - b.y);
-      const C = Math.max(2, Math.ceil(ordem.length / 2)) * VAO + 4 + PORTA_FOLGA;
+      const C = Math.max(2, est === "vidro" ? ordem.length : Math.ceil(ordem.length / 2)) * VAO + 4 + PORTA_FOLGA;
       const ultima = i === lista.current.length - 1, ant = salas[i - 1];
       const g = new THREE.Group();
       if (!ant) cena.add(g);
@@ -241,10 +263,11 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
     // obras: alternando as paredes, na ordem da apostila
     const alvos: THREE.Object3D[] = [];
     let vivo = true;
-    function carregarObras({ g: sala, L: LARG, VAO, C: COMP, ordem, atual }: Sala, i: number) {
+    function carregarObras({ g: sala, L: LARG, VAO, C: COMP, ordem, atual, est }: Sala, i: number) {
     if (ordem.length) setCarregando((c) => ({ ...c, [i]: ordem.length }));
     ordem.forEach((o, idx) => {
-      const lado = idx % 2 ? 1 : -1, z = -2 - VAO / 2 - Math.floor(idx / 2) * VAO;
+      const so1 = est === "vidro"; // sala de vidro: todas as obras na parede branca da esquerda (a direita é vidro)
+      const lado = so1 ? -1 : idx % 2 ? 1 : -1, z = -2 - VAO / 2 - (so1 ? idx : Math.floor(idx / 2)) * VAO;
       carregar(o.galeria).then((g) => {
         if (!vivo) return;
         const { grupo, vazio, giro } = pecasDaObra(g, o.obra);

@@ -446,3 +446,4 @@ Uso pessoal de estudo.
 - 2026-12-21: Galeria: 6º formato de sala, 'janelas'; corrigido: formatos novos não ganham mais a claraboia por engano.
 - 2026-12-21: Setas: com o cursor na galeria, só a galeria vira/anda; a apostila não troca de página (data-galeria).
 - 2026-12-21: Galeria: saída → vão do centro da seguinte (corredor em S com sanca), luzes/pisos padronizados, salas carregam ao chegar na saída (aviso Carregando), reflexo só perto de você. Medido: 7 salas agora pesam igual a 1; o que mais pesa são os spots com sombra das obras.
+- 2026-12-21: Galeria: 7º formato 'vidro' com paisagem lá fora.

@@ -223,3 +223,4 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Luzes e piso padronizados: toda sala e corredor tem a mesma luz de parede (luz de área de cima para baixo) e o mesmo piso com reflexo. Holofotes só nas obras.
 - Cada sala só carrega quando você chega na saída da anterior; aparece "Carregando sala N…" até as obras chegarem.
 - Luminária nunca no vão de uma porta.
+- Sala "vidro" FEITA (7º formato): lateral direita toda de vidro do chão ao teto, pilares de concreto, teto de concreto com trilhos, terraço lá fora e a foto da floresta na névoa (public/galerias/salas/paisagem-floresta.jpg, 2000 px; trocar por versão maior quando o usuário mandar). Obras só na parede branca da esquerda.
