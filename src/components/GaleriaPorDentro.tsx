@@ -31,7 +31,7 @@ type Escada = { frente: boolean; fundo: boolean } | null;
 const retangulo = (L: number, C: number): [number, number][] => { const p: [number, number][] = [], n = Math.ceil(L), m = Math.ceil(C);
   for (let k = 0; k < n; k++) p.push([-L / 2 + (L * k) / n, 0]); for (let k = 0; k < m; k++) p.push([L / 2, (-C * k) / m]);
   for (let k = 0; k < n; k++) p.push([L / 2 - (L * k) / n, -C]); for (let k = 0; k < m; k++) p.push([-L / 2, -C + (C * k) / m]); return p; };
-export interface SalaDaGaleria { titulo: string; obras: ObraNoCorredor[]; atual?: boolean; estilo?: EstiloSala; arvore?: string }
+export interface SalaDaGaleria { id?: number; titulo: string; obras: ObraNoCorredor[]; atual?: boolean; estilo?: EstiloSala; arvore?: string }
 /** Disciplinas com galeria ao lado da apostila. Cada disciplina tem a sua, personalizada, quando o usuário mandar:
  *  Constitucional (todas as aulas) e Empresarial (Intensivo I e II, uma sala por aula, na ordem). As outras ficam sem galeria. */
 export const temGaleria = (materia: string | null | undefined, curso?: string | null) =>
@@ -59,8 +59,10 @@ const DIV_VAO = 4; // divisória no meio da sala: largura do vão central (só u
 const PILAR = 0.35, PILAR_DA_PAREDE = 2.2; // pilares finos (m) e distância deles até a parede
 
 /** A galeria da matéria por dentro: cada sala é uma apostila do curso, na ordem; uma porta (só um vão) no fim de cada sala leva à seguinte. */
-export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfixar, onMudarNumero, onTirarNumero, onMoverNumero, focar }: {
+export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfixar, onMudarNumero, onTirarNumero, onMoverNumero, focar, onEntrarSala }: {
   salas: SalaDaGaleria[];
+  /** entrou (andando) na sala de outra aula: a apostila ao lado troca junto */
+  onEntrarSala?: (sala: SalaDaGaleria) => void;
   /** modo "número": o próximo clique numa obra prende o número naquele ponto da peça (na hora, sem abrir a obra) */
   afixar?: boolean; onAfixar?: (chave: string, p: [number, number, number]) => void;
   /** texto (com marca-texto) e tamanho da letra do quadro do número */
@@ -87,6 +89,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
   // arrastar um número para outro ponto da obra (salva sozinho ao soltar)
   const arrasta = useRef<{ id: string; chave: string; n: number } | null>(null);
   const moverCb = useRef(onMoverNumero); moverCb.current = onMoverNumero;
+  const entrarCb = useRef(onEntrarSala); entrarCb.current = onEntrarSala;
   useEffect(() => {
     if (!focar) return;
     // o quadro novo aparece já pronto para escrever (mostra antes de focar; tenta de novo até pegar)
@@ -976,7 +979,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
 
     const ajustar = () => { const w = el.clientWidth, h = el.clientHeight; r.setSize(w, h, false); cam.aspect = w / Math.max(1, h); cam.updateProjectionMatrix(); };
     const ro = new ResizeObserver(ajustar); ro.observe(el); ajustar();
-    let quadro = 0, antes = performance.now();
+    let quadro = 0, antes = performance.now(), naSala = Math.max(0, salas.findIndex((x) => x.atual));
     const pv = new THREE.Vector3();
     const passo = () => {
       quadro = requestAnimationFrame(passo);
@@ -1006,6 +1009,12 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       // piso que reflete: só na sala onde você está e nas vizinhas (as outras não redesenham a cena à toa)
       const aqui = salas.findIndex(({ g, L, C }) => { tmp.set(pos.x, 0, pos.z); g.worldToLocal(tmp); return Math.abs(tmp.x) < L / 2 + 0.5 && tmp.z < 0.5 && tmp.z > -C - 0.5; });
       if (aqui >= 0) salas.forEach((sa, j) => { sa.espelho.visible = Math.abs(j - aqui) <= 1; });
+      if (aqui >= 0 && aqui !== naSala) { // entrou de vez noutra sala (já no piso dela, fora da escada): a apostila ao lado troca junto
+        const sa = salas[aqui]; tmp.set(pos.x, 0, pos.z); sa.g.worldToLocal(tmp);
+        if (tmp.z < (sa.esc?.frente ? -ESCADA.RUN - 0.4 : -1.2) && tmp.z > -sa.C + (sa.esc?.fundo ? ESCADA.RUN + 0.4 : 1.2)) {
+          naSala = aqui; if (!sa.atual && lista.current[aqui]) entrarCb.current?.(lista.current[aqui]);
+        }
+      }
       cam.position.copy(pos); cam.rotation.set(pitch, yaw, 0, "YXZ");
       r.render(cena, cam);
       r.domElement.style.cursor = afixarRef.current ? "crosshair" : "";

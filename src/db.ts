@@ -1192,6 +1192,13 @@ export async function citacoesDe(arquivoId: number): Promise<(NotaPdf & { arquiv
      WHERE n.texto LIKE $1 AND a.id <> $2 ORDER BY a.id, n.pagina`, [`%[[apostila:${arquivoId}#%`, arquivoId]);
 }
 
+/** A apostila (PDF) de uma aula: a galeria troca a apostila ao lado quando você entra na sala dessa aula. */
+export async function apostilaDaAula(itemId: number): Promise<number | null> {
+  const [a] = await (await db()).select<{ id: number }[]>(
+    "SELECT id FROM arquivos WHERE item_id = $1 AND tipo = 'apostila' ORDER BY id LIMIT 1", [itemId]);
+  return a?.id ?? null;
+}
+
 export async function pdfPorId(id: number): Promise<PdfDaBiblioteca | null> {
   const [a] = await (await db()).select<PdfDaBiblioteca[]>(
     `SELECT a.*, m.nome AS materia, i.curso, i.aula, i.titulo FROM arquivos a

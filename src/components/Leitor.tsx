@@ -7,7 +7,7 @@ import workerUrl from "pdfjs-dist/build/pdf.worker.min.mjs?url";
 import { ArrowLeft, Eraser, Eye, EyeOff, Library, Link2, Search, MoveUpRight, ExternalLink, Highlighter, Minus, Plus, StickyNote, Trash2, X } from "lucide-react";
 import type { Arquivo, Marcacao, NotaPdf } from "../db";
 import { anotacoesDoItem, citacoesDe, registrarJurisNaApostila, excluirMarcacao, excluirNotaPdf, extrasDoItem, lerArquivo, listarMarcacoes, listarNotasPdf, listarPdfsDaBiblioteca, pdfPorId, salvarMarcacao, salvarNotaPdf, type PdfDaBiblioteca } from "../db";
-import { aulasDoCurso, aulasEmpresarial, itemFilaPorId, lerPreferencia, salvarPreferencia } from "../db";
+import { apostilaDaAula, aulasDoCurso, aulasEmpresarial, itemFilaPorId, lerPreferencia, salvarPreferencia } from "../db";
 import GaleriaPorDentro, { ARVORES_CONSTITUCIONAL, salaEmpresarial, temGaleria, type EstiloSala, type ObraNoCorredor } from "./GaleriaPorDentro";
 import type { NumeroNaObra } from "./ObraEm3D";
 import { CHAVE_FIOS, limparTextoNumero, caminhoDoFio, chaveObra, corDaObra, proximoNumero, type FiosPorObra, cabecalho, cartoesDasObras, pavilhoesDaAula, type NumeroObra, type PavilhaoNaApostila } from "../obrasApostila";
@@ -79,12 +79,19 @@ export default function Leitor({ arquivo, titulo, carregar, onAbrirFora, onFecha
     if (!a) { window.alert("Essa apostila não está mais na biblioteca."); return; }
     setPilha((l) => [...l, { arquivo: a, titulo: tituloDoPdf(a), pagina }]);
   }
+  /** Andou para a sala de outra aula na galeria: a apostila troca no lugar (sem empilhar; "Voltar" volta à primeira). */
+  async function trocar(arquivoId: number) {
+    if (arquivoId === (topo?.arquivo ?? arquivo).id) return;
+    if (arquivoId === arquivo.id) { setPilha([]); setPaginaBase(1); return; }
+    const a = await pdfPorId(arquivoId);
+    if (a) setPilha((l) => [...l.slice(0, -1), { arquivo: a, titulo: tituloDoPdf(a), pagina: 1 }]);
+  }
   const anterior = pilha.length > 1 ? pilha[pilha.length - 2].titulo : pilha.length ? titulo : null;
   return topo
     ? <LeitorPdf key={`${topo.arquivo.id}-${pilha.length}`} arquivo={topo.arquivo} titulo={topo.titulo} carregar={carregarOutra} paginaInicial={topo.pagina}
-        paineisIniciais={paineisIniciais} onAbrirFora={onAbrirFora} onFechar={onFechar} onAbrir={abrir} voltarPara={anterior} onVoltar={() => setPilha((l) => l.slice(0, -1))} />
+        paineisIniciais={paineisIniciais} onAbrirFora={onAbrirFora} onFechar={onFechar} onAbrir={abrir} onTrocar={trocar} voltarPara={anterior} onVoltar={() => setPilha((l) => l.slice(0, -1))} />
     : <LeitorPdf key={arquivo.id} arquivo={arquivo} titulo={titulo} carregar={carregar} paginaInicial={paginaBase}
-        paineisIniciais={paineisIniciais} onAbrirFora={onAbrirFora} onFechar={onFechar} onAbrir={abrir} voltarPara={null} onVoltar={() => {}} />;
+        paineisIniciais={paineisIniciais} onAbrirFora={onAbrirFora} onFechar={onFechar} onAbrir={abrir} onTrocar={trocar} voltarPara={null} onVoltar={() => {}} />;
 }
 
 const tituloDoPdf = (a: PdfDaBiblioteca) => [a.materia, a.curso, a.aula != null ? `Aula ${a.aula}` : null, a.titulo].filter(Boolean).join(" · ");
@@ -104,7 +111,8 @@ async function obrasDaAula(item: { materia: string; curso?: string | null; aula?
   return out;
 }
 
-function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, onAbrirFora, onFechar, onAbrir, voltarPara, onVoltar }: {
+function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, onAbrirFora, onFechar, onAbrir, onTrocar, voltarPara, onVoltar }: {
+  onTrocar: (arquivoId: number) => void;
   arquivo: Arquivo;
   titulo: string;
   carregar: () => Promise<ArrayBuffer>;
@@ -523,8 +531,9 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
       {/* A galeria fica fora da rolagem: o zoom aumenta só a apostila, e a maquete continua do mesmo tamanho, sempre à vista. */}
       {doc && temGaleria(materia, curso) && <div className="relative hidden w-[46%] shrink-0 lg:block xl:w-[52%]">
         {/* a galeria por dentro: anda-se nela (a maquete antiga foi retirada) */}
-        <GaleriaPorDentro salas={salasCurso.length ? salasCurso.map((x) => ({ titulo: x.titulo, obras: x.obras ? x.obras.map((o) => ({ ...o, numeros: fios[o.chave] ?? [] })) : corredor, atual: x.id === arquivo.item_id, arvore: x.arvore, estilo: x.estilo })) : [{ titulo: titulo, obras: corredor, atual: true, estilo: /empresarial/i.test(materia ?? "") ? salaEmpresarial(curso, aulaAtual) : undefined }]}
-          afixar={ferramenta.tipo === "numero" && !!afixando} onAfixar={afixar} onMudarNumero={mudarNumero} onTirarNumero={tirarFio} onMoverNumero={moverNumero} focar={focarNumero} />
+        <GaleriaPorDentro salas={salasCurso.length ? salasCurso.map((x) => ({ id: x.id, titulo: x.titulo, obras: x.obras ? x.obras.map((o) => ({ ...o, numeros: fios[o.chave] ?? [] })) : corredor, atual: x.id === arquivo.item_id, arvore: x.arvore, estilo: x.estilo })) : [{ titulo: titulo, obras: corredor, atual: true, estilo: /empresarial/i.test(materia ?? "") ? salaEmpresarial(curso, aulaAtual) : undefined }]}
+          afixar={ferramenta.tipo === "numero" && !!afixando} onAfixar={afixar} onMudarNumero={mudarNumero} onTirarNumero={tirarFio} onMoverNumero={moverNumero} focar={focarNumero}
+          onEntrarSala={(sa) => { if (sa.id != null) apostilaDaAula(sa.id).then((id) => { if (id != null) onTrocar(id); }).catch(() => {}); }} />
       </div>}
       {doc && <Fios raiz={area} fios={fios} arquivo={arquivo.arquivo} />}
       </div>

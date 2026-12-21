@@ -250,3 +250,4 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - (21/12) Salas de EMPRESARIAL seguem a ordem do curso: Intensivo I (aulas 1 a 8) e depois Intensivo II. A sala "onda" (com Os Síndicos, na parede) é a do Intensivo II, aula 1. Essas salas são exclusivas de Empresarial.
 - (21/12) Ao abrir cada apostila, a galeria vai DIRETO para a sala daquela aula.
 - (21/12) Sala dos recortes (Empresarial, Int. I aula 3): janela do chão ao teto no fundo do nicho, com céu de nuvens claro atrás.
+- (21/12) REGRA: a apostila ao lado ACOMPANHA a sala. Abriu uma apostila → vai direto à sala dela. Andou para outra sala (já no piso dela, fora da escada) → a apostila ao lado troca para a aula daquela sala (sem empilhar; "Voltar" leva à primeira). Vale para todas as galerias.
