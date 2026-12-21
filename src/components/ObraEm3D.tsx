@@ -7,9 +7,15 @@ import { GLTFLoader, type GLTF } from "three/examples/jsm/loaders/GLTFLoader.js"
 import { MeshoptDecoder } from "three/examples/jsm/libs/meshopt_decoder.module.js";
 import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
 import { Maximize2, Minimize2 } from "lucide-react";
+import { montarCavalete, vestirQuadro } from "../molduras";
+import { QuadroDoNumero } from "./QuadroDoNumero";
 
 export interface NumeroNaObra { n: number; p: [number, number, number]; texto?: string; tam?: number }
-interface Extras { numeros?: NumeroNaObra[]; cor?: string; chave?: string }
+interface Extras {
+  numeros?: NumeroNaObra[]; cor?: string; chave?: string;
+  /** na obra aberta: mudar texto/tamanho, tirar e arrastar um número (tudo salva sozinho) */
+  onMudarNumero?: (n: number, muda: { texto?: string; tam?: number }) => void; onTirarNumero?: (n: number) => void; onMoverNumero?: (n: number, p: [number, number, number]) => void;
+}
 
 const cache = new Map<string, Promise<GLTF>>();
 export const carregar = (galeria: string) => {
@@ -17,10 +23,12 @@ export const carregar = (galeria: string) => {
   return cache.get(galeria)!;
 };
 
-function Cena({ galeria, obra, style, onAmpliar, grande, numeros = [], cor = "#c0392b", chave }: { galeria: string; obra: string; style: React.CSSProperties; onAmpliar: () => void; grande: boolean } & Extras) {
+function Cena({ galeria, obra, style, onAmpliar, grande, numeros = [], cor = "#c0392b", chave, onMudarNumero, onTirarNumero, onMoverNumero }: { galeria: string; obra: string; style: React.CSSProperties; onAmpliar: () => void; grande: boolean } & Extras) {
   const caixa = useRef<HTMLDivElement>(null);
   const rotulos = useRef<(HTMLDivElement | null)[]>([]);
   const nums = useRef(numeros); nums.current = numeros;
+  const arrasta = useRef<number | null>(null); // número sendo arrastado para outro ponto da obra
+  const moverCb = useRef(onMoverNumero); moverCb.current = onMoverNumero;
   const [estado, setEstado] = useState<"carregando" | "pronto" | "sem">("carregando");
   useEffect(() => {
     const el = caixa.current!;
@@ -49,39 +57,44 @@ function Cena({ galeria, obra, style, onAmpliar, grande, numeros = [], cor = "#c
     let vivo = true, quadro = 0;
     let obraGrupo: THREE.Group | null = null;
 
-    carregar(galeria).then((g) => {
+    carregar(galeria).then(async (g) => {
       if (!vivo) return;
-      const pecas: THREE.Object3D[] = [];
-      g.scene.updateMatrixWorld(true);
-      g.scene.traverse((o) => { if (new RegExp(`^sculpture\\.?${obra}(?!\\d)`).test(o.name) && !pecas.some((p) => o.parent && isAncestral(p, o))) pecas.push(o); });
-      if (!pecas.length) { setEstado("sem"); return; }
-      const grupo = new THREE.Group();
-      for (const p of pecas) {
-        const c = p.clone(true);
-        c.applyMatrix4(p.parent ? p.parent.matrixWorld : new THREE.Matrix4());
-        c.traverse((m) => { const ms = m as THREE.Mesh; if (ms.isMesh) { ms.castShadow = true; ms.receiveShadow = true; } });
-        grupo.add(c);
+      const { grupo, vazio, giro: giro0 } = pecasDaObra(g, obra);
+      if (vazio) { setEstado("sem"); return; }
+      grupo.traverse((m) => { const ms = m as THREE.Mesh; if (ms.isMesh) { ms.castShadow = true; ms.receiveShadow = true; } });
+      // QUADRO: moldura escolhida pela pintura e, em pé no chão, um CAVALETE (o topo do quadro encosta na trava de cima)
+      const q = await vestirQuadro(grupo).catch(() => null);
+      if (!vivo) return;
+      let giro = giro0;
+      const base = new THREE.Group(); cena.add(base);
+      if (q) {
+        const { cavalete, base: alturaRegua, z, incl } = await montarCavalete(q.cavalete, q.altura);
+        if (!vivo) return;
+        // só o que aparece (a moldura simples escondida não conta)
+        grupo.updateMatrixWorld(true); const bb = new THREE.Box3();
+        grupo.traverseVisible((o) => { if ((o as THREE.Mesh).isMesh) bb.expandByObject(o); });
+        const c = bb.getCenter(new THREE.Vector3());
+        grupo.position.set(-c.x, -bb.min.y, -bb.min.z); // costas em z = 0, base em y = 0
+        const pose = new THREE.Group(); pose.add(grupo); pose.rotation.x = -incl; pose.position.set(0, alturaRegua, z + 0.02); // 2 cm de folga: a moldura não entra no cavalete
+        base.add(cavalete, pose); giro = 0;
+      } else {
+        const bb = new THREE.Box3().setFromObject(grupo), c = bb.getCenter(new THREE.Vector3());
+        grupo.position.set(-c.x, -bb.min.y, -c.z); base.add(grupo);
       }
-      // frente da obra: o lado oposto à placa (a placa fica na parede atrás da obra)
-      const bb0 = new THREE.Box3().setFromObject(grupo).getCenter(new THREE.Vector3());
-      const placa = g.scene.getObjectByName(`placa_obra_${obra}`);
-      const frente = placa ? bb0.clone().sub(new THREE.Box3().setFromObject(placa).getCenter(new THREE.Vector3())).setY(0) : new THREE.Vector3(0, 0, 1);
-      if (frente.lengthSq() < 1e-6) frente.set(0, 0, 1);
-      const giro = Math.atan2(frente.x, frente.z);
-      const bb = new THREE.Box3().setFromObject(grupo), tam = bb.getSize(new THREE.Vector3()), centro = bb.getCenter(new THREE.Vector3());
-      grupo.position.set(-centro.x, -bb.min.y, -centro.z);
-      cena.add(grupo); obraGrupo = grupo;
-      const h = tam.y, raio = Math.max(tam.x, tam.y, tam.z);
+      obraGrupo = grupo;
+      const tudo = new THREE.Box3().setFromObject(base), tam = tudo.getSize(new THREE.Vector3());
+      const foco = new THREE.Box3().setFromObject(grupo).getCenter(new THREE.Vector3()); // o meio da obra (no cavalete: o quadro)
+      const h = tam.y, raio = Math.max(tam.x, tam.y, tam.z), raioObra = q ? Math.max(q.altura * 1.15, raio * 0.55) : raio;
       // holofote no alto, à frente da obra, apontado para o meio dela
       holofote.position.set(Math.sin(giro + 0.4) * raio * 1.5, h + raio * 1.6, Math.cos(giro + 0.4) * raio * 1.5);
-      holofote.target.position.set(0, h * 0.55, 0);
+      holofote.target.position.copy(foco);
       holofote.distance = raio * 8;
       holofote.intensity = 40 * raio * raio;
       contra.position.set(-Math.sin(giro) * raio * 1.5, h, -Math.cos(giro) * raio * 1.5);
-      ctl.target.set(0, h * 0.5, 0);
+      ctl.target.copy(foco);
       // vista de três quartos: como quem anda pelo corredor e olha a obra na parede
       const ang = grande ? 0 : 0.6; // aberta: de frente
-      cam.position.set(Math.sin(giro + ang) * raio * 2.2, h * 0.65, Math.cos(giro + ang) * raio * 2.2);
+      cam.position.set(foco.x + Math.sin(giro + ang) * raioObra * 2.2, q ? foco.y : h * 0.65, foco.z + Math.cos(giro + ang) * raioObra * 2.2);
       ctl.minDistance = raio * 0.05; ctl.maxDistance = raio * 12;
       ctl.update();
       setEstado("pronto");
@@ -89,21 +102,36 @@ function Cena({ galeria, obra, style, onAmpliar, grande, numeros = [], cor = "#c
 
     const ajustar = () => { const w = el.clientWidth, hh = el.clientHeight; r.setSize(w, hh, false); cam.aspect = w / Math.max(1, hh); cam.updateProjectionMatrix(); };
     const ro = new ResizeObserver(ajustar); ro.observe(el); ajustar();
+    // arrastar um número: segue o ponteiro sobre a obra e salva sozinho ao soltar
+    const ray = new THREE.Raycaster(); let solto: [number, number, number] | null = null;
+    const narrasta = (e: PointerEvent) => {
+      const i = arrasta.current; if (i === null || !obraGrupo) return;
+      const b = r.domElement.getBoundingClientRect();
+      ray.setFromCamera(new THREE.Vector2(((e.clientX - b.left) / b.width) * 2 - 1, -((e.clientY - b.top) / b.height) * 2 + 1), cam);
+      const hit = ray.intersectObject(obraGrupo, true)[0]; if (!hit) return;
+      const l = obraGrupo.worldToLocal(hit.point.clone()); solto = [l.x, l.y, l.z];
+      const nn = nums.current[i]; if (nn) nn.p = solto;
+    };
+    const nsolta = () => { const i = arrasta.current; if (i === null) return; arrasta.current = null; ctl.enabled = grande; const nn = nums.current[i]; if (solto && nn) moverCb.current?.(nn.n, solto); solto = null; };
+    window.addEventListener("pointermove", narrasta); window.addEventListener("pointerup", nsolta);
     const v = new THREE.Vector3();
     const girar = () => {
       quadro = requestAnimationFrame(girar); ctl.update(); r.render(cena, cam);
-      // números presos na peça: acompanham a câmera
+      // números presos na peça: acompanham a câmera; o quadro (caixa) de cada um ao lado (só na obra aberta)
       const w = el.clientWidth, hh = el.clientHeight;
       nums.current.forEach((nn, i) => {
         const d = rotulos.current[i]; if (!d) return;
         if (!obraGrupo) { d.style.display = "none"; return; }
         v.set(...nn.p); obraGrupo.localToWorld(v); v.project(cam);
-        d.style.display = v.z < 1 ? "grid" : "none";
-        d.style.transform = `translate(${(v.x * 0.5 + 0.5) * w - 9}px, ${(-v.y * 0.5 + 0.5) * hh - 9}px)`;
+        d.style.display = v.z < 1 ? "block" : "none";
+        const x = (v.x * 0.5 + 0.5) * w, y = (-v.y * 0.5 + 0.5) * hh;
+        d.style.transform = `translate(${x}px, ${y}px)`;
+        const c = d.lastElementChild as HTMLElement | null;
+        if (grande && c && c !== d.firstElementChild) { const dir = x < w - 420; c.style.left = dir ? "14px" : ""; c.style.right = dir ? "" : "14px"; c.style.top = `${Math.min(-12, hh - y - c.offsetHeight - 8)}px`; }
       });
     };
     girar();
-    return () => { vivo = false; cancelAnimationFrame(quadro); ro.disconnect(); ctl.dispose(); r.dispose(); r.domElement.remove(); };
+    return () => { vivo = false; cancelAnimationFrame(quadro); ro.disconnect(); ctl.dispose(); r.dispose(); r.domElement.remove(); window.removeEventListener("pointermove", narrasta); window.removeEventListener("pointerup", nsolta); };
   }, [galeria, obra, grande]);
 
   return (
@@ -116,9 +144,15 @@ function Cena({ galeria, obra, style, onAmpliar, grande, numeros = [], cor = "#c
         </div>
       )}
       {numeros.map((nn, i) => (
-        <div key={nn.n} ref={(d) => { rotulos.current[i] = d; }} data-fio-num={!grande && chave ? `${chave}|${nn.n}` : undefined}
-          className="pointer-events-none absolute left-0 top-0 z-10 h-[18px] w-[18px] place-items-center rounded-full border border-white/80 text-[10.5px] font-bold text-white shadow"
-          style={{ background: cor, display: "none" }}>{nn.n}</div>
+        <div key={nn.n} ref={(d) => { rotulos.current[i] = d; }} className="group absolute left-0 top-0 z-10" style={{ display: "none" }}>
+          <div data-fio-num={!grande && chave ? `${chave}|${nn.n}` : undefined} title={grande ? "Arraste para mudar o número de lugar na obra" : undefined}
+            onPointerDown={grande ? (e) => { e.stopPropagation(); e.preventDefault(); arrasta.current = i; } : undefined}
+            className={`absolute -left-[9px] -top-[9px] grid h-[18px] w-[18px] place-items-center rounded-full border border-white/80 text-[10.5px] font-bold text-white shadow ${grande ? "cursor-grab touch-none active:cursor-grabbing" : "pointer-events-none"}`}
+            style={{ background: cor }}>{nn.n}</div>
+          {grande && <QuadroDoNumero n={nn.n} cor={cor} texto={nn.texto ?? ""} tam={nn.tam ?? 14.5}
+            onSalvar={(t) => onMudarNumero?.(nn.n, { texto: t })} onTam={(t) => onMudarNumero?.(nn.n, { tam: t })}
+            onTirar={onTirarNumero && (() => { if (confirm(`Tirar o número ${nn.n} desta obra?`)) onTirarNumero(nn.n); })} />}
+        </div>
       ))}
       <button onClick={(e) => { e.stopPropagation(); onAmpliar(); }} title={grande ? "Fechar" : "Ampliar"} className="absolute right-1.5 top-1.5 z-10 rounded bg-black/50 p-1 text-white/80 hover:text-white">
         {grande ? <Minimize2 size={14} /> : <Maximize2 size={14} />}

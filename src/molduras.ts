@@ -1,0 +1,169 @@
+// Molduras e cavaletes dos quadros (modelos do usuário, em public/galerias/molduras e public/galerias/cavaletes).
+// As molduras ficam VAZIAS (sem a pintura e sem o vidro que vieram com elas): cada quadro novo ganha uma, escolhida
+// pela cor e pelo estilo da pintura, e a moldura se ajusta ao tamanho dele sem esticar os cantos (só os lados retos crescem).
+import * as THREE from "three";
+import { GLTFLoader, type GLTF } from "three/examples/jsm/loaders/GLTFLoader.js";
+
+type Eixo = "z" | "y" | "-x";
+export interface Moldura {
+  id: string; nome: string;
+  /** frente da moldura no .glb (a pintura olha para esse lado) */
+  frente: Eixo;
+  /** abertura (onde fica a pintura) nas coordenadas do .glb: mínimo e máximo */
+  abertura: [[number, number, number], [number, number, number]];
+  /** o tipo de pintura que combina: luz (0 escuro…1 claro), cor viva (0…1), calor (vermelho−azul) */
+  luz: number; viva: number; calor: number;
+  cavalete: "madeira" | "branco";
+}
+
+export const MOLDURAS: Moldura[] = [
+  { id: "vitoriana", nome: "Dourada vitoriana", frente: "z", abertura: [[-2.139, -1.151, -0.006], [-1.296, -0.592, 0.002]], luz: 0.28, viva: 0.4, calor: 0.14, cavalete: "madeira" },
+  { id: "dourada-1520", nome: "Dourada entalhada", frente: "z", abertura: [[-0.085, -0.113, 0.0], [0.085, 0.116, 0.0]], luz: 0.3, viva: 0.32, calor: 0.1, cavalete: "madeira" },
+  { id: "art-nouveau", nome: "Art Nouveau dourada", frente: "y", abertura: [[-0.11, 0, -0.131], [0.11, 0, 0.131]], luz: 0.5, viva: 0.5, calor: 0.04, cavalete: "madeira" },
+  { id: "madeira-stanczyk", nome: "Madeira rústica", frente: "-x", abertura: [[0, -110.101, -150.137], [0, 110.101, 150.137]], luz: 0.38, viva: 0.42, calor: 0.18, cavalete: "madeira" },
+  { id: "classica", nome: "Madeira escura com passe-partout", frente: "z", abertura: [[-0.181, -0.206, 0.004], [0.21, 0.185, 0.004]], luz: 0.42, viva: 0.18, calor: 0.0, cavalete: "madeira" },
+  { id: "carvalho", nome: "Carvalho claro", frente: "z", abertura: [[-3.166, 0.178, -2.522], [-2.566, 0.978, -2.522]], luz: 0.62, viva: 0.3, calor: 0.06, cavalete: "madeira" },
+  { id: "branca-vintage", nome: "Branca fina", frente: "z", abertura: [[-23.606, 66.488, 0.559], [23.606, 133.54, 0.559]], luz: 0.75, viva: 0.25, calor: 0.0, cavalete: "branco" },
+  { id: "preta-fina", nome: "Preta fina", frente: "y", abertura: [[-2.295, 0.013, -0.869], [2.295, 0.013, 0.869]], luz: 0.55, viva: 0.6, calor: -0.05, cavalete: "branco" },
+  { id: "colecao-retrato", nome: "Cinza moderna (em pé)", frente: "z", abertura: [[-0.381, -0.553, -1.668], [0.382, 0.552, -1.668]], luz: 0.5, viva: 0.5, calor: -0.1, cavalete: "branco" },
+  { id: "colecao-paisagem", nome: "Cinza moderna (deitada)", frente: "z", abertura: [[0.761, -0.262, -1.689], [1.576, 0.264, -1.689]], luz: 0.5, viva: 0.45, calor: -0.08, cavalete: "branco" },
+  { id: "colecao-pequena", nome: "Cinza moderna (pequena)", frente: "z", abertura: [[-1.192, -0.266, -1.685], [-0.76, 0.266, -1.685]], luz: 0.55, viva: 0.4, calor: -0.06, cavalete: "branco" },
+];
+// guardada mas fora da escolha: public/galerias/molduras/larga.glb (a pintura vem colada na moldura, numa peça só)
+
+/** Cor média da pintura: luz, cor viva e calor (lidos numa miniatura da imagem). */
+export function tomDaPintura(img: CanvasImageSource & { width: number; height: number }) {
+  const cv = document.createElement("canvas"); cv.width = cv.height = 32; const cx = cv.getContext("2d", { willReadFrequently: true })!;
+  cx.drawImage(img, 0, 0, 32, 32); const d = cx.getImageData(0, 0, 32, 32).data;
+  let luz = 0, viva = 0, calor = 0; const n = d.length / 4;
+  for (let i = 0; i < d.length; i += 4) {
+    const r = d[i] / 255, g = d[i + 1] / 255, b = d[i + 2] / 255, mx = Math.max(r, g, b), mn = Math.min(r, g, b);
+    luz += 0.2126 * r + 0.7152 * g + 0.0722 * b; viva += mx ? (mx - mn) / mx : 0; calor += r - b;
+  }
+  return { luz: luz / n, viva: viva / n, calor: calor / n };
+}
+
+/** Proporção da abertura (largura/altura) já de frente; se a moldura for "em pé" e o quadro "deitado" (ou o contrário),
+ *  ela é girada 90° (os cantos são iguais), para nunca esticar demais. */
+function razaoDa(m: Moldura) {
+  const gira = paraFrente(m.frente), a0 = new THREE.Vector3(...m.abertura[0]).applyMatrix4(gira), a1 = new THREE.Vector3(...m.abertura[1]).applyMatrix4(gira);
+  return Math.abs(a1.x - a0.x) / Math.abs(a1.y - a0.y);
+}
+const esticoDe = (m: Moldura, razao: number) => { let rm = razaoDa(m); if ((rm > 1) !== (razao > 1)) rm = 1 / rm; return Math.max(rm / razao, razao / rm) - 1; };
+
+/** A moldura que mais combina com a pintura: cor e estilo parecidos E formato parecido (esticar muito fica feio:
+ *  quem precisaria esticar mais de 35% perde a vez). As já usadas por obras vizinhas perdem um pouco, para variar. */
+export function escolherMoldura(tom: { luz: number; viva: number; calor: number }, razao = 1.4, evitar: string[] = []) {
+  let melhor = MOLDURAS[0], nota = Infinity;
+  for (const m of MOLDURAS) {
+    const e = esticoDe(m, razao);
+    const d = (m.luz - tom.luz) ** 2 * 2 + (m.viva - tom.viva) ** 2 + (m.calor - tom.calor) ** 2 * 3 + 0.15 * e * e + (e > 0.35 ? 1 : 0) + (evitar.includes(m.id) ? 0.02 : 0);
+    if (d < nota) { nota = d; melhor = m; }
+  }
+  return melhor;
+}
+
+const cache = new Map<string, Promise<GLTF>>();
+const carregarGlb = (url: string) => { if (!cache.has(url)) cache.set(url, new GLTFLoader().loadAsync(url)); return cache.get(url)!; };
+
+/** Gira o que olhava para `frente` para olhar para +Z. */
+function paraFrente(frente: Eixo) { return paraFrente0(frente); }
+const paraFrente0 = (frente: Eixo) => new THREE.Matrix4().makeRotationX(frente === "y" ? Math.PI / 2 : 0).premultiply(new THREE.Matrix4().makeRotationY(frente === "-x" ? Math.PI / 2 : 0));
+
+/** Moldura pronta para uma pintura de largura W e altura H (m), com a abertura centrada na origem e a frente em +Z
+ *  (a pintura fica em z = 0). Escala pela menor folga e estica só os lados retos: os cantos ficam como no modelo. */
+export async function montarMoldura(m: Moldura, W: number, H: number) {
+  const g = await carregarGlb(`/galerias/molduras/${m.id}.glb`);
+  g.scene.updateMatrixWorld(true);
+  const gira = paraFrente(m.frente);
+  if ((razaoDa(m) > 1) !== (W / H > 1)) gira.premultiply(new THREE.Matrix4().makeRotationZ(Math.PI / 2)); // em pé ↔ deitada
+  const a0 = new THREE.Vector3(...m.abertura[0]).applyMatrix4(gira), a1 = new THREE.Vector3(...m.abertura[1]).applyMatrix4(gira);
+  const ab = new THREE.Box3().setFromPoints([a0, a1]), c = ab.getCenter(new THREE.Vector3()), meia = ab.getSize(new THREE.Vector3()).multiplyScalar(0.5);
+  const s = Math.min(W / 2 / meia.x, H / 2 / meia.y), dx = W / 2 - s * meia.x, dy = H / 2 - s * meia.y;
+  const grupo = new THREE.Group(); grupo.name = `moldura.${m.id}`;
+  g.scene.traverse((o) => {
+    const ms = o as THREE.Mesh; if (!ms.isMesh) return;
+    let geo = ms.geometry.clone(); geo.applyMatrix4(new THREE.Matrix4().multiplyMatrices(gira, ms.matrixWorld));
+    geo = semMiolo(geo, c, meia);
+    const p = geo.getAttribute("position") as THREE.BufferAttribute;
+    for (let i = 0; i < p.count; i++) {
+      const x = (p.getX(i) - c.x) * s, y = (p.getY(i) - c.y) * s, z = (p.getZ(i) - c.z) * s;
+      p.setXYZ(i, x + Math.sign(x) * dx, y + Math.sign(y) * dy, z);
+    }
+    p.needsUpdate = true; geo.computeBoundingBox(); geo.computeBoundingSphere();
+    const nova = new THREE.Mesh(geo, ms.material); nova.name = "moldura"; nova.castShadow = nova.receiveShadow = true; grupo.add(nova);
+  });
+  // FUNDO em toda moldura (pedido do usuário): placa lisa atrás da pintura, do tamanho da moldura; nunca fica oca
+  const caixa = new THREE.Box3().setFromObject(grupo), t = caixa.getSize(new THREE.Vector3()), cc = caixa.getCenter(new THREE.Vector3());
+  // da MESMA COR da moldura (média da textura dela, ou a cor do material)
+  const corFundo = corDaMoldura(grupo.children.find((o) => (o as THREE.Mesh).isMesh) as THREE.Mesh | undefined);
+  const fundo = new THREE.Mesh(new THREE.PlaneGeometry(t.x * 0.98, t.y * 0.98), new THREE.MeshStandardMaterial({ color: corFundo, roughness: 0.85, side: THREE.DoubleSide }));
+  fundo.position.set(cc.x, cc.y, -0.004); fundo.name = "moldura.fundo"; fundo.receiveShadow = true; grupo.add(fundo);
+  return grupo;
+}
+
+/** Tira restos da pintura original: triângulo com os 3 cantos dentro da abertura (com 3% de folga) sai. */
+function semMiolo(geo: THREE.BufferGeometry, c: THREE.Vector3, meia: THREE.Vector3) {
+  const g = geo.index ? geo.toNonIndexed() : geo, p = g.getAttribute("position") as THREE.BufferAttribute;
+  const mx = meia.x * 0.97, my = meia.y * 0.97, dentro = (i: number) => Math.abs(p.getX(i) - c.x) < mx && Math.abs(p.getY(i) - c.y) < my;
+  const ficam: number[] = [];
+  for (let t = 0; t < p.count; t += 3) if (!(dentro(t) && dentro(t + 1) && dentro(t + 2))) ficam.push(t);
+  if (ficam.length * 3 === p.count) return g;
+  const nova = new THREE.BufferGeometry();
+  for (const [nome, at] of Object.entries(g.attributes)) {
+    const a = at as THREE.BufferAttribute, k = a.itemSize, arr = new (a.array.constructor as Float32ArrayConstructor)(ficam.length * 3 * k);
+    ficam.forEach((t, j) => { for (let v = 0; v < 3; v++) for (let e = 0; e < k; e++) arr[(j * 3 + v) * k + e] = a.getComponent(t + v, e); });
+    nova.setAttribute(nome, new THREE.BufferAttribute(arr, k, a.normalized));
+  }
+  return nova;
+}
+
+/** Cor média da moldura: a textura dela lida numa miniatura (vezes a cor do material). */
+function corDaMoldura(ms?: THREE.Mesh) {
+  const cor = new THREE.Color(0x3a332c); if (!ms) return cor;
+  const mt = ([] as THREE.Material[]).concat(ms.material)[0] as THREE.MeshStandardMaterial;
+  cor.copy(mt.color ?? cor);
+  const img = mt.map?.image as (CanvasImageSource & { width: number; height: number }) | undefined;
+  if (img?.width) {
+    const cv = document.createElement("canvas"); cv.width = cv.height = 16; const cx = cv.getContext("2d", { willReadFrequently: true })!;
+    cx.drawImage(img, 0, 0, 16, 16); const d = cx.getImageData(0, 0, 16, 16).data; let r = 0, g = 0, b = 0;
+    for (let i = 0; i < d.length; i += 4) { r += d[i]; g += d[i + 1]; b += d[i + 2]; }
+    const n = (d.length / 4) * 255; cor.multiply(new THREE.Color().setRGB(r / n, g / n, b / n, THREE.SRGBColorSpace));
+  }
+  return cor;
+}
+
+/** Cavaletes: a régua de baixo apoia o quadro e o TOPO DO QUADRO encosta na trava de cima (regra do usuário).
+ *  Medidas no .glb: altura da régua, altura da trava, profundidade onde o quadro apoia, centro em x e inclinação. */
+const CAVALETES = {
+  madeira: { url: "/galerias/cavaletes/standee.glb", regua: 5.414, trava: 10.489, zApoio: 2.16, x: 0.084, incl: Math.atan2(0.93, 5.08), esconder: /White_Board/ },
+  branco: { url: "/galerias/cavaletes/simples.glb", regua: 2.489, trava: 5.061, zApoio: 0.05, x: -1.0, incl: Math.atan2(0.25, 3.0), esconder: null as RegExp | null },
+};
+/** Cavalete na medida do quadro (altura Hq, já com moldura): devolve o cavalete e onde o quadro vai (altura da base, z e inclinação). */
+export async function montarCavalete(tipo: keyof typeof CAVALETES, Hq: number) {
+  const cv = CAVALETES[tipo], g = await carregarGlb(cv.url), k = (Hq * Math.cos(cv.incl)) / (cv.trava - cv.regua); // o quadro vai inclinado: a altura em pé é H·cos
+  const c = g.scene.clone(true); c.traverse((o) => { const ms = o as THREE.Mesh; if (!ms.isMesh) return;
+    const mt = ([] as THREE.Material[]).concat(ms.material)[0]; if (cv.esconder && (cv.esconder.test(o.name) || cv.esconder.test(mt?.name ?? ""))) ms.visible = false; ms.castShadow = ms.receiveShadow = true; });
+  const grupo = new THREE.Group(); grupo.add(c); c.scale.setScalar(k); c.position.x = -cv.x * k; grupo.name = "cavalete";
+  return { cavalete: grupo, base: cv.regua * k, z: cv.zApoio * k, incl: cv.incl };
+}
+
+/** Quadro feito por scripts/quadro-glb.py (nós "…tela", "…moldura", "…filete"): troca a moldura simples pela moldura
+ *  escolhida (cor e estilo da pintura, formato parecido) e guarda em grupo.userData.quadro o cavalete e a altura total. */
+export async function vestirQuadro(grupo: THREE.Object3D, evitar: string[] = []) {
+  let tela: THREE.Mesh | null = null; const simples: THREE.Object3D[] = [];
+  grupo.traverse((o) => { if (/tela$/.test(o.name) && (o as THREE.Mesh).isMesh) tela = o as THREE.Mesh; if (/(moldura|filete)$/.test(o.name)) simples.push(o); });
+  const t = tela as THREE.Mesh | null;
+  if (!t || !simples.some((o) => /filete$/.test(o.name))) return null; // não é quadro nosso (ex.: os de Constitucional já têm moldura)
+  if (t.userData.vestido) return grupo.userData.quadro as { moldura: string; cavalete: "madeira" | "branco"; altura: number };
+  t.geometry.computeBoundingBox(); const tam = t.geometry.boundingBox!.getSize(new THREE.Vector3()), W = tam.x, H = tam.y;
+  const img = (t.material as THREE.MeshStandardMaterial).map?.image as (CanvasImageSource & { width: number; height: number }) | undefined;
+  const tom = img?.width ? tomDaPintura(img) : { luz: 0.4, viva: 0.3, calor: 0.05 };
+  const m = escolherMoldura(tom, W / H, evitar);
+  const mold = await montarMoldura(m, W, H);
+  const altura = new THREE.Box3().setFromObject(mold).getSize(new THREE.Vector3()).y; // antes de pendurar: medida própria
+  for (const o of simples) o.visible = false;
+  t.add(mold); t.userData.vestido = true;
+  grupo.userData.quadro = { moldura: m.id, cavalete: m.cavalete, altura };
+  return grupo.userData.quadro as { moldura: string; cavalete: "madeira" | "branco"; altura: number };
+}

@@ -41,3 +41,12 @@ describe("texto do quadro do número", () => {
   it("marca já gravada continua", () => { expect(limparTextoNumero('<mark data-c="rosa" style="background:#fbcfe8">x</mark>')).toBe('<mark data-c="rosa" style="background:#fbcfe8">x</mark>'); });
   it("sem atributos perigosos", () => { expect(limparTextoNumero('<b onclick="x()">oi</b><img src=x onerror=y>')).toBe("oi"); });
 });
+
+describe("corDaObra", () => {
+  it("obras diferentes da mesma galeria têm cores diferentes; a mesma obra, sempre a mesma", () => {
+    const g = "galerias/constitucional-1";
+    const cores = ["100", "200", "300", "400", "600", "700", "820", "900"].map((o) => corDaObra(`${g}#${o}`));
+    expect(new Set(cores).size).toBe(cores.length);
+    expect(corDaObra(`${g}#200`)).toBe(corDaObra(`${g}#200`));
+  });
+});

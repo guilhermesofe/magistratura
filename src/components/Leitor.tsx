@@ -4,7 +4,7 @@ import { createPortal } from "react-dom";
 import * as pdfjs from "pdfjs-dist";
 import type { PDFDocumentProxy } from "pdfjs-dist";
 import workerUrl from "pdfjs-dist/build/pdf.worker.min.mjs?url";
-import { ArrowLeft, Eraser, Eye, EyeOff, Library, Link2, Search, Tags, MoveUpRight, ExternalLink, Highlighter, Minus, Plus, StickyNote, Trash2, X } from "lucide-react";
+import { ArrowLeft, Eraser, Eye, EyeOff, Library, Link2, Search, MoveUpRight, ExternalLink, Highlighter, Minus, Plus, StickyNote, Trash2, X } from "lucide-react";
 import type { Arquivo, Marcacao, NotaPdf } from "../db";
 import { anotacoesDoItem, citacoesDe, registrarJurisNaApostila, excluirMarcacao, excluirNotaPdf, extrasDoItem, lerArquivo, listarMarcacoes, listarNotasPdf, listarPdfsDaBiblioteca, pdfPorId, salvarMarcacao, salvarNotaPdf, type PdfDaBiblioteca } from "../db";
 import { aulasDoCurso, itemFilaPorId, lerPreferencia, salvarPreferencia } from "../db";
@@ -120,10 +120,9 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
   const [erro, setErro] = useState<string | null>(null);
   const [nivel, setNivel] = useState(2);
 
-  // Função de cada cor do marca-texto: o padrão pode ser renomeado na legenda
-  const [funcoes, setFuncoes] = useState<Record<string, string>>(() => lerLocal("leitor.funcoes", {}));
+  // Função de cada cor do marca-texto (a legenda para renomear saiu, a pedido do usuário; nomes já salvos continuam)
+  const [funcoes] = useState<Record<string, string>>(() => lerLocal("leitor.funcoes", {}));
   const funcao = (cor: string) => funcoes[cor]?.trim() || CORES[cor]?.funcao || "";
-  const [legenda, setLegenda] = useState(false);
   const [corSeta, setCorSeta] = useState<string>(() => lerLocal("leitor.corSeta", "vermelho"));
   // Anotações: sempre abertas sobre a página, ou só o ícone (preferência lembrada)
   const [notasVisiveis, setNotasVisiveis] = useState<boolean>(() => lerLocal("leitor.notasVisiveis", true));
@@ -182,6 +181,9 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
     }).catch(() => {});
   }, []);
   const guardarFios = (f: FiosPorObra) => { setFios(f); salvarPreferencia(CHAVE_FIOS, JSON.stringify(f)).catch(() => {}); };
+  // números mudados de lugar (na apostila: página/x/y; na obra: o ponto p) — salvam sozinhos
+  const moverFio = (chave: string, n: number, x: number, y: number) => mudarFios((f) => ({ ...f, [chave]: (f[chave] ?? []).map((v) => (v.n === n ? { ...v, x, y } : v)) }));
+  const moverNumero = (chave: string, n: number, p: [number, number, number]) => mudarFios((f) => ({ ...f, [chave]: (f[chave] ?? []).map((v) => (v.n === n ? { ...v, p } : v)) }));
   const tirarFio = (chave: string, n: number) => guardarFios({ ...fios, [chave]: (fios[chave] ?? []).filter((f) => f.n !== n) });
   // Número durante a leitura: clique no trecho da apostila e depois no ponto da obra, na galeria ao lado (fica preso na hora)
   const [afixando, setAfixando] = useState<{ pagina: number; x: number; y: number } | null>(null);
@@ -405,10 +407,6 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
                 style={{ background: c.fundo.replace(/[\d.]+\)$/, "0.9)") }} />
             );
           })}
-          <button onClick={() => setLegenda((v) => !v)} aria-label="Legenda das cores" title="Legenda: o que cada cor marca (dá para renomear)"
-            className={`grid h-6 w-6 place-items-center rounded ${legenda ? "bg-ink text-paper" : "text-ink-3 hover:text-ink"}`}>
-            <Tags size={13} />
-          </button>
           <button onClick={() => setFerramenta(ferramenta.tipo === "apagar" ? { tipo: "nenhuma" } : { tipo: "apagar" })}
             aria-label="Apagar marcação" title="Borracha: clique numa marcação para apagar"
             className={`grid h-6 w-6 place-items-center rounded ${ferramenta.tipo === "apagar" ? "bg-ink text-paper" : "text-ink-3 hover:text-ink"}`}>
@@ -457,18 +455,6 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
         </button>
       </div>
 
-      {legenda && (
-        <div className="flex flex-wrap items-center gap-x-4 gap-y-2 border-b border-line bg-paper px-5 py-2 text-[12px]">
-          <span className="text-ink-3">O que cada cor marca:</span>
-          {Object.entries(CORES).map(([id, c]) => (
-            <label key={id} className="flex items-center gap-1.5">
-              <span className="h-4 w-4 shrink-0 rounded-full" style={{ background: c.fundo.replace(/[\d.]+\)$/, "0.9)") }} />
-              <input value={funcoes[id] ?? c.funcao} onChange={(e) => { const f = { ...funcoes, [id]: e.target.value }; setFuncoes(f); gravarLocal("leitor.funcoes", f); }}
-                aria-label={`Função da cor ${c.nome}`} className="w-48 rounded border border-line bg-surface px-2 py-1 outline-none focus:border-brass" />
-            </label>
-          ))}
-        </div>
-      )}
       {citadaEm.length > 0 && (
         <div className="flex flex-wrap items-center gap-1.5 border-b border-line bg-paper px-5 py-1.5 text-[12px] text-ink-3">
           <Link2 size={13} /> <span>Citada em:</span>
@@ -523,7 +509,7 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
               <Pagina key={i} doc={doc} numero={i + 1} escala={escala} raiz={rolagem} onVisivel={setPagina}
                 marcas={marcas.filter((m) => m.pagina === i + 1)} ferramenta={ferramenta} onMarcar={marcar} onApagar={apagar}
                 notas={notas.filter((n) => n.pagina === i + 1)} onNota={gravarNota} onApagarNota={apagarNota}
-                obras3d={obras3d} fios={fios} arquivoNome={arquivo.arquivo} onTirarFio={tirarFio}
+                obras3d={obras3d} fios={fios} arquivoNome={arquivo.arquivo} onTirarFio={tirarFio} onMoverFio={moverFio}
                 pontoNumero={afixando?.pagina === i + 1 ? afixando : null} onPontoNumero={(x, y) => setAfixando({ pagina: i + 1, x, y })}
                 notasVisiveis={notasVisiveis} onCitar={(inserir) => setEscolhendo({ modo: "citar", inserir })} onAbrirCitacao={onAbrir} />
             ))}
@@ -534,7 +520,7 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
       {doc && temGaleria(materia, curso) && <div className="relative hidden w-[46%] shrink-0 lg:block xl:w-[52%]">
         {/* a galeria por dentro: anda-se nela (a maquete antiga foi retirada) */}
         <GaleriaPorDentro salas={salasCurso.length ? salasCurso.map((x) => ({ titulo: x.titulo, obras: x.obras ? x.obras.map((o) => ({ ...o, numeros: fios[o.chave] ?? [] })) : corredor, atual: x.id === arquivo.item_id, arvore: x.arvore, estilo: x.estilo })) : [{ titulo: titulo, obras: corredor, atual: true, estilo: /empresarial/i.test(materia ?? "") ? SALAS_EMPRESARIAL[0] : undefined }]}
-          afixar={ferramenta.tipo === "numero" && !!afixando} onAfixar={afixar} onMudarNumero={mudarNumero} onTirarNumero={tirarFio} focar={focarNumero} />
+          afixar={ferramenta.tipo === "numero" && !!afixando} onAfixar={afixar} onMudarNumero={mudarNumero} onTirarNumero={tirarFio} onMoverNumero={moverNumero} focar={focarNumero} />
       </div>}
       {doc && <Fios raiz={area} fios={fios} arquivo={arquivo.arquivo} />}
       </div>
@@ -546,10 +532,10 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
   );
 }
 
-function Pagina({ doc, numero, escala, raiz, onVisivel, marcas, ferramenta, onMarcar, onApagar, notas, onNota, onApagarNota, obras3d, fios, arquivoNome, onTirarFio, notasVisiveis, onCitar, onAbrirCitacao, pontoNumero, onPontoNumero }: {
+function Pagina({ doc, numero, escala, raiz, onVisivel, marcas, ferramenta, onMarcar, onApagar, notas, onNota, onApagarNota, obras3d, fios, arquivoNome, onTirarFio, onMoverFio, notasVisiveis, onCitar, onAbrirCitacao, pontoNumero, onPontoNumero }: {
   pontoNumero: { x: number; y: number } | null; onPontoNumero: (x: number, y: number) => void;
   obras3d: Record<string, { galeria: string; obra: string }>;
-  fios: FiosPorObra; arquivoNome: string; onTirarFio: (chave: string, n: number) => void;
+  fios: FiosPorObra; arquivoNome: string; onTirarFio: (chave: string, n: number) => void; onMoverFio: (chave: string, n: number, x: number, y: number) => void;
   doc: PDFDocumentProxy;
   numero: number;
   escala: number;
@@ -664,9 +650,16 @@ function Pagina({ doc, numero, escala, raiz, onVisivel, marcas, ferramenta, onMa
         onSalvar={(texto) => onNota({ ...n, texto })} onApagar={() => onApagarNota(n.id)} />)}
       {/* comentários: só o ícone sobre o trecho; o texto abre no clique (a margem direita é da galeria) */}
 {Object.entries(fios).flatMap(([ch, l]) => l.filter((f) => f.arquivo === arquivoNome && f.pagina === numero).map((f) => (
-        <button key={`${ch}|${f.n}`} data-fio-alvo={`${ch}|${f.n}`} title="Número da obra (clique para tirar)"
-          onPointerDown={(e) => e.stopPropagation()} onClick={() => { if (confirm(`Tirar o número ${f.n} desta obra?`)) onTirarFio(ch, f.n); }}
-          className="absolute z-20 grid h-[16px] w-[16px] -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-white text-[9.5px] font-bold text-white shadow"
+        <button key={`${ch}|${f.n}`} data-fio-alvo={`${ch}|${f.n}`} title="Número da obra: arraste para mudar de lugar · clique para tirar"
+          // arrastar muda o número de lugar na página (salva sozinho ao soltar); clique sem arrastar: tirar o número
+          onPointerDown={(e) => { e.stopPropagation(); e.preventDefault(); const bt = e.currentTarget, pg = bt.offsetParent as HTMLElement | null; if (!pg) return;
+            bt.setPointerCapture(e.pointerId); const x0 = e.clientX, y0 = e.clientY; let andou = false;
+            const pos = (ev: PointerEvent) => { const r = pg.getBoundingClientRect(); return { x: Math.min(1, Math.max(0, (ev.clientX - r.left) / r.width)), y: Math.min(1, Math.max(0, (ev.clientY - r.top) / r.height)) }; };
+            const mexe = (ev: PointerEvent) => { if (!andou && Math.hypot(ev.clientX - x0, ev.clientY - y0) < 4) return; andou = true; const p = pos(ev); bt.style.left = `${p.x * 100}%`; bt.style.top = `${p.y * 100}%`; };
+            const solta = (ev: PointerEvent) => { bt.removeEventListener("pointermove", mexe); bt.removeEventListener("pointerup", solta);
+              if (andou) { const p = pos(ev); onMoverFio(ch, f.n, p.x, p.y); } else if (confirm(`Tirar o número ${f.n} desta obra?`)) onTirarFio(ch, f.n); };
+            bt.addEventListener("pointermove", mexe); bt.addEventListener("pointerup", solta); }}
+          className="absolute z-20 grid h-[16px] w-[16px] -translate-x-1/2 -translate-y-1/2 cursor-grab touch-none place-items-center rounded-full border border-white text-[9.5px] font-bold text-white shadow active:cursor-grabbing"
           style={{ left: `${f.x * 100}%`, top: `${f.y * 100}%`, background: corDaObra(ch) }}>{f.n}</button>
       )))}
       {pontoNumero && (

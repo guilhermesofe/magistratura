@@ -241,3 +241,9 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - (21/12) Marbury fica sobre uma faixa de mármore branco bonito, com textura (veios), do chão ao teto.
 - (21/12) Árvore das salas de Constitucional: plantada num canteiro (base-arvore-1). As duas bases ficam guardadas para usar quando precisar.
 - (21/12) EMPRESARIAL tem galeria própria (Intensivo II). Sala da aula 1 = "onda" (render do usuário: curvas brancas, claraboia em S, luz quente, granilite escuro). Obra 1 = Os Síndicos (Rembrandt), em moldura, na parede. Quadro novo: scripts/quadro-glb.py.
+- (21/12) Ao abrir uma obra (tela cheia) aparecem os NÚMEROS e as CAIXAS dela. Números se arrastam para mudar de lugar, na obra e na apostila. Números da mesma obra têm a mesma cor; obras diferentes, cores diferentes.
+- (21/12) QUADROS: moldura escolhida sozinha pela cor e estilo da pintura (src/molduras.ts; modelos em public/galerias/molduras/, sem pintura nem vidro). Nunca esticar feio: só os lados retos esticam, cantos intactos; moldura em pé/deitada gira 90°. Toda moldura tem FUNDO da mesma cor dela.
+- (21/12) Na tela cheia o quadro fica num CAVALETE (madeira para molduras clássicas, branco para as modernas; modelos em public/galerias/cavaletes/). A trava de cima do cavalete ENCOSTA no topo do quadro; a régua de baixo apoia a base.
+- (21/12) Caixa do número mais larga (horizontal), letra do tamanho padrão. Tudo salva sozinho (texto, fonte, posição, moldura); não existe botão salvar.
+- (21/12) Domos de céu (public/galerias/salas/domos/) vão nas claraboias. Cada sala usa o domo que combina com a luz dela.
+- (21/12) Salas ligadas por um CORREDOR CURTO; a entrada dele é uma ESCADA no chão, no fim de cada sala.

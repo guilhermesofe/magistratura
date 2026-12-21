@@ -1,3 +1,7 @@
+# Passagem — Galerias (21/12, tarde)
+- Feito: molduras automáticas (`src/molduras.ts`, 11 modelos em `public/galerias/molduras/`), fundo na cor da moldura, cavalete na tela cheia com a trava encostando no topo (`public/galerias/cavaletes/`), números e caixas na tela cheia, arrastar números (obra e apostila, salva sozinho), cor por obra (12 cores), caixa do número 400 px, botão "Tags" removido do Leitor. Prévia: `docs/previa/cavalete-moldura.jpg`.
+- A fazer: 10 salas novas (renders do usuário) com escada no fim de cada sala + corredor curto; domos de céu nas claraboias.
+
 # Passagem — Pavilhão II (30/11)
 
 - Feito: pinturas recompostas com fotos de alta (Primavera, Verão, Outono, Inverno, Cibele) via `ferramentas/galeria/pinturas_compor.py`; `primavera.sh` e `outono.sh` refazem as duas.

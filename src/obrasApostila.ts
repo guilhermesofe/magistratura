@@ -44,12 +44,16 @@ export type FiosPorObra = Record<string, FioObra[]>;
 export const CHAVE_FIOS = "obra.fios";
 export const chaveObra = (galeria: string, obra: string) => `${galeria}#${obra}`;
 
-const CORES_FIO = ["#c0392b", "#2e86c1", "#27ae60", "#8e44ad", "#d35400", "#16a085", "#b7950b", "#c2185b"];
-/** Cada obra tem a sua cor de fio (sempre a mesma), para os fios de obras diferentes não se confundirem. */
+const CORES_FIO = ["#c0392b", "#2e86c1", "#27ae60", "#8e44ad", "#d35400", "#16a085", "#b7950b", "#c2185b", "#1f3a93", "#6d4c41", "#00838f", "#7cb342"];
+/** Cada obra tem a SUA cor (todos os números dela iguais) e obras diferentes têm cores diferentes: a cor vem do número
+ *  da obra na galeria (100, 200, …: uma centena por obra), deslocada pela galeria. */
 export function corDaObra(chave: string) {
+  const [gal, obra = ""] = chave.split("#");
   let h = 0;
-  for (const c of chave) h = (h * 31 + c.charCodeAt(0)) >>> 0;
-  return CORES_FIO[h % CORES_FIO.length];
+  for (const c of gal) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+  const n = Number(obra);
+  if (!Number.isFinite(n)) { for (const c of obra) h = (h * 31 + c.charCodeAt(0)) >>> 0; return CORES_FIO[h % CORES_FIO.length]; }
+  return CORES_FIO[(h + Math.round(n / 100)) % CORES_FIO.length];
 }
 export const proximoNumero = (l: FioObra[] = []) => l.reduce((m, f) => Math.max(m, f.n), 0) + 1;
 
