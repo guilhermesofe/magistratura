@@ -454,3 +454,4 @@ Uso pessoal de estudo.
 - 2026-12-21: Penumbra de corredor mal iluminado no vão de saída desde o início; apagarArquivosIdenticos (SHA-256) ao abrir o app apaga apostilas/slides idênticos repetidos na mesma aula.
 - 2026-12-21: Repetidos: listas da Biblioteca/Abrir outra apostila mostram 1 por aula+nome; limpeza ao abrir apaga repetidos por nome e por conteúdo; arquivo físico só é apagado se nenhuma linha usa; galeria conta cada número de aula 1 vez; janela da sala 'janelas' com bosque vermelho 8192x2048.
 - Sala janelas: paisagem ampliada (140 m de largura) e afastada 30 m: enche a janela sem sobra branca.
+- Teste: __mapa() e ?atual=N na página de teste, para ver o mapa das salas (15 salas: nenhuma bate em outra).
