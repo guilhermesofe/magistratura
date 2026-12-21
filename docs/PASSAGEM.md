@@ -448,3 +448,4 @@ Uso pessoal de estudo.
 - 2026-12-21: Galeria: saída → vão do centro da seguinte (corredor em S com sanca), luzes/pisos padronizados, salas carregam ao chegar na saída (aviso Carregando), reflexo só perto de você. Medido: 7 salas agora pesam igual a 1; o que mais pesa são os spots com sombra das obras.
 - 2026-12-21: Galeria: 7º formato 'vidro' com paisagem lá fora.
 - 2026-12-21: Sala de vidro com paisagem de outono 16384x4096; carregamento da sala seguinte só no vão da saída, com barra de progresso e preparo em segundo plano (compileAsync) para não travar.
+- 2026-12-21: Carregamento da sala seguinte: vão escuro natural (sem barra), escuro se desfaz quando sala+corredor estão prontos.

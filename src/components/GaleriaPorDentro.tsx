@@ -32,7 +32,7 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
   const caixa = useRef<HTMLDivElement>(null);
   const lista = useRef(salasIn); lista.current = salasIn;
   const [aberta, setAberta] = useState<ObraNoCorredor | null>(null);
-  const [carregando, setCarregando] = useState<Record<number, { t: number; f: number }>>({}); // sala → obras: total e já chegadas
+  const [, setCarregando] = useState<Record<number, { t: number; f: number }>>({}); // sala → obras: total e já chegadas
   const chaves = salasIn.map((sa) => (sa.atual ? "*" : "") + sa.obras.map((o) => `${o.galeria}#${o.obra}`).join("|")).join("||");
 
   useEffect(() => {
@@ -227,6 +227,14 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
       }
       const pe = ultima ? null : -C + PORTA_L / 2 + 0.8;
       const espelho = construirSala(g, est, L, C, pe, null, !!ant);
+      // enquanto a sala nova (e o corredor) carregam, o vão da saída fica no ESCURO, como um corredor sem luz;
+      // quando tudo está pronto, o escuro se desfaz devagar e a sala aparece
+      if (ant && pronto) {
+        const H = ALT + SANCA_ALT;
+        const escuro = new THREE.Mesh(new THREE.PlaneGeometry(PORTA_L + 0.2, H), new THREE.MeshBasicMaterial({ color: 0x0b0b0c, transparent: true, opacity: 1, depthWrite: false }));
+        escuro.position.set(-ant.L / 2 - 0.12, H / 2, ant.pe!); escuro.rotation.y = Math.PI / 2; ant.g.add(escuro);
+        escuros.set(i, escuro);
+      }
       ocupadas.push(caixaDe(g, L, C));
       const nova: Sala = { espelho, g, est, L, VAO, C, pe, pd: null, frente: !!ant, ordem, atual: !!sa.atual };
       salas.push(nova); g.updateWorldMatrix(true, true);
@@ -262,7 +270,9 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
 
     // obras: alternando as paredes, na ordem da apostila
     const alvos: THREE.Object3D[] = [];
-    let pronto = false; // depois da abertura, cada sala nova é preparada em segundo plano
+    let pronto = false;
+    const escuros = new Map<number, THREE.Mesh>(); // sala → o escuro no vão que leva a ela
+    const sumindo: THREE.Mesh[] = []; // depois da abertura, cada sala nova é preparada em segundo plano
     let vivo = true;
     function carregarObras({ g: sala, L: LARG, VAO, C: COMP, ordem, atual, est }: Sala, i: number) {
     // a sala (e o corredor até ela) só aparece inteira quando todas as obras chegaram; até lá, barra de carregamento
@@ -273,7 +283,8 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
       if (!pronto) { ver(true); return; } // salas da abertura: aparecem junto com o resto
       if (paisagem.image) r.initTexture(paisagem); // a foto grande da janela sobe para a placa antes de aparecer
       ver(true); const preparo = r.compileAsync(cena, cam); ver(false);
-      preparo.then(() => { if (vivo) ver(true); }).catch(() => { if (vivo) ver(true); });
+      const abre = () => { if (!vivo) return; ver(true); const e = escuros.get(i); if (e) sumindo.push(e); };
+      preparo.then(abre).catch(abre);
     };
     if (pronto) ver(false); else if (i > 0 && ordem.length) ver(false);
     let feitas = 0;
@@ -385,6 +396,10 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
         tmp.set(pos.x, 0, pos.z); ult.g.worldToLocal(tmp);
         if (Math.abs(tmp.z - ult.pe) < PORTA_L / 2 && tmp.x < -ult.L / 2 + 0.3) abrirSala(salas.length);
       }
+      for (let k = sumindo.length - 1; k >= 0; k--) { // o escuro do vão se desfaz em ~0,8 s
+        const e = sumindo[k], m = e.material as THREE.MeshBasicMaterial; m.opacity -= dt / 0.8;
+        if (m.opacity <= 0) { e.parent?.remove(e); sumindo.splice(k, 1); }
+      }
       // piso que reflete: só na sala onde você está e nas vizinhas (as outras não redesenham a cena à toa)
       const aqui = salas.findIndex(({ g, L, C }) => { tmp.set(pos.x, 0, pos.z); g.worldToLocal(tmp); return Math.abs(tmp.x) < L / 2 + 0.5 && tmp.z < 0.5 && tmp.z > -C - 0.5; });
       if (aqui >= 0) salas.forEach((sa, j) => { sa.espelho.visible = Math.abs(j - aqui) <= 1; });
@@ -403,14 +418,6 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
         <div className="pointer-events-none absolute bottom-2 left-2 z-10 rounded bg-black/45 px-2 py-1 text-[11.5px] text-white/90">
           Clique e arraste para olhar · W A S D ou setas para andar · clique numa obra para abrir
         </div>
-        {Object.keys(carregando).length > 0 && (
-          <div className="pointer-events-none absolute left-1/2 top-3 z-10 -translate-x-1/2 rounded bg-black/55 px-3 py-1 text-[12px] text-white">
-            {(() => { const [k, v] = Object.entries(carregando)[0]; return (<>
-              Carregando sala {Number(k) + 1}… {v.f} de {v.t} obras
-              <div className="mt-1 h-1.5 w-48 overflow-hidden rounded bg-white/25"><div className="h-full bg-white transition-all" style={{ width: `${(100 * v.f) / v.t}%` }} /></div>
-            </>); })()}
-          </div>
-        )}
       </div>
       {aberta && <div className="pointer-events-auto"><ObraTelaCheia galeria={aberta.galeria} obra={aberta.obra} texto={aberta.texto} cor={aberta.cor} numeros={aberta.numeros}
         onNovoNumero={(p) => { const o = aberta; setAberta(null); onNovoNumero(o.chave, p); }} onFechar={() => setAberta(null)} /></div>}

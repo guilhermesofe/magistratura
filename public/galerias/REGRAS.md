@@ -225,4 +225,4 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Luminária nunca no vão de uma porta.
 - Sala "vidro" FEITA (7º formato): lateral direita toda de vidro do chão ao teto, pilares de concreto, teto de concreto com trilhos, terraço lá fora e a foto da floresta na névoa (public/galerias/salas/paisagem-floresta.jpg, 2000 px; trocar por versão maior quando o usuário mandar). Obras só na parede branca da esquerda.
 - Paisagem da sala de vidro: panorâmica do outono 16384 × 4096 (public/galerias/salas/paisagem-outono.jpg, ampliada pelo usuário no Upscayl). Ela enche a janela toda, sem faixa cinza.
-- Sala seguinte: só começa a carregar quando você entra no vão da saída. Fica escondida, com barra "Carregando sala N… x de y obras", e aparece inteira quando está pronta, preparada em segundo plano (sem travar).
+- Sala seguinte: só começa a carregar quando você entra no vão da saída. Enquanto carrega (sala + corredor), o vão fica ESCURO, um escuro natural, sem barra nem aviso; quando está tudo pronto, o escuro se desfaz devagar (~0,8 s) e a sala aparece inteira, preparada em segundo plano (sem travar).
