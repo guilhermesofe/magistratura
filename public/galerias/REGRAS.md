@@ -253,3 +253,6 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - (21/12) REGRA: a apostila ao lado ACOMPANHA a sala. Abriu uma apostila → vai direto à sala dela. Andou para outra sala (já no piso dela, fora da escada) → a apostila ao lado troca para a aula daquela sala (sem empilhar; "Voltar" leva à primeira). Vale para todas as galerias.
 - (21/12) Domo da claraboia tem que SE VER: nada de céu quase branco (o "nublado-claro" ficou só para o vidro do fundo do nicho da sala recortes). Cada sala com céu azul e nuvens, sem repetir o da sala vizinha.
 - (21/12) Janela em parede curva: montantes a cada ~1,1 m (não um por vértice), e um em cada ponta.
+- (21/12) REGRA: redoma da claraboia NUNCA esticada. Se o alto da claraboia cair no polo da foto do céu, desloca a redoma um pouco para o lado (DOMO_DESVIO = 15 m). A redoma é desenhada primeiro e sem profundidade: não pode aparecer em janela nem cortar a paisagem.
+- (21/12) REGRA: EMPRESARIAL sem bosque. Pela janela vê-se o mesmo céu da redoma da sala. CONSTITUCIONAL continua com os bosques.
+- (21/12) Fotos de céu dos domos: o zênite (fim de baixo da foto) é SUAVIZADO por scripts/domo-polo.py (originais em public/galerias/salas/domos/originais/). Domo novo: passar pelo script antes de usar. Na janela, nunca usar a 1ª faixa da foto (tem chão).

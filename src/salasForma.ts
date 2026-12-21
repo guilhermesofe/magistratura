@@ -173,12 +173,16 @@ export function texturaDoDomo(nome: string) {
   if (!domos.has(nome)) domos.set(nome, new THREE.TextureLoader().load(`/galerias/salas/domos/${nome}.jpg`, (t) => { t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; }));
   const t = domos.get(nome)!; t.flipY = false; return t;
 }
-/** Domo de céu sobre a claraboia: meia esfera grande, horizonte na borda de baixo. */
+/** Domo de céu sobre a claraboia: meia esfera acima do alto do poço, horizonte na borda de baixo. */
 export function domoDeCeu(nome: string, x: number, y: number, z: number) {
-  // só ACIMA do alto do poço (meia esfera): não atravessa nenhuma sala, nem as vizinhas
-  const m = new THREE.Mesh(new THREE.SphereGeometry(30, 64, 20, 0, Math.PI * 2, 0, Math.PI / 2), new THREE.MeshBasicMaterial({ map: texturaDoDomo(nome), side: THREE.BackSide, fog: false }));
-  m.position.set(x, y, z); return m;
+  const m = new THREE.Mesh(new THREE.SphereGeometry(30, 64, 20, 0, Math.PI * 2, 0, Math.PI / 2), new THREE.MeshBasicMaterial({ map: texturaDoDomo(nome), side: THREE.BackSide, fog: false, depthWrite: false }));
+  m.renderOrder = -10; // desenhada primeiro e sem profundidade: forro, paredes e o céu das janelas ficam por cima dela
+  // centro DESLOCADO para o lado: olhando reto para cima vê-se o céu a ~60° de altura, não o zênite (a foto estica no polo).
+  // As fotos dos domos também têm o zênite suavizado (scripts/domo-polo.py; originais em domos/originais/).
+  m.position.set(x - DOMO_DESVIO, y, z); return m;
 }
+/** Quanto a redoma vai para o lado (m), para o alto da claraboia não cair no polo da foto. */
+export const DOMO_DESVIO = 15;
 
 /** Poço da claraboia (borda curva + parede do poço, com o degradê da luz do dia) e montantes lá em cima. */
 export function pocoDaClaraboia(g: THREE.Group, furo: P[], H: number, POCO: number, RF: number, barras: [P, P][], domo: string) {
@@ -214,7 +218,7 @@ function forro(g: THREE.Group, planta: P[], furo: P[], RF: number, H: number, m:
 }
 
 /** Paredes da planta (lisas, sombreado contínuo), com janelas onde a sala tem; sanca quente no alto e rodapé escuro. */
-function paredes(g: THREE.Group, p: P[], ctx: CtxForma, janela: (x: number, z: number) => [number, number] | null, opts: { sanca?: boolean } = {}) {
+function paredes(g: THREE.Group, p: P[], ctx: CtxForma, janela: (x: number, z: number) => [number, number] | null, ceu: string, opts: { sanca?: boolean } = {}) {
   const { H } = ctx, ns = normaisDentro(p), N = p.length;
   const pos: number[] = [], nor: number[] = [], quad = (a: P, b: P, na: P, nb: P, y0: number, y1: number, off = 0, arr = pos, nar = nor) => {
     const A = [a[0] + na[0] * off, a[1] + na[1] * off], B = [b[0] + nb[0] * off, b[1] + nb[1] * off];
@@ -246,7 +250,11 @@ function paredes(g: THREE.Group, p: P[], ctx: CtxForma, janela: (x: number, z: n
     g.add(new THREE.Mesh(gv, new THREE.MeshBasicMaterial({ color: 0xdfe8ee, transparent: true, opacity: 0.07, depthWrite: false, side: THREE.DoubleSide }))); }
   if (temJanela) { // lá fora: paisagem 360 em volta da sala
     const c = p.reduce((s, q) => [s[0] + q[0] / N, s[1] + q[1] / N], [0, 0]);
-    const esf = new THREE.Mesh(new THREE.SphereGeometry(60, 64, 32), new THREE.MeshBasicMaterial({ map: ctx.paisagem, side: THREE.BackSide, fog: false }));
+    // EMPRESARIAL (21/12): sem bosque lá fora; pela janela vê-se o MESMO céu da redoma da claraboia, em volta da sala.
+    // Só até 30° acima do horizonte e desenhado depois da redoma (a redoma não corta a janela); abaixo do horizonte, a faixa logo acima dele (a 1ª faixa da foto tem chão).
+    const geoP = new THREE.SphereGeometry(60, 64, 32, 0, Math.PI * 2, Math.PI / 3, Math.PI * 2 / 3), pa = geoP.getAttribute("position"), uvP = geoP.getAttribute("uv");
+    for (let k = 0; k < pa.count; k++) uvP.setY(k, Math.max(0.04, Math.asin(Math.max(-1, Math.min(1, pa.getY(k) / 60))) / (Math.PI / 2))); // foto do domo: em cima o horizonte, embaixo o zênite
+    const esf = new THREE.Mesh(geoP, new THREE.MeshBasicMaterial({ map: texturaDoDomo(ceu), side: THREE.BackSide, fog: false }));
     esf.scale.x = -1; esf.position.set(c[0], 1.6, c[1]); g.add(esf);
   }
   // sanca quente: brilho que desce do alto da parede + fita de luz; rodapé recuado escuro
@@ -319,7 +327,7 @@ export function construirForma(g: THREE.Group, f: FormaSala, ctx: CtxForma) {
   else if (f === "octogono") janela = (x, z) => Math.abs(z + C / 2) < 2.7 && Math.abs(x) > 6.5 ? [0, H - 0.55] : null;
   else if (f === "recortes") janela = (x, z) => (Math.abs(x) > L / 2 - 0.1 && z < -0.6 && z > -4.6) ? [0, H - 0.45] : (Math.abs(x) < 1.7 && z < -C + 0.05) ? [0, H] : null; // fundo do nicho: vidro do chão ao teto para o céu (o usuário gostou, 21/12)
   else if (f === "triangulo") janela = (x, z) => Math.abs(x) > L / 2 - 0.1 && ((z < -1.4 && z > -2.0) || (z < -6.0 && z > -6.6)) ? [0, H - 0.15] : null;
-  paredes(g, pl, ctx, janela);
+  paredes(g, pl, ctx, janela, DOMO[f]);
   if (f === "recortes") ceuNoNicho(g, C, H);
   if (f === "rotunda" || f === "octogono") patio(g, 0, -C / 2, C / 2 + 2.6, f === "octogono" ? 0xc8c8c6 : 0xe9e6df, f === "octogono" ? (C / 2) / Math.cos(Math.PI / 8) : C / 2);
   if (f === "rotunda") { // linhas douradas no piso: anel e raios, como no render
