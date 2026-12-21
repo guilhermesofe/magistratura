@@ -456,3 +456,4 @@ Uso pessoal de estudo.
 - Sala janelas: paisagem ampliada (140 m de largura) e afastada 30 m: enche a janela sem sobra branca.
 - Teste: __mapa() e ?atual=N na página de teste, para ver o mapa das salas (15 salas: nenhuma bate em outra).
 - Sala de vidro: sempre longa (no mínimo 9 vãos, ~43 m), mesmo sem obras.
+- Toda ligação entre salas tem corredor, inclusive da sala 1 para a 2 (sem virada direta).

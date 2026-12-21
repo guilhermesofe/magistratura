@@ -181,7 +181,6 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
       return bb.expandByVector(new THREE.Vector3(-0.15, 0, -0.15)); // só no chão (x, z)
     };
     const ocupadas: THREE.Box3[] = [];
-    let viradas = 0; // só uma virada direta: depois, corredor em "S" (as salas nunca dão a volta e se fecham)
     const construirCorredor = (g: THREE.Group, len: number) => {
       // corredor: entra em z = 0, segue até -len; a saída fica na lateral direita, no fim
       const W = PORTA_L, H = ALT + SANCA_ALT;
@@ -233,12 +232,7 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
       const g = new THREE.Group();
       if (!ant) cena.add(g);
       else {
-        // direto: a sala vira à esquerda, com o vão do centro encostado na saída da anterior
-        const direto = new THREE.Group(); direto.position.set(-ant.L / 2 - 0.1, 0, ant.pe!); direto.rotation.y = Math.PI / 2; ant.g.add(direto);
-        const bb = caixaDe(direto, L, C);
-        if (!viradas && !ocupadas.some((o) => o.intersectsBox(bb))) { viradas++; ant.g.remove(direto); g.position.copy(direto.position); g.rotation.y = direto.rotation.y; ant.g.add(g); }
-        else {
-          ant.g.remove(direto);
+        {
           // corredor: sai à esquerda, anda até afastar e vira à direita; a sala segue na direção da anterior
           // (vai alongando o corredor até nem ele nem a sala baterem em nada)
           let len = L / 2 + PORTA_L / 2 + 0.15; // o mais curto possível
