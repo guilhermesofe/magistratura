@@ -8,7 +8,7 @@ import { MeshoptDecoder } from "three/examples/jsm/libs/meshopt_decoder.module.j
 import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
 import { Maximize2, Minimize2, Plus } from "lucide-react";
 
-export interface NumeroNaObra { n: number; p: [number, number, number] }
+export interface NumeroNaObra { n: number; p: [number, number, number]; texto?: string }
 interface Extras { numeros?: NumeroNaObra[]; cor?: string; chave?: string; onNovoNumero?: (p: [number, number, number]) => void }
 
 const cache = new Map<string, Promise<GLTF>>();

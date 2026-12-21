@@ -235,3 +235,4 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Cada sala tem um traço próprio NA ALTURA DO OLHAR (não só no teto). Seguir fielmente os renders enviados pelo usuário para cada sala.
 - Sala SHED: o vidro mostra o céu "anime" (paisagem-360-anime.jpg), as nuvens da parte de cima. Vidro de claraboia sempre com a face virada para dentro da sala.
 - Céu pelos vidros: nunca usar o alto da imagem 360 (estica). Mostrar o céu mais de lado (nuvens perto do horizonte), em azul-claro. Na shed, cada faixa de sol sai do seu vidro.
+- (21/12) Números acrescentados durante a leitura: trecho da apostila → ponto da obra, preso na hora. Todo número sai SEMPRE com o seu quadro ao lado (um pouco transparente, letra bonita, com marca-texto nas palavras). O texto é do usuário.

@@ -28,3 +28,15 @@ describe("fios das obras", () => {
   it("próximo número", () => { expect(proximoNumero()).toBe(1); expect(proximoNumero([{ n: 2, p: [0, 0, 0], arquivo: "", pagina: 1, x: 0, y: 0 }])).toBe(3); });
   it("caminho curvo", () => { expect(caminhoDoFio({ x: 0, y: 0 }, { x: 100, y: 50 })).toMatch(/^M 0 0 C/); });
 });
+
+import { limparTextoNumero } from "./obrasApostila";
+describe("texto do quadro do número", () => {
+  it("guarda o marca-texto e tira o resto", () => {
+    expect(limparTextoNumero('Poder <span style="background-color: rgb(253, 230, 138);">limitado</span> <script>x</script>'))
+      .toBe('Poder <mark data-c="amarelo" style="background:#fde68a">limitado</mark> x');
+  });
+  it("linhas viram quebra", () => { expect(limparTextoNumero("um<div>dois</div><div><br></div>")).toBe("um<br>dois"); });
+  it("borracha (transparente) tira a marca", () => { expect(limparTextoNumero('<span style="background-color: transparent;">a</span>')).toBe("a"); });
+  it("marca já gravada continua", () => { expect(limparTextoNumero('<mark data-c="rosa" style="background:#fbcfe8">x</mark>')).toBe('<mark data-c="rosa" style="background:#fbcfe8">x</mark>'); });
+  it("sem atributos perigosos", () => { expect(limparTextoNumero('<b onclick="x()">oi</b><img src=x onerror=y>')).toBe("oi"); });
+});

@@ -11,7 +11,7 @@ import InfoInstrumento from "./InfoInstrumento";
 import { aulasDoCurso, itemFilaPorId, lerPreferencia, salvarPreferencia } from "../db";
 import GaleriaPorDentro, { ARVORES_CONSTITUCIONAL, type ObraNoCorredor } from "./GaleriaPorDentro";
 import type { NumeroNaObra } from "./ObraEm3D";
-import { CHAVE_FIOS, caminhoDoFio, chaveObra, corDaObra, proximoNumero, type FioObra, type FiosPorObra, cabecalho, cartoesDasObras, pavilhoesDaAula, type NumeroObra, type PavilhaoNaApostila } from "../obrasApostila";
+import { CHAVE_FIOS, limparTextoNumero, caminhoDoFio, chaveObra, corDaObra, proximoNumero, type FioObra, type FiosPorObra, cabecalho, cartoesDasObras, pavilhoesDaAula, type NumeroObra, type PavilhaoNaApostila } from "../obrasApostila";
 import { ROTULO_SITUACAO, ROTULO_TIPO, superada } from "../juris";
 import { citacao, partesDaNota, textoSimples, type Citacao } from "../citacao";
 import { ancorar, type Ancora, type PaginaTexto } from "../ancoras";
@@ -28,7 +28,7 @@ const CORES: Record<string, { nome: string; fundo: string; funcao: string }> = {
   rosa: { nome: "Rosa", fundo: "rgba(255, 105, 180, 0.36)", funcao: "Jurisprudência / súmula" },
   azul: { nome: "Azul", fundo: "rgba(80, 170, 255, 0.36)", funcao: "Exceção, prazo ou pegadinha" },
 };
-type Ferramenta = { tipo: "nenhuma" } | { tipo: "marcar"; cor: string } | { tipo: "apagar" } | { tipo: "nota" } | { tipo: "seta"; cor: string };
+type Ferramenta = { tipo: "nenhuma" } | { tipo: "marcar"; cor: string } | { tipo: "apagar" } | { tipo: "nota" } | { tipo: "seta"; cor: string } | { tipo: "numero" };
 /**
  * Setas ficam na tabela de marcações com cor "seta" (vermelha, a original) ou "seta:<cor>":
  * (x, y) é a ponta de saída e (w, h) o deslocamento até a ponta da flecha.
@@ -198,6 +198,19 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
     setLigando(null);
   };
   const tirarFio = (chave: string, n: number) => guardarFios({ ...fios, [chave]: (fios[chave] ?? []).filter((f) => f.n !== n) });
+  // Número durante a leitura: clique no trecho da apostila e depois no ponto da obra, na galeria ao lado (fica preso na hora)
+  const [afixando, setAfixando] = useState<{ pagina: number; x: number; y: number } | null>(null);
+  const [focarNumero, setFocarNumero] = useState<string | null>(null);
+  const mudarFios = (muda: (f: FiosPorObra) => FiosPorObra) => setFios((f) => { const novo = muda(f); salvarPreferencia(CHAVE_FIOS, JSON.stringify(novo)).catch(() => {}); return novo; });
+  const afixar = (chave: string, p: [number, number, number]) => {
+    if (!afixando) return;
+    const n = proximoNumero(fios[chave]);
+    mudarFios((f) => ({ ...f, [chave]: [...(f[chave] ?? []), { n, p, arquivo: arquivo.arquivo, pagina: afixando.pagina, x: afixando.x, y: afixando.y, texto: "" }] }));
+    setAfixando(null); setFocarNumero(`${chave}|${n}`);
+  };
+  const textoDoNumero = (chave: string, n: number, texto: string) =>
+    mudarFios((f) => ({ ...f, [chave]: (f[chave] ?? []).map((x) => (x.n === n ? { ...x, texto: limparTextoNumero(texto) } : x)) }));
+  const modoNumero = useRef(false); modoNumero.current = ferramenta.tipo === "numero" || !!ligando;
   useEffect(() => {
     if (!ligando) return;
     const esc = (e: KeyboardEvent) => { if (e.key === "Escape") setLigando(null); };
@@ -344,7 +357,7 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
   }, []);
   useEffect(() => {
     function tecla(ev: KeyboardEvent) {
-      if (ev.key === "Escape") onFechar();
+      if (ev.key === "Escape") { if (modoNumero.current) { setAfixando(null); setLigando(null); setFerramenta({ tipo: "nenhuma" }); return; } onFechar(); }
       if (ev.key === "F2") { ev.preventDefault(); alternarPainel("vademecum"); }
       // Setas ← → trocam de página (fora de campos de texto)
       const alvo = ev.target as HTMLElement;
@@ -435,6 +448,11 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
             className={`grid h-6 w-6 place-items-center rounded ${ferramenta.tipo === "nota" ? "bg-ink text-paper" : "text-ink-3 hover:text-ink"}`}>
             <StickyNote size={13} />
           </button>
+          <button onClick={() => { setAfixando(null); setFerramenta(ferramenta.tipo === "numero" ? { tipo: "nenhuma" } : { tipo: "numero" }); }}
+            aria-label="Número na obra" title="Número na obra: clique no trecho da apostila e depois no ponto da obra, na galeria ao lado"
+            className={`grid h-6 w-6 place-items-center rounded ${ferramenta.tipo === "numero" ? "bg-ink text-paper" : "text-ink-3 hover:text-ink"}`}>
+            <span className="grid h-[15px] w-[15px] place-items-center rounded-full border border-current text-[9px] font-bold leading-none">1</span>
+          </button>
           <button onClick={() => setNotasVisiveis((v) => { gravarLocal("leitor.notasVisiveis", !v); return !v; })}
             aria-label={notasVisiveis ? "Mostrar só o ícone das anotações" : "Deixar as anotações abertas na página"}
             title={notasVisiveis ? "Anotações abertas na página (clique para mostrar só o ícone)" : "Anotações só no ícone (clique para deixá-las abertas na página)"}
@@ -512,6 +530,13 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
           })}
         </div>
       )}
+      {ferramenta.tipo === "numero" && !ligando && (
+        <div className="flex items-center gap-3 border-b border-line bg-[#fff8dc] px-4 py-2 text-[13px]">
+          <span className="grid h-5 w-5 place-items-center rounded-full bg-ink text-[11px] font-bold text-paper">1</span>
+          {afixando ? "Agora clique no ponto da obra, na galeria ao lado, onde o número fica." : "Clique no trecho da apostila que o número vai explicar."}
+          <button onClick={() => { setAfixando(null); setFerramenta({ tipo: "nenhuma" }); }} className="ml-auto text-ink-3 hover:text-ink">Fechar (Esc)</button>
+        </div>
+      )}
       {ligando && (
         <div className="flex items-center gap-3 border-b border-line bg-[#fff8dc] px-4 py-2 text-[13px]">
           <span className="grid h-5 w-5 place-items-center rounded-full text-[11px] font-bold text-white" style={{ background: corDaObra(ligando.chave) }}>{ligando.n}</span>
@@ -530,6 +555,7 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
                 marcas={marcas.filter((m) => m.pagina === i + 1)} ferramenta={ferramenta} onMarcar={marcar} onApagar={apagar}
                 notas={notas.filter((n) => n.pagina === i + 1)} onNota={gravarNota} onApagarNota={apagarNota}
                 ancoras={ancoras.filter((a) => a.pagina === i + 1)} recolhidos={recolhidos} obras3d={obras3d} fios={fios} arquivoNome={arquivo.arquivo} ligando={!!ligando} onLigar={ligar} onTirarFio={tirarFio}
+                pontoNumero={afixando?.pagina === i + 1 ? afixando : null} onPontoNumero={(x, y) => setAfixando({ pagina: i + 1, x, y })}
                 onNovoNumero={(chave, p) => setLigando({ chave, n: proximoNumero(fios[chave]), p })}
                 notasVisiveis={notasVisiveis} onCitar={(inserir) => setEscolhendo({ modo: "citar", inserir })} onAbrirCitacao={onAbrir} />
             ))}
@@ -539,7 +565,8 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
       {/* A galeria fica fora da rolagem: o zoom aumenta só a apostila, e a maquete continua do mesmo tamanho, sempre à vista. */}
       {doc && <div className="relative hidden w-[46%] shrink-0 lg:block xl:w-[52%]">
         {/* a galeria por dentro: anda-se nela (a maquete antiga foi retirada) */}
-        <GaleriaPorDentro salas={salasCurso.length ? salasCurso.map((x) => ({ titulo: x.titulo, obras: x.obras ? x.obras.map((o) => ({ ...o, numeros: fios[o.chave] ?? [] })) : corredor, atual: x.id === arquivo.item_id, arvore: x.arvore })) : [{ titulo: titulo, obras: corredor, atual: true }]} onNovoNumero={(chave, p) => setLigando({ chave, n: proximoNumero(fios[chave]), p })} />
+        <GaleriaPorDentro salas={salasCurso.length ? salasCurso.map((x) => ({ titulo: x.titulo, obras: x.obras ? x.obras.map((o) => ({ ...o, numeros: fios[o.chave] ?? [] })) : corredor, atual: x.id === arquivo.item_id, arvore: x.arvore })) : [{ titulo: titulo, obras: corredor, atual: true }]} onNovoNumero={(chave, p) => setLigando({ chave, n: proximoNumero(fios[chave]), p })}
+          afixar={ferramenta.tipo === "numero" && !!afixando} onAfixar={afixar} onTextoNumero={textoDoNumero} onTirarNumero={tirarFio} focar={focarNumero} />
       </div>}
       {doc && <Fios raiz={area} fios={fios} arquivo={arquivo.arquivo} />}
       </div>
@@ -551,7 +578,8 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
   );
 }
 
-function Pagina({ doc, numero, escala, raiz, onVisivel, marcas, ferramenta, onMarcar, onApagar, notas, onNota, onApagarNota, obras3d, fios, arquivoNome, ligando, onLigar, onTirarFio, notasVisiveis, onCitar, onAbrirCitacao }: {
+function Pagina({ doc, numero, escala, raiz, onVisivel, marcas, ferramenta, onMarcar, onApagar, notas, onNota, onApagarNota, obras3d, fios, arquivoNome, ligando, onLigar, onTirarFio, notasVisiveis, onCitar, onAbrirCitacao, pontoNumero, onPontoNumero }: {
+  pontoNumero: { x: number; y: number } | null; onPontoNumero: (x: number, y: number) => void;
   obras3d: Record<string, { galeria: string; obra: string }>;
   fios: FiosPorObra; arquivoNome: string; ligando: boolean;
   onLigar: (pagina: number, x: number, y: number) => void; onTirarFio: (chave: string, n: number) => void;
@@ -641,9 +669,10 @@ function Pagina({ doc, numero, escala, raiz, onVisivel, marcas, ferramenta, onMa
     <div
       ref={caixa}
       data-pagina={numero}
-      className={`relative shrink-0 bg-white shadow-[0_1px_3px_rgba(0,0,0,0.12)] ${ligando ? "cursor-crosshair " : ""}${ferramenta.tipo === "marcar" || ferramenta.tipo === "seta" ? "cursor-crosshair select-none" : ferramenta.tipo === "nota" ? "cursor-copy" : ""}`}
+      className={`relative shrink-0 bg-white shadow-[0_1px_3px_rgba(0,0,0,0.12)] ${ligando || ferramenta.tipo === "numero" ? "cursor-crosshair " : ""}${ferramenta.tipo === "marcar" || ferramenta.tipo === "seta" ? "cursor-crosshair select-none" : ferramenta.tipo === "nota" ? "cursor-copy" : ""}`}
       onPointerDown={(ev) => {
         if (ligando) { const p = relativo(ev); onLigar(numero, p.x, p.y); return; }
+        if (ferramenta.tipo === "numero") { const p = relativo(ev); onPontoNumero(p.x, p.y); return; }
         if (ferramenta.tipo === "nota" && ev.target === ev.currentTarget || (ferramenta.tipo === "nota" && (ev.target as HTMLElement).tagName === "CANVAS")) {
           const p = relativo(ev); setRascunho({ x: p.x, y: p.y }); return;
         }
@@ -677,6 +706,10 @@ function Pagina({ doc, numero, escala, raiz, onVisivel, marcas, ferramenta, onMa
           className="absolute z-20 grid h-[16px] w-[16px] -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-white text-[9.5px] font-bold text-white shadow"
           style={{ left: `${f.x * 100}%`, top: `${f.y * 100}%`, background: corDaObra(ch) }}>{f.n}</button>
       )))}
+      {pontoNumero && (
+        <span className="pointer-events-none absolute z-20 h-[16px] w-[16px] -translate-x-1/2 -translate-y-1/2 animate-pulse rounded-full border-2 border-white bg-ink shadow"
+          style={{ left: `${pontoNumero.x * 100}%`, top: `${pontoNumero.y * 100}%` }} />
+      )}
       {rascunho && (
         <NotaNaPagina nota={{ id: 0, arquivo: "", pagina: numero, x: rascunho.x, y: rascunho.y, texto: "", alterado_em: "" }} novo
           visivel={notasVisiveis} onCitar={onCitar} onAbrirCitacao={onAbrirCitacao}

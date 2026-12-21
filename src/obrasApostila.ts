@@ -39,7 +39,7 @@ export function cartoesDasObras(numeros: NumeroObra[], pav: PavilhaoNaApostila):
 export const cabecalho = (texto: string) => texto.split("\n")[0];
 
 /** Número posto na obra (ponto 3D na peça) ligado por um fio a um trecho da apostila. */
-export interface FioObra { n: number; p: [number, number, number]; arquivo: string; pagina: number; x: number; y: number }
+export interface FioObra { n: number; p: [number, number, number]; arquivo: string; pagina: number; x: number; y: number; texto?: string }
 export type FiosPorObra = Record<string, FioObra[]>;
 export const CHAVE_FIOS = "obra.fios";
 export const chaveObra = (galeria: string, obra: string) => `${galeria}#${obra}`;
@@ -58,4 +58,48 @@ export function caminhoDoFio(a: { x: number; y: number }, b: { x: number; y: num
   const dx = Math.max(40, Math.abs(b.x - a.x) * 0.5);
   const s = b.x < a.x ? -1 : 1;
   return `M ${a.x} ${a.y} C ${a.x + s * dx} ${a.y}, ${b.x - s * dx} ${b.y}, ${b.x} ${b.y}`;
+}
+
+/** Cores do marca-texto do quadro de cada número. */
+export const CORES_MARCA: Record<string, string> = { amarelo: "#fde68a", verde: "#bbf7d0", rosa: "#fbcfe8", azul: "#bfdbfe" };
+function corDaMarca(css: string): string | null {
+  const t = css.trim().toLowerCase();
+  if (!t || t === "transparent" || t === "initial" || t === "inherit" || t === "none") return null;
+  let rgb: number[] | null = null;
+  const m = t.match(/rgba?\(([^)]+)\)/);
+  if (m) { const v = m[1].split(/[\s,/]+/).filter(Boolean).map(Number); if (v.length >= 4 && v[3] === 0) return null; rgb = v.slice(0, 3); }
+  else if (/^#[0-9a-f]{6}$/.test(t)) rgb = [1, 3, 5].map((i) => parseInt(t.slice(i, i + 2), 16));
+  else if (/^#[0-9a-f]{3}$/.test(t)) rgb = [1, 2, 3].map((i) => parseInt(t[i] + t[i], 16));
+  else if (t in CORES_MARCA) return t;
+  else if (t === "yellow") return "amarelo";
+  if (!rgb || rgb.some((x) => Number.isNaN(x))) return null;
+  let melhor = "amarelo", d0 = Infinity;
+  for (const [nome, hex] of Object.entries(CORES_MARCA)) {
+    const c = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16));
+    const d = c.reduce((s, x, i) => s + (x - rgb![i]) ** 2, 0);
+    if (d < d0) { d0 = d; melhor = nome; }
+  }
+  return melhor;
+}
+/** Deixa no texto do quadro só letras, quebras de linha e marca-texto (o que o editor do quadro produz). */
+export function limparTextoNumero(html: string): string {
+  const out: string[] = [], pilha: boolean[] = [];
+  const VAZIAS = new Set(["br", "img", "hr", "input", "meta", "link", "wbr"]);
+  const re = /<(\/?)([a-zA-Z][a-zA-Z0-9]*)([^>]*)>|([^<]+)/g;
+  let m: RegExpExecArray | null;
+  while ((m = re.exec(html))) {
+    if (m[4] !== undefined) { out.push(m[4].replace(/>/g, "&gt;")); continue; }
+    const fecha = m[1] === "/", nome = m[2].toLowerCase(), attrs = m[3] || "";
+    if (nome === "br") { out.push("<br>"); continue; }
+    if (VAZIAS.has(nome) || /\/\s*$/.test(attrs)) continue;
+    if (fecha) { if (pilha.pop()) out.push("</mark>"); continue; }
+    if ((nome === "div" || nome === "p") && out.length && out[out.length - 1] !== "<br>") out.push("<br>");
+    const dc = attrs.match(/data-c\s*=\s*["']?([a-z]+)/i)?.[1];
+    const bg = attrs.match(/background(?:-color)?\s*:\s*([^;"']+)/i)?.[1];
+    const cor = dc && dc in CORES_MARCA ? dc : bg ? corDaMarca(bg) : nome === "mark" ? "amarelo" : null;
+    if (cor) out.push(`<mark data-c="${cor}" style="background:${CORES_MARCA[cor]}">`);
+    pilha.push(!!cor);
+  }
+  while (pilha.length) if (pilha.pop()) out.push("</mark>");
+  return out.join("").replace(/(<br>)+$/, "").replace(/<mark[^>]*><\/mark>/g, "");
 }

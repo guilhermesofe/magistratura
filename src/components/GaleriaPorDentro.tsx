@@ -9,6 +9,8 @@ import { RectAreaLightUniformsLib } from "three/examples/jsm/lights/RectAreaLigh
 import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
 import { MeshoptDecoder } from "three/examples/jsm/libs/meshopt_decoder.module.js";
 import { carregar, ObraTelaCheia, pecasDaObra, type NumeroNaObra } from "./ObraEm3D";
+import { CORES_MARCA, limparTextoNumero } from "../obrasApostila";
+import { Eraser, Trash2 } from "lucide-react";
 
 export interface ObraNoCorredor { chave: string; galeria: string; obra: string; pagina: number; y: number; texto: string; cor: string; numeros: NumeroNaObra[] }
 
@@ -30,8 +32,13 @@ const DIV_VAO = 4; // divisória no meio da sala: largura do vão central (só u
 const PILAR = 0.35, PILAR_DA_PAREDE = 2.2; // pilares finos (m) e distância deles até a parede
 
 /** A galeria da matéria por dentro: cada sala é uma apostila do curso, na ordem; uma porta (só um vão) no fim de cada sala leva à seguinte. */
-export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
+export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero, afixar = false, onAfixar, onTextoNumero, onTirarNumero, focar }: {
   salas: SalaDaGaleria[]; onNovoNumero: (chave: string, p: [number, number, number]) => void;
+  /** modo "número": o próximo clique numa obra prende o número naquele ponto da peça (na hora, sem abrir a obra) */
+  afixar?: boolean; onAfixar?: (chave: string, p: [number, number, number]) => void;
+  onTextoNumero?: (chave: string, n: number, texto: string) => void; onTirarNumero?: (chave: string, n: number) => void;
+  /** número recém-criado ("chave|n"): o quadro dele já abre pronto para escrever */
+  focar?: string | null;
 }) {
   const caixa = useRef<HTMLDivElement>(null);
   // uma sala por formato, sem repetir: aulas além dos formatos existentes esperam novos modelos de sala
@@ -39,6 +46,26 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
   const [aberta, setAberta] = useState<ObraNoCorredor | null>(null);
   const [, setCarregando] = useState<Record<number, { t: number; f: number }>>({}); // sala → obras: total e já chegadas
   const chaves = salasIn.map((sa) => (sa.atual ? "*" : "") + sa.obras.map((o) => `${o.galeria}#${o.obra}`).join("|")).join("||");
+  // números presos nas obras: cada um com o seu quadro ao lado (posição atualizada a cada quadro do desenho)
+  const numeros = [...new Map(lista.current.flatMap((sa) => sa.obras.flatMap((o) => o.numeros.map((nn) => {
+    const id = `${o.chave}|${nn.n}`;
+    return [id, { id, chave: o.chave, n: nn.n, p: nn.p, texto: nn.texto ?? "", cor: o.cor }] as const;
+  })))).values()];
+  const nums = useRef(numeros); nums.current = numeros;
+  const rotulos = useRef(new Map<string, HTMLDivElement>());
+  const afixarRef = useRef(afixar); afixarRef.current = afixar;
+  const afixarCb = useRef(onAfixar); afixarCb.current = onAfixar;
+  useEffect(() => {
+    if (!focar) return;
+    // o quadro novo aparece já pronto para escrever (mostra antes de focar; tenta de novo até pegar)
+    let k = 0;
+    const t = setInterval(() => {
+      const d = rotulos.current.get(focar), ed = d?.querySelector<HTMLElement>("[contenteditable]");
+      if (d && ed) { d.style.display = "block"; if (document.activeElement !== ed) ed.focus(); if (document.activeElement === ed) clearInterval(t); }
+      if (++k > 40) clearInterval(t);
+    }, 50);
+    return () => clearInterval(t);
+  }, [focar]);
 
   useEffect(() => {
     const el = caixa.current!;
@@ -589,6 +616,7 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
     const escuros = new Map<number, THREE.Group>(); // sala → a penumbra no vão que leva a ela
     const sumindo: THREE.Group[] = []; // depois da abertura, cada sala nova é preparada em segundo plano
     let vivo = true;
+    const grupos = new Map<string, { grupo: THREE.Group; sala: THREE.Group }>(); // obra → peças (os números ficam presos nelas)
     function carregarObras({ g: sala, L: LARG, VAO, C: COMP, ordem, atual, est }: Sala, i: number) {
     // a sala (e o corredor até ela) só aparece inteira quando todas as obras chegaram; até lá, barra de carregamento
     const corr = corredores.find((c) => c.g === sala.parent)?.g; // o corredor que leva a ela (se houver)
@@ -612,6 +640,7 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
         if (!vivo) return;
         const { grupo, vazio, giro } = pecasDaObra(g, o.obra);
         if (vazio) return;
+        grupos.set(`${o.galeria}#${o.obra}`, { grupo, sala });
         const bb = new THREE.Box3().setFromObject(grupo), c = bb.getCenter(new THREE.Vector3());
         grupo.position.set(-c.x, -bb.min.y, -c.z);
         const pivo = new THREE.Group(); pivo.add(grupo);
@@ -688,6 +717,14 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
       arr = null; if (!ini || Math.hypot(e.clientX - ini.x, e.clientY - ini.y) > 5) return;
       const b = r.domElement.getBoundingClientRect();
       ray.setFromCamera(new THREE.Vector2(((e.clientX - b.left) / b.width) * 2 - 1, -((e.clientY - b.top) / b.height) * 2 + 1), cam);
+      if (afixarRef.current) { // prende o número no ponto clicado da peça (só a peça conta: vitrine e pedestal não)
+        const lista = [...grupos.entries()];
+        const hit = ray.intersectObjects(lista.map(([, x]) => x.grupo), true)[0]; if (!hit) return;
+        const dono = lista.find(([, x]) => { for (let o: THREE.Object3D | null = hit.object; o; o = o.parent) if (o === x.grupo) return true; return false; });
+        if (!dono) return;
+        const l = dono[1].grupo.worldToLocal(hit.point.clone());
+        afixarCb.current?.(dono[0], [l.x, l.y, l.z]); return;
+      }
       const ch = ray.intersectObjects(alvos, true)[0]?.object.userData.chave as string | undefined;
       const o = ch && lista.current.flatMap((sa) => sa.obras).find((x) => `${x.galeria}#${x.obra}` === ch);
       if (o) setAberta(o);
@@ -697,6 +734,7 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
     const ajustar = () => { const w = el.clientWidth, h = el.clientHeight; r.setSize(w, h, false); cam.aspect = w / Math.max(1, h); cam.updateProjectionMatrix(); };
     const ro = new ResizeObserver(ajustar); ro.observe(el); ajustar();
     let quadro = 0, antes = performance.now();
+    const pv = new THREE.Vector3();
     const passo = () => {
       quadro = requestAnimationFrame(passo);
       const agora = performance.now(), dt = Math.min(0.05, (agora - antes) / 1000); antes = agora;
@@ -722,6 +760,29 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
       if (aqui >= 0) salas.forEach((sa, j) => { sa.espelho.visible = Math.abs(j - aqui) <= 1; });
       cam.position.copy(pos); cam.rotation.set(pitch, yaw, 0, "YXZ");
       r.render(cena, cam);
+      r.domElement.style.cursor = afixarRef.current ? "crosshair" : "";
+      // números presos nas obras (só os da sala onde você está e perto): o número no ponto da peça, o quadro ao lado
+      cam.updateMatrixWorld();
+      const w = el.clientWidth, hh = el.clientHeight;
+      for (const nn of nums.current) {
+        const d = rotulos.current.get(nn.id); if (!d) continue;
+        const gi = grupos.get(nn.chave);
+        const editando = d.contains(document.activeElement);
+        let ver = false;
+        if (gi && gi.sala.visible && (aqui < 0 || salas[aqui]?.g === gi.sala || editando)) {
+          pv.set(nn.p[0], nn.p[1], nn.p[2]); gi.grupo.localToWorld(pv);
+          const dist = pv.distanceTo(cam.position);
+          pv.project(cam);
+          ver = editando || (pv.z < 1 && Math.abs(pv.x) < 1.05 && Math.abs(pv.y) < 1.05 && dist < 9);
+          if (ver) {
+            const x = (pv.x * 0.5 + 0.5) * w, y = (-pv.y * 0.5 + 0.5) * hh;
+            d.style.transform = `translate(${x}px, ${y}px)`;
+            const c = d.lastElementChild as HTMLElement | null; // o quadro: à direita do número, ou à esquerda perto da borda
+            if (c) { const dir = x < w - 260; c.style.left = dir ? "14px" : ""; c.style.right = dir ? "" : "14px"; c.style.top = `${Math.min(-12, hh - y - c.offsetHeight - 8)}px`; }
+          }
+        }
+        d.style.display = ver ? "block" : "none";
+      }
     };
     pronto = true;
     passo();
@@ -733,11 +794,47 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
     <div className="h-full w-full" data-galeria>
       <div ref={caixa} className="relative h-full w-full overflow-hidden rounded-lg">
         <div className="pointer-events-none absolute bottom-2 left-2 z-10 rounded bg-black/45 px-2 py-1 text-[11.5px] text-white/90">
-          Clique e arraste para olhar · W A S D ou setas para andar · clique numa obra para abrir
+          {afixar ? "Clique no ponto da obra onde o número fica" : "Clique e arraste para olhar · W A S D ou setas para andar · clique numa obra para abrir"}
+        </div>
+        <div className="pointer-events-none absolute inset-0 z-20 overflow-hidden">
+          {numeros.map((nn) => (
+            <div key={nn.id} ref={(d) => { if (d) rotulos.current.set(nn.id, d); else rotulos.current.delete(nn.id); }} className="group absolute left-0 top-0" style={{ display: "none" }}>
+              <div data-fio-num={nn.id} className="absolute -left-[9px] -top-[9px] grid h-[18px] w-[18px] place-items-center rounded-full border border-white/90 text-[10.5px] font-bold text-white shadow" style={{ background: nn.cor }}>{nn.n}</div>
+              <QuadroDoNumero n={nn.n} cor={nn.cor} texto={nn.texto}
+                onSalvar={(t) => onTextoNumero?.(nn.chave, nn.n, t)} onTirar={onTirarNumero && (() => { if (confirm(`Tirar o número ${nn.n} desta obra?`)) onTirarNumero(nn.chave, nn.n); })} />
+            </div>
+          ))}
         </div>
       </div>
       {aberta && <div className="pointer-events-auto"><ObraTelaCheia galeria={aberta.galeria} obra={aberta.obra} texto={aberta.texto} cor={aberta.cor} numeros={aberta.numeros}
         onNovoNumero={(p) => { const o = aberta; setAberta(null); onNovoNumero(o.chave, p); }} onFechar={() => setAberta(null)} /></div>}
+    </div>
+  );
+}
+
+/** Quadro do número: texto em letra bonita, fundo um pouco transparente; escreve-se direto nele e dá para usar marca-texto nas palavras. */
+function QuadroDoNumero({ n, cor, texto, onSalvar, onTirar }: { n: number; cor: string; texto: string; onSalvar: (t: string) => void; onTirar?: () => void }) {
+  const html = limparTextoNumero(texto);
+  const marcar = (c: string | null) => { document.execCommand("styleWithCSS", false, "true"); document.execCommand("hiliteColor", false, c ?? "transparent"); };
+  return (
+    <div className="pointer-events-auto absolute w-[236px] rounded-lg border border-white/70 bg-[rgba(255,251,243,0.74)] px-3 pb-2 pt-1.5 text-[#2b2520] shadow-[0_8px_28px_rgba(0,0,0,0.22)] backdrop-blur-[3px]"
+      style={{ left: 14, top: -12 }} onPointerDown={(e) => e.stopPropagation()} onWheel={(e) => e.stopPropagation()}>
+      <div className="mb-0.5 flex items-center gap-1.5 font-display text-[11px] italic tracking-wide text-[#7a6f64]">
+        <span className="inline-block h-2 w-2 rounded-full" style={{ background: cor }} />nº {n}
+        <span className="ml-auto hidden items-center gap-1 group-focus-within:flex">
+          {Object.entries(CORES_MARCA).map(([nome, c]) => (
+            <button key={nome} title={`Marca-texto ${nome}: selecione as palavras e clique`} onMouseDown={(e) => { e.preventDefault(); marcar(c); }}
+              className="h-3.5 w-3.5 rounded-full border border-black/10" style={{ background: c }} />
+          ))}
+          <button title="Tirar o marca-texto das palavras selecionadas" onMouseDown={(e) => { e.preventDefault(); marcar(null); }} className="text-[#7a6f64] hover:text-[#2b2520]"><Eraser size={11} /></button>
+          {onTirar && <button title="Tirar este número" onMouseDown={(e) => e.preventDefault()} onClick={onTirar} className="text-[#7a6f64] hover:text-[#a33]"><Trash2 size={11} /></button>}
+        </span>
+      </div>
+      <div contentEditable suppressContentEditableWarning spellCheck={false} data-ph="Escreva aqui o que este número lembra…"
+        className="max-h-[160px] overflow-auto font-display text-[14.5px] leading-[1.42] outline-none focus-visible:outline-none empty:before:italic empty:before:text-[#9a9087] empty:before:content-[attr(data-ph)]"
+        onKeyDown={(e) => { e.stopPropagation(); if (e.key === "Escape") e.currentTarget.blur(); }}
+        onBlur={(e) => { const t = limparTextoNumero(e.currentTarget.innerHTML); if (t !== html) onSalvar(t); }}
+        dangerouslySetInnerHTML={{ __html: html }} />
     </div>
   );
 }
