@@ -490,3 +490,4 @@ Uso pessoal de estudo.
 - Moldura sem textura (quadro com brilho próprio) agora brilha na própria cor: moldura escura continua escura.
 - (21/12) Árvore no canteiro: o tronco é achado pelos PONTOS mais baixos de verdade (a caixa do arvore-1.glb começa abaixo do 1º ponto; antes a árvore ficava ~70 cm fora do centro e ~25 cm acima da terra). Agora o tronco sai do meio do canteiro e entra na terra (terra a ~62% da altura do canteiro).
 - (21/12) Claraboia em S (Empresarial): borda do forro sobe em curva lisa (raio 0,38 m) até o poço de 1,5 m, mais clara para cima; vidro com dois trilhos nas bordas e montantes atravessados (cinza-alumínio); pontas do S fechadas.
+- (21/12) Claraboia em S: DEGRADÊ da luz do dia no poço (cor por vértice): embaixo o tom quente do forro, subindo clareia até um branco levemente frio; o lado esquerdo do S um pouco na sombra.

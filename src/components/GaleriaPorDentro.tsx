@@ -320,16 +320,20 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         const pocoM = new THREE.MeshBasicMaterial({ vertexColors: true, side: THREE.DoubleSide });
         const perfil: [number, number][] = []; // (afastamento para fora, altura)
         for (let a = 0; a <= ARCO; a++) { const t = (a / ARCO) * Math.PI / 2; perfil.push([RF - RF * Math.sin(t), RF - RF * Math.cos(t)]); }
-        perfil.push([0, POCO]);
-        const tom = (y: number) => { const f = Math.min(1, y / POCO); return 0.9 + 0.1 * Math.pow(f, 0.6); };
-        const fita = (pts: typeof bordas[0]) => {
+        for (let a = 1; a <= 6; a++) perfil.push([0, RF + ((POCO - RF) * a) / 6]);
+        // DEGRADÊ da luz do dia (como no render): embaixo, o mesmo tom quente do forro; subindo, clareia até o branco
+        // levemente frio do vidro. O lado esquerdo do S fica um pouco na sombra; o direito recebe mais dia.
+        const suave = (t: number) => t * t * (3 - 2 * t);
+        const tom = (y: number, sd: number) => { const f = suave(Math.min(1, Math.pow(y / POCO, 0.7))), lado = sd < 0 ? 1 - 0.08 * Math.sin(Math.PI * f) : 1;
+          const c = (0.6 + 0.4 * f) * lado; return [c * (1.02 - 0.03 * f), c * (1.0 - 0.01 * f), c * (0.96 + 0.05 * f)]; };
+        const fita = (pts: typeof bordas[0], sd = 1) => {
           const pos: number[] = [], cor: number[] = [], idx: number[] = [], M = perfil.length;
-          pts.forEach((p, k) => { for (const [d, y] of perfil) { pos.push(p.x + p.nx * d, H + y, p.z + p.nz * d); const c = tom(y); cor.push(c, c * 0.995, c * 0.985); }
+          pts.forEach((p, k) => { for (const [d, y] of perfil) { pos.push(p.x + p.nx * d, H + y, p.z + p.nz * d); cor.push(...tom(y, sd).map((c) => Math.min(1, c))); }
             if (k) for (let j = 0; j < M - 1; j++) { const a0 = (k - 1) * M + j, b0 = k * M + j; idx.push(a0, b0, a0 + 1, a0 + 1, b0, b0 + 1); } });
           const geo = new THREE.BufferGeometry(); geo.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3)); geo.setAttribute("color", new THREE.Float32BufferAttribute(cor, 3)); geo.setIndex(idx);
           g.add(new THREE.Mesh(geo, pocoM));
         };
-        fita(bordas[0]); fita(bordas[1]);
+        fita(bordas[0], -1); fita(bordas[1], 1);
         for (const k of [0, N]) fita([bordas[0][k], bordas[1][k]].map((p, i) => ({ x: p.x, z: p.z, nx: 0, nz: k ? -1 : 1, _i: i }))); // pontas fechadas
         // céu claro lá em cima e o vidro: dois trilhos ao longo das bordas e montantes atravessados, cinza-alumínio
         const ceu = new THREE.Mesh(new THREE.PlaneGeometry(L, C), new THREE.MeshBasicMaterial({ color: 0xedf3f9 }));
