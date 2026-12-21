@@ -25,19 +25,27 @@ export function linhasDoTitulo(texto: string, max: number, mede: (t: string) => 
   if (l) out.push(l); return out;
 }
 
-const LETRA = 0.1, PX = 700; // altura da letra (m) e pontos por metro
+const LETRA = 0.1, LETRA_MIN = 0.045, PX = 700; // altura da letra (m), a menor aceita e pontos por metro
+const altCartela = (linhas: number, letra: number) => linhas * letra * 1.25 + 0.0585;
+/** Maior letra com que o título cabe em larg × alt (metros). mede: largura do texto com letra de 1 m. */
+export function letraQueCabe(texto: string, larg: number, alt: number, mede: (t: string) => number, maior = LETRA) {
+  let letra = maior;
+  for (; letra > LETRA_MIN; letra -= 0.005) { const ls = linhasDoTitulo(texto, larg / letra, mede); if (altCartela(ls.length, letra) <= alt && ls.every((l) => mede(l) * letra <= larg + 1e-6)) break; }
+  return Math.max(LETRA_MIN, letra);
+}
 /** Cartela de museu do tamanho do texto: marfim, letra escura. De frente para +z, centro na origem. Null se o título está vazio. */
-export function cartelaDoTitulo(texto: string): { malha: THREE.Mesh; alt: number } | null {
+export function cartelaDoTitulo(texto: string, larg = 1.8, alt = Infinity, maior = LETRA): { malha: THREE.Mesh; alt: number; larg: number } | null {
   if (!texto.trim()) return null;
-  const c = document.createElement("canvas"), x = c.getContext("2d")!, fonte = `500 ${LETRA * PX}px "Newsreader Variable", Georgia, serif`;
+  const c = document.createElement("canvas"), x = c.getContext("2d")!, util = larg - 0.09, f = (l: number) => `500 ${l * PX}px "Newsreader Variable", Georgia, serif`;
+  x.font = f(1); const letra = letraQueCabe(texto, util, alt, (t) => x.measureText(t).width / PX, maior), fonte = f(letra);
   x.font = fonte;
-  const ls = linhasDoTitulo(texto, 1.8 * PX, (t) => x.measureText(t).width), passo = LETRA * 1.25 * PX, m = 0.045 * PX;
+  const ls = linhasDoTitulo(texto, util * PX + 1, (t) => x.measureText(t).width), passo = letra * 1.25 * PX, m = 0.045 * PX;
   c.width = Math.ceil(Math.max(...ls.map((l) => x.measureText(l).width)) + 2 * m); c.height = Math.ceil(ls.length * passo + 1.3 * m);
   x.fillStyle = "#f6f1e6"; x.fillRect(0, 0, c.width, c.height); x.fillStyle = "#14100c"; x.font = fonte; x.textAlign = "center"; x.textBaseline = "middle";
   ls.forEach((l, i) => x.fillText(l, c.width / 2, 0.65 * m + passo * (i + 0.5)));
   const map = new THREE.CanvasTexture(c); map.colorSpace = THREE.SRGBColorSpace; map.anisotropy = 8;
-  const lado = new THREE.MeshStandardMaterial({ color: 0xb8975e, roughness: 0.4, metalness: 0.6 }), frente = new THREE.MeshStandardMaterial({ map, emissive: 0xffffff, emissiveMap: map, emissiveIntensity: 0.12, roughness: 0.8 });
-  const larg = c.width / PX, alt = c.height / PX;
-  return { malha: new THREE.Mesh(new THREE.BoxGeometry(larg, alt, 0.012), [lado, lado, lado, lado, frente, lado]), alt };
+  const lado = new THREE.MeshStandardMaterial({ color: 0xb8975e, roughness: 0.4, metalness: 0.6 }), frente = new THREE.MeshBasicMaterial({ map, toneMapped: false }); // cor fixa: o foco de luz da obra não apaga as letras
+  const w = c.width / PX, h = c.height / PX;
+  return { malha: new THREE.Mesh(new THREE.BoxGeometry(w, h, 0.012), [lado, lado, lado, lado, frente, lado]), alt: h, larg: w };
 }
-export function descartarCartela(m: THREE.Mesh) { m.removeFromParent(); m.geometry.dispose(); for (const mt of m.material as THREE.MeshStandardMaterial[]) { mt.map?.dispose(); mt.dispose(); } }
+export function descartarCartela(m: THREE.Mesh) { m.removeFromParent(); m.geometry.dispose(); for (const mt of m.material as THREE.MeshBasicMaterial[]) { mt.map?.dispose(); mt.dispose(); } }

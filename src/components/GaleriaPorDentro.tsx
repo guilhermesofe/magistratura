@@ -963,9 +963,17 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         const porTitulo = () => {
           const t = titulosRef.current?.[chaveT] ?? ""; if (!vivo || t === escrito) return; escrito = t;
           if (cartela) { descartarCartela(cartela); cartela = null; }
-          const c = cartelaDoTitulo(t); if (!c) return; cartela = c.malha;
+          // no quadro (pedido do usuário): na parede logo ACIMA da moldura; sem parede sobrando em cima, ao LADO esquerdo (os quadros dos
+          // números abrem para a direita). Na abóbada a parede de cima vem para a frente: ali fica embaixo. Nunca atrás da moldura.
+          const topo = suporte.position.y + tam.y, sobra = ALT - 0.35 - topo, onde = !naParede ? "chao" : est === "crescente" ? "baixo" : sobra >= 0.2 ? "cima" : "lado";
+          const c = onde === "chao" ? cartelaDoTitulo(t) : onde === "cima" ? cartelaDoTitulo(t, Math.max(1.2, tam.z), Math.min(0.5, sobra), 0.13)
+            : onde === "lado" ? cartelaDoTitulo(t, 0.95, 1.6) : cartelaDoTitulo(t, Math.max(1.2, tam.z), Math.max(0.12, suporte.position.y - 0.1));
+          if (!c) return; cartela = c.malha;
           const eixo = new THREE.Euler(naParede ? 0 : -0.9, -lado * Math.PI / 2, 0, "YXZ"); cartela.rotation.copy(eixo);
-          if (naParede) cartela.position.set(lado * (tam.x / 2 + 0.02), Math.max(c.alt / 2 + 0.06 - suporte.position.y, -0.08 - c.alt / 2), 0);
+          const fundo = lado * (tam.x / 2 + 0.02);
+          if (onde === "cima") cartela.position.set(fundo, tam.y + 0.1 + c.alt / 2, 0);
+          else if (onde === "lado") cartela.position.set(fundo, OLHO - suporte.position.y, -lado * (tam.z / 2 + 0.15 + c.larg / 2));
+          else if (onde === "baixo") cartela.position.set(fundo, -0.04 - c.alt / 2, 0);
           else cartela.position.set(-lado * (tam.x / 2 + 0.12 + c.alt * 0.4), (c.alt / 2) * Math.cos(0.9) + 0.012, 0);
           cartela.userData.chave = chaveT; suporte.add(cartela);
         };
