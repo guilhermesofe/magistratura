@@ -34,7 +34,8 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
   salas: SalaDaGaleria[]; onNovoNumero: (chave: string, p: [number, number, number]) => void;
 }) {
   const caixa = useRef<HTMLDivElement>(null);
-  const lista = useRef(salasIn); lista.current = salasIn;
+  // uma sala por formato, sem repetir: aulas além dos formatos existentes esperam novos modelos de sala
+  const lista = useRef(salasIn); lista.current = salasIn.slice(0, ESTILOS.length);
   const [aberta, setAberta] = useState<ObraNoCorredor | null>(null);
   const [, setCarregando] = useState<Record<number, { t: number; f: number }>>({}); // sala → obras: total e já chegadas
   const chaves = salasIn.map((sa) => (sa.atual ? "*" : "") + sa.obras.map((o) => `${o.galeria}#${o.obra}`).join("|")).join("||");

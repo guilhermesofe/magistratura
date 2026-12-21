@@ -457,3 +457,4 @@ Uso pessoal de estudo.
 - Teste: __mapa() e ?atual=N na página de teste, para ver o mapa das salas (15 salas: nenhuma bate em outra).
 - Sala de vidro: sempre longa (no mínimo 9 vãos, ~43 m), mesmo sem obras.
 - Toda ligação entre salas tem corredor, inclusive da sala 1 para a 2 (sem virada direta).
+- Formatos de sala NUNCA se repetem: só há tantas salas quantos formatos (hoje 7); aulas além disso esperam novos modelos do usuário.

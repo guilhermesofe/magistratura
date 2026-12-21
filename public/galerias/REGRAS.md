@@ -229,3 +229,4 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Constitucional: cada sala tem, bem no meio, uma ÁRVORE diferente, alta até quase encostar no teto (sob o teto rebaixado, quando houver). Sala 1 = beautiful_autumn (nuvem de pontos, reduzida a 800 mil pontos: public/galerias/salas/arvore-1.glb). Lista em ARVORES_CONSTITUCIONAL. Não se atravessa o tronco.
 - A sala de vidro é sempre longa (corredor comprido de pilares e vidro), tenha ou não obras.
 - Toda ligação entre salas tem corredor, inclusive da sala 1 para a 2 (sem virada direta).
+- Formatos de sala NUNCA se repetem: só há tantas salas quantos formatos (hoje 7); aulas além disso esperam novos modelos do usuário.
