@@ -327,9 +327,10 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
       const bx = (w: number, h: number, d: number, x: number, y: number, z: number, m: THREE.Material) => {
         const b = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), m); b.position.set(x, y, z); b.receiveShadow = true; g.add(b); return b; };
       const pw = est === "noturna" ? paredeNoite : parede; // a última sala inverte a luz: paredes cinza-chumbo
-      const espelho = new Reflector(new THREE.PlaneGeometry(L, C), { textureWidth: 192, textureHeight: 384, color: 0x8a8b8c } /* baixa resolução = reflexo esfumado */);
+      const brilho = est === "shed"; // shed: piso claro e brilhante como no render (reflexo mais nítido e mais forte)
+      const espelho = new Reflector(new THREE.PlaneGeometry(L, C), brilho ? { textureWidth: 384, textureHeight: 768, color: 0xb4b5b7 } : { textureWidth: 192, textureHeight: 384, color: 0x8a8b8c } /* baixa resolução = reflexo esfumado */);
       espelho.rotation.x = -Math.PI / 2; espelho.position.set(0, 0, -C / 2); g.add(espelho);
-      const veu = new THREE.Mesh(new THREE.PlaneGeometry(L, C), new THREE.MeshStandardMaterial({ color: est === "noturna" ? 0x0c0d0f : 0xd4d5d6, roughness: 0.35, transparent: true, opacity: est === "noturna" ? 0.6 : 0.9 }));
+      const veu = new THREE.Mesh(new THREE.PlaneGeometry(L, C), new THREE.MeshStandardMaterial({ color: est === "noturna" ? 0x0c0d0f : 0xd4d5d6, roughness: 0.35, transparent: true, opacity: est === "noturna" ? 0.6 : brilho ? 0.6 : 0.9, emissive: brilho ? 0x5a5c5f : 0x000000 }));
       veu.rotation.x = -Math.PI / 2; veu.position.set(0, 0.003, -C / 2); veu.receiveShadow = true; g.add(veu);
       if (est === "vidro") {
         // teto de concreto com trilhos escuros de spots, ao comprido
