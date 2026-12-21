@@ -458,3 +458,4 @@ Uso pessoal de estudo.
 - Sala de vidro: sempre longa (no mínimo 9 vãos, ~43 m), mesmo sem obras.
 - Toda ligação entre salas tem corredor, inclusive da sala 1 para a 2 (sem virada direta).
 - Formatos de sala NUNCA se repetem: só há tantas salas quantos formatos (hoje 7); aulas além disso esperam novos modelos do usuário.
+- Sala janelas: paisagem 240 m + chão de folhas lá fora: de perto e de lado não sobra branco.
