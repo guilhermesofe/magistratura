@@ -32,7 +32,7 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
   const caixa = useRef<HTMLDivElement>(null);
   const lista = useRef(salasIn); lista.current = salasIn;
   const [aberta, setAberta] = useState<ObraNoCorredor | null>(null);
-  const [carregando, setCarregando] = useState<Record<number, number>>({}); // sala → obras ainda chegando
+  const [carregando, setCarregando] = useState<Record<number, { t: number; f: number }>>({}); // sala → obras: total e já chegadas
   const chaves = salasIn.map((sa) => (sa.atual ? "*" : "") + sa.obras.map((o) => `${o.galeria}#${o.obra}`).join("|")).join("||");
 
   useEffect(() => {
@@ -57,8 +57,8 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
     const PORTA_L = 2.4; // vão de passagem entre as salas: só um buraco, DO CHÃO AO TETO (sem verga, batente ou folha)
     /** Monta uma sala no grupo g (eixo ao longo de -z, entrada em z = 0): piso com reflexo, sanca de ponta a ponta,
      *  teto rebaixado ou CLARABOIA, paredes. portaEsqZ: vão na parede esquerda (z do centro); portaFrente: vão no meio da parede da entrada. */
-    // lateral de vidro do chão ao teto, com pilares de concreto, e a paisagem lá fora (foto da floresta na névoa)
-    const paisagem = new THREE.TextureLoader().load("/galerias/salas/paisagem-floresta.jpg", (t) => { t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; });
+    // lateral de vidro do chão ao teto, com pilares de concreto, e a paisagem lá fora (panorâmica 4:1 do bosque no outono, 16384 × 4096)
+    const paisagem = new THREE.TextureLoader().load("/galerias/salas/paisagem-outono.jpg", (t) => { t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; });
     const vidraca = (g: THREE.Group, L: number, C: number, H: number) => {
       const concreto = new THREE.MeshStandardMaterial({ color: 0xcfcac2, roughness: 0.95 });
       const caixilho = new THREE.MeshStandardMaterial({ color: 0x55585c, roughness: 0.5, metalness: 0.5 });
@@ -67,12 +67,10 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
       for (let z = 0; z >= -C; z -= 4) { const p = new THREE.Mesh(new THREE.BoxGeometry(0.5, H, 0.5), concreto); p.position.set(x - 0.15, H / 2, Math.max(-C + 0.25, Math.min(-0.25, z))); g.add(p); }
       for (let z = -1; z > -C; z -= 1) { const m = new THREE.Mesh(new THREE.BoxGeometry(0.05, H, 0.05), caixilho); m.position.set(x, H / 2, z); g.add(m); }
       const v = new THREE.Mesh(new THREE.PlaneGeometry(C, H), vidro); v.rotation.y = -Math.PI / 2; v.position.set(x, H / 2, -C / 2); g.add(v);
-      // lá fora: terraço e a paisagem bem grande, longe (parece infinita)
-      const terraco = new THREE.Mesh(new THREE.PlaneGeometry(8, C + 20), new THREE.MeshStandardMaterial({ color: 0x9c968c, roughness: 0.9 }));
-      terraco.rotation.x = -Math.PI / 2; terraco.position.set(x + 4, -0.05, -C / 2); g.add(terraco);
-      const larg = Math.max(60, C * 2.2), alt = larg * (1014 / 2000);
+      // lá fora: a panorâmica grande e perto o bastante para encher a janela toda (sem faixa cinza em cima ou embaixo)
+      const larg = Math.max(100, C * 3), alt = larg / 4; // panorâmica 4:1
       const fundo = new THREE.Mesh(new THREE.PlaneGeometry(larg, alt), new THREE.MeshBasicMaterial({ map: paisagem, fog: false }));
-      fundo.rotation.y = -Math.PI / 2; fundo.position.set(x + 30, alt * 0.32, -C / 2); g.add(fundo);
+      fundo.rotation.y = -Math.PI / 2; fundo.position.set(x + 12, alt / 2 - alt * 0.2, -C / 2); /* o chão de folhas da foto fica na altura do piso */ g.add(fundo);
     };
     const construirSala = (g: THREE.Group, est: EstiloSala, L: number, C: number, portaEsqZ: number | null, portaDirZ: number | null, portaFrente: boolean) => {
       const bx = (w: number, h: number, d: number, x: number, y: number, z: number, m: THREE.Material) => {
@@ -237,6 +235,7 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
     /** Onde se pode andar: dentro de uma das salas ou no vão de uma porta (contas no sistema de cada sala). */
     const tmp = new THREE.Vector3();
     const pode = (x: number, z: number) => salas.some(({ g, L, C, pe, pd, est, frente }) => {
+      if (!g.visible) return false; // sala ainda carregando: não entra
       const m = 0.4;
       tmp.set(x, 0, z); g.worldToLocal(tmp);
       if (est === "pilares" && Math.abs(Math.abs(tmp.x) - (L / 2 - PILAR_DA_PAREDE)) < 0.35 && tmp.z < -1.6 && ((-tmp.z - 2 + 0.35) % 4) < 0.7) return false; // não atravessa pilar
@@ -245,6 +244,7 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
       const noVao = (pz: number | null, lado: number) => pz !== null && Math.abs(tmp.z - pz) < PORTA_L / 2 - m && tmp.x * lado >= L / 2 - 0.5 && tmp.x * lado <= L / 2 + 0.3;
       return noVao(pe, -1) || noVao(pd, 1) || (frente && Math.abs(tmp.x) < PORTA_L / 2 - m && tmp.z > -0.6 && tmp.z < 0.4);
     }) || corredores.some(({ g, len }) => {
+      if (!g.visible) return false;
       tmp.set(x, 0, z); g.worldToLocal(tmp);
       if (Math.abs(tmp.x) < PORTA_L / 2 - 0.35 && tmp.z < 0.4 && tmp.z > -len + 0.35) return true;
       return tmp.x >= 0 && tmp.x <= PORTA_L / 2 + 0.6 && tmp.z < -len + PORTA_L - 0.4 && tmp.z > -len + 0.4;
@@ -262,9 +262,23 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
 
     // obras: alternando as paredes, na ordem da apostila
     const alvos: THREE.Object3D[] = [];
+    let pronto = false; // depois da abertura, cada sala nova é preparada em segundo plano
     let vivo = true;
     function carregarObras({ g: sala, L: LARG, VAO, C: COMP, ordem, atual, est }: Sala, i: number) {
-    if (ordem.length) setCarregando((c) => ({ ...c, [i]: ordem.length }));
+    // a sala (e o corredor até ela) só aparece inteira quando todas as obras chegaram; até lá, barra de carregamento
+    const corr = corredores.find((c) => c.g === sala.parent)?.g; // o corredor que leva a ela (se houver)
+    const ver = (v: boolean) => { sala.visible = v; if (corr) corr.visible = v; };
+    // sem travar: prepara os materiais e as luzes da sala nova em segundo plano (compileAsync) e só então mostra
+    const mostrar = () => {
+      if (!pronto) { ver(true); return; } // salas da abertura: aparecem junto com o resto
+      if (paisagem.image) r.initTexture(paisagem); // a foto grande da janela sobe para a placa antes de aparecer
+      ver(true); const preparo = r.compileAsync(cena, cam); ver(false);
+      preparo.then(() => { if (vivo) ver(true); }).catch(() => { if (vivo) ver(true); });
+    };
+    if (pronto) ver(false); else if (i > 0 && ordem.length) ver(false);
+    let feitas = 0;
+    if (!ordem.length) mostrar(); // sala vazia
+    if (ordem.length) setCarregando((c) => ({ ...c, [i]: { t: ordem.length, f: 0 } }));
     ordem.forEach((o, idx) => {
       const so1 = est === "vidro"; // sala de vidro: todas as obras na parede branca da esquerda (a direita é vidro)
       const lado = so1 ? -1 : idx % 2 ? 1 : -1, z = -2 - VAO / 2 - (so1 ? idx : Math.floor(idx / 2)) * VAO;
@@ -307,7 +321,11 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
         suporte.traverse((m) => { const ms = m as THREE.Mesh; if (ms.isMesh) { ms.castShadow = true; ms.receiveShadow = true; ms.userData.chave = `${o.galeria}#${o.obra}`; } });
         sala.add(suporte); alvos.push(suporte);
         spot(sala, lado * (LARG / 2 - SANCA * 0.45), z, new THREE.Vector3(lado * LARG / 2, 1.4, z) /* mira a parede: o arco de luz nasce no alto e desce, como na imagem */, atual /* sombra só na sala da apostila aberta (mais leve) */);
-      }).catch(() => {}).finally(() => { if (vivo) setCarregando((c) => { const n = (c[i] ?? 1) - 1; const r = { ...c }; if (n > 0) r[i] = n; else delete r[i]; return r; }); });
+      }).catch(() => {}).finally(() => {
+        if (!vivo) return;
+        feitas++; if (feitas === ordem.length) mostrar();
+        setCarregando((c) => { const r = { ...c }; if (feitas < ordem.length) r[i] = { t: ordem.length, f: feitas }; else delete r[i]; return r; });
+      });
     });
     }
     // abre as salas até a da apostila aberta; as seguintes só abrem quando você chega na saída da última aberta
@@ -361,11 +379,11 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
       const v = 2.2 * dt;
       const nx = pos.x + (-Math.sin(yaw) * f + Math.cos(yaw) * l) * v, nz = pos.z + (-Math.cos(yaw) * f - Math.sin(yaw) * l) * v;
       if (pode(nx, pos.z)) pos.x = nx; if (pode(pos.x, nz)) pos.z = nz; // não atravessa parede; passa pela porta
-      // chegou perto da saída da última sala aberta: abre a seguinte (o aviso "carregando" aparece até as obras chegarem)
+      // entrou no vão da saída (o começo do corredor): só então a sala seguinte começa a carregar
       const ult = salas[salas.length - 1];
       if (ult && ult.pe !== null && salas.length < lista.current.length) {
         tmp.set(pos.x, 0, pos.z); ult.g.worldToLocal(tmp);
-        if (tmp.z < ult.pe + 5 && Math.abs(tmp.x) < ult.L / 2 + 1) abrirSala(salas.length);
+        if (Math.abs(tmp.z - ult.pe) < PORTA_L / 2 && tmp.x < -ult.L / 2 + 0.3) abrirSala(salas.length);
       }
       // piso que reflete: só na sala onde você está e nas vizinhas (as outras não redesenham a cena à toa)
       const aqui = salas.findIndex(({ g, L, C }) => { tmp.set(pos.x, 0, pos.z); g.worldToLocal(tmp); return Math.abs(tmp.x) < L / 2 + 0.5 && tmp.z < 0.5 && tmp.z > -C - 0.5; });
@@ -373,6 +391,7 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
       cam.position.copy(pos); cam.rotation.set(pitch, yaw, 0, "YXZ");
       r.render(cena, cam);
     };
+    pronto = true;
     passo();
     return () => { vivo = false; cancelAnimationFrame(quadro); ro.disconnect(); r.dispose(); r.domElement.remove(); };
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -386,7 +405,10 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
         </div>
         {Object.keys(carregando).length > 0 && (
           <div className="pointer-events-none absolute left-1/2 top-3 z-10 -translate-x-1/2 rounded bg-black/55 px-3 py-1 text-[12px] text-white">
-            Carregando sala {Number(Object.keys(carregando)[0]) + 1}…
+            {(() => { const [k, v] = Object.entries(carregando)[0]; return (<>
+              Carregando sala {Number(k) + 1}… {v.f} de {v.t} obras
+              <div className="mt-1 h-1.5 w-48 overflow-hidden rounded bg-white/25"><div className="h-full bg-white transition-all" style={{ width: `${(100 * v.f) / v.t}%` }} /></div>
+            </>); })()}
           </div>
         )}
       </div>
