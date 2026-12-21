@@ -35,11 +35,12 @@ const DIV_VAO = 4; // divisória no meio da sala: largura do vão central (só u
 const PILAR = 0.35, PILAR_DA_PAREDE = 2.2; // pilares finos (m) e distância deles até a parede
 
 /** A galeria da matéria por dentro: cada sala é uma apostila do curso, na ordem; uma porta (só um vão) no fim de cada sala leva à seguinte. */
-export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero, afixar = false, onAfixar, onTextoNumero, onTirarNumero, focar }: {
-  salas: SalaDaGaleria[]; onNovoNumero: (chave: string, p: [number, number, number]) => void;
+export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfixar, onMudarNumero, onTirarNumero, focar }: {
+  salas: SalaDaGaleria[];
   /** modo "número": o próximo clique numa obra prende o número naquele ponto da peça (na hora, sem abrir a obra) */
   afixar?: boolean; onAfixar?: (chave: string, p: [number, number, number]) => void;
-  onTextoNumero?: (chave: string, n: number, texto: string) => void; onTirarNumero?: (chave: string, n: number) => void;
+  /** texto (com marca-texto) e tamanho da letra do quadro do número */
+  onMudarNumero?: (chave: string, n: number, muda: { texto?: string; tam?: number }) => void; onTirarNumero?: (chave: string, n: number) => void;
   /** número recém-criado ("chave|n"): o quadro dele já abre pronto para escrever */
   focar?: string | null;
 }) {
@@ -52,7 +53,7 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero, afixar 
   // números presos nas obras: cada um com o seu quadro ao lado (posição atualizada a cada quadro do desenho)
   const numeros = [...new Map(lista.current.flatMap((sa) => sa.obras.flatMap((o) => o.numeros.map((nn) => {
     const id = `${o.chave}|${nn.n}`;
-    return [id, { id, chave: o.chave, n: nn.n, p: nn.p, texto: nn.texto ?? "", cor: o.cor }] as const;
+    return [id, { id, chave: o.chave, n: nn.n, p: nn.p, texto: nn.texto ?? "", tam: nn.tam ?? 14.5, cor: o.cor }] as const;
   })))).values()];
   const nums = useRef(numeros); nums.current = numeros;
   const rotulos = useRef(new Map<string, HTMLDivElement>());
@@ -803,20 +804,20 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero, afixar 
           {numeros.map((nn) => (
             <div key={nn.id} ref={(d) => { if (d) rotulos.current.set(nn.id, d); else rotulos.current.delete(nn.id); }} className="group absolute left-0 top-0" style={{ display: "none" }}>
               <div data-fio-num={nn.id} className="absolute -left-[9px] -top-[9px] grid h-[18px] w-[18px] place-items-center rounded-full border border-white/90 text-[10.5px] font-bold text-white shadow" style={{ background: nn.cor }}>{nn.n}</div>
-              <QuadroDoNumero n={nn.n} cor={nn.cor} texto={nn.texto}
-                onSalvar={(t) => onTextoNumero?.(nn.chave, nn.n, t)} onTirar={onTirarNumero && (() => { if (confirm(`Tirar o número ${nn.n} desta obra?`)) onTirarNumero(nn.chave, nn.n); })} />
+              <QuadroDoNumero n={nn.n} cor={nn.cor} texto={nn.texto} tam={nn.tam}
+                onSalvar={(t) => onMudarNumero?.(nn.chave, nn.n, { texto: t })} onTam={(t) => onMudarNumero?.(nn.chave, nn.n, { tam: t })} onTirar={onTirarNumero && (() => { if (confirm(`Tirar o número ${nn.n} desta obra?`)) onTirarNumero(nn.chave, nn.n); })} />
             </div>
           ))}
         </div>
       </div>
       {aberta && <div className="pointer-events-auto"><ObraTelaCheia galeria={aberta.galeria} obra={aberta.obra} texto={aberta.texto} cor={aberta.cor} numeros={aberta.numeros}
-        onNovoNumero={(p) => { const o = aberta; setAberta(null); onNovoNumero(o.chave, p); }} onFechar={() => setAberta(null)} /></div>}
+        onFechar={() => setAberta(null)} /></div>}
     </div>
   );
 }
 
 /** Quadro do número: texto em letra bonita, fundo um pouco transparente; escreve-se direto nele e dá para usar marca-texto nas palavras. */
-function QuadroDoNumero({ n, cor, texto, onSalvar, onTirar }: { n: number; cor: string; texto: string; onSalvar: (t: string) => void; onTirar?: () => void }) {
+function QuadroDoNumero({ n, cor, texto, tam, onSalvar, onTam, onTirar }: { n: number; cor: string; texto: string; tam: number; onSalvar: (t: string) => void; onTam: (t: number) => void; onTirar?: () => void }) {
   const html = limparTextoNumero(texto);
   const marcar = (c: string | null) => { document.execCommand("styleWithCSS", false, "true"); document.execCommand("hiliteColor", false, c ?? "transparent"); };
   return (
@@ -829,12 +830,16 @@ function QuadroDoNumero({ n, cor, texto, onSalvar, onTirar }: { n: number; cor: 
             <button key={nome} title={`Marca-texto ${nome}: selecione as palavras e clique`} onMouseDown={(e) => { e.preventDefault(); marcar(c); }}
               className="h-3.5 w-3.5 rounded-full border border-black/10" style={{ background: c }} />
           ))}
+          {([[-1, "A−", "Letra menor"], [1, "A+", "Letra maior"]] as const).map(([d, r, t]) => (
+            <button key={r} title={t} onMouseDown={(e) => { e.preventDefault(); onTam(Math.min(26, Math.max(10, tam + d * 1.5))); }}
+              className="px-0.5 font-sans text-[10.5px] font-semibold not-italic text-[#7a6f64] hover:text-[#2b2520]">{r}</button>
+          ))}
           <button title="Tirar o marca-texto das palavras selecionadas" onMouseDown={(e) => { e.preventDefault(); marcar(null); }} className="text-[#7a6f64] hover:text-[#2b2520]"><Eraser size={11} /></button>
           {onTirar && <button title="Tirar este número" onMouseDown={(e) => e.preventDefault()} onClick={onTirar} className="text-[#7a6f64] hover:text-[#a33]"><Trash2 size={11} /></button>}
         </span>
       </div>
       <div contentEditable suppressContentEditableWarning spellCheck={false} data-ph="Escreva aqui o que este número lembra…"
-        className="max-h-[160px] overflow-auto font-display text-[14.5px] leading-[1.42] outline-none focus-visible:outline-none empty:before:italic empty:before:text-[#9a9087] empty:before:content-[attr(data-ph)]"
+        style={{ fontSize: tam }} className="max-h-[160px] overflow-auto font-display leading-[1.42] outline-none focus-visible:outline-none empty:before:italic empty:before:text-[#9a9087] empty:before:content-[attr(data-ph)]"
         onKeyDown={(e) => { e.stopPropagation(); if (e.key === "Escape") e.currentTarget.blur(); }}
         onBlur={(e) => { const t = limparTextoNumero(e.currentTarget.innerHTML); if (t !== html) onSalvar(t); }}
         dangerouslySetInnerHTML={{ __html: html }} />

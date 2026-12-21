@@ -6,10 +6,10 @@ import * as THREE from "three";
 import { GLTFLoader, type GLTF } from "three/examples/jsm/loaders/GLTFLoader.js";
 import { MeshoptDecoder } from "three/examples/jsm/libs/meshopt_decoder.module.js";
 import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
-import { Maximize2, Minimize2, Plus } from "lucide-react";
+import { Maximize2, Minimize2 } from "lucide-react";
 
-export interface NumeroNaObra { n: number; p: [number, number, number]; texto?: string }
-interface Extras { numeros?: NumeroNaObra[]; cor?: string; chave?: string; onNovoNumero?: (p: [number, number, number]) => void }
+export interface NumeroNaObra { n: number; p: [number, number, number]; texto?: string; tam?: number }
+interface Extras { numeros?: NumeroNaObra[]; cor?: string; chave?: string }
 
 const cache = new Map<string, Promise<GLTF>>();
 export const carregar = (galeria: string) => {
@@ -17,28 +17,10 @@ export const carregar = (galeria: string) => {
   return cache.get(galeria)!;
 };
 
-export default function ObraEm3D({ galeria, obra, altura = 230, ...ex }: { galeria: string; obra: string; altura?: number } & Extras) {
-  const [grande, setGrande] = useState(false);
-  const novo = ex.onNovoNumero ? (p: [number, number, number]) => { setGrande(false); ex.onNovoNumero!(p); } : undefined;
-  return (
-    <>
-      <Cena galeria={galeria} obra={obra} style={{ height: altura }} onAmpliar={() => setGrande(true)} grande={false} {...ex} />
-      {grande && (
-        <div className="fixed inset-0 z-[80] bg-black/80 p-6" onPointerDown={(e) => e.stopPropagation()}>
-          <Cena galeria={galeria} obra={obra} style={{ height: "100%" }} onAmpliar={() => setGrande(false)} grande {...ex} onNovoNumero={novo} />
-        </div>
-      )}
-    </>
-  );
-}
-
-function Cena({ galeria, obra, style, onAmpliar, grande, numeros = [], cor = "#c0392b", chave, onNovoNumero }: { galeria: string; obra: string; style: React.CSSProperties; onAmpliar: () => void; grande: boolean } & Extras) {
+function Cena({ galeria, obra, style, onAmpliar, grande, numeros = [], cor = "#c0392b", chave }: { galeria: string; obra: string; style: React.CSSProperties; onAmpliar: () => void; grande: boolean } & Extras) {
   const caixa = useRef<HTMLDivElement>(null);
   const rotulos = useRef<(HTMLDivElement | null)[]>([]);
   const nums = useRef(numeros); nums.current = numeros;
-  const [pondo, setPondo] = useState(false);
-  const pondoRef = useRef(false); pondoRef.current = pondo;
-  const novoRef = useRef(onNovoNumero); novoRef.current = onNovoNumero;
   const [estado, setEstado] = useState<"carregando" | "pronto" | "sem">("carregando");
   useEffect(() => {
     const el = caixa.current!;
@@ -66,19 +48,6 @@ function Cena({ galeria, obra, style, onAmpliar, grande, numeros = [], cor = "#c
     ctl.enabled = grande; ctl.enableDamping = true; ctl.enablePan = false; ctl.maxPolarAngle = Math.PI * 0.5 - 0.02; // gira para onde quiser, sem atravessar o chão
     let vivo = true, quadro = 0;
     let obraGrupo: THREE.Group | null = null;
-    const ray = new THREE.Raycaster();
-    let inicio: { x: number; y: number } | null = null;
-    const baixo = (e: PointerEvent) => { inicio = { x: e.clientX, y: e.clientY }; };
-    const cima = (e: PointerEvent) => {
-      if (!pondoRef.current || !obraGrupo || !inicio || Math.hypot(e.clientX - inicio.x, e.clientY - inicio.y) > 5) return;
-      const b = r.domElement.getBoundingClientRect();
-      ray.setFromCamera(new THREE.Vector2(((e.clientX - b.left) / b.width) * 2 - 1, -((e.clientY - b.top) / b.height) * 2 + 1), cam);
-      const hit = ray.intersectObject(obraGrupo, true)[0];
-      if (!hit) return;
-      const l = obraGrupo.worldToLocal(hit.point.clone());
-      setPondo(false); novoRef.current?.([l.x, l.y, l.z]);
-    };
-    r.domElement.addEventListener("pointerdown", baixo); r.domElement.addEventListener("pointerup", cima);
 
     carregar(galeria).then((g) => {
       if (!vivo) return;
@@ -134,11 +103,11 @@ function Cena({ galeria, obra, style, onAmpliar, grande, numeros = [], cor = "#c
       });
     };
     girar();
-    return () => { r.domElement.removeEventListener("pointerdown", baixo); r.domElement.removeEventListener("pointerup", cima); vivo = false; cancelAnimationFrame(quadro); ro.disconnect(); ctl.dispose(); r.dispose(); r.domElement.remove(); };
+    return () => { vivo = false; cancelAnimationFrame(quadro); ro.disconnect(); ctl.dispose(); r.dispose(); r.domElement.remove(); };
   }, [galeria, obra, grande]);
 
   return (
-    <div ref={caixa} className={`relative w-full overflow-hidden rounded-md bg-[#0d0c0b] ${grande ? (pondo ? "cursor-crosshair" : "") : "cursor-zoom-in"}`} style={style}
+    <div ref={caixa} className={`relative w-full overflow-hidden rounded-md bg-[#0d0c0b] ${grande ? "" : "cursor-zoom-in"}`} style={style}
       onPointerDown={(e) => e.stopPropagation()} onWheel={(e) => { if (grande) e.stopPropagation(); }}
       onClick={() => { if (!grande) onAmpliar(); }} title={grande ? "Arraste para girar · roda para zoom" : "Clique para abrir a obra"}>
       {estado !== "pronto" && (
@@ -151,12 +120,6 @@ function Cena({ galeria, obra, style, onAmpliar, grande, numeros = [], cor = "#c
           className="pointer-events-none absolute left-0 top-0 z-10 h-[18px] w-[18px] place-items-center rounded-full border border-white/80 text-[10.5px] font-bold text-white shadow"
           style={{ background: cor, display: "none" }}>{nn.n}</div>
       ))}
-      {grande && onNovoNumero && (
-        <button onClick={(e) => { e.stopPropagation(); setPondo((x) => !x); }}
-          className={`absolute left-3 top-3 z-10 flex items-center gap-1 rounded-md px-2.5 py-1.5 text-[12.5px] ${pondo ? "bg-white text-black" : "bg-black/60 text-white/90 hover:text-white"}`}>
-          <Plus size={13} /> {pondo ? "Clique no ponto da obra" : "Número"}
-        </button>
-      )}
       <button onClick={(e) => { e.stopPropagation(); onAmpliar(); }} title={grande ? "Fechar" : "Ampliar"} className="absolute right-1.5 top-1.5 z-10 rounded bg-black/50 p-1 text-white/80 hover:text-white">
         {grande ? <Minimize2 size={14} /> : <Maximize2 size={14} />}
       </button>

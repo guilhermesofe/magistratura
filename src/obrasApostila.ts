@@ -39,7 +39,7 @@ export function cartoesDasObras(numeros: NumeroObra[], pav: PavilhaoNaApostila):
 export const cabecalho = (texto: string) => texto.split("\n")[0];
 
 /** Número posto na obra (ponto 3D na peça) ligado por um fio a um trecho da apostila. */
-export interface FioObra { n: number; p: [number, number, number]; arquivo: string; pagina: number; x: number; y: number; texto?: string }
+export interface FioObra { n: number; p: [number, number, number]; arquivo: string; pagina: number; x: number; y: number; texto?: string; tam?: number }
 export type FiosPorObra = Record<string, FioObra[]>;
 export const CHAVE_FIOS = "obra.fios";
 export const chaveObra = (galeria: string, obra: string) => `${galeria}#${obra}`;
