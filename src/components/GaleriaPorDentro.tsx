@@ -228,7 +228,7 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
       const sa = lista.current[i];
       const est = sa.estilo ?? ESTILOS[i % ESTILOS.length], { L, VAO } = MEDIDAS[est];
       const ordem = [...sa.obras].sort((a, b) => a.pagina - b.pagina || a.y - b.y);
-      const C = Math.max(2, est === "vidro" ? ordem.length : Math.ceil(ordem.length / 2)) * VAO + 4 + PORTA_FOLGA;
+      const C = (est === "vidro" ? Math.max(9, ordem.length) /* a de vidro é sempre longa */ : Math.max(2, Math.ceil(ordem.length / 2))) * VAO + 4 + PORTA_FOLGA;
       const ultima = i === lista.current.length - 1, ant = salas[i - 1];
       const g = new THREE.Group();
       if (!ant) cena.add(g);
