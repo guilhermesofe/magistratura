@@ -233,3 +233,4 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Sala de VIDRO: paisagem 360 de outono (paisagem-360-outono.jpg) em volta da sala. Sala de JANELAS: paisagem 360 do bosque das fadas (paisagem-360-fadas.jpg); floresta vermelha (paisagem-janelas.jpg) guardada. paisagem-outono.jpg fica guardada.
 - Sala de janelas: os redondos brancos das paredes viraram claraboias redondas (buracos reais, com aro), que mostram a mesma paisagem 360 de ângulos diferentes ao andar.
 - Cada sala tem um traço próprio NA ALTURA DO OLHAR (não só no teto). Seguir fielmente os renders enviados pelo usuário para cada sala.
+- Sala SHED: o vidro mostra o céu "anime" (paisagem-360-anime.jpg), as nuvens da parte de cima. Vidro de claraboia sempre com a face virada para dentro da sala.

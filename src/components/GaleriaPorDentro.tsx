@@ -83,6 +83,10 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
     // céu visto por claraboias: o vidro mostra o céu na direção do olhar (como um buraco de verdade para fora)
     const ceuEnv = ceuMar.clone(); ceuEnv.mapping = THREE.EquirectangularRefractionMapping;
     const vistaCeu = new THREE.MeshBasicMaterial({ envMap: ceuEnv, refractionRatio: 1, side: THREE.DoubleSide });
+    // céu "anime" (azul com nuvens e sol) para o vidro inclinado da sala shed
+    const ceuAnime = tex360("/galerias/salas/paisagem-360-anime.jpg");
+    const vistaAnime = new THREE.MeshBasicMaterial({ side: THREE.DoubleSide, refractionRatio: 1,
+      envMap: new THREE.TextureLoader().load("/galerias/salas/paisagem-360-anime.jpg", (t) => { t.colorSpace = THREE.SRGBColorSpace; t.mapping = THREE.EquirectangularRefractionMapping; }) });
     /** Paisagem 360 em volta da sala (aparece por toda abertura: janela, vidro, claraboia). */
     const ceu360 = (g: THREE.Group, t: THREE.Texture, C: number, desce = 0) => {
       const esf = new THREE.Mesh(new THREE.SphereGeometry(Math.max(60, C), 64, 32), new THREE.MeshBasicMaterial({ map: t, side: THREE.BackSide, fog: false }));
@@ -95,7 +99,9 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
       const cv = document.createElement("canvas"); cv.width = cv.height = 128; const cx = cv.getContext("2d")!;
       if (forma === "cone") { const gr = cx.createRadialGradient(64, 0, 4, 64, 30, 110); gr.addColorStop(0, "rgba(255,246,232,0.45)"); gr.addColorStop(1, "rgba(255,246,232,0)"); cx.fillStyle = gr; cx.beginPath(); cx.moveTo(52, 0); cx.lineTo(76, 0); cx.lineTo(118, 128); cx.lineTo(10, 128); cx.fill(); }
       else if (forma === "disco") { const gr = cx.createRadialGradient(64, 64, 10, 64, 64, 64); gr.addColorStop(0, "rgba(255,255,255,0.8)"); gr.addColorStop(1, "rgba(255,255,255,0)"); cx.fillStyle = gr; cx.fillRect(0, 0, 128, 128); }
-      else if (forma === "listras") { for (let y = 0; y < 128; y += 8) { cx.fillStyle = "rgba(255,255,250,0.55)"; cx.fillRect(4, y, 120, 6); } }
+      else if (forma === "listras") { // luz do dia suave, com a sombra fraca dos caixilhos e bordas esfumadas
+        cx.filter = "blur(3px)"; cx.fillStyle = "rgba(255,253,246,0.22)"; cx.fillRect(10, 4, 108, 120);
+        for (let y = 6; y < 122; y += 10) { cx.fillStyle = "rgba(255,253,246,0.28)"; cx.fillRect(10, y, 108, 7); } }
       else { for (let k = 0; k < 20; k++) { cx.fillStyle = `rgba(255,255,255,${0.05})`; cx.fillRect(k * 2, k * 2, 128 - k * 4, 128 - k * 4); } }
       const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; return t;
     };
@@ -231,24 +237,56 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
         }
         const w = new THREE.Mesh(new THREE.PlaneGeometry(L, A), agua); w.rotation.x = -Math.PI / 2; w.position.set(0, 0.03, -C + A / 2); g.add(w);
       } else if (est === "shed") {
-        // 25: dentes de serra ao comprido: plano inclinado branco + faixa de vidro em pé com caixilhos; luz do dia em diagonal
-        const n = 3, passo = (L - 2 * SANCA) / n, h = 1.5;
-        ceu360(g, ceuMar, C);
-        const pin = new THREE.MeshBasicMaterial({ color: 0xe9ebee, side: THREE.DoubleSide }); // branco iluminado pelo dia, como no render
+        // 25 (fiel ao render): dentes de serra ao comprido. Cada dente: vidro INCLINADO à esquerda (com caixilhos
+        // atravessados) + plano branco que desce para a direita. A luz entra pelo vidro e cai em diagonal para a direita.
+        const n = 2, passo = (L - 2 * SANCA) / n, h = 1.5, gx = 0.9; // gx: largura do vidro vista de baixo
+        ceu360(g, ceuAnime, C);
+        const pin = new THREE.MeshBasicMaterial({ color: 0xe9ebee, side: THREE.DoubleSide }); // branco iluminado pelo dia
+        const pinG = new THREE.MeshBasicMaterial({ vertexColors: true, side: THREE.DoubleSide });
+        const vidroAzul = vistaAnime;                                                                   // céu azul com nuvens pelo vidro
+        const perfil = new THREE.MeshBasicMaterial({ color: 0x5c6066 });                                  // perfis finos cinza-escuro
+        const quad = (p: THREE.Vector3[], m: THREE.Material, uv?: number[]) => { const q = new THREE.BufferGeometry().setFromPoints(p);
+          q.setIndex([0, 1, 2, 0, 2, 3]); if (uv) q.setAttribute("uv", new THREE.Float32BufferAttribute(uv, 2)); q.computeVertexNormals(); const me = new THREE.Mesh(q, m); g.add(me); return me; };
+        const cvB = document.createElement("canvas"); cvB.width = cvB.height = 64; const cb = cvB.getContext("2d")!; cb.fillStyle = "#4a4e54"; cb.fillRect(0, 0, 64, 4);
+        const barras = new THREE.CanvasTexture(cvB); barras.wrapS = barras.wrapT = THREE.RepeatWrapping;
+        const caixilhos = new THREE.MeshBasicMaterial({ map: barras, transparent: true, alphaTest: 0.5, side: THREE.DoubleSide });
+        const V = (x: number, y: number, z: number) => new THREE.Vector3(x, y, z), R = C / 0.55;
         for (let k = 0; k < n; k++) {
-          const x0 = -L / 2 + SANCA + k * passo, x1 = x0 + passo;
-          // plano inclinado: alto junto ao vidro (x0), desce até o forro em x1 — feito pelos 4 cantos
-          const gi = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(x0, H + h, 0), new THREE.Vector3(x1, H, 0), new THREE.Vector3(x1, H, -C), new THREE.Vector3(x0, H + h, -C)]);
-          gi.setIndex([0, 1, 2, 0, 2, 3]); gi.computeVertexNormals(); g.add(new THREE.Mesh(gi, pin));
-          const vid = new THREE.Mesh(new THREE.PlaneGeometry(C, h), vistaCeu); vid.rotation.y = Math.PI / 2; vid.position.set(x0, H + h / 2, -C / 2); g.add(vid);
-          for (let z = -0.3; z > -C; z -= 0.55) bx(0.05, h, 0.04, x0, H + h / 2, z, grafite);
-          bx(0.06, 0.06, C, x0, H + 0.03, -C / 2, grafite); bx(0.06, 0.06, C, x0, H + h - 0.03, -C / 2, grafite);
-          for (const zf of [0.05, -C - 0.05]) { const tri = new THREE.Shape(); tri.moveTo(x0, H); tri.lineTo(x1, H); tri.lineTo(x0, H + h); tri.closePath();
+          const x0 = -L / 2 + SANCA + k * passo, x1 = x0 + passo, xt = x0 + gx;
+          quad([V(x0, H, -C), V(xt, H + h, -C), V(xt, H + h, 0), V(x0, H, 0)], vidroAzul); // face para dentro (senão vira espelho)                              // vidro inclinado
+          quad([V(x0, H - 0.005, 0), V(xt, H + h - 0.005, 0), V(xt, H + h - 0.005, -C), V(x0, H - 0.005, -C)], caixilhos, [0, 0, 1, 0, 1, R, 0, R]);
+          const pl = quad([V(xt, H + h, 0), V(x1, H, 0), V(x1, H, -C), V(xt, H + h, -C)], pinG);                         // plano branco
+          pl.geometry.setAttribute("color", new THREE.Float32BufferAttribute([0.96, 0.96, 0.97, 0.5, 0.51, 0.53, 0.5, 0.51, 0.53, 0.96, 0.96, 0.97], 3)); // claro no alto, sombra embaixo
+          bx(0.035, 0.035, C, x0, H, -C / 2, perfil); bx(0.035, 0.035, C, xt, H + h, -C / 2, perfil);
+          for (const zf of [0.05, -C - 0.05]) { const tri = new THREE.Shape(); tri.moveTo(x0, H); tri.lineTo(x1, H); tri.lineTo(xt, H + h); tri.closePath();
             const t = new THREE.Mesh(new THREE.ShapeGeometry(tri), pin); t.position.z = zf; g.add(t); }
-          // a luz entra pelo vidro da esquerda e desce para a direita: faixas listradas (sombra dos caixilhos) no piso e na parede do fundo, em diagonal
-          const piso = new THREE.Mesh(new THREE.PlaneGeometry(1.3, C * 0.75), luzPintada("listras")); piso.rotation.x = -Math.PI / 2; piso.position.set(x0 + 1.6, 0.009, -C * 0.55); g.add(piso);
-          const par = new THREE.Mesh(new THREE.PlaneGeometry(1.1, H * 1.5), luzPintada("listras")); par.rotation.z = 0.75; par.position.set(x0 + 1.6, H / 2, -C + 0.02); g.add(par);
         }
+        // a luz do dia pintada na parede do fundo e no piso (um quadro do tamanho de cada superfície, somado à luz da sala)
+        const pinta = (w: number, hh: number, desenha: (cx: CanvasRenderingContext2D, W: number, HH: number) => void, borra = 3) => {
+          const cv = document.createElement("canvas"); cv.width = 512; cv.height = Math.round(512 * hh / w); const cx = cv.getContext("2d")!;
+          cx.filter = `blur(${borra}px)`; desenha(cx, cv.width, cv.height); const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace;
+          return new THREE.MeshBasicMaterial({ map: t, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false }); };
+        // parede: duas faixas largas que nascem no alto, um pouco à esquerda do meio, e descem até o canto direito
+        const luzParede = new THREE.Mesh(new THREE.PlaneGeometry(L, H), pinta(L, H, (cx, W, HH) => {
+          const px = (x: number) => ((x + L / 2) / L) * W, dx = 0.42 * L, wb = 0.16 * L, inc = 0.05 * HH;
+          for (const t0 of [-0.36 * L, -0.15 * L]) {
+            cx.fillStyle = "rgba(255,251,242,0.14)"; cx.beginPath();                                    // faixa inteira, fraca
+            cx.moveTo(px(t0), 0); cx.lineTo(px(t0 + wb), 0); cx.lineTo(px(t0 + dx + wb), HH); cx.lineTo(px(t0 + dx), HH); cx.fill();
+            for (let s0 = 0; s0 < 1; s0 += 0.085) {                                                    // listras dos caixilhos, inclinadas
+              const s1 = Math.min(1, s0 + 0.06), y0 = s0 * HH, y1 = s1 * HH; cx.fillStyle = "rgba(255,251,242,0.72)"; cx.beginPath();
+              cx.moveTo(px(t0 + dx * s0), y0); cx.lineTo(px(t0 + dx * s0 + wb), y0 + inc); cx.lineTo(px(t0 + dx * s1 + wb), y1 + inc); cx.lineTo(px(t0 + dx * s1), y1); cx.fill(); }
+          }
+        }, 7));
+        luzParede.position.set(0, H / 2, -C + 0.012); g.add(luzParede);
+        // piso: mancha clara do lado direito, saindo da parede do fundo para a frente, com as listras dos caixilhos atravessadas
+        const chao = new THREE.Mesh(new THREE.PlaneGeometry(L, C), pinta(L, C, (cx, W, HH) => {
+          const px = (x: number) => ((x + L / 2) / L) * W, pz = (d: number) => (d / C) * HH; // d: distância da parede do fundo
+          for (const [xa, xb, ate, a] of [[0.05 * L, 0.48 * L, 0.8 * C, 0.6], [-0.17 * L, 0.0 * L, 0.45 * C, 0.25]] as const)
+            for (let d = 0.08; d < ate; d += 0.52) { const f = 1 - d / ate, sx = 0;
+              cx.fillStyle = `rgba(255,251,242,${a * (0.35 + 0.65 * f)})`; cx.fillRect(px(xa + sx), pz(d), px(xb) - px(xa), pz(0.32)); }
+        }, 2));
+        for (const lado of [-1, 1]) fita(0.03, 0.03, C - 0.1, lado * (L / 2 - 0.04), H - 0.06, -C / 2);  // linha de LED no alto das paredes
+        chao.rotation.x = -Math.PI / 2; chao.position.set(0, 0.009, -C / 2); chao.renderOrder = 1; g.add(chao); // depois do véu do piso
       } else if (est === "noturna") {
         // 27: encerramento: paredes cinza-chumbo, piso escuro espelhado, teto de vidro em grelha para o céu de nebulosas
         const caix = new THREE.MeshStandardMaterial({ color: 0x1a1c20, roughness: 0.5, metalness: 0.5 });

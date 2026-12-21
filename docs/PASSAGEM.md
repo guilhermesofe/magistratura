@@ -471,3 +471,5 @@ Uso pessoal de estudo.
   Faltam: 13 mezanino, 14 dois patamares, 18 octogonal, 19 cilíndrica, 21 cruz grega, 22 jardim zen (planta não retangular / níveis / modelos).
   Céus 360 em public/galerias/salas/paisagem-360-*.jpg (já desvirados). Claraboias mostram o céu por envMap de refração (vistaCeu).
 - Sala shed (25): vidro do lado esquerdo de cada dente; a luz desce em diagonal para a direita (como no render), planos inclinados brancos.
+- Sala shed (25), fiel ao render: faixas de luz na parede do fundo mais à esquerda e com listras inclinadas; piso com mancha listrada à direita (desenhada depois do véu do piso, renderOrder 1); teto com sombra (claro no alto, mais escuro embaixo); perfis finos cinza; linha de LED no alto das paredes laterais. Reflexo do piso: AINDA NÃO mexido (o usuário pediu para ser o último passo).
+- Céu "anime" (skybox_anime_sky do usuário, virado de cabeça para cima) = public/galerias/salas/paisagem-360-anime.jpg, usado no vidro da sala shed. O vidro tem a face virada para dentro da sala (de costas ele vira espelho e mostra o chão do céu 360).
