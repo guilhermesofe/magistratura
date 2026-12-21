@@ -268,5 +268,5 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - (22/12) TÍTULO da obra: quem escreve é o usuário (campo na obra aberta, salva sozinho); vira cartela marfim abaixo do quadro, ou inclinada no chão à frente da escultura. Nunca preencher por ele.
 - (22/12) CONTORNO por número: o usuário desenha uma linha em volta da parte da obra; com o mouse no número, o resto escurece. Manter simples e leve: só desenho por cima da imagem.
 - (22/12) Quadro do número: do tamanho do texto, na cor do número e do fio (tom claro). A barra (marca-texto, borracha, letra, contornar) continua aberta quando o mouse sai e mostra a cor em uso. Marca-texto só nas palavras selecionadas.
-- (22/12) Comandos vão para o lado onde o MOUSE está: na galeria, virar a cabeça/andar; na apostila, rolar.
+- (22/12) Setas ← → SEMPRE viram a cabeça na galeria (nunca trocam a página da apostila), esteja o mouse onde estiver. Os outros comandos vão para o lado onde o MOUSE está: na galeria, andar; na apostila, rolar com ↑ ↓ e a roda.
 - (22/12) Cada galeria é de UMA matéria e cada sala é UMA apostila: obra de uma matéria nunca entra na galeria de outra (nem como exemplo).

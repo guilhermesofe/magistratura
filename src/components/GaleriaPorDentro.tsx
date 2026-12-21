@@ -132,6 +132,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     r.domElement.style.touchAction = "none"; // arrastar com o dedo vira a cabeça, não rola a página
     const pegaTeclado = () => { mouseNaGaleria = true; if (!escrevendo()) r.domElement.focus({ preventScroll: true }); };
     r.domElement.addEventListener("pointerenter", pegaTeclado);
+    r.domElement.addEventListener("pointermove", () => { if (document.activeElement !== r.domElement) pegaTeclado(); }); // se um botão ficou com o teclado, a galeria pega de volta
     r.domElement.addEventListener("wheel", (e) => e.preventDefault(), { passive: false }); // a roda aqui não mexe na apostila nem no zoom
     if (mouseNaGaleria && Date.now() - saiuEm < 20_000) pegaTeclado(); // refeita ao mudar de sala: continua com o teclado
 
@@ -1003,6 +1004,14 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     const solta = (e: KeyboardEvent) => teclas.delete(e.key.toLowerCase());
     r.domElement.addEventListener("keydown", baixa); r.domElement.addEventListener("keyup", solta);
     r.domElement.addEventListener("blur", () => teclas.clear());
+    // ← e → são SEMPRE da galeria (viram a cabeça), esteja o mouse onde estiver: nunca trocam a página nem rolam a apostila
+    const lados = (e: KeyboardEvent) => {
+      if ((e.key !== "ArrowLeft" && e.key !== "ArrowRight") || e.ctrlKey || e.altKey || e.metaKey || e.shiftKey) return;
+      if (escrevendo() || !el.offsetParent || (e.target as HTMLElement).closest?.("[data-quadro]")) return; // escrevendo, ou galeria escondida (tela estreita)
+      e.preventDefault(); e.stopPropagation(); if (!pausada.current) teclas.add(e.key.toLowerCase());
+    };
+    const soltou = () => teclas.clear();
+    window.addEventListener("keydown", lados, true); window.addEventListener("keyup", solta); window.addEventListener("blur", soltou);
     // cursor sobre a galeria: as setas andam/viram na galeria; fora dela, voltam a ser da apostila
     r.domElement.addEventListener("pointerenter", () => r.domElement.focus({ preventScroll: true }));
     r.domElement.addEventListener("pointerleave", () => { if (!arrastando()) r.domElement.blur(); });
@@ -1113,7 +1122,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     };
     pronto = true;
     passo();
-    return () => { vivo = false; cartelas.current.clear(); saiuEm = Date.now(); cancelAnimationFrame(quadro); ro.disconnect(); r.dispose(); r.domElement.remove(); window.removeEventListener("pointermove", narrasta); window.removeEventListener("pointerup", nsolta); };
+    return () => { window.removeEventListener("keydown", lados, true); window.removeEventListener("keyup", solta); window.removeEventListener("blur", soltou); vivo = false; cartelas.current.clear(); saiuEm = Date.now(); cancelAnimationFrame(quadro); ro.disconnect(); r.dispose(); r.domElement.remove(); window.removeEventListener("pointermove", narrasta); window.removeEventListener("pointerup", nsolta); };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [chaves]);
 
