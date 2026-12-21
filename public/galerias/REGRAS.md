@@ -270,3 +270,4 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - (22/12) Quadro do número: do tamanho do texto, na cor do número e do fio (tom claro). A barra (marca-texto, borracha, letra, contornar) continua aberta quando o mouse sai e mostra a cor em uso. Marca-texto só nas palavras selecionadas.
 - (22/12) Setas ← → SEMPRE viram a cabeça na galeria (nunca trocam a página da apostila), esteja o mouse onde estiver. Os outros comandos vão para o lado onde o MOUSE está: na galeria, andar; na apostila, rolar com ↑ ↓ e a roda.
 - (22/12) Cada galeria é de UMA matéria e cada sala é UMA apostila: obra de uma matéria nunca entra na galeria de outra (nem como exemplo).
+- (22/12) Quadro do número BEM transparente (15%) sem o mouse; fica cheio com o mouse no número ou no quadro, e enquanto se escreve nele.

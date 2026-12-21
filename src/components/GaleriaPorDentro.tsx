@@ -1013,7 +1013,6 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     const soltou = () => teclas.clear();
     window.addEventListener("keydown", lados, true); window.addEventListener("keyup", solta); window.addEventListener("blur", soltou);
     // cursor sobre a galeria: as setas andam/viram na galeria; fora dela, voltam a ser da apostila
-    r.domElement.addEventListener("pointerenter", () => r.domElement.focus({ preventScroll: true }));
     r.domElement.addEventListener("pointerleave", () => { if (!arrastando()) r.domElement.blur(); });
 
     // arrastar: olha em volta; clique curto numa obra: abre

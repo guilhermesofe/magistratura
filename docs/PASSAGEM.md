@@ -512,3 +512,4 @@ Uso pessoal de estudo.
 - (22/12) Posições invisíveis das obras em Empresarial FEITAS (resolve o pendente acima): lugarDaObra/esculturaNoLugar/quadroNaParede/luzNoTeto em salasForma.ts, usadas em carregarObras.
 - (22/12) Títulos das obras: preferência `obra.titulos`; TituloDaObra.tsx. Contorno: campo `contorno` em `obra.fios`; contorno.ts + Destaque.tsx. Galeria pausa com a obra aberta em tela cheia. Teclado segue o mouse (pointerenter em GaleriaPorDentro e Leitor). QuadroDoNumero refeito (tamanho do texto, cor, barra, marca-texto e borracha).
 - (22/12) Setas ← →: ouvidas na janela inteira por GaleriaPorDentro (lados); só trocam página quando não há galeria visível.
+- (22/12) Quadro do número: opacidade 15% fora do mouse (group-hover/group-focus-within em QuadroDoNumero.tsx).

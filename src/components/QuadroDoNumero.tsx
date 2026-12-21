@@ -89,7 +89,8 @@ export function QuadroDoNumero({ n, cor, texto, tam, onSalvar, onTam, onTirar, o
     e.focus({ preventScroll: true }); if (!porSelecao(e, s)) return;
     document.execCommand("styleWithCSS", false, "true"); document.execCommand("hiliteColor", false, c ?? "transparent"); };
   return (
-    <div ref={caixa} data-quadro-numero className="pointer-events-auto absolute w-max max-w-[400px] rounded-lg border px-3 pb-2 pt-1.5 text-[#2b2520] shadow-[0_8px_28px_rgba(0,0,0,0.22)] backdrop-blur-[3px]"
+    <div ref={caixa} data-quadro-numero /* sem o mouse no número (ou no quadro) e sem escrever: bem transparente, para a obra aparecer */
+      className="opacity-[0.15] transition-opacity duration-200 group-hover:opacity-100 group-focus-within:opacity-100 pointer-events-auto absolute w-max max-w-[400px] rounded-lg border px-3 pb-2 pt-1.5 text-[#2b2520] shadow-[0_8px_28px_rgba(0,0,0,0.22)] backdrop-blur-[3px]"
       style={{ left: 14, top: -12, borderColor: cor, background: `color-mix(in srgb, ${cor} 20%, rgba(255,251,243,0.88))` /* a cor do número e do fio, em tom claro */ }}
       onPointerEnter={abrir} onFocus={abrir} onPointerDown={(e) => e.stopPropagation()} onWheel={(e) => e.stopPropagation()}>
       <div className="mb-0.5 flex items-center gap-1.5 font-display text-[11px] italic tracking-wide text-[#5d544b]">
