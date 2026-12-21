@@ -301,33 +301,47 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         // (luz do dia, vidro com montantes), sanca de luz QUENTE em volta de todo o forro, piso escuro de granilite
         // com juntas douradas, e (sem saída no fundo) uma mureta baixa e sinuosa ao fundo
         const R = 1.8, quente = degradeQuente();
-        // forro com o rasgo em S: centro x(u) e largura w(u) (afina nas pontas)
-        const z0 = -0.6, z1 = -C + 0.6, N = 64;
-        const cx = (u: number) => 0.24 * L * Math.cos(Math.PI * 1.45 * u + 0.15), larg = (u: number) => 0.35 + 1.5 * Math.pow(Math.sin(Math.PI * u), 0.6);
-        const esq: [number, number][] = [], dir: [number, number][] = [];
-        for (let k = 0; k <= N; k++) { const u = k / N, z = z0 + (z1 - z0) * u; esq.push([cx(u) - larg(u) / 2, z]); dir.push([cx(u) + larg(u) / 2, z]); }
-        const furo = new THREE.Path(); furo.moveTo(esq[0][0], esq[0][1]);
-        for (const [x, z] of [...esq.slice(1), ...dir.slice().reverse()]) furo.lineTo(x, z);
-        furo.closePath();
+        // forro com o rasgo em S: centro x(u) e largura w(u) (afina nas pontas). A borda do forro SOBE EM CURVA (raio RF)
+        // até as paredes do poço (POCO de altura), como no render: borda grossa, lisa e arredondada; lá em cima, o vidro
+        // com montantes bem visíveis e o céu claro
+        const z0 = -0.5, z1 = -C + 0.5, N = 140, RF = 0.38, POCO = 1.5, ARCO = 8;
+        const cx = (u: number) => 0.24 * L * Math.cos(Math.PI * 1.45 * u + 0.15), larg = (u: number) => 0.45 + 1.45 * Math.pow(Math.sin(Math.PI * u), 0.6);
+        const dcx = (u: number) => (cx(u + 1e-3) - cx(u - 1e-3)) / (2e-3 * (z1 - z0)); // dx/dz
+        const zU = (u: number) => z0 + (z1 - z0) * u;
+        // para cada lado: borda do vidro (x, z) e a normal para fora (no plano do forro)
+        const bordas = [-1, 1].map((sd) => Array.from({ length: N + 1 }, (_, k) => { const u = k / N, d = dcx(u), n = Math.hypot(1, d);
+          return { x: cx(u) + (sd * larg(u)) / 2, z: zU(u), nx: (sd * 1) / n, nz: (-sd * d) / n }; }));
+        const furo = new THREE.Path(); const contorno = [...bordas[0], ...bordas[1].slice().reverse()].map((p) => [p.x + p.nx * RF, p.z + p.nz * RF]);
+        furo.moveTo(contorno[0][0], contorno[0][1]); for (const [x, z] of contorno.slice(1)) furo.lineTo(x, z); furo.closePath();
         const sh = new THREE.Shape(); sh.moveTo(-L / 2, 0.1); sh.lineTo(L / 2, 0.1); sh.lineTo(L / 2, -C - 0.1); sh.lineTo(-L / 2, -C - 0.1); sh.closePath(); sh.holes.push(furo);
         const forro = new THREE.Mesh(new THREE.ExtrudeGeometry(sh, { depth: 0.1, bevelEnabled: false }), new THREE.MeshStandardMaterial({ color: 0xf2efea, roughness: 0.95, emissive: 0xb4b0aa }));
         forro.rotation.x = Math.PI / 2; forro.position.y = H + 0.1; g.add(forro);
-        // paredes do poço (sobem 0,9 m, muito claras: recebem o dia) e o céu claro lá em cima, com os montantes do vidro
-        const POCO = 0.9, pocoM = new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: 0.9, emissive: 0xd9dadc, side: THREE.DoubleSide });
-        for (const borda of [esq, dir]) {
-          const pos: number[] = [], idx: number[] = [];
-          borda.forEach(([x, z], k) => { pos.push(x, H, z, x, H + POCO, z); if (k) { const a = 2 * k - 2; idx.push(a, a + 1, a + 2, a + 1, a + 3, a + 2); } });
-          const geo = new THREE.BufferGeometry(); geo.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3)); geo.setIndex(idx); geo.computeVertexNormals();
+        // curva + parede do poço numa malha só (sombreado liso): mais clara para cima, onde bate o dia
+        const pocoM = new THREE.MeshBasicMaterial({ vertexColors: true, side: THREE.DoubleSide });
+        const perfil: [number, number][] = []; // (afastamento para fora, altura)
+        for (let a = 0; a <= ARCO; a++) { const t = (a / ARCO) * Math.PI / 2; perfil.push([RF - RF * Math.sin(t), RF - RF * Math.cos(t)]); }
+        perfil.push([0, POCO]);
+        const tom = (y: number) => { const f = Math.min(1, y / POCO); return 0.9 + 0.1 * Math.pow(f, 0.6); };
+        const fita = (pts: typeof bordas[0]) => {
+          const pos: number[] = [], cor: number[] = [], idx: number[] = [], M = perfil.length;
+          pts.forEach((p, k) => { for (const [d, y] of perfil) { pos.push(p.x + p.nx * d, H + y, p.z + p.nz * d); const c = tom(y); cor.push(c, c * 0.995, c * 0.985); }
+            if (k) for (let j = 0; j < M - 1; j++) { const a0 = (k - 1) * M + j, b0 = k * M + j; idx.push(a0, b0, a0 + 1, a0 + 1, b0, b0 + 1); } });
+          const geo = new THREE.BufferGeometry(); geo.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3)); geo.setAttribute("color", new THREE.Float32BufferAttribute(cor, 3)); geo.setIndex(idx);
           g.add(new THREE.Mesh(geo, pocoM));
-        }
-        const ceu = new THREE.Mesh(new THREE.PlaneGeometry(L, C), new THREE.MeshBasicMaterial({ color: 0xf4f8fc }));
-        ceu.rotation.x = Math.PI / 2; ceu.position.set(0, H + POCO, -C / 2); g.add(ceu);
-        const montante = new THREE.MeshBasicMaterial({ color: 0xb9c0c7 });
-        for (let k = 3; k < N - 2; k += 4) { const u = k / N, z = z0 + (z1 - z0) * u; bx(larg(u) + 0.04, 0.025, 0.025, cx(u), H + POCO - 0.03, z, montante); }
+        };
+        fita(bordas[0]); fita(bordas[1]);
+        for (const k of [0, N]) fita([bordas[0][k], bordas[1][k]].map((p, i) => ({ x: p.x, z: p.z, nx: 0, nz: k ? -1 : 1, _i: i }))); // pontas fechadas
+        // céu claro lá em cima e o vidro: dois trilhos ao longo das bordas e montantes atravessados, cinza-alumínio
+        const ceu = new THREE.Mesh(new THREE.PlaneGeometry(L, C), new THREE.MeshBasicMaterial({ color: 0xedf3f9 }));
+        ceu.rotation.x = Math.PI / 2; ceu.position.set(0, H + POCO + 0.02, -C / 2); g.add(ceu);
+        const alu = new THREE.MeshBasicMaterial({ color: 0x9aa3ab });
+        for (const bd of bordas) g.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(bd.map((p) => new THREE.Vector3(p.x - p.nx * 0.03, H + POCO - 0.04, p.z - p.nz * 0.03))), N, 0.03, 6), alu));
+        for (let k = 5; k < N - 3; k += 7) { const u = k / N, m = new THREE.Mesh(new THREE.BoxGeometry(larg(u), 0.05, 0.04), alu);
+          m.position.set(cx(u), H + POCO - 0.04, zU(u)); m.rotation.y = Math.atan(dcx(u)); g.add(m); }
         // luz do dia que desce pelo rasgo: mancha suave no piso, seguindo o S
         const dia = luzPintada("disco"); (dia as THREE.MeshBasicMaterial).opacity = 0.16;
-        for (let k = 4; k < N; k += 6) { const u = k / N; const d = new THREE.Mesh(new THREE.PlaneGeometry(larg(u) * 1.6, 1.6), dia);
-          d.rotation.x = -Math.PI / 2; d.position.set(cx(u), 0.012, z0 + (z1 - z0) * u); d.renderOrder = 1; g.add(d); }
+        for (let k = 10; k < N; k += 14) { const u = k / N; const d = new THREE.Mesh(new THREE.PlaneGeometry(larg(u) * 1.6, 1.6), dia);
+          d.rotation.x = -Math.PI / 2; d.position.set(cx(u), 0.012, zU(u)); d.renderOrder = 1; g.add(d); }
         // cantos curvos (o de trás à esquerda só se não houver saída ali)
         const cantos: [number, number, number][] = [[1, 1, 0], [-1, 1, 3 * Math.PI / 2], [1, -1, Math.PI / 2], ...(pe === null ? [[-1, -1, Math.PI] as [number, number, number]] : [])];
         const curvo = (sx: number, sz: number) => cantos.some(([a, b]) => a === sx && b === sz);
@@ -626,19 +640,23 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
           const kc = CANTEIRO / Math.max(tc.x, tc.z), grupoC = new THREE.Group(); grupoC.add(cb);
           cb.position.set(-mc.x, -bc.min.y, -mc.z); grupoC.scale.setScalar(kc); grupoC.position.set(0, 0, -sa.C / 2);
           cb.traverse((o) => { const ms = o as THREE.Mesh; if (ms.isMesh) { ms.castShadow = ms.receiveShadow = true; } });
-          sa.g.add(grupoC); solo = tc.y * kc * 0.7; sa.canteiro = CANTEIRO / 2 + 0.1;
+          sa.g.add(grupoC); sa.canteiro = CANTEIRO / 2 + 0.1;
+          solo = tc.y * kc * 0.62; // a terra fica a ~64% da altura do canteiro: o tronco entra um pouco nela
         }
         const arv = gl.scene, bb = new THREE.Box3().setFromObject(arv), tam = bb.getSize(new THREE.Vector3());
-        const k = (teto - solo) / tam.y;
-        // tronco: o meio dos pontos mais baixos
-        const base = new THREE.Vector3(); let n = 0; const v = new THREE.Vector3();
+        // tronco: o meio dos pontos REAIS mais baixos (a caixa do .glb começa abaixo do 1º ponto: usar ela deixava a
+        // árvore flutuando e fora do centro do canteiro)
+        const base = new THREE.Vector3(), v = new THREE.Vector3(); let n = 0, minY = Infinity;
         arv.updateMatrixWorld(true);
-        arv.traverse((o) => { const pts = o as THREE.Points; if (!pts.isPoints) return;
-          const a = pts.geometry.getAttribute("position");
-          for (let j = 0; j < a.count; j += 7) { v.fromBufferAttribute(a, j).applyMatrix4(pts.matrixWorld); if (v.y < bb.min.y + tam.y * 0.04) { base.add(v); n++; } }
-          const m = pts.material as THREE.PointsMaterial; m.size = 0.018; m.sizeAttenuation = true; });
-        if (n) base.divideScalar(n); else bb.getCenter(base);
-        const g = new THREE.Group(); g.add(arv); arv.position.set(-base.x, -bb.min.y, -base.z); g.scale.setScalar(k);
+        const nuvens: THREE.Points[] = []; arv.traverse((o) => { if ((o as THREE.Points).isPoints) nuvens.push(o as THREE.Points); });
+        for (const pts of nuvens) { const a = pts.geometry.getAttribute("position");
+          for (let j = 0; j < a.count; j++) { v.fromBufferAttribute(a, j).applyMatrix4(pts.matrixWorld); if (v.y < minY) minY = v.y; } }
+        for (const pts of nuvens) { const a = pts.geometry.getAttribute("position");
+          for (let j = 0; j < a.count; j++) { v.fromBufferAttribute(a, j).applyMatrix4(pts.matrixWorld); if (v.y < minY + tam.y * 0.04) { base.add(v); n++; } }
+          const m = pts.material as THREE.PointsMaterial; m.size = 0.018; m.sizeAttenuation = true; }
+        if (n) base.divideScalar(n); else { bb.getCenter(base); minY = bb.min.y; }
+        const k = (teto - solo) / (bb.max.y - minY);
+        const g = new THREE.Group(); g.add(arv); arv.position.set(-base.x, -minY, -base.z); g.scale.setScalar(k);
         g.position.set(0, solo, -sa.C / 2); sa.g.add(g);
         sa.tronco = new THREE.Vector2(0, -sa.C / 2);
       }).catch(() => {});
