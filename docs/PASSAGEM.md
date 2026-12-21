@@ -444,3 +444,4 @@ Uso pessoal de estudo.
 - 2026-12-20: Galeria: 4º formato de sala, 'pilares' (pilares finos + fitas de luz).
 - 2026-12-20: Galeria: 5º formato de sala, 'divisoria' (parede no meio com vão central).
 - 2026-12-21: Galeria: 6º formato de sala, 'janelas'; corrigido: formatos novos não ganham mais a claraboia por engano.
+- 2026-12-21: Setas: com o cursor na galeria, só a galeria vira/anda; a apostila não troca de página (data-galeria).

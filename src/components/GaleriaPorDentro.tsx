@@ -240,13 +240,17 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
     }
     (window as unknown as { __irPara?: (x: number, z: number, y: number) => void }).__irPara = (x, z, y) => { pos.set(x, OLHO, z); yaw = y; }; /* só para testes */
     const teclas = new Set<string>();
-    const baixa = (e: KeyboardEvent) => { if (["w", "a", "s", "d", "arrowup", "arrowdown", "arrowleft", "arrowright"].includes(e.key.toLowerCase())) { teclas.add(e.key.toLowerCase()); e.preventDefault(); } };
+    const baixa = (e: KeyboardEvent) => { if (["w", "a", "s", "d", "arrowup", "arrowdown", "arrowleft", "arrowright"].includes(e.key.toLowerCase())) { teclas.add(e.key.toLowerCase()); e.preventDefault(); e.stopPropagation(); } };
     const solta = (e: KeyboardEvent) => teclas.delete(e.key.toLowerCase());
     r.domElement.addEventListener("keydown", baixa); r.domElement.addEventListener("keyup", solta);
     r.domElement.addEventListener("blur", () => teclas.clear());
+    // cursor sobre a galeria: as setas andam/viram na galeria; fora dela, voltam a ser da apostila
+    r.domElement.addEventListener("pointerenter", () => r.domElement.focus({ preventScroll: true }));
+    r.domElement.addEventListener("pointerleave", () => { if (!arrastando()) r.domElement.blur(); });
 
     // arrastar: olha em volta; clique curto numa obra: abre
     let arr: { x: number; y: number } | null = null, ini: { x: number; y: number } | null = null;
+    const arrastando = () => arr !== null;
     const ray = new THREE.Raycaster();
     const pdown = (e: PointerEvent) => { r.domElement.focus(); arr = ini = { x: e.clientX, y: e.clientY }; r.domElement.setPointerCapture(e.pointerId); };
     const pmove = (e: PointerEvent) => { if (!arr) return; yaw -= (e.clientX - arr.x) * 0.005; pitch = Math.max(-1.2, Math.min(1.2, pitch - (e.clientY - arr.y) * 0.005)); arr = { x: e.clientX, y: e.clientY }; };
@@ -281,7 +285,7 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
   }, [chaves]);
 
   return (
-    <div className="h-full w-full">
+    <div className="h-full w-full" data-galeria>
       <div ref={caixa} className="relative h-full w-full overflow-hidden rounded-lg">
         <div className="pointer-events-none absolute bottom-2 left-2 z-10 rounded bg-black/45 px-2 py-1 text-[11.5px] text-white/90">
           Clique e arraste para olhar · W A S D ou setas para andar · clique numa obra para abrir

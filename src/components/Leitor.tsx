@@ -343,7 +343,7 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
       if (ev.key === "F2") { ev.preventDefault(); alternarPainel("vademecum"); }
       // Setas ← → trocam de página (fora de campos de texto)
       const alvo = ev.target as HTMLElement;
-      if (!/INPUT|TEXTAREA/.test(alvo.tagName) && !alvo.isContentEditable && !alvo.closest?.("[data-quadro]") && (ev.key === "ArrowRight" || ev.key === "ArrowLeft")) {
+      if (!/INPUT|TEXTAREA/.test(alvo.tagName) && !alvo.isContentEditable && !alvo.closest?.("[data-quadro]") && !alvo.closest?.("[data-galeria]") && (ev.key === "ArrowRight" || ev.key === "ArrowLeft")) {
         ev.preventDefault();
         irPara(paginaAtual.current + (ev.key === "ArrowRight" ? 1 : -1));
       }
