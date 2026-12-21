@@ -461,3 +461,12 @@ Uso pessoal de estudo.
 - Sala janelas: paisagem 240 m + chão de folhas lá fora: de perto e de lado não sobra branco.
 - Sala de VIDRO: paisagem 360 de outono (paisagem-360-outono.jpg) em volta da sala. Sala de JANELAS: paisagem 360 do bosque das fadas (paisagem-360-fadas.jpg); floresta vermelha (paisagem-janelas.jpg) guardada. paisagem-outono.jpg fica guardada.
 - Sala de janelas: os redondos brancos das paredes viraram claraboias redondas (buracos reais, com aro), que mostram a mesma paisagem 360 de ângulos diferentes ao andar.
+- Salas novas (catálogo do usuário, renders em anexo no chat): ESTILOS agora tem 21 formatos, sem repetir:
+  01 sanca (+ fita no rodapé e moldura de luz no piso), 02 claraboia (+ frisos pretos verticais, céu de verdade no vão),
+  03 lisa (+ cones de luz nas paredes e pontos no piso), 04 pilares (35 cm, base/capitel/quinas grafite),
+  05 divisória (monólitos #52565B flutuando, base iluminada, trilhos curtos), 06 janelas (vigias grandes com aro chanfrado chumbo, luz rosada),
+  07 vidro (bancos escuros, aletas brancas), 08 zenital (furo quadrado no forro), 09 ripado, 10 óculo (furo redondo, anel, disco),
+  11 caixotões 3×3, 12 plintos, 15 nichos, 17 translúcidas, 20 arcadas (pórticos com abertura chanfrada), 16 cubo grafite,
+  23 espelho d'água, 24 fenda (montanhas 360), 25 shed (dentes de serra + luz listrada), 26 oceano (vidro do chão ao teto, céu 360), 27 noturna (nebulosa 360).
+  Faltam: 13 mezanino, 14 dois patamares, 18 octogonal, 19 cilíndrica, 21 cruz grega, 22 jardim zen (planta não retangular / níveis / modelos).
+  Céus 360 em public/galerias/salas/paisagem-360-*.jpg (já desvirados). Claraboias mostram o céu por envMap de refração (vistaCeu).

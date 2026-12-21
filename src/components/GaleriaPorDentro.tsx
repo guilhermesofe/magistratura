@@ -16,8 +16,8 @@ const SANCA = 0.45, SANCA_ALT = 0.35; // rasgo da sanca: largura e altura (m)
 const LARG_SANCA = 8, ALT = 4.2, OLHO = 1.6, VAO_SANCA = 4.5; // largura e pé-direito (m), altura dos olhos, espaço por obra em cada parede
 const GIRO_FRENTE: Record<string, number> = { "100": Math.PI }; // Moisés: o .glb marca a frente ao contrário
 // estilos de sala (uma galeria diferente para cada matéria): sanca (Constitucional) e claraboia (formato mais largo e curto)
-export type EstiloSala = "sanca" | "claraboia" | "lisa" | "pilares" | "divisoria" | "janelas" | "vidro";
-export const ESTILOS: EstiloSala[] = ["sanca", "claraboia", "lisa", "pilares", "divisoria", "janelas", "vidro"]; // vidro: uma lateral toda de vidro (do chão ao teto) com pilares de concreto; obras só na parede branca // pilares: salão largo, duas fileiras de pilares finos, fitas de luz no teto // lisa: caixa branca, teto liso com spots pequenos
+export type EstiloSala = "sanca" | "claraboia" | "lisa" | "pilares" | "divisoria" | "janelas" | "vidro" | "zenital" | "ripado" | "oculo" | "caixotoes" | "plintos" | "nichos" | "translucidas" | "arcadas" | "cubo" | "espelho" | "fenda" | "shed" | "oceano" | "noturna";
+export const ESTILOS: EstiloSala[] = ["sanca", "claraboia", "lisa", "pilares", "divisoria", "janelas", "vidro", "zenital", "ripado", "oculo", "caixotoes", "plintos", "nichos", "translucidas", "arcadas", "cubo", "espelho", "fenda", "shed", "oceano", "noturna"]; // 16 cubo central, 23 espelho d'água, 25 shed, 26 oceano, 27 noturna (fim) // 08 claraboia central, 09 teto ripado, 10 óculo, 11 caixotões, 12 plintos, 15 nichos, 17 divisórias translúcidas, 20 arcadas // vidro: uma lateral toda de vidro (do chão ao teto) com pilares de concreto; obras só na parede branca // pilares: salão largo, duas fileiras de pilares finos, fitas de luz no teto // lisa: caixa branca, teto liso com spots pequenos
 const PORTA_FOLGA = 3; // trecho livre no fim da sala 1, onde fica a porta (só um vão na parede)
 const NA_VITRINE = ["700", "900"];
 
@@ -25,9 +25,9 @@ export interface SalaDaGaleria { titulo: string; obras: ObraNoCorredor[]; atual?
 /** Constitucional: cada sala tem, bem no meio, uma árvore diferente (na ordem das aulas). */
 export const ARVORES_CONSTITUCIONAL = ["/galerias/salas/arvore-1.glb"];
 /** Medidas de cada formato de sala: largura e espaço por obra em cada parede. */
-const MEDIDAS: Record<EstiloSala, { L: number; VAO: number }> = { sanca: { L: LARG_SANCA, VAO: VAO_SANCA }, claraboia: { L: 10, VAO: 3.6 }, lisa: { L: 9, VAO: 4 }, pilares: { L: 12, VAO: 4 }, divisoria: { L: 10, VAO: 4 }, janelas: { L: 9, VAO: 4.5 }, vidro: { L: 7, VAO: 4 } };
+const MEDIDAS: Record<EstiloSala, { L: number; VAO: number }> = { sanca: { L: LARG_SANCA, VAO: VAO_SANCA }, claraboia: { L: 10, VAO: 3.6 }, lisa: { L: 9, VAO: 4 }, pilares: { L: 12, VAO: 4 }, divisoria: { L: 10, VAO: 4 }, janelas: { L: 9, VAO: 4.5 }, vidro: { L: 7, VAO: 4 }, zenital: { L: 10, VAO: 4 }, ripado: { L: 9, VAO: 4 }, oculo: { L: 11, VAO: 4 }, caixotoes: { L: 10.5, VAO: 3.5 }, plintos: { L: 11, VAO: 4 }, nichos: { L: 9, VAO: 4 }, translucidas: { L: 10, VAO: 4 }, arcadas: { L: 12, VAO: 4 }, cubo: { L: 13, VAO: 4 }, espelho: { L: 10, VAO: 4 }, fenda: { L: 10, VAO: 4 }, shed: { L: 10, VAO: 4 }, oceano: { L: 10, VAO: 4 }, noturna: { L: 10, VAO: 4 } };
 const DIV_VAO = 4; // divisória no meio da sala: largura do vão central (só um buraco, do chão ao teto)
-const PILAR = 0.22, PILAR_DA_PAREDE = 2.2; // pilares finos (m) e distância deles até a parede
+const PILAR = 0.35, PILAR_DA_PAREDE = 2.2; // pilares finos (m) e distância deles até a parede
 
 /** A galeria da matéria por dentro: cada sala é uma apostila do curso, na ordem; uma porta (só um vão) no fim de cada sala leva à seguinte. */
 export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
@@ -77,23 +77,222 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
       const fundo = new THREE.Mesh(new THREE.SphereGeometry(Math.max(60, C), 64, 32), new THREE.MeshBasicMaterial({ map: paisagem, side: THREE.BackSide, fog: false }));
       fundo.scale.x = -1; fundo.position.set(0, 1.6, -C / 2); g.add(fundo);
     };
+    const paredeNoite = new THREE.MeshStandardMaterial({ color: 0x3a3e44, roughness: 0.85 });
+    const tex360 = (url: string) => new THREE.TextureLoader().load(url, (t) => { t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; });
+    const ceuMar = tex360("/galerias/salas/paisagem-360-mar.jpg"), ceuMontanhas = tex360("/galerias/salas/paisagem-360-montanhas.jpg"), ceuNebulosa = tex360("/galerias/salas/paisagem-360-nebulosa.jpg");
+    // céu visto por claraboias: o vidro mostra o céu na direção do olhar (como um buraco de verdade para fora)
+    const ceuEnv = ceuMar.clone(); ceuEnv.mapping = THREE.EquirectangularRefractionMapping;
+    const vistaCeu = new THREE.MeshBasicMaterial({ envMap: ceuEnv, refractionRatio: 1, side: THREE.DoubleSide });
+    /** Paisagem 360 em volta da sala (aparece por toda abertura: janela, vidro, claraboia). */
+    const ceu360 = (g: THREE.Group, t: THREE.Texture, C: number, desce = 0) => {
+      const esf = new THREE.Mesh(new THREE.SphereGeometry(Math.max(60, C), 64, 32), new THREE.MeshBasicMaterial({ map: t, side: THREE.BackSide, fog: false }));
+      esf.scale.x = -1; esf.position.set(0, 1.6 - desce, -C / 2); g.add(esf); };
+    const grafite = new THREE.MeshStandardMaterial({ color: 0x3a3d41, roughness: 0.45, metalness: 0.5 });
+    const blocos = new Map<THREE.Object3D, [number, number, number, number][]>(); // obstáculos no chão de cada sala: x, z, meia-largura, meia-profundidade
+
+    // luz suave pintada (cone na parede, quadrado/disco de luz no piso): textura de degradê somada à cena
+    const degrade = (forma: "cone" | "quadrado" | "disco" | "listras") => {
+      const cv = document.createElement("canvas"); cv.width = cv.height = 128; const cx = cv.getContext("2d")!;
+      if (forma === "cone") { const gr = cx.createRadialGradient(64, 0, 4, 64, 30, 110); gr.addColorStop(0, "rgba(255,246,232,0.45)"); gr.addColorStop(1, "rgba(255,246,232,0)"); cx.fillStyle = gr; cx.beginPath(); cx.moveTo(52, 0); cx.lineTo(76, 0); cx.lineTo(118, 128); cx.lineTo(10, 128); cx.fill(); }
+      else if (forma === "disco") { const gr = cx.createRadialGradient(64, 64, 10, 64, 64, 64); gr.addColorStop(0, "rgba(255,255,255,0.8)"); gr.addColorStop(1, "rgba(255,255,255,0)"); cx.fillStyle = gr; cx.fillRect(0, 0, 128, 128); }
+      else if (forma === "listras") { for (let y = 0; y < 128; y += 8) { cx.fillStyle = "rgba(255,255,250,0.55)"; cx.fillRect(4, y, 120, 6); } }
+      else { for (let k = 0; k < 20; k++) { cx.fillStyle = `rgba(255,255,255,${0.05})`; cx.fillRect(k * 2, k * 2, 128 - k * 4, 128 - k * 4); } }
+      const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; return t;
+    };
+    const luzPintada = (forma: "cone" | "quadrado" | "disco" | "listras") => new THREE.MeshBasicMaterial({ map: degrade(forma), transparent: true, blending: THREE.AdditiveBlending, depthWrite: false });
+    const fitaLuz = new THREE.MeshBasicMaterial({ color: 0xf4f7ff });
+    const tetoBranco = new THREE.MeshStandardMaterial({ color: 0xe4e6e8, emissive: 0x9a9c9e, roughness: 0.9 });
+    /** Forro liso com um furo (quadrado ou redondo) no meio: o poço sobe acima do forro, até o céu. */
+    const forroFurado = (g: THREE.Group, L: number, C: number, H: number, furo: THREE.Path) => {
+      const sh = new THREE.Shape(); sh.moveTo(-L / 2, 0); sh.lineTo(L / 2, 0); sh.lineTo(L / 2, -C); sh.lineTo(-L / 2, -C); sh.closePath(); sh.holes.push(furo);
+      const m = new THREE.Mesh(new THREE.ExtrudeGeometry(sh, { depth: 0.1, bevelEnabled: false, curveSegments: 64 }), tetoBranco);
+      m.rotation.x = Math.PI / 2; m.position.y = H + 0.1; g.add(m); /* forma (x, -z) deitada: o furo fica em (x, z) */ };
+    const branco = new THREE.MeshStandardMaterial({ color: 0xeceef0, roughness: 0.85, emissive: 0x7c7e80 });
+    /** O traço de cada sala na altura do olhar (e os formatos novos). Tudo dentro da sala, sem tocar a porta. */
+    const detalhes = (g: THREE.Group, est: EstiloSala, L: number, C: number, pe: number | null,
+      bx: (w: number, h: number, d: number, x: number, y: number, z: number, m: THREE.Material) => THREE.Mesh) => {
+      const H = ALT + SANCA_ALT, bl: [number, number, number, number][] = []; blocos.set(g, bl);
+      const naPorta = (lado: number, z: number, folga = 0.4) => lado < 0 && pe !== null && Math.abs(z - pe) < PORTA_L / 2 + folga;
+      const fita = (w: number, h: number, d: number, x: number, y: number, z: number) => { const f = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), fitaLuz); f.position.set(x, y, z); g.add(f); };
+      const obrasZ: number[] = []; const VAO = MEDIDAS[est].VAO; for (let z = -2 - VAO / 2; z > -C + 1.5; z -= VAO) obrasZ.push(z);
+      if (est === "sanca") {
+        // 01: sanca invertida no rodapé (fita de luz rente ao chão) + moldura de luz no piso
+        for (const lado of [-1, 1]) {
+          if (pe !== null && lado < 0) { fita(0.03, 0.03, -(pe + PORTA_L / 2) - 0.2, -L / 2 + 0.03, 0.02, (pe + PORTA_L / 2) / 2 - 0.1); fita(0.03, 0.03, pe - PORTA_L / 2 + C - 0.2, -L / 2 + 0.03, 0.02, (pe - PORTA_L / 2 - C) / 2); }
+          else fita(0.03, 0.03, C - 0.2, lado * (L / 2 - 0.03), 0.02, -C / 2);
+          fita(0.05, 0.005, C - 1.4, lado * (L / 2 - 0.6), 0.006, -C / 2);
+        }
+        fita(L - 0.06, 0.03, 0.03, 0, 0.02, -C + 0.03); fita(L - 1.2, 0.005, 0.05, 0, 0.006, -C + 0.6);
+      } else if (est === "claraboia") {
+        // 02: frisos pretos verticais nas paredes, alinhados com os trilhos do teto: painéis para as obras
+        const friso = new THREE.MeshStandardMaterial({ color: 0x111214, roughness: 0.6 });
+        for (const lado of [-1, 1]) for (let z = -2; z > -C + 0.5; z -= VAO) if (!naPorta(lado, z)) bx(0.02, H, 0.03, lado * (L / 2 - 0.005), H / 2, z, friso);
+        for (const x of [-L / 4, 0, L / 4]) bx(0.03, H, 0.02, x, H / 2, -C + 0.005, friso);
+      } else if (est === "lisa") {
+        // 03: cones de luz suaves nas paredes sob os spots + pontinhos de luz rentes ao piso
+        const cone = luzPintada("cone"), ponto = new THREE.MeshBasicMaterial({ color: 0xffffff });
+        for (const lado of [-1, 1]) for (let z = -1.5; z > -C + 0.5; z -= 2.5) {
+          if (naPorta(lado, z, 0.8)) continue;
+          const c = new THREE.Mesh(new THREE.PlaneGeometry(1.6, 2.6), cone); c.rotation.y = -lado * Math.PI / 2; c.position.set(lado * (L / 2 - 0.01), H - 1.4, z); g.add(c);
+          const d = new THREE.Mesh(new THREE.CircleGeometry(0.035, 16), ponto); d.rotation.x = -Math.PI / 2; d.position.set(lado * (L / 2 - 0.35), 0.006, z); g.add(d);
+        }
+      } else if (est === "janelas") {
+        // 06: luz rosada perto das aberturas, que puxa a paisagem para o reflexo do piso
+        const ro = new THREE.RectAreaLight(0xffc4dc, 3, L, 1.2); ro.position.set(0, H - 0.1, -C + 0.6); ro.lookAt(0, 0, -C + 0.6); g.add(ro);
+      } else if (est === "vidro") {
+        // 07: bancos baixos em cinza-escuro junto aos pilares do vidro
+        const banco = new THREE.MeshStandardMaterial({ color: 0x45484c, roughness: 0.7 });
+        for (let z = -4; z > -C + 3; z -= 8) { bx(0.5, 0.42, 1.8, L / 2 - 0.65, 0.21, z, banco); bl.push([L / 2 - 0.65, z, 0.25, 0.9]); }
+      } else if (est === "zenital") {
+        // 08: grande claraboia quadrada no meio do teto, e o quadrado de luz no piso
+        const Q = 3.4, P = 0.8, cz = -C / 2, furo = new THREE.Path(); furo.moveTo(-Q / 2, cz + Q / 2); furo.lineTo(-Q / 2, cz - Q / 2); furo.lineTo(Q / 2, cz - Q / 2); furo.lineTo(Q / 2, cz + Q / 2); furo.closePath();
+        forroFurado(g, L, C, H, furo);
+        for (const [w, d, x, z] of [[Q, 0.05, 0, cz - Q / 2], [Q, 0.05, 0, cz + Q / 2], [0.05, Q, -Q / 2, cz], [0.05, Q, Q / 2, cz]] as const) bx(w, P, d, x, H + P / 2, z, tetoBranco); // poço acima do forro
+        const ceu = new THREE.Mesh(new THREE.PlaneGeometry(Q, Q), vistaCeu); ceu.rotation.x = Math.PI / 2; ceu.position.set(0, H + P, cz); g.add(ceu);
+        const ch = new THREE.Mesh(new THREE.PlaneGeometry(Q * 1.3, Q * 1.3), luzPintada("quadrado")); ch.rotation.x = -Math.PI / 2; ch.position.set(0, 0.008, cz); g.add(ch);
+        const ra = new THREE.RectAreaLight(0xffffff, 8, Q, Q); ra.position.set(0, H, cz); ra.lookAt(0, 0, cz); g.add(ra);
+      } else if (est === "ripado") {
+        // 09: vigas brancas atravessando o teto, com luz linear nos intervalos
+        for (let z = -0.6; z > -C + 0.3; z -= 0.75) { bx(L - 2 * SANCA, 0.4, 0.12, 0, H - 0.2, z, branco); fita(L - 2 * SANCA - 0.4, 0.02, 0.05, 0, H - 0.03, z - 0.37); }
+      } else if (est === "oculo") {
+        // 10: óculo circular no teto, com anel de luz, e o disco fosco no piso
+        const R = 1.6, P = 0.9, cz = -C / 2, furo = new THREE.Path(); furo.absarc(0, cz, R, 0, Math.PI * 2, true); forroFurado(g, L, C, H, furo);
+        const cil = new THREE.Mesh(new THREE.CylinderGeometry(R, R, P, 64, 1, true), new THREE.MeshStandardMaterial({ color: 0xeef0f2, roughness: 0.9, emissive: 0x8c8e90, side: THREE.BackSide }));
+        cil.position.set(0, H + P / 2, cz); g.add(cil); // poço fundo, acima do forro
+        const ceu = new THREE.Mesh(new THREE.CircleGeometry(R, 64), vistaCeu); ceu.rotation.x = Math.PI / 2; ceu.position.set(0, H + P, cz); g.add(ceu);
+        const anel = new THREE.Mesh(new THREE.TorusGeometry(R, 0.03, 8, 64), fitaLuz); anel.rotation.x = Math.PI / 2; anel.position.set(0, H + 0.12, -C / 2); g.add(anel);
+        const disco = new THREE.Mesh(new THREE.CircleGeometry(R, 64), new THREE.MeshStandardMaterial({ color: 0xc4c7cb, roughness: 0.6 })); disco.rotation.x = -Math.PI / 2; disco.position.set(0, 0.007, -C / 2); g.add(disco);
+        const ch = new THREE.Mesh(new THREE.PlaneGeometry(R * 3, R * 3), luzPintada("disco")); ch.rotation.x = -Math.PI / 2; ch.position.set(0, 0.009, -C / 2); g.add(ch);
+      } else if (est === "caixotoes") {
+        // 11: teto em grelha 3×3 de caixotões fundos, cada um com luz própria; painéis discretos nas paredes
+        const w = L - 2 * SANCA, d = C - 1;
+        for (let k = 0; k <= 3; k++) { bx(0.25, 0.6, d, -w / 2 + (k * w) / 3, H - 0.3, -C / 2, branco); bx(w, 0.6, 0.25, 0, H - 0.3, -0.5 - (k * d) / 3, branco); }
+        for (let a = 0; a < 3; a++) for (let b = 0; b < 3; b++) { const ra = new THREE.RectAreaLight(0xf4f7ff, 2, w / 3 - 0.4, d / 3 - 0.4); ra.position.set(-w / 3 + a * w / 3, H - 0.05, -0.5 - d / 6 - (b * d) / 3); ra.lookAt(ra.position.x, 0, ra.position.z); g.add(ra); }
+        const friso = new THREE.MeshStandardMaterial({ color: 0x5d6166, roughness: 0.8 });
+        for (const lado of [-1, 1]) for (let k = 1; k < 3; k++) { const z = -0.5 - (k * d) / 3; if (!naPorta(lado, z)) bx(0.02, H - 0.6, 0.04, lado * (L / 2 - 0.005), (H - 0.6) / 2, z, friso); }
+      } else if (est === "plintos") {
+        // 12: plintos monolíticos baixos, alturas variadas, com fita de luz recuada na base
+        const pm = new THREE.MeshStandardMaterial({ color: 0x8e9297, roughness: 0.85, emissive: 0x3c3e41 });
+        const P: [number, number, number, number][] = [[-2.2, 0.35, 1.6, 1.1], [-0.6, 0.45, 1.4, 0.9], [0.9, 1.5, 0.55, 0.55], [2.4, 1.1, 0.7, 0.7], [1.2, 0.6, 0.8, 0.8], [-1.6, 0.9, 0.6, 0.6]];
+        const zs = [0.45, 0.62, 0.5, 0.36, 0.72, 0.28];
+        P.forEach(([x, h, w, d], k) => { const z = -C * zs[k]; const b = bx(w, h - 0.06, d, x, (h + 0.06) / 2, z, pm); b.castShadow = true; bx(w - 0.08, 0.06, d - 0.08, x, 0.03, z, pm);
+          fita(w - 0.06, 0.01, 0.02, x, 0.01, z + d / 2 - 0.05); fita(w - 0.06, 0.01, 0.02, x, 0.01, z - d / 2 + 0.05); fita(0.02, 0.01, d - 0.06, x + w / 2 - 0.05, 0.01, z); fita(0.02, 0.01, d - 0.06, x - w / 2 + 0.05, 0.01, z); bl.push([x, z, w / 2, d / 2]); });
+      } else if (est === "nichos") {
+        // 15: paredes grossas com nichos retangulares, luz escondida no alto de cada um (uma obra por nicho)
+        const P = 0.4, NB = 0.7, NT = 3.1, NW = VAO - 1.1;
+        for (const lado of [-1, 1]) {
+          const x = lado * (L / 2 - P / 2); let z0 = 0;
+          for (const z of obrasZ) {
+            if (naPorta(lado, z, 1.2)) continue;
+            const a = z + NW / 2, b = z - NW / 2;
+            if (z0 - a > 0.01) bx(P, H, z0 - a, x, H / 2, (z0 + a) / 2, parede);
+            bx(P, NB, NW, x, NB / 2, z, parede); bx(P, H - NT, NW, x, (H + NT) / 2, z, parede);
+            fita(0.04, 0.02, NW - 0.2, lado * (L / 2 - 0.08), NT - 0.03, z); z0 = b;
+            bl.push([x, z, P / 2, NW / 2 + 0.6]);
+          }
+          if (z0 > -C && !(lado < 0 && pe !== null && pe > z0 - 4)) bx(P, H, z0 + C, x, H / 2, (z0 - C) / 2, parede);
+        }
+        { const W = L * 0.55, P = 0.4, z = -C + P / 2; // fundo também grosso, com um nicho largo no centro
+          bx(L, 0.7, P, 0, 0.35, z, parede); bx(L, H - 2.9, P, 0, (H + 2.9) / 2, z, parede);
+          for (const sx of [-1, 1]) bx((L - W) / 2, 2.2, P, sx * (W / 2 + (L - W) / 4), 1.8, z, parede);
+          fita(W - 0.2, 0.02, 0.04, 0, 2.87, -C + 0.08); }
+      } else if (est === "translucidas") {
+        // 17: biombos de vidro jateado com perfil preto fino, em pé no meio da sala
+        const vid = new THREE.MeshStandardMaterial({ color: 0xdfe3e8, roughness: 0.25, transparent: true, opacity: 0.55, side: THREE.DoubleSide });
+        const preto = new THREE.MeshStandardMaterial({ color: 0x111214, roughness: 0.5 });
+        const biombo = (x: number, z: number, giro: number) => {
+          const b = new THREE.Group(); b.position.set(x, 0, z); b.rotation.y = giro; g.add(b);
+          for (const [sx, gi] of [[-0.6, 0.25], [0.6, -0.25]]) {
+            const f = new THREE.Group(); f.position.x = sx; f.rotation.y = gi; b.add(f);
+            const v = new THREE.Mesh(new THREE.PlaneGeometry(1.15, 2.6), vid); v.position.y = 1.45; f.add(v);
+            for (const [w, h, px, py] of [[1.2, 0.04, 0, 2.77], [1.2, 0.04, 0, 0.13], [0.04, 2.68, -0.6, 1.45], [0.04, 2.68, 0.6, 1.45]]) { const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, 0.04), preto); m.position.set(px, py, 0); f.add(m); }
+            for (const px of [-0.45, 0.45]) { const p = new THREE.Mesh(new THREE.BoxGeometry(0.05, 0.04, 0.45), preto); p.position.set(px, 0.02, 0); f.add(p); }
+          }
+          bl.push([x, z, 1.2, 0.5]);
+        };
+        biombo(1.6, -C * 0.3, 0.3); biombo(-1.4, -C * 0.55, -0.4); biombo(1.2, -C * 0.78, 0.15);
+      } else if (est === "cubo") {
+        // 16: bloco cúbico fechado em grafite no meio, com base iluminada: o visitante contorna para ver o resto
+        const Q = 4.4, cz = -C / 2, cm = new THREE.MeshStandardMaterial({ color: 0x4a4e54, roughness: 0.8, emissive: 0x2a2d31 });
+        const b = bx(Q, H - 0.1, Q, 0, (H + 0.1) / 2, cz, cm); b.castShadow = true; bx(Q - 0.12, 0.1, Q - 0.12, 0, 0.05, cz, cm);
+        fita(Q - 0.1, 0.01, 0.02, 0, 0.01, cz + Q / 2 - 0.08); fita(Q - 0.1, 0.01, 0.02, 0, 0.01, cz - Q / 2 + 0.08); fita(0.02, 0.01, Q - 0.1, Q / 2 - 0.08, 0.01, cz); fita(0.02, 0.01, Q - 0.1, -Q / 2 + 0.08, 0.01, cz);
+        bl.push([0, cz, Q / 2, Q / 2]);
+      } else if (est === "espelho") {
+        // 23: canaleta rasa de água escura contornando as paredes, com pontes de piso claro
+        const agua = new THREE.MeshBasicMaterial({ color: 0x0b0c0e }), ponte = new THREE.MeshStandardMaterial({ color: 0xd8dadd, roughness: 0.4 });
+        const A = 1.0;
+        for (const lado of [-1, 1]) {
+          const x = lado * (L / 2 - A / 2);
+          for (const [z0, z1] of (lado < 0 && pe !== null ? [[-0.2, pe + PORTA_L / 2 + 0.1], [pe - PORTA_L / 2 - 0.1, -C + 0.2]] : [[-0.2, -C + 0.2]])) {
+            const w = new THREE.Mesh(new THREE.PlaneGeometry(A, z0 - z1), agua); w.rotation.x = -Math.PI / 2; w.position.set(x, 0.03, (z0 + z1) / 2); g.add(w);
+          }
+          fita(0.02, 0.02, C - 0.4, lado * (L / 2 - 0.02), 0.03, -C / 2);
+          for (const z of obrasZ) if (!naPorta(lado, z, 0.6)) bx(A + 0.05, 0.08, 1.1, x, 0.04, z, ponte);
+        }
+        const w = new THREE.Mesh(new THREE.PlaneGeometry(L, A), agua); w.rotation.x = -Math.PI / 2; w.position.set(0, 0.03, -C + A / 2); g.add(w);
+      } else if (est === "shed") {
+        // 25: dentes de serra ao comprido: plano inclinado branco + faixa de vidro em pé com caixilhos; luz do dia em diagonal
+        const n = 3, passo = (L - 2 * SANCA) / n, h = 1.5, larg = Math.hypot(passo, h), ang = Math.atan2(h, passo);
+        ceu360(g, ceuMar, C);
+        const pin = new THREE.MeshStandardMaterial({ color: 0xe8eaec, roughness: 0.9, emissive: 0x55575a, side: THREE.DoubleSide });
+        for (let k = 0; k < n; k++) {
+          const x0 = -L / 2 + SANCA + k * passo, x1 = x0 + passo;
+          const inc = new THREE.Mesh(new THREE.PlaneGeometry(larg, C), pin); inc.rotation.set(Math.PI / 2, -ang, 0); inc.rotation.order = "YXZ";
+          inc.rotation.set(Math.PI / 2, 0, 0); inc.rotateOnWorldAxis(new THREE.Vector3(0, 0, 1), ang); inc.position.set((x0 + x1) / 2, H + h / 2, -C / 2); g.add(inc);
+          const vid = new THREE.Mesh(new THREE.PlaneGeometry(C, h), vistaCeu); vid.rotation.y = Math.PI / 2; vid.position.set(x1, H + h / 2, -C / 2); g.add(vid);
+          for (let z = -0.3; z > -C; z -= 0.55) bx(0.05, h, 0.04, x1, H + h / 2, z, grafite);
+          bx(0.06, 0.06, C, x1, H + 0.03, -C / 2, grafite); bx(0.06, 0.06, C, x1, H + h - 0.03, -C / 2, grafite);
+          for (const zf of [0.05, -C - 0.05]) { const tri = new THREE.Shape(); tri.moveTo(x0, H); tri.lineTo(x1, H); tri.lineTo(x1, H + h); tri.closePath();
+            const t = new THREE.Mesh(new THREE.ShapeGeometry(tri), pin); t.position.z = zf; g.add(t); }
+          // a luz que entra: faixas listradas (sombra dos caixilhos) no piso e na parede do fundo, em diagonal
+          const piso = new THREE.Mesh(new THREE.PlaneGeometry(1.3, C * 0.75), luzPintada("listras")); piso.rotation.x = -Math.PI / 2; piso.position.set(x1 - 1.6, 0.009, -C * 0.55); g.add(piso);
+          const par = new THREE.Mesh(new THREE.PlaneGeometry(1.1, H * 1.5), luzPintada("listras")); par.rotation.z = 0.75; par.position.set(x1 - 1.2, H / 2, -C + 0.02); g.add(par);
+        }
+      } else if (est === "noturna") {
+        // 27: encerramento: paredes cinza-chumbo, piso escuro espelhado, teto de vidro em grelha para o céu de nebulosas
+        const caix = new THREE.MeshStandardMaterial({ color: 0x1a1c20, roughness: 0.5, metalness: 0.5 });
+        for (let k = 0; k <= 4; k++) bx(0.08, 0.12, C, -L / 2 + (k * L) / 4, H, -C / 2, caix);
+        for (let z = 0; z >= -C; z -= C / 4) bx(L, 0.12, 0.08, 0, H, z, caix);
+        bx(L, 0.5, 0.6, 0, H + 0.25, -0.3, caix); bx(L, 0.5, 0.6, 0, H + 0.25, -C + 0.3, caix);
+        ceu360(g, ceuNebulosa, C);
+        for (const lado of [-1, 1]) fita(0.04, 0.02, C - 0.2, lado * (L / 2 - 0.05), 0.02, -C / 2);
+      } else if (est === "arcadas") {
+        // 20: duas fileiras de pórticos facetados (pilar + arco chanfrado até a parede): nave central e galerias laterais
+        const PX = L / 2 - 2.6, PW = 0.55, AB = 2.85, CH = 0.6; // pilar da nave, abertura até a parede, altura do arco, chanfro
+        for (const lado of [-1, 1]) for (let z = -2; z > -C + 1; z -= VAO) {
+          if (naPorta(lado, z, 1)) continue;
+          const xa = PX - PW / 2, xb = L / 2, o0 = PX + PW / 2, o1 = L / 2 - 0.35; // pórtico de xa até a parede; vão de o0 a o1
+          const sh = new THREE.Shape(); sh.moveTo(xa, 0); sh.lineTo(xb, 0); sh.lineTo(xb, H); sh.lineTo(xa, H); sh.closePath();
+          const v = new THREE.Path(); v.moveTo(o0, 0); v.lineTo(o0, AB - CH); v.lineTo(o0 + CH, AB); v.lineTo(o1 - CH, AB); v.lineTo(o1, AB - CH); v.lineTo(o1, 0); v.closePath(); sh.holes.push(v);
+          const m = new THREE.Mesh(new THREE.ExtrudeGeometry(sh, { depth: PW, bevelEnabled: false }), parede);
+          m.position.set(0, 0, z - PW / 2); if (lado < 0) m.scale.x = -1; m.castShadow = m.receiveShadow = true; g.add(m);
+          bl.push([lado * PX, z, PW / 2, PW / 2]); bl.push([lado * (L / 2 - 0.17), z, 0.17, PW / 2]);
+        }
+      }
+    };
     const construirSala = (g: THREE.Group, est: EstiloSala, L: number, C: number, portaEsqZ: number | null, portaDirZ: number | null, portaFrente: boolean) => {
       const bx = (w: number, h: number, d: number, x: number, y: number, z: number, m: THREE.Material) => {
         const b = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), m); b.position.set(x, y, z); b.receiveShadow = true; g.add(b); return b; };
+      const pw = est === "noturna" ? paredeNoite : parede; // a última sala inverte a luz: paredes cinza-chumbo
       const espelho = new Reflector(new THREE.PlaneGeometry(L, C), { textureWidth: 192, textureHeight: 384, color: 0x8a8b8c } /* baixa resolução = reflexo esfumado */);
       espelho.rotation.x = -Math.PI / 2; espelho.position.set(0, 0, -C / 2); g.add(espelho);
-      const veu = new THREE.Mesh(new THREE.PlaneGeometry(L, C), new THREE.MeshStandardMaterial({ color: 0xd4d5d6, roughness: 0.35, transparent: true, opacity: 0.9 }));
+      const veu = new THREE.Mesh(new THREE.PlaneGeometry(L, C), new THREE.MeshStandardMaterial({ color: est === "noturna" ? 0x0c0d0f : 0xd4d5d6, roughness: 0.35, transparent: true, opacity: est === "noturna" ? 0.6 : 0.9 }));
       veu.rotation.x = -Math.PI / 2; veu.position.set(0, 0.003, -C / 2); veu.receiveShadow = true; g.add(veu);
       if (est === "vidro") {
         // teto de concreto com trilhos escuros de spots, ao comprido
-        const trilho = new THREE.MeshStandardMaterial({ color: 0x2a2b2d, roughness: 0.5 });
-        for (const tx of [-L / 6, L / 6]) bx(0.05, 0.05, C - 0.6, tx, ALT + SANCA_ALT - 0.15, -C / 2, trilho);
+        // aletas transversais curtas: marcam o ritmo da caminhada
+        for (let az = -1; az > -C + 0.5; az -= 1.2) bx(L * 0.55, 0.22, 0.06, 0, ALT + SANCA_ALT - 0.11, az, branco);
       } else if (est === "divisoria") {
         // parede no meio da sala, de lado a lado, com um vão grande no centro; teto liso com fitas de luz
         const w = (L - DIV_VAO) / 2, Hh = ALT + SANCA_ALT;
-        for (const sx of [-1, 1]) { const d = bx(w, Hh, 0.3, sx * (DIV_VAO / 2 + w / 2), Hh / 2, -C / 2, parede); d.castShadow = true; }
-        const fitaM = new THREE.MeshBasicMaterial({ color: 0xfbfdff });
-        for (const fx of [-L / 3, L / 3]) { const f = new THREE.Mesh(new THREE.BoxGeometry(0.1, 0.03, C - 1.5), fitaM); f.position.set(fx, Hh - 0.02, -C / 2); g.add(f); }
+        // monólitos em grafite mais escuro, com recuo iluminado na base (parecem flutuar); trilhos pretos curtos só sobre eles
+        const mono = new THREE.MeshStandardMaterial({ color: 0x52565b, roughness: 0.85, emissive: 0x26282b });
+        for (const sx of [-1, 1]) {
+          const d = bx(w, Hh - 0.08, 0.3, sx * (DIV_VAO / 2 + w / 2), (Hh + 0.08) / 2, -C / 2, mono); d.castShadow = true;
+          bx(w - 0.1, 0.08, 0.2, sx * (DIV_VAO / 2 + w / 2), 0.04, -C / 2, mono);
+          for (const fz of [-0.16, 0.16]) { const f = new THREE.Mesh(new THREE.BoxGeometry(w - 0.1, 0.02, 0.03), new THREE.MeshBasicMaterial({ color: 0xf4f7ff })); f.position.set(sx * (DIV_VAO / 2 + w / 2), 0.012, -C / 2 + fz); g.add(f); }
+          for (const fz of [-0.9, 0.9]) bx(w * 0.8, 0.05, 0.05, sx * (DIV_VAO / 2 + w / 2), Hh - 0.15, -C / 2 + fz, grafite);
+        }
       } else if (est === "pilares") {
         // teto liso branco com fitas de luz compridas; duas fileiras de pilares finos, entre as obras
         const fitaM = new THREE.MeshBasicMaterial({ color: 0xfbfdff });
@@ -103,6 +302,9 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
         const pm = new THREE.MeshStandardMaterial({ color: 0xeceef0, roughness: 0.8 });
         for (const px of [-L / 2 + PILAR_DA_PAREDE, L / 2 - PILAR_DA_PAREDE]) for (let pz = -2; pz > -C + 1; pz -= 4) {
           const pi = bx(PILAR, ALT + SANCA_ALT, PILAR, px, (ALT + SANCA_ALT) / 2, pz, pm); pi.castShadow = true;
+          // base e capitel em metal grafite + quinas escuras: o pilar se destaca da parede
+          for (const y of [0.1, ALT + SANCA_ALT - 0.1]) bx(PILAR + 0.06, 0.2, PILAR + 0.06, px, y, pz, grafite);
+          for (const [qx, qz] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) bx(0.04, ALT + SANCA_ALT, 0.04, px + qx * PILAR / 2, (ALT + SANCA_ALT) / 2, pz + qz * PILAR / 2, grafite);
         }
       } else if (est === "lisa") {
         // teto liso, com fileiras de spots pequenos embutidos
@@ -119,10 +321,10 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
           bx(0.06, PO, C, sx * (CL / 2 + 0.03), ALT + PO / 2, -C / 2, new THREE.MeshStandardMaterial({ color: 0xeef0f2, roughness: 0.9 })); // paredes do poço
           bx(0.05, 0.05, C - 0.4, sx * (CL / 2 + 0.12), ALT - 0.03, -C / 2, new THREE.MeshStandardMaterial({ color: 0x2a2b2d, roughness: 0.5 })); // trilho
         }
-        const ceu = new THREE.Mesh(new THREE.PlaneGeometry(CL, C), new THREE.MeshBasicMaterial({ color: 0xeef6ff }));
+        const ceu = new THREE.Mesh(new THREE.PlaneGeometry(CL, C), vistaCeu);
         ceu.rotation.x = Math.PI / 2; ceu.position.set(0, ALT + PO, -C / 2); g.add(ceu);
       }
-      bx(L, 0.1, C, 0, ALT + SANCA_ALT + 0.05, -C / 2, est === "vidro" ? new THREE.MeshStandardMaterial({ color: 0xa8a39b, roughness: 0.95, emissive: 0x504c46 }) : est === "lisa" || est === "pilares" || est === "divisoria" || est === "janelas" ? new THREE.MeshStandardMaterial({ color: 0xe4e6e8, emissive: 0x9a9c9e, roughness: 0.9 }) : tetoM); // fundo da sanca (na lisa: teto branco)
+      if (est !== "noturna" && est !== "shed" && est !== "zenital" && est !== "oculo") bx(L, 0.1, C, 0, ALT + SANCA_ALT + 0.05, -C / 2, est === "vidro" ? new THREE.MeshStandardMaterial({ color: 0xa8a39b, roughness: 0.95, emissive: 0x504c46 }) : est !== "sanca" && est !== "claraboia" ? new THREE.MeshStandardMaterial({ color: 0xe4e6e8, emissive: 0x9a9c9e, roughness: 0.9 }) : tetoM); // fundo da sanca (na lisa: teto branco)
       const H = ALT + SANCA_ALT;
       // parede direita inteira; esquerda com vão (se houver)
       for (const [lado, pz] of [[-1, portaEsqZ], [1, portaDirZ]] as [number, number | null][]) {
@@ -134,35 +336,47 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
           const za = z + d / 2, zb = z - d / 2, dentro = furos.filter((f) => f < za - 0.5 && f > zb + 0.5);
           if (!dentro.length) return bx(w, h, d, x, y, z, m);
           const sh = new THREE.Shape(); sh.moveTo(zb, 0); sh.lineTo(za, 0); sh.lineTo(za, h); sh.lineTo(zb, h); sh.closePath();
-          for (const f of dentro) { const c = new THREE.Path(); c.absarc(f, 2.6, 0.4, 0, Math.PI * 2, true); sh.holes.push(c); }
+          for (const f of dentro) { const c = new THREE.Path(); c.absarc(f, 2.1, 0.75, 0, Math.PI * 2, true); sh.holes.push(c); }
           const geo = new THREE.ExtrudeGeometry(sh, { depth: w, bevelEnabled: false, curveSegments: 40 });
           const me = new THREE.Mesh(geo, m); me.rotation.y = -Math.PI / 2; me.position.set(x + w / 2, 0, 0); me.receiveShadow = true; g.add(me);
           for (const f of dentro) { // aro escuro em volta de cada claraboia
-            const aro = new THREE.Mesh(new THREE.TorusGeometry(0.42, 0.03, 10, 48), new THREE.MeshStandardMaterial({ color: 0x55585c, roughness: 0.5, metalness: 0.4 }));
-            aro.rotation.y = Math.PI / 2; aro.position.set(x - Math.sign(x) * 0.06, 2.6, f); g.add(aro); }
+            const aro = new THREE.Mesh(new THREE.TorusGeometry(0.8, 0.08, 4, 64), new THREE.MeshStandardMaterial({ color: 0x3f4246, roughness: 0.4, metalness: 0.6 }));
+            aro.rotation.y = Math.PI / 2; aro.position.set(x - Math.sign(x) * 0.06, 2.1, f); g.add(aro); }
         };
         if (est === "vidro" && lado > 0) { vidraca(g, L, C, H); continue; } // vidro na lateral direita (à esquerda ficam a porta e as obras)
-        if (pz === null) { bxp(0.1, H, C, xp, H / 2, -C / 2, parede); continue; }
+        if (pz === null) { bxp(0.1, H, C, xp, H / 2, -C / 2, pw); continue; }
         const z1 = pz + PORTA_L / 2, z2 = pz - PORTA_L / 2;
-        bxp(0.1, H, -z1, xp, H / 2, z1 / 2, parede); // da entrada até a porta (só um vão, do chão ao teto)
-        bxp(0.1, H, z2 + C, xp, H / 2, (z2 - C) / 2, parede); // da porta até o fundo
+        bxp(0.1, H, -z1, xp, H / 2, z1 / 2, pw); // da entrada até a porta (só um vão, do chão ao teto)
+        bxp(0.1, H, z2 + C, xp, H / 2, (z2 - C) / 2, pw); // da porta até o fundo
       }
-      if (est !== "janelas") bx(L, H, 0.1, 0, H / 2, -C - 0.05, parede); // parede do fundo
+      if (est === "oceano") {
+        // 26: parede do fundo toda de vidro, sem pilares, aberta para o mar no crepúsculo
+        for (const x of [-L / 6, L / 6]) bx(0.03, H, 0.04, x, H / 2, -C - 0.05, grafite);
+        for (const [w, x] of [[L, 0]] as const) { bx(w, 0.05, 0.08, x, 0.025, -C - 0.05, grafite); bx(w, 0.05, 0.08, x, H - 0.025, -C - 0.05, grafite); }
+        ceu360(g, ceuMar, C);
+      } else if (est === "fenda") {
+        // 24: rasgo horizontal estreito (5:1) na altura dos olhos, de quase toda a parede do fundo: montanhas nevadas
+        const FL = L - 1.6, FA = FL / 5 > 1.2 ? 1.2 : FL / 5, y0 = OLHO - FA / 2;
+        bx(L, y0, 0.3, 0, y0 / 2, -C - 0.05, pw); bx(L, H - y0 - FA, 0.3, 0, (H + y0 + FA) / 2, -C - 0.05, pw);
+        for (const sx of [-1, 1]) bx((L - FL) / 2, FA, 0.3, sx * (FL / 2 + (L - FL) / 4), y0 + FA / 2, -C - 0.05, pw);
+        for (const [w, h, y] of [[FL, 0.03, y0], [FL, 0.03, y0 + FA]] as const) bx(w, h, 0.32, 0, y, -C - 0.05, grafite);
+        ceu360(g, ceuMontanhas, C, 13); // desce o céu: pela fenda aparecem as montanhas, não só nuvem
+      } else if (est !== "janelas") bx(L, H, 0.1, 0, H / 2, -C - 0.05, pw); // parede do fundo
       else {
         // fundo: mureta baixa + faixa de vidro de lado a lado, com montantes; lá fora, céu claro
-        bx(L, 0.9, 0.15, 0, 0.45, -C - 0.05, parede);
-        bx(L, 0.25, 0.15, 0, H - 0.125, -C - 0.05, parede);
-        const caixilho = new THREE.MeshStandardMaterial({ color: 0x9a9da0, roughness: 0.5, metalness: 0.4 });
+        bx(L, 0.9, 0.15, 0, 0.45, -C - 0.05, pw);
+        bx(L, 0.25, 0.15, 0, H - 0.125, -C - 0.05, pw);
+        const caixilho = new THREE.MeshStandardMaterial({ color: 0x3f4246, roughness: 0.4, metalness: 0.6 }); // cinza-chumbo
         for (let k = 0; k <= 6; k++) bx(0.06, H - 1.15, 0.12, -L / 2 + (k * L) / 6, 0.9 + (H - 1.15) / 2, -C - 0.05, caixilho);
         bx(L, 0.05, 0.12, 0, 2.2, -C - 0.05, caixilho);
         // paisagem 360 (bosque das fadas) em volta da sala: de qualquer ângulo, sem sobra, com chão de verdade lá fora
         const esf = new THREE.Mesh(new THREE.SphereGeometry(60, 64, 32), new THREE.MeshBasicMaterial({ map: paisagemJanelas, side: THREE.BackSide, fog: false }));
         esf.scale.x = -1; esf.position.set(0, 1.6, -C / 2); g.add(esf);
       }
-      if (!portaFrente) bx(L, H, 0.1, 0, H / 2, 0.05, parede);
+      if (!portaFrente) bx(L, H, 0.1, 0, H / 2, 0.05, pw);
       else {
         const w = (L - PORTA_L) / 2;
-        for (const sx of [-1, 1]) bx(w, H, 0.1, sx * (PORTA_L / 2 + w / 2), H / 2, 0.05, parede);
+        for (const sx of [-1, 1]) bx(w, H, 0.1, sx * (PORTA_L / 2 + w / 2), H / 2, 0.05, pw);
       }
       // LUZ PADRÃO (igual em todas as salas e corredores): luz de área que lava cada parede de cima para baixo
       for (const lado of [-1, 1]) {
@@ -174,6 +388,7 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
         ra.position.set(lado * (L / 2 - SANCA / 2), H - 0.05, -C / 2); ra.lookAt(lado * (L / 2 - SANCA / 2), 0, -C / 2);
         ra.rotateZ(Math.PI / 2); g.add(ra);
       }
+      detalhes(g, est, L, C, portaEsqZ, bx);
       return espelho;
     };
     // salas em sequência: a 1ª na origem; no fundo de cada uma, SEMPRE uma saída à esquerda (só um vão), que dá no
@@ -291,6 +506,7 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
       const m = 0.4;
       tmp.set(x, 0, z); g.worldToLocal(tmp);
       if (tronco && Math.hypot(tmp.x - tronco.x, tmp.z - tronco.y) < 0.6) return false; // não atravessa o tronco
+      if (blocos.get(g)?.some(([bx, bz, hw, hd]) => Math.abs(tmp.x - bx) < hw + 0.3 && Math.abs(tmp.z - bz) < hd + 0.3)) return false; // plintos, painéis, pilares
       if (est === "pilares" && Math.abs(Math.abs(tmp.x) - (L / 2 - PILAR_DA_PAREDE)) < 0.35 && tmp.z < -1.6 && ((-tmp.z - 2 + 0.35) % 4) < 0.7) return false; // não atravessa pilar
       if (est === "divisoria" && Math.abs(tmp.z + C / 2) < 0.5 && Math.abs(tmp.x) > DIV_VAO / 2 - 0.35) return false; // só passa pelo vão
       if (Math.abs(tmp.x) < L / 2 - m && tmp.z < -m && tmp.z > -C + m) return true;
