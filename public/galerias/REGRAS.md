@@ -230,3 +230,4 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - A sala de vidro é sempre longa (corredor comprido de pilares e vidro), tenha ou não obras.
 - Toda ligação entre salas tem corredor, inclusive da sala 1 para a 2 (sem virada direta).
 - Formatos de sala NUNCA se repetem: só há tantas salas quantos formatos (hoje 7); aulas além disso esperam novos modelos do usuário.
+- Paisagem 360 de outono (paisagem-360-outono.jpg, já desvirada) guardada para uma sala nova e MAIOR com janelas; a sala de janelas atual fica com a floresta vermelha.
