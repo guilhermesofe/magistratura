@@ -279,6 +279,25 @@ export async function anexarArquivo(itemId: number, origem: string, tipo?: TipoA
   );
 }
 
+/** Apaga arquivos IDÊNTICOS (mesmo conteúdo) repetidos na mesma aula, mesmo com nomes diferentes; fica o mais antigo.
+ *  Só lê os arquivos das aulas que têm mais de um do mesmo tipo. Devolve quantos apagou. */
+export async function apagarArquivosIdenticos(): Promise<number> {
+  const d = await db();
+  const grupos = await d.select<{ item_id: number; tipo: string }[]>("SELECT item_id, tipo FROM arquivos GROUP BY item_id, tipo HAVING COUNT(*) > 1");
+  let apagados = 0;
+  for (const g of grupos) {
+    const lista = await d.select<Arquivo[]>("SELECT * FROM arquivos WHERE item_id = $1 AND tipo = $2 ORDER BY id", [g.item_id, g.tipo]);
+    const vistos = new Set<string>();
+    for (const a of lista) {
+      const bytes = await lerArquivo(a).catch(() => null);
+      if (!bytes) continue;
+      const h = Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256", bytes))).map((b) => b.toString(16).padStart(2, "0")).join("");
+      if (vistos.has(h)) { await removerArquivo(a); apagados++; } else vistos.add(h);
+    }
+  }
+  return apagados;
+}
+
 export async function removerArquivo(a: Arquivo) {
   await (await db()).execute("DELETE FROM arquivos WHERE id = $1", [a.id]);
   await invoke("excluir_pdf", { nome: a.arquivo });

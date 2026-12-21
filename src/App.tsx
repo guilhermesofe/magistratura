@@ -12,6 +12,7 @@ import RelogioTimer from "./components/RelogioTimer";
 import {
   cargaProximosDias, concluidosHoje, contarAgendadas, filaDoDia, importarPacotesDoDownloads, listarMaterias, padronizarNomesDosArquivos,
   type ItemFila, type Materia,
+  apagarArquivosIdenticos,
 } from "./db";
 import MetaDoDia from "./components/MetaDoDia";
 import ModalOlfativo from "./components/ModalOlfativo";
@@ -122,7 +123,9 @@ export default function App() {
   useEffect(() => {
     recarregar();
     // Apostilas da pasta do PC entram sozinhas nas aulas (alimentam o palácio e os jogos)
-    sincronizarApostilas().then((n) => { if (n) { setAviso(`${n} apostilas novas ligadas às aulas.`); recarregar(); } }).catch(() => {});
+    sincronizarApostilas().then((n) => { if (n) { setAviso(`${n} apostilas novas ligadas às aulas.`); recarregar(); } }).catch(() => {})
+      // depois: apaga apostilas/slides idênticos repetidos na mesma aula (mesmo conteúdo, mesmo com nome diferente)
+      .then(() => apagarArquivosIdenticos()).then((n) => { if (n) { setAviso(`${n} arquivos repetidos apagados das aulas.`); recarregar(); } }).catch(() => {});
     // Pacotes baixados (biblioteca, questões, curiosidades) entram sozinhos ao abrir o app
     importarPacotesDoDownloads()
       .then((msg) => { if (msg) { setAviso(msg); recarregar(); } })

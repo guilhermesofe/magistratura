@@ -251,13 +251,27 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
       }
       const pe = ultima ? null : -C + PORTA_L / 2 + 0.8;
       const espelho = construirSala(g, est, L, C, pe, null, !!ant);
-      // enquanto a sala nova (e o corredor) carregam, o vão da saída fica no ESCURO, como um corredor sem luz;
-      // quando tudo está pronto, o escuro se desfaz devagar e a sala aparece
-      if (ant && pronto) {
-        const H = ALT + SANCA_ALT;
-        const escuro = new THREE.Mesh(new THREE.PlaneGeometry(PORTA_L + 0.2, H), new THREE.MeshBasicMaterial({ color: 0x0b0b0c, transparent: true, opacity: 1, depthWrite: false }));
-        escuro.position.set(-ant.L / 2 - 0.12, H / 2, ant.pe!); escuro.rotation.y = Math.PI / 2; ant.g.add(escuro);
-        escuros.set(i, escuro);
+      // a saída desta sala já nasce em PENUMBRA (o corredor sem luz): vê-se o escuro antes de chegar nela;
+      // quando a sala seguinte (e o corredor) ficam prontos, a penumbra se desfaz devagar
+      if (pe !== null) {
+        // corredor MAL ILUMINADO: piso, paredes e teto aparecem apagados e vão escurecendo para dentro
+        const H = ALT + SANCA_ALT, F = 4; // fundo da penumbra (m)
+        const escuro = new THREE.Group(); escuro.position.set(-L / 2 - 0.1, 0, pe); escuro.rotation.y = Math.PI / 2; g.add(escuro);
+        const pl = (w: number, h: number, x: number, y: number, z: number, rx: number, ry: number, base: number) => {
+          const geo = new THREE.PlaneGeometry(w, h, 12, 12), m = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ vertexColors: true, transparent: true, opacity: 1, side: THREE.DoubleSide }));
+          m.position.set(x, y, z); m.rotation.set(rx, ry, 0); m.updateMatrix();
+          // cor por vértice: vai apagando com a profundidade (boca do vão = cor da sala sem luz; fundo = quase preto)
+          const pos = geo.getAttribute("position"), cores = new Float32Array(pos.count * 3), v = new THREE.Vector3(), c0 = new THREE.Color(base);
+          for (let j = 0; j < pos.count; j++) { v.fromBufferAttribute(pos, j).applyMatrix4(m.matrix); const t = Math.min(1, -v.z / F), k = Math.pow(1 - t, 1.5) * 0.5 + 0.03;
+            cores[j * 3] = c0.r * k; cores[j * 3 + 1] = c0.g * k; cores[j * 3 + 2] = c0.b * k; }
+          geo.setAttribute("color", new THREE.BufferAttribute(cores, 3)); escuro.add(m); };
+        pl(PORTA_L, F, 0, 0.004, -F / 2, -Math.PI / 2, 0, 0x8c8e91);                 // piso (o mesmo cinza claro, sem luz)
+        pl(F, H, -PORTA_L / 2, H / 2, -F / 2, 0, Math.PI / 2, 0x9a9c9f);             // parede
+        pl(F, H, PORTA_L / 2, H / 2, -F / 2, 0, -Math.PI / 2, 0x9a9c9f);             // parede
+        pl(PORTA_L, F, 0, H, -F / 2, Math.PI / 2, 0, 0x76787b);                      // teto
+        const fim = new THREE.Mesh(new THREE.PlaneGeometry(PORTA_L, H), new THREE.MeshBasicMaterial({ color: 0x050506, transparent: true, opacity: 1 }));
+        fim.position.set(0, H / 2, -F); escuro.add(fim);                             // lá no fundo, escuro
+        escuros.set(i + 1, escuro);
       }
       ocupadas.push(caixaDe(g, L, C));
       const nova: Sala = { espelho, g, est, L, VAO, C, pe, pd: null, frente: !!ant, ordem, atual: !!sa.atual };
@@ -297,8 +311,8 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
     // obras: alternando as paredes, na ordem da apostila
     const alvos: THREE.Object3D[] = [];
     let pronto = false;
-    const escuros = new Map<number, THREE.Mesh>(); // sala → o escuro no vão que leva a ela
-    const sumindo: THREE.Mesh[] = []; // depois da abertura, cada sala nova é preparada em segundo plano
+    const escuros = new Map<number, THREE.Group>(); // sala → a penumbra no vão que leva a ela
+    const sumindo: THREE.Group[] = []; // depois da abertura, cada sala nova é preparada em segundo plano
     let vivo = true;
     function carregarObras({ g: sala, L: LARG, VAO, C: COMP, ordem, atual, est }: Sala, i: number) {
     // a sala (e o corredor até ela) só aparece inteira quando todas as obras chegaram; até lá, barra de carregamento
@@ -306,7 +320,7 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
     const ver = (v: boolean) => { sala.visible = v; if (corr) corr.visible = v; };
     // sem travar: prepara os materiais e as luzes da sala nova em segundo plano (compileAsync) e só então mostra
     const mostrar = () => {
-      if (!pronto) { ver(true); return; } // salas da abertura: aparecem junto com o resto
+      if (!pronto) { ver(true); const e = escuros.get(i); e?.parent?.remove(e); return; } // salas da abertura: aparecem junto com o resto, sem penumbra
       if (paisagem.image) r.initTexture(paisagem); // a foto grande da janela sobe para a placa antes de aparecer
       ver(true); const preparo = r.compileAsync(cena, cam); ver(false);
       const abre = () => { if (!vivo) return; ver(true); const e = escuros.get(i); if (e) sumindo.push(e); };
@@ -423,8 +437,9 @@ export default function GaleriaPorDentro({ salas: salasIn, onNovoNumero }: {
         if (Math.abs(tmp.z - ult.pe) < PORTA_L / 2 && tmp.x < -ult.L / 2 + 0.3) abrirSala(salas.length);
       }
       for (let k = sumindo.length - 1; k >= 0; k--) { // o escuro do vão se desfaz em ~0,8 s
-        const e = sumindo[k], m = e.material as THREE.MeshBasicMaterial; m.opacity -= dt / 0.8;
-        if (m.opacity <= 0) { e.parent?.remove(e); sumindo.splice(k, 1); }
+        const e = sumindo[k]; let op = 0;
+        e.traverse((o) => { const m = (o as THREE.Mesh).material as THREE.MeshBasicMaterial | undefined; if (m) { m.opacity = Math.max(0, m.opacity - dt / 0.8); op = m.opacity; } });
+        if (op <= 0) { e.parent?.remove(e); sumindo.splice(k, 1); }
       }
       // piso que reflete: só na sala onde você está e nas vizinhas (as outras não redesenham a cena à toa)
       const aqui = salas.findIndex(({ g, L, C }) => { tmp.set(pos.x, 0, pos.z); g.worldToLocal(tmp); return Math.abs(tmp.x) < L / 2 + 0.5 && tmp.z < 0.5 && tmp.z > -C - 0.5; });

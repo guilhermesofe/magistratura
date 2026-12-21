@@ -451,3 +451,4 @@ Uso pessoal de estudo.
 - 2026-12-21: Carregamento da sala seguinte: vão escuro natural (sem barra), escuro se desfaz quando sala+corredor estão prontos.
 - 2026-12-21: Árvore no meio da sala 1 de Constitucional (arvore-1.glb, ferramentas/galeria/gt/arvore.mjs reduz nuvem de pontos).
 - 2026-12-21: migration 182 apaga arquivos repetidos (mesma aula + mesmo nome); anexarArquivo não duplica mais.
+- 2026-12-21: Penumbra de corredor mal iluminado no vão de saída desde o início; apagarArquivosIdenticos (SHA-256) ao abrir o app apaga apostilas/slides idênticos repetidos na mesma aula.
