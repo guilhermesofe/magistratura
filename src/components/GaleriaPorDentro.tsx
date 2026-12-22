@@ -22,7 +22,7 @@ import { cartelaDoTitulo, descartarCartela } from "./TituloDaObra";
 import { vestirQuadro } from "../molduras";
 import { guardaDaEscada, naCurvaDoVidro, vidroCurvo } from "../guardaDaEscada";
 import { alturaDaEscada, construirForma, dentroDaPlanta, DOMO, domoDeCeu, ehForma, ESCADA, FORMAS, MEDIDAS_FORMA, esculturaNoLugar, luzNoTeto, pisoComEscadas, planta, quadroNaParede, type FormaSala } from "../salasForma";
-import { aguasDaSala, blocosDaAgua, montarAgua } from "../agua";
+import { aguasDaSala, blocosDaAgua, materialDoMar, montarAgua } from "../agua";
 import { porLeoes, type LugarDoLeao, materiaisCivicos, pedra as pedraEmMetros } from "../pedraCivica";
 import { construirNogueira, corredorNogueira, ehNogueira, lugarNogueira, materiaisNogueira, MEDIDAS_NOGUEIRA, pisoNogueira, PORTA as PORTA_NOGUEIRA, saidaNogueira, SALAS_ADMINISTRATIVO, type MateriaisNogueira, type SalaNogueira } from "../salasNogueira";
 
@@ -218,8 +218,8 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     const ceuAnime = tex360("/galerias/salas/paisagem-360-anime.jpg");
     const ceuAnimeLado = tex360("/galerias/salas/ceu-anime-alto.jpg"); // o mesmo céu, visto de lado e sem esticar (nuvens perto do horizonte)
     /** Paisagem 360 em volta da sala (aparece por toda abertura: janela, vidro, claraboia). */
-    const ceu360 = (g: THREE.Group, t: THREE.Texture, C: number, desce = 0) => {
-      const esf = new THREE.Mesh(new THREE.SphereGeometry(Math.max(60, C), 64, 32), new THREE.MeshBasicMaterial({ map: t, side: THREE.BackSide, fog: false }));
+    const ceu360 = (g: THREE.Group, t: THREE.Texture, C: number, desce = 0, mat: THREE.Material = new THREE.MeshBasicMaterial({ map: t, side: THREE.BackSide, fog: false })) => {
+      const esf = new THREE.Mesh(new THREE.SphereGeometry(Math.max(60, C), 64, 32), mat);
       esf.scale.x = -1; esf.position.set(0, 1.6 - desce, -C / 2); g.add(esf); };
     const grafite = civ?.latao ?? new THREE.MeshStandardMaterial({ color: 0x3a3d41, roughness: 0.45, metalness: 0.5 });
     const blocos = new Map<THREE.Object3D, [number, number, number, number][]>(); // obstáculos no chão de cada sala: x, z, meia-largura, meia-profundidade
@@ -690,7 +690,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         // 26: parede do fundo toda de vidro, sem pilares, aberta para o mar no crepúsculo
         for (const x of [-L / 6, L / 6]) bx(0.03, H, 0.04, x, H / 2, -C - 0.05, grafite);
         for (const [w, x] of [[L, 0]] as const) { bx(w, 0.05, 0.08, x, 0.025, -C - 0.05, grafite); bx(w, 0.05, 0.08, x, H - 0.025, -C - 0.05, grafite); }
-        ceu360(g, ceuMar, C);
+        ceu360(g, ceuMar, C, 0, civ ? materialDoMar(ceuMar, civ.agua.tempo) : undefined); // mar em movimento
       } else if (est === "fenda") {
         // 24: rasgo horizontal estreito (5:1) na altura dos olhos, de quase toda a parede do fundo: montanhas nevadas
         const FL = L - 1.6, FA = FL / 5 > 1.2 ? 1.2 : FL / 5, y0 = OLHO - FA / 2;

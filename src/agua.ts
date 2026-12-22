@@ -50,15 +50,16 @@ export function aguasDaSala(est: string, L: number, C: number): Agua[] {
 /** Por onde não se anda (x, z, meia-largura, meia-profundidade). */
 export const blocosDaAgua = (as: Agua[]): [number, number, number, number][] => as.flatMap((a) => (a.t === "taca" ? [[a.x, a.z, a.R * 0.9, a.R * 0.9]] : a.livre ? [] : [[a.x, a.z, a.w / 2, a.d / 2]]) as [number, number, number, number][]);
 
+/** Um quadro da animação no ponto p (1 = um ladrilho, espelhado para emendar): inclinação em x e z, altura. quadros: quantos por segundo. */
+const animacao = (quadros: number) => `uniform sampler2D viva; uniform float t;
+vec3 quadro(vec2 m, float f){ return texture2D(viva, (vec2(mod(f, 12.0), floor(f / 12.0)) * 34.0 + 1.0 + m * 32.0) / vec2(408.0, 272.0)).rgb * 2.0 - 1.0; }
+vec3 aguaViva(vec2 p){ vec2 q = mod(p, 2.0), m = 1.0 - abs(q - 1.0); float f = mod(t * ${quadros.toFixed(1)}, 96.0), a = floor(f); vec3 v = mix(quadro(m, a), quadro(m, mod(a + 1.0, 96.0)), f - a); v.xy *= (1.0 - 2.0 * step(1.0, q)) * smoothstep(0.0, 0.07, m) * smoothstep(0.0, 0.07, 1.0 - m); return v; } // na emenda a onda fica plana: sem dobra
+`;
+const quadros = (nome: string) => { const x = new THREE.Texture(); x.userData.url = `/galerias/salas/civica/${nome}.png`; x.flipY = false; x.generateMipmaps = false; x.minFilter = THREE.LinearFilter; return x; };
 const FIM = "\n#include <tonemapping_fragment>\n#include <colorspace_fragment>\n}";
 export function materiaisDaAgua(fundo: THREE.Texture, noite: boolean) {
   const ondas = new THREE.Texture(); ondas.userData.url = "/galerias/salas/civica/ondas.jpg"; ondas.wrapS = ondas.wrapT = THREE.RepeatWrapping; ondas.anisotropy = 4;
-  const viva = new THREE.Texture(); viva.userData.url = "/galerias/salas/civica/agua-viva.png"; viva.flipY = false; viva.generateMipmaps = false; viva.minFilter = THREE.LinearFilter;
-  // quadro da animação no ponto p (1 = um ladrilho, espelhado para emendar): inclinação em x e z, altura
-  const ANIMACAO = `uniform sampler2D viva; uniform float t;
-vec3 quadro(vec2 m, float f){ return texture2D(viva, (vec2(mod(f, 12.0), floor(f / 12.0)) * 34.0 + 1.0 + m * 32.0) / vec2(408.0, 272.0)).rgb * 2.0 - 1.0; }
-vec3 aguaViva(vec2 p){ vec2 q = mod(p, 2.0), m = 1.0 - abs(q - 1.0); float f = mod(t * 24.0, 96.0), a = floor(f); vec3 v = mix(quadro(m, a), quadro(m, mod(a + 1.0, 96.0)), f - a); v.xy *= 1.0 - 2.0 * step(1.0, q); return v; }
-`;
+  const viva = quadros("agua-viva"), ANIMACAO = animacao(24);
   const tempo = { value: 0 }, com = <T extends THREE.Material>(m: T, tx: Record<string, THREE.Texture>) => Object.assign(m, tx); // as fotos penduradas no material são baixadas com as outras da sala
   const superficie = (gotas: THREE.Vector3[]) => com(new THREE.ShaderMaterial({
     uniforms: { t: tempo, viva: { value: viva }, ondas: { value: ondas }, fundo: { value: fundo }, gotas: { value: Array.from({ length: 12 }, (_, i) => gotas[i] ?? new THREE.Vector3(0, 0, 0)) }, noite: { value: noite ? 1 : 0 } },
@@ -94,6 +95,29 @@ void main(){ float T = voo.w, s = fract(t / T + fase) * T; vec3 p = position + v
   vec4 v = modelViewMatrix * vec4(p, 1.0); gl_PointSize = clamp((9.0 + 9.0 * fract(fase * 37.0)) / -v.z, 1.0, 14.0); gl_Position = projectionMatrix * v; }`,
     fragmentShader: `uniform float noite; varying float vA; void main(){ vec2 q = gl_PointCoord - 0.5; float r = length(q); if (r > 0.5) discard; vec3 c = mix(vec3(0.45, 0.70, 0.76), vec3(1.0), smoothstep(0.35, 0.0, length(q + vec2(0.1, 0.12)))); gl_FragColor = vec4(c * mix(1.0, 0.8, noite), vA * 0.8 * smoothstep(0.5, 0.3, r));${FIM}` });
   return { tempo, superficie, queda, gotas };
+}
+/** MAR da sala 20: em cima, o céu da foto 360°; do horizonte para baixo, mar de verdade, com as ondas do modelo "Water Export"
+ *  (enviado pelo usuário), refletindo o céu e o sol da própria foto. É só a pintura da esfera do céu: nenhuma peça a mais. */
+export function materialDoMar(mapa: THREE.Texture, tempo: { value: number }) {
+  const viva = quadros("mar-vivo");
+  return Object.assign(new THREE.ShaderMaterial({ side: THREE.BackSide, uniforms: { t: tempo, viva: { value: viva }, mapa: { value: mapa } },
+    vertexShader: "varying vec3 vP, vC; void main(){ vP = position; vC = (inverse(modelMatrix) * vec4(cameraPosition, 1.0)).xyz; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }",
+    fragmentShader: animacao(13) + `uniform sampler2D mapa; varying vec3 vP, vC;
+vec3 ceu(vec3 d, float n){ return textureLod(mapa, vec2(fract(atan(d.z, -d.x) / 6.2831853), 0.5 + asin(clamp(d.y, -1.0, 1.0)) / 3.14159265), n).rgb; }
+void main(){
+  vec3 d = normalize(vP - vC); vec3 cor;
+  if (d.y > 0.0) cor = ceu(normalize(vec3(d.x, max(d.y, 0.012), d.z)), 0.0); // (a foto tem um risco escuro bem no horizonte)
+  else {
+    float s = 4.5 / max(-d.y, 0.0015); vec2 p = vC.xz + d.xz * s; // onde o olhar toca o mar, 4,5 m abaixo
+    vec3 a = aguaViva(p / 17.0 + t * vec2(0.006, 0.010)), b = aguaViva(p.yx / 6.3 + 0.37 - t * vec2(0.016, 0.009)), c = aguaViva(p / 61.0 + 0.71);
+    vec2 n = a.xy * 0.30 * exp(-s / 90.0) + b.yx * 0.22 * exp(-s / 32.0) + c.xy * 0.22 * exp(-s / 330.0);
+    vec3 N = normalize(vec3(-n.x, 1.0, -n.y)), R = reflect(d, N); R.y = abs(R.y) + 0.012;
+    float F = 0.04 + 0.96 * pow(1.0 - max(dot(-d, N), 0.0), 5.0), crista = max(a.z * 0.6 + b.z * 0.4, 0.0) * exp(-s / 60.0);
+    vec3 fundo = mix(vec3(0.035, 0.085, 0.17), vec3(0.10, 0.22, 0.32), crista);
+    cor = mix(fundo, ceu(normalize(R), 2.0), clamp(F, 0.0, 0.92));
+    cor = mix(ceu(vec3(d.x, 0.012, d.z), 1.0), cor, smoothstep(0.0, 0.02, -d.y)); // bruma no horizonte
+  }
+  gl_FragColor = vec4(cor, 1.0);${FIM}` }), { mapa, viva });
 }
 export type MateriaisDaAgua = ReturnType<typeof materiaisDaAgua>;
 
