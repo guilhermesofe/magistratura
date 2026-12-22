@@ -209,7 +209,7 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Porta entre salas é sempre só um buraco na parede, do chão ao teto (sem batente, verga ou folha).
 - Por enquanto as obras ficam só na primeira sala.
 - Cada sala = uma aula/apostila do curso, na ordem (Constitucional Intensivo I: sala 1 = aula 1, sala 2 = aula 2...). A galeria abre na sala da apostila aberta.
-- Entrada da sala seguinte: SEMPRE à esquerda, no fundo da sala. A sala seguinte fica ao lado, na mesma direção (entra-se pela lateral dela), para as salas nunca baterem umas nas outras.
+- Entrada da sala seguinte: SEMPRE à DIREITA (mudou em 22/12), no fundo da sala. A sala seguinte fica ao lado, na mesma direção (entra-se pela lateral dela), para as salas nunca baterem umas nas outras.
 - Formatos de sala, em ordem: sanca, claraboia, lisa; depois (a fazer, das imagens do usuário): parede solta no meio com obra grande e banco de pedra; divisórias com pilares; claraboia grande com colunas e portas nas laterais; sala branca com trilhos de spots e piso espelhado; salão com duas fileiras de pilares finos e fitas de luz no teto (o usuário preferiu esta versão às colunas grossas).
 - Sala "pilares" FEITA (4º formato): salão largo, duas fileiras de pilares finos entre as obras, fitas de luz no teto branco.
 - Nas imagens de referência, a parte da sala que não aparece é só parede lisa, toda fechada (nada de aberturas a mais).
@@ -218,7 +218,7 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Ideia guardada: sala com pé-direito alto, janela alta e trilhos de spots, paredes baixas mais à frente formando um "U".
 - Ideia guardada: sala comprida com janelas grandes no fundo (fita de vidro), arandelas redondas na parede e piso de concreto polido.
 - Sala "janelas" FEITA (6º formato): fundo com mureta e faixa de vidro de lado a lado, arandelas redondas acesas nas paredes, teto branco liso, piso de concreto polido mais escuro.
-- Saída à esquerda, no fundo, dá no VÃO DO CENTRO da parede de entrada da sala seguinte. A 1ª ligação vira direto; depois, um corredor curto em "S" (para as salas nunca darem a volta e se baterem).
+- Saída à DIREITA (mudou em 22/12), no fundo, dá no VÃO DO CENTRO da parede de entrada da sala seguinte. A 1ª ligação vira direto; depois, um corredor curto em "S" (para as salas nunca darem a volta e se baterem).
 - Corredor: o mais curto possível, na mesmíssima arquitetura das salas (paredes, teto, sanca com fita de luz, piso com reflexo), sem holofotes.
 - Luzes e piso padronizados: toda sala e corredor tem a mesma luz de parede (luz de área de cima para baixo) e o mesmo piso com reflexo. Holofotes só nas obras.
 - Cada sala só carrega quando você chega na saída da anterior; aparece "Carregando sala N…" até as obras chegarem.
@@ -284,6 +284,9 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - MAPA MENTAL (22/12): ao abrir ou editar, a câmera NÃO chega perto nem sai do lugar. Só vira a cabeça, o mínimo, se a ideia que está sendo escrita sair da vista. Aproximar é só pela roda do mouse ou andando.
 - MAPA MENTAL (22/12): a seta pode ligar ideias de mapas DIFERENTES da mesma sala. Na mesma parede ela corre pela parede; em paredes diferentes sai por cima da ideia e atravessa perto do teto (nunca na altura do rosto). Acompanha os dois mapas.
 - MAPA MENTAL (22/12): cada ideia tem o seu tamanho (botões A menor e A maior): balão, letra e adesivo mudam JUNTOS, na mesma proporção, só naquela ideia. O − e + de baixo mudam o mapa todo.
+- CADA MATÉRIA, SUA GALERIA (22/12): cada galeria deve ter a sua própria ASSINATURA (arquitetura, material) e as suas próprias CORES; duas matérias nunca parecidas. Hoje: Constitucional = paredes cinza-médio, teto e piso cinza-claro, árvore no meio, bosques; Empresarial = branco quente, curvas, escada no chão, domos de céu; Administrativo = nogueira escura entalhada.
+- ADMINISTRATIVO, AO ENTRAR (22/12): todas as salas começam com o mesmo recuo (rente à porta), vendo piso, painéis e teto de caixotões; na sala em "L" (arquivo) começa na ala livre, nunca de cara para o núcleo. Nichos com luz quente bem visível. Rotunda com pedestal redondo e baixo de madeira no centro (referência para girar 360°; exceção pedida pelo usuário à regra "sem pedestal vazio").
+- PASSAGEM ENTRE SALAS (22/12, SUBSTITUI as regras antigas "sempre à esquerda"): a entrada da sala seguinte fica SEMPRE à DIREITA, no fundo da sala. Na sala de vidro e no jardim (Administrativo), as janelas ficam à esquerda. Empresarial continua com a escada no fundo.
 - NÚMEROS (22/12): a contagem REINICIA no 1 em cada obra, e a cor é sempre diferente da obra anterior (há teste automático). As associações número ↔ apostila são feitas pelo usuário, não por mim.
 - ADMINISTRATIVO (22/12): o usuário disse que as salas "já estão maravilhosas". Não mudar o visual; só detalhes discretos (ex.: flor entalhada na almofada do meio das portas fechadas), SEMPRE na mesma cor da porta: só o relevo aparece).
 - EMPRESARIAL, INTENSIVO II, AULA 1 (22/12): "Amor Sacro e Amor Profano" (Ticiano) toma a parede do FUNDO, de ponta a ponta, com moldura dourada sob medida. Nunca cortar nem esticar a pintura. Não gasta lugar das obras das paredes dos lados. A foto original não muda.

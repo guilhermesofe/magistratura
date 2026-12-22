@@ -19,9 +19,13 @@ describe("galeria de Administrativo: 8 salas de nogueira, por tema", () => {
     expect(s("Aula 02 · Improbidade", "Defesa do Patrimônio Público")).toBe("plenario"); expect(temGaleria("Direito Administrativo", "Intensivo I")).toBe(true);
   });
   it("da entrada se chega à porta de saída em todas; no mezanino, ao balcão; no plenário, ao platô", () => {
-    for (const f of SALAS_ADMINISTRATIVO) { const o = saidaNogueira(f), x = -MEDIDAS_NOGUEIRA[f].L / 2 + 0.55; expect(passeia(f, [0, -0.6, 0], (a, b, y) => a < x && Math.abs(b - o.z) < 0.6 && Math.abs(y - o.y) < 0.1), f).toBe(true); }
+    for (const f of SALAS_ADMINISTRATIVO) { const o = saidaNogueira(f), x = MEDIDAS_NOGUEIRA[f].L / 2 - 0.55; expect(passeia(f, [0, -0.6, 0], (a, b, y) => a > x && Math.abs(b - o.z) < 0.6 && Math.abs(y - o.y) < 0.1), f).toBe(true); }
     expect(passeia("mezanino", [0, -1, 0], (x, z, y) => y > 2.9 && x > 4.5 && z > -4)).toBe(true); expect(passeia("mezanino", [0, -1, 0], (x, z, y) => y > 2.9 && x < -4.5 && z > -5)).toBe(true);
     expect(pisoNogueira("mezanino", 0, -8, 3)).toBeNull(); // o vazio do balcão não se pisa
+  });
+  it("pontos de partida livres; na rotunda, contorna-se o pedestal", () => {
+    for (const f of SALAS_ADMINISTRATIVO) expect(pisoNogueira(f, f === "arquivo" ? -3.4 : 0, -0.6, 0), f).toBe(0);
+    expect(pisoNogueira("cupula", 0, -7, 0)).toBeNull(); expect(passeia("cupula", [0, -0.6, 0], (_x, z) => z < -13)).toBe(true);
   });
   it("há lugar de sobra para as obras, sem repetir", () => { for (const f of SALAS_ADMINISTRATIVO) { const l = lugaresNogueira(f); expect(l.length).toBeGreaterThanOrEqual(7); expect(new Set(l.map((p) => [p.x, p.y, p.z].map((v) => v.toFixed(1)).join())).size).toBe(l.length); } });
   it("montar cada sala é rápido e leve", async () => {
