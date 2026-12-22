@@ -20,3 +20,5 @@ Créditos dos modelos 3D
 - `galerias/salas/ouro.jpg` e a cor do ouro: "Fine Gold Bar", Incg5764 (https://sketchfab.com/incg5764) — Sketchfab, CC-BY 4.0.
 - `galerias/molduras/ouro-antigo.glb`: "Ornate Gold Vintage Frame", journeyk (https://sketchfab.com/journeyk) — Sketchfab, CC-BY 4.0 (reduzida).
 - `galerias/salas/civica/coluna.glb`: "Marfil01", Nol22 (https://sketchfab.com/manoloescobedo22) — Sketchfab, CC-BY 4.0 (reduzida).
+- `modelos/fontes/fonte-tres-tacas.glb`: "Fountain", Andrii Kryshtop (https://sketchfab.com/Senetin) — Sketchfab, CC-BY 4.0.
+- `modelos/fontes/fonte-agua-animada.glb`: "fountain water simulation", UJJWAL CHAUHAN (https://sketchfab.com/Ujjwal-Chauhan) — Sketchfab, CC-BY 4.0.

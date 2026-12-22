@@ -1,4 +1,5 @@
 # Passagem — Galerias (21/12, tarde)
+- FONTES DO USUÁRIO (22/12): originais em `public/modelos/fontes` (LFS, com LEIA-ME). Ainda sem uso nas salas. Um texto de apostila (Criança e Adolescente, aula 2, `_426`) teve o nome encurtado: passava de 260 letras no Windows e travava o Pull.
 - OURO ÚNICO em todas as galerias (22/12): `src/ouro.ts` (barra de ouro do usuário). Molduras douradas usam ele; `dourada-1520.glb` foi endireitada (vinha 7° inclinada). Guardada para futuras obras: moldura `ouro-antigo`. Coluna de mármore em pares nas salas 3 e 10 de Constitucional (`colunasDaSala`).
 - PEDRAS DE CONSTITUCIONAL REFEITAS (22/12): placas grandes sem repetição, junta e chanfro no shader, relevo e brilho dos próprios materiais (`src/pedraCivica.ts`, `scripts/pedra-civica.py`). Piso e blocos em Crema Marfil (BlenderKit, `scripts/blenderkit.py`). Saíram `arenito.jpg` e `marmore.jpg`.
 - COR DA ÁGUA (22/12): toda a água de Constitucional com o azul do mar da sala 20 (`MAR_FUNDO`/`MAR_CRISTA` em `src/agua.ts`). Sala 1: a água não cobre mais a terra do ipê (`vao`).
