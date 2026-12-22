@@ -1,0 +1,480 @@
+@1-1
+Só os brasileiros e os estrangeiros residentes no país podem invocá-los, pois o texto do art. 5º, caput, interpreta-se literalmente.
+Também os estrangeiros não residentes podem invocá-los, mas só quando houver tratado de reciprocidade com o país de origem.
+Só as pessoas naturais podem invocá-los, pois as jurídicas, sobretudo as de direito público, não têm direitos fundamentais.
+Também os estrangeiros não residentes podem invocá-los, salvo o devido processo legal, reservado aos brasileiros natos.
+@1-2
+A acepção positiva exige só a abstenção do Estado, como não matar e não aplicar a pena de morte.
+A CF admite a pena de morte em guerra declarada e nos crimes hediondos com resultado morte.
+A pena de morte, admitida em caso de guerra declarada, é executada no Brasil por enforcamento.
+A CF trata o direito à vida como absoluto: não prevê nenhuma restrição expressa a ele.
+@1-3
+Analisou a vida na dimensão objetiva e adotou a teoria concepcionista.
+Declarou a pesquisa inconstitucional por equipará-la ao crime de aborto.
+Afirmou que a própria Constituição define o início da vida: a concepção.
+Analisou a vida como bem coletivo e vetou a Lei de Biossegurança.
+@1-4
+É permitida a maiores e capazes, por decisão livre, informada e esclarecida, mas sem direito a tratamento alternativo no SUS.
+É permitida a maiores e capazes e também ao representante legal do incapaz, com direito a tratamento alternativo no SUS.
+É vedada quando há risco de morte, ainda que o paciente seja maior e capaz, pois prevalece a indisponibilidade da vida.
+É permitida a maiores e capazes, desde que haja autorização judicial prévia, não bastando diretiva antecipada de vontade.
+@1-5
+A inviolabilidade protege contra o próprio titular; a irrenunciabilidade, contra terceiros.
+A inviolabilidade protege contra o Estado; a irrenunciabilidade, contra os particulares.
+A inviolabilidade é absoluta, sem exceção; a irrenunciabilidade admite restrição por lei.
+A inviolabilidade vale desde a concepção; a irrenunciabilidade, só para os já nascidos.
+@1-6
+No HC 124.306, o Plenário excluiu do crime, com efeito vinculante, a interrupção no 1º trimestre.
+Na ADPF 54, o STF manteve como crime a interrupção da gravidez de feto anencéfalo, salvo risco à gestante.
+Na ADI 3.510, o STF equiparou a pesquisa com células-tronco embrionárias ao aborto, e a proibiu no país.
+No Código Penal, o aborto sentimental é o feito por risco à vida da gestante, e o terapêutico, por estupro.
+@1-7
+Que a lei trate todos de forma idêntica, sem nenhuma distinção, para eliminar desigualdades de fato.
+Que o Estado apenas extinga os privilégios de nascimento, como fizeram as revoluções liberais.
+Que o juiz aplique a lei a todos sem distinção, pois igualdade é só a que existe perante a lei.
+Que os poderes públicos se abstenham de medidas que favoreçam grupos, mesmo os mais vulneráveis.
+@1-9
+São só o Executivo e o Judiciário, na aplicação da lei; o legislador é livre na elaboração.
+É só o Legislativo, na elaboração (igualdade na lei), pois os demais poderes a executam.
+São todos os poderes, mas só na aplicação (perante a lei), e não na elaboração das normas.
+São só os particulares entre si, pois os poderes públicos se regem pela legalidade estrita.
+@1-10
+São, em regra, permanentes e legítimas mesmo depois de superado o quadro de exclusão (ADPF 186).
+São, em regra, temporárias e se resumem às cotas, única forma admitida pelo STF (ADPF 186).
+São, em regra, temporárias e só cabem ao Estado, vedados programas de empresas privadas.
+São, em regra, temporárias, vedada a heteroidentificação, ainda que subsidiária (ADC 41).
+@2-2
+Deu interpretação conforme aos arts. 20 e 21 do CC para exigir autorização do biografado, dispensada a dos coadjuvantes, ressalvado o direito de resposta.
+Declarou inconstitucionais, com redução de texto, os arts. 20 e 21 do CC, afastando a autorização prévia, a indenização e também o direito de resposta.
+Deu interpretação conforme aos arts. 20 e 21 do CC para dispensar autorização do biografado vivo, mantida a exigência da família quando ele já morreu.
+Deu interpretação conforme aos arts. 20 e 21 do CC para dispensar autorização, mas admitiu que o juiz proíba antes a publicação que ofenda a honra.
+@2-3
+Interceptação telefônica, ilícita sem ordem judicial, por estar sob reserva de jurisdição.
+Escuta ambiental, lícita só se um terceiro a fizer com o consentimento de um dos interlocutores.
+Gravação clandestina, ilícita em regra, ainda que não haja causa legal de sigilo ou de reserva.
+Quebra de sigilo de dados, lícita apenas para fins de investigação criminal ou instrução penal.
+@2-4
+É feita por câmera de segurança em via pública, sem que as pessoas filmadas saibam da gravação ou a autorizem.
+Registra agente público em ato ilícito no exercício da função, sem autorização judicial e sem que ele o perceba.
+É feita com autorização judicial em relação profissional, pois a confiança entre as partes não admite restrição.
+Capta conversa em local público e aberto, sem expectativa de privacidade, por pessoa que apenas passava por ali.
+@2-5
+Judiciário e CPI federal, estadual ou municipal; TCU e MP em qualquer investigação.
+Judiciário, CPI federal ou estadual e autoridade policial, por despacho motivado.
+Só o Judiciário; CPI, TCU e MP dependem de ordem judicial em qualquer situação.
+Judiciário e TCU, em qualquer caso; CPI só quando envolvidos recursos públicos.
+@2-6
+O art. 6º da LC 105/2001 é inconstitucional (Tema 225): a Receita depende de ordem judicial prévia.
+O Corregedor Nacional de Justiça pode requisitá-los sem processo instaurado, por ato de rotina.
+O Corregedor Nacional de Justiça não pode requisitá-los, nem em processo regular e fundamentado.
+O art. 6º da LC 105/2001 é constitucional, porque o sigilo bancário não tem proteção na CF.
+@2-7
+É direito fundamental do art. 5º, LXXIX; compete de forma concorrente à União e aos Estados legislar.
+É direito fundamental do art. 5º, LXXIX; compete aos Municípios fiscalizar o tratamento de dados.
+É direito legal, previsto só na LGPD, editada depois da EC 115 para regulamentar o novo inciso.
+É direito social do art. 6º; compete privativamente à União legislar sobre o tratamento de dados.
+@2-8
+Pode ser restringido só no estado de sítio, e não no de defesa; a interceptação de carta de preso é vedada, mesmo por ato motivado do diretor do estabelecimento.
+Pode ser restringido no estado de defesa e de sítio; em tempo de normalidade é absoluto, inclusive para o preso, cuja carta nem o diretor nem o juiz podem abrir.
+Pode ser restringido no estado de defesa e de sítio e, na normalidade, só por ordem judicial; por isso, o diretor do presídio não pode interceptar carta de preso.
+Pode ser restringido no estado de defesa e de sítio e também por ato imotivado do diretor do presídio, pois a condenação suspende o sigilo da correspondência.
+@2-10
+É ilícita, ainda que presentes os requisitos legais, por ser alheia ao pedido.
+É lícita só se o novo crime for conexo com o investigado (HC 129.678).
+É lícita só depois de repetida em nova interceptação para aquele crime.
+É lícita só se confirmada pela confissão do investigado em juízo.
+@2-11
+Inclui só a moradia habitual; não alcança escritório, depósito ou quarto de hotel ocupado por hóspede.
+Inclui o compartimento de comércio aberto ao público, como a área comum do shopping, durante o expediente.
+Inclui o veículo de passeio, por ser espaço privado, cuja busca depende sempre de ordem judicial prévia.
+Inclui o escritório profissional só quando nele o dono também reside, ainda que parte do tempo.
+@3-1
+É lícito, mesmo à noite, em crime permanente, e o flagrante constatado depois do ingresso já o justifica.
+Só é lícito durante o dia, com fundadas razões, justificadas a posteriori, de flagrante dentro da casa.
+Só é lícito, mesmo à noite, com fundadas razões submetidas antes ao Ministério Público ou a uma CPI.
+É lícito, mesmo à noite, em crime permanente, e dispensa justificativa posterior do agente público.
+@3-2
+O critério físico-astronômico: da aurora ao crepúsculo.
+O critério cronológico da doutrina: entre 6h e 18h.
+O critério misto da jurisprudência: entre 6h e 20h.
+O horário fixado pelo juiz no mandado, seja qual for.
+@3-3
+Ilícita: mesmo com suspeita grave de crime do advogado, a CF só admite o ingresso por ordem judicial de dia.
+Ilícita: o sigilo profissional impede escuta em escritório, ainda que o próprio advogado seja o suspeito.
+Lícita: o escritório não está protegido pela inviolabilidade domiciliar, nem mesmo durante o expediente.
+Lícita: a OAB acompanhou a diligência e consentiu, o que supre a falta do requisito do horário diurno.
+@3-4
+Sim; a autoexecutoriedade do poder de polícia prevalece sobre a inviolabilidade (HC 103.325).
+Sim, se for em horário comercial, pois estabelecimento de empresa não é protegido como casa.
+Sim, se houver autorização escrita do chefe da repartição e débito inscrito em dívida ativa.
+Não; mas as provas obtidas assim são lícitas, se o débito fiscal depois for confirmado.
+@3-5
+A possibilidade de participar das decisões políticas da comunidade.
+A autodeterminação: orientar o próprio querer sem influência alheia.
+A garantia de prestações do Estado para o exercício das liberdades.
+O direito de agir como quiser, sem se sujeitar à lei ou a terceiros.
+@3-6
+Tem posição preferencial: por isso, não admite responsabilização posterior, salvo em caso de anonimato.
+Tem o mesmo peso da honra: por isso, o juiz pode vedar antes a publicação que pareça ser ofensiva.
+Tem posição preferencial, mas não protege a Marcha da Maconha, que o STF viu como apologia ao crime.
+Tem posição preferencial, e o direito de resposta só pode ser exercido depois de editada lei específica.
+@3-8
+Está protegida: a liberdade religiosa abrange o proselitismo, ainda que ofenda outras religiões.
+Está protegida se feita em culto; fora dele, igualdade e dignidade são limites à expressão.
+Não está protegida, mas configura só ilícito civil, com dever de indenizar os ofendidos.
+Não está protegida, desde que seguida de violência física contra os fiéis de outra religião.
+@3-9
+Quem recusa obrigação a todos imposta sujeita-se à perda ou suspensão dos direitos políticos, ainda que cumpra a prestação alternativa.
+Quem recusa obrigação a todos imposta e a prestação alternativa fica isento de consequência, por exercer direito fundamental.
+Quem alega motivo religioso pode deixar de comparecer para votar, sem justificar e sem cumprir a prestação alternativa.
+Mulheres e eclesiásticos ficam sujeitos ao serviço militar obrigatório em tempo de paz, salvo se cumprirem prestação alternativa.
+@3-10
+Prestação alternativa mediante taxa, com requerimento prévio e motivado: reposição da aula ou da prova.
+Dispensa definitiva da aula ou da prova, sem reposição, bastando a declaração da autoridade religiosa.
+Prestação alternativa sem custo, a critério da escola, que pode negá-la para manter o calendário letivo.
+Aprovação na matéria pela média das outras provas, mediante requerimento prévio e motivado do aluno.
+@4-1
+Autoriza a retirada da propriedade sem devido processo legal, se o imóvel for improdutivo e já estiver ocupado.
+É elemento do próprio direito: a propriedade improdutiva perde toda a proteção, e a ocupação dela é lícita.
+Só se aplica ao imóvel urbano, por força do plano diretor; o rural se rege apenas pela sua produtividade.
+Dispensa a indenização na reforma agrária, pois o descumprimento equivale à perda do direito de propriedade.
+@4-2
+Desapropriação com títulos da dívida pública resgatáveis em até 10 anos, IPTU progressivo no tempo e parcelamento ou edificação compulsórios.
+Parcelamento ou edificação compulsórios, IPTU progressivo no tempo e desapropriação com títulos da dívida agrária resgatáveis em até 20 anos.
+Parcelamento ou edificação compulsórios, IPTU progressivo no tempo e desapropriação mediante prévia e justa indenização em dinheiro.
+Multa administrativa, IPTU progressivo no tempo e perda do imóvel ao Município, sem indenização, após 10 anos de descumprimento.
+@4-4
+A requisição é autoexecutável, definitiva, e gera indenização prévia, justa e em dinheiro.
+A requisição depende de processo judicial, é temporária e só gera indenização se houver dano.
+A desapropriação é temporária e só gera indenização posterior se houver dano comprovado.
+A requisição só recai sobre bens, e a desapropriação alcança bens e também os serviços.
+@4-5
+Por depósito judicial direto, em qualquer caso, pois a Constituição exige que a indenização seja prévia e em dinheiro.
+Por precatório, em qualquer caso, ainda que o Poder Público não esteja em dia com o pagamento dos precatórios.
+Por títulos da dívida pública resgatáveis em até 10 anos, salvo se o proprietário aceitar receber por precatório.
+Por precatório, salvo se o imóvel for a única moradia do expropriado, quando será feito depósito judicial direto.
+@4-6
+É objetiva: o proprietário perde o imóvel ainda que prove não ter culpa in vigilando ou in eligendo.
+É subjetiva, e cabe ao poder público provar a culpa do proprietário, in vigilando ou in eligendo.
+É subjetiva e gera indenização em títulos da dívida agrária, se o proprietário não for o autor.
+É subjetiva e, no caso de trabalho escravo, aplica-se diretamente, sem necessidade de lei.
+@4-7
+Exige prova da habitualidade no uso do bem para o tráfico.
+Exige que o bem tenha sido modificado para ocultar a droga.
+Alcança só os imóveis usados no plantio ou no depósito.
+Exige condenação definitiva também por associação ao tráfico.
+@4-8
+Rural: até 50 hectares, 10 anos, moradia e área produtiva, ainda que pelo trabalho de empregados.
+Urbana: até 250 m², 5 anos, moradia, salvo se a lei municipal fixar módulo mínimo maior que esse.
+Urbana: até 250 m², 5 anos, moradia, inclusive em imóvel público sem destinação específica.
+Urbana: até 250 m², 5 anos, moradia, reconhecida quantas vezes o possuidor cumprir os requisitos.
+@4-9
+Garantias são valores protegidos; direitos são instrumentos de limitação do poder para protegê-las.
+Direitos são valores protegidos; garantias existem só no processo penal, para a defesa do acusado.
+Direitos, como o habeas corpus, são declarados; garantias, como a liberdade, são asseguradas por eles.
+Direitos são os individuais do art. 5º; garantias são os direitos sociais, que dependem de prestação.
+@4-10
+Reserva legal exige lei em sentido estrito; é relativa quando a lei deve regular integralmente a matéria e absoluta quando a lei fixa parâmetros completados por ato infralegal.
+Legalidade exige lei em sentido estrito; reserva legal se satisfaz com qualquer ato normativo, ainda que infralegal, desde que ele tenha caráter geral, abstrato e obrigatório.
+Reserva legal exige lei em sentido estrito; é qualificada quando a CF pede lei complementar para a matéria e simples quando se contenta com lei ordinária ou medida provisória.
+Reserva legal exige lei em sentido estrito; é absoluta quando a lei regula integralmente a matéria, e nem mesmo o estado de sítio pode excepcionar a legalidade dos particulares.
+@4-11
+Adequada, a mais gravosa entre as eficazes e proporcional em sentido estrito, ainda que atinja o núcleo.
+Editada pelo órgão competente e no processo devido, o que basta para a sua validade constitucional.
+Aprovada como lei complementar, por maioria absoluta, sempre que limitar algum direito fundamental.
+Temporária, necessária e submetida a referendo, quando atingir o núcleo essencial de algum direito.
+@4-12
+Prevista na CF, vincula só o juiz; o legislador pode retroagir por lei expressa, mesmo contra direito adquirido.
+Prevista em todas as Constituições brasileiras, vincula também o legislador; leis penais benéficas retroagem.
+Prevista na CF, vincula também o legislador; por isso, nem leis interpretativas nem penais benéficas retroagem.
+Prevista só na LINDB, e não na CF, vincula o juiz; no silêncio da lei, presume-se a sua eficácia retroativa.
+@5-1
+Há direito adquirido a regime jurídico; por isso, a irredutibilidade protege cada parcela, não só o total.
+Não há direito adquirido a regime jurídico, e a própria entidade que editou a lei pode invocá-lo contra ela.
+Não há direito adquirido a regime jurídico; mas o ato ilegal, passado o tempo, sempre o gera ao servidor.
+Não há direito adquirido a regime jurídico, e a revogação de ato por conveniência não precisa respeitá-lo.
+@5-2
+Máxima (alcança fatos já consumados); média e mínima exigem previsão expressa no texto.
+Média (alcança prestações vencidas e não pagas); a máxima exige previsão expressa no texto.
+Mínima (efeitos futuros de fatos passados); a média é automática, e só a máxima é vedada.
+Nenhuma: como as leis, só alcançam os fatos e os efeitos posteriores à sua promulgação.
+@5-3
+Sim; a palavra 'lei' do art. 5º, XXXVI, é lei em sentido estrito e não alcança a emenda (ADI 2.356).
+Sim, se aprovada por 3/5 em dois turnos, pois é o mesmo quórum que protege as cláusulas pétreas.
+Não quanto à coisa julgada, mas sim quanto ao direito adquirido e ao ato jurídico perfeito.
+Não, entendimento que o STF adota desde a Constituição de 1967, sem nenhuma mudança posterior.
+@5-5
+Vale para lei e também para norma constitucional, pois a segurança jurídica prevalece sobre a máxima efetividade.
+Vale para norma constitucional, mas não para lei, cuja interpretação controvertida autoriza a ação rescisória.
+Foi cancelada: hoje cabe rescisória sempre que a interpretação da lei ou da Constituição for controvertida.
+Vale só para as rescisórias de competência do STJ, em matéria de lei federal, e não para os demais tribunais.
+@5-6
+Prisão-pena após a condenação em 2ª instância, ainda que caiba recurso (HC 126.292).
+Prisão-pena após a sentença de 1º grau, se não houver recurso com efeito suspensivo.
+Prisão-pena só após o trânsito em julgado; por isso, é inconstitucional o art. 283 do CPP.
+Prisão-pena só após o trânsito em julgado, vedada também a prisão cautelar antes dele.
+@5-7
+É legítimo se o crime investigado for doloso, ainda que não haja lei prevendo.
+É legítimo nas carreiras policiais, pela natureza do cargo, sem previsão em lei.
+É legítimo se a denúncia já tiver sido recebida pelo juízo criminal competente.
+Não é legítimo, nem mesmo com previsão adequada em lei e relação com o cargo.
+@5-8
+Tortura, tráfico de drogas, terrorismo e os crimes definidos em lei como hediondos.
+Racismo e terrorismo, além dos que a lei ordinária vier a incluir com igual gravidade.
+Racismo e tortura, vedada a graça, a anistia e o indulto aos seus autores e mandantes.
+Ação de grupos armados contra a ordem constitucional e crimes dolosos contra a vida.
+@5-9
+Proporcionalidade só como proibição de excesso na escolha da pena.
+Liberdade plena para escolher se vai ou não criminalizar a conduta.
+Criminalização por lei complementar, aprovada por maioria absoluta.
+Proporcionalidade só como proibição de proteção insuficiente do bem.
+@5-10
+É personalíssimo, e nem o cônjuge sobrevivente pode impetrá-lo em defesa do falecido.
+Cabe ao MP impetrá-lo para obter dados de terceiros, se houver interesse público nisso.
+Cabe só contra entidade pública, ainda que o banco privado de dados tenha caráter público.
+Cabe mesmo sem prévia recusa administrativa, pois o acesso à justiça é incondicionado.
+@5-11
+Habeas data, pois se trata de informação pessoal do servidor em banco de dados público (art. 5º, LXXII).
+Mandado de injunção, pois a falta da certidão impede o exercício do direito ao adicional (art. 5º, LXXI).
+Habeas data ou mandado de segurança, à escolha do servidor, pois são remédios fungíveis entre si.
+Ação popular, pois a recusa de certidão lesa a moralidade administrativa (art. 5º, LXXIII).
+@5-12
+Recusa ou decurso de 30 dias (acesso) ou 60 dias (retificação ou anotação) sem decisão.
+Esgotamento da via administrativa, com recurso julgado pela autoridade mais elevada.
+Recusa expressa, por escrito, não bastando o simples decurso de prazo sem decisão.
+Recusa ou decurso de 15 dias (acesso) ou 10 dias (retificação ou anotação) sem decisão.
+@6-1
+Só o cidadão (nacional em gozo dos direitos políticos), provado com título de eleitor, que atua sem advogado.
+O cidadão e a pessoa jurídica com um ano de existência, provado com o estatuto; o MP apenas acompanha.
+O cidadão e o MP, que pode propor a ação e também assumir a defesa do ato impugnado, se o achar lícito.
+Todo residente no país, nacional ou estrangeiro, provado com documento de identidade; o MP acompanha.
+@6-3
+É preciso comprovar a lesividade só no patrimônio material; na moralidade e no meio ambiente, ela se presume.
+Basta comprovar a ilegalidade do ato, pois dela decorre a lesividade, qualquer que seja o bem protegido.
+Basta comprovar a lesividade, ainda que o ato seja legal, pois a ação protege o patrimônio e não a lei.
+É preciso comprovar a lesividade e o dolo do agente, inclusive na lesão à moralidade ou ao meio ambiente.
+@6-4
+A competência é do tribunal em que a autoridade ré tem foro por prerrogativa; o STF julga as ações contra o Presidente da República e os Ministros.
+A competência é do 1º grau conforme a origem do ato, e o CNJ e o CNMP podem ser réus, por terem personalidade jurídica própria e autonomia.
+A competência é do 1º grau conforme a origem do ato; a improcedência por falta de provas faz coisa julgada e impede que outro cidadão a proponha.
+A competência é do 1º grau conforme a origem do ato; o autor vencido paga custas e sucumbência, ainda que tenha agido de boa-fé na ação.
+@6-5
+Sim, todos expressamente, pois o art. 60, §4º, menciona os direitos e as garantias sociais.
+Não, nem expressa nem implicitamente, pois o art. 60, §4º, só protege os direitos individuais.
+Não expressamente, mas a saúde o é implicitamente, por ser o único pressuposto dos individuais.
+Sim, mas só os trabalhistas do art. 7º, por serem os únicos com aplicação imediata garantida.
+@6-6
+O dogma do legislador negativo ainda impede a atuação judicial positiva, mesmo que ela seja parametrizada.
+O Judiciário tem melhor visão de macrojustiça que o Executivo, o que justifica a sua atuação sem parâmetros.
+A ação individual é o meio que mais reduz a desigualdade, pois leva o serviço a quem não tem acesso à justiça.
+A democracia e a separação dos poderes vedam a atuação judicial, que só cabe após esgotada a via política.
+@6-7
+A decisão deve, em regra, impor medidas pontuais e detalhadas, em vez de pedir um plano à Administração.
+A decisão deve limitar-se à indenização dos usuários, pois a separação dos poderes impede outra ordem.
+A decisão deve determinar diretamente a nomeação de servidores, sem apontar outras formas de suprir a falta.
+A decisão só pode ser dada após comprovada a omissão dolosa do gestor na execução das verbas públicas.
+@6-8
+Tem dimensões fática, jurídica (orçamento e competências) e de razoabilidade da universalização; basta o Estado alegá-la.
+Tem só dimensão fática (falta de recursos), que abrange também a má alocação das verbas; é ônus do Estado provar.
+Tem dimensões fática, jurídica e de razoabilidade, esta medida pelo caso individual do autor; é ônus do autor afastá-la.
+Surgiu na Suprema Corte dos EUA, com dimensões fática e jurídica, e foi depois levada à Alemanha no caso numerus clausus.
+@6-9
+Só os direitos sociais têm custo para o Estado.
+Os direitos individuais não têm custo algum.
+Os direitos têm custo só quando vão a juízo.
+Os direitos sociais custam menos que os demais.
+@6-10
+Alimentação (EC 26/2000), moradia (EC 90/2015) e transporte (EC 64/2010) foram incluídos por emenda.
+Moradia e alimentação estão no texto original de 1988; só o transporte (EC 90/2015) veio por emenda.
+Alimentação, moradia e transporte foram incluídos por emenda, num rol que é taxativo (art. 6º).
+Alimentação, moradia, transporte e segurança, esta no sentido de segurança jurídica, vieram por emenda.
+@7-1
+A reserva do possível pode afastá-lo sempre que o Estado demonstrar falta de verba no orçamento.
+Ele abrange todos os direitos sociais do art. 6º, sem distinção de núcleo ou de urgência deles.
+Ele é princípio sem peso especial, ponderado em igualdade com qualquer outro direito social.
+Ele depende de lei que defina o seu conteúdo, sem a qual o juiz não pode invocá-lo no caso.
+@7-2
+Impede qualquer redução do grau de concretização de direito prestacional, mesmo que proporcional e justificada.
+Impede extinguir direito prestacional, mas só vincula o constituinte originário, e não o legislador ordinário.
+Impede reduzir direito prestacional e, por isso, levou o STF a afastar a Ficha Limpa para fatos anteriores.
+Impede reduzir o grau de concretização de direito, mas não tem base na CF: vem só de tratados internacionais.
+@7-4
+É brasileiro naturalizado, por equiparação do adotado.
+É brasileiro nato só se vier residir no Brasil e optar.
+É estrangeiro, com direito à naturalização ordinária.
+É brasileiro nato só se o adotante estiver a serviço do país.
+@7-5
+A ordinária (4 anos de residência, português, idoneidade) gera direito público subjetivo ao estrangeiro.
+A extraordinária (15 anos ininterruptos, sem condenação) é ato discricionário do Ministro da Justiça.
+A ordinária exige, dos originários de países de língua portuguesa, 4 anos ininterruptos de residência.
+A provisória (criança que chega antes dos 10 anos) vira definitiva com a maioridade, sem requerimento.
+@7-6
+Equipara o português com residência permanente, havendo reciprocidade, ao brasileiro nato.
+Equipara os nacionais de países lusófonos, com residência permanente, ao brasileiro naturalizado.
+Equipara o português com residência permanente ao naturalizado, ainda que não haja reciprocidade.
+Atribui ao português a nacionalidade brasileira, com a perda da originária, havendo reciprocidade.
+@7-8
+Empresa jornalística e de radiodifusão só pode pertencer a brasileiro nato, vedado o naturalizado.
+Os membros do Conselho da República devem ser todos brasileiros natos com mais de 35 anos.
+A lei ordinária pode criar novas distinções entre eles, desde que haja motivo razoável.
+O nato com dupla nacionalidade pode ser extraditado para o outro país de que é nacional.
+@7-9
+Por crime comum posterior à naturalização ou por comprovado envolvimento em crime hediondo.
+Por crime político anterior à naturalização ou por comprovado envolvimento em terrorismo.
+Por crime comum anterior à naturalização, salvo se tiver cônjuge ou filho brasileiro.
+Por comprovado envolvimento em tráfico de drogas, só se anterior à naturalização.
+@7-11
+Só pode ser processado pelos fatos do pedido, vedado o pedido de extensão por crimes anteriores ao pleito.
+Pode ser processado por qualquer crime, depois de entregue, pois cessa a jurisdição do Brasil sobre o caso.
+Só pode ser processado pelos fatos do pedido, admitido que motivo político sirva para agravar a pena.
+Só pode ser processado pelos fatos do pedido, dispensado o compromisso formal do Estado requerente.
+@8-1
+Não se deporta quem tem filho brasileiro, e a deportação pressupõe condenação por crime cometido no Brasil.
+A expulsão é medida judicial, decretada na sentença penal, ainda antes do trânsito em julgado da condenação.
+A expulsão é medida administrativa que independe de condenação, bastando a situação migratória irregular.
+A deportação é medida administrativa que pode ser usada quando a extradição do estrangeiro foi inadmitida.
+@8-2
+O brasileiro nato não pode ser entregue ao TPI, pois a entrega é sinônimo de extradição (art. 5º, LI).
+O brasileiro nato pode ser entregue ao TPI, mas com a ressalva feita pelo Brasil à pena de prisão perpétua.
+O brasileiro naturalizado pode ser entregue ao TPI, mas o nato só se renunciar antes à nacionalidade.
+O brasileiro nato pode ser entregue ao TPI, desde que a pena seja sempre cumprida em território nacional.
+@8-3
+O naturalizado com naturalização cancelada administrativamente por atividade nociva ao interesse nacional, e quem adquire voluntariamente outra nacionalidade.
+O naturalizado com naturalização cancelada judicialmente por fraude, e quem adquire outra nacionalidade, salvo por imposição de lei estrangeira ou origem.
+O naturalizado com naturalização cancelada judicialmente por fraude, e quem pede expressamente a perda, ainda que dela resulte situação de apatridia.
+O nato que pede expressamente a perda, sem poder readquirir a nacionalidade, e o naturalizado que resida no exterior por mais de dez anos seguidos.
+@8-4
+Voto é o direito; sufrágio, seu exercício; escrutínio, a apuração do resultado final.
+Sufrágio é o direito; voto, seu exercício, garantido às mulheres desde a CF de 1824.
+Sufrágio é o direito; no Brasil é capacitário, pois o analfabeto não pode ser eleito.
+Sufrágio é o direito; no Brasil é restrito, pois se exige idade mínima para votar.
+@8-6
+Verifica-se no registro da candidatura, salvo a de 35 anos (Presidente), aferida na posse.
+Verifica-se na posse, sendo de 35 anos para Governador e de 30 para Senador da República.
+Verifica-se na data da eleição, salvo a de 18 anos (vereador), aferida no dia da posse.
+Verifica-se na posse, sendo de 21 anos para Vereador e de 30 para Deputado Federal.
+@8-7
+As absolutas (inalistáveis e analfabetos) podem vir em lei complementar; as relativas só estão na CF.
+As absolutas (inalistáveis e analfabetos) só estão na CF; as relativas podem vir em lei ordinária.
+As absolutas só estão na CF, e nelas o analfabeto fica impedido tanto de votar quanto de ser votado.
+As absolutas só estão na CF e podem ser afastadas pela desincompatibilização seis meses antes.
+@8-8
+Não: a substituição já conta como mandato de titular (RE 366.488).
+Não: seria um terceiro mandato consecutivo, vedado pela SV 18.
+Sim, desde que renuncie ao cargo seis meses antes da eleição.
+Não: só poderia concorrer de novo ao próprio cargo de vice.
+@8-9
+É admitido em município de outro Estado, mesmo depois de cumpridos dois mandatos consecutivos no primeiro.
+É admitido em município vizinho, desde que transfira o domicílio eleitoral um ano antes da eleição.
+É vedado só se os municípios forem limítrofes ou se um tiver sido desmembrado do outro há pouco tempo.
+É admitido se houver desincompatibilização seis meses antes do pleito, como para qualquer outro cargo.
+@8-10
+Militar com menos de 10 anos de serviço é agregado e, se eleito, passa à inatividade; com mais, deve afastar-se.
+Chefe do Executivo pode concorrer a outro cargo sem renunciar, desde que se licencie seis meses antes do pleito.
+Membro do MP que ingressou depois da EC 45/2004 pode concorrer a cargo eletivo, se tirar licença do seu cargo.
+Cônjuge do titular fica livre da inelegibilidade reflexa se o casamento for dissolvido no curso do mandato.
+@8-11
+Atinge cônjuge, companheiro (inclusive homoafetivo) e parentes até o 4º grau no território do titular, salvo se já titulares de mandato e candidatos à reeleição.
+Atinge cônjuge e parentes até o 2º grau no território do titular, mas não o companheiro nem o casado só no religioso, pois a restrição se interpreta literalmente.
+Atinge cônjuge, companheiro e parentes até o 2º grau em todo o país, seja qual for o cargo do titular, salvo se já titulares de mandato e candidatos à reeleição.
+Atinge cônjuge, companheiro (inclusive homoafetivo) e parentes até o 2º grau no território do titular, ainda que já titulares de mandato e candidatos à reeleição.
+@11-1
+O parlamentar afastado (ex.: nomeado Ministro) conserva as imunidades e o foro, como ainda prevê a Súm. 4 do STF.
+O parlamentar pode renunciar às imunidades, por serem prerrogativas pessoais, mas não ao foro no STF.
+O suplente tem as mesmas imunidades do titular desde a diplomação, ainda que não tenha assumido o mandato.
+O estado de defesa suspende de pleno direito as imunidades; no de sítio, elas não podem ser suspensas.
+@11-2
+Começa na posse; para crimes no cargo e em razão dele, cessa com o afastamento, e o processo vai ao 1º grau.
+Começa na diplomação; para crimes no cargo, atrai sempre o corréu, por violar o juiz natural o desmembramento.
+Começa na diplomação; e a Polícia Federal pode abrir de ofício inquérito contra deputado, sem ouvir o STF.
+Começa na diplomação; e alcança também os crimes anteriores ao mandato e estranhos ao exercício do cargo.
+@11-3
+Dentro do recinto, exige nexo com a função; fora (inclusive redes sociais), presume conexão.
+Dentro ou fora do recinto, exige nexo com a função e se limita à esfera penal, não à civil.
+Dentro do recinto, presume conexão; acaba com o mandato, o que permite processo posterior.
+Dentro ou fora do recinto, presume conexão e abrange também o discurso de ódio do parlamentar.
+@11-4
+Desde a posse, só cabe prisão em flagrante de crime inafiançável; a Casa decide por maioria absoluta, em votação secreta.
+Desde a diplomação, não cabe prisão, nem mesmo em flagrante de crime inafiançável, antes do fim do mandato popular.
+Desde a diplomação, só cabe prisão em flagrante de crime inafiançável, vedada também a que decorra de condenação definitiva.
+Desde a diplomação, só cabe prisão em flagrante de crime inafiançável; a Casa decide por 2/3 dos membros, em voto aberto.
+@11-5
+Cabe para crime anterior ou posterior à diplomação, por iniciativa de partido, maioria absoluta, em 45 dias; suspende a prescrição.
+Cabe para crime posterior à diplomação, por iniciativa do relator no STF, maioria simples, em 45 dias; não suspende a prescrição.
+Cabe para crime posterior à diplomação, por iniciativa de partido, maioria absoluta, e pode ser renovada em novo mandato.
+Cabe antes do recebimento da denúncia: sem a licença prévia da Casa, por maioria absoluta, o processo não pode começar.
+@11-6
+Têm as mesmas imunidades dos federais, inclusive foro; a investigação originária no TJ dispensa autorização judicial (ADI 7.447).
+Têm as mesmas imunidades dos federais, que valem, porém, só perante a Justiça do Estado, e não na Federal (Súm. 3 do STF).
+Têm as mesmas imunidades dos federais, e a Constituição estadual pode estender o foro a delegados e defensores públicos.
+Têm as mesmas imunidades dos federais, e o foro previsto na Constituição estadual prevalece sobre a competência do júri.
+@11-7
+Têm imunidade material em todo o território nacional, se houver pertinência ao mandato; não têm imunidade formal nem foro.
+Têm imunidade material só na circunscrição do Município, e foro no Tribunal de Justiça, se a Constituição estadual previr.
+Têm imunidade material só na circunscrição do Município, e imunidade formal quanto à prisão, se a Lei Orgânica a previr.
+Têm imunidade material na circunscrição do Município, para qualquer palavra, mesmo sem nenhuma pertinência ao mandato.
+@11-9
+Nos casos de incompatibilidade, decoro e condenação criminal, a Mesa declara a perda, de ofício, em ato vinculado.
+Nos casos de incompatibilidade, decoro e condenação criminal, a Casa decide por 2/3 dos membros, em voto secreto.
+Nos casos de quebra de decoro, a renúncia do parlamentar já submetido a processo extingue o procedimento.
+Nos casos de ausência a 1/3 das sessões, a Casa decide por maioria absoluta, em Plenário, com ampla defesa.
+@11-10
+A condenação criminal definitiva gera a perda automática do mandato, qualquer que seja o regime da pena.
+A pena em regime fechado só leva à perda se a Casa a decretar por maioria absoluta, em votação secreta.
+A pena em regime fechado apenas suspende o mandato, que o deputado retoma depois de cumprida a pena.
+A pena em regime que impede comparecer às sessões leva o TSE a declarar a perda, e não a Mesa da Casa.
+@11-11
+Licença por interesse particular, com remuneração, até 120 dias por sessão; o prazo pode ser ampliado pelos Estados.
+Licença por interesse particular, sem remuneração, até 1 ano por sessão; o prazo é de reprodução obrigatória pelos Estados.
+Licença por interesse particular, sem remuneração, até 120 dias; no período, o parlamentar não se submete ao decoro.
+Licença por mais de 120 dias convoca o suplente e, se não houver, faz-se nova eleição, qualquer que seja o tempo restante.
+@11-12
+O Brasil adota a lista fechada; o quociente eleitoral é votos válidos ÷ vagas, desprezando fração igual ou inferior a 0,5.
+O Brasil adota a lista aberta; o quociente eleitoral é votos válidos e brancos ÷ vagas, desprezando a fração até 0,5.
+O Brasil adota a lista aberta; só os partidos que atingiram o quociente eleitoral podem disputar as vagas das sobras.
+O Brasil adota a lista aberta para deputados, vereadores e senadores; o prefeito se elege sempre por maioria simples.
+@11-13
+Sim, e também qualquer cidadão, pois o devido processo legislativo é direito difuso.
+Sim, mas só depois da promulgação, pois não há controle judicial preventivo da lei.
+Não: só o partido com representação no Congresso pode impetrá-lo (MS 38.854).
+Não: o rito das Casas é assunto interna corporis, imune a todo controle do STF.
+@12-1
+É constitucional: a autonomia estadual permite adotar processo legislativo mais rígido (ADI 2.926).
+É constitucional, desde que a regra tenha sido aprovada por 3/5 da Assembleia, em dois turnos de votação.
+É inconstitucional só em matéria tributária e orçamentária, em que a CF já define a espécie normativa.
+É constitucional se a matéria for de interesse local e a lei orgânica trouxer a mesma exigência formal.
+@12-2
+Nasce com presunção absoluta de inconstitucionalidade, por violar a coisa julgada e a autoridade das decisões do STF.
+Nasce com presunção relativa de constitucionalidade, como toda lei, cabendo ao STF demonstrar que o precedente é melhor.
+É vedado: a superação de precedente do STF em controle concentrado só pode ser feita por emenda, e não por lei ordinária.
+Vincula o STF, que não pode reexaminar a matéria, cabendo a última palavra ao Legislativo na interpretação da Constituição.
+@12-3
+Zagrebelsky: controle judicial que atua como legislador negativo; Verdú: efetividade constitucional depende só da validade formal da norma.
+Verdú: inflação legislativa que viola o princípio da necessidade; Zagrebelsky: efetividade constitucional depende de reconhecimento social.
+Zagrebelsky: inflação legislativa, que a legística formal combate ao cuidar do conteúdo das leis, objeto também da LC 95/98 (técnica de redação).
+Kelsen: inflação legislativa que viola o princípio da necessidade; Verdú: efetividade constitucional é sinônimo de validade formal das normas.
+@12-4
+Por iniciativa do Presidente ou de qualquer parlamentar; 45 dias em cada Casa; prazos não correm no recesso nem se aplicam a códigos.
+Só por iniciativa do Presidente, para projetos seus; 45 dias em cada Casa; prazos correm no recesso e se aplicam também a códigos.
+Só por iniciativa do Presidente, para projetos seus; 30 dias em cada Casa, com mais 15 dias para as emendas feitas pelo Senado.
+Só por iniciativa do Presidente, para projetos seus; o descumprimento do prazo tranca toda a pauta, inclusive as medidas provisórias.
+@12-5
+Organização do MPU é de iniciativa privativa do PGR; normas gerais dos MPs estaduais, concorrente do Presidente e dos Governadores.
+Matéria tributária é de iniciativa privativa do chefe do Executivo em todos os entes; a organização do MPU, concorrente com o PGR.
+Emenda à CF de autoria parlamentar não pode tratar de matéria do art. 61, §1º, por ser reservada à iniciativa do Presidente.
+Projeto com vício de iniciativa fica convalidado pela sanção do chefe do Executivo, conforme a Súm. 5 do STF, ainda aplicada.
+@12-6
+5% do eleitorado nacional, distribuído em ao menos 5 Estados, com não menos de 1% em cada.
+1% do eleitorado nacional, distribuído em ao menos 9 Estados, com não menos de 0,5% em cada.
+3% do eleitorado nacional, distribuído em ao menos 5 Estados, com não menos de 0,3% em cada.
+1% dos votos válidos da última eleição, distribuído em um terço dos Estados, com 1% em cada.
+@12-8
+Há hierarquia; LC que trata de matéria ordinária só pode ser revogada por outra LC.
+Não há hierarquia; por isso, a matéria de LC pode ser regulada por lei ordinária.
+Não há hierarquia; as duas se aprovam por maioria absoluta dos membros da Casa.
+Não há hierarquia; as duas podem ser aprovadas só nas comissões, sem ir ao Plenário.
+@12-9
+Exigem 2 turnos em cada Casa, com 2/3 dos membros; proposta rejeitada pode ser reapresentada na mesma sessão legislativa.
+Exigem 2 turnos em cada Casa, com 3/5 dos membros, e vão depois à sanção ou ao veto do Presidente da República.
+Exigem 2 turnos em cada Casa, com 3/5 dos membros e intervalo mínimo de dez dias entre eles, sob pena de nulidade formal.
+Exigem 2 turnos em cada Casa, com 3/5 dos membros; rejeitada, pode voltar na mesma sessão por maioria absoluta de uma Casa.
