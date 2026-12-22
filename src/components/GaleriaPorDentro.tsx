@@ -1133,7 +1133,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     };
     const soltou = () => teclas.clear();
     window.addEventListener("keydown", lados, true); window.addEventListener("keyup", solta); window.addEventListener("blur", soltou);
-    // cursor sobre a galeria: as setas andam/viram na galeria; fora dela, voltam a ser da apostila
+    // cursor sobre a galeria: W A S D andam e as setas viram a cabeça; fora dela, voltam a ser da apostila
     r.domElement.addEventListener("pointerleave", () => { if (!arrastando()) r.domElement.blur(); });
 
     // escrevendo no mapa a câmera NUNCA sai do lugar nem chega perto (pedido do usuário); se a ideia sair da vista, só a cabeça vira, o mínimo
@@ -1262,9 +1262,10 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       if (pausada.current || !aberta1) { antes = performance.now(); return; }
       conta++;
       const agora = performance.now(), dt = Math.min(0.05, (agora - antes) / 1000); antes = agora;
-      const f = (teclas.has("w") || teclas.has("arrowup") ? 1 : 0) - (teclas.has("s") || teclas.has("arrowdown") ? 1 : 0);
+      const f = (teclas.has("w") ? 1 : 0) - (teclas.has("s") ? 1 : 0);
       const l = (teclas.has("d") ? 1 : 0) - (teclas.has("a") ? 1 : 0);
       yaw += ((teclas.has("arrowleft") ? 1 : 0) - (teclas.has("arrowright") ? 1 : 0)) * 1.6 * dt;
+      pitch = Math.max(-1.2, Math.min(1.2, pitch + ((teclas.has("arrowup") ? 1 : 0) - (teclas.has("arrowdown") ? 1 : 0)) * 1.1 * dt)); // W A S D só andam; as setas só viram a cabeça
       if (f || l || teclas.size) desliza = null;
       if (desliza) { const k = 1 - Math.exp(-dt * 6), g = Math.atan2(Math.sin(desliza.yaw - yaw), Math.cos(desliza.yaw - yaw)); yaw += g * k; pitch += (desliza.pitch - pitch) * k; if (Math.abs(g) < 0.003 && Math.abs(desliza.pitch - pitch) < 0.003) desliza = null; }
       const v = 2.2 * dt;
@@ -1336,7 +1337,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       <div ref={caixa} className="relative h-full w-full overflow-hidden rounded-lg">
         <div className={`pointer-events-none absolute inset-0 z-20 grid place-items-center bg-[#b9bbbd] text-[13px] text-black/50 transition-opacity duration-500 ${abrindo ? "opacity-100" : "opacity-0"}`}>Abrindo a galeria…</div>
         <div hidden={!!mapaAberto} className="pointer-events-none absolute bottom-2 left-2 z-10 rounded bg-black/45 px-2 py-1 text-[11.5px] text-white/90">
-          {marcando ? aviso || "Clique na parede onde o mapa mental vai ficar · Esc cancela" : afixar ? "Clique no ponto da obra onde o número fica" : "Arraste para olhar · W A S D ou setas para andar · clique numa obra ou num mapa para abrir"}
+          {marcando ? aviso || "Clique na parede onde o mapa mental vai ficar · Esc cancela" : afixar ? "Clique no ponto da obra onde o número fica" : "W A S D para andar · setas ou arrastar para olhar · clique numa obra ou num mapa para abrir"}
         </div>
         {onMapa && !mapaAberto && <button onClick={() => setMarcando(marcando ? null : "novo")} aria-pressed={!!marcando} title="Fazer um mapa mental na parede"
           className={`absolute left-2 top-2 z-10 flex items-center gap-1.5 rounded px-2.5 py-1.5 text-[13px] ${marcando ? "bg-[#fffbf3] text-[#2b2520]" : "bg-black/45 text-white/90 hover:bg-black/65 hover:text-white"}`}><Network size={15} />{marcando ? "Cancelar" : "Mapa mental"}</button>}
