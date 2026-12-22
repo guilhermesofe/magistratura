@@ -1139,6 +1139,18 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/188_erradas_constitucional.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 189,
+            description: "alternativas erradas reescritas: Constitucional parte 2",
+            sql: include_str!("../migrations/189_erradas_constitucional_2.sql"),
+            kind: MigrationKind::Up,
+        },
+        Migration {
+            version: 190,
+            description: "alternativas erradas reescritas: Processo Civil parte 1",
+            sql: include_str!("../migrations/190_erradas_processo_civil_1.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 
