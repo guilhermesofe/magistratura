@@ -1,0 +1,18 @@
+// Leão das salas de Constitucional: reduz lion_sculpted_head.glb e o põe de frente, com 1 m.  node scripts/leao-civico.mjs cor.jpg normal.jpg (cor clareada; fotos do modelo em 1024 px)
+import fs from 'fs'; import {MeshoptSimplifier as Z, MeshoptEncoder as En} from '../node_modules/meshoptimizer/index.js';
+Z.useExperimentalFeatures=true; await Z.ready; await En.ready; const P='public/';
+const b=fs.readFileSync(P+'modelos/superfícies/marmores/lion_sculpted_head.glb'),l=b.readUInt32LE(12),g=JSON.parse(b.subarray(20,20+l)),bin=b.subarray(28+l);
+const ac=i=>{const a=g.accessors[i],v=g.bufferViews[a.bufferView],n={SCALAR:1,VEC2:2,VEC3:3,VEC4:4}[a.type],T={5126:Float32Array,5125:Uint32Array,5123:Uint16Array}[a.componentType];const o=(v.byteOffset||0)+(a.byteOffset||0),st=v.byteStride||n*T.BYTES_PER_ELEMENT,r=new T(a.count*n);for(let k=0;k<a.count;k++)new Uint8Array(r.buffer).set(bin.subarray(o+k*st,o+k*st+n*T.BYTES_PER_ELEMENT),k*n*T.BYTES_PER_ELEMENT);return r};
+const p=g.meshes[0].primitives[0],pos=ac(p.attributes.POSITION),nor=ac(p.attributes.NORMAL),uv=ac(p.attributes.TEXCOORD_0),idx=Uint32Array.from(ac(p.indices));
+{const K=25.49,q=(a,k,y0)=>{for(let i=0;i<a.length;i+=3){const [x,y,z]=a.subarray(i,i+3);a[i]=-x*k;a[i+1]=z*k;a[i+2]=(y-y0)*k}};q(pos,1/K,-0.992);q(nor,1,0)} // de frente para +z, 1 m de diâmetro, costas em z=0
+const at=new Float32Array(pos.length/3*5);for(let i=0;i<pos.length/3;i++){at.set(nor.subarray(i*3,i*3+3),i*5);at.set(uv.subarray(i*2,i*2+2),i*5+3)}
+const [ni,er]=Z.simplifyWithAttributes(idx,pos,3,at,5,[.3,.3,.3,.6,.6],null,14000*3,.02); console.log(g.meshes.length,g.nodes.map(n=>n.matrix||n.rotation||''),idx.length/3,'->',ni.length/3,er);
+const mp=new Map(),o=[];for(const i of ni){if(!mp.has(i))mp.set(i,mp.size);o.push(mp.get(i))} const N=mp.size,P2=new Float32Array(N*3),N2=new Float32Array(N*3),U2=new Float32Array(N*2);
+for(const [i,j] of mp){P2.set(pos.subarray(i*3,i*3+3),j*3);N2.set(nor.subarray(i*3,i*3+3),j*3);U2.set(uv.subarray(i*2,i*2+2),j*2)}
+const mn=[9e9,9e9,9e9],mx=[-9e9,-9e9,-9e9];for(let i=0;i<N*3;i++){mn[i%3]=Math.min(mn[i%3],P2[i]);mx[i%3]=Math.max(mx[i%3],P2[i])}
+const partes=[P2,N2,U2,(N<65536?Uint16Array:Uint32Array).from(o)].map(a=>Buffer.from(a.buffer)); partes.push(fs.readFileSync(process.argv[2]),fs.readFileSync(process.argv[3]));
+let off=0;const bv=[],bf=[];partes.forEach((x,i)=>{bv.push({buffer:0,byteOffset:off,byteLength:x.length,...(i<3?{target:34962}:i==3?{target:34963}:{})});const pad=(4-x.length%4)%4;bf.push(x,Buffer.alloc(pad));off+=x.length+pad});
+const J={asset:{version:'2.0',extras:g.asset.extras},scene:0,scenes:[{nodes:[0]}],nodes:[{mesh:0,name:'leao'}],meshes:[{primitives:[{attributes:{POSITION:0,NORMAL:1,TEXCOORD_0:2},indices:3,material:0}]}],materials:[{pbrMetallicRoughness:{baseColorTexture:{index:0},metallicFactor:0,roughnessFactor:.75},normalTexture:{index:1}}],textures:[{source:0},{source:1}],images:[{bufferView:4,mimeType:'image/jpeg'},{bufferView:5,mimeType:'image/jpeg'}],
+accessors:[{bufferView:0,componentType:5126,count:N,type:'VEC3',min:mn,max:mx},{bufferView:1,componentType:5126,count:N,type:'VEC3'},{bufferView:2,componentType:5126,count:N,type:'VEC2'},{bufferView:3,componentType:N<65536?5123:5125,count:o.length,type:'SCALAR'}],bufferViews:bv,buffers:[{byteLength:off}]};
+let j=Buffer.from(JSON.stringify(J));j=Buffer.concat([j,Buffer.alloc((4-j.length%4)%4,32)]);const B=Buffer.concat(bf),h=Buffer.alloc(20);h.write('glTF');h.writeUInt32LE(2,4);h.writeUInt32LE(28+j.length+B.length,8);h.writeUInt32LE(j.length,12);h.write('JSON',16);const c=Buffer.alloc(8);c.writeUInt32LE(B.length);c.write('BIN\0',4);
+fs.writeFileSync(P+'galerias/salas/civica/leao.glb',Buffer.concat([h,j,c,B]));console.log(mn,mx,N,(28+j.length+B.length)/1e6,'MB');

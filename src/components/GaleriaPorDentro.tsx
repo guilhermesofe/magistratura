@@ -22,7 +22,7 @@ import { cartelaDoTitulo, descartarCartela } from "./TituloDaObra";
 import { vestirQuadro } from "../molduras";
 import { guardaDaEscada, naCurvaDoVidro, vidroCurvo } from "../guardaDaEscada";
 import { alturaDaEscada, construirForma, dentroDaPlanta, DOMO, domoDeCeu, ehForma, ESCADA, FORMAS, MEDIDAS_FORMA, esculturaNoLugar, luzNoTeto, pisoComEscadas, planta, quadroNaParede, type FormaSala } from "../salasForma";
-import { materiaisCivicos, pedra as pedraEmMetros } from "../pedraCivica";
+import { porLeoes, type LugarDoLeao, materiaisCivicos, pedra as pedraEmMetros } from "../pedraCivica";
 import { construirNogueira, corredorNogueira, ehNogueira, lugarNogueira, materiaisNogueira, MEDIDAS_NOGUEIRA, pisoNogueira, PORTA as PORTA_NOGUEIRA, saidaNogueira, SALAS_ADMINISTRATIVO, type MateriaisNogueira, type SalaNogueira } from "../salasNogueira";
 
 /** Os comandos vão para o lado onde o MOUSE está (galeria ou apostila), menos quando se está escrevendo num campo. */
@@ -294,6 +294,10 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       if (esc.frente) lance(-RUN, 1);
     };
 
+    const leoes = new Map<THREE.Object3D, LugarDoLeao[]>(), leoesPostos: THREE.Object3D[] = []; let moldeLeao: Promise<THREE.Object3D> | null = null; // Constitucional
+    const leao = (g: THREE.Object3D, x: number, y: number, z: number, d: number, giro = 0, fonte?: number) => { if (!civ) return; if (!leoes.has(g)) leoes.set(g, []); leoes.get(g)!.push({ x, y, z, d, giro, fonte }); };
+    const montarLeoes = async (g: THREE.Object3D) => { const l = leoes.get(g); if (!l) return; moldeLeao ??= new GLTFLoader().loadAsync("/galerias/salas/civica/leao.glb").then((x) => x.scene);
+      try { leoesPostos.push(...await porLeoes(g, l, () => vivo, moldeLeao)); acomodarMapas(); } catch { moldeLeao = null; } };
     /** O traço de cada sala na altura do olhar (e os formatos novos). Tudo dentro da sala, sem tocar a porta. */
     const detalhes = (g: THREE.Group, est: EstiloSala, L: number, C: number, pe: number | null,
       bx: (w: number, h: number, d: number, x: number, y: number, z: number, m: THREE.Material) => THREE.Mesh) => {
@@ -404,6 +408,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         const b = bx(Q, H - 0.1, Q, 0, (H + 0.1) / 2, cz, cm); b.castShadow = true; bx(Q - 0.12, 0.1, Q - 0.12, 0, 0.05, cz, cm);
         fita(Q - 0.1, 0.01, 0.02, 0, 0.01, cz + Q / 2 - 0.08); fita(Q - 0.1, 0.01, 0.02, 0, 0.01, cz - Q / 2 + 0.08); fita(0.02, 0.01, Q - 0.1, Q / 2 - 0.08, 0.01, cz); fita(0.02, 0.01, Q - 0.1, -Q / 2 + 0.08, 0.01, cz);
         bl.push([0, cz, Q / 2, Q / 2]);
+        for (let k = 0; k < 4; k++) leao(g, Math.sin(k * Math.PI / 2) * Q / 2, 2.35, cz + Math.cos(k * Math.PI / 2) * Q / 2, 1.7, k * Math.PI / 2); // um leão em cada face
       } else if (est === "espelho") {
         // 23: canaleta rasa de água escura contornando as paredes, com pontes de piso claro
         const agua = civ?.agua ?? new THREE.MeshBasicMaterial({ color: 0x0b0c0e }), ponte = civ?.claro ?? new THREE.MeshStandardMaterial({ color: 0xd8dadd, roughness: 0.4 });
@@ -416,7 +421,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
           fita(0.02, 0.02, C - 0.4, lado * (L / 2 - 0.02), 0.03, -C / 2);
           for (const z of obrasZ) if (!naPorta(lado, z, 0.6)) bx(A + 0.05, 0.08, 1.1, x, 0.04, z, ponte);
         }
-        const w = new THREE.Mesh(new THREE.PlaneGeometry(L, A), agua); w.rotation.x = -Math.PI / 2; w.position.set(0, 0.03, -C + A / 2); g.add(w);
+        const w = new THREE.Mesh(new THREE.PlaneGeometry(L, A), agua); w.rotation.x = -Math.PI / 2; w.position.set(0, 0.03, -C + A / 2); g.add(w); leao(g, 0, 2.1, -C, 1.2, 0, 0.035); // fonte: o leão jorra na canaleta
       } else if (est === "onda") {
         // EMPRESARIAL 1 (render do usuário): caixa branca de cantos curvos, forro claro com um RASGO EM "S" de claraboia
         // (luz do dia, vidro com montantes), sanca de luz QUENTE em volta de todo o forro, piso escuro de granilite
@@ -576,7 +581,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
           const sh = new THREE.Shape(); sh.moveTo(xa, 0); sh.lineTo(xb, 0); sh.lineTo(xb, H); sh.lineTo(xa, H); sh.closePath();
           const v = new THREE.Path(); v.moveTo(o0, 0); v.lineTo(o0, AB - CH); v.lineTo(o0 + CH, AB); v.lineTo(o1 - CH, AB); v.lineTo(o1, AB - CH); v.lineTo(o1, 0); v.closePath(); sh.holes.push(v);
           const m = new THREE.Mesh(new THREE.ExtrudeGeometry(sh, { depth: PW, bevelEnabled: false }), civ?.arenito ?? parede);
-          m.position.set(0, 0, z - PW / 2); if (lado < 0) m.scale.x = -1; m.castShadow = m.receiveShadow = true; g.add(m);
+          m.position.set(0, 0, z - PW / 2); if (lado < 0) m.scale.x = -1; m.castShadow = m.receiveShadow = true; g.add(m); leao(g, lado * (o0 + o1) / 2, (AB + H) / 2, z + PW / 2, 1); // leão no alto do arco
           bl.push([lado * PX, z, PW / 2, PW / 2]); bl.push([lado * (L / 2 - 0.17), z, 0.17, PW / 2]);
         }
       }
@@ -617,7 +622,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         // monólitos em grafite mais escuro, com recuo iluminado na base (parecem flutuar); trilhos pretos curtos só sobre eles
         const mono = civ?.arenito ?? new THREE.MeshStandardMaterial({ color: 0x52565b, roughness: 0.85, emissive: 0x26282b });
         for (const sx of [-1, 1]) {
-          const d = bx(w, Hh - 0.08, 0.3, sx * (DIV_VAO / 2 + w / 2), (Hh + 0.08) / 2, -C / 2, mono); d.castShadow = true;
+          const d = bx(w, Hh - 0.08, 0.3, sx * (DIV_VAO / 2 + w / 2), (Hh + 0.08) / 2, -C / 2, mono); d.castShadow = true; for (const f of [0, 1]) leao(g, sx * (DIV_VAO / 2 + w / 2), 2.5, -C / 2 + (f ? -0.15 : 0.15), 1.3, f * Math.PI);
           bx(w - 0.1, 0.08, 0.2, sx * (DIV_VAO / 2 + w / 2), 0.04, -C / 2, mono);
           for (const fz of [-0.16, 0.16]) { const f = new THREE.Mesh(new THREE.BoxGeometry(w - 0.1, 0.02, 0.03), fitaLuz); f.position.set(sx * (DIV_VAO / 2 + w / 2), 0.012, -C / 2 + fz); g.add(f); }
           for (const fz of [-0.9, 0.9]) bx(w * 0.8, 0.05, 0.05, sx * (DIV_VAO / 2 + w / 2), Hh - 0.15, -C / 2 + fz, grafite);
@@ -1034,7 +1039,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     const papeis = new Map<string, { json: string; i: number; papel: PapelDoMapa }>(), soltos = new Set<THREE.Object3D>(alvos);
     const semObras = () => { alvos.forEach((a) => soltos.add(a)); return soltos; };
     const jsonDe = (i: number, m: MapaMental) => `${i}${JSON.stringify(m)}`;
-    const papelDe = (i: number, id: string) => { let x = papeis.get(id); if (x && x.i !== i) { x.papel.descartar(); x = undefined; } if (!x) papeis.set(id, (x = { json: "", i, papel: new PapelDoMapa(salas[i].g, id, semObras, () => alvos.filter((a) => a.parent === salas[i].g), () => [...papeis.values()].filter((y) => y.i === i).map((y) => y.papel), salas[i].L / 2) })); return x; };
+    const papelDe = (i: number, id: string) => { let x = papeis.get(id); if (x && x.i !== i) { x.papel.descartar(); x = undefined; } if (!x) papeis.set(id, (x = { json: "", i, papel: new PapelDoMapa(salas[i].g, id, semObras, () => [...alvos, ...leoesPostos].filter((a) => a.parent === salas[i].g), () => [...papeis.values()].filter((y) => y.i === i).map((y) => y.papel), salas[i].L / 2) })); return x; };
     // setas entre mapas diferentes: refeitas quando uma das pontas muda (escrever, arrastar, mudar de lugar, apagar)
     const longas = new Map<string, { chave: string; dono: string; obj: THREE.Group }>(); let setaEscolhida: string | null = null;
     const fazerSetas = () => {
@@ -1096,7 +1101,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     const acender = (v: Vista) => { salas.forEach((sa, i) => { sa.g.visible = v.salas.has(i); }); corredores.forEach((c) => { c.g.visible = v.salas.has(c.para); }); for (const f of focos) f.s.castShadow = [...v.sombras].some((i) => salas[i]?.g === f.sala); };
     const chegadas = new Map<number, Promise<unknown>>();
     const montarNogueira = async (i: number) => { const sa = salas[i]; if (ehNogueira(sa.est)) await construirNogueira(sa.g, sa.est, madeira(), { primeira: !i, ultima: sa.pe === null }, async () => { await quadroSeguinte(); return vivo; }, aberta1 ? 6 : 60); };
-    const encher = (i: number) => { let p = chegadas.get(i); if (!p) { const arv = lista.current[i]?.arvore; chegadas.set(i, (p = Promise.all([montarNogueira(i), carregarObras(salas[i], i), arv ? plantarArvore(salas[i], arv) : null]))); } return p; };
+    const encher = (i: number) => { let p = chegadas.get(i); if (!p) { const arv = lista.current[i]?.arvore; chegadas.set(i, (p = Promise.all([montarNogueira(i), carregarObras(salas[i], i), arv ? plantarArvore(salas[i], arv) : null, montarLeoes(salas[i].g)]))); } return p; };
     const fotos = new Map<string, Promise<HTMLImageElement | null>>(), prontas = new WeakSet<THREE.Texture>();
     const carregarFoto = async (t: THREE.Texture) => { // baixa e descomprime fora da vez do desenho
       const url = t.userData.url as string | undefined;

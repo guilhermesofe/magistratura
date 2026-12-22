@@ -11,3 +11,5 @@ Créditos dos modelos 3D
 - `superfícies/madeiras/painel-*.jpg`: "Victorian Wood Paneling Material", chrisg4919 — Sketchfab, CC-BY 4.0 (texturas reduzidas de 4096 para 2048 px). Em teste nas faces internas das paredes do Louvre.
 - `pedestais/poste-cordao-veludo.glb`: "Grand entrance, a pole with a sign. Gold, velour", Rylae Shylna (risteralline) — Sketchfab, CC-BY 4.0. Guardado como opção (poste com placa e cordão de veludo).
 - `galerias/salas/fundacao-louvre.glb`: "Old Basement Foundation", Air Digital Photogrammetry — Sketchfab, CC-BY 4.0.
+- `galerias/salas/civica/leao.glb`: "Lion sculpted head", Nol22 (https://sketchfab.com/manoloescobedo22) — Sketchfab, CC-BY 4.0 (reduzido e clareado).
+- `galerias/salas/civica/*.jpg`: pedras tiradas de "Fire Pit" e "Travertine Bathroom Showroom", Alimoğlu - Marble & Granite (https://sketchfab.com/alimoglu) — Sketchfab, CC-BY-NC 4.0 (SÓ USO NÃO COMERCIAL; recortadas e com cor ajustada).
