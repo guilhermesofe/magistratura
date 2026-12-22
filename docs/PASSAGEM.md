@@ -1,6 +1,7 @@
 # Passagem — Galerias (21/12, tarde)
 - TRAVADAS DA GALERIA (22/12): a galeria era desmontada e refeita (com todas as salas anteriores) a cada troca de apostila. Agora mora em `src/components/GaleriaViva.tsx` (uma só, viva; cada `LeitorPdf` empresta a vaga). Andar não refaz nada (`aCaminho`); abrir outra aula por fora refaz. Só ficam acesas a sala atual e as vizinhas; `preparar(i)` em `GaleriaPorDentro` carrega fotos, materiais, sombras e reflexo aos poucos antes de mostrar. Sombra parada: quem mexer em peça da sala precisa de `r.shadowMap.needsUpdate = true`. Medido só no navegador, sem placa de vídeo (andando 2 salas: 8 galerias → 1; pior parada na 1ª virada 2,5 s → 0,2 s). Falta confirmar no PC.
 - MAPA MENTAL (22/12): câmera parada ao abrir/editar (`mostrar` em `GaleriaPorDentro` só vira a cabeça se a ideia sair da vista).
+- SALA 1 DE EMPRESARIAL (22/12): mureta do fundo tirada (peça e bloqueio de passagem).
 - VADE MECUM ESTREITO (22/12): cabeçalho da lei se ajusta à largura do quadro (abaixo de 700 px os botões ficam só com o ícone).
 - TELA EM TRÊS PARTES (22/12): contas em `src/divisoes.ts`; barras `BarraDeDividir` e `grade`/`lugar` em `TelaDividida.tsx`; guardado em localStorage `leitor.divisoes`. Os quadros abertos (`paineis`) agora moram no `Leitor`. Limite: ao trocar de sala, o Vade Mecum volta para a lista de leis. Prévia: `docs/previa/tela-em-tres.png`.
 - TAMANHO DE CADA IDEIA (22/12): `No.k` (0,5 a 2; sem nada = 1), `comTamanho` em `src/mapaMental.ts`; a fonte sai de `fonteDe(nivel, k)`.

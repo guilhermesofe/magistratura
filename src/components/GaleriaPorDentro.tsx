@@ -251,7 +251,6 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = 8; return t;
     })();
     const graniliteM = granilite.clone(); graniliteM.repeat.set(1 / 3, 1 / 3); graniliteM.needsUpdate = true; // piso recortado: uv em metros (placa de 3 m)
-    let escFundo = false; // a sala que está sendo montada tem escada no fundo (a onda tira a mureta)
     // ESCADA no chão (fim da sala) e corredor curto por baixo, até a escada que sobe na sala seguinte
     const pedra = new THREE.MeshStandardMaterial({ color: 0xc9b9a0, roughness: 0.6, emissive: 0x3a332a }); // travertino claro, como os pedestais dos renders
     const bronze = new THREE.MeshStandardMaterial({ color: 0x6e5638, roughness: 0.35, metalness: 0.75 });
@@ -410,7 +409,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       } else if (est === "onda") {
         // EMPRESARIAL 1 (render do usuário): caixa branca de cantos curvos, forro claro com um RASGO EM "S" de claraboia
         // (luz do dia, vidro com montantes), sanca de luz QUENTE em volta de todo o forro, piso escuro de granilite
-        // com juntas douradas, e (sem saída no fundo) uma mureta baixa e sinuosa ao fundo
+        // com juntas douradas (a mureta do fundo saiu a pedido do usuário, 22/12)
         const R = 1.8, quente = degradeQuente();
         // forro com o rasgo em S: centro x(u) e largura w(u) (afina nas pontas). A borda do forro SOBE EM CURVA (raio RF)
         // até as paredes do poço (POCO de altura), como no render: borda grossa, lisa e arredondada; lá em cima, o vidro
@@ -481,20 +480,6 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         }
         { const xa = curvo(-1, -1) ? -L / 2 + R : -L / 2, xb = L / 2 - R; brilhoParede((xa + xb) / 2, -C + 0.015, xb - xa, 0); }
         for (const sx of [-1, 1]) { const xa = PORTA_L / 2, xb = L / 2 - R; brilhoParede(sx * (xa + xb) / 2, -0.015, xb - xa, Math.PI); }
-        // mureta baixa e sinuosa no fundo (como no render), só quando o fundo não tem saída
-        if (pe === null && !escFundo) {
-          const pts: [number, number][] = []; for (let k = 0; k <= 40; k++) { const t = k / 40; pts.push([-L / 2 + R * 0.6 + t * L * 0.62, -C + 1.0 + 2.6 * Math.pow(1 - t, 2.2)]); }
-          const E = 0.28, out: [number, number][] = [], inn: [number, number][] = [];
-          pts.forEach(([x, z], k) => { const [x2, z2] = pts[Math.min(k + 1, pts.length - 1)], [x1, z1p] = pts[Math.max(k - 1, 0)];
-            const dx = x2 - x1, dz = z2 - z1p, n = Math.hypot(dx, dz), nx = -dz / n, nz = dx / n;
-            out.push([x + nx * E / 2, z + nz * E / 2]); inn.push([x - nx * E / 2, z - nz * E / 2]);
-            if (k % 4 === 0) bl.push([x, z, 0.3, 0.3]); });
-          const ms = new THREE.Shape(); ms.moveTo(out[0][0], -out[0][1]);
-          for (const [x, z] of [...out.slice(1), ...inn.slice().reverse()]) ms.lineTo(x, -z);
-          ms.closePath();
-          const mu = new THREE.Mesh(new THREE.ExtrudeGeometry(ms, { depth: 1.05, bevelEnabled: true, bevelThickness: 0.03, bevelSize: 0.03, bevelSegments: 4 }), paredeOnda);
-          mu.rotation.x = -Math.PI / 2; mu.castShadow = mu.receiveShadow = true; g.add(mu);
-        }
         // rodapé recuado escuro (a parede parece flutuar sobre o piso)
         for (const lado of [-1, 1]) bx(0.02, 0.04, C - 2 * R, lado * (L / 2 - 0.005), 0.02, -C / 2, grafite);
       } else if (est === "shed") {
@@ -592,7 +577,6 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       const geoPiso = () => { if (!contorno) return new THREE.PlaneGeometry(L, C);
         const sh = new THREE.Shape(); sh.moveTo(contorno[0][0], -contorno[0][1]); for (const [x, z] of contorno.slice(1)) sh.lineTo(x, -z); sh.closePath();
         return new THREE.ShapeGeometry(sh); };
-      escFundo = !!esc?.fundo;
       const bx = (w: number, h: number, d: number, x: number, y: number, z: number, m: THREE.Material) => {
         const b = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), m); b.position.set(x, y, z); b.receiveShadow = true; g.add(b); return b; };
       const pw = est === "noturna" ? paredeNoite : est === "onda" ? paredeOnda : parede; // a última sala inverte a luz: paredes cinza-chumbo

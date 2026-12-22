@@ -285,3 +285,4 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - MAPA MENTAL (22/12): a seta pode ligar ideias de mapas DIFERENTES da mesma sala. Na mesma parede ela corre pela parede; em paredes diferentes sai por cima da ideia e atravessa perto do teto (nunca na altura do rosto). Acompanha os dois mapas.
 - MAPA MENTAL (22/12): cada ideia tem o seu tamanho (botões A menor e A maior): balão, letra e adesivo mudam JUNTOS, na mesma proporção, só naquela ideia. O − e + de baixo mudam o mapa todo.
 - TELA (22/12): apostila | galeria | quadro (Vade Mecum, G7…) em três partes, de saída iguais. O usuário muda os tamanhos arrastando as barras na própria tela; cada barra só mexe nas duas partes vizinhas; o tamanho fica guardado. Andar para outra sala não fecha os quadros.
+- EMPRESARIAL, sala 1 (22/12): SEM a mureta baixa do fundo. Não pôr de volta, mesmo aparecendo no render de referência.
