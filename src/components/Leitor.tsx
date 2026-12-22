@@ -8,9 +8,10 @@ import workerUrl from "pdfjs-dist/build/pdf.worker.min.mjs?url";
 import { ArrowLeft, Eraser, Eye, EyeOff, Library, Link2, Search, MoveUpRight, ExternalLink, Highlighter, Minus, Plus, StickyNote, Trash2, X } from "lucide-react";
 import type { Arquivo, Marcacao, NotaPdf } from "../db";
 import { anotacoesDoItem, citacoesDe, registrarJurisNaApostila, excluirMarcacao, excluirNotaPdf, extrasDoItem, lerArquivo, listarMarcacoes, listarNotasPdf, listarPdfsDaBiblioteca, pdfPorId, salvarMarcacao, salvarNotaPdf, type PdfDaBiblioteca } from "../db";
-import { apostilaDaAula, aulasDoCurso, aulasEmpresarial, itemFilaPorId, lerPreferencia, salvarPreferencia } from "../db";
+import { apostilaDaAula, aulasDaMateria, aulasDoCurso, aulasEmpresarial, itemFilaPorId, lerPreferencia, salvarPreferencia } from "../db";
 import { useCasaDoVade, VadeVivo, type CasaDoVade } from "./VadeVivo";
 import { GaleriaViva, useCasaDaGaleria, type Casa, type PropsDaGaleria } from "./GaleriaViva";
+import { SALAS_ADMINISTRATIVO, salaAdministrativo, TITULO_DA_SALA } from "../salasNogueira";
 import { ARVORES_CONSTITUCIONAL, escrevendo, galeriaContinua, mouseNaApostila, salaEmpresarial, temGaleria, type EstiloSala, type ObraNoCorredor } from "./GaleriaPorDentro";
 import type { NumeroNaObra } from "./ObraEm3D";
 import { CHAVE_ADESIVOS, CHAVE_MAPAS, CHAVE_FIOS, CHAVE_TITULOS, limparTextoNumero, caminhoDoFio, chaveObra, corDaObra, proximoNumero, type FiosPorObra, cabecalho, cartoesDasObras, pavilhoesDaAula, type NumeroObra, type PavilhaoNaApostila } from "../obrasApostila";
@@ -187,7 +188,7 @@ function LeitorPdf({ casa, vade, arquivo, titulo, carregar, paginaInicial, paine
   const [materia, setMateria] = useState<string | null>(null);
   const [aulaAtual, setAulaAtual] = useState<number | null>(null); // número da aula (a sala de Empresarial depende dele)
   const [curso, setCurso] = useState<string | null>(null); // a galeria ao lado só aparece nas disciplinas que têm a sua
-  const [salasCurso, setSalasCurso] = useState<{ id: number; titulo: string; arvore?: string; estilo?: EstiloSala; obras: ObraNoCorredor[] }[] | null>(null); // null: ainda não leu
+  const [salasCurso, setSalasCurso] = useState<{ id?: number; ids?: number[]; chave?: string; titulo: string; arvore?: string; estilo?: EstiloSala; obras: ObraNoCorredor[] }[] | null>(null); // null: ainda não leu
   const [obras3d, setObras3d] = useState<Record<string, { galeria: string; obra: string }>>({});
   // Números das obras ligados por fio a trechos da apostila
   const [fios, setFios] = useState<FiosPorObra>({}), [fiosLidos, setFiosLidos] = useState(false), [notasLidas, setNotasLidas] = useState(false);
@@ -282,7 +283,15 @@ function LeitorPdf({ casa, vade, arquivo, titulo, carregar, paginaInicial, paine
       // galeria: cada aula do curso é uma sala, na ordem (a desta apostila usa as posições das notas)
       // Empresarial: Intensivo I (1 a 8) e depois Intensivo II, numa galeria só
       const empresarial = !!item && /empresarial/i.test(item.materia);
-      if (item) (empresarial ? aulasEmpresarial(item.id) : aulasDoCurso(item.id)).then(async (todas) => {
+      // Administrativo: 8 salas de nogueira, uma por TEMA (cada sala reúne as aulas do tema; salasNogueira.ts)
+      if (item && /direito administrativo/i.test(item.materia)) aulasDaMateria(item.id).then(async (todas) => {
+        const lidas = await Promise.all(todas.map(async (a) => ({ id: a.id, sala: salaAdministrativo(a.curso, a.titulo), obras: await obrasDaAula(a).catch(() => []) })));
+        if (!todas.some((a) => a.id === item.id)) lidas.push({ id: item.id, sala: salaAdministrativo(item.curso, item.titulo), obras });
+        if (vivo) setSalasCurso(SALAS_ADMINISTRATIVO.map((estilo) => { const l = lidas.filter((a) => a.sala === estilo);
+          return { id: l[0]?.id, ids: l.map((a) => a.id), chave: `sala:adm-${estilo}`, titulo: TITULO_DA_SALA[estilo], estilo,
+            obras: l.flatMap((a) => a.obras).map((o, i) => { const chave = chaveObra(o.galeria, o.obra); return { chave, galeria: o.galeria, obra: o.obra, pagina: 0, y: i, texto: o.texto, cor: corDaObra(chave), numeros: [] as NumeroNaObra[] }; }) }; }));
+      }).catch(() => { if (vivo) setSalasCurso([]); });
+      else if (item) (empresarial ? aulasEmpresarial(item.id) : aulasDoCurso(item.id)).then(async (todas) => {
         // uma sala por NÚMERO de aula de cada curso (se a aula estiver repetida no banco, vale a desta apostila ou a primeira)
         const chaveAula = (a: (typeof todas)[number]) => `${(a.curso ?? "").trim().toLowerCase()}#${a.aula ?? -1}`;
         const porNumero = new Map<string, (typeof todas)[number]>();
@@ -432,8 +441,8 @@ function LeitorPdf({ casa, vade, arquivo, titulo, carregar, paginaInicial, paine
     if (!fiosLidos) return;
     let salas: PropsDaGaleria["salas"];
     if (doc && salasCurso && notasLidas) salas = salasCurso.length
-      ? salasCurso.map((x) => { const atual = x.id === arquivo.item_id; return { id: x.id, titulo: x.titulo, obras: atual && corredor.length >= x.obras.length ? corredor : comNumeros(x.obras), atual, arvore: x.arvore, estilo: x.estilo }; })
-      : [{ id: arquivo.item_id ?? undefined, titulo, obras: corredor, atual: true, estilo: /empresarial/i.test(materia ?? "") ? salaEmpresarial(curso, aulaAtual) : undefined }];
+      ? salasCurso.map((x) => { const atual = x.ids ? x.ids.includes(arquivo.item_id ?? -1) : x.id === arquivo.item_id; return { id: atual ? arquivo.item_id ?? x.id : x.id, chave: x.chave, titulo: x.titulo, obras: atual && !x.ids && corredor.length >= x.obras.length ? corredor : comNumeros(x.obras), atual, arvore: x.arvore, estilo: x.estilo }; })
+      : [{ id: arquivo.item_id ?? undefined, titulo, obras: corredor, atual: true, estilo: /empresarial/i.test(materia ?? "") ? salaEmpresarial(curso, aulaAtual) : /direito administrativo/i.test(materia ?? "") ? salaAdministrativo(curso, titulo) : undefined }];
     else if (a) salas = a.salas.map((x) => ({ ...x, obras: comNumeros(x.obras) })); else return;
     casa.por({ salas, afixar: ferramenta.tipo === "numero" && !!afixando, onAfixar: afixar, onMudarNumero: mudarNumero, onTirarNumero: tirarFio, onMoverNumero: moverNumero, focar: focarNumero,
       mapas: igual(mapas, a?.mapas), onMapa: mapas ? mudarMapa : undefined, adesivos: igual(adesivos, a?.adesivos), onAdesivos: adesivos ? mudarAdesivos : undefined, titulos: igual(titulos, a?.titulos), onTitulo: titulos ? mudarTitulo : undefined,
