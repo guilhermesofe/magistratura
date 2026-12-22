@@ -109,7 +109,7 @@ export class PapelDoMapa {
     this.obj.userData.mapa = id; this.obj.renderOrder = 2; sala.add(this.obj);
   }
   pintar(m: MapaMental, figs: Map<string, HTMLImageElement>, foco?: Foco | null) {
-    const cs = (this.caixas = arranjar(m.raiz, medirNaTela)), setas = (this.setas = m.setas ?? []), f = (this.f = folha(cs, setas)), q = Math.min(2.5, 4096 / Math.max(f.w, f.h)), W = Math.ceil(f.w * q), H = Math.ceil(f.h * q), mt = this.obj.material;
+    const cs = (this.caixas = arranjar(m.raiz, medirNaTela)), setas = (this.setas = m.setas ?? []), f = (this.f = folha(cs, setas)), lado = Math.max(f.w, f.h), menor = Math.min(...cs.map((c) => c.no.k ?? 1)), q = Math.max(Math.min(2.5, 4096 / lado), Math.min(1.25 / menor, 2048 / lado)) /* balão bem pequeno: mais pontos, para a letra ficar nítida */, W = Math.ceil(f.w * q), H = Math.ceil(f.h * q), mt = this.obj.material;
     const onde = JSON.stringify([m.p, m.n]), forma = JSON.stringify([onde, f, m.m]);
     if (onde !== this.onde) { this.onde = onde; this.trilha = trilhaDaParede(this.sala, new THREE.Vector3(...m.p), new THREE.Vector3(...m.n), this.ignora()); }
     if (forma !== this.forma) { this.forma = forma; this.escala = m.m;
