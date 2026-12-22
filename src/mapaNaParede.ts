@@ -77,7 +77,7 @@ export function retDaObra(t: Trilha, obra: THREE.Object3D, alcance = 3): Ret | n
     for (let i = 0; i < 8; i++) { v8.set(i & 1 ? c.max.x : c.min.x, i & 2 ? c.max.y : c.min.y, i & 4 ? c.max.z : c.min.z).applyMatrix4(m.matrixWorld); const q = naTrilha(t, v8, Infinity); if (!q) continue;
       perto = Math.min(perto, q.d); r.x0 = Math.min(r.x0, q.s); r.x1 = Math.max(r.x1, q.s); r.y0 = Math.min(r.y0, q.y); r.y1 = Math.max(r.y1, q.y); } });
   const g = FOLGA + Math.min(0.3, perto * 0.15); // quanto mais longe da parede, mais ela tampa quando se olha de lado
-  return perto > alcance ? null : { x0: r.x0 - g, x1: r.x1 + g, y0: r.y0 - g, y1: r.y1 + g };
+  return perto > (obra.userData.rente ? 0.4 : alcance) /* quadro só vale na parede dele, não na do lado */ ? null : { x0: r.x0 - g, x1: r.x1 + g, y0: r.y0 - g, y1: r.y1 + g };
 }
 /** Ponto da parede a s metros de p (para o lado) e na altura y (a partir de p). */
 export function pontoDaTrilha(t: Trilha, s: number, y: number, v = new THREE.Vector3(), fora = FORA) {

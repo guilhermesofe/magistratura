@@ -107,12 +107,14 @@ function Cena({ galeria, obra, style, onAmpliar, grande, numeros = [], cor = "#c
       holofote.position.set(Math.sin(giro + 0.4) * raio * 1.5, h + raio * 1.6, Math.cos(giro + 0.4) * raio * 1.5);
       holofote.target.position.copy(foco);
       holofote.distance = raio * 8;
-      holofote.intensity = 40 * raio * raio;
+      holofote.intensity = (q?.moldura === "sob-medida" ? 22 : 40) * raio * raio; // pintura clara e comprida: menos luz, para o branco não estourar
       contra.position.set(-Math.sin(giro) * raio * 1.5, h, -Math.cos(giro) * raio * 1.5);
       ctl.target.copy(foco);
       // vista de três quartos: como quem anda pelo corredor e olha a obra na parede
       const ang = grande ? 0 : 0.6; // aberta: de frente
-      cam.position.set(foco.x + Math.sin(giro + ang) * raioObra * 2.2, q ? foco.y : h * 0.65, foco.z + Math.cos(giro + ang) * raioObra * 2.2);
+      // quadro comprido em janela estreita: afasta até caber inteiro na largura
+      const largura = new THREE.Box3().setFromObject(grupo).getSize(new THREE.Vector3()).x, longe = Math.max(raioObra * 2.2, q ? (largura * 1.06) / (2 * Math.tan(THREE.MathUtils.degToRad(cam.fov) / 2) * cam.aspect) : 0);
+      cam.position.set(foco.x + Math.sin(giro + ang) * longe, q ? foco.y : h * 0.65, foco.z + Math.cos(giro + ang) * longe);
       ctl.minDistance = raio * 0.05; ctl.maxDistance = raio * 12;
       ctl.update();
       peca.current = grupo; // os adesivos entram depois das medidas: não mudam o enquadramento

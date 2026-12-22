@@ -19,6 +19,7 @@ function Teste() {
   // &galeria=empresarial-2: as obras dessa galeria (ex.: o quadro de Empresarial)
   const gal = `galerias/${q.get("galeria") ?? "constitucional-1"}`, lista = q.get("lista") ? q.get("lista")!.split(",") /* &lista=100,200: só estas obras */ : q.get("galeria") ? ["100"] : OBRAS;
   const obras = q.get("obras") ? lista.map((obra, i) => { const chave = `${gal}#${obra}`; return { chave, galeria: gal, obra, pagina: 1, y: i * 0.1, texto: "", cor: "#c0392b", numeros: nums[chave] ?? [] }; }) : [];
+  const fundo = q.get("fundo"); if (fundo) obras.push({ chave: `galerias/${fundo}`, galeria: `galerias/${fundo.split("#")[0]}`, obra: fundo.split("#")[1], pagina: 9, y: 0, texto: "", cor: "#1f5fa8", numeros: nums[`galerias/${fundo}`] ?? [] }); // &fundo=empresarial-2-fundo%23200: quadro da parede do fundo
   return <div style={{ position: "fixed", right: 0, top: 0, width: 760, height: 900 }}><GaleriaPorDentro
     mapas={mapas} onMapa={(s, id, m) => setMapas((x) => ({ ...x, [s]: [...(x[s] ?? []).filter((y) => y.id !== id), ...(m ? [m] : [])] }))}
     afixar={afixando} focar={focar} adesivos={adesivos} onAdesivos={(c, l) => setAdesivos((m) => ({ ...m, [c]: l as never[] }))} titulos={titulos} onTitulo={(c, t) => setTitulos((m) => ({ ...m, [c]: t }))}

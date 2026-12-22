@@ -44,6 +44,9 @@ const NO_MARMORE = ["galerias/constitucional-1#400"]; // Marbury: faixa de márm
 export type EstiloSala = FormaSala | SalaNogueira | "onda" | "sanca" | "claraboia" | "lisa" | "pilares" | "divisoria" | "janelas" | "vidro" | "zenital" | "ripado" | "oculo" | "caixotoes" | "plintos" | "nichos" | "translucidas" | "arcadas" | "cubo" | "espelho" | "fenda" | "shed" | "oceano" | "noturna";
 export const ESTILOS: EstiloSala[] = ["sanca", "claraboia", "lisa", "pilares", "divisoria", "janelas", "vidro", "zenital", "ripado", "oculo", "caixotoes", "plintos", "nichos", "translucidas", "arcadas", "cubo", "espelho", "fenda", "shed", "oceano", "noturna"]; // 16 cubo central, 23 espelho d'água, 25 shed, 26 oceano, 27 noturna (fim) // 08 claraboia central, 09 teto ripado, 10 óculo, 11 caixotões, 12 plintos, 15 nichos, 17 divisórias translúcidas, 20 arcadas // vidro: uma lateral toda de vidro (do chão ao teto) com pilares de concreto; obras só na parede branca // pilares: salão largo, duas fileiras de pilares finos, fitas de luz no teto // lisa: caixa branca, teto liso com spots pequenos
 const PORTA_FOLGA = 3; // trecho livre no fim da sala 1, onde fica a porta (só um vão na parede)
+/** Quadro que toma a parede do FUNDO da sala, de ponta a ponta, sem cortar nem esticar (pedido do usuário). */
+const NO_FUNDO = ["galerias/empresarial-2-fundo#200"];
+const doFundo = (o: { galeria: string; obra: string }) => NO_FUNDO.includes(`${o.galeria}#${o.obra}`);
 const NA_VITRINE = ["galerias/constitucional-1#700", "galerias/constitucional-1#900"];
 
 type Escada = { frente: boolean; fundo: boolean } | null;
@@ -799,7 +802,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       const sa = lista.current[i];
       const est = sa.estilo ?? ESTILOS[i % ESTILOS.length], { L, VAO } = MEDIDAS[est];
       const ordem = [...new Map(sa.obras.map((o) => [`${o.galeria}#${o.obra}`, o])).values()].sort((a, b) => a.pagina - b.pagina || a.y - b.y);
-      const nog = ehNogueira(est) ? est : null, C = nog ? MEDIDAS_NOGUEIRA[nog].C : ehForma(est) ? MEDIDAS_FORMA[est].C : (est === "vidro" ? Math.max(9, ordem.length) /* a de vidro é sempre longa */ : Math.max(2, Math.ceil(ordem.length / 2))) * VAO + 4 + PORTA_FOLGA;
+      const nog = ehNogueira(est) ? est : null, C = nog ? MEDIDAS_NOGUEIRA[nog].C : ehForma(est) ? MEDIDAS_FORMA[est].C : (est === "vidro" ? Math.max(9, ordem.length) /* a de vidro é sempre longa */ : Math.max(2, Math.ceil(ordem.filter((o) => !doFundo(o)).length / 2))) * VAO + 4 + PORTA_FOLGA;
       const ultima = i === lista.current.length - 1, ant = salas[i - 1];
       // Empresarial: a escada no fim da sala desce para um corredor curto que sobe na sala seguinte (em linha reta)
       const esc: Escada = COM_ESCADA.has(est) ? { frente: !!ant?.esc?.fundo, fundo: !ultima } : null;
@@ -910,7 +913,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     let feitas = 0; const molduraUsadas: string[] = [];
     if (!ordem.length) chegou(); // sala vazia
     if (ordem.length) setCarregando((c) => ({ ...c, [i]: { t: ordem.length, f: 0 } }));
-    ordem.forEach((o, idx) => {
+    ordem.forEach((o) => { const mural = doFundo(o), idx = mural ? 0 : ordem.filter((x) => !doFundo(x)).indexOf(o); // o do fundo não gasta lugar nas paredes dos lados
       const so1 = est === "vidro"; // sala de vidro: todas as obras na parede branca da esquerda (a direita é vidro)
       const lado = so1 ? -1 : idx % 2 ? 1 : -1, z = -2 - VAO / 2 - (so1 ? idx : Math.floor(idx / 2)) * VAO;
       carregar(o.galeria).then(async (g) => {
@@ -945,6 +948,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
           const baixo = lugarNogueira(est, idx).luz[1] < 3, k = Math.min(1, (plana ? (est === "nichosluz" ? 1.7 : 1.9) : 2.2) / Math.max(tam.z, plana ? 0 : tam.x), (plana ? (baixo ? 1.6 : 2.6) : baixo ? 2.5 : 3.6) / tam.y);
           if (k < 1) { pivo.scale.multiplyScalar(k); tam.multiplyScalar(k); }
         }
+        if (mural) { const k = Math.min((LARG - 0.7) / tam.z, 4.2 / tam.y); pivo.scale.multiplyScalar(k); tam.multiplyScalar(k); }
         const marmore = NO_MARMORE.includes(`${o.galeria}#${o.obra}`) && plana && !pequena && !ehForma(est) && !ehNogueira(est);
         const x = lado * (LARG / 2 - tam.x / 2 - (plana && !pequena ? 0.03 : 0.6) - (marmore ? 0.05 : 0));
         if (marmore) { // faixa de mármore branco polido, do chão ao teto, mais larga que a obra
@@ -957,7 +961,8 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         // nas quinas (primeira e última obra de cada parede): voltada para o centro da sala
         let luzForma: { l: { x: number; y: number; z: number }; alvo: THREE.Vector3 } | null = null;
         const quina = idx < 2 || idx >= ordem.length - 2;
-        if (ehNogueira(est)) { // salas de Administrativo: no meio de cada vão da parede, acima do lambri
+        if (mural) { suporte.position.set(0, 0.1, -COMP + tam.x / 2 + 0.03); suporte.rotation.y = -Math.PI / 2; }
+        else if (ehNogueira(est)) { // salas de Administrativo: no meio de cada vão da parede, acima do lambri
           const gira = (dx: number, dz: number) => { suporte.rotation.y = Math.atan2(dx, dz) - Math.atan2(-lado, 0); }, q = lugarNogueira(est, idx), at = (d: number, y: number) => suporte.position.set(q.x + q.nx * d, q.y + y, q.z + q.nz * d);
           if (plana && !pequena) { const noNicho = est === "nichosluz" && tam.z < 1.76; at((noNicho ? -0.41 : 0.03) + tam.x / 2, Math.max(1.2, 2.05 - tam.y / 2)); }
           else { const raio = Math.max(tam.x, tam.z) / 2; at(raio + 0.45, 0); blocos.get(sala)?.push([suporte.position.x, suporte.position.z, raio, raio]); }
@@ -978,13 +983,13 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         } else if (!plana && quina && ordem.length > 2) suporte.rotation.y = Math.atan2(0 - x, -COMP / 2 - z) - Math.atan2(-lado, 0);
         // luz própria da obra: a textura brilha um pouco, para a sombra da moldura (ou da própria peça) não escurecer a obra
         // só nas obras que escurecem (quadro com moldura que faz sombra); esculturas não ganham brilho (pedido do usuário)
-        const brilho = plana ? 0.45 : 0;
+        const brilho = mural ? 0.75 : plana ? 0.45 : 0;
         if (brilho) pivo.traverse((m) => { const ms = m as THREE.Mesh; if (!ms.isMesh) return;
           const novos = ([] as THREE.Material[]).concat(ms.material).map((mt) => { const c = mt.clone() as THREE.MeshStandardMaterial;
-            if (c.emissive) { c.emissive = c.map ? new THREE.Color(0xffffff) : c.color.clone() /* sem textura: brilha na própria cor (moldura escura continua escura) */; c.emissiveMap = c.map ?? null; c.emissiveIntensity = c.map ? brilho : brilho * 0.4; } return c; });
+            if (c.emissive) { c.emissive = c.map ? new THREE.Color(0xffffff) : c.color.clone() /* sem textura: brilha na própria cor (moldura escura continua escura) */; c.emissiveMap = c.map ?? null; c.emissiveIntensity = c.map ? brilho : brilho * 0.4; } if (mural && c.emissive) { c.emissive.copy(c.color); c.emissiveIntensity = c.map ? 0.8 : 0.6; c.color.multiplyScalar(0.18); c.transparent = true; ms.renderOrder = 1; /* desenhado depois do brilho pintado nos cantos da parede, que passaria por cima */ } /* luz por igual: a sanca não faz faixa na pintura */ return c; });
           ms.material = Array.isArray(ms.material) ? novos : novos[0]; });
-        suporte.traverse((m) => { const ms = m as THREE.Mesh; if (ms.isMesh) { ms.castShadow = true; ms.receiveShadow = true; ms.userData.chave = `${o.galeria}#${o.obra}`; } });
-        sala.add(suporte); alvos.push(suporte); acomodarMapas();
+        suporte.traverse((m) => { const ms = m as THREE.Mesh; if (ms.isMesh) { ms.castShadow = true; ms.receiveShadow = true; ms.userData.chave = `${o.galeria}#${o.obra}`; if (mural) ms.receiveShadow = false; /* a beirada do teto riscava os cantos */ } });
+        suporte.userData.rente = plana && !pequena; sala.add(suporte); alvos.push(suporte); acomodarMapas();
         const cola = () => { r.shadowMap.needsUpdate = true; if (vivo) colarNaPeca(grupo, adesivosRef.current?.[`${o.galeria}#${o.obra}`] ?? [], `${o.galeria}#${o.obra}`); };
         colagens.current.set(`${o.galeria}#${o.obra}`, cola); cola();
         // cartela do título: no quadro, na parede logo abaixo dele; na escultura ou vitrine, inclinada no chão, à frente da peça
@@ -997,7 +1002,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
           // números abrem para a direita). Na abóbada a parede de cima vem para a frente: ali fica embaixo. Nunca atrás da moldura.
           const topo = suporte.position.y + tam.y, sobra = (ehNogueira(est) ? lugarNogueira(est, idx).y + 3.95 : ALT - 0.35) - topo, onde = !naParede ? "chao" : est === "crescente" ? "baixo" : sobra >= 0.2 ? "cima" : "lado";
           const c = onde === "chao" ? cartelaDoTitulo(t) : onde === "cima" ? cartelaDoTitulo(t, Math.max(1.2, tam.z), Math.min(0.5, sobra), 0.13)
-            : onde === "lado" ? cartelaDoTitulo(t, 0.95, 1.6) : cartelaDoTitulo(t, Math.max(1.2, tam.z), Math.max(0.12, suporte.position.y - 0.1));
+            : onde === "lado" ? cartelaDoTitulo(t, mural ? Math.min(0.95, (LARG - tam.z) / 2 - 0.25) : 0.95, 1.6) : cartelaDoTitulo(t, Math.max(1.2, tam.z), Math.max(0.12, suporte.position.y - 0.1));
           if (!c) return; cartela = c.malha;
           const eixo = new THREE.Euler(naParede ? 0 : -0.9, -lado * Math.PI / 2, 0, "YXZ"); cartela.rotation.copy(eixo);
           const fundo = lado * (tam.x / 2 + 0.02);
@@ -1010,7 +1015,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         cartelas.current.set(chaveT, porTitulo);
         document.fonts.load('500 40px "Newsreader Variable"').catch(() => {}).then(porTitulo);
         if (luzForma) { const { l, alvo } = luzForma as { l: { x: number; y: number; z: number }; alvo: THREE.Vector3 }; if (ehNogueira(est)) spot(sala, l.x, l.z, alvo, l.y, lugarNogueira(est, idx).forca, 0xffe9cf); else spot(sala, l.x, l.z, alvo, l.y); }
-        else spot(sala, lado * (LARG / 2 - SANCA * 0.45), z, new THREE.Vector3(lado * LARG / 2, 1.4, z) /* mira a parede: o arco de luz nasce no alto e desce, como na imagem */);
+        else if (!mural) /* o do fundo é claro por si e pela sanca: um foco só mancharia o meio */ spot(sala, lado * (LARG / 2 - SANCA * 0.45), z, new THREE.Vector3(lado * LARG / 2, 1.4, z) /* mira a parede: o arco de luz nasce no alto e desce, como na imagem */);
       }).catch(() => {}).finally(() => {
         if (!vivo) return;
         feitas++; if (feitas === ordem.length) chegou();

@@ -148,6 +148,24 @@ export async function montarCavalete(tipo: keyof typeof CAVALETES, Hq: number) {
   return { cavalete: grupo, base: cv.regua * k, z: cv.zApoio * k, incl: cv.incl };
 }
 
+/** Quadros com moldura sob medida (pelo nome do nó): 200 = "Amor Sacro e Amor Profano" (Ticiano, 1514), panorâmico demais para os modelos prontos. */
+const SOB_MEDIDA = /^sculpture\W?200/;
+const PERFIL: [number, number][] = [[0, -0.002], [0, 0.012], [0.004, 0.018], [0.01, 0.019], [0.016, 0.015], [0.02, 0.01], [0.066, 0.026], [0.069, 0.034], [0.074, 0.038], [0.08, 0.037], [0.085, 0.031], [0.09, 0.02], [0.09, -0.035]], FRISO = 5; // (para fora, para a frente), em metros num quadro de 3 m; o trecho FRISO leva o entalhe
+/** Moldura dourada do Renascimento feita sob medida: qualquer comprimento, cantos em meia-esquadria, friso entalhado que não estica. */
+export async function molduraDourada(W: number, H: number) {
+  const tex = await new THREE.TextureLoader().loadAsync("/galerias/salas/nogueira/friso.jpg"); tex.wrapS = THREE.RepeatWrapping; tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 8;
+  const img = tex.image as HTMLImageElement, passo = ((PERFIL[FRISO + 1][0] - PERFIL[FRISO][0]) * img.width) / img.height, grupo = new THREE.Group(); grupo.name = "moldura.sob-medida";
+  const lados = [[W, H, 0], [H, W, Math.PI / 2], [W, H, Math.PI], [H, W, -Math.PI / 2]]; // comprimento, distância, giro
+  const pecas = [[] as number[], [] as number[]], uvs = [[] as number[], [] as number[]], v = new THREE.Vector3(), eixo = new THREE.Vector3(0, 0, 1);
+  for (const [c, d, giro] of lados) { const reps = Math.max(1, Math.round((c + 0.09) / passo));
+    for (let k = 0; k + 1 < PERFIL.length; k++) { const [a, za] = PERFIL[k], [b, zb] = PERFIL[k + 1], q = k === FRISO ? 1 : 0, P = [[-c / 2 - a, d / 2 + a, za], [c / 2 + a, d / 2 + a, za], [c / 2 + b, d / 2 + b, zb], [-c / 2 - b, d / 2 + b, zb]], U = (x: number, y: number) => [((x + c / 2) / c) * reps, y];
+      for (const i of [0, 1, 2, 0, 2, 3]) { v.set(P[i][0], P[i][1], P[i][2]).applyAxisAngle(eixo, giro); pecas[q].push(v.x, v.y, v.z); uvs[q].push(...U(P[i][0], i < 2 ? 0.04 : 0.96)); } } }
+  const ouro = new THREE.MeshStandardMaterial({ color: 0xb58a45, metalness: 0.35, roughness: 0.42 }), entalhe = new THREE.MeshStandardMaterial({ map: tex, color: new THREE.Color(2.7, 2.9, 1.7), bumpMap: tex, bumpScale: 2, metalness: 0.2, roughness: 0.5 });
+  pecas.forEach((p, q) => { const g = new THREE.BufferGeometry(); g.setAttribute("position", new THREE.Float32BufferAttribute(p, 3)); g.setAttribute("uv", new THREE.Float32BufferAttribute(uvs[q], 2)); g.computeVertexNormals(); const m = new THREE.Mesh(g, q ? entalhe : ouro); m.name = "moldura"; m.castShadow = m.receiveShadow = true; grupo.add(m); });
+  const fundo = new THREE.Mesh(new THREE.PlaneGeometry(W + 0.17, H + 0.17), new THREE.MeshStandardMaterial({ color: 0x6b4e25, roughness: 0.85, side: THREE.DoubleSide })); fundo.position.z = -0.034; fundo.name = "moldura.fundo"; grupo.add(fundo); // nunca fica oca
+  return grupo;
+}
+
 /** Quadro feito por scripts/quadro-glb.py (nós "…tela", "…moldura", "…filete"): troca a moldura simples pela moldura
  *  escolhida (cor e estilo da pintura, formato parecido) e guarda em grupo.userData.quadro o cavalete e a altura total. */
 export async function vestirQuadro(grupo: THREE.Object3D, evitar: string[] = []) {
@@ -159,10 +177,10 @@ export async function vestirQuadro(grupo: THREE.Object3D, evitar: string[] = [])
   t.geometry.computeBoundingBox(); const tam = t.geometry.boundingBox!.getSize(new THREE.Vector3()), W = tam.x, H = tam.y;
   const img = (t.material as THREE.MeshStandardMaterial).map?.image as (CanvasImageSource & { width: number; height: number }) | undefined;
   const tom = img?.width ? tomDaPintura(img) : { luz: 0.4, viva: 0.3, calor: 0.05 };
-  const m = escolherMoldura(tom, W / H, evitar);
-  const mold = await montarMoldura(m, W, H);
+  const sob = SOB_MEDIDA.test(t.name), m = sob ? { id: "sob-medida", cavalete: "madeira" as const } : escolherMoldura(tom, W / H, evitar);
+  const mold = sob ? await molduraDourada(W, H) : await montarMoldura(m as Moldura, W, H);
   const altura = new THREE.Box3().setFromObject(mold).getSize(new THREE.Vector3()).y; // antes de pendurar: medida própria
-  for (const o of simples) o.visible = false;
+  for (const o of simples) { o.visible = false; if (sob) o.scale.setScalar(0.5); /* escondida e menor: não entra na medida do quadro */ }
   t.add(mold); t.userData.vestido = true;
   grupo.userData.quadro = { moldura: m.id, cavalete: m.cavalete, altura };
   return grupo.userData.quadro as { moldura: string; cavalete: "madeira" | "branco"; altura: number };
