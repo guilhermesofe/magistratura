@@ -1046,6 +1046,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         if (sa.est === "bloco") yaw += 0.7; } // (22/12) bloco: recuado e ~40° para a esquerda, vendo os corredores em L e o bloco em perspectiva
     }
     (window as unknown as { __irPara?: (x: number, z: number, y: number, h?: number, p?: number) => void }).__irPara = (x, z, y, h = OLHO, p = 0) => { pos.set(x, h, z); olho = h; yaw = y; pitch = p; }; /* só para testes */
+    (window as unknown as { __onde?: () => number[] }).__onde = () => [pos.x, pos.y, pos.z, yaw, pitch].map((q) => +q.toFixed(3)); /* só para testes */
     (window as unknown as { __mapa?: () => unknown }).__mapa = () => ({ salas: salas.map((s) => { const b = caixaDe(s.g, s.L, s.C); return { est: s.est, x0: b.min.x, x1: b.max.x, z0: b.min.z, z1: b.max.z }; }), corr: corredores.map((c) => { const b = caixaDe(c.g, PORTA_L, c.len); return { x0: b.min.x, x1: b.max.x, z0: b.min.z, z1: b.max.z }; }) }); /* só para testes */
     // ——— salas acesas: só a sua e as vizinhas. Tudo (fotos, luzes, sombras, reflexo) é preparado aos poucos ANTES de aparecer ———
     type Vista = { salas: Set<number>; sombras: Set<number> };
@@ -1114,24 +1115,18 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     // cursor sobre a galeria: as setas andam/viram na galeria; fora dela, voltam a ser da apostila
     r.domElement.addEventListener("pointerleave", () => { if (!arrastando()) r.domElement.blur(); });
 
-    // a câmera desliza até ficar de frente para o mapa que está sendo escrito
-    let desliza: { x: number; z: number; yaw: number; pitch: number } | null = null;
-    const olharMapa = (id: string, so?: string) => {
-      const pp = papeis.get(id)?.papel; if (!pp) return; const f = so ? pp.caixas.filter((c) => c.no.id === so) : pp.caixas; if (!f.length) return;
-      const x0 = Math.min(...f.map((c) => c.x - c.w / 2)), x1 = Math.max(...f.map((c) => c.x + c.w / 2)), y0 = Math.min(...f.map((c) => c.y - c.h / 2)), y1 = Math.max(...f.map((c) => c.y + c.h / 2)), k = pp.metros, t = Math.tan((cam.fov * Math.PI) / 360);
-      const a = pp.noMundo(x0, (y0 + y1) / 2), b = pp.noMundo(x1, (y0 + y1) / 2), c = pp.noMundo((x0 + x1) / 2, (y0 + y1) / 2), n = new THREE.Vector3(0, 1, 0).cross(b.clone().sub(a)).normalize().negate(); if (n.dot(pp.normal) < 0) n.negate(); if (n.lengthSq() < 0.5) n.copy(pp.normal);
-      let d = Math.min(6, Math.max(1.7, ((y1 - y0) * k * 0.5 + 0.35) / t, (a.distanceTo(b) / 2 + 0.25) / (t * cam.aspect)));
-      while (d > 0.7 && !pode(c.x + n.x * d, c.z + n.z * d)) d -= 0.1; if (d <= 0.7) return;
-      desliza = { x: c.x + n.x * d, z: c.z + n.z * d, yaw: Math.atan2(n.x, n.z), pitch: Math.max(-0.9, Math.min(0.9, Math.atan2(c.y - olho - chao(c.x + n.x * d, c.z + n.z * d), d))) };
-    };
+    // escrevendo no mapa a câmera NUNCA sai do lugar nem chega perto (pedido do usuário); se a ideia sair da vista, só a cabeça vira, o mínimo
+    let desliza: { yaw: number; pitch: number } | null = null;
     parede3D.current = {
       pintar: (sala, m, figs, foco) => { const i = salas.findIndex((_, k) => chaveDaSala(lista.current[k]) === sala); if (i < 0) return; const x = papelDe(i, m.id); x.json = foco ? "" : jsonDe(i, m); x.papel.pintar(m, figs, foco); },
-      mostrar: (id, no, inteiro) => {
-        if (peguei) return; // arrastando: a câmera fica parada
-        if (inteiro) { olharMapa(id); return; } const pp = papeis.get(id)?.papel, c = pp?.caixas.find((q) => q.no.id === no); if (!pp || !c) return;
-        const de = desliza, cm = de ? cam.clone() : cam; if (de) { cm.position.set(de.x, olho + chao(de.x, de.z), de.z); cm.rotation.set(de.pitch, de.yaw, 0, "YXZ"); cm.updateMatrixWorld(); } // já está indo: vale o destino
-        const h = Math.max(1, el.clientHeight), fora = [[-1, -1], [1, -1], [-1, 1], [1, 1]].some(([sx, sy]) => { const v = pp.noMundo(c.x + (sx * c.w) / 2, c.y + (sy * c.h) / 2).project(cm); return v.z > 1 || Math.abs(v.x) > 0.97 || v.y > 1 - 120 / h || v.y < -1 + 100 / h; });
-        if (fora) olharMapa(id);
+      mostrar: (id, no) => {
+        if (peguei) return; // arrastando: a cabeça fica parada
+        const pp = papeis.get(id)?.papel, c = pp?.caixas.find((q) => q.no.id === no); if (!pp || !c) return;
+        const cm = cam.clone(), y0 = desliza?.yaw ?? yaw, p0 = desliza?.pitch ?? pitch; cm.position.copy(pos); cm.rotation.set(p0, y0, 0, "YXZ"); cm.updateMatrixWorld(); // já está virando: vale o destino
+        const h = Math.max(1, el.clientHeight), v = [[-1, -1], [1, -1], [-1, 1], [1, 1]].map(([sx, sy]) => pp.noMundo(c.x + (sx * c.w) / 2, c.y + (sy * c.h) / 2).project(cm)); if (v.some((q) => q.z > 1)) return;
+        const falta = (a: number, b: number, de: number, ate: number) => (b - a > ate - de ? (a + b - de - ate) / 2 : a < de ? a - de : b > ate ? b - ate : 0); // quanto passou da borda (as barras de cima e de baixo contam)
+        const xs = v.map((q) => q.x), ys = v.map((q) => q.y), dx = falta(Math.min(...xs), Math.max(...xs), -0.95, 0.95), dy = falta(Math.min(...ys), Math.max(...ys), -1 + 100 / h, 1 - 120 / h), t = Math.tan((cam.fov * Math.PI) / 360);
+        if (dx || dy) desliza = { yaw: y0 - Math.atan(dx * t * cam.aspect), pitch: Math.max(-1.2, Math.min(1.2, p0 + Math.atan(dy * t))) };
       },
     };
     mao.current?.repintar(); // a galeria foi refeita com um mapa aberto
@@ -1239,8 +1234,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       const l = (teclas.has("d") ? 1 : 0) - (teclas.has("a") ? 1 : 0);
       yaw += ((teclas.has("arrowleft") ? 1 : 0) - (teclas.has("arrowright") ? 1 : 0)) * 1.6 * dt;
       if (f || l || teclas.size) desliza = null;
-      if (desliza) { const k = 1 - Math.exp(-dt * 6), g = Math.atan2(Math.sin(desliza.yaw - yaw), Math.cos(desliza.yaw - yaw)), dx = desliza.x - pos.x, dz = desliza.z - pos.z; if (pode(pos.x + dx * k, pos.z)) pos.x += dx * k; if (pode(pos.x, pos.z + dz * k)) pos.z += dz * k;
-        yaw += g * k; pitch += (desliza.pitch - pitch) * k; if (Math.hypot(dx, dz) < 0.01 && Math.abs(g) < 0.003 && Math.abs(desliza.pitch - pitch) < 0.003) desliza = null; }
+      if (desliza) { const k = 1 - Math.exp(-dt * 6), g = Math.atan2(Math.sin(desliza.yaw - yaw), Math.cos(desliza.yaw - yaw)); yaw += g * k; pitch += (desliza.pitch - pitch) * k; if (Math.abs(g) < 0.003 && Math.abs(desliza.pitch - pitch) < 0.003) desliza = null; }
       const v = 2.2 * dt;
       const nx = pos.x + (-Math.sin(yaw) * f + Math.cos(yaw) * l) * v, nz = pos.z + (-Math.cos(yaw) * f - Math.sin(yaw) * l) * v;
       if (pode(nx, pos.z)) pos.x = nx; if (pode(pos.x, nz)) pos.z = nz; // não atravessa parede; passa pela porta

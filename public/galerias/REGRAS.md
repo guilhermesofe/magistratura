@@ -281,3 +281,4 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - MAPA MENTAL (22/12): a edição é NA PRÓPRIA PAREDE, com a apostila visível ao lado; nunca abrir outra tela. O tema fica parado e os ramos crescem em volta.
 - MAPA MENTAL (22/12): salva sozinho e fica na parede; NUNCA apagar nem alterar mapa que o usuário já fez (campo novo é sempre opcional). Arrastar na parede: pelo tema vai o mapa todo; por um ramo, ele e tudo o que está dentro. Balões por ideia (caixa, redondo, nuvem, fala, losango, só o texto) e setas de uma ideia a outra.
 - SEM TRAVAR (22/12): mudar de sala nunca refaz a galeria; só a sala atual e as vizinhas ficam acesas; tudo é preparado antes de aparecer (nada de preparar na hora de virar).
+- MAPA MENTAL (22/12): ao abrir ou editar, a câmera NÃO chega perto nem sai do lugar. Só vira a cabeça, o mínimo, se a ideia que está sendo escrita sair da vista. Aproximar é só pela roda do mouse ou andando.

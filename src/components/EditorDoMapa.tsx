@@ -15,7 +15,7 @@ function Miniatura({ b }: { b?: Balao }) {
 }
 
 /** O que a galeria oferece: pintar o mapa na parede e manter a ideia à vista. */
-export interface ParedeDoMapa { pintar: (sala: string, m: MapaMental, figs: Map<string, HTMLImageElement>, foco: Foco | null) => void; mostrar: (id: string, no: string, inteiro?: boolean) => void }
+export interface ParedeDoMapa { pintar: (sala: string, m: MapaMental, figs: Map<string, HTMLImageElement>, foco: Foco | null) => void; mostrar: (id: string, no: string) => void }
 /** O que o editor oferece à galeria (o mouse acontece lá). */
 export interface MaoDoMapa { id: string; desce: (c: Caixa, x: number, y: number, vezes: number, shift: boolean) => void; seta: (id: string) => void; arrasta: (dx: number, dy: number) => void; lugar: (p: MapaMental["p"], n: MapaMental["n"]) => void; solta: () => void; focar: () => void; fechar: () => void; repintar: () => void; mapa: () => MapaMental }
 
@@ -41,9 +41,10 @@ export function EditorDoMapa({ sala, mapa, parede, mao, onSalvar, onFechar, onMo
   useEffect(() => { let vivo = true; figurasDoMapa(ids ? ids.split("|") : []).then((f) => { if (vivo) setFigs(f); }).catch(() => {}); return () => { vivo = false; }; }, [ids]);
   const pintar = () => parede.current?.pintar(sala, m, figs, { id: setaSel ? "" : no.id, ...ponta, seta: setaSel }), pinta = useRef(pintar); pinta.current = pintar;
   useLayoutEffect(() => { pinta.current(); }, [m, figs, no.id, ponta, setaSel]);
-  useEffect(() => { let vivo = true; fontesDoMapa().then(() => { if (vivo) pinta.current(); }); parede.current?.mostrar(mapa.id, mapa.raiz.id, true); return () => { vivo = false; }; }, []); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { let vivo = true; fontesDoMapa().then(() => { if (vivo) pinta.current(); }); return () => { vivo = false; }; }, []); // eslint-disable-line react-hooks/exhaustive-deps
   const segurando = useRef<{ id: string; dx: number; dy: number; raiz: No; andou: boolean } | null>(null);
-  useEffect(() => { if (!segurando.current) parede.current?.mostrar(m.id, no.id); }, [m, no.id, parede]); // a ideia em que se escreve nunca sai da vista
+  const abriu = useRef(false);
+  useEffect(() => { if (!abriu.current) { abriu.current = true; return; } /* ao abrir, a câmera não se mexe */ if (!segurando.current) parede.current?.mostrar(m.id, no.id); }, [m, no.id, parede]); // a ideia em que se escreve nunca sai da vista
   // o campo de texto é invisível: o texto e o cursor aparecem na parede
   const lerPonta = () => { const e = campo.current; if (!e) return; const n = { a: e.selectionStart, b: e.selectionEnd, cursor: document.activeElement === e }; setPonta((p) => (p.a === n.a && p.b === n.b && p.cursor === n.cursor ? p : n)); };
   const pedido = useRef<[number, number] | null>(null);
