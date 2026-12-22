@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { aguasDaSala, blocosDaAgua } from "./agua";
+import { colunasDaSala, RAIO_COLUNA } from "./pedraCivica";
 import { ESTILOS, MEDIDAS } from "./components/GaleriaPorDentro";
 
 describe("água de Constitucional", () => {
@@ -13,6 +14,11 @@ describe("água de Constitucional", () => {
       expect(x + w > L / 2 - 1 && z - d < -C + 3.2 && z + d > -C + 0.8 + 0.4).toBe(false); // porta da saída livre
       for (let k = 0; k < porLado; k++) { const zo = -2 - VAO / 2 - k * VAO; if (Math.abs(z - zo) < d + 0.6) expect(L / 2 - (Math.abs(x) + w)).toBeGreaterThan(1.4); } // espaço na frente de cada obra
     }
+  });
+  for (const est of ESTILOS) for (const porLado of [2, 3, 5, 9]) it(`colunas: ${est}, ${porLado} obras por lado`, () => {
+    const { L, VAO } = MEDIDAS[est], C = porLado * VAO + 7, r = RAIO_COLUNA * 4.2, cs = colunasDaSala(est, C); expect(cs.length).toBe(est === "lisa" || est === "oculo" ? 2 : 0);
+    for (const [x, z] of cs) { expect(L / 2 - Math.abs(x) - r).toBeGreaterThan(1.2); /* passa-se entre ela e a parede da porta */ expect(z - r).toBeGreaterThan(-C); expect(z + r).toBeLessThan(-2 - VAO * porLado); // depois da última obra
+      for (const [bx, bz, w, d] of blocosDaAgua(aguasDaSala(est, L, C))) expect(Math.abs(bx - x) > w + r + 0.7 || Math.abs(bz - z) > d + r + 0.7).toBe(true); } // caminho em volta da fonte
   });
   it("outras matérias não ganham água", () => { for (const e of ["onda", "elipse", "mezanino"]) expect(aguasDaSala(e, 10, 15)).toEqual([]); });
 });
