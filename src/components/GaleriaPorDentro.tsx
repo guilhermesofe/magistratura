@@ -1026,12 +1026,14 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     // setas entre mapas diferentes: refeitas quando uma das pontas muda (escrever, arrastar, mudar de lugar, apagar)
     const longas = new Map<string, { chave: string; dono: string; obj: THREE.Group }>(); let setaEscolhida: string | null = null;
     const fazerSetas = () => {
-      const ficam = new Set<string>();
+      const ficam = new Set<string>(), naParede = new Map<number, string>(); // tudo o que a seta tem de contornar: mudou algo, o caminho é refeito
+      const cena2 = (i: number) => { let c = naParede.get(i); if (c === undefined) naParede.set(i, (c = [...papeis.values()].filter((x) => x.i === i && x.papel.trilha).map((x) => JSON.stringify([x.papel.caixas.map((k) => pt(x.papel, k)), x.papel.obrasNaParede])).join())); return c; };
+      const pt = (p: PapelDoMapa, c: Caixa) => [...p.noMundo(c.x, c.y).toArray().map((v) => v.toFixed(3)), Math.round(c.w), Math.round(c.h), p.metros.toFixed(5), c.no.b];
       for (const [dono, x] of papeis) for (const s of x.papel.setas) { const y = s.mapa ? papeis.get(s.mapa) : undefined; if (!y || y.i !== x.i) continue;
         const a = x.papel.caixas.find((c) => c.no.id === s.de), b = y.papel.caixas.find((c) => c.no.id === s.para); if (!a || !b) continue;
-        const pt = (p: PapelDoMapa, c: Caixa) => [...p.noMundo(c.x, c.y).toArray().map((v) => v.toFixed(3)), Math.round(c.w), Math.round(c.h), p.metros.toFixed(5), c.no.b], chave = JSON.stringify([pt(x.papel, a), pt(y.papel, b), s.cor, setaEscolhida === s.id]); ficam.add(s.id);
+        const chave = JSON.stringify([pt(x.papel, a), pt(y.papel, b), s.cor, setaEscolhida === s.id, cena2(x.i)]); ficam.add(s.id);
         const ja = longas.get(s.id); if (ja?.chave === chave) continue; if (ja) { descartarSeta(ja.obj); longas.delete(s.id); }
-        const obj = setaEntreMapas(salas[x.i].g, x.papel, y.papel, s, setaEscolhida === s.id); if (obj) { salas[x.i].g.add(obj); longas.set(s.id, { chave, dono, obj }); } }
+        const obj = setaEntreMapas(salas[x.i].g, x.papel, y.papel, s, setaEscolhida === s.id, [...papeis.values()].filter((v) => v.i === x.i && v.papel.trilha).map((v) => v.papel)); if (obj) { salas[x.i].g.add(obj); longas.set(s.id, { chave, dono, obj }); } }
       for (const [id, l] of longas) if (!ficam.has(id)) { descartarSeta(l.obj); longas.delete(id); }
     };
     const fazerMapas = () => {

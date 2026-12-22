@@ -538,3 +538,4 @@ Uso pessoal de estudo.
 - (22/12) Galeria ao lado da apostila: W A S D só andam; setas só viram a cabeça (← → ↑ ↓). Com o mouse na apostila, ↑ ↓ continuam rolando o texto.
 - (22/12) Mapa mental não invade obra (quadro, título, escultura, vitrine): `medidasLivres` e `retDaObra` em `src/mapaNaParede.ts` acham o lugar livre mais perto só na hora de mostrar (o `p` salvo não muda). Depois de arrastar: botão "Desfazer". Conhecido: tema solto em cima da faixa de janelas pode encolher demais (já era assim).
 - (22/12) Mapa mental: bolinha no canto do balão escolhido muda o tamanho (`alcaDe`, `naAlca`, `tamanhoPuxado` em `src/mapaMental.ts`); botões Menor/Maior com nome; mínimo agora 0,2.
+- (22/12) Setas do mapa mental: traçado novo em `src/rotaDaSeta.ts` (curva simples se couber; senão contorna balões e obras pelas quinas). `curvaEntre` guarda os últimos caminhos. Entre paredes diferentes continua indo pelo alto, sem desvio.

@@ -1,3 +1,4 @@
+import { aparar, corta, rotaDaSeta, tamanhoDoFio, type Ponto } from "./rotaDaSeta";
 import * as THREE from "three";
 import { expect, it } from "vitest";
 import { alcaDe, naAlca, tamanhoPuxado, TAMANHOS, comTamanho, comSeta, curvaDaSeta, setaEm, acharNo, arranjar, arrumado, comFilho, folha, ideiaEm, letraEm, marcasDoTexto, mudarNo, novoNo, paiDe, semNo, vazio, type Caixa, type No } from "./mapaMental";
@@ -85,4 +86,17 @@ it("bolinha do balão: puxar para dentro diminui balão e letra juntos, o canto 
   for (const id of ["r", "a", "b"]) { const c = arranjar(r, regua).find((q) => q.no.id === id)!, a = alcaDe(c); expect(naAlca(c, a.x, a.y)).toBe(true); expect(naAlca(c, c.x, c.y)).toBe(false);
     const s = c.lado === "e" ? -1 : 1, dx = -s * c.w * 0.4 * (c.pai ? 1 : 0.5), dy = -c.h * 0.2, k = tamanhoPuxado(c, dx, dy); expect(k).toBeCloseTo(0.6, 1);
     const d = arranjar(mudarNo(r, id, (n) => ({ ...n, k })), regua).find((q) => q.no.id === id)!; expect(d.tam / c.tam).toBeCloseTo(k, 2); expect(Math.abs(alcaDe(d).x - a.x - dx)).toBeLessThan(1.5); expect(tamanhoPuxado(c, -s * 9999, 0)).toBe(TAMANHOS[0]); }
+});
+it("bolinha da nuvem fica na borda dela e o canto acompanha o mouse", () => {
+  const regua = (t: string, f: string) => (t.length * parseFloat(f.split(" ")[1])) / 2, r = { ...no("r", "Se levada a registro"), b: "nuvem" as const }, c = arranjar(r, regua)[0], a = alcaDe(c); expect(a.x - c.x).toBeLessThan(c.w * 0.4);
+  const k = tamanhoPuxado(c, -c.w * 0.1, -c.h * 0.1), d = arranjar({ ...r, k }, regua)[0]; expect(k).toBeLessThan(0.8); expect(Math.abs(alcaDe(d).x - (a.x - c.w * 0.1))).toBeLessThan(3);
+});
+it("seta: nasce colada no balão, chega reta, contorna os outros balões e ida e volta não se sobrepõem", () => {
+  const C = (x: number, y: number, w = 160, h = 60) => ({ x, y, w, h }), livre = (l: Ponto[], b: { x: number; y: number; w: number; h: number }) => l.every((p, i) => !i || !corta({ x0: b.x - b.w / 2, x1: b.x + b.w / 2, y0: b.y - b.h / 2, y1: b.y + b.h / 2 }, l[i - 1], p));
+  const a = C(900, 0, 300, 140), b = C(0, 520, 150, 50), meio = [C(640, 300, 280, 140), C(200, 450), C(260, 520, 200, 60), C(200, 610), C(480, 520, 210, 90)], l = rotaDaSeta(a, b, meio);
+  for (const c of [a, b, ...meio]) expect(livre(l, c)).toBe(true); expect(Math.hypot(l[l.length - 1][0] - b.x, l[l.length - 1][1] - b.y)).toBeLessThan(90);
+  const ida = rotaDaSeta(C(0, 0), C(400, 0), []), volta = rotaDaSeta(C(400, 0), C(0, 0), []); expect(ida[0][0]).toBe(80); expect(Math.abs(ida[16][1] - volta[16][1])).toBeGreaterThan(8); expect(tamanhoDoFio(ida)).toBeLessThan(250);
+  const teto = { x0: -500, x1: 900, y0: -40, y1: 400 }, m = rotaDaSeta(C(0, 0), C(400, 0), [C(200, 0, 60, 70)], 1, teto); expect(livre(m, C(200, 0, 60, 70))).toBe(true); expect(m.every((p) => p[1] > -40 && p[1] < 400)).toBe(true);
+  const cheio = Array.from({ length: 60 }, (_, i) => C(100 + (i % 10) * 230, 200 + Math.floor(i / 10) * 100, 200, 60)), t = performance.now(), z = rotaDaSeta(C(-200, 100), C(2500, 900), cheio); expect(performance.now() - t).toBeLessThan(150); for (const c of cheio) expect(livre(z, c)).toBe(true);
+  expect(tamanhoDoFio(aparar(ida, 13))).toBeCloseTo(tamanhoDoFio(ida) - 13, 3);
 });

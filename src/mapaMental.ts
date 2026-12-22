@@ -1,4 +1,5 @@
 // Mapa mental: a árvore de ideias, o arranjo automático e o desenho (o mesmo desenho serve ao editor e à parede). Sem 3D aqui.
+import { aparar, rotaDaSeta, tamanhoDoFio, type Bloco, type Limite, type Ponto } from "./rotaDaSeta";
 export interface No { id: string; t: string; f: No[]; /** cor do ramo */ cor?: string; /** adesivo */ s?: string; /** empurrão dado pelo usuário (o ramo inteiro vai junto) */ dx?: number; dy?: number; /** lado (só nos ramos do centro) */ l?: "e" | "d"; /** balão (sem nada: caixa) */ b?: Balao; /** tamanho desta ideia: balão, letra e adesivo juntos (sem nada: 1) */ k?: number }
 export type Balao = "redondo" | "nuvem" | "fala" | "losango" | "livre";
 /** Seta que o usuário puxa de uma ideia a outra. */
@@ -33,11 +34,12 @@ export const comSeta = (l: Seta[], de: string, para: string, mapa?: string): Set
 export const TAMANHOS = [0.2, 0.25, 0.3, 0.4, 0.5, 0.6, 0.7, 0.85, 1, 1.2, 1.45, 1.7, 2];
 export const comTamanho = (r: No, id: string, passo: 1 | -1): No => mudarNo(r, id, ({ k = 1, ...n }) => { const i = TAMANHOS.reduce((m, v, j) => (Math.abs(v - k) < Math.abs(TAMANHOS[m] - k) ? j : m), 0), v = TAMANHOS[Math.min(TAMANHOS.length - 1, Math.max(0, i + passo))]; return v === 1 ? n : { ...n, k: v }; });
 /** Bolinha no canto de fora do balão escolhido: puxar muda o tamanho dele (balão, letra e adesivo juntos). */
-export const alcaDe = (c: Caixa) => ({ x: c.x + ((c.lado === "e" ? -1 : 1) * c.w) / 2, y: c.y + c.h / 2, r: Math.min(7, Math.max(3.5, c.h * 0.22)) });
+const canto = (c: Caixa) => (c.no.b === "nuvem" ? 0.71 : c.no.b === "losango" ? 0.5 : 1); // na nuvem e no losango, a bolinha fica na borda de verdade
+export const alcaDe = (c: Caixa) => ({ x: c.x + ((c.lado === "e" ? -1 : 1) * c.w * canto(c)) / 2, y: c.y + (c.h * canto(c)) / 2, r: Math.min(7, Math.max(3.5, c.h * 0.22)) });
 export const naAlca = (c: Caixa, x: number, y: number) => { const a = alcaDe(c), r = Math.min(14, Math.max(5, Math.min(c.w, c.h) * 0.45)); return Math.abs(x - a.x) < r && Math.abs(y - a.y) < r; };
 /** Tamanho da ideia depois de puxar a bolinha (dx, dy): o canto acompanha o mouse. */
 export function tamanhoPuxado(c: Caixa, dx: number, dy: number) {
-  const gx = (c.lado === "e" ? -dx : dx) * (c.pai ? 1 : 2), f = 1 + (gx * c.w + 2 * dy * c.h) / (c.w * c.w + c.h * c.h); // o balão do ramo cresce para fora; o do tema, para os dois lados
+  const gx = (c.lado === "e" ? -dx : dx) * (c.pai ? 1 : 2), f = 1 + (gx * c.w + 2 * dy * c.h) / (c.w * c.w + c.h * c.h) / (c.pai ? (1 + canto(c)) / 2 : canto(c)); // o balão do ramo cresce para fora; o do tema, para os dois lados
   return +Math.min(TAMANHOS[TAMANHOS.length - 1], Math.max(TAMANHOS[0], (c.no.k ?? 1) * f)).toFixed(2);
 }
 export const vazio = (r: No) => !r.t.trim() && !r.s && !r.f.length;
@@ -68,7 +70,7 @@ export function arranjar(raiz: No, medir: Medir): Caixa[] {
   por(fazer(raiz, null, 0, COR_CENTRO, "d"), 0, 0); return todas;
 }
 export function limites(cs0: Caixa[], folga = 14, setas: Seta[] = []) {
-  const cs: Pick<Caixa, "x" | "y" | "w" | "h">[] = [...cs0, ...setas.flatMap((s) => { const q = curvaDaSeta(cs0, s); return q ? [{ x: q.mx, y: q.my, w: 0, h: 0 }] : []; })];
+  const cs: Pick<Caixa, "x" | "y" | "w" | "h">[] = [...cs0, ...setas.flatMap((s) => { const q = curvaDaSeta(cs0, s); return q ? q.pts.map(([x, y]) => ({ x, y, w: 0, h: 0 })) : []; })];
   const x0 = Math.min(...cs.map((c) => c.x - c.w / 2)) - folga, y0 = Math.min(...cs.map((c) => c.y - c.h / 2)) - folga;
   return { x0, y0, w: Math.max(...cs.map((c) => c.x + c.w / 2)) + folga - x0, h: Math.max(...cs.map((c) => c.y + c.h / 2)) + folga - y0 };
 }
@@ -77,20 +79,25 @@ export function limites(cs0: Caixa[], folga = 14, setas: Seta[] = []) {
 export function folha(cs: Caixa[], setas: Seta[] = []) { const l = limites(cs, 14, setas), g = 64, x0 = Math.floor(l.x0 / g) * g, y0 = Math.floor(l.y0 / g) * g; return { x0, y0, w: Math.ceil((l.x0 + l.w) / g) * g - x0, h: Math.ceil((l.y0 + l.h) / g) * g - y0 }; }
 /** A ideia sob o ponto (x, y) do desenho. */
 export const ideiaEm = (cs: Caixa[], x: number, y: number, folga = 5) => [...cs].reverse().find((q) => Math.abs(x - q.x) < q.w / 2 + folga && Math.abs(y - q.y) < q.h / 2 + folga) ?? null;
-/** Curva da seta: sai da borda de uma ideia e chega na borda da outra, com uma leve barriga. (mx, my): o meio dela. */
-export function curvaDaSeta(cs: Caixa[], s: Seta) {
-  const a = cs.find((c) => c.no.id === s.de), b = cs.find((c) => c.no.id === s.para); return a && b ? curvaEntre(a, b) : null;
+const gomos = (w: number, h: number) => Math.max(8, Math.min(16, Math.round((w + h) / 34)));
+/** O balão como bloco para a seta: na nuvem, a borda de verdade fica entre os gomos (a seta nasce colada nela). u: quanto vale um ponto do desenho. */
+export function blocoDe(c: Pick<Caixa, "x" | "y" | "w" | "h"> & { no: Pick<No, "b"> }, u = 1): Bloco {
+  if (c.no.b !== "nuvem") return { x: c.x, y: c.y, w: c.w, h: c.h }; const r = gomos(c.w / u, c.h / u) % 4; return { x: c.x, y: c.y, w: c.w * 0.9, h: c.h * (r === 0 ? 0.9 : r === 2 ? 1 : 0.94) };
 }
-type Lugar = Pick<Caixa, "x" | "y" | "w" | "h"> & { no: Pick<No, "b"> };
-/** u: quanto vale um ponto do desenho nestas medidas (na parede, metros). */
-export function curvaEntre(a: Lugar, b: Lugar, u = 1) {
-  const d = Math.hypot(b.x - a.x, b.y - a.y) || 1, cx = (a.x + b.x) / 2 - ((b.y - a.y) / d) * d * 0.22, cy = (a.y + b.y) / 2 + ((b.x - a.x) / d) * d * 0.22;
-  const borda = (c: Lugar, folga: number) => { const x = cx - c.x, y = cy - c.y, a = Math.abs(x) / (c.w / 2 + folga), b = Math.abs(y) / (c.h / 2 + folga), k = Math.min(1, 1 / Math.max(1e-6, c.no.b === "losango" ? a + b : c.no.b === "nuvem" ? Math.hypot(a, b) : Math.max(a, b))); return [c.x + x * k, c.y + y * k]; };
-  const [x0, y0] = borda(a, 3 * u), [x1, y1] = borda(b, 6 * u); return { x0, y0, cx, cy, x1, y1, mx: (x0 + 2 * cx + x1) / 4, my: (y0 + 2 * cy + y1) / 4 };
+const rotas = new Map<string, Ponto[]>();
+/** O caminho entre dois balões, contornando os outros (guarda os últimos: escrever e olhar não refazem a conta). */
+export function curvaEntre(a: Bloco, b: Bloco, blocos: Bloco[] = [], u = 1, limite?: Limite) {
+  const v = (n: number) => Math.round((n / u) * 2), chave = [a, b, ...blocos].map((c) => `${v(c.x)},${v(c.y)},${v(c.w)},${v(c.h)}`).join("|") + `;${u}${limite ? [limite.x0, limite.x1, limite.y0, limite.y1].map(v) : ""}`;
+  let pts = rotas.get(chave); if (!pts) { if (rotas.size > 200) rotas.clear(); rotas.set(chave, (pts = rotaDaSeta(a, b, blocos, u, limite))); }
+  const m = pts[Math.floor(pts.length / 2)], f = pts[pts.length - 1], q = aparar(pts, 13 * u).slice(-1)[0]; return { pts, x0: pts[0][0], y0: pts[0][1], x1: f[0], y1: f[1], mx: m[0], my: m[1], ang: Math.atan2(f[1] - q[1], f[0] - q[0]) };
+}
+/** Caminho da seta entre duas ideias do mesmo mapa. */
+export function curvaDaSeta(cs: Caixa[], s: Seta) {
+  const a = cs.find((c) => c.no.id === s.de), b = cs.find((c) => c.no.id === s.para); return a && b ? curvaEntre(blocoDe(a), blocoDe(b), cs.filter((c) => c !== a && c !== b)) : null;
 }
 /** A seta sob o ponto (x, y). */
 export const setaEm = (cs: Caixa[], setas: Seta[], x: number, y: number, folga = 9) => setas.find((s) => { const q = curvaDaSeta(cs, s); if (!q) return false;
-  for (let i = 0; i <= 40; i++) { const t = i / 40, u = 1 - t; if (Math.hypot(u * u * q.x0 + 2 * u * t * q.cx + t * t * q.x1 - x, u * u * q.y0 + 2 * u * t * q.cy + t * t * q.y1 - y) < folga) return true; } return false; }) ?? null;
+  return q.pts.some((p, i) => { if (!i) return false; const o = q.pts[i - 1], dx = p[0] - o[0], dy = p[1] - o[1], k = Math.min(1, Math.max(0, ((x - o[0]) * dx + (y - o[1]) * dy) / (dx * dx + dy * dy || 1))); return Math.hypot(o[0] + dx * k - x, o[1] + dy * k - y) < folga; }); }) ?? null;
 // cursor: cada quebra de linha (espaço ou Enter) gasta uma letra do texto
 const inicioDaLinha = (c: Caixa, i: number) => c.linhas.slice(0, i).reduce((s, l) => s + l.length + 1, 0);
 const topoDaLinha = (c: Caixa, i: number) => c.y + (i - Math.max(1, c.linhas.length) / 2) * c.tam * LINHA;
@@ -114,7 +121,7 @@ export const corDoTexto = (c: Caixa) => (c.no.b === "livre" ? (c.nivel ? c.cor :
 export function contornoDoBalao(cx: CanvasRenderingContext2D, c: Pick<Caixa, "x" | "y" | "w" | "h" | "nivel"> & { no: Pick<No, "b"> }, folga = 0) {
   const w = c.w + 2 * folga, h = c.h + 2 * folga, x = c.x - w / 2, y = c.y - h / 2, canto = c.nivel === 0 ? 20 : c.nivel === 1 ? 12 : 9; cx.beginPath();
   if (c.no.b === "losango") { cx.moveTo(c.x, y); cx.lineTo(x + w, c.y); cx.lineTo(c.x, y + h); cx.lineTo(x, c.y); cx.closePath(); }
-  else if (c.no.b === "nuvem") { const n = Math.max(8, Math.min(16, Math.round((w + h) / 34))), p = (i: number, k: number) => [c.x + (Math.cos((i / n) * Math.PI * 2) * w * k) / 2, c.y + (Math.sin((i / n) * Math.PI * 2) * h * k) / 2]; // gomos em volta
+  else if (c.no.b === "nuvem") { const n = gomos(w, h), p = (i: number, k: number) => [c.x + (Math.cos((i / n) * Math.PI * 2) * w * k) / 2, c.y + (Math.sin((i / n) * Math.PI * 2) * h * k) / 2]; // gomos em volta
     cx.moveTo(...(p(0, 0.9) as [number, number])); for (let i = 0; i < n; i++) cx.quadraticCurveTo(...(p(i + 0.5, 1.16) as [number, number]), ...(p(i + 1, 0.9) as [number, number])); cx.closePath(); }
   else if (c.no.b === "fala") { const r = Math.min(canto, h / 2), q = x + Math.min(w * 0.3, 40); cx.moveTo(x + r, y); cx.arcTo(x + w, y, x + w, y + h, r); cx.arcTo(x + w, y + h, x, y + h, r); cx.lineTo(q + 9, y + h); cx.lineTo(q - 8, y + h + 12); cx.lineTo(q - 7, y + h); cx.arcTo(x, y + h, x, y, r); cx.arcTo(x, y, x + w, y, r); cx.closePath(); }
   else cx.roundRect(x, y, w, h, c.no.b === "redondo" ? h / 2 : Math.min(canto, c.h * 0.3) + folga);
@@ -135,8 +142,8 @@ export function desenhar(cx: CanvasRenderingContext2D, cs: Caixa[], figuras: Map
     if (f) { const a = alcaDe(c); cx.beginPath(); cx.arc(a.x, a.y, a.r, 0, Math.PI * 2); cx.fillStyle = "#fffdf8"; cx.fill(); cx.strokeStyle = "#b8975e"; cx.lineWidth = 3; cx.stroke(); cx.fillStyle = cor; }
     if (f?.cursor && f.a === f.b) for (const q of marcasDoTexto(c, f.a, f.b, medirNaTela)) cx.fillRect(q.x - 1, q.y + 1, 2, q.h - 2); const a = c.tam * LINHA; c.linhas.forEach((l, i) => cx.fillText(l, c.x + c.tx, c.y + (i - (c.linhas.length - 1) / 2) * a + 1));
   }
-  for (const s of setas) { const q = curvaDaSeta(cs, s); if (!q) continue; const ang = Math.atan2(q.y1 - q.cy, q.x1 - q.cx), cor = s.cor ?? COR_CENTRO, P = 13;
-    const linha = () => { cx.beginPath(); cx.moveTo(q.x0, q.y0); cx.quadraticCurveTo(q.cx, q.cy, q.x1 - Math.cos(ang) * P * 0.7, q.y1 - Math.sin(ang) * P * 0.7); cx.stroke(); };
+  for (const s of setas) { const q = curvaDaSeta(cs, s); if (!q) continue; const ang = q.ang, cor = s.cor ?? COR_CENTRO, P = Math.min(13, tamanhoDoFio(q.pts) * 0.6), fio = aparar(q.pts, P * 0.7);
+    const linha = () => { cx.beginPath(); cx.lineJoin = "round"; fio.forEach(([x, y], i) => (i ? cx.lineTo(x, y) : cx.moveTo(x, y))); cx.stroke(); };
     if (foco?.seta === s.id) { cx.strokeStyle = "rgba(184,151,94,0.75)"; cx.lineWidth = 11; linha(); }
     cx.strokeStyle = cor; cx.lineWidth = 3; linha(); cx.fillStyle = cor; cx.beginPath(); cx.moveTo(q.x1, q.y1); for (const l of [-0.45, 0.45]) cx.lineTo(q.x1 - Math.cos(ang + l) * P, q.y1 - Math.sin(ang + l) * P); cx.closePath(); cx.fill(); }
 }
