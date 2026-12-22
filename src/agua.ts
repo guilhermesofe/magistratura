@@ -4,7 +4,7 @@ import * as THREE from "three";
 
 export type Jato = { x: number; z: number; alto: number; /** cai a esta distância (x, z); sem isso, sobe reto */ ate?: [number, number] };
 export type Agua =
-  | { t: "tanque"; x: number; z: number; w: number; d: number; /** altura da borda */ h: number; /** em cima de quê */ y?: number; jatos?: Jato[]; /** onde caem as bicas dos leões */ gotas?: [number, number][]; livre?: boolean }
+  | { t: "tanque"; x: number; z: number; w: number; d: number; /** altura da borda */ h: number; /** em cima de quê */ y?: number; jatos?: Jato[]; /** onde caem as bicas dos leões */ gotas?: [number, number][]; livre?: boolean; /** quadrado sem água no meio (canteiro da árvore): lado */ vao?: number }
   | { t: "taca"; x: number; z: number; R: number };
 const BORDA = 0.2, G = 9.8;
 export const NIVEL = 0.05; // a água fica 5 cm abaixo da borda
@@ -23,7 +23,7 @@ const noFundo = (L: number, C: number, d: number, folga: number, alto: number, n
 export function aguasDaSala(est: string, L: number, C: number): Agua[] {
   const m = -C / 2;
   switch (est) {
-    case "sanca": return [{ t: "tanque", x: 0, z: m, w: 3.4, d: 3.4, h: 0.2, jatos: [[-1, -1], [1, -1], [-1, 1], [1, 1]].map(([a, b]) => ({ x: a * 1.33, z: b * 1.33, alto: 0.55 })) }]; // em volta do canteiro da árvore
+    case "sanca": return [{ t: "tanque", x: 0, z: m, w: 3.4, d: 3.4, h: 0.2, vao: 2.1, jatos: [[-1, -1], [1, -1], [-1, 1], [1, 1]].map(([a, b]) => ({ x: a * 1.33, z: b * 1.33, alto: 0.55 })) }]; // em volta do canteiro da árvore
     case "claraboia": return noEixo(C, 2.2, retos(3, 1.1));
     case "lisa": return [{ t: "taca", x: 0, z: m, R: 1.45 }];
     case "pilares": return noEixo(C, 2.4, cruzados(5, 1.15));
@@ -51,34 +51,35 @@ export function aguasDaSala(est: string, L: number, C: number): Agua[] {
 export const blocosDaAgua = (as: Agua[]): [number, number, number, number][] => as.flatMap((a) => (a.t === "taca" ? [[a.x, a.z, a.R * 0.9, a.R * 0.9]] : a.livre ? [] : [[a.x, a.z, a.w / 2, a.d / 2]]) as [number, number, number, number][]);
 
 /** Um quadro da animação no ponto p (1 = um ladrilho, espelhado para emendar): inclinação em x e z, altura. quadros: quantos por segundo. */
-const animacao = (quadros: number) => `uniform sampler2D viva; uniform float t;
+const animacao = (quadros: number) => `
+#define MAR_FUNDO vec3(0.035, 0.085, 0.17)
+#define MAR_CRISTA vec3(0.10, 0.22, 0.32)
+uniform sampler2D viva; uniform float t;
 vec3 quadro(vec2 m, float f){ return texture2D(viva, (vec2(mod(f, 12.0), floor(f / 12.0)) * 34.0 + 1.0 + m * 32.0) / vec2(408.0, 272.0)).rgb * 2.0 - 1.0; }
 vec3 aguaViva(vec2 p){ vec2 q = mod(p, 2.0), m = 1.0 - abs(q - 1.0); float f = mod(t * ${quadros.toFixed(1)}, 96.0), a = floor(f); vec3 v = mix(quadro(m, a), quadro(m, mod(a + 1.0, 96.0)), f - a); v.xy *= (1.0 - 2.0 * step(1.0, q)) * smoothstep(0.0, 0.07, m) * smoothstep(0.0, 0.07, 1.0 - m); return v; } // na emenda a onda fica plana: sem dobra
 `;
 const quadros = (nome: string) => { const x = new THREE.Texture(); x.userData.url = `/galerias/salas/civica/${nome}.png`; x.flipY = false; x.generateMipmaps = false; x.minFilter = THREE.LinearFilter; return x; };
 const FIM = "\n#include <tonemapping_fragment>\n#include <colorspace_fragment>\n}";
-export function materiaisDaAgua(fundo: THREE.Texture, noite: boolean) {
+export function materiaisDaAgua(noite: boolean) {
   const ondas = new THREE.Texture(); ondas.userData.url = "/galerias/salas/civica/ondas.jpg"; ondas.wrapS = ondas.wrapT = THREE.RepeatWrapping; ondas.anisotropy = 4;
   const viva = quadros("agua-viva"), ANIMACAO = animacao(24);
   const tempo = { value: 0 }, com = <T extends THREE.Material>(m: T, tx: Record<string, THREE.Texture>) => Object.assign(m, tx); // as fotos penduradas no material são baixadas com as outras da sala
   const superficie = (gotas: THREE.Vector3[]) => com(new THREE.ShaderMaterial({
-    uniforms: { t: tempo, viva: { value: viva }, ondas: { value: ondas }, fundo: { value: fundo }, gotas: { value: Array.from({ length: 12 }, (_, i) => gotas[i] ?? new THREE.Vector3(0, 0, 0)) }, noite: { value: noite ? 1 : 0 } },
+    uniforms: { t: tempo, viva: { value: viva }, ondas: { value: ondas }, gotas: { value: Array.from({ length: 12 }, (_, i) => gotas[i] ?? new THREE.Vector3(0, 0, 0)) }, noite: { value: noite ? 1 : 0 } },
     vertexShader: ANIMACAO + "varying vec3 vW; varying vec2 vL; void main(){ vL = position.xz; vec4 w = modelMatrix * vec4(position, 1.0); w.y += aguaViva(w.xz / 1.7).z * 0.03; vW = w.xyz; gl_Position = projectionMatrix * viewMatrix * w; }",
-    fragmentShader: ANIMACAO + `uniform float noite; uniform sampler2D ondas, fundo; uniform vec3 gotas[12]; varying vec3 vW; varying vec2 vL;
+    fragmentShader: ANIMACAO + `uniform float noite; uniform sampler2D ondas; uniform vec3 gotas[12]; varying vec3 vW; varying vec2 vL;
 void main(){
   vec3 a = texture2D(ondas, vW.xz * 0.36 + t * vec2(0.020, 0.013)).rgb, b = texture2D(ondas, vW.zx * 0.27 - t * vec2(0.015, 0.022)).rgb;
   vec3 viva1 = aguaViva(vW.xz / 1.7);
   vec2 n = (a.xy + b.yx - 1.0) * 0.11 + viva1.xy * 0.24;
   for (int i = 0; i < 12; i++) { if (gotas[i].z <= 0.0) continue; vec2 d = vL - gotas[i].xy; float r = length(d) + 1e-4; n += d / r * cos(r * 30.0 - t * 9.0) * exp(-r * 2.6) * gotas[i].z * 0.22; } // anéis onde a água cai
   vec3 N = normalize(vec3(-n.x, 1.0, -n.y)), V = normalize(cameraPosition - vW);
-  vec3 pedra = texture2D(fundo, (vW.xz + n * 0.28 - V.xz / max(V.y, 0.25) * 0.10) / 2.4).rgb;
-  float rede = exp(-abs(a.z + b.z - 1.0 + viva1.z * 0.25) * 11.0) + 0.5 * exp(-abs(a.z - b.z + viva1.x * 0.2) * 15.0); // luz dançando no fundo
-  vec3 cor = mix(pedra * vec3(0.26, 0.60, 0.68), vec3(0.05, 0.34, 0.44), 0.42) + rede * vec3(0.13, 0.19, 0.18);
-  cor = mix(cor, vec3(0.010, 0.030, 0.050) + rede * vec3(0.03, 0.09, 0.12), noite);
-  vec3 R = reflect(-V, N); float F = 0.03 + 0.75 * pow(1.0 - max(dot(N, V), 0.0), 4.0);
-  vec3 sala = mix(mix(vec3(0.72, 0.68, 0.60), vec3(0.86, 0.82, 0.74), smoothstep(0.0, 0.7, R.y)), mix(vec3(0.05, 0.03, 0.02), vec3(0.03, 0.05, 0.14), smoothstep(0.1, 0.6, R.y)), noite);
+  float rede = exp(-abs(a.z + b.z - 1.0 + viva1.z * 0.25) * 11.0), crista = clamp(viva1.z * 0.5 + (a.z + b.z - 1.0) * 1.2, 0.0, 1.0);
+  vec3 cor = mix(MAR_FUNDO, MAR_CRISTA, crista) + rede * vec3(0.012, 0.035, 0.055); // o azul do mar da sala 20, em todas as salas
+  vec3 R = reflect(-V, N); float F = 0.04 + 0.96 * pow(1.0 - max(dot(N, V), 0.0), 5.0); F = clamp(F * 0.8 + (smoothstep(0.012, 0.0, abs(a.x + b.y - 1.0 + viva1.x * 0.35) - 0.03) * 0.16 + smoothstep(0.30, 0.42, n.x + n.y) * 0.25) * (0.35 + 0.65 * crista), 0.0, 0.75); // riscos claros nas dobras das ondas
+  vec3 sala = mix(mix(vec3(0.74, 0.72, 0.80), vec3(0.42, 0.56, 0.84), smoothstep(0.05, 0.6, R.y)), mix(vec3(0.05, 0.03, 0.02), vec3(0.05, 0.09, 0.22), smoothstep(0.1, 0.6, R.y)), noite);
   float brilho = pow(max(dot(R, normalize(vec3(0.35, 0.8, -0.45))), 0.0), 160.0) + pow(max(dot(R, normalize(vec3(-0.5, 0.55, -0.6))), 0.0), 220.0);
-  gl_FragColor = vec4(mix(cor, sala, F) + brilho * vec3(1.0, 0.93, 0.8) * 0.9, 1.0);${FIM}` }), { ondas, fundo, viva });
+  gl_FragColor = vec4(mix(cor, sala, F) + brilho * vec3(1.0, 0.93, 0.8) * 0.9, 1.0);${FIM}` }), { ondas, viva });
   // água caindo: véu com os fios das próprias ondas, correndo no sentido da queda (uv.y = metros caídos; uv.x = metros em volta)
   const queda = com(new THREE.ShaderMaterial({ transparent: true, depthWrite: false, side: THREE.DoubleSide, uniforms: { t: tempo, ondas: { value: ondas }, noite: { value: noite ? 1 : 0 } },
     vertexShader: "varying vec2 vU; varying vec3 vN, vV; void main(){ vU = uv; vN = normalize(normalMatrix * normal); vec4 p = modelViewMatrix * vec4(position, 1.0); vV = normalize(-p.xyz); gl_Position = projectionMatrix * p; }",
@@ -86,14 +87,14 @@ void main(){
 void main(){
   float a = texture2D(ondas, vec2(vU.x * 1.7, vU.y * 0.22 - t * 0.55)).b, b = texture2D(ondas, vec2(vU.x * 3.1 + 0.37, vU.y * 0.35 - t * 0.8)).b;
   float fio = smoothstep(0.42, 0.72, a * 0.6 + b * 0.4), lado = 1.0 - abs(dot(normalize(vN), vV));
-  vec3 cor = mix(vec3(0.42, 0.68, 0.74), vec3(0.97, 1.0, 1.0), fio);
+  vec3 cor = mix(vec3(0.22, 0.40, 0.62), vec3(0.93, 0.96, 1.0), fio);
   gl_FragColor = vec4(cor * mix(1.0, 0.75, noite), 0.24 + 0.46 * fio + 0.28 * lado * lado);${FIM}` }), { ondas });
   // gotas: cada uma repete o seu voo (sobe, cai e recomeça)
   const gotas = new THREE.ShaderMaterial({ transparent: true, depthWrite: false, uniforms: { t: tempo, noite: { value: noite ? 1 : 0 } },
     vertexShader: `attribute vec4 voo; attribute float fase; uniform float t; varying float vA;
 void main(){ float T = voo.w, s = fract(t / T + fase) * T; vec3 p = position + voo.xyz * s; p.y -= ${(G / 2).toFixed(2)} * s * s; vA = 1.0 - 0.45 * s / T;
   vec4 v = modelViewMatrix * vec4(p, 1.0); gl_PointSize = clamp((9.0 + 9.0 * fract(fase * 37.0)) / -v.z, 1.0, 14.0); gl_Position = projectionMatrix * v; }`,
-    fragmentShader: `uniform float noite; varying float vA; void main(){ vec2 q = gl_PointCoord - 0.5; float r = length(q); if (r > 0.5) discard; vec3 c = mix(vec3(0.45, 0.70, 0.76), vec3(1.0), smoothstep(0.35, 0.0, length(q + vec2(0.1, 0.12)))); gl_FragColor = vec4(c * mix(1.0, 0.8, noite), vA * 0.8 * smoothstep(0.5, 0.3, r));${FIM}` });
+    fragmentShader: `uniform float noite; varying float vA; void main(){ vec2 q = gl_PointCoord - 0.5; float r = length(q); if (r > 0.5) discard; vec3 c = mix(vec3(0.28, 0.46, 0.68), vec3(1.0), smoothstep(0.35, 0.0, length(q + vec2(0.1, 0.12)))); gl_FragColor = vec4(c * mix(1.0, 0.8, noite), vA * 0.8 * smoothstep(0.5, 0.3, r));${FIM}` });
   return { tempo, superficie, queda, gotas };
 }
 /** MAR da sala 20: em cima, o céu da foto 360°; do horizonte para baixo, mar de verdade, com as ondas do modelo "Water Export"
@@ -113,7 +114,7 @@ void main(){
     vec2 n = a.xy * 0.30 * exp(-s / 90.0) + b.yx * 0.22 * exp(-s / 32.0) + c.xy * 0.22 * exp(-s / 330.0);
     vec3 N = normalize(vec3(-n.x, 1.0, -n.y)), R = reflect(d, N); R.y = abs(R.y) + 0.012;
     float F = 0.04 + 0.96 * pow(1.0 - max(dot(-d, N), 0.0), 5.0), crista = max(a.z * 0.6 + b.z * 0.4, 0.0) * exp(-s / 60.0);
-    vec3 fundo = mix(vec3(0.035, 0.085, 0.17), vec3(0.10, 0.22, 0.32), crista);
+    vec3 fundo = mix(MAR_FUNDO, MAR_CRISTA, crista);
     cor = mix(fundo, ceu(normalize(R), 2.0), clamp(F, 0.0, 0.92));
     cor = mix(ceu(vec3(d.x, 0.012, d.z), 1.0), cor, smoothstep(0.0, 0.02, -d.y)); // bruma no horizonte
   }
@@ -153,7 +154,10 @@ export function montarAgua(sala: THREE.Object3D, a: Agua, m: MateriaisDaAgua, pe
     for (const s of [-1, 1]) { caixa(w, h, B, 0, h / 2, s * (d / 2 - B / 2)); caixa(B, h, d - 2 * B, s * (w / 2 - B / 2), h / 2, 0);
       caixa(w - 2 * B, 0.012, 0.015, 0, h - 0.004, s * (d / 2 - B), filete); caixa(0.015, 0.012, d - 2 * B, s * (w / 2 - B), h - 0.004, 0, filete); }
     const cai = [...js.map((j) => new THREE.Vector3(j.ate?.[0] ?? j.x, j.ate?.[1] ?? j.z, 0.35 + 0.25 * Math.min(1, j.alto))), ...(a.gotas ?? []).map(([x, z]) => new THREE.Vector3(x, z, 0.7))];
-    const s = new THREE.Mesh(new THREE.PlaneGeometry(w - 2 * B, d - 2 * B, Math.ceil(w * 7), Math.ceil(d * 7)).rotateX(-Math.PI / 2), m.superficie(cai)); s.position.y = y; g.add(s); js.forEach((j) => jorrar(j, y));
+    const plano = new THREE.PlaneGeometry(w - 2 * B, d - 2 * B, Math.ceil(w * 7), Math.ceil(d * 7)).rotateX(-Math.PI / 2);
+    if (a.vao) { const q = plano.getAttribute("position"), ix = plano.getIndex()!, r = a.vao / 2, dentro = (k: number) => Math.abs(q.getX(k)) < r && Math.abs(q.getZ(k)) < r, l: number[] = [];
+      for (let k = 0; k < ix.count; k += 3) { const t = [ix.getX(k), ix.getX(k + 1), ix.getX(k + 2)]; if (!t.every(dentro)) l.push(...t); } plano.setIndex(l); }
+    const s = new THREE.Mesh(plano, m.superficie(cai)); s.position.y = y; g.add(s); js.forEach((j) => jorrar(j, y));
   } else { // fonte de duas taças, de mármore torneado
     const R = a.R, torno = (p: [number, number][]) => { const t = new THREE.Mesh(new THREE.LatheGeometry(p.map(([r, y]) => new THREE.Vector2(r, y)), 64), pedra); t.castShadow = t.receiveShadow = true; g.add(t); };
     const disco = (r: number, y: number, gs: THREE.Vector3[]) => { const s = new THREE.Mesh(new THREE.RingGeometry(0, r, 64, 8).rotateX(-Math.PI / 2), m.superficie(gs)); s.position.y = y; g.add(s); };

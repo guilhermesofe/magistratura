@@ -18,7 +18,7 @@ export function pedra(map: THREE.Texture, cor: number, luz: number, op: THREE.Me
 }
 export function materiaisCivicos() {
   const travertino = foto("travertino"), marmore = foto("marmore"), arenito = foto("arenito"), noce = foto("noce"); // fotos enviadas pelo usuário (scripts/pedra-civica.py)
-  return { marmore, parede: pedra(travertino, 0xfffaf2, 0.5), arenito: pedra(arenito, 0xf8f1e6, 0.36), liso: new THREE.MeshStandardMaterial({ color: 0xf1e9db, roughness: 0.55, emissive: 0x7d7566 }), claro: pedra(marmore, 0xffffff, 0.45), noite: pedra(noce, 0xb8aca0, 0.1), agua: materiaisDaAgua(marmore, false), aguaNoite: materiaisDaAgua(noce, true),
+  return { marmore, parede: pedra(travertino, 0xfffaf2, 0.5), arenito: pedra(arenito, 0xf8f1e6, 0.36), liso: new THREE.MeshStandardMaterial({ color: 0xf1e9db, roughness: 0.55, emissive: 0x7d7566 }), claro: pedra(marmore, 0xffffff, 0.45), noite: pedra(noce, 0xb8aca0, 0.1), agua: materiaisDaAgua(false), aguaNoite: materiaisDaAgua(true),
     latao: new THREE.MeshStandardMaterial({ color: 0xb08d57, roughness: 0.42, metalness: 0.3, emissive: 0x6e5429 }) };
 }
 /** LEÃO de mármore (medalhão, enviado pelo usuário): 1 m de diâmetro, de frente para +z, costas em z = 0. Carregado uma vez só. */
