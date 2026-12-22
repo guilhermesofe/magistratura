@@ -1,6 +1,6 @@
 import * as THREE from "three";
 import { expect, it } from "vitest";
-import { comSeta, curvaDaSeta, setaEm, acharNo, arranjar, arrumado, comFilho, folha, ideiaEm, letraEm, marcasDoTexto, mudarNo, novoNo, paiDe, semNo, vazio, type Caixa, type No } from "./mapaMental";
+import { comTamanho, comSeta, curvaDaSeta, setaEm, acharNo, arranjar, arrumado, comFilho, folha, ideiaEm, letraEm, marcasDoTexto, mudarNo, novoNo, paiDe, semNo, vazio, type Caixa, type No } from "./mapaMental";
 import { acharParede, medidasDoPapel, naTrilha, papelNaParede, pontoDaTrilha, trilhaDaParede } from "./mapaNaParede";
 const medir = (t: string) => t.length * 8;
 const no = (id: string, t = id): No => ({ ...novoNo(t), id });
@@ -57,4 +57,11 @@ it("seta para outro mapa: guarda o mapa de chegada e acha o ponto na parede (e s
   const s = new THREE.Group(), f = new THREE.Mesh(new THREE.BoxGeometry(16, 4, 0.1), mat()); f.position.set(0, 2, -4.05); s.add(f); chaoTeto(s); const t = trilhaDaParede(s, new THREE.Vector3(0, 1.8, -4), new THREE.Vector3(0, 0, 1), new Set());
   for (const [x, y] of [[2.03, 0.4], [-3.5, -0.6]]) { const p = pontoDaTrilha(t, x, y), q = naTrilha(t, p)!; expect(q.s).toBeCloseTo(x, 2); expect(q.y).toBeCloseTo(y, 2); }
   expect(naTrilha(t, new THREE.Vector3(3, 1.8, 0))).toBeNull();
+});
+it("diminuir uma ideia: balão e letra encolhem juntos, com as mesmas linhas; as outras não mudam", () => {
+  const medir = (t: string, f: string) => t.length * 0.5 * parseFloat(f.split(" ")[1]); // a letra menor ocupa menos
+  const r = comFilho(no("r", "Tema"), "r", no("a", "autonomia patrimonial da sociedade perante os sócios e terceiros")), m = comTamanho(comTamanho(r, "a", -1), "a", -1), c = (q: No) => arranjar(q, medir).find((k) => k.no.id === "a")!;
+  expect(m.f[0].k).toBe(0.7); expect(c(m).linhas).toEqual(c(r).linhas); expect(c(m).w / c(r).w).toBeCloseTo(0.7, 1); expect(c(m).h / c(r).h).toBeCloseTo(0.7, 1); expect(c(m).tam / c(r).tam).toBeCloseTo(0.7, 5); expect(arranjar(m, medir)[0].w).toBe(arranjar(r, medir)[0].w);
+  expect(comTamanho(comTamanho(m, "a", 1), "a", 1).f[0]).not.toHaveProperty("k"); let z = r; for (let i = 0; i < 20; i++) z = comTamanho(z, "a", -1); expect(z.f[0].k).toBe(0.5);
+  const q = marcasDoTexto(c(m), 12, 12, medir)[0]; expect(letraEm(c(m), q.x, q.y + q.h / 2, medir)).toBe(12);
 });

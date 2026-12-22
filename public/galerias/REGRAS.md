@@ -283,3 +283,4 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - SEM TRAVAR (22/12): mudar de sala nunca refaz a galeria; só a sala atual e as vizinhas ficam acesas; tudo é preparado antes de aparecer (nada de preparar na hora de virar).
 - MAPA MENTAL (22/12): ao abrir ou editar, a câmera NÃO chega perto nem sai do lugar. Só vira a cabeça, o mínimo, se a ideia que está sendo escrita sair da vista. Aproximar é só pela roda do mouse ou andando.
 - MAPA MENTAL (22/12): a seta pode ligar ideias de mapas DIFERENTES da mesma sala. Na mesma parede ela corre pela parede; em paredes diferentes sai por cima da ideia e atravessa perto do teto (nunca na altura do rosto). Acompanha os dois mapas.
+- MAPA MENTAL (22/12): cada ideia tem o seu tamanho (botões A menor e A maior): balão, letra e adesivo mudam JUNTOS, na mesma proporção, só naquela ideia. O − e + de baixo mudam o mapa todo.

@@ -1,7 +1,7 @@
 // Escrever o mapa mental NA PRÓPRIA PAREDE (a apostila continua ao lado). Aqui ficam o texto, o teclado e os botões; quem desenha é a galeria.
 import { useCallback, useEffect, useLayoutEffect, useRef, useState, type MutableRefObject } from "react";
-import { Check, CornerDownRight, MessageCircle, MoveUpRight, ListTree, Minus, Move, Plus, Sticker, Trash2, Undo2, Wand2, X } from "lucide-react";
-import { acharNo, adesivosDoMapa, arrumado, comFilho, comSeta, contornoDoBalao, CORES_RAMO, fonteDe, fontesDoMapa, letraEm, medirNaTela, mudarNo, novoNo, paiDe, semNo, type Caixa, type Balao, type Foco, type MapaMental, type No, type Seta } from "../mapaMental";
+import { AArrowDown, AArrowUp, Check, CornerDownRight, MessageCircle, MoveUpRight, ListTree, Minus, Move, Plus, Sticker, Trash2, Undo2, Wand2, X } from "lucide-react";
+import { acharNo, adesivosDoMapa, arrumado, comFilho, comSeta, comTamanho, contornoDoBalao, CORES_RAMO, fonteDe, fontesDoMapa, letraEm, medirNaTela, mudarNo, novoNo, TAMANHOS, paiDe, semNo, type Caixa, type Balao, type Foco, type MapaMental, type No, type Seta } from "../mapaMental";
 import { figurasDoMapa } from "../mapaNaParede";
 import { PainelAdesivos } from "./PainelAdesivos";
 
@@ -87,13 +87,15 @@ export function EditorDoMapa({ sala, mapa, setaInicial, parede, mao, onSalvar, o
           if (e.key === "Tab") { e.preventDefault(); if (!e.shiftKey) ramo(); else { const p = paiDe(m.raiz, sel); if (p) setSel(p.id); } } else if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); irmao(); }
           else if (setaSel && (e.key === "Delete" || e.key === "Backspace")) { e.preventDefault(); apagar(); }
           else if (e.key === "Backspace" && !no.t && !centro) { e.preventDefault(); apagar(); } }}
-        className="absolute left-1/2 top-1/2 h-24 resize-none overflow-hidden opacity-0" style={{ font: fonteDe(nivel), width: nivel ? 238 : 308, padding: 0, border: 0 }} />
+        className="absolute left-1/2 top-1/2 h-24 resize-none overflow-hidden opacity-0" style={{ font: fonteDe(nivel, no.k), width: (nivel ? 230 : 300) * (no.k ?? 1) + 8, padding: 0, border: 0 }} />
       <div className={`${barra} absolute left-2 right-2 top-2 mx-auto w-fit justify-center`} onMouseDown={segura}>
         <button className={bot} onClick={ramo} title="Cria uma ideia dentro desta (Tab)"><CornerDownRight size={15} />Ramo</button>
         <button className={bot} onClick={irmao} disabled={centro} title="Cria uma ideia ao lado desta (Enter)"><ListTree size={15} />Ao lado</button>{risco}
         {CORES_RAMO.map((q) => <button key={q} onClick={() => (setaSel ? mudarSetas(setas.map((s) => (s.id === setaSel ? { ...s, cor: q } : s))) : mudar(mudarNo(m.raiz, no.id, (n) => ({ ...n, cor: q }))))} disabled={centro && !setaSel} title={setaSel ? "Cor da seta" : "Cor do ramo"} className={`mx-[3px] h-4 w-4 rounded-full disabled:opacity-25 ${(setaSel ? setas.find((s) => s.id === setaSel)?.cor : !centro && corAtual) === q ? "ring-2 ring-[#2b2520] ring-offset-1" : ""}`} style={{ background: q }} />)}{risco}
         <div className="relative"><button className={bot} onClick={() => { setBaloes(!baloes); setLigando(false); }} aria-pressed={baloes} title="Formato do balão desta ideia"><MessageCircle size={15} />Balão</button>
           {baloes && <div className="absolute left-0 top-full z-10 mt-2 grid w-[212px] grid-cols-3 gap-1 rounded-lg border border-black/10 bg-[#fffbf3] p-1.5 shadow-lg">{BALOES.map(([b, nome]) => <button key={nome} onClick={() => { mudar(mudarNo(m.raiz, no.id, ({ b: _b, ...n }) => (b ? { ...n, b } : n))); setBaloes(false); }} className={`flex flex-col items-center rounded px-1 py-1 text-[11px] hover:bg-black/8 ${no.b === b ? "bg-black/8 font-semibold" : ""}`}><Miniatura b={b} />{nome}</button>)}</div>}</div>
+        <button className={bot} onClick={() => mudar(comTamanho(m.raiz, no.id, -1))} disabled={!!setaSel || (no.k ?? 1) <= TAMANHOS[0]} title="Diminuir esta ideia (balão e letra)"><AArrowDown size={17} /></button>
+        <button className={bot} onClick={() => mudar(comTamanho(m.raiz, no.id, 1))} disabled={!!setaSel || (no.k ?? 1) >= TAMANHOS[TAMANHOS.length - 1]} title="Aumentar esta ideia (balão e letra)"><AArrowUp size={17} /></button>
         <button className={`${bot} ${ligando ? "bg-[#2b2520] text-white hover:bg-[#2b2520]" : ""}`} onClick={() => { setLigando(!ligando); setBaloes(false); setSetaSel(null); }} aria-pressed={ligando} title="Puxar uma seta desta ideia até outra, deste mapa ou de outro"><MoveUpRight size={15} />Seta</button>
         <button className={bot} onClick={() => setPainel(!painel)} aria-pressed={painel} title="Colocar um adesivo nesta ideia"><Sticker size={15} />Adesivo</button>
         {no.s && <button className={bot} onClick={() => mudar(mudarNo(m.raiz, no.id, ({ s: _s, ...n }) => n))} title="Tirar o adesivo desta ideia"><X size={14} />tirar</button>}{risco}
@@ -105,7 +107,7 @@ export function EditorDoMapa({ sala, mapa, setaInicial, parede, mao, onSalvar, o
       <div className="absolute bottom-2 left-2 right-2 flex flex-wrap items-center justify-between gap-1">
         <p className="rounded bg-black/45 px-2 py-1 text-[11.5px] text-white/90">{ligando ? "Agora clique na ideia onde a seta termina (pode ser de outro mapa) · Esc cancela" : setaSel ? "Seta escolhida: troque a cor ou apague (Delete)" : "Tab: dentro · Enter: ao lado · arraste uma ideia para mover · Esc: terminar"}</p>
         <div className={barra} onMouseDown={segura}>
-          <button className={bot} onClick={() => tamanho(1 / 1.2)} title="Mapa menor"><Minus size={14} /></button><button className={bot} onClick={() => tamanho(1.2)} title="Mapa maior"><Plus size={14} /></button>
+          <span className="px-1 text-[12px] text-black/55">Mapa todo:</span><button className={bot} onClick={() => tamanho(1 / 1.2)} title="Mapa menor"><Minus size={14} /></button><button className={bot} onClick={() => tamanho(1.2)} title="Mapa maior"><Plus size={14} /></button>
           <button className={bot} onClick={() => { gravar(); onMover(m); }} title="Levar o mapa para outra parede"><Move size={14} />mudar de lugar</button>
           <button className={`${bot} hover:text-[#a33]`} onClick={() => { if (confirm("Apagar este mapa mental inteiro?")) { salvo.current = atual.current; onApagar(); } }} title="Apagar o mapa inteiro"><Trash2 size={14} />apagar mapa</button>
         </div>
