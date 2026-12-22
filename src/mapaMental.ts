@@ -12,6 +12,8 @@ export const CORES_RAMO = ["#c0392b", "#1f5fa8", "#1f7a4d", "#d35400", "#7d3c98"
 const COR_CENTRO = "#2b2520", FONTE = '"Newsreader Variable", Georgia, serif', LINHA = 1.25;
 export const novoId = () => `${Date.now().toString(36)}${Math.random().toString(36).slice(2, 7)}`;
 export const novoNo = (t = ""): No => ({ id: novoId(), t, f: [] });
+/** Ideia criada pelo usuário: já nasce com colchete para o que vier dentro (padrão pedido em 22/12; linhas curvas são opção). */
+export const novaIdeia = (): No => ({ ...novoNo(), c: 1 });
 
 // ——— mudanças na árvore (sempre devolvem uma árvore nova) ———
 export const acharNo = (r: No, id: string): No | null => { if (r.id === id) return r; for (const f of r.f) { const a = acharNo(f, id); if (a) return a; } return null; };

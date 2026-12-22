@@ -288,7 +288,7 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - MAPA MENTAL (22/12): depois de arrastar um mapa aparece "Desfazer: voltar o mapa ao lugar". Com o mapa aberto, Ctrl+Z também desfaz a mudança de lugar.
 - MAPA MENTAL (22/12): a ideia escolhida mostra uma bolinha no canto do balão; puxar para dentro diminui, para fora aumenta (balão, letra e adesivo juntos, de 0,2 a 2 vezes). Os botões "Menor" e "Maior" fazem o mesmo.
 - MAPA MENTAL (22/12): a seta sai colada do meio de um lado do balão, chega reta no meio de um lado do outro e DESVIA de todos os balões e obras da parede (na mesma parede). Nunca passa por cima de texto; ida e volta não ficam uma em cima da outra.
-- MAPA MENTAL (22/12): botão "Colchete": as ideias de dentro da ideia escolhida ficam abraçadas por um colchete, no lugar das linhas curvas. Clicar de novo volta às linhas. Acompanha tudo sozinho.
+- MAPA MENTAL (22/12): COLCHETE É O PADRÃO: toda ideia nova abraça o que está dentro com um colchete, e as ideias continuam em balões. O botão "Linhas" troca o colchete da ideia escolhida por linhas curvas; "Colchete" volta. Ideias que já existiam não mudam. Acompanha tudo sozinho.
 - MAPA MENTAL (22/12): apagar uma caixa NÃO muda o resto do mapa: as outras ficam onde estavam. Uma ideia criada depois entra no vazio mais perto. Só a varinha "Arrumar" reorganiza tudo.
 - TELA (22/12): apostila | galeria | quadro (Vade Mecum, G7…) em três partes, de saída iguais. O usuário muda os tamanhos arrastando as barras na própria tela; cada barra só mexe nas duas partes vizinhas; o tamanho fica guardado. Andar para outra sala não fecha os quadros.
 - EMPRESARIAL, sala 1 (22/12): SEM a mureta baixa do fundo. Não pôr de volta, mesmo aparecendo no render de referência.

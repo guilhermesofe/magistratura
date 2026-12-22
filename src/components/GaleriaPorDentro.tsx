@@ -14,7 +14,7 @@ import { arrumarQuadros } from "../lugarDosQuadros";
 import { Destaque } from "./Destaque";
 import { pintarDestaque } from "../contorno";
 import { Network } from "lucide-react";
-import { adesivosDoMapa, ESCALA_INICIAL, fontesDoMapa, ideiaEm, naAlca, setaEm, novoId, novoNo, vazio, type Caixa, type MapaMental, type MapasPorSala } from "../mapaMental";
+import { adesivosDoMapa, ESCALA_INICIAL, fontesDoMapa, ideiaEm, naAlca, setaEm, novoId, novaIdeia, vazio, type Caixa, type MapaMental, type MapasPorSala } from "../mapaMental";
 import { acharParede, descartarSeta, figurasDoMapa, setaEntreMapas, frenteDe, PapelDoMapa } from "../mapaNaParede";
 import { EditorDoMapa, type MaoDoMapa, type ParedeDoMapa } from "./EditorDoMapa";
 import { colarNaPeca, type Adesivo, type AdesivosPorObra } from "../adesivos";
@@ -1221,7 +1221,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         if (h) for (let o: THREE.Object3D | null = h.obj; o && i < 0; o = o.parent) i = salas.findIndex((s) => s.g === o);
         if (!h || i < 0) { setAviso("Aí não dá: clique numa parede livre."); return; }
         const l = pontoNaSala(salas[i].g, h.ponto, h.n);
-        const sala = chaveDaSala(lista.current[i]), mapa: MapaMental = mk === "novo" ? { id: novoId(), ...l, m: ESCALA_INICIAL, raiz: novoNo() } : { ...mk, ...l };
+        const sala = chaveDaSala(lista.current[i]), mapa: MapaMental = mk === "novo" ? { id: novoId(), ...l, m: ESCALA_INICIAL, raiz: novaIdeia() } : { ...mk, ...l };
         setMarcando(null); if (mk === "novo") setMapaAberto({ sala, mapa, novo: true }); else mapaCb.current?.(sala, mapa.id, mapa); return;
       }
       if (afixarRef.current) { // prende o número no ponto clicado da peça (só a peça conta: vitrine e pedestal não)
