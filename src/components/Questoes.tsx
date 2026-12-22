@@ -4,6 +4,7 @@ import { BookOpen, Check, FileUp, X } from "lucide-react";
 import { importarQuestoes, listarQuestoes, questoesDasAulas, responderQuestao, type Questao } from "../db";
 import type { PedidoQuestoes } from "./AgendaDia";
 import BateriaEnam from "./BateriaEnam";
+import UmaPorVez from "./UmaPorVez";
 
 /** Aba de questões comentadas: importar o pacote e resolver por matéria e prova. */
 export default function Questoes({ onErro, pedido }: { onErro: (e: string) => void; pedido?: PedidoQuestoes | null }) {
@@ -15,9 +16,10 @@ export default function Questoes({ onErro, pedido }: { onErro: (e: string) => vo
   const [lista, setLista] = useState<Questao[]>([]);
   const [materia, setMateria] = useState("");
   const [prova, setProva] = useState("");
-  const [so, setSo] = useState<"todas" | "novas" | "erradas">("todas");
+  const [so, setSo] = useState<"todas" | "novas" | "erradas">("novas");
   const [tema, setTema] = useState("");
   const [aviso, setAviso] = useState("");
+  const [naBateria, setNaBateria] = useState(false); // com a bateria (ou as da aula) aberta, a lista comum some: uma questão na tela
   const [importando, setImportando] = useState(false);
 
   const carregar = () => listarQuestoes().then(setLista).catch((e) => onErro(String(e)));
@@ -77,15 +79,15 @@ export default function Questoes({ onErro, pedido }: { onErro: (e: string) => vo
                 {a.lista.length ? (a.daAula ? "Questões ligadas a esta aula (inéditas ou que você errou)." : "Questões da matéria sobre o tema desta aula.")
                   : "Nenhuma questão pendente sobre o tema desta aula."}
               </p>
-              <div className="flex flex-col gap-4">{a.lista.map((q) => <CartaoQuestao key={q.id} q={q} />)}</div>
+              <UmaPorVez lista={a.lista} />
             </div>
           ))}
         </section>
       )}
-      {lista.length > 0 && <BateriaEnam lista={lista} onFim={carregar} iniciarCom={pedido?.tipo === "bateria" ? pedido.n : undefined} />}
+      {lista.length > 0 && <BateriaEnam lista={lista} onFim={carregar} onAtiva={setNaBateria} iniciarCom={pedido?.tipo === "bateria" ? pedido.n : undefined} />}
       {lista.length === 0 ? (
         <p className="mt-10 text-[14px] text-ink-3">Nenhuma questão ainda. Importe o arquivo <b>prumo-questoes.json</b>.</p>
-      ) : (
+      ) : !naBateria && !dasAulas?.some((a) => a.lista.length) && (
         <>
           <div className="mt-6 flex flex-wrap gap-2">
             <select id="q-materia" value={materia} onChange={(e) => { setMateria(e.target.value); setTema(""); }} className={sel}>
@@ -109,9 +111,8 @@ export default function Questoes({ onErro, pedido }: { onErro: (e: string) => vo
             </select>
             <span className="self-center text-[12.5px] text-ink-3">{visiveis.length} questões</span>
           </div>
-          <div className="mt-5 flex flex-col gap-4">
-            {visiveis.slice(0, 30).map((q) => <CartaoQuestao key={q.id} q={q} onRespondida={carregar} />)}
-            {visiveis.length > 30 && <p className="text-[12.5px] text-ink-3">Mostrando 30 de {visiveis.length}. Use os filtros.</p>}
+          <div className="mt-5">
+            <UmaPorVez key={[materia, tema, prova, so].join("|")} lista={visiveis} onRespondida={carregar} />
           </div>
         </>
       )}

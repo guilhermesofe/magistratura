@@ -4,11 +4,11 @@ import { casaPendente, TAREFAS_CASA, type Pendente } from "./casa";
 
 const ler = async (k: string): Promise<Record<string, string>> => { try { return JSON.parse((await lerPreferencia(k)) ?? "{}") ?? {}; } catch { return {}; } };
 
-export interface CasaDoDia extends Pendente { feito: boolean }
+export interface CasaDoDia extends Pendente { feito: boolean; ultima?: string }
 /** Pendentes de hoje + as já feitas hoje (marcadas), na ordem do plano. */
 export async function casaDoDia(hoje: string): Promise<CasaDoDia[]> {
   const [feitas, adiadas] = await Promise.all([ler("casa.feitas"), ler("casa.adiadas")]);
-  const pend = casaPendente(hoje, feitas, adiadas).map((p) => ({ ...p, feito: false }));
+  const pend = casaPendente(hoje, feitas, adiadas).map((p) => ({ ...p, feito: false, ultima: feitas[p.id] }));
   const hojeFeitas = TAREFAS_CASA.filter((t) => feitas[t.id] === hoje).map((t) => ({ id: t.id, titulo: t.titulo, turno: t.turno, desde: hoje, feito: true }));
   const ordem = new Map(TAREFAS_CASA.map((t, i) => [t.id, i]));
   return [...pend, ...hojeFeitas].sort((a, b) => ordem.get(a.id)! - ordem.get(b.id)!);

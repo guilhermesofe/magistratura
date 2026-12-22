@@ -19,9 +19,7 @@ const TRI = { t: "primeiroSabado", meses: [0, 3, 6, 9] } as const;
 /** O plano da casa (escolhido pelo usuário em 07/12). */
 export const TAREFAS_CASA: TarefaCasa[] = [
   // Todo dia — manhã, com o café
-  { id: "jimmy-sujeira", titulo: "Jimmy: limpar a sujeira", turno: "noite", regra: DIARIA },
-  { id: "jimmy-agua", titulo: "Jimmy: trocar a água", turno: "noite", regra: DIARIA },
-  { id: "jimmy-racao", titulo: "Jimmy: pôr a ração", turno: "noite", regra: DIARIA },
+  { id: "jimmy-racao", titulo: "Jimmy: ração, água e limpar a sujeira", turno: "noite", regra: DIARIA },
   { id: "cama", titulo: "Arrumar a cama", turno: "noite", regra: DIARIA },
   { id: "janelas", titulo: "Abrir as janelas para arejar", turno: "noite", regra: DIARIA },
   // Todo dia — almoço
@@ -127,4 +125,29 @@ export function casaPendente(hoje: string, feitas: Record<string, string>, adiad
 /** Tudo num horário só: depois do trabalho, às 20h (todos os dias). */
 export function horaDoTurno(_turno: Turno, _data: string): { rotulo: string; hora: string } {
   return { rotulo: "Depois do trabalho", hora: "20:00" };
+}
+
+/** Quantas tarefas da casa aparecem por dia (o resto fica guardado em "Ver todas"). */
+export const POR_DIA = 3;
+/** Todo dia, sem rodízio: o Jimmy precisa comer. */
+const FIXA = "jimmy-racao";
+const DIARIAS = new Set(TAREFAS_CASA.filter((t) => t.regra.t === "diaria").map((t) => t.id));
+
+/**
+ * As 3 de hoje: o Jimmy, uma diária (a que está há mais tempo sem fazer) e uma da semana ou do mês (a mais atrasada).
+ * As feitas hoje ocupam a vaga delas: marcar não puxa outra. "Não fiz" troca por outra.
+ */
+export function tresDeHoje<T extends { id: string; desde: string; feito: boolean; ultima?: string }>(lista: T[]): T[] {
+  const pend = lista.filter((t) => !t.feito), feitas = lista.filter((t) => t.feito);
+  const fixa = pend.filter((t) => t.id === FIXA);
+  const eDiaria = (t: T) => DIARIAS.has(t.id) && t.id !== FIXA;
+  const diarias = pend.filter(eDiaria).sort((a, b) => (a.ultima ?? "").localeCompare(b.ultima ?? ""));
+  const outras = pend.filter((t) => !DIARIAS.has(t.id)).sort((a, b) => a.desde.localeCompare(b.desde));
+  const vez = [
+    ...(feitas.some(eDiaria) ? [] : diarias.splice(0, 1)),
+    ...(feitas.some((t) => !DIARIAS.has(t.id)) ? [] : outras.splice(0, 1)),
+  ];
+  const vagas = Math.max(POR_DIA - feitas.length, fixa.length);
+  const escolhidas = new Set([...fixa, ...vez, ...outras, ...diarias].slice(0, vagas).map((t) => t.id));
+  return lista.filter((t) => t.feito || escolhidas.has(t.id));
 }

@@ -46,8 +46,6 @@ const ABAS = [
   { id: "questoes", rotulo: "Questões comentadas", Icone: ListChecks },
   { id: "sites", rotulo: "Configurações (logins)", Icone: Globe },
 ] as const;
-// Questões (G7) não fica no menu: abre pelo botão "Ir" da Meta do Dia.
-const NO_G7 = new Set<string>(["questoes"]);
 
 export interface Painel {
   fila: ItemFila[];
@@ -61,7 +59,6 @@ export default function App() {
   // aba lembrada de uma tela que não existe mais: volta para o agora
   const aba: Aba = (["dia", "vida", "hoje", "biblioteca", "sites", "questoes"] as string[]).includes(abaGuardada) ? abaGuardada : "hoje";
   const [menu, setMenu] = useState(false); // modo guiado: o menu fica escondido
-  const abas = ABAS.filter(({ id }) => !NO_G7.has(id));
   const [painel, setPainel] = useState<Painel>({ fila: [], agendadas: 0, concluidos: 0, carga: [] });
   const [materias, setMaterias] = useState<Materia[]>([]);
   const [erro, setErro] = useState<string | null>(null);
@@ -145,7 +142,7 @@ export default function App() {
         </div>
 
         <nav className="mt-9 flex flex-col gap-0.5">
-          {abas.map(({ id, rotulo, Icone }) => (
+          {ABAS.map(({ id, rotulo, Icone }) => (
             <button
               key={id}
               onClick={() => { setAba(id); setPedidoQuestoes(null); setMenu(false); }}
@@ -207,7 +204,7 @@ export default function App() {
           </div>
           {/* Navegação compacta para janelas estreitas */}
           <nav className={`${menu ? "flex" : "hidden"} gap-1 px-6 pb-2 md:hidden`}>
-            {abas.map(({ id, rotulo }) => (
+            {ABAS.map(({ id, rotulo }) => (
               <button
                 key={id}
                 onClick={() => { setAba(id); setPedidoQuestoes(null); setMenu(false); }}

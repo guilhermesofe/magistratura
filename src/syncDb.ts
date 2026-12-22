@@ -6,6 +6,7 @@ import { dataLocal } from "./sm2";
 import { somarDias } from "./vida";
 import { anotarEntrada, compromissosDe, concluirTarefa, contasAbertas, tarefasAbertas } from "./vidaDb";
 import { reais } from "./vida";
+import { tresDeHoje } from "./casa";
 import { adiarCasa, casaDoDia, marcarCasa } from "./casaDb";
 import { linkValido, novidadesDoCelular, semNumeroDaAula, type Acao, type ArquivoSync, type ResumoPc } from "./sync";
 
@@ -24,7 +25,7 @@ async function resumo(recebidos: string[], feitasRecebidas: number[]): Promise<R
   const cartoes = await (await db()).select<{ id: number; frente: string; verso: string; materia: string; aula: number | null }[]>(
     `SELECT c.id, c.frente, c.verso, m.nome AS materia, i.aula FROM cartoes c JOIN itens i ON i.id = c.item_id JOIN materias m ON m.id = i.materia_id
       ORDER BY (c.erros - c.acertos) DESC, c.ultima IS NOT NULL, c.ultima, c.id LIMIT 40`).catch(() => []);
-  const casa = await casaDoDia(hoje).catch(() => []);
+  const casa = tresDeHoje(await casaDoDia(hoje).catch(() => [])); // o celular mostra só as 3 do dia
   const contas = (await contasAbertas().catch(() => [])).filter((c) => c.vencimento <= somarDias(hoje, 14));
   return {
     data: hoje,

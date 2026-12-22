@@ -181,6 +181,9 @@ export async function lerMetaFoco(): Promise<number> {
 
 export async function salvarTrabalho(t: Trabalho | null) {
   await salvarPreferencia("vida.trabalho", t ? JSON.stringify(t) : null);
+  // A rotina do Dia a dia acompanha: um horário só
+  if (t) await (await db()).execute("UPDATE vida_rotina SET hora = $1, titulo = $2 WHERE titulo LIKE 'Trabalho na Prefeitura%' AND ativo = 1",
+    [t.inicio, `Trabalho na Prefeitura (até ${t.fim.replace(":", "h").replace("h00", "h")})`]);
 }
 export async function salvarHoraParar(h: string) {
   await salvarPreferencia("vida.parar", h);

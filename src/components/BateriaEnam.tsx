@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { ArrowLeft, Target, Timer } from "lucide-react";
 import type { Questao } from "../db";
 import { PESO_ENAM } from "../agenda";
-import { CartaoQuestao } from "./Questoes";
+import UmaPorVez from "./UmaPorVez";
 
 /**
  * Monta uma bateria nas proporções do ENAM (80 questões: Const 16, Civil/PC/Penal 12, Adm 10,
@@ -22,12 +22,14 @@ export function montarBateria(lista: Questao[], total: number): Questao[] {
   return sel.map((q) => ({ q, r: Math.random() })).sort((a, b) => a.r - b.r).map((x) => x.q);
 }
 
-export default function BateriaEnam({ lista, onFim, iniciarCom }: { lista: Questao[]; onFim: () => void; iniciarCom?: number }) {
+export default function BateriaEnam({ lista, onFim, onAtiva, iniciarCom }: { lista: Questao[]; onFim: () => void; onAtiva?: (ativa: boolean) => void; iniciarCom?: number }) {
   const [bateria, setBateria] = useState<Questao[] | null>(null);
   const [respostas, setRespostas] = useState<Record<number, boolean>>({});
   const [inicio, setInicio] = useState(0);
   const [agora, setAgora] = useState(Date.now());
   useEffect(() => { if (!bateria) return; const t = setInterval(() => setAgora(Date.now()), 1000); return () => clearInterval(t); }, [bateria]);
+
+  useEffect(() => { onAtiva?.(!!bateria); }, [bateria]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const feitas = Object.keys(respostas).length;
   const acertos = Object.values(respostas).filter(Boolean).length;
@@ -83,13 +85,8 @@ export default function BateriaEnam({ lista, onFim, iniciarCom }: { lista: Quest
           <p className="mt-2 text-[12px] text-ink-3">As que você errou voltam primeiro nas próximas baterias. Anote o porquê de cada erro no caderno da aula.</p>
         </div>
       )}
-      <div className="mt-4 flex flex-col gap-4">
-        {bateria.map((q, i) => (
-          <div key={q.id}>
-            <div className="mb-1 text-[12px] font-semibold text-ink-3">Questão {i + 1} de {bateria.length}</div>
-            <CartaoQuestao q={q} onResposta={(certo) => setRespostas((r) => ({ ...r, [q.id]: certo }))} />
-          </div>
-        ))}
+      <div className="mt-4">
+        <UmaPorVez key={inicio} lista={bateria} onResposta={(q, certo) => setRespostas((r) => ({ ...r, [q.id]: certo }))} />
       </div>
     </section>
   );

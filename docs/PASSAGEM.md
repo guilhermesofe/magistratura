@@ -529,3 +529,7 @@ Uso pessoal de estudo.
 - (22/12) Setas ← →: ouvidas na janela inteira por GaleriaPorDentro (lados); só trocam página quando não há galeria visível.
 - (22/12) Quadro do número: opacidade 15% fora do mouse (group-hover/group-focus-within em QuadroDoNumero.tsx).
 - (22/12) Cartela do título: acima do quadro (ou à esquerda, sem espaço); letra encolhe para caber (letraQueCabe).
+- (22/12) UM HORÁRIO SÓ (usuário: trabalho 13h–18h): migration 183 acerta `vida.trabalho` e a rotina do Dia a dia; `ordemDoMomento` recebe o expediente de Vida → Horários (EXPEDIENTE em ordens.ts é o padrão); salvar os horários em Vida atualiza a linha do trabalho na rotina. O celular (celular/src/rotina.ts) já estava em 13h–18h, mas não acompanha mudanças feitas em Vida.
+- (22/12) Questões comentadas de volta ao menu, uma por vez (UmaPorVez.tsx; também na bateria e nas da aula aberta na aba). Abre em "Não resolvidas".
+- (22/12) Casa hoje: 3 por dia (`tresDeHoje` em casa.ts): Jimmy (ração + água + sujeira numa tarefa só, id jimmy-racao), uma diária em rodízio e a semanal/mensal mais atrasada. "Ver todas" mostra o resto. O celular recebe só as 3.
+- (22/12) ACHADO, não corrigido: 663 das 743 questões têm gabarito B (dá para acertar sem ler). Ideia: embaralhar as alternativas na tela, cuidando dos comentários que citam letra.

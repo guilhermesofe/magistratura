@@ -122,7 +122,7 @@ export default function Vida({ onErro }: { onErro: (e: string) => void }) {
             : <button onClick={() => setEditComp({ data: hoje, duracao_min: 60, sair_antes_min: 0 })} className="mt-2 text-[12.5px] text-ink-3 underline hover:text-ink">+ Novo compromisso</button>}
         </Bloco>
 
-        <Bloco titulo="Horários" extra="usados no Dia a dia">
+        <Bloco titulo="Horários" extra="usados no Agora e no Dia a dia">
           <Horarios meta={meta} parar={parar} trab={trab} onSalvar={(m, p, t) => fazer(Promise.all([salvarMetaFoco(m), salvarHoraParar(p), salvarTrabalho(t)]), "Horários salvos.")} />
         </Bloco>
       </div>
@@ -185,8 +185,8 @@ function FormComp({ c, onSalvar, onCancelar }: { c: Partial<Compromisso>; onSalv
 function Horarios({ meta, parar, trab, onSalvar }: { meta: number; parar: string; trab: Trabalho | null; onSalvar: (m: number, p: string, t: Trabalho | null) => void }) {
   const [m, setM] = useState(String(meta));
   const [p, setP] = useState(parar);
-  const [ini, setIni] = useState(trab?.inicio ?? "12:00");
-  const [fim, setFim] = useState(trab?.fim ?? "16:00");
+  const [ini, setIni] = useState(trab?.inicio ?? "13:00");
+  const [fim, setFim] = useState(trab?.fim ?? "18:00");
   const [dias, setDias] = useState<number[]>(trab?.dias ?? [1, 2, 3, 4, 5]);
   const [tem, setTem] = useState(!!trab);
   useEffect(() => { setM(String(meta)); setP(parar); setTem(!!trab); if (trab) { setIni(trab.inicio); setFim(trab.fim); setDias(trab.dias); } }, [meta, parar, trab]);

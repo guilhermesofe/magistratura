@@ -11,6 +11,16 @@ describe("ordemDoMomento", () => {
     expect(ordemDoMomento(m(19, 30), 3, true).foco).toBe("revisoes");
     expect(ordemDoMomento(m(21, 30), 3, true).foco).toBe("galeria");
   });
+  it("o trabalho segue o horário de Vida", () => {
+    expect(ordemDoMomento(m(17, 40), 2, true)).toMatchObject({ foco: "trabalho", ate: "18h00" });
+    const outro = { inicio: m(12), fim: m(16), dias: [1, 2, 6] };
+    expect(ordemDoMomento(m(12, 30), 1, true, outro)).toMatchObject({ foco: "trabalho", ate: "16h00" });
+    expect(ordemDoMomento(m(17), 1, true, outro).foco).toBe("folga");
+    expect(ordemDoMomento(m(15), 3, true, outro).foco).toBe("folga");
+    expect(ordemDoMomento(m(15), 6, true, outro).foco).toBe("trabalho");
+    expect(ordemDoMomento(m(15), 2, true, null).foco).toBe("folga");
+    expect(ordemDoMomento(m(12), 2, true)).toMatchObject({ ordem: "Almoce.", ate: "13h00" });
+  });
   it("sábado: simulado à tarde e blocos à noite; domingo recupera", () => {
     expect(ordemDoMomento(m(15), 6, true).foco).toBe("simulado");
     expect(ordemDoMomento(m(18, 30), 6, true).foco).toBe("aula");

@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Check, ChevronDown, ChevronRight, Flame, Inbox, Plus, Trash2 } from "lucide-react";
 import { dataLocal } from "../sm2";
-import { horaDoTurno, type Turno } from "../casa";
+import { horaDoTurno, tresDeHoje, type Turno } from "../casa";
 import { adiarCasa, casaDoDia, marcarCasa, type CasaDoDia } from "../casaDb";
 import { sincronizar } from "../syncDb";
 import { diasAte, duracao, inicioDaSemana, interpretar, minutos, passosPara, reais, sequencia, somarDias, deIso, cabeNoDia, type Sugestao } from "../vida";
@@ -226,18 +226,21 @@ function NovoItem({ placeholder, onAdd }: { placeholder: string; onAdd: (t: stri
 
 const Vazio = ({ children }: { children: React.ReactNode }) => <p className="py-2 text-[13px] text-ink-3">{children}</p>;
 
-/** Casa hoje: tarefas por turno; o que não for feito passa para o dia seguinte. Marca e sincroniza com o celular na hora. */
+/** Casa hoje: 3 tarefas por dia (o resto em "Ver todas"); o que não for feito passa para o dia seguinte. Marca e sincroniza com o celular na hora. */
 export function CasaHoje({ hoje, onErro }: { hoje: string; onErro: (e: string) => void }) {
   const [lista, setLista] = useState<CasaDoDia[]>([]);
+  const [todas, setTodas] = useState(false);
   const carregar = () => casaDoDia(hoje).then(setLista).catch((e) => onErro(String(e)));
   useEffect(() => { carregar(); const t = setInterval(carregar, 30_000); return () => clearInterval(t); }, [hoje]);
   const fazer = (p: Promise<unknown>) => p.then(carregar).then(() => sincronizar().catch(() => {})).catch((e) => onErro(String(e)));
   const turnos: Turno[] = ["manha", "almoco", "noite"];
-  const feitas = lista.filter((t) => t.feito).length;
+  const tres = tresDeHoje(lista);
+  const mostra = todas ? lista : tres;
+  const feitas = tres.filter((t) => t.feito).length;
   return (
-    <Bloco titulo="Casa hoje" extra={`${feitas}/${lista.length}`}>
+    <Bloco titulo="Casa hoje" extra={`${feitas}/${tres.length}`}>
       {turnos.map((tu) => {
-        const itens = lista.filter((t) => t.turno === tu);
+        const itens = mostra.filter((t) => t.turno === tu);
         if (!itens.length) return null;
         const h = horaDoTurno(tu, hoje);
         return (
@@ -256,6 +259,10 @@ export function CasaHoje({ hoje, onErro }: { hoje: string; onErro: (e: string) =
           </div>
         );
       })}
+      {tres.length > 0 && feitas === tres.length && <p className="py-1 text-[13.5px] font-semibold text-brass">Casa pronta por hoje.</p>}
+      {lista.length > tres.length && (
+        <button onClick={() => setTodas(!todas)} className="mt-1 text-[12.5px] text-ink-3 underline hover:text-ink">{todas ? "Mostrar só as de hoje" : `Ver todas (${lista.length})`}</button>
+      )}
     </Bloco>
   );
 }
