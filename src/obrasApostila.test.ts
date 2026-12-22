@@ -1,3 +1,4 @@
+import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { cartoesDasObras, pavilhoesDaAula, MARCA_OBRA } from "./obrasApostila";
 
@@ -48,5 +49,21 @@ describe("corDaObra", () => {
     const cores = ["100", "200", "300", "400", "600", "700", "820", "900"].map((o) => corDaObra(`${g}#${o}`));
     expect(new Set(cores).size).toBe(cores.length);
     expect(corDaObra(`${g}#200`)).toBe(corDaObra(`${g}#200`));
+  });
+});
+
+describe("regra do usuário (22/12): número reinicia em cada obra, cor diferente da obra anterior", () => {
+  it("obra nova começa no 1, mesmo que a anterior já tenha números", () => {
+    const f = (n: number) => ({ n, p: [0, 0, 0] as [number, number, number], arquivo: "", pagina: 1, x: 0, y: 0 });
+    const fios: Record<string, ReturnType<typeof f>[]> = { "a#100": [f(1), f(2), f(3)] };
+    expect(proximoNumero(fios["a#100"])).toBe(4); expect(proximoNumero(fios["b#200"])).toBe(1);
+  });
+  it("nas obras de verdade, nenhuma repete a cor da anterior", () => {
+    const ler = (p: string) => JSON.parse(readFileSync(p, "utf8")); let anterior = "", quantas = 0;
+    for (const e of ler("public/galerias/obras-apostila.json") as { galeria: string; pavilhao: string }[]) {
+      const obras = new Set((ler(`public/${e.galeria}.obras.json`) as { id: string; pavilhao: string }[]).filter((o) => o.pavilhao === e.pavilhao).map((o) => o.id.split("-")[0]));
+      for (const o of obras) { const cor = corDaObra(`${e.galeria}#${o}`); expect(cor, `${e.galeria}#${o}`).not.toBe(anterior); anterior = cor; quantas++; }
+    }
+    expect(quantas).toBeGreaterThan(10);
   });
 });
