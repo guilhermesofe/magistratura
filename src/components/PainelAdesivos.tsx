@@ -4,7 +4,7 @@ import { X } from "lucide-react";
 import { bancoDeAdesivos, buscarAdesivos, figura, type ItemAdesivo } from "../adesivos";
 
 const LEVA = 80; // figuras por vez (o resto aparece ao rolar)
-export function PainelAdesivos({ onPegar, onFechar }: { onPegar: (x: ItemAdesivo, e: React.PointerEvent) => void; onFechar: () => void }) {
+export function PainelAdesivos({ onPegar, onFechar, dica = "Clique num adesivo e depois na obra (ou arraste até ela)." }: { dica?: string; onPegar: (x: ItemAdesivo, e: React.PointerEvent) => void; onFechar: () => void }) {
   const [itens, setItens] = useState<ItemAdesivo[] | null>(null), [erro, setErro] = useState(false);
   const [busca, setBusca] = useState(""), [cat, setCat] = useState("Dinheiro"), [qtd, setQtd] = useState(LEVA);
   useEffect(() => { let vivo = true; bancoDeAdesivos().then((l) => { if (vivo) setItens(l); }).catch(() => { if (vivo) setErro(true); }); return () => { vivo = false; }; }, []);
@@ -33,7 +33,7 @@ export function PainelAdesivos({ onPegar, onFechar }: { onPegar: (x: ItemAdesivo
         {erro && <p className="col-span-5 p-3 text-[13px]">Não consegui abrir os adesivos. Feche e abra este painel de novo.</p>}
         {itens && !lista.length && <p className="col-span-5 p-3 text-[13px]">Nada com esse nome. Tente outra palavra.</p>}
       </div>
-      <p className="border-t border-black/10 px-2.5 py-1.5 text-[11.5px] text-[#7a6f64]">Clique num adesivo e depois na obra (ou arraste até ela).</p>
+      <p className="border-t border-black/10 px-2.5 py-1.5 text-[11.5px] text-[#7a6f64]">{dica}</p>
     </div>
   );
 }

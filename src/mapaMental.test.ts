@@ -1,0 +1,35 @@
+import * as THREE from "three";
+import { expect, it } from "vitest";
+import { acharNo, arranjar, arrumado, comFilho, mudarNo, novoNo, paiDe, semNo, vazio, type Caixa, type No } from "./mapaMental";
+import { acharParede, papelNaParede } from "./mapaNaParede";
+const medir = (t: string) => t.length * 8;
+const no = (id: string, t = id): No => ({ ...novoNo(t), id });
+const encosta = (a: Caixa, b: Caixa) => Math.abs(a.x - b.x) < (a.w + b.w) / 2 - 1 && Math.abs(a.y - b.y) < (a.h + b.h) / 2 - 1;
+const grande = () => { let r = no("r", "Sociedade"); for (let i = 0; i < 7; i++) { r = comFilho(r, "r", no(`a${i}`, "Elemento do contrato de sociedade empresária número " + i)); for (let j = 0; j < 4; j++) { r = comFilho(r, `a${i}`, no(`a${i}b${j}`, "ideia de dentro")); r = comFilho(r, `a${i}b${j}`, no(`a${i}b${j}c`, "mais fundo, com um texto bem comprido para quebrar em várias linhas")); } } return r; };
+it("mapa grande: nenhuma ideia encosta na outra, e os ramos se dividem entre os dois lados", () => {
+  const cs = arranjar(grande(), medir); expect(cs.length).toBe(1 + 7 * 9); cs.forEach((a, i) => cs.slice(i + 1).forEach((b) => expect(encosta(a, b), `${a.no.id} × ${b.no.id}`).toBe(false)));
+  const l = cs.filter((c) => c.nivel === 1).map((c) => c.x < 0); expect(Math.abs(l.filter(Boolean).length - 3.5)).toBe(0.5); expect(new Set(cs.filter((c) => c.nivel === 1).map((c) => c.cor)).size).toBe(7);
+});
+it("ramo ao lado entra logo depois do irmão, do mesmo lado; apagar leva o que está dentro", () => {
+  let r = comFilho(comFilho(no("r"), "r", no("a")), "r", no("b")); r = comFilho(r, "r", no("c"), "a"); expect(r.f.map((f) => f.id)).toEqual(["a", "c", "b"]); expect(acharNo(r, "c")!.l).toBe(acharNo(r, "a")!.l);
+  r = comFilho(r, "a", no("x")); expect(paiDe(r, "x")!.id).toBe("a"); expect(acharNo(semNo(r, "a"), "x")).toBeNull(); expect(vazio(novoNo())).toBe(true);
+});
+it("arrastar uma ideia leva o ramo inteiro; arrumar desfaz", () => {
+  const r = comFilho(comFilho(comFilho(no("r"), "r", no("a")), "a", no("x")), "x", no("y")), m = mudarNo(r, "a", (n) => ({ ...n, dx: 50, dy: -30 })), p = (q: No, id: string) => { const c = arranjar(q, medir).find((k) => k.no.id === id)!; return [c.x, c.y]; };
+  for (const id of ["a", "x", "y"]) { expect(p(m, id)[0] - p(r, id)[0]).toBeCloseTo(50); expect(p(m, id)[1] - p(r, id)[1]).toBeCloseTo(-30); } expect(p(m, "r")).toEqual(p(r, "r")); expect(p(arrumado(m), "y")).toEqual(p(r, "y"));
+});
+const mat = () => new THREE.MeshStandardMaterial({ side: THREE.DoubleSide }), larguraReal = (g: THREE.BufferGeometry) => { const a = g.getAttribute("position"); let s = 0; for (let i = 2; i < a.count; i += 2) s += Math.hypot(a.getX(i) - a.getX(i - 2), a.getZ(i) - a.getZ(i - 2)); return s; };
+const chaoTeto = (s: THREE.Group) => { const t = new THREE.Mesh(new THREE.PlaneGeometry(30, 30), mat()); t.rotation.x = Math.PI / 2; t.position.y = 4; s.add(t); };
+it("parede curva: o papel acompanha a curva, sem esticar", () => {
+  const s = new THREE.Group(), c = new THREE.Mesh(new THREE.CylinderGeometry(4, 4, 4, 96, 1, true), mat()); c.position.y = 2; s.add(c); chaoTeto(s); s.updateMatrixWorld(true);
+  const h = acharParede(new THREE.Raycaster(new THREE.Vector3(0, 1.6, 0), new THREE.Vector3(0, 0, -1)), s, new Set())!; expect(h).toBeTruthy();
+  const { geo, k } = papelNaParede(s, h.ponto, h.n, 3, 1.5, new Set()); expect(k).toBe(1); expect(larguraReal(geo)).toBeCloseTo(3, 1);
+  const a = geo.getAttribute("position"); for (let i = 0; i < a.count; i++) { const r = Math.hypot(a.getX(i), a.getZ(i)); expect(r).toBeLessThan(4); expect(r).toBeGreaterThan(3.93); }
+});
+it("perto do canto e grande demais: escorrega para caber e encolhe por igual; chão não é parede", () => {
+  const s = new THREE.Group(), f = new THREE.Mesh(new THREE.BoxGeometry(6, 4, 0.1), mat()), l = new THREE.Mesh(new THREE.BoxGeometry(0.1, 4, 8), mat()), l2 = l.clone(), p = new THREE.Mesh(new THREE.BoxGeometry(6, 0.1, 8), mat()); f.position.set(0, 2, -4.05); l.position.set(-3.05, 2, 0); l2.position.set(3.05, 2, 0); p.position.y = -0.05; s.add(f, l, l2, p); chaoTeto(s); s.updateMatrixWorld(true);
+  const x = (w: number, h: number) => { const g = papelNaParede(s, new THREE.Vector3(-2.5, 1.6, -4), new THREE.Vector3(0, 0, 1), w, h, new Set()); g.geo.computeBoundingBox(); return { ...g, b: g.geo.boundingBox! }; };
+  const a = x(3, 1); expect(a.k).toBe(1); expect(a.b.min.x).toBeGreaterThan(-3); expect(a.b.max.x - a.b.min.x).toBeCloseTo(3, 1);
+  const g = x(12, 6); expect(g.k).toBeLessThan(0.5); expect(g.b.min.x).toBeGreaterThan(-3.01); expect(g.b.max.x).toBeLessThan(3.01); expect(g.b.max.y).toBeLessThan(4); expect(g.b.min.y).toBeGreaterThan(0);
+  expect(acharParede(new THREE.Raycaster(new THREE.Vector3(0, 1.6, 0), new THREE.Vector3(0, -1, 0)), s, new Set())).toBeNull();
+});

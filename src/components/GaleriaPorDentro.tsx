@@ -13,6 +13,10 @@ import { QuadroDoNumero } from "./QuadroDoNumero";
 import { arrumarQuadros } from "../lugarDosQuadros";
 import { Destaque } from "./Destaque";
 import { pintarDestaque } from "../contorno";
+import { Network } from "lucide-react";
+import { ESCALA_INICIAL, novoId, novoNo, vazio, type MapaMental, type MapasPorSala } from "../mapaMental";
+import { acharParede, descartarMapa, frenteDe, mapaNaSala } from "../mapaNaParede";
+import { EditorDoMapa } from "./EditorDoMapa";
 import { colarNaPeca, type Adesivo, type AdesivosPorObra } from "../adesivos";
 import { cartelaDoTitulo, descartarCartela } from "./TituloDaObra";
 import { vestirQuadro } from "../molduras";
@@ -43,6 +47,7 @@ const retangulo = (L: number, C: number): [number, number][] => { const p: [numb
   for (let k = 0; k < n; k++) p.push([-L / 2 + (L * k) / n, 0]); for (let k = 0; k < m; k++) p.push([L / 2, (-C * k) / m]);
   for (let k = 0; k < n; k++) p.push([L / 2 - (L * k) / n, -C]); for (let k = 0; k < m; k++) p.push([-L / 2, -C + (C * k) / m]); return p; };
 export interface SalaDaGaleria { id?: number; titulo: string; obras: ObraNoCorredor[]; atual?: boolean; estilo?: EstiloSala; arvore?: string }
+const chaveDaSala = (sa: SalaDaGaleria) => `sala:${sa.id ?? sa.titulo}`;
 /** Disciplinas com galeria ao lado da apostila. Cada disciplina tem a sua, personalizada, quando o usuário mandar:
  *  Constitucional (todas as aulas) e Empresarial (Intensivo I e II, uma sala por aula, na ordem). As outras ficam sem galeria. */
 export const temGaleria = (materia: string | null | undefined, curso?: string | null) =>
@@ -70,7 +75,7 @@ const DIV_VAO = 4; // divisória no meio da sala: largura do vão central (só u
 const PILAR = 0.35, PILAR_DA_PAREDE = 2.2; // pilares finos (m) e distância deles até a parede
 
 /** A galeria da matéria por dentro: cada sala é uma apostila do curso, na ordem; uma porta (só um vão) no fim de cada sala leva à seguinte. */
-export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfixar, onMudarNumero, onTirarNumero, onMoverNumero, focar, onEntrarSala, titulos, onTitulo, adesivos, onAdesivos }: {
+export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfixar, onMudarNumero, onTirarNumero, onMoverNumero, focar, onEntrarSala, titulos, onTitulo, adesivos, onAdesivos, mapas, onMapa }: {
   salas: SalaDaGaleria[];
   /** entrou (andando) na sala de outra aula: a apostila ao lado troca junto */
   onEntrarSala?: (sala: SalaDaGaleria) => void;
@@ -85,12 +90,20 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
   titulos?: Record<string, string>; onTitulo?: (chave: string, titulo: string) => void;
   /** adesivos colados pelo usuário em cada obra ("galeria#obra" → lista) */
   adesivos?: AdesivosPorObra; onAdesivos?: (chave: string, l: Adesivo[]) => void;
+  /** mapas mentais nas paredes (por sala); null apaga */
+  mapas?: MapasPorSala; onMapa?: (sala: string, id: string, mapa: MapaMental | null) => void;
 }) {
   const caixa = useRef<HTMLDivElement>(null);
   // uma sala por formato, sem repetir: aulas além dos formatos existentes esperam novos modelos de sala
   const lista = useRef(salasIn); lista.current = salasIn.slice(0, ESTILOS.length);
   const [aberta, setAberta] = useState<ObraNoCorredor | null>(null);
-  const pausada = useRef(false); pausada.current = !!aberta; // com a obra aberta em tela cheia, a galeria atrás não é redesenhada (mais leve)
+  // mapa mental: "novo" (ou o mapa que muda de lugar) espera o clique na parede; mapaAberto está no editor
+  const [mapaAberto, setMapaAberto] = useState<{ sala: string; mapa: MapaMental; novo?: boolean } | null>(null), [marcando, setMarcando] = useState<"novo" | MapaMental | null>(null), [aviso, setAviso] = useState("");
+  const marcandoRef = useRef(marcando); marcandoRef.current = marcando;
+  const mapasRef = useRef(mapas), mapaCb = useRef(onMapa), porMapas = useRef(() => {}); mapasRef.current = mapas; mapaCb.current = onMapa;
+  useEffect(() => { if (!mapaAberto) porMapas.current(); }, [mapas, mapaAberto]); // com o editor aberto, a parede espera
+  useEffect(() => { if (!marcando) { setAviso(""); return; } const t = (e: KeyboardEvent) => { if (e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation(); setMarcando(null); } }; window.addEventListener("keydown", t, true); return () => window.removeEventListener("keydown", t, true); }, [marcando]);
+  const pausada = useRef(false); pausada.current = !!aberta || !!mapaAberto; // com a obra aberta em tela cheia, a galeria atrás não é redesenhada (mais leve)
   const [, setCarregando] = useState<Record<number, { t: number; f: number }>>({}); // sala → obras: total e já chegadas
   const chaves = salasIn.map((sa) => (sa.atual ? "*" : "") + sa.obras.map((o) => `${o.galeria}#${o.obra}`).join("|")).join("||");
   // números presos nas obras: cada um com o seu quadro ao lado (posição atualizada a cada quadro do desenho)
@@ -997,9 +1010,21 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       });
     });
     }
+    // mapas mentais: um "papel" por mapa, colado na parede da sala dele; só refaz o que mudou
+    const papeis = new Map<string, { json: string; obj: THREE.Mesh | null }>(), soltos = new Set<THREE.Object3D>(alvos);
+    const semObras = () => { alvos.forEach((a) => soltos.add(a)); return soltos; };
+    const fazerMapas = () => {
+      const quer = new Map(salas.flatMap((sa, i) => (mapasRef.current?.[chaveDaSala(lista.current[i])] ?? []).map((m) => [m.id, { m, g: sa.g, json: `${i}${JSON.stringify(m)}` }] as const)));
+      for (const [id, p] of papeis) if (!quer.has(id)) { if (p.obj) descartarMapa(p.obj); papeis.delete(id); }
+      for (const [id, { m, g, json }] of quer) { const velho = papeis.get(id); if (velho?.json === json) continue;
+        const novo: { json: string; obj: THREE.Mesh | null } = { json, obj: velho?.obj ?? null }; papeis.set(id, novo);
+        mapaNaSala(g, m, semObras()).then((o) => { if (!vivo || papeis.get(id) !== novo) { descartarMapa(o); return; } if (novo.obj) descartarMapa(novo.obj); novo.obj = o; g.add(o); }).catch((e) => console.error("mapa mental", e)); }
+    };
+    porMapas.current = fazerMapas;
     // abre as salas até a da apostila aberta; as seguintes só abrem quando você chega na saída da última aberta
     const ate = Math.max(0, lista.current.findIndex((x) => x.atual));
     for (let i = 0; i <= ate; i++) abrirSala(i);
+    fazerMapas();
 
     // câmera em 1ª pessoa na entrada, olhando para o fundo da sala
     const cam = new THREE.PerspectiveCamera(62, 1, 0.05, 200);
@@ -1042,6 +1067,15 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       arr = null; if (!ini || Math.hypot(e.clientX - ini.x, e.clientY - ini.y) > 5) return;
       const b = r.domElement.getBoundingClientRect();
       ray.setFromCamera(new THREE.Vector2(((e.clientX - b.left) / b.width) * 2 - 1, -((e.clientY - b.top) / b.height) * 2 + 1), cam);
+      const mk = marcandoRef.current;
+      if (mk) { // escolher o lugar do mapa mental na parede
+        const h = acharParede(ray, cena, semObras()); let i = -1;
+        if (h) for (let o: THREE.Object3D | null = h.obj; o && i < 0; o = o.parent) i = salas.findIndex((s) => s.g === o);
+        if (!h || i < 0) { setAviso("Aí não dá: clique numa parede livre."); return; }
+        const q = salas[i].g, p = q.worldToLocal(h.ponto.clone()), n = h.n.clone().setY(0).normalize().transformDirection(q.matrixWorld.clone().invert()), v = (a: THREE.Vector3) => a.toArray().map((x) => +x.toFixed(3)) as [number, number, number];
+        const sala = chaveDaSala(lista.current[i]), mapa: MapaMental = mk === "novo" ? { id: novoId(), p: v(p), n: v(n), m: ESCALA_INICIAL, raiz: novoNo() } : { ...mk, p: v(p), n: v(n) };
+        setMarcando(null); if (mk === "novo") setMapaAberto({ sala, mapa, novo: true }); else mapaCb.current?.(sala, mapa.id, mapa); return;
+      }
       if (afixarRef.current) { // prende o número no ponto clicado da peça (só a peça conta: vitrine e pedestal não)
         const lista = [...grupos.entries()];
         const hit = ray.intersectObjects(lista.map(([, x]) => x.grupo), true)[0]; if (!hit) return;
@@ -1050,7 +1084,11 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         const l = dono[1].grupo.worldToLocal(hit.point.clone());
         afixarCb.current?.(dono[0], [l.x, l.y, l.z]); return;
       }
-      const ch = ray.intersectObjects(alvos, true)[0]?.object.userData.chave as string | undefined;
+      const hObra = ray.intersectObjects(alvos, true)[0], hMapa = ray.intersectObjects([...papeis.values()].flatMap((x) => (x.obj ? [x.obj] : [])), false)[0];
+      if (hMapa && (!hObra || hMapa.distance < hObra.distance) && !((frenteDe(ray, cena, semObras())?.dist ?? Infinity) < hMapa.distance - 0.05)) { // clicou num mapa (e não há parede na frente)
+        const id = hMapa.object.userData.mapa as string, a = Object.entries(mapasRef.current ?? {}).flatMap(([sala, l]) => l.filter((x) => x.id === id).map((mapa) => ({ sala, mapa })))[0]; if (a && mapaCb.current) { setMapaAberto(a); return; }
+      }
+      const ch = hObra?.object.userData.chave as string | undefined;
       const o = ch && lista.current.flatMap((sa) => sa.obras).find((x) => `${x.galeria}#${x.obra}` === ch);
       if (o) setAberta(o);
     };
@@ -1088,11 +1126,11 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       const ult = salas[salas.length - 1];
       if (ult && ult.pe !== null && salas.length < lista.current.length) {
         tmp.set(pos.x, 0, pos.z); ult.g.worldToLocal(tmp);
-        if (Math.abs(tmp.z - ult.pe) < PORTA_L / 2 && tmp.x < -ult.L / 2 + 0.3) abrirSala(salas.length);
+        if (Math.abs(tmp.z - ult.pe) < PORTA_L / 2 && tmp.x < -ult.L / 2 + 0.3) { abrirSala(salas.length); fazerMapas(); }
       }
       if (ult?.esc?.fundo && salas.length < lista.current.length) { // pisou na escada do fim: a sala seguinte começa a carregar
         tmp.set(pos.x, 0, pos.z); ult.g.worldToLocal(tmp);
-        if (Math.abs(tmp.x) < ESCADA.W / 2 && tmp.z < -ult.C + ESCADA.RUN * 0.8) abrirSala(salas.length);
+        if (Math.abs(tmp.x) < ESCADA.W / 2 && tmp.z < -ult.C + ESCADA.RUN * 0.8) { abrirSala(salas.length); fazerMapas(); }
       }
       for (let k = sumindo.length - 1; k >= 0; k--) { // o escuro do vão se desfaz em ~0,8 s
         const e = sumindo[k]; let op = 0;
@@ -1110,7 +1148,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       }
       cam.position.copy(pos); cam.rotation.set(pitch, yaw, 0, "YXZ");
       r.render(cena, cam);
-      r.domElement.style.cursor = afixarRef.current ? "crosshair" : "";
+      r.domElement.style.cursor = afixarRef.current || marcandoRef.current ? "crosshair" : "";
       // números presos nas obras (só os da sala onde você está e perto): o número no ponto da peça, o quadro ao lado
       cam.updateMatrixWorld();
       const w = el.clientWidth, hh = el.clientHeight;
@@ -1140,7 +1178,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     };
     pronto = true;
     passo();
-    return () => { window.removeEventListener("keydown", lados, true); window.removeEventListener("keyup", solta); window.removeEventListener("blur", soltou); vivo = false; cartelas.current.clear(); colagens.current.clear(); saiuEm = Date.now(); cancelAnimationFrame(quadro); ro.disconnect(); r.dispose(); r.domElement.remove(); window.removeEventListener("pointermove", narrasta); window.removeEventListener("pointerup", nsolta); };
+    return () => { window.removeEventListener("keydown", lados, true); window.removeEventListener("keyup", solta); window.removeEventListener("blur", soltou); vivo = false; cartelas.current.clear(); colagens.current.clear(); porMapas.current = () => {}; papeis.forEach((x) => x.obj && descartarMapa(x.obj)); saiuEm = Date.now(); cancelAnimationFrame(quadro); ro.disconnect(); r.dispose(); r.domElement.remove(); window.removeEventListener("pointermove", narrasta); window.removeEventListener("pointerup", nsolta); };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [chaves]);
 
@@ -1148,8 +1186,10 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     <div className="h-full w-full" data-galeria>
       <div ref={caixa} className="relative h-full w-full overflow-hidden rounded-lg">
         <div className="pointer-events-none absolute bottom-2 left-2 z-10 rounded bg-black/45 px-2 py-1 text-[11.5px] text-white/90">
-          {afixar ? "Clique no ponto da obra onde o número fica" : "Clique e arraste para olhar · W A S D ou setas para andar · clique numa obra para abrir"}
+          {marcando ? aviso || "Clique na parede onde o mapa mental vai ficar · Esc cancela" : afixar ? "Clique no ponto da obra onde o número fica" : "Clique e arraste para olhar · W A S D ou setas para andar · clique numa obra ou num mapa para abrir"}
         </div>
+        {onMapa && <button onClick={() => setMarcando(marcando ? null : "novo")} aria-pressed={!!marcando} title="Fazer um mapa mental na parede"
+          className={`absolute left-2 top-2 z-10 flex items-center gap-1.5 rounded px-2.5 py-1.5 text-[13px] ${marcando ? "bg-[#fffbf3] text-[#2b2520]" : "bg-black/45 text-white/90 hover:bg-black/65 hover:text-white"}`}><Network size={15} />{marcando ? "Cancelar" : "Mapa mental"}</button>}
         <Destaque ref={svg} />
         <div className="pointer-events-none absolute inset-0 z-20 overflow-hidden">
           {numeros.map((nn) => (
@@ -1164,6 +1204,10 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
           ))}
         </div>
       </div>
+      {mapaAberto && <EditorDoMapa key={mapaAberto.mapa.id} mapa={mapaAberto.mapa}
+        onSalvar={(m) => { if (mapaAberto.novo && vazio(m.raiz)) return; onMapa?.(mapaAberto.sala, m.id, m); }}
+        onFechar={() => setMapaAberto(null)} onApagar={() => { onMapa?.(mapaAberto.sala, mapaAberto.mapa.id, null); setMapaAberto(null); }}
+        onMover={() => { const m = mapas?.[mapaAberto.sala]?.find((x) => x.id === mapaAberto.mapa.id); setMapaAberto(null); setMarcando(m ?? "novo"); }} />}
       {aberta && <div className="pointer-events-auto"><ObraTelaCheia galeria={aberta.galeria} obra={aberta.obra} texto={aberta.texto.includes("\n") ? aberta.texto : undefined /* só o nome: sem painel */} cor={aberta.cor}
         numeros={lista.current.flatMap((sa) => sa.obras).find((o) => o.chave === aberta.chave)?.numeros ?? aberta.numeros /* sempre os atuais */} chave={aberta.chave}
         adesivos={adesivos?.[aberta.chave]} onAdesivos={onAdesivos && ((l) => onAdesivos(aberta.chave, l))}

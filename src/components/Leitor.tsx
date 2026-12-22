@@ -10,7 +10,8 @@ import { anotacoesDoItem, citacoesDe, registrarJurisNaApostila, excluirMarcacao,
 import { apostilaDaAula, aulasDoCurso, aulasEmpresarial, itemFilaPorId, lerPreferencia, salvarPreferencia } from "../db";
 import GaleriaPorDentro, { ARVORES_CONSTITUCIONAL, escrevendo, mouseNaApostila, salaEmpresarial, temGaleria, type EstiloSala, type ObraNoCorredor } from "./GaleriaPorDentro";
 import type { NumeroNaObra } from "./ObraEm3D";
-import { CHAVE_ADESIVOS, CHAVE_FIOS, CHAVE_TITULOS, limparTextoNumero, caminhoDoFio, chaveObra, corDaObra, proximoNumero, type FiosPorObra, cabecalho, cartoesDasObras, pavilhoesDaAula, type NumeroObra, type PavilhaoNaApostila } from "../obrasApostila";
+import { CHAVE_ADESIVOS, CHAVE_MAPAS, CHAVE_FIOS, CHAVE_TITULOS, limparTextoNumero, caminhoDoFio, chaveObra, corDaObra, proximoNumero, type FiosPorObra, cabecalho, cartoesDasObras, pavilhoesDaAula, type NumeroObra, type PavilhaoNaApostila } from "../obrasApostila";
+import type { MapaMental, MapasPorSala } from "../mapaMental";
 import type { Adesivo, AdesivosPorObra } from "../adesivos";
 import { citacao, partesDaNota, textoSimples, type Citacao } from "../citacao";
 import { ancorar, type PaginaTexto } from "../ancoras";
@@ -206,6 +207,15 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
     setAdesivos((m) => ({ ...m, [chave]: l }));
     filaAdesivos = filaAdesivos.then(async () => { const v = await lerPreferencia(CHAVE_ADESIVOS), m = { ...(v ? JSON.parse(v) : {}), [chave]: l }; if (!l.length) delete m[chave]; await salvarPreferencia(CHAVE_ADESIVOS, JSON.stringify(m)); })
       .catch((e) => { window.alert(`O adesivo não foi salvo: ${e}`); });
+  };
+  // mapas mentais nas paredes de cada sala (mesma fila: um de cada vez)
+  const [mapas, setMapas] = useState<MapasPorSala | null>(null);
+  useEffect(() => { let vivo = true; filaAdesivos.then(() => lerPreferencia(CHAVE_MAPAS)).then((v) => { if (vivo) setMapas(v ? JSON.parse(v) : {}); }).catch(() => {}); return () => { vivo = false; }; }, []);
+  const mudarMapa = (sala: string, id: string, mapa: MapaMental | null) => { // null: apaga
+    const troca = (m: MapasPorSala) => { const r = Object.fromEntries(Object.entries(m).map(([s, l]) => [s, s === sala && mapa ? l.map((q) => (q.id === id ? mapa : q)) : l.filter((q) => q.id !== id)])); // só existe num lugar
+      if (mapa && !r[sala]?.some((q) => q.id === id)) r[sala] = [...(r[sala] ?? []), mapa]; for (const s of Object.keys(r)) if (!r[s].length) delete r[s]; return r; };
+    setMapas((m) => troca(m ?? {}));
+    filaAdesivos = filaAdesivos.then(async () => { const v = await lerPreferencia(CHAVE_MAPAS); await salvarPreferencia(CHAVE_MAPAS, JSON.stringify(troca(v ? JSON.parse(v) : {}))); }).catch((e) => { window.alert(`O mapa mental não foi salvo: ${e}`); });
   };
   const guardarFios = (f: FiosPorObra) => { setFios(f); salvarPreferencia(CHAVE_FIOS, JSON.stringify(f)).catch(() => {}); };
   // números mudados de lugar (na apostila: página/x/y; na obra: o ponto p) — salvam sozinhos
@@ -550,8 +560,8 @@ function LeitorPdf({ arquivo, titulo, carregar, paginaInicial, paineisIniciais, 
       {/* A galeria fica fora da rolagem: o zoom aumenta só a apostila, e a maquete continua do mesmo tamanho, sempre à vista. */}
       {doc && temGaleria(materia, curso) && <div className="relative hidden w-[46%] shrink-0 lg:block xl:w-[52%]">
         {/* a galeria por dentro: anda-se nela (a maquete antiga foi retirada) */}
-        <GaleriaPorDentro salas={salasCurso.length ? salasCurso.map((x) => ({ id: x.id, titulo: x.titulo, obras: x.obras ? x.obras.map((o) => ({ ...o, numeros: fios[o.chave] ?? [] })) : corredor, atual: x.id === arquivo.item_id, arvore: x.arvore, estilo: x.estilo })) : [{ titulo: titulo, obras: corredor, atual: true, estilo: /empresarial/i.test(materia ?? "") ? salaEmpresarial(curso, aulaAtual) : undefined }]}
-          afixar={ferramenta.tipo === "numero" && !!afixando} onAfixar={afixar} onMudarNumero={mudarNumero} onTirarNumero={tirarFio} onMoverNumero={moverNumero} focar={focarNumero} adesivos={adesivos ?? undefined} onAdesivos={adesivos ? mudarAdesivos : undefined} titulos={titulos ?? undefined} onTitulo={titulos ? mudarTitulo : undefined}
+        <GaleriaPorDentro salas={salasCurso.length ? salasCurso.map((x) => ({ id: x.id, titulo: x.titulo, obras: x.obras ? x.obras.map((o) => ({ ...o, numeros: fios[o.chave] ?? [] })) : corredor, atual: x.id === arquivo.item_id, arvore: x.arvore, estilo: x.estilo })) : [{ id: arquivo.item_id ?? undefined, titulo: titulo, obras: corredor, atual: true, estilo: /empresarial/i.test(materia ?? "") ? salaEmpresarial(curso, aulaAtual) : undefined }]}
+          afixar={ferramenta.tipo === "numero" && !!afixando} onAfixar={afixar} onMudarNumero={mudarNumero} onTirarNumero={tirarFio} onMoverNumero={moverNumero} focar={focarNumero} mapas={mapas ?? undefined} onMapa={mapas ? mudarMapa : undefined} adesivos={adesivos ?? undefined} onAdesivos={adesivos ? mudarAdesivos : undefined} titulos={titulos ?? undefined} onTitulo={titulos ? mudarTitulo : undefined}
           onEntrarSala={(sa) => { if (sa.id != null) apostilaDaAula(sa.id).then((id) => { if (id != null) onTrocar(id); }).catch(() => {}); }} />
       </div>}
       {doc && <Fios raiz={area} fios={fios} arquivo={arquivo.arquivo} />}
