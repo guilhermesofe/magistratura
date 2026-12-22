@@ -1,6 +1,6 @@
 import * as THREE from "three";
 import { expect, it } from "vitest";
-import { acharNo, arranjar, arrumado, comFilho, folha, ideiaEm, letraEm, marcasDoTexto, mudarNo, novoNo, paiDe, semNo, vazio, type Caixa, type No } from "./mapaMental";
+import { comSeta, curvaDaSeta, setaEm, acharNo, arranjar, arrumado, comFilho, folha, ideiaEm, letraEm, marcasDoTexto, mudarNo, novoNo, paiDe, semNo, vazio, type Caixa, type No } from "./mapaMental";
 import { acharParede, medidasDoPapel, papelNaParede, pontoDaTrilha, trilhaDaParede } from "./mapaNaParede";
 const medir = (t: string) => t.length * 8;
 const no = (id: string, t = id): No => ({ ...novoNo(t), id });
@@ -41,4 +41,14 @@ it("escrever na parede: clicar entre as letras e o cursor voltam ao mesmo lugar,
 it("o tema fica parado na parede quando o mapa cresce", () => {
   const s = new THREE.Group(), f = new THREE.Mesh(new THREE.BoxGeometry(16, 4, 0.1), mat()); f.position.set(0, 2, -4.05); s.add(f); chaoTeto(s); const t = trilhaDaParede(s, new THREE.Vector3(0, 1.8, -4), new THREE.Vector3(0, 0, 1), new Set());
   let r = no("r", "Tema"); for (let i = 0; i < 4; i++) { r = comFilho(r, "r", no(`a${i}`, "ideia")); const l = folha(arranjar(r, medir)), e = 0.0055, m = medidasDoPapel(t, l.w * e, l.h * e, -l.x0 * e, -l.y0 * e), p = pontoDaTrilha(t, m.ini - l.x0 * e * m.k, m.topo + l.y0 * e * m.k); expect(m.k).toBe(1); expect(p.x).toBeCloseTo(0, 3); expect(p.y).toBeCloseTo(1.8, 3); }
+});
+it("setas: ligam, repetir tira, acompanham a ideia e cabem na folha", () => {
+  const r = comFilho(comFilho(no("r", "Tema"), "r", no("a", "um")), "r", no("b", "dois")); let l = comSeta([], "a", "b"); expect(l.length).toBe(1); expect(comSeta(l, "a", "b")).toEqual([]); expect(comSeta(l, "a", "a")).toBe(l); l = comSeta(l, "b", "r");
+  const cs = arranjar(r, medir), q = curvaDaSeta(cs, l[0])!; expect(setaEm(cs, l, q.mx, q.my)).toBe(l[0]); expect(setaEm(cs, l, q.mx + 400, q.my)).toBeNull();
+  const f = folha(cs, l); for (const s of l) { const k = curvaDaSeta(cs, s)!; expect(k.mx > f.x0 && k.mx < f.x0 + f.w && k.my > f.y0 && k.my < f.y0 + f.h).toBe(true); }
+  const cs2 = arranjar(mudarNo(r, "b", (n) => ({ ...n, dy: 200 })), medir); expect(curvaDaSeta(cs2, l[0])!.y1).toBeGreaterThan(q.y1 + 50); expect(curvaDaSeta(cs, { id: "x", de: "a", para: "sumiu" })).toBeNull();
+});
+it("a parede é achada mesmo com a sala apagada (mapa salvo de uma sala em preparo)", () => {
+  const s = new THREE.Group(), f = new THREE.Mesh(new THREE.BoxGeometry(16, 4, 0.1), mat()); f.position.set(0, 2, -4.05); s.add(f); chaoTeto(s); s.visible = false; const t = trilhaDaParede(s, new THREE.Vector3(0, 1.8, -4), new THREE.Vector3(0, 0, 1), new Set());
+  expect(t.e).toBeGreaterThan(3); expect(t.d).toBeGreaterThan(3); expect(s.visible).toBe(false);
 });

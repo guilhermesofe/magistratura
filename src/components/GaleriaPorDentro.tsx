@@ -14,7 +14,7 @@ import { arrumarQuadros } from "../lugarDosQuadros";
 import { Destaque } from "./Destaque";
 import { pintarDestaque } from "../contorno";
 import { Network } from "lucide-react";
-import { adesivosDoMapa, ESCALA_INICIAL, fontesDoMapa, ideiaEm, novoId, novoNo, vazio, type MapaMental, type MapasPorSala } from "../mapaMental";
+import { adesivosDoMapa, ESCALA_INICIAL, fontesDoMapa, ideiaEm, setaEm, novoId, novoNo, vazio, type Caixa, type MapaMental, type MapasPorSala } from "../mapaMental";
 import { acharParede, figurasDoMapa, frenteDe, PapelDoMapa } from "../mapaNaParede";
 import { EditorDoMapa, type MaoDoMapa, type ParedeDoMapa } from "./EditorDoMapa";
 import { colarNaPeca, type Adesivo, type AdesivosPorObra } from "../adesivos";
@@ -25,7 +25,9 @@ import { alturaDaEscada, construirForma, dentroDaPlanta, DOMO, domoDeCeu, ehForm
 /** Os comandos vão para o lado onde o MOUSE está (galeria ou apostila), menos quando se está escrevendo num campo. */
 export const escrevendo = () => { const a = document.activeElement as HTMLElement | null; return !!a && (/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName) || a.isContentEditable); };
 // ao mudar de sala o leitor é refeito (apostila nova): lembra que o mouse estava na galeria, para as setas não caírem na apostila
-let mouseNaGaleria = false, saiuEm = 0;
+let mouseNaGaleria = false, saiuEm = 0, retomar = () => {};
+/** A apostila ao lado trocou: a galeria (a mesma, viva) continua com o teclado. */
+export const galeriaContinua = () => retomar();
 export const mouseNaApostila = () => { mouseNaGaleria = false; };
 
 export interface ObraNoCorredor { chave: string; galeria: string; obra: string; pagina: number; y: number; texto: string; cor: string; numeros: NumeroNaObra[] }
@@ -106,7 +108,11 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
   useEffect(() => { if (!marcando) { setAviso(""); return; } const t = (e: KeyboardEvent) => { if (e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation(); setMarcando(null); } }; window.addEventListener("keydown", t, true); return () => window.removeEventListener("keydown", t, true); }, [marcando]);
   const pausada = useRef(false); pausada.current = !!aberta; // com a obra aberta em tela cheia, a galeria atrás não é redesenhada (mais leve)
   const [, setCarregando] = useState<Record<number, { t: number; f: number }>>({}); // sala → obras: total e já chegadas
-  const chaves = salasIn.map((sa) => (sa.atual ? "*" : "") + sa.obras.map((o) => `${o.galeria}#${o.obra}`).join("|")).join("||");
+  // a galeria só é refeita se as salas mudarem ou se outra aula for aberta por fora; ANDAR até outra sala troca a apostila, mas não refaz nada
+  const iAtual = lista.current.findIndex((x) => x.atual), aCaminho = useRef(new Set<number>()), feita = useRef({ i: iAtual, vez: 0 });
+  if (feita.current.i !== iAtual) { if (!aCaminho.current.delete(iAtual)) feita.current.vez++; feita.current.i = iAtual; }
+  const chaves = `${feita.current.vez}~` + salasIn.map((sa) => [...new Set(sa.obras.map((o) => `${o.galeria}#${o.obra}`))].sort().join("|")).join("||");
+  const [abrindo, setAbrindo] = useState(true); // até a primeira sala estar preparada
   // números presos nas obras: cada um com o seu quadro ao lado (posição atualizada a cada quadro do desenho)
   const numeros = [...new Map(lista.current.flatMap((sa) => sa.obras.flatMap((o) => o.numeros.map((nn) => {
     const id = `${o.chave}|${nn.n}`;
@@ -147,11 +153,15 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     r.outputColorSpace = THREE.SRGBColorSpace;
     r.toneMapping = THREE.ACESFilmicToneMapping;
     r.shadowMap.enabled = true;
+    r.shadowMap.autoUpdate = false; // nada se mexe na sala: a sombra é calculada uma vez, não a cada quadro
+    r.debug.checkShaderErrors = false; // essa conferência faz o navegador parar e esperar a placa de vídeo
+    setAbrindo(true);
     el.prepend(r.domElement);
     Object.assign(r.domElement.style, { position: "absolute", inset: "0", width: "100%", height: "100%", outline: "none" });
     r.domElement.tabIndex = 0;
     r.domElement.style.touchAction = "none"; // arrastar com o dedo vira a cabeça, não rola a página
     const pegaTeclado = () => { mouseNaGaleria = true; if (mao.current) { if (!escrevendo()) mao.current.focar(); return; } if (!escrevendo()) r.domElement.focus({ preventScroll: true }); };
+    retomar = () => { if (mouseNaGaleria) pegaTeclado(); };
     r.domElement.addEventListener("pointerenter", pegaTeclado);
     r.domElement.addEventListener("pointermove", () => { if (document.activeElement !== r.domElement) pegaTeclado(); }); // se um botão ficou com o teclado, a galeria pega de volta
     r.domElement.addEventListener("wheel", (e) => e.preventDefault(), { passive: false }); // a roda aqui não mexe na apostila nem no zoom
@@ -169,8 +179,9 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     /** Monta uma sala no grupo g (eixo ao longo de -z, entrada em z = 0): piso com reflexo, sanca de ponta a ponta,
      *  teto rebaixado ou CLARABOIA, paredes. portaEsqZ: vão na parede esquerda (z do centro); portaFrente: vão no meio da parede da entrada. */
     // lateral de vidro do chão ao teto, com pilares de concreto, e a paisagem lá fora (panorâmica 4:1 do bosque no outono, 16384 × 4096)
-    const paisagem = new THREE.TextureLoader().load("/galerias/salas/paisagem-360-outono.jpg", (t) => { t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; });
-    const paisagemJanelas = new THREE.TextureLoader().load("/galerias/salas/paisagem-360-fadas.jpg", (t) => { t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; });
+    // as fotos só são baixadas quando a sala que as usa vai aparecer (carregarFoto)
+    const tex360 = (url: string) => { const t = new THREE.Texture(); t.userData.url = url; t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t; };
+    const paisagem = tex360("/galerias/salas/paisagem-360-outono.jpg"), paisagemJanelas = tex360("/galerias/salas/paisagem-360-fadas.jpg");
     const vidraca = (g: THREE.Group, L: number, C: number, H: number) => {
       const concreto = new THREE.MeshStandardMaterial({ color: 0xcfcac2, roughness: 0.95 });
       const caixilho = new THREE.MeshStandardMaterial({ color: 0x55585c, roughness: 0.5, metalness: 0.5 });
@@ -184,13 +195,12 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       fundo.scale.x = -1; fundo.position.set(0, 1.6, -C / 2); g.add(fundo);
     };
     const paredeNoite = new THREE.MeshStandardMaterial({ color: 0x3a3e44, roughness: 0.85 });
-    const tex360 = (url: string) => new THREE.TextureLoader().load(url, (t) => { t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; });
     const ceuMar = tex360("/galerias/salas/paisagem-360-mar.jpg"), ceuMontanhas = tex360("/galerias/salas/paisagem-360-montanhas.jpg"), ceuNebulosa = tex360("/galerias/salas/paisagem-360-nebulosa.jpg");
     // céu visto por claraboias: o vidro mostra o céu na direção do olhar (como um buraco de verdade para fora)
     const ceuEnv = ceuMar.clone(); ceuEnv.mapping = THREE.EquirectangularRefractionMapping;
     const vistaCeu = new THREE.MeshBasicMaterial({ envMap: ceuEnv, refractionRatio: 1, side: THREE.DoubleSide });
     // céu "anime" (azul com nuvens e sol) para o vidro inclinado da sala shed
-    const marmoreBranco = new THREE.TextureLoader().load("/galerias/salas/marmore-branco.jpg", (t) => { t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; });
+    const marmoreBranco = tex360("/galerias/salas/marmore-branco.jpg");
     marmoreBranco.wrapS = marmoreBranco.wrapT = THREE.MirroredRepeatWrapping;
     const ceuAnime = tex360("/galerias/salas/paisagem-360-anime.jpg");
     const ceuAnimeLado = tex360("/galerias/salas/ceu-anime-alto.jpg"); // o mesmo céu, visto de lado e sem esticar (nuvens perto do horizonte)
@@ -725,14 +735,18 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     // salas em sequência: a 1ª na origem; no fundo de cada uma, SEMPRE uma saída à esquerda (só um vão), que dá no
     // VÃO DO CENTRO da parede de entrada da sala seguinte (ela vira à esquerda). Se a sala seguinte fosse bater numa
     // sala já feita, um corredor liso (com uma curva) afasta as duas.
-    type Sala = { esc: Escada; planta: [number, number][] | null; tronco?: THREE.Vector2; canteiro?: number; espelho: Reflector; g: THREE.Group; est: EstiloSala; L: number; VAO: number; C: number; pe: number | null; pd: number | null; frente: boolean; ordem: ObraNoCorredor[]; atual: boolean };
+    type Sala = { esc: Escada; planta: [number, number][] | null; tronco?: THREE.Vector2; canteiro?: number; espelho: Reflector; g: THREE.Group; est: EstiloSala; L: number; VAO: number; C: number; pe: number | null; pd: number | null; frente: boolean; ordem: ObraNoCorredor[] };
     const salas: Sala[] = [];
-    const corredores: { g: THREE.Group; len: number }[] = [];
+    const corredores: { g: THREE.Group; len: number; para: number }[] = [];
     const caixaDe = (g: THREE.Group, L: number, C: number) => {
       g.updateWorldMatrix(true, false); const bb = new THREE.Box3();
       for (const [x, z] of [[-L / 2 - 0.1, 0.1], [L / 2 + 0.1, 0.1], [-L / 2 - 0.1, -C - 0.1], [L / 2 + 0.1, -C - 0.1]]) bb.expandByPoint(g.localToWorld(new THREE.Vector3(x, 0, z)));
       return bb.expandByVector(new THREE.Vector3(-0.15, 0, -0.15)); // só no chão (x, z)
     };
+    // piso que reflete: um espelho nunca redesenha a sala dentro do outro, e o da sala vizinha se atualiza a cada 3 quadros
+    let refletindo = false, conta = 0, aquiE = -1;
+    const espelhoLeve = (e: Reflector, i: number) => { const f = e.onBeforeRender; let fez = false;
+      e.onBeforeRender = function (...a) { if (refletindo || (fez && i !== aquiE && (conta + i) % 3)) return; refletindo = fez = true; try { f.apply(this, a); } finally { refletindo = false; } }; };
     const ocupadas: THREE.Box3[] = [];
     const construirCorredor = (g: THREE.Group, len: number) => {
       // corredor: entra em z = 0, segue até -len; a saída fica na lateral direita, no fim
@@ -760,7 +774,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     const plantarArvore = (sa: Sala, url: string) => {
       const teto = (sa.est === "sanca" ? ALT : ALT + SANCA_ALT) - 0.12; // sob o teto rebaixado, quando houver
       const urlBase = BASE_DA_ARVORE[url];
-      Promise.all([new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).loadAsync(url),
+      return Promise.all([new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).loadAsync(url),
         urlBase ? new GLTFLoader().loadAsync(urlBase).catch(() => null) : Promise.resolve(null)]).then(([gl, gb]) => {
         if (!vivo) return;
         // canteiro de pedra no chão, no meio da sala; a árvore nasce da terra dele
@@ -794,7 +808,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     const abrirSala = (i: number) => {
       const sa = lista.current[i];
       const est = sa.estilo ?? ESTILOS[i % ESTILOS.length], { L, VAO } = MEDIDAS[est];
-      const ordem = [...sa.obras].sort((a, b) => a.pagina - b.pagina || a.y - b.y);
+      const ordem = [...new Map(sa.obras.map((o) => [`${o.galeria}#${o.obra}`, o])).values()].sort((a, b) => a.pagina - b.pagina || a.y - b.y);
       const C = ehForma(est) ? MEDIDAS_FORMA[est].C : (est === "vidro" ? Math.max(9, ordem.length) /* a de vidro é sempre longa */ : Math.max(2, Math.ceil(ordem.length / 2))) * VAO + 4 + PORTA_FOLGA;
       const ultima = i === lista.current.length - 1, ant = salas[i - 1];
       // Empresarial: a escada no fim da sala desce para um corredor curto que sobe na sala seguinte (em linha reta)
@@ -814,7 +828,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
             cg.remove(g);
             if (!ocupadas.some((o) => bs.some((b) => o.intersectsBox(b)))) break;
           }
-          construirCorredor(cg, len); corredores.push({ g: cg, len }); ocupadas.push(caixaDe(cg, PORTA_L, len));
+          construirCorredor(cg, len); corredores.push({ g: cg, len, para: i }); ocupadas.push(caixaDe(cg, PORTA_L, len));
           cg.add(g);
         }
       }
@@ -847,10 +861,11 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         escuros.set(i + 1, escuro);
       }
       ocupadas.push(caixaDe(g, L, C));
-      const nova: Sala = { esc, planta: ehForma(est) ? planta(est) : null, espelho, g, est, L, VAO, C, pe, pd: null, frente: !!ant && !esc?.frente, ordem, atual: !!sa.atual };
-      salas.push(nova); g.updateWorldMatrix(true, true);
-      if (sa.arvore) plantarArvore(nova, sa.arvore);
-      carregarObras(nova, i);
+      const nova: Sala = { esc, planta: ehForma(est) ? planta(est) : null, espelho, g, est, L, VAO, C, pe, pd: null, frente: !!ant && !esc?.frente, ordem };
+      salas.push(nova); g.updateWorldMatrix(true, true); espelhoLeve(espelho, i);
+      // cada sala fica solta na cena (não dentro da anterior): dá para apagar as que estão longe
+      const cg = corredores.find((c) => c.para === i)?.g; if (cg) { cg.traverse((o) => { if (o instanceof Reflector) espelhoLeve(o, i); }); cena.attach(cg); cg.visible = false; }
+      cena.attach(g); g.visible = false;
     };
     /** Onde se pode andar: dentro de uma das salas ou no vão de uma porta (contas no sistema de cada sala). */
     const tmp = new THREE.Vector3();
@@ -882,35 +897,23 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     // spot embutido no teto (aro de metal + luz) para cada obra
     const aro = new THREE.MeshStandardMaterial({ color: 0x8c8f92, metalness: 0.8, roughness: 0.3 });
     const luz = new THREE.MeshBasicMaterial({ color: 0xffffff });
-    const spot = (sala: THREE.Group, x: number, z: number, alvo: THREE.Vector3, sombra: boolean, teto = ALT + SANCA_ALT) => {
+    const focos: { s: THREE.SpotLight; sala: THREE.Group }[] = [];
+    const spot = (sala: THREE.Group, x: number, z: number, alvo: THREE.Vector3, teto = ALT + SANCA_ALT) => {
       const a = new THREE.Mesh(new THREE.CylinderGeometry(0.09, 0.09, 0.02, 24), aro); a.position.set(x, teto - 0.005, z); sala.add(a);
       const l = new THREE.Mesh(new THREE.CircleGeometry(0.06, 24), luz); l.rotation.x = Math.PI / 2; l.position.set(x, teto - 0.02, z); sala.add(l);
       const s = new THREE.SpotLight(0xf6f8ff, 100, 10, Math.PI / 4.2, 1.0, 1.6); /* branco neutro; penumbra total: arco suave na parede, sem borda */ s.position.set(x, teto - 0.05, z); s.target.position.copy(alvo);
-      s.castShadow = sombra; s.shadow.mapSize.set(1024, 1024); s.shadow.bias = -0.0006; s.shadow.normalBias = 0.03; sala.add(s, s.target);
+      s.shadow.mapSize.set(1024, 1024); s.shadow.bias = -0.0006; s.shadow.normalBias = 0.03; sala.add(s, s.target); focos.push({ s, sala });
     };
 
     // obras: alternando as paredes, na ordem da apostila
     const alvos: THREE.Object3D[] = [];
-    let pronto = false;
     const escuros = new Map<number, THREE.Group>(); // sala → a penumbra no vão que leva a ela
     const sumindo: THREE.Group[] = []; // depois da abertura, cada sala nova é preparada em segundo plano
     let vivo = true;
     const grupos = new Map<string, { grupo: THREE.Group; sala: THREE.Group }>(); // obra → peças (os números ficam presos nelas)
-    function carregarObras({ g: sala, L: LARG, VAO, C: COMP, ordem, atual, est }: Sala, i: number) {
-    // a sala (e o corredor até ela) só aparece inteira quando todas as obras chegaram; até lá, barra de carregamento
-    const corr = corredores.find((c) => c.g === sala.parent)?.g; // o corredor que leva a ela (se houver)
-    const ver = (v: boolean) => { sala.visible = v; if (corr) corr.visible = v; };
-    // sem travar: prepara os materiais e as luzes da sala nova em segundo plano (compileAsync) e só então mostra
-    const mostrar = () => {
-      if (!pronto) { ver(true); const e = escuros.get(i); e?.parent?.remove(e); return; } // salas da abertura: aparecem junto com o resto, sem penumbra
-      if (paisagem.image) r.initTexture(paisagem); // a foto grande da janela sobe para a placa antes de aparecer
-      ver(true); const preparo = r.compileAsync(cena, cam); ver(false);
-      const abre = () => { if (!vivo) return; ver(true); const e = escuros.get(i); if (e) sumindo.push(e); };
-      preparo.then(abre).catch(abre);
-    };
-    if (pronto) ver(false); else if (i > 0 && ordem.length) ver(false);
+    function carregarObras({ g: sala, L: LARG, VAO, C: COMP, ordem, est }: Sala, i: number) { return new Promise<void>((chegou) => {
     let feitas = 0; const molduraUsadas: string[] = [];
-    if (!ordem.length) mostrar(); // sala vazia
+    if (!ordem.length) chegou(); // sala vazia
     if (ordem.length) setCarregando((c) => ({ ...c, [i]: { t: ordem.length, f: 0 } }));
     ordem.forEach((o, idx) => {
       const so1 = est === "vidro"; // sala de vidro: todas as obras na parede branca da esquerda (a direita é vidro)
@@ -946,7 +949,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         const marmore = NO_MARMORE.includes(`${o.galeria}#${o.obra}`) && plana && !pequena && !ehForma(est);
         const x = lado * (LARG / 2 - tam.x / 2 - (plana && !pequena ? 0.03 : 0.6) - (marmore ? 0.05 : 0));
         if (marmore) { // faixa de mármore branco polido, do chão ao teto, mais larga que a obra
-          const tex = marmoreBranco.clone(); tex.needsUpdate = true; const fw = tam.z + 1.0, fh = ALT + SANCA_ALT;
+          const tex = marmoreBranco.clone(); const fw = tam.z + 1.0, fh = ALT + SANCA_ALT;
           tex.repeat.set(fw / 1.6, fh / 3.2);
           const f = new THREE.Mesh(new THREE.BoxGeometry(0.05, fh, fw), new THREE.MeshStandardMaterial({ map: tex, roughness: 0.22, metalness: 0.05, emissive: 0xffffff, emissiveMap: tex, emissiveIntensity: 0.12 }));
           f.position.set(lado * (LARG / 2 - 0.025), fh / 2, z); f.receiveShadow = true; sala.add(f);
@@ -978,7 +981,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
           ms.material = Array.isArray(ms.material) ? novos : novos[0]; });
         suporte.traverse((m) => { const ms = m as THREE.Mesh; if (ms.isMesh) { ms.castShadow = true; ms.receiveShadow = true; ms.userData.chave = `${o.galeria}#${o.obra}`; } });
         sala.add(suporte); alvos.push(suporte);
-        const cola = () => { if (vivo) colarNaPeca(grupo, adesivosRef.current?.[`${o.galeria}#${o.obra}`] ?? [], `${o.galeria}#${o.obra}`); };
+        const cola = () => { r.shadowMap.needsUpdate = true; if (vivo) colarNaPeca(grupo, adesivosRef.current?.[`${o.galeria}#${o.obra}`] ?? [], `${o.galeria}#${o.obra}`); };
         colagens.current.set(`${o.galeria}#${o.obra}`, cola); cola();
         // cartela do título: no quadro, na parede logo abaixo dele; na escultura ou vitrine, inclinada no chão, à frente da peça
         let cartela: THREE.Mesh | null = null, escrito = "";
@@ -1002,15 +1005,15 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         };
         cartelas.current.set(chaveT, porTitulo);
         document.fonts.load('500 40px "Newsreader Variable"').catch(() => {}).then(porTitulo);
-        if (luzForma) { const { l, alvo } = luzForma as { l: { x: number; y: number; z: number }; alvo: THREE.Vector3 }; spot(sala, l.x, l.z, alvo, atual, l.y); }
-        else spot(sala, lado * (LARG / 2 - SANCA * 0.45), z, new THREE.Vector3(lado * LARG / 2, 1.4, z) /* mira a parede: o arco de luz nasce no alto e desce, como na imagem */, atual /* sombra só na sala da apostila aberta (mais leve) */);
+        if (luzForma) { const { l, alvo } = luzForma as { l: { x: number; y: number; z: number }; alvo: THREE.Vector3 }; spot(sala, l.x, l.z, alvo, l.y); }
+        else spot(sala, lado * (LARG / 2 - SANCA * 0.45), z, new THREE.Vector3(lado * LARG / 2, 1.4, z) /* mira a parede: o arco de luz nasce no alto e desce, como na imagem */);
       }).catch(() => {}).finally(() => {
         if (!vivo) return;
-        feitas++; if (feitas === ordem.length) mostrar();
+        feitas++; if (feitas === ordem.length) chegou();
         setCarregando((c) => { const r = { ...c }; if (feitas < ordem.length) r[i] = { t: ordem.length, f: feitas }; else delete r[i]; return r; });
       });
     });
-    }
+    }); }
     // mapas mentais: um "papel" por mapa, colado na parede da sala dele; só repinta o que mudou. O que está sendo escrito é o editor quem pinta
     const papeis = new Map<string, { json: string; i: number; papel: PapelDoMapa }>(), soltos = new Set<THREE.Object3D>(alvos);
     const semObras = () => { alvos.forEach((a) => soltos.add(a)); return soltos; };
@@ -1027,6 +1030,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     const ate = Math.max(0, lista.current.findIndex((x) => x.atual));
     for (let i = 0; i <= ate; i++) abrirSala(i);
     fazerMapas();
+    aCaminho.current.clear();
 
     // câmera em 1ª pessoa na entrada, olhando para o fundo da sala
     const cam = new THREE.PerspectiveCamera(62, 1, 0.05, 200);
@@ -1036,18 +1040,69 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     const chao = (x: number, z: number) => { for (const sa of salas) { if (!sa.esc || !sa.g.visible) continue; tmp.set(x, 0, z); sa.g.worldToLocal(tmp);
       const h = alturaDaEscada(tmp.x, tmp.z, sa.C, sa.esc.frente, sa.esc.fundo); if (h) return h; } return 0; };
     { // começa na entrada da sala da apostila aberta, olhando para o fundo dela
-      const sa = salas.find((x) => x.atual) ?? salas[0];
+      const sa = salas[ate] ?? salas[0];
       if (sa) { pos.copy(sa.g.localToWorld(new THREE.Vector3(sa.est === "bloco" ? 1.6 : 0, OLHO, sa.esc?.frente ? -ESCADA.RUN - (sa.est === "bloco" ? 0.4 : 0.8) : -1))); // com escada na entrada: já em cima, no piso da sala
         const q = sa.g.getWorldQuaternion(new THREE.Quaternion()); yaw = new THREE.Euler().setFromQuaternion(q, "YXZ").y;
         if (sa.est === "bloco") yaw += 0.7; } // (22/12) bloco: recuado e ~40° para a esquerda, vendo os corredores em L e o bloco em perspectiva
     }
     (window as unknown as { __irPara?: (x: number, z: number, y: number, h?: number, p?: number) => void }).__irPara = (x, z, y, h = OLHO, p = 0) => { pos.set(x, h, z); olho = h; yaw = y; pitch = p; }; /* só para testes */
     (window as unknown as { __mapa?: () => unknown }).__mapa = () => ({ salas: salas.map((s) => { const b = caixaDe(s.g, s.L, s.C); return { est: s.est, x0: b.min.x, x1: b.max.x, z0: b.min.z, z1: b.max.z }; }), corr: corredores.map((c) => { const b = caixaDe(c.g, PORTA_L, c.len); return { x0: b.min.x, x1: b.max.x, z0: b.min.z, z1: b.max.z }; }) }); /* só para testes */
+    // ——— salas acesas: só a sua e as vizinhas. Tudo (fotos, luzes, sombras, reflexo) é preparado aos poucos ANTES de aparecer ———
+    type Vista = { salas: Set<number>; sombras: Set<number> };
+    let vista: Vista = { salas: new Set(), sombras: new Set() }, pedidaVista = "", aberta1 = false;
+    const quadroSeguinte = () => new Promise<void>((ok) => requestAnimationFrame(() => ok()));
+    const acender = (v: Vista) => { salas.forEach((sa, i) => { sa.g.visible = v.salas.has(i); }); corredores.forEach((c) => { c.g.visible = v.salas.has(c.para); }); for (const f of focos) f.s.castShadow = [...v.sombras].some((i) => salas[i]?.g === f.sala); };
+    const chegadas = new Map<number, Promise<unknown>>();
+    const encher = (i: number) => { let p = chegadas.get(i); if (!p) { const arv = lista.current[i]?.arvore; chegadas.set(i, (p = Promise.all([carregarObras(salas[i], i), arv ? plantarArvore(salas[i], arv) : null]))); } return p; };
+    const fotos = new Map<string, Promise<HTMLImageElement | null>>(), prontas = new WeakSet<THREE.Texture>();
+    const carregarFoto = async (t: THREE.Texture) => { // baixa e descomprime fora da vez do desenho
+      const url = t.userData.url as string | undefined;
+      if (url && !t.userData.veio) { if (!fotos.has(url)) fotos.set(url, new THREE.ImageLoader().loadAsync(url).catch(() => null)); const img = await fotos.get(url)!; t.userData.veio = true; if (img) { t.image = img; t.needsUpdate = true; } }
+      for (let k = 0; k < 600 && vivo && !url && t.image == null; k++) await quadroSeguinte();
+      await (t.image as HTMLImageElement | null)?.decode?.().catch(() => {});
+    };
+    const olhada = new THREE.PerspectiveCamera(100, 1, 0.05, 200), alvoReflexo = new THREE.WebGLRenderTarget(8, 8, { type: THREE.HalfFloatType });
+    let espiar: (() => void) | null = null; // um pedaço do preparo, feito dentro do quadro (o desenho normal vem por cima)
+    const noQuadro = (f: () => void) => new Promise<void>((ok) => { espiar = () => { try { f(); } finally { ok(); } }; });
+    const preparar = async (i: number) => { // i: a sala onde você está
+      const v: Vista = { salas: new Set([i - 1, i, i + 1].filter((k) => k >= 0 && k < salas.length)), sombras: new Set([i]) }, chave = `${i}/${[...v.salas]}`; if (chave === pedidaVista) return; pedidaVista = chave;
+      const vale = () => vivo && pedidaVista === chave;
+      await Promise.all([...v.salas].map(encher)); if (!vale()) return;
+      // sombra na sua sala e, se couber (até 6 focos), nas vizinhas: aí nada muda ao chegar nelas
+      const nFocos = (k: number) => focos.filter((f) => f.sala === salas[k].g).length; let n = nFocos(i); for (const k of [i + 1, i - 1]) if (v.salas.has(k) && n + nFocos(k) <= 6) { v.sombras.add(k); n += nFocos(k); }
+      const mesmas = (a: Set<number>, b: Set<number>) => a.size === b.size && [...a].every((x) => b.has(x)); if (mesmas(v.salas, vista.salas) && mesmas(v.sombras, vista.sombras)) return;
+      const grupos = [...salas.filter((_, i) => v.salas.has(i)).map((x) => x.g), ...corredores.filter((c) => v.salas.has(c.para)).map((c) => c.g)];
+      // 1) fotos: uma por quadro
+      const texs = new Set<THREE.Texture>(), pecas: THREE.Mesh[] = [], vistos = new Set<string>();
+      for (const g of grupos) g.traverse((o) => { const m = o as THREE.Mesh; if (!m.material) return;
+        for (const mt of ([] as THREE.Material[]).concat(m.material)) { for (const [k, x] of Object.entries(mt)) { const t = x as THREE.Texture | null; if (t?.isTexture) { texs.add(t); if (k === "envMap") prontas.add(t); } }
+          const k = `${mt.uuid}${m.receiveShadow}${m.type}${Object.keys(m.geometry?.attributes ?? {})}`; if (!vistos.has(k)) { vistos.add(k); pecas.push(m); } } });
+      await Promise.all([...texs].map(carregarFoto)); if (!vale()) return;
+      for (const t of texs) { if (prontas.has(t) || t.image == null) continue; prontas.add(t); await noQuadro(() => r.initTexture(t)); if (!vale()) return; }
+      // 2) materiais com as luzes desta vista, para a tela e para o reflexo do piso: poucos por quadro, compilados em segundo plano
+      for (let k = 0; k < pecas.length; k += 6) {
+        const l = pecas.slice(k, k + 6), lote = { traverse: (f: (o: THREE.Object3D) => void) => l.forEach(f), traverseVisible: () => {} } as unknown as THREE.Object3D;
+        await noQuadro(() => { acender(v); for (const rt of [alvoReflexo, null]) { r.setRenderTarget(rt); r.compile(lote, cam, cena); } acender(vista); }); if (!vale()) return;
+      }
+      for (let k = 0; k < 900 && vale() && (r.info.programs as unknown as { isReady: () => boolean }[]).some((p) => !p.isReady()); k++) await quadroSeguinte();
+      if (!vale()) return;
+      // 3) uma espiada em volta, em miniatura (o quadro normal cobre): sobe as peças e as sombras antes de você virar
+      const novas = [...v.salas].filter((i) => !vista.salas.has(i)).concat(vista.salas.has(i) && !vista.sombras.has(i) ? [i] : []);
+      let sombras = true;
+      for (const i of novas) for (let q = 0; q < 4; q++) {
+        await noQuadro(() => { acender(v); if (sombras) { r.shadowMap.needsUpdate = true; sombras = false; }
+          const sa = salas[i], e = aquiE; aquiE = i; olhada.position.copy(sa.g.localToWorld(new THREE.Vector3(0, OLHO, -sa.C / 2))); olhada.rotation.set(-0.25, (q * Math.PI) / 2, 0, "YXZ"); olhada.updateMatrixWorld();
+          r.setViewport(0, 0, 96, 96); r.render(cena, olhada); r.setViewport(0, 0, el.clientWidth, el.clientHeight); aquiE = e; acender(vista); }); if (!vale()) return;
+      }
+      for (const i of v.salas) if (!vista.salas.has(i)) { const e = escuros.get(i); if (e) { escuros.delete(i); if (aberta1) sumindo.push(e); else e.parent?.remove(e); } }
+      vista = v; acender(v); r.shadowMap.needsUpdate = true;
+      if (!aberta1) { aberta1 = true; setAbrindo(false); }
+    };
     const teclas = new Set<string>();
     const baixa = (e: KeyboardEvent) => { if (["w", "a", "s", "d", "arrowup", "arrowdown", "arrowleft", "arrowright"].includes(e.key.toLowerCase())) { teclas.add(e.key.toLowerCase()); e.preventDefault(); e.stopPropagation(); } };
     const solta = (e: KeyboardEvent) => teclas.delete(e.key.toLowerCase());
     r.domElement.addEventListener("keydown", baixa); r.domElement.addEventListener("keyup", solta);
-    r.domElement.addEventListener("blur", () => teclas.clear());
+    r.domElement.addEventListener("blur", () => { if (r.domElement.isConnected) teclas.clear(); }); // trocando de apostila a galeria muda de lugar: continua andando
     // ← e → são SEMPRE da galeria (viram a cabeça), esteja o mouse onde estiver: nunca trocam a página nem rolam a apostila
     const lados = (e: KeyboardEvent) => {
       if ((e.key !== "ArrowLeft" && e.key !== "ArrowRight") || e.ctrlKey || e.altKey || e.metaKey || e.shiftKey) return;
@@ -1072,6 +1127,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     parede3D.current = {
       pintar: (sala, m, figs, foco) => { const i = salas.findIndex((_, k) => chaveDaSala(lista.current[k]) === sala); if (i < 0) return; const x = papelDe(i, m.id); x.json = foco ? "" : jsonDe(i, m); x.papel.pintar(m, figs, foco); },
       mostrar: (id, no, inteiro) => {
+        if (peguei) return; // arrastando: a câmera fica parada
         if (inteiro) { olharMapa(id); return; } const pp = papeis.get(id)?.papel, c = pp?.caixas.find((q) => q.no.id === no); if (!pp || !c) return;
         const de = desliza, cm = de ? cam.clone() : cam; if (de) { cm.position.set(de.x, olho + chao(de.x, de.z), de.z); cm.rotation.set(de.pitch, de.yaw, 0, "YXZ"); cm.updateMatrixWorld(); } // já está indo: vale o destino
         const h = Math.max(1, el.clientHeight), fora = [[-1, -1], [1, -1], [-1, 1], [1, 1]].some(([sx, sy]) => { const v = pp.noMundo(c.x + (sx * c.w) / 2, c.y + (sy * c.h) / 2).project(cm); return v.z > 1 || Math.abs(v.x) > 0.97 || v.y > 1 - 120 / h || v.y < -1 + 100 / h; });
@@ -1087,22 +1143,31 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     const mirar = (x: number, y: number) => { const b = r.domElement.getBoundingClientRect(); return new THREE.Vector2(((x - b.left) / b.width) * 2 - 1, -((y - b.top) / b.height) * 2 + 1); };
     /** A ideia de um mapa sob o mouse (se nada estiver na frente dela). */
     const ideiaNoMouse = (e: PointerEvent) => {
-      ray.setFromCamera(mirar(e.clientX, e.clientY), cam); let papel: string | null = null;
+      ray.setFromCamera(mirar(e.clientX, e.clientY), cam); let papel: string | null = null, seta: string | null = null;
       for (const h of ray.intersectObjects([...papeis.values()].map((x) => x.papel.obj), false)) { const id = h.object.userData.mapa as string, pp = papeis.get(id)!.papel, q = pp.doUv(h.uv!), c = ideiaEm(pp.caixas, q.x, q.y); papel ??= id;
-        if (!c) continue; const f = frenteDe(ray, cena, new Set()); if (f && f.dist < h.distance - 0.05) return { papel: null, a: null }; return { papel, a: { id, c, ...q, pp, ponto: h.point } }; }
-      return { papel, a: null };
+        if (id === mao.current?.id) seta = setaEm(pp.caixas, pp.setas, q.x, q.y)?.id ?? null; if (!c) continue; const f = frenteDe(ray, cena, new Set()); if (f && f.dist < h.distance - 0.05) return { papel: null, a: null, seta: null }; return { papel, seta, a: { id, c, ...q, pp, ponto: h.point } }; }
+      return { papel, a: null, seta };
     };
+    // arrastar um mapa fechado: abre, leva junto com o mouse e fecha ao soltar. Pelo tema vai o mapa inteiro; por um ramo, ele e tudo o que está dentro
+    let peguei: { id: string; x: number; y: number; e: PointerEvent; pp: PapelDoMapa; c: Caixa; px: number; py: number; ponto: THREE.Vector3; abriu: boolean } | null = null;
+    const donoDoMapa = (id: string) => Object.entries(mapasRef.current ?? {}).flatMap(([sala, l]) => l.filter((x) => x.id === id).map((mapa) => ({ sala, mapa })))[0];
     let segura: { x: number; y: number; ponto: THREE.Vector3; plano: THREE.Plane; dir: THREE.Vector3; k: number; tema: THREE.Vector2 | null; andou: boolean } | null = null, toque = { t: 0, x: 0, y: 0, n: 0 };
     const pdown = (e: PointerEvent) => { e.preventDefault() /* não começa a selecionar texto da apostila */; if (!mao.current) r.domElement.focus({ preventScroll: true });
       if (mao.current) { // escrevendo na parede: o mouse numa ideia mexe nela; fora, olha em volta
-        mao.current.focar(); const { a } = ideiaNoMouse(e);
-        if (a?.id === mao.current.id) { toque = { t: e.timeStamp, x: e.clientX, y: e.clientY, n: e.timeStamp - toque.t < 400 && Math.hypot(e.clientX - toque.x, e.clientY - toque.y) < 5 ? toque.n + 1 : 1 };
+        mao.current.focar(); const { a, seta } = ideiaNoMouse(e);
+        if (a?.id === mao.current.id) { agarrar(e, a); return; }
+        if (seta) { mao.current.seta(seta); ini = null; return; }
+      } else if (mapaCb.current && !marcandoRef.current && !afixarRef.current) { const { a } = ideiaNoMouse(e); if (a) peguei = { id: a.id, x: e.clientX, y: e.clientY, e, pp: a.pp, c: a.c, px: a.x, py: a.y, ponto: a.ponto.clone(), abriu: false }; }
+      desliza = null; if (!peguei) arr = { x: e.clientX, y: e.clientY }; ini = { x: e.clientX, y: e.clientY }; r.domElement.setPointerCapture(e.pointerId); };
+    const agarrar = (e: PointerEvent, a: { c: Caixa; x: number; y: number; pp: PapelDoMapa; ponto: THREE.Vector3 }) => { if (!mao.current) return; toque = { t: e.timeStamp, x: e.clientX, y: e.clientY, n: e.timeStamp - toque.t < 400 && Math.hypot(e.clientX - toque.x, e.clientY - toque.y) < 5 ? toque.n + 1 : 1 };
           const n = a.pp.noMundo(a.x + 10, a.y).sub(a.pp.noMundo(a.x - 10, a.y)).normalize(), t = a.c.pai ? null : a.pp.noMundo(0, 0).project(cam), pm = mirar(e.clientX, e.clientY);
           segura = { x: e.clientX, y: e.clientY, ponto: a.ponto.clone(), dir: n, plano: new THREE.Plane().setFromNormalAndCoplanarPoint(new THREE.Vector3(0, 1, 0).cross(n).normalize(), a.ponto), k: a.pp.metros, tema: t && new THREE.Vector2(t.x - pm.x, t.y - pm.y), andou: false };
-          r.domElement.setPointerCapture(e.pointerId); mao.current.desce(a.c, a.x, a.y, toque.n, e.shiftKey); return; }
-      }
-      desliza = null; arr = ini = { x: e.clientX, y: e.clientY }; r.domElement.setPointerCapture(e.pointerId); };
+          r.domElement.setPointerCapture(e.pointerId); mao.current.desce(a.c, a.x, a.y, toque.n, e.shiftKey); };
     const pmove = (e: PointerEvent) => {
+      if (peguei && !segura) { const k = peguei;
+        if (!k.abriu) { if (Math.hypot(e.clientX - k.x, e.clientY - k.y) < 6) return; const d = donoDoMapa(k.id); if (!d) { peguei = null; return; } k.abriu = true; setMapaAberto(d); }
+        if (mao.current?.id !== k.id) return; // o editor aparece no próximo quadro
+        agarrar(k.e, { c: k.c, x: k.px, y: k.py, pp: k.pp, ponto: k.ponto }); if (!segura) return; }
       if (segura && mao.current) { const s = segura; if (!s.andou && Math.hypot(e.clientX - s.x, e.clientY - s.y) < 6) return; s.andou = true; desliza = null; const alvo = mirar(e.clientX, e.clientY);
         if (s.tema) { // pelo tema: o mapa inteiro anda pela parede
           ray.setFromCamera(alvo.add(s.tema), cam); const h = acharParede(ray, cena, semObras()), i = papeis.get(mao.current.id)?.i ?? -1; let d = -1; if (h) for (let o: THREE.Object3D | null = h.obj; o && d < 0; o = o.parent) d = salas.findIndex((q) => q.g === o);
@@ -1111,6 +1176,8 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         return; }
       if (!arr) return; yaw -= (e.clientX - arr.x) * 0.005; pitch = Math.max(-1.2, Math.min(1.2, pitch - (e.clientY - arr.y) * 0.005)); arr = { x: e.clientX, y: e.clientY }; };
     const pup = (e: PointerEvent) => {
+      if (peguei?.abriu) { segura = null; mao.current?.solta(); setTimeout(() => { peguei = null; if (mao.current) mao.current.fechar(); else setMapaAberto(null); }, 60); return; } // espera o último passo entrar e salva
+      peguei = null;
       if (segura) { segura = null; mao.current?.solta(); return; }
       arr = null; if (!ini || Math.hypot(e.clientX - ini.x, e.clientY - ini.y) > 5) return;
       const b = r.domElement.getBoundingClientRect();
@@ -1134,7 +1201,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       }
       const hObra = ray.intersectObjects(alvos, true)[0], { papel, a } = ideiaNoMouse(e);
       if (a && mapaCb.current) { // clicou num mapa: escreve nele ali mesmo
-        const d = Object.entries(mapasRef.current ?? {}).flatMap(([sala, l]) => l.filter((x) => x.id === a.id).map((mapa) => ({ sala, mapa })))[0]; if (d) { mao.current?.fechar(); setMapaAberto(d); return; }
+        const d = donoDoMapa(a.id); if (d) { mao.current?.fechar(); setMapaAberto(d); return; }
       }
       if (mao.current) { if (papel !== mao.current.id) mao.current.fechar(); return; } // clicou fora do mapa: terminou
       const ch = hObra?.object.userData.chave as string | undefined;
@@ -1142,7 +1209,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       if (o) setAberta(o);
     };
     r.domElement.addEventListener("pointerdown", pdown); r.domElement.addEventListener("pointermove", pmove); r.domElement.addEventListener("pointerup", pup);
-    r.domElement.addEventListener("pointercancel", () => { arr = ini = null; if (segura) { segura = null; mao.current?.solta(); } });
+    r.domElement.addEventListener("pointercancel", () => { arr = ini = null; if (peguei?.abriu) mao.current?.fechar(); peguei = null; if (segura) { segura = null; mao.current?.solta(); } });
     r.domElement.addEventListener("wheel", (e) => { if (!mao.current) return; desliza = null; const k = -Math.sign(e.deltaY) * 0.25, x = pos.x - Math.sin(yaw) * k, z = pos.z - Math.cos(yaw) * k; if (pode(x, pos.z)) pos.x = x; if (pode(pos.x, z)) pos.z = z; }, { passive: true }); // escrevendo na parede: a roda chega perto e afasta
     let solto: [number, number, number] | null = null;
     const narrasta = (e: PointerEvent) => {
@@ -1159,11 +1226,14 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
 
     const ajustar = () => { const w = el.clientWidth, h = el.clientHeight; r.setSize(w, h, false); cam.aspect = w / Math.max(1, h); cam.updateProjectionMatrix(); };
     const ro = new ResizeObserver(ajustar); ro.observe(el); ajustar();
-    let quadro = 0, antes = performance.now(), naSala = Math.max(0, salas.findIndex((x) => x.atual));
+    let quadro = 0, antes = performance.now(), naSala = ate, pedida = ate;
+    const abrirSeguinte = () => { abrirSala(salas.length); fazerMapas(); preparar(naSala).catch((e) => console.error("sala", e)); };
     const pv = new THREE.Vector3();
     const passo = () => {
       quadro = requestAnimationFrame(passo);
-      if (pausada.current) { antes = performance.now(); return; }
+      if (espiar) { const f = espiar; espiar = null; f(); }
+      if (pausada.current || !aberta1) { antes = performance.now(); return; }
+      conta++;
       const agora = performance.now(), dt = Math.min(0.05, (agora - antes) / 1000); antes = agora;
       const f = (teclas.has("w") || teclas.has("arrowup") ? 1 : 0) - (teclas.has("s") || teclas.has("arrowdown") ? 1 : 0);
       const l = (teclas.has("d") ? 1 : 0) - (teclas.has("a") ? 1 : 0);
@@ -1179,26 +1249,26 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       const ult = salas[salas.length - 1];
       if (ult && ult.pe !== null && salas.length < lista.current.length) {
         tmp.set(pos.x, 0, pos.z); ult.g.worldToLocal(tmp);
-        if (Math.abs(tmp.z - ult.pe) < PORTA_L / 2 && tmp.x < -ult.L / 2 + 0.3) { abrirSala(salas.length); fazerMapas(); }
+        if (Math.abs(tmp.z - ult.pe) < PORTA_L / 2 && tmp.x < -ult.L / 2 + 0.3) abrirSeguinte();
       }
       if (ult?.esc?.fundo && salas.length < lista.current.length) { // pisou na escada do fim: a sala seguinte começa a carregar
         tmp.set(pos.x, 0, pos.z); ult.g.worldToLocal(tmp);
-        if (Math.abs(tmp.x) < ESCADA.W / 2 && tmp.z < -ult.C + ESCADA.RUN * 0.8) { abrirSala(salas.length); fazerMapas(); }
+        if (Math.abs(tmp.x) < ESCADA.W / 2 && tmp.z < -ult.C + ESCADA.RUN * 0.8) abrirSeguinte();
       }
       for (let k = sumindo.length - 1; k >= 0; k--) { // o escuro do vão se desfaz em ~0,8 s
         const e = sumindo[k]; let op = 0;
         e.traverse((o) => { const m = (o as THREE.Mesh).material as THREE.MeshBasicMaterial | undefined; if (m) { m.opacity = Math.max(0, m.opacity - dt / 0.8); op = m.opacity; } });
         if (op <= 0) { e.parent?.remove(e); sumindo.splice(k, 1); }
       }
-      // piso que reflete: só na sala onde você está e nas vizinhas (as outras não redesenham a cena à toa)
-      const aqui = salas.findIndex(({ g, L, C }) => { tmp.set(pos.x, 0, pos.z); g.worldToLocal(tmp); return Math.abs(tmp.x) < L / 2 + 0.5 && tmp.z < 0.5 && tmp.z > -C - 0.5; });
-      if (aqui >= 0) salas.forEach((sa, j) => { sa.espelho.visible = Math.abs(j - aqui) <= 1; });
+      const aqui = salas.findIndex(({ g, L, C }) => { tmp.set(pos.x, 0, pos.z); g.worldToLocal(tmp); return g.visible && Math.abs(tmp.x) < L / 2 + 0.5 && tmp.z < 0.5 && tmp.z > -C - 0.5; });
+      if (aqui >= 0) aquiE = aqui;
       if (aqui >= 0 && aqui !== naSala) { // entrou de vez noutra sala (já no piso dela, fora da escada): a apostila ao lado troca junto
         const sa = salas[aqui]; tmp.set(pos.x, 0, pos.z); sa.g.worldToLocal(tmp);
         if (tmp.z < (sa.esc?.frente ? -ESCADA.RUN - 0.4 : -1.2) && tmp.z > -sa.C + (sa.esc?.fundo ? ESCADA.RUN + 0.4 : 1.2)) {
-          naSala = aqui; if (!sa.atual && lista.current[aqui]) entrarCb.current?.(lista.current[aqui]);
+          naSala = aqui; preparar(aqui).catch((e) => console.error("sala", e));
         }
       }
+      if (naSala !== pedida && lista.current[naSala]) { pedida = naSala; const sa = lista.current[naSala]; aCaminho.current.clear(); if (!sa.atual) { aCaminho.current.add(naSala); entrarCb.current?.(sa); } }
       cam.position.copy(pos); cam.rotation.set(pitch, yaw, 0, "YXZ");
       r.render(cena, cam);
       r.domElement.style.cursor = afixarRef.current || marcandoRef.current ? "crosshair" : "";
@@ -1229,17 +1299,18 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       }
       arrumarQuadros(quadros, w, hh); // um para cada lado, sem um tapar o outro
     };
-    pronto = true;
+    preparar(ate).catch((e) => { console.error("galeria", e); acender(vista = { salas: new Set([ate - 1, ate]), sombras: new Set([ate]) }); aberta1 = true; setAbrindo(false); });
     passo();
-    return () => { window.removeEventListener("keydown", lados, true); window.removeEventListener("keyup", solta); window.removeEventListener("blur", soltou); vivo = false; cartelas.current.clear(); colagens.current.clear(); porMapas.current = () => {}; parede3D.current = null; papeis.forEach((x) => x.papel.descartar()); saiuEm = Date.now(); cancelAnimationFrame(quadro); ro.disconnect(); r.dispose(); r.domElement.remove(); window.removeEventListener("pointermove", narrasta); window.removeEventListener("pointerup", nsolta); };
+    return () => { window.removeEventListener("keydown", lados, true); window.removeEventListener("keyup", solta); window.removeEventListener("blur", soltou); vivo = false; cartelas.current.clear(); colagens.current.clear(); porMapas.current = () => {}; parede3D.current = null; papeis.forEach((x) => x.papel.descartar()); saiuEm = Date.now(); cancelAnimationFrame(quadro); ro.disconnect(); alvoReflexo.dispose(); r.dispose(); r.forceContextLoss(); /* devolve a memória da placa de vídeo */ r.domElement.remove(); retomar = () => {}; window.removeEventListener("pointermove", narrasta); window.removeEventListener("pointerup", nsolta); };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [chaves]);
 
   return (
     <div className="h-full w-full" data-galeria>
       <div ref={caixa} className="relative h-full w-full overflow-hidden rounded-lg">
+        <div className={`pointer-events-none absolute inset-0 z-20 grid place-items-center bg-[#b9bbbd] text-[13px] text-black/50 transition-opacity duration-500 ${abrindo ? "opacity-100" : "opacity-0"}`}>Abrindo a galeria…</div>
         <div hidden={!!mapaAberto} className="pointer-events-none absolute bottom-2 left-2 z-10 rounded bg-black/45 px-2 py-1 text-[11.5px] text-white/90">
-          {marcando ? aviso || "Clique na parede onde o mapa mental vai ficar · Esc cancela" : afixar ? "Clique no ponto da obra onde o número fica" : "Clique e arraste para olhar · W A S D ou setas para andar · clique numa obra ou num mapa para abrir"}
+          {marcando ? aviso || "Clique na parede onde o mapa mental vai ficar · Esc cancela" : afixar ? "Clique no ponto da obra onde o número fica" : "Arraste para olhar · W A S D ou setas para andar · clique numa obra ou num mapa para abrir"}
         </div>
         {onMapa && !mapaAberto && <button onClick={() => setMarcando(marcando ? null : "novo")} aria-pressed={!!marcando} title="Fazer um mapa mental na parede"
           className={`absolute left-2 top-2 z-10 flex items-center gap-1.5 rounded px-2.5 py-1.5 text-[13px] ${marcando ? "bg-[#fffbf3] text-[#2b2520]" : "bg-black/45 text-white/90 hover:bg-black/65 hover:text-white"}`}><Network size={15} />{marcando ? "Cancelar" : "Mapa mental"}</button>}

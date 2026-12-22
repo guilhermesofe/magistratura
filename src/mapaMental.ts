@@ -1,7 +1,10 @@
 // Mapa mental: a árvore de ideias, o arranjo automático e o desenho (o mesmo desenho serve ao editor e à parede). Sem 3D aqui.
-export interface No { id: string; t: string; f: No[]; /** cor do ramo */ cor?: string; /** adesivo */ s?: string; /** empurrão dado pelo usuário (o ramo inteiro vai junto) */ dx?: number; dy?: number; /** lado (só nos ramos do centro) */ l?: "e" | "d" }
+export interface No { id: string; t: string; f: No[]; /** cor do ramo */ cor?: string; /** adesivo */ s?: string; /** empurrão dado pelo usuário (o ramo inteiro vai junto) */ dx?: number; dy?: number; /** lado (só nos ramos do centro) */ l?: "e" | "d"; /** balão (sem nada: caixa) */ b?: Balao }
+export type Balao = "redondo" | "nuvem" | "fala" | "losango" | "livre";
+/** Seta que o usuário puxa de uma ideia a outra. */
+export interface Seta { id: string; de: string; para: string; cor?: string }
 /** p: ponto na parede e n: para onde ela olha (medidas da sala); m: metros por ponto do desenho. */
-export interface MapaMental { id: string; p: [number, number, number]; n: [number, number, number]; m: number; raiz: No }
+export interface MapaMental { id: string; p: [number, number, number]; n: [number, number, number]; m: number; raiz: No; setas?: Seta[] }
 export type MapasPorSala = Record<string, MapaMental[]>;
 export const ESCALA_INICIAL = 0.0055;
 export const CORES_RAMO = ["#c0392b", "#1f5fa8", "#1f7a4d", "#d35400", "#7d3c98", "#a67c00", "#c2185b", "#37474f"];
@@ -24,6 +27,8 @@ export function comFilho(r: No, pai: string, novo: No, depoisDe?: string): No {
 }
 export const semNo = (r: No, id: string): No => ({ ...r, f: r.f.filter((f) => f.id !== id).map((f) => semNo(f, id)) });
 export const arrumado = (r: No): No => { const { dx: _x, dy: _y, ...n } = r; return { ...n, f: r.f.map(arrumado) }; };
+/** Liga duas ideias; repetir a mesma seta tira. */
+export const comSeta = (l: Seta[], de: string, para: string): Seta[] => (de === para ? l : l.some((s) => s.de === de && s.para === para) ? l.filter((s) => s.de !== de || s.para !== para) : [...l, { id: novoId(), de, para }]);
 export const vazio = (r: No) => !r.t.trim() && !r.s && !r.f.length;
 
 // ——— arranjo ———
@@ -40,6 +45,7 @@ export function arranjar(raiz: No, medir: Medir): Caixa[] {
     const linhas = no.t ? quebrar(no.t, nivel === 0 ? 300 : 230, mede) : [], larg = linhas.length ? Math.max(...linhas.map(mede)) : no.s ? 0 : tam * 3;
     const fig = no.s ? (linhas.length ? tam * 2 : tam * 3) : 0, vao = fig && larg ? 8 : 0;
     const c: Caixa = { no, pai, nivel, cor, lado, x: 0, y: 0, w: larg + fig + vao + 2 * px, h: Math.max(fig, Math.max(1, linhas.length) * tam * LINHA) + 2 * py, linhas, tam, larg, tx: (fig + vao) / 2, fig };
+    if (no.b === "nuvem") { c.w = c.w * 1.22 + 14; c.h = c.h * 1.35 + 14; } else if (no.b === "losango") { c.w *= 1.5; c.h *= 1.9; } else if (no.b === "redondo") c.w += c.h * 0.4;
     todas.push(c); const fs = no.f.map((f, i) => fazer(f, c, nivel + 1, f.cor ?? (nivel ? cor : CORES_RAMO[i % CORES_RAMO.length]), nivel ? lado : f.l ?? "d"));
     filhos.set(c, fs); alt.set(c, Math.max(c.h, soma(fs, nivel))); return c;
   };
@@ -50,15 +56,26 @@ export function arranjar(raiz: No, medir: Medir): Caixa[] {
         f.x = base + (l === "d" ? 1 : -1) * (c.w / 2 + (c.nivel ? 44 : 70) + f.w / 2) + fx; f.y = y + a / 2 + fy; y += a + vaoDe(c.nivel); por(f, fx, fy); } } };
   por(fazer(raiz, null, 0, COR_CENTRO, "d"), 0, 0); return todas;
 }
-export function limites(cs: Caixa[], folga = 14) {
+export function limites(cs0: Caixa[], folga = 14, setas: Seta[] = []) {
+  const cs: Pick<Caixa, "x" | "y" | "w" | "h">[] = [...cs0, ...setas.flatMap((s) => { const q = curvaDaSeta(cs0, s); return q ? [{ x: q.mx, y: q.my, w: 0, h: 0 }] : []; })];
   const x0 = Math.min(...cs.map((c) => c.x - c.w / 2)) - folga, y0 = Math.min(...cs.map((c) => c.y - c.h / 2)) - folga;
   return { x0, y0, w: Math.max(...cs.map((c) => c.x + c.w / 2)) + folga - x0, h: Math.max(...cs.map((c) => c.y + c.h / 2)) + folga - y0 };
 }
 
 /** A folha do mapa na parede: cresce em degraus de 64 pontos, para não refazer o papel a cada letra. */
-export function folha(cs: Caixa[]) { const l = limites(cs), g = 64, x0 = Math.floor(l.x0 / g) * g, y0 = Math.floor(l.y0 / g) * g; return { x0, y0, w: Math.ceil((l.x0 + l.w) / g) * g - x0, h: Math.ceil((l.y0 + l.h) / g) * g - y0 }; }
+export function folha(cs: Caixa[], setas: Seta[] = []) { const l = limites(cs, 14, setas), g = 64, x0 = Math.floor(l.x0 / g) * g, y0 = Math.floor(l.y0 / g) * g; return { x0, y0, w: Math.ceil((l.x0 + l.w) / g) * g - x0, h: Math.ceil((l.y0 + l.h) / g) * g - y0 }; }
 /** A ideia sob o ponto (x, y) do desenho. */
 export const ideiaEm = (cs: Caixa[], x: number, y: number, folga = 5) => [...cs].reverse().find((q) => Math.abs(x - q.x) < q.w / 2 + folga && Math.abs(y - q.y) < q.h / 2 + folga) ?? null;
+/** Curva da seta: sai da borda de uma ideia e chega na borda da outra, com uma leve barriga. (mx, my): o meio dela. */
+export function curvaDaSeta(cs: Caixa[], s: Seta) {
+  const a = cs.find((c) => c.no.id === s.de), b = cs.find((c) => c.no.id === s.para); if (!a || !b) return null;
+  const d = Math.hypot(b.x - a.x, b.y - a.y) || 1, cx = (a.x + b.x) / 2 - ((b.y - a.y) / d) * d * 0.22, cy = (a.y + b.y) / 2 + ((b.x - a.x) / d) * d * 0.22;
+  const borda = (c: Caixa, folga: number) => { const x = cx - c.x, y = cy - c.y, a = Math.abs(x) / (c.w / 2 + folga), b = Math.abs(y) / (c.h / 2 + folga), k = Math.min(1, 1 / Math.max(1e-6, c.no.b === "losango" ? a + b : c.no.b === "nuvem" ? Math.hypot(a, b) : Math.max(a, b))); return [c.x + x * k, c.y + y * k]; };
+  const [x0, y0] = borda(a, 3), [x1, y1] = borda(b, 6); return { x0, y0, cx, cy, x1, y1, mx: (x0 + 2 * cx + x1) / 4, my: (y0 + 2 * cy + y1) / 4 };
+}
+/** A seta sob o ponto (x, y). */
+export const setaEm = (cs: Caixa[], setas: Seta[], x: number, y: number, folga = 9) => setas.find((s) => { const q = curvaDaSeta(cs, s); if (!q) return false;
+  for (let i = 0; i <= 40; i++) { const t = i / 40, u = 1 - t; if (Math.hypot(u * u * q.x0 + 2 * u * t * q.cx + t * t * q.x1 - x, u * u * q.y0 + 2 * u * t * q.cy + t * t * q.y1 - y) < folga) return true; } return false; }) ?? null;
 // cursor: cada quebra de linha (espaço ou Enter) gasta uma letra do texto
 const inicioDaLinha = (c: Caixa, i: number) => c.linhas.slice(0, i).reduce((s, l) => s + l.length + 1, 0);
 const topoDaLinha = (c: Caixa, i: number) => c.y + (i - Math.max(1, c.linhas.length) / 2) * c.tam * LINHA;
@@ -76,23 +93,36 @@ export function marcasDoTexto(c: Caixa, a: number, b: number, medir: Medir) {
 
 // ——— desenho ———
 /** A ideia em que se escreve: contorno, cursor e trecho selecionado, desenhados na própria parede. */
-export interface Foco { id: string; a: number; b: number; cursor: boolean }
-export const corDoTexto = (c: Caixa) => (c.nivel < 2 ? "#ffffff" : "#2b2520");
-export function desenhar(cx: CanvasRenderingContext2D, cs: Caixa[], figuras: Map<string, CanvasImageSource>, foco?: Foco | null) {
+export interface Foco { id: string; a: number; b: number; cursor: boolean; /** seta escolhida */ seta?: string | null }
+export const corDoTexto = (c: Caixa) => (c.no.b === "livre" ? (c.nivel ? c.cor : COR_CENTRO) : c.nivel < 2 ? "#ffffff" : "#2b2520");
+/** O contorno do balão (folga: afasta a linha para fora, para o destaque). */
+export function contornoDoBalao(cx: CanvasRenderingContext2D, c: Pick<Caixa, "x" | "y" | "w" | "h" | "nivel"> & { no: Pick<No, "b"> }, folga = 0) {
+  const w = c.w + 2 * folga, h = c.h + 2 * folga, x = c.x - w / 2, y = c.y - h / 2, canto = c.nivel === 0 ? 20 : c.nivel === 1 ? 12 : 9; cx.beginPath();
+  if (c.no.b === "losango") { cx.moveTo(c.x, y); cx.lineTo(x + w, c.y); cx.lineTo(c.x, y + h); cx.lineTo(x, c.y); cx.closePath(); }
+  else if (c.no.b === "nuvem") { const n = Math.max(8, Math.min(16, Math.round((w + h) / 34))), p = (i: number, k: number) => [c.x + (Math.cos((i / n) * Math.PI * 2) * w * k) / 2, c.y + (Math.sin((i / n) * Math.PI * 2) * h * k) / 2]; // gomos em volta
+    cx.moveTo(...(p(0, 0.9) as [number, number])); for (let i = 0; i < n; i++) cx.quadraticCurveTo(...(p(i + 0.5, 1.16) as [number, number]), ...(p(i + 1, 0.9) as [number, number])); cx.closePath(); }
+  else if (c.no.b === "fala") { const r = Math.min(canto, h / 2), q = x + Math.min(w * 0.3, 40); cx.moveTo(x + r, y); cx.arcTo(x + w, y, x + w, y + h, r); cx.arcTo(x + w, y + h, x, y + h, r); cx.lineTo(q + 9, y + h); cx.lineTo(q - 8, y + h + 12); cx.lineTo(q - 7, y + h); cx.arcTo(x, y + h, x, y, r); cx.arcTo(x, y, x + w, y, r); cx.closePath(); }
+  else cx.roundRect(x, y, w, h, c.no.b === "redondo" ? h / 2 : Math.min(canto, c.h * 0.3) + folga);
+}
+export function desenhar(cx: CanvasRenderingContext2D, cs: Caixa[], figuras: Map<string, CanvasImageSource>, foco?: Foco | null, setas: Seta[] = []) {
   cx.lineCap = "round"; cx.textBaseline = "middle"; cx.textAlign = "center";
   for (const c of cs) if (c.pai) { const p = c.pai, s = c.x >= p.x ? 1 : -1, x0 = p.x + (s * p.w) / 2 - s * 4, x1 = c.x - (s * c.w) / 2, k = Math.max(24, Math.abs(x1 - x0) * 0.5);
     cx.strokeStyle = c.cor; cx.lineWidth = c.nivel === 1 ? 5 : 3; cx.beginPath(); cx.moveTo(x0, p.y); cx.bezierCurveTo(x0 + s * k, p.y, x1 - s * k, c.y, x1, c.y); cx.stroke(); }
   for (const c of cs) {
-    const x = c.x - c.w / 2, y = c.y - c.h / 2; cx.beginPath(); cx.roundRect(x, y, c.w, c.h, c.nivel === 0 ? 20 : c.nivel === 1 ? 12 : 9);
-    if (c.nivel < 2) { cx.fillStyle = c.cor; cx.fill(); } else { cx.fillStyle = "#fffdf8"; cx.fill(); cx.strokeStyle = c.cor; cx.lineWidth = 1.8; cx.stroke(); }
+    contornoDoBalao(cx, c);
+    if (c.no.b === "livre") { /* só o texto */ } else if (c.nivel < 2) { cx.fillStyle = c.cor; cx.fill(); } else { cx.fillStyle = "#fffdf8"; cx.fill(); cx.strokeStyle = c.cor; cx.lineWidth = 1.8; cx.stroke(); }
     const g = c.no.s && figuras.get(c.no.s); if (g) { const w = (g as HTMLImageElement).width || 1, h = (g as HTMLImageElement).height || 1, k = c.fig / Math.max(w, h), meio = c.larg ? c.x - c.larg / 2 - 4 : c.x; cx.drawImage(g, meio - (w * k) / 2, c.y - (h * k) / 2, w * k, h * k); }
     const f = foco?.id === c.no.id ? foco : null, cor = corDoTexto(c);
-    if (f) { cx.strokeStyle = "#b8975e"; cx.lineWidth = 3; cx.beginPath(); cx.roundRect(x - 5, y - 5, c.w + 10, c.h + 10, c.nivel === 0 ? 24 : 15); cx.stroke();
-      if (f.a !== f.b) { cx.fillStyle = c.nivel < 2 ? "rgba(255,255,255,0.35)" : "rgba(31,95,168,0.25)"; for (const q of marcasDoTexto(c, f.a, f.b, medirNaTela)) cx.fillRect(q.x, q.y, q.w, q.h); } }
+    if (f) { cx.strokeStyle = "#b8975e"; cx.lineWidth = 3; contornoDoBalao(cx, c, 5); cx.stroke();
+      if (f.a !== f.b) { cx.fillStyle = c.nivel < 2 && c.no.b !== "livre" ? "rgba(255,255,255,0.35)" : "rgba(31,95,168,0.25)"; for (const q of marcasDoTexto(c, f.a, f.b, medirNaTela)) cx.fillRect(q.x, q.y, q.w, q.h); } }
     cx.font = fonteDe(c.nivel); cx.fillStyle = cor;
     if (f && !c.linhas.length && !c.no.s) { cx.globalAlpha = 0.45; cx.fillText(c.nivel ? "Ideia" : "Tema", c.x, c.y + 1); cx.globalAlpha = 1; }
     if (f?.cursor && f.a === f.b) for (const q of marcasDoTexto(c, f.a, f.b, medirNaTela)) cx.fillRect(q.x - 1, q.y + 1, 2, q.h - 2); const a = c.tam * LINHA; c.linhas.forEach((l, i) => cx.fillText(l, c.x + c.tx, c.y + (i - (c.linhas.length - 1) / 2) * a + 1));
   }
+  for (const s of setas) { const q = curvaDaSeta(cs, s); if (!q) continue; const ang = Math.atan2(q.y1 - q.cy, q.x1 - q.cx), cor = s.cor ?? COR_CENTRO, P = 13;
+    const linha = () => { cx.beginPath(); cx.moveTo(q.x0, q.y0); cx.quadraticCurveTo(q.cx, q.cy, q.x1 - Math.cos(ang) * P * 0.7, q.y1 - Math.sin(ang) * P * 0.7); cx.stroke(); };
+    if (foco?.seta === s.id) { cx.strokeStyle = "rgba(184,151,94,0.75)"; cx.lineWidth = 11; linha(); }
+    cx.strokeStyle = cor; cx.lineWidth = 3; linha(); cx.fillStyle = cor; cx.beginPath(); cx.moveTo(q.x1, q.y1); for (const l of [-0.45, 0.45]) cx.lineTo(q.x1 - Math.cos(ang + l) * P, q.y1 - Math.sin(ang + l) * P); cx.closePath(); cx.fill(); }
 }
 let regua: CanvasRenderingContext2D | null = null;
 export const medirNaTela: Medir = (t, f) => { regua ??= document.createElement("canvas").getContext("2d")!; if (regua.font !== f) regua.font = f; return regua.measureText(t).width; };

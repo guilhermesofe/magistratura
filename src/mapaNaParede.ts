@@ -2,7 +2,7 @@
 // em canto, chão ou teto.
 import * as THREE from "three";
 import { bancoDeAdesivos, figura } from "./adesivos";
-import { arranjar, desenhar, folha, medirNaTela, type Caixa, type Foco, type MapaMental } from "./mapaMental";
+import { arranjar, desenhar, folha, medirNaTela, type Caixa, type Foco, type MapaMental, type Seta } from "./mapaMental";
 
 const FORA = 0.02; // distância da parede (m)
 const dentro = (o: THREE.Object3D | null, s: (o: THREE.Object3D) => boolean) => { for (; o; o = o.parent) if (s(o)) return true; return false; };
@@ -34,10 +34,10 @@ function andar(sala: THREE.Object3D, p: THREE.Vector3, n0: THREE.Vector3, lado: 
 export interface Trilha { p: THREE.Vector3; n: THREE.Vector3; pts: { p: THREE.Vector3; n: THREE.Vector3 }[]; e: number; d: number; y: number; baixo: number; alto: number }
 /** O pedaço de parede livre em volta do ponto p (medidas da sala): até onde vai para cada lado, e do chão ao teto. */
 export function trilhaDaParede(sala: THREE.Object3D, pl: THREE.Vector3, nl: THREE.Vector3, ignora: Set<THREE.Object3D>, ate = 7): Trilha {
-  sala.updateWorldMatrix(true, true);
+  sala.updateWorldMatrix(true, true); const acesa = sala.visible; sala.visible = true; // a sala pode estar apagada (longe ou ainda em preparo): a parede é a mesma
   const p = sala.localToWorld(pl.clone()), n = nl.clone().transformDirection(sala.matrixWorld).setY(0).normalize();
   const ray = new THREE.Raycaster(p.clone().addScaledVector(n, 0.15), new THREE.Vector3(0, 1, 0), 0, 8), teto = solido(ray, sala, ignora);
-  const esq = andar(sala, p, n, -1, ate, ignora), dir = andar(sala, p, n, 1, ate, ignora);
+  const esq = andar(sala, p, n, -1, ate, ignora), dir = andar(sala, p, n, 1, ate, ignora); sala.visible = acesa;
   return { p, n, pts: [...esq.reverse(), { p, n }, ...dir], e: esq.length * PASSO, d: dir.length * PASSO, y: pl.y, baixo: 0.2, alto: pl.y + (teto ? teto.dist : 2) - 0.12 };
 }
 /** Papel de w × h (m) nessa parede. (ax, ay): o ponto do papel, a partir do canto de cima à esquerda, que fica em p (o tema do mapa).
@@ -67,19 +67,19 @@ export async function figurasDoMapa(ids: string[]) {
 }
 /** O papel de um mapa na sala: pinta de novo na hora (serve para mostrar e para escrever na própria parede). */
 export class PapelDoMapa {
-  obj: THREE.Mesh<THREE.BufferGeometry, THREE.MeshBasicMaterial>; caixas: Caixa[] = [];
+  obj: THREE.Mesh<THREE.BufferGeometry, THREE.MeshBasicMaterial>; caixas: Caixa[] = []; setas: Seta[] = [];
   private tela = document.createElement("canvas"); private onde = ""; private forma = ""; private trilha!: Trilha; private med!: ReturnType<typeof medidasDoPapel>; private f = { x0: 0, y0: 0, w: 1, h: 1 }; private escala = 1;
   constructor(private sala: THREE.Object3D, id: string, private ignora: () => Set<THREE.Object3D>) {
     this.obj = new THREE.Mesh(new THREE.BufferGeometry(), new THREE.MeshBasicMaterial({ transparent: true, toneMapped: false, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2 }));
     this.obj.userData.mapa = id; this.obj.renderOrder = 2; sala.add(this.obj);
   }
   pintar(m: MapaMental, figs: Map<string, HTMLImageElement>, foco?: Foco | null) {
-    const cs = (this.caixas = arranjar(m.raiz, medirNaTela)), f = (this.f = folha(cs)), q = Math.min(2.5, 4096 / Math.max(f.w, f.h)), W = Math.ceil(f.w * q), H = Math.ceil(f.h * q), mt = this.obj.material;
+    const cs = (this.caixas = arranjar(m.raiz, medirNaTela)), setas = (this.setas = m.setas ?? []), f = (this.f = folha(cs, setas)), q = Math.min(2.5, 4096 / Math.max(f.w, f.h)), W = Math.ceil(f.w * q), H = Math.ceil(f.h * q), mt = this.obj.material;
     const onde = JSON.stringify([m.p, m.n]), forma = JSON.stringify([onde, f, m.m]);
     if (onde !== this.onde) { this.onde = onde; this.trilha = trilhaDaParede(this.sala, new THREE.Vector3(...m.p), new THREE.Vector3(...m.n), this.ignora()); }
     if (forma !== this.forma) { this.forma = forma; this.escala = m.m; this.med = medidasDoPapel(this.trilha, f.w * m.m, f.h * m.m, -f.x0 * m.m, -f.y0 * m.m); this.obj.geometry.dispose(); this.obj.geometry = papelNaParede(this.sala, this.trilha, this.med); }
     if (!mt.map || this.tela.width !== W || this.tela.height !== H) { mt.map?.dispose(); this.tela.width = W; this.tela.height = H; const novo = !mt.map; mt.map = new THREE.CanvasTexture(this.tela); mt.map.colorSpace = THREE.SRGBColorSpace; mt.map.anisotropy = 8; if (novo) mt.needsUpdate = true; }
-    const cx = this.tela.getContext("2d")!; cx.setTransform(1, 0, 0, 1, 0, 0); cx.clearRect(0, 0, W, H); cx.setTransform(q, 0, 0, q, -f.x0 * q, -f.y0 * q); desenhar(cx, cs, figs, foco); mt.map.needsUpdate = true;
+    const cx = this.tela.getContext("2d")!; cx.setTransform(1, 0, 0, 1, 0, 0); cx.clearRect(0, 0, W, H); cx.setTransform(q, 0, 0, q, -f.x0 * q, -f.y0 * q); desenhar(cx, cs, figs, foco, setas); mt.map.needsUpdate = true;
   }
   /** ponto do desenho sob o mouse (a partir do uv do raio) */
   doUv(uv: THREE.Vector2) { return { x: this.f.x0 + uv.x * this.f.w, y: this.f.y0 + (1 - uv.y) * this.f.h }; }

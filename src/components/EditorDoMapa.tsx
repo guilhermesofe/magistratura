@@ -1,18 +1,28 @@
 // Escrever o mapa mental NA PRÓPRIA PAREDE (a apostila continua ao lado). Aqui ficam o texto, o teclado e os botões; quem desenha é a galeria.
 import { useCallback, useEffect, useLayoutEffect, useRef, useState, type MutableRefObject } from "react";
-import { Check, CornerDownRight, ListTree, Minus, Move, Plus, Sticker, Trash2, Undo2, Wand2, X } from "lucide-react";
-import { acharNo, adesivosDoMapa, arrumado, comFilho, CORES_RAMO, fonteDe, fontesDoMapa, letraEm, medirNaTela, mudarNo, novoNo, paiDe, semNo, type Caixa, type Foco, type MapaMental, type No } from "../mapaMental";
+import { Check, CornerDownRight, MessageCircle, MoveUpRight, ListTree, Minus, Move, Plus, Sticker, Trash2, Undo2, Wand2, X } from "lucide-react";
+import { acharNo, adesivosDoMapa, arrumado, comFilho, comSeta, contornoDoBalao, CORES_RAMO, fonteDe, fontesDoMapa, letraEm, medirNaTela, mudarNo, novoNo, paiDe, semNo, type Caixa, type Balao, type Foco, type MapaMental, type No, type Seta } from "../mapaMental";
 import { figurasDoMapa } from "../mapaNaParede";
 import { PainelAdesivos } from "./PainelAdesivos";
+
+const BALOES: [Balao | undefined, string][] = [[undefined, "Caixa"], ["redondo", "Redondo"], ["nuvem", "Nuvem"], ["fala", "Fala"], ["losango", "Losango"], ["livre", "Só o texto"]];
+/** O desenho de cada balão no botão (o mesmo traço da parede). */
+function Miniatura({ b }: { b?: Balao }) {
+  const pinta = (e: HTMLCanvasElement | null) => { const cx = e?.getContext("2d"); if (!cx) return; cx.setTransform(2, 0, 0, 2, 0, 0); cx.clearRect(0, 0, 44, 30);
+    if (b === "livre") { cx.font = '600 15px "Newsreader Variable", serif'; cx.textAlign = "center"; cx.fillStyle = "#2b2520"; cx.fillText("Abc", 22, 19); return; }
+    contornoDoBalao(cx, { x: 22, y: b === "fala" ? 11 : 15, w: 34, h: b === "fala" ? 15 : b === "losango" || b === "nuvem" ? 23 : 18, nivel: 2, no: { b } }); cx.strokeStyle = "#2b2520"; cx.lineWidth = 1.6; cx.stroke(); };
+  return <canvas ref={pinta} width={88} height={60} style={{ width: 44, height: 30 }} />;
+}
 
 /** O que a galeria oferece: pintar o mapa na parede e manter a ideia à vista. */
 export interface ParedeDoMapa { pintar: (sala: string, m: MapaMental, figs: Map<string, HTMLImageElement>, foco: Foco | null) => void; mostrar: (id: string, no: string, inteiro?: boolean) => void }
 /** O que o editor oferece à galeria (o mouse acontece lá). */
-export interface MaoDoMapa { id: string; desce: (c: Caixa, x: number, y: number, vezes: number, shift: boolean) => void; arrasta: (dx: number, dy: number) => void; lugar: (p: MapaMental["p"], n: MapaMental["n"]) => void; solta: () => void; focar: () => void; fechar: () => void; repintar: () => void; mapa: () => MapaMental }
+export interface MaoDoMapa { id: string; desce: (c: Caixa, x: number, y: number, vezes: number, shift: boolean) => void; seta: (id: string) => void; arrasta: (dx: number, dy: number) => void; lugar: (p: MapaMental["p"], n: MapaMental["n"]) => void; solta: () => void; focar: () => void; fechar: () => void; repintar: () => void; mapa: () => MapaMental }
 
 export function EditorDoMapa({ sala, mapa, parede, mao, onSalvar, onFechar, onMover, onApagar }: { sala: string; mapa: MapaMental; parede: MutableRefObject<ParedeDoMapa | null>; mao: MutableRefObject<MaoDoMapa | null>;
   onSalvar: (m: MapaMental) => void; onFechar: () => void; onMover: (m: MapaMental) => void; onApagar: () => void }) {
   const [m, setM] = useState(mapa), [sel, setSel] = useState(mapa.raiz.id), [painel, setPainel] = useState(false), [figs, setFigs] = useState(new Map<string, HTMLImageElement>());
+  const [baloes, setBaloes] = useState(false), [ligando, setLigando] = useState(false), [setaSel, setSetaSel] = useState<string | null>(null), setas = m.setas ?? [];
   const [ponta, setPonta] = useState({ a: 0, b: 0, cursor: true }), campo = useRef<HTMLTextAreaElement>(null);
   // salvar sozinho: pouco depois de cada mudança e ao sair
   const salvo = useRef(mapa), atual = useRef(m), cb = useRef(onSalvar); atual.current = m; cb.current = onSalvar;
@@ -20,16 +30,17 @@ export function EditorDoMapa({ sala, mapa, parede, mao, onSalvar, onFechar, onMo
   useEffect(() => { const t = setTimeout(gravar, 600); return () => clearTimeout(t); }, [m, gravar]);
   useEffect(() => gravar, [gravar]);
   // desfazer (Ctrl+Z): letras seguidas na mesma ideia contam como uma mudança só
-  const antes = useRef<{ raiz: No; sel: string; tipo: string }[]>([]);
-  const mudar = (raiz: No, tipo = "", novoSel = sel) => { const u = antes.current[antes.current.length - 1]; if (!tipo || u?.tipo !== tipo) antes.current = [...antes.current.slice(-99), { raiz: m.raiz, sel, tipo }]; setM({ ...m, raiz }); setSel(novoSel); };
-  const desfazer = () => { const u = antes.current.pop(); if (u) { setM((q) => ({ ...q, raiz: u.raiz })); setSel(u.sel); } };
+  const antes = useRef<{ raiz: No; setas?: Seta[]; sel: string; tipo: string }[]>([]);
+  const mudar = (raiz: No, tipo = "", novoSel = sel) => { const u = antes.current[antes.current.length - 1]; if (!tipo || u?.tipo !== tipo) antes.current = [...antes.current.slice(-99), { raiz: m.raiz, setas: m.setas, sel, tipo }]; setM({ ...m, raiz, setas: tipo ? m.setas : m.setas?.filter((s) => acharNo(raiz, s.de) && acharNo(raiz, s.para)) }); setSel(novoSel); setSetaSel(null); };
+  const mudarSetas = (l: Seta[]) => { antes.current = [...antes.current.slice(-99), { raiz: m.raiz, setas: m.setas, sel, tipo: "" }]; setM({ ...m, setas: l }); };
+  const desfazer = () => { const u = antes.current.pop(); if (u) { setM((q) => ({ ...q, raiz: u.raiz, setas: u.setas })); setSel(u.sel); setSetaSel(null); } };
 
   const no = acharNo(m.raiz, sel) ?? m.raiz, centro = no.id === m.raiz.id, nivel = centro ? 0 : m.raiz.f.some((f) => f.id === no.id) ? 1 : 2;
   const corAtual = (() => { for (const f of m.raiz.f) { let c: string | undefined; const v = (n: No, cor?: string) => { const k = n.cor ?? cor; if (n.id === no.id) c = k; n.f.forEach((q) => v(q, k)); }; v(f); if (c) return c; } })();
   const ids = adesivosDoMapa(m.raiz).join("|");
   useEffect(() => { let vivo = true; figurasDoMapa(ids ? ids.split("|") : []).then((f) => { if (vivo) setFigs(f); }).catch(() => {}); return () => { vivo = false; }; }, [ids]);
-  const pintar = () => parede.current?.pintar(sala, m, figs, { id: no.id, ...ponta }), pinta = useRef(pintar); pinta.current = pintar;
-  useLayoutEffect(() => { pinta.current(); }, [m, figs, no.id, ponta]);
+  const pintar = () => parede.current?.pintar(sala, m, figs, { id: setaSel ? "" : no.id, ...ponta, seta: setaSel }), pinta = useRef(pintar); pinta.current = pintar;
+  useLayoutEffect(() => { pinta.current(); }, [m, figs, no.id, ponta, setaSel]);
   useEffect(() => { let vivo = true; fontesDoMapa().then(() => { if (vivo) pinta.current(); }); parede.current?.mostrar(mapa.id, mapa.raiz.id, true); return () => { vivo = false; }; }, []); // eslint-disable-line react-hooks/exhaustive-deps
   const segurando = useRef<{ id: string; dx: number; dy: number; raiz: No; andou: boolean } | null>(null);
   useEffect(() => { if (!segurando.current) parede.current?.mostrar(m.id, no.id); }, [m, no.id, parede]); // a ideia em que se escreve nunca sai da vista
@@ -41,22 +52,24 @@ export function EditorDoMapa({ sala, mapa, parede, mao, onSalvar, onFechar, onMo
 
   const ramo = () => { const n = novoNo(); mudar(comFilho(m.raiz, sel, n), "", n.id); };
   const irmao = () => { const p = paiDe(m.raiz, sel); if (!p) return ramo(); const n = novoNo(); mudar(comFilho(m.raiz, p.id, n, sel), "", n.id); };
-  const apagar = () => { const p = paiDe(m.raiz, sel); if (!p) return; const i = p.f.findIndex((f) => f.id === sel); mudar(semNo(m.raiz, sel), "", (p.f[i - 1] ?? p.f[i + 1] ?? p).id); };
+  const apagar = () => { if (setaSel) { mudarSetas(setas.filter((s) => s.id !== setaSel)); setSetaSel(null); return; } const p = paiDe(m.raiz, sel); if (!p) return; const i = p.f.findIndex((f) => f.id === sel); mudar(semNo(m.raiz, sel), "", (p.f[i - 1] ?? p.f[i + 1] ?? p).id); };
   const fechar = () => { gravar(); onFechar(); };
   // o mouse na parede: clicar põe o cursor na letra; dois cliques marcam o texto; arrastar leva o ramo (ou o mapa inteiro, pelo tema)
   mao.current = {
-    id: m.id, mapa: () => atual.current, fechar, repintar: () => pinta.current(), focar: () => campo.current?.focus({ preventScroll: true }),
+    id: m.id, mapa: () => atual.current, fechar: () => (ligando ? setLigando(false) : fechar()), repintar: () => pinta.current(), focar: () => campo.current?.focus({ preventScroll: true }),
+    seta: (id) => { setSetaSel(id); setLigando(false); setBaloes(false); campo.current?.focus({ preventScroll: true }); },
     desce: (c, x, y, vezes, shift) => {
+      setSetaSel(null); setBaloes(false); if (ligando) { setLigando(false); if (c.no.id !== no.id) mudarSetas(comSeta(setas, no.id, c.no.id)); return; }
       const i = letraEm(c, x, y, medirNaTela), t: [number, number] = vezes > 1 ? [0, c.no.t.length] : shift && c.no.id === sel ? [Math.min(ponta.a, i), Math.max(ponta.b, i)] : [i, i];
       if (c.no.id === sel) { campo.current?.focus({ preventScroll: true }); campo.current?.setSelectionRange(...t); lerPonta(); } else { pedido.current = t; setSel(c.no.id); }
       segurando.current = { id: c.no.id, dx: c.no.dx ?? 0, dy: c.no.dy ?? 0, raiz: m.raiz, andou: false };
     },
-    arrasta: (dx, dy) => { const a = segurando.current; if (!a) return; if (!a.andou) { a.andou = true; antes.current = [...antes.current.slice(-99), { raiz: a.raiz, sel: a.id, tipo: "" }]; } setM((q) => ({ ...q, raiz: mudarNo(a.raiz, a.id, (n) => ({ ...n, dx: Math.round(a.dx + dx), dy: Math.round(a.dy + dy) })) })); },
+    arrasta: (dx, dy) => { const a = segurando.current; if (!a) return; if (!a.andou) { a.andou = true; antes.current = [...antes.current.slice(-99), { raiz: a.raiz, setas: atual.current.setas, sel: a.id, tipo: "" }]; } setM((q) => ({ ...q, raiz: mudarNo(a.raiz, a.id, (n) => ({ ...n, dx: Math.round(a.dx + dx), dy: Math.round(a.dy + dy) })) })); },
     lugar: (p, n) => setM((q) => ({ ...q, p, n })), solta: () => { segurando.current = null; },
   };
   useEffect(() => () => { mao.current = null; }, [mao]);
   useEffect(() => { // Esc fecha o painel ou termina o mapa, sem fechar a apostila
-    const t = (e: KeyboardEvent) => { if (e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation(); if (painel) { setPainel(false); campo.current?.focus({ preventScroll: true }); } else fechar(); }
+    const t = (e: KeyboardEvent) => { if (e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation(); if (ligando || baloes) { setLigando(false); setBaloes(false); } else if (painel) { setPainel(false); campo.current?.focus({ preventScroll: true }); } else fechar(); }
       else if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "z" && document.activeElement === campo.current) { e.preventDefault(); e.stopImmediatePropagation(); desfazer(); } };
     window.addEventListener("keydown", t, true); return () => window.removeEventListener("keydown", t, true);
   });
@@ -70,21 +83,25 @@ export function EditorDoMapa({ sala, mapa, parede, mao, onSalvar, onFechar, onMo
         onChange={(e) => mudar(mudarNo(m.raiz, no.id, (n) => ({ ...n, t: e.target.value })), `texto:${no.id}`)}
         onKeyDown={(e) => { e.stopPropagation(); if (e.nativeEvent.isComposing) return;
           if (e.key === "Tab") { e.preventDefault(); if (!e.shiftKey) ramo(); else { const p = paiDe(m.raiz, sel); if (p) setSel(p.id); } } else if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); irmao(); }
+          else if (setaSel && (e.key === "Delete" || e.key === "Backspace")) { e.preventDefault(); apagar(); }
           else if (e.key === "Backspace" && !no.t && !centro) { e.preventDefault(); apagar(); } }}
         className="absolute left-1/2 top-1/2 h-24 resize-none overflow-hidden opacity-0" style={{ font: fonteDe(nivel), width: nivel ? 238 : 308, padding: 0, border: 0 }} />
       <div className={`${barra} absolute left-2 right-2 top-2 mx-auto w-fit justify-center`} onMouseDown={segura}>
         <button className={bot} onClick={ramo} title="Cria uma ideia dentro desta (Tab)"><CornerDownRight size={15} />Ramo</button>
         <button className={bot} onClick={irmao} disabled={centro} title="Cria uma ideia ao lado desta (Enter)"><ListTree size={15} />Ao lado</button>{risco}
-        {CORES_RAMO.map((q) => <button key={q} onClick={() => mudar(mudarNo(m.raiz, no.id, (n) => ({ ...n, cor: q })))} disabled={centro} title="Cor do ramo" className={`mx-[3px] h-4 w-4 rounded-full disabled:opacity-25 ${!centro && corAtual === q ? "ring-2 ring-[#2b2520] ring-offset-1" : ""}`} style={{ background: q }} />)}{risco}
+        {CORES_RAMO.map((q) => <button key={q} onClick={() => (setaSel ? mudarSetas(setas.map((s) => (s.id === setaSel ? { ...s, cor: q } : s))) : mudar(mudarNo(m.raiz, no.id, (n) => ({ ...n, cor: q }))))} disabled={centro && !setaSel} title={setaSel ? "Cor da seta" : "Cor do ramo"} className={`mx-[3px] h-4 w-4 rounded-full disabled:opacity-25 ${(setaSel ? setas.find((s) => s.id === setaSel)?.cor : !centro && corAtual) === q ? "ring-2 ring-[#2b2520] ring-offset-1" : ""}`} style={{ background: q }} />)}{risco}
+        <div className="relative"><button className={bot} onClick={() => { setBaloes(!baloes); setLigando(false); }} aria-pressed={baloes} title="Formato do balão desta ideia"><MessageCircle size={15} />Balão</button>
+          {baloes && <div className="absolute left-0 top-full z-10 mt-2 grid w-[212px] grid-cols-3 gap-1 rounded-lg border border-black/10 bg-[#fffbf3] p-1.5 shadow-lg">{BALOES.map(([b, nome]) => <button key={nome} onClick={() => { mudar(mudarNo(m.raiz, no.id, ({ b: _b, ...n }) => (b ? { ...n, b } : n))); setBaloes(false); }} className={`flex flex-col items-center rounded px-1 py-1 text-[11px] hover:bg-black/8 ${no.b === b ? "bg-black/8 font-semibold" : ""}`}><Miniatura b={b} />{nome}</button>)}</div>}</div>
+        <button className={`${bot} ${ligando ? "bg-[#2b2520] text-white hover:bg-[#2b2520]" : ""}`} onClick={() => { setLigando(!ligando); setBaloes(false); setSetaSel(null); }} aria-pressed={ligando} title="Puxar uma seta desta ideia até outra"><MoveUpRight size={15} />Seta</button>
         <button className={bot} onClick={() => setPainel(!painel)} aria-pressed={painel} title="Colocar um adesivo nesta ideia"><Sticker size={15} />Adesivo</button>
         {no.s && <button className={bot} onClick={() => mudar(mudarNo(m.raiz, no.id, ({ s: _s, ...n }) => n))} title="Tirar o adesivo desta ideia"><X size={14} />tirar</button>}{risco}
-        <button className={bot} onClick={apagar} disabled={centro} title="Apagar esta ideia e o que está dentro dela"><Trash2 size={15} /></button>
+        <button className={bot} onClick={apagar} disabled={centro && !setaSel} title={setaSel ? "Apagar esta seta" : "Apagar esta ideia e o que está dentro dela"}><Trash2 size={15} /></button>
         <button className={bot} onClick={desfazer} title="Desfazer (Ctrl+Z)"><Undo2 size={15} /></button>
         <button className={bot} onClick={() => mudar(arrumado(m.raiz))} title="Arrumar: volta tudo ao lugar automático"><Wand2 size={15} /></button>
         <button onClick={fechar} title="Terminar (Esc)" className="ml-1.5 flex items-center gap-1 rounded bg-[#2b2520] px-2 py-1 text-[12.5px] text-white hover:bg-black"><Check size={14} />Pronto</button>
       </div>
       <div className="absolute bottom-2 left-2 right-2 flex flex-wrap items-center justify-between gap-1">
-        <p className="rounded bg-black/45 px-2 py-1 text-[11.5px] text-white/90">Tab: dentro · Enter: ao lado · Esc: terminar · roda do mouse: chegar perto</p>
+        <p className="rounded bg-black/45 px-2 py-1 text-[11.5px] text-white/90">{ligando ? "Agora clique na ideia onde a seta termina · Esc cancela" : setaSel ? "Seta escolhida: troque a cor ou apague (Delete)" : "Tab: dentro · Enter: ao lado · arraste uma ideia para mover · Esc: terminar"}</p>
         <div className={barra} onMouseDown={segura}>
           <button className={bot} onClick={() => tamanho(1 / 1.2)} title="Mapa menor"><Minus size={14} /></button><button className={bot} onClick={() => tamanho(1.2)} title="Mapa maior"><Plus size={14} /></button>
           <button className={bot} onClick={() => { gravar(); onMover(m); }} title="Levar o mapa para outra parede"><Move size={14} />mudar de lugar</button>
