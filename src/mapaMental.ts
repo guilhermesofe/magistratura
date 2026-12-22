@@ -1,6 +1,6 @@
 // Mapa mental: a árvore de ideias, o arranjo automático e o desenho (o mesmo desenho serve ao editor e à parede). Sem 3D aqui.
 import { aparar, rotaDaSeta, tamanhoDoFio, type Bloco, type Limite, type Ponto } from "./rotaDaSeta";
-export interface No { id: string; t: string; f: No[]; /** cor do ramo */ cor?: string; /** adesivo */ s?: string; /** empurrão dado pelo usuário (o ramo inteiro vai junto) */ dx?: number; dy?: number; /** lado (só nos ramos do centro) */ l?: "e" | "d"; /** balão (sem nada: caixa) */ b?: Balao; /** tamanho desta ideia: balão, letra e adesivo juntos (sem nada: 1) */ k?: number }
+export interface No { id: string; t: string; f: No[]; /** cor do ramo */ cor?: string; /** adesivo */ s?: string; /** empurrão dado pelo usuário (o ramo inteiro vai junto) */ dx?: number; dy?: number; /** lado (só nos ramos do centro) */ l?: "e" | "d"; /** balão (sem nada: caixa) */ b?: Balao; /** tamanho desta ideia: balão, letra e adesivo juntos (sem nada: 1) */ k?: number; /** as ideias de dentro ficam abraçadas por um colchete (sem nada: linhas curvas) */ c?: 1 }
 export type Balao = "redondo" | "nuvem" | "fala" | "losango" | "livre";
 /** Seta que o usuário puxa de uma ideia a outra. */
 export interface Seta { id: string; de: string; para: string; cor?: string; /** a ideia de chegada fica neste OUTRO mapa da mesma sala */ mapa?: string }
@@ -69,6 +69,21 @@ export function arranjar(raiz: No, medir: Medir): Caixa[] {
         f.x = base + (l === "d" ? 1 : -1) * (c.w / 2 + (c.nivel ? 44 : 70) + f.w / 2) + fx; f.y = y + a / 2 + fy; y += a + vaoDe(c.nivel); por(f, fx, fy); } } };
   por(fazer(raiz, null, 0, COR_CENTRO, "d"), 0, 0); return todas;
 }
+/** Mudou a árvore (apagou ou criou uma ideia): as que já estavam lá ficam exatamente onde estavam. */
+export function semMexer(antes: No, depois: No, medir: Medir): No {
+  const a = new Map(arranjar(antes, medir).map((c) => [c.no.id, c])), d = new Map(arranjar(depois, medir).map((c) => [c.no.id, c])), um = (v: number) => Math.round(v * 10) / 10;
+  const andar = (n: No, px: number, py: number): No => { const o = a.get(n.id), q = d.get(n.id)!, x = o ? um(o.x - q.x) : px, y = o ? um(o.y - q.y) : py, dx = um((n.dx ?? 0) + x - px), dy = um((n.dy ?? 0) + y - py), { dx: _x, dy: _y, ...r } = n;
+    return { ...r, ...(dx ? { dx } : {}), ...(dy ? { dy } : {}), f: n.f.map((f) => andar(f, x, y)) }; };
+  return andar(depois, 0, 0);
+}
+const mexido = (r: No): boolean => !!r.dx || !!r.dy || r.f.some(mexido);
+/** Ideia nova: no mapa arrumado sozinho, tudo se ajeita; se já há ideias fora do lugar automático, ninguém sai e a nova vai para o vazio mais perto. */
+export function comLugar(antes: No, depois: No, id: string, medir: Medir): No {
+  if (!mexido(antes)) return depois; const r = semMexer(antes, depois, medir), cs = arranjar(r, medir), n = cs.find((c) => c.no.id === id); if (!n) return r;
+  const livre = (dy: number) => cs.every((c) => c === n || Math.abs(c.x - n.x) >= (c.w + n.w) / 2 + 6 || Math.abs(c.y - n.y - dy) >= (c.h + n.h) / 2 + 10);
+  for (let k = 0; k < 400; k++) for (const s of [1, -1]) if (livre(k * 6 * s)) return mudarNo(r, id, (q) => ({ ...q, dy: (q.dy ?? 0) + k * 6 * s }));
+  return r;
+}
 export function limites(cs0: Caixa[], folga = 14, setas: Seta[] = []) {
   const cs: Pick<Caixa, "x" | "y" | "w" | "h">[] = [...cs0, ...setas.flatMap((s) => { const q = curvaDaSeta(cs0, s); return q ? q.pts.map(([x, y]) => ({ x, y, w: 0, h: 0 })) : []; })];
   const x0 = Math.min(...cs.map((c) => c.x - c.w / 2)) - folga, y0 = Math.min(...cs.map((c) => c.y - c.h / 2)) - folga;
@@ -126,9 +141,17 @@ export function contornoDoBalao(cx: CanvasRenderingContext2D, c: Pick<Caixa, "x"
   else if (c.no.b === "fala") { const r = Math.min(canto, h / 2), q = x + Math.min(w * 0.3, 40); cx.moveTo(x + r, y); cx.arcTo(x + w, y, x + w, y + h, r); cx.arcTo(x + w, y + h, x, y + h, r); cx.lineTo(q + 9, y + h); cx.lineTo(q - 8, y + h + 12); cx.lineTo(q - 7, y + h); cx.arcTo(x, y + h, x, y, r); cx.arcTo(x, y, x + w, y, r); cx.closePath(); }
   else cx.roundRect(x, y, w, h, c.no.b === "redondo" ? h / 2 : Math.min(canto, c.h * 0.3) + folga);
 }
+/** Colchetes: um por lado de cada ideia marcada, do alto da primeira ideia de dentro ao pé da última. */
+export function colchetes(cs: Caixa[]) {
+  return cs.filter((p) => p.no.c).flatMap((p) => (["d", "e"] as const).flatMap((lado) => {
+    const f = cs.filter((c) => c.pai === p && c.lado === lado); if (!f.length) return []; const s = lado === "d" ? 1 : -1, perto = Math.min(...f.map((c) => s * c.x - c.w / 2)), sai = s * p.x + p.w / 2;
+    const x = s * Math.max(perto - 20, Math.min(sai + 8, perto - 8)), y0 = Math.min(...f.map((c) => c.y - c.h / 2)), y1 = Math.max(...f.map((c) => c.y + c.h / 2)); return [{ p, s, x, y0, y1, aba: x + s * Math.max(5, Math.min(12, perto - s * x - 4)), y: p.y > y0 && p.y < y1 ? p.y : (y0 + y1) / 2 }]; }));
+}
 export function desenhar(cx: CanvasRenderingContext2D, cs: Caixa[], figuras: Map<string, CanvasImageSource>, foco?: Foco | null, setas: Seta[] = []) {
   cx.lineCap = "round"; cx.textBaseline = "middle"; cx.textAlign = "center";
-  for (const c of cs) if (c.pai) { const p = c.pai, s = c.x >= p.x ? 1 : -1, x0 = p.x + (s * p.w) / 2 - s * 4, x1 = c.x - (s * c.w) / 2, k = Math.max(24, Math.abs(x1 - x0) * 0.5);
+  for (const q of colchetes(cs)) { const x0 = q.p.x + (q.s * q.p.w) / 2 - q.s * 4, k = (q.x - x0) / 2; cx.strokeStyle = q.p.cor; cx.lineWidth = q.p.nivel ? 3.5 : 5; cx.lineJoin = "round";
+    cx.beginPath(); cx.moveTo(q.aba, q.y0); cx.lineTo(q.x, q.y0); cx.lineTo(q.x, q.y1); cx.lineTo(q.aba, q.y1); cx.moveTo(x0, q.p.y); cx.bezierCurveTo(x0 + k, q.p.y, q.x - k, q.y, q.x, q.y); cx.stroke(); }
+  for (const c of cs) if (c.pai && !c.pai.no.c) { const p = c.pai, s = c.x >= p.x ? 1 : -1, x0 = p.x + (s * p.w) / 2 - s * 4, x1 = c.x - (s * c.w) / 2, k = Math.max(24, Math.abs(x1 - x0) * 0.5);
     cx.strokeStyle = c.cor; cx.lineWidth = c.nivel === 1 ? 5 : 3; cx.beginPath(); cx.moveTo(x0, p.y); cx.bezierCurveTo(x0 + s * k, p.y, x1 - s * k, c.y, x1, c.y); cx.stroke(); }
   for (const c of cs) {
     contornoDoBalao(cx, c);

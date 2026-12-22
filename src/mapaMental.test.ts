@@ -1,7 +1,7 @@
 import { aparar, corta, rotaDaSeta, tamanhoDoFio, type Ponto } from "./rotaDaSeta";
 import * as THREE from "three";
 import { expect, it } from "vitest";
-import { alcaDe, naAlca, tamanhoPuxado, TAMANHOS, comTamanho, comSeta, curvaDaSeta, setaEm, acharNo, arranjar, arrumado, comFilho, folha, ideiaEm, letraEm, marcasDoTexto, mudarNo, novoNo, paiDe, semNo, vazio, type Caixa, type No } from "./mapaMental";
+import { comLugar, semMexer, alcaDe, colchetes, naAlca, tamanhoPuxado, TAMANHOS, comTamanho, comSeta, curvaDaSeta, setaEm, acharNo, arranjar, arrumado, comFilho, folha, ideiaEm, letraEm, marcasDoTexto, mudarNo, novoNo, paiDe, semNo, vazio, type Caixa, type No } from "./mapaMental";
 import { acharParede, medidasDoPapel, medidasLivres, naTrilha, retDaObra, type Ret, type Trilha, papelNaParede, pontoDaTrilha, trilhaDaParede } from "./mapaNaParede";
 const medir = (t: string) => t.length * 8;
 const no = (id: string, t = id): No => ({ ...novoNo(t), id });
@@ -99,4 +99,17 @@ it("seta: nasce colada no balão, chega reta, contorna os outros balões e ida e
   const teto = { x0: -500, x1: 900, y0: -40, y1: 400 }, m = rotaDaSeta(C(0, 0), C(400, 0), [C(200, 0, 60, 70)], 1, teto); expect(livre(m, C(200, 0, 60, 70))).toBe(true); expect(m.every((p) => p[1] > -40 && p[1] < 400)).toBe(true);
   const cheio = Array.from({ length: 60 }, (_, i) => C(100 + (i % 10) * 230, 200 + Math.floor(i / 10) * 100, 200, 60)), t = performance.now(), z = rotaDaSeta(C(-200, 100), C(2500, 900), cheio); expect(performance.now() - t).toBeLessThan(150); for (const c of cheio) expect(livre(z, c)).toBe(true);
   expect(tamanhoDoFio(aparar(ida, 13))).toBeCloseTo(tamanhoDoFio(ida) - 13, 3);
+});
+it("colchete: um de cada lado, abraça todas as ideias de dentro e fica entre elas e o balão; sem marcar, não há nenhum", () => {
+  let r = no("r", "Tema"); for (let i = 0; i < 5; i++) r = comFilho(r, "r", no(`a${i}`, `ideia ${i}`)); r = comFilho(r, "a0", no("x", "de dentro")); expect(colchetes(arranjar(r, medir))).toEqual([]);
+  r = mudarNo(mudarNo(r, "r", (n) => ({ ...n, c: 1 })), "a0", (n) => ({ ...n, c: 1 })); const cs = arranjar(r, medir), q = colchetes(cs); expect(q.length).toBe(3);
+  for (const k of q) { const f = cs.filter((c) => c.pai === k.p && (c.lado === "d" ? 1 : -1) === k.s); expect(k.y0).toBe(Math.min(...f.map((c) => c.y - c.h / 2))); expect(k.y1).toBe(Math.max(...f.map((c) => c.y + c.h / 2)));
+    for (const c of f) expect(k.s * k.aba).toBeLessThan(k.s * c.x - c.w / 2); expect(k.s * k.x).toBeGreaterThan(k.s * k.p.x + k.p.w / 2); expect(k.s * k.aba).toBeGreaterThan(k.s * k.x); }
+});
+it("apagar uma ideia não mexe nas outras; criar depois não cai em cima de ninguém", () => {
+  const r = grande(), onde = (q: No) => new Map(arranjar(q, medir).map((c) => [c.no.id, c])), a = onde(r);
+  let q = r; for (const id of ["a2", "a4b1", "a0"]) q = semMexer(q, semNo(q, id), medir);
+  const d = onde(q); expect(d.size).toBe(1 + 5 * 9 - (a.has("a4b1") ? a.size - onde(semNo(r, "a4b1")).size : 0)); for (const [id, c] of d) { expect(Math.abs(c.x - a.get(id)!.x), id).toBeLessThan(0.5); expect(Math.abs(c.y - a.get(id)!.y), id).toBeLessThan(0.5); }
+  for (const pai of ["r", "a3", "a4"]) { const m = comLugar(q, comFilho(q, pai, no(`n${pai}`, "nova")), `n${pai}`, medir), e = arranjar(m, medir), n = e.find((c) => c.no.id === `n${pai}`)!; expect(e.some((c) => c !== n && encosta(c, n))).toBe(false); for (const c of e) if (c !== n) expect(Math.abs(c.y - a.get(c.no.id)!.y)).toBeLessThan(0.5); }
+  const limpo = comFilho(r, "r", no("z")); expect(comLugar(r, limpo, "z", medir)).toBe(limpo);
 });
