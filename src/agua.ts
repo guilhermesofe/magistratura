@@ -5,7 +5,9 @@ import * as THREE from "three";
 export type Jato = { x: number; z: number; alto: number; /** cai a esta distância (x, z); sem isso, sobe reto */ ate?: [number, number] };
 export type Agua =
   | { t: "tanque"; x: number; z: number; w: number; d: number; /** altura da borda */ h: number; /** em cima de quê */ y?: number; jatos?: Jato[]; /** onde caem as bicas dos leões */ gotas?: [number, number][]; livre?: boolean; /** quadrado sem água no meio (canteiro da árvore): lado */ vao?: number }
-  | { t: "taca"; x: number; z: number; R: number };
+  | { t: "taca"; x: number; z: number; R: number; /** a fonte esculpida de três taças: aqui só a água; a pedra vem do modelo */ tres?: boolean };
+/** Fonte de três taças (tamanho real do modelo, R = 1,5 m). Cada taça: altura da água, raio por dentro, raio da beirada, altura da beirada. */
+export const TRES_TACAS = { bacia: { y: 0.24, dentro: 1.24 }, tacas: [{ y: 1.35, dentro: 0.64, fora: 0.787, topo: 1.392 }, { y: 2.025, dentro: 0.415, fora: 0.51, topo: 2.057 }, { y: 2.462, dentro: 0.265, fora: 0.332, topo: 2.491 }], bico: 2.62 };
 const BORDA = 0.2, G = 9.8;
 export const NIVEL = 0.05; // a água fica 5 cm abaixo da borda
 
@@ -25,7 +27,7 @@ export function aguasDaSala(est: string, L: number, C: number): Agua[] {
   switch (est) {
     case "sanca": return [{ t: "tanque", x: 0, z: m, w: 3.4, d: 3.4, h: 0.2, vao: 2.1, jatos: [[-1, -1], [1, -1], [-1, 1], [1, 1]].map(([a, b]) => ({ x: a * 1.33, z: b * 1.33, alto: 0.55 })) }]; // em volta do canteiro da árvore
     case "claraboia": return noEixo(C, 2.2, retos(3, 1.1));
-    case "lisa": return [{ t: "taca", x: 0, z: m, R: 1.45 }];
+    case "lisa": return [{ t: "taca", x: 0, z: m, R: 1.5, tres: true }]; // fonte de três taças enviada pelo usuário
     case "pilares": return noEixo(C, 2.4, cruzados(5, 1.15));
     case "divisoria": return [-1, 1].flatMap((s) => [-1, 1].map((f) => ({ t: "tanque" as const, x: s * 2.8, z: m + f * 0.57, w: 1.4, d: 0.84, h: 0.42, gotas: [[0, f * 0.08]] as [number, number][] }))); // sob os leões
     case "janelas": return [noFundo(L, C, 1.1, 2.2, 0.7, 5)];
@@ -81,21 +83,22 @@ void main(){
   float brilho = pow(max(dot(R, normalize(vec3(0.35, 0.8, -0.45))), 0.0), 160.0) + pow(max(dot(R, normalize(vec3(-0.5, 0.55, -0.6))), 0.0), 220.0);
   gl_FragColor = vec4(mix(cor, sala, F) + brilho * vec3(1.0, 0.93, 0.8) * 0.9, 1.0);${FIM}` }), { ondas, viva });
   // água caindo: véu com os fios das próprias ondas, correndo no sentido da queda (uv.y = metros caídos; uv.x = metros em volta)
-  const queda = com(new THREE.ShaderMaterial({ transparent: true, depthWrite: false, side: THREE.DoubleSide, uniforms: { t: tempo, ondas: { value: ondas }, noite: { value: noite ? 1 : 0 } },
+  const cortina = (filme: number, abre: number, side: THREE.Side = THREE.DoubleSide) => com(new THREE.ShaderMaterial({ transparent: true, depthWrite: false, side, uniforms: { t: tempo, ondas: { value: ondas }, noite: { value: noite ? 1 : 0 } },
     vertexShader: "varying vec2 vU; varying vec3 vN, vV; void main(){ vU = uv; vN = normalize(normalMatrix * normal); vec4 p = modelViewMatrix * vec4(position, 1.0); vV = normalize(-p.xyz); gl_Position = projectionMatrix * p; }",
     fragmentShader: `uniform float t, noite; uniform sampler2D ondas; varying vec2 vU; varying vec3 vN, vV;
 void main(){
   float a = texture2D(ondas, vec2(vU.x * 1.7, vU.y * 0.22 - t * 0.55)).b, b = texture2D(ondas, vec2(vU.x * 3.1 + 0.37, vU.y * 0.35 - t * 0.8)).b;
-  float fio = smoothstep(0.42, 0.72, a * 0.6 + b * 0.4), lado = 1.0 - abs(dot(normalize(vN), vV));
+  float fio = smoothstep(${(0.42 + abre).toFixed(2)}, ${(0.72 + abre).toFixed(2)}, a * 0.6 + b * 0.4), lado = 1.0 - abs(dot(normalize(vN), vV));
   vec3 cor = mix(vec3(0.22, 0.40, 0.62), vec3(0.93, 0.96, 1.0), fio);
-  gl_FragColor = vec4(cor * mix(1.0, 0.75, noite), 0.24 + 0.46 * fio + 0.28 * lado * lado);${FIM}` }), { ondas });
+  gl_FragColor = vec4(cor * mix(1.0, 0.75, noite), ${filme.toFixed(2)} + 0.46 * fio + 0.28 * lado * lado);${FIM}` }), { ondas });
+  const queda = cortina(0.24, 0), quedaFina = cortina(0.03, 0.05, THREE.BackSide); // fina: deixa ver a pedra esculpida atrás; só a metade voltada para quem olha (mais leve)
   // gotas: cada uma repete o seu voo (sobe, cai e recomeça)
   const gotas = new THREE.ShaderMaterial({ transparent: true, depthWrite: false, uniforms: { t: tempo, noite: { value: noite ? 1 : 0 } },
     vertexShader: `attribute vec4 voo; attribute float fase; uniform float t; varying float vA;
 void main(){ float T = voo.w, s = fract(t / T + fase) * T; vec3 p = position + voo.xyz * s; p.y -= ${(G / 2).toFixed(2)} * s * s; vA = 1.0 - 0.45 * s / T;
   vec4 v = modelViewMatrix * vec4(p, 1.0); gl_PointSize = clamp((9.0 + 9.0 * fract(fase * 37.0)) / -v.z, 1.0, 14.0); gl_Position = projectionMatrix * v; }`,
     fragmentShader: `uniform float noite; varying float vA; void main(){ vec2 q = gl_PointCoord - 0.5; float r = length(q); if (r > 0.5) discard; vec3 c = mix(vec3(0.28, 0.46, 0.68), vec3(1.0), smoothstep(0.35, 0.0, length(q + vec2(0.1, 0.12)))); gl_FragColor = vec4(c * mix(1.0, 0.8, noite), vA * 0.8 * smoothstep(0.5, 0.3, r));${FIM}` });
-  return { tempo, superficie, queda, gotas };
+  return { tempo, superficie, queda, quedaFina, gotas };
 }
 /** MAR da sala 20: em cima, o céu da foto 360°; do horizonte para baixo, mar de verdade, com as ondas do modelo "Water Export"
  *  (enviado pelo usuário), refletindo o céu e o sol da própria foto. É só a pintura da esfera do céu: nenhuma peça a mais. */
@@ -158,15 +161,21 @@ export function montarAgua(sala: THREE.Object3D, a: Agua, m: MateriaisDaAgua, pe
     if (a.vao) { const q = plano.getAttribute("position"), ix = plano.getIndex()!, r = a.vao / 2, dentro = (k: number) => Math.abs(q.getX(k)) < r && Math.abs(q.getZ(k)) < r, l: number[] = [];
       for (let k = 0; k < ix.count; k += 3) { const t = [ix.getX(k), ix.getX(k + 1), ix.getX(k + 2)]; if (!t.every(dentro)) l.push(...t); } plano.setIndex(l); }
     const s = new THREE.Mesh(plano, m.superficie(cai)); s.position.y = y; g.add(s); js.forEach((j) => jorrar(j, y));
-  } else { // fonte de duas taças, de mármore torneado
+  } else {
     const R = a.R, torno = (p: [number, number][]) => { const t = new THREE.Mesh(new THREE.LatheGeometry(p.map(([r, y]) => new THREE.Vector2(r, y)), 64), pedra); t.castShadow = t.receiveShadow = true; g.add(t); };
     const disco = (r: number, y: number, gs: THREE.Vector3[]) => { const s = new THREE.Mesh(new THREE.RingGeometry(0, r, 64, 8).rotateX(-Math.PI / 2), m.superficie(gs)); s.position.y = y; g.add(s); };
-    const veu = (r: number, y0: number, y1: number) => { const p = Array.from({ length: 13 }, (_, k) => { const u = k / 12; return new THREE.Vector2(r + 0.1 * Math.sqrt(u) * Math.min(1, y0 - y1), y0 - (y0 - y1) * u); }), l = new THREE.LatheGeometry(p, 64), u = l.getAttribute("uv"); for (let k = 0; k < u.count; k++) u.setXY(k, Math.round(u.getX(k) * r * 6.283 * 1.7) === 0 && u.getX(k) < 1e-6 ? 0 : u.getX(k) * Math.round(r * 6.283), u.getY(k) * (y0 - y1)); g.add(new THREE.Mesh(l, m.queda));
+    const veu = (r: number, y0: number, y1: number, beira: [number, number][] = []) => { const p = [...beira.map(([x, y]) => new THREE.Vector2(x, y)), ...Array.from({ length: 13 }, (_, k) => { const u = k / 12; return new THREE.Vector2(r + 0.1 * Math.sqrt(u) * Math.min(1, y0 - y1), y0 - (y0 - y1) * u); })], l = new THREE.LatheGeometry(p, 64), u = l.getAttribute("uv"); for (let k = 0; k < u.count; k++) u.setXY(k, Math.round(u.getX(k) * r * 6.283 * 1.7) === 0 && u.getX(k) < 1e-6 ? 0 : u.getX(k) * Math.round(r * 6.283), u.getY(k) * (y0 - y1)); g.add(new THREE.Mesh(l, a.tres ? m.quedaFina : m.queda));
       for (let k = 0; k < 14; k++) { const w = (k / 14) * Math.PI * 2; voos.push({ p: new THREE.Vector3(Math.cos(w) * (r + 0.09), y1, Math.sin(w) * (r + 0.09)), v: new THREE.Vector3(0, 1.1, 0), T: 0.23, n: 10, abre: 0.35 }); } };
     const r1 = R * 0.56, r2 = R * 0.28, anel = (r: number, f: number) => Array.from({ length: 6 }, (_, k) => new THREE.Vector3(Math.cos((k * Math.PI) / 3) * r, Math.sin((k * Math.PI) / 3) * r, f));
+    if (a.tres) { const { bacia, tacas, bico } = TRES_TACAS; // a água sobe à beirada de cada taça e cai na de baixo
+      disco(bacia.dentro, bacia.y, anel(tacas[0].fora + 0.1, 0.3));
+      tacas.forEach((t, k) => { const acima = tacas[k + 1]; disco(t.dentro, t.y, acima ? anel(acima.fora + 0.05, 0.2) : [new THREE.Vector3(0, 0, 0.35)]);
+        veu(t.fora + 0.006, t.topo - 0.03, k ? tacas[k - 1].y : bacia.y, [[t.dentro - 0.01, t.y + 0.002], [t.dentro + 0.03, t.topo + 0.006], [t.fora - 0.02, t.topo + 0.004]]); });
+      jorrar({ x: 0, z: 0, alto: 0.4 }, bico);
+    } else { // duas taças, de mármore torneado
     torno([[R, 0], [R, 0.06], [R - 0.06, 0.1], [R - 0.06, 0.32], [R, 0.37], [R + 0.02, 0.42], [R - 0.02, 0.45], [R - 0.16, 0.45], [R - 0.18, 0.42], [R - 0.2, 0.2]]); disco(R - 0.17, 0.38, anel(r1 + 0.1, 0.3));
     torno([[0.3, 0.3], [0.3, 0.46], [0.22, 0.52], [0.15, 0.66], [0.19, 0.8], [0.13, 0.95], [0.16, 1.02], [r1 * 0.55, 1.08], [r1 * 0.9, 1.2], [r1, 1.31], [r1, 1.34], [r1 - 0.04, 1.34], [r1 * 0.85, 1.25]]); disco(r1 - 0.03, 1.325, anel(r2 + 0.08, 0.2)); veu(r1 + 0.005, 1.335, 0.38);
-    torno([[0.14, 1.28], [0.14, 1.38], [0.09, 1.45], [0.07, 1.58], [0.1, 1.68], [r2 * 0.6, 1.72], [r2 * 0.92, 1.8], [r2, 1.88], [r2 - 0.03, 1.89], [r2 * 0.8, 1.82]]); disco(r2 - 0.02, 1.88, [new THREE.Vector3(0, 0, 0.4)]); veu(r2 + 0.004, 1.885, 1.325); jorrar({ x: 0, z: 0, alto: 0.5 }, 1.88);
+    torno([[0.14, 1.28], [0.14, 1.38], [0.09, 1.45], [0.07, 1.58], [0.1, 1.68], [r2 * 0.6, 1.72], [r2 * 0.92, 1.8], [r2, 1.88], [r2 - 0.03, 1.89], [r2 * 0.8, 1.82]]); disco(r2 - 0.02, 1.88, [new THREE.Vector3(0, 0, 0.4)]); veu(r2 + 0.004, 1.885, 1.325); jorrar({ x: 0, z: 0, alto: 0.5 }, 1.88); }
   }
   if (voos.length) g.add(respingos(voos, m.gotas));
   g.traverse((o) => { o.raycast = () => {}; }); sala.add(g); // o clique passa: não atrapalha obras nem mapas

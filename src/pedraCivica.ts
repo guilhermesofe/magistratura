@@ -50,6 +50,13 @@ export const porLeoes = async (sala: THREE.Object3D, lugares: LugarDoLeao[], val
     sala.add(g); return g;
   });
 };
+/** FONTE de três taças (enviada pelo usuário), com o mármore dela mesma. A água é nossa (src/agua.ts). */
+export const porFontes = (sala: THREE.Object3D, lugares: { x: number; z: number }[], molde: THREE.Object3D) => lugares.forEach(({ x, z }) => {
+  const f = molde.clone(); f.position.set(x, 0, z);
+  f.traverse((o) => { const q = o as THREE.Mesh; o.raycast = () => {}; if (!q.isMesh) return; q.receiveShadow = true; const t = q.material as THREE.MeshStandardMaterial; t.emissive.set(0xfff6e8); t.emissiveMap = t.map; t.emissiveIntensity = 0.62;
+    t.onBeforeCompile = (s) => { s.fragmentShader = s.fragmentShader.replace("#include <emissivemap_fragment>", "#include <emissivemap_fragment>\ntotalEmissiveRadiance *= clamp(0.66 + 0.6 * dot(normalize((vec4(normal, 0.0) * viewMatrix).xyz), vec3(0.42, 0.52, 0.74)), 0.24, 1.3);"); }; // a luz própria desenha os gomos
+    t.customProgramCacheKey = () => "fonte"; });
+  sala.add(f); });
 /** COLUNAS torsas de mármore (enviadas pelo usuário): um par diante da parede do fundo, só nas salas das fontes de duas taças (3 e 10). [x, z] */
 export const RAIO_COLUNA = 0.115; // meia-largura para cada metro de altura
 export const colunasDaSala = (est: string, C: number): [number, number][] => (est === "lisa" || est === "oculo" ? [-2.6, 2.6].map((x) => [x, -C + 0.62]) : []);
