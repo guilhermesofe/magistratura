@@ -99,7 +99,7 @@ export const lugarNogueira = (f: SalaNogueira, i: number): Lugar => { const l = 
 
 /* ---------- materiais ---------- */
 const EXP = 0.56; // a luz pintada, antes do "filme" da câmera
-const URLS: Partial<Record<NomeMaterial, string>> = { madeira: "madeira", friso: "friso", capitel: "capitel", piso: "espinha", folhas: "folhas" };
+const URLS: Partial<Record<NomeMaterial, string>> = { madeira: "madeira", friso: "friso", capitel: "capitel", piso: "espinha", folhas: "folhas", entalhe: "entalhe" };
 export function materiaisNogueira() {
   const tex = (n: string) => { const t = new THREE.Texture(); t.userData.url = `/galerias/salas/nogueira/${n}.jpg`; t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; t.wrapS = t.wrapT = THREE.RepeatWrapping; return t; };
   const feitos = {} as Record<NomeMaterial | "vidro" | "crepusculo" | "reflexo", THREE.Material>;
@@ -107,7 +107,7 @@ export function materiaisNogueira() {
     const m = new THREE.MeshLambertMaterial({ map, color: cor, vertexColors: true, ...op });
     m.onBeforeCompile = (s) => { s.fragmentShader = s.fragmentShader.replace("#include <color_fragment>", "").replace("#include <emissivemap_fragment>", `totalEmissiveRadiance = diffuseColor.rgb * vColor.rgb * ${EXP.toFixed(2)}; diffuseColor.rgb *= 0.35;`).replace("#include <lights_fragment_end>", "irradiance = vec3(0.0);\n#include <lights_fragment_end>"); };
     m.customProgramCacheKey = () => "nogueira"; return m; };
-  for (const k of ["madeira", "friso", "capitel", "folhas"] as NomeMaterial[]) feitos[k] = pintado(tex(URLS[k]!), k === "folhas" ? 0xc9b48c : 0xffffff);
+  for (const k of ["madeira", "friso", "capitel", "folhas", "entalhe"] as NomeMaterial[]) feitos[k] = pintado(tex(URLS[k]!), k === "folhas" ? 0xc9b48c : 0xffffff);
   feitos.piso = pintado(tex(URLS.piso!), 0xffffff, { transparent: true, opacity: 0.84 });
   feitos.pedra = pintado(null, 0xb9ab93); feitos.luz = new THREE.MeshBasicMaterial({ vertexColors: true });
   feitos.vidro = new THREE.MeshBasicMaterial({ color: 0xeaf2f6, transparent: true, opacity: 0.06, depthWrite: false, side: THREE.DoubleSide });
@@ -188,7 +188,8 @@ function vao(m: Marcenaria, M: Mapa, u0: number, u1: number, tipo: Vao, n: Nivel
     m.bloco(M, c - l, c + l, t, t + 0.17, 0, 0.05); m.faixa(M, c - l - 0.2, c + l + 0.2, [[0.05, t + 0.17], [0.08, t + 0.2], [0.08, t + 0.26], [0.16, t + 0.29], [0.19, t + 0.34], [0.19, t + 0.36], [0, t + 0.37]]);
     if (A - t > 0.8) m.laco(M, c - l, c + l, t + 0.46, A - 0.12, QUADRINHO);
     if (tipo === "fechada") { m.placa(M, c - l, c + l, y0, t, d, { tom: 0.72 }); m.bloco(M, c - 0.012, c + 0.012, y0, t, d, d + 0.012, { tom: 0.4 });
-      for (const s of [-1, 1]) for (const [a, b] of [[0.14, 0.95], [1.08, 1.95], [2.08, h - 0.14]]) m.laco(M, c + Math.min(s * 0.12, s * (l - 0.12)), c + Math.max(s * 0.12, s * (l - 0.12)), y0 + a, y0 + b, QUADRINHO.map(([i, x]) => [i * 1.3, x + d]), { tom: 0.8 }); }
+      for (const s of [-1, 1]) for (const [a, b] of [[0.14, 0.95], [1.08, 1.95], [2.08, h - 0.14]]) m.laco(M, c + Math.min(s * 0.12, s * (l - 0.12)), c + Math.max(s * 0.12, s * (l - 0.12)), y0 + a, y0 + b, QUADRINHO.map(([i, x]) => [i * 1.3, x + d]), { tom: 0.8 });
+      for (const s of [-1, 1]) { const x = c + (s * l) / 2, mh = 0.33, mw = mh * 0.62; m.placa(M, x - mw, x + mw, y0 + 1.515 - mh, y0 + 1.515 + mh, d + 0.012, { mat: "entalhe", tom: 1.2, nv: 1, uvm: (u, v) => [(u - x + mw) / (2 * mw), (v - y0 - 1.515 + mh) / (2 * mh)] }); } } // flor entalhada (Wood Carving 015) na almofada do meio
   } else if (tipo === "nicho") {
     const a = c - w + 0.06, b = c + w - 0.06, v0 = dadoAlto + 0.2, v1 = topo - 0.04, P = -0.42; parede(u0, a, y0, A); parede(b, u1, y0, A); parede(a, b, y0, v0); parede(a, b, v1, A); lambri(u0, u1);
     m.laco(M, a - 0.13, b + 0.13, v0 - 0.13, v1 + 0.13, MOLDURA.map(([i, x]) => [i, x * 1.3])); const fita = (_: number, v: number) => 0.85 + 3.6 * Math.exp(-(v1 - v) / 0.22) + 1.7 * Math.exp(-(v1 - v) / 0.8);

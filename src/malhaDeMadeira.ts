@@ -7,7 +7,7 @@ export type V3 = [number, number, number];
 export type Mapa = (u: number, v: number, w: number) => V3;
 export type Luz = (x: number, y: number, z: number, nx: number, ny: number, nz: number) => V3;
 export type Tom = number | ((u: number, v: number, w: number) => number);
-export type NomeMaterial = "madeira" | "friso" | "capitel" | "piso" | "luz" | "pedra" | "folhas";
+export type NomeMaterial = "madeira" | "friso" | "capitel" | "piso" | "luz" | "pedra" | "folhas" | "entalhe";
 interface Balde { pos: number[]; nor: number[]; uv: number[]; cor: number[] }
 interface Op { tom?: Tom; deitado?: boolean; mat?: NomeMaterial; uv?: [number, number][]; n?: number; nv?: number }
 

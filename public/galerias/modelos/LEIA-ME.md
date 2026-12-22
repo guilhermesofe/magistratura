@@ -29,3 +29,6 @@ CC-BY exige crédito (autor + link) na tela de créditos do app. Entra no git s�
 ## Salas em uso no corredor (`public/galerias/salas/`, otimizadas: meshopt + webp 1024)
 sala-1 louvre_scene (Dessertfox) · sala-2 vr_art_gallery_01 (D86) · sala-4 vr_gallery (1) (Andrey 3D). CC-BY-4.0. (salas 3, 5, 6 e 7 retiradas; originais no acervo)
 muro-1 brick_wall_1 (Iansnezhich) · muro-2 brick_wall (Asif Janjua). CC-BY-4.0.
+
+## Em uso nas salas de Administrativo
+`salas/nogueira/entalhe.jpg` (flor nas portas fechadas): imagem feita a partir de "Wood Carving 015" (Vijay Saini) · CC-BY-4.0, recolorida para nogueira.
