@@ -1241,12 +1241,14 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     window.addEventListener("pointermove", narrasta); window.addEventListener("pointerup", nsolta);
 
     const ajustar = () => { const w = el.clientWidth, h = el.clientHeight; r.setSize(w, h, false); cam.aspect = w / Math.max(1, h); cam.updateProjectionMatrix(); };
-    const ro = new ResizeObserver(ajustar); ro.observe(el); ajustar();
+    // mudar o tamanho apaga o desenho: espera o próximo quadro, que redesenha na hora (sem piscar ao arrastar a divisão da tela)
+    let mudouTamanho = false; const ro = new ResizeObserver(() => { mudouTamanho = true; }); ro.observe(el); ajustar();
     let quadro = 0, antes = performance.now(), naSala = ate, pedida = ate;
     const abrirSeguinte = () => { abrirSala(salas.length); fazerMapas(); preparar(naSala).catch((e) => console.error("sala", e)); };
     const pv = new THREE.Vector3();
     const passo = () => {
       quadro = requestAnimationFrame(passo);
+      if (mudouTamanho) { mudouTamanho = false; ajustar(); }
       if (espiar) { const f = espiar; espiar = null; f(); }
       if (pausada.current || !aberta1) { antes = performance.now(); return; }
       conta++;

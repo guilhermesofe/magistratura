@@ -1,4 +1,5 @@
-import { BotoesPaineis, Quadro, alternar, grade, type IdPainel } from "./TelaDividida";
+import { BarraDeDividir, BotoesPaineis, Quadro, alternar, grade, lugar, type IdPainel } from "./TelaDividida";
+import { arrastarBarra, lerDivisoes, partesIguais, variaveis, type Barra, type Divisoes } from "../divisoes";
 import { Fragment, useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import * as pdfjs from "pdfjs-dist";
@@ -92,12 +93,14 @@ export default function Leitor({ arquivo, titulo, carregar, onAbrirFora, onFecha
   }
   const anterior = pilha.length > 1 ? pilha[pilha.length - 2].titulo : pilha.length ? titulo : null;
   const casa = useCasaDaGaleria();
+  // os quadros abertos ao lado são da tela, não da apostila: andar para outra sala não os fecha
+  const [paineis, setPaineis] = useState<IdPainel[]>(paineisIniciais);
   return <>
     {topo
     ? <LeitorPdf key={`${topo.arquivo.id}-${pilha.length}`} casa={casa} arquivo={topo.arquivo} titulo={topo.titulo} carregar={carregarOutra} paginaInicial={topo.pagina}
-        paineisIniciais={paineisIniciais} onAbrirFora={onAbrirFora} onFechar={onFechar} onAbrir={abrir} onTrocar={trocar} voltarPara={anterior} onVoltar={() => setPilha((l) => l.slice(0, -1))} />
+        paineis={paineis} setPaineis={setPaineis} onAbrirFora={onAbrirFora} onFechar={onFechar} onAbrir={abrir} onTrocar={trocar} voltarPara={anterior} onVoltar={() => setPilha((l) => l.slice(0, -1))} />
     : <LeitorPdf key={arquivo.id} casa={casa} arquivo={arquivo} titulo={titulo} carregar={carregar} paginaInicial={paginaBase}
-        paineisIniciais={paineisIniciais} onAbrirFora={onAbrirFora} onFechar={onFechar} onAbrir={abrir} onTrocar={trocar} voltarPara={null} onVoltar={() => {}} />}
+        paineis={paineis} setPaineis={setPaineis} onAbrirFora={onAbrirFora} onFechar={onFechar} onAbrir={abrir} onTrocar={trocar} voltarPara={null} onVoltar={() => {}} />}
     <GaleriaViva casa={casa} />
   </>;
 }
@@ -119,14 +122,15 @@ async function obrasDaAula(item: { materia: string; curso?: string | null; aula?
   return out;
 }
 
-function LeitorPdf({ casa, arquivo, titulo, carregar, paginaInicial, paineisIniciais, onAbrirFora, onFechar, onAbrir, onTrocar, voltarPara, onVoltar }: {
+function LeitorPdf({ casa, arquivo, titulo, carregar, paginaInicial, paineis, setPaineis, onAbrirFora, onFechar, onAbrir, onTrocar, voltarPara, onVoltar }: {
   casa: Casa;
   onTrocar: (arquivoId: number) => void;
   arquivo: Arquivo;
   titulo: string;
   carregar: () => Promise<ArrayBuffer>;
   paginaInicial: number;
-  paineisIniciais: IdPainel[];
+  paineis: IdPainel[];
+  setPaineis: React.Dispatch<React.SetStateAction<IdPainel[]>>;
   onAbrirFora?: () => void;
   onFechar: () => void;
   onAbrir: (arquivoId: number, pagina?: number) => void;
@@ -160,7 +164,6 @@ function LeitorPdf({ casa, arquivo, titulo, carregar, paginaInicial, paineisInic
   const [marcas, setMarcas] = useState<Marcacao[]>([]);
   const [ferramenta, setFerramenta] = useState<Ferramenta>({ tipo: "nenhuma" });
   // Tela dividida: Vade Mecum, G7, Dizer o Direito e Qconcursos ao lado da apostila (até 4 quadros)
-  const [paineis, setPaineis] = useState<IdPainel[]>(paineisIniciais);
   const alternarPainel = (p: IdPainel) => setPaineis((l) => alternar(l, p));
 
   // Marcações salvas deste arquivo (reaparecem toda vez que ele for aberto)
@@ -434,6 +437,17 @@ function LeitorPdf({ casa, arquivo, titulo, carregar, paginaInicial, paineisInic
       onEntrarSala: (sa) => { if (sa.id != null) apostilaDaAula(sa.id).then((id) => { if (id != null) onTrocar(id); }).catch(() => {}); } });
   });
 
+  // Divisões da tela: durante o arraste só mudam as variáveis de CSS; ao soltar, guarda (e reabre igual)
+  const telaToda = useRef<HTMLDivElement>(null), ladoDaApostila = useRef<HTMLDivElement>(null);
+  const [divisoes, setDivisoes] = useState<Divisoes>(() => lerDivisoes(lerLocal("leitor.divisoes", null))), arrastando = useRef(divisoes);
+  const tem = { galeria: temVaga, quadros: paineis.length > 0 }, partes = paineis.length + 1;
+  const por = (d: Divisoes) => { arrastando.current = d; for (const [k, v] of Object.entries(variaveis(d, tem))) telaToda.current?.style.setProperty(k, v); };
+  const guardarDivisoes = () => { setDivisoes(arrastando.current); gravarLocal("leitor.divisoes", arrastando.current); };
+  const daBarra = (b: Barra) => ({
+    onArrastar: (x: number, y: number) => { const r = (b === "galeria" ? ladoDaApostila : telaToda).current?.getBoundingClientRect(); if (r) por(arrastarBarra(arrastando.current, b, b === "linha" ? y - r.top : x - r.left, b === "linha" ? r.height : r.width, tem)); },
+    onSoltar: guardarDivisoes, onIguais: () => { por(partesIguais(arrastando.current, b, tem)); guardarDivisoes(); },
+  });
+
   return createPortal(
     <div data-leitor className="fixed inset-0 z-50 flex flex-col bg-sunken" role="dialog" aria-modal="true" aria-label={`${MATERIAL[arquivo.tipo].rotulo}: ${titulo}`}>
       <div className="flex flex-wrap items-center gap-x-3 gap-y-2 border-b border-line bg-paper px-5 py-3">
@@ -541,8 +555,8 @@ function LeitorPdf({ casa, arquivo, titulo, carregar, paginaInicial, paineisInic
           }} />
       )}
 
-      <div className="grid min-h-0 flex-1 gap-px bg-line" style={grade(paineis.length + 1)}>
-      <div className="flex min-h-0 min-w-0 flex-col bg-sunken" style={paineis.length === 2 ? { gridRow: "1 / span 2" } : undefined}>
+      <div ref={telaToda} className="grid min-h-0 flex-1 bg-line" style={{ ...grade(partes), ...variaveis(divisoes, tem) } as React.CSSProperties}>
+      <div ref={ladoDaApostila} className="flex min-h-0 min-w-0 flex-col overflow-hidden bg-sunken" style={lugar(0, partes)}>
       {paginasMarcadas.length > 0 && (
         <div className="flex flex-wrap items-center gap-1.5 border-b border-line bg-paper px-5 py-1.5 text-[12px] text-ink-3">
           <span>Marcações e anotações nas páginas:</span>
@@ -581,11 +595,14 @@ function LeitorPdf({ casa, arquivo, titulo, carregar, paginaInicial, paineisInic
         )}
       </div>
       {/* A galeria fica fora da rolagem: o zoom aumenta só a apostila, e a maquete continua do mesmo tamanho, sempre à vista. */}
-      {temVaga && <div ref={vaga} className="relative hidden w-[46%] shrink-0 lg:block xl:w-[52%]" />}
+      {temVaga && <BarraDeDividir {...daBarra("galeria")} className="hidden w-2 lg:grid" />}
+      {temVaga && <div ref={vaga} className="relative hidden shrink-0 lg:block" style={{ width: "calc((100% - 8px) * var(--galeria))" }} />}
       {doc && <Fios raiz={area} fios={fios} arquivo={arquivo.arquivo} />}
       </div>
       </div>
-      {paineis.map((p) => <Quadro key={p} id={p} itemId={arquivo.item_id} onFechar={() => alternarPainel(p)} />)}
+      {partes > 2 && <BarraDeDividir deitada {...daBarra("linha")} style={{ gridRow: 2, gridColumn: partes === 3 ? 3 : "1 / -1" }} />}
+      {partes > 1 && <BarraDeDividir {...daBarra("lado")} style={{ gridColumn: 2, gridRow: "1 / -1" }} />}
+      {paineis.map((p, i) => <Quadro key={p} id={p} itemId={arquivo.item_id} style={lugar(i + 1, partes)} onFechar={() => alternarPainel(p)} />)}
       </div>
     </div>,
     document.body,

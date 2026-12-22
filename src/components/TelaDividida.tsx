@@ -6,6 +6,7 @@ import { SITES, destino, type IdSite } from "../sites";
 import { CHAVE_MODELO } from "./SitesContas";
 import VadeMecum from "./VadeMecum";
 import BotaoVadeMecum from "./BotaoVadeMecum";
+import { BARRA } from "../divisoes";
 
 /** O que pode abrir ao lado da apostila. A apostila é sempre o 1º quadro; no máximo 4 quadros. */
 export type IdPainel = "vademecum" | IdSite;
@@ -15,13 +16,36 @@ const ROTULO: Record<IdPainel, string> = { vademecum: "Vade Mecum", g7: "G7 Jur�
 const ICONE = { g7: GraduationCap, dizer: Gavel, qconcursos: ListChecks } as const;
 
 /**
- * Grade da tela dividida, como no ajuste de janelas do Windows:
- * 2 quadros meio a meio; 3 com a apostila à esquerda e dois empilhados à direita; 4 em 2 × 2.
+ * Grade da tela dividida: 2 quadros lado a lado; 3 com a apostila à esquerda e dois empilhados à direita; 4 em 2 × 2.
+ * Entre as partes ficam as barras de arrastar; os tamanhos vêm das variáveis de src/divisoes.ts.
  */
 export function grade(n: number): React.CSSProperties {
-  if (n <= 1) return { gridTemplateColumns: "minmax(0,1fr)", gridTemplateRows: "minmax(0,1fr)" };
-  if (n === 2) return { gridTemplateColumns: "minmax(0,1fr) minmax(0,1fr)", gridTemplateRows: "minmax(0,1fr)" };
-  return { gridTemplateColumns: "minmax(0,1fr) minmax(0,1fr)", gridTemplateRows: "minmax(0,1fr) minmax(0,1fr)" };
+  const duas = (v: string) => `calc((100% - ${BARRA}px) * var(${v})) ${BARRA}px minmax(0,1fr)`;
+  return { gridTemplateColumns: n <= 1 ? "minmax(0,1fr)" : duas("--lado"), gridTemplateRows: n <= 2 ? "minmax(0,1fr)" : duas("--linha") };
+}
+/** Lugar de cada quadro na grade (0 = apostila), já contando as barras. */
+export function lugar(i: number, n: number): React.CSSProperties {
+  if (n <= 1) return {};
+  if (n === 2) return { gridColumn: i ? 3 : 1, gridRow: 1 };
+  if (n === 3) return i ? { gridColumn: 3, gridRow: i === 1 ? 1 : 3 } : { gridColumn: 1, gridRow: "1 / -1" };
+  return { gridColumn: i % 2 ? 3 : 1, gridRow: i < 2 ? 1 : 3 };
+}
+
+/** Barra entre duas partes da tela: arraste para mudar o tamanho; dois cliques deixam as partes iguais. */
+export function BarraDeDividir({ deitada, onArrastar, onSoltar, onIguais, className = "", style }: {
+  deitada?: boolean; /** ponto do mouse, já descontado onde a barra foi pega */ onArrastar: (x: number, y: number) => void; onSoltar: () => void; onIguais: () => void; className?: string; style?: React.CSSProperties;
+}) {
+  const pega = useRef<{ dx: number; dy: number; andou: boolean } | null>(null);
+  const fim = () => { if (pega.current?.andou) onSoltar(); pega.current = null; };
+  return (
+    <div role="separator" aria-orientation={deitada ? "horizontal" : "vertical"} title="Arraste para mudar o tamanho · dois cliques: partes iguais" data-barra style={{ touchAction: "none", ...style }}
+      onPointerDown={(e) => { if (e.button) return; e.preventDefault(); e.stopPropagation(); const b = e.currentTarget.getBoundingClientRect(); pega.current = { dx: e.clientX - b.left, dy: e.clientY - b.top, andou: false }; e.currentTarget.setPointerCapture(e.pointerId); }}
+      onPointerMove={(e) => { const p = pega.current; if (!p) return; p.andou = true; onArrastar(e.clientX - p.dx, e.clientY - p.dy); }}
+      onPointerUp={fim} onPointerCancel={fim} onLostPointerCapture={fim} onDoubleClick={onIguais}
+      className={`group z-40 shrink-0 select-none place-items-center bg-line hover:bg-brass/60 active:bg-brass ${deitada ? "cursor-row-resize" : "cursor-col-resize"} ${className || "grid"}`}>
+      <span className={`rounded-full bg-ink-3 group-hover:bg-ink ${deitada ? "h-[3px] w-10" : "h-10 w-[3px]"}`} />
+    </div>
+  );
 }
 
 export function alternar(lista: IdPainel[], p: IdPainel): IdPainel[] {
@@ -51,9 +75,9 @@ export function BotoesPaineis({ abertos, onAlternar }: { abertos: IdPainel[]; on
 }
 
 /** Um quadro da tela dividida: barra com o nome e o X, e o conteúdo. */
-export function Quadro({ id, itemId, onFechar }: { id: IdPainel; itemId: number; onFechar: () => void }) {
+export function Quadro({ id, itemId, onFechar, style }: { id: IdPainel; itemId: number; style?: React.CSSProperties; onFechar: () => void }) {
   return (
-    <div data-quadro className="flex min-h-0 min-w-0 flex-col bg-paper">
+    <div data-quadro style={style} className="flex min-h-0 min-w-0 flex-col overflow-hidden bg-paper">
       <div className="flex items-center gap-2 border-b border-line px-3 py-1.5">
         <span className="eyebrow flex-1 text-brass">{ROTULO[id]}</span>
         {id === "g7" && <BotoesVideo onFlutuar={onFechar} />}
