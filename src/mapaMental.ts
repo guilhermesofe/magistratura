@@ -1,7 +1,9 @@
 // Mapa mental: a árvore de ideias, o arranjo automático e o desenho (o mesmo desenho serve ao editor e à parede). Sem 3D aqui.
 import { aparar, rotaDaSeta, tamanhoDoFio, type Bloco, type Limite, type Ponto } from "./rotaDaSeta";
-export interface No { id: string; t: string; f: No[]; /** cor do ramo */ cor?: string; /** adesivo */ s?: string; /** empurrão dado pelo usuário (o ramo inteiro vai junto) */ dx?: number; dy?: number; /** lado (só nos ramos do centro) */ l?: "e" | "d"; /** balão (sem nada: caixa) */ b?: Balao; /** tamanho desta ideia: balão, letra e adesivo juntos (sem nada: 1) */ k?: number; /** as ideias de dentro ficam abraçadas por um colchete (sem nada: linhas curvas) */ c?: 1 }
-export type Balao = "redondo" | "nuvem" | "fala" | "losango" | "livre";
+export interface No { id: string; t: string; f: No[]; /** cor do ramo */ cor?: string; /** adesivo */ s?: string; /** empurrão dado pelo usuário (o ramo inteiro vai junto) */ dx?: number; dy?: number; /** lado (só nos ramos do centro) */ l?: "e" | "d"; /** balão (sem nada: caixa) */ b?: Balao; /** tamanho desta ideia: balão, letra e adesivo juntos (sem nada: 1) */ k?: number; /** as ideias de dentro ficam abraçadas por um colchete (sem nada: linhas curvas) */ c?: 1; /** só na chave solta: para onde ela abre e o comprimento */ v?: Abre; a?: number }
+/** d: { · e: } · b: abre para baixo · c: abre para cima */
+export type Abre = "d" | "e" | "b" | "c";
+export type Balao = "chave" | "redondo" | "nuvem" | "fala" | "losango" | "livre";
 /** Seta que o usuário puxa de uma ideia a outra. */
 export interface Seta { id: string; de: string; para: string; cor?: string; /** a ideia de chegada fica neste OUTRO mapa da mesma sala */ mapa?: string }
 /** p: ponto na parede e n: para onde ela olha (medidas da sala); m: metros por ponto do desenho. */
@@ -14,6 +16,9 @@ export const novoId = () => `${Date.now().toString(36)}${Math.random().toString(
 export const novoNo = (t = ""): No => ({ id: novoId(), t, f: [] });
 /** Ideia criada pelo usuário: já nasce com colchete para o que vier dentro (padrão pedido em 22/12; linhas curvas são opção). */
 export const novaIdeia = (): No => ({ ...novoNo(), c: 1 });
+/** Chave solta: um "mapa" que é só uma chave { }, para pôr onde quiser na parede (anda, salva, desvia de obra e apaga como os mapas). */
+export const novaChave = (): No => ({ ...novoNo(), b: "chave", v: "d", a: 200 });
+const emPe = (n: No) => n.v !== "b" && n.v !== "c";
 
 // ——— mudanças na árvore (sempre devolvem uma árvore nova) ———
 export const acharNo = (r: No, id: string): No | null => { if (r.id === id) return r; for (const f of r.f) { const a = acharNo(f, id); if (a) return a; } return null; };
@@ -38,13 +43,16 @@ export const comTamanho = (r: No, id: string, passo: 1 | -1): No => mudarNo(r, i
 /** Bolinha no canto de fora do balão escolhido: puxar muda o tamanho dele (balão, letra e adesivo juntos). */
 const canto = (c: Caixa) => (c.no.b === "nuvem" ? 0.71 : c.no.b === "losango" ? 0.5 : 1); // na nuvem e no losango, a bolinha fica na borda de verdade
 export const alcaDe = (c: Caixa) => ({ x: c.x + ((c.lado === "e" ? -1 : 1) * c.w * canto(c)) / 2, y: c.y + (c.h * canto(c)) / 2, r: Math.min(7, Math.max(3.5, c.h * 0.22)) });
-export const naAlca = (c: Caixa, x: number, y: number) => { const a = alcaDe(c), r = Math.min(14, Math.max(5, Math.min(c.w, c.h) * 0.45)); return Math.abs(x - a.x) < r && Math.abs(y - a.y) < r; };
+/** A chave tem uma bolinha em cada ponta: puxar estica. */
+export const pontasDaChave = (c: Caixa) => [-1, 1].map((s) => (emPe(c.no) ? { x: c.x, y: c.y + (s * c.h) / 2 } : { x: c.x + (s * c.w) / 2, y: c.y }));
+export const chaveEsticada = (c: Caixa, x: number, y: number, dx: number, dy: number) => { const d = emPe(c.no) ? dy * Math.sign(y - c.y || 1) : dx * Math.sign(x - c.x || 1); return Math.round(Math.min(1500, Math.max(50, (c.no.a ?? 200) + (2 * d) / (c.no.k ?? 1)))); };
+export const naAlca = (c: Caixa, x: number, y: number) => { if (c.no.b === "chave") return pontasDaChave(c).some((p) => Math.abs(p.x - x) < 14 && Math.abs(p.y - y) < 14); const a = alcaDe(c), r = Math.min(14, Math.max(5, Math.min(c.w, c.h) * 0.45)); return Math.abs(x - a.x) < r && Math.abs(y - a.y) < r; };
 /** Tamanho da ideia depois de puxar a bolinha (dx, dy): o canto acompanha o mouse. */
 export function tamanhoPuxado(c: Caixa, dx: number, dy: number) {
   const gx = (c.lado === "e" ? -dx : dx) * (c.pai ? 1 : 2), f = 1 + (gx * c.w + 2 * dy * c.h) / (c.w * c.w + c.h * c.h) / (c.pai ? (1 + canto(c)) / 2 : canto(c)); // o balão do ramo cresce para fora; o do tema, para os dois lados
   return +Math.min(TAMANHOS[TAMANHOS.length - 1], Math.max(TAMANHOS[0], (c.no.k ?? 1) * f)).toFixed(2);
 }
-export const vazio = (r: No) => !r.t.trim() && !r.s && !r.f.length;
+export const vazio = (r: No) => r.b !== "chave" && !r.t.trim() && !r.s && !r.f.length;
 
 // ——— arranjo ———
 export type Medir = (texto: string, fonte: string) => number;
@@ -61,6 +69,7 @@ export function arranjar(raiz: No, medir: Medir): Caixa[] {
     const fig = no.s ? (linhas.length ? tam * 2 : tam * 3) : 0, vao = fig && larg ? 8 * k : 0;
     const c: Caixa = { no, pai, nivel, cor, lado, x: 0, y: 0, w: larg + fig + vao + 2 * px, h: Math.max(fig, Math.max(1, linhas.length) * tam * LINHA) + 2 * py, linhas, tam, larg, tx: (fig + vao) / 2, fig };
     if (no.b === "nuvem") { c.w = c.w * 1.22 + 14 * k; c.h = c.h * 1.35 + 14 * k; } else if (no.b === "losango") { c.w *= 1.5; c.h *= 1.9; } else if (no.b === "redondo") c.w += c.h * 0.4;
+    if (no.b === "chave") { const l = (no.a ?? 200) * k, g = 30 * k; c.cor = no.cor ?? COR_CENTRO; c.linhas = []; c.w = emPe(no) ? g : l; c.h = emPe(no) ? l : g; }
     todas.push(c); const fs = no.f.map((f, i) => fazer(f, c, nivel + 1, f.cor ?? (nivel ? cor : CORES_RAMO[i % CORES_RAMO.length]), nivel ? lado : f.l ?? "d"));
     filhos.set(c, fs); alt.set(c, Math.max(c.h, soma(fs, nivel))); return c;
   };
@@ -143,6 +152,11 @@ export function contornoDoBalao(cx: CanvasRenderingContext2D, c: Pick<Caixa, "x"
   else if (c.no.b === "fala") { const r = Math.min(canto, h / 2), q = x + Math.min(w * 0.3, 40); cx.moveTo(x + r, y); cx.arcTo(x + w, y, x + w, y + h, r); cx.arcTo(x + w, y + h, x, y + h, r); cx.lineTo(q + 9, y + h); cx.lineTo(q - 8, y + h + 12); cx.lineTo(q - 7, y + h); cx.arcTo(x, y + h, x, y, r); cx.arcTo(x, y, x + w, y, r); cx.closePath(); }
   else cx.roundRect(x, y, w, h, c.no.b === "redondo" ? h / 2 : Math.min(canto, c.h * 0.3) + folga);
 }
+/** O traço da chave: duas curvas que se encontram na ponta do meio. */
+export function tracoDaChave(c: Caixa) {
+  const v = c.no.v ?? "d", pe = emPe(c.no), L = pe ? c.h : c.w, g = pe ? c.w : c.h, r = Math.min(g * 0.6, L / 5), s = v === "d" || v === "b" ? 1 : -1, P = (ao: number, de: number): [number, number] => (pe ? [c.x + s * de, c.y + ao] : [c.x + ao, c.y + s * de]); // ao: ao longo; de: para o lado que abre
+  return [P(-L / 2, g / 2), P(-L / 2, 0), P(-L / 2 + r, 0), P(-r, 0), P(0, 0), P(0, -g / 2), P(0, 0), P(r, 0), P(L / 2 - r, 0), P(L / 2, 0), P(L / 2, g / 2)];
+}
 /** Colchetes: um por lado de cada ideia marcada, do alto da primeira ideia de dentro ao pé da última. */
 export function colchetes(cs: Caixa[]) {
   return cs.filter((p) => p.no.c).flatMap((p) => (["d", "e"] as const).flatMap((lado) => {
@@ -156,6 +170,11 @@ export function desenhar(cx: CanvasRenderingContext2D, cs: Caixa[], figuras: Map
   for (const c of cs) if (c.pai && !c.pai.no.c) { const p = c.pai, s = c.x >= p.x ? 1 : -1, x0 = p.x + (s * p.w) / 2 - s * 4, x1 = c.x - (s * c.w) / 2, k = Math.max(24, Math.abs(x1 - x0) * 0.5);
     cx.strokeStyle = c.cor; cx.lineWidth = c.nivel === 1 ? 5 : 3; cx.beginPath(); cx.moveTo(x0, p.y); cx.bezierCurveTo(x0 + s * k, p.y, x1 - s * k, c.y, x1, c.y); cx.stroke(); }
   for (const c of cs) {
+    if (c.no.b === "chave") { const t = tracoDaChave(c); cx.lineJoin = "round"; cx.lineWidth = 5 * (c.no.k ?? 1);
+      if (foco?.id === c.no.id) { cx.strokeStyle = "rgba(184,151,94,0.55)"; cx.lineWidth += 8; }
+      for (let i = foco?.id === c.no.id ? 0 : 1; i < 2; i++) { if (i) { cx.strokeStyle = c.cor; cx.lineWidth = 5 * (c.no.k ?? 1); } cx.beginPath(); cx.moveTo(...t[0]); cx.quadraticCurveTo(...t[1], ...t[2]); cx.lineTo(...t[3]); cx.quadraticCurveTo(...t[4], ...t[5]); cx.quadraticCurveTo(...t[6], ...t[7]); cx.lineTo(...t[8]); cx.quadraticCurveTo(...t[9], ...t[10]); cx.stroke(); }
+      if (foco?.id === c.no.id) for (const a of pontasDaChave(c)) { cx.beginPath(); cx.arc(a.x, a.y, 7, 0, Math.PI * 2); cx.fillStyle = "#fffdf8"; cx.fill(); cx.strokeStyle = "#b8975e"; cx.lineWidth = 3; cx.stroke(); }
+      continue; }
     contornoDoBalao(cx, c);
     if (c.no.b === "livre") { /* só o texto */ } else if (c.nivel < 2) { cx.fillStyle = c.cor; cx.fill(); } else { cx.fillStyle = "#fffdf8"; cx.fill(); cx.strokeStyle = c.cor; cx.lineWidth = 1.8; cx.stroke(); }
     const g = c.no.s && figuras.get(c.no.s); if (g) { const w = (g as HTMLImageElement).width || 1, h = (g as HTMLImageElement).height || 1, k = c.fig / Math.max(w, h), meio = c.larg ? c.x - c.larg / 2 - 4 : c.x; cx.drawImage(g, meio - (w * k) / 2, c.y - (h * k) / 2, w * k, h * k); }

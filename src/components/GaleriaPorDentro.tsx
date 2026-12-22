@@ -13,8 +13,8 @@ import { QuadroDoNumero } from "./QuadroDoNumero";
 import { arrumarQuadros } from "../lugarDosQuadros";
 import { Destaque } from "./Destaque";
 import { pintarDestaque } from "../contorno";
-import { Network } from "lucide-react";
-import { adesivosDoMapa, ESCALA_INICIAL, fontesDoMapa, ideiaEm, naAlca, setaEm, novoId, novaIdeia, vazio, type Caixa, type MapaMental, type MapasPorSala } from "../mapaMental";
+import { Braces, Network } from "lucide-react";
+import { adesivosDoMapa, ESCALA_INICIAL, fontesDoMapa, ideiaEm, naAlca, setaEm, novoId, novaChave, novaIdeia, vazio, type Caixa, type MapaMental, type MapasPorSala } from "../mapaMental";
 import { acharParede, descartarSeta, figurasDoMapa, setaEntreMapas, frenteDe, PapelDoMapa } from "../mapaNaParede";
 import { EditorDoMapa, type MaoDoMapa, type ParedeDoMapa } from "./EditorDoMapa";
 import { colarNaPeca, type Adesivo, type AdesivosPorObra } from "../adesivos";
@@ -1222,7 +1222,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         if (!h || i < 0) { setAviso("Aí não dá: clique numa parede livre."); return; }
         const l = pontoNaSala(salas[i].g, h.ponto, h.n);
         const sala = chaveDaSala(lista.current[i]), mapa: MapaMental = mk === "novo" ? { id: novoId(), ...l, m: ESCALA_INICIAL, raiz: novaIdeia() } : { ...mk, ...l };
-        setMarcando(null); if (mk === "novo") setMapaAberto({ sala, mapa, novo: true }); else mapaCb.current?.(sala, mapa.id, mapa); return;
+        setMarcando(null); if (mk === "novo") setMapaAberto({ sala, mapa, novo: true }); else { mapaCb.current?.(sala, mapa.id, mapa); if (mapa.raiz.b === "chave") setMapaAberto({ sala, mapa }); /* já dá para esticar e virar */ } return;
       }
       if (afixarRef.current) { // prende o número no ponto clicado da peça (só a peça conta: vitrine e pedestal não)
         const lista = [...grupos.entries()];
@@ -1346,10 +1346,12 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       <div ref={caixa} className="relative h-full w-full overflow-hidden rounded-lg">
         <div className={`pointer-events-none absolute inset-0 z-20 grid place-items-center bg-[#b9bbbd] text-[13px] text-black/50 transition-opacity duration-500 ${abrindo ? "opacity-100" : "opacity-0"}`}>Abrindo a galeria…</div>
         <div hidden={!!mapaAberto} className="pointer-events-none absolute bottom-2 left-2 z-10 rounded bg-black/45 px-2 py-1 text-[11.5px] text-white/90">
-          {marcando ? aviso || "Clique na parede onde o mapa mental vai ficar · Esc cancela" : afixar ? "Clique no ponto da obra onde o número fica" : "W A S D para andar · setas ou arrastar para olhar · clique numa obra ou num mapa para abrir"}
+          {marcando ? aviso || `Clique na parede onde ${marcando !== "novo" && marcando.raiz.b === "chave" ? "a chave" : "o mapa mental"} vai ficar · Esc cancela` : afixar ? "Clique no ponto da obra onde o número fica" : "W A S D para andar · setas ou arrastar para olhar · clique numa obra ou num mapa para abrir"}
         </div>
         {onMapa && !mapaAberto && <button onClick={() => setMarcando(marcando ? null : "novo")} aria-pressed={!!marcando} title="Fazer um mapa mental na parede"
           className={`absolute left-2 top-2 z-10 flex items-center gap-1.5 rounded px-2.5 py-1.5 text-[13px] ${marcando ? "bg-[#fffbf3] text-[#2b2520]" : "bg-black/45 text-white/90 hover:bg-black/65 hover:text-white"}`}><Network size={15} />{marcando ? "Cancelar" : "Mapa mental"}</button>}
+        {onMapa && !mapaAberto && !marcando && <button onClick={() => setMarcando({ id: novoId(), p: [0, 0, 0], n: [0, 0, 1], m: ESCALA_INICIAL, raiz: novaChave() })} title="Pôr uma chave { } solta na parede"
+          className="absolute left-[142px] top-2 z-10 flex items-center gap-1.5 rounded bg-black/45 px-2.5 py-1.5 text-[13px] text-white/90 hover:bg-black/65 hover:text-white"><Braces size={15} />Chave</button>}
         {voltar && !mapaAberto && !marcando && <button onClick={() => { onMapa?.(voltar.sala, voltar.mapa.id, voltar.mapa); setVoltar(null); }} title="Pôr o mapa mental de volta onde estava antes de arrastar"
           className="absolute left-2 top-12 z-10 flex items-center gap-1.5 rounded bg-black/55 px-2.5 py-1.5 text-[12.5px] text-white/95 hover:bg-black/75">↶ Desfazer: voltar o mapa ao lugar</button>}
         {mapaAberto && <EditorDoMapa key={mapaAberto.mapa.id} sala={mapaAberto.sala} mapa={mapaAberto.mapa} setaInicial={mapaAberto.seta} parede={parede3D} mao={mao}

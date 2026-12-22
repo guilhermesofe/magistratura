@@ -540,3 +540,4 @@ Uso pessoal de estudo.
 - (22/12) Mapa mental: bolinha no canto do balão escolhido muda o tamanho (`alcaDe`, `naAlca`, `tamanhoPuxado` em `src/mapaMental.ts`); botões Menor/Maior com nome; mínimo agora 0,2.
 - (22/12) Setas do mapa mental: traçado novo em `src/rotaDaSeta.ts` (curva simples se couber; senão contorna balões e obras pelas quinas). `curvaEntre` guarda os últimos caminhos. Entre paredes diferentes continua indo pelo alto, sem desvio.
 - (22/12) Mapa mental: colchete por ideia (`c: 1` no nó, opcional; padrão nas ideias novas, `novaIdeia`; `colchetes` em `src/mapaMental.ts`). Apagar não move as outras ideias (`semMexer`); ideia nova em mapa mexido vai para o vazio mais perto (`comLugar`).
+- (22/12) Chave solta: é um `MapaMental` só com a raiz `b: "chave"` (`v`: lado, `a`: comprimento), por isso usa o mesmo salvar, arrastar e desviar dos mapas.

@@ -1,7 +1,7 @@
 import { aparar, corta, rotaDaSeta, tamanhoDoFio, type Ponto } from "./rotaDaSeta";
 import * as THREE from "three";
 import { expect, it } from "vitest";
-import { comLugar, semMexer, alcaDe, colchetes, naAlca, tamanhoPuxado, TAMANHOS, comTamanho, comSeta, curvaDaSeta, setaEm, acharNo, arranjar, arrumado, comFilho, folha, ideiaEm, letraEm, marcasDoTexto, mudarNo, novoNo, paiDe, semNo, vazio, type Caixa, type No } from "./mapaMental";
+import { chaveEsticada, naAlca as naBolinha, novaChave, pontasDaChave, tracoDaChave, comLugar, semMexer, alcaDe, colchetes, naAlca, tamanhoPuxado, TAMANHOS, comTamanho, comSeta, curvaDaSeta, setaEm, acharNo, arranjar, arrumado, comFilho, folha, ideiaEm, letraEm, marcasDoTexto, mudarNo, novoNo, paiDe, semNo, vazio, type Caixa, type No } from "./mapaMental";
 import { acharParede, medidasDoPapel, medidasLivres, naTrilha, retDaObra, type Ret, type Trilha, papelNaParede, pontoDaTrilha, trilhaDaParede } from "./mapaNaParede";
 const medir = (t: string) => t.length * 8;
 const no = (id: string, t = id): No => ({ ...novoNo(t), id });
@@ -112,4 +112,9 @@ it("apagar uma ideia não mexe nas outras; criar depois não cai em cima de ning
   const d = onde(q); expect(d.size).toBe(1 + 5 * 9 - (a.has("a4b1") ? a.size - onde(semNo(r, "a4b1")).size : 0)); for (const [id, c] of d) { expect(Math.abs(c.x - a.get(id)!.x), id).toBeLessThan(0.5); expect(Math.abs(c.y - a.get(id)!.y), id).toBeLessThan(0.5); }
   for (const pai of ["r", "a3", "a4"]) { const m = comLugar(q, comFilho(q, pai, no(`n${pai}`, "nova")), `n${pai}`, medir), e = arranjar(m, medir), n = e.find((c) => c.no.id === `n${pai}`)!; expect(e.some((c) => c !== n && encosta(c, n))).toBe(false); for (const c of e) if (c !== n) expect(Math.abs(c.y - a.get(c.no.id)!.y)).toBeLessThan(0.5); }
   const limpo = comFilho(r, "r", no("z")); expect(comLugar(r, limpo, "z", medir)).toBe(limpo);
+});
+it("chave solta: não é mapa vazio, abre para os quatro lados e estica pelas duas pontas", () => {
+  const r = novaChave(); expect(vazio(r)).toBe(false);
+  for (const v of ["d", "e", "b", "c"] as const) { const c = arranjar({ ...r, v }, medir)[0], pe = v === "d" || v === "e", s = v === "d" || v === "b" ? 1 : -1, i = pe ? 0 : 1, t = tracoDaChave(c); expect(pe ? c.h : c.w).toBe(200);
+    expect(Math.sign(t[0][i])).toBe(s); expect(Math.sign(t[5][i])).toBe(-s); for (const p of pontasDaChave(c)) { expect(naBolinha(c, p.x, p.y)).toBe(true); expect(chaveEsticada(c, p.x, p.y, Math.sign(p.x) * 50, Math.sign(p.y) * 50)).toBe(300); } expect(naBolinha(c, 0, 0)).toBe(false); }
 });
