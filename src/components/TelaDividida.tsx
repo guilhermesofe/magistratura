@@ -4,7 +4,7 @@ import { Gavel, GraduationCap, ListChecks, X } from "lucide-react";
 import { itemFilaPorId, lerPreferencia, salvarPreferencia, type ItemFila } from "../db";
 import { SITES, destino, type IdSite } from "../sites";
 import { CHAVE_MODELO } from "./SitesContas";
-import VadeMecum from "./VadeMecum";
+import { VagaDoVade, type CasaDoVade } from "./VadeVivo";
 import BotaoVadeMecum from "./BotaoVadeMecum";
 import { BARRA } from "../divisoes";
 
@@ -75,7 +75,7 @@ export function BotoesPaineis({ abertos, onAlternar }: { abertos: IdPainel[]; on
 }
 
 /** Um quadro da tela dividida: barra com o nome e o X, e o conteúdo. */
-export function Quadro({ id, itemId, onFechar, style }: { id: IdPainel; itemId: number; style?: React.CSSProperties; onFechar: () => void }) {
+export function Quadro({ id, itemId, vade, onFechar, style }: { id: IdPainel; vade: CasaDoVade; itemId: number; style?: React.CSSProperties; onFechar: () => void }) {
   return (
     <div data-quadro style={style} className="flex min-h-0 min-w-0 flex-col overflow-hidden bg-paper">
       <div className="flex items-center gap-2 border-b border-line px-3 py-1.5">
@@ -84,7 +84,7 @@ export function Quadro({ id, itemId, onFechar, style }: { id: IdPainel; itemId: 
         <button onClick={onFechar} aria-label={`Fechar ${ROTULO[id]}`} className="grid h-6 w-6 place-items-center rounded text-ink-3 hover:bg-sunken hover:text-ink"><X size={14} /></button>
       </div>
       <div className="min-h-0 flex-1">
-        {id === "vademecum" ? <VadeMecum embutido /> : <SiteEmbutido id={id} itemId={itemId} />}
+        {id === "vademecum" ? <VagaDoVade casa={vade} /> : <SiteEmbutido id={id} itemId={itemId} />}
       </div>
     </div>
   );

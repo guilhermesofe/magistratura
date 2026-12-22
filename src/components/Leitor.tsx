@@ -9,6 +9,7 @@ import { ArrowLeft, Eraser, Eye, EyeOff, Library, Link2, Search, MoveUpRight, Ex
 import type { Arquivo, Marcacao, NotaPdf } from "../db";
 import { anotacoesDoItem, citacoesDe, registrarJurisNaApostila, excluirMarcacao, excluirNotaPdf, extrasDoItem, lerArquivo, listarMarcacoes, listarNotasPdf, listarPdfsDaBiblioteca, pdfPorId, salvarMarcacao, salvarNotaPdf, type PdfDaBiblioteca } from "../db";
 import { apostilaDaAula, aulasDoCurso, aulasEmpresarial, itemFilaPorId, lerPreferencia, salvarPreferencia } from "../db";
+import { useCasaDoVade, VadeVivo, type CasaDoVade } from "./VadeVivo";
 import { GaleriaViva, useCasaDaGaleria, type Casa, type PropsDaGaleria } from "./GaleriaViva";
 import { ARVORES_CONSTITUCIONAL, escrevendo, galeriaContinua, mouseNaApostila, salaEmpresarial, temGaleria, type EstiloSala, type ObraNoCorredor } from "./GaleriaPorDentro";
 import type { NumeroNaObra } from "./ObraEm3D";
@@ -92,16 +93,17 @@ export default function Leitor({ arquivo, titulo, carregar, onAbrirFora, onFecha
     if (a) setPilha((l) => [...l.slice(0, -1), { arquivo: a, titulo: tituloDoPdf(a), pagina: 1 }]);
   }
   const anterior = pilha.length > 1 ? pilha[pilha.length - 2].titulo : pilha.length ? titulo : null;
-  const casa = useCasaDaGaleria();
+  const casa = useCasaDaGaleria(), vade = useCasaDoVade();
   // os quadros abertos ao lado são da tela, não da apostila: andar para outra sala não os fecha
   const [paineis, setPaineis] = useState<IdPainel[]>(paineisIniciais);
   return <>
     {topo
-    ? <LeitorPdf key={`${topo.arquivo.id}-${pilha.length}`} casa={casa} arquivo={topo.arquivo} titulo={topo.titulo} carregar={carregarOutra} paginaInicial={topo.pagina}
+    ? <LeitorPdf key={`${topo.arquivo.id}-${pilha.length}`} casa={casa} vade={vade} arquivo={topo.arquivo} titulo={topo.titulo} carregar={carregarOutra} paginaInicial={topo.pagina}
         paineis={paineis} setPaineis={setPaineis} onAbrirFora={onAbrirFora} onFechar={onFechar} onAbrir={abrir} onTrocar={trocar} voltarPara={anterior} onVoltar={() => setPilha((l) => l.slice(0, -1))} />
-    : <LeitorPdf key={arquivo.id} casa={casa} arquivo={arquivo} titulo={titulo} carregar={carregar} paginaInicial={paginaBase}
+    : <LeitorPdf key={arquivo.id} casa={casa} vade={vade} arquivo={arquivo} titulo={titulo} carregar={carregar} paginaInicial={paginaBase}
         paineis={paineis} setPaineis={setPaineis} onAbrirFora={onAbrirFora} onFechar={onFechar} onAbrir={abrir} onTrocar={trocar} voltarPara={null} onVoltar={() => {}} />}
     <GaleriaViva casa={casa} />
+    {paineis.includes("vademecum") && <VadeVivo casa={vade} />}
   </>;
 }
 
@@ -122,8 +124,9 @@ async function obrasDaAula(item: { materia: string; curso?: string | null; aula?
   return out;
 }
 
-function LeitorPdf({ casa, arquivo, titulo, carregar, paginaInicial, paineis, setPaineis, onAbrirFora, onFechar, onAbrir, onTrocar, voltarPara, onVoltar }: {
+function LeitorPdf({ casa, vade, arquivo, titulo, carregar, paginaInicial, paineis, setPaineis, onAbrirFora, onFechar, onAbrir, onTrocar, voltarPara, onVoltar }: {
   casa: Casa;
+  vade: CasaDoVade;
   onTrocar: (arquivoId: number) => void;
   arquivo: Arquivo;
   titulo: string;
@@ -602,7 +605,7 @@ function LeitorPdf({ casa, arquivo, titulo, carregar, paginaInicial, paineis, se
       </div>
       {partes > 2 && <BarraDeDividir deitada {...daBarra("linha")} style={{ gridRow: 2, gridColumn: partes === 3 ? 3 : "1 / -1" }} />}
       {partes > 1 && <BarraDeDividir {...daBarra("lado")} style={{ gridColumn: 2, gridRow: "1 / -1" }} />}
-      {paineis.map((p, i) => <Quadro key={p} id={p} itemId={arquivo.item_id} style={lugar(i + 1, partes)} onFechar={() => alternarPainel(p)} />)}
+      {paineis.map((p, i) => <Quadro key={p} id={p} vade={vade} itemId={arquivo.item_id} style={lugar(i + 1, partes)} onFechar={() => alternarPainel(p)} />)}
       </div>
     </div>,
     document.body,

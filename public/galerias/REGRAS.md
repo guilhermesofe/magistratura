@@ -287,3 +287,4 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - TELA (22/12): apostila | galeria | quadro (Vade Mecum, G7…) em três partes, de saída iguais. O usuário muda os tamanhos arrastando as barras na própria tela; cada barra só mexe nas duas partes vizinhas; o tamanho fica guardado. Andar para outra sala não fecha os quadros.
 - EMPRESARIAL, sala 1 (22/12): SEM a mureta baixa do fundo. Não pôr de volta, mesmo aparecendo no render de referência.
 - ESCADA (22/12): guarda-corpo de vidro CURVO na chegada (abre para fora, canto de cima arredondado), com friso de latão em todas as bordas e nas emendas; corrimão redondo de latão claro, pontas curvas e presilhas. Nunca voltar às barras retas e escuras. Vale para todas as salas com escada.
+- VADE MECUM AO LADO (22/12): ao trocar de sala, continua na mesma lei, no mesmo ponto da leitura e com a mesma busca.
