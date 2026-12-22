@@ -8,8 +8,8 @@ import { PainelAdesivos } from "./PainelAdesivos";
 /** O que a cena 3D oferece: colar sob um ponto da tela, achar o adesivo sob ele e dizer onde um adesivo está na tela. */
 export interface CenaAdesivos { colar: (x: number, y: number, t: number | null, prop: number) => { p: P3; n: P3; t: number } | null; achar: (x: number, y: number) => string | null; meio: (id: string) => { x: number; y: number; prop: number } | null; tela: (id: string) => { x: number; y: number } | null }
 
-export function AdesivosNaObra({ caixa, cena, lista, onMudar }: { caixa: RefObject<HTMLDivElement>; cena: RefObject<CenaAdesivos | null>; lista: Adesivo[]; onMudar: (l: Adesivo[]) => void }) {
-  const [painel, setPainel] = useState(false), [sel, setSel] = useState<string | null>(null);
+export function AdesivosNaObra({ caixa, cena, lista, onMudar, painel, setPainel }: { painel: boolean; setPainel: (v: boolean) => void; caixa: RefObject<HTMLDivElement>; cena: RefObject<CenaAdesivos | null>; lista: Adesivo[]; onMudar: (l: Adesivo[]) => void }) {
+  const [sel, setSel] = useState<string | null>(null);
   const [mao, setMao] = useState<{ x: ItemAdesivo; id?: string; ini: [number, number]; solto: boolean } | null>(null); // adesivo na mão (seguindo o mouse); solto: pego com um clique
   const atual = useRef(lista); atual.current = lista;
   const mudar = (l: Adesivo[]) => { atual.current = l; onMudar(l); };

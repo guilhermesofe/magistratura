@@ -45,6 +45,8 @@ function Cena({ galeria, obra, style, onAmpliar, grande, numeros = [], cor = "#c
   const parado = useRef(false); parado.current = tracando !== null; // durante o traço a imagem fica parada (nada de 3D por trás)
   const prender = useRef<(pts: P2[]) => P3[] | null>(() => null);
   const peca = useRef<THREE.Object3D | null>(null), cenaAd = useRef<CenaAdesivos | null>(null);
+  const [colando, setColando] = useState(false); // painel de adesivos aberto: só os adesivos reagem ao mouse (as caixas somem, os números ficam apagados)
+  useEffect(() => { if (colando) ativo.current = null; }, [colando]);
   const [estado, setEstado] = useState<"carregando" | "pronto" | "sem">("carregando");
   useEffect(() => {
     const el = caixa.current!;
@@ -179,7 +181,7 @@ function Cena({ galeria, obra, style, onAmpliar, grande, numeros = [], cor = "#c
       )}
       {grande && <Destaque ref={svg} />}
       {numeros.map((nn, i) => (
-        <div key={nn.n} ref={(d) => { rotulos.current[i] = d; }} className={`group absolute left-0 top-0 z-10 hover:z-20 focus-within:z-20 ${tracando !== null ? "invisible" : ""}`} style={{ display: "none" }}
+        <div key={nn.n} ref={(d) => { rotulos.current[i] = d; }} className={`group absolute left-0 top-0 z-10 hover:z-20 focus-within:z-20 ${tracando !== null ? "invisible" : ""} ${colando ? "pointer-events-none opacity-40 [&_[data-quadro-numero]]:invisible" : ""}`} style={{ display: "none" }}
           onPointerEnter={() => { ativo.current = nn.n; }} onPointerLeave={(e) => { if (ativo.current === nn.n && !e.currentTarget.contains(document.activeElement)) ativo.current = null; }}
           onFocus={() => { ativo.current = nn.n; }} onBlur={() => { if (ativo.current === nn.n) ativo.current = null; }}>
           <div data-fio-num={!grande && chave ? `${chave}|${nn.n}` : undefined} title={grande ? "Arraste para mudar o número de lugar na obra" : undefined}
@@ -194,7 +196,7 @@ function Cena({ galeria, obra, style, onAmpliar, grande, numeros = [], cor = "#c
       ))}
       {tracando !== null && <Tracar n={tracando} cor={cor} onFim={(pts) => {
         const c = pts && prender.current(pts); if (c) { onMudarNumero?.(tracando, { contorno: c }); ativo.current = tracando; } setTracando(null); }} />}
-      {grande && tracando === null && onAdesivos && estado === "pronto" && <AdesivosNaObra caixa={caixa} cena={cenaAd} lista={adesivos ?? []} onMudar={onAdesivos} />}
+      {grande && tracando === null && onAdesivos && estado === "pronto" && <AdesivosNaObra caixa={caixa} cena={cenaAd} lista={adesivos ?? []} onMudar={onAdesivos} painel={colando} setPainel={setColando} />}
       {grande && tracando === null && onTitulo && <CampoTitulo titulo={titulo ?? ""} onTitulo={onTitulo} />}
       <button onClick={(e) => { e.stopPropagation(); onAmpliar(); }} title={grande ? "Fechar" : "Ampliar"} className="absolute right-1.5 top-1.5 z-10 rounded bg-black/50 p-1 text-white/80 hover:text-white">
         {grande ? <Minimize2 size={14} /> : <Maximize2 size={14} />}
