@@ -1,0 +1,215 @@
+@10-10
+Prova falsa só pode ser apurada em processo criminal, com sentença transitada, e a decisão deve se fundar nela; prova nova já existia, era ignorada ou não pôde ser usada, é obtida após o trânsito, sozinha garante resultado favorável e pode ser de qualquer espécie; erro de fato deve ser verificável pelos autos, sem controvérsia sobre ele.
+Prova falsa pode ser apurada no crime ou na própria rescisória, e a decisão deve se fundar nela; prova nova é a que passou a existir só depois do trânsito em julgado, para demonstrar fato novo, e sozinha garante resultado favorável; erro de fato deve ser verificável pelos autos, sem controvérsia nem pronunciamento judicial sobre ele.
+Prova falsa pode ser apurada no crime ou na própria rescisória, e a decisão deve se fundar nela; prova nova já existia, era ignorada ou não pôde ser usada, é obtida após o trânsito e só pode ser documental, excluída a testemunhal; erro de fato deve ser verificável pelos autos, sem controvérsia nem pronunciamento sobre ele.
+Prova falsa pode ser apurada no crime ou na própria rescisória, e a decisão deve se fundar nela; prova nova já existia, era ignorada ou não pôde ser usada, é obtida após o trânsito, sozinha garante resultado favorável e pode ser de qualquer espécie; erro de fato pode ser demonstrado com novas provas, produzidas na própria ação rescisória.
+@10-11
+É de 2 anos (prescricional), do trânsito da última decisão do processo, sem prorrogação se vencer em dia não útil; prova nova: da descoberta, no máximo 5 anos do trânsito; simulação/colusão: para terceiro e MP que não interveio, da ciência, sem limite máximo.
+É de 2 anos (decadencial), do trânsito de cada capítulo da decisão, de modo que podem correr vários prazos no mesmo processo; prova nova: da descoberta, no máximo 5 anos do trânsito; simulação/colusão: para terceiro e MP que não interveio, da ciência do fato.
+É de 2 anos (decadencial), do trânsito da última decisão do processo, prorrogável ao primeiro dia útil; prova nova: da descoberta, sem limite máximo; simulação/colusão: para terceiro e MP que não interveio, da ciência, no máximo 5 anos do trânsito em julgado da decisão.
+É de 2 anos (decadencial), do trânsito da última decisão do processo, prorrogável ao primeiro dia útil; prova nova: da descoberta, no máximo 5 anos do trânsito; simulação/colusão: para terceiro e MP que não interveio, da data em que o ato foi praticado pelas partes.
+@10-12
+Se o STF/STJ não conheceu do recurso, sem apreciar a questão, a competência é ainda assim do tribunal superior; se apreciou a questão de fundo, é do tribunal local (Súmula 249/STF); erro de competência leva à emenda e remessa; o MP é legitimado se não foi ouvido quando obrigatório ou em colusão, e só intervém nas hipóteses do art. 178.
+Se o STF/STJ não conheceu do recurso, sem apreciar a questão, a competência é do tribunal local; se apreciou a questão de fundo, é do tribunal superior (Súmula 249/STF); erro de competência leva à extinção sem mérito, vedadas a emenda e a remessa; o MP é legitimado se não foi ouvido quando obrigatório ou em caso de colusão.
+Se o STF/STJ não conheceu do recurso, sem apreciar a questão, a competência é do tribunal local; se apreciou a questão de fundo, é do tribunal superior (Súmula 249/STF); erro de competência leva à emenda e remessa; o MP é legitimado se não foi ouvido quando obrigatório ou em colusão, e intervém em todas as rescisórias, como fiscal.
+Se o STF/STJ não conheceu do recurso, sem apreciar a questão, a competência é do tribunal local; se apreciou a questão de fundo, é do tribunal superior (Súmula 249/STF); erro de competência leva à emenda e remessa; na rescisória de paternidade com genitor falecido, o réu é o espólio, representado pelo inventariante, e não os herdeiros.
+@10-13
+O depósito é de 5% do valor da causa, em dinheiro ou por fiança bancária, até 1.000 salários mínimos, dispensado para entes públicos, MP, DP e beneficiários da gratuidade; vira multa só se, por unanimidade, a ação for inadmissível ou improcedente; extinta por indeferimento, pode ser levantado.
+O depósito é de 5% do valor da causa, em dinheiro, até 1.000 salários mínimos, dispensado para a União e os Estados, mas não para os Municípios nem para os beneficiários da gratuidade; vira multa só se, por unanimidade, a ação for inadmissível ou improcedente em julgamento do órgão colegiado.
+O depósito é de 5% do valor da causa, em dinheiro, até 1.000 salários mínimos, dispensado para entes públicos, MP, DP e beneficiários da gratuidade; vira multa sempre que a ação for inadmissível ou improcedente, ainda que por maioria de votos ou por decisão monocrática de indeferimento.
+O depósito é de 5% do valor da causa, em dinheiro, até 1.000 salários mínimos, dispensado para entes públicos, MP, DP e beneficiários da gratuidade; feito o depósito, a ação suspende automaticamente o cumprimento da decisão rescindenda, sem necessidade de pedido de tutela provisória.
+@10-14
+Serve a vícios transrescisórios (como falta ou nulidade de citação), no prazo de 2 anos do trânsito e sem depósito; é julgada pelo juízo que proferiu a decisão; pode ser arguida por ação declaratória, defesa ou cumprimento de sentença.
+Serve a vícios transrescisórios (como falta ou nulidade de citação), sem prazo, mas com depósito de 5% do valor da causa; é julgada sempre pelo tribunal; pode ser arguida por ação declaratória, defesa, cumprimento ou mandado de segurança.
+Serve a vícios do plano da validade, como o impedimento do juiz e a incompetência absoluta, sem prazo e sem depósito; é julgada pelo juízo que proferiu a decisão; pode ser arguida por ação declaratória, defesa ou cumprimento de sentença.
+Serve a vícios transrescisórios (como falta ou nulidade de citação), sem prazo e sem depósito; é julgada pelo juízo que proferiu a decisão; só pode ser arguida por ação declaratória própria, e não em defesa ou em cumprimento de sentença.
+@10-15
+Recurso é voluntário, previsto em lei federal ou criado por negócio processual das partes, na mesma relação processual, para anular, reformar, integrar ou esclarecer; a remessa necessária não é recurso (sem voluntariedade, taxatividade, dialeticidade e prazo), sendo dispensada abaixo de 1.000/500/100 salários mínimos ou se a sentença seguir súmula, repetitivo ou IRDR/IAC.
+Recurso é voluntário, previsto em lei federal, na mesma relação processual, para anular, reformar, integrar ou esclarecer; a remessa necessária também é recurso, interposto de ofício pelo juiz em favor da Fazenda, sendo dispensada abaixo de 1.000/500/100 salários mínimos ou se a sentença seguir súmula, repetitivo, IRDR/IAC ou orientação administrativa do ente.
+Recurso é voluntário, previsto em lei federal, na mesma relação processual, para anular, reformar, integrar ou esclarecer; o pedido de reconsideração, embora não seja recurso, interrompe o prazo recursal; a remessa necessária não é recurso, sendo dispensada abaixo de 1.000/500/100 salários mínimos ou se a sentença seguir súmula, repetitivo, IRDR/IAC ou orientação do ente.
+Recurso é voluntário, previsto em lei federal, na mesma relação processual, para anular (error in judicando), reformar (error in procedendo), integrar ou esclarecer; a remessa necessária não é recurso (sem voluntariedade, taxatividade, dialeticidade e prazo), sendo dispensada abaixo de 1.000/500/100 salários mínimos ou se a sentença seguir súmula, repetitivo ou IRDR/IAC.
+@10-16
+Recurso total impugna a decisão inteira, inclusive a parte em que o recorrente venceu; RE, REsp e ED são de fundamentação vinculada; são subordinados o adesivo e a impugnação de interlocutória não agravável nas contrarrazões; se a vitória absorveu a sucumbência da interlocutória, o recurso é duplamente subordinado.
+Recurso total impugna toda a parcela que gerou sucumbência; RE, REsp e ED são de fundamentação livre, pois admitem qualquer crítica à decisão; são subordinados o adesivo e a impugnação de interlocutória não agravável nas contrarrazões; se a vitória absorveu a sucumbência, o recurso é duplamente subordinado.
+Recurso total impugna toda a parcela que gerou sucumbência; RE, REsp e ED são de fundamentação vinculada; só o adesivo é subordinado, porque as contrarrazões servem apenas para responder ao recurso da outra parte e nunca veiculam impugnação própria, nem mesmo de decisão interlocutória não agravável por lei.
+Recurso total impugna toda a parcela que gerou sucumbência; RE, REsp e embargos de divergência são recursos ordinários, voltados a proteger de imediato o interesse das partes; são subordinados o adesivo e a impugnação de interlocutória não agravável feita pelo vencedor nas contrarrazões da apelação.
+@11-2
+Estende-se, de forma presumida, ao prazo do recurso adesivo.
+Não alcança o adesivo, mas impede a parte de contra-arrazoar.
+Só produz efeitos sobre os dois recursos após homologada pelo juiz.
+Não se estende ao adesivo, desde que haja ressalva expressa da parte.
+@11-4
+Concedida tutela antecipada no adesivo, o recorrente principal segue livre para desistir do recurso.
+O adesivo fica limitado aos capítulos da decisão que foram impugnados no recurso principal.
+Concedida a gratuidade ao recorrente principal, fica dispensado o preparo do recurso adesivo.
+Não conhecido o recurso principal por intempestividade, o adesivo segue para julgamento do mérito.
+@11-5
+A apelação julgada pelo tribunal de segundo grau é exemplo de duplo grau de jurisdição horizontal.
+O julgamento do recurso inominado pela Turma Recursal é exemplo de duplo grau vertical.
+O duplo grau é garantia prevista de modo expresso na Constituição, sem admitir exceções na lei.
+Só há duplo grau quando a revisão é feita por órgão de hierarquia superior ao que decidiu.
+@11-6
+Intima o recorrente para, em 5 dias, complementar a fundamentação, na forma do art. 932, p.ú.
+Leva o recurso ao colegiado, único órgão que pode deixar de conhecê-lo por falta de dialeticidade.
+Converte o recurso em agravo interno e abre 15 dias para o recorrente adaptar as suas razões.
+Conhece do recurso, pois a falta de impugnação específica só importa nos recursos excepcionais.
+@11-8
+O negócio jurídico processual (art. 190) pode criar recurso não previsto em lei, se as partes forem capazes.
+A interposição de recurso inexistente gera preclusão consumativa e impede a parte de interpor o recurso cabível.
+A remessa necessária é recurso, por constar de lei federal e devolver ao tribunal toda a matéria decidida.
+O rol do art. 994 do CPC esgota os recursos cíveis, sem que leis especiais possam prever outros recursos.
+@11-9
+Proíbe que um único agravo de instrumento ataque duas decisões interlocutórias, ainda que proferidas no mesmo processo.
+Admite interposição simultânea de REsp e RE, caso em que os autos são enviados primeiro ao STF e depois, se for o caso, ao STJ.
+Permite à parte apelar e, ainda no prazo, trocar a apelação por agravo de instrumento contra a mesma decisão judicial.
+Admite interposição simultânea de REsp e RE, cabendo ao STJ a última palavra sobre qual deles é prejudicial ao outro.
+@11-10
+Desafia agravo em recurso especial, dirigido ao STJ.
+Desafia agravo interno ou AREsp, por fungibilidade.
+É irrecorrível, cabendo só o mandado de segurança.
+Desafia embargos de divergência, julgados pelo STJ.
+@11-11
+Dúvida subjetiva do recorrente, boa-fé e interposição no prazo maior dos dois.
+Dúvida objetiva, previsão legal expressa e pagamento em dobro do preparo.
+Dúvida objetiva, concordância da parte contrária e prazo maior dos dois.
+Inexistência de erro grosseiro, homologação do juiz e prova do prejuízo.
+@11-14
+Conhecer só do agravo, por ser o recurso correto e tempestivo no caso.
+Conhecer da apelação como agravo, por aplicação da fungibilidade.
+Conhecer dos dois recursos, julgando-os em conjunto na mesma sessão.
+Não conhecer de nenhum, porque a decisão é irrecorrível por lei.
+@11-15
+A juntada de novos fundamentos pelo recorrente até a data do julgamento, desde que ouvida a parte contrária em 15 dias (art. 1.024, §4º).
+O protesto por apresentar as razões diretamente no tribunal, em 15 dias, contados do recebimento dos autos pelo relator do recurso interposto.
+A complementação livre, sem limite de matéria, em 15 dias, após embargos de declaração rejeitados sem nenhuma alteração do julgado embargado.
+O aditamento das razões em sustentação oral, desde que feito antes do voto do relator e limitado à matéria que o recorrido já tenha discutido.
+@11-16
+A dimensão horizontal é definida pelo tribunal, que pode conhecer de capítulos não impugnados; na vertical, só examina as questões já decididas.
+A dimensão horizontal é definida pelo recorrente; na vertical, vigora o princípio dispositivo, e o tribunal só conhece das questões que ele repetir nas razões.
+A dimensão horizontal é definida pelo recorrente e também pelo recorrido, que pode devolver nas contrarrazões os capítulos que lhe foram desfavoráveis.
+A dimensão horizontal é definida pelo recorrente; na remessa necessária, a devolução se limita aos capítulos que o ente público tiver impugnado.
+@11-17
+Alcança também os capítulos não impugnados, por tratar de matéria de ordem pública, conhecível de ofício.
+Fica limitado ao capítulo impugnado, mas se aplica ao REsp e ao RE, dispensado o prequestionamento.
+Só se aplica na remessa necessária, único caso em que o tribunal conhece de matérias não alegadas.
+Não existe no processo civil atual, porque o art. 10 do CPC veda o conhecimento de matérias de ofício.
+@11-19
+Aplica-se só ao litisconsórcio unitário, por ser a única hipótese expressa na lei processual.
+Aplica-se ao unitário, mas nunca à solidariedade passiva, em que cada devedor deve recorrer por si.
+Aplica-se em qualquer litisconsórcio, desde que o litisconsorte omisso peça a extensão no prazo do recurso.
+Não se aplica quando beneficia quem não recorreu, por força da proibição da reformatio in pejus.
+@11-20
+Há efeito substitutivo sempre que o recurso é interposto, ainda que o tribunal não o conheça por falta de requisito.
+Há efeito substitutivo quando o tribunal anula a decisão e devolve os autos ao 1º grau para novo julgamento.
+Há efeito regressivo no agravo interno, em que a retratação cabe ao juiz de 1º grau, e não ao relator do recurso.
+Não há efeito regressivo na apelação contra sentença terminativa, pois o juiz já encerrou a sua atividade no processo.
+@11-22
+Em qualquer sentença de improcedência, pois o réu pode sempre preferir um fundamento a outro para a sua vitória.
+Quando o autor vence por um só dos fundamentos que alegou, para que o tribunal acolha também os demais fundamentos.
+Na cumulação alternativa de pedidos, quando o juiz acolhe apenas um deles e o autor preferia que fosse o outro.
+Na cumulação subsidiária, quando acolhido o pedido principal, para que o tribunal examine também o subsidiário.
+@12-1
+Pode ser feita até a inclusão do recurso em pauta, depende de homologação e é irretratável.
+Depende da anuência do recorrido, se feita depois de apresentadas as contrarrazões do recurso.
+Depende da concordância dos litisconsortes do recorrente, ainda que só ele tenha recorrido.
+Pode ser feita antes da interposição do recurso, caso em que produz o mesmo efeito da renúncia.
+@12-2
+Nunca pode ser indeferida, por se tratar de ato unilateral, mesmo havendo indício de estratagema para evitar jurisprudência contrária.
+Só pode ser indeferida depois de iniciado o julgamento do recurso, ainda que antes haja indício de estratagema da parte recorrente.
+Depende sempre de prévia anuência do Ministério Público, que verifica se há interesse público na uniformização da jurisprudência.
+É vedada nos recursos dirigidos ao STJ, porque a função de uniformizar a lei federal torna o recurso indisponível para as partes.
+@12-3
+Não pode interpor REsp/RE: a omissão em apelar equivale à aceitação tácita e gera preclusão lógica.
+Pode interpor REsp/RE só se a remessa necessária tiver agravado a sua condenação (reformatio in pejus).
+Não pode interpor REsp/RE: resta-lhe a ação rescisória, no prazo de 2 anos do trânsito em julgado.
+Pode interpor REsp/RE, desde que tenha protestado por recurso antes do julgamento da remessa necessária.
+@12-4
+No ECA, prazos correm em dias úteis, como no CPC, sem dobro para o MP nem para a Defensoria.
+No ECA, prazos correm em dias corridos, com dobro para o MP; o STJ nega o dobro para a Defensoria.
+No CPC, os embargos de declaração são opostos em 15 dias úteis, como ocorre nos demais recursos.
+No JEC, o recurso inominado é interposto em 15 dias úteis, contados da ciência da sentença proferida.
+@12-5
+Só preclusão temporal, não lógica.
+Preclusão consumativa e temporal.
+Preclusão pro judicato, sem a lógica.
+Só preclusão lógica, não temporal.
+@12-6
+Havendo intimação pelo portal eletrônico e também pelo Diário da Justiça eletrônico, prevalece a data da intimação feita pelo portal.
+Para o MP, o prazo conta da entrega dos autos na repartição do órgão, ainda que o seu membro tenha sido intimado em audiência (Tema 959).
+É tempestivo o recurso interposto antes do termo inicial do prazo, isto é, antes mesmo da publicação da decisão recorrida (art. 218, §4º).
+No recurso remetido pelo correio, a tempestividade é aferida pela data da postagem, e não pela data da chegada da petição ao tribunal.
+@12-7
+O tribunal inadmite de plano o recurso se o feriado não for comprovado na interposição, sem intimar para correção.
+O tribunal determina a correção do vício, mas só nos recursos interpostos depois da vigência da lei nova de 2024.
+O recorrente comprova o feriado com a simples indicação, na petição, do link do site do tribunal em que ele consta.
+O recorrido comprova a intempestividade com prints de tela na petição, que dispensam documento oficial do tribunal.
+@12-8
+Sem comprovação, o recurso é deserto de plano; se recolher a menor, o recorrente é intimado para complementar em 5 dias.
+Sem comprovação, o recorrente é intimado para recolher o valor simples; se recolher a menor, pode complementar em 5 dias.
+O recolhimento a menor na interposição leva à deserção imediata, sem intimação do recorrente para complementar.
+O erro no preenchimento da guia de custas gera deserção, ainda que o valor pago esteja correto e tenha entrado no prazo.
+@12-10
+O recurso é conhecido: basta que o mandato seja juntado no prazo dado pelo relator.
+O recurso é conhecido: o mandato posterior ratifica os atos do advogado já praticados.
+O recurso não é conhecido: no STJ, a falta de procuração nunca admite regularização.
+O relator deve dar novo prazo para o recorrente provar que havia urgência no caso.
+@12-11
+O voto não pode ser alterado depois de proferido, ainda que o resultado não tenha sido proclamado.
+O juiz vencido na preliminar não participa da votação do mérito, e chama-se outro para substituí-lo.
+Entre a publicação da pauta e a sessão de julgamento deve haver o intervalo de ao menos 15 dias.
+O juiz que pedir vista dos autos tem 30 dias, prorrogáveis por mais 30, para devolvê-los à mesa.
+@12-12
+Integra o acórdão, salvo para fins de prequestionamento.
+Só é declarado e juntado ao acórdão se o vencido o requerer.
+Integra o acórdão; sua falta torna nulo todo o julgamento da causa.
+Integra o acórdão só na apelação, e não nos demais recursos.
+@12-13
+Intimar ele mesmo as partes para falarem em 5 dias.
+Decidir a questão no voto, sem ouvir antes as partes.
+Encaminhar os autos ao plenário, que decidirá a questão.
+Suspender o processo por 30 dias e avisar o relator dele.
+@12-14
+Constatado vício sanável, o relator anula a sentença e devolve os autos ao 1º grau, pois o tribunal não pode renovar atos do processo de origem.
+Constatado vício sanável, só o relator pode determinar a realização ou renovação do ato, vedado ao órgão colegiado tomar essa providência na sessão.
+Reconhecida a necessidade de produzir prova, o relator deve anular a sentença, porque a instrução nunca pode ser feita no tribunal nem por sua ordem.
+Constatado vício sanável, o relator determina a renovação do ato, sempre em 1º grau, e o recurso perde o objeto, devendo a parte recorrer outra vez.
+@12-15
+Na apelação, aplica-se só quando o resultado não unânime for de reforma da sentença de mérito.
+Na apelação, aplica-se a qualquer resultado não unânime, exceto na que vem de mandado de segurança.
+Na apelação, os julgadores que já votaram não podem rever os seus votos na sessão ampliada.
+Na apelação, os novos julgadores só podem analisar a matéria em que houve divergência de votos.
+@12-16
+Houver resultado não unânime, em qualquer sentido, sobre matéria processual ou de mérito.
+Houver desprovimento por maioria, mantendo decisão que julgou parcialmente o mérito.
+Houver provimento por maioria para anular a decisão que julgou parcialmente o mérito.
+Houver provimento por maioria para reformar decisão que tratou de tutela provisória.
+@12-18
+O vencedor não pode apelar de interlocutória, como a que impõe multa processual, porque a vitória na causa retira o interesse.
+O vencido só pode atacar na apelação as interlocutórias não agraváveis contra as quais tenha protestado no momento oportuno.
+O capítulo da sentença que confirma ou concede tutela provisória é impugnado por agravo de instrumento, e o resto, por apelação.
+Da sentença em causa entre Estado estrangeiro e Município brasileiro cabe apelação ao Tribunal Regional Federal da respectiva região.
+@12-19
+Recurso adesivo: dependem do conhecimento da apelação, mas não do seu provimento pelo tribunal.
+Inadmissíveis, por preclusão: a parte deveria ter agravado da decisão que indeferiu a perícia.
+Recurso autônomo: são julgadas ainda que a apelação do adversário não venha a ser conhecida.
+Mera resposta ao recurso: o tribunal só pode examinar a perícia se a parte também apelar.
+@12-21
+Agravo de instrumento, por erro na admissibilidade.
+Mandado de segurança, por ausência de recurso cabível.
+Correição parcial, por erro de procedimento do juiz.
+Nova apelação, com pedido de retratação dirigido ao juiz.
+@12-23
+Cabe agravo contra a decisão que acolhe a alegação de convenção de arbitragem e extingue o processo.
+Cabe agravo contra a decisão que corrige de ofício o valor da causa, por constar do rol do art. 1.015.
+Cabe agravo contra qualquer decisão proferida no curso do IDPJ, por se tratar de incidente processual.
+Cabe agravo com cópia obrigatória das peças do art. 1.017, I, mesmo quando os autos são eletrônicos.
+@12-24
+Inadmissibilidade, que o tribunal declara de ofício, sem provocação.
+Nenhuma: a comunicação é mera faculdade do agravante no processo físico.
+Admissibilidade mantida, com multa de 1% a 5% do valor da causa.
+Inadmissibilidade, salvo se o agravante fizer a comunicação em mais 5 dias.
+@12-26
+Nunca autoriza a multa do art. 1.021, §4º, pois a parte precisa esgotar a instância para recorrer.
+Autoriza a multa do art. 1.021, §4º, mesmo se alegada fundamentadamente distinção ou superação.
+Autoriza a multa também quando a decisão agravada se apoia só em julgado de tribunal de 2º grau.
+Autoriza multa automática de 10% do valor da causa, salvo se o recorrente for a Fazenda Pública.
