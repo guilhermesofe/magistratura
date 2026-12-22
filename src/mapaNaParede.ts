@@ -2,7 +2,7 @@
 // em canto, chão ou teto.
 import * as THREE from "three";
 import { bancoDeAdesivos, figura } from "./adesivos";
-import { arranjar, desenhar, folha, medirNaTela, type Caixa, type Foco, type MapaMental, type Seta } from "./mapaMental";
+import { arranjar, curvaEntre, desenhar, folha, medirNaTela, type Caixa, type Foco, type MapaMental, type Seta } from "./mapaMental";
 
 const FORA = 0.02; // distância da parede (m)
 const dentro = (o: THREE.Object3D | null, s: (o: THREE.Object3D) => boolean) => { for (; o; o = o.parent) if (s(o)) return true; return false; };
@@ -68,7 +68,7 @@ export async function figurasDoMapa(ids: string[]) {
 /** O papel de um mapa na sala: pinta de novo na hora (serve para mostrar e para escrever na própria parede). */
 export class PapelDoMapa {
   obj: THREE.Mesh<THREE.BufferGeometry, THREE.MeshBasicMaterial>; caixas: Caixa[] = []; setas: Seta[] = [];
-  private tela = document.createElement("canvas"); private onde = ""; private forma = ""; private trilha!: Trilha; private med!: ReturnType<typeof medidasDoPapel>; private f = { x0: 0, y0: 0, w: 1, h: 1 }; private escala = 1;
+  private tela = document.createElement("canvas"); private onde = ""; private forma = ""; trilha!: Trilha; private med!: ReturnType<typeof medidasDoPapel>; private f = { x0: 0, y0: 0, w: 1, h: 1 }; private escala = 1;
   constructor(private sala: THREE.Object3D, id: string, private ignora: () => Set<THREE.Object3D>) {
     this.obj = new THREE.Mesh(new THREE.BufferGeometry(), new THREE.MeshBasicMaterial({ transparent: true, toneMapped: false, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2 }));
     this.obj.userData.mapa = id; this.obj.renderOrder = 2; sala.add(this.obj);
@@ -91,3 +91,39 @@ export class PapelDoMapa {
   get folha() { return this.f; }
   descartar() { this.obj.removeFromParent(); this.obj.geometry.dispose(); this.obj.material.map?.dispose(); this.obj.material.dispose(); }
 }
+
+/** Onde o ponto p (mundo) cai na trilha de uma parede: metros para o lado e para cima; null se ele não está nessa parede. */
+export function naTrilha(t: Trilha, p: THREE.Vector3) {
+  let melhor: { s: number; y: number; d: number } | null = null;
+  for (let i = 0; i + 1 < t.pts.length; i++) { const a = t.pts[i].p, b = t.pts[i + 1].p, dx = b.x - a.x, dz = b.z - a.z, f = Math.min(1, Math.max(0, ((p.x - a.x) * dx + (p.z - a.z) * dz) / (dx * dx + dz * dz || 1))), d = Math.hypot(a.x + dx * f - p.x, a.z + dz * f - p.z);
+    if (d < (melhor?.d ?? 0.15)) melhor = { s: (i + f) * PASSO - t.e, y: p.y - t.p.y, d }; }
+  return melhor;
+}
+/** Seta de uma ideia de um mapa a uma ideia de OUTRO mapa da sala: corre pela parede; em paredes diferentes, atravessa pelo alto. */
+export function setaEntreMapas(sala: THREE.Object3D, A: PapelDoMapa, B: PapelDoMapa, s: Seta, escolhida = false): THREE.Group | null {
+  const a = A.caixas.find((c) => c.no.id === s.de), b = B.caixas.find((c) => c.no.id === s.para); if (!a || !b) return null;
+  const u = A.metros, pa = A.noMundo(a.x, a.y), pb = B.noMundo(b.x, b.y), sa = naTrilha(A.trilha, pa), sb = naTrilha(A.trilha, pb), g = new THREE.Group(), fio: THREE.Vector3[] = [], M = 48, P = 13 * u, corte = 0.7 * P;
+  const malha = (geo: THREE.BufferGeometry, cor: string, ordem: number, op = 1) => { const m = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ color: cor, side: THREE.DoubleSide, toneMapped: false, transparent: true, opacity: op, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -4, polygonOffsetUnits: -4 })); m.renderOrder = ordem; g.add(m); };
+  const cor = s.cor ?? "#2b2520", local = (v: THREE.Vector3) => sala.worldToLocal(v), geoDe = (tri: THREE.Vector3[]) => { const q = new THREE.BufferGeometry(); q.setAttribute("position", new THREE.Float32BufferAttribute(tri.flatMap((v) => local(v.clone()).toArray()), 3)); return q; };
+  if (sa && sb) {
+    const q = curvaEntre({ x: sa.s, y: sa.y, w: a.w * u, h: a.h * u, no: a.no }, { x: sb.s, y: sb.y, w: b.w * B.metros, h: b.h * B.metros, no: b.no }, u), na = (x: number, y: number) => pontoDaTrilha(A.trilha, x, y, new THREE.Vector3(), FORA + 0.006);
+    const L = Math.hypot(q.x1 - q.x0, q.y1 - q.y0), ang = Math.atan2(q.y1 - q.cy, q.x1 - q.cx), fim = Math.max(0.5, 1 - corte / Math.max(corte, L)), pt = (t: number) => { const o = 1 - t; return [o * o * q.x0 + 2 * o * t * q.cx + t * t * q.x1, o * o * q.y0 + 2 * o * t * q.cy + t * t * q.y1]; };
+    const faixa = (larg: number) => { const tri: THREE.Vector3[] = []; let ant: THREE.Vector3[] | null = null;
+      for (let i = 0; i <= M; i++) { const t = (i / M) * fim, [x, y] = pt(t), dx = (1 - t) * (q.cx - q.x0) + t * (q.x1 - q.cx), dy = (1 - t) * (q.cy - q.y0) + t * (q.y1 - q.cy), d = Math.hypot(dx, dy) || 1, ex = (-dy / d) * larg / 2, ey = (dx / d) * larg / 2, par = [na(x + ex, y + ey), na(x - ex, y - ey)];
+        if (ant) tri.push(ant[0], ant[1], par[0], par[0], ant[1], par[1]); ant = par; } return geoDe(tri); };
+    if (escolhida) malha(faixa(11 * u), "#b8975e", 3, 0.75); malha(faixa(3 * u), cor, 4);
+    malha(geoDe([na(q.x1, q.y1), ...[-0.45, 0.45].map((l) => na(q.x1 - Math.cos(ang + l) * P, q.y1 - Math.sin(ang + l) * P))]), cor, 4);
+    for (let i = 0; i <= M; i++) { const [x, y] = pt(i / M); fio.push(na(x, y)); }
+  } else { // paredes diferentes: sai por cima da ideia, sobe, atravessa perto do teto (nunca na altura do rosto) e desce na outra
+    const p0 = A.noMundo(a.x, a.y - a.h / 2 - 3).addScaledVector(A.normal, 0.015), p1 = B.noMundo(b.x, b.y - b.h / 2 - 6).addScaledVector(B.normal, 0.015), alto = Math.min(A.trilha.alto, B.trilha.alto) - 0.15;
+    // o alto da curva fica em `alto`: cada ponta puxa para cima o tanto que falta (a curva chega a 3/4 do puxão)
+    const puxa = (p: THREE.Vector3, n: THREE.Vector3) => p.clone().addScaledVector(n, 0.1).setY(p.y + Math.max(0.15, (alto - (p0.y + p1.y) / 2) / 0.75));
+    const curva = new THREE.CubicBezierCurve3(local(p0.clone()), local(puxa(p0, A.normal)), local(puxa(p1, B.normal)), local(p1.clone())), fim = 1 - Math.min(0.2, corte / Math.max(0.01, 3 * curva.v2.distanceTo(curva.v3)));
+    const haste = new THREE.CatmullRomCurve3(Array.from({ length: M + 1 }, (_, i) => curva.getPoint((i / M) * fim)));
+    if (escolhida) malha(new THREE.TubeGeometry(haste, M, 5 * u, 8), "#b8975e", 3, 0.6); malha(new THREE.TubeGeometry(haste, M, 1.6 * u, 8), cor, 4);
+    const cone = new THREE.ConeGeometry(P * 0.42, P, 14), t = curva.getTangent(1); cone.translate(0, -P / 2, 0); cone.applyQuaternion(new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 1, 0), t)); cone.translate(curva.v3.x, curva.v3.y, curva.v3.z); malha(cone, cor, 4);
+    for (let i = 0; i <= M; i++) fio.push(sala.localToWorld(curva.getPoint(i / M)));
+  }
+  g.userData = { mapa: s.id, fio }; return g;
+}
+export const descartarSeta = (g: THREE.Object3D) => { g.removeFromParent(); g.traverse((o) => { const m = o as THREE.Mesh; if (m.isMesh) { m.geometry.dispose(); (m.material as THREE.Material).dispose(); } }); };

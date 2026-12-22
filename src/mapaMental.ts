@@ -2,7 +2,7 @@
 export interface No { id: string; t: string; f: No[]; /** cor do ramo */ cor?: string; /** adesivo */ s?: string; /** empurrão dado pelo usuário (o ramo inteiro vai junto) */ dx?: number; dy?: number; /** lado (só nos ramos do centro) */ l?: "e" | "d"; /** balão (sem nada: caixa) */ b?: Balao }
 export type Balao = "redondo" | "nuvem" | "fala" | "losango" | "livre";
 /** Seta que o usuário puxa de uma ideia a outra. */
-export interface Seta { id: string; de: string; para: string; cor?: string }
+export interface Seta { id: string; de: string; para: string; cor?: string; /** a ideia de chegada fica neste OUTRO mapa da mesma sala */ mapa?: string }
 /** p: ponto na parede e n: para onde ela olha (medidas da sala); m: metros por ponto do desenho. */
 export interface MapaMental { id: string; p: [number, number, number]; n: [number, number, number]; m: number; raiz: No; setas?: Seta[] }
 export type MapasPorSala = Record<string, MapaMental[]>;
@@ -28,7 +28,7 @@ export function comFilho(r: No, pai: string, novo: No, depoisDe?: string): No {
 export const semNo = (r: No, id: string): No => ({ ...r, f: r.f.filter((f) => f.id !== id).map((f) => semNo(f, id)) });
 export const arrumado = (r: No): No => { const { dx: _x, dy: _y, ...n } = r; return { ...n, f: r.f.map(arrumado) }; };
 /** Liga duas ideias; repetir a mesma seta tira. */
-export const comSeta = (l: Seta[], de: string, para: string): Seta[] => (de === para ? l : l.some((s) => s.de === de && s.para === para) ? l.filter((s) => s.de !== de || s.para !== para) : [...l, { id: novoId(), de, para }]);
+export const comSeta = (l: Seta[], de: string, para: string, mapa?: string): Seta[] => (de === para ? l : l.some((s) => s.de === de && s.para === para) ? l.filter((s) => s.de !== de || s.para !== para) : [...l, { id: novoId(), de, para, ...(mapa ? { mapa } : {}) }]);
 export const vazio = (r: No) => !r.t.trim() && !r.s && !r.f.length;
 
 // ——— arranjo ———
@@ -68,10 +68,14 @@ export function folha(cs: Caixa[], setas: Seta[] = []) { const l = limites(cs, 1
 export const ideiaEm = (cs: Caixa[], x: number, y: number, folga = 5) => [...cs].reverse().find((q) => Math.abs(x - q.x) < q.w / 2 + folga && Math.abs(y - q.y) < q.h / 2 + folga) ?? null;
 /** Curva da seta: sai da borda de uma ideia e chega na borda da outra, com uma leve barriga. (mx, my): o meio dela. */
 export function curvaDaSeta(cs: Caixa[], s: Seta) {
-  const a = cs.find((c) => c.no.id === s.de), b = cs.find((c) => c.no.id === s.para); if (!a || !b) return null;
+  const a = cs.find((c) => c.no.id === s.de), b = cs.find((c) => c.no.id === s.para); return a && b ? curvaEntre(a, b) : null;
+}
+type Lugar = Pick<Caixa, "x" | "y" | "w" | "h"> & { no: Pick<No, "b"> };
+/** u: quanto vale um ponto do desenho nestas medidas (na parede, metros). */
+export function curvaEntre(a: Lugar, b: Lugar, u = 1) {
   const d = Math.hypot(b.x - a.x, b.y - a.y) || 1, cx = (a.x + b.x) / 2 - ((b.y - a.y) / d) * d * 0.22, cy = (a.y + b.y) / 2 + ((b.x - a.x) / d) * d * 0.22;
-  const borda = (c: Caixa, folga: number) => { const x = cx - c.x, y = cy - c.y, a = Math.abs(x) / (c.w / 2 + folga), b = Math.abs(y) / (c.h / 2 + folga), k = Math.min(1, 1 / Math.max(1e-6, c.no.b === "losango" ? a + b : c.no.b === "nuvem" ? Math.hypot(a, b) : Math.max(a, b))); return [c.x + x * k, c.y + y * k]; };
-  const [x0, y0] = borda(a, 3), [x1, y1] = borda(b, 6); return { x0, y0, cx, cy, x1, y1, mx: (x0 + 2 * cx + x1) / 4, my: (y0 + 2 * cy + y1) / 4 };
+  const borda = (c: Lugar, folga: number) => { const x = cx - c.x, y = cy - c.y, a = Math.abs(x) / (c.w / 2 + folga), b = Math.abs(y) / (c.h / 2 + folga), k = Math.min(1, 1 / Math.max(1e-6, c.no.b === "losango" ? a + b : c.no.b === "nuvem" ? Math.hypot(a, b) : Math.max(a, b))); return [c.x + x * k, c.y + y * k]; };
+  const [x0, y0] = borda(a, 3 * u), [x1, y1] = borda(b, 6 * u); return { x0, y0, cx, cy, x1, y1, mx: (x0 + 2 * cx + x1) / 4, my: (y0 + 2 * cy + y1) / 4 };
 }
 /** A seta sob o ponto (x, y). */
 export const setaEm = (cs: Caixa[], setas: Seta[], x: number, y: number, folga = 9) => setas.find((s) => { const q = curvaDaSeta(cs, s); if (!q) return false;

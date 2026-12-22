@@ -1,7 +1,7 @@
 import * as THREE from "three";
 import { expect, it } from "vitest";
 import { comSeta, curvaDaSeta, setaEm, acharNo, arranjar, arrumado, comFilho, folha, ideiaEm, letraEm, marcasDoTexto, mudarNo, novoNo, paiDe, semNo, vazio, type Caixa, type No } from "./mapaMental";
-import { acharParede, medidasDoPapel, papelNaParede, pontoDaTrilha, trilhaDaParede } from "./mapaNaParede";
+import { acharParede, medidasDoPapel, naTrilha, papelNaParede, pontoDaTrilha, trilhaDaParede } from "./mapaNaParede";
 const medir = (t: string) => t.length * 8;
 const no = (id: string, t = id): No => ({ ...novoNo(t), id });
 const encosta = (a: Caixa, b: Caixa) => Math.abs(a.x - b.x) < (a.w + b.w) / 2 - 1 && Math.abs(a.y - b.y) < (a.h + b.h) / 2 - 1;
@@ -51,4 +51,10 @@ it("setas: ligam, repetir tira, acompanham a ideia e cabem na folha", () => {
 it("a parede é achada mesmo com a sala apagada (mapa salvo de uma sala em preparo)", () => {
   const s = new THREE.Group(), f = new THREE.Mesh(new THREE.BoxGeometry(16, 4, 0.1), mat()); f.position.set(0, 2, -4.05); s.add(f); chaoTeto(s); s.visible = false; const t = trilhaDaParede(s, new THREE.Vector3(0, 1.8, -4), new THREE.Vector3(0, 0, 1), new Set());
   expect(t.e).toBeGreaterThan(3); expect(t.d).toBeGreaterThan(3); expect(s.visible).toBe(false);
+});
+it("seta para outro mapa: guarda o mapa de chegada e acha o ponto na parede (e só nela)", () => {
+  const l = comSeta([], "a", "x", "m2"); expect(l[0]).toMatchObject({ de: "a", para: "x", mapa: "m2" }); expect(comSeta(l, "a", "x", "m2")).toEqual([]);
+  const s = new THREE.Group(), f = new THREE.Mesh(new THREE.BoxGeometry(16, 4, 0.1), mat()); f.position.set(0, 2, -4.05); s.add(f); chaoTeto(s); const t = trilhaDaParede(s, new THREE.Vector3(0, 1.8, -4), new THREE.Vector3(0, 0, 1), new Set());
+  for (const [x, y] of [[2.03, 0.4], [-3.5, -0.6]]) { const p = pontoDaTrilha(t, x, y), q = naTrilha(t, p)!; expect(q.s).toBeCloseTo(x, 2); expect(q.y).toBeCloseTo(y, 2); }
+  expect(naTrilha(t, new THREE.Vector3(3, 1.8, 0))).toBeNull();
 });
