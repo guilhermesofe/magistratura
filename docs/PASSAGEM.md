@@ -1,4 +1,5 @@
 # Passagem — Galerias (21/12, tarde)
+- PEDRAS DE CONSTITUCIONAL REFEITAS (22/12): placas grandes sem repetição, junta e chanfro no shader, relevo e brilho dos próprios materiais (`src/pedraCivica.ts`, `scripts/pedra-civica.py`). Piso e blocos em Crema Marfil (BlenderKit, `scripts/blenderkit.py`). Saíram `arenito.jpg` e `marmore.jpg`.
 - COR DA ÁGUA (22/12): toda a água de Constitucional com o azul do mar da sala 20 (`MAR_FUNDO`/`MAR_CRISTA` em `src/agua.ts`). Sala 1: a água não cobre mais a terra do ipê (`vao`).
 - MAR VIVO, sala 20 de Constitucional (22/12): `materialDoMar` em `src/agua.ts` pinta a própria esfera do céu (do horizonte para baixo). Ondas em `mar-vivo.png` (`scripts/animacao-da-agua.py modelo.glb mar-vivo`).
 - ÁGUA DE CONSTITUCIONAL (22/12): `src/agua.ts` (o que há em cada sala em `aguasDaSala`; tudo se mexe na placa de vídeo, o laço só anda o relógio `agua.tempo`). Imagens: `agua-viva.png` (96 quadros da animação, `scripts/animacao-da-agua.py`) e `ondas.jpg` (`scripts/ondas-da-agua.py`); os modelos originais não estão no repositório (4 MB e 36 MB). `water.glb` (pingo, 20 MB) não foi usado.

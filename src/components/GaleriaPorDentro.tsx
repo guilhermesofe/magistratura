@@ -23,7 +23,7 @@ import { vestirQuadro } from "../molduras";
 import { guardaDaEscada, naCurvaDoVidro, vidroCurvo } from "../guardaDaEscada";
 import { alturaDaEscada, construirForma, dentroDaPlanta, DOMO, domoDeCeu, ehForma, ESCADA, FORMAS, MEDIDAS_FORMA, esculturaNoLugar, luzNoTeto, pisoComEscadas, planta, quadroNaParede, type FormaSala } from "../salasForma";
 import { aguasDaSala, blocosDaAgua, materialDoMar, montarAgua } from "../agua";
-import { porLeoes, type LugarDoLeao, materiaisCivicos, pedra as pedraEmMetros } from "../pedraCivica";
+import { porLeoes, type LugarDoLeao, materiaisCivicos, pedra as pedraEmMetros, PLACA } from "../pedraCivica";
 import { construirNogueira, corredorNogueira, ehNogueira, lugarNogueira, materiaisNogueira, MEDIDAS_NOGUEIRA, pisoNogueira, PORTA as PORTA_NOGUEIRA, saidaNogueira, SALAS_ADMINISTRATIVO, type MateriaisNogueira, type SalaNogueira } from "../salasNogueira";
 
 /** Os comandos vão para o lado onde o MOUSE está (galeria ou apostila), menos quando se está escrevendo num campo. */
@@ -603,7 +603,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       espelho.rotation.x = -Math.PI / 2; espelho.position.set(0, 0, contorno ? 0 : -C / 2); g.add(espelho);
       const onda = est === "onda" || !!forma; // Empresarial: granilite escuro polido (reflexo forte, como no render)
       if (onda && !contorno) { granilite.repeat.set(L / 3, C / 3); granilite.offset.set(0.5, 0); }
-      const veu = new THREE.Mesh(geoPiso(), civ && est !== "noturna" ? pedraEmMetros(civ.marmore, 0xffffff, 0.27, { roughness: 0.5, transparent: true, opacity: brilho ? 0.7 : 0.88 }) : new THREE.MeshStandardMaterial({ color: est === "noturna" ? K(0x0c0d0f, 0x17130f) : onda ? 0xffffff : 0xd4d5d6, map: onda ? (contorno ? graniliteM : granilite) : null, roughness: 0.35, transparent: true, opacity: est === "noturna" ? 0.6 : brilho ? 0.6 : onda ? 0.72 : 0.9, emissive: brilho ? 0x5a5c5f : 0x000000 }));
+      const veu = new THREE.Mesh(geoPiso(), civ && est !== "noturna" ? pedraEmMetros(civ.marmore, 0xffffff, 0.27, { roughness: 0.3, transparent: true, opacity: brilho ? 0.7 : 0.84 }, PLACA.piso) : new THREE.MeshStandardMaterial({ color: est === "noturna" ? K(0x0c0d0f, 0x17130f) : onda ? 0xffffff : 0xd4d5d6, map: onda ? (contorno ? graniliteM : granilite) : null, roughness: 0.35, transparent: true, opacity: est === "noturna" ? 0.6 : brilho ? 0.6 : onda ? 0.72 : 0.9, emissive: brilho ? 0x5a5c5f : 0x000000 }));
       veu.rotation.x = -Math.PI / 2; veu.position.set(0, 0.003, contorno ? 0 : -C / 2); veu.receiveShadow = true; g.add(veu);
       if (esc) construirEscadas(g, C, esc);
       if (esc) { // (22/12) ORIENTAÇÃO 360°: filete de latão no piso logo depois da entrada, de parede a parede, e um curto no eixo apontando o fundo
@@ -759,7 +759,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       // mesmíssima arquitetura das salas: piso com reflexo esfumado + véu, mesmas paredes e teto; sem holofotes
       const espelho = new Reflector(new THREE.PlaneGeometry(W + 0.2, len), { textureWidth: 192, textureHeight: 384, color: 0x8a8b8c } /* piso padrão */);
       espelho.rotation.x = -Math.PI / 2; espelho.position.set(0, 0, -len / 2); g.add(espelho);
-      const veu = new THREE.Mesh(new THREE.PlaneGeometry(W + 0.2, len), civ ? pedraEmMetros(civ.marmore, 0xffffff, 0.27, { roughness: 0.5, transparent: true, opacity: 0.88 }) : new THREE.MeshStandardMaterial({ color: 0xd4d5d6, roughness: 0.35, transparent: true, opacity: 0.9 }));
+      const veu = new THREE.Mesh(new THREE.PlaneGeometry(W + 0.2, len), civ ? pedraEmMetros(civ.marmore, 0xffffff, 0.27, { roughness: 0.3, transparent: true, opacity: 0.84 }, PLACA.piso) : new THREE.MeshStandardMaterial({ color: 0xd4d5d6, roughness: 0.35, transparent: true, opacity: 0.9 }));
       veu.rotation.x = -Math.PI / 2; veu.position.set(0, 0.003, -len / 2); g.add(veu);
       bx(W + 0.2, 0.1, len, 0, H + 0.05, -len / 2, tetoM); // fundo da sanca
       bx(W + 0.2 - 2 * SANCA, 0.3, len, 0, ALT + 0.15, -len / 2, tetoM); // teto rebaixado: as laterais formam a sanca
