@@ -14,7 +14,7 @@ import { arrumarQuadros } from "../lugarDosQuadros";
 import { Destaque } from "./Destaque";
 import { pintarDestaque } from "../contorno";
 import { Network } from "lucide-react";
-import { adesivosDoMapa, ESCALA_INICIAL, fontesDoMapa, ideiaEm, setaEm, novoId, novoNo, vazio, type Caixa, type MapaMental, type MapasPorSala } from "../mapaMental";
+import { adesivosDoMapa, ESCALA_INICIAL, fontesDoMapa, ideiaEm, naAlca, setaEm, novoId, novoNo, vazio, type Caixa, type MapaMental, type MapasPorSala } from "../mapaMental";
 import { acharParede, descartarSeta, figurasDoMapa, setaEntreMapas, frenteDe, PapelDoMapa } from "../mapaNaParede";
 import { EditorDoMapa, type MaoDoMapa, type ParedeDoMapa } from "./EditorDoMapa";
 import { colarNaPeca, type Adesivo, type AdesivosPorObra } from "../adesivos";
@@ -1167,7 +1167,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     /** A ideia de um mapa sob o mouse (se nada estiver na frente dela). */
     const ideiaNoMouse = (e: PointerEvent) => {
       ray.setFromCamera(mirar(e.clientX, e.clientY), cam); let papel: string | null = null, seta: string | null = null;
-      for (const h of ray.intersectObjects([...papeis.values()].map((x) => x.papel.obj), false)) { const id = h.object.userData.mapa as string, pp = papeis.get(id)!.papel, q = pp.doUv(h.uv!), c = ideiaEm(pp.caixas, q.x, q.y); papel ??= id;
+      for (const h of ray.intersectObjects([...papeis.values()].map((x) => x.papel.obj), false)) { const id = h.object.userData.mapa as string, pp = papeis.get(id)!.papel, q = pp.doUv(h.uv!), c = (id === mao.current?.id && pp.caixas.find((k) => k.no.id === mao.current!.sel && naAlca(k, q.x, q.y))) || ideiaEm(pp.caixas, q.x, q.y); papel ??= id;
         if (id === mao.current?.id) seta = setaEm(pp.caixas, pp.setas, q.x, q.y)?.id ?? null; if (!c) continue; const f = frenteDe(ray, cena, new Set()); if (f && f.dist < h.distance - 0.05) return { papel: null, a: null, seta: null }; return { papel, seta, a: { id, c, ...q, pp, ponto: h.point } }; }
       return { papel, a: null, seta };
     };
@@ -1184,16 +1184,16 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     const pdown = (e: PointerEvent) => { e.preventDefault() /* não começa a selecionar texto da apostila */; if (!mao.current) r.domElement.focus({ preventScroll: true });
       if (mao.current) { // escrevendo na parede: o mouse numa ideia mexe nela; fora, olha em volta
         mao.current.focar(); const { a, seta } = ideiaNoMouse(e);
-        if (a?.id === mao.current.id) { agarrar(e, a); return; }
+        if (a?.id === mao.current.id) { agarrar(e, a, !mao.current.ligando && a.c.no.id === mao.current.sel && naAlca(a.c, a.x, a.y)); return; }
         if (a && mao.current.ligando) { mao.current.ligar(a.id, a.c.no.id); ini = null; return; } // a seta termina em outro mapa
         const longa = a || seta ? null : setaNoMouse(e); if (longa?.dono === mao.current.id) { mao.current.seta(longa.id); ini = null; return; }
         if (seta) { mao.current.seta(seta); ini = null; return; }
       } else if (mapaCb.current && !marcandoRef.current && !afixarRef.current) { const { a } = ideiaNoMouse(e); if (a) peguei = { id: a.id, x: e.clientX, y: e.clientY, e, pp: a.pp, c: a.c, px: a.x, py: a.y, ponto: a.ponto.clone(), abriu: false }; }
       desliza = null; if (!peguei) arr = { x: e.clientX, y: e.clientY }; ini = { x: e.clientX, y: e.clientY }; r.domElement.setPointerCapture(e.pointerId); };
-    const agarrar = (e: PointerEvent, a: { c: Caixa; x: number; y: number; pp: PapelDoMapa; ponto: THREE.Vector3 }) => { if (!mao.current) return; toque = { t: e.timeStamp, x: e.clientX, y: e.clientY, n: e.timeStamp - toque.t < 400 && Math.hypot(e.clientX - toque.x, e.clientY - toque.y) < 5 ? toque.n + 1 : 1 };
-          const n = a.pp.noMundo(a.x + 10, a.y).sub(a.pp.noMundo(a.x - 10, a.y)).normalize(), t = a.c.pai ? null : a.pp.noMundo(0, 0).project(cam), pm = mirar(e.clientX, e.clientY);
+    const agarrar = (e: PointerEvent, a: { c: Caixa; x: number; y: number; pp: PapelDoMapa; ponto: THREE.Vector3 }, alca = false) => { if (!mao.current) return; toque = { t: e.timeStamp, x: e.clientX, y: e.clientY, n: e.timeStamp - toque.t < 400 && Math.hypot(e.clientX - toque.x, e.clientY - toque.y) < 5 ? toque.n + 1 : 1 };
+          const n = a.pp.noMundo(a.x + 10, a.y).sub(a.pp.noMundo(a.x - 10, a.y)).normalize(), t = a.c.pai || alca ? null : a.pp.noMundo(0, 0).project(cam), pm = mirar(e.clientX, e.clientY);
           segura = { x: e.clientX, y: e.clientY, ponto: a.ponto.clone(), dir: n, plano: new THREE.Plane().setFromNormalAndCoplanarPoint(new THREE.Vector3(0, 1, 0).cross(n).normalize(), a.ponto), k: a.pp.metros, tema: t && new THREE.Vector2(t.x - pm.x, t.y - pm.y), andou: false };
-          r.domElement.setPointerCapture(e.pointerId); mao.current.desce(a.c, a.x, a.y, toque.n, e.shiftKey); };
+          r.domElement.setPointerCapture(e.pointerId); mao.current.desce(a.c, a.x, a.y, toque.n, e.shiftKey, alca); };
     const pmove = (e: PointerEvent) => {
       if (peguei && !segura) { const k = peguei;
         if (!k.abriu) { if (Math.hypot(e.clientX - k.x, e.clientY - k.y) < 6) return; const d = donoDoMapa(k.id); if (!d) { peguei = null; return; } k.abriu = true; k.antes = d; setMapaAberto(d); }

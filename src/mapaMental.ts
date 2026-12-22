@@ -29,9 +29,17 @@ export const semNo = (r: No, id: string): No => ({ ...r, f: r.f.filter((f) => f.
 export const arrumado = (r: No): No => { const { dx: _x, dy: _y, ...n } = r; return { ...n, f: r.f.map(arrumado) }; };
 /** Liga duas ideias; repetir a mesma seta tira. */
 export const comSeta = (l: Seta[], de: string, para: string, mapa?: string): Seta[] => (de === para ? l : l.some((s) => s.de === de && s.para === para) ? l.filter((s) => s.de !== de || s.para !== para) : [...l, { id: novoId(), de, para, ...(mapa ? { mapa } : {}) }]);
-/** Aumenta (+1) ou diminui (-1) uma ideia, em degraus: da metade ao dobro. */
-export const TAMANHOS = [0.5, 0.6, 0.7, 0.85, 1, 1.2, 1.45, 1.7, 2];
+/** Aumenta (+1) ou diminui (-1) uma ideia, em degraus. */
+export const TAMANHOS = [0.3, 0.4, 0.5, 0.6, 0.7, 0.85, 1, 1.2, 1.45, 1.7, 2];
 export const comTamanho = (r: No, id: string, passo: 1 | -1): No => mudarNo(r, id, ({ k = 1, ...n }) => { const i = TAMANHOS.reduce((m, v, j) => (Math.abs(v - k) < Math.abs(TAMANHOS[m] - k) ? j : m), 0), v = TAMANHOS[Math.min(TAMANHOS.length - 1, Math.max(0, i + passo))]; return v === 1 ? n : { ...n, k: v }; });
+/** Bolinha no canto de fora do balão escolhido: puxar muda o tamanho dele (balão, letra e adesivo juntos). */
+export const alcaDe = (c: Caixa) => ({ x: c.x + ((c.lado === "e" ? -1 : 1) * c.w) / 2, y: c.y + c.h / 2, r: 7 });
+export const naAlca = (c: Caixa, x: number, y: number) => { const a = alcaDe(c), r = Math.min(14, Math.max(8, Math.min(c.w, c.h) * 0.45)); return Math.abs(x - a.x) < r && Math.abs(y - a.y) < r; };
+/** Tamanho da ideia depois de puxar a bolinha (dx, dy): o canto acompanha o mouse. */
+export function tamanhoPuxado(c: Caixa, dx: number, dy: number) {
+  const gx = (c.lado === "e" ? -dx : dx) * (c.pai ? 1 : 2), f = 1 + (gx * c.w + 2 * dy * c.h) / (c.w * c.w + c.h * c.h); // o balão do ramo cresce para fora; o do tema, para os dois lados
+  return +Math.min(TAMANHOS[TAMANHOS.length - 1], Math.max(TAMANHOS[0], (c.no.k ?? 1) * f)).toFixed(2);
+}
 export const vazio = (r: No) => !r.t.trim() && !r.s && !r.f.length;
 
 // ——— arranjo ———
@@ -124,6 +132,7 @@ export function desenhar(cx: CanvasRenderingContext2D, cs: Caixa[], figuras: Map
       if (f.a !== f.b) { cx.fillStyle = c.nivel < 2 && c.no.b !== "livre" ? "rgba(255,255,255,0.35)" : "rgba(31,95,168,0.25)"; for (const q of marcasDoTexto(c, f.a, f.b, medirNaTela)) cx.fillRect(q.x, q.y, q.w, q.h); } }
     cx.font = fonteDe(c.nivel, c.no.k); cx.fillStyle = cor;
     if (f && !c.linhas.length && !c.no.s) { cx.globalAlpha = 0.45; cx.fillText(c.nivel ? "Ideia" : "Tema", c.x, c.y + 1); cx.globalAlpha = 1; }
+    if (f) { const a = alcaDe(c); cx.beginPath(); cx.arc(a.x, a.y, a.r, 0, Math.PI * 2); cx.fillStyle = "#fffdf8"; cx.fill(); cx.strokeStyle = "#b8975e"; cx.lineWidth = 3; cx.stroke(); cx.fillStyle = cor; }
     if (f?.cursor && f.a === f.b) for (const q of marcasDoTexto(c, f.a, f.b, medirNaTela)) cx.fillRect(q.x - 1, q.y + 1, 2, q.h - 2); const a = c.tam * LINHA; c.linhas.forEach((l, i) => cx.fillText(l, c.x + c.tx, c.y + (i - (c.linhas.length - 1) / 2) * a + 1));
   }
   for (const s of setas) { const q = curvaDaSeta(cs, s); if (!q) continue; const ang = Math.atan2(q.y1 - q.cy, q.x1 - q.cx), cor = s.cor ?? COR_CENTRO, P = 13;

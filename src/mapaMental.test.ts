@@ -1,6 +1,6 @@
 import * as THREE from "three";
 import { expect, it } from "vitest";
-import { comTamanho, comSeta, curvaDaSeta, setaEm, acharNo, arranjar, arrumado, comFilho, folha, ideiaEm, letraEm, marcasDoTexto, mudarNo, novoNo, paiDe, semNo, vazio, type Caixa, type No } from "./mapaMental";
+import { alcaDe, naAlca, tamanhoPuxado, TAMANHOS, comTamanho, comSeta, curvaDaSeta, setaEm, acharNo, arranjar, arrumado, comFilho, folha, ideiaEm, letraEm, marcasDoTexto, mudarNo, novoNo, paiDe, semNo, vazio, type Caixa, type No } from "./mapaMental";
 import { acharParede, medidasDoPapel, medidasLivres, naTrilha, retDaObra, type Ret, type Trilha, papelNaParede, pontoDaTrilha, trilhaDaParede } from "./mapaNaParede";
 const medir = (t: string) => t.length * 8;
 const no = (id: string, t = id): No => ({ ...novoNo(t), id });
@@ -62,7 +62,7 @@ it("diminuir uma ideia: balão e letra encolhem juntos, com as mesmas linhas; as
   const medir = (t: string, f: string) => t.length * 0.5 * parseFloat(f.split(" ")[1]); // a letra menor ocupa menos
   const r = comFilho(no("r", "Tema"), "r", no("a", "autonomia patrimonial da sociedade perante os sócios e terceiros")), m = comTamanho(comTamanho(r, "a", -1), "a", -1), c = (q: No) => arranjar(q, medir).find((k) => k.no.id === "a")!;
   expect(m.f[0].k).toBe(0.7); expect(c(m).linhas).toEqual(c(r).linhas); expect(c(m).w / c(r).w).toBeCloseTo(0.7, 1); expect(c(m).h / c(r).h).toBeCloseTo(0.7, 1); expect(c(m).tam / c(r).tam).toBeCloseTo(0.7, 5); expect(arranjar(m, medir)[0].w).toBe(arranjar(r, medir)[0].w);
-  expect(comTamanho(comTamanho(m, "a", 1), "a", 1).f[0]).not.toHaveProperty("k"); let z = r; for (let i = 0; i < 20; i++) z = comTamanho(z, "a", -1); expect(z.f[0].k).toBe(0.5);
+  expect(comTamanho(comTamanho(m, "a", 1), "a", 1).f[0]).not.toHaveProperty("k"); let z = r; for (let i = 0; i < 20; i++) z = comTamanho(z, "a", -1); expect(z.f[0].k).toBe(TAMANHOS[0]);
   const q = marcasDoTexto(c(m), 12, 12, medir)[0]; expect(letraEm(c(m), q.x, q.y + q.h / 2, medir)).toBe(12);
 });
 
@@ -78,4 +78,11 @@ it("mapa não invade obra: desvia para o lugar livre mais perto, encolhe só se 
 it("escultura solta no chão também conta; a obra do outro lado da sala, não", () => {
   const em = (z: number) => { const o = new THREE.Mesh(new THREE.BoxGeometry(0.6, 2, 0.6)); o.position.set(1, 1, z); o.updateMatrixWorld(); return retDaObra(reta(), o, 3); };
   const r = em(1.8)!; expect(r.x0).toBeLessThan(0.7); expect(r.x1).toBeGreaterThan(1.3); expect(r.y0).toBeLessThan(-1.6); expect(em(5.5)).toBeNull();
+});
+it("bolinha do balão: puxar para dentro diminui balão e letra juntos, o canto acompanha o mouse, e há limite", () => {
+  const regua = (t: string, f: string) => (t.length * parseFloat(f.split(" ")[1])) / 2; // a letra menor ocupa menos
+  let r = no("r", "Tema"); r = comFilho(r, "r", no("a", "autonomia patrimonial da sociedade perante os sócios")); r = comFilho(r, "r", no("b", "outro lado"));
+  for (const id of ["r", "a", "b"]) { const c = arranjar(r, regua).find((q) => q.no.id === id)!, a = alcaDe(c); expect(naAlca(c, a.x, a.y)).toBe(true); expect(naAlca(c, c.x, c.y)).toBe(false);
+    const s = c.lado === "e" ? -1 : 1, dx = -s * c.w * 0.4 * (c.pai ? 1 : 0.5), dy = -c.h * 0.2, k = tamanhoPuxado(c, dx, dy); expect(k).toBeCloseTo(0.6, 1);
+    const d = arranjar(mudarNo(r, id, (n) => ({ ...n, k })), regua).find((q) => q.no.id === id)!; expect(d.tam / c.tam).toBeCloseTo(k, 2); expect(Math.abs(alcaDe(d).x - a.x - dx)).toBeLessThan(1.5); expect(tamanhoPuxado(c, -s * 9999, 0)).toBe(TAMANHOS[0]); }
 });
