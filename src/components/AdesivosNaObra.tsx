@@ -28,7 +28,8 @@ export function AdesivosNaObra({ caixa, cena, lista, onMudar }: { caixa: RefObje
       const p = { clientX: e.clientX, clientY: e.clientY }; bancoDeAdesivos().then((l) => { const x = l.find((q) => q.i === a?.s); if (x && !soltou) pegar(x, p, id); }).catch(() => {});
       let soltou = false; window.addEventListener("pointerup", () => { soltou = true; }, { once: true });
     };
-    el.addEventListener("pointerdown", desce, true); return () => el.removeEventListener("pointerdown", desce, true);
+    const passa = (e: PointerEvent) => { const c = e.target as HTMLElement; if (c.tagName === "CANVAS" && !e.buttons) c.style.cursor = cena.current?.achar(e.clientX, e.clientY) ? "grab" : ""; }; // mãozinha: dá para pegar
+    el.addEventListener("pointerdown", desce, true); el.addEventListener("pointermove", passa); return () => { el.removeEventListener("pointerdown", desce, true); el.removeEventListener("pointermove", passa); };
   }, [caixa, cena]);
   useEffect(() => {
     if (!mao) return;

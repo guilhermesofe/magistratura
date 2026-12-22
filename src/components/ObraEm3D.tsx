@@ -8,7 +8,8 @@ import { MeshoptDecoder } from "three/examples/jsm/libs/meshopt_decoder.module.j
 import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
 import { Maximize2, Minimize2 } from "lucide-react";
 import { montarCavalete, vestirQuadro } from "../molduras";
-import { posicionarQuadro, QuadroDoNumero } from "./QuadroDoNumero";
+import { QuadroDoNumero } from "./QuadroDoNumero";
+import { arrumarQuadros } from "../lugarDosQuadros";
 import { Destaque } from "./Destaque";
 import { pintarDestaque, prenderNaObra, resumirTraco, tracoValido, type P2, type P3 } from "../contorno";
 import { AdesivosNaObra, type CenaAdesivos } from "./AdesivosNaObra";
@@ -149,6 +150,7 @@ function Cena({ galeria, obra, style, onAmpliar, grande, numeros = [], cor = "#c
       // números presos na peça: acompanham a câmera; o quadro (caixa) de cada um ao lado (só na obra aberta)
       const w = el.clientWidth, hh = el.clientHeight;
       if (grande) pintarDestaque(svg.current, nums.current.find((x) => x.n === ativo.current)?.contorno, obraGrupo, cam, w, hh, corRef.current);
+      const quadros: { c: HTMLElement; x: number; y: number }[] = [];
       nums.current.forEach((nn, i) => {
         const d = rotulos.current[i]; if (!d) return;
         if (!obraGrupo) { d.style.display = "none"; return; }
@@ -157,8 +159,9 @@ function Cena({ galeria, obra, style, onAmpliar, grande, numeros = [], cor = "#c
         const x = (v.x * 0.5 + 0.5) * w, y = (-v.y * 0.5 + 0.5) * hh;
         d.style.transform = `translate(${x}px, ${y}px)`;
         const c = d.lastElementChild as HTMLElement | null;
-        if (grande && c && c !== d.firstElementChild) posicionarQuadro(c, x, y, w, hh);
+        if (grande && c && c !== d.firstElementChild && v.z < 1) quadros.push({ c, x, y });
       });
+      arrumarQuadros(quadros, w, hh); // um para cada lado, sem um tapar o outro
     };
     girar();
     return () => { vivo = false; cancelAnimationFrame(quadro); ro.disconnect(); ctl.dispose(); r.dispose(); r.domElement.remove(); window.removeEventListener("pointermove", narrasta); window.removeEventListener("pointerup", nsolta); };
@@ -168,7 +171,7 @@ function Cena({ galeria, obra, style, onAmpliar, grande, numeros = [], cor = "#c
   return (
     <div ref={caixa} className={`relative w-full overflow-hidden rounded-md bg-[#0d0c0b] ${grande ? "" : "cursor-zoom-in"}`} style={style}
       onPointerDown={(e) => e.stopPropagation()} onWheel={(e) => { if (grande) e.stopPropagation(); }}
-      onClick={() => { if (!grande) onAmpliar(); }} title={grande ? "Arraste para girar · roda para zoom" : "Clique para abrir a obra"}>
+      onClick={() => { if (!grande) onAmpliar(); }} title={grande ? undefined /* o aviso cobria a barra de ferramentas */ : "Clique para abrir a obra"}>
       {estado !== "pronto" && (
         <div className="pointer-events-none absolute inset-0 flex items-center justify-center text-[12px] text-white/60">
           {estado === "carregando" ? "Carregando a obra…" : "Obra em 3D indisponível"}

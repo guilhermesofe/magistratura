@@ -9,7 +9,8 @@ import { RectAreaLightUniformsLib } from "three/examples/jsm/lights/RectAreaLigh
 import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
 import { MeshoptDecoder } from "three/examples/jsm/libs/meshopt_decoder.module.js";
 import { carregar, ObraTelaCheia, pecasDaObra, type NumeroNaObra } from "./ObraEm3D";
-import { posicionarQuadro, QuadroDoNumero } from "./QuadroDoNumero";
+import { QuadroDoNumero } from "./QuadroDoNumero";
+import { arrumarQuadros } from "../lugarDosQuadros";
 import { Destaque } from "./Destaque";
 import { pintarDestaque } from "../contorno";
 import { colarNaPeca, type Adesivo, type AdesivosPorObra } from "../adesivos";
@@ -1115,6 +1116,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       const w = el.clientWidth, hh = el.clientHeight;
       const na = nums.current.find((x) => x.id === ativo.current), da = na && rotulos.current.get(na.id);
       pintarDestaque(svg.current, da?.style.display === "block" ? na?.contorno : undefined, (na && grupos.get(na.chave)?.grupo) ?? null, cam, w, hh, na?.cor ?? "#fff");
+      const quadros: { c: HTMLElement; x: number; y: number }[] = [];
       for (const nn of nums.current) {
         const d = rotulos.current.get(nn.id); if (!d) continue;
         const gi = grupos.get(nn.chave);
@@ -1128,12 +1130,13 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
           if (ver) {
             const x = (pv.x * 0.5 + 0.5) * w, y = (-pv.y * 0.5 + 0.5) * hh;
             d.style.transform = `translate(${x}px, ${y}px)`;
-            const c = d.lastElementChild as HTMLElement | null; // o quadro: à direita do número, ou à esquerda perto da borda
-            if (c) posicionarQuadro(c, x, y, w, hh);
+            const c = d.lastElementChild as HTMLElement | null;
+            if (c) quadros.push({ c, x, y });
           }
         }
         d.style.display = ver ? "block" : "none";
       }
+      arrumarQuadros(quadros, w, hh); // um para cada lado, sem um tapar o outro
     };
     pronto = true;
     passo();

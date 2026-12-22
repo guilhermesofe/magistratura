@@ -273,3 +273,5 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - (22/12) Quadro do número BEM transparente (15%) sem o mouse; fica cheio com o mouse no número ou no quadro, e enquanto se escreve nele.
 - ADESIVOS NA OBRA (21/12): quem cola é o usuário (não colar por ele). Na obra aberta, botão "Adesivos": busca em português, assuntos (Dinheiro, Direito, Empresa, Palavras…); clicar ou arrastar até a obra. Dá para mover, aumentar, diminuir, girar e tirar; salva sozinho e aparece também na galeria. O banco fica no próprio app (`public/adesivos/`, licença livre), sem internet. O adesivo nunca entra na moldura nem na peça. Manter simples e leve.
 - O quadro de número em uso fica sempre na frente dos outros quadros (a barra de ferramentas nunca fica coberta por outro número).
+- QUADROS DOS NÚMEROS: UM PARA CADA LADO (22/12): os quadros se dividem entre esquerda e direita, sem um tapar o outro; os do mesmo lado ficam um embaixo do outro; faltando espaço, o quadro estreita.
+- Quadro transparente (fora de uso) nunca atrapalha: o clique passa para a obra e para o adesivo. Ele acorda com o mouse no número. Nenhum aviso pode cobrir a barra de ferramentas.
