@@ -3,7 +3,7 @@
 import * as THREE from "three";
 import type { P3 } from "./contorno";
 
-export interface ItemAdesivo { i: string; n: string; k: string; c: string; b: string; w?: number; h?: number }
+export interface ItemAdesivo { i: string; n: string; k: string; c: string; b: string; w?: number; h?: number; /** matérias (aba "Matérias") */ m?: string[] }
 /** s: figura; p: ponto na peça; n: para onde olha; t: altura (m); g: giro (radianos). */
 export interface Adesivo { id: string; s: string; p: P3; n: P3; t: number; g: number }
 export type AdesivosPorObra = Record<string, Adesivo[]>;
@@ -21,8 +21,8 @@ const semAcento = (t: string) => t.normalize("NFD").replace(/\p{M}/gu, "").toLow
 /** Busca por nome ou assunto, sem ligar para acento; quem tem a palavra no nome vem primeiro. */
 export function buscarAdesivos(l: ItemAdesivo[], busca: string, categoria: string | null): ItemAdesivo[] {
   const ps = semAcento(busca).split(/\s+/).filter(Boolean);
-  if (!ps.length) return categoria ? l.filter((x) => x.c === categoria) : l;
-  const nota = (x: ItemAdesivo) => { const n = ` ${semAcento(x.n)}`, k = ` ${semAcento(x.k)}`; let s = 0; for (const p of ps) { if (n.includes(` ${p}`)) s += 2; else if (k.includes(` ${p}`)) s += 1; else return 0; } return s; };
+  if (!ps.length) return categoria ? l.filter((x) => x.c === categoria || x.m?.includes(categoria)).sort((a, b) => +(a.c === "Palavras") - +(b.c === "Palavras")) /* figuras antes das palavras */ : l;
+  const nota = (x: ItemAdesivo) => { const n = ` ${semAcento(x.n)}`, k = ` ${semAcento(`${x.k} ${(x.m ?? []).join(" ")}`)}`; let s = 0; for (const p of ps) { if (n.includes(` ${p}`)) s += 2; else if (k.includes(` ${p}`)) s += 1; else return 0; } return s; };
   return l.map((x) => [x, nota(x)] as const).filter(([, s]) => s > 0).sort((a, b) => b[1] - a[1]).map(([x]) => x);
 }
 
@@ -52,7 +52,7 @@ function ajeitar(m: THREE.Object3D, a: Adesivo) {
 export function colarNaPeca(peca: THREE.Object3D, lista: Adesivo[], chave?: string) {
   const ja = (peca.userData.adesivos ??= new Map<string, THREE.Mesh>()) as Map<string, THREE.Mesh>;
   for (const [id, m] of ja) if (!lista.some((a) => a.id === id)) { m.removeFromParent(); (m.material as THREE.Material).dispose(); ja.delete(id); }
-  for (const a of lista) {
+  for (const [i, a] of lista.entries()) {
     let m = ja.get(a.id);
     if (!m) {
       m = new THREE.Mesh(plano, new THREE.MeshBasicMaterial({ transparent: true, toneMapped: false, fog: false, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -4, polygonOffsetUnits: -4 }));
@@ -60,9 +60,12 @@ export function colarNaPeca(peca: THREE.Object3D, lista: Adesivo[], chave?: stri
       const novo = m; textura(a.s).then(({ tex, prop }) => { if (ja.get(a.id) !== novo) return; const mt = novo.material as THREE.MeshBasicMaterial; mt.map = tex; mt.needsUpdate = true;
         novo.userData.prop = prop; novo.scale.x = novo.scale.y * prop; novo.visible = true; }).catch((e) => console.error(e));
     }
-    ajeitar(m, a);
+    ajeitar(m, a); m.renderOrder = 3 + i / 1000; // um sobre o outro: o último da lista fica por cima
   }
 }
+
+/** Põe um adesivo por cima (ou por baixo) de todos os outros da obra. */
+export const mudarCamada = (l: Adesivo[], id: string, frente: boolean) => { const a = l.filter((q) => q.id === id), r = l.filter((q) => q.id !== id); return frente ? [...r, ...a] : [...a, ...r]; };
 
 /** Onde o adesivo cola: no ponto sob o mouse, deitado na superfície e para fora dela o bastante para não afundar. 9 raios, só ao soltar. */
 export function lugarDoAdesivo(ndc: THREE.Vector2, cam: THREE.Camera, peca: THREE.Object3D, t: number, prop = 1): { p: P3; n: P3 } | null {

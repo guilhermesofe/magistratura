@@ -140,8 +140,8 @@ function Cena({ galeria, obra, style, onAmpliar, grande, numeros = [], cor = "#c
       meio: (id) => { const m = (obraGrupo?.userData.adesivos as Map<string, THREE.Mesh> | undefined)?.get(id); if (!m) return null; const c = m.getWorldPosition(new THREE.Vector3()).project(cam), b = r.domElement.getBoundingClientRect();
         return { x: b.left + (c.x * 0.5 + 0.5) * b.width, y: b.top + (-c.y * 0.5 + 0.5) * b.height, prop: (m.userData.prop as number) || 1 }; },
       achar: (x, y) => { if (!obraGrupo) return null; const q = new THREE.Raycaster(); q.setFromCamera(naTela(x, y), cam); // só vale se nada da peça estiver na frente
-        const ms = [...((obraGrupo.userData.adesivos as Map<string, THREE.Mesh> | undefined)?.values() ?? [])].filter((m) => m.visible), h = q.intersectObjects(ms, false)[0]; if (!h) return null;
-        const f = q.intersectObject(obraGrupo, true).find((z) => !z.object.userData.adesivo); return f && f.distance < h.distance - 0.03 ? null : (h.object.userData.adesivo as string); },
+        const ms = [...((obraGrupo.userData.adesivos as Map<string, THREE.Mesh> | undefined)?.values() ?? [])].filter((m) => m.visible), hs = q.intersectObjects(ms, false); if (!hs.length) return null;
+        const f = q.intersectObject(obraGrupo, true).find((z) => !z.object.userData.adesivo); const h = hs.filter((z) => !f || f.distance >= z.distance - 0.03).sort((a, b) => b.object.renderOrder - a.object.renderOrder)[0]; return h ? (h.object.userData.adesivo as string) : null; /* um sobre o outro: pega o de cima */ },
       tela: (id) => { const m = (obraGrupo?.userData.adesivos as Map<string, THREE.Mesh> | undefined)?.get(id); if (!m) return null; const c = m.getWorldPosition(new THREE.Vector3()), h = m.getWorldScale(new THREE.Vector3()), w = h.y / 2;
         const b = c.clone().addScaledVector(new THREE.Vector3(0, 1, 0).applyQuaternion(cam.quaternion), -w).project(cam); return b.z < 1 ? { x: (b.x * 0.5 + 0.5) * el.clientWidth, y: (-b.y * 0.5 + 0.5) * el.clientHeight } : null; },
     };

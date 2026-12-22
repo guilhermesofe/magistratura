@@ -1,7 +1,7 @@
 // Colar, mover, aumentar, girar e tirar adesivos na obra aberta. Tudo salva sozinho.
 import { useEffect, useRef, useState, type RefObject } from "react";
-import { Minus, Plus, RotateCcw, RotateCw, Sticker, Trash2 } from "lucide-react";
-import { bancoDeAdesivos, figura, propDoAdesivo, type Adesivo, type ItemAdesivo } from "../adesivos";
+import { BringToFront, SendToBack, Minus, Plus, RotateCcw, RotateCw, Sticker, Trash2 } from "lucide-react";
+import { bancoDeAdesivos, figura, mudarCamada, propDoAdesivo, type Adesivo, type ItemAdesivo } from "../adesivos";
 import type { P3 } from "../contorno";
 import { PainelAdesivos } from "./PainelAdesivos";
 
@@ -41,7 +41,7 @@ export function AdesivosNaObra({ caixa, cena, lista, onMudar, painel, setPainel 
       else if (noPainel) { setMao(null); return; }
       const velho = atual.current.find((a) => a.id === mao.id), r = cena.current?.colar(e.clientX, e.clientY, velho?.t ?? null, propDoAdesivo(mao.x));
       if (!r) { if (!mao.id) setMao({ ...mao, solto: true }); return; } // fora da obra: continua na mão (ou volta para onde estava)
-      if (velho) mudar(atual.current.map((a) => (a.id === velho.id ? { ...a, ...r } : a)));
+      if (velho) mudar(mudarCamada(atual.current.map((a) => (a.id === velho.id ? { ...a, ...r } : a)), velho.id, true)); // o que se move fica por cima
       else { const id = `${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`; mudar([...atual.current, { id, s: mao.x.i, ...r, g: 0 }]); setSel(id); setMao(null); }
     };
     window.addEventListener("pointermove", move); window.addEventListener("pointerup", solta);
@@ -61,7 +61,7 @@ export function AdesivosNaObra({ caixa, cena, lista, onMudar, painel, setPainel 
   useEffect(() => { // a barrinha acompanha o adesivo selecionado
     if (!sel) return; let q = 0;
     const anda = () => { q = requestAnimationFrame(anda); const b = barra.current, p = cena.current?.tela(sel), c = caixa.current; if (!b || !c) return; b.style.visibility = p ? "visible" : "hidden";
-      if (p) b.style.transform = `translate(${Math.min(c.clientWidth - 180, Math.max(6, p.x - 84))}px, ${Math.min(c.clientHeight - 44, Math.max(6, p.y + 10))}px)`; };
+      if (p) b.style.transform = `translate(${Math.min(c.clientWidth - 236, Math.max(6, p.x - 113))}px, ${Math.min(c.clientHeight - 44, Math.max(6, p.y + 10))}px)`; };
     anda(); return () => cancelAnimationFrame(q);
   }, [sel, caixa, cena]);
   const ajusta = (f: (a: Adesivo) => Partial<Adesivo>) => mudar(atual.current.map((a) => (a.id === sel ? { ...a, ...f(a) } : a)));
@@ -78,6 +78,8 @@ export function AdesivosNaObra({ caixa, cena, lista, onMudar, painel, setPainel 
         <button className={bot} title="Maior" onClick={() => tamanho(1.2)}><Plus size={15} /></button>
         <button className={bot} title="Girar para a esquerda" onClick={() => ajusta((a) => ({ g: a.g + Math.PI / 12 }))}><RotateCcw size={15} /></button>
         <button className={bot} title="Girar para a direita" onClick={() => ajusta((a) => ({ g: a.g - Math.PI / 12 }))}><RotateCw size={15} /></button>
+        <button className={bot} title="Trazer para a frente dos outros" onClick={() => mudar(mudarCamada(atual.current, sel, true))}><BringToFront size={15} /></button>
+        <button className={bot} title="Mandar para trás dos outros" onClick={() => mudar(mudarCamada(atual.current, sel, false))}><SendToBack size={15} /></button>
         <button className={`${bot} hover:text-[#a33]`} title="Tirar o adesivo (Delete)" onClick={tirar}><Trash2 size={15} /></button>
       </div>}
       {mao && <div className="fixed inset-0 z-[90] cursor-grabbing touch-none" onPointerDown={(e) => e.stopPropagation()} onClick={(e) => e.stopPropagation()}>

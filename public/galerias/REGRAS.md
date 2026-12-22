@@ -276,3 +276,4 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - QUADROS DOS NÚMEROS: UM PARA CADA LADO (22/12): os quadros se dividem entre esquerda e direita, sem um tapar o outro; os do mesmo lado ficam um embaixo do outro; faltando espaço, o quadro estreita.
 - Quadro transparente (fora de uso) nunca atrapalha: o clique passa para a obra e para o adesivo. Ele acorda com o mouse no número. Nenhum aviso pode cobrir a barra de ferramentas.
 - Com o painel "Adesivos" aberto, só os adesivos reagem ao mouse: as caixas dos números somem e os números ficam apagados, sem clique. Ao fechar o painel, tudo volta (22/12).
+- Adesivos podem ficar um sobre o outro: o último colado ou movido fica por cima; botões para trazer à frente ou mandar para trás. O painel tem a aba "Matérias", com figuras e palavras importantes de cada matéria (22/12).
