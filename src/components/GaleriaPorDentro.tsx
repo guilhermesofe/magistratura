@@ -20,6 +20,7 @@ import { EditorDoMapa, type MaoDoMapa, type ParedeDoMapa } from "./EditorDoMapa"
 import { colarNaPeca, type Adesivo, type AdesivosPorObra } from "../adesivos";
 import { cartelaDoTitulo, descartarCartela } from "./TituloDaObra";
 import { vestirQuadro } from "../molduras";
+import { guardaDaEscada, naCurvaDoVidro, vidroCurvo } from "../guardaDaEscada";
 import { alturaDaEscada, construirForma, dentroDaPlanta, DOMO, domoDeCeu, ehForma, ESCADA, FORMAS, MEDIDAS_FORMA, esculturaNoLugar, luzNoTeto, pisoComEscadas, planta, quadroNaParede, type FormaSala } from "../salasForma";
 
 /** Os comandos vão para o lado onde o MOUSE está (galeria ou apostila), menos quando se está escrevendo num campo. */
@@ -253,8 +254,8 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     const graniliteM = granilite.clone(); graniliteM.repeat.set(1 / 3, 1 / 3); graniliteM.needsUpdate = true; // piso recortado: uv em metros (placa de 3 m)
     // ESCADA no chão (fim da sala) e corredor curto por baixo, até a escada que sobe na sala seguinte
     const pedra = new THREE.MeshStandardMaterial({ color: 0xc9b9a0, roughness: 0.6, emissive: 0x3a332a }); // travertino claro, como os pedestais dos renders
-    const bronze = new THREE.MeshStandardMaterial({ color: 0x6e5638, roughness: 0.35, metalness: 0.75 });
-    const vidroGuarda = new THREE.MeshBasicMaterial({ color: 0xdfe8ee, transparent: true, opacity: 0.1, depthWrite: false, side: THREE.DoubleSide });
+    const bronze = new THREE.MeshStandardMaterial({ color: 0xd0b07a, roughness: 0.34, metalness: 0.35, emissive: 0x453619 }); // latão claro (o bronze escuro parecia preto)
+    const vidroGuarda = vidroCurvo();
     const construirEscadas = (g: THREE.Group, C: number, esc: NonNullable<Escada>) => {
       const { W, RUN, D, LC, DEGRAUS: n } = ESCADA, run = RUN / n, rise = D / n;
       const caixa = (w: number, h: number, d: number, x: number, y: number, z: number, m: THREE.Material) => { const b = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), m); b.position.set(x, y, z); b.receiveShadow = true; g.add(b); return b; };
@@ -263,10 +264,8 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
           caixa(W, 0.012, 0.03, 0, y + 0.006, zT + s * k * run + s * 0.02, bronze); } // focinho de bronze em cada degrau
         for (const sx of [-1, 1]) {
           caixa(0.1, D + 0.1, RUN, sx * (W / 2 + 0.05), -(D + 0.1) / 2, zT + (s * RUN) / 2, paredeOnda);            // paredes do vão
-          const v = new THREE.Mesh(new THREE.PlaneGeometry(RUN, 0.95), vidroGuarda); v.rotation.y = Math.PI / 2; v.position.set(sx * (W / 2 + 0.02), 0.475, zT + (s * RUN) / 2); g.add(v);
-          caixa(0.045, 0.045, RUN, sx * (W / 2 + 0.02), 0.97, zT + (s * RUN) / 2, bronze);                         // corrimão do guarda-corpo
-          caixa(0.035, 0.035, RUN + 0.2, sx * (W / 2 - 0.03), 0.9 - D / 2, zT + (s * RUN) / 2, bronze).rotation.x = s * Math.atan2(D, RUN); // corrimão da escada
         }
+        g.add(guardaDaEscada(zT, s, bronze, vidroGuarda)); // vidro curvo com frisos e corrimão (src/guardaDaEscada.ts)
       };
       if (esc.fundo) {
         lance(-C + RUN, -1);
@@ -860,6 +859,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       if (esc) { // escadas: o guarda-corpo dos lados não se atravessa; dentro do vão, desce/sobe e segue pelo corredor
         const { W, RUN, LC } = ESCADA, borda = (z0: number, z1: number) => tmp.z < z0 && tmp.z > z1 && Math.abs(Math.abs(tmp.x) - W / 2) < 0.28;
         if ((esc.fundo && borda(-C + RUN, -C - 0.1)) || (esc.frente && borda(0.1, -RUN))) return false;
+        if ((esc.fundo && naCurvaDoVidro(tmp.x, -C + RUN - tmp.z)) || (esc.frente && naCurvaDoVidro(tmp.x, tmp.z + RUN))) return false;
         if (esc.fundo && Math.abs(tmp.x) < W / 2 - 0.3 && tmp.z < -C + RUN && tmp.z > -C - LC - 0.7) return true;
         if (esc.frente && Math.abs(tmp.x) < W / 2 - 0.3 && tmp.z < 0.7 && tmp.z > -RUN) return true;
       }
