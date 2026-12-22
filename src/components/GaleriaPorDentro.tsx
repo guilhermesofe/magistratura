@@ -103,6 +103,8 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
   const [aberta, setAberta] = useState<ObraNoCorredor | null>(null);
   // mapa mental: "novo" (ou o mapa que muda de lugar) espera o clique na parede; mapaAberto está no editor
   const [mapaAberto, setMapaAberto] = useState<{ sala: string; mapa: MapaMental; novo?: boolean; seta?: string } | null>(null), [marcando, setMarcando] = useState<"novo" | MapaMental | null>(null), [aviso, setAviso] = useState("");
+  const [voltar, setVoltar] = useState<{ sala: string; mapa: MapaMental } | null>(null); // o mapa como estava antes de ser arrastado (botão "Desfazer")
+  useEffect(() => { if (mapaAberto || marcando) setVoltar(null); }, [mapaAberto, marcando]);
   const marcandoRef = useRef(marcando); marcandoRef.current = marcando;
   const mapasRef = useRef(mapas), mapaCb = useRef(onMapa), porMapas = useRef(() => {}); mapasRef.current = mapas; mapaCb.current = onMapa;
   const parede3D = useRef<ParedeDoMapa | null>(null), mao = useRef<MaoDoMapa | null>(null); // escrever na parede: a galeria pinta, o editor cuida do texto
@@ -902,7 +904,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     const alvos: THREE.Object3D[] = [];
     const escuros = new Map<number, THREE.Group>(); // sala → a penumbra no vão que leva a ela
     const sumindo: THREE.Group[] = []; // depois da abertura, cada sala nova é preparada em segundo plano
-    let vivo = true;
+    let vivo = true, espera = 0, acomodarMapas = () => {}; // mapas mentais desviam das obras
     const grupos = new Map<string, { grupo: THREE.Group; sala: THREE.Group }>(); // obra → peças (os números ficam presos nelas)
     function carregarObras({ g: sala, L: LARG, VAO, C: COMP, ordem, est }: Sala, i: number) { return new Promise<void>((chegou) => {
     let feitas = 0; const molduraUsadas: string[] = [];
@@ -982,7 +984,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
             if (c.emissive) { c.emissive = c.map ? new THREE.Color(0xffffff) : c.color.clone() /* sem textura: brilha na própria cor (moldura escura continua escura) */; c.emissiveMap = c.map ?? null; c.emissiveIntensity = c.map ? brilho : brilho * 0.4; } return c; });
           ms.material = Array.isArray(ms.material) ? novos : novos[0]; });
         suporte.traverse((m) => { const ms = m as THREE.Mesh; if (ms.isMesh) { ms.castShadow = true; ms.receiveShadow = true; ms.userData.chave = `${o.galeria}#${o.obra}`; } });
-        sala.add(suporte); alvos.push(suporte);
+        sala.add(suporte); alvos.push(suporte); acomodarMapas();
         const cola = () => { r.shadowMap.needsUpdate = true; if (vivo) colarNaPeca(grupo, adesivosRef.current?.[`${o.galeria}#${o.obra}`] ?? [], `${o.galeria}#${o.obra}`); };
         colagens.current.set(`${o.galeria}#${o.obra}`, cola); cola();
         // cartela do título: no quadro, na parede logo abaixo dele; na escultura ou vitrine, inclinada no chão, à frente da peça
@@ -990,7 +992,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         const chaveT = `${o.galeria}#${o.obra}`, naParede = plana && !pequena;
         const porTitulo = () => {
           const t = titulosRef.current?.[chaveT] ?? ""; if (!vivo || t === escrito) return; escrito = t;
-          if (cartela) { descartarCartela(cartela); cartela = null; }
+          if (cartela) { descartarCartela(cartela); cartela = null; } acomodarMapas();
           // no quadro (pedido do usuário): na parede logo ACIMA da moldura; sem parede sobrando em cima, ao LADO esquerdo (os quadros dos
           // números abrem para a direita). Na abóbada a parede de cima vem para a frente: ali fica embaixo. Nunca atrás da moldura.
           const topo = suporte.position.y + tam.y, sobra = (ehNogueira(est) ? lugarNogueira(est, idx).y + 3.95 : ALT - 0.35) - topo, onde = !naParede ? "chao" : est === "crescente" ? "baixo" : sobra >= 0.2 ? "cima" : "lado";
@@ -1020,7 +1022,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     const papeis = new Map<string, { json: string; i: number; papel: PapelDoMapa }>(), soltos = new Set<THREE.Object3D>(alvos);
     const semObras = () => { alvos.forEach((a) => soltos.add(a)); return soltos; };
     const jsonDe = (i: number, m: MapaMental) => `${i}${JSON.stringify(m)}`;
-    const papelDe = (i: number, id: string) => { let x = papeis.get(id); if (x && x.i !== i) { x.papel.descartar(); x = undefined; } if (!x) papeis.set(id, (x = { json: "", i, papel: new PapelDoMapa(salas[i].g, id, semObras) })); return x; };
+    const papelDe = (i: number, id: string) => { let x = papeis.get(id); if (x && x.i !== i) { x.papel.descartar(); x = undefined; } if (!x) papeis.set(id, (x = { json: "", i, papel: new PapelDoMapa(salas[i].g, id, semObras, () => alvos.filter((a) => a.parent === salas[i].g), () => [...papeis.values()].filter((y) => y.i === i).map((y) => y.papel), salas[i].L / 2) })); return x; };
     // setas entre mapas diferentes: refeitas quando uma das pontas muda (escrever, arrastar, mudar de lugar, apagar)
     const longas = new Map<string, { chave: string; dono: string; obj: THREE.Group }>(); let setaEscolhida: string | null = null;
     const fazerSetas = () => {
@@ -1037,9 +1039,14 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       for (const [id, x] of papeis) if (!quer.has(id) && id !== editando) { x.papel.descartar(); papeis.delete(id); }
       fazerSetas();
       for (const [id, { m, i }] of quer) { if (id === editando || papeis.get(id)?.json === jsonDe(i, m)) continue; const x = papelDe(i, id); x.json = jsonDe(i, m);
-        Promise.all([figurasDoMapa(adesivosDoMapa(m.raiz)).catch(() => new Map<string, HTMLImageElement>()), fontesDoMapa()]).then(([figs]) => { if (vivo && papeis.get(id) === x && x.json === jsonDe(i, m) && mao.current?.id !== id) { x.papel.pintar(m, figs); fazerSetas(); } }).catch((e) => console.error("mapa mental", e)); }
+        Promise.all([figurasDoMapa(adesivosDoMapa(m.raiz)).catch(() => new Map<string, HTMLImageElement>()), fontesDoMapa()]).then(([figs]) => { if (vivo && papeis.get(id) === x && x.json === jsonDe(i, m) && mao.current?.id !== id) { x.papel.pintar(m, figs); fazerSetas(); acomodarMapas(); } }).catch((e) => console.error("mapa mental", e)); }
     };
     porMapas.current = fazerMapas;
+    // chegou uma obra ou mudou um título: os mapas que ficariam em cima dela vão para o lugar livre mais perto (os outros não saem do lugar)
+    acomodarMapas = () => { clearTimeout(espera); espera = window.setTimeout(() => { if (!vivo) return;
+      for (let i = 0; i < salas.length; i++) { const l = [...papeis.values()].filter((x) => x.i === i && x.papel.trilha).map((x) => x.papel); if (!l.length) continue;
+        l.forEach((x) => x.acomodar([])); const firmes = l.filter((x) => x.livre); for (const x of l) if (!x.livre) { x.acomodar(firmes); firmes.push(x); } }
+      fazerSetas(); }, 60); };
     // abre as salas até a da apostila aberta; as seguintes só abrem quando você chega na saída da última aberta
     const ate = Math.max(0, lista.current.findIndex((x) => x.atual));
     for (let i = 0; i <= ate; i++) abrirSala(i);
@@ -1165,7 +1172,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       return { papel, a: null, seta };
     };
     // arrastar um mapa fechado: abre, leva junto com o mouse e fecha ao soltar. Pelo tema vai o mapa inteiro; por um ramo, ele e tudo o que está dentro
-    let peguei: { id: string; x: number; y: number; e: PointerEvent; pp: PapelDoMapa; c: Caixa; px: number; py: number; ponto: THREE.Vector3; abriu: boolean } | null = null;
+    let peguei: { id: string; x: number; y: number; e: PointerEvent; pp: PapelDoMapa; c: Caixa; px: number; py: number; ponto: THREE.Vector3; abriu: boolean; antes?: { sala: string; mapa: MapaMental } } | null = null;
     const donoDoMapa = (id: string) => Object.entries(mapasRef.current ?? {}).flatMap(([sala, l]) => l.filter((x) => x.id === id).map((mapa) => ({ sala, mapa })))[0];
     /** Seta entre mapas sob o mouse (até 8 pixels da linha). */
     const setaNoMouse = (e: PointerEvent) => { const b = r.domElement.getBoundingClientRect(), v = new THREE.Vector3();
@@ -1189,7 +1196,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
           r.domElement.setPointerCapture(e.pointerId); mao.current.desce(a.c, a.x, a.y, toque.n, e.shiftKey); };
     const pmove = (e: PointerEvent) => {
       if (peguei && !segura) { const k = peguei;
-        if (!k.abriu) { if (Math.hypot(e.clientX - k.x, e.clientY - k.y) < 6) return; const d = donoDoMapa(k.id); if (!d) { peguei = null; return; } k.abriu = true; setMapaAberto(d); }
+        if (!k.abriu) { if (Math.hypot(e.clientX - k.x, e.clientY - k.y) < 6) return; const d = donoDoMapa(k.id); if (!d) { peguei = null; return; } k.abriu = true; k.antes = d; setMapaAberto(d); }
         if (mao.current?.id !== k.id) return; // o editor aparece no próximo quadro
         agarrar(k.e, { c: k.c, x: k.px, y: k.py, pp: k.pp, ponto: k.ponto }); if (!segura) return; }
       if (segura && mao.current) { const s = segura; if (!s.andou && Math.hypot(e.clientX - s.x, e.clientY - s.y) < 6) return; s.andou = true; desliza = null; const alvo = mirar(e.clientX, e.clientY);
@@ -1200,7 +1207,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         return; }
       if (!arr) return; yaw -= (e.clientX - arr.x) * 0.005; pitch = Math.max(-1.2, Math.min(1.2, pitch - (e.clientY - arr.y) * 0.005)); arr = { x: e.clientX, y: e.clientY }; };
     const pup = (e: PointerEvent) => {
-      if (peguei?.abriu) { segura = null; mao.current?.solta(); setTimeout(() => { peguei = null; if (mao.current) mao.current.fechar(); else setMapaAberto(null); }, 60); return; } // espera o último passo entrar e salva
+      if (peguei?.abriu) { segura = null; mao.current?.solta(); const { antes } = peguei; setTimeout(() => { peguei = null; if (mao.current) mao.current.fechar(); else setMapaAberto(null); if (antes) setTimeout(() => { if (vivo) setVoltar(antes); }, 60); }, 60); return; } // espera o último passo entrar e salva
       peguei = null;
       if (segura) { segura = null; mao.current?.solta(); return; }
       arr = null; if (!ini || Math.hypot(e.clientX - ini.x, e.clientY - ini.y) > 5) return;
@@ -1341,6 +1348,8 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         </div>
         {onMapa && !mapaAberto && <button onClick={() => setMarcando(marcando ? null : "novo")} aria-pressed={!!marcando} title="Fazer um mapa mental na parede"
           className={`absolute left-2 top-2 z-10 flex items-center gap-1.5 rounded px-2.5 py-1.5 text-[13px] ${marcando ? "bg-[#fffbf3] text-[#2b2520]" : "bg-black/45 text-white/90 hover:bg-black/65 hover:text-white"}`}><Network size={15} />{marcando ? "Cancelar" : "Mapa mental"}</button>}
+        {voltar && !mapaAberto && !marcando && <button onClick={() => { onMapa?.(voltar.sala, voltar.mapa.id, voltar.mapa); setVoltar(null); }} title="Pôr o mapa mental de volta onde estava antes de arrastar"
+          className="absolute left-2 top-12 z-10 flex items-center gap-1.5 rounded bg-black/55 px-2.5 py-1.5 text-[12.5px] text-white/95 hover:bg-black/75">↶ Desfazer: voltar o mapa ao lugar</button>}
         {mapaAberto && <EditorDoMapa key={mapaAberto.mapa.id} sala={mapaAberto.sala} mapa={mapaAberto.mapa} setaInicial={mapaAberto.seta} parede={parede3D} mao={mao}
           onSalvar={(m) => { if (mapaAberto.novo && vazio(m.raiz) && !mapas?.[mapaAberto.sala]?.some((x) => x.id === m.id)) return; onMapa?.(mapaAberto.sala, m.id, m); }}
           onFechar={() => setMapaAberto(null)} onApagar={() => { onMapa?.(mapaAberto.sala, mapaAberto.mapa.id, null); setMapaAberto(null); }}

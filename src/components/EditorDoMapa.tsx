@@ -30,10 +30,10 @@ export function EditorDoMapa({ sala, mapa, setaInicial, parede, mao, onSalvar, o
   useEffect(() => { const t = setTimeout(gravar, 600); return () => clearTimeout(t); }, [m, gravar]);
   useEffect(() => gravar, [gravar]);
   // desfazer (Ctrl+Z): letras seguidas na mesma ideia contam como uma mudança só
-  const antes = useRef<{ raiz: No; setas?: Seta[]; sel: string; tipo: string }[]>([]);
+  const antes = useRef<{ raiz: No; setas?: Seta[]; sel: string; tipo: string; /** antes de mudar de lugar na parede */ p?: MapaMental["p"]; n?: MapaMental["n"] }[]>([]);
   const mudar = (raiz: No, tipo = "", novoSel = sel) => { const u = antes.current[antes.current.length - 1]; if (!tipo || u?.tipo !== tipo) antes.current = [...antes.current.slice(-99), { raiz: m.raiz, setas: m.setas, sel, tipo }]; setM({ ...m, raiz, setas: tipo ? m.setas : m.setas?.filter((s) => acharNo(raiz, s.de) && (s.mapa || acharNo(raiz, s.para))) }); setSel(novoSel); setSetaSel(null); };
   const mudarSetas = (l: Seta[]) => { antes.current = [...antes.current.slice(-99), { raiz: m.raiz, setas: m.setas, sel, tipo: "" }]; setM({ ...m, setas: l }); };
-  const desfazer = () => { const u = antes.current.pop(); if (u) { setM((q) => ({ ...q, raiz: u.raiz, setas: u.setas })); setSel(u.sel); setSetaSel(null); } };
+  const desfazer = () => { const u = antes.current.pop(); if (u) { setM((q) => ({ ...q, raiz: u.raiz, setas: u.setas, p: u.p ?? q.p, n: u.n ?? q.n })); setSel(u.sel); setSetaSel(null); } };
 
   const no = acharNo(m.raiz, sel) ?? m.raiz, centro = no.id === m.raiz.id, nivel = centro ? 0 : m.raiz.f.some((f) => f.id === no.id) ? 1 : 2;
   const corAtual = (() => { for (const f of m.raiz.f) { let c: string | undefined; const v = (n: No, cor?: string) => { const k = n.cor ?? cor; if (n.id === no.id) c = k; n.f.forEach((q) => v(q, k)); }; v(f); if (c) return c; } })();
@@ -67,7 +67,8 @@ export function EditorDoMapa({ sala, mapa, setaInicial, parede, mao, onSalvar, o
       segurando.current = { id: c.no.id, dx: c.no.dx ?? 0, dy: c.no.dy ?? 0, raiz: m.raiz, andou: false };
     },
     arrasta: (dx, dy) => { const a = segurando.current; if (!a) return; if (!a.andou) { a.andou = true; antes.current = [...antes.current.slice(-99), { raiz: a.raiz, setas: atual.current.setas, sel: a.id, tipo: "" }]; } setM((q) => ({ ...q, raiz: mudarNo(a.raiz, a.id, (n) => ({ ...n, dx: Math.round(a.dx + dx), dy: Math.round(a.dy + dy) })) })); },
-    lugar: (p, n) => setM((q) => ({ ...q, p, n })), solta: () => { segurando.current = null; },
+    lugar: (p, n) => { const a = segurando.current, q = atual.current; if (a && !a.andou) { a.andou = true; antes.current = [...antes.current.slice(-99), { raiz: q.raiz, setas: q.setas, sel: a.id, tipo: "", p: q.p, n: q.n }]; } setM((x) => ({ ...x, p, n })); },
+    solta: () => { segurando.current = null; },
   };
   useEffect(() => () => { mao.current = null; }, [mao]);
   useEffect(() => { // Esc fecha o painel ou termina o mapa, sem fechar a apostila

@@ -1,7 +1,7 @@
 import * as THREE from "three";
 import { expect, it } from "vitest";
 import { comTamanho, comSeta, curvaDaSeta, setaEm, acharNo, arranjar, arrumado, comFilho, folha, ideiaEm, letraEm, marcasDoTexto, mudarNo, novoNo, paiDe, semNo, vazio, type Caixa, type No } from "./mapaMental";
-import { acharParede, medidasDoPapel, naTrilha, papelNaParede, pontoDaTrilha, trilhaDaParede } from "./mapaNaParede";
+import { acharParede, medidasDoPapel, medidasLivres, naTrilha, retDaObra, type Ret, type Trilha, papelNaParede, pontoDaTrilha, trilhaDaParede } from "./mapaNaParede";
 const medir = (t: string) => t.length * 8;
 const no = (id: string, t = id): No => ({ ...novoNo(t), id });
 const encosta = (a: Caixa, b: Caixa) => Math.abs(a.x - b.x) < (a.w + b.w) / 2 - 1 && Math.abs(a.y - b.y) < (a.h + b.h) / 2 - 1;
@@ -64,4 +64,18 @@ it("diminuir uma ideia: balão e letra encolhem juntos, com as mesmas linhas; as
   expect(m.f[0].k).toBe(0.7); expect(c(m).linhas).toEqual(c(r).linhas); expect(c(m).w / c(r).w).toBeCloseTo(0.7, 1); expect(c(m).h / c(r).h).toBeCloseTo(0.7, 1); expect(c(m).tam / c(r).tam).toBeCloseTo(0.7, 5); expect(arranjar(m, medir)[0].w).toBe(arranjar(r, medir)[0].w);
   expect(comTamanho(comTamanho(m, "a", 1), "a", 1).f[0]).not.toHaveProperty("k"); let z = r; for (let i = 0; i < 20; i++) z = comTamanho(z, "a", -1); expect(z.f[0].k).toBe(0.5);
   const q = marcasDoTexto(c(m), 12, 12, medir)[0]; expect(letraEm(c(m), q.x, q.y + q.h / 2, medir)).toBe(12);
+});
+
+const reta = (): Trilha => ({ p: new THREE.Vector3(0, 1.6, 0), n: new THREE.Vector3(0, 0, 1), e: 5, d: 5, y: 1.6, baixo: 0.2, alto: 3.4, pts: Array.from({ length: 101 }, (_, i) => ({ p: new THREE.Vector3(-5 + i * 0.1, 1.6, 0), n: new THREE.Vector3(0, 0, 1) })) });
+const bate = (a: Ret, b: Ret) => a.x0 < b.x1 - 1e-6 && a.x1 > b.x0 + 1e-6 && a.y0 < b.y1 - 1e-6 && a.y1 > b.y0 + 1e-6;
+it("mapa não invade obra: desvia para o lugar livre mais perto, encolhe só se precisar e, longe das obras, não se mexe", () => {
+  const t = reta(), pecas: Ret[] = [{ x0: -1, x1: 1, y0: -0.5, y1: 0.5 }], como = (obras: Ret[], outros: Ret[] = []) => { const m = medidasLivres(t, 2, 1, 1, 0.5, pecas, obras, outros); return { m, r: { x0: m.ini, x1: m.ini + m.W, y0: m.topo - m.H, y1: m.topo } }; };
+  const longe: Ret = { x0: 2, x1: 3, y0: -1, y1: 1 }; expect(como([longe]).m).toMatchObject({ livre: true, ...medidasDoPapel(t, 2, 1, 1, 0.5) });
+  const quadro: Ret = { x0: -2, x1: -0.5, y0: -1.2, y1: 1.6 }, a = como([quadro]); expect(a.m.livre).toBe(false); expect(a.m.k).toBe(1); expect(bate(a.r, quadro)).toBe(false); expect(a.r.x0).toBeLessThan(-0.4);
+  const vizinho: Ret = { x0: 1.2, x1: 2, y0: -1.4, y1: 1.8 }, b = como([quadro], [vizinho]); expect(bate(b.r, quadro) || bate(b.r, vizinho)).toBe(false);
+  const cheia: Ret[] = [{ x0: -5, x1: -0.6, y0: -2, y1: 2 }, { x0: 0.6, x1: 5, y0: -2, y1: 2 }], c = como(cheia); expect(c.m.k).toBeLessThan(0.7); expect(cheia.some((o) => bate(c.r, o))).toBe(false);
+});
+it("escultura solta no chão também conta; a obra do outro lado da sala, não", () => {
+  const em = (z: number) => { const o = new THREE.Mesh(new THREE.BoxGeometry(0.6, 2, 0.6)); o.position.set(1, 1, z); o.updateMatrixWorld(); return retDaObra(reta(), o, 3); };
+  const r = em(1.8)!; expect(r.x0).toBeLessThan(0.7); expect(r.x1).toBeGreaterThan(1.3); expect(r.y0).toBeLessThan(-1.6); expect(em(5.5)).toBeNull();
 });
