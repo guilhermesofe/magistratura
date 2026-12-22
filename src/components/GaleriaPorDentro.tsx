@@ -22,6 +22,7 @@ import { cartelaDoTitulo, descartarCartela } from "./TituloDaObra";
 import { vestirQuadro } from "../molduras";
 import { guardaDaEscada, naCurvaDoVidro, vidroCurvo } from "../guardaDaEscada";
 import { alturaDaEscada, construirForma, dentroDaPlanta, DOMO, domoDeCeu, ehForma, ESCADA, FORMAS, MEDIDAS_FORMA, esculturaNoLugar, luzNoTeto, pisoComEscadas, planta, quadroNaParede, type FormaSala } from "../salasForma";
+import { aguasDaSala, blocosDaAgua, montarAgua } from "../agua";
 import { porLeoes, type LugarDoLeao, materiaisCivicos, pedra as pedraEmMetros } from "../pedraCivica";
 import { construirNogueira, corredorNogueira, ehNogueira, lugarNogueira, materiaisNogueira, MEDIDAS_NOGUEIRA, pisoNogueira, PORTA as PORTA_NOGUEIRA, saidaNogueira, SALAS_ADMINISTRATIVO, type MateriaisNogueira, type SalaNogueira } from "../salasNogueira";
 
@@ -78,7 +79,7 @@ export const ARVORES_CONSTITUCIONAL = ["/galerias/salas/arvore-1.glb"];
 const BASE_DA_ARVORE: Record<string, string> = { "/galerias/salas/arvore-1.glb": "/galerias/salas/base-arvore-1.glb" };
 const CANTEIRO = 2.2; // largura do canteiro (m)
 /** Medidas de cada formato de sala: largura e espaço por obra em cada parede. */
-const MEDIDAS: Record<EstiloSala, { L: number; VAO: number }> = { ...Object.fromEntries(FORMAS.map((f) => [f, { L: MEDIDAS_FORMA[f].L, VAO: 4 }])) as Record<FormaSala, { L: number; VAO: number }>, ...Object.fromEntries(SALAS_ADMINISTRATIVO.map((f) => [f, { L: MEDIDAS_NOGUEIRA[f].L, VAO: 4 }])) as Record<SalaNogueira, { L: number; VAO: number }>, onda: { L: 11, VAO: 4.5 }, sanca: { L: LARG_SANCA, VAO: VAO_SANCA }, claraboia: { L: 10, VAO: 3.6 }, lisa: { L: 9, VAO: 4 }, pilares: { L: 12, VAO: 4 }, divisoria: { L: 10, VAO: 4 }, janelas: { L: 9, VAO: 4.5 }, vidro: { L: 7, VAO: 4 }, zenital: { L: 10, VAO: 4 }, ripado: { L: 9, VAO: 4 }, oculo: { L: 11, VAO: 4 }, caixotoes: { L: 10.5, VAO: 3.5 }, plintos: { L: 11, VAO: 4 }, nichos: { L: 9, VAO: 4 }, translucidas: { L: 10, VAO: 4 }, arcadas: { L: 12, VAO: 4 }, cubo: { L: 13, VAO: 4 }, espelho: { L: 10, VAO: 4 }, fenda: { L: 10, VAO: 4 }, shed: { L: 10, VAO: 4 }, oceano: { L: 10, VAO: 4 }, noturna: { L: 10, VAO: 4 } };
+export const MEDIDAS: Record<EstiloSala, { L: number; VAO: number }> = { ...Object.fromEntries(FORMAS.map((f) => [f, { L: MEDIDAS_FORMA[f].L, VAO: 4 }])) as Record<FormaSala, { L: number; VAO: number }>, ...Object.fromEntries(SALAS_ADMINISTRATIVO.map((f) => [f, { L: MEDIDAS_NOGUEIRA[f].L, VAO: 4 }])) as Record<SalaNogueira, { L: number; VAO: number }>, onda: { L: 11, VAO: 4.5 }, sanca: { L: LARG_SANCA, VAO: VAO_SANCA }, claraboia: { L: 10, VAO: 3.6 }, lisa: { L: 9, VAO: 4 }, pilares: { L: 12, VAO: 4 }, divisoria: { L: 10, VAO: 4 }, janelas: { L: 9, VAO: 4.5 }, vidro: { L: 7, VAO: 4 }, zenital: { L: 10, VAO: 4 }, ripado: { L: 9, VAO: 4 }, oculo: { L: 11, VAO: 4 }, caixotoes: { L: 10.5, VAO: 3.5 }, plintos: { L: 11, VAO: 4 }, nichos: { L: 9, VAO: 4 }, translucidas: { L: 10, VAO: 4 }, arcadas: { L: 12, VAO: 4 }, cubo: { L: 13, VAO: 4 }, espelho: { L: 10, VAO: 4 }, fenda: { L: 10, VAO: 4 }, shed: { L: 10, VAO: 4 }, oceano: { L: 10, VAO: 4 }, noturna: { L: 10, VAO: 4 } };
 const DIV_VAO = 4; // divisória no meio da sala: largura do vão central (só um buraco, do chão ao teto)
 const PILAR = 0.35, PILAR_DA_PAREDE = 2.2; // pilares finos (m) e distância deles até a parede
 
@@ -297,11 +298,12 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     const leoes = new Map<THREE.Object3D, LugarDoLeao[]>(), leoesPostos: THREE.Object3D[] = []; let moldeLeao: Promise<THREE.Object3D> | null = null; // Constitucional
     const leao = (g: THREE.Object3D, x: number, y: number, z: number, d: number, giro = 0, fonte?: number) => { if (!civ) return; if (!leoes.has(g)) leoes.set(g, []); leoes.get(g)!.push({ x, y, z, d, giro, fonte }); };
     const montarLeoes = async (g: THREE.Object3D) => { const l = leoes.get(g); if (!l) return; moldeLeao ??= new GLTFLoader().loadAsync("/galerias/salas/civica/leao.glb").then((x) => x.scene);
-      try { leoesPostos.push(...await porLeoes(g, l, () => vivo, moldeLeao)); acomodarMapas(); } catch { moldeLeao = null; } };
+      try { leoesPostos.push(...await porLeoes(g, l, () => vivo, moldeLeao, civ!.agua)); acomodarMapas(); } catch { moldeLeao = null; } };
     /** O traço de cada sala na altura do olhar (e os formatos novos). Tudo dentro da sala, sem tocar a porta. */
     const detalhes = (g: THREE.Group, est: EstiloSala, L: number, C: number, pe: number | null,
       bx: (w: number, h: number, d: number, x: number, y: number, z: number, m: THREE.Material) => THREE.Mesh) => {
       const H = ALT + SANCA_ALT, bl: [number, number, number, number][] = []; blocos.set(g, bl);
+      if (civ) { const as = aguasDaSala(est, L, C), ag = est === "noturna" ? civ.aguaNoite : civ.agua; bl.push(...blocosDaAgua(as)); for (const a of as) montarAgua(g, a, ag, a.t === "taca" ? civ.liso : est === "noturna" ? civ.noite : est === "cubo" || est === "divisoria" || est === "plintos" ? civ.arenito : civ.parede, civ.latao); } // água
       const naPorta = (lado: number, z: number, folga = 0.4) => lado > 0 && pe !== null && Math.abs(z - pe) < PORTA_L / 2 + folga;
       const fita = (w: number, h: number, d: number, x: number, y: number, z: number) => { const f = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), fitaLuz); f.position.set(x, y, z); g.add(f); };
       const obrasZ: number[] = []; const VAO = MEDIDAS[est].VAO; for (let z = -2 - VAO / 2; z > -C + 1.5; z -= VAO) obrasZ.push(z);
@@ -408,10 +410,10 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         const b = bx(Q, H - 0.1, Q, 0, (H + 0.1) / 2, cz, cm); b.castShadow = true; bx(Q - 0.12, 0.1, Q - 0.12, 0, 0.05, cz, cm);
         fita(Q - 0.1, 0.01, 0.02, 0, 0.01, cz + Q / 2 - 0.08); fita(Q - 0.1, 0.01, 0.02, 0, 0.01, cz - Q / 2 + 0.08); fita(0.02, 0.01, Q - 0.1, Q / 2 - 0.08, 0.01, cz); fita(0.02, 0.01, Q - 0.1, -Q / 2 + 0.08, 0.01, cz);
         bl.push([0, cz, Q / 2, Q / 2]);
-        for (let k = 0; k < 4; k++) leao(g, Math.sin(k * Math.PI / 2) * Q / 2, 2.35, cz + Math.cos(k * Math.PI / 2) * Q / 2, 1.7, k * Math.PI / 2); // um leão em cada face
+        for (let k = 0; k < 4; k++) leao(g, Math.sin(k * Math.PI / 2) * Q / 2, 2.35, cz + Math.cos(k * Math.PI / 2) * Q / 2, 1.7, k * Math.PI / 2, 0.27); // um leão em cada face
       } else if (est === "espelho") {
         // 23: canaleta rasa de água escura contornando as paredes, com pontes de piso claro
-        const agua = civ?.agua ?? new THREE.MeshBasicMaterial({ color: 0x0b0c0e }), ponte = civ?.claro ?? new THREE.MeshStandardMaterial({ color: 0xd8dadd, roughness: 0.4 });
+        const agua = civ?.agua.superficie([]) ?? new THREE.MeshBasicMaterial({ color: 0x0b0c0e }), ponte = civ?.claro ?? new THREE.MeshStandardMaterial({ color: 0xd8dadd, roughness: 0.4 });
         const A = 1.0;
         for (const lado of [-1, 1]) {
           const x = lado * (L / 2 - A / 2);
@@ -421,7 +423,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
           fita(0.02, 0.02, C - 0.4, lado * (L / 2 - 0.02), 0.03, -C / 2);
           for (const z of obrasZ) if (!naPorta(lado, z, 0.6)) bx(A + 0.05, 0.08, 1.1, x, 0.04, z, ponte);
         }
-        const w = new THREE.Mesh(new THREE.PlaneGeometry(L, A), agua); w.rotation.x = -Math.PI / 2; w.position.set(0, 0.03, -C + A / 2); g.add(w); leao(g, 0, 2.1, -C, 1.2, 0, 0.035); // fonte: o leão jorra na canaleta
+        const w = new THREE.Mesh(new THREE.PlaneGeometry(L, A), agua); w.rotation.x = -Math.PI / 2; w.position.set(0, 0.03, -C + A / 2); g.add(w); for (const x of [-2.6, 0, 2.6]) leao(g, x, 2.1, -C, x ? 0.9 : 1.2, 0, 0.035); // fonte: o leão jorra na canaleta
       } else if (est === "onda") {
         // EMPRESARIAL 1 (render do usuário): caixa branca de cantos curvos, forro claro com um RASGO EM "S" de claraboia
         // (luz do dia, vidro com montantes), sanca de luz QUENTE em volta de todo o forro, piso escuro de granilite
@@ -622,7 +624,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         // monólitos em grafite mais escuro, com recuo iluminado na base (parecem flutuar); trilhos pretos curtos só sobre eles
         const mono = civ?.arenito ?? new THREE.MeshStandardMaterial({ color: 0x52565b, roughness: 0.85, emissive: 0x26282b });
         for (const sx of [-1, 1]) {
-          const d = bx(w, Hh - 0.08, 0.3, sx * (DIV_VAO / 2 + w / 2), (Hh + 0.08) / 2, -C / 2, mono); d.castShadow = true; for (const f of [0, 1]) leao(g, sx * (DIV_VAO / 2 + w / 2), 2.5, -C / 2 + (f ? -0.15 : 0.15), 1.3, f * Math.PI);
+          const d = bx(w, Hh - 0.08, 0.3, sx * (DIV_VAO / 2 + w / 2), (Hh + 0.08) / 2, -C / 2, mono); d.castShadow = true; for (const f of [0, 1]) leao(g, sx * 2.8, 2.3, -C / 2 + (f ? -0.15 : 0.15), 1.2, f * Math.PI, 0.37);
           bx(w - 0.1, 0.08, 0.2, sx * (DIV_VAO / 2 + w / 2), 0.04, -C / 2, mono);
           for (const fz of [-0.16, 0.16]) { const f = new THREE.Mesh(new THREE.BoxGeometry(w - 0.1, 0.02, 0.03), fitaLuz); f.position.set(sx * (DIV_VAO / 2 + w / 2), 0.012, -C / 2 + fz); g.add(f); }
           for (const fz of [-0.9, 0.9]) bx(w * 0.8, 0.05, 0.05, sx * (DIV_VAO / 2 + w / 2), Hh - 0.15, -C / 2 + fz, grafite);
@@ -1294,6 +1296,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       pitch = Math.max(-1.2, Math.min(1.2, pitch + ((teclas.has("arrowup") ? 1 : 0) - (teclas.has("arrowdown") ? 1 : 0)) * 1.1 * dt)); // W A S D só andam; as setas só viram a cabeça
       if (f || l || teclas.size) desliza = null;
       if (desliza) { const k = 1 - Math.exp(-dt * 6), g = Math.atan2(Math.sin(desliza.yaw - yaw), Math.cos(desliza.yaw - yaw)); yaw += g * k; pitch += (desliza.pitch - pitch) * k; if (Math.abs(g) < 0.003 && Math.abs(desliza.pitch - pitch) < 0.003) desliza = null; }
+      if (civ) civ.agua.tempo.value = civ.aguaNoite.tempo.value = (agora / 1000) % 3600; // a água corre
       const v = 2.2 * dt;
       const nx = pos.x + (-Math.sin(yaw) * f + Math.cos(yaw) * l) * v, nz = pos.z + (-Math.cos(yaw) * f - Math.sin(yaw) * l) * v;
       if (pode(nx, pos.z)) pos.x = nx; if (pode(pos.x, nz)) pos.z = nz; // não atravessa parede; passa pela porta
