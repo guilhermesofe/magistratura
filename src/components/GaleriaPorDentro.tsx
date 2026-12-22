@@ -20,6 +20,7 @@ import { EditorDoMapa, type MaoDoMapa, type ParedeDoMapa } from "./EditorDoMapa"
 import { colarNaPeca, type Adesivo, type AdesivosPorObra } from "../adesivos";
 import { cartelaDoTitulo, descartarCartela } from "./TituloDaObra";
 import { vestirQuadro } from "../molduras";
+import { ouro } from "../ouro";
 import { guardaDaEscada, naCurvaDoVidro, vidroCurvo } from "../guardaDaEscada";
 import { alturaDaEscada, construirForma, dentroDaPlanta, DOMO, domoDeCeu, ehForma, ESCADA, FORMAS, MEDIDAS_FORMA, esculturaNoLugar, luzNoTeto, pisoComEscadas, planta, quadroNaParede, type FormaSala } from "../salasForma";
 import { aguasDaSala, blocosDaAgua, materialDoMar, montarAgua } from "../agua";
@@ -260,13 +261,13 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       for (let k = 0; k < 26000; k++) { const v = Math.random(), r = Math.random() < 0.97 ? 0.6 + Math.random() * 1.4 : 2 + Math.random() * 2.5;
         cx.fillStyle = v < 0.5 ? `rgba(30,30,32,${0.5 + Math.random() * 0.4})` : v < 0.85 ? `rgba(120,120,124,${0.4 + Math.random() * 0.4})` : `rgba(215,212,205,${0.5 + Math.random() * 0.4})`;
         cx.beginPath(); cx.arc(Math.random() * 1024, Math.random() * 1024, r, 0, Math.PI * 2); cx.fill(); }
-      cx.fillStyle = "rgba(196,164,112,0.9)"; cx.fillRect(0, 0, 1024, 3); cx.fillRect(0, 0, 3, 1024); // junta dourada (placa de 3 m)
+      cx.fillStyle = "rgba(217,179,104,0.95)"; cx.fillRect(0, 0, 1024, 3); cx.fillRect(0, 0, 3, 1024); // junta dourada (placa de 3 m)
       const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = 8; return t;
     })();
     const graniliteM = granilite.clone(); graniliteM.repeat.set(1 / 3, 1 / 3); graniliteM.needsUpdate = true; // piso recortado: uv em metros (placa de 3 m)
     // ESCADA no chão (fim da sala) e corredor curto por baixo, até a escada que sobe na sala seguinte
     const pedra = new THREE.MeshStandardMaterial({ color: 0xc9b9a0, roughness: 0.6, emissive: 0x3a332a }); // travertino claro, como os pedestais dos renders
-    const bronze = new THREE.MeshStandardMaterial({ color: 0xd0b07a, roughness: 0.34, metalness: 0.35, emissive: 0x453619 }); // latão claro (o bronze escuro parecia preto)
+    const bronze = ouro();
     const vidroGuarda = vidroCurvo();
     const construirEscadas = (g: THREE.Group, C: number, esc: NonNullable<Escada>) => {
       const { W, RUN, D, LC, DEGRAUS: n } = ESCADA, run = RUN / n, rise = D / n;
@@ -519,7 +520,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         const oitao = civ ? pedraEmMetros(civ.parede.map!, 0xfffaf2, 0.5) : parede.clone(); oitao.side = THREE.DoubleSide;                                     // triângulo do alto = parede
         const quad = (p: THREE.Vector3[], m: THREE.Material, uv?: number[]) => { const q = new THREE.BufferGeometry().setFromPoints(p);
           q.setIndex([0, 1, 2, 0, 2, 3]); if (uv) q.setAttribute("uv", new THREE.Float32BufferAttribute(uv, 2)); q.computeVertexNormals(); const me = new THREE.Mesh(q, m); g.add(me); return me; };
-        const cvB = document.createElement("canvas"); cvB.width = cvB.height = 64; const cb = cvB.getContext("2d")!; cb.fillStyle = K("#4a4e54", "#8a6c40"); cb.fillRect(0, 0, 64, 4);
+        const cvB = document.createElement("canvas"); cvB.width = cvB.height = 64; const cb = cvB.getContext("2d")!; cb.fillStyle = K("#4a4e54", "#d9b368"); cb.fillRect(0, 0, 64, 4);
         const barras = new THREE.CanvasTexture(cvB); barras.wrapS = barras.wrapT = THREE.RepeatWrapping;
         const caixilhos = new THREE.MeshBasicMaterial({ map: barras, transparent: true, alphaTest: 0.5, side: THREE.DoubleSide });
         const V = (x: number, y: number, z: number) => new THREE.Vector3(x, y, z), R = C / 0.55;
@@ -607,7 +608,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       veu.rotation.x = -Math.PI / 2; veu.position.set(0, 0.003, contorno ? 0 : -C / 2); veu.receiveShadow = true; g.add(veu);
       if (esc) construirEscadas(g, C, esc);
       if (esc) { // (22/12) ORIENTAÇÃO 360°: filete de latão no piso logo depois da entrada, de parede a parede, e um curto no eixo apontando o fundo
-        const z0 = esc.frente ? -ESCADA.RUN - 0.25 : -0.35, latao = new THREE.MeshStandardMaterial({ color: 0xb8975e, roughness: 0.3, metalness: 0.85, emissive: 0x2a2010 });
+        const z0 = esc.frente ? -ESCADA.RUN - 0.25 : -0.35, latao = ouro();
         let x0 = -L / 2 + 0.2, x1 = L / 2 - 0.2;
         if (forma) { const pl = planta(forma), xs: number[] = []; pl.forEach((a, i) => { const b = pl[(i + 1) % pl.length]; if ((a[1] - z0) * (b[1] - z0) < 0) xs.push(a[0] + ((z0 - a[1]) / (b[1] - a[1])) * (b[0] - a[0])); });
           if (xs.length >= 2) { x0 = Math.min(...xs) + 0.2; x1 = Math.max(...xs) - 0.2; } }

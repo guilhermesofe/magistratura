@@ -1,5 +1,6 @@
 // DIREITO CONSTITUCIONAL: a "pele" cívica das 21 salas (pedra clara, latão fosco e luz quente), escolhida pelo usuário (22/12).
 import * as THREE from "three";
+import { ouro } from "./ouro";
 import { bica, materiaisDaAgua, type MateriaisDaAgua } from "./agua";
 
 const foto = (nome: string, cor = true) => { const t = new THREE.Texture(); t.userData.url = `/galerias/salas/civica/${nome}.jpg`; if (cor) t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; t.wrapS = t.wrapT = THREE.RepeatWrapping; return t; };
@@ -36,7 +37,7 @@ export function pedra(map: THREE.Texture, cor: number, luz: number, op: THREE.Me
 export function materiaisCivicos() {
   const travertino = material("travertino"), crema = material("crema"), noce = material("noce"); // materiais escolhidos pelo usuário (scripts/pedra-civica.py)
   return { marmore: crema, parede: pedra(travertino, 0xfffaf2, 0.5, { roughness: 0.75 }), arenito: pedra(crema, 0xfaf0e0, 0.42, { roughness: 0.4 }, PLACA.bloco), liso: new THREE.MeshStandardMaterial({ color: 0xf1e9db, roughness: 0.55, emissive: 0x7d7566 }), claro: pedra(crema, 0xffffff, 0.45, { roughness: 0.4 }, PLACA.bloco), noite: pedra(noce, 0xb8aca0, 0.1, { roughness: 0.45 }), agua: materiaisDaAgua(false), aguaNoite: materiaisDaAgua(true),
-    latao: new THREE.MeshStandardMaterial({ color: 0xb08d57, roughness: 0.42, metalness: 0.3, emissive: 0x6e5429 }) };
+    latao: ouro() };
 }
 /** LEÃO de mármore (medalhão, enviado pelo usuário): 1 m de diâmetro, de frente para +z, costas em z = 0. Carregado uma vez só. */
 export type LugarDoLeao = { x: number; y: number; z: number; giro: number; d: number; /** jorra água até esta altura */ fonte?: number };

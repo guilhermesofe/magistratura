@@ -2,6 +2,7 @@
 // As molduras ficam VAZIAS (sem a pintura e sem o vidro que vieram com elas): cada quadro novo ganha uma, escolhida
 // pela cor e pelo estilo da pintura, e a moldura se ajusta ao tamanho dele sem esticar os cantos (só os lados retos crescem).
 import * as THREE from "three";
+import { ouro } from "./ouro";
 import { GLTFLoader, type GLTF } from "three/examples/jsm/loaders/GLTFLoader.js";
 
 type Eixo = "z" | "y" | "-x";
@@ -14,12 +15,17 @@ export interface Moldura {
   /** o tipo de pintura que combina: luz (0 escuro…1 claro), cor viva (0…1), calor (vermelho−azul) */
   luz: number; viva: number; calor: number;
   cavalete: "madeira" | "branco";
+  /** dourada: usa o ouro único das galerias; o número é a claridade média da foto dela (0 = sem foto) */
+  ouro?: number;
+  /** guardada: não entra na escolha automática, só quando o usuário pedir */
+  guardada?: boolean;
 }
 
 export const MOLDURAS: Moldura[] = [
-  { id: "vitoriana", nome: "Dourada vitoriana", frente: "z", abertura: [[-2.139, -1.151, -0.006], [-1.296, -0.592, 0.002]], luz: 0.28, viva: 0.4, calor: 0.14, cavalete: "madeira" },
-  { id: "dourada-1520", nome: "Dourada entalhada", frente: "z", abertura: [[-0.085, -0.113, 0.0], [0.085, 0.116, 0.0]], luz: 0.3, viva: 0.32, calor: 0.1, cavalete: "madeira" },
-  { id: "art-nouveau", nome: "Art Nouveau dourada", frente: "y", abertura: [[-0.11, 0, -0.131], [0.11, 0, 0.131]], luz: 0.5, viva: 0.5, calor: 0.04, cavalete: "madeira" },
+  { id: "vitoriana", nome: "Dourada vitoriana", frente: "z", abertura: [[-2.139, -1.151, -0.006], [-1.296, -0.592, 0.002]], luz: 0.28, viva: 0.4, calor: 0.14, cavalete: "madeira", ouro: 0.17 },
+  { id: "dourada-1520", nome: "Dourada entalhada", frente: "z", abertura: [[-0.085, -0.114, 0.006], [0.085, 0.114, 0.006]], luz: 0.3, viva: 0.32, calor: 0.1, cavalete: "madeira", ouro: 0.24 },
+  { id: "art-nouveau", nome: "Art Nouveau dourada", frente: "y", abertura: [[-0.11, 0, -0.131], [0.11, 0, 0.131]], luz: 0.5, viva: 0.5, calor: 0.04, cavalete: "madeira", ouro: 0 },
+  { id: "ouro-antigo", nome: "Ouro antigo com folhas", frente: "z", abertura: [[-0.686, -0.352, -0.039], [0.686, 0.352, -0.039]], luz: 0.3, viva: 0.4, calor: 0.12, cavalete: "madeira", ouro: 0, guardada: true },
   { id: "madeira-stanczyk", nome: "Madeira rústica", frente: "-x", abertura: [[0, -110.101, -150.137], [0, 110.101, 150.137]], luz: 0.38, viva: 0.42, calor: 0.18, cavalete: "madeira" },
   { id: "classica", nome: "Madeira escura com passe-partout", frente: "z", abertura: [[-0.181, -0.206, 0.004], [0.21, 0.185, 0.004]], luz: 0.42, viva: 0.18, calor: 0.0, cavalete: "madeira" },
   { id: "carvalho", nome: "Carvalho claro", frente: "z", abertura: [[-3.166, 0.178, -2.522], [-2.566, 0.978, -2.522]], luz: 0.62, viva: 0.3, calor: 0.06, cavalete: "madeira" },
@@ -56,6 +62,7 @@ const esticoDe = (m: Moldura, razao: number) => { let rm = razaoDa(m); if ((rm >
 export function escolherMoldura(tom: { luz: number; viva: number; calor: number }, razao = 1.4, evitar: string[] = []) {
   let melhor = MOLDURAS[0], nota = Infinity;
   for (const m of MOLDURAS) {
+    if (m.guardada) continue;
     const e = esticoDe(m, razao);
     const d = (m.luz - tom.luz) ** 2 * 2 + (m.viva - tom.viva) ** 2 + (m.calor - tom.calor) ** 2 * 3 + 0.15 * e * e + (e > 0.35 ? 1 : 0) + (evitar.includes(m.id) ? 0.02 : 0);
     if (d < nota) { nota = d; melhor = m; }
@@ -80,7 +87,7 @@ export async function montarMoldura(m: Moldura, W: number, H: number) {
   const a0 = new THREE.Vector3(...m.abertura[0]).applyMatrix4(gira), a1 = new THREE.Vector3(...m.abertura[1]).applyMatrix4(gira);
   const ab = new THREE.Box3().setFromPoints([a0, a1]), c = ab.getCenter(new THREE.Vector3()), meia = ab.getSize(new THREE.Vector3()).multiplyScalar(0.5);
   const s = Math.min(W / 2 / meia.x, H / 2 / meia.y), dx = W / 2 - s * meia.x, dy = H / 2 - s * meia.y;
-  const grupo = new THREE.Group(); grupo.name = `moldura.${m.id}`;
+  const grupo = new THREE.Group(); grupo.name = `moldura.${m.id}`; const dourado = new Map<THREE.Material, THREE.Material>();
   g.scene.traverse((o) => {
     const ms = o as THREE.Mesh; if (!ms.isMesh) return;
     let geo = ms.geometry.clone(); geo.applyMatrix4(new THREE.Matrix4().multiplyMatrices(gira, ms.matrixWorld));
@@ -91,15 +98,22 @@ export async function montarMoldura(m: Moldura, W: number, H: number) {
       p.setXYZ(i, x + Math.sign(x) * dx, y + Math.sign(y) * dy, z);
     }
     p.needsUpdate = true; geo.computeBoundingBox(); geo.computeBoundingSphere();
-    const nova = new THREE.Mesh(geo, ms.material); nova.name = "moldura"; nova.castShadow = nova.receiveShadow = true; grupo.add(nova);
+    const nova = new THREE.Mesh(geo, m.ouro === undefined ? ms.material : emOuro(m.ouro, ms, dourado)); nova.name = "moldura"; nova.castShadow = nova.receiveShadow = true; grupo.add(nova);
   });
   // FUNDO em toda moldura (pedido do usuário): placa lisa atrás da pintura, do tamanho da moldura; nunca fica oca
   const caixa = new THREE.Box3().setFromObject(grupo), t = caixa.getSize(new THREE.Vector3()), cc = caixa.getCenter(new THREE.Vector3());
   // da MESMA COR da moldura (média da textura dela, ou a cor do material)
-  const corFundo = corDaMoldura(grupo.children.find((o) => (o as THREE.Mesh).isMesh) as THREE.Mesh | undefined);
+  const corFundo = m.ouro !== undefined ? new THREE.Color(0x6b4e25) : corDaMoldura(grupo.children.find((o) => (o as THREE.Mesh).isMesh) as THREE.Mesh | undefined);
   const fundo = new THREE.Mesh(new THREE.PlaneGeometry(t.x * 0.98, t.y * 0.98), new THREE.MeshStandardMaterial({ color: corFundo, roughness: 0.85, side: THREE.DoubleSide }));
-  fundo.position.set(cc.x, cc.y, -0.004); fundo.name = "moldura.fundo"; fundo.receiveShadow = true; grupo.add(fundo);
+  fundo.position.set(cc.x, cc.y, m.ouro === undefined ? -0.004 : Math.min(-0.004, caixa.min.z + 0.002)); fundo.name = "moldura.fundo"; fundo.receiveShadow = true; grupo.add(fundo);
   return grupo;
+}
+
+/** O material dourado da moldura vira o ouro único (src/ouro.ts), sem perder o relevo e a pátina do entalhe dela. */
+function emOuro(media: number, ms: THREE.Mesh, feitos: Map<THREE.Material, THREE.Material>) {
+  const a = ([] as THREE.Material[]).concat(ms.material)[0] as THREE.MeshStandardMaterial;
+  if (!feitos.has(a)) feitos.set(a, ouro({ side: a.side, vertexColors: a.vertexColors || !!ms.geometry.getAttribute("color"), ...(a.normalMap ? { normalMap: a.normalMap, normalScale: a.normalScale } : {}) }, media && a.map ? { mapa: a.map, media } : undefined));
+  return feitos.get(a)!;
 }
 
 /** Tira restos da pintura original: triângulo com os 3 cantos dentro da abertura (com 3% de folga) sai. */
@@ -151,6 +165,7 @@ export async function montarCavalete(tipo: keyof typeof CAVALETES, Hq: number) {
 /** Quadros com moldura sob medida (pelo nome do nó): 200 = "Amor Sacro e Amor Profano" (Ticiano, 1514), panorâmico demais para os modelos prontos. */
 const SOB_MEDIDA = /^sculpture\W?200/;
 const PERFIL: [number, number][] = [[0, -0.002], [0, 0.012], [0.004, 0.018], [0.01, 0.019], [0.016, 0.015], [0.02, 0.01], [0.066, 0.026], [0.069, 0.034], [0.074, 0.038], [0.08, 0.037], [0.085, 0.031], [0.09, 0.02], [0.09, -0.035]], FRISO = 5; // (para fora, para a frente), em metros num quadro de 3 m; o trecho FRISO leva o entalhe
+const MEDIA_DO_FRISO = 0.116; // claridade média (linear) de friso.jpg
 /** Moldura dourada do Renascimento feita sob medida: qualquer comprimento, cantos em meia-esquadria, friso entalhado que não estica. */
 export async function molduraDourada(W: number, H: number) {
   const tex = await new THREE.TextureLoader().loadAsync("/galerias/salas/nogueira/friso.jpg"); tex.wrapS = THREE.RepeatWrapping; tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 8;
@@ -160,8 +175,8 @@ export async function molduraDourada(W: number, H: number) {
   for (const [c, d, giro] of lados) { const reps = Math.max(1, Math.round((c + 0.09) / passo));
     for (let k = 0; k + 1 < PERFIL.length; k++) { const [a, za] = PERFIL[k], [b, zb] = PERFIL[k + 1], q = k === FRISO ? 1 : 0, P = [[-c / 2 - a, d / 2 + a, za], [c / 2 + a, d / 2 + a, za], [c / 2 + b, d / 2 + b, zb], [-c / 2 - b, d / 2 + b, zb]], U = (x: number, y: number) => [((x + c / 2) / c) * reps, y];
       for (const i of [0, 1, 2, 0, 2, 3]) { v.set(P[i][0], P[i][1], P[i][2]).applyAxisAngle(eixo, giro); pecas[q].push(v.x, v.y, v.z); uvs[q].push(...U(P[i][0], i < 2 ? 0.04 : 0.96)); } } }
-  const ouro = new THREE.MeshStandardMaterial({ color: 0xb58a45, metalness: 0.35, roughness: 0.42 }), entalhe = new THREE.MeshStandardMaterial({ map: tex, color: new THREE.Color(2.7, 2.9, 1.7), bumpMap: tex, bumpScale: 2, metalness: 0.2, roughness: 0.5 });
-  pecas.forEach((p, q) => { const g = new THREE.BufferGeometry(); g.setAttribute("position", new THREE.Float32BufferAttribute(p, 3)); g.setAttribute("uv", new THREE.Float32BufferAttribute(uvs[q], 2)); g.computeVertexNormals(); const m = new THREE.Mesh(g, q ? entalhe : ouro); m.name = "moldura"; m.castShadow = m.receiveShadow = true; grupo.add(m); });
+  const liso = ouro(), entalhe = ouro({ bumpMap: tex, bumpScale: 2 }, { mapa: tex, media: MEDIA_DO_FRISO });
+  pecas.forEach((p, q) => { const g = new THREE.BufferGeometry(); g.setAttribute("position", new THREE.Float32BufferAttribute(p, 3)); g.setAttribute("uv", new THREE.Float32BufferAttribute(uvs[q], 2)); g.computeVertexNormals(); const m = new THREE.Mesh(g, q ? entalhe : liso); m.name = "moldura"; m.castShadow = m.receiveShadow = true; grupo.add(m); });
   const fundo = new THREE.Mesh(new THREE.PlaneGeometry(W + 0.17, H + 0.17), new THREE.MeshStandardMaterial({ color: 0x6b4e25, roughness: 0.85, side: THREE.DoubleSide })); fundo.position.z = -0.034; fundo.name = "moldura.fundo"; grupo.add(fundo); // nunca fica oca
   return grupo;
 }

@@ -17,3 +17,6 @@ Créditos dos modelos 3D
 - `galerias/salas/civica/ondas.jpg`: ondas tiradas de "animated water surface", Krivolap Denis (https://sketchfab.com/krivolap.denis) — Sketchfab, CC-BY 4.0.
 - `galerias/salas/civica/mar-vivo.png`: ondas tiradas de "Water Export", Adelaide Essex (https://sketchfab.com/Adelaide_Essex) — Sketchfab, CC-BY 4.0.
 - `galerias/salas/civica/crema*.jpg` e `modelos/superfícies/marmores/crema_marfil*.jpg`: "Crema Marfil Marble", Austin Michaud — BlenderKit, Royalty Free.
+- `galerias/salas/ouro.jpg` e a cor do ouro: "Fine Gold Bar", Incg5764 (https://sketchfab.com/incg5764) — Sketchfab, CC-BY 4.0.
+- `galerias/molduras/ouro-antigo.glb`: "Ornate Gold Vintage Frame", journeyk (https://sketchfab.com/journeyk) — Sketchfab, CC-BY 4.0 (reduzida).
+- `galerias/salas/civica/coluna.glb`: "Marfil01", Nol22 (https://sketchfab.com/manoloescobedo22) — Sketchfab, CC-BY 4.0 (reduzida).

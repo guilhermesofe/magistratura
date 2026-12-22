@@ -1,4 +1,5 @@
 # Passagem — Galerias (21/12, tarde)
+- OURO ÚNICO em todas as galerias (22/12): `src/ouro.ts` (barra de ouro do usuário). Molduras douradas usam ele; `dourada-1520.glb` foi endireitada (vinha 7° inclinada). Guardadas, sem uso ainda: moldura `ouro-antigo` e `salas/civica/coluna.glb`.
 - PEDRAS DE CONSTITUCIONAL REFEITAS (22/12): placas grandes sem repetição, junta e chanfro no shader, relevo e brilho dos próprios materiais (`src/pedraCivica.ts`, `scripts/pedra-civica.py`). Piso e blocos em Crema Marfil (BlenderKit, `scripts/blenderkit.py`). Saíram `arenito.jpg` e `marmore.jpg`.
 - COR DA ÁGUA (22/12): toda a água de Constitucional com o azul do mar da sala 20 (`MAR_FUNDO`/`MAR_CRISTA` em `src/agua.ts`). Sala 1: a água não cobre mais a terra do ipê (`vao`).
 - MAR VIVO, sala 20 de Constitucional (22/12): `materialDoMar` em `src/agua.ts` pinta a própria esfera do céu (do horizonte para baixo). Ondas em `mar-vivo.png` (`scripts/animacao-da-agua.py modelo.glb mar-vivo`).

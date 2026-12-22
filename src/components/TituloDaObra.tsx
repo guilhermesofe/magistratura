@@ -1,6 +1,7 @@
 // Título que o usuário escreve para a obra: campo na obra aberta e cartela (3D) ao lado dela na galeria.
 import { useEffect, useRef, useState } from "react";
 import * as THREE from "three";
+import { ouro } from "../ouro";
 
 /** Campo do título na obra aberta: salva sozinho enquanto se escreve (e ao sair do campo ou fechar a obra). */
 export function CampoTitulo({ titulo, onTitulo }: { titulo: string; onTitulo: (t: string) => void }) {
@@ -44,7 +45,7 @@ export function cartelaDoTitulo(texto: string, larg = 1.8, alt = Infinity, maior
   x.fillStyle = "#f6f1e6"; x.fillRect(0, 0, c.width, c.height); x.fillStyle = "#14100c"; x.font = fonte; x.textAlign = "center"; x.textBaseline = "middle";
   ls.forEach((l, i) => x.fillText(l, c.width / 2, 0.65 * m + passo * (i + 0.5)));
   const map = new THREE.CanvasTexture(c); map.colorSpace = THREE.SRGBColorSpace; map.anisotropy = 8;
-  const lado = new THREE.MeshStandardMaterial({ color: 0xb8975e, roughness: 0.4, metalness: 0.6 }), frente = new THREE.MeshBasicMaterial({ map, toneMapped: false }); // cor fixa: o foco de luz da obra não apaga as letras
+  const lado = ouro(), frente = new THREE.MeshBasicMaterial({ map, toneMapped: false }); // cor fixa: o foco de luz da obra não apaga as letras
   const w = c.width / PX, h = c.height / PX;
   return { malha: new THREE.Mesh(new THREE.BoxGeometry(w, h, 0.012), [lado, lado, lado, lado, frente, lado]), alt: h, larg: w };
 }

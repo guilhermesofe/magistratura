@@ -1,4 +1,5 @@
 import * as THREE from "three";
+import { ouro as materialOuro } from "./ouro";
 
 /** Salas de Empresarial feitas a partir dos renders do usuário (21/12): cada uma com uma PLANTA própria (polígono),
  *  forro com CLARABOIA no formato do render (poço com degradê da luz do dia e o DOMO de céu lá em cima), sanca de luz
@@ -460,7 +461,7 @@ export function construirForma(g: THREE.Group, f: FormaSala, ctx: CtxForma) {
   paredes(g, pl, ctx, janela, DOMO[f]);
   if (f === "recortes") ceuNoNicho(g, C, H);
   if (f === "rotunda") { // linhas douradas no piso: anel e raios, como no render
-    const ouro = new THREE.MeshBasicMaterial({ color: 0xb8975e });
+    const ouro = materialOuro();
     const anel = new THREE.Mesh(new THREE.RingGeometry(4.2, 4.235, 128), ouro); anel.rotation.x = -Math.PI / 2; anel.position.set(0, 0.006, -C / 2); g.add(anel);
   }
   // (22/12) espiral SEM a coluna: a laje do forro fica em balanço livre (estilo Niemeyer), o meio da sala livre
