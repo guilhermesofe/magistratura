@@ -3,6 +3,7 @@ import { open } from "@tauri-apps/plugin-dialog";
 import { BookOpen, Check, FileUp, X } from "lucide-react";
 import { importarQuestoes, listarQuestoes, questoesDasAulas, responderQuestao, type Questao } from "../db";
 import type { PedidoQuestoes } from "./AgendaDia";
+import { misturar } from "../alternativas";
 import BateriaEnam from "./BateriaEnam";
 import UmaPorVez from "./UmaPorVez";
 
@@ -122,6 +123,9 @@ export default function Questoes({ onErro, pedido }: { onErro: (e: string) => vo
 
 export function CartaoQuestao({ q, onRespondida, onResposta }: { q: Questao; onRespondida?: () => void; onResposta?: (certo: boolean) => void }) {
   const [marcada, setMarcada] = useState<string | null>(null);
+  // Ordem sorteada ao abrir a questão; por dentro vale sempre a letra original do banco
+  const [opcoes] = useState(() => misturar(q));
+  const naTela = (original: string | null) => opcoes.find((o) => o.original === original)?.letra ?? original;
   const respondeu = marcada !== null;
 
   async function marcar(letra: string) {
@@ -148,7 +152,7 @@ export function CartaoQuestao({ q, onRespondida, onResposta }: { q: Questao; onR
         {q.enunciado.split("\n").map((p, i) => <p key={i} className="mb-2">{p}</p>)}
       </div>
       <ul className="mt-2 flex flex-col gap-1.5">
-        {Object.entries(q.alternativas).map(([letra, texto]) => {
+        {opcoes.map(({ letra: rotulo, original: letra, texto }) => {
           const certa = respondeu && letra === q.gabarito;
           const errada = respondeu && letra === marcada && letra !== q.gabarito;
           return (
@@ -156,7 +160,7 @@ export function CartaoQuestao({ q, onRespondida, onResposta }: { q: Questao; onR
               <button onClick={() => marcar(letra)} disabled={respondeu}
                 className={`flex w-full items-start gap-3 rounded-md border px-3 py-2 text-left text-[14px] leading-snug transition-colors ${
                   certa ? "border-q4 bg-q4/10" : errada ? "border-q1 bg-q1/10" : "border-line hover:border-brass"}`}>
-                <span className="num mt-px w-4 shrink-0 font-semibold text-ink-3">{letra}</span>
+                <span className="num mt-px w-4 shrink-0 font-semibold text-ink-3">{rotulo}</span>
                 <span className="flex-1">{texto}</span>
                 {certa && <Check size={16} className="shrink-0 text-q4" />}
                 {errada && <X size={16} className="shrink-0 text-q1" />}
@@ -170,7 +174,7 @@ export function CartaoQuestao({ q, onRespondida, onResposta }: { q: Questao; onR
           <p className={`text-[14px] font-semibold ${!q.gabarito ? "text-ink-2" : marcada === q.gabarito ? "text-q4" : "text-q1"}`}>
             {q.anulada ? "Questão anulada pela banca: não conta acerto nem erro."
               : !q.gabarito ? "Gabarito não identificado: confira no comentário."
-              : marcada === q.gabarito ? `Você acertou: letra ${q.gabarito}.` : `Você errou: marcou ${marcada}, o gabarito é ${q.gabarito}.`}
+              : marcada === q.gabarito ? `Você acertou: letra ${naTela(q.gabarito)}.` : `Você errou: marcou ${naTela(marcada)}, o gabarito é ${naTela(q.gabarito)}.`}
           </p>
           {q.comentario ? (
             <div className="mt-3 border-l-2 border-brass pl-4">

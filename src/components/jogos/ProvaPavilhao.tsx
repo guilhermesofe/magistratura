@@ -1,6 +1,7 @@
 // Prova da saída do pavilhão, feita na prancheta:
 // 1) Lembrar no lugar (palácio da memória), 2) jogos do conteúdo do pavilhão, 3) questões reais de concurso.
 // Nota geral ≥ 80% → APROVADO (abre o próximo pavilhão/galeria); abaixo → REFAZER, com a lista do que rever.
+import { misturar } from "../../alternativas";
 import { useMemo, useState } from "react";
 import Prancheta from "./Prancheta";
 import { UmJogo, type Jogo, type Material } from "./Arena";
@@ -127,7 +128,8 @@ function Pergunta({ enunciado, opcoes, certa, rodape, onResposta }: {
 interface Item { enunciado: React.ReactNode; opcoes: [string, string][]; certa: string; onde: string; certo: string; rodape?: string }
 
 /** Uma série de itens na folha, um por vez; no fim devolve a nota (0–1) e os erros. */
-function Serie({ itens, onFim }: { itens: Item[]; onFim: (nota: number, erros: Erro[]) => void }) {
+function Serie({ itens: sorteados, onFim }: { itens: Item[]; onFim: (nota: number, erros: Erro[]) => void }) {
+  const [itens] = useState(sorteados); // o sorteio é um só: redesenhar a tela não troca as questões nem as letras
   const [k, setK] = useState(0), [acertos, setAcertos] = useState(0), [erros, setErros] = useState<Erro[]>([]);
   if (!itens.length) { setTimeout(() => onFim(1, []), 0); return null; }
   const it = itens[k];
@@ -162,11 +164,14 @@ function itensPalacio(obras: ObraProva[]): Item[] {
 
 /** Questões reais de concurso (até 10), com banca, prova e ano. */
 function itensQuestoes(questoes: QuestaoJogo[]): Item[] {
-  return embaralhar([...questoes]).slice(0, 10).map((q) => ({
+  return embaralhar([...questoes]).slice(0, 10).map((q) => {
+    const ops = misturar(q), certa = ops.find((o) => o.original === q.gabarito)?.letra ?? q.gabarito;
+    return {
     enunciado: <><div style={{ fontSize: "0.8em", fontWeight: 700, letterSpacing: "0.04em" }}>{q.prova}</div>{q.enunciado}</>,
-    opcoes: Object.entries(q.alternativas), certa: q.gabarito,
-    onde: `Questão (${q.prova})`, certo: `${q.gabarito}) ${q.alternativas[q.gabarito] ?? ""}`,
-  }));
+    opcoes: ops.map((o) => [o.letra, o.texto] as [string, string]), certa,
+    onde: `Questão (${q.prova})`, certo: `${certa}) ${q.alternativas[q.gabarito] ?? ""}`,
+    };
+  });
 }
 
 function Resultado({ partes, notas, geral, erros, onSair }: { partes: string[]; notas: number[]; geral: number; erros: Erro[]; onSair: () => void }) {
