@@ -41,12 +41,17 @@ export function materiaisCivicos() {
 }
 /** LEÃO de mármore (medalhão, enviado pelo usuário): 1 m de diâmetro, de frente para +z, costas em z = 0. Carregado uma vez só. */
 export type LugarDoLeao = { x: number; y: number; z: number; giro: number; d: number; /** jorra água até esta altura */ fonte?: number };
+/** Fundo da boca do leão (para 1 m de diâmetro), medido no modelo: a língua começa em z = 0,08 e o lábio de baixo está em z = 0,107. */
+const GARGANTA = { y: -0.084, z: 0.089 };
+const garganta = new THREE.ShaderMaterial({ transparent: true, depthWrite: false, vertexShader: "varying vec2 u; void main(){ u = uv * 2.0 - 1.0; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }", fragmentShader: "varying vec2 u; void main(){ gl_FragColor = vec4(0.045, 0.035, 0.03, 0.94 * smoothstep(1.0, 0.55, length(u))); }" });
 export const porLeoes = async (sala: THREE.Object3D, lugares: LugarDoLeao[], vale: () => boolean, molde: Promise<THREE.Object3D>, agua: MateriaisDaAgua) => {
   const m = await molde; if (!vale()) return [];
   return lugares.map(({ x, y, z, giro, d, fonte }) => {
     const g = new THREE.Group(), leao = m.clone(); leao.scale.setScalar(d); g.add(leao); g.position.set(x, y, z); g.rotation.y = giro; g.userData.rente = true; // os mapas mentais desviam dele
     leao.traverse((o) => { const q = o as THREE.Mesh; if (!q.isMesh) return; q.receiveShadow = true; const t = q.material as THREE.MeshStandardMaterial; t.color.set(0xfff6e8); t.emissive.set(0xfff6e8); t.emissiveMap = t.map; t.emissiveIntensity = 0.4; });
-    if (fonte !== undefined) g.add(bica(new THREE.Vector3(0, -0.13 * d, 0.13 * d), new THREE.Vector3(0, fonte - y, 0.5), agua));
+    if (fonte !== undefined) { // a água nasce DENTRO da garganta (atrás da abertura escura, no fundo da boca), passa por cima da língua e sai
+      const furo = new THREE.Mesh(new THREE.PlaneGeometry(0.076, 0.046), garganta); furo.position.set(0, GARGANTA.y, GARGANTA.z); furo.rotation.x = -0.3; furo.raycast = () => {}; leao.add(furo);
+      g.add(bica(new THREE.Vector3(0, GARGANTA.y * d, (GARGANTA.z - 0.028) * d), new THREE.Vector3(0, fonte - y, 0.5), agua, 0.019 * d)); }
     sala.add(g); return g;
   });
 };

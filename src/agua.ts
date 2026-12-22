@@ -100,7 +100,7 @@ void main(){ float T = voo.w, c = t / T + jeito.x, n = mod(floor(c), 977.0), s =
   vec3 v = vec3(voo.x + cos(w) * e, voo.y * f, voo.z + sin(w) * e), p = position; float g = 6.2831853 * ac(n + 0.9); p.xz += vec2(cos(g), sin(g)) * jeito.z; // jeito.z: raio do anel de onde saem
   p += v * s; p.y -= ${(G / 2).toFixed(2)} * s * s; v.y -= ${G.toFixed(1)} * s;
   vec4 m = modelViewMatrix * vec4(p, 1.0); vec3 u = (modelViewMatrix * vec4(v, 0.0)).xyz; float k = tela * projectionMatrix[1][1] * 0.5 / max(-m.z, 0.05);
-  vec2 d = (u.xy + m.xy * u.z / max(-m.z, 0.05)) * k * 0.0055; float L = min(length(d), 13.0), r = k * jeito.w * 0.5, R = clamp(r, 0.55, 5.0); // meio risco: 1/90 s de movimento
+  vec2 d = (u.xy + m.xy * u.z / max(-m.z, 0.05)) * k * 0.0055; float L = min(length(d), 13.0), r = k * jeito.w * 0.5, R = clamp(r, 0.55, 2.2); // meio risco: 1/90 s de movimento
   vD = vec2(d.x, -d.y) / max(length(d), 1e-4) * L; float vivo = (voo.y > 0.0 ? step(s, T * f) : 1.0) * step(m.z, -0.15);
   vG = vec3(R, vivo * min(1.0, r / R + 0.12) * mix(1.0, 0.6, L / 13.0), ac(n + 0.2)); gl_PointSize = 2.0 * (L + R + 1.0); gl_Position = projectionMatrix * m; }`,
     fragmentShader: `uniform float noite; varying vec2 vD; varying vec3 vG;
@@ -152,9 +152,9 @@ const respingos = (l: Voo[], m: THREE.ShaderMaterial) => {
   const o = new THREE.Points(g, m), tam = new THREE.Vector2(); o.frustumCulled = false;
   o.onBeforeRender = (r) => { const h = r.getRenderTarget()?.height ?? r.getDrawingBufferSize(tam).y; if (m.uniforms.tela.value !== h) { m.uniforms.tela.value = h; m.uniformsNeedUpdate = true; } }; return o; }; // tamanho real da gota em qualquer tela
 /** Bica: sai de p e cai em ate (altura do chão da água). */
-export function bica(p: THREE.Vector3, ate: THREE.Vector3, m: MateriaisDaAgua) {
+export function bica(p: THREE.Vector3, ate: THREE.Vector3, m: MateriaisDaAgua, r = 0.035) {
   const T = Math.sqrt((2 * (p.y - ate.y)) / G), v = new THREE.Vector3((ate.x - p.x) / T, 0, (ate.z - p.z) / T), g = new THREE.Group();
-  g.add(fio(p, v, T, 0.035, 0.028, m.queda), respingos([{ p, v, T, n: 30, abre: 0.05 }, { p: ate, v: new THREE.Vector3(0, 1.3, 0), T: 0.265, n: 60, abre: 0.5, anel: 0.025 }, { p: ate, v: new THREE.Vector3(0, 0.7, 0), T: 0.143, n: 50, abre: 0.6, anel: 0.03 }], m.gotas)); g.traverse((o) => { o.raycast = () => {}; }); return g;
+  g.add(fio(p, v, T, r, 0.028, m.queda), respingos([{ p, v, T, n: 30, abre: 0.05 }, { p: ate, v: new THREE.Vector3(0, 1.3, 0), T: 0.265, n: 60, abre: 0.5, anel: 0.025 }, { p: ate, v: new THREE.Vector3(0, 0.7, 0), T: 0.143, n: 50, abre: 0.6, anel: 0.03 }], m.gotas)); g.traverse((o) => { o.raycast = () => {}; }); return g;
 }
 /** Monta a água no lugar. pedra: bordas e taças; filete: o friso de latão. */
 export function montarAgua(sala: THREE.Object3D, a: Agua, m: MateriaisDaAgua, pedra: THREE.Material, filete: THREE.Material) {
