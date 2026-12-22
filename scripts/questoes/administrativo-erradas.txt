@@ -1,0 +1,105 @@
+@1-1
+O domínio eminente é o patrimônio estatal, isto é, o conjunto dos bens públicos que pertencem a cada ente, sobre os quais recai a intervenção na propriedade.
+O fundamento da intervenção é o poder de polícia administrativo do art. 78 do CTN, e não o poder de polícia em sentido amplo, que não alcança a propriedade.
+O domínio eminente é o poder político que só a União exerce sobre as propriedades do território, pois só ela legisla sobre direito civil e pode intervir nelas.
+O domínio eminente é o poder político que o Estado exerce sobre as propriedades privadas de seu território, não alcançando as públicas nem as de regime especial.
+@1-2
+Desapropriação e requisição administrativa de bens inconsumíveis.
+Servidão administrativa e requisição de bens consumíveis.
+Desapropriação e tombamento de bens móveis ou imóveis.
+Ocupação temporária e limitação administrativa de uso.
+@1-4
+são atos gerais e abstratos, com natureza de poder de polícia, que afetam o caráter exclusivo da propriedade.
+são atos concretos, que recaem sobre propriedades determinadas e geram direito a indenização prévia.
+são atos gerais e abstratos, com natureza de poder de polícia, que não podem recair sobre bens públicos.
+são atos gerais e abstratos, que só produzem efeitos depois de autorizados pelo Poder Judiciário.
+@1-5
+decorre da limitação em si, pois toda restrição à propriedade gera dever de indenizar, ainda que não haja dano demonstrado (art. 37, §6º, CF).
+não decorre da limitação em si, nem é devida se sobrevier dano específico, pois o ato é geral e abstrato e atinge a todos igualmente.
+decorre da limitação em si e deve ser prévia, justa e em dinheiro, como na desapropriação comum por utilidade pública (art. 5º, XXIV, CF).
+não decorre da limitação em si, mas, se sobrevier dano, é paga em títulos da dívida pública, resgatáveis em até 10 anos (art. 182, §4º, CF).
+@1-6
+Desapropriação confiscatória, tombamento de conjuntos urbanos e estudo prévio de impacto ambiental.
+Servidão administrativa, ocupação temporária e requisição de imóveis urbanos não edificados.
+Usucapião especial urbana, concessão de uso especial para moradia e direito de superfície.
+Parcelamento e edificação compulsórios, desapropriação sancionatória e usucapião coletiva.
+@1-7
+É autoexecutória, cabe em guerra ou iminente perigo público e a indenização é prévia, ainda que não haja dano.
+Depende de autorização judicial, cabe em iminente perigo público e a indenização é ulterior, se houver dano.
+É autoexecutória, pode recair sobre bens públicos de outros entes e a indenização é ulterior, se houver dano.
+É autoexecutória, e Estados e Municípios podem legislar sobre ela, desde que haja iminente perigo público.
+@2-1
+recai sobre terrenos edificados, vizinhos às obras, com indenização prévia, por ação própria, ainda que não haja prejuízo efetivo.
+recai sobre terrenos não edificados, vizinhos às obras, e transfere o domínio ao Poder Público até a conclusão dos trabalhos.
+recai sobre terrenos não edificados, vizinhos às obras, e só pode ser instituída por acordo, com indenização ao final.
+recai sobre terrenos não edificados, vizinhos às obras, afeta o caráter perpétuo da propriedade e dispensa indenização por prejuízo efetivo.
+@2-2
+pode ser feita por Estados e Municípios mediante autorização federal, inclusive nas áreas muradas que envolvem construções domiciliares.
+é exclusiva da União, vedada a Estados e Municípios ainda que haja autorização federal, salvo nas áreas não muradas do terreno.
+pode ser feita por Estados e Municípios sem autorização federal, salvo nas áreas muradas que envolvem construções domiciliares.
+pode ser feita por Estados e Municípios mediante autorização federal, desde que o terreno seja antes desapropriado por utilidade pública.
+@2-4
+O caráter exclusivo, com ônus pessoal de uso parcial em favor do serviço público.
+O caráter perpétuo, com transferência do bem a quem presta o serviço público.
+O caráter absoluto, sem ônus real, por ser mera limitação de alcance geral.
+O caráter exclusivo e o perpétuo, com a perda da propriedade ao fim da obra.
+@2-5
+Consuma-se com o registro no Cartório de Imóveis; a inscrição no Livro do Tombo é ato extrínseco.
+Consuma-se com a inscrição no Livro do Tombo; é ato vinculado, no entendimento predominante.
+Consuma-se com a inscrição no Livro do Tombo; o STF admite que seja feito diretamente por lei.
+Consuma-se com a inscrição no Livro do Tombo; não pode ser determinado pelo Poder Judiciário.
+@2-6
+os documentos e as terras tradicionalmente ocupadas pelos povos indígenas do país.
+os conjuntos urbanos e os sítios de valor histórico, paisagístico e arqueológico.
+as obras, os objetos e os documentos conservados em museus e arquivos públicos.
+os bens públicos federais e os sítios detentores de reminiscências do Império.
+@3-1
+O caráter exclusivo; o proprietário perde o uso, mas pode gozar e dispor do bem.
+O caráter perpétuo; o bem passa ao Poder Público ao fim do prazo do tombamento.
+O caráter absoluto; o proprietário continua usando o bem, mas não pode vendê-lo.
+O caráter absoluto e o perpétuo; o proprietário recebe indenização e perde o bem.
+@3-2
+pertença a museu brasileiro há mais de cinquenta anos.
+tenha sido doada a ente público por colecionador privado.
+esteja exposta de modo permanente em praça pública do país.
+tenha sido feita no exterior por artista naturalizado.
+@3-3
+recai sobre bens particulares e se faz por notificação ao dono, seguida da inscrição no Livro do Tombo.
+recai sobre bens públicos e depende da anuência do ente proprietário, dada antes da inscrição no Livro do Tombo.
+recai sobre bens públicos e só pode ser feito pela União, vedado ao Município tombar bem do Estado.
+recai sobre bens públicos e transfere a propriedade ao ente que tomba, depois da inscrição no Livro do Tombo.
+@3-4
+pode anulá-lo por ilegalidade (falta de notificação, cerceamento de defesa, motivo inexistente) e também revogá-lo, se discordar do mérito.
+não pode anulá-lo nem revogá-lo, por ser ato discricionário, ainda que haja falta de notificação, cerceamento de defesa ou motivo inexistente.
+pode anulá-lo por ilegalidade, desde que ouça antes o IPHAN e que o proprietário tenha esgotado a impugnação na via administrativa.
+pode substituí-lo por limitação administrativa, se entender que essa forma de intervenção é menos gravosa ao proprietário, mas não anulá-lo.
+@3-5
+Produz os mesmos efeitos do definitivo, salvo o registro no Cartório de Imóveis; sua caducidade impede o tombamento definitivo.
+Só produz efeitos depois da inscrição no Livro do Tombo; até lá, o proprietário pode alterar o bem, sem prejudicar o definitivo.
+Produz os mesmos efeitos do definitivo, inclusive o registro no Cartório de Imóveis, e gera direito automático à indenização.
+É fase obrigatória e precedente do definitivo; começa com a inscrição no Livro do Tombo e termina com o registro em cartório.
+@3-6
+O STJ não o admite: o ato precisa individualizar os bens, e as restrições não se estendem aos demais imóveis da área tombada.
+O STJ o admite: o ato não precisa individualizar os bens, mas as restrições só alcançam os imóveis públicos da área tombada.
+O STJ o admite, desde que o ato individualize os bens e que cada proprietário da área seja notificado e indenizado.
+O STJ o admite, por equivaler à desapropriação por zona, com indenização a todos os proprietários da área tombada.
+@3-7
+O proprietário sem recursos para conservar o bem fica dispensado de fazê-lo, sem precisar comunicar; o Poder Público assume a obra e a despesa.
+O proprietário que vende o bem a título oneroso deve antes oferecê-lo à União, ao Estado e ao Município, pela preferência do art. 22 do DL 25/37.
+O proprietário de bem móvel tombado pode levá-lo ao exterior sem autorização, desde que comunique o fato e assuma o dever de conservação.
+O vizinho do bem tombado não sofre restrição alguma, pois os efeitos do ato se limitam ao proprietário, que deve conservar a coisa.
+@3-8
+o tombamento, por si só, gera dever de indenizar, sendo presumido o dano especial, em situação análoga à da desapropriação direta.
+o tombamento foi instituído diretamente por lei, sem processo administrativo nem dano demonstrado, o que o equipara a ato ilícito.
+faltou a notificação pessoal do proprietário, vício que torna nulo o tombamento e gera indenização, ainda que não haja prejuízo econômico.
+o tombamento retirou do proprietário o domínio e a posse do imóvel, com transferência ao Município, como na desapropriação comum.
+@3-9
+É forma derivada: a hipoteca e a locação permanecem sobre o bem e passam ao Poder Público.
+É forma originária: a dúvida sobre a titularidade do bem impede o depósito e a desapropriação.
+É forma originária: só recai sobre imóveis, pois móveis e direitos se sujeitam à requisição.
+É forma originária: a hipoteca se extingue sem sub-rogação e a locação continua até o fim.
+@3-10
+A para reforma agrária é comum à União e aos Estados, em títulos da dívida agrária resgatáveis em até 20 anos a partir do 2º ano; benfeitorias úteis e necessárias em dinheiro.
+A urbanística sancionatória é do Município, em títulos da dívida agrária resgatáveis em até 20 anos, após parcelamento compulsório e IPTU progressivo no tempo.
+A para reforma agrária é exclusiva da União, em dinheiro para a terra nua e em títulos da dívida agrária, resgatáveis em até 20 anos, para as benfeitorias úteis e necessárias.
+A confiscatória é exclusiva da União, sem indenização ao proprietário, e admite tredestinação do bem para outro fim público, como ocorre na desapropriação comum.

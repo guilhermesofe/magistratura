@@ -1,0 +1,290 @@
+@1-2
+enquadram-se como práticas reiteradas; por isso, são normas complementares mesmo sem lei que lhes atribua eficácia normativa (art. 100, III).
+não se enquadram como práticas reiteradas; mesmo assim, têm eficácia normativa própria, que dispensa previsão em lei (art. 100, II).
+não se enquadram como práticas reiteradas, mas revogam os atos normativos da Receita que sejam com elas incompatíveis (art. 100, I).
+são normas complementares desde a publicação e, uma vez reiteradas, vinculam o contribuinte, a Receita e o próprio Judiciário (art. 100).
+@1-3
+analogia, princípios gerais de direito público, princípios gerais de direito tributário e equidade.
+equidade, analogia, princípios gerais de direito tributário e princípios gerais de direito público.
+analogia, costumes, princípios gerais de direito tributário e princípios gerais de direito público.
+princípios gerais de direito tributário, princípios gerais de direito público, analogia e equidade.
+@1-4
+suspensão ou extinção do crédito, outorga de isenção e dispensa de obrigações principais.
+suspensão ou exclusão do crédito, definição de penalidades e fixação de competência.
+extinção do crédito, definição do fato gerador e dispensa de obrigações acessórias.
+exclusão do crédito, majoração de alíquotas e criação de obrigações acessórias.
+@1-5
+deve ser estendida pelo Judiciário aos trabalhadores em atividade, sob pena de ofensa à isonomia e à dignidade.
+não pode ser estendida aos trabalhadores em atividade e só vale se a doença for anterior à aposentadoria.
+é inconstitucional, por criar privilégio sem fundamento na capacidade contributiva de quem recebe os proventos.
+alcança todos os rendimentos do doente, inclusive os do trabalho em atividade, por interpretação da finalidade.
+@1-6
+Pelo simples fato da inobservância, converte-se em principal relativamente ao próprio tributo devido.
+Segue a principal: o contribuinte isento fica dispensado de emitir nota fiscal e de guardar livros.
+Só pode ser criada por lei em sentido estrito, pois sua inobservância gera penalidade pecuniária.
+Não alcança os Estados e Municípios, protegidos pela imunidade recíproca do art. 150, VI, da CF.
+@1-7
+não pode passar de 20% do tributo ou crédito vinculado, ou 30% com agravantes; sem tributo vinculado, 60% do valor da operação (100% com agravantes).
+não pode passar de 100% do tributo ou crédito vinculado, com ou sem agravantes; sem tributo vinculado, 50% do valor da operação (75% com agravantes).
+não pode passar de 60% do tributo ou crédito vinculado, ou 100% com agravantes; os mesmos limites valem para as multas aduaneiras.
+não se sujeita a limite fixo, pois não há tributo na base; cabe ao juiz verificar o confisco caso a caso, conforme o valor da operação e as agravantes.
+@1-8
+na condição suspensiva, desde a prática do ato ou a celebração do negócio; na resolutória, desde o implemento da condição.
+tanto na condição suspensiva quanto na resolutória, desde o implemento da condição, pois antes dele não há fato gerador.
+tanto na condição suspensiva quanto na resolutória, desde a prática do ato ou a celebração do negócio jurídico.
+na condição suspensiva, desde o registro do ato em cartório; na resolutória, desde a notificação do lançamento.
+@1-9
+É constitucional (ADI 2446) e autoaplicável: a desconsideração independe de lei que fixe o procedimento (STJ, Info 888).
+É inconstitucional (ADI 2446), por permitir a cobrança de tributo por analogia e violar a legalidade tributária estrita.
+É constitucional (ADI 2446) e veda também a elisão, isto é, o planejamento tributário lícito com propósito negocial.
+É constitucional (ADI 2446), mas a desconsideração depende de lei complementar que fixe o procedimento (STJ, Info 888).
+@1-10
+A competência tributária (instituir) é delegável; a capacidade ativa é indelegável.
+A capacidade tributária ativa pode ser delegada a pessoa física, sem lei específica.
+A capacidade tributária passiva depende da capacidade civil da pessoa natural.
+O ente desmembrado só cobra tributos depois de criar a sua própria legislação.
+@1-11
+são iguais ou superiores a R$ 15 milhões, seja qual for o patrimônio conhecido do devedor no período.
+são iguais ou superiores a R$ 1 milhão e superiores a 50% do patrimônio conhecido do devedor.
+são iguais ou superiores a R$ 15 milhões e superiores a 100% do faturamento anual do devedor.
+são superiores a 100% do patrimônio conhecido do devedor, qualquer que seja o valor em reais.
+@2-1
+é inconstitucional, ainda que haja critérios objetivos, processo administrativo e defesa, pois constitui sanção política (Súmulas 70, 323 e 547).
+é constitucional e dispensa processo administrativo e defesa prévia, pois a reiteração da inadimplência já demonstra a vantagem concorrencial.
+é inconstitucional, por tratar de matéria reservada à lei complementar federal, única que pode definir o devedor contumaz dos tributos estaduais.
+é constitucional só para os tributos federais, pois os Estados não podem restringir a livre iniciativa de quem se vale da inadimplência reiterada.
+@2-2
+O locatário que assumiu o IPTU no contrato torna-se contribuinte e pode repetir o indébito (Súmula 614 do STJ).
+O locatário tem legitimidade para discutir o IPTU, por ser possuidor a qualquer título (art. 34 do CTN).
+As convenções particulares alteram o sujeito passivo perante o Fisco, desde que levadas a registro público.
+O acordo de alimentos registrado em juízo pode transferir à alimentada a dedução da pensão no IR.
+@2-4
+A regra é a eleição pelo sujeito passivo; a autoridade não pode recusá-la, ainda que dificulte a arrecadação ou a fiscalização.
+A regra é a fixação pela autoridade; o sujeito passivo só pode elegê-lo se provar que isso facilita a arrecadação.
+A regra é a eleição pelo sujeito passivo; por isso, o IPVA pode ser pago ao Estado de licenciamento, diverso do domicílio.
+A regra é a eleição por estabelecimento; por isso, a filial obtém certidão negativa mesmo com débito em nome da matriz.
+@2-5
+basta para incluir o sócio no polo passivo, pois faz presumir a dissolução irregular (Súmula 435 do STJ).
+não basta para incluir o sócio-gerente, mas gera a solidariedade dos demais sócios pelas dívidas da filial.
+não basta para incluir o sócio no polo passivo, mas extingue a execução fiscal movida contra a filial.
+basta para incluir o sócio no polo passivo, desde que a filial fechada tenha CNPJ próprio e débito inscrito.
+@2-6
+O responsável não precisa estar vinculado ao fato gerador (art. 128), mas as normas gerais sobre o tema exigem lei complementar (RE 562.276).
+O responsável deve estar vinculado ao fato gerador (art. 128), e a lei ordinária de cada ente pode criar novas normas gerais sobre o tema.
+Na responsabilidade por substituição, o débito nasce em nome do contribuinte e se desloca ao responsável por fato novo, como a sucessão.
+Na responsabilidade por transferência, o débito já nasce em nome do responsável, por força da lei, antes mesmo do fato gerador.
+@2-7
+passam ao arrematante, se o edital o previr de modo expresso; é válida a cláusula que lhe atribui a responsabilidade (Tema 1134/STJ).
+sub-rogam-se no preço só até a metade; pelo restante responde o arrematante, ainda que o edital não o preveja (Tema 1134/STJ).
+acompanham o bem, por terem natureza propter rem; o arrematante responde por eles, mas pode cobrá-los do executado em regresso.
+extinguem-se com a expedição da carta de arrematação, ficando o Fisco impedido de cobrá-los do executado ou de receber do preço.
+@2-8
+até a abertura da sucessão, sem limitação ao quinhão, ao legado ou à meação.
+até a data da partilha ou adjudicação, sem limitação ao valor recebido por cada um.
+só pelos lançados antes do óbito, limitada ao quinhão, ao legado ou à meação.
+de modo subsidiário ao espólio e solidário entre si, por toda a dívida deixada.
+@2-9
+cessa a exploração de qualquer atividade, no mesmo ou em outro ramo, de forma definitiva.
+prossegue na exploração ou inicia, em 5 anos, nova atividade, desde que no mesmo ramo.
+vende o estabelecimento em alienação judicial, no processo de falência, a terceiro estranho.
+prossegue na exploração ou inicia, em 6 meses, nova atividade, desde que em ramo diverso.
+@2-10
+Como diz o texto 'solidariamente', o art. 134 traz responsabilidade solidária e alcança todas as penalidades, até as punitivas.
+O art. 135 alcança o sócio-gerente pelo mero inadimplemento do tributo, sem exigir excesso de poderes ou infração de lei.
+O art. 135 alcança todos os sócios, com ou sem poder de gestão, se houver ato praticado com infração de lei ou contrato.
+O art. 135 não alcança a dissolução irregular da empresa, que não autoriza redirecionar a execução ao sócio-gerente.
+@3-1
+em regra, é necessário o incidente de desconsideração, por se tratar de responsabilidade de terceiro; ele só é dispensável para atingir outra empresa do grupo econômico que não consta da CDA nem se enquadra nos arts. 134 e 135.
+o incidente de desconsideração é incompatível com a execução fiscal, mesmo para atingir outra empresa do grupo econômico que não consta da CDA; a defesa se faz só por embargos, depois de garantido o juízo.
+em regra, é dispensável o incidente, por se tratar de responsabilidade legal; ele também é dispensável para atingir outra empresa, bastando que pertença ao mesmo grupo econômico, ainda que não conste da CDA.
+em regra, é dispensável o incidente, por se tratar de responsabilidade legal; exige-se, porém, prévia condenação do sócio-gerente por crime contra a ordem tributária, ou ao menos o recebimento da denúncia.
+@3-2
+o sócio ou terceiro com poderes de administração na data do fato gerador, ainda que tenha saído regularmente da empresa antes da dissolução irregular.
+só o sócio com poderes de administração nas duas datas: na do fato gerador e naquela em que configurada ou presumida a dissolução irregular da empresa.
+qualquer sócio que integre o quadro social na data em que configurada ou presumida a dissolução irregular, ainda que nunca tenha exercido a gestão.
+o sócio ou terceiro com poderes de administração na data em que inscrita a dívida ativa, ainda que não fosse gestor no fato gerador nem na dissolução.
+@3-3
+constitucional, pois o Estado tem competência concorrente para legislar sobre direito tributário (art. 24, I, da CF).
+formalmente inconstitucional, por invadir a competência da União para regular as profissões (art. 22, XVI, da CF).
+constitucional, desde que a lei exija dolo ou fraude do profissional e se limite aos tributos do próprio Estado.
+materialmente inconstitucional só quanto ao advogado, por violar a inviolabilidade profissional (art. 133 da CF).
+@3-4
+Salvo disposição de lei em contrário, depende da intenção do agente, mas não da efetividade, natureza e extensão dos efeitos do ato (art. 136).
+Salvo disposição de lei em contrário, independe da intenção do agente, mas exige efetivo prejuízo ao Fisco, provado no auto de infração (art. 136).
+Salvo disposição de lei em contrário, é subjetiva, como na esfera penal: sem dolo ou culpa provados, não se aplica a multa (art. 136).
+É objetiva em termos absolutos: a boa-fé do comerciante não é considerada nem para aproveitar o crédito de ICMS de nota inidônea.
+@3-5
+Exclui só a multa punitiva, mantida a moratória, se acompanhada do pagamento do tributo e dos juros, antes de qualquer procedimento fiscal.
+Exclui as multas moratória e punitiva, se acompanhada do pagamento do tributo ou do pedido de parcelamento, antes de procedimento fiscal.
+Exclui as multas moratória e punitiva, inclusive no atraso da entrega de declarações, se houver pagamento antes de procedimento fiscal.
+Exclui as multas moratória e punitiva no tributo por homologação declarado e pago com atraso, antes de qualquer procedimento fiscal.
+@3-6
+se a base de cálculo efetiva for inferior à presumida, não há restituição, pois a presunção é absoluta (ADI 1851).
+a restituição só é devida se o fato gerador presumido não ocorrer, e não pela mera diferença da base de cálculo.
+é inconstitucional, por exigir o tributo antes do fato gerador e transferir a terceiro o dever de recolhê-lo.
+a do ICMS pode ser instituída por lei ordinária estadual, dispensada lei complementar federal (Tema 456).
+@3-7
+A apropriação indébita previdenciária (art. 168-A, §1º, I, CP) é delito formal e se consuma com o vencimento, antes da constituição definitiva do crédito.
+O crime material do art. 1º, I a IV, da Lei 8.137/90 tipifica-se antes do lançamento definitivo, bastando a lavratura do auto de infração pelo Fisco.
+A discussão judicial sobre o lançamento impede a abertura e o andamento do inquérito policial, até que transite em julgado a decisão cível sobre o crédito.
+A apropriação indébita previdenciária (art. 168-A do CP) e a sonegação previdenciária (art. 337-A) admitem continuidade delitiva entre si (Tema 1353/STJ).
+@3-8
+impede o lançamento, que só pode ser feito depois de cassada a liminar; em compensação, interrompe o prazo de decadência em favor do Fisco.
+não impede o lançamento, mas interrompe o prazo decadencial, que volta a correr por inteiro com o trânsito em julgado da decisão final.
+impede o lançamento e os atos de cobrança, devendo a Fazenda aguardar o trânsito em julgado para só então constituir o crédito tributário.
+não impede o lançamento nem os atos de cobrança, como a inscrição e a execução, mas afasta a penhora de bens até a sentença do processo.
+@3-9
+A mudança de critério jurídico aplica-se, para o mesmo sujeito passivo, também a fatos geradores já ocorridos, enquanto não decaído o direito do Fisco.
+O lançamento rege-se pela lei vigente na data em que é feito, ainda que o fato gerador tenha ocorrido sob a vigência de lei depois modificada ou revogada.
+O valor em moeda estrangeira converte-se pelo câmbio do dia do lançamento, salvo se a lei fixar outra data; o erro de fato não autoriza a revisão.
+O lançamento regularmente notificado ao sujeito passivo é imutável: nem a impugnação nem o recurso de ofício permitem alterá-lo, só a ação judicial.
+@3-10
+No IPTU, a notificação se dá pelo envio do carnê, e cabe ao Fisco provar que o contribuinte o recebeu.
+No arbitramento, técnica que dispensa contraditório, o Fisco fixa a base de cálculo como penalidade.
+No ICMS, a pauta fiscal equivale ao arbitramento e é meio legal de fixar a base de cálculo do imposto.
+Nas anuidades de conselhos profissionais, o lançamento é por homologação, com pagamento antecipado.
+@4-1
+é inconstitucional, pois é sanção política que impede a atividade econômica, ainda que haja processo com contraditório.
+é constitucional, e a qualificação como devedor contumaz gera falência automática, sem necessidade de pedido da Fazenda.
+é inconstitucional, pois viola a inafastabilidade da jurisdição ao vedar o acesso do devedor ao juízo da recuperação.
+é constitucional, pois é restrição legítima e proporcional, que dispensa prévio processo administrativo com contraditório.
+@4-2
+A entrega de declaração reconhecendo débito não constitui o crédito, que depende de lançamento de ofício; até lá, é ilegítima a recusa de certidão negativa (Súmulas 436 e 446).
+O pagamento antecipado pelo contribuinte extingue o crédito de modo definitivo, sem condição, cabendo ao Fisco apenas conferir as declarações dentro do prazo de 5 anos.
+A declaração retificadora não pode ser entregue durante a fiscalização, pois o início do procedimento já equivale ao lançamento e retira a espontaneidade do contribuinte.
+A entrega de declaração reconhecendo débito constitui o crédito, mas, declarado e não pago, o contribuinte ainda tem direito à certidão negativa até a inscrição em dívida ativa.
+@4-3
+o auto de infração, a confissão para parcelamento, o pedido de restituição e a propositura de ação anulatória do débito.
+a sentença judicial, o pedido de restituição, a consulta tempestiva e o depósito judicial em tributo lançado de ofício.
+a declaração de compensação, a DCTF, a impugnação administrativa e a simples propositura de ação declaratória negativa.
+a notícia-crime, a representação fiscal, a inscrição em dívida ativa e o protesto da certidão emitida pela Fazenda Pública.
+@4-4
+é constitucional ainda quando aplicada pela mera negativa de homologação, sem má-fé, falsidade, dolo ou fraude (ADI 4.905 e Tema 736).
+é inconstitucional em qualquer caso, inclusive quando provada a má-fé, a falsidade, o dolo ou a fraude (ADI 4.905 e Tema 736).
+é constitucional quando prevista em instrução normativa da Receita, no limite de 50% do débito não homologado (ADI 4.905 e Tema 736).
+é inconstitucional só para os tributos estaduais, pois na esfera federal a compensação é favor fiscal condicionado (ADI 4.905).
+@4-5
+Com dolo, fraude ou simulação, o prazo conta do fato gerador; com pagamento parcial, conta na forma do art. 173, I.
+Com dolo, fraude ou simulação, não corre prazo de decadência; com pagamento parcial, o prazo conta do fato gerador.
+Com ou sem dolo, fraude ou simulação, o prazo conta do fato gerador; expirado, já não há homologação tácita.
+Com dolo, fraude ou simulação, o prazo passa a ser de 10 anos; com pagamento parcial, de 5 anos do fato gerador.
+@4-7
+Permite certidão positiva com efeito de negativa (art. 206) e suspende o registro no Cadin, com dispensa das obrigações acessórias.
+Permite só certidão positiva, sem efeito de negativa (art. 206), e mantém o registro no Cadin; as obrigações acessórias continuam.
+Permite certidão positiva com efeito de negativa (art. 206), mas a impugnação administrativa que a gera depende de caução prévia.
+Permite certidão negativa plena, pois impede o lançamento e extingue o crédito até a decisão; as obrigações acessórias continuam.
+@4-8
+A concedida em caráter individual gera direito adquirido e não pode mais ser revogada.
+A lei que a concede abrange, em regra, os créditos ainda não lançados nem iniciados.
+A lei pode estendê-la, sem previsão expressa, aos casos de dolo, fraude ou simulação.
+A lei federal pode concedê-la ou dar isenção de tributo estadual, em qualquer caso.
+@4-9
+cobra-se o crédito com juros e penalidade, e o tempo entre a concessão e a revogação conta para a prescrição.
+cobra-se o crédito com juros, sem penalidade, e o tempo entre a concessão e a revogação não conta para a prescrição.
+cobra-se o crédito com penalidade, sem juros, e a revogação só pode ocorrer antes de consumada a prescrição.
+cobra-se só a penalidade, pois o crédito fica remitido, e o tempo entre a concessão e a revogação não é contado.
+@4-10
+É faculdade do contribuinte; se vencido, o depósito é convertido em renda e o crédito se extingue; pode ser feito em títulos ou bens de valor equivalente.
+É requisito para ajuizar ação contra o crédito; se vencido o contribuinte, o depósito é convertido em renda; deve ser integral e em dinheiro (Súmula 112).
+É faculdade do contribuinte; extinto o processo sem resolução do mérito, ele levanta o valor, seja qual for a causa da extinção; deve ser em dinheiro.
+É faculdade do contribuinte; a penhora de bens e a caução real equivalem ao depósito e produzem o mesmo efeito, desde que integrais (Súmula 112).
+@4-11
+Impugnação, recurso voluntário e recurso especial: 30 dias; embargos: 5 dias; prazos corridos, suspensos de 20/12 a 20/1.
+Impugnação, recurso voluntário e recurso especial: 20 dias; a ação judicial com o mesmo objeto não afeta o recurso administrativo.
+Impugnação e recursos: 20 dias úteis; no lançamento para prevenir a decadência, sob liminar anterior, cabe multa de ofício.
+Impugnação e recursos: 20 dias úteis; revogada a liminar, a prescrição só volta a correr após o trânsito em julgado da ação.
+@5-1
+O pedido de parcelamento só interrompe a prescrição se deferido pelo Fisco (Súmula 653).
+O parcelamento, em regra, exclui os juros e as multas do débito confessado (art. 155-A).
+O parcelamento pode ser concedido por decisão judicial, ainda que não haja lei do ente.
+O parcelamento segue regras próprias, sem aplicação subsidiária das normas da moratória.
+@5-2
+aplicam-se as leis gerais de parcelamento do ente, com prazo que pode ser inferior ao da lei federal específica.
+o juiz da recuperação fixa o prazo e o número de parcelas, ouvida a Fazenda, conforme o plano aprovado.
+aplicam-se as regras do Código Civil sobre pagamento em quotas, com o prazo definido no plano de recuperação.
+o crédito tributário fica suspenso, sem parcelamento nem cobrança, até que o ente edite a sua lei específica.
+@5-3
+o bloqueio é levantado, pois o parcelamento suspende a exigibilidade e desfaz as constrições anteriores (menor onerosidade).
+o bloqueio é mantido até o pagamento da 1ª parcela; depois dela, o valor é devolvido ao executado, sem outra garantia.
+o bloqueio é mantido, vedada a substituição por fiança ou seguro, ainda que o executado prove a necessidade do dinheiro.
+a execução é extinta, pois o parcelamento equivale à novação da dívida, e o valor bloqueado abate as últimas parcelas.
+@5-4
+Excluir o contribuinte do Refis dispensa intimação prévia (Tema 668/STF); basta a notificação posterior pelo Diário Oficial ou pela Internet (Súmula 355).
+Excluir o contribuinte do Refis exige intimação prévia e sempre pessoal (Tema 668/STF); não vale a notificação pelo Diário Oficial ou pela Internet.
+Suspender a exigibilidade pelo Refis independe de homologação; nos débitos acima de R$ 500 mil, basta a homologação tácita do pedido (Súmula 437).
+Provar a adesão ao parcelamento exige o termo assinado; as telas dos sistemas da Fazenda, por serem unilaterais, não servem de prova (Tema 527/STJ).
+@5-6
+podem ser criadas por lei ordinária de cada ente, no exercício de sua autonomia; por isso, são constitucionais a lei distrital de dação de bens móveis e a lei estadual de 'decadência' no julgamento administrativo.
+só podem ser criadas por lei complementar federal (art. 146, III, b); mas a lei distrital de dação de bens móveis é constitucional, porque apenas regulamenta forma de pagamento já prevista no CTN.
+só podem ser criadas por lei complementar de cada ente (art. 146, III, b); a lei estadual de 'decadência' por demora no julgamento administrativo é constitucional, desde que siga esse rito.
+podem ser criadas por convênio do Confaz, no caso do ICMS, ou por lei ordinária, nos demais tributos, segundo a ADI 2.405, entendimento que o STF mantém para as leis distritais e estaduais.
+@5-7
+Sem prazo fixado, o vencimento ocorre 30 dias após a notificação do lançamento; a alteração do prazo de recolhimento sujeita-se à anterioridade (SV 50).
+Sem prazo fixado, o vencimento ocorre na data da notificação do lançamento; a alteração do prazo de recolhimento não se sujeita à anterioridade (SV 50).
+Paga a última parcela do tributo, presumem-se quitadas as anteriores, como no art. 322 do CC; a mesma regra vale para os créditos de outros exercícios.
+Na pendência de consulta apresentada no prazo, correm os juros de mora, embora fique suspensa a aplicação de penalidade ao contribuinte que consultou.
+@5-8
+débitos de responsabilidade antes dos próprios; impostos, taxas e contribuições de melhoria; ordem crescente da prescrição; ordem decrescente dos montantes.
+débitos próprios antes dos de responsabilidade; contribuições de melhoria, taxas e impostos; ordem decrescente da prescrição; ordem crescente dos montantes.
+débitos próprios antes dos de responsabilidade; impostos, taxas e contribuições de melhoria; ordem crescente da prescrição; ordem decrescente dos montantes.
+primeiro os juros e depois o capital, em cada débito (art. 354 do CC); em seguida, ordem crescente da prescrição e ordem decrescente dos montantes.
+@5-9
+Exige prova do erro ou prévio protesto; nos tributos indiretos, dispensa a prova de ter assumido o encargo, que se presume (art. 166; Súmula 546/STF).
+Independe de prévio protesto; nos tributos indiretos, cabe em regra ao contribuinte de fato, que suportou o encargo (art. 166; Súmula 546/STF).
+Independe de prévio protesto; não cabe, porém, se o crédito pago já estava prescrito, pois nesse caso a obrigação natural impede a devolução do valor.
+Independe de prévio protesto; o locatário que pagou o IPTU por força do contrato pode pedi-la, se provar que assumiu o encargo (Súmula 614/STJ).
+@5-10
+a legitimidade passiva é das entidades destinatárias, em litisconsórcio necessário com a União, pois recebem o produto (Súmula 666/STJ).
+a legitimidade passiva é só das entidades destinatárias, pois a União apenas arrecada e repassa o valor recolhido (Súmula 666/STJ).
+a legitimidade passiva segue a capacidade ativa, e a competência é da Justiça do Trabalho, por se tratar de folha de salários.
+a legitimidade passiva segue a capacidade ativa, e o indébito só pode ser recebido por precatório, vedada a compensação (Súmula 461).
+@6-1
+A correção monetária e os juros de mora correm desde o pagamento indevido, por se tratar de ilícito do Fisco (Súmulas 162 e 188).
+A correção monetária corre desde o trânsito em julgado (Súmula 162) e os juros de mora desde o pagamento indevido (Súmula 188).
+A correção monetária corre desde o pagamento indevido (Súmula 162) e os juros de mora desde a citação da Fazenda (Súmula 188).
+A correção pela SELIC corre desde o pagamento indevido e cumula-se com juros de mora de 1% ao mês, desde o trânsito em julgado.
+@6-3
+A ação ainda cabia: o prazo é de 5 anos (art. 168), e a lei ordinária não pode reduzi-lo nem ampliá-lo.
+A ação ainda cabia: o prazo é de 3 anos, pois a lei ordinária federal pode alterá-lo no imposto de renda.
+A ação já estava prescrita: o prazo é de 2 anos (art. 169), mas a lei ordinária pode alterá-lo se respeitar a anterioridade.
+A ação ainda cabia: o prazo é de 2 anos (art. 169), contado do 1º dia do exercício seguinte à negativa.
+@6-4
+Exige lei específica do ente e só admite crédito já vencido do contribuinte, tal como o art. 368 do CC.
+Independe de lei específica, pois o art. 170 do CTN é autoaplicável e confere direito subjetivo.
+Exige lei específica do ente e se consuma com a liminar que a autoriza, a qual extingue o crédito.
+Exige lei específica do ente e segue o art. 354 do CC: abatem-se primeiro os juros, depois o capital.
+@6-5
+O MS é adequado para CONVALIDAR a compensação já realizada (Súmula 213), mas não para DECLARAR o direito à compensação (Súmula 460).
+O MS é adequado tanto para DECLARAR o direito à compensação (Súmula 213) quanto para CONVALIDAR a compensação já feita (Súmula 460).
+O MS não é adequado em matéria de compensação, seja para DECLARAR o direito, seja para CONVALIDAR a já realizada (Súmulas 213 e 460).
+O MS é adequado para DECLARAR o direito à compensação (Súmula 213), mas o juiz não pode exigir caução para a liminar (ADI 4296).
+@6-6
+O pedido administrativo de compensação ou de restituição interrompe a prescrição da ação de repetição (Súmula 625).
+O pedido administrativo de compensação ou de restituição suspende a prescrição até a decisão final (Súmula 625).
+O limite mensal para compensar créditos judiciais acima de R$ 10 milhões é inconstitucional (ADI 7.587 e ADI 7.609).
+A compensação de ofício pelo Fisco é vedada, pois só o contribuinte pode propô-la, por meio da DCOMP (Lei 9.430).
+@6-7
+Exige lei do ente competente e dispensa o litígio: pode ser preventiva, com concessões mútuas que evitam a disputa.
+Exige lei do ente competente e litígio, e, no silêncio dela, a Fazenda pode cobrar honorários (art. 90 do CPC).
+Dispensa lei do ente, como no art. 840 do CC, mas exige litígio e concessões mútuas que terminam a disputa.
+Exige lei do ente competente e litígio, e caracteriza renúncia de receita para os fins do art. 14 da LRF.
+@6-8
+Exige lei específica (art. 150, §6º, da CF), que pode delegar os requisitos a decreto, e estimativa de impacto; pode abranger tributo e/ou multa.
+Exige lei específica (art. 150, §6º, da CF), estimativa de impacto (art. 113 do ADCT e art. 14 da LRF) e só abrange a multa, como a anistia.
+Exige lei específica (art. 150, §6º, da CF), estimativa de impacto e, uma vez deferida por despacho, gera direito adquirido ao beneficiado.
+Exige lei específica (art. 150, §6º, da CF) e estimativa de impacto; é causa de exclusão do crédito, ao lado da isenção e da anistia.
+@6-9
+O art. 108, §2º, dirige-se ao legislador, que não pode dispensar tributo; o art. 172, IV, ao aplicador (fisco e juiz), que pode remitir por equidade no caso.
+O art. 108, §2º, por ser regra geral de integração, foi revogado pelo art. 172, IV, regra especial e posterior, que autoriza o juiz a remitir por equidade.
+O art. 108, §2º, e o art. 172, IV, dirigem-se ambos ao juiz: o primeiro vale para os impostos, e o segundo, para as taxas e contribuições de melhoria.
+O art. 108, §2º, trata do tributo devido, e o art. 172, IV, trata só da multa; por isso, a equidade nunca serve de hipótese para remissão do tributo.
+@6-10
+Prescreve o direito de LANÇAR; decai o direito de COBRAR. A regra geral conta 5 anos do 1º dia do exercício seguinte (art. 173, I), e a medida preparatória notificada só ANTECIPA essa contagem.
+Decai o direito de LANÇAR; prescreve o direito de COBRAR. A regra geral conta 5 anos do 1º dia do exercício seguinte (art. 173, I), e a anulação por vício material reabre o prazo (art. 173, II).
+Decai o direito de LANÇAR; prescreve o direito de COBRAR. A regra geral conta 5 anos do 1º dia do exercício seguinte (art. 173, I), mas a confissão em parcelamento reaviva o crédito já decaído.
+Decai o direito de LANÇAR; prescreve o direito de COBRAR. A regra geral conta 5 anos do 1º dia do exercício seguinte (art. 173, I), e a lei ordinária pode ampliar o prazo das contribuições.
+@6-11
+prazo prescricional de 5 anos do fato gerador (art. 150, §4º; novo §6º).
+prazo decadencial de 5 anos do 1º dia do exercício seguinte (art. 173, I).
+prazo prescricional de 5 anos da constituição definitiva (art. 174).
+prazo decadencial de 5 anos da data da entrega da declaração do IPI.

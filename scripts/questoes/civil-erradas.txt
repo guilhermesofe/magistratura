@@ -1,0 +1,305 @@
+@1-1
+A responsabilidade objetiva funda-se no dano e é a regra no Código Civil; a subjetiva funda-se na culpa e é excepcional.
+A responsabilidade contratual decorre da violação de dever geral de cuidado; a aquiliana, da violação de cláusula do contrato.
+A pretensão contratual e a extracontratual prescrevem ambas em 3 anos, segundo o STJ, pois o art. 206 não as distingue.
+A demora da vítima em ajuizar a ação reduz o valor do dano moral, pela teoria da prescrição gradual, aceita pelo STJ.
+@1-2
+negligência é assumir risco desnecessário (ação); imprudência é falta de cuidado necessário (omissão); imperícia é falha técnica de quem tem habilitação.
+negligência é falta de cuidado necessário (omissão); imprudência é assumir risco desnecessário (ação); imperícia é o ato de quem não tem habilitação alguma.
+negligência é falta de cuidado necessário (omissão); imprudência é a intenção de causar o dano (ação); imperícia é falha técnica de quem tem habilitação.
+negligência, imprudência e imperícia são formas de culpa em sentido estrito, que também engloba o dolo, por ser o gênero de que todas são espécies.
+@1-3
+Não há dever de indenizar, pois o ato em estado de necessidade é lícito (art. 188, II), cabendo ao fazendeiro cobrar do Estado.
+Há dever de indenizar, pois o ato em estado de necessidade é ilícito (art. 929), sem regresso contra quem causou o perigo.
+Há dever de indenizar só se provado o dolo do motorista (art. 929), com regresso contra o terceiro que causou o perigo (art. 930).
+Há dever de indenizar pela metade, pois se presume a culpa concorrente do fazendeiro (art. 945), sem regresso contra terceiro.
+@1-4
+Exige chance séria e real, e a indenização equivale ao valor total da vantagem perdida, como no caso do 'Show do Milhão'.
+Basta a mera expectativa de ganho, e a indenização segue juízo de probabilidade, como deixar de apostar na loteria.
+Exige chance séria e real, e o STJ não a admite na seara médica, por envolver obrigação de meio, e não de resultado.
+Exige chance séria e real, e não se aplica a advogados, pois o êxito da causa depende só da decisão do juiz do processo.
+@1-5
+só a função compensatória, vedado o caráter punitivo (art. 944).
+só a função punitiva, na forma plena dos 'punitive damages'.
+as funções preventiva e punitiva, sem nenhum fim compensatório.
+só a função preventiva, por ser a dor da vítima irreparável.
+@2-1
+Dano material e moral do mesmo fato são cumuláveis (Súmula 37), mas o estético é absorvido pelo moral (Súmula 387); a pessoa jurídica pode sofrer dano moral (Súmula 227).
+Dano material e moral do mesmo fato são cumuláveis (Súmula 37), assim como o estético e o moral (Súmula 387); a pessoa jurídica não pode sofrer dano moral (Súmula 227).
+Dano material e moral do mesmo fato são cumuláveis (Súmula 37), e a pessoa jurídica é titular de direitos da personalidade, como afirma o Enunciado 286 do CJF.
+Dano material e moral do mesmo fato são cumuláveis (Súmula 37); o estético, ofensa grave no plano psíquico, cumula-se com o moral, que recai sobre o corpo (Súmula 387).
+@2-2
+ofende o projeto de vida ou a vida de relações e é presumido na prestação habitual de horas extras, dispensada outra prova.
+ofende o projeto de vida ou a vida de relações e exige prova do efetivo prejuízo; por isso, restringe-se à esfera trabalhista.
+ofende o tempo útil do consumidor, gasto para resolver problema criado pelo fornecedor; é sinônimo de dano temporal.
+ofende o projeto de vida ou a vida de relações, mas não é admitido no Brasil, por falta de previsão no Código Civil.
+@2-3
+é dano autônomo, cumulável com o moral, e sua aplicação a relações não consumeristas exige cautela, para não virar fonte de renda.
+é tratado como dano moral e aplica-se a qualquer relação civil, sem cautela especial, pois o tempo tem valor jurídico próprio.
+é tratado como dano existencial, pois afeta o projeto de vida, e só se aplica se provado o prejuízo às relações pessoais da vítima.
+é tratado como dano material, na forma de lucros cessantes, calculado pelas horas de trabalho que a vítima perdeu com o problema.
+@2-5
+A pensão, segundo a jurisprudência, é de 2/3 da renda da vítima e, para filhos, vai em regra até os 24 anos; cabe prisão civil por esses alimentos.
+A pensão, segundo a jurisprudência, é de 1/3 da renda da vítima e, para filhos, vai em regra até os 18 anos; não cabe prisão civil por esses alimentos.
+A pensão, segundo a jurisprudência, é de 2/3 da renda da vítima e vitalícia para os filhos; não cabe prisão civil por esses alimentos.
+A indenização limita-se ao rol taxativo do art. 948, com pensão de 2/3 da renda da vítima; não alcança dano moral nem despesa com o luto da família.
+@2-6
+não podem ajuizá-la, por ser direito personalíssimo, que se extingue com a morte.
+podem prosseguir na ação já proposta, mas não ajuizá-la (Súmula 642; art. 943).
+podem ajuizá-la só quanto ao dano material, único que integra a herança (art. 943).
+podem ajuizá-la, se a vítima tiver deixado autorização expressa em testamento.
+@2-7
+A indenização mede-se pela extensão do dano; a excessiva desproporção entre culpa e dano autoriza majorar ou reduzir, por equidade.
+A indenização mede-se pelo grau de culpa do ofensor; a excessiva desproporção entre culpa e dano autoriza o juiz a reduzi-la.
+A indenização mede-se pela extensão do dano; a excessiva desproporção entre culpa e dano só autoriza reduzir se houver dolo do agente.
+A indenização mede-se pela extensão do dano e não admite redução por equidade, em respeito ao princípio da reparação integral.
+@2-8
+Causalidade adequada e danos diretos e imediatos; pela equivalência das condições, não responde.
+Equivalência das condições e causalidade adequada; pelos danos diretos e imediatos, não responde.
+Causalidade adequada, pois o resultado era previsível; pelas outras duas teorias, não responde.
+Nenhuma das três, pois a fraqueza óssea preexistente rompe o nexo causal em qualquer delas.
+@2-9
+Tanto o fortuito interno quanto o externo excluem o nexo; por isso, banco não responde por fraudes de terceiros em operações bancárias.
+Só o fortuito externo exclui o nexo; o infarto do motorista de ônibus é exemplo dele, e afasta a responsabilidade da empresa.
+Só o fortuito externo exclui o nexo; a culpa concorrente da vítima também o rompe e afasta por inteiro a indenização (art. 945).
+Só o fortuito externo exclui o nexo; pela teoria do corpo neutro, o dono do carro empurrado por outro responde de forma solidária.
+@3-1
+O risco integral não admite excludentes e é a regra do art. 927, parágrafo único, para toda atividade perigosa.
+O risco criado não admite excludentes e aplica-se excepcionalmente, como em danos nucleares e ambientais.
+O risco criado admite excludentes e só alcança as atividades previstas em rol taxativo da lei (art. 927).
+O risco proveito não alcança a locadora de veículos, que não responde pelos danos do locatário (Súmula 492).
+@3-2
+É objetiva indireta: os responsáveis respondem sem culpa própria, e também se dispensa a culpa do causador do dano; o pai que paga não tem regresso contra o filho incapaz.
+É objetiva indireta: os responsáveis respondem sem culpa própria, mas exige-se culpa do causador do dano; o pai que paga tem regresso contra o filho incapaz.
+É subjetiva: os responsáveis respondem por culpa própria presumida (in vigilando ou in eligendo), modelo ainda vigente; o pai que paga não tem regresso contra o filho.
+É subjetiva para os pais, com prova da culpa in vigilando, e objetiva para o empregador; quem paga não tem regresso em nenhum caso contra o causador do dano.
+@3-3
+responde solidariamente com os responsáveis, ainda que eles tenham meios, por indenização integral, que pode privá-lo do necessário.
+responde subsidiariamente, se os responsáveis não tiverem obrigação ou meios, por indenização integral, sem limite no necessário.
+não responde com seu patrimônio, ainda que os responsáveis não tenham obrigação ou meios, por lhe faltar discernimento para o ato.
+responde diretamente, com preferência sobre os responsáveis, por indenização equitativa, limitada ao dano moral sofrido pela vítima.
+@3-5
+Gera responsabilidade subjetiva, com prova da culpa do titular (Enunciado 37); 'sham litigation' é abuso processual.
+Gera responsabilidade objetiva, mas só ocorre se provada a intenção de prejudicar outrem, como nos atos emulativos.
+Gera responsabilidade objetiva; os limites são só a lei e o contrato, sem considerar boa-fé, costumes ou fim social.
+Gera responsabilidade objetiva; reproduzir fato público em trabalho acadêmico, mesmo de boa-fé, é exemplo de abuso.
+@3-6
+falta de provas ou prescrição da pretensão.
+inexistência do fato ou atipicidade penal.
+negativa de autoria ou dúvida razoável.
+perdão judicial ou extinção da punibilidade.
+@3-7
+No carro vendido sem transferência no DETRAN, o antigo dono responde pelo acidente do comprador.
+No carro furtado, o dono responde pelo acidente causado pelo ladrão, por ter a guarda da coisa.
+Na carona gratuita, por mera cortesia, o motorista responde objetivamente pelos danos ao carona.
+No carro emprestado, o STJ entende que só o comodatário responde, pois tem a guarda do veículo.
+@3-8
+Na emancipação voluntária, os pais deixam de responder; o Enunciado 41 continua vigente, e o emancipado responde sozinho, com todo o patrimônio, ainda que haja outros autores (art. 942).
+Na emancipação voluntária, os pais continuam respondendo; o Enunciado 41 foi mantido pelo Enunciado 660, pois o adolescente não pode ser devedor solidário com outros autores (art. 942).
+Na emancipação legal, como a do casamento, os pais continuam respondendo; na voluntária, deixam de responder, pois foram eles que reconheceram a maturidade do filho (Enunciado 41).
+Na emancipação voluntária, os pais continuam respondendo; o emancipado, porém, deixa de estar sujeito às regras do ECA e passa a poder dirigir, por ser plenamente capaz (Enunciado 530).
+@3-9
+paga o dobro do cobrado, ainda que de boa-fé, o que o réu pode pedir na própria defesa (Tema 622), sem reconvenção.
+paga o dobro do cobrado se houver má-fé, o que o réu só pode pedir em reconvenção ou em ação autônoma (Tema 622).
+paga o equivalente do que cobrou e espera o vencimento, com custas em dobro, mesmo de boa-fé (art. 940 do CC).
+paga o dobro do cobrado se houver má-fé, mas fica livre da pena se desistir da ação depois da contestação do réu.
+@4-1
+Os direitos reais são oponíveis erga omnes, têm sequela e preferência e admitem criação por contrato atípico; os obrigacionais são numerus clausus (art. 425).
+Os direitos obrigacionais são oponíveis erga omnes, têm sequela e preferência; os reais são relativos, valem entre as partes e são numerus clausus.
+Os direitos reais são oponíveis erga omnes e numerus clausus; entre eles está a enfiteuse, que ainda pode ser constituída sobre bens particulares.
+Os direitos reais são oponíveis erga omnes e numerus clausus; o direito do promitente comprador não está entre eles, por ter natureza obrigacional.
+@4-2
+O §2º do art. 1.228 (atos emulativos) exige só dano ao vizinho e interpreta-se ampliativamente (Enunciado 49).
+O proprietário tem os poderes de usar, gozar e dispor da coisa, mas não o de reavê-la, que cabe ao possuidor.
+A propriedade do solo abrange o subsolo, com as jazidas, as minas e os potenciais de energia hidráulica.
+A propriedade do solo permite opor-se a qualquer atividade no espaço aéreo, seja qual for a altura dela.
+@4-3
+Exige extensa área, posse ininterrupta e de boa-fé por mais de 5 anos, por considerável número de pessoas, com obras de interesse social e econômico relevante, sem direito a indenização.
+Exige extensa área, posse ininterrupta com animus domini por mais de 10 anos, por considerável número de pessoas, com obras de interesse social relevante, e justa indenização.
+Exige extensa área, posse de boa-fé por mais de 5 anos, por considerável número de pessoas, com obras de interesse social relevante, e indenização paga pelo Estado em qualquer caso.
+Exige extensa área, posse de boa-fé por mais de 5 anos, por considerável número de pessoas, com obras de interesse social relevante, e só pode ser alegada em ação autônoma, não em defesa.
+@4-4
+A desapropriação abrange só imóveis urbanos e dispensa boa-fé e indenização; a usucapião coletiva alcança imóveis urbanos e rurais, exige animus domini, boa-fé e indenização, e área menor que 250 m² por possuidor.
+A desapropriação abrange imóveis urbanos e rurais e exige boa-fé e indenização; a usucapião coletiva é urbana, exige animus domini, boa-fé e indenização, e admite que os possuidores tenham outro imóvel.
+A desapropriação abrange imóveis urbanos e rurais e exige animus domini, sem indenização; a usucapião coletiva é urbana, exige boa-fé e indenização, e área menor que 250 m² por possuidor.
+A desapropriação e a usucapião coletiva são o mesmo instituto: ambas abrangem imóveis urbanos e rurais, exigem boa-fé por mais de 5 anos e geram indenização ao proprietário, paga pelos possuidores.
+@4-5
+torna-se dono após 30 dias sem reclamação e paga ao antigo dono 5% do valor.
+deve devolvê-la e tem direito a recompensa (achádego) não inferior a 50% do valor.
+deve devolvê-la, sem direito a recompensa ou ao reembolso do que gastou com ela.
+pode ficar com ela se, avisada a autoridade, o dono não aparecer em 24 horas.
+@4-6
+Adota-se o sistema francês (o contrato transfere a propriedade); o registro gera presunção relativa, salvo o Registro Torrens (rural) e o registro da sentença de usucapião, de presunção absoluta.
+Adota-se o sistema romano (título + registro); o registro gera presunção absoluta, salvo o Registro Torrens (rural) e o registro da sentença de usucapião, que geram presunção relativa.
+Adota-se o sistema romano (título + registro); o registro gera presunção relativa, e o terceiro de boa-fé conserva o imóvel mesmo depois de cancelado o registro de quem lhe vendeu.
+Adota-se o sistema romano (título + registro); mesmo antes do registro, porém, o comprador já é havido como dono perante terceiros, se provar o pagamento do preço e a posse do imóvel.
+@4-7
+'A', pela data da escritura, que é mais antiga (princípio da prioridade).
+'A', pois o registro retroage à data do contrato (efeito ex tunc).
+Nenhum dos dois: a dupla venda torna nulos os dois títulos (art. 1.246).
+Quem provar que pagou antes o preço, seja qual for a prenotação.
+@4-8
+Instância: o oficial age de ofício, sem depender de pedido do interessado.
+Publicidade: a certidão exige que o interessado informe o motivo do pedido.
+Territorialidade: o título pode ser registrado em qualquer cartório do Estado.
+Legalidade: o oficial registra o título sem conferir se ele segue a matrícula.
+@4-9
+incide ITBI, mas o imóvel chega livre de ônus anteriores, como hipoteca e servidão.
+não incide ITBI, mas o imóvel conserva os ônus anteriores, como hipoteca e servidão.
+não incide ITBI, e o possuidor responde pelas dívidas pessoais do antigo proprietário.
+exige-se a anuência do antigo dono, por ser ele parte na transferência do domínio.
+@5-1
+Não se aplicam à usucapião as causas que obstam, suspendem ou interrompem a prescrição (art. 1.244); por isso, o prazo corre também contra o dono absolutamente incapaz.
+Aplicam-se à usucapião as causas que obstam, suspendem ou interrompem a prescrição (art. 1.244); mas não cabe usucapir bem gravado com cláusula de inalienabilidade.
+Aplicam-se à usucapião as causas que obstam, suspendem ou interrompem a prescrição (art. 1.244); cabe usucapir bem público dominical, por não ter destinação específica.
+Aplicam-se à usucapião as causas que obstam, suspendem ou interrompem a prescrição (art. 1.244); mas não cabe usucapir imóvel inscrito no Registro Torrens, segundo o STJ.
+@5-2
+Prazo de 20 anos, reduzido a 15 se houver moradia habitual ou obras e serviços produtivos; a sentença é declaratória e a usucapião pode ser alegada em defesa (Súmula 237/STF).
+Prazo de 15 anos, com justo título e boa-fé, reduzido a 10 se houver moradia habitual; a sentença é declaratória e a usucapião pode ser alegada em defesa (Súmula 237/STF).
+Prazo de 15 anos, reduzido a 10 se houver moradia habitual ou obras e serviços produtivos; a sentença é constitutiva e a propriedade só se adquire com o seu registro no cartório.
+Prazo de 15 anos, reduzido a 10 se houver moradia habitual ou obras e serviços produtivos; alegada em defesa, dispensa a ação própria para o registro do imóvel (Súmula 237/STF).
+@5-3
+Exige justo título e boa-fé: prazo de 15 anos, ou 10 anos se a aquisição foi onerosa, com registro depois cancelado, e houver moradia ou investimento; o STJ aceita recibo ou compromisso não registrado como justo título.
+Dispensa justo título, mas exige boa-fé: prazo de 10 anos, ou 5 anos se a aquisição foi onerosa e houver moradia ou investimento; o STJ aceita recibo ou compromisso não registrado como prova da boa-fé do possuidor.
+Exige justo título e boa-fé: prazo de 10 anos, ou 5 anos se a aquisição foi onerosa, com registro depois cancelado, e houver moradia ou investimento; para o STJ, o justo título deve estar registrado, não bastando recibo.
+Exige justo título e boa-fé objetiva, provada pelo possuidor, pois o justo título não a faz presumir: prazo de 10 anos, ou 5 anos se a aquisição foi onerosa, com registro depois cancelado, e houver moradia ou investimento.
+@5-4
+O limite de 250 m² refere-se à área construída, e não à do terreno ocupado.
+O instituto não alcança apartamento, por haver fração ideal do solo comum.
+O uso pode ser feito por possuidor direto ou detentor em nome do possuidor.
+O instituto alcança a pessoa jurídica que tenha no imóvel a sua única sede.
+@5-5
+Há usucapião familiar: o abandono do lar por mais de 2 anos basta, qualquer que seja o motivo.
+Não há usucapião familiar, porque o prazo é de 5 anos e Reinaldo ficou apenas 4 no imóvel.
+Não há usucapião familiar, porque o prazo de 2 anos só começa a correr depois do divórcio.
+Há usucapião familiar: a casa-abrigo é moradia nova e confirma que o abandono foi definitivo.
+@5-6
+A successio possessionis (título universal) é facultativa e não cabe na usucapião constitucional; a accessio é obrigatória e cabe na constitucional (Enunciado 317).
+A successio possessionis (título singular) é obrigatória e cabe na usucapião constitucional; a accessio (título universal) é facultativa e não cabe na constitucional.
+A successio possessionis (título universal) é obrigatória, e a accessio (título singular), facultativa; as duas cabem na usucapião constitucional (Enunciado 317).
+A successio possessionis (título universal) é vedada: o herdeiro começa posse nova; só a accessio (título singular) permite somar as posses, e apenas na extraordinária.
+@5-7
+A ex-esposa que exerceu posse exclusiva por mais de 20 anos sobre imóveis não partilhados não pode usucapir a fração do ex-marido, por haver composse.
+O herdeiro que mora no imóvel por mais de 20 anos, com a tolerância dos demais, tem ânimo de dono e pode usucapir as frações dos outros herdeiros.
+O possuidor de lote em loteamento irregular não pode usucapi-lo, ainda que cumpra o prazo, pois a falta de matrícula individual impede a sentença.
+O possuidor só adquire a propriedade com o registro da sentença de usucapião, que é constitutiva e tem efeito a partir da inscrição na matrícula.
+@5-9
+Há acessão comum: o dono do solo fica com a casa, sem indenizar 'A' (art. 1.255, caput).
+Há acessão inversa: 'A' adquire o solo, sem ter de indenizar o dono (art. 1.255, parágrafo único).
+Há acessão inversa, que não depende da boa-fé: bastaria a casa valer mais do que o terreno.
+Há posse de má-fé: 'A' perde a casa, pois devia saber que o vendedor não era o dono do imóvel.
+@6-1
+Ordinária 5 anos (justo título e boa-fé); extraordinária 10 anos.
+Ordinária 2 anos (justo título e boa-fé); extraordinária 5 anos.
+Ordinária 3 anos (sem justo título); extraordinária 5 anos (com ele).
+Ordinária e extraordinária 3 anos, com justo título e boa-fé.
+@6-3
+traditio brevi manu (tradição ficta).
+tradição simbólica (sem ato ficto).
+tradição real (entrega efetiva).
+especificação (aquisição originária).
+@6-4
+Se o valor da obra exceder consideravelmente o da matéria-prima (pintura sobre tela, escultura), a espécie nova é do dono da matéria-prima.
+Se as coisas misturadas puderem ser separadas sem deterioração, passam todas ao dono da principal, que indeniza os demais (art. 1.272).
+Se forem misturadas coisas secas ou sólidas, há confusão; se forem misturados líquidos de donos diversos, há comistão (arts. 1.272 a 1.274).
+Se forem justapostas coisas de donos diversos, como o diamante no anel, há comistão; se misturados sólidos, há adjunção (art. 1.272).
+@6-5
+A renúncia é ato tácito; o abandono é ato unilateral expresso e exige registro na matrícula.
+A renúncia é ato bilateral, que depende de aceitação; o abandono é tácito e exige ânimo.
+O abandono é tácito e se caracteriza pelo simples não uso da coisa pelo proprietário.
+O perecimento da coisa não extingue a propriedade, que se sub-roga no solo restante.
+@6-6
+eventual, particular e pro diviso; se um quiser vender sua fração a estranho, os demais não têm preferência.
+voluntário, universal e pro indiviso; se um quiser vender sua fração a estranho, os demais têm preferência.
+eventual, universal e pro indiviso; se um quiser vender sua fração a estranho, os demais não têm preferência.
+legal ou necessário, universal e pro diviso; cada um pode vender a sua fração a estranho sem avisar os demais.
+@6-7
+A vaga com matrícula própria não pode ser penhorada (Súmula 449), por ser acessória do apartamento; por isso, não vai a hasta pública nem a estranho.
+A vaga com matrícula própria pode ser penhorada (Súmula 449) e, em hasta pública, vendida a estranho mesmo sem autorização da convenção do condomínio.
+A multa por atraso da taxa condominial é de até 10% sobre o débito, conforme a convenção, que só pode ser alterada pela unanimidade dos condôminos.
+A assembleia por meio eletrônico só é possível se a convenção a autorizar de modo expresso, e a mudança de destinação do prédio exige unanimidade.
+@6-8
+Antes da Lei 13.465/17 (ou de lei municipal anterior), já podia ser cobrada de não associado, para evitar enriquecimento sem causa; depois, é devida por todos, ainda que o ato constitutivo não esteja registrado.
+Antes ou depois da Lei 13.465/17, não pode ser cobrada de quem não é associado, ainda que seja novo adquirente e o ato constitutivo esteja registrado, pela liberdade de associação do art. 5º, XX, da CF.
+Antes da Lei 13.465/17, não podia ser cobrada de não associado; depois, é devida por todos os titulares, associados ou não, antigos ou novos, independentemente de adesão ou de registro do ato constitutivo.
+Antes da Lei 13.465/17, não podia ser cobrada de não associado; depois, é devida por quem aderir, e a associação passa a poder impedir a entrada de pedestre não residente, mesmo que identificado.
+@6-9
+Se a convenção prevê destinação residencial, a locação de curta temporada profissionalizada é permitida, salvo proibição expressa (REsp 2.121.055).
+Na multipropriedade, a fração de tempo mínima é de 7 dias, e a venda depende da anuência dos demais multiproprietários, que têm preferência.
+Na multipropriedade, a fração de tempo mínima é de 15 dias, seguidos ou intercalados, e a venda não depende da anuência dos demais titulares.
+Na multipropriedade, se todas as frações de tempo passarem a um só titular, o regime se extingue automaticamente, sem necessidade de ato.
+@7-1
+O CC adota, como regra, a teoria subjetiva de Savigny (posse = corpus + animus, art. 1.196), mas dispensa o animus na usucapião extraordinária.
+O CC adota, como regra, a teoria objetiva de Ihering (posse = corpus + animus domini, art. 1.196), a mesma que Savigny usa para a usucapião.
+O CC adota, como regra, a teoria objetiva de Ihering (art. 1.196), para quem o locatário e o comodatário são detentores, e não possuidores.
+O CC adota, como regra, a teoria objetiva de Ihering (art. 1.196) e rejeita as teorias sociológicas, que não aparecem em nenhum dispositivo.
+@7-2
+A posse direta anula a indireta enquanto durar, e só o possuidor direto pode defendê-la.
+A posse direta não anula a indireta, mas o possuidor direto não pode defendê-la contra o indireto.
+A posse direta do locatário permite usucapir o imóvel, depois de findo o prazo do contrato.
+A posse direta e a indireta, simultâneas, são exemplo de composse sobre a coisa (art. 1.199).
+@7-3
+o locatário que mora no imóvel alugado de outrem.
+o comodatário que usa o carro emprestado do amigo.
+o usufrutuário que colhe os frutos da fazenda.
+o ocupante de terreno público do tipo dominical.
+@7-5
+desde o trânsito em julgado da sentença que reconhece o direito do reivindicante, e não antes, pois a boa-fé se presume.
+desde a sentença de primeiro grau que julga procedente a reivindicação, ainda que o possuidor já tenha sido antes citado.
+desde que se complete ano e dia do início da posse, quando ela passa a ser de força velha e perde a presunção de boa-fé.
+desde que o possuidor confesse, por escrito, que possui indevidamente, não bastando a existência de outras circunstâncias.
+@7-6
+O possuidor de má-fé responde pela perda ou deterioração, ainda que acidentais, mesmo se provar que ocorreriam também com o reivindicante.
+O possuidor de boa-fé responde pela perda ou deterioração, ainda que acidentais, salvo se provar que ocorreriam também com o reivindicante.
+O possuidor de má-fé responde pelos frutos colhidos, mas não pelos que deixou de perceber por culpa, e perde as despesas de produção.
+O possuidor turbado ou esbulhado pode usar a própria força a qualquer tempo, com os meios que quiser; o detentor não tem essa defesa.
+@7-7
+O possuidor de boa-fé tem direito aos frutos percebidos e aos pendentes; restitui só os colhidos por antecipação, deduzidas as despesas; os frutos civis percebem-se dia a dia.
+O possuidor de boa-fé tem direito aos frutos percebidos; restitui os pendentes e os colhidos por antecipação, deduzidas as despesas; os frutos naturais percebem-se dia a dia.
+O possuidor de má-fé responde pelos frutos colhidos e percebidos, sem direito às despesas de produção e custeio; os frutos civis, como juros e aluguéis, percebem-se dia a dia.
+O possuidor de boa-fé restitui todos os frutos, inclusive os percebidos, deduzidas as despesas; os frutos civis, como juros e aluguéis, reputam-se percebidos na separação.
+@7-8
+O possuidor de boa-fé é indenizado pelas necessárias, úteis e voluptuárias, com retenção; o de má-fé recebe só as necessárias, sem retenção, e o reivindicante escolhe entre o valor atual e o custo.
+O possuidor de boa-fé é indenizado pelas necessárias e úteis, com retenção, e pode levantar as voluptuárias; o de má-fé recebe só as necessárias, com retenção, sempre pelo valor atual da coisa.
+O possuidor de boa-fé é indenizado pelas necessárias e úteis, pelo custo, sem retenção, e pode levantar as voluptuárias; o de má-fé recebe só as necessárias, e escolhe entre o valor atual e o custo.
+O possuidor de boa-fé é indenizado pelas necessárias e úteis, com retenção, e pode levantar as voluptuárias; o de má-fé recebe as necessárias e as úteis, sem retenção, compensadas com os danos.
+@8-1
+reintegração de posse (esbulho).
+interdito proibitório (ameaça).
+imissão na posse (domínio).
+reivindicatória (propriedade).
+@8-2
+Não há fungibilidade entre elas, mas têm natureza dúplice (art. 556) e admitem cumulação com perdas e danos e frutos (art. 555); é vedada a exceção de domínio (art. 557).
+Há fungibilidade (art. 554 do CPC) e cumulação com perdas e danos e frutos (art. 555), mas falta a natureza dúplice: o réu precisa reconvir para pedir proteção.
+Há fungibilidade (art. 554 do CPC), natureza dúplice (art. 556) e cumulação com perdas e danos (art. 555); o réu pode vencer alegando só a propriedade (art. 557).
+Há fungibilidade (art. 554 do CPC) e natureza dúplice (art. 556); mas não cabe cumular perdas e danos e frutos, que dependem de ação própria no procedimento comum.
+@8-3
+é de força nova: segue o procedimento especial, com a liminar possessória específica.
+é incabível: resta ao possuidor propor a reivindicatória, se provar ser também dono.
+é de força velha: segue o procedimento especial, com liminar mediante caução prévia.
+é de força velha: o juiz a converte em imissão na posse, sem nenhuma tutela de urgência.
+@8-4
+Exige escritura pública registrada, por tempo determinado ou indeterminado no CC; a transferência é livre e não pode exigir pagamento; há preferência recíproca entre as partes.
+Exige escritura pública registrada, por tempo determinado no CC; a transferência é livre, mas o concedente pode cobrar laudêmio; há preferência recíproca entre as partes.
+Exige escritura pública registrada, por tempo determinado no CC; extinta a concessão, o proprietário fica com a construção e deve indenizá-la, ainda que nada tenha sido ajustado.
+Exige só instrumento particular, sem registro, por tempo determinado no CC, que revogou a superfície do Estatuto da Cidade; há preferência recíproca entre proprietário e superficiário.
+@8-6
+A servidão aparente e a não aparente admitem usucapião e proteção possessória; a usucapião com título leva 10 anos e, sem título, o CC fala em 20 anos.
+Só a servidão aparente admite usucapião e proteção possessória; a de não construir acima de certa altura é exemplo dela, por ser positiva e visível a quem olha o prédio.
+Só a servidão aparente admite usucapião; a ação confessória cabe ao dono do prédio serviente, e a negatória, ao do dominante, para afirmar a existência do seu direito.
+Só a servidão aparente admite usucapião e proteção possessória; na dúvida sobre a sua extensão, interpreta-se de forma ampliativa, em favor do dono do prédio dominante.
+@8-7
+Aliena-se o usufruto, mas seu exercício não pode ser cedido; o de pessoa jurídica dura no máximo 30 anos; o usufruto de imóvel por negócio jurídico exige registro.
+Não se aliena o usufruto, mas seu exercício pode ser cedido; o de pessoa jurídica dura enquanto ela existir; o usufruto de imóvel por negócio jurídico exige registro.
+Não se aliena o usufruto, mas seu exercício pode ser cedido; em regra, não alcança os acessórios da coisa, e o impróprio recai sobre bens infungíveis e inconsumíveis.
+Não se aliena o usufruto nem se cede o seu exercício, a título gratuito ou oneroso; o dos pais sobre os bens dos filhos menores depende de registro na matrícula do imóvel.
+@8-8
+O uso é personalíssimo e limitado às necessidades do usuário e da família; o habitante pode alugar, mas não emprestar o imóvel.
+O uso transmite-se aos herdeiros e não se limita às necessidades do usuário; o habitante não pode alugar nem emprestar o imóvel.
+O uso é personalíssimo, mas o usuário pode vender os frutos que excederem as necessidades da família; a habitação é onerosa.
+A habitação é gratuita e, se conferida a mais de uma pessoa, a que mora sozinha na casa deve pagar aluguel às outras titulares.
+@8-9
+Não existe se o casamento era no regime da separação de bens ou se havia só união estável.
+Existe sobre o imóvel residencial de maior valor do espólio, ainda que nele o casal não morasse.
+Existe, mas os herdeiros podem cobrar aluguel do sobrevivente, na proporção de seus quinhões.
+Existe até a partilha, quando os herdeiros podem exigir a extinção do condomínio e a venda.
