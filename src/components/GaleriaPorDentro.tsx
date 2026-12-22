@@ -14,9 +14,9 @@ import { arrumarQuadros } from "../lugarDosQuadros";
 import { Destaque } from "./Destaque";
 import { pintarDestaque } from "../contorno";
 import { Network } from "lucide-react";
-import { ESCALA_INICIAL, novoId, novoNo, vazio, type MapaMental, type MapasPorSala } from "../mapaMental";
-import { acharParede, descartarMapa, frenteDe, mapaNaSala } from "../mapaNaParede";
-import { EditorDoMapa } from "./EditorDoMapa";
+import { adesivosDoMapa, ESCALA_INICIAL, fontesDoMapa, ideiaEm, novoId, novoNo, vazio, type MapaMental, type MapasPorSala } from "../mapaMental";
+import { acharParede, figurasDoMapa, frenteDe, PapelDoMapa } from "../mapaNaParede";
+import { EditorDoMapa, type MaoDoMapa, type ParedeDoMapa } from "./EditorDoMapa";
 import { colarNaPeca, type Adesivo, type AdesivosPorObra } from "../adesivos";
 import { cartelaDoTitulo, descartarCartela } from "./TituloDaObra";
 import { vestirQuadro } from "../molduras";
@@ -101,9 +101,10 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
   const [mapaAberto, setMapaAberto] = useState<{ sala: string; mapa: MapaMental; novo?: boolean } | null>(null), [marcando, setMarcando] = useState<"novo" | MapaMental | null>(null), [aviso, setAviso] = useState("");
   const marcandoRef = useRef(marcando); marcandoRef.current = marcando;
   const mapasRef = useRef(mapas), mapaCb = useRef(onMapa), porMapas = useRef(() => {}); mapasRef.current = mapas; mapaCb.current = onMapa;
-  useEffect(() => { if (!mapaAberto) porMapas.current(); }, [mapas, mapaAberto]); // com o editor aberto, a parede espera
+  const parede3D = useRef<ParedeDoMapa | null>(null), mao = useRef<MaoDoMapa | null>(null); // escrever na parede: a galeria pinta, o editor cuida do texto
+  useEffect(() => { porMapas.current(); }, [mapas, mapaAberto]);
   useEffect(() => { if (!marcando) { setAviso(""); return; } const t = (e: KeyboardEvent) => { if (e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation(); setMarcando(null); } }; window.addEventListener("keydown", t, true); return () => window.removeEventListener("keydown", t, true); }, [marcando]);
-  const pausada = useRef(false); pausada.current = !!aberta || !!mapaAberto; // com a obra aberta em tela cheia, a galeria atrás não é redesenhada (mais leve)
+  const pausada = useRef(false); pausada.current = !!aberta; // com a obra aberta em tela cheia, a galeria atrás não é redesenhada (mais leve)
   const [, setCarregando] = useState<Record<number, { t: number; f: number }>>({}); // sala → obras: total e já chegadas
   const chaves = salasIn.map((sa) => (sa.atual ? "*" : "") + sa.obras.map((o) => `${o.galeria}#${o.obra}`).join("|")).join("||");
   // números presos nas obras: cada um com o seu quadro ao lado (posição atualizada a cada quadro do desenho)
@@ -150,7 +151,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     Object.assign(r.domElement.style, { position: "absolute", inset: "0", width: "100%", height: "100%", outline: "none" });
     r.domElement.tabIndex = 0;
     r.domElement.style.touchAction = "none"; // arrastar com o dedo vira a cabeça, não rola a página
-    const pegaTeclado = () => { mouseNaGaleria = true; if (!escrevendo()) r.domElement.focus({ preventScroll: true }); };
+    const pegaTeclado = () => { mouseNaGaleria = true; if (mao.current) { if (!escrevendo()) mao.current.focar(); return; } if (!escrevendo()) r.domElement.focus({ preventScroll: true }); };
     r.domElement.addEventListener("pointerenter", pegaTeclado);
     r.domElement.addEventListener("pointermove", () => { if (document.activeElement !== r.domElement) pegaTeclado(); }); // se um botão ficou com o teclado, a galeria pega de volta
     r.domElement.addEventListener("wheel", (e) => e.preventDefault(), { passive: false }); // a roda aqui não mexe na apostila nem no zoom
@@ -1010,15 +1011,16 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       });
     });
     }
-    // mapas mentais: um "papel" por mapa, colado na parede da sala dele; só refaz o que mudou
-    const papeis = new Map<string, { json: string; obj: THREE.Mesh | null }>(), soltos = new Set<THREE.Object3D>(alvos);
+    // mapas mentais: um "papel" por mapa, colado na parede da sala dele; só repinta o que mudou. O que está sendo escrito é o editor quem pinta
+    const papeis = new Map<string, { json: string; i: number; papel: PapelDoMapa }>(), soltos = new Set<THREE.Object3D>(alvos);
     const semObras = () => { alvos.forEach((a) => soltos.add(a)); return soltos; };
+    const jsonDe = (i: number, m: MapaMental) => `${i}${JSON.stringify(m)}`;
+    const papelDe = (i: number, id: string) => { let x = papeis.get(id); if (x && x.i !== i) { x.papel.descartar(); x = undefined; } if (!x) papeis.set(id, (x = { json: "", i, papel: new PapelDoMapa(salas[i].g, id, semObras) })); return x; };
     const fazerMapas = () => {
-      const quer = new Map(salas.flatMap((sa, i) => (mapasRef.current?.[chaveDaSala(lista.current[i])] ?? []).map((m) => [m.id, { m, g: sa.g, json: `${i}${JSON.stringify(m)}` }] as const)));
-      for (const [id, p] of papeis) if (!quer.has(id)) { if (p.obj) descartarMapa(p.obj); papeis.delete(id); }
-      for (const [id, { m, g, json }] of quer) { const velho = papeis.get(id); if (velho?.json === json) continue;
-        const novo: { json: string; obj: THREE.Mesh | null } = { json, obj: velho?.obj ?? null }; papeis.set(id, novo);
-        mapaNaSala(g, m, semObras()).then((o) => { if (!vivo || papeis.get(id) !== novo) { descartarMapa(o); return; } if (novo.obj) descartarMapa(novo.obj); novo.obj = o; g.add(o); }).catch((e) => console.error("mapa mental", e)); }
+      const quer = new Map(salas.flatMap((_, i) => (mapasRef.current?.[chaveDaSala(lista.current[i])] ?? []).map((m) => [m.id, { m, i }] as const))), editando = mao.current?.id;
+      for (const [id, x] of papeis) if (!quer.has(id) && id !== editando) { x.papel.descartar(); papeis.delete(id); }
+      for (const [id, { m, i }] of quer) { if (id === editando || papeis.get(id)?.json === jsonDe(i, m)) continue; const x = papelDe(i, id); x.json = jsonDe(i, m);
+        Promise.all([figurasDoMapa(adesivosDoMapa(m.raiz)).catch(() => new Map<string, HTMLImageElement>()), fontesDoMapa()]).then(([figs]) => { if (vivo && papeis.get(id) === x && x.json === jsonDe(i, m) && mao.current?.id !== id) x.papel.pintar(m, figs); }).catch((e) => console.error("mapa mental", e)); }
     };
     porMapas.current = fazerMapas;
     // abre as salas até a da apostila aberta; as seguintes só abrem quando você chega na saída da última aberta
@@ -1057,13 +1059,59 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     // cursor sobre a galeria: as setas andam/viram na galeria; fora dela, voltam a ser da apostila
     r.domElement.addEventListener("pointerleave", () => { if (!arrastando()) r.domElement.blur(); });
 
+    // a câmera desliza até ficar de frente para o mapa que está sendo escrito
+    let desliza: { x: number; z: number; yaw: number; pitch: number } | null = null;
+    const olharMapa = (id: string, so?: string) => {
+      const pp = papeis.get(id)?.papel; if (!pp) return; const f = so ? pp.caixas.filter((c) => c.no.id === so) : pp.caixas; if (!f.length) return;
+      const x0 = Math.min(...f.map((c) => c.x - c.w / 2)), x1 = Math.max(...f.map((c) => c.x + c.w / 2)), y0 = Math.min(...f.map((c) => c.y - c.h / 2)), y1 = Math.max(...f.map((c) => c.y + c.h / 2)), k = pp.metros, t = Math.tan((cam.fov * Math.PI) / 360);
+      const a = pp.noMundo(x0, (y0 + y1) / 2), b = pp.noMundo(x1, (y0 + y1) / 2), c = pp.noMundo((x0 + x1) / 2, (y0 + y1) / 2), n = new THREE.Vector3(0, 1, 0).cross(b.clone().sub(a)).normalize().negate(); if (n.dot(pp.normal) < 0) n.negate(); if (n.lengthSq() < 0.5) n.copy(pp.normal);
+      let d = Math.min(6, Math.max(1.7, ((y1 - y0) * k * 0.5 + 0.35) / t, (a.distanceTo(b) / 2 + 0.25) / (t * cam.aspect)));
+      while (d > 0.7 && !pode(c.x + n.x * d, c.z + n.z * d)) d -= 0.1; if (d <= 0.7) return;
+      desliza = { x: c.x + n.x * d, z: c.z + n.z * d, yaw: Math.atan2(n.x, n.z), pitch: Math.max(-0.9, Math.min(0.9, Math.atan2(c.y - olho - chao(c.x + n.x * d, c.z + n.z * d), d))) };
+    };
+    parede3D.current = {
+      pintar: (sala, m, figs, foco) => { const i = salas.findIndex((_, k) => chaveDaSala(lista.current[k]) === sala); if (i < 0) return; const x = papelDe(i, m.id); x.json = foco ? "" : jsonDe(i, m); x.papel.pintar(m, figs, foco); },
+      mostrar: (id, no, inteiro) => {
+        if (inteiro) { olharMapa(id); return; } const pp = papeis.get(id)?.papel, c = pp?.caixas.find((q) => q.no.id === no); if (!pp || !c) return;
+        const de = desliza, cm = de ? cam.clone() : cam; if (de) { cm.position.set(de.x, olho + chao(de.x, de.z), de.z); cm.rotation.set(de.pitch, de.yaw, 0, "YXZ"); cm.updateMatrixWorld(); } // já está indo: vale o destino
+        const h = Math.max(1, el.clientHeight), fora = [[-1, -1], [1, -1], [-1, 1], [1, 1]].some(([sx, sy]) => { const v = pp.noMundo(c.x + (sx * c.w) / 2, c.y + (sy * c.h) / 2).project(cm); return v.z > 1 || Math.abs(v.x) > 0.97 || v.y > 1 - 120 / h || v.y < -1 + 100 / h; });
+        if (fora) olharMapa(id);
+      },
+    };
+    mao.current?.repintar(); // a galeria foi refeita com um mapa aberto
     // arrastar: olha em volta; clique curto numa obra: abre
     let arr: { x: number; y: number } | null = null, ini: { x: number; y: number } | null = null;
     const arrastando = () => arr !== null;
     const ray = new THREE.Raycaster();
-    const pdown = (e: PointerEvent) => { e.preventDefault() /* não começa a selecionar texto da apostila */; r.domElement.focus({ preventScroll: true }); arr = ini = { x: e.clientX, y: e.clientY }; r.domElement.setPointerCapture(e.pointerId); };
-    const pmove = (e: PointerEvent) => { if (!arr) return; yaw -= (e.clientX - arr.x) * 0.005; pitch = Math.max(-1.2, Math.min(1.2, pitch - (e.clientY - arr.y) * 0.005)); arr = { x: e.clientX, y: e.clientY }; };
+    const pontoNaSala = (q: THREE.Object3D, ponto: THREE.Vector3, normal: THREE.Vector3) => { const v = (a: THREE.Vector3) => a.toArray().map((x) => +x.toFixed(3)) as [number, number, number]; return { p: v(q.worldToLocal(ponto.clone())), n: v(normal.clone().setY(0).normalize().transformDirection(q.matrixWorld.clone().invert())) }; };
+    const mirar = (x: number, y: number) => { const b = r.domElement.getBoundingClientRect(); return new THREE.Vector2(((x - b.left) / b.width) * 2 - 1, -((y - b.top) / b.height) * 2 + 1); };
+    /** A ideia de um mapa sob o mouse (se nada estiver na frente dela). */
+    const ideiaNoMouse = (e: PointerEvent) => {
+      ray.setFromCamera(mirar(e.clientX, e.clientY), cam); let papel: string | null = null;
+      for (const h of ray.intersectObjects([...papeis.values()].map((x) => x.papel.obj), false)) { const id = h.object.userData.mapa as string, pp = papeis.get(id)!.papel, q = pp.doUv(h.uv!), c = ideiaEm(pp.caixas, q.x, q.y); papel ??= id;
+        if (!c) continue; const f = frenteDe(ray, cena, new Set()); if (f && f.dist < h.distance - 0.05) return { papel: null, a: null }; return { papel, a: { id, c, ...q, pp, ponto: h.point } }; }
+      return { papel, a: null };
+    };
+    let segura: { x: number; y: number; ponto: THREE.Vector3; plano: THREE.Plane; dir: THREE.Vector3; k: number; tema: THREE.Vector2 | null; andou: boolean } | null = null, toque = { t: 0, x: 0, y: 0, n: 0 };
+    const pdown = (e: PointerEvent) => { e.preventDefault() /* não começa a selecionar texto da apostila */; if (!mao.current) r.domElement.focus({ preventScroll: true });
+      if (mao.current) { // escrevendo na parede: o mouse numa ideia mexe nela; fora, olha em volta
+        mao.current.focar(); const { a } = ideiaNoMouse(e);
+        if (a?.id === mao.current.id) { toque = { t: e.timeStamp, x: e.clientX, y: e.clientY, n: e.timeStamp - toque.t < 400 && Math.hypot(e.clientX - toque.x, e.clientY - toque.y) < 5 ? toque.n + 1 : 1 };
+          const n = a.pp.noMundo(a.x + 10, a.y).sub(a.pp.noMundo(a.x - 10, a.y)).normalize(), t = a.c.pai ? null : a.pp.noMundo(0, 0).project(cam), pm = mirar(e.clientX, e.clientY);
+          segura = { x: e.clientX, y: e.clientY, ponto: a.ponto.clone(), dir: n, plano: new THREE.Plane().setFromNormalAndCoplanarPoint(new THREE.Vector3(0, 1, 0).cross(n).normalize(), a.ponto), k: a.pp.metros, tema: t && new THREE.Vector2(t.x - pm.x, t.y - pm.y), andou: false };
+          r.domElement.setPointerCapture(e.pointerId); mao.current.desce(a.c, a.x, a.y, toque.n, e.shiftKey); return; }
+      }
+      desliza = null; arr = ini = { x: e.clientX, y: e.clientY }; r.domElement.setPointerCapture(e.pointerId); };
+    const pmove = (e: PointerEvent) => {
+      if (segura && mao.current) { const s = segura; if (!s.andou && Math.hypot(e.clientX - s.x, e.clientY - s.y) < 6) return; s.andou = true; desliza = null; const alvo = mirar(e.clientX, e.clientY);
+        if (s.tema) { // pelo tema: o mapa inteiro anda pela parede
+          ray.setFromCamera(alvo.add(s.tema), cam); const h = acharParede(ray, cena, semObras()), i = papeis.get(mao.current.id)?.i ?? -1; let d = -1; if (h) for (let o: THREE.Object3D | null = h.obj; o && d < 0; o = o.parent) d = salas.findIndex((q) => q.g === o);
+          if (h && d === i) { const l = pontoNaSala(salas[i].g, h.ponto, h.n); mao.current.lugar(l.p, l.n); }
+        } else { ray.setFromCamera(alvo, cam); const q = ray.ray.intersectPlane(s.plano, new THREE.Vector3()); if (q) { q.sub(s.ponto); mao.current.arrasta(q.dot(s.dir) / s.k, -q.y / s.k); } }
+        return; }
+      if (!arr) return; yaw -= (e.clientX - arr.x) * 0.005; pitch = Math.max(-1.2, Math.min(1.2, pitch - (e.clientY - arr.y) * 0.005)); arr = { x: e.clientX, y: e.clientY }; };
     const pup = (e: PointerEvent) => {
+      if (segura) { segura = null; mao.current?.solta(); return; }
       arr = null; if (!ini || Math.hypot(e.clientX - ini.x, e.clientY - ini.y) > 5) return;
       const b = r.domElement.getBoundingClientRect();
       ray.setFromCamera(new THREE.Vector2(((e.clientX - b.left) / b.width) * 2 - 1, -((e.clientY - b.top) / b.height) * 2 + 1), cam);
@@ -1072,8 +1120,8 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         const h = acharParede(ray, cena, semObras()); let i = -1;
         if (h) for (let o: THREE.Object3D | null = h.obj; o && i < 0; o = o.parent) i = salas.findIndex((s) => s.g === o);
         if (!h || i < 0) { setAviso("Aí não dá: clique numa parede livre."); return; }
-        const q = salas[i].g, p = q.worldToLocal(h.ponto.clone()), n = h.n.clone().setY(0).normalize().transformDirection(q.matrixWorld.clone().invert()), v = (a: THREE.Vector3) => a.toArray().map((x) => +x.toFixed(3)) as [number, number, number];
-        const sala = chaveDaSala(lista.current[i]), mapa: MapaMental = mk === "novo" ? { id: novoId(), p: v(p), n: v(n), m: ESCALA_INICIAL, raiz: novoNo() } : { ...mk, p: v(p), n: v(n) };
+        const l = pontoNaSala(salas[i].g, h.ponto, h.n);
+        const sala = chaveDaSala(lista.current[i]), mapa: MapaMental = mk === "novo" ? { id: novoId(), ...l, m: ESCALA_INICIAL, raiz: novoNo() } : { ...mk, ...l };
         setMarcando(null); if (mk === "novo") setMapaAberto({ sala, mapa, novo: true }); else mapaCb.current?.(sala, mapa.id, mapa); return;
       }
       if (afixarRef.current) { // prende o número no ponto clicado da peça (só a peça conta: vitrine e pedestal não)
@@ -1084,16 +1132,18 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         const l = dono[1].grupo.worldToLocal(hit.point.clone());
         afixarCb.current?.(dono[0], [l.x, l.y, l.z]); return;
       }
-      const hObra = ray.intersectObjects(alvos, true)[0], hMapa = ray.intersectObjects([...papeis.values()].flatMap((x) => (x.obj ? [x.obj] : [])), false)[0];
-      if (hMapa && (!hObra || hMapa.distance < hObra.distance) && !((frenteDe(ray, cena, semObras())?.dist ?? Infinity) < hMapa.distance - 0.05)) { // clicou num mapa (e não há parede na frente)
-        const id = hMapa.object.userData.mapa as string, a = Object.entries(mapasRef.current ?? {}).flatMap(([sala, l]) => l.filter((x) => x.id === id).map((mapa) => ({ sala, mapa })))[0]; if (a && mapaCb.current) { setMapaAberto(a); return; }
+      const hObra = ray.intersectObjects(alvos, true)[0], { papel, a } = ideiaNoMouse(e);
+      if (a && mapaCb.current) { // clicou num mapa: escreve nele ali mesmo
+        const d = Object.entries(mapasRef.current ?? {}).flatMap(([sala, l]) => l.filter((x) => x.id === a.id).map((mapa) => ({ sala, mapa })))[0]; if (d) { mao.current?.fechar(); setMapaAberto(d); return; }
       }
+      if (mao.current) { if (papel !== mao.current.id) mao.current.fechar(); return; } // clicou fora do mapa: terminou
       const ch = hObra?.object.userData.chave as string | undefined;
       const o = ch && lista.current.flatMap((sa) => sa.obras).find((x) => `${x.galeria}#${x.obra}` === ch);
       if (o) setAberta(o);
     };
     r.domElement.addEventListener("pointerdown", pdown); r.domElement.addEventListener("pointermove", pmove); r.domElement.addEventListener("pointerup", pup);
-    r.domElement.addEventListener("pointercancel", () => { arr = ini = null; });
+    r.domElement.addEventListener("pointercancel", () => { arr = ini = null; if (segura) { segura = null; mao.current?.solta(); } });
+    r.domElement.addEventListener("wheel", (e) => { if (!mao.current) return; desliza = null; const k = -Math.sign(e.deltaY) * 0.25, x = pos.x - Math.sin(yaw) * k, z = pos.z - Math.cos(yaw) * k; if (pode(x, pos.z)) pos.x = x; if (pode(pos.x, z)) pos.z = z; }, { passive: true }); // escrevendo na parede: a roda chega perto e afasta
     let solto: [number, number, number] | null = null;
     const narrasta = (e: PointerEvent) => {
       const a = arrasta.current; if (!a) return;
@@ -1118,6 +1168,9 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       const f = (teclas.has("w") || teclas.has("arrowup") ? 1 : 0) - (teclas.has("s") || teclas.has("arrowdown") ? 1 : 0);
       const l = (teclas.has("d") ? 1 : 0) - (teclas.has("a") ? 1 : 0);
       yaw += ((teclas.has("arrowleft") ? 1 : 0) - (teclas.has("arrowright") ? 1 : 0)) * 1.6 * dt;
+      if (f || l || teclas.size) desliza = null;
+      if (desliza) { const k = 1 - Math.exp(-dt * 6), g = Math.atan2(Math.sin(desliza.yaw - yaw), Math.cos(desliza.yaw - yaw)), dx = desliza.x - pos.x, dz = desliza.z - pos.z; if (pode(pos.x + dx * k, pos.z)) pos.x += dx * k; if (pode(pos.x, pos.z + dz * k)) pos.z += dz * k;
+        yaw += g * k; pitch += (desliza.pitch - pitch) * k; if (Math.hypot(dx, dz) < 0.01 && Math.abs(g) < 0.003 && Math.abs(desliza.pitch - pitch) < 0.003) desliza = null; }
       const v = 2.2 * dt;
       const nx = pos.x + (-Math.sin(yaw) * f + Math.cos(yaw) * l) * v, nz = pos.z + (-Math.cos(yaw) * f - Math.sin(yaw) * l) * v;
       if (pode(nx, pos.z)) pos.x = nx; if (pode(pos.x, nz)) pos.z = nz; // não atravessa parede; passa pela porta
@@ -1178,18 +1231,22 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     };
     pronto = true;
     passo();
-    return () => { window.removeEventListener("keydown", lados, true); window.removeEventListener("keyup", solta); window.removeEventListener("blur", soltou); vivo = false; cartelas.current.clear(); colagens.current.clear(); porMapas.current = () => {}; papeis.forEach((x) => x.obj && descartarMapa(x.obj)); saiuEm = Date.now(); cancelAnimationFrame(quadro); ro.disconnect(); r.dispose(); r.domElement.remove(); window.removeEventListener("pointermove", narrasta); window.removeEventListener("pointerup", nsolta); };
+    return () => { window.removeEventListener("keydown", lados, true); window.removeEventListener("keyup", solta); window.removeEventListener("blur", soltou); vivo = false; cartelas.current.clear(); colagens.current.clear(); porMapas.current = () => {}; parede3D.current = null; papeis.forEach((x) => x.papel.descartar()); saiuEm = Date.now(); cancelAnimationFrame(quadro); ro.disconnect(); r.dispose(); r.domElement.remove(); window.removeEventListener("pointermove", narrasta); window.removeEventListener("pointerup", nsolta); };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [chaves]);
 
   return (
     <div className="h-full w-full" data-galeria>
       <div ref={caixa} className="relative h-full w-full overflow-hidden rounded-lg">
-        <div className="pointer-events-none absolute bottom-2 left-2 z-10 rounded bg-black/45 px-2 py-1 text-[11.5px] text-white/90">
+        <div hidden={!!mapaAberto} className="pointer-events-none absolute bottom-2 left-2 z-10 rounded bg-black/45 px-2 py-1 text-[11.5px] text-white/90">
           {marcando ? aviso || "Clique na parede onde o mapa mental vai ficar · Esc cancela" : afixar ? "Clique no ponto da obra onde o número fica" : "Clique e arraste para olhar · W A S D ou setas para andar · clique numa obra ou num mapa para abrir"}
         </div>
-        {onMapa && <button onClick={() => setMarcando(marcando ? null : "novo")} aria-pressed={!!marcando} title="Fazer um mapa mental na parede"
+        {onMapa && !mapaAberto && <button onClick={() => setMarcando(marcando ? null : "novo")} aria-pressed={!!marcando} title="Fazer um mapa mental na parede"
           className={`absolute left-2 top-2 z-10 flex items-center gap-1.5 rounded px-2.5 py-1.5 text-[13px] ${marcando ? "bg-[#fffbf3] text-[#2b2520]" : "bg-black/45 text-white/90 hover:bg-black/65 hover:text-white"}`}><Network size={15} />{marcando ? "Cancelar" : "Mapa mental"}</button>}
+        {mapaAberto && <EditorDoMapa key={mapaAberto.mapa.id} sala={mapaAberto.sala} mapa={mapaAberto.mapa} parede={parede3D} mao={mao}
+          onSalvar={(m) => { if (mapaAberto.novo && vazio(m.raiz) && !mapas?.[mapaAberto.sala]?.some((x) => x.id === m.id)) return; onMapa?.(mapaAberto.sala, m.id, m); }}
+          onFechar={() => setMapaAberto(null)} onApagar={() => { onMapa?.(mapaAberto.sala, mapaAberto.mapa.id, null); setMapaAberto(null); }}
+          onMover={(m) => { setMapaAberto(null); setMarcando(vazio(m.raiz) ? "novo" : m); }} />}
         <Destaque ref={svg} />
         <div className="pointer-events-none absolute inset-0 z-20 overflow-hidden">
           {numeros.map((nn) => (
@@ -1204,10 +1261,6 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
           ))}
         </div>
       </div>
-      {mapaAberto && <EditorDoMapa key={mapaAberto.mapa.id} mapa={mapaAberto.mapa}
-        onSalvar={(m) => { if (mapaAberto.novo && vazio(m.raiz)) return; onMapa?.(mapaAberto.sala, m.id, m); }}
-        onFechar={() => setMapaAberto(null)} onApagar={() => { onMapa?.(mapaAberto.sala, mapaAberto.mapa.id, null); setMapaAberto(null); }}
-        onMover={() => { const m = mapas?.[mapaAberto.sala]?.find((x) => x.id === mapaAberto.mapa.id); setMapaAberto(null); setMarcando(m ?? "novo"); }} />}
       {aberta && <div className="pointer-events-auto"><ObraTelaCheia galeria={aberta.galeria} obra={aberta.obra} texto={aberta.texto.includes("\n") ? aberta.texto : undefined /* só o nome: sem painel */} cor={aberta.cor}
         numeros={lista.current.flatMap((sa) => sa.obras).find((o) => o.chave === aberta.chave)?.numeros ?? aberta.numeros /* sempre os atuais */} chave={aberta.chave}
         adesivos={adesivos?.[aberta.chave]} onAdesivos={onAdesivos && ((l) => onAdesivos(aberta.chave, l))}

@@ -55,10 +55,30 @@ export function limites(cs: Caixa[], folga = 14) {
   return { x0, y0, w: Math.max(...cs.map((c) => c.x + c.w / 2)) + folga - x0, h: Math.max(...cs.map((c) => c.y + c.h / 2)) + folga - y0 };
 }
 
+/** A folha do mapa na parede: cresce em degraus de 64 pontos, para não refazer o papel a cada letra. */
+export function folha(cs: Caixa[]) { const l = limites(cs), g = 64, x0 = Math.floor(l.x0 / g) * g, y0 = Math.floor(l.y0 / g) * g; return { x0, y0, w: Math.ceil((l.x0 + l.w) / g) * g - x0, h: Math.ceil((l.y0 + l.h) / g) * g - y0 }; }
+/** A ideia sob o ponto (x, y) do desenho. */
+export const ideiaEm = (cs: Caixa[], x: number, y: number, folga = 5) => [...cs].reverse().find((q) => Math.abs(x - q.x) < q.w / 2 + folga && Math.abs(y - q.y) < q.h / 2 + folga) ?? null;
+// cursor: cada quebra de linha (espaço ou Enter) gasta uma letra do texto
+const inicioDaLinha = (c: Caixa, i: number) => c.linhas.slice(0, i).reduce((s, l) => s + l.length + 1, 0);
+const topoDaLinha = (c: Caixa, i: number) => c.y + (i - Math.max(1, c.linhas.length) / 2) * c.tam * LINHA;
+/** Letra do texto mais perto do ponto clicado. */
+export function letraEm(c: Caixa, x: number, y: number, medir: Medir) {
+  if (!c.linhas.length) return 0; const f = fonteDe(c.nivel), i = Math.min(c.linhas.length - 1, Math.max(0, Math.floor((y - topoDaLinha(c, 0)) / (c.tam * LINHA)))), l = c.linhas[i], e = c.x + c.tx - medir(l, f) / 2;
+  let melhor = 0; for (let k = 1; k <= l.length; k++) if (Math.abs(e + medir(l.slice(0, k), f) - x) < Math.abs(e + medir(l.slice(0, melhor), f) - x)) melhor = k; return inicioDaLinha(c, i) + melhor;
+}
+/** Traços do cursor (a = b) ou do trecho selecionado, por linha. */
+export function marcasDoTexto(c: Caixa, a: number, b: number, medir: Medir) {
+  const f = fonteDe(c.nivel), h = c.tam * LINHA; if (!c.linhas.length) return [{ x: c.x + c.tx, y: topoDaLinha(c, 0), w: 0, h }];
+  const r: { x: number; y: number; w: number; h: number }[] = [];
+  c.linhas.forEach((l, i) => { const o = inicioDaLinha(c, i), e = c.x + c.tx - medir(l, f) / 2, p = Math.max(a, o), q = Math.min(b, o + l.length); if (p > q || (a !== b && p === q) || (a === b && r.length)) return; const x = e + medir(l.slice(0, p - o), f); r.push({ x, y: topoDaLinha(c, i), w: e + medir(l.slice(0, q - o), f) - x, h }); }); return r;
+}
+
 // ——— desenho ———
+/** A ideia em que se escreve: contorno, cursor e trecho selecionado, desenhados na própria parede. */
+export interface Foco { id: string; a: number; b: number; cursor: boolean }
 export const corDoTexto = (c: Caixa) => (c.nivel < 2 ? "#ffffff" : "#2b2520");
-/** `escrevendo`: a caixa em que o usuário escreve (o texto dela fica por conta do campo de texto). */
-export function desenhar(cx: CanvasRenderingContext2D, cs: Caixa[], figuras: Map<string, CanvasImageSource>, escrevendo?: string | null) {
+export function desenhar(cx: CanvasRenderingContext2D, cs: Caixa[], figuras: Map<string, CanvasImageSource>, foco?: Foco | null) {
   cx.lineCap = "round"; cx.textBaseline = "middle"; cx.textAlign = "center";
   for (const c of cs) if (c.pai) { const p = c.pai, s = c.x >= p.x ? 1 : -1, x0 = p.x + (s * p.w) / 2 - s * 4, x1 = c.x - (s * c.w) / 2, k = Math.max(24, Math.abs(x1 - x0) * 0.5);
     cx.strokeStyle = c.cor; cx.lineWidth = c.nivel === 1 ? 5 : 3; cx.beginPath(); cx.moveTo(x0, p.y); cx.bezierCurveTo(x0 + s * k, p.y, x1 - s * k, c.y, x1, c.y); cx.stroke(); }
@@ -66,8 +86,12 @@ export function desenhar(cx: CanvasRenderingContext2D, cs: Caixa[], figuras: Map
     const x = c.x - c.w / 2, y = c.y - c.h / 2; cx.beginPath(); cx.roundRect(x, y, c.w, c.h, c.nivel === 0 ? 20 : c.nivel === 1 ? 12 : 9);
     if (c.nivel < 2) { cx.fillStyle = c.cor; cx.fill(); } else { cx.fillStyle = "#fffdf8"; cx.fill(); cx.strokeStyle = c.cor; cx.lineWidth = 1.8; cx.stroke(); }
     const g = c.no.s && figuras.get(c.no.s); if (g) { const w = (g as HTMLImageElement).width || 1, h = (g as HTMLImageElement).height || 1, k = c.fig / Math.max(w, h), meio = c.larg ? c.x - c.larg / 2 - 4 : c.x; cx.drawImage(g, meio - (w * k) / 2, c.y - (h * k) / 2, w * k, h * k); }
-    if (c.no.id === escrevendo) continue;
-    cx.font = fonteDe(c.nivel); cx.fillStyle = corDoTexto(c); const a = c.tam * LINHA; c.linhas.forEach((l, i) => cx.fillText(l, c.x + c.tx, c.y + (i - (c.linhas.length - 1) / 2) * a + 1));
+    const f = foco?.id === c.no.id ? foco : null, cor = corDoTexto(c);
+    if (f) { cx.strokeStyle = "#b8975e"; cx.lineWidth = 3; cx.beginPath(); cx.roundRect(x - 5, y - 5, c.w + 10, c.h + 10, c.nivel === 0 ? 24 : 15); cx.stroke();
+      if (f.a !== f.b) { cx.fillStyle = c.nivel < 2 ? "rgba(255,255,255,0.35)" : "rgba(31,95,168,0.25)"; for (const q of marcasDoTexto(c, f.a, f.b, medirNaTela)) cx.fillRect(q.x, q.y, q.w, q.h); } }
+    cx.font = fonteDe(c.nivel); cx.fillStyle = cor;
+    if (f && !c.linhas.length && !c.no.s) { cx.globalAlpha = 0.45; cx.fillText(c.nivel ? "Ideia" : "Tema", c.x, c.y + 1); cx.globalAlpha = 1; }
+    if (f?.cursor && f.a === f.b) for (const q of marcasDoTexto(c, f.a, f.b, medirNaTela)) cx.fillRect(q.x - 1, q.y + 1, 2, q.h - 2); const a = c.tam * LINHA; c.linhas.forEach((l, i) => cx.fillText(l, c.x + c.tx, c.y + (i - (c.linhas.length - 1) / 2) * a + 1));
   }
 }
 let regua: CanvasRenderingContext2D | null = null;

@@ -1,7 +1,7 @@
 import * as THREE from "three";
 import { expect, it } from "vitest";
-import { acharNo, arranjar, arrumado, comFilho, mudarNo, novoNo, paiDe, semNo, vazio, type Caixa, type No } from "./mapaMental";
-import { acharParede, papelNaParede } from "./mapaNaParede";
+import { acharNo, arranjar, arrumado, comFilho, folha, ideiaEm, letraEm, marcasDoTexto, mudarNo, novoNo, paiDe, semNo, vazio, type Caixa, type No } from "./mapaMental";
+import { acharParede, medidasDoPapel, papelNaParede, pontoDaTrilha, trilhaDaParede } from "./mapaNaParede";
 const medir = (t: string) => t.length * 8;
 const no = (id: string, t = id): No => ({ ...novoNo(t), id });
 const encosta = (a: Caixa, b: Caixa) => Math.abs(a.x - b.x) < (a.w + b.w) / 2 - 1 && Math.abs(a.y - b.y) < (a.h + b.h) / 2 - 1;
@@ -23,13 +23,22 @@ const chaoTeto = (s: THREE.Group) => { const t = new THREE.Mesh(new THREE.PlaneG
 it("parede curva: o papel acompanha a curva, sem esticar", () => {
   const s = new THREE.Group(), c = new THREE.Mesh(new THREE.CylinderGeometry(4, 4, 4, 96, 1, true), mat()); c.position.y = 2; s.add(c); chaoTeto(s); s.updateMatrixWorld(true);
   const h = acharParede(new THREE.Raycaster(new THREE.Vector3(0, 1.6, 0), new THREE.Vector3(0, 0, -1)), s, new Set())!; expect(h).toBeTruthy();
-  const { geo, k } = papelNaParede(s, h.ponto, h.n, 3, 1.5, new Set()); expect(k).toBe(1); expect(larguraReal(geo)).toBeCloseTo(3, 1);
+  const t = trilhaDaParede(s, h.ponto, h.n, new Set()), md = medidasDoPapel(t, 3, 1.5), k = md.k, geo = papelNaParede(s, t, md); expect(k).toBe(1); expect(larguraReal(geo)).toBeCloseTo(3, 1);
   const a = geo.getAttribute("position"); for (let i = 0; i < a.count; i++) { const r = Math.hypot(a.getX(i), a.getZ(i)); expect(r).toBeLessThan(4); expect(r).toBeGreaterThan(3.93); }
 });
 it("perto do canto e grande demais: escorrega para caber e encolhe por igual; chão não é parede", () => {
   const s = new THREE.Group(), f = new THREE.Mesh(new THREE.BoxGeometry(6, 4, 0.1), mat()), l = new THREE.Mesh(new THREE.BoxGeometry(0.1, 4, 8), mat()), l2 = l.clone(), p = new THREE.Mesh(new THREE.BoxGeometry(6, 0.1, 8), mat()); f.position.set(0, 2, -4.05); l.position.set(-3.05, 2, 0); l2.position.set(3.05, 2, 0); p.position.y = -0.05; s.add(f, l, l2, p); chaoTeto(s); s.updateMatrixWorld(true);
-  const x = (w: number, h: number) => { const g = papelNaParede(s, new THREE.Vector3(-2.5, 1.6, -4), new THREE.Vector3(0, 0, 1), w, h, new Set()); g.geo.computeBoundingBox(); return { ...g, b: g.geo.boundingBox! }; };
+  const x = (w: number, h: number) => { const t = trilhaDaParede(s, new THREE.Vector3(-2.5, 1.6, -4), new THREE.Vector3(0, 0, 1), new Set()), md = medidasDoPapel(t, w, h), geo = papelNaParede(s, t, md); geo.computeBoundingBox(); return { k: md.k, b: geo.boundingBox! }; };
   const a = x(3, 1); expect(a.k).toBe(1); expect(a.b.min.x).toBeGreaterThan(-3); expect(a.b.max.x - a.b.min.x).toBeCloseTo(3, 1);
   const g = x(12, 6); expect(g.k).toBeLessThan(0.5); expect(g.b.min.x).toBeGreaterThan(-3.01); expect(g.b.max.x).toBeLessThan(3.01); expect(g.b.max.y).toBeLessThan(4); expect(g.b.min.y).toBeGreaterThan(0);
   expect(acharParede(new THREE.Raycaster(new THREE.Vector3(0, 1.6, 0), new THREE.Vector3(0, -1, 0)), s, new Set())).toBeNull();
+});
+it("escrever na parede: clicar entre as letras e o cursor voltam ao mesmo lugar, também na 2ª linha", () => {
+  const c = arranjar(no("r", "Sociedade despersonificada em comum e em conta de participação"), medir)[0]; expect(c.linhas.length).toBeGreaterThan(1);
+  for (const i of [0, 5, 12, 40, c.no.t.length]) { const [q] = marcasDoTexto(c, i, i, medir); expect(letraEm(c, q.x, q.y + q.h / 2, medir)).toBe(i); }
+  expect(marcasDoTexto(c, 0, c.no.t.length, medir).length).toBe(c.linhas.length); expect(ideiaEm([c], c.x, c.y)).toBe(c); expect(ideiaEm([c], c.x + 900, c.y)).toBeNull();
+});
+it("o tema fica parado na parede quando o mapa cresce", () => {
+  const s = new THREE.Group(), f = new THREE.Mesh(new THREE.BoxGeometry(16, 4, 0.1), mat()); f.position.set(0, 2, -4.05); s.add(f); chaoTeto(s); const t = trilhaDaParede(s, new THREE.Vector3(0, 1.8, -4), new THREE.Vector3(0, 0, 1), new Set());
+  let r = no("r", "Tema"); for (let i = 0; i < 4; i++) { r = comFilho(r, "r", no(`a${i}`, "ideia")); const l = folha(arranjar(r, medir)), e = 0.0055, m = medidasDoPapel(t, l.w * e, l.h * e, -l.x0 * e, -l.y0 * e), p = pontoDaTrilha(t, m.ini - l.x0 * e * m.k, m.topo + l.y0 * e * m.k); expect(m.k).toBe(1); expect(p.x).toBeCloseTo(0, 3); expect(p.y).toBeCloseTo(1.8, 3); }
 });
