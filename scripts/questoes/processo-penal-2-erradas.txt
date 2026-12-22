@@ -1,0 +1,445 @@
+@7-4
+É facultativa: se não apresentada, o processo segue sem ela, bastando a intimação do réu; a defesa não precisa justificar o pedido de intimação de suas testemunhas (STJ, REsp 2.098.923).
+É obrigatória: se não apresentada, o juiz nomeia defensor para oferecê-la em 10 dias; a defesa deve justificar o pedido de intimação de suas testemunhas, sob pena de indeferimento pelo juiz.
+É obrigatória: se não apresentada, o juiz nomeia defensor para oferecê-la em 10 dias; o juiz pode trocar a oitiva das testemunhas de defesa por declarações escritas juntadas aos autos.
+É obrigatória e antecede o recebimento da denúncia, tendo por objetivo principal a sua rejeição; se não apresentada, o juiz nomeia defensor para oferecê-la em 10 dias (REsp 2.098.923).
+@7-5
+Ocorre com o réu citado por edital que não comparece; o efeito é dispensar sua intimação para os demais atos, salvo sentença condenatória ou absolutória imprópria, seguindo o processo.
+Ocorre com o réu citado pessoalmente ou por hora certa que não comparece; o efeito é a presunção relativa de veracidade dos fatos narrados na denúncia, que a defesa pode afastar.
+Ocorre com o réu citado pessoalmente ou por hora certa que não comparece; o efeito é dispensar sua intimação para os demais atos e também a nomeação de defensor para o processo.
+Ocorre com o réu citado pessoalmente ou por hora certa que não comparece; o efeito é dispensar sua intimação e impedi-lo de voltar a participar dos atos seguintes do processo.
+@7-6
+Excludente de ilicitude manifesta, excludente de culpabilidade manifesta (inclusive inimputabilidade, com medida de segurança) ou fato evidentemente atípico.
+Excludente de ilicitude manifesta, falta de justa causa, ausência de indícios de autoria ou extinção da punibilidade, resolvida a dúvida em favor do réu.
+Excludente de ilicitude provável, ainda que não manifesta, excludente de culpabilidade (salvo inimputabilidade), fato atípico ou extinção da punibilidade.
+Excludente de ilicitude manifesta, excludente de culpabilidade manifesta, fato evidentemente atípico ou prescrição em perspectiva, pela pena provável.
+@7-7
+RESE nos incisos I a III e apelação no inciso IV (extinção da punibilidade).
+Apelação em todos os incisos, por se tratar sempre de sentença de mérito.
+RESE em todos os incisos, porque a decisão é dada no início do processo.
+Apelação nos incisos I e II e RESE nos incisos III (fato atípico) e IV.
+@7-8
+No comum ocorre após a resposta à acusação e admite absolvição imprópria; no Júri ocorre ao fim da primeira fase e não a admite, porque só os jurados podem reconhecer a inimputabilidade do acusado em plenário.
+No comum ocorre ao fim da instrução e não admite absolvição imprópria; no Júri ocorre após a resposta à acusação e admite absolvição imprópria se a inimputabilidade for a única tese defensiva do acusado.
+No comum ocorre após a resposta à acusação e não admite absolvição imprópria; no Júri ocorre ao fim da primeira fase e admite absolvição imprópria mesmo quando há outras teses defensivas alegadas.
+No comum e no Júri ocorre no mesmo momento, após a resposta à acusação; a diferença é que só no Júri se admite absolvição imprópria, desde que a inimputabilidade seja a única tese da defesa do réu.
+@7-9
+Deve ter motivação exaustiva sobre todas as teses da defesa (STJ, RHC 55.468), e não há preclusão pro judicato que impeça reavaliar depois a matéria já decidida.
+Deve ter motivação sucinta, para evitar prejulgamento (STJ, RHC 55.468), mas há preclusão pro judicato, que impede o juiz de reavaliar depois as mesmas questões.
+Dispensa qualquer motivação, para evitar prejulgamento (STJ, RHC 55.468), e não há preclusão pro judicato que impeça reavaliar depois (AgRg no AREsp 1.673.326).
+Deve antecipar o exame do mérito, com motivação completa, para permitir à defesa preparar a instrução, e não há preclusão pro judicato que impeça reavaliar depois.
+@7-10
+30 dias no ordinário (art. 400) e 60 dias no sumário (art. 531).
+60 dias no ordinário (art. 400) e também no sumário (art. 531).
+90 dias no ordinário (art. 400) e 30 dias no sumário (art. 531).
+60 dias no ordinário (art. 400) e 15 dias no sumário (art. 531).
+@7-11
+Foi introduzido pela Constituição de 1988, tem status constitucional e não admite exceções, sendo nula a sentença dada por juiz diverso daquele que tenha presidido a instrução do feito.
+Foi introduzido pela Lei 11.719/08 (art. 399, §2º), tem status legal e admite exceções, como o afastamento do juiz, mas impede a carta precatória e a videoconferência na instrução.
+Foi introduzido pela Lei 11.719/08 só para o Tribunal do Júri, em que o juiz presidente deve atuar nas duas fases, e não se aplica ao procedimento comum, ordinário ou sumário.
+Foi introduzido pelo Código de 1941 em sua redação original, tem status legal e admite exceções, como afastamento do juiz, carta precatória, videoconferência e magistrados instrutores.
+@7-12
+Irrelevantes, impertinentes ou protelatórias, sem necessidade de fundamentar.
+Irrelevantes, impertinentes ou protelatórias, inclusive o exame de corpo de delito.
+Só a pedido do MP, que é quem tem o ônus de provar os fatos narrados na denúncia.
+Só as requeridas pela defesa, pois as da acusação já foram admitidas com a denúncia.
+@7-13
+É vedado invocar a vida sexual pregressa ou o modo de vida da vítima, sob pena de nulidade, que a própria defesa pode alegar, ainda que a tenha provocado, e são nulas as provas obtidas em desrespeito à dignidade da vítima, podendo a nulidade ser arguida pelo MP ou pela vítima.
+É vedado à defesa, mas não ao juiz, invocar a vida sexual pregressa ou o modo de vida da vítima, que podem ser considerados na dosimetria da pena; e são nulas as provas obtidas em desrespeito à dignidade da vítima, podendo a nulidade ser arguida pelo MP ou por ela.
+É permitido invocar a vida sexual pregressa ou o modo de vida da vítima, desde que haja relação com a tese da defesa, por força da plenitude de defesa; mas são nulas as provas obtidas em desrespeito à dignidade da vítima, nulidade que só o MP pode arguir nos autos.
+É vedado invocar a vida sexual pregressa ou o modo de vida da vítima, sob pena de nulidade; se o desrespeito ocorrer na audiência, a sentença absolutória será sempre anulada, ainda que se funde em provas independentes do depoimento prestado pela vítima em juízo.
+@7-14
+São orais, 10 minutos prorrogáveis por 10, podendo ser substituídas por memoriais em 5 dias pela complexidade ou número de réus; o assistente tem 10 minutos, prorrogando-se igualmente o tempo da defesa.
+São orais, 20 minutos prorrogáveis por 10, podendo ser substituídas por memoriais, em prazo comum de 10 dias, pela complexidade ou número de réus; o assistente tem 10 minutos, após a fala do MP na audiência.
+São orais, 20 minutos prorrogáveis por 10, podendo ser substituídas por memoriais em 5 dias pela complexidade ou número de réus; o assistente tem 10 minutos e fala por último, depois da defesa do acusado.
+São sempre escritas, por memoriais em 5 dias para cada parte, salvo se todas elas aceitarem os debates orais; o assistente tem o mesmo prazo do MP, prorrogando-se de modo igual o prazo dado à defesa.
+@7-15
+O delator deve manifestar-se após o delatado, pois sua colaboração precisa ser confirmada.
+Todos devem manifestar-se em prazo comum, por serem corréus com os mesmos direitos (HC 157.627).
+A ordem é indiferente, pois a inversão entre eles não gera nulidade nem prejuízo (HC 157.627).
+O delatado deve manifestar-se após o delator só se houver pedido expresso antes da instrução.
+@7-16
+Do defensor: nulidade, devendo o réu ser intimado a constituir outro; do querelante na ação privada exclusiva: o MP assume a ação; na subsidiária: perempção; do assistente: nenhuma consequência.
+Do defensor: nenhuma, se o réu foi intimado e ficou inerte, sendo válida a sentença; do querelante na ação privada exclusiva: perempção; na subsidiária: o MP retoma a ação; do assistente: nenhuma.
+Do defensor: nulidade, devendo o réu ser intimado a constituir outro; do querelante na ação privada exclusiva: perempção; na subsidiária: o MP retoma a ação; do assistente: nulidade relativa.
+Do defensor: nulidade, devendo o juiz nomear dativo sem ouvir antes o réu; do querelante na ação privada exclusiva: perempção, que alcança também a subsidiária; do assistente: nenhuma.
+@8-1
+É órgão político, que não integra o Judiciário por não constar do art. 92 da CF, colegiado e heterogêneo (juiz presidente e 25 jurados), com competência mínima para crimes dolosos contra a vida, que pode ser ampliada por lei.
+É órgão do Judiciário de 1ª instância, da Justiça Comum (estadual ou federal), Militar e Eleitoral, colegiado e heterogêneo (juiz presidente e 25 jurados), com competência mínima para crimes dolosos contra a vida, que a lei pode ampliar.
+É órgão do Judiciário de 1ª instância, da Justiça Comum (estadual ou federal), colegiado e heterogêneo (juiz presidente e 25 jurados), com competência fixa para crimes dolosos contra a vida, que a lei não pode ampliar nem reduzir.
+É órgão do Judiciário de 1ª instância, da Justiça Comum (estadual ou federal), colegiado e heterogêneo (juiz presidente e 25 jurados), com competência mínima para crimes dolosos contra a vida, que emenda constitucional pode suprimir.
+@8-2
+A ampla defesa é própria do Júri e permite argumentos extrajurídicos; a plenitude de defesa vale para todo processo, mas só no plano jurídico.
+A plenitude de defesa é própria do Júri e tem caráter absoluto, admitindo qualquer tese, inclusive a da legítima defesa da honra (HC 85.969).
+A plenitude de defesa é própria do Júri e permite argumentos extrajurídicos; a defesa inefetiva, porém, não anula o julgamento (HC 85.969).
+São expressões sinônimas, e tanto no Júri como nos demais processos a defesa fica limitada aos argumentos jurídicos admitidos no próprio CPP.
+@8-3
+É inconstitucional e não pode ser usada pela defesa em plenário, mas pode ser invocada no inquérito e na primeira fase; e não fere a soberania o provimento de apelação que anula absolvição pelo quesito genérico que possa repristinar a tese.
+É inconstitucional e não pode ser usada, direta ou indiretamente, por nenhum sujeito processual, sob pena de nulidade; mas fere a soberania dos veredictos o provimento de apelação que anula absolvição pelo quesito genérico fundada na tese.
+É inconstitucional e não pode ser usada, direta ou indiretamente, por nenhum sujeito processual, sob pena de nulidade, que a própria defesa pode alegar, mesmo que a tenha provocado, para obter novo julgamento em caso de condenação do acusado.
+É constitucional quando usada como argumento extrajurídico, por força da plenitude de defesa, embora não configure excludente de ilicitude; e fere a soberania dos veredictos o provimento de apelação que anula a absolvição dada pelos jurados.
+@8-4
+O voto é sigiloso; a votação ocorre em sala especial com publicidade restrita, na presença do réu; os jurados não podem comunicar-se sobre o processo, mas usar o celular para avisar que foram sorteados não quebra a incomunicabilidade (AO 1.047); uso prolongado do celular nos debates gera nulidade.
+O voto é sigiloso; a votação ocorre em sala especial com publicidade restrita; a incomunicabilidade é absoluta, e até usar o celular para avisar que foram sorteados gera a nulidade do julgamento (AO 1.047), assim como o uso prolongado do aparelho durante os debates em plenário (STJ, 2025).
+O voto é sigiloso; a votação ocorre em sala especial com publicidade restrita; todos os sete votos devem ser apurados e divulgados em cada quesito, para que se conheça o placar exato; os jurados não podem comunicar-se sobre o processo, sob pena de nulidade do julgamento (AO 1.047).
+O voto é sigiloso; a sala especial, porém, foi considerada inconstitucional, por ofensa à publicidade, e a votação deve ocorrer em plenário aberto; os jurados não podem comunicar-se sobre o processo, mas usar o celular para avisar que foram sorteados não quebra a incomunicabilidade.
+@8-5
+Permite juízo rescindente e rescisório: o tribunal cassa o veredicto e desde logo absolve ou condena o réu, sem mandá-lo a novo júri.
+Permite só juízo rescindente: o tribunal cassa e manda a novo júri, admitindo-se segunda apelação pelo mesmo motivo contra o novo julgado.
+Permite que o tribunal afaste diretamente a qualificadora reconhecida pelos jurados e refaça a pena, sem mandar o réu a novo júri no caso.
+Não é cabível contra absolvição, por força da soberania dos veredictos, mas permite cassar a condenação e mandar o réu a novo júri popular.
+@8-6
+É cabível; é pacífico que o tribunal só pode fazer juízo rescindente, não rescisório.
+É incabível, porque a soberania dos veredictos impede rever a decisão dos jurados.
+É cabível em favor da defesa e também da acusação, se houver prova nova do crime.
+É cabível, mas depende de prévia autorização do juiz presidente do Tribunal do Júri.
+@8-7
+Só pode ser imediata se a pena for igual ou superior a 15 anos.
+Só pode ocorrer após o trânsito em julgado da sentença condenatória.
+Só pode ocorrer depois que o tribunal julgar a apelação da defesa.
+Pode ser imediata, desde que o réu já estivesse preso no processo.
+@8-8
+Latrocínio (Súmula 603), extorsão mediante sequestro com morte, genocídio e infanticídio, quando praticado sob a influência do estado puerperal.
+Feminicídio, vicaricídio e remoção ilegal de órgãos com resultado morte (RE 1.313.494), por serem crimes previstos em leis penais especiais.
+Induzimento ao suicídio, aborto provocado por terceiro e extorsão mediante sequestro com morte, por não serem crimes de homicídio doloso.
+Homicídio simples, latrocínio (Súmula 603) e genocídio, ficando com o Júri apenas o homicídio qualificado e o feminicídio consumado ou tentado.
+@8-9
+O foro previsto exclusivamente na Constituição estadual prevalece sobre a competência do Júri (SV 45), assim como o foro previsto na CF, com ou sem nexo funcional.
+A competência do Júri prevalece sobre qualquer foro por prerrogativa de função, previsto na Constituição estadual (SV 45) ou na CF, por ser garantia fundamental.
+A competência do Júri prevalece sobre foro previsto exclusivamente na Constituição estadual (SV 45) e também sobre o foro do prefeito, previsto na CF para o TJ.
+A competência do Júri prevalece sobre o foro previsto na CF, com nexo funcional, mas cede diante do foro previsto exclusivamente na Constituição estadual (SV 45).
+@8-10
+Todos os crimes vão à Justiça Militar da União, porque foram praticados por militar da ativa em lugar sujeito à administração militar, com unidade de processo.
+Todos os crimes vão ao Tribunal do Júri, que tem força atrativa sobre os conexos, inclusive os praticados contra bens castrenses, com unidade de julgamento.
+O feminicídio vai à Justiça Militar da União e os crimes contra bens castrenses ficam no Júri federal, com separação obrigatória dos processos, sem bis in idem.
+O feminicídio vai ao Júri e os crimes contra bens castrenses ficam na Justiça Militar da União, com separação facultativa, a critério do juízo que primeiro atuar.
+@8-11
+Mantém-nos no Tribunal do Júri, alterando o art. 78, I, do CPP só para afastar dele os crimes conexos da lei.
+Desloca-os para a Justiça Federal, por se tratar de crime organizado, regra questionada no STF em ADIs de partidos.
+Desloca-os para as Varas Criminais Colegiadas, alterando o art. 78, I, do CPP, regra já declarada constitucional pelo STF.
+Submete-os a um Júri especial, com 21 jurados e identidade protegida, regra que é questionada no STF em ADIs.
+@8-12
+Acusação e defesa arrolam até 5 testemunhas; o MP é ouvido em 5 dias sobre preliminares e documentos; alegações orais de 20 minutos prorrogáveis por 10, individuais por réu; o procedimento deve terminar em 90 dias.
+Acusação e defesa arrolam até 8 testemunhas; o MP é ouvido em 5 dias sobre preliminares e documentos; não há alegações finais, para não influir nos jurados; o procedimento deve terminar no prazo de 90 dias corridos.
+Acusação e defesa arrolam até 8 testemunhas; o MP é ouvido em 5 dias sobre preliminares e documentos; alegações orais de 20 minutos prorrogáveis por 10, individuais por réu; o procedimento deve terminar em 60 dias.
+Acusação e defesa arrolam até 8 testemunhas; o MP não é ouvido sobre preliminares e documentos da defesa; alegações orais de 20 minutos prorrogáveis por 10, tempo único para todos os réus; o prazo total é de 90 dias.
+@8-13
+Gera sempre nulidade absoluta, com prejuízo presumido, porque as alegações finais são o momento principal da defesa também na primeira fase; o juiz deve anular a pronúncia e reabrir o prazo para que ela as apresente.
+Em regra não gera nulidade, podendo ser estratégia de guardar argumentos para o plenário; e a 6ª Turma do STJ dispensa a intimação do réu, mesmo quando ele não tenha deliberado sobre a omissão de seu advogado.
+Em regra não gera nulidade, mas impede a pronúncia: diante da omissão, o juiz deve impronunciar o acusado, por falta de contraditório sobre a prova, e abrir vista ao MP para que ofereça nova denúncia no caso.
+Em regra gera perempção, que extingue a punibilidade do acusado nos crimes dolosos contra a vida; mas a 6ª Turma do STJ entende que, se não houve deliberação do réu, deve-se intimá-lo para constituir novo advogado.
+@8-14
+Ocorre sem prova da materialidade ou indícios de autoria; faz coisa julgada material; por isso, não admite nova denúncia, ainda que surja prova nova do fato; cabe apelação.
+Ocorre sem prova da materialidade ou indícios de autoria; faz coisa julgada formal; enquanto não extinta a punibilidade, admite nova denúncia com prova nova; cabe RESE, não apelação.
+Ocorre quando provada a inexistência do fato ou a negativa de autoria; faz coisa julgada formal; enquanto não extinta a punibilidade, admite nova denúncia; cabe apelação do MP.
+Ocorre sem prova da materialidade ou indícios de autoria; faz coisa julgada formal; o juiz deve julgar, na mesma decisão, o crime conexo; admite nova denúncia com prova nova.
+@8-15
+A decisão de impronúncia é transformada em pronúncia, por provimento da apelação do Ministério Público.
+O réu pronunciado é absolvido pelos jurados em plenário, o que torna sem efeito a decisão de pronúncia.
+A decisão de pronúncia é transformada em desclassificação, por provimento do RESE ou retratação do juiz.
+O MP desiste da acusação depois da pronúncia, e o juiz presidente dissolve o Conselho de Sentença.
+@9-1
+Ocorre quando o juiz entende que não há crime doloso contra a vida, remetendo os autos ao juízo competente com a nova classificação já fixada, que vincula o novo juiz; o réu preso fica à disposição deste, que decide fundamentadamente.
+Ocorre quando o juiz entende que não há crime doloso contra a vida, remetendo os autos ao juízo competente sem fixar nova classificação; o réu preso deve ser solto de imediato, pois a prisão foi decretada por juízo incompetente.
+Ocorre quando o juiz troca um crime doloso contra a vida por outro também doloso contra a vida, como homicídio por infanticídio, remetendo os autos ao juízo competente sem fixar nova classificação do fato imputado ao réu preso.
+Ocorre quando o juiz entende que faltam indícios de autoria do crime doloso contra a vida, remetendo os autos ao juízo competente sem fixar nova classificação; o réu preso fica à disposição do novo juiz, que decide sobre a prisão.
+@9-2
+Apelação (art. 593, II), pelo MP, querelante ou assistente (posição predominante), e pela defesa se a desclassificação for para crime mais grave.
+RESE (art. 581, II), só pelo MP, sem legitimidade do querelante, do assistente ou da defesa, ainda que a desclassificação seja para crime mais grave.
+Nenhum: a decisão é irrecorrível, restando ao juízo que recebe os autos suscitar o conflito negativo de competência perante o tribunal respectivo.
+Carta testemunhável (art. 639), pelo MP, querelante ou assistente, e pela defesa em qualquer caso, ainda que a desclassificação lhe seja favorável.
+@9-3
+Cabe quando provada a inexistência do fato, provada a negativa de autoria, o fato não for infração penal ou houver excludente; admite absolvição imprópria mesmo que haja outras teses defensivas; faz coisa julgada material; cabe apelação da decisão.
+Cabe quando houver dúvida sobre a existência do fato ou sobre a autoria, o fato não for infração penal ou houver excludente; admite absolvição imprópria se a inimputabilidade for a única tese defensiva; faz coisa julgada material; cabe apelação.
+Cabe quando provada a inexistência do fato, provada a negativa de autoria, o fato não for infração penal ou houver excludente; não admite absolvição imprópria, que é reservada aos jurados; faz coisa julgada só formal; cabe apelação.
+Cabe quando provada a inexistência do fato, provada a negativa de autoria, o fato não for infração penal ou houver excludente; admite absolvição imprópria se a inimputabilidade for a única tese defensiva; faz coisa julgada material; cabe RESE.
+@9-4
+Absolver sumariamente pelo feminicídio, com medida de segurança, e remeter o outro crime ao juízo comum.
+Absolver sumariamente por ambos os crimes, com medida de segurança, pois a inimputabilidade está comprovada.
+Impronunciar o acusado por ambos os crimes, pois a inimputabilidade afasta os indícios de autoria.
+Pronunciar o acusado só pelo feminicídio e absolvê-lo desde logo pelo descumprimento da medida protetiva.
+@9-5
+Pode basear-se só em elementos do inquérito, porque o art. 155 do CPP não se aplica à pronúncia, simples juízo de admissibilidade; o testemunho de ouvir dizer é lícito, mas sozinho não basta; em contextos de intimidação e crime organizado, o testemunho indireto qualificado pode ter maior relevo.
+Não pode basear-se só em elementos do inquérito (ressalvadas provas cautelares, não repetíveis e antecipadas); o testemunho de ouvir dizer é prova ilícita e deve ser desentranhado; em contextos de intimidação e crime organizado, a falta de testemunhas diretas leva sempre à impronúncia do acusado.
+Não pode basear-se em elementos do inquérito, nem mesmo em provas cautelares, não repetíveis e antecipadas; o testemunho de ouvir dizer é lícito, mas sozinho não basta; em contextos de intimidação e crime organizado, o testemunho indireto qualificado pode ter maior relevo, com controle judicial.
+Não pode basear-se só em elementos do inquérito (ressalvadas provas cautelares, não repetíveis e antecipadas); o testemunho de ouvir dizer é lícito e, se prestado em juízo, basta sozinho para a pronúncia em qualquer caso, com ou sem contexto de intimidação, pois a dúvida é resolvida pelos jurados.
+@9-6
+Exige-se certeza da autoria além de dúvida razoável, o mesmo padrão da condenação; havendo qualquer dúvida, o réu deve ser impronunciado pelo juiz da causa.
+Exige-se preponderância de provas incriminatórias; havendo dúvida sobre essa preponderância, aplica-se o in dubio pro societate e o réu deve ser pronunciado.
+Basta qualquer indício de autoria, ainda que isolado; havendo dúvida, aplica-se o in dubio pro societate, que tem amparo na soberania dos veredictos do Júri.
+Exige-se preponderância de provas incriminatórias; havendo dúvida sobre essa preponderância, aplica-se o in dubio pro reo e o réu deve ser absolvido sumariamente.
+@9-7
+Materialidade, indícios de autoria, dispositivo legal, tipos por extensão (tentativa, omissão, concurso), qualificadoras e causas de aumento; deve conter também as causas de diminuição (como o privilégio), as agravantes e as atenuantes.
+Materialidade, indícios de autoria e dispositivo legal; não deve conter qualificadoras nem causas de aumento, que o MP apresenta só em plenário, nem causas de diminuição (como o privilégio), agravantes e atenuantes do crime.
+Materialidade, certeza da autoria, dispositivo legal, tipos por extensão (tentativa, omissão, concurso), qualificadoras e causas de aumento; não deve conter causas de diminuição (como o privilégio), agravantes e atenuantes.
+Materialidade, indícios de autoria, dispositivo legal, tipos por extensão (tentativa, omissão, concurso), qualificadoras e agravantes; não deve conter causas de aumento, causas de diminuição (como o privilégio) e atenuantes.
+@9-8
+Gera nulidade da pronúncia, mas basta envelopar a decisão e retirá-la da vista dos jurados, segundo STF e STJ atual, sem proferir outra.
+Não gera nulidade depois da reforma de 2008, porque os jurados deixaram de receber cópia da pronúncia, segundo o STF e o STJ atual.
+Gera nulidade só relativa, que depende de prova da influência sobre os jurados e se convalida se não for arguida antes do plenário.
+Gera nulidade da pronúncia e dos atos seguintes; o mesmo vício também anula a sentença condenatória, se o juiz afirmar a culpa do réu.
+@9-9
+Submeter o réu ao Júri, limitar a acusação em plenário, precluir nulidades relativas anteriores, interromper a prescrição (salvo se depois houver desclassificação — Súmula 191 STJ) e tornar-se imodificável após preclusa, salvo circunstância superveniente.
+Submeter o réu ao Júri, limitar a acusação em plenário, precluir nulidades relativas anteriores, suspender a prescrição até o julgamento pelos jurados (Súmula 191 STJ) e tornar-se imodificável após preclusa, mesmo diante de circunstância superveniente.
+Submeter o réu ao Júri, com sua prisão automática até o julgamento, limitar a acusação em plenário, precluir nulidades relativas anteriores, interromper a prescrição e tornar-se imodificável após preclusa, salvo no caso de circunstância superveniente.
+Submeter o réu ao Júri, limitar a acusação e a defesa em plenário, impedindo esta de alegar causa de diminuição não reconhecida, precluir nulidades relativas anteriores, interromper a prescrição e tornar-se imodificável, salvo circunstância superveniente.
+@9-10
+A prisão é automática para o réu reincidente; para os demais, o juiz decide motivadamente; o réu preso é intimado pessoalmente e o solto não encontrado, por edital.
+Não há prisão automática: o juiz decide motivadamente sobre prisão ou cautelares; o réu preso é intimado por edital, e o solto não encontrado, na pessoa do defensor.
+Não há prisão automática: o juiz decide motivadamente sobre prisão ou cautelares; se o réu solto não for encontrado, o processo fica paralisado até a sua intimação pessoal.
+Não há prisão automática: o juiz decide motivadamente sobre prisão ou cautelares; o réu preso é intimado pessoalmente, e o defensor constituído também, sob pena de nulidade.
+@9-11
+Incluí-las de ofício na pronúncia, com nova citação, aplicando-se o art. 80 do CPP.
+Remeter os autos ao delegado por 30 dias, para novo inquérito contra essas pessoas.
+Anular o processo desde a denúncia, por ofensa à indivisibilidade da ação penal.
+Suspender o processo contra o réu pronunciado até que o MP denuncie os demais.
+@9-12
+Aplica-se às duas fases do Júri, por interesse da ordem pública, dúvida sobre a imparcialidade do júri, segurança do réu ou excesso de serviço (6 meses do trânsito da pronúncia); é decidido pelo tribunal; não cabe na pendência de recurso contra a pronúncia.
+Aplica-se só ao julgamento em plenário, por interesse da ordem pública, dúvida sobre a imparcialidade do júri, segurança do réu ou excesso de serviço (6 meses do trânsito da pronúncia); é decidido pelo juiz presidente, ouvidas as partes, com recurso ao tribunal.
+Aplica-se só ao julgamento em plenário, por interesse da ordem pública, dúvida sobre a imparcialidade do júri, que se presume da repercussão do caso na mídia, segurança do réu ou excesso de serviço (6 meses do trânsito da pronúncia); é decidido pelo tribunal.
+Aplica-se só ao julgamento em plenário, por interesse da ordem pública, dúvida sobre a imparcialidade do júri, segurança do réu ou excesso de serviço (6 meses do trânsito da pronúncia); é decidido pelo tribunal, que remete o processo sempre à capital do Estado.
+@9-13
+É válida a decisão sem audiência da defesa, se o pedido for do MP (Súmula 712); o juiz presidente é ouvido quando não for o requerente; o relator pode suspender o julgamento; não há recurso próprio, cabendo HC contra a decisão.
+É nula a decisão sem audiência da defesa (Súmula 712); o juiz presidente é ouvido quando não for o requerente; o relator pode suspender o julgamento; contra a decisão cabe RESE, além de HC e dos recursos extraordinários.
+É nula a decisão sem audiência da defesa (Súmula 712); só o MP pode requerer a medida, ouvido o juiz presidente; o relator pode suspender o julgamento; não há recurso próprio, cabendo HC e recursos extraordinários.
+É nula a decisão sem audiência da defesa (Súmula 712); o pedido segue o rito do IDC, julgado pelo STJ a requerimento do PGR; o relator pode suspender o julgamento; não há recurso próprio, cabendo apenas o HC da defesa.
+@9-14
+Não: com a decisão dos jurados, preclui a medida para sempre.
+Só por excesso de serviço surgido após o julgamento anulado.
+Sim, sempre que a defesa pedir e o réu tiver sido condenado.
+Só quanto a fato ocorrido antes da pronúncia já preclusa.
+@10-1
+Sim, para a posição majoritária (STF, HC 143.767): a pronúncia ainda não está preclusa.
+Não, salvo o recurso extraordinário, que tem efeito suspensivo por força da Constituição.
+Sim, salvo se o réu estiver preso, caso em que o julgamento deve ocorrer desde logo.
+Não, desde que o relator do recurso no tribunal superior autorize a sessão de julgamento.
+@10-2
+Arrolá-la (até 8) com cláusula de imprescindibilidade, indicar o endereço e requerer intimação por mandado.
+Arrolá-la (até 5) e indicar o endereço, pois a intimação por mandado e a imprescindibilidade se presumem.
+Arrolá-la (até 5) e requerer, na abertura da sessão, a condução coercitiva da testemunha que não comparecer.
+Apenas arrolá-la (até 5), pois a ausência de testemunha intimada adia sempre o julgamento em plenário.
+@10-3
+Até 3 dias úteis antes da sessão em que vá atuar.
+Até a preclusão da decisão que pronunciou o réu.
+Até a abertura da sessão em que pretenda atuar.
+Até 10 dias antes da sessão em que queira atuar.
+@10-4
+O serviço é obrigatório para maiores de 21 anos de notória idoneidade; maiores de 70 podem pedir dispensa; a alfabetização é imprescindível; quem integrou Conselho nos 12 meses anteriores à lista geral fica dela excluído.
+O serviço é obrigatório para maiores de 18 anos de notória idoneidade; maiores de 70 estão impedidos de servir; a alfabetização é imprescindível; quem integrou Conselho nos 12 meses anteriores à lista geral fica excluído.
+O serviço é obrigatório para maiores de 18 anos de notória idoneidade; maiores de 70 podem pedir dispensa; a alfabetização é dispensável, pela vedação à discriminação; quem integrou Conselho nos 12 meses anteriores é excluído.
+O serviço é obrigatório para maiores de 18 anos de notória idoneidade; maiores de 70 podem pedir dispensa; a alfabetização é imprescindível; quem integrou Conselho nos 12 meses anteriores tem preferência na nova lista geral.
+@10-5
+Impõe multa de 1 a 10 salários mínimos, conforme a condição econômica do jurado que se recusar.
+Impõe serviço alternativo, sob pena de perda definitiva dos direitos políticos do jurado recusante.
+Não tem consequência, pois a liberdade de crença e de convicção dispensa qualquer outra prestação.
+Configura crime de desobediência, salvo se o jurado aceitar prestar o serviço em outra sessão.
+@10-6
+Falta injustificada do MP: o juiz nomeia promotor ad hoc e segue o julgamento; falta injustificada do advogado: adia-se uma só vez, intimando-se a Defensoria (mínimo 10 dias); acusado solto intimado, assistente e advogado do querelante: não adiam; acusado preso não conduzido: adia, salvo pedido de dispensa.
+Falta injustificada do MP: adia-se e comunica-se ao PGJ; falta injustificada do advogado: adia-se uma só vez, com multa de 10 a 100 salários mínimos aplicada pelo juiz; acusado solto intimado, assistente e advogado do querelante: não adiam; acusado preso não conduzido: adia, salvo pedido de dispensa.
+Falta injustificada do MP: adia-se e comunica-se ao PGJ; falta injustificada do advogado: adia-se quantas vezes for preciso, até o réu constituir outro; acusado solto intimado e advogado do querelante: não adiam; assistente: adia; acusado preso não conduzido: adia, salvo pedido de dispensa dele e do defensor.
+Falta injustificada do MP: adia-se e comunica-se ao PGJ; falta injustificada do advogado: adia-se uma só vez, intimando-se a Defensoria (mínimo 10 dias); acusado solto intimado, assistente e advogado do querelante: não adiam; acusado preso não conduzido: o julgamento prossegue, representado pelo defensor.
+@10-8
+Motivadas (impedimento, suspeição) limitam-se a 3 por parte; imotivadas são ilimitadas (defesa primeiro); havendo réus com mesmo defensor, o STJ garante as recusas a cada réu.
+Motivadas (impedimento, suspeição) são ilimitadas; imotivadas, até 3 por parte (MP primeiro); havendo réus com mesmo defensor, o STJ garante as recusas imotivadas a cada réu.
+Motivadas (impedimento, suspeição) são ilimitadas; imotivadas, até 3 por parte (defesa primeiro); havendo réus com mesmo defensor, o STJ admite só 3 recusas imotivadas no total.
+Motivadas (impedimento, suspeição) são ilimitadas; imotivadas, até 3 por parte (defesa primeiro); o jurado recusado sem motivo volta à urna e pode ser sorteado de novo na sessão.
+@10-9
+Nulidade relativa do julgamento (Súmula 206 STF); após 2008, só se anula se o placar for de 4 a 3, quando o voto do impedido fez diferença.
+Mera irregularidade, porque o jurado já conhecia o processo e pode julgá-lo melhor; após 2008, a Súmula 206 do STF perdeu a sua aplicação.
+Nulidade do julgamento (Súmula 206 STF), mas só se a defesa tiver recusado o jurado no sorteio, pois do contrário a matéria está preclusa.
+Nenhuma, se o julgamento anterior foi anulado por vício formal; há nulidade só quando o primeiro júri foi cassado por contrariar a prova.
+@10-10
+Nas testemunhas da defesa, o defensor pergunta antes do MP; jurados perguntam diretamente, sem intermédio do juiz; só se leem peças de precatória e provas cautelares, antecipadas ou não repetíveis; algemas só se absolutamente necessárias.
+Nas testemunhas da defesa, o MP pergunta antes do defensor; jurados perguntam por intermédio do juiz; pode-se ler qualquer peça dos autos, inclusive carta psicografada; algemas só se absolutamente necessárias à ordem dos trabalhos.
+Nas testemunhas da defesa, o defensor pergunta antes do MP; jurados perguntam por intermédio do juiz; o acusado é interrogado antes das testemunhas, para que os jurados conheçam a sua versão; algemas só se absolutamente necessárias.
+Nas testemunhas da defesa, o defensor pergunta antes do MP; jurados perguntam por intermédio do juiz; só se leem peças de precatória e provas cautelares, antecipadas ou não repetíveis; o uso de algemas é a regra para o réu preso.
+@10-11
+1h30 para acusação e defesa, 1h de réplica e 1h de tréplica; com mais de um réu, +1 hora e réplica/tréplica em dobro; o juiz pode reduzir o tempo de ofício, conforme o caso, mas as partes não podem acordar outra divisão.
+1h30 para acusação e defesa, 1h de réplica e 1h de tréplica, que cabe à defesa mesmo sem réplica da acusação; com mais de um réu, +1 hora e réplica/tréplica em dobro; as partes podem acordar outra divisão do tempo.
+1h para acusação e defesa, 30 minutos de réplica e 30 de tréplica; com mais de um réu, +1 hora e réplica/tréplica em dobro; as partes podem acordar outra divisão do tempo (HC 703.912), mas o juiz não pode alterá-la.
+1h30 para acusação e defesa, 1h de réplica e 1h de tréplica; com mais de um réu, +1 hora e réplica/tréplica em dobro; o aparte pode durar até 10 minutos, descontados do tempo de quem falava quando ele foi concedido.
+@10-12
+É permitido: a antecedência de 3 dias úteis só se exige da defesa, porque o MP atua no interesse da sociedade e pode juntar prova sobre o fato a qualquer tempo.
+É permitido: basta juntar o documento ou objeto com 24 horas de antecedência, com ciência à outra parte; a regra vale para ambas as partes no julgamento.
+É vedado: documento ou objeto sobre matéria de fato deve ser juntado com 10 dias úteis de antecedência, com ciência à outra parte; a regra vale para as duas partes.
+É permitido: a vedação legal só alcança a leitura de jornais e escritos em plenário, e não a exibição de vídeos, que pode ser feita com ciência prévia à outra parte.
+@10-13
+À vida pregressa do acusado, ainda que os documentos tenham sido juntados aos autos no prazo legal, e ao silêncio dele em seu prejuízo.
+A nenhuma decisão judicial dos autos, inclusive a que converteu o flagrante em preventiva, pois o rol legal é só exemplificativo (STJ).
+À pronúncia ou decisões que admitiram a acusação, ainda que sem usá-las como argumento de autoridade, e aos depoimentos dos autos.
+A obras jurídicas e julgados de outros tribunais, ao uso de algemas como argumento de autoridade e aos laudos periciais do processo.
+@10-14
+Só a exclusão do jurado: ele é trocado por suplente sorteado, e a sessão continua do ponto em que parou.
+Nenhuma, se o juiz presidente o repreender logo e orientar os demais jurados a desconsiderarem a fala.
+Quebra da incomunicabilidade: nulidade relativa, que depende de prova da influência sobre os demais votos.
+Multa de 1 a 10 salários mínimos ao jurado, sem reflexo na validade do julgamento já em andamento.
+@10-15
+Há ausência de defesa, com nulidade absoluta e prejuízo presumido, porque a lei garante ao réu ao menos 1h30 de sustentação em plenário.
+Não há ausência de defesa, mas o juiz deveria ter dissolvido o Conselho, por ser obrigatória a nomeação de outro defensor nesse caso.
+Há defesa deficiente, com nulidade absoluta, que dispensa a prova de prejuízo e pode ser alegada a qualquer tempo, até em revisão criminal.
+Não há ausência de defesa só porque o MP também pediu absolvição; sem isso, a sustentação sucinta geraria sempre nulidade absoluta.
+@10-16
+Materialidade, autoria ou participação, qualificadoras e causas de aumento, causa de diminuição alegada pela defesa, se o jurado absolve; resposta negativa de mais de 3 jurados aos dois primeiros encerra e absolve.
+Materialidade, autoria ou participação, se o jurado absolve, causa de diminuição alegada pela defesa, qualificadoras, causas de aumento, agravantes e atenuantes; resposta negativa aos dois primeiros encerra e absolve.
+Materialidade, autoria ou participação, se o jurado absolve, causa de diminuição alegada pela defesa, qualificadoras e causas de aumento; havendo mais de um réu, forma-se uma só série de quesitos para todos os acusados.
+Se o jurado absolve, materialidade, autoria ou participação, causa de diminuição alegada pela defesa, qualificadoras e causas de aumento; resposta negativa de mais de 3 jurados ao primeiro encerra e condena o réu.
+@10-17
+Não cabe apelação da acusação contra a absolvição nele fundada, que é imune a recurso (Tema 1.087 STF), porque os jurados podem absolver por qualquer motivo, inclusive clemência, sem precisar fundamentar o voto.
+Cabe apelação da acusação por decisão manifestamente contrária à prova (Tema 1.087 STF), e o tribunal deve mandar a novo Júri mesmo se acolhida tese de clemência constante da ata e compatível com a CF e os fatos.
+Cabe apelação da acusação por decisão manifestamente contrária à prova (Tema 1.087 STF), hipótese em que o próprio tribunal condena o réu, sem novo Júri, salvo se acolhida tese de clemência constante da ata.
+É dispensável quando a única tese da defesa é a negativa de autoria já rejeitada pelos jurados; nos demais casos, deve ser desdobrado em um quesito para cada tese defensiva sustentada em plenário (Tema 1.087 STF).
+@10-18
+Diminuições alegadas pela defesa devem ser quesitadas (falta de quesito obrigatório é nulidade absoluta), e o quantum também é votado pelos jurados; agravantes e atenuantes são do juiz presidente; agravante que também é qualificadora não pode ser reconhecida se não constou da pronúncia.
+Diminuições alegadas pela defesa devem ser quesitadas (falta de quesito obrigatório é nulidade relativa, que exige prova de prejuízo), mas o quantum é do juiz; agravantes e atenuantes também são quesitadas; agravante que também é qualificadora depende de previsão na pronúncia.
+Diminuições alegadas pela defesa devem ser quesitadas (falta de quesito obrigatório é nulidade absoluta), mas o quantum é do juiz; agravantes e atenuantes são do juiz presidente; agravante que também é qualificadora pode ser reconhecida mesmo que não tenha constado da pronúncia.
+Diminuições alegadas pela defesa devem ser quesitadas (falta de quesito obrigatório é nulidade absoluta), mas o quantum é do juiz; agravantes e atenuantes são do juiz presidente, que não pode reconhecer a confissão extrajudicial se ela não foi debatida pelas partes em plenário.
+@10-19
+Ficam prejudicadas as qualificadoras objetivas; as subjetivas ainda são quesitadas.
+Ficam prejudicadas todas as qualificadoras, pois o privilégio é incompatível com elas.
+Nenhuma qualificadora fica prejudicada, e todas elas são quesitadas aos jurados.
+O crime é desclassificado, e o juiz presidente passa a julgar o caso sozinho.
+@10-20
+O juiz presidente julga só o desclassificado e remete o conexo à vara comum, por redistribuição, aplicando a Lei 9.099 se for menor potencial ofensivo; se, ao contrário, os jurados absolvem, eles julgam os conexos.
+O juiz presidente julga o desclassificado, e os jurados continuam competentes para o conexo, que já lhes havia sido submetido na pronúncia; se, ao contrário, os jurados absolvem, o conexo passa ao juiz presidente.
+O juiz presidente remete o desclassificado e o conexo ao JECRIM, se forem de menor potencial ofensivo, ou à vara comum, nos demais casos; se, ao contrário, os jurados absolvem, eles mesmos julgam os crimes conexos.
+O juiz presidente julga o desclassificado e o conexo, aplicando a Lei 9.099 se for menor potencial ofensivo, sem remeter ao JECRIM; do mesmo modo, se os jurados absolvem, é ele, e não os jurados, quem julga os conexos.
+@11-2
+A falta de dispositivo gera nulidade relativa, sanável por embargos de declaração; a falta de relatório é nulidade (absoluta ou relativa, conforme a corrente; no JECRIM é dispensado); erro no nome corrige-se a qualquer tempo.
+A falta de dispositivo gera inexistência; a falta de relatório é nulidade em todos os procedimentos, inclusive no JECRIM, onde ele também é exigido; erro no nome com identidade física certa corrige-se a qualquer tempo.
+A falta de dispositivo gera inexistência; a falta de relatório é nulidade (absoluta ou relativa, conforme a corrente; no JECRIM é dispensado); erro no nome anula a sentença, mesmo com identidade física certa do acusado.
+A falta de dispositivo gera inexistência; a falta de relatório é nulidade (absoluta ou relativa, conforme a corrente); a sentença oral deve ser integralmente degravada nos autos, sob pena de nulidade por falta de forma escrita.
+@11-3
+É válida, bastando a mera remissão ao parecer do MP ou à decisão anterior, sem argumentos próprios; o STJ a admite também em processo disciplinar (Súmula 674).
+É válida, desde que o julgador acrescente argumentos próprios, não se limitando à mera remissão; o STJ, porém, não a admite em processo disciplinar (Súmula 674).
+É vedada no processo penal, por violar o art. 315, §2º, ainda que o julgador acrescente argumentos próprios; o STJ a admite só em processo disciplinar (Súmula 674).
+É válida só nos acórdãos, em que o relator pode remeter à sentença recorrida; o juiz de 1º grau não pode usá-la, ainda que acrescente argumentos próprios à remissão.
+@11-4
+Mesmo após a Lei 12.736/12, só o juízo da execução computa a prisão provisória, administrativa ou internação, no Brasil ou no estrangeiro, para fixar o regime.
+Desde a Lei 12.736/12, o juiz da sentença computa a prisão provisória, administrativa ou internação, desde que cumprida no Brasil, para fixar o regime inicial.
+Desde a Lei 12.736/12, o juiz da sentença computa a prisão provisória e também os dias trabalhados ou estudados pelo preso (remição), para fixar o regime inicial.
+Desde a Lei 12.736/12, o juiz da sentença computa a prisão provisória ou internação só nas medidas de segurança, para fixar o prazo mínimo da nova internação.
+@11-5
+Na pública, o juiz deve absolver, pois o art. 385 foi revogado pelo Pacote Anticrime, segundo o STJ; na privada, há perempção (art. 60, III).
+Na pública, o juiz pode condenar, mas não reconhecer agravantes não alegadas (art. 385); na privada, também pode condenar, se houver prova.
+Na pública e na privada, o juiz deve absolver, pois a falta de pedido de condenação equivale à desistência da ação penal (arts. 60, III, e 385).
+Na pública, há perempção, que extingue a punibilidade (art. 60, III); na privada, o juiz pode condenar e reconhecer agravantes não alegadas (art. 385).
+@11-7
+O juiz, sem alterar a descrição do fato, dá-lhe definição jurídica diversa, desde que a pena não seja mais grave, sem necessidade de ouvir as partes (posição majoritária); cabe em qualquer espécie de ação penal e em 2ª instância, respeitado o ne reformatio in pejus.
+O juiz, diante de prova de elementar não contida na acusação, altera a descrição do fato e dá-lhe definição jurídica diversa, sem necessidade de aditamento; cabe em qualquer espécie de ação penal e em 2ª instância, respeitado o ne reformatio in pejus na apelação.
+O juiz, sem alterar a descrição do fato, dá-lhe definição jurídica diversa, ainda que com pena mais grave, sem necessidade de ouvir as partes (posição majoritária); cabe só na ação penal pública e em 1ª instância, pois a Súmula 453 do STF a veda nos tribunais.
+O juiz, sem alterar a descrição do fato, dá-lhe definição jurídica diversa, ainda que com pena mais grave, desde que o MP adite antes a denúncia e a defesa seja ouvida em 5 dias; cabe em qualquer espécie de ação penal, mas não em 2ª instância, por supressão de grau.
+@11-8
+Emendatio libelli por supressão de circunstância.
+Emendatio libelli por defeito de capitulação.
+Mutatio libelli, que exige aditamento do MP.
+Violação da congruência, que anula a pronúncia.
+@11-9
+Não: o momento próprio é sempre a sentença (art. 383), ainda que a classificação errada impeça liberdade provisória, altere a competência ou afaste medidas despenalizadoras.
+Sim, em qualquer fase e de forma definitiva, vinculando o MP e o próprio juiz na sentença, ainda que a mudança da classificação exija dilação probatória sobre os fatos narrados.
+Excepcionalmente sim (ex.: no recebimento da denúncia), de forma provisória, mas só a pedido do MP, titular da ação, para competência ou medidas despenalizadoras no caso.
+Excepcionalmente sim, mas só no tribunal, em habeas corpus, de forma provisória, para liberdade provisória, competência ou medidas despenalizadoras, sem dilação probatória.
+@11-10
+O juiz concede a suspensão de ofício, sem abrir vista ao MP, por ser direito subjetivo do réu (Súmula 337 STJ); se o crime for de outro juízo, remetem-se os autos a ele.
+O juiz condena pela nova definição jurídica, pois a proposta está preclusa depois de encerrada a instrução; se o crime for de outro juízo, prorroga-se a competência.
+O juiz procede conforme a lei, abrindo vista ao MP para proposta só em caso de desclassificação, e não de procedência parcial da pretensão punitiva (Súmula 337 STJ).
+O juiz intima o réu para requerer o benefício em 48 horas, sob pena de preclusão (Súmula 337 STJ); se o crime for de outro juízo, remetem-se os autos após a proposta.
+@11-11
+Imputar número excessivo de crimes pelo mesmo fato, ignorando a consunção entre eles.
+Imputar crime menos grave do que o caso permite, para forçar o réu a aceitar um acordo.
+Imputar fatos de modo genérico, sem descrever a conduta de cada um dos vários acusados.
+Imputar um só crime em classificação já revogada, o que torna a denúncia inepta em parte.
+@11-12
+Surgindo prova de elementar ou circunstância não contida na acusação, o juiz ouve a defesa em 5 dias e condena pelo novo fato, sem aditamento do MP, se a pena não for mais grave; cada parte arrola até 3 testemunhas e há novo interrogatório do réu.
+Surgindo prova de elementar ou circunstância não contida na acusação, o MP adita em 5 dias; ouvida a defesa em 5 dias e recebido o aditamento, cada parte arrola até 8 testemunhas, há novo interrogatório, e o juiz não fica adstrito ao aditamento.
+Surgindo prova de elementar ou circunstância não contida na acusação, o MP adita em 5 dias; se ele se recusar, o próprio juiz adita a denúncia, ouve a defesa em 5 dias, permite a cada parte arrolar até 3 testemunhas e faz novo interrogatório do réu.
+Surgindo prova de elementar ou circunstância não contida na acusação, o juiz baixa os autos para que a defesa fale em 8 dias e produza prova, com até 3 testemunhas; o aditamento só é exigido quando a nova definição do fato importar pena mais grave.
+@11-13
+Basta a emendatio, pois o fato descrito é o mesmo e só muda a classificação dada ao elemento subjetivo da conduta do réu.
+Exige-se aditamento (mutatio) só no primeiro caso, porque passar de crime culposo para doloso agrava a situação do acusado.
+Exige-se aditamento (mutatio) só no segundo caso, porque a culpa precisa ser descrita, e o dolo se presume da conduta narrada.
+O juiz deve absolver, pois a prova não confirmou o fato descrito na denúncia, e o MP pode oferecer nova acusação pelo mesmo fato.
+@11-14
+Cabe na ação pública e em toda ação privada, inclusive a exclusiva; não cabe em 2ª instância (Súmula 453 STF), salvo competência originária dos tribunais; do recebimento do aditamento não cabe recurso, da rejeição cabe RESE.
+Cabe na ação pública e na privada subsidiária; cabe também em 2ª instância, no julgamento da apelação, se o MP aditar perante o tribunal; do recebimento do aditamento não cabe recurso, e da sua rejeição cabe RESE ao tribunal.
+Cabe na ação pública e na privada subsidiária; não cabe em 2ª instância (Súmula 453 STF), salvo competência originária dos tribunais; do recebimento do aditamento cabe RESE, da rejeição não cabe recurso, só o mandado de segurança.
+Cabe na ação pública e na privada subsidiária; não cabe em 2ª instância (Súmula 453 STF), salvo competência originária dos tribunais; rejeitado o aditamento, o processo é extinto sem julgamento do mérito, e cabe ao MP oferecer nova denúncia.
+@11-15
+Fato novo acrescenta elemento ao núcleo imputado e justifica a mutatio; fato diverso substitui por completo o imputado e exige nova denúncia.
+Fato novo e fato diverso são expressões sinônimas: ambos acrescentam elemento ao núcleo imputado e justificam a mutatio no mesmo processo.
+Fato novo substitui por completo o imputado e justifica aditamento no mesmo processo; fato diverso acrescenta elemento e se resolve por emendatio.
+Fato novo e fato diverso exigem sempre nova denúncia, em processo separado, porque a acusação não pode ser ampliada depois de recebida a inicial.
+@12-1
+Ato meramente irregular é válido (ex.: falta de compromisso da testemunha, razões de apelação fora dos 8 dias); ato de juiz suspeito é inexistente; ato de juiz impedido é nulo, e a nulidade se convalida com a coisa julgada.
+Ato meramente irregular é válido (ex.: recurso sem assinatura do advogado, falta de compromisso da testemunha); ato de juiz suspeito é nulo; ato de juiz impedido é inexistente, e a inexistência nunca se convalida.
+Ato meramente irregular é anulável (ex.: falta de compromisso da testemunha, razões de apelação fora dos 8 dias), se provado o prejuízo; ato de juiz suspeito é nulo; ato de juiz impedido é inexistente e não se convalida.
+Ato meramente irregular é válido (ex.: falta de compromisso da testemunha, razões de apelação fora dos 8 dias); ato de juiz suspeito é nulo; ato de juiz impedido e o de juiz absolutamente incompetente são inexistentes.
+@12-2
+Pode impor pena mais grave que a anulada, pois a sentença de juiz incompetente é inexistente.
+Pode impor pena mais grave que a anulada, desde que o MP adite a denúncia no novo processo.
+Deve impor exatamente a mesma pena da sentença anulada, sem poder reduzi-la nem aumentá-la.
+Não pode julgar de novo o fato, pois a anulação em recurso da defesa equivale à absolvição.
+@12-3
+Na absoluta, o prejuízo é presumido de forma absoluta (não admite prova em contrário); na relativa, deve ser comprovado; o STF aplica o pas de nullité sans grief só às relativas.
+Na absoluta, o prejuízo deve ser comprovado por quem alega; na relativa, é presumido relativamente; o STF aplica o pas de nullité sans grief a todas as nulidades do processo.
+Na absoluta, o prejuízo é presumido relativamente (admite inversão do ônus); na relativa, é irrelevante, bastando a violação da forma prevista em lei e a arguição no prazo legal.
+Na absoluta, o prejuízo é presumido relativamente (admite inversão do ônus); na relativa, deve ser comprovado; o STF, porém, nunca aplica o pas de nullité sans grief às absolutas.
+@12-4
+A falta e a deficiência de defesa são nulidades absolutas, que dispensam prova de prejuízo.
+A falta de defesa só anula com prova de prejuízo; a deficiência é nulidade absoluta do processo.
+A falta de defesa torna o processo inexistente; a deficiência é mera irregularidade, sem efeito.
+A falta e a deficiência de defesa só anulam o processo com prova de prejuízo para o réu.
+@12-5
+Relativas podem ser arguidas a qualquer tempo, inclusive na apelação (ex.: vício da instrução ou do plenário), sem risco de preclusão; absolutas, em regra, até as instâncias ordinárias, exigindo prequestionamento em RE/REsp, sem prejuízo de HC de ofício.
+Relativas devem ser arguidas no ato seguinte (ex.: vício da instrução, nas alegações finais; do plenário, logo após ocorrerem), sob pena de preclusão; absolutas podem ser arguidas em RE/REsp pela primeira vez, sem prequestionamento, por serem de ordem pública.
+Relativas devem ser arguidas no ato seguinte (ex.: vício da instrução, nas alegações finais; do plenário, só nas razões da apelação), sob pena de preclusão; absolutas, em regra, até as instâncias ordinárias, exigindo prequestionamento em RE/REsp interposto depois.
+Relativas devem ser arguidas no ato seguinte (ex.: vício da instrução, nas alegações finais; do plenário, logo após ocorrerem), sob pena de preclusão; absolutas também precluem se não arguidas até as alegações finais, vedado o seu exame em HC ou de ofício.
+@12-6
+Nulidade absoluta, reconhecida pela jurisprudência, ainda que alegada só na apelação.
+Nulidade derivada, que se estende a todos os atos posteriores à denúncia, por dependência.
+Nulidade de algibeira, admitida pela jurisprudência como estratégia legítima da defesa.
+Mera irregularidade, que o tribunal corrige de ofício, sem necessidade de renovar os atos.
+@12-7
+A falta de intimação da expedição é nulidade absoluta (Súmula 155 STF); intimada da expedição, a defesa não precisa ser intimada da data no deprecado (Súmula 273 STJ).
+A falta de intimação da expedição é nulidade relativa (Súmula 155 STF); mesmo intimada da expedição, a defesa deve ser intimada da data no deprecado (Súmula 273 STJ).
+A falta de intimação da expedição não gera nulidade (Súmula 155 STF), pois à defesa cabe acompanhar o processo e buscar a data da audiência no deprecado (Súmula 273 STJ).
+A falta de intimação da expedição é nulidade relativa (Súmula 155 STF); expedida a carta, a instrução fica suspensa até a sua devolução, com ou sem intimação da data.
+@12-8
+Falta de citação, falta de defesa técnica no processo e inobservância do art. 212 (juiz pergunta primeiro), que dependem todas de prova do prejuízo.
+Inversão da ordem das testemunhas, sentença dada por juiz subornado e indeferimento motivado de provas irrelevantes e de incidente de insanidade mental.
+Ausência de quesito obrigatório no Júri, presença de menos de 15 jurados na sessão e indeferimento motivado de provas irrelevantes para o julgamento.
+Inversão da ordem das testemunhas, falta de defesa técnica, falta de intimação do réu para constituir novo advogado e recebimento por juiz impedido.
+@12-9
+Sim, mas só a absoluta, até publicar a sentença; a relativa depende sempre de arguição da parte, inclusive a incompetência relativa (Súmula 33 STJ).
+Sim, absoluta ou relativa, mesmo depois de publicada a sentença, enquanto não transitar em julgado; a doutrina admite até a incompetência relativa.
+Sim, absoluta ou relativa, até publicar a sentença, mas só quando o reconhecimento favorecer o réu; contra ele, exige-se pedido do MP nos autos.
+Não: no sistema acusatório, toda nulidade depende de arguição da parte interessada, seja absoluta ou relativa, sob pena de quebra da imparcialidade.
+@12-10
+É válida a decisão do tribunal que acolhe, contra o réu, nulidade absoluta não arguida no recurso da acusação; nulidade a favor do réu também pode ser reconhecida, mesmo sem alegação.
+É nula a decisão do tribunal que acolhe nulidade não arguida no recurso, seja contra ou a favor do réu, salvo recurso de ofício, porque o efeito devolutivo limita o tribunal ao pedido.
+É nula a decisão do tribunal que acolhe, contra o réu, nulidade não arguida no recurso da acusação, inclusive no recurso de ofício; nulidade a favor do réu depende sempre de alegação.
+É nula a decisão do tribunal do júri que acolhe, contra o réu, nulidade não arguida pela acusação em plenário; nos demais processos, o tribunal pode reconhecê-la de ofício a qualquer tempo.
+@12-11
+A nulidade atinge todos os atos posteriores (relação cronológica, não lógica), dispensada a declaração da sua extensão pelo juiz; atos anteriores se conservam; a sessão do Júri, porém, é indivisível.
+A nulidade atinge os atos que dele dependam (relação lógica, não cronológica), de forma automática, sem que o juiz precise declarar a extensão; atos independentes, ou anteriores, se conservam em todo caso.
+A nulidade atinge os atos que dele dependam (relação lógica, não cronológica), inclusive os anteriores a ele, devendo o juiz declarar a extensão; só se conservam os atos independentes; a sessão do Júri é indivisível.
+A nulidade atinge os atos que dele dependam (relação lógica, não cronológica), devendo o juiz declarar a extensão; atos independentes, ou anteriores, se conservam, inclusive dentro da mesma sessão do Júri.
+@12-12
+Impedem arguir nulidade a que a parte deu causa ou cuja formalidade só interesse à outra parte; aplicam-se também às absolutas, e o interesse alcança o MP.
+Permitem arguir nulidade cuja formalidade só interesse à outra parte, como a defesa que alega a ausência do MP no interrogatório; não se aplicam às absolutas.
+Impedem arguir nulidade a que a parte deu causa, mas não aquela cuja formalidade só interesse à outra parte; valem só para a acusação, e nunca para a defesa.
+Impediam arguir nulidade a que a parte deu causa ou cuja formalidade só interesse à outra parte, mas foram revogados pela reforma de 2008, em favor da ampla defesa.
+@12-13
+Em regra só vale para nulidades relativas; a coisa julgada sana todas as não alegadas, inclusive em condenatória ou absolutória imprópria, que não admitem revisão por esse motivo; absolutória própria com nulidade absoluta transitada também não se desfaz.
+Em regra só vale para nulidades relativas; a coisa julgada sana as não alegadas, exceto em condenatória ou absolutória imprópria (cabe revisão); absolutória própria com nulidade absoluta pode ser desfeita a pedido do MP, porque o vício nunca se convalida.
+Em regra vale para nulidades relativas e absolutas, que se sanam pela preclusão se não forem arguidas no ato seguinte; a coisa julgada nada acrescenta; absolutória própria com nulidade absoluta transitada não se desfaz, pois não há revisão pro societate.
+Em regra só vale para nulidades relativas, mas a preclusão não é forma de convalidação, só a coisa julgada; esta sana as não alegadas, exceto em condenatória ou absolutória imprópria; absolutória própria com nulidade absoluta pode ser revista em 2 anos.
+@12-14
+Está sanada se o interessado comparece antes do ato, desde que não alegue o vício; se comparecer para argui-la, o juiz deve anular o processo desde o início.
+Só se sana por nova citação, ainda que o interessado compareça antes do ato; o juiz suspende ou adia a audiência até que o novo mandado seja cumprido no endereço.
+Gera inexistência do processo, que o comparecimento do interessado não sana; o juiz deve declarar o vício de ofício, haja ou não prejuízo para a defesa no caso.
+Está sanada se o interessado comparece antes do ato, ainda que só para argui-la; o juiz não pode suspender nem adiar o ato, mesmo que haja prejuízo para a defesa.
+@12-15
+Em regra contaminam a ação penal, porque a denúncia se apoia no inquérito; é nulo o interrogatório sem assistência do advogado do investigado (Estatuto, art. 7º, XXI) e as provas dele derivadas; prova ilícita (ex.: interceptação sem autorização por 7 dias) é desentranhada dos autos.
+Em regra não repercutem na ação penal; mas é nulo o interrogatório sem assistência do advogado do investigado (Estatuto, art. 7º, XXI) e as provas dele derivadas; investigação pela PF em crime estadual gera nulidade, por ofensa ao princípio do juiz natural, e obriga a refazer o inquérito.
+Em regra não repercutem na ação penal; é válido até o interrogatório feito com exclusão do advogado do investigado, pois o inquérito é inquisitivo; prova ilícita (ex.: interceptação sem autorização por 7 dias) é desentranhada; investigação pela PF em crime estadual não gera nulidade.
+Em regra não repercutem na ação penal; mas é nulo o interrogatório sem assistência do advogado do investigado (Estatuto, art. 7º, XXI) e as provas dele derivadas; a interceptação feita sem autorização por 7 dias anula toda a prova do processo, inclusive os meses regularmente autorizados.

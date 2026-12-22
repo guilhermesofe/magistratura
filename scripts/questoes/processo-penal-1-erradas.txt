@@ -1,0 +1,450 @@
+@1-1
+A falta ou nulidade da citação é vício insanável, e o comparecimento do acusado antes de o ato consumar-se não o corrige (art. 570 CPP).
+A falta ou nulidade da citação gera nulidade relativa, que depende de arguição na primeira oportunidade e de prova do prejuízo pela defesa.
+A citação válida interrompe a prescrição e torna prevento o juízo, efeitos que retroagem à data do oferecimento da denúncia pelo MP.
+A citação, desde a reforma de 2008, chama o acusado para comparecer ao interrogatório, primeiro ato da instrução no procedimento comum.
+@1-2
+Interromper o curso da prescrição, com efeito retroativo à data do oferecimento da denúncia (art. 363 CPP).
+Fixar a competência do juízo por prevenção, afastando os demais juízes igualmente competentes para a causa.
+Induzir a litispendência e constituir o réu em mora, tal como ocorre com a citação no processo civil.
+Formar a relação entre o acusador e o juiz, ainda inexistente no momento do recebimento da denúncia.
+@1-3
+A Lei 11.419/06 autoriza de modo expresso a citação eletrônica no processo criminal, e o STJ admite citação por WhatsApp sem necessidade de atestar o número ou a identidade do destinatário.
+A Lei 11.419/06 exclui a citação eletrônica no processo criminal, e por isso o STJ considera nula toda citação por WhatsApp, ainda que atestados o número e a identidade do destinatário.
+A Lei 11.419/06 exclui a citação eletrônica no processo criminal, mas o STJ admite citação por WhatsApp, bastando a confirmação escrita do citando, sem outra medida de identificação.
+A Lei 11.419/06 exclui a citação eletrônica no processo criminal, mas o STJ admite citação por WhatsApp, cuja validade é presunção absoluta e não admite prova em contrário da defesa.
+@1-5
+Deve ser citado por requisição ao diretor do presídio, que dispensa o mandado e a citação pessoal; é nula a citação por edital de réu preso na mesma unidade da Federação do juiz (Súmula 351 STF).
+Deve ser citado pessoalmente (art. 360, Lei 10.792/03); é válida, porém, a citação por edital de réu preso na mesma unidade da Federação do juiz, se este não sabia da prisão (Súmula 351 STF).
+Deve ser citado pessoalmente (art. 360, Lei 10.792/03); a Súmula 351 STF torna nula a citação por edital de réu preso em qualquer lugar do país, e o STJ a aplica mesmo se ele está em outro Estado.
+Deve ser citado por hora certa no presídio, se recusar o recebimento do mandado; é nula a citação por edital de réu preso na mesma unidade da Federação do juiz (Súmula 351 STF), salvo em outro Estado.
+@1-7
+O militar é citado pessoalmente por oficial de justiça, no quartel; o funcionário público é citado por intermédio do chefe da repartição, que lhe entrega o mandado e certifica o ato.
+O militar é citado por intermédio do chefe do respectivo serviço; o funcionário público é citado na pessoa do chefe da repartição, dispensada a sua citação pessoal pelo oficial de justiça.
+O militar é citado por intermédio do chefe do respectivo serviço; o funcionário público é citado pessoalmente, sem que o chefe da repartição deva ser notificado do dia do comparecimento.
+O militar e o funcionário público são citados por hora certa, na sede do serviço, sem necessidade de tentativa pessoal, notificando-se o chefe do dia em que cada um deve comparecer.
+@1-8
+É cabível quando o réu se oculta para não ser citado, após duas tentativas do oficial, ou quando está em local inacessível; não é nula se apenas indica o dispositivo legal, sem transcrever a denúncia (Súmula 366).
+É cabível quando o réu está em local incerto e não sabido, ainda que não esgotados os meios de localização, ou em local inacessível; não é nula se apenas indica o dispositivo legal, sem transcrever a denúncia.
+É cabível quando o réu está em local incerto e não sabido, após esgotados os meios de localização, ou em local inacessível; é nula se apenas indica o dispositivo legal, sem transcrever a denúncia (Súmula 366).
+É cabível quando o réu está em local incerto e não sabido, após esgotados os meios de localização, inclusive nos Juizados Especiais Criminais, onde o edital é publicado sem remessa dos autos ao juízo comum.
+@1-9
+Decreta-se a revelia e o processo prossegue com defensor dativo, suspensa só a prescrição; o juiz pode determinar provas urgentes e decretar a preventiva.
+Suspende-se o processo e interrompe-se a prescrição; o juiz pode determinar provas urgentes e, se for o caso, decretar preventiva, observado o art. 312.
+Suspendem-se o processo e a prescrição; o juiz pode determinar provas urgentes e deve decretar a preventiva, que decorre da própria revelia do acusado.
+Suspendem-se o processo e a prescrição de forma automática, sem decisão judicial; o juiz pode depois determinar provas urgentes ou decretar preventiva.
+@1-10
+É regulado pela pena mínima cominada (Súmula 415 STJ), entendimento confirmado pelo STF no Tema 438, ressalvados os crimes imprescritíveis.
+É indeterminado e dura até o réu ser localizado, entendimento que o STF confirmou no Tema 438, ao cancelar a Súmula 415 do STJ sobre o assunto.
+É de 20 anos para todos os crimes, por ser o maior prazo do Código Penal, entendimento confirmado no Tema 438, ressalvados os imprescritíveis.
+É regulado pelo máximo da pena cominada (Súmula 415 STJ) e, uma vez esgotado, extingue-se desde logo a punibilidade, sem nova contagem do prazo.
+@1-11
+Dispensa fundamentação concreta, pois o mero decurso do tempo basta para justificar a medida (Súmula 455 STJ), inclusive na oitiva de policiais, que tendem a esquecer fatos semelhantes.
+Exige fundamentação concreta (Súmula 455 STJ), e o STJ veda antecipar a oitiva de policiais, porque eles podem consultar os registros da ocorrência para lembrar os fatos em juízo.
+Exige fundamentação concreta (Súmula 455 STJ) e só pode ser requerida pela defesa, a quem interessa preservar a prova enquanto o acusado citado por edital não comparece ao processo.
+Não alcança a prova testemunhal, que deve ser colhida na presença do acusado; admite-se apenas a antecipação de perícias e de documentos, com fundamentação concreta (Súmula 455 STJ).
+@1-12
+Aplica-se à lavagem de capitais (art. 2º, §2º, Lei 9.613), mas não à Justiça Militar, e sua redação da Lei 9.271/96 não retroage, por ser norma mista prejudicial.
+Não se aplica à lavagem de capitais (art. 2º, §2º, Lei 9.613), nem à Justiça Militar, e sua redação da Lei 9.271/96 retroage só quanto à suspensão do processo.
+Não se aplica à lavagem de capitais (art. 2º, §2º, Lei 9.613), nem à Justiça Militar, mas alcança o réu citado por hora certa que não comparece ao processo.
+Não se aplica à lavagem de capitais (art. 2º, §2º, Lei 9.613), nem à Justiça Militar, mas alcança o réu citado por edital que constitui advogado e não comparece.
+@1-13
+É feita pelo oficial de justiça quando o réu se oculta, após três tentativas e com prévia autorização do juiz; se o réu não comparecer, nomeia-se defensor dativo, sem aplicar o art. 366 do CPP.
+É feita pelo oficial de justiça quando o réu se oculta, após duas tentativas; se o réu não comparecer, suspendem-se o processo e a prescrição, na forma do art. 366; o STF a declarou constitucional.
+É feita pelo oficial de justiça quando o réu se oculta, após duas tentativas; o STF, porém, a declarou inconstitucional (Tema 613), por violar a ampla defesa, e hoje se usa o edital em seu lugar.
+É feita pelo oficial de justiça quando o réu está em local incerto e não sabido, após duas tentativas; se ele não comparecer, nomeia-se defensor dativo, sem aplicar o art. 366 do CPP (Tema 613).
+@1-14
+São contínuos e peremptórios, contados da juntada do mandado aos autos, e não da intimação (Súmula 710 STF); suspendem-se entre 20/12 e 20/1, salvo réu preso, Lei Maria da Penha e medidas urgentes.
+São contados em dias úteis, a partir da intimação e não da juntada do mandado (Súmula 710 STF); suspendem-se entre 20/12 e 20/1, salvo réu preso, Lei Maria da Penha e medidas urgentes.
+São contínuos e peremptórios, contados da intimação e não da juntada do mandado (Súmula 710 STF); suspendem-se entre 20/12 e 20/1, inclusive nos processos com réu preso e da Lei Maria da Penha.
+São contínuos e peremptórios, contados da intimação e não da juntada do mandado; se a intimação ocorre na sexta-feira, o prazo começa no sábado, porque os dias não úteis entram na contagem.
+@1-15
+O prazo para recorrer conta da intimação em audiência, se o promotor estava presente (Tema 959 STJ); a intimação eletrônica a pedido do MP não viola sua prerrogativa de intimação pessoal.
+O prazo para recorrer conta da entrega dos autos na repartição administrativa do órgão (Tema 959 STJ); a intimação eletrônica, mesmo a pedido do MP, viola sua prerrogativa de intimação pessoal.
+O prazo para recorrer conta da data em que o promotor apõe o seu ciente, ainda que os autos tenham entrado antes na repartição; a intimação eletrônica a pedido do MP não viola sua prerrogativa.
+O prazo para recorrer conta em dobro, da entrega dos autos na repartição administrativa do órgão (Tema 959 STJ), prerrogativa que o MP divide com a Defensoria Pública no processo penal.
+@1-16
+Prevalece a intimação publicada no DJe.
+Prevalece a intimação que ocorrer primeiro.
+Prevalece a intimação que ocorrer por último.
+Ambas são nulas, e o ato deve ser repetido.
+@2-2
+Homogênea (mesmo ramo do direito), devolutiva, remetida a outro juízo, com suspensão obrigatória do processo por receptação.
+Heterogênea (ramo diverso do direito), devolutiva relativa, que o juízo criminal pode remeter ao cível, na forma do art. 93.
+Heterogênea (ramo diverso do direito), devolutiva absoluta, que suspende o processo até o trânsito em julgado da decisão cível.
+Homogênea (mesmo ramo do direito), não devolutiva, resolvida pelo juízo criminal incidentalmente, com força de coisa julgada.
+@2-3
+Eclético ou misto: facultativa para o estado civil das pessoas (art. 92) e obrigatória para as demais heterogêneas (art. 93).
+Da prejudicialidade obrigatória: toda questão heterogênea é remetida ao juízo cível, com suspensão do processo (arts. 92 e 93).
+Da cognição incidental: o juiz penal resolve sozinho todas as questões prejudiciais, inclusive o estado civil das pessoas (art. 92).
+Da prejudicialidade facultativa: o juiz penal decide, em cada caso, se remete a questão ao cível, seja ela qual for (arts. 92 e 93).
+@2-4
+Se a controvérsia for séria e fundada, o processo pode ficar suspenso, a critério do juiz, até o trânsito em julgado da sentença cível, sem prejuízo da oitiva de testemunhas e provas urgentes, e a prescrição também se suspende.
+Se a controvérsia for séria e fundada, o processo fica suspenso até o trânsito em julgado da sentença cível, sem prejuízo da oitiva de testemunhas e provas urgentes, mas a prescrição continua a correr durante a suspensão.
+Se a controvérsia for séria e fundada, o processo fica suspenso pelo prazo que o juiz fixar; esgotado esse prazo sem decisão cível, ele retoma a competência e decide a questão, e a prescrição também fica suspensa no período.
+Se a controvérsia for séria e fundada, o processo fica suspenso até o trânsito em julgado da sentença cível, desde que a ação cível já tenha sido proposta, porque o MP não tem legitimidade para promovê-la (art. 116, I, CP).
+@2-5
+Não integra o estado civil e pode ser afastada por qualquer prova no processo penal, sem necessidade de retificação no juízo cível.
+Integra o estado civil, mas cede diante de perícia de idade feita no processo penal, que dispensa a retificação no juízo cível.
+Integra o estado civil e prevalece até retificação no juízo cível, mas não impede o processo penal, que fica apenas suspenso.
+É questão prejudicial homogênea, que o próprio juízo criminal resolve de modo incidental, com qualquer dos meios de prova do CPP.
+@2-6
+Ação cível já proposta, questão de difícil solução, que verse sobre direito cuja prova a lei civil limite, além de ligada à existência da infração.
+Controvérsia séria e fundada, ainda que a ação cível não tenha sido proposta, caso em que o MP deve promovê-la, e questão ligada à existência da infração.
+Ação cível já julgada, com trânsito em julgado, questão de difícil solução, que não verse sobre direito cuja prova a lei civil limite, além de pedido do MP.
+Ação cível já proposta, questão que verse sobre casamento, parentesco ou filiação, ainda que de fácil solução, além de ligada à existência da infração.
+@2-7
+O processo penal permanece suspenso até o trânsito em julgado da decisão cível, sem novo prazo.
+O juiz criminal retoma a competência, mas só para resolver a matéria de fato, não a de direito.
+O processo é extinto sem julgamento do mérito, por falta de justa causa para a ação penal em curso.
+O réu é absolvido, porque a dúvida sobre a existência da infração deve ser resolvida em seu favor.
+@2-8
+Cabe RESE contra a decisão que nega a suspensão (art. 581, XVI); a que ordena a suspensão é irrecorrível, o que não impede HC ou MS.
+Cabe RESE tanto contra a decisão que ordena quanto contra a que nega a suspensão do processo (art. 581, XVI), sem prejuízo de HC ou MS.
+Cabe apelação contra a decisão que ordena a suspensão, por ter força de definitiva; a que nega é irrecorrível, o que não impede HC ou MS.
+São irrecorríveis tanto a decisão que ordena quanto a que nega a suspensão, restando às partes discutir a questão em preliminar de apelação.
+@2-10
+Só tem eficácia no processo penal se este tiver sido suspenso para aguardar a solução da questão.
+Só tem eficácia no processo penal se o Ministério Público tiver intervindo como parte na ação cível.
+Não tem eficácia no processo penal, porque as instâncias são independentes e o juízo criminal é livre.
+Tem eficácia no processo penal só depois de homologada pelo juiz criminal, ouvidas antes as partes.
+@2-11
+A prejudicial heterogênea relativa ao estado civil das pessoas pode ser decidida pelo próprio juízo penal, se não for de difícil solução.
+A prejudicial heterogênea, seja qual for a sua dificuldade, deve ser remetida ao juízo cível, pois a ação penal só cuida da matéria criminal.
+A sentença penal condenatória basta para reparar o dano civil, sendo desnecessária qualquer outra medida da vítima no juízo cível.
+A propositura da ação penal suspende as ações cíveis sobre o mesmo fato, até que o juízo penal decida sobre a existência da infração.
+@2-12
+No art. 92, em crime de ação pública, o MP só prossegue na ação civil já iniciada, sem poder promovê-la; no art. 93, suspenso o processo, deve propor a ação civil, se ela ainda não tiver sido ajuizada pelas partes.
+No art. 92, em crime de ação privada, o MP promove a ação civil quando necessário ou prossegue na iniciada; no art. 93, suspenso o processo, não intervém na causa cível, que segue só com as próprias partes.
+No art. 92, em crime de ação pública, o MP promove a ação civil em todos os casos, ainda que já exista outra em curso; no art. 93, suspenso o processo, assume a causa cível no lugar do autor, para acelerá-la.
+No art. 92, em crime de ação pública, o MP aguarda que o interessado proponha a ação civil, na qual atua apenas como fiscal; no art. 93, suspenso o processo, intervém na causa cível para acelerar o seu andamento.
+@3-1
+Tecnicamente são exceções em sentido próprio, pois o juiz só pode conhecê-las se arguidas pelas partes.
+São processadas nos autos principais e suspendem, em regra, o andamento da ação penal até a decisão.
+Abrangem só matérias dilatórias, como a suspeição e a incompetência, que retardam o curso do processo.
+São processadas em autos apartados, mas suspendem sempre a ação penal, até o julgamento definitivo.
+@3-2
+Ad causam é dilatória (retarda o feito) e ad processum é peremptória (extingue o processo).
+Ad causam e ad processum são ambas peremptórias, pois levam à extinção do processo penal.
+Ad causam e ad processum são ambas dilatórias, pois o vício pode ser sanado no processo.
+Ad causam é peremptória, e a ad processum não pode ser arguida por exceção, só por HC.
+@3-3
+Precede às demais, salvo motivo superveniente; não aceita pelo juiz, é julgada por seu substituto legal, em primeiro grau, com recurso ao tribunal.
+Precede às demais, salvo motivo superveniente; não aceita pelo juiz, é remetida ao tribunal; seu acolhimento gera nulidade só relativa dos atos.
+Precede às demais, salvo motivo superveniente; pode ser oposta por advogado com procuração geral, sem poderes especiais nem assinatura da parte.
+É arguida depois das demais, porque pressupõe juiz competente; não aceita, é remetida ao tribunal e suspende sempre o andamento do processo.
+@3-4
+Suspensão condicional do processo aceita pelo acusado, durante o período de prova fixado pelo juiz (art. 89 da Lei 9.099/95).
+Suspensão do processo contra o acusado que, citado por edital, não comparece em juízo nem constitui advogado (art. 366 do CPP).
+Suspensão do processo para que se resolva, em outro processo, questão prejudicial de que dependa a existência do crime (art. 116, I, CP).
+Sustação do andamento da ação penal contra parlamentar, por decisão da respectiva Casa Legislativa, enquanto durar o mandato (art. 53, CF).
+@3-5
+É o RESE, previsto para o julgamento das exceções em geral, inclusive a de suspeição.
+É a apelação, por se tratar de decisão com força de definitiva sobre o incidente.
+É o agravo em execução, admitindo-se também RE, REsp, HC ou MS conforme o caso.
+Não existe em nenhuma hipótese, vedados até mesmo o RE, o REsp, o HC e o MS no caso.
+@3-6
+Pode-se opor suspeição à autoridade policial no inquérito, e ela também deve declarar-se suspeita (art. 107); a suspeição do MP é decidida pelo juiz, sem recurso, segundo o art. 104, havendo corrente que defende a revisão ministerial.
+Não se pode opor suspeição à autoridade policial no inquérito, nem ela precisa declarar-se suspeita, ainda que seja vítima do crime (art. 107); a suspeição do MP é decidida pelo juiz, sem recurso, segundo o art. 104 do CPP.
+Não se pode opor suspeição à autoridade policial no inquérito, mas ela deve declarar-se suspeita (art. 107); a suspeição do MP é julgada pelo tribunal, como a do juiz, cabendo recurso especial da decisão que a acolher (art. 104).
+Não se pode opor suspeição à autoridade policial no inquérito, mas ela deve declarar-se suspeita (art. 107); o MP, por ser parte, não está sujeito às regras de suspeição, que o CPP reserva aos juízes, jurados e peritos.
+@3-7
+Só pode ser examinada nos autos da exceção de suspeição, ainda que os elementos já produzidos mostrem a inconsistência das decisões.
+Pode ser examinada em habeas corpus, que admite, para esse fim, a oitiva de testemunhas e a produção de outras provas no tribunal.
+Só pode ser examinada em revisão criminal, depois do trânsito em julgado da condenação, com base em prova nova da parcialidade do juiz.
+Pode ser examinada em habeas corpus, mas só antes da sentença, porque a condenação superveniente torna preclusa a discussão do tema.
+@3-8
+Só pode ser oposta por escrito, no prazo de defesa; acolhida, cabe RESE; rejeitada, não cabe recurso, restando HC ou preliminar de apelação.
+Pode ser oposta verbalmente ou por escrito, no prazo de defesa; acolhida, não cabe recurso; rejeitada, cabe RESE, sem prejuízo de HC pela defesa.
+Pode ser oposta verbalmente ou por escrito, no prazo de defesa; acolhida, anulam-se todos os atos já praticados, vedada a ratificação pelo novo juiz.
+Pode ser oposta verbalmente ou por escrito, mas trata só da incompetência relativa, pois a absoluta deve ser arguida por meio de habeas corpus.
+@3-9
+Ocorre quando o mesmo acusado responde a dois processos por fatos com a mesma classificação jurídica; reconhecida de ofício, extingue-se o processo e cabe apelação.
+Ocorre quando o mesmo acusado responde a dois processos pela mesma imputação fática; reconhecida de ofício, extingue-se o processo e cabe RESE, não apelação.
+Ocorre quando o mesmo acusado responde a dois processos pelos mesmos fatos, inclusive se um for por crime comum e o outro por crime militar, na Justiça castrense.
+Ocorre quando o mesmo acusado responde a dois processos pela mesma imputação fática; reconhecida de ofício, os processos são reunidos para um só julgamento.
+@3-10
+A absolvição própria e a extinção da punibilidade admitem revisão criminal em favor da sociedade, se surgir prova nova; condenação e absolvição imprópria fazem coisa soberanamente julgada, que nem o HC pode atingir.
+A absolvição própria faz coisa soberanamente julgada, salvo se proferida por juízo absolutamente incompetente, caso em que pode ser revista contra o réu; condenação e absolvição imprópria admitem revisão criminal.
+A absolvição própria e a impronúncia fazem coisa soberanamente julgada, ainda que proferidas por juízo absolutamente incompetente; condenação e absolvição imprópria admitem revisão criminal e HC, a qualquer tempo.
+A absolvição própria faz coisa soberanamente julgada, ao passo que a absolvição sumária faz só coisa julgada formal e pode ser revista com prova nova; condenação e absolvição imprópria admitem revisão criminal e HC.
+@3-11
+Está abrangido pelos limites objetivos da coisa julgada, pois a série é crime único para todos os efeitos, e não pode mais ser denunciado.
+Não está abrangido pelos limites objetivos da coisa julgada, mas só pode ser incluído por revisão criminal da primeira condenação.
+Não está abrangido pelos limites objetivos da coisa julgada, mas a sua punibilidade se extinguiu com o trânsito da condenação anterior.
+Não está abrangido pelos limites objetivos da coisa julgada e pode ser denunciado, vedada, porém, a unificação das penas na execução.
+@3-12
+Não pode mais ser processado pela lesão, abrangida pela coisa julgada, porque o concurso formal nasce de uma única conduta do agente ao volante.
+Pode ser processado pela lesão, não abrangida pela coisa julgada, mesmo que a absolvição se tenha fundado em inexistência do fato ou negativa de autoria.
+Só pode ser processado pela lesão se surgir prova nova sobre o acidente, ainda que a absolvição se tenha fundado em simples insuficiência de provas.
+Não pode ser processado pela lesão no juízo criminal, restando à outra vítima a ação de indenização no juízo cível, salvo se houver dolo do agente.
+@3-13
+Prevalece a sentença mais favorável ao réu, seja qual for a ordem em que transitaram em julgado.
+Prevalece a sentença que transitou em julgado por último, que substitui e revoga a condenação anterior.
+Nenhuma prevalece: ambas são nulas, e o fato deve ser objeto de um terceiro e único julgamento.
+Prevalecem as duas sentenças, e as penas são somadas ou unificadas pelo juízo da execução penal.
+@3-14
+Reconhecida de ofício, cabe RESE; julgada procedente a exceção, cabe apelação; julgada improcedente, a matéria vai em preliminar de apelação.
+Reconhecida de ofício, cabe apelação; julgada procedente a exceção, cabe RESE; julgada improcedente, também cabe RESE, com efeito suspensivo.
+Reconhecida de ofício ou julgada procedente a exceção, a decisão é irrecorrível; julgada improcedente, a matéria vai em preliminar de apelação.
+Reconhecida de ofício, cabe apelação; julgada procedente a exceção, cabe RESE; julgada improcedente, a matéria preclui e não volta na apelação.
+@3-15
+Implica a absolvição dos demais, pois a coisa julgada alcança todos os que concorreram para o mesmo fato criminoso.
+Não implica a absolvição dos demais, mas obriga a submetê-los a um novo júri, para evitar decisões contraditórias.
+Torna nula a condenação dos demais, porque o concurso de pessoas exige julgamento uniforme de todos os acusados.
+Implica a absolvição dos demais, desde que ainda não julgados, por força dos limites objetivos da coisa julgada.
+@4-1
+O confisco por equivalência (art. 91, §§1º e 2º) só alcança bens de origem ilícita, quando o produto do crime não é encontrado ou está no exterior; o confisco alargado (art. 91-A) exige condenação por crime com pena máxima superior a 6 anos e pedido expresso do MP na denúncia.
+O confisco por equivalência (art. 91, §§1º e 2º) permite a perda de bens lícitos equivalentes quando o produto não é encontrado ou está no exterior; o confisco alargado (art. 91-A) exige condenação por crime com pena máxima superior a 4 anos e pedido expresso do MP na denúncia.
+O confisco por equivalência (art. 91, §§1º e 2º) permite a perda de bens lícitos equivalentes quando o produto não é encontrado ou está no exterior; o confisco alargado (art. 91-A) exige condenação por crime com pena máxima superior a 6 anos e pode ser decretado de ofício na sentença.
+O confisco por equivalência (art. 91, §§1º e 2º) permite a perda de bens lícitos equivalentes quando o produto não é encontrado ou está no exterior; o confisco alargado (art. 91-A) exige pedido expresso do MP na denúncia, vedado ao condenado provar que o patrimônio tem origem lícita.
+@4-2
+São submetidas à reserva de jurisdição, mas CPI pode decretar indisponibilidade de bens, por ter poderes de autoridade judicial (MS 23.466), e, após o Pacote Anticrime, prevalece que o juiz não as decreta de ofício.
+São submetidas à reserva de jurisdição; CPI não pode decretar indisponibilidade de bens (MS 23.466), e, mesmo após o Pacote Anticrime, prevalece que o juiz pode decretá-las de ofício em qualquer fase (art. 127).
+São submetidas à reserva de jurisdição só na fase processual; no inquérito, o delegado pode decretar o sequestro, com comunicação ao juiz em 24 horas; CPI não pode decretar indisponibilidade de bens (MS 23.466).
+Não são submetidas à reserva de jurisdição quando há procedimento investigatório do próprio MP, que pode decretar o sequestro; CPI, porém, não pode decretar a indisponibilidade de bens de particulares (MS 23.466).
+@4-3
+O contraditório é prévio: o réu é ouvido em 5 dias antes da decisão sobre o sequestro, sob pena de nulidade da medida decretada.
+O contraditório é dispensado: o sequestro é decretado inaudita altera parte, e a defesa não tem meio próprio para impugná-lo.
+O contraditório é diferido: a defesa só pode se insurgir contra o sequestro depois do trânsito em julgado da ação penal condenatória.
+O contraditório é prévio como regra, dispensado só nos crimes hediondos, em que o sequestro é decretado sem ouvir antes a parte.
+@4-4
+Liberação de até 50% dos bens bloqueados para honorários e reembolso de gastos, ressalvados os crimes da Lei de Drogas.
+Liberação de até 20% dos bens bloqueados para honorários e reembolso de gastos, inclusive nos crimes da Lei de Drogas.
+Liberação de até 20% dos bens bloqueados só para honorários, excluído o reembolso de gastos, seja qual for o crime.
+Liberação integral do valor dos honorários previstos em contrato, sem limite, ressalvados os crimes da Lei de Drogas.
+@4-5
+Recai em regra sobre o produto direto do crime (a própria coisa subtraída), móvel ou imóvel; basta haver indícios veementes da proveniência ilícita; o produto indireto (bens adquiridos com os proventos) se busca por busca e apreensão.
+Recai em regra sobre o produto indireto (bens adquiridos com os proventos), móveis ou imóveis, ainda que transferidos a terceiro; exige prova plena da proveniência ilícita; o produto direto se busca por busca e apreensão.
+Recai em regra sobre o produto indireto (bens adquiridos com os proventos), móveis ou imóveis, desde que não transferidos a terceiro; basta haver indícios veementes da proveniência ilícita; o produto direto se busca por apreensão.
+Recai em regra sobre o produto indireto (bens adquiridos com os proventos), móveis ou imóveis, ainda que transferidos a terceiro; basta haver indícios veementes da proveniência ilícita, mas só cabe depois de oferecida a denúncia.
+@4-6
+A impenhorabilidade do bem de família impede o sequestro, mesmo do bem adquirido com produto de crime; mas admite-se sequestro de bens de pessoa jurídica usada para crimes, ainda que fora do polo passivo, limitado às cotas do acusado em fundo de investimento.
+A impenhorabilidade do bem de família não impede o sequestro do bem adquirido com produto de crime; mas não se admite sequestro de bens de pessoa jurídica que não figure no polo passivo, ainda que usada para a prática dos crimes imputados aos seus sócios.
+A impenhorabilidade do bem de família não impede o sequestro do bem adquirido com produto de crime; e admite-se sequestro de bens de pessoa jurídica usada para crimes, podendo o bloqueio alcançar todo o fundo de investimento, inclusive as cotas de terceiros.
+A impenhorabilidade do bem de família não impede o sequestro, ainda que o bem tenha sido adquirido com dinheiro lícito antes do crime; e admite-se sequestro de bens de pessoa jurídica usada para crimes, desde que ela tenha sido denunciada com os sócios.
+@4-7
+O juiz determina, a pedido do MP ou do delegado, a imediata liquidação da empresa, com venda dos bens e perdimento total em favor da União em até 6 meses.
+O juiz determina, a pedido do MP ou do delegado, o afastamento dos sócios e a intervenção judicial, com interventor nomeado por 30 dias, sem prorrogação.
+O delegado determina, com posterior comunicação ao juiz e ao MP, o afastamento dos sócios e a intervenção, com interventor nomeado por 6 meses prorrogáveis.
+O juiz determina, a pedido da Receita Federal, a aplicação de multa e a suspensão do CNPJ, mantidos os sócios na gestão da empresa por 6 meses prorrogáveis.
+@4-8
+Os embargos do terceiro totalmente estranho à infração só são julgados após o trânsito em julgado da condenação; os do acusado e do terceiro adquirente a título oneroso de boa-fé são julgados de imediato.
+Os embargos do terceiro totalmente estranho à infração e os do terceiro adquirente a título oneroso de boa-fé são julgados de imediato; só os do acusado aguardam o trânsito em julgado da condenação.
+Os embargos do terceiro totalmente estranho à infração são julgados de imediato; os do terceiro adquirente, a título oneroso ou gratuito, desde que de boa-fé, só após o trânsito em julgado da condenação.
+Os embargos do terceiro totalmente estranho à infração são julgados de imediato; o acusado não pode embargar, restando-lhe aguardar a sentença, e o adquirente de boa-fé deve propor ação cível própria.
+@4-9
+Se a ação penal não for intentada em 30 dias da conclusão da diligência, se o terceiro prestar caução, ou se extinta a punibilidade ou absolvido o réu por sentença transitada em julgado.
+Se a ação penal não for intentada em 60 dias da conclusão da diligência, mas não por caução do terceiro, nem por extinção da punibilidade, que não apaga a origem ilícita do bem constrito.
+Se a ação penal não for intentada em 60 dias da conclusão da diligência, se o terceiro prestar caução, ou se absolvido o réu por sentença de 1º grau, ainda que sujeita a recurso do MP.
+Se a ação penal não for julgada em 1 ano da conclusão da diligência, se o terceiro prestar caução, ou se extinta a punibilidade ou absolvido o réu por sentença transitada em julgado.
+@4-10
+Foi revogado pelo CPP, que passou a tratar de todo o sequestro, inclusive nos crimes que causem prejuízo à Fazenda Pública, só sobre bens ilícitos.
+Continua válido como norma especial para crimes que causem prejuízo à Fazenda Pública, mas só pode recair sobre os bens de origem ilícita do indiciado.
+Continua válido como norma especial para crimes que causem prejuízo à Fazenda Pública, mas exige que o indiciado seja ouvido antes da decisão do juiz.
+Continua válido como norma especial para crimes que causem prejuízo à Fazenda Pública e pode ser decretado pelo delegado, no curso do inquérito policial.
+@4-11
+Pode ser requerida desde o inquérito, recai sobre imóveis de origem lícita, exige certeza da infração e indícios suficientes de autoria, e é requerida pelo ofendido (ou pelo MP, se houver interesse da Fazenda ou ofendido pobre).
+Só pode ser requerida durante o processo, recai sobre imóveis adquiridos com o produto do crime, exige certeza da infração e indícios suficientes de autoria, e é requerida pelo ofendido (ou pelo MP, se ele for pobre).
+Só pode ser requerida durante o processo, recai sobre móveis e imóveis de origem lícita, exige apenas indícios da infração e da autoria, e é requerida pelo ofendido (ou pelo MP, se houver interesse da Fazenda Pública).
+Só pode ser requerida durante o processo, recai sobre imóveis de origem lícita, exige certeza da infração e indícios suficientes de autoria, e é requerida só pelo ofendido, sem legitimidade do MP em nenhuma hipótese.
+@4-12
+É medida definitiva, que substitui a hipoteca legal e o sequestro e só é revogada com a absolvição do réu transitada em julgado.
+É medida pré-cautelar que garante a futura hipoteca legal e é revogado se em 60 dias não for oferecida a denúncia pelo Ministério Público.
+É medida pré-cautelar que recai sobre bens móveis do réu e é revogado se em 15 dias não for promovida a inscrição da hipoteca.
+É medida subsidiária, cabível só quando o réu não tiver imóveis ou os tiver de valor insuficiente para a reparação do dano causado.
+@4-13
+O juiz pode autorizar o uso de bem constrito por órgãos de segurança pública, com prioridade ao que participou da investigação (art. 133-A); a alienação antecipada ocorre quando o bem sofre deterioração ou depreciação ou é de difícil manutenção, com segundo leilão por qualquer valor, ainda que vil.
+O juiz pode autorizar o uso de bem constrito por órgãos de segurança pública, com prioridade ao que participou da investigação (art. 133-A); a alienação antecipada ocorre quando o bem sofre deterioração ou depreciação, e o valor obtido é logo incorporado ao patrimônio da União, antes da decisão final.
+O delegado pode autorizar o uso de bem constrito por órgãos de segurança pública, com prioridade ao que participou da investigação; também lhe cabe ordenar a alienação antecipada, quando o bem sofre deterioração ou depreciação ou é de difícil manutenção, com segundo leilão por no mínimo 80% da avaliação.
+O juiz não pode autorizar o uso de bem constrito por órgãos de segurança pública antes do trânsito em julgado; pode, porém, ordenar a alienação antecipada quando o bem sofre deterioração ou depreciação ou é de difícil manutenção, com segundo leilão por no mínimo 80% da avaliação feita no processo.
+@4-14
+É ação in rem, autônoma, que prescreve em 5 anos, aplicável aos crimes daquela lei, e independe do resultado das ações penais, salvo absolvição que reconheça taxativamente a inexistência do fato.
+É ação in rem, imprescritível, aplicável aos crimes daquela lei, mas depende de condenação penal transitada em julgado, sem a qual não se pode declarar a perda dos bens do acusado em favor do Estado.
+É ação in rem, autônoma e imprescritível, aplicável a qualquer crime patrimonial, e independe do resultado das ações penais, salvo absolvição que reconheça taxativamente a inexistência do fato.
+É ação in rem, autônoma e imprescritível, aplicável aos crimes daquela lei; julgada improcedente por falta de provas, não pode ser proposta de novo, ainda que surja prova nova da origem ilícita.
+@5-1
+O triênio de atividade jurídica é comprovado na data da posse, e não na inscrição definitiva (RE 655.265), e é inconstitucional lei ordinária que fixa idade mínima de 25 e máxima de 50 anos para ingresso.
+O triênio de atividade jurídica é comprovado na inscrição definitiva (RE 655.265), e é constitucional lei ordinária que fixa idade mínima de 25 e máxima de 50 anos para ingresso na carreira (ADI 5.329).
+O triênio de atividade jurídica é comprovado na inscrição preliminar, e é inconstitucional lei ordinária que fixa idade para ingresso, pois a própria Constituição já exige a idade mínima de 25 anos.
+O triênio de atividade jurídica é comprovado na prova oral, última fase antes da nomeação, e é inconstitucional lei ordinária que fixa idade mínima de 25 e máxima de 50 anos para ingresso (ADI 5.329).
+@5-2
+A aposentadoria compulsória punitiva foi recepcionada e continua como a pena máxima para magistrados; a perda do cargo só decorre de condenação criminal.
+A aposentadoria compulsória punitiva não foi recepcionada; se o CNJ entender cabível a pena mais grave, ele mesmo decreta a perda do cargo do juiz vitalício.
+A aposentadoria compulsória punitiva não foi recepcionada; se o CNJ entender cabível a pena mais grave, o MPF ajuíza ação de perda do cargo no 1º grau federal.
+A aposentadoria compulsória punitiva não foi recepcionada; com isso, a vitaliciedade foi extinta, e todo juiz pode perder o cargo por decisão administrativa.
+@5-3
+A convicção íntima: basta que o juiz, no seu foro interno, não tenha interesse na vitória de uma das partes.
+A teoria da aparência: basta que o juiz pareça imparcial, ainda que tenha interesse pessoal provado na causa.
+A garantia da vitaliciedade: o juiz que não pode perder o cargo por ato administrativo julga sem pressões.
+A ausência de parentesco: só há quebra da imparcialidade quando o juiz é parente de uma das partes da causa.
+@5-4
+O impedimento decorre de circunstâncias subjetivas externas ao processo (art. 254, rol exemplificativo); a suspeição, de circunstâncias objetivas internas (art. 252, rol taxativo para parte da doutrina), ambas gerando nulidade absoluta (ou inexistência, para parte da doutrina, no impedimento).
+O impedimento decorre de circunstâncias objetivas internas ao processo (art. 252, rol taxativo para parte da doutrina); a suspeição, de circunstâncias subjetivas externas (art. 254, rol exemplificativo), gerando o primeiro nulidade absoluta e a segunda nulidade relativa, que depende de prejuízo.
+O impedimento decorre de circunstâncias objetivas internas ao processo (art. 252, rol taxativo para parte da doutrina); a suspeição, de circunstâncias subjetivas externas (art. 254, rol exemplificativo), e deve ser reconhecida mesmo quando a parte injuria o juiz de propósito para afastá-lo da causa.
+O impedimento decorre de circunstâncias objetivas internas ao processo (art. 252, rol taxativo para parte da doutrina); a suspeição, de circunstâncias subjetivas externas (art. 254, rol exemplificativo); o que decorre de parentesco por afinidade nunca cessa, nem com a dissolução do casamento sem filhos.
+@5-5
+Foram declaradas constitucionais pelo STF (ADIs 6298, 6299, 6300 e 6305).
+Foram mantidas pelo STF só para os tribunais, que já julgam em colegiado.
+Foram mantidas pelo STF só para os processos por crimes hediondos e afins.
+Foram revogadas por lei posterior, antes que o STF julgasse as quatro ADIs.
+@5-6
+É causa de suspeição (art. 254, I) e nulidade relativa, que se convalida se a parte não a arguir antes do início do julgamento.
+É irregularidade sem consequência, porque o pai, como desembargador, não era parte nem tinha interesse no resultado da causa.
+É causa de impedimento (art. 252, I), mas não gera nulidade quando o colegiado é de três e os outros dois votos são iguais ao dele.
+É válida, pois o art. 252, I, só alcança o parente que atuou como parte, advogado ou membro do MP, e não quem funcionou como juiz.
+@5-7
+Prevalece que é vedada, pois o rol do CPP é taxativo; o STF declarou inconstitucional o art. 144, VIII, do CPC (cliente do escritório de parente do juiz).
+Prevalece que é possível; o STF declarou constitucional o art. 144, VIII, do CPC (cliente do escritório de parente do juiz), no julgamento da ADI 5.953.
+Prevalece que é possível, exceto quanto à suspeição por foro íntimo, que o CPC não prevê e que o STJ nunca admitiu no processo penal (ADI 5.953).
+Prevalece que é possível só para as causas de impedimento; quanto à suspeição, o STJ entende que o rol do art. 254 do CPP é exaustivo (HC 146.796).
+@5-8
+O acusado nunca pode postular sozinho, pois a capacidade postulatória é exclusiva de advogados, inclusive para impetrar HC, ajuizar revisão criminal ou provocar incidentes na execução.
+Excepcionalmente o acusado pode postular sozinho: impetrar HC, ajuizar revisão criminal e interpor recurso especial ou extraordinário, se não houver advogado constituído no processo.
+Excepcionalmente o acusado pode postular sozinho, mas só para impetrar HC; a revisão criminal, os recursos contra decisões de 1º grau e os incidentes na execução exigem advogado.
+Excepcionalmente a vítima menor de 18 anos pode postular sozinha: tem capacidade processual plena para oferecer queixa, representar e recorrer, dispensado o representante legal.
+@5-9
+A sustentação oral da defesa deve preceder a do MP, sob pena de nulidade (HC 87.926).
+A ordem das sustentações orais é indiferente e fica a critério do presidente da turma.
+Só a defesa pode sustentar oralmente, pois o MP já se manifestou por parecer escrito.
+A sustentação oral é vedada às duas partes, porque o recurso é exclusivo da acusação.
+@5-10
+É inconstitucional a prerrogativa de o MP sentar-se no mesmo plano e à direita do juiz (ADI 4.768), mas os MPs estaduais e do DF têm legitimidade para atuar em recursos no STF e STJ oriundos de seus processos (Tema 946).
+É constitucional a prerrogativa de o MP sentar-se no mesmo plano e à direita do juiz (ADI 4.768), mas os MPs estaduais e do DF não têm legitimidade para atuar no STF e no STJ, onde são representados só pelo MPF (Tema 946).
+É constitucional a prerrogativa de o MP sentar-se no mesmo plano e à direita do juiz (ADI 4.768), e a CF recepcionou o promotor ad hoc, que o juiz pode nomear entre advogados na falta de membro da carreira na comarca.
+É constitucional a prerrogativa de o MP sentar-se no mesmo plano e à direita do juiz (ADI 4.768), e o MP junto ao TCU integra o Ministério Público da União, com legitimidade para atuar em recursos no STF e no STJ (Tema 946).
+@5-11
+Está expresso no art. 127, §1º, da CF, ao lado da unidade e da indivisibilidade; veda designações casuísticas e o acusador de exceção, e decorre da independência funcional e da inamovibilidade.
+Permite ao PGJ designar livremente promotor para qualquer caso, por força da unidade; foi reconhecido no HC 67.759, embora com divergência sobre sua aplicação imediata pelos tribunais do país.
+Veda designações casuísticas e o acusador de exceção; foi rejeitado por unanimidade pelo STF no HC 67.759, que o considerou incompatível com a unidade e a indivisibilidade da instituição.
+Veda designações casuísticas e o acusador de exceção; foi reconhecido no HC 67.759, embora com divergência sobre sua aplicação imediata, e não tem relação com a inamovibilidade do membro.
+@5-12
+Habilita-se desde o inquérito policial e enquanto não transitar em julgado a sentença, recebendo a causa no estado em que se achar; no Júri, até 5 dias antes da sessão; da decisão que o admite ou não, não cabe recurso, mas cabe MS.
+Habilita-se só na ação penal pública, enquanto não transitar em julgado a sentença, recebendo a causa no estado em que se achar; no Júri, até 5 dias antes da sessão; da decisão que não o admite cabe RESE, e da que admite, apelação.
+Habilita-se só na ação penal pública, até o encerramento da instrução em 1º grau, com repetição dos atos já praticados; no Júri, até 5 dias antes da sessão; da decisão que o admite ou não, não cabe recurso, mas cabe mandado de segurança.
+Habilita-se só na ação penal pública por crime, vedada nas contravenções, enquanto não transitar em julgado a sentença; pode ser assistente o corréu do mesmo processo, se também foi vítima; da decisão não cabe recurso, mas cabe MS.
+@5-13
+Qualquer pessoa da comunidade nos crimes de tráfico de drogas, por serem vagos, e entidades e órgãos de defesa do consumidor nos crimes contra as relações de consumo (art. 80 CDC).
+O corréu do mesmo processo que também tenha sido vítima do fato, a CVM e o Banco Central nos crimes contra o sistema financeiro, e entes públicos vítimas, como no DL 201/67.
+Somente a pessoa física vítima do crime ou seus sucessores, excluídos a CVM, o Banco Central e os entes públicos, ainda que vítimas, como nos crimes de prefeitos do DL 201/67.
+O MP de outro Estado, quando o crime tiver repercussão em seu território, a CVM e o Banco Central nos crimes contra o sistema financeiro, e entidades de defesa do consumidor.
+@5-14
+Não tem legitimidade para interpor RESE contra a rejeição da denúncia, porque é taxativo o rol do art. 271 do CPP, que só lhe permite arrazoar os recursos do MP.
+Tem legitimidade para interpor RESE contra a rejeição da denúncia, sendo exemplificativo o rol do art. 271 do CPP, e pode ampliar a imputação feita na denúncia.
+Tem legitimidade para interpor RESE contra a rejeição da denúncia só depois de o MP recorrer, pois a sua atuação é acessória e não pode ir além da do órgão oficial.
+Tem legitimidade para interpor RESE contra a rejeição da denúncia e, com isso, assume a titularidade da ação penal pública no lugar do MP que não quis recorrer.
+@5-15
+Pode apelar no prazo de 5 dias, contado do fim do prazo do MP.
+Pode apelar no prazo de 15 dias, contado da sua própria intimação.
+Não pode apelar, pois o recurso é restrito ao assistente habilitado.
+Pode apelar no prazo de 30 dias, contado do fim do prazo do MP.
+@5-16
+O NPJ nunca precisa apresentar procuração, seja constituído pelo réu ou nomeado pelo juízo (Súmula 644 STJ); as tabelas unilaterais da OAB não vinculam o juiz na fixação de honorários do dativo (REsp 1.656.322).
+O NPJ deve apresentar procuração quando constituído pelo réu, salvo se nomeado pelo juízo (Súmula 644 STJ); as tabelas unilaterais da OAB vinculam o juiz na fixação de honorários do dativo (REsp 1.656.322).
+O NPJ deve apresentar procuração quando constituído pelo réu, salvo se nomeado pelo juízo (Súmula 644 STJ); o réu com recursos que recebe defensor dativo fica dispensado de pagar os honorários deste (art. 263).
+O NPJ deve apresentar procuração quando constituído pelo réu, salvo se nomeado pelo juízo (Súmula 644 STJ); é nulo o processo do réu menor de 21 anos sem curador, ainda que assistido por dativo (Súmula 352 STF).
+@5-17
+Tem poder de requisitar documentos, informações e também a instauração de inquérito policial, tal como o Ministério Público; é inconstitucional exigir inscrição do defensor na OAB (Tema 1.074).
+Tem poder de requisitar documentos e informações (ADI 6.860), mas não de requisitar inquérito policial (ADI 4.346); é constitucional exigir inscrição do defensor na OAB (Tema 1.074 do STF).
+Não tem poder de requisitar documentos e informações, que depende de ordem judicial (ADI 6.860), nem inquérito policial (ADI 4.346); é inconstitucional exigir inscrição do defensor na OAB.
+Tem poder de requisitar documentos e informações (ADI 6.860), mas não inquérito policial (ADI 4.346); pode a lei estadual impor-lhe convênio obrigatório e exclusivo com a OAB (ADI 4.163).
+@5-18
+Gera multa de 10 a 100 salários mínimos, aplicada pelo juiz da causa, além da responsabilidade disciplinar perante a OAB; o réu é intimado a constituir novo defensor no processo.
+Gera responsabilidade disciplinar perante o órgão correicional; o réu é intimado a constituir novo defensor, e as multas impostas antes da lei são afastadas retroativamente (STJ).
+Gera responsabilidade disciplinar perante o órgão correicional; o juiz nomeia desde logo defensor dativo, sem intimar o réu, e as multas impostas antes da lei não são afastadas.
+Gera responsabilidade disciplinar apurada pelo próprio juiz da causa, que pode suspender o advogado; o réu é intimado a constituir novo defensor, e as multas antigas ficam mantidas.
+@5-19
+O CPP prevê o assistente da defesa, papel do responsável civil; a OAB só intervém (art. 49, parágrafo único, EOAB) quando houver interesse da categoria, e não do advogado.
+O CPP não prevê assistente da defesa, mas a OAB pode intervir (art. 49, parágrafo único, EOAB) para defesa individual de qualquer advogado acusado, como assistente dele.
+O CPP não prevê assistente da defesa; a OAB, porém, pode impetrar MS em defesa individual do advogado investigado, ainda que não haja interesse geral da categoria em jogo.
+O CPP prevê o assistente da defesa, com os mesmos poderes do assistente da acusação; a OAB pode atuar nessa função e substituir o defensor em caso de inércia no processo.
+@5-20
+Só pode atuar se o preso não tiver advogado constituído, pois a sua função é suprir a falta de defesa.
+Pode atuar mesmo havendo advogado constituído, a quem substitui na defesa técnica (REsp 2.211.681).
+Não pode atuar: o STJ não admite a figura na execução, por falta de previsão legal (REsp 2.211.681).
+Pode atuar mesmo havendo advogado constituído, mas só para fiscalizar o trabalho do MP na execução.
+@6-1
+Nulidade absoluta, com prejuízo presumido, arguível a qualquer tempo e grau.
+Nulidade relativa, com prejuízo presumido, sem prazo para que a parte a argua.
+Mera irregularidade, sem consequência, ainda que se prove o prejuízo da parte.
+Inexistência jurídica do processo, que dispensa decisão judicial para declará-la.
+@6-2
+O procedimento da infração mais grave, que atrai o das demais: o da Lei de Drogas.
+O procedimento especial, que prevalece sobre o comum: o da Lei de Drogas.
+O procedimento mais célere, que atende à duração razoável: o comum sumário.
+Uma combinação dos dois procedimentos, com defesa preliminar só para o tráfico.
+@6-3
+Ordinário: pena máxima superior a 4 anos; sumário: igual ou inferior a 4 anos (e acima de 2); sumaríssimo: infrações de menor potencial ofensivo.
+Ordinário: crimes punidos com reclusão; sumário: crimes punidos com detenção; sumaríssimo: contravenções e infrações de menor potencial ofensivo.
+Ordinário: pena mínima igual ou superior a 4 anos; sumário: mínima inferior a 4 anos; sumaríssimo: infrações de menor potencial ofensivo na lei.
+Ordinário: pena máxima igual ou superior a 4 anos, já somadas as agravantes; sumário: inferior a 4 anos; sumaríssimo: pena máxima de até 1 ano.
+@6-4
+Após a resposta à acusação e antes da absolvição sumária (art. 399), sendo esse o marco interruptivo da prescrição.
+Logo após o oferecimento e antes da resposta à acusação (art. 396), mas a prescrição só se interrompe com a citação.
+Em dois momentos com igual valor (arts. 396 e 399), interrompendo-se a prescrição por duas vezes no mesmo processo.
+Na audiência de instrução, depois de ouvidas as partes, sendo esse o marco interruptivo da prescrição da pretensão.
+@6-5
+For manifestamente inepta, faltar condição da ação ou houver dúvida sobre a autoria do fato narrado (art. 395).
+Faltar pressuposto processual ou justa causa, ou o juiz entender improvável a condenação do acusado (art. 395).
+For manifestamente inepta, faltar justa causa ou não descrever a agravante que o MP pretende provar (art. 395).
+Faltar justa causa, mas não por inépcia, vício que só pode ser reconhecido na sentença final do processo (art. 395).
+@6-6
+Justa causa: prova da autoria e da materialidade acima de dúvida razoável, o mesmo padrão exigido para a condenação.
+Justa causa: lastro probatório mínimo, que deve incluir laudo pericial da materialidade, seja qual for o crime imputado.
+Justa causa: lastro probatório mínimo, que exige a confissão do acusado ou o depoimento de duas testemunhas do fato.
+Só a descrição do fato com todas as suas circunstâncias, dispensado qualquer lastro probatório mínimo da acusação feita.
+@6-7
+Não pode reconsiderar, pois o recebimento da denúncia gera preclusão para o juiz, que só decidirá na sentença.
+Pode reconsiderar e rejeitar a denúncia, mas só se o Ministério Público concordar com a retratação do juiz.
+Não pode rejeitar a denúncia, mas deve conceder habeas corpus de ofício contra a sua própria decisão anterior.
+Pode absolver sumariamente o acusado, pois a falta de justa causa está entre as hipóteses do art. 397 do CPP.
+@6-8
+Cabe RESE (art. 581, I), inclusive no JECRIM; o denunciado deve ser intimado para contrarrazões, não bastando a nomeação de dativo (Súmula 707).
+Cabe RESE (art. 581, I), salvo no JECRIM, onde cabe apelação; a nomeação de dativo supre a falta de intimação do denunciado para contrarrazões.
+Cabe apelação em qualquer procedimento, por encerrar o processo; o denunciado deve ser intimado para contrarrazões, não bastando dativo (Súmula 707).
+Cabe RESE (art. 581, I), salvo no JECRIM, onde a decisão é irrecorrível; o denunciado não é intimado, pois ainda não faz parte do processo penal.
+@6-9
+O STF entende que se exige fundamentação exaustiva em todos os casos, sob pena de nulidade absoluta, mesmo quando não há defesa preliminar no procedimento (HC 84.919).
+O STF entende que não se exige fundamentação em nenhum caso, sendo válida até a decisão que, havendo defesa preliminar, desconsidera as alegações da defesa (HC 84.919).
+O STF entende que, em regra, não se exige fundamentação, mas é nula a decisão que recebe denúncia por crime falimentar sem motivá-la, por força da Súmula 564, ainda vigente.
+O STF entende que, em regra, se exige fundamentação extensa, dispensada só nos procedimentos com defesa preliminar, em que as alegações são examinadas depois, na sentença.
+@6-10
+Interrompe a prescrição, pois o ato, embora nulo, mostra o interesse em punir (Inq 1.544).
+Não interrompe, mas suspende a prescrição até que o juízo competente receba os autos.
+Interrompe a prescrição, desde que o juízo competente ratifique o ato, ainda que tacitamente.
+Interrompe a prescrição quanto à pretensão punitiva, mas não quanto à executória (Inq 1.544).
+@6-11
+Cabe RESE, por interpretação extensiva do art. 581, I, e, se houver pena privativa de liberdade, também HC para trancamento.
+Cabe apelação, por se tratar de decisão com força de definitiva; o HC para trancamento só é admitido depois de julgado o recurso.
+Não há recurso previsto; cabe MS se houver pena privativa de liberdade (ou HC se não houver) para trancamento, medida comum.
+Não há recurso previsto nem cabe HC ou MS, pois a falta de justa causa só pode ser examinada na sentença, após a instrução.
+@6-12
+Transgride a soberania dos veredictos, pois só os jurados podem afastar a acusação.
+Só é possível depois da pronúncia, quando já se encerrou a primeira fase do Júri.
+Depende da concordância do Ministério Público, titular exclusivo da ação penal pública.
+É vedado em toda hipótese, pois subtrai a causa ao juiz natural dos crimes dolosos contra a vida.
+@6-13
+A sentença condenatória superveniente não prejudica o HC por falta de justa causa (Súmula 648 STJ), mas a aceitação da suspensão condicional do processo prejudica o pedido de trancamento (Súmula 667 STJ).
+A sentença condenatória superveniente prejudica o HC por falta de justa causa (Súmula 648 STJ), e a aceitação da suspensão condicional do processo também prejudica o pedido de trancamento (Súmula 667 STJ).
+A sentença condenatória superveniente não prejudica o HC por falta de justa causa (Súmula 648 STJ), nem a aceitação da suspensão condicional do processo prejudica o pedido de trancamento (Súmula 667 STJ).
+A sentença condenatória superveniente só prejudica o HC por falta de justa causa após o seu trânsito em julgado, e a aceitação da suspensão condicional do processo não prejudica o pedido de trancamento.
+@6-14
+Julgamento pelo Tribunal do Júri, que atrai os crimes conexos previstos naquela lei.
+Julgamento pela Justiça Federal, por ser a organização criminosa de âmbito nacional.
+Julgamento pelo juiz singular comum da comarca do fato, com jurados só no homicídio.
+Julgamento separado: homicídio no Júri e demais crimes nas Varas Criminais Colegiadas.
+@7-1
+Aplica-se a todo crime praticado por funcionário público, inclusive o fiscal, e também ao particular corréu, por comunicação.
+Aplica-se só aos crimes funcionais típicos (arts. 312 a 326 do CP) e alcança também quem já foi exonerado do cargo público.
+Aplica-se só aos crimes funcionais típicos (arts. 312 a 326 do CP) e é apresentada em 15 dias, após o recebimento da denúncia.
+Aplica-se só aos crimes funcionais inafiançáveis, hoje a maioria, não ao particular corréu nem a quem já foi exonerado.
+@7-2
+O STF a dispensa (Súmula 330), mas o STJ entende indispensável mesmo com inquérito (HC 85.779); sua falta gera nulidade relativa, com prova de prejuízo.
+STF e STJ a dispensam quando há inquérito (Súmula 330 do STJ, que o STF também aplica); sua falta gera nulidade só se não houver inquérito nos autos.
+O STJ a dispensa (Súmula 330), mas o STF entende indispensável mesmo com inquérito (HC 85.779); sua falta gera nulidade absoluta, com prejuízo presumido.
+STF e STJ a consideram indispensável mesmo com inquérito, cancelada a Súmula 330 do STJ; sua falta gera nulidade relativa, com prova de prejuízo da defesa.
+@7-3
+Pelo princípio da ampla defesa, é obrigatória também a posterior resposta à acusação, mesmo que a defesa preliminar traga todos os argumentos; e não há fase instrutória prévia ao recebimento (HC 198.419).
+Pelo princípio da eventualidade, a defesa preliminar deve trazer todos os argumentos, sendo desnecessária a posterior resposta à acusação; e a defesa pode produzir provas antes do recebimento (HC 198.419).
+Pelo princípio da eventualidade, a defesa preliminar deve trazer todos os argumentos, sendo desnecessária a posterior resposta à acusação; e ela pode ser assinada só pelo acusado, sem advogado ou defensor.
+Pelo princípio da eventualidade, a defesa preliminar deve trazer todos os argumentos, sendo desnecessária a posterior resposta à acusação; mas o prazo é devolvido se surgirem documentos (Inq 4.506, STF).
