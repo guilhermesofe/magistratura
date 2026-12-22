@@ -82,22 +82,32 @@ void main(){
   vec3 sala = mix(mix(vec3(0.74, 0.72, 0.80), vec3(0.42, 0.56, 0.84), smoothstep(0.05, 0.6, R.y)), mix(vec3(0.05, 0.03, 0.02), vec3(0.05, 0.09, 0.22), smoothstep(0.1, 0.6, R.y)), noite);
   float brilho = pow(max(dot(R, normalize(vec3(0.35, 0.8, -0.45))), 0.0), 160.0) + pow(max(dot(R, normalize(vec3(-0.5, 0.55, -0.6))), 0.0), 220.0);
   gl_FragColor = vec4(mix(cor, sala, F) + brilho * vec3(1.0, 0.93, 0.8) * 0.9, 1.0);${FIM}` }), { ondas, viva });
-  // água caindo: véu com os fios das próprias ondas, correndo no sentido da queda (uv.y = metros caídos; uv.x = metros em volta)
+  // água caindo: véu com os fios das próprias ondas, no tempo da queda (uv.y = segundos desde que a água saiu; uv.x = metros em volta): por isso ela acelera, estica e se rompe em fios como a de verdade
   const cortina = (filme: number, abre: number, side: THREE.Side = THREE.DoubleSide) => com(new THREE.ShaderMaterial({ transparent: true, depthWrite: false, side, uniforms: { t: tempo, ondas: { value: ondas }, noite: { value: noite ? 1 : 0 } },
     vertexShader: "varying vec2 vU; varying vec3 vN, vV; void main(){ vU = uv; vN = normalize(normalMatrix * normal); vec4 p = modelViewMatrix * vec4(position, 1.0); vV = normalize(-p.xyz); gl_Position = projectionMatrix * p; }",
     fragmentShader: `uniform float t, noite; uniform sampler2D ondas; varying vec2 vU; varying vec3 vN, vV;
 void main(){
-  float a = texture2D(ondas, vec2(vU.x * 1.7, vU.y * 0.22 - t * 0.55)).b, b = texture2D(ondas, vec2(vU.x * 3.1 + 0.37, vU.y * 0.35 - t * 0.8)).b;
-  float fio = smoothstep(${(0.42 + abre).toFixed(2)}, ${(0.72 + abre).toFixed(2)}, a * 0.6 + b * 0.4), lado = 1.0 - abs(dot(normalize(vN), vV));
-  vec3 cor = mix(vec3(0.22, 0.40, 0.62), vec3(0.93, 0.96, 1.0), fio);
-  gl_FragColor = vec4(cor * mix(1.0, 0.75, noite), ${filme.toFixed(2)} + 0.46 * fio + 0.28 * lado * lado);${FIM}` }), { ondas });
+  float q = max(vU.y, 0.0), v = vU.y - t, a = texture2D(ondas, vec2(vU.x * 1.7, v * 0.62)).b, b = texture2D(ondas, vec2(vU.x * 4.3 + 0.37, v * 0.95 + 0.2)).b;
+  float f = a * 0.6 + b * 0.4, corte = 0.42 + ${abre.toFixed(2)} + 0.10 * smoothstep(0.1, 0.5, q), fio = smoothstep(corte, corte + 0.26, f), lado = 1.0 - abs(dot(normalize(vN), vV));
+  vec3 cor = mix(vec3(0.50, 0.58, 0.66), vec3(0.95, 0.97, 1.0), fio);
+  gl_FragColor = vec4(cor * mix(1.0, 0.75, noite), ${filme.toFixed(2)} * mix(1.0, 0.45, smoothstep(0.1, 0.5, q)) + 0.44 * fio + 0.22 * lado * lado);${FIM}` }), { ondas });
   const queda = cortina(0.24, 0), quedaFina = cortina(0.03, 0.05, THREE.BackSide); // fina: deixa ver a pedra esculpida atrás; só a metade voltada para quem olha (mais leve)
-  // gotas: cada uma repete o seu voo (sobe, cai e recomeça)
-  const gotas = new THREE.ShaderMaterial({ transparent: true, depthWrite: false, uniforms: { t: tempo, noite: { value: noite ? 1 : 0 } },
-    vertexShader: `attribute vec4 voo; attribute float fase; uniform float t; varying float vA;
-void main(){ float T = voo.w, s = fract(t / T + fase) * T; vec3 p = position + voo.xyz * s; p.y -= ${(G / 2).toFixed(2)} * s * s; vA = 1.0 - 0.45 * s / T;
-  vec4 v = modelViewMatrix * vec4(p, 1.0); gl_PointSize = clamp((9.0 + 9.0 * fract(fase * 37.0)) / -v.z, 1.0, 14.0); gl_Position = projectionMatrix * v; }`,
-    fragmentShader: `uniform float noite; varying float vA; void main(){ vec2 q = gl_PointCoord - 0.5; float r = length(q); if (r > 0.5) discard; vec3 c = mix(vec3(0.28, 0.46, 0.68), vec3(1.0), smoothstep(0.35, 0.0, length(q + vec2(0.1, 0.12)))); gl_FragColor = vec4(c * mix(1.0, 0.8, noite), vA * 0.8 * smoothstep(0.5, 0.3, r));${FIM}` });
+  // GOTAS naturais (regra do usuário): pequenas (3 a 8 mm), transparentes, riscadas pela própria velocidade como o olho vê. A cada voo a gota sorteia outro rumo, outra força e outro lugar: nunca se repete.
+  const gotas = new THREE.ShaderMaterial({ transparent: true, depthWrite: false, uniforms: { t: tempo, noite: { value: noite ? 1 : 0 }, tela: { value: 900 } },
+    vertexShader: `attribute vec4 voo; attribute vec4 jeito; uniform float t, tela; varying vec2 vD; varying vec3 vG;
+float ac(float n){ return fract(sin(n * 91.345 + jeito.x * 47.853) * 43758.5453); }
+void main(){ float T = voo.w, c = t / T + jeito.x, n = mod(floor(c), 977.0), s = fract(c) * T, f = 1.0 - 0.5 * ac(n) * ac(n + 0.3), w = 6.2831853 * ac(n + 0.5), e = jeito.y * sqrt(ac(n + 0.7));
+  vec3 v = vec3(voo.x + cos(w) * e, voo.y * f, voo.z + sin(w) * e), p = position; float g = 6.2831853 * ac(n + 0.9); p.xz += vec2(cos(g), sin(g)) * jeito.z; // jeito.z: raio do anel de onde saem
+  p += v * s; p.y -= ${(G / 2).toFixed(2)} * s * s; v.y -= ${G.toFixed(1)} * s;
+  vec4 m = modelViewMatrix * vec4(p, 1.0); vec3 u = (modelViewMatrix * vec4(v, 0.0)).xyz; float k = tela * projectionMatrix[1][1] * 0.5 / max(-m.z, 0.05);
+  vec2 d = (u.xy + m.xy * u.z / max(-m.z, 0.05)) * k * 0.0055; float L = min(length(d), 13.0), r = k * jeito.w * 0.5, R = clamp(r, 0.55, 5.0); // meio risco: 1/90 s de movimento
+  vD = vec2(d.x, -d.y) / max(length(d), 1e-4) * L; float vivo = (voo.y > 0.0 ? step(s, T * f) : 1.0) * step(m.z, -0.15);
+  vG = vec3(R, vivo * min(1.0, r / R + 0.12) * mix(1.0, 0.6, L / 13.0), ac(n + 0.2)); gl_PointSize = 2.0 * (L + R + 1.0); gl_Position = projectionMatrix * m; }`,
+    fragmentShader: `uniform float noite; varying vec2 vD; varying vec3 vG;
+void main(){ float M = length(vD), Q = M + vG.x + 1.0; vec2 q = (gl_PointCoord - 0.5) * 2.0 * Q, u = vD / max(M, 1e-4); float x = clamp(dot(q, u), -M, M), d = length(q - x * u);
+  float a = (1.0 - smoothstep(vG.x - 0.5, vG.x + 0.6, d)) * vG.y; if (a < 0.01) discard;
+  float luz = smoothstep(0.1, -0.7, (q.x + q.y) / (vG.x + 0.01) * 0.6); vec3 c = mix(vec3(0.56, 0.62, 0.67), vec3(1.0), clamp(luz + step(0.45, vG.z) * 0.6, 0.0, 1.0)); // umas pegam a luz, outras só se adivinham
+  gl_FragColor = vec4(c * mix(1.0, 0.8, noite), a * 0.62);${FIM}` });
   return { tempo, superficie, queda, quedaFina, gotas };
 }
 /** MAR da sala 20: em cima, o céu da foto 360°; do horizonte para baixo, mar de verdade, com as ondas do modelo "Water Export"
@@ -127,30 +137,31 @@ export type MateriaisDaAgua = ReturnType<typeof materiaisDaAgua>;
 
 /** Cano d'água que segue a trajetória da queda, afinando e abrindo. */
 export function fio(p: THREE.Vector3, v: THREE.Vector3, T: number, r0: number, r1: number, m: THREE.Material) {
-  const N = 28, K = 8, pos: number[] = [], uv: number[] = [], idx: number[] = [], c = new THREE.Vector3(), a = new THREE.Vector3(), e = new THREE.Vector3(), f = new THREE.Vector3(), ant = new THREE.Vector3(); let s = 0;
-  for (let i = 0; i <= N; i++) { const q = (i / N) * T; c.copy(v).multiplyScalar(q).add(p); c.y -= (G / 2) * q * q; if (i) s += c.distanceTo(ant); ant.copy(c);
+  const N = 28, K = 8, pos: number[] = [], uv: number[] = [], idx: number[] = [], c = new THREE.Vector3(), a = new THREE.Vector3(), e = new THREE.Vector3(), f = new THREE.Vector3();
+  for (let i = 0; i <= N; i++) { const q = (i / N) * T; c.copy(v).multiplyScalar(q).add(p); c.y -= (G / 2) * q * q;
     a.copy(v); a.y -= G * q; a.normalize(); e.set(-v.z, 0, v.x); if (e.lengthSq() < 1e-6) e.set(1, 0, 0); e.normalize(); f.crossVectors(a, e); const r = r0 + (r1 - r0) * (i / N);
-    for (let k = 0; k <= K; k++) { const w = (k / K) * Math.PI * 2; pos.push(c.x + (e.x * Math.cos(w) + f.x * Math.sin(w)) * r, c.y + (e.y * Math.cos(w) + f.y * Math.sin(w)) * r, c.z + (e.z * Math.cos(w) + f.z * Math.sin(w)) * r); uv.push(k / K * 0.4, s); }
+    for (let k = 0; k <= K; k++) { const w = (k / K) * Math.PI * 2; pos.push(c.x + (e.x * Math.cos(w) + f.x * Math.sin(w)) * r, c.y + (e.y * Math.cos(w) + f.y * Math.sin(w)) * r, c.z + (e.z * Math.cos(w) + f.z * Math.sin(w)) * r); uv.push(k / K * 0.4, q); }
     if (i) for (let k = 0; k < K; k++) { const o = (i - 1) * (K + 1) + k, u = o + K + 1; idx.push(o, u, o + 1, o + 1, u, u + 1); } }
   const g = new THREE.BufferGeometry(); g.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute("uv", new THREE.Float32BufferAttribute(uv, 2)); g.setIndex(idx); g.computeVertexNormals(); return new THREE.Mesh(g, m);
 }
-type Voo = { p: THREE.Vector3; v: THREE.Vector3; T: number; n: number; abre: number };
-const respingos = (l: Voo[], m: THREE.Material) => {
-  const pos: number[] = [], voo: number[] = [], fase: number[] = []; let k = 7; const ac = () => ((k = (k * 16807) % 2147483647), (k / 2147483647) * 2 - 1); // sorteio sempre igual
-  for (const { p, v, T, n, abre } of l) for (let i = 0; i < n; i++) { const f = 1 - Math.abs(ac() * ac()) * 0.45; pos.push(p.x, p.y, p.z); voo.push(v.x + ac() * abre, v.y * f, v.z + ac() * abre, T * f); fase.push((ac() + 1) / 2); }
-  const g = new THREE.BufferGeometry(); g.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute("voo", new THREE.Float32BufferAttribute(voo, 4)); g.setAttribute("fase", new THREE.Float32BufferAttribute(fase, 1));
-  const o = new THREE.Points(g, m); o.frustumCulled = false; return o; };
+type Voo = { p: THREE.Vector3; v: THREE.Vector3; T: number; n: number; abre: number; /** saem ao acaso de um anel com este raio */ anel?: number };
+const respingos = (l: Voo[], m: THREE.ShaderMaterial) => {
+  const pos: number[] = [], voo: number[] = [], jeito: number[] = []; let k = 7; const ac = () => (k = (k * 16807) % 2147483647) / 2147483647; // o resto do sorteio é na placa de vídeo
+  for (const { p, v, T, n, abre, anel = 0 } of l) for (let i = 0; i < n; i++) { pos.push(p.x, p.y, p.z); voo.push(v.x, v.y, v.z, T * (0.96 + 0.08 * ac())); jeito.push(ac(), abre, anel * (0.985 + 0.05 * ac()), 0.003 + 0.005 * ac() ** 3); }
+  const g = new THREE.BufferGeometry(); g.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute("voo", new THREE.Float32BufferAttribute(voo, 4)); g.setAttribute("jeito", new THREE.Float32BufferAttribute(jeito, 4));
+  const o = new THREE.Points(g, m), tam = new THREE.Vector2(); o.frustumCulled = false;
+  o.onBeforeRender = (r) => { const h = r.getRenderTarget()?.height ?? r.getDrawingBufferSize(tam).y; if (m.uniforms.tela.value !== h) { m.uniforms.tela.value = h; m.uniformsNeedUpdate = true; } }; return o; }; // tamanho real da gota em qualquer tela
 /** Bica: sai de p e cai em ate (altura do chão da água). */
 export function bica(p: THREE.Vector3, ate: THREE.Vector3, m: MateriaisDaAgua) {
   const T = Math.sqrt((2 * (p.y - ate.y)) / G), v = new THREE.Vector3((ate.x - p.x) / T, 0, (ate.z - p.z) / T), g = new THREE.Group();
-  g.add(fio(p, v, T, 0.035, 0.028, m.queda), respingos([{ p, v, T, n: 40, abre: 0.05 }, { p: ate, v: new THREE.Vector3(0, 1.3, 0), T: 0.27, n: 40, abre: 0.5 }], m.gotas)); g.traverse((o) => { o.raycast = () => {}; }); return g;
+  g.add(fio(p, v, T, 0.035, 0.028, m.queda), respingos([{ p, v, T, n: 30, abre: 0.05 }, { p: ate, v: new THREE.Vector3(0, 1.3, 0), T: 0.265, n: 60, abre: 0.5, anel: 0.025 }, { p: ate, v: new THREE.Vector3(0, 0.7, 0), T: 0.143, n: 50, abre: 0.6, anel: 0.03 }], m.gotas)); g.traverse((o) => { o.raycast = () => {}; }); return g;
 }
 /** Monta a água no lugar. pedra: bordas e taças; filete: o friso de latão. */
 export function montarAgua(sala: THREE.Object3D, a: Agua, m: MateriaisDaAgua, pedra: THREE.Material, filete: THREE.Material) {
   const g = new THREE.Group(); g.position.set(a.x, a.t === "tanque" ? a.y ?? 0 : 0, a.z); const voos: Voo[] = [];
   const caixa = (w: number, h: number, d: number, x: number, y: number, z: number, mt = pedra) => { const b = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mt); b.position.set(x, y, z); b.receiveShadow = true; g.add(b); };
   const jorrar = (j: Jato, y: number) => { const p = new THREE.Vector3(j.x, y, j.z), vy = Math.sqrt(2 * G * j.alto);
-    if (j.ate) { const T = (2 * vy) / G, v = new THREE.Vector3((j.ate[0] - j.x) / T, vy, (j.ate[1] - j.z) / T); g.add(fio(p, v, T, 0.011, 0.02, m.queda)); voos.push({ p, v, T, n: 50, abre: 0.05 }); }
+    if (j.ate) { const T = (2 * vy) / G, v = new THREE.Vector3((j.ate[0] - j.x) / T, vy, (j.ate[1] - j.z) / T); g.add(fio(p, v, T, 0.011, 0.02, m.queda)); voos.push({ p, v, T, n: 45, abre: 0.06 }, { p: new THREE.Vector3(j.ate[0], y, j.ate[1]), v: new THREE.Vector3(0, 0.9, 0), T: 1.8 / G, n: 28, abre: 0.4, anel: 0.02 }); }
     else { g.add(fio(p, new THREE.Vector3(0, vy, 0), vy / G, 0.012, 0.005, m.queda)); voos.push({ p, v: new THREE.Vector3(0, vy, 0), T: (2 * vy) / G, n: Math.round(140 + 160 * j.alto), abre: 0.2 }); } };
   if (a.t === "tanque") {
     const { w, d, h } = a, B = Math.min(BORDA, w * 0.14), y = Math.max(0.03, h - NIVEL), js = a.jatos ?? [];
@@ -164,8 +175,9 @@ export function montarAgua(sala: THREE.Object3D, a: Agua, m: MateriaisDaAgua, pe
   } else {
     const R = a.R, torno = (p: [number, number][]) => { const t = new THREE.Mesh(new THREE.LatheGeometry(p.map(([r, y]) => new THREE.Vector2(r, y)), 64), pedra); t.castShadow = t.receiveShadow = true; g.add(t); };
     const disco = (r: number, y: number, gs: THREE.Vector3[]) => { const s = new THREE.Mesh(new THREE.RingGeometry(0, r, 64, 8).rotateX(-Math.PI / 2), m.superficie(gs)); s.position.y = y; g.add(s); };
-    const veu = (r: number, y0: number, y1: number, beira: [number, number][] = []) => { const p = [...beira.map(([x, y]) => new THREE.Vector2(x, y)), ...Array.from({ length: 13 }, (_, k) => { const u = k / 12; return new THREE.Vector2(r + 0.1 * Math.sqrt(u) * Math.min(1, y0 - y1), y0 - (y0 - y1) * u); })], l = new THREE.LatheGeometry(p, 64), u = l.getAttribute("uv"); for (let k = 0; k < u.count; k++) u.setXY(k, Math.round(u.getX(k) * r * 6.283 * 1.7) === 0 && u.getX(k) < 1e-6 ? 0 : u.getX(k) * Math.round(r * 6.283), u.getY(k) * (y0 - y1)); g.add(new THREE.Mesh(l, a.tres ? m.quedaFina : m.queda));
-      for (let k = 0; k < 14; k++) { const w = (k / 14) * Math.PI * 2; voos.push({ p: new THREE.Vector3(Math.cos(w) * (r + 0.09), y1, Math.sin(w) * (r + 0.09)), v: new THREE.Vector3(0, 1.1, 0), T: 0.23, n: 10, abre: 0.35 }); } };
+    const veu = (r: number, y0: number, y1: number, beira: [number, number][] = []) => { const p = [...beira.map(([x, y]) => new THREE.Vector2(x, y)), ...Array.from({ length: 13 }, (_, k) => { const u = k / 12; return new THREE.Vector2(r + 0.1 * Math.sqrt(u) * Math.min(1, y0 - y1), y0 - (y0 - y1) * u); })], l = new THREE.LatheGeometry(p, 64), u = l.getAttribute("uv"); for (let k = 0; k < u.count; k++) u.setXY(k, Math.round(u.getX(k) * r * 6.283 * 1.7) === 0 && u.getX(k) < 1e-6 ? 0 : u.getX(k) * Math.round(r * 6.283), ((y) => (y <= y0 + 1e-4 && u.getY(k) * (p.length - 1) >= beira.length - 0.01 ? Math.sqrt((2 * Math.max(0, y0 - y)) / G) : (u.getY(k) * (p.length - 1) - beira.length) * 0.05))(l.getAttribute("position").getY(k))); g.add(new THREE.Mesh(l, a.tres ? m.quedaFina : m.queda));
+      const T = Math.sqrt((2 * (y0 - y1)) / G), n = Math.round(r * 260), pe = r + 0.1 * Math.min(1, y0 - y1), c = new THREE.Vector3(0, y1, 0);
+      voos.push({ p: c, v: new THREE.Vector3(0, 1.1, 0), T: 2.2 / G, n, abre: 0.4, anel: pe }, { p: c, v: new THREE.Vector3(0, 0.6, 0), T: 1.2 / G, n, abre: 0.35, anel: pe }, { p: new THREE.Vector3(0, y0, 0), v: new THREE.Vector3(), T, n: Math.round(n / 2), abre: 0.12, anel: r + 0.04 }); }; // coroa miúda, espuma rente e gotas soltas do véu
     const r1 = R * 0.56, r2 = R * 0.28, anel = (r: number, f: number) => Array.from({ length: 6 }, (_, k) => new THREE.Vector3(Math.cos((k * Math.PI) / 3) * r, Math.sin((k * Math.PI) / 3) * r, f));
     if (a.tres) { const { bacia, tacas, bico } = TRES_TACAS; // a água sobe à beirada de cada taça e cai na de baixo
       disco(bacia.dentro, bacia.y, anel(tacas[0].fora + 0.1, 0.3));
