@@ -533,4 +533,4 @@ Uso pessoal de estudo.
 - (22/12) Questões comentadas de volta ao menu, uma por vez (UmaPorVez.tsx; também na bateria e nas da aula aberta na aba). Abre em "Não resolvidas".
 - (22/12) Casa hoje: 3 por dia (`tresDeHoje` em casa.ts): Jimmy (ração + água + sujeira numa tarefa só, id jimmy-racao), uma diária em rodízio e a semanal/mensal mais atrasada. "Ver todas" mostra o resto. O celular recebe só as 3.
 - (22/12) Alternativas MISTURADAS na tela (alternativas.ts; CartaoQuestao e ProvaPavilhao): 663 das 743 tinham gabarito B. `respostas.marcada` guarda a letra ORIGINAL do banco. Questão que cita letra ou ordem não é misturada.
-- (22/12) PENDENTE: em 694 das 743 a alternativa certa é a mais comprida (em 609, por 50% ou mais). Misturar não resolve; precisa reescrever as erradas.
+- (22/12) ERRADAS REESCRITAS: em 694 das 743 questões a certa era a mais comprida. As erradas são refeitas com o tamanho e a estrutura da certa e UM erro cada; o gabarito não muda. Fonte em scripts/questoes/*-erradas.txt; scripts/questoes/gerar-erradas.py gera a migration e mede. Penal = 184.
