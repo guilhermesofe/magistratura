@@ -340,26 +340,28 @@ function Leitura({ lei, decorar = false, onCorrigirUrl }: { lei: LeiCatalogo; de
 
   return (
     <div className="flex h-full flex-col">
-      <header className="border-b border-line bg-paper/95 px-8 py-3.5 backdrop-blur">
-        <div className="flex items-center gap-3">
+      {/* @container: quem manda é a largura do quadro, não a da janela. Estreito: botões só com o ícone, e o nome da lei cabe. Só no cabeçalho: o menu de seleção (fixed) fica fora */}
+      <div className="@container shrink-0">
+      <header className="border-b border-line bg-paper/95 px-8 py-3.5 backdrop-blur @max-[700px]:px-4 @max-[700px]:py-2.5">
+        <div className="flex items-center gap-3 @max-[700px]:gap-1.5">
           <div className="min-w-0 flex-1">
-            <div className="truncate font-display text-[20px]">{decorar ? numeroDaLei(lei) : lei.nome}</div>
-            <div className="text-[11.5px] text-ink-3">
+            <div title={decorar ? undefined : lei.nome} className="truncate font-display text-[20px] @max-[700px]:text-[18px]">{decorar ? numeroDaLei(lei) : lei.nome}</div>
+            <div className="truncate text-[11.5px] text-ink-3">
               {estado.fase === "pronto"
                 ? `Texto compilado do ${fonte(lei.url)} · cópia local de ${new Date(estado.quando * 1000).toLocaleDateString("pt-BR")}`
                 : lei.url}
             </div>
           </div>
-          <button onClick={() => setMostrarRevogados((m) => !m)} title="Mostrar ou esconder o texto revogado (riscado)"
-            className="flex items-center gap-1.5 rounded-md border border-line px-2.5 py-1.5 text-[12px] text-ink-2 hover:border-brass">
-            {mostrarRevogados ? <EyeOff size={13} /> : <Eye size={13} />} {mostrarRevogados ? "Esconder revogados" : "Mostrar revogados"}
+          <button onClick={() => setMostrarRevogados((m) => !m)} title={mostrarRevogados ? "Esconder o texto revogado (riscado)" : "Mostrar o texto revogado (riscado)"}
+            className="flex h-8 shrink-0 items-center gap-1.5 rounded-md border border-line px-2.5 text-[12px] text-ink-2 hover:border-brass">
+            {mostrarRevogados ? <EyeOff size={13} /> : <Eye size={13} />} <span className="@max-[700px]:sr-only">{mostrarRevogados ? "Esconder revogados" : "Mostrar revogados"}</span>
           </button>
-          <button onClick={baixar} title="Baixar de novo o texto atualizado"
-            className="flex items-center gap-1.5 rounded-md border border-line px-2.5 py-1.5 text-[12px] text-ink-2 hover:border-brass">
-            <RefreshCw size={13} /> Atualizar do {fonte(lei.url)}
+          <button onClick={baixar} title={`Atualizar do ${fonte(lei.url)}: baixar de novo o texto`}
+            className="flex h-8 shrink-0 items-center gap-1.5 rounded-md border border-line px-2.5 text-[12px] text-ink-2 hover:border-brass">
+            <RefreshCw size={13} /> <span className="@max-[700px]:sr-only">Atualizar do {fonte(lei.url)}</span>
           </button>
           <button onClick={() => setEditandoUrl((v) => !v)} title="Corrigir o endereço da lei"
-            className="grid h-8 w-8 place-items-center rounded-md border border-line text-ink-3 hover:border-brass hover:text-ink">
+            className="grid h-8 w-8 shrink-0 place-items-center rounded-md border border-line text-ink-3 hover:border-brass hover:text-ink">
             <Pencil size={13} />
           </button>
         </div>
@@ -373,10 +375,10 @@ function Leitura({ lei, decorar = false, onCorrigirUrl }: { lei: LeiCatalogo; de
             <button className="rounded-md bg-brand px-3 text-[12px] font-semibold text-brand-ink">Salvar e baixar</button>
           </form>
         )}
-        <div className="mt-3 flex flex-wrap items-center gap-2">
-          <label className="relative min-w-[260px] flex-1">
+        <div className="mt-3 flex flex-wrap items-center gap-2 @max-[700px]:mt-2">
+          <label className="relative min-w-[260px] flex-1 @max-[700px]:min-w-[150px]">
             <Search size={13} className="absolute left-2.5 top-2.5 text-ink-3" />
-            <input id="busca-texto" value={busca} onChange={(e) => setBusca(e.target.value)} placeholder="Buscar no texto desta lei (3 letras ou mais)"
+            <input id="busca-texto" value={busca} onChange={(e) => setBusca(e.target.value)} placeholder="Buscar nesta lei (3 letras ou mais)"
               className="w-full rounded-md border border-line bg-surface py-2 pl-8 pr-8 text-[13px] outline-none focus:border-brass" />
             {busca && <button onClick={() => setBusca("")} className="absolute right-2 top-2 text-ink-3" aria-label="Limpar busca"><X size={14} /></button>}
           </label>
@@ -390,16 +392,17 @@ function Leitura({ lei, decorar = false, onCorrigirUrl }: { lei: LeiCatalogo; de
           <button onClick={() => { setOcultar((o) => !o); setRodada((r) => r + 1); }}
             title="Esconde prazos, quóruns, frações, penas e palavras de exceção. Clique na lacuna para conferir."
             className={`flex items-center gap-1.5 rounded-md border px-2.5 py-1.5 text-[12.5px] ${ocultar ? "border-brass bg-brass/15 font-semibold text-ink" : "border-line text-ink-2 hover:border-brass"}`}>
-            <EyeOff size={13} /> Ocultação FGV
+            <EyeOff size={13} /> <span className="@max-[700px]:sr-only">Ocultação FGV</span>
           </button>
           {ocultar && <button onClick={() => setRodada((r) => r + 1)} className="text-[12px] text-ink-3 hover:text-ink">esconder de novo</button>}
           <form onSubmit={irParaArtigo} className="flex items-center gap-1.5">
-            <span className="text-[12px] text-ink-3">Ir para o art.</span>
+            <span className="text-[12px] text-ink-3"><span className="@max-[700px]:hidden">Ir para o </span>art.</span>
             <input id="ir-artigo" value={irPara} onChange={(e) => setIrPara(e.target.value)} placeholder="5, 28-A"
               className="w-20 rounded-md border border-line bg-surface px-2 py-1.5 text-[12.5px] outline-none focus:border-brass" />
           </form>
         </div>
       </header>
+      </div>
 
       <div className="flex min-h-0 flex-1">
         {sumario.length > 0 && sumRecolhido && (
@@ -443,7 +446,7 @@ function Leitura({ lei, decorar = false, onCorrigirUrl }: { lei: LeiCatalogo; de
           {estado.fase === "pronto" && (
             <Anotacoes.Provider value={anot}>
             <Ocultar.Provider value={ocultar}>
-              <article key={rodada} onMouseUp={aoSelecionar} className="mx-auto max-w-[760px] px-10 pb-24 pt-10 font-display text-[17.5px] leading-[1.75] text-ink">
+              <article key={rodada} onMouseUp={aoSelecionar} className="mx-auto max-w-[760px] px-[clamp(20px,5%,40px)] pb-24 pt-8 font-display text-[17.5px] leading-[1.75] text-ink">
                 {estado.blocos.map((b, i) => <BlocoLei key={i} b={b} mostrarRevogados={mostrarRevogados} termo={termo} />)}
               </article>
             </Ocultar.Provider>
