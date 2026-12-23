@@ -1,7 +1,8 @@
 import { aparar, corta, rotaDaSeta, tamanhoDoFio, type Ponto } from "./rotaDaSeta";
 import * as THREE from "three";
 import { describe, expect, it } from "vitest";
-import { corDoTexto, comCores, CORES_RAMO, grifar, comTexto, palavraEm, ladoDe, podeSair, ladosCertos, chaveEsticada, naAlca as naBolinha, novaChave, pontasDaChave, tracoDaChave, comLugar, semMexer, alcaDe, colchetes, naAlca, tamanhoPuxado, TAMANHOS, comTamanho, comSeta, curvaDaSeta, setaEm, acharNo, arranjar, arrumado, comFilho, folha, ideiaEm, letraEm, marcasDoTexto, mudarNo, novoNo, paiDe, semNo, vazio, type Caixa, type No } from "./mapaMental";
+import { pontosDoContorno } from "./placaDoBalao";
+import { contornoDoBalao, comAlvo, setasDe, ehPlaca, corDoTexto, comCores, CORES_RAMO, grifar, comTexto, palavraEm, ladoDe, podeSair, ladosCertos, chaveEsticada, naAlca as naBolinha, novaChave, pontasDaChave, tracoDaChave, comLugar, semMexer, alcaDe, colchetes, naAlca, tamanhoPuxado, TAMANHOS, comTamanho, comSeta, curvaDaSeta, setaEm, acharNo, arranjar, arrumado, comFilho, folha, ideiaEm, letraEm, marcasDoTexto, mudarNo, novoNo, paiDe, semNo, vazio, type Caixa, type No } from "./mapaMental";
 import { acharParede, medidasDoPapel, medidasLivres, naTrilha, retDaObra, type Ret, type Trilha, papelNaParede, pontoDaTrilha, trilhaDaParede } from "./mapaNaParede";
 const medir = (t: string) => t.length * 8;
 const no = (id: string, t = id): No => ({ ...novoNo(t), id });
@@ -173,7 +174,16 @@ it("depois do balão branco, cada ideia tem cor própria, sem repetir nenhuma; a
   expect(cor(mudarNo(f, "a1b1c", (q) => ({ ...q, cor: CORES_RAMO[0] }))).get("a1b1c")).toBe(CORES_RAMO[0]);
 });
 
-it("cor só de um balão: ouro ou outra, sem mudar o ramo nem as ideias de dentro", () => {
-  const r = grande(), a = arranjar(r, medir), b = arranjar(mudarNo(mudarNo(r, "a1", (n) => ({ ...n, p: "ouro" })), "a2b0", (n) => ({ ...n, p: "#1f5fa8" })), medir); expect(b.map((c) => c.cor)).toEqual(a.map((c) => c.cor));
-  const de = (id: string) => corDoTexto(b.find((c) => c.no.id === id)!); expect(de("a1")).toBe("#33200a"); expect(de("a2b0")).toBe("#ffffff"); expect(de("a3b0")).toBe("#2b2520"); expect(de("a3")).toBe("#ffffff");
+it("placa é só o balão individual: tem cor própria e entalhe; no mapa a cor guardada não vale", () => {
+  const so: No = { ...no("r", "Prescrição"), u: 1, p: "ouro" }, [c] = arranjar(so, medir), [m] = arranjar({ ...so, u: 0 }, medir); expect(ehPlaca(so)).toBe(true); expect(ehPlaca({ ...so, u: undefined })).toBe(true); expect(ehPlaca({ ...so, u: 0 })).toBe(false); expect(ehPlaca(novaChave())).toBe(false);
+  expect(corDoTexto(c)).toBe("#33200a"); expect(corDoTexto(m)).toBe("#ffffff"); expect(c.w).toBe(m.w + 14); expect(c.h).toBe(m.h + 14); // o entalhe cresce para fora: não aperta o texto
+  const r = grande(), g = arranjar(mudarNo(r, "a1", (n) => ({ ...n, p: "ouro" })), medir); expect(ehPlaca(r)).toBe(false); expect(corDoTexto(g.find((q) => q.no.id === "a1")!)).toBe("#ffffff"); expect(g.map((q) => q.cor)).toEqual(arranjar(r, medir).map((q) => q.cor));
+});
+it("seta para um lugar (obra ou parede): fica guardada enquanto a ideia de onde sai existir", () => {
+  const r = grande(), l = comAlvo(comAlvo(comSeta([], "a1", "a2"), "a1", { p: [1, 2, 3], n: [0, 0, 1] }), "a3", { o: "7/2", p: [0, 1, 0], n: [1, 0, 0] }); expect(l.length).toBe(3); expect(curvaDaSeta(arranjar(r, medir), l[1])).toBeNull();
+  expect(setasDe(r, l)).toEqual(l); expect(setasDe(semNo(r, "a1"), l)).toEqual([l[2]]); expect(setasDe(semNo(r, "a2"), l)).toEqual([l[1], l[2]]);
+});
+it("entalhe: os pontos do contorno ficam em passos iguais e dão a volta toda", () => {
+  const caixa: Caixa = { ...arranjar(no("r"), medir)[0], w: 300, h: 120 };
+  for (const b of [undefined, "redondo", "losango", "nuvem"] as const) { const p = pontosDoContorno((q) => contornoDoBalao(q, { ...caixa, no: { ...caixa.no, b } }), 3), d = p.map((a, i) => Math.hypot(a[0] - p[(i + 1) % p.length][0], a[1] - p[(i + 1) % p.length][1])); expect(p.length).toBeGreaterThan(150); expect(Math.max(...d), String(b)).toBeLessThan(3.2); expect(Math.min(...d), String(b)).toBeGreaterThan(1.5); expect(Math.max(...p.map((a) => a[0])) - caixa.x).toBeCloseTo(150, -1); }
 });

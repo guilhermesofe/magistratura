@@ -1,9 +1,12 @@
 // Mapa mental: a árvore de ideias, o arranjo automático e o desenho (o mesmo desenho serve ao editor e à parede). Sem 3D aqui.
 import { aparar, rotaDaSeta, tamanhoDoFio, type Bloco, type Limite, type Ponto } from "./rotaDaSeta";
-import { METAIS, placa } from "./placaDoBalao";
-export interface No { id: string; t: string; f: No[]; /** cor do ramo */ cor?: string; /** pintura SÓ deste balão: "ouro", "prata", "bronze" ou uma cor (o ramo não muda) */ p?: string; /** adesivo */ s?: string; /** empurrão dado pelo usuário (o ramo inteiro vai junto) */ dx?: number; dy?: number; /** lado em que fica (sem nada: à direita do centro, ou o mesmo lado da ideia de fora) */ l?: Lado; /** balão (sem nada: caixa) */ b?: Balao; /** tamanho desta ideia: balão, letra e adesivo juntos (sem nada: 1) */ k?: number; /** as ideias de dentro ficam abraçadas por um colchete (sem nada: linhas curvas) */ c?: 1; /** marca-texto: trechos grifados (em ordem, sem se cruzar) */ g?: Grifo[]; /** só na chave solta: para onde ela abre e o comprimento */ v?: Abre; a?: number }
+import { METAIS, placa, texturasDasPlacas } from "./placaDoBalao";
+export interface No { id: string; t: string; f: No[]; /** cor do ramo */ cor?: string; /** só na placa (balão individual): "ouro", "prata", "bronze" ou uma cor */ p?: string; /** na ideia de fora: 1, é placa; 0, é mapa (sem nada: placa se não tiver ramo) */ u?: 0 | 1; /** adesivo */ s?: string; /** empurrão dado pelo usuário (o ramo inteiro vai junto) */ dx?: number; dy?: number; /** lado em que fica (sem nada: à direita do centro, ou o mesmo lado da ideia de fora) */ l?: Lado; /** balão (sem nada: caixa) */ b?: Balao; /** tamanho desta ideia: balão, letra e adesivo juntos (sem nada: 1) */ k?: number; /** as ideias de dentro ficam abraçadas por um colchete (sem nada: linhas curvas) */ c?: 1; /** marca-texto: trechos grifados (em ordem, sem se cruzar) */ g?: Grifo[]; /** só na chave solta: para onde ela abre e o comprimento */ v?: Abre; a?: number }
 /** d: { · e: } · b: abre para baixo · c: abre para cima */
 export type Abre = "d" | "e" | "b" | "c";
+/** Balão individual, solto na parede: tem textura, entalhe na borda e cor à escolha. O mapa (e a chave) não. */
+export const ehPlaca = (r: No) => r.b !== "chave" && r.u !== 0 && !r.f.length;
+const larguraDoEntalhe = (c: { no: No }) => 7 * (c.no.k ?? 1);
 /** Da letra a até antes da letra b, com a cor (número em CORES_GRIFO). */
 export type Grifo = [a: number, b: number, cor: number];
 /** As mesmas quatro do marca-texto da apostila. */
@@ -13,7 +16,9 @@ export type Lado = Abre;
 const vert = (l: Lado) => l === "b" || l === "c", oposto = (l: Lado): Lado => (({ e: "d", d: "e", b: "c", c: "b" }) as const)[l];
 export type Balao = "chave" | "redondo" | "nuvem" | "fala" | "losango" | "livre";
 /** Seta que o usuário puxa de uma ideia a outra. */
-export interface Seta { id: string; de: string; para: string; cor?: string; /** a ideia de chegada fica neste OUTRO mapa da mesma sala */ mapa?: string }
+export interface Seta { id: string; de: string; para: string; cor?: string; /** a ideia de chegada fica neste OUTRO mapa da mesma sala */ mapa?: string; /** aponta para um lugar da sala (parede, chão, coluna…) ou de uma obra */ alvo?: Alvo }
+/** o: chave da obra (sem ela: a sala); p (ponto) e n (para onde a superfície olha) nas medidas da obra ou da sala. */
+export interface Alvo { o?: string; p: [number, number, number]; n: [number, number, number] }
 /** p: ponto na parede e n: para onde ela olha (medidas da sala); m: metros por ponto do desenho. */
 export interface MapaMental { id: string; p: [number, number, number]; n: [number, number, number]; m: number; raiz: No; setas?: Seta[] }
 export type MapasPorSala = Record<string, MapaMental[]>;
@@ -26,6 +31,8 @@ export const novoId = () => `${Date.now().toString(36)}${Math.random().toString(
 export const novoNo = (t = ""): No => ({ id: novoId(), t, f: [] });
 /** Ideia criada pelo usuário: já nasce com colchete para o que vier dentro (padrão pedido em 22/12; linhas curvas são opção). */
 export const novaIdeia = (): No => ({ ...novoNo(), c: 1 });
+/** Balão individual (placa), para pôr onde quiser na parede. */
+export const novaPlaca = (): No => ({ ...novoNo(), u: 1 });
 /** Chave solta: um "mapa" que é só uma chave { }, para pôr onde quiser na parede (anda, salva, desvia de obra e apaga como os mapas). */
 export const novaChave = (): No => ({ ...novoNo(), b: "chave", v: "d", a: 200 });
 const emPe = (n: No) => n.v !== "b" && n.v !== "c";
@@ -74,6 +81,10 @@ export function comTexto(n: No, t: string): No {
 export function palavraEm(t: string, i: number): [number, number] { let a = i, b = i; while (a > 0 && !/\s/.test(t[a - 1])) a--; while (b < t.length && !/\s/.test(t[b])) b++; return [a, b]; }
 /** Liga duas ideias; repetir a mesma seta tira. */
 export const comSeta = (l: Seta[], de: string, para: string, mapa?: string): Seta[] => (de === para ? l : l.some((s) => s.de === de && s.para === para) ? l.filter((s) => s.de !== de || s.para !== para) : [...l, { id: novoId(), de, para, ...(mapa ? { mapa } : {}) }]);
+/** Seta de uma ideia a um lugar qualquer (obra, parede, chão…). */
+export const comAlvo = (l: Seta[], de: string, alvo: Alvo): Seta[] => [...l, { id: novoId(), de, para: "", alvo }];
+/** As setas que continuam valendo nesta árvore (sai a que perdeu uma das ideias). */
+export const setasDe = (r: No, l?: Seta[]) => l?.filter((s) => acharNo(r, s.de) && (s.mapa || s.alvo || acharNo(r, s.para)));
 /** Aumenta (+1) ou diminui (-1) uma ideia, em degraus. */
 export const TAMANHOS = [0.2, 0.25, 0.3, 0.4, 0.5, 0.6, 0.7, 0.85, 1, 1.2, 1.45, 1.7, 2];
 export const comTamanho = (r: No, id: string, passo: 1 | -1): No => mudarNo(r, id, ({ k = 1, ...n }) => { const i = TAMANHOS.reduce((m, v, j) => (Math.abs(v - k) < Math.abs(TAMANHOS[m] - k) ? j : m), 0), v = TAMANHOS[Math.min(TAMANHOS.length - 1, Math.max(0, i + passo))]; return v === 1 ? n : { ...n, k: v }; });
@@ -108,6 +119,7 @@ export function arranjar(raiz: No, medir: Medir): Caixa[] {
     const fig = no.s ? (linhas.length ? tam * 2 : tam * 3) : 0, vao = fig && larg ? 8 * k : 0;
     const c: Caixa = { no, pai, nivel, cor, lado, x: 0, y: 0, w: larg + fig + vao + 2 * px, h: Math.max(fig, Math.max(1, linhas.length) * tam * LINHA) + 2 * py, linhas, tam, larg, tx: (fig + vao) / 2, fig };
     if (no.b === "nuvem") { c.w = c.w * 1.22 + 14 * k; c.h = c.h * 1.35 + 14 * k; } else if (no.b === "losango") { c.w *= 1.5; c.h *= 1.9; } else if (no.b === "redondo") c.w += c.h * 0.4;
+    if (!pai && ehPlaca(no) && no.b !== "livre") { const T = larguraDoEntalhe(c); c.w += 2 * T; c.h += 2 * T; }
     if (no.b === "chave") { const l = (no.a ?? 200) * k, g = 30 * k; c.cor = no.cor ?? COR_CENTRO; c.linhas = []; c.w = emPe(no) ? g : l; c.h = emPe(no) ? l : g; }
     todas.push(c); const fs = no.f.map((f, i) => fazer(f, c, nivel + 1, f.cor ?? cores.get(f.id) ?? (nivel ? cor : CORES_RAMO[i % CORES_RAMO.length]), f.l ?? (nivel ? lado : "d")));
     filhos.set(c, fs); esp.set(c, espaco(c, fs)); return c;
@@ -206,8 +218,8 @@ export function marcasDoTexto(c: Caixa, a: number, b: number, medir: Medir) {
 /** A ideia em que se escreve: contorno, cursor e trecho selecionado, desenhados na própria parede. */
 export interface Foco { id: string; a: number; b: number; cursor: boolean; /** seta escolhida */ seta?: string | null }
 /** Balão pintado de cor; só o 2º nível (o subitem) é branco. */
-const cheio = (c: Caixa) => !!c.no.p || c.nivel !== 2;
-export const corDoTexto = (c: Caixa) => (c.no.b === "livre" ? METAIS[c.no.p ?? ""]?.solta ?? c.no.p ?? (c.nivel ? c.cor : COR_CENTRO) : cheio(c) ? METAIS[c.no.p ?? ""]?.letra ?? "#ffffff" : "#2b2520");
+const cheio = (c: Caixa) => c.nivel !== 2, soPlaca = (c: Caixa) => !c.pai && ehPlaca(c.no);
+export const corDoTexto = (c: Caixa) => (c.no.b === "livre" ? (soPlaca(c) && (METAIS[c.no.p ?? ""]?.solta ?? c.no.p)) || (c.nivel ? c.cor : COR_CENTRO) : cheio(c) ? (soPlaca(c) && METAIS[c.no.p ?? ""]?.letra) || "#ffffff" : "#2b2520");
 /** O contorno do balão (folga: afasta a linha para fora, para o destaque). */
 export function contornoDoBalao(cx: CanvasRenderingContext2D, c: Pick<Caixa, "x" | "y" | "w" | "h" | "nivel"> & { no: Pick<No, "b"> }, folga = 0) {
   const w = c.w + 2 * folga, h = c.h + 2 * folga, x = c.x - w / 2, y = c.y - h / 2, canto = c.nivel === 0 ? 20 : c.nivel === 1 ? 12 : 9; cx.beginPath();
@@ -243,7 +255,8 @@ export function desenhar(cx: CanvasRenderingContext2D, cs: Caixa[], figuras: Map
       if (foco?.id === c.no.id) for (const a of pontasDaChave(c)) { cx.beginPath(); cx.arc(a.x, a.y, 7, 0, Math.PI * 2); cx.fillStyle = "#fffdf8"; cx.fill(); cx.strokeStyle = "#b8975e"; cx.lineWidth = 3; cx.stroke(); }
       continue; }
     contornoDoBalao(cx, c);
-    if (c.no.b === "livre") { /* só o texto */ } else if (cheio(c)) placa(cx, c, c.no.p ?? c.cor, () => contornoDoBalao(cx, c)); else { cx.fillStyle = "#fffdf8"; cx.fill(); cx.strokeStyle = c.cor; cx.lineWidth = 1.8; cx.stroke(); }
+    if (c.no.b === "livre") { /* só o texto */ } else if (soPlaca(c)) placa(cx, c, c.no.p ?? c.cor, larguraDoEntalhe(c), (q, folga) => contornoDoBalao(q, folga && c.no.b === "fala" ? { ...c, no: {} } : c, folga));
+    else if (cheio(c)) { cx.fillStyle = c.cor; cx.fill(); } else { cx.fillStyle = "#fffdf8"; cx.fill(); cx.strokeStyle = c.cor; cx.lineWidth = 1.8; cx.stroke(); }
     const g = c.no.s && figuras.get(c.no.s); if (g) { const w = (g as HTMLImageElement).width || 1, h = (g as HTMLImageElement).height || 1, k = c.fig / Math.max(w, h), meio = c.larg ? c.x - c.larg / 2 - 4 : c.x; cx.drawImage(g, meio - (w * k) / 2, c.y - (h * k) / 2, w * k, h * k); }
     const f = foco?.id === c.no.id ? foco : null, cor = corDoTexto(c);
     if (f) { cx.strokeStyle = "#b8975e"; cx.lineWidth = 3; contornoDoBalao(cx, c, 5); cx.stroke();
@@ -252,7 +265,7 @@ export function desenhar(cx: CanvasRenderingContext2D, cs: Caixa[], figuras: Map
     if (f && !c.linhas.length && !c.no.s) { cx.globalAlpha = 0.45; cx.fillText(c.nivel ? "Ideia" : "Tema", c.x, c.y + 1); cx.globalAlpha = 1; }
     if (f) { const a = alcaDe(c); cx.beginPath(); cx.arc(a.x, a.y, a.r, 0, Math.PI * 2); cx.fillStyle = "#fffdf8"; cx.fill(); cx.strokeStyle = "#b8975e"; cx.lineWidth = 3; cx.stroke(); cx.fillStyle = cor; }
     if (f?.cursor && f.a === f.b) for (const q of marcasDoTexto(c, f.a, f.b, medirNaTela)) cx.fillRect(q.x - 1, q.y + 1, 2, q.h - 2); const a = c.tam * LINHA, texto = () => c.linhas.forEach((l, i) => cx.fillText(l, c.x + c.tx, c.y + (i - (c.linhas.length - 1) / 2) * a + 1));
-    if (cheio(c) && c.no.b !== "livre") { const d = c.tam * 0.05, luz = METAIS[c.no.p ?? ""]?.luz; cx.save(); cx.translate(0, d); cx.fillStyle = luz || "rgba(0,0,0,0.45)"; texto(); cx.restore(); } // letra gravada na placa
+    if (soPlaca(c) && c.no.b !== "livre") { const d = c.tam * 0.05, luz = METAIS[c.no.p ?? ""]?.luz; cx.save(); cx.translate(0, d); cx.fillStyle = luz || "rgba(0,0,0,0.45)"; texto(); cx.restore(); } // letra gravada na placa
     texto();
     if (c.no.g && c.linhas.length) for (const [de, ate, k] of c.no.g) for (const q of marcasDoTexto(c, de, ate, medirNaTela)) { // grifo: fundo da cor e a letra escura por cima (lê bem até no balão colorido)
       cx.save(); cx.beginPath(); cx.roundRect(q.x - 2, q.y + q.h * 0.06, q.w + 4, q.h * 0.9, 3); cx.fillStyle = CORES_GRIFO[k]?.[1] ?? CORES_GRIFO[0][1]; cx.fill(); cx.clip(); cx.fillStyle = COR_CENTRO; texto(); cx.restore(); }
@@ -265,5 +278,5 @@ export function desenhar(cx: CanvasRenderingContext2D, cs: Caixa[], figuras: Map
 }
 let regua: CanvasRenderingContext2D | null = null;
 export const medirNaTela: Medir = (t, f) => { regua ??= document.createElement("canvas").getContext("2d")!; if (regua.font !== f) regua.font = f; return regua.measureText(t).width; };
-export const fontesDoMapa = () => Promise.all([0, 1, 2].map((n) => document.fonts.load(fonteDe(n)))).catch(() => {});
+export const fontesDoMapa = () => Promise.all([...[0, 1, 2].map((n) => document.fonts.load(fonteDe(n))), texturasDasPlacas()]).catch(() => {});
 export const adesivosDoMapa = (r: No): string[] => [...new Set([...(r.s ? [r.s] : []), ...r.f.flatMap(adesivosDoMapa)])];

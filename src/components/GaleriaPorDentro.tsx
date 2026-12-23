@@ -13,9 +13,9 @@ import { QuadroDoNumero } from "./QuadroDoNumero";
 import { arrumarQuadros } from "../lugarDosQuadros";
 import { Destaque } from "./Destaque";
 import { pintarDestaque } from "../contorno";
-import { Braces, Network } from "lucide-react";
-import { adesivosDoMapa, ESCALA_INICIAL, fontesDoMapa, ideiaEm, naAlca, setaEm, novoId, novaChave, novaIdeia, vazio, type Caixa, type MapaMental, type MapasPorSala } from "../mapaMental";
-import { acharParede, descartarSeta, figurasDoMapa, setaEntreMapas, frenteDe, PapelDoMapa } from "../mapaNaParede";
+import { Braces, MessageCircle, Network } from "lucide-react";
+import { adesivosDoMapa, ESCALA_INICIAL, fontesDoMapa, ideiaEm, naAlca, setaEm, novoId, novaChave, novaPlaca, ehPlaca, novaIdeia, vazio, type Caixa, type MapaMental, type MapasPorSala } from "../mapaMental";
+import { acharParede, descartarSeta, figurasDoMapa, setaEntreMapas, frenteDe, PapelDoMapa, type Lugar } from "../mapaNaParede";
 import { EditorDoMapa, type MaoDoMapa, type ParedeDoMapa } from "./EditorDoMapa";
 import { colarNaPeca, type Adesivo, type AdesivosPorObra } from "../adesivos";
 import { cartelaDoTitulo, descartarCartela } from "./TituloDaObra";
@@ -1067,7 +1067,12 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       const ficam = new Set<string>(), naParede = new Map<number, string>(); // tudo o que a seta tem de contornar: mudou algo, o caminho é refeito
       const cena2 = (i: number) => { let c = naParede.get(i); if (c === undefined) naParede.set(i, (c = [...papeis.values()].filter((x) => x.i === i && x.papel.trilha).map((x) => JSON.stringify([x.papel.caixas.map((k) => pt(x.papel, k)), x.papel.obrasNaParede])).join())); return c; };
       const pt = (p: PapelDoMapa, c: Caixa) => [...p.noMundo(c.x, c.y).toArray().map((v) => v.toFixed(3)), Math.round(c.w), Math.round(c.h), p.metros.toFixed(5), c.no.b];
-      for (const [dono, x] of papeis) for (const s of x.papel.setas) { const y = s.mapa ? papeis.get(s.mapa) : undefined; if (!y || y.i !== x.i) continue;
+      for (const [dono, x] of papeis) for (const s of x.papel.setas) {
+        if (s.alvo) { const a = x.papel.trilha && x.papel.caixas.find((c) => c.no.id === s.de), base = s.alvo.o ? grupos.get(s.alvo.o)?.grupo : salas[x.i].g; if (!a || !base) continue; base.updateWorldMatrix(true, false); // a obra ainda não chegou: a seta espera
+          const lugar: Lugar = { p: base.localToWorld(new THREE.Vector3(...s.alvo.p)), n: new THREE.Vector3(...s.alvo.n).transformDirection(base.matrixWorld), naObra: !!s.alvo.o }, chave = JSON.stringify([pt(x.papel, a), lugar.p.toArray().map((v) => v.toFixed(3)), s.cor, setaEscolhida === s.id, cena2(x.i)]); ficam.add(s.id);
+          const ja = longas.get(s.id); if (ja?.chave === chave) continue; if (ja) { descartarSeta(ja.obj); longas.delete(s.id); }
+          const obj = setaEntreMapas(salas[x.i].g, x.papel, lugar, s, setaEscolhida === s.id, [...papeis.values()].filter((v) => v.i === x.i && v.papel.trilha).map((v) => v.papel)); if (obj) { salas[x.i].g.add(obj); longas.set(s.id, { chave, dono, obj }); } continue; }
+        const y = s.mapa ? papeis.get(s.mapa) : undefined; if (!y || y.i !== x.i) continue;
         const a = x.papel.caixas.find((c) => c.no.id === s.de), b = y.papel.caixas.find((c) => c.no.id === s.para); if (!a || !b) continue;
         const chave = JSON.stringify([pt(x.papel, a), pt(y.papel, b), s.cor, setaEscolhida === s.id, cena2(x.i)]); ficam.add(s.id);
         const ja = longas.get(s.id); if (ja?.chave === chave) continue; if (ja) { descartarSeta(ja.obj); longas.delete(s.id); }
@@ -1264,14 +1269,20 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       arr = null; if (!ini || Math.hypot(e.clientX - ini.x, e.clientY - ini.y) > 5) return;
       const b = r.domElement.getBoundingClientRect();
       ray.setFromCamera(new THREE.Vector2(((e.clientX - b.left) / b.width) * 2 - 1, -((e.clientY - b.top) / b.height) * 2 + 1), cam);
+      if (mao.current?.ligando) { // a seta termina no que foi clicado: obra, parede, chão, coluna… (nas outras ideias, quem cuida é o pdown)
+        const i = papeis.get(mao.current.id)?.i ?? -1; if (i < 0) return; const vis = (o: THREE.Object3D | null) => { for (; o; o = o.parent) if (!o.visible) return false; return true; };
+        const f = frenteDe(ray, cena, new Set()), lista = [...grupos.entries()], h = ray.intersectObjects(lista.map(([, x]) => x.grupo), true).find((q) => q.face && !q.object.userData.adesivo && vis(q.object)), tres = (v: THREE.Vector3) => v.toArray().map((q) => +q.toFixed(4)) as [number, number, number];
+        const dono = h && (!f || h.distance <= f.dist + 0.03) ? lista.find(([, x]) => { for (let o: THREE.Object3D | null = h.object; o; o = o.parent) if (o === x.grupo) return true; return false; }) : undefined;
+        const aponta = (base: THREE.Object3D, p: THREE.Vector3, n: THREE.Vector3, o?: string) => mao.current!.apontar({ ...(o ? { o } : {}), p: tres(base.worldToLocal(p.clone())), n: tres(n.clone().transformDirection(base.matrixWorld.clone().invert())) });
+        if (dono) { const n = h!.face!.normal.clone().transformDirection(h!.object.matrixWorld); if (n.dot(ray.ray.direction) > 0) n.negate(); aponta(dono[1].grupo, h!.point, n, dono[0]); } else if (f) aponta(salas[i].g, f.ponto, f.n); return; }
       const mk = marcandoRef.current;
       if (mk) { // escolher o lugar do mapa mental na parede
         const h = acharParede(ray, cena, semObras()); let i = -1;
         if (h) for (let o: THREE.Object3D | null = h.obj; o && i < 0; o = o.parent) i = salas.findIndex((s) => s.g === o);
         if (!h || i < 0) { setAviso("Aí não dá: clique numa parede livre."); return; }
         const l = pontoNaSala(salas[i].g, h.ponto, h.n);
-        const sala = chaveDaSala(lista.current[i]), mapa: MapaMental = mk === "novo" ? { id: novoId(), ...l, m: ESCALA_INICIAL, raiz: novaIdeia() } : { ...mk, ...l };
-        setMarcando(null); if (mk === "novo") setMapaAberto({ sala, mapa, novo: true }); else { mapaCb.current?.(sala, mapa.id, mapa); if (mapa.raiz.b === "chave") setMapaAberto({ sala, mapa }); /* já dá para esticar e virar */ } return;
+        const sala = chaveDaSala(lista.current[i]), mapa: MapaMental = mk === "novo" ? { id: novoId(), ...l, m: ESCALA_INICIAL, raiz: { ...novaIdeia(), u: 0 } } : { ...mk, ...l };
+        setMarcando(null); if (mk === "novo" || (ehPlaca(mk.raiz) && vazio(mk.raiz))) setMapaAberto({ sala, mapa, novo: true }); else { mapaCb.current?.(sala, mapa.id, mapa); if (mapa.raiz.b === "chave") setMapaAberto({ sala, mapa }); /* já dá para esticar e virar */ } return;
       }
       if (afixarRef.current) { // prende o número no ponto clicado da peça (só a peça conta: vitrine e pedestal não)
         const lista = [...grupos.entries()];
@@ -1399,18 +1410,20 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         </div>
         <div ref={barra1} className="pointer-events-none absolute bottom-16 left-1/2 z-10 grid w-64 -translate-x-1/2 gap-2 rounded-md bg-black/60 px-4 py-3 text-center text-[13px] text-white opacity-0 transition-opacity duration-300"><span>Abrindo a próxima sala… <span data-pct /></span><div className="h-1.5 overflow-hidden rounded-full bg-white/25"><div data-cheio className="h-full w-0 rounded-full bg-[#d9b45f] transition-[width] duration-200" /></div></div>
         <div hidden={!!mapaAberto} className="pointer-events-none absolute bottom-2 left-2 z-10 rounded bg-black/45 px-2 py-1 text-[11.5px] text-white/90">
-          {marcando ? aviso || `Clique na parede onde ${marcando !== "novo" && marcando.raiz.b === "chave" ? "a chave" : "o mapa mental"} vai ficar · Esc cancela` : afixar ? "Clique no ponto da obra onde o número fica, ou num número que já existe" : "W A S D para andar · setas ou arrastar para olhar · clique numa obra ou num mapa para abrir"}
+          {marcando ? aviso || `Clique na parede onde ${marcando !== "novo" && marcando.raiz.b === "chave" ? "a chave" : marcando !== "novo" && ehPlaca(marcando.raiz) ? "o balão" : "o mapa mental"} vai ficar · Esc cancela` : afixar ? "Clique no ponto da obra onde o número fica, ou num número que já existe" : "W A S D para andar · setas ou arrastar para olhar · clique numa obra ou num mapa para abrir"}
         </div>
         {onMapa && !mapaAberto && <button onClick={() => setMarcando(marcando ? null : "novo")} aria-pressed={!!marcando} title="Fazer um mapa mental na parede"
           className={`absolute left-2 top-2 z-10 flex items-center gap-1.5 rounded px-2.5 py-1.5 text-[13px] ${marcando ? "bg-[#fffbf3] text-[#2b2520]" : "bg-black/45 text-white/90 hover:bg-black/65 hover:text-white"}`}><Network size={15} />{marcando ? "Cancelar" : "Mapa mental"}</button>}
         {onMapa && !mapaAberto && !marcando && <button onClick={() => setMarcando({ id: novoId(), p: [0, 0, 0], n: [0, 0, 1], m: ESCALA_INICIAL, raiz: novaChave() })} title="Pôr uma chave { } solta na parede"
           className="absolute left-[142px] top-2 z-10 flex items-center gap-1.5 rounded bg-black/45 px-2.5 py-1.5 text-[13px] text-white/90 hover:bg-black/65 hover:text-white"><Braces size={15} />Chave</button>}
+        {onMapa && !mapaAberto && !marcando && <button onClick={() => setMarcando({ id: novoId(), p: [0, 0, 0], n: [0, 0, 1], m: ESCALA_INICIAL, raiz: novaPlaca() })} title="Pôr um balão solto na parede: placa com entalhe na borda"
+          className="absolute left-[234px] top-2 z-10 flex items-center gap-1.5 rounded bg-black/45 px-2.5 py-1.5 text-[13px] text-white/90 hover:bg-black/65 hover:text-white"><MessageCircle size={15} />Balão</button>}
         {voltar && !mapaAberto && !marcando && <button onClick={() => { onMapa?.(voltar.sala, voltar.mapa.id, voltar.mapa); setVoltar(null); }} title="Pôr o mapa mental de volta onde estava antes de arrastar"
           className="absolute left-2 top-12 z-10 flex items-center gap-1.5 rounded bg-black/55 px-2.5 py-1.5 text-[12.5px] text-white/95 hover:bg-black/75">↶ Desfazer: voltar o mapa ao lugar</button>}
         {mapaAberto && <EditorDoMapa key={mapaAberto.mapa.id} sala={mapaAberto.sala} mapa={mapaAberto.mapa} setaInicial={mapaAberto.seta} parede={parede3D} mao={mao}
           onSalvar={(m) => { if (mapaAberto.novo && vazio(m.raiz) && !mapas?.[mapaAberto.sala]?.some((x) => x.id === m.id)) return; onMapa?.(mapaAberto.sala, m.id, m); }}
           onFechar={() => setMapaAberto(null)} onApagar={() => { onMapa?.(mapaAberto.sala, mapaAberto.mapa.id, null); setMapaAberto(null); }}
-          onMover={(m) => { setMapaAberto(null); setMarcando(vazio(m.raiz) ? "novo" : m); }} />}
+          onMover={(m) => { setMapaAberto(null); setMarcando(vazio(m.raiz) && !ehPlaca(m.raiz) ? "novo" : m); }} />}
         <Destaque ref={svg} />
         <div className="pointer-events-none absolute inset-0 z-20 overflow-hidden">
           {numeros.map((nn) => (

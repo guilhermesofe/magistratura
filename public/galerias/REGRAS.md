@@ -288,7 +288,10 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - CHEGAR PERTO (23/12): em toda parede livre dá para chegar bem perto (cerca de 40 cm), também nos cantos. Nunca barreira invisível.
 - MAPA MENTAL (23/12): qualquer ideia pode criar ramos para a esquerda, a direita, CIMA e BAIXO. Dentro dos balões dá para usar o marca-texto (as 4 cores da apostila), e o grifo acompanha as palavras.
 - MAPA MENTAL, CORES (23/12): depois do subitem em balão branco, os ramos seguintes têm OUTRAS cores, sem repetir nenhuma que já esteja no mapa. A cor escolhida à mão vale sempre.
-- MAPA MENTAL, PLACAS (23/12): balão colorido tem SEMPRE textura (nunca cor chapada). Um balão sozinho pode ter cor própria, inclusive OURO de placa batida, com relevo e brilho.
+- BALÃO INDIVIDUAL (23/12): balão solto na parede é uma PLACA: sempre com textura (nunca cor chapada), relevo e brilho, e com cor à escolha (ouro, prata, bronze, cores). Ouro usa a textura da barra de ouro das galerias; prata, a cor do anel e os risquinhos da barra de prata.
+- BALÃO INDIVIDUAL, ENTALHE (23/12): toda placa tem na borda um entalhe BEM FINO e discreto (a faixa da tigela de prata), SEMPRE na cor do próprio balão. Não é moldura e não é de outro metal.
+- MAPA MENTAL, CORES (23/12): balão de mapa NÃO tem textura, NÃO tem entalhe e NÃO deixa mudar a cor. As cores são automáticas, começando pelo preto no tema.
+- SETAS (23/12): a seta de qualquer balão (placa, mapa ou chave) pode terminar em qualquer coisa: outro balão, um ponto da obra, a parede, o chão. Nunca passa por cima de outra obra: vai pelo alto.
 - MAPA MENTAL (23/12): o tema cria ramos dos DOIS lados, à escolha. Ramo arrastado para o outro lado passa a ser daquele lado, com o colchete virado certo.
 - NÚMEROS, LIGAÇÕES (23/12): um mesmo número pode estar em VÁRIOS pontos da obra, e um mesmo ponto pode se ligar a VÁRIOS trechos da apostila (o texto do quadro é um só). Fio só quando o número está à vista.
 - FIGURINHAS (23/12): o usuário importa as suas próprias imagens do computador (aba "Minhas"); valem nas obras e nos mapas mentais, com a mesma borda branca de adesivo nas obras. TAMANHO PADRÃO: toda figurinha importada entra do mesmo tamanho, seja qual for o da imagem, sem esticar nem cortar.
