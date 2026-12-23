@@ -14,7 +14,7 @@ import { arrumarQuadros } from "../lugarDosQuadros";
 import { Destaque } from "./Destaque";
 import { pintarDestaque } from "../contorno";
 import { Braces, MessageCircle, Network } from "lucide-react";
-import { adesivosDoMapa, ESCALA_INICIAL, fontesDoMapa, ideiaEm, naAlca, setaEm, novoId, novaChave, novaPlaca, ehPlaca, novaIdeia, vazio, type Caixa, type MapaMental, type MapasPorSala } from "../mapaMental";
+import { adesivosDoMapa, ESCALA_INICIAL, fontesDoMapa, ideiaEm, naAlca, noTexto, medirNaTela, setaEm, novoId, novaChave, novaPlaca, ehPlaca, novaIdeia, vazio, type Caixa, type MapaMental, type MapasPorSala } from "../mapaMental";
 import { acharParede, descartarSeta, figurasDoMapa, setaEntreMapas, frenteDe, PapelDoMapa, type Lugar } from "../mapaNaParede";
 import { EditorDoMapa, type MaoDoMapa, type ParedeDoMapa } from "./EditorDoMapa";
 import { colarNaPeca, type Adesivo, type AdesivosPorObra } from "../adesivos";
@@ -1239,7 +1239,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     /** A ideia de um mapa sob o mouse (se nada estiver na frente dela). */
     const ideiaNoMouse = (e: PointerEvent) => {
       ray.setFromCamera(mirar(e.clientX, e.clientY), cam); let papel: string | null = null, seta: string | null = null;
-      for (const h of ray.intersectObjects([...papeis.values()].map((x) => x.papel.obj), false)) { const id = h.object.userData.mapa as string, pp = papeis.get(id)!.papel, q = pp.doUv(h.uv!), c = (id === mao.current?.id && pp.caixas.find((k) => k.no.id === mao.current!.sel && naAlca(k, q.x, q.y))) || ideiaEm(pp.caixas, q.x, q.y); papel ??= id;
+      for (const h of ray.intersectObjects([...papeis.values()].map((x) => x.papel.obj), false)) { const id = h.object.userData.mapa as string, pp = papeis.get(id)!.papel, q = pp.doUv(h.uv!), c = (id === mao.current?.id && pp.caixas.find((k) => k.no.id === mao.current!.sel && naAlca(k, q.x, q.y))) || ideiaEm(pp.caixas, q.x, q.y) || (id === mao.current?.id && ideiaEm(pp.caixas.filter((k) => k.no.id === mao.current!.sel), q.x, q.y, 12)) /* o escolhido pega um pouco além da borda, para mover */; papel ??= id;
         if (id === mao.current?.id) seta = setaEm(pp.caixas, pp.setas, q.x, q.y)?.id ?? null; if (!c) continue; const f = frenteDe(ray, cena, new Set()); if (f && f.dist < h.distance - pp.tampaAte(h.point.y)) return { papel: null, a: null, seta: null }; return { papel, seta, a: { id, c, ...q, pp, ponto: h.point } }; }
       return { papel, a: null, seta };
     };
@@ -1252,26 +1252,31 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         for (const p of l.obj.userData.fio as THREE.Vector3[]) { v.copy(p).project(cam); if (v.z > 1) { ant = null; continue; } const q: [number, number] = [b.left + (v.x * 0.5 + 0.5) * b.width, b.top + (0.5 - v.y * 0.5) * b.height];
           if (ant) { const dx = q[0] - ant[0], dy = q[1] - ant[1], k = Math.min(1, Math.max(0, ((e.clientX - ant[0]) * dx + (e.clientY - ant[1]) * dy) / (dx * dx + dy * dy || 1))); if (Math.hypot(ant[0] + dx * k - e.clientX, ant[1] + dy * k - e.clientY) < 8) return { id, dono: l.dono }; } ant = q; } }
       return null; };
-    let segura: { x: number; y: number; ponto: THREE.Vector3; plano: THREE.Plane; dir: THREE.Vector3; k: number; tema: THREE.Vector2 | null; andou: boolean } | null = null, toque = { t: 0, x: 0, y: 0, n: 0 };
+    let segura: { x: number; y: number; ponto: THREE.Vector3; plano: THREE.Plane; dir: THREE.Vector3; k: number; texto: boolean; tema: THREE.Vector2 | null; andou: boolean } | null = null, toque = { t: 0, x: 0, y: 0, n: 0 };
+    /** Em cima das letras do balão escolhido: puxar aí seleciona o texto (na borda, move o balão). */
+    const letras = (c: Caixa, x: number, y: number) => { const m = mao.current; return !!m && !m.ligando && !m.grifando && c.no.b !== "chave" && c.no.id === m.sel && !naAlca(c, x, y) && noTexto(c, x, y, medirNaTela); };
+    let cursor = ""; // mostra o que o mouse vai fazer: I nas letras, mãozinha de mover na borda, seta dupla na bolinha
+    const verCursor = (e: PointerEvent) => { const m = mao.current, pp = m && papeis.get(m.id)?.papel; cursor = ""; if (!m || !pp || m.ligando) return; ray.setFromCamera(mirar(e.clientX, e.clientY), cam); const h = ray.intersectObject(pp.obj, false)[0]; if (!h?.uv) return;
+      const q = pp.doUv(h.uv), k = pp.caixas.find((c) => c.no.id === m.sel); if (k && !m.grifando && naAlca(k, q.x, q.y)) { cursor = "nwse-resize"; return; } const c = ideiaEm(pp.caixas, q.x, q.y) ?? (k && ideiaEm([k], q.x, q.y, 12)); if (c) cursor = m.grifando || letras(c, q.x, q.y) ? "text" : "move"; };
     const pdown = (e: PointerEvent) => { e.preventDefault() /* não começa a selecionar texto da apostila */; if (!mao.current) r.domElement.focus({ preventScroll: true });
       if (mao.current) { // escrevendo na parede: o mouse numa ideia mexe nela; fora, olha em volta
         mao.current.focar(); const { a, seta } = ideiaNoMouse(e);
-        if (a?.id === mao.current.id) { agarrar(e, a, mao.current.grifando || !mao.current.ligando && a.c.no.id === mao.current.sel && naAlca(a.c, a.x, a.y)); return; }
+        if (a?.id === mao.current.id) { agarrar(e, a, mao.current.grifando || !mao.current.ligando && a.c.no.id === mao.current.sel && naAlca(a.c, a.x, a.y), letras(a.c, a.x, a.y)); return; }
         if (a && mao.current.ligando) { mao.current.ligar(a.id, a.c.no.id); ini = null; return; } // a seta termina em outro mapa
         const longa = a || seta ? null : setaNoMouse(e); if (longa?.dono === mao.current.id) { mao.current.seta(longa.id); ini = null; return; }
         if (seta) { mao.current.seta(seta); ini = null; return; }
       } else if (mapaCb.current && !marcandoRef.current && !afixarRef.current) { const { a } = ideiaNoMouse(e); if (a) peguei = { id: a.id, x: e.clientX, y: e.clientY, e, pp: a.pp, c: a.c, px: a.x, py: a.y, ponto: a.ponto.clone(), abriu: false }; }
       desliza = null; if (!peguei) arr = { x: e.clientX, y: e.clientY }; ini = { x: e.clientX, y: e.clientY }; r.domElement.setPointerCapture(e.pointerId); };
-    const agarrar = (e: PointerEvent, a: { c: Caixa; x: number; y: number; pp: PapelDoMapa; ponto: THREE.Vector3 }, alca = false) => { if (!mao.current) return; toque = { t: e.timeStamp, x: e.clientX, y: e.clientY, n: e.timeStamp - toque.t < 400 && Math.hypot(e.clientX - toque.x, e.clientY - toque.y) < 5 ? toque.n + 1 : 1 };
-          const n = a.pp.noMundo(a.x + 10, a.y).sub(a.pp.noMundo(a.x - 10, a.y)).normalize(), t = a.c.pai || alca ? null : a.pp.noMundo(0, 0).project(cam), pm = mirar(e.clientX, e.clientY);
-          segura = { x: e.clientX, y: e.clientY, ponto: a.ponto.clone(), dir: n, plano: new THREE.Plane().setFromNormalAndCoplanarPoint(new THREE.Vector3(0, 1, 0).cross(n).normalize(), a.ponto), k: a.pp.metros, tema: t && new THREE.Vector2(t.x - pm.x, t.y - pm.y), andou: false };
-          r.domElement.setPointerCapture(e.pointerId); mao.current.desce(a.c, a.x, a.y, toque.n, e.shiftKey, alca); };
+    const agarrar = (e: PointerEvent, a: { c: Caixa; x: number; y: number; pp: PapelDoMapa; ponto: THREE.Vector3 }, alca = false, texto = false) => { if (!mao.current) return; toque = { t: e.timeStamp, x: e.clientX, y: e.clientY, n: e.timeStamp - toque.t < 400 && Math.hypot(e.clientX - toque.x, e.clientY - toque.y) < 5 ? toque.n + 1 : 1 };
+          const n = a.pp.noMundo(a.x + 10, a.y).sub(a.pp.noMundo(a.x - 10, a.y)).normalize(), t = a.c.pai || alca || texto ? null : a.pp.noMundo(0, 0).project(cam), pm = mirar(e.clientX, e.clientY);
+          segura = { x: e.clientX, y: e.clientY, ponto: a.ponto.clone(), dir: n, plano: new THREE.Plane().setFromNormalAndCoplanarPoint(new THREE.Vector3(0, 1, 0).cross(n).normalize(), a.ponto), k: a.pp.metros, texto, tema: t && new THREE.Vector2(t.x - pm.x, t.y - pm.y), andou: false };
+          r.domElement.setPointerCapture(e.pointerId); mao.current.desce(a.c, a.x, a.y, toque.n, e.shiftKey, alca, texto); };
     const pmove = (e: PointerEvent) => {
       if (peguei && !segura) { const k = peguei;
         if (!k.abriu) { if (Math.hypot(e.clientX - k.x, e.clientY - k.y) < 6) return; const d = donoDoMapa(k.id); if (!d) { peguei = null; return; } k.abriu = true; k.antes = d; setMapaAberto(d); }
         if (mao.current?.id !== k.id) return; // o editor aparece no próximo quadro
         agarrar(k.e, { c: k.c, x: k.px, y: k.py, pp: k.pp, ponto: k.ponto }); if (!segura) return; }
-      if (segura && mao.current) { const s = segura; if (!s.andou && Math.hypot(e.clientX - s.x, e.clientY - s.y) < 6) return; s.andou = true; desliza = null; const alvo = mirar(e.clientX, e.clientY);
+      if (segura && mao.current) { const s = segura; if (!s.andou && Math.hypot(e.clientX - s.x, e.clientY - s.y) < (s.texto ? 3 : 6)) return; s.andou = true; desliza = null; const alvo = mirar(e.clientX, e.clientY);
         if (s.tema) { // pelo tema: o mapa inteiro anda pela parede
           ray.setFromCamera(alvo.add(s.tema), cam); const h = acharParede(ray, cena, semObras()), i = papeis.get(mao.current.id)?.i ?? -1; let d = -1; if (h) for (let o: THREE.Object3D | null = h.obj; o && d < 0; o = o.parent) d = salas.findIndex((q) => q.g === o);
           if (h && d === i) { const l = pontoNaSala(salas[i].g, h.ponto, h.n); mao.current.lugar(l.p, l.n); }
@@ -1279,7 +1284,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
             if (q) { sa.g.worldToLocal(q); q.set(Math.max(-sa.L / 2, Math.min(sa.L / 2, q.x)), Math.max(0, Math.min(pp.trilha.alto + 0.1, q.y)), Math.max(-sa.C, Math.min(0, q.z))); const l = pontoNaSala(sa.g, sa.g.localToWorld(q), pp.normal); mao.current.lugar(l.p, l.n); } }
         } else { ray.setFromCamera(alvo, cam); const q = ray.ray.intersectPlane(s.plano, new THREE.Vector3()); if (q) { q.sub(s.ponto); mao.current.arrasta(q.dot(s.dir) / s.k, -q.y / s.k); } }
         return; }
-      if (!arr) return; yaw -= (e.clientX - arr.x) * 0.005; pitch = Math.max(-1.2, Math.min(1.2, pitch - (e.clientY - arr.y) * 0.005)); arr = { x: e.clientX, y: e.clientY }; };
+      if (!arr) { verCursor(e); return; } yaw -= (e.clientX - arr.x) * 0.005; pitch = Math.max(-1.2, Math.min(1.2, pitch - (e.clientY - arr.y) * 0.005)); arr = { x: e.clientX, y: e.clientY }; };
     const pup = (e: PointerEvent) => {
       if (peguei?.abriu) { segura = null; mao.current?.solta(); const { antes } = peguei; setTimeout(() => { peguei = null; if (mao.current) mao.current.fechar(); else setMapaAberto(null); if (antes) setTimeout(() => { if (vivo) setVoltar(antes); }, 60); }, 60); return; } // espera o último passo entrar e salva
       peguei = null;
@@ -1386,7 +1391,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       if (naSala !== pedida && lista.current[naSala]) { pedida = naSala; const sa = lista.current[naSala]; aCaminho.current.clear(); if (!sa.atual) { aCaminho.current.add(naSala); entrarCb.current?.(sa); } }
       cam.position.copy(pos); cam.rotation.set(pitch, yaw, 0, "YXZ");
       r.render(cena, cam);
-      r.domElement.style.cursor = afixarRef.current || marcandoRef.current ? "crosshair" : "";
+      r.domElement.style.cursor = afixarRef.current || marcandoRef.current ? "crosshair" : mao.current ? cursor : "";
       // números presos nas obras (só os da sala onde você está e perto): o número no ponto da peça, o quadro ao lado
       cam.updateMatrixWorld();
       const w = el.clientWidth, hh = el.clientHeight;

@@ -2,7 +2,7 @@ import { aparar, corta, rotaDaSeta, tamanhoDoFio, type Ponto } from "./rotaDaSet
 import * as THREE from "three";
 import { describe, expect, it } from "vitest";
 import { pontosDoContorno } from "./placaDoBalao";
-import { contornoDoBalao, comAlvo, setasDe, ehPlaca, corDoTexto, comCores, CORES_RAMO, grifar, comTexto, palavraEm, ladoDe, podeSair, ladosCertos, chaveEsticada, naAlca as naBolinha, novaChave, pontasDaChave, tracoDaChave, comLugar, semMexer, alcaDe, colchetes, naAlca, puxado, TAMANHOS, comTamanho, comSeta, curvaDaSeta, setaEm, acharNo, arranjar, arrumado, comFilho, folha, ideiaEm, letraEm, marcasDoTexto, mudarNo, novoNo, paiDe, semNo, vazio, type Caixa, type No } from "./mapaMental";
+import { contornoDoBalao, comAlvo, setasDe, ehPlaca, corDoTexto, comCores, CORES_RAMO, grifar, comTexto, palavraEm, ladoDe, podeSair, ladosCertos, chaveEsticada, naAlca as naBolinha, novaChave, pontasDaChave, tracoDaChave, comLugar, semMexer, alcaDe, colchetes, naAlca, noTexto, puxado, TAMANHOS, comTamanho, comSeta, curvaDaSeta, setaEm, acharNo, arranjar, arrumado, comFilho, folha, ideiaEm, letraEm, marcasDoTexto, mudarNo, novoNo, paiDe, semNo, vazio, type Caixa, type No } from "./mapaMental";
 import { acharParede, medidasDoPapel, medidasLivres, esticarTrilha, naTrilha, retDaObra, type Ret, type Trilha, papelNaParede, pontoDaTrilha, trilhaDaParede } from "./mapaNaParede";
 const medir = (t: string) => t.length * 8;
 const no = (id: string, t = id): No => ({ ...novoNo(t), id });
@@ -204,4 +204,11 @@ it("mapa solto: a trilha dobra no canto e passa reto pela porta", () => {
   const t = trilhaDaParede(s, new THREE.Vector3(-2, 1.6, -4), new THREE.Vector3(0, 0, 1), new Set(), 1, true); esticarTrilha(t, s, new Set(), 1, 8);
   const porta = pontoDaTrilha(t, 2, 0), virou = pontoDaTrilha(t, 7.5, 0); expect(porta.x).toBeCloseTo(0, 1); expect(porta.z).toBeCloseTo(-3.98, 1); expect(virou.x).toBeCloseTo(3.98, 1); expect(virou.z).toBeGreaterThan(-3); expect(t.d).toBeGreaterThanOrEqual(8);
   const alem = pontoDaTrilha(t, t.d + 1, 0), fim = pontoDaTrilha(t, t.d, 0); expect(alem.distanceTo(fim)).toBeCloseTo(1, 1);
+});
+
+it("nas letras o mouse seleciona; na borda, em cima, embaixo e dos lados, sobra lugar para mover", () => {
+  for (const b of [undefined, "redondo", "nuvem", "fala", "losango", "livre"] as const) for (const u of [0, 1] as const) { const [c] = arranjar({ ...no("r", "autonomia patrimonial da sociedade perante os sócios"), b, u }, medir);
+    for (const q of marcasDoTexto(c, 0, c.no.t.length, medir)) { expect(noTexto(c, q.x + 1, q.y + q.h / 2, medir)).toBe(true); expect(noTexto(c, q.x + q.w - 1, q.y + q.h / 2, medir)).toBe(true); }
+    for (const [x, y] of [[c.w / 2, 0], [-c.w / 2, 0], [0, c.h / 2], [0, -c.h / 2]]) expect(noTexto(c, c.x + x, c.y + y, medir), `${b} ${u}`).toBe(false); }
+  expect(noTexto(arranjar(no("r", ""), medir)[0], 0, 0, medir)).toBe(false);
 });

@@ -1,5 +1,7 @@
 # Passagem — Galerias (21/12, tarde)
 
+- **Selecionar x mover o balão (23/12):** `noTexto` (`mapaMental.ts`) decide; `letras` e `verCursor` em `GaleriaPorDentro.tsx`.
+
 - **Cor das setas (23/12):** galeria (`pintarSeta` em `EditorDoMapa.tsx`, campo `cor` da seta) e apostila (`pintarSeta` em `Leitor.tsx`, `mudarCorDaMarcacao` em `db.ts`). Sem migration.
 
 - **Largura e altura do balão (23/12):** pela própria bolinha (`puxado`). Campos novos na ideia: `kw` e `kh` (sem nada = 1); mapas antigos não mudam.

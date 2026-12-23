@@ -223,6 +223,8 @@ export function letraEm(c: Caixa, x: number, y: number, medir: Medir) {
   if (!c.linhas.length) return 0; const f = fonteDe(c.nivel, c.kl ?? c.no.k), i = Math.min(c.linhas.length - 1, Math.max(0, Math.floor((y - topoDaLinha(c, 0)) / (c.tam * LINHA)))), l = c.linhas[i], e = c.x + c.tx - medir(l, f) / 2;
   let melhor = 0; for (let k = 1; k <= l.length; k++) if (Math.abs(e + medir(l.slice(0, k), f) - x) < Math.abs(e + medir(l.slice(0, melhor), f) - x)) melhor = k; return inicioDaLinha(c, i) + melhor;
 }
+/** O ponto está em cima das letras? (no balão escolhido, puxar aí seleciona o texto; na borda, move o balão) */
+export const noTexto = (c: Caixa, x: number, y: number, medir: Medir) => !!c.no.t && marcasDoTexto(c, 0, c.no.t.length, medir).some((q) => { const f = Math.min(c.tam * 0.6, Math.max(0, (c.w - q.w) / 4)); return x > q.x - f && x < q.x + q.w + f && y >= q.y && y <= q.y + q.h; });
 /** Traços do cursor (a = b) ou do trecho selecionado, por linha. */
 export function marcasDoTexto(c: Caixa, a: number, b: number, medir: Medir) {
   const f = fonteDe(c.nivel, c.kl ?? c.no.k), h = c.tam * LINHA; if (!c.linhas.length) return [{ x: c.x + c.tx, y: topoDaLinha(c, 0), w: 0, h }];
