@@ -7,7 +7,7 @@ import type { PDFDocumentProxy } from "pdfjs-dist";
 import workerUrl from "pdfjs-dist/build/pdf.worker.min.mjs?url";
 import { ArrowLeft, Eraser, Eye, EyeOff, Library, Link2, Search, MoveUpRight, ExternalLink, Highlighter, Minus, Plus, StickyNote, Trash2, X } from "lucide-react";
 import type { Arquivo, Marcacao, NotaPdf } from "../db";
-import { anotacoesDoItem, citacoesDe, registrarJurisNaApostila, excluirMarcacao, excluirNotaPdf, extrasDoItem, lerArquivo, listarMarcacoes, listarNotasPdf, listarPdfsDaBiblioteca, pdfPorId, salvarMarcacao, salvarNotaPdf, type PdfDaBiblioteca } from "../db";
+import { anotacoesDoItem, citacoesDe, registrarJurisNaApostila, excluirMarcacao, excluirNotaPdf, mudarCorDaMarcacao, extrasDoItem, lerArquivo, listarMarcacoes, listarNotasPdf, listarPdfsDaBiblioteca, pdfPorId, salvarMarcacao, salvarNotaPdf, type PdfDaBiblioteca } from "../db";
 import { apostilaDaAula, aulasDaMateria, aulasDoCurso, aulasEmpresarial, itemFilaPorId, lerPreferencia, salvarPreferencia } from "../db";
 import { useCasaDoVade, VadeVivo, type CasaDoVade } from "./VadeVivo";
 import { GaleriaViva, useCasaDaGaleria, type Casa, type PropsDaGaleria } from "./GaleriaViva";
@@ -175,6 +175,10 @@ function LeitorPdf({ casa, vade, arquivo, titulo, carregar, paginaInicial, paine
     listarMarcacoes(arquivo.arquivo).then(setMarcas).catch(() => setMarcas([]));
   }, [arquivo.arquivo]);
 
+  // seta escolhida com um clique: as cores da barra pintam ela
+  const [setaEscolhida, setSetaEscolhida] = useState<number | null>(null);
+  const escolherSeta = (id: number | null) => { setSetaEscolhida(id); const m = marcas.find((x) => x.id === id); if (m) { const c = m.cor.slice(SETA.length + 1) || "vermelho"; setCorSeta(c); setFerramenta({ tipo: "seta", cor: c }); } };
+  const pintarSeta = (c: string) => { if (setaEscolhida === null) return; const cor = corDeSeta(c); setMarcas((l) => l.map((x) => (x.id === setaEscolhida ? { ...x, cor } : x))); mudarCorDaMarcacao(setaEscolhida, cor).catch(() => {}); };
   async function marcar(m: Omit<Marcacao, "id" | "arquivo">) {
     const nova = { ...m, arquivo: arquivo.arquivo };
     const id = await salvarMarcacao(nova);
@@ -514,15 +518,15 @@ function LeitorPdf({ casa, vade, arquivo, titulo, carregar, paginaInicial, paine
             className={`grid h-6 w-6 place-items-center rounded ${ferramenta.tipo === "apagar" ? "bg-ink text-paper" : "text-ink-3 hover:text-ink"}`}>
             <Eraser size={13} />
           </button>
-          <button onClick={() => setFerramenta(ferramenta.tipo === "seta" ? { tipo: "nenhuma" } : { tipo: "seta", cor: corSeta })}
-            aria-label="Desenhar seta" title="Seta: arraste do ponto de saída até onde a flecha deve apontar"
+          <button onClick={() => { setSetaEscolhida(null); setFerramenta(ferramenta.tipo === "seta" ? { tipo: "nenhuma" } : { tipo: "seta", cor: corSeta }); }}
+            aria-label="Desenhar seta" title="Seta: arraste do ponto de saída até onde a flecha deve apontar · clique numa seta já feita para trocar a cor"
             className={`grid h-6 w-6 place-items-center rounded ${ferramenta.tipo === "seta" ? "bg-ink text-paper" : "hover:opacity-70"}`}
             style={ferramenta.tipo === "seta" ? undefined : { color: CORES_SETA[corSeta].tinta }}>
             <MoveUpRight size={13} />
           </button>
           {ferramenta.tipo === "seta" && Object.entries(CORES_SETA).map(([id, c]) => (
-            <button key={id} onClick={() => { setCorSeta(id); gravarLocal("leitor.corSeta", id); setFerramenta({ tipo: "seta", cor: id }); }}
-              aria-label={`Seta ${c.nome}`} title={`Seta ${c.nome.toLowerCase()}`}
+            <button key={id} onClick={() => { pintarSeta(id); setCorSeta(id); gravarLocal("leitor.corSeta", id); setFerramenta({ tipo: "seta", cor: id }); }}
+              aria-label={`Seta ${c.nome}`} title={setaEscolhida === null ? `Seta ${c.nome.toLowerCase()}` : `Pintar esta seta: ${c.nome.toLowerCase()}`}
               className={`h-4 w-4 rounded-full border-2 ${corSeta === id ? "border-ink" : "border-transparent"}`} style={{ background: c.tinta }} />
           ))}
           <button onClick={() => setFerramenta(ferramenta.tipo === "nota" ? { tipo: "nenhuma" } : { tipo: "nota" })}
@@ -610,7 +614,7 @@ function LeitorPdf({ casa, vade, arquivo, titulo, carregar, paginaInicial, paine
           <div ref={conteudo} className="relative mx-auto flex w-max flex-col items-center gap-4 px-4 py-6">
             {Array.from({ length: doc.numPages }, (_, i) => (
               <Pagina key={i} doc={doc} numero={i + 1} escala={escala} raiz={rolagem} onVisivel={setPagina}
-                marcas={marcas.filter((m) => m.pagina === i + 1)} ferramenta={ferramenta} onMarcar={marcar} onApagar={apagar}
+                marcas={marcas.filter((m) => m.pagina === i + 1)} ferramenta={ferramenta} onMarcar={marcar} onApagar={apagar} setaEscolhida={setaEscolhida} onEscolherSeta={escolherSeta}
                 notas={notas.filter((n) => n.pagina === i + 1)} onNota={gravarNota} onApagarNota={apagarNota}
                 obras3d={obras3d} fios={fios} arquivoNome={arquivo.arquivo} onTirarFio={(ch, n, i) => (i === null ? tirarFio(ch, n) : tirarTrecho(ch, n, i))} onMoverFio={moverFio} numeroEscolhido={afixando?.de} onEscolherNumero={(chave, n, x, y) => setAfixando({ pagina: i + 1, x, y, de: { chave, n } })}
                 pontoNumero={afixando?.pagina === i + 1 ? afixando : null} onPontoNumero={(x, y) => setAfixando({ pagina: i + 1, x, y })}
@@ -634,7 +638,7 @@ function LeitorPdf({ casa, vade, arquivo, titulo, carregar, paginaInicial, paine
   );
 }
 
-function Pagina({ doc, numero, escala, raiz, onVisivel, marcas, ferramenta, onMarcar, onApagar, notas, onNota, onApagarNota, obras3d, fios, arquivoNome, onTirarFio, onMoverFio, notasVisiveis, onCitar, onAbrirCitacao, pontoNumero, onPontoNumero, numeroEscolhido, onEscolherNumero }: {
+function Pagina({ doc, numero, escala, raiz, onVisivel, marcas, ferramenta, onMarcar, onApagar, setaEscolhida, onEscolherSeta, notas, onNota, onApagarNota, obras3d, fios, arquivoNome, onTirarFio, onMoverFio, notasVisiveis, onCitar, onAbrirCitacao, pontoNumero, onPontoNumero, numeroEscolhido, onEscolherNumero }: {
   numeroEscolhido?: { chave: string; n: number }; onEscolherNumero: (chave: string, n: number, x: number, y: number) => void;
   pontoNumero: { x: number; y: number } | null; onPontoNumero: (x: number, y: number) => void;
   obras3d: Record<string, { galeria: string; obra: string }>;
@@ -647,6 +651,7 @@ function Pagina({ doc, numero, escala, raiz, onVisivel, marcas, ferramenta, onMa
   marcas: Marcacao[];
   ferramenta: Ferramenta;
   onMarcar: (m: Omit<Marcacao, "id" | "arquivo">) => void;
+  setaEscolhida: number | null; onEscolherSeta: (id: number | null) => void;
   onApagar: (id: number) => void;
   notas: NotaPdf[];
   onNota: (n: { id?: number; pagina: number; x: number; y: number; texto: string }) => Promise<void>;
@@ -729,7 +734,7 @@ function Pagina({ doc, numero, escala, raiz, onVisivel, marcas, ferramenta, onMa
           const p = relativo(ev); setRascunho({ x: p.x, y: p.y }); return;
         }
         if (ferramenta.tipo !== "marcar" && ferramenta.tipo !== "seta") return;
-        ev.currentTarget.setPointerCapture(ev.pointerId);
+        onEscolherSeta(null); ev.currentTarget.setPointerCapture(ev.pointerId);
         const p = relativo(ev); setArraste({ x0: p.x, y0: p.y, x1: p.x, y1: p.y });
       }}
       onPointerMove={(ev) => { if (arraste) { const p = relativo(ev); setArraste({ ...arraste, x1: p.x, y1: p.y }); } }}
@@ -743,7 +748,7 @@ function Pagina({ doc, numero, escala, raiz, onVisivel, marcas, ferramenta, onMa
     >
       {perto && <canvas ref={tela} className="block h-full w-full" />}
       <Setas setas={[...marcas.filter((m) => ehSeta(m.cor)), ...(arraste && ferramenta.tipo === "seta" ? [{ id: -1, arquivo: "", pagina: numero, x: arraste.x0, y: arraste.y0, w: arraste.x1 - arraste.x0, h: arraste.y1 - arraste.y0, cor: corDeSeta(ferramenta.cor) }] : [])]}
-        apagando={ferramenta.tipo === "apagar"} onApagar={onApagar} />
+        apagando={ferramenta.tipo === "apagar"} onApagar={onApagar} escolhida={ferramenta.tipo === "seta" ? setaEscolhida : null} onEscolher={ferramenta.tipo === "nenhuma" || ferramenta.tipo === "seta" ? onEscolherSeta : undefined} />
       {marcas.filter((m) => !ehSeta(m.cor)).map((m) => (
         <div key={m.id} onClick={() => ferramenta.tipo === "apagar" && onApagar(m.id)}
           className={`absolute rounded-[2px] mix-blend-multiply ${ferramenta.tipo === "apagar" ? "cursor-pointer hover:outline hover:outline-2 hover:outline-q1" : "pointer-events-none"}`}
@@ -784,8 +789,8 @@ function Pagina({ doc, numero, escala, raiz, onVisivel, marcas, ferramenta, onMa
   );
 }
 
-/** Setas desenhadas sobre a página (em %, acompanham o zoom). Com a borracha, clique numa seta para apagar. */
-function Setas({ setas, apagando, onApagar }: { setas: Marcacao[]; apagando: boolean; onApagar: (id: number) => void }) {
+/** Setas desenhadas sobre a página (em %, acompanham o zoom). Com a borracha, clique numa seta para apagar; sem ela, para trocar a cor. */
+function Setas({ setas, apagando, onApagar, escolhida, onEscolher }: { setas: Marcacao[]; apagando: boolean; onApagar: (id: number) => void; escolhida: number | null; /** clique numa seta, para trocar a cor */ onEscolher?: (id: number) => void }) {
   if (!setas.length) return null;
   const pct = (v: number) => `${v * 100}%`;
   return (
@@ -797,12 +802,14 @@ function Setas({ setas, apagando, onApagar }: { setas: Marcacao[]; apagando: boo
           </marker>
         ))}
       </defs>
-      {setas.map((m) => (
-        <line key={m.id} x1={pct(m.x)} y1={pct(m.y)} x2={pct(m.x + m.w)} y2={pct(m.y + m.h)}
-          stroke={tintaDaSeta(m.cor)} strokeWidth={3} strokeLinecap="round" markerEnd={`url(#ponta-seta-${m.cor === SETA ? "vermelho" : m.cor.slice(SETA.length + 1)})`} opacity={m.id < 0 ? 0.6 : 0.9}
-          className={apagando && m.id > 0 ? "pointer-events-auto cursor-pointer hover:opacity-50" : ""}
-          onClick={() => apagando && m.id > 0 && onApagar(m.id)} />
-      ))}
+      {setas.map((m) => { const l = { x1: pct(m.x), y1: pct(m.y), x2: pct(m.x + m.w), y2: pct(m.y + m.h), strokeLinecap: "round" as const }; return (
+        <g key={m.id}>
+          {escolhida === m.id && <line {...l} stroke="#b8975e" strokeWidth={11} opacity={0.4} />}
+          <line {...l} stroke={tintaDaSeta(m.cor)} strokeWidth={3} markerEnd={`url(#ponta-seta-${m.cor === SETA ? "vermelho" : m.cor.slice(SETA.length + 1)})`} opacity={m.id < 0 ? 0.6 : 0.9}
+            className={apagando && m.id > 0 ? "pointer-events-auto cursor-pointer hover:opacity-50" : ""}
+            onClick={() => apagando && m.id > 0 && onApagar(m.id)} />
+          {onEscolher && m.id > 0 && <line {...l} data-seta={m.id} stroke="transparent" strokeWidth={12} className="cursor-pointer" style={{ pointerEvents: "stroke" }} onPointerDown={(e) => { e.stopPropagation(); e.preventDefault(); onEscolher(m.id); }}><title>Clique para trocar a cor</title></line>}
+        </g>); })}
     </svg>
   );
 }

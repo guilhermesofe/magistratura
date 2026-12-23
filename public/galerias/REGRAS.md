@@ -302,6 +302,7 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - BALÃO INDIVIDUAL, ENTALHE (23/12): toda placa tem na borda um entalhe BEM FINO e discreto (a faixa da tigela de prata), SEMPRE na cor do próprio balão. Não é moldura e não é de outro metal.
 - MAPA MENTAL, CORES (23/12): balão de mapa NÃO tem textura, NÃO tem entalhe e NÃO deixa mudar a cor. As cores são automáticas, começando pelo preto no tema.
 - SETAS (23/12): a seta de qualquer balão (placa, mapa ou chave) pode terminar em qualquer coisa: outro balão, um ponto da obra, a parede, o chão. Nunca passa por cima de outra obra: vai pelo alto.
+- COR DAS SETAS (23/12): toda seta pode trocar de cor. Na galeria, ao terminar de puxar, ela fica escolhida e as cores aparecem na barra; seta já feita: clicar nela. Na apostila: clicar na seta e na cor. A seta nova sai na última cor usada.
 - MAPA MENTAL (23/12): o tema cria ramos dos DOIS lados, à escolha. Ramo arrastado para o outro lado passa a ser daquele lado, com o colchete virado certo.
 - NÚMEROS, LIGAÇÕES (23/12): um mesmo número pode estar em VÁRIOS pontos da obra, e um mesmo ponto pode se ligar a VÁRIOS trechos da apostila (o texto do quadro é um só). Fio só quando o número está à vista.
 - FIGURINHAS (23/12): o usuário importa as suas próprias imagens do computador (aba "Minhas"); valem nas obras e nos mapas mentais, com a mesma borda branca de adesivo nas obras. TAMANHO PADRÃO: toda figurinha importada entra do mesmo tamanho, seja qual for o da imagem, sem esticar nem cortar.

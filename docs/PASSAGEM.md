@@ -1,5 +1,7 @@
 # Passagem — Galerias (21/12, tarde)
 
+- **Cor das setas (23/12):** galeria (`pintarSeta` em `EditorDoMapa.tsx`, campo `cor` da seta) e apostila (`pintarSeta` em `Leitor.tsx`, `mudarCorDaMarcacao` em `db.ts`). Sem migration.
+
 - **Largura e altura do balão (23/12):** pela própria bolinha (`puxado`). Campos novos na ideia: `kw` e `kh` (sem nada = 1); mapas antigos não mudam.
 
 - **Pinturas mais claras (23/12):** `telaClara`/`clareiaSombras` em `src/molduras.ts` (Embaixadores e Síndicos). O do fundo (Amor Sacro) segue com o ajuste próprio dele.

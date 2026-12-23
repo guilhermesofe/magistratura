@@ -952,6 +952,10 @@ export async function salvarMarcacao(m: Omit<Marcacao, "id">): Promise<number> {
   return Number(r.lastInsertId);
 }
 
+export async function mudarCorDaMarcacao(id: number, cor: string) {
+  await (await db()).execute("UPDATE marcacoes SET cor = $1 WHERE id = $2", [cor, id]);
+}
+
 export async function excluirMarcacao(id: number) {
   await (await db()).execute("DELETE FROM marcacoes WHERE id = $1", [id]);
 }
