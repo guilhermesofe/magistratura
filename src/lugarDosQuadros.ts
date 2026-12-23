@@ -39,6 +39,6 @@ export function arrumarQuadros(q: { c: HTMLElement; x: number; y: number }[], w:
   if (!q.length) return;
   const l = ladosDosQuadros(q.map(({ c, x, y }) => ({ x, y, larg: parseFloat(c.style.width) || 340, antes: antes.get(c) })), w);
   q.forEach(({ c, x }, i) => { antes.set(c, l[i].lado); poe(c, "maxWidth", l[i].larg); poe(c, "left", l[i].esq - x); });
-  const t = empilhar(q.map(({ c, y }, i) => ({ y, esq: l[i].esq, larg: l[i].larg, alt: c.offsetHeight })), h);
+  const t = q.map(({ c, y }, i) => empilhar([{ y, esq: l[i].esq, larg: l[i].larg, alt: c.offsetHeight }], h)[0]); // só um aparece por vez: cada quadro fica na altura do SEU número
   q.forEach(({ c, y }, i) => { poe(c, "top", t[i] - y); const b = c.querySelector<HTMLElement>("[data-barra]"); if (b) poe(b, "left", Math.max(BORDA, Math.min(l[i].esq, w - BARRA - BORDA)) - l[i].esq); });
 }

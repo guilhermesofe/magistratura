@@ -33,9 +33,9 @@ function sairDaMarca(ed: HTMLElement) {
 let fecharOutra: (() => void) | null = null; // só um quadro com a barra aberta por vez
 
 /** Quadro do número (mais largo que alto, como o usuário pediu): texto em letra bonita, fundo um pouco transparente; escreve-se direto nele e dá para usar marca-texto nas palavras. */
-export function QuadroDoNumero({ n, cor, texto, tam, onSalvar, onTam, onTirar, onContornar, onTirarContorno }: { n: number; cor: string; texto: string; tam: number; onSalvar: (t: string) => void; onTam: (t: number) => void; onTirar?: () => void;
-  /** desenhar em volta da parte da obra que este número explica; tirar o contorno (só quando já existe) */
-  onContornar?: () => void; onTirarContorno?: () => void }) {
+export function QuadroDoNumero({ n, cor, texto, tam, onSalvar, onTam, onTirar, onContornar, contornos = 0, onTirarContorno }: { n: number; cor: string; texto: string; tam: number; onSalvar: (t: string) => void; onTam: (t: number) => void; onTirar?: () => void;
+  /** desenhar em volta da parte da obra que este número explica; quantos já tem; tirar o último (só quando já existe) */
+  onContornar?: () => void; contornos?: number; onTirarContorno?: () => void }) {
   const html = limparTextoNumero(texto);
   const ed = useRef<HTMLDivElement>(null), sel = useRef<[number, number] | null>(null);
   const [emUso, setEmUso] = useState<string | null>(null); // cor em uso (ou "borracha"): a da palavra marcada onde está o cursor, ou a última clicada
@@ -54,7 +54,7 @@ export function QuadroDoNumero({ n, cor, texto, tam, onSalvar, onTam, onTirar, o
   const abrir = useRef(() => { if (aberta.current) return; fecharOutra?.(); fecharOutra = () => setBarra(false); setBarra(true); }).current;
   useEffect(() => {
     const etiqueta = caixa.current!.parentElement!; let t = 0;
-    const entra = () => { clearTimeout(t); abrir(); }, sai = () => { clearTimeout(t); t = window.setTimeout(() => { if (!etiqueta.contains(document.activeElement)) setBarra(false); }, 1200); }; // tempo para o mouse ir do número até o quadro
+    const entra = () => { clearTimeout(t); abrir(); }, sai = () => { clearTimeout(t); t = window.setTimeout(() => { if (!caixa.current?.contains(document.activeElement)) setBarra(false); }, 700); }; // tempo para o mouse ir do número até o quadro
     etiqueta.addEventListener("pointerenter", entra); etiqueta.addEventListener("pointerleave", sai);
     return () => { clearTimeout(t); etiqueta.removeEventListener("pointerenter", entra); etiqueta.removeEventListener("pointerleave", sai); };
   }, [abrir]);
@@ -91,9 +91,9 @@ export function QuadroDoNumero({ n, cor, texto, tam, onSalvar, onTam, onTirar, o
     e.focus({ preventScroll: true }); if (!porSelecao(e, s)) return;
     document.execCommand("styleWithCSS", false, "true"); document.execCommand("hiliteColor", false, c ?? "transparent"); };
   return (
-    <div ref={caixa} data-quadro-numero /* sem o mouse no número (ou no quadro) e sem escrever: bem transparente, para a obra aparecer */
-      className={`${barra ? "pointer-events-auto" : "pointer-events-none"} opacity-[0.15] transition-opacity duration-200 group-hover:opacity-100 group-focus-within:opacity-100 absolute w-max max-w-[400px] rounded-lg border px-3 pb-2 pt-1.5 text-[#2b2520] shadow-[0_8px_28px_rgba(0,0,0,0.22)] backdrop-blur-[3px]`}
-      style={{ borderColor: cor, background: `color-mix(in srgb, ${cor} 20%, rgba(255,251,243,0.88))` /* a cor do número e do fio, em tom claro */ }}
+    <div ref={caixa} data-quadro-numero /* só aparece com o mouse no número (ou no quadro) ou escrevendo; senão fica escondido, para a obra aparecer */
+      className={`${barra ? "pointer-events-auto opacity-100" : "pointer-events-none opacity-0"} transition-opacity duration-150 absolute w-max max-w-[400px] rounded-lg border px-3 pb-2 pt-1.5 text-[#2b2520] shadow-[0_8px_28px_rgba(0,0,0,0.22)]`}
+      style={{ borderColor: cor, background: `color-mix(in srgb, ${cor} 20%, #fffbf3)` /* a cor do número e do fio, em tom claro */ }}
       onFocus={abrir} onPointerDown={(e) => e.stopPropagation()} onWheel={(e) => e.stopPropagation()}>
       <div className="mb-0.5 flex items-center gap-1.5 font-display text-[11px] italic tracking-wide text-[#5d544b]">
         <span className="inline-block h-2 w-2 rounded-full" style={{ background: cor }} />nº {n}
@@ -116,9 +116,9 @@ export function QuadroDoNumero({ n, cor, texto, tam, onSalvar, onTam, onTirar, o
           ))}
           <button title="Borracha: tira o marca-texto das palavras selecionadas" onMouseDown={(e) => { e.preventDefault(); marcar(null, "borracha"); }} aria-pressed={emUso === "borracha"} className={`rounded p-px hover:text-[#2b2520] ${emUso === "borracha" ? "bg-[#2b2520] text-white hover:text-white" : "text-[#7a6f64]"}`}><Eraser size={11} /></button>
           {onTirar && <button title="Tirar este número" onMouseDown={(e) => e.preventDefault()} onClick={onTirar} className="text-[#7a6f64] hover:text-[#a33]"><Trash2 size={11} /></button>}
-        {onContornar && <button title="Contornar a parte da obra que este número explica" onMouseDown={(e) => e.preventDefault()} onClick={onContornar}
-          className="ml-1 flex items-center gap-1 rounded px-1 font-sans not-italic text-[#7a6f64] hover:bg-black/5 hover:text-[#2b2520]"><Lasso size={12} />contornar</button>}
-        {onTirarContorno && <button title="Tirar o contorno" onMouseDown={(e) => e.preventDefault()} onClick={onTirarContorno} className="text-[#7a6f64] hover:text-[#a33]"><X size={12} /></button>}
+        {onContornar && <button title={contornos ? "Contornar mais uma parte da obra para este número" : "Contornar a parte da obra que este número explica"} onMouseDown={(e) => e.preventDefault()} onClick={onContornar}
+          className="ml-1 flex items-center gap-1 whitespace-nowrap rounded px-1 font-sans not-italic text-[#7a6f64] hover:bg-black/5 hover:text-[#2b2520]"><Lasso size={12} />{contornos ? "+ contorno" : "contornar"}</button>}
+        {onTirarContorno && <button title={contornos > 1 ? "Tirar o último contorno" : "Tirar o contorno"} onMouseDown={(e) => e.preventDefault()} onClick={onTirarContorno} className="text-[#7a6f64] hover:text-[#a33]"><X size={12} /></button>}
         </div>
       </div>}
     </div>

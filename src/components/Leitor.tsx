@@ -15,7 +15,7 @@ import { GaleriaViva, useCasaDaGaleria, type Casa, type PropsDaGaleria } from ".
 import { SALAS_ADMINISTRATIVO, salaAdministrativo, TITULO_DA_SALA } from "../salasNogueira";
 import { ARVORES_CONSTITUCIONAL, escrevendo, galeriaContinua, mouseNaApostila, salaEmpresarial, temGaleria, type EstiloSala, type ObraNoCorredor } from "./GaleriaPorDentro";
 import type { NumeroNaObra } from "./ObraEm3D";
-import { CHAVE_ADESIVOS, CHAVE_MAPAS, CHAVE_FIOS, CHAVE_TITULOS, limparTextoNumero, caminhoDoFio, chaveObra, corDaObra, proximoNumero, comPontos, comTrechos, pontosDoNumero, semItem, trechosDoNumero, trocar, type FioObra, type FiosPorObra, cabecalho, cartoesDasObras, pavilhoesDaAula, type NumeroObra, type PavilhaoNaApostila } from "../obrasApostila";
+import { CHAVE_ADESIVOS, CHAVE_MAPAS, CHAVE_FIOS, CHAVE_TITULOS, limparTextoNumero, tomDoNumero, caminhoDoFio, chaveObra, corDaObra, proximoNumero, comPontos, comTrechos, pontosDoNumero, semItem, trechosDoNumero, trocar, type FioObra, type FiosPorObra, cabecalho, cartoesDasObras, pavilhoesDaAula, type NumeroObra, type PavilhaoNaApostila } from "../obrasApostila";
 import type { MapaMental, MapasPorSala } from "../mapaMental";
 import type { Adesivo, AdesivosPorObra } from "../adesivos";
 import { citacao, partesDaNota, textoSimples, type Citacao } from "../citacao";
@@ -262,7 +262,7 @@ function LeitorPdf({ casa, vade, arquivo, titulo, carregar, paginaInicial, paine
     const t = { arquivo: arquivo.arquivo, pagina: afixando.pagina, x: afixando.x, y: afixando.y };
     noNumero(chave, n, (v) => comTrechos(v, [...trechosDoNumero(v), t])); setAfixando(null);
   };
-  const mudarNumero = (chave: string, n: number, muda: { texto?: string; tam?: number; contorno?: [number, number, number][] }) =>
+  const mudarNumero = (chave: string, n: number, muda: { texto?: string; tam?: number; contorno?: [number, number, number][]; contornos?: [number, number, number][][] }) =>
     mudarFios((f) => ({ ...f, [chave]: (f[chave] ?? []).map((x) => (x.n === n ? { ...x, ...muda, ...(muda.texto !== undefined ? { texto: limparTextoNumero(muda.texto) } : {}) } : x)) }));
   const modoNumero = useRef(false); modoNumero.current = ferramenta.tipo === "numero";
   const conteudo = useRef<HTMLDivElement>(null);
@@ -770,7 +770,7 @@ function Pagina({ doc, numero, escala, raiz, onVisivel, marcas, ferramenta, onMa
               if (andou) { const p = pos(ev); onMoverFio(ch, f.n, f.i, p.x, p.y); } else if (ferramenta.tipo === "numero") onEscolherNumero(ch, f.n, f.x, f.y); else if (ferramenta.tipo === "apagar") void pedirParaTirar(ch, f.n, f.varios ? f.i : null); };
             bt.addEventListener("pointermove", mexe); bt.addEventListener("pointerup", solta); }}
           className={`absolute z-20 grid h-[16px] w-[16px] -translate-x-1/2 -translate-y-1/2 cursor-grab touch-none place-items-center rounded-full border border-white text-[9.5px] font-bold text-white shadow active:cursor-grabbing ${numeroEscolhido?.chave === ch && numeroEscolhido.n === f.n ? "ring-2 ring-[#2b2520] ring-offset-1" : ""}`}
-          style={{ left: `${f.x * 100}%`, top: `${f.y * 100}%`, background: corDaObra(ch) }}>{f.n}</button>
+          style={{ left: `${f.x * 100}%`, top: `${f.y * 100}%`, background: tomDoNumero(corDaObra(ch), f.n) }}>{f.n}</button>
       )))}
       {pontoNumero && !numeroEscolhido && (
         <span className="pointer-events-none absolute z-20 h-[16px] w-[16px] -translate-x-1/2 -translate-y-1/2 animate-pulse rounded-full border-2 border-white bg-ink shadow"
@@ -927,7 +927,7 @@ function SeletorApostila({ atual, citar, onEscolher, onFechar }: {
 }
 
 /** Um fio de cada ponto da obra a cada trecho desta apostila. */
-const fiosNaTela = (fios: FiosPorObra, arquivo: string) => Object.entries(fios).flatMap(([ch, l]) => l.flatMap((f) => trechosDoNumero(f).flatMap((t, j) => (t.arquivo !== arquivo ? [] : pontosDoNumero(f).map((_, i) => ({ id: `${ch}|${f.n}|${i}|${j}`, num: `${ch}|${f.n}|${i}`, alvo: `${ch}|${f.n}|${j}`, cor: corDaObra(ch) }))))));
+const fiosNaTela = (fios: FiosPorObra, arquivo: string) => Object.entries(fios).flatMap(([ch, l]) => l.flatMap((f) => trechosDoNumero(f).flatMap((t, j) => (t.arquivo !== arquivo ? [] : pontosDoNumero(f).map((_, i) => ({ id: `${ch}|${f.n}|${i}|${j}`, num: `${ch}|${f.n}|${i}`, alvo: `${ch}|${f.n}|${j}`, cor: tomDoNumero(corDaObra(ch), f.n) }))))));
 /** Fios finos e curvos: de cada número na obra (margem) ao trecho da apostila. Redesenha a cada quadro (rolagem, giro da obra). */
 function Fios({ raiz, fios, arquivo }: { raiz: React.RefObject<HTMLDivElement | null>; fios: FiosPorObra; arquivo: string }) {
   const svg = useRef<SVGSVGElement>(null);
@@ -960,7 +960,7 @@ function Fios({ raiz, fios, arquivo }: { raiz: React.RefObject<HTMLDivElement | 
   const lista = fiosNaTela(fios, arquivo);
   return (
     <svg ref={svg} className="pointer-events-none absolute inset-0 z-30 h-full w-full overflow-visible">
-      {foco && <style>{["num", "alvo"].map((x) => `[data-fio-${x}]:not([data-fio-${x}^=${JSON.stringify(foco)}])`).join() + "{opacity:.25}"}</style>}
+      {foco && <style>{["num", "alvo"].map((x) => `[data-fio-${x}]:not([data-fio-${x}^=${JSON.stringify(foco)}])`).join() + `{opacity:.25}[data-fio-num]:not([data-fio-num^=${JSON.stringify(foco)}])~[data-quadro-numero]{opacity:0}[data-fio-num^=${JSON.stringify(foco)}]~[data-quadro-numero]{opacity:1}` /* a caixa: só a deste número */}</style>}
       {lista.map((f) => { const dele = !!foco && f.id.startsWith(foco); return <path key={f.id} data-id={f.id} fill="none" stroke={f.cor} strokeWidth={dele ? 2.8 : 1.3} strokeOpacity={dele ? 1 : foco ? 0.12 : 0.85} strokeLinecap="round" />; })}
     </svg>
   );

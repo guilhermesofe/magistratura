@@ -1,5 +1,7 @@
 # Passagem — Galerias (21/12, tarde)
 
+- **Números (23/12):** tom por número (`tomDoNumero`), vários contornos (`contorno` + `contornos`, ver `contornosDe`; dados antigos valem) e fim do `!---->` (comentários HTML do texto colado; `limparTextoNumero` conserta também o que já estava salvo). Quadros escondidos: só aparece o do número sob o mouse.
+
 - **Coisas sumiam sem perguntar (23/12):** o `tauri-plugin-dialog` troca `window.confirm` por uma versão assíncrona, e o app não dá permissão para ela aparecer: todo `if (confirm(…))` valia "sim". Agora é `src/perguntar.ts` (`perguntar`, `avisar`); `perguntar.test.ts` impede a volta. Clique em número não tira mais.
 
 - **O Contrato de Casamento, Hogarth (23/12):** `galerias/empresarial-2-casamento#400` (imagem do usuário com a luz aberta: 8–158 → 0–250, `scripts/quadro-glb.py`, 3,3 m, meio a 2,2 m do chão), Empresarial Intensivo II aula 1, parede da direita. Cartão em "Sociedade de pessoas e sociedade de capital" (escolha minha; muda em `obras-apostila.json`). `NA_PAREDE` agora guarda também o lado.

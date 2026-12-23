@@ -80,3 +80,17 @@ describe("um número, vários pontos da obra e vários trechos da apostila", () 
   });
   it("número antigo continua igual e nunca fica sem ponto ou sem trecho", () => { expect(comPontos(f, pontosDoNumero(f))).toEqual(f); expect(comTrechos(f, trechosDoNumero(f))).toEqual(f); expect(comPontos(f, [])).toBe(f); expect(comTrechos(f, [])).toBe(f); });
 });
+
+import { tomDoNumero } from "./obrasApostila";
+describe("tom de cada número (regra do usuário, 23/12)", () => {
+  const rgb = (c: string) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16)), matiz = (c: string) => { const [r, g, b] = rgb(c), m = Math.max(r, g, b), d = m - Math.min(r, g, b); return 60 * (m === r ? ((g - b) / d + 6) % 6 : m === g ? (b - r) / d + 2 : (r - g) / d + 4); };
+  const lum = (c: string) => { const [r, g, b] = rgb(c).map((v) => v / 255).map((v) => (v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4)); return 0.2126 * r + 0.7152 * g + 0.0722 * b; };
+  it("mesma cor da obra, tons diferentes entre vizinhos, e o número branco continua legível", () => {
+    for (let o = 1; o <= 12; o++) { const cor = corDaObra(`g#${o}00`), tons = Array.from({ length: 14 }, (_, i) => tomDoNumero(cor, i + 1)); expect(tons[0]).toBe(cor); expect(new Set(tons.slice(0, 6)).size).toBe(6);
+      tons.forEach((t, i) => { const dm = Math.abs(matiz(t) - matiz(cor)); expect(Math.min(dm, 360 - dm), `${cor} ${t}`).toBeLessThan(4); expect(1.05 / (lum(t) + 0.05), `${cor} ${t}`).toBeGreaterThan(Math.min(2.8, 1.05 / (lum(cor) + 0.05) - 0.01));
+        if (i) expect(Math.hypot(...rgb(t).map((v, k) => v - rgb(tons[i - 1])[k])), `${cor} ${i} ${t}`).toBeGreaterThan(14); }); }
+  });
+});
+it("texto colado do navegador: as marcas invisíveis não viram !---->, e o que já ficou salvo é limpo", () => {
+  expect(limparTextoNumero("Bens<!----> Móveis<!--StartFragment-->: ok<!---->")).toBe("Bens Móveis: ok"); expect(limparTextoNumero("excluído" + "!----&gt;".repeat(40) + ".")).toBe("excluído."); expect(limparTextoNumero("<style>p{color:red}</style>a &gt; b! -- c")).toBe("a &gt; b! -- c");
+});

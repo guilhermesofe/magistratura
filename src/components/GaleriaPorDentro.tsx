@@ -2,6 +2,7 @@
 // Visual da imagem de referência (sala cinza clara, spots no teto, piso claro com reflexo); anda-se nela em 1ª pessoa.
 // Regras (public/galerias/REGRAS.md): obras voltadas para a linha do meio; nas quinas, para o centro da sala;
 // peças planas rentes à parede; peças pequenas em vitrine; nada voando.
+import { tomDoNumero } from "../obrasApostila";
 import { perguntar } from "../perguntar";
 import { useEffect, useRef, useState } from "react";
 import * as THREE from "three";
@@ -13,7 +14,7 @@ import { bolinhas, carregar, ObraTelaCheia, pecasDaObra, type NumeroNaObra } fro
 import { QuadroDoNumero } from "./QuadroDoNumero";
 import { arrumarQuadros } from "../lugarDosQuadros";
 import { Destaque } from "./Destaque";
-import { pintarDestaque } from "../contorno";
+import { contornosDe, pintarDestaque } from "../contorno";
 import { Braces, MessageCircle, Network } from "lucide-react";
 import { adesivosDoMapa, ESCALA_INICIAL, fontesDoMapa, ideiaEm, naAlca, noTexto, medirNaTela, setaEm, novoId, novaChave, novaPlaca, ehPlaca, novaIdeia, vazio, type Caixa, type MapaMental, type MapasPorSala } from "../mapaMental";
 import { acharParede, descartarSeta, figurasDoMapa, setaEntreMapas, frenteDe, PapelDoMapa, type Lugar } from "../mapaNaParede";
@@ -100,7 +101,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
   afixar?: boolean; onAfixar?: (chave: string, p: [number, number, number]) => void; /** no modo "número", clicou num número que já existe: liga nele */ onAfixarNoNumero?: (chave: string, n: number) => void;
   /** tira só um dos pontos de um número */ onTirarPonto?: (chave: string, n: number, i: number) => void;
   /** texto (com marca-texto) e tamanho da letra do quadro do número */
-  onMudarNumero?: (chave: string, n: number, muda: { texto?: string; tam?: number; contorno?: [number, number, number][] }) => void; onTirarNumero?: (chave: string, n: number) => void;
+  onMudarNumero?: (chave: string, n: number, muda: { texto?: string; tam?: number; contorno?: [number, number, number][]; contornos?: [number, number, number][][] }) => void; onTirarNumero?: (chave: string, n: number) => void;
   onMoverNumero?: (chave: string, n: number, p: [number, number, number], i: number) => void;
   /** número recém-criado ("chave|n"): o quadro dele já abre pronto para escrever */
   focar?: string | null;
@@ -135,7 +136,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
   // números presos nas obras: cada um com o seu quadro ao lado (posição atualizada a cada quadro do desenho)
   const numeros = [...new Map(lista.current.flatMap((sa) => sa.obras.flatMap((o) => bolinhas(o.numeros).map((nn) => {
     const dono = `${o.chave}|${nn.n}`, id = nn.i ? `${dono}|${nn.i}` : dono;
-    return [id, { id, dono, i: nn.i, muitos: nn.muitos, mais: nn.i ? undefined : nn.mais, chave: o.chave, n: nn.n, p: nn.p, contorno: nn.contorno, texto: nn.texto ?? "", tam: nn.tam ?? 14.5, cor: o.cor }] as const;
+    return [id, { id, dono, i: nn.i, muitos: nn.muitos, mais: nn.i ? undefined : nn.mais, chave: o.chave, n: nn.n, p: nn.p, contornos: contornosDe(nn), texto: nn.texto ?? "", tam: nn.tam ?? 14.5, cor: tomDoNumero(o.cor, nn.n) }] as const;
   })))).values()];
   const nums = useRef(numeros); nums.current = numeros;
   const rotulos = useRef(new Map<string, HTMLDivElement>());
@@ -1397,7 +1398,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       cam.updateMatrixWorld();
       const w = el.clientWidth, hh = el.clientHeight;
       const na = nums.current.find((x) => x.id === ativo.current), da = na && rotulos.current.get(na.id);
-      pintarDestaque(svg.current, da?.style.display === "block" ? na?.contorno : undefined, (na && grupos.get(na.chave)?.grupo) ?? null, cam, w, hh, na?.cor ?? "#fff");
+      pintarDestaque(svg.current, da?.style.display === "block" && na ? na.contornos : [], (na && grupos.get(na.chave)?.grupo) ?? null, cam, w, hh, na?.cor ?? "#fff");
       const quadros: { c: HTMLElement; x: number; y: number }[] = [];
       for (const nn of nums.current) {
         const d = rotulos.current.get(nn.id); if (!d) continue;
@@ -1448,7 +1449,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
           onSalvar={(m) => { if (mapaAberto.novo && vazio(m.raiz) && !mapas?.[mapaAberto.sala]?.some((x) => x.id === m.id)) return; onMapa?.(mapaAberto.sala, m.id, m); }}
           onFechar={() => setMapaAberto(null)} onApagar={() => { onMapa?.(mapaAberto.sala, mapaAberto.mapa.id, null); setMapaAberto(null); }}
           onMover={(m) => { setMapaAberto(null); setMarcando(vazio(m.raiz) && !ehPlaca(m.raiz) ? "novo" : m); }} />}
-        <Destaque ref={svg} />
+        <Destaque id="furo-galeria" ref={svg} />
         <div className="pointer-events-none absolute inset-0 z-20 overflow-hidden">
           {numeros.map((nn) => (
             <div key={nn.id} ref={(d) => { if (d) rotulos.current.set(nn.id, d); else rotulos.current.delete(nn.id); }} className="group absolute left-0 top-0 hover:z-30 focus-within:z-30" style={{ display: "none" }}

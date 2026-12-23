@@ -39,7 +39,7 @@ export function cartoesDasObras(numeros: NumeroObra[], pav: PavilhaoNaApostila):
 export const cabecalho = (texto: string) => texto.split("\n")[0];
 
 /** Número posto na obra (ponto 3D na peça) ligado por um fio a um trecho da apostila. */
-export interface FioObra { n: number; p: [number, number, number]; arquivo: string; pagina: number; x: number; y: number; texto?: string; tam?: number; contorno?: [number, number, number][];
+export interface FioObra { n: number; p: [number, number, number]; arquivo: string; pagina: number; x: number; y: number; texto?: string; tam?: number; contorno?: [number, number, number][]; /** outros contornos do mesmo número */ contornos?: [number, number, number][][];
   /** outros pontos da obra com este mesmo número */ mais?: P3[]; /** outros trechos da apostila (desta ou de outra aula) ligados a ele */ ligas?: Trecho[] }
 type P3 = [number, number, number];
 export interface Trecho { arquivo: string; pagina: number; x: number; y: number }
@@ -61,7 +61,7 @@ export const CHAVE_ADESIVOS = "obra.adesivos";
 export const chaveObra = (galeria: string, obra: string) => `${galeria}#${obra}`;
 
 const CORES_FIO = ["#c0392b", "#2e86c1", "#27ae60", "#8e44ad", "#d35400", "#16a085", "#b7950b", "#c2185b", "#1f3a93", "#6d4c41", "#00838f", "#7cb342"];
-/** Cada obra tem a SUA cor (todos os números dela iguais) e obras diferentes têm cores diferentes: a cor vem do número
+/** Cada obra tem a SUA cor (os números dela variam só no tom: tomDoNumero) e obras diferentes têm cores diferentes: a cor vem do número
  *  da obra na galeria (100, 200, …: uma centena por obra), deslocada pela galeria. */
 export function corDaObra(chave: string) {
   const [gal, obra = ""] = chave.split("#");
@@ -70,6 +70,17 @@ export function corDaObra(chave: string) {
   const n = Number(obra);
   if (!Number.isFinite(n)) { for (const c of obra) h = (h * 31 + c.charCodeAt(0)) >>> 0; return CORES_FIO[h % CORES_FIO.length]; }
   return CORES_FIO[(h + Math.round(n / 100)) % CORES_FIO.length];
+}
+const claridade = (c: number[]) => { const [r, g, b] = c.map((v) => (v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4)); return 0.2126 * r + 0.7152 * g + 0.0722 * b; };
+/** O tom de cada número: a MESMA cor da obra (matiz e saturação iguais), um pouco mais clara ou mais escura; números seguidos ficam bem distintos.
+ *  O 1 é a própria cor da obra. Nunca tão claro que o número branco suma. */
+export function tomDoNumero(cor: string, n: number) {
+  const m = /^#([0-9a-f]{6})$/i.exec(cor), passo = ((((n - 1) % 6) + 6) % 6); if (!m || !passo) return cor;
+  const rgb = [0, 2, 4].map((i) => parseInt(m[1].slice(i, i + 2), 16) / 255), mx = Math.max(...rgb), mn = Math.min(...rgb), L = (mx + mn) / 2, d = mx - mn, s = d ? d / (1 - Math.abs(2 * L - 1)) : 0;
+  const h = !d ? 0 : mx === rgb[0] ? ((rgb[1] - rgb[2]) / d + 6) % 6 : mx === rgb[1] ? (rgb[2] - rgb[0]) / d + 2 : (rgb[0] - rgb[1]) / d + 4;
+  const com = (l: number) => [0, 8, 4].map((k) => { const q = (k + h * 2) % 12; return l - s * Math.min(l, 1 - l) * Math.max(-1, Math.min(q - 3, 9 - q, 1)); });
+  let alto = 0.66; while (alto > L && 1.05 / (claridade(com(alto)) + 0.05) < 2.9) alto -= 0.01; const baixo = Math.max(0.15, Math.min(L, alto) - 0.17);
+  let l = baixo + (alto - baixo) * (L > (alto + baixo) / 2 ? [0, 0, 1, 0.25, 0.72, 0.12] : [0, 1, 0, 0.72, 0.25, 0.88])[passo]; if (Math.abs(l - L) < 0.02) l = L - 0.05; /* nunca igual ao nº 1 */ return `#${com(l).map((v) => Math.round(Math.min(1, Math.max(0, v)) * 255).toString(16).padStart(2, "0")).join("")}`;
 }
 export const proximoNumero = (l: FioObra[] = []) => l.reduce((m, f) => Math.max(m, f.n), 0) + 1;
 
@@ -105,6 +116,8 @@ export function corDaMarca(css: string): string | null {
 export function limparTextoNumero(html: string): string {
   const out: string[] = [], pilha: boolean[] = [];
   const VAZIAS = new Set(["br", "img", "hr", "input", "meta", "link", "wbr"]);
+  // texto colado do navegador ou do Word traz comentários invisíveis (<!---->) e estilos: fora. O resto deles que já ficou salvo no texto ("!---->") também sai
+  html = html.replace(/<!--[\s\S]*?-->|<style[\s\S]*?<\/style>/gi, "").replace(/!--[A-Za-z]*--(?:&gt;|>)/g, "");
   const re = /<(\/?)([a-zA-Z][a-zA-Z0-9]*)([^>]*)>|([^<]+)/g;
   let m: RegExpExecArray | null;
   while ((m = re.exec(html))) {

@@ -33,13 +33,19 @@ export function prenderNaObra(pts: P2[], w: number, h: number, cam: THREE.Perspe
   for (const p of pts) { ray.setFromCamera(ndc(p), cam); const q = ray.ray.intersectPlane(plano, new THREE.Vector3()); if (!q) return null; q.applyMatrix4(inv); out.push([+q.x.toFixed(4), +q.y.toFixed(4), +q.z.toFixed(4)]); }
   return out;
 }
+/** Todos os contornos de um número: o primeiro (como sempre foi salvo) e os outros. */
+export const contornosDe = (x?: { contorno?: P3[]; contornos?: P3[][] }): P3[][] => (x ? [x.contorno, ...(x.contornos ?? [])].filter((c): c is P3[] => !!c?.length) : []);
+/** Lista de contornos → como se guarda. */
+export const guardarContornos = (l: P3[][]): { contorno?: P3[]; contornos?: P3[][] } => ({ contorno: l[0], contornos: l.length > 1 ? l.slice(1) : undefined });
+/** Sentido do desenho (sinal da área): todos no mesmo sentido, para dois contornos que se cruzam somarem. */
+const area = (p: P2[]) => p.reduce((s, a, i) => { const b = p[(i + 1) % p.length]; return s + a[0] * b[1] - b[0] * a[1]; }, 0);
 const v = new THREE.Vector3();
-/** Destaque: escurece o resto e deixa clara a parte contornada, com uma linha na cor da obra. Sem contorno: some. */
-export function pintarDestaque(svg: SVGSVGElement | null, contorno: P3[] | undefined, obra: THREE.Object3D | null, cam: THREE.Camera, w: number, h: number, cor: string) {
+/** Destaque: escurece o resto e deixa clara a parte contornada, com uma linha na cor da obra. Vários contornos: todos claros juntos. Sem contorno: some. */
+export function pintarDestaque(svg: SVGSVGElement | null, contornos: P3[][], obra: THREE.Object3D | null, cam: THREE.Camera, w: number, h: number, cor: string) {
   if (!svg) return;
   let d = "";
-  if (contorno?.length && obra) { const p: P2[] = []; for (const c of contorno) { v.set(...c); obra.localToWorld(v); v.project(cam); if (v.z >= 1) { p.length = 0; break; } p.push([(v.x * 0.5 + 0.5) * w, (-v.y * 0.5 + 0.5) * h]); } if (p.length) d = caminhoFechado(p); }
+  if (obra) for (const contorno of contornos) { const p: P2[] = []; for (const c of contorno) { v.set(...c); obra.localToWorld(v); v.project(cam); if (v.z >= 1) { p.length = 0; break; } p.push([(v.x * 0.5 + 0.5) * w, (-v.y * 0.5 + 0.5) * h]); } if (p.length) d += caminhoFechado(area(p) < 0 ? p.reverse() : p); }
   svg.style.opacity = d ? "1" : "0"; if (!d) return;
-  const [fundo, linha] = svg.children as unknown as SVGPathElement[];
-  fundo.setAttribute("d", `M 0 0 H ${w} V ${h} H 0 Z ${d}`); linha.setAttribute("d", d); linha.setAttribute("stroke", cor);
+  const furo = svg.querySelector("mask path")!, linha = svg.querySelector("[data-linha]")!;
+  if (linha.getAttribute("d") !== d) { furo.setAttribute("d", d); linha.setAttribute("d", d); } linha.setAttribute("stroke", cor);
 }
