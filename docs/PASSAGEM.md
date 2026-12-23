@@ -1,6 +1,6 @@
 # Passagem — Galerias (21/12, tarde)
 
-- **Números (23/12):** tom por número (`tomDoNumero`), vários contornos (`contorno` + `contornos`, ver `contornosDe`; dados antigos valem) e fim do `!---->` (comentários HTML do texto colado; `limparTextoNumero` conserta também o que já estava salvo). Quadros escondidos: só aparece o do número sob o mouse.
+- **Números (23/12):** tom por número (`tomDoNumero`), vários contornos (`contorno` + `contornos`, ver `contornosDe`; dados antigos valem) e fim do `!---->` (comentários HTML do texto colado; `limparTextoNumero` conserta também o que já estava salvo). Quadros escondidos: só aparece o do número sob o mouse. O contorno acende também pelo número da apostila (`data-foco` na raiz do Leitor); na obra em cena os outros números se apagam.
 
 - **Coisas sumiam sem perguntar (23/12):** o `tauri-plugin-dialog` troca `window.confirm` por uma versão assíncrona, e o app não dá permissão para ela aparecer: todo `if (confirm(…))` valia "sim". Agora é `src/perguntar.ts` (`perguntar`, `avisar`); `perguntar.test.ts` impede a volta. Clique em número não tira mais.
 

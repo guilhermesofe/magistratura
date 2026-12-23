@@ -168,6 +168,7 @@ function Cena({ galeria, obra, style, onAmpliar, grande, numeros: numeros0 = [],
         if (!obraGrupo) { d.style.display = "none"; return; }
         v.set(...nn.p); obraGrupo.localToWorld(v); v.project(cam);
         d.style.display = v.z < 1 ? "block" : "none";
+        d.style.opacity = grande && ativo.current !== null && nn.n !== ativo.current ? "0.25" : ""; // mouse num número: ele (e o contorno dele) evidente, os outros apagados
         const x = (v.x * 0.5 + 0.5) * w, y = (-v.y * 0.5 + 0.5) * hh;
         d.style.transform = `translate(${x}px, ${y}px)`;
         const c = d.lastElementChild as HTMLElement | null;

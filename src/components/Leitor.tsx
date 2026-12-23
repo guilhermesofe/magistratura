@@ -939,6 +939,7 @@ function Fios({ raiz, fios, arquivo }: { raiz: React.RefObject<HTMLDivElement | 
     r.addEventListener("pointerover", ve); r.addEventListener("pointerleave", sai);
     return () => { r.removeEventListener("pointerover", ve); r.removeEventListener("pointerleave", sai); };
   }, [raiz]);
+  useEffect(() => { const r = raiz.current; if (!r) return; if (foco) r.dataset.foco = foco.slice(0, -1); else delete r.dataset.foco; }, [foco, raiz]); // a galeria acende o contorno deste número
   useEffect(() => {
     let q = 0;
     const lista = fiosNaTela(fios, arquivo);

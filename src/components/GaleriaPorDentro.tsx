@@ -1397,7 +1397,8 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       // números presos nas obras (só os da sala onde você está e perto): o número no ponto da peça, o quadro ao lado
       cam.updateMatrixWorld();
       const w = el.clientWidth, hh = el.clientHeight;
-      const na = nums.current.find((x) => x.id === ativo.current), da = na && rotulos.current.get(na.id);
+      const foco = ativo.current ?? el.closest<HTMLElement>("[data-foco]")?.dataset.foco; // mouse no número da obra, ou no mesmo número da apostila (Fios, no Leitor)
+      const na = nums.current.find((x) => x.id === foco), da = na && rotulos.current.get(na.id);
       pintarDestaque(svg.current, da?.style.display === "block" && na ? na.contornos : [], (na && grupos.get(na.chave)?.grupo) ?? null, cam, w, hh, na?.cor ?? "#fff");
       const quadros: { c: HTMLElement; x: number; y: number }[] = [];
       for (const nn of nums.current) {
