@@ -1,5 +1,7 @@
 # Passagem — Galerias (21/12, tarde)
 
+- **Ponta da seta (23/12):** em `setaEntreMapas`, seta para quadro usa o mesmo desenho plano da parede (`porCima` e `alcancar` em `mapaNaParede.ts`; teste `setaNaObra.test.ts`). O cone ficou só para obra solta, outra parede e chão.
+
 - **Selecionar x mover o balão (23/12):** `noTexto` (`mapaMental.ts`) decide; `letras` e `verCursor` em `GaleriaPorDentro.tsx`.
 
 - **Cor das setas (23/12):** galeria (`pintarSeta` em `EditorDoMapa.tsx`, campo `cor` da seta) e apostila (`pintarSeta` em `Leitor.tsx`, `mudarCorDaMarcacao` em `db.ts`). Sem migration.

@@ -190,6 +190,17 @@ export class PapelDoMapa {
     const p = this.sala.worldToLocal(pontoDaTrilha(this.trilha, s, y, new THREE.Vector3(), 0)), n = this.trilha.pts[q].n.clone().transformDirection(this.sala.matrixWorld.clone().invert()), r = (v: THREE.Vector3) => v.toArray().map((x) => +x.toFixed(4)) as [number, number, number]; return { p: r(p), n: r(n), m: this.metros }; }
   /** o que está a esta distância da parede (m), na altura y, fica atrás do mapa */
   tampaAte(y: number) { return !this.solto ? 0.05 : y < this.trilha.p.y - this.trilha.y + 0.02 || y > this.trilha.p.y - this.trilha.y + this.trilha.alto + 0.1 ? Infinity : PERTO; }
+  /** A seta também passa por cima de quadro e moldura (só a profundidade muda; o lugar é o mesmo), para quem está nesta sala. */
+  porCima(m: THREE.Mesh<THREE.BufferGeometry, THREE.MeshBasicMaterial>) {
+    const u = { value: 0 }; m.material.onBeforeCompile = (s) => { s.uniforms.uFrente = u; s.vertexShader = "uniform float uFrente;\n" + s.vertexShader.replace("#include <project_vertex>", `#include <project_vertex>\nif (uFrente > 0.5) { float l = length(mvPosition.xyz); vec4 q = projectionMatrix * vec4(mvPosition.xyz * (1.0 - min(${PERTO.toFixed(2)}, l * 0.5) / l), 1.0); gl_Position.z = q.z / q.w * gl_Position.w; }`); };
+    m.material.customProgramCacheKey = () => "seta"; m.onBeforeRender = (_r, _c, cam) => { const q = this.sala.worldToLocal(v8.setFromMatrixPosition(cam.matrixWorld)); u.value = Math.abs(q.x) < this.alcance + 0.3 && q.z < 0.5 && q.y > 0 ? 1 : 0; };
+  }
+  /** O mapa solto só conhece a parede perto dele: estende até o ponto p (o fim da seta), se for desta parede. */
+  alcancar(p: THREE.Vector3) {
+    if (!this.solto) return; const t = this.trilha, v = p.clone().sub(t.p); if (Math.abs(v.dot(t.n)) > 0.6) return;
+    const s = v.dot(this.noMundo(10, 0).sub(this.noMundo(-10, 0)).setY(0).normalize()), e = t.e, d = t.d; if (Math.abs(s) > 20 || (s > -t.e + 0.2 && s < t.d - 0.2)) return;
+    esticarTrilha(t, this.sala, this.ignora(), Math.max(0, 0.4 - s), Math.max(0, s + 0.4)); if (t.e !== e || t.d !== d) this.obrasNaParede = this.obras().flatMap((o) => retDaObra(t, o, this.alcance) ?? []);
+  }
   get normal() { return this.trilha.n; }
   get folha() { return this.f; }
   descartar() { this.obj.removeFromParent(); this.obj.geometry.dispose(); this.obj.material.map?.dispose(); this.obj.material.dispose(); }
@@ -204,23 +215,24 @@ export function naTrilha(t: Trilha, p: THREE.Vector3, ate = 0.15) {
 }
 /** Um lugar qualquer da sala (no mundo): o ponto e para onde a superfície dele olha. naObra: a seta chega pelo ar, não rente à parede. */
 export interface Lugar { p: THREE.Vector3; n: THREE.Vector3; naObra?: boolean }
-/** Seta de uma ideia a outra de OUTRO mapa da sala, ou a um lugar qualquer (obra, parede, chão…): na mesma parede, corre por ela; numa obra perto, faz um arco curto; longe ou em outra parede, atravessa pelo alto. */
+/** Seta de uma ideia a outra de OUTRO mapa da sala, ou a um lugar qualquer (obra, parede, chão…): na mesma parede, corre por ela; num quadro desta parede, corre deitada sobre ele; numa obra solta perto, faz um arco curto; longe ou em outra parede, atravessa pelo alto. */
 export function setaEntreMapas(sala: THREE.Object3D, A: PapelDoMapa, B: PapelDoMapa | Lugar, s: Seta, escolhida = false, vizinhos: PapelDoMapa[] = B instanceof PapelDoMapa ? [A, B] : [A]): THREE.Group | null {
   const a = A.caixas.find((c) => c.no.id === s.de), q0 = B instanceof PapelDoMapa ? { papel: B, b: B.caixas.find((c) => c.no.id === s.para) } : null, solto = q0 ? null : (B as Lugar), b = q0?.b; if (!a || (q0 && !b)) return null;
-  const u = A.metros, pa = A.noMundo(a.x, a.y), pb = solto ? solto.p : q0!.papel.noMundo(b!.x, b!.y), sa = naTrilha(A.trilha, pa), sb = solto ? (solto.naObra || Math.abs(solto.n.y) > 0.3 ? null : naTrilha(A.trilha, pb, 0.06)) : naTrilha(A.trilha, pb), g = new THREE.Group(), fio: THREE.Vector3[] = [], M = 48, P = 13 * u, corte = 0.7 * P;
-  const malha = (geo: THREE.BufferGeometry, cor: string, ordem: number, op = 1) => { const m = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ color: cor, side: THREE.DoubleSide, toneMapped: false, transparent: true, opacity: op, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -4, polygonOffsetUnits: -4 })); m.renderOrder = ordem; g.add(m); };
+  const u = A.metros, pa = A.noMundo(a.x, a.y), pb = solto ? solto.p : q0!.papel.noMundo(b!.x, b!.y); if ((solto?.n ?? q0!.papel.normal).dot(A.normal) > 0.5) A.alcancar(pb);
+  const sa = naTrilha(A.trilha, pa), sb = solto ? (solto.naObra ? (solto.n.dot(A.normal) > 0.5 ? naTrilha(A.trilha, pb, 0.6) : null) : Math.abs(solto.n.y) > 0.3 ? null : naTrilha(A.trilha, pb, 0.06)) : naTrilha(A.trilha, pb), g = new THREE.Group(), fio: THREE.Vector3[] = [], M = 48, P = 13 * u, corte = 0.7 * P;
+  const malha = (geo: THREE.BufferGeometry, cor: string, ordem: number, op = 1) => { const m = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ color: cor, side: THREE.DoubleSide, toneMapped: false, transparent: true, opacity: op, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -4, polygonOffsetUnits: -4 })); m.renderOrder = ordem; if (sa && sb && (A.solto || solto?.naObra)) A.porCima(m); g.add(m); };
   const cor = s.cor ?? "#2b2520", local = (v: THREE.Vector3) => sala.worldToLocal(v), geoDe = (tri: THREE.Vector3[]) => { const q = new THREE.BufferGeometry(); q.setAttribute("position", new THREE.Float32BufferAttribute(tri.flatMap((v) => local(v.clone()).toArray()), 3)); return q; };
   if (sa && sb) {
     // contorna todos os balões e as obras desta parede, sem passar do teto, do chão nem do canto
     const t = A.trilha, ca = blocoDe({ x: sa.s, y: sa.y, w: a.w * u, h: a.h * u, no: a.no }, u), cb = b ? blocoDe({ x: sb.s, y: sb.y, w: b.w * q0!.papel.metros, h: b.h * q0!.papel.metros, no: b.no }, q0!.papel.metros) : { x: sb.s, y: sb.y, w: u, h: u }, centro = (r: Ret): Bloco => ({ x: (r.x0 + r.x1) / 2, y: (r.y0 + r.y1) / 2, w: r.x1 - r.x0, h: r.y1 - r.y0 });
-    const blocos = [...vizinhos.flatMap((v) => v.retsEm(t, (c) => c !== a && c !== b)), ...A.obrasNaParede.filter((r) => ![ca, cb].some((c) => c.x + c.w / 2 > r.x0 && c.x - c.w / 2 < r.x1 && c.y + c.h / 2 > r.y0 && c.y - c.h / 2 < r.y1)) /* balão por cima da obra: ela não atrapalha */].map(centro), q = curvaEntre(ca, cb, blocos, u, { x0: -t.e, x1: t.d, y0: t.baixo - t.y, y1: t.alto - t.y }), na = (x: number, y: number) => pontoDaTrilha(A.trilha, x, y, new THREE.Vector3(), FORA + 0.006);
+    const blocos = [...vizinhos.flatMap((v) => v.retsEm(t, (c) => c !== a && c !== b)), ...A.obrasNaParede.filter((r) => ![ca, cb].some((c) => c.x + c.w / 2 > r.x0 && c.x - c.w / 2 < r.x1 && c.y + c.h / 2 > r.y0 && c.y - c.h / 2 < r.y1)) /* balão por cima da obra: ela não atrapalha */].map(centro), q = curvaEntre(ca, cb, blocos, u, { x0: -t.e, x1: t.d, y0: t.baixo - t.y, y1: t.alto - t.y }), longe = solto?.naObra ? sb.d + 0.012 : FORA + 0.006, na = (x: number, y: number, f = 1) => pontoDaTrilha(A.trilha, x, y, new THREE.Vector3(), FORA + 0.006 + (longe - FORA - 0.006) * f); // f: do balão (0) à ponta (1), que fica rente à pintura
     const ang = q.ang, ponta = Math.min(P, tamanhoDoFio(q.pts) * 0.6), fino = aparar(q.pts, ponta * 0.7);
     const faixa = (larg: number) => { const tri: THREE.Vector3[] = []; let ant: THREE.Vector3[] | null = null;
-      for (let i = 0; i < fino.length; i++) { const [x, y] = fino[i], o = fino[Math.max(0, i - 1)], f = fino[Math.min(fino.length - 1, i + 1)], dx = f[0] - o[0], dy = f[1] - o[1], d = Math.hypot(dx, dy) || 1, ex = (-dy / d) * larg / 2, ey = (dx / d) * larg / 2, par = [na(x + ex, y + ey), na(x - ex, y - ey)];
+      for (let i = 0; i < fino.length; i++) { const [x, y] = fino[i], o = fino[Math.max(0, i - 1)], f = fino[Math.min(fino.length - 1, i + 1)], dx = f[0] - o[0], dy = f[1] - o[1], d = Math.hypot(dx, dy) || 1, ex = (-dy / d) * larg / 2, ey = (dx / d) * larg / 2, k = i / (fino.length - 1 || 1), par = [na(x + ex, y + ey, k), na(x - ex, y - ey, k)];
         if (ant) tri.push(ant[0], ant[1], par[0], par[0], ant[1], par[1]); ant = par; } return geoDe(tri); };
     if (escolhida) malha(faixa(11 * u), "#b8975e", 3, 0.75); malha(faixa(3 * u), cor, 4);
     malha(geoDe([na(q.x1, q.y1), ...[-0.45, 0.45].map((l) => na(q.x1 - Math.cos(ang + l) * ponta, q.y1 - Math.sin(ang + l) * ponta))]), cor, 4);
-    for (const [x, y] of q.pts) fio.push(na(x, y));
+    q.pts.forEach(([x, y], i) => fio.push(na(x, y, i / (q.pts.length - 1 || 1))));
   } else { // paredes diferentes: sai por cima da ideia, sobe, atravessa perto do teto (nunca na altura do rosto) e desce na outra
     const nb = solto ? solto.n : q0!.papel.normal, chao = !!solto && nb.y > 0.5, fimNa = solto && naTrilha(A.trilha, pb, Infinity), dentroDe = (r: Ret, x: number, y: number) => x > r.x0 && x < r.x1 && y > r.y0 && y < r.y1;
     // outra obra no meio do caminho: vai pelo alto, nunca por cima dela
@@ -231,7 +243,7 @@ export function setaEntreMapas(sala: THREE.Object3D, A: PapelDoMapa, B: PapelDoM
     if (chao) { p0.copy(A.noMundo(a.x, a.y + a.h / 2 + 3)).addScaledVector(A.normal, 0.015); const h = Math.max(0.2, p0.y - p1.y); c1 = p0.clone().addScaledVector(A.normal, 0.05).setY(p0.y - h * 0.75); c2 = p1.clone().setY(p1.y + h * 0.3); } // chão: desce pela parede e só então avança
     else if (perto) { const lado = A.noMundo(a.x + 10, a.y).sub(A.noMundo(a.x - 10, a.y)).normalize(), v = pb.clone().sub(pa), dx = v.dot(lado), dy = v.y, t = Math.min(1, (a.w * u) / 2 / (Math.abs(dx) || 1e-6), (a.h * u) / 2 / (Math.abs(dy) || 1e-6)); // sai da borda do balão que olha para o alvo
       p0.copy(A.noMundo(a.x + (dx * t) / u, a.y - (dy * t) / u)).addScaledVector(A.normal, 0.015); const d = p0.distanceTo(p1), k = Math.hypot(dx, dy) || 1;
-      c1 = p0.clone().addScaledVector(lado, (dx / k) * d * 0.3).addScaledVector(A.normal, Math.max(0.06, d * 0.22)); c1.y += (dy / k) * d * 0.3; c2 = p1.clone().addScaledVector(p0.clone().sub(p1).normalize(), d * 0.25).addScaledVector(nb, Math.max(0.08, d * 0.12)); }
+      c1 = p0.clone().addScaledVector(lado, (dx / k) * d * 0.3).addScaledVector(A.normal, d * 0.2); c1.y += (dy / k) * d * 0.3; c2 = p1.clone().addScaledVector(p0.clone().sub(p1).normalize(), d * 0.32).addScaledVector(nb, d * 0.12); } // chega de lado: de frente, a ponta em pé pareceria uma bola
     // o alto da curva fica em `alto`: cada ponta puxa para cima o tanto que falta (a curva chega a 3/4 do puxão)
     const puxa = (p: THREE.Vector3, n: THREE.Vector3) => p.clone().addScaledVector(n, 0.1).setY(p.y + Math.max(0.15, (alto - (p0.y + p1.y) / 2) / 0.75));
     const curva = new THREE.CubicBezierCurve3(local(p0.clone()), local(perto ? c1 : puxa(p0, A.normal)), local(perto ? c2 : puxa(p1, nb)), local(p1.clone())), fim = 1 - Math.min(0.2, corte / Math.max(0.01, 3 * curva.v2.distanceTo(curva.v3)));
