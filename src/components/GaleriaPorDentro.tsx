@@ -54,8 +54,8 @@ const PORTA_FOLGA = 3; // trecho livre no fim da sala 1, onde fica a porta (só 
 const NO_FUNDO = ["galerias/empresarial-2-fundo#200"];
 const TAM_FUNDO = 0.73; // quadro do fundo em relação à parede cheia (pedido do usuário, 23/12: menor, na mesma proporção e centralizado)
 const doFundo = (o: { galeria: string; obra: string }) => NO_FUNDO.includes(`${o.galeria}#${o.obra}`);
-/** Quadro que o usuário pôs num lugar certo: a parede (1 direita, -1 esquerda) e a distância (m) da entrada da sala até o meio do quadro. */
-const NA_PAREDE: Record<string, { lado: 1 | -1; z: number }> = { "galerias/empresarial-2-frente#300": { lado: 1, z: 12.2 }, "galerias/empresarial-2-casamento#400": { lado: 1, z: 5.6 } };
+/** Quadro que o usuário pôs num lugar certo: a parede (1 direita, -1 esquerda) a distância (m) da entrada da sala até o meio do quadro e a altura (m) do meio dele (sem nada: a dos olhos). */
+const NA_PAREDE: Record<string, { lado: 1 | -1; z: number; y?: number }> = { "galerias/empresarial-2-frente#300": { lado: 1, z: 12.2 }, "galerias/empresarial-2-casamento#400": { lado: 1, z: 5.6, y: 2.2 } };
 const NA_VITRINE = ["galerias/constitucional-1#700", "galerias/constitucional-1#900"];
 
 type Escada = { frente: boolean; fundo: boolean } | null;
@@ -999,7 +999,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
           const f = new THREE.Mesh(new THREE.BoxGeometry(0.05, fh, fw), new THREE.MeshStandardMaterial({ map: tex, roughness: 0.22, metalness: 0.05, emissive: 0xffffff, emissiveMap: tex, emissiveIntensity: 0.12 }));
           f.position.set(lado * (LARG / 2 - 0.025), fh / 2, z); f.receiveShadow = true; sala.add(f);
         }
-        suporte.position.set(x, plana && !pequena ? Math.max(0.3, OLHO - tam.y / 2) : 0, z);
+        suporte.position.set(x, plana && !pequena ? Math.max(0.3, (marcado?.y ?? OLHO) - tam.y / 2) : 0, z);
         let luzForma: { l: { x: number; y: number; z: number }; alvo: THREE.Vector3 } | null = null;
         if (mural) { suporte.position.set(0, 0.1 + sobe, -COMP + tam.x / 2 + 0.03); suporte.rotation.y = -Math.PI / 2; }
         else if (ehNogueira(est)) { // salas de Administrativo: no meio de cada vão da parede, acima do lambri
