@@ -2,16 +2,49 @@
 // há adesivo colado ou o painel abre. Cada adesivo é um plano leve preso à peça: aparece na obra aberta e na galeria, no mesmo lugar.
 import * as THREE from "three";
 import type { P3 } from "./contorno";
+import { listarPreferencias, salvarPreferencia } from "./db";
 
-export interface ItemAdesivo { i: string; n: string; k: string; c: string; b: string; w?: number; h?: number; /** matérias (aba "Matérias") */ m?: string[] }
+export interface ItemAdesivo { i: string; n: string; k: string; c: string; b: string; w?: number; h?: number; /** matérias (aba "Matérias") */ m?: string[]; /** figurinha do usuário: a própria imagem (data:) */ u?: string; /** tirada da coleção (a imagem fica: pode estar colada em algum lugar) */ fora?: 1 }
 /** s: figura; p: ponto na peça; n: para onde olha; t: altura (m); g: giro (radianos). */
 export interface Adesivo { id: string; s: string; p: P3; n: P3; t: number; g: number }
 export type AdesivosPorObra = Record<string, Adesivo[]>;
 
 let banco: Promise<ItemAdesivo[]> | null = null;
-export const bancoDeAdesivos = () => (banco ??= fetch("/adesivos/adesivos.json").then((r) => { if (!r.ok) throw new Error(`banco de adesivos: ${r.status}`); return r.json() as Promise<ItemAdesivo[]>; }).catch((e) => { banco = null; throw e; }));
+const bancoDoApp = () => (banco ??= fetch("/adesivos/adesivos.json").then((r) => { if (!r.ok) throw new Error(`banco de adesivos: ${r.status}`); return r.json() as Promise<ItemAdesivo[]>; }).catch((e) => { banco = null; throw e; }));
+// ——— figurinhas do usuário (importadas do computador): uma preferência por figura, já reduzida; ids em ordem de chegada ———
+export const MINHAS = "Minhas", PREFIXO_MEU = "adesivos.meu.";
+let meus: Promise<ItemAdesivo[]> | null = null;
+export const meusAdesivos = () => (meus ??= listarPreferencias(PREFIXO_MEU).then((l) => l.flatMap((p) => { try { return [JSON.parse(p.valor ?? "") as ItemAdesivo]; } catch { return []; } })).catch((e) => { meus = null; throw e; }));
+/** Todos: as do usuário primeiro (as mais novas na frente). Se o banco falhar, as do app continuam aparecendo. */
+export const bancoDeAdesivos = async () => { const [app, m] = await Promise.all([bancoDoApp(), meusAdesivos().catch(() => [])]); return m.length ? [...[...m].reverse(), ...app] : app; };
+async function guardarMeu(x: ItemAdesivo) { await salvarPreferencia(PREFIXO_MEU + x.i, JSON.stringify(x)); const l = await meusAdesivos().catch(() => [] as ItemAdesivo[]); meus = Promise.resolve([...l.filter((q) => q.i !== x.i), x].sort((a, b) => (a.i < b.i ? -1 : 1))); }
+/** Some da coleção; onde já estiver colada, continua. */
+export const tirarMeu = (x: ItemAdesivo) => guardarMeu({ ...x, fora: 1 });
+export const nomeDoArquivo = (n: string) => n.replace(/\.[^.]+$/, "").replace(/[_-]+/g, " ").replace(/\s+/g, " ").trim() || "Minha figurinha";
+const LADO = 512; // toda figurinha importada vira um quadrado deste tamanho (px): nítido de perto e leve
+/** Tamanho padrão: o desenho inteiro, centralizado, encostando nas bordas do quadrado (imagem pequena cresce, grande diminui; nunca estica nem corta). */
+export function encaixe(w: number, h: number, lado = LADO) { const k = lado / Math.max(w, h), lw = w * k, lh = h * k; return { x: (lado - lw) / 2, y: (lado - lh) / 2, w: lw, h: lh }; }
+/** Parte da imagem que tem desenho (sem as sobras transparentes em volta); null: imagem toda transparente. */
+export function recorteUtil(px: Uint8ClampedArray, w: number, h: number) {
+  let x0 = w, y0 = h, x1 = -1, y1 = -1; for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) if (px[(y * w + x) * 4 + 3] > 8) { if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; y1 = y; }
+  return x1 < 0 ? null : { x: x0, y: y0, w: x1 - x0 + 1, h: y1 - y0 + 1 };
+}
+let ordem = 0;
+/** Importa uma imagem do computador: tira as sobras transparentes, deixa no tamanho padrão e guarda no banco. */
+export async function importarAdesivo(f: File): Promise<ItemAdesivo> {
+  const url = URL.createObjectURL(f);
+  try {
+    const img = new Image(); img.src = url; await img.decode();
+    const nw = img.naturalWidth || LADO, nh = img.naturalHeight || LADO, tela = (w: number, h: number) => { const c = document.createElement("canvas"); c.width = Math.max(1, Math.round(w)); c.height = Math.max(1, Math.round(h)); const x = c.getContext("2d", { willReadFrequently: true })!; x.imageSmoothingQuality = "high"; return [c, x] as const; };
+    const k0 = Math.min(1, 1600 / Math.max(nw, nh)), [a, ax] = tela(nw * k0, nh * k0); ax.drawImage(img, 0, 0, a.width, a.height);
+    const r = recorteUtil(ax.getImageData(0, 0, a.width, a.height).data, a.width, a.height); if (!r) throw new Error("imagem vazia");
+    const q = encaixe(r.w, r.h), [c, cx] = tela(LADO, LADO); cx.drawImage(a, r.x, r.y, r.w, r.h, q.x, q.y, q.w, q.h);
+    const x: ItemAdesivo = { i: `meu-${Date.now().toString(36)}-${(ordem++).toString(36).padStart(3, "0")}`, n: nomeDoArquivo(f.name), k: "minha figurinha", c: MINHAS, b: "", w: c.width, h: c.height, u: c.toDataURL("image/webp", 0.92) };
+    await guardarMeu(x); return x;
+  } finally { URL.revokeObjectURL(url); }
+}
 
-export const figura = (x: ItemAdesivo, alt = 256) => { const w = x.w ?? 32, h = x.h ?? 32;
+export const figura = (x: ItemAdesivo, alt = 256) => { if (x.u) return x.u; const w = x.w ?? 32, h = x.h ?? 32;
   return `data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="${(alt * w) / h}" height="${alt}" viewBox="0 0 ${w} ${h}">${x.b}</svg>`)}`; };
 
 /** Largura ÷ altura do adesivo pronto (com a borda branca). */
@@ -20,7 +53,7 @@ export const propDoAdesivo = (x: ItemAdesivo) => (((x.w ?? 32) / (x.h ?? 32)) * 
 const semAcento = (t: string) => t.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
 /** Busca por nome ou assunto, sem ligar para acento; quem tem a palavra no nome vem primeiro. */
 export function buscarAdesivos(l: ItemAdesivo[], busca: string, categoria: string | null): ItemAdesivo[] {
-  const ps = semAcento(busca).split(/\s+/).filter(Boolean);
+  l = l.filter((x) => !x.fora); const ps = semAcento(busca).split(/\s+/).filter(Boolean);
   if (!ps.length) return categoria ? l.filter((x) => x.c === categoria || x.m?.includes(categoria)).sort((a, b) => +(a.c === "Palavras") - +(b.c === "Palavras")) /* figuras antes das palavras */ : l;
   const nota = (x: ItemAdesivo) => { const n = ` ${semAcento(x.n)}`, k = ` ${semAcento(`${x.k} ${(x.m ?? []).join(" ")}`)}`; let s = 0; for (const p of ps) { if (n.includes(` ${p}`)) s += 2; else if (k.includes(` ${p}`)) s += 1; else return 0; } return s; };
   return l.map((x) => [x, nota(x)] as const).filter(([, s]) => s > 0).sort((a, b) => b[1] - a[1]).map(([x]) => x);
@@ -32,9 +65,9 @@ function textura(s: string) {
   if (!texturas.has(s)) texturas.set(s, (async () => {
     const x = (await bancoDeAdesivos()).find((q) => q.i === s); if (!x) throw new Error(`adesivo desconhecido: ${s}`);
     const img = new Image(); img.src = figura(x, 224); await img.decode();
-    const m = 16, c = document.createElement("canvas"), b = document.createElement("canvas"); c.width = b.width = img.width + 2 * m; c.height = b.height = img.height + 2 * m;
-    const bx = b.getContext("2d")!; bx.drawImage(img, m, m); bx.globalCompositeOperation = "source-in"; bx.fillStyle = "#fff"; bx.fillRect(0, 0, b.width, b.height);
-    const cx = c.getContext("2d")!; for (let k = 0; k < 24; k++) cx.drawImage(b, 10 * Math.cos((k / 12) * Math.PI), 10 * Math.sin((k / 12) * Math.PI)); cx.drawImage(img, m, m);
+    const e = x.u ? 2 : 1 /* a foto do usuário não é desenho: pede mais pontos */, iw = (224 * e * (x.w ?? 32)) / (x.h ?? 32), ih = 224 * e, m = 16 * e, c = document.createElement("canvas"), b = document.createElement("canvas"); c.width = b.width = iw + 2 * m; c.height = b.height = ih + 2 * m;
+    const bx = b.getContext("2d")!; bx.drawImage(img, m, m, iw, ih); bx.globalCompositeOperation = "source-in"; bx.fillStyle = "#fff"; bx.fillRect(0, 0, b.width, b.height);
+    const cx = c.getContext("2d")!; for (let k = 0; k < 24; k++) cx.drawImage(b, 10 * e * Math.cos((k / 12) * Math.PI), 10 * e * Math.sin((k / 12) * Math.PI)); cx.drawImage(img, m, m, iw, ih);
     const tex = new THREE.CanvasTexture(c); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 8;
     return { tex, prop: c.width / c.height };
   })().catch((e) => { texturas.delete(s); throw e; }));

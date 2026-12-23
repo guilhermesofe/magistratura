@@ -67,6 +67,7 @@ for x in itens:
 for t in mt.EMPRESARIAL.split("|"): marca(pid(t), "Empresarial")
 assert not faltam, faltam
 assert len({x["i"] for x in itens}) == len(itens), "adesivo repetido"
+sp = importlib.util.spec_from_file_location("limpeza", "scripts/adesivos-limpeza.py"); lp = importlib.util.module_from_spec(sp); sp.loader.exec_module(lp); lp.limpar(itens)
 json.dump(itens, open("public/adesivos/adesivos.json", "w"), ensure_ascii=False, separators=(",", ":"))
 from collections import Counter
 print(len(itens), Counter(x["c"] for x in itens)); print("sem nome em português:", [x["i"] for x in itens if x["n"] == x["i"].replace("-", " ") and " " in x["n"]][:60])

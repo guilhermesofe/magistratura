@@ -98,6 +98,11 @@ export async function lerPreferencia(chave: string): Promise<string | null> {
   return r[0]?.valor ?? null;
 }
 
+/** Preferências cuja chave começa assim (o prefixo não pode ter % nem _). */
+export async function listarPreferencias(prefixo: string): Promise<{ chave: string; valor: string | null }[]> {
+  return (await db()).select<{ chave: string; valor: string | null }[]>("SELECT chave, valor FROM preferencias WHERE chave LIKE $1 ORDER BY chave", [`${prefixo}%`]);
+}
+
 export async function salvarPreferencia(chave: string, valor: string | null) {
   await (await db()).execute(
     "INSERT INTO preferencias (chave, valor) VALUES ($1, $2) ON CONFLICT(chave) DO UPDATE SET valor = excluded.valor",
