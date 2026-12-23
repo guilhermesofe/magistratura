@@ -1456,12 +1456,12 @@ export interface ProximaAula { id: number; materia: string; materia_id: number; 
  * Próxima aula nova do curso do dia (pref aula.semana): Intensivo II pela ordem das aulas;
  * Complementares pela ordem de importância nos editais (a mesma da agenda), aula por aula.
  */
-export async function proximaAulaNova(curso: string): Promise<ProximaAula | null> {
+export async function proximaAulaNova(curso: string, exceto = 0): Promise<ProximaAula | null> {
   const filtro = curso === "Intensivo II" ? "i.curso = 'Intensivo II'" : "i.curso NOT IN ('Intensivo I', 'Intensivo II')";
-  const linhas = await (await db()).select<ProximaAula[]>(
+  const linhas = (await (await db()).select<ProximaAula[]>(
     `SELECT i.id, m.nome AS materia, i.materia_id, i.curso, i.aula, i.titulo FROM itens i JOIN materias m ON m.id = i.materia_id LEFT JOIN sm2_estado s ON s.item_id = i.id
       WHERE ${filtro} AND i.aula IS NOT NULL AND i.data_zero IS NULL AND COALESCE(s.status, '') <> 'revisao'
-      ORDER BY i.aula, m.nome`);
+      ORDER BY i.aula, m.nome`)).filter((l) => l.id !== exceto);
   if (curso === "Intensivo II") return linhas[0] ?? null;
   const comp = linhas.filter((l) => prioridadeComplementar(l) < 99)
     .sort((a, b) => prioridadeComplementar(a) - prioridadeComplementar(b) || (a.curso ?? "").localeCompare(b.curso ?? "") || a.aula - b.aula);

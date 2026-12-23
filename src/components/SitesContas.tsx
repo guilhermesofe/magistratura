@@ -1,6 +1,6 @@
 import { EditarSessoes } from "./EditarSessoes";
 import { useEffect, useState } from "react";
-import { Check, ExternalLink, KeyRound, Link2, Search } from "lucide-react";
+import { Check, ChevronDown, ExternalLink, KeyRound, Link2, Search } from "lucide-react";
 import { lerPreferencia, salvarLinkMateria, salvarPreferencia, type Materia } from "../db";
 import { SITES, abrirSite, apagarCredencial, enderecoDoSite, salvarCredencial, usuarioSalvo, type IdSite } from "../sites";
 
@@ -16,18 +16,18 @@ export default function SitesContas({ materias, onSalvo, onErro }: {
 }) {
   return (
     <div>
-      <div className="eyebrow"><span className="text-brass">§</span> Sites e contas</div>
-      <h1 className="mt-2 font-display text-[34px] font-normal tracking-tight">G7 Jurídico, Dizer o Direito e Qconcursos</h1>
-      <p className="mb-8 mt-2 max-w-2xl text-[14px] leading-relaxed text-ink-2">
-        Os sites abrem em janelas do próprio Prumo e lembram o login como um navegador. A senha fica no cofre do
-        Windows e só preenche a tela de entrada; você clica em “Entrar”.
-      </p>
-      <EditarSessoes onSalvo={onSalvo} onErro={onErro} />
+      <div className="eyebrow"><span className="text-brass">§</span> Configurações</div>
+      <h1 className="mt-2 font-display text-[34px] font-normal tracking-tight">Logins, sessões e filtros</h1>
+      <div className="mb-6" />
+      <Dobra titulo="Sessões do Arthur"><EditarSessoes onSalvo={onSalvo} onErro={onErro} /></Dobra>
+      <Dobra titulo="Logins dos sites">
+      <p className="mb-4 max-w-2xl text-[13px] text-ink-3">A senha fica no cofre do Windows e só preenche a tela de entrada; você clica em “Entrar”.</p>
       <div className="mb-10 grid gap-5 lg:grid-cols-2 2xl:grid-cols-3">
         {(Object.keys(SITES) as IdSite[]).map((id) => <CartaoSite key={id} id={id} onSalvo={onSalvo} onErro={onErro} />)}
       </div>
 
-      <h2 className="font-display text-[22px] font-normal tracking-tight">Filtros por matéria</h2>
+      </Dobra>
+      <Dobra titulo="Filtros por matéria">
       <p className="mb-4 mt-1 max-w-2xl text-[13px] text-ink-3">
         Abra o site, monte o filtro da matéria (disciplina, assunto, banca, ano) e clique em “Guardar da janela”. A partir
         daí, “Questões” e “Jurisprudência” na sessão de estudo abrem direto nele.
@@ -37,7 +37,18 @@ export default function SitesContas({ materias, onSalvo, onErro }: {
           {materias.map((m) => <LinhaMateria key={m.id} materia={m} onSalvo={onSalvo} onErro={onErro} />)}
         </div>
       </div>
+      </Dobra>
     </div>
+  );
+}
+
+/** Uma parte das configurações: fechada até clicar. */
+function Dobra({ titulo, children }: { titulo: string; children: React.ReactNode }) {
+  return (
+    <details className="group/d mb-3 rounded-lg border border-line bg-surface">
+      <summary className="flex cursor-pointer list-none items-center px-5 py-4 font-display text-[20px]">{titulo}<ChevronDown size={17} className="ml-auto text-ink-3 transition-transform group-open/d:rotate-180" /></summary>
+      <div className="px-5 pb-5">{children}</div>
+    </details>
   );
 }
 

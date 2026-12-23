@@ -4,15 +4,15 @@ import { lerArquivo, listarPdfsDaBiblioteca, type PdfDaBiblioteca } from "../db"
 import { cicloDeHoje, type AulaCiclo } from "../cicloDb";
 import Leitor from "./Leitor";
 
-/** Noite (20h45–22h15): as apostilas da revisão de hoje no Leitor, com as notas e a galeria de obras ao lado do texto. */
-export default function GaleriaDoDia({ onErro }: { onErro: (e: string) => void }) {
+/** As apostilas da revisão de hoje no Leitor, com as notas e a galeria de obras ao lado do texto. */
+export default function GaleriaDoDia({ onErro, onVazio }: { onErro: (e: string) => void; onVazio?: () => void }) {
   const [aulas, setAulas] = useState<AulaCiclo[] | null>(null);
   const [pdfs, setPdfs] = useState<PdfDaBiblioteca[]>([]);
   const [aberta, setAberta] = useState<PdfDaBiblioteca | null>(null);
   useEffect(() => {
-    cicloDeHoje().then((d) => setAulas([...d.vencidas, ...d.novas])).catch((e) => { setAulas([]); onErro(String(e)); });
+    cicloDeHoje().then((d) => { const l = [...d.vencidas, ...d.novas]; setAulas(l); if (!l.length) onVazio?.(); }).catch((e) => { setAulas([]); onErro(String(e)); });
     listarPdfsDaBiblioteca().then(setPdfs).catch(() => setPdfs([]));
-  }, [onErro]);
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
   const apostilaDe = (itemId: number) =>
     pdfs.filter((a) => a.item_id === itemId).sort((a, b) => Number(b.tipo === "apostila") - Number(a.tipo === "apostila"))[0];
   const carregar = useCallback(() => (aberta ? lerArquivo(aberta) : Promise.reject("nenhuma apostila")), [aberta]);
@@ -23,7 +23,7 @@ export default function GaleriaDoDia({ onErro }: { onErro: (e: string) => void }
       <div className="flex items-center gap-3">
         <Landmark size={26} className="shrink-0 text-brass" />
         <div className="min-w-0 flex-1">
-          <div className="eyebrow">Galeria das apostilas · 20h45–22h15</div>
+          <div className="eyebrow">Galeria das apostilas</div>
           <h2 className="mt-1 font-display text-[22px]">
             {aulas.length ? `${aulas.length} ${aulas.length === 1 ? "aula" : "aulas"} da revisão de hoje` : "Nenhuma aula na revisão de hoje"}
           </h2>

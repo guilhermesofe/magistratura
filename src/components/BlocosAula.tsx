@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useState } from "react";
-import { BookOpen, Check, ListChecks } from "lucide-react";
-import { concluirInedita, lerArquivo, lerPreferencia, listarPdfsDaBiblioteca, aulaDoDia, salvarPreferencia, listarAulas, anotacoesDoItem, type PdfDaBiblioteca, type ProximaAula } from "../db";
+import { ArrowRight, BookOpen, Check, ListChecks } from "lucide-react";
+import { concluirInedita, lerArquivo, lerPreferencia, listarPdfsDaBiblioteca, aulaDoDia, proximaAulaNova, salvarPreferencia, listarAulas, anotacoesDoItem, type PdfDaBiblioteca, type ProximaAula } from "../db";
 import { registrarFoco } from "../vidaDb";
 import { dataLocal } from "../sm2";
 import { abrirVadeMecum } from "./BotaoVadeMecum";
@@ -12,7 +12,7 @@ import QuestoesDaSessao from "./QuestoesDaSessao";
 export const BLOCOS = 2;
 
 /** Aula nova do dia: ler a apostila (sem vídeo) e responder as questões sobre ela. */
-export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) {
+export default function BlocosAula({ onErro, onCompleta, onOutra }: { onErro: (e: string) => void; onCompleta?: () => void; onOutra?: () => void }) {
   const [curso, setCurso] = useState<string | null | undefined>(undefined);
   useEffect(() => {
     lerPreferencia("aula.semana").then((v) => setCurso((JSON.parse(v ?? "{}") as Record<string, string>)[String(new Date().getDay())] ?? null)).catch(() => setCurso(null));
@@ -25,7 +25,7 @@ export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) 
   const [buscaAula, setBuscaAula] = useState("");
   const abrirLista = () => listarAulas().then((l) => { setBuscaAula(""); setAulas(l); }).catch((e) => onErro(String(e)));
   const [jaVista, setJaVista] = useState(false);
-  const escolher = (a: ProximaAula & { vista?: number }) => { setJaVista(!!a.vista); setAulas(null); setApostila(null); setPdfs(null); setFicha(null); setProxima(a); };
+  const escolher = (a: ProximaAula & { vista?: number }) => { setJaVista(!!a.vista); setAulas(null); setApostila(null); setPdfs(null); setFicha(null); setInicio(null); setFeitos(0); setProxima(a); };
 
   // Ficha da aula: as anotações presas a ela (doutrina, resumos)
   const [ficha, setFicha] = useState<{ id: number; tipo: string; texto: string }[] | null>(null);
@@ -42,12 +42,26 @@ export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) 
   const salvar = async (n: number) => {
     setFeitos(n);
     try {
-      await salvarPreferencia(chaveDia, String(n));
+      const jaHoje = Number(await lerPreferencia(chaveDia)) || 0;
+      await salvarPreferencia(chaveDia, String(Math.max(n, jaHoje))); // começar outra aula não desfaz a de hoje
       if (chaveAula) await salvarPreferencia(chaveAula, String(n));
       // Questões feitas: aula concluída (Data Zero) e a 1ª revisão fica agendada
       if (proxima && !jaVista && n >= BLOCOS && feitos < BLOCOS) await concluirInedita(proxima.id);
+      if (n >= BLOCOS && feitos < BLOCOS) onCompleta?.();
     } catch (e) { onErro(String(e)); }
   };
+
+  // Aula completa: oferece a próxima, na ordem do estudo e na mesma matéria
+  const [mais, setMais] = useState(false);
+  const [seguintes, setSeguintes] = useState<ProximaAula[]>([]);
+  useEffect(() => {
+    setSeguintes([]); if (feitos < BLOCOS || !proxima) return; let vivo = true;
+    Promise.all([proximaAulaNova(proxima.curso === "Intensivo II" ? "Intensivo II" : "Complementares", proxima.id), listarAulas()]).then(([ordem, todas]) => {
+      const mesma = todas.filter((a) => !a.vista && a.materia_id === proxima.materia_id && a.curso === proxima.curso && a.aula > proxima.aula).sort((a, b) => a.aula - b.aula)[0];
+      if (vivo) setSeguintes([ordem, mesma].filter((a, i, l): a is ProximaAula => !!a && l.findIndex((x) => x?.id === a.id) === i));
+    }).catch((e) => onErro(String(e)));
+    return () => { vivo = false; };
+  }, [feitos, proxima]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // Apostila da aula: abre direto a do item; se não houver, a lista para escolher
   const [pdfs, setPdfs] = useState<PdfDaBiblioteca[] | null>(null);
@@ -84,9 +98,9 @@ export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) 
       <div className="flex flex-wrap items-center gap-3">
         {feitos === 0 ? <BookOpen size={26} className="shrink-0 text-brass" /> : <ListChecks size={26} className="shrink-0 text-brass" />}
         <div className="min-w-0 flex-1">
-          <div className="eyebrow">Aula nova · {proxima ? (proxima.curso === "Intensivo II" ? "Intensivo II" : "Complementares") : curso} · leitura da apostila e questões</div>
+          <div className="eyebrow">{jaVista ? "Aula já vista" : "Aula nova"} · {proxima ? (proxima.curso === "Intensivo II" ? "Intensivo II" : "Complementares") : curso}</div>
           <h2 className="mt-1 font-display text-[22px]">
-            {terminou ? "Aula completa. Agora: anotar 3 ideias." : feitos === 0 ? "Leia a apostila" : "Questões da apostila lida"}
+            {terminou ? "Aula completa" : feitos === 0 ? "Leia a apostila" : "Questões da apostila lida"}
           </h2>
           {proxima && (
             <p className="mt-1 text-[14.5px] text-ink">
@@ -107,6 +121,16 @@ export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) 
           </button>
         )}
       </div>
+
+      {terminou && seguintes.length > 0 && (
+        <div className="mt-4 grid gap-2">
+          {seguintes.map((a, i) => (
+            <button key={a.id} onClick={() => { escolher(a); onOutra?.(); }} className={`flex items-center gap-2 rounded-md px-4 py-3 text-left text-[14px] ${i ? "border border-line text-ink-2 hover:border-brass" : "bg-brand font-semibold text-brand-ink"}`}>
+              <span className="min-w-0 flex-1 truncate">{i ? "Continuar na mesma matéria" : "Ir para a próxima aula"}: {a.materia} · Aula {a.aula}</span><ArrowRight size={16} className="shrink-0" />
+            </button>
+          ))}
+        </div>
+      )}
 
       {aulas && <ListaAulas aulas={aulas} busca={buscaAula} setBusca={setBuscaAula} escolher={escolher} />}
 
@@ -134,7 +158,7 @@ export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) 
 
       {apostila && (
         <Leitor arquivo={apostila} titulo={[apostila.materia, apostila.curso, apostila.aula != null ? `Aula ${apostila.aula}` : null, apostila.titulo].filter(Boolean).join(" · ")}
-          carregar={carregarApostila} paineisIniciais={[]} onFechar={() => setApostila(null)} />
+          carregar={carregarApostila} paineisIniciais={[]} aoFim={feitos === 0 && proxima?.id === apostila.item_id ? { rotulo: "Terminei a leitura: ir para as questões", fazer: terminarLeitura } : undefined} onFechar={() => setApostila(null)} />
       )}
 
       {feitos === 1 && proxima && (
@@ -143,19 +167,15 @@ export default function BlocosAula({ onErro }: { onErro: (e: string) => void }) 
 
       <div className="mt-3 flex flex-wrap gap-2 text-[12.5px]">
         {[
+          { rotulo: "Escolher outra aula", fazer: aulas ? () => setAulas(null) : abrirLista },
+          ...(!mais ? [{ rotulo: "Mais…", fazer: () => setMais(true) }] : [
           ...(feitos > 0 ? [{ rotulo: "← Voltar à leitura", fazer: () => salvar(0) }] : []),
-          { rotulo: "Outra aula", fazer: abrirLista },
           { rotulo: ficha ? "Fechar a ficha" : "Ficha da aula", fazer: verFicha },
           ...(feitos !== 1 && proxima ? [{ rotulo: "Questões", fazer: () => salvar(1) }] : []),
           { rotulo: "Vade Mecum", fazer: () => abrirVadeMecum() },
-          { rotulo: "Dizer o Direito", fazer: () => abrirSite("dizer", SITES.dizer.inicio).catch((e) => onErro(String(e))) },
+          { rotulo: "Dizer o Direito", fazer: () => abrirSite("dizer", SITES.dizer.inicio).catch((e) => onErro(String(e))) }]),
         ].map((b) => (
           <button key={b.rotulo} onClick={b.fazer} className="rounded-md border border-line px-2.5 py-1.5 text-ink-2 hover:border-brass hover:text-ink">{b.rotulo}</button>
-        ))}
-      </div>
-      <div className="mt-4 flex gap-2">
-        {["Leitura", "Questões"].map((r, i) => (
-          <div key={r} title={r} className={`h-2.5 flex-1 rounded-full ${i < feitos ? "bg-brass" : "bg-sunken"}`} />
         ))}
       </div>
     </section>

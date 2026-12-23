@@ -17,65 +17,28 @@ interface Props {
   onAviso?: (msg: string) => void;
 }
 
-function saudacao() {
-  const h = new Date().getHours();
-  return h < 12 ? "Bom dia" : h < 18 ? "Boa tarde" : "Boa noite";
-}
-
 export default function MetaDoDia({ painel, materias, onIniciar, onMeta, onAtualizar, onQuestoes, onAviso }: Props) {
-  const { fila, agendadas, concluidos, carga } = painel;
+  const { fila, carga } = painel;
   const ineditas = fila.filter((i) => i.status === "inedita");
   const revisoes = fila.filter((i) => i.status === "revisao");
-  // A meta do dia é o que está na programação de hoje (não a fila inteira de aulas novas)
-  const [metaIds, setMetaIds] = useState<number[]>([]);
-  const porId = new Map(fila.map((i) => [i.id, i]));
-  const aulasHoje = metaIds.filter((id) => porId.get(id)?.status === "inedita").length;
-  const revisoesHoje = metaIds.length - aulasHoje;
-  const total = concluidos + metaIds.length;
   const [trilha, setTrilha] = useState(false);
 
   return (
-    <div className="flex flex-col gap-10">
-      <section className="flex flex-wrap items-end justify-between gap-8">
-        <div>
-          <div className="eyebrow"><span className="text-brass">§</span> Meta do Dia</div>
-          <h1 className="mt-2 font-display text-[40px] font-normal leading-[1.05] tracking-tight [text-wrap:balance]">
-            {saudacao()}, <span className="italic">Doutor.</span>
-          </h1>
-          <p className="mt-2.5 max-w-md text-[14.5px] leading-relaxed text-ink-2">
-            {metaIds.length === 0
-              ? "Nada pendente na programação de hoje. A memória de hoje está consolidada."
-              : `Na programação de hoje: ${aulasHoje} ${aulasHoje === 1 ? "aula nova" : "aulas novas"} e ${revisoesHoje} ${revisoesHoje === 1 ? "revisão" : "revisões"}.`}
-          </p>
-        </div>
-        <Anel feitos={concluidos} total={total} />
-      </section>
-
-      <section className="grid grid-cols-2 border-y border-line sm:grid-cols-4">
-        <Cifra n={metaIds.length} rotulo="Na programação de hoje" />
-        <Cifra n={aulasHoje} rotulo="Aulas novas hoje" />
-        <Cifra n={revisoesHoje} rotulo="Revisões hoje" />
-        <Cifra n={agendadas} rotulo="Agendadas adiante" />
-      </section>
-
+    <div className="flex flex-col gap-6">
       <div className="grid items-start gap-10 lg:grid-cols-[minmax(0,1fr)_260px]">
-        <div className="flex flex-col gap-9">
-          <button onClick={() => setTrilha(true)} className="rounded-xl bg-ink px-6 py-4 text-left text-paper shadow transition hover:opacity-90">
-            <div className="font-display text-[22px]">Iniciar o dia</div>
-            <div className="text-[13px] opacity-80">Trilha de fases com o cronômetro do jogo: aquecimento, aula, revisão em jogos, jurisprudência, questões, arena, oral e escrita</div>
-          </button>
+        <div className="flex flex-col gap-6">
           <CronogramaAno />
           {trilha && <TrilhaDoDia fila={fila} materias={materias} onIniciar={onIniciar} onErro={(e) => onAviso?.(e)} onFechar={() => setTrilha(false)} />}
           {/* A programação por horários foi trocada pela trilha; continua calculando a meta do dia por trás */}
-          <div className="hidden"><AgendaDia fila={fila} onIniciar={onIniciar} onAtualizar={onAtualizar} onQuestoes={onQuestoes} onAviso={onAviso} onMeta={(ids) => { setMetaIds(ids); onMeta?.(ids); }} /></div>
-          <Fila titulo="Todas as aulas novas ainda não assistidas" legenda="Reserva das manhãs: a programação puxa daqui, na ordem. Pode adiantar qualquer uma; concluir registra a Data Zero." itens={ineditas} onIniciar={onIniciar} />
-          <Fila titulo="Revisões de hoje" legenda="Já entram na programação da noite." itens={revisoes} onIniciar={onIniciar} />
+          <div className="hidden"><AgendaDia fila={fila} onIniciar={onIniciar} onAtualizar={onAtualizar} onQuestoes={onQuestoes} onAviso={onAviso} onMeta={(ids) => onMeta?.(ids)} /></div>
+          <Fila titulo="Todas as aulas novas ainda não assistidas" legenda="" itens={ineditas} onIniciar={onIniciar} />
+          <Fila titulo="Revisões de hoje" legenda="" itens={revisoes} onIniciar={onIniciar} />
         </div>
 
-        <aside className="flex flex-col gap-9">
+        <aside className="flex flex-col gap-6">
           <Carga carga={carga} />
-          <div>
-            <div className="eyebrow mb-3">Gatilhos de contexto</div>
+          <details>
+            <summary className="eyebrow mb-3 cursor-pointer">Cheiros e músicas por matéria</summary>
             <ul className="divide-y divide-line">
               {materias.map((m) => (
                 <li key={m.id} className="py-2.5">
@@ -90,42 +53,10 @@ export default function MetaDoDia({ painel, materias, onIniciar, onMeta, onAtual
                 </li>
               ))}
             </ul>
-          </div>
+          </details>
+          <button onClick={() => setTrilha(true)} className="justify-self-start text-left text-[13px] text-ink-3 underline hover:text-ink">Abrir a trilha com jogos</button>
         </aside>
       </div>
-    </div>
-  );
-}
-
-/** Anel de progresso do dia, desenhado em escala: arco = feitos / total. */
-function Anel({ feitos, total }: { feitos: number; total: number }) {
-  const r = 34;
-  const c = 2 * Math.PI * r;
-  const p = total === 0 ? 1 : feitos / total;
-  return (
-    <div className="flex items-center gap-4">
-      <svg width="84" height="84" viewBox="0 0 84 84" className="-rotate-90" aria-hidden>
-        <circle cx="42" cy="42" r={r} fill="none" stroke="var(--line)" strokeWidth="4" />
-        <circle
-          cx="42" cy="42" r={r} fill="none" stroke="var(--brass)" strokeWidth="4" strokeLinecap="round"
-          strokeDasharray={c} strokeDashoffset={c * (1 - p)} style={{ transition: "stroke-dashoffset .6s ease" }}
-        />
-      </svg>
-      <div>
-        <div className="num font-display text-[30px] leading-none">
-          {feitos}<span className="text-ink-3">/{total}</span>
-        </div>
-        <div className="mt-1 text-[12px] text-ink-3">concluídos hoje</div>
-      </div>
-    </div>
-  );
-}
-
-function Cifra({ n, rotulo }: { n: number; rotulo: string }) {
-  return (
-    <div className="border-line py-4 pr-4 [&:not(:first-child)]:sm:border-l [&:not(:first-child)]:sm:pl-5">
-      <div className="num font-display text-[28px] leading-none">{n}</div>
-      <div className="mt-1.5 text-[12px] text-ink-3">{rotulo}</div>
     </div>
   );
 }
@@ -141,7 +72,7 @@ function Fila({ titulo, legenda, itens, onIniciar }: {
         <span className="num text-[13px] text-ink-3">{itens.length}</span>
         <ChevronDown size={15} className={`ml-auto self-center text-ink-3 transition-transform ${aberta ? "rotate-180" : ""}`} />
       </button>
-      <p className="-mt-2 mb-3 text-[12.5px] text-ink-3">{legenda}</p>
+      {legenda && <p className="-mt-2 mb-3 text-[12.5px] text-ink-3">{legenda}</p>}
       {!aberta ? null : itens.length === 0 ? (
         <div className="rounded-md border border-dashed border-line px-4 py-6 text-center text-[13px] text-ink-3">
           Nada nesta fila por hoje.

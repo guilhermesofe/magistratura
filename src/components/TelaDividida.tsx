@@ -54,12 +54,12 @@ export function alternar(lista: IdPainel[], p: IdPainel): IdPainel[] {
 }
 
 /** Botões da barra da apostila: cada um abre ou fecha o seu quadro. */
-export function BotoesPaineis({ abertos, onAlternar }: { abertos: IdPainel[]; onAlternar: (p: IdPainel) => void }) {
+export function BotoesPaineis({ abertos, onAlternar, so }: { abertos: IdPainel[]; onAlternar: (p: IdPainel) => void; /** só estes botões */ so?: IdPainel[] }) {
   const cheio = abertos.length + 1 >= MAX_QUADROS;
   return (
     <>
-      <BotaoVadeMecum onClick={() => onAlternar("vademecum")} ativo={abertos.includes("vademecum")} />
-      {(["g7", "dizer", "qconcursos"] as const).map((id) => {
+      {(!so || so.includes("vademecum")) && <BotaoVadeMecum onClick={() => onAlternar("vademecum")} ativo={abertos.includes("vademecum")} />}
+      {(["g7", "dizer", "qconcursos"] as const).filter((id) => !so || so.includes(id)).map((id) => {
         const Icone = ICONE[id];
         const ativo = abertos.includes(id);
         return (

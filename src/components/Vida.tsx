@@ -1,6 +1,6 @@
 import { perguntar } from "../perguntar";
 import { useEffect, useState } from "react";
-import { Pencil, RotateCcw, Trash2 } from "lucide-react";
+import { ChevronDown, Pencil, RotateCcw, Trash2 } from "lucide-react";
 import { dataLocal } from "../sm2";
 import { diasAte, deIso, estadoDoDia, inicioDaSemana, lerValor, proximoVencimento, reais, sequencia, somarDias, type EstadoDia, type Repete } from "../vida";
 import {
@@ -47,14 +47,9 @@ export default function Vida({ onErro }: { onErro: (e: string) => void }) {
   const estadoHoje = estadoDoDia(focoHoje.min, focoHoje.folga, meta);
 
   return (
-    <div className="grid gap-6">
-      <header>
-        <div className="eyebrow">Vida</div>
-        <h2 className="mt-1 font-display text-[26px]">Contas, agenda e o seu ritmo.</h2>
-        {aviso && <p className="mt-1 text-[13px] text-brass">{aviso}</p>}
-      </header>
-
-      <div className="grid gap-6 lg:grid-cols-2">
+    <div className="grid gap-3">
+      {aviso && <p className="mt-1 text-[13px] text-brass">{aviso}</p>}
+      <div className="grid gap-3">
         <Bloco titulo="Hoje" extra={`${focoHoje.min} min de foco · meta ${meta} min`}>
           <p className="text-[13px] text-ink-3">
             {estadoHoje === "cheio" ? "Meta cumprida. Pode parar sem culpa." : estadoHoje === "minimo" ? "Já conta como dia de estudo." : focoHoje.folga ? "Hoje é folga. A sequência não quebra." : "Ainda sem foco hoje. 5 minutos já contam."}
@@ -69,7 +64,7 @@ export default function Vida({ onErro }: { onErro: (e: string) => void }) {
           </div>
         </Bloco>
 
-        <Bloco titulo="Constância" extra={`${seq.dias} ${seq.dias === 1 ? "dia" : "dias"} seguidos${seq.folgasUsadas ? ` · ${seq.folgasUsadas} folga(s)` : ""}`}>
+        <Bloco titulo="Constância" extra={`${seq.dias} ${seq.dias === 1 ? "dia seguido" : "dias seguidos"}${seq.folgasUsadas ? ` · ${seq.folgasUsadas} folga(s)` : ""}`}>
           <div className="grid grid-cols-7 gap-1 text-center text-[10.5px] text-ink-3">
             {["seg", "ter", "qua", "qui", "sex", "sáb", "dom"].map((d) => <div key={d}>{d}</div>)}
             {Array.from({ length: 28 }, (_, i) => somarDias(inicioCal, i)).map((d) => (
@@ -123,7 +118,7 @@ export default function Vida({ onErro }: { onErro: (e: string) => void }) {
             : <button onClick={() => setEditComp({ data: hoje, duracao_min: 60, sair_antes_min: 0 })} className="mt-2 text-[12.5px] text-ink-3 underline hover:text-ink">+ Novo compromisso</button>}
         </Bloco>
 
-        <Bloco titulo="Horários" extra="usados no Agora e no Dia a dia">
+        <Bloco titulo="Horários" >
           <Horarios meta={meta} parar={parar} trab={trab} onSalvar={(m, p, t) => fazer(Promise.all([salvarMetaFoco(m), salvarHoraParar(p), salvarTrabalho(t)]), "Horários salvos.")} />
         </Bloco>
       </div>
@@ -215,10 +210,10 @@ function Horarios({ meta, parar, trab, onSalvar }: { meta: number; parar: string
 
 function Bloco({ titulo, extra, children }: { titulo: string; extra?: string; children: React.ReactNode }) {
   return (
-    <section className="rounded-lg border border-line bg-surface p-4">
-      <div className="mb-2 flex items-baseline gap-2"><h3 className="font-display text-[18px]">{titulo}</h3>{extra && <span className="text-[12px] text-ink-3">{extra}</span>}</div>
-      {children}
-    </section>
+    <details className="group/b rounded-lg border border-line bg-surface p-4">
+      <summary className="flex cursor-pointer list-none items-baseline gap-2"><h3 className="font-display text-[18px]">{titulo}</h3>{extra && <span className="text-[12px] text-ink-3">{extra}</span>}<ChevronDown size={15} className="ml-auto self-center text-ink-3 transition-transform group-open/b:rotate-180" /></summary>
+      <div className="mt-3">{children}</div>
+    </details>
   );
 }
 const Vazio = ({ children }: { children: React.ReactNode }) => <p className="py-2 text-[13px] text-ink-3">{children}</p>;

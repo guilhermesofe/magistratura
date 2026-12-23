@@ -9,8 +9,8 @@ const MOTIVOS: { id: Motivo; rotulo: string }[] = [
   { id: "chute", rotulo: "Chutei" },
 ];
 
-/** Topo de "Revisões de hoje": rever os erros do G7 (1, 7 e 30 dias) e anotar novos (máx. 5 por dia). */
-export default function CadernoErros({ onErro }: { onErro: (e: string) => void }) {
+/** Rever os erros do G7 (1, 7 e 30 dias) e anotar novos (máx. 5 por dia). */
+export default function CadernoErros({ onErro, onVazio }: { onErro: (e: string) => void; onVazio?: () => void }) {
   const [fila, setFila] = useState<ErroG7[]>([]);
   const [resumo, setResumo] = useState({ hoje: 0, criadosHoje: 0, ativos: 0, fixados: 0 });
   const [revendo, setRevendo] = useState(false);
@@ -19,7 +19,7 @@ export default function CadernoErros({ onErro }: { onErro: (e: string) => void }
   const [inicio, setInicio] = useState<number | null>(null);
   const [agora, setAgora] = useState(Date.now());
   const carregar = () => Promise.all([errosParaHoje(), resumoErros()]).then(([f, r]) => { setFila(f); setResumo(r); }).catch((e) => onErro(String(e)));
-  useEffect(() => { carregar(); }, []);
+  useEffect(() => { Promise.all([errosParaHoje(), carregar()]).then(([l]) => { if (!l.length) onVazio?.(); }).catch(() => {}); }, []); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => { if (!inicio) return; const t = setInterval(() => setAgora(Date.now()), 15000); return () => clearInterval(t); }, [inicio]);
 
   const minutos = inicio ? Math.floor((agora - inicio) / 60000) : 0;

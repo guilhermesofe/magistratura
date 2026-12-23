@@ -6,7 +6,7 @@ import { createPortal } from "react-dom";
 import * as pdfjs from "pdfjs-dist";
 import type { PDFDocumentProxy } from "pdfjs-dist";
 import workerUrl from "pdfjs-dist/build/pdf.worker.min.mjs?url";
-import { ArrowLeft, Eraser, Eye, EyeOff, Library, Link2, Search, MoveUpRight, ExternalLink, Highlighter, Minus, Plus, StickyNote, Trash2, X } from "lucide-react";
+import { ArrowLeft, Bookmark, Check, ChevronDown, Eraser, Eye, EyeOff, Library, Link2, Search, MoveUpRight, ExternalLink, Highlighter, Minus, Plus, StickyNote, Trash2, X } from "lucide-react";
 import type { Arquivo, Marcacao, NotaPdf } from "../db";
 import { anotacoesDoItem, citacoesDe, registrarJurisNaApostila, excluirMarcacao, excluirNotaPdf, mudarCorDaMarcacao, extrasDoItem, lerArquivo, listarMarcacoes, listarNotasPdf, listarPdfsDaBiblioteca, pdfPorId, salvarMarcacao, salvarNotaPdf, type PdfDaBiblioteca } from "../db";
 import { apostilaDaAula, aulasDaMateria, aulasDoCurso, aulasEmpresarial, itemFilaPorId, lerPreferencia, salvarPreferencia } from "../db";
@@ -64,12 +64,13 @@ function gravarLocal(chave: string, valor: unknown) {
  * Abre num portal no <body> para cobrir a janela inteira, mesmo quando chamado
  * de dentro de um elemento animado (que prenderia o position: fixed).
  */
-export default function Leitor({ arquivo, titulo, carregar, onAbrirFora, onFechar, paineisIniciais = [] }: {
+export default function Leitor({ arquivo, titulo, carregar, onAbrirFora, onFechar, aoFim, paineisIniciais = [] }: {
   arquivo: Arquivo;
   paineisIniciais?: IdPainel[];
   titulo: string;
   carregar: () => Promise<ArrayBuffer>;
   onAbrirFora?: () => void;
+  /** botão embaixo da última página (ex.: "Terminei a leitura") */ aoFim?: { rotulo: string; fazer: () => void };
   onFechar: () => void;
 }) {
   // Apostilas abertas a partir desta (biblioteca ou citação): a última da pilha é a que aparece; "Voltar" desempilha
@@ -102,7 +103,7 @@ export default function Leitor({ arquivo, titulo, carregar, onAbrirFora, onFecha
     {topo
     ? <LeitorPdf key={`${topo.arquivo.id}-${pilha.length}`} casa={casa} vade={vade} arquivo={topo.arquivo} titulo={topo.titulo} carregar={carregarOutra} paginaInicial={topo.pagina}
         paineis={paineis} setPaineis={setPaineis} onAbrirFora={onAbrirFora} onFechar={onFechar} onAbrir={abrir} onTrocar={trocar} voltarPara={anterior} onVoltar={() => setPilha((l) => l.slice(0, -1))} />
-    : <LeitorPdf key={arquivo.id} casa={casa} vade={vade} arquivo={arquivo} titulo={titulo} carregar={carregar} paginaInicial={paginaBase}
+    : <LeitorPdf key={arquivo.id} casa={casa} vade={vade} arquivo={arquivo} titulo={titulo} carregar={carregar} paginaInicial={paginaBase} aoFim={aoFim}
         paineis={paineis} setPaineis={setPaineis} onAbrirFora={onAbrirFora} onFechar={onFechar} onAbrir={abrir} onTrocar={trocar} voltarPara={null} onVoltar={() => {}} />}
     <GaleriaViva casa={casa} />
     {paineis.includes("vademecum") && <VadeVivo casa={vade} />}
@@ -126,7 +127,8 @@ async function obrasDaAula(item: { materia: string; curso?: string | null; aula?
   return out;
 }
 
-function LeitorPdf({ casa, vade, arquivo, titulo, carregar, paginaInicial, paineis, setPaineis, onAbrirFora, onFechar, onAbrir, onTrocar, voltarPara, onVoltar }: {
+function LeitorPdf({ aoFim, casa, vade, arquivo, titulo, carregar, paginaInicial, paineis, setPaineis, onAbrirFora, onFechar, onAbrir, onTrocar, voltarPara, onVoltar }: {
+  aoFim?: { rotulo: string; fazer: () => void };
   casa: Casa;
   vade: CasaDoVade;
   onTrocar: (arquivoId: number) => void;
@@ -151,6 +153,7 @@ function LeitorPdf({ casa, vade, arquivo, titulo, carregar, paginaInicial, paine
   const funcao = (cor: string) => funcoes[cor]?.trim() || CORES[cor]?.funcao || "";
   const [corSeta, setCorSeta] = useState<string>(() => lerLocal("leitor.corSeta", "vermelho"));
   // Anotações: sempre abertas sobre a página, ou só o ícone (preferência lembrada)
+  const [verMarcas, setVerMarcas] = useState<boolean>(() => lerLocal("leitor.verMarcas", false)), [mais, setMais] = useState(false);
   const [notasVisiveis, setNotasVisiveis] = useState<boolean>(() => lerLocal("leitor.notasVisiveis", true));
   // Biblioteca dentro da apostila: abrir outra (ou escolher a página a citar numa anotação)
   const [escolhendo, setEscolhendo] = useState<null | { modo: "abrir" } | { modo: "citar"; inserir: (t: string) => void }>(null);
@@ -546,16 +549,22 @@ function LeitorPdf({ casa, vade, arquivo, titulo, carregar, paginaInicial, paine
             {notasVisiveis ? <Eye size={13} /> : <EyeOff size={13} />}
           </button>
         </div>
-        <button onClick={() => setEscolhendo({ modo: "abrir" })} title="Biblioteca: abrir outra apostila aqui (Voltar retorna a esta)"
-          className="flex items-center gap-1.5 rounded-md border border-line px-3 py-1.5 text-[12.5px] text-ink-2 hover:border-brass hover:text-ink">
-          <Library size={13} /> Biblioteca
-        </button>
-        <BotoesPaineis abertos={paineis} onAlternar={alternarPainel} />
-        {onAbrirFora && (
-          <button onClick={onAbrirFora} className="flex items-center gap-1.5 rounded-md border border-line px-3 py-1.5 text-[12.5px] text-ink-2 hover:border-brass hover:text-ink">
-            <ExternalLink size={13} /> Abrir fora
-          </button>
+        {paginasMarcadas.length > 0 && (
+          <button onClick={() => setVerMarcas((v) => { gravarLocal("leitor.verMarcas", !v); return !v; })} aria-pressed={verMarcas} title="Páginas com marcações e anotações"
+            className={`flex items-center gap-1.5 rounded-md border px-2.5 py-1.5 text-[12.5px] hover:border-brass hover:text-ink ${verMarcas ? "border-brass bg-brass/15 text-ink" : "border-line text-ink-2"}`}><Bookmark size={13} /> {paginasMarcadas.length}</button>
         )}
+        <BotoesPaineis abertos={paineis} onAlternar={alternarPainel} so={["vademecum"]} />
+        <div className="relative">
+          <button onClick={() => setMais(!mais)} aria-expanded={mais} className={`flex items-center gap-1 rounded-md border px-2.5 py-1.5 text-[12.5px] hover:border-brass hover:text-ink ${paineis.some((p) => p !== "vademecum") ? "border-brass bg-brass/15 text-ink" : "border-line text-ink-2"}`}>Mais <ChevronDown size={13} /></button>
+          {mais && <>
+            <div className="fixed inset-0 z-40" onPointerDown={() => setMais(false)} />
+            <div className="absolute right-0 top-full z-50 mt-1 grid w-52 gap-1 rounded-lg border border-line bg-paper p-1.5 shadow-xl [&>button]:w-full" onClick={() => setMais(false)}>
+              <button onClick={() => setEscolhendo({ modo: "abrir" })} title="Abrir outra apostila aqui (Voltar retorna a esta)" className="flex items-center gap-1.5 rounded-md border border-line px-2.5 py-1.5 text-[12.5px] text-ink-2 hover:border-brass hover:text-ink"><Library size={13} /> Biblioteca</button>
+              <BotoesPaineis abertos={paineis} onAlternar={alternarPainel} so={["g7", "dizer", "qconcursos"]} />
+              {onAbrirFora && <button onClick={onAbrirFora} className="flex items-center gap-1.5 rounded-md border border-line px-2.5 py-1.5 text-[12.5px] text-ink-2 hover:border-brass hover:text-ink"><ExternalLink size={13} /> Abrir fora</button>}
+            </div>
+          </>}
+        </div>
         <button onClick={onFechar} className="grid h-8 w-8 place-items-center rounded-md text-ink-3 hover:bg-line/60 hover:text-ink" aria-label="Fechar leitor">
           <X size={17} />
         </button>
@@ -586,7 +595,7 @@ function LeitorPdf({ casa, vade, arquivo, titulo, carregar, paginaInicial, paine
 
       <div ref={telaToda} className="grid min-h-0 flex-1 bg-line" style={{ ...grade(partes), ...variaveis(divisoes, tem) } as React.CSSProperties}>
       <div ref={ladoDaApostila} className="flex min-h-0 min-w-0 flex-col overflow-hidden bg-sunken" style={lugar(0, partes)}>
-      {paginasMarcadas.length > 0 && (
+      {verMarcas && paginasMarcadas.length > 0 && (
         <div className="flex flex-wrap items-center gap-1.5 border-b border-line bg-paper px-5 py-1.5 text-[12px] text-ink-3">
           <span>Marcações e anotações nas páginas:</span>
           {paginasMarcadas.map((n) => {
@@ -620,6 +629,7 @@ function LeitorPdf({ casa, vade, arquivo, titulo, carregar, paginaInicial, paine
                 pontoNumero={afixando?.pagina === i + 1 ? afixando : null} onPontoNumero={(x, y) => setAfixando({ pagina: i + 1, x, y })}
                 notasVisiveis={notasVisiveis} onCitar={(inserir) => setEscolhendo({ modo: "citar", inserir })} onAbrirCitacao={onAbrir} />
             ))}
+            {aoFim && <button onClick={aoFim.fazer} className="mb-6 flex items-center gap-2 rounded-lg bg-brand px-6 py-3.5 text-[15px] font-semibold text-brand-ink shadow hover:opacity-90"><Check size={17} /> {aoFim.rotulo}</button>}
           </div>
         )}
       </div>

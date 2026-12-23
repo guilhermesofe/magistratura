@@ -1,12 +1,12 @@
 import { useEffect, useState } from "react";
-import { Check, ChevronDown, ChevronRight, Flame, Inbox, Plus, Trash2 } from "lucide-react";
+import { Check, ChevronDown, ChevronRight, Inbox, Plus, Trash2 } from "lucide-react";
 import { dataLocal } from "../sm2";
 import { horaDoTurno, tresDeHoje, type Turno } from "../casa";
 import { adiarCasa, casaDoDia, marcarCasa, type CasaDoDia } from "../casaDb";
 import { sincronizar } from "../syncDb";
-import { diasAte, duracao, inicioDaSemana, interpretar, minutos, passosPara, reais, sequencia, somarDias, deIso, cabeNoDia, type Sugestao } from "../vida";
+import { diasAte, duracao, interpretar, minutos, passosPara, reais, somarDias, deIso, cabeNoDia, type Sugestao } from "../vida";
 import {
-  anotarEntrada, compromissosDe, concluirTarefa, contasAbertas, estadosDosDias, excluirTarefa, lerHoraParar, lerMetaFoco, listarEntrada,
+  anotarEntrada, compromissosDe, concluirTarefa, contasAbertas, excluirTarefa, lerHoraParar, listarEntrada,
   marcarCompromisso, marcarRotina, pagarConta, passarTarefasParaAmanha, rotinaDoDia, salvarCompromisso, salvarConta, salvarItemRotina,
   salvarTarefa, tarefasAbertas, encerrarDia, tarefasFeitasHoje, triarEntrada, removerItemRotina,
   type Compromisso, type Conta, type Entrada, type ItemRotina, type Tarefa,
@@ -20,9 +20,8 @@ const dataCurta = (d: string, hoje: string) => {
   if (n < 0) return `atrasada ${-n} ${n === -1 ? "dia" : "dias"}`;
   return deIso(d).toLocaleDateString("pt-BR", { weekday: "short", day: "2-digit", month: "2-digit" });
 };
-const saudacao = () => { const h = new Date().getHours(); return h < 12 ? "Bom dia" : h < 18 ? "Boa tarde" : "Boa noite"; };
 
-/** Dia a dia: rotina, o que fazer hoje, compromissos, contas e a caixa de entrada. Uma coisa de cada vez. */
+/** Primeira parte da gaveta Vida (tela inicial): rotina, o que fazer hoje, compromissos, contas e a caixa de entrada. Uma coisa de cada vez. */
 export default function DiaADia({ onErro }: { onErro: (e: string) => void }) {
   const hoje = dataLocal();
   const [rotina, setRotina] = useState<ItemRotina[]>([]);
@@ -31,14 +30,13 @@ export default function DiaADia({ onErro }: { onErro: (e: string) => void }) {
   const [comps, setComps] = useState<Compromisso[]>([]);
   const [contas, setContas] = useState<Conta[]>([]);
   const [caixa, setCaixa] = useState<Entrada[]>([]);
-  const [seq, setSeq] = useState(0);
   const [parar, setParar] = useState("22:30");
 
   const carregar = () => Promise.all([
     rotinaDoDia(), tarefasAbertas(), tarefasFeitasHoje(), compromissosDe(hoje, somarDias(hoje, 1)), contasAbertas(), listarEntrada(),
-    lerMetaFoco().then((m) => estadosDosDias(somarDias(inicioDaSemana(hoje), -60), m)), lerHoraParar(),
-  ]).then(([r, t, f, c, ct, cx, est, p]) => {
-    setRotina(r); setTarefas(t); setFeitas(f); setComps(c); setContas(ct); setCaixa(cx); setSeq(sequencia(est, hoje).dias); setParar(p);
+    lerHoraParar(),
+  ]).then(([r, t, f, c, ct, cx, p]) => {
+    setRotina(r); setTarefas(t); setFeitas(f); setComps(c); setContas(ct); setCaixa(cx); setParar(p);
   }).catch((e) => onErro(String(e)));
   useEffect(() => { carregar(); }, []);
   const fazer = (p: Promise<unknown>) => p.then(carregar).catch((e) => onErro(String(e)));
@@ -46,26 +44,18 @@ export default function DiaADia({ onErro }: { onErro: (e: string) => void }) {
   const deHoje = tarefas.filter((t) => t.data && t.data <= hoje);
   const semData = tarefas.filter((t) => !t.data);
   const depois = tarefas.filter((t) => t.data && t.data > hoje).slice(0, 5);
-  const contasPerto = contas.filter((c) => diasAte(c.vencimento, hoje) <= 10);
+  const contasPerto = contas.filter((c) => diasAte(c.vencimento, hoje) <= 3);
   const agora = new Date();
   const cabe = cabeNoDia(deHoje.reduce((s, t) => s + (t.minutos || 0), 0), agora.getHours() * 60 + agora.getMinutes(), minutos(parar));
   const rotinaFeita = rotina.filter((r) => r.feito).length;
 
   return (
-    <div className="grid gap-6">
-      <header>
-        <div className="eyebrow">{deIso(hoje).toLocaleDateString("pt-BR", { weekday: "long", day: "numeric", month: "long" })}</div>
-        <h2 className="mt-1 font-display text-[26px]">{saudacao()}.</h2>
-        <p className="mt-1 text-[13px] text-ink-3">
-          {deHoje.length ? <>Hoje: {deHoje.length} {deHoje.length === 1 ? "tarefa" : "tarefas"} ({duracao(cabe.planejados)}) · livre até {parar}: {duracao(cabe.livres)}{!cabe.cabe && <span className="font-semibold text-brass"> — não cabe tudo; escolha o que vai para amanhã</span>}</> : "Nada marcado para hoje. Anote abaixo o que precisa fazer."}
-          {seq > 0 && <span className="ml-2 inline-flex items-center gap-1 text-brass"><Flame size={13} /> {seq} {seq === 1 ? "dia" : "dias"} seguidos</span>}
-        </p>
-      </header>
-
+    <div className="mb-3 grid gap-3">
+      {deHoje.length > 0 && <p className="text-[13px] text-ink-3">{deHoje.length} {deHoje.length === 1 ? "tarefa" : "tarefas"} ({duracao(cabe.planejados)}) · livre até {parar}: {duracao(cabe.livres)}{!cabe.cabe && <span className="font-semibold text-brass"> — não cabe tudo; escolha o que passa para amanhã</span>}</p>}
       <Anotar hoje={hoje} onSalvo={carregar} onErro={onErro} />
 
-      <div className="grid gap-6 lg:grid-cols-2">
-        <Bloco titulo="Rotina" extra={`${rotinaFeita}/${rotina.length}`}>
+      <div className="grid gap-3">
+        <Bloco titulo="Rotina" extra={`${rotinaFeita}/${rotina.length}`} fechado>
           {rotina.map((r) => (
             <Linha key={r.id} feito={r.feito} onMarcar={() => fazer(marcarRotina(r.id, !r.feito))} onExcluir={() => fazer(removerItemRotina(r.id))}>
               {r.hora && <span className="mr-2 tabular-nums text-ink-3">{r.hora}</span>}{r.titulo}
@@ -77,10 +67,9 @@ export default function DiaADia({ onErro }: { onErro: (e: string) => void }) {
           }} />
         </Bloco>
 
-        <CasaHoje hoje={hoje} onErro={onErro} />
+        <CasaHoje hoje={hoje} onErro={onErro} fechado />
 
-        <Bloco titulo="Compromissos" extra="hoje e amanhã">
-          {comps.length === 0 && <Vazio>Nenhum compromisso.</Vazio>}
+        {comps.length > 0 && <Bloco titulo="Compromissos" extra="hoje e amanhã">
           {comps.map((c) => (
             <Linha key={c.id} feito={!!c.feito} onMarcar={() => fazer(marcarCompromisso(c.id, !c.feito))}>
               <span className="mr-2 tabular-nums text-ink-3">{c.data === hoje ? "" : "amanhã "}{c.hora ?? ""}</span>{c.titulo}
@@ -88,19 +77,17 @@ export default function DiaADia({ onErro }: { onErro: (e: string) => void }) {
               {c.sair_antes_min > 0 && c.hora && <span className="text-brass"> · sair {String(Math.floor((minutos(c.hora) - c.sair_antes_min) / 60)).padStart(2, "0")}:{String((minutos(c.hora) - c.sair_antes_min) % 60).padStart(2, "0")}</span>}
             </Linha>
           ))}
-        </Bloco>
+        </Bloco>}
 
-        <Bloco titulo="Fazer hoje" extra={feitas.length ? `${feitas.length} feita${feitas.length > 1 ? "s" : ""}` : undefined}>
-          {deHoje.length === 0 && <Vazio>Nada para hoje.</Vazio>}
+        {deHoje.length + feitas.length > 0 && <Bloco titulo="Fazer hoje" extra={feitas.length ? `${feitas.length} feita${feitas.length > 1 ? "s" : ""}` : undefined}>
           {deHoje.map((t) => <ItemTarefa key={t.id} t={t} hoje={hoje} fazer={fazer} />)}
           {feitas.map((t) => <Linha key={t.id} feito onMarcar={() => fazer(concluirTarefa(t.id, false))}>{t.titulo}</Linha>)}
           {deHoje.length > 0 && (
             <button onClick={() => fazer(passarTarefasParaAmanha().then(() => encerrarDia()))} className="mt-2 text-[12.5px] text-ink-3 underline hover:text-ink">Encerrar o dia: passar o que sobrou para amanhã</button>
           )}
-        </Bloco>
+        </Bloco>}
 
-        <Bloco titulo="Contas" extra="próximos 10 dias">
-          {contasPerto.length === 0 && <Vazio>Nenhuma conta vencendo.</Vazio>}
+        {contasPerto.length > 0 && <Bloco titulo="Contas" extra="vencendo">
           {contasPerto.map((c) => {
             const n = diasAte(c.vencimento, hoje);
             return (
@@ -111,7 +98,7 @@ export default function DiaADia({ onErro }: { onErro: (e: string) => void }) {
               </div>
             );
           })}
-        </Bloco>
+        </Bloco>}
 
         {(semData.length > 0 || depois.length > 0) && (
           <Bloco titulo="Depois" extra="sem data e próximos dias">
@@ -196,7 +183,13 @@ function ItemTarefa({ t, hoje, fazer }: { t: Tarefa; hoje: string; fazer: (p: Pr
   );
 }
 
-function Bloco({ titulo, extra, children }: { titulo: string; extra?: string; children: React.ReactNode }) {
+function Bloco({ titulo, extra, fechado, children }: { titulo: string; extra?: string; /** começa recolhido */ fechado?: boolean; children: React.ReactNode }) {
+  if (fechado) return (
+    <details className="group/b self-start rounded-lg border border-line bg-surface p-4">
+      <summary className="flex cursor-pointer list-none items-baseline gap-2"><h3 className="font-display text-[18px]">{titulo}</h3>{extra && <span className="text-[12px] text-ink-3">{extra}</span>}<ChevronDown size={15} className="ml-auto self-center text-ink-3 transition-transform group-open/b:rotate-180" /></summary>
+      <div className="mt-2">{children}</div>
+    </details>
+  );
   return (
     <section className="rounded-lg border border-line bg-surface p-4">
       <div className="mb-2 flex items-baseline gap-2"><h3 className="font-display text-[18px]">{titulo}</h3>{extra && <span className="text-[12px] text-ink-3">{extra}</span>}</div>
@@ -224,10 +217,8 @@ function NovoItem({ placeholder, onAdd }: { placeholder: string; onAdd: (t: stri
   );
 }
 
-const Vazio = ({ children }: { children: React.ReactNode }) => <p className="py-2 text-[13px] text-ink-3">{children}</p>;
-
 /** Casa hoje: 3 tarefas por dia (o resto em "Ver todas"); o que não for feito passa para o dia seguinte. Marca e sincroniza com o celular na hora. */
-export function CasaHoje({ hoje, onErro }: { hoje: string; onErro: (e: string) => void }) {
+export function CasaHoje({ hoje, onErro, fechado }: { hoje: string; onErro: (e: string) => void; fechado?: boolean }) {
   const [lista, setLista] = useState<CasaDoDia[]>([]);
   const [todas, setTodas] = useState(false);
   const carregar = () => casaDoDia(hoje).then(setLista).catch((e) => onErro(String(e)));
@@ -238,7 +229,7 @@ export function CasaHoje({ hoje, onErro }: { hoje: string; onErro: (e: string) =
   const mostra = todas ? lista : tres;
   const feitas = tres.filter((t) => t.feito).length;
   return (
-    <Bloco titulo="Casa hoje" extra={`${feitas}/${tres.length}`}>
+    <Bloco titulo="Casa hoje" extra={`${feitas}/${tres.length}`} fechado={fechado}>
       {turnos.map((tu) => {
         const itens = mostra.filter((t) => t.turno === tu);
         if (!itens.length) return null;

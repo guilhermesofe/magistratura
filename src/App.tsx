@@ -5,7 +5,7 @@ import SyncCelular from "./components/SyncCelular";
 import EscolhaTema from "./components/EscolhaTema";
 import { backupNoDrive, sincronizar } from "./syncDb";
 import { AvisoSessao } from "./components/AvisoSessao";
-import { CircleCheck, Globe, LayoutDashboard, Library, ListChecks, Scale, X, Sun, HeartPulse } from "lucide-react";
+import { CircleCheck, Globe, LayoutDashboard, Library, ListChecks, Menu as MenuIcone, Scale, X } from "lucide-react";
 import { invoke } from "@tauri-apps/api/core";
 import { Logotipo } from "./components/Marca";
 import RelogioTimer from "./components/RelogioTimer";
@@ -37,14 +37,12 @@ import { dataLocal } from "./sm2";
 import CicloIntensivoI from "./components/CicloIntensivoI";
 import type { PedidoQuestoes } from "./components/AgendaDia";
 
-type Aba = "dia" | "vida" | "hoje" | "biblioteca" | "sites" | "questoes";
+type Aba = "hoje" | "biblioteca" | "sites" | "questoes";
 const ABAS = [
-  { id: "dia", rotulo: "Dia a dia", Icone: Sun },
-  { id: "vida", rotulo: "Vida", Icone: HeartPulse },
-  { id: "hoje", rotulo: "Revisões de hoje", Icone: LayoutDashboard },
+  { id: "hoje", rotulo: "Agora", Icone: LayoutDashboard },
   { id: "biblioteca", rotulo: "Biblioteca", Icone: Library },
   { id: "questoes", rotulo: "Questões comentadas", Icone: ListChecks },
-  { id: "sites", rotulo: "Configurações (logins)", Icone: Globe },
+  { id: "sites", rotulo: "Configurações", Icone: Globe },
 ] as const;
 
 export interface Painel {
@@ -57,7 +55,7 @@ export interface Painel {
 export default function App() {
   const [abaGuardada, setAba] = useLembrado<Aba>("aba", "hoje");
   // aba lembrada de uma tela que não existe mais: volta para o agora
-  const aba: Aba = (["dia", "vida", "hoje", "biblioteca", "sites", "questoes"] as string[]).includes(abaGuardada) ? abaGuardada : "hoje";
+  const aba: Aba = (["hoje", "biblioteca", "sites", "questoes"] as string[]).includes(abaGuardada) ? abaGuardada : "hoje";
   const [menu, setMenu] = useState(false); // modo guiado: o menu fica escondido
   const [painel, setPainel] = useState<Painel>({ fila: [], agendadas: 0, concluidos: 0, carga: [] });
   const [materias, setMaterias] = useState<Materia[]>([]);
@@ -65,7 +63,6 @@ export default function App() {
   const [aviso, setAviso] = useState<string | null>(null);
   // Fluxo da sessão: modal olfativo obrigatório → estudo
   const [item, setItem] = useState<ItemFila | null>(null);
-  const [metaHoje, setMetaHoje] = useState<number | null>(null);
   const [ambientePronto, setAmbientePronto] = useState(false);
   // Botão "Ir" da programação: abre a aba de questões já na bateria ou nas questões das aulas do dia
   const [pedidoQuestoes, setPedidoQuestoes] = useState<PedidoQuestoes | null>(null);
@@ -152,11 +149,6 @@ export default function App() {
             >
               <Icone size={16} strokeWidth={1.75} className={aba === id ? "text-brass" : ""} />
               {rotulo}
-              {id === "hoje" && (metaHoje ?? 0) > 0 && (
-                <span className="num ml-auto rounded-full bg-brand px-1.5 text-[11px] font-semibold text-brand-ink">
-                  {metaHoje}
-                </span>
-              )}
             </button>
           ))}
         </nav>
@@ -166,7 +158,6 @@ export default function App() {
           className="mt-5 flex items-center gap-2.5 rounded-lg border border-line px-2.5 py-2 text-[13.5px] font-medium text-ink-2 hover:border-brass hover:text-ink"
         >
           <ListChecks size={16} strokeWidth={1.75} className="text-brass" /> Abrir o G7
-          <span className="ml-auto text-[10.5px] text-ink-3">questões</span>
         </button>
 
         <button
@@ -174,7 +165,6 @@ export default function App() {
           className="mt-2 flex items-center gap-2.5 rounded-lg border border-brass/40 px-2.5 py-2 text-left text-[13.5px] font-medium text-ink-2 transition-colors hover:border-brass hover:text-ink"
         >
           <Scale size={16} strokeWidth={1.75} className="text-brass" /> Vade Mecum
-          <span className="ml-auto text-[10.5px] text-ink-3">nova janela</span>
         </button>
 
         <SyncCelular />
@@ -182,25 +172,15 @@ export default function App() {
       </aside>
 
       <div className="min-w-0 flex-1">
-        <header className="sticky top-0 z-20 border-b border-line bg-paper/85 backdrop-blur-md">
+        <header className="sticky top-0 z-20 bg-paper/85 backdrop-blur-md">
           <AvisoSessao />
           <div className="mx-auto flex max-w-5xl items-center gap-4 px-8 py-4">
             <div className="flex min-w-0 flex-1 items-center gap-3">
-              <button onClick={() => setMenu(!menu)} className="rounded-md border border-line px-2.5 py-1 text-[12.5px] text-ink-3 hover:text-ink">{menu ? "Fechar menu" : "Menu"}</button>
-              {aba !== "hoje" && <button onClick={() => { setAba("hoje"); setMenu(false); }} className="rounded-md bg-ink px-3 py-1 text-[12.5px] font-semibold text-paper">← Voltar para o agora</button>}
+              <button onClick={() => setMenu(!menu)} aria-label={menu ? "Fechar menu" : "Menu"} title="Menu" className="rounded-md p-1.5 text-ink-3 hover:bg-sunken hover:text-ink">{menu ? <X size={18} /> : <MenuIcone size={18} />}</button>
+              {aba !== "hoje" && <button onClick={() => { setAba("hoje"); setMenu(false); }} className="text-[13px] text-ink-2 hover:text-ink">← Agora</button>}
             </div>
-            <div className="hidden text-right sm:block">
-              <div className="text-[13px] font-medium text-ink-2 first-letter:uppercase">
-                {new Date().toLocaleDateString("pt-BR", { weekday: "long" })}
-              </div>
-              <div className="num text-[12px] text-ink-3">
-                {new Date().toLocaleDateString("pt-BR", { day: "2-digit", month: "long", year: "numeric" })}
-              </div>
-            </div>
+            <span className="hidden text-[13px] text-ink-3 sm:block">{new Date().toLocaleDateString("pt-BR", { weekday: "long", day: "numeric", month: "long" })}</span>
             <RelogioTimer />
-            <span className="grid h-9 w-9 place-items-center rounded-md border border-brass/50 font-display text-[15px] uppercase text-brass">
-              G
-            </span>
           </div>
           {/* Navegação compacta para janelas estreitas */}
           <nav className={`${menu ? "flex" : "hidden"} gap-1 px-6 pb-2 md:hidden`}>
@@ -228,33 +208,21 @@ export default function App() {
             </div>
           )}
           <div key={aba} className="surgir">
-            {aba === "dia" && <DiaADia onErro={setErro} />}
-            {aba === "vida" && <Vida onErro={setErro} />}
-            {/* Aula nova conforme pref aula.semana (seg/sex Intensivo II, qua/dom Complementares) */}
-            {aba === "hoje" && (() => {
-              const ciclo = <CicloIntensivoI onErro={setErro} />;
-              return (
-                <AgoraFaca
-                  passos={{
-                    aula: [() => <BlocosAula onErro={setErro} />],
-                    ciclo: [(prox) => <CicloIntensivoI auto onVazio={prox} onErro={setErro} />],
-                    prova: [() => <ProvaDoDia direto />],
-                    revisoes: [(prox) => <JogoDoDia onFim={prox} />, (prox) => <CicloIntensivoI auto onVazio={prox} onErro={setErro} />, () => <CadernoErros onErro={setErro} />],
-                    galeria: [() => <GaleriaDoDia onErro={setErro} />],
-                    casa: [() => <section className="mb-8 rounded-lg border border-line bg-surface p-5"><CasaHoje hoje={dataLocal()} onErro={setErro} /></section>],
-                  }}
-                  todos={<>
-                    <BlocosAula onErro={setErro} />
-                    <ProvaDoDia />
-                    {ciclo}
-                    <RitmoG7 onErro={setErro} />
-                    <GaleriaDoDia onErro={setErro} />
-                    <CadernoErros onErro={setErro} />
-                    <MetaDoDia painel={painel} materias={materias} onIniciar={setItem} onMeta={(ids) => setMetaHoje(ids.length)} onAtualizar={recarregar}
-                      onQuestoes={(p) => { setPedidoQuestoes(p); setAba("questoes"); }} onAviso={setAviso} />
-                  </>} />
-              );
-            })()}
+            {/* Uma coisa de cada vez: terminou, aparece a próxima (a fila é do usuário: "Meu dia" → Arrumar) */}
+            {aba === "hoje" && <AgoraFaca cartoes={{
+              aula: (a) => <BlocosAula onErro={setErro} onCompleta={a.feito} onOutra={a.mais} />,
+              prova: (a) => <ProvaDoDia onFeita={a.feito} />,
+              jogo: (a) => <JogoDoDia onFim={a.seguir} />,
+              ciclo: (a) => <CicloIntensivoI umaPorVez onVazio={a.vazio} onErro={setErro} />,
+              erros: (a) => <CadernoErros onVazio={a.vazio} onErro={setErro} />,
+              galeria: (a) => <GaleriaDoDia onVazio={a.vazio} onErro={setErro} />,
+              casa: () => <CasaHoje hoje={dataLocal()} onErro={setErro} />,
+            }} gavetas={[
+              { rotulo: "Vida", corpo: () => <><DiaADia onErro={setErro} /><Vida onErro={setErro} /></> },
+              { rotulo: "Andamento", corpo: () => <><RitmoG7 onErro={setErro} />
+                <MetaDoDia painel={painel} materias={materias} onIniciar={setItem} onAtualizar={recarregar}
+                  onQuestoes={(p) => { setPedidoQuestoes(p); setAba("questoes"); }} onAviso={setAviso} /></> },
+            ]} />}
             {aba === "biblioteca" && <Biblioteca materias={materias} onSalvo={salvo} onErro={setErro} onIniciar={setItem} />}
             {aba === "questoes" && <Questoes onErro={setErro} pedido={pedidoQuestoes} />}
             {aba === "sites" && <SitesContas materias={materias} onSalvo={salvo} onErro={setErro} />}

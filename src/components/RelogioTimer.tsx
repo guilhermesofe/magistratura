@@ -38,10 +38,7 @@ export default function RelogioTimer() {
 
   return (
     <div className="relative flex items-center gap-2">
-      <div className="text-right">
-        <div className="num font-display text-[20px] leading-none tabular-nums">{fmtHora(agora)}</div>
-        <div className="text-[10.5px] text-ink-3">Brasília</div>
-      </div>
+      <div className="num font-display text-[20px] leading-none tabular-nums" title="Horário de Brasília">{fmtHora(agora)}</div>
       {ativo ? (
         <div className="flex items-center gap-1 rounded-md border border-brass/60 px-2 py-1">
           <span className="num tabular-nums text-[15px] font-semibold">{mmss(seg ?? 0)}</span>
@@ -51,7 +48,7 @@ export default function RelogioTimer() {
       ) : acabou ? (
         <button onClick={() => setAcabou(false)} className="animate-pulse rounded-md bg-brand px-2.5 py-1.5 text-[13px] font-semibold text-brand-ink">Tempo! ok</button>
       ) : (
-        <button onClick={() => setAberto(!aberto)} title="Cronômetro" className="rounded-md border border-line p-2 text-ink-2 hover:border-brass"><Timer size={15} /></button>
+        <button onClick={() => setAberto(!aberto)} title="Cronômetro" className="rounded-md p-2 text-ink-3 hover:bg-sunken hover:text-ink"><Timer size={15} /></button>
       )}
       {aberto && !ativo && (
         <div className="absolute right-0 top-full z-30 mt-2 flex items-center gap-2 rounded-lg border border-line bg-surface p-3 shadow-lg">

@@ -4,7 +4,7 @@ import Arena from "./jogos/Arena";
 import { aulaDoDia, lerPreferencia } from "../db";
 import { cicloDeHoje } from "../cicloDb";
 
-/** Revisões (19h20): 10 min de jogo com o conteúdo do dia — a aula de hoje e as aulas da revisão. */
+/** 10 min de jogo com o conteúdo do dia — a aula de hoje e as aulas da revisão. */
 export default function JogoDoDia({ onFim }: { onFim: () => void }) {
   const [ids, setIds] = useState<number[] | null>(null);
   useEffect(() => {

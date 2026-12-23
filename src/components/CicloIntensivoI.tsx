@@ -5,18 +5,16 @@ import { cicloDeHoje, type AulaCiclo } from "../cicloDb";
 import RevisaoGuiada from "./RevisaoGuiada";
 
 /** Revisões de hoje: as aulas do Intensivo I do dia (fila em rodízio + ciclo 7/30/60/90/180), com revisão guiada. */
-export default function CicloIntensivoI({ onErro, auto, onVazio }: { onErro: (e: string) => void; auto?: boolean; onVazio?: () => void }) {
+export default function CicloIntensivoI({ onErro, umaPorVez, onVazio }: { onErro: (e: string) => void; umaPorVez?: boolean; onVazio?: () => void }) {
   const [dados, setDados] = useState<Awaited<ReturnType<typeof cicloDeHoje>> | null>(null);
   const [aberta, setAberta] = useState<AulaCiclo | null>(null);
-  const [pausado, setPausado] = useState(false); // fechou no X: não reabre sozinho
   const carregar = () => cicloDeHoje().then(setDados).catch((e) => onErro(String(e)));
   useEffect(() => { carregar(); }, []);
   const lista = dados ? [...dados.vencidas, ...dados.novas] : [];
-  // Modo guiado: abre a próxima aula sozinho; sem nenhuma, passa para a etapa seguinte
+  // sem nenhuma aula para hoje (ou terminou a última): passa para o próximo passo do dia
   useEffect(() => {
-    if (!auto || !dados || aberta || pausado) return;
-    if (lista.length) setAberta(lista[0]); else onVazio?.();
-  }, [auto, dados, aberta, pausado]); // eslint-disable-line react-hooks/exhaustive-deps
+    if (dados && !aberta && !lista.length) onVazio?.();
+  }, [dados, aberta]); // eslint-disable-line react-hooks/exhaustive-deps
   if (!dados) return null;
 
   const minutos = lista.reduce((s, a) => s + tipoDeRevisao(a.etapa).minutos, 0);
@@ -40,7 +38,7 @@ export default function CicloIntensivoI({ onErro, auto, onVazio }: { onErro: (e:
           </button>
         )}
       </div>
-      {lista.length > 0 && (
+      {lista.length > 0 && !umaPorVez && (
         <ol className="mt-4 grid gap-1.5">
           {lista.map((a, i) => {
             const t = tipoDeRevisao(a.etapa);
@@ -57,7 +55,7 @@ export default function CicloIntensivoI({ onErro, auto, onVazio }: { onErro: (e:
         </ol>
       )}
       {aberta && <RevisaoGuiada aula={aberta} onErro={onErro}
-        onFechar={(feito) => { if (!feito) setPausado(true); setAberta(null); carregar(); }} />}
+        onFechar={() => { setAberta(null); carregar(); }} />}
     </section>
   );
 }
