@@ -212,6 +212,7 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - (20/12) Maquete antiga RETIRADA (CorredorObras.tsx apagado). Galeria por dentro com sanca de luz de ponta a ponta junto das paredes, spots dentro da sanca, piso com reflexo.
 - (20/12) Luz da galeria como na imagem de referência: branca neutra, arcos suaves na parede (penumbra total, sem cone duro), reflexo do piso esfumado, teto cinza médio, sanca de ponta a ponta.
 - (20/12) Obra que ESCURECE (ex.: quadro com moldura fazendo sombra): aumentar a luz própria da obra (brilho na textura) para não escurecer. SÓ nesses casos; esculturas e obras que não escurecem ficam como estão.
+- (23/12) PINTURA ESCURA NA PAREDE, usuário: "deixar mais claro". Quadro novo mostra a cor da própria imagem e clareia as sombras conforme a pintura (`telaClara` em `src/molduras.ts`); a que já é clara não muda. Automático para todo quadro com moldura escolhida pelo app.
 - Salas da galeria: cada sala é uma apostila diferente. Sala 1 (sanca) → entrada à esquerda no fim → sala 2 (claraboia, mais larga e curta) → entrada à esquerda no fim → sala 3 (lisa: caixa branca, teto liso com spots pequenos). Próxima sala: parede solta no meio com obra grande + banco de pedra, fitas de luz no teto.
 - Porta entre salas é sempre só um buraco na parede, do chão ao teto (sem batente, verga ou folha).
 - Por enquanto as obras ficam só na primeira sala.

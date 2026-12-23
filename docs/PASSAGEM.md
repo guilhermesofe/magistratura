@@ -1,5 +1,7 @@
 # Passagem — Galerias (21/12, tarde)
 
+- **Pinturas mais claras (23/12):** `telaClara`/`clareiaSombras` em `src/molduras.ts` (Embaixadores e Síndicos). O do fundo (Amor Sacro) segue com o ajuste próprio dele.
+
 - **Fio em destaque (23/12):** mouse num número destaca os fios dele e apaga o resto (`Fios` em `Leitor.tsx`).
 
 - **Poste com legenda em toda obra (23/12):** `src/posteDaObra.ts` + `public/galerias/legendas.json` + `salas/poste-placa.glb` (tirado do modelo do usuário por `scripts/poste-placa.py`, 29 KB). Os Embaixadores foram para o fundo da parede direita (`NA_PAREDE`). Obra nova: pôr a legenda no JSON (o teste cobra). Falta conferir na ficha do museu de Lyon (site bloqueado aqui) as medidas do Chinard, vindas só do resumo da busca.

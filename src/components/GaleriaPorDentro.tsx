@@ -20,7 +20,7 @@ import { EditorDoMapa, type MaoDoMapa, type ParedeDoMapa } from "./EditorDoMapa"
 import { colarNaPeca, type Adesivo, type AdesivosPorObra } from "../adesivos";
 import { cartelaDoTitulo, descartarCartela } from "./TituloDaObra";
 import { lugarDoPoste, posteDaObra } from "../posteDaObra";
-import { vestirQuadro } from "../molduras";
+import { telaClara, vestirQuadro } from "../molduras";
 import { ouro } from "../ouro";
 import { guardaDaEscada, naCurvaDoVidro, vidroCurvo } from "../guardaDaEscada";
 import { alturaDaEscada, construirForma, dentroDaPlanta, DOMO, domoDeCeu, ehForma, ESCADA, FORMAS, MEDIDAS_FORMA, esculturaNoLugar, luzNoTeto, pisoComEscadas, planta, quadroNaParede, type FormaSala } from "../salasForma";
@@ -1025,6 +1025,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         // só nas obras que escurecem (quadro com moldura que faz sombra); esculturas não ganham brilho (pedido do usuário)
         const brilho = mural ? 0.75 : plana ? 0.45 : 0;
         if (brilho) pivo.traverse((m) => { const ms = m as THREE.Mesh; if (!ms.isMesh) return;
+          const pintura = q && !mural && /tela$/.test(ms.name) ? (ms.material as THREE.MeshStandardMaterial).map : null; if (pintura?.image) { ms.material = telaClara(pintura); return; } // a pintura não escurece com a luz da sala
           const novos = ([] as THREE.Material[]).concat(ms.material).map((mt) => { const c = mt.clone() as THREE.MeshStandardMaterial;
             if (c.emissive) { c.emissive = c.map ? new THREE.Color(0xffffff) : c.color.clone() /* sem textura: brilha na própria cor (moldura escura continua escura) */; c.emissiveMap = c.map ?? null; c.emissiveIntensity = c.map ? brilho : brilho * 0.4; } if (mural && c.emissive) { c.emissive.copy(c.color); c.emissiveIntensity = c.map ? 0.8 : 0.6; c.color.multiplyScalar(0.18); c.transparent = true; ms.renderOrder = 1; /* desenhado depois do brilho pintado nos cantos da parede, que passaria por cima */ } /* luz por igual: a sanca não faz faixa na pintura */ return c; });
           ms.material = Array.isArray(ms.material) ? novos : novos[0]; });

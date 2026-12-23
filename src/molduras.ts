@@ -49,6 +49,17 @@ export function tomDaPintura(img: CanvasImageSource & { width: number; height: n
   return { luz: luz / n, viva: viva / n, calor: calor / n };
 }
 
+/** Quanto clarear as sombras de uma pintura (expoente): escura clareia mais, a que já é clara fica como é (1). luz: claridade média (0 a 1). */
+export const clareiaSombras = (luz: number) => Math.min(1, 0.5 + 1.1 * luz);
+/** A pintura com a cor da própria imagem: a luz da sala e o tom de cinema da câmera apagavam as sombras (pedido do usuário, 23/12: "deixar mais claro").
+ *  Clareia só a claridade: a cor não lava. */
+export function telaClara(mapa: THREE.Texture) {
+  const k = clareiaSombras(tomDaPintura(mapa.image as HTMLImageElement).luz).toFixed(3), m = new THREE.MeshBasicMaterial({ map: mapa, toneMapped: false });
+  m.onBeforeCompile = (s) => { s.fragmentShader = s.fragmentShader.replace("#include <map_fragment>", `#include <map_fragment>
+    float luzT = max(dot(diffuseColor.rgb, vec3(0.2126, 0.7152, 0.0722)), 0.0004); diffuseColor.rgb = min(diffuseColor.rgb * pow(luzT, ${k} - 1.0), vec3(1.0));`); };
+  m.customProgramCacheKey = () => `tela${k}`; return m;
+}
+
 /** Proporção da abertura (largura/altura) já de frente; se a moldura for "em pé" e o quadro "deitado" (ou o contrário),
  *  ela é girada 90° (os cantos são iguais), para nunca esticar demais. */
 function razaoDa(m: Moldura) {
