@@ -1,4 +1,5 @@
 # Passagem — Galerias (21/12, tarde)
+- QUADRO DO FUNDO MENOR (23/12): `TAM_FUNDO` = 0,73 em `GaleriaPorDentro` (Amor Sacro, Empresarial Intensivo II aula 1). Os números são guardados na medida da peça, por isso acompanham sozinhos.
 - OBRAS DE FRENTE, PORTAS À ESQUERDA, BARRA (23/12): frente de cada obra de Constitucional 1 em `FRENTE` (`GaleriaPorDentro`), igual nas duas paredes. Saídas de Constitucional e Administrativo de volta à esquerda (água e tanques acompanham; mapa salvo não muda: se caiu num vão de porta, aparece na parede da frente). `preparar(i)` começa a 5 m da porta, mostra barra (`passo`), abre em 20 s mesmo com falha.
 - ÁGUA DO LEÃO (22/12): as bicas das salas 5, 16 e 17 de Constitucional nascem dentro da garganta (`GARGANTA` em `src/pedraCivica.ts`).
 - PINGOS NATURAIS (22/12): gotas e véus refeitos em `src/agua.ts`, valem para as 21 salas de Constitucional. O desenho da queda anda no tempo (uv.y = segundos), por isso acelera; cada gota sorteia outro voo na placa de vídeo; o tamanho segue a altura da tela (`tela`).

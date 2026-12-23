@@ -51,6 +51,7 @@ export const ESTILOS: EstiloSala[] = ["sanca", "claraboia", "lisa", "pilares", "
 const PORTA_FOLGA = 3; // trecho livre no fim da sala 1, onde fica a porta (só um vão na parede)
 /** Quadro que toma a parede do FUNDO da sala, de ponta a ponta, sem cortar nem esticar (pedido do usuário). */
 const NO_FUNDO = ["galerias/empresarial-2-fundo#200"];
+const TAM_FUNDO = 0.73; // quadro do fundo em relação à parede cheia (pedido do usuário, 23/12: menor, na mesma proporção e centralizado)
 const doFundo = (o: { galeria: string; obra: string }) => NO_FUNDO.includes(`${o.galeria}#${o.obra}`);
 const NA_VITRINE = ["galerias/constitucional-1#700", "galerias/constitucional-1#900"];
 
@@ -977,7 +978,8 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
           const baixo = lugarNogueira(est, idx).luz[1] < 3, k = Math.min(1, (plana ? (est === "nichosluz" ? 1.7 : 1.9) : 2.2) / Math.max(tam.z, plana ? 0 : tam.x), (plana ? (baixo ? 1.6 : 2.6) : baixo ? 2.5 : 3.6) / tam.y);
           if (k < 1) { pivo.scale.multiplyScalar(k); tam.multiplyScalar(k); }
         }
-        if (mural) { const k = Math.min((LARG - 0.7) / tam.z, 4.2 / tam.y); pivo.scale.multiplyScalar(k); tam.multiplyScalar(k); }
+        let sobe = 0; // tudo diminui junto (pintura, moldura e os números presos nela), em volta do mesmo centro
+        if (mural) { const cheio = Math.min((LARG - 0.7) / tam.z, 4.2 / tam.y), k = cheio * TAM_FUNDO; sobe = (tam.y * (cheio - k)) / 2; pivo.scale.multiplyScalar(k); tam.multiplyScalar(k); }
         const marmore = NO_MARMORE.includes(`${o.galeria}#${o.obra}`) && plana && !pequena && !ehForma(est) && !ehNogueira(est);
         const x = lado * (LARG / 2 - tam.x / 2 - (plana && !pequena ? 0.03 : 0.6) - (marmore ? 0.05 : 0));
         if (marmore) { // faixa de mármore branco polido, do chão ao teto, mais larga que a obra
@@ -988,7 +990,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         }
         suporte.position.set(x, plana && !pequena ? Math.max(0.3, OLHO - tam.y / 2) : 0, z);
         let luzForma: { l: { x: number; y: number; z: number }; alvo: THREE.Vector3 } | null = null;
-        if (mural) { suporte.position.set(0, 0.1, -COMP + tam.x / 2 + 0.03); suporte.rotation.y = -Math.PI / 2; }
+        if (mural) { suporte.position.set(0, 0.1 + sobe, -COMP + tam.x / 2 + 0.03); suporte.rotation.y = -Math.PI / 2; }
         else if (ehNogueira(est)) { // salas de Administrativo: no meio de cada vão da parede, acima do lambri
           const gira = (dx: number, dz: number) => { suporte.rotation.y = Math.atan2(dx, dz) - Math.atan2(-lado, 0); }, q = lugarNogueira(est, idx), at = (d: number, y: number) => suporte.position.set(q.x + q.nx * d, q.y + y, q.z + q.nz * d);
           if (plana && !pequena) { const noNicho = est === "nichosluz" && tam.z < 1.76; at((noNicho ? -0.41 : 0.03) + tam.x / 2, Math.max(1.2, 2.05 - tam.y / 2)); }

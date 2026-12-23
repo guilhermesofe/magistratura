@@ -10,7 +10,7 @@ const q = new URLSearchParams(location.search);
 const OBRAS = ["100", "200", "300", "400", "500", "600", "700", "820", "900"];
 function Teste() {
   // &afixar=1: o clique numa obra prende um número ali (com o quadro), como no Leitor
-  const [nums, setNums] = useState<Record<string, { n: number; p: [number, number, number]; texto?: string; tam?: number }[]>>({});
+  const [nums, setNums] = useState<Record<string, { n: number; p: [number, number, number]; texto?: string; tam?: number }[]>>(JSON.parse(q.get("nums") ?? "{}")); (window as unknown as { __nums?: unknown }).__nums = nums; // &nums={"galerias/…#200":[{"n":1,"p":[x,y,z]}]}
   const [titulos, setTitulos] = useState<Record<string, string>>(JSON.parse(q.get("titulos") ?? "{}")); // &titulos={"galerias/…#100":"…"}
   const [adesivos, setAdesivos] = useState<Record<string, never[]>>({}); (window as unknown as { __adesivos?: unknown }).__adesivos = adesivos;
   const [mapas, setMapas] = useState<MapasPorSala>(JSON.parse(q.get("mapas") ?? "{}")); (window as unknown as { __mapas?: unknown }).__mapas = mapas;
