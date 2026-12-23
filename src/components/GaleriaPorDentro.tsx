@@ -228,6 +228,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       esf.scale.x = -1; esf.position.set(0, 1.6 - desce, -C / 2); g.add(esf); };
     const grafite = civ?.latao ?? new THREE.MeshStandardMaterial({ color: 0x3a3d41, roughness: 0.45, metalness: 0.5 });
     const blocos = new Map<THREE.Object3D, [number, number, number, number][]>(); // obstáculos no chão de cada sala: x, z, meia-largura, meia-profundidade
+    const curvas = new Map<THREE.Group, [number, number, number, number, number][]>(); // cantos curvos: centro, lado (x, z) e raio; anda-se até rente à curva
 
     // luz suave pintada (cone na parede, quadrado/disco de luz no piso): textura de degradê somada à cena
     const degrade = (forma: "cone" | "quadrado" | "disco" | "listras") => {
@@ -495,7 +496,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
           const ccx = sx * (L / 2 - R), ccz = sz > 0 ? -R : -C + R;
           const w = new THREE.Mesh(new THREE.CylinderGeometry(R, R, H, 40, 1, true, t0, Math.PI / 2), paredeOnda); w.position.set(ccx, H / 2, ccz); w.receiveShadow = true; g.add(w);
           const gl = new THREE.Mesh(new THREE.CylinderGeometry(R - 0.01, R - 0.01, 1.7, 40, 1, true, t0, Math.PI / 2), quente); gl.position.set(ccx, H - 0.85, ccz); g.add(gl);
-          bl.push([sx * (L / 2 - R / 3), sz > 0 ? -R / 3 : -C + R / 3, R / 3, R / 3]);
+          curvas.set(g, [...(curvas.get(g) ?? []), [ccx, ccz, sx, sz, R]]);
         }
         // sanca quente nas paredes retas: fita escondida + o brilho que desce pela parede
         const brilhoParede = (x: number, z: number, comp: number, giro: number) => {
@@ -902,6 +903,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       }
       if (tronco && Math.hypot(tmp.x - tronco.x, tmp.z - tronco.y) < 0.6) return false; // não atravessa o tronco
       if (tronco && canteiro && Math.abs(tmp.x - tronco.x) < canteiro && Math.abs(tmp.z - tronco.y) < canteiro) return false; // nem o canteiro
+      if (curvas.get(g)?.some(([cx, cz, sx, sz, R]) => (tmp.x - cx) * sx > 0 && (tmp.z - cz) * sz > 0 && Math.hypot(tmp.x - cx, tmp.z - cz) > R - m)) return false;
       if (blocos.get(g)?.some(([bx, bz, hw, hd]) => Math.abs(tmp.x - bx) < hw + 0.3 && Math.abs(tmp.z - bz) < hd + 0.3)) return false; // plintos, painéis, pilares
       const alt = pos.y - olho - g.position.y; // altura de quem anda, em relação ao piso desta sala
       if (ehNogueira(est)) { const h = pisoNogueira(est, tmp.x, tmp.z, alt); if (h !== null && Math.abs(h - alt) < 0.45) return true; }
@@ -1110,6 +1112,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     }
     (window as unknown as { __irPara?: (x: number, z: number, y: number, h?: number, p?: number) => void }).__irPara = (x, z, y, h = OLHO, p = 0) => { pos.set(x, h, z); olho = h; yaw = y; pitch = p; }; /* só para testes */
     (window as unknown as { __onde?: () => number[] }).__onde = () => [pos.x, pos.y, pos.z, yaw, pitch].map((q) => +q.toFixed(3)); /* só para testes */
+    (window as unknown as { __pode?: (x: number, z: number) => boolean }).__pode = (x, z) => pode(x, z); /* só para testes */
     (window as unknown as { __mapa?: () => unknown }).__mapa = () => ({ salas: salas.map((s) => { const b = caixaDe(s.g, s.L, s.C); return { est: s.est, x0: b.min.x, x1: b.max.x, z0: b.min.z, z1: b.max.z }; }), corr: corredores.map((c) => { const b = caixaDe(c.g, PORTA_L, c.len); return { x0: b.min.x, x1: b.max.x, z0: b.min.z, z1: b.max.z }; }) }); /* só para testes */
     // ——— salas acesas: só a sua e as vizinhas. Tudo (fotos, luzes, sombras, reflexo) é preparado aos poucos ANTES de aparecer ———
     type Vista = { salas: Set<number>; sombras: Set<number> };
