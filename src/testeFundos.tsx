@@ -25,6 +25,7 @@ function Teste() {
     afixar={afixando} focar={focar} adesivos={adesivos} onAdesivos={(c, l) => setAdesivos((m) => ({ ...m, [c]: l as never[] }))} titulos={titulos} onTitulo={(c, t) => setTitulos((m) => ({ ...m, [c]: t }))}
     onAfixar={(chave, p) => { const n = (nums[chave]?.length ?? 0) + 1; setNums({ ...nums, [chave]: [...(nums[chave] ?? []), { n, p, texto: "" }] }); setFocar(`${chave}|${n}`); }}
     onMudarNumero={(chave, n, muda) => setNums((m) => ({ ...m, [chave]: (m[chave] ?? []).map((x) => (x.n === n ? { ...x, ...muda } : x)) }))}
+    onMoverNumero={(chave, n, p, i) => setNums((m) => ({ ...m, [chave]: (m[chave] ?? []).map((x) => (x.n === n ? { ...x, ...(i ? { mais: (x as { mais?: [number, number, number][] }).mais?.map((q, j) => (j === i - 1 ? p : q)) } : { p }) } : x)) }))}
     onTirarNumero={(chave, n) => setNums((m) => ({ ...m, [chave]: (m[chave] ?? []).filter((x) => x.n !== n) }))}
     salas={Array.from({ length: Number(q.get("salas") ?? 4) }, (_, i) => ({ titulo: `Aula ${i + 1}`, obras: i === Number(q.get("obrasEm") ?? 0) ? obras : [], atual: i === Number(q.get("atual") ?? 0), estilo: q.get("administrativo") ? SALAS_ADMINISTRATIVO[(Number(q.get("de") ?? 0) + i) % 8] /* &administrativo=1&de=k */ : q.get("empresarial") ? SALAS_EMPRESARIAL[(Number(q.get("de") ?? 0) + i) % SALAS_EMPRESARIAL.length] /* &empresarial=1&de=k: salas de Empresarial a partir da k */ : i ? undefined : (q.get("estilo") as EstiloSala | null) ?? undefined, arvore: !i && q.get("arvore") ? "/galerias/salas/arvore-1.glb" : undefined }))} /></div>;
 }

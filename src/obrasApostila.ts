@@ -39,7 +39,17 @@ export function cartoesDasObras(numeros: NumeroObra[], pav: PavilhaoNaApostila):
 export const cabecalho = (texto: string) => texto.split("\n")[0];
 
 /** Número posto na obra (ponto 3D na peça) ligado por um fio a um trecho da apostila. */
-export interface FioObra { n: number; p: [number, number, number]; arquivo: string; pagina: number; x: number; y: number; texto?: string; tam?: number; contorno?: [number, number, number][] }
+export interface FioObra { n: number; p: [number, number, number]; arquivo: string; pagina: number; x: number; y: number; texto?: string; tam?: number; contorno?: [number, number, number][];
+  /** outros pontos da obra com este mesmo número */ mais?: P3[]; /** outros trechos da apostila (desta ou de outra aula) ligados a ele */ ligas?: Trecho[] }
+type P3 = [number, number, number];
+export interface Trecho { arquivo: string; pagina: number; x: number; y: number }
+export const pontosDoNumero = (f: { p: P3; mais?: P3[] }): P3[] => [f.p, ...(f.mais ?? [])];
+export const trechosDoNumero = (f: FioObra): Trecho[] => [{ arquivo: f.arquivo, pagina: f.pagina, x: f.x, y: f.y }, ...(f.ligas ?? [])];
+/** Troca a lista de pontos (o 1º é o principal, onde fica o quadro). Lista vazia não vale: o número fica como estava. */
+export const comPontos = (f: FioObra, l: P3[]): FioObra => { if (!l.length) return f; const { mais: _m, ...r } = f; return { ...r, p: l[0], ...(l.length > 1 ? { mais: l.slice(1) } : {}) }; };
+export const comTrechos = (f: FioObra, l: Trecho[]): FioObra => { if (!l.length) return f; const { ligas: _l, ...r } = f; return { ...r, ...l[0], ...(l.length > 1 ? { ligas: l.slice(1) } : {}) }; };
+export const trocar = <T,>(l: T[], i: number, v: T) => l.map((q, j) => (j === i ? v : q));
+export const semItem = <T,>(l: T[], i: number) => l.filter((_, j) => j !== i);
 export type FiosPorObra = Record<string, FioObra[]>;
 export const CHAVE_FIOS = "obra.fios";
 /** Títulos que o usuário escreve nas obras: { "galeria#obra": "título" }. */

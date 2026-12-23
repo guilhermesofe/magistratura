@@ -1,4 +1,5 @@
 # Passagem — Galerias (21/12, tarde)
+- UM NÚMERO, VÁRIOS PONTOS E TRECHOS (23/12): `FioObra.mais` (outros pontos na obra) e `FioObra.ligas` (outros trechos da apostila), opcionais: número antigo não muda. Contas em `src/obrasApostila.ts`; bolinhas em `bolinhas` (`ObraEm3D.tsx`); o quadro fica no 1º ponto à vista. Modo número: trecho → número existente liga; número da apostila → ponto da obra acrescenta. Número fora da vista não desenha mais fio até o canto da tela.
 - MAPA MENTAL, DOIS LADOS (23/12): no tema, botões "← Ramo" e "Ramo →". `ladosCertos` (`src/mapaMental.ts`): ideia arrastada para o outro lado passa a ser daquele lado (colchete e próximos ramos); mapa antigo é acertado ao abrir, sem mudar nada de lugar.
 - CANTOS DA SALA ONDA (23/12): o bloqueio dos cantos curvos era um quadrado (parava a 1,5 m da parede); agora segue a curva (`curvas`), a 0,4 m como no resto da sala.
 - QUADRO DO FUNDO MENOR (23/12): `TAM_FUNDO` = 0,73 em `GaleriaPorDentro` (Amor Sacro, Empresarial Intensivo II aula 1). Os números são guardados na medida da peça, por isso acompanham sozinhos.

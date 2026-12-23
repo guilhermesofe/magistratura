@@ -16,7 +16,7 @@ import { AdesivosNaObra, type CenaAdesivos } from "./AdesivosNaObra";
 import { colarNaPeca, lugarDoAdesivo, type Adesivo } from "../adesivos";
 import { CampoTitulo } from "./TituloDaObra";
 
-export interface NumeroNaObra { n: number; p: [number, number, number]; texto?: string; tam?: number; contorno?: [number, number, number][] }
+export interface NumeroNaObra { n: number; p: [number, number, number]; /** outros pontos com o mesmo número */ mais?: [number, number, number][]; texto?: string; tam?: number; contorno?: [number, number, number][] }
 interface Extras {
   numeros?: NumeroNaObra[]; cor?: string; chave?: string;
   /** título que o usuário escreve (salva sozinho) */
@@ -24,8 +24,10 @@ interface Extras {
   /** adesivos colados na obra (salvam sozinhos) */
   adesivos?: Adesivo[]; onAdesivos?: (l: Adesivo[]) => void;
   /** na obra aberta: mudar texto/tamanho, tirar e arrastar um número (tudo salva sozinho) */
-  onMudarNumero?: (n: number, muda: { texto?: string; tam?: number; contorno?: [number, number, number][] }) => void; onTirarNumero?: (n: number) => void; onMoverNumero?: (n: number, p: [number, number, number]) => void;
+  onMudarNumero?: (n: number, muda: { texto?: string; tam?: number; contorno?: [number, number, number][] }) => void; onTirarNumero?: (n: number) => void; onMoverNumero?: (n: number, p: [number, number, number], i: number) => void; /** tira só um dos pontos do número */ onTirarPonto?: (n: number, i: number) => void;
 }
+/** Cada ponto de cada número vira uma bolinha; só a do 1º ponto (i = 0) tem o quadro. */
+export const bolinhas = <T extends NumeroNaObra>(l: T[]) => l.flatMap((nn) => [nn.p, ...(nn.mais ?? [])].map((p, i) => ({ ...nn, p, i, muitos: !!nn.mais?.length })));
 
 const cache = new Map<string, Promise<GLTF>>();
 export const carregar = (galeria: string) => {
@@ -33,11 +35,12 @@ export const carregar = (galeria: string) => {
   return cache.get(galeria)!;
 };
 
-function Cena({ galeria, obra, style, onAmpliar, grande, numeros = [], cor = "#c0392b", chave, onMudarNumero, onTirarNumero, onMoverNumero, titulo, onTitulo, adesivos, onAdesivos }: { galeria: string; obra: string; style: React.CSSProperties; onAmpliar: () => void; grande: boolean } & Extras) {
+function Cena({ galeria, obra, style, onAmpliar, grande, numeros: numeros0 = [], cor = "#c0392b", chave, onMudarNumero, onTirarNumero, onMoverNumero, onTirarPonto, titulo, onTitulo, adesivos, onAdesivos }: { galeria: string; obra: string; style: React.CSSProperties; onAmpliar: () => void; grande: boolean } & Extras) {
   const caixa = useRef<HTMLDivElement>(null);
   const rotulos = useRef<(HTMLDivElement | null)[]>([]);
-  const nums = useRef(numeros); nums.current = numeros;
-  const arrasta = useRef<number | null>(null); // número sendo arrastado para outro ponto da obra
+  const numeros = bolinhas(numeros0), nums = useRef(numeros); nums.current = numeros;
+  const tirarPontoCb = useRef(onTirarPonto); tirarPontoCb.current = onTirarPonto;
+  const arrasta = useRef<number | null>(null), desde = useRef<[number, number] | null>(null); // número sendo arrastado para outro ponto da obra
   const moverCb = useRef(onMoverNumero); moverCb.current = onMoverNumero;
   // destaque: o número sob o mouse (ou sendo escrito) clareia a parte contornada dele
   const svg = useRef<SVGSVGElement>(null), ativo = useRef<number | null>(null), corRef = useRef(cor); corRef.current = cor;
@@ -127,13 +130,14 @@ function Cena({ galeria, obra, style, onAmpliar, grande, numeros = [], cor = "#c
     const ray = new THREE.Raycaster(); let solto: [number, number, number] | null = null;
     const narrasta = (e: PointerEvent) => {
       const i = arrasta.current; if (i === null || !obraGrupo) return;
+      if (desde.current) { if (Math.hypot(e.clientX - desde.current[0], e.clientY - desde.current[1]) < 4) return; desde.current = null; }
       const b = r.domElement.getBoundingClientRect();
       ray.setFromCamera(new THREE.Vector2(((e.clientX - b.left) / b.width) * 2 - 1, -((e.clientY - b.top) / b.height) * 2 + 1), cam);
       const hit = ray.intersectObject(obraGrupo, true)[0]; if (!hit) return;
       const l = obraGrupo.worldToLocal(hit.point.clone()); solto = [l.x, l.y, l.z];
       const nn = nums.current[i]; if (nn) nn.p = solto;
     };
-    const nsolta = () => { const i = arrasta.current; if (i === null) return; arrasta.current = null; ctl.enabled = grande; const nn = nums.current[i]; if (solto && nn) moverCb.current?.(nn.n, solto); solto = null; };
+    const nsolta = () => { const i = arrasta.current; if (i === null) return; arrasta.current = null; ctl.enabled = grande; const nn = nums.current[i]; if (solto && nn) moverCb.current?.(nn.n, solto, nn.i); else if (desde.current && nn?.muitos && confirm(`Tirar só este ponto do número ${nn.n}?`)) tirarPontoCb.current?.(nn.n, nn.i); solto = null; };
     window.addEventListener("pointermove", narrasta); window.addEventListener("pointerup", nsolta);
     const alturaPeca = () => new THREE.Box3().setFromObject(obraGrupo!).getSize(new THREE.Vector3());
     const naTela = (x: number, y: number) => { const b = r.domElement.getBoundingClientRect(); return new THREE.Vector2(((x - b.left) / b.width) * 2 - 1, -((y - b.top) / b.height) * 2 + 1); };
@@ -163,7 +167,7 @@ function Cena({ galeria, obra, style, onAmpliar, grande, numeros = [], cor = "#c
         const x = (v.x * 0.5 + 0.5) * w, y = (-v.y * 0.5 + 0.5) * hh;
         d.style.transform = `translate(${x}px, ${y}px)`;
         const c = d.lastElementChild as HTMLElement | null;
-        if (grande && c && c !== d.firstElementChild && v.z < 1) quadros.push({ c, x, y });
+        if (grande && !nn.i && c && c !== d.firstElementChild && v.z < 1) quadros.push({ c, x, y });
       });
       arrumarQuadros(quadros, w, hh); // um para cada lado, sem um tapar o outro
     };
@@ -183,14 +187,14 @@ function Cena({ galeria, obra, style, onAmpliar, grande, numeros = [], cor = "#c
       )}
       {grande && <Destaque ref={svg} />}
       {numeros.map((nn, i) => (
-        <div key={nn.n} ref={(d) => { rotulos.current[i] = d; }} className={`group absolute left-0 top-0 z-10 hover:z-20 focus-within:z-20 ${tracando !== null ? "invisible" : ""} ${colando ? "pointer-events-none opacity-40 [&_[data-quadro-numero]]:invisible" : ""}`} style={{ display: "none" }}
+        <div key={`${nn.n}|${nn.i}`} ref={(d) => { rotulos.current[i] = d; }} className={`group absolute left-0 top-0 z-10 hover:z-20 focus-within:z-20 ${tracando !== null ? "invisible" : ""} ${colando ? "pointer-events-none opacity-40 [&_[data-quadro-numero]]:invisible" : ""}`} style={{ display: "none" }}
           onPointerEnter={() => { ativo.current = nn.n; }} onPointerLeave={(e) => { if (ativo.current === nn.n && !e.currentTarget.contains(document.activeElement)) ativo.current = null; }}
           onFocus={() => { ativo.current = nn.n; }} onBlur={() => { if (ativo.current === nn.n) ativo.current = null; }}>
-          <div data-fio-num={!grande && chave ? `${chave}|${nn.n}` : undefined} title={grande ? "Arraste para mudar o número de lugar na obra" : undefined}
-            onPointerDown={grande ? (e) => { e.stopPropagation(); e.preventDefault(); arrasta.current = i; } : undefined}
+          <div data-fio-num={!grande && chave ? `${chave}|${nn.n}|${nn.i}` : undefined} title={grande ? (nn.muitos ? "Arraste para mudar de lugar · clique para tirar só este ponto" : "Arraste para mudar o número de lugar na obra") : undefined}
+            onPointerDown={grande ? (e) => { e.stopPropagation(); e.preventDefault(); arrasta.current = i; desde.current = [e.clientX, e.clientY]; } : undefined}
             className={`absolute -left-[9px] -top-[9px] grid h-[18px] w-[18px] place-items-center rounded-full border border-white/80 text-[10.5px] font-bold text-white shadow ${grande ? "cursor-grab touch-none active:cursor-grabbing" : "pointer-events-none"}`}
             style={{ background: cor }}>{nn.n}</div>
-          {grande && <QuadroDoNumero n={nn.n} cor={cor} texto={nn.texto ?? ""} tam={nn.tam ?? 14.5}
+          {grande && !nn.i && <QuadroDoNumero n={nn.n} cor={cor} texto={nn.texto ?? ""} tam={nn.tam ?? 14.5}
             onSalvar={(t) => onMudarNumero?.(nn.n, { texto: t })} onTam={(t) => onMudarNumero?.(nn.n, { tam: t })}
             onContornar={onMudarNumero && (() => { ativo.current = null; setTracando(nn.n); })} onTirarContorno={onMudarNumero && nn.contorno ? () => onMudarNumero(nn.n, { contorno: undefined }) : undefined}
             onTirar={onTirarNumero && (() => { if (confirm(`Tirar o número ${nn.n} desta obra?`)) onTirarNumero(nn.n); })} />}

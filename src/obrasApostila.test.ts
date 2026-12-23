@@ -67,3 +67,16 @@ describe("regra do usuário (22/12): número reinicia em cada obra, cor diferent
     expect(quantas).toBeGreaterThan(10);
   });
 });
+
+import { comPontos, comTrechos, pontosDoNumero, semItem, trechosDoNumero, trocar, type FioObra } from "./obrasApostila";
+describe("um número, vários pontos da obra e vários trechos da apostila", () => {
+  const f: FioObra = { n: 1, p: [0, 0, 0], arquivo: "a", pagina: 1, x: 0.1, y: 0.2, texto: "oi", contorno: [[1, 1, 1]] };
+  it("junta, muda e tira um só; texto e número ficam", () => {
+    const g = comTrechos(comPontos(f, [...pontosDoNumero(f), [1, 2, 3]]), [...trechosDoNumero(f), { arquivo: "b", pagina: 4, x: 0.5, y: 0.6 }]);
+    expect(pontosDoNumero(g)).toEqual([[0, 0, 0], [1, 2, 3]]); expect(trechosDoNumero(g).map((t) => t.arquivo)).toEqual(["a", "b"]); expect([g.n, g.texto, g.contorno]).toEqual([1, "oi", [[1, 1, 1]]]);
+    expect(pontosDoNumero(comPontos(g, trocar(pontosDoNumero(g), 1, [9, 9, 9])))[1]).toEqual([9, 9, 9]);
+    const h = comTrechos(comPontos(g, semItem(pontosDoNumero(g), 0)), semItem(trechosDoNumero(g), 0)); // tirou o principal: o outro assume
+    expect(h).toEqual({ ...f, p: [1, 2, 3], arquivo: "b", pagina: 4, x: 0.5, y: 0.6 });
+  });
+  it("número antigo continua igual e nunca fica sem ponto ou sem trecho", () => { expect(comPontos(f, pontosDoNumero(f))).toEqual(f); expect(comTrechos(f, trechosDoNumero(f))).toEqual(f); expect(comPontos(f, [])).toBe(f); expect(comTrechos(f, [])).toBe(f); });
+});
