@@ -20,7 +20,7 @@ export interface Seta { id: string; de: string; para: string; cor?: string; /** 
 /** o: chave da obra (sem ela: a sala); p (ponto) e n (para onde a superfície olha) nas medidas da obra ou da sala. */
 export interface Alvo { o?: string; p: [number, number, number]; n: [number, number, number] }
 /** p: ponto na parede e n: para onde ela olha (medidas da sala); m: metros por ponto do desenho. */
-export interface MapaMental { id: string; p: [number, number, number]; n: [number, number, number]; m: number; raiz: No; setas?: Seta[] }
+export interface MapaMental { id: string; p: [number, number, number]; n: [number, number, number]; m: number; raiz: No; setas?: Seta[]; /** 1 = solto: fica onde o usuário pôs, do tamanho que ele quis, por cima de obra, canto, porta, chão e teto */ l?: 1 }
 export type MapasPorSala = Record<string, MapaMental[]>;
 export const ESCALA_INICIAL = 0.0055;
 export const CORES_RAMO = ["#c0392b", "#1f5fa8", "#1f7a4d", "#d35400", "#7d3c98", "#a67c00", "#c2185b", "#37474f"];
@@ -86,15 +86,15 @@ export const comAlvo = (l: Seta[], de: string, alvo: Alvo): Seta[] => [...l, { i
 /** As setas que continuam valendo nesta árvore (sai a que perdeu uma das ideias). */
 export const setasDe = (r: No, l?: Seta[]) => l?.filter((s) => acharNo(r, s.de) && (s.mapa || s.alvo || acharNo(r, s.para)));
 /** Aumenta (+1) ou diminui (-1) uma ideia, em degraus. */
-export const TAMANHOS = [0.2, 0.25, 0.3, 0.4, 0.5, 0.6, 0.7, 0.85, 1, 1.2, 1.45, 1.7, 2];
+export const TAMANHOS = [0.2, 0.25, 0.3, 0.4, 0.5, 0.6, 0.7, 0.85, 1, 1.2, 1.45, 1.7, 2, 2.4, 2.9, 3.5, 4.2, 5, 6, 7.2, 8.6, 10, 12, 14.5, 17, 20, 24, 29, 35, 42, 50]; // na prática, sem limite para cima
 export const comTamanho = (r: No, id: string, passo: 1 | -1): No => mudarNo(r, id, ({ k = 1, ...n }) => { const i = TAMANHOS.reduce((m, v, j) => (Math.abs(v - k) < Math.abs(TAMANHOS[m] - k) ? j : m), 0), v = TAMANHOS[Math.min(TAMANHOS.length - 1, Math.max(0, i + passo))]; return v === 1 ? n : { ...n, k: v }; });
 /** Bolinha no canto de fora do balão escolhido: puxar muda o tamanho dele (balão, letra e adesivo juntos). */
 const canto = (c: Caixa) => (c.no.b === "nuvem" ? 0.71 : c.no.b === "losango" ? 0.5 : 1); // na nuvem e no losango, a bolinha fica na borda de verdade
-export const alcaDe = (c: Caixa) => ({ x: c.x + ((c.lado === "e" ? -1 : 1) * c.w * canto(c)) / 2, y: c.y + ((c.lado === "c" ? -1 : 1) * c.h * canto(c)) / 2, r: Math.min(7, Math.max(3.5, c.h * 0.22)) });
+export const alcaDe = (c: Caixa) => ({ x: c.x + ((c.lado === "e" ? -1 : 1) * c.w * canto(c)) / 2, y: c.y + ((c.lado === "c" ? -1 : 1) * c.h * canto(c)) / 2, r: Math.max(Math.min(7, Math.max(3.5, c.h * 0.22)), c.h * 0.05) });
 /** A chave tem uma bolinha em cada ponta: puxar estica. */
 export const pontasDaChave = (c: Caixa) => [-1, 1].map((s) => (emPe(c.no) ? { x: c.x, y: c.y + (s * c.h) / 2 } : { x: c.x + (s * c.w) / 2, y: c.y }));
-export const chaveEsticada = (c: Caixa, x: number, y: number, dx: number, dy: number) => { const d = emPe(c.no) ? dy * Math.sign(y - c.y || 1) : dx * Math.sign(x - c.x || 1); return Math.round(Math.min(1500, Math.max(50, (c.no.a ?? 200) + (2 * d) / (c.no.k ?? 1)))); };
-export const naAlca = (c: Caixa, x: number, y: number) => { if (c.no.b === "chave") return pontasDaChave(c).some((p) => Math.abs(p.x - x) < 14 && Math.abs(p.y - y) < 14); const a = alcaDe(c), r = Math.min(14, Math.max(5, Math.min(c.w, c.h) * 0.45)); return Math.abs(x - a.x) < r && Math.abs(y - a.y) < r; };
+export const chaveEsticada = (c: Caixa, x: number, y: number, dx: number, dy: number) => { const d = emPe(c.no) ? dy * Math.sign(y - c.y || 1) : dx * Math.sign(x - c.x || 1); return Math.round(Math.min(30000, Math.max(50, (c.no.a ?? 200) + (2 * d) / (c.no.k ?? 1)))); };
+export const naAlca = (c: Caixa, x: number, y: number) => { if (c.no.b === "chave") return pontasDaChave(c).some((p) => Math.abs(p.x - x) < 14 && Math.abs(p.y - y) < 14); const a = alcaDe(c), r = Math.max(Math.min(14, Math.max(5, Math.min(c.w, c.h) * 0.45)), a.r * 1.6); return Math.abs(x - a.x) < r && Math.abs(y - a.y) < r; };
 /** Tamanho da ideia depois de puxar a bolinha (dx, dy): o canto acompanha o mouse. */
 export function tamanhoPuxado(c: Caixa, dx: number, dy: number) {
   const v = !!c.pai && vert(c.lado), gx = (c.lado === "e" ? -dx : dx) * (c.pai && !v ? 1 : 2), gy = (c.lado === "c" ? -dy : dy) * (v ? 1 : 2), f = 1 + (gx * c.w + gy * c.h) / (c.w * c.w + c.h * c.h) / (c.pai ? (1 + canto(c)) / 2 : canto(c)); // o balão do ramo cresce para fora; o do tema, para os dois lados

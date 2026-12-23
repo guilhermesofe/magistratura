@@ -3,7 +3,7 @@ import * as THREE from "three";
 import { describe, expect, it } from "vitest";
 import { pontosDoContorno } from "./placaDoBalao";
 import { contornoDoBalao, comAlvo, setasDe, ehPlaca, corDoTexto, comCores, CORES_RAMO, grifar, comTexto, palavraEm, ladoDe, podeSair, ladosCertos, chaveEsticada, naAlca as naBolinha, novaChave, pontasDaChave, tracoDaChave, comLugar, semMexer, alcaDe, colchetes, naAlca, tamanhoPuxado, TAMANHOS, comTamanho, comSeta, curvaDaSeta, setaEm, acharNo, arranjar, arrumado, comFilho, folha, ideiaEm, letraEm, marcasDoTexto, mudarNo, novoNo, paiDe, semNo, vazio, type Caixa, type No } from "./mapaMental";
-import { acharParede, medidasDoPapel, medidasLivres, naTrilha, retDaObra, type Ret, type Trilha, papelNaParede, pontoDaTrilha, trilhaDaParede } from "./mapaNaParede";
+import { acharParede, medidasDoPapel, medidasLivres, esticarTrilha, naTrilha, retDaObra, type Ret, type Trilha, papelNaParede, pontoDaTrilha, trilhaDaParede } from "./mapaNaParede";
 const medir = (t: string) => t.length * 8;
 const no = (id: string, t = id): No => ({ ...novoNo(t), id });
 const encosta = (a: Caixa, b: Caixa) => Math.abs(a.x - b.x) < (a.w + b.w) / 2 - 1 && Math.abs(a.y - b.y) < (a.h + b.h) / 2 - 1;
@@ -186,4 +186,12 @@ it("seta para um lugar (obra ou parede): fica guardada enquanto a ideia de onde 
 it("entalhe: os pontos do contorno ficam em passos iguais e dão a volta toda", () => {
   const caixa: Caixa = { ...arranjar(no("r"), medir)[0], w: 300, h: 120 };
   for (const b of [undefined, "redondo", "losango", "nuvem"] as const) { const p = pontosDoContorno((q) => contornoDoBalao(q, { ...caixa, no: { ...caixa.no, b } }), 3), d = p.map((a, i) => Math.hypot(a[0] - p[(i + 1) % p.length][0], a[1] - p[(i + 1) % p.length][1])); expect(p.length).toBeGreaterThan(150); expect(Math.max(...d), String(b)).toBeLessThan(3.2); expect(Math.min(...d), String(b)).toBeGreaterThan(1.5); expect(Math.max(...p.map((a) => a[0])) - caixa.x).toBeCloseTo(150, -1); }
+});
+
+it("mapa solto: a trilha dobra no canto e passa reto pela porta", () => {
+  const s = new THREE.Group(), cx = (w: number, h: number, d: number, x: number, y: number, z: number) => { const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), new THREE.MeshStandardMaterial()); m.position.set(x, y, z); s.add(m); };
+  cx(3, 4, 0.1, -2.5, 2, -4.05); cx(3, 4, 0.1, 2.5, 2, -4.05); /* porta de 2 m no meio */ cx(0.1, 4, 8, 4.05, 2, 0); cx(8, 0.1, 8, 0, -0.05, 0); cx(8, 0.1, 8, 0, 4.05, 0); s.updateMatrixWorld(true);
+  const t = trilhaDaParede(s, new THREE.Vector3(-2, 1.6, -4), new THREE.Vector3(0, 0, 1), new Set(), 1, true); esticarTrilha(t, s, new Set(), 1, 8);
+  const porta = pontoDaTrilha(t, 2, 0), virou = pontoDaTrilha(t, 7.5, 0); expect(porta.x).toBeCloseTo(0, 1); expect(porta.z).toBeCloseTo(-3.98, 1); expect(virou.x).toBeCloseTo(3.98, 1); expect(virou.z).toBeGreaterThan(-3); expect(t.d).toBeGreaterThanOrEqual(8);
+  const alem = pontoDaTrilha(t, t.d + 1, 0), fim = pontoDaTrilha(t, t.d, 0); expect(alem.distanceTo(fim)).toBeCloseTo(1, 1);
 });

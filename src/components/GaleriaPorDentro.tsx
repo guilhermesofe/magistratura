@@ -1062,7 +1062,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     }); }
     // mapas mentais: um "papel" por mapa, colado na parede da sala dele; só repinta o que mudou. O que está sendo escrito é o editor quem pinta
     const papeis = new Map<string, { json: string; i: number; papel: PapelDoMapa }>(), soltos = new Set<THREE.Object3D>(alvos);
-    const semObras = () => { alvos.forEach((a) => soltos.add(a)); return soltos; };
+    const semObras = () => { alvos.forEach((a) => soltos.add(a)); leoesPostos.forEach((a) => soltos.add(a)); return soltos; };
     const jsonDe = (i: number, m: MapaMental) => `${i}${JSON.stringify(m)}`;
     const papelDe = (i: number, id: string) => { let x = papeis.get(id); if (x && x.i !== i) { x.papel.descartar(); x = undefined; } if (!x) papeis.set(id, (x = { json: "", i, papel: new PapelDoMapa(salas[i].g, id, semObras, () => [...alvos, ...leoesPostos].filter((a) => a.parent === salas[i].g), () => [...papeis.values()].filter((y) => y.i === i).map((y) => y.papel), salas[i].L / 2) })); return x; };
     // setas entre mapas diferentes: refeitas quando uma das pontas muda (escrever, arrastar, mudar de lugar, apagar)
@@ -1206,6 +1206,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     // escrevendo no mapa a câmera NUNCA sai do lugar nem chega perto (pedido do usuário); se a ideia sair da vista, só a cabeça vira, o mínimo
     let desliza: { yaw: number; pitch: number } | null = null;
     parede3D.current = {
+      lugarDe: (id) => papeis.get(id)?.papel.lugarAgora ?? null,
       pintar: (sala, m, figs, foco) => { const i = salas.findIndex((_, k) => chaveDaSala(lista.current[k]) === sala); if (i < 0) return; const x = papelDe(i, m.id); x.json = foco ? "" : jsonDe(i, m); x.papel.pintar(m, figs, foco); setaEscolhida = foco?.seta ?? null; fazerSetas(); },
       mostrar: (id, no) => {
         if (peguei) return; // arrastando: a cabeça fica parada
@@ -1228,7 +1229,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     const ideiaNoMouse = (e: PointerEvent) => {
       ray.setFromCamera(mirar(e.clientX, e.clientY), cam); let papel: string | null = null, seta: string | null = null;
       for (const h of ray.intersectObjects([...papeis.values()].map((x) => x.papel.obj), false)) { const id = h.object.userData.mapa as string, pp = papeis.get(id)!.papel, q = pp.doUv(h.uv!), c = (id === mao.current?.id && pp.caixas.find((k) => k.no.id === mao.current!.sel && naAlca(k, q.x, q.y))) || ideiaEm(pp.caixas, q.x, q.y); papel ??= id;
-        if (id === mao.current?.id) seta = setaEm(pp.caixas, pp.setas, q.x, q.y)?.id ?? null; if (!c) continue; const f = frenteDe(ray, cena, new Set()); if (f && f.dist < h.distance - 0.05) return { papel: null, a: null, seta: null }; return { papel, seta, a: { id, c, ...q, pp, ponto: h.point } }; }
+        if (id === mao.current?.id) seta = setaEm(pp.caixas, pp.setas, q.x, q.y)?.id ?? null; if (!c) continue; const f = frenteDe(ray, cena, new Set()); if (f && f.dist < h.distance - pp.tampaAte(h.point.y)) return { papel: null, a: null, seta: null }; return { papel, seta, a: { id, c, ...q, pp, ponto: h.point } }; }
       return { papel, a: null, seta };
     };
     // arrastar um mapa fechado: abre, leva junto com o mouse e fecha ao soltar. Pelo tema vai o mapa inteiro; por um ramo, ele e tudo o que está dentro
@@ -1263,6 +1264,8 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         if (s.tema) { // pelo tema: o mapa inteiro anda pela parede
           ray.setFromCamera(alvo.add(s.tema), cam); const h = acharParede(ray, cena, semObras()), i = papeis.get(mao.current.id)?.i ?? -1; let d = -1; if (h) for (let o: THREE.Object3D | null = h.obj; o && d < 0; o = o.parent) d = salas.findIndex((q) => q.g === o);
           if (h && d === i) { const l = pontoNaSala(salas[i].g, h.ponto, h.n); mao.current.lugar(l.p, l.n); }
+          else if (!h && i >= 0) { const q = ray.ray.intersectPlane(s.plano, new THREE.Vector3()), sa = salas[i], pp = papeis.get(mao.current.id)!.papel; // sobre porta, vidro, chão ou teto: segue no mesmo plano da parede
+            if (q) { sa.g.worldToLocal(q); q.set(Math.max(-sa.L / 2, Math.min(sa.L / 2, q.x)), Math.max(0, Math.min(pp.trilha.alto + 0.1, q.y)), Math.max(-sa.C, Math.min(0, q.z))); const l = pontoNaSala(sa.g, sa.g.localToWorld(q), pp.normal); mao.current.lugar(l.p, l.n); } }
         } else { ray.setFromCamera(alvo, cam); const q = ray.ray.intersectPlane(s.plano, new THREE.Vector3()); if (q) { q.sub(s.ponto); mao.current.arrasta(q.dot(s.dir) / s.k, -q.y / s.k); } }
         return; }
       if (!arr) return; yaw -= (e.clientX - arr.x) * 0.005; pitch = Math.max(-1.2, Math.min(1.2, pitch - (e.clientY - arr.y) * 0.005)); arr = { x: e.clientX, y: e.clientY }; };
@@ -1285,7 +1288,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         if (h) for (let o: THREE.Object3D | null = h.obj; o && i < 0; o = o.parent) i = salas.findIndex((s) => s.g === o);
         if (!h || i < 0) { setAviso("Aí não dá: clique numa parede livre."); return; }
         const l = pontoNaSala(salas[i].g, h.ponto, h.n);
-        const sala = chaveDaSala(lista.current[i]), mapa: MapaMental = mk === "novo" ? { id: novoId(), ...l, m: ESCALA_INICIAL, raiz: { ...novaIdeia(), u: 0 } } : { ...mk, ...l };
+        const sala = chaveDaSala(lista.current[i]), mapa: MapaMental = mk === "novo" ? { id: novoId(), ...l, l: 1, m: ESCALA_INICIAL, raiz: { ...novaIdeia(), u: 0 } } : { ...mk, ...l, l: 1 };
         setMarcando(null); if (mk === "novo" || (ehPlaca(mk.raiz) && vazio(mk.raiz))) setMapaAberto({ sala, mapa, novo: true }); else { mapaCb.current?.(sala, mapa.id, mapa); if (mapa.raiz.b === "chave") setMapaAberto({ sala, mapa }); /* já dá para esticar e virar */ } return;
       }
       if (afixarRef.current) { // prende o número no ponto clicado da peça (só a peça conta: vitrine e pedestal não)

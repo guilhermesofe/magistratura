@@ -16,7 +16,7 @@ function Miniatura({ b }: { b?: Balao }) {
 }
 
 /** O que a galeria oferece: pintar o mapa na parede e manter a ideia à vista. */
-export interface ParedeDoMapa { pintar: (sala: string, m: MapaMental, figs: Map<string, HTMLImageElement>, foco: Foco | null) => void; mostrar: (id: string, no: string) => void }
+export interface ParedeDoMapa { pintar: (sala: string, m: MapaMental, figs: Map<string, HTMLImageElement>, foco: Foco | null) => void; /** onde o mapa aparece agora (pode ter desviado de uma obra) */ lugarDe: (id: string) => Pick<MapaMental, "p" | "n" | "m"> | null; mostrar: (id: string, no: string) => void }
 /** O que o editor oferece à galeria (o mouse acontece lá). */
 export interface MaoDoMapa { id: string; /** ideia escolhida (a que mostra a bolinha de tamanho) */ sel: string; desce: (c: Caixa, x: number, y: number, vezes: number, shift: boolean, alca?: boolean) => void; seta: (id: string) => void; /** esperando o fim de uma seta? */ ligando: boolean; /** com o marca-texto na mão: o mouse grifa, não arrasta */ grifando: boolean; /** a seta termina num lugar qualquer: obra, parede, chão… */ apontar: (a: Alvo) => void; /** a seta termina numa ideia de outro mapa */ ligar: (mapa: string, no: string) => void; arrasta: (dx: number, dy: number) => void; lugar: (p: MapaMental["p"], n: MapaMental["n"]) => void; solta: () => void; focar: () => void; fechar: () => void; repintar: () => void; mapa: () => MapaMental }
 
@@ -33,6 +33,8 @@ export function EditorDoMapa({ sala, mapa, setaInicial, parede, mao, onSalvar, o
   // desfazer (Ctrl+Z): letras seguidas na mesma ideia contam como uma mudança só
   const antes = useRef<{ raiz: No; setas?: Seta[]; sel: string; tipo: string; /** antes de mudar de lugar na parede */ p?: MapaMental["p"]; n?: MapaMental["n"] }[]>([]);
   const mudar = (raiz: No, tipo = "", novoSel = sel) => { const u = antes.current[antes.current.length - 1]; if (!tipo || u?.tipo !== tipo) antes.current = [...antes.current.slice(-99), { raiz: m.raiz, setas: m.setas, sel, tipo }]; setM({ ...m, raiz, setas: tipo ? m.setas : setasDe(raiz, m.setas) }); setSel(novoSel); setSetaSel(null); };
+  // mexeu no lugar ou no tamanho: o mapa fica solto (passa por cima de tudo), a partir de onde está aparecendo
+  const solto = (q: MapaMental): MapaMental => (q.l ? q : { ...q, ...parede.current?.lugarDe(q.id), l: 1 });
   const mudarSetas = (l: Seta[]) => { antes.current = [...antes.current.slice(-99), { raiz: m.raiz, setas: m.setas, sel, tipo: "" }]; setM({ ...m, setas: l }); };
   const desfazer = () => { const u = antes.current.pop(); if (u) { setM((q) => ({ ...q, raiz: u.raiz, setas: u.setas, p: u.p ?? q.p, n: u.n ?? q.n })); setSel(u.sel); setSetaSel(null); } };
 
@@ -75,10 +77,10 @@ export function EditorDoMapa({ sala, mapa, setaInicial, parede, mao, onSalvar, o
     },
     arrasta: (dx, dy) => { const g = passando.current; if (g) { const i = letraEm(g.c, g.x + dx, g.y + dy, medirNaTela); g.a = Math.min(g.i, i); g.b = Math.max(g.i, i); campo.current?.setSelectionRange(g.a, g.b); lerPonta(); return; }
       const a = segurando.current; if (!a) return; if (!a.andou) { a.andou = true; antes.current = [...antes.current.slice(-99), { raiz: a.raiz, setas: atual.current.setas, sel: a.id, tipo: "" }]; }
-      if (a.alca?.no.b === "chave") { const l = chaveEsticada(a.alca, a.px!, a.py!, dx, dy); setM((q) => ({ ...q, raiz: { ...a.raiz, a: l } })); return; }
-      if (a.alca) { const k = tamanhoPuxado(a.alca, dx, dy); setM((q) => ({ ...q, raiz: mudarNo(a.raiz, a.id, ({ k: _k, ...n }) => (k === 1 ? n : { ...n, k })) })); return; }
-      setM((q) => ({ ...q, raiz: ladosCertos(mudarNo(a.raiz, a.id, (n) => ({ ...n, dx: Math.round(a.dx + dx), dy: Math.round(a.dy + dy) })), medirNaTela, true, a.id) /* passou para outro lado: vira daquele lado */ })); },
-    lugar: (p, n) => { const a = segurando.current, q = atual.current; if (a && !a.andou) { a.andou = true; antes.current = [...antes.current.slice(-99), { raiz: q.raiz, setas: q.setas, sel: a.id, tipo: "", p: q.p, n: q.n }]; } setM((x) => ({ ...x, p, n })); },
+      if (a.alca?.no.b === "chave") { const l = chaveEsticada(a.alca, a.px!, a.py!, dx, dy); setM((q) => ({ ...solto(q), raiz: { ...a.raiz, a: l } })); return; }
+      if (a.alca) { const k = tamanhoPuxado(a.alca, dx, dy); setM((q) => ({ ...solto(q), raiz: mudarNo(a.raiz, a.id, ({ k: _k, ...n }) => (k === 1 ? n : { ...n, k })) })); return; }
+      setM((q) => ({ ...solto(q), raiz: ladosCertos(mudarNo(a.raiz, a.id, (n) => ({ ...n, dx: Math.round(a.dx + dx), dy: Math.round(a.dy + dy) })), medirNaTela, true, a.id) /* passou para outro lado: vira daquele lado */ })); },
+    lugar: (p, n) => { const a = segurando.current, q = atual.current; if (a && !a.andou) { a.andou = true; antes.current = [...antes.current.slice(-99), { raiz: q.raiz, setas: q.setas, sel: a.id, tipo: "", p: q.p, n: q.n }]; } setM((x) => ({ ...solto(x), p, n })); },
     solta: () => { const g = passando.current; if (g && grifo) { passando.current = null; const [a, b] = g.a === g.b ? palavraEm(g.c.no.t, g.i) : [g.a, g.b]; // só um clique: a palavra inteira
         if (b > a) mudar(mudarNo(atual.current.raiz, g.c.no.id, (n) => grifar(n, a, b, grifo.cor)), "", g.c.no.id); campo.current?.setSelectionRange(b, b); lerPonta(); }
       segurando.current = null; },
@@ -89,7 +91,7 @@ export function EditorDoMapa({ sala, mapa, setaInicial, parede, mao, onSalvar, o
       else if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "z" && document.activeElement === campo.current) { e.preventDefault(); e.stopImmediatePropagation(); desfazer(); } };
     window.addEventListener("keydown", t, true); return () => window.removeEventListener("keydown", t, true);
   });
-  const tamanho = (f: number) => setM((q) => ({ ...q, m: Math.min(0.02, Math.max(0.0015, q.m * f)) }));
+  const tamanho = (f: number) => setM((q) => { const s = solto(q); return { ...s, m: Math.min(0.3, Math.max(0.0015, s.m * f)) }; });
 
   const bot = "flex items-center gap-1 whitespace-nowrap rounded px-1.5 py-1 text-[12.5px] hover:bg-black/8 disabled:opacity-35", barra = "pointer-events-auto flex flex-wrap items-center rounded-lg border border-black/10 bg-[#fffbf3] px-1.5 py-1 text-[#2b2520] shadow-lg", segura = (e: React.MouseEvent) => e.preventDefault();
   const risco = <span className="mx-1 h-4 w-px bg-black/15" />;
@@ -119,8 +121,8 @@ export function EditorDoMapa({ sala, mapa, setaInicial, parede, mao, onSalvar, o
             <button onClick={() => pegarCor(null)} aria-pressed={!!grifo && grifo.cor === null} title="Apagar o grifo" aria-label="Apagar o grifo" className={`grid h-6 w-6 place-items-center rounded-full hover:bg-black/8 ${grifo && grifo.cor === null ? "ring-2 ring-[#2b2520] ring-offset-1" : ""}`}><Eraser size={15} /></button></div>}</div>
         {!placa && <button className={bot} disabled={!!setaSel} title={no.c ? "Trocar o colchete desta ideia por linhas curvas" : "Trocar as linhas desta ideia por um colchete"}
           onClick={() => { const novo = !no.c && !no.f.length ? novaIdeia() : null; mudar(mudarNo(novo ? comLugar(m.raiz, comFilho(m.raiz, no.id, novo), novo.id, medirNaTela) : m.raiz, no.id, ({ c, ...n }) => (c ? n : { ...n, c: 1 })), "", novo?.id); }}>{no.c ? <><Spline size={15} />Linhas</> : <><Brackets size={15} />Colchete</>}</button>}</>}
-        <button className={bot} onClick={() => mudar(comTamanho(m.raiz, no.id, -1))} disabled={!!setaSel || (no.k ?? 1) <= TAMANHOS[0]} title={chave ? "Diminuir a chave" : "Diminuir este balão (a letra acompanha)"}><AArrowDown size={17} />Menor</button>
-        <button className={bot} onClick={() => mudar(comTamanho(m.raiz, no.id, 1))} disabled={!!setaSel || (no.k ?? 1) >= TAMANHOS[TAMANHOS.length - 1]} title={chave ? "Aumentar a chave" : "Aumentar este balão (a letra acompanha)"}><AArrowUp size={17} />Maior</button>
+        <button className={bot} onClick={() => { mudar(comTamanho(m.raiz, no.id, -1)); setM(solto); }} disabled={!!setaSel || (no.k ?? 1) <= TAMANHOS[0]} title={chave ? "Diminuir a chave" : "Diminuir este balão (a letra acompanha)"}><AArrowDown size={17} />Menor</button>
+        <button className={bot} onClick={() => { mudar(comTamanho(m.raiz, no.id, 1)); setM(solto); }} disabled={!!setaSel || (no.k ?? 1) >= TAMANHOS[TAMANHOS.length - 1]} title={chave ? "Aumentar a chave" : "Aumentar este balão (a letra acompanha)"}><AArrowUp size={17} />Maior</button>
         <button className={`${bot} ${ligando ? "bg-[#2b2520] text-white hover:bg-[#2b2520]" : ""}`} onClick={() => { setLigando(!ligando); setBaloes(false); setSetaSel(null); largarGrifo(); }} aria-pressed={ligando} title="Puxar uma seta daqui até qualquer coisa: outro balão, uma obra, a parede, o chão…"><MoveUpRight size={15} />Seta</button>
         {!chave && <>
         <button className={bot} onClick={() => setPainel(!painel)} aria-pressed={painel} title="Colocar um adesivo nesta ideia"><Sticker size={15} />Adesivo</button>

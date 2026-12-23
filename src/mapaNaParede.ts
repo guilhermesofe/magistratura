@@ -32,16 +32,38 @@ function andar(sala: THREE.Object3D, p: THREE.Vector3, n0: THREE.Vector3, lado: 
   }
   return pts;
 }
+/** Mapa solto: segue pela parede sem parar. No canto dobra para a parede do lado; em porta, vidro, pilastra ou fim, passa reto. */
+function andarSolto(sala: THREE.Object3D, p: THREE.Vector3, n0: THREE.Vector3, lado: number, ate: number, ignora: Set<THREE.Object3D>) {
+  const pts: { p: THREE.Vector3; n: THREE.Vector3 }[] = [], ray = new THREE.Raycaster(), cima = new THREE.Vector3(0, 1, 0); let a = p.clone(), n = n0.clone();
+  const olha = (de: THREE.Vector3, d: THREE.Vector3, far: number) => { ray.set(de, d); ray.near = 0; ray.far = far; const h = solido(ray, sala, ignora); return h?.parede ? h : null; };
+  for (let s = PASSO; s <= ate + 1e-6; s += PASSO) {
+    const t = cima.clone().cross(n).multiplyScalar(lado), canto = olha(a.clone().addScaledVector(n, 0.12), t, PASSO + 0.04);
+    const vira = canto && canto.n.dot(n) < 0.8 && olha(a.clone().addScaledVector(n, 1), t, 1.2); // parede de verdade, e não uma saliência
+    if (canto && vira && vira.n.dot(canto.n) > 0.8) { n = canto.n.setY(0).normalize(); a = canto.ponto.clone().setY(p.y); }
+    else { const h = olha(a.clone().addScaledVector(n, 0.25).addScaledVector(t, PASSO), n.clone().negate(), 0.5);
+      if (h && h.n.dot(n) > 0.8 && Math.abs(h.dist - 0.25) < 0.12) { a = h.ponto.clone(); n = h.n.setY(0).normalize(); } else a = a.clone().addScaledVector(t, PASSO); }
+    pts.push({ p: a.clone(), n: n.clone() });
+  }
+  return pts;
+}
+/** Estica a trilha de um mapa solto até caber o que falta de cada lado (aos poucos: só mede o pedaço novo). */
+export function esticarTrilha(t: Trilha, sala: THREE.Object3D, ignora: Set<THREE.Object3D>, e: number, d: number) {
+  const falta = (tem: number, quer: number) => (quer > tem ? Math.min(30, Math.ceil(quer) + 1) - tem : 0), fe = falta(t.e, e), fd = falta(t.d, d); if (fe <= 0 && fd <= 0) return;
+  const acesa = sala.visible; sala.visible = true; const a = t.pts[0], b = t.pts[t.pts.length - 1];
+  if (fe > 0) { const q = andarSolto(sala, a.p, a.n, -1, fe, ignora); t.pts.unshift(...q.reverse()); t.e += q.length * PASSO; }
+  if (fd > 0) { const q = andarSolto(sala, b.p, b.n, 1, fd, ignora); t.pts.push(...q); t.d += q.length * PASSO; }
+  sala.visible = acesa;
+}
 export interface Trilha { p: THREE.Vector3; n: THREE.Vector3; pts: { p: THREE.Vector3; n: THREE.Vector3 }[]; e: number; d: number; y: number; baixo: number; alto: number }
 /** O pedaço de parede livre em volta do ponto p (medidas da sala): até onde vai para cada lado, e do chão ao teto. */
-export function trilhaDaParede(sala: THREE.Object3D, pl: THREE.Vector3, nl: THREE.Vector3, ignora: Set<THREE.Object3D>, ate = 7): Trilha {
+export function trilhaDaParede(sala: THREE.Object3D, pl: THREE.Vector3, nl: THREE.Vector3, ignora: Set<THREE.Object3D>, ate = 7, solto = false): Trilha {
   sala.updateWorldMatrix(true, true); const acesa = sala.visible; sala.visible = true; // a sala pode estar apagada (longe ou ainda em preparo): a parede é a mesma
   // a parede dali virou porta ou vidro (as saídas já mudaram de lado): o mapa vai para o mesmo ponto da parede da frente
   const temParede = (a: THREE.Vector3, b: THREE.Vector3) => { const d = b.clone().transformDirection(sala.matrixWorld), r = new THREE.Raycaster(sala.localToWorld(a.clone()).addScaledVector(d, 0.2), d.clone().negate(), 0, 0.5); return !!solido(r, sala, ignora)?.parede; };
-  if (!temParede(pl, nl)) { const a = new THREE.Vector3(-pl.x, pl.y, pl.z), b = new THREE.Vector3(-nl.x, nl.y, nl.z); if (temParede(a, b)) { pl = a; nl = b; } }
+  if (!solto && !temParede(pl, nl)) { const a = new THREE.Vector3(-pl.x, pl.y, pl.z), b = new THREE.Vector3(-nl.x, nl.y, nl.z); if (temParede(a, b)) { pl = a; nl = b; } }
   const p = sala.localToWorld(pl.clone()), n = nl.clone().transformDirection(sala.matrixWorld).setY(0).normalize();
   const ray = new THREE.Raycaster(p.clone().addScaledVector(n, 0.15), new THREE.Vector3(0, 1, 0), 0, 8), teto = solido(ray, sala, ignora);
-  const esq = andar(sala, p, n, -1, ate, ignora), dir = andar(sala, p, n, 1, ate, ignora); sala.visible = acesa;
+  const vai = solto ? andarSolto : andar, esq = vai(sala, p, n, -1, ate, ignora), dir = vai(sala, p, n, 1, ate, ignora); sala.visible = acesa;
   return { p, n, pts: [...esq.reverse(), { p, n }, ...dir], e: esq.length * PASSO, d: dir.length * PASSO, y: pl.y, baixo: 0.2, alto: pl.y + (teto ? teto.dist : 2) - 0.12 };
 }
 /** Papel de w × h (m) nessa parede. (ax, ay): o ponto do papel, a partir do canto de cima à esquerda, que fica em p (o tema do mapa).
@@ -85,7 +107,18 @@ export function retDaObra(t: Trilha, obra: THREE.Object3D, alcance = 3): Ret | n
 /** Ponto da parede a s metros de p (para o lado) e na altura y (a partir de p). */
 export function pontoDaTrilha(t: Trilha, s: number, y: number, v = new THREE.Vector3(), fora = FORA) {
   const q = Math.min(t.pts.length - 1, Math.max(0, (s + t.e) / PASSO)), a = t.pts[Math.floor(q)], b = t.pts[Math.min(t.pts.length - 1, Math.floor(q) + 1)], f = q - Math.floor(q);
-  v.lerpVectors(a.p, b.p, f).addScaledVector(a.n, fora * (1 - f)).addScaledVector(b.n, fora * f); v.y += y; return v;
+  v.lerpVectors(a.p, b.p, f).addScaledVector(a.n, fora * (1 - f)).addScaledVector(b.n, fora * f); v.y += y;
+  const sobra = s > t.d ? s - t.d : Math.min(0, s + t.e); if (sobra) { const u = sobra > 0 ? b.n : t.pts[0].n; v.x += u.z * sobra; v.z -= u.x * sobra; } return v; // além do fim, segue reto
+}
+/** até que distância da parede o mapa solto passa por cima das coisas (m) */
+const PERTO = 0.95;
+/** O papel do mapa solto: em três faixas, para o pedaço que passa do chão ou do teto continuar à vista. */
+export function papelSolto(sala: THREE.Object3D, t: Trilha, m: ReturnType<typeof medidasDoPapel>) {
+  const chao = -t.y, teto = t.alto + 0.12 - t.y, base = m.topo - m.H, cortes = [base, ...[chao, teto].filter((y) => y > base && y < m.topo), m.topo], N = Math.max(8, Math.ceil(m.W / 0.1)), pos: number[] = [], uv: number[] = [], fora: number[] = [], idx: number[] = [], v = new THREE.Vector3();
+  for (let f = 1; f < cortes.length; f++) { const meio = (cortes[f] + cortes[f - 1]) / 2, sai = meio < chao || meio > teto ? 1 : 0, o = pos.length / 3;
+    for (let i = 0; i <= N; i++) { for (const y of [cortes[f - 1], cortes[f]]) { sala.worldToLocal(pontoDaTrilha(t, m.ini + (m.W * i) / N, y, v)); pos.push(v.x, v.y, v.z); uv.push(i / N, (y - base) / m.H); fora.push(sai); }
+      if (i < N) { const q = o + i * 2; idx.push(q, q + 2, q + 1, q + 1, q + 2, q + 3); } } }
+  const g = new THREE.BufferGeometry(); g.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute("uv", new THREE.Float32BufferAttribute(uv, 2)); g.setAttribute("fora", new THREE.Float32BufferAttribute(fora, 1)); g.setIndex(idx); g.computeBoundingSphere(); return g;
 }
 export function papelNaParede(sala: THREE.Object3D, t: Trilha, m: ReturnType<typeof medidasDoPapel>) {
   const N = Math.max(8, Math.ceil(m.W / 0.1)), pos: number[] = [], uv: number[] = [], idx: number[] = [], v = new THREE.Vector3();
@@ -108,16 +141,22 @@ export class PapelDoMapa {
   private pecas: Ret[] = []; private lugar = "";
   /** ficou onde o usuário pôs (não precisou desviar de obra) */
   livre = true;
+  /** solto: não desvia nem encolhe; aparece por cima do que estiver perto da parede */
+  solto = false; private frente = { value: 0 };
   /** obras desta parede (metros, na trilha deste mapa) */
   obrasNaParede: Ret[] = [];
   constructor(private sala: THREE.Object3D, id: string, private ignora: () => Set<THREE.Object3D>, private obras: () => THREE.Object3D[] = () => [], private outros: () => PapelDoMapa[] = () => [], private alcance = 3) {
     this.obj = new THREE.Mesh(new THREE.BufferGeometry(), new THREE.MeshBasicMaterial({ transparent: true, toneMapped: false, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2 }));
+    const u = this.frente; this.obj.material.onBeforeCompile = (s) => { s.uniforms.uFrente = u; // o papel fica no lugar, mas a profundidade conta como mais perto: passa por cima de quadro, figura e moldura
+      s.vertexShader = "uniform float uFrente;\nattribute float fora;\n" + s.vertexShader.replace("#include <project_vertex>", "#include <project_vertex>\nif (uFrente > 0.5) { float l = length(mvPosition.xyz); float puxa = fora > 0.5 ? l * 0.85 : min(PERTO, l * 0.5); vec4 q = projectionMatrix * vec4(mvPosition.xyz * (1.0 - puxa / l), 1.0); gl_Position.z = q.z / q.w * gl_Position.w; }".replace("PERTO", PERTO.toFixed(2))); };
+    this.obj.material.customProgramCacheKey = () => "mapa";
+    this.obj.onBeforeRender = (_r, _c, cam) => { const q = this.sala.worldToLocal(v8.setFromMatrixPosition(cam.matrixWorld)); u.value = this.solto && Math.abs(q.x) < this.alcance + 0.3 && q.z < 0.5 && q.y > 0 ? 1 : 0; }; // só para quem está na mesma sala: não atravessa a parede vizinha
     this.obj.userData.mapa = id; this.obj.renderOrder = 2; sala.add(this.obj);
   }
   pintar(m: MapaMental, figs: Map<string, HTMLImageElement>, foco?: Foco | null) {
     const cs = (this.caixas = arranjar(m.raiz, medirNaTela)), setas = (this.setas = m.setas ?? []), f = (this.f = folha(cs, setas)), lado = Math.max(f.w, f.h), menor = Math.min(...cs.map((c) => c.no.k ?? 1)), q = Math.max(Math.min(2.5, 4096 / lado), Math.min(1.25 / menor, 2048 / lado)) /* balão bem pequeno: mais pontos, para a letra ficar nítida */, W = Math.ceil(f.w * q), H = Math.ceil(f.h * q), mt = this.obj.material;
-    const onde = JSON.stringify([m.p, m.n]), forma = JSON.stringify([onde, f, m.m]);
-    if (onde !== this.onde) { this.onde = onde; this.trilha = trilhaDaParede(this.sala, new THREE.Vector3(...m.p), new THREE.Vector3(...m.n), this.ignora()); }
+    this.solto = !!m.l; const onde = JSON.stringify([m.p, m.n, m.l]), forma = JSON.stringify([onde, f, m.m]);
+    if (onde !== this.onde) { this.onde = onde; this.trilha = trilhaDaParede(this.sala, new THREE.Vector3(...m.p), new THREE.Vector3(...m.n), this.ignora(), m.l ? 1 : 7, !!m.l); }
     if (forma !== this.forma) { this.forma = forma; this.escala = m.m;
       const e = m.m, ret = (x0: number, y0: number, x1: number, y1: number): Ret => ({ x0: Math.min(x0, x1) * e, x1: Math.max(x0, x1) * e, y0: -Math.max(y0, y1) * e, y1: -Math.min(y0, y1) * e });
       this.pecas = cs.flatMap((c) => [ret(c.x - c.w / 2 - 6, c.y - c.h / 2 - 6, c.x + c.w / 2 + 6, c.y + c.h / 2 + 6), ...(c.pai ? [ret(c.pai.x, c.pai.y, c.x, c.y)] : [])]).concat(setas.flatMap((s) => { const q = curvaDaSeta(cs, s); return q ? q.pts.slice(1).map(([x, y], i) => ret(q.pts[i][0], q.pts[i][1], x, y)) : []; }));
@@ -128,6 +167,9 @@ export class PapelDoMapa {
   /** Põe o papel no lugar, desviando das obras (e, se tiver de desviar, também dos mapas em "de"). */
   acomodar(de = this.outros()) {
     if (!this.trilha) return; this.sala.updateWorldMatrix(true, true);
+    if (this.solto) { const f = this.f, e = this.escala, med = { k: 1, W: f.w * e, H: f.h * e, ini: f.x0 * e, topo: -f.y0 * e }; esticarTrilha(this.trilha, this.sala, this.ignora(), -med.ini, med.ini + med.W);
+      this.obrasNaParede = this.obras().flatMap((o) => retDaObra(this.trilha, o, this.alcance) ?? []); this.livre = true; const lugar = JSON.stringify([med, this.onde]); if (lugar === this.lugar) return;
+      this.lugar = lugar; this.med = med; this.obj.geometry.dispose(); this.obj.geometry = papelSolto(this.sala, this.trilha, med); return; }
     const f = this.f, e = this.escala, obras = this.obras().flatMap((o) => retDaObra(this.trilha, o, this.alcance) ?? []), outros = (this.obrasNaParede = obras).length ? de.flatMap((x) => (x === this ? [] : x.retsEm(this.trilha))) : [];
     const { livre, ...med } = medidasLivres(this.trilha, f.w * e, f.h * e, -f.x0 * e, -f.y0 * e, this.pecas, obras, outros), lugar = JSON.stringify([med, this.onde]); this.livre = livre;
     if (lugar === this.lugar) return; this.lugar = lugar; this.med = med; this.obj.geometry.dispose(); this.obj.geometry = papelNaParede(this.sala, this.trilha, med);
@@ -143,6 +185,11 @@ export class PapelDoMapa {
   noMundo(x: number, y: number) { const k = this.metros; return pontoDaTrilha(this.trilha, this.med.ini + (x - this.f.x0) * k, this.med.topo - (y - this.f.y0) * k); }
   /** metros por ponto do desenho, como ficou na parede */
   get metros() { return this.escala * this.med.k; }
+  /** onde aparece agora, nas medidas da sala (para soltar o mapa sem ele pular) */
+  get lugarAgora() { if (!this.med) return null; const s = this.med.ini - this.f.x0 * this.metros, y = this.med.topo + this.f.y0 * this.metros, q = Math.min(this.trilha.pts.length - 1, Math.max(0, Math.round((s + this.trilha.e) / PASSO)));
+    const p = this.sala.worldToLocal(pontoDaTrilha(this.trilha, s, y, new THREE.Vector3(), 0)), n = this.trilha.pts[q].n.clone().transformDirection(this.sala.matrixWorld.clone().invert()), r = (v: THREE.Vector3) => v.toArray().map((x) => +x.toFixed(4)) as [number, number, number]; return { p: r(p), n: r(n), m: this.metros }; }
+  /** o que está a esta distância da parede (m), na altura y, fica atrás do mapa */
+  tampaAte(y: number) { return !this.solto ? 0.05 : y < this.trilha.p.y - this.trilha.y + 0.02 || y > this.trilha.p.y - this.trilha.y + this.trilha.alto + 0.1 ? Infinity : PERTO; }
   get normal() { return this.trilha.n; }
   get folha() { return this.f; }
   descartar() { this.obj.removeFromParent(); this.obj.geometry.dispose(); this.obj.material.map?.dispose(); this.obj.material.dispose(); }
@@ -166,7 +213,7 @@ export function setaEntreMapas(sala: THREE.Object3D, A: PapelDoMapa, B: PapelDoM
   if (sa && sb) {
     // contorna todos os balões e as obras desta parede, sem passar do teto, do chão nem do canto
     const t = A.trilha, ca = blocoDe({ x: sa.s, y: sa.y, w: a.w * u, h: a.h * u, no: a.no }, u), cb = b ? blocoDe({ x: sb.s, y: sb.y, w: b.w * q0!.papel.metros, h: b.h * q0!.papel.metros, no: b.no }, q0!.papel.metros) : { x: sb.s, y: sb.y, w: u, h: u }, centro = (r: Ret): Bloco => ({ x: (r.x0 + r.x1) / 2, y: (r.y0 + r.y1) / 2, w: r.x1 - r.x0, h: r.y1 - r.y0 });
-    const blocos = [...vizinhos.flatMap((v) => v.retsEm(t, (c) => c !== a && c !== b)), ...A.obrasNaParede].map(centro), q = curvaEntre(ca, cb, blocos, u, { x0: -t.e, x1: t.d, y0: t.baixo - t.y, y1: t.alto - t.y }), na = (x: number, y: number) => pontoDaTrilha(A.trilha, x, y, new THREE.Vector3(), FORA + 0.006);
+    const blocos = [...vizinhos.flatMap((v) => v.retsEm(t, (c) => c !== a && c !== b)), ...A.obrasNaParede.filter((r) => ![ca, cb].some((c) => c.x + c.w / 2 > r.x0 && c.x - c.w / 2 < r.x1 && c.y + c.h / 2 > r.y0 && c.y - c.h / 2 < r.y1)) /* balão por cima da obra: ela não atrapalha */].map(centro), q = curvaEntre(ca, cb, blocos, u, { x0: -t.e, x1: t.d, y0: t.baixo - t.y, y1: t.alto - t.y }), na = (x: number, y: number) => pontoDaTrilha(A.trilha, x, y, new THREE.Vector3(), FORA + 0.006);
     const ang = q.ang, ponta = Math.min(P, tamanhoDoFio(q.pts) * 0.6), fino = aparar(q.pts, ponta * 0.7);
     const faixa = (larg: number) => { const tri: THREE.Vector3[] = []; let ant: THREE.Vector3[] | null = null;
       for (let i = 0; i < fino.length; i++) { const [x, y] = fino[i], o = fino[Math.max(0, i - 1)], f = fino[Math.min(fino.length - 1, i + 1)], dx = f[0] - o[0], dy = f[1] - o[1], d = Math.hypot(dx, dy) || 1, ex = (-dy / d) * larg / 2, ey = (dx / d) * larg / 2, par = [na(x + ex, y + ey), na(x - ex, y - ey)];
