@@ -54,8 +54,8 @@ const PORTA_FOLGA = 3; // trecho livre no fim da sala 1, onde fica a porta (só 
 const NO_FUNDO = ["galerias/empresarial-2-fundo#200"];
 const TAM_FUNDO = 0.73; // quadro do fundo em relação à parede cheia (pedido do usuário, 23/12: menor, na mesma proporção e centralizado)
 const doFundo = (o: { galeria: string; obra: string }) => NO_FUNDO.includes(`${o.galeria}#${o.obra}`);
-/** Quadro que o usuário mudou de lugar na própria parede: distância (m) da entrada da sala até o meio do quadro. */
-const NA_PAREDE: Record<string, number> = { "galerias/empresarial-2-frente#300": 12.2 };
+/** Quadro que o usuário pôs num lugar certo: a parede (1 direita, -1 esquerda) e a distância (m) da entrada da sala até o meio do quadro. */
+const NA_PAREDE: Record<string, { lado: 1 | -1; z: number }> = { "galerias/empresarial-2-frente#300": { lado: 1, z: 12.2 }, "galerias/empresarial-2-casamento#400": { lado: 1, z: 5.6 } };
 const NA_VITRINE = ["galerias/constitucional-1#700", "galerias/constitucional-1#900"];
 
 type Escada = { frente: boolean; fundo: boolean } | null;
@@ -952,7 +952,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     if (ordem.length) setCarregando((c) => ({ ...c, [i]: { t: ordem.length, f: 0 } }));
     ordem.forEach((o) => { const mural = doFundo(o), idx = mural ? 0 : ordem.filter((x) => !doFundo(x)).indexOf(o); // o do fundo não gasta lugar nas paredes dos lados
       const so1 = est === "vidro"; // sala de vidro: todas as obras na parede branca da esquerda (a direita é vidro)
-      const lado = so1 ? -1 : idx % 2 ? 1 : -1, z = -(NA_PAREDE[`${o.galeria}#${o.obra}`] ?? 2 + VAO / 2 + (so1 ? idx : Math.floor(idx / 2)) * VAO);
+      const marcado = NA_PAREDE[`${o.galeria}#${o.obra}`], lado = marcado?.lado ?? (so1 ? -1 : idx % 2 ? 1 : -1), z = -(marcado?.z ?? 2 + VAO / 2 + (so1 ? idx : Math.floor(idx / 2)) * VAO);
       carregar(o.galeria).then(async (g) => {
         if (!vivo) return;
         const { grupo, vazio, giro } = pecasDaObra(g, o.obra);
