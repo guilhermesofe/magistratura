@@ -1,14 +1,18 @@
 // PLACA: o balão individual, solto na parede (não é mapa). Cor sempre com textura, relevo, brilho e um ENTALHE bem fino na borda, na cor do próprio balão (pedido em 23/12).
 // Tudo desenhado no papel do mapa, sem 3D: a textura é um quadrado cinza que clareia e escurece a cor de baixo. Leve.
 // O entalhe é a faixa da tigela de prata enviada pelo usuário, desenrolada; ouro e prata usam a textura das barras enviadas.
-export interface Metal { nome: string; /** do canto de cima ao de baixo */ tons: string[]; letra: string; luz: string; /** a letra solta (balão "só o texto") */ solta: string }
+export interface Metal { nome: string; /** do canto de cima ao de baixo */ tons: string[]; letra: string; luz: string; /** a letra solta (balão "só o texto") */ solta: string; /** a imagem já traz a cor (bronze com pátina, madeira) */ foto?: true; /** cor lisa e vidrada, como as canecas esmaltadas */ esmalte?: true }
 /** O ouro segue a cor da barra de ouro das galerias (src/ouro.ts); a prata, a cor do anel polido e os risquinhos da barra de prata, enviados pelo usuário. */
 export const METAIS: Record<string, Metal> = {
   ouro: { nome: "Ouro", tons: ["#f6d98c", "#dcae4c", "#fff0bd", "#e8c062", "#b98a34", "#f3d488"], letra: "#33200a", luz: "rgba(255,246,206,0.8)", solta: "#94660f" },
   prata: { nome: "Prata", tons: ["#f3f2ed", "#bab8b0", "#ffffff", "#d3d2ca", "#96948b", "#ecebe4"], letra: "#1f242a", luz: "rgba(255,255,255,0.8)", solta: "#666d75" },
-  bronze: { nome: "Bronze", tons: ["#b9794a", "#9c6036", "#c08152", "#94582f", "#7a4522", "#a56b40"], letra: "#ffffff", luz: "", solta: "#8a4f27" },
+  bronze: { nome: "Bronze", tons: ["#8a6a34", "#5d4524", "#6f7a55", "#7d5c2b", "#463320", "#6c7450"], letra: "#fff6e2", luz: "", solta: "#6b4a20", foto: true },
   couro: { nome: "Couro", tons: ["#5f3820", "#4b2a17", "#654026", "#4e2d19", "#361d0f", "#573320"], letra: "#fff1dc", luz: "", solta: "#4b2a17" },
   veludo: { nome: "Veludo", tons: ["#a01226", "#86091a", "#aa1a2e", "#8a0a1c", "#5e0410", "#940e21"], letra: "#fff3e6", luz: "", solta: "#86091a" },
+  madeira: { nome: "Madeira", tons: ["#7c5846", "#5a3c2f", "#83604d", "#63443a", "#432b22", "#704e3f"], letra: "#fff3e2", luz: "", solta: "#5a3c2f", foto: true },
+  creme: { nome: "Esmalte creme", tons: ["#e0d8b6", "#d3caa3"], letra: "#33291a", luz: "rgba(255,255,255,0.7)", solta: "#8a7d4e", esmalte: true },
+  verde: { nome: "Esmalte verde-garrafa", tons: ["#326014", "#264d0b"], letra: "#ffffff", luz: "", solta: "#2c5a10", esmalte: true },
+  vinho: { nome: "Esmalte vinho", tons: ["#5e2628", "#481b1d"], letra: "#ffffff", luz: "", solta: "#5a2022", esmalte: true },
 };
 const LADO = 256;
 /** Grão fino de esmalte, que se repete sem emenda. */
@@ -23,7 +27,7 @@ function esmalte() {
 let grao: HTMLCanvasElement | null = null;
 const fotos: Record<string, HTMLImageElement> = {}; let chegando: Promise<unknown> | null = null;
 /** Traz o entalhe e as texturas dos metais (uma vez só). Sem elas o balão aparece liso, e não some. */
-export const texturasDasPlacas = () => (chegando ??= Promise.all(["entalhe", "ouro", "prata", "couro", "veludo"].map(async (n) => { const i = new Image(); i.src = `/galerias/placas/${n}.webp`; await i.decode(); fotos[n] = i; })).catch((e) => { chegando = null; console.error("placas", e); }));
+export const texturasDasPlacas = () => (chegando ??= Promise.all(["entalhe", "ouro", "prata", "couro", "veludo", "bronze", "madeira", "esmalte"].map(async (n) => { const i = new Image(); i.src = `/galerias/placas/${n}.webp`; await i.decode(); fotos[n] = i; })).catch((e) => { chegando = null; console.error("placas", e); }));
 
 /** Os pontos do contorno, de passo em passo: o mesmo desenho do balão, escutado em vez de pintado. */
 export function pontosDoContorno(traca: (cx: CanvasRenderingContext2D) => void, passo: number): [number, number][] {
@@ -53,8 +57,15 @@ export function placa(cx: CanvasRenderingContext2D, c: { x: number; y: number; w
   const faixa = (x1: number, y1: number, x2: number, y2: number, l: [number, string][]) => { const g = cx.createLinearGradient(x1, y1, x2, y2); for (const [p, q] of l) g.addColorStop(p, q); return g; };
   cx.save(); contorno(); cx.clip();
   if (metal) cheio(faixa(x0, y0, x0 + Math.min(c.w, c.h * 5), y0 + c.h * 1.4, metal.tons.map((t, i) => [i / (metal.tons.length - 1), t]))); else cheio(cor);
-  const t = metal ? fotos[cor === "bronze" ? "ouro" : cor] : (grao ??= esmalte()), p = t && cx.createPattern(t, "repeat"); if (p) { p.setTransform(new DOMMatrix().translate(x0, y0).scale(metal ? 0.4 : 0.5)); cheio(p, "overlay", cor === "couro" || cor === "veludo" ? 1 : metal ? 0.85 : 0.5); }
+  const pele = (t: CanvasImageSource | undefined, k: number, modo: GlobalCompositeOperation, a: number) => { const p = t && cx.createPattern(t, "repeat"); if (p) { p.setTransform(new DOMMatrix().translate(x0, y0).scale(k)); cheio(p, modo, a); } }, vidrado = !metal || !!metal.esmalte;
+  if (vidrado) { pele((grao ??= esmalte()), 0.5, "overlay", 0.16); pele(fotos.esmalte, 0.62, "hard-light", 1); } // ondinhas do vidro e as pintas da caneca
+  else pele(fotos[cor], cor === "madeira" ? 0.3 : 0.4, metal.foto ? "source-over" : "overlay", metal.foto || cor === "couro" || cor === "veludo" ? 1 : 0.85);
   cheio(faixa(0, y0, 0, y0 + c.h, [[0, "rgba(255,255,255,0.3)"], [0.42, "rgba(255,255,255,0.03)"], [0.6, "rgba(0,0,0,0)"], [1, "rgba(0,0,0,0.24)"]])); // luz de cima
+  if (vidrado) { // o brilho do vidro: um reflexo nítido em cima e um clarão embaixo
+    cx.globalCompositeOperation = "source-over"; cx.globalAlpha = 1; const h = c.h * 0.4; cx.fillStyle = faixa(0, y0, 0, y0 + h, [[0, "rgba(255,255,255,0.42)"], [1, "rgba(255,255,255,0.1)"]]);
+    cx.beginPath(); cx.moveTo(x0 - folga, y0 - folga); cx.lineTo(x0 + c.w + folga, y0 - folga); cx.lineTo(x0 + c.w + folga, y0 + h * 0.75); cx.quadraticCurveTo(c.x, y0 + h * 1.25, x0 - folga, y0 + h * 0.75); cx.fill();
+    cheio(faixa(0, y0 + c.h * 0.7, 0, y0 + c.h, [[0, "rgba(255,255,255,0)"], [1, "rgba(255,255,255,0.2)"]]));
+  }
   cx.globalCompositeOperation = "source-over"; cx.globalAlpha = 1; contorno(); cx.lineWidth = Math.min(5, c.h * 0.13); // borda da chapa
   cx.strokeStyle = faixa(x0, y0, x0 + Math.min(c.w, c.h), y0 + c.h, [[0, "rgba(255,255,255,0.6)"], [0.5, "rgba(255,255,255,0.12)"], [0.62, "rgba(0,0,0,0.12)"], [1, "rgba(0,0,0,0.42)"]]); cx.stroke();
   cx.restore(); entalhar(cx, c, T, (q) => traca(q, -T * 0.95));

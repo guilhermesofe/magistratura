@@ -5,3 +5,6 @@
 - `ouro.webp`: a textura do ouro das galerias (`salas/ouro.jpg`), com mais contraste.
 - `couro.webp`: couro de "Old lether shoe" (basbitter0) · CC-BY-4.0 · https://sketchfab.com/3d-models/old-lether-shoe-c9675cef2aaa40e494eaa20da990b944
 - `veludo.webp`: veludo do encosto de "Medieval Gothic Wooden Throne" (Galaxy Abundant) · CC-BY-4.0 · https://sketchfab.com/3d-models/medieval-gothic-wooden-throne-b85a9e4ca9e64e6b95c33c1ed628d21f
+- `madeira.webp`: costas do mesmo trono medieval (Galaxy Abundant) · CC-BY-4.0
+- `bronze.webp`: "A Bronze Age Sussex Loop Bracelet" (The British Museum) · CC-BY-4.0 · https://sketchfab.com/3d-models/a-bronze-age-sussex-loop-bracelet-5b2d32574a574074a3a4612388fce020
+- `esmalte.webp` e as cores creme, verde e vinho: "Enamel Mugs Pack", enviado pelo usuário (o arquivo veio sem autor nem licença)
