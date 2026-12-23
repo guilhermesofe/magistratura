@@ -19,6 +19,7 @@ import { acharParede, descartarSeta, figurasDoMapa, setaEntreMapas, frenteDe, Pa
 import { EditorDoMapa, type MaoDoMapa, type ParedeDoMapa } from "./EditorDoMapa";
 import { colarNaPeca, type Adesivo, type AdesivosPorObra } from "../adesivos";
 import { cartelaDoTitulo, descartarCartela } from "./TituloDaObra";
+import { lugarDoPoste, posteDaObra } from "../posteDaObra";
 import { vestirQuadro } from "../molduras";
 import { ouro } from "../ouro";
 import { guardaDaEscada, naCurvaDoVidro, vidroCurvo } from "../guardaDaEscada";
@@ -53,6 +54,8 @@ const PORTA_FOLGA = 3; // trecho livre no fim da sala 1, onde fica a porta (só 
 const NO_FUNDO = ["galerias/empresarial-2-fundo#200"];
 const TAM_FUNDO = 0.73; // quadro do fundo em relação à parede cheia (pedido do usuário, 23/12: menor, na mesma proporção e centralizado)
 const doFundo = (o: { galeria: string; obra: string }) => NO_FUNDO.includes(`${o.galeria}#${o.obra}`);
+/** Quadro que o usuário mudou de lugar na própria parede: distância (m) da entrada da sala até o meio do quadro. */
+const NA_PAREDE: Record<string, number> = { "galerias/empresarial-2-frente#300": 12.2 };
 const NA_VITRINE = ["galerias/constitucional-1#700", "galerias/constitucional-1#900"];
 
 type Escada = { frente: boolean; fundo: boolean } | null;
@@ -949,7 +952,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     if (ordem.length) setCarregando((c) => ({ ...c, [i]: { t: ordem.length, f: 0 } }));
     ordem.forEach((o) => { const mural = doFundo(o), idx = mural ? 0 : ordem.filter((x) => !doFundo(x)).indexOf(o); // o do fundo não gasta lugar nas paredes dos lados
       const so1 = est === "vidro"; // sala de vidro: todas as obras na parede branca da esquerda (a direita é vidro)
-      const lado = so1 ? -1 : idx % 2 ? 1 : -1, z = -2 - VAO / 2 - (so1 ? idx : Math.floor(idx / 2)) * VAO;
+      const lado = so1 ? -1 : idx % 2 ? 1 : -1, z = -(NA_PAREDE[`${o.galeria}#${o.obra}`] ?? 2 + VAO / 2 + (so1 ? idx : Math.floor(idx / 2)) * VAO);
       carregar(o.galeria).then(async (g) => {
         if (!vivo) return;
         const { grupo, vazio, giro } = pecasDaObra(g, o.obra);
@@ -1029,6 +1032,13 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         suporte.userData.rente = plana && !pequena; sala.add(suporte); alvos.push(suporte); acomodarMapas();
         const cola = () => { r.shadowMap.needsUpdate = true; if (vivo) colarNaPeca(grupo, adesivosRef.current?.[`${o.galeria}#${o.obra}`] ?? [], `${o.galeria}#${o.obra}`); };
         colagens.current.set(`${o.galeria}#${o.obra}`, cola); cola();
+        // poste dourado com a legenda (autor, título, data…), no chão, à ESQUERDA de quem olha a obra (se ali não couber, à direita)
+        const poste = await posteDaObra(`${o.galeria}#${o.obra}`).catch(() => null); if (!vivo) return;
+        if (poste) {
+          const piso = ehNogueira(est) ? lugarNogueira(est, idx).y : 0, pl = ehForma(est) ? planta(est) : null;
+          suporte.updateMatrix(); const onde = [-lado, lado].map((s) => lugarDoPoste(tam, lado, s, plana && !pequena).applyMatrix4(suporte.matrix)), p = onde.find((q) => !pl || dentroDaPlanta(pl, q.x, q.z, 0.2)) ?? onde[0];
+          poste.position.set(p.x, piso, p.z); poste.rotation.y = suporte.rotation.y - (lado * Math.PI) / 2; sala.add(poste); blocos.get(sala)?.push([p.x, p.z, 0.05, 0.05]); r.shadowMap.needsUpdate = true;
+        }
         // cartela do título: no quadro, na parede logo abaixo dele; na escultura ou vitrine, inclinada no chão, à frente da peça
         let cartela: THREE.Mesh | null = null, escrito = "";
         const chaveT = `${o.galeria}#${o.obra}`, naParede = plana && !pequena;

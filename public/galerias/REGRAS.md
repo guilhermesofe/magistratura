@@ -110,6 +110,13 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Portas para fora: vidro de `public/modelos/portas/porta-vidro.glb` (sempre na face EXTERNA da parede; cor 0.193,0.286,0.299, alfa 0.35, BLEND; textura guardada em porta-vidro-textura.png).
 - Lado de fora: sem muros nem pátio; vista da cidade tirada da metade do prédio da matéria (caixa de fotos de 80 m em volta).
 
+## Poste com a legenda (23/12, decidido pelo usuário: "sempre colocar os postes ao lado das obras")
+- TODA obra, de qualquer galeria, tem ao lado o POSTE DOURADO com plaquinha (modelo do usuário, `salas/poste-placa.glb`, ouro único). Ele substitui a placa de parede e o suporte de mármore.
+- Fica no chão, à ESQUERDA de quem olha a obra, a 12 cm dela, sem cobrir nada (se não couber, à direita). Quem anda não o atravessa.
+- A legenda segue a ordem da "Placa (padrão fixo)" acima, em fundo creme, sem cortar linha.
+- OBRA NOVA: escrever a legenda dela em `public/galerias/legendas.json` (chave `galeria#obra`), com dados conferidos em fonte confiável; o poste aparece sozinho. Sem a legenda, o teste `src/posteDaObra.test.ts` falha.
+- O título que o usuário escreve (cartela na parede) é outra coisa e continua só dele.
+
 ## Parede de cada galeria
 - Constitucional: mármore claro da parede da Constituição dos EUA.
 - Civil: parede branca lisa do modelo vr_gallery_1, trilhos de luz. Piso de madeira (o do próprio modelo). Arquivo: `civil-1.glb`.
@@ -301,7 +308,7 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - PASSAGEM ENTRE SALAS (22/12, corrigida em 23/12): a entrada da sala seguinte fica SEMPRE à ESQUERDA, no fundo da sala, em todas as galerias. Na sala de vidro e no jardim (Administrativo), as janelas ficam à direita. Empresarial continua com a escada no fundo.
 - NÚMEROS (22/12): a contagem REINICIA no 1 em cada obra, e a cor é sempre diferente da obra anterior (há teste automático). As associações número ↔ apostila são feitas pelo usuário, não por mim.
 - ADMINISTRATIVO (22/12): o usuário disse que as salas "já estão maravilhosas". Não mudar o visual; só detalhes discretos (ex.: flor entalhada na almofada do meio das portas fechadas), SEMPRE na mesma cor da porta: só o relevo aparece).
-- EMPRESARIAL, INTENSIVO II, AULA 1 (23/12): "Os Embaixadores" (Holbein) fica na parede da DIREITA, em frente aos Síndicos, com moldura dourada, no tamanho real da pintura (2,1 m).
+- EMPRESARIAL, INTENSIVO II, AULA 1 (23/12): "Os Embaixadores" (Holbein) fica na parede da DIREITA, com moldura dourada, no tamanho real da pintura (2,1 m). O usuário marcou o lugar: mais para o FUNDO da sala, a 12,2 m da entrada (`NA_PAREDE` em GaleriaPorDentro).
 - EMPRESARIAL, INTENSIVO II, AULA 1 (22/12): "Amor Sacro e Amor Profano" (Ticiano) fica CENTRALIZADO na parede do FUNDO, com moldura dourada sob medida, a 73% do tamanho da parede cheia (23/12: antes ia de ponta a ponta; o usuário pediu menor, na mesma proporção). Os números ficam nos mesmos pontos da pintura. Nunca cortar nem esticar a pintura. Não gasta lugar das obras das paredes dos lados. A foto original não muda.
 - BALÃO E CAIXA SEM LIMITE (23/12, vale mais que a regra de baixo): o usuário aumenta balão, caixa e mapa o quanto quiser, e eles passam por cima de QUALQUER espaço: obra, moldura, canto (dobra para a parede do lado), porta, vidro, chão e teto. Mapa novo, ou mapa em que ele mexeu no lugar ou no tamanho, é SOLTO (`l: 1`): fica exatamente onde e do tamanho que ele deixou, sem desviar nem encolher.
 - MAPA MENTAL (22/12), só para os mapas antigos em que o usuário ainda não mexeu: o mapa NUNCA invade obra: nem quadro (moldura e título), nem escultura, vitrine ou cavalete, encostados ou não na parede. Ele vai sozinho para o lugar livre mais perto da mesma parede (encolhe só se não couber), ao pôr, arrastar, escrever ou quando chega uma obra nova. Isso só muda onde ele aparece: o que o usuário salvou fica igual.
