@@ -1,5 +1,7 @@
 # Passagem — Galerias (21/12, tarde)
 
+- **Os Embaixadores (23/12):** `galerias/empresarial-2-frente#300` (imagem do usuário, `scripts/quadro-glb.py`, 2,1 m), Empresarial Intensivo II aula 1, parede da direita. Cartão na apostila em "Sociedade simples" (escolha minha; muda em `obras-apostila.json`). Suporte de plaquinha do usuário: `public/modelos/pedestais/poste-cordao-veludo.glb` (ainda não usado em nenhuma sala).
+
 - **Balões e caixas sem limite (23/12):** `MapaMental.l = 1` = solto: tamanho livre (até 50x) e por cima de obra, canto, porta, chão e teto. Em `src/mapaNaParede.ts`: `andarSolto`/`esticarTrilha` (a trilha segue e dobra no canto), `papelSolto` e o ajuste de profundidade no material (até 0,95 m da parede o mapa ganha). Mapa antigo só fica solto quando o usuário muda lugar ou tamanho, a partir de onde aparece (`lugarAgora`).
 
 - **Figuras dos elementos e texturas novas:** as 17 figuras do Constitucional vão INTEIRAS (tábua e painéis do original) e direto na parede, sem pedestal nem moldura (`porFigura`). Balões individuais ganharam couro, veludo, madeira (do trono), bronze com pátina de verdade e esmalte vidrado em todas as cores (mais creme, verde-garrafa e vinho) (`METAIS` em `src/placaDoBalao.ts`, imagens em `public/galerias/placas/`).
