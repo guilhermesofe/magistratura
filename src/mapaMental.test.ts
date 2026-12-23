@@ -118,7 +118,7 @@ it("chave solta: não é mapa vazio, abre para os quatro lados e estica pelas du
   for (const v of ["d", "e", "b", "c"] as const) { const c = arranjar({ ...r, v }, medir)[0], pe = v === "d" || v === "e", s = v === "d" || v === "b" ? 1 : -1, i = pe ? 0 : 1, t = tracoDaChave(c); expect(pe ? c.h : c.w).toBe(200);
     expect(Math.sign(t[0][i])).toBe(s); expect(Math.sign(t[5][i])).toBe(-s); for (const p of pontasDaChave(c)) { expect(naBolinha(c, p.x, p.y)).toBe(true); expect(chaveEsticada(c, p.x, p.y, Math.sign(p.x) * 50, Math.sign(p.y) * 50)).toBe(300); } expect(naBolinha(c, 0, 0)).toBe(false); }
 });
-describe("saídas à direita (22/12): o mapa que ficou onde agora é porta passa para a parede da frente", () => {
+describe("portas que mudaram de lado: o mapa que ficou onde agora é porta passa para a parede da frente", () => {
   const sala = (direita: boolean) => { const g = new THREE.Group(), mt = new THREE.MeshStandardMaterial(); for (const s of direita ? [-1, 1] : [-1]) { const p = new THREE.Mesh(new THREE.BoxGeometry(0.1, 4, 10), mt); p.position.set(s * 4.05, 2, -5); g.add(p); } g.updateWorldMatrix(true, true); return g; };
   const onde = (g: THREE.Group) => trilhaDaParede(g, new THREE.Vector3(4, 1.6, -5), new THREE.Vector3(-1, 0, 0), new Set()).p.x;
   it("com parede, fica onde está; sem parede, vai para a oposta", () => { expect(onde(sala(true))).toBeCloseTo(4); expect(onde(sala(false))).toBeCloseTo(-4); });

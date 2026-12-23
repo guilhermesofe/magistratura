@@ -36,7 +36,7 @@ export interface Trilha { p: THREE.Vector3; n: THREE.Vector3; pts: { p: THREE.Ve
 /** O pedaço de parede livre em volta do ponto p (medidas da sala): até onde vai para cada lado, e do chão ao teto. */
 export function trilhaDaParede(sala: THREE.Object3D, pl: THREE.Vector3, nl: THREE.Vector3, ignora: Set<THREE.Object3D>, ate = 7): Trilha {
   sala.updateWorldMatrix(true, true); const acesa = sala.visible; sala.visible = true; // a sala pode estar apagada (longe ou ainda em preparo): a parede é a mesma
-  // a parede dali virou porta ou vidro (as saídas passaram para a direita): o mapa vai para o mesmo ponto da parede da frente
+  // a parede dali virou porta ou vidro (as saídas já mudaram de lado): o mapa vai para o mesmo ponto da parede da frente
   const temParede = (a: THREE.Vector3, b: THREE.Vector3) => { const d = b.clone().transformDirection(sala.matrixWorld), r = new THREE.Raycaster(sala.localToWorld(a.clone()).addScaledVector(d, 0.2), d.clone().negate(), 0, 0.5); return !!solido(r, sala, ignora)?.parede; };
   if (!temParede(pl, nl)) { const a = new THREE.Vector3(-pl.x, pl.y, pl.z), b = new THREE.Vector3(-nl.x, nl.y, nl.z); if (temParede(a, b)) { pl = a; nl = b; } }
   const p = sala.localToWorld(pl.clone()), n = nl.clone().transformDirection(sala.matrixWorld).setY(0).normalize();

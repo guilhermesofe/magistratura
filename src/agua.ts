@@ -11,15 +11,15 @@ export const TRES_TACAS = { bacia: { y: 0.24, dentro: 1.24 }, tacas: [{ y: 1.35,
 const BORDA = 0.2, G = 9.8;
 export const NIVEL = 0.05; // a água fica 5 cm abaixo da borda
 
-/** Tanques no eixo da sala, em trechos de até 7 m com passagem entre eles. Longe da entrada e da porta da saída (no fim, à direita). */
+/** Tanques no eixo da sala, em trechos de até 7 m com passagem entre eles. Longe da entrada e da porta da saída (no fim, à esquerda). */
 const noEixo = (C: number, w: number, jatos: (w: number, d: number) => Jato[]): Agua[] => {
   const z0 = -4, z1 = -C + 4, n = Math.ceil((z0 - z1) / 7), d = (z0 - z1 - 1.6 * (n - 1)) / n;
   return Array.from({ length: n }, (_, k) => ({ t: "tanque" as const, x: 0, z: z0 - d / 2 - k * (d + 1.6), w, d, h: 0.32, jatos: jatos(w, d) })); };
 const retos = (n: number, alto: number) => (_: number, d: number): Jato[] => Array.from({ length: n }, (_, k) => ({ x: 0, z: -d / 2 + ((k + 0.5) * d) / n, alto }));
 /** Arcos cruzados dos dois lados (como nos jardins do Generalife). */
 const cruzados = (n: number, alto: number) => (w: number, d: number): Jato[] => Array.from({ length: n * 2 }, (_, k) => { const s = k % 2 ? 1 : -1, z = -d / 2 + ((Math.floor(k / 2) + 0.5 + (s > 0 ? 0.12 : -0.12)) * d) / n; return { x: s * (w / 2 - 0.3), z, alto, ate: [-s * (w / 2 - 0.42) * 0.45, z] as [number, number] }; });
-/** Tanque encostado na parede do fundo, sem chegar à porta da direita. */
-const noFundo = (L: number, C: number, d: number, folga: number, alto: number, n: number): Agua => { const w = L - folga; return { t: "tanque", x: -folga / 2, z: -C + d / 2, w, d, h: 0.32, jatos: Array.from({ length: n }, (_, k) => ({ x: -w / 2 + ((k + 0.5) * w) / n, z: 0, alto })) }; };
+/** Tanque encostado na parede do fundo, sem chegar à porta da esquerda. */
+const noFundo = (L: number, C: number, d: number, folga: number, alto: number, n: number): Agua => { const w = L - folga; return { t: "tanque", x: folga / 2, z: -C + d / 2, w, d, h: 0.32, jatos: Array.from({ length: n }, (_, k) => ({ x: -w / 2 + ((k + 0.5) * w) / n, z: 0, alto })) }; };
 
 /** O que há de água em cada sala. A parede das obras (os lados) fica sempre livre. */
 export function aguasDaSala(est: string, L: number, C: number): Agua[] {
@@ -31,7 +31,7 @@ export function aguasDaSala(est: string, L: number, C: number): Agua[] {
     case "pilares": return noEixo(C, 2.4, cruzados(5, 1.15));
     case "divisoria": return [-1, 1].flatMap((s) => [-1, 1].map((f) => ({ t: "tanque" as const, x: s * 2.8, z: m + f * 0.57, w: 1.4, d: 0.84, h: 0.42, gotas: [[0, f * 0.08]] as [number, number][] }))); // sob os leões
     case "janelas": return [noFundo(L, C, 1.1, 2.2, 0.7, 5)];
-    case "vidro": return Array.from({ length: Math.floor((C - 7) / 8) + 1 }, (_, k) => ({ t: "tanque" as const, x: -1.95, z: -6.4 - k * 8, w: 0.6, d: 6.4, h: 0.09, livre: true, jatos: [-2, 0, 2].map((z) => ({ x: 0, z, alto: 0.3 })) })).filter((a) => a.z - 3.2 > -C + 3.4);
+    case "vidro": return Array.from({ length: Math.floor((C - 7) / 8) + 1 }, (_, k) => ({ t: "tanque" as const, x: 1.95, z: -6.4 - k * 8, w: 0.6, d: 6.4, h: 0.09, livre: true, jatos: [-2, 0, 2].map((z) => ({ x: 0, z, alto: 0.3 })) })).filter((a) => a.z - 3.2 > -C + 3.4);
     case "zenital": return [{ t: "tanque", x: 0, z: m, w: 3.2, d: 3.2, h: 0.32, jatos: [{ x: 0, z: 0, alto: 1.7 }, ...[[-1, -1], [1, -1], [-1, 1], [1, 1]].map(([a, b]) => ({ x: a * 1.2, z: b * 1.2, alto: 1.1, ate: [a * 0.3, b * 0.3] as [number, number] }))] }];
     case "ripado": return noEixo(C, 1.7, cruzados(6, 0.95));
     case "oculo": return [{ t: "taca", x: 0, z: m, R: 1.6 }];

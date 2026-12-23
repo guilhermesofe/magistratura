@@ -11,7 +11,7 @@ describe("água de Constitucional", () => {
       if (a.t === "tanque") for (const j of a.jatos ?? []) for (const [x, z] of [[j.x, j.z], j.ate ?? [0, 0]]) { expect(Math.abs(x)).toBeLessThan(a.w / 2); expect(Math.abs(z)).toBeLessThan(a.d / 2); } } // a água cai dentro do tanque
     for (const [x, z, w, d] of blocosDaAgua(as)) {
       expect(z + d).toBeLessThan(-2.5); // entrada livre
-      expect(x + w > L / 2 - 1 && z - d < -C + 3.2 && z + d > -C + 0.8 + 0.4).toBe(false); // porta da saída livre
+      expect(x - w < -L / 2 + 1 && z - d < -C + 3.2 && z + d > -C + 0.8 + 0.4).toBe(false); // porta da saída livre
       for (let k = 0; k < porLado; k++) { const zo = -2 - VAO / 2 - k * VAO; if (Math.abs(z - zo) < d + 0.6) expect(L / 2 - (Math.abs(x) + w)).toBeGreaterThan(1.4); } // espaço na frente de cada obra
     }
   });
