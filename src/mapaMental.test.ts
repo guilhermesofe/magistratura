@@ -1,7 +1,7 @@
 import { aparar, corta, rotaDaSeta, tamanhoDoFio, type Ponto } from "./rotaDaSeta";
 import * as THREE from "three";
 import { describe, expect, it } from "vitest";
-import { chaveEsticada, naAlca as naBolinha, novaChave, pontasDaChave, tracoDaChave, comLugar, semMexer, alcaDe, colchetes, naAlca, tamanhoPuxado, TAMANHOS, comTamanho, comSeta, curvaDaSeta, setaEm, acharNo, arranjar, arrumado, comFilho, folha, ideiaEm, letraEm, marcasDoTexto, mudarNo, novoNo, paiDe, semNo, vazio, type Caixa, type No } from "./mapaMental";
+import { ladosCertos, chaveEsticada, naAlca as naBolinha, novaChave, pontasDaChave, tracoDaChave, comLugar, semMexer, alcaDe, colchetes, naAlca, tamanhoPuxado, TAMANHOS, comTamanho, comSeta, curvaDaSeta, setaEm, acharNo, arranjar, arrumado, comFilho, folha, ideiaEm, letraEm, marcasDoTexto, mudarNo, novoNo, paiDe, semNo, vazio, type Caixa, type No } from "./mapaMental";
 import { acharParede, medidasDoPapel, medidasLivres, naTrilha, retDaObra, type Ret, type Trilha, papelNaParede, pontoDaTrilha, trilhaDaParede } from "./mapaNaParede";
 const medir = (t: string) => t.length * 8;
 const no = (id: string, t = id): No => ({ ...novoNo(t), id });
@@ -122,4 +122,13 @@ describe("portas que mudaram de lado: o mapa que ficou onde agora é porta passa
   const sala = (direita: boolean) => { const g = new THREE.Group(), mt = new THREE.MeshStandardMaterial(); for (const s of direita ? [-1, 1] : [-1]) { const p = new THREE.Mesh(new THREE.BoxGeometry(0.1, 4, 10), mt); p.position.set(s * 4.05, 2, -5); g.add(p); } g.updateWorldMatrix(true, true); return g; };
   const onde = (g: THREE.Group) => trilhaDaParede(g, new THREE.Vector3(4, 1.6, -5), new THREE.Vector3(-1, 0, 0), new Set()).p.x;
   it("com parede, fica onde está; sem parede, vai para a oposta", () => { expect(onde(sala(true))).toBeCloseTo(4); expect(onde(sala(false))).toBeCloseTo(-4); });
+});
+it("ramos dos dois lados: escolhe-se o lado; arrastado para lá, passa a ser de lá, e o próximo nasce do outro", () => {
+  const r0 = no("r", "Tema"), onde = (q: No) => new Map(arranjar(q, medir).map((c) => [c.no.id, c])); expect(onde(comFilho(r0, "r", no("a", "um"), undefined, "e")).get("a")!.x).toBeLessThan(0);
+  let r = comFilho(comFilho(r0, "r", no("a", "um"), undefined, "d"), "r", no("b", "dois"), undefined, "d"); r = mudarNo(comFilho(r, "a", no("x", "dentro")), "r", (n) => ({ ...n, c: 1 })); expect(ladosCertos(r, medir)).toBe(r);
+  const fora = mudarNo(mudarNo(r, "a", (n) => ({ ...n, dx: -600 })), "b", (n) => ({ ...n, dx: -600 })), a = onde(fora);
+  for (const espelhar of [false, true]) { const q = ladosCertos(fora, medir, espelhar), d = onde(q); expect(q.f.map((f) => f.l)).toEqual(["e", "e"]);
+    for (const id of ["r", "a", "b", ...(espelhar ? [] : ["x"])]) { expect(Math.abs(d.get(id)!.x - a.get(id)!.x), id).toBeLessThan(0.5); expect(Math.abs(d.get(id)!.y - a.get(id)!.y), id).toBeLessThan(0.5); }
+    if (espelhar) expect(d.get("x")!.x).toBeLessThan(d.get("a")!.x); expect(colchetes([...d.values()]).filter((k) => k.p.no.id === "r").map((k) => k.s)).toEqual([-1]);
+    expect(onde(comLugar(q, comFilho(q, "r", no("c", "novo")), "c", medir)).get("c")!.x).toBeGreaterThan(0); expect(ladosCertos(q, medir, espelhar)).toBe(q); }
 });

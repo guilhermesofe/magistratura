@@ -1,6 +1,6 @@
 // Mapa mental: a árvore de ideias, o arranjo automático e o desenho (o mesmo desenho serve ao editor e à parede). Sem 3D aqui.
 import { aparar, rotaDaSeta, tamanhoDoFio, type Bloco, type Limite, type Ponto } from "./rotaDaSeta";
-export interface No { id: string; t: string; f: No[]; /** cor do ramo */ cor?: string; /** adesivo */ s?: string; /** empurrão dado pelo usuário (o ramo inteiro vai junto) */ dx?: number; dy?: number; /** lado (só nos ramos do centro) */ l?: "e" | "d"; /** balão (sem nada: caixa) */ b?: Balao; /** tamanho desta ideia: balão, letra e adesivo juntos (sem nada: 1) */ k?: number; /** as ideias de dentro ficam abraçadas por um colchete (sem nada: linhas curvas) */ c?: 1; /** só na chave solta: para onde ela abre e o comprimento */ v?: Abre; a?: number }
+export interface No { id: string; t: string; f: No[]; /** cor do ramo */ cor?: string; /** adesivo */ s?: string; /** empurrão dado pelo usuário (o ramo inteiro vai junto) */ dx?: number; dy?: number; /** lado em que fica (sem nada: à direita do centro, ou o mesmo lado da ideia de fora) */ l?: "e" | "d"; /** balão (sem nada: caixa) */ b?: Balao; /** tamanho desta ideia: balão, letra e adesivo juntos (sem nada: 1) */ k?: number; /** as ideias de dentro ficam abraçadas por um colchete (sem nada: linhas curvas) */ c?: 1; /** só na chave solta: para onde ela abre e o comprimento */ v?: Abre; a?: number }
 /** d: { · e: } · b: abre para baixo · c: abre para cima */
 export type Abre = "d" | "e" | "b" | "c";
 export type Balao = "chave" | "redondo" | "nuvem" | "fala" | "losango" | "livre";
@@ -25,16 +25,16 @@ export const acharNo = (r: No, id: string): No | null => { if (r.id === id) retu
 export const paiDe = (r: No, id: string): No | null => { for (const f of r.f) { if (f.id === id) return r; const a = paiDe(f, id); if (a) return a; } return null; };
 export const mudarNo = (r: No, id: string, m: (n: No) => No): No => (r.id === id ? m(r) : { ...r, f: r.f.map((f) => mudarNo(f, id, m)) });
 /** Ramo novo dentro de um nó. No centro: vai para o lado com menos ramos e ganha uma cor ainda não usada. */
-export function comFilho(r: No, pai: string, novo: No, depoisDe?: string): No {
+export function comFilho(r: No, pai: string, novo: No, depoisDe?: string, lado?: "e" | "d"): No {
   return mudarNo(r, pai, (n) => {
     let x = novo;
     if (n.id === r.id) { const irmao = n.f.find((f) => f.id === depoisDe), d = n.f.filter((f) => f.l !== "e").length;
-      x = { ...novo, l: irmao ? irmao.l ?? "d" : d <= n.f.length - d ? "d" : "e", cor: novo.cor ?? CORES_RAMO.find((c) => !n.f.some((f) => f.cor === c)) ?? CORES_RAMO[n.f.length % CORES_RAMO.length] }; }
+      x = { ...novo, l: lado ? lado : irmao ? irmao.l ?? "d" : d <= n.f.length - d ? "d" : "e", cor: novo.cor ?? CORES_RAMO.find((c) => !n.f.some((f) => f.cor === c)) ?? CORES_RAMO[n.f.length % CORES_RAMO.length] }; }
     const i = depoisDe ? n.f.findIndex((f) => f.id === depoisDe) + 1 : n.f.length; return { ...n, f: [...n.f.slice(0, i), x, ...n.f.slice(i)] };
   });
 }
 export const semNo = (r: No, id: string): No => ({ ...r, f: r.f.filter((f) => f.id !== id).map((f) => semNo(f, id)) });
-export const arrumado = (r: No): No => { const { dx: _x, dy: _y, ...n } = r; return { ...n, f: r.f.map(arrumado) }; };
+export const arrumado = (r: No): No => { const { dx: _x, dy: _y, ...n } = r; return { ...n, f: r.f.map((f) => { const semLado = (q: No): No => { const { l: _l, ...z } = q; return { ...z, f: q.f.map(semLado) }; }, a = arrumado(f); return { ...a, f: a.f.map(semLado) }; }) }; };
 /** Liga duas ideias; repetir a mesma seta tira. */
 export const comSeta = (l: Seta[], de: string, para: string, mapa?: string): Seta[] => (de === para ? l : l.some((s) => s.de === de && s.para === para) ? l.filter((s) => s.de !== de || s.para !== para) : [...l, { id: novoId(), de, para, ...(mapa ? { mapa } : {}) }]);
 /** Aumenta (+1) ou diminui (-1) uma ideia, em degraus. */
@@ -70,7 +70,7 @@ export function arranjar(raiz: No, medir: Medir): Caixa[] {
     const c: Caixa = { no, pai, nivel, cor, lado, x: 0, y: 0, w: larg + fig + vao + 2 * px, h: Math.max(fig, Math.max(1, linhas.length) * tam * LINHA) + 2 * py, linhas, tam, larg, tx: (fig + vao) / 2, fig };
     if (no.b === "nuvem") { c.w = c.w * 1.22 + 14 * k; c.h = c.h * 1.35 + 14 * k; } else if (no.b === "losango") { c.w *= 1.5; c.h *= 1.9; } else if (no.b === "redondo") c.w += c.h * 0.4;
     if (no.b === "chave") { const l = (no.a ?? 200) * k, g = 30 * k; c.cor = no.cor ?? COR_CENTRO; c.linhas = []; c.w = emPe(no) ? g : l; c.h = emPe(no) ? l : g; }
-    todas.push(c); const fs = no.f.map((f, i) => fazer(f, c, nivel + 1, f.cor ?? (nivel ? cor : CORES_RAMO[i % CORES_RAMO.length]), nivel ? lado : f.l ?? "d"));
+    todas.push(c); const fs = no.f.map((f, i) => fazer(f, c, nivel + 1, f.cor ?? (nivel ? cor : CORES_RAMO[i % CORES_RAMO.length]), f.l ?? (nivel ? lado : "d")));
     filhos.set(c, fs); alt.set(c, Math.max(c.h, soma(fs, nivel))); return c;
   };
   const vaoDe = (nivel: number) => (nivel === 0 ? 26 : 12), soma = (fs: Caixa[], nivel: number) => fs.reduce((s, f) => s + alt.get(f)!, 0) + Math.max(0, fs.length - 1) * vaoDe(nivel);
@@ -81,11 +81,21 @@ export function arranjar(raiz: No, medir: Medir): Caixa[] {
   por(fazer(raiz, null, 0, COR_CENTRO, "d"), 0, 0); return todas;
 }
 /** Mudou a árvore (apagou ou criou uma ideia): as que já estavam lá ficam exatamente onde estavam. */
-export function semMexer(antes: No, depois: No, medir: Medir): No {
-  const a = new Map(arranjar(antes, medir).map((c) => [c.no.id, c])), d = new Map(arranjar(depois, medir).map((c) => [c.no.id, c])), um = (v: number) => Math.round(v * 10) / 10;
+export function semMexer(antes: No, depois: No, medir: Medir, /** estas acompanham a ideia de fora */ livres?: Set<string>): No {
+  const a = new Map(arranjar(antes, medir).filter((c) => !livres?.has(c.no.id)).map((c) => [c.no.id, c])), d = new Map(arranjar(depois, medir).map((c) => [c.no.id, c])), um = (v: number) => Math.round(v * 10) / 10;
   const andar = (n: No, px: number, py: number): No => { const o = a.get(n.id), q = d.get(n.id)!, x = o ? um(o.x - q.x) : px, y = o ? um(o.y - q.y) : py, dx = um((n.dx ?? 0) + x - px), dy = um((n.dy ?? 0) + y - py), { dx: _x, dy: _y, ...r } = n;
     return { ...r, ...(dx ? { dx } : {}), ...(dy ? { dy } : {}), f: n.f.map((f) => andar(f, x, y)) }; };
   return andar(depois, 0, 0);
+}
+/** Ideia arrastada para o outro lado da de fora passa a ser DAQUELE lado (colchete, linhas e próximos ramos certos), sem sair do lugar.
+ *  espelhar: as ideias de dentro dela viram junto; sem isso (mapa já salvo), ninguém se mexe. */
+export function ladosCertos(r: No, medir: Medir, espelhar = false): No {
+  for (let v = 0; v < 200; v++) {
+    const c = arranjar(r, medir).find((q) => q.pai && (q.lado === "d" ? q.pai.x - q.x : q.x - q.pai.x) > (q.w + q.pai.w) / 2); if (!c) return r;
+    const dentro = new Set<string>(), vira = (n: No): No => { dentro.add(n.id); return { ...n, ...(espelhar && n.dx ? { dx: -n.dx } : {}), ...(espelhar && n.l ? { l: n.l === "e" ? "d" : "e" } : {}), f: n.f.map(vira) }; };
+    r = semMexer(r, mudarNo(r, c.no.id, (n) => ({ ...n, l: c.lado === "d" ? "e" : "d", f: n.f.map(vira) })), medir, espelhar ? dentro : undefined);
+  }
+  return r;
 }
 const mexido = (r: No): boolean => !!r.dx || !!r.dy || r.f.some(mexido);
 /** Ideia nova: no mapa arrumado sozinho, tudo se ajeita; se já há ideias fora do lugar automático, ninguém sai e a nova vai para o vazio mais perto. */

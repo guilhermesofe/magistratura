@@ -1,4 +1,5 @@
 # Passagem — Galerias (21/12, tarde)
+- MAPA MENTAL, DOIS LADOS (23/12): no tema, botões "← Ramo" e "Ramo →". `ladosCertos` (`src/mapaMental.ts`): ideia arrastada para o outro lado passa a ser daquele lado (colchete e próximos ramos); mapa antigo é acertado ao abrir, sem mudar nada de lugar.
 - CANTOS DA SALA ONDA (23/12): o bloqueio dos cantos curvos era um quadrado (parava a 1,5 m da parede); agora segue a curva (`curvas`), a 0,4 m como no resto da sala.
 - QUADRO DO FUNDO MENOR (23/12): `TAM_FUNDO` = 0,73 em `GaleriaPorDentro` (Amor Sacro, Empresarial Intensivo II aula 1). Os números são guardados na medida da peça, por isso acompanham sozinhos.
 - OBRAS DE FRENTE, PORTAS À ESQUERDA, BARRA (23/12): frente de cada obra de Constitucional 1 em `FRENTE` (`GaleriaPorDentro`), igual nas duas paredes. Saídas de Constitucional e Administrativo de volta à esquerda (água e tanques acompanham; mapa salvo não muda: se caiu num vão de porta, aparece na parede da frente). `preparar(i)` começa a 5 m da porta, mostra barra (`passo`), abre em 20 s mesmo com falha.
